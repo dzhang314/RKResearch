@@ -105,6 +105,18 @@ theorem escapedFlagCost [FiniteDimensional F V]
   change finrank F (W 4) + finrank F ↥(D 4 ⊓ S) = finrank F (D 4) + finrank F S at dim
   omega
 
+/-- Joint rank budget for disjoint defect and nominal column spaces and
+residual rows annihilating both. -/
+theorem finrank_observer_budget [FiniteDimensional F V]
+    (D U : Submodule F V) (sep : Disjoint D U)
+    (R : Submodule F (Module.Dual F V)) (ann : R ≤ (D ⊔ U).dualAnnihilator) :
+    finrank F D + finrank F U + finrank F R ≤ finrank F V := by
+  have joinRank := Submodule.finrank_sup_add_finrank_inf_eq D U
+  rw [disjoint_iff.mp sep, finrank_bot, Nat.add_zero] at joinRank
+  have dualRank := Subspace.finrank_add_finrank_dualAnnihilator_eq (D ⊔ U)
+  have residualRank := Submodule.finrank_mono ann
+  omega
+
 /-- Dimension ledger for a five-dimensional nominal block and two
 independent forward residual functionals annihilating the observers. -/
 theorem rankCapFromObservers [FiniteDimensional F V]
@@ -112,10 +124,7 @@ theorem rankCapFromObservers [FiniteDimensional F V]
     (R : Submodule F (Module.Dual F V)) (residuals : 2 ≤ finrank F R)
     (ann : R ≤ (D ⊔ U).dualAnnihilator) (width : finrank F V ≤ 10) :
     finrank F D ≤ 3 := by
-  have hJoin := Submodule.finrank_sup_add_finrank_inf_eq D U
-  rw [disjoint_iff.mp sep, finrank_bot, Nat.add_zero] at hJoin
-  have hDual := Subspace.finrank_add_finrank_dualAnnihilator_eq (D ⊔ U)
-  have hRes := Submodule.finrank_mono ann
+  have budget := finrank_observer_budget D U sep R ann
   omega
 
 end Marks

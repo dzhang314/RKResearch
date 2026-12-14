@@ -39,7 +39,7 @@ theorem gradeFourFloor (N : RevOp F n) (y w : Fin n → F)
         diag y x ∈ (⊥ : Submodule F (Fin n → F)) := by
       have ex : x=0 := by simpa using hx
       simp [ex]
-    have t := mem_of_invariant_seed ord N hc y w ⊥ stepN stepY (by simp [e])
+    have t := mem_of_invariant_seed ord N hc y w ⊥ stepN stepY (by simpa only [Submodule.mem_bot] using e)
     have t0 : diag y w=0 := by simpa using t
     exact target (by simp [t0])
   have dimTwo : 1 ≤ finrank F (D 2) := by
@@ -80,10 +80,7 @@ theorem widthFromResidualRank {V : Type*} [AddCommGroup V] [Module F V]
     (sep : Disjoint D U) (defects : 3 ≤ finrank F D) (nominal : 5 ≤ finrank F U)
     (R : Submodule F (Module.Dual F V)) (ann : R ≤ (D ⊔ U).dualAnnihilator) :
     8+finrank F R ≤ finrank F V := by
-  have hJoin := Submodule.finrank_sup_add_finrank_inf_eq D U
-  rw [disjoint_iff.mp sep, finrank_bot, Nat.add_zero] at hJoin
-  have hDual := Subspace.finrank_add_finrank_dualAnnihilator_eq (D ⊔ U)
-  have hRes := Submodule.finrank_mono ann
+  have budget := finrank_observer_budget D U sep R ann
   omega
 
 end RKResearch.Certified.ERK10DirtyPlateauRank

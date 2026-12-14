@@ -1036,6 +1036,29 @@ The old order-five conditions now show that \(-\mathbf b_H^{\mathsf T}L(C)\) agr
 \]
 is cubic and splits into distinct roots away from the old clocks, set \((b_H)_i-\beta_i=R_1/(H_3(c_i)N'(c_i))\). This satisfies (AF1), including at \(0,\theta\) if old, where \(g_i=L(c_i)\) and \((b_H)_i g_i=0\) make the weight free. The new root weights are \(-R_1/(H_3'(r)N(r))\). Their moments satisfy (AF2) because the simple-fraction coefficients of \(R_1X^j/(H_3N)\) sum to zero for \(0\le j\le5\). This is a sufficient certificate, not a claim of splitting for every head.
 
+### Signed degree-five quadrature with two free old weights
+
+Let \(m\) be a linear functional on polynomials of degree at most five over an infinite field. Fix two distinct clocks \(a,b\), whose weights are free, and any finite forbidden set containing them. Define
+\[
+ \nu_j\coloneqq m\bigl(X^j(X-a)(X-b)\bigr)\quad(0\le j\le3),\qquad
+ D(T)\coloneqq(\nu_2-T\nu_1)^2-(\nu_1-T\nu_0)(\nu_3-T\nu_2).
+\]
+There is a quadrature for \(m\) using \(a,b\) and three distinct clocks outside the forbidden set, all three new weights nonzero, **if and only if** \(D\) is not the zero polynomial. The two old weights are allowed to vanish. In particular the test does not require a positive measure or a chosen cubic that already splits.
+
+First reduce to the functional \(\nu\) on degree at most three. In a rule for \(m\), multiply the new weight at \(s\) by \((s-a)(s-b)\) to obtain a rule for \(\nu\). Conversely divide the three weights of a rule for \(\nu\) by those factors. The residual for \(m\) annihilates every polynomial divisible by \((X-a)(X-b)\), so it is a unique combination of the two free evaluations.
+
+For \(D\ne0\), choose distinct clocks \(x,y\) outside the forbidden set and set
+\[
+ z\coloneqq\frac{\nu(X(X-x)(X-y))}{\nu((X-x)(X-y))}.
+\]
+The denominator is not identically zero, since that would make \(\nu_0,\nu_1,\nu_2\) zero. Interpolation pays through degree two; the definition of \(z\) pays the monic cubic nodal polynomial and therefore every degree-three test. The interpolation weight at \(z\) has nonzero numerator \(\nu((X-x)(X-y))\). Multiplying the numerator of the weight at \(x\) by that same denominator gives \(D(y)\); at \(y\) it gives \(D(x)\). Thus each weight is generically nonzero.
+
+A collision \(z=s\) with a fixed forbidden site would be an identity only if \(\nu((X-s)(X-x)(X-y))\) vanished identically in \(x,y\). The coefficients would give \(\nu_{j+1}=s\nu_j\) for \(j=0,1,2\) and hence \(D=0\). An identity \(z=x\) would make \(\nu((X-x)^2(X-y))\) identically zero; its \(x^2\) and constant coefficients force \(\nu_0,\ldots,\nu_3\) to vanish. The same argument handles \(z=y\). All exclusions are therefore finitely many proper polynomial conditions. Choose \(x\) outside the finite set making any of them identically zero in \(y\), then choose \(y\) outside the remaining finite root sets.
+
+Finally if \(D=0\) and \(\nu_0\ne0\), its three coefficients give \(\nu_j=\nu_0(\nu_1/\nu_0)^j\) for \(0\le j\le3\). The nodal cubic of any rule must then contain this point mass's clock, and uniqueness of the weights through degree two makes the other two weights zero. If \(\nu_0=0\), the quadratic and constant coefficients give \(\nu_1=\nu_2=0\), with \(\nu_3\) unrestricted. The first three equations of a rule on three distinct clocks would already force all its weights to be zero.
+
+For the affine continuation criterion, apply the lemma to the residual after the forced old weights when two distinct old clocks have free pole weights. For example, a line through the pure origin and a dormant nonzero stage's defect leaves exactly those two weights free, unless it creates further compatible poles (which may be assigned first). In the clean-clock case take \(L=0\), keep \(a=0,b=d\ne0\) free and set all other old weights to zero. Then \(m=\int_0^1\), and the quadratic coefficient of \(D\) is \(-(10d^2-12d+3)/720\), nonzero for rational \(d\). Thus the clean-clock construction is a special case of the same criterion. No claim is made that a suitable two-pole line exists for every head.
+
 ### A rational nine-stage consequence for every aliased head with a clean nonzero clock
 
 If an old stage has \(c_i\ne0\) and \(g_i=0\), retain this stage and the origin as the only old output-supported stages. Use the quadrature step of the [one-clean-clock construction](#exactly-when-three-rational-rows-suffice-with-stage-order-two-on-the-output-support) to choose three further distinct rational clocks. This step does not use a decoder. All three new weights are nonzero. Assign \(g=0\) at each new stage. For each of the old defects \(\mathbf h,\mathbf k\), solve the three-by-three weighted Vandermonde system for its three new values so the zeroth through second clock moments vanish. These solves are linear in the old numeric defect column. They therefore preserve every relation in \(F_3\) at the first new stage, including those involving \(\mathbf g,C\mathbf g\), whose prescribed values are zero. All the remaining defect moments in (A2) already vanish because \(g=0\) on the output support. This proves a rational continuation with three added rows. The alias lower bound makes nine total stages minimal for a six-stage head.
@@ -1148,4 +1171,39 @@ The first is the pole contribution; the second is the degree-six coefficient aft
 \]
 This defines \(y\) as a nonconstant fractional-linear function of \(x\). Since \(B_0=E/(a-\zeta)\), the new defect \(Y_a=f(a)-B_0/d_a\) cancels both square moments. The reciprocal mismatch is proportional to \((a-x)(a-y)\), which has a pole at \(x=\zeta\) along this relation, so \(Y_a=g_a\) is not an identity. Excluding the finite collision set and old or coincident fresh clocks leaves three nonzero new weights at distinct clocks.
 
-These two constructions supply (M1) in the last rank-five chart. The affine defect relations then give (A2) and the first-stage condition, and (A3) supplies the rows. This finishes the rank-five minimum; rank-six aliased heads with no clean nonzero clock are not settled here.
+These two constructions supply (M1) in the last rank-five chart. The affine defect relations then give (A2) and the first-stage condition, and (A3) supplies the rows. This finishes the rank-five minimum. The next argument handles full-rank aliased heads with five distinct old clocks and degree-five old quadrature.
+
+### Five distinct old clocks with exact degree-five quadrature
+
+Every rational six-stage order-five head with full actual span through order four, a model alias there, five distinct old clocks, and old quadrature exact through degree five admits a three-row rational continuation. The alias lower bound makes nine total stages minimal. It suffices to consider no-clean heads, since the clean nonzero-clock criterion already gives a continuation. Full old span forces the last old clock to be \(1\) by the paid adjoint and the nonzero last weight. Each of the four nonzero clock groups is active by the rational four-site degree-five obstruction.
+
+**A rational moment obstruction.** There cannot be a degree-five rule on five distinct rational clocks \(0,1,a,b,c\) with weight \(1/9\) at zero. Indeed the functional \(\int_0^1-\tfrac19\operatorname{ev}_0\) must annihilate \((X-1)(X-a)(X-b)(X-c)\) and its clock mark. If \(S=a+b+c,\ T=ab+ac+bc,\ P=abc\), these equations are
+\[
+ \tfrac7{18}P+\tfrac1{12}S-\tfrac16T-\tfrac1{20}=0,\qquad
+ \tfrac16P+\tfrac1{20}S-\tfrac1{12}T-\tfrac1{30}=0,
+\]
+so \(T=6S/5-1,\ P=3(S-1)/10\). If exactly one of \(a,b,c\) has negative \(2\)-adic valuation \(v\), then \(P\) has valuation at least \(v\), while \(3(S-1)/10\) has valuation \(v-1\). With two negative valuations the product of those two is the unique lowest term of \(T\), strictly below the possible valuation of \(6S/5-1\). With three negative valuations, \(v_2(P)\le v_2(\text{lowest-valued variable})-2\), whereas \(v_2(3(S-1)/10)\) is at least that lowest valuation minus one. Thus all are \(2\)-integral. Modulo \(2\), the two equations force all three odd. But then \(T=3\bmod 4\), against \(6S/5-1=1\bmod 4\).
+
+Consequently the repeated clock cannot have equal defects. Otherwise the four active nonzero groups give a nonsingular diagonal pairing. Their nonzero defect vector is orthogonal to the three-dimensional quadratic evaluation space and is isotropic. It therefore lies in that quadratic space. Its quadratic \(G\) satisfies \(\int XG=\int X^2G=0\), so \(G\) is a nonzero multiple of \(10X^2-12X+3\). The zeroth defect moment gives origin weight \(\int G/G(0)=1/9\), impossible. The same argument shows that if the two origin groups have different defects, the weight on the dirty origin stage is nonzero: otherwise the nonzero groups would again have isotropic quadratic defects and total origin weight \(1/9\).
+
+**Repeated nonzero clock.** Let \(a\) be the repeated clock, with defects \(g_-,g_+\), total old weight \(W_a\), and old weighted first defect \(m_a\). On the five old nodes, the old weighted first moments multiplied by the nodal derivatives form an affine numerator. It vanishes at the singleton origin and is nonzero at the active dirty singleton clocks, so \(m_a\ne0\). Recycle the other three nonzero clocks, and choose an affine \(L\) with \(L(a)=W_a g_-g_+/m_a\). Then (AF1) gives total \(W_a\) at the untouched pair. If this value of \(L(a)\) equals one of the defects, the corresponding old weight is zero and the free pole weight supplies the same total. At each recycled singleton, varying the slope of \(L\) avoids the pole and gives a nonzero new weight \(b_s g_s/(g_s-L(s))\). At the origin keep the old weight. The old total quadrature is unchanged, so the affine criterion applies.
+
+**Repeated origin.** Keep the old pure origin stage as a free weight, set the old dirty origin weight to zero, and use \(L(X)=\ell X\). Recycle a nonzero clock \(a\) and add two fresh clocks \(x,y\). Write \(U\) for the other three nonzero clocks, \(Q_U(X)=\prod_{s\in U}(X-s)\), and \(S_U,E_U,P_U\) for their elementary symmetric sums. On the five old nodes \(N\), the old aggregate first defect numerator is \(M(X)=\lambda+R_1X\), so \(m_s=M(s)/N'(s)\). The active dirty nonzero stages give \(M(s)\ne0\) there. Also \(\lambda\ne0\), by the nonzero old dirty origin weight just proved.
+
+Let \(G=AX^2+BX+D\) interpolate the three untouched nonzero defects, and put \(Q=(X-x)(X-y)=X^2-SX+P\). On the seven nodes \(NQ\), correct the total quadrature weights by \(\tau/(NQ)'(s)\), where \(\tau\ne0\). The untouched nonzero conditions (AF1) are precisely
+\[
+ QM-\omega X+\tau G=R_1Q_U,\qquad \omega=\tau\ell .                      \tag{PF1}
+\]
+At the origin the free pure weight supplies the corrected total. At the recycled nonzero \(a\), the pole is \(\tau g_a-\omega a=0\); away from it the new weight is nonzero exactly when \(R_1Q_U(a)+\tau(g_a-G(a))\ne0\). This follows by multiplying the difference between the corrected total and the (AF1) old weight by \((NQ)'(a)(g_a-\ell a)\).
+
+If \(R_1=0\), choose \(U\) with \(A,D\ne0\). The four nonzero defects cannot lie on a global quadratic, since \(\int XG=\int X^2G=0\) there would make \(G\) a nonzero multiple of \(10X^2-12X+3\), forcing \(R_1\ne0\). Thus at most one triple is collinear. If every quadratic fit vanished at \(0\), any two of those fits would agree at zero and their two common nonzero nodes, making the fit global. For a chosen \(U\) as desired, (PF1) gives \(\tau=-\lambda/A,\ xy=D/A\ne0,\ \omega=\tau B-\lambda(x+y)\). The mismatch at \(a\) is nonzero, and the pole excludes only finitely many rational choices \(y=(D/A)/x\), as do old-clock coincidences and \(x=y\).
+
+If \(R_1\ne0\), put \(\theta=-\lambda/R_1\). Equation (PF1) gives
+\[
+ S=S_U+\lambda/R_1+(A/R_1)\tau,\qquad P=-R_1P_U/\lambda-(D/\lambda)\tau .
+\]
+Write \(Q_0,\omega_0\) for the values at \(\tau=0\). Evaluation at \(\theta\), which is nonzero and not old, shows \(\omega_0\ne0\). Thus \(Q_0\) has no old root in \(U\) or at \(0\). Choose \(a\) with \((A,D)\ne(0,0)\) and \(Q_0(a)\ne0\). To see that this is possible, interpolate all four nonzero defects by a polynomial of degree at most three. The quadratic coefficient of the three-point fit changes affinely with the omitted \(a\), with slope the negative cubic coefficient. At most one \(a\) has \(A=D=0\), since a global fit \(g_s=\ell s\) contradicts the first marked defect moment. If \(S_*,P_*\) are the sum and product of all four nonzero clocks, then \(a\theta Q_0(a)=2\theta a^3-\theta(S_*-\theta)a^2+P_*\). If it vanishes at three of the four old nonzero clocks and the fourth \(d\) has \(A=D=0\), Vieta gives \(d=-2\theta\) and the other three have sum \(-3\theta\) and pair sum zero. At those three \(g_s=\ell s\) for nonzero \(\ell\). Comparing the degree-one and degree-two marked first defects gives \(d=3/4\): their correction at \(d\) cancels respectively \(\ell/3\) and \(\ell/4\). Then \(\theta=-3/8\). Among the other three clocks is \(1\), and the remaining pair has sum \(1/8\) and product \(-1/8\), impossible over \(\mathbb Q\) by the discriminant \(33/64\).
+
+For this choice of \(a\), prescribe rational \(x\) and solve \(Q(x)=0\) for \(\tau\); the quadratic numerator and a nonzero affine denominator make \(\tau\) nonconstant. Then \(y=S-x\) is rational. No old clock is a fixed root since \(Q_0\) has none. The discriminant of \(Q\) is not identically zero, since the slopes of \(S,P\) are not both zero. Also the recycled pole and mismatch are not identities, having nonzero constants \(-\omega_0a\) and \(R_1Q_U(a)\). Thus a rational choice outside finitely many exclusions supplies three distinct new clocks and nonzero new weights. The affine criterion constructs the rows in both \(R_1\) branches.
+
+This proof is for **old quadrature already exact through degree five**. It does not settle inexact old quadrature or six distinct clocks.

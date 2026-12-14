@@ -99,3 +99,9 @@ nonlocal rings.
 From this directory, run `python -B verify_projected_pair.py`.
 For either individual shorter tableau use, for example,
 `python -B projected_middle.py 13 --grid 2` to print the JSON.
+
+The [shared denominator split and two palm tests](PALM-TRANSPORT.md)
+extend the paired exact-order bounds to admissible algebras over clean
+rings, including some nonlocal rings of characteristic zero. This
+extension uses written mathematics and exact arithmetic, not native Lean
+certificates for the paired tableaux.

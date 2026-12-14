@@ -67,3 +67,9 @@ At order 20, [two-mode recovery on twenty asymmetric scalar nodes](order-20-fact
 At order 19, [an asymmetric scalar grid and two-tier weighted recovery](order-19-factorial-64/README.md) reduce the factorial-unit count from 65 to 64. The asymmetric grid ensures that no unpaid prime removes two live measurements.
 
 At order 18, [combining the order-20 forward chart with the order-15 reverse chart](order-18-factorial-57/README.md) gives 57 stages. Seven pure sites and eight weighted receiver sites pay separate interpolation tests. No inverse of 19 or other extra prime is needed. The [59-stage localized](order-18-localized-59/README.md) and [60-stage factorial-unit](order-18-certificate/README.md) tableaux remain available.
+
+The [shared denominator split and two palm tests](PALM-TRANSPORT.md)
+extend the paired exact-order bounds to admissible algebras over clean
+rings, including some nonlocal rings of characteristic zero. This
+extension uses written mathematics and exact arithmetic, not native Lean
+certificates for the paired tableaux.

@@ -363,6 +363,50 @@ These are output moment restrictions, not new stage lower bounds.
 The output forcing uses only \\(O(p)\\) stages in the upper construction.
 The argument and exact modular checks are not a Lean certificate.
 
+### A sharp bound on a prime-power grid
+
+Let \\(m=\\ell^a\\), where \\(\\ell\\) is prime and \\(a\\ge1\\). On the grid
+\\(i/(2m)\\), \\(0\\le i\\le2m\\), exact quadrature through degree
+\\(p-1\\) over a characteristic-zero field needs at least \\(p-1\\)
+live abscissae. For even \\(2\\le p\\le2m+2\\) this is sharp:
+interpolate on \\(p-1\\) symmetric sites. Interpolation pays degree
+\\(p-2\\), and symmetry pays the remaining odd degree. At
+\\(p=2m\\), the unique rule on the half-open grid \\(0\\le i<2m\\)
+therefore has exactly the \\(2m-1\\) interior abscissae.
+
+Set \\(y=2t-1\\). The nodal polynomial for \\(r\\) selected sites
+is proportional to \\(G(y)=\\prod_j(my-j)\\), over selected
+\\(0<|j|<m\\), times one factor \\(y\\) for the centre if selected
+and factors \\(y\\pm1\\) for selected endpoints. If
+\\(G=\\sum_k g_k y^k\\), each replacement of \\(-j\\) by \\(my\\)
+gains at least one power of \\(\\ell\\), so
+\\(v_\\ell(g_k)\\ge v_\\ell(g_0)+k\\).
+
+The uniform average of \\(y^{2u}(1-y^2)^vG\\) on \\([-1,1]\\) is
+nonzero for \\(u,v\\in\\{0,1\\}\\). Its \\(g_0\\) term has uniquely
+least valuation: even moments have denominator \\(2k+2u+1\\)
+for \\(v=0\\), and \\((2k+2u+1)(2k+2u+3)\\) for \\(v=1\\)
+with numerator 2. These are odd; for odd \\(\\ell\\) at most one
+of the two factors is divisible by \\(\\ell\\), and
+\\(2k+5<\\ell^{2k}\\) for \\(k\\ge1\\).
+The same test makes the average of \\(y(y\\pm1)G\\) nonzero:
+the terms from \\(g_{2k}\\) and \\(\\pm g_{2k+1}\\) have the same
+denominator \\(2k+3\\), and \\(g_0/3\\) has uniquely least valuation.
+
+If zero or two endpoints are selected, multiply the nodal polynomial
+by \\(y\\) only if it contains the centre. If exactly one endpoint
+but no centre is selected, multiply by the missing endpoint factor.
+Otherwise use the nodal polynomial itself. In each case one of the
+nonzero averages above results, giving a nodal multiple of degree
+at most \\(r+1\\). Exactness therefore requires \\(r+1>p-1\\).
+
+For example, at order 16 the half-open grid needs 15 live abscissae,
+where the general prime-power test gives only 13. The
+characteristic-zero restriction matters: the rational order-six
+weights \\((11/20,-7/10,13/10,-7/10,11/20)\\) at
+\\(1/6,\\ldots,5/6\\) reduce to four live sites over
+\\(\\mathbb F_{13}\\). This concerns output quadrature only.
+
 ## Earlier one-sided bound, verified in Lean
 
 The [zero-stage bound](DIRK-ZERO-STAGE-ANCHOR.md) needs only the order

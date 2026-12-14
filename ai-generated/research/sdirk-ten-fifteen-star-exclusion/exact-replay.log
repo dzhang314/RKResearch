@@ -1,0 +1,11 @@
+p= 313  a=  46  gamma= 105  cubic=[170, 260, 21, 260]  determinant=[298, 141, 130]
+p= 313  a=  84  gamma= 244  cubic=[310, 64, 129, 310]  determinant=[81, 166, 296]
+p= 313  a= 157  gamma=  85  cubic=[195, 80, 235, 287]  determinant=[283, 90, 142]
+p= 313  a= 230  gamma= 244  cubic=[189, 14, 259, 275]  determinant=[118, 201, 70]
+p= 313  a= 268  gamma= 105  cubic=[105, 69, 95, 230]  determinant=[29, 110, 201]
+p=1997  a= 176  gamma=1840  cubic=[1414, 150, 1256, 829]  determinant=[583, 1753, 496]
+p=1997  a= 716  gamma= 794  cubic=[416, 474, 1365, 1271]  determinant=[847, 557, 1143]
+p=1997  a= 999  gamma=1722  cubic=[1303, 1608, 988, 1296]  determinant=[716, 1360, 732]
+p=1997  a=1282  gamma= 794  cubic=[1231, 1521, 1321, 1089]  determinant=[792, 1217, 991]
+p=1997  a=1822  gamma=1840  cubic=[1247, 534, 1579, 834]  determinant=[1421, 1896, 1456]
+PASS: fifth and sixth clocks forced; three-row determinant invertible on every cubic.

@@ -6,6 +6,10 @@
 
 ## December 14: shared rank bounds and fixed-prefix order raising
 
+- **Factorial-unit ERK upper bounds.** The [order-13 and order-14 tableaux](research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md) use **29 and 32 stages**, respectively, down from 30 and 33. The same exact verifier checks every rooted condition and exact order over all allowed base rings. The smaller real upper bounds and Lean certification status are unchanged.
+- **Strict SDIRK10 (15–17 stages over the reals).** In the width-15 case with exactly one vanishing quadratic stage defect, [a clean seventh stage forces an arithmetic opening](research/sdirk-ten-fifteen-star-exclusion/README.md), and a clean ninth stage forces the reversed arithmetic opening. This is a scoped written proof supported by exact arithmetic, not a Lean or unrestricted exclusion.
+
+
 
 - **ERK12 (19–20 stages over the reals).** In the nineteen-stage case with pure ranks five and six, the [first backward-surplus chart with full primitive discrepancy rank](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#a-three-dimensional-forward-core) is excluded. The two-head forward flag is impossible irrespective of the backward flag: two affine primitive errors and root multiplicities suffice, with no finite-field checks. The [separate clock pencil](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#the-six-clock-roots-generate-a-field-of-degree-1320) has splitting-field degree 1,320 over the rationals. Other charts remain open; this is not a Lean proof of the 19-stage exclusion.
 

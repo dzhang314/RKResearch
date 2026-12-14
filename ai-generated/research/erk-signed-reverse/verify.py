@@ -1,16 +1,16 @@
-"""Verify signed-reverse tableaux using exact integers; exhaustive through order 14."""
+"""Verify signed-reverse tableaux using exact integers; exhaustive through order 15."""
 
 from argparse import ArgumentParser
 import json
 from fractions import Fraction
-from functools import cache
+from functools import cache, lru_cache
 from math import gcd, lcm, prod
 from pathlib import Path
 
 
 parser=ArgumentParser(description=__doc__)
 parser.add_argument("p", type=int, choices=range(11,21))
-parser.add_argument("--all", action="store_true", help="exhaustive replay (through order 14)")
+parser.add_argument("--all", action="store_true", help="exhaustive replay (through order 15)")
 parser.add_argument('--rational-grid', action='store_true', help='use the 70-stage rational grid at order 19')
 parser.add_argument('--previous', action='store_true', help='check the earlier construction for orders 11–16 or 18–20')
 parser.add_argument("--literal", type=Path, help="independent factorial-unit tableau JSON; requires --all, --stages and --witness")
@@ -24,14 +24,14 @@ if args.localized_at is not None and (args.literal is None or args.localized_at 
 if args.literal is not None:
     if not __debug__:
         parser.error("literal verification requires assertions enabled")
-    if args.previous or args.rational_grid or not args.all or args.p > 14:
-        parser.error("--literal requires --all, order at most 14, and no other tableau selection")
+    if args.previous or args.rational_grid or not args.all or args.p > 15:
+        parser.error("--literal requires --all, order at most 15, and no other tableau selection")
     if args.witness is None or args.stages is None or args.stages <= 0:
         parser.error("--literal requires --witness and a positive --stages")
 elif args.stages is not None or args.witness is not None:
     parser.error("--witness and --stages require --literal")
 p=args.p
-assert not args.all or p<=14
+assert not args.all or p<=15
 assert not args.rational_grid or p==19
 assert not args.previous or (p!=17 and not args.rational_grid)
 suffix = '-rational' if args.rational_grid else ('-weighted' if p!=17 and not args.previous else '')
@@ -108,13 +108,13 @@ def factorial(t):
     return size(t) * prod(map(factorial, t))
 
 
-@cache
 def weighted(t):
     branches = tuple(extension(child) for child in t)
     return tuple(prod(branch[i] for branch in branches) for i in range(s))
 
 
-@cache
+# Only child vectors are cached. Bound memory when the last grade is large.
+@lru_cache(maxsize=10000)
 def extension(t):
     v = weighted(t)
     return tuple(sum(a * v[j] for j, a in row) for row in scaled_A)
@@ -125,7 +125,7 @@ def defect_numerator(t):
 
 
 
-counts=(1,1,2,4,9,20,48,115,286,719,1842,4766,12486,32973)
+counts=(1,1,2,4,9,20,48,115,286,719,1842,4766,12486,32973,87811)
 if args.all:
     test_count=0
     for n in range(1,p+1):

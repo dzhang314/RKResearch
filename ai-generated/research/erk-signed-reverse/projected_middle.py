@@ -1,4 +1,4 @@
-"""Reconstruct the order 13 and 14 literals from the smaller reverse charts.
+"""Reconstruct the order 13 to 15 literals from the smaller reverse charts.
 
 This script explains the search witnesses. Independent verification is by
 verify.py --literal, which does not import this code or either constructor.
@@ -22,7 +22,12 @@ def decoder(ops, rows, width):
             for i in range(len(ops))]
 
 
-def forward(b):
+def forward(p):
+    if p == 15:
+        from weighted_middle import prepare
+        a, ops, rows, _, pin = prepare(rk, 15, peval, mul, vadd, sc, cardinal)[:5]
+        return a, decoder(ops, rows, len(a)), lambda f: pin([(-1)**i*y for i,y in enumerate(f)])
+    b = F(2,3) if p == 13 else F(1,2)
     centers = (Z, F(1, 3), b)
     a, ops, rows = rk.short(5)
     points, values = rk.prepend((ops, rows), [(1+u)/2 for u in centers[1:]], a)
@@ -51,12 +56,14 @@ def design(p, grid_id):
         high = [vadd(v, sc(x[0], -pin(v)/pin(x[0]))) for v in x[1:]]
         grid, late = range(-6, 7), [-6, -3, -2, 0, -5]
     else:
-        assert p == 14
+        assert p in (14,15)
         a, ops, rows = rk.short(5)
         missing = [[Z]*j + H for j in (1, 3)]
         high = [[Z]*j + H for j in range(5)]
         grid, late = [*range(-6, 4), 6, 7, 8, 9], [-6, -2, 0, 2, -1]
-    if grid_id:
+    if p == 15:
+        grid, late = range(-6, 9), [-6, -2, 0, 2, -4, 8]
+    elif grid_id:
         grid = range(-6,7) if grid_id == 1 else [-8,-7,-6,-3,-2,-1,0,1,2,3,6,7,8]
     return (a, decoder(ops, rows, len(a)), missing, high,
             [F(i, 6) for i in grid], [F(i, 6) for i in late])
@@ -78,7 +85,7 @@ def rational_inverse(rows):
 
 def literal(p, grid_id):
     left_inverse = rational_inverse if grid_id else paid_inv
-    a, fd, pin = forward(F(2, 3) if p == 13 else F(1, 2))
+    a, fd, pin = forward(p)
     reverse, d0, missing, high, grid, late = design(p, grid_id)
     k, nf = len(reverse), len(a)
     live = sorted(set(grid) - set(late) - {O})
@@ -170,7 +177,7 @@ def literal(p, grid_id):
         old = [c-dot(t,col) for c,col in zip(row_for_x(fd,u), zip(*points), strict=True)]
         a.append(old+t[:i])
     out, b, _ = rk.merge(a, [Z]*nf+beta)
-    assert len(out) == {13:29, 14:32}[p] - bool(grid_id)
+    assert len(out) == {13:29, 14:32, 15:38}[p] - bool(grid_id)
     d = lcm(*(v.denominator for row in out for _,v in row), *(v.denominator for v in b))
     assert grid_id or rk.paid_integer(d)
     return dict(A=[[str(dict(row).get(j,Z)) for j in range(i)] for i,row in enumerate(out)],
@@ -179,8 +186,10 @@ def literal(p, grid_id):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("p", type=int, choices=(13,14))
+    parser.add_argument("p", type=int, choices=(13,14,15))
     parser.add_argument("--grid", type=int, choices=(1,2), default=0,
                         help="one of the two shorter rational constructions")
     args = parser.parse_args()
+    if args.p == 15 and args.grid:
+        parser.error("order 15 takes no --grid")
     print(json.dumps(literal(args.p, args.grid), indent=2))

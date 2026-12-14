@@ -685,99 +685,72 @@ unrestricted bound.
 
 ## A three-dimensional forward core
 
-In the real width-nineteen first-\(L_3\), full-primitive chart,
-the case \(r=2,f_4=4\) is impossible **without any head-score
-hypothesis**. This replaces the separate
-[fitted and zero-pool arguments](https://github.com/dzhang314/RKResearch/blob/3c9af84d0cf27daeadb83b170aca53085d2e771b/ai-generated/research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md),
-which remain available at their original revision.
+The two-head \((f_5,f_6)=(5,6)\) case is impossible without
+any hypothesis on the backward flag. Indeed, within this
+forward flag \(U\subseteq F_4\) once \(f_4=4\):
+\(CF_4\subseteq F_5\) forces every head coefficient in \(F_4\)
+to be constant, by comparing its clock mark in \(P_1\) on at
+least four effective labels. Thus \(F_4=U+\mathbb Rw\), and the
+following more general forward argument applies. The
+[original scored and masked arguments](https://github.com/dzhang314/RKResearch/blob/abbe88d4c6402bcd99d8c5341409f1d981cec0d1/ai-generated/research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md)
+are retained at their checked revision.
 
-**Why masks are available.** The inclusion \(CF_4\subset F_5\)
-forces a grade-four head coefficient to be constant:
-an affine coefficient and its clock mark must both fit in
-\(P_1\) on at least four effective labels. Thus
-\(F_4=U+\mathbb Rw\). On any single clock, \(E_4\) and
-\(E_6\) have the same image, spanned by the constant, \(U\)
-and the head. The local images of \(E_6,E_8\) also agree:
-a \(W\)-row supported at a single clock already lies in \(K\),
-since its quadratic factor modulo \(K\) cannot erase the
-other three or more effective \(z\) clocks. Products of true
-\(E_4\) lifts are through
-grade eight. On that clock, \(L_3\) and \(W\) have the same
-local span, so these product reads land in the local \(E_6\)
-image. It is therefore an algebra of coordinatewise functions.
-Localized products with a member of \(U\) also have zero
-origin and ordinary pool. As in §1, numerical membership
-in \(E_6\) then gives an actual single-clock \(F_6\) pure,
-hence membership in \(U\). Thus the local pieces of \(U\) are
-ideals in the local algebras. Each such ideal is spanned
-by the indicators of its coordinate classes: finite
-interpolation splits any coordinatewise subalgebra into
-classes of equal evaluations. There are three mask classes.
-Gauge \(\mathbf h\) to zero on them using a genuine \(U\)
-correction, giving the head \(\mathbf w\in F_4\).
-
-The forward argument only needs these masks, \(F_5\subseteq
-U+wP_1,\ F_6\subseteq U+wP_2\), and four distinct nonzero
-nonmask clocks. True quadrature supplies at least six:
-otherwise \(X\) times the squared hull of the nonzero
-nonmask clocks gives a nonzero integral and vanishing
-weighted read.
-
-Let \(a,b,c,d\) denote the first four **distinct nonzero** clocks outside the masks in physical order. Write \(w_r\) for the head value at the first occurrence of \(r\) outside the masks. The literal first stage is outside the masks and has clock and head value zero, since every genuine pure vanishes there. Repeated clocks elsewhere need not initially have the same head value.
-
-For \(f\in P_5\) form \(\bar f\) by zeroing the masked entries of \(f(\mathbf c)\), subtracting multiples of the three indicators. For any scalar \(\lambda\), \(\bar f-\lambda w\) has scalar model \(f\) and grade at most \(\max(4,\deg f)\). Its true advance differs from the scalar primitive \(Jf\) by a pure of grade at most one higher. Thus on a nonmask row \(i\) of clock \(r\),
+Suppose an explicit tableau of order at least eight over a field has an actual invariant subspace \(CU\subset U\subset F_4\), an actual \(w\in F_4\), and
 \[
- [A(\bar f-\lambda w)]_i=Jf(r)-w_i p_{f,\lambda}(r).
+   F_5\subset U+wP_1,\qquad F_6\subset U+wP_2 .
 \]
-The polynomial \(p_{f,\lambda}\) is affine through degree four and at most quadratic for degree five. It depends linearly on the input pair: indeed \(w_a,w_b,w_c\ne0\), since for each new clock, taking \(\lambda=0\) and \(f=X\) times the squared hull of its preceding nonzero nonmask clocks gives a strictly positive primitive at that clock, with zero strict input. This also holds at negative clocks. The polynomial is therefore uniquely determined. Whenever the input vanishes on all earlier nonmask stages, the displayed left side vanishes by strictness.
+Here \(wP_j\) means the vectors \(p(C)w\) with \(\deg p\le j\). These hypotheses are impossible. In particular the proof needs no condition on the support of \(U\), no reverse flag, and no score or width assumption.
 
-**Control repeats.** Put \(G=X(X-a)(X-b)\), \(H=G(X-c)\), and \(V=XH\). The affine polynomials for \((G,0),(XG,0)\) are independent. Otherwise the primitive of a nonzero linear combination of \(G,XG\) would have double roots \(0,a,b\), impossible in degree at most five. These two polynomials have no common root. Both inputs vanish strictly before the first \(c\), so every occurrence of a given nonmask clock through that row has the same head value, including zero at clock zero.
+**Clear the invariant subspace.** Use
+[chronological pivots](../../lean/RKCert/ReviewedNative/Chronological/Pivots.lean)
+on each clock fibre: select independent coordinate reads of \(U\) greedily in physical order. Subtract from each read its linear reconstruction on \(U\) using those pivots, using the read itself at pivots. Since \(U\) is clock invariant it splits into its individual clock fibres by polynomial interpolation. The resulting operator \(P\) is lower triangular, commutes with \(C\), kills \(U\), and \((I-P)\) has image in \(U\). In particular \(PA\) is strictly lower triangular. Put \(\rho=P\mathbf1\) and replace \(w\) by \(Pw\); this changes it by a true member of \(U\) and preserves the inclusions. Call a row visible if \(\rho_i\ne0\); its head value is \(w_i/\rho_i\). A row with \(\rho_i=w_i=0\) contributes nothing to any input below. The literal first row is visible and has clock and head value zero because genuine pures vanish there.
 
-Before the first \(d\), there can be no different head value at any nonzero clock \(r\in\{a,b,c\}\). Indeed, the inputs \(\bar H,\overline{XH}\) vanish strictly before \(d\), so with \(L=p_{H,0}, Q=p_{XH,0}\) we have there and at \(d\)
+There are at least four distinct nonzero visible clocks. Indeed \(\mathbf b^\top P=\mathbf b^\top\), since \(U\) consists of true grade-four pures. Thus \(\sum_i b_i\rho_i f(c_i)=\int_0^1 f\) for \(\deg f\le7\). The matrix \((1/(i+j+2))_{0\le i,j\le3}\) therefore factors through the distinct nonzero visible clocks using the powers of the clock, with the weight multiplied by the clock itself. Its Cauchy determinant is nonzero since \(8!\) is invertible. This gives the required four distinct clocks.
+
+For \(f\in P_5\) and a scalar \(\eta\), the input \(Pf(\mathbf c)-\eta w\) has scalar model \(f\) and grade at most \(\max(4,\deg f)\). Its true advance differs from \(Jf(\mathbf c)\) by a pure of grade at most one higher, with \(J\) the primitive from zero. Applying \(P\) gives
 \[
-                    JH(r)=w_i L(r),\qquad J(XH)(r)=w_i Q(r).
+ [PA(Pf(\mathbf c)-\eta w)]_i=\rho_i Jf(c_i)-w_i p_{f,\eta}(c_i),
 \]
-Here \(L\not\equiv0\), since \(JH\) cannot vanish at all three of \(a,b,c\) by double-root counting. At a different-value repeat both polynomials vanish, as do the two primitives, the latter doubly. Then \(LJ(XH)-QJH\), of degree at most seven, vanishes twice at 0, at \(a,b,c,d\), and with multiplicity at least three at the repeated one of \(a,b,c\), giving eight zeros. An identity is impossible: the common root implies \(Q/L\) is affine, necessarily with nonzero slope by the primitive degrees; differentiating \(J(XH)=(Q/L)JH\) at \(a,b,c\) would force \(JH\) to vanish at all three.
+where \(p_{f,\eta}\) is affine through degree four and at most quadratic at degree five. If every earlier entry \(\rho_j f(c_j)-\eta w_j\) vanishes, the left side is zero.
 
-**A forced derivative relation.** Pairs \((f,\lambda)\) with \(f\in XP_3\) and \(f(a)=\lambda w_a, f(b)=\lambda w_b\) form a three-dimensional space. The map to the affine polynomial \(p_{f,\lambda}\) has a nontrivial kernel. For such a nonzero kernel pair the input vanishes strictly before \(c\), so \(Jf\) vanishes at \(a,b,c\) and twice at 0. Since \(f\ne0\) and \(\deg Jf\le5\), we may scale to \(Jf=V\). Consequently
+Let \(a,b,c,d\) be the first four distinct nonzero visible clocks, in physical order; let \(h_r\) denote the head value at the first visible occurrence of \(r\). Then \(h_a,h_b,h_c\ne0\), using \(\eta=0\) and the derivative of \(X^2\) times the squared hull of the preceding distinct nonzero visible clocks (differentiate the entire product). This derivative has degree at most five and its primitive is nonzero at the new nonzero endpoint. In particular \(p_{f,\eta}\) is unique and depends linearly on the input pair.
+
+**Control repeats.** Put \(G=X(X-a)(X-b)\), \(H=G(X-c)\), \(V=XH\). The affine polynomials for \((G,0),(XG,0)\) are independent. Otherwise the primitive of a nonzero linear combination would have double roots \(0,a,b\) in degree at most five. Through the first visible \(c\) the two inputs vanish on all strict predecessors. Since the affine polynomials have no common zero, every visible occurrence of a given clock through this row has the same head value, and every invisible row through it has \(w_i=0\).
+
+Before the first visible \(d\), no row at \(r\in\{a,b,c\}\) can violate \(w_i=\rho_i h_r\). Indeed the inputs for \(H,XH\) with zero \(\eta\) vanish on all strict predecessors of that first \(d\). Put \(L=p_{H,0}, Q=p_{XH,0}\). Thus
 \[
-        V'(a)=\lambda w_a,\qquad V'(b)=\lambda w_b,
-        \qquad p_{V',\lambda}=0,\qquad \lambda\ne0 .
+         \rho_i JH(r)=w_i L(r),\qquad \rho_i J(XH)(r)=w_i Q(r).
+\]
+Here \(L\not\equiv0\), since \(JH\) cannot vanish at \(a,b,c\) by double-root counting. At a violation both polynomials vanish by comparison with the visible row at that clock. Both primitives therefore vanish doubly there. Then \(LJ(XH)-QJH\) of degree at most seven has zeros at \(0\) twice, at \(a,b,c,d\), and with multiplicity at least three at the offending clock, giving eight zeros. An identity is impossible: the common root implies \(Q/L\) is affine, necessarily with nonzero slope by the primitive degrees. Differentiating \(J(XH)=(Q/L)JH\) at \(a,b,c\) would force \(JH\) to vanish at all three.
+
+**A forced derivative relation.** Pairs \((f,\eta)\) with \(f\in XP_3\), \(f(a)=\eta h_a\), \(f(b)=\eta h_b\) form a three-dimensional space. The map to the affine polynomial \(p_{f,\eta}\) has a nontrivial kernel. For a nonzero kernel pair, the input vanishes strictly before the first visible \(c\), so \(Jf\) vanishes at \(a,b,c\) and twice at 0. Since \(f\ne0\), \(\deg Jf\le5\), scale to \(Jf=V\). Hence
+\[
+       V'(a)=\lambda h_a,\qquad V'(b)=\lambda h_b,\qquad
+       p_{V',\lambda}=0,\qquad \lambda\ne0.
 \]
 
-**The fourth clock is impossible.** Interpolate \(g\in XP_2\) with values \(w_a,w_b,w_c\) at \(a,b,c\), and put \(N=p_{g,1}\). The input \(\bar g-w\) clears all rows strictly before \(c\). Thus
+**The fourth visible clock is impossible.** Interpolate \(g\in XP_2\) with values \(h_a,h_b,h_c\) at \(a,b,c\), and put \(N=p_{g,1}\). Its input clears all rows strictly before the first visible \(c\). Thus \(L Jg-N JH=V m\) for an affine \(m\), by zeros at \(a,b,c\) and a double zero at zero. Differentiation at \(r=a,b,c\) yields
 \[
-        L Jg-N JH=V m
+         V'(r)m(r)=h_r\big(L'N-N'L+L(r)\big).
 \]
-for some affine \(m\), by its zeros at \(a,b,c\) and double zero at 0. Differentiating at \(r=a,b,c\) gives
-\[
-             V'(r)m(r)=w_r\big(L'N-N'L+L(r)\big).
-\]
-The expression in parentheses is affine since the Wronskian is constant. By the derivative relation at \(a,b\), it is identically \(\lambda m\). Here \(m\not\equiv0\): otherwise \(L\) is a nonzero constant, contradicting \(L Jg=N JH\) because \(Jg\ne0\) has degree at most four and \(JH\) has degree five. Thus either \(m(c)=0\) or \(V'(c)=\lambda w_c\).
+The expression in parentheses is affine. Evaluating at \(a,b\) shows it equals \(\lambda m\) identically. Here \(m\not\equiv0\), since otherwise \(L\) would be a nonzero constant, contradicting \(L Jg=N JH\) by the primitive degrees.
 
-In fact \(m(c)=0\) in both cases. If \(V'(c)=\lambda w_c\),
-then \(V'-\lambda g=5H\): the difference has degree four,
-leading coefficient five, and roots \(0,a,b,c\).
-Integrating and evaluating at \(a,b\) gives \(\lambda N=-5L\),
-so \(m=L/\lambda\).
-Let \(M=p_{G,0}\). As above \(LJG-MJH=Vn\) with \(n\)
-affine, since its roots include \(0\) twice and \(a,b,c\).
-Differentiating at \(a,b\) gives \(\lambda n=L'M-M'L\)
-at both points, hence identically. At \(c\) the same derivative
-has the additional term \(L(c)G(c)\); since
-\(V'(c)=\lambda w_c\), this term vanishes. But \(G(c)\ne0\),
-so \(L(c)=0\) and \(m(c)=0\).
+In fact \(m(c)=0\). Otherwise \(V'(c)=\lambda h_c\). Put \(M=p_{G,0}\) and write \(L JG-M JH=V n\), again with \(n\) affine. Differentiating at \(a,b\) gives \(\lambda n=L'M-M'L\) identically, since the right side is constant. At \(c\) the same derivative has an extra term \(L(c)G(c)\); hence \(L(c)=0\). But \(V'-\lambda g=5H\) by its roots \(0,a,b,c\) and leading coefficient, so \(\lambda N=-5L\) by integration and evaluation at \(a,b\). Thus \(\lambda m=L\), contradicting \(m(c)\ne0\).
 
-At the first nonzero head value at clock zero before \(d\),
-if any, the input \(\bar g-w\) would still clear all its
-predecessors. The two affine equations there would give
-\(N(0)=L(0)=0\), forcing a triple zero of \(Vm\) and hence
-\(m(0)=0\). That contradicts the nonzero affine \(m\) with root
-\(c\ne0\). Thus \(\bar g-w\) clears all predecessors of the
-first \(d\). Its affine equation and that of \(H\) now give
-\(m(d)=0\), also impossible.
+If the input for \((g,1)\) fails to vanish somewhere before \(d\), take its first failure. By the repeat argument this must be a zero-clock row with nonzero head or an invisible row with nonzero \(w_i\) at a clock outside \(a,b,c\). Both the \(H\) and \(g\) equations there imply \(L=N=0\) at that clock. Hence \(\lambda m=L'N-N'L+L\) vanishes there as well, impossible since the nonzero affine \(m\) already vanishes at \(c\). So the input vanishes strictly before \(d\). At that visible row the two equations imply \(m(d)=0\), the same contradiction.
 
-This uses no assumed distinct head values, no division at the fourth clock, no reverse-score norm and no premise on \(Bw\).
+**Extension to rings.** The same impossibility holds over every
+nonzero commutative unital ring. Reduce the coefficients modulo
+a maximal ideal. The order conditions and strict triangularity
+survive, and \(8!\) is a unit by the tall-tree conditions.
+Take the field spans of the reduced original modules.
+Their invariance and stated inclusions are preserved.
+The primitive errors of clock monomials through degree five,
+and the advances of \(U\) and \(w\), are reductions of the
+original genuine pure identities. Thus the proof only uses
+the inherited spaces; it does not assume that all numerical
+pures over the residue field lift. This is a written theorem,
+not a Lean certificate.
 
 ## Four reverse scores give finitely many clock pencils
 

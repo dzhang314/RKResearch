@@ -1,5 +1,228 @@
 # Stage lower bounds from time-dependent linear equations
 
+The same local matrix estimate counts forward and backward defects.
+Used from both ends, it gives stronger written bounds than the
+one-sided estimate below. The results need only the order conditions
+for time-dependent linear systems, except for the stated one-stage
+surplus for full rooted order.
+
+## Count the same residual layers from both ends
+
+At order 256, linear word conditions alone force **984 DIRK stages**
+and **1046 ERK stages**. Ordinary rooted order raises the explicit bound to **1047**. The
+change is to stop near the middle and use the same matrix estimate on
+both sides. There is no need to turn the backward rows into a tableau
+or divide by individual weights.
+
+For \(p\ge4\), set \(q=\lfloor p/2\rfloor\), \(v=p-1-q\), and take
+the following increasing sequence of degrees:
+\[
+\begin{array}{c|ccc}
+ &d_1&d_2&d_k\ (k\ge3)\\ \hline
+ \mathrm{DIRK}&3&15&4k^2-1\\
+ \mathrm{ERK}&2&6&4k^2-2k .
+\end{array}
+\]
+Over **any nonzero commutative unital ring**, the denominator-cleared
+word conditions through order \(p\) imply
+\[
+ s\ \ge\ \left\lceil p/2\right\rceil+1+
+       \sum_{d_k\le q}(p+1-2d_k).
+\]
+For ERK at \(p\ge10\), add one under ordinary rooted order. These are written deductions from the existing local lemmas,
+not new Lean certificates. They use ordinary output moments, not a
+shifted Beta density.
+
+### Pairing the two filtrations
+
+The tall word makes \(p!\) a unit. Pass to one maximal residue field
+before computing dimensions or choosing nonzero coordinates. Let
+\(C\coloneqq\operatorname{diag}(A\mathbf1)\). On either side
+generate vector-polynomial pairs starting at \((g,1)\), with data
+\[
+ (T,Z,g)=(A,C,\mathbf1)\quad\text{or}\quad
+ (A^{\mathsf T},I-C,\mathbf b).
+\]
+Each application of \((T,J)\) or \((Z,x\cdot)\) costs one grade,
+where \(Jx^a=x^{a+1}/(a+1)\). Take linear spans through grade \(j\).
+For the stronger explicit bound use all rooted tree profiles on the
+forward side. The backward side is unchanged.
+Write \(F_j^+,F_j^-\) for vectors paired with zero on the forward and
+backward sides.
+
+If \((u,f)\) is forward and \((w,h)\) backward, then
+\[
+ w^{\mathsf T}u=\int_0^1 f(x)h(1-x)\,dx
+ \qquad(\text{sum of grades}\le p-1).
+\]
+The backward constant is precisely the assumed output condition.
+Moving \(I-C\) across the pairing multiplies the forward model by
+\(1-x\), and moving \(A^{\mathsf T}\) across uses
+\(\int (Jf)(x)h(1-x)\,dx=\int f(x)(Jh)(1-x)\,dx\) on the unit
+interval. The boundary product vanishes and has degree at most \(p\).
+This proves the [backward pairing](erk-shared-residual-stage-lower/rk-erk-reverse-plus-one.md#backward-pairs)
+by induction. In particular \(F_q^+\subseteq(F_v^-)^\perp\).
+
+### One rank step, with no physical endpoint assumption
+
+For either sign and \(d_k\le j+1\le q\), we claim
+\[
+ \dim F_{j+1}^{\pm}-\dim F_j^{\pm}\ \ge\ k .
+\]
+Put \(d=d_k\). In the backward case first reverse the physical
+coordinate order, so \(T\) is lower triangular in both cases.
+For the matrix lemma only, adjoin one isolated leading coordinate:
+\[
+ T'=0\oplus T,\quad Z'=0\oplus Z,\quad
+ U=0\oplus F_j^\pm,\quad V=0\oplus F_{j+1}^\pm,\qquad
+ H(P)=(P(0),P(Z)g).
+\]
+This does not change either defect dimension. We have
+\(U+T'U+Z'U\subseteq V\). On polynomials of degree less than \(d\),
+\[
+ H(xP)=Z'H(P),\qquad H(JP)-T'H(P)\in V,
+\]
+since the latter two physical vectors represent the same polynomial
+through grade \(d\). These identities include \(P=1\), even when
+\(A^{\mathsf T}\mathbf b\ne Y\mathbf b\).
+
+If \(H(P)\in U\) for \(\deg P\le d\), then \(P=xQ\) and
+\((0,P)\) is a physical pair through grade \(\max(j,d)\).
+Pair it with the opposite clock polynomials \((1-x)^i\),
+\(0\le i<d\), changing variables on the backward side. This gives
+\(\int_0^1 x^{i+1}Q(x)\,dx=0\).
+The grade used is at most \(\max(j,d)+d-1\le p-1\).
+The shifted Cauchy matrix \((1/(i+l+2))_{i,l<d}\) is invertible
+since all denominators and nonzero differences are units. Thus \(P=0\).
+
+Consequently \(E_l=H(x^l/l!)\), \(0\le l\le d\), satisfy exactly the
+[common residual-band hypotheses](../lean/RKCert/ReviewedNative/Chronological/Band.lean):
+independence modulo \(U\), the two grade maps, the divided-power clock
+identity and the primitive error in \(V\). The extra coordinate supplies
+the prescribed first row for strict compression. Apply the
+[weak or one-gap rank inequality](../lean/RKCert/ReviewedNative/Chronological/LargeBandRank.lean)
+at widths \(4k^2\) or \(4k^2-2k+1\), respectively. For strict
+\(k=2\) use instead the [seven-row obstruction](../lean/RKCert/ReviewedNative/Chronological/JetReduction.lean):
+a rank budget of at most one at degree six would give an impossible
+common residual line. Here \(p\ge12\) pays all integers through seven.
+This proves the claim directly on the chosen spaces, without inferring
+rank increments from inclusion.
+
+### Physical dimensions at the middle
+
+At each step the applicable \(k\)'s form an initial segment. Counting
+them through grades \(q\) and \(v\) gives, for each \(d_k\le q\),
+\[
+ (q-d_k+1)+(v-d_k+1)=p+1-2d_k
+\]
+dimensions in the sum of the two defect ranks. The second count can
+be zero. For DIRK these counts start *after* grade two on both sides;
+for ERK they start after grade one. Also, for ERK with ordinary rooted order and \(p\ge10\), the
+[grade-five argument](../lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md)
+gives \(\dim F_5^+\ge5\) in place of four. Subsequent steps preserve
+this surplus.
+
+We still need \(\lceil p/2\rceil+1\) dimensions. Use only the original
+\(s\) coordinates now. The rows \(\mathbf b^{\mathsf T}\!(I-C)^a\),
+\(0\le a\le v\), kill \(F_q^+\); the columns \(C^l\mathbf1\),
+\(0\le l\le q\), are killed by \(F_v^-\). Their pairing factors through
+\((F_v^-)^\perp/F_q^+\), of dimension
+\(s-\dim F_q^+-\dim F_v^-\). Add the following endpoint tests when
+available:
+
+* If the first row of \(A\) is zero, add the row \(\mathbf e_1^{\mathsf T}\).
+  It reads the forward constant term. Otherwise we are in DIRK and
+  \(2A^2\mathbf1-C^2\mathbf1\in F_2^+\) has first entry \(a_{11}^2\ne0\),
+  paying one dimension before any counted step.
+* Only for odd \(p\), let \(t\) be the last nonzero weight. If
+  \(a_{tt}=0,\ c_t=1\), add the column \(\mathbf e_t\). Backward
+  vectors vanish after \(t\) and take value \(b_t h(0)\) at \(t\),
+  so this column is killed by \(F_v^-\). If the test is unavailable,
+  DIRK has \(F_2^-\ne0\): otherwise
+  \(A^{\mathsf T}\mathbf b-(I-C)\mathbf b=0\) and
+  \(2A^{\mathsf T}\!(I-C)\mathbf b-(I-C)^2\mathbf b=0\) give
+  \(a_{tt}=1-c_t\) and \((1-c_t)^2=0\) at \(t\).
+  In ERK the first identity alone would give \(c_t=1\), so a missing
+  test gives \(F_1^-\ne0\). Either pays one uncounted dimension.
+
+To count ranks when an endpoint test is missing, first consider the
+numerical moment matrix with all prescribed borders (only the first for
+even \(p\)). It has size \(\lceil p/2\rceil+1\). Its interior is
+\(\int_0^1(1-x)^a x^l\,dx\); the first-row test has entries
+\(\delta_{l0}\), the terminal column entries \(b_t\delta_{a0}\) (use any nonzero scalar for a missing terminal test),
+and their corner is zero. When both tests exist this is the actual
+corner, since the first and terminal clocks differ. Expand along the borders. After an invertible triangular
+change of polynomial basis the remaining \(q\)-square matrix is
+\[
+ \left(\int_0^1 x^{1+i+l}(1-x)^{p\bmod 2}\,dx\right)_{0\le i,l<q}.
+\]
+It is invertible by the [Beta determinant](../lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md#the-two-polynomial-calculations-behind-the-count)
+with parameters \(1,p\bmod 2,q\), costing exactly \(p!\).
+If a border is missing, the actual pairing is obtained by deleting
+that row or column from this numerical matrix, losing at most one
+rank per deletion. The unused initial defect ranks pay exactly these
+possible losses. This proves the bound.
+
+### Values and leading term
+
+These are the floors from this argument, **not** a table of minima
+or the maximum of all known bounds. Below order four use the tall
+condition for ERK and quadrature for DIRK.
+
+| Order | DIRK words | ERK words | ERK rooted |
+|---:|---:|---:|---:|
+| 1 | 1 | 1 | 1 |
+| 2 | 1 | 2 | 2 |
+| 3 | 2 | 3 | 3 |
+| 4 | 3 | 4 | 4 |
+| 5 | 4 | 6 | 6 |
+| 6 | 5 | 7 | 7 |
+| 7 | 7 | 9 | 9 |
+| 8 | 8 | 10 | 10 |
+| 9 | 10 | 12 | 12 |
+| 10 | 11 | 13 | 14 |
+| 11 | 13 | 15 | 16 |
+| 12 | 14 | 17 | 18 |
+| 13 | 16 | 20 | 21 |
+| 14 | 17 | 22 | 23 |
+| 15 | 19 | 25 | 26 |
+| 16 | 20 | 27 | 28 |
+| 17 | 22 | 30 | 31 |
+| 18 | 23 | 32 | 33 |
+| 19 | 25 | 35 | 36 |
+| 20 | 26 | 37 | 38 |
+| 30 | 42 | 62 | 63 |
+| 70 | 143 | 173 | 174 |
+| 256 | 984 | 1046 | 1047 |
+
+At \(p=256\), the DIRK layers yield \(430+425\) dimensions, the ERK
+layers \(461+456\), and the central count is 129 in both cases.
+
+The leading coefficient stays \(\sqrt2/6\), but is now a finite bound
+at **every** positive order. With \(\eta=0\) for DIRK and \(\eta=1\)
+for ERK, even word order implies
+\[
+ s\ \ge\ \frac{\sqrt2}{6}p^{3/2}+\frac{\eta p}{4}.
+\]
+For \(p\ge8\) put \(x=\sqrt{p/8}\), \(n=\lfloor x+\eta/4\rfloor\)
+and \(z=x-n\). Keep just \(k\le n\) and use the possibly larger
+degrees \(4k^2-2\eta k-(1-\eta)\le p/2\). Replacing the ceiling
+by \(p/2\) and subtracting the displayed target gives exactly
+\[
+ 1+n\bigl(5/3+(8-4\eta)z-8z^2\bigr)
+   +(4-2\eta)z^2-\tfrac{16}{3}z^3 .
+\]
+On \(0\le z\le1\) for DIRK the parenthesis is at least \(5/3\)
+and the final two terms at least \(-4/3\). On
+\(-1/4\le z\le3/4\) for ERK these bounds are \(1/6\) and \(-9/8\).
+Both suffice since \(n\ge1\). Orders one through seven follow from
+the table. The discarded terms cost only \(O(\sqrt p)\) in the
+formula: the special second degree changes a bounded amount, and at
+most one additional threshold can occur within \(O(\sqrt p)\) of
+\(p/2\).
+
+## Earlier one-sided bound, verified in Lean
+
 The [zero-stage bound](DIRK-ZERO-STAGE-ANCHOR.md) needs only the order
 conditions for the bushy, tall, palm, and caterpillar trees. In
 particular, a lower triangular Runge–Kutta tableau of order at least

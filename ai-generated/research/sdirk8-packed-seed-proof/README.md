@@ -63,9 +63,7 @@ checks the factors with indices $k=1,4,7$ using the same generated
 coefficient data and the same packed product theorem. The three small
 audits verify one square and then two products at bases $2^{1536}$,
 $2^{3072}$, and $2^{4608}$, respectively. Their conclusions verify
-both the integer equality and the strict coefficient bound. Nothing
-here checks the complementary factors, the full determinant or
-inverse, or the order of the tableau.
+both the integer equality and the strict coefficient bound.
 
 The four files compiled warning-free and passed kernel replay on Lean
 4.34.1 and 4.36.0. The [center-A receipt](CENTER-A-REPLAY.json) records
@@ -80,22 +78,41 @@ the existing IntegerGuard module.
 From the same shell, after building those providers with the chosen pin:
 
 ```bash
-(
+replay_center () (
+    CENTER=$1
     set -eu
     (cd "$PACKET" && sha256sum -c SHA256SUMS)
     cd "$WORK"
     export LEAN_PATH="$WORK/lib${LEAN_PATH:+:$LEAN_PATH}"
     for MODULE in \
-        RKCert/ReviewedNative/SDIRK8CenterAProduct \
-        AuditSDIRK8CenterASquare AuditSDIRK8CenterAPair AuditSDIRK8CenterATriple
+        "RKCert/ReviewedNative/SDIRK8Center${CENTER}Product" \
+        "AuditSDIRK8Center${CENTER}Square" "AuditSDIRK8Center${CENTER}Pair" \
+        "AuditSDIRK8Center${CENTER}Triple"
     do
         timeout 90s lean -M 2048 -j1 -DwarningAsError=true --root="$WORK/src" \
             -o "$WORK/lib/$MODULE.olean" "$WORK/src/$MODULE.lean"
         timeout 90s leanchecker --verbose "${MODULE//\//.}"
     done
 )
+replay_center A
 ```
 
 The recorded runs also monitored resident memory and free space; these
 limits are in the receipt. No generated coefficient file or build
 output is checked into this packet.
+
+## The three m-centered factors
+
+The [m-centered readout](src/RKCert/ReviewedNative/SDIRK8CenterMProduct.lean)
+reuses the a-centered provider's fixed clock squares and its packed
+product readout, with the same generated data. The three m-centered
+audits check the corresponding square, pair, and triple at the same
+bases. All four sources compiled warning-free and passed kernel
+replay on Lean 4.34.1 and 4.36.0; see the
+[center-M receipt](CENTER-M-REPLAY.json).
+
+After building the a-centered provider with the chosen pin, run
+`replay_center M` in the same shell. The m-centered modules
+do not import the a-centered audits. These are separate factor
+checks, not a verification of the full determinant, its inverse,
+or the tableau's order.

@@ -1,0 +1,76 @@
+{
+  "checks": {
+    "guard_tactic": "decide +kernel",
+    "kernel": "leanchecker --verbose",
+    "lean": "-M 2048 -j1 -DwarningAsError=true",
+    "observed_resource_limits": {
+      "added_disk_bytes": 150000000,
+      "compiler_jobs": 1,
+      "compiler_mem_MiB": 2048,
+      "min_free_bytes_both_mounts": 1073741824,
+      "pidfd_watched_RSS_GiB": 1.55,
+      "seconds_per_action": 90
+    },
+    "same_pin_kernel_log_sha256": {
+      "AuditSDIRK8CenterMPair": "b2fe2dc1342e00db53bac5130639c03d844b7dfef090ebe811017cf05aac5725",
+      "AuditSDIRK8CenterMSquare": "0201a94971816517bdbee79602ced7564ca187532066b012843a2974f3ca2917",
+      "AuditSDIRK8CenterMTriple": "d45f94156a2032ee51cc1ed0bb555ca15a1f146aa41da84763ffe18239ab6866",
+      "RKCert.ReviewedNative.SDIRK8CenterMProduct": "06dcb7bbe490687f1cdbd3cb34b675998878f0b2e6dcf88fd40aca76d268c6ef"
+    },
+    "strict_compiler_logs_empty": true
+  },
+  "closure": {
+    "direct_external": 10,
+    "first_party": 15,
+    "fresh": 4,
+    "fresh_targets": [
+      "RKCert.ReviewedNative.SDIRK8CenterMProduct",
+      "AuditSDIRK8CenterMSquare",
+      "AuditSDIRK8CenterMPair",
+      "AuditSDIRK8CenterMTriple"
+    ],
+    "reuse_rule": "Use the first ten providers in the center-A receipt's topological order plus SDIRK8CenterAProduct, not the three center-A audits. The exact toolchain and package revisions are the same.",
+    "reused_provider_packet_path": "src/RKCert/ReviewedNative/SDIRK8CenterAProduct.lean",
+    "reused_provider_sha256": "9b3331ab66f39d038e4f042809d4de79e6be8c81d0bd4d440ea90b0481d435da",
+    "same_pin_dependency_receipt": "CENTER-A-REPLAY.json",
+    "same_pin_dependency_receipt_sha256": "50455a120fd6887e44216b46e4f79487b5964118af673fd9a2dfc4f8d17f96fe",
+    "same_pin_reuses": 11
+  },
+  "not_checked": [
+    "separate glue module",
+    "joint determinant or inverse",
+    "actual row sums",
+    "selected root",
+    "word or ordinary rooted order",
+    "Lean 4.37 RC"
+  ],
+  "original_dual_receipt_sha256": "7f6cf12036299012111cfd8e9650d51bc14e0ffc0636e68cba3a51f8ac28daca",
+  "pins": {
+    "4.34.1": {
+      "longest_compile_or_kernel_seconds": 3.036,
+      "original_manifest_sha256": "fc77ff89ca9bfb81aec572fa676e587b48cf9ca9fe61e20caad35ef888caeda7",
+      "original_receipt_sha256": "f5061e2a034a862b950e69fb3492a02cb096a5f133e1aff59a1ea3fcf335ad4d",
+      "peak_observed_rss_kib": 1470964,
+      "reread_artifact_ledger_sha256": "74d5a7c016cc2cf5f4a63437b01d4d8e26075df65f1851d449f847a63c2ed202",
+      "status": "PASS"
+    },
+    "4.36.0": {
+      "longest_compile_or_kernel_seconds": 7.88,
+      "original_manifest_sha256": "c5fa6430a98cd80a3fa31f71f9e0ad2b5af8872430e8ec2c24f6460089ad0a53",
+      "original_receipt_sha256": "f3a197c2cbe4f955d15aaa2b4a891a55209dfd1972ab0f42258c16e1b4317370",
+      "peak_observed_rss_kib": 1563220,
+      "reread_artifact_ledger_sha256": "1ef918211aa4cac9e07c4a1bf62022ec6691fdf655c047c57a1a159f490c1943",
+      "status": "PASS"
+    }
+  },
+  "scope": "m-centered reflected-head subgroup at k=1,4,7: one square and two packed products and the conditional readout. No scalar cancellation, selected root, or determinant claim.",
+  "source_base": "2093c5bf160cabecc4d8885bb6a6d8ea88c5e169",
+  "source_bytes_identical_on_both_pins": true,
+  "sources": {
+    "src/AuditSDIRK8CenterMPair.lean": "d937d4f0ccb966a197c67bd5850b17ec65fdddf3b1b3dd75859ad31c063ee657",
+    "src/AuditSDIRK8CenterMSquare.lean": "2b1e9d3eb73b115619fa72678aec81d235d2bef1f0bddc4095767c0a70613fb7",
+    "src/AuditSDIRK8CenterMTriple.lean": "7e066e045e7688a93fd2f0e25c66b0e48a6751c1fdee18db0735f96c8e4a499c",
+    "src/RKCert/ReviewedNative/SDIRK8CenterMProduct.lean": "5e6f44c7b1caff7faf27f037ad03ee774e5ba223f58c867f59d0acf423237a98"
+  },
+  "status": "PASS"
+}

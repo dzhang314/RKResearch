@@ -2,7 +2,15 @@
 
 Fix the stage matrix of a six-stage order-five or seven-stage order-six explicit method. **No purely parallel terminal extension can raise the order by one**, even if every output weight is changed and the new stages have arbitrary clocks. Some six-stage prefixes require at least three new stages even when sequential coupling is allowed. These are fixed-prefix results, not unconditional stage lower bounds.
 
-For six-stage rational heads the [alias-free bound](#consolidated-rational-bound) shows that nine total stages suffice. The [endpoint construction](#breaking-the-polynomial-ambiguity-with-one-exact-endpoint) gives upper bounds of nine over \(\mathbb R\) and ten over \(\mathbb Q\) for aliased heads. The rational minimum is nine in the [clean-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock) and all [rank-five aliased heads](#rational-continuations-for-rank-five-aliased-heads). See the [clock-count roadmap](#four-and-inexact-five-clocks-at-a-full-rank-aliased-head) for additional full-rank cases. All these constructions keep the old stage rows fixed.
+**Every rational six-stage explicit order-five prefix extends to order
+at least six in at most nine total stages with rational coefficients.**
+If it has an alias through order four, nine is the minimum and the
+extension has exact order six. The original stage rows are retained;
+the output weights may change. The [alias-free bound](#consolidated-rational-bound)
+and the [aliased classification](#four-and-inexact-five-clocks-at-a-full-rank-aliased-head)
+give the two constructions. The [endpoint construction](#breaking-the-polynomial-ambiguity-with-one-exact-endpoint)
+still gives a single short proof with one additional stage over
+\(\mathbb Q\), and applies to prefixes of arbitrary width.
 
 First use the span and null tests to decide whether a [square-zero suffix](#exactly-which-fifth-order-prefixes-admit-two-parallel-layers) is possible. Then ask when it can be built with [only two physical rows](#two-physical-rows-can-suffice-an-eight-stage-extension-of-the-same-head). The [alias-free](#a-signed-moment-criterion-for-three-appended-rows) and [aliased](#a-signed-moment-criterion-for-an-aliased-head) signed-moment criteria distinguish two different constructions of three rational rows. For a full-rank aliased head, the [affine test](#an-affine-test-for-three-added-rows-at-an-aliased-head) reduces the search to a signed three-node quadrature.
 
@@ -923,11 +931,26 @@ For completeness, **two physical rows** would have to use two distinct fresh clo
 
 ### Consolidated rational bound
 
-Every rational six-stage explicit order-five head with full alias-free \(E_3\) has a rational continuation of order at least six in at most nine total stages. In the independent-\(C\mathbf g\) branch there are four, five, or six distinct clocks, covered by the constructions above and the prior precision-five cases. In the proportional branch \(C\mathbf g=a\mathbf g\), some nonzero clock has zero defect: otherwise all clocks lie in \(\{0,1,a\}\), already ruled out. The clean-support criterion applies. The head rows are retained throughout; the output weights may change. No assertion is made here for heads with a polynomial-model alias or with smaller \(E_3\).
+Every rational six-stage explicit order-five head without a model alias
+has full \(E_3\) and reaches order at least six in at most nine stages.
+Indeed \(F_2\) contains the nonzero quadratic defect \(\mathbf g\), and a
+plateau \(F_2=F_3\) would be \(A,C\)-invariant and contain \(\mathbf c\)
+by the [invariant-space observation](#why-the-span-is-forced-if-the-parallel-extension-exists).
+This contradicts the ordinary output. Thus \(\dim F_3\ge2\). In the
+absence of an alias the four scalar polynomial directions give
+\(\dim E_3=4+\dim F_3\ge6\); in the aliased case the one-dimensional
+bound on aliases from [equation (1)](#a-prefix-null-test-that-forces-a-longer-sequential-suffix)
+gives \(\dim E_3\ge5\).
+
+For the alias-free construction, the independent-\(C\mathbf g\) branch
+has four, five, or six distinct clocks, covered by the constructions
+above. If \(C\mathbf g=a\mathbf g\), some nonzero clock has zero defect:
+otherwise all clocks lie in \(\{0,1,a\}\), already ruled out. The
+clean-support criterion applies.
 
 ### Breaking the polynomial ambiguity with one exact endpoint
 
-Every rational \(s\)-stage explicit order-five head has an explicit continuation of exact order six in **\(s+3\) stages over \(\mathbb Q(\sqrt5)\)** and **\(s+4\) stages over \(\mathbb Q\)**. The old stage rows remain fixed, and their output weights may be replaced. In particular every rational six-stage head reaches nine stages over the reals, even when its weight vectors through order four have a polynomial-model alias. The rational bound is ten in that case; the construction does not establish a rational nine-stage continuation for an aliased head.
+Every rational \(s\)-stage explicit order-five head has an explicit continuation of exact order six in **\(s+3\) stages over \(\mathbb Q(\sqrt5)\)** and **\(s+4\) stages over \(\mathbb Q\)**. The old stage rows remain fixed, and their output weights may be replaced. In particular every rational six-stage head reaches nine stages over the reals, even when its weight vectors through order four have a polynomial-model alias. This endpoint construction uses ten stages over the rationals for a six-stage prefix; the [separate classification](#four-and-inexact-five-clocks-at-a-full-rank-aliased-head) proves that nine suffice.
 
 Use the same polynomial model \(P_t(X)=|t|X^{|t|-1}/t!\). The [prefix-null test](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) shows that the model of any relation through order four with zero head vector is a multiple of \(R\) from (1).
 
@@ -1254,7 +1277,7 @@ This argument uses old quadrature exact through degree five. The next section tr
 
 ### Four and inexact five clocks at a full-rank aliased head
 
-For rational six-stage order-five heads with an alias and full \(E_3\), the minimum is nine in the [clean nonzero-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock). Without a clean nonzero clock, the result holds at **four** distinct old clocks and at **five** if the old rule [integrates degree five](#five-distinct-old-clocks-with-exact-degree-five-quadrature), the repeated clock is nonzero, or its two defects agree. At an [unequal repeated origin](#unequal-defects-at-the-repeated-origin), the cubic and dormant cases use the earlier constructions; the [two-value cubic split](#a-split-from-two-polynomial-values-in-the-quadratic-case) handles the active quadratic case. Thus all five-clock cases in this class have a rational nine-stage continuation. At **six** old clocks, if the old rule integrates degree five, the [conic iteration and the lower-degree cases](SPLITTING-SURFACE.md#rational-continuations-whenever-the-old-quadrature-integrates-degree-five) give a rational exact-order-six continuation in nine stages. Without degree-five precision, the [affine test](#an-affine-test-for-three-added-rows-at-an-aliased-head) still gives conditional results; a general nine-stage construction in that case is not proved. The [ordered splitting surface](SPLITTING-SURFACE.md) also rules out a dominant rational parametrization of one regular precision-five chart, not individual rational continuations. Fewer than four rational old clocks are impossible by the degree-four obstruction above. In the covered cases the [prefix-null test](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) already gives the lower bound of nine.
+For rational six-stage order-five heads with an alias and full \(E_3\), the minimum is nine in the [clean nonzero-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock). Without a clean nonzero clock, the result holds at **four** distinct old clocks and at **five** if the old rule [integrates degree five](#five-distinct-old-clocks-with-exact-degree-five-quadrature), the repeated clock is nonzero, or its two defects agree. At an [unequal repeated origin](#unequal-defects-at-the-repeated-origin), the cubic and dormant cases use the earlier constructions; the [two-value cubic split](#a-split-from-two-polynomial-values-in-the-quadratic-case) handles the active quadratic case. Thus all five-clock cases in this class have a rational nine-stage continuation. At **six** old clocks, if the old rule integrates degree five, the [conic iteration and the lower-degree cases](SPLITTING-SURFACE.md#rational-continuations-whenever-the-old-quadrature-integrates-degree-five) give a rational exact-order-six continuation in nine stages. Without degree-five precision, the [shared affine construction](SPLITTING-SURFACE.md#rational-continuations-without-degree-five-quadrature) gives the same minimum, possibly reusing old clocks. The [ordered splitting surface](SPLITTING-SURFACE.md) also rules out a dominant rational parametrization of one regular precision-five chart, not individual rational continuations. Fewer than four rational old clocks are impossible by the degree-four obstruction above. In the covered cases the [prefix-null test](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) already gives the lower bound of nine.
 
 #### Common weight correction
 
@@ -1388,4 +1411,4 @@ Indeed the correction at degree six is \([X]\Phi-R_0(S_o+S_n)\), and comparison 
 \[
                      -\frac{K}{g_2}\,\frac{\kappa^3-\kappa+1}{\kappa(\kappa+1)}\ne0,
 \]
-since the monic cubic in the numerator has no rational root. Excluding its finitely many additional zeros makes the seventh-order bush fail. Thus the continuation has exact order six over \(\mathbb Q\). The alias obstruction excludes two added rows, so nine is minimal for this fixed head. This closes the stated five-clock branch, not the outstanding six-distinct-clock cases. The [exact control](verify-two-point-origin-continuation.py) fixes an actual head with \(R_1=0\), reuses the existing physical row reconstruction, and checks all 17 old and 37 extended rooted equations. Its seventh-order bush fails.
+since the monic cubic in the numerator has no rational root. Excluding its finitely many additional zeros makes the seventh-order bush fail. Thus the continuation has exact order six over \(\mathbb Q\). The alias obstruction excludes two added rows, so nine is minimal for this fixed head. This closes the stated five-clock branch; the six-distinct-clock proof is in [the continuation note](SPLITTING-SURFACE.md). The [exact control](verify-two-point-origin-continuation.py) fixes an actual head with \(R_1=0\), reuses the existing physical row reconstruction, and checks all 17 old and 37 extended rooted equations. Its seventh-order bush fails.

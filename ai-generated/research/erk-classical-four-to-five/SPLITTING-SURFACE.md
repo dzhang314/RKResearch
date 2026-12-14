@@ -1,4 +1,11 @@
-# The regular precision-five splitting surface
+# Six distinct old clocks: rational order-six extensions
+
+The fixed-prefix minimum is nine for the full-rank aliased class over
+\(\mathbb Q\), whether or not the old quadrature integrates degree five.
+The regular case also has a stronger three-fresh-clock construction,
+despite the geometry of its ordered splitting surface.
+
+## The regular precision-five splitting surface
 
 Fix a full-rank aliased six-stage order-five head with six distinct old clocks, no clean nonzero clock, and old quadrature exact through degree five. Consider the regular continuation data with \(L(0)\ne0\) and three fresh clocks. Work in characteristic zero. Let \(P\) be monic on the five nonzero old clocks and \(G\) interpolate their defects in degree at most four. Write \(\alpha=[X^4]G,\ \beta=[X^3]G,\ \chi=[X^2]G\), and let \(S,E\) be the first two elementary symmetric sums of those five clocks. Assume \(R_1=\mathbf b_H^{\mathsf T}C^3\mathbf g\ne0\), \(\alpha\ne0\), and that \(\theta\) is not one of the five nonzero old clocks, where the old first defect numerator on the six old nodes is \(R_1 X(X-\theta)\).
 
@@ -101,17 +108,9 @@ Its coefficient of \(B\) is \(-\alpha\theta/\lambda_z\), or if \(\theta=0\) the 
 
 **When \(R_1=0\).** Then \(\lambda\ne0\), \(\alpha=0\), and \(\deg G=3\): otherwise \(\int X^jG=0\) for \(j=1,2,3\) by precision five, impossible by positivity of \(\int XG^2\). Take generic rational roots \(x,y,z\) with \(x+y+z=-\chi/\beta\). Then \(L=G-\beta Q\) is affine and \(\Phi=-\lambda X/\beta\) gives the common identity exactly. Avoiding old sites and collisions suffices.
 
-**When \(R_1\ne0,\ \alpha=0\).** The squared moment gives \(\beta=0\); the marked moments \(\int XG=\int X^2G=0\) give \(G=g_2(X^2-6X/5+3/10)\), \(g_2\ne0\). Set \(ab=3/10\), \(L=g_2(a+b-6/5)X\), \(\theta=-\lambda/R_1\). To obtain
-\[
- \Phi(G-L)+R_1X(X-\theta)Q=R_1P
-\]
-use the two-value formula in the [quadratic two-value split](SUFFIX-OBSTRUCTIONS.md#a-split-from-two-polynomial-values-in-the-quadratic-case) with \(U=P(a)/(a(a-\theta)),\ V=P(b)/(b(b-\theta))\). Division by \(G-L=g_2(X-a)(X-b)\) then gives \(\deg\Phi\le2\) since the leading terms cancel. At infinity with parameter \(a\), \(U\sim a^3,\ V=O(a^2)\). Writing \(\delta=a-b\), the three roots as in that formula are
-\[
- b+\frac{V(U+\delta^3)}{\delta^2(U+V)},\quad
- b+\frac{\delta(U+V)}{V-\delta^3},\quad
- b-\frac{\delta(V-\delta^3)}{U+\delta^3}.
-\]
-The last two are asymptotic to \(-a,a/2\), respectively. The first is bounded there and nonconstant: at \(a=\sqrt{3/10}=b\), \(U=V\ne0\) is finite since all old sites and \(\theta\) are rational, so the first root has a double pole. This only tests a rational-function identity. Thus generic rational choices give distinct fresh clocks and nonzero denominators. At each such clock \(x\), \(\Phi(x)(G-L)(x)=R_1 P(x)\ne0\), as needed.
+**When \(R_1\ne0,\ \alpha=0\).** The squared moment forces a quadratic
+profile. The [quadratic construction below](#quadratic-profiles)
+works without the degree-five precision assumption and applies here.
 
 The conic iteration replaces the earlier [sufficient pole test](https://github.com/dzhang314/RKResearch/blob/f0871efb059b7f9e3b51f03ef555a6d65a66d055/ai-generated/research/erk-classical-four-to-five/SPLITTING-SURFACE.md#from-a-boundary-conic-to-three-fresh-rational-clocks). It does not parametrize the whole splitting surface. This is a written proof, not a Lean certificate.
 
@@ -119,4 +118,72 @@ The conic iteration replaces the earlier [sufficient pole test](https://github.c
 \[
  D_s=-(1013600871\zeta^2-2071743642\zeta-265507153)/53144100,
 \]
-which is squarefree and coprime to \(\zeta p_3(h-3U_s)\). At \(\zeta_0=1/2\), choose \(d_0=h-U_s\); the horizontal line \(d=d_0\) gives the second base value \(\zeta=4293397/2780798\). Using that point and the tangent formulas above, the exact rational reconstruction checks the affine old weights, all six quadrature moments, three distinct fresh clocks, and nonzero new weights. Evaluation on the physical tableau passes all 17 head and 37 extended rooted conditions, and the seventh-order bush fails. The same head, not a new independently chosen fixture, therefore has a rational exact-order-six continuation in the regular all-fresh chart.
+which is squarefree and coprime to \(\zeta p_3(h-3U_s)\). At \(\zeta_0=1/2\), choose \(d_0=h-U_s\); the horizontal line \(d=d_0\) gives the second base value \(\zeta=4293397/2780798\). Using that point and the tangent formulas in the historical pole-test proof, the exact rational reconstruction checks the affine old weights, all six quadrature moments, three distinct fresh clocks, and nonzero new weights. Evaluation on the physical tableau passes all 17 head and 37 extended rooted conditions, and the seventh-order bush fails. The same head, not a new independently chosen fixture, therefore has a rational exact-order-six continuation in the regular all-fresh chart.
+
+## Rational continuations without degree-five quadrature
+
+**Theorem.** Let a rational six-stage explicit order-five head have an alias through order four, full numeric rank six through that order, six distinct clocks, and no clean nonzero clock. If \(R_0=\sum b_s s^5-1/6\ne0\), it admits infinitely many rational continuations of exact order six by three rows. These can reuse old clocks. The minimum is nine, and exactness follows from the [prefix-null test](SUFFIX-OBSTRUCTIONS.md#a-prefix-null-test-that-forces-a-longer-sequential-suffix), which would require ten stages at order seven. Use the [affine test](SUFFIX-OBSTRUCTIONS.md#an-affine-test-for-three-added-rows-at-an-aliased-head); the following argument need only make (AF1) and quadrature hold with three distinct nonzero-weight new sites.
+
+Use the same polynomials and old moment identities as above. Put \(m=(R_1X+\lambda)/R_0\) and \(r=R_1/R_0\).
+
+**One construction for cubic and quartic profiles.** Suppose \(\deg G\ge3\). For two numbers \(a,b\), set
+\[
+ H=(X-a)(X-b),\qquad D=\alpha(X+S-a-b)+\beta.
+\]
+The degree-six and degree-five coefficients of \(HG-DP\) cancel. We require its degree-four coefficient to equal \(r\).
+
+* For a cubic, \(R_1=0\) by the squared moment and \(m\) is a nonzero constant. The requirement is \(a+b=S+\chi/\beta\).
+* For a quartic, \(R_1\ne0\) by the same moment. Put \(\theta=-\lambda/R_1\), so \(\beta+\alpha S=\alpha\theta\), \(m=r(X-\theta)\), and \(D=\alpha(X+\theta-a-b)\). The requirement is
+\[
+       (a-\theta)(b-\theta)=\rho,\qquad
+       \rho=(r-\chi+\alpha E+\theta\beta)/\alpha .
+\]
+
+First take the cubic or a quartic with \(\rho\ne0\). Choose any nonzero old \(a\) with \(m(a)\ne0\); the requirement fixes \(b\) rationally, and \(m,D\) are nonzero at both \(a,b\). Put
+\[
+ J=\gcd(P,H),\quad k=\deg J,\quad F=P/J,\quad U=H/J.
+\]
+Recycle the roots of \(J\), so \(k=1\) or \(2\), including \(k=1\) if \(a=b\). Seek a monic \(q\) on \(3-k\) fresh clocks and affine \(L\) satisfying
+\[
+                       U(G-L)-DF=mq.                           \tag{I}
+\]
+Indeed \(UG-DF-mq\) already has degree at most \(3-k\) by the high coefficients just matched. For \(k=2\), \(U=1\): use any generic monic linear \(q\). For \(k=1\), \(U=X-b\): choose split monic quadratic \(q\) with
+\[
+                    q(b)=-D(b)F(b)/m(b)\ne0.
+\]
+The value is nonzero because \(P\) is squarefree and \(J\) has removed every common site. The two offsets from \(b\) can have any prescribed nonzero product, avoiding old clocks and collisions generically. In either case division by \(U\) gives an affine \(L\). Differences of admissible \(q\)'s are multiples \(\tau U\) with infinitely many rational \(\tau\); \(L\) then changes by \(-\tau m\). Thus one may avoid \(g_s=L(s)\) at every recycled clock.
+
+Correct the old totals on \(Nq\) by numerator \(\Phi=-R_0XU\) by the same barycentric identity, namely add \(\Phi(t)/(Nq)'(t)\) at each site, taking zero baseline at fresh clocks. Its degree is \(3-k\) with leading coefficient \(-R_0\), so the \(9-k\) nodes give signed degree-five quadrature. The origin is unchanged. At nonzero old sites the correction is \(-R_0U(s)/(P'(s)q(s))\), and \(b_sg_s=R_0m(s)/P'(s)\). Hence (I) gives (AF1) at every untouched old clock. At each recycled clock \(s\), give the old stage its (AF1) weight. The new stage receives
+\[
+ \frac{b_sg_s}{g_s-L(s)}
+   -\frac{R_0U(s)}{P'(s)q(s)}
+ =-\frac{R_0D(s)F(s)}{P'(s)q(s)(g_s-L(s))}\ne0.
+\]
+Fresh weights are nonzero because \(q,U\) have no common root. This proves the assertion in these cases.
+
+**The quartic with \(\rho=0\).** Put \(W=(X-\theta)G-\alpha P\), cubic with leading coefficient \(r\). In fact \(P(\theta)\ne0\): otherwise \(W/(X-\theta)\) is quadratic with leading coefficient \(r\) and agrees with \(g_s\) at every active nonzero site since the dirty site \(\theta\) would be dormant. For this quadratic \(V\), the old marked moments give \(\int_0^1 X^jV=0\) for \(j=1,2,3\), the last by \(R_1-rR_0=0\). This contradicts \(\int_0^1 XV^2>0\).
+
+Choose split monic cubic \(q\) with \(q(\theta)=W(\theta)/r\ne0\), again by a fixed product of offsets, and take \(L=(W-rq)/(X-\theta)\), affine by cancellation. This gives (I) with \(J=1,\ F=P,\ U=(X-\theta)^2,\ D=\alpha(X-\theta)\). The same correction works, now with all three clocks fresh.
+
+### Quadratic profiles
+
+This part also works with \(R_0=0\). If \(\deg G\le2\), the two marked equations \(\int_0^1 XG=\int_0^1 X^2G=0\) give \(G=g_2(X^2-6X/5+3/10)\), \(g_2\ne0\). Put \(K=R_1-R_0g_2=\int_0^1 X^3G=g_2/600\ne0\). Take free rational \(a\), \(b=3/(10a)\) and \(L=g_2(a+b-6/5)X\). Use the [two-value cubic split](SUFFIX-OBSTRUCTIONS.md#a-split-from-two-polynomial-values-in-the-quadratic-case) with
+\[
+ U=\frac{KP(a)}{a(R_1a+\lambda)},\qquad
+ V=\frac{KP(b)}{b(R_1b+\lambda)},\qquad \delta=a-b.
+\]
+For the resulting split monic cubic \(q\) with these values at \(a,b\), the identity
+\[
+                    \Phi(G-L)+X(R_1X+\lambda)q=KP
+\]
+defines polynomial \(\Phi\) by division by \(g_2(X-a)(X-b)\). It has degree at most three with cubic coefficient \(-R_0\), giving precisely the needed correction on \(Nq\). The identity pays (AF1) on nonzero old nodes, \(L(0)=0\) frees the origin, and \(\Phi\) is nonzero at any fresh root by the right-hand side.
+
+For clarity, the three clock functions are
+\[
+ b+\frac{V(U+\delta^3)}{\delta^2(U+V)},\qquad
+ b+\frac{\delta(U+V)}{V-\delta^3},\qquad
+ b-\frac{\delta(V-\delta^3)}{U+\delta^3}.
+\]
+As \(a\to\infty\), \(V=O(a^2)\). The first is bounded and nonconstant: when \(a=b=\sqrt{3/10}\), \(U=V\) is finite nonzero since the old clocks and any root of \(R_1X+\lambda\) are rational, so the first expression has a double pole there. If \(R_1\ne0\), \(U\sim\kappa a^3,\ \kappa=K/R_1\ne0\). The last two have leading terms \(-\kappa a,a/(\kappa+1)\), distinct over \(\mathbb Q\), unless \(\kappa=-1\) when the last has pole order at least two. The denominator \(U+\delta^3\) is not identically zero by evaluation at \(a=b\). If \(R_1=0\), \(U\sim(K/\lambda)a^4,\ V=O(a)\); the first tends to zero, the second grows quadratically, and the third tends to \(\lambda/K\ne0\). This third function is nonconstant, taking distinct values at \(a=b=\pm\sqrt{3/10}\). These specializations check identities only. Generic rational choices avoid all denominators, old sites and collisions.
+
+The [exact checker](verify-six-clock-splitting-surface.py) also constructs a head with old clocks \((0,1/4,1/3,1/2,33/40,1)\) and \(R_0=-43/28800\). It recycles \(1/4\) and appends two fresh clocks, checks all 37 rooted equations, and finds a nonzero seventh-order bush defect. The general proof is written, not formalized in Lean.

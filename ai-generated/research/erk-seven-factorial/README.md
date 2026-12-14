@@ -37,7 +37,32 @@ Here is a way to reduce the two nontrivial remaining scalar equations before sel
  \gamma=\frac{\int_0^1 x(1-x)(x-\rho)P(x)\,dx}
                {\int_0^1(1-x)(x-\rho)P(x)\,dx}.
 \]
-In fact with \(\alpha=1/2,\beta=1/4\) these give \(\rho=5/7,\gamma=2\). Among the choices of remaining distinct rational sites, \(\delta=1/3,\epsilon=2/7\) leave only the permitted primes in every coefficient. The reconstruction has \(a_{65}=-448\). The reported tableau is certified against *all* rooted equations, so correctness does not depend on completeness of the simplifying ansatz.
+In fact with \(\alpha=1/2,\beta=1/4\) these give \(\rho=5/7,\gamma=2\). Among the choices of remaining distinct rational sites, \(\delta=1/3,\epsilon=2/7\) leave only the permitted primes in every coefficient. The reconstruction has \(a_{65}=-448\).
+
+### From scalar identities to rooted order
+
+Use the [same defect-filtration criterion as order six](../erk-six-ring-minimum/SEVEN-STAGE-SYMBOLIC.md).
+The clock moments are exact through degree six. For the higher grades, use
+\begin{equation}
+ F_4\coloneqq\operatorname{ann}(\mathbf b^{\mathsf T},\mathbf b^{\mathsf T}\!C,
+           \mathbf b^{\mathsf T}\!C^2,D),\qquad
+ F_5\coloneqq\operatorname{ann}(\mathbf b^{\mathsf T},\mathbf b^{\mathsf T}\!C),\qquad
+ F_6\coloneqq\ker(\mathbf b^{\mathsf T}).
+\end{equation}
+Here \(\operatorname{ann}\) denotes the common kernel of the listed rows.
+The first four spaces are as at order six, now with
+\(\mathbf x=A\mathbf e_2=\mathbf e_3/3\).
+The cleared primitive defects are \(j\mathbf d_j\) in the notation of
+the linked proof. The first three are zero, \(-\mathbf e_2/36\),
+and \(-\mathbf e_2/216-\mathbf x/36\).
+The zeros at stages 2 and 3 in the rows \(\mathbf b^{\mathsf T},D,E\),
+together with \(DA\mathbf e_3=0\), give the advance into \(F_4\).
+The reverse row identities give the later advances and the remaining
+primitive inclusions. In particular, \(D(4\mathbf d_4)=4/140-1/35=0\).
+The products with a grade-two input stay on stage 2. The grade-three
+square is supported on stages 2 and 3, so it lies in \(F_6\).
+This proves all rooted conditions through order seven over
+\(\mathbb Z[1/210]\), without using the completeness of the ansatz.
 
 ## Verification
 

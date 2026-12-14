@@ -58,4 +58,42 @@ With stage 10 equal to stage 5 plus \(\boldsymbol\delta^{\mathsf T}\), the compa
 \]
 The values \(y_8=-1,\ y_9=2/7\) meet that condition exactly, with no new denominator prime. The first five rows use the simple rank-two lower-defect prefix with \(c_3=f/2,\ c_4=c_5=f\), stage 5 exact through size five. The sixth through ninth rows then solve a linear system: their first three forward primitive moments, the specified reverse rows, and the paid next checks on the head defect and the cubic power. Exact \(\boldsymbol J_0=\boldsymbol0\) fixes the terminal row.
 
-The optional **seven_site_head.py** performs that rational linear solve and checks actual rooted order; with its one free parameter set to zero, the first output in candidate-family.json is the frozen witness. It uses SymPy and the neighboring rational generator's checker. The authoritative certificate is the independent literal replay and reviewed Lean verification, not a numerical search or the simplification ansatz.
+### From scalar identities to rooted order
+
+The [same criterion](../erk-seven-factorial/README.md#from-scalar-identities-to-rooted-order)
+uses the same first four spaces, now with
+\(\mathbf x=A\mathbf e_2=\mathbf e_3/4-\mathbf e_4\).
+The symmetric quadrature is exact on \(1,X(1-X),[X(1-X)]^2,[X(1-X)]^3\),
+hence through degree seven. Use
+\begin{equation}
+\begin{aligned}
+ F_4&\coloneqq\operatorname{ann}(\mathbf b^{\mathsf T},\mathbf b^{\mathsf T}\!C,
+ \mathbf b^{\mathsf T}\!C^2,\mathbf b^{\mathsf T}\!C^3,\boldsymbol r^{\mathsf T},\boldsymbol\delta^{\mathsf T}),\\
+ F_5&\coloneqq\operatorname{ann}(\mathbf b^{\mathsf T},\mathbf b^{\mathsf T}\!C,
+ \mathbf b^{\mathsf T}\!C^2,\boldsymbol r^{\mathsf T}),\\
+ F_6&\coloneqq\operatorname{ann}(\mathbf b^{\mathsf T},\mathbf b^{\mathsf T}\!C),\qquad
+ F_7\coloneqq\ker(\mathbf b^{\mathsf T}).
+\end{aligned}
+\end{equation}
+For \(k=0,1,2\), the stated reverse equations put
+\(\mathbf b^{\mathsf T}\!C^k A-\mathbf b^{\mathsf T}(I-C^{k+1})/(k+1)\)
+in \(0,\langle\boldsymbol r^{\mathsf T}\rangle,\langle\boldsymbol r^{\mathsf T},
+\boldsymbol\delta^{\mathsf T}\rangle\), respectively. These give the later
+advances since \(\boldsymbol r^{\mathsf T}\!C=\boldsymbol r^{\mathsf T}/2\)
+and \(\boldsymbol r^{\mathsf T}\!A=\boldsymbol\delta^{\mathsf T}\).
+The first three cleared primitive defects are zero, \(-\mathbf e_2/64\),
+and \(-\mathbf e_2/512-\mathbf x/64\).
+For \(A\mathbf x\) and \(4\mathbf d_4\) in \(F_4\), the four additional
+evaluations are \(\mathbf b^{\mathsf T}\!C^3 A\mathbf x=0\),
+\(\boldsymbol\delta^{\mathsf T}\!A\mathbf x=0\),
+\(\mathbf b^{\mathsf T}\!C^3 A C^3\mathbf1=1/32\), and
+\(\boldsymbol\delta^{\mathsf T}\!A C^3\mathbf1=0\).
+For the remaining primitive defects, use the reverse equations,
+quadrature, and the zero moments of \(\boldsymbol\delta^{\mathsf T}\).
+Products with \(F_2\) stay on stage 2.
+Products from \(F_3,F_3\) or \(F_3,F_4\) stay on stages 2, 3, and 4,
+where the output weight is zero, giving \(F_6\) and \(F_7\), respectively.
+
+The optional **seven_site_head.py** reproduces the rational solve; zero
+for its free parameter gives the frozen tableau in **tableau.json**.
+The independent arithmetic and Lean replays above are unchanged.

@@ -125,3 +125,79 @@ For the first, evaluate the quartic clock moment by reducing
 $t^4$ modulo the polynomial with roots at the four nodes of
 $\mathbf u^{\mathsf T}$. The second is half the first by (4).
 Both are units.
+
+## One rank argument for orders five and seven
+
+The linear word conditions through odd order \\(2m+1\\), for
+\\(m\\ge2\\), require at least \\(3m\\) explicit stages. Thus six and
+nine are the lower bounds at orders five and seven. The same
+proof counts \\(m+1\\) clock columns, \\(m-1\\) defect directions at
+each end, and one extra dimension from a reverse row or the
+last live coordinate. The tall word makes \\((2m+1)!\\) a unit,
+so over a nonzero commutative ring we may count ranks in a
+maximal residue field.
+
+The forward defect and the two reverse rows are
+\\begin{equation}
+ \\begin{aligned}
+ \\mathbf q&\\coloneqq 2AC\\mathbf1-C^2\\mathbf1,\\\\
+ \\mathbf r_1^{\\mathsf T}&\\coloneqq\\mathbf b^{\\mathsf T}(A-(I-C)),\\\\
+ \\mathbf r_2^{\\mathsf T}&\\coloneqq
+      2\\mathbf b^{\\mathsf T}\\!(I-C)A-\\mathbf b^{\\mathsf T}\\!(I-C)^2.
+ \\end{aligned}
+\\end{equation}
+Start the forward space at zero and the backward space at
+\\(\\operatorname{span}(\\mathbf r_1^{\\mathsf T})\\). At each step
+adjoin the \\(A,C\\) advances and \\(\\mathbf q\\) in the forward
+space, and the right \\(A,I-C\\) advances and \\(\\mathbf r_2^{\\mathsf T}\\)
+in the backward space. Stop after \\(m-1\\) steps.
+In the word model \\(C\\) multiplies by \\(x\\) and \\(A\\) integrates
+from zero, so \\(\\mathbf q\\) has scalar model zero.
+The two reverse rows have zero scalar pairings by integration by
+parts with weights \\(1\\) and \\(1-x\\). Each space uses words of
+length at most \\(m\\). Thus the backward space annihilates the
+forward space and all clock columns through degree \\(m\\);
+likewise \\(\\mathbf b^{\\mathsf T}\\!C^i\\) annihilates the forward
+space for \\(0\\le i\\le m\\). All these pairings cost at most
+\\(2m+1\\).
+
+**Both ends gain rank.** If a space invariant under a strictly
+triangular \\(N\\) and diagonal \\(H\\) contains \\((2N-H)H\\mathbf v\\),
+then it contains \\(H\\mathbf v\\). Indeed \\(H(H-2N)\\) is invertible
+on the coordinate subspace where \\(H\\) is nonzero. It preserves
+the intersection of that subspace with the invariant space, so
+its inverse preserves the intersection too. A forward stall
+would therefore put \\(C\\mathbf1\\) in the forward space, against
+its ordinary read \\(1/2\\). Apply the same argument to the
+transposed backward space: a stall would put
+\\(\\mathbf b^{\\mathsf T}\\!(I-C)\\) there, again with read \\(1/2\\).
+Each end gains at least \\(m-1\\) dimensions.
+
+**The last dimension.** The literal first coordinate separates
+the constant clock column from the positive powers and forward
+defects. If \\(\\mathbf r_1^{\\mathsf T}=0\\), let \\(t\\) be the
+last index with \\(b_t\\ne0\\). Strictness gives \\(c_t=1\\); all
+backward rows then vanish at \\(t\\), so we may also adjoin
+\\(\\mathbf e_t\\) to the columns. In either case, probing a relation
+among these columns modulo the forward space with
+\\(\\mathbf b^{\\mathsf T}\\!C^i\\), \\(i=0,\\ldots,m\\), gives
+\\(\\sum_{j=1}^m a_j/(i+j+1)\\) constant. Clearing denominators
+after subtracting the constant gives a polynomial of degree at
+most \\(m\\) with \\(m+1\\) roots. Evaluating it at the denominator
+roots gives every \\(a_j=0\\). In the endpoint case the constant
+is the coefficient of \\(\\mathbf e_t\\) times \\(b_t\\ne0\\).
+The annihilating rows and columns therefore use at least
+\\((m+1)+(m-1)+(m-1)+1=3m\\) dimensions.
+
+This is the same reverse mechanism as the five-stage proof:
+\\(\\mathbf b^{\\mathsf T}\\! A(I-C)-2\\mathbf b^{\\mathsf T}A^2
+=-\\mathbf r_2^{\\mathsf T}+\\mathbf r_1^{\\mathsf T}(I-C)
+ -2\\mathbf r_1^{\\mathsf T}\\!A\\).
+Order seven buys one more rank step at each end. No nonlinear
+test or positivity assumption enters this exact argument.
+See the
+[Lean rank budget](../lean/RKCert/ReviewedNative/Chronological/WordRankBudget.lean)
+and the [nine-stage witness](../research/erk-seven-factorial/README.md).
+The real near-order estimate on \\(\\delta M^2\\) is different:
+it uses positivity of the limiting moment matrix and a square
+moment after the leading stages collapse.

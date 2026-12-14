@@ -78,22 +78,25 @@ the existing IntegerGuard module.
 From the same shell, after building those providers with the chosen pin:
 
 ```bash
-replay_center () (
-    CENTER=$1
+replay_modules () (
     set -eu
     (cd "$PACKET" && sha256sum -c SHA256SUMS)
     cd "$WORK"
     export LEAN_PATH="$WORK/lib${LEAN_PATH:+:$LEAN_PATH}"
-    for MODULE in \
-        "RKCert/ReviewedNative/SDIRK8Center${CENTER}Product" \
-        "AuditSDIRK8Center${CENTER}Square" "AuditSDIRK8Center${CENTER}Pair" \
-        "AuditSDIRK8Center${CENTER}Triple"
+    for MODULE
     do
         timeout 90s lean -M 2048 -j1 -DwarningAsError=true --root="$WORK/src" \
             -o "$WORK/lib/$MODULE.olean" "$WORK/src/$MODULE.lean"
         timeout 90s leanchecker --verbose "${MODULE//\//.}"
     done
 )
+replay_center () {
+    local CENTER=$1
+    replay_modules \
+        "RKCert/ReviewedNative/SDIRK8Center${CENTER}Product" \
+        "AuditSDIRK8Center${CENTER}Square" "AuditSDIRK8Center${CENTER}Pair" \
+        "AuditSDIRK8Center${CENTER}Triple"
+}
 replay_center A
 ```
 
@@ -116,3 +119,16 @@ After building the a-centered provider with the chosen pin, run
 do not import the a-centered audits. These are separate factor
 checks, not a verification of the full determinant, its inverse,
 or the tableau's order.
+
+## Joining the centered factors symbolically
+
+The [symbolic join](src/AuditSDIRK8CenterJoin.lean) combines the six
+checked factors with the difference of the two centered squares.
+It assumes a root of the selector polynomial and the three scaled
+clock equalities. There is no new packed arithmetic, normalized
+joint residue, or claim about the full determinant or its inverse.
+
+After replaying both sets with the same pin, run
+`replay_modules AuditSDIRK8CenterJoin`. The one-file join compiled
+warning-free and passed kernel replay on both Lean versions. See
+the [join receipt](CENTER-JOIN-REPLAY.json).

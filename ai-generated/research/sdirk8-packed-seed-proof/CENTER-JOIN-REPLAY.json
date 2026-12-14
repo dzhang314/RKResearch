@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "compile_logs_empty": true,
+    "kernel": "leanchecker --verbose",
+    "resource_caps": {
+      "disk_growth_bytes": 150000000,
+      "lean_jobs": 1,
+      "lean_memory_MiB": 2048,
+      "minimum_free_each_mount_bytes": 1073741824,
+      "rss_watchdog_GiB": 1.55,
+      "wall_seconds_per_compile_or_kernel": 90
+    },
+    "same_kernel_log_sha256": "cff7adfef5e39dc32a5dbbcf6a280359aa296c3dfcf32595828fd96230b4cb5a",
+    "strict_lean": "-M 2048 -j1 -DwarningAsError=true"
+  },
+  "closure": {
+    "direct_externals": 10,
+    "first_party": 19,
+    "fresh": 1,
+    "reuse": "Same-pin union of the A and M exact artifact closures; identical overlapping providers. No added external imports.",
+    "same_pin_dependency_receipts": {
+      "CENTER-A-REPLAY.json": "50455a120fd6887e44216b46e4f79487b5964118af673fd9a2dfc4f8d17f96fe",
+      "CENTER-M-REPLAY.json": "169254169e1f22e15a26c0f2f1cc429cb9f9892c07ac4c79e8de58965512516a"
+    },
+    "same_pin_reuses": 18,
+    "six_audit_source_sha256": {
+      "AuditSDIRK8CenterAPair": "86f20633bed3d6c09ebfc150d4c368275b5595b25ec9390e7e13de01342f2b7d",
+      "AuditSDIRK8CenterASquare": "55b9d023135bb95b157f73682cfa4d9781c435f8037cf7c6db14392ed8dfa4f8",
+      "AuditSDIRK8CenterATriple": "dfed23508145e35a701a6ec4319ccb96d2d0319d871e5346a93bc613019b9eb3",
+      "AuditSDIRK8CenterMPair": "d937d4f0ccb966a197c67bd5850b17ec65fdddf3b1b3dd75859ad31c063ee657",
+      "AuditSDIRK8CenterMSquare": "2b1e9d3eb73b115619fa72678aec81d235d2bef1f0bddc4095767c0a70613fb7",
+      "AuditSDIRK8CenterMTriple": "7e066e045e7688a93fd2f0e25c66b0e48a6751c1fdee18db0735f96c8e4a499c"
+    }
+  },
+  "declaration": "RKResearch.Certified.SDIRK8ACWordWitness.CenteredHeadJoin.joined_subgroup_on_actual_clocks",
+  "not_checked": [
+    "normalized joined residue",
+    "fixed-head prefactor",
+    "full determinant",
+    "inverse",
+    "actual root selection",
+    "word or full rooted order",
+    "Lean 4.37 RC"
+  ],
+  "original_dual_receipt_sha256": "614b9f715b8bfb70203f9737bae5e82e995d1979b0637dcbed8375f6d09ed947",
+  "pins": {
+    "4.34.1": {
+      "artifact_ledger_sha256": "432b81f027471abc4de6e8348257bc6945670082034c531d0294cd055bc45293",
+      "compile_seconds": 2.14,
+      "kernel_seconds": 2.65,
+      "manifest_sha256": "f8dcb6e52904959d5df0e0fab2dc2bdea445e29ff5b9182c715f93fdecacabaf",
+      "peak_rss_kib": 1423132,
+      "receipt_sha256": "a7318c31fc0be3a77256243e7717681d2bff05e115246f1005dec36f771a8f40",
+      "status": "PASS"
+    },
+    "4.36.0": {
+      "artifact_ledger_sha256": "6d2f2083cc4d8f552253e37d8d0ff633254a95e18819a530a585779b7e7c8568",
+      "compile_seconds": 2.359,
+      "kernel_seconds": 2.608,
+      "manifest_sha256": "51804e55c9a2e74b895e62bb2d73826972c1e16e3bb374d135f79de6a75482bc",
+      "peak_rss_kib": 1538100,
+      "receipt_sha256": "11d8ef39f61eb940ebc6bc1df8d2de2f0d0db1b2e391b518f632832ac32ead17",
+      "status": "PASS"
+    }
+  },
+  "scope": "Symbolic scalar product of the two checked centered subgroups and the difference of their squares at any root, assuming the three scaled clock equalities.",
+  "source_base": "6c1eaba33f9f403d9c6c5048e1d42b69640104de",
+  "source_bytes_identical_on_both_pins": true,
+  "source_path": "src/AuditSDIRK8CenterJoin.lean",
+  "source_sha256": "2b9fdac1f0d357a61ece5b5abb38d98589e4a56d5ec452425aa05b5d81715089",
+  "status": "PASS"
+}

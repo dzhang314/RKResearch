@@ -3,6 +3,7 @@ module
 public import RKCert.ReviewedNative.ERK8PaidNodalGain
 public import RKCert.ReviewedNative.GradedProducts
 public import RKCert.ReviewedNative.WeightedClockBand
+public import RKCert.ReviewedNative.ClockBlockDetection
 import Lean.Elab.Tactic.Omega
 
 @[expose] public section
@@ -170,6 +171,74 @@ theorem rank_bounds (ho : HasOrder p A b) (strict : ∀ i j, i ≤ j → A i j =
     have nullity := T.finrank_range_add_finrank_ker
     rw [dimD] at nullity
     omega
+
+/-- A grade-g head whose entire clock band fits by grade h+1 cannot
+exhaust that grade when h≥3. Saturation would make the whole grade
+clock-invariant, forcing two incoming directions rather than just one. -/
+theorem sites_lt_rank_of_paid_band (ho : HasOrder p A b)
+    (strict : ∀ i j, i ≤ j → A i j = 0) (wh : w ∈ zeroSpace A g)
+    (depth : 3 ≤ h) (pay : h+2 ≤ p)
+    (fits : g + (weightedSites (nodes A) w).card ≤ h+2) :
+    (weightedSites (nodes A) w).card < finrank K (zeroSpace A (h+1)) := by
+  let c := nodes A
+  let m := (weightedSites c w).card
+  change g + m ≤ h+2 at fits
+  change m < _
+  have band (j k : ℕ) (paid : k ≤ p) (budget : k = 0 ∨ g+k ≤ j+1) :
+      weightedBand c w k ≤ zeroSpace A j := by
+    intro x hx
+    obtain ⟨P,hP,rfl⟩ := mem_weightedBand.mp hx
+    by_cases z : P = 0
+    · rw [z,map_zero]
+      exact (zeroSpace A j).zero_mem
+    have deg := (natDegree_lt_iff_degree_lt z).mpr hP
+    have eq : weightedEval c w P = w * evalNodes A P := by
+      funext i
+      simp [weightedEval_apply,c,mul_comm]
+    rw [eq]
+    exact zeroSpace_mono A (by omega : g+P.natDegree ≤ j)
+      (zeroSpace_mul_treeSpace ho (n:=P.natDegree) (by omega) wh
+        (evalNodes_mem_treeSpace A P le_rfl))
+  have prev : m-1 ≤ finrank K (zeroSpace A h) := by
+    rw [← weightedBand_rank c w (m-1) (Nat.sub_le m 1)]
+    exact Submodule.finrank_mono (band h (m-1) (by omega) (by omega))
+  by_contra! small
+  have full : (weightedEval c w).range = zeroSpace A (h+1) := by
+    rw [← weightedBand_eq_range c w m le_rfl]
+    refine Submodule.eq_of_le_of_finrank_le (band (h+1) m (by omega) (Or.inr fits)) ?_
+    rw [weightedBand_rank c w m le_rfl]
+    exact small
+  have mask : MaskInvariant c (zeroSpace A (h+1)) := by
+    rw [← full]
+    exact clock_mask_invariant (fun _ hx => weighted_range_clock c w hx)
+  have causal : StrictlyCausal (mat A) := by
+    intro i x y pre
+    have z := causal_mat strict i (x-y) (fun k hk => sub_eq_zero.mpr (pre k hk))
+    simpa only [map_sub,Pi.sub_apply,sub_eq_zero] using z
+  have gain : finrank K (zeroSpace A h) + 2 ≤ finrank K (zeroSpace A (h+1)) := by
+    apply ERK8PaidField.incoming_nodal_gain_paid c 1 (zeroSpace A h) (zeroSpace A (h+1))
+      (mat A) causal mask (zeroSpace_mono A (Nat.le_succ h))
+      (fun _ hx => mat_zeroSpace ho h (by omega) hx) 2
+      (fun n pos le => (ho.natCast_isUnit (n:=n) pos (by omega)).ne_zero)
+    · exact paid_failed_clock_blocks (j:=h+1) ho pay le_rfl mask (by omega)
+    · intro P hp
+      have ev (Q : K[X]) : weightedEval c 1 Q = evalNodes A Q := by
+        ext i
+        simp [c]
+      rw [ev,ev]
+      exact ERK8PaidField.primitive_defect_paid (q:=h) ho P (by omega) (by omega)
+  omega
+
+/-- Exactly three distinct quadratic-dirty abscissae force a fourth
+grade-four defect at any strict explicit width, over any order-five field. -/
+theorem gradeFour_rank_ge_four_of_three_dirty (ho : HasOrder p A b) (pay : 5 ≤ p)
+    (strict : ∀ i j, i ≤ j → A i j = 0)
+    (dirty : (weightedSites (nodes A) (monomialStageDefect A 1)).card = 3) :
+    4 ≤ finrank K (zeroSpace A 4) := by
+  have cost := sites_lt_rank_of_paid_band (h:=3) ho strict (monomialStageDefect_mem A 1)
+    (by decide) pay (by rw [dirty])
+  rw [dirty] at cost
+  exact cost
 
 end
 end RKResearch.Certified.Graded.CleanDirty

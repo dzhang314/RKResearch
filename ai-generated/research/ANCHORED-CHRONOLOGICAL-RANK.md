@@ -319,4 +319,6 @@ therefore has \\(\dim F_4\ge4\\), over every field admitting the
 stated order. This excludes a rank case at every width, not a whole
 stage count. The shared [Lean rank lemma](../lean/RKCert/ReviewedNative/CleanDirtyHermiteRank.lean)
 checks on 4.34.1 and 4.36.0 with the primitive membership supplied as an input.
-The paid clean-clock consequence above is still a written proof.
+The same module now also checks the three-dirty-abscissa consequence,
+using the paid incoming Hermite bound on the saturated clock band.
+The general clean-clock estimate above is stated as a written argument.

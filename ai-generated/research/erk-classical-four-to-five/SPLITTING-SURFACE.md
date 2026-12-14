@@ -54,45 +54,66 @@ with output weights
 ~~~
 Run `python -B verify-six-clock-splitting-surface.py` in this directory (SymPy). This checks the example, not the general geometric proof.
 
-### From a boundary conic to three fresh rational clocks
+## Rational continuations whenever the old quadrature integrates degree five
 
-Use the preceding regular precision-five chart, with scaled root sum \(h\) and product \(p_3=(\zeta-\theta)P(\zeta)\). This chart need not be unirational, but one boundary curve can produce rational points in its interior.
+**Theorem.** Let a rational six-stage explicit order-five head have an alias through order four, full numeric rank six through that order, six distinct clocks, and no clean nonzero clock. If its old quadrature integrates degree five, it has infinitely many rational order-six continuations by three rows with three distinct fresh clocks. The minimum is nine, and their order is exactly six. In the regular chart \(R_1\alpha\ne0\) one may in addition require \(L(0)\ne0\). Neither \(R_1\ne0\) nor squarefreeness of \((X-\theta)P(X)\) is a hypothesis of the theorem.
 
-Fix an old nonzero clock \(s\) and introduce
+The [prefix-null test](SUFFIX-OBSTRUCTIONS.md#a-prefix-null-test-that-forces-a-longer-sequential-suffix) gives the lower bound \(s\ge q+3\) for an order-\(q\) extension, so it supplies both minimality and failure at order seven. It remains to construct the affine weights.
+
+**Common identity.** Let \(P\) be monic on the five nonzero sites, \(N=XP\), and \(G=\alpha X^4+\beta X^3+\chi X^2+\cdots\) interpolate their defects. At each old clock \(s\), the first defect weight \(m_s=b_s g_s\) satisfies \(m_sN'(s)=s(R_1s+\lambda)\) by its three zero moments and the zero origin defect, where \(R_1=\sum b_s s^3g_s\). These two coefficients cannot both vanish, since otherwise the only active clock could be zero. The squared-defect moment gives
 \[
- U_s\coloneqq(\zeta-\theta)(\zeta-s),\qquad
- F_s\coloneqq P(\zeta)/(\zeta-s),\qquad
- D_s\coloneqq(h-U_s)^2-4F_s .
+  R_1(\beta+\alpha S)+\lambda\alpha=0,
 \]
-First fix one *formal* new clock to \(s\), without requiring that this be a physical continuation. The other two scaled roots then have sum \(h-U_s\) and product \(F_s\). The discriminant \(D_s\) has degree at most two: \(h-U_s\) has top coefficients \(2,s-S\), while \(F_s\) has top coefficients \(1,s-S\). At any other old nonzero clock \(F_s=0\), so the conic \(d^2=D_s(\zeta)\) has a rational point.
-
-At least one of the four other old clocks has \(D_s\ne0\), since \(D_s\) is a nonzero polynomial of degree at most two (otherwise the squarefree quartic \(F_s\) would be a square). The conic therefore has a smooth rational point. If reducible, the component through that point is a rational line; otherwise the conic is rational.
-
-Define the second quadratic
-\begin{equation}
-  E_s\coloneqq U_s(h-2U_s)-F_s .
-\end{equation}
-The degree-four and degree-three terms cancel, and \(E_s(s)=-F_s(s)\ne0\).
-
-**Sufficient guard.** Reduce \(D_s/E_s\) to lowest terms. If its numerator or denominator has a finite root away from the zeros of \(\zeta p_3\), the conic gives infinitely many genuine three-fresh rational continuations. This needs no simplicity assumption on that root. It does not parametrize the whole splitting surface.
-
-On the conic take \(u=U_s,\ v=(h-U_s+d)/2,\ w=(h-U_s-d)/2\). These are the scaled root coordinates of a Tate point \(x=-F_s,\ y=F_s v\). Double it by a tangent: put \(m=(3x^2-hy)/(2y+hx+p_3)\), \(n=y-mx\), and take
+where \(S,E\) are the first two elementary symmetric sums on \(P\). For split monic \(Q\) on three fresh distinct clocks, correct the old weights (extended by zero) by \(\Phi(t)/(NQ)'(t)\) at each of the nine sites. For \(\deg\Phi\le2\), quadrature through degree five is preserved. It suffices that
 \[
-        x_2=m^2+hm-2x,\qquad y_2=-(m+h)x_2-n-p_3 .
+ \Phi(G-L)+X(R_1X+\lambda)Q\equiv0\pmod P,\qquad \Phi(0)L(0)=0,
 \]
-The addition rule follows by substituting \(y=mx+n\) into the Tate equation and reflecting the third intersection. Recover all three scaled roots, not just the first, by
-\[
-       u_2=-p_3/x_2,\qquad v_2=y_2u_2/p_3,\qquad w_2=h-u_2-v_2.
-\]
-Thus a rational conic point gives three rational clocks after the inverse scaling. In terms of \(u=U_s\), the first scaled coordinate is
-\[
-                   u_2=\frac{uD_s}{E_s}.
-\]
-For instance, the tangent slope is \((3F_s-hv)/(v-w)\), and substitution gives this formula.
+with \(L\) affine and \(\Phi\) nonzero at the three new sites. Indeed these are exactly [(AF1)](SUFFIX-OBSTRUCTIONS.md#an-affine-test-for-three-added-rows-at-an-aliased-head) after clearing denominators and nonvanishing of the new weights. This checks even dormant old clocks without dividing by \(g_s-L(s)\).
 
-At a guarded root, \(u\) and \(p_3\) are nonzero. If \(u_2\) has a zero there, \(p_3/u_2\) gives a pole in the middle symmetric coefficient \(B_2=u_2(h-u_2)+p_3/u_2\). If \(u_2\) has a pole there, \(-u_2^2\) gives the pole instead, with no cancellation. If an old clock \(a\) were identically a root, that coefficient would instead be \(U_a(h-U_a)+p_3/U_a\), which is polynomial for an old nonzero \(a\) and has no finite pole except possibly at zero for \(a=0\). The pole also prevents the cubic discriminant from vanishing identically: its term \(-4B_2^3\) has strictly lowest order at that finite place. Thus all three new clocks are distinct and fresh outside finitely many conic parameters.
+**Regular branch.** Suppose \(R_1\alpha\ne0\), and put \(\theta=-\lambda/R_1\), \(\lambda_z=z-\theta\), \(c=R_1/(\alpha\lambda_z)\). Seek
+\[
+ R_1(X-\theta)Q+c(X-z)(G-L)=c\alpha P,\qquad \Phi=cX(X-z).
+\]
+For scaled roots \(u_i=\lambda_z(z-x_i)\) this is equivalent to
+\[
+ \sum u_i=h=(3z+\theta)\lambda_z+(\beta z-\chi+\alpha E)/\alpha,
+ \qquad \prod u_i=p=\lambda_z P(z).
+\]
+Indeed the top three coefficients agree by the squared moment and the sum; the product is evaluation at \(z\), so division by \(c(X-z)\) gives an affine \(L\). No step needs \(\theta\) off the old sites.
 
-The same pole rules out \(L(0)\equiv0\) when \(\theta\ne0\): the coefficient of \(B_2\) in the reconstructed \(L(0)\) is \(-\alpha\theta/(\zeta-\theta)\), nonzero and regular at the guarded root, while the rest is regular there. When \(\theta=0\), the earlier formula \(L(0)=G(0)+\alpha P(0)/\zeta\) applies. For generic conic parameters the nonzero old clocks are off \(\phi\)'s zero and satisfy the old affine weight identities without poles because \(Q\) has no old zeros. The old origin weight stays fixed. The three fresh weights are also nonzero: their correction numerator is \(X\phi\), and no fresh clock is zero or \(\zeta\). The signed quadrature and affine criterion then construct the three actual rows. The old simple-root guard is a special case: \(D_s=(h-3U_s)^2+4E_s\), so at an old guarded root of \(D_s\) the denominator is nonzero. Failure of the pole guard does not exclude a continuation.
+Choose a nonzero old \(a\ne\theta\) with \(h(a)\ne0\) (at least four candidates and \(h\) quadratic). For any nonzero old \(s\ne a,\theta\), set
+\[
+ U=\lambda_z(z-s),\qquad F=P(z)/(z-s),\qquad D=(h-U)^2-4F.
+\]
+At \(a\), the at least three values \(U(a)\) are distinct and nonzero. Choose \(s\) to avoid \(h(a),h(a)/2\). The degree of \(D\) is at most two because \(h-U=2z^2+(s-S)z+\cdots\) and \(F=z^4+(s-S)z^3+\cdots\). The conic \(d^2=D\) has a smooth rational point at \(z=a,d=h(a)-U(a)\ne0\). Its component there is rational with nonconstant \(z\), even if the conic splits. The triple \((U,(h-U+d)/2,(h-U-d)/2)\) satisfies the desired sum and product, and specializes to \((v,w,0)\) with \(v,w\ne0,\ v\ne w,\ v+w\ne0\).
+
+For any triple of distinct entries iterate
+\[
+ T_i=-\frac{u_i(u_j-u_k)^2}{(u_i-u_j)(u_i-u_k)}.
+\]
+The product is unchanged by cancellation of the squared Vandermonde and its sign. For the sum, the numerator is the value at \(u_i\) of \(-X(h-X)^2+4p\), with remainder of quadratic coefficient \(h\) modulo \(\prod(X-u_i)\). Lagrange interpolation gives \(\sum T_i=h\). At the chosen rational point this sends \((v,w,0)\) to \((-w^2/(v-w),v^2/(v-w),0)\), hence \(r=-v/w\) to \(r^{-2}\). Since \(r\in\mathbb Q^\times\setminus\{\pm1\}\), all iterates are defined and have distinct entries there. The absolute value of any nonzero prime valuation of \(r\) doubles at each iteration, so the ratios never repeat even modulo inversion. Thus infinitely many unordered triples occur over the conic function field, with infinitely many distinct middle symmetric coefficients \(B\).
+
+A prescribed old clock \(b\), including zero, can force at most one \(B\) since the monic cubic with sum \(h\), product \(p\) must then have root \(\lambda_z(z-b)\ne0\) as a function. Also
+\[
+ L(0)=G(0)+\alpha P(0)/z+\alpha\theta\lambda_z Q(0)/z.
+\]
+Its coefficient of \(B\) is \(-\alpha\theta/\lambda_z\), or if \(\theta=0\) the expression is a nonzero rational function of \(z\). Therefore among even the first eight iterates counting the initial triple, one avoids every old site and has \(L(0)\ne0\) generically. Exclude finitely many conic parameters for poles, collisions, zeros of \(\Phi\) on the new clocks (impossible generically since \(p\ne0\) and zero is old), or vanishing denominators. There remain infinitely many rational choices. A fixed \(Q\) permits only finitely many \(z\) since \((z-\theta)^2Q(z)=P(z)\) cannot be an identity with \(P\) squarefree.
+
+**When \(R_1=0\).** Then \(\lambda\ne0\), \(\alpha=0\), and \(\deg G=3\): otherwise \(\int X^jG=0\) for \(j=1,2,3\) by precision five, impossible by positivity of \(\int XG^2\). Take generic rational roots \(x,y,z\) with \(x+y+z=-\chi/\beta\). Then \(L=G-\beta Q\) is affine and \(\Phi=-\lambda X/\beta\) gives the common identity exactly. Avoiding old sites and collisions suffices.
+
+**When \(R_1\ne0,\ \alpha=0\).** The squared moment gives \(\beta=0\); the marked moments \(\int XG=\int X^2G=0\) give \(G=g_2(X^2-6X/5+3/10)\), \(g_2\ne0\). Set \(ab=3/10\), \(L=g_2(a+b-6/5)X\), \(\theta=-\lambda/R_1\). To obtain
+\[
+ \Phi(G-L)+R_1X(X-\theta)Q=R_1P
+\]
+use the two-value formula in the [quadratic two-value split](SUFFIX-OBSTRUCTIONS.md#a-split-from-two-polynomial-values-in-the-quadratic-case) with \(U=P(a)/(a(a-\theta)),\ V=P(b)/(b(b-\theta))\). Division by \(G-L=g_2(X-a)(X-b)\) then gives \(\deg\Phi\le2\) since the leading terms cancel. At infinity with parameter \(a\), \(U\sim a^3,\ V=O(a^2)\). Writing \(\delta=a-b\), the three roots as in that formula are
+\[
+ b+\frac{V(U+\delta^3)}{\delta^2(U+V)},\quad
+ b+\frac{\delta(U+V)}{V-\delta^3},\quad
+ b-\frac{\delta(V-\delta^3)}{U+\delta^3}.
+\]
+The last two are asymptotic to \(-a,a/2\), respectively. The first is bounded there and nonconstant: at \(a=\sqrt{3/10}=b\), \(U=V\ne0\) is finite since all old sites and \(\theta\) are rational, so the first root has a double pole. This only tests a rational-function identity. Thus generic rational choices give distinct fresh clocks and nonzero denominators. At each such clock \(x\), \(\Phi(x)(G-L)(x)=R_1 P(x)\ne0\), as needed.
+
+The conic iteration replaces the earlier [sufficient pole test](https://github.com/dzhang314/RKResearch/blob/f0871efb059b7f9e3b51f03ef555a6d65a66d055/ai-generated/research/erk-classical-four-to-five/SPLITTING-SURFACE.md#from-a-boundary-conic-to-three-fresh-rational-clocks). It does not parametrize the whole splitting surface. This is a written proof, not a Lean certificate.
 
 **Existing control.** In the six-distinct control of the splitting-surface calculation, take \(s=1/3\). Then
 \[

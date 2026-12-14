@@ -625,8 +625,9 @@ These restrictions do not settle the width-20 problem.
 Keep the saturated full-order hypotheses, including \(t=19\),
 \(\kappa=2\), and a **nonzero** quadratic defect. If \(i\) is the first
 zero diagonal, then \(i\ge6\). If its prefix has distinct clocks, then
-\(i\ge8\). The argument combines the position of the first kernel vector
-with the scalar profile \(Q_5\).
+\(i\ge9\). Through row seven the argument uses the first kernel
+vector and the scalar profile \(Q_5\); row eight uses the full weighted
+pairing.
 
 First, a chronological observation: if the first \(k\) clocks are
 distinct and all prior diagonals are nonzero, a row \(k\) on which
@@ -686,6 +687,92 @@ profile, but its read of \((AC^2\mathbf1)^{\odot3}\) in grade nine is 48.
 In particular the last row need not duplicate an earlier profile.
 This is a local counterexample to the profile-merging inference,
 not an order-14 tableau.
+
+### The eighth distinct clock
+
+The key step is to show that a left-kernel vector supported on eight
+distinct clocks cannot have the weighted scalar moments forced by the
+order conditions. Suppose the first zero diagonal is row eight, and
+take the same \(\boldsymbol\ell\) with \(\ell_8=1\). Saturation gives
+\(\dim E_8^P=16\) (the full dimension is 17 and the terminal coordinate
+vector belongs to \(E_8\)), so \(R_4\) is three-dimensional. The five rows
+\(\mathbf w^{\mathsf T}\!p(C)\), \(\deg p\le4\), annihilate \(F_8^P\)
+at order \(8+4+1+1=14\). They are independent modulo \(R_4\): pairing
+with \(p(C)\mathbf1\) gives \(\int_0^1(1-x)p(x)^2\,dx\), strictly positive
+for nonzero \(p\). Since \(\dim F_8^P=11\) in a 19-dimensional space,
+these rows together with \(R_4\) span its annihilator. Thus for some
+\(p\) of degree at most four,
+\[
+ \boldsymbol\ell^{\mathsf T}\!f(C)\mathbf1
+   =\int_0^1(1-x)p(x)f(x)\,dx\qquad(\deg f\le8).
+\]
+If \(p=0\), interpolation on the eight clocks would give
+\(\boldsymbol\ell=0\), contrary to \(\ell_8=1\).
+
+Let \(m\) be the number of nonzero entries of \(\boldsymbol\ell\) and
+\(a\) the first such position. If \(m\le2\), test on \(p\) times the
+square of the polynomial vanishing on its \(m\) support clocks. That
+test has degree at most eight and forces \(p=0\). Hence \(m\ge3\).
+The \(m\) clock moments on \(F_{9-m}\) show by Vandermonde that each
+support row is clean through grade \(9-m\). The chronological lemma
+and the nonzero diagonal at \(a<8\) give \(9-m\le a\); support counting
+gives the reverse inequality. Thus the support is exactly the suffix
+\(a,\ldots,8\), clean through grade \(a\). Work on the first eight
+rows from here on; lower triangularity preserves the grade operations.
+
+**If \(a\ge4\), two clean consecutive rows are incompatible.** Their
+taps into positions before \(a\) annihilate \(F_{a-1}\), which contains
+\(a-2\) independent columns there from \(L\mathcal P_{a-3}(C)\mathbf1\).
+Thus the taps are proportional; row \(a\) has nonzero taps, since
+otherwise its quadratic defect would be \(a_{aa}^2/2\). Also \(c_a\ne0\):
+exact scalar integration of degrees through \(a-1\) at clock zero
+would make row \(a\) zero, by interpolation on its \(a\) distinct clocks.
+Writing \(Jf(x)=\int_0^x f(u)\,du\), the two scalar integration identities
+and proportional taps give
+\[
+ Jf(c_{a+1})=\lambda Jf(c_a)+\mu f(c_a)+\delta f(c_{a+1})
+   \qquad(\deg f\le a-1).
+\]
+If \(c_{a+1}\ne0\), choose \(f=(x-c_a)(x-c_{a+1})q\), \(\deg q\le1\).
+The two primitive evaluations are independent: a primitive killed by
+both would have a zero at zero and double zeros at the two distinct
+nonzero clocks, impossible in degree at most four unless it vanishes.
+If \(c_{a+1}=0\), then \(f=x(x-c_a)\) gives \(\lambda=0\), and \(f=1,x\)
+give \(\mu=\delta=0\). This would make row \(a+1\le7\) zero.
+
+**If \(a\le3\), the defect trace is a monomial.** Put \(g=a+1\) and choose
+\(\mathbf h\in F_g\) with \(h_a\ne0\) by the chronological lemma.
+The moments through degree \(8-g=m-2\) make
+\(\boldsymbol\ell\odot\mathbf h\) a nonzero multiple of the barycentric
+weight vector on the support clocks. A vector in \(F_{g+1}\), divided
+entrywise by \(\mathbf h\) on that support, consequently has affine
+trace: its barycentric moments vanish through degree \(m-3\).
+Applying the same argument to \(\mathbf h^{\odot2}\in F_{2g}\) gives
+\(h_j=Q(c_j)\) on the support for a polynomial \(Q\) of degree at
+most \(g\). In both statements, the asserted polynomial traces are
+exactly the subspaces satisfying the indicated moments, by
+Vandermonde and dimension.
+
+On this eight-row crop, \(F_a\) is the space supported before \(a\):
+it vanishes on the suffix and \(L\mathcal P_{a-2}(C)\mathbf1\)
+spans the earlier coordinates (none when \(a=1\)). Therefore
+\(\mathbf h-Q(C)\mathbf1\in F_a\) and \(Q(C)\mathbf1\in F_g\).
+Both \(AQ(C)\mathbf1\) and the scalar primitive discrepancy
+\(AQ(C)\mathbf1-JQ(C)\mathbf1\) belong to \(F_{g+1}\).
+It follows that \(JQ\) agrees with \(Q\) times an affine polynomial
+on the support. Since \(g+1<m\), this is a polynomial identity.
+Writing \(JQ=(\alpha x+\beta)Q\) and differentiating shows that \(Q\)
+is a power of the linear factor up to scale; \(JQ(0)=0\) forces its
+root to be zero. The constant case is immediate.
+
+Finally \(p(C)\mathbf h\in F_{g+4}\subseteq F_8\), so its read is zero.
+On the support it agrees with \((pQ)(C)\mathbf1\). The weighted pairing
+makes this read \(\int_0^1(1-x)Q(x)p(x)^2\,dx\). The monomial \(Q\)
+has fixed nonzero sign on \((0,1)\), which forces \(p=0\). This finishes
+the distinct-clock case. The proof uses only the positive definiteness
+of rational moment matrices and works over ordered fields given the
+same saturated premises. It does not alter the repeated-clock bound
+or settle whether 20 real stages suffice.
 
 ## Which ODEs detect the conditions?
 

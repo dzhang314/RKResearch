@@ -6,6 +6,7 @@
 
 ## December 14: shared rank bounds and fixed-prefix order raising
 
+- A [signed-abscissa bound](research/canonical-rk-realization/FEW-SIGNED-CLOCKS.md) shows that attaining \(O(p^{3/2})\) stages requires negative coefficients at \(\Omega(p^{3/4}\sqrt{\log p})\) distinct abscissae. With \(A\) nonnegative, almost \(p/2\) distinct negative-weight abscissae are necessary. Both are written bounds over every ordered field.
 - At the real ERK12 19-stage endpoint, [at least three distinct abscissae outside 0 and 1 must satisfy the quadratic stage condition](research/erk12-nineteen-clean-clock-requirement/README.md), and at least four if the grade-four pure rank is three. The written proof uses the same clean-support rank test in both cases. The unrestricted real interval remains 19–20.
 - The [nonnegative tableau stage bound](research/canonical-rk-realization/NONNEGATIVE-STAGE-COMPLEXITY.md) matches the shared-clock construction: **\(\Theta(p^3\log p)\) stages** for ordinary ERK, DIRK, and strict SDIRK over every ordered field when all entries of \(A,b\) are nonnegative. The written lower bound needs no triangularity or SSP hypothesis; signed tableaux are outside its scope.
 - The [reflected Lean certificate](research/sdirk8-packed-seed-proof/WORD-ORDER-REPLAY.md) proves the real strict SDIRK affine-test minimum of **ten stages** at order eight on Lean 4.34.1 and 4.36.0. The witness fails affine order nine. Lean also proves its ordinary order is exactly four; the ordinary order-eight minimum remains **eleven**.

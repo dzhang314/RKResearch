@@ -17,10 +17,13 @@ field, if \(n\ge512\), every such tableau has at least
 \]
 stages. This large-order estimate does not determine low-order minima.
 
+For tableaux with some negative coefficients, see the
+[signed-abscissa extension](FEW-SIGNED-CLOCKS.md).
+
 ### Exact quadrature at reachable stages
 
 \(\mathbf{c}\coloneqq A\mathbf{1}\).
-Let \(S_k\) be the support of \(\mathbf{b}^	op \! A^k\).
+Let \(S_k\) be the support of \(\mathbf{b}^\top \! A^k\).
 Every positive coefficient from a row in \(S_k\) reaches a stage in
 \(S_{k+1}\). If \(i\in S_k\)
 and \(c_i>0\), the normalized donor rule at \(i\) uses nodes

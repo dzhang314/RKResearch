@@ -990,6 +990,121 @@ polynomial fit is assumed. This proves finiteness of the
 possible scored clock sets; it does not by itself exclude any
 tableau on those clocks.
 
+### A four-score obstruction even for quadratic advances
+
+**Rank argument.** Suppose both the reverse head and its clock mark have advances in the quadratic space. A quartic input minus an affine multiple of the head then has seven coefficients. Clearing the first three distinct scores and killing its quadratic discrepancy costs only six linear conditions. The surviving primitive gives a second equation on the four clocks.
+
+Precisely, work over a characteristic-zero field and use a strictly lower triangular \(T\) in reverse chronology with
+\[
+ T(vf)=vJf-zp_f,\qquad
+ p_f\in P_1\ (f\in P_3),\quad p_f\in P_2\ (f\in P_4),\qquad
+ T(zP_1)\subseteq zP_2,
+\]
+evaluating polynomials componentwise on the reflected clocks. A row is scored if its entry of \(v\) is nonzero. List distinct scores in order of their first scored occurrence, including zero if it occurs. No affine bound on \(Tz\) is needed. If the first four distinct scored clocks \(a,b,c,d\) are nonzero, then their **first three** satisfy
+\[
+ R(a,b,c)\coloneqq u v_2^2-12u^2w+27v_2 w=0 ,
+ \qquad
+ (u,v_2,w)\coloneqq(a+b+c,ab+bc+ca,abc).
+\]
+This necessary relation does not use the scalar pencil.
+
+Let \(abc\ne0\), allowing \(d=0\) temporarily. The first three have nonzero \(z\): use the derivative of \(Y\) times the squared hull of the preceding distinct labels. Normalize \(z\) so \(r_c=1\), with \(r_i=v_i/z_i\) at each first appearance. Put
+\[
+ G\coloneqq(Y-a)(Y-b),\quad H\coloneqq G(Y-c),\quad
+ L\coloneqq p_H,\quad Q\coloneqq p_{YH}.
+\]
+At \(i=a,b,c\) the affine polynomials \(p_G,p_{YG}\) take the values \(r_i JG(i),r_i J(YG)(i)\). These determine \(r_a,r_b\): the two-by-two matrix of primitive values at \(a,b\) is invertible by counting the roots \(0,a,a,b,b\) in degree four. Likewise interpolate \(L\) at \(a,b\) and \(Q\) at \(a,b,c\), with values \(r_i JH(i)\) and \(r_i J(YH)(i)\). The four-score determinant above gives
+\[
+ D\coloneqq L(d)J(YH)(d)-Q(d)JH(d)
+   =\frac{cd(d-a)(d-b)(d-c)}{120(a-b)^2}\,\Gamma=0,
+\]
+where \(\Gamma\) is the reduced quadratic in \(d\) above.
+
+**Controlling every earlier row.** Suppose \(R\ne0\). Then \(L,Q\) have no common zero. Otherwise \(Q\) would be an affine multiple of \(L\), since \(L\) is nonzero by double-root counting for \(JH\). But
+\[
+ \det\bigl(JH(i),\ iJH(i),\ J(YH)(i)\bigr)_{i=a,b,c}
+    =-\frac{(abc)^2(a-b)(a-c)(b-c)}{1440}R .
+\]
+Through the first occurrence of \(d\), both inputs for \(H,YH\) vanish on all strict predecessors. Coprimality thus forces \(z=0\) at every earlier unscored row and fixes \(r_i\) on each repetition. If \(d=0\), it gives \(z=0\) there as well.
+
+**The kernel equation.** Now take \(d\ne0\). On pairs \((f,\eta)\in P_4\times P_1\) impose \(r_i f(i)=\eta(i)\) for \(i=a,b,c\). The resulting four-dimensional space maps into \(zP_2\) by \((f,\eta)\mapsto T(vf-z\eta)-vJf\). A nonzero kernel pair clears every strict predecessor of \(d\); thus \(Jf\) vanishes at \(0,a,b,c,d\). Since \(f=0\) would force \(\eta=0\), normalize
+\[
+ V\coloneqq Jf=Y(Y-a)(Y-b)(Y-c)(Y-d).
+\]
+The values \(r_iV'(i)=\eta(i)\) at the three labels are affine. Therefore the following polynomial, linear in \(d\), vanishes:
+\[
+ \Lambda\coloneqq\frac{ab(a-b)}{c(a-c)(b-c)}
+ \left((c-b)r_a V'(a)+(a-c)r_b V'(b)-(a-b)V'(c)\right).
+\]
+Write \(U_0\coloneqq a^2-6ab+b^2\), \(\kappa\coloneqq U_0 c+2ab(a+b)\). Eliminating \(d\) gives
+\[
+ 0=\operatorname{Res}_d(\Lambda,\Gamma)
+    =2ab(a-b)^2(b-c)(c-a)\,\kappa R.
+\]
+So \(\kappa=0\), with \(U_0\ne0\) since \(a+b=0\) would give \(U_0=8a^2\). Substitute \(c=-2ab(a+b)/U_0\) and put \(D_0\coloneqq5a^2-22ab+5b^2\). Then
+\[
+ \Lambda=\frac{ab(a-b)^2D_0(d-c)}{U_0},
+ \qquad
+ R=\frac{a^2b^2(a-b)^2(a+b) D_0^2}{U_0^3}.
+\]
+Since \(d\ne c\), the first equality forces \(D_0=0\), contradicting \(R\ne0\). This proves the three-clock relation.
+
+### A fifth distinct nonzero score forces a Gauss–Radau rule
+
+If the first five distinct scores are all nonzero, the preceding obstruction fixes the first four **up to scale and the order of the first three**. The first three divided by the fourth are the three interior nodes of right Gauss–Radau quadrature on \([0,1]\).
+
+Indeed, \(R=0\) makes the three-by-three determinant above zero. Its first two columns are independent: \(JH\) cannot vanish at two of \(a,b,c\), by the double roots and the anchor. Thus \(J(YH)(i)=\ell(i)JH(i)\) there for an affine polynomial \(\ell(Y)=mY+n\). Hence \(Q=\ell L\) by interpolation, and
+\[
+                        J(YH)-\ell JH=\beta V
+\]
+for a nonzero scalar \(\beta\). In fact the left side vanishes at \(0,a,b,c\) and also at \(d\) by the two discrepancy equations there, even if \(L(d)=0\). An identity with zero right side would imply \(m=0\) by differentiating at the first three roots, impossible by degrees. Differentiating the displayed equality at \(a\) now also gives \(m\ne0\), since \(V'(a)\ne0\).
+
+Put \(u\coloneqq vH\). The two discrepancies give
+\[
+                   T(Yu)-\ell Tu=\beta vV .
+\]
+The differentiated identity and \(Tu=vJH-zL\) give
+\[
+                vV'+(m/\beta)zL=((Y-\ell)u-mTu)/\beta.
+\]
+The right side vanishes through the first appearance of \(c\), since \(u\) vanishes there. Advancing this input and subtracting \(vV\) gives a member of \(zP_2\) vanishing at the three nonzero head entries at \(a,b,c\), so it is identically zero. Subtract the preceding display for \(\beta vV\) and cancel \(m\) to obtain the exact commutator
+\[
+                         YTu-T(Yu)=T^2u .
+\]
+Through the first occurrence of the fifth distinct score, all strict donors of \(u\) are at clock \(d\). Hence \(T(Yu)=dTu\) on this prefix. At the fifth score \(vV\ne0\), so there must be a first nonzero entry of \(Tu\) on the prefix. At that entry \(T^2u\) is zero by strictness, forcing its clock to be \(d\). The first display then gives \(\ell(d)=d\). In particular this requires a second retained row at clock \(d\) before the fifth score, not necessarily a second scored occurrence.
+
+We now have
+\[
+           J((Y-d)H)=(Y-d)\bigl(m JH+\beta YH\bigr).
+\]
+Linear and leading terms give \(m+\beta=1\) and \(m/4+\beta=1/5\), so \(m=16/15,\ \beta=-1/15\). The other three coefficients give
+\[
+             H(dX)=\frac{d^3}{35}(35X^3-45X^2+15X-1).
+\]
+The cubic is orthogonal to \(P_2\) for \((1-X)\,dX\), as claimed.
+
+**The scalar pencil cannot contain these scores.** Now impose the scalar relation and literal-origin chronology above. If a primal unit is scored anywhere, the primal hull is \(X(X-1)D_5\). The five interior roots are preserved by reflection and reduce modulo 131 to \(21,41,66,91,111\). Even allowing reflected origin \(1\), all twenty triple values of \(R\) are nonzero. Their symmetric product is therefore nonzero over the rationals. By the four-score obstruction the unit must be among the first four distinct scores. For the first three positions use the [two affine tests](#the-scored-unit-parameter-is-excluded) for \(k\le2\); for the fourth the coprimality argument above gives \(z=0\) on the unit and all earlier raw rows, with fixed ratios at each earlier score. The suffix rank is then three by Vandermonde. In either case the exact suffix refund yields the forbidden marker.
+
+Otherwise at least six distinct reflected nonzero labels score. The first five precede the literal origin. Consequently the Radau cubic must divide
+\[
+                        J_6(1-dX)+\tau J_5(1-dX)
+\]
+for some \(d\ne0\). Reduce the two summands without \(\tau\) modulo \(35X^3-45X^2+15X-1\), and divide row \(j\) (the coefficient of \(X^j\)) by \(d^j\) for \(j=0,1,2\). The entries in column \(n\) have degree at most \(n-j\) in \(d\): reduction only lowers powers of \(X\). The two minors using row zero must vanish, but they have degrees 10 and 9 and are coprime modulo 17, with both degrees preserved. Their rational resultant is therefore nonzero.
+
+The [standalone replay](quadratic-advance.py), run as
+```
+python3 -B quadratic-advance.py
+```
+checks both minors on the sixteen nonzero residues modulo 17 using the coefficients of \(J_n(1-Y)\) scaled to constant term one, namely \((-1)^j\binom nj\binom{n+1+j}j\). No degree-330 product, root isolation or irreducibility check is required. It also checks the determinant factors over the rationals. If \(M\) is the determinant of the primitive matrix for \(G,YG\) at \(a,b\), then \((a-b)(a-c)^2(b-c)^2 M\) clears the interpolation denominators and has degree twelve. The cleared homogeneous identities have degree at most 23. After setting \(a=1\), the translated integer simplex of total degree 23 is unisolvent by finite differences. The resultant and exceptional substitutions similarly use a degree-fourteen grid.
+
+**Application to the numerical third space.** Suppose \(K=\operatorname{Ann}(E_8)\) is invariant of dimension three. Write \(H_4=\operatorname{Ann}(E_7)\). The two independent scalar discrepancies through degree three on the earliest reconstruction of \(K^\perp\) lie in \(H_4 S\) since \(KA\subset H_4\). Thus \(\dim H_4=5\): the upper bound follows from noninvariance of \(W=\operatorname{Ann}(E_6)\). By the four-plane obstruction \(H_4\) has no invariant fourth direction. The kernel of \(H_4\to W/H_4\) given by one clock mark has dimension four. Take \(s\) in that kernel outside \(K\). Then
+\[
+ H_4=K+sP_1,\qquad W=K+sP_2.
+\]
+Indeed \(s,sY\) are independent modulo \(K\), and \(sY^2\) leaves \(H_4\), by the same invariant-subspace obstruction. Thus \(z=sS\) has at least four distinct active labels, else \(zP_2\), hence \(W\), would be invariant. The assumed discrepancy inclusions follow by insertion on \(K^\perp\), using \(KA\subset H_4\) and \(H_4 A\subset W\).
+
+The kernel of \(r\mapsto rS\) is \(K\). Since compression respects clock fibres and \(WS=zP_2\) has no nonzero row on a single clock, every row of \(W\) supported on one clock belongs to \(K\). Thus \(E_6=W^\perp\) and \(K^\perp\) have identical images on each clock fibre. If \(BF_6\subset K\), this local equality and \(\dim E_7=14\) give the scalar relation and origin chronology above. The preceding proof gives either the forbidden unit marker or the Radau contradiction, so **\(BF_6\not\subset K\)**. This excludes four forward heads by the three genuine marks of \(Bw\) and localization of \(BU\). For three heads a true \(h\in F_3\setminus U\) would be a whole head by the marked degree bound; \(Bh\in\operatorname{Ann}(E_8)=K\), again giving the impossible inclusion. With the independent two- and five-head exits, only \(r=3,\ F_3=U,\ F_4=U+hP_1,\ Bh\notin K\) remains here. This is a written restriction, not an exclusion of all nineteen-stage tableaux.
+
 ### Exact reconstruction: 80 real parameter values
 
 Use \(T\coloneqq26\tau/7\), so the reflected numerator pencil is

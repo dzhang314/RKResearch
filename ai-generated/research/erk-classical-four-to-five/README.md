@@ -95,3 +95,6 @@ At \((x,y)=(1/4,7/10)\), take
 The [exact replay](verify-classical-four-to-five.py) enumerates all 17 rooted trees through order five independently and verifies the tall-six failure. The classical fourth-order output can still be used by padding its weights with zeros. The six-stage count is the known absolute minimum over the reals; this is a fixed-prefix attainment, not an improvement to that minimum or a claim about priority. The literal specializes to any nonzero ring with \(7!\) invertible.
 
 Over \(\mathbb F_7\), (1) says \((x-4)(y-4)=1\), where the only candidate \(x\) values are \(2,3,5,6\). Their required \(y\)'s are respectively \(0,3,5,1\), each forbidden. Thus there is no such six-stage lift over \(\mathbb F_7\), nor over \(\mathbb Z[1/30]\) by specialization. This does not rule out a six-stage order-five method over either domain with a different prefix. Over any coefficient field with \(5!\ne0\) and more than seven elements, for existence one need only avoid \(0,1/2,1,2/5,3/5\) and the at most two roots giving \(x=y\). Formula (1) then supplies \(y\) and all the required unit differences.
+
+The [suffix obstruction](SUFFIX-OBSTRUCTIONS.md) shows that preserving any of
+these six strict rows at order six requires at least three new stages.

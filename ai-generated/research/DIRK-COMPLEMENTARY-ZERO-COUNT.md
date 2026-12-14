@@ -86,22 +86,46 @@ The total including the middle is \(129+41+44+2898+264+220=3596\).
 \]
 The last move pairs starts \(i,j-2\); the others use a single filtration. Each move charges only the grades it removes, so induction gives \(R(i,j)\le f_q^+-f_i^++f_j^--f_{b_0}^-\). Thus \(s\ge v+2+R(2,v)\). This optimizes the displayed moves, not all possible word-order arguments. The [integer replay](replay_complementary_zero_count.py) gives 3,808 at \((p,Z)=(256,78)\), 2,711 at \((256,100)\) and 3,765 at \((255,78)\).
 
-**How many zero diagonal sites are necessary?** Set \(N=p-2\ge36\), \(D=(2N/3-Z)_+\) and \(x=\min(D,N/6)\). Assume \(D>0\) and take
+**How many zero diagonal sites are necessary?** Take \(H=\lfloor(p-2)/3\rfloor\ge4\), \(D=(2H+2-Z)_+\) and \(d=\min(D,\lfloor H/2\rfloor-2)\). Set \(a=\lfloor d/2\rfloor,\ b=\lfloor(d+4)/8\rfloor\). When \(d=0\) use only the ordinary bound. Otherwise pair these starts:
 \[
-    d=\lfloor 2N/3-x/2\rfloor,\qquad
-    h=2d-N,\,2d-N+2,\ldots\le N-d,\qquad \ell=d-h .
+ \begin{array}{ll}
+ (H,H),\\
+ (H-4i,H+2i),\ (H+2i,H-4i) & (1\le i\le a),\\
+ (H-4j+2,H-4j+2) & (1\le j\le b).
+ \end{array}
 \]
-The two starts lie in \([2d-N,N-d]\subseteq[2,v-2]\), since \(2d-N\ge N/6-2\) and \(N-d\le5N/12+1\). Both sets of increments are disjoint. By (3) each pair contributes at least \(d+2-Z\ge x/2\), and their number \(M=1+\lfloor(2N-3d)/2\rfloor\) lies between \(3x/4\) and \(3x/4+5/2\). Thus \(s\ge 3x^2/8\). If \(s=O(p^{3/2})\), the cap \(N/6\) eventually cannot be active, proving (1).
+All starts lie in \([2,v-2]\), since \(H-4a\ge H-2d\), \(4b-2\le d/2\) and \(H+2a\le H+d\le v-2\). Each side has distinct starts of the same parity, so its two-grade increments are disjoint. The pairs need not occur in a single grid path. In (3), the sum of the two starts and their maximum is at most \(3H\le p-2\). Thus the total credit is at least
+\[
+ \begin{aligned}
+ d+2\sum_{i=1}^a(d-2i)+\sum_{j=1}^b(d-8j+4)
+ &=\lceil d^2/2\rceil+bd-4b^2\\
+ &\ge 9d^2/16-1 ,
+ \end{aligned}
+\]
+since \(b\) is a nearest integer to \(d/8\). If \(s=O(p^{3/2})\) the cap on \(d\) eventually cannot be active. This proves (1).
 
 Retaining all chronological increments outside the paired ones gives
 \[
- s\ge B_{\rm word}(p)+3x^2/8-4M k_q ,
+ s\ge B_{\rm word}(p)+9d^2/16-1-4(1+2a+b)k_q ,
 \]
 where \(B_{\rm word}\) is the unconditional two-sided DIRK word floor. If \(Z=2p/3-\beta p^{3/4}+o(p^{3/4})\), \(\beta\ge0\), the last term is \(O(p^{5/4})\), so
 \[
-       \liminf s/p^{3/2}\ge 1/3+3\beta^2/8 .
+       \liminf s/p^{3/2}\ge 1/3+9\beta^2/16 .
 \]
-In particular \(s\le (C+o(1))p^{3/2}\) requires \((2p/3-Z)_+\le(\sqrt{8(C-1/3)/3}+o(1))p^{3/4}\), by (1) and taking convergent subsequences of the normalized deficit.
+In particular \(s\le(C+o(1))p^{3/2}\) requires
+\[
+ (2p/3-Z)_+\le\left(\tfrac43\sqrt{C-1/3}+o(1)\right)p^{3/4}
+\]
+by (1) and taking convergent subsequences of the normalized deficit.
+
+**Limit of the paired-credit calculation.** The coefficient \(9/16\) is sharp for the sum of disjoint pair credits alone in this transition, not necessarily for actual tableaux. Put \(H_*=(p-2)/3,\ D_*=(2H_*+2-Z)_+\), and
+\(\phi(t)=(\min(D_*/2+t,D_*-t))_+\). For offsets \(t=h-H_*, u=\ell-H_*\), (3) requires \(2t+u,t+2u\le0\). Thus
+\[
+ (h+\ell+2-Z)_+\le(D_*+t+u)_+\le\phi(t)+\phi(u).
+\]
+When both offsets are at most \(D_*/4\), add the two increasing branches; when \(t>D_*/4\), use \(u\le-2t\), and likewise with the roles exchanged. The offsets have spacing at least two on each side, so summing both sets of charges costs at most
+\(\int_{\mathbb R}\phi(t)\,dt+O(D_*+1)=9D_*^2/16+O(D_*+1)\).
+Indeed intervals of length two centered on the offsets are disjoint on each side, and \(\phi\) is 1-Lipschitz with support of length \(3D_*/2\) when \(D_*>0\).
 
 All moment tests here are formal over the field; the tall word forces \(p!\) invertible. For a nonzero commutative unital ring use one maximal residue field throughout the proof. A bound on the number of nonunit diagonal sites bounds the zero count there. Counting only literal ring zeros need not work. In (3), unlike (2), \(Z\) is **not** an arbitrary upper bound on \(\dim\ker K\): the proof uses the triangular ranks of the squares of its two principal blocks.
 

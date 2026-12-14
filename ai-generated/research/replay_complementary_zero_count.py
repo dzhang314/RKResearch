@@ -96,19 +96,26 @@ def grid(p, Z):
 
 
 def asymptotic(p, Z, ordinary):
-    """Check the finite paired interval behind the 2/3 asymptotic threshold."""
-    N, v = p-2, (p-1)//2
-    X = min(4*N-6*Z, N)  # 6x, so no floating-point rounding
-    if X <= 0:
+    """Integer replay of the schedule with 9/16 pair-credit coefficient."""
+    H, v = (p-2)//3, (p-1)//2
+    d = min(2*H+2-Z, H//2-2)
+    if d <= 0:
         return
-    d = (8*N-X)//12
-    lo, hi = 2*d-N, N-d
-    m = 1+(hi-lo)//2
-    assert 2 <= lo <= hi <= v-2
-    assert X <= 8*m <= X+20 and 12*(d+2-Z) >= X
-    parts = block(p, Z, lo, hi-2*(m-1), m)
-    assert parts[3]*96 >= X*X
-    assert 96*(sum(parts)-ordinary+4*m*k(p//2)) >= X*X
+    a, b = d//2, (d+4)//8
+    pairs = [(H, H)]
+    for i in range(1, a+1):
+        pairs.extend(((H-4*i, H+2*i), (H+2*i, H-4*i)))
+    pairs.extend((H-4*j+2, H-4*j+2) for j in range(1, b+1))
+    for starts in zip(*pairs):
+        assert len(set(starts)) == len(pairs)
+        assert all(2 <= h <= v-2 and (h-H) % 2 == 0 for h in starts)
+    assert all(h+l+max(h, l) <= p-2 for h, l in pairs)
+    low = sum(h+l+d-2*H for h, l in pairs)
+    assert low == (d*d+1)//2+b*d-4*b*b
+    assert 16*(low+1) >= 9*d*d
+    paired = sum(h+l+2-Z for h, l in pairs)
+    removed = sum(k(h+1)+k(h+2) for pair in pairs for h in pair)
+    assert ordinary-removed+paired >= ordinary-4*len(pairs)*k(p//2)+low
 
 
 def verify_support():
@@ -133,7 +140,7 @@ if __name__ == "__main__":
             assert losses(p, z) >= ordinary
             if p <= 54:
                 assert grid(p, z) >= max(merged, losses(p, z))
-            if p >= 38:
+            if p >= 14:
                 asymptotic(p, z, ordinary)
     assert [counts(p, p)[0] for p in range(4, 13)] == [3, 4, 5, 7, 8, 10, 11, 13, 14]
     assert counts(256, 78) == (1312, 3342, 3342)

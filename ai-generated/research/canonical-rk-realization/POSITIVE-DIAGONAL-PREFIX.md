@@ -165,6 +165,39 @@ has moments \(2,3,5,9\). Its own clocks fail the ordering test
 Dropping the extra paid bush would genuinely change the test
 if it were restricted to the original clocks.
 
+### Over a real closed field the smaller width always suffices
+
+Write \(S_0(X)=\prod_a(X-\alpha_a)\) and take
+\(S=S_0-TG_{m-1}\), \(T>0\). At each \(\alpha_i\),
+\(\beta_i\alpha_i G_{m-1}(\alpha_i)\) is a positive constant
+times \(1/S_0'(\alpha_i)\): the latter vector annihilates
+degrees below \(m-1\), and pairing with the monic
+\(G_{m-1}\) shows that the constant is its positive squared norm.
+The signs of \(S(\alpha_i)\) alternate and \(S(\alpha_m)<0\).
+Hence there is a root in every gap and one beyond \(\alpha_m\).
+These \(m\) roots exhaust the degree. The largest root \(\xi_m\)
+can be made larger than any fixed bound by taking \(T\) large;
+the coefficient of \(X^{m-1}\) shows their sum is
+\(\sum_a\alpha_a+T\), while all other roots are bounded.
+
+The candidate's origin weight is \(\sum_a\beta_a S(\alpha_a)/S(0)\):
+evaluate the polynomial \(S(X)/S(0)\) on both quadratures.
+This is nonnegative. Indeed shifted orthogonality against
+\((G_{m-1}(X)-G_{m-1}(0))/X\) gives
+\(G_{m-1}(0)\sum_a\beta_a G_{m-1}(\alpha_a)
+=\sum_a\beta_a G_{m-1}(\alpha_a)^2>0\);
+\(S(0)\) and \(G_{m-1}(0)\) have opposite signs.
+
+Order \(\xi_m\) first. The other nodes are at least \(\alpha_1\),
+and the shifted weight of \(\xi_m\) is at most \(s_2/\xi_m\).
+Therefore
+\[
+ U\ \ge\ \xi_m\alpha_1^{p-3}(s_1-s_2/\xi_m).
+\]
+For sufficiently large \(T\) this exceeds the fixed target
+\(D=s_{p-1}\). The lower width \(1+m(p-2)\) thus always suffices
+at order \(2m\) over a real closed field.
+
 The [exact replay](check_positive_diagonal_prefix.py) checks rational
 realizations on both sides of the ordering criterion, the boundary
 example, and the dynamic program against permutation enumeration.

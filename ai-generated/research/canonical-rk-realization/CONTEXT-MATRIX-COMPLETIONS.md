@@ -241,3 +241,67 @@ and it says nothing about additional diagonal, sign, or
 fixed-weight conditions. A nonzero common diagonal instead
 has the separate [height-equivalence result](COMMON-DIAGONAL-HEIGHT.md),
 not the vanishing rule used here.
+
+## Even a split nilpotent completion need not be causal
+
+Nilpotence is weaker than triangularity in the coordinates where
+stage multiplication is pointwise. The distinction persists for the
+order-\(p\) exact-flow profile with a genuine origin and even a
+column that no stage reads.
+
+**Theorem.** Let \(p\ge2\). Over a nonzero commutative ring with
+\(p!\) a unit, the exact-flow prefix through order \(p\) has a split
+\(p\)-coordinate realization with \(A^p=0\) and zero first row.
+Over a semilocal ring one can additionally make the final
+column zero. In either case the complete context rank is exactly
+\(p\). No less width is possible under a nilpotent unary operator:
+reduce modulo a maximal ideal and use the last nonzero tall moment
+for the anti-triangular minor as above.
+
+Take \(p\) nodes \(0,1,\ldots,p-1\) and let \(b\) integrate
+degree-\((p-1)\) polynomials in their evaluation basis. This uses
+only unit differences and the paid denominators. Let \(A\) act by
+polynomial integration followed by truncation modulo \(X^p\)
+in that basis. Its first row is zero and \(A^p=0\).
+Its paid stage profiles are precisely
+\(X^{|t|-1}/F_t\) at the nodes, where \(F_t=t!/|t|\):
+the degree does not reach the truncation in the paid recursion.
+Hence \(b\) reads \(1/t!\).
+
+For the stronger endpoint statement, order the nodes so the
+last node \(x_*\) has unit weight \(b_*\). In each residue field
+some nonzero node has nonzero weight since \(\sum_i b_i x_i=1/2\).
+Choose that node last and lift the ordered residue grids
+simultaneously by Chinese remainders, keeping the first node zero.
+All node differences and \(b_*\) are units. On the other \(p-1\)
+nodes use the same construction, truncating modulo \(X^{p-1}\)
+and calling its matrix \(A_0\). Set
+\[
+ A=\begin{pmatrix}A_0&0\\a^T&0\end{pmatrix},
+ \qquad
+ a^T X^j=\begin{cases}
+ x_*^{j+1}/(j+1),&0\le j<p-2,\\[2pt]
+ 1/(p(p-1)b_*),&j=p-2.
+ \end{cases}
+\]
+Here \(X^j\) denotes samples on the donor nodes, so the row
+exists by interpolation. The block gives both endpoint zeros
+and \(A^p=0\). Its stage profiles are still the exact monomials
+for every tree through order \(p-1\); this also holds for nonunary
+order-\(p\) trees, whose children have order at most \(p-2\).
+For an order-\(p\) unary tree \([u]\) the donor block gives zero
+and the last entry is \(1/(p(p-1)b_*F_u)\), whose readout is
+\(1/(p u!)\) as required.
+
+In both cases \(b^T A^{p-1}\mathbf1=1/p!\) and \(A^p=0\); the
+\(p\)-square reversed-column tall block has unit diagonal.
+The coordinatewise multiplication is already split. Nevertheless
+these matrices need not be strictly triangular after permutation. At
+order five the known real minimum of six explicit stages separates
+these two tests. The next tall condition has cleared residual \(-1\),
+so the realization has exact rooted order \(p\). At \(p=1\),
+\(A=0, b=1\) gives both endpoint zeros directly.
+
+The [exact replay](check_split_nilpotent.py) checks the rooted identities,
+nilpotence and endpoint zeros over rational and finite coefficient rings.
+These are written arguments, not new Lean certificates.

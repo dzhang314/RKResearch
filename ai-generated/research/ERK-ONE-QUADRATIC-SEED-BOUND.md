@@ -1,4 +1,8 @@
-# One quadratic tree suffices for the paid grade-five ERK bound
+# One quadratic tree suffices for the weighted ERK stage bound
+
+Linear word conditions and extensions of a single quadratic tree
+force $\lceil 3r/2\rceil$ stages for $r\ge11$. The preliminary
+argument also gives a fourteen-stage lower bound at order ten.
 
 The [paid grade-five bound](../lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md)
 needs far fewer than all rooted order conditions. Use the leaf and the
@@ -92,3 +96,148 @@ that prefix.
 
 This is a written reduction of the hypotheses. The existing native
 grade-five certificate uses separation of the full tree space.
+
+## The full weighted bound from words and one fork
+
+**Theorem.** Let $m\ge0$, $r\ge11$, and $(m+r)!\ne0$ in a field $K$.
+For a strictly lower triangular $A$, use the following abscissae and
+two starting pairs, with the indicated grades:
+$$
+ \mathbf c\coloneqq A\mathbf1,\qquad C\coloneqq\operatorname{diag}(\mathbf c).
+ \tag{4}
+$$
+$$
+ (\mathbf1,1)\quad[0],\qquad
+ ((A\mathbf c)^{\odot2},X^4/4)\quad[4].
+$$
+Apply any sequence of $(A,J)$ and $(C,X\cdot)$, where $J$ is formal
+integration from zero; each application costs one grade. If a row $\beta$
+satisfies $\beta v=\ell_m(P)$ for every resulting pair $(v,P)$ of grade
+at most $r-1$, where $\ell_m(X^i)=i!/(m+i+1)!$, its last nonzero
+physical index (counting from one) is at least $\lceil3r/2\rceil$.
+
+Thus **17 stages are necessary at order 11** even with only 1,024 word
+trees and 127 extensions of one fork, counting the fork itself. The
+fork has two size-two children. No other nonlinear generator is needed.
+For $m=0$ the lower bound transfers to every nonzero commutative unital
+ring with the indicated factorial-cleared equations: the tall word makes
+$r!$ a unit, and a maximal residue field preserves the equations and
+cannot increase the last nonzero position. This says nothing about
+attaining 17 stages over arbitrary rings.
+
+### Proof by the existing weighted detector
+
+Use the proof of the [odd bound](../lower-bounds/paid-beta/06-ODD-EXPLICIT-STAGE-BOUND.md)
+with the [weighted shifts](../lower-bounds/paid-beta/07-WEIGHTED-DETECTOR-STAGE-BOUND.md)
+and the [budget-five endpoint](../lower-bounds/paid-beta/08-ORDER-ELEVEN-THRESHOLD.md).
+Here are the precise substitutions. In particular, the earlier dense
+decoder for **all** trees is not a hypothesis.
+
+**One local rank input.** Write $E_j$ for the vector projection of the span of the indicated
+pairs through grade $j$, and $F_j$ for vectors paired with zero in that span.
+On **any literal prefix** on which $(0,P)$ through grade $d\ge5$ implies
+$P=0$, one has
+$$
+ \dim E_d=(d+1)+\dim F_d\ \ge\ 2d+1.                    \tag{5}
+$$
+Indeed the powers of $C$ give all scalar polynomials; the
+separated grade-five argument above
+gives $\dim F_5\ge5$. Its only nonword input is
+$$
+ (A\mathbf c-\mathbf c^{\odot2}/2)^{\odot2}
+     =(A\mathbf c)^{\odot2}-C^2A\mathbf c+C^4\mathbf1/4\in F_4.
+$$
+Here one uses the [written local proof](../lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md#why-a-separated-explicit-stage-algebra-has-dim-f_5ge5):
+its independent case needs only an order-five prefix output for the
+word floor of six; the dependent case ends by testing $ACw$ for
+$w=A(A\mathbf c-\mathbf c^{\odot2}/2)$, not by assuming any further defect product.
+Chronological restriction preserves the seed since it restricts $A\mathbf c$
+and commutes with pointwise squaring. The local argument needs no
+output row on the separated prefix. Thereafter growth is strict:
+a plateau would make $F_j$ invariant under $A,C$ and, modulo it,
+$\mathbf c=2C^\dagger A\mathbf c$, where the partial inverse of $C$ is a polynomial
+in $C$. Nilpotence puts $\mathbf c$ in $F_j$, violating separation.
+
+**Exact budget.** Set $r=2d+1$, $d\ge5$, truncate after the last read,
+and suppose $s\le3d+1$. All the following identities are on the
+restricted spaces:
+$$
+ AE_j+(I-C)E_j\subseteq E_{j+1},\qquad (A(I-C)-(I-C)A-A^2)E_j\subseteq F_{j+2},
+ \qquad
+ \beta A^a(I-C)^hA^b v=\frac{(m+a+h)!}{(m+a)!}\,\beta A^{a+b+h}v
+ \quad (v\in E_j,\ j+a+h+b\le2d).
+$$
+The commutator represents zero by $XJ-JX=J^2$; the scalar identity follows from
+$\ell_m J=\ell_{m+1}$ and $\ell_m((1-X)P)=(m+1)\ell_{m+1}(P)$.
+In particular, a word of length $k$ on the fork costs exactly $4+k$,
+so only $k\le2d-4$ is used.
+
+Apply the preliminary one-fork count above.
+It forces $s=3d+1$, $\dim E_d=2d+1$.
+Put $h_1=(m+1)\beta A-\beta(I-C)$, $h_2=(m+2)\beta(I-C)A-\beta(I-C)^2$,
+$\epsilon=[h_1\ne0]$. The flag $R_0=K h_1$,
+$R_{n+1}=R_n+R_n A+R_n(I-C)+K h_2$ annihilates $E_j$ for
+$j+n+2\le2d+1$ and has dimension at least $n+\epsilon$ in this range.
+At clock $c_s=1$, $e_s$ is killed by all these rows and is outside
+$E_d$ by the endpoint Gram, so this clock is possible only if
+$\epsilon=0$; conversely $h_1=0$ forces $c_s=1$.
+Set $H_j=E_j+K e_s$ in that case, otherwise $H_j=E_j$. The extra
+coordinate contributes nothing to any positive word in $A$ and $I-C$.
+Consequently $\dim H_d=2d+2-\epsilon$ and
+$\dim H_{d+j}\le\dim H_d+j$ for $0\le j\le d-1$.
+
+**Why a late positive read exists.** If every positive tap
+$\beta A^i$, $1\le i\le d$, killed every vector of $E_d$ zero on
+the first $2d$ coordinates, all these taps would factor through the
+literal prefix of length $2d$. Restriction preserves every pair and
+gives every restricted-prefix profile. On a zero numerical pair there,
+the first row gives $P=XQ$; the factored taps give
+$\ell_{m+i}(XQ)=0$, $1\le i\le d$, since $d+i\le2d$.
+After rescaling by units, the remaining multipliers
+$(1-X)^{i-1}$ form a basis through degree $d-1$. The
+[Beta determinant](../lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md#the-two-polynomial-calculations-behind-the-count)
+with $(a,b,h)=(1,m+1,d)$ costs exactly $(m+2d+1)!$ and forces
+$Q=0$. Now (1) gives $2d+1$ dimensions in $2d$ positions. This
+replaces the full-tree dense-width step, also when $d=5$.
+
+**What the detector uses.** The [penultimate-tap lemma](clock-localized-tail/PENULTIMATE-PAID-TAP.md)
+and its [extension to budget five](../lower-bounds/paid-beta/08-ORDER-ELEVEN-THRESHOLD.md#the-penultimate-tap-already-vanishes-at-budget-five)
+give $\beta A^{d-1}v=0$ for $v\in H_d$ zero through coordinate $2d$:
+the suffix has $d+1$ positions and the word budget is $d$.
+The proof uses just the word and commutator identities above,
+including the next-grade comparison with budget $d-1$.
+The [clock-delay argument](clock-localized-tail/MAXIMAL-ODD-CLOCK-DELAY.md#short-closure-would-recover-every-needed-early-output)
+therefore gives delay at least $d-1$: earlier closure would kill all
+positive taps by the same descending Vandermonde, contradicting the
+preceding paragraph. Use **only (1) and (3)** of the
+[reverse chart argument](clock-localized-tail/REVERSE-CLOCK-CHARTS.md).
+These follow by the clock-orbit rank induction; the product consequences
+(2) and (4) are not used.
+
+The [tail filling and Newton proof](../lower-bounds/paid-beta/06-ODD-EXPLICIT-STAGE-BOUND.md#actual-clock-detection-fills-the-physical-tail)
+now applies verbatim with the weighted constants. Its late vector is
+guaranteed by the preceding paragraph. Its Newton vectors are in
+$H_{d+j}$ by the annihilator descriptions, hence have word budget
+$d-j$. In the two single-detector cases the read is $\zeta=\beta A^t$
+for $t=0,1$, respectively, and $L=d-t$. Thus its word budget is
+$L-j$, the forced shifts are $-1/(m+d-j)$, and the final commutator
+reads use $j\le L-2$. For a stopped chain or after reweighting the
+surviving row is supported in $2d+1$ positions and still exact at least
+on the **words** through size $a=2d-t$, with shift $m+t+1$ for the
+stopped chain or $m+t$ for the reweighting. This needs no rooted
+reweighting theorem: a detector added to a row annihilates the
+restricted $H_{a-1}$, and applying $A$ to the input increases the
+shift and costs one grade. The [pre-surplus count (1)](../lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md#the-reverse-rows-and-the-five-stage-impossibility-needed-below)
+uses only words and gives $\lceil3a/2\rceil-2\ge3d-3>2d+1$.
+At $d=5$ these two floors are $13$ and $12$, both greater than $11$.
+The invariant-hyperplane case uses only one-clock words; its longest
+test on the $j$th Newton vector has length $L-j+1=d-j$.
+The two-distinct-endpoints contradiction is unchanged. This excludes
+odd equality.
+
+For even $r\ge12$, $\beta A$ satisfies exactly the restricted tests
+through size $r-1$ at shift $m+1$. Its last read is strictly earlier;
+the odd bound gives $1+\lceil3(r-1)/2\rceil=3r/2$ positions for
+$\beta$. In particular $r=12$ uses the just-established $r=11$
+case with no additional factorial. This is a written reduction of the
+hypotheses, not a Lean certificate for the restricted statement.

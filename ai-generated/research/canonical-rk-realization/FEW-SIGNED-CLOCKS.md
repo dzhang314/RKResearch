@@ -464,3 +464,65 @@ stages. This is a conditional count, not an unconditional
 stage lower bound. For concave quadratics the earlier budget
 \\(m+10G+6\\) remains better than \\(m+14G-2\\).
 The arbitrary-degree extension is a written proof, not Lean checked.
+
+## The minimum degree of a target mask
+
+Collect the individual nonzero taps from retained rows at each
+target abscissa. A positive-only label requires \\(D(x)\\ge0\\),
+a negative-only label \\(D(x)\\le0\\), and a mixed label \\(D(x)=0\\).
+A nonzero tap into a discarded stage forces zero at that label,
+even when a retained stage shares it. These are constraints on
+individual taps, not on their sums.
+
+Let \\(Z\\) consist of the mandatory zero labels and the
+negative-only labels in \\([0,1]\\). Form \\(G\\) from
+\\((X-z)^2\\) for \\(z\\in Z\\cap(0,1)\\), \\(X-z\\) for \\(z\\le0\\),
+and \\(z-X\\) for \\(z\\ge1\\). It is positive inside the unit interval
+except at its roots. For each unforced exterior label let its
+adjusted sign be its prescribed sign times \\(\\operatorname{sgn}G(x)\\).
+In increasing abscissa order, let \\(v_-\\) count the changes among
+the adjusted left signs followed by one positive anchor; let
+\\(v_+\\) count the changes from that anchor through the adjusted
+right signs. Empty lists contribute zero. Then the minimum degree
+of a **nonzero** admissible \\(D\\ge0\\) on \\([0,1]\\) is
+\\[
+          2|Z\\cap(0,1)|+|Z\\setminus(0,1)|+v_-+v_+ .
+\\]
+
+Every interior zero of a nonnegative polynomial has even
+multiplicity, so \\(D=GQ\\) and \\(Q\\ge0\\) on \\([0,1]\\),
+including the finite roots of \\(G\\) by polynomial continuity.
+Apply the earlier alternating interpolation argument to the
+adjusted signs and the positive anchor at any interior point:
+if \\(\\deg Q<v_-+v_+\\), the highest interpolation coefficient
+vanishes even though all its summands have one weak sign.
+Then all representative values would vanish, which would
+force \\(Q=0\\). Thus allowing additional zeros on a pure label
+does not lower the minimum. Conversely put a simple root in
+each exterior gap where the adjusted sign changes, treating
+the anchor as the endpoint on that side. Choose the overall
+sign so \\(Q\\) is positive on \\([0,1]\\). This attains the
+minimum and leaves every unforced label nonzero.
+
+For the cheaper **concave degree-two** theorem, put
+\\(d_- = |Z\\cap(-\\infty,0]|+v_-\\) and
+\\(d_+ = |Z\\cap[1,\\infty)|+v_+\\).
+A mask of degree at most two with nonpositive quadratic
+coefficient exists exactly when there is no forced interior
+zero and both \\(d_-,d_+\\le1\\). In that case the construction
+puts at most one root on each side. For necessity, a strictly
+concave quadratic nonnegative at \\(0,1\\) has one simple root
+on each exterior side or at its endpoint in a real closure,
+and is positive inside. A forced root already uses that
+side's root; otherwise at most one sign change to or from
+the anchor is possible, even with weak signs at a root. The
+affine cases follow from the minimum-degree argument.
+Thus two forced zeros on the same exterior side, or one
+forced interior zero, can give minimum degree two without
+qualifying for the cheaper concave budget.
+
+This test concerns the target mask alone. It does not imply
+that an output mask has the required positive starting moment.
+The minimum-degree formula and the concavity criterion were
+checked against an exact enumeration of 16,384 sign and
+zero profiles, including both endpoint labels.

@@ -10,8 +10,13 @@ equation forces $720$ to be a unit, independently of the stage count.
 The existing [uniform explicit lower bound](../../lean/RKCert/ReviewedNative/ERKUniform.lean)
 applies over every nonzero commutative unital ring and gives
 $\max(6,\lfloor(3\cdot 6+1)/2\rfloor-2)=7$. That lower bound is
-already formalized in Lean. The construction below has a separate
-exact arithmetic certificate.
+already formalized in Lean. The construction below is also
+[formalized in Lean](../../lean/RKCert/ReviewedNative/ERK6FactorialSeven.lean):
+`exact_order_six_iff` gives existence of this stage count precisely
+when $720$ is a unit. The proof reuses the shared integer order checker
+and proves that the cleared order-seven tall-tree defect is a unit, so
+it does not require $7$ to be invertible. The file compiles on Lean
+4.34.1 and 4.36.0.
 
 ## Seven-stage tableau
 

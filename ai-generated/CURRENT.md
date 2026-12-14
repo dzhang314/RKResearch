@@ -352,7 +352,7 @@ At order twelve, the [fifteen-stage DIRK equality frame](research/dirk12-fifteen
 ## Exact explicit minima over nonzero commutative rings
 
 - [Order five](research/erk-five-ring-witness/README.md): six stages are necessary and sufficient if 120 is a unit. Otherwise no stage count attains order five.
-- [Order six](research/erk-six-ring-minimum/README.md): seven stages are necessary and sufficient if 720 is a unit. A single rational tableau specializes to every such ring, including positive characteristic. This supersedes the eight-stage construction as a minimum, not as a denominator-removal technique.
+- [Order six](research/erk-six-ring-minimum/README.md): seven stages are necessary and sufficient if 720 is a unit. A single rational tableau specializes to every such ring, including positive characteristic. This supersedes the eight-stage construction as a minimum, not as a denominator-removal technique. Both endpoints have native Lean proofs; the [seven-stage certificate](lean/RKCert/ReviewedNative/ERK6FactorialSeven.lean) reuses the integer order checker.
 
 - [Order seven](research/erk-seven-factorial/README.md): nine stages are necessary and sufficient if 5040 is a unit. The new universal nine-stage tableau is checked against the reviewed Lean order predicate. The earlier [ten-stage tableau](research/erk-seven-ring-witness/README.md) remains a separate construction.
 

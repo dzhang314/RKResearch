@@ -391,3 +391,78 @@ The adjoint identity gives \(\mathbf b^{\mathsf T}\mathbf f=0\). From (R3) and (
 These identities give the exact elementary weights for trees of size five and for their rooted sums with \([\bullet]\). In detail, the deviations from the polynomial terms through size four are combinations of \(\mathbf g,\mathbf k\). The size-five unary trees therefore have deviations in the span of \(\mathbf f,\mathbf k,A\mathbf k\). The other size-five trees either have a leaf child at the root or combine two size-two children. The latter have the exact stage value on the output support, where \(\mathbf g=0\). For size six, the adjoint identity handles unary trees and the clock marks handle trees with a leaf child at the root. The only other shapes have one size-two child and one size-three child. Their deviations on the output support are multiples of \(C^2\mathbf k\), whose weighted sum is zero.
 
 The [same exact replay](verify-two-row-gram.js) constructs the three rows by these linear equations and checks all 37 rooted conditions, with cleared order-seven bush residual \(1/300\). The two-row obstruction already proved above makes **nine** the minimum for this fixed head over both \(\mathbb Q\) and \(\mathbb R\). There is still only one new row with taps into other new stages. The rational four-node quadrature obstruction is unchanged: this construction uses six quadrature nodes by retaining two earlier stages whose order-four defects cancel in the output.
+
+### Exactly when three rational rows suffice with stage order two on the output support
+
+A rational order-five head with six-dimensional, alias-free \(E_3\) admits a rational three-row continuation of order six with \(g_i=0\) at every nonzero output weight **if and only if** some old stage has \(g_i=0\) and \(c_i\ne0\). The old clock may be \(1\). The necessity requires no restriction on how the new rows are coupled: otherwise the output clocks are confined to the old origin and at most three new rational nodes, and cannot integrate degree five by the four-node obstruction above.
+
+For sufficiency retain the origin and such an old stage at \(x\). If \(x\ne1\), use quadrature at \(0,x,u,v,1\). With \(M_j=\int_0^1 X^j X(X-x)(X-1)\,dX\), choose
+\[
+ v=\frac{u M_1-M_2}{u M_0-M_1},\qquad
+ M_0M_2-M_1^2=\frac{5x^2-5x+1}{3600}\ne0 \quad (x\in\mathbb Q).
+\]
+Distinct rational nodes exist because this fractional-linear map is nonconstant. The choice annihilates the degree-five nodal polynomial, so interpolation weights integrate degree five. Requiring its product with \(X\) to integrate to zero would fix both \(u+v\) and \(uv\), by the same nonzero determinant. Avoiding these finitely many choices makes the order-seven bush fail. All three new weights are nonzero by the four-node obstruction. If \(x=1\), instead retain both endpoints and use the \(1/5,1/2,4/5\) rule above. Let \(z\) be the clock of the final new row. Replace the endpoint adjoint formula by the strict row enforcing
+\[
+ \mathbf b^{\mathsf T}\!A
+   =\mathbf b^{\mathsf T}(zI-C)+(1-z)\mathbf b_H^{\mathsf T},
+ \tag{S1}
+\]
+where the old weights \(\mathbf b_H\) are extended by three zeros. At the final coordinate the right side is zero, and the row sum gives the prescribed clock \(z\). In the unary conditions the head term supplies \((1-z)\int P_t\).
+
+Here is how to choose the two earlier new rows. The two-dimensional space \(F_3\) is spanned by \(\mathbf g,C\mathbf g,\mathbf h,\mathbf k\). Choose \(\mathbf w=C\mathbf g\) if it is independent of \(\mathbf g\), and otherwise \(\mathbf w=\mathbf k=A\mathbf g\). The latter is independent: a line containing \(\mathbf g\) invariant under \(C\) and \(A\) would also contain \(\mathbf c\), by applying the diagonal inverse at nonzero clocks to \(C\mathbf c-2A\mathbf c=-2\mathbf g\) and using strict nilpotence. This contradicts \(\mathbf b_H^{\mathsf T}\mathbf c=1/2\) and \(\mathbf b_H^{\mathsf T}\mathbf g=0\). In particular, \(\mathbf h\in\operatorname{span}(\mathbf g,\mathbf k)\) is automatic in the proportional-clock branch.
+
+Set \(g_i=0\) on both earlier new rows and preserve the head relations in \(F_3\). If \(\mathbf w=C\mathbf g\), then \(w_i=0\) at these rows and at the retained stages. If \(\mathbf w=\mathbf k\), set its two new values to annihilate \((zI-C)\mathbf w\) and \(C(zI-C)\mathbf w\) in the output. This is the invertible two-by-two system from (R3) with \(1\) replaced by \(z\). In both cases prescribe the two unused primitive values \(f_i\) and \((A\mathbf w)_i\) so their \((zI-C)\)-weighted sums vanish. These prescriptions are possible because \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g,\mathbf w)\) is independent on the head.
+
+Equation (S1) first gives \(\mathbf b^{\mathsf T}\mathbf g=\mathbf b^{\mathsf T}\mathbf h=0\), then \(g_{\rm end}=0\) and \(\mathbf b^{\mathsf T}\mathbf k=0\). Thus the prescribed defect relations extend to the final row. Consequently it gives all the moments used in the preceding proof with \(\mathbf w\) in place of \(\mathbf k\): \(\mathbf b^{\mathsf T}C^j\mathbf w=0\) for \(j\le2\) and the zeroth and first clock moments of \(\mathbf f,A\mathbf w\) vanish. The same tree split proves order six. Only the final new row taps the other two.
+
+Every proportional-clock head satisfies the criterion: if \(C\mathbf g=a\mathbf g\) and all clean clocks are \(0\) or \(1\), the degree-four polynomial \(X(1-X)(X-a)^2\) vanishes at all the head clocks but integrates positively. The independent-clock branch genuinely differs. For example, take clocks \((0,1/4,1/2,1/4,3/4,1)\), weights \((7/90,48/121,2/15,-224/5445,16/45,7/90)\), and nonempty rows
+\[
+\begin{array}{c|rrrrr}
+2&1/4\\
+3&1&-1/2\\
+4&133/48&-121/42&121/336\\
+5&-1/16&415/968&11/16&-147/484\\
+6&-5/21&3046/2541&-44/21&120/121&8/7 .
+\end{array}
+\]
+Its six-column determinant is \(-27225/25690112\), and exact replay verifies all seventeen conditions through order five and the polynomial decoder through size four. Here \(\mathbf g=(0,-1/32,-1/4,-4/7,3/32,-1/7)\). No rational three-row continuation can have stage order two at every output-supported stage for this head. This does not rule out a continuation with signed cancellation of stage defects. A second check retains the old endpoint of a four-defect head with no clean nonendpoint clock, and checks all 37 conditions of its rational nine-stage continuation by (S1), with cleared seventh-order bush defect \(1/1000\).
+
+### A fixed head with different rational and real continuation minima
+
+For the no-clean rational head in the previous section, the minimum total stage count for order six is **eight over a characteristic-zero field containing \(\sqrt{690}\), and nine over any other characteristic-zero field**. In particular, it is eight over \(\mathbb R\) and nine over \(\mathbb Q\). The six original stage rows stay fixed; the output weights may change.
+
+**Nine rational stages.** Append clocks \(1/2,3/4,1\), with \(g_i=8/21,4/21,0\) at the new stages. Keep the total Boole weights on \(0,1/4,1/2,3/4,1\). Within each nonzero clock, split its two weights so that their weighted \(g_i\) sum is zero. The resulting physical weights are
+\[
+ \mathbf b^{\mathsf T}\coloneqq
+ (7/90,\ 2048/5445,\ 64/795,\ -112/5445,\ 2048/2925,\ 0,\
+   14/265,\ -112/325,\ 7/90).
+ \tag{N1}
+\]
+The weighted squared-defect sums at the four nonzero clocks, in increasing order, are \((-2,4,-2,0)/315\). Their sum and their first clock moment vanish. Thus \(\mathbf b^{\mathsf T}C^j\mathbf g=0\) for every \(j\ge0\), and \(\mathbf b^{\mathsf T}C^j(\mathbf g^{\odot2})=0\) for \(j=0,1\). This cancellation uses signed weights at stages with nonzero defects.
+
+The first two new rows tap only the head. At clock \(t\), with its assigned defect \(G\), prescribe their values on the head basis \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g,C\mathbf g)\) as
+\[
+ \left(t,\ t^2/2+G,\ t^3/3+(1/6+(t-1/4)/2)G,\
+       t^4/4+f_i,\ -(t-1/4)G/4,\ (AC\mathbf g)_i\right).
+ \tag{N2}
+\]
+Here \(\mathbf f\) is as in (R2). Take \(f_7=-4427/349440,\ (AC\mathbf g)_7=74707/262080\), and both values zero for stage 8. These two choices make the \((I-C)\)-weighted sums of \(\mathbf f\) and \(AC\mathbf g\) vanish; the last clock \(1\) does not contribute. Finish with the endpoint adjoint row. The six independent head columns make (N2) a literal specification of both incoming rows.
+
+Quadrature and the adjoint identity give the prescribed \(g_9=0\) and extend the head relations for \(\mathbf h,\mathbf k\) to stage 9. The zeroth and first output clock moments of \(\mathbf f,AC\mathbf g\) vanish by the adjoint and the prescribed sums. These identities cover the same order-six split as above: unary trees use the adjoint, trees with a leaf child use the clock marks, and the two remaining shapes use the first moments of \(\mathbf g\) and the zeroth and first moments of \(\mathbf g^{\odot2}\). The replay checks all 37 rooted conditions and the cleared order-seven bush defect \(1/384\). Only the last new row taps other new stages.
+
+**Why two rows force a quadratic irrational clock.** The earlier two-row characterization applies to this head by its six-dimensional alias-free \(E_3\). Let \(t\) be the clock of one of its first-Beta lifts, \(G\) the actual new value of \(\mathbf g\), and \(\sigma\) its evaluation covector on the six head columns. Its values there are \((1,t,t^2,t^3,G,tG)\). The first-Beta residual of the fourth power of the clock is zero, since the original quadrature is already Boole. The exact head identity
+\[
+ \mathbf c^{\odot4}=\tfrac{31}{200}\mathbf c-\tfrac{51}{50}\mathbf c^{\odot2}
+       +\tfrac{37}{20}\mathbf c^{\odot3}-\tfrac7{50}(C-\tfrac14 I)\mathbf g
+\]
+therefore gives \(G=(-31t+80t^2-50t^3)/7\) if \(t\ne1/4\). At \(t=1/4\), a covector with the prescribed six values is an affine combination of the two old stage evaluations there. Its discrepancy on \(C^2\mathbf g\) is zero, contrary to the nonzero first-Beta target \(-1/960\). Thus this exceptional clock is excluded without dividing by \(t-1/4\).
+
+For the other clocks, let \(D_1,D_2\) be the actual new value minus the covector value on \(C^2\mathbf g\) and \(\mathbf g^{\odot2}\), respectively. Writing \(N(t)=t(t-1/2)(t-3/4)(t-1)\), the exact identities are
+\[
+ D_1(t)=N(t)\left(\tfrac{25}{14}-\tfrac{50}{7}t\right),\qquad
+ D_2(t)=N(t)\left(\tfrac{2015}{196}-\tfrac{2375}{49}t+\tfrac{2500}{49}t^2\right).
+ \tag{N3}
+\]
+The targets from the old first-Beta covector are \(\rho D_1=-1/960\) and \(\rho D_2=13/2688\). In particular \(N(t)\ne0\). Eliminate \(\rho\) and \(N(t)\) to obtain \(250t^2-400t+91=0\). Its two roots are \((40\pm\sqrt{690})/50\); no rational root exists.
+
+**Both roots work.** At either root, take \(\sigma\) as above and \(\rho=-1/(960D_1)\). The first-Beta row is \(\sigma H+(L_2-L_1H)/\rho\), as in the earlier lift construction. It gives the prescribed reads through size four. Its unary size-five conditions follow from \(L_2\); the remaining size-five conditions are the clock-marked profiles and the fork with two size-two children. They reduce to the three paid discrepancies on \(\mathbf c^{\odot4},C^2\mathbf g,\mathbf g^{\odot2}\). Since \(\mathbf g,C\mathbf g\) are independent, the combined lifts automatically pass the Gram condition. Exact replay in \(\mathbb Q(\sqrt{690})\) checks both sets of 17 first-Beta identities and all 37 rooted conditions for the eight-stage combination, with cleared seventh-order bush defect \(19/12000\). A shorter continuation cannot avoid the two-row characterization: padding it with an unused zero-weight row would give an eight-stage continuation with a zero new weight, which that characterization excludes.

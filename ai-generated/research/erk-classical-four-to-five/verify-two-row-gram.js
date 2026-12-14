@@ -3,16 +3,17 @@ const text = (message) => console.log(message);
 function gcd(a,b){a=a<0n?-a:a;b=b<0n?-b:b;while(b)[a,b]=[b,a%b];return a;}
 // Exact arithmetic in Q(sqrt(5)); r=0 is the rational case.
 class Q {
+ static radicand=5n;
  constructor(a,b=1n,r=0n) {
   a=BigInt(a);b=BigInt(b);r=BigInt(r);if(!b)throw Error("zero denominator");
   if(b<0n){a=-a;b=-b;r=-r;} const d=gcd(gcd(a,r),b);this.a=a/d;this.b=b/d;this.r=r/d;
  }
  add(t){return new Q(this.a*t.b+t.a*this.b,this.b*t.b,this.r*t.b+t.r*this.b)}
  sub(t){return new Q(this.a*t.b-t.a*this.b,this.b*t.b,this.r*t.b-t.r*this.b)}
- mul(t){return new Q(this.a*t.a+5n*this.r*t.r,this.b*t.b,this.a*t.r+this.r*t.a)}
+ mul(t){return new Q(this.a*t.a+Q.radicand*this.r*t.r,this.b*t.b,this.a*t.r+this.r*t.a)}
  div(t){
   if(!t.r)return new Q(this.a*t.b,this.b*t.a,this.r*t.b);
-  return this.mul(new Q(t.a*t.b,t.a*t.a-5n*t.r*t.r,-t.r*t.b));
+  return this.mul(new Q(t.a*t.b,t.a*t.a-Q.radicand*t.r*t.r,-t.r*t.b));
  }
  pow(k){
   if(!this.r)return new Q(this.a**BigInt(k),this.b**BigInt(k));
@@ -20,7 +21,7 @@ class Q {
  }
  zero(){return this.a===0n&&this.r===0n}
  eq(t){return this.a===t.a&&this.b===t.b&&this.r===t.r}
- toString(){return this.r!==0n?"("+this.a+(this.r<0n?"":"+")+this.r+"√5)/"+this.b:this.b===1n?""+this.a:this.a+"/"+this.b;}
+ toString(){return this.r!==0n?"("+this.a+(this.r<0n?"":"+")+this.r+"√"+Q.radicand+")/"+this.b:this.b===1n?""+this.a:this.a+"/"+this.b;}
 }
 const q=(a,b=1)=>new Q(a,b), z=q(0), o=q(1), h=q(1,2);
 const sum=ls=>ls.reduce((s,v)=>s.add(v),z);
@@ -361,4 +362,115 @@ text("No two physical rows: E3/model joint rank 6, incompatible honest Beta targ
  text({stages:9,clocks:cc.map(String),weights:B.map(String),K:[k1,k2].map(String),F:f1.toString(),U:u1.toString(),
   append:M.slice(6).map(row=>row.map(String)),clearedBush7:unpaid.toString()});
  }
+}
+
+{
+ // Exact controls for the criterion with stage order two on the output support.
+ const rationalList=r=>r?r.split(" ").map(v=>q(...v.split("/").map(BigInt))):[];
+ function retainedControl(rows,weights,wantG,wantDet){
+  const H=["",...rows].map(rationalList).map(r=>r.concat(Array(6-r.length).fill(z)));
+  const b=rationalList(weights),c=H.map(sum),g=minus(matv(H,c),scaled(h,powers(c,2)));
+  const w=g.map((v,i)=>v.mul(c[i])), W=[Array(6).fill(o),c,powers(c,2),powers(c,3),g,w];
+  const V=checked(H,b,5,0);
+  insist(g.every((v,i)=>v.eq(rationalList(wantG)[i])),"old numerical stage-order defects");
+  insist(solve(W,W.map(_=>z))[1].eq(rationalList(wantDet)[0]),"old six-column determinant");
+  for(let j=0;j<4;j++){
+   const D=solve(W,W.map((_,i)=>i===j?o:z))[0];
+   for(let n=1;n<=4;n++)for(const t of forest[n])
+    insist(dot(D,V(t)).eq(n-1===j?q(n,t.d):z),"old polynomial decoder");
+  }
+  return [H,b,c,g,w,W,V];
+ }
+ const [H0,b0,c0,g0,w0,W0,V0]=retainedControl(
+  ["1/4","1 -1/2","133/48 -121/42 121/336","-1/16 415/968 11/16 -147/484",
+   "-5/21 3046/2541 -44/21 120/121 8/7"],
+  "7/90 48/121 2/15 -224/5445 16/45 7/90",
+  "0 -1/32 -1/4 -4/7 3/32 -1/7","-27225/25690112");
+ const tall6=forest[6].find(t=>t.key==="(((((())))))");
+ insist(dot(b0,V0(tall6)).mul(q(720)).sub(o).eq(q(-1,8)),"no-clean exact order five");
+ insist(c0.every((v,i)=>v.zero()||!g0[i].zero()),"no nonzero clean clock");
+
+ {
+ // The same no-clean head has an eight-stage algebraic continuation and
+ // a nine-stage rational continuation with genuine signed cancellation.
+ const a=q(1,4),x=h,y=q(3,4),e0=Array(6).fill(o), C2g=w0.map((v,i)=>v.mul(c0[i])), g2=g0.map(v=>v.pow(2));
+ const h0=t=>q(1,6).add(h.mul(t.sub(a))), k0=t=>q(-1,4).mul(t.sub(a));
+ const cc=c0.concat(x,y,o), G0=g0.concat(q(8,21),q(4,21),z);
+ const B=[q(7,90),z,z,z,z,z,z,z,z];
+ for(const [i,j,w] of [[1,3,q(16,45)],[2,6,q(2,15)],[4,7,q(16,45)],[5,8,q(7,90)]])
+  [B[i],B[j]]=solve([[o,o],[G0[i],G0[j]]],[w,z])[0];
+ insist([B[6],B[7],B[8]].every(v=>!v.zero()),"all three new weights nonzero");
+ const sums=[a,x,y,o].map(t=>dot(B,cc.map((v,i)=>v.eq(t)?G0[i].pow(2):z)));
+ insist(sums.every((s,i)=>s.eq(rationalList("-2/315 4/315 -2/315 0")[i])),"genuine signed defect cancellation");
+ const oldMark=B.slice(0,6).map((v,i)=>v.mul(o.sub(c0[i]))), scale=B[6].mul(o.sub(x));
+ const F=minus(matv(H0,powers(c0,3)),scaled(q(1,4),powers(c0,4)));
+ const f7=z.sub(dot(oldMark,F)).div(scale), u7=z.sub(dot(oldMark,matv(H0,w0))).div(scale);
+ const donor=(t,g,f,u)=>solve(W0,[t,t.pow(2).mul(h).add(g),t.pow(3).div(q(3)).add(h0(t).mul(g)),
+                                 t.pow(4).div(q(4)).add(f),k0(t).mul(g),u])[0].concat(z,z,z);
+ const A=H0.map(r=>r.concat(z,z,z)).concat([donor(x,G0[6],f7,u7),donor(y,G0[7],z,z)]);
+ let end=B.map((v,i)=>v.mul(o.sub(cc[i])));
+ for(let i=0;i<A.length;i++)end=minus(end,scaled(B[i],A[i]));
+ A.push(scaled(o.div(B[8]),end));
+ const G9=minus(matv(A,cc),scaled(h,powers(cc,2))),V9=checked(A,B,6,0);
+ const bush7=forest[7].find(t=>t.t.length===6);
+ insist(A.every((r,i)=>r.slice(i).every(v=>v.zero())&&sum(r).eq(cc[i])),"signed explicit clocks");
+ insist(G9.every((v,i)=>v.eq(G0[i]))&&dot(B,V9(bush7)).mul(q(7)).sub(o).eq(q(1,384)),"literal signed nine, exact order six");
+
+ // The only possible first-Beta clocks obey one rational quadratic.
+ const poly=(P,t)=>P.reduceRight((v,a)=>v.mul(t).add(a),z), C4=powers(c0,4);
+ const p3=t=>poly([z,q(31,200),q(-51,50),q(37,20)],t), G=t=>poly([z,q(-31,7),q(80,7),q(-50,7)],t);
+ insist(C4.every((v,i)=>v.eq(p3(c0[i]).sub(q(7,50).mul(c0[i].sub(a)).mul(g0[i])))),"zero bush discrepancy gives cubic g");
+ const L1=rowm(b0,H0), tC=z.sub(dot(L1,C2g)),tg=z.sub(dot(L1,g2));
+ insist(tC.eq(q(-1,960))&&tg.eq(q(13,2688)),"two exact shifted targets");
+ const sigma=(t,g)=>solve(W0,[o,t,t.pow(2),t.pow(3),g,t.mul(g)])[0];
+ const N=t=>prod([z,x,y,o].map(u=>t.sub(u)));
+ for(let j=0;j<=6;j++){ // polynomial degrees at most 5 and 6
+  const t=q(j),g=G(t),S=sigma(t,g), l=q(25,14).sub(q(50,7).mul(t));
+  const r=q(2015,196).add(t.mul(q(-2375,49).add(t.mul(q(2500,49)))));
+  insist(t.pow(2).mul(g).sub(dot(S,C2g)).eq(N(t).mul(l))
+     &&g.pow(2).sub(dot(S,g2)).eq(N(t).mul(r)),"exact discrepancy polynomial identities");
+  insist(tC.mul(r).sub(tg.mul(l)).mul(q(4704)).eq(q(-91).add(t.mul(q(400).sub(t.mul(q(250)))))),"forced quadratic");
+ }
+ const L2=solve(W0,rationalList("1/6 1/24 1/60 1/120 0 0"))[0], rem=minus(L2,rowm(L1,H0));
+ const virtual=t=>{
+  const g=G(t),S=sigma(t,g),D=t.pow(2).mul(g).sub(dot(S,C2g)),rho=tC.div(D);
+  const s=plus(rowm(S,H0),scaled(o.div(rho),rem));
+  checked(H0.concat([s]).map(r=>r.concat(z)),minus(L1,scaled(rho,S)).concat(rho),5,1);
+  return [s,S,rho];
+ };
+ insist([...W0.flat(),...b0,...rem,tC].every(v=>v.r===0n),"only rational coefficients enter the new field");
+ Q.radicand=690n;
+ try{
+  const p=new Q(40,50,-1),qv=new Q(40,50,1);
+  insist([p,qv].every(t=>poly([q(91),q(-400),q(250)],t).zero()),"two exact quadratic roots");
+  const [s0,S0,p0]=virtual(p),[s1,S1,p1]=virtual(qv), b7=p0.div(qv.sub(p)), b8=p1.div(p.sub(qv)), tap=p0.div(b8);
+  const M=H0.map(r=>r.concat(z,z)).concat([s0.concat(z,z),minus(s1,scaled(tap,S0)).concat(tap,z)]);
+  insist(M.every((r,i)=>r.slice(i).every(v=>v.zero())&&sum(r).eq(c0.concat(p,qv)[i])),"algebraic explicit clocks");
+  const beta=minus(minus(b0,scaled(b7,S0)),scaled(b8,S1)).concat(b7,b8), V8=checked(M,beta,6,0);
+  insist(dot(beta,V8(bush7)).mul(q(7)).sub(o).eq(q(19,12000)),"literal algebraic eight, exact order six");
+ } finally{Q.radicand=5n;}
+ text("Same no-clean head: signed rational nine and algebraic eight; exact rooted orders, quadratic clock obstruction over Q.");
+ }
+ const [H,b,c,g,w,W]=retainedControl(
+  ["1/4","49/25 -63/50","131/336 -4/27 25/3024","481/38400 3512767/864000 11713/69120 -56763/16000",
+   "4/21 -1816/135 -129295/170289 68/5 1280/901"],
+  "1/14 64/81 1250/510867 -32/81 32000/72981 5/54",
+  "0 -1/32 -14/25 -1/16 1/320 0","-4597803/32768000000");
+ insist(c.every((v,i)=>v.zero()||v.eq(o)||!g[i].zero())&&g[5].zero(),"only the old endpoint is clean besides zero");
+ const u=q(1,5), v=h, end=q(4,5), cc=c.concat(u,v,end), B=rationalList("1/16 0 0 0 0 1/16 125/432 8/27 125/432");
+ const bw=B.slice(0,6).map((a,i)=>a.mul(end.sub(c[i]))), alpha=B[6].mul(end.sub(u));
+ const ff=minus(matv(H,powers(c,3)),scaled(q(1,4),powers(c,4)));
+ const f7=z.sub(dot(bw,ff)).div(alpha), Aw7=z.sub(dot(bw,matv(H,w))).div(alpha);
+ const donor=(X,F,U)=>solve(W,[X,X.pow(2).mul(h),X.pow(3).div(q(3)),X.pow(4).div(q(4)).add(F),z,U])[0].concat(z,z,z);
+ const A=H.map(r=>r.concat(z,z,z)).concat([donor(u,f7,Aw7),donor(v,z,z)]);
+ const adj=plus(B.map((a,i)=>a.mul(end.sub(cc[i]))),scaled(o.sub(end),b.concat(z,z,z)));
+ let r=adj;for(let i=0;i<A.length;i++)r=minus(r,scaled(B[i],A[i]));
+ A.push(scaled(o.div(B[8]),r));
+ insist(A.every((r,i)=>sum(r).eq(cc[i])&&r.slice(i).every(v=>v.zero())),"retained endpoint explicit clocks");
+ insist(rowm(B,A).every((v,i)=>v.eq(adj[i])),"last-clock adjoint");
+ const V=checked(A,B,6,0),GG=minus(matv(A,cc),scaled(h,powers(cc,2)));
+ insist(GG.every((d,i)=>B[i].zero()||d.zero()),"stage order two on output support");
+ const bush7=forest[7].find(t=>t.t.length===6);
+ insist(dot(B,V(bush7)).mul(q(7)).sub(o).eq(q(1,1000)),"retained-endpoint exact order six");
+ text("Clean-node criterion controls: exact five with no clean nonzero clock; exact six in nine rational stages retaining old clock 1.");
 }

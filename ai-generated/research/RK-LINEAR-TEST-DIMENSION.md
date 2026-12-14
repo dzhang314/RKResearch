@@ -9,10 +9,10 @@ order nine. Thus the linear-test minima for strict SDIRK orders
 affine tests in two dimensions.
 
 For $d\ge3$, affine tests in $d$ variables suffice through order
-$3d+4$. In particular 84 affine variables suffice for the
+$3d+4$. A stronger finite argument below gives 79 affine variables for the
 [874-stage DIRK obstruction](DIRK-LINEAR-WORD-BOUND.md) at order 256.
 Adjoining a constant state gives a sufficient homogeneous dimension
-of 85. These are sufficient dimensions, not minimal dimensions for
+of 80. These are sufficient dimensions, not minimal dimensions for
 the stage-count bounds themselves. The dimension reduction below is
 a written proof, not part of the Lean certificate.
 
@@ -131,6 +131,36 @@ $d(d+1)/2>d+2$ for $d\ge3$, whereas the polynomial has degree
 at most $d+2$. It is zero. This excludes identities through
 weight $3d+2$, which is enough to recover word conditions
 through order $3d+4$.
+
+### Several independent vertex identifications
+
+The same proof can repeat vertices in disjoint parts of the path.
+Let $r=N-M$ be the number of non-diagonal letters and suppose
+$r+1>d$. Set $\rho=r+1-d$ and split the $r+1$ run positions
+into $\rho$ consecutive blocks. Identify one pair within each
+block, with all other vertices distinct. The resulting path
+uses $d$ vertices. Its directed edges form a path with disjoint
+cycles attached. The traversal must finish each cycle before
+taking its exit, and no directed edge occurs twice. Thus the
+edge-entry monomial still determines the order of the non-diagonal
+letters, and its coefficient is the run polynomial after all
+$\rho$ variable identifications.
+
+If the Vandermonde degree within every block exceeds $M$, the
+identifications can be removed one at a time. Hold the choices
+in other blocks fixed and vary the identified pair in the
+current block. The resulting polynomial vanishes at every pair
+equality there, hence is divisible by the full Vandermonde in
+that block. Its degree is at most $M$, so it vanishes already
+without the identification. Repeat until all blocks are free.
+
+At $p=256$, the relevant weight is at most 254. Take $d=79$.
+The ordinary path handles $r\le78$, and (3) gives $r\le84$.
+For $r=79,\ldots,84$ choose blocks as equal in size as possible.
+Their smallest sizes are $80,40,27,20,16,14$. The corresponding
+Vandermonde degrees $3160,780,351,190,120,91$ each exceed
+the bound $M\le254-2r$, namely $96,94,92,90,88,86$. Thus all
+word conditions at order 256 are detected by 79 affine variables.
 
 ## Sharp cutoffs in dimensions one and two
 

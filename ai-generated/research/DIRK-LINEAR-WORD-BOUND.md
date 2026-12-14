@@ -128,6 +128,55 @@ $a_{tt}=1-c_t$ and $(1-c_t)^2=0$, hence $c_t=1$ and
 $a_{tt}=0$. Over rings this terminal conclusion applies to
 each residue-field image, with its own last nonzero weight.
 
+## Fewer conditions at the top order
+
+The same stage inequality (1) needs only all the word conditions
+through order $p-1$ and the order-$p$ words whose outermost two
+letters are $C$. This refinement is a written proof. It keeps
+five eighths of the distinct word conditions through order $p$.
+The tall condition at order $p-1$ makes $(p-1)!$ invertible,
+and the bushy condition at order $p$ makes $p$ invertible.
+Thus $p!$ is still a unit before reducing to a residue field.
+
+The forward count uses the same moments. At the cutoff
+$H=p-14$, the degree-14 separation uses $\mathbf b^{\mathsf T}\!C^i$
+for $i\le13$, so its only order-$p$ moment starts with at least
+13 clock letters. At an earlier window $j\le H-1$, an order-$p$
+moment must either have $j+d=p$ or $2d=p$. In the first case
+$d-1\ge14$, and in the second $d-1\ge13$. The other moments
+have order at most $p-1$.
+
+For the reverse count, use
+$$
+ S_0\coloneqq\{0\},\qquad
+ S_{n+1}\coloneqq S_n+A^{\mathsf T}S_n+(I-C)S_n
+                        +\operatorname{span}\{\mathbf r_1,\mathbf r_2\}.
+ \tag{5a}
+$$
+A generator of $S_{11}$ pairs with $V_H$ by applying at most ten
+operations $A$ or $I-C$ before pairing with a seed. At the
+highest possible order, only $\mathbf r_2$ contributes. Expanding
+that seed, the only leading scalar expressions start with $C^2A$
+or $C^3$, both among the allowed top-order words. All remaining
+moments have lower order. Thus integration by parts still gives
+$S_{11}\subseteq V_H^\perp$ using the stated smaller family.
+
+If $S_n=S_{n+1}$ at any $n<11$, the space is invariant under
+both operations and contains both seeds. The same two-seed lemma
+puts $(I-C)\mathbf b$ in it, but its pairing with $\mathbf1\in V_H$
+is $1/2$. This contradiction gives $\dim S_{11}\ge11$.
+The forward count and isolated-stage refund now give (1).
+At $p=28$ the first-layer windows $j=2,\ldots,13$ give 12
+increments, the degree-14 window adds 15, and the reverse
+count adds 11, giving 38. This reduced proof does not assert
+the equality-case conclusion involving $R_1$.
+
+In the distinct word representation the rightmost letter is fixed
+to $C$. At order $p$, fixing the two outer letters to $C$ leaves
+$2^{p-4}$ conditions. The full set below order $p$ has $2^{p-2}$
+conditions, including the leaf, so the retained total is
+$2^{p-2}+2^{p-4}$ out of $2^{p-1}$.
+
 ## The same word conditions suffice at order 11
 
 The [Lean theorem for word order](../lean/RKCert/ReviewedNative/ACWordDIRKUniform.lean)
@@ -299,8 +348,8 @@ gives all the required conditions over the reals.
 
 The [fixed-dimension refinement](RK-LINEAR-TEST-DIMENSION.md)
 uses matrix polynomial identities to reduce the test dimension.
-Two affine variables suffice through order eight and 84 suffice
-through order 256 (85 for homogeneous tests after adjoining a
+Two affine variables suffice through order eight and 79 suffice
+through order 256 (80 for homogeneous tests after adjoining a
 constant state). This is a written implication between test
 classes, not a proof these dimensions are necessary for the
 stage bounds.

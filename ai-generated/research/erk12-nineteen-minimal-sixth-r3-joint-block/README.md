@@ -685,16 +685,23 @@ unrestricted bound.
 
 ## A three-dimensional forward core
 
-In the same backward chart, let \(r=2,\ f_4=4\) and take a
-genuine head \(\mathbf h\in F_4\) with \(B\mathbf h\in K\).
-The true lower flags are \(F_4=U+\mathbb R\mathbf h\),
-\(F_5=U+\mathbf wP_1\), and \(F_6=U+\mathbf wP_2\).
-The goal is to use the same clean ratios without assuming a
-grade-three head or the fifth grade-eight clock mark.
+In the real width-nineteen first-\(L_3\), full-primitive chart,
+the case \(r=2,f_4=4\) is impossible **without any head-score
+hypothesis**. This replaces the separate
+[fitted and zero-pool arguments](https://github.com/dzhang314/RKResearch/blob/3c9af84d0cf27daeadb83b170aca53085d2e771b/ai-generated/research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md),
+which remain available at their original revision.
 
-**The same local phases.** On any single clock, \(E_4\) and
+**Why masks are available.** The inclusion \(CF_4\subset F_5\)
+forces a grade-four head coefficient to be constant:
+an affine coefficient and its clock mark must both fit in
+\(P_1\) on at least four effective labels. Thus
+\(F_4=U+\mathbb Rw\). On any single clock, \(E_4\) and
 \(E_6\) have the same image, spanned by the constant, \(U\)
-and the head. Products of true \(E_4\) lifts are through
+and the head. The local images of \(E_6,E_8\) also agree:
+a \(W\)-row supported at a single clock already lies in \(K\),
+since its quadratic factor modulo \(K\) cannot erase the
+other three or more effective \(z\) clocks. Products of true
+\(E_4\) lifts are through
 grade eight. On that clock, \(L_3\) and \(W\) have the same
 local span, so these product reads land in the local \(E_6\)
 image. It is therefore an algebra of coordinatewise functions.
@@ -707,78 +714,70 @@ by the indicators of its coordinate classes: finite
 interpolation splits any coordinatewise subalgebra into
 classes of equal evaluations. There are three mask classes.
 Gauge \(\mathbf h\) to zero on them using a genuine \(U\)
-correction, giving the fitted head \(\mathbf w\in F_4\).
+correction, giving the head \(\mathbf w\in F_4\).
 
-The earliest comparison copies each class. The true
-\(B\mathbf h\) and \(BU\) conditions and clock invariance give
-\(BF_6\subset K\); hence ordinary nonzero phase scores are
-clean. The origin and six nonzero ordinary labels force
-seven clean classes, given by the roots of the same monic
-\(F=X(J_6+\tau J_5)\) in the grade-seven relation
-\(F(\mathbf c)=\mathbf u_0+\mathbf wQ_3(\mathbf c)\).
-The 16 retained classes leave six head classes. To fit their
-values, use the exact clock spread
+The forward argument only needs these masks, \(F_5\subseteq
+U+wP_1,\ F_6\subseteq U+wP_2\), and four distinct nonzero
+nonmask clocks. True quadrature supplies at least six:
+otherwise \(X\) times the squared hull of the nonzero
+nonmask clocks gives a nonzero integral and vanishing
+weighted read.
+
+Let \(a,b,c,d\) denote the first four **distinct nonzero** clocks outside the masks in physical order. Write \(w_r\) for the head value at the first occurrence of \(r\) outside the masks. The literal first stage is outside the masks and has clock and head value zero, since every genuine pure vanishes there. Repeated clocks elsewhere need not initially have the same head value.
+
+For \(f\in P_5\) form \(\bar f\) by zeroing the masked entries of \(f(\mathbf c)\), subtracting multiples of the three indicators. For any scalar \(\lambda\), \(\bar f-\lambda w\) has scalar model \(f\) and grade at most \(\max(4,\deg f)\). Its true advance differs from the scalar primitive \(Jf\) by a pure of grade at most one higher. Thus on a nonmask row \(i\) of clock \(r\),
 \[
-E_8=E_6+CE_6+C^2E_6=P_8(\mathbf c)+U+\mathbf wP_4.
+ [A(\bar f-\lambda w)]_i=Jf(r)-w_i p_{f,\lambda}(r).
 \]
-Indeed, in the annihilator of the middle expression a row
-modulo \(K\) is \(zq\), with \(q,Xq,X^2q\) all fitting \(P_2\).
-The four or more \(z\)-labels force \(q\) to be constant by
-successive degree drops; the annihilator is exactly \(L_3\).
-Now decompose the true product \(\mathbf w^{\odot2}\in F_8\).
-Its scalar polynomial vanishes on the seven clean labels
-and hence is a linear multiple of \(F\); absorb it using
-the true relation for \(F\) and its first mark. The remaining
-\(U\) term is zero on the masks, hence zero everywhere.
-Consequently \(\mathbf w^{\odot2}=\mathbf w\odot P(\mathbf c)\)
-for some nonzero \(P\in P_4\). A nonzero head value at a
-fixed label is uniquely \(P(c)\), so the six head classes
-have distinct labels. This establishes the fit without
-assuming a lower grade for \(\mathbf w\).
+The polynomial \(p_{f,\lambda}\) is affine through degree four and at most quadratic for degree five. It depends linearly on the input pair: indeed \(w_a,w_b,w_c\ne0\), since for each new clock, taking \(\lambda=0\) and \(f=X\) times the squared hull of its preceding nonzero nonmask clocks gives a strictly positive primitive at that clock, with zero strict input. This also holds at negative clocks. The polynomial is therefore uniquely determined. Whenever the input vanishes on all earlier nonmask stages, the displayed left side vanishes by strictness.
 
-Apply the clean-weight identity with \(n=6\), using
-\(\mathbf wP_4\subset F_8\). Thus \(F-PQ_3=T_6L\)
-for an affine \(L\), without paying a fifth mark of
-the true grade-four head. If \(\deg P\le2\), the affine
-factor is monic, \(L=X-\lambda\).
+**Control repeats.** Put \(G=X(X-a)(X-b)\), \(H=G(X-c)\), and \(V=XH\). The affine polynomials for \((G,0),(XG,0)\) are independent. Otherwise the primitive of a nonzero linear combination of \(G,XG\) would have double roots \(0,a,b\), impossible in degree at most five. These two polynomials have no common root. Both inputs vanish strictly before the first \(c\), so every occurrence of a given nonmask clock through that row has the same head value, including zero at clock zero.
 
-**The same quadratic clocks, two linear equations for that
-divisor.** For the following quadratic case assume
-\(\deg P\le2\) and the actual flat flag \(F_7=U+\mathbf wP_3\).
-Clear \(P(\mathbf c)-\mathbf w\) on the masks by a true \(U\)
-correction to form the clean-only \(\mathbf g\).
-At the first two nonzero clean reveals, the inputs
-\(C\mathbf g,C^2\mathbf g,C(C-xI)\mathbf g\) advance through
-\(E_6\) or \(E_7\); both pure flags are silent on clean classes
-by hypothesis. Thus the earlier quadratic forward tests
-apply verbatim and give the same decic, contrary to degree 330.
-This use of the quadratic argument requires the flat flag; it does
-not apply to the genuine grade-seven spill case.
+Before the first \(d\), there can be no different head value at any nonzero clock \(r\in\{a,b,c\}\). Indeed, the inputs \(\bar H,\overline{XH}\) vanish strictly before \(d\), so with \(L=p_{H,0}, Q=p_{XH,0}\) we have there and at \(d\)
+\[
+                    JH(r)=w_i L(r),\qquad J(XH)(r)=w_i Q(r).
+\]
+Here \(L\not\equiv0\), since \(JH\) cannot vanish at all three of \(a,b,c\) by double-root counting. At a different-value repeat both polynomials vanish, as do the two primitives, the latter doubly. Then \(LJ(XH)-QJH\), of degree at most seven, vanishes twice at 0, at \(a,b,c,d\), and with multiplicity at least three at the repeated one of \(a,b,c\), giving eight zeros. An identity is impossible: the common root implies \(Q/L\) is affine, necessarily with nonzero slope by the primitive degrees; differentiating \(J(XH)=(Q/L)JH\) at \(a,b,c\) would force \(JH\) to vanish at all three.
 
-### Two other fits require no flat grade-seven flag
+**A forced derivative relation.** Pairs \((f,\lambda)\) with \(f\in XP_3\) and \(f(a)=\lambda w_a, f(b)=\lambda w_b\) form a three-dimensional space. The map to the affine polynomial \(p_{f,\lambda}\) has a nontrivial kernel. For such a nonzero kernel pair the input vanishes strictly before \(c\), so \(Jf\) vanishes at \(a,b,c\) and twice at 0. Since \(f\ne0\) and \(\deg Jf\le5\), we may scale to \(Jf=V\). Consequently
+\[
+        V'(a)=\lambda w_a,\qquad V'(b)=\lambda w_b,
+        \qquad p_{V',\lambda}=0,\qquad \lambda\ne0 .
+\]
 
-If \(P(0)=0\), put \(G=P/X\). The actual
-\(\mathbf g,C\mathbf g,C^2\mathbf g\) have grades four, five
-and six and models \(XG,X^2G,X^3G\). Their first two forward
-reveal comparisons are exactly those in the
-[anchored quartic argument](#the-quartic-with-zero-constant):
-a true \(E_6\) input has \(F_7\) primitive error, whose clean
-projection is a multiple of \(\chi\); subtracting a true \(E_5\)
-input preserves that multiple. As above, degree at most one for
-\(G\) fails the first two tests; degrees two and three contradict
-the norm. No affine-divisor case split is needed.
+**The fourth clock is impossible.** Interpolate \(g\in XP_2\) with values \(w_a,w_b,w_c\) at \(a,b,c\), and put \(N=p_{g,1}\). The input \(\bar g-w\) clears all rows strictly before \(c\). Thus
+\[
+        L Jg-N JH=V m
+\]
+for some affine \(m\), by its zeros at \(a,b,c\) and double zero at 0. Differentiating at \(r=a,b,c\) gives
+\[
+             V'(r)m(r)=w_r\big(L'N-N'L+L(r)\big).
+\]
+The expression in parentheses is affine since the Wronskian is constant. By the derivative relation at \(a,b\), it is identically \(\lambda m\). Here \(m\not\equiv0\): otherwise \(L\) is a nonzero constant, contradicting \(L Jg=N JH\) because \(Jg\ne0\) has degree at most four and \(JH\) has degree five. Thus either \(m(c)=0\) or \(V'(c)=\lambda w_c\).
 
-If \(P(0)\ne0\) and \(L=0\), the degrees force \(P\) to be
-a quartic factor of \(F/X\). The two omitted nonzero clean
-clocks give genuine \(E_6\) indicators because their \(z\)
-reads vanish. The same argument as in the
-[nonanchored factor case](#the-nonanchored-factor-case)
-now applies: \(C\mathbf g\) at the first omitted label and
-the true advance of the later indicator paired against
-\(\mathbf g\) give the two oriented integrals at costs at
-most eleven. The existing exact gate excludes the fit.
-Neither argument assumes the available grade-four head
-has an earlier lift.
+In fact \(m(c)=0\) in both cases. If \(V'(c)=\lambda w_c\),
+then \(V'-\lambda g=5H\): the difference has degree four,
+leading coefficient five, and roots \(0,a,b,c\).
+Integrating and evaluating at \(a,b\) gives \(\lambda N=-5L\),
+so \(m=L/\lambda\).
+Let \(M=p_{G,0}\). As above \(LJG-MJH=Vn\) with \(n\)
+affine, since its roots include \(0\) twice and \(a,b,c\).
+Differentiating at \(a,b\) gives \(\lambda n=L'M-M'L\)
+at both points, hence identically. At \(c\) the same derivative
+has the additional term \(L(c)G(c)\); since
+\(V'(c)=\lambda w_c\), this term vanishes. But \(G(c)\ne0\),
+so \(L(c)=0\) and \(m(c)=0\).
+
+At the first nonzero head value at clock zero before \(d\),
+if any, the input \(\bar g-w\) would still clear all its
+predecessors. The two affine equations there would give
+\(N(0)=L(0)=0\), forcing a triple zero of \(Vm\) and hence
+\(m(0)=0\). That contradicts the nonzero affine \(m\) with root
+\(c\ne0\). Thus \(\bar g-w\) clears all predecessors of the
+first \(d\). Its affine equation and that of \(H\) now give
+\(m(d)=0\), also impossible.
+
+This uses no assumed distinct head values, no division at the fourth clock, no reverse-score norm and no premise on \(Bw\).
 
 ## Four reverse scores give finitely many clock pencils
 
@@ -912,11 +911,9 @@ of real candidates.
 
 For example, \(BF_6\subset K\) is automatic in the \(r=4\)
 case above from the paid \(\mathbf wP_3\), before any global
-polynomial fit is assumed. It also holds in the \(r=2\) case
-above under its head-weight hypothesis, without the no-spill
-assumption. This proves finiteness of possible scored clock
-sets in these cases; it neither isolates all real parameters
-nor excludes all tableaux.
+polynomial fit is assumed. This proves finiteness of the
+possible scored clock sets; it does not by itself exclude any
+tableau on those clocks.
 
 ### Exact reconstruction: 80 real parameter values
 
@@ -1297,9 +1294,8 @@ polynomial clients.
 
 ## One good place excludes constant, singular and on-grid divisors
 
-Work in the real width-19 first-\(L_3\), full-primitive chart, in
-the established clients \(r=2,f_4=4\) with \(B\mathbf h\in K\),
-or \(r=4\). Let \(F=X(J_6+\tau J_5)\) and write
+Work in the real width-19 first-\(L_3\), full-primitive chart
+with \(r=4\). Let \(F=X(J_6+\tau J_5)\) and write
 \(DF-PQ_{r+1}=\mathcal T L\), \(\deg L\le1\), with
 \(D=1\) or \(D=R^2\) as above. On heads \(F=wQ_{r+1}\) and
 \(P=wD\). The actual \(E_4\) contrast
@@ -1348,9 +1344,7 @@ genuine \(E_6\) models \(XP,X^2P,\psi=X^3P-p_4F\), with \(p_4=[X^4]P\).
 For the third use head correction \(p_4Q_{r+1}-X^3 D\)
 and an actual mask correction. Since \(F=wQ_{r+1}\) and
 \(P=wD\) on each head, its total head read is zero.
-The correction has degree at most two for \(r=2\) by the
-leading degree-seven equality. For \(r=4\) and \(D=1\),
-\(\deg Q_5\le4\); for \(D=R^2\), the degree-nine equality
+For \(D=1\), \(\deg Q_5\le4\); for \(D=R^2\), the degree-nine equality
 cancels the degree-five head term. In every case the scalar
 degree is at most six and the correction is in the true head bank.
 If \(B_j=Jf_j\),
@@ -1539,9 +1533,8 @@ four orders. This rules out the regular off-grid arm.
 
 This exhausts \(r=4\) in the stated \(q=3\), first-\(L_3\)-surplus,
 full-primitive chart, including the rational head and its pole.
-It also exhausts the \(r=2,f_4=4,B\mathbf h\in K\) case, where the
-global fit is forced. Other forward flags and backward charts
-are not excluded by these arguments. The shared proofs are written
+Other forward flags and backward charts are not excluded by
+these arguments. The shared proofs are written
 and checked by exact replay, not by a Lean proof of an unrestricted
 ERK12 lower bound.
 
@@ -1678,149 +1671,11 @@ Together with the nonzero-score exit, this excludes all
 Other backward charts and other forward ranks remain
 separate; the overall real interval is still 19–20.
 
-### The two-head chart with a nonzero head score
-
-Retain \(r=2,f_4=4\) and the first-\(L_3\), full-primitive
-backward hypotheses, but do not assume \(Bh\in K\). The local
-algebra argument above uses only the equal local spans of
-\(L_3,W\) and genuine products through grade eight, so it still
-gives three mask classes and at most two nonmask classes per
-numerical clock. Gauge the true grade-four head \(w\) to zero on
-the masks. Earliest reconstruction copies every class and
-preserves diagonal clock marks. Each mask has zero ordinary
-pool and zero \(z\)-score: its indicator belongs to \(U\).
-The genuine \(w,Cw\in F_5\) pair to zero against \(E_6\)
-after multiplication by \(B\), at total grade at most eleven.
-Thus the corresponding rows restrict to \(zP_2\). Since
-there are at least four effective \(z\) labels, a polynomial
-and its clock mark can both fit in \(P_2\) only if the
-original polynomial has degree at most one. Hence
-\((Bw)^\top S=zR(c)\) with \(0\ne R\in P_1\).
-Here an effective label need not have nonzero pooled \(z\).
-
-Write \(F(c)=u+wQ_3(c)\) for a nonzero scalar relation
-from the rank-fourteen clock spread \(E_6+CE_6\), where
-\(u\in U,\ \deg F\le7,\ Q_3\in P_3\).
-The stage-one evaluation gives \(F(0)=0\).
-For \(H\in P_4\), true quadrature and the head score give
-\[
-  \int_0^1 F(X)H(X)\,dX
-   = b^\top F(C)H(C)\mathbf1
-   = z\,R(C)Q_3(C)H(C)\mathbf1 =0 .
-\]
-The last test is through degree eight. Thus
-\(F\in X\operatorname{span}(J_5,J_6)\) even when the scores
-are not all clean. This conclusion alone does not give
-the degree-330 norm.
-
-If all pooled \(z\) values vanish, each active \(z\) label
-has two nonmask classes with distinct \(w\)-values. Subtract
-their scalar relations to obtain \(Q_3=0\) on at least four
-labels, hence \(Q_3\equiv0\). Then \(F\) vanishes at every
-nonmask clock. There are at least six distinct nonzero
-ordinary clocks by quadrature (otherwise use \(X\) times
-the squared hull of those clocks), as well as the literal
-origin. Thus there are exactly seven nonmask clocks. There
-are thirteen nonmask classes and at most two per clock:
-six clocks are double and one is single. The row with
-entries \(z_i w_i\) annihilates all \(P_4\) clock marks by
-the genuine \(3+4+4\le11\) payment. Its pool is nonzero
-at each active double because the \(z\)-scores sum to zero
-and the two \(w\)-values are different. Vandermonde gives
-at least six active doubles, so all six are active. If
-\(R(0)\ne0\), the origin is the single clock: otherwise
-its clean class \(w=0\) would have \(z=0\), contradicting
-activity with the two opposite nonzero scores.
-
-The zero-pool case is impossible. To see why, use a genuine
-scalar input \(f(c)\), for \(f\in XP_4\), and subtract its
-three mask values times the mask indicators. The corrected
-input has unchanged scalar model and true grade at most
-\(\max(4,\deg f)\). At a first representative \(a\) where
-\(f\) kills all strictly preceding nonmask donors, its
-advance is zero by strictness. Hence \(Jf(a)=w_a p_f(a)\),
-with \(p_f\) affine for \(\deg f\le4\) and quadratic for
-\(\deg f=5\), by the actual \(F_5,F_6\) flags.
-
-Let \(s,x,y,t\) be the first four distinct nonzero nonmask
-clocks, in physical order. The first three have nonzero
-head values: integrate \(X\) times the squared hull of their
-preceding nonzero clocks. This primitive at the new clock
-is nonzero even for a negative clock. Set \(G=X(X-s)(X-x)\),
-\(H=G(X-y)\), and \(d=(x-y,y-s,s-x)\) on the first three
-clocks. The affine equations for \(G,XG\) say that
-\((1/w_a)_a\) lies in the kernel of the two rows
-\((d_a JG(a))_a,(d_a J(XG)(a))_a\).
-Take their cross product \(u\). With \(L\) the affine
-interpolant of \(u_a JH(a)\) at \(s,x\), and \(Q\) the
-quadratic interpolant of \(u_aJ(XH)(a)\) at \(s,x,y\),
-the remaining two evaluations at \(t\) imply
-\[
-                    L(t)J(XH)(t)-Q(t)JH(t)=0.
-\]
-If the two rows are dependent this equation holds trivially;
-if \(w_t=0\), both primitives vanish. Swapping \(s,x\)
-only changes the determinant's sign.
-
-There is no nonliteral origin score in reverse: for
-\(R(0)\ne0\) the origin is single, and for \(R(0)=0\)
-any other origin class has \(w\ne0\) and zero score by
-\((Bw)^\top S=zR(c)\). If no unit is scored, the
-[four-score argument](#four-reverse-scores-give-finitely-many-clock-pencils)
-uses only the six nonzero scored labels of this hull and
-the full primitive discrepancy rank. It places \(\tau\)
-on the same degree-330 norm. At \(T=177\bmod337\) the
-norm root and the six split clock roots are simple.
-The [existing good-place replay](q3-good-place-exits.py)
-lifts to \(T=76002\bmod337^2\) and proves the forward
-determinant nonzero for all 180 choices of the four
-primal labels. Because the norm is irreducible, every
-admissible parameter embeds at this place. The unique
-zero modulo 337 gives \(18535\ne0\bmod337^2\).
-
-If a unit is scored, the
-[paid reverse discrepancy tests](#the-scored-unit-parameter-is-excluded)
-before the marker lift still apply: their hypotheses are
-the fixed Lobatto hull and the true primitive discrepancy
-ranks, not that the head scores vanish. Four distinct
-nonunit scores before the unit are impossible. With at
-most three, the unit has \(z=0\), and repeated preceding
-scores at any one label have the same \(z/v\) ratio, where
-\(v\) is the ordinary score. Each double here has two
-opposite nonzero \(z\)-scores, so the unit would have to
-be the unique single clock. Thus \(R(0)=0\). At any other
-nonzero label \(a\), \(R(a)\ne0\) and both scores are
-nonzero with distinct ratios \(z/v=w/R(a)\). The two
-copies therefore cannot both be before the unit in reverse.
-All five other nonzero labels then have a representative
-before the unit in primal order. Their first four give
-the same forward determinant, now on the fixed Lobatto
-roots. The same replay rules out all 60 choices modulo
-787. This eliminates the scored unit without a marker lift.
-
-Thus some pooled \(z\) is nonzero. The true \(zP_8=0\) moments
-give at least ten nonzero pools. Off the possible root of
-\(R\) each such clock has an actual head phase, so there are
-at least nine distinct head clocks. If \(R(0)\ne0\), the
-literal-origin class \(w=0\) has \(z=0\). Its true comparison
-indicator lifts to \(E_6=W^\perp\), since \(K\) and \(zP_2\)
-kill it. Its scalar model \(p_0\) satisfies \(p_0(0)=1\)
-and is orthogonal to \(XP_4\) by the true moments through
-grade eleven. Thus \(p_0\in\operatorname{span}(J_5,J_6)\).
-There is a \(Q_2\in P_2\) such that on every nonorigin head
-\(p_0(c)=wQ_2(c)\); on a nonorigin clean class \(p_0(c)=0\).
-On each of the ten pooled labels the relation
-\(FQ_2=p_0Q_3\) holds: at a nonorigin head substitute
-both models, at a clean class both vanish, and if zero is
-active there is a head at zero forcing \(Q_3(0)=0\).
-The degrees are at most nine, so the identity holds over
-the whole field. The polynomial \(Q_2\) is nonzero since
-otherwise \(p_0\) vanishes on at least eight nonorigin head
-labels. Adjacent Jacobi polynomials are coprime and
-\(p_0(0)=1\). If \(F/X\) were not proportional to \(p_0\),
-then \(\gcd(F,p_0)=1\) and the identity would force
-\(p_0\mid Q_2\), contrary to the degrees. Hence
-\(F=\kappa Xp_0,\ Q_3=\kappa XQ_2\) with \(\kappa\ne0\).
-This yields a degree-two rational head description away
-from the zeros of \(Q_2\), not a global fitted polynomial
-or a tableau exclusion. No claim about a mixed pole is made.
+Together, the two-head exclusion above, the three-head exits,
+the rational and polynomial four-head arguments, and the
+[zero-core exclusion](../erk12-nineteen-minimal-sixth-zero-core/README.md)
+rule out the first-\(L_3\), full-primitive chart with
+\((f_5,f_6)=(5,6)\). Other backward charts and forward rank
+patterns remain; the unrestricted real interval is **19–20**.
+A single chart exclusion is not a Lean certificate for the
+stage bound.

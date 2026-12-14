@@ -1254,7 +1254,7 @@ This argument uses old quadrature exact through degree five. The next section tr
 
 ### Four and inexact five clocks at a full-rank aliased head
 
-For rational six-stage order-five heads with an alias and full \(E_3\), the minimum is nine in the [clean nonzero-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock). Without a clean nonzero clock, the result holds at **four** distinct old clocks and at **five** if the old rule [integrates degree five](#five-distinct-old-clocks-with-exact-degree-five-quadrature), the repeated clock is nonzero, or its two defects agree. This leaves the inexact five-clock case with unequal defects at the repeated origin open here. At **six** old clocks the [affine test and splitting certificate](#an-affine-test-for-three-added-rows-at-an-aliased-head) give conditional results; a general nine-stage construction is not proved. Fewer than four rational old clocks are impossible by the degree-four obstruction above. In the covered cases the [prefix-null test](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) already gives the lower bound of nine.
+For rational six-stage order-five heads with an alias and full \(E_3\), the minimum is nine in the [clean nonzero-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock). Without a clean nonzero clock, the result holds at **four** distinct old clocks and at **five** if the old rule [integrates degree five](#five-distinct-old-clocks-with-exact-degree-five-quadrature), the repeated clock is nonzero, or its two defects agree. At an [unequal repeated origin](#unequal-defects-at-the-repeated-origin), a cubic nonzero-clock interpolant or a dormant dirty stage also suffices. The remaining inexact five-clock case is the unequal origin with a quadratic interpolant and active dirty stage. At **six** old clocks the [affine test and splitting certificate](#an-affine-test-for-three-added-rows-at-an-aliased-head) give conditional results; a general nine-stage construction is not proved. Fewer than four rational old clocks are impossible by the degree-four obstruction above. In the covered cases the [prefix-null test](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) already gives the lower bound of nine.
 
 #### Common weight correction
 
@@ -1265,7 +1265,7 @@ For an inexact old rule, write
  m_s\coloneqq\sum_{i:c_i=s}(b_H)_i g_i .
  \tag{IC0}
 \]
-Let \(N\) be the old nodal polynomial, and \(Q\) the monic polynomial of the fresh clocks. Use \(L(X)=\ell X\) in (AF1). The old pure origin stage can supply any corrected origin total, with zero weight on dirty origin stages. On the distinct nodes of \(NQ\), correct each old total by \(\Phi(s)/(NQ)'(s)\), taking the old total at a fresh site to be zero. By (M4), the correction pays quadrature through degree five if \(\Phi=-R_0\) on six nodes or if \(\Phi\) is affine with slope \(-R_0\) on seven. At an untouched singleton the constraint (AF1) becomes
+Let \(N\) be the old nodal polynomial, and \(Q\) the monic polynomial of the fresh clocks. On the \(n\) distinct nodes of \(NQ\), correct each old total by \(\Phi(s)/(NQ)'(s)\), taking the old total at a fresh site to be zero. By (M4), the correction pays quadrature through degree five if \(\Phi\) has degree \(n-6\) and leading coefficient \(-R_0\). For \(L(X)=\ell X\), the old pure origin can supply any corrected origin total, with zero weight on dirty origin stages. At an untouched singleton the constraint (AF1) becomes
 \[
  \Phi(s)(g_s-L(s))+m_s N'(s)Q(s)=0.                         \tag{IC1}
 \]
@@ -1275,7 +1275,7 @@ At a recycled clock the new weight is the correction plus the sum of \((b_H)_i g
 
 Here \(R_0\ne0\) by the four-clock degree-five obstruction. By (M4) the three zero defect moments give \(m_sN'(s)=R_1\). If \(R_1=0\), active nonzero clocks could only be repeated, leaving at most three sites with the origin, impossible. In particular the origin repeats, and the multiplicities are either a triple origin or a double origin and a repeated nonzero clock.
 
-Recycle one nonzero clock, adding two fresh clocks \(x,y\). Set \(r=R_1/R_0\) and \(\Phi=-R_0\). The two untouched nonzero singletons require \(g_s=L(s)+rQ(s)\). Fit them by \(G(X)=rX^2+u_1X+u_0\). If \(u_0\ne0\), choose \(xy=u_0/r\) and \(\ell=u_1+r(x+y)\); then \(G=L+rQ\). The fresh pair varies rationally, and the slope \(\ell\) is nonconstant.
+Recycle one nonzero clock, adding two fresh clocks \(x,y\). Set \(r=R_1/R_0\) and \(\Phi=-R_0\), and take \(L(X)=\ell X\). The two untouched nonzero singletons require \(g_s=L(s)+rQ(s)\). Fit them by \(G(X)=rX^2+u_1X+u_0\). If \(u_0\ne0\), choose \(xy=u_0/r\) and \(\ell=u_1+r(x+y)\); then \(G=L+rQ\). The fresh pair varies rationally, and the slope \(\ell\) is nonconstant.
 
 For a triple origin, the three points \((s,g_s-rs^2)\) at the nonzero clocks cannot be collinear. A global fit \(G\) would give \(\int XG=\int X^2G=0\) by the old marked moments and \(\int X^3G=R_1-rR_0=0\) by the quadrature residual. Those three moments annihilate no nonzero quadratic. At most one pair of adjusted points is collinear with the origin, so choose a pair with \(u_0\ne0\); the recycled singleton then differs from \(G\), making its new weight nonzero away from its pole.
 
@@ -1283,7 +1283,7 @@ For a double origin recycle the repeated nonzero clock \(a\). If \(u_0=0\), the 
 
 #### Five old clocks with an unequal nonzero repeat
 
-Assume \(R_0\ne0\), let \(a\ne0\) be the repeated clock, and let \(U\) be the other three nonzero clocks. Here \(m_sN'(s)=R_1s\) by (M4), since the origin is a singleton with zero defect. If \(R_1=0\), only the origin and the repeated clock could be active. Thus \(R_1\ne0\), every nonzero group has nonzero first defect moment, and every nonzero singleton is active.
+Assume \(R_0\ne0\), let \(a\ne0\) be the repeated clock, and let \(U\) be the other three nonzero clocks. Here \(m_sN'(s)=R_1s\) by (M4), since the origin is a singleton with zero defect. Take \(L(X)=\ell X\) again. If \(R_1=0\), only the origin and the repeated clock could be active. Thus \(R_1\ne0\), every nonzero group has nonzero first defect moment, and every nonzero singleton is active.
 
 Let \(G(X)=u_2X^2+u_1X+u_0\) fit the defects on \(U\), with nodal polynomial \(Q_U\). We have \(u_0\ne0\): a polynomial \(X(u_2X+u_1)\) fitting the active defects outside just one nonzero clock \(a\) would give \(\int(X-a)G=\int X(X-a)G=0\) by eliminating that group's discrepancy from the first three defect moments. The determinant is \(-(10a^2-12a+3)/720\), nonzero over \(\mathbb Q\). This same obstruction applies with any nonzero clock in place of \(a\).
 
@@ -1302,3 +1302,31 @@ Group the equal old defects and suppose \(R_0\ne0\); the precision-five case is 
 To lift those data to the physical head, interpolate the three new defects first by a polynomial \(L\) of degree at most two. On the old groups put \(d_s=\beta_s(g_s-L(s))\), with \(\beta_s\) the prescribed combined old weight. The first defect and quadrature moments give \(\sum_s d_s s^j=-\int X^j L\) for \(j\le3\); the square moments give \(\sum_s d_s g_s=\sum_s d_s s g_s=0\). Since \(C\mathbf g\) is proportional to \(R(\mathbf c)\), this forces \(\int LR=0\) and hence \(L\) affine. On five groups the four pure powers through degree three together with \(\mathbf g\) form a basis: a cubic agreeing with \(P_2\) on the four nonzero nodes would be \(P_2\), which misses zero at the origin. Thus the old degree-four rule and paid defect moments give \(d_s=-(b_H)_sL(s)\) on each group.
 
 At a repeated nonzero clock this grouped equation excludes the pole, since the group is active and dirty. Split its weight by (AF1) on the two physical rows. At a repeated origin keep the old split when \(L(0)\ne0\), and split freely otherwise. The affine criterion now gives the higher defect reads and the physical rows; no rank-five relation for \(\mathbf h,\mathbf k\) is needed.
+
+#### Unequal defects at the repeated origin
+
+Assume \(R_0\ne0\). The old origin has defects \(0,u\), with \(u\ne0\); the other four clocks are nonzero singletons. Let \(N=XN_4\), with \(N_4\) the nodal polynomial of those four clocks, and let \(G_4\) be their defect interpolant of degree at most three. Write \(\gamma=[X^3]G_4\). By (M4), \(m_sN'(s)=M(s)\) for \(M(X)=\lambda+R_1X\). The old squared-defect identity gives
+\[
+ \lambda(G_4(0)-u)=R_1\gamma N_4(0).                            \tag{OC1}
+\]
+Indeed, at \(s\ne0\) the squared defect contributes \(M(s)G_4(s)/(sN_4'(s))\). Sum its two parts using \(\sum G_4(s)/N_4'(s)=\gamma\) and \(\sum G_4(s)/(sN_4'(s))=-G_4(0)/N_4(0)\); the dirty origin contributes \(\lambda u/N_4(0)\).
+
+If \(\lambda=0\), then \(R_1\ne0\) (otherwise no nonzero stage is active), so \(\gamma=0\). The dirty origin is dormant. The first two marked moments give \(\int XG_4=\int X^2G_4=0\), so \(G_4\) is a nonzero multiple of \(10X^2-12X+3\). Apply the [preceding grouped lift](#equal-defects-at-the-five-clock-repeat) on the effective groups with the pure origin only. Keep the dirty origin's output weight zero, which satisfies (AF1) regardless of \(L(0)\).
+
+Now suppose \(\gamma\ne0\), so (OC1) forces \(\lambda\ne0\). Put \(r=R_1/R_0\), \(\zeta=\sum_{s\ne0}s+([X^2]G_4-r)/\gamma\), and \(\Phi_1(X)=R_0(\zeta-X)\). Two fresh clocks and a recycled origin are governed by
+\[
+ \Phi_1(G_4-L)+MQ=-R_0\gamma N_4,                              \tag{OC2}
+\]
+with \(Q\) the fresh monic quadratic. Its quartic and cubic coefficients already agree by the choice of \(\zeta\). The solution for \(L\) is affine if the remaining numerator vanishes at \(\zeta\), namely \(M(\zeta)Q(\zeta)=-R_0\gamma N_4(\zeta)\). This identity imposes (IC1) at all old nonzero clocks.
+
+* If \(M(\zeta)\ne0\) and \(N_4(\zeta)\ne0\), fix the resulting nonzero \(Q(\zeta)\) and choose rational fresh pairs of that product about \(\zeta\). Varying their sum changes \(L(0)\) with slope \(\lambda/R_0\), so avoid the poles \(0,u\). The new origin weight has numerator
+  \[
+    R_0\zeta(G_4(0)-u)+R_0\gamma N_4(0)
+      =R_0\gamma N_4(0)M(\zeta)/\lambda\ne0
+  \]
+  over \(N_4(0)Q(0)(L(0)-u)\), by (OC1) and the constant term of (OC2). At any dormant nonzero clock, (AF1) lets the compatible pole weight supply the corrected total.
+* If \(M(\zeta)=N_4(\zeta)=0\), the divisibility condition is automatic. Take \(Q(0)=u/r\ne0\), which makes \(L(0)=0\) by (OC1)–(OC2). Split the corrected origin total between the old pure and new origin with nonzero new weight; set the old dirty weight to zero. The dormant site \(\zeta\) needs no weight correction. Generic rational fresh pairs of the fixed product give nonzero fresh weights.
+* If \(k=\zeta\) is old nonzero and \(M(k)\ne0\), recycle \(k\) and the origin and add one fresh \(t\). The quadratic interpolant \(G\) off \(k\) among the nonzero sites has leading coefficient \(r\), since \(G_4-G=\gamma N_4/(X-k)\). Use \(\Phi=-R_0,\ Q=X-t\) and \(L=G-MQ/R_0\). The recycled \(k\) has \(G_4(k)\ne G(k)\), so its new weight is nonzero away from its pole. At the origin the numerator over \(N_4(0)Q(0)(L(0)-u)\) is \(-R_0(G(0)-u)\), nonzero because \(G(0)-u=\gamma N_4(0)M(k)/(\lambda k)\). Vary \(t\) to avoid the poles and collisions.
+* If \(M(\zeta)=0\) but \(\zeta=\theta\) is not old, take three fresh clocks. Now \(M=R_1(X-\theta)\). The polynomial \(F=(X-\theta)G_4-\gamma N_4\) is cubic with leading coefficient \(r\), \(F(\theta)=-\gamma N_4(\theta)\ne0\), and \(F(0)=-\theta u\) by (OC1). Choose split monic cubic \(Q\) with \(Q(\theta)=F(\theta)/r\ne0\), by fixing the product of the three offsets from \(\theta\). Set \(L=(F-rQ)/(X-\theta)\) and \(\Phi=-R_0(X-\theta)^2\). This pays (IC1) at each old nonzero clock, since \(g_s=F(s)/(s-\theta)\). At the origin \(rQ(0)=\theta(L(0)-u)\ne0\), and the correction \(\Phi(0)/(NQ)'(0)=\lambda/(N_4(0)(L(0)-u))\) is exactly the dirty origin's change in (AF1). Leave the pure old origin weight unchanged. All three fresh weights are nonzero.
+
+The affine criterion gives three physical rows in each case. For an inexact unequal origin with \(\lambda\ne0\) and \(\gamma=0\), these arguments do not prove a continuation.

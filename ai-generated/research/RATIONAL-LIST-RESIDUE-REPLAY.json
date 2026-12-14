@@ -1,0 +1,87 @@
+{
+  "accepted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "actual_sources_sha256": {
+    "RKCert.ReviewedNative.DirectedRatBox": "cba5b539a8b789e8fdb714966e4f76dc36340e89193d31ded813abc16ddd5865",
+    "RKCert.ReviewedNative.IntegerPolyClearDen": "0d84b8df083441f28e3dcc034f3051c43bc720f5582f5b3d4a697325cfa41309",
+    "RKCert.ReviewedNative.IntegerPolyPacking": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "RKCert.ReviewedNative.IntegerPolyRootReplay": "d9ddcbf697d52832eafa2d7de4b2ff3c4259553d48e431cffa87dba693805e57",
+    "RKCert.ReviewedNative.RationalListResidue": "837d0091296ff85a9ac1a4866625670f4626d755d1d6fea3f986a2ae2c7e0f24",
+    "RKCert.ReviewedNative.SmallIntegerRootResidue": "131beabab70e46616af1871a2c660f2265aa8c9481d481ec1fc333c3a23f7da4",
+    "RationalListResidueDegree28Fixture": "aba26fe92138a26d440bb62fafa345df030faa9cc9a7594d0689e1c662415d98"
+  },
+  "axioms_log_sha256": "86799efb42cbb7d4f78a0121d19711833de776ccdd5161f9cd6d798382da94b2",
+  "closed_fixture_scope": [
+    "degree28 monic boundary",
+    "mixed rational denominators",
+    "provided grouped inverse",
+    "rooted y reciprocal"
+  ],
+  "externals_verified": 9,
+  "first_party_closure": 7,
+  "historical_4_34_unparenthesized_failure_log_sha256": "7449d2e5252e1c66f81eb506c1df1100dd655a378a68f1b3bb7ccdebd027388d",
+  "historical_4_36_original_legacy_receipt_sha256": "10a93d732de1aff39fe9871dda37544f6230889aa661649ac3fd5c5f12d31930",
+  "legacy_parenthesis_repair": {
+    "after": "d9ddcbf697d52832eafa2d7de4b2ff3c4259553d48e431cffa87dba693805e57",
+    "all_public_heads_and_import_lines_unchanged": true,
+    "before": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "historical_raw_failure_sha256": "7449d2e5252e1c66f81eb506c1df1100dd655a378a68f1b3bb7ccdebd027388d",
+    "mechanical_patch_sha256": "3d6e29b61d75d815b842390485a3699a6bb8fefa5cce156fda977f1dc525ba91",
+    "module": "RKCert.ReviewedNative.IntegerPolyRootReplay",
+    "rule": "Prefix the right parenthesis of Boolean conjunction before = true, avoiding Bool-to-Prop coercion of the tail."
+  },
+  "locally_recompiled_original_provider_count": 5,
+  "mechanical_new_source_repair": {
+    "after_sha256": "837d0091296ff85a9ac1a4866625670f4626d755d1d6fea3f986a2ae2c7e0f24",
+    "all_other_source_bytes_in_scope_unchanged": true,
+    "before_sha256": "2d50479596e744ea3917556d730577ab4c54ec2c9b9a8318c7d9a427f359c7c2",
+    "combined_patch_sha256": "953d294cb9653e47accf66dc1d2480e27b470b6b44fe0f11267a1c97d986316d",
+    "diagnostic_sha256": "278770bb8d16dd49daa19439858fb3107691f6a9c841bc6c3cfcbdf64d7d390a",
+    "intermediate_diagnostic_sha256": "6e0101f45db15315b0d3b621b8b5557ceb160478892e4b2093e435947ffdfbb6",
+    "intermediate_source_sha256": "ae524ccbc76cba141eeee052e3b9f6b49702104f36f12ddde465f40d8a571a04",
+    "patch_sha256": "90757ba9bf845e590c92a84a2f55a8f4e25629a33260f19be2326aafe6108ec3",
+    "scope": [
+      "explicit Horner/list unfolding in eval_fractions",
+      "remove three unused field_simp continuations",
+      "omit automatically included unused CharZero in eval_one",
+      "Explicit Int lambda input in fractions eliminates the unintended lifted input-list coercion without changing its mathematical definition."
+    ]
+  },
+  "native_replays": 7,
+  "pins": {
+    "4.34.1": {
+      "artifacts_out_sha256": "4fedc362498d08b113759860dcc4ad46b55182ba6033f7c3fa3ae639b501423c",
+      "inputs_sha256": "bcbc41dbccf5f8141cae6d4e618ca9c216ef141b8c97245b7c1b05e9239e98e4",
+      "known_old_warning_retained_sha256": "61fd4ca6850bfdbdae409933ad71ef21b25b0394e9ab9e2992df2abebb43e065",
+      "manifest_sha256": "9803ae7ad66ec54636c1ee0b784b9e116f5c70a25bc3dcc6640d7f09a3c7c497",
+      "receipt_sha256": "549b11d001d2c1412072772cc14d7f6e41627d7a9222a1e518759c8b521fdc48"
+    },
+    "4.36.0": {
+      "artifacts_out_sha256": "3e892080c5184a24f03612ad824abc7afe74f5f04a3067271427d370c0dda463",
+      "inputs_sha256": "89ef4f2eb3cfb20ec5eef73f0753b8664de67b10bc2ff338865a086e67fe13d3",
+      "known_old_warning_retained_sha256": "1370f12a44d90bcf2b3c32d56516a710c24d9d347941fea2bcb79aaa9c930c11",
+      "manifest_sha256": "5674303254e92ea0b2d1c29a19fc3dd72a782e946bdd56196f1738a5ddddd13a",
+      "receipt_sha256": "c4bc835e3840fdd5edd6d66efbd1df0e34bd62103d9e167997f130e19eaae7c5"
+    }
+  },
+  "proposed_sources_sha256": {
+    "RKCert.ReviewedNative.RationalListResidue": "2d50479596e744ea3917556d730577ab4c54ec2c9b9a8318c7d9a427f359c7c2",
+    "RationalListResidueDegree28Fixture": "aba26fe92138a26d440bb62fafa345df030faa9cc9a7594d0689e1c662415d98"
+  },
+  "same_exact_bytes_for_all_seven_source_modules": true,
+  "scope_exclusion": "not a tableau witness or nonlinear stage proof",
+  "source_pin": "7f1de32822e7edd78860cb31c122d2de0a31b866",
+  "targets": [
+    "RKCert.ReviewedNative.IntegerPolyRootReplay",
+    "RKCert.ReviewedNative.DirectedRatBox",
+    "RKCert.ReviewedNative.IntegerPolyClearDen",
+    "RKCert.ReviewedNative.IntegerPolyPacking",
+    "RKCert.ReviewedNative.SmallIntegerRootResidue",
+    "RKCert.ReviewedNative.RationalListResidue",
+    "RationalListResidueDegree28Fixture"
+  ],
+  "original_dual_receipt_sha256": "6ffe1df11021fcba9dd7ac5bb15e6bf482ac83712d05e9d6527166668e92b28e"
+}

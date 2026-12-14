@@ -90,7 +90,7 @@ theorem eval_zeroed {p : ZP} (h : zeroed p = true) (x : K) : eval p x=0 := by
   induction p with
   | nil => rfl
   | cons a p ih =>
-    have hh : decide (a=0) && zeroed p = true := h
+    have hh : (decide (a=0) && zeroed p) = true := h
     rcases Bool.and_eq_true_iff.mp hh with ⟨hA,hP⟩
     rw [eval,of_decide_eq_true hA,ih hP]
     simp

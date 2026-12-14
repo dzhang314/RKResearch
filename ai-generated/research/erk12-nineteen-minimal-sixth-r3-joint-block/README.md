@@ -854,14 +854,29 @@ is therefore nonzero of degree at most six. It already has
 the four distinct roots \(0,t,u,w\), leaving at most two
 choices for the fourth score \(x\).
 
-To turn this into a pencil constraint, recover the first three
-ratios from the earlier two Hermite equations. Normalize the
-ratio at \(w\) to one. The ratios at \(t,u\) are the Hermite
-cardinals \(A(t,u,w),A(u,t,w)\) divided by the affine weights
-\((w-u)/(t-u),(w-t)/(u-t)\), respectively. Interpolate \(p,q\)
-using the displayed score relations. Multiplication of the
-determinant by \(t^2u^2(t-u)^3(t-w)(u-w)\) clears all label
-denominators; rational constants come only from the primitives.
+To turn this into a pencil constraint, normalize \(v_w/z_w=1\)
+and recover the other two ratios from the earlier Hermite
+cardinals. Interpolate \(p,q\) using those three ratios. Exact
+cancellation in the resulting determinant gives
+\[
+ F_0(x)q(x)-G_0(x)p(x)=
+ \frac{wx(x-t)(x-u)(x-w)}{120(t-u)^2}
+       \big(\gamma_0+\gamma_1 x+\gamma_2 x^2\big).
+\]
+Here \(a\coloneqq t+u,\ b\coloneqq tu\), and the coefficient
+polynomials are
+\[
+\begin{aligned}
+\gamma_0&=-4ab^2w+14b(a^2-2b)w^2-10abw^3,\\
+\gamma_1&=2ab^2+(-15a^2b+48b^2)w+(3a^3-18ab)w^2
+                         +(-5a^2+40b)w^3,\\
+\gamma_2&=2a^2b-12b^2+(-2a^3+18ab)w+(4a^2-32b)w^2 .
+\end{aligned}
+\]
+The replay verifies this as a rational polynomial identity.
+The prefactor is nonzero under the four-score hypotheses,
+so the symmetric numerator in the first pair is enough. Its
+individual degrees in \(t,u,w,x\) are at most \(3,3,3,2\).
 
 To get that scalar relation, suppose \(BF_6\subset K\) and
 \(\operatorname{rank}E_7=14\) in the shared backward chart.
@@ -881,19 +896,46 @@ of those labels, of degree at most eleven). Thus the monic
 scalar relation is \(F=X(J_6+\tau J_5)\). This does not require
 any mask or phase copies.
 
-If the unit scores, the single parameter
-\(\tau=-J_6(1)/J_5(1)=-7/26\) handles that possibility. Otherwise
-all distinct reflected scores are nonzero. Take the product of
-the cleared determinant over the 840 ordered distinct quadruples
-of the **seven** reflected roots, including 1 for the origin.
-This avoids any additional origin chronology assumption. The
-product is symmetric in the six roots from the pencil and is a
-rational polynomial in \(\tau\). Every actual unit-free
-candidate must annul it. The [shared replay](q3-r3-clean-jacobi.py)
-proves it is not identically zero: at \(\tau=0\) modulo the prime
-40849, the seven reflected labels are distinct and nonzero;
-all 840 factors are nonzero (product 18196). This is an exact
-nonzero specialization, not exclusion by reduction modulo a prime.
+If the unit scores, the parameter must be
+\(\tau=-J_6(1)/J_5(1)=-7/26\), treated below. Otherwise take
+products of the reduced factor over the unordered first pair
+and ordered third and fourth labels from the six reflected
+pencil roots and the fixed reflected origin \(1\). Split them
+by the role of that fixed label, so every product is separately
+symmetric in the six moving roots:
+
+| Reflected origin | Factors | Degree in \(\tau\) | Value at \(\tau=0\bmod40849\) | Leading coefficient mod 2267 |
+|---|---:|---:|---:|---:|
+| Absent | 180 | 330 | 25755 | 1972 |
+| In the first pair | 120 | 160 | 32781 | 98 |
+| Third | 60 | 80 | 5263 | 142 |
+| Fourth | 60 | 90 | 7793 | 675 |
+
+For each row, count the occurrences of a given moving root in
+the first pair, third and fourth positions with weights
+\(3,3,2\). The counts are respectively \((60,30,30)\),
+\((20,20,20)\), \((20,0,10)\), and \((20,10,0)\).
+These give the individual-degree ceilings in the table.
+A symmetric polynomial with individual degree at most \(D\)
+is a polynomial in elementary symmetric functions of ordinary
+degree at most \(D\): eliminate its lexicographically leading
+sorted exponents \(\lambda_i\) by the product
+\(e_1^{\lambda_1-\lambda_2}\cdots e_6^{\lambda_6}\), whose
+ordinary \(e\)-degree and individual root degree are at most
+\(\lambda_1\le D\). Here each \(e_i\) is affine in \(\tau\).
+The [shared replay](q3-r3-clean-jacobi.py) verifies that the
+degree ceilings are attained. As \(|\tau|\) grows, five roots
+converge to the five simple reflected \(J_5\) roots and the
+remaining one is \(\tau+O(1)\), by the \(Y^5\) coefficient
+\(-\tau-36/13\) of the monic reflected pencil. For each factor
+with the escaping root, take its top coefficient in that slot;
+otherwise evaluate at the limiting roots. These four leading
+products are nonzero modulo the split prime 2267 for reflected
+\(J_5\). The replay separately confirms the \(\tau=0\) products
+modulo 40849. Thus the exact enumeration can use four
+polynomials of degree at most 330, rather than one larger
+one. The modular values certify polynomial degrees and
+nonvanishing, not absence of real candidates.
 
 For example, \(BF_6\subset K\) is automatic in the \(r=4\)
 case above from the paid \(\mathbf wP_3\), before any global
@@ -902,3 +944,91 @@ above under its head-weight hypothesis, without the no-spill
 assumption. This proves finiteness of possible scored clock
 sets in these cases; it neither isolates all real parameters
 nor excludes all tableaux.
+
+### The scored-unit parameter is excluded
+
+Use the same chart with \(BF_6\subset K\) and full primitive
+rank: the five true comparison discrepancies span \(WS=zP_2\).
+We show that a scored unit would lift to a forbidden actual
+grade-six marker. Here unit refers to a nonzero score at a
+numerical unit in the comparison, not a unit stage with
+zero comparison weight.
+
+Let \(k\) be the number of distinct nonunit scores before the
+first unit in reverse order. When \(k\le2\), work first on
+inputs \(P_3\), whose comparison discrepancy span has
+dimension at most two. Use the evaluations \(E_t(Q)=Q(t)\)
+and \(M_t(Q)=JQ(t)\) at reflected clocks.
+
+* If \(k=0\), all five discrepancies vanish at the unit and
+  earlier raw rows: there are no preceding scored inputs.
+* If \(k=1\), with preceding label \(t\ne0\), any nonzero
+  \(E_t\) donor coefficient through the first unit would
+  fill the two-dimensional span \(\langle E_t,M_t\rangle\)
+  because the first \(t\)-score gives pure \(M_t\). At the
+  first later different nonunit label, the test
+  \((Y^2(Y-t)^2)'\in P_3\) kills that span and all prior
+  \(t,0\) donors, but its primitive does not vanish there.
+  Thus through the unit all those donor coefficients are
+  zero: raw rows and the unit have zero discrepancy, and
+  rows scored at \(t\) have proportional discrepancies.
+* If \(k=2\), the test \((Y(Y-t)^2)'\) at the second distinct
+  label \(u\) rules out an earlier \(E_t\) component and
+  shows that its functional \(\alpha E_t-v_u M_u\) is
+  independent of \(M_t\). These two functionals span the
+  whole space on \(P_3\), and this span has trivial
+  intersection with \(\langle E_t,E_u\rangle\) by the
+  anchored Hermite independence. The unit and raw rows
+  therefore have zero donor pools, and the donor
+  coefficients on each preceding scored label are
+  proportional to its own score.
+
+These are statements about the actual evaluation coefficients,
+so the zero and proportional row statements also hold for the
+degree-four discrepancy.
+
+For the later-unit case, the fixed scalar hull is
+\(F=X(X-1)D_5\), with \(D_5\) orthogonal for \(X(1-X)\,dX\).
+The [replay](q3-r3-clean-jacobi.py) checks the six eligible
+nonzero reflected labels (including the optional origin)
+modulo 787. The reflected \(D_5\) splits at
+\(21,253,394,535,767\). Every four-score reduced factor is
+nonzero. For each unordered first pair and third label, the
+interpolants \(p=p_0+p_1Y,\ q\) also satisfy
+\(p_1\ne0\) and \(p_1^2q(-p_0/p_1)\ne0\), hence have no
+common root. These exact nonzero statements transfer to
+every corresponding real ordering: the Lobatto leading
+coefficient is a unit, the five roots reduce bijectively to
+the checked simple residues at any place over 787, and every
+denominator is a unit there.
+
+The four-score determinant now rules out \(k\ge4\).
+If \(k=3\), use \(H\) and \(YH\) from the four-score test.
+Both inputs kill every preceding scored donor, and both
+primitive values vanish at the unit. Coprimality of \(p,q\)
+therefore forces the unit and every earlier raw row to
+have \(z=0\). For repeats of a preceding label, subtract
+the two discrepancy functionals after division by their
+nonzero scores. The primitive terms cancel, leaving only
+an evaluation combination on the three labels, killed by
+both inputs. If their \(z/v\) ratios differed, that shared
+label would be a common root of \(p,q\). Thus the same
+score proportionality holds when \(k=3\).
+
+In each case the unit indicator and all separate ordinary-neutral
+directions strictly before it in reverse kill \(WS\).
+Their actual \(S\)-lifts are therefore in \(E_6\), and the
+localized neutral lifts have zero origin and ordinary pools,
+so belong to \(U\). If there are \(m\) strictly preceding
+representatives and \(k\) distinct scored labels, these
+lifts account for \(m-k\) independent pure directions.
+The earlier primal prefix has \(15-m\) retained independent
+local reads because \(K\) is the maximal invariant part
+of \(W\). After the origin anchor and the at most
+\(5-r-(m-k)\) pure directions still visible there, the marker
+has at least \(9+r-k\ge6+r\) actual reveals. Its true nonzero
+unit score forces the \(XD_5\) model by the anchored ordinary
+moments. The [actual early-only marker
+veto](../erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#1-broad-ingress-noninvariance-and-the-true-forward-marker)
+excludes it. This removes the scored-unit exception without
+any fitted-degree or flat-grade-seven assumption.

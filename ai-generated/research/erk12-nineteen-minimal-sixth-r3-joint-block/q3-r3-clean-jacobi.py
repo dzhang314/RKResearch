@@ -1,7 +1,7 @@
 """Exact real exclusion of the quadratic and cubic clean-Jacobi fits. SymPy + Fraction."""
 from fractions import Fraction as Q
-from itertools import permutations
-from math import isqrt, prod
+from itertools import combinations, permutations
+from math import comb, factorial, isqrt, prod
 import sympy as s
 
 GRID=10**360
@@ -154,47 +154,122 @@ def cubic():
     assert allcount==288
     print('Resultant: zero-clock factors rejected, all 12 real cubic candidates and all 288 ordered reverse triples excluded exactly.')
 
+def core(t,u,w,x):
+    A=t+u; B=t*u
+    c0=-4*A*B**2*w+14*B*(A**2-2*B)*w**2-10*A*B*w**3
+    c1=2*A*B**2+(-15*A**2*B+48*B**2)*w+(3*A**3-18*A*B)*w**2+(-5*A**2+40*B)*w**3
+    c2=2*A**2*B-12*B**2+(-2*A**3+18*A*B)*w+(4*A**2-32*B)*w**2
+    return c0+c1*x+c2*x**2
+
 def four_score_norm():
-    """Show the reflected clean-pencil norm is nonzero at tau=0."""
+    t,u,w,x=s.symbols('t u w x'); nodes=[t,u,w]
+    a=t+u+w; b=t*u+t*w+u*w; c=t*u*w
+    F=lambda y:y**4/4-a*y**3/3+b*y**2/2-c*y
+    G=lambda y:y**5/5-a*y**4/4+b*y**3/3-c*y**2/2
+    R=lambda t,u,w:w*(w-u)*(t*(t-u)-(3*t-u)*(w-t))/(t*t*(t-u)**2)
+    weights=[R(t,u,w),R(u,t,w),1]
+    exact=sum(r*(G(x)*F(i)-F(x)*G(i))*s.prod((x-j)/(i-j) for j in nodes if i!=j) for i,r in zip(nodes,weights))
+    reduced=w*x*(x-t)*(x-u)*(x-w)*core(t,u,w,x)/(120*(t-u)**2)
+    assert s.cancel(exact-reduced)==0
+    p=s.Poly(core(t,u,w,x),t,u,w,x)
+    assert p.total_degree()==6 and [p.degree(y) for y in (t,u,w,x)]==[3,3,3,2]
+    assert s.expand(core(t,u,w,x)-core(u,t,w,x))==0
+    print('Exact reduced six-degree polynomial identity verified.')
     prime=40849
     assert all(prime % j for j in range(2,isqrt(prime)+1))
     roots=[10540,20031,30959,32165,32431,40415]
-    cert=J6.as_expr().subs(X,1-X)
+    cert=s.Poly(J6.as_expr().subs(X,1-X),X)
     assert len(set(roots))==6 and all(t not in (0,1) for t in roots)
+    assert all(sum(int(a.p)*pow(int(a.q),-1,prime)*pow(t,k,prime)
+                   for (k,),a in cert.terms())%prime==0 for t in roots)
+    groups=origin_role_products(roots+[1],lambda *v:core(*v)%prime)
+    products=[prod(g)%prime for g in groups]
+    assert products==[25755,32781,5263,7793]
+    print(f"Four reduced norm factors nonzero at tau=0 mod {prime}; products={products}")
+
+def origin_role_products(labels,value):
+    groups=[[],[],[],[]]
+    for t,u in combinations(labels,2):
+        for w,x in permutations([i for i in labels if i not in (t,u)],2):
+            role=1 if 1 in (t,u) else 2 if w==1 else 3 if x==1 else 0
+            groups[role].append(value(t,u,w,x))
+    assert [len(g) for g in groups]==[180,120,60,60] and all(all(g) for g in groups)
+    return groups
+
+def leading_norm_check():
+    # Five bounded roots tend to reflected J5. None marks the escaping root.
+    prime=2267
+    assert all(prime%j for j in range(2,isqrt(prime)+1))
+    limit=[849,968,1034,1478,1856]
+    cert=s.Poly(J5.as_expr().subs(X,1-X),X)
+    assert len(set(limit))==5 and all(t not in (0,1) for t in limit)
+    assert all(sum(int(a.p)*pow(int(a.q),-1,prime)*pow(t,k,prime)
+                   for (k,),a in cert.terms())%prime==0 for t in limit)
+    def top(*v):
+        if None not in v:
+            return core(*v)%prime
+        i=v.index(None)
+        degree=(3,3,3,2)[i]
+        # For a degree-d polynomial, the d-th forward difference is d! times its leader.
+        difference=sum((-1)**(degree-j)*comb(degree,j)*core(*(v[:i]+(j,)+v[i+1:]))
+                       for j in range(degree+1))
+        return difference*pow(factorial(degree),-1,prime)%prime
+    groups=origin_role_products(limit+[None,1],top)
+    products=[prod(g)%prime for g in groups]
+    assert products==[1972,98,142,675]
+    print(f"Exact leading coefficients of the four norms mod {prime}: {products}.")
+
+def fixed_unit_check():
+    prime=787
+    assert all(prime%j for j in range(2,isqrt(prime)+1))
+    roots=[21,253,394,535,767]
+    d5=[-1,20,-120,300,-330,132]
+    assert all(sum(a*(Q(1,k+j+2)-Q(1,k+j+3))
+                   for k,a in enumerate(d5))==0 for j in range(5))
+    assert len(set(roots))==5 and all(i not in (0,1) for i in roots)
+    assert all(sum(a*pow(1-t,k,prime) for k,a in enumerate(d5))%prime==0 for t in roots)
+    labels=roots+[1]
     def div(a,b):
-        return int(a)*pow(int(b)%prime,-1,prime)%prime
-    assert all(sum(div(a.p,a.q)*pow(t,k,prime)
-                   for (k,),a in s.Poly(cert,X).terms())%prime==0
-               for t in roots)
-
-    def ratio(t,u,w):
-        return div(w*(w-u)*(t*(t-u)-(3*t-u)*(w-t)),t*t*(t-u)**2)
-
-    def factor(t,u,w,x):
-        a,b,c=t+u+w,t*u+t*w+u*w,t*u*w
-        def F(y):
-            return (div(y**4,4)-div(a*y**3,3)+div(b*y*y,2)-c*y)%prime
-        def G(y):
-            return (div(y**5,5)-div(a*y**4,4)+div(b*y**3,3)-div(c*y*y,2))%prime
-        labels=(t,u,w)
-        amps=(ratio(t,u,w),ratio(u,t,w),1)
-        denominators=[prod(i-j for j in labels if j!=i) for i in labels]
-        assert sum(div(-k*F(i),d) for i,k,d in zip(labels,amps,denominators))%prime==0
-        kernels=[div(prod(x-j for j in labels if j!=i),d)
-                 for i,d in zip(labels,denominators)]
-        p=sum(-k*F(i)*l for i,k,l in zip(labels,amps,kernels))%prime
-        q=sum(-k*G(i)*l for i,k,l in zip(labels,amps,kernels))%prime
-        clear=t*t*u*u*(t-u)**3*(t-w)*(u-w)
-        return clear*(F(x)*q-G(x)*p)%prime
-
-    # Include the reflected origin, without requiring it to score last.
-    factors=[factor(*q) for q in permutations(roots+[1],4)]
-    assert len(factors)==840 and all(factors)
-    norm=prod(factors)%prime
-    assert norm==18196
-    print(f"840 ordered four-score factors nonzero at tau=0 mod {prime}; cleared norm={norm}")
+        return a*pow(b%prime,-1,prime)%prime
+    product=res_product=1
+    count=resultants=0
+    for t,u in combinations(labels,2):
+        for w in labels:
+            if w in (t,u):
+                continue
+            others=[x for x in labels if x not in (t,u,w)]
+            aa,bb,cc=t+u+w,t*u+t*w+u*w,t*u*w
+            def F(y):
+                return (div(y**4,4)-div(aa*y**3,3)+div(bb*y*y,2)-cc*y)%prime
+            def G(y):
+                return (div(y**5,5)-div(aa*y**4,4)+div(bb*y**3,3)-div(cc*y*y,2))%prime
+            def a_i(t,u,w):
+                return div(w*(w-u)*(t*(t-u)-(3*t-u)*(w-t)),t*t*(t-u)**2)
+            p,q=[0,0,0],[0,0,0]
+            for i,a in zip((t,u,w),(a_i(t,u,w),a_i(u,t,w),1)):
+                j,k=[z for z in (t,u,w) if z!=i]
+                pf=div(-a*F(i),(i-j)*(i-k))
+                qf=div(-a*G(i),(i-j)*(i-k))
+                for n,h in enumerate((j*k,-j-k,1)):
+                    p[n]=(p[n]+pf*h)%prime
+                    q[n]=(q[n]+qf*h)%prime
+            assert p[2]==0 and p[1]
+            res=(p[1]**2*q[0]-p[0]*p[1]*q[1]+p[0]**2*q[2])%prime
+            assert res
+            res_product=res_product*res%prime
+            resultants+=1
+            for x in others:
+                value=core(t,u,w,x)%prime
+                assert value
+                product=product*value%prime
+                count+=1
+    assert count==180 and resultants==60
+    assert product==671 and res_product*res_product%prime==361
+    print(f"Fixed unit pencil: {count} reduced factors and {resultants} coprime tests nonzero mod {prime}.")
 
 if __name__=='__main__':
     quadratic()
     cubic()
     four_score_norm()
+    leading_norm_check()
+    fixed_unit_check()

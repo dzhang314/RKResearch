@@ -1,0 +1,136 @@
+{
+  "authored_source_sha256": {
+    "export-primitive-f-tree.py": "5b3e38d911784c64f3164f2ff143413986916a608275d3587ff1340b62205247",
+    "src/AuditSDIRK8PrimitiveFLeaves.lean": "b4727b861ab70a925c9db69d89a199839a0dd3b4e0b288870af600bd78fab4f1",
+    "src/AuditSDIRK8PrimitiveFMultiplication.lean": "5113213866cb078067b5203bfcb1e36f09dca4e473d7e14a2ec16ef694a55cfa",
+    "src/AuditSDIRK8PrimitiveFNormalization.lean": "85e39d2d60e176c5d7fb019166299ff2f651ed7a5c830e90caa46721f36b6329",
+    "src/PrimitiveFComplete.lean": "95fca1022cc07d075bcbc43b011d1d080407ae0e59bf4855e02be69dc8d25015"
+  },
+  "generated_source_sha256": {
+    "src/PrimitiveFBand0.lean": "ba6bd3d1043f40b68b99dd4411afea1e9d85a20422cddb126181206c47218ce5",
+    "src/PrimitiveFBand1.lean": "26fe9da8dfc2ed09f621d446919c25075fef2832d482a40196099b8eaf47f047",
+    "src/PrimitiveFBand2.lean": "72c2842fcaee8d6fd4a0e67930e208d98051816601e6e2193b1cb69b2798d76f",
+    "src/PrimitiveFBand3.lean": "37c0afe6c0b23825404c96241922de0f05693aa756cdfbf0f79ced4aacffdfcc",
+    "src/PrimitiveFBand4.lean": "746c139d5113f4dad207c48d4a06a81291349547398850af39ad21f9a96ae910",
+    "src/PrimitiveFGrid0.lean": "2dab5ef9fbf9f0c319389e2664d202820cdc92760d122665fd1011aa6663eb78",
+    "src/PrimitiveFGrid1.lean": "b1e12fc44bac129f0d1fccce3f822176ea7624ae53a8c5cd2c27343e9db1e7b5",
+    "src/PrimitiveFGrid2.lean": "676b7cea691e03df1f80c1df5cb2d2daf9c3261e231fce865af182e81b482452",
+    "src/PrimitiveFGrid3.lean": "1021e241bbff3d6d06452f542ad7ffcd7e03272dc13563296f96999b17d8ca3d",
+    "src/PrimitiveFGrid4.lean": "dfc4cb7765cc4abfddfdf369a27c4d7ac2fab176aec3e4d848ad178e5f1c883b",
+    "src/RKCert/ReviewedNative/SDIRK8PrimitiveFData.lean": "23d597651706e6db4bd73a047ce2da95aee99f524ccccf47825d15f46eeba2ce"
+  },
+  "normalized_moment_scale": "d^40 outside the product",
+  "not_checked": [
+    "semantic identification of the five normalized Q moments",
+    "constructor reciprocal",
+    "full tableau order"
+  ],
+  "pins": {
+    "4.34.1": {
+      "compile_logs_sha256": {
+        "AuditSDIRK8PrimitiveFLeaves": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8PrimitiveFMultiplication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8PrimitiveFNormalization": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand0": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand1": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand3": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand4": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFComplete": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid0": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid1": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid3": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid4": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveFData": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel_logs_sha256": {
+        "AuditSDIRK8PrimitiveFLeaves": "bb2db55c86e1beb3cceb1db1cafaf415ff426a8c897017eb4bc2a2f7608d8212",
+        "AuditSDIRK8PrimitiveFMultiplication": "9d60eb6477b2466dccef07484700c9793c21fa8b787b9f73b14729488eaf57fc",
+        "AuditSDIRK8PrimitiveFNormalization": "1139829d7a10076ac3177ae42796618b48a9215f68384433320f6d9e803a4fa1",
+        "PrimitiveFBand0": "f0448d811ae2517f7de35fdabced5e613da45e5d5b7e03e5d8abd4c5ddce68ed",
+        "PrimitiveFBand1": "0d69191f0817a07ca762a5dcd6b75eedc00c319a21d64857bc3adcf5565ba338",
+        "PrimitiveFBand2": "a9dfbb9730b502cba75115feab9db035e90afd376d85d8e76e2c57e8db3b70bb",
+        "PrimitiveFBand3": "067f20feebb636ff74df37cf4d53372b10dd3187ff95544f656b966188852e4e",
+        "PrimitiveFBand4": "e868f334669e979a32a2228a07c51eb8179440fa6c737193d7207e1134d2354a",
+        "PrimitiveFComplete": "b28daee45133e3a7219c374e945761f9aa02f8c39ec79667612ff6e61f70c958",
+        "PrimitiveFGrid0": "341015dc2cea46cfeb73e519a33b00dd993b6d2e195a82e7234151ae763848fb",
+        "PrimitiveFGrid1": "5dc475c2fa946d9b491206d128a876a80c2a0627e346cc6fc2953f285c77cdbf",
+        "PrimitiveFGrid2": "94fe798b7c7a82906ffce267a6ca6418c720a0875f433b52d0694021e72b1666",
+        "PrimitiveFGrid3": "10597d463a499fb76c174ab9298d31f8c04f37c61b18dc9b1db813b903fa48a9",
+        "PrimitiveFGrid4": "20b00f7fd2b44e2fff37f9b69ac53c1b805d7d238ba1dc0aefb7fd3f2d46103b",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveFData": "8e8c8292ae3f4b240322bd6323ebf45002e138b7e3de54fed26069b6a03c32ac"
+      },
+      "produced_oleans_sha256": {
+        "AuditSDIRK8PrimitiveFLeaves.olean": "90430f2d98c801111d71bb5d39197b8667948d8262e8548509a191ccf813df9a",
+        "AuditSDIRK8PrimitiveFMultiplication.olean": "713b2fe74faea1ccbee3cf48b970ff67ff28a0a282b4a29cbb04bd70eea248bf",
+        "AuditSDIRK8PrimitiveFNormalization.olean": "f794ac1ad12dc2d8badfb88c1698d6a274104cb0fed4f78da9048a61365a62f1",
+        "PrimitiveFBand0.olean": "8fa137c7982c512b8577a1c1b9bc76a9d144bed0f712de38852e5fa671f8d421",
+        "PrimitiveFBand1.olean": "830c0d1caad69f43de3a0fe2b37db808fdc7e90f91cd3e5931b71bced8aa0780",
+        "PrimitiveFBand2.olean": "1074fea00825374f01960d4205db257e96fb217c65e161e60b6aa49dedb4247a",
+        "PrimitiveFBand3.olean": "2d37665de31d85a3a244c916273b0515354cced7ebb39d53d829d52ed4effd1a",
+        "PrimitiveFBand4.olean": "2ef5901ad82ca9af90fdb41a4d1b1d8a81bb4cf94d01cad9d6787e8f4cfad128",
+        "PrimitiveFComplete.olean": "862ed73f508a12b551702d588b437b11440e25ac0d696f3035114bf7e2140fcb",
+        "PrimitiveFGrid0.olean": "4d6e71cb9f7470be51f34bd64f9cfd29fc8a7ec41940e50ada805ea1e524ffac",
+        "PrimitiveFGrid1.olean": "be082ef39a20c6f2c0790ca68a323c0cf3cd406ef21e7d632ff706c767526f50",
+        "PrimitiveFGrid2.olean": "8d4234b8fd297ffd22198d411a17cfa50ab79a03a1b6bd2ecc305132831bf741",
+        "PrimitiveFGrid3.olean": "5a775279b30fe3571bab9b75a4f645097d6fa34df82d49cbaff820cfa382fbe5",
+        "PrimitiveFGrid4.olean": "e499202044d2ed04f792865c4734f4def5461e1333a6b7ea0e45d2f9eebd545d",
+        "RKCert/ReviewedNative/SDIRK8PrimitiveFData.olean": "57afb20e3800a5617d1a748025a86543e502e63d15aaf3200ca7c311a593e8e5"
+      }
+    },
+    "4.36.0": {
+      "compile_logs_sha256": {
+        "AuditSDIRK8PrimitiveFLeaves": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8PrimitiveFMultiplication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8PrimitiveFNormalization": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand0": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand1": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand3": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFBand4": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFComplete": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid0": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid1": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid3": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "PrimitiveFGrid4": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveFData": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel_logs_sha256": {
+        "AuditSDIRK8PrimitiveFLeaves": "bb2db55c86e1beb3cceb1db1cafaf415ff426a8c897017eb4bc2a2f7608d8212",
+        "AuditSDIRK8PrimitiveFMultiplication": "9d60eb6477b2466dccef07484700c9793c21fa8b787b9f73b14729488eaf57fc",
+        "AuditSDIRK8PrimitiveFNormalization": "1139829d7a10076ac3177ae42796618b48a9215f68384433320f6d9e803a4fa1",
+        "PrimitiveFBand0": "f0448d811ae2517f7de35fdabced5e613da45e5d5b7e03e5d8abd4c5ddce68ed",
+        "PrimitiveFBand1": "0d69191f0817a07ca762a5dcd6b75eedc00c319a21d64857bc3adcf5565ba338",
+        "PrimitiveFBand2": "a9dfbb9730b502cba75115feab9db035e90afd376d85d8e76e2c57e8db3b70bb",
+        "PrimitiveFBand3": "067f20feebb636ff74df37cf4d53372b10dd3187ff95544f656b966188852e4e",
+        "PrimitiveFBand4": "e868f334669e979a32a2228a07c51eb8179440fa6c737193d7207e1134d2354a",
+        "PrimitiveFComplete": "b28daee45133e3a7219c374e945761f9aa02f8c39ec79667612ff6e61f70c958",
+        "PrimitiveFGrid0": "341015dc2cea46cfeb73e519a33b00dd993b6d2e195a82e7234151ae763848fb",
+        "PrimitiveFGrid1": "5dc475c2fa946d9b491206d128a876a80c2a0627e346cc6fc2953f285c77cdbf",
+        "PrimitiveFGrid2": "94fe798b7c7a82906ffce267a6ca6418c720a0875f433b52d0694021e72b1666",
+        "PrimitiveFGrid3": "10597d463a499fb76c174ab9298d31f8c04f37c61b18dc9b1db813b903fa48a9",
+        "PrimitiveFGrid4": "20b00f7fd2b44e2fff37f9b69ac53c1b805d7d238ba1dc0aefb7fd3f2d46103b",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveFData": "8e8c8292ae3f4b240322bd6323ebf45002e138b7e3de54fed26069b6a03c32ac"
+      },
+      "produced_oleans_sha256": {
+        "AuditSDIRK8PrimitiveFLeaves.olean": "6546101e3107ba8de2180703f2b067ca612a9c3ba19b5126df06b768d97c7a99",
+        "AuditSDIRK8PrimitiveFMultiplication.olean": "4b5c2a28c50bf13883844e0d26fda7092b4d544a2c3f7d5f2cdc8ae6c8960020",
+        "AuditSDIRK8PrimitiveFNormalization.olean": "6af2d1946bca94cab31dbc35ef6eb451993ea5933ae5033000798f609e5d250c",
+        "PrimitiveFBand0.olean": "a81278195d801e314c89ab2b4d515f6d547e238a5d23294ee1c43025d92347d0",
+        "PrimitiveFBand1.olean": "8308a4ea554280d87c08b2f2f1f23f900925b3e6e30660e3504cd6ad1a91f660",
+        "PrimitiveFBand2.olean": "c2312895d165f38d037f176da83a387f7cbb9ba983b1ce30214d3cc011cd2260",
+        "PrimitiveFBand3.olean": "e339676a4c753f42f55e252a21259bb7198b51171f4c0e6b0f47b387e2a532af",
+        "PrimitiveFBand4.olean": "9d957ff5cc3785e7af5877d232aaf3655620fe03cb5e6eafc0156ffff8e1500d",
+        "PrimitiveFComplete.olean": "02f71af042494f4b778e825267b1742d06d69b16f17884c92c59108ad64a6140",
+        "PrimitiveFGrid0.olean": "0ad9e47b957b3ae8d2efdc44a709e9f4f0ae5844b93dd22400347930bf2e4197",
+        "PrimitiveFGrid1.olean": "a5819668f661473c3e5c7fe239489528888a4c2a326493c67d997a8e7a3543c5",
+        "PrimitiveFGrid2.olean": "702720360c6116d8fcb8b88e0c26c67350607e0665aa6dd961f55a563ae53bb4",
+        "PrimitiveFGrid3.olean": "9459c148d39b19ad0faa282836958353e9f7c1378e096b591b8ee545eb81e24c",
+        "PrimitiveFGrid4.olean": "98e702b01bba97edfdeaaac74d27ef8d8cae12f2b22632aa513b34480ef9d203",
+        "RKCert/ReviewedNative/SDIRK8PrimitiveFData.olean": "715acf5e9dce102b484552bcf0a612ef17077dd1ea4e6e7fe5a9c84092d9a86b"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# Verified primitive F product at the selector root
+
+The Lean product joins the five **normalized** moment values and the two raw
+integer scalar factors. It uses five short packed products and the existing
+scaled grid, whose final remainder is the same `f0` used by the E attachment.
+The separate normalization proves the exact integer scale identity after
+removing and then restoring a common factor of (d^{61}), where (d=D/13).
+The product and leaf readouts require only a commutative ring and a root of
+the selector polynomial. No stage factor is divided out.
+
+This is a verified arithmetic join, **not** a proof of the constructor’s
+reciprocal or full tableau order. In particular the semantic identification
+of all five normalized Q values with the actual centered moment operands
+remains separate. See [CENTERED-MOMENTS.md](CENTERED-MOMENTS.md) for the
+already checked arithmetic of those values.
+
+Both Lean 4.34.1 and 4.36.0 passed strict compilation and independent
+kernel replay of all fifteen units in this package. The receipt records
+exact authored and generated sources, logs and output hashes. The
+generated coefficient tables and gate modules are not duplicated in Git.
+
+## Reproducible build order
+
+Use the already generated selector, primitive C and terminal data inputs
+from the centered-moment replay. Generate the data module with
+`python -B export-primitive-f-tree.py DATA C_DATA T_DATA PACKET --f-tree-lean`
+as `RKCert/ReviewedNative/SDIRK8PrimitiveFData.lean`. With the same input
+arguments, use `--f-band i` and `--f-grid i` for each (i=0,ldots,4)
+to emit the modules `PrimitiveFBand{i}` and `PrimitiveFGrid{i}).
+Load the centered-moment and E-attachment providers on the same Lean pin.
+Compile the new data module, then `AuditSDIRK8PrimitiveFMultiplication`,
+`AuditSDIRK8PrimitiveFLeaves`, `AuditSDIRK8PrimitiveFNormalization`,
+the five bands and five grids, and finally `PrimitiveFComplete`.

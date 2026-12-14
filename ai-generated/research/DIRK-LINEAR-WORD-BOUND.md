@@ -1156,7 +1156,7 @@ For \(a=9\), the [anchored odd cuts](#six-clocks-before-the-later-zero-in-the-sa
 \[
                       t+\nu_5+\nu_7\ge23,\qquad t+2\kappa\ge23 .
 \]
-In particular \(\kappa=3\) requires \(t\ge17\), and \(t=17\) requires \(\nu_5=\nu_7=3\) and \(r_7+\nu_3=15\). These statements do not require a terminal coordinate mark or full \(E_{11}\).
+In particular \(\kappa=3\) requires \(t\ge17\), and \(t=17\) requires \(\nu_5=\nu_7=3\) and \(r_7+\nu_3=15\). These intermediate constraints do not require a terminal coordinate mark or full \(E_{11}\); the equality case is ruled out below.
 
 For \(a=10\), one gets \(\nu_8-\nu_3\ge r_8+4-t\). Since the reverse rank budget gives \(r_8\le t-3\), this forces a new kernel direction between grades three and eight exactly when \(r_8=t-3\). In the saturated case \(\kappa=2\), the [saturation argument](#full-rooted-order-the-saturated-two-dimensional-kernel)
 gives \(t=19,e_7=15,e_8=17\). The terminal coordinate mark then gives
@@ -1172,3 +1172,40 @@ is earned for \(a\le10\); applying it at \(a=11\) would need a separate
 argument on \(\operatorname{Ann}E_{11}^P\).
 
 These are real full-order restrictions on the terminal-one \(C(2)\) chart. The rank proof neither excludes all \(\kappa\ge3\) nor changes the unrestricted width interval.
+
+### An extremal pure direction rules out equality in the terminal-one \(C(2)\) budget
+
+Keep the real terminal-one \(C(2)\) hypotheses and the normalized prefix of the [paid support argument](#triangular-support-bounds-paid-pairings-in-the-terminal-one-c2-chart). For \(\kappa\ge3\) the stronger bound is
+\[
+                              t+2\kappa\ge24 .
+\]
+In particular \(\kappa=3\) requires \(t\ge18\). The argument uses full rooted order fourteen, not just the word conditions.
+
+**One cubic relation on a prefix.** Put \(\mathbf h=AC^2\mathbf1-C^3\mathbf1/3\). It spans \(F_3\) under \(C(2)\); at the first nonzero clock \(a\), the diagonal is \(a/2\) and \(h\) first takes the value \(a^3/6\). Suppose on some leading prefix \(C\mathbf h=a\mathbf h\) and \(A\mathbf h=(a/2)\mathbf h\). Then
+\begin{equation}
+ \mathbf u\coloneqq\mathbf c-6\mathbf h/a^2
+\end{equation}
+satisfies \(A\mathbf u=C\mathbf u/2\) and \(A(C\mathbf u)=C^2\mathbf u/3\) there. These follow by substitution from \(A\mathbf c=C^2\mathbf1/2\) and the definition of \(\mathbf h\). At the first nonzero coordinate of \(\mathbf u\) the clock is nonzero, since \(\mathbf h\) is supported at clock \(a\). The two identities would give different values for the same diagonal, so \(\mathbf u=0\). Thus the clock and cubic columns there are proportional, with clocks only \(0,a\).
+
+In particular, on the full weighted prefix \(F_4^P\) cannot equal \(F_3^P\). If they were equal, the genuine \(A,C\) advances would make both \(A\mathbf h,C\mathbf h\) multiples of \(\mathbf h\), with the above multipliers by its first nonzero entry. But \(\mathbf w^{\mathsf T}\mathbf h=0\) and \(\mathbf w^{\mathsf T}\mathbf c=1/6\), where \(\mathbf w=(I-C)\mathbf b\). Thus \(\dim F_4^P\ge2\), and the five anchored clock columns give \(r_4\ge7\). The clock separation uses the positive weighted Gram test on \(xq(x)\) paired with \(q\) of degree at most three, within the prefix moment budget.
+
+**A two-dimensional fourth defect space forces the anchored kernel into one suffix direction.** Suppose \(\nu_4=\kappa\), \(\dim F_4^P=2\), and there is a left-kernel row with a nonzero paid grade-ten density as in the preceding argument. Let \(z\) be the last zero diagonal of the prefix commutator. Solving the subsequent nonzero diagonals produces a right-kernel vector \(\mathbf v_*\) supported from \(z\) with nonzero coordinate there. It lies in \(E_4^P\) by \(\nu_4=\kappa\). The actual transpose advance \(\boldsymbol\mu=A^{\mathsf T}\boldsymbol\ell\) of the chosen paid left row is supported strictly before \(z\): its last possible input coordinate is itself a zero diagonal of \(A\), at or before \(z\).
+
+Write \(\mathbf v_*=g(C)\mathbf1+\mathbf f\), with \(\mathbf f\in F_4^P\), \(g=xg_0\), and \(\deg g_0\le3\). The paid left density is \((1-x)^2r(x)\), with \(r\ne0\), \(\deg r\le2\), and moments through degree nine; \(\boldsymbol\mu\) annihilates \(F_9^P\). Test with \(q=rg_0\), of degree at most five. The actual supports give zero, while \(q(C)\mathbf f\in F_9^P\) and the scalar pairing gives \(\int_0^1 x(1-x)^2(rg_0)^2\,dx\). Thus \(g_0=0\) and \(\mathbf v_*\in F_4^P\).
+
+Now \(F_4^P=\operatorname{span}(\mathbf h,\mathbf v_*)\), since \(L\mathbf h\ne0\) at its first nonzero entry. On the rows strictly before \(z\), this space restricts to the cubic line. If there is a nonzero clock \(a\) among those rows, comparing its cubic debut gives \(C\mathbf h=a\mathbf h\) and \(A\mathbf h=(a/2)\mathbf h\) there. The cubic relation just proved gives only clocks \(0,a\), with \(\mathbf h\) proportional to \(\mathbf c\). Otherwise those rows have only zero clocks and \(\mathbf h=0\).
+
+Every anchored right-kernel vector belongs to \(E_4^P\), so on those rows it is a multiple of \(\mathbf c\): its scalar polynomial has zero constant term, its pure part restricts to the cubic line, and only the two indicated clocks occur. In the nonzero-clock case the first nonzero entry of \(L\mathbf c\) there is \(-a^3/4\), so the multiple must vanish. In the zero-clock case the vector vanishes there directly. Consequently the whole anchored right kernel is supported from \(z\). That suffix kernel has dimension one, whereas the anchored right kernel has dimension \(\kappa-1\ge2\), a contradiction.
+
+**Pay these hypotheses at equality.** If \(t+2\kappa=23\), the earlier inequality \(t+\nu_5+\nu_7\ge23\) forces \(\nu_5=\nu_6=\nu_7=\kappa\). The anchored even steps and the reverse rank cap give
+\[
+ t-3\ \ge\ r_8\ \ge\ r_4+13-\nu_4-\nu_6\ \ge\ 20-2\kappa=t-3 .
+\]
+Thus \(r_4=7,\ \dim F_4^P=2,\ \nu_4=\kappa,\ r_8=t-3\). The grade-ten paid left dimension bound is then \(\kappa+4+r_8-\nu_8-t=1\). This is exactly the excluded case, proving the stronger budget. No terminal coordinate mark in \(E_7\) or full \(E_{11}\) is needed.
+
+At the next equality \(t+2\kappa=24\), the same even estimate forces \(\nu_6=\kappa\) and leaves only
+\[
+ (r_4,\nu_4,r_8)\in
+ \{(7,\kappa,t-4),\ (7,\kappa-1,t-3),\ (8,\kappa,t-3)\}.
+\]
+Indeed the tuple \((7,\kappa,t-3)\) would again have a paid extreme direction. In particular at \(\kappa=3,t=18\) this argument does not eliminate a rank gap at grade eight, a later right-kernel entry, or a three-dimensional fourth pure space. The unrestricted width-20 problem remains open.

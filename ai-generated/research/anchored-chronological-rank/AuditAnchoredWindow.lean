@@ -30,3 +30,14 @@ open RKResearch.Certified.Graded.Chronological
 #print axioms anchored_row_width
 #print axioms ResidualBand.anchored_width
 #print axioms ResidualBand.rank_of_anchored_width
+
+#check @anchored_telescope
+#print axioms anchored_telescope
+#check @anchored_row_telescope
+#print axioms anchored_row_telescope
+#check @ResidualBand.anchored_shift_width
+#print axioms ResidualBand.anchored_shift_width
+#check @ResidualBand.rank_of_telescope_width
+#print axioms ResidualBand.rank_of_telescope_width
+#check @ResidualBand.telescope_of_anchored_test
+#print axioms ResidualBand.telescope_of_anchored_test

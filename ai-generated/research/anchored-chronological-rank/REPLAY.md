@@ -75,9 +75,29 @@ receipt changed.
 The four new modules and both typed audits ([window](AuditAnchoredWindow.lean),
 [causal compression](AuditAnchoredCausal.lean)) compiled serially under the
 same Lean and Mathlib pins and warnings-as-errors settings listed above.
+The [initial source revision](https://github.com/dzhang314/RKResearch/tree/e9cdda4c0f1e87fe60291b05011fd9635bf82d78/ai-generated/research/anchored-chronological-rank)
+retains the earlier audit inputs.
 Thirteen typed declarations and their axiom reports agreed across pins,
 with only `propext`, `Classical.choice`, and `Quot.sound`. The causal audit
 instantiates seven weak and strict cases, including widths 88, 120 and 112.
 This checks the local rank jump on actual compression inputs, not the
 two-ended RK stage count, the exceptional strict grade-six threshold
 (which uses its separate certificate), or the repeated-clock refinement.
+
+
+### Counting prefix rank
+
+Both pins also check the strengthened local threshold used in the
+[written coefficient-one-third bound](../DIRK-LINEAR-WORD-BOUND.md).
+The entry point `telescope_causal_rank_jump` checks that width
+`2*k*(k-e)+k+e` forces a rank increment of at least `k`, with
+`e=0` for a lower triangular primitive and `e=1` for a strictly
+lower triangular primitive. The separate seven-jet theorem remains
+the route to strict grade six. No stage-count assembly is asserted.
+
+The [window](AuditAnchoredWindow.lean) and [causal](AuditAnchoredCausal.lean)
+audits check nineteen declaration types and axiom reports. All thirteen
+previous results match the earlier reports byte-for-byte. Ten new typed
+examples pass alongside the seven earlier compression examples. The
+runs use `-M2048 -j1 -DwarningAsError=true` and only
+`propext`, `Classical.choice` and `Quot.sound` in the reported closures.

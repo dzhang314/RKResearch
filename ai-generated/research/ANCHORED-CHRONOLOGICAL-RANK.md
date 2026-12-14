@@ -26,11 +26,10 @@ No restriction on the diagonal of a weak \(B\) or on the characteristic
 is needed. Only \(N Bh_{N-1}-Xh_{N-1}\in W\) is used at the last index.
 This argument uses one increasing family of row spaces for strict and
 weak triangularity and works over the base field. The
-[Lean verification](anchored-chronological-rank/REPLAY.md#anchor-and-the-common-residual-space)
-covers the previous local thresholds and their compression wrapper,
-which give the earlier leading coefficient \(2/(3\sqrt5)\) in the
-written application. The sharper thresholds above and their two-sided
-stage-count application are written proofs, not Lean certificates.
+[Lean verification](anchored-chronological-rank/REPLAY.md#counting-prefix-rank)
+covers these local thresholds and their causal compression wrapper.
+The two-sided calculation of stage counts and the repeated-clock
+refinement are still written proofs.
 
 **Work with rows only.** Write \(P_a\) for rows supported on the
 first \(a\) coordinates, numbered from zero. Let \(T h_0=0\),

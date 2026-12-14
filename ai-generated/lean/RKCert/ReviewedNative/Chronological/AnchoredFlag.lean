@@ -17,20 +17,21 @@ open Module
 
 /-- Charge one step for entering each positive level, and charge the
 width of its plateau. Skipped levels have nonnegative budget. -/
-theorem anchored_length {n g r e : ℕ} (cut : r + e = g + 1)
-    (f : ℕ → ℕ) (mono : Monotone f) (start : f 0 = 0) (cap : f n ≤ g + r)
-    (zero : ∀ i ≤ n, f i = 0 → i ≤ r)
-    (flat : ∀ i j, i ≤ j → j ≤ n → 0 < f i → f i = f j →
-      j + 2 * max 1 (f i - g) + (r-1-f i) ≤ i + 2 * r + e) :
-    n + (r-1).choose 2 ≤ 2 * (g + 1) * r + g * g := by
+theorem anchored_telescope {n g r e m t : ℕ} (cut : r + e = g + 1) (rate : m ≤ 2) (early : t ≤ g)
+    (short : t ≤ r)
+    (f q : ℕ → ℕ) (mono : Monotone f) (start : f 0 = 0) (cap : f n ≤ g + r)
+    (zero : ∀ i ≤ n, f i = 0 → q i + n ≤ q n + r)
+    (flat : ∀ i j, i ≤ j → j ≤ n → 0 < i → f (i-1) < f i → f i = f j →
+      q j + 2 * max 1 (f i - g) + m * (t-f i) ≤ q (i-1) + 1 + 2 * r + e) :
+    n + m * (t.choose 2) ≤ 2 * (g + 1) * r + g * g := by
   let rest (i : ℕ) := (g - i) * (r + g) +
     (g + r - max i g) * (g + r - max i g + e)
-  let saved (i : ℕ) := (r-1-i).choose 2
-  have drop (i : ℕ) : saved i = (r-1-(i+1)) + saved (i+1) := by
+  let saved (i : ℕ) := m * (t-i).choose 2
+  have drop (i : ℕ) : saved i = m * (t-(i+1)) + saved (i+1) := by
     unfold saved
-    by_cases h : i < r-1
-    · rw [show r-1-i = (r-1-(i+1))+1 by omega, Nat.choose_succ_succ' _ 1, Nat.choose_one_right]
-    · rw [show r-1-i = 0 by omega, show r-1-(i+1) = 0 by omega, zero_add]
+    by_cases h : i < t
+    · rw [show t-i = (t-(i+1))+1 by omega, Nat.choose_succ_succ' _ 1, Nat.choose_one_right, Nat.mul_add]
+    · rw [show t-i = 0 by omega, show t-(i+1) = 0 by omega, Nat.mul_zero, zero_add]
   have step (i : ℕ) (hi : i + 1 ≤ g + r) :
       rest (i+1) + 1 + 2*r + e = rest i + 2 * max 1 (i+1-g) := by
     unfold rest
@@ -53,9 +54,10 @@ theorem anchored_length {n g r e : ℕ} (cut : r + e = g + 1)
       have a := ih (by omega)
       have p := step j (by omega)
       have d := drop j
+      have h := Nat.mul_le_mul_right (t-(j+1)) rate
       omega
   have total (j : ℕ) (hj : j ≤ n) :
-      j + rest (f j) + saved 0 ≤ r + rest 0 + saved (f j) := by
+      q j + n + rest (f j) + saved 0 ≤ q n + (r + rest 0) + saved (f j) := by
     induction j using Nat.strong_induction_on
     · rename_i j ih
       by_cases z : f j = 0
@@ -74,7 +76,8 @@ theorem anchored_length {n g r e : ℕ} (cut : r + e = g + 1)
       have below := mono (show a-1 ≤ j by omega)
       have limit := mono hj
       have budget := anti (show f (a-1) ≤ f j - 1 by omega) (by omega)
-      have pay := flat a j last hj (by omega) first
+      have pay := flat a j last hj pos (by omega) first
+      rw [first] at pay
       have old := ih (a-1) (by omega) (by omega)
       have next := step (f j - 1) (by omega)
       have gain := drop (f j - 1)
@@ -84,10 +87,26 @@ theorem anchored_length {n g r e : ℕ} (cut : r + e = g + 1)
     simp only [rest, Nat.sub_zero, max_eq_right (Nat.zero_le g), Nat.add_sub_cancel_left, cut]
     ring
   have done := anti cap le_rfl
-  rw [show saved (g+r) = 0 by unfold saved; rw [show r-1-(g+r) = 0 by omega]; decide] at done
-  have t := total n le_rfl
-  rw [startCost, show saved 0 = (r-1).choose 2 by simp [saved]] at t
+  rw [show saved (g+r) = 0 by unfold saved; rw [show t-(g+r) = 0 by omega]; simp] at done
+  have endCost := total n le_rfl
+  rw [startCost, show saved 0 = m * (t.choose 2) by simp [saved]] at endCost
   omega
+
+/-- Physical-width specialization, charging each step in its original prefix. -/
+theorem anchored_length {n g r e : ℕ} (cut : r + e = g + 1)
+    (f : ℕ → ℕ) (mono : Monotone f) (start : f 0 = 0) (cap : f n ≤ g + r)
+    (zero : ∀ i ≤ n, f i = 0 → i ≤ r)
+    (flat : ∀ i j, i ≤ j → j ≤ n → 0 < f i → f i = f j →
+      j + 2 * max 1 (f i - g) + (r-1-f i) ≤ i + 2 * r + e) :
+    n + (r-1).choose 2 ≤ 2 * (g + 1) * r + g * g := by
+  simpa only [one_mul] using
+    (anchored_telescope cut (show 1 ≤ 2 by decide) (show r-1 ≤ g by omega)
+      (by omega) f id mono start cap
+      (fun i hi hz => by simp only [id_eq]; have := zero i hi hz; omega)
+      (fun i j ij hj pos prev eq => by
+        have := flat i j ij hj (by omega) eq
+        simp only [id_eq, one_mul]
+        omega))
 
 variable {K : Type*} [Field K] {n : ℕ}
 
@@ -119,16 +138,17 @@ theorem rowPrefix_finrank {a : ℕ} (ha : a ≤ n) : finrank K (rowPrefix K n a)
 
 /-- The anchored estimate uses only the rank paid in each row prefix,
 one missing coordinate in C, and the clock identity on Y. -/
-theorem anchored_row_width {g r e : ℕ} (cut : r + e = g + 1)
+theorem anchored_row_telescope {g r e s : ℕ} (cut : r + e = g + 1)
+    (shift : s ≤ 1) (fits : s ≤ e)
     (x : Fin n → K) (T : (Fin n → K) →ₗ[K] (Fin n → K))
     (C Y : Submodule K (Fin n → K)) (yc : Y ≤ C) (loss : finrank K C ≤ finrank K Y + g)
     (anchor : ¬ rowPrefix K n 1 ≤ C)
     (clock : ∀ u ∈ Y, T (x * u) = x * T u - u)
-    (first : ∀ i, 0 < i → finrank K (rowPrefix K n i ⊓ Y : Submodule K (Fin n → K)) ≤
+    (first : ∀ i, 0 < i+s → finrank K (rowPrefix K n (i+s) ⊓ Y : Submodule K (Fin n → K)) ≤
       finrank K (rowPrefix K n i ⊓ (rowPrefix K n (i+e)).comap T ⊓ C : Submodule K (Fin n → K)))
     (paid : ∀ i, i + e ≤ n → i ≤
       finrank K (rowPrefix K n i ⊓ (rowPrefix K n (i+e)).comap T ⊓ C : Submodule K (Fin n → K)) + r) :
-    n + (r-1).choose 2 ≤ 2 * (g + 1) * r + g * g + e := by
+    n + 2 * (r+s-1).choose 2 ≤ 2 * (g + 1) * r + g * g + e := by
   let P := rowPrefix K n
   let L (i : ℕ) := P i ⊓ (P (i+e)).comap T
   let f (i : ℕ) := finrank K (L i ⊔ Y : Submodule K (Fin n → K)) - finrank K Y
@@ -157,13 +177,30 @@ theorem anchored_row_width {g r e : ℕ} (cut : r + e = g + 1)
   have pay (i) (hi : i ≤ n-e) (he : e ≤ n) :
       i ≤ finrank K (L i ⊓ C : Submodule K (Fin n → K)) + r := paid i (by omega)
   by_cases he : e ≤ n
-  · suffices n-e + (r-1).choose 2 ≤ 2*(g+1)*r + g*g by omega
+  · suffices n-e + 2 * (r+s-1).choose 2 ≤ 2*(g+1)*r + g*g by omega
+    have z : P 0 = ⊥ := eq_bot_iff.mpr (fun u hu => show u = 0 from
+      funext fun i => mem_rowPrefix.mp hu i (Nat.not_lt_zero _))
     have f0 : f 0 = 0 := by
-      have z : P 0 = ⊥ := eq_bot_iff.mpr (fun u hu => show u = 0 from
-        funext fun i => mem_rowPrefix.mp hu i (Nat.not_lt_zero _))
       unfold f L
       rw [z, bot_inf_eq, bot_sup_eq, Nat.sub_self]
-    refine anchored_length cut f fm f0 ?_ ?_ ?_
+    -- Charge only the larger of the two prefix lower bounds.  Both are
+    -- functions grow at most by one under a one-coordinate extension.
+    let q (i : ℕ) := max (finrank K (P (i+s) ⊓ Y : Submodule K (Fin n → K))) (i-r)
+    have below (i) (hi : i ≤ n-e) :
+        q i ≤ finrank K (L i ⊓ C : Submodule K (Fin n → K)) := by
+      refine max_le ?_ (by have := pay i hi he; omega)
+      by_cases h : 0 < i+s
+      · exact first i h
+      · rw [show i+s=0 by omega, z, bot_inf_eq, finrank_bot]
+        exact Nat.zero_le _
+    have dim (i) :
+        finrank K (L i) ≤ f i + finrank K (L i ⊓ Y : Submodule K (Fin n → K)) := by
+      have h := (L i).finrank_sup_add_finrank_inf_eq Y
+      unfold f
+      omega
+    have basic (i) (hi : i ≤ n-e) : q i ≤ finrank K (L i) :=
+      (below i hi).trans (Submodule.finrank_mono inf_le_left)
+    refine anchored_telescope cut le_rfl (show r+s-1 ≤ g by omega) (by omega) f q fm f0 ?_ ?_ ?_
     · have b := bound (n-e) (by omega)
       have lower := pay (n-e) le_rfl he
       have h := Submodule.finrank_mono
@@ -177,14 +214,11 @@ theorem anchored_row_width {g r e : ℕ} (cut : r + e = g + 1)
       have emp := rowFlag_plateau_le x T ⊥ ⊥ (L i) Y le_rfl
         (by simp) (by simp) (by simp) (by simpa using z) (step i)
       have l : L i = ⊥ := eq_bot_iff.mpr (by simpa using emp)
-      have lower := pay i hi he
-      rwa [l, bot_inf_eq, finrank_bot, zero_add] at lower
-    · intro i j ij hj pos eq
-      have top := Nat.add_le_of_le_sub he hj
-      have start : 0 < i := by
-        by_contra! bad
-        rw [Nat.eq_zero_of_le_zero bad, f0] at pos
-        exact (lt_irrefl 0) pos
+      have low := basic i hi
+      rw [l, finrank_bot] at low
+      have last : n-e-r ≤ q (n-e) := le_max_right _ _
+      omega
+    · intro i j ij hj start prev eq
       have strict : P i ⊓ C < P i := lt_of_le_not_ge inf_le_left fun h =>
         anchor ((pm start).trans (h.trans inf_le_right))
       have full : finrank K (P i) = i := rowPrefix_finrank (by omega)
@@ -201,22 +235,53 @@ theorem anchored_row_width {g r e : ℕ} (cut : r + e = g + 1)
       have cost := rowFlag_plateau_cost T (P i) (P (i+e)) (L j) C C
         small (lm ij) (flat.trans (sup_le_sup_left yc (L i))) coupled
       have hi := ij.trans hj
-      have a := pay i hi he
-      have b := pay j hj he
-      have height := bound i (by omega)
-      have mixed := rowFlag_plateau_cost T (P i) (P (i+e)) (L j) C Y small (lm ij) flat coupled
-      have save : finrank K (P i ⊓ Y : Submodule K (Fin n → K)) ≤
-          finrank K (L i ⊓ C : Submodule K (Fin n → K)) := first i start
-      have basic := Submodule.finrank_mono (inf_le_left : L i ⊓ C ≤ L i)
-      have fy : finrank K (L i) ≤ f i + finrank K (L i ⊓ Y : Submodule K (Fin n → K)) := by
-        have h := (L i).finrank_sup_add_finrank_inf_eq Y
-        unfold f
+      by_cases early : f i < r+s-1
+      · have paidY := rowFlag_plateau_cost T (P i) (P (i+e)) (L j) Y Y small (lm ij) flat coupled
+        have older : f (i-s) + s ≤ f i := by
+          rcases Nat.le_one_iff_eq_zero_or_eq_one.mp shift with h | h
+          · simp [h]
+          · rw [h]; exact prev
+        have y := Submodule.finrank_mono (inf_le_inf_right Y (lm (Nat.sub_le i s)))
+        have a := (basic (i-s) (by omega)).trans (dim _)
+        have b := (basic j hj).trans (dim _)
+        have u : finrank K (P i ⊓ Y : Submodule K (Fin n → K)) ≤ q (i-s) := by
+          unfold q
+          rw [Nat.sub_add_cancel (by omega : s ≤ i)]
+          exact le_max_left _ _
+        have v : finrank K (P i ⊓ Y : Submodule K (Fin n → K)) + s ≤ q (i-1) + 1 := by
+          have a' := (P (i-1+s)).finrank_sup_add_finrank_inf_eq Y
+          have b' := (P i).finrank_sup_add_finrank_inf_eq Y
+          have le := Submodule.finrank_mono (sup_le_sup_right (pm (show i-1+s ≤ i by omega)) Y)
+          have d : finrank K (P (i-1+s)) = i-1+s := rowPrefix_finrank (by omega)
+          unfold q
+          omega
+        dsimp only [L] at paidY a b y
         omega
-      dsimp only [L] at cost mixed save basic fy a b
-      omega
+      · have a := pay i hi he
+        have b := below j hj
+        have height := bound i (by omega)
+        have v : i-1-r ≤ q (i-1) := le_max_right _ _
+        dsimp only [L] at cost a b
+        omega
   · rw [Nat.choose_two_right]
-    have h := Nat.mul_le_mul (show r-1 ≤ g by omega) (show r-1-1 ≤ g by omega)
+    have h := Nat.mul_le_mul (show r+s-1 ≤ g by omega) (show r+s-1-1 ≤ g by omega)
     omega
+
+/-- The unshifted version uses the same prefix bound without a look back. -/
+theorem anchored_row_width {g r e : ℕ} (cut : r + e = g + 1)
+    (x : Fin n → K) (T : (Fin n → K) →ₗ[K] (Fin n → K))
+    (C Y : Submodule K (Fin n → K)) (yc : Y ≤ C) (loss : finrank K C ≤ finrank K Y + g)
+    (anchor : ¬ rowPrefix K n 1 ≤ C)
+    (clock : ∀ u ∈ Y, T (x * u) = x * T u - u)
+    (first : ∀ i, 0 < i → finrank K (rowPrefix K n i ⊓ Y : Submodule K (Fin n → K)) ≤
+      finrank K (rowPrefix K n i ⊓ (rowPrefix K n (i+e)).comap T ⊓ C : Submodule K (Fin n → K)))
+    (paid : ∀ i, i + e ≤ n → i ≤
+      finrank K (rowPrefix K n i ⊓ (rowPrefix K n (i+e)).comap T ⊓ C : Submodule K (Fin n → K)) + r) :
+    n + (r-1).choose 2 ≤ 2 * (g + 1) * r + g * g + e := by
+  have h := anchored_row_telescope cut (show 0 ≤ 1 by decide) (Nat.zero_le e) x T C Y yc
+    loss anchor clock first paid
+  rw [Nat.add_zero] at h
+  omega
 
 end
 

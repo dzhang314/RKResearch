@@ -27,10 +27,10 @@ private theorem intersect_cost (A W : Submodule K (Fin (d+1) → K)) :
 
 /-- At gap zero or one this gives the weak or strict anchored window.
 The two residual images use exactly the same primitive space. -/
-theorem anchored_width (P : ResidualBand K d g) (cut : r + e = g + 1)
+theorem anchored_shift_width (P : ResidualBand K d g) (cut : r + e = g + 1)
     (tri : ∀ i j, i.val < j.val + e → P.B i j = 0)
     (origin : ∀ u ∈ P.W, u 0 = 0) (top : P.TopPaid) :
-    d + 1 + (r-1).choose 2 ≤ 2 * (g + 1) * r + g * g + e := by
+    d + 1 + 2 * (r + min e 1 - 1).choose 2 ≤ 2 * (g + 1) * r + g * g + e := by
   let T := P.bandTransport.vecMulLinear
   let B := P.primitiveMatrix.vecMulLinear
   let D := 1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix
@@ -85,7 +85,7 @@ theorem anchored_width (P : ResidualBand K d g) (cut : r + e = g + 1)
       · rw [tri k j (by omega), mul_zero]
       · rw [mem_rowPrefix.mp hv.1 k hk, zero_mul]
     exact (Submodule.finrank_mono cover).trans (Submodule.finrank_map_le T A)
-  apply anchored_row_width cut P.x T C Y inf_le_left
+  apply anchored_row_telescope cut (min_le_right e 1) (min_le_left e 1) P.x T C Y inf_le_left
   · exact (intersect_cost C P.W).trans (Nat.add_le_add_left P.rank _)
   · exact fun inc => excluded (inc (member 1 (by decide)))
   · intro u hu
@@ -97,16 +97,16 @@ theorem anchored_width (P : ResidualBand K d g) (cut : r + e = g + 1)
       ← Matrix.vecMul_vecMul, diag, diag, sub_eq_zero, add_comm u, ← eq_sub_iff_add_eq] at h
     exact h
   · intro i hi
-    let Q := rowPrefix K (d+1) i
+    let Q := rowPrefix K (d+1) (i + min e 1)
     let V := annih P.W
     have strict : Q ⊓ Y < Q ⊓ V := lt_of_le_not_ge (inf_le_inf_left Q inf_le_right)
-      (fun le => excluded (le ⟨member i hi, first⟩).2.1)
+      (fun le => excluded (le ⟨member _ hi, first⟩).2.1)
     have miss := Submodule.finrank_lt_finrank_of_lt strict
     have one : finrank K (K ∙ P.basisMatrix.col 0) ≤ 1 :=
       finrank_span_le_card ({P.basisMatrix.col 0} : Set (Stages K (d+1)))
     have into : (Q ⊓ V) ⊓ annih (K ∙ P.basisMatrix.col 0) ≤ rowPrefix K (d+1) (i+e) ⊓ R := by
       intro v hv
-      refine ⟨rowPrefix_mono (Nat.le_add_right i e) hv.1.1, mem_annih.mpr ?_⟩
+      refine ⟨rowPrefix_mono (Nat.add_le_add_left (min_le_left e 1) i) hv.1.1, mem_annih.mpr ?_⟩
       intro w hw
       obtain ⟨a, ha, b, hb, rfl⟩ := Submodule.mem_sup.mp hw
       rw [map_add, mem_annih.mp hv.1.2 a ha, mem_annih.mp hv.2 b hb, zero_add]
@@ -122,25 +122,46 @@ theorem anchored_width (P : ResidualBand K d g) (cut : r + e = g + 1)
     change i ≤ finrank K A + r
     omega
 
+/-- Original one-charge estimate, now a direct consequence of the shifted bound. -/
+theorem anchored_width (P : ResidualBand K d g) (cut : r + e = g + 1)
+    (tri : ∀ i j, i.val < j.val + e → P.B i j = 0)
+    (origin : ∀ u ∈ P.W, u 0 = 0) (top : P.TopPaid) :
+    d + 1 + (r-1).choose 2 ≤ 2 * (g + 1) * r + g * g + e := by
+  have h := P.anchored_shift_width cut tri origin top
+  have a := Nat.choose_le_choose 2 (show r-1 ≤ r + min e 1 - 1 by omega)
+  omega
+
+private theorem triangle (n : ℕ) : 2 * n.choose 2 + n = n*n := by
+  have h := Nat.add_one_mul_choose_eq n 1
+  rw [Nat.choose_one_right, Nat.choose_succ_succ' n 1, Nat.choose_one_right,
+    show 1+1 = 2 by rfl, Nat.add_mul, one_mul] at h
+  omega
+
+/-- The shifted flag gives thresholds 2k²+k (weak) and 2k²−k+1 (strict). -/
+theorem rank_of_telescope_width (P : ResidualBand K d g) {k : ℕ} (gap : e ≤ 1)
+    (width : 2*k*(k-e) + k + e ≤ d+1)
+    (tri : ∀ i j, i.val < j.val + e → P.B i j = 0)
+    (origin : ∀ u ∈ P.W, u 0 = 0) (top : P.TopPaid) : k ≤ g := by
+  by_contra! h
+  have upper := P.anchored_shift_width (r := g+1-e) (Nat.sub_add_cancel (by omega : e ≤ g+1))
+    tri origin top
+  rw [show g+1-e + min e 1 - 1 = g by omega] at upper
+  have scale := Nat.mul_le_mul (show 2*(g+1) ≤ 2*k by omega) (Nat.sub_le_sub_right (show g+1 ≤ k from h) e)
+  have := triangle g
+  omega
+
+theorem telescope_of_anchored_test {k : ℕ}
+    (width : 2*k*(k-e) + (k-1)*(k-1) + e < d+1 + (k-e-1).choose 2) :
+    2*k*(k-e) + k + e ≤ d+1 := by
+  have h := Nat.choose_le_choose 2 (show k-e-1 ≤ k-1 by omega)
+  have := triangle (k-1)
+  omega
+
 /-- Width test stated in terms of the desired rank jump k. -/
 theorem rank_of_anchored_width (P : ResidualBand K d g) {k : ℕ} (gap : e ≤ 1)
     (width : 2*k*(k-e) + (k-1)*(k-1) + e < d+1 + (k-e-1).choose 2)
     (tri : ∀ i j, i.val < j.val + e → P.B i j = 0)
     (origin : ∀ u ∈ P.W, u 0 = 0) (top : P.TopPaid) : k ≤ g := by
-  by_contra! h
-  have upper := P.anchored_width (r := g+1-e) (Nat.sub_add_cancel (by omega : e ≤ g+1))
-    tri origin top
-  have grow (j : ℕ) (hj : g+1 ≤ j) :
-      d+1 + (j-e-1).choose 2 ≤ 2*j*(j-e) + (j-1)*(j-1) + e := by
-    induction j, hj using Nat.le_induction with
-    | base => simpa using upper
-    | succ j _ ih =>
-      have gain := Nat.choose_le_choose 2 (show j+1-e-1 ≤ j-e-1+1 by omega)
-      rw [Nat.choose_succ_succ' _ 1, Nat.choose_one_right, show 1+1 = 2 by rfl] at gain
-      have sq := Nat.mul_le_mul (show j-1 ≤ j+1-1 by omega) (show j-1 ≤ j+1-1 by omega)
-      have inc := Nat.mul_le_mul (show 2*j + 2 ≤ 2*(j+1) by omega) (show j-e ≤ j+1-e by omega)
-      rw [Nat.add_mul] at inc
-      omega
-  exact (not_le_of_gt width) (grow k h)
+  exact P.rank_of_telescope_width gap (telescope_of_anchored_test width) tri origin top
 
 end RKResearch.Certified.Graded.Chronological.ResidualBand

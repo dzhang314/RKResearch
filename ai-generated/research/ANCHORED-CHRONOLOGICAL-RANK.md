@@ -317,4 +317,6 @@ For \\(g=2,h=4\\), take \\(\mathbf w=A\mathbf c-\mathbf c^{\odot2}/2\\).
 An order-five or higher ERK tableau with three dirty abscissae
 therefore has \\(\dim F_4\ge4\\), over every field admitting the
 stated order. This excludes a rank case at every width, not a whole
-stage count. The proof is written, not Lean-checked.
+stage count. The shared [Lean rank lemma](../lean/RKCert/ReviewedNative/CleanDirtyHermiteRank.lean)
+checks on 4.34.1 and 4.36.0 with the primitive membership supplied as an input.
+The paid clean-clock consequence above is still a written proof.

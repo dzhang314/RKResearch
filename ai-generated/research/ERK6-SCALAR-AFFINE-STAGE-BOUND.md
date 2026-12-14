@@ -3,11 +3,13 @@
 An explicit Runge–Kutta method of order six on every scalar equation
 \(y'=a(t)y+g(t)\) needs at least seven stages. The lower bound holds
 for the cleared formal conditions over every nonzero commutative
-unital ring. The [ordinary seven-stage tableaux](erk-six-ring-witness/README.md#when-seven-stages-suffice)
-give equality over the reals, all admissible fields, and the other
-ring classes listed there. Thus at orders [five](ERK5-SCALAR-AFFINE-STAGE-BOUND.md)
-and six, scalar affine tests already force the ordinary real stage
-minimum. This is a written proof, not a Lean certificate.
+unital ring. The [ordinary seven-stage tableau](erk-six-ring-minimum/README.md)
+gives equality over every such ring inverting \(6!\). If \(6!\) is
+not a unit, no stage count suffices. Thus at orders
+[five](ERK5-SCALAR-AFFINE-STAGE-BOUND.md) and six, scalar affine
+tests already force the ordinary stage minimum over all admissible
+rings. The scalar affine lower bound here is a written proof,
+not a Lean certificate.
 
 ## Conditions used
 
@@ -182,5 +184,4 @@ Finally, over a nonzero commutative unital ring the cleared
 tall condition forces \(6!\) to be a unit, paying all the
 denominators above. Reduction to a maximal residue field
 preserves the cleared scalar conditions and strict triangularity.
-The field proof then rules out six stages. Seven-stage attainment
-over every admissible ring remains open; the known interval over \(\mathbb Z[1/30]\) is seven to eight.
+The field proof then rules out six stages.

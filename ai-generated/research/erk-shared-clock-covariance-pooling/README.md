@@ -196,3 +196,16 @@ entries are invertible. It requires
 no positivity beyond the
 real-chart hypotheses used to
 produce its actual premises.
+
+## Native pooling readout
+
+The [Lean pooling theorem](../../lean/RKCert/ReviewedNative/StageCovariancePooling.lean)
+derives the three weighted covariance observations from the rowwise zero
+means, one original global second moment, and the common recipient clock.
+It derives the pooled adjoint equation from the original adjoint and the
+numerical intertwining and clock conditions, then calls the shared
+two-grade readout. The [nineteen-stage audit](../../lean/AuditStageCovariancePooling.lean)
+checks the order-twelve specialization of these hypotheses without asserting
+the passage from the physical four-peer case to those hypotheses.
+Both modules passed strict compilation and independent kernel replay on
+Lean 4.34.1 and 4.36.0.

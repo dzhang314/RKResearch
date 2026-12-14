@@ -193,61 +193,67 @@ transformations.
 
 ### Mixing Euler and implicit midpoint endpoints cannot improve these counts
 
-Over the reals, the tall and bushy conditions force separate mesh
-moments for the two types of branches. After pooling identical
-levels of each type, define
+For complete Euler and midpoint endpoints with weights $\lambda_i,\mu_i$, put
 $$
  e_k\coloneqq\sum_i\lambda_i\eta_i^k,\qquad
- m_j\coloneqq\sum_i\mu_i h_i^{2j},
+ m_j\coloneqq\sum_i\mu_i h_i^{2j}.
  \tag{8}
 $$
-where $\lambda_i$ and $\mu_i$ are the complete-endpoint weights for
-Euler and midpoint. Consistency is $e_0+m_0=1$.
-At even size $2j$, once the lower moments have vanished, only
-$e_{2j-1}$ can enter the tall equation, with coefficient
-$-(2j-1)!$. At odd size $q=2j+1$, the factorial-scaled tall and bushy
-equations have the following coefficients on $(e_{2j},m_j)$:
+Over any commutative unital ring inverting $p!$ and the branch denominators,
+order through $p$ is equivalent to $e_0+m_0=1$, $e_k=0$ for $1\le k<p$,
+and $m_j=0$ for $1\le 2j<p$. Sufficiency follows from the profile bounds:
+through size $p$ the triangular elimination in (1) divides only by
+integers through $p$ and powers of two. For $p=1$ only consistency is used.
+
+For necessity use the tall-tree weights on a single branch:
 $$
- \begin{pmatrix}
- (2j)! & (2j)!/4^j\\
- q B_{2j} & q(2^{1-2j}-1)B_{2j}
- \end{pmatrix}.
+ T_q\coloneqq\mathbf b^{\mathsf T}\!A^{q-1}\mathbf1\quad(q\ge1),
+ \qquad T_0\coloneqq1,\qquad R(z)\coloneqq\sum_{q\ge0}T_qz^q.
  \tag{9}
 $$
-Here $B_k$ denotes the $k$th Bernoulli number, the coefficient
-of $T^k/k!$ in $T/(e^T-1)$. The tall row follows from the Euler
-falling product and the leading mesh term
-$h^{2j}z^q/(4^j q)$ in the midpoint stability logarithm. For the
-bushy row the Euler exponential quadrature is
-$((e^z-1)/z)(\eta z/(e^{\eta z}-1))$. Midpoint quadrature is
-twice forward Euler quadrature at half mesh minus forward Euler
-quadrature at full mesh, giving the second coefficient.
+For Euler and midpoint respectively,
+the branch stability functions give
+$(1+\eta z)R'=R$ and $(1-h^2z^2/4)R'=R$.
+Comparing coefficients, the Euler leading term is
+$(-\eta)^{q-1}/q$; at odd $q=2j+1$ the midpoint leading term is
+$h^{2j}/(4^j q)$. Once lower positive moments vanish, even $q$ therefore
+forces $-e_{q-1}/q=0$.
 
-The determinant in (9) is
-$(2j)!qB_{2j}(2^{-2j}-1)\ne0$. To see the nonvanishing, the coefficient
-$c_j$ of $z^{2j}$ in $W(z)=z\coth z$ satisfies $c_1=1/3$ and
-$(2j+1)c_j=-\sum_{i=1}^{j-1}c_i c_{j-i}$, from
-$zW'=W+z^2-W^2$. The terms of each sum have the same sign by induction,
-so $c_j$ alternates in sign and is nonzero.
-Since $B_{2j}=(2j)!c_j/2^{2j}$, induction on the order gives exactly
-$e_k=0$ for $1\le k<p$ and $m_j=0$ for
-$1\le j\le\lfloor(p-1)/2\rfloor$. These conditions also suffice by
-the profile degree bounds above. The moment separation holds in
-characteristic zero; no positive-characteristic lower bound is
-asserted here.
+At odd $q\ge3$, compare the two order-$q$ conditions coming from
+extending each of the two order-three trees $q-3$ times. Their
+factorially matched combination is $\mathbf b^{\mathsf T}\!A^{q-3}\mathbf g=0$, where
+$$
+ \mathbf g\coloneqq 2A^2\mathbf1-C^2\mathbf1,
+ \qquad C\coloneqq\operatorname{diag}(A\mathbf1).
+ \tag{10}
+$$
+The branch rows give $\mathbf g=-\eta A\mathbf1$ for Euler and
+$\mathbf g=(h^2/4)\mathbf1$ for midpoint. The corresponding scalar
+values are $-\eta T_{q-1}$ and $(h^2/4)T_{q-2}$. Together with the
+tall-tree condition this gives
+$$
+ \begin{pmatrix}
+ 1/q & 1/(4^j q)\\
+ 1/(q-1) & 1/(4^j(q-2))
+ \end{pmatrix}
+ \binom{e_{2j}}{m_j}=0 .
+ \tag{11}
+$$
+The determinant $1/(4^j q(q-1)(q-2))$ is a unit. This completes the
+induction without assuming distinct mesh nodes or a field.
 
-If an active Euler component had only $a<p$ signed levels, the first
-$a$ positive-index moment equations would give an invertible
-Vandermonde system after multiplying each column by its nonzero
-node. Thus all its weights would be zero, even if its total mass
-$e_0$ were allowed to vanish. The presence of midpoint stages cannot
-identify two distinct Euler stages. Hence an active Euler component
-alone costs at least $1+\lfloor p^2/4\rfloor$ stages. At even order
-pure midpoint is cheaper. At odd order $p=2r-1$, a midpoint-only
-combination that satisfies order $p$ already satisfies order $p+1$:
-both orders have the same mesh-degree bound $r-1$. Therefore a
-mixture cannot beat signed Euler for **exact** odd order within
-this complete-branch architecture.
+For the stage count work over the reals and pool equal levels.
+Any active Euler component needs at least $p$ signed nodes: with $a<p$
+nodes the first $a$ positive moments give an invertible Vandermonde
+system times a nonsingular diagonal, even if $e_0=0$.
+Thus Euler alone costs at least $1+\lfloor p^2/4\rfloor$ stages.
+Sharing cannot lower that cost: the midpoint stage functions
+$(1+z/(2n))^i/(1-z/(2n))^{i+1}$, $0\le i<n$, match an Euler stage
+only at $i=0$, the first backward stage of level $2n$.
+At even order pure midpoint is cheaper. At odd order $p=2r-1$,
+midpoint alone would also pay order $p+1$ by the same degree bound
+$r-1$. Hence no mixture beats signed Euler for **exact** odd order
+within this complete-branch architecture.
 
 ## The same rooted induction in a dense-output lift
 

@@ -1,9 +1,8 @@
 # Stage sharing and optimality within the unsmoothed endpoint architecture
 
 This is a companion to [the paid-ring construction](PAID-MIDPOINT-EXTRAPOLATION.md).
-It concerns arbitrary rational affine combinations of unsmoothed
-explicit midpoint endpoints, all run across the same macrostep
-$H$. It does not bound explicit methods that use other stage
+It concerns affine combinations of unsmoothed explicit midpoint
+endpoints, all run across the same macrostep $H$. It does not bound explicit methods that use other stage
 equations and does not compare numerical efficiency.
 
 ## What can actually share a derivative
@@ -34,61 +33,51 @@ $$
  E_k\coloneqq\sum_{n\ {\rm even}}w_n n^{-2k},\qquad
  O_k\coloneqq\sum_{n\ {\rm odd}}w_n n^{-2k}.
 $$
-The exact necessary and sufficient conditions for cleared
-rooted order through $p$ over $\mathbb Q$ are
+The exact necessary and sufficient conditions for cleared rooted
+order through $p$ over any commutative unital ring inverting $p!$
+and the chosen levels $n$ are
 $$
  E_0+O_0=1,\qquad
  E_k=0\quad(1\le k\le\lfloor(p-1)/2\rfloor),\qquad
  O_k=0\quad(1\le k\le\lfloor p/2\rfloor).
 $$
-Sufficiency is the separate parity degree bound in the main
-proof, followed by the vertex-variable test for every tree.
-Necessity already holds on the scalar linear test, as follows.
+Sufficiency is the [centered primitive](../MIDPOINT-CENTERED-PRIMITIVE.md)
+degree bound for each parity. Through order $p$ its triangular elimination
+uses only integers through $p$ and powers of two; $p=1$ is just consistency.
 
-Put $s=x/n$, $a=\operatorname{arsinh}(s)$ and
-$b=(1+s^2)^{-1/2}$. The roots of the scalar recurrence
-$Y_{j+1}=2sY_j+Y_{j-1}$ are $e^a,-e^{-a}$. The initial
-values $1,1+s$ give the endpoint formulas
+For necessity fix a parity and $1\le q\le p$. Over $\mathbb Q$ the
+factorial-scaled tall-tree coefficient $q![x^q]Y_{n,n}(x)$ is a polynomial in $s=1/n^2$
+with constant term one. Its degree bound is exactly the number of
+positive $m<q$ of that parity. Each such $m$ gives a root $1/m^2$,
+since the $m$-stage explicit endpoint has degree $m$. Hence
 $$
- \begin{split}
- Y_{n,n}&=\cosh(na)+b\sinh(na) &&(n\text{ even}),\\
- Y_{n,n}&=\sinh(na)+b\cosh(na) &&(n\text{ odd}).
- \end{split}
+ q![x^q]Y_{n,n}(x)=
+ \prod_{\substack{1\le m<q\\m\equiv n\pmod 2}}(1-m^2s).
 $$
-For $k\ge1$, the coefficient of $x^{2k}$ has
-$n^{-2}$-degree at most $k-1$ in the even class. In the
-odd class its coefficient at degree $k$ is the coefficient
-of $s^{2k}$ in $b$, which is nonzero. Indeed the other
-terms from $\cosh(na)$ use at least two factors of $na$
-and thus lose at least one mesh power. So degree $2k$
-forces $O_k=0$ once the smaller moments vanish.
-At degree $2k+1$ the even leading coefficient is the
-coefficient of $s^{2k+1}$ in $ba$, from the linear term of
-$\sinh(na)$. It is nonzero: each summand in the product of
-the two alternating series has sign $(-1)^k$ and positive
-magnitude. The odd moment $O_k$ is already zero, so
-degree $2k+1$ next forces $E_k=0$. The zeroth condition
-is consistency, and induction proves all the displayed
-necessary moments. Each parity has the same exact-flow
-constant term in the mesh variable, so no extra bias term
-occurs in the induction.
+This identity descends to $\mathbb Z[1/n]$ and then to the ring.
+Every leading coefficient is a unit. After consistency and lower
+moments, $q=2k$ forces $O_k=0$ and $q=2k+1$ then forces $E_k=0$.
 
-If a parity class has $K$ vanishing positive moments and
-uses at most $K$ distinct nodes, the first as-many moment
-equations as nodes form a homogeneous invertible
-Vandermonde system after factoring one nonzero node out
-of each column. Hence that parity class has no nonzero
-weight. An active class needs at least $K+1$ levels.
-With degree $p=2r$ this means at least $r$ even levels
-or $r+1$ odd levels. With $p=2r-1$ it means at least
-$r$ levels in either class. Each choice minimizes its
-derivative count by the smallest positive integers of that
-parity. The cheaper parity is the one matching $p$:
-its shared-initial count is $r^2+1$ or $r(r-1)+1$,
-respectively. Using both classes cannot reduce the count,
-as their branches only share the initial derivative.
-This proves optimality in the stated architecture, not a
-general RK minimum or a literature-priority claim.
+For the stage count take a nonzero ring and $p\ge2$. A parity with
+nonzero total weight and $K$ vanishing positive moments needs at
+least $K+1$ distinct nodes $s$: otherwise its monic node polynomial
+has zero weighted sum but a unit constant times nonzero total weight.
+Over $\mathbb Q$ even a zero-total active parity needs that many:
+the first as-many positive moments as nodes form an invertible
+Vandermonde matrix times an invertible diagonal.
+Choose one level per node for $K+1$ nodes, in increasing order.
+In the $i$th such level count positive indices $j$ only through
+$2i-1$ for even levels or $2i-2$ for odd levels. These indices exist
+and $j\le p$. Different $j$ give different degrees; at equal $j$
+the coefficients $j/n$ differ since $j$ is a unit. Thus the stages
+cannot coincide, even if some larger indices could.
+At least one parity has nonzero total weight. Including the origin,
+the even and odd alternatives cost at least $1+(K+1)^2$ and
+$1+K(K+1)$ respectively, with their own values of $K$ above.
+The cheaper count is $1+\lfloor p^2/4\rfloor$, attained by the
+[chosen levels](PAID-MIDPOINT-EXTRAPOLATION.md) of the same parity as
+$p$. For $p=1$ consistency already requires a stage. This is optimality within the
+endpoint architecture, not a general explicit RK minimum.
 
 For the selected paid-ring tableau there is no inactive branch
 to remove, either: each noninitial derivative stage lies on

@@ -19,7 +19,8 @@ if strictly lower triangular. Then for \(k\ge1\),
 \]
 No restriction on the diagonal of a weak \(B\) or on the characteristic
 is needed. Only \(N Bh_{N-1}-Xh_{N-1}\in W\) is used at the last index.
-This is a written proof; it extends the existing Lean rank argument.
+This is a written proof. It uses one increasing family of row spaces
+for strict and weak triangularity and works over the base field.
 
 **One space pays for displacement and all cuts.** Define \(Th_0=0\),
 \(Th_i=h_{i-1}\) for \(1\le i<N\), and set
@@ -55,108 +56,108 @@ The first summand comes from a vector vanishing on the output prefix,
 and \(B\) sends the second to \(s+G(Bu-s)\in S\). This proves the reverse
 kernel inclusion. The [two-version audit](anchored-chronological-rank/REPLAY.md)
 checks the local equality and, from the same compressed tableau,
-both residual images and the last seed. The block packing below
-remains a written proof.
+both residual images and the last seed. The row-space argument below
+has not been formalized in Lean.
 
-**Ordered pairs.** Suppose \(g<k\), and put \(r=k-\epsilon\).
-By (A) every augmented cut has dimension at most \(r\); in particular
-\({\rm rank}\,D[P_{N-\epsilon},:]\le g+r\). We seek \(2k-\epsilon\)
-successive blocks \(I_i=[a_i,b_i)\) inside this prefix, starting at
-\(a_0=0\), with \(a_{i+1}=b_i+\epsilon\). For each block choose a row
-\(\lambda_i\) on the **whole prefix** \(P_{b_i}\) and a column
-\(\nu_i\) on the **whole suffix** \(Q_{a_i}\), extended by zero, with
+**One row flag.** Suppose \(g<k\), put \(r=k-\epsilon\), and write
+\(h(a)=\dim(H|_{P_{a-\epsilon}})\). By (A), for
+\(\epsilon\le a\le N\),
 \[
- \lambda_i\nu_i\ne0,\qquad
- (\lambda_iT)|_{Q_{b_i+\epsilon}}=0,\qquad
- (T\nu_i)|_{P_{a_i-\epsilon}}=0.
+ \dim(\operatorname{im}T[P_{a-\epsilon},Q_a]+H|_{P_{a-\epsilon}})\le r .
 \]
-Omit the column constraint for the first block; a row constraint at
-an empty suffix is vacuous. For \(i<j\) the supports of \(\lambda_i\)
-and \(\nu_j\) are disjoint, \(\lambda_iT\) vanishes on the support
-of \(\nu_j\), and \(T\nu_j\) vanishes on that of \(\lambda_i\).
-
-Each initial set of \(i\) such pairs forces rank at least \(i\) for
-\(D\) restricted to any row prefix containing their rows. Indeed with
-\(R=(zI-X)^{-1}\) the matrix of pairings through
-\(RDR=R^2+RT-TR\) is lower triangular over the rational function
-field. The double-pole coefficients of each diagonal entry sum to
-\(\lambda_j\nu_j\ne0\): only \(R^2\) has double poles, and equal
-clocks are grouped. The rows \(\lambda_j R\) stay in that prefix;
-rank is unchanged under field extension. This is the
-[grouped-pair test](../lean/RKCert/ReviewedNative/Chronological/GroupedDisplacementRank.lean)
-with row support recorded. In particular at \(a=a_i\), after \(i>0\)
-pairs, \({\rm im}\,D\subseteq W+H\) forces
+Let \(L_a\) consist of the rows \(\lambda\) supported on \(P_{a-\epsilon}\)
+for which \(\lambda T\) is supported on \(P_a\). Set
 \[
- \dim(H|_{P_{a-\epsilon}})\ge i-(k-1).
+ \rho(a)\coloneqq\operatorname{rank}T[P_{a-\epsilon},Q_a],\qquad
+ \phi(a)\coloneqq a+\rho(a),\qquad f(a)\coloneqq\dim(L_aD).
 \]
-In addition \(D_{00}=1\), so \({\rm im}\,D\subseteq W+H\) and
-the first-entry assumption give a nonzero first coordinate in \(H\).
-Thus after \(i>0\) blocks,
-\begin{equation}
- t_i\coloneqq \max(1,i-k+1)
- \ \le\ \dim(H|_{P_{a-\epsilon}}).                         \tag{B}
-\end{equation}
-
-**Cost of a block.** Write
+The spaces \(L_a\) increase, so \(f\) is nondecreasing. Since
+\(\operatorname{im}D\subseteq W+H\),
 \[
- \rho(a)={\rm rank}\,T[P_{a-\epsilon},Q_a]\le r,\qquad
- \phi(a)=a+\rho(a).
+ f(a)\le \operatorname{rank}D[P_{a-\epsilon},:]\le g+h(a)
+ \le 2k-1-\epsilon=:M.
 \]
-Here \(\epsilon\le a\le N\) and \(\phi(N)=N\).
-For a block \([a,b)\) with \(a\ge\epsilon\), set \(c=b+\epsilon\)
-and \(m={\rm rank}\,T[P_{a-\epsilon},Q_c]\).
-The allowed row and column spaces projected to the block lose at most
+At any strict increase \(f(c+1)>f(c)\), the dimension
+\(\dim L_c=c-\epsilon-\rho(c)\) must increase. Thus
+\(\phi(c+1)-\phi(c)\le1\), even if \(f\) skips a value.
+
+**Equal ranks force an inclusion.** Suppose \(a\le c\) and
+\(f(a)=f(c)\). Every \(\lambda\in L_c\) can be changed by an element of
+\(L_a\) so that \(\lambda D=0\). For such a representative,
 \[
- \alpha=\rho(c)-m,\qquad\beta=\rho(a)-m
+                  (\lambda X)T=(\lambda T)X-\lambda,
+                  \qquad \lambda X\in L_c.                  \tag{B}
 \]
-dimensions respectively. For rows subtract the dimension of the
-allowed rows supported on \(P_a\) from \(b-\rho(c)\); the exact loss
-is \(\rho(c)-{\rm rank}\,T[P_a,Q_c]\). For columns the same
-subtraction, removing those supported on \(Q_b\), gives
-\(\rho(a)-{\rm rank}\,T[P_{a-\epsilon},Q_b]\). Both ranks subtracted
-are at least \(m\).
-
-Now \(\alpha\) is the kernel dimension for projection of
-\({\rm im}\,T[P_b,Q_c]\) onto \(P_{a-\epsilon}\). Augment its domain
-by \(H|_{P_b}\). By (A) at \(c\) this larger domain has dimension
-at most \(r\), and by (B) its projection has dimension at least \(t_i\).
-Thus \(\alpha\le r-t_i\). Whenever \(b-a>\alpha+\beta\), the two projected dimensions sum to
-more than the block length, so their pairing is nonzero. Lift a pair
-with nonzero dot product to the allowed rows and columns. Their
-supports overlap only on the block.
-
-**Fit the blocks.** Take first width \(r+1\). Its allowed column
-is unconstrained, and the row space loses at most \(r\) dimensions
-on the block. The first gap and transition cost at most \(2r+1+\epsilon\)
-in \(\phi\).
-
-For each intermediate block, freeze the rows of the old cut as its
-columns move. With \(a\) fixed and \(a\le c\le N\), set
-\begin{equation}
- \chi(c)\coloneqq c+\operatorname{rank}T[P_{a-\epsilon},Q_c].
-\end{equation}
-Then \(\chi(a)=\phi(a)\), \(\chi(N)=N\), and each step in \(c\)
-raises \(\chi\) by zero or one, since one column is removed.
-Put \(u=r-t_i\ge0\). The budget below lets us hit
-\(\chi(c)=\phi(a)+u+1+\epsilon\) exactly. For \(b=c-\epsilon\)
-this gives \(b-a=u+1+\beta>\alpha+\beta\), since \(\alpha\le u\).
-Thus the block is nonempty and pays for a pair. Its cost in \(\phi\)
-is at most \(2u+1+\epsilon\), because \(\phi(c)=\chi(c)+\alpha\).
-
-In the weak case reserve one unit for a final block. The total
-budget is
+Consider two row spaces
 \[
- 2r+1+\epsilon+
-  \sum_{i=1}^{2k-2}\bigl(2(r-t_i)+1+\epsilon\bigr)+1-\epsilon
-   =3k^2-(1+2\epsilon)k+2.
+ U= L_c|_{Q_{a-\epsilon}},\qquad
+ V=\{(\lambda T)|_{Q_a}:\lambda\in L_c,
+                            \lambda|_{Q_{a-\epsilon}}=0\}.
 \]
-Since \(\phi(N)=N\) covers the budget, every required cut exists.
-In the weak case \(N-\phi(a_{2k-1})\ge1\) pays for the final
-block ending at \(N\): there is no row loss and the column loss
-is at most \(\rho(a_{2k-1})\). In the strict case the rows of
-the \(2k-1\) constructed pairs all stop in \(P_{N-1}\). This
-includes \(k=1\), with only the first block (and the weak final
-block). In either case \(2k-\epsilon\) pairs contradict the
-prefix rank bound \(g+r\le2k-\epsilon-1\).
+Both are invariant under the respective clock diagonals. Indeed the
+change of representative affects neither displayed restriction.
+For \(U\) use \(\lambda X\in L_c\); for \(V\) use (B) and the fact
+that \(\lambda\) vanishes on \(Q_a\).
+
+Any space invariant under a diagonal matrix is closed under projection
+onto each clock value \(t\): multiply successively by
+\((X-zI)/(t-z)\) for the other distinct clock values \(z\). We claim
+\[
+                         U|_{Q_a}\subseteq V.               \tag{C}
+\]
+By projection it suffices to consider \(u\in U\) supported on a
+single clock \(t\). Take its representative \(\lambda\in L_c\)
+with \(\lambda D=0\). Then \(\mu=\lambda(X-tI)\) belongs to
+\(L_c\) and vanishes on \(Q_{a-\epsilon}\), including the skipped
+coordinate in the strict case. Thus
+\[
+ (\mu T)|_{Q_a}=((\lambda T)(X-tI))|_{Q_a}-u|_{Q_a}\in V.
+\]
+Projecting onto the same clock gives \(-u|_{Q_a}\in V\).
+This proves (C) over the base field, including repeated clocks.
+
+**Cost of a constant rank.** Put
+\(m=\operatorname{rank}T[P_{a-\epsilon},Q_c]\).
+The rows defining \(V\) use \(P_{a-\epsilon}\) and kill \(Q_c\)
+after multiplication by \(T\), so \(\dim V=\rho(a)-m\) by
+rank-nullity. The kernel of restriction \(L_c\to L_c|_{Q_a}\)
+is supported on \(P_a\) and subject to at least \(m\) independent
+constraints there. Its dimension is at most \(a-m\). Consequently
+\[
+ c-\epsilon-\rho(c)-a+m\le\dim(L_c|_{Q_a})\le\rho(a)-m.
+\]
+Also \(\rho(c)-m\) is the dimension lost when projecting
+\(\operatorname{im}T[P_{c-\epsilon},Q_c]\) onto \(P_{a-\epsilon}\).
+Enlarging the domain by \(H|_{P_{c-\epsilon}}\) can only increase
+this loss, to at most \(r-h(a)\). Hence
+\[
+       \phi(c)-\phi(a)\le2(\rho(c)-m)+\epsilon
+                          \le2(r-h(a))+\epsilon.            \tag{D}
+\]
+
+**Sum the ranks.** If \(N<\epsilon\) there is nothing to prove.
+Otherwise \(f(\epsilon)=0\). Whenever \(f(c)=0\), all rows in \(L_c\)
+satisfy (B), so \(L_c\) is clock-invariant. It is zero: if not, it
+contains a nonzero row supported on one clock, and \(\lambda D\)
+agrees with \(\lambda\) on that clock. Thus \(c=\epsilon+\rho(c)\)
+and \(\phi(c)\le2r+\epsilon\).
+
+At every positive level \(f(a)=i\), the prefix \(P_{a-\epsilon}\)
+is nonempty. Since \(D_{00}=1\) and \(W\) vanishes at row zero,
+\(H\) has a nonzero first coordinate. Hence
+\(h(a)\ge t_i:=\max(1,i-k+1)\). Apply (D) to the first and last cuts
+of each positive level, count at most \(M\) strict increases, and
+include skipped levels at their nonnegative upper costs. This gives
+\[
+ N=\phi(N)\le2r+\epsilon+M+
+       \sum_{i=1}^{M}\bigl(2(r-t_i)+\epsilon\bigr)
+   =3k^2-(1+2\epsilon)k+1 .
+\]
+Indeed \(\sum_{i=1}^M t_i=k-1+r(r+1)/2\); the strict case \(k=1\)
+has \(M=0\) and gives \(N\le1\) directly. This contradicts the
+claimed width. No scalar extension or block construction is needed.
+
+The [earlier block-packing proof](https://github.com/dzhang314/RKResearch/blob/1e056b1edf6fbaab7ba41be5d2c6aedd5af9881a/ai-generated/research/ANCHORED-CHRONOLOGICAL-RANK.md#ordered-pairs)
+proves the same threshold by a different argument.
 
 [Application to Runge–Kutta stage bounds](DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends).

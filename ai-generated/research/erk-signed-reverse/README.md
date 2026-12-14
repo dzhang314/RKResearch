@@ -6,8 +6,8 @@ For each order below, the construction gives an explicit Runge–Kutta method wi
 |---:|---:|---:|
 | 11 | 23 | [23](tableau-11-weighted.json) |
 | 12 | 25 | [25](order-12-factorial-25/tableau-12-factorial-25.json) |
-| 13 | 30 | [30](tableau-13-weighted.json) |
-| 14 | 33 | [33](tableau-14-weighted.json) |
+| 13 | 29 | [29](order-13-factorial-29/tableau-13-factorial-29.json) |
+| 14 | 32 | [32](order-14-factorial-32/tableau-14-factorial-32.json) |
 | 15 | 39 | [39](order-15-factorial-39/tableau-15-factorial-39.json) |
 | 16 | 45 | [45](tableau-16-weighted.json) |
 | 17 | 51 | [51](order-17-factorial-51/tableau-17-factorial-51.json) |
@@ -17,8 +17,8 @@ For each order below, the construction gives an explicit Runge–Kutta method wi
 
 The [proof](CONSTRUCTION.md) uses a short reverse chart and two copies of each donor, with weights +1 and −1. The two copies have identical reverse reads, so their contributions cancel in the adjoint order calculation. Only the copy of weight +1 supplies donor columns. The other copy has a pure primitive row in the forward tableau and merges with an existing row at its clock. The [shorter scalar grids](SHORT-SYMMETRIC-GRIDS.md) use one or two next-order defects to show exact order, without needing an inverse of the next order. Order eleven uses the [eight-row reverse chart through size five](SHARP-PAID-ERK-GRADE-FIVE.md).
 
-- `python construct.py 13` rebuilds the literal JSON for order 13, using exact rational arithmetic and the pinned order-nine seed. The original tableaux at the other orders use the same command with a different number. The current tableaux at orders 12, 15, 17, 18, 19, and 20 have separate constructors below.
-- `python verify.py 11 --all` through `python verify.py 14 --all` replay every rooted condition at the specified order, using exact integer arithmetic.
+- `python construct.py 13` rebuilds the former 30-stage literal JSON for order 13, using exact rational arithmetic and the pinned order-nine seed. The original tableaux at the other orders use the same command with a different number. The current tableaux at orders 12, 15, 17, 18, 19, and 20 have separate constructors below.
+- `python verify.py 11 --all` through `python verify.py 14 --all` replay every rooted condition of the default tableaux, using exact integer arithmetic. The new [29- and 32-stage tableaux](FACTORIAL-ORDERS-13-14.md) use the same verifier with explicit literal paths.
 - `python verify.py 15` through `python verify.py 20` perform sampled replays. The complete proof of order at these orders is symbolic. All ten verifier runs also verify exactness at the next order.
 
 This is not a new Lean certificate.

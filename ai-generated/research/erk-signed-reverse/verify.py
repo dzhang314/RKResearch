@@ -13,7 +13,19 @@ parser.add_argument("p", type=int, choices=range(11,21))
 parser.add_argument("--all", action="store_true", help="exhaustive replay (through order 14)")
 parser.add_argument('--rational-grid', action='store_true', help='use the 70-stage rational grid at order 19')
 parser.add_argument('--previous', action='store_true', help='check the earlier construction for orders 11–16 or 18–20')
+parser.add_argument("--literal", type=Path, help="independent factorial-unit tableau JSON; requires --all, --stages and --witness")
+parser.add_argument("--stages", type=int, help="expected number of distinct strict rows in --literal")
+parser.add_argument("--witness", type=Path, help="JSON list of [tree, normalized defect] pairs for --literal")
 args=parser.parse_args()
+if args.literal is not None:
+    if not __debug__:
+        parser.error("literal verification requires assertions enabled")
+    if args.previous or args.rational_grid or not args.all or args.p > 14:
+        parser.error("--literal requires --all, order at most 14, and no other tableau selection")
+    if args.witness is None or args.stages is None or args.stages <= 0:
+        parser.error("--literal requires --witness and a positive --stages")
+elif args.stages is not None or args.witness is not None:
+    parser.error("--witness and --stages require --literal")
 p=args.p
 assert not args.all or p<=14
 assert not args.rational_grid or p==19
@@ -30,11 +42,14 @@ def paid_remainder(n):
     return n
 
 
-data = json.loads(Path(__file__).with_name(f"tableau-{p}{suffix}.json").read_text())
+tableau = args.literal or Path(__file__).with_name(f"tableau-{p}{suffix}.json")
+data = json.loads(tableau.read_text())
 A = [tuple(map(Fraction, row)) for row in data["A"]]
 b = tuple(map(Fraction, data["b"]))
 s = (23,26,30,33,40,45,53,60,66,72)[p-11]
-if args.rational_grid:
+if args.literal is not None:
+    s = args.stages
+elif args.rational_grid:
     s = 70
 elif args.previous:
     s = {11:25,12:28,13:33,14:37,15:44,16:50,18:63,19:71,20:78}[p]
@@ -43,6 +58,9 @@ assert all(len(row) >= i and not any(row[i:]) for i, row in enumerate(A))
 assert len({row[:i] + (0,) * (s - i) for i, row in enumerate(A)}) == s
 D = lcm(*(v.denominator for row in A for v in row), *(v.denominator for v in b))
 assert args.rational_grid or paid_remainder(D) == 1
+if args.literal is not None:
+    assert str(D) == data["coefficient_common_denominator"]
+    print(f"common denominator {D}, supported on primes at most {p}")
 
 # Scaling A by D scales the weight vector of a size-n tree by D**(n-1).
 scaled_A = [
@@ -121,7 +139,8 @@ def tuple_tree(t):
     return tuple(tuple_tree(branch) for branch in t)
 
 
-raw_witnesses = json.loads(Path(__file__).with_name(f"witness-{p}{suffix}.json").read_text())
+witness = args.witness or Path(__file__).with_name(f"witness-{p}{suffix}.json")
+raw_witnesses = json.loads(witness.read_text())
 running = 0
 for raw_tree, raw_value in raw_witnesses:
     t = tuple_tree(raw_tree)
@@ -138,7 +157,7 @@ else:
     print(f"{len(raw_witnesses)} next-order defects generate the unit ideal")
 
 
-if not args.rational_grid and not args.previous:
+if args.literal is None and not args.rational_grid and not args.previous:
     def tree_from_word(word):
         t = ()
         for letter in reversed(word):

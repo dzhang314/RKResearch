@@ -94,7 +94,19 @@ with head rows padded by zeros. Since \(L_1\) already satisfies the first Beta c
 \]
 In particular on the head's degree-four model-alias space (\(\mathbf v=0\)), its evaluation is the scaled first Beta functional. This is not pointwise polynomial evaluation at \(x\).
 
-Here is a sufficient construction using **two** such one-stage first Beta lifts, at distinct clocks \(x,y\), with strict incoming rows \(s_z\) and nonzero \(\rho_z\). Assume the head profiles through size four span, and suppose the old adjoint is \(L_1=\mathbf b^{\mathsf T}(I-C)\). Assume also that \(H\mathbf c=\mathbf c^{\odot2}/2\) on the support of \(\mathbf b^{\mathsf T},\sigma_x,\sigma_y\), and that \(s_z\mathbf c=z^2/2\) for both lifts. These last hypotheses concern only the size-two child.
+Conversely, the two lifts are forced by any such continuation. Start with the actual stage-eight row and replace its tap \(a_{87}\mathbf e_7^{\mathsf T}\) by \(a_{87}\sigma_x\). The resulting virtual stage at clock \(y\) has the same profiles through order five: its children have order at most four. Since \(\beta_8a_{87}\ne0\), the ordinary conditions through order four determine its unique evaluation row \(\sigma_y\) via
+\[
+ \widehat{\mathbf b}^{\mathsf T}+\beta_7\sigma_x+\beta_8\sigma_y=\mathbf b^{\mathsf T},
+\]
+where \(\widehat{\mathbf b}\) denotes the reweighted head. For a tree \(t\) of order five let \(\delta_z(t)\) be its extra-stage profile minus \(\sigma_z\mathbf v_t\), with \(\mathbf v_t\) its profile on the head. The ordinary weights give \(\beta_7\delta_x(t)+\beta_8\delta_y(t)=0\). The same conditions on clock marks of trees through order four give the row identity
+\[
+ \beta_7(x\sigma_x-\sigma_x C)+\beta_8(y\sigma_y-\sigma_y C)=0.
+\]
+Apply this identity to \(\mathbf v_t\) and compare the clock mark of \(t\). By (2) and \(\mathbf b^{\mathsf T}H=\mathbf b^{\mathsf T}(I-C)\) it gives
+\(\beta_7(x-y)\delta_x(t)=-\rho\delta_x(t)\).
+Some \(\delta_x(t)\) is nonzero, since otherwise the head row \(L_1\), supported on only five stages, would itself satisfy the first-Beta conditions through order five. Thus \(x\ne y\), \(\rho_x=\rho\), \(\rho_y=-\beta_8(y-x)\), and the ordinary cancellation gives \(\rho_y\delta_y=\rho_x\delta_x\). The virtual stage at \(y\) is the second lift. Restoring its tap recovers the actual last row.
+
+To construct a continuation, start with two such lifts at distinct clocks. The old adjoint equality \(L_1=\mathbf b^{\mathsf T}(I-C)\) follows from order five: both rows agree on the spanning profiles through order four by the first Beta identity.
 
 Apply (2) to the unary extension and the clock mark of every tree through size four. The actual new-stage values are \(s_z\mathbf v\) and \(z\sigma_z\mathbf v\); the corresponding head vectors are \(H\mathbf v\) and \(C\mathbf v\). Spanning gives the two covector identities
 \[
@@ -110,7 +122,28 @@ Change the old weights to \(\mathbf b^{\mathsf T}-\beta_7\sigma_x-\beta_8\sigma_
 
 For every tree through size five, the final ordinary output is unchanged from the old head: the two corrections from (2) cancel because \(\beta_7/\rho_x+\beta_8/\rho_y=0\). After one unary graft the output row is literally the \(x\)-lift: the uncoupled head terms cancel by the first identity in (3), and the coupling adds \(\rho_x(\mathbf e_7^{\mathsf T}-\sigma_x)\). This proves every unary condition through order six.
 
-For a clock mark on a tree through size five, the second identity in (3) cancels the two commutator terms. The remaining change from the old head's clock-marked read is **minus** \(\ell_1(P)-L_1\mathbf v\), since \(\beta_7 x/\rho_x+\beta_8 y/\rho_y=-1\). With the old adjoint, the resulting scalar is \(\mathbf b^{\mathsf T}\mathbf v-\ell_1(P)=\ell_0(XP)\). Every nonunary tree of size six has a child of size one or two. At the active stages, a size-two child can be replaced by two leaves with factor \(1/2\), by the assumed size-two exactness identities. Removing one leaf now reduces the condition to a clock mark on a size-five tree. This proves the whole order.
+For a clock mark on a tree through size five, the second identity in (3) cancels the two commutator terms. The remaining change from the old head's clock-marked read is **minus** \(\ell_1(P)-L_1\mathbf v\), since \(\beta_7 x/\rho_x+\beta_8 y/\rho_y=-1\). With the old adjoint, the resulting scalar is \(\mathbf b^{\mathsf T}\mathbf v-\ell_1(P)=\ell_0(XP)\).
+
+Every rooted tree of size six having a leaf child is a clock mark of a size-five tree. There are only two further nonunary shapes, with children of sizes two and three. On the augmented tableau define the stage defects
+\[
+ \mathbf g\coloneqq A\mathbf c-\mathbf c^{\odot2}/2,\qquad
+ \mathbf h\coloneqq A\mathbf c^{\odot2}-\mathbf c^{\odot3}/3,\qquad
+ \mathbf k\coloneqq A\mathbf g .
+\]
+In each missing tree, replacing its size-two child by two leaves with factor \(1/2\) gives an already paid tree. The difference has factor \(\mathbf g\); its other factor is \(A\mathbf c^{\odot2}\) or \(A^2\mathbf c\). The pure cubic part drops out since \(\boldsymbol\beta^{\mathsf T}C^3\mathbf g=0\), itself the difference of two already paid rooted conditions. Thus the remaining necessary and sufficient tests are
+\[
+ \boldsymbol\beta^{\mathsf T}(\mathbf g\odot\mathbf h)=0,\qquad
+ \boldsymbol\beta^{\mathsf T}(\mathbf g\odot\mathbf k)=0. \tag{4}
+\]
+Here \(\boldsymbol\beta\) denotes all eight final weights. Together with the forced two-lift representation this is an exact criterion for attainment of order at least six.
+
+For a lift at \(z\) and \(\mathbf d=\mathbf h,\mathbf k\), put
+\(Q_z(\mathbf d)=\rho_z[g_zd_z-\sigma_z(\mathbf g_H\odot\mathbf d_H)]\),
+where subscript \(H\) restricts to the head. The factors are unchanged by the final coupling. Substitution into (4) gives
+\[
+ Q_y(\mathbf d)-Q_x(\mathbf d)=(y-x)\mathbf b^{\mathsf T}(\mathbf g_H\odot\mathbf d_H).
+\]
+In particular the two lift quantities must agree if the original weights are supported where \(\mathbf g_H=0\). No pointwise stage-order-two hypothesis is needed for the criterion itself. An exact-order assertion still needs an unpaid higher-order condition.
 
 ### A rational witness
 
@@ -127,6 +160,32 @@ Use the following rational data:
  (x,\rho_x,j_x)=(1/4,304/675,83/7296),\qquad
  (y,\rho_y,j_y)=(2/3,567/4400,-106/1701).
 \]
-The [exact replay](verify-two-layer-six.py) checks all seventeen rooted conditions of **each** first Beta lift, and verify the size-four evaluation and support hypotheses. In particular \(j_x,j_y\) are nonzero, so these are not exact polynomial stage evaluations. The construction gives
+The [exact replay](verify-two-layer-six.py) checks all seventeen rooted conditions of **each** first Beta lift, and verifies the size-four evaluation and support hypotheses. In particular \(j_x,j_y\) are nonzero, so these are not exact polynomial stage evaluations. The construction gives
 \(\beta=(13/225,0,-695/693,5/12,53/75,79/1575,1216/1125,-1701/5500)\).
 The same replay constructs the two literal rows, verifies all 37 ordinary conditions, and finds a cleared seventh-order bush defect \(-41/120000\). Thus the method has exactly order six. The preceding no-parallel result makes two the minimum number of new stages for this specific prefix. This is a fixed-prefix result, not a new unrestricted sixth-order upper bound or a claim of novelty.
+
+### A broad rational subfamily from one small solve
+
+
+Suppose also that the head has no model alias through tree order four and that its nonzero \(\mathbf g_H\) is supported on just one physical stage \(i\) with \(b_i=0\). Its grade-three defect space has dimension two: it is the kernel of the four-dimensional polynomial decoder on the six-dimensional head space. The two vectors \(\mathbf g_H,\mathbf k_H\) are independent. Otherwise the line spanned by \(\mathbf g_H\) is invariant under \(H\), and under \(C\) because \(\mathbf g_H\) has one physical support coordinate. Apply the polynomial diagonal map \(C^\dagger\), which inverts nonzero clocks and is zero on zero clocks, to \(C\mathbf c-2H\mathbf c=-2\mathbf g_H\). Modulo this invariant line it gives \(\mathbf c=2C^\dagger H\mathbf c\). The operator on the right is strict and nilpotent, so \(\mathbf c\) belongs to the line. This contradicts \(\mathbf b^{\mathsf T}\!\mathbf c=1/2\) and \(\mathbf b^{\mathsf T}\!\mathbf g_H=0\). The two independent defects are thus a basis, and \(\mathbf h_H\) is a linear combination of them.
+
+Use the head basis \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g_H,\mathbf k_H)\). Let \(\lambda_z\) read \((1,z,z^2,z^3,0,0)\) on it, let \(\kappa\) select the last component, and let \(L_2\) be the second Beta output through order four supplied by the decoder. For scalar \(J_z\) use
+\[
+ \sigma_z=\lambda_z+J_z\kappa,\qquad
+ s_z=\sigma_zH+(L_2-L_1H)/\rho_z .
+\]
+The correction kills profiles through order three; the resulting stage has \(g_z=0\), \(k_z=J_z\), and agrees with \(\sigma_z\) on profiles through order four. Its proposed shifted output already pays the unary size-five conditions since its row after a unary graft is \(L_2\). The five nonunary size-five conditions reduce to the bush and the first clock mark of \(\mathbf k_H\): \(\mathbf h_H\) lies in the two-dimensional defect span, and \(\mathbf c^{\odot2}\odot\mathbf g_H\) and \(\mathbf g_H^{\odot2}\) are multiples of \(\mathbf g_H\). Thus it suffices to solve
+\[
+ \begin{pmatrix}
+ z^4-\lambda_z(\mathbf c^{\odot4})&-\kappa(\mathbf c^{\odot4})\\
+ -\lambda_z(C\mathbf k_H)&z-\kappa(C\mathbf k_H)
+ \end{pmatrix}
+ \binom{\rho_z}{\rho_z J_z}
+ =
+ \binom{a}{d},\qquad
+ a\coloneqq\ell_1(X^4)-L_1\mathbf c^{\odot4},\quad
+ d\coloneqq-L_1 C\mathbf k_H .                                      \tag{5}
+\]
+The determinant is monic of degree five in \(z\); the first Cramer numerator is \(a(z-\kappa(C\mathbf k_H))+\kappa(\mathbf c^{\odot4})d\). If it is not identically zero, all but finitely many clocks give lifts. In particular \(a\ne0\) suffices; \(a\) is the old sixth-order bush defect by the old adjoint. Both quadratic reads are zero for these lifts because \(g_z=0\), and \(\sigma_z\) kills the sole dirty coordinate. Thus any two distinct regular clocks construct an eight-stage extension. Rational head coefficients allow infinitely many rational choices.
+
+In the published [Dormand–Prince family](../erk-five-six-stage-stability-polynomial-realization/README.md), its defining row formulas put \(\mathbf g_H\) and \(\mathbf h_H\) on stage two alone. The basis determinant at \(u=3/10,v=4/5\) is \(63/10^6\) by exact rational elimination, hence not identically zero in \(u,v\). The polynomial model then factors through the basis (the two defect basis vectors model zero). The old bush defect is \(-(u+v-1)/120\). So, away from explicit poles and rank losses, this supplies a nonempty open rational family in the two head parameters and the two new clocks, not just the single frozen example. Exact order six holds at least on the nonempty open subset where the new seventh-order bush defect remains nonzero, as at the rational sample.

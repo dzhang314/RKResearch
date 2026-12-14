@@ -6,9 +6,9 @@ $f_4=3$, $BF_4=0$, literal $d=d_2e_2\ne0$, and multiclock $h$
 is either impossible or admits the existing genuine grade-four
 match shear to a normalized seven-zero tableau over the same
 field. The non-Lobatto grid is impossible; only the Lobatto
-grid can use the shear. This does not exclude the remaining
-seven-zero case or establish the full order-ten floor of fifteen
-over unordered fields.
+grid can use the shear. The [seven-zero continuation](ERK10-SEVEN-ZERO-UNORDERED.md)
+then excludes this same normalized class, not the unrestricted
+order-ten tableau.
 
 ## Non-Lobatto exclusion
 

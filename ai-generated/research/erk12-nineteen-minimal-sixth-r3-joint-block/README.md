@@ -715,7 +715,9 @@ where \(p_{f,\eta}\) is affine through degree four and at most quadratic at degr
 
 ### The four-clock primitive lemma
 
-Let \(\epsilon\in\{0,1\}\). In a chosen chronology let
+Work over a field with \(6!\) invertible so that the
+primitive denominators are defined. Let \(\epsilon\in\{0,1\}\).
+In a chosen chronology let
 \(T\) be strictly lower triangular, with clock vector \(x\)
 and vectors \(\rho,w\). Assume that for all \(f\in X^\epsilon P_4\)
 and all \(\eta\), the residual of
@@ -762,8 +764,9 @@ In fact \(m(c)=0\). Otherwise \(V'(c)=\lambda h_c\). Put \(M=p_{G,0}\) and write
 
 If the input for \((g,1)\) fails to vanish somewhere before \(d\), take its first failure. By the repeat argument this must be a zero-clock row with nonzero head or an invisible row with nonzero \(w_i\) at a clock outside \(a,b,c\). Both the \(H\) and \(g\) equations there imply \(L=N=0\) at that clock. Hence \(\lambda m=L'N-N'L+L\) vanishes there as well, impossible since the nonzero affine \(m\) already vanishes at \(c\). So the input vanishes strictly before \(d\). At that visible row the two equations imply \(m(d)=0\), the same contradiction.
 
-**Extension to rings.** The same impossibility holds over every
-nonzero commutative unital ring. Reduce the coefficients modulo
+**Extension to rings.** The order-eight RK theorem (with the
+stated pure-space inclusions) extends to every nonzero commutative
+unital ring. Reduce the coefficients modulo
 a maximal ideal. The order conditions and strict triangularity
 survive, and \(8!\) is a unit by the tall-tree conditions.
 Take the field spans of the reduced original modules.
@@ -774,6 +777,48 @@ original genuine pure identities. Thus the proof only uses
 the inherited spaces; it does not assume that all numerical
 pures over the residue field lift. This is a written theorem,
 not a Lean certificate.
+
+### What order eight supplies
+
+At order seven over a field the forward argument still rules
+out four distinct nonzero visible clocks. The \(3\times3\)
+Cauchy moment matrix for weight \(X\) forces at least three.
+If there are exactly three, their monic hull is
+\[
+                   J_3(X)\coloneqq (35X^3-60X^2+30X-4)/35.
+\]
+Indeed \(XJ_3\) vanishes on the visible clocks, so its true
+quadrature moments against \(P_2\) vanish. The same Cauchy
+matrix determines the monic cubic uniquely.
+
+Now write \(H=XJ_3,\ V=X^2J_3\), and use \(J\) for the primitive
+from zero as above. The first-three comparisons and the
+three-to-two kernel step still give nonzero \(\lambda\) with
+\(V'(a)=\lambda h_a,\ V'(b)=\lambda h_b\) at the first two
+proper visible clocks. The input \(PH(c)\) is identically zero.
+Its affine residual \(L\) therefore satisfies
+\(\rho_i JH(c_i)=w_iL(c_i)\) at **every** row. The identity
+\[
+                 JH(X)=-X^2(1-X)J_3'(X)/15
+\]
+gives \(L(X)=-\lambda(1-X)/15\) by evaluation at \(a,b\).
+None of the visible clocks is one. Thus \(w_i=\rho_i
+V'(c_i)/\lambda\) on visible rows, and invisible rows with
+nonzero projected head can only occur at clock one.
+
+The visible contribution to \(b^\top w\) is
+\(\int_0^1 V'/\lambda=1/(35\lambda)\). But \(w\) is a true pure,
+so the invisible clock-one rows contribute \(-1/(35\lambda)\).
+Their total ordinary weight is zero because \(b^\top P=b^\top\)
+and \(P\) commutes with the projection onto clock one. Thus at
+least two nonzero ordinary weights must cancel there. The kernel step
+also makes \(e=PV'(c)-\lambda w\) a genuine grade-four column
+supported at clock one with \(Ae\in U\): its affine residual
+is zero and \(PV(c)=0\). In particular the order-seven flag is impossible if at most one
+physical stage has clock one. The eighth-order bush defect is
+exactly \(-1/9800\): \(XJ_3^2\) is monic of degree seven, its
+quadrature is zero, and its integral is \(1/9800\).
+These are necessary conditions, not an order-seven tableau.
 
 ### The reverse application uses the same four-clock lemma
 

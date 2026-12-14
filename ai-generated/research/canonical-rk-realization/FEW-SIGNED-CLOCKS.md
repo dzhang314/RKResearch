@@ -339,6 +339,16 @@ five distinct source and five distinct target abscissae. This
 example checks the sign hypothesis and all 17 order conditions
 through order five, not the large-\\(N\\) packing floor.
 
+In the exact order-five construction above, also inserting negative
+taps to the five target abscissae \\(1+i/40\\), \\(1\\le i\\le5\\),
+gives a two-sided 566-stage example. Using normalized donor nodes
+at most \\(7/8\\) keeps the children of those right-exterior clocks
+strictly below one. All 17 order conditions through order five
+still hold, and \\(D=X(1-X)\\) makes the effective taps nonnegative.
+No nonzero affine mask with nonnegative endpoints can do this:
+it would have to be nonpositive at both a negative and an
+above-one abscissa, forcing it to vanish throughout \\([0,1]\\).
+
 The concavity hypothesis is substantive at the two-root resolution.
 For \\(N=2\\) both roots of \\(X^2-X+1/6\\) are in \\((1/5,4/5)\\), but
 the convex sign-fixed mask \\(D=(X+1/100)(X+1/50)\\) gives
@@ -349,3 +359,96 @@ argument cannot simply be reused for donor hits.
 
 This is a written extension of the packing proof, not a Lean
 certificate for signed taps.
+
+## Arbitrary mask degree at higher witness degree
+
+There is a degree-dependent alternative to the concavity
+assumption. Keep the same retained set, output mask of degree
+at most \\(m\\), starting moment, and effective link conditions.
+Suppose \\(D\\ne0\\) has degree at most \\(q\\) and is nonnegative on
+the unit interval of the coefficient field. For grid parameter
+\\(G\\ge512\\), \\(8^J\\le G\\), define the number of selected roots
+and the degree of the witness polynomial by
+\\[
+ t\\coloneqq\\left\\lceil\\frac{q+3}{4}\\right\\rceil,\\qquad n\\coloneqq tG .
+\\]
+The same stage count at parameter \\(G\\) applies if
+\\[
+ p\\ge m+[4t+2(q+1)]G+3q+8-8t.
+\\]
+Only the degree of the localization witness changes; its intervals
+and the geometrical count do not.
+
+**More roots in each old interval.** Each of the two rational
+bins in each grid interval has length \\(L\\). The table bounds
+\\(21x(1-x)/(G^2L^2)\\) on the two bins:
+
+| Interval family | The two bounds |
+| --- | --- |
+| Left endpoint | \\(504/529,\\ 1323/1444\\) |
+| Right endpoint | The reflected left bounds |
+| Scale | \\(1071/2048,\\ 1449/2048\\) |
+| Seed | \\(7/12,\\ 7/12\\) |
+
+For the endpoint bins use \\(x(1-x)\\le x\\) at their upper
+endpoints \\(24/G^2,63/G^2\\), with widths \\(23/G^2,38/G^2\\).
+For the scale bins the upper endpoints are \\(17s/12,23s/12\\),
+the common width is \\(s/3\\), and \\(G^2s\\ge512\\).
+The seed interval is \\((h,h+8/G)\\), with \\(0\\le h\\le h+8/G\\le1\\).
+Its bins have width \\(3/G\\), so \\(x(1-x)\\le1/4\\) suffices.
+All four bounds are at most \\(24/25<(49/50)^2\\).
+Divide each old bin into \\(t\\) equal parts and trim \\(1/100\\)
+of each part's width at both ends. At degree \\(n=tG\\), every
+new bin of width \\(49L/(50t)\\) satisfies the original Sturm
+comparison inequality \\(21x(1-x)\\le n(n+1)(49L/(50t))^2\\).
+Thus the unit orthogonal polynomial of degree \\(n\\) has
+at least \\(2t\\) distinct roots inside the old open interval.
+
+**One rational witness for all nonnegative polynomial densities.**
+For a rational grid interval \\((l,r)\\), select \\(2t\\) such roots
+and let \\(B\\) be the complementary factor of degree \\(n-2t\\).
+For any nonzero real polynomial \\(E\\) nonnegative on \\([0,1]\\)
+and of degree at most \\(q\\), the integral of
+\\(E(X)(X-l)(r-X)B(X)^2\\) is strictly positive. Its degree
+\\(R=2(n-2t)+2+q\\) is at most \\(2n-1\\), so the \\(n\\)-point Gaussian
+rule evaluates it exactly. The orthogonal polynomial has all \\(n\\)
+roots simple and interior: otherwise multiplying it by the
+product over its interior sign-changing roots would give a
+constant-sign product with nonzero integral, against orthogonality.
+Division by the orthogonal polynomial then reduces Gaussian exactness
+to cardinal interpolation; the squared cardinal polynomials show
+that the weights are positive. Only the selected roots contribute.
+Their geometric and quadrature weights are strictly positive;
+\\(E\\) can vanish at at most \\(\\lfloor q/2\\rfloor<2t\\) distinct
+interior points because each such zero has even multiplicity.
+The strict positivity is uniform on the compact set of these
+polynomials with unit coefficient norm. Therefore one rational
+approximation \\(\\widehat B\\), of degree at most \\(n-2t\\), preserves
+strict positivity for all such \\(E\\).
+
+Here is why the same witness works over any ordered field. Among
+real unit coefficient vectors for which the rational linear form
+\\(\\int E(X)(X-l)(r-X)\\widehat B(X)^2\\,dX\\) is nonpositive, every
+vector violates \\(E(x)\\ge0\\) somewhere at a rational \\(x\\in[0,1]\\).
+Compactness gives finitely many rational test points excluding
+all these vectors. The resulting rational linear implication
+holds over every ordered field: normalize a nonzero coefficient
+to \\(1\\) or \\(-1\\) by positive scaling, and eliminate variables
+in the resulting finite rational inequalities. Feasibility over
+an ordered field would imply feasibility over the rationals.
+This argument does not assume that positivity on the original
+field's interval extends to its real closure.
+
+The reachability sets count only active clocks in \\((0,1)\\).
+At a selected clock \\(0<c_i<1\\), take \\(E(X)=D(c_i X)\\).
+It meets these finite tests. Thus the paid donor rule with
+degree \\(R\\) gives a strictly positive effective tap into the
+required interval, exactly as above. The largest parent depth
+is \\(2G+1\\), so the order requirement is
+\\(m+(q+1)(2G+1)+2R+3\\), as stated. For \\(q=3,G=512,J=3\\),
+the witness degree is 1,024, \\(R=2{,}045\\), and the order
+budget \\(p\\ge m+8{,}193\\) gives \\(6{,}324{,}256\\) retained
+stages. This is a conditional count, not an unconditional
+stage lower bound. For concave quadratics the earlier budget
+\\(m+10G+6\\) remains better than \\(m+14G-2\\).
+The arbitrary-degree extension is a written proof, not Lean checked.

@@ -12,12 +12,11 @@ namespace RKResearch.Certified.Graded.Chronological
 open Module
 open scoped BigOperators Matrix
 
-private theorem sumStrictPrefix {I R : Type*} [Fintype I] [LinearOrder I]
-    [AddCommMonoid R] (j : I) (f : I → R) (outside : ∀ i, ¬ i < j → f i = 0) :
-    (∑ i : {i : I // i < j}, f i.val) = ∑ i, f i := by
+private theorem sumSubtypeOfOutside {I R : Type*} [Fintype I] [AddCommMonoid R]
+    (p : I → Prop) [DecidablePred p] (f : I → R) (outside : ∀ i, ¬ p i → f i = 0) :
+    (∑ i : {i : I // p i}, f i.val) = ∑ i, f i := by
   classical
-  rw [← Finset.sum_subtype (Finset.univ.filter (fun i : I => i < j))
-    (fun i => by simp) f]
+  rw [← Finset.sum_subtype (Finset.univ.filter p) (fun i => by simp) f]
   apply Finset.sum_subset (Finset.filter_subset _ _)
   intro i hi hn
   exact outside i (fun h => hn (Finset.mem_filter.mpr ⟨hi, h⟩))
@@ -129,7 +128,7 @@ theorem finrank_add_le_nullity_of_triangular_pairings
     funext i
     change (∑ k : I, B i.val k * x k) = ∑ k : P, B i.val k.val * x k.val
     symm
-    refine sumStrictPrefix j (fun k => B i.val k * x k) ?_
+    refine sumSubtypeOfOutside (fun k : I => k < j) (fun k => B i.val k * x k) ?_
     intro k hk
     rw [lower _ _ (i.property.trans_le (le_of_not_gt hk)), zero_mul]
   let res : V →ₗ[K] g.ker := (clip.comp V.subtype).codRestrict _ (by
@@ -205,5 +204,134 @@ theorem finrank_add_le_nullity_of_triangular_pairings
   have rightBudget := LinearMap.finrank_le_finrank_of_injective injRes
   rw [← leftRank] at rightBudget
   exact (Nat.add_le_add_right rightBudget _).trans leftBudget
+
+private theorem mulVecLin_injective_of_lower_diag {I K : Type*}
+    [Fintype I] [LinearOrder I] [Field K] (B : Matrix I I K)
+    (lower : ∀ i j, i < j → B i j = 0) (diag : ∀ i, B i i ≠ 0) :
+    Function.Injective B.mulVecLin := by
+  classical
+  rw [← LinearMap.ker_eq_bot, LinearMap.ker_eq_bot']
+  intro v hv
+  by_contra hn
+  obtain ⟨j, hj, before⟩ := lastNonzero (I := Iᵒᵈ) (v := v) hn
+  let i : I := j
+  have h := congrFun hv i
+  change (∑ k : I, B i k * v k) = 0 at h
+  have single : (∑ k : I, B i k * v k) = B i i * v i := by
+    refine Finset.sum_eq_single i (fun k _ hk => ?_) (fun hi => (hi (Finset.mem_univ i)).elim)
+    rcases lt_or_gt_of_ne hk with hki | hik
+    · rw [before k hki, mul_zero]
+    · rw [lower i k hik, zero_mul]
+  exact (mul_ne_zero (diag i) hj) (single.symm.trans h)
+
+/-- Restrict a right-kernel vector to the strict prefix and its last zero
+coordinate. Rows through the zero coordinate are all the prefix constraints;
+the trailing coordinates are uniquely forced. -/
+theorem kernel_equiv_prefixPivot_of_last_zero {I K : Type*}
+    [Fintype I] [LinearOrder I] [Field K] (B : Matrix I I K)
+    (lower : ∀ i j, i < j → B i j = 0) (z : I) (zero : B z z = 0)
+    (live : ∀ i, z < i → B i i ≠ 0) :
+    let P := {i : I // i < z}
+    let Q := {i : I // i ≤ z}
+    let C : Matrix Q P K := B.submatrix Subtype.val Subtype.val
+    ∃ e : B.mulVecLin.ker ≃ₗ[K] (C.mulVecLin.ker × K),
+      ∀ v, (e v).1.val = (fun i : P => v.val i.val) ∧ (e v).2 = v.val z := by
+  classical
+  let P := {i : I // i < z}
+  let Q := {i : I // i ≤ z}
+  let S := {i : I // z < i}
+  let F := B.mulVecLin
+  let C : Matrix Q P K := B.submatrix Subtype.val Subtype.val
+  let G := C.mulVecLin
+  let T : Matrix S S K := B.submatrix Subtype.val Subtype.val
+  let H := T.mulVecLin
+  let clip := LinearMap.funLeft K K (Subtype.val : P → I)
+  let tail := LinearMap.funLeft K K (Subtype.val : S → I)
+  change ∃ e : F.ker ≃ₗ[K] (G.ker × K),
+    ∀ v, (e v).1.val = (fun i : P => v.val i.val) ∧ (e v).2 = v.val z
+  have front (v : I → K) (i : Q) : G (clip v) i = F v i.val := by
+    change (∑ j : P, B i.val j.val * v j.val) = ∑ j : I, B i.val j * v j
+    refine sumSubtypeOfOutside (fun j : I => j < z) (fun j => B i.val j * v j) ?_
+    intro j hj
+    have hzj : z ≤ j := le_of_not_gt hj
+    rcases lt_or_eq_of_le (i.property.trans hzj) with hij | hij
+    · rw [lower _ _ hij, zero_mul]
+    · have hiz : i.val = z := le_antisymm i.property (by rwa [hij])
+      rw [hiz, hij.symm.trans hiz, zero, zero_mul]
+  have back (v : I → K) (off : ∀ j, ¬ z < j → v j = 0) (i : S) :
+      H (tail v) i = F v i.val := by
+    change (∑ j : S, B i.val j.val * v j.val) = ∑ j : I, B i.val j * v j
+    refine sumSubtypeOfOutside (fun j : I => z < j) (fun j => B i.val j * v j) ?_
+    intro j hj
+    rw [off j hj, mul_zero]
+  have H_inj : Function.Injective H :=
+    mulVecLin_injective_of_lower_diag T (fun i j hij => lower i.val j.val hij)
+      (fun i => live i.val i.property)
+  have H_surj : Function.Surjective H := LinearMap.surjective_of_injective H_inj
+  let first : F.ker →ₗ[K] G.ker := (clip.comp F.ker.subtype).codRestrict _ (by
+    intro v
+    rw [LinearMap.mem_ker]
+    funext i
+    change G (clip v.val) i = 0
+    exact (front v.val i).trans (congrFun (LinearMap.mem_ker.mp v.property) i.val))
+  let pivot : F.ker →ₗ[K] K :=
+    { toFun := fun v => v.val z
+      map_add' := fun _ _ => rfl
+      map_smul' := fun _ _ => rfl }
+  let read := first.prod pivot
+  have read_inj : Function.Injective read := by
+    rw [← LinearMap.ker_eq_bot, LinearMap.ker_eq_bot']
+    intro v hv
+    have hp : clip v.val = 0 := congrArg (fun a : G.ker × K => a.1.val) hv
+    have hz : v.val z = 0 := congrArg Prod.snd hv
+    have off (i : I) (hi : ¬ z < i) : v.val i = 0 := by
+      rcases lt_or_eq_of_le (le_of_not_gt hi) with hlt | he
+      · exact congrFun hp ⟨i, hlt⟩
+      · rw [he, hz]
+    have ht : tail v.val = 0 := by
+      apply H_inj
+      rw [map_zero]
+      funext i
+      exact (back v.val off i).trans (congrFun (LinearMap.mem_ker.mp v.property) i.val)
+    apply Subtype.ext
+    change v.val = 0
+    funext i
+    by_cases hi : z < i
+    · exact congrFun ht ⟨i, hi⟩
+    · exact off i hi
+  have read_surj : Function.Surjective read := by
+    rintro ⟨u, a⟩
+    let init : I → K := fun i => if h : i < z then u.val ⟨i, h⟩ else if i = z then a else 0
+    obtain ⟨w, hw⟩ := H_surj (fun i => -(F init) i.val)
+    let extra : I → K := fun i => if h : z < i then w ⟨i, h⟩ else 0
+    let v := init + extra
+    have hv_pre : clip v = u.val := by
+      funext i
+      have hnot : ¬ z < i.val := not_lt_of_ge i.property.le
+      change init i.val + extra i.val = u.val i
+      simp only [init, extra, dite_eq_left i.property, dite_eq_right hnot, add_zero]
+    have hv_z : v z = a := by
+      change init z + extra z = a
+      simp [init, extra]
+    have extra_tail : tail extra = w := by
+      funext i
+      change extra i.val = w i
+      simp only [extra, dite_eq_left i.property]
+    have extra_off (i : I) (hi : ¬ z < i) : extra i = 0 := by
+      simp only [extra, dite_eq_right hi]
+    have hv : v ∈ F.ker := by
+      rw [LinearMap.mem_ker]
+      funext i
+      change F v i = 0
+      by_cases hi : z < i
+      · have hextra : F extra i = -(F init) i := by
+          rw [← back extra extra_off ⟨i, hi⟩, extra_tail]
+          exact congrFun hw ⟨i, hi⟩
+        change F (init + extra) i = 0
+        rw [map_add, Pi.add_apply, hextra, add_neg_cancel]
+      · rw [← front v ⟨i, le_of_not_gt hi⟩, hv_pre]
+        exact congrFun (LinearMap.mem_ker.mp u.property) ⟨i, le_of_not_gt hi⟩
+    exact ⟨⟨v, hv⟩, Prod.ext (Subtype.ext hv_pre) hv_z⟩
+  exact ⟨LinearEquiv.ofBijective read ⟨read_inj, read_surj⟩, fun _ => ⟨rfl, rfl⟩⟩
 
 end RKResearch.Certified.Graded.Chronological

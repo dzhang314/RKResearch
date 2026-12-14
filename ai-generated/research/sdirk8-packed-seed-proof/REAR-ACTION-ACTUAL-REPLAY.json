@@ -1,0 +1,58 @@
+{
+  "scope": "Actual rear five rows, four selected actions, at a characteristic-zero selector root. No front action, symmetry, root existence or word order.",
+  "checked_at_git_parent": "8a298abdaa121db190349c6a48733fd8c8fc3c38",
+  "order": [
+    "RKCert/ReviewedNative/LowerBorderMatrix",
+    "AuditSDIRK8DecoderPivot",
+    "AuditSDIRK8ActualDecodeAction",
+    "AuditSDIRK8BasisRearFit",
+    "AuditSDIRK8ActualBasisInverse",
+    "AuditSDIRK8RearAction"
+  ],
+  "source_sha256": {
+    "src/RKCert/ReviewedNative/LowerBorderMatrix.lean": "60f254abbfff6b25d2489a942fcebc68d6bd0db4b72ec0b1d021c91114c7451e",
+    "src/AuditSDIRK8DecoderPivot.lean": "3a0c7a9be8c63c4ad82a890b5d30d7eca23b5aa21fb57bf1bab2d05923edcb49",
+    "src/AuditSDIRK8ActualDecodeAction.lean": "4ec125a9305fd6b4cf4dbb702fab77f2d311e792bca20237a58a88ba131209ab",
+    "src/AuditSDIRK8BasisRearFit.lean": "b797458af7d1ff5d7684c8efe13ed501070d685ce62b5f1283654d71b004e6f8",
+    "src/AuditSDIRK8ActualBasisInverse.lean": "7cdeea464533a2602e6bc58e427ffa3367cea26e9b4ceb09f2282ba9d84d7952",
+    "src/AuditSDIRK8RearAction.lean": "9269e85fd6c45d7c1ef7e3f373aa207f2c14df7c6f04b92b9bab04f871988d7c"
+  },
+  "replays": {
+    "4.34.1": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1028428,
+        "log_sha256": "b0e647e6de0005dcd70da3f4e8bf61300996725843f2d2468049c1563c9f894e"
+      },
+      "kernel": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1708020,
+        "log_sha256": "45d891db213df4c822ef4f2a3335ffa320fbf5503c31242eea3dcb72a981e278"
+      },
+      "compiler_note": "Lean emitted internal simplifier diagnostics on the decoder action, but compiled it successfully; the independent final kernel replay was clean."
+    },
+    "4.36.0": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 983656,
+        "log_sha256": "b0e647e6de0005dcd70da3f4e8bf61300996725843f2d2468049c1563c9f894e"
+      },
+      "kernel": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1787644,
+        "log_sha256": "45d891db213df4c822ef4f2a3335ffa320fbf5503c31242eea3dcb72a981e278"
+      },
+      "compiler_note": "No diagnostics on the added sources."
+    }
+  }
+}

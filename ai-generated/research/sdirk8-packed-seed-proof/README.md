@@ -170,3 +170,26 @@ A separate kernel-only replay of the identical artifact passed under
 a local 1.75 GiB watcher, without recompiling or changing any OS limit.
 See the [evaluation receipt](ORBITAL-EVAL-REPLAY.json). This does not
 establish the full determinant, inverse, or order.
+
+## The selected rear action without a fit assumption
+
+The [final typed bridge](src/AuditSDIRK8RearAction.lean) verifies the four
+selected actions on the actual rear five rows at a characteristic-zero
+selector root. The [decoder](src/AuditSDIRK8ActualDecodeAction.lean)
+recovers an arbitrary four-entry row using three cardinals and one pivot.
+The [actual left inverse](src/AuditSDIRK8ActualBasisInverse.lean) applies
+the [same bordered-matrix identity](src/RKCert/ReviewedNative/LowerBorderMatrix.lean)
+to the selected basis. Square-matrix direct finiteness gives the right
+inverse, so the older conditional middle-block fit is now a theorem.
+
+With the same-pin providers of `AuditSDIRK8RearActionJoin` on `LEAN_PATH`,
+stage the six sources in [the receipt's order](REAR-ACTION-ACTUAL-REPLAY.json)
+and run `replay_modules` on that list in the existing overlay. Mathlib's
+`Matrix.SemiringInverse` supplies direct finiteness. The typed axiom checks
+and independent kernel replay of the final module passed on Lean 4.34.1
+and 4.36.0, with the separate 1.75 GiB kernel replay budget. The 4.34.1
+compiler completed the decoder despite internal simplifier diagnostics;
+those did not occur in its independent final kernel replay or on 4.36.0.
+
+This does not yet verify the front action, full symmetry, selector-root
+existence, or word order for the actual tableau.

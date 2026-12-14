@@ -38,31 +38,56 @@ def size(t):
 def factorial(t):
     return size(t) * prod(map(factorial, t))
 
-@lru_cache(None)
-def phi(t):
-    return tuple(
-        prod(sum(x * w for x, w in zip(row, phi(child))) for child in t)
-        for row in A
-    )
+def verify(A, b, primes):
+    assert len(A) == len(b) and all(len(row) == i for i, row in enumerate(A))
+    @lru_cache(None)
+    def phi(t):
+        return tuple(
+            prod(sum(x * w for x, w in zip(row, phi(child))) for child in t)
+            for row in A
+        )
 
-def read(t):
-    return sum(x * w for x, w in zip(b, phi(t)))
+    def read(t):
+        return sum(x * w for x, w in zip(b, phi(t)))
 
-for x in (*b, *(x for row in A for x in row)):
-    d = x.denominator
-    for prime in (2, 3, 5):
-        while d % prime == 0:
-            d //= prime
-    assert d == 1
+    for x in (*b, *(x for row in A for x in row)):
+        d = x.denominator
+        for prime in primes:
+            while d % prime == 0:
+                d //= prime
+        assert d == 1
 
-for n, expected in enumerate((1, 1, 2, 4, 9, 20), start=1):
-    ts = trees(n)
-    assert len(ts) == len(set(ts)) == expected
-    assert all(factorial(t) * read(t) == 1 for t in ts)
-    print(f"order {n}: {len(ts)} exact conditions")
-tall = ()
-for _ in range(6):
-    tall = (tall,)
-assert read(tall) == F(-1, 2160)
-assert factorial(tall) * read(tall) - 1 == F(-10, 3)
-print("order seven tall-tree defect: -10/3")
+    for n, expected in enumerate((1, 1, 2, 4, 9, 20), start=1):
+        ts = trees(n)
+        assert len(ts) == len(set(ts)) == expected
+        assert all(factorial(t) * read(t) == 1 for t in ts)
+        print(f"order {n}: {len(ts)} exact conditions")
+    tall = ()
+    for _ in range(6):
+        tall = (tall,)
+    assert read(tall) == F(-1, 2160)
+    assert factorial(tall) * read(tall) - 1 == F(-10, 3)
+    print("order seven tall-tree defect: -10/3")
+
+
+# Butcher's rational seven-stage arrays, p. 192.
+A11 = A[:6] + (tuple(map(F, ("9/44", "-9/11", "63/44", "18/11", 0, "-16/11"))),)
+b11 = b[:6] + (F(11, 120),)
+A13 = tuple(tuple(map(F, row)) for row in (
+    (), ("1/2",), ("2/9", "4/9"), ("7/36", "2/9", "-1/12"),
+    ("-35/144", "-55/36", "35/48", "15/8"),
+    ("-1/360", "-11/36", "-1/8", "1/2", "1/10"),
+    ("-41/260", "22/13", "43/156", "-118/39", "32/195", "80/39"),
+))
+b13 = tuple(map(F, ("13/200", 0, "11/40", "11/40", "4/25", "4/25", "13/200")))
+
+if __name__ == "__main__":
+    from argparse import ArgumentParser
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--seven", action="store_true", help="verify both rational seven-stage arrays")
+    if parser.parse_args().seven:
+        for rows, weights, prime in ((A11, b11, 11), (A13, b13, 13)):
+            print(f"Seven stages, extra prime {prime}:")
+            verify(rows, weights, (2, 3, 5, prime))
+    else:
+        verify(A, b, (2, 3, 5))

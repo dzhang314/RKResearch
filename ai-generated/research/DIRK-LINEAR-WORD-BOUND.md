@@ -8,19 +8,19 @@ surplus for full rooted order.
 
 ## Count the same residual layers from both ends
 
-At order 256, linear word conditions alone force **984 DIRK stages**
-and **1046 ERK stages**. Ordinary rooted order raises the explicit bound to **1047**. The
+At order 256, linear word conditions alone force **1085 DIRK stages**
+and **1175 ERK stages**. Ordinary rooted order raises the explicit bound to **1176**. The
 change is to stop near the middle and use the same matrix estimate on
 both sides. There is no need to turn the backward rows into a tableau
 or divide by individual weights.
 
 For \(p\ge4\), set \(q=\lfloor p/2\rfloor\), \(v=p-1-q\), and take
-the following increasing sequence of degrees:
+the following sequence of first eligible grades:
 \[
 \begin{array}{c|ccc}
  &d_1&d_2&d_k\ (k\ge3)\\ \hline
- \mathrm{DIRK}&3&15&4k^2-1\\
- \mathrm{ERK}&2&6&4k^2-2k .
+ \mathrm{DIRK}&3&14&3k^2+k\\
+ \mathrm{ERK}&2&6&3k^2-k .
 \end{array}
 \]
 Over **any nonzero commutative unital ring**, the denominator-cleared
@@ -29,8 +29,8 @@ word conditions through order \(p\) imply
  s\ \ge\ \left\lceil p/2\right\rceil+1+
        \sum_{d_k\le q}(p+1-2d_k).
 \]
-For ERK at \(p\ge10\), add one under ordinary rooted order. These are written deductions from the existing local lemmas,
-not new Lean certificates. They use ordinary output moments, not a
+For ERK at \(p\ge10\), add one under ordinary rooted order. These are written deductions, not new Lean certificates. They extend the existing local lemmas and
+use ordinary output moments, not a
 shifted Beta density.
 
 ### Pairing the two filtrations
@@ -84,7 +84,7 @@ This does not change either defect dimension. We have
 \]
 since the latter two physical vectors represent the same polynomial
 through grade \(d\). These identities include \(P=1\), even when
-\(A^{\mathsf T}\mathbf b\ne Y\mathbf b\).
+\(A^{\mathsf T}\mathbf b\ne (I-C)\mathbf b\).
 
 If \(H(P)\in U\) for \(\deg P\le d\), then \(P=xQ\) and
 \((0,P)\) is a physical pair through grade \(\max(j,d)\).
@@ -95,18 +95,40 @@ The grade used is at most \(\max(j,d)+d-1\le p-1\).
 The shifted Cauchy matrix \((1/(i+l+2))_{i,l<d}\) is invertible
 since all denominators and nonzero differences are units. Thus \(P=0\).
 
-Consequently \(E_l=H(x^l/l!)\), \(0\le l\le d\), satisfy exactly the
-[common residual-band hypotheses](../lean/RKCert/ReviewedNative/Chronological/Band.lean):
-independence modulo \(U\), the two grade maps, the divided-power clock
-identity and the primitive error in \(V\). The extra coordinate supplies
-the prescribed first row for strict compression. Apply the
-[weak or one-gap rank inequality](../lean/RKCert/ReviewedNative/Chronological/LargeBandRank.lean)
-at widths \(4k^2\) or \(4k^2-2k+1\), respectively. For strict
-\(k=2\) use instead the [seven-row obstruction](../lean/RKCert/ReviewedNative/Chronological/JetReduction.lean):
-a rank budget of at most one at degree six would give an impossible
-common residual line. Here \(p\ge12\) pays all integers through seven.
-This proves the claim directly on the chosen spaces, without inferring
-rank increments from inclusion.
+Let \(M\) be chronological normalization (subtract the unique
+element of \(U\) matching the pivot entries) and let \(L\) restrict
+to the retained rows. The [compression construction](../lean/RKCert/ReviewedNative/Chronological/Band.lean)
+applied to the first \(d\) divided powers gives an invertible
+\(d\)-column matrix with columns \(\mathbf h_i=LM E_i\), \(0\le i<d\),
+where \(E_i=H(x^i/i!)\). The retained primitive \(B\) is lower
+triangular, strictly so for ERK, and acts on each basis column as
+\(B\mathbf h_i=LMT^\prime M E_i\). The virtual origin is the first retained
+row: its constant entry is one and it has no predecessors.
+
+For the sharper estimate, also set \(\mathbf h_d=LM E_d\), without any
+independence requirement. Since \(d\le j+1\), both normalized
+errors below belong to the same space \(W=LMV\), even for \(i=d-1\):
+\[
+ \mathbf h_{i+1}-B\mathbf h_i=
+ LM\bigl(E_{i+1}-T'E_i+T'(E_i-ME_i)\bigr),\qquad
+ (i+1)\mathbf h_{i+1}-X\mathbf h_i=LMZ'(E_i-ME_i).
+\]
+Here \(X\) is the clock diagonal on the retained rows, and the
+formula for \(B\) uses the lifted primitive \(T'\). The two identities
+are the usual residual calculations, carried one coefficient further.
+Every vector of \(W\) has first entry zero, and
+\(\dim W\le\dim V-\dim U\).
+The [sharper triangular rank lemma](ANCHORED-CHRONOLOGICAL-RANK.md)
+applies with width \(d\), giving the degrees \(3k^2+k\) for DIRK
+and \(3k^2-k\) for ERK. This use of the extra coefficient is not
+part of the earlier Lean certificate.
+
+For the retained smaller thresholds use the first \(d+1\)
+columns instead, without the extra coefficient. The [weak band
+inequality](../lean/RKCert/ReviewedNative/Chronological/LargeBandRank.lean)
+gives \(d_1=3\) for DIRK. For ERK, \(d_1=2\) is already covered by
+the sharper lemma, and the [seven-row obstruction](../lean/RKCert/ReviewedNative/Chronological/JetReduction.lean)
+gives \(d_2=6\); here \(p\ge12\) pays the integers through seven.
 
 ### Physical dimensions at the middle
 
@@ -187,39 +209,24 @@ condition for ERK and quadrature for DIRK.
 | 14 | 17 | 22 | 23 |
 | 15 | 19 | 25 | 26 |
 | 16 | 20 | 27 | 28 |
-| 17 | 22 | 30 | 31 |
-| 18 | 23 | 32 | 33 |
-| 19 | 25 | 35 | 36 |
-| 20 | 26 | 37 | 38 |
-| 30 | 42 | 62 | 63 |
-| 70 | 143 | 173 | 174 |
-| 256 | 984 | 1046 | 1047 |
+| 17 | 22 | 28 | 39 | 57 | 58 |
+| 30 | 44 | 62 | 63 |
+| 70 | 155 | 185 | 186 |
+| 256 | 1085 | 1175 | 1176 |
 
-At \(p=256\), the DIRK layers yield \(430+425\) dimensions, the ERK
-layers \(461+456\), and the central count is 129 in both cases.
+At \(p=256\), the DIRK layers total 956 and the ERK layers total
+1046. The central count is 129 in both cases.
 
-The leading coefficient stays \(\sqrt2/6\), but is now a finite bound
-at **every** positive order. With \(\eta=0\) for DIRK and \(\eta=1\)
-for ERK, even word order implies
+The leading coefficient improves from \(\sqrt2/6\) to
+\(2/(3\sqrt6)\). In either class, \(2d_k=6k^2+O(k)\), so the
+last active \(k\) is \(\sqrt{p/6}+O(1)\). Summing the quadratic
+terms in the displayed bound gives
 \[
- s\ \ge\ \frac{\sqrt2}{6}p^{3/2}+\frac{\eta p}{4}.
+ s \ \ge\ \frac{2}{3\sqrt6}\,p^{3/2}-O(p)
 \]
-For \(p\ge8\) put \(x=\sqrt{p/8}\), \(n=\lfloor x+\eta/4\rfloor\)
-and \(z=x-n\). Keep just \(k\le n\) and use the possibly larger
-degrees \(4k^2-2\eta k-(1-\eta)\le p/2\). Replacing the ceiling
-by \(p/2\) and subtracting the displayed target gives exactly
-\[
- 1+n\bigl(5/3+(8-4\eta)z-8z^2\bigr)
-   +(4-2\eta)z^2-\tfrac{16}{3}z^3 .
-\]
-On \(0\le z\le1\) for DIRK the parenthesis is at least \(5/3\)
-and the final two terms at least \(-4/3\). On
-\(-1/4\le z\le3/4\) for ERK these bounds are \(1/6\) and \(-9/8\).
-Both suffice since \(n\ge1\). Orders one through seven follow from
-the table. The discarded terms cost only \(O(\sqrt p)\) in the
-formula: the special second degree changes a bounded amount, and at
-most one additional threshold can occur within \(O(\sqrt p)\) of
-\(p/2\).
+from word order alone. The [earlier balanced estimate](https://github.com/dzhang314/RKResearch/blob/d40f59ebeee80c9fce40353d5e9ed2659952120d/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends)
+used only the old square-band relations; it required no last
+coefficient. The earlier explicit finite coefficient also remains valid.
 
 ## Earlier one-sided bound, verified in Lean
 

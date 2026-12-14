@@ -8,9 +8,10 @@ previous uniform bounds of [30](tableau-13-weighted.json) and
 [33](tableau-14-weighted.json). The smaller upper bounds over
 the real numbers are unchanged. Both literals have exact arithmetic
 replays. The [29-stage order-13 certificate](../../lean/audit/augmented-order/erk13/README.md)
-also checks exact order on Lean/Mathlib 4.34.1 and 4.36.0.
-The 32-stage order-14 tableau and the smaller paired constructions
-below have exact arithmetic replays, not Lean certificates.
+and the [32-stage order-14 certificate](../../lean/audit/augmented-order/erk14/README.md)
+check exact orders 13 and 14 on Lean/Mathlib 4.34.1 and 4.36.0.
+The smaller paired constructions below still have arithmetic replays,
+not native Lean certificates.
 
 The [order-13 literal](order-13-factorial-29/tableau-13-factorial-29.json)
 uses a seven-donor projected reverse chart. A retuned grade-six

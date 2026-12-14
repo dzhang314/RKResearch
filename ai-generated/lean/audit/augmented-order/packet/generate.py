@@ -18,11 +18,13 @@ DIGESTS = {
     "witness-11-weighted.json": "cab0e5c0c9cd3022babc72f26894565ca0f651f86d280ad67a221f1c287079fa",
     "order-13-factorial-29/tableau-13-factorial-29.json": "3e2ff508c8b001f90e1a184424c091f6ca64a653255e2930888bc73db0785593",
     "order-13-factorial-29/witness-13-factorial-29.json": "228543cb3b650ed1159dfb2773c51369b4f8f90bc0b30bc4e985c4873de236d1",
+    "order-14-factorial-32/tableau-14-factorial-32.json": "46cf0d0385b89312d9770738070f47d6fdddd96ed8a039d80fbe51a60fae9fa8",
+    "order-14-factorial-32/witness-14-factorial-32.json": "1786588adc845690572fc63267bbd03d7921965aac0fe0e59ca6fb87d4a40fe6",
 }
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("repo", type=Path)
-parser.add_argument("order", type=int, choices=(11, 13))
+parser.add_argument("order", type=int, choices=(11, 13, 14))
 args = parser.parse_args()
 if not __debug__:
     parser.error("generation requires Python assertions")
@@ -36,10 +38,14 @@ if p == 11:
     stem, tag, block = "", "11-weighted", 0
     check_starts = branch_starts = (1, 5, 8, 10, 11)
 else:
-    s, name, next_name = 29, "Thirteen", "fourteen"
-    stem, tag, block = "order-13-factorial-29/", "13-factorial-29", 8
-    check_starts = (1, 5, 8, 10, 11, 12, 13)
-    branch_starts = (1, 5, 7, 8, 9, 10, 11, 12, 13)
+    s, name, next_name, block = {
+        13: (29, "Thirteen", "fourteen", 8),
+        14: (32, "Fourteen", "fifteen", 5),
+    }[p]
+    tag = f"{p}-factorial-{s}"
+    stem = f"order-{tag}/"
+    check_starts = (1, 5, 8, *range(10, p+1))
+    branch_starts = (1, 5, *range(7, p+1))
 k = s + 1
 grades = range(1, p + 1)
 prefix = f"ERK{p}Augmented"
@@ -124,6 +130,22 @@ def groups(starts):
     return enumerate((range(a, b) for a, b in pairwise(starts + (p+1,))), 1)
 
 
+def source_bands(parts, budget):
+    """Keep complete declarations together, with a deterministic UTF-8 size budget."""
+    band, total = [], 0
+    for part in parts:
+        size = len(part.encode())
+        if size > budget:
+            raise ValueError(f"single static declaration group exceeds {budget} source bytes")
+        if total + size > budget:
+            yield "".join(band)
+            band, total = [], 0
+        band.append(part)
+        total += size
+    if band:
+        yield "".join(band)
+
+
 def cases(label):
     return "".join(f"  | {n} => {label}{n}\n" for n in grades) + f"  | _ => {label}1"
 
@@ -171,16 +193,29 @@ def makeCol (v : PackedRow) : ICol {s} :=
 def packet1 : IntegerPacket {s} :=
   ⟨1, 1, fun _ => 0, fun _ => 1⟩
 """
-    for n in range(2, p+1):
-        data += f"""
+    bundles = [f"""
 def rows{n} : Array PackedRow := {array(rows[n])}
 
 def pivot{n} : Array (Fin {k}) := #{pivots[n]}
 
 def packet{n} : IntegerPacket {s} :=
   ⟨{len(rows[n])}, {scale[n]}, fun i => pivot{n}[i.val]!, fun i => makeCol rows{n}[i.val]!⟩
-"""
-    yield "Data", data + f"\ndef packets : ℕ → IntegerPacket {s}\n{cases('packet')}\n" + end
+""" for n in range(2, p+1)]
+    dispatch = f"\ndef packets : ℕ → IntegerPacket {s}\n{cases('packet')}\n"
+    if p < 14:
+        # Preserve the archived single-module layout byte for byte.
+        yield "Data", data + "".join(bundles) + dispatch + end
+    else:
+        # Keep the raw tableau and the packet literals in separate artifacts.
+        # Every client still imports the same Data module and uses the same defs.
+        base = prefix + "DataBase"
+        yield "DataBase", data + end
+        parents = [base]
+        for part, band in enumerate(source_bands(bundles, 88_000), 1):
+            label = f"DataPackets{part}"
+            parents.append(prefix + label)
+            yield label, f"module\n\n{imports(base)}\n{header}{start}{band}{end}"
+        yield "Data", f"module\n\n{imports(*parents)}\n{header}{start}{dispatch}{end}"
 
     deps = ["AugmentedPacketPivots"]
     for part, band in groups(branch_starts):
@@ -211,7 +246,7 @@ def transforms (n : ℕ) (j : Fin (packets n).rank) : ICol {s} :=
 
 
 def batched(n):
-    return p >= 13 and n >= 8
+    return p >= 13 and n >= (6 if p == 14 else 8)
 
 
 def branch_check(n):
@@ -422,11 +457,20 @@ def witness():
         balances.append(u)
         defects.append(Fraction(w))
     q = lcm(*(w.denominator for w in defects))
-    a, c = [int(w*q) for w in defects]
-    x = pow(a, -1, abs(c))
-    y = (1-a*x)//c
-    assert q*(x*balances[0]+y*balances[1]) == D**(p+1)
-    first, second = indices
+    terms = [f"balance bD D {p+1} (column B D t{i})" for i in indices]
+    cols = ", ".join(f"col{i}" for i in indices)
+    evals = ", ".join(f"eval t{i} (by decide)" for i in indices)
+    if len(terms) == 1:
+        assert q*balances[0] == D**(p+1)
+        combination = terms[0]
+        rules = f"map_mul, map_pow, {evals}, mul_zero"
+    else:
+        a, c = [int(w*q) for w in defects]
+        x = pow(a, -1, abs(c))
+        y = (1-a*x)//c
+        assert q*(x*balances[0]+y*balances[1]) == D**(p+1)
+        combination = f"({x} * {terms[0]} +\n           ({y}) * {terms[1]})"
+        rules = f"map_mul, map_add, map_pow, {evals}, mul_zero,\n    add_zero"
 
     text = f"""module
 
@@ -468,9 +512,8 @@ private theorem col{i} : column B D t{i} = v{i} := by
 """
     return text + f"""
 private theorem bezout :
-    {q} * ({x} * balance bD D {p+1} (column B D t{first}) +
-           ({y}) * balance bD D {p+1} (column B D t{second})) = D ^ {p+1} := by
-  rw [col{first}, col{second}]
+    {q} * {combination} = D ^ {p+1} := by
+  rw [{cols}]
   decide +kernel
 
 /-- The same integer tableau cannot have order {next_name} after any
@@ -487,8 +530,7 @@ theorem {exclusion} {{R : Type*}} [CommRing R] [Nontrivial R] (f : ℤ →+* R)
     change f (balance bD D t.order (column B D t)) = 0 at e
     simpa only [ho] using e
   have e := congrArg f bezout
-  simp only [map_mul, map_add, map_pow, eval t{first} (by decide), eval t{second} (by decide), mul_zero,
-    add_zero] at e
+  simp only [{rules}] at e
   exact (hD.pow {p+1}).ne_zero e.symm
 
 end

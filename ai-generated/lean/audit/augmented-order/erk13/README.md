@@ -16,7 +16,7 @@ share 23 subtree columns. Their integer balances have a linear
 combination equal to \(D^{14}\), so they cannot both vanish in
 the target ring. No pivot unit hypothesis is needed.
 
-The [shared recipe](../README.md#generate-and-check-both-packets)
+The [shared recipe](../README.md#generate-and-check-the-packets)
 reproduces [20 generated modules](GENERATED-SHA256SUMS), 848,978
 bytes. [Audit13.lean](Audit13.lean) checks both `exists_29` and
 `noOrderNext`. The [replay receipt](REPLAY.json) records Lean/Mathlib

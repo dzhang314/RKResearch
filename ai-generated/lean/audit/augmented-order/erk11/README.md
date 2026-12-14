@@ -21,7 +21,7 @@ No pivot multiplier is inverted in the target ring.
 
 ## Reproduce
 
-Use the [shared generation and Lean overlay recipe](../README.md#generate-and-check-both-packets).
+Use the [shared generation and Lean overlay recipe](../README.md#generate-and-check-the-packets).
 The compatibility command `sh "$audit/erk11/reproduce.sh" "$repo"`
 selects order 11 in a fresh working directory. The [manifest](GENERATED-SHA256SUMS)
 and [replay receipt](REPLAY.json) are unchanged: 14 modules, 178,835

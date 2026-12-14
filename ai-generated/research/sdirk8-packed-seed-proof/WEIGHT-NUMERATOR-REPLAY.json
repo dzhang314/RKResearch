@@ -1,0 +1,31 @@
+{
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declaration": "RKResearch.Certified.SDIRK8ACWordWitness.IntegerGuard.eval_weightNum_fraction_reflected",
+  "nodal_receipt_sha256": "62ff1f68e476bb1b83268cde02a7518e5c7f429209736c723679354dd8306bf5",
+  "pins": {
+    "4.34.1": {
+      "kernel_log_sha256": "660e166ca88529380f635744eb8059a148b6bd583a5a88ed83c404bf05bd73bb",
+      "kernel_peak_KiB": 1500204,
+      "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "nodal_input_olean_sha256": "74d181fa4a0122f39aaa732ac606e6fb38630502c09505fadb8849980f2c6dda",
+      "output_olean_sha256": "aedeaafdb903a22ae7465530a0d4474dc97dfc63382c0318d0bdb305788997b9"
+    },
+    "4.36.0": {
+      "kernel_log_sha256": "660e166ca88529380f635744eb8059a148b6bd583a5a88ed83c404bf05bd73bb",
+      "kernel_peak_KiB": 1682184,
+      "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "nodal_input_olean_sha256": "b79f13db624cce97c8721992a083156c9235493770f5f117d8dc1e50cdf86cd5",
+      "output_olean_sha256": "4a4f1781091badff3e34fa058cc4b71c65724ecfb8c2dea4d4d94571b3e806ef"
+    }
+  },
+  "source_base": "ab1ef829ebb6ead35b15daf0e6a92b8afab65b52",
+  "source_sha256": {
+    "src/AuditSDIRK8WeightNumRead.lean": "67fee8c9b97e635dd614064fa38a81d9be6386ae2c813d614f7978742905b65b"
+  }
+}

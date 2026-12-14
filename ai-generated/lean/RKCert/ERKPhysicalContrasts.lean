@@ -3,6 +3,7 @@ public import RKCert.TableauHermiteGain
 public import RKCert.HeadChart
 public import RKCert.EndpointPhysical
 public import RKCert.EndpointJacobi
+import RKCert.ReviewedNative.JacobiTwoKnot
 
 @[expose] public section
 namespace RKCert.Endpoint
@@ -164,22 +165,7 @@ theorem physical_jacobi_gate {m : ℕ} (hm : 4≤m) (e : Fin (m+1) → K)
     (u v : K) (hu : u≠0) (hv : v≠0) (hvu : v≠u)
     (h1 : ∀ k : Fin m,moment e u (k.val+1)=0)
     (h2 : ∀ k : Fin 3,moment e v (k.val+2)=u*moment e v (k.val+1)) : e=0 := by
-  let f := EndpointPhysical.rescale e u
-  apply (EndpointPhysical.rescale_eq_zero_iff e hu).mp
-  apply twoEndpointJacobi hm _ (v/u) (div_ne_zero hv hu) (fun h => hvu ((div_eq_one_iff_eq hu).mp h))
-  · intro k
-    have h := EndpointPhysical.moment_rescale e u 1 (k.val+1)
-    rw [mul_one,h1 k] at h
-    exact (mul_eq_zero.mp h.symm).resolve_left (pow_ne_zero _ hu)
-  · intro k
-    have vu : u*(v/u)=v := by field_simp
-    have scale (t : ℕ) : moment e v t=u^(t+1)*moment f (v/u) t := by
-      simpa only [vu] using EndpointPhysical.moment_rescale e u (v/u) t
-    have h := h2 k
-    rw [scale,scale,pow_succ u (k.val+2)] at h
-    have hz : (u^(k.val+2)*u)*(moment f (v/u) (k.val+2)-moment f (v/u) (k.val+1))=0 := by
-      linear_combination h
-    exact sub_eq_zero.mp ((mul_eq_zero.mp hz).resolve_left (mul_ne_zero (pow_ne_zero _ hu) hu))
+  exact RKCert.ReviewedNative.TwoKnot.physical_jacobi_gate hm e u v hu hv hvu h1 h2
 
 /-- A disjoint short polynomial head is IMPOSSIBLE in a doubling band of
 the actual tableau: both noncoincident contrast knots and every required

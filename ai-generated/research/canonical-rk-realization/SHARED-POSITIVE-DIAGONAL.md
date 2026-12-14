@@ -5,8 +5,9 @@ unfold into a large tree of repeated subproblems. Choose every donor
 clock from one rational geometric grid. Products of donor ratios
 then add exponents, so a single stage can serve all requests at one
 clock. This preserves the sharp logarithmic scale of feasible
-positive common diagonals; the resulting stage upper bound is not
-asserted optimal.
+positive common diagonals. A [matching stage lower bound](NONNEGATIVE-STAGE-COMPLEXITY.md)
+shows that the \(\Theta(p^3\log p)\) scale is optimal under nonnegativity.
+No finite-order stage minimum is asserted.
 
 **Theorem.** For \(p\ge2\), put
 \[

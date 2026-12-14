@@ -21,13 +21,15 @@ PINS = {
                   "38ad30f44d2e1df3d16f9d2c275691f63dc78a9f17574e50ff65c15218bdb1f2"),
     "zero-pair": ("erk6-homogeneous-repeat-four-six-zero-pair-check.py",
                   "b8dacb11fd540d531dc9ed373f0006333a92f4eab34744fa481074343b34c9c1"),
+    "one-omission": ("erk6-homogeneous-repeat-four-six-one-omission-check.py",
+                     "a3f3a0f0fe48b9331cb9628d187a04adf486ecb8f2ca5c7dabe2eee86f748f7f"),
 }
 here = Path(__file__).resolve().parent
 research = Path(argv[1]) if len(argv) == 2 else here.parent
 adjacent = research / "erk6-homogeneous-adjacent-terminal-double"
 src = {}
 for key, (name, want) in PINS.items():
-    folder = research if key == "helper" else here if key in ("reduction", "zero-pair") else adjacent
+    folder = research if key == "helper" else here if key in ("reduction", "zero-pair", "one-omission") else adjacent
     raw = (folder / name).read_bytes()
     assert sha256(raw).hexdigest() == want, name
     src[key] = raw.decode("utf-8")
@@ -52,4 +54,7 @@ run("reduction", setup())
 ns = setup()
 run("reduction", ns, "H0=env['H'].exquo(co)")
 run("zero-pair", ns)
-print("PASS: exact singular-geometry, half-clock and zero-direct-tap exclusions.")
+ns = setup()
+run("reduction", ns, "H0=env['H'].exquo(co)")
+run("one-omission", ns)
+print("PASS: scoped exclusions and finiteness of remaining clock lists.")

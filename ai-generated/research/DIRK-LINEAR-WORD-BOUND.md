@@ -275,70 +275,93 @@ for the actual minimum number of stages.
 
 ## A limitation of reusing the rational clock grid
 
-The [localized upper construction](moenius-localized-upper/README.md) uses the grid \(i/p\) to make site differences units. It does not
-permit a Gaussian-sized output rule. The following constraint concerns
-only the quadrature condition shared by word order and ordinary order,
-not the number of actions in a local word block.
+The [localized upper construction](moenius-localized-upper/README.md)
+uses the grid \\(i/p\\) to make site differences units. The same Cauchy
+rank mechanism as in the stage bounds explains why this grid does
+not permit a Gaussian-sized output rule.
 
-Combine the weights at each equal clock and discard zero totals. Write
-\(r\) for the number of remaining clocks, and write each in lowest
-terms as \(n_i/d_i\) with \(d_i>0\). Exactness through degree \(p-1\)
-already gives \(2r\ge p\): otherwise the squared nodal polynomial
-vanishes at all clocks but has positive integral on \([0,1]\).
+Pool weights at equal rational abscissae and discard zero totals.
+Write the \\(r\\) remaining abscissae in lowest terms as \\(n_i/d_i\\)
+with \\(d_i>0\\). Exactness through degree \\(p-1\\) gives \\(2r\\ge p\\):
+otherwise the squared nodal polynomial vanishes at all abscissae,
+despite having a positive integral on \\([0,1]\\).
 
-**Prime lemma.** If \(\ell\) is prime and
-\(\max(r,p/2)<\ell\le p\), then at least \(p-\ell+1\) of the \(d_i\)
-are divisible by \(\ell\).
+**Prime-power test.** Suppose \\(r<p\\). For a prime \\(\\ell\\le p\\),
+let \\(q\\) be its largest power at most \\(p\\). At least
+\\begin{equation}
+                 \\max\\{0,p+1-(2\\lfloor r/q\\rfloor+1)q\\}
+\\end{equation}
+of the reduced denominators are divisible by \\(\\ell\\).
 
-Indeed, let \(P(t)=\prod_{i=1}^r(d_i t-n_i)\). For every
-\(k=\ell-1-r,\ldots,p-1-r\), the polynomial \(t^kP(t)\) vanishes at
-the clocks and has degree at most \(p-1\), so its integral is zero.
-Multiply these integrals by \(\ell\) and reduce modulo \(\ell\) in
-\(\mathbb Z_{(\ell)}\). The only integration denominator divisible by
-\(\ell\) is \(\ell\) itself, since \(p<2\ell\). The surviving term is
-the coefficient of \(t^{\ell-1-k}\) in \(P\). Thus the top
-\(p-\ell+1\) coefficients of \(P\) vanish modulo \(\ell\). Each
-linear factor remains nonzero modulo \(\ell\), and loses its degree
-exactly when \(\ell\mid d_i\). The degree drop gives the claimed count.
+To prove this, set \\(L=p-r\\) and
+\\(P(X)=\\prod_{i=1}^r(d_i X-n_i)\\). Its degree after reduction
+modulo \\(\\ell\\) is the number \\(d\\) of denominators not divisible
+by \\(\\ell\\); each reduced factor is nonzero. Write \\(d=Nq+b\\),
+\\(0\\le b<q\\). The integral of \\(X^kP\\) vanishes for \\(0\\le k<L\\).
+In each such equation multiply by \\(q\\) and reduce in the local
+ring at \\(\\ell\\). The surviving coefficients have index
+\\(j\\equiv -1-k\\pmod q\\): all integration denominators are at
+most \\(p<\\ell q\\), so precisely those divisible by \\(q\\) survive.
 
-For clocks in any grid \(i/D\), a prime \(\ell\in(p/2,p]\) with
-\(\ell\nmid D\) therefore forces \(r\ge\ell\). In particular the
-grid \(i/p\) requires \(r\ge(1-o(1))p\): by the prime number theorem
-every interval \(((1-\delta)p,p]\) with fixed \(0<\delta<1/2\)
-eventually contains two primes, and at most one can divide \(p\).
+Take the equations \\(k=q-1-b+tq\\). Their
+\\(\\lfloor(L+b)/q\\rfloor\\) rows act on the \\(N+1\\) coefficients at
+indices \\(b+nq\\), with entries \\(1/(t+n+1)\\).
+If there were at least \\(N+1\\) rows, the first \\(N+1\\) would give
+a nonsingular Cauchy matrix: its denominators are between 1
+and \\(\\lfloor p/q\\rfloor<\\ell\\), and its row and column parameters
+are distinct modulo \\(\\ell\\). This would kill the leading
+coefficient at index \\(d\\). Therefore
+\\[
+                 \\lfloor(L+b)/q\\rfloor\\le N,
+   \\qquad        d\\le(2N+1)q-L-1.
+\\]
+Use \\(N\\le\\lfloor r/q\\rfloor\\) to get the stated count.
+Here sharpness of the degree test for a linear moment kernel
+does not imply that its polynomials split or lift to quadrature rules.
 
-More generally, if \(r\le\eta p\) for a fixed \(1/2\le\eta<1\),
-sum the prime lemma over \(\eta p<\ell\le p\):
-\[
- \sum_{i=1}^r\log d_i
- \ \ge\ \sum_{\eta p<\ell\le p}(p+1-\ell)\log\ell
- \ =\ \left(\frac{(1-\eta)^2}{2}+o(1)\right)p^2 .
-\]
-The equality follows by integrating
-\(\vartheta(x)-\vartheta(\eta p)\) from \(\eta p\) to \(p\), using
-\(\vartheta(x)=\sum_{\ell\le x}\log\ell=x+o(x)\); the remaining
-term \(\vartheta(p)-\vartheta(\eta p)\) is \(O(p)\).
-Thus a fixed fractional reduction below \(p\) live rational clocks
-requires quadratic total log denominator size. This is a conditional
-arithmetic tradeoff, not a lower bound of \(p\) clocks over
-\(\mathbb Q\) without a denominator restriction.
+**Finite consequences.** At \\(p=40,r=21\\), the test additionally
+forces at least 9 denominators divisible by 2, 14 by 3, 16 by 5,
+8 by 11 and 2 by 13. Summing the forced prime contributions
+gives \\(\\sum_i\\log d_i\\ge217.31\\), compared with 145.63 using only
+primes above \\(r\\). At \\(p=8\\) the grid \\(i/8\\) needs at least
+seven live abscissae (take \\(\\ell=7\\)); \\(i=1,\\ldots,7\\) attains
+this for quadrature with weights
+\\((460,-954,2196,-2459,2196,-954,460)/945\\).
 
-Two small exact checks:
+**Asymptotics.** On any grid \\(i/D\\), a prime
+\\(p/2<\\ell\\le p\\) not dividing \\(D\\) forces \\(r\\ge\\ell\\).
+For \\(D=p\\) the prime number theorem gives \\(r\\ge(1-o(1))p\\).
+More generally, if \\(r\\le\\eta p\\) with \\(1/2\\le\\eta<1\\), each
+nonempty band \\(\\eta/(j+1)<\\ell/p\\le1/(2j+1)\\), for fixed
+\\(j\\ge0\\), forces at least \\(p+1-(2j+1)\\ell\\) denominators
+divisible by \\(\\ell\\) for large \\(p\\). The bands are disjoint.
+Summing \\(\\log\\ell\\) over primes in the bands gives, for each finite
+collection of them, a contribution to \\(\\sum_i\\log d_i\\) of
+\\[
+ p^2\\sum_j\\frac{(1-(2j+1)\\eta/(j+1))^2}{2(2j+1)}+o(p^2).
+\\]
+This uses the prime number theorem on each fixed band. The
+\\(j=0\\) term alone is \\((1-\\eta)^2/2\\). In the limit
+\\(r/p\\to1/2\\), finite collections then give a lower limiting
+coefficient at least \\((\\log 2-\\pi^2/24)/2\\), by summing the
+positive series after taking the limit.
 
-- At \(p=3\), clocks \(0,2/3\) and weights \(1/4,3/4\) give the
-  moments \(1,1/2,1/3\). The one denominator divisible by \(3\)
-  attains the prime lemma's requirement.
-- At \(p=8\), the grid \(i/8\) needs at least seven live clocks by
-  \(\ell=7\). The clocks \(i/8\), \(1\le i\le7\), attain this for
-  quadrature: the weights are
-  \((460,-954,2196,-2459,2196,-954,460)/945\). For \(0\le k\le7\)
-  their numerator dot product with \((1^k,\ldots,7^k)\) is
-  \(945\cdot8^k/(k+1)\).
+**Real versus rational quadrature.** At even order \\(p=2r\\ge4\\),
+\\(r\\) real abscissae suffice by
+[Gauss–Legendre quadrature](https://dlmf.nist.gov/3.5#v), but
+\\(r\\) rational abscissae cannot work, even with signed weights.
+The primitive integer nodal polynomial would have to equal
+the shifted Legendre polynomial up to sign: the degree-\\(r\\)
+orthogonal polynomial is unique up to scale, its shifted Legendre
+normalization has constant term \\(\\pm1\\), and the product of the
+primitive factors is primitive. The leading coefficient
+\\(\\binom{2r}{r}\\) has valuation 1 at a Bertrand prime
+\\(r<\\ell<2r\\). The test forces at least two factors of \\(\\ell\\)
+in the product of the nodal denominators, a contradiction.
 
-These checks are moment rules only. The terminal forcing contributes
-\(O(p)\) stages in the construction. The obstruction does not change
-the leading \(4/3\) upper coefficient or the \(1/3\) word lower
-coefficient.
+These are output moment restrictions, not new stage lower bounds.
+The output forcing uses only \\(O(p)\\) stages in the upper construction.
+The argument and exact modular checks are not a Lean certificate.
 
 ## Earlier one-sided bound, verified in Lean
 

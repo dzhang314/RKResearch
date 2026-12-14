@@ -496,6 +496,32 @@ with multiplicities. A regular lift must satisfy the quotient equation.
 
 When \(\Delta(t)\ne0\), the quotient condition and \(u\ne0\) give the lift by the earlier row formula: the unary size-five conditions follow from \(L_2\), all new clock-marked conditions reduce to the first two discrepancies, and the sole remaining fork is handled by the third. A compatible pair of different such clocks passes the Gram condition because \(\mathbf g,C\mathbf g\) are independent. If the quotient is identically zero, it gives no finite list. If \(\Delta=0\) at a clock, the original equations must be used there instead.
 
+### Degenerate clock equations
+
+The coefficient of \(t^2\) in the reduced equation \(F/\prod_i(t-c_i)\) is \(R_1^2-R_0R_2\). In (Q2), \(N_G\) has leading degree-four coefficient \(-R_1\), \(N_u\) has leading degree-six coefficient \(-1\), and \(\Delta\) has leading degree-two coefficient \(-R_0\); the other terms have degree at most seven. Thus a nonzero \(R_1^2-R_0R_2\) forces a genuinely quadratic quotient.
+
+**An identically singular determinant.** Regardless of the residuals, the reciprocal-weight numerator is
+\[
+ N_u(t)=m_0(t)p_1(t)-(t^2-m_1(t))(t^4-p_0(t)).
+\]
+The product of the two monic factors supplies its degree-six coefficient \(-1\); the first term has degree at most four. The same old-stage argument as in (Q3) shows that \(N_u\) vanishes at each old clock, with a double zero at each repeated clock. Hence \(N_u(t)=-\prod_i(t-c_i)\) exactly. If \(\Delta\) vanishes identically, any lift must have \(N_u(t)=0\), so **only old clocks can lift**. This is necessary, not sufficient: (Q1), the squared-defect equation and \(u\ne0\) still have to hold there.
+
+For rational heads, \(\Delta\equiv0\) is equivalent to \(R_0=R_1=0\). Indeed, its quadratic coefficient first forces \(R_0=0\). The old quadrature then integrates degree five, so the four-node obstruction gives at least five distinct old clocks and \(m_0\not\equiv0\). In this case a singleton clock fixes \(G=g_i\): if both linear coefficients of \(G\) vanished there, both right-hand entries would vanish as well, making that clock a double root of \(N_u\). Thus if \(R_2\ne0\), a singleton would force \(u=0\), and only the possible repeated clock can lift. If \(R_2=0\), each old clock instead admits its actual coordinate value \(G=g_i\) and any nonzero reciprocal weight. These conclusions are conditional on the identically singular chart.
+
+**A genuinely zero quotient.** The earlier independent-\(C\mathbf g\) control already supplies a counterexample to nonvanishing. Only stages 2 and 3 have nonzero \(g_i\), at clocks \(a=1/3\) and \(d=2/3\), and both their old output weights vanish. Consequently \(p_1=p_2=0\), \(R_1=R_2=0\), and
+\[
+ R_0=\tfrac1{30}-\mathbf b_H^{\mathsf T}(I-C)\mathbf c^{\odot4}
+     =\mathbf b_H^{\mathsf T}\mathbf c^{\odot5}-\tfrac16
+     =\tfrac1{2400}.
+\]
+Here \(m_1(t)=t-2/9\) and \(m_2(t)=2/9-(5/6)t\). Thus \(\Delta=-R_0(t-a)(t-d)\) is not identically zero, but \(N_G=0\) and \(F\equiv0\). On the regular chart \(G=0\); the first equation gives
+\[
+ u=\frac{t(t-1/4)(t-7/10)(t-1)}{R_0}.
+\]
+The numerator comes from interpolating \(t^4\) at the four clean clocks, where \(p_0(t)=t^4\). This gives a genuine lift at every regular clock except those four, where \(u=0\).
+
+At either singular clock \(a,d\), the squared-defect equation is \(G(G-g_i)=0\) for its dirty stage \(i\). The root \(G=g_i\) is the old evaluation and forces \(u=0\). The root \(G=0\) instead gives the same nonzero reciprocal weight as above. In particular the genuine singular lifts have \(\rho=27/440\) at \(a\) and \(\rho=27/200\) at \(d\). The existing exact evaluator checks all seventeen shifted conditions for both choices. Thus the zero quotient represents infinitely many regular lifts, and neither determinant-zero clock is lost.
+
 ### A negative discriminant for another rational head
 
 Take the following rational head with clocks \((0,1/3,1/2,1/3,2/3,1)\), weights \((11/120,4725/7022,-8/15,297/140440,27/40,11/120)\), and nonempty rows

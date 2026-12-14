@@ -1,7 +1,9 @@
 module
 
+public import RKCert.ReviewedNative.FiniteGaussianNodalLift
 public import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Algebra.Polynomial.Degree.Domain
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Algebra.Polynomial.Div
 public import Mathlib.Algebra.Module.LinearMap.Defs
 import Mathlib.Tactic.Ring
@@ -89,5 +91,34 @@ theorem exists_interval_square_of_two_roots
       ring
     rw [eq,map_neg,horth,neg_zero]
   exact ⟨Q, by omega, interval_square_pos_of_inner_zero J square lu uv vr Qnz hz⟩
+
+/-- A positive paid interval-square test has a positive-weight node in
+the interval. The effective mass condition admits a mask that vanishes
+at negative atoms; repeated nodes need not be grouped. -/
+theorem ExactRule.exists_pos_in_interval_of_square
+    {ι : Type*} {J : K[X] →ₗ[K] K} {s : Finset ι} {x μ : ι → K} {d : ℕ}
+    (law : ExactRule J s x μ d) {l r : K} (lr : l ≤ r) {Q : K[X]}
+    (eff : ∀ i ∈ s, 0 ≤ μ i * (Q.eval (x i))^2)
+    (pay : (intervalFactor l r * Q^2).natDegree ≤ d)
+    (pos : 0 < J (intervalFactor l r * Q^2)) :
+    ∃ i ∈ s, 0 < μ i ∧ l < x i ∧ x i < r := by
+  have live : ∃ i ∈ s, 0 < μ i * (intervalFactor l r * Q^2).eval (x i) := by
+    by_contra no
+    rw [law _ pay] at pos
+    exact not_lt_of_ge (Finset.sum_nonpos fun i hi =>
+      le_of_not_gt fun signed => no ⟨i, hi, signed⟩) pos
+  obtain ⟨i, hi, hp⟩ := live
+  have term :
+      μ i * (intervalFactor l r * Q^2).eval (x i) =
+        (μ i * (Q.eval (x i))^2) * ((x i-l) * (r-x i)) := by
+    simp only [intervalFactor, eval_mul, eval_sub, eval_C, eval_X, eval_pow]
+    ac_rfl
+  rw [term] at hp
+  have interval := pos_of_mul_pos_right hp (eff i hi)
+  have weight : 0 < μ i :=
+    pos_of_mul_pos_left (pos_of_mul_pos_left hp interval.le) (sq_nonneg _)
+  rcases mul_pos_iff.mp interval with ⟨left, right⟩ | ⟨left, right⟩
+  · exact ⟨i, hi, weight, sub_pos.mp left, sub_pos.mp right⟩
+  · exact ((not_lt_of_ge lr) ((sub_neg.mp right).trans (sub_neg.mp left))).elim
 
 end RKCert.ReviewedNative.FiniteGaussianNodalLift

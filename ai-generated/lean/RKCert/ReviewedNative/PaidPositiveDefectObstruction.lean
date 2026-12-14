@@ -15,18 +15,37 @@ namespace RKResearch.Certified.Graded
 open RKResearch
 open scoped BigOperators Matrix
 
+section Ring
+variable {ι R : Type*} [Fintype ι] [CommRing R]
+variable {A : Matrix ι ι R} {b : ι → R} {p j k : ℕ}
+
+/-- Grade j costs j+1 at the unmodified output. -/
+theorem row_zeroSpace (ho : HasOrder p A b) (pay : j + 1 ≤ p) :
+    zeroSpace A j ≤ (row b).ker := by
+  simpa only [probe, pow_zero, mul_one] using
+    (probe_zeroSpace (j := j) (k := 0) ho (by omega))
+
+/-- Each extra matrix action costs one grade, without any sign assumption. -/
+theorem vecMul_pow_zeroSpace [DecidableEq ι]
+    (ho : HasOrder p A b) (pay : j + k + 1 ≤ p) :
+    zeroSpace A j ≤ (row (b ᵥ* A^k)).ker := by
+  induction k generalizing j with
+  | zero =>
+    rw [pow_zero, Matrix.vecMul_one]
+    exact row_zeroSpace ho pay
+  | succ k ih =>
+    intro v hv
+    have h : row (b ᵥ* A^k) (mat A v) = 0 :=
+      ih (j := j+1) (by omega) (mat_zeroSpace ho j (by omega) hv)
+    rw [row_apply, mat_apply, Matrix.dotProduct_mulVec, Matrix.vecMul_vecMul, ← pow_succ] at h
+    exact h
+
+end Ring
+
 section
 
 variable {ι K : Type*} [Fintype ι] [Field K] [LinearOrder K] [IsStrictOrderedRing K]
 variable {A : Matrix ι ι K} {b : ι → K} {p g : ℕ}
-
-private theorem paidSquareMass_zero {j : ℕ} {v : ι → K}
-    (ho : HasOrder p A b) (pay : j + 1 ≤ p) (hv : v ∈ zeroSpace A j) :
-    (∑ i, b i * v i) = 0 := by
-  have hker : v ∈ (probe A b 0).ker :=
-    probe_zeroSpace (j := j) (k := 0) ho (by simpa only [zero_add] using pay) hv
-  have hprobe : probe A b 0 v = 0 := LinearMap.mem_ker.mp hker
-  simpa only [probe, row_apply, dotProduct, pow_zero, mul_one] using hprobe
 
 private theorem nonnegMass_terms_zero {f : ι → K}
     (hn : ∀ i, 0 ≤ f i) (hz : (∑ i, f i) = 0) (i : ι) : f i = 0 :=
@@ -41,18 +60,24 @@ private theorem weightedFactor_zero_of_square_zero {w x : K}
   · exact hz
   · rw [hz, mul_zero]
 
+/-- The sign test only needs a silent row. It need not be the output
+row of a tableau and may have been filtered by a clock polynomial. -/
+theorem defect_weighted_zero_of_silent
+    (silent : zeroSpace A (g + g) ≤ (row b).ker)
+    (hb : ∀ i, 0 ≤ b i) {v : ι → K} (hv : v ∈ zeroSpace A g) :
+    ∀ i, b i * v i = 0 := by
+  let f : ι → K := fun i => b i * (v i * v i)
+  have hz : (∑ i, f i) = 0 := silent (zeroSpace_mul hv hv)
+  have hn (i : ι) : 0 ≤ f i := mul_nonneg (hb i) (mul_self_nonneg (v i))
+  intro i
+  exact weightedFactor_zero_of_square_zero (nonnegMass_terms_zero hn hz i)
+
 /-- A paid defect square kills the weighted defect at every physical stage. -/
 theorem paid_defect_weighted_zero_of_nonneg
     (ho : HasOrder p A b) (pay : g + g + 1 ≤ p)
     (hb : ∀ i, 0 ≤ b i) {v : ι → K} (hv : v ∈ zeroSpace A g) :
-    ∀ i, b i * v i = 0 := by
-  have hsq : v * v ∈ zeroSpace A (g + g) := zeroSpace_mul hv hv
-  let f : ι → K := fun i => b i * (v i * v i)
-  have hz : (∑ i, f i) = 0 := by
-    simpa only [f, Pi.mul_apply] using paidSquareMass_zero ho pay hsq
-  have hn (i : ι) : 0 ≤ f i := mul_nonneg (hb i) (mul_self_nonneg (v i))
-  intro i
-  exact weightedFactor_zero_of_square_zero (nonnegMass_terms_zero hn hz i)
+    ∀ i, b i * v i = 0 :=
+  defect_weighted_zero_of_silent (row_zeroSpace ho pay) hb hv
 
 /-- Nonnegative effective links make the earlier paid A(q²) kill each
     link contribution of q and the literal weighted outgoing column. -/
@@ -67,8 +92,9 @@ theorem paid_donor_links_and_outgoing_zero
     mat_zeroSpace ho (g + g) (by omega) hsq
   let f : ι → ι → K := fun i j => (b i * A i j) * (q j * q j)
   have hz : (∑ i, ∑ j, f i j) = 0 := by
-    simpa only [f, mat_apply, Matrix.mulVec_apply_eq_sum, Pi.mul_apply, Finset.mul_sum,
-      mul_assoc] using paidSquareMass_zero ho (by omega : (g + g + 1) + 1 ≤ p) adv
+    have h : row b (mat A (q * q)) = 0 := row_zeroSpace ho (by omega) adv
+    simpa only [f, row_apply, dotProduct, mat_apply, Matrix.mulVec_apply_eq_sum,
+      Pi.mul_apply, Finset.mul_sum, mul_assoc] using h
   have hn (i j : ι) : 0 ≤ f i j := mul_nonneg (links i j) (mul_self_nonneg (q j))
   have rows (i : ι) : (∑ j, f i j) = 0 :=
     nonnegMass_terms_zero (fun u => Finset.sum_nonneg (fun j _ => hn u j)) hz i

@@ -2,7 +2,7 @@
 
 Fix the stage matrix of a six-stage order-five or seven-stage order-six explicit method. **No purely parallel terminal extension can raise the order by one**, even if every output weight is changed and the new stages have arbitrary clocks. Some six-stage prefixes require at least three new stages even when sequential coupling is allowed. These are fixed-prefix results, not unconditional stage lower bounds.
 
-For six-stage rational heads the [alias-free bound](#consolidated-rational-bound) shows that nine total stages suffice. The [endpoint construction](#breaking-the-polynomial-ambiguity-with-one-exact-endpoint) gives upper bounds of nine over \(\mathbb R\) and ten over \(\mathbb Q\) for aliased heads. The rational minimum is nine in the [clean-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock) and the [rank-five cases proved below](#rational-continuations-for-rank-five-aliased-heads). All these constructions keep the old stage rows fixed.
+For six-stage rational heads the [alias-free bound](#consolidated-rational-bound) shows that nine total stages suffice. The [endpoint construction](#breaking-the-polynomial-ambiguity-with-one-exact-endpoint) gives upper bounds of nine over \(\mathbb R\) and ten over \(\mathbb Q\) for aliased heads. The rational minimum is nine in the [clean-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock) and all [rank-five aliased heads](#rational-continuations-for-rank-five-aliased-heads). All these constructions keep the old stage rows fixed.
 
 First use the span and null tests to decide whether a [square-zero suffix](#exactly-which-fifth-order-prefixes-admit-two-parallel-layers) is possible. Then ask when it can be built with [only two physical rows](#two-physical-rows-can-suffice-an-eight-stage-extension-of-the-same-head). The [alias-free](#a-signed-moment-criterion-for-three-appended-rows) and [aliased](#a-signed-moment-criterion-for-an-aliased-head) signed-moment criteria distinguish two different constructions of three rational rows.
 
@@ -1010,7 +1010,7 @@ The canonical linear solves above were independently evaluated on the existing l
 
 ### Rational continuations for rank-five aliased heads
 
-Let a rational explicit six-stage order-five head have \(\dim E_3=5\). It has an alias, so the lower bound is nine stages. The [clean-clock construction](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock) attains nine in the proportional-clock branch. In the independent branch, the arguments below attain nine except that they do not decide the case of five distinct clocks, inexact degree-five quadrature, and two equal defects at the repeated clock.
+A rational explicit six-stage order-five head with \(\dim E_3=5\) has rational minimum nine. The alias gives the lower bound. The [clean-clock construction](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock) attains nine in the proportional-clock branch. For the independent branch, construct the required moment data by the number of distinct clocks.
 
 In the independent branch \(F_3=\operatorname{span}(\mathbf g,C\mathbf g)\), and the alias gives
 \[
@@ -1027,7 +1027,7 @@ Both \(\mathbf h,\mathbf k\) lie in \(\operatorname{span}(\mathbf g,C\mathbf g)\
 
 If \(R_0\ne0\), the four-column space \(L=\operatorname{span}(\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf g)\) has rank four, again by the three vanishing moments. The column \(R_1\mathbf c^{\odot3}-R_0C\mathbf g\) is independent of \(L\). For \(\eta=0\), \(g=R(c)/\alpha\) is cubic and the column has a nonzero quartic part. For \(\eta\ne0\), \(g\) cannot be cubic by the same polynomial identity as above, and modulo \(L\) the column is \(\mathbf c^{\odot3}/(720\eta)\), by (P1). Use the cofactor selection in the one-fresh inexact-quadrature proof, choosing the first omitted clock \(a\ne0\) in the support of the left null vector. At most one other omission can give a quadratic fit on the four untouched nodes. Otherwise two fits agree on a shared triple and put \(g\) on a quadratic \(P_2\) off \(a\). Then \((C-aI)\mathbf g\) equals the clock polynomial \((X-a)P_2(X)\) in the head. This is a nonzero pure model alias (by independent \(\mathbf g,C\mathbf g\)); hence it is a multiple of \(R\), impossible at rational \(a\ne0\). The same one-fresh proof now gives the moment data.
 
-**Five distinct clocks.** Suppose \(R_0\ne0\) and the repeated clock has unequal defects. The four adjusted singleton points in the [five-clock proof](#five-distinct-clocks-without-old-precision-five-quadrature) cannot be collinear: a quadratic \(G\) of leading coefficient \(R_1/R_0\) fitting all four would give \((\alpha+\eta X)G=R\) as a polynomial. Its cubic coefficient would imply \(\eta R_1=5R_0/6\), contrary to (P1). The ordinary-line construction works because the two distinct old defects at the repeated clock allow its total and first moment to be prescribed separately. With equal defects that step is not available.
+**Five distinct clocks.** Suppose \(R_0\ne0\) and the repeated clock has unequal defects. The four adjusted singleton points in the [five-clock proof](#five-distinct-clocks-without-old-precision-five-quadrature) cannot be collinear: a quadratic \(G\) of leading coefficient \(R_1/R_0\) fitting all four would give \((\alpha+\eta X)G=R\) as a polynomial. Its cubic coefficient would imply \(\eta R_1=5R_0/6\), contrary to (P1). The ordinary-line construction works because the two distinct old defects at the repeated clock allow its total and first moment to be prescribed separately. Equal defects require the [separate construction below](#the-equal-defect-repeat-with-inexact-quadrature).
 
 For \(R_0=0\) we again have \(\eta R_1\ne0\). An unequal-defect repeat must be at the origin, and the previous precision-five duplicate-origin moment construction applies. Otherwise each of the five clock groups has one defect value, counting an equal-defect repeat as one group. All four nonzero groups have nonzero weights by the rational four-node quadrature obstruction, and their \(g\) values are orthogonal to the three-dimensional quadratic space on those nodes. The vector is isotropic, so these values themselves fit a quadratic \(P_2\). As \((\alpha+\eta X)P_2=R\), a nonzero \(\alpha\) would give \(P_2(0)=0\) and a global quadratic \(g\), impossible. Thus \(\alpha=0\), \(P_2=R/(\eta X)\) and \(P_2(0)\ne0\).
 
@@ -1050,4 +1050,58 @@ With two origin defect values, choose the omitted nonzero clock so \(G(0)\) diff
 
 With three origin defect values, prescribe the recycled squared adjustment \(-E/a\ne0\) to fix the first square moment. Then set the arbitrary origin squared moment to cancel the zeroth, without affecting the first. Now use generic rational fresh \(x,y\): the reciprocal mismatch is again proportional to \((a-x)(a-y)\), so the recycled collision is not an identity. Thus the construction covers triple origin as well as two duplicate clock groups.
 
-The signed data in these cases give three actual appended rows by (A2)–(A3). The five-distinct \(R_0\ne0\) equal-defect case, and rank-six aliased heads with no clean nonzero clock, are not settled here.
+#### The equal-defect repeat with inexact quadrature
+
+Suppose there are five distinct clocks, \(R_0\ne0\), and the two old stages at the repeated clock have equal defects. Combine their weights for the moment calculation. All four nonzero clocks have nonzero weight: with at most three active there, the first three vanishing defect moments would force every \(w_sg_s=0\) by a Vandermonde matrix. Since \(g_s\ne0\) at those clocks, this contradicts the first quadrature moment.
+
+As in the precision-five case, the quadratic evaluation space on the four nonzero clocks is \(\mathbf g^\perp\) under the old weights. The squared-defect condition puts \(\mathbf g\) in that space, so its values fit a quadratic \(P_2\) with \((\alpha+\eta X)P_2=R\). If \(\alpha\ne0\), then \(P_2(0)=0\), giving a global quadratic defect, which is impossible by the first three defect moments and exact quadrature for \(P_2^2\). Thus \(P_2=R/(\eta X)\), and the equal-defect origin group has \(g_0=0\). On the five old clocks the first-moment numerator in (M4) is therefore \(R_1X\). In particular \(R_1\ne0\), since otherwise every nonzero clock would have zero weight.
+
+The centered residual \(E=R_2-R_1^2/R_0\) has the same value as in the four-clock calculation: the only inputs are \(g_s=P_2(s)\) at nonzero clocks and old quadrature through degree four. It is nonzero because equality would force \(R_1=0\). Use (P1) to set
+\[
+ \kappa\coloneqq R_1/R_0-[X^2]P_2=\frac{1}{720\eta R_0},
+ \qquad
+ \Pi\coloneqq\prod_{s\ne0}s .
+ \tag{P2}
+\]
+Let \(N_5\) be the old nodal polynomial. In each construction below \(\Delta w_s,\Delta m_s\) are the total-weight and first-moment corrections, with old moments zero at fresh clocks. At a recycled group all old defects are the same, so (M5) applies without splitting it into unequal defects.
+
+**One fresh clock.** If distinct old nonzero clocks \(a,b\) have \(ab=-\Pi/(180R_0)\), recycle them and choose a fresh clock \(t\). For the two remaining nonzero clocks \(u,v\), put
+\[
+ \begin{gathered}
+ G\coloneqq P_2+\kappa(X-u)(X-v),\qquad N_6\coloneqq (X-t)N_5,\\
+ (\Delta w_s,\Delta m_s)\coloneqq -\frac{R_0}{N_6'(s)}(1,G(s)).
+ \end{gathered}
+ \tag{P3}
+\]
+Since \(uv=-180R_0\), \(G(0)=0\). Thus \(G\) fits all untouched clocks and differs from the old defect at both recycled clocks. The total first-moment numerator \((X-t)R_1X-R_0G\) is affine. By (M4) the quadrature and first moments are exact, and the square baseline has moments \(0,-R_1^2/R_0\). Add corrections \(S_a+S_b=0,\ aS_a+bS_b=-E\), both nonzero. At each recycled clock set the new defect to \(G(s)+S_s/d_s\), with \(d_s=\Delta m_s-g_s\Delta w_s\ne0\). Since \(1/d_s\) is affine with nonzero slope in \(t\), each collision with \(g_s\) excludes at most one fresh clock. The fresh weight is nonzero.
+
+**Two fresh clocks.** Otherwise choose an old nonzero \(a\) with \(a^2\ne-\Pi/(180R_0)\), which excludes at most two choices, and recycle it. Let \(Q_3\) be the monic nodal polynomial of the other three nonzero clocks. Put
+\[
+ \begin{gathered}
+ Q_U\coloneqq XQ_3,\qquad \mu\coloneqq -P_2(0)/Q_3(0),\qquad
+ \zeta\coloneqq -\kappa/\mu=-\Pi/(180R_0a),\\
+ K\coloneqq(X-\zeta)P_2-\mu\zeta Q_3,\qquad f\coloneqq K/(X-\zeta).
+ \end{gathered} \tag{P4}
+\]
+The choice of \(a\) and absence of a pair product make \(\zeta\) distinct from all old clocks. Then \(f\) fits the four untouched clocks, including zero, and \([X^3]K=R_1/R_0\). For fresh \(x,y\) different from \(\zeta\), use
+\[
+ \begin{gathered}
+ N_7\coloneqq (X-x)(X-y)N_5,\\
+ \Delta w_s\coloneqq-\frac{R_0(s-\zeta)}{N_7'(s)},\qquad
+ \Delta m_s\coloneqq-\frac{R_0K(s)}{N_7'(s)} .
+ \end{gathered}
+ \tag{P5}
+\]
+The weight corrections pay degree five and preserve lower degrees by (M4). The total first-moment numerator \((X-x)(X-y)R_1X-R_0K\) has degree at most two, and the fresh defects are \(f(x),f(y)\). At \(a\) the mismatch is \(d_a=R_0\mu\zeta/[a(a-x)(a-y)]\ne0\).
+
+Using (M4) on the baseline \(-R_0K(s)^2/((s-\zeta)N_7'(s))\), its square moments satisfy
+\[
+ B_0=\frac{R_0K(\zeta)^2}{N_7(\zeta)},\qquad B_1-\zeta B_0=-R_1^2/R_0 .
+\]
+The first is the pole contribution; the second is the degree-six coefficient after canceling \(s-\zeta\). To make \(E+(\zeta-a)B_0=0\), choose
+\[
+ (\zeta-x)(\zeta-y)=-\frac{R_0K(\zeta)^2}{E Q_U(\zeta)}\ne0 .
+\]
+This defines \(y\) as a nonconstant fractional-linear function of \(x\). Since \(B_0=E/(a-\zeta)\), the new defect \(Y_a=f(a)-B_0/d_a\) cancels both square moments. The reciprocal mismatch is proportional to \((a-x)(a-y)\), which has a pole at \(x=\zeta\) along this relation, so \(Y_a=g_a\) is not an identity. Excluding the finite collision set and old or coincident fresh clocks leaves three nonzero new weights at distinct clocks.
+
+These two constructions supply (M1) in the last rank-five chart. The affine defect relations then give (A2) and the first-stage condition, and (A3) supplies the rows. This finishes the rank-five minimum; rank-six aliased heads with no clean nonzero clock are not settled here.

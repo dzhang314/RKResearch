@@ -1104,63 +1104,78 @@ the zero diagonal, so the clock of \(j\) must have an earlier
 occurrence. This remains a restriction on a saturated chart,
 not an unrestricted width-20 exclusion.
 
-### Seven clocks before the later zero in the saturated \(C(2)\) case
 
-Keep the hypotheses of the [six-clock count](#six-clocks-before-the-later-zero-in-the-saturated-c2-case), including exactly two zero diagonals in the leading 19 stages. Let \(j\) be the second zero. Then its predecessor cone, including \(j\) and the literal origin, contains at least **seven distinct clocks**. No hypothesis on the reverse core is needed.
+### The saturated C(2) chart cannot have exactly two zeros
 
-Suppose there are exactly six clocks \(T\) in the cone. By the preceding count every clock in \(T\), including zero, has a nonzero derivative coefficient. Use the original \(Y=I-C\), \(\mathbf w=Y\mathbf b\), and \(N=A^{\mathsf T}\), restricting to the prefix when acting on cone-supported vectors. The clock sums of a vector \(\mathbf v\) are denoted by \([\mathbf v]_a\). Choose a vector \(\boldsymbol\ell\in\ker L^{\mathsf T}\) independent of \(\mathbf e_1\). The preceding support argument confines it to the cone; triangularity and the nonzero diagonals between \(1\) and \(j\) then give \(\ell_j\ne0\). Put
-\begin{equation}
- \boldsymbol\mu\coloneqq N\boldsymbol\ell,\qquad
- \boldsymbol\nu\coloneqq N\boldsymbol\mu .
-\end{equation}
-These vectors stay in the cone because it contains every predecessor. In particular \(\mu_j=0\), since \(a_{jj}=0\).
+Keep the hypotheses of the [preceding count](#six-clocks-before-the-later-zero-in-the-saturated-c2-case).
+In the saturated real order-fourteen case with \(t=19\), \(\kappa=2\), and \(C(2)\),
+the leading 19 stages **cannot have exactly two zero diagonals**. This
+excludes the whole chart, without a restriction on the number of clocks
+in the predecessor cone or on the reverse-core dimension.
 
-**Compare the two paid Hermite identities.** Set
-\begin{equation}
- H(x)\coloneqq\prod_{a\in T}(x-a),\quad h_a\coloneqq H'(a)^{-2},\quad
- \tau_a\coloneqq\sum_{b\in T\setminus\{a\}}\frac1{a-b}.
-\end{equation}
-For either pair \((\boldsymbol\ell,\boldsymbol\mu)\) or \((\boldsymbol\mu,\boldsymbol\nu)\) the recorded functional has value coefficients \([\boldsymbol\ell]_a\) or \([\boldsymbol\mu]_a\) and derivative coefficients \(-[\boldsymbol\mu]_a\) or \(-[\boldsymbol\nu]_a\). Only the value at zero is omitted. They annihilate the polynomials \(g\) with \(g(0)=0\) through degrees ten and nine, respectively: \(\boldsymbol\ell\) kills \(F_{10}^P=LE_8^P\), and \(\boldsymbol\mu\) kills \(F_9^P\) by the actual advance \(AF_9^P\subseteq F_{10}^P\). Apply these annihilations to \(Ag'(C)\mathbf1-g(C)\mathbf1\).
+Suppose the zeros are at stages \(1\) and \(j\). Choose
+\(\mathbf v\in\ker L\) nonzero with \(v_1=0\), and
+\(\boldsymbol\ell\in\ker L^{\mathsf T}\) independent of \(\mathbf e_1\).
+Triangularity gives \(v_i=0\) for \(i<j\), \(v_j\ne0\),
+\(\ell_i=0\) for \(i>j\), and \(\ell_j\ne0\). In particular
+\(\boldsymbol\ell^{\mathsf T}\mathbf v=\ell_jv_j\ne0\).
+The odd cuts of the preceding count put \(\mathbf v\in E_3^P\).
+Write \(\mathbf v=g(C)\mathbf1+\mathbf f\) with \(\deg g\le3\) and
+\(\mathbf f\in F_3^P\).
 
-On the eleven recorded data, the two annihilators have dimensions one and two by Hermite interpolation. They are the residue rows of \(gK/H^2\) for constant and affine \(K\), respectively. Indeed \(\deg(gK)\le10\) gives zero sum of finite residues, and the derivative coefficients \(h_aK(a)\) prove independence. Rescale \(\boldsymbol\ell\) so its constant is \(K=1\). For the second pair denote the affine multiplier by \(K(x)=\beta+\gamma x\). Comparing residues gives
+Here are the two scalar ingredients, both independent of the clock count:
+
+- The preceding pure-defect identities give
+  \(F_9^P=LE_7^P\) and \(F_{10}^P=LE_8^P\). Write \(N=A^{\mathsf T}\)
+  and \(\boldsymbol\mu=N\boldsymbol\ell\) on the prefix.
+  The actual forward advance \(AF_9^P\subseteq F_{10}^P\) implies
+  \(\boldsymbol\mu\perp F_9^P\). Since \(a_{jj}=0\), the support of
+  \(\boldsymbol\mu\) is strictly before \(j\).
+- Set \(Y=I-C,\ \mathbf w=Y\mathbf b\) and
+  \(\mathbf d=NY^2\mathbf b-Y^3\mathbf b/3\), using the full tableau
+  here and restricting to the prefix. The reflected cubic gives
+  \(\mathbf d\in\operatorname{Ann}E_{10}\) at order \(10+2+2=14\).
+  The terminal mark \(\mathbf e_{20}\in E_7\) makes \(\mathbf d\) supported
+  on the prefix. Full \(E_{11}\) also gives \(NY\mathbf b=Y^2\mathbf b/2\),
+  hence \(a_{tt}=(1-c_t)/2\) and \(d_t=b_t(1-c_t)^3/6\ne0\) at
+  \(t=19\). Thus \(j<t\) and \(\mathbf d\) spans
+  \(\operatorname{Ann}E_{10}^P\). The space
+  \(\operatorname{Ann}F_{10}^P\) is exactly
+  \[
+    \mathbb R\mathbf d\ \oplus\ \{p(C)\mathbf w:\deg p\le2\}\
+      \oplus\ \mathbb R\mathbf e_1 .
+  \]
+  The weighted rows are paid at grade \(10+1+2=13\); testing \(Xp(X)\)
+  gives \(\int_0^1 x(1-x)p(x)^2\,dx\) and proves independence
+  modulo \(\mathbf d,\mathbf e_1\). The constant distinguishes the latter
+  two. These \(1+3+1\) dimensions give the entire annihilator, since
+  \(\dim F_{10}^P=\dim LE_8^P=14\).
+
+Subtract the \(\mathbf e_1\) component from \(\boldsymbol\ell\); this changes
+neither \(\ell_j\) nor \(N\boldsymbol\ell\). Now
+\(\boldsymbol\ell=\theta\mathbf d+p(C)\mathbf w\), with \(p\ne0\) because
+\(\ell_t=0\), \(d_t\ne0\), and \(\ell_j\ne0\). Its moments through degree
+ten are those of the density \((1-x)p(x)\). Therefore the moments of
+\(\boldsymbol\mu\) through degree nine are those of
 \[
- [\boldsymbol\mu]_a=-h_a,\quad
- [\boldsymbol\nu]_a=K(a)[\boldsymbol\mu]_a\quad(a\in T),\qquad
- 2\tau_a K(a)=\gamma+1\quad(a\in T\setminus\{0\}).
+  R(x)=\int_x^1(1-y)p(y)\,dy=(1-x)^2r_2(x),
+  \qquad r_2\ne0,\quad \deg r_2\le2 .
 \]
-The first two identities use derivative data, including at zero. The last uses the value coefficient \(h_a(K'(a)-2\tau_aK(a))\) at each nonzero clock.
+Indeed, replace \(Af(C)\mathbf1\) by the evaluation of its polynomial
+primitive using \(F_{10}^P\), then integrate by parts.
 
-**Recover the scalar density.** Use the cubic reflected defect
-\begin{equation}
- \mathbf d\coloneqq N Y^2\mathbf b-Y^3\mathbf b/3 .
-\end{equation}
-The [reflected row theorem](../lean/RKCert/ReviewedNative/ReflectedMoments.lean#L176-L183) gives \(\mathbf d\in\operatorname{Ann}E_{10}\) at order \(10+2+2=14\), and \(N Y\mathbf b=Y^2\mathbf b/2\) from full \(E_{11}\) at order \(11+1+2=14\). Thus at the last weighted stage \(t=19\),
+By the disjoint supports,
+\(\boldsymbol\mu^{\mathsf T}r(C)\mathbf v=0\) for every polynomial \(r\).
+For \(\deg r\le6\), also \(r(C)\mathbf f\in F_9^P\), so the remaining
+scalar equation is \(\int_0^1 R(x)r(x)g(x)\,dx=0\).
+Take \(r=r_2g\), of degree at most five, to get
 \[
- a_{tt}=(1-c_t)/2\ne0,\qquad
- d_t=b_t(1-c_t)^3/6\ne0 .
+  \int_0^1(1-x)^2(r_2(x)g(x))^2\,dx=0 .
 \]
-In particular \(t>j\). The [terminal mark](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#2-the-minimal-cubic-obstruction-pays-one-more-terminal-rank) gives \(\mathbf e_{20}\in E_7\), so \(\mathbf d\) is supported on the prefix and spans \(\operatorname{Ann}E_{10}^P\).
+Thus \(g=0\). But then \(\mathbf v\in F_3^P\subseteq F_{10}^P\), so
+\(\boldsymbol\ell^{\mathsf T}\mathbf v=0\), a contradiction.
 
-The space \(\operatorname{Ann}F_{10}^P\) is the direct sum of \(\mathbb R\mathbf d\), the three-dimensional space of \(p(C)\mathbf w\) with \(\deg p\le2\), and \(\mathbb R\mathbf e_1\). The weighted rows annihilate by the true grade budget \(10+1+2=13\). Independence modulo \(\mathbf d,\mathbf e_1\) follows by testing \(xp(x)\), which gives \(\int_0^1x(1-x)p(x)^2\,dx\); the constant distinguishes \(\mathbf e_1\) from \(\mathbf d\). The dimensions sum to \(19-14=5\). Subtract the \(\mathbf e_1\) component of \(\boldsymbol\ell\); this changes neither its recorded Hermite data nor \(\ell_j\), since \(N\mathbf e_1=0\). Now for a polynomial \(p\) of degree at most two and a scalar \(\theta\),
-\[
- \boldsymbol\ell=\theta\mathbf d+p(C)\mathbf w .
-\]
-\begin{equation}
- R(x)\coloneqq\int_x^1(1-y)p(y)\,dy,\qquad
- R_2(x)\coloneqq\int_x^1R(y)\,dy .
-\end{equation}
-The scalar moments of \(\boldsymbol\ell,\boldsymbol\mu,\boldsymbol\nu\) are integrals against \((1-x)p(x),R(x),R_2(x)\) through degrees ten, nine and eight, respectively. The first is the displayed decomposition. Each next identity replaces \(Af(C)\mathbf1\) by \((\int_0^x f)(C)\mathbf1\) using \(F_{10}^P\) or \(F_9^P\), then integrates by parts.
-
-Since the clock sums give \(\boldsymbol\nu^{\mathsf T}\!f(C)\mathbf1=\boldsymbol\mu^{\mathsf T}\!(Kf)(C)\mathbf1\), \(R_2-KR\) has zero moments through degree eight. Its degree is at most five, so its square has integral zero and \(R_2=KR\). The density \(R\) is nonzero since \([\boldsymbol\mu]_a=-h_a\) on six clocks and the moments through degree five detect those sums. At \(1\) its multiplicity \(m\) is between two and four. Comparing leading terms at \(1\) in \(R_2=KR\) gives \(K=(1-x)/(m+1)\). Differentiating shows \(R=\rho(1-x)^m\) for some nonzero scalar \(\rho\), hence \((1-x)^2p=mR\). The last Hermite identity rules out \(1\in T\), because \(K(1)=0\) but \(\gamma+1=m/(m+1)\ne0\).
-
-**Use the actual later coordinates.** The vector
-\begin{equation}
- \mathbf z\coloneqq Y\boldsymbol\ell-m\boldsymbol\mu
-\end{equation}
-kills \(F_9^P\) by the two genuine grade advances, and its scalar moments through degree nine vanish by \((1-x)^2p=mR\). Thus \(\mathbf z\in\operatorname{Ann}E_9\) after zero extension, and all its clock sums vanish by interpolation on \(T\). It has \(z_j=(1-c_j)\ell_j\ne0\), while \(z_t=0\) by cone support and \(t>j\). Since \(d_t\ne0\) and \(\dim\operatorname{Ann}E_9=2\), the vectors \(\mathbf d,\mathbf z\) span that space. The true clock advance puts \(Y\mathbf d\) there too. Summing \(Y\mathbf d=\lambda\mathbf d+\xi\mathbf z\) by clock shows that any nonzero clock sum of \(\mathbf d\) would have to lie at \(1-a=\lambda\). Since \(\mathbf d\) annihilates \(\mathbf1\), even that sum is zero.
-
-Finally \(\boldsymbol\ell=\theta\mathbf d+p(C)\mathbf w\) is supported on \(T\), and \((1-a)p(a)=m\rho(1-a)^{m-1}\ne0\) for \(a\ne1\). Thus all ordinary weight sums outside \(T\cup\{1\}\) are zero. The polynomial
-\[
- x(1-x)\prod_{a\in T\setminus\{0\}}(x-a)^2
-\]
-has degree twelve and vanishes on \(T\cup\{1\}\), but has strictly positive integral on \([0,1]\). This contradicts ordinary quadrature. The six-clock case is impossible; the result does not exclude unrestricted twenty-stage tableaux.
+This uses physical support, not just clock sums. The earlier
+[seven-clock proof](https://github.com/dzhang314/RKResearch/blob/7cc366b06/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#seven-clocks-before-the-later-zero-in-the-saturated-c2-case)
+is retained at its original revision. This is not an exclusion of all
+real twenty-stage tableaux.

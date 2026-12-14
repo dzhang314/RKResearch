@@ -1,0 +1,95 @@
+{
+  "authored_source_sha256": {
+    "export-primitive-e-attachment.py": "25fd3ae88e64e61ce354e6b3bb4675e6d4333a8427ceb1026ad4616e6e63bd29",
+    "src/RKCert/ReviewedNative/IntegerPolyScaledGridObservation.lean": "750bf64d86f503c15d0b006f1ad13357377c4f5e6b5ce04b4dd29b1fa1861073"
+  },
+  "declarations": [
+    "RKResearch.Certified.SDIRK8ACWordWitness.PrimitiveEAttachment.attachment_read_checked",
+    "RKResearch.Certified.SDIRK8ACWordWitness.PrimitiveEAttachment.eval_groupInverse_seed",
+    "RKResearch.Certified.SDIRK8ACWordWitness.PrimitiveEAttachment.wrong_scale_rejected"
+  ],
+  "exact_integer_summary_sha256": "332897e7f730854749d307778556e212ff6de3a2e2a9611f3aac93210a1877bf",
+  "generated_source_sha256": {
+    "src/EAttachComplete.lean": "82093d59dec275ac3ac77bfd063baf4148bf4f5159cc391f705a6261fce984f5",
+    "src/EAttachGate0.lean": "1bb5a0e2f92c72934e5ddeed669d2cb64d0619fc9f6703cc779a2bb3e6b5d34e",
+    "src/EAttachGate1.lean": "ff625c804d276d9301fe2f39808b7dbf5d6aa9029778b5232e56963302e19794",
+    "src/EAttachGate2.lean": "c2093d41e4f16fb83c437978e4901b31ba7e1bb9ed19996e8c4945dba20efede",
+    "src/EAttachGate3.lean": "583401ef2241217deae8f84961a94bfe6c8343900f01a05d7e786cd72d07e1ff",
+    "src/EAttachGate4.lean": "5f39408b491cacc877003b3a0ee811d03e8128e11ff051c00560c0fdace5f6a3",
+    "src/EAttachNegative.lean": "23fdbcc8057a3bee7659737e57e98f70b64371f491994c5feffce546e5be241e",
+    "src/RKCert/ReviewedNative/SDIRK8PrimitiveEAttachmentData.lean": "8d308e84ba645a0a7cacde013680a9ddc0a9c7a4d403676617a4895b31485e27"
+  },
+  "grid": {
+    "blocks": 5,
+    "maximum": 27,
+    "minimum": -27,
+    "negative_control": "k+1 fails at zero",
+    "peak_integer_bits": 15046,
+    "points_per_block": 11
+  },
+  "not_checked": [
+    "legacy F factor readout",
+    "legacy scale restoration",
+    "reciprocal correctness",
+    "selected real root",
+    "full tableau order",
+    "Lean 4.37 RC"
+  ],
+  "parent_terminal_receipt_sha256": "5d4cac2efe535a4a57c844f1e6de75c421fedca5b6000148d3296db0ca0bd00a",
+  "pins": {
+    "4.34.1": {
+      "kernel_logs_sha256": {
+        "EAttachComplete": "6626e9be24dbbe6d5ea1a936c5381f3bea8d6d264dd94cd5d35f7b447a763f86",
+        "EAttachGate0": "47a3cb4e6fac3d348b0705555385bd0d27c28fb0454b1a3ca3a6fd047a3f635c",
+        "EAttachGate1": "2c2ec6f07d83a9f3ba58eef9e2a354205d39b8a3121e6a5b91bf721b12f642cb",
+        "EAttachGate2": "efddc5872f890b8effb678a96fb955832116c564a868f4cff75ccc4edfb8e8e5",
+        "EAttachGate3": "0f8d8d014d6f3fc139c98ce1cf11734f6a32ee0363b6a8107e283d8c44c410ac",
+        "EAttachGate4": "211b23d7cbc4a1b11ea0889826a528f2928bc0b641f13ce944ef0b28ea13eae1",
+        "EAttachNegative": "18204ef0d3c994a03d8d431a5f8d8e0397ae71f05fd1cd32f5f768bc9e318a68",
+        "RKCert.ReviewedNative.IntegerPolyScaledGridObservation": "a39112836acbc832195908c82838a5f7c926e0cf996abfca8c6c8d4c72801519",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveEAttachmentData": "92ea57cca9ded72325b85eb42c431f3f2c6370ebb284afc1cfc16c551659ed8f"
+      },
+      "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "produced_oleans_sha256": {
+        "EAttachComplete.olean": "4abdc193b232aa301a4a7299c995496075efd087ed52da1a4ea9f26a9a1422c0",
+        "EAttachGate0.olean": "8552d92111da7b555a608931adc6d3db9aa9114b3fc524aed285e809a6146a4f",
+        "EAttachGate1.olean": "3cd12cc1d5465f87efb5e787745bf8bec8074af0eee3ef4d4a90be97ab0a0546",
+        "EAttachGate2.olean": "6e7326e0f1e487d877742b48ebdbb8ebbe218aafb0eee2e49a93082bca948c05",
+        "EAttachGate3.olean": "a2a6ae59f2d1eebe342bc15620b8a4d8a1d1cecf4b5a2e7653a109b8c4eb28d0",
+        "EAttachGate4.olean": "fcd25e161d0f1cdab7a30eff29dda69bbe654a013b0a51c4b4df4dfcfdbadf2d",
+        "EAttachNegative.olean": "ff61260912a0588e822dd798a79f5373510fb0ae0cf857b1fb38b954ec6cd0fc",
+        "RKCert/ReviewedNative/IntegerPolyScaledGridObservation.olean": "650164f0a19065dfe7a8a91b5535230a59a6e6332ced7b0af6a586e550b2d0f4",
+        "RKCert/ReviewedNative/SDIRK8PrimitiveEAttachmentData.olean": "c43d24c405faff8a63c69ff1f36dca19234963a784d422d2501ebb2953e61f6a"
+      },
+      "typed_axiom_audit_sha256": "fe55bcb4f21296ec1a11e7e82ebd96d8a5ffb07984ec7127a4f90b8986422457"
+    },
+    "4.36.0": {
+      "kernel_logs_sha256": {
+        "EAttachComplete": "6626e9be24dbbe6d5ea1a936c5381f3bea8d6d264dd94cd5d35f7b447a763f86",
+        "EAttachGate0": "47a3cb4e6fac3d348b0705555385bd0d27c28fb0454b1a3ca3a6fd047a3f635c",
+        "EAttachGate1": "2c2ec6f07d83a9f3ba58eef9e2a354205d39b8a3121e6a5b91bf721b12f642cb",
+        "EAttachGate2": "efddc5872f890b8effb678a96fb955832116c564a868f4cff75ccc4edfb8e8e5",
+        "EAttachGate3": "0f8d8d014d6f3fc139c98ce1cf11734f6a32ee0363b6a8107e283d8c44c410ac",
+        "EAttachGate4": "211b23d7cbc4a1b11ea0889826a528f2928bc0b641f13ce944ef0b28ea13eae1",
+        "EAttachNegative": "18204ef0d3c994a03d8d431a5f8d8e0397ae71f05fd1cd32f5f768bc9e318a68",
+        "RKCert.ReviewedNative.IntegerPolyScaledGridObservation": "a39112836acbc832195908c82838a5f7c926e0cf996abfca8c6c8d4c72801519",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveEAttachmentData": "92ea57cca9ded72325b85eb42c431f3f2c6370ebb284afc1cfc16c551659ed8f"
+      },
+      "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "produced_oleans_sha256": {
+        "EAttachComplete.olean": "7c587958e61bb1c14ca8e221baa90aeae04cfd9fa0457ec8c8f42303f80a1b6e",
+        "EAttachGate0.olean": "4858473a8f8a8832b77503ed521f9f465ee92da9441dddbb42fe919f38d0b4c0",
+        "EAttachGate1.olean": "d32b72f20e0fd6e1b3d8a080c18e2792fe1b2962c10558a0b62ee3b635e91b2b",
+        "EAttachGate2.olean": "4bb75ad4eae8bc0f0d33561a1fa13d5a5a98f7987c9f0d666da393211fed316b",
+        "EAttachGate3.olean": "e3ceeb3365bdeb25866e7a0a15be44df869d5a304f71e3319c0ca8cc72b09492",
+        "EAttachGate4.olean": "4e3520822102d84db6073bd2f39ee9854b7cddcaa42dca26b6e86ba092a5fead",
+        "EAttachNegative.olean": "e7a44d207ea2202e9effc07dba5a90acfaaf5d9581f5391b45dce21d133c350b",
+        "RKCert/ReviewedNative/IntegerPolyScaledGridObservation.olean": "9cbe96e1fb6da884a34b6de62564cf622ce197c211e97186eebcb7f7a7c7825f",
+        "RKCert/ReviewedNative/SDIRK8PrimitiveEAttachmentData.olean": "13d19726d066609f8d85fd90216a93706c953526443b83a1c4b6a7039d56de41"
+      },
+      "typed_axiom_audit_sha256": "fe55bcb4f21296ec1a11e7e82ebd96d8a5ffb07984ec7127a4f90b8986422457"
+    }
+  }
+}

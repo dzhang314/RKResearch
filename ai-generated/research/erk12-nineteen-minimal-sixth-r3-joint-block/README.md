@@ -1673,3 +1673,53 @@ excludes this factor \(MP/X\) of \(F/X\), of degree at most
 three and omitting \(x\). Thus \(\alpha=0\) in the stated
 chart. This does not exclude the zero-score case or certify
 the entire real width nineteen exclusion in Lean.
+
+### Three heads: one degree comparison replaces the reverse triplet checks
+
+It remains to take \(\alpha=0\), equivalently \(Bh\in K\).
+The genuine head grades and the joint-block identities above
+are exactly the hypotheses of the quadratic and cubic forward
+tests in this note. Also \(BU\subseteq K\) by localization and
+\(BF_6\subseteq K\) by clock invariance. Thus the four-score
+argument applies: the literal origin comes last in reverse,
+the scored unit is excluded, and \(\tau\) is a root of the
+irreducible degree-330 no-origin norm. In particular
+\([\mathbb Q(\tau):\mathbb Q]=330\).
+
+In the quadratic case the first two nonzero clean reveals
+satisfy \(y=3x/4\). The nonzero \(x\) satisfies the decic
+from their common pencil, and
+\(\tau=-J_6(x)/J_5(x)\) by adjacent coprimality. This gives
+degree at most ten, a contradiction.
+
+In the cubic case use the same forward tests up to the
+two equations \(D(z)J_i(xz)+z^3N(z)J_i(x)=0\), \(i=5,6\),
+where \(z=y/x\notin\{0,1,3/4\}\) and \(D,N\) are as above.
+Divide each equation by \(z-1\); this is an exact polynomial
+division. The two polynomials have bidegrees in \((x,z)\)
+at most \((5,6)\) and \((6,7)\). Their \(x\)-resultant
+is nonzero: at \(z=2\), scale the two inputs by 462 and
+1716, respectively, to clear denominators. They retain degrees
+five and six modulo 17, and the resultant is 3 there.
+Its degree in \(z\) is at most \(6\cdot6+5\cdot7=71\).
+The coefficient of \(x^j\) in either polynomial is divisible
+by \(z^{\min(j,3)}\), hence has order at least \(j/2\).
+Every nonzero Sylvester determinant term has total selected
+\(x\)-index \(5\cdot6=30\), by replacing \(x\) by \(ax\)
+in the resultant. Thus \(z^{15}\) divides the resultant
+and the nonzero \(z\) has degree at most 56.
+
+The first equation is not the zero polynomial in \(x\)
+at this \(z\). Indeed its constant and linear coefficients
+could vanish together only if \(D(z)(z-1)=0\) and
+\(z^3N(z)=0\); \(D,N\) have no common root. Consequently
+\([\mathbb Q(x,z):\mathbb Q]\le5\cdot56=280\). Since this
+field contains \(\tau\), again there is a contradiction.
+This shorter proof does not need the earlier interval
+isolations or reverse triplet comparisons, which remain
+as independent checks of the original scoped argument.
+
+Together with the nonzero-score exit, this excludes all
+\(r=3\) in the stated first-\(L_3\), full-primitive chart.
+Other backward charts and other forward ranks remain
+separate; the overall real interval is still 19–20.

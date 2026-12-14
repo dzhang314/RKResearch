@@ -146,3 +146,125 @@ for x,value in zip(base[1:], want):
     assert dy + I/D*du == value != 0
 print('16 nonzero terminal evaluations and 4 nonzero derivative limits')
 ```
+
+## Repeated clocks: excluding multiplicity three or more at order six
+
+**Result.** A six-stage explicit RK tableau of scalar homogeneous order at least six over a characteristic-zero field has no abscissa of multiplicity three or more. This is a written reduction with an exact rational-polynomial replay. It does not exclude two doubled clocks, one doubled clock, or six distinct clocks.
+
+### Confluent pole condition
+
+Retain \(P\) and \(R\) from (1). The numerator has the path expansion
+\[
+ PR=P+\sum_{\varnothing\ne S\subseteq\{1,\ldots,p\}}
+ W_S\tau^{|S|}\prod_{j\notin S}(1-\theta c_j),\qquad
+ W_S=b_{i_k}a_{i_k i_{k-1}}\cdots a_{i_2 i_1}\quad(S=\{i_1<\cdots<i_k\}).
+ \tag{10}
+\]
+In width \(p\), order \(p\) determines this numerator by the degree-\(p\) truncation of the exact rational-rate response times \(P\).
+
+For a nonzero clock \(c\) occurring \(m\) times, evaluate (10) at \(\theta_c=1/c,\ \tau=\theta_c u\). Only paths visiting every occurrence of \(c\) survive, so \(u^m\) divides the value. The same coefficient telescoping as in the simple-pole case still gives \(\theta_c^p u(u+1)Q_c(u)\) with
+\[
+ Q_c(u)\coloneqq\sum_{\ell=2}^{p}
+ \frac{[z^{p-\ell}]E_c(z)}{\ell!}\prod_{j=2}^{\ell-1}(u+j),\qquad
+ E_c(z)\coloneqq P(z)/(1-cz).
+ \tag{11}
+\]
+Only one factor is removed from \(P\), even if it repeats. Thus \(u^{m-1}\) divides \(Q_c(u)\).
+
+For a zero clock of multiplicity \(m\ge2\), take \([\theta^p](PR)(\theta u,\theta)\) instead. A path omitting any zero stage loses a power of \(\theta\), so the same divisibility holds, with \(E_0=P\) in (2). The \(\ell=1\) term is absent because now \(\deg P\le p-2\).
+
+### A tripled clock fixes an algebraic list of abscissae
+
+Quadrature is exact through degree five. There must be at least four distinct clocks: with at most three including \(0\), a nonzero \(tP_2(t)\), \(\deg P_2\le2\), would vanish on the support. Testing it against \(1,t,t^2\) contradicts the shifted moment determinant \(1/43200\). Thus multiplicity at least four is impossible, and a tripled clock leaves exactly three other singleton clocks.
+
+**Nonzero tripled clock.** Write the distinct clocks as \(0,a,b,c\) with \(c\ne0\) tripled, \(s=a+b,\ d=ab\). The vanishing polynomial \(t(t-c)(t^2-st+d)\) and its product by \(t\) have zero integrals. These two linear equations give
+\[
+ \Delta=10c^2-12c+3,\qquad
+ s=s_N/\Delta,\quad d=d_N/(5\Delta),\qquad
+ s_N=12c^2-15c+4,\quad d_N=15c^2-20c+6.
+ \tag{12}
+\]
+Indeed if \(\Delta=0\), Cramer gives \(s_N=0\), then \(5s_N-6\Delta=2-3c\) gives \(c=2/3\), contradicting \(\Delta=-5/9\). Substitute \(E_c=(1-cz)^2(1-sz+dz^2)\) into (11). The constant term vanishes by quadrature, and
+\[
+ (720Q_c)'(0)
+ =154+156[z]E_c+150[z^2]E_c+120[z^3]E_c
+ = \frac{2T(c)}{\Delta},\qquad
+ T(c)\coloneqq30c^4-120c^3+146c^2-66c+9 .
+ \tag{13}
+\]
+Since \(u^2\mid Q_c\), \(T(c)=0\). If any clock equals \(1\), quadrature at \(\{0,1,a',b'\}\) gives \(a'+b'=1,\ a'b'=1/5\) by integrating \(t(1-t)(t-a')(t-b')\) and its product by \(t\). If \(c=1\), (13) is nonzero. If \(c\) is one of the interior clocks, reducing \(T(c)\) modulo \(c^2-c+1/5\) gives \(2c-1\), also nonzero. So no clock is \(1\).
+
+**Zero tripled clock.** Let \(s,d,h\) be the three elementary symmetric sums of the nonzero clocks. Integrating \(t(t^3-st^2+dt-h)\) and its product by \(t\) gives zero. The condition \((720Q_0)'(0)=154-156s+150d-120h=0\) supplies a third linear equation. Their determinant is \(-1/6\); the solution is \(s=11/6,\ d=1,\ h=3/20\). Thus the three nonzero clocks are roots of
+\[
+ H(x)\coloneqq60x^3-110x^2+60x-9.
+ \tag{14}
+\]
+Since \(H(1)=1\), no clock is \(1\) in this case either.
+
+### The terminal run determines the first tail coefficient
+
+Let \(B_i=\mathbf b^{\mathsf T}A^i\), \(r=B_1-B_0(I-C)\). From scalar quadrature and the \(X_0X_j\) coefficient, \(B_1\) integrates weight \(1-t\) through degree four. Consequently \(r\) annihilates all clock functions for these four distinct clocks. In particular \(r_i=0\) at every singleton. If the final stage were a singleton, \(r_6=-b_6(1-c_6)=0\) and the tall condition \(b_6\ne0\) would force clock \(1\), already excluded. The final stage therefore has the tripled clock \(c\), including the possibility \(c=0\).
+
+Let \(k\in\{1,2,3\}\) be the terminal run of copies of \(c\), and let \(x\) be the preceding singleton clock (stage \(i=6-k\)). It is nonzero because stage one is the unique origin in the nonzero-tripled case, and all singletons are nonzero in the zero-tripled case. Also \(b_i\ne0\): otherwise the effective quadrature support has at most two nonzero clocks, so the same shifted degree-five Gram argument applied to \(tP_2(t)\) contradicts quadrature. This includes the case that the aggregate weight of the origin vanishes.
+
+Use the simple pole at \(x\) and rescale \(u=(x-c)v\). Every later stage has clock \(c\), so its rational factor is \(\tau/(1-\theta_x c)=v\). Therefore the tail is a degree-\(k\) polynomial with coefficients \((B_j)_i\) at \(v^j\). It has nonzero leading coefficient by the tall path. After dividing by \(b_i\), the constant term is \(1\) and the linear coefficient is \(w=1-x\) because \(r_i=0\). Thus the quartic \(Q_x((x-c)v)\) must have a degree-\(k\) divisor with these first two coefficients.
+
+### Three exact factor checks
+
+Write the scaled quartic as \(\sum_{j=0}^4q_jv^j\). In the nonzero-tripled case use the scale \(720\Delta\); multiply \(E_x\) by \(\Delta\) before applying (11), giving \((1-cz)^3(\Delta-z(s_N-\Delta x))\). The singleton \(x\) satisfies \(5\Delta x^2-5s_Nx+d_N=0\). In the zero-tripled case the scaled quartic from (11) is directly
+\[
+ (xv+2)(xv+3)\big((xv)^2+(6x-2)xv+30x^2-31x+6\big).
+\]
+Put \(h_1=q_1-wq_0,\ d_2=q_2-wh_1,\ L=h_1-wq_0,\ K=q_3-wd_2\).
+
+- \(k=1\): the divisor \(1+w v\) requires \(\sum_jq_j(-1)^jw^{4-j}=0\).
+- \(k=2\): write the divisor \(1+w v+m v^2\). Its quadratic quotient starts with \(q_0,h_1,d_2-mq_0\). The last two product coefficients give \(K=mL\) and \(q_4=m(d_2-mq_0)\). Thus \(q_4L^2-d_2KL+q_0K^2=0\), without dividing by \(L\).
+- \(k=3\): the linear quotient is \(q_0+h_1v\), so \(\sum_jq_j(-q_0)^j h_1^{4-j}=0\). Here \(q_0\ne0\) because the singleton weight is nonzero, and \(h_1\ne0\) since the quotient has degree one.
+
+The following exact check finds the unit ideal on adjoining each of the three polynomials, both to (13) and the singleton quadratic, and to (14). This excludes all six tail cases over characteristic-zero fields. Positive characteristic is not part of the result. For doubled clocks the analogous highest-pole condition \(Q_c(0)=0\) is already an ordinary quadrature identity; more than this leading confluent term would be needed to address them.
+
+```python
+# Exact polynomial reduction and ideal-membership checks (SymPy, over QQ).
+import sympy as S
+
+c, x, z, v = S.symbols("c x z v")
+D = 10*c*c - 12*c + 3
+sN = 12*c*c - 15*c + 4
+dN = 15*c*c - 20*c + 6
+T = 30*c**4 - 120*c**3 + 146*c*c - 66*c + 9
+xrel = 5*D*x*x - 5*sN*x + dN
+
+# Nonzero tripled clock: D times E_x(z), hence D times the scaled quartic.
+E = S.Poly((1-c*z)**3 * (D-z*(sN-D*x)), z)
+Q = S.Poly(sum(E.nth(6-l) * S.prod((x-c)*v+j for j in range(2,l))
+               * 720/S.factorial(l) for l in range(2,7)), v)
+
+# Zero tripled clock: 720 times Q_x(x v).
+H = 60*x**3 - 110*x*x + 60*x - 9
+Q0 = S.Poly((x*v+2)*(x*v+3)*((x*v)**2 + (6*x-2)*x*v +
+                               30*x*x - 31*x + 6), v)
+
+def verify(base, Q, *variables):
+    def gb(polys):
+        return S.groebner(polys, *variables, domain=S.QQ, order="lex")
+    G = gb(base)
+    def red(F):
+        return G.reduce(S.expand(F))[1]
+    q = [red(Q.nth(k)) for k in range(5)]
+    w = 1-x
+    h = red(q[1]-w*q[0])
+    d = red(q[2]-w*h)
+    L = red(h-w*q[0])
+    K = red(q[3]-w*d)
+    tests = [
+        sum(q[k]*(-1)**k*w**(4-k) for k in range(5)),
+        q[4]*L**2-d*K*L+q[0]*K**2,
+        sum(q[k]*(-q[0])**k*h**(4-k) for k in range(5))
+    ]
+    for k, test in enumerate(tests, 1):
+        assert list(gb(base+[red(test)])) == [1]
+        print("terminal run", k, "excluded")
+
+verify([T,xrel], Q, x,c)
+verify([H], Q0, x)
+```

@@ -1,9 +1,9 @@
-# A real ERK12 width-nineteen one-spill exclusion with a late localized spill
+# A real ERK12 width-nineteen one-spill exclusion with a late spill
 
 **Result.** Consider a strict real order-twelve tableau of width
 nineteen with actual ranks \(f_5=5,f_6=7\) and
 \(\dim(F_5+CF_5)=6\). A genuine unit marker \(T\in E_6\)
-with nonzero ordinary read, and a genuine single-clock
+with nonzero ordinary read, and a genuine
 \(\eta\in F_6\setminus(F_5+CF_5)\), are impossible if both
 are zero on an original physical prefix with at least
 \(6+r\) effective reveals, where \(r\) is the head length
@@ -44,7 +44,7 @@ multiple of \(F(X)=XD(X)\), for
                  D=132X^5-330X^4+300X^3-120X^2+20X-1 .
 \]
 Normalize \(T\) to model \(F\). If \(\eta\) is the actual
-localized spill, then
+spill, then
 \[
               XD(c)=T+u_0+wQ(c)+a\eta,\qquad
               u_0\in U,\quad Q\in P_r .                       \tag{1}
@@ -66,7 +66,7 @@ precisely those of the one-escape comparison; the
 only issue is the all-common terminal transversality,
 which can use a later row and is paid explicitly here.
 
-## 2. Nonzero numerator, including the localized all-common case
+## 2. Nonzero numerator, including the all-common case
 
 For \(Q\ne0\), use the same local common detector
 \(F/(X-\gamma)-wQ/(X-\gamma)\) and normal numerator
@@ -112,30 +112,25 @@ actual constants \(a_m\) we get, globally,
 These grades use only \(wP_4\subset F_5\) and the
 ordinary scalar vectors through degree five.
 
-The first nonzero actual coordinate of \(Cg\) exists
-by grade-five separation (its model is \(X^2\)).
-Its clock \(\tau\) is nonzero. At this row strictness
-in (2) forces \(\eta_i\ne0\), so \(\tau\) is the one
-clock of \(\eta\), and for \(\kappa=g_i/\eta_i\)
-we get \(a_m=-\tau^{m+1}\kappa/(m+2)\).
-Process the remaining original rows in order.
-If every strict predecessor has \(Cg\) supported at
-clock \(\tau\), then the true taps give
-\(A(C^m g)=\tau^{m-1}A(Cg)\) at this next row, for
-each \(m\). At clock \(\tau\), the cases \(m=1,2\)
-of (2) therefore force \(g=\kappa\eta\) there.
-At any different nonzero clock \(x\), a nonzero
-\(g\) would require both
-\(\tau=(3/4)x\) and \(\tau=(4/5)x\) from the ratios
-of the three actual equations, impossible. At clock
-zero all marked inputs are zero. Thus the induction
-gives the exact original identity \(Cg=\tau\kappa\eta\).
-It contradicts actual scalar-model separation through
-grade six: the same column has true grade-five model
-\(X^2\) and a genuine grade-six pure representation.
-This is a causal proof, not a higher-grade numerical
-alias assertion; it retains arbitrary repeat(s) of
-the spill clock.
+At the first nonzero actual coordinate of \\(Cg\\), the clock
+\\(\\tau\\) is nonzero (the column has true model \\(X^2\\)).
+Strictness in (2) makes \\(\\eta_i\\ne0\\) there and fixes
+\\(a_m=-\\tau^{m+1}\\kappa/(m+2)\\), where \\(\\kappa=g_i/\\eta_i\\).
+Start at the first physical row. If all predecessors' \\(Cg\\)
+are supported at clock \\(\\tau\\), put \\(L=A(Cg)\\) at the
+current row of clock \\(x\\). Dividing (2) by \\(\\tau^{m-1}\\) gives
+\\[
+       (m+2)L=x^2g(x/\\tau)^{m-1}-\\tau^2\\kappa\\eta ,
+                     \\qquad m=1,2,3 .
+\\]
+The second difference gives \\(x^2g(x/\\tau-1)^2=0\\).
+For \\(x\\ne\\tau\\) this gives \\(Cg=0\\), including at zero;
+the first difference then gives \\(L=\\eta=0\\).
+At \\(x=\\tau\\) the right side is independent of \\(m\\),
+so \\(L=0\\) and \\(g=\\kappa\\eta\\). Induction gives the actual
+identity \\(Cg=\\tau\\kappa\\eta\\) on every original row, contrary
+to its nonzero true grade-five scalar model. This uses neither
+localization of \\(\\eta\\) nor an assumption about its advance.
 
 All begun common ties are now nondegenerate. The
 same [central cuts](../erk12-eighteen-three-zero-growth-complete/README.md#2-nonzero-numerator-the-same-central-cuts-at-larger-length)
@@ -245,3 +240,79 @@ spill elsewhere must be late. The two-spread
 checks the cut and grade budgets on four stock Lean
 releases. The original graded and physical proof is
 written.
+
+## 5. A physical prefix sees every pure in the aligned genuine-spill case
+
+Assume alignment \\(bA=bY\\), \\(f_5=5,f_6=7\\), and
+\\(\\dim V=6\\) for \\(V=F_5+CF_5\\). In this chart
+\\(W=\\operatorname{Ann}(E_6)=L_5\\) has rank five.
+The literal terminal is living and at clock one.
+Its axis \\(T=\\mathbf e_{19}\\) is genuine \\(E_6\\) with
+scalar model \\(42 b_{19}XD\\) by its origin anchor and
+the five \\(bY P_4(C)\\) moments. In particular the model
+has exact degree six; no normalization of \\(b_{19}\\) is needed.
+
+Use the
+[shared suffix argument](../erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#no-backward-rank-stall-on-a-physical-suffix-in-the-aligned-rank-five-chart).
+It suffices to forbid an exact \\(L_5\\) kernel on a proper suffix
+spanned by \\(T\\) and one clock-local, ordinary-neutral vector
+\\(\\eta\\). Such an \\(\\eta\\) is true \\(F_6\\) by its origin anchor
+and the \\(bP_5\\) moments. If it is outside the invariant core
+\\(U\\), its clock locality puts it outside \\(V\\). With \\(T,\\eta\\)
+vanishing on the preceding physical prefix, the anchored \\(E_6\\)
+restriction has rank \\(13-2=11\\); the localized core contributes
+at most \\(5-r\\) of its local ranks. Thus the prefix has at least
+\\(6+r\\) effective reveals, and §§1–3 exclude it. If
+\\(\\eta\\in U\\), the \\(E_5\\) suffix kernel is exactly its pure line
+because \\(T\\)'s model has degree six. The actual prefix then
+determines every grade-five model with pure rank \\(5-1=4\\),
+contrary to the
+[dense size-six lower bound](../erk-dense-width/README.md).
+
+Consequently backward ranks cannot stall before full suffix rank
+apart from the terminal direction. The protected penultimate score
+gives rank one at \\(L_2\\) on the last two stages; applying no-stall
+successively gives \\(L_3,L_4,L_5\\) ranks two, three, four on the
+last three, four, five stages. Thus \\(E_6\\) on the first fourteen
+stages has rank thirteen, with kernel exactly \\(\\mathbb R T\\).
+
+In fact the first thirteen stages already determine every pure
+in \\(F_6\\). More generally consider a proper original prefix on
+which \\(E_6\\) has rank at least twelve. If a nonzero pure \\(\\eta\\)
+vanishes there, the \\(E_6\\) kernel is exactly the span of \\(T,\\eta\\).
+The preceding dense obstruction again excludes \\(\\eta\\in F_5\\),
+and §§1–3 exclude \\(\\eta\\notin V\\) without a locality premise.
+If \\(\\eta\\in V\\setminus F_5\\), write \\(\\pi\\) for this actual prefix
+projection. Then \\(\\pi V=\\pi F_5\\) is invariant under the prefix
+clock. Also \\(\\pi E_5\\) determines every original grade-five model
+because the kernel of \\(\\pi\\) on \\(E_6\\) is spanned by a degree-six
+model and a pure outside \\(F_5\\).
+
+To see why this invariance is impossible, the invariant room
+\\(\\pi F_5\\) must fail to match the constant on at least five
+distinct nonzero abscissae: otherwise \\(X\\) times the hull of the
+failed labels is a nonzero polynomial of degree at most five
+whose prefix evaluation belongs to \\(\\pi F_5\\).
+Let \\(a_1,a_2,a_3\\) be the first three nonzero failure labels,
+in order of the first physical read making the match impossible.
+For each polynomial \\(q\\in P_2\\), set \\(H=X(X-a_1)(X-a_2)\\)
+and match \\(Hq\\) on all strict predecessors of the third failure
+by a vector \\(u_q\\in\\pi F_5\\). This is possible fibrewise by
+invariance and the zeros of \\(H\\). Choose the corrections linearly
+in \\(q\\); each has an original \\(F_5\\) lift independently, so
+multiplication of an arbitrary pure by \\(q\\) is not needed.
+The actual prefix primitive defect
+\\[
+ A_{\\rm pre}\\bigl(Hq(c_{\\rm pre})-u_q\\bigr)-J(Hq)(c_{\\rm pre})
+\\]
+belongs to \\(\\pi F_6\\). If it is in \\(\\pi F_5\\), strictness and
+the three failures force \\(J(Hq)=0\\) at \\(a_1,a_2,a_3\\).
+With the origin and derivative zeros at \\(0,a_1,a_2\\), this is
+seven zeros counted with multiplicity in degree at most six.
+Hence \\(q=0\\). This gives three new pure directions, impossible
+since \\(\\pi F_5\\) has rank five and \\(\\pi F_6\\) has rank at most seven.
+In particular \\(F_6\\) injects into the first thirteen stages
+since removal of row 14 from the rank-thirteen prefix can lose
+at most one dimension. The \\(E_6\\) kernel can still have an
+additional nonpure direction. This is a written rank restriction,
+not an exclusion of the entire one-spill chart.

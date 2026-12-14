@@ -404,40 +404,47 @@ comparison inequality \\(21x(1-x)\\le n(n+1)(49L/(50t))^2\\).
 Thus the unit orthogonal polynomial of degree \\(n\\) has
 at least \\(2t\\) distinct roots inside the old open interval.
 
-**One rational witness for all nonnegative polynomial densities.**
-For a rational grid interval \\((l,r)\\), select \\(2t\\) such roots
-and let \\(B\\) be the complementary factor of degree \\(n-2t\\).
-For any nonzero real polynomial \\(E\\) nonnegative on \\([0,1]\\)
-and of degree at most \\(q\\), the integral of
-\\(E(X)(X-l)(r-X)B(X)^2\\) is strictly positive. Its degree
-\\(R=2(n-2t)+2+q\\) is at most \\(2n-1\\), so the \\(n\\)-point Gaussian
-rule evaluates it exactly. The orthogonal polynomial has all \\(n\\)
-roots simple and interior: otherwise multiplying it by the
-product over its interior sign-changing roots would give a
-constant-sign product with nonzero integral, against orthogonality.
-Division by the orthogonal polynomial then reduces Gaussian exactness
-to cardinal interpolation; the squared cardinal polynomials show
-that the weights are positive. Only the selected roots contribute.
-Their geometric and quadrature weights are strictly positive;
-\\(E\\) can vanish at at most \\(\\lfloor q/2\\rfloor<2t\\) distinct
-interior points because each such zero has even multiplicity.
-The strict positivity is uniform on the compact set of these
-polynomials with unit coefficient norm. Therefore one rational
-approximation \\(\\widehat B\\), of degree at most \\(n-2t\\), preserves
-strict positivity for all such \\(E\\).
+**A positive rational quadrature on the selected interval.**
+Write \\(d=2t\\), select \\(d\\) roots \\(u_i\\) of the unit orthogonal
+polynomial \\(F_n\\) in the interval, and put
+\\(Z=\\prod_i(X-u_i)\\), \\(B=F_n/Z\\), \\(H=(X-l)(r-X)\\).
+For \\(\\deg P\\le 2d-1\\), dividing \\(P\\) by \\(Z\\) gives a
+remainder of degree \\(<d\\). The discarded term times \\(B^2\\)
+is \\(F_n\\) times a polynomial of degree \\(\\le n-1\\), so it
+integrates to zero. Interpolate the remainder at the \\(u_i\\).
+The resulting quadrature weights for \\(\\int B^2 P\\) are
+\\(\\omega_i=\\int B^2\\ell_i=\\int(B\\ell_i)^2>0\\), by applying
+exactness to the square of each cardinal polynomial \\(\\ell_i\\).
+In particular, since \\(q+2\\le2d-1\\), the form \\(\\int HEB^2\\)
+agrees through degree \\(q\\) with the discrete measure having
+weights \\(\\omega_iH(u_i)>0\\).
 
-Here is why the same witness works over any ordered field. Among
-real unit coefficient vectors for which the rational linear form
-\\(\\int E(X)(X-l)(r-X)\\widehat B(X)^2\\,dX\\) is nonpositive, every
-vector violates \\(E(x)\\ge0\\) somewhere at a rational \\(x\\in[0,1]\\).
-Compactness gives finitely many rational test points excluding
-all these vectors. The resulting rational linear implication
-holds over every ordered field: normalize a nonzero coefficient
-to \\(1\\) or \\(-1\\) by positive scaling, and eliminate variables
-in the resulting finite rational inequalities. Feasibility over
-an ordered field would imply feasibility over the rationals.
-This argument does not assume that positivity on the original
-field's interval extends to its real closure.
+Split each \\(u_i\\) into two nearby nodes \\(u_i\\pm\\varepsilon\\).
+On the \\(2d\\) split nodes, represent this discrete measure through
+degree \\(2d-1\\) by cardinal interpolation. Each split weight tends
+to half the original weight: its cardinal polynomial tends to
+\\(1/2\\) at its own original root and to zero at every other
+original root, where the numerator has two factors of order
+\\(\\varepsilon\\) and the denominator only one. All split weights
+are therefore positive for sufficiently small fixed \\(\\varepsilon\\).
+Now approximate the nodes and the coefficients of \\(B\\) by rationals.
+For degrees \\(0,\\ldots,q\\) use exactly the new rational moments
+\\(\\int X^k H\\widehat B^2\\); approximate the higher moments of the
+original discrete measure by rationals through degree \\(2d-1\\).
+The cardinal weights depend continuously on the distinct nodes
+and the moments, so close enough choices give rational nodes \\(x_j\\)
+in \\((l,r)\\) and strictly positive rational weights \\(\\lambda_j\\)
+with
+\\[
+       \\int_0^1 X^k H(X)\\widehat B(X)^2\\,dX
+           =\\sum_{j=1}^{2d}\\lambda_j x_j^k,\\qquad 0\\le k\\le q .
+\\]
+The identities are rational and extend by linearity to any ordered
+field. A nonzero \\(E\\) of degree at most \\(q\\), nonnegative at these
+rational nodes, is positive at one of them because \\(2d>q\\).
+Thus \\(\\int EH\\widehat B^2>0\\). The paid degree remains
+\\(R=2(n-2t)+2+q\\); no real roots or coefficients are imported into
+the tableau's coefficient field.
 
 The reachability sets count only active clocks in \\((0,1)\\).
 At a selected clock \\(0<c_i<1\\), take \\(E(X)=D(c_i X)\\).

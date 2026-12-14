@@ -474,6 +474,50 @@ The targets from the old first-Beta covector are \(\rho D_1=-1/960\) and \(\rho 
 
 **Both roots work.** At either root, take \(\sigma\) as above and \(\rho=-1/(960D_1)\). The first-Beta row is \(\sigma H+(L_2-L_1H)/\rho\), as in the earlier lift construction. It gives the prescribed reads through size four. Its unary size-five conditions follow from \(L_2\); the remaining size-five conditions are the clock-marked profiles and the fork with two size-two children. They reduce to the three paid discrepancies on \(\mathbf c^{\odot4},C^2\mathbf g,\mathbf g^{\odot2}\). Since \(\mathbf g,C\mathbf g\) are independent, the combined lifts automatically pass the Gram condition. Exact replay in \(\mathbb Q(\sqrt{690})\) checks both sets of 17 first-Beta identities and all 37 rooted conditions for the eight-stage combination, with cleared seventh-order bush defect \(19/12000\). A shorter continuation cannot avoid the two-row characterization: padding it with an unused zero-weight row would give an eight-stage continuation with a zero new weight, which that characterization excludes.
 
+### The same fixed prefix over coefficient rings
+
+Use the [same fixed six-stage head](#a-fixed-head-with-different-rational-and-real-continuation-minima) and (N1)–(N3), with output weights free to change. Here order six means attainment of at least order six.
+
+#### Claim
+
+Write \(S_0=\mathbb Z[1/(2\cdot3\cdot5\cdot7\cdot11)]\) and \(S=S_0[1/(13\cdot23\cdot31\cdot53\cdot59\cdot547)]\). In a nonzero commutative \(S_0\)-algebra, an eight-stage continuation requires that these six extra primes be units and that \(690\) have a square root in the ring itself. These conditions also suffice. Over any nonzero commutative \(S\)-algebra the minimum is therefore eight if the square root exists, nine otherwise. The nine-stage continuation already works over \(S_0[1/(13\cdot53)]\); no general nine-stage claim is made outside that localization.
+
+#### Necessity: derive the polynomial inside the ring
+
+The head basis in (N2) has determinant \(-3^2 5^2 11^2/(2^{19}7^2)\); the old adjoint identity \(L_1=\mathbf b_H^{\mathsf T}\!H=\mathbf b_H^{\mathsf T}(I-C)\) and the exact head identities therefore apply over \(S_0\). In any eight-stage continuation, write \(x,y\) for the two new clocks and \(\beta_7,\beta_8\) for their output weights. The output row after one extension has form \((\gamma,\rho_x,0)\), where \(\rho_x=\beta_8 a_{87}\). At each new stage \(z\), let \(\sigma_z\) take the actual stage values on the six head basis vectors; these are \((1,z,z^2,z^3,G_z,zG_z)\), with \(G_z\) the quadratic stage defect. This definition divides only by the head basis determinant. For any combination through tree order five, write \(\mathbf v\) for its head vector, \(P\) for its polynomial model, and \(\delta_z\) for its actual value minus \(\sigma_z\mathbf v\). The first-Beta conditions on the six basis vectors give \(\gamma=L_1-\rho_x\sigma_x\). Thus (2) gives \(\rho_x\delta_x=\ell_1(P)-L_1\mathbf v\), with no division by \(\rho_x\). For \(\mathbf v=C^2\mathbf g\) it gives \(\rho_x\delta_x=-1/960\), so \(\rho_x,\delta_x,\beta_8,a_{87}\) are units. Padding a shorter continuation by unused rows would give \(\rho_x=0\).
+
+Ordinary conditions give \(\beta_7\delta_x+\beta_8\delta_y=0\). Clock-marked conditions on the basis give the covector identity
+\[
+ \beta_7(x\sigma_x-\sigma_x C)+\beta_8(y\sigma_y-\sigma_y C)=0.
+\]
+Using it for the clock mark of \(C^2\mathbf g\), then using the old adjoint identity, gives \(\beta_7(x-y)\delta_x=-\rho_x\delta_x\). Since this \(\delta_x\) is a unit, \(\beta_7(y-x)=\rho_x\), hence \(\beta_7,y-x\) are units. Taking \(\rho_y=-\beta_8(y-x)\), ordinary cancellation gives \(\rho_y\delta_y=\rho_x\delta_x\) for every combination through order five. This obtains the paid discrepancies at both clocks without a field-rank or second-row pivot argument.
+
+Indeed the head coordinates of \(C^2\mathbf g\) in (N2) are \((0,-1/20,21/80,-1/4,-13/80,9/10)\). Thus at either clock \(t\), with quadratic defect \(G\), its discrepancy before simplifying \(G\) is
+\[
+ (t-\tfrac14)\left((t-\tfrac{13}{20})G+\tfrac14t(t-\tfrac45)\right).
+\]
+Since it is a unit, so is \(t-\tfrac14\). The zero first-Beta discrepancy of \(\mathbf c^{\odot4}\), with the head identity just above (N3), now gives \(G=(-31t+80t^2-50t^3)/7\). The two polynomial identities (N3) apply with the same \(N(t)\), so \(N(t)\) is a unit. Denote the two factors multiplying \(N(t)\) in (N3) by \(l(t)\) and \(r(t)\). The paid targets imply
+\[
+ 4704\left(-\frac{r(t)}{960}-\frac{13\,l(t)}{2688}\right)
+    =-\left(250t^2-400t+91\right)=0.
+\]
+Here \(960=2^6\cdot3\cdot5\), \(2688=2^7\cdot3\cdot7\), and \(4704=2^5\cdot3\cdot7^2\); we never divide by \(13\). In particular for \(Q(T)=250T^2-400T+91\),
+\((50t-40)^2-690=10Q(t)\). The square-root identity holds in the ring, not just in its residue fields.
+
+Since \(y-x\) is a unit, \(Q(x)=Q(y)=0\) gives \(x+y=8/5\) and \(Q(T)=250(T-x)(T-y)\). Hence \(50x-40=25(x-y)\) is a unit, so \(690=2\cdot3\cdot5\cdot23\) forces \(23\) to be a unit. The unit factors \(N(t)\) and \(t-\tfrac14\) imply that \(Q(a)\) is a unit at each old clock \(a\). For the reduced fractions \(a=u/v=0,1/4,1/2,3/4,1\), the values \(v^2Q(a)\) are respectively \(7\cdot13,2\cdot53,-2\cdot3\cdot31,-2\cdot547,-59\). This forces the five other added primes to be units. For instance \(\mathbb F_{23}\) has the square root zero, but cannot have an eight-stage continuation. No inference from vanishing in maximal-ideal quotients is used.
+
+#### Sufficiency: specialize the existing exact tableaux
+
+The nine-stage recipe (N1)–(N2) solves against the same unit determinant, then divides by the terminal weight \(7/90\). Its weights and donor entries add just \(13,53\) to the denominator support of \(S_0\); specifically \(349440=2^8\cdot3\cdot5\cdot7\cdot13\) and \(262080=2^6\cdot3^2\cdot5\cdot7\cdot13\). The literal rational tableau and its 37 order identities already lie in \(S_0[1/(13\cdot53)]\).
+
+For eight stages work first in \(U=S[s]/(s^2-690)\). The clocks \(x=(40-s)/50,\ y=(40+s)/50\) satisfy \(Q(x)=Q(y)=0\); \(y-x=s/25\) is a unit. For each old clock \(a\), the unit \(Q(a)/250=(x-a)(y-a)\) makes both differences units. Hence \(D_1(t)=-(50/7)(t-1/4)N(t)\) and \(\rho_t=-1/(960D_1(t))\) are units at \(t=x,y\). The existing construction then solves against the paid head basis, divides by \(\rho_t\), uses \(y-x\) to assign new weights, and divides by \(\beta_8=-\rho_y/(y-x)\) to get the causal tap; all these divisions stay in \(U\). The monic quotient has \(S\)-basis \(1,s\) and injects into \(\mathbb Q(\sqrt{690})\). Thus the existing exact 37 rooted identities for those entries are identities in \(U\) and specialize at any chosen square root in \(R\). This argument does not transfer the field-only Gram-rank inference and does not require \(R\) reduced. The nine-stage and eight-stage checks here are exact algebraic certificates, not Lean proofs.
+
+#### Local contrast and independent checks
+
+Over \(\mathbb Z_{(29)}\subset\mathbb Q\), there is no root (the prime \(23\) has odd valuation in \(690\)), so the minimum is nine. But \(690\equiv9^2\bmod29\) and \(2\cdot9\) is a unit there. Starting at \(9\), the elementary lifting step chooses the unique digit \(j\bmod29\) making \((s+29^n j)^2=690\bmod29^{n+1}\). This gives a root over every \(\mathbb Z/29^n\mathbb Z\) and the inverse limit \(\mathbb Z_{29}\), so the minimum in all those rings is eight. In particular, existence in the residue fields is not enough to infer existence in the original ring. For a good prime \(\ell\) and \(\mathbb F_{\ell^d}\), the criterion is that \(690\) be square mod \(\ell\) or \(d\) be even.
+
+Audit: independent exact arithmetic used cofactor inverse, symbolic polynomial coefficients for (N3), and rooted shapes built by all leaf additions, not the canonical verifier’s multiset generator. It checked the 17 old conditions and eight decoder reads, 17 first-Beta conditions at each root and all 37 eight-stage conditions in pair arithmetic with \(s^2=690\), and 37 nine-stage rational conditions. Reducing the resulting eight-stage coefficients mod \(29^n\), \(1\le n\le4\), with respective roots \(9,183,18685,701577\), passed all 37 each; the ninth-stage construction passed all 37 mod \(17\), where \(690\) has no square root. At \(29\), the new rows and output matched the earlier independent residue check exactly. The literal eight-stage denominator support is the full guarded list; the literal nine-stage support is \(\{2,3,5,7,11,13,53\}\). The old verifier SHA-256 is fe288790439afbf7033f6f3e34929cdf289b435f38bbef66724b29f7a3513cd7; no change or duplicate fixture is needed.
+
 ### A quadratic bound for regular lift clocks
 
 For a full-\(E_3\), alias-free six-stage head with \(\mathbf g,C\mathbf g\) independent, the regular first-Beta lift clocks satisfy **one polynomial of degree at most two**. The polynomial can be zero, and the statement does not bound the number of clocks on a singular determinant chart. No precision-five hypothesis on the old clock quadrature is needed.

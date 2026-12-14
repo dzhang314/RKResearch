@@ -1,81 +1,123 @@
-# Order raising from the seven-stage ERK6 seed: an exact suffix obstruction
+# Order raising from a seven-stage explicit order-six prefix
 
-The fixed prefix in this note is the seven-stage endpoint-duplicate
-tableau of the exact ERK6 minimum witness. The statement is about
-extensions preserving its literal strict rows, not about arbitrary
-ERK tableaux. Weights at the prefix stages may be changed.
-All arguments are algebraic over a nonzero commutative unital ring
-with $p!$ a unit; we use the literal cleared rooted equations.
-In particular no field positivity is assumed.
+**Theorem.** Fix the strict rows of any seven-stage explicit tableau
+admitting an output of order six. An extension to order \(p\) needs
+at least three new stages for \(p=7\), four for \(p=8\), and
+\(p-3\) for \(p\ge9\). The new output can change every old weight.
+These are fixed-prefix lower bounds, not attainability statements.
 
-## A parallel tail cannot raise the order
+Both the hypothesis and conclusion can use just the order conditions
+for time-dependent linear equations (word order). The bounds hold
+over every nonzero commutative unital ring. The central step is to
+find a combination of word profiles that is zero on the prefix, but
+whose descendants have nonzero prescribed output on the extension.
+This forces a chain among the appended stages.
 
-For a fixed prefix, write the suffix-by-suffix strict block as
-$D$. If $D^k=0$, a context of $k$ successive unary root
-grafts reads only a row functional on the child column restricted
-to the prefix: the suffix columns of $A^k$ vanish. Thus any
-two extensions with this property and order through $p_0$
-have identical readouts for every such unary context if the
-prefix child columns through order $p_0-k$ span the prefix.
-Agreement on that spanning set is exactly the set of already
-paid unary equations.
+## The same obstruction polynomial for every prefix
 
-In fact the first six rows of the seed suffice to block a single
-parallel layer ($D=0$). Their five clock labels are
-$0,1/3,1/2,2/3,1$, with unit pairwise differences.
-The bush columns $1,\mathbf c,\ldots,\mathbf c^4$ span the
-clock-constant columns on those rows. The defect
-$-18(A\mathbf c-\mathbf c^2/2)$ is the coordinate vector
-$\mathbf e_2$ there, distinguishing the repeated $1/3$
-clock. The six columns thus span by child order five.
-The seventh row of the known order-six tableau is itself a
-parallel extension of those six. Consequently any number of
-new rows in one parallel layer that respect order six leave
-the seed's entire unary readout fixed, including the first
-unpaid tall-seven defect $-10/3$. Neither new clocks nor
-changes to the earlier weights avoid this obstruction.
+Work first over a field with \(p!\ne0\). Let \(H\) be the seven-stage
+prefix and \(\mathbf b^{\mathsf T}\) an output row of word order at least six for it.
+Define
+\begin{equation}
+ \mathbf c\coloneqq H\mathbf1,\qquad C\coloneqq\operatorname{diag}(\mathbf c).
+\end{equation}
+A through-grade-\(j\) pair \((\mathbf v,P)\) is a linear combination of
+the prefix profiles and their polynomial models for word trees of
+size at most \(j+1\). Start with \((\mathbf1,1)\). Extension gives
+\((H\mathbf v,JP)\), where \((JP)(X)=\int_0^X P(t)\,dt\); rooted sum
+with \([\bullet]\) gives \((C\mathbf v,XP)\). Both operations
+increase grade by one. The output identity is
+\(\mathbf b^{\mathsf T}\mathbf v=\int_0^1P(X)\,dX\) through grade five.
+All integrals here mean formal polynomial integration.
 
-## A prefix relation with a prescribed nonzero suffix response
+**Locate the terminal coordinate in the grade-three space.**
+The goal is to represent \(\mathbf e_7\) by word profiles of grade at
+most three. Denote by \(E_j\) the space of first components of
+through-grade-\(j\) pairs, and by \(F_3\) the subspace paired with zero. A pair \((0,P)\) through grade three has
+\(P(0)=0\), since the first row is zero, and
+\(\int_0^1 X^jP(X)\,dX=0\) for \(j=0,1,2\), by clock marking.
+On \(X,X^2,X^3\) the moment matrix has determinant \(1/43200\).
+Thus the model is well defined on \(E_3\), and maps it onto the
+four-dimensional cubic polynomial space by the pure clock powers.
+Consequently \(\dim E_3=4+\dim F_3\).
 
-In an arbitrary proposed extension set
-$$
- \begin{split}
- \mathbf c&\coloneqq A\mathbf1,\quad
- C\coloneqq\operatorname{diag}(\mathbf c),\quad
- \mathbf g\coloneqq\mathbf c\odot(\mathbf1-\mathbf c),\\
- \mathbf y&\coloneqq-18(A\mathbf c-\mathbf c^2/2),\qquad
- \mathbf x\coloneqq A\mathbf y,\\
- \mathbf r&\coloneqq(C-I)\mathbf x-(2/9)\mathbf y
-                         -9\mathbf g+45\mathbf g^2 .
- \end{split}
-$$
-Here coordinate powers and products are componentwise. On the
-prefix, $\mathbf y=\mathbf e_2$ and
-$\mathbf x=(0,0,2/3,1/3,-9,9/8,81)$. Direct evaluation of the
-five clock labels gives
-$$
- (C-I)\mathbf x-(2/9)\mathbf e_2=9\mathbf g-45\mathbf g^2
-                  \qquad\text{on the prefix}.
-$$
-For example the values at $1/3,2/3$ are $-2/9$ and at $1/2$
-are $-9/16$; the exceptional physical row $2$ is corrected by
-$-(2/9)\mathbf e_2$. Hence $\mathbf r$ is zero on all
-seven prefix stages.
+We use a triangular observation for both columns and rows. For a
+diagonal \(T\), the diagonal reciprocal \(T^\dagger\) (zero at its
+zeros) is a polynomial in \(T\), by interpolation on its distinct
+entries. A subspace invariant under \(T\) is therefore invariant under
+\(T^\dagger\). Strict triangularity makes both \(T^\dagger H\) and
+\(HT^\dagger\) nilpotent.
 
-The stage polynomial of a formal tree column is
-$(|t|/t!)X^{|t|-1}$. Unary graft integrates from zero and adding
-a leaf at the root multiplies by $X$. The formal polynomials
-of $\mathbf y,\mathbf x,C\mathbf x$ are zero. The formal
-polynomial of $\mathbf r$, which uses trees of order at most
-five, is
-$$
- P(X)\coloneqq45[X(1-X)]^2-9X(1-X).
-$$
+\begin{equation}
+ \mathbf g\coloneqq H\mathbf c-\mathbf c^{\odot2}/2.
+\end{equation}
+The first nonzero clock exists because
+\(\mathbf b^{\mathsf T}\mathbf c=1/2\), and there \(g_i=-c_i^2/2\ne0\). The columns
+\(\mathbf g,C\mathbf g,H\mathbf g\) belong to \(F_3\). If their span were the line
+\(\operatorname{span}\{\mathbf g\}\), then that line would be invariant under
+\(C,H\). Multiplying \(2H\mathbf c-C\mathbf c=2\mathbf g\) by \(C^\dagger\) gives
+\(\mathbf c\equiv2C^\dagger H\mathbf c\pmod{\operatorname{span}\{\mathbf g\}}\), since
+\(C^\dagger C\mathbf c=\mathbf c\). Iteration gives \(\mathbf c\in\operatorname{span}\{\mathbf g\}\), impossible since
+\(\mathbf b^{\mathsf T}\mathbf g=0\) and \(\mathbf b^{\mathsf T}\mathbf c=1/2\). Hence \(\dim F_3\ge2\) and
+\(\dim E_3\ge6\).
+
+For rows, set
+\begin{equation}
+ \mathbf h^{\mathsf T}\coloneqq\mathbf b^{\mathsf T}\!H-\mathbf b^{\mathsf T}\!(I-C),
+ \qquad
+ \mathbf k^{\mathsf T}\coloneqq 2\mathbf b^{\mathsf T}\!(I-C)H-\mathbf b^{\mathsf T}\!(I-C)^2,
+ \qquad
+ W\coloneqq\operatorname{span}\{\mathbf h^{\mathsf T},\mathbf h^{\mathsf T}\!H,
+   \mathbf h^{\mathsf T}\!(I-C),\mathbf k^{\mathsf T}\}.
+\end{equation}
+The identity \(\int_0^1 JP=\int_0^1(1-X)P\) shows that \(\mathbf h^{\mathsf T}\)
+annihilates \(E_4\), hence \(\mathbf h^{\mathsf T},\mathbf h^{\mathsf T}\!H,\mathbf h^{\mathsf T}(I-C)\) annihilate \(E_3\). The
+identity \(2\int_0^1(1-X)JP=\int_0^1(1-X)^2P\) shows the same
+for \(\mathbf k^{\mathsf T}\). These identities use at most grade five. Therefore
+\(\dim W\le1\).
+
+If \(\mathbf h^{\mathsf T}\ne0\), then \(W=\langle \mathbf h^{\mathsf T}\rangle\) is invariant under
+right multiplication by \(H,(I-C)\), since it contains \(\mathbf h^{\mathsf T}\!H,\mathbf h^{\mathsf T}(I-C)\).
+If \(\mathbf h^{\mathsf T}=\mathbf k^{\mathsf T}=0\), then \(W=0\) has the same invariance. In either
+case \(\mathbf k^{\mathsf T}(I-C)^\dagger\in W\), and \((I-C)^2(I-C)^\dagger=(I-C)\) gives
+\[
+                  \mathbf b^{\mathsf T}\!(I-C)\equiv 2(\mathbf b^{\mathsf T}\!(I-C))H(I-C)^\dagger\pmod W .
+\]
+Right multiplication by \(H(I-C)^\dagger\) preserves \(W\), so iteration
+gives \(\mathbf b^{\mathsf T}\!(I-C)\in W\), contradicting \(\mathbf b^{\mathsf T}\!(I-C)\mathbf1=1/2\). Hence
+\(\mathbf h^{\mathsf T}=0\) and \(\mathbf k^{\mathsf T}\ne0\). In particular \(E_3=\ker \mathbf k^{\mathsf T}\) has dimension
+six. The same reasoning rules out any width at most six: then the
+annihilator of \(E_3\) would be zero. Thus \(b_7\ne0\), since a
+zero final weight would allow deletion of the last row by strictness.
+
+**Find a combination that disappears on the prefix.**
+The last entry of \(\mathbf b^{\mathsf T}\!H=\mathbf b^{\mathsf T}\!(I-C)\) gives
+\(c_7=1\), hence \(k_7=0\) and \(\mathbf e_7\in E_3\). Its model \(U\)
+has \(U(0)=0\) and \(\int_0^1 X^jU(X)\,dX=b_7\) for \(j=0,1,2\).
+The same invertible moment matrix gives
+\[
+                   U(X)=12b_7X(5X^2-5X+1).
+\]
+Clock marking this pair and subtracting the original gives the pair
+\((0,(X-1)U)\) through grade four. Multiply by \(9/(12b_7)\)
+to get the model polynomial used below.
+
+Use this normalized combination of word profiles on the extended
+tableau. Its first seven coordinates are zero because restricting to
+a prefix commutes with applying the matrix and multiplying by the
+clock. Its formal polynomial, independent of the tableau, is
+\begin{equation}
+ P(X)\coloneqq 45[X(1-X)]^2-9X(1-X).
+\end{equation}
+
+## The prescribed suffix response
+
 Let $\mathcal I f\coloneqq\int_0^Xf$, let
 $\mathcal C f\coloneqq Xf$, and let
 $\ell(f)\coloneqq\int_0^1f$. These are polynomial coefficient
-operations with the paid divisors. Both $A$ and $C$ preserve
-the vectors zero on the prefix; on that subspace their suffix
+operations with the paid divisors. Write $A$ for the extended matrix
+and $D$ for its submatrix on the appended stages. Both $A$ and its
+diagonal clock matrix preserve vectors zero on the prefix; on that subspace their suffix
 actions are $D$ and $C_s$. Write $\mathbf b_s,\mathbf r_s$
 for the suffix data. Every word $w$ of length at most
 $L\coloneqq p-5$ must therefore satisfy
@@ -102,8 +144,7 @@ last suffix weight are then units.
 Suppose the suffix has the economical width $L+1$.
 Use indices $0,\ldots,L$ for suffix coordinates. The Krylov
 matrix $K=(\mathbf r_s,D\mathbf r_s,\ldots,D^L\mathbf r_s)$
-is lower triangular with unit diagonal entries in the sense
-that each diagonal entry is a unit. Let $J$ be the strict
+is lower triangular with invertible diagonal entries. Let $J$ be the strict
 shift $J\mathbf e_j=\mathbf e_{j+1}$ when $j<L$, and zero
 on the last basis vector. Then $D K=K J$;
 $T\coloneqq K^{-1}C_s K$ is lower triangular with diagonal
@@ -151,15 +192,13 @@ Notice that the tested entry is at least two below the
 diagonal. This is the coupling that a scalar clock recurrence
 alone does not account for.
 
-For the seed response, when $L\ge4$,
+For the common response, when $L\ge4$,
 $$
  \alpha=\frac{(L-2)(L+5)}{L+1},\qquad
  \beta=-\alpha\left(1+\frac{12}{L(L+1)}\right).
 $$
 The economical suffix is impossible for every $p\ge9$.
-It suffices to prove this over a residue field since the
-tableau, order, and the unit top moment specialize. There
-$\alpha$ is a unit; if $\beta=0$, (6) at $a=0,1$
+Here $\alpha$ is a unit; if $\beta=0$, (6) at $a=0,1$
 forces $\xi_L=\xi_{L-1}=1$, contradicting (3) and
 $T_{L,L-1}=-1$. If $\beta\ne0$, the distance-two
 entry in (5) has a single zero as a function of its clock.
@@ -180,12 +219,76 @@ respectively $10,11,13$, and for all $p\ge9$ this gives
 $s\ge p+4$ in this architecture. These are not lower bounds
 for methods that change the seven original strict rows.
 
+For a nonzero commutative unital ring, the tall word of order \(p\) makes
+\(p!\) a unit. Reduce both tableaux modulo any maximal ideal. The
+field argument proves the same stage bounds, and \(D^{p-5}\ne0\)
+lifts because its residue is nonzero. This proof does not use
+nonlinear tree conditions and has not yet been formalized in Lean.
+
+## A single parallel layer after the six-row head of the literal seed
+
+For the [literal seven-stage seed](README.md), an even shorter prefix
+is useful when the suffix is a single parallel layer. For a fixed prefix, write the suffix-by-suffix strict block as
+$D$. If $D^k=0$, a context of $k$ successive unary root
+grafts reads only a row functional on the child column restricted
+to the prefix: the suffix columns of $A^k$ vanish. Thus any
+two extensions with this property and order through $p_0$
+have identical readouts for every such unary context if the
+prefix child columns through order $p_0-k$ span the prefix.
+Agreement on that spanning set is exactly the set of already
+paid unary equations.
+
+In fact the first six rows of the seed suffice to block a single
+parallel layer ($D=0$). Their five clock labels are
+$0,1/3,1/2,2/3,1$, with unit pairwise differences.
+The bush columns $1,\mathbf c,\ldots,\mathbf c^4$ span the
+clock-constant columns on those rows. The defect
+$-18(A\mathbf c-\mathbf c^2/2)$ is the coordinate vector
+$\mathbf e_2$ there, distinguishing the repeated $1/3$
+clock. The six columns thus span by child order five.
+The seventh row of the known order-six tableau is itself a
+parallel extension of those six. Consequently any number of
+new rows in one parallel layer that respect order six leave
+the seed's entire unary readout fixed, including the first
+unpaid tall-seven defect $-10/3$. Neither new clocks nor
+changes to the earlier weights avoid this obstruction.
+
 ## Productive replacement: sequential successor controls
 
-For a general, not necessarily economical suffix, write
+For the literal seed and a general, not necessarily economical suffix, write
 $$
                  A=\begin{pmatrix}A_0&0\\ B&D\end{pmatrix}.
 $$
+The following concrete realization of the common relation is useful for
+constructing extensions.
+
+In an arbitrary proposed extension set
+$$
+ \begin{split}
+ \mathbf c&\coloneqq A\mathbf1,\quad
+ C\coloneqq\operatorname{diag}(\mathbf c),\quad
+ \mathbf g\coloneqq\mathbf c\odot(\mathbf1-\mathbf c),\\
+ \mathbf y&\coloneqq-18(A\mathbf c-\mathbf c^2/2),\qquad
+ \mathbf x\coloneqq A\mathbf y,\\
+ \mathbf r&\coloneqq(C-I)\mathbf x-(2/9)\mathbf y
+                         -9\mathbf g+45\mathbf g^2 .
+ \end{split}
+$$
+Here coordinate powers and products are componentwise. On the
+prefix, $\mathbf y=\mathbf e_2$ and
+$\mathbf x=(0,0,2/3,1/3,-9,9/8,81)$. Direct evaluation of the
+five clock labels gives
+$$
+ (C-I)\mathbf x-(2/9)\mathbf e_2=9\mathbf g-45\mathbf g^2
+                  \qquad\text{on the prefix}.
+$$
+For example the values at $1/3,2/3$ are $-2/9$ and at $1/2$
+are $-9/16$; the exceptional physical row $2$ is corrected by
+$-(2/9)\mathbf e_2$. Hence $\mathbf r$ is zero on all
+seven prefix stages.
+
+The formal polynomial of this literal relation is the same \(P\) as above.
+
 The seven prefix columns
 $$
     \mathbf1,\ \mathbf c,\ \mathbf c^2,\ \mathbf c^3,\

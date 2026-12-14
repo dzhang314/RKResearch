@@ -1,0 +1,87 @@
+{
+  "arm_and_orbital_receipts_sha256": {
+    "ORBITAL-EVAL-REPLAY.json": "058e9957318df638235b551df8a9c646be084b2d1a9c543727bd3a00566abcfd",
+    "PRIMITIVE-ARMS-SOURCES.sha256": "fefedb41bfe9d2f8322de62fb47306675b9b23715cab9dcfe786c179869aac75"
+  },
+  "authored_source_sha256": {
+    "export-primitive-c.py": "d600685ff5d574f72af704511451037a591da298a8287eb630d2fe15e9c4072f",
+    "src/AuditSDIRK8PrimitiveCCircuit.lean": "22978b2ba3bcfc49fb20e3ea729486c6b311c60b89b25888f5f1f4c540a34c3d",
+    "src/AuditSDIRK8PrimitiveCReadout.lean": "d62ec5d614de9564372f51e8a8924adc25b1ea5ebc082b8ffcafdf0e062f6bcf",
+    "src/CArmComplete.lean": "c54a8da62475b8644966b421aed7e4a60eb28ff3a1a917351e528cb24449beea"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "base": "cffeb2a1964f22c77323e01f83532b47523b36f9",
+  "compile_and_kernel_order": [
+    "RKCert.ReviewedNative.SDIRK8PrimitiveCData",
+    "AuditSDIRK8PrimitiveCCircuit",
+    "CArmGateCross",
+    "CArmGateA",
+    "CArmGateM",
+    "CArmGateLo",
+    "CArmGateMix",
+    "CArmGateHi",
+    "CArmGateSum",
+    "AuditSDIRK8PrimitiveCReadout",
+    "CArmComplete"
+  ],
+  "declaration": "RKResearch.Certified.SDIRK8ACWordWitness.PrimitiveC.eval_grouped_C_checked",
+  "generated_source_sha256": {
+    "src/CArmGateA.lean": "22b539e20c6cfa47b6b5fb07b246efb5c298b24291ac8bd53ff0e57592d5427b",
+    "src/CArmGateCross.lean": "9b05b88e61b201c056809e7648836ea676fb04197aeff19852eb51fa326fc9a5",
+    "src/CArmGateHi.lean": "a95adedcf4e83e599e1ec1f308863253b2892adfc0ffa5ce354e98a474f6aad4",
+    "src/CArmGateLo.lean": "397cdbf6fefb0de38bbb8b7e692f9eb2939993bbb83865813dc31fe0d4d0d62a",
+    "src/CArmGateM.lean": "bc61bf2feb22f12182ff9738bc2bc0a0d8e6ae92418d40e60b88b7c442b2db38",
+    "src/CArmGateMix.lean": "2e0774c66fc19b4aaf43d22f409a5e61569a4be1bfd59c689c5356b7ec139c09",
+    "src/CArmGateSum.lean": "be923262f917624396317d673ef2bae688b41c8a06b133bde644ca1f5581d79b",
+    "src/RKCert/ReviewedNative/SDIRK8PrimitiveCData.lean": "2f48f537a4fd9b7a904c748b5460d2feb467134636b4c923ecedb4fc2730f8f3"
+  },
+  "not_checked": [
+    "selected real root",
+    "nonvanishing",
+    "stored reciprocal",
+    "tableau order",
+    "Lean 4.37 RC"
+  ],
+  "pins": {
+    "4.34.1": {
+      "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "produced_oleans_sha256": {
+        "AuditSDIRK8PrimitiveCCircuit": "b3ea6ed6cf5184fddc292ae0248eb4703208b85ca801665d3c9d8ca08fd0f772",
+        "AuditSDIRK8PrimitiveCReadout": "a511b215996bf2f1b5507ae3a0fecd35e557a9e46aa9aa1c86aec4cdd095d8cd",
+        "CArmComplete": "324d060b8ab23811aebe91ffc0d73871a37f24fc73f4479cce79d928805ebb4d",
+        "CArmGateA": "801c2bab31373f02dafc1f6461b13d96b049bf9be662a9cb847ffe491f97d933",
+        "CArmGateCross": "badc1b5c89298d25aef21fe6a417926f3e857b11702dccc4b98d58be6e770b3f",
+        "CArmGateHi": "5a1145ea903e6f52de4d83d3046689410b2206be464e78320a6f40c79c021e30",
+        "CArmGateLo": "fc1fef3cff6acfff3cfc431ee467befe4a2f5be388f1b125ab85f50901c9c0d1",
+        "CArmGateM": "4e3049e2309fdf382dd535c06617ecba6e0ecb5d6f7f3751c5da40f1e91ba7cc",
+        "CArmGateMix": "bbb9d46fa5cb99931da337da92cb5836c9859ff5613d65ade2766e9036e29160",
+        "CArmGateSum": "c0132e76bea2b2d8477efa47fc234a10faae996a56a1ef192f75ac2005ad11e3",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveCData": "21c6661135d022d1dca066cb34f3f3e86d0dec7e42ac43ff0860e16755ba8ed3"
+      },
+      "typed_output_sha256": "29e93d9d6ebe1b8e04a7174a3ef1ecbb853d4e0b2eef2618f0791ff18b0356c5"
+    },
+    "4.36.0": {
+      "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "produced_oleans_sha256": {
+        "AuditSDIRK8PrimitiveCCircuit": "783bc4477d28daab48a0370a78223bb526c016d1dbd48eedc99de1da43e07a72",
+        "AuditSDIRK8PrimitiveCReadout": "6b35fcdc28e501444ca13ed2ce91dbcb2a4ccd6c54522fdb75b3b90befd96e2a",
+        "CArmComplete": "4c47976bbabab4a80c6c56c8ca08402bda2f3c89bfb110ee18ef1d329b29d4c6",
+        "CArmGateA": "db66ad02e579e79c6ff5ce572fe76f763b05409f538d8d85ff1f54f9be9735b7",
+        "CArmGateCross": "d5848fe2c3dbe9fd88ed6d7d71d3a5c01e02d9d9bf556eaf67ed338ed5d3fc73",
+        "CArmGateHi": "a34cd0d96a0798b173550d1c7417a186e6ca3a9fbf67ffa2750707c650352092",
+        "CArmGateLo": "d059b62b5477dcd4f9b7a06c9fcbaf48e24a9203296b52060fcadb593a6c5d8d",
+        "CArmGateM": "8a9abea1eede45ecc1db5193fd8d073401e945500756e7b9fa77485e723a8e01",
+        "CArmGateMix": "6c590cfde26077bf1fd9a84abcaca41936e094e653b6e8628e3e2ffd3a23f1e7",
+        "CArmGateSum": "5a7217145329aa1a6b9f6fb119ed268273b77d4ec3d6c24e34f1d2f0bdb51375",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveCData": "e12beaec6b05c2dc6aaf111107e025b1d9fd668579d56a60e858ac5f8f2bb656"
+      },
+      "typed_output_sha256": "29e93d9d6ebe1b8e04a7174a3ef1ecbb853d4e0b2eef2618f0791ff18b0356c5"
+    }
+  }
+}

@@ -181,8 +181,11 @@ actual tableau by retaining independent stage coordinates, not just
 merging duplicates. The same argument identifies when quadratic tests
 already determine the whole rooted series: for a pair with invertible
 stage matrices, or for two explicit tableaux with every entry of the
-first subdiagonal nonzero. This concerns agreement at all orders,
-not order conditions through any fixed grade.
+first subdiagonal nonzero. Over rings with unit first subdiagonals,
+the same argument gives a sharp cutoff: for widths \(m\ge n\),
+quadratic tree weights through \(\max(m,2n-1)\) determine equality
+of the full series. This is a comparison of two tableaux, not an
+order certificate for a single tableau.
 
 ### Counting forward and backward in the same tableau
 

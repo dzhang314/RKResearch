@@ -52,7 +52,7 @@ There are two different concrete six-stage applications, both giving **at least 
                                   +19\mathbf c^{\odot2}-5\mathbf c.
   \]
   Its model is \(-20R(X)\), not zero. Independently, \(E_3\) is full: the columns \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf d,\mathbf e)\) have determinant \(-25/31104\), a unit in the same coefficient ring. Thus even the simple span test rules out a parallel suffix (the unpaid tall-six difference is \(1/960-1/720=-1/2880\)); the prefix-null test additionally rules out a two-stage sequential suffix.
-* For **every** [six-stage completion of the classical RK4 prefix](README.md), its relation \(\mathbf e-\mathbf d/2+P(\mathbf c)/2=0\), with \(P(X)=X(X-\tfrac12)(X-1)\), has model \(R(X)\). Over a field \(E_3\) has rank exactly five: the published relations express it using the four pure powers through degree three and the single defect supported on the two unequal traces at clock \(1/2\). Thus the head-span test alone does not force a row, whereas (1) still proves the same sequential lower bound. No minimizer preserving either exact six-stage prefix at order six is claimed.
+* For **every** [six-stage completion of the classical RK4 prefix](README.md), its relation \(\mathbf e-\mathbf d/2+P(\mathbf c)/2=0\), with \(P(X)=X(X-\tfrac12)(X-1)\), has model \(R(X)\). Over a field \(E_3\) has rank exactly five: the published relations express it using the four pure powers through degree three and the single defect supported on the two unequal traces at clock \(1/2\). Thus the head-span test alone does not force a row, whereas (1) still proves the same sequential lower bound. The [exact endpoint construction](#breaking-the-polynomial-ambiguity-with-one-exact-endpoint) below attains the lower bound over the reals for both prefixes.
 
 The [short rational replay](verify-minimal-prefix-beta.py) checks the new HNW determinant and null identity, and checks the Beta sign and rank-incomplete classical example without a floating approximation.
 
@@ -880,3 +880,33 @@ For completeness, **two physical rows** would have to use two distinct fresh clo
 ### Consolidated rational bound
 
 Every rational six-stage explicit order-five head with full alias-free \(E_3\) has a rational continuation of order at least six in at most nine total stages. In the independent-\(C\mathbf g\) branch there are four, five, or six distinct clocks, covered by the constructions above and the prior precision-five cases. In the proportional branch \(C\mathbf g=a\mathbf g\), some nonzero clock has zero defect: otherwise all clocks lie in \(\{0,1,a\}\), already ruled out. The clean-support criterion applies. The head rows are retained throughout; the output weights may change. No assertion is made here for heads with a polynomial-model alias or with smaller \(E_3\).
+
+### Breaking the polynomial ambiguity with one exact endpoint
+
+Every rational \(s\)-stage explicit order-five head has an explicit continuation of exact order six in **\(s+3\) stages over \(\mathbb Q(\sqrt5)\)** and **\(s+4\) stages over \(\mathbb Q\)**. The old stage rows remain fixed, and their output weights may be replaced. In particular every rational six-stage head reaches nine stages over the reals, even when its weight vectors through order four have a polynomial-model alias. The rational bound is ten in that case; the construction does not establish a rational nine-stage continuation for an aliased head.
+
+For each rooted tree \(t\), use the polynomial model \(P_t(X)=|t|X^{|t|-1}/t!\). For a relation through tree order four with zero head vector, its model polynomial \(P\) satisfies \(P(0)=0,\ \ell_0(P)=\ell_0(XP)=0\), by the first stage and the paid output and clock-marked conditions. Thus \(P\) is a multiple of
+\[
+ R(X)\coloneqq \tfrac56 X^3-X^2+\tfrac14X .
+\]
+Append first an endpoint stage with incoming row \(\mathbf b_H^{\mathsf T}\), where \(\mathbf b_H\) is the original order-five output. Its clock is \(1\), and its actual profile for each tree through order six equals \(P_t(1)\): every child has order at most five, so its primitive is supplied by the original output. An actual zero relation in the enlarged head through order four must consequently satisfy \(P(1)=0\). Since \(R(1)=1/12\), the enlarged head has no model alias. It therefore admits a linear decoder from its order-four weight-vector span to the polynomials, extended to the whole ambient stage space.
+
+Now reuse the old origin and this new endpoint in a quadrature rule exact through degree five. Append just its other nodes, placing one interior node \(z\) last. For each earlier interior row, use only taps into the enlarged head: apply \(P\mapsto\int_0^{c_i}P(X)\,dX\) to the decoded model. These rows give the exact stage profiles through tree order five, because every child has order at most four. Denote the assembled quadrature output by \(\boldsymbol\beta\). Set the last row by
+\[
+ \beta_{\rm end}\,\mathbf a_{\rm end}^{\mathsf T}
+ \coloneqq \boldsymbol\beta^{\mathsf T}(zI-C)+(1-z)\mathbf b_H^{\mathsf T}
+         -\sum_{i<{\rm end}}\beta_i\mathbf a_i^{\mathsf T},
+ \tag{A1}
+\]
+with the old output padded by zeros and with the proposed clock \(z\) in \(C\). Its last coefficient vanishes, so this row is explicit.
+
+To check the last stage, take a child tree of order at most four with model \(P\). Its contribution at the last coordinate on the right of the adjoint in (A1) is zero. The tested adjoint value is
+\[
+ \sum_i\beta_i(z-c_i)P(c_i)+(1-z)\int_0^1P(X)\,dX
+   =\int_0^1(1-X)P(X)\,dX.
+\]
+Every earlier supported row, including the appended endpoint, gives its exact primitive. The quadrature sum of all exact primitives is also \(\int_0^1(1-X)P(X)\,dX\). Subtracting the earlier rows proves that the last row gives \(\int_0^zP(X)\,dX\), in particular clock \(z\) when \(P=1\). Thus all supported stages have exact profiles through order five. Quadrature pays the leaf and all branching trees through order six. For a unary tree, (A1) pays the same integral against \(1-X\) of its child model even through order five, using the original order-five output in the term \((1-z)\mathbf b_H^{\mathsf T}\).
+
+The four-node Lobatto rule uses \(0,(1-1/\sqrt5)/2,(1+1/\sqrt5)/2,1\) with weights \((1,5,5,1)/12\). After the endpoint, it appends only two interior rows. The rational rule uses \(0,1/5,1/2,4/5,1\) with weights \((1/16,125/432,8/27,125/432,1/16)\), so it appends three interior rows after the endpoint. Both have precision five; their cleared seventh-order bush defects are \(1/300\) and \(1/1000\), making the resulting order exactly six.
+
+An independent exact replay reused the [two existing aliased heads](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) and the earlier Lobatto evaluator. For the portable Hairer–Nørsett–Wanner head and the classical RK4 completion, respectively, the old numeric/joint ranks through order four are \(6/7\) and \(5/6\); after the endpoint the numeric ranks are \(7\) and \(6\). For both fixed heads, each construction passes all 37 conditions with the stated cleared bush defect. The prefix-null lower bound makes nine the minimum over \(\mathbb Q(\sqrt5)\) and over \(\mathbb R\) for these aliased six-stage heads. Over \(\mathbb Q\) this gives nine or ten, not a minimum claim.

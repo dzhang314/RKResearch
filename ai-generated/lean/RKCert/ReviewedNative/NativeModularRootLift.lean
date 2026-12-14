@@ -5,7 +5,9 @@ public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.RingTheory.Ideal.Quotient.Basic
-import Mathlib.RingTheory.Polynomial.RationalRoot
+import Mathlib.RingTheory.Ideal.GoingUp
+import Mathlib.RingTheory.Int.Basic
+import Mathlib.RingTheory.PrincipalIdealDomain
 import Mathlib.Tactic.NormNum
 
 @[expose] public section
@@ -24,31 +26,6 @@ universe u
 
 noncomputable section
 
-private theorem prime_not_unit_in_integralClosure (E : Type u) [Field E] [CharZero E]
-    (p : ℕ) (pp : p.Prime) : ¬ IsUnit (p : integralClosure ℤ E) := by
-  intro unit
-  let B := integralClosure ℤ E
-  obtain ⟨z, hz⟩ := isUnit_iff_exists_inv.mp unit
-  have ez : (p : E) * (z : E) = 1 := by
-    have h := congrArg (algebraMap B E) hz
-    simpa only [map_mul, map_natCast, map_one, Subalgebra.algebraMap_apply] using h
-  have p0 : (p : E) ≠ 0 := Nat.cast_ne_zero.mpr pp.ne_zero
-  have zr : (z : E) ∈ Set.range (Rat.cast : ℚ → E) := by
-    refine ⟨((p : ℚ)⁻¹), ?_⟩
-    rw [Rat.cast_inv, Rat.cast_natCast]
-    apply mul_left_cancel₀ p0
-    rw [mul_inv_cancel₀ p0, ez]
-  have zi : IsIntegral ℤ (z : E) := z.2
-  obtain ⟨r, hr⟩ := zi.mem_range_ratCast_iff.mp zr
-  have int : (p : ℤ) * r = 1 := by
-    apply (Int.cast_injective : Function.Injective (fun i : ℤ => (i : E)))
-    simp only [Int.cast_mul, Int.cast_natCast, Int.cast_one]
-    rw [hr]
-    exact ez
-  have dz : (p : ℤ) ∣ (1 : ℤ) := ⟨r, int.symm⟩
-  have dn : p ∣ 1 := Int.natCast_dvd_natCast.mp (by simpa using dz)
-  exact (not_le_of_gt pp.one_lt) (Nat.le_of_dvd (by decide) dn)
-
 /-- Eliminator for a single field above the prime, requiring no splitting
 field or finite extension of the original characteristic-zero field. -/
 theorem with_integral_reduction (E : Type u) [Field E] [CharZero E]
@@ -57,19 +34,20 @@ theorem with_integral_reduction (E : Type u) [Field E] [CharZero E]
     goal := by
   classical
   let B := integralClosure ℤ E
-  let I : Ideal B := Ideal.span {(p:B)}
-  have proper : I ≠ ⊤ := fun top =>
-    prime_not_unit_in_integralClosure E p pp (Ideal.span_singleton_eq_top.mp top)
-  obtain ⟨m, hm, inc⟩ := Ideal.exists_le_maximal I proper
-  letI : m.IsMaximal := hm
+  let pZ := Ideal.span {(p : ℤ)}
+  have hpZ : Prime (p : ℤ) := Int.prime_iff_natAbs_prime.mpr pp
+  have : pZ.IsMaximal := PrincipalIdealRing.isMaximal_of_irreducible hpZ.irreducible
+  obtain ⟨m, hm, hl⟩ := Ideal.exists_maximal_ideal_liesOver_of_isIntegral (S := B) pZ
   let k := B ⧸ m
-  letI : Field k := Ideal.Quotient.field m
+  let : Field k := Ideal.Quotient.field m
   let q : B →+* k := Ideal.Quotient.mk m
   have eq : (p : k) = 0 := by
-    have hp : (p : B) ∈ m := inc (Ideal.subset_span (by simp [I]))
+    have hp : (p : B) ∈ m := by
+      have hr : (p : ℤ) ∈ pZ := Ideal.subset_span (by simp)
+      simpa only [map_natCast] using (Ideal.mem_of_liesOver m pZ _).mp hr
     have e : q (p : B) = 0 := Ideal.Quotient.eq_zero_iff_mem.mpr hp
     simpa only [map_natCast] using e
-  letI : CharP k p := (CharP.charP_iff_prime_eq_zero pp).mpr eq
+  let : CharP k p := (CharP.charP_iff_prime_eq_zero pp).mpr eq
   exact h k q
 
 /-- Distinct roots in a domain have distinct images whenever the target
@@ -146,7 +124,9 @@ theorem with_distinct_monic_root_reduction
   have s : (P₀.map q).Separable := by
     rw [red, refactor]
     exact separable.map
-  exact h k q A B rfl rfl (red ▸ hA.map q) (red ▸ hB.map q)
+  have mappedRoot {x : C} (hx : P₀.IsRoot x) : (P.map (Int.castRingHom k)).IsRoot (q x) := by
+    rw [← red, Polynomial.IsRoot.def, eval_map_apply, hx.eq_zero, map_zero]
+  exact h k q A B rfl rfl (mappedRoot hA) (mappedRoot hB)
     (distinct_reductions_of_separable q s hA hB neq)
 
 end

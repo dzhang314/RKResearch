@@ -17,6 +17,22 @@ under the memory cap; see [the replay receipt](REPLAY.json).
 The fixture does not establish the full inverse, root existence,
 row sums, or word order.
 
+## Checked affine minimum
+
+The [real minimum theorem](src/AuditSDIRK8RealMinimal.lean) proves that
+ten stages are necessary and sufficient for real strict SDIRK
+at affine word order eight. Its witness has a positive common
+diagonal and fails affine order nine. The [actual tableau theorem](src/AuditSDIRK8AffineOrderEight.lean)
+checks the word conditions at any selector root over a
+characteristic-zero field. It no longer assumes a moment or center
+identity.
+
+Both endpoints compiled with axiom checks on Lean 4.34.1 and 4.36.0;
+see [the source manifest and replay](WORD-ORDER-REPLAY.md). The separate
+[exact-orders theorem](src/AuditSDIRK8ExactOrders.lean) also checks
+ordinary order four and failure of ordinary order five for this
+same tableau. This is not an ordinary order-eight method.
+
 ## Reproducing the inputs
 
 From the repository root, use Python with SymPy 1.14.0 and
@@ -266,8 +282,9 @@ the weighted adjoint, or affine-test order eight.
 
 The [condensed word proof](CONDENSED-WORD-PROOF.md) combines these verified
 reads with the exact double-defect and rank-one checks to recover the
-known affine order eight without enumerating the words. It does not
-replace the older complete replay or claim a full Lean certificate.
+affine order eight without enumerating the words. The full implication
+is now Lean-checked in the [reflected overlay](WORD-ORDER-REPLAY.md).
+The older complete replay remains available.
 
 ## The reflected adjoint, conditional on one moment
 
@@ -290,5 +307,6 @@ Use the source order in the [receipt](REFLECTED-ADJOINT-REPLAY.json)
 with the previously authenticated same-pin providers (including their
 private object companions). Strict builds and the typed adjoint checks
 passed on Lean 4.34.1 and 4.36.0; the separate kernel replays hit the
-memory cap. The constant double-defect equality is still checked only
-by the exact arithmetic replay in the condensed proof.
+memory cap. The constant double-defect equality is discharged by the
+[reflected quadratic fit](src/AuditQuadraticFit.lean) in the final
+overlay.

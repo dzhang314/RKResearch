@@ -1,0 +1,392 @@
+{
+  "scope": "Exact order eight and minimality for real strict SDIRK A,C-word conditions. This is not ordinary order eight.",
+  "base_git": "29682db2ddf3100d40744eb0975c0206c11c64d6",
+  "source_count": 226,
+  "authored_added_sources": 52,
+  "regenerated_sources": 45,
+  "source_manifest_sha256": "abf0c6263a2621630c55b7284a4aa2090f956d08d12d7bbd0c345cd5f42114bb",
+  "source_driver_sha256": "1dcc1b7c51c2678ee8e4bef8515910481a4dd3acce0353442c0985c043e237bf",
+  "compiler_flags": [
+    "-M2048",
+    "-j1",
+    "-DwarningAsError=true"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "replay": "Both final endpoints passed strict compilation and axiom checks. No separate leanchecker pass on the final endpoints.",
+  "checked_endpoints": {
+    "WORD-ORDER-STRICT.json": {
+      "theorem": "RKResearch.Certified.SDIRK8ACWordWitness.eval_selected_hasACWordOrder_eight_native",
+      "sealed_receipt_sha256": "0550750628b569a8dc09d2ef2226c4a704a5c88650979dabcd41a68a9e3c1ece",
+      "pins": {
+        "4.34.1": {
+          "compiler": {
+            "lean": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+            "leanchecker": "ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe"
+          },
+          "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+          "jobs": {
+            "AuditSDIRK8AffineOrderEight": {
+              "log": "9ea3d3c39005d5c13d9d70f29ab1a6bf21a166eb772ffb13ec0725e5a9d8cd2f",
+              "objects": [
+                "84db538f7b2a89931f0f3c148472373b6d3f65a717fc082f49e9a17766a4ea14",
+                "9d55ded83c762240f2f42a1e4b4a28625d7557f6221ad4f8822e2d02418ca12e"
+              ],
+              "peak_KiB": 1314736,
+              "seconds": 2.047,
+              "source": "95d3d800a196ec508afe30cf420f220432b8d9fab3286b0e74b8045cd4093e5b",
+              "status": 0,
+              "stop": null
+            },
+            "AuditSDIRK8EndBridge": {
+              "log": "c738e6056af8d9e55d7059c03de219051b8294cda08eede2dec94a29628eb87a",
+              "objects": [
+                "2098b2638258d0a0cae1e064329d5a6fe97faa9517658def7d81f2f5db80aa1d",
+                "1f476315b479ffdc6bd6358f719ec0cff6fdb5d32675298593a764e6f660fd72"
+              ],
+              "peak_KiB": 1308756,
+              "seconds": 2.374,
+              "source": "9db9cb3d4ed3b1168f096f51ddd087929aaae10c0daab67eeca109c85a0fd035",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.SDIRK8EndBridge": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "eedcc2a153e15b4a0e24810b317ce110b231805af4384e86ea3e11f70bd05bcd",
+                "90bfc8c816dd2806aaab35e39555ab07098c9952ef8812124748895e6c4a8347"
+              ],
+              "peak_KiB": 1042484,
+              "seconds": 4.989,
+              "source": "aa56accbc36270300ffaa2d3e7413dacaf8af42eec0ed98cdacd38007a80ff5d",
+              "status": 0,
+              "stop": null
+            }
+          }
+        },
+        "4.36.0": {
+          "compiler": {
+            "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+            "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+          },
+          "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "jobs": {
+            "AuditSDIRK8AffineOrderEight": {
+              "log": "9ea3d3c39005d5c13d9d70f29ab1a6bf21a166eb772ffb13ec0725e5a9d8cd2f",
+              "objects": [
+                "f0d2414aa31412f14c543b3d1e9f9c95a662daa432f901e61c7d565c6feb00c4",
+                "6521ed5af7ec3138650e9f4d0a6f1b2cedc7987688b572ff6a51390285c5a89a"
+              ],
+              "peak_KiB": 1302400,
+              "seconds": 1.96,
+              "source": "95d3d800a196ec508afe30cf420f220432b8d9fab3286b0e74b8045cd4093e5b",
+              "status": 0,
+              "stop": null
+            },
+            "AuditSDIRK8EndBridge": {
+              "log": "c738e6056af8d9e55d7059c03de219051b8294cda08eede2dec94a29628eb87a",
+              "objects": [
+                "04de39431d78bfb9548b95956d5880c34ae73ca7a9b0fd669f07c8f5a53db7bc",
+                "952188d35f7163ee1f143f57354aa42549d6e85f8c5f23fea8fc3e003d2e09b9"
+              ],
+              "peak_KiB": 1314736,
+              "seconds": 2.219,
+              "source": "9db9cb3d4ed3b1168f096f51ddd087929aaae10c0daab67eeca109c85a0fd035",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.SDIRK8EndBridge": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "17dd2e0485f8ab6475ac7633b2b23ada21f7d280a793088b5d21da04ec3d1cee",
+                "19496468e33466d87525efcefa4b57bdc37970f538a72087b6cea400ac37f041"
+              ],
+              "peak_KiB": 1038704,
+              "seconds": 4.041,
+              "source": "aa56accbc36270300ffaa2d3e7413dacaf8af42eec0ed98cdacd38007a80ff5d",
+              "status": 0,
+              "stop": null
+            }
+          }
+        }
+      }
+    },
+    "REAL-MINIMUM-STRICT.json": {
+      "theorem": "RKResearch.Certified.SDIRK8ACWordWitness.real_strictSDIRK_acWord_eight_minimal",
+      "sealed_receipt_sha256": "4d156f8700a4743b92058183bc798f354c6abd4faf84b7cbfd9701677e67f814",
+      "pins": {
+        "4.34.1": {
+          "compiler": {
+            "lean": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+            "leanchecker": "ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe"
+          },
+          "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+          "jobs": {
+            "AuditSDIRK8RealMinimal": {
+              "log": "d719ceb90808f9273082fb07878cd34450784a9d0afd47e8ec12fce187711de3",
+              "objects": [
+                "16003e48b60760fcdf910e7c8f124f8b29632e33298b033cb721520518f38e48",
+                "ae7e68050d6d2c7d918664983866d34f317e85c8935286dfae7665dd159e382f"
+              ],
+              "peak_KiB": 1328372,
+              "seconds": 2.779,
+              "source": "6acf7207028cab9721e0edcf914ce1ab63dce5bd4cd539cc721b11387a97f07d",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordColumns": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "52e3c4bfb95c9b10253d91a7a687b90756f3a96e9740db54b5ca88988ec0df69",
+                "7e1f7de201d446eaadf349dad10cc20349239b5f5a2335073778d99ae1bf5a5e"
+              ],
+              "peak_KiB": 1244028,
+              "seconds": 2.384,
+              "source": "ae1d916ad97f98ba2ece988cb55a544c5b84cf598129849df358b6e542bc061e",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordDIRKUniform": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "959b749f0badf2ab29e3c8c5ce4d39afbf4d85122dd96035d2b94b9fc099d44a",
+                "6b6bc099851d5b769f7d15c86f6235b2da7eee8c94dc1bb3abb6806c9847889d"
+              ],
+              "peak_KiB": 1307080,
+              "seconds": 6.294,
+              "source": "4ac87583af206b4c418dd6dd1a70f2eb8c53f69337e3ddf8658e9f3db108439b",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordMidpointMoments": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "fa681f896d3cd02533d1a97a9de4de86f07cd5d0838933c02c1f08162a67b6f5",
+                "30d9704f9e603b5afcfbb3cae9a10f86d5ea1b0bb086bf135f2bad25db064c23"
+              ],
+              "peak_KiB": 1278900,
+              "seconds": 2.667,
+              "source": "8891c1beb4736a304bc694db8f5412920835b77bb1a6ceb9f69d2a336886b610",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordReflectedMoments": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "648b090b6cabfb0e50562b5849a7ba9d2d33562529b07e5c53e7f7bf0e5c3821",
+                "5318879ce6728d6b39afa5fb1a51f90d9ab4ac13f23babfb911268ce2cddacc5"
+              ],
+              "peak_KiB": 1242216,
+              "seconds": 1.806,
+              "source": "aa1445f7750a40be83137a9052b8720005e5c5533cf0ed1ac5aefeaf6b3d9acf",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordReverseFlag": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "739055e23468731ca971e33df3df645a6c3e353a488cb44a54eb67593e6d2d15",
+                "7756cb2bde3ba0454e0bb960c3c45e65c3ce52d8268939b7d2d5fbfc338ba684"
+              ],
+              "peak_KiB": 1254568,
+              "seconds": 2.378,
+              "source": "3b27f21837c107ea016bd53412d63d1da84a56f55309ffb9fe0a07c0b5daa4a6",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordReverseRank": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "651e2125a4959b2667432b80288c9c5c5c226459a86fcd162461aedd998bbc45",
+                "eda08b730e0f63ba02ed0ab43d437397f7e08c0f1c6aa34f7b0ab1dc50295bf7"
+              ],
+              "peak_KiB": 1281664,
+              "seconds": 2.964,
+              "source": "5461dadd121795c59ed00db7acf3271326eb42fbde02a23e6f22cc83254d33e3",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.NonsingularACWordStageFloor": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "ab5cc2fc826625f9ace3eed4a951c4404e8b3e1f430a2b6e3a1d53a8e6cc4406",
+                "2c087d5de9355a0589b121e576f39bce98827acec75d91081b5b9a8688cf6922"
+              ],
+              "peak_KiB": 1292448,
+              "seconds": 2.663,
+              "source": "82cce78357cf415f0c0fb0ad579021ef3587bec3438f580caa16019ff70c7f6b",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.NonsingularDIRKStageFloor": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "aa95a1e2b19f947f6983e735f59f3415ee0796765d5b6c290c54b5ce375004fa",
+                "a153598132c212dd25cadd4359bf4e011a5f3511cb7664cd118a346151bdb449"
+              ],
+              "peak_KiB": 1297348,
+              "seconds": 4.612,
+              "source": "f2f0890f4ad7a292300811b3dd594be11ef574ed8972ed64df816568e1ed6a3f",
+              "status": 0,
+              "stop": null
+            }
+          }
+        },
+        "4.36.0": {
+          "compiler": {
+            "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+            "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+          },
+          "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "jobs": {
+            "AuditSDIRK8RealMinimal": {
+              "log": "d719ceb90808f9273082fb07878cd34450784a9d0afd47e8ec12fce187711de3",
+              "objects": [
+                "0438e7f7990e9411e2d96abb27b1011b59b4d51f956ada56ddbc459958bfb720",
+                "36c66e368303eeb9408f292d53b98a90128182f610ba05ea5e251ce6cae007e1"
+              ],
+              "peak_KiB": 1333660,
+              "seconds": 1.597,
+              "source": "6acf7207028cab9721e0edcf914ce1ab63dce5bd4cd539cc721b11387a97f07d",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordColumns": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "efbeb5ba8189c151d8e4eadd828215873f9bfbe36c7d623c4e729ea043c8594b",
+                "3313538172a62a62262adc99902247e6bd9c79e1f98cfe6661aa7624e4bd17fb"
+              ],
+              "peak_KiB": 1241216,
+              "seconds": 4.027,
+              "source": "ae1d916ad97f98ba2ece988cb55a544c5b84cf598129849df358b6e542bc061e",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordDIRKUniform": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "985c34b51f47b469d7e46df56a72206cdc8e398d1a75d24ed0b28cf8b59cf781",
+                "b7f98680b998edf94eb6a23f40ee681c605b8e966493183ce7066b8affa01a7d"
+              ],
+              "peak_KiB": 1307608,
+              "seconds": 2.658,
+              "source": "4ac87583af206b4c418dd6dd1a70f2eb8c53f69337e3ddf8658e9f3db108439b",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordMidpointMoments": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "22c1e582dfe43fe48fdbd2c7faafb4e4bb4e4497e8d47bedfb789a955fc8c4a6",
+                "07921e303f29b436c5e19806b71101083837d0b2d4721dca0dff615031192911"
+              ],
+              "peak_KiB": 1282704,
+              "seconds": 2.696,
+              "source": "8891c1beb4736a304bc694db8f5412920835b77bb1a6ceb9f69d2a336886b610",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordReflectedMoments": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "1df2042b2bee49e7bc25332f6de7ae69a987e4e2b63e173a33b05e7634e0048a",
+                "41d3677d70d9a155d06704fffef28db26170d380655e148e1337c6517efcac77"
+              ],
+              "peak_KiB": 1240784,
+              "seconds": 3.544,
+              "source": "aa1445f7750a40be83137a9052b8720005e5c5533cf0ed1ac5aefeaf6b3d9acf",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordReverseFlag": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "9a4513ff997f6624dd2d3235ccde002f79e7a387fc0b2ae5946837e1bd26f7ea",
+                "5fda4c30716d958cb1dc8e8abcb93716c203aa853817f88a9a04a9d466403b12"
+              ],
+              "peak_KiB": 1251360,
+              "seconds": 1.978,
+              "source": "3b27f21837c107ea016bd53412d63d1da84a56f55309ffb9fe0a07c0b5daa4a6",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.ACWordReverseRank": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "5bdb5bb91940963eb8e906cdb60b3c5a59fab7c724ef9a4296c0cb3c80ac11ff",
+                "2790daa2c382a7285cffb610d92c1c4bfe62ff885db9612fa8c2d0f681d8860c"
+              ],
+              "peak_KiB": 1283928,
+              "seconds": 1.688,
+              "source": "5461dadd121795c59ed00db7acf3271326eb42fbde02a23e6f22cc83254d33e3",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.NonsingularACWordStageFloor": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "208a46b1fce4913f2c19a76e568e795c235cbf3a308bfc92ed392880702ec5e4",
+                "0a7f3eca9b5f3cf51df8894f49f97b4ae05b01ba638992194457943a3b21443e"
+              ],
+              "peak_KiB": 1296172,
+              "seconds": 2.074,
+              "source": "82cce78357cf415f0c0fb0ad579021ef3587bec3438f580caa16019ff70c7f6b",
+              "status": 0,
+              "stop": null
+            },
+            "RKCert.ReviewedNative.NonsingularDIRKStageFloor": {
+              "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "objects": [
+                "728be73b2e3fd28e17115eb5a668e5e063e42c2831397707eef5005a4899cbbc",
+                "7df871b03af87d08605400cad5a74c07956faba96076da07bdc032dc3ec8fd9d"
+              ],
+              "peak_KiB": 1298968,
+              "seconds": 3.314,
+              "source": "f2f0890f4ad7a292300811b3dd594be11ef574ed8972ed64df816568e1ed6a3f",
+              "status": 0,
+              "stop": null
+            }
+          }
+        }
+      }
+    },
+    "EXACT-ORDERS-STRICT.json": {
+      "theorem": "RKResearch.Certified.SDIRK8ACWordWitness.real_strictSDIRK_ten_exact_orders",
+      "ordinary_conditional": "RKResearch.Certified.SDIRK8ACWordWitness.eval_selected_exact_ordinary_four",
+      "sealed_receipt_sha256": "5e7a1bb3f1d6658e930d5ff727c50ba05c09131dbaebfc6073695b0f193cea96",
+      "scope": "Every characteristic-zero selector root gives exact ordinary order 4. The same 10-stage strict real positive-diagonal tableau has affine word order 8, not 9, and ordinary order 4, not 5. No ordinary order-8 upper bound is claimed.",
+      "checker_scope": "Only AuditSDIRK8ForkGate was independently replayed by leanchecker --verbose under LEAN_NUM_THREADS=1. All 14 modules strictly compiled, not all independently replayed.",
+      "sources": {
+        "AuditSDIRK8ExactOrders": "1fea4f7372b0928b968f6ddd29da7b2d6c73f73e4ca652076a52b9ba46beed5d",
+        "AuditSDIRK8ForkGate": "166cb4d7d431ce8597c4b3976fce159964d9f18ef428a05e6cee3c4ffd7a5574",
+        "AuditSDIRK8ForkLeaves": "8d2aea48cca7841c02d01e3cdb039cbbb78d23b670b5884617279cc43115a298",
+        "AuditSDIRK8ForkNonzero": "517851ae8d08170b54edc1f71fe12519686ff563eb6ea3c67bd32c0de7030695",
+        "AuditSDIRK8ForkPhysical": "d847cb8790fc5f2d473df9561746d5792ca878a8f7f10869d885d0def697613d",
+        "AuditSDIRK8ForkVandermonde": "8438b5f637174ba8aea91ba04e64588fc806e787903eaa706a0dd1e7b6164e45",
+        "AuditSDIRK8OrdinaryFork": "54aeed87633e289f7243d1d13e43b2610accf8c4db7669d4fa7d3a7dbad9e4c2",
+        "RKCert.ReviewedNative.IntegerKroneckerCircuit": "f38ca2774907a1612b38050526d0e57c7fa4a4a4ba08cec1264512a10c6ea853",
+        "RKCert.ReviewedNative.IntegerKroneckerTransfer": "501fe8fb7e71fb4c4841d973cce23b91cfcc22af268ecf112a88d9810fe15521",
+        "RKCert.ReviewedNative.IntegerPackedExprEquality": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+        "RKCert.ReviewedNative.IntegerPackedModularCongruence": "ed44744b8c874876acfcc67f7d2a2d5bd64d6a847caebf03c48ee9aa2eabb343",
+        "RKCert.ReviewedNative.IntegerPackedQuotientDecode": "beaa1b4dc43ee9b41d33780b542365d1a9ca3de04e88e1066d937919bf15476d",
+        "RKCert.ReviewedNative.MonicHornerModularNonzero": "36681f73095037c7deb7c201350c1d3b2fede030a2b0dd6a5a5e6c097ea60ed4",
+        "RKCert.ReviewedNative.NativeModularRootLift": "85ad0c85aafe53106957a9d65fee64e3ef68fc885b0d8496ec240564fd0c79fb"
+      },
+      "pins": {
+        "4.34.1": {
+          "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+        },
+        "4.36.0": {
+          "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+        }
+      }
+    }
+  },
+  "amended_shared_sources": 1,
+  "source_order_sha256": "cf6503d4141de34c7343b3addaee9464eb0254698e848748af29a59cbb885897",
+  "source_staging": "Staged from the source-only manifest and independently rechecked all 226 staged module hashes. The strict compile receipts concern their checked same-pin closures, not an additional clean-room compile."
+}

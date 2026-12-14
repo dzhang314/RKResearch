@@ -22,6 +22,7 @@ If a candidate has four distinct clocks with two doubles, then:
 - If the last two clocks are the two nonzero doubles, the nonzero
   singleton has no possible placement by the
   [centered cubic proof](early-singleton.md).
+- A nonzero terminal repeat [cannot follow a singleton](penultimate-singleton.md).
 
 The shared calculation is the quadratic path-moment matrix:
 polynomial moments determine it up to two scalar directions, which
@@ -33,16 +34,24 @@ From this directory, with SymPy installed, run:
 
 ~~~sh
 python3 clock-one-check.py
-python3 consecutive-check.py
 python3 terminal-origin-check.py
 python3 terminal-origin-double-check.py
 python3 penultimate-origin-check.py
 python3 early-singleton-check.py
+python3 -B - <<'PYREPLAY'
+from pathlib import Path
+ns = {"__name__": "__main__"}
+for path in ("consecutive-check.py", "penultimate-singleton-check.py"):
+    exec(compile(Path(path).read_bytes(), path, "exec"), ns)
+PYREPLAY
 ~~~
 
 The replays check the displayed arithmetic and use finite-field
 reductions only to certify nonzero expressions in characteristic zero.
-The remaining two-double case has no clock 1 and ends at a nonzero
-repeat whose first occurrence precedes the penultimate stage. The
-penultimate clock must be a singleton. The packet does not
-exclude that case or the single-double case.
+This exhausts the two-double pattern. The
+[shifted quadrature and tripled-clock arguments](../ERK-SCALAR-FIXED-CLOCK-POLE-TEST.md#a-tripled-clock-fixes-an-algebraic-list-of-abscissae)
+exclude at most three distinct clocks and the remaining four-clock
+multiplicity. Thus any six-stage explicit method of scalar
+homogeneous order six over an ordered field has at least five
+distinct abscissae. The single-double and all-distinct cases are
+still open; this is not a general seven-stage lower bound.

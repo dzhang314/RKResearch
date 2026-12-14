@@ -268,3 +268,67 @@ def verify(base, Q, *variables):
 verify([T,xrel], Q, x,c)
 verify([H], Q0, x)
 ```
+
+## Two nonzero doubled clocks with a terminal singleton
+
+Over an ordered field, a six-stage explicit tableau of scalar homogeneous
+order six cannot have two nonzero doubled clocks and a terminal singleton.
+This does not rule out the case where the last clock is one of the doubles.
+
+Keep \(\mathbf r^{\mathsf T}\), \(\epsilon,\beta\) from (6)–(7), and put
+\[
+ T\coloneqq A+C,\qquad \mathbf q\coloneqq A\mathbf c-\tfrac12C^2\mathbf1.
+ \tag{15}
+\]
+In particular \(\mathbf r\ne0\). It kills scalar clock evaluations, so
+its entries at singleton clocks vanish. The terminal singleton must be
+\(1\) because \(r_6=-b_6(1-c_6)\) and \(b_6\ne0\). The other singleton
+is \(0\). The doubled clocks \(x,y\) satisfy \(x+y=1,\ xy=1/5\) by
+integrating \(t(1-t)(t-x)(t-y)\) and its product by \(t\).
+
+Write \(x=c_5\), and let \(i<5\) be its other occurrence. At the pole
+for \(x\), every surviving path visits both stages \(i,5\). Splitting
+those paths at these two stages factors the numerator into a leading
+\(u\), a prefix factor, a transfer factor, and a linear tail. The prefix
+vanishes at \(-1\) by the same row-sum argument as in (4); the transfer
+uses at least one edge, so it is divisible by \(u\). Hence the tail
+divides \(Q_x(u)/u\). Substitution of \((1-z)(1-xz)(1-yz)^2\) in (11)
+gives
+\[
+ 720Q_x(u)/u=(u-1)\bigl(u^2+(6x-3)u+2\bigr).
+\]
+The quadratic discriminant is \(-31/5\), so the sole root in the
+ordered field is \(1\). The tail is \(b_5+(B_1)_5u/(x-1)\), with
+\((B_1)_5=b_6a_{65}\ne0\). Its root gives \(r_5=0\), and the clock-pool
+sum gives \(r_i=0\) too. Thus \(\mathbf r\) is supported only at clock \(y\).
+
+Reading coefficients in (7) yields
+\[
+ \begin{gathered}
+ B_0\mathbf q=B_0C\mathbf q=0,\qquad
+ B_0C^2\mathbf q=-\epsilon,\qquad B_0C^3\mathbf q=\beta,\\
+ \mathbf r^{\mathsf T}\!T\mathbf1=\mathbf r^{\mathsf T}\!T\mathbf c=0,\qquad
+ \mathbf r^{\mathsf T}\!TC^2\mathbf1=2\epsilon,\qquad
+ \mathbf r^{\mathsf T}\!TC^3\mathbf1=-2\beta,\qquad
+ \mathbf r^{\mathsf T}\!T\mathbf q=-3\epsilon .
+ \tag{16}
+ \end{gathered}
+\]
+For the two high clock powers, the new terms in \(B_2C^2\mathbf1\)
+and \(B_0CAC^2\mathbf1\) are both \(\epsilon\); those in
+\(B_2C^3\mathbf1\) and \(B_0CAC^3\mathbf1\) are both \(-\beta\).
+The order-five pair gives \(\mathbf r^{\mathsf T}\!TA\mathbf c=-2\epsilon\).
+
+The row \(\mathbf r^{\mathsf T}\!T\) is supported before stage 6.
+On those clocks \(t^3=t^2-t/5\), so (16) gives \(\beta=-\epsilon\).
+But the origin is a singleton with \(q_1=0\). On the other clocks
+\(t^3=2t^2-(6/5)t+1/5\), so the \(\mathbf q\) moments give
+\(\beta=-2\epsilon\). Hence \(\epsilon=\beta=0\).
+Now \(\mathbf q\) is not the evaluation of a cubic: that cubic would
+vanish at zero and its first three moments would vanish, contrary
+to \(q_2=-c_2^2/2\ne0\) by the shifted moment matrix. The cubic clock
+columns together with \(\mathbf q\) therefore span \(\ker\mathbf r^{\mathsf T}\).
+Equation (16) makes this kernel \(T\)-invariant. It is also \(C\)-invariant
+because \(\mathbf r\) has only one clock in its support. Thus it is
+\(A\)-invariant. As it is five-dimensional and contains \(\mathbf1\),
+nilpotence there gives \(A^5\mathbf1=0\), contradicting the tall condition.

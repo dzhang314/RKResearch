@@ -1,11 +1,11 @@
-"""Good-place replay for constant, singular, and on-grid affine ERK12 divisors.
+"""Good-place replay for the fitted ERK12 divisors.
 
 The existing norm artifact/irreducibility replay is a separate prerequisite.
 Only genuine grade <= 7 primitive outputs occur in the rank matrices here.
 """
 from fractions import Fraction as Q
 from hashlib import sha256
-from itertools import permutations
+from itertools import permutations, zip_longest
 from math import isqrt
 from pathlib import Path
 import gzip
@@ -184,6 +184,72 @@ def reduce_rows(rows):
     return i, det % P
 
 
+def regular_affine(order):
+    import sympy as S
+    from sympy.polys.matrices import DomainMatrix
+
+    p = P
+    x, y, t, a3, a2, a1 = order
+    r, s, u, _, H = score_data(order)
+    ratios = (div(hermite(r,s,u),cardinal(r,u,(r,s))),
+              div(hermite(s,r,u),cardinal(s,u,(r,s))), 1)
+    interp = lambda a,j,nodes: sum(
+        v*integral(H,i,j)*cardinal(i,a,nodes)
+        for i,v in zip(nodes,ratios)) % p
+    p0, p1 = interp(0,0,(r,s)), (interp(1,0,(r,s))-interp(0,0,(r,s))) % p
+    common_root = div(-p0,p1)
+    assert (p0,p1,common_root,interp(common_root,1,(r,s,u))) == (294,282,85,148)
+
+    lam = S.symbols("lam")
+    ring = S.GF(p).poly_ring(lam)
+
+    def column(k):
+        # Columns p0,p1,p2,p3,p4,beta; D_lambda is polynomial divided difference.
+        def D(i, a, read):
+            return sum(lam**j * read(i-1-j,a) for j in range(i))
+
+        def f(j, a, read):
+            return (D(k+j,a,read) if k < 5 else
+                    -lam**j * sum(c*D(i,a,read) for i,c in enumerate(F)))
+
+        JP = lambda j,a: monomial(k+j,a) if k < 5 else 0
+        B = lambda j,a: f(j,a,monomial)
+        R = lambda a: f(0,a,lambda i,b: pow(b,i,p))*div(1,value(J5,a))
+        rows = lower(order,JP,B)
+        second = chi(x)*(B(2,y)-x*B(1,y)) - chi(y)*(B(2,x)-x*B(1,x))
+        relation = lam**k if k < 5 else -sum(c*lam**i for i,c in enumerate(F))
+        return rows[:2] + [second,rows[3]] + reverse(order,R) + [relation]
+
+    rows = [[ring.from_sympy(S.sympify(v)) for v in row]
+            for row in zip(*(column(k) for k in range(6)))]
+    d = DomainMatrix(rows,(6,6),ring).det()
+    d = S.Poly(ring.to_sympy(d),lam,modulus=p)
+    ex, vector = {212:(137,(164,280,194,180,228,1)),
+                  290:(27,(93,326,211,251,235,1))}[x]
+    assert d.monic() == S.Poly(lam*(lam-x)*(lam-ex),lam,modulus=p)
+    ev = [[int(ring.to_sympy(v).subs(lam,ex)) % p for v in row] for row in rows]
+    assert reduce_rows(ev)[0] == 5
+    assert all(sum(a*b for a,b in zip(row,vector))%p == 0 for row in ev)
+
+    def divided(poly):
+        return [sum(c*pow(ex,i-j-1,p) for i,c in enumerate(poly) if i > j)%p
+                for j in range(len(poly)-1)]
+
+    dF = divided(F)
+    ff = [[(a-vector[-1]*pow(ex,j,p)*b)%p for a,b in
+           zip_longest(divided([0]*j+list(vector[:-1])),dF,fillvalue=0)]
+          for j in range(4)]
+    assert all(value(ff[0],a) for a in ROOTS)
+    JG = lambda a: integral(ff[3],a)-(x+y)*integral(ff[2],a)+x*y*integral(ff[1],a)
+    clean = lambda a: (JG(a)-div(JG(x),chi(x))*chi(a)) % p
+    assert all(not clean(a) for a in (x,y,t))
+    dF0 = [i*c for i,c in enumerate(F)][1:]
+    moment = sum(div(clean(a),value(dF0,a)*value(ff[0],a))
+                 for a in ROOTS) % p
+    assert moment == 70
+    return int(d.LC()) % p, ex, moment
+
+
 def run(norm_path):
     assert all(P%j for j in range(2,isqrt(P)+1))
     path = Path(norm_path)
@@ -223,7 +289,9 @@ def run(norm_path):
     print("T=177: degree 330, leader 72, derivative 244 mod 337.")
     print("Four allowed orders; constant / singular-x / singular-0 minors; singular-y test:",good)
     print("Regular on-grid: rank 5 off x, rank 4 with beta-only kernel at x.")
-    print("No off-grid affine claim.")
+    result = [regular_affine(o) for o in orders]
+    assert result == [(234,137,70),(54,137,70),(151,27,70),(320,27,70)]
+    print("Regular off-grid: determinant leaders, remaining residues, and nonzero E7 moments:",result)
 
 
 if __name__ == "__main__":

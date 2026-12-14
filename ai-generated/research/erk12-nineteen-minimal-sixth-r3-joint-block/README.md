@@ -1228,9 +1228,9 @@ The actual \(E_4\) contrast \(g=P(c)-w-u\) reads \(P(c)\) on clean
 phases and zero elsewhere; \(u\) is a genuine mask correction.
 The anchored and \(L=0\) cases have already exited. We exclude
 constant nonzero \(L\); and for \(L=d(X-\lambda)\) we exclude
-\(Q_{r+1}(\lambda)=0\) and \(F(\lambda)=0\). The remaining fit is
-nonanchored, nonfactor and **regular off-grid**:
-\(dQ_{r+1}(\lambda)F(\lambda)\ne0\). No grade-nine read is used. In the \(r=2\) client, this statement by itself does not force the remaining fit to have degree four.
+\(Q_{r+1}(\lambda)=0\) and \(F(\lambda)=0\). The regular off-grid branch \(dQ_{r+1}(\lambda)F(\lambda)\ne0\)
+then requires one more true stage identity, given below.
+No grade-nine transport is used.
 
 **Good place.** All six nonzero clean labels score, their earliest
 representatives reverse order, and the origin is physically first.
@@ -1330,4 +1330,128 @@ tested reverse labels. The kernel is beta-only, not an actual
 Run the [good-place replay](q3-good-place-exits.py) beside the
 compressed norm artifact. It checks
 the four orders via the unreduced guard and uses only the low rows
-above. It makes no off-grid claim or new unrestricted stage bound.
+above. The same replay also checks the off-grid rows below.
+
+### Regular off-grid affine divisors: a determinant and a genuine grade-seven moment
+
+Keep the good-place setup, the seven clean copy phases, and the true
+head flag \(wP_r\subset F_6\). We now exclude the remaining fitted
+nonanchored case \(F-PQ_{r+1}=\mathcal T d(X-\lambda)\),
+\(dQ_{r+1}(\lambda)F(\lambda)\ne0\), for \(\deg P\le4\).
+Here \(r=2\) uses its genuine grade-four head, and \(r=4\) uses the
+established global polynomial fit. These are not phase-free exclusions.
+
+Set \(\beta=1/Q_{r+1}(\lambda)=P(\lambda)/F(\lambda)\) and
+\[
+ f_j=D_\lambda(X^jP)-\beta\lambda^jD_\lambda F,\qquad
+ D_\lambda H=(H(X)-H(\lambda))/(X-\lambda),\quad 0\le j\le3 .
+\]
+The true E6 lift \(u_j\) has scalar \(f_j\), head correction
+\(q_j=(\beta\lambda^jQ_{r+1}-X^j)/(X-\lambda)\) of degree
+at most \(r\), and an actual mask correction in \(U\). The head
+identity \(f_j+Pq_j=-\beta\lambda^j d\mathcal T\) and the polynomial
+division make these true lifts even if a head clock equals \(\lambda\).
+Numerically they are clean-only and \(u_j=C^ju_0\).
+The clean Cauchy formula is \(z_a f_0(a)=-\kappa d/F'(a)\).
+Thus reverse ratios use \(R(a)=f_0(a)/J_5(a)\) up to common scale.
+
+Let \(x,y,t,a_3,a_2,a_1\) be the six nonzero clean names in actual
+physical order. Write \(B_j(a)=J f_j(a)\) and \(\chi=XJ_5\).
+The six-row matrix on \(p_0,\ldots,p_4,\beta\) consists of the two
+original \(g\) rows, the two genuine E6 advances
+\[
+ \chi(x)D(y)-\chi(y)D(x)=0\quad (D=B_2-xB_1),\qquad
+ \chi(x)D(t)-\chi(t)D(x)=0\quad (D=B_3-(x+y)B_2+xyB_1),
+\]
+the first reverse Hermite row, and \(P(\lambda)-\beta F(\lambda)=0\).
+In each advance the tested input kills all strict predecessors at
+\(x\) and the respective later reveal, so the true grade-seven
+\(\chi\)-error cancels.
+
+The determinant \(M\) has exact factors \(\lambda(\lambda-x)\).
+At either formal specialization \(P=0,\ \beta=1\) gives a null
+column, including consistency since \(F(0)=F(x)=0\).
+At zero the \(f_j\) for \(j\ge1\) vanish and \(f_0=-F/X\).
+At \(x\), \(f_j=-x^jF/(X-x)\), so the two forward combinations
+vanish identically. In either case \(f_0\) is zero at all tested
+reverse nodes. Over the good place all clock denominators are units,
+so dividing \(M\) by the monic factors preserves integral coefficients.
+The replay checks the monic reduction
+\(\lambda(\lambda-\bar x)(\lambda-e)\), with \(e=137\) if
+\(\bar x=212\) and \(e=27\) if \(\bar x=290\).
+The actual \(\lambda\) is neither \(0\) nor \(x\), since
+\(F(\lambda)\ne0\), so it must annul the saturated factor.
+
+The remaining factor is in fact linear. To see this, eliminate
+\(\beta\) by consistency over the rational-function field in
+\(\lambda\). Up to sign \(M\) is \(F(\lambda)\) times the five-row
+determinant on the \(P\)-coefficients. Rescale its three
+\(f_j\)-dependent rows by \(-\lambda\). At infinity these
+rows are regular, since
+\[
+ (1-X/\lambda)(-\lambda f_j)=X^jP-\beta\lambda^j F .
+\]
+Their limits use \(X^jP\) for \(j\le2\) and \(X^3P-p_4F\)
+for \(j=3\). In particular the rescaled second-reveal row tends
+to the old second \(g\) row plus \(x\chi(y)\) times the first
+\(g\) row. The rescaled determinant therefore vanishes at
+infinity, giving \(\deg M\le7-3-1=3\). After division by the
+two exact factors, its degree-one factor has unit leading
+coefficient by the good-place check. Its root is therefore
+in the clock field, integral at this place, and reduces to
+the indicated \(e\).
+
+**The last residue is not a tableau.** Let \(H\) be the cubic hull of
+the first three reflected reverse score labels. The discrepancies for
+\(H,YH\) are \(zp,zq\), \(p\in P_1,q\in P_2\). From the first three
+ratios the replay checks, after multiplying both polynomials by
+the same nonzero scale and choosing its sign, that the reductions
+have \(p(0)=294,\ [Y]p=282,\ q(85)=148\) with \(p(85)=0\).
+Thus \(p,q\) have no common root: the root of linear \(p\)
+is integral and reduces to 85, where \(q\) is a unit.
+Any head representative strictly before the fourth reverse
+score has ordinary score zero but nonzero \(z\) by the head
+barycentric formula. All its strict preceding scored donors
+are killed by \(H,YH\). It would be a common root of \(p,q\),
+impossible. Consequently all earliest head representatives
+are strictly **before \(t\) in physical order**.
+
+Now take the actual \(E_6\) input
+\[
+ k=u_3-(x+y)u_2+xyu_1 .
+\]
+It kills every head and mask and the clean labels \(0,x,y\).
+At each earliest head, every strict predecessor is of one of
+these types. Strictness gives \(Ak=0\) there, hence on every head
+peer because the true \(E_7=L_4^\perp\) still copies in \(K^\perp\).
+The masks have zero \(z\), and \(Ak=0\) at the literal origin.
+Let \(G=f_3-(x+y)f_2+xyf_1\). The clean reads of \(Ak\) are
+\(E(a)=JG(a)-JG(x)\chi(a)/\chi(x)\) by the genuine grade-seven
+error line and the strict zero hit at \(x\). The actual
+\(s Ak=0\) and clean Cauchy identity therefore give
+\[
+ \sum_{a\text{ nonzero clean}} \frac{E(a)}{F'(a)f_0(a)}=0 .
+\]
+No grade-nine comparison or pooling is used.
+
+At the retained residue the six-row matrix has rank five.
+Thus its characteristic-zero kernel is one-dimensional (it has
+an actual nonzero vector), and the actual real vector is
+proportional to its algebraic generator. The displayed rational
+sum is invariant under a common scale of \(P,\beta\), so the
+algebraic generator satisfies it too. Its primitive integral
+normalization reduces to the checked vector with beta coordinate
+one (hence beta can be normalized to one). For \(\bar x=212,290\),
+the two vectors are respectively \((164,280,194,180,228,1)\)
+and \((93,326,211,251,235,1)\), independent of the swap of the
+first two reverse scores. All six \(F'(a),f_0(a)\) are units.
+The replay gives residue **70**, not zero, for the sum in all
+four orders. This rules out the regular off-grid arm.
+
+Thus in this backward chart all established global polynomial
+fits are excluded. In the \(r=2,\ f_4=4,\ B\mathbf h\in K\)
+case the fit is forced, so this exhausts that case. The
+\(r=4\) cases without a global polynomial fit, other forward
+flags, and other backward charts are not excluded by this
+argument. It is a written proof with an exact replay, not an
+unrestricted ERK12 lower bound.

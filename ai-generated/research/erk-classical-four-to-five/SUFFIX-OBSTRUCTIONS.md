@@ -606,3 +606,52 @@ Suppose all six old clocks are distinct and new stages are restricted to those c
 If a line contains exactly three of the points, this condition suffices: append at the other three clocks, where the desired first moments differ from \(W_i g_i\). Then the same two-row formula gives three freely adjustable square moments on distinct clocks and the signed construction applies. With more than three points on the line the square moments require a separate check.
 
 In particular, if the old quadrature is already exact through degree five and \(R_1\ne0\), no recycling-only three-row continuation is possible. For the five nonzero clocks the old first moments times \(\prod_{j\ne i,\,c_j\ne0}(c_i-c_j)\) form an affine polynomial with slope \(R_1\). Multiplying by \(c_i\), including the zero clock where \(g_i=0\), shows that \(D_i\) is a nondegenerate quadratic in \(c_i\). A line cannot meet it at three distinct clocks. More generally, shifting the old weights to degree-five quadrature replaces this quadratic by its values minus \(R_0 g_i\), since \(W_i-b_{H,i}=-R_0/N'(c_i)\). This obstruction includes the possibility of appending at the old origin. It gives no obstruction to using fresh clocks.
+
+### One fresh clock suffices for the six-distinct precision-five case
+
+Let \(H,\mathbf b_H\) be a rational six-stage explicit order-five head with six distinct clocks, full alias-free \(E_3\), and independent \(\mathbf g,C\mathbf g\). Suppose its old clock quadrature integrates degree five and \(R_1=\mathbf b_H^{\mathsf T}C^3\mathbf g\ne0\). Then it admits a rational continuation of order at least six by **one fresh clock and two recycled clocks**. For a suitable fixed choice of the two recycled clocks, all but finitely many rational choices of the fresh clock work. The result concerns at most nine total stages, not exclusion of an eight-stage continuation.
+
+Let \(N(X)\) be the monic old nodal polynomial, and let \(\Sigma\) be the sum of the six old clocks. As in the recycled-clock obstruction, the old first defect moments satisfy
+\[
+ N'(c_i)b_{H,i}g_i=D(c_i),\qquad D(X)\coloneqq X(\lambda+R_1 X)
+ \tag{F1}
+\]
+for some \(\lambda\). In fact the origin has zero defect, and on the five other clocks the vanishing moments of degrees \(0,1,2\) give an affine numerator for the old first moments. Its slope is \(R_1\); multiplying by \(X\) gives (F1).
+
+**Choose four untouched clocks.** Write \(G_6\) for the interpolant of the six old defects, with coefficients \(\alpha,\beta\) of degrees five and four. At least one is nonzero: otherwise \(\mathbf g\) would equal a nonzero polynomial in \(\mathbf c\) of degree at most three, contradicting the model decoder. For a four-clock set \(U\), let \(G_U\) be its cubic interpolant, and \(Q_U\) its monic nodal polynomial. Polynomial division gives
+\[
+ G_6-G_U=Q_U\left(\alpha X+\beta+\alpha\sum_{c_i\in U}c_i\right).
+\]
+If \(j,k\) are the omitted clocks, the affine factor at \(c_j\) is \(\beta+\alpha(\Sigma-c_k)\), and conversely. Thus both omitted values differ from \(G_U\) provided neither omitted clock equals \(\Sigma+\beta/\alpha\) when \(\alpha\ne0\); if \(\alpha=0\) there is no restriction. Choose \(U\) containing this one clock if it is old, with nonzero cubic coefficient \(\gamma\) in \(G_U\). Such a choice exists: if every four-clock interpolant containing a fixed anchor were quadratic, fix three clocks including the anchor and adjoin each remaining clock. Then the same quadratic would interpolate all six defects.
+
+**Give the new quadrature and first moments.** For a fresh rational clock \(t\), define
+\[
+ N_t(X)\coloneqq (X-t)N(X),\qquad
+ \tau\coloneqq -R_1/\gamma,\qquad
+ P_t(X)\coloneqq (X-t)D(X)+\tau G_U(X).
+ \tag{F2}
+\]
+The cubic terms in \(P_t\) cancel. At each of the seven clocks \(s\), prescribe total weight and first defect moment
+\[
+ W_s\coloneqq b_{H,s}+\tau/N_t'(s),\qquad M_s\coloneqq P_t(s)/N_t'(s),
+ \tag{F3}
+\]
+using \(b_{H,t}=0\). By Lagrange interpolation, the weights \(1/N_t'(s)\) annihilate every polynomial of degree at most five. Thus the total weights preserve precision five and the first moments annihilate degrees \(0,\ldots,3\). At each untouched node (F1) gives \(M_s=W_s g_s\). The fresh stage has weight \(\tau/N(t)\ne0\) and defect \(G_U(t)\).
+
+At each recycled clock \(c_i\), for \(i=j,k\), put
+\[
+ d_i\coloneqq M_{c_i}-W_{c_i}g_i
+      =\frac{\tau\bigl(G_U(c_i)-g_i\bigr)}{(c_i-t)N'(c_i)}\ne0.
+ \tag{F4}
+\]
+For an assigned new defect \(Y_i\ne g_i\), the new stage weight is \(d_i/(Y_i-g_i)\), and the old weight is the remainder of \(W_{c_i}\).
+
+**Balance the two square moments.** Relative to the original squared-defect weights, the baseline correction on all seven clocks is \(\tau G_U(s)^2/N_t'(s)\). At a recycled clock the additional correction is \(s_i\coloneqq d_i(Y_i-G_U(c_i))\), by the two-stage weight formula. Let \(\gamma_2\) be the quadratic coefficient of \(G_U\), and let \(R_2=\mathbf b_H^{\mathsf T}C\mathbf g^{\odot2}\). The old square sums are \(0,R_2\). The contributions of the baseline use the degree-six coefficients of \(G_U^2\) and the remainder of \(XG_U^2\) modulo \(N_t\), respectively. Thus the two required corrections are determined by
+\[
+ s_j+s_k=-\tau\gamma^2,\qquad
+ c_j s_j+c_k s_k=-R_2-\tau\bigl(2\gamma\gamma_2+\gamma^2(\Sigma+t)\bigr).
+ \tag{F5}
+\]
+This system is invertible, and both \(s_i\) are affine in \(t\) with nonzero linear coefficient. Set \(Y_i=G_U(c_i)+s_i/d_i\). By (F4), the reciprocal of \(d_i\) is a nonconstant affine function of \(t\). Hence \(Y_i-g_i\) is genuinely quadratic, excluding at most two rational clocks for each recycled stage. Choose \(t\) away from those collisions and the six old clocks. All three new weights are nonzero and their clocks are distinct. The signed-moment criterion then supplies the three physical rows with only the final new row tapping the earlier two.
+
+In this class a fresh clock is necessary when using three added rows: the recycled-only obstruction already rules out all three clocks old. The construction adds exactly one fresh clock and makes no assumption about factorization in an arbitrary continuation.

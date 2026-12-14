@@ -265,8 +265,12 @@ $j=0,2,4,6$, respectively. The total is $1+3+5+3+1=13$.
 Over a nonzero commutative unital ring this argument requires
 a unit in each diagonal position, so nonzero diagonals survive
 the passage to a residue field. The
-[Lean lower-bound proof](../lean/RKCert/ReviewedNative/NonsingularDIRKStageFloor.lean)
-uses full order; no new upper construction is needed.
+[Lean word-only lower-bound theorem](../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean)
+shares the commutator identity with the full-order proof. It also
+gives ten stages at word order eight. The [typed replay](NONSINGULAR-AC-WORD-STAGE-FLOOR-REPLAY.json)
+checks these two bounds under unit diagonal entries over nonzero
+commutative unital rings; no real upper construction is needed for
+the lower-bound theorem.
 
 Linear tests do not always recover the full-order minimum. At
 order six, an [exact strict SDIRK tableau](sdirk6-linear-order-witness/README.md)

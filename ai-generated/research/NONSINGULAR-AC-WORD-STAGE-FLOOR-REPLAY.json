@@ -1,0 +1,144 @@
+{
+  "current_base": "a12e2c41686c745fdfdbb5519ad44991ee675783",
+  "legacy_output_identical_across_pins": true,
+  "legacy_output_identical_in_each_pin": true,
+  "new_guard_log_identical_across_pins": true,
+  "patch_sha256": "68b7a7db96f88bba2ac08bab1ec1629a3bbc37dc343eed4bff627fcb96a57ea1",
+  "per_pin": {
+    "4.34.1": {
+      "manifest_sha256": "6b6c756247c3eb29a7a7dd6d46e1d7f4fe46d17e556d055d0feae4b9b71e6428",
+      "receipt_sha256": "62fd637aa8ac6edad3250f4e53a62ae60564633ff74a8619021565f9dd202ceb",
+      "replay": {
+        "accepted_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "artifacts_out_sha256": "f78630290b53bb1dd299ce8dbe88fba070eefbc60e6867fcbea69d770dabcaf4",
+        "closure_first_party": 33,
+        "compiled_and_kernel_replayed": [
+          "RKCert.ReviewedNative.NonsingularDIRKStageFloor",
+          "RKCert.ReviewedNative.NonsingularACWordStageFloor",
+          "AuditNonsingularACWordStageFloor"
+        ],
+        "current_base": "a12e2c41686c745fdfdbb5519ad44991ee675783",
+        "dependency_input_sha256": "a6651dd042e8859d59a3b9d6b00553ff5f86b8094e7bb10c7108d692306f7b22",
+        "exact_new_typed_guard_log_sha256": "e8c0d519717d0f38e35fc0af318b908db37f41067fe0242adbcc37b56215176a",
+        "external_direct": 20,
+        "kernel_log_hashes": {
+          "AuditNonsingularACWordStageFloor": "855affe936484b9300a90d5127fcbe29d9e54ea792e12da20125455d6618c2f0",
+          "RKCert.ReviewedNative.NonsingularACWordStageFloor": "450bb9db093aea8a21b4f2431762dcbcefa7778ca19e562b2497e5bba1416841",
+          "RKCert.ReviewedNative.NonsingularDIRKStageFloor": "5fb85695f18762053d4199a64f7b6099ec7946c76be251803a7f0ad7964a7694"
+        },
+        "legacy_axiom_checks_equal": 14,
+        "legacy_decl_checks_equal": 14,
+        "legacy_ephemeral_guard_shapes": [
+          "HasOrder 9, Field, nonzero diagonal: 13\u2264s",
+          "HasOrder 9, CommRing Nontrivial, unit diagonal: 13\u2264s"
+        ],
+        "legacy_names": [
+          "HasOrder.common_diagonal_order_five_stages",
+          "HasOrder.nonsingular_order_five_stages",
+          "HasOrder.nonsingular_stageFloor",
+          "finrank_eq_of_tight_parity_end",
+          "nonsingularStageFloor",
+          "nonsingular_rank_step",
+          "nonsingular_stageFloor_field",
+          "parityCensus",
+          "parityCensus_le_finrank",
+          "volterra",
+          "volterra_injective",
+          "volterra_pivot",
+          "volterra_support_pivot",
+          "volterra_treeSpace"
+        ],
+        "legacy_query_output_sha256": "c54ed8eab7d530f722ed45f7dd4c524c3a20e82674041b0140d8f2efcf406b3a",
+        "legacy_query_source_sha256": "941d98d0b8da673cc71ed33505f3edde3c0d99c3328dd19dd28235b880812a6e",
+        "new_word_guards": [
+          "word order 8 \u226510",
+          "word order 9 \u226513",
+          "old HasOrder uniform floor head unchanged"
+        ],
+        "patch_sha256": "68b7a7db96f88bba2ac08bab1ec1629a3bbc37dc343eed4bff627fcb96a57ea1",
+        "same_pin_reuses": 30,
+        "source_hashes": {
+          "AuditNonsingularACWordStageFloor": "c666096752fb09803a2ad8cfd2fe730ec8677c8116b4aecb9bd8c47ba7c3d2be",
+          "RKCert.ReviewedNative.NonsingularACWordStageFloor": "af8da329dcd1bf7d7afc82fb5aec28af8c158de240f18bd469f95112d2576ac3",
+          "RKCert.ReviewedNative.NonsingularDIRKStageFloor": "d5b3df21aec09f39066d3d39662803b3aae13f123e4340aa10d7e5e52c98d6e3"
+        },
+        "version": "4.34.1"
+      }
+    },
+    "4.36.0": {
+      "manifest_sha256": "27e35ce71e63fc110ec158ffa3013b49a1e00a254050128c1ecf7c6a09701bf7",
+      "receipt_sha256": "628a480018f2ac9f60a846f033d5a1715de210b1213df0d753affe5ad730d66a",
+      "replay": {
+        "accepted_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "artifacts_out_sha256": "95b9b9d4b64b1f50ee5d1bd32a4c7994bb80aa3717a58554c594e218835cfd46",
+        "closure_first_party": 33,
+        "compiled_and_kernel_replayed": [
+          "RKCert.ReviewedNative.NonsingularDIRKStageFloor",
+          "RKCert.ReviewedNative.NonsingularACWordStageFloor",
+          "AuditNonsingularACWordStageFloor"
+        ],
+        "current_base": "a12e2c41686c745fdfdbb5519ad44991ee675783",
+        "dependency_input_sha256": "1c88073921761859665ee7d9ecbab86394087b062d5167032bb6c9f22ba40ba2",
+        "exact_new_typed_guard_log_sha256": "e8c0d519717d0f38e35fc0af318b908db37f41067fe0242adbcc37b56215176a",
+        "external_direct": 20,
+        "kernel_log_hashes": {
+          "AuditNonsingularACWordStageFloor": "855affe936484b9300a90d5127fcbe29d9e54ea792e12da20125455d6618c2f0",
+          "RKCert.ReviewedNative.NonsingularACWordStageFloor": "450bb9db093aea8a21b4f2431762dcbcefa7778ca19e562b2497e5bba1416841",
+          "RKCert.ReviewedNative.NonsingularDIRKStageFloor": "5fb85695f18762053d4199a64f7b6099ec7946c76be251803a7f0ad7964a7694"
+        },
+        "legacy_axiom_checks_equal": 14,
+        "legacy_decl_checks_equal": 14,
+        "legacy_ephemeral_guard_shapes": [
+          "HasOrder 9, Field, nonzero diagonal: 13\u2264s",
+          "HasOrder 9, CommRing Nontrivial, unit diagonal: 13\u2264s"
+        ],
+        "legacy_names": [
+          "HasOrder.common_diagonal_order_five_stages",
+          "HasOrder.nonsingular_order_five_stages",
+          "HasOrder.nonsingular_stageFloor",
+          "finrank_eq_of_tight_parity_end",
+          "nonsingularStageFloor",
+          "nonsingular_rank_step",
+          "nonsingular_stageFloor_field",
+          "parityCensus",
+          "parityCensus_le_finrank",
+          "volterra",
+          "volterra_injective",
+          "volterra_pivot",
+          "volterra_support_pivot",
+          "volterra_treeSpace"
+        ],
+        "legacy_query_output_sha256": "c54ed8eab7d530f722ed45f7dd4c524c3a20e82674041b0140d8f2efcf406b3a",
+        "legacy_query_source_sha256": "941d98d0b8da673cc71ed33505f3edde3c0d99c3328dd19dd28235b880812a6e",
+        "new_word_guards": [
+          "word order 8 \u226510",
+          "word order 9 \u226513",
+          "old HasOrder uniform floor head unchanged"
+        ],
+        "patch_sha256": "68b7a7db96f88bba2ac08bab1ec1629a3bbc37dc343eed4bff627fcb96a57ea1",
+        "same_pin_reuses": 30,
+        "source_hashes": {
+          "AuditNonsingularACWordStageFloor": "c666096752fb09803a2ad8cfd2fe730ec8677c8116b4aecb9bd8c47ba7c3d2be",
+          "RKCert.ReviewedNative.NonsingularACWordStageFloor": "af8da329dcd1bf7d7afc82fb5aec28af8c158de240f18bd469f95112d2576ac3",
+          "RKCert.ReviewedNative.NonsingularDIRKStageFloor": "d5b3df21aec09f39066d3d39662803b3aae13f123e4340aa10d7e5e52c98d6e3"
+        },
+        "version": "4.36.0"
+      }
+    }
+  },
+  "scope": "nonsingular word lower only; no upper, no repository modifications",
+  "verified_exact_source_hashes": {
+    "AuditNonsingularACWordStageFloor": "c666096752fb09803a2ad8cfd2fe730ec8677c8116b4aecb9bd8c47ba7c3d2be",
+    "RKCert.ReviewedNative.NonsingularACWordStageFloor": "af8da329dcd1bf7d7afc82fb5aec28af8c158de240f18bd469f95112d2576ac3",
+    "RKCert.ReviewedNative.NonsingularDIRKStageFloor": "d5b3df21aec09f39066d3d39662803b3aae13f123e4340aa10d7e5e52c98d6e3"
+  },
+  "original_dual_receipt_sha256": "66d1acb7b91fd446615409d589a46b2f808f09bb5490c738c9b78736e45a796a"
+}

@@ -29,6 +29,21 @@ variable {A : Matrix ι ι R} {b : ι → R} {p : ℕ}
 def volterra (A : Matrix ι ι R) : (ι → R) →ₗ[R] (ι → R) :=
   (diag (nodes A)).comp (mat A) - (mat A).comp (diag (nodes A)) - (mat A).comp (mat A)
 
+/-- The scaled commutator identity for an actual normalized column,
+without any order or triangularity assumption. -/
+theorem volterra_normTree_scaled (A : Matrix ι ι R) (t : FiniteRootedTree) :
+    let d : R := ((t.order : ℕ) : R)
+    (d*(d+1)) • volterra A (normTree A t) =
+      (d+1) • (normTree A ((.leaf ◂ t) ◂ .leaf) - normTree A (.leaf ◂ (.leaf ◂ t))) -
+      d • (normTree A (.leaf ◂ (t ◂ .leaf)) - normTree A (.leaf ◂ (.leaf ◂ t))) := by
+  dsimp only
+  simp only [normTree_clock, normTree_unary, order, PNat.add_coe,
+    PNat.one_coe, Nat.cast_add, Nat.cast_one, map_smul, volterra, LinearMap.sub_apply,
+    LinearMap.comp_apply]
+  ext i
+  simp only [Pi.smul_apply, Pi.sub_apply, smul_eq_mul]
+  ring
+
 /-- The scaled commutator is a sum of differences of *equal-order* native trees.
 Its scalar factors are all units supplied by the achieved order itself. -/
 theorem volterra_treeSpace (ho : HasOrder p A b) (j : ℕ) (paid : j+2 ≤ p) :
@@ -54,13 +69,8 @@ theorem volterra_treeSpace (ho : HasOrder p A b) (j : ℕ) (paid : j+2 ≤ p) :
   have e₁ := normDiff_mem (j := j+2) A t₁ t₃ eo₁ (eo₁.symm ▸ h₃)
   have e₂ := normDiff_mem (j := j+2) A t₂ t₃ eo₂ (eo₂.symm ▸ h₃)
   have identity : (d*(d+1)) • volterra A (normTree A t) =
-      (d+1) • (normTree A t₁ - normTree A t₃) - d • (normTree A t₂ - normTree A t₃) := by
-    simp only [t₁, t₂, t₃, normTree_clock, normTree_unary, order, PNat.add_coe,
-      PNat.one_coe, Nat.cast_add, Nat.cast_one, map_smul, volterra, LinearMap.sub_apply,
-      LinearMap.comp_apply]
-    ext i
-    simp only [d, Pi.smul_apply, Pi.sub_apply, smul_eq_mul]
-    ring
+      (d+1) • (normTree A t₁ - normTree A t₃) - d • (normTree A t₂ - normTree A t₃) :=
+    volterra_normTree_scaled A t
   have hd : IsUnit d := ho.natCast_isUnit t.order.pos (by omega)
   have hd' : IsUnit (d+1) := by
     simpa only [d, Nat.cast_add, Nat.cast_one] using

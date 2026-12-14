@@ -2,13 +2,11 @@ module
 
 public import RKCert.ReviewedNative.Chronological.Compression
 
-import Mathlib.Tactic.Abel
-
 @[expose] public section
 
 /-! # A shared defect space on the square chronological band
 
-Scratch proof draft. Divided powers are supplied as columns and never
+Divided powers are supplied as columns and never
 encoded as Polynomial. Output weights may vanish (e.g. for reverse clocks).
 The exact same W absorbs both operator residuals. No induced action on a
 quotient by U is asserted.
@@ -59,20 +57,22 @@ private theorem normalized_columns_injective
     (U : Submodule K (Stages K (s + 1))) (E : Fin (d + 1) → Stages K (s + 1))
     (sep : ∀ a, Fintype.linearCombination K E a ∈ U → a = 0) :
     Function.Injective (Fintype.linearCombination K (fun k => normalize U (E k))) := by
-  classical
-  let N := normalize U
-  let E' (k : Fin (d + 1)) := N (E k)
   apply (injective_iff_map_eq_zero _).mpr
   intro a ha
-  change Fintype.linearCombination K E' a = 0 at ha
-  have eq : Fintype.linearCombination K E' a = N (Fintype.linearCombination K E a) := by
-    change (∑ j, a j • E' j) = N (∑ j, a j • E j)
-    rw [map_sum]
-    simp only [map_smul, E']
-  rw [eq] at ha
   apply sep a
   rw [← normalize_ker U, LinearMap.mem_ker]
-  exact ha
+  simpa only [Fintype.linearCombination_apply, map_sum, map_smul] using ha
+
+/-- If T takes U into V, changing the input by its lift changes the output
+only in V. This transports residuals without assuming that T preserves U. -/
+theorem normalize_transport {U V : Submodule K (Stages K s)} {T : Stages K s →ₗ[K] Stages K s}
+    (closed : U ≤ V.comap T) {v w : Stages K s} (h : w - T v ∈ V) :
+    normalize U w - normalize U (T (normalize U v)) ∈ V.map (normalize U) := by
+  have hw : T v - T (normalize U v) ∈ V := by
+    rw [← map_sub]
+    exact closed (sub_normalize_mem U v)
+  rw [← map_sub]
+  exact Submodule.mem_map_of_mem (by simpa only [sub_add_sub_cancel] using V.add_mem h hw)
 
 /-- Once the retained rows and their primitive action are known, both
 normalized defects are paid by the same restricted image of V. -/
@@ -91,7 +91,6 @@ private def residualBandOnRows
     ResidualBand K d (finrank K V - finrank K U) := by
   classical
   let N := normalize U
-  let C := LinearMap.mulLeft K x
   let E' (k : Fin (d + 1)) := N (E k)
   let S := N.comp T
   let restrict : Stages K (s + 1) →ₗ[K] (Fin (d + 1) → K) :=
@@ -105,26 +104,13 @@ private def residualBandOnRows
   refine ⟨fun i k => E' k (label i), fun i => x (label i), B, W, rank,
     independent, ?_, ?_⟩
   · intro k
-    let w := E k.castSucc - E' k.castSucc
-    have hw : w ∈ U := sub_normalize_mem U _
-    have hz : restrict (N (C w)) ∈ W :=
-      Submodule.mem_map_of_mem (Submodule.mem_map_of_mem (closedC hw))
-    have eq : N (C w) = ((k.val + 1 : ℕ) : K) • E' k.succ - C (E' k.castSucc) := by
-      change N (C (E k.castSucc - E' k.castSucc)) = _
-      rw [map_sub, map_sub]
-      change N (C (E k.castSucc)) - normalize U (C (normalize U (E k.castSucc))) = _
-      rw [normalize_on_diag U x, ← clock k, map_smul]
-    rw [eq] at hz
-    exact hz
+    have h := normalize_transport closedC (v := E k.castSucc) (w := ((k.val + 1 : ℕ) : K) • E k.succ)
+      (by rw [clock k, sub_self]; exact V.zero_mem)
+    rw [map_smul, normalize_on_diag] at h
+    exact Submodule.mem_map_of_mem (f := restrict) h
   · intro k
-    let w := E k.castSucc - E' k.castSucc
-    have hw : w ∈ U := sub_normalize_mem U _
-    have hz : restrict (N (E k.succ - T (E k.castSucc) + T w)) ∈ W :=
-      Submodule.mem_map_of_mem (Submodule.mem_map_of_mem (V.add_mem (prim k) (closedT hw)))
-    have eq : N (E k.succ - T (E k.castSucc) + T w) = E' k.succ - S (E' k.castSucc) := by
-      simp only [w, E', S, map_add, map_sub, LinearMap.comp_apply]
-      abel
-    rw [eq] at hz
+    have hz : restrict (E' k.succ - S (E' k.castSucc)) ∈ W :=
+      Submodule.mem_map_of_mem (normalize_transport closedT (prim k))
     convert hz using 1
     funext i
     change E' k.succ (label i) - (∑ j, B i j * E' k.castSucc (label j)) =
@@ -179,18 +165,13 @@ theorem causal_residualBand_exists
   · intro seed
     let n : K := ((d+1 : ℕ) : K)
     let v := E (Fin.last d)
-    let w := v - normalize U v
     let C := LinearMap.mulLeft K x
-    have hw : w ∈ U := sub_normalize_mem U v
-    have raw : n • T (normalize U v) - C (normalize U v) ∈ V := by
-      have e : n • T v - C v + C w - n • T w =
-          n • T (normalize U v) - C (normalize U v) := by
-        simp only [w, map_sub, smul_sub]
-        abel
-      rw [← e]
-      exact V.sub_mem (V.add_mem seed (closedC hw)) (V.smul_mem n (closedT hw))
-    have norm := Submodule.mem_map_of_mem (f := normalize U) raw
-    rw [map_sub, map_smul, normalize_on_diag U x] at norm
+    have closed : U ≤ V.comap (C - n • T) :=
+      fun _ hu => V.sub_mem (closedC hu) (V.smul_mem n (closedT hu))
+    have norm := normalize_transport closed (v := v) (w := 0)
+      (by rw [zero_sub, LinearMap.sub_apply, neg_sub]; exact seed)
+    rw [map_zero, zero_sub, ← map_neg, LinearMap.sub_apply, neg_sub, LinearMap.smul_apply,
+      map_sub, map_smul, normalize_on_diag U x] at norm
     let R : Stages K (s+1) →ₗ[K] Stages K (d+1) :=
       LinearMap.pi fun i => LinearMap.proj (L.label i)
     have paid : R (n • S (E' (Fin.last d)) - C (E' (Fin.last d))) ∈ P.W :=

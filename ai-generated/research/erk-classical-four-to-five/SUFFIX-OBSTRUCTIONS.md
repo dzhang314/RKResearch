@@ -1254,7 +1254,7 @@ This argument uses old quadrature exact through degree five. The next section tr
 
 ### Four and inexact five clocks at a full-rank aliased head
 
-For rational six-stage order-five heads with an alias and full \(E_3\), the minimum is nine in the [clean nonzero-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock). Without a clean nonzero clock, the result holds at **four** distinct old clocks and at **five** if the old rule [integrates degree five](#five-distinct-old-clocks-with-exact-degree-five-quadrature), the repeated clock is nonzero, or its two defects agree. At an [unequal repeated origin](#unequal-defects-at-the-repeated-origin), a cubic nonzero-clock interpolant or a dormant dirty stage also suffices. The remaining inexact five-clock case is the unequal origin with a quadratic interpolant and active dirty stage. At **six** old clocks the [affine test and splitting certificate](#an-affine-test-for-three-added-rows-at-an-aliased-head) give conditional results; a general nine-stage construction is not proved. The [ordered splitting surface](SPLITTING-SURFACE.md) also rules out a dominant rational parametrization of one regular precision-five chart, not individual rational continuations. Fewer than four rational old clocks are impossible by the degree-four obstruction above. In the covered cases the [prefix-null test](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) already gives the lower bound of nine.
+For rational six-stage order-five heads with an alias and full \(E_3\), the minimum is nine in the [clean nonzero-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock). Without a clean nonzero clock, the result holds at **four** distinct old clocks and at **five** if the old rule [integrates degree five](#five-distinct-old-clocks-with-exact-degree-five-quadrature), the repeated clock is nonzero, or its two defects agree. At an [unequal repeated origin](#unequal-defects-at-the-repeated-origin), the cubic and dormant cases use the earlier constructions; the [two-value cubic split](#a-split-from-two-polynomial-values-in-the-quadratic-case) handles the active quadratic case. Thus all five-clock cases in this class have a rational nine-stage continuation. At **six** old clocks the [affine test and splitting certificate](#an-affine-test-for-three-added-rows-at-an-aliased-head) give conditional results; a general nine-stage construction is not proved. The [ordered splitting surface](SPLITTING-SURFACE.md) also rules out a dominant rational parametrization of one regular precision-five chart, not individual rational continuations. Fewer than four rational old clocks are impossible by the degree-four obstruction above. In the covered cases the [prefix-null test](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) already gives the lower bound of nine.
 
 #### Common weight correction
 
@@ -1329,4 +1329,63 @@ with \(Q\) the fresh monic quadratic. Its quartic and cubic coefficients already
 * If \(k=\zeta\) is old nonzero and \(M(k)\ne0\), recycle \(k\) and the origin and add one fresh \(t\). The quadratic interpolant \(G\) off \(k\) among the nonzero sites has leading coefficient \(r\), since \(G_4-G=\gamma N_4/(X-k)\). Use \(\Phi=-R_0,\ Q=X-t\) and \(L=G-MQ/R_0\). The recycled \(k\) has \(G_4(k)\ne G(k)\), so its new weight is nonzero away from its pole. At the origin the numerator over \(N_4(0)Q(0)(L(0)-u)\) is \(-R_0(G(0)-u)\), nonzero because \(G(0)-u=\gamma N_4(0)M(k)/(\lambda k)\). Vary \(t\) to avoid the poles and collisions.
 * If \(M(\zeta)=0\) but \(\zeta=\theta\) is not old, take three fresh clocks. Now \(M=R_1(X-\theta)\). The polynomial \(F=(X-\theta)G_4-\gamma N_4\) is cubic with leading coefficient \(r\), \(F(\theta)=-\gamma N_4(\theta)\ne0\), and \(F(0)=-\theta u\) by (OC1). Choose split monic cubic \(Q\) with \(Q(\theta)=F(\theta)/r\ne0\), by fixing the product of the three offsets from \(\theta\). Set \(L=(F-rQ)/(X-\theta)\) and \(\Phi=-R_0(X-\theta)^2\). This pays (IC1) at each old nonzero clock, since \(g_s=F(s)/(s-\theta)\). At the origin \(rQ(0)=\theta(L(0)-u)\ne0\), and the correction \(\Phi(0)/(NQ)'(0)=\lambda/(N_4(0)(L(0)-u))\) is exactly the dirty origin's change in (AF1). Leave the pure old origin weight unchanged. All three fresh weights are nonzero.
 
-The affine criterion gives three physical rows in each case. For an inexact unequal origin with \(\lambda\ne0\) and \(\gamma=0\), these arguments do not prove a continuation.
+The affine criterion gives three physical rows in each of the cubic cases.
+
+#### A split from two polynomial values in the quadratic case
+
+It remains to treat an active dirty origin with a quadratic \(G_4\)
+and \(R_0\ne0\). Equation (OC1) gives \(G_4(0)=u\) since
+\(\lambda\ne0\) and \(\gamma=0\). The marked moments give
+\(\int_0^1 XG_4\,dX=\int_0^1 X^2G_4\,dX=0\). With
+\(g_2=[X^2]G_4\), put
+\begin{equation}
+ G_4(X)=g_2\left(X^2-\frac{6X}{5}+\frac3{10}\right),\qquad
+ K\coloneqq R_1-R_0g_2=\int_0^1 X^3G_4\,dX=\frac{g_2}{600}\ne0.
+ \tag{OC3}
+\end{equation}
+The integral identity for \(K\) subtracts the sole unpaid degree-five
+monomial from the old marked moment \(R_1\).
+
+Take a monic cubic \(Q\) on three fresh clocks, an affine \(L\) with \(L(0)=0\), and a quadratic numerator \(\Phi\) for the quadrature correction on \(NQ\). The correction at each site is \(\Phi(s)/(NQ)'(s)\). Its leading coefficient must be \(-R_0\): barycentric summation annihilates the first five monomial tests and corrects the degree-five moment by \(-R_0\). Give the entire corrected origin total to the old pure origin and set the dirty weight to zero. This satisfies the affine weight relation (AF1) at both origins, with no assumption that the pure weight stays unchanged. At a nonzero old singleton, (AF1) is precisely \(\Phi(s)(G_4(s)-L(s))+M(s)Q(s)=0\). The leading coefficient of that polynomial is \(K\), so the four singleton equations are equivalent to
+\[
+                        \Phi(G_4-L)+MQ=K N_4.                           \tag{OC4}
+\]
+Thus it is enough to split \(Q\) rationally with three distinct fresh roots and nonzero new weights.
+
+**Prescribe two values of \(Q\).** Choose a free rational \(a\ne0\), put \(b=3/(10a)\), and set \(L=g_2(a+b-6/5)X\). Then \(G_4-L=g_2(X-a)(X-b)\). Avoid \(a=b\), old sites, and zeros of \(M\) at \(a,b\). Write
+\[
+ U=K N_4(a)/M(a),\quad V=K N_4(b)/M(b),\quad
+ r=U/V,\quad s=(b-a)^3/V .
+\]
+The three rational numbers
+\[
+          \frac{r(s+1)}{r-s},\qquad
+          \frac{r-s}{r+1},\qquad
+          \frac{r+1}{s+1}
+\]
+have product \(r\); their complements have product \(s\). For each of them, denoted \(w\), use the prospective new clock \(x=(a-bw)/(1-w)\). The corresponding monic cubic satisfies \(Q(b)=(b-a)^3/s=V\) and \(Q(a)=rV=U\).
+
+**Avoid the exceptional parameters.** Put \(\delta=a-b\). The three clock functions, in the order just given, are
+\[
+ b+\frac{V(U+\delta^3)}{\delta^2(U+V)},\qquad
+ b+\frac{\delta(U+V)}{V-\delta^3},\qquad
+ b-\frac{\delta(V-\delta^3)}{U+\delta^3}.
+\]
+As \(a\) tends to infinity, \(V\to K N_4(0)/\lambda\ne0\), and the first function is \(3/(10a)+O(a^{-2})\). If \(R_1\ne0\) and \(\kappa=K/R_1\ne-1\), the other two have leading terms \(-\kappa a\) and \(a/(\kappa+1)\), distinct over \(\mathbb Q\) since \(\kappa^2+\kappa+1\ne0\). If \(\kappa=-1\), \(U+\delta^3\) has degree at most two at infinity and is not identically zero: an identity would be \(a^3N_4(a)=(a-\theta)(a^2-3/10)^3\) with \(\theta=-\lambda/R_1\ne0\), impossible at \(a=0\). Then the last function has pole order at least two, while the second has pole order one. If \(R_1=0\), the second has pole order two and the last tends to \(\lambda/K\ne0\). The last is not constant: its values at \(a=\pm\sqrt{3/10}\) are those two distinct numbers, since \(\delta=0\) and \(U\ne0\) there. This evaluation is only a check of a rational-function identity, not a choice of irrational coefficients.
+
+Consequently \(r-s,r+1,s+1\) are not identically zero, none of the three clock functions is identically a fixed old clock or zero, and they are pairwise unequal as rational functions. Exclude their finitely many rational poles and collisions. With \(Q\) on the resulting fresh roots, \(K N_4-MQ\) vanishes at \(a,b\), so \(\Phi=(K N_4-MQ)/(G_4-L)\) is polynomial of degree two and leading coefficient \((K-R_1)/g_2=-R_0\). The new clocks avoid \(a,b\) because the two prescribed values are nonzero. At each new clock \(x\),
+\[
+                            \Phi(x)=K N_4(x)/(G_4-L)(x)\ne0.
+\]
+The old singletons likewise avoid the two zeros of \(G_4-L\), so there is no incompatible old pole. This supplies (OC4), all old weight relations, and nonzero fresh weights. The affine criterion now constructs the three physical rows.
+
+**Exact order.** If \(S_o,S_n\) are the old and new clock sums and \(R_6=b_H^{\mathsf T}\mathbf c^{\odot6}-1/7\), the new degree-six quadrature residual is
+\[
+            R_6-\frac{R_1}{g_2}S_o-\frac{\lambda}{g_2}
+                   +\frac{K}{g_2} S_n-R_0(a+b).
+\]
+Indeed the correction at degree six is \([X]\Phi-R_0(S_o+S_n)\), and comparison of \(X^3\) in (OC4) gives \([X]\Phi\). This residual is not identically zero. For \(R_1=0\) or \(\kappa=-1\), the new clock sum has pole order at least two at infinity. Otherwise the residual's coefficient of \(a\) is
+\[
+                     -\frac{K}{g_2}\,\frac{\kappa^3-\kappa+1}{\kappa(\kappa+1)}\ne0,
+\]
+since the monic cubic in the numerator has no rational root. Excluding its finitely many additional zeros makes the seventh-order bush fail. Thus the continuation has exact order six over \(\mathbb Q\). The alias obstruction excludes two added rows, so nine is minimal for this fixed head. This closes the stated five-clock branch, not the outstanding six-distinct-clock cases. The [exact control](verify-two-point-origin-continuation.py) fixes an actual head with \(R_1=0\), reuses the existing physical row reconstruction, and checks all 17 old and 37 extended rooted equations. Its seventh-order bush fails.

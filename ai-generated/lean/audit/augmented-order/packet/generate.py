@@ -1,0 +1,518 @@
+"""Rebuild the archived ERK integer-packet certificates, directly in module form."""
+import argparse
+from fractions import Fraction
+from functools import cache
+from hashlib import sha256
+from itertools import pairwise
+import json
+from math import factorial, lcm
+from pathlib import Path
+import subprocess
+import sys
+
+REF = "bcd8fc0d5f518415ccec11e7f5e0e7feaa4a5a4a"
+DIRECTORY = "ai-generated/research/erk-signed-reverse"
+DIGESTS = {
+    "augmented_span.py": "3f6d029f7b2dcb0ccca1330529c01ea45f9b7c1c605b928254822f6fc08e5ecf",
+    "tableau-11-weighted.json": "5e674b8cff3abc9d9a20f59a080be13665f8bddd3d58774949dc059cc993cce6",
+    "witness-11-weighted.json": "cab0e5c0c9cd3022babc72f26894565ca0f651f86d280ad67a221f1c287079fa",
+    "order-13-factorial-29/tableau-13-factorial-29.json": "3e2ff508c8b001f90e1a184424c091f6ca64a653255e2930888bc73db0785593",
+    "order-13-factorial-29/witness-13-factorial-29.json": "228543cb3b650ed1159dfb2773c51369b4f8f90bc0b30bc4e985c4873de236d1",
+}
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("repo", type=Path)
+parser.add_argument("order", type=int, choices=(11, 13))
+args = parser.parse_args()
+if not __debug__:
+    parser.error("generation requires Python assertions")
+if Path("core").exists() or Path("core").is_symlink():
+    parser.error("use a fresh working directory without core/")
+sys.set_int_max_str_digits(0)  # packed natural numbers may have thousands of digits
+
+p = args.order
+if p == 11:
+    s, name, next_name = 23, "Eleven", "twelve"
+    stem, tag, block = "", "11-weighted", 0
+    check_starts = branch_starts = (1, 5, 8, 10, 11)
+else:
+    s, name, next_name = 29, "Thirteen", "fourteen"
+    stem, tag, block = "order-13-factorial-29/", "13-factorial-29", 8
+    check_starts = (1, 5, 8, 10, 11, 12, 13)
+    branch_starts = (1, 5, 7, 8, 9, 10, 11, 12, 13)
+k = s + 1
+grades = range(1, p + 1)
+prefix = f"ERK{p}Augmented"
+ns = f"RKResearch.Certified.Graded.AugmentedOrder.Order{name}"
+
+
+def pinned(filename):
+    data = subprocess.check_output(
+        ["git", "-C", args.repo, "show", f"{REF}:{DIRECTORY}/{filename}"])
+    if sha256(data).hexdigest() != DIGESTS[filename]:
+        raise ValueError(f"pinned content mismatch: {filename}")
+    return data
+
+
+engine = {}
+exec(compile(pinned("augmented_span.py"), "augmented_span.py", "exec"), engine)
+tableau = json.loads(pinned(f"{stem}tableau-{tag}.json"))
+witnesses = json.loads(pinned(f"{stem}witness-{tag}.json"))
+A = [list(map(Fraction, r)) for r in tableau["A"]]
+weights = list(map(Fraction, tableau["b"]))
+assert len(A) == len(weights) == s and all(len(r) == i for i, r in enumerate(A))
+D = lcm(*(x.denominator for r in A for x in r), *(x.denominator for x in weights))
+assert str(D) == tableau["coefficient_common_denominator"] and factorial(p)**4 % D == 0
+B = [[(j, int(D*x)) for j, x in enumerate(r) if x] for r in A]
+b = [int(D*x) for x in weights]
+
+
+def branch(n, v):
+    return [n*sum(a*v[i] for i, a in r) for r in B] + [D*v[-1]]
+
+
+# Normalize every pivot in a grade to one common positive scale. This is
+# integer arithmetic; no pivot becomes a unit hypothesis in the target.
+scale, pivots, rows, images = {}, {}, {}, {}
+for n, basis in engine["_graded_bases"](p, B, D, engine["_rational_rows"], engine["_primitive"]):
+    pivots[n] = [next(i for i, x in enumerate(r) if x) for r in basis]
+    pairs = list(zip(pivots[n], basis, strict=True))
+    scale[n] = lcm(*(abs(r[i]) for i, r in pairs))
+    rows[n] = [[x*(scale[n]//r[i]) for x in r] for i, r in pairs]
+    images[n] = [branch(n, r) for r in rows[n]]
+    for j, r in enumerate(rows[n]):
+        assert all(r[i] == (scale[n] if t == j else 0) for t, i in enumerate(pivots[n]))
+        assert engine["_defect"](n, b, D, r) == 0
+
+grafts = 0
+for n in grades:
+    for a in range(1, n):
+        for v in rows[a]:
+            for y in images[n-a]:
+                u = [x*w for x, w in zip(v, y, strict=True)]
+                coeffs = [(u[i], r) for i, r in zip(pivots[n], rows[n], strict=True)]
+                assert all(scale[n]*x == sum(c*r[i] for c, r in coeffs) for i, x in enumerate(u))
+                grafts += 1
+
+
+def pack_block(xs):
+    width = max(map(abs, xs)).bit_length() + 1
+    base = 1 << width
+    z = sum((x % base) << (i*width) for i, x in enumerate(xs))
+    for i, x in enumerate(xs):
+        c = (z >> (i*width)) % base
+        assert (c if c < base//2 else c-base) == x
+    return f"({width}, {z})"
+
+
+def pack(xs):
+    if not block:
+        return pack_block(xs)
+    chunks = (pack_block(xs[i:i+block]) for i in range(0, len(xs), block))
+    return "#[" + ", ".join(chunks) + "]"
+
+
+def array(vectors):
+    return "#[\n  " + ",\n  ".join(map(pack, vectors)) + "\n]"
+
+
+def imports(*modules):
+    return "".join(f"public import RKCert.ReviewedNative.{m}\n" for m in modules)
+
+
+def groups(starts):
+    return enumerate((range(a, b) for a, b in pairwise(starts + (p+1,))), 1)
+
+
+def cases(label):
+    return "".join(f"  | {n} => {label}{n}\n" for n in grades) + f"  | _ => {label}1"
+
+
+def data_modules():
+    if block:
+        comment = "Each short block of entries is stored as signed digits in one natural number."
+        packed_type, var, idx = "Array (ℕ × ℕ)", "w", f"(i % {block})"
+        lookup = f"  let w := x[i / {block}]!\n"
+    else:
+        comment = "A row is stored as signed, fixed-width digits in one natural number."
+        packed_type, var, idx, lookup = "ℕ × ℕ", "x", "i", ""
+    header = "@[expose] public section\n\n"
+    start = f"namespace {ns}\n\nnoncomputable section\n"
+    end = f"end\nend {ns}\n"
+    dense = [dict(r) for r in B]
+    data = f"""module
+
+{imports("AugmentedIntegerPacket")}
+{header}/-! Integer generator data for the {s}-stage uniform order-{p} tableau.
+Integer Gaussian-elimination multipliers do not enter the target domain. -/
+
+{start}
+-- {comment}
+abbrev PackedRow := {packed_type}
+
+def read (x : PackedRow) (i : ℕ) : ℤ :=
+{lookup}  let base := (1 : ℕ) <<< {var}.1
+  let c := ({var}.2 >>> ({idx} * {var}.1)) % base
+  if c < base / 2 then c else (c : ℤ) - base
+
+def D : ℤ := {D}
+
+def rawB : Array PackedRow := {array([r.get(i, 0) for i in range(s)] for r in dense)}
+
+def B (i j : Fin {s}) : ℤ := if j < i then read rawB[i.val]! j.val else 0
+
+def rawb : PackedRow := {pack(b)}
+
+def bD (i : Fin {s}) : ℤ := read rawb i.val
+
+def makeCol (v : PackedRow) : ICol {s} :=
+  (fun i => read v i.val, read v {s})
+
+def packet1 : IntegerPacket {s} :=
+  ⟨1, 1, fun _ => 0, fun _ => 1⟩
+"""
+    for n in range(2, p+1):
+        data += f"""
+def rows{n} : Array PackedRow := {array(rows[n])}
+
+def pivot{n} : Array (Fin {k}) := #{pivots[n]}
+
+def packet{n} : IntegerPacket {s} :=
+  ⟨{len(rows[n])}, {scale[n]}, fun i => pivot{n}[i.val]!, fun i => makeCol rows{n}[i.val]!⟩
+"""
+    yield "Data", data + f"\ndef packets : ℕ → IntegerPacket {s}\n{cases('packet')}\n" + end
+
+    deps = ["AugmentedPacketPivots"]
+    for part, band in groups(branch_starts):
+        text = f"module\n\n{imports(prefix+'Data')}\n{header}{start}"
+        for n in band:
+            text += f"\ndef branches{n} : Array PackedRow := {array(images[n])}\n"
+        deps.append(f"{prefix}Branches{part}")
+        yield f"Branches{part}", text + end
+
+    text = f"""module
+
+{imports(*deps)}
+{header}{start}
+def rawBranches : ℕ → Array PackedRow
+{cases("branches")}
+
+def transforms (n : ℕ) (j : Fin (packets n).rank) : ICol {s} :=
+  makeCol (rawBranches n)[j.val]!
+
+"""
+    for n in grades:
+        free = sorted(set(range(k)) - set(pivots[n]))
+        text += f"""def nonpivot{n} : Fin {len(free)} → Fin {k} :=
+  fun i => (#{free} : Array (Fin {k}))[i.val]!
+
+"""
+    yield "Transforms", text + end
+
+
+def batched(n):
+    return p >= 13 and n >= 8
+
+
+def branch_check(n):
+    def statement(label, bound, j):
+        return f"""{label} : ∀ (j : Fin {bound}) (i : Fin {k}),
+    entry i (branch B D {n} ((packets {n}).rows {j})) = entry i (transforms {n} {j}) := by
+"""
+    rank = f"(packets {n}).rank"
+    goal = statement(f"theorem branch{n}_ok", rank, "j")
+    if not batched(n):
+        return goal + "  decide +kernel\n"
+
+    # Bound the kernel's work per theorem, then cover the original domain.
+    r = len(rows[n])
+    runs = [(off, min(4, r-off)) for off in range(0, r, 4)]
+    text = ""
+    for off, count in runs:
+        arg = f"(batchIndex (r := {rank}) {off} (by decide) j)"
+        text += statement(f"private theorem branch{n}_batch{off}", count, arg)
+        text += "  decide +kernel\n\n"
+    split = " ∨ ".join(f"({off} ≤ j.val ∧ j.val < {off+count})" for off, count in runs)
+    arms = " | ".join(["⟨hlo,hhi⟩"] * len(runs))
+    text += goal + f"""  intro j i
+  have jlt : j.val < {r} := j.isLt
+  rcases (show {split} from by omega) with {arms}
+"""
+    for off, count in runs:
+        text += f"""  · let l : Fin {count} := ⟨j.val-{off}, by omega⟩
+    have eq : batchIndex (r := {rank}) {off} (by decide) l = j := by
+      apply Fin.ext
+      change {off}+(j.val-{off})=j.val
+      omega
+    exact eq ▸ branch{n}_batch{off} l i
+"""
+    return text
+
+
+options = "set_option maxRecDepth 8192\nset_option maxHeartbeats 2000000\n"
+
+
+def checks(band):
+    text = f"""module
+
+{imports(prefix+"Transforms")}
+public section
+
+open scoped BigOperators
+
+namespace {ns}
+
+{options}"""
+    if any(map(batched, band)):
+        text += """
+private def batchIndex {k r : ℕ} (off : ℕ) (h : off + k ≤ r) (j : Fin k) : Fin r :=
+  ⟨off+j.val, (Nat.add_lt_add_left j.isLt off).trans_le h⟩
+
+"""
+    for n in band:
+        text += f"""
+{branch_check(n)}
+theorem silent{n}_ok : ∀ i : Fin (packets {n}).rank,
+    balance bD D {n} ((packets {n}).rows i) = 0 := by
+  decide +kernel
+"""
+        if n == 1:
+            continue
+        text += f"""
+private theorem diag{n} : ∀ i j, entry ((packets {n}).pivot i) ((packets {n}).rows j) =
+    if j=i then (packets {n}).scale else 0 := by
+  decide +kernel
+
+private theorem cover{n} : ∀ j, (∃ i, (packets {n}).pivot i=j) ∨
+    (∃ i, nonpivot{n} i=j) := by
+  decide +kernel
+"""
+        for a in range(1, n):
+            m = n-a
+            binders = f"(i : Fin (packets {a}).rank) (j : Fin (packets {m}).rank)"
+            product = f"((packets {a}).rows i * transforms {m} j)"
+            text += f"""
+
+private theorem projected{a}_{m} : ∀ {binders} l,
+    (packets {n}).scale * entry (nonpivot{n} l) {product} =
+      ∑ k : Fin (packets {n}).rank, entry ((packets {n}).pivot k) {product} *
+        entry (nonpivot{n} l) ((packets {n}).rows k) := by
+  decide +kernel
+
+theorem closure{a}_{m}_ok : ∀ {binders}, (packets {n}).rep {product} :=
+  fun i j => IntegerPacket.rep_of_nonpivots _ nonpivot{n} diag{n} cover{n} _ (projected{a}_{m} i j)
+"""
+    return text + f"\nend {ns}\n"
+
+
+# The order-eleven archive exposes separate order and next-order endpoints.
+exclusion = "noOrderTwelve" if p == 11 else "noOrderNext"
+
+
+def wrapper():
+    def split(var, bound):
+        disj = " ∨ ".join(f"{var} = {i}" for i in range(1, bound+1))
+        return f"rcases (show {disj} from by omega) with " + " | ".join(["rfl"]*bound)
+
+    def apply_all(label):
+        return "".join(f"  · exact {label}{n}_ok\n" for n in grades)
+
+    deps = imports(*(f"{prefix}Checks{i}" for i, _ in groups(check_starts)))
+    desc, nontrivial, goal, proof = "order at least", "", "", ""
+    if p != 11:
+        deps += "\n" + imports(prefix+"Witness")
+        desc, nontrivial = "exact order", " [Nontrivial R]"
+        goal = f" ∧ ¬ HasOrder {p+1} A b"
+        proof = f",\n    {exclusion} f hA hb ⟨d,hd⟩"
+
+    text = f"""module
+
+{deps}
+public section
+
+namespace {ns}
+
+
+open RKResearch
+
+theorem D_unit {{R : Type*}} [CommRing R] (h : IsUnit ((Nat.factorial {p} : ℕ) : R)) :
+    IsUnit ((Int.castRingHom R) D) := by
+  have e : (((Nat.factorial {p} : ℕ) : ℤ) ^ 4) = D * {factorial(p)**4//D} := by decide
+  have v := congrArg (Int.castRingHom R) e
+  rw [map_pow, map_natCast, map_mul] at v
+  exact isUnit_of_mul_isUnit_left (v ▸ h.pow 4)
+
+private theorem packet_leaf : 1 ∈ (packets 1).span :=
+  Submodule.subset_span ⟨(0 : Fin 1), rfl⟩
+
+private theorem packet_denom (n : ℕ) (hn : 0 < n) (hp : n ≤ {p}) : (packets n).scale ≠ 0 := by
+  {split("n", p)} <;> decide
+
+private theorem packet_branches (n : ℕ) (hn : 0 < n) (hp : n ≤ {p}) :
+    ∀ j i, entry i (branch B D n ((packets n).rows j)) = entry i (transforms n j) := by
+  {split("n", p)}
+{apply_all("branch")}
+private theorem packet_silent (n : ℕ) (hn : 0 < n) (hp : n ≤ {p}) :
+    ∀ i, balance bD D n ((packets n).rows i) = 0 := by
+  {split("n", p)}
+{apply_all("silent")}
+private theorem packet_closed (a n : ℕ) (ha : 0 < a) (hn : 0 < n) (hp : a+n ≤ {p}) :
+    ∀ i j, (packets (a+n)).rep ((packets a).rows i * transforms n j) := by
+  {split("a", p-1)}
+"""
+    for a in range(1, p):
+        text += f'  · {split("n", p-a)}\n'
+        bullet = "" if a == p-1 else "· "
+        text += "".join(f"    {bullet}exact closure{a}_{n}_ok\n" for n in range(1, p-a+1))
+
+    # Preserve the stricter 13! wording of the historical ERK11 comment only.
+    return text + f"""
+/-- The archived literal gives a {s}-stage ERK method of {desc}
+{p} in every coefficient ring in which {13 if p == 11 else p}! is a unit. -/
+theorem exists_{s} {{R : Type*}} [CommRing R]{nontrivial} (h : IsUnit ((Nat.factorial {p} : ℕ) : R)) :
+    ∃ (A : Matrix (Fin {s}) (Fin {s}) R) (b : Fin {s} → R),
+      (∀ i j, i ≤ j → A i j = 0) ∧ HasOrder {p} A b{goal} := by
+  let f := Int.castRingHom R
+  obtain ⟨d, hd⟩ := D_unit h
+  let A := (↑d⁻¹ : R) • (Matrix.map B f)
+  let b := (↑d⁻¹ : R) • (f ∘ bD)
+  have hu : f D * (↑d⁻¹ : R) = 1 := by rw [← hd]; exact d.mul_inv
+  have hA : Matrix.map B f = f D • A := by
+    change _ = f D • ((↑d⁻¹ : R) • Matrix.map B f)
+    rw [smul_smul, hu, one_smul]
+  have hb : f ∘ bD = f D • b := by
+    change _ = f D • ((↑d⁻¹ : R) • (f ∘ bD))
+    rw [smul_smul, hu, one_smul]
+  refine ⟨A, b, ?_, IntegerPacket.hasOrder f hA hb ⟨d,hd⟩ packets transforms packet_leaf
+    packet_denom packet_branches packet_closed packet_silent{proof}⟩
+  intro i j hij
+  change (↑d⁻¹ : R) * f (B i j) = 0
+  have e : B i j = 0 := by simp [B, not_lt_of_ge hij]
+  rw [e, map_zero, mul_zero]
+
+end {ns}
+"""
+
+
+def witness():
+    # Memoize shared subtrees and the left prefixes used for grafts.
+    bank = []
+
+    def shape(tree):
+        return tuple(map(shape, tree))
+
+    @cache
+    def augment(t):
+        if not t:
+            v = [1]*k
+            bank.append((1, v, None, None))
+            return 0, 1, v
+        h, n, r = augment(t[:-1])
+        j, m, z = augment(t[-1])
+        v = [x*y for x, y in zip(r, branch(m, z), strict=True)]
+        bank.append((n+m, v, h, j))
+        return len(bank)-1, n+m, v
+
+    indices, balances, defects = [], [], []
+    for tree, w in witnesses:
+        i, n, v = augment(shape(tree))
+        u = engine["_defect"](n, b, D, v)
+        assert n == p+1 and Fraction(u, D**n) == Fraction(w)
+        indices.append(i)
+        balances.append(u)
+        defects.append(Fraction(w))
+    q = lcm(*(w.denominator for w in defects))
+    a, c = [int(w*q) for w in defects]
+    x = pow(a, -1, abs(c))
+    y = (1-a*x)//c
+    assert q*(x*balances[0]+y*balances[1]) == D**(p+1)
+    first, second = indices
+
+    text = f"""module
+
+{imports(prefix+"Data")}
+@[expose] public section
+
+open RKResearch FiniteRootedTree
+open scoped FiniteRootedTree
+
+namespace {ns}
+
+{options}
+noncomputable section
+
+private def t0 := FiniteRootedTree.leaf
+private def v0 : ICol {s} := 1
+
+private theorem col0 : column B D t0 = v0 := column_leaf B D
+"""
+    for i, (_, v, h, j) in enumerate(bank[1:], 1):
+        m = bank[j][0]
+        simp = ", ".join(sorted({f"col{h}", f"col{j}"}))
+        text += f"""
+private def t{i} := t{h} ◂ t{j}
+private def v{i} : ICol {s} := makeCol {pack(v)}
+
+private theorem arithmetic{i} : ∀ k : Fin {k},
+    entry k (graft B D {m} v{h} v{j}) = entry k v{i} := by
+  decide +kernel
+
+private theorem col{i} : column B D t{i} = v{i} := by
+  calc
+    column B D t{i} = graft B D t{j}.order (column B D t{h}) (column B D t{j}) :=
+      column_join B D t{h} t{j}
+    _ = v{i} := by
+      change graft B D {m} (column B D t{h}) (column B D t{j}) = _
+      simp only [{simp}]
+      exact entries_injective (funext arithmetic{i})
+"""
+    return text + f"""
+private theorem bezout :
+    {q} * ({x} * balance bD D {p+1} (column B D t{first}) +
+           ({y}) * balance bD D {p+1} (column B D t{second})) = D ^ {p+1} := by
+  rw [col{first}, col{second}]
+  decide +kernel
+
+/-- The same integer tableau cannot have order {next_name} after any
+nonzero scalar change that inverts its denominator. -/
+theorem {exclusion} {{R : Type*}} [CommRing R] [Nontrivial R] (f : ℤ →+* R)
+    {{A : Matrix (Fin {s}) (Fin {s}) R}} {{b : Fin {s} → R}}
+    (hA : Matrix.map B f = f D • A) (hb : f ∘ bD = f D • b) (hD : IsUnit (f D)) :
+    ¬ HasOrder {p+1} A b := by
+  intro h
+  have eval (t : FiniteRootedTree) (ho : (t.order : ℕ) = {p+1}) :
+      f (balance bD D {p+1} (column B D t)) = 0 := by
+    have e := (hasOrder_iff_exactSpan_le f hA hb hD).mp h _ t.order.pos ho.le
+      (column_mem_exactSpan B D t)
+    change f (balance bD D t.order (column B D t)) = 0 at e
+    simpa only [ho] using e
+  have e := congrArg f bezout
+  simp only [map_mul, map_add, map_pow, eval t{first} (by decide), eval t{second} (by decide), mul_zero,
+    add_zero] at e
+  exact (hD.pow {p+1}).ne_zero e.symm
+
+end
+end {ns}
+"""
+
+
+def modules():
+    yield from data_modules()
+    for part, band in groups(check_starts):
+        yield f"Checks{part}", checks(band)
+    yield "Witness", witness()
+    yield "", wrapper()
+
+
+# Check the complete file list, not just the subset named in a manifest.
+root = Path("core/RKCert/ReviewedNative")
+manifest = Path(__file__).resolve().parents[1] / f"erk{p}" / "GENERATED-SHA256SUMS"
+files = {root / f"{prefix}{part}.lean": source.encode() for part, source in modules()}
+sums = "".join(f"{sha256(data).hexdigest()}  {path.as_posix()}\n"
+               for path, data in sorted(files.items()))
+if sums != manifest.read_text(encoding="ascii"):
+    raise SystemExit(f"generated module names or hashes differ from {manifest}")
+root.mkdir(parents=True)
+for path, data in files.items():
+    path.write_bytes(data)
+print(f"ERK{p}: {grafts} graft pairs; {len(files)} modules, {sum(map(len, files.values()))} bytes; hashes OK")

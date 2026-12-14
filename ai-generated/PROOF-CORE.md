@@ -152,8 +152,13 @@ The [native augmented certificate](lean/audit/augmented-order/README.md)
 proves the bilinear recurrence, sufficiency on generator pairs, and the
 exact order criterion after a coefficient map. A small Lean fixture
 uses the same integer tableau data to prove order at least three
-modulo 25 and to disprove it modulo 125. Both Lean pins passed; the
-high-order Python tableaux are not thereby Lean certificates.
+modulo 25 and to disprove it modulo 125. The same integer-packet
+proof now certifies the archived [ERK11](lean/audit/augmented-order/erk11/README.md)
+and [ERK13](lean/audit/augmented-order/erk13/README.md) literals,
+including exactness after coefficient change, on both Lean pins.
+Their generator reproduces checked modules without storing them
+or duplicating the source tableau. Other high-order Python tableaux
+do not inherit Lean certification.
 
 ## Transporting coefficient hypotheses
 

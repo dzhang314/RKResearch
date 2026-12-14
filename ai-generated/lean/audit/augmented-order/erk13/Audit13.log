@@ -1,0 +1,11 @@
+@exists_29 : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R],
+  IsUnit ↑(Nat.factorial 13) →
+    ∃ A b, (∀ (i j : Fin 29), i ≤ j → A i j = 0) ∧ RKResearch.HasOrder 13 A b ∧ ¬RKResearch.HasOrder 14 A b
+'RKResearch.Certified.Graded.AugmentedOrder.OrderThirteen.exists_29' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@noOrderNext : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R] (f : ℤ →+* R) {A : Matrix (Fin 29) (Fin 29) R}
+  {b : Fin 29 → R}, Matrix.map B ⇑f = f D • A → ⇑f ∘ bD = f D • b → IsUnit (f D) → ¬RKResearch.HasOrder 14 A b
+'RKResearch.Certified.Graded.AugmentedOrder.OrderThirteen.noOrderNext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

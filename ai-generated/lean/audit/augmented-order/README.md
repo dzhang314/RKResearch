@@ -54,3 +54,68 @@ lake env lean -DwarningAsError=true audit/augmented-order/AuditPacketConcrete.le
 The [archived 23-stage ERK11 replay](erk11/README.md) scales the same
 certificate to 640 graft pairs and an exact next-order exclusion on both
 pins. The generated modules are reproducible, not stored twice.
+
+The [29-stage ERK13 certificate](erk13/README.md) checks exact order
+thirteen with the same packet theorem. Both instances use the
+[same generator](packet/generate.py). It writes the final Lean modules
+directly, without intermediate JSON or text-rewriting passes.
+
+## Generate and check both packets
+
+From a checkout containing Git object
+`bcd8fc0d5f518415ccec11e7f5e0e7feaa4a5a4a`, use Python 3.11 or newer.
+The generator verifies SHA-256 digests before using the archived
+basis code, tableau and two next-order witnesses. It checks the full
+list of module paths and hashes before writing a new `core/` tree.
+This step reproduces the sources; it does not run Lean.
+
+~~~sh
+set -eu
+repo=$(git rev-parse --show-toplevel)
+audit="$repo/ai-generated/lean/audit/augmented-order"
+work=$(mktemp -d)
+for p in 11 13; do
+  mkdir "$work/$p"
+  (
+    cd "$work/$p"
+    sh "$audit/packet/reproduce.sh" "$repo" "$p"
+    sha256sum -c "$audit/erk$p/GENERATED-SHA256SUMS"
+  )
+done
+~~~
+
+## Lean overlay
+
+The import root of each packet is `core/`, not `core/RKCert/`.
+For a targeted build on the checked-in pin, continue in Bash.
+Keep the package's `../..` dependency on `RKResearch` intact and
+merge the generated `RKCert/` trees into the same source root as
+the shared lemmas. This temporary package leaves the checkout alone.
+
+~~~bash
+set -eo pipefail
+pkg="$work/tree"
+lean=ai-generated/lean
+native="$lean/RKCert/ReviewedNative"
+mkdir "$pkg"
+git -C "$repo" archive HEAD -- \
+  RKResearch RKResearch.lean lakefile.lean lake-manifest.json lean-toolchain \
+  "$lean"/{lakefile.toml,lake-manifest.json,lean-toolchain} \
+  "$native"/{RootMomentCuts,BushyMoments,GradedColumns,SufficientGradedFlags}.lean \
+  "$native"/{AugmentedOrderCertificate,AugmentedIntegerPacket,AugmentedPacketPivots}.lean |
+  tar -xf - -C "$pkg"
+cd "$pkg/$lean"
+cp "$work"/{11,13}/core/RKCert/ReviewedNative/*.lean RKCert/ReviewedNative/
+cp "$audit"/erk{11,13}/Audit*.lean .
+lake build RKCert.ReviewedNative.ERK11Augmented \
+  RKCert.ReviewedNative.ERK11AugmentedWitness RKCert.ReviewedNative.ERK13Augmented
+for endpoint in Audit11 Audit11Witness Audit13; do
+  lake env lean -DwarningAsError=true "$endpoint.lean" > "$endpoint.log"
+  case "$endpoint" in Audit13) p=13 ;; *) p=11 ;; esac
+  diff -u "$audit/erk$p/$endpoint.log" "$endpoint.log"
+done
+~~~
+
+The recorded checks are targeted module replays with matching Lean
+and Mathlib versions, not a whole-package build. For another pin,
+use its corresponding dependency checkout and toolchain together.

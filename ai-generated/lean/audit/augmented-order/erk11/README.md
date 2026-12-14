@@ -21,25 +21,26 @@ No pivot multiplier is inverted in the target ring.
 
 ## Reproduce
 
-From a checkout containing this directory, run the generator in a
-fresh working directory. It reads the archived tableau, witnesses,
-and basis code from a digest-checked Git revision.
+Use the [shared generation and Lean overlay recipe](../README.md#generate-and-check-both-packets).
+The compatibility command `sh "$audit/erk11/reproduce.sh" "$repo"`
+selects order 11 in a fresh working directory. The [manifest](GENERATED-SHA256SUMS)
+and [replay receipt](REPLAY.json) are unchanged: 14 modules, 178,835
+bytes, with separate [order](Audit11.lean) and [exclusion](Audit11Witness.lean)
+endpoints checked on Lean/Mathlib 4.34.1 and 4.36.0. The archived
+comment at `exists_23` says `13!`; its [theorem type](Audit11.log)
+requires only `11!`. Preserving the comment preserves the source hash.
+
+To replay the original standalone scripts rather than the shared
+generator, extract the original packet from its exact Git revision:
 
 ~~~sh
+set -eu
 repo=$(git rev-parse --show-toplevel)
-packet="$repo/ai-generated/lean/audit/augmented-order/erk11"
+old=c4245e9841186c54aed10e68e514823c32e4b6b7
+packet=ai-generated/lean/audit/augmented-order/erk11
 work=$(mktemp -d)
-cp "$packet"/*.py "$packet"/reproduce.sh "$work/"
-cd "$work"
+git -C "$repo" archive "$old" "$packet" | tar -xf - -C "$work"
+cd "$work/$packet"
 sh reproduce.sh "$repo"
-sha256sum -c "$packet"/GENERATED-SHA256SUMS
+sha256sum -c GENERATED-SHA256SUMS
 ~~~
-
-The fourteen generated Lean modules total 178,835 bytes. They are
-not checked in: the generator reproduces the exact sources, and
-the [receipt](REPLAY.json) records both runs. Use a temporary Lean
-checkout or an overlay for the generated modules. Their import
-root is `core`; the endpoint sources are `Audit11.lean` and
-`Audit11Witness.lean` in this packet. The two endpoints were checked
-on Lean/Mathlib 4.34.1 and 4.36.0, with matching output and no
-admitted proofs. No 4.37 RC or whole-package claim is made.

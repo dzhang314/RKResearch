@@ -333,6 +333,21 @@ because \(\mathbf r\) has only one clock in its support. Thus it is
 \(A\)-invariant. As it is five-dimensional and contains \(\mathbf1\),
 nilpotence there gives \(A^5\mathbf1=0\), contradicting the tall condition.
 
+## Equal-clock similarity for explicit affine Runge–Kutta tests
+
+**Proposition.** Let \(A\) be strictly lower triangular and \(\mathbf c=A\mathbf1\). If \(S\) is an invertible lower-triangular matrix such that \(S\mathbf1=\mathbf1\) and \(S_{ij}=0\) whenever \(c_i\ne c_j\), then
+\[
+ A'\coloneqq S A S^{-1},\qquad
+ \mathbf b'^\mathsf T\coloneqq\mathbf b^\mathsf T\!S^{-1}
+\]
+defines an explicit tableau with the same clocks and identical one-step maps on every time-dependent affine system. The system may be vector-valued, with arbitrary noncommuting coefficient matrices at different clocks.
+
+Strict lower triangularity is preserved by lower-triangular conjugation. Clock support and row sums give \(S\mathbf c=\mathbf c\), hence \(A'\mathbf1=\mathbf c\). For \(y'=M(t)y+g(t)\), stack the stage evaluations in \(\mathbf K\), let \(\mathcal M\) be block diagonal with \(M(t_n+h c_i)\) at stage \(i\), and let \(\mathbf g\) stack the vectors \(g(t_n+h c_i)\). Acting on stages, \(\mathcal S=S\otimes I\) commutes with \(\mathcal M\) because its mixing is only among equal clocks. Also \(\mathcal S\mathbf g=\mathbf g\): on each mixed fiber the forcing vector is the same, and the mixing coefficients sum to 1. The same row-sum identity fixes the repeated initial value \(y_n\). Consequently, applying \(\mathcal S\) to the old affine stage equations gives the new equations with stage evaluations \(\mathbf K'=\mathcal S\mathbf K\). The step outputs agree because \(\mathbf b'^\mathsf T\mathbf K'=\mathbf b^\mathsf T\mathbf K\), with rows understood to act on stage blocks. Strict triangularity uniquely solves both sets of stage equations.
+
+On a two-stage fiber \(i<j\), take the identity matrix except for the new row \(j\), \((1-t)e_i^\mathsf T+t e_j^\mathsf T\), with \(t\ne0\) over a field (or \(t\) a unit over a ring). It sends \(a_{ji}\) to \(t a_{ji}\) and \(b_j\) to \(b_j/t\), even if the two stages are not consecutive. Thus one can normalize either nonzero quantity to 1 over a field, but not independently normalize both: their product is invariant. Transformations on disjoint equal-clock fibers can be made together.
+
+This is an invariant of affine test-system order, not of ordinary nonlinear rooted order. For example let \(a_{21}=a_{32}=1\) be the only nonzero taps and let \(\mathbf b=e_3\), so the second and third clocks equal 1. Using \(t=2\) gives rows \(a'_{21}=1\), \((a'_{31},a'_{32})=(-1,2)\), and \(\mathbf b'=(0,1/2,1/2)^\mathsf T\). The elementary weight of the tree with two order-two branches at its root is \(\mathbf b^\mathsf T((A\mathbf c)\odot(A\mathbf c))\), which changes from 1 to 2. Thus the affine preservation does not assert preservation of general nonlinear Butcher weights.
+
 ## Verification with several independent rate poles
 
 The one-pole reconstruction above uses the width-\(p\) degree bound and distinct clocks. The following test is separate: it verifies scalar order for arbitrary width and clocks. It does not reconstruct a tableau or improve a stage bound.

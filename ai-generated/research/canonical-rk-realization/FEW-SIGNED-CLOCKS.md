@@ -141,19 +141,65 @@ clock in its support. Its degree replaces the cost \(2e\) in the paid
 square tests. While propagation is nonnegative, the small-node
 localization supplies each subsequent positive minimum.
 
-**Sign changes in the output.** If \(A\ge0\), let \(h\) be the number of
-clock labels carrying both positive and negative output weights. Sort
-the remaining active labels and let \(v\) count sign changes between
-consecutive labels. Square the factors for the mixed labels, and put
-one linear factor at the midpoint of each sign change. Choose the
-overall sign to match the output signs at all pure-sign labels.
-This gives a mask of degree \(2h+v\le2e\), with all pure-sign weights
-surviving. If a surviving abscissa is strictly positive, the original bound
-holds at order \(p-2h-v\); no positivity of the signed polynomial
-integral is needed. For distinct active clocks and \(p\ge2\) a
-positive clock exists by \(\mathbf b^\top\mathbf c=1/2\).
-In particular a single consecutive block of negative weights at
-distinct clocks costs at most two orders, regardless of its length.
+**Sign changes in the output.** Let \(G\) be the monic product of
+\(X-z\) over the \(h\) clock labels carrying both positive and negative
+output weights. At each remaining active label \(x\), let \(s(x)\)
+be its output sign. In increasing clock order, let \(v_G\) count the
+sign changes of \(s(x)\operatorname{sgn}G(x)\).
+The least degree of a nonzero mask that makes every output weight
+nonnegative is
+\begin{equation}
+ \delta \coloneqq h+v_G.
+\end{equation}
+Any such mask is \(GQ\). Choose one label from each run of the
+adjusted signs. On those \(v_G+1\) labels, the Lagrange formula for
+the degree-\(v_G\) coefficient of \(Q\) is a sum of terms with the
+same weak sign: the evaluation signs alternate, as do the denominator
+signs. If \(\deg Q<v_G\), that sum vanishes, so \(Q\) vanishes at
+every chosen label, which is impossible. If there are no pure
+labels, divisibility by \(G\) already proves the lower bound.
+One midpoint factor per adjusted change and an overall sign attain
+the bound while keeping every pure label. In particular \(\delta\le 2h+v\),
+where \(v\) counts changes of the unadjusted signs. A mixed label
+between two pure labels of opposite sign costs one factor rather than
+three when these are the only active labels. A consecutive negative
+block at distinct clocks still costs at most two orders.
+
+If there is a positive pure-sign clock, this mask gives the bound for
+\(A\ge0\) at order \(p-\delta\), and can also be used in the first
+reachable signed row bound below. To ensure such a clock exists
+without assuming \(A\ge0\), let \(m\) count the mixed labels in
+\((0,1)\). It suffices that \(p\ge\delta+m+2\).
+Suppose instead that all pure labels are nonpositive. Then the
+midpoint roots are also nonpositive. Multiply \(GQ\) by one extra factor for each mixed
+label in \((0,1)\), and choose the sign of the resulting polynomial
+\(T\) to make it nonnegative on \((0,1)\). The surviving terms
+\(b_i T(c_i)\) all have the same sign because the extra factors have
+constant sign on the pure labels. If this sign is negative or there
+are no surviving terms, the quadrature identity for \(T\) contradicts
+its strictly positive integral. If the sign is positive, the identity
+for \(XT\) gives the contradiction. Both identities are paid by the
+stated order, and the strict positivity follows from exact Gaussian
+quadrature in the real closure as above. For \(A\ge0\), no positive
+pure label would mean that the only possible pure label is \(0\);
+then \(v_G=0\), and \(p\ge h+m+2\) suffices. The worst-case
+threshold \(2h+2\) is sharp: a left Gauss–Radau output rule at order
+\(2h+1\) has zero and \(h\) positive nodes; splitting each positive
+weight into opposite signs at the same clock leaves only zero pure.
+In the other direction, split only the lowest \(h=\lceil p/2\rceil<p\)
+nodes of a \(p\)-node Gauss output rule at order \(p\). The surviving
+positive clocks are all to the right of the mixed clocks, so the mask
+costs \(h\) rather than \(2h\); the improved cubic-log bound applies
+for large \(p\) even though \(p-2h\le0\).
+These are realizable patterns for explicit RK: before splitting the
+output weights, recursively give each clock \(x\) a donor rule scaled
+to \([0,x]\). At the last level only constant donors are needed,
+so use a single origin stage there. Induction on the remaining tree
+order gives exact elementary weights through order \(p\).
+The two copies of a split stage need not have identical rows:
+scaled Gauss rules with \(p\) and \(p+1\) nodes agree through the
+required order but differ on the square of the \(p\)-node nodal
+polynomial.
 
 **First reachable signed row.** For any such output mask set
 \(N=\lfloor(p-\deg W)/8\rfloor\), and let \(H\) be the first depth at

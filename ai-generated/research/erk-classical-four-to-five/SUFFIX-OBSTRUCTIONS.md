@@ -4,7 +4,7 @@ Fix the stage matrix of a six-stage order-five or seven-stage order-six explicit
 
 For six-stage rational heads the [alias-free bound](#consolidated-rational-bound) shows that nine total stages suffice. The [endpoint construction](#breaking-the-polynomial-ambiguity-with-one-exact-endpoint) gives upper bounds of nine over \(\mathbb R\) and ten over \(\mathbb Q\) for aliased heads. The rational minimum is nine in the [clean-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock) and all [rank-five aliased heads](#rational-continuations-for-rank-five-aliased-heads). All these constructions keep the old stage rows fixed.
 
-First use the span and null tests to decide whether a [square-zero suffix](#exactly-which-fifth-order-prefixes-admit-two-parallel-layers) is possible. Then ask when it can be built with [only two physical rows](#two-physical-rows-can-suffice-an-eight-stage-extension-of-the-same-head). The [alias-free](#a-signed-moment-criterion-for-three-appended-rows) and [aliased](#a-signed-moment-criterion-for-an-aliased-head) signed-moment criteria distinguish two different constructions of three rational rows.
+First use the span and null tests to decide whether a [square-zero suffix](#exactly-which-fifth-order-prefixes-admit-two-parallel-layers) is possible. Then ask when it can be built with [only two physical rows](#two-physical-rows-can-suffice-an-eight-stage-extension-of-the-same-head). The [alias-free](#a-signed-moment-criterion-for-three-appended-rows) and [aliased](#a-signed-moment-criterion-for-an-aliased-head) signed-moment criteria distinguish two different constructions of three rational rows. For a full-rank aliased head, the [affine test](#an-affine-test-for-three-added-rows-at-an-aliased-head) reduces the search to a signed three-node quadrature.
 
 ## The span test at a closed prefix
 
@@ -991,6 +991,50 @@ Choose the first incoming head row \(S_1\) to give the prescribed unary profiles
 This makes the actual second low profiles agree with their assignments: \(\boldsymbol\beta^{\mathsf T}(zI-C)A\) now has the exact value on each child through order three by (A3), and its value on the prescribed unary extensions agrees by (A2). The old and first new rows already agree, and the second new coefficient is nonzero.
 
 Finish with the generalized adjoint row (A1). Its suffix entries are exactly \(e,f,0\) by the forced tap identities. Its clock and its values of \(\mathbf g,\mathbf h,\mathbf k\) are the proposed ones, by the adjoint, the paid moments (A2), and its nonzero output weight. The output and its clock mark are therefore exact through size four. At size five, branching conditions and their clock marks follow from (A2); the unary conditions use the adjoint and (A3). At size six, the unary conditions again use the adjoint, the trees with a leaf child use the clock marks, and the remaining two forks use the \( \mathbf g\odot\mathbf h,\mathbf g\odot\mathbf k\) moments in (A2). This checks all shapes without any assumption that the whole suffix has a common profile factorization.
+
+### An affine test for three added rows at an aliased head
+
+Let a six-stage explicit order-five head have an alias through order four, over a characteristic-zero field. **In every order-six continuation by three rows, the three new quadratic defects are values of one affine function \(L\) of the clock.** This holds whether \(E_3\) has rank five or six.
+
+**Exact test when \(E_3\) spans the head.** Choose an affine \(L\) and old output weights \(\beta_i\) satisfying
+\[
+ \beta_i\bigl(g_i-L(c_i)\bigr)=-(b_H)_i L(c_i)\qquad(1\le i\le6).
+ \tag{AF1}
+\]
+Where \(g_i\ne L(c_i)\) this fixes \(\beta_i\). At equality it is impossible if \((b_H)_iL(c_i)\ne0\), and otherwise \(\beta_i\) is free. In particular an origin weight is free if \(L(0)=0\). A continuation with these old weights and new defects \(L(c)\) exists **if and only if**
+\[
+ m_j\coloneqq\frac1{j+1}-\sum_{i=1}^6\beta_i c_i^j,\qquad 0\le j\le5,
+ \tag{AF2}
+\]
+are the moments of a rule on three distinct clocks with nonzero weights. These clocks need not be fresh.
+
+**The signed three-node Hankel test.** For fixed data in (AF1), form
+\[
+ M\coloneqq(m_{i+j})_{0\le i,j\le2},\qquad
+ Q(X)\coloneqq X^3+q_2X^2+q_1X+q_0 .
+ \tag{AF3}
+\]
+The residual rule exists exactly when \(M\) is invertible and \(Q\), found by solving
+\(M(q_0,q_1,q_2)^{\mathsf T}=-(m_3,m_4,m_5)^{\mathsf T}\), splits into three distinct roots in the coefficient field. A rule gives the Vandermonde factorization of \(M\) with its nonzero weights on the diagonal; no positivity condition is used. Conversely, solve the first three moments for weights at the roots. The equations for \(Q\) annihilate its multiples through degree five, so division by \(Q\) pays the other three moments. Invertibility then ensures that all weights are nonzero. Over \(\mathbb Q\), a nonsplit cubic excludes only the chosen \(L\) and free weights.
+
+**Necessity.** The [forced suffix taps](#what-three-appended-rows-must-do-when-an-alias-is-present) give three distinct new clocks. First interpolate their defects by \(L\) of degree at most two. On the old rows let \(\mathbf d^{\mathsf T}\) have entries \(\beta_i(g_i-L(c_i))\). The first-defect moments and quadrature in (A2) give
+\[
+ \mathbf d^{\mathsf T}C^j\mathbf1=-\int_0^1 X^jL(X)\,dX\quad(0\le j\le3).
+\]
+The four product conditions in (A2) still vanish if the first \(\mathbf g\) in each product is replaced by \(L(\mathbf c)\): they use the first moments through degree three for \(\mathbf g\) and through degree two for \(\mathbf h,\mathbf k\). Hence \(\mathbf d^{\mathsf T}\) annihilates \(\mathbf g,C\mathbf g,\mathbf h,\mathbf k\), which span \(F_3\). This space contains \(R(\mathbf c)\): subtract the alias \((0,R)\) from the pure clock pair \((R(\mathbf c),R)\). Thus \(\int_0^1 LR=0\). The integrals of \(R,XR,X^2R\) are \(0,0,1/720\), so \(L\) is affine.
+
+The old order-five conditions now show that \(-\mathbf b_H^{\mathsf T}L(C)\) agrees with \(\mathbf d^{\mathsf T}\) on the four pure clock powers and the four defect columns. Those columns span \(E_3\). At rank six the two rows coincide, giving (AF1); at rank five their difference only has to annihilate \(E_3\).
+
+**Sufficiency.** Take the three-node rule in (AF2) and assign \(g=L(c)\) there. Equation (AF1) and the old moments give the first defect moments through degree three. Assign the three new values of each head defect column by solving its zeroth through second weighted moments. This is linear on \(F_3\), and gives the prescribed \(\mathbf g,C\mathbf g\) by uniqueness. It therefore respects the first-row relations and supplies \(\mathbf h,\mathbf k\). For each product in (A2), the part with \(L(\mathbf c)\) in place of the first \(\mathbf g\) vanishes by the first moments. The remainder is the old row \(-\mathbf b_H^{\mathsf T}L(C)\) on a defect column, which the old order-five conditions annihilate. The [aliased moment construction](#a-signed-moment-criterion-for-an-aliased-head) gives the physical rows.
+
+**When recycling cannot work.** Over \(\mathbb Q\), suppose this full-rank aliased head has six distinct old clocks, no clean nonzero clock, and degree-five old quadrature. If all three new clocks were old, uniqueness of the six-node quadrature would fix each combined group weight to its old value. At every untouched clock (AF1) would give \((b_H)_i g_i=0\). The old rule could then use only the origin and at most three touched nonzero clocks, contrary to the [four-node rational obstruction](#sufficiency-use-one-endpoint-row-to-impose-the-adjoint). Thus at least one new clock must be fresh.
+
+**A splitting certificate from old data.** For the full-rank head with six distinct old clocks and degree-five old quadrature, suppose \(R_1\ne0\). Let \(N\) be the old nodal polynomial and \(G\) the interpolant of the old defects of degree at most five. By (M4), the old first-defect numerator is \(R_1X(X-\theta)\) for some \(\theta\) in the coefficient field, rational for rational data. Let \(L\) interpolate \(G\) at \(0,\theta\), using its tangent at zero when \(\theta=0\). If
+\[
+ H_3(X)\coloneqq\frac{G(X)-L(X)}{X(X-\theta)}
+ \tag{AF4}
+\]
+is cubic and splits into distinct roots away from the old clocks, set \((b_H)_i-\beta_i=R_1/(H_3(c_i)N'(c_i))\). This satisfies (AF1), including at \(0,\theta\) if old, where \(g_i=L(c_i)\) and \((b_H)_i g_i=0\) make the weight free. The new root weights are \(-R_1/(H_3'(r)N(r))\). Their moments satisfy (AF2) because the simple-fraction coefficients of \(R_1X^j/(H_3N)\) sum to zero for \(0\le j\le5\). This is a sufficient certificate, not a claim of splitting for every head.
 
 ### A rational nine-stage consequence for every aliased head with a clean nonzero clock
 

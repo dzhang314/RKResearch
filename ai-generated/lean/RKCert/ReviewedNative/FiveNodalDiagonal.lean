@@ -1,6 +1,7 @@
 module
 
 public import Mathlib.LinearAlgebra.Lagrange
+import RKCert.ReviewedNative.SignedCofactorMoments
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
@@ -10,7 +11,7 @@ import Lean.Elab.Tactic.Omega
 
 namespace RKCert.ReviewedNative.FiveNodalDiagonal
 
-open Polynomial
+open Polynomial RKResearch.Certified.SignedCofactorMoments
 open scoped BigOperators
 
 noncomputable section
@@ -31,61 +32,27 @@ theorem slope_ne_zero {y : Fin 5→K} (inj : Function.Injective y) (j : Fin 5) :
   exact Finset.prod_ne_zero_iff.mpr fun k hk =>
     sub_ne_zero.mpr (fun e => (Finset.mem_erase.mp hk).1 (inj e.symm))
 
-private theorem dropTop {G : K[X]} {d : ℕ}
-    (bound : G.natDegree≤d+1) (z : G.coeff (d+1)=0) : G.natDegree≤d := by
-  apply natDegree_le_iff_coeff_eq_zero.mpr
-  intro n hn
-  by_cases e : n=d+1
-  · rwa [e]
-  · exact coeff_eq_zero_of_natDegree_lt (bound.trans_lt (by omega))
-
-/-- Interpolate the derivative-scaled row. The three vanishing
-moments strip its top three coefficients one at a time. -/
-theorem row_affine {y : Fin 5→K} (inj : Function.Injective y) {v : Fin 5→K}
-    (mom : ∀ k : ℕ, k≤2 → ∑ j, v j*(y j)^k=0) :
-    ∃ a b : K, ∀ j, v j*slope y j=a+b*y j := by
-  classical
-  let G := Lagrange.interpolate (Finset.univ : Finset (Fin 5)) y (fun j=>v j*slope y j)
-  have ys : Set.InjOn y ((Finset.univ : Finset (Fin 5)) : Set (Fin 5)) := inj.injOn
-  have val (j : Fin 5) : G.eval (y j)=v j*slope y j :=
-    Lagrange.eval_interpolate_at_node _ ys (Finset.mem_univ j)
-  have g4 : G.natDegree≤4 := by
-    apply natDegree_le_of_degree_le
-    simpa [G] using Lagrange.degree_interpolate_le (fun j=>v j*slope y j) ys
-  have top (k : ℕ) (d : (G*X^k).natDegree≤4) :
-      (G*X^k).coeff 4=∑ j, v j*(y j)^k := by
-    have gd : (G*X^k).degree < ((Finset.univ : Finset (Fin 5)).card : WithBot ℕ) :=
-      (degree_le_of_natDegree_le d).trans_lt (by decide)
-    have rule := Lagrange.coeff_eq_sum ys gd
-    rw [show (Finset.univ : Finset (Fin 5)).card-1=4 by decide] at rule
-    rw [rule]
-    apply Finset.sum_congr rfl
-    intro j _
-    rw [eval_mul,eval_pow,eval_X,val,←slope_eq_prod]
-    field_simp [slope_ne_zero inj j] <;> ring
-  have z4 : G.coeff 4=0 := by
-    simpa only [pow_zero,mul_one] using
-      (top 0 (by simpa only [pow_zero,mul_one] using g4)).trans (mom 0 (by decide))
-  have g3 : G.natDegree≤3 := dropTop g4 z4
-  have g31 : (G*X^1).natDegree≤4 := natDegree_mul_le_of_le (p:=G) (q:=X^1) g3 (by rw [natDegree_X_pow])
-  have z3 : G.coeff 3=0 := (coeff_mul_X_pow G 1 3).symm.trans
-    ((top 1 g31).trans (mom 1 (by decide)))
-  have g2 : G.natDegree≤2 := dropTop g3 z3
-  have g22 : (G*X^2).natDegree≤4 := natDegree_mul_le_of_le (p:=G) (q:=X^2) g2 (by rw [natDegree_X_pow])
-  have z2 : G.coeff 2=0 := (coeff_mul_X_pow G 2 2).symm.trans
-    ((top 2 g22).trans (mom 2 (by decide)))
-  have g1 : G.natDegree≤1 := dropTop g2 z2
-  have form : G=C (G.coeff 0)+C (G.coeff 1)*X := by
-    calc
-      G = ∑ i ∈ Finset.range 2, monomial i (G.coeff i) :=
-        G.as_sum_range' 2 (by omega)
-      _ = _ := by
-        rw [Finset.sum_range_succ,Finset.sum_range_one,monomial_zero_left,
-          ←C_mul_X_eq_monomial]
-  refine ⟨G.coeff 0,G.coeff 1,fun j=>?_⟩
-  rw [←val j]
-  conv_lhs => rw [form]
-  simp
+/-- Three vanishing moments make the derivative-scaled row affine. -/
+theorem row_affine {y : Fin 5→K} :
+    (inj : Function.Injective y) → ∀ {v : Fin 5→K},
+      (mom : ∀ k : ℕ, k≤2 → ∑ j, v j*(y j)^k=0) →
+      ∃ a b : K, ∀ j, v j*slope y j=a+b*y j := by
+  intro _ v mom
+  let G := cofactorNumerator Finset.univ y v
+  have hc : (Finset.univ : Finset (Fin 5)).card = 5 := by decide
+  have g2 : G.degree < ((2 : ℕ) : WithBot ℕ) := by
+    simpa only [G, hc] using
+      (cofactorNumerator_degree_lt_iff Finset.univ y v 3).mpr
+        (fun k hk => mom k (Nat.le_of_lt_succ hk))
+  have g1 : G.natDegree ≤ 1 := natDegree_le_iff_coeff_eq_zero.mpr
+    (fun n hn => (degree_lt_iff_coeff_zero G 2).mp g2 n (Nat.succ_le_of_lt hn))
+  obtain ⟨b, a, hG⟩ := exists_eq_X_add_C_of_natDegree_le_one g1
+  refine ⟨a, b, fun j => ?_⟩
+  have hj := cofactorNumerator_eval y v (Finset.mem_univ j)
+  rw [RKResearch.Certified.PaidBarycentric.Den, ← slope_eq_prod y j] at hj
+  change G.eval (y j) = v j * slope y j at hj
+  rw [← hj, hG]
+  simp only [eval_add, eval_mul, eval_C, eval_X, add_comm]
 
 /-- For a symmetric five-row matrix that kills all polynomial data
 of degree at most two, its derivative-scaled diagonal is quadratic. -/

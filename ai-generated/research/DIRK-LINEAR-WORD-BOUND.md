@@ -1134,29 +1134,30 @@ Here \(\kappa\) is also the original leading nullity before \(t\) by the nonzero
 
 The paid right subspace has dimension \(\nu_3-1\): take \(\mathbf v\in\ker L\cap E_3^P\) with \(v_1=0\). Write \(\mathbf v=g(C)\mathbf1+\mathbf f\), with \(\mathbf f\in F_3^P\), \(g=xg_0\), and \(\deg g_0\le2\). As in the [grade-three debut](https://github.com/dzhang314/RKResearch/blob/a3d761a99/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#the-saturated-c2-chart-forces-three-zero-diagonals), \(F_3^P\) meets \(\ker L\) trivially: the cubic defect \(AC^2\mathbf1-C^3\mathbf1/3\) spans it, and the first nonzero clock \(a\) gives entry \(a^3/6\) and commutator entry \(-a^5/24\). Thus \(g_0\ne0\) whenever \(\mathbf v\ne0\); its choice is unique by polynomial separation at grade three.
 
-For the paid left subspace take \(a=9\) or \(10\), write \(\mathbf w=(I-C)\mathbf b\), and set
+#### Counting a paid left density
+
+The same dimension count works with any positive Beta output. Suppose the \(n\)-row leading prefix has a literal zero first row and an output \(\mathbf w\) that evaluates every rooted profile through grade \(h\) against \((1-x)^B\,dx\), with \(B\) a nonnegative integer. Let \(r_j,\nu_j,\kappa\) denote the rooted ranks, the right-kernel ranks in those grades, and the nullity of \(L\) on this prefix. For \(a\ge2\), \(d+1\le a\) and \(a+d\le h\), set
 \begin{equation}
- Z_a\coloneqq\operatorname{Ann}E_a^P\ \oplus\
-       \{p(C)\mathbf w:\deg p\le12-a\}\ \oplus\ \mathbb R\mathbf e_1 .
+ Z\coloneqq\operatorname{Ann}E_a\ \oplus\
+     \{p(C)\mathbf w:p\in\mathcal P_d\}\ \oplus\ \mathbb R\mathbf e_1 .
 \end{equation}
-The sum is direct by the positive \(x(1-x)\) Gram test against \(xp(x)\) and then the constant. It lies in \(\operatorname{Ann}F_a^P\), since the weighted rows are paid at \(a+1+(12-a)=13\). In particular \(Z_a\subseteq\operatorname{Ann}LE_{a-2}^P\). Its dimension is \(t-r_a+14-a\). Intersect it with \(\ker L^{\mathsf T}\) inside that ambient annihilator, of dimension \(t-r_{a-2}+\nu_{a-2}\), to obtain dimension at least \(\kappa+14-a+r_{a-2}-r_a-\nu_{a-2}\).
+Here \(\mathcal P_d\) consists of polynomials of degree at most \(d\). The sum is direct: test a putative dependence against \(xp(x)\) at grade \(2d+1\le h\) to force \(p=0\), then against the constant. It annihilates \(F_a\) at \(a+d\le h\), so \(Z\) and the left kernel both lie in \(\operatorname{Ann}LE_{a-2}\). Their intersection has dimension at least \(\kappa+d+2+r_{a-2}-r_a-\nu_{a-2}\). If \(L_{nn}\ne0\) and some element of \(\operatorname{Ann}E_a\) is nonzero at row \(n\), the portion with \(p=0\) has dimension at most \(n-r_a\): all left-kernel rows vanish at \(n\), and that is an effective condition on \(\operatorname{Ann}E_a\oplus\mathbb R\mathbf e_1\). Thus the dimension of the available polynomial densities is at least
+\begin{equation}
+                   \kappa+d+2+r_{a-2}-\nu_{a-2}-n.                 \tag{15}
+\end{equation}
+Each selected row acts on scalar profiles through grade \(a\) by \((1-x)^B p(x)\,dx\) plus a possible evaluation at zero. Its transpose advance pays degree \(a-1\), with density
+\begin{equation}
+ T(x)\coloneqq\int_x^1(1-y)^B p(y)\,dy=(1-x)^{B+1}R(x),
+             \qquad \deg R\le d .                                  \tag{16}
+\end{equation}
+Indeed the primitive vanishes at zero, and \(R\ne0\) if \(p\ne0\). We use this same count again on a shorter prefix below.
 
-In this intersection the kernel of the map to \(p\) has dimension at most \(t-r_a\). Indeed all left rows have zero coordinate at \(t\); on \(\operatorname{Ann}E_a^P\) this is an effective condition because the [reflected cubic](../lean/RKCert/ReviewedNative/ReflectedMoments.lean#L176-L183) belongs to that annihilator and has entry \(b_t(1-c_t)^3/6\ne0\). The additional line \(\mathbb R\mathbf e_1\) restores at most one dimension. Choose a complement of this kernel and gauge away the origin component. It gives a paid left subspace of the trailing block of dimension at least
+In the normalized prefix through \(t\), use \(B=1,h=12\), \(a=9\) or \(10\), and \(d=12-a\). The last diagonal of \(L\) is nonzero, and the [reflected cubic](../lean/RKCert/ReviewedNative/ReflectedMoments.lean#L176-L183) belongs to \(\operatorname{Ann}E_a^P\) with entry \(b_t(1-c_t)^3/6\ne0\) at \(t\). Thus (15) gives \(\kappa+14-a+r_{a-2}-\nu_{a-2}-t\) independent densities. Choose a complement to the zero-polynomial kernel and remove the origin coordinate using \(\mathbf e_1^{\mathsf T}L=0\), so that these left vectors pair on the trailing block. For the anchored grade-three right vector above, (16) gives
 \[
-                     \kappa+14-a+r_{a-2}-\nu_{a-2}-t .
+             \boldsymbol\ell^{\mathsf T}\!Aq(C)\mathbf v
+                =\int_0^1 x(1-x)^2 R(x)g_0(x)q(x)\,dx .
 \]
-
-For a nonzero chosen left vector \(\boldsymbol\ell\), put \(\boldsymbol\mu=A^{\mathsf T}\boldsymbol\ell\). It annihilates \(F_{a-1}^P\). Its scalar moments through degree \(a-1\) have density
-\[
- \int_x^1(1-y)p(y)\,dy=(1-x)^2r(x),\qquad
- r\ne0,\quad\deg r\le12-a .
-\]
-This follows by applying the polynomial primitive discrepancy in \(F_a^P\) and integrating the scalar density \((1-x)p(x)\) of \(\boldsymbol\ell\) by parts. Consequently, for \(\deg q\le a-4\) the mixed moment is
-\[
- \boldsymbol\ell^{\mathsf T}Aq(C)\mathbf v
-       =\int_0^1 x(1-x)^2r(x)g_0(x)q(x)\,dx.
-\]
-Take \(q=rg_0\); its degree \(14-a\) is within \(a-4\) for both \(a=9,10\). The positive integral proves the required nonzero pairing for each nonzero paid pair.
+Here \(\deg q\le a-4\), so \(q=Rg_0\) is paid, and positivity gives a nonzero pairing for every nonzero selected right and left vector.
 
 **What the ranks force.** Applying the support lemma gives
 \[
@@ -1185,80 +1186,138 @@ These are real full-order restrictions on the terminal-one \(C(2)\) chart. The r
 
 ### An extremal pure direction rules out equality in the terminal-one \(C(2)\) budget
 
-Keep the real terminal-one \(C(2)\) hypotheses and the normalized prefix of the [paid support argument](#triangular-support-bounds-paid-pairings-in-the-terminal-one-c2-chart). For \(\kappa\ge3\) the stronger bound is
-\[
-                              t+2\kappa\ge24 .
-\]
-In particular \(\kappa=3\) requires \(t\ge18\). The argument uses full rooted order fourteen, not just the word conditions.
+Keep the normalized real terminal-one \(C(2)\) hypotheses of the [paid support argument](#triangular-support-bounds-paid-pairings-in-the-terminal-one-c2-chart). For \(\kappa\ge3\), the stronger bound is \(t+2\kappa\ge24\). We first isolate the triangular restriction and the rooted support test that will be reused.
 
-**One cubic relation on a prefix.** Put \(\mathbf h=AC^2\mathbf1-C^3\mathbf1/3\). It spans \(F_3\) under \(C(2)\); at the first nonzero clock \(a\), the diagonal is \(a/2\) and \(h\) first takes the value \(a^3/6\). Suppose on some leading prefix \(C\mathbf h=a\mathbf h\) and \(A\mathbf h=(a/2)\mathbf h\). Then
+#### The last-zero restriction
+
+Let \(B\) be lower triangular over a field \(\mathbb F\) with last zero diagonal at row \(z\). Let \(Q\) consist of the rows strictly before \(z\) and let \(\beta\) be row \(z\) restricted to \(Q\). The restriction and the pivot coordinate give the linear equivalence
 \begin{equation}
- \mathbf u\coloneqq\mathbf c-6\mathbf h/a^2
+ \ker B\simeq(\ker B_Q\cap\ker\beta)\times\mathbb F,
+                   \qquad \mathbf v\longmapsto(\mathbf v|_Q,v_z).
+                                                                    \tag{17}
 \end{equation}
-satisfies \(A\mathbf u=C\mathbf u/2\) and \(A(C\mathbf u)=C^2\mathbf u/3\) there. These follow by substitution from \(A\mathbf c=C^2\mathbf1/2\) and the definition of \(\mathbf h\). At the first nonzero coordinate of \(\mathbf u\) the clock is nonzero, since \(\mathbf h\) is supported at clock \(a\). The two identities would give different values for the same diagonal, so \(\mathbf u=0\). Thus the clock and cubic columns there are proportional, with clocks only \(0,a\).
+Indeed a prefix kernel vector must pass just the row-\(z\) test \(\beta=0\); then its coordinate at \(z\) is free and every later row is solved by its nonzero diagonal. The inverse image of \((0,1)\) is the canonical suffix vector. Every left-kernel row stops at or before \(z\), by the last nonzero entry in its triangular equation.
 
-In particular, on the full weighted prefix \(F_4^P\) cannot equal \(F_3^P\). If they were equal, the genuine \(A,C\) advances would make both \(A\mathbf h,C\mathbf h\) multiples of \(\mathbf h\), with the above multipliers by its first nonzero entry. But \(\mathbf w^{\mathsf T}\mathbf h=0\) and \(\mathbf w^{\mathsf T}\mathbf c=1/6\), where \(\mathbf w=(I-C)\mathbf b\). Thus \(\dim F_4^P\ge2\), and the five anchored clock columns give \(r_4\ge7\). The clock separation uses the positive weighted Gram test on \(xq(x)\) paired with \(q\) of degree at most three, within the prefix moment budget.
+Two consequences distinguish the cases below. If the suffix vector is \(B\mathbf u\), then \(\mathbf u|_Q\in\ker B_Q\) but \(\beta(\mathbf u|_Q)\ne0\). The prefix has the same nullity as \(B\), and every left-kernel row stops strictly before \(z\), since it pairs to zero with \(B\mathbf u\). Conversely, if a left-kernel row is nonzero at \(z\), pair it with \(B\mathbf x\) for an arbitrary extension of a vector in \(\ker B_Q\). This forces \(\beta\) to vanish on that kernel, so the prefix nullity is one smaller. In both cases the kernel of restriction on \(\ker B\) is the canonical suffix line. For the RK commutator, leading blocks preserve its defining formula, and genuine rooted and pure spaces restrict to the same spaces of the cropped tableau.
 
-**A two-dimensional fourth defect space forces the anchored kernel into one suffix direction.** Suppose \(\nu_4=\kappa\), \(\dim F_4^P=2\), and there is a left-kernel row with a nonzero paid grade-ten density as in the preceding argument. Let \(z\) be the last zero diagonal of the prefix commutator. Solving the subsequent nonzero diagonals produces a right-kernel vector \(\mathbf v_*\) supported from \(z\) with nonzero coordinate there. It lies in \(E_4^P\) by \(\nu_4=\kappa\). The actual transpose advance \(\boldsymbol\mu=A^{\mathsf T}\boldsymbol\ell\) of the chosen paid left row is supported strictly before \(z\): its last possible input coordinate is itself a zero diagonal of \(A\), at or before \(z\).
+#### The cubic and the fourth pure space
 
-Write \(\mathbf v_*=g(C)\mathbf1+\mathbf f\), with \(\mathbf f\in F_4^P\), \(g=xg_0\), and \(\deg g_0\le3\). The paid left density is \((1-x)^2r(x)\), with \(r\ne0\), \(\deg r\le2\), and moments through degree nine; \(\boldsymbol\mu\) annihilates \(F_9^P\). Test with \(q=rg_0\), of degree at most five. The actual supports give zero, while \(q(C)\mathbf f\in F_9^P\) and the scalar pairing gives \(\int_0^1 x(1-x)^2(rg_0)^2\,dx\). Thus \(g_0=0\) and \(\mathbf v_*\in F_4^P\).
+Under \(C(2)\), the only pure grade-three line is generated by
+\begin{equation}
+                   \mathbf h\coloneqq AC^2\mathbf1-C^3\mathbf1/3.
+\end{equation}
+At the first nonzero clock \(c_i=a\), the diagonal is \(a/2\), \(h_i=a^3/6\) and \((L\mathbf h)_i=-a^5/24\). Thus the cubic line does not meet the right kernel on any prefix with a nonzero clock. If all clocks on a leading prefix are zero, every positive-grade rooted profile there is zero by causality.
 
-Now \(F_4^P=\operatorname{span}(\mathbf h,\mathbf v_*)\), since \(L\mathbf h\ne0\) at its first nonzero entry. On the rows strictly before \(z\), this space restricts to the cubic line. If there is a nonzero clock \(a\) among those rows, comparing its cubic debut gives \(C\mathbf h=a\mathbf h\) and \(A\mathbf h=(a/2)\mathbf h\) there. The cubic relation just proved gives only clocks \(0,a\), with \(\mathbf h\) proportional to \(\mathbf c\). Otherwise those rows have only zero clocks and \(\mathbf h=0\).
+On any leading crop, an \(A,C\)-invariant space \(W\) containing \(\mathbf h\) contains \(\mathbf c=C\mathbf1\). Otherwise choose \(\mathbf u=\mathbf c-\boldsymbol\eta\) with \(\boldsymbol\eta\in W\) supported on nonzero clocks so that the first nonzero coordinate \(j\) of \(\mathbf u\) is as late as possible. The spectral projection onto nonzero clocks is a polynomial in \(C\) and preserves \(W\). Hence no element of \(W\) vanishing before \(j\) can have nonzero entry there: its projection could be used to postpone \(j\). Both \(A\mathbf u-C\mathbf u/2\) and \(AC\mathbf u-C^2\mathbf u/3\) are in \(W\), by the two primitive identities modulo \(W\). They vanish before \(j\), so their entries at \(j\) give \(a_{jj}=c_j/2=c_j/3\), impossible as \(c_j\ne0\). It follows that a pure space containing \(\mathbf h\) cannot plateau while a positive Beta output pays its scalar action: a plateau would be \(A,C\)-invariant and contain \(\mathbf c\), whose weighted moment is positive. In particular \(F_4\) has dimension at least two and the five anchored clock columns imply \(r_4\ge7\).
 
-Every anchored right-kernel vector belongs to \(E_4^P\), so on those rows it is a multiple of \(\mathbf c\): its scalar polynomial has zero constant term, its pure part restricts to the cubic line, and only the two indicated clocks occur. In the nonzero-clock case the first nonzero entry of \(L\mathbf c\) there is \(-a^3/4\), so the multiple must vanish. In the zero-clock case the vector vanishes there directly. Consequently the whole anchored right kernel is supported from \(z\). That suffix kernel has dimension one, whereas the anchored right kernel has dimension \(\kappa-1\ge2\), a contradiction.
+Now suppose the canonical last-zero vector \(\mathbf v\) is in grade four, \(\dim F_4\le2\), and a left-kernel row has nonzero paid grade-ten density \((1-x)p(x)\), \(\deg p\le2\). Its transpose advance is supported strictly before \(z\) because \(a_{zz}=0\). For the anchored profile \(xg_0(x)\) of \(\mathbf v\), \(\deg g_0\le3\), test this advance on \((Rg_0)(C)\mathbf v\), where the clock multiplier is the polynomial \(Rg_0\) from (16). Its degree is at most five and the column is in grade nine. The supports give zero; the scalar value is \(\int_0^1 x(1-x)^2(Rg_0)^2\). Thus \(\mathbf v\) is pure. Then \(F_4\) is spanned by \(\mathbf h,\mathbf v\), and before \(z\) restricts to the \(A,C\)-invariant cubic line. The observation above puts \(\mathbf c\) on that line, so the crop has only zero clocks and at most one nonzero clock. By \(C(2)\) the span of \(\mathbf1,\mathbf c\) there is closed under \(A\) and entrywise products; it contains every cropped rooted profile. Any anchored reachable right-kernel vector must restrict to a multiple of \(\mathbf c\), which vanishes by the entry \(-a^3/4\) of \(L\mathbf c\) at the first nonzero clock, or directly if all clocks are zero. Hence at most one anchored reachable kernel direction can exist, by (17). This test does not require all of those directions to be in grade four.
 
-**Pay these hypotheses at equality.** If \(t+2\kappa=23\), the earlier inequality \(t+\nu_5+\nu_7\ge23\) forces \(\nu_5=\nu_6=\nu_7=\kappa\). The anchored even steps and the reverse rank cap give
+**Pay the test at equality.** If \(t+2\kappa=23\), the earlier \(t+\nu_5+\nu_7\ge23\) forces \(\nu_5=\nu_6=\nu_7=\kappa\), and
 \[
- t-3\ \ge\ r_8\ \ge\ r_4+13-\nu_4-\nu_6\ \ge\ 20-2\kappa=t-3 .
+ t-3\ge r_8\ge r_4+13-\nu_4-\nu_6\ge20-2\kappa=t-3 .
 \]
-Thus \(r_4=7,\ \dim F_4^P=2,\ \nu_4=\kappa,\ r_8=t-3\). The grade-ten paid left dimension bound is then \(\kappa+4+r_8-\nu_8-t=1\). This is exactly the excluded case, proving the stronger budget. No terminal coordinate mark in \(E_7\) or full \(E_{11}\) is needed.
+Thus \(r_4=7,\nu_4=\kappa,r_8=t-3\). The last-zero vector is in grade four, and (15) pays a nonzero grade-ten left row because \(\kappa+4+r_8-\nu_8-t=1\). The test contradicts the \(\kappa-1\ge2\) anchored directions. This proves \(t+2\kappa\ge24\), without a terminal coordinate mark or full \(E_{11}\).
 
-At the next equality \(t+2\kappa=24\), the same even estimate forces \(\nu_6=\kappa\) and leaves only
+At the next equality \(t+2\kappa=24\), the same inequalities force \(\nu_6=\kappa\) and, after applying the same grade-four test to \((7,\kappa,t-3)\), leave only
 \[
- (r_4,\nu_4,r_8)\in
- \{(7,\kappa,t-4),\ (7,\kappa-1,t-3),\ (8,\kappa,t-3)\}.
+ (r_4,\nu_4,r_8)\in\{(7,\kappa,t-4),\ (7,\kappa-1,t-3),\ (8,\kappa,t-3)\}.
 \]
-Indeed the tuple \((7,\kappa,t-3)\) would again have a paid extreme direction. In particular at \(\kappa=3,t=18\) this argument does not eliminate a rank gap at grade eight, a later right-kernel entry, or a three-dimensional fourth pure space. The unrestricted width-20 problem remains open.
 
 ### A rooted square rules out a grade-five last-zero direction
 
-In the normalized real terminal-one \(C(2)\) width-20 chart of [full rooted order fourteen](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#1-the-terminal-one-tableau-admits-two-corrections-preserving-original-low-data), retain the weighted prefix \(P\) through \(t<u=20\). Use \(L=CA-AC-A^2\), \(r_j=\dim E_j^P\), \(\nu_j=\dim(\ker L\cap E_j^P)\), and \(\kappa=\dim\ker L\) as in the [paid support argument](#triangular-support-bounds-paid-pairings-in-the-terminal-one-c2-chart). If \(r_5=9\) and \(r_8=t-3\), then the canonical right-kernel vector beginning at the last zero diagonal of \(L\) does not belong to \(E_5^P\). In particular, \(\nu_5<\kappa\). No endpoint-coordinate mark, reflected quartic identity, or assumption on \(r_7\) is needed.
-
-**The support test.** Suppose a right vector \(\mathbf v\) of rooted grade at most \(d\ge2\) is supported from row \(z\), with \(v_z\ne0\), \(a_{zz}=0\), and scalar profile \(g\), where \(g(0)=0\) and \(\deg g\le d\). Suppose a row \(\boldsymbol\ell^{\mathsf T}\) supported through \(z\) annihilates the pure space \(F_{2d}^P\) and acts on scalar profiles of degree at most \(2d\) by the density \((1-x)p(x)\) plus a possible evaluation at zero, for a nonzero polynomial \(p\) of degree at most two. Then \(g=0\).
-
-Indeed put
+The rooted square removes the shared boundary coordinate. Suppose an anchored right vector \(\mathbf v\) of grade at most \(d\ge2\), with scalar profile \(g(0)=0\), starts at a zero diagonal \(z\) of \(A\) with \(v_z\ne0\). A left row supported through \(z\) pays scalar profiles through grade \(a\ge2d\) by \((1-x)^B p(x)\,dx\) plus an origin evaluation, where \(0\ne p\in\mathcal P_2\). The pure relation
 \begin{equation}
- T(x)\coloneqq\int_x^1(1-y)p(y)\,dy=(1-x)^2R(x),\qquad \deg R\le2 .
+      \mathbf v\odot\mathbf v-2A\bigl(g'(C)\mathbf v\bigr)\in F_{2d}
+                                                                    \tag{18}
 \end{equation}
-Here \(R\ne0\) because \(p\ne0\). Triangularity gives \(Aq(C)\mathbf v=0\) through \(z\) for every polynomial \(q\). For \(\deg q\le d-1\), testing this vector against \(\boldsymbol\ell\) reads the scalar primitive of \(gq\) at grade at most \(2d\). Interchanging the integrals gives \(\int_0^1 T gq=0\); the primitive vanishes at zero.
-
-Use just one additional coupling, the pure rooted relation
-\[
-             \mathbf v\odot\mathbf v-2A\bigl(g'(C)\mathbf v\bigr)\ \in F_{2d}^P .
-\]
-The two terms have grade at most \(2d\) and identical scalar profiles, since \(g^2=2\int_0^x g'(y)g(y)\,dy\). The first term is the rooted sum of the two formal copies of the input; the second only advances a clock multiple of it. The \(A\)-term vanishes through \(z\), so applying \(\boldsymbol\ell\) gives \(\ell_z v_z^2=0\). Thus \(\ell_z=0\) and every \(\boldsymbol\ell^{\mathsf T}q(C)\mathbf v\) vanishes by support. For \(\deg q\le d\) its scalar value is \(\int_0^1 (1-x)p\,gq\), with zero contribution at the origin. Integration by parts gives \(\int_0^1 T(g'q+gq')=0\). The \(gq'\) term vanishes by the already paid primitive tests. Consequently
-\begin{align}
- \int_0^1(1-x)^2 Rgq\,dx&=0 &&(\deg q\le d-1),\\
- \int_0^1(1-x)^2 Rg'q\,dx&=0 &&(\deg q\le d).
-\end{align}
-These two identities cannot hold for \(g\ne0\). In that case \(Rg'\) is nonzero with degree at most \(d+1\), so the second identity forces degree exactly \(d+1\) (otherwise test against \(Rg'\)). It is therefore proportional to the monic degree-\((d+1)\) orthogonal polynomial for \((1-x)^2\,dx\). The usual sign-change test proves all its \(d+1\) roots are simple and in \((0,1)\): with fewer sign changes, multiply by their linear factors to get a nonzero fixed-sign integrand. Hence \(R\) is quadratic, and \(g'\) has \(d-1\) distinct roots, disjoint from those of \(R\).
-
-Gaussian quadrature at the roots of \(Rg'\) is exact through degree \(2d+1\): divide the integrand polynomial by \(Rg'\) and integrate its interpolating remainder. The weights are positive by integrating the squares of its degree-\(d\) cardinal polynomials. In the first identity choose \(q\) to be each cardinal on the \(d-1\) roots of \(g'\), of degree \(d-2\). The integrand polynomial \(Rgq\) has degree at most \(2d\). The two \(R\)-nodes drop out, so \(g\) vanishes on all \(d-1\) roots of \(g'\). Each is a double root of \(g\); together with the distinct root at zero this requires degree at least \(2d-1>d\). This proves the support test.
-
-**Pay the hypotheses and rule out purity.** At \(r_8=t-3\), the [grade-ten paid left dimension](#triangular-support-bounds-paid-pairings-in-the-terminal-one-c2-chart) is at least \(\kappa+4+r_8-\nu_8-t\ge1\). Choose such a row with its nonzero quadratic-or-lower \(p\); the ordinary payment is \(10+1+2=13\) in rooted grade. Let \(z\) be the last zero diagonal of \(L\); the last nonzero entry of any left-kernel row is at a zero diagonal of \(L\), so our row is supported through \(z\). Also \(L_{zz}=-a_{zz}^2\), and solving the invertible later diagonals gives the canonical right vector \(\mathbf v_*\) with \(v_{*z}\ne0\). The preceding test at \(d=5\) makes \(\mathbf v_*\) pure if it belongs to \(E_5^P\): its scalar profile vanishes at zero since \(\mathbf v_*\) and all pure columns vanish at the literal first stage. The indices are legitimate because \(LE_3^P\subset F_5^P\), \(\dim E_3^P=5\) and \(\dim F_5^P=3\) give \(\nu_3\ge2\), hence there are at least two zero diagonals and \(z>1\). These dimensions follow from the anchored clock split: the origin and the weighted tests through degree four separate the degree-five clock columns, so \(r_5=9\) leaves three pure directions; at grade three the only pure line is generated by
+has equal scalar profiles because \(g^2=2\int_0^x g'(y)g(y)\,dy\). The primitive term vanishes through \(z\), so (18) forces \(\ell_z v_z^2=0\). The direct and primitive readings are now disjoint in support. With \(T\) from (16), the primitive tests give \(\int_0^1 Tgq=0\) for \(\deg q\le a-d-1\). Integration by parts on the direct tests, subtracting the already paid \(gq'\) term, gives
 \begin{equation}
- \mathbf h\coloneqq A C^2\mathbf1-C^3\mathbf1/3
+                    \int_0^1 T g'q=0 \qquad(\deg q\le a-d).          \tag{19}
 \end{equation}
-by \(C(2)\). Its first nonzero entry, at the first nonzero clock \(a\), is \(a^3/6\); the corresponding entry of \(L\mathbf h\) is \(-a^5/24\). In particular \(F_3^P\cap\ker L=0\).
+The endpoint terms vanish since \(g(0)=0=T(1)\). If \(a\ge2d+1\), choose \(q=Rg'\) in (19); positivity forces \(g=0\).
 
-We use a simple causal observation on any leading crop: if a space \(W\) is invariant under \(A,C\) and contains the restricted \(\mathbf h\), then it contains the restricted \(\mathbf c=C\mathbf1\). Otherwise choose \(\mathbf u=\mathbf c-\boldsymbol\eta\) with \(\boldsymbol\eta\in W\) supported on nonzero clocks, making its first nonzero row \(j\) as late as possible. This restriction on \(\boldsymbol\eta\) is harmless because the projector onto the nonzero clock eigenspaces is a polynomial in \(C\) and preserves \(W\). Now \(c_j\ne0\); no element of \(W\) can have all earlier entries zero and a nonzero \(j\)-entry, since projecting that element to nonzero clocks and subtracting a multiple would postpone \(j\). By \(C(2)\), the definition of \(\mathbf h\), and invariance, both \(A\mathbf u-C\mathbf u/2\) and \(AC\mathbf u-C^2\mathbf u/3\) are in \(W\). They vanish before \(j\) by triangularity, so they vanish at \(j\). This forces \(a_{jj}=c_j/2=c_j/3\), impossible.
+Even at \(a=2d\) the conclusion holds. If \(g\ne0\), \(Rg'\) is a nonzero degree-\((d+1)\) orthogonal polynomial for \((1-x)^{B+1}\,dx\), by (19) and the bound on its degree. Its roots are all simple and interior, by the sign-change test. In particular \(R\) is quadratic and \(g'\) has \(d-1\) distinct roots disjoint from those of \(R\). Gaussian quadrature at the roots of \(Rg'\) is exact through degree \(2d+1\), by dividing by this orthogonal polynomial and interpolating the remainder; its weights are positive by integrating the squared cardinals. In the primitive tests choose degree-\((d-2)\) cardinals on the \(g'\)-roots. The \(R\)-nodes drop out, forcing \(g\) to vanish at each root of \(g'\). Together with \(g(0)=0\), the double roots would give \(\deg g\ge2d-1>d\). This proves the support test.
 
-Neither \(F_3^P=F_4^P\) nor \(F_4^P=F_5^P\) can hold: a pure plateau would make the space \(A,C\)-invariant, and the causal observation on \(P\) would give \(\mathbf c\) pure, contrary to \(\mathbf w^{\mathsf T}\mathbf c=1/6\) for the weighted output \(\mathbf w=(I-C)\mathbf b\). Thus \(\dim F_4^P=2\). On the crop strictly before \(z\), take \(W=F_4^P|_{<z}\). If the presumed pure \(\mathbf v_*\) is not in \(F_4^P\), it spans the quotient \(F_5^P/F_4^P\) and vanishes on the crop, so \(W\) is \(A,C\)-invariant. If it is in \(F_4^P\), that space is spanned by \(\mathbf h,\mathbf v_*\) and restricts to the invariant cubic line, using the genuine grade-four advances of \(\mathbf h\). In either case the observation puts \(\mathbf c|_{<z}\) in \(W\).
+**The grade-five consequence.** If \(r_5=9\) and \(r_8=t-3\), (15) pays a grade-ten left row. The canonical last-zero vector would be pure if it were in \(E_5^P\), by the test with \((a,d)=(10,5)\). Here \(F_5^P\) has dimension three by anchored separation, and \(F_4^P\) has dimension two by pure nonplateau. Also \(\nu_3\ge2\) since \(\dim E_3^P=5\) and \(LE_3^P\subseteq F_5^P\); hence the last zero is after the origin. If the pure suffix vector is not in \(F_4^P\), it spans \(F_5^P/F_4^P\), making the crop of \(F_4^P\) before \(z\) invariant under \(A,C\). If it is in \(F_4^P\), the cubic line gives the same invariance. This crop has dimension at most two and contains \(\mathbf c\) by the cubic observation.
 
-Choose a nonzero anchored \(\mathbf v_3\in\ker L\cap E_3^P\) using \(\nu_3\ge2\), with scalar profile \(xg_0(x)\), \(\deg g_0\le2\) and \(g_0\ne0\). Its crop lies in \(W\) by clock invariance and the grade-three pure split. It is supported there on at most one clock. Indeed \(W\) decomposes by actual clock, with at most two components. If there are two and a nonzero clock occurs on the crop, the component at the first such clock \(a\) is the constant indicator line, by projecting \(\mathbf c\). But \(\mathbf v_3\) vanishes on the initial all-zero-clock rows by causality, so at that first nonzero clock \(L\mathbf v_3=0\) and \(L_{jj}=-a^2/4\) make its indicator coefficient zero. If all crop clocks are zero the assertion also holds.
+A nonzero anchored grade-three kernel vector lies in this crop of \(F_4^P\), since its scalar profile is a clock multiple of \(\mathbf c\) and its pure part is cubic. It is supported there on at most one clock: if the invariant crop has two clock components, projecting \(\mathbf c\) to the first nonzero clock gives its constant indicator line, and the debut of the nonzero diagonal of \(L\) kills the coefficient of that line. Initial zero-clock rows vanish by causality. Let \(H\) have degree at most one, nonzero and vanishing at the remaining clock if needed. Testing with the transpose advance and clock multiplier \(H^2 Rg_0\), of degree at most six for the grade-three profile \(xg_0\), gives zero by support but the positive value \(\int_0^1x(1-x)^2(HRg_0)^2\,dx\). Thus the canonical last-zero vector does not belong to \(E_5^P\), and \(\nu_5<\kappa\).
 
-Choose a nonzero polynomial \(H\) of degree at most one vanishing at this clock if necessary. The row \(A^{\mathsf T}\boldsymbol\ell\) is supported strictly before \(z\), kills \(F_9^P\), and has density \((1-x)^2R(x)\) through degree nine. Testing \(\mathbf v_3\) with the clock multiplier \(H^2 Rg_0\) of degree at most six gives zero by support but reads
+### A pure grade-six direction would pull the kernel back to grade four
+
+At \(t+2\kappa=24\), \(\kappa\ge3\), take \((r_4,\nu_4,r_8)=(7,\kappa-1,t-3)\). The even cuts give \(r_6\ge15-\kappa\) and \(r_8\ge r_6+6-\nu_6\); hence \(r_6=15-\kappa,\nu_6=\kappa\). Anchored clock separation gives \(\dim F_6^P=r_6-7=8-\kappa=\dim LE_4^P\), so \(F_6^P=LE_4^P\). Also (15) again pays a grade-ten row. The canonical last-zero vector is not in grade four, by the [fourth pure space test](#the-cubic-and-the-fourth-pure-space), since all \(\kappa-1\) anchored directions are reachable by grade six.
+
+If the canonical vector were pure in grade six, write it as \(L\mathbf u\) with \(\mathbf u\in E_4^P\). By (17), before its pivot the nullity is still \(\kappa\); the \(\kappa-1\) grade-four kernel directions project injectively, and \(\mathbf u\) contributes the one direction failing the boundary row test. Thus the cropped kernel is already in grade four, with fourth pure dimension at most two. The paid grade-ten left row is supported entirely on that crop by (17), so the same scalar action and transpose primitive transfer by causality. Applying the fourth pure space test on the crop contradicts \(\kappa-1\ge2\). Therefore the canonical vector cannot be pure in \(E_6^P\). By (18)–(19), it cannot belong to \(E_5^P\) either, whether or not \(r_5=9\).
+
+### Excluding the second 18-stage prefix rank tuple
+
+In the normalized real terminal-one \(C(2)\) width-20 full rooted order-14 chart, the tuple
 \[
-                    \int_0^1 x(1-x)^2\bigl(H Rg_0\bigr)^2\,dx>0.
+                         t=18,\quad \kappa=3,\quad (r_4,\nu_4,r_8)=(7,2,15)
 \]
-Thus the pure \(\mathbf v_*\) is impossible, proving the claim. In particular, when \(\kappa=3,t=18,r_5=9,r_8=15\), the late grade-five entry is excluded. This test does not exclude grade-six entry: its square would have grade twelve, not ten. This is a written full-rooted-order restriction of the specified real chart, not a width-20 exclusion or a new Lean result.
+is impossible. We will reduce the nonpure grade-six direction to a boundary row, then use its positive weighted output to repeat the support square on the first 12 stages.
+
+The preceding pullback gives a nonpure canonical last-zero vector \(\mathbf v\in E_6^P\setminus E_5^P\), so \(\nu_5=2\). The anchored cut \((5,6)\) gives \(r_7\ge r_5+5\). The prefix ranks cannot plateau through grade ten: an invariant annihilator at such a plateau would contain both normalized reverse seeds \(D_2=0,D_3\) and hence \(\mathbf w\), by the [two-seed lemma](../lean/RKCert/ReviewedNative/DIRKSeedReduction.lean#L125-L154), contrary to the constant pairing. Here \(Y=I-C,\ N=A^{\mathsf T}\), and \(D_k=NY^{k-1}\mathbf b-Y^k\mathbf b/k\). Hence \(r_7\le14\), while the six anchored clock columns and strict pure growth give \(r_5\ge9\). It follows that \(r_5=9,\ r_7=14\); also \(\nu_3=2\) since \(LE_3^P\subseteq F_5^P\) has ambient dimension three. The cut \((7,4)\) gives \(r_9\ge16\); the nonzero terminal coordinate of \(\mathbf d=D_3\in\operatorname{Ann}E_{10}^P\) and strict growth give \(r_9=16,r_{10}=17\).
+
+#### The boundary moments
+
+Choose the grade-ten row \(\boldsymbol\ell\) from (15), with scalar density \((1-x)p(x)\) after removing the origin evaluation. Let \(z\) be the canonical pivot, \(a=c_z\), \(K=\ell_z v_z\), \(g=xG\ne0\) its scalar profile, \(\deg G\le5\), and let \(T=(1-x)^2R\) be as in (16). Put
+\begin{equation}
+ M(Q)\coloneqq\int_0^1x(1-x)G(x)Q(x)\,dx,\qquad
+ U\coloneqq(1-x)R,\qquad
+ U_i\coloneqq(J^*)^{i-1}T/(1-x)\quad (i=2,3),
+\end{equation}
+where \(J^*\) integrates from \(x\) to 1. The primitive columns vanish through \(z\), so the grade-ten payments are
+\begin{equation}
+ M(Uf)=0\quad(\deg f\le3),\qquad
+ M(pq)=Kq(a)\quad(\deg q\le4),\qquad M(U_2)=M(U_3)=0 .             \tag{20}
+\end{equation}
+The last two tests are the genuine columns \(A^2\mathbf v,A^3\mathbf v\) of grades eight and nine. A polarized product with any grade-four column shows \(K(u_z-h(a))=0\) for such a column \(\mathbf u\) with scalar profile \(h\). Thus a nonzero \(K\) makes the pivot clean through grade four, but this relation alone does not rule out the pivot.
+
+Let \(m=\deg R\le2\) and \(D=\gcd(U,p)\), up to a nonzero scale. We have \(p=2R-(1-x)R'\), of degree \(m\), and
+\begin{equation}
+                 U\mathcal P_3+p\mathcal P_4
+                       =D\mathcal P_{m+4-\deg D}.                  \tag{21}
+\end{equation}
+Indeed the intersection consists of \(Up/D\) times polynomials of degree at most \(3-m+\deg D\), giving equality by dimension. At 1 the multiplicity in \(D\) is the multiplicity in \(R\); away from 1 only a repeated root of \(R\) contributes, with multiplicity one less. Thus \(D=(1-x)^k\) unless \(R\) is quadratic with a double root \(b\ne1\), in which case \(D=x-b\).
+
+We will repeatedly use the following physical consequence of these scalar moments. The pooled weights \(w_i v_i\) on the actual clocks realize \(M\) through degree six, since \(6+1+6=13\). They are nonzero by \(M(G)>0\), and have no mass at clock 1; multiplying by any power of \(1-x\) preserves their distinct live clock count. If such a nonzero pooled row annihilates \(\mathcal P_j\) within this budget, it has at least \(j+2\) live clocks by interpolation, each needing a distinct physical row. Here nonzero pooled weights, not the original dimension of any column space, are counted.
+
+**If \(K=0\).** For \(D=x-b\), \(U_2(b)=\alpha(1-b)^4/30\ne0\) with \(R(x)=\alpha(x-b)^2\). Thus (20)–(21) kill all of \(\mathcal P_6\), impossible by \(M(G)>0\). Otherwise \(D=(1-x)^k\), and \(k<m\) gives the positive test \(M(DG)\) in (21). Consequently \(k=m\), \(p\) is proportional to \((1-x)^m\), and \(M((1-x)^m q)=0\) through degree four in \(q\). This pays even for \(m=2\), since the clock multiplier has degree \(m+4\le6\). At least six weighted-live clocks occur from \(z\) onward, so \(z\le13\).
+
+**If \(K\ne0\).** Comparing the common polynomial \(Up/D\) in (20) forces \((U/D)(a)=0\). By coprimality \((p/D)(a)\ne0\), and (21) becomes
+\[
+ M(DQ)=\lambda Q(a),\qquad \lambda=K/(p/D)(a)\ne0,
+                      \qquad \deg Q\le m+4-\deg D .
+\]
+If \(D=(1-x)^k\) and \(a\ne1\), then \(R=(x-a)H\) with \(\deg H\le1\). The endpoint factor \(D\) divides \(U_2,U_3\), and the tests \(U_2/D,U_3/D\) force both primitives of \(T\) to vanish at \(a\). Equivalently \((1-x)^2(x-a)H\) integrates to zero on the interval from \(a\) to 1 against \(1,x-a\). Testing against \(H\) contradicts the positive oriented integral of \((1-x)^2(x-a)H^2\), including \(a>1\) where both the sign and orientation reverse. For a double root \(b\ne1\), if \(a=b\) the formula is \(M(Q)=\lambda Q'(b)+\eta Q(b)\) on \(\mathcal P_6\). The two tests \(U_2,U_3\) are independent there: \(U_2(b)\ne0\) and \(U_2U_3'-U_3U_2'=-U_2^2\) at \(b\), by differentiating the primitives. If \(a=1\), the formula is a sum of evaluations at \(1,b\); \(U_2(1)=0\ne U_2(b)\) kills the second atom, and \(Q=(1-x)G\) then gives a positive contradiction. These are the only possible roots of \(U/D\) in the double-root case. Thus \(a=1,\ D=(1-x)^k\). Testing \(Q=(1-x)q\) for \(\deg q\le3\) now gives five weighted-live clocks strictly after \(z\), since \(k+1+3\le6\) and \(w_z=0\).
+
+#### A positive weighted prefix and its shorter output
+
+We use a low-grade version of the [weighted reverse count](#weighted-word-conditions-and-the-last-contributing-stage). A positive scalar density \((1-x)^B\) paid through grade \(h=9\) or \(10\), on a leading \(C(2)\) crop with zero first row, gives \(\dim E_5\ge9\) by the anchored split and pure growth. Its weighted reverse flag through level \(h-6\) annihilates grade five at \(5+(h-6)+1=h\). By the same two-seed nonplateau argument the flag has dimension at least \(h-6\) if its first space is nonzero. Thus its last live row is at least \(h+3\). At \(h=10\), the same count holds even if the first space is zero: then the zeroth and first seeds vanish, forcing the last live clock to be 1 and its diagonal zero. Every reverse seed and advance vanishes at that coordinate. Its axis is not in \(E_5\), since an anchored scalar profile \(xQ\), \(\deg Q\le4\), tested against \((1-x)Q(x)\) at grade ten would have nonzero positive square unless \(Q=0\), while the axis vanishes under this test. If \(Q=0\), the constant pairing contradicts the nonzero terminal weight. This axis supplies the missing dimension. Only this low-grade reverse count is used, not the high-order stage bound.
+
+For \(K=0\) the Beta output is supported strictly before \(z\). Its grade-ten count needs 13 rows, forcing \(z\ge14\) and contradicting \(z\le13\). Thus \(K\ne0\), and there are at least five weighted-live clocks after \(z\).
+
+The actual tail now forces a single Beta power and gives its first adjoint exactly. With \(P(y)=p(1-y)\), the rank \(r_{10}=17\) gives \(\boldsymbol\ell=P(Y)\mathbf w-\gamma\mathbf d\), where \(\gamma\ne0\) because \(\ell_z\ne0=w_z\). For \(i>z\), \(d_i=P(y_i)w_i/\gamma\). At least three of the five live clocks therefore have nonzero \(d_i\), proving that \(\mathbf d,Y\mathbf d\) span \(\operatorname{Ann}E_9^P\). Write \(D_4=T_1(Y)\mathbf d,\ N\mathbf d=S_1(Y)\mathbf d\), with \(T_1,S_1\) affine, using the actual reverse grade-nine payments. From \(D_2=0\) and the two higher rows,
+\[
+ N\boldsymbol\ell=Y\widetilde P(Y)\mathbf w-\gamma V(Y)\mathbf d,\qquad
+ \widetilde P(y)=\sum_{i=0}^2 P_i y^i/(i+2),\qquad
+ V=S_1-(P_1+P_2T_1)/\gamma ,
+\]
+where \(P_i\) are the coefficients of \(P\). Since \(N\boldsymbol\ell=0\) on the tail, \(y\widetilde P(y)=V(y)P(y)\) at the five distinct live clocks. This is an identity by degree at most three. \(\widetilde P\) and \(P\) have the same order of vanishing at zero, so \(V\) is proportional to \(y\), and the distinct factors \(1/2,1/3,1/4\) force \(P\) to be a monomial. Scale \(P(y)=y^m\). The same identity gives \(N\boldsymbol\ell=Y\boldsymbol\ell/(m+2)\) on the whole prefix, not only the tail.
+
+The grade-ten Beta count gives \(z\ge13\), while the five strictly later live clocks give \(z\le13\), so \(z=13\). Now set
+\begin{equation}
+           \boldsymbol\mu\coloneqq Y\boldsymbol\ell,\qquad
+           N\boldsymbol\mu=Y\boldsymbol\mu/(m+3).
+\end{equation}
+The second identity follows from \(L^{\mathsf T}\boldsymbol\ell=(YN-NY-N^2)\boldsymbol\ell=0\) and the exact first adjoint. Since \(c_z=1\), the new output is supported on the first 12 rows and pays the density \((1-x)^{m+2}\) through grade nine by one clock advance. Both the scalar action and adjoint law transfer by causality.
+
+On this 12-row crop \(Q\), set \(B=m+2\) and let \(j\) be the last live coordinate of \(\boldsymbol\mu\). It has \(y_j\ne0\), and the exact adjoint gives \(a_{jj}=y_j/(B+1)\). The first weighted seed \(\mathbf h_1=(B+2)NY\boldsymbol\mu-Y^2\boldsymbol\mu\) has entry \(y_j^2\mu_j/(B+1)\ne0\). The grade-nine prefix count with nonzero first space forces \(j=12\) and \(\dim E_5^Q=9\). This seed is nonzero at row 12, where the commutator diagonal is nonzero, and belongs to \(\operatorname{Ann}E_7^Q\) at \(7+1+1=9\).
+
+#### Repeat the support test on the 12-row crop
+
+By (17) and \(\ell_z\ne0\), the crop \(Q\) has nullity \(\kappa-1=2\); the two grade-three right-kernel directions of \(P\) restrict injectively and exhaust it. In particular \(\nu_5^Q=2\). Apply (15) on \(Q\) at \(a=7,d=2,h=9\), with endpoint credit from \(\mathbf h_1\). It pays a nonzero degree-two-or-lower left density, since \(2+2+2+9-2-12=1\). Its scalar density through grade seven is \((1-x)^B p(x)\), and its transpose density through grade six is \((1-x)^{B+1}R(x)\), with \(R\ne0\).
+
+The canonical last-zero vector of \(L_Q\) is anchored and belongs to \(E_3^Q\). Use (18)–(19) at \(d=3,a=7\): the rooted square is grade six, and \(q=Rg'\) in (19) has degree at most four, paid at grade seven. Hence the vector is pure. But the cubic line has nonzero commutator image at its first nonzero clock, so \(F_3^Q\cap\ker L_Q=0\). This is the contradiction.
+
+The other two tuples \((7,3,14)\), \((8,3,15)\) at \(t=18,\kappa=3\) are not excluded by this argument, nor are other weighted endpoints, larger nullities, or the other width-20 charts. These are written full-rooted-order restrictions; the unrestricted real width interval is unchanged.

@@ -1,0 +1,296 @@
+const text = (message) => console.log(message);
+// Independent BigInt check of the generic two-lift construction. No symbolic fitter.
+function gcd(a,b){a=a<0n?-a:a;b=b<0n?-b:b;while(b)[a,b]=[b,a%b];return a;}
+class Q {
+ constructor(a,b=1n) {
+  a=BigInt(a);b=BigInt(b);if(!b)throw Error("zero denominator");
+  if(b<0n)[a,b]=[-a,-b]; const d=gcd(a,b); this.a=a/d;this.b=b/d;
+ }
+ add(t){return new Q(this.a*t.b+t.a*this.b,this.b*t.b)}
+ sub(t){return new Q(this.a*t.b-t.a*this.b,this.b*t.b)}
+ mul(t){return new Q(this.a*t.a,this.b*t.b)}
+ div(t){return new Q(this.a*t.b,this.b*t.a)}
+ pow(k){return new Q(this.a**BigInt(k),this.b**BigInt(k))}
+ zero(){return this.a===0n}
+ eq(t){return this.a===t.a&&this.b===t.b}
+ toString(){return this.b===1n?""+this.a:this.a+"/"+this.b}
+}
+const q=(a,b=1)=>new Q(a,b), z=q(0), o=q(1), h=q(1,2);
+const sum=ls=>ls.reduce((s,v)=>s.add(v),z);
+const prod=ls=>ls.reduce((s,v)=>s.mul(v),o);
+const dot=(a,b)=>sum(a.map((v,i)=>v.mul(b[i])));
+const matv=(A,v)=>A.map(row=>dot(row,v));
+const rowm=(r,A)=>A[0].map((_,j)=>dot(r,A.map(row=>row[j])));
+const powers=(c,m)=>c.map(x=>x.pow(m));
+const scaled=(a,r)=>r.map(x=>a.mul(x));
+const plus=(a,b)=>a.map((v,j)=>v.add(b[j]));
+const minus=(a,b)=>a.map((v,j)=>v.sub(b[j]));
+function insist(f,where){if(!f)throw Error(where);}
+function solve(rows, rhs){
+ const n=rhs.length,M=rows.map((v,i)=>[...v,rhs[i]]);
+ let det=o;
+ for(let j=0;j<n;j++){
+  let k=j;while(k<n&&M[k][j].zero())k++;
+  if(k===n)throw Error("singular solve");
+  if(k!==j){[M[k],M[j]]=[M[j],M[k]];det=z.sub(det);}
+  const a=M[j][j];det=det.mul(a);
+  M[j]=M[j].map(v=>v.div(a));
+  for(let i=0;i<n;i++)if(i!==j)M[i]=minus(M[i],scaled(M[i][j],M[j]));
+ }
+ return [M.map(v=>v[n]),det];
+}
+// Enumerate by canonical sorted multisets of previously generated trees,
+// rather than leaf grafting. Each code is parentheses around child codes.
+const forest=[[],[{t:[],s:1,d:1n,key:"()"}]];
+for(let n=2;n<=7;n++) {
+ const pool=forest.slice(1).flat(), found=[];
+ function add(k,left,a){if(!left){found.push({t:a,s:n,d:a.reduce((d,b)=>d*b.d,BigInt(n)),key:"("+a.map(b=>b.key).join("")+")"});return;}
+  for(let j=k;j<pool.length;j++){const v=pool[j];if(v.s>left)break;add(j,left-v.s,[...a,v]);}}
+ add(0,n-1,[]);forest.push(found);
+}
+insist(forest.slice(1).map(a=>a.length).join(",")==="1,1,2,4,9,20,48","trees");
+function profile(A){
+ const memo=new Map();
+ function v(t){if(!memo.has(t.key)){
+  const m=t.t.map(u=>matv(A,v(u)));
+  memo.set(t.key,A.map((_,i)=>prod(m.map(c=>c[i]))));
+ }return memo.get(t.key);}
+ return v;
+}
+function checked(A,b,p,m){
+ const V=profile(A);
+ for (let n=1;n<=p;n++) for(const t of forest[n]) {
+  const d=Array.from({length:m},(_,j)=>BigInt(n+j+1)).reduce((d,a)=>d*a,t.d);
+  insist(dot(b,V(t)).eq(q(1,d)),"tree "+m+":"+t.key);
+ }
+ return V;
+}
+function lweight(xs,i){
+ let p=[o];
+ const s=xs[i];
+ for(const t of xs.filter((v,j)=>j!==i)){
+  const old=p;p=Array(old.length+1).fill(z);
+  for(let j=0;j<old.length;j++){
+   p[j]=p[j].sub(old[j].mul(t));p[j+1]=p[j+1].add(old[j]);
+  }
+ }
+ return sum(p.map((a,j)=>a.div(q(j+1)))).div(prod(xs.filter((v,j)=>j!==i).map(t=>s.sub(t))));
+}
+function head(u,v){
+ const A=Array.from({length:6},()=>Array(6).fill(z)),c=[z,q(2,3).mul(u),u,v,h,o], b=Array(6).fill(z);
+ const I=[0,2,3,4,5];I.forEach((i,j)=>b[i]=lweight(I.map(i=>c[i]),j));
+ A[1][0]=c[1];A[2][1]=q(3,4).mul(u);
+ A[3][1]=q(3,4).mul(v.pow(2)).mul(q(3).mul(u).sub(q(2).mul(v))).div(u.pow(2));
+ A[3][2]=v.pow(2).mul(v.sub(u)).div(u.pow(2));
+ A[4][1]=z.sub(sum([2,3].map(i=>b[i].mul(A[i][1]).mul(o.sub(c[i]))))).div(b[4].mul(h));
+ A[5][1]=z.sub(sum([2,3,4].map(i=>b[i].mul(A[i][1]).mul(c[i])))).div(b[5]);
+ A[5][4]=b[4].mul(h).div(b[5]);
+ for(let i=4;i<=5;i++){
+  const s=c[i].pow(2).mul(h).sub(A[i][1].mul(c[1])).sub(A[i][4].mul(c[4]));
+  const t=c[i].pow(3).div(q(3)).sub(A[i][1].mul(c[1].pow(2))).sub(A[i][4].mul(c[4].pow(2)));
+  A[i][3]=t.sub(u.mul(s)).div(v.mul(v.sub(u))); A[i][2]=s.sub(v.mul(A[i][3])).div(u);
+ }
+ for(let i=2;i<=5;i++)A[i][0]=c[i].sub(sum(A[i]));
+ insist(A.every((r,i)=>sum(r).eq(c[i])&&r.slice(i).every(t=>t.zero())),"head clocks/strictness");
+ return [A,b,c];
+}
+function test(str,cases){
+ const [u,v,x,y]=cases.map(([a,b])=>q(a,b));
+ const [H,b,c]=head(u,v),V=checked(H,b,5,0);
+ const d=matv(H,c), g=minus(d,scaled(h,powers(c,2))),k=matv(H,g);
+ const e=minus(matv(H,powers(c,2)),scaled(q(1,3),powers(c,3)));
+ insist(!g[1].zero()&&g.every((a,i)=>i===1||a.zero())&&b[1].zero(),"single dirty support");
+ insist(e.every((a,i)=>a.eq(g[i].mul(e[1].div(g[1])))),"one cubic defect");
+ const basis=[Array(6).fill(o),c,powers(c,2),powers(c,3),g,k];
+ const read=vs=>solve(basis,vs)[0];
+ // Independently pressure-test model factorization, not just a rank number.
+ for(let i=0;i<4;i++){
+  const drow=read(basis.map((_,j)=>i===j?o:z));
+  for(let n=1;n<=4;n++)for(const t of forest[n])
+   insist(dot(drow,V(t)).eq(i===n-1?q(n,t.d):z),"head model factorization");
+ }
+ const L1=rowm(b,H), L2=read([q(1,6),q(1,24),q(1,60),q(1,120),z,z]);
+ insist(L1.every((a,i)=>a.eq(b[i].mul(o.sub(c[i])))),"old adjoint");
+ const R=minus(L2,rowm(L1,H)), K=read([z,z,z,z,z,o]), p4=powers(c,4), Ck=k.map((a,i)=>a.mul(c[i]));
+ const aa=q(1,30).sub(dot(L1,p4)), bb=z.sub(dot(L1,Ck));
+ function lift(X){
+  const P=read([o,X,X.pow(2),X.pow(3),z,z]);
+  const [rho,w]=solve([[X.pow(4).sub(dot(P,p4)),z.sub(dot(K,p4))],
+                       [z.sub(dot(P,Ck)),X.sub(dot(K,Ck))]],[aa,bb])[0];
+  insist(!rho.zero(),"nonzero beta weight");
+  const S=plus(P,scaled(w.div(rho),K));
+  const s=plus(rowm(S,H),scaled(o.div(rho),R));
+  insist(sum(s).eq(X)&&dot(s,c).eq(X.pow(2).mul(h))&&S[1].zero(),"actual stage conditions");
+  const L=minus(L1,scaled(rho,S)).concat(rho);
+  const Vin=checked(H.concat([s]).map(v=>v.concat(z)),L,5,1);
+  for(let n=1;n<=4;n++)for(const t of forest[n])
+    insist(Vin(t)[6].eq(dot(S,V(t))),"actual low evaluation");
+  return [rho,S,s,L];
+ }
+ const [rx,Sx,sx,Rx]=lift(x),[ry,Sy,sy]=lift(y);
+ const b7=rx.div(y.sub(x)), b8=ry.div(x.sub(y)), a87=rx.div(b8);
+ const af=H.map(a=>a.concat(z,z)).concat([sx.concat(z,z),minus(sy,scaled(a87,Sx)).concat(a87,z)]);
+ const B=minus(minus(b,scaled(b7,Sx)),scaled(b8,Sy)).concat(b7,b8);
+ insist(rowm(B,af).every((v,i)=>v.eq(Rx.concat(z)[i])),"exact backward row");
+ insist(af.every((r,i)=>r.slice(i).every(v=>v.zero())),"full strictness");
+ const W=checked(af,B,6,0),Bush=forest[7].find(t=>t.t.length===6);
+ const residual=dot(B,W(Bush)).mul(q(7)).sub(o);
+ return {head:str,u:u.toString(),v:v.toString(),x:x.toString(),y:y.toString(),
+         oldBush6:aa.toString(),rhoX:rx.toString(),rhoY:ry.toString(),
+         clearedBush7:residual.toString(), exactSix:!residual.zero()};
+}
+
+{
+
+const a=q(1,3),d=q(2,3),x=q(1,4),y=q(7,10);
+const aa=x.pow(2).mul(q(3).mul(d).sub(q(2).mul(x))).div(q(6).mul(a).mul(d.sub(a)));
+const ab=x.pow(2).mul(q(2).mul(x).sub(q(3).mul(a))).div(q(6).mul(d).mul(d.sub(a)));
+const c=[z,a,d,x,y,o];
+const g2=z.sub(a.pow(2).mul(h)),g3=z.sub(aa.mul(g2).div(ab)),a32=g3.add(d.pow(2).mul(h)).div(a);
+const g=[z,g2,g3,z,z,z];
+const A=[[z,z,z,z,z,z],[a,z,z,z,z,z],[d.sub(a32),a32,z,z,z,z],[x.sub(aa).sub(ab),aa,ab,z,z,z]];
+const b=[lweight([z,x,y,o],0),z,z,lweight([z,x,y,o],1),lweight([z,x,y,o],2),lweight([z,x,y,o],3)];
+const F=[c.slice(0,4).map(_=>o),c.slice(0,4),powers(c,2).slice(0,4),g.slice(0,4)];
+const rhs=t=>[t,t.pow(2).mul(h),t.pow(3).div(q(3)),z];
+A.push(solve(F,rhs(y))[0].concat(z,z));
+const a65=b[4].mul(o.sub(y)).div(b[5]), rt=minus(rhs(o),scaled(a65,[o,y,y.pow(2),z]));
+A.push(solve(F,rt)[0].concat(a65,z));
+const V=checked(A,b,5,0), L1=rowm(b,A);
+insist(L1.every((v,i)=>v.eq(b[i].mul(o.sub(c[i])))),"old reverse identity");
+insist(minus(matv(A,c),scaled(h,powers(c,2))).every((v,i)=>v.eq(g[i])),"literal defects");
+const Cp=g.map((u,i)=>u.mul(c[i])), k=matv(A,g), Hg=minus(matv(A,powers(c,2)),scaled(q(1,3),powers(c,3)));
+insist([k,Hg].every(v=>[0,3,4,5].every(j=>v[j].zero())),"actual regular rows");
+const E=[c.map(_=>o),c,powers(c,2),powers(c,3),g,Cp];
+const read=vals=>solve(E,vals)[0];
+const det=solve(E,E.map(_=>z))[1];
+const L2=read([q(1,6),q(1,24),q(1,60),q(1,120),z,z]), difference=minus(L2,rowm(L1,A));
+const af=q(1,2), bf=q(4,5);
+function lift(X){
+ const sigma=read([o,X,X.pow(2),X.pow(3),z,z]);
+ const rho=dot(b,powers(c,5)).sub(q(1,6)).div(prod([z,x,y,o].map(t=>X.sub(t))));
+ const s=plus(rowm(sigma,A),scaled(o.div(rho),difference));
+ const L=minus(L1,scaled(rho,sigma)).concat(rho);
+ checked(A.concat([s]).map(v=>v.concat(z)),L,5,1);
+ return [s,sigma,rho,L];
+}
+const [sx,Sx,rx,Rx]=lift(af),[sy,Sy,ry,Ry]=lift(bf);
+const b7=rx.div(bf.sub(af)),b8=ry.div(af.sub(bf)),a87=rx.div(b8);
+const B=minus(minus(b,scaled(b7,Sx)),scaled(b8,Sy)).concat(b7,b8);
+const A8=A.map(v=>v.concat(z,z)).concat([sx.concat(z,z),minus(sy,scaled(a87,Sx)).concat(a87,z)]);
+const W=checked(A8,B,6,0),U=forest[7].find(t=>t.t.length===6);
+const defect7=dot(B,W(U)).mul(q(7)).sub(o);
+const TT=v=>v.concat(dot(Sx,v),dot(Sy,v));
+const Gram=[g,Cp].map(v=>[g,Cp].map(w=>dot(B,TT(v).map((r,i)=>r.mul(TT(w)[i])))));
+
+insist(det.eq(q(7,64000)),"two-dirty full E3 rank");
+insist(rx.eq(q(1,30))&&ry.eq(q(-25,528)),"two-dirty Beta weights");
+insist(defect7.eq(q(59,24000)),"two-dirty exact ordinary order 6");
+insist(Gram.every(row=>row.every(t=>t.zero())),"two-dirty rank zero");
+insist(B[1].zero()&&B[2].zero()&&Sx[1].zero()&&Sx[2].zero()&&Sy[1].zero()&&Sy[2].zero(),"actual dirty coordinate reads");
+text("Independent Cg: 17+17 Beta lifts, all 37 ordinary conditions, Gram rank zero, cleared bush-seven 59/24000.");
+
+}
+{
+
+const [H,b,c]=head(q(1,3),q(19,24));checked(H,b,5,0);
+const g=minus(matv(H,c),scaled(h,powers(c,2))), k=matv(H,g);
+const e=minus(matv(H,powers(c,2)),scaled(q(1,3),powers(c,3)));
+const E=[c.map(_=>o),c,powers(c,2),powers(c,3),g,k], read=vals=>solve(E,vals)[0];
+const L1=rowm(b,H), L2=read([q(1,6),q(1,24),q(1,60),q(1,120),z,z]);
+const Q2=minus(L2,rowm(L1,H));
+const tail=read([z,z,z,z,z,o]),Ck=k.map((u,i)=>u.mul(c[i])),
+ C4=powers(c,4),d0=dot(tail,Ck),c0=dot(tail,C4),a0=q(1,30).sub(dot(L1,C4)),b0=z.sub(dot(L1,Ck));
+const y=c[1],x=q(3,5);
+insist(a0.mul(y.sub(d0)).add(c0.mul(b0)).zero(),"dirty-clock compatibility");
+insist(!a0.zero()&&!c0.zero(),"actual nontrivial dirty branch");
+function L(t,bad){
+ const lam=read([o,t,t.pow(2),t.pow(3),z,z]);
+ const rr=bad?[o,z.sub(a0.div(c0))]:solve([[t.pow(4).sub(dot(lam,C4)),z.sub(c0)],[z.sub(dot(lam,Ck)),t.sub(d0)]],[a0,b0])[0];
+ const [rho,w]=rr, j=w.div(rho);
+ const S=read([o,t,t.pow(2),t.pow(3),bad?g[1]:z,j]);
+ const s=plus(rowm(S,H),scaled(o.div(rho),Q2)), R=minus(L1,scaled(rho,S)).concat(rho);
+ const V=checked(H.concat([s]).map(r=>r.concat(z)),R,5,1);
+ insist(sum(s).eq(t),"lift clock");
+ for(let n=1;n<=4;n++)for(const u of forest[n])insist(V(u)[6].eq(dot(S,profile(H)(u))),"factor");
+ return [S,s,rho,j];
+}
+const [Sx,sx,rx,jx]=L(x,false),[Sy,sy,ry,jy]=L(y,true);
+const b7=rx.div(y.sub(x)),b8=ry.div(x.sub(y)),a87=rx.div(b8);
+const A=H.map(r=>r.concat(z,z)).concat([sx.concat(z,z),minus(sy,scaled(a87,Sx)).concat(a87,z)]);
+const B=minus(minus(b,scaled(b7,Sx)),scaled(b8,Sy)).concat(b7,b8);
+const V=checked(A,B,5,0), fails=[];
+for(const t of forest[6]){const e=dot(B,V(t)).sub(q(1,t.d));if(!e.zero())fails.push([t.key,e.toString()]);}
+const T=w=>w.concat(dot(Sx,w),dot(Sy,w));
+const Gram=[g,k].map(u=>[g,k].map(v=>dot(B,T(u).map((x,i)=>x.mul(T(v)[i])))));
+
+insist(rx.eq(q(-2125,6624))&&ry.eq(o)&&jx.eq(q(231,850))&&jy.eq(q(1,56)),"proportional lift controls");
+insist(Gram[0][0].zero()&&Gram[0][1].eq(q(-5,4284))&&Gram[1][1].eq(q(-65969,27528984)),"proportional rank two");
+insist(fails.length===1&&fails[0][0]==="((())((())))"&&fails[0][1]==="-5/4284","sole failing rooted fork");
+text("Proportional Cg: 17+17 Beta lifts, Gram rank two; sole order-six failure is the tall (2,3) fork, -5/4284.");
+
+}
+
+{
+
+const a=q(1,3),x=q(1,4),y=q(7,10),a32=q(1,12),c=[z,a,a,x,y,o];
+const R=t=>q(5,6).mul(t.pow(3)).sub(t.pow(2)).add(q(1,4).mul(t));
+const K=t=>q(-3,5).mul(R(t));
+const g2=z.sub(a.pow(2).mul(h)),g3=a.mul(a32).sub(a.pow(2).mul(h)),g=[z,g2,g3,z,z,z];
+const b=[lweight([z,x,y,o],0),z,z,lweight([z,x,y,o],1),lweight([z,x,y,o],2),lweight([z,x,y,o],3)];
+const F3=[c.slice(0,3).map(_=>o),c.slice(0,3),g.slice(0,3)];
+const A=[[z,z,z,z,z,z],[a,z,z,z,z,z],[a.sub(a32),a32,z,z,z,z],
+         solve(F3,[x,x.pow(2).mul(h),K(x)])[0].concat(z,z,z)];
+const F4=[c.slice(0,4).map(_=>o),c.slice(0,4),powers(c,2).slice(0,4),g.slice(0,4)];
+const rhs=t=>[t,t.pow(2).mul(h),t.pow(3).div(q(3)).sub(q(2,3).mul(K(t))),K(t)];
+A.push(solve(F4,rhs(y))[0].concat(z,z));
+const a65=b[4].mul(o.sub(y)).div(b[5]), rt=minus(rhs(o),scaled(a65,[o,y,y.pow(2),z]));
+A.push(solve(F4,rt)[0].concat(a65,z));
+const V=checked(A,b,5,0), L1=rowm(b,A);
+insist(L1.every((v,i)=>v.eq(b[i].mul(o.sub(c[i])))),"literal old adjoint");
+insist(minus(matv(A,c),scaled(h,powers(c,2))).every((v,i)=>v.eq(g[i])),"literal dirty support");
+const k=matv(A,g), hd=minus(matv(A,powers(c,2)),scaled(q(1,3),powers(c,3)));
+insist(hd.every((v,i)=>v.eq(q(2,3).mul(a.mul(g[i]).sub(k[i])))),"literal h relation");
+insist([0,3,4,5].every(i=>k[i].eq(K(c[i]))),"regular-clock K interpolation");
+const E=[c.map(_=>o),c,powers(c,2),powers(c,3),g,k];
+const det=solve(E,E.map(_=>z))[1];
+for(let i=0;i<4;i++){
+ const L=solve(E,E.map((_,j)=>i===j?o:z))[0];
+ for(let n=1;n<=4;n++)for(const t of forest[n])
+   insist(dot(L,V(t)).eq(i===n-1?q(n,t.d):z),"literal no model alias");
+}
+insist(!g2.zero()&&!g3.zero()&&!g2.eq(g3),"independent dirty g and g squared");
+const a0=q(1,30).sub(dot(L1,powers(c,4))), b0=z.sub(dot(L1,c.map((v,i)=>v.mul(k[i]))));
+insist(b0.sub(q(-1,2).mul(a0)).eq(q(-1,1200)),"impossible honest Beta lift");
+function liftRow(M,p,t){
+ const W=profile(M), cols=[], data=[];
+ for(let n=1;n<=p;n++)for(const u of forest[n]){cols.push(W(u));data.push(t.pow(n).div(q(u.d)));}
+ const sel=[], n=M.length, F=cols.map((r,i)=>[...r,data[i]]);
+ let j=0;
+ for(let i=0;i<n;i++){
+  let k=j;while(k<F.length&&F[k][i].zero())k++;
+  insist(k<F.length,"complete literal moment rank");
+  [F[j],F[k]]=[F[k],F[j]];
+  F[j]=scaled(o.div(F[j][i]),F[j]);
+  for(let l=0;l<F.length;l++)if(l!==j)F[l]=minus(F[l],scaled(F[l][i],F[j]));
+  j++;
+ }
+ const s=F.slice(0,n).map(r=>r[n]);insist(cols.every((v,i)=>dot(s,v).eq(data[i])),"literal decoder moments");
+ return s;
+}
+const r1=[o,q(1,3),q(2,3)].map(t=>liftRow(A,4,t));
+const A9=A.concat(r1).map(v=>v.concat(z,z,z));
+const r2=[q(1,4),h,q(3,4)].map(t=>liftRow(A9,5,t));
+const A12=A9.concat(r2).map(v=>v.concat(z,z,z));
+const b12=[q(7,90),z,z,z,z,z,q(7,90),z,z,q(32,90),q(12,90),q(32,90)];
+const U=checked(A12,b12,6,0),t7=forest[7].find(t=>t.t.length===6);
+insist(dot(b12,U(t7)).mul(q(7)).sub(o).eq(q(1,384)),"wider two-layer exact order");
+
+insist(det.eq(q(7,1920000)),"counterexample full E3");
+insist(L1.every((w,i)=>w.eq(b[i].mul(o.sub(c[i])))),"counterexample old adjoint recheck");
+insist(a0.eq(q(1,2400))&&b0.eq(q(-1,960)),"counterexample exact incompatible Beta targets");
+insist(A12.every((r,i)=>r.slice(i).every(v=>v.zero())),"counterexample wider literal strictness");
+insist(A12.slice(6,9).every(r=>r.slice(6).every(v=>v.zero()))
+    && A12.slice(9).every(r=>r.slice(9).every(v=>v.zero())),"counterexample wider square-zero suffix");
+text("No two physical rows: E3/model joint rank 6, incompatible honest Beta targets 1/2400 and -1/960; actual 12-stage two-layer continuation passes all 37 and bush-seven fails by 1/384 cleared.");
+
+}

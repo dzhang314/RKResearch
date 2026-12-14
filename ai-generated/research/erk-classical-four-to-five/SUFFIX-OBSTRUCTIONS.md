@@ -189,3 +189,91 @@ The correction kills profiles through order three; the resulting stage has \(g_z
 The determinant is monic of degree five in \(z\); the first Cramer numerator is \(a(z-\kappa(C\mathbf k_H))+\kappa(\mathbf c^{\odot4})d\). If it is not identically zero, all but finitely many clocks give lifts. In particular \(a\ne0\) suffices; \(a\) is the old sixth-order bush defect by the old adjoint. Both quadratic reads are zero for these lifts because \(g_z=0\), and \(\sigma_z\) kills the sole dirty coordinate. Thus any two distinct regular clocks construct an eight-stage extension. Rational head coefficients allow infinitely many rational choices.
 
 In the published [Dormand–Prince family](../erk-five-six-stage-stability-polynomial-realization/README.md), its defining row formulas put \(\mathbf g_H\) and \(\mathbf h_H\) on stage two alone. The basis determinant at \(u=3/10,v=4/5\) is \(63/10^6\) by exact rational elimination, hence not identically zero in \(u,v\). The polynomial model then factors through the basis (the two defect basis vectors model zero). The old bush defect is \(-(u+v-1)/120\). So, away from explicit poles and rank losses, this supplies a nonempty open rational family in the two head parameters and the two new clocks, not just the single frozen example. Exact order six holds at least on the nonempty open subset where the new seventh-order bush defect remains nonzero, as at the rational sample.
+
+### A single rank test for the two quadratic conditions
+
+For a six-stage order-five head with full \(E_3\), suppose the two first-Beta lifts exist over a field with \(6!\ne0\). Applying either shifted output to one unary extension gives a second Beta output through tree order four, supported on the head. Thus there is no head model alias through order four: by the preceding prefix-null test any nonzero alias model is a nonzero multiple of \(R\), whose second Beta value is \(1/1440\). The polynomial decoder on \(E_3\) consequently has four-dimensional image. Its kernel \(F_3\) has **dimension exactly two**. The eight tree profiles through order four show directly that
+\[
+ F_3=\operatorname{span}(\mathbf g_H,C\mathbf g_H,\mathbf h_H,\mathbf k_H).
+\]
+Here the pure cubic terms come by subtracting the appropriate powers of \(\mathbf c\) from \(C H\mathbf c\), \(H\mathbf c^{\odot2}\), and \(H^2\mathbf c\). Also \(\mathbf g_H\ne0\): otherwise \(H\mathbf c=\mathbf c^{\odot2}/2\), impossible at the first nonzero clock by strictness. Such a clock exists because \(\mathbf b^{\mathsf T}\mathbf c=1/2\).
+
+Both new rows agree with their evaluation covectors through order four. Thus on these profiles, including all four defects, the extension acts by the map
+\[
+ T\mathbf v\coloneqq(\mathbf v,\sigma_x\mathbf v,\sigma_y\mathbf v),\qquad
+ B(\mathbf u,\mathbf v)\coloneqq
+       \boldsymbol\beta^{\mathsf T}\bigl(T\mathbf u\odot T\mathbf v\bigr)
+            \quad(\mathbf u,\mathbf v\in F_3).
+\]
+The already paid order-five fork gives \(B(\mathbf g_H,\mathbf g_H)=0\). Its already paid order-six clock mark gives \(B(\mathbf g_H,C\mathbf g_H)=0\): for the augmented \(\mathbf d=A\mathbf c\), expand \(C\mathbf g^{\odot2}=C\mathbf d^{\odot2}-C^3\mathbf d+\mathbf c^{\odot5}/4\), three paid profiles. Thus the two remaining tests are equivalent to \(\mathbf g_H\) lying in the radical of \(B\). In any basis \((\mathbf g_H,\mathbf w)\) of \(F_3\), the Gram matrix has the form
+\[
+                  \begin{pmatrix}0&q\\q&r\end{pmatrix}.
+\]
+Over a field its determinant \(-q^2\) vanishes exactly when \(q=0\). **The combined tableau has order at least six if and only if this two-dimensional Gram matrix has rank at most one.** It can have rank zero or one on success; the test does not assert that the defect space drops dimension. No active-support stage-order assumption is used. The determinant test is not asserted over rings with square-zero elements.
+
+If \(C\mathbf g_H\) is independent of \(\mathbf g_H\), the clock-marked fork already gives the missing off-diagonal zero. If \(C\mathbf g_H\) is proportional to \(\mathbf g_H\), then \(H\mathbf g_H\) is independent of it. Otherwise its line is invariant under both \(H\) and \(C\); applying the polynomial diagonal inverse on nonzero clocks to \(C\mathbf c-2H\mathbf c=-2\mathbf g_H\) gives \(\mathbf c=2C^\dagger H\mathbf c\) modulo that line. Strict nilpotence would put \(\mathbf c\) in the line, contrary to \(\mathbf b^{\mathsf T}\mathbf c=1/2\) and \(\mathbf b^{\mathsf T}\mathbf g_H=0\). Thus in this case the single test can be written \(B(\mathbf g_H,\mathbf k_H)=0\), and it is not automatic.
+
+### Two exact controls: automatic and genuinely necessary
+
+**Independent clock defects.** Take the six-stage head with clock list \((0,1/3,2/3,1/4,7/10,1)\), output \((1/14,0,0,32/81,250/567,5/54)\), and these nonempty strict rows:
+\[
+\begin{array}{c|rrrrr}
+2&1/3\\
+3&1&-1/3\\
+4&17/128&9/64&-3/128\\
+5&-1757/4000&-5733/2000&1911/4000&441/125\\
+6&643/280&261/20&-87/40&-68/5&10/7
+\end{array}
+\]
+Here \(\mathbf g_H=(0,-1/18,-1/3,0,0,0)\), and \(\mathbf h_H=(0,-1/81,-11/81,0,0,0)\), \(\mathbf k_H=(0,0,1/54,0,0,0)\). The matrix with columns \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g_H,C\mathbf g_H)\) has determinant \(7/64000\); the last two columns span all defects, so there is no model alias. For the lifts at \(z=1/2,4/5\), let \(\sigma_z\) read \((1,z,z^2,z^3,0,0)\) on this basis, and use \(\rho_z=1/30,-25/528\), respectively. The incoming row is \(s_z=\sigma_zH+(L_2-L_1H)/\rho_z\), where \(L_2\) reads the second Beta functional on the same basis. Both first-Beta lifts pass all seventeen conditions, and combining them passes all 37 ordinary order-six conditions. The ordinary output puts zero weight on both dirty coordinates; the lifted defect pairing has rank zero. The cleared seventh-order bush defect \(59/24000\) makes the order exactly six. This example is outside the single-dirty-stage family, not a new unrestricted stage bound.
+
+**Proportional clock defect.** In the Dormand–Prince family choose \(u=1/3,v=19/24\), so the dirty clock is \(2/9\) and \(g_2=-2/81\). On the basis \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g_H,\mathbf k_H)\) let \(\sigma_z\) read \((1,z,z^2,z^3,G_z,J_z)\). The exact virtual lifts are
+\[
+ (x,\rho_x,G_x,J_x)=(3/5,-2125/6624,0,231/850),\qquad
+ (y,\rho_y,G_y,J_y)=(2/9,1,-2/81,1/56),
+\]
+with the same incoming-row formula. Both pass all seventeen first-Beta conditions. After combination, however, the lifted Gram matrix on \((\mathbf g_H,\mathbf k_H)\) is
+\[
+            \begin{pmatrix}
+              0&-5/4284\\
+              -5/4284&-65969/27528984
+            \end{pmatrix}.
+\]
+Its nonzero determinant gives the one failed order-six condition: the root with size-two and tall size-three children has residual \(-5/4284\). This is a failed **pair of lifts**, not an obstruction to choosing another pair for the same head. The [exact independent replay](verify-two-row-gram.js) checks the literal rooted conditions of both controls and the example below.
+
+
+### A genuine counterexample to continuation by two physical rows
+
+The distinction is not just that some lift pairs fail. The following rational order-five head admits **no** order-six continuation on two new physical rows, although it admits a wider two-layer continuation. Its clocks are \((0,1/3,1/3,1/4,7/10,1)\), its output is \((1/14,0,0,32/81,250/567,5/54)\), and its nonempty strict rows are
+\[
+\begin{array}{c|rrrrr}
+2&1/3\\
+3&1/4&1/12\\
+4&5/32&3/16&-3/32\\
+5&217/1000&-2121/1000&903/250&-126/125\\
+6&-13/14&93/10&-84/5&8&10/7 .
+\end{array}
+\]
+Set \(a\coloneqq1/3\), and write \(x=1/4,\ y=7/10\) for the two interior clocks of the four nonzero output weights. Put \(K(X)\coloneqq-3R(X)/5\). Direct row evaluation gives
+\[
+ \mathbf g_H=(0,-1/18,-1/36,0,0,0),\quad
+ C\mathbf g_H=a\mathbf g_H,\quad
+ \mathbf h_H=(2/9)\mathbf g_H-(2/3)\mathbf k_H .
+\]
+On the four regular coordinates \(1,4,5,6\), \(\mathbf k_H=K(\mathbf c)\). The head's four nonzero weights integrate degree four at \(0,x,y,1\), and \(H\) satisfies the literal adjoint \(\mathbf b^{\mathsf T}\!H=\mathbf b^{\mathsf T}(I-C)\). To see the latter without checking six full equations, its difference is supported on the first four columns (the last clock is one, and \(b_6A_{65}=b_5(1-y)\)). The difference kills \(\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf g_H\), using quadrature and \(\ell_0(K)=0\). These vectors span the first four coordinates: their two equal clocks there have unequal defect, and the three distinct clocks give the three polynomial columns. Thus the difference vanishes. The adjoint pays the unary conditions through five, since the defects through size four are generated by \(\mathbf g_H,\mathbf k_H\) and \(\ell_0(K)=\ell_0(XK)=0\). The nonunary conditions follow from quadrature and these same zero moments: on the active coordinates \(H\mathbf c=\mathbf c^{\odot2}/2\); the size-three primitive defects are multiples of \(K(\mathbf c)\) and occur at most with one other leaf through order five.
+
+The determinant on \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g_H,\mathbf k_H)\) is \(7/1920000\). The order-four profiles decompose into these four polynomial coordinates and two actual zero-model defects, so the joint numerical/model rank is six as well. The head is alias-free through tree order four.
+
+Consider any first-Beta lift at a new clock \(z\), with weight \(\rho\ne0\) and evaluation row \(\sigma_z\) on the head. If its quadratic stage defect is zero, then \(\sigma_z\mathbf g_H=0\). The first-Beta condition for \(\mathbf g^{\odot2}\), a zero-model combination through size five, gives \(\sigma_z\mathbf g_H^{\odot2}=0\) too: the head row \(L_1=\mathbf b^{\mathsf T}(I-C)\) kills that column and the new stage has zero squared defect. Since the two nonzero dirty values are different, these two equations force \(\sigma_z\) to ignore both dirty coordinates. Its reads of the four pure powers through degree three force it to be polynomial evaluation on the four regular coordinates.
+
+Write \(P_4(X)\coloneqq X(X-x)(X-y)(X-1)\). The discrepancy between the new stage and \(\sigma_z\) on \(\mathbf c^{\odot4}\) is \(P_4(z)\). On \(C\mathbf k_H\) it is \(-P_4(z)/2\): the new read is \(z K(z)\) (the true \(\mathbf k\) value is \(\sigma_z\mathbf k_H=K(z)\)), and interpolating \(XK(X)\) on the four regular nodes discards its leading term times the nodal polynomial. The two paid first-Beta targets would therefore satisfy
+\[
+ \rho P_4(z)=\ell_1(X^4)-L_1\mathbf c^{\odot4}=\tfrac1{2400},
+ \qquad
+ -\rho P_4(z)/2=-L_1 C\mathbf k_H=-\tfrac1{960}.
+\]
+Their mismatch is \(-1/1200\); there is no division by \(P_4(z)\), so this also excludes defect-free lifts at the regular clocks themselves. One way to see the mismatch is that the leading coefficient of \(K\) is \(-1/2\) and \(\ell_0(X^2K)=-1/1200\). Dividing \(X^2K\) by \(P_4\), the constant quotient term integrates to zero and the remaining quotient term accounts for exactly the \(-1/2\) multiple of the bush residual.
+
+Every possible first-Beta lift is therefore defective. Since \(\sigma_z\) gives true reads through order four, it takes the head identity \(C\mathbf g_H=a\mathbf g_H\) to \(z g_z=a g_z\) at the new stage. Nonzero \(g_z\) forces **every** such lift to use the same clock \(a\). The two-row criterion requires distinct clocks, so this six-stage prefix needs at least three new physical stages to reach order six. This is a fixed-prefix lower bound, not an unrestricted one.
+
+The rational replay also constructs a wider continuation: the truthful first layer uses \(1,1/3,2/3\), and the three added Boole receivers use \(1/4,1/2,3/4\), reusing the old origin and the truthful endpoint. It verifies all 37 conditions on the twelve actual stages and the cleared seventh-order bush defect \(1/384\). Thus the failure is one of **two physical rows**, not of a suffix block with square zero.

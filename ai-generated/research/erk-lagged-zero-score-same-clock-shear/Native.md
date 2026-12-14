@@ -23,12 +23,14 @@ abstract row action and unary intertwining independently.
 
 ## Local calibration and independent audit plan
 
-The exact module text, SHA-256
+The [historical module text](https://github.com/dzhang314/RKResearch/blob/caf4b500d7d6576d5abcb01bf1447893f4632644/ai-generated/lean/RKCert/ReviewedNative/LaggedZeroScoreShear.lean), SHA-256
 `6dc49787556b686798d2a5125125858a5d468cdb8155556bbae92a15fe7d98fd`,
 passed one bounded Lean 4.36.0 compilation against the pinned local
 Mathlib and public NearOrderClockReanchor dependency. The only
 diagnostic was an unused Fintype in the private supported-axis helper.
 This calibration did not separately build a downstream audit module.
+
+The [shared-covariance revision](https://github.com/dzhang314/RKResearch/blob/ea3ab357b781611ef0077be708dcf54ded186ff7) separately passed strict compilation and independent kernel replay, including the downstream audits, on Lean 4.34.1 and 4.36.0.
 
 For a cold independent check after building the pinned local
 dependencies, add the reviewed prebuilt modules and the new output

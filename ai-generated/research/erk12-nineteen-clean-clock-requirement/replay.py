@@ -80,22 +80,32 @@ class OrderedRoots:
                     add_term(f, shift(m, tail), -c * v)
         return f
 
-    def primitive_determinant(self, eta, sigma=None):
-        """Integral of x D[x,u_0,...,u_(r-1)], optionally times x-sigma."""
-        f = {}
-        for k in range(self.r, 6):
-            for x_degree, *root_powers in compositions(k - self.r, self.r + 1):
-                powers = [(x_degree + 2, self.one, 1)] if sigma is None else [
-                    (x_degree + 3, self.one, 1), (x_degree + 2, sigma, -1)
-                ]
-                for n, a, sign in powers:
-                    m = tuple(i + j + n * t for i, j, t in zip(root_powers, a, eta))
-                    add_term(f, m, sign * D[k] * pow(n, -1, P))
+    def multiplication_determinant(self, f):
         rows = []
         for m in self.basis:
             rem = self.reduce({shift(a, m): c for a, c in f.items()})
             rows.append([rem.get(a, 0) for a in self.basis])
         return determinant(rows)
+
+    def model_primitive_determinant(self, terms, eta, sigma=None):
+        """Integrate x times a model, optionally multiplied by x-sigma."""
+        f = {}
+        for x_degree, root_powers, coefficient in terms:
+            powers = [(x_degree + 2, self.one, 1)] if sigma is None else [
+                (x_degree + 3, self.one, 1), (x_degree + 2, sigma, -1)
+            ]
+            for n, a, sign in powers:
+                m = tuple(i + j + n * t for i, j, t in zip(root_powers, a, eta))
+                add_term(f, m, sign * coefficient * pow(n, -1, P))
+        return self.multiplication_determinant(f)
+
+    def primitive_determinant(self, eta, sigma=None):
+        divided_difference = (
+            (x_degree, root_powers, D[k])
+            for k in range(self.r, 6)
+            for x_degree, *root_powers in compositions(k - self.r, self.r + 1)
+        )
+        return self.model_primitive_determinant(divided_difference, eta, sigma)
 
 
 # Check D's orthogonality, normalization test, and the last omitted-label test.
@@ -123,3 +133,24 @@ for name, ring, eta, sigma, want in cases:
     got = ring.primitive_determinant(eta, sigma)
     assert got == want, (name, got, want)
     print(f"{name}: determinant {got} modulo {P}")
+
+
+# Sole dirty clock: squarefreeness and the same primitives for model x-alpha.
+single = OrderedRoots(1)
+got = single.multiplication_determinant({(i - 1,): i * d % P for i, d in enumerate(D) if i})
+assert got == 5
+print("squarefree D: derivative determinant", got)
+
+u, = single.roots
+a, b = pair.roots
+s, t, w = triple.roots
+for name, ring, eta, alpha, sigma, want in [
+    ("first at 1", single, single.one, u, None, 2),
+    ("first at second root", pair, b, a, None, 7),
+    ("next at 1", pair, pair.one, a, b, 9),
+    ("next after 1", pair, b, a, pair.one, 6),
+    ("next at third root", triple, w, s, t, 9),
+]:
+    got = ring.model_primitive_determinant([(1, ring.one, 1), (0, alpha, -1)], eta, sigma)
+    assert got == want, (name, got, want)
+    print(f"dirty primitive ({name}): determinant {got} modulo {P}")

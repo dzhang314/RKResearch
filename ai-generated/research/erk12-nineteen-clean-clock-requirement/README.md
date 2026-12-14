@@ -1,17 +1,26 @@
 # Clean-clock requirements for strict ERK12
 
-A real nineteen-stage strict explicit tableau of ordinary rooted
-order twelve needs at least three distinct clocks outside
-\(\{0,1\}\) on actual rows satisfying \((Ac)_i=c_i^2/2\).
-Separately, over any characteristic-zero field and at any width,
-ordinary rooted order at least twelve with grade-four pure rank
-\(f_4=3\) needs at least four such clocks.
+For a strict explicit tableau of ordinary rooted order at least twelve
+over a characteristic-zero field, call a clock *proper clean* if it is outside \(\{0,1\}\) and
+occurs on an actual row with \((Ac)_i=c_i^2/2\). Write \(f_j\) for
+the dimension of the genuine pure space through grade \(j\). At any
+width:
 
-Neither result requires distinct abscissae or a sign condition on
-the weights. Only the first uses the width-nineteen rank ledger.
+* At most two proper clean clocks imply \(f_4\ge4,\ f_5\ge6,\ f_6\ge8\).
+* If \(f_4=3\), at least four proper clean clocks occur.
+
+**Real nineteen-stage corollary.** At least three proper clean clocks
+occur: the first implication contradicts the
+[width-nineteen rank ledger](../erk12-nineteen-high-pure-rank/README.md),
+which allows only \((f_5,f_6)\in\{(5,6),(5,7),(5,8),(6,7)\}\).
 The unrestricted real order-twelve interval remains
 [19](../erk12-eighteen-last-minimum-complete/README.md)–[20](../erk12-f9-offmesh-interleaved-repeat-twelve/README.md).
-This is a written proof with an exact arithmetic replay.
+In the exactly-four-label chart with \(f_4=3\), at least eleven
+dirty clocks have nonzero dirty-only output pools. At width nineteen
+the first nonzero clean clock is by row nine, or row eight if
+clock one is clean. This does not exclude the chart.
+
+These are written proofs with exact arithmetic, not Lean certificates.
 
 ## 1. The clean-support rank test
 
@@ -100,13 +109,7 @@ We use one elementary evaluation fact: a relation on \(h\) distinct
 nodes killing \(H,xH,\ldots,x^{h-1}H\) is supported on the roots of
 \(H\), by Vandermonde.
 
-## 3. The nineteen-stage requirement over the reals
-
-Only here use the
-[width-nineteen rank ledger](../erk12-nineteen-high-pure-rank/README.md):
-\[
- (f_5,f_6)\in\{(5,6),(5,7),(5,8),(6,7)\}.
-\]
+## 3. Rank consequences of at most two proper clean clocks
 
 Assume at most two proper clean labels. Cover them by \(0,1,u,v\),
 choosing any padding labels distinct from each other and both
@@ -129,7 +132,9 @@ numerically but give \(\int_0^1xD(x)\,dx=1/42\). The literal first
 row is always clean at clock zero.
 
 By (2) and \(\sigma_4\le2\), \(m\ge3\). The consequence in §1
-then excludes \(f_4=3\), so \(f_4\ge4\).
+then excludes \(f_4=3\), so \(f_4\ge4\). Now (1), using the two
+supported-model bounds, gives \(f_5\ge5\) and \(f_6\ge7\).
+It remains to exclude equality in each.
 
 * **If \(f_5=5\):** (1) gives \(f_3=2\), \(\sigma_3=1\) and
   equality. The independent \(d,Cd\) span \(F_3\) on dirty rows,
@@ -138,10 +143,9 @@ then excludes \(f_4=3\), so \(f_4\ge4\).
   nonzero clean clock \(\eta\), the actual \(ACz\) read is zero
   by strictness, and every \(F_5\) read is zero because the row is
   clean. The scalar read \(\int_0^\eta xP_*(x)\,dx\) would
-  therefore be zero, contrary to §5.
+  therefore be zero, contrary to §6.
 
-* **If \(f_5=6\):** the ledger gives \(f_6=7\), so (1) forces
-  \(f_4=4,\ \sigma_4=2\) and
+* **If \(f_6=7\):** (1) forces \(f_4=4,\ \sigma_4=2\) and
   \(F_6=\operatorname{diag}(d)E_4\oplus K_4^0\).
   The space \(K_4^0\) has dimension at most one because
   \(d,Cd,C^2d\) are independent on the dirty support. Moreover
@@ -158,7 +162,7 @@ then excludes \(f_4=3\), so \(f_4\ge4\).
   clocks are zero and possibly \(\sigma\)). It has grade at most
   six because \((C-\sigma I)z\in E_4\), and every \(F_6\) vector
   vanishes at that row. This would give
-  \(\int_0^\eta x(x-\sigma)P_*(x)\,dx=0\), again excluded in §5.
+  \(\int_0^\eta x(x-\sigma)P_*(x)\,dx=0\), again excluded in §6.
 
 ## 4. Grade-four rank three needs four proper labels in characteristic zero
 
@@ -181,9 +185,67 @@ model is in \(F_4\), supported only on dirty rows. It follows that
 \(\int_0^\eta xP_*(x)\,dx=0\), contrary to the ordered-triple receipts
 at \(\eta=1\) or any proper label.
 
-## 5. Exact nonzero primitive reads
+## 5. Restrictions with exactly four proper clean labels
 
-For \(r=2,3\) adjoin an ordered list of roots in the rational algebra
+Assume \(f_4=3\), and suppose first that \(\alpha\) is the sole
+dirty clock. In (3), the quartic models multiplied by \(Q\) lie
+in the span \(D_2,\ldots,D_8\). Any three evaluation rows are
+independent, using \(D_4,D_5\) and their first two \(x\)-multiples.
+Since (2) gives \(\sigma_4\ge4\), the evaluation rank is exactly
+three and \(\sigma_4=4\). Its relation uses every label and kills
+\(D_5,xD_5,x^2D_5,x^3D_5\); hence all four labels are roots of
+\(D\). The four-dimensional vanishing space is \(D\mathcal P_3\),
+so the supported models are \((D/Q)\mathcal P_3\). They also
+contain \((x-\alpha)\mathcal P_3\) by plain clock evaluation.
+Thus \(\alpha\) is the remaining root, distinct from all clean
+labels by squarefreeness.
+
+By (2) the image modulo dirty reads of \(F_4\) has dimension
+\(5-\sigma_4=1\), generated by the constant dirty read. Thus
+\(d\) is not constant there, and the independent dirty-only
+\(d,d^{\odot2}\in F_4\) leave at most a line in the clean
+projection of \(F_4\). Take \(z=(C-\alpha I)\mathbf{1}\).
+At the first nonzero clean clock \(\sigma\), actual \(ACz\)
+reads zero but the primitive of \(x(x-\alpha)\) is nonzero
+by §6. Its pure error is in \(F_3\), so its \(C\)-advance is
+in \(F_4\). The projected line is therefore supported at
+\(\sigma\). At the first nonzero clean clock \(\eta\ne\sigma\),
+actual \(AC(C-\sigma I)z\) reads zero by strictness, and its
+grade-four pure error reads zero by that support. The nonzero
+primitive of \(x(x-\sigma)(x-\alpha)\) in §6 excludes this.
+
+Now §1 gives \(F_4=d\mathcal P_2(c)\) and \(d_i=R(c_i)\) on
+dirty rows. Let \(\beta(t)\) be the dirty-only output pool.
+Some pool is nonzero: otherwise the paid degree-ten Gram
+\((\int_0^1 x(1-x)x^{i+j}\,dx)_{0\le i,j\le4}\) factors through
+only four proper clean labels, contradicting its rational
+nonsingularity. The ten moments \(\sum_t\beta(t)R(t)t^j=0\),
+\(0\le j\le9\), then force at least eleven nonzero pools by
+Vandermonde. Over an ordered field the nonzero \(\beta(t)R(t)\)
+in increasing clock order have at least ten sign changes:
+a polynomial with one root in each gap of sign change would
+otherwise give a strictly positive sum against these moments.
+Thus the pools themselves have at least eight sign changes,
+since \(R\) has degree at most two.
+
+Finally \(z=R(c)-d\) gives a true \(ACz\) that is zero through
+the first nonzero clean clock \(\eta\). Every preceding dirty
+clock is a root of \(J(xR)+RP\), \(P\in\mathcal P_2\), where
+\(J\) is primitive from zero. This is a nonzero polynomial:
+if \(R\mid J(xR)\), cancel the zero root by writing \(R=x^kR_0\),
+\(R_0(0)\ne0\). Then \(R_0\) is proportional to the polynomial
+obtained by dividing its \(i\)-th coefficient by \(k+i+2\).
+The distinct denominators force \(R\) to be a monomial, contrary
+to \(J(xR)(\eta)=0\) from the zero actual and pure reads at \(\eta\).
+At most four distinct dirty clocks precede \(\eta\), so at least
+seven follow it. If \(a\) clean zero rows precede \(\eta\), there
+are at least \(a+4+e\) clean rows in all, where \(e\) indicates
+a clean clock one. At width nineteen at most \(8-a-e\) dirty
+rows precede \(\eta\), giving index at most \(9-e\).
+
+## 6. Exact nonzero primitive reads
+
+For \(r=1,2,3\) adjoin an ordered list of roots in the rational algebra
 \[
  \mathcal A_r=\mathbb Q[u_1,\ldots,u_r]/
  \bigl(D[u_1],D[u_1,u_2],\ldots,D[u_1,\ldots,u_r]\bigr).
@@ -193,7 +255,7 @@ difference of \(x^k\) is the sum of all monomials of degree
 \(k-r\) in its \(r+1\) arguments (zero for \(k<r\)).
 The \(j\)-th relation is monic in its last variable after division
 by \(132\), of degree \(6-j\). This gives a product monomial
-basis of rank 20 or 60 both over \(\mathbb Q\) and
+basis of rank 5, 20, or 60 both over \(\mathbb Q\) and
 \(\mathbb Z_{(13)}\). The polynomial \(D[x,u_1,\ldots,u_r]\)
 specializes to \(P_*=D/Q\) at every actual tuple of distinct roots.
 
@@ -213,3 +275,11 @@ Other labellings follow by permuting the ordered roots. A nonzero
 residue proves a unit in the rational algebra, so every actual
 evaluation in characteristic zero is nonzero. No tableau is reduced
 modulo 13.
+
+For §5, multiplication by \(D'\) has determinant \(5\) modulo
+13 in \(\mathcal A_1\), proving squarefreeness; \(D(0)=-1,D(1)=1\).
+For \(J(x(x-\alpha))(\sigma)\) the determinants are \(2,7\) for
+\(\sigma=1\) or a distinct proper root. For
+\(J(x(x-\sigma)(x-\alpha))(\eta)\) they are \(9,6,9\) for
+\(\eta=1\), \(\sigma=1\), or three distinct proper roots.
+These use the same multiplication determinants modulo 13.

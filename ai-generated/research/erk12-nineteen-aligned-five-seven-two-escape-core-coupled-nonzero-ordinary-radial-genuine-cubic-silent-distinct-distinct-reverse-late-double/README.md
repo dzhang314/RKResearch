@@ -155,3 +155,57 @@ rank-eleven numerical \\(E_6\\) space with zero reads at 1, 2, 19
 is already determined by its reads through physical 14.
 These are necessary conditions in the coupled radial chart,
 not an exclusion of it.
+
+## 5. No complete clock-one pair in the last six middle stages
+
+Still in the genuinely coupled radial chart of §4, with either
+origin status, no complete unit pair lies in physical 13–18.
+Since the nonunit match is 15/16 and §4 forbids two pairs in
+14–18, the only possible unit pairs there are 13/14 and 13/17.
+Put \\(x=c_{15}=c_{16}\\), \\(\\rho=1-x\\), \\(\\upsilon=1-c_{17}\\),
+and \\(\\tau=1-c_{18}\\). The three reflected labels are distinct,
+and \\(\\rho,\\tau\\ne0\\). With \\(\\beta=bY\\), the last row gives
+\\(\\beta_{18}/h_{18}=-1/\\tau\\).
+
+Choose a contrast \\(\\mathbf z_0\\) at the match, with
+\\(h\\mathbf z_0=0\\) and \\(\\beta\\mathbf z_0\\ne0\\). Its actual advance
+\\(\\mathbf w_0=A\\mathbf z_0\\) has \\(h\\)- and \\(\\beta\\)-active reads
+only at 16–18. The genuine \\(hA,(hY)A\\) marks give
+\\(h\\mathbf w_0=hY\\mathbf w_0=0\\), while the three true
+\\(\\beta\\)-primitive identities give
+\\[
+ \\frac{\\beta Y^j\\mathbf w_0}{\\beta\\mathbf w_0}
+       =\\frac{2\\rho^j}{j+2},\\quad 0\\le j\\le2,
+ \\qquad \\beta\\mathbf w_0=\\frac{\\rho}{2}\\beta\\mathbf z_0\\ne0 .
+\\]
+They use only the original paid grades. The three \\(h\\)-weighted
+reads are proportional to the barycentric weights. Pairing with
+the quadratic cardinal numerators at 18 and 17 gives normalized
+\\(\\beta\\) moments \\(\\rho(2\\upsilon-\\rho)/6\\) and
+\\(\\rho(2\\tau-\\rho)/6\\), respectively. The first is nonzero
+by \\(\\beta_{18}/h_{18}\\ne0\\), so their ratio gives
+\\[
+          \\frac{\\beta_{17}}{h_{17}}
+            =\\frac{2\\tau-\\rho}{\\tau(\\rho-2\\upsilon)} .
+\\]
+
+Let the remaining singletons be \\(z,y\\) with \\(y=c_{18}\\),
+and write \\(R_z,R_y\\) for their \\(b_i/h_i\\) ratios. For
+\\(L\\in P_2\\) satisfying \\(R_zL(z)=R_yL(y)\\), choose the
+original row \\(bp(C)+hs(C)\\) with
+\\(p=(X-1)(X-x)L\\) and \\(s=-R_zL(z)(X-1)(X-x)\\).
+It vanishes on 13–19 by the two pairs and the calibration at
+the singletons. The second primitive at the unit pair forces
+\\(\\gamma=0\\) in (8); at the nonunit pair it then forces
+\\(I(L)=\\int_x^1(X-1)(X-x)L(X)\\,dX=0\\).
+The two nonzero functionals \\(I\\) and \\(L\\mapsto R_zL(z)-R_yL(y)\\)
+are therefore proportional. Put \\(\\mu=(1+x)/2\\).
+For pair 13/17, the displayed ratio gives \\(2\\tau=\\rho\\)
+because \\(\\beta_{17}=0\\). For pair 13/14, the other singleton
+is 17, and applying proportionality to \\(L=X-\\mu\\)
+gives \\((2\\tau-\\rho)(\\tau-\\upsilon)/(2\\tau^2\\upsilon)=0\\),
+so again \\(2\\tau=\\rho\\). Thus \\(y=\\mu\\).
+Now \\(L=(X-y)(X-z)\\) satisfies the singleton calibration,
+but symmetry gives \\(I(L)=I((X-\\mu)^2)=-(1-x)^5/120\\ne0\\).
+This excludes both complete unit pairs, not an earlier unit
+peer, a unit singleton, or a second nonunit pair.

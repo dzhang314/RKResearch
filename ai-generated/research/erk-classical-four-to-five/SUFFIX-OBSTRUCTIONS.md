@@ -2,6 +2,8 @@
 
 Fix the stage matrix of a six-stage order-five or seven-stage order-six explicit method. **No purely parallel terminal extension can raise the order by one**, even if every output weight is changed and the new stages have arbitrary clocks. Some six-stage prefixes require at least three new stages even when sequential coupling is allowed. These are fixed-prefix results, not unconditional stage lower bounds.
 
+The [consolidated rational bound](#consolidated-rational-bound) shows that any six-stage rational order-five prefix with full alias-free \(E_3\) reaches order six in at most nine total stages without changing the original stage rows.
+
 First use the span and null tests to decide whether a [square-zero suffix](#exactly-which-fifth-order-prefixes-admit-two-parallel-layers) is possible. Then ask when it can be built with [only two physical rows](#two-physical-rows-can-suffice-an-eight-stage-extension-of-the-same-head). The [signed-moment criterion](#a-signed-moment-criterion-for-three-appended-rows) explains how to construct three rational rows even when stage defects do not vanish individually.
 
 ## The span test at a closed prefix
@@ -778,7 +780,7 @@ This zeros both sums: at \(a\), where \(\Phi(a)=0\), the change in the squared m
 
 In all three charts choose rational \(t\) away from the old clocks, \(\zeta\), and the finitely many collision roots. The fresh weight \(\Phi(t)/N(t)\) and the two recycled weights \(d_l/(Y_l-g_l)\) are nonzero at three distinct clocks. The signed-moment criterion then completes the three physical rows.
 
-Together with the precision-five cases, this proves the nine-stage upper bound for **every six-distinct rational head with full alias-free \(E_3\) and independent \(\mathbf g,C\mathbf g\)**. It does not cover the five-distinct case without the old degree-five quadrature assumption, and does not exclude eight-stage continuations.
+Together with the precision-five cases, this proves the nine-stage upper bound for **every six-distinct rational head with full alias-free \(E_3\) and independent \(\mathbf g,C\mathbf g\)**. This is an upper bound, not an exclusion of eight-stage continuations.
 
 ### Five distinct clocks without old precision-five quadrature
 
@@ -821,3 +823,51 @@ where \(R_2=\mathbf b_H^{\mathsf T}C\mathbf g^{\odot2}\).
 These equations give admissible choices \(Y_l=G(c_l)+s_l/d_l\) for all but finitely many rational fresh clocks. If \(B\) is nonzero, it has a simple pole at \(t=a\). Both \(s_l\) have a nonzero coefficient of that pole because both recycled clocks differ from \(a\), and neither reciprocal \(1/d_l\) vanishes there. Thus neither \(Y_l\) is identically \(g_l\). If \(B=0\), each \(s_l\) is constant; a nonzero one gives a nonconstant affine \(Y_l\), and a zero one gives \(Y_l=G(c_l)\ne g_l\). Choosing \(t\) away from the old clocks and the collision roots gives three nonzero weights at distinct new-stage clocks. The signed-moment criterion constructs the actual three rows.
 
 A fresh clock is necessary in this class: on just the five old nodes the degree-four quadrature weights are unique, so no recycled-only continuation could correct \(R_0\ne0\). Together with the precision-five case, this covers all five-distinct rational heads under the stated independent-defect hypotheses. It does not decide the minimum number of added rows.
+
+### Four distinct clocks: two fresh clocks suffice
+
+A full alias-free \(E_3\) six-stage explicit order-five head has \(\mathbf g\ne0\): at the first nonzero clock the earlier clocks vanish, so \(g_i=-c_i^2/2\); a nonzero clock exists by \(\mathbf b_H^{\mathsf T}\mathbf c=1/2\). The original head has \(c_1=0,c_6=1\). For the latter, full \(E_3\) gives \(\mathbf b_H^{\mathsf T}H=\mathbf b_H^{\mathsf T}(I-C)\) by the order-five unary and clock-marked conditions. Its last weight is nonzero, since otherwise a five-stage order-five head would result by deleting the last stage. There must be at least four distinct clocks: with only \(0,1\) and at most one other clock \(r\), the polynomial \(X(1-X)(X-r)^2\) would vanish at all the clocks but have positive integral.
+
+Suppose there are four distinct clocks and \(\mathbf g,C\mathbf g\) are independent. At one clock the old stage-coordinate functionals on the six-column basis span at most two dimensions, so precisely two clocks \(a,b\) are duplicated, with unequal defects in each pair. Call the singleton clocks \(u,v\). This case occurs in the already checked control at clocks \((0,1/4,7/10,1/4,7/10,1)\), with basis determinant \(-4597803/32768000000\).
+
+Let \(N_4\) be the old monic nodal polynomial. Here \(R_0\ne0\) by the rational four-node quadrature obstruction. In fact any order-six continuation must use **at least two distinct fresh clock values**, regardless of its rows or weights: \(\int N_4=0\), but \(\int XN_4=-R_0\ne0\). Thus \((X-t)N_4\) rules out a quadrature on the old clocks plus just one \(t\), even with repeated stages at \(t\).
+
+**Moment construction.** Write \(w_s,m_s\) for the old group weight and first defect moment; the latter satisfies \(m_sN_4'(s)=R_1\) by interpolation. Introduce two distinct rational fresh clocks \(x,y\), and put \(N_6=(X-x)(X-y)N_4\), \(r=R_1/R_0\). For a quadratic \(G\) with leading coefficient \(r\), prescribe
+\[
+ W_s\coloneqq w_s-\frac{R_0}{N_6'(s)},\qquad
+ M_s\coloneqq\frac{R_1(s-x)(s-y)-R_0G(s)}{N_6'(s)},
+ \tag{4A}
+\]
+using old weight zero at the fresh clocks. The first values give degree-five quadrature, and the numerator in the second is affine, so the first defect moments through degree three vanish. At each fresh clock use defect \(G(s)\); an untouched singleton requires \(G(s)=g_s\). Each duplicate's old weights can be split to give \(W_s,M_s\).
+
+Relative to the old square sums, the baseline correction is \(-R_0G(s)^2/N_6'(s)\), with zeroth and first moments \(0,-R_1^2/R_0\). At a duplicate \(s\in\{a,b\}\), the two-old-row split contributes the extra
+\[
+ B_s\coloneqq\frac{R_0\Pi_s}{N_6'(s)},\qquad
+ \Pi_s\coloneqq (G(s)-g_s^-)(G(s)-g_s^+).
+\]
+This follows because the squared sum of two fixed defects is \((g_s^-+g_s^+)M_s-g_s^-g_s^+W_s\). Set \(E\coloneqq R_2-R_1^2/R_0\), and \(J_s\coloneqq(s-x)(s-y)\). If we recycle clock \(z\), the required condition and the remaining square adjustment are
+\[
+ E+(a-z)B_a+(b-z)B_b=0,\qquad \sigma=-B_a-B_b.
+ \tag{4B}
+\]
+At a recycled singleton \(z\), require \(G(z)\ne g_z\), let \(d=-R_0(G(z)-g_z)/N_6'(z)\), and set the new defect to \(G(z)+\sigma/d\). Its new weight is nonzero if this avoids \(g_z\). At a recycled duplicate \(z\), choose a new defect \(Y\ne g_z^-,g_z^+\); the new weight is \(\sigma/((Y-g_z^-)(Y-g_z^+))\), so only \(\sigma\ne0\) is needed.
+
+**Solve (4B).**
+
+* If \(E=0\), recycle \(v\). Choose \(G\) through the untouched singleton \(u\) with its prescribed leading coefficient, avoiding \(G(v)=g_v\) and both zeros of each \(\Pi_a,\Pi_b\). These exclude only finitely many slopes. The centered equation has form \(L_a/J_a+L_b/J_b=0\), with both \(L_a,L_b\ne0\). Solving for \(y\) gives the nonconstant fractional-linear map
+  \[
+       y=\frac{L_a b(b-x)+L_b a(a-x)}{L_a(b-x)+L_b(a-x)} ,
+  \]
+  which exchanges \(a,b\). Moreover \(\sigma=(a-b)B_a/(b-v)\) has a nonzero pole as \(x\) approaches \(a\), while \(1/d\), proportional to \(J_v\), is nonzero there. Thus the new defect is not identically the old one. Avoid finitely many rational \(x\) to obtain distinct fresh clocks and a nonzero recycled weight.
+
+* If \(E\ne0\), let \(G_0\) be the quadratic with prescribed leading coefficient fitting both singletons. If either \(\Pi_s(G_0)\ne0\), leave that duplicate untouched, say \(b\), and recycle the other duplicate \(a\). Then \(B_b=-E/(b-a)\) fixes \(J_b\) to a nonzero rational constant. Choose \(y=b-J_b/(b-x)\). If \(\Pi_a=0\), the adjustment is \(-B_b\ne0\); otherwise \(B_a\) tends to zero as \(x\) approaches \(b\), so \(\sigma\) is not identically zero.
+
+  If instead both \(\Pi_a(G_0)=\Pi_b(G_0)=0\), denote the nonzero differences from \(G_0\) to the other old defect at each duplicate by \(\Delta_a,\Delta_b\). For an untouched singleton \(w\in\{u,v\}\), the slopes that hit those alternative defects in \(G=G_0+\eta(X-w)\) are \(\Delta_a/(a-w),\Delta_b/(b-w)\). They cannot agree for both \(w=u\) and \(w=v\): cross multiplication would first give \(\Delta_a=\Delta_b\), then \(a=b\). Choose the anchor where they differ, and take one of the two alternative slopes. This kills exactly one duplicate term, say \(B_a\), and changes the defect at the recycled singleton \(z\ne w\). Then \(B_b=-E/(b-z)\) is again nonzero and fixes \(J_b\ne0\). With \(y=b-J_b/(b-x)\), the adjustment \(-B_b\) is constant nonzero, while \(1/d\), proportional to \(J_z\), has a pole as \(x\) approaches \(b\). Hence the recycled defect avoids collision for generic rational \(x\).
+
+In the nonzero-\(E\) cases the map \(x\mapsto y\) is nonconstant and not the identity, so old-clock collisions and \(x=y\) also exclude only finitely many choices. In all cases the two fresh weights \(-R_0/N_6'(x),-R_0/N_6'(y)\) and the recycled weight can be nonzero at three distinct new-stage clocks. The signed-moment criterion gives the physical rows.
+
+For completeness, **two physical rows** would have to use two distinct fresh clocks with no recycling. The first moments then force \(G_0\) through both singletons, and the two square equations are \(B_a+B_b=0,\ E+aB_a+bB_b=0\). For \(E=0\) this is possible exactly when both \(\Pi_a(G_0),\Pi_b(G_0)\) vanish. For \(E\ne0\) both products must be nonzero, and the equations fix \(B_a=-E/(a-b)\), \(B_b=E/(a-b)\), hence \(J_a,J_b\). These determine \(x+y=a+b-(J_a-J_b)/(a-b)\) and \(xy=J_a-a^2+a(x+y)\). Eight rational stages exist exactly when the resulting quadratic has two distinct rational roots outside the old clocks. The sufficiency construction needs only one earlier nonzero-weight donor and therefore also works with two appended rows.
+
+### Consolidated rational bound
+
+Every rational six-stage explicit order-five head with full alias-free \(E_3\) has a rational continuation of order at least six in at most nine total stages. In the independent-\(C\mathbf g\) branch there are four, five, or six distinct clocks, covered by the constructions above and the prior precision-five cases. In the proportional branch \(C\mathbf g=a\mathbf g\), some nonzero clock has zero defect: otherwise all clocks lie in \(\{0,1,a\}\), already ruled out. The clean-support criterion applies. The head rows are retained throughout; the output weights may change. No assertion is made here for heads with a polynomial-model alias or with smaller \(E_3\).

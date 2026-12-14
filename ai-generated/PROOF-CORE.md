@@ -115,16 +115,18 @@ and inclusive theorem statements are preserved. The focused
 strict, legacy DIRK, and native DIRK replays passed on Lean
 4.34.1 and 4.36.0.
 
-### A primitive commutator forces the first four clocks
+### A primitive commutator rules out a numerical invariant three-plane
 
-The [quadratic reverse-head argument](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#a-gaussradau-rule-would-be-forced-by-five-nonzero-scores)
+The [quadratic reverse-head argument](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#a-fourth-nonzero-clock-forces-an-earlier-zero-score-row)
 turns a low-dimensional discrepancy into the exact identity
-\(Y T\mathbf u-TY\mathbf u=T^2\mathbf u\) on one constructed input.
-Strict chronology then determines the clock of its first nonzero
-image. A fifth distinct nonzero score would force a Gauss–Radau rule,
-but interpolating a single quadratic rules it out. The five-score
-obstruction uses no scalar pencil. For ERK12 its application is in the
-invariant third-annihilator chart, not an unrestricted stage bound.
+\(YT\mathbf u-TY\mathbf u=T^2\mathbf u\) on one constructed input.
+The first nonzero entry and triangularity locate a possible exceptional
+row before the fourth distinct clock. The localization into
+\((c_i,h_i)\) classes then controls whether such a row can occur.
+For the real nineteen-stage \((f_5,f_6)=(5,6)\) chart this excludes an
+invariant three-plane in \(\operatorname{Ann}(E_8)\) without a clock
+pencil elimination or a determinant replay. It does not close the
+unrestricted order-12 bound.
 
 ### One exact verification for all rooted order conditions
 

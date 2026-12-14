@@ -66,7 +66,15 @@ Fix an old nonzero clock \(s\) and introduce
 \]
 First fix one *formal* new clock to \(s\), without requiring that this be a physical continuation. The other two scaled roots then have sum \(h-U_s\) and product \(F_s\). The discriminant \(D_s\) has degree at most two: \(h-U_s\) has top coefficients \(2,s-S\), while \(F_s\) has top coefficients \(1,s-S\). At any other old nonzero clock \(F_s=0\), so the conic \(d^2=D_s(\zeta)\) has a rational point.
 
-**Sufficient guard.** Suppose \(D_s\) has a simple root away from the zeros of \(\zeta p_3(h-3U_s)\). The rationally parametrized conic then gives infinitely many genuine three-fresh rational continuations, by the following construction and exclusions. It does not parametrize the whole splitting surface.
+At least one of the four other old clocks has \(D_s\ne0\), since \(D_s\) is a nonzero polynomial of degree at most two (otherwise the squarefree quartic \(F_s\) would be a square). The conic therefore has a smooth rational point. If reducible, the component through that point is a rational line; otherwise the conic is rational.
+
+Define the second quadratic
+\begin{equation}
+  E_s\coloneqq U_s(h-2U_s)-F_s .
+\end{equation}
+The degree-four and degree-three terms cancel, and \(E_s(s)=-F_s(s)\ne0\).
+
+**Sufficient guard.** Reduce \(D_s/E_s\) to lowest terms. If its numerator or denominator has a finite root away from the zeros of \(\zeta p_3\), the conic gives infinitely many genuine three-fresh rational continuations. This needs no simplicity assumption on that root. It does not parametrize the whole splitting surface.
 
 On the conic take \(u=U_s,\ v=(h-U_s+d)/2,\ w=(h-U_s-d)/2\). These are the scaled root coordinates of a Tate point \(x=-F_s,\ y=F_s v\). Double it by a tangent: put \(m=(3x^2-hy)/(2y+hx+p_3)\), \(n=y-mx\), and take
 \[
@@ -78,13 +86,13 @@ The addition rule follows by substituting \(y=mx+n\) into the Tate equation and 
 \]
 Thus a rational conic point gives three rational clocks after the inverse scaling. In terms of \(u=U_s\), the first scaled coordinate is
 \[
-                   u_2=-\frac{u D_s}{F_s-hu+2u^2}.
+                   u_2=\frac{uD_s}{E_s}.
 \]
 For instance, the tangent slope is \((3F_s-hv)/(v-w)\), and substitution gives this formula.
 
-At a guarded simple zero of \(D_s\), \(u\) and \(p_3\) are nonzero, while \(F_s-hu+2u^2=(h-3u)^2/4\ne0\). Hence the new middle symmetric coefficient \(B_2=u_2(h-u_2)+p_3/u_2\) has a pole there. If an old clock \(a\) were identically a root, that coefficient would instead be \(U_a(h-U_a)+p_3/U_a\), which is polynomial for an old nonzero \(a\) and has no finite pole except possibly at zero for \(a=0\). The pole also prevents the cubic discriminant from vanishing identically: its term \(-4B_2^3\) has strictly lowest order at that finite place. Thus all three new clocks are distinct and fresh outside finitely many conic parameters.
+At a guarded root, \(u\) and \(p_3\) are nonzero. If \(u_2\) has a zero there, \(p_3/u_2\) gives a pole in the middle symmetric coefficient \(B_2=u_2(h-u_2)+p_3/u_2\). If \(u_2\) has a pole there, \(-u_2^2\) gives the pole instead, with no cancellation. If an old clock \(a\) were identically a root, that coefficient would instead be \(U_a(h-U_a)+p_3/U_a\), which is polynomial for an old nonzero \(a\) and has no finite pole except possibly at zero for \(a=0\). The pole also prevents the cubic discriminant from vanishing identically: its term \(-4B_2^3\) has strictly lowest order at that finite place. Thus all three new clocks are distinct and fresh outside finitely many conic parameters.
 
-The same pole rules out \(L(0)\equiv0\) when \(\theta\ne0\): the coefficient of \(B_2\) in the reconstructed \(L(0)\) is \(-\alpha\theta/(\zeta-\theta)\), nonzero and regular at the guarded root, while the rest is regular there. When \(\theta=0\), the earlier formula \(L(0)=G(0)+\alpha P(0)/\zeta\) applies. For generic conic parameters the nonzero old clocks are off \(\phi\)'s zero and satisfy the old affine weight identities without poles because \(Q\) has no old zeros. The old origin weight stays fixed. The three fresh weights are also nonzero: their correction numerator is \(X\phi\), and no fresh clock is zero or \(\zeta\). The signed quadrature and affine criterion then construct the three actual rows. The simple-root guard is only sufficient; failure of that guard does not exclude a continuation.
+The same pole rules out \(L(0)\equiv0\) when \(\theta\ne0\): the coefficient of \(B_2\) in the reconstructed \(L(0)\) is \(-\alpha\theta/(\zeta-\theta)\), nonzero and regular at the guarded root, while the rest is regular there. When \(\theta=0\), the earlier formula \(L(0)=G(0)+\alpha P(0)/\zeta\) applies. For generic conic parameters the nonzero old clocks are off \(\phi\)'s zero and satisfy the old affine weight identities without poles because \(Q\) has no old zeros. The old origin weight stays fixed. The three fresh weights are also nonzero: their correction numerator is \(X\phi\), and no fresh clock is zero or \(\zeta\). The signed quadrature and affine criterion then construct the three actual rows. The old simple-root guard is a special case: \(D_s=(h-3U_s)^2+4E_s\), so at an old guarded root of \(D_s\) the denominator is nonzero. Failure of the pole guard does not exclude a continuation.
 
 **Existing control.** In the six-distinct control of the splitting-surface calculation, take \(s=1/3\). Then
 \[

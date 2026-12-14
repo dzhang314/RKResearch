@@ -41,6 +41,13 @@ assert s.Poly(h**3-27*p,X).degree()==4
 assert s.gcd(h,p)==1
 print('17 rooted conditions and precision five, ranks 3/6, exact Tate coefficients and discriminant order 2 at infinity')
 
+# The same head passes the reduced denominator pole test at each old nonzero clock.
+for clock in c[1:]:
+    uu=(X-theta)*(X-clock); ff=s.cancel(P/(X-clock))
+    ds=s.Poly((h-uu)**2-4*ff,X); es=s.Poly(uu*(h-2*uu)-ff,X)
+    assert es.degree()==2 and s.gcd(ds,es).degree()==0
+    assert s.gcd(es,s.Poly(X*p,X)).degree()==0
+
 # Construct the three-fresh continuation on the same exact head.
 s0=Q(1,3); z0=Q(1,2)
 us=(X-theta)*(X-s0); fs=s.cancel(P/(X-s0))
@@ -56,6 +63,7 @@ nline=yy-m*xx
 xx2=m*m+hh*m-2*xx; yy2=-(m+hh)*xx2-nline-pp
 u2=-pp/xx2; v2=yy2*u2/pp; w2=hh-u2-v2
 assert u2*v2*w2==pp
+assert u2 == uu*disc.subs(X,zeta)/(uu*(hh-2*uu)-ff)
 new=[zeta-v/(zeta-theta) for v in (u2,v2,w2)]
 old=list(c); assert len(set(new+old))==9
 # Recover L directly from the congruence; the leading and next-to-leading terms cancel.

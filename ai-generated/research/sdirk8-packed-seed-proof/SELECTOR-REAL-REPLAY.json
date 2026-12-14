@@ -1,0 +1,42 @@
+{
+  "scope": "At least one actual selector root in (400205/1000,400218/1000) over the reals. No uniqueness or order assertion.",
+  "module": "AuditSDIRK8SelectorReal",
+  "source_sha256": "affceb5b406216f2e43e01d7ef9555382d5f442ca93b89469d9f7dc6714da939",
+  "polynomial_bracket_sha256": "11de748ae5dbde8dc6f4ff060f7ac58566d0f65aca29bbbe7350a3001274619e",
+  "replays": {
+    "4.34.1": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1105420,
+        "log_sha256": "545b1d2a0f8271e0364838e5d53c5c30a52d972ac3e0017c5c84377fd710564f"
+      },
+      "kernel": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1753380,
+        "log_sha256": "f193c11ce03ee05f13ab402ba8ad95dc943c8bd5c1e98c4760eed6b5ac66b93b"
+      }
+    },
+    "4.36.0": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1092892,
+        "log_sha256": "545b1d2a0f8271e0364838e5d53c5c30a52d972ac3e0017c5c84377fd710564f"
+      },
+      "kernel": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1817352,
+        "log_sha256": "f193c11ce03ee05f13ab402ba8ad95dc943c8bd5c1e98c4760eed6b5ac66b93b"
+      }
+    }
+  }
+}

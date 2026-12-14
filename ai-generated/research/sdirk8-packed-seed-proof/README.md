@@ -214,3 +214,21 @@ with the same bounded 1.75 GiB kernel replay. This verifies the four
 selected actions on every actual row at a characteristic-zero selector
 root. It does not assert symmetry, existence of a real selector root,
 or affine-test order for the whole tableau.
+
+## A real selector root
+
+The [selector bracket](src/AuditSDIRK8SelectorReal.lean) proves existence
+of a real root with (400205/1000<y<400218/1000). Equivalently,
+(30.785<y/13<30.786). It evaluates two rational Horner signs by the
+kernel, then applies the existing
+[polynomial bracket](../../lean/RKCert/ReviewedNative/PolynomialBracket.lean)
+to the negated selector. No numerical interval enclosure or
+`native_decide` axiom is used.
+
+With the same-pin generated Data and the active polynomial bracket
+compiled, run `replay_modules AuditSDIRK8SelectorReal`. The
+[selector receipt](SELECTOR-REAL-REPLAY.json) records the strict compile,
+typed axiom check, and independent final kernel replay on Lean 4.34.1
+and 4.36.0. This supplies a real root for the selected-action theorem.
+It does not give uniqueness, reflected symmetry, or full affine-test
+order for the physical tableau.

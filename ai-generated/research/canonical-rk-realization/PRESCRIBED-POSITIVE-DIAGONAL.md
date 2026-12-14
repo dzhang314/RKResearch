@@ -147,6 +147,48 @@ The boundary terms vanish because the differentiated numerator
 still has higher-order zeros at the endpoints. The cardinal for
 the endpoint therefore has the weight asserted above.
 
+## The same layers force a quadratic stage count
+
+The paid donor-quadrature argument above also applies with arbitrary
+nonnegative \(A,b\), without triangularity, row sparsity, or a common
+diagonal. For \(p\ge2\) it gives
+\[
+ s\ \ge\ \lfloor p/2\rfloor+\sum_{j=4}^{p-3}\lfloor j/4\rfloor.
+\]
+An ERK needs one more stage for its zero origin. If all clocks are
+positive, the sum improves to \(\sum_{j=4}^{p-1}\lfloor j/4\rfloor\).
+At order 20 these bounds are 42, 43, and 50, respectively.
+These are ordinary rooted-order bounds for fully nonnegative tableaux,
+not bounds for signed methods, for which this proof does not apply.
+
+Take \(M_k^+\) to be the least **positive** clock in the support of
+\(b^TA^k\). It exists at every used depth since
+\(b^TA^kc=1/(k+2)!\). At the row realizing \(M_k^+\), the preceding
+proof gives a nonnegative donor rule on normalized nodes
+\(x_j=c_j/M_k^+\), exact through degree \(d-1\),
+\(d=\lfloor(p-1-k)/2\rfloor\). If its \(r\) distinct interior
+nodes were too few, the test
+\[
+                  X(1-X)\prod_{0<x_j<1}(X-x_j)^2
+\]
+would be paid: its degree is \(2+2r\). It is nonpositive on every
+donor node but has positive integral. Therefore the rule needs
+at least \(\lfloor(d-1)/2\rfloor\) distinct interior nodes.
+If there is no zero clock anywhere, omit the first factor \(X\);
+the same test gives at least \(\lfloor d/2\rfloor\).
+
+An interior donor has positive clock strictly below \(M_k^+\).
+Since it is available in the next support, all these clocks lie
+in \([M_{k+1}^+,M_k^+)\). Each counted layer has at least one such
+node, so those intervals are disjoint. Separately the output has
+at least \(\lfloor p/2\rfloor\) distinct positive clocks by the
+nonsingular shifted bush Hankel matrix in degrees \(i+j+1\).
+They lie at or above \(M_0^+\), outside the layer intervals.
+An explicit origin is outside all these positive-clock counts.
+
+This gives the leading lower coefficient \(1/8\) at scale \(p^2\),
+independent of the [bounded-row-sparsity positivity bounds](../rk-nonnegative-sparse-row-bounds/README.md).
+
 ## Exact checks
 
 The sufficient and necessary bounds below are rounded outward.
@@ -169,3 +211,9 @@ for Gauss and right Radau through \(n=32\), and 825 rooted
 outputs in the polynomial model with both exact local rules
 through order nine. The proof supplies the actual recursive
 tableau construction; those checks do not enumerate its stages.
+
+The [literal tableau replay](check_positive_diagonal_tableau.py) builds
+a 256-stage nonnegative strict SDIRK of exact order five over
+\(\mathbb Q(\sqrt2,\sqrt3)\), at the stated sufficient diagonal. It
+checks all 17 paid tree weights, signs and strict chronology, and the
+nonzero first unpaid bush residual \(1/600\).

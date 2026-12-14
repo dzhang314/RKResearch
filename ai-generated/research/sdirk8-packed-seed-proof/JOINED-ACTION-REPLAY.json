@@ -1,0 +1,53 @@
+{
+  "scope": "Actual joined ten-row selected action with four columns at a characteristic-zero selector root. No full symmetry, selector-root existence or word order.",
+  "checked_at_git_parent": "5af0ceb93538a52e00480117dbe57f7debc7d852",
+  "reused": "REAR-ACTION-ACTUAL-REPLAY.json",
+  "order": [
+    "AuditSDIRK8ThreeTapFront",
+    "AuditSDIRK8FrontProfiles",
+    "AuditSDIRK8FrontPrefix",
+    "AuditSDIRK8JoinedAction"
+  ],
+  "source_sha256": {
+    "src/AuditSDIRK8ThreeTapFront.lean": "897761f5f68826d71d0755c5e0befc7894acd421991a8aca4961f7ef368f2ab5",
+    "src/AuditSDIRK8FrontProfiles.lean": "d3167da66c4d8d7a2897120cba435e3a9c861796b2a86e4516e9ce15b5c9cc56",
+    "src/AuditSDIRK8FrontPrefix.lean": "c9c12a316fa0e8302f1e114084933602bd1c14ac2c1d6abfce69af82d2c1f17f",
+    "src/AuditSDIRK8JoinedAction.lean": "d3df0239184c64729a17f1a00aa200746bde7f67789886bc09eeb22d00832b14"
+  },
+  "replays": {
+    "4.34.1": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 935928,
+        "log_sha256": "6803beea47f393feb432b3406e6b468d1bb3e02cba513d79c6eb71efa2df05a5"
+      },
+      "kernel": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1726540,
+        "log_sha256": "0fc6308bc637c4950ebb59ca770e6454c8e4915417af612915f73c975e1d0cb1"
+      }
+    },
+    "4.36.0": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1009568,
+        "log_sha256": "6803beea47f393feb432b3406e6b468d1bb3e02cba513d79c6eb71efa2df05a5"
+      },
+      "kernel": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1803192,
+        "log_sha256": "0fc6308bc637c4950ebb59ca770e6454c8e4915417af612915f73c975e1d0cb1"
+      }
+    }
+  }
+}

@@ -193,3 +193,24 @@ those did not occur in its independent final kernel replay or on 4.36.0.
 
 This does not yet verify the front action, full symmetry, selector-root
 existence, or word order for the actual tableau.
+
+## The selected action on all ten physical rows
+
+The [front scalar compatibility](src/AuditSDIRK8FrontProfiles.lean)
+uses the paid opening cancellation to make the fourth row's fourth
+interpolation correction zero. The [three-tap lemma](src/AuditSDIRK8ThreeTapFront.lean)
+then reuses the existing decoder; the first three rows use their
+literal taps and the fifth uses the unmodified decoder. The
+[stored prefix calculation](src/AuditSDIRK8FrontPrefix.lean) joins
+those five cases. The [physical bridge](src/AuditSDIRK8JoinedAction.lean)
+reads the front block through triangular clipping, splits the stage sum
+once, and dispatches to that calculation or the already verified rear.
+
+With the same-pin rear-action overlay available, stage the four sources
+in the [joined-action receipt](JOINED-ACTION-REPLAY.json) and use its
+order with `replay_modules`. Strict compilation, typed axiom checks and
+independent final kernel replay passed on both Lean 4.34.1 and 4.36.0,
+with the same bounded 1.75 GiB kernel replay. This verifies the four
+selected actions on every actual row at a characteristic-zero selector
+root. It does not assert symmetry, existence of a real selector root,
+or affine-test order for the whole tableau.

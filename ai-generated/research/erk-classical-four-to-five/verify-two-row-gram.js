@@ -474,3 +474,61 @@ text("No two physical rows: E3/model joint rank 6, incompatible honest Beta targ
  insist(dot(B,V(bush7)).mul(q(7)).sub(o).eq(q(1,1000)),"retained-endpoint exact order six");
  text("Clean-node criterion controls: exact five with no clean nonzero clock; exact six in nine rational stages retaining old clock 1.");
 }
+
+{
+ // One negative-discriminant fixed head. This block uses the existing
+ // rooted evaluator and exact quadratic arithmetic, without a new generator.
+ const L=r=>r?r.split(" ").map(v=>q(...v.split("/").map(BigInt))):[];
+ const H=["","1/3","3/4 -1/4","3673/486 -17555/1782 7022/2673",
+          "106/243 35216/284391 32/243 -88/3511","-31/66 212771/77242 -130/33 702/3511 27/11"]
+  .map(L).map(r=>r.concat(Array(6-r.length).fill(z)));
+ const b=L("11/120 4725/7022 -8/15 297/140440 27/40 11/120"), c=H.map(sum), a=q(1,3),x=h,y=q(2,3);
+ const g=minus(matv(H,c),scaled(h,powers(c,2))),w=g.map((v,i)=>v.mul(c[i])),E=[Array(6).fill(o),c,powers(c,2),powers(c,3),g,w];
+ const V=checked(H,b,5,0),t6=forest[6].find(t=>t.key==="(((((())))))");
+ insist(dot(b,V(t6)).mul(q(720)).sub(o).eq(q(-1,9)),"negative control exactly order five");
+ insist(solve(E,E.map(_=>z))[1].eq(q(-87775,514434888)),"negative control full E3");
+ for(let k=0;k<4;k++) {
+  const read=solve(E,E.map((_,j)=>j===k?o:z))[0];
+  for(let d=1;d<=4;d++)for(const t of forest[d])
+   insist(dot(read,V(t)).eq(d-1===k?q(d,t.d):z),"negative control model factorization");
+ }
+ insist(dot(b,powers(c,5)).eq(q(1,6)),"degree-five quadrature");
+ const C2g=w.map((r,i)=>r.mul(c[i])),g2=g.map(r=>r.pow(2));
+ const pol=(P,t)=>P.reduceRight((v,a)=>v.mul(t).add(a),z);
+ const Bp=L("0 5/11 -70/33 250/99 -25/33"),G=L("0 -15/11 25/11 -25/33"),R=L("510725/19602 -14375/6534 625/1089");
+ insist(w.every((v,i)=>v.sub(a.mul(g[i])).eq(pol(Bp,c[i]))),"head Cg polynomial plus repeated-clock defect");
+ const L1=rowm(b,H),r1=z.sub(dot(L1,C2g)),r2=z.sub(dot(L1,g2)),r0=q(1,30).sub(dot(L1,powers(c,4)));
+ insist(r0.zero()&&r1.eq(q(1,648))&&r2.eq(q(125,128304)),"exact three shifted targets");
+ const nodal=t=>prod([z,x,y,o].map(v=>t.sub(v))), sig=(t,g)=>solve(E,[o,t,t.pow(2),t.pow(3),g,t.mul(g)])[0];
+ for(let j=0;j<=6;j++){ // discrepancies have degree at most 5 and 6
+  const t=q(j),v=pol(G,t),S=sig(t,v),N=nodal(t),D1=Bp[4].mul(t.sub(a)),D2=pol(R,t);
+  insist(t.pow(2).mul(v).sub(dot(S,C2g)).eq(N.mul(D1))&&
+      v.pow(2).sub(dot(S,g2)).eq(N.mul(D2)),"exact negative-control discrepancy identities");
+  insist(r1.mul(D2).sub(r2.mul(D1)).eq(q(25,705672).mul(pol(L("1128 -75 25"),t))),"negative quadratic");
+ }
+ const L2=solve(E,L("1/6 1/24 1/60 1/120 0 0"))[0],def=minus(L2,rowm(L1,H)),bush7=forest[7].find(t=>t.t.length===6);
+ Q.radicand=-4287n;
+ try{
+  const l=new Q(15,10,-1),r=new Q(15,10,1);
+  const virt=t=>{
+   const v=pol(G,t),S=sig(t,v),rho=r1.div(nodal(t).mul(Bp[4]).mul(t.sub(a)));
+   const s=plus(rowm(S,H),scaled(o.div(rho),def));
+   checked(H.concat([s]).map(r=>r.concat(z)),minus(L1,scaled(rho,S)).concat(rho),5,1);
+   return [s,S,rho];
+  };
+  const [s0,S0,q0]=virt(l),[s1,S1,q1]=virt(r),b7=q0.div(r.sub(l)),b8=q1.div(l.sub(r)),u=q0.div(b8);
+  const A=H.map(r=>r.concat(z,z)).concat([s0.concat(z,z),minus(s1,scaled(u,S0)).concat(u,z)]);
+  const B=minus(minus(b,scaled(b7,S0)),scaled(b8,S1)).concat(b7,b8),T=checked(A,B,6,0);
+  insist(dot(B,T(bush7)).mul(q(7)).sub(o).eq(q(17,900)),"imaginary-field eight, exact order six");
+ } finally {Q.radicand=5n;}
+ const B=L("11/120 9747/14044 -1444/2295 -2673/140440 87723/112360 0 44/459 -297/2809 11/120"),
+       cc=c.concat(x,y,o), gg=g.concat(q(-361,264),q(-361,396),z);
+ const donor=(t,v,F,U)=>solve(E,[t,t.pow(2).mul(h).add(v),t.pow(3).div(q(3)).add(q(2,3).mul(t).mul(v)),
+   t.pow(4).div(q(4)).add(F),q(-2,5).mul(t.sub(a)).mul(v),U])[0].concat(z,z,z);
+ const A=H.map(r=>r.concat(z,z,z)).concat([donor(x,gg[6],q(3972161,266967360),q(68029,53393472)),donor(y,gg[7],z,z)]);
+ let end=B.map((r,i)=>r.mul(o.sub(cc[i])));for(let i=0;i<A.length;i++)end=minus(end,scaled(B[i],A[i]));
+ A.push(scaled(o.div(B[8]),end));
+ const T=checked(A,B,6,0);
+ insist(dot(B,T(bush7)).mul(q(7)).sub(o).eq(q(1,216)),"negative-control rational nine, exact order six");
+ text("Negative quadratic: no real eight; exact eight over Q(sqrt(-4287)) and exact rational nine.");
+}

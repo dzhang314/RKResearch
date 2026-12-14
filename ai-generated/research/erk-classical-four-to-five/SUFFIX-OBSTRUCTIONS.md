@@ -466,3 +466,62 @@ For the other clocks, let \(D_1,D_2\) be the actual new value minus the covector
 The targets from the old first-Beta covector are \(\rho D_1=-1/960\) and \(\rho D_2=13/2688\). In particular \(N(t)\ne0\). Eliminate \(\rho\) and \(N(t)\) to obtain \(250t^2-400t+91=0\). Its two roots are \((40\pm\sqrt{690})/50\); no rational root exists.
 
 **Both roots work.** At either root, take \(\sigma\) as above and \(\rho=-1/(960D_1)\). The first-Beta row is \(\sigma H+(L_2-L_1H)/\rho\), as in the earlier lift construction. It gives the prescribed reads through size four. Its unary size-five conditions follow from \(L_2\); the remaining size-five conditions are the clock-marked profiles and the fork with two size-two children. They reduce to the three paid discrepancies on \(\mathbf c^{\odot4},C^2\mathbf g,\mathbf g^{\odot2}\). Since \(\mathbf g,C\mathbf g\) are independent, the combined lifts automatically pass the Gram condition. Exact replay in \(\mathbb Q(\sqrt{690})\) checks both sets of 17 first-Beta identities and all 37 rooted conditions for the eight-stage combination, with cleared seventh-order bush defect \(19/12000\). A shorter continuation cannot avoid the two-row characterization: padding it with an unused zero-weight row would give an eight-stage continuation with a zero new weight, which that characterization excludes.
+
+### A quadratic bound for regular lift clocks
+
+For a full-\(E_3\), alias-free six-stage head with \(\mathbf g,C\mathbf g\) independent, the regular first-Beta lift clocks satisfy **one polynomial of degree at most two**. The polynomial can be zero, and the statement does not bound the number of clocks on a singular determinant chart. No precision-five hypothesis on the old clock quadrature is needed.
+
+Every head vector can be written uniquely as \(p(\mathbf c)+\alpha\mathbf g+\beta C\mathbf g\), with \(\deg p\le3\). For the three vectors \(\mathbf c^{\odot4},C^2\mathbf g,\mathbf g^{\odot2}\), denote these data by \(p_j,\alpha_j,\beta_j\) in that order, and write \(m_j(t)\coloneqq\alpha_j+\beta_j t\). Let \(R_j\) be the three first-Beta residuals against the old covector. In a lift at clock \(t\), let \(G\) be its value of \(\mathbf g\) and \(u=1/\rho\), where \(\rho\ne0\) is its shifted weight. Its covector has values \((1,t,t^2,t^3,G,tG)\) on the head basis. The first two residuals therefore give
+\[
+ \begin{pmatrix}m_0(t)&R_0\\ t^2-m_1(t)&-R_1\end{pmatrix}
+ \binom{G}{u}
+ =\binom{t^4-p_0(t)}{p_1(t)}.
+ \tag{Q1}
+\]
+Let \(\Delta,N_G,N_u\) be the determinant and the two Cramer numerators in (Q1). Their degrees are at most \(2,4,6\). The third residual \(G^2-m_2(t)G-p_2(t)=R_2u\) becomes
+\[
+ F(t)\coloneqq
+ N_G(t)^2-m_2(t)N_G(t)\Delta(t)-p_2(t)\Delta(t)^2
+             -R_2 N_u(t)\Delta(t)=0 .
+ \tag{Q2}
+\]
+The degree is at most eight.
+
+At any old stage clock \(c_i\), put \(G=g_i\) and \(u=0\). The resulting covector is the actual \(i\)-th coordinate functional, so all three discrepancies are zero. It follows that \(F(c_i)=0\), including when \(\Delta(c_i)=0\). At a repeated clock the two old values of \(g_i\) differ: otherwise two rows of the six-column basis would coincide. There cannot be three stages at one clock, since their basis evaluations lie in a two-dimensional space. At a double clock, the two distinct values of \(G\) solve (Q1) with \(u=0\). Thus both entries of the first column and both right-hand entries of (Q1) vanish there. The determinant and both numerators vanish, and \(F\) has a double zero. Consequently
+\[
+             \prod_{i=1}^6(t-c_i)\ \mid\ F(t),
+ \tag{Q3}
+\]
+with multiplicities. A regular lift must satisfy the quotient equation.
+
+When \(\Delta(t)\ne0\), the quotient condition and \(u\ne0\) give the lift by the earlier row formula: the unary size-five conditions follow from \(L_2\), all new clock-marked conditions reduce to the first two discrepancies, and the sole remaining fork is handled by the third. A compatible pair of different such clocks passes the Gram condition because \(\mathbf g,C\mathbf g\) are independent. If the quotient is identically zero, it gives no finite list. If \(\Delta=0\) at a clock, the original equations must be used there instead.
+
+### A negative discriminant for another rational head
+
+Take the following rational head with clocks \((0,1/3,1/2,1/3,2/3,1)\), weights \((11/120,4725/7022,-8/15,297/140440,27/40,11/120)\), and nonempty rows
+\[
+\begin{array}{c|rrrrr}
+2&1/3\\
+3&3/4&-1/4\\
+4&3673/486&-17555/1782&7022/2673\\
+5&106/243&35216/284391&32/243&-88/3511\\
+6&-31/66&212771/77242&-130/33&702/3511&27/11 .
+\end{array}
+\]
+Its six-column determinant is \(-87775/514434888\). Exact replay proves order five, with the cleared sixth-order tall defect \(-1/9\), and verifies the polynomial decoder through size four. Its values of \(\mathbf g\) are \((0,-1/18,-5/24,-1805/891,-10/81,5/33)\). In particular, every nonzero old clock has a nonzero stage defect.
+
+Here \(R_0=0,\ R_1=1/648,\ R_2=125/128304\). Let \(P(t)=t(t-1/2)(t-2/3)(t-1)\). For \(t\ne1/3\) the first equation fixes \(G=(-45t+75t^2-25t^3)/33\). The actual-minus-covector discrepancies on \(C^2\mathbf g\) and \(\mathbf g^{\odot2}\), divided by \(P\), are respectively
+\[
+ -\tfrac{25}{33}(t-\tfrac13),\qquad
+ \tfrac{510725}{19602}-\tfrac{14375}{6534}t+\tfrac{625}{1089}t^2 .
+\]
+At the repeated clock \(1/3\), the covector is an affine combination of its two old stage evaluations and the first of these discrepancies is zero, incompatible with \(R_1\ne0\). The four other old clocks are also excluded by that same nonzero target. Eliminating the shifted weight at all other clocks gives
+\[
+                      25t^2-75t+1128=0 .
+                      \tag{Q4}
+\]
+Its discriminant is \(-25\cdot4287<0\).
+
+Both roots \((15\pm\sqrt{-4287})/10\) give valid lifts over \(\mathbb Q(\sqrt{-4287})\). Exact replay checks both sets of 17 first-Beta equations, and all 37 rooted conditions of the eight-stage combination; its cleared seventh-order bush defect is \(17/900\). A nine-stage rational continuation is obtained by appending clocks \(1/2,2/3,1\), assigning their stage defects \(-361/264,-361/396,0\), and balancing the old clock groups as in the signed construction above. The squared-defect sums at \(1/3,1/2,2/3,1\) are \((-361,722,-361,0)/4752\). The two donor primitive adjustments are \(f_7=3972161/266967360,\ (AC\mathbf g)_7=68029/53393472\), and zero at stage 8. The replay checks the 37 order conditions and the cleared seventh-order bush defect \(1/216\).
+
+Fewer than eight stages are impossible by the two-row characterization, padding with a zero-weight stage if needed. Thus the minimum total stage count for this fixed head is eight over a characteristic-zero field containing \(\sqrt{-4287}\), and nine otherwise. In particular it has minimum **nine even over \(\mathbb R\)**, unlike the preceding head requiring \(\sqrt{690}\). These are fixed-prefix minima; the six original stage rows do not change.

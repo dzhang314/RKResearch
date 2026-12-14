@@ -139,6 +139,13 @@ the trees or fitting them to a proposed polynomial model. It replaces
 enumeration for the projected order-16 tableaux; older replays remain
 available for independent checks.
 
+The [native augmented certificate](lean/audit/augmented-order/README.md)
+proves the bilinear recurrence, sufficiency on generator pairs, and the
+exact order criterion after a coefficient map. A small Lean fixture
+uses the same integer tableau data to prove order at least three
+modulo 25 and to disprove it modulo 125. Both Lean pins passed; the
+high-order Python tableaux are not thereby Lean certificates.
+
 ## Transporting coefficient hypotheses
 
 The [shared residue-field transfer](lean/RKCert/ReviewedNative/ChangeCoefficients.lean) chooses one field image and passes its coefficient map to the proof. Strict triangularity, common-diagonal equalities, stiff accuracy, and unit diagonals can be transported explicitly. A bare nonzero ring coefficient need not remain nonzero; results requiring it keep a separate argument. The [one-gap replay](research/erk-shared-residual-stage-lower/native/one-gap/field-transfer/README.md) uses this shared transfer without importing the specialized ERKUniform module.

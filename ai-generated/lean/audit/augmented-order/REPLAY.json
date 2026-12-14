@@ -1,0 +1,54 @@
+{
+  "4.34.1": [
+    {
+      "module": "RKCert.ReviewedNative.SufficientGradedFlags",
+      "source_sha256": "b0ee92dc53810c39384ded01dfd3ba04d48c86b71778aaf82cfe679aeec5ffa5",
+      "output_sha256": "c2b69dca2a6c9453ab8b1e9986a4e3ccc5e40a3d86f40badb3f44be3fb81f199",
+      "peak_rss_kib": 1221332
+    },
+    {
+      "module": "RKCert.ReviewedNative.AugmentedOrderCertificate",
+      "source_sha256": "1c6f3d435726a11ef65d8c0398c20bef79ad3dabd0dc5a965517ee1a0e345952",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "peak_rss_kib": 1213236
+    },
+    {
+      "module": "AuditAugmented",
+      "source_sha256": "f23c81c7b8f046bc1feb4ccc53084a6cdb975836e066ea8fdc7600358959f804",
+      "output_sha256": "6de6b082326d6810230ac1835f0c502ca602093d579b980c2bc821c4e1e33a88",
+      "peak_rss_kib": 1166816
+    },
+    {
+      "module": "AuditFixture",
+      "source_sha256": "44a2ccffb4034e2173369c21b5284f6aa333da0eadc67d59122d8c9056395e52",
+      "output_sha256": "45f84fce0b02021496445677ffb495c6281238d2072e74fa8f751993c9e7f56c",
+      "peak_rss_kib": 1209024
+    }
+  ],
+  "4.36.0": [
+    {
+      "module": "RKCert.ReviewedNative.SufficientGradedFlags",
+      "source_sha256": "b0ee92dc53810c39384ded01dfd3ba04d48c86b71778aaf82cfe679aeec5ffa5",
+      "output_sha256": "c2b69dca2a6c9453ab8b1e9986a4e3ccc5e40a3d86f40badb3f44be3fb81f199",
+      "peak_rss_kib": 1185444
+    },
+    {
+      "module": "RKCert.ReviewedNative.AugmentedOrderCertificate",
+      "source_sha256": "1c6f3d435726a11ef65d8c0398c20bef79ad3dabd0dc5a965517ee1a0e345952",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "peak_rss_kib": 1175624
+    },
+    {
+      "module": "AuditAugmented",
+      "source_sha256": "f23c81c7b8f046bc1feb4ccc53084a6cdb975836e066ea8fdc7600358959f804",
+      "output_sha256": "6de6b082326d6810230ac1835f0c502ca602093d579b980c2bc821c4e1e33a88",
+      "peak_rss_kib": 1128260
+    },
+    {
+      "module": "AuditFixture",
+      "source_sha256": "44a2ccffb4034e2173369c21b5284f6aa333da0eadc67d59122d8c9056395e52",
+      "output_sha256": "45f84fce0b02021496445677ffb495c6281238d2072e74fa8f751993c9e7f56c",
+      "peak_rss_kib": 1176624
+    }
+  ]
+}

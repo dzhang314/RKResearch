@@ -1,0 +1,47 @@
+@hasOrder_iff_exactSpan_le : ∀ {ι : Type u_1} {R : Type u_2} {S : Type u_3} [inst : Fintype ι] [inst_1 : CommRing R]
+  [inst_2 : CommRing S] {B : Matrix ι ι R} {bD : ι → R} {D : R} (f : R →+* S) {A : Matrix ι ι S} {b : ι → S} {p : ℕ},
+  B.map ⇑f = f D • A →
+    ⇑f ∘ bD = f D • b →
+      IsUnit (f D) →
+        (RKResearch.HasOrder p A b ↔
+          ∀ (n : ℕ), 0 < n → n ≤ p → exactSpan B D n ≤ (f.toSemilinearMap ∘ₛₗ balance bD D n).ker)
+'RKResearch.Certified.Graded.AugmentedOrder.hasOrder_iff_exactSpan_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@hasOrder_of_closed : ∀ {ι : Type u_1} {R : Type u_2} {S : Type u_3} [inst : Fintype ι] [inst_1 : CommRing R]
+  [inst_2 : CommRing S] {B : Matrix ι ι R} {bD : ι → R} {D : R} (f : R →+* S) {A : Matrix ι ι S} {b : ι → S} {p : ℕ},
+  B.map ⇑f = f D • A →
+    ⇑f ∘ bD = f D • b →
+      IsUnit (f D) →
+        ∀ (W : ℕ → Submodule R (Augmented ι R)),
+          1 ∈ W 1 →
+            (∀ (a n : ℕ), 0 < a → 0 < n → a + n ≤ p → ∀ x ∈ W a, ∀ y ∈ W n, ((graft B D n) x) y ∈ W (a + n)) →
+              (∀ (n : ℕ), 0 < n → n ≤ p → W n ≤ (f.toSemilinearMap ∘ₛₗ balance bD D n).ker) → RKResearch.HasOrder p A b
+'RKResearch.Certified.Graded.AugmentedOrder.hasOrder_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@graft_mem_of_generator_pairs : ∀ {ι : Type u_1} {R : Type u_2} [inst : Fintype ι] [inst_1 : CommRing R]
+  {B : Matrix ι ι R} {D : R} {n : ℕ} {U V : Set (Augmented ι R)} {W : Submodule R (Augmented ι R)},
+  (∀ x ∈ U, ∀ y ∈ V, ((graft B D n) x) y ∈ W) →
+    ∀ {x y : Augmented ι R}, x ∈ Submodule.span R U → y ∈ Submodule.span R V → ((graft B D n) x) y ∈ W
+'RKResearch.Certified.Graded.AugmentedOrder.graft_mem_of_generator_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@graft_mem_exactSpan : ∀ {ι : Type u_1} {R : Type u_2} [inst : Fintype ι] [inst_1 : CommRing R] {B : Matrix ι ι R}
+  {D : R} {a n : ℕ} {x y : Augmented ι R},
+  x ∈ exactSpan B D a → y ∈ exactSpan B D n → ((graft B D n) x) y ∈ exactSpan B D (a + n)
+'RKResearch.Certified.Graded.AugmentedOrder.graft_mem_exactSpan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@exactSpan_one : ∀ {ι : Type u_1} {R : Type u_2} [inst : Fintype ι] [inst_1 : CommRing R] (B : Matrix ι ι R) (D : R),
+  exactSpan B D 1 = R ∙ 1
+'RKResearch.Certified.Graded.AugmentedOrder.exactSpan_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@exactSpan_eq_span_grafts : ∀ {ι : Type u_1} {R : Type u_2} [inst : Fintype ι] [inst_1 : CommRing R] (B : Matrix ι ι R)
+  (D : R) {n : ℕ},
+  2 ≤ n →
+    exactSpan B D n =
+      Submodule.span R
+        {z | ∃ a m, 0 < a ∧ 0 < m ∧ a + m = n ∧ ∃ x ∈ exactSpan B D a, ∃ y ∈ exactSpan B D m, ((graft B D m) x) y = z}
+'RKResearch.Certified.Graded.AugmentedOrder.exactSpan_eq_span_grafts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

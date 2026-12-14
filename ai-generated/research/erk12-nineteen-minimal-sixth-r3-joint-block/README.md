@@ -730,17 +730,14 @@ and \(L\ne0\). Nonpolynomial fits are still separate. These
 are reductions within one width-nineteen chart, not a new
 unrestricted bound.
 
-## An affine clean divisor with a three-dimensional forward core
+## A three-dimensional forward core
 
-In the same backward chart, let \(r=2\) and \(f_4=4\).
-Assume a genuine head \(\mathbf h\in F_4\) with
-\(B\mathbf h\in K\), a global fit \(P\ne0\) of degree at most
-two on the nonzero head reads after the mask correction below,
-and the actual flat grade-seven flag \(F_7=U+\mathbf wP_3\).
+In the same backward chart, let \(r=2,\ f_4=4\) and take a
+genuine head \(\mathbf h\in F_4\) with \(B\mathbf h\in K\).
 The true lower flags are \(F_4=U+\mathbb R\mathbf h\),
 \(F_5=U+\mathbf wP_1\), and \(F_6=U+\mathbf wP_2\).
-We only exclude this no-spill case, not a grade-seven spill
-or a cubic or quartic fit.
+The goal is to use the same clean ratios without assuming a
+grade-three head or the fifth grade-eight clock mark.
 
 **The same local phases.** On any single clock, \(E_4\) and
 \(E_6\) have the same image, spanned by the constant, \(U\)
@@ -766,19 +763,37 @@ clean. The origin and six nonzero ordinary labels force
 seven clean classes, given by the roots of the same monic
 \(F=X(J_6+\tau J_5)\) in the grade-seven relation
 \(F(\mathbf c)=\mathbf u_0+\mathbf wQ_3(\mathbf c)\).
-The 16 retained classes then leave six head classes.
-They have distinct head labels by the global fit. Apply the
-clean-weight identity with \(n=6\), using
-\(\mathbf wP_4\subset F_8\). Because \(\deg(PQ_3)\le5\),
+The 16 retained classes leave six head classes. To fit their
+values, use the exact clock spread
 \[
-                  F-PQ_3=T_6(X-\lambda)
+E_8=E_6+CE_6+C^2E_6=P_8(\mathbf c)+U+\mathbf wP_4.
 \]
-for some real \(\lambda\). This yields an affine clean divisor,
-without paying a fifth mark of the true grade-four head.
+Indeed, in the annihilator of the middle expression a row
+modulo \(K\) is \(zq\), with \(q,Xq,X^2q\) all fitting \(P_2\).
+The four or more \(z\)-labels force \(q\) to be constant by
+successive degree drops; the annihilator is exactly \(L_3\).
+Now decompose the true product \(\mathbf w^{\odot2}\in F_8\).
+Its scalar polynomial vanishes on the seven clean labels
+and hence is a linear multiple of \(F\); absorb it using
+the true relation for \(F\) and its first mark. The remaining
+\(U\) term is zero on the masks, hence zero everywhere.
+Consequently \(\mathbf w^{\odot2}=\mathbf w\odot P(\mathbf c)\)
+for some nonzero \(P\in P_4\). A nonzero head value at a
+fixed label is uniquely \(P(c)\), so the six head classes
+have distinct labels. This establishes the fit without
+assuming a lower grade for \(\mathbf w\).
+
+Apply the clean-weight identity with \(n=6\), using
+\(\mathbf wP_4\subset F_8\). Thus \(F-PQ_3=T_6L\)
+for an affine \(L\), without paying a fifth mark of
+the true grade-four head. If \(\deg P\le2\), the affine
+factor is monic, \(L=X-\lambda\).
 
 **The same quadratic clocks, two linear equations for that
-divisor.** Clear \(P(\mathbf c)-\mathbf h\) on the masks by
-a true \(U\) correction to form the clean-only \(\mathbf g\).
+divisor.** For the following quadratic case assume
+\(\deg P\le2\) and the actual flat flag \(F_7=U+\mathbf wP_3\).
+Clear \(P(\mathbf c)-\mathbf w\) on the masks by a true \(U\)
+correction to form the clean-only \(\mathbf g\).
 At the first two nonzero clean reveals, the inputs
 \(C\mathbf g,C^2\mathbf g,C(C-xI)\mathbf g\) advance through
 \(E_6\) or \(E_7\); both pure flags are silent on clean classes
@@ -804,6 +819,37 @@ equations in \(\lambda\). The same quadratic replay uses
 one extra \(2\times2\) determinant to rule out joint
 solvability on all 48 ordered triples. No separate clock
 isolation or replay file is required.
+
+### Two other fits require no flat grade-seven flag
+
+If \(P(0)=0\), put \(G=P/X\). The actual
+\(\mathbf g,C\mathbf g,C^2\mathbf g\) have grades four, five
+and six and models \(XG,X^2G,X^3G\). Their first two forward
+reveal comparisons are exactly those in the
+[anchored quartic argument](#the-quartic-with-zero-constant):
+a true \(E_6\) input has \(F_7\) primitive error, whose clean
+projection is a multiple of \(\chi\); subtracting a true
+\(E_5\) input preserves that multiple. Degree at most one
+for \(G\) fails the first two tests. Degrees two and three
+give the same exact quadratic and cubic checks, respectively,
+and \(G\ne0\) at all six nonzero clean labels. At the origin
+there is no head, so \(F-PQ_3=T_6L\) forces \(L(0)=0\).
+If \(L=0\), the degrees force \(P\) to be a quartic factor
+of \(F\), contrary to the nonvanishing of \(G\). Otherwise
+\(L=aX\) and the actual reverse ratio is proportional to
+\(G/J_5\), so the existing exact comparisons exclude the fit.
+
+If \(P(0)\ne0\) and \(L=0\), the degrees force \(P\) to be
+a quartic factor of \(F/X\). The two omitted nonzero clean
+clocks give genuine \(E_6\) indicators because their \(z\)
+reads vanish. The same argument as in the
+[nonanchored factor case](#the-nonanchored-factor-case)
+now applies: \(C\mathbf g\) at the first omitted label and
+the true advance of the later indicator paired against
+\(\mathbf g\) give the two oriented integrals at costs at
+most eleven. The existing exact gate excludes the fit.
+Neither argument assumes the available grade-four head
+has an earlier lift.
 
 ## Four reverse scores give finitely many clock pencils
 
@@ -944,6 +990,21 @@ above under its head-weight hypothesis, without the no-spill
 assumption. This proves finiteness of possible scored clock
 sets in these cases; it neither isolates all real parameters
 nor excludes all tableaux.
+
+### The origin must have a nonzero ordinary pool
+
+If the origin's ordinary pool were zero, the six nonzero
+scored labels alone would integrate all polynomials through
+degree eleven. Their monic hull would then be the shifted
+Legendre polynomial of degree six (orthogonal for \(dX\)),
+namely \(J_6+(3/13)J_5\). The same four exact norm tests
+on this fixed pencil rule it out: the six reflected roots
+split modulo 479, and all 420 reduced factors, including
+the optional reflected origin, are nonzero (product 444).
+This is nonvanishing at an exact rational parameter, not
+an inference from a failed finite-field tableau search.
+Hence the origin's total output weight cannot vanish,
+regardless of cancellation among same-clock scores.
 
 ### The scored-unit parameter is excluded
 

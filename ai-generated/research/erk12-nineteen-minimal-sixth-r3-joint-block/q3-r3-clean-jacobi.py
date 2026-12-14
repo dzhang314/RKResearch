@@ -219,6 +219,21 @@ def leading_norm_check():
     assert products==[1972,98,142,675]
     print(f"Exact leading coefficients of the four norms mod {prime}: {products}.")
 
+def origin_pool_check():
+    # With zero origin pool, the six scored nodes are shifted Legendre.
+    hull=J6+s.Rational(3,13)*J5
+    assert all(s.integrate(X**j*hull.as_expr(),(X,0,1))==0 for j in range(6))
+    prime=479
+    assert all(prime%j for j in range(2,isqrt(prime)+1))
+    roots=[83,157,195,285,323,397]
+    cert=s.Poly(hull.as_expr().subs(X,1-X),X)
+    assert len(set(roots))==6 and all(t not in (0,1) for t in roots)
+    assert all(sum(int(a.p)*pow(int(a.q),-1,prime)*pow(t,k,prime)
+                   for (k,),a in cert.terms())%prime==0 for t in roots)
+    groups=origin_role_products(roots+[1],lambda *v:core(*v)%prime)
+    assert prod(prod(g)%prime for g in groups)%prime==444
+    print(f"Zero origin pool: all four shifted-Legendre groups nonzero mod {prime}.")
+
 def fixed_unit_check():
     prime=787
     assert all(prime%j for j in range(2,isqrt(prime)+1))
@@ -272,4 +287,5 @@ if __name__=='__main__':
     cubic()
     four_score_norm()
     leading_norm_check()
+    origin_pool_check()
     fixed_unit_check()

@@ -1,25 +1,19 @@
-"""Exact all-tree verification by graded spans over Q, not a modular rank test."""
+"""Exact verification by graded spans and order-defect ideals."""
 from math import gcd
 
 
-def verify_span(order, matrix, weights, denominator):
-    """matrix = D A (sparse rows), weights = D b, denominator = D.
+def _primitive(v):
+    content = gcd(*v)
+    return [a // content for a in v] if content > 1 else v
 
-    At grade n each tree t contributes
-        D^(n-1) ((t! / n) Phi_t(A), 1).
-    Rational row operations preserve the full span, not individual scalings.
-    """
-    s = len(weights)
 
-    def primitive(v):
-        content = gcd(*v)
-        return [a // content for a in v] if content > 1 else v
-
+def _rational_rows(vectors):
+    """Reduce integer vectors over Q, discarding common factors."""
     def clear(v, w, j):
         # Both pivots are nonzero. Preserve the rational span of v and w.
         d = gcd(v[j], w[j])
         a, b = w[j] // d, v[j] // d
-        return primitive([a*x-b*y for x, y in zip(v, w, strict=True)])
+        return _primitive([a*x-b*y for x, y in zip(v, w, strict=True)])
 
     def insert(basis, v):
         for j, w in basis.items():
@@ -28,27 +22,104 @@ def verify_span(order, matrix, weights, denominator):
         if not any(v):
             return
         j = next(i for i, x in enumerate(v) if x)
-        v = primitive(v)
+        v = _primitive(v)
         for i, w in basis.items():
             if w[j]:
                 basis[i] = clear(w, v, j)
         basis[j] = v
 
-    def branch(v, n):
-        top = [n*sum(a*v[j] for j, a in row) for row in matrix]
-        return primitive(top + [denominator*v[-1]])
+    basis = {}
+    for v in vectors:
+        insert(basis, v)
+    return list(basis.values())
 
-    rooted, branches = [[]], [[]]
-    for n in range(1, order+1):
-        basis = {0: [1]*(s+1)} if n == 1 else {}
+
+def _integer_rows(vectors, width, modulus=0):
+    """Generate exactly the same row module over Z or Z/modulus.
+
+    Euclidean quotient steps, including swapping rows, preserve the
+    generated module. Reduce trailing coordinates only in the quotient.
+    """
+    pivots = [None]*width
+    for row in vectors:
+        if modulus:
+            row = [x % modulus for x in row]
+        for j in range(width):
+            if not row[j]:
+                continue
+            v = pivots[j]
+            if v is None:
+                pivots[j] = row
+                break
+            # Clear the incoming pivot using unimodular Euclidean steps,
+            # retaining the actual pivot coordinate, not just its content.
+            while row[j]:
+                q = v[j] // row[j]
+                tail = [x-q*y for x,y in zip(v, row, strict=True)]
+                v, row = row, [x % modulus for x in tail] if modulus else tail
+            pivots[j] = v
+    return [v for v in pivots if v is not None]
+
+
+def _graded_bases(order, matrix, denominator, reduce_rows, normalize=lambda v:v):
+    """The common bilinear recurrence, over the chosen coefficient ring."""
+    def products(n):
+        if n == 1:
+            yield [1]*(len(matrix)+1)
         for a in range(1, n):
             for u in rooted[a]:
                 for w in branches[n-a]:
-                    insert(basis, [x*y for x, y in zip(u, w, strict=True)])
-        vectors = list(basis.values())
-        if not vectors or any(n*sum(c*x for c,x in zip(weights, v[:s], strict=True))
-                              != denominator*v[-1] for v in vectors):
+                    yield [x*y for x,y in zip(u, w, strict=True)]
+
+    def branch(v, n):
+        top = [n*sum(a*v[j] for j,a in row) for row in matrix]
+        return normalize(top + [denominator*v[-1]])
+
+    rooted, branches = [[]], [[]]
+    for n in range(1, order+1):
+        basis = reduce_rows(products(n))
+        yield n,basis
+        rooted.append(basis)
+        # The image of a generating set generates the image module.
+        branches.append([branch(v,n) for v in basis])
+
+
+def _defect(n, weights, denominator, v):
+    return n*sum(c*x for c,x in zip(weights, v[:-1], strict=True))-denominator*v[-1]
+
+
+def verify_span(order, matrix, weights, denominator):
+    """Check all grades over Q for integer-scaled DA and Db."""
+    ranks = []
+    for n, vectors in _graded_bases(order, matrix, denominator, _rational_rows, _primitive):
+        if not vectors or any(_defect(n,weights,denominator,v) for v in vectors):
             raise ValueError(f"rooted order condition failed at grade {n}")
-        rooted.append(vectors)
-        branches.append([branch(v, n) for v in vectors])
-    return [len(rows) for rows in rooted[1:]]
+        ranks.append(len(vectors))
+    return ranks
+
+
+def defect_ideals(order, matrix, weights, denominator):
+    """Integer gcds of all scaled normalized defects, one per exact grade."""
+    reduce_rows = lambda rows: _integer_rows(rows,len(matrix)+1)
+    return [gcd(*(_defect(n,weights,denominator,v) for v in basis))
+            for n,basis in _graded_bases(order,matrix,denominator,reduce_rows)]
+
+def defect_ideal_from_witness(order, matrix, weights, denominator, witness_numerator):
+    """Grade-order gcd away from denominator primes, if witness is nonzero.
+
+    witness_numerator must be the scaled normalized defect of one tree
+    or an integer combination of such defects. It bounds the true gcd.
+    """
+    if order < 1 or not witness_numerator or denominator < 1:
+        raise ValueError("require a positive grade and denominator and a nonzero witness numerator")
+    modulus = abs(witness_numerator)
+    while (common := gcd(modulus, denominator)) > 1:
+        modulus //= common
+    if modulus == 1:
+        return 1
+    reduce_rows = lambda rows: _integer_rows(rows,len(matrix)+1,modulus)
+    normalize = lambda v: [x % modulus for x in v]
+    for n,basis in _graded_bases(order,matrix,denominator,reduce_rows,normalize):
+        if n == order:
+            return gcd(modulus,*(_defect(n,weights,denominator,v) for v in basis))
+    raise AssertionError("missing grade")

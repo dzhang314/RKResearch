@@ -19,7 +19,11 @@ parser.add_argument("--witness", type=Path, help="JSON list of [tree, normalized
 parser.add_argument("--localized-at", type=int, metavar="D",
                     help="allow exactly the specified common denominator of a literal")
 parser.add_argument("--span", action="store_true", help="prove all order conditions by exact augmented spans instead of enumeration")
+parser.add_argument("--complete-defect", action="store_true",
+                    help="compute the exact next-grade defect ideal if the witness list is inconclusive")
 args=parser.parse_args()
+if args.complete_defect and args.literal is None:
+    parser.error("--complete-defect requires --literal")
 if args.span and (args.all or not __debug__):
     parser.error("--span requires assertions enabled and cannot be combined with --all")
 if args.localized_at is not None and (args.literal is None or args.localized_at <= 0):
@@ -158,15 +162,26 @@ def tuple_tree(t):
 
 witness = args.witness or Path(__file__).with_name(f"witness-{p}{suffix}.json")
 raw_witnesses = json.loads(witness.read_text())
-running = 0
+running = scaled_gcd = 0
 for raw_tree, raw_value in raw_witnesses:
     t = tuple_tree(raw_tree)
     assert size(t) == p+1
-    val = Fraction(defect_numerator(t), D**(p+1))
+    delta = defect_numerator(t)
+    scaled_gcd = gcd(scaled_gcd, delta)
+    val = Fraction(delta, D**(p+1))
     assert val == Fraction(raw_value)
     assert args.rational_grid or paid_remainder(val.denominator) == 1
     running = gcd(running, paid_remainder(val.numerator))
-if args.rational_grid:
+if args.complete_defect and running != 1:
+    from augmented_span import defect_ideal_from_witness, defect_ideals
+    if scaled_gcd:
+        ideal = defect_ideal_from_witness(p+1, scaled_A, scaled_b, D, scaled_gcd)
+    else:
+        ideal = defect_ideals(p+1, scaled_A, scaled_b, D)[-1]
+    running = paid_remainder(ideal)
+    assert running == 1, f"next-grade ideal ({running}) is not the unit ideal"
+    print(f"all next-grade defects generate localized ideal ({running})")
+elif args.rational_grid:
     assert running != 0
     print(f"{len(raw_witnesses)} next-order witnesses over Q")
 else:

@@ -57,3 +57,43 @@ verification without tree enumeration. Both modes independently
 pass for the 38-stage order-15 tableau; the span replay also checks
 all the order conditions of the [order-16 tableaux](FACTORIAL-ORDER-16.md).
 The Python span verifier is not a Lean proof.
+
+## Which coefficient rings preserve an order condition?
+
+Keep the **integer span** of each grade instead of its rational span.
+The same bilinear recurrence applies over \(\mathbb Z\). Use
+Euclidean row operations without dividing by the content of a row:
+such a division can erase an obstruction in positive characteristic.
+
+For fixed \(A,\mathbf b\), take the gcd of the values of
+\(n(D\mathbf b)^{\mathsf T}\!\mathbf v-D\alpha\) on the integer
+generators at grade \(n\). In any nonzero commutative ring inverting
+\(D\), every order condition at that grade holds if and only if
+this gcd is zero in the ring. There is no field or reducedness
+assumption. Taking the gcd across grades gives the analogous
+criterion for order at least \(p\).
+
+If one checked tree gives a nonzero scaled defect, the unknown gcd
+divides it. Strip primes dividing \(D\) from that defect to obtain
+a modulus \(m\). Run the recurrence modulo \(m\), and take the gcd
+of \(m\) and the final generator values. This computes the same
+ideal after inverting \(D\), without factoring the witness.
+The argument also works starting from the gcd of several checked
+defects. Use `--complete-defect` on a literal to fall back to
+this test if ordinary witnesses do not prove exact order.
+If all supplied defects vanish, the fallback uses integer spans.
+
+The [checker regression](check_integral_span.py) compares both
+versions with exhaustive enumeration. One fixture has zero tall
+and bushy defects at grade four but a unit ideal after inverting 6.
+Another has grade-three ideal \((25)\) after inverting 6: order
+three holds modulo 5 and 25, but not modulo 125.
+
+The integer spans also retain the information necessary for a
+fixed-\(A\) existence question. If \(D\) clears \(A\) and
+\(\mathbf b\) is unknown, impose \(n\mathbf v^{\mathsf T}\mathbf b
+=\alpha\) for each integer generator at each relevant grade.
+Smith reduction of the resulting integer system uses only
+invertible row and column operations over every target ring.
+Its diagonal equations test divisibility in the target ring,
+where a rank test over a field would lose that information.

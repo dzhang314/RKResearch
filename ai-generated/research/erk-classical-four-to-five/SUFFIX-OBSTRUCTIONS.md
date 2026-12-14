@@ -655,3 +655,64 @@ For an assigned new defect \(Y_i\ne g_i\), the new stage weight is \(d_i/(Y_i-g_
 This system is invertible, and both \(s_i\) are affine in \(t\) with nonzero linear coefficient. Set \(Y_i=G_U(c_i)+s_i/d_i\). By (F4), the reciprocal of \(d_i\) is a nonconstant affine function of \(t\). Hence \(Y_i-g_i\) is genuinely quadratic, excluding at most two rational clocks for each recycled stage. Choose \(t\) away from those collisions and the six old clocks. All three new weights are nonzero and their clocks are distinct. The signed-moment criterion then supplies the three physical rows with only the final new row tapping the earlier two.
 
 In this class a fresh clock is necessary when using three added rows: the recycled-only obstruction already rules out all three clocks old. The construction adds exactly one fresh clock and makes no assumption about factorization in an arbitrary continuation.
+
+### The blind first moment: one or two fresh clocks
+
+Keep the six distinct rational clocks, full alias-free \(E_3\), independent \(\mathbf g,C\mathbf g\), and the old quadrature exact through degree five. Suppose now that \(R_1=0\). If \(R_2=0\) also, the old data already satisfy all the signed moment equations: split the weights at two distinct old clocks with nonzero weights between the old stages and new stages with their same clock and defect. The signed-moment construction then uses two appended rows: a zero-weight placeholder has zero final-row coefficient in (M3) and can be omitted. In what follows \(R_2\ne0\).
+
+Let \(N(X)=X N_5(X)\) be the old nodal polynomial, with \(N_5\) on the nonzero old clocks. Equation (F1) becomes \(N'(c_i)b_{H,i}g_i=\lambda c_i\). Here \(\lambda\ne0\), since otherwise \(R_2=0\). All five nonzero-clock weights are therefore nonzero. On these five nodes, \(\mathbf g\) is orthogonal to the four-dimensional cubic space under the old diagonal weights, and has squared pairing zero. Its orthogonal complement is one-dimensional, so this cubic space is also \(\mathbf g^\perp\). Hence the restriction of \(\mathbf g\) is itself a cubic polynomial \(p\). The full interpolant is
+\[
+ G_6=p+\mu N_5,\qquad \gamma\coloneqq [X^3]p,\qquad \mu\gamma\ne0.
+ \tag{B1}
+\]
+Indeed, \(\mu=0\) contradicts alias-freeness, while \(\gamma=0\) would make \(C\mathbf g\) the evaluation of \(Xp\) of degree at most three.
+
+**Exactly one fresh clock value.** With a fresh clock \(t\), put \(N_t=(X-t)N\). Degree-five quadrature and the first defect moments force the same forms as (F3): a quadrature correction \(\tau/N_t'\) and a first moment numerator \(P_t\) of degree at most two. At each untouched old clock,
+\(P_t(c_i)-(c_i-t)\lambda c_i=\tau g_i\).
+If \(\tau=0\), four or more untouched clocks force the first moments to remain unchanged. The fresh group then has zero total weight and first defect moment; with one or two new stages its squared moment is also zero. With three at that clock its squared moment must vanish by the zeroth square equation. At old clocks, adding one stage while holding the total and first moments fixed cannot change the squared moment; two recycled stages at the same clock change at most one squared moment, which the zeroth equation again forces to be unchanged. Thus \(\tau=0\) cannot work. If \(\tau\ne0\), the untouched defects must fit a quadratic. Five untouched clocks cannot do so by (B1), so exactly one stage is fresh and the other two recycle distinct old clocks \(a,b\).
+
+Four untouched values fit a quadratic exactly when \(a,b\ne0\) and
+\[
+                             ab=-\gamma/\mu.
+ \tag{B2}
+\]
+If the origin is omitted, the four values lie on \(p\) with cubic coefficient \(\gamma\ne0\). Otherwise write \(Q_3\) for the nodal polynomial of the three nonzero untouched clocks. Their interpolant together with the origin is \(G_U=p+\mu abQ_3\); its cubic coefficient is \(\gamma+\mu ab\). In the quadratic case its extrapolation differs from the old defect at both omitted clocks: \(G_6-G_U=\mu(X-a-b)XQ_3\).
+
+For such a pair, choose any \(\tau\ne0\) and set \(P_t=(X-t)\lambda X+\tau G_U\). The fresh defect is \(G_U(t)\), and at each recycled clock \(c_i\) the first-moment mismatch is \(d_i=\tau(G_U(c_i)-g_i)/N_t'(c_i)\ne0\). The baseline square correction \(\tau G_U^2/N_t'\) contributes zero to both square moments by degree. Choose \(s_a+s_b=0,\ as_a+bs_b=-R_2\), and set the new recycled defects to \(G_U(c_i)+s_i/d_i\). Both \(s_i\) are nonzero. Each collision with \(g_i\) excludes at most one fresh clock \(t\), because \(1/d_i\) is nonconstant affine in \(t\). All three new weights are nonzero away from these exclusions and the old clocks. Thus (B2) is necessary and sufficient for the one-fresh-clock construction, with necessity following from actual moment equations even if several added stages share the fresh clock.
+
+**Two fresh clocks when there is no such pair.** Choose a nonzero recycled clock \(a\) with \(a^2\ne-\gamma/\mu\), and write \(Q_U=N/(X-a)\) for the five untouched nodes. Set
+\[
+ \begin{split}
+ \alpha&\coloneqq-\mu a,\qquad \zeta\coloneqq-\gamma/(\mu a),\qquad
+ G_U\coloneqq p-\mu a\,Q_U/X,\\
+ K&\coloneqq (X-\zeta)G_U-\alpha Q_U
+             =(X-\zeta)p-\gamma Q_U/X .
+ \end{split}
+ \tag{B3}
+\]
+The last expression has degree at most three. The reciprocal involution \(a\mapsto\zeta\) exchanges old clocks exactly when (B2) holds. Our choice therefore makes \(\zeta\) distinct from every old node. Put \(f=K/(X-\zeta)\); it equals the actual defect at all five untouched nodes.
+
+For distinct rational fresh clocks \(x,y\) avoiding the old nodes and \(\zeta\), let \(Q=Q_U(X)(X-x)(X-y)\) and \(N_8=(X-a)Q\). Add \(T(s)/N_8'(s)\) to the old quadrature weights, using old weight zero at a fresh node, and prescribe first moments \(P(s)/N_8'(s)\), with
+\[
+ T(X)\coloneqq\tau(X-\zeta),\qquad
+ P(X)\coloneqq (X-x)(X-y)\lambda X+\tau K(X).
+\]
+The degrees pay the zeroth through fifth clock moments and the zeroth through third first-defect moments. At untouched and fresh clocks use the defect \(f(s)\). At \(a\) the first-moment mismatch is
+\[
+ d=-\frac{\tau k}{(a-x)(a-y)},\qquad k\coloneqq\gamma/a\ne0,
+\]
+since \(K(a)-(a-\zeta)g_a=-kQ_U(a)\).
+
+The baseline square correction is \(\tau K(s)^2/((s-\zeta)N_8'(s))\). Its zeroth and first moments are \(-\tau\zeta^j K(\zeta)^2/N_8(\zeta)\) for \(j=0,1\): polynomial division leaves degree at most six plus the simple pole, and the Lagrange sum of that pole is \(-1/N_8(\zeta)\). Set
+\[
+ \tau\coloneqq\frac{R_2(\zeta-x)(\zeta-y)}{\alpha^2 Q_U(\zeta)},\qquad
+ Y_a\coloneqq f(a)-\frac{R_2}{(a-\zeta)d}.
+\]
+Because \(K(\zeta)=-\alpha Q_U(\zeta)\), the baseline makes the first square moment equal to \(a\) times the zeroth; the change \(d(Y_a-f(a))\) at \(a\) then zeros both. A collision \(Y_a=g_a\) occurs only on
+\[
+ k^2 Q_U(a)(\zeta-x)(\zeta-y)
+       -\alpha^2 Q_U(\zeta)(a-x)(a-y)=0 .
+\]
+This polynomial is not identically zero, as is seen by setting \(x=\zeta\) formally. Avoid it. Both fresh weights \(T(s)/N_8'(s)\) and the recycled weight \(d/(Y_a-g_a)\) are nonzero. The signed-moment criterion now completes the three physical rows.
+
+With \(R_2\ne0\), all-old clocks cannot work: the first moments are already the required affine barycentric data, and with at most three added rows at most one old clock can change its square moment (it needs two added stages). The zeroth square equation precludes that single change. Thus among continuations with at most three new stages the minimum number of distinct fresh clocks is **one if (B2) holds and two otherwise**. The necessity uses only actual moments, not a hypothesis on the unknown rows. With only two appended rows the only remaining case would be two distinct fresh clocks and no recycled row. At all six old nodes the first moment equations would give \(P(X)-(X-x)(X-y)\lambda X=T(X)\mathbf g\) at the level of stage values. The left side is cubic and the right is a combination of \(\mathbf g,C\mathbf g\), so independence forces \(T=0\). Then the fresh weights vanish and the old squared moment \(R_2\) remains. Thus the blind case has minimum total count nine.

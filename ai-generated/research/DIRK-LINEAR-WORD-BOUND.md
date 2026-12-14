@@ -541,6 +541,85 @@ sites: a correction from the earlier site to the later one must pass
 through an intermediate row. Thus for consecutive sites \(i,i+1\),
 the single coupling is \((c_{i+1}-c_i)a_{i+1,i}\), which must vanish.
 
+### Full rooted order: the saturated two-dimensional kernel
+
+Now assume an actual 20-stage tableau of full rooted order 14, with
+\(t<u=20\) and \(\kappa=2\). The conclusion is sharper:
+\[
+ t=19,\qquad (e_7,e_8,e_9,e_{10},e_{11})=(15,17,18,19,20).
+\]
+Here \(E_j\) is the span of rooted stage profiles through grade \(j\),
+\(F_j\) is its pure defect space, and \(e_j,f_j\) are their dimensions.
+A superscript \(P\) means restriction to the first \(t\) stages.
+We use the [terminal normalization and terminal coordinate mark](dirk14-width-twenty-terminal-one-cubic-normalization/README.md)
+and the [ordinary rank bounds](dirk14-width-twenty-original-terminal-rank-ingress/README.md).
+The prefix count just proved applies to rooted profiles: \(LE_j^P\)
+lies in \(F_{j+2}^P\), and the reverse \(R_4\) kills \(E_8^P\) at
+\(8+4+2=14\). In particular \(\dim E_8^P\le t-3\).
+Any \(E_6\) vector supported after \(t\) is pure: test its degree-six
+scalar profile against \((1-x)\mathcal P_6\) at \(6+6+1+1=14\).
+So \(\mathbf e_{20}\notin E_6\), because \(b_{20}\ne0\).
+
+If \(t=18\), all three kernel losses in the even count equal two.
+Equality in each step gives \(\dim E_6^P=11\) with a zero prefix
+quadratic defect, or 12 otherwise. The respective full ranks
+\(e_6\ge12\) and \(e_6\ge13\) require a nonzero suffix vector in \(E_6\).
+When \(e_7=15\), the terminal mark \(\mathbf e_{20}\in E_7\) then gives
+\(\mathbf e_{19}\in E_7\) as well. Both weights are nonzero: if \(b_{19}=0\),
+the normalized first adjoint condition gives \(a_{20,19}=0\) and row
+19 can be deleted, contrary to the width-19 lower bound. Thus the
+order-\(14\) pairing at grades \(6+7\) kills both suffix coordinates
+of a pure grade-six vector, a contradiction. When \(e_7=14\) and the
+prefix quadratic defect is nonzero, \(e_6=13\) is the
+[already excluded rank pair](dirk14-width-twenty-original-ranks-thirteen-fifteen-nineteen-exclusion/README.md#3-what-remains-of-the-width-twenty-rank-problem).
+If that defect vanishes, use the anchored odd steps
+\((j,d)=(1,3),(3,5),(5,6)\). They give
+\(\dim E_7^P\ge19-1-2-2=14\), also impossible with the suffix vector.
+Here the initial kernel loss is one: \(L\mathbf1=0\), and at the
+first nonzero clock \(c_i\), the row-sum and quadratic conditions
+give \((L\mathbf c)_i=-c_i^3/4\).
+Smaller \(t\) already fails \(t+3\kappa\ge24\).
+
+For \(t=19\), projection is injective on \(E_6\), so the prefix and
+full quadratic defects vanish together. The last even step and
+\(\dim E_8^P\le16\) force equality: \(e_6=12\) when the quadratic
+defect vanishes, and \(e_6=13\) otherwise. In the former case the odd
+steps give \(\dim E_5^P\ge9\), so \(\dim F_7^P\ge\dim LE_5^P\ge7\),
+incompatible with \(e_7=14\). The latter case again uses the excluded
+rank pair. Hence \(e_7=15\). The terminal mark yields \(e_8=17\), and
+three strict later gains give the displayed ranks.
+
+The saturation also determines an actual scalar profile. If the
+quadratic defect is nonzero, ordinary clock separation gives
+\(f_8\le17-6=11\), while \(LE_6^P\) has dimension 11. The six
+degree-five clock directions in \(E_8^P\) therefore meet \(F_8^P\).
+That intersection is exactly one-dimensional: the weighted tests
+through degree four put its profile in the unique line of polynomials
+orthogonal to \(\mathcal P_4\) for \((1-x)\,dx\).
+Write \(L_j\) for the shifted Legendre polynomial normalized at 1.
+The profile on that line with value 1 at the terminal clock is
+\[
+ Q_5(x)=\frac1{36}\sum_{j=0}^5(2j+1)L_j(x).
+\]
+The numerator reproduces evaluation at 1 on degree-five polynomials;
+applying it to \((1-x)q(x)\), \(\deg q\le4\), proves the stated
+orthogonality. Its ordinary integral is \(1/36\).
+If the quadratic defect vanishes, the anchored dimension bound is
+\(f_8\le17-7=10\), exactly the rank of \(LE_6^P\). The seven clock
+directions instead give one profile of degree at most six, vanishing
+at 0 and orthogonal to \(\mathcal P_4\) for the same weight. It is
+\(xL_6'(x)/42\): integrate by parts against \(x(1-x)q(x)\).
+Its ordinary integral is \(1/42\).
+
+In either case the lifted pure defect differs from the full clock
+evaluation only at stage 20. It is obtained by subtracting
+\(\mathbf e_{20}/(36b_{20})\), respectively
+\(\mathbf e_{20}/(42b_{20})\), because the ordinary output kills pure
+defects and integrates the corresponding polynomial exactly.
+Thus, for example, a clean grade-eight prefix row in the nonzero
+quadratic-defect case must lie at a root of \(Q_5\), not at clock zero.
+These restrictions do not settle the width-20 problem.
+
 ## Which ODEs detect the conditions?
 
 For nonnegative integers $a_0,\ldots,a_k$, use the chain

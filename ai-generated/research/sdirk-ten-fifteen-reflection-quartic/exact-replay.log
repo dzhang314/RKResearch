@@ -1,0 +1,6 @@
+PASS: exact star and arithmetic opening numerators.
+prime  269, star      : all guards, alternate defects and fifth-clock resultant passed.
+prime  269, arithmetic: all guards, alternate defects and fifth-clock resultant passed.
+prime  313, star      : all guards, alternate defects and fifth-clock resultant passed.
+prime  313, arithmetic: all guards, alternate defects and fifth-clock resultant passed.
+PASS: neither opening can reach a fifth stage in the odd-coefficient chart.

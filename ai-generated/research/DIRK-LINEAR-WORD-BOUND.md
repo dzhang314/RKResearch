@@ -8,8 +8,8 @@ surplus for full rooted order.
 
 ## Count the same residual layers from both ends
 
-At order 256, linear word conditions alone force **1085 DIRK stages**
-and **1175 ERK stages**. Ordinary rooted order raises the explicit bound to **1176**. The
+At order 256, linear word conditions alone force **1145 DIRK stages**
+and **1232 ERK stages**. Ordinary rooted order raises the explicit bound to **1233**. The
 change is to stop near the middle and use the same matrix estimate on
 both sides. There is no need to turn the backward rows into a tableau
 or divide by individual weights.
@@ -19,8 +19,8 @@ the following sequence of first eligible grades:
 \[
 \begin{array}{c|ccc}
  &d_1&d_2&d_k\ (k\ge3)\\ \hline
- \mathrm{DIRK}&3&14&3k^2+k\\
- \mathrm{ERK}&2&6&3k^2-k .
+ \mathrm{DIRK}&3&12&3k^2-k+2\\
+ \mathrm{ERK}&2&6&3k^2-3k+2 .
 \end{array}
 \]
 Over **any nonzero commutative unital ring**, the denominator-cleared
@@ -119,8 +119,8 @@ are the usual residual calculations, carried one coefficient further.
 Every vector of \(W\) has first entry zero, and
 \(\dim W\le\dim V-\dim U\).
 The [sharper triangular rank lemma](ANCHORED-CHRONOLOGICAL-RANK.md)
-applies with width \(d\), giving the degrees \(3k^2+k\) for DIRK
-and \(3k^2-k\) for ERK. This use of the extra coefficient is not
+applies with width \(d\), giving the degrees \(3k^2-k+2\) for DIRK
+and \(3k^2-3k+2\) for ERK. This use of the extra coefficient is not
 part of the earlier Lean certificate.
 
 For the retained smaller thresholds use the first \(d+1\)
@@ -209,13 +209,17 @@ condition for ERK and quadrature for DIRK.
 | 14 | 17 | 22 | 23 |
 | 15 | 19 | 25 | 26 |
 | 16 | 20 | 27 | 28 |
-| 17 | 22 | 28 | 39 | 57 | 58 |
-| 30 | 44 | 62 | 63 |
-| 70 | 155 | 185 | 186 |
-| 256 | 1085 | 1175 | 1176 |
+| 17 | 22 | 30 | 31 |
+| 18 | 23 | 32 | 33 |
+| 19 | 25 | 35 | 36 |
+| 20 | 26 | 37 | 38 |
+| 28 | 43 | 57 | 58 |
+| 30 | 48 | 62 | 63 |
+| 70 | 167 | 193 | 194 |
+| 256 | 1145 | 1232 | 1233 |
 
-At \(p=256\), the DIRK layers total 956 and the ERK layers total
-1046. The central count is 129 in both cases.
+At \(p=256\), the DIRK layers total 1016 and the ERK layers
+total 1103. The central count is 129 in both cases.
 
 The leading coefficient improves from \(\sqrt2/6\) to
 \(2/(3\sqrt6)\). In either class, \(2d_k=6k^2+O(k)\), so the
@@ -230,47 +234,38 @@ coefficient. The earlier explicit finite coefficient also remains valid.
 
 ### The all-order coefficient
 
-Let \(L(p)\) denote
-the word bound above, using the elementary entries at orders one
-through three. Then over all positive integer orders,
+The displayed word bound \(L(p)\) satisfies
 \[
- \min_p\frac{L_{\rm DIRK}(p)}{p^{3/2}}
-   =\frac{114}{58^{3/2}},\qquad
- \inf_p\frac{L_{\rm ERK}(p)}{p^{3/2}}
-   =\frac{2}{3\sqrt6}.
+ L(p)>\frac{2}{3\sqrt6}p^{3/2}
 \]
-Thus a uniform coefficient is approximately \(0.258085\) for DIRK
-and \(0.272166\) for ERK. The first ratio is minimized only at order 58; the second is never attained
-and is unchanged by the rooted-order bonus. These are constants of the
-bound, not claims of stage attainability.
+at every positive order, in both classes. The normalized bound tends
+to this coefficient, so the constant is optimal for the count, not
+necessarily for the actual minimum number of stages.
 
-Indeed each odd-order count from order five on is at least the average
-of its even neighbors: the ceiling contributes an extra half, enough
-to pay for the onset of at most one layer. On even orders the count
-is affine from each onset to two orders before the next. By convexity
-of \(p^{3/2}\), it suffices to compare these endpoints and the initial
-orders.
+It suffices to check the even orders where a layer first contributes
+and the even orders just before these. Between these endpoints the
+count is affine and \(p^{3/2}\) is convex. At each intervening odd order
+the ceiling pays for any new layer at the next even order, so the
+count is at least the average of the two even values.
 
-Take \((\sigma,A)=(1,3)\) for DIRK and \((-1,9)\) for ERK. For
-\(k\ge3\), the onset and its even predecessor are, for \(\delta=0,1\),
+Write \(a=1\) for DIRK and \(a=3\) for ERK. For \(k\ge3\) (also
+\(k=2\) for DIRK), the two even endpoints, for \(\delta=0,1\), are
 \[
- P=6k^2+2\sigma k-2\delta,\qquad
- L(P)=4k^3+\sigma k^2-2\delta k+A.
+ P=6k^2-2ak+4-2\delta,\qquad
+ L(P)=4k^3-ak^2-2\delta k+a+4.
 \]
-The sign of the derivative of \(L(P)/P^{3/2}\) in \(k\) is that of
+With \(z=(ak-2+\delta)/(3k^2)\), we have \(0\le z\le a/(3k)<1\).
+The inequality \(\sqrt{1-z}\le1-z/2\) gives
 \[
- 2P L'-3P'L=2(6k+\sigma)(\sigma k^2-3A)-4\delta(\sigma k-2).
+ \frac{2}{3\sqrt6}P^{3/2}
+ =4k^3(1-z)^{3/2}\le4k^3(1-3z/2+z^2/2).
 \]
-This is positive for DIRK from \(k=4\) and negative for ERK from
-\(k=3\); both ratios tend to \(2/(3\sqrt6)\). Apart from orders
-one through three, the remaining finite comparisons of \(L^2/P^3\)
-use just these \((P,L)\) pairs:
-\[
-\begin{array}{c|l}
- \mathrm{DIRK}&(4,3),(6,5),(26,35),(28,39),(58,114),(60,120),(102,267),(104,275)\\
- \mathrm{ERK}&(4,4),(10,13),(12,17).
-\end{array}
-\]
+Subtracting shows the gap is at least
+\(ak^2-(4+2a^2/9)k+a+4\), which is positive
+(\((k-19/9)^2+44/81\) for DIRK, \(3(k-1)^2+4\) for ERK).
+The remaining even endpoints are \((p,L)=(4,3),(6,5)\) for
+DIRK and \((4,4),(10,13),(12,17)\) for ERK. Orders one through
+three follow directly from their elementary stage bounds.
 
 ## Earlier one-sided bound, verified in Lean
 
@@ -1858,3 +1853,14 @@ now force \(r_8=15,r_6=12,\nu_6=3\). The plateau inequality
 then gives \(\nu_3\le2\) since \(r_8-r_6+\nu_6=6\). This is a written
 restriction on the normalized real terminal-one \(C(2)\) chart,
 not an unrestricted width-20 exclusion.
+
+### The remaining nullity-three profile
+
+The [localized reverse cubic proof](DIRK14-TERMINAL-ONE-NULLITY.md)
+excludes the remaining tuple. The earlier support cut places an
+annihilator strictly before a grade-four onset; the same supported
+polynomial pairing pays for at least five reverse directions after
+that onset without a suffix quadrature assumption. The resulting
+forward equality makes the early annihilator stay on a single clock.
+This closes \(\kappa=3\) in the real terminal-one \(C(2)\) chart,
+not the unrestricted DIRK14 stage gap.

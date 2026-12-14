@@ -15,7 +15,7 @@ and suppose every vector in \(W\) has zero first entry.
 Use \(\epsilon=0\) for arbitrary lower triangular \(B\), or \(\epsilon=1\)
 if strictly lower triangular. Then for \(k\ge1\),
 \[
- N\ \ge\ 3k^2+(1-2\epsilon)k \quad\Longrightarrow\quad g\ge k .
+ N\ \ge\ 3k^2-(1+2\epsilon)k+2 \quad\Longrightarrow\quad g\ge k .
 \]
 No restriction on the diagonal of a weak \(B\) or on the characteristic
 is needed. Only \(N Bh_{N-1}-Xh_{N-1}\in W\) is used at the last index.
@@ -92,8 +92,7 @@ Thus after \(i>0\) blocks,
  \rho(a)={\rm rank}\,T[P_{a-\epsilon},Q_a]\le r,\qquad
  \phi(a)=a+\rho(a).
 \]
-Here \(\epsilon\le a\le N\). Moving a cut one step adds a row and removes a column, so
-\(0\le\phi(a+1)-\phi(a)\le2\), and \(\phi(N)=N\).
+Here \(\epsilon\le a\le N\) and \(\phi(N)=N\).
 For a block \([a,b)\) with \(a\ge\epsilon\), set \(c=b+\epsilon\)
 and \(m={\rm rank}\,T[P_{a-\epsilon},Q_c]\).
 The allowed row and column spaces projected to the block lose at most
@@ -111,36 +110,35 @@ Now \(\alpha\) is the kernel dimension for projection of
 \({\rm im}\,T[P_b,Q_c]\) onto \(P_{a-\epsilon}\). Augment its domain
 by \(H|_{P_b}\). By (A) at \(c\) this larger domain has dimension
 at most \(r\), and by (B) its projection has dimension at least \(t_i\).
-Thus \(\alpha\le r-t_i\). Since
-\(\beta-\alpha=\rho(a)-\rho(c)\), either of
-\[
- b-a\ge2r+1,\qquad
- \phi(c)-\phi(a)\ge2(r-t_i)+1+\epsilon                    \tag{C}
-\]
-ensures \(b-a>\alpha+\beta\). Hence the two projected dimensions sum
-to more than the block length. Choose projections with nonzero dot
-product and lift to allowed rows and columns. Their supports overlap
-only on the block.
+Thus \(\alpha\le r-t_i\). Whenever \(b-a>\alpha+\beta\), the two projected dimensions sum to
+more than the block length, so their pairing is nonzero. Lift a pair
+with nonzero dot product to the allowed rows and columns. Their
+supports overlap only on the block.
 
 **Fit the blocks.** Take first width \(r+1\). Its allowed column
 is unconstrained, and the row space loses at most \(r\) dimensions
 on the block. The first gap and transition cost at most \(2r+1+\epsilon\)
 in \(\phi\).
 
-For each \(1\le i\le 2k-2\) choose the earliest \(c\) satisfying
-the second condition in (C). The jump in \(\phi\) costs at most
-\(2(r-t_i)+2+\epsilon\), since \(\phi\) increases by at most two
-at a step. A block cannot have zero width: for \(r>t_i\) the gap
-alone is too short, and for \(r=t_i\) applying the projection
-inequality with \(b=a\) gives \(\rho(a+\epsilon)\le\rho(a)\),
-so the gap alone still fails (C).
+For each intermediate block, freeze the rows of the old cut as its
+columns move. With \(a\) fixed and \(a\le c\le N\), set
+\begin{equation}
+ \chi(c)\coloneqq c+\operatorname{rank}T[P_{a-\epsilon},Q_c].
+\end{equation}
+Then \(\chi(a)=\phi(a)\), \(\chi(N)=N\), and each step in \(c\)
+raises \(\chi\) by zero or one, since one column is removed.
+Put \(u=r-t_i\ge0\). The budget below lets us hit
+\(\chi(c)=\phi(a)+u+1+\epsilon\) exactly. For \(b=c-\epsilon\)
+this gives \(b-a=u+1+\beta>\alpha+\beta\), since \(\alpha\le u\).
+Thus the block is nonempty and pays for a pair. Its cost in \(\phi\)
+is at most \(2u+1+\epsilon\), because \(\phi(c)=\chi(c)+\alpha\).
 
 In the weak case reserve one unit for a final block. The total
 budget is
 \[
  2r+1+\epsilon+
-  \sum_{i=1}^{2k-2}\bigl(2(r-t_i)+2+\epsilon\bigr)+1-\epsilon
-   =3k^2+(1-2\epsilon)k.
+  \sum_{i=1}^{2k-2}\bigl(2(r-t_i)+1+\epsilon\bigr)+1-\epsilon
+   =3k^2-(1+2\epsilon)k+2.
 \]
 Since \(\phi(N)=N\) covers the budget, every required cut exists.
 In the weak case \(N-\phi(a_{2k-1})\ge1\) pays for the final

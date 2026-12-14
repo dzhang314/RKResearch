@@ -48,3 +48,9 @@ There are two different concrete six-stage applications, both giving **at least 
 * For **every** [six-stage completion of the classical RK4 prefix](README.md), its relation \(\mathbf e-\mathbf d/2+P(\mathbf c)/2=0\), with \(P(X)=X(X-\tfrac12)(X-1)\), has model \(R(X)\). Over a field \(E_3\) has rank exactly five: the published relations express it using the four pure powers through degree three and the single defect supported on the two unequal traces at clock \(1/2\). Thus the head-span test alone does not force a row, whereas (1) still proves the same sequential lower bound. No minimizer preserving either exact six-stage prefix at order six is claimed.
 
 The [short rational replay](verify-minimal-prefix-beta.py) checks the new HNW determinant and null identity, and checks the Beta sign and rank-incomplete classical example without a floating approximation.
+
+The [matrix lemmas in Lean](../../lean/RKCert/ReviewedNative/CausalSuffix.lean)
+prove the exact suffix read and the stage floor from a nonzero read
+over any semiring. They passed strict compilation and independent
+kernel replay on Lean 4.34.1 and 4.36.0. The tree-model and literal
+tableau applications above remain written and exactly replayed.

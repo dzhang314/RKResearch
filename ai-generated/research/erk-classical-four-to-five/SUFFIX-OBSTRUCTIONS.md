@@ -779,3 +779,45 @@ This zeros both sums: at \(a\), where \(\Phi(a)=0\), the change in the squared m
 In all three charts choose rational \(t\) away from the old clocks, \(\zeta\), and the finitely many collision roots. The fresh weight \(\Phi(t)/N(t)\) and the two recycled weights \(d_l/(Y_l-g_l)\) are nonzero at three distinct clocks. The signed-moment criterion then completes the three physical rows.
 
 Together with the precision-five cases, this proves the nine-stage upper bound for **every six-distinct rational head with full alias-free \(E_3\) and independent \(\mathbf g,C\mathbf g\)**. It does not cover the five-distinct case without the old degree-five quadrature assumption, and does not exclude eight-stage continuations.
+
+### Five distinct clocks without old precision-five quadrature
+
+Let \(H,\mathbf b_H\) be a rational explicit six-stage order-five head with five distinct clocks, full alias-free \(E_3\), and independent \(\mathbf g,C\mathbf g\). Suppose \(R_0=\mathbf b_H^{\mathsf T}\mathbf c^{\odot5}-1/6\ne0\). Then there is a rational continuation of order at least six using **one fresh clock and two recycled clocks**. The proof is the same whether the repeated clock is the origin or not.
+
+Let \(a\) be the repeated clock, with distinct old defects \(g_a^-,g_a^+\). At each old clock \(s\), write \(w_s,m_s\) for the old total weight and the weighted first defect moment. If \(N_5\) is the old nodal polynomial, the first three vanishing moments give
+\[
+                 m_sN_5'(s)=\lambda+R_1s ,
+ \qquad R_1=\mathbf b_H^{\mathsf T}C^3\mathbf g.
+\]
+This follows by interpolation on the five distinct clocks.
+
+**Select the two recycled singletons.** Put \(r=R_1/R_0\) and consider the four points \((c_i,g_i-r c_i^2)\) at the singleton clocks. They are not all collinear. Otherwise a quadratic \(G\) would agree with \(\mathbf g\) on all four singletons, so \((C-aI)\mathbf g=(C-aI)G(\mathbf c)\) would be both a zero-model defect and a pure clock polynomial of degree at most three, contradicting alias-freeness and independence. A noncollinear set of four points has a line through exactly two of them: if three are collinear, join the fourth to one of those three; if not, use any pair. Leave those two clocks untouched. Use their line plus \(rX^2\) as the quadratic \(G(X)\), and recycle the two remaining singleton clocks \(c_i,c_j\). Thus \(G(c_l)\ne g_l\) at both recycled clocks.
+
+**Pay quadrature and first moments.** For a fresh rational clock \(t\), put \(N_t=(X-t)N_5\). Prescribe aggregate weights and first defect moments on the six distinct clocks by
+\[
+ W_s\coloneqq w_s-\frac{R_0}{N_t'(s)},\qquad
+ M_s\coloneqq \frac{P_t(s)}{N_t'(s)},\qquad
+ P_t(X)\coloneqq (X-t)(\lambda+R_1X)-R_0G(X),
+\]
+using \(w_t=0\). The correction weights preserve degrees zero through four and correct degree five. The leading quadratic terms cancel in \(P_t\), so the first defect moments vanish through degree three. At each untouched singleton \(M_s=W_sg_s\). At the old repeated clock, the two distinct defects let us split \(W_a\) to realize \(M_a\), without adding a row. The fresh stage has weight \(-R_0/N_5(t)\ne0\) and defect \(G(t)\).
+
+For each recycled singleton let
+\[
+ d_l\coloneqq M_{c_l}-W_{c_l}g_l
+       =-\frac{R_0(G(c_l)-g_l)}{N_t'(c_l)}\ne0.
+\]
+Given an assigned new defect \(Y_l\ne g_l\), the new weight at that clock is \(d_l/(Y_l-g_l)\).
+
+**Pay the squared moments.** Relative to the old squared sums, the baseline correction on the six clocks is \(-R_0G(s)^2/N_t'(s)\). Its zeroth and first clock moments are \(0,-R_1^2/R_0\), by the degree of \(G^2\). At the repeated clock the correction to this baseline from the actual two-point split is
+\[
+ B(t)\coloneqq\frac{R_0(G(a)-g_a^-)(G(a)-g_a^+)}{N_t'(a)}.
+\]
+Indeed, for two fixed defects the squared sum is \((g_a^-+g_a^+)M_a-g_a^-g_a^+W_a\). At each recycled singleton the correction is \(s_l\coloneqq d_l(Y_l-G(c_l))\). Thus choose
+\[
+ s_i+s_j=-B(t),\qquad c_i s_i+c_j s_j=-R_2+R_1^2/R_0-aB(t),
+\]
+where \(R_2=\mathbf b_H^{\mathsf T}C\mathbf g^{\odot2}\).
+
+These equations give admissible choices \(Y_l=G(c_l)+s_l/d_l\) for all but finitely many rational fresh clocks. If \(B\) is nonzero, it has a simple pole at \(t=a\). Both \(s_l\) have a nonzero coefficient of that pole because both recycled clocks differ from \(a\), and neither reciprocal \(1/d_l\) vanishes there. Thus neither \(Y_l\) is identically \(g_l\). If \(B=0\), each \(s_l\) is constant; a nonzero one gives a nonconstant affine \(Y_l\), and a zero one gives \(Y_l=G(c_l)\ne g_l\). Choosing \(t\) away from the old clocks and the collision roots gives three nonzero weights at distinct new-stage clocks. The signed-moment criterion constructs the actual three rows.
+
+A fresh clock is necessary in this class: on just the five old nodes the degree-four quadrature weights are unique, so no recycled-only continuation could correct \(R_0\ne0\). Together with the precision-five case, this covers all five-distinct rational heads under the stated independent-defect hypotheses. It does not decide the minimum number of added rows.

@@ -2,6 +2,8 @@
 
 Fix the stage matrix of a six-stage order-five or seven-stage order-six explicit method. **No purely parallel terminal extension can raise the order by one**, even if every output weight is changed and the new stages have arbitrary clocks. Some six-stage prefixes require at least three new stages even when sequential coupling is allowed. These are fixed-prefix results, not unconditional stage lower bounds.
 
+First use the span and null tests to decide whether a [square-zero suffix](#exactly-which-fifth-order-prefixes-admit-two-parallel-layers) is possible. Then ask when it can be built with [only two physical rows](#two-physical-rows-can-suffice-an-eight-stage-extension-of-the-same-head). The [signed-moment criterion](#a-signed-moment-criterion-for-three-appended-rows) explains how to construct three rational rows even when stage defects do not vanish individually.
+
 ## The span test at a closed prefix
 
 Write \(E_j\) for the span of the prefix's Butcher weight vectors through tree order \(j+1\). Associate to each such vector the polynomial \(X^{|t|-1}|t|/t!\), retaining both components when taking linear combinations. Unary extension applies the actual stage matrix to the vector and \(JP(X)=\int_0^X P\) to its polynomial. Rooted sum multiplies the two components on their respective sides. In particular clock marks are multiplication by \(C\) and \(X\). The exact target after \(k\) extensions is the weighted integral
@@ -21,8 +23,11 @@ Take \(j=p-2\) and let \(F_j\) be the stage vectors paired with the zero polynom
 \]
 For \(P\in Z_j\), the first stage gives \(P(0)=0\). The tests \(\ell_0(P),\ell_0(XP),\ell_1(XP)\) all vanish: the tree combinations multiplied by the clock are covered through grade \(j+1=p-1\). By \(\ell_1(XP)=\ell_0(XP)-\ell_0(X^2P)\), these give three vanishing ordinary moments. On \(X,X^2,X^3\) those three moments have determinant \(1/43200\), a field unit. Hence \(Z_j\) has dimension at most \(j-3\), and at least four polynomial dimensions survive.
 
-The defect flag contributes at least \(j-1\) dimensions. Here is the strictness argument without assuming separation of the polynomial coordinates. The quadratic defect \(A\mathbf c-\mathbf c^{\odot2}/2\) is in \(F_2\), with \(A=H\). If \(F_2=0\), or if \(F_i=F_{i+1}\) for \(2\le i<j\), the zero subspace or the plateau is invariant under both \(A\) and \(C\) and contains this defect. Let \(C^\dagger\) invert the nonzero clock entries and send zeros to zero; it is a polynomial in \(C\). Modulo that invariant subspace,
-\(\mathbf c=2C^\dagger A\mathbf c\) follows from the quadratic defect. The operator \(C^\dagger A\) is strict and nilpotent, forcing \(\mathbf c\) into the subspace. That contradicts \(\mathbf b^{\mathsf T}\mathbf c=1/2\), since the ordinary order conditions imply that \(\mathbf b^{\mathsf T}\) vanishes on each defect space used. Thus
+To count dimensions in the defect flag, it suffices to rule out a plateau. Over the field, any subspace invariant under both \(H\) and \(C\) and containing \(H\mathbf c-\mathbf c^{\odot2}/2\) also contains \(\mathbf c\). Indeed, let \(C^\dagger\) invert the nonzero clocks and send zero clocks to zero. It is a polynomial in \(C\), so modulo the invariant subspace the defect gives \(\mathbf c=2C^\dagger H\mathbf c\). The operator \(C^\dagger H\) is strictly lower triangular and nilpotent, so iteration gives \(\mathbf c=0\) in the quotient.
+
+The order-three conditions give \(\mathbf b^{\mathsf T}\mathbf c=1/2\) and zero output on the quadratic defect. So if the nonzero defect spans a line invariant under \(C\), its image under \(H\) is independent of it. Otherwise the line would contain \(\mathbf c\) but be annihilated by the output.
+
+The quadratic defect lies in \(F_2\). If \(F_2=0\) or \(F_i=F_{i+1}\) for \(2\le i<j\), the zero space or the plateau is invariant under \(H,C\), contains the defect and is annihilated by the old output. Hence the flag contributes at least \(j-1\) dimensions, without assuming separation of the polynomial coordinates. Thus
 \[
  \dim E_{p-2}\ \ge\ 4+(p-3)=p+1.
 \]
@@ -233,7 +238,7 @@ The same replay constructs the two literal rows, verifies all 37 ordinary condit
 ### A broad rational subfamily from one small solve
 
 
-Suppose also that the head has no model alias through tree order four and that its nonzero \(\mathbf g_H\) is supported on just one physical stage \(i\) with \(b_i=0\). Its grade-three defect space has dimension two: it is the kernel of the four-dimensional polynomial decoder on the six-dimensional head space. The two vectors \(\mathbf g_H,\mathbf k_H\) are independent. Otherwise the line spanned by \(\mathbf g_H\) is invariant under \(H\), and under \(C\) because \(\mathbf g_H\) has one physical support coordinate. Apply the polynomial diagonal map \(C^\dagger\), which inverts nonzero clocks and is zero on zero clocks, to \(C\mathbf c-2H\mathbf c=-2\mathbf g_H\). Modulo this invariant line it gives \(\mathbf c=2C^\dagger H\mathbf c\). The operator on the right is strict and nilpotent, so \(\mathbf c\) belongs to the line. This contradicts \(\mathbf b^{\mathsf T}\!\mathbf c=1/2\) and \(\mathbf b^{\mathsf T}\!\mathbf g_H=0\). The two independent defects are thus a basis, and \(\mathbf h_H\) is a linear combination of them.
+Suppose also that the head has no model alias through tree order four and that its nonzero \(\mathbf g_H\) is supported on just one physical stage \(i\) with \(b_i=0\). Its grade-three defect space is the two-dimensional kernel of the decoder from the six-dimensional head to the four-dimensional cubic space. The single-coordinate support makes \(C\mathbf g_H\) proportional to \(\mathbf g_H\), so the [invariant-subspace argument](#why-the-span-is-forced-if-the-parallel-extension-exists) gives independence of \(\mathbf g_H,\mathbf k_H\). They form a defect basis, and \(\mathbf h_H\) is a linear combination of them.
 
 Use the head basis \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g_H,\mathbf k_H)\). Let \(\lambda_z\) read \((1,z,z^2,z^3,0,0)\) on it, let \(\kappa\) select the last component, and let \(L_2\) be the second Beta output through order four supplied by the decoder. For scalar \(J_z\) use
 \[
@@ -277,7 +282,7 @@ The already paid order-five fork gives \(B(\mathbf g_H,\mathbf g_H)=0\). Its alr
 \]
 Over a field its determinant \(-q^2\) vanishes exactly when \(q=0\). **The combined tableau has order at least six if and only if this two-dimensional Gram matrix has rank at most one.** It can have rank zero or one on success; the test does not assert that the defect space drops dimension. No active-support stage-order assumption is used. The determinant test is not asserted over rings with square-zero elements.
 
-If \(C\mathbf g_H\) is independent of \(\mathbf g_H\), the clock-marked fork already gives the missing off-diagonal zero. If \(C\mathbf g_H\) is proportional to \(\mathbf g_H\), then \(H\mathbf g_H\) is independent of it. Otherwise its line is invariant under both \(H\) and \(C\); applying the polynomial diagonal inverse on nonzero clocks to \(C\mathbf c-2H\mathbf c=-2\mathbf g_H\) gives \(\mathbf c=2C^\dagger H\mathbf c\) modulo that line. Strict nilpotence would put \(\mathbf c\) in the line, contrary to \(\mathbf b^{\mathsf T}\mathbf c=1/2\) and \(\mathbf b^{\mathsf T}\mathbf g_H=0\). Thus in this case the single test can be written \(B(\mathbf g_H,\mathbf k_H)=0\), and it is not automatic.
+If \(C\mathbf g_H\) is independent of \(\mathbf g_H\), the clock-marked fork already gives the missing off-diagonal zero. Otherwise the [invariant-subspace argument](#why-the-span-is-forced-if-the-parallel-extension-exists) gives independence of \(\mathbf g_H,\mathbf k_H\). The single test is then \(B(\mathbf g_H,\mathbf k_H)=0\), and it is not automatic.
 
 ### Two exact controls: automatic and genuinely necessary
 
@@ -409,7 +414,7 @@ Distinct rational nodes exist because this fractional-linear map is nonconstant.
 \]
 where the old weights \(\mathbf b_H\) are extended by three zeros. At the final coordinate the right side is zero, and the row sum gives the prescribed clock \(z\). In the unary conditions the head term supplies \((1-z)\int P_t\).
 
-Here is how to choose the two earlier new rows. The two-dimensional space \(F_3\) is spanned by \(\mathbf g,C\mathbf g,\mathbf h,\mathbf k\). Choose \(\mathbf w=C\mathbf g\) if it is independent of \(\mathbf g\), and otherwise \(\mathbf w=\mathbf k=A\mathbf g\). The latter is independent: a line containing \(\mathbf g\) invariant under \(C\) and \(A\) would also contain \(\mathbf c\), by applying the diagonal inverse at nonzero clocks to \(C\mathbf c-2A\mathbf c=-2\mathbf g\) and using strict nilpotence. This contradicts \(\mathbf b_H^{\mathsf T}\mathbf c=1/2\) and \(\mathbf b_H^{\mathsf T}\mathbf g=0\). In particular, \(\mathbf h\in\operatorname{span}(\mathbf g,\mathbf k)\) is automatic in the proportional-clock branch.
+To prescribe the two earlier new rows, use the two-dimensional defect space \(F_3=\operatorname{span}(\mathbf g,C\mathbf g,\mathbf h,\mathbf k)\) on the head. As in the [Gram test](#a-single-rank-test-for-the-two-quadratic-conditions), choose \(\mathbf w=C\mathbf g\) if it is independent of \(\mathbf g\), and otherwise \(\mathbf w=\mathbf k=A\mathbf g\). This basis choice uses only the head: the [invariant-subspace argument](#why-the-span-is-forced-if-the-parallel-extension-exists) does not require lifts. Thus in the proportional-clock branch \(\mathbf h\in\operatorname{span}(\mathbf g,\mathbf k)\).
 
 Set \(g_i=0\) on both earlier new rows and preserve the head relations in \(F_3\). If \(\mathbf w=C\mathbf g\), then \(w_i=0\) at these rows and at the retained stages. If \(\mathbf w=\mathbf k\), set its two new values to annihilate \((zI-C)\mathbf w\) and \(C(zI-C)\mathbf w\) in the output. This is the invertible two-by-two system from (R3) with \(1\) replaced by \(z\). In both cases prescribe the two unused primitive values \(f_i\) and \((A\mathbf w)_i\) so their \((zI-C)\)-weighted sums vanish. These prescriptions are possible because \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g,\mathbf w)\) is independent on the head.
 
@@ -448,7 +453,7 @@ The first two new rows tap only the head. At clock \(t\), with its assigned defe
 \]
 Here \(\mathbf f\) is as in (R2). Take \(f_7=-4427/349440,\ (AC\mathbf g)_7=74707/262080\), and both values zero for stage 8. These two choices make the \((I-C)\)-weighted sums of \(\mathbf f\) and \(AC\mathbf g\) vanish; the last clock \(1\) does not contribute. Finish with the endpoint adjoint row. The six independent head columns make (N2) a literal specification of both incoming rows.
 
-Quadrature and the adjoint identity give the prescribed \(g_9=0\) and extend the head relations for \(\mathbf h,\mathbf k\) to stage 9. The zeroth and first output clock moments of \(\mathbf f,AC\mathbf g\) vanish by the adjoint and the prescribed sums. These identities cover the same order-six split as above: unary trees use the adjoint, trees with a leaf child use the clock marks, and the two remaining shapes use the first moments of \(\mathbf g\) and the zeroth and first moments of \(\mathbf g^{\odot2}\). The replay checks all 37 rooted conditions and the cleared order-seven bush defect \(1/384\). Only the last new row taps other new stages.
+The clock-group sums above are exactly (M1) in the [signed-moment criterion](#a-signed-moment-criterion-for-three-appended-rows). The first two new rows realize (M2) with the head's affine defect coefficients as in (N2), and the endpoint row is (M3) at \(z=1\). The criterion gives order at least six with only the last new row tapping earlier new rows. The [independent literal replay](verify-two-row-gram.js) checks all 37 rooted conditions and the cleared order-seven bush defect \(1/384\).
 
 **Why two rows force a quadratic irrational clock.** The earlier two-row characterization applies to this head by its six-dimensional alias-free \(E_3\). Let \(t\) be the clock of one of its first-Beta lifts, \(G\) the actual new value of \(\mathbf g\), and \(\sigma\) its evaluation covector on the six head columns. Its values there are \((1,t,t^2,t^3,G,tG)\). The first-Beta residual of the fourth power of the clock is zero, since the original quadrature is already Boole. The exact head identity
 \[
@@ -611,12 +616,12 @@ In particular, if the old quadrature is already exact through degree five and \(
 
 Let \(H,\mathbf b_H\) be a rational six-stage explicit order-five head with six distinct clocks, full alias-free \(E_3\), and independent \(\mathbf g,C\mathbf g\). Suppose its old clock quadrature integrates degree five and \(R_1=\mathbf b_H^{\mathsf T}C^3\mathbf g\ne0\). Then it admits a rational continuation of order at least six by **one fresh clock and two recycled clocks**. For a suitable fixed choice of the two recycled clocks, all but finitely many rational choices of the fresh clock work. The result concerns at most nine total stages, not exclusion of an eight-stage continuation.
 
-Let \(N(X)\) be the monic old nodal polynomial, and let \(\Sigma\) be the sum of the six old clocks. As in the recycled-clock obstruction, the old first defect moments satisfy
+Let \(N(X)\) be the monic old nodal polynomial and \(\Sigma\) the sum of the six old clocks. The [recycled-clock calculation](#six-distinct-old-clocks-the-boundary-for-recycling-clocks) gives
 \[
  N'(c_i)b_{H,i}g_i=D(c_i),\qquad D(X)\coloneqq X(\lambda+R_1 X)
  \tag{F1}
 \]
-for some \(\lambda\). In fact the origin has zero defect, and on the five other clocks the vanishing moments of degrees \(0,1,2\) give an affine numerator for the old first moments. Its slope is \(R_1\); multiplying by \(X\) gives (F1).
+for some \(\lambda\).
 
 **Choose four untouched clocks.** Write \(G_6\) for the interpolant of the six old defects, with coefficients \(\alpha,\beta\) of degrees five and four. At least one is nonzero: otherwise \(\mathbf g\) would equal a nonzero polynomial in \(\mathbf c\) of degree at most three, contradicting the model decoder. For a four-clock set \(U\), let \(G_U\) be its cubic interpolant, and \(Q_U\) its monic nodal polynomial. Polynomial division gives
 \[

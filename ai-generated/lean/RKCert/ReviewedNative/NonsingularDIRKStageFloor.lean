@@ -44,43 +44,44 @@ theorem volterra_normTree_scaled (A : Matrix ι ι R) (t : FiniteRootedTree) :
   simp only [Pi.smul_apply, Pi.sub_apply, smul_eq_mul]
   ring
 
+/-- A class closed under clock and primitive extensions pays the commutator
+using just two equal-order differences. Only the source factorial and the
+next order need be units. -/
+theorem volterra_Φ_mem_of_extensions {P : FiniteRootedTree → Prop}
+    (prim : ∀ {t}, P t → P (.leaf ◂ t)) (clock : ∀ {t}, P t → P (t ◂ .leaf))
+    {j : ℕ} {Z : Submodule R (ι → R)}
+    (diff : ∀ {u v : FiniteRootedTree}, P u → P v → u.order = v.order →
+      (u.order : ℕ) ≤ j+2+1 → normTree A u - normTree A v ∈ Z)
+    {t : FiniteRootedTree} (ht : P t) (size : (t.order : ℕ) ≤ j+1)
+    (unit : IsUnit ((t.factorial : ℕ) : R))
+    (nextUnit : IsUnit (((t.order : ℕ)+1 : ℕ) : R)) :
+    volterra A (Φ t A) ∈ Z := by
+  rw [factorial, PNat.mul_coe, Nat.cast_mul] at unit
+  rw [Nat.cast_add, Nat.cast_one] at nextUnit
+  have hw : volterra A (normTree A t) ∈ Z := by
+    apply (Z.smul_mem_iff_of_isUnit ((isUnit_of_mul_isUnit_left unit).mul nextUnit)).mp
+    have identity := volterra_normTree_scaled A t
+    dsimp only at identity
+    rw [identity]
+    refine Z.sub_mem
+      (Z.smul_mem _ (diff (clock (prim ht)) (prim (prim ht)) (PNat.eq ?_) ?_))
+      (Z.smul_mem _ (diff (prim (clock ht)) (prim (prim ht)) (PNat.eq ?_) ?_))
+    all_goals
+      simp only [order, PNat.add_coe, PNat.one_coe]
+      omega
+  rw [normTree, map_smul] at hw
+  exact (Z.smul_mem_iff_of_isUnit (isUnit_of_mul_isUnit_right unit)).mp hw
+
 /-- The scaled commutator is a sum of differences of *equal-order* native trees.
 Its scalar factors are all units supplied by the achieved order itself. -/
 theorem volterra_treeSpace (ho : HasOrder p A b) (j : ℕ) (paid : j+2 ≤ p) :
     treeSpace A j ≤ (zeroSpace A (j+2)).comap (volterra A) := by
   apply Submodule.span_le.mpr
   rintro _ ⟨t, ht, rfl⟩
-  let d : R := ((t.order : ℕ) : R)
-  let Z := zeroSpace A (j+2)
-  let t₁ := (.leaf ◂ t) ◂ .leaf
-  let t₂ := .leaf ◂ (t ◂ .leaf)
-  let t₃ := .leaf ◂ (.leaf ◂ t)
-  have eo₁ : t₁.order = t₃.order := by
-    apply PNat.eq
-    simp only [t₁, t₃, order, PNat.add_coe, PNat.one_coe]
-    omega
-  have eo₂ : t₂.order = t₃.order := by
-    apply PNat.eq
-    simp only [t₂, t₃, order, PNat.add_coe, PNat.one_coe]
-    omega
-  have h₃ : (t₃.order : ℕ) ≤ j+2+1 := by
-    simp only [t₃, order, PNat.add_coe, PNat.one_coe]
-    omega
-  have e₁ := normDiff_mem (j := j+2) A t₁ t₃ eo₁ (eo₁.symm ▸ h₃)
-  have e₂ := normDiff_mem (j := j+2) A t₂ t₃ eo₂ (eo₂.symm ▸ h₃)
-  have identity : (d*(d+1)) • volterra A (normTree A t) =
-      (d+1) • (normTree A t₁ - normTree A t₃) - d • (normTree A t₂ - normTree A t₃) :=
-    volterra_normTree_scaled A t
-  have hd : IsUnit d := ho.natCast_isUnit t.order.pos (by omega)
-  have hd' : IsUnit (d+1) := by
-    simpa only [d, Nat.cast_add, Nat.cast_one] using
-      (ho.natCast_isUnit (n := (t.order:ℕ)+1) (by omega) (by omega))
-  have hw : volterra A (normTree A t) ∈ Z := by
-    apply (Z.smul_mem_iff_of_isUnit (hd.mul hd')).mp
-    rw [identity]
-    exact Z.sub_mem (Z.smul_mem _ e₁) (Z.smul_mem _ e₂)
-  rw [normTree, map_smul] at hw
-  exact (Z.smul_mem_iff_of_isUnit (forestFactorial_isUnit ho t (by omega))).mp hw
+  exact volterra_Φ_mem_of_extensions (A:=A) (P:=fun _ => True) (j:=j)
+    (Z:=zeroSpace A (j+2)) (t:=t) (fun {_} _ => trivial) (fun {_} _ => trivial)
+    (fun {u v} _ _ he hj => normDiff_mem A u v he hj) trivial ht
+    (ho.factorial_isUnit t (by omega)) (ho.natCast_isUnit (n := (t.order : ℕ)+1) (by omega) (by omega))
 
 end Ring
 
@@ -126,37 +127,35 @@ theorem volterra_injective (ha : A.IsLowerTriangular) (hn : ∀ i, A i i ≠ 0) 
     rw [volterra_pivot ha i v ih] at z
     simpa [hn i] using z
 
+/-- Count the old columns through the injective commutator and adjoin
+the separated clock columns. No equality of the containing spaces is needed. -/
+theorem nonsingular_rank_step_of_separation (ha : A.IsLowerTriangular)
+    (hn : ∀ i, A i i ≠ 0) {q : ℕ} {F Z E : Submodule K (Fin s → K)}
+    (image : F ≤ Z.comap (volterra A))
+    (sep : ∀ a, coeffEval A q a ∈ Z → a = 0)
+    (inside : (coeffEval A q).range ⊔ Z ≤ E) :
+    q+1+finrank K F ≤ finrank K E := by
+  let e : (Fin s → K) ≃ₗ[K] (Fin s → K) :=
+    LinearEquiv.ofBijective (volterra A)
+      ⟨volterra_injective ha hn, LinearMap.surjective_of_injective (volterra_injective ha hn)⟩
+  have dim : finrank K (F.map (volterra A)) = finrank K F := e.finrank_map_eq _
+  have low : finrank K (F.map (volterra A)) ≤ finrank K Z :=
+    Submodule.finrank_mono (Submodule.map_le_iff_le_comap.mpr image)
+  have high := Submodule.finrank_mono inside
+  rw [dim] at low
+  rw [finrank_range_sup_eq_of_separation (coeffEval A q) Z sep] at high
+  exact (Nat.add_le_add le_rfl low).trans high
+
 /-- Paid clock columns and the commutator image are independent inside the native grade. -/
 theorem nonsingular_rank_step (ho : HasOrder p A b) (ha : A.IsLowerTriangular)
     (hn : ∀ i, A i i ≠ 0) (j q : ℕ) (grade : q ≤ j+2) (paid : q+j+3 ≤ p) :
     q+1+finrank K (treeSpace A j) ≤ finrank K (treeSpace A (j+2)) := by
-  let F := treeSpace A j
-  let E := treeSpace A (j+2)
-  let f : ((Fin (q+1) → K) × F) →ₗ[K] (Fin s → K) :=
-    (coeffEval A q).coprod ((volterra A).comp F.subtype)
-  let g : ((Fin (q+1) → K) × F) →ₗ[K] E := f.codRestrict E (fun z =>
-    E.add_mem (treeSpace_mono A grade (coeffEval_mem_treeSpace _ _ _))
-      (zeroSpace_le_treeSpace _ _ (volterra_treeSpace ho j (by omega) z.2.property)))
-  have hg : Function.Injective g := by
-    apply (injective_iff_map_eq_zero _).mpr
-    intro z hz
-    have he : coeffEval A q z.1 + volterra A (z.2 : Fin s → K) = 0 :=
-      congrArg (fun w : E => (w : Fin s → K)) hz
-    have hu := volterra_treeSpace ho j (by omega) z.2.property
-    have h₁ : z.1 = 0 := by
-      ext i
-      apply moments_detect ho (d := 1) (by decide) (by omega) (fun i l => by omega) z.1 _ i
-      intro l
-      have obs : probe A b l.val (volterra A (z.2 : Fin s → K)) = 0 :=
-        probe_zeroSpace ho (by omega) hu
-      have hh := congrArg (probe A b l.val) he
-      rwa [map_add, obs, add_zero, probe_coeffEval ho (by omega), map_zero] at hh
-    have h₂ : (z.2 : Fin s → K) = 0 := by
-      apply (injective_iff_map_eq_zero _).mp (volterra_injective ha hn)
-      simpa [h₁] using he
-    exact Prod.ext h₁ (Subtype.ext h₂)
-  simpa only [Module.finrank_prod, Module.finrank_fin_fun] using
-    LinearMap.finrank_le_finrank_of_injective hg
+  refine nonsingular_rank_step_of_separation ha hn (q:=q)
+    (volterra_treeSpace ho j (by omega))
+    (coeff_defect_separated_paid ho (q:=q) (j:=j+2) (by omega) (by omega)) ?_
+  apply sup_le _ (zeroSpace_le_treeSpace A _)
+  rintro _ ⟨a,rfl⟩
+  exact treeSpace_mono A grade (coeffEval_mem_treeSpace A q a)
 
 private theorem nonsingular_rank_base (ho : HasOrder p A b) {a q : ℕ}
     (grade : q ≤ a) (paid : q+a+1 ≤ p) : q+1 ≤ finrank K (treeSpace A a) := by

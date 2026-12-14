@@ -74,3 +74,14 @@ now call its shared induction without changing their public statements.
 The module, both clients, and their existing audits compiled and passed
 independent kernel replay on Lean 4.34.1 and 4.36.0. The equality of
 the later discrepancy spaces is a written theorem here.
+
+The additive native theorem
+[`elementaryWeight_eq_two_grade_readout`](../../lean/RKCert/ReviewedNative/StageCovarianceReadout.lean)
+uses these identities plus three scalar observations to preserve elementary
+weights through tree order `2d+2`. Only the first high-high factors need
+the unary and clock-propagated observations. At `d=1`, a fresh and a
+clock-propagated discrepancy can occur in the same tree, and the proof
+annihilates both summands rather than asserting separate discrepancy
+spaces. The [rectangular order-four audit](../../lean/AuditStageCovarianceReadout.lean)
+and the new source pass strict compilation and independent kernel replay
+on Lean 4.34.1 and 4.36.0, with only the standard axioms.

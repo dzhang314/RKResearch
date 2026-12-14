@@ -43,3 +43,115 @@ The replay uses the formerly surviving \(29,t=4,r=23,\ (S,P_2)=(3,10)\) residue 
     sha256sum -c JOIN_INPUTS.sha256
     set -o pipefail
     python -B replay.py | diff -u replay.expected.txt -
+
+## 4. A cut pairing locates the physical match without the regular profile
+
+This section requires the aligned, full-spread \\((5,7)\\) double
+escape with multiclock \\(h\\), quadratic head in the invariant
+core, and the genuine coupled radial identities
+\\(Bv=h p_1(C)\\ne0\\), both complementary coefficients nonzero,
+and \\(N_1=\\nu X\\ne0\\). It does not require the regular Cramer
+profile or a silent origin. The radial census and couplings in
+§1 make every physical stage \\(3,\\ldots,18\\) active for \\(h\\).
+At a complete double the two ratios \\(b_i/h_i\\) differ, including
+at unit. At the sole possible root of \\(p_1\\) use the two
+distinct heads \\(0,R_3(c_i)\\), as in §1: one peer has zero
+ordinary weight and the other has nonzero weight. Thus there
+is at most one numerical label carrying a zero ordinary weight.
+At numerical zero the active origin itself prevents a middle
+double; for a silent origin, use the canceled original marker
+from the grade-seven alias identities.
+
+**The cut inequality.** At a cut after physical \\(k\\), suppose
+the remaining middle stages have at most six sites, at least
+three labels, and a complete nonunit double at \\(r\\). Let
+\\(U\\) consist of actual \\(E_6\\) vectors zero through the cut and
+also on literal stage 19. Let \\(T\\) be the subspace of
+\\(bP_4(C)+hP_2(C)\\) whose entries vanish strictly after the cut.
+Then
+\\[
+                 \\dim U+\\dim T\\le3.                         \\tag{7}
+\\]
+The scalar model \\(Q\\) of a vector in \\(U\\) lies in
+\\(X(1-X)P_4\\), by the exact endpoint reads. It determines the
+vector: if \\(Q=0\\), the \\(bP_5\\) pairings kill each \\(b\\)-weighted
+clock pool in the middle tail. Only doubles and at most one
+ordinary-silent singleton remain. The \\(hP_3\\) pairings kill
+their at most four \\(h\\)-weighted pools; unequal \\(b_i/h_i\\)
+on each double and nonzero \\(h_i\\) on each singleton give zero
+at every physical site.
+
+The backward presentation \\(bp(C)+hs(C)\\) is injective:
+pair a zero row with \\(p(C)\\mathbf1\\) to get \\(\\int_0^1p^2=0\\),
+then use the distinct active \\(h\\) labels. Thus that row room
+has dimension eight. On \\(T\\) the projection to \\(p\\) is
+injective, since \\(s\\) alone cannot vanish at three tail labels
+unless zero. It gives a polynomial subspace
+\\(S\\subseteq(X-1)(X-r)P_2\\), by the terminal and two-peer reads.
+Disjoint support and strictness make the pairings with
+\\(\\mathbf u,C\\mathbf u,A\\mathbf u\\) vanish. Since \\(hP_2\\subset L_4\\),
+the remaining scalar pairings are
+\\(\\int pQ=\\int pXQ=\\int pJQ=0\\), at total grades 10, 11, 11.
+Equivalently every \\(Q\\) is orthogonal to \\(S+XS+J^*S\\), where
+\\(J^*\\) integrates to one.
+
+If \\(m=\\dim S>0\\), this test space has dimension at least \\(m+2\\).
+For a polynomial with roots \\(1,r\\), its reverse primitive
+cannot be an affine polynomial times itself: that affine
+factor would have to vanish at both roots by multiplicity.
+This proves the claim for \\(m=1\\). For \\(m=2\\), either \\(S+XS\\)
+has dimension four, or \\(S=p_0P_1\\), and \\(J^*p_0\\) is outside
+\\(p_0P_2\\). For \\(m=3\\), use \\(p_0=(X-1)(X-r)\\) and the same
+argument. All test polynomials have degree at most five and
+vanish at one; a nonzero test \\((1-X)g\\) pairs positively with
+\\(X(1-X)g\\). This proves (7) for the cuts used here, where
+\\(\\dim T\\ge 8-(19-k)>0\\).
+
+**The second primitive excludes a second pair.** On a complete
+double at \\(x\\) the actual marker has \\(w=\\pi(x)-m(x)v\\),
+\\(\\pi=D_5/\\nu\\). Here \\(\\pi(x)\\ne0\\), since otherwise the
+second coupling would force equal heads. Only the pointwise
+formula at the paired label is needed. For any suffix-zero
+row \\(r_0=bp(C)+hs(C)\\) of the above grades,
+\\[
+ r_0 A=b(J^*p)(C)+hL(C)+\\gamma Bw,\\qquad \\deg L\\le3.
+\\]
+The difference with the scalar primitive is in \\(W=L_5\\) by
+integration by parts at grades \\(4+7=5+6=11\\), and \\(Bw\\)
+spans the complement to \\(hP_3\\). At a complete double the
+two \\(h_i\\)-normalized zero reads can be subtracted. The identity
+\\((b_i/h_i)w_i=\\pi(x)(b_i/h_i)-m(x)p_1(x)\\) gives
+\\[
+                        (J^*p)(x)+\\gamma\\pi(x)=0.            \\tag{8}
+\\]
+
+Suppose two complete pairs lie among physical \\(14,\\ldots,18\\),
+with other site \\(z\\). If the pair labels are \\(1,r\\), use
+\\(p=(X-1)(X-r)\\) and \\(s=-(b_z/h_z)p\\). These give zero reads
+at 14 through 19. The unit pair in (8) forces \\(\\gamma=0\\),
+but \\(J^*p(r)=-(1-r)^3/6\\ne0\\).
+If both labels \\(r,s_0\\) are nonunit, put
+\\(g=(X-1)(X-r)(X-s_0)\\). For each \\(L=1,X\\), take \\(p=gL\\)
+and \\(s=-(b_z/h_z)(z-1)L(z)(X-r)(X-s_0)\\). Again the row
+vanishes on 14 through 19, and (8) requires both primitive
+evaluation vectors at \\(r,s_0\\) to be proportional to the
+same vector \\((\\pi(r),\\pi(s_0))\\). Their determinant is
+\\[
+                    \\frac{(r-1)^3(r-s_0)^3(s_0-1)^3}{120},
+\\]
+which is nonzero. The endpoint cubes follow by rescaling each
+integral; subtracting the endpoint rows gives the difference
+cube. The total degree is at most nine, and \\(r=0,s_0=2\\)
+fixes the factor \\(1/120\\).
+
+The optional prior unit fold in §1 would put two complete
+pairs within physical \\(14,\\ldots,18\\): unit 17/16 and nonunit
+15/14, or unit 17/15 and nonunit 16/14. Both are impossible.
+Thus the match is literally 15/16 and the two locations 17/18
+have distinct other labels, by the same matched inlet. At the
+cut after 14, (7) gives \\(U=0\\): \\(\\dim T\\ge3\\) and the four
+middle tail sites have three labels. Equivalently the constrained
+rank-eleven numerical \\(E_6\\) space with zero reads at 1, 2, 19
+is already determined by its reads through physical 14.
+These are necessary conditions in the coupled radial chart,
+not an exclusion of it.

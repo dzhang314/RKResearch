@@ -388,3 +388,59 @@ excludes the four-label case for \\(\\rho S_1\\) in this first-surplus
 chart, not the entire single-clock chart or all of width nineteen.
 It is a written reduction; the accompanying certificate has not
 been extended to formalize this case.
+
+## 4. An invariant rank-four space with paid advances is impossible
+
+In real width nineteen and order twelve with \\(f_5=5,f_6=6\\),
+write \\(W=\\operatorname{Ann}(E_6)\\). There is no clock-invariant
+subspace \\(K\\subseteq W\\) of rank at least four such that
+\\(KA\\subseteq W\\). In particular this excludes such a \\(K\\) inside
+\\(L_4\\) or \\(\\operatorname{Ann}(E_7)\\).
+
+Use the earliest fibrewise reconstruction \\(S\\) of \\(K^\\perp\\),
+with \\(A_*=\\pi AS\\) and \\(v=bS\\). As in §3, every one of the
+first five primitive discrepancies lies in \\(WS\\): its additional
+term is \\(-(\\tau Y^j)AS\\), where \\(\\tau=b-bS\\pi\\in K\\).
+This time \\(KA\\subseteq W\\) pays that term for every \\(j\\), and
+\\(\\dim WS\\le2\\).
+
+To show the discrepancies span \\(WS\\), take the first two
+distinct nonzero abscissae \\(a_1,a_2\\) with nonzero individual
+reverse score, in the actual reverse chronology. In fact there
+are at least six such labels. The reconstruction copies the
+constant and intertwines \\(Y\\), so \\(v\\) has the original scalar
+moments through degree eleven. If its nonzero scored labels
+formed a set \\(\\Gamma\\) of at most five, then
+\\(Y\\prod_{\\gamma\\in\\Gamma}(Y-\\gamma)^2\\) would have zero numerical
+score and positive integral. No condition on pooled weights is
+needed.
+
+Put \\(H=Y(Y-a_1)\\). For \\(q\\in P_1\\), suppose the
+discrepancy \\(\\Delta(Hq)=v(Hq)(Y_*)A_*-v(J(Hq))(Y_*)\\) vanishes,
+where \\(J\\) is integration from zero. At the first scored occurrence
+of each \\(a_i\\), every strict predecessor with nonzero score has
+an abscissa among zero and the preceding distinct labels. Its
+donor contribution is therefore zero. Hence \\(J(Hq)\\) vanishes
+at \\(0,a_1,a_2\\), and its derivative vanishes at \\(0,a_1\\).
+Five zeros counted with multiplicity force the
+polynomial of degree at most four to be zero. Thus \\(q=0\\).
+The two independent discrepancies \\(\\Delta(H),\\Delta(YH)\\)
+fill \\(WS\\), and \\(K\\) has rank exactly four.
+
+The [primitive chronology and neutral lift](../erk12-nineteen-minimal-sixth-five-label-ingress/README.md#3-a-rank-two-scalar-chronology-with-five-primitives)
+now apply to the entire two-dimensional actual annihilator.
+The scored unit marker and each ordinary-neutral suffix direction
+are genuine because the five discrepancies span \\(WS\\);
+no extra accessory can remain invisible to those primitives.
+The exact quotient in §§1–2 above uses the original rank \\(13-d\\)
+after losing \\(d\\) invariant directions, not the number of
+representatives in the strict comparison. It therefore yields the
+same forbidden \\(6+r\\) reveals with fifteen representatives
+instead of fourteen. No ordinary order is assigned to the
+comparison itself.
+
+In particular, in the full-\\(L_5\\) single-clock first-adjoint
+chart with \\(\\dim L_4=5\\), the two-step escape is impossible:
+its numerical invariant part \\(W_2\\) has rank four and lies
+in \\(W_1=L_4\\), which pays \\(W_2A\\subseteq W\\). This is a written
+chart exclusion, not an unrestricted stage bound.

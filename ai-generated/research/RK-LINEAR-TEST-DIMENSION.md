@@ -3,7 +3,9 @@
 Two-dimensional time-dependent affine systems suffice to recover every
 linear word condition through order eight. Scalar affine systems recover
 them only through order four. The first gap in two dimensions is at
-order nine. Thus the linear-test minima for strict SDIRK orders
+order nine. The first scalar gap does not lower the stage minimum:
+[scalar affine ERK order five still needs six stages](ERK5-SCALAR-AFFINE-STAGE-BOUND.md).
+The linear-test minima for strict SDIRK orders
 [seven](sdirk7-linear-order-witness/README.md) and
 [eight](sdirk8-linear-order-witness/README.md) already hold for
 affine tests in two dimensions.

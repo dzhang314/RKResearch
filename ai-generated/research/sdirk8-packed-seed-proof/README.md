@@ -268,3 +268,27 @@ The [condensed word proof](CONDENSED-WORD-PROOF.md) combines these verified
 reads with the exact double-defect and rank-one checks to recover the
 known affine order eight without enumerating the words. It does not
 replace the older complete replay or claim a full Lean certificate.
+
+## The reflected adjoint, conditional on one moment
+
+The [actual adjoint](src/AuditSDIRK8ActualAdjoint.lean) now pulls the
+normalized primitive across the reflected pairing assuming only the
+constant reflected double-defect moment at the selector root. The
+clock pulls across to multiplication by the terminal clock minus the
+stage clock without this assumption.
+
+The proof starts with a [generic scalar symmetry calculation](../../lean/RKCert/ReviewedNative/SDIRK8LowSkew.lean)
+on the four low profiles. The actual pure and single-defect moments
+supply its other premises. The leading corner follows by splitting
+the low pairing into a corner and a pair of transposed cross terms.
+The literal last row and column complete symmetry, and the existing
+clipped physical reads transfer it to the actual primitive. The
+weighted-entry proof uses the stored basis factor only to transport
+symmetry; it does not use its correctness as an inverse.
+
+Use the source order in the [receipt](REFLECTED-ADJOINT-REPLAY.json)
+with the previously authenticated same-pin providers (including their
+private object companions). Strict builds and the typed adjoint checks
+passed on Lean 4.34.1 and 4.36.0; the separate kernel replays hit the
+memory cap. The constant double-defect equality is still checked only
+by the exact arithmetic replay in the condensed proof.

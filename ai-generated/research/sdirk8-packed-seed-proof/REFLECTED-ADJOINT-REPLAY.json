@@ -1,0 +1,75 @@
+{
+  "provider_revision": "3eac48994093811c1e1d83b35eb147bd07aad298",
+  "provider_source_sha256": {
+    "AuditSDIRK8FrontProfiles": "d3167da66c4d8d7a2897120cba435e3a9c861796b2a86e4516e9ce15b5c9cc56",
+    "AuditSDIRK8FrontPrefix": "c9c12a316fa0e8302f1e114084933602bd1c14ac2c1d6abfce69af82d2c1f17f",
+    "AuditSDIRK8BasisRearFit": "b797458af7d1ff5d7684c8efe13ed501070d685ce62b5f1283654d71b004e6f8",
+    "AuditSDIRK8ReflectionMoments": "00c4f1fae0e927a29bedd2cfaf9d8a11d5c98fc4aab22d1500d7603e30355f9b",
+    "AuditSDIRK8ActualNodalDefect": "ffd00d2852af79bcb6d45ae3fa82c3d7eeb0f763b0f0f42d23d8f15d0edfa342"
+  },
+  "replay_order": [
+    "RKCert.ReviewedNative.SDIRK8LowSkew",
+    "AuditSDIRK8LowSymmetry",
+    "AuditSDIRK8LeadingCornerSymmetry",
+    "AuditSDIRK8CornerSymmetry",
+    "AuditSDIRK8ReflectedEntries",
+    "AuditSDIRK8ReflectedPull",
+    "AuditSDIRK8ActualAdjoint"
+  ],
+  "source_sha256": {
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8LowSkew.lean": "d3557b7cf0b77b108d666eaff15262803b58ee4a048633233fe85c089e55985c",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8LowSymmetry.lean": "30b5233f3339f3247676d79731e734c26e6f1e69f9602e5f3bbda153ed758dd8",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8LeadingCornerSymmetry.lean": "021a0ce2b786b170248193fbbbc6be8651dcc370c3a8fa7498474e7f7d284490",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8CornerSymmetry.lean": "ebafb161591bbbb8c2fd0d440e3fd68f5e8a8fac825f07241823335951b4d5d0",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8ReflectedEntries.lean": "de72ba52d82ec977ce47a91e011808fa4cfca2a18dfa3bad59fef6ad9f025bfa",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8ReflectedPull.lean": "e056162afea051417150cf14a5b2e99dcb682d8634681cf4a54728f5e48b3008",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8ActualAdjoint.lean": "618b8e80d752e950f4c0b2bdc8561e72311048d138bdbaa5b54c1678996fd3bf"
+  },
+  "typed_endpoints": [
+    "eval_selected_reflected_primitive_pull",
+    "eval_selected_reflected_clock_pull"
+  ],
+  "expected_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "compile_options": "-M2048 -j1 -DwarningAsError=true",
+  "runs": {
+    "4.34.1": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1293800,
+        "log_sha256": "a68a2aa4024bffe6d92929b1eae80579ce44f8a8d31fe1605c3e1de8baf2b019"
+      },
+      "kernel": {
+        "pass": false,
+        "exit": -9,
+        "stop": "rss",
+        "rss_kib": 1872552,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "4.36.0": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1211036,
+        "log_sha256": "a68a2aa4024bffe6d92929b1eae80579ce44f8a8d31fe1605c3e1de8baf2b019"
+      },
+      "kernel": {
+        "pass": false,
+        "exit": -9,
+        "stop": "rss",
+        "rss_kib": 1843492,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "scope": "At a characteristic-zero selector root, clock reflection pulls across unconditionally. The normalized primitive is reflected self-adjoint conditional on the constant reflected double-defect moment G0=0. No native authentication of G0 or full word order."
+}

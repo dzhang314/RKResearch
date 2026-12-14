@@ -558,3 +558,184 @@ theorem eval_legacy_L_eq_weightNum_fraction
 #print axioms eval_legacy_L_eq_weightNum_fraction
 
 end RKResearch.Certified.SDIRK8ACWordWitness.LegacyRead
+
+namespace RKResearch.Certified.SDIRK8ACWordWitness.LegacyRead
+
+open IntegerPolyRootReplay IntegerPolyRootReplay.ClearedProduct
+open IntegerPolyRootReplay.RationalResidue
+open ConstructorInternal (qadd qmul qneg qsub qscale vec vecAt)
+open IntegerGuard (D atClock ad)
+
+private theorem eval_constructor_read {K : Type*} [Field K] [CharZero K] {y : K}
+    (root : eval P y = 0) (p : List QP) (x : QP) :
+    qEval (ConstructorInternal.read p x) y =
+      DirectedRatBox.horner (p.map (fun c => qEval c y)) (qEval x y) := by
+  induction p with
+  | nil => rfl
+  | cons a as ih =>
+    change qEval (qadd a (qmul x (ConstructorInternal.read as x))) y =
+      qEval a y + qEval x y * DirectedRatBox.horner (as.map (fun c => qEval c y)) (qEval x y)
+    simp only [qadd, eval_addQ root, qmul, eval_mulQ root, ih]
+
+private theorem horner_affineTail {K : Type*} [CommRing K] (x z a : K) (as : List K) :
+    DirectedRatBox.horner (affineTail (fun b c => b - x*c) a as) z =
+      DirectedRatBox.horner (a :: as) z - x * DirectedRatBox.horner as z := by
+  induction as generalizing a with
+  | nil => simp only [affineTail, DirectedRatBox.horner, mul_zero, add_zero, sub_zero]
+  | cons b bs ih =>
+    simp only [affineTail, DirectedRatBox.horner, ih b]
+    ring
+
+private theorem horner_scalarStep {K : Type*} [CommRing K] (x z : K) (p : List K) :
+    DirectedRatBox.horner (scalarStep x p) z = DirectedRatBox.horner p z * (z-x) := by
+  cases p with
+  | nil => simp only [scalarStep, DirectedRatBox.horner, zero_mul]
+  | cons a as =>
+    simp only [scalarStep, horner_affineTail, DirectedRatBox.horner]
+    ring
+
+/-- The literal stage-clock Horner read is the product over the omitted list.
+    This uses the old affine fold, not a residue equality tested at a real point. -/
+private theorem eval_legacy_nodal_read {K : Type*} [Field K] [CharZero K] {y : K}
+    (root : eval P y = 0) (i : ℕ) (x : QP) :
+    qEval (ConstructorInternal.read (ConstructorInternal.nodal i) x) y =
+      (((List.range 10).erase i).map (fun j =>
+        qEval x y - qEval (vecAt ConstructorInternal.clocks j) y)).prod := by
+  let js := (List.range 10).erase i
+  let step (p : List QP) (j : ℕ) :=
+    ConstructorInternal.timesLinear (vecAt ConstructorInternal.clocks j) p
+  let f (j : ℕ) := qEval x y - qEval (vecAt ConstructorInternal.clocks j) y
+  have hstep (p : List QP) (j : ℕ) :
+      qEval (ConstructorInternal.read (step p j) x) y =
+        qEval (ConstructorInternal.read p x) y * f j := by
+    dsimp only [step, f]
+    rw [eval_constructor_read root, observe_Qstep root, horner_scalarStep,
+      ← eval_constructor_read root]
+  have hf := observe_fold (fun p => qEval (ConstructorInternal.read p x) y)
+    step (fun a j => a * f j) js (fun p j _ => hstep p j) ([[1]] : List QP)
+  have hOne : qEval (ConstructorInternal.read [[1]] x) y = 1 := by
+    rw [eval_constructor_read root]
+    simp only [List.map_cons, List.map_nil, RationalResidue.eval_one,
+      DirectedRatBox.horner, mul_zero, add_zero]
+  have hn : ConstructorInternal.nodal i = js.foldl step [[1]] :=
+    omit_rangeTen i step [[1]]
+  rw [hn, hf, hOne]
+  exact (List.prod_eq_foldl.trans List.foldl_map).symm
+
+private theorem legacy_D_slot (i : Fin 5) :
+    vecAt ConstructorInternal.factorHeads.1 i.val =
+      ConstructorInternal.read (ConstructorInternal.nodal i.val)
+        (vecAt ConstructorInternal.clocks i.val) := by
+  let ns : Array (List QP) := ((List.range 5).map ConstructorInternal.nodal).toArray
+  change vecAt (vec 5 (fun j => ConstructorInternal.read (ns.getD j [])
+      (vecAt ConstructorInternal.clocks j))) i.val = _
+  rw [vecAt_vec _ _ _ i.isLt]
+  have hns : ns.getD i.val [] = ConstructorInternal.nodal i.val :=
+    rangeMapAt 5 i.val ConstructorInternal.nodal [] i.isLt
+  rw [hns]
+
+private theorem diffNum_erase (i : ℕ) :
+    IntegerGuard.diffNum i =
+      IntegerGuard.zProd (((List.range 10).erase i).map (fun j => sub (atClock i) (atClock j))) := by
+  unfold IntegerGuard.diffNum
+  apply congrArg IntegerGuard.zProd
+  rw [(List.nodup_range (n := 10)).erase_eq_filter, ← List.filterMap_eq_map',
+    List.filterMap_filter]
+  apply congrArg (fun f : ℕ → Option ZP => (List.range 10).filterMap f)
+  funext j
+  by_cases h : j = i
+  · subst j
+    simp
+  · have hi : i ≠ j := Ne.symm h
+    simp [h, hi]
+
+/-- The cleared stored difference is the actual legacy nodal derivative
+    times the ninth power of the common clock denominator. -/
+theorem eval_legacy_diff_scaled {K : Type*} [Field K] [CharZero K] {y : K}
+    (root : eval P y = 0) (i : Fin 5) :
+    eval (IntegerGuard.diffNum i.val) y =
+      (IntegerGuard.diffDen : K) * qEval (vecAt ConstructorInternal.factorHeads.1 i.val) y := by
+  let js := (List.range 10).erase i.val
+  let x (j : ℕ) := qEval (vecAt ConstructorInternal.clocks j) y
+  have hi : i.val < 10 := i.isLt.trans (by decide)
+  have hlen : js.length = 9 := by
+    change ((List.range 10).erase i.val).length = 9
+    rw [List.length_erase_of_mem (List.mem_range.mpr hi), List.length_range]
+  have hmap :
+      js.map (fun j => eval (sub (atClock i.val) (atClock j)) y) =
+        js.map (fun j => (D : K) * (x i.val - x j)) := by
+    apply List.map_congr_left
+    intro j hj
+    have hj' : j < 10 := List.mem_range.mp (List.mem_of_mem_erase hj)
+    rw [eval_sub, legacy_clock_scale root ⟨i.val, hi⟩, legacy_clock_scale root ⟨j, hj'⟩]
+    change (D : K)*x i.val - (D : K)*x j = (D : K)*(x i.val-x j)
+    ring
+  rw [legacy_D_slot, eval_legacy_nodal_read root, diffNum_erase, IntegerGuard.zProd,
+    eval_prodZ root]
+  change ((js.map (fun j => sub (atClock i.val) (atClock j))).map (fun p => eval p y)).prod =
+    (IntegerGuard.diffDen : K) * (js.map (fun j => x i.val - x j)).prod
+  simp only [List.map_map, Function.comp_def]
+  rw [hmap, List.prod_map_mul, List.map_const', List.prod_replicate, hlen,
+    IntegerGuard.diffDen, Nat.cast_pow]
+
+private theorem eval_rat_const {K : Type*} [Field K] (q : ℚ) (y : K) :
+    qEval [q] y = (q : K) := by
+  change (q : K) + y*0 = (q : K)
+  simp only [mul_zero, add_zero]
+
+private theorem eval_int_const {K : Type*} [CommRing K] (n : ℤ) (y : K) :
+    eval [n] y = (n : K) := by
+  change (n : K) + y*0 = (n : K)
+  simp only [mul_zero, add_zero]
+
+private theorem eval_legacy_ell {K : Type*} [Field K] [CharZero K] {y : K}
+    (root : eval P y = 0) :
+    qEval ConstructorInternal.ell y = (17/6 : K) * qEval aSeed y - 9 := by
+  simp only [ConstructorInternal.ell, eval_qsub root, eval_qscale, eval_rat_const,
+    Rat.cast_div, Rat.cast_ofNat]
+
+private theorem eval_legacy_delta_factored {K : Type*} [Field K] [CharZero K] {y : K}
+    (root : eval P y = 0) :
+    qEval ConstructorInternal.deltaNumerator y =
+      -(9/5 : K) * ((qEval aSeed y - 1) * (qEval aSeed y - 4) * (qEval aSeed y - 7)) := by
+  have hneg (p : QP) : qEval (qneg p) y = -qEval p y := by
+    simp only [qneg, eval_qscale, Rat.cast_neg, Rat.cast_one, neg_mul, one_mul]
+  simp only [ConstructorInternal.deltaNumerator, hneg, qadd, eval_addQ root, qmul,
+    eval_mulQ root, eval_constructor_read root, ConstructorInternal.f, ConstructorInternal.h,
+    eval_legacy_ell root, List.map_cons, List.map_nil, eval_rat_const, DirectedRatBox.horner,
+    Rat.cast_div, Rat.cast_neg, Rat.cast_ofNat, mul_zero, add_zero]
+  ring
+
+/-- The same integer cubic consumed by the terminal exporter, with no
+    division and no assumption about nonzero clocks or factors. -/
+theorem eval_deltaNum_factored {K : Type*} [CommRing K] {y : K} (root : eval P y = 0) :
+    eval IntegerGuard.deltaNum y =
+      -54 * ((eval ad y - (D : K)) * (eval ad y - 4*(D : K)) * (eval ad y - 7*(D : K))) := by
+  simp only [IntegerGuard.deltaNum, IntegerGuard.ellNum, eval_sub, eval_add, eval_scale,
+    IntegerGuard.zMul, eval_mulZ root, eval_int_const, Int.cast_neg, Int.cast_ofNat,
+    Int.ofNat_eq_natCast, Nat.cast_mul, Nat.cast_pow, Nat.cast_ofNat]
+  push_cast
+  ring
+
+private theorem legacy_a_scale {K : Type*} [Field K] [CharZero K] (y : K) :
+    eval ad y = (D : K) * qEval aSeed y := legacy_head_scale y (3 : Fin 5)
+
+/-- Restore the two remaining actual scalar factors without inverting
+    either factor. The shape of the integer cubic is paid separately. -/
+theorem eval_legacy_ell_delta_scaled {K : Type*} [Field K] [CharZero K] {y : K}
+    (root : eval P y = 0) :
+    eval IntegerGuard.ellNum y = (6*(D : K)) * qEval ConstructorInternal.ell y ∧
+    eval IntegerGuard.deltaNum y = (30*(D : K)^3) * qEval ConstructorInternal.deltaNumerator y := by
+  constructor
+  · simp only [IntegerGuard.ellNum, eval_sub, eval_scale, eval_int_const,
+      legacy_a_scale, eval_legacy_ell root, Int.cast_ofNat, Int.ofNat_eq_natCast, Nat.cast_mul, Nat.cast_ofNat]
+    push_cast
+    ring
+  · rw [eval_deltaNum_factored root, eval_legacy_delta_factored root, legacy_a_scale y]
+    ring
+
+#print axioms eval_legacy_diff_scaled
+#print axioms eval_deltaNum_factored
+#print axioms eval_legacy_ell_delta_scaled
+
+end RKResearch.Certified.SDIRK8ACWordWitness.LegacyRead

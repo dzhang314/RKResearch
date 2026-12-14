@@ -1,0 +1,33 @@
+{
+  "base_commit": "44f93b23d131e80c1355d56c5a89c49e28f6a710",
+  "base_source_sha256": "3c6b277458610f5c73e3ff5ccfa3a0c93224ed189259c993856c8d5190d48c3c",
+  "declarations": [
+    "RKResearch.Certified.SDIRK8ACWordWitness.LegacyRead.eval_legacy_diff_scaled",
+    "RKResearch.Certified.SDIRK8ACWordWitness.LegacyRead.eval_deltaNum_factored",
+    "RKResearch.Certified.SDIRK8ACWordWitness.LegacyRead.eval_legacy_ell_delta_scaled"
+  ],
+  "not_checked": [
+    "factor nonvanishing",
+    "whole reciprocal",
+    "real-root selection",
+    "tableau order",
+    "Lean 4.37 RC"
+  ],
+  "pins": {
+    "4.34.1": {
+      "compile_log_sha256": "370077cacbdfc16b4fb7186775a85001a74d8928c55732eac0619f1fec9062d1",
+      "kernel_log_sha256": "ccd59236ceab1bda43cec52bd63649685c6587441baaa007e00d0d1f3f507e74",
+      "kernel_peak_kib": 1609240,
+      "olean_sha256": "b555a53bffce996f4fc11294510ce1c5ecd8c25d9cb1d2e5f245b5799b0602a5"
+    },
+    "4.36.0": {
+      "compile_log_sha256": "370077cacbdfc16b4fb7186775a85001a74d8928c55732eac0619f1fec9062d1",
+      "kernel_log_sha256": "ccd59236ceab1bda43cec52bd63649685c6587441baaa007e00d0d1f3f507e74",
+      "kernel_peak_kib": 1665888,
+      "olean_sha256": "89e66f7b5ff902f3987205e2cf9db2ef6885bcea2a3b52525bf353218119c63e"
+    }
+  },
+  "source": "src/AuditSDIRK8LegacyL.lean",
+  "source_sha256": "6f8008058a519ba12c4182ef69a004c3b03e3a457541d725766f9a0587d20fd8",
+  "unchanged_legacy_receipt_sha256": "7cac248982fce87dfcd463d7d473752fb45f4c5f0cc85a1ca19da496b21abeba"
+}

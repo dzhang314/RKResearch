@@ -553,14 +553,19 @@ effective tap propagates to the next nonnegative row. This gives
 the same stage count and the same arbitrary-degree order budget.
 If the normalized density is always affine or concave quadratic,
 one can use the corresponding cheaper two-root budget. These
-two-abscissa extensions are written; the Lean theorem above uses
-a target-only mask.
+general-degree localization is still written. The
+[native two-clock advance](../../lean/RKCert/ReviewedNative/TwoClockClockPacking.lean)
+pays finite sums by total degree and uses the same supported-matrix
+donor and grid argument as the target-only theorem.
 
 For example, \\(D(x,y)=x-y\\) allows negative taps to overshooting
 donors. At a positive parent abscissa \\(x\\) the normalized
 density is \\(x(1-X)\\), so the affine budget \\(m+8G+3\\) applies.
 The same donor abscissa can receive positive taps from one parent
 and negative taps from another.
+The affine overshoot theorem is checked in Lean 4.34.1 and 4.36.0;
+its [typed audit](../../lean/AuditTwoClockPacking.lean) checks the
+same conditional count at order budget \\(m+4099\\).
 
 This is a genuine separation from the target-only test. An exact
 order-five rational ERK tableau with 216 stages and positive

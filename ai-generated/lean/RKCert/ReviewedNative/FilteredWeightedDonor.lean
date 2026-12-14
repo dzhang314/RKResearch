@@ -27,13 +27,13 @@ theorem filtered_row_next_apply (w : ℕ → ι → K)
   rw [step, Pi.mul_apply, evalNodes_apply, Matrix.vecMul_apply_eq_sum, Finset.sum_mul]
   simp only [mul_assoc]
 
-/-- Only departing links need vanish. Signs of rows outside the crop
-are immaterial throughout the actual recursion. -/
-theorem filtered_row_supported_nonneg (w : ℕ → ι → K)
-    (step : ∀ t, w (t+1) = (w t ᵥ* A) * evalNodes A D) (S : Finset ι)
+/-- Only links leaving the retained set are killed; a geometric hit
+must propagate under the actual effective matrix E. -/
+theorem matrix_row_supported_nonneg {E : Matrix ι ι K} (w : ℕ → ι → K)
+    (step : ∀ t, w (t+1) = w t ᵥ* E) (S : Finset ι)
     (initial : ∀ i, 0 ≤ w 0 i) (initial_off : ∀ i ∉ S, w 0 i = 0)
-    (links : ∀ i ∈ S, ∀ j, 0 ≤ A i j * D.eval (nodes A j))
-    (cut : ∀ i ∈ S, ∀ j ∉ S, A i j * D.eval (nodes A j) = 0) (k : ℕ) :
+    (links : ∀ i ∈ S, ∀ j, 0 ≤ E i j)
+    (cut : ∀ i ∈ S, ∀ j ∉ S, E i j = 0) (k : ℕ) :
     (∀ i, 0 ≤ w k i) ∧ (∀ i ∉ S, w k i = 0) := by
   classical
   induction k with
@@ -41,19 +41,33 @@ theorem filtered_row_supported_nonneg (w : ℕ → ι → K)
   | succ k ih =>
     constructor
     · intro j
-      rw [filtered_row_next_apply w step]
+      rw [step, Matrix.vecMul_apply_eq_sum]
       apply Finset.sum_nonneg
       intro i _
       by_cases hi : i ∈ S
       · exact mul_nonneg (ih.1 i) (links i hi j)
       · simp only [ih.2 i hi, zero_mul, le_refl]
     · intro j hj
-      rw [filtered_row_next_apply w step]
+      rw [step, Matrix.vecMul_apply_eq_sum]
       apply Finset.sum_eq_zero
       intro i _
       by_cases hi : i ∈ S
       · rw [cut i hi j hj, mul_zero]
       · rw [ih.2 i hi, zero_mul]
+
+/-- Only departing links need vanish. Signs of rows outside the crop
+are immaterial throughout the actual recursion. -/
+theorem filtered_row_supported_nonneg (w : ℕ → ι → K)
+    (step : ∀ t, w (t+1) = (w t ᵥ* A) * evalNodes A D) (S : Finset ι)
+    (initial : ∀ i, 0 ≤ w 0 i) (initial_off : ∀ i ∉ S, w 0 i = 0)
+    (links : ∀ i ∈ S, ∀ j, 0 ≤ A i j * D.eval (nodes A j))
+    (cut : ∀ i ∈ S, ∀ j ∉ S, A i j * D.eval (nodes A j) = 0) (k : ℕ) :
+    (∀ i, 0 ≤ w k i) ∧ (∀ i ∉ S, w k i = 0) :=
+  matrix_row_supported_nonneg (E := targetClockAdvance A D) w
+    (fun t => (step t).trans (targetClockAdvance_vecMul A D (w t)).symm)
+    S initial initial_off
+    (fun i hi j => by simpa only [targetClockAdvance_apply] using links i hi j)
+    (fun i hi j hj => by simpa only [targetClockAdvance_apply] using cut i hi j hj) k
 
 /-- The initial interval test costs only the degree of the one-time
 mask and the ordinary degree-two interval factor. -/
@@ -70,6 +84,42 @@ theorem exists_initial_masked_clock
     (by simpa only [one_pow, mul_one] using pos)
   exact ⟨i, hi⟩
 
+/-- These two replacements make the existing proof independent of
+target-only masks: the stage's physical slice and the effective row
+advance. No new exact-rule or clock-interval proof is used. -/
+theorem donor_interval_successor_of_paid_matrix {E : Matrix ι ι K} {l r : K}
+    (Dd : D.natDegree ≤ q) {w wNext : ι → K}
+    (silent : zeroSpace A ((q+(2+2*d)+1)+(q+(2+2*d)+1)) ≤ (row w).ker)
+    (entry : ∀ j, E i j = A i j * D.eval (nodes A j))
+    (next : wNext = w ᵥ* E)
+    (nonneg : ∀ j, 0 ≤ w j) (links : ∀ t j, 0 ≤ w t * E t j)
+    (live : 0 < w i) (cp : 0 < nodes A i) (lr : l ≤ r)
+    (witness : ∃ Q : K[X], Q.natDegree ≤ d ∧
+      0 < weighted mass (D.comp (C (nodes A i)*X)) (intervalFactor l r * Q^2)) :
+    ∃ j, 0 < E i j ∧ 0 < wNext j ∧
+      l * nodes A i < nodes A j ∧ nodes A j < r * nodes A i := by
+  obtain ⟨Q, Qd, pos⟩ := witness
+  let H := D.comp (C (nodes A i)*X)
+  have Hd : H.natDegree ≤ q := by
+    change (D.comp (C (nodes A i)*X)).natDegree ≤ q
+    rw [natDegree_comp, natDegree_C_mul_X _ cp.ne', mul_one]
+    exact Dd
+  have norm (j : ι) : H.eval (nodes A j / nodes A i) = D.eval (nodes A j) := by
+    simp only [H, eval_comp, eval_mul, eval_X, eval_C, mul_div_cancel₀ _ cp.ne']
+  have law := donor_exactRule_of_silent (d := q+(2+2*d)) silent nonneg live.ne' cp.ne'
+  have weightedLaw := law.weight_by (m := 2+2*d) Hd le_rfl
+  have eff (j : ι) : 0 ≤ (A i j / nodes A i) * H.eval (nodes A j / nodes A i) := by
+    rw [norm, div_mul_eq_mul_div₀, ← entry j]
+    exact div_nonneg (nonneg_of_mul_nonneg_right (links i j) live) cp.le
+  obtain ⟨j, _, tap, lo, hi⟩ := weightedLaw.exists_pos_in_interval_of_square lr (Q := Q)
+    (fun j _ => mul_nonneg (eff j) (sq_nonneg _))
+    (natDegree_mul_le_of_le (natDegree_intervalFactor_le l r) (natDegree_pow_le_of_le 2 Qd)) pos
+  rw [norm, div_mul_eq_mul_div₀, ← entry j] at tap
+  have hit := (div_pos_iff_of_pos_right cp).mp tap
+  refine ⟨j, hit, ?_, (lt_div_iff₀ cp).mp lo, (div_lt_iff₀ cp).mp hi⟩
+  rw [next, Matrix.vecMul_apply_eq_sum]
+  exact Finset.sum_pos' (fun t _ => links t j) ⟨i, Finset.mem_univ i, mul_pos live hit⟩
+
 /-- The witness above the exact donor can come from either a target
 square or a concave filter. The payment contains D only by degree. -/
 theorem filtered_donor_interval_successor_of_weighted_square {i : ι} {l r : K}
@@ -84,29 +134,14 @@ theorem filtered_donor_interval_successor_of_weighted_square {i : ι} {l r : K}
       0 < weighted mass (D.comp (C (nodes A i)*X)) (intervalFactor l r * Q^2)) :
     ∃ j, 0 < A i j * D.eval (nodes A j) ∧ 0 < w (k+1) j ∧
       l * nodes A i < nodes A j ∧ nodes A j < r * nodes A i := by
-  obtain ⟨Q, Qd, pos⟩ := witness
-  let H := D.comp (C (nodes A i)*X)
-  have Hd : H.natDegree ≤ q := by
-    change (D.comp (C (nodes A i)*X)).natDegree ≤ q
-    rw [natDegree_comp, natDegree_C_mul_X _ cp.ne', mul_one]
-    exact Dd
-  have norm (j : ι) : H.eval (nodes A j / nodes A i) = D.eval (nodes A j) := by
-    simp only [H, eval_comp, eval_mul, eval_X, eval_C, mul_div_cancel₀ _ cp.ne']
-  have law := donor_exactRule_of_silent (d := q+(2+2*d))
-    (filtered_row_zeroSpace (k := k) ho Wd Dd w first step (by omega)) nonneg live.ne' cp.ne'
-  have weightedLaw := law.weight_by (m := 2+2*d) Hd le_rfl
-  have eff (j : ι) : 0 ≤ (A i j / nodes A i) * H.eval (nodes A j / nodes A i) := by
-    rw [norm, div_mul_eq_mul_div₀]
-    exact div_nonneg (nonneg_of_mul_nonneg_right (links i j) live) cp.le
-  obtain ⟨j, _, tap, lo, hi⟩ := weightedLaw.exists_pos_in_interval_of_square lr (Q := Q)
-    (fun j _ => mul_nonneg (eff j) (sq_nonneg _))
-    (natDegree_mul_le_of_le (natDegree_intervalFactor_le l r) (natDegree_pow_le_of_le 2 Qd)) pos
-  rw [norm, div_mul_eq_mul_div₀] at tap
-  have hit := (div_pos_iff_of_pos_right cp).mp tap
-  refine ⟨j, hit, ?_, (lt_div_iff₀ cp).mp lo, (div_lt_iff₀ cp).mp hi⟩
-  rw [filtered_row_next_apply w step]
-  exact Finset.sum_pos' (fun t _ => links t j)
-    ⟨i, Finset.mem_univ i, mul_pos live hit⟩
+  let E := targetClockAdvance A D
+  have hit := donor_interval_successor_of_paid_matrix (E := E) (i := i) Dd
+    (filtered_row_zeroSpace (k := k) ho Wd Dd w first step (by omega))
+    (fun j => targetClockAdvance_apply A D i j)
+    ((step k).trans (targetClockAdvance_vecMul A D (w k)).symm)
+    nonneg (fun t j => by simpa only [E, targetClockAdvance_apply] using links t j)
+    live cp lr witness
+  simpa only [E, targetClockAdvance_apply] using hit
 
 /-- Normalize the physical filter in its nonnegative Bernstein
 coordinates, with all counted sources in the open unit interval. -/

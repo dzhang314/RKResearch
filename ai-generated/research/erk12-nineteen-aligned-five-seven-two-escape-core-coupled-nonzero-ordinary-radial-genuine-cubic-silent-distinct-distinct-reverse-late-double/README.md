@@ -209,3 +209,47 @@ Now \\(L=(X-y)(X-z)\\) satisfies the singleton calibration,
 but symmetry gives \\(I(L)=I((X-\\mu)^2)=-(1-x)^5/120\\ne0\\).
 This excludes both complete unit pairs, not an earlier unit
 peer, a unit singleton, or a second nonunit pair.
+
+## 6. A second nonunit pair must be consecutive at 13/14
+
+Keep the genuinely coupled radial hypotheses, with either origin
+status. Write \\(r=c_{15}=c_{16}\\), \\(\\mu=(1+r)/2\\),
+\\(\\rho=1-r\\), and \\(\\lambda=(2\\tau-\\rho)/(2\\tau)\\), with
+\\(\\tau=1-c_{18}\\) as above. Any other complete pair in 13–18
+has a nonunit label \\(s\\ne r\\) and includes row 13, by §§4–5.
+The true grade-three row \\(R=bp(C)+hs_1(C)\\), with
+\\[
+ p=(X-1)(X-r)(X-\\mu),\\qquad s_1=\\lambda(X-r),
+\\]
+is supported through row 14. It vanishes at the matched pair and
+terminal directly, and at 17 and 18 the two reflected-clock
+ratios from §5 give the zero read
+\\(-(\\beta_i/h_i)(c_i-\\mu)+\\lambda=0\\) after factoring out
+\\(h_i(c_i-r)\\). Its reverse scalar primitive is
+\\(q=J^*p=-(X-1)^2(X-r)^2/4\\).
+
+Set \\(a=c_{14}\\). Both \\(RA^2\\) and \\(R(C-aI)A\\) are true
+grade-five rows supported through row 12: the two advances
+move the first support left twice, and in the second row
+\\(C-aI\\) kills row 14 before the advance. They vanish on both
+peers of each complete pair at \\(r,s\\). As in (8), the
+grade-five row form \\(bP(C)+hL(C)+\\gamma Bw\\) then gives equal
+ratios \\(P(r)/\\pi(r)=P(s)/\\pi(s)\\) for each row. Integration by
+parts gives their scalar model difference
+\\[
+             J^*((X-a)p)-J^*q=(X-a)q .
+\\]
+It is zero at \\(r\\), hence must vanish at \\(s\\). Since \\(s\\ne r,1\\),
+\\(q(s)\\ne0\\) and \\(a=s\\). Thus if the second nonunit pair exists
+within 13–18, its other member is row 14, never row 17 or 18.
+
+For the remaining consecutive pair, put \\(t=1-r,\\ u=1-s\\).
+The first of those two rows gives the necessary selector
+\\[
+ t^5D_5(u)-D_5(t)u^3(10t^2-15tu+6u^2)=0.
+\\]
+This follows by integrating \\(q\\) and reflecting \\(D_5\\).
+The numerator vanishes at \\(u=t\\) and is \\(-t^5\\ne0\\) at
+\\(u=0\\); deflating the forbidden value \\(u=t\\) leaves a
+nonzero polynomial of degree at most four. This does not
+exclude the remaining consecutive pair or the wider chart.

@@ -1009,3 +1009,39 @@ on the commutator kernel (whose generator is
 But \(N^2\boldsymbol\delta\) leaves the core and \(\delta_5=1\)
 at a zero-diagonal pivot. This is a linear-algebra example, not
 an order-fourteen tableau.
+
+### A dimension test for a later nonzero coordinate
+
+Let \(U\) be the largest \(Y\)-invariant subspace of \(M\), with
+\(r=\dim(M/U)\). If \(\mathbf v,Y\mathbf v,\ldots,Y^r\mathbf v\)
+belong to \(M\), then \(\mathbf v\in U\). Otherwise, the first
+dependence of these vectors modulo \(U\) would give a nonzero
+invariant subspace within \(M/U\). Its inverse image in \(M\)
+would contradict maximality of \(U\).
+
+For a real width-20 order-fourteen tableau, take
+\begin{equation}
+ Y\coloneqq I-C,\qquad M_j\coloneqq \operatorname{Ann}E_{13-j},
+ \qquad
+ \mathbf d\coloneqq A^{\mathsf T}\!Y^2\mathbf b-Y^3\mathbf b/3 .
+\end{equation}
+The [reflected row theorem](../lean/RKCert/ReviewedNative/ReflectedMoments.lean)
+puts \(\mathbf d\) in \(M_3\) at order \(10+2+2=14\). Since \(Y\)
+is symmetric and \(YE_j\subseteq E_{j+1}\), the first four vectors
+of its orbit lie in \(M_6\). If \(e_7=15\) and the invariant core
+of \(M_6\) has dimension two, then \(r=3\) and
+\(\mathbf d\in U\).
+
+Let \(t\) be the last coordinate with \(b_t(1-c_t)\ne0\), writing
+\(y_t=1-c_t\). If \(c_s\ne1\), then \(t=s\); the
+[full twelfth-grade result](dirk14-width-twenty-deficient-twelfth-complete/README.md)
+gives \(A^{\mathsf T}\!\mathbf b=Y\mathbf b\) and hence
+\(a_{ss}=y_s\). Thus \(d_s=2b_sy_s^3/3\ne0\).
+If \(c_s=1\), use the [terminal-one normalization](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#1-the-terminal-one-tableau-admits-two-corrections-preserving-original-low-data).
+It preserves \(Y\), \(E_7\), and therefore \(U\), and gives
+\(A^{\mathsf T}\!Y\mathbf b=Y^2\mathbf b/2\). At coordinate \(t\)
+this says \(a_{tt}=y_t/2\), giving \(d_t=b_ty_t^3/6\ne0\).
+Either way the crop strictly before \(t\) has dimension at most one.
+This includes the saturated \(C(2)\) rank tuple. It provides the
+needed later coordinate, but does not place the Hermite
+discrepancies in \(U\) or prove pooling injective in that case.

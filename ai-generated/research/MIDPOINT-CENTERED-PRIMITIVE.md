@@ -162,98 +162,117 @@ $-p!\prod_i\eta_i=(-1)^{\ell+1}\binom p r$. This is a unit in
 $\mathbb Z[1/p!]$, so exactness does not require $(p+1)!$ invertible.
 This construction does not improve the unrestricted DIRK stage bounds.
 
-### Optimality among complete Euler branches
+### A complete linear test for all mixtures of these endpoints
 
-Within this construction, the width is optimal over the reals even
-with arbitrary endpoint weights. The scaled tall weights of orders
-$1,\ldots,p$ are polynomials in $\eta$ of successive degrees
-$0,\ldots,p-1$ with nonzero leading coefficients. Thus the weights
-must evaluate every polynomial of degree below $p$ at zero. With
-fewer than $p$ distinct nonzero nodes, their monic node polynomial
-would contradict that identity. Repeated levels can be combined
-before counting.
-
-The scalar linear equation distinguishes all derivative stages except
-the common forward origin. Forward stage values are $(1+z/n)^j$
-for $0\le j<n$; for $j>0$ their root and degree determine $n,j$.
-Backward stage values are $(1-z/n)^{-j}$ for $1\le j\le n$; their
-pole and its order determine $n,j$. Consequently $k>0$ forward
-and $\ell$ backward levels cost at least
-$1+k(k-1)/2+\ell(\ell+1)/2$, attained with consecutive smallest
-levels of each sign. Without forward levels the cost is at least
-$\ell(\ell+1)/2$. These costs have minimum $1+\lfloor p^2/4\rfloor$
-subject to $k+\ell\ge p$, attained with exactly $p$ levels.
-
-For odd $p\ge3$ the optimal split is (7). For even $p=2r$ the
-splits are $(r,r)$ and $(r+1,r-1)$; for $p=1$ either Euler method
-is optimal. Once the levels are fixed, the Lagrange weights are
-forced. This count allows literally identical stages to be merged,
-but does not cover independent stage weights or arbitrary tableau
-transformations.
-
-### Mixing Euler and implicit midpoint endpoints cannot improve these counts
-
-For complete Euler and midpoint endpoints with weights $\lambda_i,\mu_i$, put
+Use a nonzero commutative unital ring inverting $p!$ and each branch
+denominator.
+Let $e_k$ be the weighted moments of signed Euler $\eta$, and $m_j,E_j,O_j$
+those of $h^2$ on implicit, even explicit and odd explicit midpoint.
+For $p=1$ only consistency is needed. Otherwise first add
 $$
- e_k\coloneqq\sum_i\lambda_i\eta_i^k,\qquad
- m_j\coloneqq\sum_i\mu_i h_i^{2j}.
+ O_1(F_1-X_1)+4E_1(2F_2-F_1-X_2)
  \tag{8}
 $$
-Over any commutative unital ring inverting $p!$ and the branch denominators,
-order through $p$ is equivalent to $e_0+m_0=1$, $e_k=0$ for $1\le k<p$,
-and $m_j=0$ for $1\le 2j<p$. Sufficiency follows from the profile bounds:
-through size $p$ the triangular elimination in (1) divides only by
-integers through $p$ and powers of two. For $p=1$ only consistency is used.
+to the combination, where $F_n,X_n$ denote forward Euler and explicit
+midpoint. Both parentheses vanish by the literal rows. This sets
+$O_1=E_1=0$. Without normalization even the order-four combination
+$(4X_4-2F_2+F_1)/3$ has $E_1=1/12$.
 
-For necessity use the tall-tree weights on a single branch:
+**Criterion.** Through order $p$ require total weight one and, after (8),
 $$
- T_q\coloneqq\mathbf b^{\mathsf T}\!A^{q-1}\mathbf1\quad(q\ge1),
- \qquad T_0\coloneqq1,\qquad R(z)\coloneqq\sum_{q\ge0}T_qz^q.
+ e_k=0\ (1\le k<p),\qquad m_j=E_j=0\ (1\le2j<p),\qquad
+ O_j=0\ (1\le2j\le p).
  \tag{9}
 $$
-For Euler and midpoint respectively,
-the branch stability functions give
-$(1+\eta z)R'=R$ and $(1-h^2z^2/4)R'=R$.
-Comparing coefficients, the Euler leading term is
-$(-\eta)^{q-1}/q$; at odd $q=2j+1$ the midpoint leading term is
-$h^{2j}/(4^j q)$. Once lower positive moments vanish, even $q$ therefore
-forces $-e_{q-1}/q=0$.
-
-At odd $q\ge3$, compare the two order-$q$ conditions coming from
-extending each of the two order-three trees $q-3$ times. Their
-factorially matched combination is $\mathbf b^{\mathsf T}\!A^{q-3}\mathbf g=0$, where
+These conditions suffice by the degree bounds: through $p$, (1) divides
+only by integers through $p$ and powers of two. For necessity put
+$C\coloneqq\operatorname{diag}(A\mathbf1)$ and $\mathbf g\coloneqq2A^2\mathbf1-C^2\mathbf1$.
+Use only the following time-dependent linear tests on each branch:
 $$
- \mathbf g\coloneqq 2A^2\mathbf1-C^2\mathbf1,
- \qquad C\coloneqq\operatorname{diag}(A\mathbf1).
+ T_q\coloneqq\mathbf b^{\mathsf T}\!A^{q-1}\mathbf1,\quad
+ P_q\coloneqq\mathbf b^{\mathsf T}\!A^{q-3}\mathbf g\ (q\ge3\text{ odd}),\quad
+ H_q\coloneqq\mathbf b^{\mathsf T}\!A^{q-4}C\mathbf g\ (q\ge4).
  \tag{10}
 $$
-The branch rows give $\mathbf g=-\eta A\mathbf1$ for Euler and
-$\mathbf g=(h^2/4)\mathbf1$ for midpoint. The corresponding scalar
-values are $-\eta T_{q-1}$ and $(h^2/4)T_{q-2}$. Together with the
-tall-tree condition this gives
-$$
- \begin{pmatrix}
- 1/q & 1/(4^j q)\\
- 1/(q-1) & 1/(4^j(q-2))
- \end{pmatrix}
- \binom{e_{2j}}{m_j}=0 .
- \tag{11}
-$$
-The determinant $1/(4^j q(q-1)(q-2))$ is a unit. This completes the
-induction without assuming distinct mesh nodes or a field.
+Their weighted targets are $1/q!,0,0$: the latter two compare the
+order-three trees after unary extensions, attaching a leaf at the root
+before the extensions for $H_q$.
 
-For the stage count work over the reals and pool equal levels.
-Any active Euler component needs at least $p$ signed nodes: with $a<p$
-nodes the first $a$ positive moments give an invertible Vandermonde
-system times a nonsingular diagonal, even if $e_0=0$.
-Thus Euler alone costs at least $1+\lfloor p^2/4\rfloor$ stages.
-Sharing cannot lower that cost: the midpoint stage functions
-$(1+z/(2n))^i/(1-z/(2n))^{i+1}$, $0\le i<n$, match an Euler stage
-only at $i=0$, the first backward stage of level $2n$.
-At even order pure midpoint is cheaper. At odd order $p=2r-1$,
-midpoint alone would also pay order $p+1$ by the same degree bound
-$r-1$. Hence no mixture beats signed Euler for **exact** odd order
-within this complete-branch architecture.
+After consistency, $T_2$ forces $e_1=0$. At $q\ge3$ only the following
+moments can be new. Brackets denote coefficients on that moment.
+$$
+\begin{array}{c|ccc}
+ & [T_q] & [P_q]/[T_q] & [H_q]/[T_q]\\\hline
+ e_{q-1} &(-1)^{q-1}/q&q/(q-1)&q(q-3)/((q-1)(q-2))\\
+ m_j\ (q=2j+1)&1/(4^j q)&q/(q-2)&q/(q-2)\\
+ E_{(q-1)/2}\ (q\text{ odd})\text{ or }O_{q/2}\ (q\text{ even})
+ & D_q&q/(q-1)&0
+\end{array}
+\tag{11}
+$$
+Omit unused tests. Indeed, with $R=1+\sum_{q\ge1}T_q z^q$, Euler gives
+$(1+\eta z)R'=R$ and $\mathbf g=-\eta A\mathbf1$, hence
+$P_q=-\eta T_{q-1}$ and $H_q=-2\eta T_{q-1}-\eta^2 T_{q-2}$.
+Implicit midpoint gives $(1-h^2 z^2/4)R'=R$ and
+$\mathbf g=(h^2/4)\mathbf1$, so both values equal $(h^2/4)T_{q-2}$.
+
+For explicit midpoint, $q!T_q=\prod_{1\le a<q,\ a\equiv n\pmod2}(1-a^2h^2)$:
+over $\mathbb Q$ the degree bound in $h^2$ equals the number of factors,
+each $a$-stage endpoint gives a root by depth, and the constant is one.
+The identity descends through $\mathbb Z[1/n]$. Thus the leading coefficient
+$D_q$ of $T_q$ for parity opposite $q$ is a unit, and $D_q/D_{q-2}=-(q-1)/q$.
+Here $\mathbf g$ is zero at even indices and $-h^2$ at odd ones; each row
+switches parity, giving $P_q=-h^2 T_{q-2}$ and $H_q=0$ on this class.
+
+At odd $q$, subtract $q/(q-1)$ times the tall residual from $P_q$'s
+residual to isolate the implicit moment by a unit. Then $H_q$ isolates
+Euler for $q\ge4$ and $T_q$ finishes. At $q=3$ the explicit moment already
+vanishes by (8). This proves (9) by induction.
+
+**Sharp test count.** For $p\ge3$ the span of the tree-weight profiles of these endpoints
+through $p$ has a basis of $2p-3+\lfloor(p-1)/2\rfloor$ complete endpoints:
+$F_1,\ldots,F_p$, implicit levels $1,\ldots,\lfloor(p-1)/2\rfloor$ and
+$X_3,\ldots,X_{p-1}$. Indeed total weight and (9) omitting $E_1,O_1$
+determine the tree weights and conversely by the same unit pivots on differences.
+The coordinate matrix of these endpoints is block triangular. Euler gives a
+Vandermonde block and implicit a positive-power Vandermonde block.
+In each explicit parity, (8) gives entries $s(s^{j-1}-s_*^{j-1})$,
+$s=1/n^2$, $s_*=1/4$ even or $1$ odd. Factoring $s(s-s_*)$ leaves monic
+degrees $j-2$. All pivots are units by the gap factorizations above.
+The tests in (10) give exactly that many independent coordinates.
+
+### Optimality among complete Euler branches
+
+For stage counts here work over the reals and pool equal levels.
+A class active after (8) with $K$ vanishing positive moments needs at
+least $K+1$ nodes: otherwise its first as-many positive moments as nodes
+give an invertible Vandermonde system times a nonsingular diagonal.
+
+Hence active Euler needs $p$ signed nodes at least. Forward stages
+$(1+z/n)^i$, $0\le i<n$, and backward stages $(1-z/n)^{-i}$, $1\le i\le n$,
+are distinguished by their root or pole and multiplicity except at
+the shared origin. Thus $k$ forward and $l$ backward levels cost at least
+$\mathbf1_{k>0}+k(k-1)/2+l(l+1)/2$. For $k+l\ge p$ this minimizes at
+$1+\lfloor p^2/4\rfloor$, with consecutive smallest levels and forced
+Lagrange weights: split (7) at odd $p\ge3$, $(r,r)$ or $(r+1,r-1)$ at
+$p=2r$, either Euler at $p=1$.
+
+This lower bound survives (8). The origin was already available if
+a forward level was added. The only other possible new stage, in $F_2$,
+occurs in $X_2$. If that level was absent, introducing $F_2$ requires an
+original even $X_n$, $n\ge4$. Its stage $1+2z/n+2z^2/n^2$ differs from
+every Euler stage and pays for the missing one.
+
+At odd $p=2r-1\ge3$, exact order requires Euler or odd explicit:
+the other classes would also pay $p+1$. Odd explicit needs $r$ levels
+and only its shared origin could be added. Thus the minimum is
+$1+r(r-1)$. At even $p=2r$ implicit needs $r$ levels when active.
+Its distinct stages $(1+z/(2n))^i/(1-z/(2n))^{i+1}$ match Euler only at
+$i=0$, the first backward stage of level $2n$. Odd explicit costs at least
+$1+r(r+1)$, even explicit at least $1+r^2$ less at most the one added stage,
+by the [parity count](paid-midpoint-extrapolation/ENDPOINT-ARCHITECTURE.md).
+None beats pure implicit midpoint at $r(r+1)/2$. These minima allow
+literal sharing, not arbitrary stage weights or tableau changes.
 
 ## The same rooted induction in a dense-output lift
 

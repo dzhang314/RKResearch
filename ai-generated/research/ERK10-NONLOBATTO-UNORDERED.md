@@ -1,4 +1,16 @@
-# The normalized eight-zero non-Lobatto case does not require ordering
+# The normalized ERK10 eight-zero reduction does not require ordering
+
+**Combined scope.** Over a characteristic-zero field, a strict
+fourteen-stage order-ten tableau with exactly eight zero weights,
+$f_4=3$, $BF_4=0$, literal $d=d_2e_2\ne0$, and multiclock $h$
+is either impossible or admits the existing genuine grade-four
+match shear to a normalized seven-zero tableau over the same
+field. The non-Lobatto grid is impossible; only the Lobatto
+grid can use the shear. This does not exclude the remaining
+seven-zero case or establish the full order-ten floor of fifteen
+over unordered fields.
+
+## Non-Lobatto exclusion
 
 **Theorem.** Over any field of characteristic zero, there is no
 fourteen-stage explicit order-ten tableau with exactly eight zero
@@ -252,3 +264,167 @@ extra actual seam readings and the genuine cubic response.
 The revised exclusion is a written mathematical proof with an
 exact scalar replay, not a new Lean theorem or a field-wide
 order-ten stage floor.
+
+## Lobatto companion: reduction to seven zeros
+
+Use the same premises, now with a Lobatto live grid. Reuse the
+two seam cuts, rear contrast and barycentric reconstruction above.
+The change in the reconstruction is a virtual compensation at
+one ghost label; it is not a new stage or a tableau operation.
+
+### The Lobatto ingress and the two ordered gates
+
+Apply the same [shifted Hilbert support count](#keep-the-actual-two-cuts).
+If physical 1 is unscored, the old grade-four match shear with
+the live origin gives seven zeros. Otherwise [the old Lobatto
+§§1–2](erk10-eight-zero-lobatto-complete/README.md) give $BF_5=0$
+and the actual right square $\omega=b\odot W(c)+hP_2(c)$ zero on
+9–14. Its event label $q$ is live among the first four retained
+nonorigin reverse sites, hence an interior Lobatto label. Let
+$\mathcal L$ be the splitting field of $L_4=42X^4-84X^3+56X^2-14X+1$
+inside the coefficient field; all live clocks lie there.
+
+Use the old §3 notation: $r=Ae_2$, $k=r/r_3$, $t=c_3\ne0$,
+$p=c_4=c_5=2t$, and $\widetilde f$ the ghost-cleared cubic
+$X(X-t)(X-p)$. Old 3, 4 and 5 are ghosts; $k_3=1,k_4=-4$ and
+$k_4\ne k_5$. The old virtual Simpson calibration of the
+commutator uses no ordering. Let $U=X^2(X-p)^2$.
+
+If old 6 is fresh and old 7 repeats it at $w$, then either old 7
+is a ghost, giving the two repeated ghost labels $p,w$, or it is
+live. In the latter case the true quartic $Q=X(X-t)(X-p)(X-w)$,
+cleared at 2, vanishes through 7. Its true advance at live 7 gives
+$JQ(w)=0$, hence $10p^2-15pw+6w^2=0$. Pair that advance with
+$\omega$ to obtain $I(JQ\,W)=0$ (grades $5+4$). Both $w,q$ are
+interior Lobatto labels. The two polynomials in $p$ have no common
+root for any such assignment, including $w=q$: the complete
+resultant product is **176 modulo 251**. This replaces the old
+positive quadratic gate at row 7.
+
+In the remaining cases $A\widetilde f=0$ through 7: either the
+clock at 6 is old ($0,t,p$), or it is fresh and the true commutator
+gives $A_{76}=0$. The [same three seam readings](#keep-the-actual-two-cuts)
+then apply:
+\[
+ I(JU W)=0,\qquad F=I(UW),\qquad G=I(X UW)=c_8 F .
+\]
+For every Lobatto $q$, the quadratic $12600 I(JU W)$ in $p$ is
+irreducible over $\mathcal L$. At the simple split modulo 251 its
+four discriminants, in order of $q=15,94,158,237$, are
+$170,46,95,184$, all nonsquares. In the quotient by this quadratic
+the linear remainders of $2520F$ and $2520G$ are independent (the
+product including their quadratic leading guards is **13** modulo
+251). Thus $p$ is not in $\mathcal L$, $F$ is nonzero, and
+$g=c_8=G/F$ is not in $\mathcal L$. In particular 8 is a ghost
+and neither $t$ nor $p$ can be live.
+
+This already forces two ghost repetitions in several cases:
+* A repeated $t$ or $p$ at either 6 or 7 supplies a second repetition
+  in addition to 4/5 (a triple at $p$ also counts as two).
+* If old 6 is zero, old 7 in $\{0,t,p\}$ supplies a second repetition
+  (two ghosts at zero, or the previous case). If old 7 is fresh,
+  the same commutator is calibrated with the first fresh row 7:
+  old 6 has $k_6=0$ by the cubic and both corrected inputs vanish
+  there. Now $A\widetilde f$ at 8 is nonzero since $F\ne0$ and the
+  seam has only that overlap. Its only possible donor is 7; the
+  commutator at 8 therefore gives $c_7=g$. Both 7 and 8 are ghosts
+  since $g\notin\mathcal L$.
+
+With two repetitions among the seven ghosts other than 2, the number
+$q_G$ of $h$-active ghost labels is at most four. Indeed at most
+five labels exist, so the first five moments of $h\odot r$ force
+its pools zero. If $q_G=5$, all labels are $h$-active. At least
+three labels carry $r$: the first fresh clock outside $0,t,p$
+has zero cubic advance and hence a forced nonzero $r$. At least
+one such label is a singleton, since there are at most two repeated labels.
+That singleton has $h_i r_i\ne0$, a contradiction. The unchanged
+old §§4–5 now either exclude the case or give the actual
+grade-four revival to seven zeros.
+
+### Six ghost labels: a virtual compensation at the repeated clock
+
+Only the fresh old 6, different old 7 case without further ghost
+repetitions can remain. Old 6 is rough, with new $w=c_6\ne0,t,p$;
+old 7 is a ghost because its zero cubic advance would otherwise
+force $0$ or $p$, neither live there. If $q_G=5$, the five
+moments force all $h r$ pools zero, yet the two $r$-active singleton
+labels $t,w$ cannot both be $h$-inactive (six labels total).
+Thus after the old $q_G\le4$ exit take $q_G=6$. The $h r$ pools
+are a nonzero barycentric row on these six labels, so every
+singleton has $r_i\ne0$ and $h_i\ne0$. In particular old
+$v=c_7$ is nonzero.
+
+The first four nonorigin reverse rows are actual old 13–10:
+the possible compressed ghost copies or dormant ghosts at $p$
+are much earlier. The [same rear contrast](#the-actual-event-is-a-live-11-followed-in-reverse-by-its-ghost)
+puts $q$ at the reflected event 11/10. A ghost at 12
+would give $2(1-c_{13})=1-q$; its full product over distinct
+Lobatto assignments is **232 modulo 251**. Thus 12 is live.
+A ghost at 11 would then give
+$3z^2-4z(a_0+b_0)+6a_0 b_0=0$, with
+$a_0=1-c_{13}$, $b_0=1-c_{12}$, $z=1-q$ and all three
+distinct reflected interior Lobatto marks.
+The full product is **105 modulo 251**. So 11 is live and
+10 its only rough ghost peer. The ghosts other than 2 are
+3,4,5,6,7,8,10.
+
+Let $D_G$ be the six-label rough hull. The pooled $h k$ on that
+hull is $\mu_G/D_G'$; its pooled $h k^2$ divided by that
+nonzero row defines the response $R$ on each label. At the five
+singleton labels $R=k$; the [same two $h k^2$ moments](#barycentric-reconstruction-and-the-final-contradiction)
+give $\deg R\le3$. At $p$ this is
+a *pooled* response, not individual equality. To compensate,
+put on $p$ the virtual regular weight
+\[
+              \Delta=(h_4+h_5)R(p)-(h_4 k_4+h_5 k_5).
+\]
+Together with $h_iR(c_i)$ on the five nonterminal true live
+labels this defines a regular measure annihilating powers
+through four. Indeed adding it to the rough barycentric measure
+is exactly the grouped $h_iR(c_i)$ row. It is nonzero since the
+live $q$ has active $h$ and its ghost peer has $R(q)=k\ne0$.
+Hence it is $\mu_L/D_L'$ on the virtual regular hull
+$D_L=(X-p)D_0$, $D_0=XL_4/42$. In particular $R(0)\ne0$.
+
+As before put $K(X)=R(X)+X^2(X-p)/t^3$. The actual cubic reads
+give its three different zeros $t,w,v$. If $R(p)=0$, $K$ also
+vanishes at $p$ and is identically zero, contradicting $R(0)\ne0$.
+Thus $\deg K=3$ and $R$ is coprime to both hulls. With
+$S=D_0/[X(X-q)]$ and $\gamma$ the leading coefficient of $K$,
+\[
+          D_G=(X-g)(X-p)(X-q)K/\gamma,\qquad
+          D_L=X(X-p)(X-q)S .
+\]
+Apply the [same rational reconstruction](#barycentric-reconstruction-and-the-final-contradiction)
+to these hulls and the compensated read. The numerator after
+the common factors is nonzero at $p$ since $\mu_G S(p)\ne0$,
+so again $R=A_*S+B_* X(X-p)(X-g)$, with no need to determine
+the two constants.
+
+Indeed let $a=c_{13},b=c_{12}$; both are roots of $S$.
+For a live interior $x$, quadrature now gives
+\[
+ \rho(x)=\frac{2}{\mu_L}(x-p)R(x)M_x,\qquad
+ M_x=I_T[(1-T)D_0(T)/(T-x)].
+\]
+Here $B_*\ne0$, since $R(a)\ne0$. Equating the first two genuine
+rear readings by their divided-difference relation, cancel
+$B_*$ and multiply by $F$ to obtain
+\[
+ M_a a(1+q-2a)(a-p)^2(aF-G)
+   =M_b b(1+q-2b)(b-p)^2(bF-G).
+\]
+This polynomial and the mixed quadratic have no common root:
+the complete resultant product over the **24 ordered** Lobatto
+assignments is **232 modulo 251**. This closes the six-label case.
+
+The [one-place replay](erk10-lobatto-unordered.py) verifies every
+stated finite product. All four Lobatto roots reduce simply at
+251, and every assignment is included; the splitting field
+embeds into the local field there. The respective first
+polynomials in $p$ (the contact quadratic and the mixed quadratic)
+have unit leading coefficients. A hypothetical common $p$ root
+is therefore integral there and would give a common residue root
+even if the other polynomial drops degree. The tests are on
+fixed algebraic scalars, not a reduction of unknown tableau
+coefficients.

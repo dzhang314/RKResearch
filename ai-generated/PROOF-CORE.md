@@ -174,6 +174,16 @@ The DIRK quartic and the [ERK terminal cardinal](research/erk12-nine-row-rank-fi
 
 For complete rooted data, [minimal realization](research/canonical-rk-realization/PROOF.md) uses the stage algebra generated from the all-ones vector by extension and rooted sum. [The sharp finite cutoff](research/canonical-rk-realization/SHARP-EQUIVALENCE-HORIZON.md) applies the same two operations with a paid grade. One step splits stage classes by an actual weight vector; if the dimension increases by \(k\), all the new class indicators can be found at grade at most \(k(g+1)\) from grade \(g\). Explicit tableaux built by divided differences attain the resulting bound for detecting a nonzero raw rooted series. The full-series question is different from a classical order bound, and its exact detection cutoff still grows exponentially. A [positive-output same-matrix example](research/canonical-rk-realization/POLYNOMIAL-BLIND-SPOT.md) gives identical steps on every time-dependent quadratic-in-state field, yet a cubic field and a tree of order thirteen distinguish the two seven-stage methods.
 
+For a fixed polynomial degree in the state, the
+[restricted profile space](research/canonical-rk-realization/POLYNOMIAL-QUOTIENT.md)
+uses only the products allowed by that degree. It yields a smaller
+actual tableau by retaining independent stage coordinates, not just
+merging duplicates. The same argument identifies when quadratic tests
+already determine the whole rooted series: for a pair with invertible
+stage matrices, or for two explicit tableaux with every entry of the
+first subdiagonal nonzero. This concerns agreement at all orders,
+not order conditions through any fixed grade.
+
 ### Counting forward and backward in the same tableau
 
 The [balanced rank argument](research/DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends) applies the same compression to the forward weight vectors and the backward linear functionals. The polynomial pairing is the integral of the forward model against the reflected backward model. It makes each backward defect annihilate the forward span at the middle cut, so the two ranks add without counting any auxiliary coordinate.

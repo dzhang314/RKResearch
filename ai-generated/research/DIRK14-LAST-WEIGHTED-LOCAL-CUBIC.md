@@ -406,3 +406,8 @@ that fit. Then \(G-SR_*\) vanishes on eight labels, hence
 identically in degree at most seven. The same first-clean
 contrast with model \(R_*\) gives the contradiction. Hence
 \(\dim F_4=2\).
+
+In the eighteen-row prefix with invariant core one and
+\(\dim F_5=4\), the [saturated fifth-space proof](DIRK14-SATURATED-FIFTH-MASK.md)
+shows that the local cubic and the fourth-grade moving column cannot
+overlap on a physical stage. This does not exclude width 20.

@@ -1106,24 +1106,40 @@ not an unrestricted width-20 exclusion.
 
 
 
-### The saturated C(2) chart forces three zero diagonals
+### The saturated C(2) chart is impossible
 
-Keep the saturated real order-fourteen assumptions \(t=19,\kappa=2\)
-and \(C(2)\) used in the preceding count. The leading 19 stages must have
-**at least three zero diagonals**. More precisely, the nonorigin right
-kernel direction begins strictly before the nonorigin left kernel
-direction ends, with at least two distinct contributing clocks in between.
-No clock count or reverse-core dimension is assumed.
+A 20-stage real tableau of full rooted order 14 cannot satisfy
+\(t<u=20\), \(\kappa=2\), and \(C(2)\) together. The
+[saturation argument](#full-rooted-order-the-saturated-two-dimensional-kernel)
+already forces \(t=19\) and full \(E_{11}\). The remaining contradiction
+is between two statements about the same kernel directions: triangularity
+separates their supports, but the order conditions give a nonzero pairing.
 
-Choose a nonzero \(\mathbf v\in\ker L\) with \(v_1=0\), and
-\(\boldsymbol\ell\in\ker L^{\mathsf T}\) independent of \(\mathbf e_1\).
-Let \(i\) be the first nonzero coordinate of \(\mathbf v\), and \(j\) the
-last nonzero coordinate of \(\boldsymbol\ell\). Then \(i,j>1\).
-Triangularity and the diagonal of \(L\), which is \(-a_{kk}^2\), imply
-\(a_{ii}=a_{jj}=0\). The first stage is already zero by \(C(2)\).
+**Triangularity separates the supports.**
+Let \(B\) be the principal block of \(L\) on stages \(2,\ldots,t\).
+The first row of \(L\) is zero and \(L\mathbf1=0\), so its first column
+is minus the sum of the other columns. Thus \(\operatorname{rank} B
+=\operatorname{rank} L=t-2\), and \(B\) has nullity one.
+For any lower triangular matrix of nullity one, its right kernel begins
+at its last zero diagonal: set that coordinate to 1, all previous
+coordinates to 0, and solve the subsequent rows using their nonzero
+diagonals. By transposing and reversing the index order, its left
+kernel ends at its first zero diagonal.
+
+Choose \(\mathbf v
+e0\) in \(\ker L\) with \(v_1=0\), and
+\(oldsymbol\ell\in\ker L^{\mathsf T}\) independent of \(\mathbf e_1\).
+Their trailing coordinates span the right and left kernels of \(B\).
+Thus the first nonzero coordinate \(i\) of \(\mathbf v\) is no earlier
+than the last nonzero coordinate \(j\) of \(oldsymbol\ell\). Moreover
+\(a_{jj}=0\), since \(L_{jj}=-a_{jj}^2\). Therefore
+\(A^{\mathsf T}oldsymbol\ell\) is supported strictly before \(j\),
+and its pairing with every diagonal multiple of \(\mathbf v\) vanishes.
+
+**The order conditions give a nonzero pairing.**
 The odd cuts of the preceding count put \(\mathbf v\in E_3^P\).
 Write \(\mathbf v=g(C)\mathbf1+\mathbf f\) with \(\deg g\le3\) and
-\(\mathbf f\in F_3^P\). It remains to prove that the two supports genuinely overlap.
+\(\mathbf f\in F_3^P\).
 
 Here are the two scalar ingredients, both independent of the clock count:
 
@@ -1177,24 +1193,17 @@ and \((L\mathbf h)_s=-v_0^5/24\ne0\).
 Thus \(g\ne0\). The first row also gives \(g(0)=0\), so write
 \(g=xg_0\) with \(\deg g_0\le2\).
 
-The two supports can overlap only in rows \(i,\ldots,j-1\).
-For \(\deg r\le6\), \(r(C)\mathbf f\in F_9^P\), so their product has
-the exact scalar moments
+For \(\deg r\le6\), \(r(C)\mathbf f\in F_9^P\), so the same pairing
+has an exact integral formula:
 \[
-  \boldsymbol\mu^{\mathsf T}r(C)\mathbf v
+  oldsymbol\mu^{\mathsf T}r(C)\mathbf v
   =\int_0^1 x(1-x)^2r_2(x)g_0(x)r(x)\,dx .
 \]
-If at most one clock had a nonzero pooled coefficient of
-\(\boldsymbol\mu\odot\mathbf v\), let \(J\) be the product of
-\(X-a\) over those clocks (or \(1\) if none). Then
-\(r=r_2g_0J^2\) has degree at most six and vanishes at all contributing
-clocks. Its integral above would be
-\(\int_0^1 x(1-x)^2(r_2g_0J)^2\,dx>0\), a contradiction.
-Thus at least two distinct clocks contribute in the overlap.
-In particular \(j\ge i+2\); the three ordered zero positions are
-\(1<i<j\).
+Taking \(r=r_2g_0\), of degree at most four, makes the integral
+strictly positive. This contradicts the support separation.
+No clock count, number of literal zero diagonals, or reverse-core
+dimension is needed.
 
-This uses physical support, not just clock sums. The earlier
-[seven-clock proof](https://github.com/dzhang314/RKResearch/blob/7cc366b06/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#seven-clocks-before-the-later-zero-in-the-saturated-c2-case)
-is retained at its original revision. This is not an exclusion of all
-real twenty-stage tableaux.
+The earlier [three-zero consequence](https://github.com/dzhang314/RKResearch/blob/a3d761a998faf77ce7b674866cfdad8c8f23f5a0/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#the-saturated-c2-chart-forces-three-zero-diagonals)
+is retained at its original revision. The non-\(C(2)\) saturated case
+and other width-20 charts are not excluded by this argument.

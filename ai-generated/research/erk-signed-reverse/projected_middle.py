@@ -1,4 +1,4 @@
-"""Reconstruct the order 13 to 18 literals from the smaller reverse charts.
+"""Reconstruct the order 13 to 20 literals from the smaller reverse charts.
 
 This script explains the search witnesses. Independent verification is by
 verify.py --literal, which does not import this code or either constructor.
@@ -7,7 +7,7 @@ import argparse
 import json
 import sys
 from fractions import Fraction as F
-from math import factorial, lcm, prod
+from math import comb, factorial, lcm, prod
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -106,11 +106,49 @@ def rational_inverse(rows):
     return [r[n:] for r in a], None
 
 
+def end_reverse(p, seed, grid_id):
+    """Retain the lower decoder and omit two coordinates at the next degree."""
+    if p == 19:
+        from weighted_middle import prepare
+        b, ops, rows, _, h, hr, *_ = prepare(rk,15,peval,mul,vadd,sc,cardinal)
+        sites = [F(-2), F(-1,2), F(1,3), F(1,2)]
+        points, values = rk.prepend((ops, rows), [(1+v)/2 for v in sites], b)
+        h_op = lambda j: h([F(comb(j,k),2**j) for k in range(j+1)])
+        ro, rr = ops[:1]+points+[h_op], rows[:1]+values+[hr]
+        extra, row = ops[1], rows[1]
+        factor = [O,O]
+        labels = ([-12,-10,-8,*range(-6,8),9,12] if grid_id == 1 else
+                  [-13,-12,*range(-7,9),12])
+    else:
+        b, ro, rr = rk.long(9, True, seed, symmetric_last=True)
+        b, ro, rr = b[:25], ro[:7], [r[:25] for r in rr[:7]]
+        _, ops, rows = rk.long(8, True, seed, regular_grade8=True)
+        extra, row = ops[3], rows[3]
+        factor = H
+        radii = (1,2,3,4,5,6,7,8,12) if grid_id == 1 else (1,2,3,4,5,6,9,10,12)
+        labels = sorted([0]+[s*i for s in (-1,1) for i in radii])
+    d0 = decoder(ro+[extra], rr+[row], len(b))
+    # The two omitted coordinates use monic null polynomials in v=2y-1.
+    def centered(op,j):
+        return sum(comb(j,k)*(-1)**(j-k)*2**k*op(k) for k in range(j+1))
+    n = len(ro)
+    m = [[centered(f,j) for j in range(n)] for f in ro]
+    missing = []
+    for i in range(n,n+2):
+        coeff, _ = rk.solve(m, [-centered(f,i) for f in ro])
+        missing.append(pad(coeff,i)+[O])
+    high = [[Z]*j+factor for j in range(8)]
+    return b, d0, missing, high, [F(i,6) for i in labels], [-F(2), *ds.S, F(2)]
+
+
 def higher_charts(p, grid_id):
-    """One more forward grade; keep six reverse observations for orders 17 and 18."""
+    """Use the original forward matrices and vary only the reverse interpolation."""
     seed = json.loads((BASE.parent / "erk-eleven-twelve-moment-splice/paid9-seed.json").read_text())
-    a, ops, rows = rk.long(p-9, False, seed, regular_grade8=(p == 17))
+    a, ops, rows = rk.long(8 if p == 17 else 9, False, seed, regular_grade8=(p == 17))
     fd = decoder(ops, rows, len(a))
+    pins = [(-2487,-6632,1473,3928,5433,14488,9393,25048)]
+    if p >= 19:
+        return a, fd, *end_reverse(p, seed, grid_id), pins
     reverse, ops, rows, centers, weights = grade_six(F(1,2))
     sites = [F(-1,2), F(-1,3), F(1,3)]
     if p == 17:
@@ -120,7 +158,6 @@ def higher_charts(p, grid_id):
     else:
         grid = ds.GRID if grid_id == 1 else [F(i,6) for i in range(-9,10) if abs(i) != 8]
         late = (*ds.S, -F(3,2), F(3,2))
-        pins = [(-2487,-6632,1473,3928,5433,14488,9393,25048)]
     points, values = rk.prepend((ops, rows), [(1+v)/2 for v in sites], reverse)
     contrast = lambda j: dot(weights, [((1+u)/2)**j for u in centers])
     keep = 5-len(sites)
@@ -226,12 +263,21 @@ def literal(p, grid_id):
     for x in grid:
         if x not in live:
             append(x, w[x], zeros)
-    for x in late:
-        base = sc(cardinal(late, x), O/peval(bound, x))
-        e = mul(bound, base)
+    # At orders 19 and 20 only the lower source interpolation also needs -1.
+    lower = [-O]+list(late) if p >= 19 else late
+    boundary = BOUND if p >= 19 else bound
+    for x in lower:
+        base = sc(cardinal(lower,x), O/peval(boundary,x))
+        e = mul(boundary, base)
         offset = [-sum(w[u]*peval(e, u)*mask[u][i] for u in live)
                   for i in range(len(missing))]
-        e = pin_quotient(pins, late, base) if p >= 17 else vadd(e, sc(top, -pin(e)/pin(top)))
+        if p < 17:
+            e = vadd(e, sc(top, -pin(e)/pin(top)))
+        elif x not in late:
+            e = [Z]
+        else:
+            base = sc(cardinal(late,x), O/peval(H,x)) if p >= 19 else base
+            e = pin_quotient(pins, late, base)
         values = [mean(mul(e, prim(q))) for q in high]+zeros
         taps = [dot(values, column) for column in zip(*recovery, strict=True)]
         append(x, O, offset, taps)
@@ -251,7 +297,7 @@ def literal(p, grid_id):
         old = [c-dot(t,col) for c,col in zip(row_for_x(fd,u), zip(*points), strict=True)]
         a.append(old+t[:i])
     out, b, _ = rk.merge(a, [Z]*nf+beta)
-    assert len(out) == {13:29, 14:32, 15:38, 16:44, 17:50, 18:57}[p] - bool(grid_id)
+    assert len(out) == {13:29, 14:32, 15:38, 16:44, 17:50, 18:57, 19:64, 20:70}[p] - bool(grid_id)
     d = lcm(*(v.denominator for row in out for _,v in row), *(v.denominator for v in b))
     assert grid_id or rk.paid_integer(d)
     return dict(A=[[str(dict(row).get(j,Z)) for j in range(i)] for i,row in enumerate(out)],
@@ -260,12 +306,12 @@ def literal(p, grid_id):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("p", type=int, choices=range(13,19))
+    parser.add_argument("p", type=int, choices=range(13,21))
     parser.add_argument("--grid", type=int, choices=(1,2), default=0,
                         help="one of the two shorter rational constructions")
     args = parser.parse_args()
     if args.p == 15 and args.grid:
         parser.error("order 15 takes no --grid")
-    if args.p == 18 and not args.grid:
-        parser.error("order 18 requires --grid 1 or --grid 2")
+    if args.p >= 18 and not args.grid:
+        parser.error("orders 18–20 require --grid 1 or --grid 2")
     print(json.dumps(literal(args.p, args.grid), indent=2))

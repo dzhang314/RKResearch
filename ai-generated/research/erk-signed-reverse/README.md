@@ -15,6 +15,21 @@ For each order below, the construction gives an explicit Runge–Kutta method wi
 | 19 | 64 | [64](order-19-factorial-64/tableau-19-factorial-64.json) |
 | 20 | 70 | [70](order-20-factorial-70/tableau-20-factorial-70.json) |
 
+The same construction gives the following widths over narrower
+coefficient domains. Here admissible means the corresponding
+factorial is invertible.
+
+| Order | All admissible rings | Admissible fields, local rings, finite-characteristic rings |
+|---:|---:|---:|
+| 13 | 29 | [28](FACTORIAL-ORDERS-13-14.md#one-fewer-stage-over-fields-and-local-rings) |
+| 14 | 32 | [31](FACTORIAL-ORDERS-13-14.md#one-fewer-stage-over-fields-and-local-rings) |
+| 15 | [38](order-15-factorial-38/README.md) | 38 |
+| 16 | 44 | [43](FACTORIAL-ORDER-16.md) |
+| 17 | 50 | [49](FACTORIAL-ORDERS-17-18.md) |
+| 18 | 57 | [56](FACTORIAL-ORDERS-17-18.md) |
+| 19 | 64 | [63](FACTORIAL-ORDERS-19-20.md) |
+| 20 | 70 | [69](FACTORIAL-ORDERS-19-20.md) |
+
 The [proof](CONSTRUCTION.md) uses a short reverse chart and two copies of each donor, with weights +1 and −1. The two copies have identical reverse reads, so their contributions cancel in the adjoint order calculation. Only the copy of weight +1 supplies donor columns. The other copy has a pure primitive row in the forward tableau and merges with an existing row at its clock. The [shorter scalar grids](SHORT-SYMMETRIC-GRIDS.md) use one or two next-order defects to show exact order, without needing an inverse of the next order. Order eleven uses the [eight-row reverse chart through size five](SHARP-PAID-ERK-GRADE-FIVE.md).
 
 - `python construct.py 13` rebuilds the former 30-stage literal JSON for order 13, using exact rational arithmetic and the pinned order-nine seed. The original tableaux at the other orders use the same command with a different number. The current tableaux at orders 12, 15, 17, 18, 19, and 20 have separate constructors below.

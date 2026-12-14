@@ -6,6 +6,7 @@ Examples at current stage counts: ERK orders 1–4; DIRK orders 1, 2, 4, 5, 6 an
 - [Exact 38-stage ERK order fifteen](../../research/erk-signed-reverse/order-15-factorial-38/README.md): one tableau over every nonzero commutative ring inverting 15!, verified by exact arithmetic, not Lean.
 - [Exact ERK order sixteen in 43 stages](../../research/erk-signed-reverse/FACTORIAL-ORDER-16.md): a denominator pair over admissible fields, local rings, and finite-characteristic rings; one 44-stage tableau over all rings inverting 16!.
 - [Exact ERK orders seventeen and eighteen in 49 and 56 stages](../../research/erk-signed-reverse/FACTORIAL-ORDERS-17-18.md): denominator pairs with the same coverage; a single 50-stage order-17 tableau works over every ring inverting 17!.
+- [Exact ERK orders nineteen and twenty in 63 and 69 stages](../../research/erk-signed-reverse/FACTORIAL-ORDERS-19-20.md): denominator pairs over admissible fields, local rings, and finite-characteristic rings; universal widths remain 64 and 70.
 - [Exact rational DIRK order twelve in 17 stages](../../research/dirk12-seventeen-rational-boole/README.md): the current rational upper bound.
 
 - [Exact 18-stage DIRK order twelve over every nonzero commutative ring inverting 12!](../../research/dirk12-eighteen-factorial-boole/README.md): the current single-tableau uniform upper bound.

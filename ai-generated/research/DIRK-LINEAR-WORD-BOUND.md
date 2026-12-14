@@ -1238,9 +1238,24 @@ The endpoint terms vanish since \(g(0)=0=T(1)\). If \(a\ge2d+1\), choose \(q=Rg'
 
 Even at \(a=2d\) the conclusion holds. If \(g\ne0\), \(Rg'\) is a nonzero degree-\((d+1)\) orthogonal polynomial for \((1-x)^{B+1}\,dx\), by (19) and the bound on its degree. Its roots are all simple and interior, by the sign-change test. In particular \(R\) is quadratic and \(g'\) has \(d-1\) distinct roots disjoint from those of \(R\). Gaussian quadrature at the roots of \(Rg'\) is exact through degree \(2d+1\), by dividing by this orthogonal polynomial and interpolating the remainder; its weights are positive by integrating the squared cardinals. In the primitive tests choose degree-\((d-2)\) cardinals on the \(g'\)-roots. The \(R\)-nodes drop out, forcing \(g\) to vanish at each root of \(g'\). Together with \(g(0)=0\), the double roots would give \(\deg g\ge2d-1>d\). This proves the support test.
 
-**The grade-five consequence.** If \(r_5=9\) and \(r_8=t-3\), (15) pays a grade-ten left row. The canonical last-zero vector would be pure if it were in \(E_5^P\), by the test with \((a,d)=(10,5)\). Here \(F_5^P\) has dimension three by anchored separation, and \(F_4^P\) has dimension two by pure nonplateau. Also \(\nu_3\ge2\) since \(\dim E_3^P=5\) and \(LE_3^P\subseteq F_5^P\); hence the last zero is after the origin. If the pure suffix vector is not in \(F_4^P\), it spans \(F_5^P/F_4^P\), making the crop of \(F_4^P\) before \(z\) invariant under \(A,C\). If it is in \(F_4^P\), the cubic line gives the same invariance. This crop has dimension at most two and contains \(\mathbf c\) by the cubic observation.
+**A crop consequence.** Suppose a leading crop carries such a grade-ten
+left row with \(B=1\), and its last zero diagonal lies after the origin.
+If its fifth pure space has dimension at most three, the canonical
+last-zero vector cannot belong to \(E_5\). Otherwise (18)–(19) make it
+pure and show \(\ell_z=0\); restriction before \(z\) loses one pure
+direction but retains the left row and its scalar action. In that
+smaller crop the test \(xp(x)\) requires a nonzero clock. The cubic
+defect then spans a nonzero line by \(C(2)\). A pure plateau from grade
+three to five would give an \(A,C\)-invariant pure space containing the
+cubic, hence containing \(\mathbf c\) by the cubic observation.
+Testing \(p(C)\mathbf c\) would give zero instead of the positive
+integral of \(x(1-x)p^2\). The smaller crop therefore has at least
+three pure directions through grade five, a contradiction.
 
-A nonzero anchored grade-three kernel vector lies in this crop of \(F_4^P\), since its scalar profile is a clock multiple of \(\mathbf c\) and its pure part is cubic. It is supported there on at most one clock: if the invariant crop has two clock components, projecting \(\mathbf c\) to the first nonzero clock gives its constant indicator line, and the debut of the nonzero diagonal of \(L\) kills the coefficient of that line. Initial zero-clock rows vanish by causality. Let \(H\) have degree at most one, nonzero and vanishing at the remaining clock if needed. Testing with the transpose advance and clock multiplier \(H^2 Rg_0\), of degree at most six for the grade-three profile \(xg_0\), gives zero by support but the positive value \(\int_0^1x(1-x)^2(HRg_0)^2\,dx\). Thus the canonical last-zero vector does not belong to \(E_5^P\), and \(\nu_5<\kappa\).
+In particular, when \(r_5=9\) and \(r_8=t-3\), (15) pays the required
+grade-ten density and the anchored split gives \(f_5=3\).
+Since \(LE_3^P\subseteq F_5^P\), \(\nu_3\ge2\), so the last zero is
+after the origin. Thus \(\nu_5<\kappa\).
 
 ### A pure grade-six direction would pull the kernel back to grade four
 
@@ -1258,7 +1273,7 @@ In the normalized real terminal-one \(C(2)\) width-20 full rooted order-14 chart
 \[
                          t=18,\quad \kappa=3,\quad (r_4,\nu_4,r_8)=(7,2,15)
 \]
-is impossible. We will reduce the nonpure grade-six direction to a boundary row, then use its positive weighted output to repeat the support square on the first 12 stages.
+is impossible. We use its nonpure grade-six direction and the grade-ten left density to construct seven independent annihilators of a space of codimension six.
 
 The preceding pullback gives a nonpure canonical last-zero vector \(\mathbf v\in E_6^P\setminus E_5^P\), so \(\nu_5=2\). The anchored cut \((5,6)\) gives \(r_7\ge r_5+5\). The prefix ranks cannot plateau through grade ten: an invariant annihilator at such a plateau would contain both normalized reverse seeds \(D_2=0,D_3\) and hence \(\mathbf w\), by the [two-seed lemma](../lean/RKCert/ReviewedNative/DIRKSeedReduction.lean#L125-L154), contrary to the constant pairing. Here \(Y=I-C,\ N=A^{\mathsf T}\), and \(D_k=NY^{k-1}\mathbf b-Y^k\mathbf b/k\). Hence \(r_7\le14\), while the six anchored clock columns and strict pure growth give \(r_5\ge9\). It follows that \(r_5=9,\ r_7=14\); also \(\nu_3=2\) since \(LE_3^P\subseteq F_5^P\) has ambient dimension three. The cut \((7,4)\) gives \(r_9\ge16\); the nonzero terminal coordinate of \(\mathbf d=D_3\in\operatorname{Ann}E_{10}^P\) and strict growth give \(r_9=16,r_{10}=17\).
 
@@ -1286,7 +1301,7 @@ Indeed the intersection consists of \(Up/D\) times polynomials of degree at most
 
 We will repeatedly use the following physical consequence of these scalar moments. The pooled weights \(w_i v_i\) on the actual clocks realize \(M\) through degree six, since \(6+1+6=13\). They are nonzero by \(M(G)>0\), and have no mass at clock 1; multiplying by any power of \(1-x\) preserves their distinct live clock count. If such a nonzero pooled row annihilates \(\mathcal P_j\) within this budget, it has at least \(j+2\) live clocks by interpolation, each needing a distinct physical row. Here nonzero pooled weights, not the original dimension of any column space, are counted.
 
-**If \(K=0\).** For \(D=x-b\), \(U_2(b)=\alpha(1-b)^4/30\ne0\) with \(R(x)=\alpha(x-b)^2\). Thus (20)–(21) kill all of \(\mathcal P_6\), impossible by \(M(G)>0\). Otherwise \(D=(1-x)^k\), and \(k<m\) gives the positive test \(M(DG)\) in (21). Consequently \(k=m\), \(p\) is proportional to \((1-x)^m\), and \(M((1-x)^m q)=0\) through degree four in \(q\). This pays even for \(m=2\), since the clock multiplier has degree \(m+4\le6\). At least six weighted-live clocks occur from \(z\) onward, so \(z\le13\).
+**If \(K=0\).** For \(D=x-b\), \(U_2(b)=\alpha(1-b)^4/30\ne0\) with \(R(x)=\alpha(x-b)^2\). Thus (20)–(21) kill all of \(\mathcal P_6\), impossible by \(M(G)>0\). Otherwise \(D=(1-x)^k\), and \(k<m\) gives the positive test \(M(DG)\) in (21). Consequently \(k=m\), \(p\) is proportional to \((1-x)^m\), and \(M((1-x)^m q)=0\) through degree four in \(q\). This pays even for \(m=2\), since the clock multiplier has degree \(m+4\le6\). At least six weighted-live clocks occur from \(z\) onward, so at least five occur strictly after it.
 
 **If \(K\ne0\).** Comparing the common polynomial \(Up/D\) in (20) forces \((U/D)(a)=0\). By coprimality \((p/D)(a)\ne0\), and (21) becomes
 \[
@@ -1295,34 +1310,57 @@ We will repeatedly use the following physical consequence of these scalar moment
 \]
 If \(D=(1-x)^k\) and \(a\ne1\), then \(R=(x-a)H\) with \(\deg H\le1\). The endpoint factor \(D\) divides \(U_2,U_3\), and the tests \(U_2/D,U_3/D\) force both primitives of \(T\) to vanish at \(a\). Equivalently \((1-x)^2(x-a)H\) integrates to zero on the interval from \(a\) to 1 against \(1,x-a\). Testing against \(H\) contradicts the positive oriented integral of \((1-x)^2(x-a)H^2\), including \(a>1\) where both the sign and orientation reverse. For a double root \(b\ne1\), if \(a=b\) the formula is \(M(Q)=\lambda Q'(b)+\eta Q(b)\) on \(\mathcal P_6\). The two tests \(U_2,U_3\) are independent there: \(U_2(b)\ne0\) and \(U_2U_3'-U_3U_2'=-U_2^2\) at \(b\), by differentiating the primitives. If \(a=1\), the formula is a sum of evaluations at \(1,b\); \(U_2(1)=0\ne U_2(b)\) kills the second atom, and \(Q=(1-x)G\) then gives a positive contradiction. These are the only possible roots of \(U/D\) in the double-root case. Thus \(a=1,\ D=(1-x)^k\). Testing \(Q=(1-x)q\) for \(\deg q\le3\) now gives five weighted-live clocks strictly after \(z\), since \(k+1+3\le6\) and \(w_z=0\).
 
-#### A positive weighted prefix and its shorter output
+#### Five tail evaluations and two supported annihilators
 
-We use a low-grade version of the [weighted reverse count](#weighted-word-conditions-and-the-last-contributing-stage). A positive scalar density \((1-x)^B\) paid through grade \(h=9\) or \(10\), on a leading \(C(2)\) crop with zero first row, gives \(\dim E_5\ge9\) by the anchored split and pure growth. Its weighted reverse flag through level \(h-6\) annihilates grade five at \(5+(h-6)+1=h\). By the same two-seed nonplateau argument the flag has dimension at least \(h-6\) if its first space is nonzero. Thus its last live row is at least \(h+3\). At \(h=10\), the same count holds even if the first space is zero: then the zeroth and first seeds vanish, forcing the last live clock to be 1 and its diagonal zero. Every reverse seed and advance vanishes at that coordinate. Its axis is not in \(E_5\), since an anchored scalar profile \(xQ\), \(\deg Q\le4\), tested against \((1-x)Q(x)\) at grade ten would have nonzero positive square unless \(Q=0\), while the axis vanishes under this test. If \(Q=0\), the constant pairing contradicts the nonzero terminal weight. This axis supplies the missing dimension. Only this low-grade reverse count is used, not the high-order stage bound.
+Suppose the codimensions of \(E_6^P,E_9^P,E_{10}^P\) on the prefix
+are \(6,2,1\), respectively, as they are here. The boundary moments give
+at least five distinct weighted-live clocks strictly after \(z\):
+if \(K=0\) there are six from \(z\) onward, and if \(K\ne0\) all five
+are already strictly after it. We show that the annihilator of
+\(E_6^P\) then contains seven independent vectors.
 
-For \(K=0\) the Beta output is supported strictly before \(z\). Its grade-ten count needs 13 rows, forcing \(z\ge14\) and contradicting \(z\le13\). Thus \(K\ne0\), and there are at least five weighted-live clocks after \(z\).
-
-The actual tail now forces a single Beta power and gives its first adjoint exactly. With \(P(y)=p(1-y)\), the rank \(r_{10}=17\) gives \(\boldsymbol\ell=P(Y)\mathbf w-\gamma\mathbf d\), where \(\gamma\ne0\) because \(\ell_z\ne0=w_z\). For \(i>z\), \(d_i=P(y_i)w_i/\gamma\). At least three of the five live clocks therefore have nonzero \(d_i\), proving that \(\mathbf d,Y\mathbf d\) span \(\operatorname{Ann}E_9^P\). Write \(D_4=T_1(Y)\mathbf d,\ N\mathbf d=S_1(Y)\mathbf d\), with \(T_1,S_1\) affine, using the actual reverse grade-nine payments. From \(D_2=0\) and the two higher rows,
+Put \(P(y)=p(1-y)\) and \(\mathbf d=D_3\). As \(d_t\ne0\) and \(D_3\)
+annihilates \(E_{10}^P\), write
+\(\boldsymbol\ell=P(Y)\mathbf w-\gamma\mathbf d\).
+On the tail, \(\gamma d_i=P(y_i)w_i\). Thus \(\gamma\ne0\) and
+\(\mathbf d\) is nonzero at at least three distinct clocks. In particular
+\(\mathbf d,Y\mathbf d\) span \(\operatorname{Ann}E_9^P\);
+\(D_4,N\mathbf d\) are both affine multiples of \(\mathbf d\) because
+they also annihilate \(E_9^P\). From \(D_2=0\) and the two higher
+reverse rows we have
 \[
- N\boldsymbol\ell=Y\widetilde P(Y)\mathbf w-\gamma V(Y)\mathbf d,\qquad
- \widetilde P(y)=\sum_{i=0}^2 P_i y^i/(i+2),\qquad
- V=S_1-(P_1+P_2T_1)/\gamma ,
+ N\boldsymbol\ell=Y\widetilde P(Y)\mathbf w-\gamma V(Y)\mathbf d,
+ \qquad
+ \widetilde P(y)=\sum_{i=0}^2 P_i y^i/(i+2),\qquad \deg V\le1 ,
 \]
-where \(P_i\) are the coefficients of \(P\). Since \(N\boldsymbol\ell=0\) on the tail, \(y\widetilde P(y)=V(y)P(y)\) at the five distinct live clocks. This is an identity by degree at most three. \(\widetilde P\) and \(P\) have the same order of vanishing at zero, so \(V\) is proportional to \(y\), and the distinct factors \(1/2,1/3,1/4\) force \(P\) to be a monomial. Scale \(P(y)=y^m\). The same identity gives \(N\boldsymbol\ell=Y\boldsymbol\ell/(m+2)\) on the whole prefix, not only the tail.
+where \(P_i\) are the coefficients of \(P\). Since \(N\boldsymbol\ell\)
+vanishes on the tail, \(y\widetilde P(y)=V(y)P(y)\) at five distinct
+weighted-live clocks. Both sides have degree at most three, so this
+is an identity. Comparing vanishing orders at zero and then
+coefficients makes \(V\) a multiple of \(y\) and \(P\) a monomial.
+Scale \(P(y)=y^m\). We obtain \(N\boldsymbol\ell=Y\boldsymbol\ell/(m+2)\)
+on the whole prefix. Also \(d_i\ne0\) at all five live clocks because
+\(w_i\ne0\) implies \(y_i\ne0\). Thus
+\(\mathbf d,Y\mathbf d,\ldots,Y^4\mathbf d\) annihilate \(E_6^P\)
+by \(6+4=10\) and are independent even on restriction past \(z\).
 
-The grade-ten Beta count gives \(z\ge13\), while the five strictly later live clocks give \(z\le13\), so \(z=13\). Now set
-\begin{equation}
-           \boldsymbol\mu\coloneqq Y\boldsymbol\ell,\qquad
-           N\boldsymbol\mu=Y\boldsymbol\mu/(m+3).
-\end{equation}
-The second identity follows from \(L^{\mathsf T}\boldsymbol\ell=(YN-NY-N^2)\boldsymbol\ell=0\) and the exact first adjoint. Since \(c_z=1\), the new output is supported on the first 12 rows and pays the density \((1-x)^{m+2}\) through grade nine by one clock advance. Both the scalar action and adjoint law transfer by causality.
+Set \(\boldsymbol\mu=Y\boldsymbol\ell\), supported through \(z\).
+It pays the density \((1-x)^B\) through grade nine, \(B=m+2\).
+The adjoint and \(L^{\mathsf T}\boldsymbol\ell=0\) give
+\(N\boldsymbol\mu=Y\boldsymbol\mu/(B+1)\). At its last live index
+\(j\), \(y_j\ne0\) and \(a_{jj}=y_j/(B+1)\). Thus the first
+weighted seed in (13) satisfies
+\((h_1)_j=y_j^2\mu_j/(B+1)\ne0\).
+The span of \(\mathbf h_1,\mathbf h_2,Y\mathbf h_1,N\mathbf h_1\)
+has dimension at least two by (14): if it were a line, it would
+contain both seeds and be invariant under \(Y,N\); it would therefore
+contain \(Y\boldsymbol\mu\), whose integral on the constant is nonzero.
+These four rows annihilate \(E_6^P\) by grade-nine payment and are
+supported through \(z\). Together with the five tail-independent
+annihilators, they contradict codimension six.
 
-On this 12-row crop \(Q\), set \(B=m+2\) and let \(j\) be the last live coordinate of \(\boldsymbol\mu\). It has \(y_j\ne0\), and the exact adjoint gives \(a_{jj}=y_j/(B+1)\). The first weighted seed \(\mathbf h_1=(B+2)NY\boldsymbol\mu-Y^2\boldsymbol\mu\) has entry \(y_j^2\mu_j/(B+1)\ne0\). The grade-nine prefix count with nonzero first space forces \(j=12\) and \(\dim E_5^Q=9\). This seed is nonzero at row 12, where the commutator diagonal is nonzero, and belongs to \(\operatorname{Ann}E_7^Q\) at \(7+1+1=9\).
-
-#### Repeat the support test on the 12-row crop
-
-By (17) and \(\ell_z\ne0\), the crop \(Q\) has nullity \(\kappa-1=2\); the two grade-three right-kernel directions of \(P\) restrict injectively and exhaust it. In particular \(\nu_5^Q=2\). Apply (15) on \(Q\) at \(a=7,d=2,h=9\), with endpoint credit from \(\mathbf h_1\). It pays a nonzero degree-two-or-lower left density, since \(2+2+2+9-2-12=1\). Its scalar density through grade seven is \((1-x)^B p(x)\), and its transpose density through grade six is \((1-x)^{B+1}R(x)\), with \(R\ne0\).
-
-The canonical last-zero vector of \(L_Q\) is anchored and belongs to \(E_3^Q\). Use (18)–(19) at \(d=3,a=7\): the rooted square is grade six, and \(q=Rg'\) in (19) has degree at most four, paid at grade seven. Hence the vector is pure. But the cubic line has nonzero commutator image at its first nonzero clock, so \(F_3^Q\cap\ker L_Q=0\). This is the contradiction.
+This replaces the separately counted
+[12-row crop proof](https://github.com/dzhang314/RKResearch/blob/94236861b3dd405b0383abc7cf68480ca787261d/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#repeat-the-support-test-on-the-12-row-crop).
 
 <a id="the-remaining-equality-tuple-requires-a-zero-jordan-chain"></a>
 
@@ -1350,3 +1388,43 @@ The [full grade-six ingress](dirk14-width-twenty-original-terminal-rank-ingress/
 This uses the full ordinary grade-\((6,7)\) product and full anchored grade-seven separation, not just low ranks or the zero-chain identities. Together with the already excluded other two equality tuples, it gives \(t+2\kappa\ge25\) in the normalized real terminal-one \(C(2)\), width-20 branch with \(\kappa\ge3\); if \(\kappa=3\) then \(t=19\). It does not claim that every width-20 tableau is in that branch.
 
 The [earlier degree-eight and zero-chain analysis](https://github.com/dzhang314/RKResearch/blob/65c55a9785c912eb0b2645a9da6dcf1170784036/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#the-remaining-equality-tuple-requires-a-zero-jordan-chain) is preserved at its original revision; this exit does not need it.
+
+### The high grade-six rank is impossible at \(t=19,\ \kappa=3\)
+
+Keep the same real terminal-one \(C(2)\) hypotheses. If \(e_6=13\),
+the terminal coordinate vector is not in \(E_6\): an anchored
+degree-six polynomial part would be zero by testing
+\((1-x)p(x)^2\) at grade thirteen, and a pure terminal vector would
+contradict \(b_{20}\ne0\). Hence \(r_6=13\).
+The literal zero row and ordinary anchored separation give
+\(f_6=6\), so strict pure growth gives \(e_7\ge15\).
+The [terminal rank cap and mark](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#2-the-minimal-cubic-obstruction-pays-one-more-terminal-rank)
+give \(e_7=15\) and a terminal coordinate vector in \(E_7\).
+The even cut gives \(16\le r_6+6-\nu_6\le r_8\le t-3=16\).
+Thus \(\nu_6=3,\ r_8=16\); the mark gives \(e_8=17\).
+The next three strict gains force the staircase
+\((e_6,\ldots,e_{11})=(13,15,17,18,19,20)\).
+In particular \(r_9=17,r_{10}=18\).
+
+Formula (15) pays the grade-ten left density, and
+\(3\le f_5\le1+\nu_5\le4\) by \(LE_5^P\subseteq F_7^P\).
+Let \(\mathbf v\) be the canonical last-zero vector, in \(E_6^P\)
+since \(\nu_6=3\). If \(f_5=3\), the crop consequence of
+(18)–(19) keeps \(\mathbf v\) out of \(E_5^P\), so \(\nu_5=2\).
+If \(f_5=4\), then \(\nu_5=3\) and that same test makes \(\mathbf v\)
+pure in \(F_5^P\). In both cases \(LE_5^P=F_7^P\).
+If \(\mathbf v\) were pure, write \(\mathbf v=L\mathbf u\) for
+\(\mathbf u\in E_5^P\). Formula (17) transfers the left row to the
+strict predecessor of \(z\), whose nullity stays three.
+Two independent grade-five kernel directions restrict from the
+prefix; the restriction of \(\mathbf u\) supplies a third because it
+fails the row-\(z\) extension test. The predecessor fifth pure rank
+is at most three, losing \(\mathbf v\) if it was four. The whole
+cropped kernel would now lie in \(E_5\), contradicting the crop
+consequence.
+
+Thus \(\mathbf v\) is nonpure. Apply the same
+[boundary moments](#the-boundary-moments) and
+[five-plus-two annihilator argument](#five-tail-evaluations-and-two-supported-annihilators):
+\((19-r_6,19-r_9,19-r_{10})=(6,2,1)\) again. This excludes the high
+rank in the stated chart, not unrestricted width twenty.

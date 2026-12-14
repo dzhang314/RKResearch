@@ -1,0 +1,29 @@
+order_fork : ∀ (i h r : ℕ), ↑(fork i h r).order = 1 + i + h + r
+'RKResearch.Certified.UnitSpine.order_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+@weighted_prefixes : ∀ {R : Type u_1} {n : ℕ} [inst : CommRing R] {A B : Matrix (Fin n) (Fin n) R} {b c : Fin n → R},
+  Spine A →
+    Spine B →
+      (∀ (t : Fin n), b ⬝ᵥ RKResearch.Φ (tall ↑t) A = c ⬝ᵥ RKResearch.Φ (tall ↑t) B) →
+        (∀ (t : Fin n),
+            Paid b t →
+              ∀ h ≤ t,
+                ∀ (i : ℕ),
+                  0 < i →
+                    i ≤ ↑h →
+                      b ⬝ᵥ RKResearch.Φ (fork i (↑h) (↑t - ↑h)) A = c ⬝ᵥ RKResearch.Φ (fork i (↑h) (↑t - ↑h)) B) →
+          ∀ (t : Fin n), b t = c t ∧ ∀ k ≤ t, ∀ (j : Fin n), b t * A k j = b t * B k j
+'RKResearch.Certified.UnitSpine.weighted_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@all_trees : ∀ {R : Type u_1} {n : ℕ} [inst : CommRing R] {B : Matrix (Fin n) (Fin n) R} {c : Fin n → R} {m : ℕ}
+  {M : Matrix (Fin m) (Fin m) R} {w : Fin m → R} (nm : n ≤ m),
+  Spine M →
+    Spine B →
+      (∀ (t : Fin m), w ⬝ᵥ RKResearch.Φ (tall ↑t) M = c ⬝ᵥ RKResearch.Φ (tall ↑t) B) →
+        (∀ (t : Fin n),
+            Paid (w ∘ Fin.castLE nm) t →
+              ∀ h ≤ t,
+                ∀ (i : ℕ),
+                  0 < i →
+                    i ≤ ↑h →
+                      w ⬝ᵥ RKResearch.Φ (fork i (↑h) (↑t - ↑h)) M = c ⬝ᵥ RKResearch.Φ (fork i (↑h) (↑t - ↑h)) B) →
+          ∀ (T : RKResearch.FiniteRootedTree), w ⬝ᵥ RKResearch.Φ T M = c ⬝ᵥ RKResearch.Φ T B
+'RKResearch.Certified.UnitSpine.all_trees' depends on axioms: [propext, Classical.choice, Quot.sound]

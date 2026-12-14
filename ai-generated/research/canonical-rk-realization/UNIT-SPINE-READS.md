@@ -38,6 +38,9 @@ Without any annihilator decisions, pay every level: the fixed list has
 $m+\binom{n+1}3$ reads. Longer extensions of these forks vanish on both
 equal-width prefixes by strict triangularity.
 
+The [Lean theorem](../../lean/audit/unit-spine/README.md) certifies
+this implication over commutative rings on both supported pins.
+
 ## Proof by descending output index
 
 The vector $\mathbf p_h$ vanishes below index $h$, and $\mathbf p_h(h)$ is a unit:
@@ -81,6 +84,10 @@ $$
 Descend through $i=k-1,\ldots,0$. Entries with $j<i$ vanish, entries
 with $j>i$ have already been cleared, and $\mathbf p_i(i)$ is a unit.
 This proves (4). Conversely, full agreement includes all listed tests.
+
+The [optimal fixed-list theorem](FIXED-SPINE-LISTS.md) gives the exact
+number and maximum order for each coefficient ring when the list must
+be chosen without seeing the tableau.
 
 ## Exact coordinates and optimality at fixed active width
 

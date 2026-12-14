@@ -1,8 +1,8 @@
 # Stage lower bounds from time-dependent linear equations
 
 The same local matrix estimate counts forward and backward defects.
-Used from both ends, it gives stronger written bounds than the
-one-sided estimate below. The results need only the order conditions
+Used from both ends, it gives stronger bounds than the one-sided
+estimate below. The linear-word bounds are verified in Lean. The results need only the order conditions
 for time-dependent linear systems, except for the stated one-stage
 surplus for full rooted order.
 
@@ -29,9 +29,11 @@ word conditions through order \(p\) imply
  s\ \ge\ \left\lceil p/2\right\rceil+1+
        \sum_{d_k\le q}(p+1-2d_k).
 \]
-For ERK at \(p\ge10\), add one under ordinary rooted order. These are written deductions, not new Lean certificates. They extend the existing local lemmas and
-use ordinary output moments, not a
-shifted Beta density.
+The [Lean theorem](../lean/RKCert/ReviewedNative/Chronological/WordRankBudget.lean)
+checks this bound over nonzero commutative unital rings for both forms
+of triangularity and both parities. For ERK at \(p\ge10\), the
+additional one-stage surplus under ordinary rooted order remains a
+written deduction. See the [typed replay](anchored-chronological-rank/REPLAY.md#two-sided-rungekutta-stage-bounds).
 
 ### Pairing the two filtrations
 

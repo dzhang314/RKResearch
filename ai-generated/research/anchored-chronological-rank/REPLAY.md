@@ -101,3 +101,29 @@ previous results match the earlier reports byte-for-byte. Ten new typed
 examples pass alongside the seven earlier compression examples. The
 runs use `-M2048 -j1 -DwarningAsError=true` and only
 `propext`, `Classical.choice` and `Quot.sound` in the reported closures.
+
+
+### Two-sided Runge–Kutta stage bounds
+
+The [assembler](../../lean/RKCert/ReviewedNative/Chronological/WordRankBudget.lean),
+`HasACWordOrder.two_sided_stages`, proves the two-sided word formula
+over every nontrivial commutative ring for \(p\ge4\), for both weak and
+strict triangularity and both parities. It uses a [virtual origin](../../lean/RKCert/ReviewedNative/Chronological/VirtualOrigin.lean)
+and the same [graded rank step](../../lean/RKCert/ReviewedNative/Chronological/WordRankStep.lean)
+on the forward and reversed spaces. The proof shares the physical
+middle-rank count, including the odd-order endpoint case, with the
+[earlier word theorem](../../lean/RKCert/ReviewedNative/ACWordDIRKUniform.lean).
+
+Lean 4.34.1 and 4.36.0, with the Mathlib pins and serial settings above,
+checked the 48-module source closure. [Rank steps](AuditWordRankStep.lean)
+and [stage bounds](AuditWordRankBudget.lean) check six rank-step and
+42 stage-bound examples on each pin. In particular, order 256 gives
+1,312 DIRK and 1,427 ERK stages on the word conditions alone. Twelve
+public declaration and axiom reports agree across pins, including the
+[four legacy declarations](AuditLegacyWord.lean). The only reported
+axioms are propext, Classical.choice and Quot.sound.
+
+The separate rooted ERK surplus and the conditional repeated-clock
+estimate are not part of this certificate. The older hash-pinned
+uniform source is preserved at [its checked revision](https://github.com/dzhang314/RKResearch/blob/e54ca21fbeac9852f4384c301e837508189d08cc/ai-generated/lean/RKCert/ReviewedNative/ACWordDIRKUniform.lean);
+older replay manifests have not been changed.

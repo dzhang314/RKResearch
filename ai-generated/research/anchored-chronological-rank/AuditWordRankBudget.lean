@@ -1,0 +1,187 @@
+module
+
+import RKCert.ReviewedNative.Chronological.WordRankBudget
+
+open RKResearch RKResearch.Certified.Graded
+
+#check @HasACWordOrder.physical_rank_budget
+#print axioms HasACWordOrder.physical_rank_budget
+#check @wordRankThreshold
+#print axioms wordRankThreshold
+#check @wordRankCharge
+#print axioms wordRankCharge
+#check @HasACWordOrder.two_sided_stages_field
+#print axioms HasACWordOrder.two_sided_stages_field
+#check @HasACWordOrder.two_sided_stages
+#print axioms HasACWordOrder.two_sided_stages
+
+variable {R : Type*} [CommRing R] [Nontrivial R] {s : ℕ}
+    {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
+
+example (h : HasACWordOrder 256 A b) (ha : A.IsLowerTriangular) : 1312 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 7
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 256 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 1427 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 8
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 70 A b) (ha : A.IsLowerTriangular) : 181 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 3
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 70 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 214 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 4
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 30 A b) (ha : A.IsLowerTriangular) : 52 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 30 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 62 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 28 A b) (ha : A.IsLowerTriangular) : 47 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 28 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 57 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 20 A b) (ha : A.IsLowerTriangular) : 27 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 20 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 37 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 19 A b) (ha : A.IsLowerTriangular) : 25 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 19 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 35 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 18 A b) (ha : A.IsLowerTriangular) : 23 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 18 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 32 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 17 A b) (ha : A.IsLowerTriangular) : 22 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 17 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 30 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 16 A b) (ha : A.IsLowerTriangular) : 20 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 16 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 27 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 15 A b) (ha : A.IsLowerTriangular) : 19 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 15 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 25 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 14 A b) (ha : A.IsLowerTriangular) : 17 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 14 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 22 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 13 A b) (ha : A.IsLowerTriangular) : 16 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 13 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 20 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 12 A b) (ha : A.IsLowerTriangular) : 14 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 12 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 17 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 2
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 11 A b) (ha : A.IsLowerTriangular) : 13 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 11 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 15 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 10 A b) (ha : A.IsLowerTriangular) : 11 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 10 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 13 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 9 A b) (ha : A.IsLowerTriangular) : 10 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 9 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 12 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 8 A b) (ha : A.IsLowerTriangular) : 8 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 8 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 10 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 7 A b) (ha : A.IsLowerTriangular) : 7 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 7 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 9 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 6 A b) (ha : A.IsLowerTriangular) : 5 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 6 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 7 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 5 A b) (ha : A.IsLowerTriangular) : 4 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 0
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 5 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 6 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 1
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 4 A b) (ha : A.IsLowerTriangular) : 3 ≤ s := by
+  have floor := h.two_sided_stages (e:=0) (by decide) (fun _ _ lt => ha lt) (by decide) 0
+  exact le_trans (by decide) floor
+
+example (h : HasACWordOrder 4 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 4 ≤ s := by
+  have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 1
+  exact le_trans (by decide) floor

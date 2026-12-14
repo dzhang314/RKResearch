@@ -28,8 +28,9 @@ This argument uses one increasing family of row spaces for strict and
 weak triangularity and works over the base field. The
 [Lean verification](anchored-chronological-rank/REPLAY.md#counting-prefix-rank)
 covers these local thresholds and their causal compression wrapper.
-The two-sided calculation of stage counts and the repeated-clock
-refinement are still written proofs.
+The [two-sided word stage bounds](anchored-chronological-rank/REPLAY.md#two-sided-rungekutta-stage-bounds)
+are also checked. The rooted ERK surplus and the repeated-clock
+refinement remain written arguments.
 
 **Work with rows only.** Write \(P_a\) for rows supported on the
 first \(a\) coordinates, numbered from zero. Let \(T h_0=0\),

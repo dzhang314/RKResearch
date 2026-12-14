@@ -54,6 +54,38 @@ Together these arguments separate two jobs: use order conditions to obtain actua
 
 The [direct-caller replay receipt](PROOF-CORE-REPLAY.json) records the shared separator and triangular helper checks on Lean 4.34.1 and 4.36.0. No earlier theorem statement changed.
 
+## Rank gain across an invariant intermediate
+
+Let \(F\subseteq U\subseteq H\) be finite-dimensional subspaces and
+\(M\) a linear operator with \(MF\subseteq H\). The new directions
+in \((H+MU)/H\) are the image of \(U/F\) under \(M\), so their
+dimension is at most \(\dim U-\dim F\). If independent linear tests
+force at least \(r\) new directions in \((H+MU)/U\), then
+\(\dim H-\dim F\ge r\). Neither inclusion needs to be strict.
+
+In explicit RK, the tests arise by comparing actual stage advances
+with scalar primitives on the first clock blocks at which the constant
+vector cannot be matched by \(U\). Invariance under the diagonal
+clock matrix lets us match the earlier blocks separately. Strict
+triangularity preserves the matched prefix after applying \(A\);
+the unmatched blocks impose distinct zeros on the primitive in
+addition to its prescribed derivative zeros. Counting multiplicities
+proves the rank gain. The
+[existing Lean proof](research/erk-native-clock-intermediate-gain/ERKNativeClockIntermediateGain.lean)
+separates the relative image estimate from the RK hypotheses that
+supply the tests. Both declarations replay on Lean 4.34.1 and
+4.36.0 and use only the standard Mathlib axioms. The new
+chart applications below are written deductions from the shared
+argument, not separate Lean certificates.
+
+The same estimate underlies the
+[forward grade-six obstruction](research/erk12-eighteen-two-ghost-f6seven-k2-complete/README.md#1-the-small-clock-spread-would-contain-an-invariant-forward-intermediate)
+and the
+[backward grade-six obstruction](research/erk12-eighteen-invariant-backward-lagged-exit/README.md#1-lagged-invariant-rank-inequality).
+At grade four it
+[eliminates the ERK12 two-head quartic-rank-three case](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#9-two-low-forward-exits)
+without looking at the backward spaces at all.
+
 ## Transporting coefficient hypotheses
 
 The [shared residue-field transfer](lean/RKCert/ReviewedNative/ChangeCoefficients.lean) chooses one field image and passes its coefficient map to the proof. Strict triangularity, common-diagonal equalities, stiff accuracy, and unit diagonals can be transported explicitly. A bare nonzero ring coefficient need not remain nonzero; results requiring it keep a separate argument. The [one-gap replay](research/erk-shared-residual-stage-lower/native/one-gap/field-transfer/README.md) uses this shared transfer without importing the specialized ERKUniform module.

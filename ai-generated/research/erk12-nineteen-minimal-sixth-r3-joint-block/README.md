@@ -1589,3 +1589,87 @@ global fit is forced. Other forward flags and backward charts
 are not excluded by these arguments. The shared proofs are written
 and checked by exact replay, not by a Lean proof of an unrestricted
 ERK12 lower bound.
+
+
+## 9. Two low-forward exits
+
+In real strict width nineteen, \(f_5=5,f_6=6\) gives the actual
+forward flags \(F_5=U+wP_{r-1}\) and \(F_6=U+wP_r\), with
+\(CU\subseteq U\), \(\dim U=5-r\), and at least \(r+2\)
+effective labels. Descending with genuine clock marks gives
+\(F_j\subseteq U+wP_{r+j-6}\) for \(j\le5\), where a negative
+polynomial degree means zero: the head coefficient and its mark
+must both fit on at least \(r+2\) labels, lowering the maximum
+degree by one at each descent. Also \(f_3\ge2\): for
+\(d=Ac-c^{\odot2}/2\) the second entry is nonzero by the width
+floor and the literal duplicate veto. If \(a_{32}\ne0\), use
+\(d,Ad\) on rows two and three. Otherwise \(c_3\notin\{0,c_2\}\)
+by the same veto and \(d,Cd\) separate those rows.
+
+**Two heads force \(f_4=4\), independently of the backward chart.**
+Here \(F_3\subseteq U\) and \(f_4\le4\). If \(f_4\le3\) and
+\(F_3\) is invariant, use \(V=F_3\) in the
+[grade-four invariant intermediate estimate](../../PROOF-CORE.md#rank-gain-across-an-invariant-intermediate).
+If \(F_3\) is not invariant, \(F_3+CF_3\subseteq F_4\cap U\)
+has dimension at least three, so \(F_4=U\) and we take \(V=F_4\).
+In both cases the shared estimate requires \(f_4-f_3\ge2\),
+contrary to \(f_3\ge2,\ f_4\le3\). This bypasses the donor and
+phase hypotheses of the earlier
+[quartic-rank-three treatment](../erk12-nineteen-minimal-sixth-two-head-quartic/README.md).
+
+**Three heads with nonzero marked score.** Now impose the same
+first-\(L_3\), full-primitive backward hypotheses as in the previous
+section: \(W=K+sP_2,\ L_3=K+s,\ E_8=L_3^\perp\), with invariant
+core \(K\) of dimension three and \(z=sS\) effective on at least
+four labels. If \(F_3\not\subseteq U\), a vector
+\(h\in F_3\setminus U\) is a whole head by the degree descent.
+Otherwise \(F_3=U\), and the invariant intermediate estimate
+forces \(F_4=U+wP_1\). Take \(h=w\) in this case. In both cases
+\(h,Ch,C^2h\) are genuine at grades \(4,4,5\) or earlier.
+In the latter case \(h^{\odot2},h\odot Ch,(Ch)^{\odot2}\)
+are actual grade-eight defects. They are in \(E_6\) since their
+\(L_3\)-pairings vanish. Their true ordinary moments, with
+test polynomials through degree three and zero, one, or two marks,
+annihilate the scalar model of \(h^{\odot2}\) against \(P_5\).
+The model also vanishes at zero, so anchored separation gives
+\(h^{\odot2}\in F_6\). For an early head this follows directly
+from its grade.
+
+Likewise \(h\odot U\subseteq U\). For a single-clock component
+of \(U\) the product costs at most grade eight (in the later
+case \(U=F_3\)). On that clock \(L_3\) and \(W\) have the same
+restrictions. Hence the product belongs to \(E_6\); its origin
+and vanishing ordinary pool give zero model. A single-clock
+pure in \(F_6\) already belongs to \(U\). Projecting by the
+joint \((c,h)\)-blocks as in §1 now gives \(w=h\bmod U\) and
+\(h\odot w=wP(c)\), \(\deg P\le3\).
+
+The two genuine marks of \(h\) lower the polynomial factor
+of \((Bh)^\top S\in zP_2\) to a constant; write
+\((Bh)^\top S=\alpha z\). Suppose \(\alpha\ne0\). Away from
+the at most two \(U\)-clocks, \(h=w\) and its only possible
+values at a clock \(a\) are \(0,P(a)\). Here a localized
+\(W\)-row lies in \(K\), since a quadratic factor cannot erase
+three of the at least four \(z\)-labels. Thus first-prefix
+reconstruction preserves the two actual blocks. The
+nonzero ratio \(\alpha\) gives a noncancelling singleton
+\(z\)-pool at every active off-core label, of which at least
+one exists. The true moments \(zP_8(c)=0\) force at least ten
+distinct nonzero pools and thus at least eight off-core head
+labels.
+
+The rank-fourteen spread of \(E_6+CE_6\) gives the genuine
+scalar relation \(F(c)=u+wQ(c)\), with \(\deg Q\le4\) and
+\(0\ne F\in X\operatorname{span}(J_5,J_6)\). Evaluating at
+those eight head labels gives \(F=PQ\) identically (degree at
+most seven). This is just the input to the first-prefix
+two-primitive detector of §3. In particular, for \(M=1\) if
+\(P(0)=0\), \(M=X\) otherwise, \(M(c)(P(c)-h)\) and its clock
+mark are genuine through grades four and five, **even for the
+later head**. That detector gives a nonzero clock \(x\) with
+\(F(x)=0,\ P(x)\ne0,\ J[MP](x)=J[XMP](x)=0\). The
+[existing two-primitive gate](../erk12-eighteen-tight-reverse-all-live/README.md#two-paid-primitives-of-an-actual-factor-of-the-origin-model)
+excludes this factor \(MP/X\) of \(F/X\), of degree at most
+three and omitting \(x\). Thus \(\alpha=0\) in the stated
+chart. This does not exclude the zero-score case or certify
+the entire real width nineteen exclusion in Lean.

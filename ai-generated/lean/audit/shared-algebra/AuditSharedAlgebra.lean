@@ -1,0 +1,13 @@
+module
+import RKCert.ReviewedNative.OrderDefectIdeal
+import RKCert.ReviewedNative.ComplementaryMoments
+open RKResearch
+open RKResearch.Certified.Graded.Chronological
+#check @sup_eq_top_iff_universal_nonvanishing
+#print axioms sup_eq_top_iff_universal_nonvanishing
+#check @orderDefectIdeal_sup_eq_top_iff
+#print axioms orderDefectIdeal_sup_eq_top_iff
+#check @isolate_reflected_moments
+#print axioms isolate_reflected_moments
+#check @reflected_primitive_separates
+#print axioms reflected_primitive_separates

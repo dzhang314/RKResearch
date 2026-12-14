@@ -46,6 +46,9 @@ Thus remove the prime factors of \(M\) from the positive gcd and test
 whether 1 remains. An all-zero list fails. This is saturation by the
 allowed units, not cancellation in the target.
 
+The [Lean theorem](../../lean/audit/shared-algebra/README.md) checks this
+criterion and its specialization to selected tree defects.
+
 ## Two small explicit examples
 
 Rows below list only the entries strictly below the diagonal. The

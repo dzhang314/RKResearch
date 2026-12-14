@@ -129,7 +129,7 @@ Indeed intervals of length two centered on the offsets are disjoint on each side
 
 All moment tests here are formal over the field; the tall word forces \(p!\) invertible. For a nonzero commutative unital ring use one maximal residue field throughout the proof. A bound on the number of nonunit diagonal sites bounds the zero count there. Counting only literal ring zeros need not work. In (3), unlike (2), \(Z\) is **not** an arbitrary upper bound on \(\dim\ker K\): the proof uses the triangular ranks of the squares of its two principal blocks.
 
-This is a written deduction from the word-order framework; the numerical replay checks the counting, not the new theorem in Lean.
+The [scalar separation step](../lean/audit/shared-algebra/README.md) now has a Lean proof on both pins. The support-cut and tableau arguments are written deductions from the word-order framework; the numerical replay checks the counting.
 
 ### If only the commutator nullity is bounded
 

@@ -1,32 +1,6 @@
 """Exact reductions for the four- and five-score obstructions. Python 3.10+."""
-from itertools import combinations
-from math import comb
+from itertools import combinations, permutations
 from fractions import Fraction
-
-def trim(f):
-    while f and f[-1]==0:f.pop()
-    return f
-
-def gcd(f,g,p):
-    while g:
-        inv=pow(g[-1],-1,p)
-        while len(f)>=len(g):
-            r=f[-1]*inv%p;s=len(f)-len(g)
-            for i,y in enumerate(g):f[s+i]=(f[s+i]-r*y)%p
-            trim(f)
-        f,g=g,f
-    return [x*pow(f[-1],-1,p)%p for x in f]
-
-def interpolate(pts,p):
-    """Newton interpolation on distinct first coordinates."""
-    a=[v for t,v in pts];z=[t for t,v in pts]
-    for n in range(1,len(z)):
-        for j in range(len(z)-1,n-1,-1):
-            a[j]=(a[j]-a[j-1])*pow(z[j]-z[j-n],-1,p)%p
-    f=[a[-1]]
-    for i in range(len(z)-2,-1,-1):
-        f=[(x-z[i]*y)%p for x,y in zip([a[i]]+f,f+[0])]
-    return trim(f)
 
 def R(a,b,c):
     u=a+b+c;v=a*b+a*c+b*c;w=a*b*c
@@ -97,34 +71,45 @@ def elimination():
             assert g0*l1**2-g1*l1*l0+g2*l0**2==2*b*(1-b)**2*(b-c)*(c-1)*K*R(1,b,c)
 
 
-def radau_test():
-    # Remainder modulo 35 X^3 - 45 X^2 + 15 X - 1, evaluated
-    # at the possible fourth score d, with parameter reduced modulo 17.
-    p=17
-    def column(n,d):
-        y=[comb(n,j)*comb(n+1+j,j)*(-d)**j % p for j in range(n+1)]
-        for k in range(n,2,-1):
-            scale=y[k]*pow(35,-1,p)
-            for i,v in enumerate([1,-15,45]):
-                y[k-3+i]=(y[k-3+i]+scale*v)%p
-        return [y[j]*pow(d,-j,p)%p for j in range(3)]
-    pts=[[],[]]
-    for d in range(1,p):
-        a,b=column(5,d),column(6,d)
-        for j in (1,2):
-            pts[j-1].append((d,(a[0]*b[j]-b[0]*a[j])%p))
-    f,g=[interpolate(v,p) for v in pts]
-    print('two Radau minors modulo 17 (low to high):',f,g)
-    assert len(f)==11 and len(g)==10 and gcd(f[:],g[:],p)==[1]
+def radau_test(a,b,c,p):
+    """Normalize d=1 and r_c=1. Work in the splitting field F_p."""
+    def inv(x):
+        return pow(x,-1,p)
+    def J(f,t):
+        return sum(v*t**(i+1)*inv(i+1) for i,v in enumerate(f))%p
+    H=[-inv(35),15*inv(35),-45*inv(35),1]
+    G=[a*b,-a-b,1]
+    def det(i,j):
+        return (J(G,i)*J([0]+G,j)-J([0]+G,i)*J(G,j))%p
+    ra=(a-b)*det(c,b)*inv((c-b)*det(a,b))%p
+    rb=(b-a)*det(a,c)*inv((c-a)*det(a,b))%p
+    assert ra and rb
+    def L(t):
+        return ((t-b)*ra*J(H,a)-(t-a)*rb*J(H,b))*inv(a-b)%p
+    assert L(1) and L(0)!=L(1)
+    root=-L(0)*inv(L(1)-L(0))%p
+    data=[(a,b,c,ra),(b,c,a,rb),(c,a,b,1)]
+    g=[0,0,0]
+    for i,j,k,r in data:
+        g=[(u+w*inv((i-j)*(i-k)*r))%p for u,w in zip(g,[j*k,-j-k,1])]
+    def N(t):
+        return sum((t-j)*(t-k)*inv((i-j)*(i-k))*r*J(g,i)
+                   for i,j,k,r in data)%p
+    return ((L(1)*J(g,1)-N(1)*J(H,1))%p,N(root))
 
 def main():
     identities()
     elimination()
-    radau_test()
+    p=73
+    roots=[x for x in range(1,p) if not (35*x**3-45*x**2+15*x-1)%p]
+    assert roots==[3,46,67]
+    pairs=[radau_test(*r,p) for r in permutations(roots)]
+    assert pairs==[(39,51),(29,58),(39,51),(15,48),(29,58),(15,48)]
+    print('Radau determinant and common-root tests modulo 73:',pairs)
     roots=[x for x in range(1,131) if not (132*x**5-330*x**4+300*x**3-120*x*x+20*x-1)%131]
     assert roots==[21,41,66,91,111]
     assert all(R(*z)%131 for z in combinations(roots+[1],3))
-    print('factor identities, 20 unit triples and Radau gcd: passed')
+    print('factor identities, 20 unit triples and six Radau orders: passed')
 
 if __name__=='__main__':
     main()

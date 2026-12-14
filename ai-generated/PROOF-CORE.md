@@ -117,14 +117,14 @@ strict, legacy DIRK, and native DIRK replays passed on Lean
 
 ### A primitive commutator forces the first four clocks
 
-The [quadratic reverse-head argument](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#a-fifth-distinct-nonzero-score-forces-a-gaussradau-rule)
+The [quadratic reverse-head argument](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#a-gaussradau-rule-would-be-forced-by-five-nonzero-scores)
 turns a low-dimensional discrepancy into the exact identity
 \(Y T\mathbf u-TY\mathbf u=T^2\mathbf u\) on one constructed input.
 Strict chronology then determines the clock of its first nonzero
-image. In this chart that forces a Gauss–Radau rule: a cubic and two small
-coefficient tests suffice, without the degree-330 elimination.
-The result is a restriction in the invariant third-annihilator
-chart, not a new unrestricted order-12 bound.
+image. A fifth distinct nonzero score would force a Gauss–Radau rule,
+but interpolating a single quadratic rules it out. The five-score
+obstruction uses no scalar pencil. For ERK12 its application is in the
+invariant third-annihilator chart, not an unrestricted stage bound.
 
 ### One exact verification for all rooted order conditions
 

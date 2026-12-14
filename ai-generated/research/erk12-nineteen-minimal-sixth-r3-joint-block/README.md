@@ -1049,7 +1049,7 @@ So \(\kappa=0\), with \(U_0\ne0\) since \(a+b=0\) would give \(U_0=8a^2\). Subst
 \]
 Since \(d\ne c\), the first equality forces \(D_0=0\), contradicting \(R\ne0\). This proves the three-clock relation.
 
-### A fifth distinct nonzero score forces a Gauss–Radau rule
+### A Gauss–Radau rule would be forced by five nonzero scores
 
 If the first five distinct scores are all nonzero, the preceding obstruction fixes the first four **up to scale and the order of the first three**. The first three divided by the fourth are the three interior nodes of right Gauss–Radau quadrature on \([0,1]\).
 
@@ -1083,19 +1083,29 @@ Linear and leading terms give \(m+\beta=1\) and \(m/4+\beta=1/5\), so \(m=16/15,
 \]
 The cubic is orthogonal to \(P_2\) for \((1-X)\,dX\), as claimed.
 
-**The scalar pencil cannot contain these scores.** Now impose the scalar relation and literal-origin chronology above. If a primal unit is scored anywhere, the primal hull is \(X(X-1)D_5\). The five interior roots are preserved by reflection and reduce modulo 131 to \(21,41,66,91,111\). Even allowing reflected origin \(1\), all twenty triple values of \(R\) are nonzero. Their symmetric product is therefore nonzero over the rationals. By the four-score obstruction the unit must be among the first four distinct scores. For the first three positions use the [two affine tests](#the-scored-unit-parameter-is-excluded) for \(k\le2\); for the fourth the coprimality argument above gives \(z=0\) on the unit and all earlier raw rows, with fixed ratios at each earlier score. The suffix rank is then three by Vandermonde. In either case the exact suffix refund yields the forbidden marker.
-
-Otherwise at least six distinct reflected nonzero labels score. The first five precede the literal origin. Consequently the Radau cubic must divide
+**Why the Gauss–Radau nodes fail.** Scale the reflected clocks and \(T\) by \(1/d\), preserving all discrepancy inclusions. Thus \(d=1\). Interpolate \(g\in P_2\) with \(g(i)=1/r_i\) at \(a,b,c\). For some \(N\in P_2\),
 \[
-                        J_6(1-dX)+\tau J_5(1-dX)
+                 T(vg-z)=vJg-zN.
 \]
-for some \(d\ne0\). Reduce the two summands without \(\tau\) modulo \(35X^3-45X^2+15X-1\), and divide row \(j\) (the coefficient of \(X^j\)) by \(d^j\) for \(j=0,1,2\). The entries in column \(n\) have degree at most \(n-j\) in \(d\): reduction only lowers powers of \(X\). The two minors using row zero must vanish, but they have degrees 10 and 9 and are coprime modulo 17, with both degrees preserved. Their rational resultant is therefore nonzero.
+Through the first appearance of \(c\), \(p_G,p_{YG}\) have no common zero since their evaluations at \(a,b\) give an invertible matrix. Thus every raw row has \(z=0\) and earlier repeated scores have the same ratio up to this point. It follows that \(vg-z\) vanishes through \(c\) and \(N(i)=r_iJg(i)\) at \(a,b,c\), determining \(N\) uniquely.
+
+If \(vg-z\) first fails to vanish before the first occurrence of \(d\), the preceding argument places this failure after \(c\). At that row both \(vJg-zN\) and \(vJH-zL\) vanish by strictness. This gives \(L=N=0\) at its clock: for a raw row use \(z\ne0\); for a repeated score at \(a,b,c\), compare with the first score there, whose pair of entries \((v,z)\) is not proportional. If instead no failure precedes \(d\), the two identities at \(d=1\) imply
+\[
+                  L(1)Jg(1)-N(1)JH(1)=0 .
+\]
+Neither option is possible. Modulo 73 the normalized cubic has distinct roots \(3,46,67\). For all six permutations \(a,b,c\), \(r_a,r_b\) and the slope of \(L\) are nonzero, and the pairs
+\[
+       \left(L(1)Jg(1)-N(1)JH(1),\ N(-L(0)/L')\right)
+\]
+are \((39,51),(29,58)\) or \((15,48)\) modulo 73. Every denominator in these tests is invertible. Reduction is legitimate because at any place above 73 the three normalized cubic roots reduce to distinct members of that triple. No tableau coefficients need be algebraic.
+
+**Application to the scalar relation.** Transported quadrature forces at least six nonzero reflected scores, so a scored primal unit occurs among the first five distinct scores. Under the scalar relation above, the primal hull is \(X(X-1)D_5\). The five interior roots are preserved by reflection and reduce modulo 131 to \(21,41,66,91,111\). Even allowing reflected origin \(1\), all twenty triple values of \(R\) are nonzero. Their symmetric product is therefore nonzero over the rationals. By the four-score obstruction the unit must be among the first four distinct scores. For the first three positions use the [two affine tests](#the-scored-unit-parameter-is-excluded) for \(k\le2\); for the fourth the coprimality argument above gives \(z=0\) on the unit and all earlier raw rows, with fixed ratios at each earlier score. The suffix rank is then three by Vandermonde. In either case the exact suffix refund yields the forbidden marker.
 
 The [standalone replay](quadratic-advance.py), run as
 ```
 python3 -B quadratic-advance.py
 ```
-checks both minors on the sixteen nonzero residues modulo 17 using the coefficients of \(J_n(1-Y)\) scaled to constant term one, namely \((-1)^j\binom nj\binom{n+1+j}j\). No degree-330 product, root isolation or irreducibility check is required. It also checks the determinant factors over the rationals. If \(M\) is the determinant of the primitive matrix for \(G,YG\) at \(a,b\), then \((a-b)(a-c)^2(b-c)^2 M\) clears the interpolation denominators and has degree twelve. The cleared homogeneous identities have degree at most 23. After setting \(a=1\), the translated integer simplex of total degree 23 is unisolvent by finite differences. The resultant and exceptional substitutions similarly use a degree-fourteen grid.
+checks the six normalized permutations modulo 73 and the twenty unit triples modulo 131. No degree-330 product, root isolation or irreducibility check is required. It also checks the determinant factors over the rationals. If \(M\) is the determinant of the primitive matrix for \(G,YG\) at \(a,b\), then \((a-b)(a-c)^2(b-c)^2 M\) clears the interpolation denominators and has degree twelve. The cleared homogeneous identities have degree at most 23. After setting \(a=1\), the translated integer simplex of total degree 23 is unisolvent by finite differences. The resultant and exceptional substitutions similarly use a degree-fourteen grid.
 
 **Application to the numerical third space.** Suppose \(K=\operatorname{Ann}(E_8)\) is invariant of dimension three. Write \(H_4=\operatorname{Ann}(E_7)\). The two independent scalar discrepancies through degree three on the earliest reconstruction of \(K^\perp\) lie in \(H_4 S\) since \(KA\subset H_4\). Thus \(\dim H_4=5\): the upper bound follows from noninvariance of \(W=\operatorname{Ann}(E_6)\). By the four-plane obstruction \(H_4\) has no invariant fourth direction. The kernel of \(H_4\to W/H_4\) given by one clock mark has dimension four. Take \(s\) in that kernel outside \(K\). Then
 \[
@@ -1103,7 +1113,7 @@ checks both minors on the sixteen nonzero residues modulo 17 using the coefficie
 \]
 Indeed \(s,sY\) are independent modulo \(K\), and \(sY^2\) leaves \(H_4\), by the same invariant-subspace obstruction. Thus \(z=sS\) has at least four distinct active labels, else \(zP_2\), hence \(W\), would be invariant. The assumed discrepancy inclusions follow by insertion on \(K^\perp\), using \(KA\subset H_4\) and \(H_4 A\subset W\).
 
-The kernel of \(r\mapsto rS\) is \(K\). Since compression respects clock fibres and \(WS=zP_2\) has no nonzero row on a single clock, every row of \(W\) supported on one clock belongs to \(K\). Thus \(E_6=W^\perp\) and \(K^\perp\) have identical images on each clock fibre. If \(BF_6\subset K\), this local equality and \(\dim E_7=14\) give the scalar relation and origin chronology above. The preceding proof gives either the forbidden unit marker or the Radau contradiction, so **\(BF_6\not\subset K\)**. This excludes four forward heads by the three genuine marks of \(Bw\) and localization of \(BU\). For three heads a true \(h\in F_3\setminus U\) would be a whole head by the marked degree bound; \(Bh\in\operatorname{Ann}(E_8)=K\), again giving the impossible inclusion. With the independent two- and five-head exits, only \(r=3,\ F_3=U,\ F_4=U+hP_1,\ Bh\notin K\) remains here. This is a written restriction, not an exclusion of all nineteen-stage tableaux.
+The kernel of \(r\mapsto rS\) is \(K\). Since compression respects clock fibres and \(WS=zP_2\) has no nonzero row on a single clock, every row of \(W\) supported on one clock belongs to \(K\). Thus \(E_6=W^\perp\) and \(K^\perp\) have identical images on each clock fibre. If \(BF_6\subset K\), this local equality and \(\dim E_7=14\) give the scalar relation and origin chronology above. The preceding proof gives the forbidden unit marker, so **\(BF_6\not\subset K\)**. This excludes four forward heads by the three genuine marks of \(Bw\) and localization of \(BU\). For three heads a true \(h\in F_3\setminus U\) would be a whole head by the marked degree bound; \(Bh\in\operatorname{Ann}(E_8)=K\), again giving the impossible inclusion. With the independent two- and five-head exits, only \(r=3,\ F_3=U,\ F_4=U+hP_1,\ Bh\notin K\) remains here. This is a written restriction, not an exclusion of all nineteen-stage tableaux.
 
 ### Exact reconstruction: 80 real parameter values
 

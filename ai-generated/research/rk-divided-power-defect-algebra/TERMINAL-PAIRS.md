@@ -59,3 +59,49 @@ In both examples the stage projection spans the full stage space,
 and the scalar coordinate adds no dimension. The existing signed-reverse
 certificates can still use their smaller dual source-and-stump tests;
 this reformulation does not replace their checked proofs.
+
+## Over rings, test divisibility as well as relations
+
+Injectivity of the stage projection need not suffice over a ring: a
+functional on a submodule of the stage space may not extend to the
+whole space. This can happen for an integral explicit stage matrix
+even when the output equations are solvable over every admissible
+field.
+
+For example, take the strict lower rows to be \((1)\), \((-6,8)\),
+and \((-46,49,0)\), giving clocks \(0,1,2,3\). The three bush
+conditions through order three determine the first three weights
+from the fourth, since their Vandermonde determinant is \(2\).
+The weight vector of the remaining order-three tree is
+\[
+ A\mathbf c=4(\mathbf c^{\odot2}-\mathbf c)+25\mathbf e_4 .
+\]
+Its required elementary weight is \(1/6\). The bush conditions
+give \(4(1/3-1/2)=-2/3\), so the last condition is
+\(25b_4=5/6\). It is solvable in every field in which \(6\) is a
+unit, but not in \(\mathbb Z/25\mathbb Z\) or \(\mathbb Z[1/6]\).
+Over \(\mathbb Z[1/6]\) the four stage vectors are independent
+(their determinant is \(50\)), so the obstruction is extension,
+not compatibility on the stage span.
+
+Failure can first occur at an arbitrarily deep prime power. For
+a prime \(\ell\ge5\) and integers \(k>a\ge1\), use rows \((1)\),
+\((2-2D,2D)\), and \((3-6D-\ell^k,6D+\ell^k,0)\), where
+\(D=\ell^a-1\). The same calculation gives
+\(\ell^k b_4=\ell^a/6\). Every admissible field still works,
+whereas \(\mathbb Z/\ell^n\mathbb Z\) works exactly for \(n\le a\).
+These examples fix \(A\); they are not stage-count obstructions.
+
+For a literal \(A\) over \(S=\mathbb Z[1/p!]\), the existing
+terminal-pair equations give an exact test over every \(S\)-algebra.
+Use an \(S\)-generating set of pairs as the rows of a matrix \(M\)
+and target column \(\boldsymbol\alpha\). Take a Smith form
+\(UMV=D\) over the principal ideal domain \(S\). The same row and
+column changes are invertible after specialization. At each
+nonzero diagonal pivot \(d_i\) of \(D\) over \(S\), the transformed
+target \((U\boldsymbol\alpha)_i\) must belong to \(d_i R\) in the
+target ring \(R\); at each remaining row it must vanish. For
+\(R=S\), after rational compatibility has been checked, a failed
+divisibility with target valuation \(v\) at a non-inverted prime
+\(\ell\) is detected modulo \(\ell^{v+1}\). In this test the
+generators must span over \(S\), not just over \(\mathbb Q\).

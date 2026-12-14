@@ -31,3 +31,18 @@ Load the centered-moment and E-attachment providers on the same Lean pin.
 Compile the new data module, then `AuditSDIRK8PrimitiveFMultiplication`,
 `AuditSDIRK8PrimitiveFLeaves`, `AuditSDIRK8PrimitiveFNormalization`,
 the five bands and five grids, and finally `PrimitiveFComplete`.
+
+## Semantic continuation
+
+`AuditSDIRK8CenteredMomentSemantic` identifies all five normalized Q
+values with the actual omitted-clock quartic moments. One polynomial
+identity handles all five omissions. The proof restores the scale by
+multiplication, and holds over any commutative ring at a selector root.
+
+The separate `AuditSDIRK8LegacyLFromHeadQ` client converts those five
+identities into cleared equalities with the actual old L factors over
+a characteristic-zero field. It does not divide by the individual clock
+centers. Both sources passed strict compilation and independent kernel
+replay on Lean 4.34.1 and 4.36.0. See the
+[exact receipt](CENTERED-SEMANTIC-REPLAY.json). The aggregate legacy
+inverse identity and its use in the constructor are still separate.

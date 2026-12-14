@@ -1,0 +1,41 @@
+{
+  "authored_source_sha256": {
+    "src/AuditSDIRK8CenteredMomentSemantic.lean": "ff286c5b82e1edc238f4b3b18a1be87f977219ee3cfbbde4b380a52a7d6e9671",
+    "src/AuditSDIRK8LegacyLFromHeadQ.lean": "1b34642710c29a5f08e21fbbaa308d7c80689ce7ba5f4bc91bf1d850b7c38b2d"
+  },
+  "pins": {
+    "4.34.1": {
+      "AuditSDIRK8CenteredMomentSemantic": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "7f214d8d07551bce843d00a05b35fc9c81a912503f771064bc1dc04cb0af9238",
+        "olean_sha256": "09710d0c23fb80661513ee06b79f0f7583169445396b8134bff0d81360dc0a5f"
+      },
+      "AuditSDIRK8LegacyLFromHeadQ": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "6c54c14d3d9fc091605a08ddffec57d1255062d109efa9370822bfb8ac6d23cb",
+        "olean_sha256": "652ba6dd525c909f32cb8889ceeed6828569fedfbaf490dff754da58515741bf"
+      }
+    },
+    "4.36.0": {
+      "AuditSDIRK8CenteredMomentSemantic": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "7f214d8d07551bce843d00a05b35fc9c81a912503f771064bc1dc04cb0af9238",
+        "olean_sha256": "981e340c7c0d70753c10e3e41f2193cefebf3b20fc4b630af27226afab26818a"
+      },
+      "AuditSDIRK8LegacyLFromHeadQ": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "6c54c14d3d9fc091605a08ddffec57d1255062d109efa9370822bfb8ac6d23cb",
+        "olean_sha256": "1908a916c006161f7fef663aba210b51c112efb797c07609486af3c9c583768e"
+      }
+    }
+  },
+  "scope": {
+    "legacy": "Five cleared legacy L reads over a characteristic-zero field",
+    "not_checked": [
+      "aggregate legacy inverse identity",
+      "constructor groupFactors",
+      "full tableau order"
+    ],
+    "semantic": "Five actual head moments at a selector root over CommRing"
+  }
+}

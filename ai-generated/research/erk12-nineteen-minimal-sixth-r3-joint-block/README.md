@@ -804,3 +804,101 @@ equations in \(\lambda\). The same quadratic replay uses
 one extra \(2\times2\) determinant to rule out joint
 solvability on all 48 ordered triples. No separate clock
 isolation or replay file is required.
+
+## Four reverse scores give finitely many clock pencils
+
+This restriction uses only the shared backward discrepancy spaces and
+a scalar relation on the scored clocks. It does not require a fitted head polynomial
+or a flat grade-seven flag. Let \(t,u,w,x\) be the first four distinct
+scored labels in reflected coordinates, assumed nonzero. An earlier
+scored unit cannot be skipped; it is treated separately below.
+
+Let \(J\) be the primitive from reflected zero. Set
+\[
+ H(Y)\coloneqq(Y-t)(Y-u)(Y-w),\qquad
+ F_0\coloneqq JH,\qquad G_0\coloneqq J(YH).
+\]
+At the first appearance of each of the four labels, both inputs kill
+all preceding scored donors, including repeated appearances of any
+of the first three. The true discrepancies of \(H\) and \(YH\)
+lie in \(zP_1\) and \(zP_2\), respectively: the original rows use
+\(L_4,L_5\), and the correction from reconstruction is in
+\(KA\subset L_4\) for either input. Write their polynomial factors as \(p\in P_1,\ q\in P_2\). At each \(a=t,u,w\) the square
+of the hull of strictly preceding scored labels (degree at most
+four) proves \(z_a\ne0\), since its oriented integral to the
+nonzero \(a\) cannot vanish. Thus
+\[
+ p(a)=-\frac{v_a}{z_a}F_0(a),\qquad
+ q(a)=-\frac{v_a}{z_a}G_0(a).
+\]
+At \(x\), either these relations still hold or \(z_x=0\) and
+\(F_0(x)=G_0(x)=0\) because \(v_x\ne0\). Both cases imply
+\[
+                  F_0(x)q(x)-G_0(x)p(x)=0.
+\]
+
+The polynomial on the left is not identically zero. If \(p=0\),
+\(F_0\) has three double roots (its derivative is \(H\)), impossible
+in degree four. If the polynomial identity held and \(q/p\)
+were polynomial, the degrees of \(G_0,F_0\) would make this ratio
+affine with nonzero slope. Differentiation at \(t,u,w\) would
+again force \(F_0\) to vanish at all three. Otherwise \(p,q\)
+are coprime of degrees one and two, and \(F_0=d p,\ G_0=d q\)
+for a common factor \(d\). Here \(d\) is nonzero at \(t,u,w\):
+a common zero of \(F_0,G_0\) there would also be a common zero
+of \(p,q\) by the two score relations. The Wronskian
+\(F_0G_0'-G_0F_0'=d^2(pq'-qp')\) vanishes at all three labels,
+so its factor \(pq'-qp'\) of degree at most two vanishes
+identically, contrary to the different degrees. The determinant
+is therefore nonzero of degree at most six. It already has
+the four distinct roots \(0,t,u,w\), leaving at most two
+choices for the fourth score \(x\).
+
+To turn this into a pencil constraint, recover the first three
+ratios from the earlier two Hermite equations. Normalize the
+ratio at \(w\) to one. The ratios at \(t,u\) are the Hermite
+cardinals \(A(t,u,w),A(u,t,w)\) divided by the affine weights
+\((w-u)/(t-u),(w-t)/(u-t)\), respectively. Interpolate \(p,q\)
+using the displayed score relations. Multiplication of the
+determinant by \(t^2u^2(t-u)^3(t-w)(u-w)\) clears all label
+denominators; rational constants come only from the primitives.
+
+To get that scalar relation, suppose \(BF_6\subset K\) and
+\(\operatorname{rank}E_7=14\) in the shared backward chart.
+The actual head flags supply a pure space of rank seven,
+\(U+\mathbf wP_{r+1}\subset F_6+C F_6\). Its rank follows from
+the lower bound \(r+2\) on the number of effective head labels.
+Together with the eight formal powers through grade seven in
+\(E_7\), this gives a nonzero scalar \(F\) of degree at most
+seven with \(F(\mathbf c)\) in that pure space. Clock invariance
+then gives \(BF(\mathbf c)\in K\). Since reconstruction commutes
+with clock multiplication, every individual ordinary score
+in the comparison satisfies \(v_iF(c_i)=0\), even if some
+score pools cancel. The literal origin gives \(F(0)=0\);
+ordinary quadrature forces at least six distinct nonzero
+pooled labels (otherwise test \(X\) times the squared hull
+of those labels, of degree at most eleven). Thus the monic
+scalar relation is \(F=X(J_6+\tau J_5)\). This does not require
+any mask or phase copies.
+
+If the unit scores, the single parameter
+\(\tau=-J_6(1)/J_5(1)=-7/26\) handles that possibility. Otherwise
+all distinct reflected scores are nonzero. Take the product of
+the cleared determinant over the 840 ordered distinct quadruples
+of the **seven** reflected roots, including 1 for the origin.
+This avoids any additional origin chronology assumption. The
+product is symmetric in the six roots from the pencil and is a
+rational polynomial in \(\tau\). Every actual unit-free
+candidate must annul it. The [shared replay](q3-r3-clean-jacobi.py)
+proves it is not identically zero: at \(\tau=0\) modulo the prime
+40849, the seven reflected labels are distinct and nonzero;
+all 840 factors are nonzero (product 18196). This is an exact
+nonzero specialization, not exclusion by reduction modulo a prime.
+
+For example, \(BF_6\subset K\) is automatic in the \(r=4\)
+case above from the paid \(\mathbf wP_3\), before any global
+polynomial fit is assumed. It also holds in the \(r=2\) case
+above under its head-weight hypothesis, without the no-spill
+assumption. This proves finiteness of possible scored clock
+sets in these cases; it neither isolates all real parameters
+nor excludes all tableaux.

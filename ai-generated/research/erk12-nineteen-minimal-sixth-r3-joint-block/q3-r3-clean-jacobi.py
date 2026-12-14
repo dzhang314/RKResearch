@@ -1,6 +1,7 @@
 """Exact real exclusion of the quadratic and cubic clean-Jacobi fits. SymPy + Fraction."""
 from fractions import Fraction as Q
 from itertools import permutations
+from math import isqrt, prod
 import sympy as s
 
 GRID=10**360
@@ -153,6 +154,47 @@ def cubic():
     assert allcount==288
     print('Resultant: zero-clock factors rejected, all 12 real cubic candidates and all 288 ordered reverse triples excluded exactly.')
 
+def four_score_norm():
+    """Show the reflected clean-pencil norm is nonzero at tau=0."""
+    prime=40849
+    assert all(prime % j for j in range(2,isqrt(prime)+1))
+    roots=[10540,20031,30959,32165,32431,40415]
+    cert=J6.as_expr().subs(X,1-X)
+    assert len(set(roots))==6 and all(t not in (0,1) for t in roots)
+    def div(a,b):
+        return int(a)*pow(int(b)%prime,-1,prime)%prime
+    assert all(sum(div(a.p,a.q)*pow(t,k,prime)
+                   for (k,),a in s.Poly(cert,X).terms())%prime==0
+               for t in roots)
+
+    def ratio(t,u,w):
+        return div(w*(w-u)*(t*(t-u)-(3*t-u)*(w-t)),t*t*(t-u)**2)
+
+    def factor(t,u,w,x):
+        a,b,c=t+u+w,t*u+t*w+u*w,t*u*w
+        def F(y):
+            return (div(y**4,4)-div(a*y**3,3)+div(b*y*y,2)-c*y)%prime
+        def G(y):
+            return (div(y**5,5)-div(a*y**4,4)+div(b*y**3,3)-div(c*y*y,2))%prime
+        labels=(t,u,w)
+        amps=(ratio(t,u,w),ratio(u,t,w),1)
+        denominators=[prod(i-j for j in labels if j!=i) for i in labels]
+        assert sum(div(-k*F(i),d) for i,k,d in zip(labels,amps,denominators))%prime==0
+        kernels=[div(prod(x-j for j in labels if j!=i),d)
+                 for i,d in zip(labels,denominators)]
+        p=sum(-k*F(i)*l for i,k,l in zip(labels,amps,kernels))%prime
+        q=sum(-k*G(i)*l for i,k,l in zip(labels,amps,kernels))%prime
+        clear=t*t*u*u*(t-u)**3*(t-w)*(u-w)
+        return clear*(F(x)*q-G(x)*p)%prime
+
+    # Include the reflected origin, without requiring it to score last.
+    factors=[factor(*q) for q in permutations(roots+[1],4)]
+    assert len(factors)==840 and all(factors)
+    norm=prod(factors)%prime
+    assert norm==18196
+    print(f"840 ordered four-score factors nonzero at tau=0 mod {prime}; cleared norm={norm}")
+
 if __name__=='__main__':
     quadratic()
     cubic()
+    four_score_norm()

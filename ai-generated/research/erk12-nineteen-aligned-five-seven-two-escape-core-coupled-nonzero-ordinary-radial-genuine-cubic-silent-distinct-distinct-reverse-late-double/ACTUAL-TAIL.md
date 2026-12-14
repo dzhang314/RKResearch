@@ -307,7 +307,10 @@ the original order identities give
  \qquad (JG)(X)=\int_0^X G(t)\,dt .
 \]
 The costs are \(6+5=11\) and \(5+6=11\); the boundary at
-zero vanishes because \(JG(0)=0\). Choose
+zero vanishes because \(JG(0)=0\). This is also the existing
+[Lean backward-model pairing](../rk-native-paid-backward-model-pairing/RKPaidBackwardModelPairing.lean#L108)
+with test \(H'\) and grades \(m=n=5\): its backward primitive
+is \(H(1)-H=-H\). Choose
 \[
                    H(X)\coloneqq(X-r)(X-s)^2(X-t)(X-1)^2.
 \]

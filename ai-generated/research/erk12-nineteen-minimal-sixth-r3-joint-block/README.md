@@ -1216,3 +1216,118 @@ is a multiple of their hull. The degrees are at most six and
 \(j-1\), so the lift is genuinely \(E_6\), also at a shared
 clock. It can only occur at the origin or the first nonzero
 forward clean reveal. The scored unit was already excluded.
+
+## One good place excludes constant, singular and on-grid divisors
+
+Work in the real width-19 first-\(L_3\), full-primitive chart, in either
+of the established fitted copy-phase clients: \(r=2,f_4=4\) with
+\(Bh\in K\), or the fitted quartic \(r=4\) case. Let
+\(F=X(J_6+\tau J_5)\) be the seven-clock clean hull, write
+\(F-PQ_{r+1}=\mathcal T L\), \(\deg L\le1\), and set \(\chi=XJ_5\).
+The actual \(E_4\) contrast \(g=P(c)-w-u\) reads \(P(c)\) on clean
+phases and zero elsewhere; \(u\) is a genuine mask correction.
+The anchored and \(L=0\) cases have already exited. We exclude
+constant nonzero \(L\); and for \(L=d(X-\lambda)\) we exclude
+\(Q_{r+1}(\lambda)=0\) and \(F(\lambda)=0\). The remaining fit is
+nonanchored, nonfactor and **regular off-grid**:
+\(dQ_{r+1}(\lambda)F(\lambda)\ne0\). No grade-nine read is used. In the \(r=2\) client, this statement by itself does not force the remaining fit to have degree four.
+
+**Good place.** All six nonzero clean labels score, their earliest
+representatives reverse order, and the origin is physically first.
+Use the existing scored-unit exclusion. The actual first four reverse
+scores force the no-origin norm in \(T=26\tau/7\) to vanish. Use the
+separately reconstructed degree-330 norm and its irreducibility
+certificate. Its primitive leader is \(72\bmod337\); at \(T=177\)
+its value is zero and its derivative is \(244\bmod337\). Hensel gives
+an embedding of \(\mathbb Q(T)\) into \(\mathbb Q_{337}\) with
+\(\bar\tau=268\). The clean degree-six pencil splits into six simple
+primal residues \(41,96,212,243,279,290\), none zero or unit. Extend
+the embedding to the original ordered *names* of the six algebraic
+clean roots. Real chronology is used only to derive equations in
+those names before conjugation. The vanished algebraic minors
+conjugate even if the original coefficients of \(P\) are not algebraic.
+The relevant differences, \(\chi,J_5\) reads at nonzero clean roots,
+and clean cardinal denominators \(F'(\lambda)\) are units.
+
+Write the primal chronology \(x,y,t,a_3,a_2,a_1\). The four-score
+guard leaves only \((x,y)=(212,290),(290,212)\), \((t,a_3)=(243,41)\)
+and \((a_2,a_1)=(96,279),(279,96)\). On a genuine \(E_6\) input the
+\(A\)-error is in \(F_7\) and reads as a multiple of \(\chi\) on clean
+phases; \(E_5\) input errors are silent there. All three clients start
+with the same two rows from \(Cg,C^2g,(C-x)Cg\):
+\[
+ J(XP)(x)=0,\qquad
+ \chi(x)J[X(X-x)P](y)-\chi(y)J(X^2P)(x)=0 .
+\]
+The rank tests below need only the first reverse Hermite row
+\(R(a_3)A(r,s,u)-R(a_1)(u-s)/(r-s)=0\), where \(r,s,u\) are the
+reflected first three reverse labels and \(A\) is the existing
+anchored Hermite cardinal.
+
+**Constant nonzero \(L\).** The inputs \(C^jg\), \(j=1,2,3\), have
+genuine \(E_6\) models \(XP,X^2P,\psi=X^3P-p_4F\), with \(p_4=[X^4]P\).
+For the third use head correction \(p_4Q_{r+1}-X^3\) and an actual
+mask correction: the head expression is \(-p_4\mathcal T L\).
+The head correction has degree at most two for \(r=2\) by the
+degree-seven coefficients, and at most four for \(r=4\) because
+\(\deg Q_5\le4\); the scalar degree is at most six. If \(B_j=Jf_j\),
+clear earlier reveals at \(y,t\) using the same numerical marks.
+The two common lift rows are
+\[
+ \chi(x)[B_3(y)-xB_2(y)]-\chi(y)[B_3(x)-xB_2(x)]=0,\qquad
+ \chi(x)D(t)-\chi(t)D(x)=0,\quad D=B_3-(x+y)B_2+xyB_1 .
+\]
+Here the reverse ratio is \(R=P/J_5\) up to scale. The five-row
+determinants are \(234,54,151,320\bmod337\), respectively.
+
+**Singular \(Q_{r+1}(\lambda)=0\).** The clean indicator \(t_\lambda\)
+is true \(E_6\) with model \(K_\lambda=F/((X-\lambda)F'(\lambda))\):
+use head correction \(-Q_{r+1}/((X-\lambda)F'(\lambda))\), whose
+combined head read is \(d\mathcal T/F'(\lambda)\) even if the clock
+is shared. Thus \(z_\lambda=0\). The paid squared hull excludes
+the first three reverse scores; at the fourth, \(JH,J(YH)\) would
+both vanish, whereas their residues are \(146,318\). Thus
+\(\lambda=0,x,y\). At \(y\), strictness of \(At_y\) at \(x,y\) gives
+\(JK_y(x)\chi(y)-JK_y(y)\chi(x)=0\), with nonzero residues \(314,237\).
+At \(x\), use \(Cg-xP(x)t_x\) and its \((C-y)\) mark at \(y,t\).
+At zero, use \(g-P(0)t_0\) at \(x\), then its \((C-x)\) and
+\((C-x)(C-y)\) marks at \(y,t\). These are genuine \(E_6\) using the
+exact identity \(Ct_\lambda=\lambda t_\lambda\); the first zero hit
+calibrates the relevant coefficient of \(\chi\). At the tested
+reverse labels, \(R=P/((X-\lambda)J_5)\) up to scale. The five-row
+determinants for \(\lambda=x\) are \(1,78,158,192\bmod337\); for
+\(\lambda=0\) they are \(44,62,176,248\bmod337\).
+
+**Regular on-grid supplement.** If \(F(\lambda)=0\) but
+\(Q_{r+1}(\lambda)\ne0\), put \(P=(X-\lambda)G\). The five homogeneous
+unknowns are four coefficients of \(G\) and \(\beta=1/Q_{r+1}(\lambda)\).
+For \(j=1,2,3\) use polynomial quotients
+\[
+ f_j=X^jG-\beta\lambda^j F/(X-\lambda),\qquad
+ q_j=(\beta\lambda^j Q_{r+1}-X^j)/(X-\lambda).
+\]
+The scalar degree is at most six, the head degree at most \(r\).
+Their genuine \(E_6\) columns clear the masks and vanish on heads
+by \(f_j+Pq_j=-\beta\lambda^j d\mathcal T\). On clean phases they
+are the marks of \(f_0(c)\), including at \(\lambda\), so use the
+same common lift rows, plus the analogous \(B_2-xB_1\) row at \(y\).
+The reverse ratio is \(R=f_0/J_5\): away from \(\lambda\) this is
+the clean numerator formula \(z_af_0(a)=-\kappa d/F'(a)\).
+At \(\lambda\) the Cauchy residue is
+\(\kappa Q_{r+1}(\lambda)/(F'(\lambda)\mathcal T(\lambda))\), since
+\(P(\lambda)=0\) rules out a head there and \(z\) kills all mask
+representatives, including at a shared clock. Differentiation gives
+\(f_0(\lambda)=-\beta d\mathcal T(\lambda)\). Thus the same product
+holds there with no rational-pole evaluation. Nonanchoring rules
+out \(\lambda=0\). Evaluating these six true low rows at the other
+six grid residues gives rank five off \(x\) and rank four with
+beta column zero at \(x\). At exact \(\lambda=x\) that column is
+also zero: for \(G=0\), each \(f_j\) is \(-\beta x^jF/(X-x)\), so
+the tested mark combinations vanish and \(f_0\) vanishes at all
+tested reverse labels. The kernel is beta-only, not an actual
+\(P\ne0\). No polynomial minors or higher-grade transport are needed.
+
+Run the [good-place replay](q3-good-place-exits.py) beside the
+compressed norm artifact. It checks
+the four orders via the unreduced guard and uses only the low rows
+above. It makes no off-grid claim or new unrestricted stage bound.

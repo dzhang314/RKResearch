@@ -551,3 +551,58 @@ Its discriminant is \(-25\cdot4287<0\).
 Both roots \((15\pm\sqrt{-4287})/10\) give valid lifts over \(\mathbb Q(\sqrt{-4287})\). Exact replay checks both sets of 17 first-Beta equations, and all 37 rooted conditions of the eight-stage combination; its cleared seventh-order bush defect is \(17/900\). A nine-stage rational continuation is obtained by appending clocks \(1/2,2/3,1\), assigning their stage defects \(-361/264,-361/396,0\), and balancing the old clock groups as in the signed construction above. The squared-defect sums at \(1/3,1/2,2/3,1\) are \((-361,722,-361,0)/4752\). The two donor primitive adjustments are \(f_7=3972161/266967360,\ (AC\mathbf g)_7=68029/53393472\), and zero at stage 8. The replay checks the 37 order conditions and the cleared seventh-order bush defect \(1/216\).
 
 Fewer than eight stages are impossible by the two-row characterization, padding with a zero-weight stage if needed. Thus the minimum total stage count for this fixed head is eight over a characteristic-zero field containing \(\sqrt{-4287}\), and nine otherwise. In particular it has minimum **nine even over \(\mathbb R\)**, unlike the preceding head requiring \(\sqrt{690}\). These are fixed-prefix minima; the six original stage rows do not change.
+
+### A signed-moment criterion for three appended rows
+
+Let \(H,\mathbf b_H\) be a rational explicit order-five tableau with six-dimensional, alias-free \(E_3\), and suppose \(\mathbf g,C\mathbf g\) are independent. Then
+\(\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g,C\mathbf g\) are independent head columns, and \(\mathbf h=p(C)\mathbf g,\ \mathbf k=q(C)\mathbf g\) for affine polynomials \(p,q\), by the two-dimensional defect space. No stage-order assumption is imposed on the head or on the output support.
+
+Prescribe three rational new clocks and their intended stage defects. Write \(c_i,G_i\) for the clocks and defects of the combined stages, using the actual old values on the head. Take rational output weights \(b_i\), not necessarily the old output weights. The conditions are
+\[
+ \sum_i b_i c_i^j=\frac1{j+1}\quad(0\le j\le5),\qquad
+ \sum_i b_i c_i^jG_i=0\quad(0\le j\le3),\qquad
+ \sum_i b_i c_i^jG_i^2=0\quad(j=0,1).
+ \tag{M1}
+\]
+If two new nonzero-weight stages have distinct clocks, these data suffice for an explicit continuation of order at least six, with only the last new row tapping other new stages. Every equality in (M1) is individually necessary for **any** order-six continuation with its actual stage defects: they are the bushy conditions, the clock marks of the order-three defect, and the square of that defect with zero or one clock mark. Only the nonzero-weight/distinct-clock requirement is an additional sufficiency hypothesis.
+
+**Build the new rows.** Use one of the two distinct, nonzero-weight stages last, at clock \(z\). The two earlier new rows tap only the head. At clock \(t\) and assigned defect \(G\), prescribe their action on the six independent head columns to be
+\[
+ (t,\ t^2/2+G,\ t^3/3+p(t)G,\ t^4/4+f_i,\ q(t)G,\ v_i),\qquad
+ \mathbf f\coloneqq A\mathbf c^{\odot3}-\mathbf c^{\odot4}/4,\quad
+ \mathbf v\coloneqq AC\mathbf g .
+ \tag{M2}
+\]
+Choose the free values \(f_i,v_i\) so \(\mathbf b^{\mathsf T}(zI-C)\mathbf f=\mathbf b^{\mathsf T}(zI-C)\mathbf v=0\). The last row contributes nothing, and one earlier new row has \(b_i(z-c_i)\ne0\), so both choices are possible. Set the last incoming row by
+\[
+ b_{\rm end}\mathbf a_{\rm end}^{\mathsf T}\coloneqq
+ \mathbf b^{\mathsf T}(zI-C)+(1-z)\mathbf b_H^{\mathsf T}
+              -\sum_{i<{\rm end}} b_i\mathbf a_i^{\mathsf T},
+ \tag{M3}
+\]
+extending the head output by zeros. The last coefficient is zero; its row sum is \(z\) by constant and linear quadrature.
+
+The adjoint identity (M3) gives \(\mathbf b^{\mathsf T}\mathbf g=\mathbf b^{\mathsf T}\mathbf h=0\). Since the first defect moment of the prescribed data is zero, the actual defect at the last stage equals its prescribed value. It follows that \(\mathbf b^{\mathsf T}\mathbf k=0\) as well, so the two affine relations for \(\mathbf h,\mathbf k\), imposed on earlier rows, extend to the last row. The same identity gives \(\mathbf b^{\mathsf T}\mathbf f=\mathbf b^{\mathsf T}\mathbf v=0\), hence their first clock moments also vanish by the choices in (M2).
+
+To verify the rooted order, through size four the stage defects are combinations of \(\mathbf g,C\mathbf g\). The size-five unary trees also use \(\mathbf f,\mathbf v\); the other size-five trees either have a leaf child or consist of two size-two children, whose weight is \(\mathbf c^{\odot4}/4+C^2\mathbf g+\mathbf g^{\odot2}\). Thus ordinary and clock-marked output values through size five are exact. At size six, the unary trees follow from (M3) using the old size-five accuracy, and the trees with a leaf child are the clock marks just paid. The two other shapes pair a size-two child with a size-three child. Their deviations are a polynomial in \(C\) of degree at most three applied to \(\mathbf g\), plus a polynomial of degree at most one applied to \(\mathbf g^{\odot2}\). These vanish by (M1).
+
+### Five distinct old clocks and precision five
+
+If such a six-stage head has exactly five distinct old clocks and its original quadrature integrates degree five, it always has a rational continuation in at most three new rows. Keep the total quadrature weight at each old clock. For each clock, choose the weighted first and second moments of the defects at that clock; the required aggregate conditions are the last two sets of (M1). If there is already a clean nonzero clock, the earlier clean-support criterion applies. Otherwise every old nonzero clock has a nonzero defect. The total old weight at a nonzero clock is nonzero, by the four-node rational quadrature obstruction. At the repeated clock the two old defect values are distinct, by independence of the six head columns.
+
+* **A nonzero clock is repeated.** Set every clock's first defect moment to zero. Split the old weights at the repeated clock and append one stage at each of the three other nonzero clocks. With old defect \(\gamma\), total weight \(W\), desired first moment \(M\), and new defect \(G\ne\gamma\), the new weight and the second moment are
+  \[
+       b_{\rm new}=\frac{M-\gamma W}{G-\gamma},\qquad
+       S=\gamma M+(M-\gamma W)G.
+  \]
+  Here \(M=0\), so all three second moments are freely adjustable with nonzero slopes. Their zeroth and first clock equations leave one rational parameter. Choose it to avoid all collisions \(G=\gamma\); the kernel on the three distinct clocks has no zero coordinate. Then apply (M1)–(M3).
+* **The origin is repeated and \(R_1\ne0\).** For the five distinct clocks, write \(P(X)\) for their nodal polynomial. The old first-defect moments times \(P'(c_i)\) form an affine function with slope \(R_1=\mathbf b_H^{\mathsf T}C^3\mathbf g\), by polynomial interpolation and the moments of degree \(0,1,2\). Choose the new moments times \(P'(c_i)\) to be constant, agreeing with the old value at one untouched nonzero clock. This pays all four first moment equations. Split the two old origin weights to realize its moment. Append at the other three nonzero clocks, where each desired first moment differs from the old one. The displayed two-row formula again gives three freely adjustable square moments and nonzero new weights.
+* **The origin is repeated and \(R_1=0\).** Keep the old first moments. The old squared moments sum to zero and have first clock moment \(R_2=\mathbf b_H^{\mathsf T}C\mathbf g^{\odot2}\). If \(R_2\ne0\), choose a nonzero clock \(s\) and change its second defect moment by \(-R_2/s\), and the origin's by \(R_2/s\). Add one row at the repeated origin and two at the singleton \(s\). In each group the resulting three distinct defect values give an invertible three-by-three Vandermonde system for the total, first, and second moments. The new origin weight is nonzero because its second moment changed while its first two remained fixed. Both new weights at \(s\) are also nonzero: otherwise the first moment would force the remaining new weight to be zero, since its defect differs from the old value. Choose one of the rows at \(s\) last. If \(R_2=0\), all the old moments already meet (M1); split weights between equal-defect copies at two distinct clocks with nonzero old weights and use (M3).
+
+### Six distinct old clocks: the boundary for recycling clocks
+
+Suppose all six old clocks are distinct and new stages are restricted to those clocks. Let \(N(X)=\prod_i(X-c_i)\), let \(W_i\) be the unique degree-five quadrature weights on those clocks, and define \(D_i\coloneqq W_i g_i N'(c_i)\). The four actual first-defect moment equations imply that the combined first defect moment at \(c_i\) is \(L(c_i)/N'(c_i)\) for an affine polynomial \(L\). Each untouched clock forces \(L(c_i)=D_i\). Hence **three appended rows require three collinear old points \((c_i,D_i)\)**, irrespective of the continuation's lower-profile relations.
+
+If a line contains exactly three of the points, this condition suffices: append at the other three clocks, where the desired first moments differ from \(W_i g_i\). Then the same two-row formula gives three freely adjustable square moments on distinct clocks and the signed construction applies. With more than three points on the line the square moments require a separate check.
+
+In particular, if the old quadrature is already exact through degree five and \(R_1\ne0\), no recycling-only three-row continuation is possible. For the five nonzero clocks the old first moments times \(\prod_{j\ne i,\,c_j\ne0}(c_i-c_j)\) form an affine polynomial with slope \(R_1\). Multiplying by \(c_i\), including the zero clock where \(g_i=0\), shows that \(D_i\) is a nondegenerate quadratic in \(c_i\). A line cannot meet it at three distinct clocks. More generally, shifting the old weights to degree-five quadrature replaces this quadratic by its values minus \(R_0 g_i\), since \(W_i-b_{H,i}=-R_0/N'(c_i)\). This obstruction includes the possibility of appending at the old origin. It gives no obstruction to using fresh clocks.

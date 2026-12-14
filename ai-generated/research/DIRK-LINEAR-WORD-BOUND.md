@@ -973,3 +973,39 @@ through order 256 (80 for homogeneous tests after adjoining a
 constant state). This is a written implication between test
 classes, not a proof these dimensions are necessary for the
 stage bounds.
+
+## A reusable pivot argument for a cropped reverse core
+
+In the tight-pair argument above, restrict attention to the stages
+through the later zero-diagonal pivot \(j\). For \(N=A^{\mathsf T}\)
+and a \(C\)-invariant subspace \(U\) meeting
+\(\ker(NC-CN-N^2)\) trivially, define the crop
+\begin{equation}
+ W\coloneqq\{\mathbf v\in U:v_i=0\text{ for }i>j\}.
+\end{equation}
+Suppose \(\boldsymbol\delta,N\boldsymbol\delta\in W\) and
+\(a_{jj}=0\). It is enough that \(W\), rather than all of \(U\),
+have dimension at most one, or more generally that \(NW\subseteq W\).
+
+Indeed, in the one-dimensional case any nonzero
+\(\boldsymbol\delta\) spans \(W\), so \(NW\subseteq W\) follows.
+Let \(W_{<j}\) be the kernel of the \(j\)-th coordinate on \(W\).
+If \(W/W_{<j}\) is nonzero, \(N\) acts there by zero, because
+\(N\) is upper triangular and \(a_{jj}=0\). The diagonal matrix
+\(C\) preserves both spaces. Thus \(NC-CN-N^2\) acts by zero on
+this one-dimensional quotient, contrary to being injective,
+hence surjective, on the finite-dimensional \(W\).
+Therefore \(\delta_j=0\). In particular a rank-two core
+qualifies if it contains a vector nonzero after \(j\).
+
+The invariance or dimension hypothesis cannot simply be dropped.
+For instance take the lower triangular rows
+\((2),(0,1),(1,-2,2),(0,-2,0,3),(0,-1,1,1,0)\) and
+\(\boldsymbol\delta=(0,-1,0,0,1)^{\mathsf T}\). Its two-dimensional
+core spanned by \(\boldsymbol\delta,N\boldsymbol\delta\) is
+\(C\)-invariant with zero clock sums, and pooling is injective
+on the commutator kernel (whose generator is
+\((9,-16,-12,-8,24)^{\mathsf T}\), with clock sums \(9,-12\)).
+But \(N^2\boldsymbol\delta\) leaves the core and \(\delta_5=1\)
+at a zero-diagonal pivot. This is a linear-algebra example, not
+an order-fourteen tableau.

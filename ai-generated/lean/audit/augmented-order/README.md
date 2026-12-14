@@ -27,3 +27,26 @@ lake build RKCert.ReviewedNative.AugmentedOrderCertificate
 lake env lean -DwarningAsError=true audit/augmented-order/AuditAugmented.lean
 lake env lean -DwarningAsError=true audit/augmented-order/AuditFixture.lean
 ~~~
+
+## Integer packets from rational elimination
+
+The [integer packet theorem](../../RKCert/ReviewedNative/AugmentedIntegerPacket.lean)
+allows generators found by rational elimination. It checks their
+scaled integer identities, and cancels nonzero integers **before**
+mapping the resulting zero defects into the target ring. In
+particular, pivot multipliers need not be invertible in that ring.
+The branch transform is checked once per generator and reused for
+each graft.
+
+The [Kutta fixture](AuditPacketConcrete.lean) uses a pivot multiplier
+of five and proves exact order three over every nonzero commutative
+ring inverting six. The order-four failure follows from the native
+explicit stage lower bound. Both pinned versions passed; see the
+[integer packet replay](INTEGER-PACKET-REPLAY.json). This fixture
+checks the interface, not a new Runge–Kutta bound.
+
+~~~sh
+lake build RKCert.ReviewedNative.AugmentedIntegerPacket
+lake env lean -DwarningAsError=true audit/augmented-order/AuditPacket.lean
+lake env lean -DwarningAsError=true audit/augmented-order/AuditPacketConcrete.lean
+~~~

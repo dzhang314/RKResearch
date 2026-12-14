@@ -1,0 +1,3 @@
+'RKResearch.Certified.Graded.AugmentedOrder.IntegerPacket.hasOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -271,8 +271,16 @@ The first four reverse primitive discrepancies belong to
 No ordinary rooted order on \(A_*\) is asserted.
 
 **Phase-quotient chronology lemma.** Given the
-joint-block projection described in §1, the local E₆
-image M=span(1,U,w) is invariant under multiplication
+joint-block projection described in §1, work at each clock
+with the local projection of \(K^\perp\). This equals the
+local projection of \(E_6\): the annihilator of the latter
+consists of the rows of \(W\) supported at that clock.
+Every such row is in \(K\). Indeed \(WS=\boldsymbol{z}P_2\)
+has at least four active clock labels (three would make
+\(W/K\) invariant), so a polynomial of degree at most two
+cannot leave just one active label. The same-clock comparison
+therefore preserves the local projection. The resulting
+local space M=span(1,U,w) is invariant under multiplication
 by h, since h·U⊂U and h·w=wP(c). Split M and U by the
 joint (c,h) blocks.
 On a head block w≠0 and h=P(c)≠0; since w=h−u with
@@ -412,3 +420,55 @@ the stated quadratic-fit sector, not point samples.
 Run it with `python3 q3-r3-clean-jacobi.py` (SymPy required).
 The fit of degree three is not closed here. This
 argument does not require genuine F₄ core lifts.
+
+### A cubic fit must add a genuine pure at grade seven
+
+Keep the same three-mark hypotheses, but allow (P) to be cubic.
+The preceding **quotient count** still gives seven distinct clean
+clocks, six nonzero and scored, and seven head blocks. The first
+and second forward reveals need not lie at roots where (P) is
+nonzero. Suppose first that (F_7=U+mathbf w P_4). The clean
+functionals then annihilate (F_7), not just (F_6). Thus the
+same strict-prefix corrections now pay (J(X^jP)(x)=0) for
+(j=1,2,3): the corrected inputs are genuinely through grade
+six and their (A) advances are through grade seven. After
+rescaling (X=xZ) and making the cubic monic this fixes
+[
+p(Z)coloneqq Z^3-rac{12}7Z^2+rac67Z-rac4{35}.
+]
+At the second distinct nonzero reveal, the same correction
+with the factor (X-x) pays two vanishing primitives, not
+just one. In rescaled coordinates they factor as
+[
+egin{aligned}
+J[Z(Z-1)p](Z) &= Z^2(Z-1)^2(5Z-2)(7Z-6)/210,\
+J[Z^2(Z-1)p](Z) &= Z^3(Z-1)^2(30Z^2-35Z+8)/210 .
+end{aligned}
+]
+The quadratic in the second line is nonzero at both additional
+roots of the first. The common roots are only zero and one,
+neither of which is the second reveal divided by the first.
+This rules out the flat (F_7) case.
+
+To identify the required extra pure, consider the map from (E_7)
+to the seven clean quotient values. It is onto by interpolating
+the seven clocks with (P_6). Its kernel is exactly
+(U+mathbf wP_4): this subspace lies in the kernel and both
+have rank seven, since (E_7=L_4^perp) has rank fourteen.
+The image of (F_7) under this map vanishes at the origin
+and against the five tests (mathbf b^	op C^j) for
+(0le jle4). These are independent tests on the six
+distinct nonzero scored clocks. Consequently the image of
+(F_7) is a line. The vector with entries (c_iJ_5(c_i))
+has a nonzero image in the same line, by ordinary quadrature
+and the defining (X,dX) orthogonality of (J_5). Subtracting
+a member of the kernel shows that this is an **actual** pure,
+not merely a vector fitting the clean data. Thus the remaining
+cubic sector must satisfy
+[
+ F_7=(U+mathbf wP_4)oplus
+       mathbb Rigl(c_iJ_5(c_i)igr)_{i=1}^{19}.
+]
+This identifies the extra grade-seven direction but does not
+exclude it. The numerical check in the preceding section is
+only used for the quadratic fit.

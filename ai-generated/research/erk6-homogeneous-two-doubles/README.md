@@ -19,6 +19,8 @@ If a candidate has four distinct clocks with two doubles, then:
   the same exact equations across the chronologies.
 - If the terminal clock is nonzero, its penultimate clock
   [cannot be a late copy of the origin](penultimate-origin.md).
+- If the last two clocks are the two nonzero doubles, the nonzero
+  singleton [must be fourth](early-singleton.md).
 
 The shared calculation is the quadratic path-moment matrix:
 polynomial moments determine it up to two scalar directions, which
@@ -34,11 +36,13 @@ python3 consecutive-check.py
 python3 terminal-origin-check.py
 python3 terminal-origin-double-check.py
 python3 penultimate-origin-check.py
+python3 early-singleton-check.py
 ~~~
 
 The replays check the displayed arithmetic and use finite-field
 reductions only to certify nonzero expressions in characteristic zero.
 The remaining two-double case has no clock 1 and ends at a nonzero
 repeat whose first occurrence precedes the penultimate stage. The
-remaining penultimate clock is a singleton or the other nonzero
-double. The packet does not exclude those cases or the single-double case.
+remaining penultimate clock is either a singleton or the other
+nonzero double with the nonzero singleton fourth. The packet does
+not exclude those cases or the single-double case.

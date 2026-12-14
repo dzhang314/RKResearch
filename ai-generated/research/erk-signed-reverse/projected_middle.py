@@ -86,6 +86,15 @@ def design(p, grid_id):
         grid, late = [*range(-6, 4), 6, 7, 8, 9], [-6, -2, 0, 2, -1]
     if p == 15:
         grid, late = range(-6, 9), [-6, -2, 0, 2, -4, 8]
+        if grid_id:
+            omitted = (3,4) if grid_id == 1 else (1,5)
+            nodes = [F(i,6) for i in grid if i not in omitted]
+            q = hull(nodes)
+            # The final node makes the degree-14 nodal polynomial have zero mean.
+            nodes.append(mean([Z]+q)/mean(q))
+            assert len(set(nodes)) == 14 and not mean(hull(nodes))
+            return (a, decoder(ops, rows, len(a)), missing, high,
+                    sorted(nodes), [F(i,6) for i in late])
     elif grid_id:
         grid = range(-6,7) if grid_id == 1 else [-8,-7,-6,-3,-2,-1,0,1,2,3,6,7,8]
     return (a, decoder(ops, rows, len(a)), missing, high,
@@ -310,8 +319,6 @@ if __name__ == "__main__":
     parser.add_argument("--grid", type=int, choices=(1,2), default=0,
                         help="one of the two shorter rational constructions")
     args = parser.parse_args()
-    if args.p == 15 and args.grid:
-        parser.error("order 15 takes no --grid")
     if args.p >= 18 and not args.grid:
         parser.error("orders 18–20 require --grid 1 or --grid 2")
     print(json.dumps(literal(args.p, args.grid), indent=2))

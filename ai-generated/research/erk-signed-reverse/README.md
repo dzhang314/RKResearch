@@ -23,7 +23,7 @@ factorial is invertible.
 |---:|---:|---:|
 | 13 | 29 | [28](FACTORIAL-ORDERS-13-14.md#one-fewer-stage-over-fields-and-local-rings) |
 | 14 | 32 | [31](FACTORIAL-ORDERS-13-14.md#one-fewer-stage-over-fields-and-local-rings) |
-| 15 | [38](order-15-factorial-38/README.md) | 38 |
+| 15 | [38](order-15-factorial-38/README.md) | [37](LOCAL-ORDER-15.md) |
 | 16 | 44 | [43](FACTORIAL-ORDER-16.md) |
 | 17 | 50 | [49](FACTORIAL-ORDERS-17-18.md) |
 | 18 | 57 | [56](FACTORIAL-ORDERS-17-18.md) |

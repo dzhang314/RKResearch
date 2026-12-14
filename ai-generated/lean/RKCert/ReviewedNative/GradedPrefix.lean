@@ -110,6 +110,19 @@ theorem rootStageResidual_mem {ι : Type*} [Fintype ι] (A:Matrix ι ι R)
   rw [f,normTree_clockTree] at h
   exact h
 
+/-- The whole rescaled row satisfies the ordinary order conditions.
+A chosen inverse suffices even over a commutative ring. -/
+theorem scaled_row_hasOrder_of_clean {ι : Type*} [Fintype ι]
+    {A : Matrix ι ι R} {i : ι} {q : ℕ} {a : R}
+    (unit : a * nodes A i = 1) (clean : ∀ v ∈ zeroSpace A q, v i = 0) :
+    HasOrder q (a • A) (a • A i) := by
+  intro t ht
+  have z : (t.factorial : R) * (A i ⬝ᵥ Φ t A) = (nodes A i)^(t.order : ℕ) :=
+    sub_eq_zero.mp (clean _ (zeroSpace_mono A ht (rootStageResidual_mem A t)))
+  have shift : a * a^((t.order : ℕ)-1) = a^(t.order : ℕ) := by
+    rw [← pow_succ', Nat.sub_add_cancel t.order.pos]
+  rw [Φ_smul, smul_dotProduct, dotProduct_smul, smul_eq_mul, smul_eq_mul,
+    ← mul_assoc a, shift, mul_left_comm, z, ← mul_pow, unit, one_pow]
 end Ring
 
 section Field
@@ -137,32 +150,10 @@ theorem exact_receiver_prefix_order {A:Matrix (Fin s) (Fin s) K}
     (nz:nodes A i≠0) (clean:∀v∈zeroSpace A q,v i=0) :
     HasOrder q
       ((nodes A i)⁻¹ • prefixMatrix A i.isLt.le) (fun j:Fin i.val=>(nodes A i)⁻¹*A i (Fin.castLE i.isLt.le j)) := by
-  intro t ht
-  let r := (nodes A i)⁻¹
-  let B := prefixMatrix A i.isLt.le
-  let rb : Fin i.val→K := fun j=>r*A i (Fin.castLE i.isLt.le j)
-  have hz := clean _ (zeroSpace_mono A ht (rootStageResidual_mem A t))
-  have z : (t.factorial:K)*(A*ᵥΦ t A) i=(nodes A i)^(t.order:ℕ) := sub_eq_zero.mp hz
-  have fact : r*r^((t.order:ℕ)-1)=r^(t.order:ℕ) := by
-    rw [←pow_succ']
-    congr 1
-    have :=t.order.pos
-    omega
-  have mass : rb ⬝ᵥ Φ t (r•B)=r^(t.order:ℕ)*(A*ᵥΦ t A) i := by
-    unfold B
-    rw [Φ_smul,Φ_prefix strict i.isLt.le,dotProduct]
-    simp only [rb,Pi.smul_apply,smul_eq_mul,prefixRestrict_apply]
-    have terms (j:Fin i.val) :
-      r*A i (Fin.castLE i.isLt.le j)*(r^((t.order:ℕ)-1)*Φ t A (Fin.castLE i.isLt.le j))=
-      r^(t.order:ℕ)*(A i (Fin.castLE i.isLt.le j)*Φ t A (Fin.castLE i.isLt.le j)) := by
-      rw [←fact];ac_rfl
-    rw [Finset.sum_congr rfl (fun j _=>terms j),←Finset.mul_sum]
-    rw [sum_prefix_zero_tail i.isLt.le (fun j=>A i j*Φ t A j)
-      (fun j hj=>by rw [strict _ _ hj,zero_mul])]
-    rfl
-  change (t.factorial:K)*(rb ⬝ᵥ Φ t (r•B))=1
-  rw [mass,mul_left_comm,z,←mul_pow]
-  simp [r,nz]
+  have h := scaled_row_hasOrder_of_clean (A := A) (i := i) (inv_mul_cancel₀ nz) clean
+  have low (j k : Fin s) (le : j ≤ k) : ((nodes A i)⁻¹ • A) j k = 0 := by
+    rw [Matrix.smul_apply, strict j k le, smul_zero]
+  exact hasOrder_prefix_of_suffix_zero low h i.isLt.le (fun j hj => low i j hj)
 
 end Field
 end RKResearch.Certified.Graded

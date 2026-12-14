@@ -46,10 +46,8 @@ theorem zeroSpace_at_row_hasOrder (h : HasOrder q A (A i)) :
 
 theorem row_hasOrder_of_clean_clock_one (one : nodes A i=1)
     (clean : ∀x∈zeroSpace A q,x i=0) : HasOrder q A (A i) := by
-  intro t ht
-  have z : (t.factorial:R)*(A*ᵥΦ t A) i=(nodes A i)^(t.order:ℕ) :=
-    sub_eq_zero.mp (clean _ (zeroSpace_mono A ht (rootStageResidual_mem A t)))
-  simpa only [one, one_pow, Matrix.mulVec] using z
+  simpa only [one_smul] using
+    scaled_row_hasOrder_of_clean (A := A) (i := i) (a := (1:R)) (by rw [one_mul, one]) clean
 
 theorem row_hasOrder_iff_clean_clock_one (one : nodes A i=1) :
     HasOrder q A (A i) ↔ ∀x∈zeroSpace A q,x i=0 :=

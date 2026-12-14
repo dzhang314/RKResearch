@@ -1,10 +1,20 @@
-# Integral domains and uniqueness of smallest same-diagonal tableaux
+# Runge–Kutta realization over rings: complete series and finite prefixes
+
+A complete series may determine a unique smallest tableau. A finite
+list raises two different questions: which lists are attainable, and
+can one matrix realize them all by varying only its output weights?
+The [profile module](#one-module-for-finite-prefixes) answers both.
+The results here use written proofs, not Lean certificates.
+The [Newton test](#which-prefixes-are-attainable-when-not-all-are)
+makes its constraints explicit for many coefficient rings.
+
+## Uniqueness for complete series
 
 Let \(R\) be a nonzero commutative ring and let \(\gamma\in R\). A
 complete rooted-tree series is the function assigning to each rooted
 tree \(t\) the scalar \(\mathbf b\cdot\boldsymbol{\Phi}_t(A)\). Only
 triangular tableaux with prescribed common diagonal \(\gamma\) are
-considered here.
+considered in this section.
 
 **Theorem.** Every nonzero complete rooted-tree series that has such a
 realization over \(R\) has a unique smallest realization up to stage
@@ -66,6 +76,92 @@ fraction field, or equivalently the largest size of a nonzero minor
 over \(R\). These ranks recover the support counts of the canonical
 tableau over \(R\). These statements concern complete series and give
 no finite-order stage floor.
+
+## One module for finite prefixes
+
+For a single target the matrix may depend on the target. A **library**
+instead fixes one finite matrix and varies only its output weights.
+We first describe all attainable targets, then ask how many stages
+a library for that set needs. These are raw elementary weights, not
+minimum stage counts for an order of accuracy.
+
+Write \(T_j\) for the rooted tree types of order at most \(j\), and
+\(m_u(t)\) for the multiplicity of \(u\) among the root branches of
+\(t\). Start with \(M_1=R\) and form
+\[
+ F_j(z)_t\coloneqq\prod_{u\in T_{j-1}}z_u^{m_u(t)},\qquad
+ M_j\coloneqq\operatorname{span}_R\{F_j(z):z\in M_{j-1}\}
+     \subseteq R^{T_j}\quad(j\ge2).
+\]
+
+**Realization.** \(M_p\) is exactly the set of attainable lists through
+order \(p\), whether fully implicit matrices are allowed or only ERK.
+Indeed each stage row of tree values has the form \(F_p(z)\): take
+\(z\) to be the linear combination of the preceding-order profiles
+with that matrix row as coefficients. This also works for implicit
+dependencies since the induction is on order. Conversely, realize
+\(z\) by an explicit tableau through order \(p-1\) and append its
+output as a new stage row. Its profile is \(F_p(z)\). Direct sums and
+output weights give the span; one stage starts the induction. In
+particular \(M_p\) projects onto every \(M_j\) for \(1\le j\le p\)
+by evaluating the same tableaux to different cutoffs.
+
+**Finite generation.** A library for all attainable lists exists
+exactly when \(M_p\) is finitely generated: take the direct sum of
+realizations of its generators. This is equivalent to finite generation
+of just the scalar moment module
+\[
+ E_{p-1}(R)\coloneqq
+ \operatorname{span}_R\{(1,x,\ldots,x^{p-1}):x\in R\}.
+\]
+Projection to the bushes gives this module, since every clock is
+possible. Conversely take finitely many nodes whose moment rows
+generate it, collecting all nodes used in expressions for a finite
+generating set. Every polynomial of degree at most \(p-1\), even with
+module coefficients, has each value in the span of its values there.
+Apply this one variable at a time to \(F_j(\sum_i a_i v_i)\), as a
+polynomial in coefficients \(a_i\) of a finite generating set
+\((v_i)\) for \(M_{j-1}\). The resulting finite grid generates \(M_j\).
+
+### Exact width over a local ring
+
+Suppose \(M_p\) is finitely generated and \(R\) is local with maximal
+ideal \(\mathfrak m\) and residue field \(K\). The minimum library
+width is
+\[
+                  d_p(\mathfrak m)\coloneqq
+                   \dim_K(M_p/\mathfrak m M_p).
+\]
+This reduces the **module itself**, not its image in \(K^{T_p}\).
+The lower bound is surjectivity. For the upper bound retain a minimal
+explicit library through order \(p-1\) obtained by induction. Its
+profiles at order \(p\) remain independent modulo \(\mathfrak m M_p\):
+their projections are a basis one order lower. Every generator
+\(F_p(z)\) is available in a new row using only the retained stages.
+Choose enough such rows to complete the basis in the quotient;
+Nakayama's lemma gives generation upstairs. The projected modules
+are finitely generated and one stage starts the induction.
+
+This local basis argument also works with a fixed cap on strict row
+support for the **corresponding feasible profile module** when it is finitely
+generated, using the
+[multilinear slot expansion](../rk-shared-sparse-stage-libraries/README.md#1-the-key-multilinear-row-map):
+substitute linear combinations of old rows in each predecessor slot
+and expand. Every resulting candidate uses only old rows and respects
+the cap. The unrestricted recursion \(F_j\) itself imposes no such cap.
+
+**Semilocal extension.** If \(R\) has only finitely many maximal ideals,
+a library for all attainable lists exists precisely when the maximal
+ideals with residue field of size below \(p\) are finitely generated.
+Its optimal width without a row cap is
+\(\max_{\mathfrak m}d_p(\mathfrak m)\), not a sum of widths.
+[Width proof](#semilocal-proofs) and [finite-generation test over arbitrary rings](#finite-generation-over-arbitrary-rings).
+
+The unrestricted results also hold for any prescribed common diagonal,
+by the invertible edge contraction transform below. Independent stage
+clocks simply add a free variable to \(F_j\), raised to the number
+of time leaves at the root. In that convention scale both the matrix
+and the independent clocks in the semilocal proof.
 
 ## Universal finite prefixes
 
@@ -325,3 +421,123 @@ the other clock to zero, giving fixed width
 These are written proofs. Exact replays checked the tree column identities
 and output solves over finite fields, composite residue rings, and truncated
 polynomial rings, with and without independent clocks and diagonal shifts.
+
+## Semilocal proofs
+
+### One matrix of maximum local width
+
+If \(R\) has finitely many maximal ideals and \(M_p\) is finitely
+generated, the minimum library width is
+\(\max_{\mathfrak m}d_p(\mathfrak m)\), without a row cap.
+The lower bound again follows by reduction. For the upper bound we
+must combine the local libraries **without adding their widths**.
+
+First, \(M_p(R)_{\mathfrak m}=M_p(R_{\mathfrak m})\).
+Scaling \(A\) by \(s\) scales profiles by the diagonal operator
+\(D_s\) with entries \(s^{|t|-1}\), so \(D_s\) preserves \(M_p(R)\).
+If \(s\notin\mathfrak m\), its inverse preserves the localized module:
+it is a polynomial in \(D_s\) there, since
+\(\prod_{i=0}^{p-1}(D_s-s^i I)=0\) has unit constant coefficient.
+Clearing a common denominator of a matrix over \(R_{\mathfrak m}\)
+now gives the asserted equality, and converts its optimal local
+library into an explicit matrix \(A_{\mathfrak m}\) over \(R\) whose
+rows still generate after localization. Pad all matrices to the
+maximum width by zero stages.
+
+Put \(d=p-1>0\); order one is immediate. For a polynomial \(P\) of
+degree at most \(d\) with values in \(M_p\), but possibly coefficients
+only in \(R^{T_p}\), one has
+\[
+ P(\lambda^d)-P(0)\in\mathfrak m M_p\qquad(\lambda\in\mathfrak m).
+\]
+Indeed \(U_n=P(\lambda^n)-P(0)\) is a sum of geometric sequences of
+ratios \(\lambda^j\), \(1\le j\le d\). Its recurrence polynomial
+\(\prod_{j=1}^d(X-\lambda^j)\) expresses \(U_d\) in terms of
+\(U_0,\ldots,U_{d-1}\in M_p\) with coefficients in \(\mathfrak m\).
+
+Choose \(e_{\mathfrak m}\) congruent to one at \(\mathfrak m\) and
+zero at every other maximal ideal by the Chinese remainder theorem.
+Use \(A=\sum_{\mathfrak m}e_{\mathfrak m}^{d}A_{\mathfrak m}\).
+At a given maximal ideal, remove the other summands one at a time
+without changing any profile modulo \(\mathfrak m M_p\): apply the
+recurrence to a stage profile of \(B+X A_{\mathfrak n}\), with \(B\)
+the remaining sum and \(\lambda=e_{\mathfrak n}\). Its degree is at
+most \(d\) by tree recursion. The surviving matrix is a unit scaling
+locally. Thus the rows generate at every localization by Nakayama,
+hence globally.
+
+**Why use powers?** Take fractions with denominators prime to six
+and \(p=3\). The attainable module is given by the single parity
+condition on the bush with two leaves and the chain with one edge
+(apply the Newton test with nodes \(0,1,2\)). For a four-stage matrix with just
+subdiagonal entries \((a,b,c)\), the determinant in this module's
+basis is \(abc[b(b-a)-a(c-a)]/2\), by evaluating the four columns in
+the order leaf, one-edge chain, two-leaf bush, three-vertex chain.
+For \(A=(1,1,3)\) and \(B=(1,2,1)\) this is \(-3\) and \(2\):
+bases locally at two and three respectively. The plain blend
+\(3A-2B\) gives \(14\), a nonunit, whereas \(9A+4B\) gives
+\(-568633\), a unit.
+
+## Finite generation over arbitrary rings
+
+For a prime power \(q\), put \(I_q\coloneqq(x^q-x:x\in R)\).
+A finite library for all attainable lists exists **if and only if**
+\(I_q\) is finitely generated for every prime power \(q<p\).
+Necessity follows by subtracting the first-power coordinate of
+\(E_{p-1}\) from its \(q\)-th power coordinate: the image is \(I_q\).
+
+**Choose finitely many residue grids.** For \(k\le p\), let \(V_k\)
+be the ideal generated by the Vandermonde products on \(k\) elements
+of \(R\). Every prime containing \(V_k\) has quotient of size below
+\(k\), hence a field of some size \(q<k\). Consequently
+\[
+               \prod_{q<k} I_q \ \subseteq\ \sqrt{V_k},
+\]
+where products run over prime powers. The left ideal is finitely
+generated by hypothesis. Express a power of each generator using
+finitely many Vandermonde products. At every maximal ideal with
+residue field of size at least \(k\), some selected product is a unit
+locally: none of the \(I_q\) lies in that ideal, by the root bound.
+For \(k=p\) this already gives generating nodes for \(E_{p-1}\) at
+every such localization.
+
+**Small residue fields.** Fix instead a residue size \(q<p\) and
+one selected \(q\)-tuple that remains distinct there. Work in any
+such localization. The fixed generators \(t_1,\ldots,t_h\) of \(I_q\)
+generate its maximal ideal: \(x^q-x\) lies in the ideal and equals
+\(x\) times a local unit for \(x\) in the original maximal ideal.
+We produce finitely many nodes from \(R\), uniform over these
+localizations, whose evaluations span those at every local element
+through degree \(d\). The constant case is immediate.
+
+For \(t\) in the local maximal ideal and any \(r\), evaluation at
+\(t^d r\) is in the span of evaluations at \(1,t,\ldots,t^d\).
+Indeed, in the monic basis \(Q_k(X)=\prod_{j<k}(X-t^j)\),
+\(0\le k\le d\), column \(k\) vanishes before node \(t^k\), takes
+\(t^{k(k-1)/2}\) times a unit there and is divisible by that power
+at all later nodes and at \(t^d r\). Thus the node matrix factors
+as an invertible lower triangular matrix times the diagonal of
+these powers. No cancellation is required.
+
+Modulo \((t_1^d,\ldots,t_h^d)\), take as representatives all
+polynomials in the \(t_i\) of separate degrees below \(d\) with
+coefficients from the \(q\)-tuple. Indeed, reduce coefficients by
+residue one total degree at a time; degrees above \(h(d-1)\) vanish.
+Starting at such a representative, add terms \(t_i^d r_i\).
+For the degree-\(d\) moment row \(P(x)\), each increment
+\(P(x+t_i^d r_i)-P(x)\) lies in the span of the increments
+\(P(x+t_i^j)-P(x)\), \(0\le j\le d\), by the preceding argument.
+These are polynomials of degree below \(d\) in \(x\). By induction
+it suffices to evaluate them on a finite set, so retain those nodes,
+their indicated translates, and the representatives. All are in \(R\).
+
+Take \(d=p-1\) and unite the finitely many lists. The resulting rows
+generate \(E_{p-1}\) at every maximal localization, hence globally.
+
+For a semilocal ring this test says precisely that every maximal ideal
+with residue field of size below \(p\) is finitely generated. Indeed
+at a maximal localization \(I_q\) is either the unit ideal or the
+local maximal ideal, the latter only at residue size at most \(q\)
+and always at size \(q\). Finite generation is checked at finitely
+many maximal ideals by collecting numerators of local generating
+sets and testing the quotient locally.

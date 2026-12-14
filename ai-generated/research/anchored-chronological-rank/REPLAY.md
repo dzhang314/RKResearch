@@ -123,7 +123,34 @@ public declaration and axiom reports agree across pins, including the
 [four legacy declarations](AuditLegacyWord.lean). The only reported
 axioms are propext, Classical.choice and Quot.sound.
 
-The separate rooted ERK surplus and the conditional repeated-clock
-estimate are not part of this certificate. The older hash-pinned
+The conditional repeated-clock estimate is not part of this certificate.
+The extension to rooted ERK order is checked below. The older hash-pinned
 uniform source is preserved at [its checked revision](https://github.com/dzhang314/RKResearch/blob/e54ca21fbeac9852f4384c301e837508189d08cc/ai-generated/lean/RKCert/ReviewedNative/ACWordDIRKUniform.lean);
 older replay manifests have not been changed.
+
+
+### Ordinary rooted ERK surplus
+
+The [rooted bridge](RKPaidTwoSidedStageBound.lean) proves
+`RKResearch.HasOrder.erk_two_sided_stages` for order at least ten
+over any nontrivial commutative ring, with a strictly lower triangular
+stage matrix. It uses the already checked paid grade-five surplus
+without copying the archive, and the same two-sided rank count as
+the word proof. In particular the [typed audit](AuditPaidTwoSidedStageBound.lean)
+checks the **1,428-stage** lower bound at order 256.
+
+The [build list](ROOTED-BUILD.tsv) gives the exact source hashes,
+repository-relative paths, and dependency order for 74 proof modules
+and four audits. The eleven research inputs are the originals listed in
+the earlier one-gap build manifest; no archived checksum changed.
+To replay, use the same pinned external dependencies and options as
+above, compiling each listed source as the module in the first column.
+For a sparse checkout, extract the listed tracked files from the Git
+revision of this certificate rather than substituting local copies.
+
+Both pins checked the 15 rooted table cases together with all 42 earlier
+word and six rank-step cases. Sixteen declaration and axiom reports agree
+across both pins; the twelve earlier reports also match their previous
+versions. No separate checker run was made. This verifies the finite
+stage bound, not the asymptotic expansion or the conditional repeated-clock
+refinement.

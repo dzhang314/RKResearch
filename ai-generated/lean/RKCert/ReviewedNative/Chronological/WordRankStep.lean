@@ -49,6 +49,28 @@ private theorem reverse_moment (h : HasACWordOrder p A b)
     simp only [Nat.cast_add, Nat.cast_one] at old z ⊢
     linear_combination old - z + ((r:K)+1) * step
 
+/-- Either homogeneous word defects or full rooted defects can supply
+the forward flag. The only new vectors required are monomial seeds. -/
+theorem HasACWordOrder.forward_rank_step (h : HasACWordOrder p A b)
+    (gap : e ≤ 1) (tri : ∀ i j, i.val < j.val + e → A i j = 0)
+    (width : 2*k*(k-e) + k + e ≤ d+1) (square : 2*d ≤ p)
+    (paid : n+1+d ≤ p) (grade : d ≤ n+1 ∨ e = 1 ∧ d = 6 ∧ k = 2 ∧ n = 4)
+    {U V : Submodule K (Fin s → K)} (inc : U ≤ V) (closedA : U ≤ V.comap (mat A))
+    (closedC : U ≤ V.comap (diag (nodes A)))
+    (zeros : ∀ i < d, U ≤ (probe A b i).ker)
+    (seeds : ∀ i ≤ n+1, monomialStageDefect A i ∈ V) :
+    finrank K U + k ≤ finrank K V := by
+  refine paid_moment_jump (Equiv.refl _) _ _ inc (mat A) gap (ordered_causal _ tri)
+    (nodes A) (fun m => nodes A ^ m) (fun m => pow_succ' _ m) closedA closedC
+    (probe A b) (fun _ hi hp => (h.hasQuadratureOrder.isUnit hi hp).ne_zero)
+    square (by omega) ?_ zeros (fun m hm => seeds m (by omega)) ?_ width
+  · intro i hi m hm
+    simpa only [probe, row_apply, dotProduct, Pi.pow_apply, pow_add, mul_assoc] using
+      h.hasQuadratureOrder (i+m) (by omega)
+  · rcases grade with g | ⟨a,b,c,_⟩
+    · exact Or.inl (seeds d g)
+    · exact Or.inr ⟨a,b,c⟩
+
 /-- Grade n+1 to n+2 in the two physical word spaces. The adjoint flag
 numbers its seed at zero rather than one. No endpoint is assumed. -/
 theorem HasACWordOrder.two_sided_rank_step (h : HasACWordOrder p A b)
@@ -60,20 +82,10 @@ theorem HasACWordOrder.two_sided_rank_step (h : HasACWordOrder p A b)
   have units : ∀ i : ℕ, 0 < i → i ≤ p → (i:K) ≠ 0 :=
     fun _ hi hp => (h.hasQuadratureOrder.isUnit hi hp).ne_zero
   constructor
-  · refine paid_moment_jump (Equiv.refl _) _ _ (acWordZeroSpace_mono A (Nat.le_succ _))
-      (mat A) gap (ordered_causal _ tri) (nodes A) (fun m => nodes A ^ m)
-      (fun m => pow_succ' _ m) (mat_acWordZeroSpace h _ (by omega)) (diag_acWordZeroSpace A _)
-      (probe A b) units square (by omega) ?_ ?_ ?_ ?_ width
-    · intro i hi m hm
-      simpa only [probe, row_apply, dotProduct, Pi.pow_apply, pow_add, mul_assoc] using
-        h.hasQuadratureOrder (i+m) (by omega)
-    · intro i hi
-      exact h.zeroSpace_le_probe_ker (by omega)
-    · intro m hm
-      exact acWordZeroSpace_mono A (by omega) (monomialStageDefect_mem_acWordZeroSpace A m)
-    · rcases grade with g | ⟨a,b,c,_⟩
-      · exact Or.inl (acWordZeroSpace_mono A (by omega) (monomialStageDefect_mem_acWordZeroSpace A d))
-      · exact Or.inr ⟨a,b,c⟩
+  · exact h.forward_rank_step gap tri width square paid grade
+      (acWordZeroSpace_mono A (Nat.le_succ _)) (mat_acWordZeroSpace h _ (by omega))
+      (diag_acWordZeroSpace A _) (fun _ hi => h.zeroSpace_le_probe_ker (by omega))
+      (fun m hm => acWordZeroSpace_mono A (by omega) (monomialStageDefect_mem_acWordZeroSpace A m))
   · let C := monomialCredit A b
     have rev : ∀ i j : Fin s, (Fin.revPerm i).val < (Fin.revPerm j).val + e →
         A.transpose i j = 0 := by

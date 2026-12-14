@@ -32,8 +32,9 @@ word conditions through order \(p\) imply
 The [Lean theorem](../lean/RKCert/ReviewedNative/Chronological/WordRankBudget.lean)
 checks this bound over nonzero commutative unital rings for both forms
 of triangularity and both parities. For ERK at \(p\ge10\), the
-additional one-stage surplus under ordinary rooted order remains a
-written deduction. See the [typed replay](anchored-chronological-rank/REPLAY.md#two-sided-rungekutta-stage-bounds).
+additional one-stage surplus under ordinary rooted order is also
+[verified](anchored-chronological-rank/RKPaidTwoSidedStageBound.lean).
+See the [typed replay](anchored-chronological-rank/REPLAY.md#ordinary-rooted-erk-surplus).
 
 ### Pairing the two filtrations
 

@@ -29,8 +29,8 @@ weak triangularity and works over the base field. The
 [Lean verification](anchored-chronological-rank/REPLAY.md#counting-prefix-rank)
 covers these local thresholds and their causal compression wrapper.
 The [two-sided word stage bounds](anchored-chronological-rank/REPLAY.md#two-sided-rungekutta-stage-bounds)
-are also checked. The rooted ERK surplus and the repeated-clock
-refinement remain written arguments.
+and [rooted ERK surplus](anchored-chronological-rank/REPLAY.md#ordinary-rooted-erk-surplus)
+are also checked. The repeated-clock refinement remains a written argument.
 
 **Work with rows only.** Write \(P_a\) for rows supported on the
 first \(a\) coordinates, numbered from zero. Let \(T h_0=0\),

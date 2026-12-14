@@ -713,29 +713,52 @@ For \(f\in P_5\) and a scalar \(\eta\), the input \(Pf(\mathbf c)-\eta w\) has s
 \]
 where \(p_{f,\eta}\) is affine through degree four and at most quadratic at degree five. If every earlier entry \(\rho_j f(c_j)-\eta w_j\) vanishes, the left side is zero.
 
-Let \(a,b,c,d\) be the first four distinct nonzero visible clocks, in physical order; let \(h_r\) denote the head value at the first visible occurrence of \(r\). Then \(h_a,h_b,h_c\ne0\), using \(\eta=0\) and the derivative of \(X^2\) times the squared hull of the preceding distinct nonzero visible clocks (differentiate the entire product). This derivative has degree at most five and its primitive is nonzero at the new nonzero endpoint. In particular \(p_{f,\eta}\) is unique and depends linearly on the input pair.
+### The four-clock primitive lemma
 
-**Control repeats.** Put \(G=X(X-a)(X-b)\), \(H=G(X-c)\), \(V=XH\). The affine polynomials for \((G,0),(XG,0)\) are independent. Otherwise the primitive of a nonzero linear combination would have double roots \(0,a,b\) in degree at most five. Through the first visible \(c\) the two inputs vanish on all strict predecessors. Since the affine polynomials have no common zero, every visible occurrence of a given clock through this row has the same head value, and every invisible row through it has \(w_i=0\).
+Let \(\epsilon\in\{0,1\}\). In a chosen chronology let
+\(T\) be strictly lower triangular, with clock vector \(x\)
+and vectors \(\rho,w\). Assume that for all \(f\in X^\epsilon P_4\)
+and all \(\eta\), the residual of
+\(T(\rho\odot f(x)-\eta w)\) from \(\rho\odot Jf(x)\) equals
+\(-w\odot p_{f,\eta}(x)\), with \(p_{f,\eta}\in P_2\)
+and \(p_{f,\eta}\in P_1\) for \(f\in X^\epsilon P_3\).
+A visible row has \(\rho_i\ne0\). Then four distinct nonzero
+visible clocks are impossible, provided in the case
+\(\epsilon=0\) no visible zero precedes the fourth.
+The forward setup above has \(\epsilon=1\) and \(T=PA\).
+
+Suppose \(a,b,c,d\) are the first four distinct nonzero
+visible clocks. Let \(h_r\) be the head value \(w_i/\rho_i\)
+at the first visible occurrence of \(r\).
+For the first three, take \(\eta=0\) and differentiate
+\(X^{\epsilon+1}\) times the squared hull of their preceding
+distinct nonzero visible clocks. The input is in
+\(X^\epsilon P_4\), clears all predecessors, and has
+a nonzero primitive at the new endpoint. Thus
+\(h_a,h_b,h_c\ne0\), so the polynomial \(p_{f,\eta}\) is
+unique and depends linearly on the pair.
+
+**Control repeats.** Put \(G=X^\epsilon(X-a)(X-b)\), \(H=G(X-c)\), \(V=XH\). The affine polynomials for \((G,0),(XG,0)\) are independent. Otherwise the primitive of a nonzero linear combination would vanish \(\epsilon+1\) times at zero and twice at each of \(a,b\), in degree at most \(\epsilon+4\). Through the first visible \(c\) the two inputs vanish on all strict predecessors. Since the affine polynomials have no common zero, every visible occurrence of a given clock through this row has the same head value, and every invisible row through it has \(w_i=0\).
 
 Before the first visible \(d\), no row at \(r\in\{a,b,c\}\) can violate \(w_i=\rho_i h_r\). Indeed the inputs for \(H,XH\) with zero \(\eta\) vanish on all strict predecessors of that first \(d\). Put \(L=p_{H,0}, Q=p_{XH,0}\). Thus
 \[
          \rho_i JH(r)=w_i L(r),\qquad \rho_i J(XH)(r)=w_i Q(r).
 \]
-Here \(L\not\equiv0\), since \(JH\) cannot vanish at \(a,b,c\) by double-root counting. At a violation both polynomials vanish by comparison with the visible row at that clock. Both primitives therefore vanish doubly there. Then \(LJ(XH)-QJH\) of degree at most seven has zeros at \(0\) twice, at \(a,b,c,d\), and with multiplicity at least three at the offending clock, giving eight zeros. An identity is impossible: the common root implies \(Q/L\) is affine, necessarily with nonzero slope by the primitive degrees. Differentiating \(J(XH)=(Q/L)JH\) at \(a,b,c\) would force \(JH\) to vanish at all three.
+Here \(L\not\equiv0\), since \(JH\) cannot vanish at \(a,b,c\) by double-root counting. At a violation both polynomials vanish by comparison with the visible row at that clock. Both primitives therefore vanish doubly there. Then \(LJ(XH)-QJH\) of degree at most \(\epsilon+6\) vanishes at zero to order at least \(\epsilon+1\), at \(a,b,c,d\), and to order at least three at the offending clock. These are at least \(\epsilon+7\) zeros. An identity is impossible: the common root implies \(Q/L\) is affine, necessarily with nonzero slope by the primitive degrees. Differentiating \(J(XH)=(Q/L)JH\) at \(a,b,c\) would force \(JH\) to vanish at all three.
 
-**A forced derivative relation.** Pairs \((f,\eta)\) with \(f\in XP_3\), \(f(a)=\eta h_a\), \(f(b)=\eta h_b\) form a three-dimensional space. The map to the affine polynomial \(p_{f,\eta}\) has a nontrivial kernel. For a nonzero kernel pair, the input vanishes strictly before the first visible \(c\), so \(Jf\) vanishes at \(a,b,c\) and twice at 0. Since \(f\ne0\), \(\deg Jf\le5\), scale to \(Jf=V\). Hence
+**A forced derivative relation.** Pairs \((f,\eta)\) with \(f\in X^\epsilon P_3\), \(f(a)=\eta h_a\), \(f(b)=\eta h_b\) form a three-dimensional space. The map to the affine polynomial \(p_{f,\eta}\) has a nontrivial kernel. For a nonzero kernel pair, the input vanishes strictly before the first visible \(c\), so \(Jf\) vanishes at \(a,b,c\) and to order at least \(\epsilon+1\) at zero. Since \(f\ne0\) and \(\deg Jf\le\epsilon+4\), scale to \(Jf=V\). Hence
 \[
        V'(a)=\lambda h_a,\qquad V'(b)=\lambda h_b,\qquad
        p_{V',\lambda}=0,\qquad \lambda\ne0.
 \]
 
-**The fourth visible clock is impossible.** Interpolate \(g\in XP_2\) with values \(h_a,h_b,h_c\) at \(a,b,c\), and put \(N=p_{g,1}\). Its input clears all rows strictly before the first visible \(c\). Thus \(L Jg-N JH=V m\) for an affine \(m\), by zeros at \(a,b,c\) and a double zero at zero. Differentiation at \(r=a,b,c\) yields
+**The fourth visible clock is impossible.** Interpolate \(g\in X^\epsilon P_2\) with values \(h_a,h_b,h_c\) at \(a,b,c\), and put \(N=p_{g,1}\). Its input clears all rows strictly before the first visible \(c\). Thus \(L Jg-N JH=V m\) for an affine \(m\), by zeros at \(a,b,c\) and order at least \(\epsilon+1\) at zero. Differentiation at \(r=a,b,c\) yields
 \[
          V'(r)m(r)=h_r\big(L'N-N'L+L(r)\big).
 \]
 The expression in parentheses is affine. Evaluating at \(a,b\) shows it equals \(\lambda m\) identically. Here \(m\not\equiv0\), since otherwise \(L\) would be a nonzero constant, contradicting \(L Jg=N JH\) by the primitive degrees.
 
-In fact \(m(c)=0\). Otherwise \(V'(c)=\lambda h_c\). Put \(M=p_{G,0}\) and write \(L JG-M JH=V n\), again with \(n\) affine. Differentiating at \(a,b\) gives \(\lambda n=L'M-M'L\) identically, since the right side is constant. At \(c\) the same derivative has an extra term \(L(c)G(c)\); hence \(L(c)=0\). But \(V'-\lambda g=5H\) by its roots \(0,a,b,c\) and leading coefficient, so \(\lambda N=-5L\) by integration and evaluation at \(a,b\). Thus \(\lambda m=L\), contradicting \(m(c)\ne0\).
+In fact \(m(c)=0\). Otherwise \(V'(c)=\lambda h_c\). Put \(M=p_{G,0}\) and write \(L JG-M JH=V n\), again with \(n\) affine. Differentiating at \(a,b\) gives \(\lambda n=L'M-M'L\) identically, since the right side is constant. At \(c\) the same derivative has an extra term \(L(c)G(c)\); hence \(L(c)=0\). But \(V'-\lambda g=(\epsilon+4)H\) by its roots \(a,b,c\), the origin factor \(X^\epsilon\), and its leading coefficient, so \(\lambda N=-(\epsilon+4)L\) by integration and evaluation at \(a,b\). Thus \(\lambda m=L\), contradicting \(m(c)\ne0\).
 
 If the input for \((g,1)\) fails to vanish somewhere before \(d\), take its first failure. By the repeat argument this must be a zero-clock row with nonzero head or an invisible row with nonzero \(w_i\) at a clock outside \(a,b,c\). Both the \(H\) and \(g\) equations there imply \(L=N=0\) at that clock. Hence \(\lambda m=L'N-N'L+L\) vanishes there as well, impossible since the nonzero affine \(m\) already vanishes at \(c\). So the input vanishes strictly before \(d\). At that visible row the two equations imply \(m(d)=0\), the same contradiction.
 
@@ -751,6 +774,40 @@ original genuine pure identities. Thus the proof only uses
 the inherited spaces; it does not assume that all numerical
 pures over the residue field lift. This is a written theorem,
 not a Lean certificate.
+
+### The reverse application uses the same four-clock lemma
+
+Use the actual comparison of \(K^\perp\), with earliest
+clock-local reconstruction \(S\), retained coordinate map
+\(\pi\), and \(A_*=\pi AS\). In reverse chronology,
+\(T=A_*^\top\) is strictly lower triangular. Write \(v=b^\top S\),
+\(z=sS\), and \(Y_*=I-C_*\). For any row \(r\) the insertion
+error \(r(I-S\pi)\) belongs to \(K\), since it kills \(S\).
+In particular \(zA_*=(sA)S-(s(I-S\pi)A)S\in L_4S=zP_1\).
+For a scalar input \(v f(Y_*)\) the same identity transports
+the genuine primitive discrepancy; its original row is in
+\(L_4\) for \(\deg f\le3\) and \(L_5\) for \(\deg f=4\),
+and the insertion correction is in \(L_4\). Thus
+\[
+ (v f(Y_*)-\eta z)A_* = v(Jf)(Y_*)-z p_{f,\eta}(Y_*),
+\]
+the reverse instance \(\epsilon=0\) of the four-clock lemma.
+Transported quadrature gives at least four distinct scored
+nonzero reflected clocks. If no scored unit occurs before
+the fourth, the lemma gives a contradiction. Raw rows with
+zero ordinary score are allowed.
+
+For this \((f_5,f_6)=(5,6)\) chart the two-head case is
+already excluded by the forward instance. For three heads
+the [nonzero-score exit](#9-two-low-forward-exits) leaves
+\(BF_6\subseteq K\); for four heads this follows from the
+three genuine marks of the head, as shown above. The
+[scored-unit veto](#the-scored-unit-parameter-is-excluded)
+then applies without a fitted head or the degree-330 norm.
+Together with the zero-core exclusion, this is a second
+way to close the first-\(L_3\), full-primitive chart.
+The clock-pencil arithmetic below remains useful separately
+and is not needed for this reverse obstruction.
 
 ## Four reverse scores give finitely many clock pencils
 
@@ -995,66 +1052,51 @@ grade-six marker. Here unit refers to a nonzero score at a
 numerical unit in the comparison, not a unit stage with
 zero comparison weight.
 
-Let \(k\) be the number of distinct nonunit scores before the
-first unit in reverse order. When \(k\le2\), work first on
-inputs \(P_3\), whose comparison discrepancy span has
-dimension at most two. Use the evaluations \(E_t(Q)=Q(t)\)
-and \(M_t(Q)=JQ(t)\) at reflected clocks.
+Let \(k\) count the distinct scored nonunit labels strictly
+before the first scored unit in reverse. The
+[four-clock lemma](#the-four-clock-primitive-lemma) excludes \(k\ge4\).
+We show that the unit and all preceding raw rows have \(z=0\),
+and each preceding repeated scored label has a common ratio
+\(z/v\).
 
-* If \(k=0\), all five discrepancies vanish at the unit and
-  earlier raw rows: there are no preceding scored inputs.
-* If \(k=1\), with preceding label \(t\ne0\), any nonzero
-  \(E_t\) donor coefficient through the first unit would
-  fill the two-dimensional span \(\langle E_t,M_t\rangle\)
-  because the first \(t\)-score gives pure \(M_t\). At the
-  first later different nonunit label, the test
-  \((Y^2(Y-t)^2)'\in P_3\) kills that span and all prior
-  \(t,0\) donors, but its primitive does not vanish there.
-  Thus through the unit all those donor coefficients are
-  zero: raw rows and the unit have zero discrepancy, and
-  rows scored at \(t\) have proportional discrepancies.
-* If \(k=2\), the test \((Y(Y-t)^2)'\) at the second distinct
-  label \(u\) rules out an earlier \(E_t\) component and
-  shows that its functional \(\alpha E_t-v_u M_u\) is
-  independent of \(M_t\). These two functionals span the
-  whole space on \(P_3\), and this span has trivial
-  intersection with \(\langle E_t,E_u\rangle\) by the
-  anchored Hermite independence. The unit and raw rows
-  therefore have zero donor pools, and the donor
-  coefficients on each preceding scored label are
-  proportional to its own score.
-
-These are statements about the actual evaluation coefficients,
-so the zero and proportional row statements also hold for the
-degree-four discrepancy.
-
-For the later-unit case, the fixed scalar hull is
-\(F=X(X-1)D_5\), with \(D_5\) orthogonal for \(X(1-X)\,dX\).
-The [replay](q3-r3-clean-jacobi.py) checks the six eligible
-nonzero reflected labels (including the optional origin)
-modulo 787. The reflected \(D_5\) splits at
-\(21,253,394,535,767\). Every four-score reduced factor is
-nonzero. For each unordered first pair and third label, the
-interpolants \(p=p_0+p_1Y,\ q\) also satisfy
-\(p_1\ne0\) and \(p_1^2q(-p_0/p_1)\ne0\), hence have no
-common root. These exact nonzero statements transfer to
-every corresponding real ordering: the Lobatto leading
-coefficient is a unit, the five roots reduce bijectively to
-the checked simple residues at any place over 787, and every
-denominator is a unit there.
-
-The four-score determinant now rules out \(k\ge4\).
-If \(k=3\), use \(H\) and \(YH\) from the four-score test.
-Both inputs kill every preceding scored donor, and both
-primitive values vanish at the unit. Coprimality of \(p,q\)
-therefore forces the unit and every earlier raw row to
-have \(z=0\). For repeats of a preceding label, subtract
-the two discrepancy functionals after division by their
-nonzero scores. The primitive terms cancel, leaving only
-an evaluation combination on the three labels, killed by
-both inputs. If their \(z/v\) ratios differed, that shared
-label would be a common root of \(p,q\). Thus the same
-score proportionality holds when \(k=3\).
+* For \(k=0,1\), use the inputs \(G=Y(Y-a),YG\), where \(a,b\)
+  are the first two distinct scored nonunit labels. Up to
+  their first \(b\) comparison, the only possible earlier
+  scored labels are \(0,a\), so both inputs vanish there.
+  The two affine residuals are independent: a nonzero
+  combination with primitive zero at \(a,b\) would have
+  roots \(0,a\) twice and \(b\) once in degree at most four.
+  Thus the residuals have no common zero. At a scored unit
+  both primitive values are zero, and at a raw row both
+  ordinary scores are zero, forcing \(z=0\) in each case.
+  At repeated \(a\) the two equations fix \(z/v\).
+* For \(k=2\), use \(G=(Y-a)(Y-b),YG\) through the first unit.
+  Again the two affine residuals are independent, since
+  a dependence gives the primitive roots \(a,b\) twice and
+  zero once in degree at most four. The same readout
+  argument applies at the unit, at prior raw rows and at
+  the repeated prior labels.
+* For \(k=3\), the reverse four-clock proof through its first
+  three comparisons gives \(m(c)=0\) for the third distinct
+  nonunit label \(c\). Keep its \(g,H,L,N\). A first failure
+  of the \(g\) input to clear a **preceding** row forces
+  \(L=N=0\) there, and thus \(m=0\). Its clock must be \(c\).
+  The two equations for \(H,YH\) there then force
+  \(JH(c)=J(YH)(c)=0\). Writing \(A=a+b,\ B=ab\), these are
+  \[
+  c^2-2cA+6B=0,\qquad 3c^2-5cA+10B=0,
+  \]
+  so \(5(a+b)=4c\).
+  But if the primal unit is scored, the hull is
+  \(X(X-1)D_5(X)\), where
+  \(D_5=132X^5-330X^4+300X^3-120X^2+20X-1\)
+  is orthogonal for \(X(1-X)\,dX\). Its roots, and the
+  possible reflected origin \(1\), are units at every
+  place over 5 (the leading and constant coefficients are
+  5-adic units). Hence \(5(a+b)=4c\) is impossible
+  modulo 5. Thus there is no earlier failure. At the unit
+  both \(JH\) and \(Jg\) are zero, so \(z\ne0\) would force
+  \(L(0)=N(0)=0\) and hence \(m(0)=0\), impossible.
 
 In each case the unit indicator and all separate ordinary-neutral
 directions strictly before it in reverse kill \(WS\).

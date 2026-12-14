@@ -86,6 +86,26 @@ At grade four it
 [eliminates the ERK12 two-head quartic-rank-three case](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#9-two-low-forward-exits)
 without looking at the backward spaces at all.
 
+## The same primitive obstruction forward and backward
+
+A [single four-clock lemma](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#the-four-clock-primitive-lemma)
+covers two originally separate ERK12 arguments. A chronological
+projection clears a clock-invariant space. If the remaining
+primitive errors have one vector factor, with affine multipliers
+at one grade and quadratic multipliers at the next, their
+evaluations at the first three new clocks force a polynomial
+with an additional zero at the fourth. Counting root
+multiplicities gives the contradiction, including repeated
+clocks and rows unseen by the scalar evaluation.
+
+The forward proof uses anchored inputs. Reversing the
+comparison gives the same lemma with one fewer factor of
+\(X\) in the inputs. The backward application still needs
+a separate argument that a scored zero in reflected
+coordinates does not enter first. In the first-surplus chart
+this uses the actual terminal marker, not the degree-330
+clock pencil or a fitted head.
+
 ## Transporting coefficient hypotheses
 
 The [shared residue-field transfer](lean/RKCert/ReviewedNative/ChangeCoefficients.lean) chooses one field image and passes its coefficient map to the proof. Strict triangularity, common-diagonal equalities, stiff accuracy, and unit diagonals can be transported explicitly. A bare nonzero ring coefficient need not remain nonzero; results requiring it keep a separate argument. The [one-gap replay](research/erk-shared-residual-stage-lower/native/one-gap/field-transfer/README.md) uses this shared transfer without importing the specialized ERKUniform module.

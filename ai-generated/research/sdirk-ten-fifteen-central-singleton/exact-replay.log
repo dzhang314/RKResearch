@@ -1,0 +1,24 @@
+Gauss coefficient field: rational
+  bidegrees of C, Q5, Q6: [(3, 12), (10, 41), (12, 44)]
+  exact resultant degrees: 243 276
+  removed u^30 (u-1)^20 (u-2)^10 e^14 exactly
+  theta=   0 mod 1997: coprime quotients; e=0 excluded
+Gauss coefficient field: quartic
+  bidegrees of C, Q5, Q6: [(3, 12), (10, 41), (12, 44)]
+  exact resultant degrees: 243 276
+  removed u^30 (u-1)^20 (u-2)^10 e^14 exactly
+  theta=  96 mod 1997: coprime quotients; e=0 excluded
+  theta= 617 mod 1997: coprime quotients; e=0 excluded
+  theta=1380 mod 1997: coprime quotients; e=0 excluded
+  theta=1901 mod 1997: coprime quotients; e=0 excluded
+  a=  46 mod 313: both linear openings excluded
+  a=  84 mod 313: both linear openings excluded
+  a= 157 mod 313: both linear openings excluded
+  a= 230 mod 313: both linear openings excluded
+  a= 268 mod 313: both linear openings excluded
+  a= 176 mod 1997: both linear openings excluded
+  a= 716 mod 1997: both linear openings excluded
+  a= 999 mod 1997: both linear openings excluded
+  a=1282 mod 1997: both linear openings excluded
+  a=1822 mod 1997: both linear openings excluded
+PASS: no arithmetic opening before a clean seventh stage.

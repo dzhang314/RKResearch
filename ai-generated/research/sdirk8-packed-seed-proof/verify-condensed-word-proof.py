@@ -60,15 +60,14 @@ rates = [Q(1,18), Q(2,9), Q(11,90)]
 def p3(t,L):
     return sum((rates[i]*mul(L[i],prod(t-x[j] for j in range(3) if j!=i))
                 for i in range(3)),O)
-def pstar(t,L):
-    return mul(K,p3(t,L))+mul(mul(N,L[3])-mul(ell,p3(a,L)),A3(t))
 
 w = [2*t-z for t in x[:5]]
 s = [mul(t,t) for t in w]
 pairs = [(i,j,s[j]-s[i]) for i in range(4) for j in range(i+1,4)]
 delta = prod(w[:4]+[v for _,_,v in pairs])
 def cubic_head_terms(L):
-    pp = [pstar(t,L) for t in x]
+    offset = mul(N,L[3])-mul(ell,p3(a,L))
+    pp = [mul(K,p3(t,L))+mul(offset,A3(t)) for t in x]
     assert all(pp[i] == mul(h[i],L[i]) for i in range(4))
     head = []
     for i in range(4):
@@ -88,7 +87,7 @@ bad, bad_at5, bad_lead = cubic_head_terms(L0)
 assert mul(delta,mul(bad[4],bad[5])) != mul(mul(w[4],L0[4]),bad_at5)
 assert bad_lead != O
 
-# Reuse pstar at the middle head. The rank-one check is denominator-cleared.
+# Reuse pp at the middle head. The rank-one check is denominator-cleared.
 H = [18,-15,2]
 F0 = [-18,33,Q(-19,2),Q(2,3)]
 G = [-18*a,18+15*a,-15-2*a,2]

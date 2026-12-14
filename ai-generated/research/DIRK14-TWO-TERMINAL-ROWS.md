@@ -9,6 +9,8 @@ with \(C(2)\), \(b_{20}\ne0\), \(c_{20}=1\), the last nonzero entry
 \]
 The final two stages differ on a rooted column of grade at most six.
 This is a written necessary condition, not a width-20 exclusion.
+The [local-cubic result](DIRK14-LAST-WEIGHTED-LOCAL-CUBIC.md) further
+restricts the cubic defect to at most two abscissae.
 
 Use the [terminal-one normalization](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#1-the-terminal-one-tableau-admits-two-corrections-preserving-original-low-data)
 and [eighth-grade notation](DIRK14-STRICT-EIGHTH-RANK.md). In particular

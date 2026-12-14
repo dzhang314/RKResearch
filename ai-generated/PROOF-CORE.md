@@ -115,6 +115,17 @@ and inclusive theorem statements are preserved. The focused
 strict, legacy DIRK, and native DIRK replays passed on Lean
 4.34.1 and 4.36.0.
 
+### One exact verification for all rooted order conditions
+
+The [graded-span verifier](research/erk-signed-reverse/AUGMENTED-SPANS.md) uses
+the normalized Butcher-product identity already present in the Lean
+sufficient-flags proof. Adding one coordinate makes the conditions at
+each order a homogeneous linear equation. Basis pairs generate the
+next exact span, so the verifier checks all conditions without listing
+the trees or fitting them to a proposed polynomial model. It replaces
+enumeration for the projected order-16 tableaux; older replays remain
+available for independent checks.
+
 ## Transporting coefficient hypotheses
 
 The [shared residue-field transfer](lean/RKCert/ReviewedNative/ChangeCoefficients.lean) chooses one field image and passes its coefficient map to the proof. Strict triangularity, common-diagonal equalities, stiff accuracy, and unit diagonals can be transported explicitly. A bare nonzero ring coefficient need not remain nonzero; results requiring it keep a separate argument. The [one-gap replay](research/erk-shared-residual-stage-lower/native/one-gap/field-transfer/README.md) uses this shared transfer without importing the specialized ERKUniform module.

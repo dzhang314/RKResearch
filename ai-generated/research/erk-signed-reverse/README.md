@@ -9,7 +9,7 @@ For each order below, the construction gives an explicit Runge–Kutta method wi
 | 13 | 29 | [29](order-13-factorial-29/tableau-13-factorial-29.json) |
 | 14 | 32 | [32](order-14-factorial-32/tableau-14-factorial-32.json) |
 | 15 | 38 | [38](order-15-factorial-38/tableau-15-factorial-38.json) |
-| 16 | 45 | [45](tableau-16-weighted.json) |
+| 16 | 44 | [44](FACTORIAL-ORDER-16.md) |
 | 17 | 51 | [51](order-17-factorial-51/tableau-17-factorial-51.json) |
 | 18 | 57 | [57](order-18-factorial-57/tableau-18-factorial-57.json) |
 | 19 | 64 | [64](order-19-factorial-64/tableau-19-factorial-64.json) |
@@ -42,6 +42,8 @@ At order seventeen, [weighted regular probes](WEIGHTED-REGULAR-PROBES.md) use ex
 At order twelve, [combining the nine-row forward chart with the eight-row reverse chart](order-12-factorial-25/README.md) gives 25 stages and verifies exact order without inverting 13. The former 26-stage tableau is unchanged. A [separate paid forward-row alias](../erk12-twenty-four-forward-alias/README.md) improves the universal upper bound to 24 stages; the table above describes this construction family as originally allocated.
 
 At order 15, [the two-direction reverse projection](order-15-factorial-38/README.md) gives 38 stages with the same factorial-unit hypothesis. The exhaustive replay checks all 141,083 conditions. Earlier, [two tiers of weighted receivers](order-15-factorial-39/README.md) recover the missing donor direction in 39 stages instead of 40. The checker verifies the additional intermediate source pairing as well as the final one. The [40-stage tableau and its compact certificate](order-15-certificate/README.md) remain available.
+
+At order sixteen the [shared projection](FACTORIAL-ORDER-16.md) gives 44 stages, or 43 with a pair of coefficient localizations. The [graded-span replay](AUGMENTED-SPANS.md) checks every order condition without enumerating the trees. The [former 45-stage tableau](tableau-16-weighted.json) is unchanged.
 
 At order 20, [two-mode recovery on twenty asymmetric scalar nodes](order-20-factorial-70/README.md) drops two reverse donors while adding just one scalar row. The former 71-stage tableau remains unchanged.
 

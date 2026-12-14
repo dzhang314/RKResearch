@@ -1,4 +1,4 @@
-"""Verify signed-reverse tableaux using exact integers; exhaustive through order 15."""
+"""Verify signed-reverse tableaux using exact integers; enumeration through 15 or full span."""
 
 from argparse import ArgumentParser
 import json
@@ -13,19 +13,22 @@ parser.add_argument("p", type=int, choices=range(11,21))
 parser.add_argument("--all", action="store_true", help="exhaustive replay (through order 15)")
 parser.add_argument('--rational-grid', action='store_true', help='use the 70-stage rational grid at order 19')
 parser.add_argument('--previous', action='store_true', help='check the earlier construction for orders 11–16 or 18–20')
-parser.add_argument("--literal", type=Path, help="independent factorial-unit tableau JSON; requires --all, --stages and --witness")
+parser.add_argument("--literal", type=Path, help="independent factorial-unit tableau JSON; requires --all or --span, --stages and --witness")
 parser.add_argument("--stages", type=int, help="expected number of distinct strict rows in --literal")
 parser.add_argument("--witness", type=Path, help="JSON list of [tree, normalized defect] pairs for --literal")
 parser.add_argument("--localized-at", type=int, metavar="D",
                     help="allow exactly the specified common denominator of a literal")
+parser.add_argument("--span", action="store_true", help="prove all order conditions by exact augmented spans instead of enumeration")
 args=parser.parse_args()
+if args.span and (args.all or not __debug__):
+    parser.error("--span requires assertions enabled and cannot be combined with --all")
 if args.localized_at is not None and (args.literal is None or args.localized_at <= 0):
     parser.error("--localized-at requires --literal and a positive denominator")
 if args.literal is not None:
     if not __debug__:
         parser.error("literal verification requires assertions enabled")
-    if args.previous or args.rational_grid or not args.all or args.p > 15:
-        parser.error("--literal requires --all, order at most 15, and no other tableau selection")
+    if args.previous or args.rational_grid or not (args.span or (args.all and args.p <= 15)):
+        parser.error("--literal requires --span or --all (through 15), and no other tableau selection")
     if args.witness is None or args.stages is None or args.stages <= 0:
         parser.error("--literal requires --witness and a positive --stages")
 elif args.stages is not None or args.witness is not None:
@@ -126,7 +129,11 @@ def defect_numerator(t):
 
 
 counts=(1,1,2,4,9,20,48,115,286,719,1842,4766,12486,32973,87811)
-if args.all:
+if args.span:
+    from augmented_span import verify_span
+    ranks = verify_span(p, scaled_A, scaled_b, D)
+    print(f"order {p}, {s} stages: all rooted conditions, augmented ranks {ranks}")
+elif args.all:
     test_count=0
     for n in range(1,p+1):
         ts=trees(n)

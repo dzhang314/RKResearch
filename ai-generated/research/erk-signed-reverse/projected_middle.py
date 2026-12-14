@@ -1,4 +1,4 @@
-"""Reconstruct the order 13 to 15 literals from the smaller reverse charts.
+"""Reconstruct the order 13 to 16 literals from the smaller reverse charts.
 
 This script explains the search witnesses. Independent verification is by
 verify.py --literal, which does not import this code or either constructor.
@@ -16,28 +16,50 @@ import construct as rk
 from build import (Z, O, H, BOUND, cardinal, dot, eval_chart, hull, mean, mul,
                    pad, paid_inv, peval, prim, row_for_x, sc, vadd)
 
-# The prime supports of 13!, 14! and 15! coincide, so both existing solvers apply.
+# The prime supports of 13! through 16! coincide, so both existing solvers apply.
 def decoder(ops, rows, width):
     return [pad(rk.read(ops, rows, lambda j: F(j == i))[0], width)
             for i in range(len(ops))]
 
 
+def grade_six(b):
+    centers = (Z, F(1,3), b)
+    a, ops, rows = rk.short(5)
+    points, values = rk.prepend((ops, rows), [(1+u)/2 for u in centers[1:]], a)
+    weights = [1 / ((1-u*u)**2 * prod(u*u-v*v for v in centers if u != v))
+               for u in centers]
+    return a, ops[:3]+ops[4:]+points, rows[:3]+rows[4:]+values, centers, weights
+
+
 def forward(p):
-    if p == 15:
+    if p >= 15:
         from weighted_middle import prepare
         a, ops, rows, _, pin = prepare(rk, 15, peval, mul, vadd, sc, cardinal)[:5]
         return a, decoder(ops, rows, len(a)), lambda f: pin([(-1)**i*y for i,y in enumerate(f)])
-    b = F(2,3) if p == 13 else F(1,2)
-    centers = (Z, F(1, 3), b)
-    a, ops, rows = rk.short(5)
-    points, values = rk.prepend((ops, rows), [(1+u)/2 for u in centers[1:]], a)
-    data = decoder(ops[:3]+ops[4:]+points, rows[:3]+rows[4:]+values, len(a))
-    weights = [1 / ((1-u*u)**2 * prod(u*u-v*v for v in centers if u != v))
-               for u in centers]
-    return a, data, lambda f: dot(weights, [peval(f, -u) for u in centers])
+    a, ops, rows, centers, weights = grade_six(F(2,3) if p == 13 else F(1,2))
+    return a, decoder(ops, rows, len(a)), lambda f: dot(weights, [peval(f, -u) for u in centers])
+
+
+def reverse_sixteen(grid_id):
+    a, ops, rows, centers, weights = grade_six(F(1,4))
+    sites = [F(-1,2), F(-1,3), F(1,3)]
+    points, values = rk.prepend((ops, rows), [(1+u)/2 for u in sites], a)
+    contrast = lambda j: dot(weights, [((1+u)/2)**j for u in centers])
+    data = decoder(ops[:2]+points+[contrast], rows[:2]+values+[[Z]*8+weights], len(a))
+    q = hull([-O, O, *sites, F(2,3)])
+    assert dot(weights, [peval(q, u) for u in centers]) == 0
+    if grid_id:
+        radii = (1,2,3,4,6,8,12) if grid_id == 1 else (3,4,6,9,10,12,16)
+        grid = sorted([Z]+[F(s*i,12) for i in radii for s in (-1,1)])
+    else:
+        grid = [F(i,12) for i in (-36,-24,-18,-12,-10,-9,-8,-6,-4,-3,0,3,4,6,12,18)]
+    late = [-O, sites[0], sites[1], Z, sites[2], F(1,4)]
+    return a, data, [q], [[Z]*j+[O,O] for j in range(7)], grid, late
 
 
 def design(p, grid_id):
+    if p == 16:
+        return reverse_sixteen(grid_id)
     if p == 13 and grid_id:
         a = rk.eight_row_grade_five()[0][:6]
         ops = [rk.eval_at(Z), rk.eval_at(O), rk.moment(0),
@@ -90,7 +112,14 @@ def literal(p, grid_id):
     k, nf = len(reverse), len(a)
     live = sorted(set(grid) - set(late) - {O})
     early, later = live[:len(missing)+1], live[len(missing)+1:]
-    w = {x: mean(cardinal(grid, x)) for x in grid}
+    def quadrature_weight(x):
+        if not grid_id:
+            return mean(cardinal(grid, x))
+        # The rational grids need not have factorial-unit gaps.
+        poly = hull(u for u in grid if u != x)
+        return mean(poly)/peval(poly, x)
+
+    w = {x: quadrature_weight(x) for x in grid}
     point = lambda v: eval_chart(d0, (O+v)/2)
     integral = lambda v: row_for_x(d0, (O+v)/2)
     kernels = [prim(q) for q in missing]
@@ -177,7 +206,7 @@ def literal(p, grid_id):
         old = [c-dot(t,col) for c,col in zip(row_for_x(fd,u), zip(*points), strict=True)]
         a.append(old+t[:i])
     out, b, _ = rk.merge(a, [Z]*nf+beta)
-    assert len(out) == {13:29, 14:32, 15:38}[p] - bool(grid_id)
+    assert len(out) == {13:29, 14:32, 15:38, 16:44}[p] - bool(grid_id)
     d = lcm(*(v.denominator for row in out for _,v in row), *(v.denominator for v in b))
     assert grid_id or rk.paid_integer(d)
     return dict(A=[[str(dict(row).get(j,Z)) for j in range(i)] for i,row in enumerate(out)],
@@ -186,7 +215,7 @@ def literal(p, grid_id):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("p", type=int, choices=(13,14,15))
+    parser.add_argument("p", type=int, choices=(13,14,15,16))
     parser.add_argument("--grid", type=int, choices=(1,2), default=0,
                         help="one of the two shorter rational constructions")
     args = parser.parse_args()

@@ -8,13 +8,52 @@ Use the previous 27-row forward chart and retain 25 of the 27 reverse donor rows
 
 The lower reverse decoder captures all words through length eight. Seven higher reads pin the remaining directions except for two polynomial modes. Five early weighted sites recover those two modes. The six later live sites introduce polynomial corrections that agree with the negative primitive error on the early sites. Two extra compensation identities for each mode allow the signed late rows to remove the intermediate defect without adding a physical stage. At the top grade the 11 weighted measurements recover eight polynomial directions and the two correction modes. The maximal minors generate the unit ideal; individual scalar masses need not be units.
 
-The replay checks all rooted source and dual attachment identities needed for order 20. A source correction is first nonzero at child size 10. Through order 20 no rooted product can contain two such source corrections. The single error in each rooted contribution is therefore paid by the lower, intermediate, or top pairing. Exact scalar quadrature supplies the remaining output. The literal owner-fold equations verify equality of rows before combining their weights. Two of the scalar rows already occur in the 27-row forward chart, leaving 27 + 25 + 20 − 2 = 70 distinct rows.
+### Order via two defect spaces
+
+Use the 113-row virtual tableau, with the first 27 rows forming its forward prefix and the final 86 its suffix. Write \(T\) for the strict suffix matrix, \(E\) for evaluation at its clocks, \(J\) for evaluation of the primitive from zero, and \(\Pi\) for its nine-coefficient forward decoder (output degree at most eight). The virtual tableau and initial output support are
+\begin{equation}
+ K\coloneqq TE-J,\qquad
+ A\coloneqq\begin{pmatrix}A_F&0\\-K\Pi&T\end{pmatrix},
+ \qquad \mathbf b^{\mathsf T}\coloneqq(0,\mathbf b_S^{\mathsf T}).
+\end{equation}
+Here \(C_F,C_S\) are the prefix and suffix clock matrices. The owner map sends each virtual stage to its physical counterpart. Summing row coefficients over owners gives exactly the corresponding physical row, so the rooted stage profiles agree by induction. The weights fold by the same map. Two scalar rows already occur in the forward chart, and the result has \(27+25+20-2=70\) physical stages.
+
+Use normalized columns \(N_t=(t!/|t|)\boldsymbol\Phi_t\), of grade \(j=|t|-1\). Let \(G_j\) be the genuine normalized defect span of the prefix through grade \(j\), with reference columns \(\mathbf c_F^{j}\) in the respective grades. This span exists without any forward order assumption. The [primitive, clock and product recurrence](../../rk-divided-power-defect-algebra/README.md) computes it exactly. Over \(\mathbb Q\), it includes the paid primitive defects and is closed under \(A_F,C_F\) at cost one and entrywise products at summed grade. Set
+\begin{equation}
+ \rho_j\coloneqq X^j-\Pi(\mathbf c_F^{j}),\qquad
+ \mathcal P_j\coloneqq\mathbb Q\rho_j+\Pi G_j,\qquad
+ S_d\coloneqq
+ \operatorname{span}_{\mathbb Q}\{ W(T,C_S)Kf:
+                   f\in\mathcal P_j,\ j+1+|W|\le d\}.
+\end{equation}
+
+**The key step is a silent filtration on the whole virtual tableau:**
+\(F_d\coloneqq G_d\oplus S_d\). The block form ensures \(A,C\) raise the grade by one: the only additional suffix term is \(-K\Pi G_d\), already a source for \(S_{d+1}\). The grade-\(d\) monomial primitive defect has suffix \(dK\rho_{d-1}\). The prefix recurrence includes its prefix component. Exact decoding through tree size nine gives \(\mathcal P_j=0\) for \(j\le8\), so \(S_d=0\) for \(d\le9\). At a paid product \(i+j\le19\), one of its two suffix spaces is zero: two nonzero suffix factors would cost at least 20. The prefix product is covered by the exact \(G\) recurrence. Therefore \(F_i\odot F_j\subseteq F_{i+j}\); no nonlinear rank assumption is made.
+
+It remains to annihilate the suffix. For a length-\(d\) word, move its operators to the other side of the weighted pairing. The result is a reverse word in \(L,C_S\) applied to \(\mathbf1\), because \(b_{S,i}T_{ij}=b_{S,j}L_{ji}\). If the resulting vector is \(\mathbf w\), the source row is \(K^{\mathsf T}(\mathbf b_S\odot\mathbf w)\). The source budget is \(j\le18-d\), and \(\deg f\le j\) for \(f\in\mathcal P_j\). Reverse word spans of *exact* length \(d\) are generated from the previous span by \(L\) and \(C_S\). The replay verifies the following entirely by linear algebra:
+- \(d\le7\): the source row vanishes on all polynomials of degree at most \(18-d\). There is no need to compute any prefix defects above grade ten.
+- \(d=8\): test \(\mathcal P_9+\mathcal P_{10}\), of dimension 10.
+- \(d=9\): test \(\mathcal P_9\), of dimension 7. Larger \(d\) cannot meet a nonzero source.
+
+The now-silent \(F_d\) and scalar quadrature through degree 19 suffice by the [shared defect-filtration theorem](../../../lean/RKCert/ReviewedNative/DefectFiltrationOrder.lean). This proves the coefficients over \(\mathbb Q\). Because the literal tableau lies in \(\mathbb Z[1/20!]\), all the resulting cleared polynomial equalities hold there and specialize to every admissible ring. No rational row-echelon basis is asserted to descend.
+
+**Negative control.** The top charge from \(C_S^9\mathbf1\) sends \(f=X(1-X)\) to 7 modulo 23. Thus even an input of degree two vanishing at both endpoints cannot replace the actual top source space. The suffix products are removed by their grade, not by disregarding product closure in the prefix.
 
 Two actual size-21 order defects have an integer linear combination equal to one. This excludes order 21 after every nonzero allowed base change. The replay evaluates each witness on the folded literal and verifies both the unit combination and the factorial divisibilities. The earlier [71-stage construction](../order-20-factorial-71/README.md) remains available. This is exact arithmetic, not a Lean certificate.
 
 ## Reproduction
 
-From this directory:
+The [short exact filtration replay](verify-block-filtration.py)
+reconstructs the pinned literal and verifies 967 lower, 270 intermediate,
+and 245 top pairings without enumerating paid rooted trees. It uses the
+standard library, checks the owner fold, and retains the separate
+size-21 exactness check. Run it from this directory without `-O`:
+
+~~~sh
+python -B verify-block-filtration.py "$(git rev-parse --show-toplevel)"
+~~~
+
+For the original enumeration-based replay, run:
 
 ~~~sh
 python -B replay.py .. \\

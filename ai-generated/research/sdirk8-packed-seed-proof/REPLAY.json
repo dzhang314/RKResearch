@@ -1,0 +1,65 @@
+{
+  "base": "f1466deb28a396d04c9a1b9caf85cfe617c393ac",
+  "both_pin_source_sha256": {
+    "AuditSDIRK8PackedSeedProduct": "7521ca89c10ba6ea9b3529357493fa3d16bd35563ce425ef2268edd6cf906a94",
+    "RKCert.ReviewedNative.IntegerPolyClearedObservation": "de0bb955b13ef7e9e9d5a6753178d957ce81132ec7bbe72e42f040d9dd463a5d",
+    "RKCert.ReviewedNative.PackedResidueProduct": "75a8d82408375fa8759f28e814a2fd1ab2f294082d13ef9ef568bffece28230d",
+    "RKCert.ReviewedNative.SDIRK8ACWordWitnessData": "c46942bad653539cbddce811cdb915b872ce21a8c6f3008b0ba99724c246365c",
+    "RKCert.ReviewedNative.SDIRK8ACWordWitnessIntegerGuard": "537cee367c23a5093fdc0c7b096acba1809c41fcc1011227a84a1d19b52648a3"
+  },
+  "pins": {
+    "4.34.1": {
+      "fresh_scope": {
+        "AuditSDIRK8PackedSeedProduct": "7521ca89c10ba6ea9b3529357493fa3d16bd35563ce425ef2268edd6cf906a94",
+        "RKCert.ReviewedNative.IntegerPolyClearedObservation": "de0bb955b13ef7e9e9d5a6753178d957ce81132ec7bbe72e42f040d9dd463a5d",
+        "RKCert.ReviewedNative.PackedResidueProduct": "75a8d82408375fa8759f28e814a2fd1ab2f294082d13ef9ef568bffece28230d",
+        "RKCert.ReviewedNative.SDIRK8ACWordWitnessData": "c46942bad653539cbddce811cdb915b872ce21a8c6f3008b0ba99724c246365c",
+        "RKCert.ReviewedNative.SDIRK8ACWordWitnessIntegerGuard": "537cee367c23a5093fdc0c7b096acba1809c41fcc1011227a84a1d19b52648a3"
+      },
+      "manifest_sha256": "2485bcb59a168a371e1cb96c5d4e0bd850143000fbb2cfb4c42650389a5bb0da",
+      "receipt_sha256": "2857e8d6c1ee71c36df5766f9f9132aa1369c69ad35ad05fe7c0453e878ed0a9"
+    },
+    "4.36.0": {
+      "fresh_scope": {
+        "AuditSDIRK8PackedSeedProduct": "7521ca89c10ba6ea9b3529357493fa3d16bd35563ce425ef2268edd6cf906a94",
+        "RKCert.ReviewedNative.PackedResidueProduct": "75a8d82408375fa8759f28e814a2fd1ab2f294082d13ef9ef568bffece28230d"
+      },
+      "manifest_sha256": "38210cb919f913987ba4d697dbedc3487861d6305ccf1c6fdccb7f7d253c1172",
+      "receipt_sha256": "65b4b3bcf644970f226e7ca3b64b63c615be2a0b339735d96eeff1f4a1aa1ece"
+    }
+  },
+  "prior_4_36_verified_provider_source_anchors": {
+    "AuditSDIRK8PackedSeedProduct": {
+      "path": "src/AuditSDIRK8PackedSeedProduct.lean",
+      "sha256": "7521ca89c10ba6ea9b3529357493fa3d16bd35563ce425ef2268edd6cf906a94"
+    },
+    "RKCert.ReviewedNative.IntegerPolyClearedObservation": {
+      "path": "src/RKCert/ReviewedNative/IntegerPolyClearedObservation.lean",
+      "sha256": "de0bb955b13ef7e9e9d5a6753178d957ce81132ec7bbe72e42f040d9dd463a5d"
+    },
+    "RKCert.ReviewedNative.PackedResidueProduct": {
+      "path": "src/RKCert/ReviewedNative/PackedResidueProduct.lean",
+      "sha256": "75a8d82408375fa8759f28e814a2fd1ab2f294082d13ef9ef568bffece28230d"
+    },
+    "RKCert.ReviewedNative.SDIRK8ACWordWitnessData": {
+      "path": "src/RKCert/ReviewedNative/SDIRK8ACWordWitnessData.lean",
+      "sha256": "c46942bad653539cbddce811cdb915b872ce21a8c6f3008b0ba99724c246365c"
+    },
+    "RKCert.ReviewedNative.SDIRK8ACWordWitnessIntegerGuard": {
+      "path": "src/RKCert/ReviewedNative/SDIRK8ACWordWitnessIntegerGuard.lean",
+      "sha256": "537cee367c23a5093fdc0c7b096acba1809c41fcc1011227a84a1d19b52648a3"
+    }
+  },
+  "scope": "one ad*md at 2^1536 with exact packing equality, norm bound, and negative control; conditional evaluation soundness at a root, no root chosen",
+  "scope_exclusions": [
+    "full inverse, rational or integer",
+    "full constructor",
+    "row sums",
+    "root selection",
+    "word/full rooted order",
+    "4.37 RC"
+  ],
+  "status": "PASS",
+  "original_dual_receipt_sha256": "ef9da93cb823de7db20da5863743b63663e3b2993a4fb4ad5a368a762a5a9c4d",
+  "exporter_sha256": "696d21285ce049e13860ca7862285939af04e6fd48f5206960eb6b20e9f54f3d"
+}

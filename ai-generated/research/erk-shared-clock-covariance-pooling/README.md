@@ -58,79 +58,38 @@ In fact \(b'\) has mass \(m_G\) at
 members: multiplying that row by
 \(S\) gives exactly the original \(b\).
 
-On every changed row, product transport
-is exact when either original input is
-constant on that group. Consequently
-through total grade \(2k+1\) it is exact
-for every rooted product split, since
-at least one factor has grade at most
-\(k\). Unary extension always commutes
-with \(S\). The constant is unchanged;
-these are the only rooted operations.
-Thus through grade \(2k+1\) all true
-profiles are exactly transported.
+Apply the [stage covariance band](../rk-divided-power-defect-algebra/STAGE-COVARIANCE.md#claim)
+with \(d=k+1\) and \(B=A'\). The old profiles are constant on each
+row support below grade \(d\), and \(A'S=SA\). Thus all profiles
+transport exactly through grade \(2d-1=2k+1\).
 
-For grades \(2k+2,2k+3\), the only new
-splits with both original factors above
-\(k\) are
-\((k+1,k+1),(k+1,k+2),(k+2,k+1)\).
-In these cases write each old factor
-as an intercept plus \(\lambda u\) or
-\(\mu u\) on the group. The original
-grade bound guarantees common slopes
-\(\lambda,\mu\) over all changed groups.
-The fresh error
-\((Sx)(Sy)-S(xy)\) is therefore
-\[
-           -\lambda\mu V,\qquad
-           V=\sum_G (v_G/m_G)e_{j_G}.
-                                                               \tag{1}
-\]
-This follows by multiplying the
-intercepts from each weighted mean,
-and subtracting the weighted mean
-of the product. The linear terms
-both vanish by the zero group means.
-Crucially \(b' V=\sum_G v_G=0\),
-although there may be distinct
-nonzero losses at each changed row.
-Since all of these rows share the
-same clock \(a\), \(CV=aV\) and
-\(b'A'V=b'(I-C)V=0\).
+For the first two possible error grades, take old factors
+\(\mathbf x,\mathbf y\) of grades at least \(d\) whose grades sum
+to \(2d\) or \(2d+1\).
+Their slopes \(\lambda,\mu\) in \(u\) are shared across the groups.
+In row \(j_G\) the product of the means minus the mean of the product
+equals \(-\lambda\mu v_G/m_G\), since the weighted mean of \(u\)
+vanishes. All unchanged rows have zero covariance. Hence
+\begin{equation}
+ \Gamma(\mathbf x,\mathbf y)=-\lambda\mu\mathbf V,\qquad
+ \mathbf V\coloneqq\sum_G (v_G/m_G)\mathbf e_{j_G}.
+ \tag{1}
+\end{equation}
 
 ## 2. All high product and unary cases are paid
 
-At grade \(2k+2\) each true transformed
-profile minus its exact \(S\)-transport
-is in \(\mathbb F V\):
-unary extension has no older error,
-and every fresh product error is
-accounted for in (1), including the
-zero cases. At grade \(2k+3\), a unary
-step can thus add only a multiple of
-\(A'V\). If a rooted product inherits
-an earlier grade-\(2k+2\) error in
-one factor, its other factor has
-grade at most one, hence belongs
-to the span of the constant and
-the actual clock. Multiplying the
-old error by that factor stays in
-\(\mathbb F V\); the grade-one
-factor itself transports exactly.
-Two inherited errors cannot coexist
-in the available grade. All other
-changes are the fresh errors (1),
-including the grade-zero factor
-case, where the constant simply
-passes the existing error through.
-Therefore through grade \(2k+3\)
-every difference is in
-\(\langle V,A'V\rangle\), which
-\(b'\) annihilates. Since \(b'S=b\),
-all elementary weights through true
-order \(2k+4\) agree. The argument
-does not assert exact numerical
-transport at the last two grades.
+Since \(d\ge2\), the first two error spaces from the shared lemma satisfy
+\(D_{2d}\subseteq\mathbb F\mathbf V\) and
+\(D_{2d+1}\subseteq\operatorname{span}_{\mathbb F}
+ \{\mathbf V,A'\mathbf V,C\mathbf V\}\).
+Now \(b'\mathbf V=\sum_G v_G=0\). All changed rows share clock \(a\),
+so \(C\mathbf V=a\mathbf V\) and \(b'A'\mathbf V=b'(I-C)\mathbf V=0\).
+Thus \(b'\) annihilates both error spaces. Since \(b'S=b\), all elementary
+weights through order \(2d+2=2k+4\) agree, even though exact stage
+transport at the last two grades is not required.
+
+The [original self-contained proof](https://github.com/dzhang314/RKResearch/blob/caf4b500d7d6576d5abcb01bf1447893f4632644/ai-generated/research/erk-shared-clock-covariance-pooling/README.md#L35-L133)
+remains available at its original revision.
 
 ## 3. The actual binary four-peer application
 

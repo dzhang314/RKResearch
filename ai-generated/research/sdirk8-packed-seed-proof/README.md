@@ -142,11 +142,31 @@ reversed pairs give a positive sign. The fixed-head factors and the
 seven centered factors stay visible. The identity is division-free
 and needs neither distinct clocks nor a field.
 
-It does not yet connect the symbolic identity to the cleared
-polynomial evaluations or certify the inverse. The one source
+This standalone module does not use the cleared polynomial
+evaluations or certify the inverse. The one source
 compiled warning-free and passed kernel replay on both pins; see the
 [orbital receipt](ORBITAL-REPLAY.json). It imports only Mathlib.
 With `PACKET`, `WORK`, and the pinned Mathlib paths set as above, place the
 one source in `$WORK/src`, create `$WORK/lib`, and run
 `replay_modules AuditSDIRK8OrbitalDenominatorProduct`. No data generation
 or other packet module is needed for this check.
+
+## Reading the first five cleared nodal factors
+
+The [evaluation bridge](src/AuditSDIRK8OrbitalEval.lean) reads the
+five existing nodal factors at any root of the selector polynomial.
+It preserves the factor $4^{20}$ and needs no distinctness or
+nonvanishing premise. It only expands finite index lists, not the
+concrete coefficient residues.
+
+With the chosen pin's IntegerGuard providers and the standalone
+orbital module already built, run `replay_modules AuditSDIRK8OrbitalEval`.
+The [provider receipt](CENTER-A-REPLAY.json) and [orbital receipt](ORBITAL-REPLAY.json)
+identify the dependencies. No A/M factor checks or join are needed.
+
+Both pins compiled warning-free and passed kernel replay. On 4.36.0
+the first kernel run hit the local 1.55 GiB watcher after compilation.
+A separate kernel-only replay of the identical artifact passed under
+a local 1.75 GiB watcher, without recompiling or changing any OS limit.
+See the [evaluation receipt](ORBITAL-EVAL-REPLAY.json). This does not
+establish the full determinant, inverse, or order.

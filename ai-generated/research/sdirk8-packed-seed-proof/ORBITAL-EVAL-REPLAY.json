@@ -1,0 +1,103 @@
+{
+  "closure": {
+    "direct_mathlib": 12,
+    "first_party": 11,
+    "fresh": 1,
+    "notes": "Use the published standalone orbital artifact and the nine IntegerGuard dependencies, including the already-generated Data. No packed-product, A/M audit or symbolic-join module needed.",
+    "published_input_receipts": {
+      "CENTER-A-REPLAY.json": "50455a120fd6887e44216b46e4f79487b5964118af673fd9a2dfc4f8d17f96fe",
+      "ORBITAL-REPLAY.json": "e840cd2dce808d83c7df0fd556515e0bcfe1ced382ebcf5f70634446e4d2c216"
+    },
+    "reused_providers_sha256": {
+      "AuditSDIRK8OrbitalDenominatorProduct": "67df3104a1f123edb91f343dd6bab297f3643a94c3bae45c7407e7f4b6c2fef0",
+      "RKCert.ReviewedNative.DirectedRatBox": "cba5b539a8b789e8fdb714966e4f76dc36340e89193d31ded813abc16ddd5865",
+      "RKCert.ReviewedNative.IntegerPolyClearDen": "0d84b8df083441f28e3dcc034f3051c43bc720f5582f5b3d4a697325cfa41309",
+      "RKCert.ReviewedNative.IntegerPolyClearedObservation": "de0bb955b13ef7e9e9d5a6753178d957ce81132ec7bbe72e42f040d9dd463a5d",
+      "RKCert.ReviewedNative.IntegerPolyPacking": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+      "RKCert.ReviewedNative.IntegerPolyRootReplay": "d9ddcbf697d52832eafa2d7de4b2ff3c4259553d48e431cffa87dba693805e57",
+      "RKCert.ReviewedNative.RationalListResidue": "837d0091296ff85a9ac1a4866625670f4626d755d1d6fea3f986a2ae2c7e0f24",
+      "RKCert.ReviewedNative.SDIRK8ACWordWitnessData": "c46942bad653539cbddce811cdb915b872ce21a8c6f3008b0ba99724c246365c",
+      "RKCert.ReviewedNative.SDIRK8ACWordWitnessIntegerGuard": "537cee367c23a5093fdc0c7b096acba1809c41fcc1011227a84a1d19b52648a3",
+      "RKCert.ReviewedNative.SmallIntegerRootResidue": "131beabab70e46616af1871a2c660f2265aa8c9481d481ec1fc333c3a23f7da4"
+    },
+    "same_pin_reuse_before_compile": 10
+  },
+  "declaration": "RKResearch.Certified.SDIRK8ACWordWitness.IntegerGuard.eval_diffNum_five_orbital",
+  "not_checked": [
+    "aggregate inverse",
+    "normalized determinant residue",
+    "root selection",
+    "tableau or order",
+    "Lean 4.37 RC"
+  ],
+  "paired_original_receipt_sha256": "9a99f2a4de0efb4e163ab628e4bd63401fd593ae895ed20078ac2dadf7fc8428",
+  "proof_only_edits": {
+    "deprecation_only_patch_sha256": "dee9aecc3a7006b5f25bf7d0e984cfcd5bc583c8c0624a3ae39a28f188e2112a",
+    "deprecation_only_source_sha256": "76a438187c01f6e3efaba3e31e166f597a8d689a4e03b37cc322366cd2d5be71",
+    "original_source_sha256": "7a67a4698a8c928d4a21bbbf1a67b2247d4f87c6fcbb69aae0743b6bbcdaf26f",
+    "prior_434_failed_attempt_receipt_sha256": "85eef7dc90f4538630bf10e7cd9b3be71b884516bfcdbca3de0d4767e8f34527",
+    "sequence_and_composition_patch_sha256": "3fce0906cc1713e965f944750d1422856ebaf91afbc592eb26f1b3e6cc7487ca"
+  },
+  "replay": {
+    "4.34.1": {
+      "kernel": {
+        "elapsed_seconds": 6.708,
+        "exit_code": 0,
+        "log_sha256": "c4fb30731d8643034898a409232cd6e3a841b9b03121be562aa2162c060c9129",
+        "max_observed_rss_kib": 1541028,
+        "stop_reason": null
+      },
+      "local_rss_cap_GiB": 1.55,
+      "manifest_sha256": "71d4359f9a2ea0391b31815d2e709c545e54c73b87537d0d03a0360f1c0b3329",
+      "receipt_sha256": "d82cbc875664020f97a8c228653eb4e6539ebef0ca5e339e38cfdba3618579f0",
+      "strict_compile": {
+        "elapsed_seconds": 9.089,
+        "exit_code": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "max_observed_rss_kib": 1000128,
+        "stop_reason": null
+      }
+    },
+    "4.36.0": {
+      "first_kernel_at_1_55_local_rss_cap": {
+        "elapsed_seconds": 7.64,
+        "exit_code": -9,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "max_observed_rss_kib": 1626052,
+        "stop_reason": "observed RSS reached conservative cutoff"
+      },
+      "kernel_only_retry": {
+        "MemAvailable_KiB_at_launch": 5728228,
+        "local_rss_cap_GiB": 1.75,
+        "manifest_sha256": "2bccf9419c021efd9459766787d11913aee749a87c337b392469fdc92bfe5c30",
+        "new_compiles": 0,
+        "receipt_sha256": "425a5de3fcfa2d79910d2c7e4e0f28c1f9323c9aa4a418cc283a96a9cd245e99",
+        "required_MemAvailable_KiB_at_launch": 4194304,
+        "result": {
+          "elapsed_seconds": 6.217,
+          "exit_code": 0,
+          "log_sha256": "c4fb30731d8643034898a409232cd6e3a841b9b03121be562aa2162c060c9129",
+          "max_observed_rss_kib": 1639748,
+          "stop_reason": null
+        },
+        "reused_artifacts_sha256": "225706496c8a576b569925a8637331feb64fbc28bf38bc1557e51c3d77a1cb9a",
+        "target_already_compiled": true
+      },
+      "strict_compile": {
+        "elapsed_seconds": 14.042,
+        "exit_code": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "max_observed_rss_kib": 993796,
+        "stop_reason": null
+      },
+      "strict_compile_and_first_kernel_receipt_sha256": "48860b6c46b6fabb126dbc883f7da24339de908b887ea582a2c8a6b996961296",
+      "strict_compile_manifest_sha256": "5c3a8a75643b20477cf4ae2f59bc5bc56f6e77b1d7e64fe710f213767faeea4f"
+    }
+  },
+  "scope": "At a selector root, read the exact first five existing cleared nodal factors (current row minus other) and apply the 4^20-scaled orbital identity. No normalization of actual residues.",
+  "source_base": "3e25b5be13c6ff65241b536d4c4f256b9e6cf99a",
+  "source_bytes_equal_on_both_pins": true,
+  "source_path": "src/AuditSDIRK8OrbitalEval.lean",
+  "source_sha256": "7fac37997cb1510294363489ed409a8973e4245ee0fc375521bacfb09fdf331a",
+  "status": "PASS"
+}

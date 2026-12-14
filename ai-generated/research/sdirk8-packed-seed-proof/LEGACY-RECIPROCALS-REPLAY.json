@@ -1,0 +1,54 @@
+{
+  "authored_sources_sha256": {
+    "src/AuditSDIRK8GroupFactorsValues.lean": "710e995b5113c93cbd46845db9b349398e7e42dec3349f6163bfce32fa844fad",
+    "src/AuditSDIRK8LegacyInverse.lean": "88a9c762d5198dc6d627acd49059dcc0339d47d5479c7ccf8681b5a2aae7d432",
+    "src/AuditSDIRK8LegacyReciprocals.lean": "e88fc0f10ce370be0f7e6cff28c397ddce2786e6dbd8bec37129eb41bac03e2a"
+  },
+  "pins": {
+    "4.34.1": {
+      "AuditSDIRK8GroupFactorsValues": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "85754cbeb2791ddce2fe5d8e12bfa1ae5f158e1c4685916a45a6b7c96d81e422",
+        "olean_sha256": "89e3e5d77fbb2818167116452ae8ddbbbfd8317280f579437730d60ab1c219f0"
+      },
+      "AuditSDIRK8LegacyInverse": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "4507413ac264dadb51f302467dbe98d7943baf66f5639b7248785278ab2e1e51",
+        "olean_sha256": "973158e549d5c9c0a81f01dcbf2739ae6fc35522e86ba4567f6e90a64b24a2a4"
+      },
+      "AuditSDIRK8LegacyReciprocals": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "f6a429398d8aba3ca8554ae4844696ef558e2b1d4960567cf3407c0a1e068126",
+        "olean_sha256": "6872890d66aaa55a66ddc94610cc7d8defed8ee43e2ad44311f94bf1a493a4cf"
+      }
+    },
+    "4.36.0": {
+      "AuditSDIRK8GroupFactorsValues": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "85754cbeb2791ddce2fe5d8e12bfa1ae5f158e1c4685916a45a6b7c96d81e422",
+        "olean_sha256": "f8258db420fe46b60cf023524e023c8a36f5f999fdfd85a0ca24201901228a88"
+      },
+      "AuditSDIRK8LegacyInverse": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "4507413ac264dadb51f302467dbe98d7943baf66f5639b7248785278ab2e1e51",
+        "olean_sha256": "f911096dd0efc67370fb0ebe06a3cfff2377aeba908661d4b0c5f6f8c746fba0"
+      },
+      "AuditSDIRK8LegacyReciprocals": {
+        "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "kernel_log_sha256": "f6a429398d8aba3ca8554ae4844696ef558e2b1d4960567cf3407c0a1e068126",
+        "olean_sha256": "34328ff6f47376d8856b26b4590e5f23701502eaade9ff2251aeb585ce284d01"
+      }
+    }
+  },
+  "scope": {
+    "not_proved": [
+      "historical Boolean guard",
+      "existence of the selected real root",
+      "tableau rows and full order"
+    ],
+    "proved": [
+      "guard product times stored inverse equals one at a selector root over a characteristic-zero field",
+      "actual running factor list yields the indexed reciprocals"
+    ]
+  }
+}

@@ -52,3 +52,22 @@ centers. Both sources passed strict compilation and independent kernel
 replay on Lean 4.34.1 and 4.36.0. See the
 [exact receipt](CENTERED-SEMANTIC-REPLAY.json). The aggregate legacy
 inverse identity and its use in the constructor are still separate.
+
+## The evaluated constructor inverse and reciprocal lookup
+
+`AuditSDIRK8LegacyInverse` joins the centered-moment, primitive F,
+attachment, terminal and scale identities. At any selector root over a
+characteristic-zero field, the actual legacy guard product times the
+stored inverse evaluates to one. The aggregate cancellation uses only
+the fixed nonzero scale, not any individual stage factor.
+
+`AuditSDIRK8GroupFactorsValues` proves the running-product invariant for
+the actual `groupFactors` routine. `AuditSDIRK8LegacyReciprocals` applies
+it to the constructor's factor list and indexed lookup. No proof uses
+the historical Boolean guard as an assumption or asserts its value.
+The selected real root, constructed tableau rows, and full order
+conditions remain separate.
+
+These three sources passed strict compilation and independent kernel
+replay on Lean 4.34.1 and 4.36.0; see the
+[reciprocal replay receipt](LEGACY-RECIPROCALS-REPLAY.json).

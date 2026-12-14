@@ -383,6 +383,90 @@ Adding one degree of nonlinearity gives a different simplification:
 At ten stages, the shared moment ranks leave no room for quadratic
 defects outside the word span, which makes the cubic tests redundant.
 
+## Weighted word conditions and the last contributing stage
+
+The same stage count applies when the output weights are chosen
+to reproduce a reflected weighted integral. Fix \(m\ge0\) and
+\(r\ge28\). For a word \(W\) of length \(j\), let \(d_W\) be the
+product of the positions of its \(A\)'s counted from right to left.
+The polynomial model is \(x^j/d_W\). Let
+\[
+ \ell_m(f)\coloneqq\frac1{m!}\int_0^1(1-x)^m f(x)\,dx .
+ \tag{10}
+\]
+Over a nonzero commutative unital ring, impose the cleared conditions
+\[
+ (m+j+1)!\,\mathbf w^{\mathsf T}\!W(A,C)\mathbf1=j!/d_W
+ \qquad(0\le j<r).
+ \tag{11}
+\]
+The right side is an integer, not division in the ring. The tall
+word at \(j=r-1\) makes \((m+r)!\) a unit. In any residue field (11)
+therefore gives exactly the moments for \(\ell_m\), since
+\(\ell_m(x^j)=j!/(m+j+1)!\).
+
+**Forward count.** The stage-vector spaces and their polynomial
+models are unchanged. With a zero row, separation of degree-\(d\)
+clock columns at defect grade \(j\) uses the same budget,
+\(j+d\le r\) and \(2d\le r\). After the zero row detects the
+constant coefficient, the remaining moment matrix has entries
+\((i+a+1)!/(m+i+a+2)!\) for \(0\le i,a<d\). Its determinant is
+\[
+ \prod_{a=0}^{d-1}\frac{a!(a+1)!(m+a)!}{m!\,(m+d+a+1)!}.
+ \tag{12}
+\]
+Indeed, multiplying row \(i\) by \((m+i+d+1)!/(i+1)!\)
+gives evaluations at \(x=i+2\) of the polynomials
+\(\prod_{t=0}^{a-1}(x+t)\prod_{t=a}^{d-2}(x+m+1+t)\).
+Evaluating instead at \(x=-i\) gives a triangular matrix with diagonal
+\((-1)^i i!(m+d-1-i)!/m!\). The two Vandermonde determinants differ
+only by sign. Undoing the row scales gives (12). All its factorials
+are paid by \(m+2d\le m+r\). Thus the same weak windows apply.
+
+**Reverse count.** Put
+\[
+ \begin{aligned}
+ Y&\coloneqq I-C,\qquad N\coloneqq A^{\mathsf T},\\
+ \mathbf h_k&\coloneqq (m+k+1)NY^k\mathbf w-Y^{k+1}\mathbf w,
+ \qquad k=1,2.
+ \end{aligned}
+ \tag{13}
+\]
+Integration by parts shows these rows annihilate \(V_j\) when
+\(j+k+2\le r\). Use them in place of the seeds in (5a).
+At the cutoff \(r-14\) the eleventh reverse space annihilates
+the forward columns. If two consecutive reverse spaces coincide,
+the common space is invariant under \(N,Y\) and contains
+\[
+ (m+3)Y\mathbf h_1-(m+2)\mathbf h_2
+  =(m+2)(m+3)(YN-NY)Y\mathbf w-Y^3\mathbf w .
+ \tag{14}
+\]
+The commutator is strictly causal in reverse stage order.
+Use the [one-seed lemma](../lean/RKCert/ReviewedNative/CausalStage.lean)
+with this commutator scaled by \((m+2)(m+3)/2\), with diagonal
+\(Y^2\), and with input obtained by dividing \(\mathbf w\) by the
+nonzero entries of \(Y\) and using zero elsewhere. The lemma puts
+\(Y\mathbf w\) in the common space. Its pairing with \(\mathbf1\)
+is \(\ell_m(1-x)=1/(m!(m+2))\ne0\), a contradiction. The
+reverse count is therefore at least eleven.
+
+As before, the cutoff loses twelve forward steps and adds fifteen
+clock columns. The isolated zero-stage argument preserves (11)
+and pays for the added stage with the quadratic defect. This gives
+\(s\ge W_0(r)+14\), including \(12+15+11=38\) at \(r=28\).
+
+**Ordinary tableaux.** Ordinary word order \(p=m+r\) supplies (11)
+with either \(\mathbf w^{\mathsf T}=\mathbf b^{\mathsf T}\!A^m\)
+or \(\mathbf w^{\mathsf T}=\mathbf b^{\mathsf T}\!Y^m/m!\).
+The first uses \(\int_0^1 J^m f=\ell_m(f)\); the second uses the
+binomial expansion of the reflected clock powers. If \(t\) is the
+last nonzero position of either row, its first \(t\) stages already
+satisfy (11) by lower triangularity. Thus \(t\ge W_0(p-m)+14\).
+This constrains where the weighted output can end, not the
+unrestricted stage floor, and is a written transfer rather than
+an additional Lean certificate.
+
 ## Which ODEs detect the conditions?
 
 For nonnegative integers $a_0,\ldots,a_k$, use the chain

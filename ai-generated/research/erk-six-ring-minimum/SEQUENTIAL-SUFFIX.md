@@ -336,3 +336,37 @@ give two feasible partial constructions at orders seven and
 eight. The full higher-order rooted equations include
 other prefix-kernel relations and nonlinear root products.
 They are not settled by (1) or by the calibration map.
+
+## Ten stages attain the order-seven bound for the literal prefix
+
+Append the following three rows to the [seven-stage seed](README.md).
+These are all the entries strictly to the left of each new diagonal.
+
+| Stage | Row of $A$ |
+|:---|:---|
+| 8 | (187/1280, 9/64, -9/20, -819/2560, 123/2560, 219/320, 1/1280) |
+| 9 | (629/4608, 993/16, -38877/512, -46041/512, 3437/512, 33215/288, 65/384, -325/18) |
+| 10 | (437/5120, 27/64, -2889/5120, -4131/5120, 411/5120, 13361/10400, 3/1280, 1/4, -9/2600) |
+
+Replace all the output weights by
+\[
+ (151/2520, 0, -243/280, -243/280, 341/6300, 34184/34125,   73/12600, 256/315, -128/11375, 256/315).
+\]
+The new clocks are $1/4,1/2,3/4$. The construction used the seven
+prefix probes above to prescribe incoming rows, rather than solving for
+all their entries at once. Set $\mathbf y=0$ on the three new stages
+and set the new entries of $\mathbf x$ to $9/64,993/16,27/64$.
+With the displayed weights, the quadrature conditions through degree
+six and the four moments of $\mathbf x$ against powers of the
+clock of degrees zero through three hold, as does the zero moment of
+$\mathbf x^{\odot2}$. The remaining linear moments prescribe the
+incoming rows in the prefix basis.
+
+The shared [exact checker](check.py) verifies all 85 rooted conditions
+through order seven with `python -B check.py --extend-seven`.
+For the order-eight tree with three leaf children and one four-vertex
+bushy child it gives the cleared defect $-1/1575$. The denominators
+use only $2,3,5,7,13$, so the construction has exact order seven
+over every nonzero commutative unital ring with $7!$ and $13$
+invertible. In that domain ten is therefore the exact minimum for
+this literal prefix. The witness is not a Lean certificate.

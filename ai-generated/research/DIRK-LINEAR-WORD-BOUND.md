@@ -620,6 +620,73 @@ Thus, for example, a clean grade-eight prefix row in the nonzero
 quadratic-defect case must lie at a root of \(Q_5\), not at clock zero.
 These restrictions do not settle the width-20 problem.
 
+### Where the first zero diagonal can occur
+
+Keep the saturated full-order hypotheses, including \(t=19\),
+\(\kappa=2\), and a **nonzero** quadratic defect. If \(i\) is the first
+zero diagonal, then \(i\ge6\). If its prefix has distinct clocks, then
+\(i\ge8\). The argument combines the position of the first kernel vector
+with the scalar profile \(Q_5\).
+
+First, a chronological observation: if the first \(k\) clocks are
+distinct and all prior diagonals are nonzero, a row \(k\) on which
+\(F_{k+1}\) vanishes must be a zero row. Induction gives, for each
+\(j<k\), a defect \(\mathbf f\in F_{j+1}\) with \(f_j\ne0\), since row
+\(j\) has a nonzero diagonal. After clearing the taps before \(j\),
+evaluate \(AC^r\mathbf f\) at row \(k\) for \(0\le r\le k-1-j\).
+These are all grade at most \(k+1\); their own-stage term vanishes
+since \(f_k=0\). Vandermonde on the remaining earlier clocks gives
+\(a_{kj}f_j=0\). All earlier taps then vanish. The quadratic defect
+reduces to \(a_{kk}^2/2\), which forces the diagonal to vanish too.
+
+Because \(i\) is the first zero diagonal, the prefix commutator \(L\)
+has a left-kernel vector \(\boldsymbol\ell\) supported through \(i\)
+with \(\ell_i=1\). It kills \(F_8^P=LE_6^P\).
+For distinct clocks and \(i\le7\), suppose the first \(j-1\)
+entries of \(\boldsymbol\ell\) are zero. The tests \(C^r\mathbf f\)
+for \(\mathbf f\in F_{j+1}^P\) and \(0\le r\le i-j\) are paid through
+grade \(i+1\le8\). They give \(\ell_j f_j=0\) by Vandermonde.
+If \(j<i\) and \(\ell_j\ne0\), the observation would make row \(j\)
+zero, contradicting its nonzero diagonal. At the end
+\(\boldsymbol\ell=\mathbf e_i\), making row \(i\) a zero row as well.
+That contradicts \(Q_5(0)=-1/6\), since the corresponding pure
+profile \(Q_5(C)\mathbf1\) on the prefix must vanish there.
+
+If \(i\le5\) and clocks repeat, there are at most four distinct
+clocks through \(i\). With \(\boldsymbol\mu\coloneqq B^{\mathsf T}\boldsymbol\ell\)
+for the normalized prefix matrix \(B\), the primitive defects give
+\[
+ \sum_{j\le i}\mu_j g'(c_j)=\sum_{j\le i}\ell_jg(c_j)
+ \qquad(\deg g\le8,\ g(0)=0).
+\]
+Hermite interpolation makes every \(\mu\)-pool and every nonzero-clock
+\(\ell\)-pool vanish: prescribe one derivative and one value at each
+clock, plus the value at zero if needed. The \(Q_5\) read removes any
+remaining clock-zero pool. Thus \(\boldsymbol\ell\) also kills the
+scalar clock columns, hence all rooted profiles through grade eight
+on the leading \(i\) rows.
+The [rooted detection horizon](canonical-rk-realization/SHARP-EQUIVALENCE-HORIZON.md#upper-bound-refine-the-partition-of-stages)
+gives \(G_{i-1}\le6\). Consequently \(\boldsymbol\ell\) kills every
+indicator of a class of identical full rooted profiles on those rows.
+Since \(\ell_i=1\), row \(i\) has the same profiles as an earlier row.
+Redirecting later taps and adding its weight to that earlier row
+preserves rooted order and contradicts the
+[width-19 exclusion](dirk14-width-nineteen-original-complete-audit/README.md).
+
+The repeated-clock argument really can stop at six rows. Take the
+first two rows diagonal with entries 1 and 2 and the next four rows
+\[
+ (2,0,1,0,0,0),\quad (3,-2,1,1,0,0),\quad
+ (4,-4,2,0,1,0),\quad (5,-6,4,-3,3,0).
+\]
+The clocks on the last four rows all equal 3.
+The row functional \((0,0,-1,3,-3,1)\) kills \(A\) and the commutator
+on the left. Exact rooted evaluation shows it kills every grade-eight
+profile, but its read of \((AC^2\mathbf1)^{\odot3}\) in grade nine is 48.
+In particular the last row need not duplicate an earlier profile.
+This is a local counterexample to the profile-merging inference,
+not an order-14 tableau.
+
 ## Which ODEs detect the conditions?
 
 For nonnegative integers $a_0,\ldots,a_k$, use the chain

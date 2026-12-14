@@ -29,15 +29,48 @@ PAIRS = {
         (114100673175893116903794404605640673962856690298333593600000000,
          "0c5a031b3dbe6695131096b519a17865c0c158897dbcf63aed744857f6a37d7d"),
     ],
+    (17, 49): [
+        (1854932731492026776979746842335291870093292325791880120315267927242561596628992000000000,
+         "0bac76f8e27b3ee5a8f4fcce747687b4c8aafa2771dbe49d78fbfe6d87832c73"),
+        (15029634939491713939364399005646621178033470356360008255086177296666801920987487149469605888000000000,
+         "f3b01003acbe2d12516108f065c01614723aedb79a43c7d6f5d58d2f34ba04dd"),
+    ],
+    (18, 56): [
+        (4523404278895059064305264512333743930602047722497050017204140998400000000000000,
+         "115ba0c7e9c6e912732a7889bbcb0614059ae4b6d38a488dfe6ff8e28e0fc470"),
+        (272669567677697179322215633231397302333834230040484101510188923234304000000000,
+         "7ba964d467b77334eda543f06603240dfea29053f336501cae5c7abe3e4a5390"),
+    ],
 }
-UNIFORM_16 = (1048429887298365719347200000000,
-              "6cb0110e407c80b997c8d4319fb637980cd1f9b45e55fe1860d175838fa65958")
+UNIFORM = {
+    16: (1048429887298365719347200000000,
+         "6cb0110e407c80b997c8d4319fb637980cd1f9b45e55fe1860d175838fa65958"),
+    17: (771571778531264815104000000000,
+         "05128e5d98bb97a8e281ce62e0c4ca6eb433cc63bf42f5d43712a60ac46e2bbd"),
+}
 # Tall and bush order-17 normalized defects; entry zero is the 44-stage literal.
 DEFECTS_17 = [
     ("-3090239331421408601088967/641520000", "-5164019/52999225344"),
     ("-1154777320489/5832000", "4467163/9906778275840"),
     ("-114577893616619/306180000", "-414949/6677902393344"),
 ]
+
+
+# Normalized defects at grade p+1: a root with a (p-6)-vertex bush and six
+# leaves, then the full bush. Index by grid as above.
+GRAFT_DEFECTS = {
+    17: [
+        ("-20601080012223434302531470402623946814895983843831191095318210186581/100266007590862848000",
+         "-441713/619173642240"),
+        ("-8937502503112669/225237559452114301747200", "70327/1238347284480"),
+        ("-328474111270146883/7604895930945692604825600", "224935097/1505211124285440"),
+    ],
+    18: [
+        None,
+        ("53307156073453/2501129323929600000", "-53127107/2309658624000"),
+        ("-72172611346463/12267840928764395520000", "1772705/124825406275584"),
+    ],
+}
 
 
 def replay(path, options):
@@ -47,8 +80,8 @@ def replay(path, options):
         tag = f"{p}-factorial-{s+1}"
         witness = BASE / f"order-{tag}" / f"witness-{tag}.json"
         cases = list(enumerate(rows, 1))
-        if p == 16:
-            cases.insert(0, (0, UNIFORM_16))
+        if p in UNIFORM:
+            cases.insert(0, (0, UNIFORM[p]))
         for grid, (den, digest) in cases:
             selection = ["--grid", str(grid)] if grid else []
             body = check_output([executable, "-B", BASE / "projected_middle.py",
@@ -56,13 +89,17 @@ def replay(path, options):
             if sha256(body).hexdigest() != digest:
                 raise ValueError(f"unexpected literal at order {p}, grid {grid}")
             path.write_bytes(body)
-            if p == 16:
-                tall = []
-                for _ in range(p):
-                    tall = [tall]
-                t, b = DEFECTS_17[grid]
+            if p >= 16:
+                if p == 16:
+                    first = []
+                    for _ in range(p):
+                        first = [first]
+                    t, b = DEFECTS_17[grid]
+                else:
+                    first = [[[]]*(p-7)]+[[]]*6
+                    t, b = GRAFT_DEFECTS[p][grid]
                 witness = path.with_name("next.json")
-                witness.write_text(json.dumps([[tall, t], [[[]]*p, b]]))
+                witness.write_text(json.dumps([[first, t], [[[]]*p, b]]))
             mode = "--span" if options.span or p > 15 else "--all"
             localized = ["--localized-at", str(den)] if grid else []
             if not grid and (factorial(p)**4 % den or
@@ -80,7 +117,7 @@ def replay(path, options):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--order", type=int, choices=(13,14,16))
+    parser.add_argument("--order", type=int, choices=sorted(p for p,_ in PAIRS))
     parser.add_argument("--span", action="store_true", help="use exact spans at all orders")
     with TemporaryDirectory() as work:
         replay(Path(work) / "tableau.json", parser.parse_args())

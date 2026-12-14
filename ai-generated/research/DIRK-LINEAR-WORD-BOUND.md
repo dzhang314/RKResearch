@@ -130,52 +130,103 @@ each residue-field image, with its own last nonzero weight.
 
 ## Fewer conditions at the top order
 
-The same stage inequality (1) needs only all the word conditions
-through order $p-1$ and the order-$p$ words whose outermost two
-letters are $C$. This refinement is a written proof. It keeps
-five eighths of the distinct word conditions through order $p$.
-The tall condition at order $p-1$ makes $(p-1)!$ invertible,
-and the bushy condition at order $p$ makes $p$ invertible.
-Thus $p!$ is still a unit before reducing to a residue field.
+The same stage inequality (1) holds if all conditions through order
+$p-1$ hold and only the order-$p$ words starting with two clock
+letters are checked. This keeps five eighths of the conditions.
+The argument below proves a smaller sufficient family by combining
+pairs of equations instead of checking them separately.
 
-The forward count uses the same moments. At the cutoff
-$H=p-14$, the degree-14 separation uses $\mathbf b^{\mathsf T}\!C^i$
-for $i\le13$, so its only order-$p$ moment starts with at least
-13 clock letters. At an earlier window $j\le H-1$, an order-$p$
-moment must either have $j+d=p$ or $2d=p$. In the first case
-$d-1\ge14$, and in the second $d-1\ge13$. The other moments
-have order at most $p-1$.
-
-For the reverse count, use
+For the reverse count, replace $R_n$ by the sequence
 $$
  S_0\coloneqq\{0\},\qquad
  S_{n+1}\coloneqq S_n+A^{\mathsf T}S_n+(I-C)S_n
                         +\operatorname{span}\{\mathbf r_1,\mathbf r_2\}.
  \tag{5a}
 $$
-A generator of $S_{11}$ pairs with $V_H$ by applying at most ten
-operations $A$ or $I-C$ before pairing with a seed. At the
-highest possible order, only $\mathbf r_2$ contributes. Expanding
-that seed, the only leading scalar expressions start with $C^2A$
-or $C^3$, both among the allowed top-order words. All remaining
-moments have lower order. Thus integration by parts still gives
-$S_{11}\subseteq V_H^\perp$ using the stated smaller family.
 
-If $S_n=S_{n+1}$ at any $n<11$, the space is invariant under
-both operations and contains both seeds. The same two-seed lemma
-puts $(I-C)\mathbf b$ in it, but its pairing with $\mathbf1\in V_H$
-is $1/2$. This contradiction gives $\dim S_{11}\ge11$.
-The forward count and isolated-stage refund now give (1).
-At $p=28$ the first-layer windows $j=2,\ldots,13$ give 12
-increments, the degree-14 window adds 15, and the reverse
-count adds 11, giving 38. This reduced proof does not assert
-the equality-case conclusion involving $R_1$.
+**Product-rule lemma.** Suppose $p!$ is invertible and $(\mathbf v,f)$ is
+the stage vector and polynomial for a word of grade $j$, with
+$j+k+2\le p$. If the word conditions through order $j+k+1$ hold, then
+$$
+ \mathbf r_k^{\mathsf T}\!\mathbf v
+ =(-1)^k\mathbf b^{\mathsf T}\!
+       \bigl((k+1)C^kA+C^{k+1}-I\bigr)\mathbf v.
+ \tag{5b}
+$$
+Indeed, the highest-degree terms on the two sides agree by expanding
+$(I-C)^k$ and $(I-C)^{k+1}$ in (2). Every term of their difference
+therefore has order at most $j+k+1$ and can be replaced by its exact
+integral. The exact left side vanishes by (3). The exact right side
+vanishes because $(k+1)x^kJf+x^{k+1}f=(x^{k+1}Jf)'$ and the integral
+of this derivative is $Jf(1)=\int_0^1 f$. This argument uses only
+formal polynomial integration.
 
-In the distinct word representation the rightmost letter is fixed
-to $C$. At order $p$, fixing the two outer letters to $C$ leaves
-$2^{p-4}$ conditions. The full set below order $p$ has $2^{p-2}$
-conditions, including the leaf, so the retained total is
-$2^{p-2}+2^{p-4}$ out of $2^{p-1}$.
+Choose a cutoff
+$$
+ H\coloneqq p-q,\qquad 14\le q\le\min\bigl(34,\lfloor p/2\rfloor\bigr).
+ \tag{5c}
+$$
+It suffices to assume all word conditions through order $p-1$, the
+individual order-$p$ conditions starting with $C^{q-1}$, and, for each
+canonical word $u$ of length $p-4$, the single relation
+$$
+ \mathbf b^{\mathsf T}\!(3C^2A+C^3-I)u(A,C)\mathbf1=0.
+ \tag{5d}
+$$
+These are conditions over any nonzero commutative unital ring. The
+order-$(p-1)$ tall condition makes $(p-1)!$ a unit, and the retained
+order-$p$ bushy condition makes $p$ a unit. Both the cleared equations
+and (5d) survive a maximal residue-field map, so the dimension count
+can take place over that field.
+
+**Forward count.** At a window $j<H$, a defect probe reaching order
+$p$ must attach at least $p-1-j\ge q$ leading clock factors. At
+$H$, the degree-$q$ separation uses at most $q-1$ clock factors and
+can reach order $p$ only with $q-1$ of them. The pure clock moments
+are all retained. Thus the [weak window bound](../lean/RKCert/ReviewedNative/Chronological/DIRKWindowStep.lean)
+and the $q+1$ midpoint columns need no other top-order equations.
+
+A layer with degree $d_k$ counts steps $d_k-1\le j\le p-d_k$
+when $2d_k\le p$. At the new cutoff, layer one ($d_1=3$) loses
+$q-2$ steps. Layer two ($d_2=15$) loses $q-14$ steps: this is zero
+at $q=14$, even if the layer is inactive, and $q>14$ implies
+$p\ge30$, so the layer is active. Every higher layer ends by
+$j=p-35\le H-1$. At any $j$ the active layers form an initial
+segment, so their number is a lower bound for the defect increment.
+The forward loss is therefore $2q-16$.
+
+**Reverse count.** Use $S_{q-3}$ from (5a). A generating row acts
+on a word column in $V_H$ by first applying at most $q-4$
+operators $A$ or $I-C$ to the column, then pairing with
+$\mathbf r_1$ or $\mathbf r_2$. After expanding $I-C$, the resulting
+words have grade at most $H+q-4=p-4$. The $\mathbf r_1$ pairing
+is paid below order $p$. For $\mathbf r_2$, only grade $p-4$
+needs anything further, and (5b) turns that pairing into (5d).
+Hence $S_{q-3}\subseteq V_H^\perp$. The same
+[two-seed argument](../lean/RKCert/ReviewedNative/DIRKSeedReduction.lean)
+excludes each plateau and gives $\dim S_{q-3}\ge q-3$.
+
+The clock and reverse dimensions replace the lost forward steps
+with a net gain of $(q+1)+(q-3)-(2q-16)=14$. A tableau with a zero
+row therefore has $s\ge W_0(p)+14+\dim D_2$. The
+[isolated-stage padding](../lean/RKCert/ReviewedNative/StagePadding.lean)
+preserves (5d) as well as every word condition: the old rows are
+unchanged and the new output weight is zero. Thus the quadratic-defect
+refund gives (1) also when the original tableau has no zero row.
+At $p=28$, $q=14$ gives the direct count $12+15+11=38$.
+
+There are $2^{p-5}$ relations (5d) and $2^{p-q-1}$ individual top
+conditions. Each relation has its own unit coefficient $3$ at the word
+$C^2Au$, which is never an individual top condition. Exactly
+$2^{p-q-1}$ of the other words $C^3u$ also occur as individual
+conditions. This overlap does not reduce the rank of the constraints
+on formal elementary-weight coordinates. Including the lower orders,
+the retained fraction is $9/16+2^{-q}$. At $p=256$, choosing $q=34$
+gives $2^{254}+2^{251}+2^{221}$ equations and still forces 874 stages.
+This is a sufficient family, not a minimality claim. In particular,
+the argument does not assert the terminal-stage conclusion from
+equality in the complete-word bound. The Lean certificate still
+assumes all word conditions through order $p$.
 
 ## The same word conditions suffice at order 11
 

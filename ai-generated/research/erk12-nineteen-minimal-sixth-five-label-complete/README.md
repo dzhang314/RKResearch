@@ -7,7 +7,7 @@ labels. This includes every original pure head length
 and allows arbitrary zero pooled ordinary weights.
 It closes the full actual five-label late-surplus
 geometry, not other smaller-label or aligned cases.
-The unrestricted real interval remains **19–21**.
+The unrestricted real interval remains **19–20**.
 
 Use actual grade equal to rooted size minus one. The
 [five-label ingress](../erk12-nineteen-minimal-sixth-five-label-ingress/README.md)
@@ -322,3 +322,69 @@ zero-constant scalar identities on stock Lean.
 The exact fixed scalar checks are the cited
 existing receipts; the flag and transport argument
 is written, not an end-to-end native lower theorem.
+
+## 3. The comparison also excludes four active labels behind a single-clock first adjoint
+
+Consider the same real width-nineteen order-twelve geometry
+\\(f_5=5,f_6=6\\), but suppose that \\(\\ell\\ne0\\) is supported at
+one abscissa, \\(L_2\\) is not clock-invariant, and the first surplus
+occurs at \\(L_5\\): the ranks of \\(L_1,\\ldots,L_5\\) are \\(1,2,3,4,6\\).
+Let \\(\\rho\\) be a genuine second adjoint independent of \\(\\ell\\) and
+let \\(S_1\\) reconstruct \\(\\ker\\ell\\) at its last supported coordinate.
+Then \\(\\rho S_1\\) cannot have exactly four active numerical labels.
+
+Indeed the genuine clock marks through grade four give
+\\(L_4=\\mathbb R\\ell+\\rho P_2\\), with \\(P_j=\\mathbb R[Y]_{\\le j}\\)
+and \\(Y=I-C\\). If \\(\\Gamma\\) is the set of four active labels of
+\\(\\rho S_1\\), then \\(K=\\mathbb R\\ell+\\rho P_3\\) is an invariant
+rank-five space. Modulo \\(\\ell\\), its invariance follows by
+interpolation on \\(\\Gamma\\); the line of \\(\\ell\\) is itself invariant.
+Subtract a multiple of \\(\\ell\\) from \\(\\rho\\) to remove any part
+outside \\(\\Gamma\\). Its four restrictions \\(\\rho^\\gamma\\) to
+individual fibres are independent modulo \\(\\ell\\) and span \\(K\\)
+together with \\(\\ell\\). This is still true if one fibre also supports
+\\(\\ell\\).
+
+Retain the earliest independent coordinates of \\(K^\\perp\\) in
+each fibre, with reconstruction \\(S\\) and projection \\(\\pi\\).
+A shared fibre may have codimension two; retaining just one fewer
+coordinate there need not suffice. Use the exact primitive identities
+from [the scalar comparison](../erk12-nineteen-minimal-sixth-five-label-ingress/README.md#1-the-exact-fourteen-position-scalar-comparison),
+with \\(M(k)=kAS\\), \\(\\tau=b-bS\\pi\\in K\\), and \\(W=K+\\mathbb R\\sigma\\):
+\\[
+ \\Delta_j=\\ell_{j+1}S-M(\\tau Y^j), \\qquad 0\\le j\\le4 .
+\\]
+All five discrepancies lie in \\(M(K)+\\mathbb R\\sigma S\\), of rank
+at most two because \\(L_4A\\subset W\\) and \\(\\dim(K/L_4)=1\\).
+If \\(M(K)\\) has rank at most one, the same
+[primitive span argument](../erk12-nineteen-minimal-sixth-five-label-ingress/README.md#2-the-accessory-is-actually-in-the-primitive-span)
+applies: the first nonunit scored row makes \\(\\Delta_1\\ne0\\);
+if the resulting line does not already contain \\(\\sigma S\\),
+the fifth recurrence supplies it.
+
+For rank two, \\(M(\\ell)=M(\\rho)=M(\\rho Y)=0\\) by the genuine
+advances into \\(K\\). Index \\(\\Gamma\\) in reflected coordinates and
+put \\(H(Y)=\\prod_{\\gamma\\in\\Gamma}(Y-\\gamma)\\). The two vanishing
+moments against \\(1,Y\\) imply
+\\(M(\\rho^\\gamma)=(B_0+B_1\\gamma)/H'(\\gamma)\\) for independent rows
+\\(B_0,B_1\\). Write \\(\\tau=\\theta\\ell+\\sum_\\gamma\\theta_\\gamma\\rho^\\gamma\\).
+If \\(\\Delta_0,\\ldots,\\Delta_3\\) failed to span \\(M(K)\\), a nonzero
+functional on \\(M(K)\\) would give four Vandermonde moments of
+\\(\\theta_\\gamma(\\alpha+\\beta\\gamma)/H'(\\gamma)\\) equal to zero,
+with \\((\\alpha,\\beta)\\ne(0,0)\\). Thus at most one \\(\\theta_\\gamma\\)
+could be nonzero and those discrepancies would be geometric in \\(j\\).
+But at the first reverse nonunit scored row their entries for
+\\(j=1,2,3\\) are \\(-v_i y_i^{j+1}/(j+1)\\), where \\(v=bS\\).
+Their middle square minus the outer product is
+\\(v_i^2y_i^6(1/9-1/8)\\ne0\\). Hence the lower discrepancies span
+\\(M(K)\\), which contains \\(\\sigma S\\).
+
+The primitive span therefore has rank at most two and contains the
+actual accessory. The chronology and neutral lift in §§3–4 of the
+ingress note use these properties, and §§1–2 above use the invariant
+rank-five \\(K\\) and the resulting actual flags, not a special cyclic
+generator for \\(K\\). The same marker contradiction follows. This
+excludes the four-label case for \\(\\rho S_1\\) in this first-surplus
+chart, not the entire single-clock chart or all of width nineteen.
+It is a written reduction; the accompanying certificate has not
+been extended to formalize this case.

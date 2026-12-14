@@ -127,6 +127,76 @@ from restricted \(U\). This supplies exactly the
 required \(12-1-(5-r)=6+r\) true local reveals.
 Thus any literal unit terminal is excluded.
 
+### No backward rank stall on a physical suffix in the aligned rank-five chart
+
+Assume the real width-nineteen order-twelve chart \\(f_5=5,f_6=6\\),
+\\(bA=bY\\), and \\(\\dim L_5=5\\), where \\(Y=I-C\\).
+The physical terminal weight is nonzero by the width-eighteen
+lower bound, so its abscissa is \\(1\\). All genuine backward rows
+vanish there. Write \\(W=\\operatorname{Ann}(E_6)=L_5+\\mathbb R\\sigma\\).
+Then \\(\\sigma_{19}\\ne0\\): otherwise the literal terminal axis
+would be a grade-six unit marker, already excluded above.
+
+First suppose the kernel of \\(L_5\\) on a proper terminal suffix
+is spanned by \\(\\mathbf e_{19}\\) and a one-abscissa vector \\(\\mathbf v\\)
+with \\(b\\mathbf v=0\\). By “kernel on a suffix” we mean full vectors
+supported in that suffix. The \\(E_6\\) kernel on the suffix is the
+single line spanned by
+\\(\\sigma_{19}\\mathbf v-(\\sigma\\mathbf v)\\mathbf e_{19}\\).
+If \\(\\sigma\\mathbf v\\ne0\\), this vector has nonzero ordinary weight.
+Its five \\(bY P_4(C)\\) moments and its origin read vanish, so its
+scalar model is a nonzero multiple of \\(XD\\), the anchored marker
+of §1. The preceding physical prefix has anchored \\(E_6\\) rank
+\\(12-1=11\\). The localized invariant core accounts for at most
+\\(5-r\\) of the local image ranks, so that prefix has at least
+\\(6+r\\) effective reveals while the marker vanishes. The forward
+obstruction of §1 applies to this early zero, regardless of the
+physical length of the prefix or the abscissae in the marker's
+actual support.
+
+If \\(\\sigma\\mathbf v=0\\), the kernel line is a clock-local true
+\\(F_6\\) pure and lies in the \\(F_5\\) core by §1. Thus the literal
+prefix determines the scalar model of every \\(E_6\\) vector, and its
+\\(F_5\\) room has rank \\(5-1=4\\). This is the same dense-decoder
+contradiction used in
+[the backward-surplus argument](../erk12-nineteen-minimal-sixth-backward-surplus/README.md).
+It uses the exact pure kernel, not equality of receiving rows.
+
+Now let \\(R_d\\) denote \\(L_d\\) restricted to a proper suffix
+and suppose \\(R_d=R_{d+1}\\), for \\(2\\le d\\le4\\).
+Right multiplication by \\(A,Y\\) commutes with suffix restriction
+(using the original diagonal \\(Y\\)). The next-grade marks therefore
+make \\(R_d\\), and hence its primal annihilator, invariant.
+If the annihilator has dimension at least two, take its intersection
+with the shortest terminal subsuffix on which this dimension reaches
+two. This intersection is still invariant under \\(A,Y\\) and contains
+\\(\\mathbf e_{19}\\). On it, the two genuine primitive equations give
+\\(bA=bY\\) and \\(bYA=bY^2/2\\). Strict nilpotence in dimension two
+gives \\(A^2=0\\) there, so \\(bY^2=2bA^2=0\\). By localization,
+\\(b\\) annihilates each nonunit fibre of this space. Hence every
+positive \\(Y\\)-mark of \\(b\\) vanishes there, as do all later
+primitive seeds and their advances. The intersection is exactly
+the \\(L_5\\) kernel on the subsuffix, since it already was the
+\\(R_d\\) kernel. Its second axis can be chosen one-clock and
+ordinary-neutral: use a nonunit component if one exists, and
+otherwise subtract the appropriate multiple of \\(\\mathbf e_{19}\\)
+in the unit fibre. This is the impossible two-dimensional kernel
+just treated. Thus a stall \\(R_d=R_{d+1}\\) is possible only when
+\\(R_d\\) already has rank one less than the suffix size.
+
+On the last two stages, \\(b_{18}Y_{18}=0\\) would force
+\\(a_{19,18}=0\\), by alignment and \\(b_{19}\\ne0\\). All primitive
+seeds would then vanish there, a forbidden stall. Thus
+\\(b_{18}Y_{18}\\ne0\\) and the second primitive row has nonzero
+18th coordinate. Applying the no-stall result successively, the
+ranks of \\(L_2,L_3,L_4,L_5\\) restricted to the respective last
+two, three, four, and five physical stages are \\(1,2,3,4\\).
+Adding \\(\\sigma\\) makes \\(W\\) full rank on the last five stages.
+In particular the actual \\(E_6\\) restriction to the first fourteen
+stages is injective. This is a necessary condition in the aligned
+rank-five chart, not an exclusion of that chart or a new
+unrestricted stage bound.
+
 ## 2. Exact compressed invariant second room, with one accessory row
 
 Assume now \(\ell=bA-bY\ne0\), \(\dim L_5=5\),

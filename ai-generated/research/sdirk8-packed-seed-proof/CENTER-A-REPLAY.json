@@ -1,0 +1,271 @@
+{
+  "checks": {
+    "compile_logs_empty": true,
+    "guard_tactic": "decide +kernel",
+    "kernel": "leanchecker --verbose",
+    "lean": "-M 2048 -j1 -DwarningAsError=true",
+    "limits": {
+      "added_disk_bytes": 150000000,
+      "compiler_jobs": 1,
+      "compiler_mem_MiB": 2048,
+      "min_free_bytes_both_mounts": 1073741824,
+      "pidfd_watched_RSS_GiB": 1.55,
+      "seconds_per_action": 90
+    }
+  },
+  "closure": {
+    "direct_external_count": 10,
+    "first_party_count": 14,
+    "fresh_count": 4,
+    "fresh_targets": [
+      "RKCert.ReviewedNative.SDIRK8CenterAProduct",
+      "AuditSDIRK8CenterASquare",
+      "AuditSDIRK8CenterAPair",
+      "AuditSDIRK8CenterATriple"
+    ],
+    "same_pin_reused_count": 10,
+    "topological_order": [
+      "RKCert.ReviewedNative.DirectedRatBox",
+      "RKCert.ReviewedNative.IntegerPolyRootReplay",
+      "RKCert.ReviewedNative.IntegerPolyPacking",
+      "RKCert.ReviewedNative.IntegerPolyClearDen",
+      "RKCert.ReviewedNative.SmallIntegerRootResidue",
+      "RKCert.ReviewedNative.IntegerPolyClearedObservation",
+      "RKCert.ReviewedNative.RationalListResidue",
+      "RKCert.ReviewedNative.PackedResidueProduct",
+      "RKCert.ReviewedNative.SDIRK8ACWordWitnessData",
+      "RKCert.ReviewedNative.SDIRK8ACWordWitnessIntegerGuard",
+      "RKCert.ReviewedNative.SDIRK8CenterAProduct",
+      "AuditSDIRK8CenterASquare",
+      "AuditSDIRK8CenterAPair",
+      "AuditSDIRK8CenterATriple"
+    ]
+  },
+  "generated_data": {
+    "exporter_packet_path": "export-sdirk8-lean.py",
+    "exporter_sha256": "696d21285ce049e13860ca7862285939af04e6fd48f5206960eb6b20e9f54f3d",
+    "input_commit": "73c59481404c6be757f8c90e2f49fc6bfdd852ec",
+    "input_repository_path": "ai-generated/research/sdirk8-linear-order-witness/verify.py",
+    "input_sha256": "4e6d91dac21871de4a9c3a9e86565405c867a6ea689db97473174b4fcd9d4e51"
+  },
+  "not_checked": [
+    "optional separate glue module",
+    "m-centered subgroup",
+    "full determinant or inverse",
+    "actual row sums",
+    "root selection",
+    "word or rooted order",
+    "Lean 4.37 RC"
+  ],
+  "original_dual_receipt_sha256": "f0eae366900ebbad7e063296b99f9235ef2149846cd6da8b64c5c4d0c7c78c2d",
+  "original_proof_only_cast_repair_patch_sha256": "c198273fa477b71bc0387892e0ab23ac6b92b1bc30f6fd738e72781a986803a9",
+  "pins": {
+    "4.34.1": {
+      "actions": {
+        "AuditSDIRK8CenterAPair": {
+          "compile": {
+            "elapsed_seconds": 1.06,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_observed_rss_kib": 976300
+          },
+          "kernel": {
+            "elapsed_seconds": 1.915,
+            "log_sha256": "836806a0bfccb4857eca1b5117c10de320aaabc12ce01705459039418498f591",
+            "max_observed_rss_kib": 1458576
+          }
+        },
+        "AuditSDIRK8CenterASquare": {
+          "compile": {
+            "elapsed_seconds": 1.014,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_observed_rss_kib": 962908
+          },
+          "kernel": {
+            "elapsed_seconds": 1.641,
+            "log_sha256": "32c618354d620bc4a5113f6c8939408f04823322977fb528d1e5ec8eb2d0f37b",
+            "max_observed_rss_kib": 1455432
+          }
+        },
+        "AuditSDIRK8CenterATriple": {
+          "compile": {
+            "elapsed_seconds": 1.087,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_observed_rss_kib": 979728
+          },
+          "kernel": {
+            "elapsed_seconds": 1.873,
+            "log_sha256": "7d9996e55e21b81644f69920f01f401b46ef1ac82c11c72eff4ad5d3f87c0a31",
+            "max_observed_rss_kib": 1470084
+          }
+        },
+        "RKCert.ReviewedNative.SDIRK8CenterAProduct": {
+          "compile": {
+            "elapsed_seconds": 3.348,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_observed_rss_kib": 946416
+          },
+          "kernel": {
+            "elapsed_seconds": 2.511,
+            "log_sha256": "4333c56b59cbff248d5b780b8b412ce11a75100a6bcf3568d00c9e8f56a414df",
+            "max_observed_rss_kib": 1446896
+          }
+        }
+      },
+      "original_artifact_ledger_sha256": "db26a5c136e5f1f98e91bb8c615724dd35aca8e1f200b1a22d1623c6f8c2be48",
+      "original_lock_sha256": "b69ea7b09aa5454c4a1f90e44cf90b10d257f184f9691d7dd697f9fda01443bf",
+      "original_manifest_sha256": "4461ef90901ed03dc267fe493d9641f4c15ab459298c4dde3cd41d8010221e18",
+      "original_receipt_sha256": "5eb23926dce3d36084d03882861367ccfae70b8b7529fee84016919425574cb0",
+      "package_revisions": {
+        "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+        "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+        "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+        "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+        "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+        "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+        "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+        "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+        "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+      },
+      "status": "PASS",
+      "tool_binaries_sha256": {
+        "lean": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+        "leanchecker": "ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe"
+      }
+    },
+    "4.36.0": {
+      "actions": {
+        "AuditSDIRK8CenterAPair": {
+          "compile": {
+            "elapsed_seconds": 0.831,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_observed_rss_kib": 988140
+          },
+          "kernel": {
+            "elapsed_seconds": 1.763,
+            "log_sha256": "836806a0bfccb4857eca1b5117c10de320aaabc12ce01705459039418498f591",
+            "max_observed_rss_kib": 1551360
+          }
+        },
+        "AuditSDIRK8CenterASquare": {
+          "compile": {
+            "elapsed_seconds": 1.055,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_observed_rss_kib": 991548
+          },
+          "kernel": {
+            "elapsed_seconds": 1.577,
+            "log_sha256": "32c618354d620bc4a5113f6c8939408f04823322977fb528d1e5ec8eb2d0f37b",
+            "max_observed_rss_kib": 1546244
+          }
+        },
+        "AuditSDIRK8CenterATriple": {
+          "compile": {
+            "elapsed_seconds": 0.968,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_observed_rss_kib": 999932
+          },
+          "kernel": {
+            "elapsed_seconds": 1.562,
+            "log_sha256": "7d9996e55e21b81644f69920f01f401b46ef1ac82c11c72eff4ad5d3f87c0a31",
+            "max_observed_rss_kib": 1562960
+          }
+        },
+        "RKCert.ReviewedNative.SDIRK8CenterAProduct": {
+          "compile": {
+            "elapsed_seconds": 1.329,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_observed_rss_kib": 989092
+          },
+          "kernel": {
+            "elapsed_seconds": 2.825,
+            "log_sha256": "4333c56b59cbff248d5b780b8b412ce11a75100a6bcf3568d00c9e8f56a414df",
+            "max_observed_rss_kib": 1538312
+          }
+        }
+      },
+      "original_artifact_ledger_sha256": "c47cb8615d721aec208dbe2cd829e83004030c9acb395f6a2bcad11e5c0235f0",
+      "original_lock_sha256": "71658e0b20ce36f4211f427f43dccee32d05a6583fbb5db3714ba46e25e5be43",
+      "original_manifest_sha256": "a900e3a5b65436d4f77ab9b8e470499e9dab0a460f0450b73754f036a39757aa",
+      "original_receipt_sha256": "9b0f3130d4e222f0b099fdf6a2689484818e0ce7dae2018cc7cc295dc50c2468",
+      "package_revisions": {
+        "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
+        "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+        "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+        "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+        "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+        "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+        "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+        "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+      },
+      "status": "PASS",
+      "tool_binaries_sha256": {
+        "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+        "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+      }
+    }
+  },
+  "prior_unrepaired_cast_attempt_receipt_sha256": "89c682827f97feb3d20d4645d15b5849cb44bda3334d3a226728db7f17d0ca6e",
+  "same_source_bytes_on_both_pins": true,
+  "scope": "Reflected-head a-centered subgroup (indices 1, 4, 7) only. One exact square and two packed products, plus the conditional subgroup readout.",
+  "source_base": "cc4b9294e806e09df68437da1ff132480e29c4d4",
+  "sources": {
+    "AuditSDIRK8CenterAPair": {
+      "packet_path": "src/AuditSDIRK8CenterAPair.lean",
+      "sha256": "86f20633bed3d6c09ebfc150d4c368275b5595b25ec9390e7e13de01342f2b7d"
+    },
+    "AuditSDIRK8CenterASquare": {
+      "packet_path": "src/AuditSDIRK8CenterASquare.lean",
+      "sha256": "55b9d023135bb95b157f73682cfa4d9781c435f8037cf7c6db14392ed8dfa4f8"
+    },
+    "AuditSDIRK8CenterATriple": {
+      "packet_path": "src/AuditSDIRK8CenterATriple.lean",
+      "sha256": "dfed23508145e35a701a6ec4319ccb96d2d0319d871e5346a93bc613019b9eb3"
+    },
+    "RKCert.ReviewedNative.DirectedRatBox": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/DirectedRatBox.lean",
+      "sha256": "cba5b539a8b789e8fdb714966e4f76dc36340e89193d31ded813abc16ddd5865"
+    },
+    "RKCert.ReviewedNative.IntegerPolyClearDen": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyClearDen.lean",
+      "sha256": "0d84b8df083441f28e3dcc034f3051c43bc720f5582f5b3d4a697325cfa41309"
+    },
+    "RKCert.ReviewedNative.IntegerPolyClearedObservation": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyClearedObservation.lean",
+      "sha256": "de0bb955b13ef7e9e9d5a6753178d957ce81132ec7bbe72e42f040d9dd463a5d"
+    },
+    "RKCert.ReviewedNative.IntegerPolyPacking": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean",
+      "sha256": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227"
+    },
+    "RKCert.ReviewedNative.IntegerPolyRootReplay": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean",
+      "sha256": "d9ddcbf697d52832eafa2d7de4b2ff3c4259553d48e431cffa87dba693805e57"
+    },
+    "RKCert.ReviewedNative.PackedResidueProduct": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/PackedResidueProduct.lean",
+      "sha256": "75a8d82408375fa8759f28e814a2fd1ab2f294082d13ef9ef568bffece28230d"
+    },
+    "RKCert.ReviewedNative.RationalListResidue": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/RationalListResidue.lean",
+      "sha256": "837d0091296ff85a9ac1a4866625670f4626d755d1d6fea3f986a2ae2c7e0f24"
+    },
+    "RKCert.ReviewedNative.SDIRK8ACWordWitnessData": {
+      "generated_module_path": "src/RKCert/ReviewedNative/SDIRK8ACWordWitnessData.lean",
+      "sha256": "c46942bad653539cbddce811cdb915b872ce21a8c6f3008b0ba99724c246365c"
+    },
+    "RKCert.ReviewedNative.SDIRK8ACWordWitnessIntegerGuard": {
+      "packet_path": "src/RKCert/ReviewedNative/SDIRK8ACWordWitnessIntegerGuard.lean",
+      "sha256": "537cee367c23a5093fdc0c7b096acba1809c41fcc1011227a84a1d19b52648a3"
+    },
+    "RKCert.ReviewedNative.SDIRK8CenterAProduct": {
+      "packet_path": "src/RKCert/ReviewedNative/SDIRK8CenterAProduct.lean",
+      "sha256": "9b3331ab66f39d038e4f042809d4de79e6be8c81d0bd4d440ea90b0481d435da"
+    },
+    "RKCert.ReviewedNative.SmallIntegerRootResidue": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/SmallIntegerRootResidue.lean",
+      "sha256": "131beabab70e46616af1871a2c660f2265aa8c9481d481ec1fc333c3a23f7da4"
+    }
+  },
+  "status": "PASS"
+}

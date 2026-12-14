@@ -55,3 +55,47 @@ the overlay in dependency order:
 The dependency paths must include the active
 [integer observation](../../lean/RKCert/ReviewedNative/IntegerPolyClearedObservation.lean)
 and packed product modules compiled with that same Lean version.
+
+## The three a-centered factors
+
+The [shared readout](src/RKCert/ReviewedNative/SDIRK8CenterAProduct.lean)
+checks the factors with indices $k=1,4,7$ using the same generated
+coefficient data and the same packed product theorem. The three small
+audits verify one square and then two products at bases $2^{1536}$,
+$2^{3072}$, and $2^{4608}$, respectively. Their conclusions verify
+both the integer equality and the strict coefficient bound. Nothing
+here checks the complementary factors, the full determinant or
+inverse, or the order of the tableau.
+
+The four files compiled warning-free and passed kernel replay on Lean
+4.34.1 and 4.36.0. The [center-A receipt](CENTER-A-REPLAY.json) records
+the source hashes, exact package revisions, input closure, and checks.
+For each pin, use a separate work directory with that pin's compiled
+dependencies and the generated overlay from the preceding instructions.
+Only the ten providers listed first in the receipt's topological
+order are needed. Eight are active library sources at the recorded
+revision; the last two are the previously generated Data module and
+the existing IntegerGuard module.
+
+From the same shell, after building those providers with the chosen pin:
+
+```bash
+(
+    set -eu
+    (cd "$PACKET" && sha256sum -c SHA256SUMS)
+    cd "$WORK"
+    export LEAN_PATH="$WORK/lib${LEAN_PATH:+:$LEAN_PATH}"
+    for MODULE in \
+        RKCert/ReviewedNative/SDIRK8CenterAProduct \
+        AuditSDIRK8CenterASquare AuditSDIRK8CenterAPair AuditSDIRK8CenterATriple
+    do
+        timeout 90s lean -M 2048 -j1 -DwarningAsError=true --root="$WORK/src" \
+            -o "$WORK/lib/$MODULE.olean" "$WORK/src/$MODULE.lean"
+        timeout 90s leanchecker --verbose "${MODULE//\//.}"
+    done
+)
+```
+
+The recorded runs also monitored resident memory and free space; these
+limits are in the receipt. No generated coefficient file or build
+output is checked into this packet.

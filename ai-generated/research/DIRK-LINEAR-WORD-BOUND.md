@@ -774,6 +774,107 @@ of rational moment matrices and works over ordered fields given the
 same saturated premises. It does not alter the repeated-clock bound
 or settle whether 20 real stages suffice.
 
+### A clock-count bound for zero diagonals and their predecessors
+
+Still assume the saturated **real, non-(C(2))** case
+(t=19, kappa=2). For any set of stages (S) in the prefix, let its
+clock set (T) consist of the distinct values (c_i) for (iin S).
+Suppose (S) contains every predecessor of each of its stages:
+(iin S) and (a_{ij}
+e0) imply (jin S). Let
+(mathcal K_S) be the vectors in (ker L^{mathsf T}) supported in
+(S). Let (Dsubseteq T) be the clocks at which
+(A^{mathsf T}oldsymbolell) has a nonzero sum of coordinates for
+at least one (oldsymbolellinmathcal K_S), using the prefix
+matrix. Then
+[
+ dimmathcal K_Sle
+ maxigl(0, |Tcup{0}|+|D|-9igr).
+]
+In particular, a zero-diagonal stage needs at least five distinct
+clocks among itself and all stages on which it depends.
+
+**Why summing by clock is injective on the left kernel.**
+The original rank tuple is ((13,15,17,18,19,20)). The
+[reverse flags](dirk14-width-twenty-marked-full-eleven-m5-m6-reverse-ingress/README.md#3-exact-remaining-lower-flags)
+give vanishing first and second reflected defects and
+(M_5=operatorname{Ann}E_8) of dimension three. The
+[zero-core case](dirk14-width-twenty-marked-full-eleven-m6-corefree-complete/README.md)
+and the two-core cases with
+[zero](dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-complete/README.md)
+or [nonzero](dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-live-nonc2-moving-third-missing-fourth-complete/README.md)
+clock sums are excluded. Thus (M_6=U+qmathcal P_3), where (U) is the
+one-dimensional clock-invariant subspace and (q) has a
+[nonzero clock sum](dirk14-width-twenty-marked-full-eleven-m5-m6-one-reverse-core-zero-pools-complete/README.md).
+The notation (qmathcal P_3) denotes coordinatewise multiplication
+by polynomials in the reflected clocks, equivalently in the original
+clocks.
+
+Let (oldsymbolellinker L^{mathsf T}) sum to zero at every clock.
+It annihilates (LE_6^P=F_8^P), so the weighted decomposition in the
+previous proof writes it as (mathbf r+p(C)mathbf w), with
+(mathbf rin R_4) and (deg ple4). Pairing with (p(C)mathbf1)
+gives zero by the clock sums and (int_0^1(1-x)p(x)^2,dx) by the
+order conditions. Thus (p=0). After extending by zero past the
+prefix, (R_4=M_5) since both have dimension three and (R_4)
+annihilates (E_8).
+
+Every vector in (U) sums to zero at each clock: interpolation in
+the clock operator puts its restriction to one clock back in (U),
+where it annihilates (mathbf1). Also (qmathcal P_3subset
+M_6=operatorname{Ann}E_7), so the clock sums of (q) have zero
+moments through degree ten. By Vandermonde they are nonzero at
+at least twelve distinct clocks. A polynomial of degree at most three
+cannot cancel all those sums, so (oldsymbolellin M_5cap U).
+The reverse flags give (M_5cap U=0) or
+(M_5cap U=mathbb Rmathbf d), where (mathbf d) is the cubic
+reflected defect in ordinary chronology. At (t),
+(a_{tt}=(1-c_t)/2) and (d_t=b_t(1-c_t)^3/6
+e0).
+But (L_{tt}=-a_{tt}^2
+e0) forces (ell_t=0).
+Thus (oldsymbolell=0) in both cases.
+
+**Count the independent value and derivative conditions.**
+The prefix (A^{mathsf T}) and (L^{mathsf T}) preserve support in
+(S): transposing nonzero taps sends an index only to its predecessors,
+and the same holds for the commutator. For
+(oldsymbolellinmathcal K_S) put
+(oldsymbolmu=A^{mathsf T}oldsymbolell).
+The primitive discrepancy for (g'), in (F_8^P) when
+(deg gle8) and (g(0)=0), gives
+[
+ sum_{iin S}ell_i g(c_i)-sum_{iin S}mu_i g'(c_i)=0.
+]
+Let (N=|Tcup{0}|+|D|). Apart from the prescribed value at zero,
+these are (N-1) data: values at the nonzero clocks and derivatives
+at (D). The evaluation map from polynomials of degree at most eight
+with zero constant term to these data has rank (min(8,N-1)).
+Indeed, its kernel consists exactly of polynomials divisible by the
+product of (x-z) for (zin Tcup{0}), with one extra factor for
+each (zin D). Thus the possible coefficient vectors form a space
+of dimension (max(0,N-9)). The map from (mathcal K_S) to these
+coefficient vectors is injective: if the recorded coefficients vanish,
+all the nonzero-clock sums of (oldsymbolell) vanish; the pure
+profile (Q_5(C)mathbf1) and (Q_5(0)=-1/6) clear the zero-clock
+sum as well. The preceding argument then forces
+(oldsymbolell=0).
+
+For a zero diagonal take (S) to be that stage and all its
+predecessors. The restriction of the triangular (L^{mathsf T})
+to (S) is singular, giving (dimmathcal K_Sge1). Four clocks
+would give (Nle9). If there are exactly two zero diagonals in the
+prefix, take the union of their predecessor sets, including both
+stages. The complementary triangular block is nonsingular, so all
+of the two-dimensional left kernel lies in (mathcal K_S) and
+(Nge11). If the union has only five clocks, they are all nonzero
+and all five must contribute a derivative coefficient. A zero
+diagonal with no successor in (S) and a unique clock there has
+(mu_i=0) for every left-kernel vector; hence such a stage forces
+the union to have at least six clocks. In particular this applies
+to the later zero if its clock does not repeat. These constraints
+do not settle the unrestricted real 20–21 stage interval.
+
 ## Which ODEs detect the conditions?
 
 For nonnegative integers $a_0,\ldots,a_k$, use the chain

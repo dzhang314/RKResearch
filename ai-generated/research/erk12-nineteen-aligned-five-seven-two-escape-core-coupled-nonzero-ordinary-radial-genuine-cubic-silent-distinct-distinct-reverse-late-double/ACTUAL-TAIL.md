@@ -330,3 +330,241 @@ Thus \(E_5\) already has rank eleven through row 11 with the
 consecutive two-pair hypothesis. No regular-prefix guard,
 new scalar replay, or unrestricted stage lower bound is
 used here.
+
+## 8. No bridge from 11 to 17 or 18
+
+Retain the two nonunit pairs of §7. We now exclude
+\(t=c_{11}=c_j\), \(j\in\{17,18\}\), without further
+marker-degree, origin-status or forward prefix guards. A bridge would determine the
+two-dimensional space of scalar models of grade-five inputs
+vanishing through 9. But the forward chronology forces a polynomial
+in that space with incompatible low derivatives, or three different
+clocks at which two ratios must agree.
+
+**Two strict steps.** By §7 the five distinct middle labels on
+11–18 have the three pairs \(r,s,t\) and two singletons. Apply
+the same \(E_5\oplus\mathbb R e_{19}=\operatorname{Ann}(W+WC)\)
+argument as in §7 to the cut after 10: there is a genuine
+\(g\in E_5\) supported on the three \(h\)-neutral contrasts and
+the terminal, with each contrast nonzero. On the three labels,
+its ordinary pools \(m_x\) satisfy
+\[
+ \sum m_x\pi(x)=\sum x m_x\pi(x)=0 .
+\]
+In particular \(A_{12,11}\ne0\). Otherwise \(Ag\) vanishes
+through 12 and lies on the two contrasts at \(r,s\) and the terminal,
+by the \(hP_3\) tests. It cannot be purely terminal: its scalar
+model is the primitive from zero of a polynomial vanishing at zero,
+while the terminal model \(XD_5\) has nonzero derivative there.
+A zero scalar model for \(g\) is impossible by the nonzero ordinary
+pools and the \(bP_6\) tests. Thus both contrasts of \(Ag\) are
+nonzero by the additional \(h\operatorname{diag}(v)\) test of §4.
+The Hermite polynomial of §7 gives the same contradiction (even
+if \(t=1\)).
+
+Set \(S=R(C-sI)\) with \(R\) from §6. It has grade four and is
+supported through 12. The identity
+\(XJf=J(Xf)+J^2f\) makes
+\(S(CA-AC-A^2)\) annihilate \(E_5\) at cost \(4+2+5=11\).
+The row is supported through 11, so §7 gives
+\[
+ S(CA-AC-A^2)=0 .
+\]
+At 11 this forces \(S_{12}=0\), since \(A_{12,11}\ne0\) and
+\(c_{12}\ne t\). Also \(S_{11}\ne0\): \(S_j=0\), the ordinary
+ratios differ at this pair, and the scalar part of \(S\) is nonzero
+there provided \(t\notin\{1,(1+r)/2\}\). We verify both exclusions
+before using this assertion.
+
+**The pair equations.** Put \(a=1-r\), \(y=(1-X)/a\),
+\(u=(1-s)/a\), \(v=(1-t)/a\) (here \(v\) is a scalar, not the
+original head), \(D(y)=D_5(1-ay)\), and
+\[
+ Q(y)=y^2(y-1)^2,\qquad
+ P(y)=30\left((u-y)Q(y)+\int_0^y Q(w)\,dw\right).
+\]
+The scalar model of \(SA\) is \(-a^5P/120\). The row vanishes
+on all three pairs and its grade-five residual belongs to \(W\).
+Thus (8) gives
+\[
+ D(x)=P(x)D(1)\quad(x=u,v),\qquad P(1)=1 .
+\]
+This immediately excludes \(v=0\). Since \(SA^2\) has grade six,
+its residual annihilates \(E_5\) and is terminal-zero. It therefore
+belongs to \(W+WC\) by §7. On the pairs the scalar part must be
+\(D\) times an affine polynomial. Equivalently
+\[
+ 0=\det[ P(x),xP(x),\int_0^x P(w)\,dw ]_{x=1,u,v}
+   =-10u^3v^2(u-1)(u-v)(v-1) B(u,v),
+\]
+where
+\[
+ B=18u^3v-18u^3-12u^2v^2-21u^2v+33u^2
+    +18uv^2-4uv-15u-4v^2+5v .
+\]
+For the following computations set
+\[
+ F=\frac{D(u)-P(u)D(1)}{u-1},\quad
+ G=\frac{D(v)-P(v)D(1)}{v-1},\quad
+ U=\operatorname{Res}_a(F,\operatorname{Res}_v(G,B)).
+\]
+These are polynomials. Up to nonzero scalar the [exact replay](bridge11.py) gives
+\(U=u^{15}(u-1)^7(6u^2-15u+10)^5U_{68}\), where \(U_{68}\) is
+irreducible of degree 68. The full-degree factor lists at 19, 31
+and 37 have only 0 and 68 as common subset sums. The quadratic is
+positive everywhere,
+so \(U_{68}(u)=0\). Take the place \(u\equiv26\pmod{29}\)
+of this field; the root is simple. The \(a\)-leader of \(F\)
+is a unit there. Upon reducing the two polynomials
+\(F,\operatorname{Res}_v(G,B)\) at this place, their gcd is \(a-21\).
+Thus \(a\) is integral and reduces to 21 at any extension.
+Likewise \(B\) has unit \(v\)-leader and gcd \(v-5\)
+with \(G\) after reduction. Hence \(v\equiv5\), in particular
+\(v\ne1/2\). This establishes \(S_{11}\ne0\), and the commutator
+identity at 10 now gives \(A_{11,10}=0\) because \(c_{10}\ne t\).
+
+**Pull back the contrast.** The map \(A\) takes \(E_5\) inputs
+zero through 9 into \(E_6\) outputs zero through 11, since the
+newest tap vanishes. Modulo the terminal this is a map between
+two-dimensional spaces, by §§4 and 7. It is injective. Indeed,
+if the output is purely terminal, the same scalar derivative at
+zero shows that the input is pure. It vanishes at 19 by the true
+\(5+6\) product with \(e_{19}\). There are at most six middle labels in 10–18, so the ordinary \(bP_6\) tests kill all ordinary pools.
+Only the at most four doubles and at most one ordinary-silent
+singleton survive (all silent ordinary middle sites share the
+sole possible root of the affine ordinary product). The \(hP_4\) tests then kill those pools as
+well, so the input vanishes.
+
+Write \(Y_*=(I-C)/a\). The vector \((Y_*-vI)g\) belongs to the
+target. Thus there is a true input \(k\in E_5\) zero through 9
+satisfying
+\[
+ Ak=-a(Y_*-vI)g+\lambda e_{19}.
+\]
+Normalize \(g\) so that its three ordinary pools, indexed by
+reflected labels, are
+\[
+ m_x=\frac{1}{P(x)\prod_{w\in\{1,u,v\}\setminus\{x\}}(x-w)}
+       \qquad(x=1,u,v)
+\]
+by the two pool equations. For \(f\in P_6\) with \(f(0)=0\),
+use the true §7 derivative pairing with \(H(X)=f((1-X)/a)\).
+Since \(H'=-f'(y)/a\), it gives
+\[
+ K(f)\coloneqq b^\top f(Y_*)k
+    =-\sum_x (x-v)m_x f'(x)-z f'(0),
+ \qquad z=-b_{19}(Ak)_{19}/a .
+\]
+The value of \(z\) is fixed by \(K(yD)=0\): the scalar model of
+\(k\) belongs to \(XP_4\), and \(D_5\) is orthogonal to \(P_4\)
+with weight \(X(1-X)\). This uses no grade above eleven.
+
+**Three properties of the resulting scalar space.** Let \(G_0,K_0\)
+be the original scalar models of \(g,k\) in the original clock \(X\).
+Both lie in \(XP_4\). Their moments against \(X^i(1-X)\) for
+\(0\le i\le4\) follow from the ordinary pools and the last formula
+with \(f(y)=ay(1-ay)^i\). The Gram matrix
+\((1/((i+j+2)(i+j+3)))_{0\le i,j\le4}\) is invertible modulo 29.
+At the place above, \((m_1,m_u,m_v,z)\equiv(9,20,10,24)\).
+The columns of coefficients of \(G_0,K_0\) from \(X\) through \(X^5\)
+therefore reduce to
+\[
+ (2,16,24,4,7)^\top,\qquad (23,23,17,21,0)^\top .
+\]
+They are independent. Thus these two models span the entire
+space in question, whose dimension is at most two by §7. The line
+with derivative zero at zero is spanned by
+\(J_0=K_0'(0)G_0-G_0'(0)K_0\).
+We will use the following exact consequences.
+
+* \(J_0\) has order exactly two at zero and no repeated nonzero root.
+* \(J_0'\) cannot vanish at both \(x,2x\) for \(x\ne0\).
+
+Indeed the cubics \(J_0/X^2\) and \(J_0'/X\) retain full degree
+modulo 29; the first has nonzero constant and is squarefree,
+and the second is coprime to its double-argument polynomial.
+
+* At three distinct real labels where \(D_5\ne0\), the two
+  ratios \((G_0/D_5,K_0/D_5)\) cannot have the same ordered pair
+  of values.
+
+To see this, for \(p=G_0,K_0\) take
+\[
+ C_p(X,Z)=\frac{p(Z)D_5(X)-p(X)D_5(Z)}{Z-X}.
+\]
+Use the fixed quartic Sylvester matrix (also at specializations
+where a leading coefficient vanishes). Its resultant has degree at most 32
+in \(X\). It is divisible by \(D_5(X)^4\): replacing the second
+quartic by \(G_0(X)C_{K_0}-K_0(X)C_{G_0}\) introduces \(D_5(X)\)
+in every coefficient, while scaling the resultant by \(G_0(X)^4\).
+Here \(G_0,D_5\) are coprime modulo 29 with both degrees
+preserved, and the leader of \(D_5\) is a 29-adic unit. The integral quotient
+has degree 12 and is squarefree modulo 29, hence squarefree.
+At any of three proposed labels the Sylvester matrix would lose at
+least two dimensions by the other two common roots, so the resultant
+would have at least a double zero there. This gives the third property.
+All these reductions concern only the scalar coefficients; no
+earlier physical clock needs to be integral at this place.
+
+**Finish at the original prefix.** The [forward rank lemma](PREFIX-CUT.md)
+gives a grade-four input \(H\) zero through 7 in either sixth/seventh
+chronology. Use its scalar normalization \(x=X/\tau\).
+
+* If the eighth/ninth clocks differ, \(NH\) is a genuine
+  grade-five input zero through 9. With distinct sixth/seventh
+  clocks its scalar model begins at degree three. It cannot lie
+  on the line of \(J_0\), which begins at degree two. With paired
+  sixth/seventh clocks its scalar model has derivative zero at
+  \(1,2\), which violates the second test after rescaling.
+* If the eighth/ninth clocks agree and sixth/seventh differ,
+  \((Z-x_8I)H\) is a genuine grade-five input zero through 9.
+  Its model \((x-x_8)x^2(x-2)^2\) has a repeated nonzero root.
+  This violates the first test after rescaling.
+* If both pairs agree, \(H_8=0\) would again make \(NH\) zero
+  through 9 and give the derivative contradiction. So \(H_8\ne0\).
+  The three complete pairs at \(2,x_6,x_8\) then have distinct
+  nonzero clocks. Each has \(D_5(\tau x)\ne0\).
+  For any grade-five input zero through 9, with scalar model
+  \(P_0\) in the original clock, write its genuine reads on these
+  pairs as \(P_0(\tau x)+V q_2(x)+\ell w\).
+  Subtract the peer reads using the affine marker of §4.
+  At each of the three labels this leaves
+  \(P_0(\tau x)+\ell D_5(\tau x)/\nu=0\).
+  Apply this to \(g,k\) to violate the third test.
+
+This excludes the bridge. The same proof covers a third pair
+at 11/12 **if \(S_{12}=0\)**: it uses the same three-contrast
+census and support through 11, with the second peer now at 12.
+It does not exclude an actual 11/12 pair with \(S_{12}\ne0\)
+or the consecutive 13/14 pair considered alone.
+
+**Dependency and grade audit.** The starting assumptions are
+exactly the genuine coupled radial chart of §4, with either
+literal-origin status and both pairs of §7; no assumptions from
+the regular Cramer-profile §§2–3 of the archived proof are used.
+The [radial pole census](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-nonzero-marker-must-be-radial/README.md#2-exact-common-denominator-from-the-physical-pole-budgets)
+provides activity and the multiplicity cap;
+the [cubic core](../erk12-nineteen-aligned-five-seven-two-escape-core-cubic/README.md)
+provides the two products \(Bv=h p_1(C),h\operatorname{diag}(v)\in W\), the actual first-five reads,
+and the pure flags. Use the canceled original marker of §4
+at a possible silent numerical origin; no division by a clock
+value there is allowed. The
+[terminal model](../erk12-nineteen-aligned-five-seven-terminal-alias-ranks/README.md#1-two-genuine-zero-numerical-profiles-at-every-new-grade)
+is used both for \(E_5\oplus\mathbb R e_{19}\) and for its
+nonzero scalar derivative at zero.
+
+The row \(S\) is of the form \(bp_4(C)+h s_2(C)\), so it has
+the stated scalar pairing on \(E_7\) at cost \(4+7=11\).
+The commutator is a pure output there. Its primitive residuals
+\(SA-b(J^*p_4)(C)\), \(SA^2-b((J^*)^2p_4)(C)\) cost
+\(5+6=6+5=11\); the latter is terminal-zero. In the forward
+support counts the \(hP_3\) and \(h\operatorname{diag}(v)\)
+tests on \(E_6\) cost \(2+3+6=11\); the \(hP_4\) and
+\(bP_6\) tests on \(E_5\) cost \(2+4+5=6+5=11\).
+The product with the genuine terminal axis costs \(5+6=11\).
+The only integrations used on the pulled-back input are the
+paid derivative pairing at \(6+5=5+6=11\) and its degree-at-most-
+five specializations. The separate forward rank lemma uses
+genuine grades at most six. The exact replay checks the rational
+identities and finite-field arithmetic; this is not a native
+Lean certificate or an improvement to the real 19–20 bound.

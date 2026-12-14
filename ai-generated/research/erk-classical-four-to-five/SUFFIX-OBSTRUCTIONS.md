@@ -62,17 +62,83 @@ Here “two layers” means that the **strict suffix block has square zero**, no
 1. There is an exact order-six extension with \(D^2=0\).
 2. Every zero combination of actual head profiles of tree order at most four has zero polynomial model.
 
-If the prefix has six stages, the construction uses at most **twelve physical stages** over any such field, and at most **eleven** if the field contains \(\sqrt5\). These counts preserve the entire prefix but do not preserve its old output weights. They neither decide extension by exactly two new rows nor improve the unrestricted seven-stage minimum.
+For a six-stage prefix satisfying condition 2, the construction below uses at most **ten physical stages** over any such field and **nine** if the field contains \(\sqrt5\). It preserves all old stages but can replace their output weights. These bounds are for a fixed prefix, not for the unrestricted minimum.
 
 Necessity is the [prefix-null test above](#a-prefix-null-test-that-forces-a-longer-sequential-suffix): a nonzero model at tree order at most four is a nonzero multiple of \(R\), and its two successive extensions have nonzero sixth-order target \(\ell_2(R)=1/1440\). A square-zero suffix cannot produce that target.
 
-For sufficiency, the absence of a model alias says precisely that the polynomial model is a well-defined linear image of actual head profiles through order four. For any chosen clock \(x\), compose this decoder with \(P\mapsto\int_0^x P\) to give a new strict incoming row on the head. This stage then gives the exact point value at \(x\) for every tree profile through order five: each child has order at most four and the actual root just multiplies its primitives.
+### Sufficiency: use one endpoint row to impose the adjoint
 
-The first layer must supply enough exact point values to determine the polynomial model **through order five**. Let \(Z\) be the polynomial models of actual zero combinations on the original head through that order. Its polynomials have degree at most four and satisfy \(P(0)=\int_0^1P=0\) by the explicit first stage and the order-five output. Hence \(\dim Z\le3\). Choose new point evaluations injective on \(Z\); the extended prefix then has the required order-five decoder. Such points can be chosen successively: a nonzero polynomial of degree at most four cannot vanish on this whole field, which has at least seven elements. In characteristic zero the same argument works using only rational choices.
+The construction works at any target order \(q\ge3\). Assume that the
+integers through \(q\) are units and that the prefix has a linear
+decoder taking each weight vector of tree order at most \(q-2\) to
+its polynomial model. Over a field, absence of a model alias gives
+such a decoder on the span, and it extends to the ambient stage
+space. Over a ring we assume that an ambient decoder is given.
 
-Include the clock \(1\) in this first layer, giving it the old output row as its incoming row. At this stage, every weight vector through order six takes its exact point value, since the old output is already exact through order five. If evaluation at \(1\) is nonzero on \(Z\), use it as the first separating point. Otherwise \(\dim Z\le2\), since the endpoint condition is independent of the two previous conditions (use \(X(1-X)\)). Allowing this endpoint as an extra point still uses at most three new rows in the first layer.
+Choose a quadrature exact through degree \(q-1\), with nodes including
+\(0\) and \(1\) and a unit weight \(w\) at \(1\). Use the old first stage
+at \(0\) and append a row for each other node, placing \(1\) last.
+The interior rows depend only on the old stages: for a clock \(x\)
+apply \(P\mapsto\int_0^x P\) to the decoded model. On these rows
+every Butcher weight vector through tree order \(q-1\) takes its
+exact value at its clock, by the product of the child primitives.
 
-Now apply the order-five decoder and a primitive to create second-layer stages with exact point values through order six. The original stage at zero and the newly appended stage at one already have the required point values. Use a scalar quadrature of precision five using both, giving zero final output to every row outside the rule. Boole's rule on \((0,1/4,1/2,3/4,1)\), of weights \((7,32,12,32,7)/90\), needs just **three** new second-layer rows. If \(\sqrt5\) is present, the four-point Lobatto rule with interior clocks \((1\pm1/\sqrt5)/2\) and weights \((1,5,5,1)/12\) needs just **two**. The rooted order conditions now follow by quadrature on the actual point values. Only second-layer rows can tap the first layer, so \(D^2=0\). The two rules have cleared seventh-order bush defects \(1/384\) and \(1/300\), respectively; these are units in the stated fields, including characteristic seven. Thus the construction gives **exact** order six.
+Give the quadrature weights to their corresponding stages, zero
+elsewhere, and denote the resulting output vector by \(\boldsymbol\beta\).
+The final row \(\mathbf a^{\mathsf T}\) is chosen to impose the adjoint:
+\begin{equation}
+ w\mathbf a^{\mathsf T}\coloneqq
+ \boldsymbol\beta^{\mathsf T}(I-C)
+   -\sum_{i<\mathrm{end}}\beta_i\mathbf a_i^{\mathsf T}.
+\end{equation}
+For this definition \(C\) uses the proposed clock \(1\) at the final
+row. Its last coefficient is therefore zero. For any child model
+\(P\) of degree at most \(q-3\), quadrature gives
+\[
+ \sum_i\beta_i\int_0^{c_i}P(X)\,dX
+   =\int_0^1(1-X)P(X)\,dX
+   =\sum_i\beta_i(1-c_i)P(c_i).
+\]
+Hence the final row also gives the exact primitive through child tree
+order \(q-2\). In particular \(P=1\) verifies its clock. All the
+output stages now give exact weight-vector values through tree order
+\(q-1\). For an order-\(q\) tree with at least two children, every
+child has order at most \(q-2\), so quadrature suffices. For an
+order-\(q\) tree with one child, the adjoint evaluates the child's
+model against \(1-X\), again within the quadrature degree. Only the
+last new row can read any other new row, so \(D^2=0\).
+
+For \(q=6\), the Lobatto nodes \(0,(1-1/\sqrt5)/2,(1+1/\sqrt5)/2,1\)
+and weights \((1,5,5,1)/12\) use **three new rows**. Without a square
+root, use \(0,1/5,1/2,4/5,1\) with weights
+\((1/16,125/432,8/27,125/432,1/16)\), using **four new rows** and
+only inverses of \(2,3,5\). In the coordinate \(2X-1\), symmetry pays
+all odd moments through degree five and the even moments are
+\(1,1/3,1/5\). The cleared seventh-order bush defects are
+\(1/300\) and \(1/1000\), respectively, so both extensions have exact
+order six. The earlier
+[full degree-four model reconstruction](https://github.com/dzhang314/RKResearch/blob/fb8724f92ff3405008b6ec2ca4eb1388957c86af/ai-generated/research/erk-classical-four-to-five/SUFFIX-OBSTRUCTIONS.md#exactly-which-fifth-order-prefixes-admit-two-parallel-layers)
+is retained at its original revision; the endpoint adjoint makes
+that reconstruction unnecessary here.
+
+Four rational nodes including \(0\) cannot give a degree-five
+quadrature, even without requiring the node \(1\). If the three
+nonzero nodes have elementary symmetric sums \(S,T,U\), integration
+of their nodal polynomial \(X^4-SX^3+TX^2-UX\) and its product with
+\(X\) gives \(5T=6(S-1)\) and \(10U=3S-4\).
+Let \(a\le b\le c\) be the nodes' 2-adic valuations. If \(a<0\),
+the first equation implies \(v_2(T)\ge a+1\). When exactly two nodes
+have valuation \(a\), the unique lowest-valuation pair gives
+\(v_2(T)=2a\), a contradiction. When only one has valuation \(a\),
+the second equation gives \(b+c=-1\); hence \(b<0\le c\) and the
+unique lowest-valuation pair gives \(v_2(T)=a+b\), again impossible.
+When all three have valuation \(a\), their sum has valuation \(a\)
+and the second equation gives \(3a=a-1\), also impossible.
+Thus all nodes are 2-integral. The equations make \(S,T\) even.
+Exactly two odd nodes would make \(T\) odd, so all three are even.
+Then \(T\) is divisible by four, contradicting \(5T=6(S-1)\).
+This is a restriction on the quadrature construction, not on
+arbitrary rational continuations.
 
 ### An actual minimal fifth-order head with no alias
 
@@ -276,4 +342,15 @@ Their mismatch is \(-1/1200\); there is no division by \(P_4(z)\), so this also 
 
 Every possible first-Beta lift is therefore defective. Since \(\sigma_z\) gives true reads through order four, it takes the head identity \(C\mathbf g_H=a\mathbf g_H\) to \(z g_z=a g_z\) at the new stage. Nonzero \(g_z\) forces **every** such lift to use the same clock \(a\). The two-row criterion requires distinct clocks, so this six-stage prefix needs at least three new physical stages to reach order six. This is a fixed-prefix lower bound, not an unrestricted one.
 
-The rational replay also constructs a wider continuation: the truthful first layer uses \(1,1/3,2/3\), and the three added Boole receivers use \(1/4,1/2,3/4\), reusing the old origin and the truthful endpoint. It verifies all 37 conditions on the twelve actual stages and the cleared seventh-order bush defect \(1/384\). Thus the failure is one of **two physical rows**, not of a suffix block with square zero.
+More generally, for a real six-stage order-five head with full
+\(E_3\) and no model alias, the fixed-prefix minimum is **eight or
+nine**: eight exactly when a compatible two-lift pair passes the Gram
+test, and nine otherwise. The parallel obstruction rules out seven,
+and the endpoint construction always supplies nine.
+
+The endpoint construction above attains nine stages over the reals,
+so this head's **real fixed-prefix minimum is exactly nine**. It
+attains ten stages over the rationals, where the fixed-prefix
+minimum is still nine or ten. The [same exact replay](verify-two-row-gram.js)
+checks both smaller tableaux and keeps the earlier twelve-stage
+rational continuation as a separate control.

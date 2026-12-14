@@ -1,19 +1,26 @@
 const text = (message) => console.log(message);
 // Independent BigInt check of the generic two-lift construction. No symbolic fitter.
 function gcd(a,b){a=a<0n?-a:a;b=b<0n?-b:b;while(b)[a,b]=[b,a%b];return a;}
+// Exact arithmetic in Q(sqrt(5)); r=0 is the rational case.
 class Q {
- constructor(a,b=1n) {
-  a=BigInt(a);b=BigInt(b);if(!b)throw Error("zero denominator");
-  if(b<0n)[a,b]=[-a,-b]; const d=gcd(a,b); this.a=a/d;this.b=b/d;
+ constructor(a,b=1n,r=0n) {
+  a=BigInt(a);b=BigInt(b);r=BigInt(r);if(!b)throw Error("zero denominator");
+  if(b<0n){a=-a;b=-b;r=-r;} const d=gcd(gcd(a,r),b);this.a=a/d;this.b=b/d;this.r=r/d;
  }
- add(t){return new Q(this.a*t.b+t.a*this.b,this.b*t.b)}
- sub(t){return new Q(this.a*t.b-t.a*this.b,this.b*t.b)}
- mul(t){return new Q(this.a*t.a,this.b*t.b)}
- div(t){return new Q(this.a*t.b,this.b*t.a)}
- pow(k){return new Q(this.a**BigInt(k),this.b**BigInt(k))}
- zero(){return this.a===0n}
- eq(t){return this.a===t.a&&this.b===t.b}
- toString(){return this.b===1n?""+this.a:this.a+"/"+this.b}
+ add(t){return new Q(this.a*t.b+t.a*this.b,this.b*t.b,this.r*t.b+t.r*this.b)}
+ sub(t){return new Q(this.a*t.b-t.a*this.b,this.b*t.b,this.r*t.b-t.r*this.b)}
+ mul(t){return new Q(this.a*t.a+5n*this.r*t.r,this.b*t.b,this.a*t.r+this.r*t.a)}
+ div(t){
+  if(!t.r)return new Q(this.a*t.b,this.b*t.a,this.r*t.b);
+  return this.mul(new Q(t.a*t.b,t.a*t.a-5n*t.r*t.r,-t.r*t.b));
+ }
+ pow(k){
+  if(!this.r)return new Q(this.a**BigInt(k),this.b**BigInt(k));
+  let v=new Q(1n);for(let j=0;j<k;j++)v=v.mul(this);return v;
+ }
+ zero(){return this.a===0n&&this.r===0n}
+ eq(t){return this.a===t.a&&this.b===t.b&&this.r===t.r}
+ toString(){return this.r!==0n?"("+this.a+(this.r<0n?"":"+")+this.r+"√5)/"+this.b:this.b===1n?""+this.a:this.a+"/"+this.b;}
 }
 const q=(a,b=1)=>new Q(a,b), z=q(0), o=q(1), h=q(1,2);
 const sum=ls=>ls.reduce((s,v)=>s.add(v),z);
@@ -293,4 +300,33 @@ insist(A12.slice(6,9).every(r=>r.slice(6).every(v=>v.zero()))
     && A12.slice(9).every(r=>r.slice(9).every(v=>v.zero())),"counterexample wider square-zero suffix");
 text("No two physical rows: E3/model joint rank 6, incompatible honest Beta targets 1/2400 and -1/960; actual 12-stage two-layer continuation passes all 37 and bush-seven fails by 1/384 cleared.");
 
+
+ // Enforce the adjoint in the final row, rather than requiring every
+ // output-supported row to be truthful through size six.
+ function endpointReplay(nodes,weights,clearedBush){
+  const end=A.length+nodes.length-2, n=end+1;
+  const zeros=k=>Array(k).fill(z);
+  const B=[weights[0],...zeros(A.length-1),...weights.slice(1)];
+  const M=A.map(r=>r.concat(zeros(n-r.length)));
+  for(const x of nodes.slice(1,-1))M.push(liftRow(A,4,x).concat(zeros(n-A.length)));
+  const clocks=M.map(sum).concat(o);
+  let last=B.map((w,i)=>w.mul(o.sub(clocks[i])));
+  for(let i=0;i<end;i++)if(!B[i].zero())last=minus(last,scaled(B[i],M[i]));
+  M.push(scaled(o.div(B[end]),last));
+  insist(M.every((r,i)=>r.length===n&&sum(r).eq(clocks[i])&&r.slice(i).every(v=>v.zero())),
+      "endpoint strictness and clock");
+  insist(M.slice(A.length,end).every(r=>r.slice(A.length).every(v=>v.zero())),
+      "only endpoint feeds from suffix");
+  insist(rowm(B,M).every((v,i)=>v.eq(B[i].mul(o.sub(clocks[i])))),"forced adjoint");
+  const V=checked(M,B,6,0);
+  for(const ts of forest.slice(1,6))for(const u of ts){
+   const row=V(u);
+   for(let i=0;i<n;i++)if(!B[i].zero())
+    insist(row[i].eq(q(u.s,u.d).mul(clocks[i].pow(u.s-1))),"truthful through size five");
+  }
+  insist(dot(B,V(t7)).mul(q(7)).sub(o).eq(clearedBush),"endpoint exact order six");
+  text({stages:n,checked:37,clearedBush7:clearedBush.toString()});
+ }
+ endpointReplay([z,new Q(5,10,-1),new Q(5,10,1),o],[q(1,12),q(5,12),q(5,12),q(1,12)],q(1,300));
+ endpointReplay([z,q(1,5),h,q(4,5),o],[q(1,16),q(125,432),q(8,27),q(125,432),q(1,16)],q(1,1000));
 }

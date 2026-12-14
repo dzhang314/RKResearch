@@ -344,29 +344,29 @@ These are all the entries strictly to the left of each new diagonal.
 
 | Stage | Row of $A$ |
 |:---|:---|
-| 8 | (187/1280, 9/64, -9/20, -819/2560, 123/2560, 219/320, 1/1280) |
-| 9 | (629/4608, 993/16, -38877/512, -46041/512, 3437/512, 33215/288, 65/384, -325/18) |
-| 10 | (437/5120, 27/64, -2889/5120, -4131/5120, 411/5120, 13361/10400, 3/1280, 1/4, -9/2600) |
+| 8 | \(739/15360,\ 9/64,\ 2211/5120,\ 2877/5120,\ -767/15360,\ -53/60,\ 1/1280\) |
+| 9 | \(-41729/2880,\ 513/8,\ 17021/320,\ 2479/64,\ -22151/2880,\ -10339/90,\ 7/40,\ -56/3\) |
+| 10 | \(1/1152,\ -1/24,\ 363/640,\ -623/1920,\ -1151/51840,\ -223/1080,\ 67/12960,\ 70/81,\ -1/108\) |
 
 Replace all the output weights by
 \[
- (151/2520, 0, -243/280, -243/280, 341/6300, 34184/34125,   73/12600, 256/315, -128/11375, 256/315).
+ (53/840,\ 0,\ -27/280,\ -171/280,\ 83/2100,\ 454/735,\
+   19/4200,\ 512/735,\ -2/245,\ 72/245).
 \]
-The new clocks are $1/4,1/2,3/4$. The construction used the seven
-prefix probes above to prescribe incoming rows, rather than solving for
-all their entries at once. Set $\mathbf y=0$ on the three new stages
-and set the new entries of $\mathbf x$ to $9/64,993/16,27/64$.
-With the displayed weights, the quadrature conditions through degree
-six and the four moments of $\mathbf x$ against powers of the
-clock of degrees zero through three hold, as does the zero moment of
-$\mathbf x^{\odot2}$. The remaining linear moments prescribe the
-incoming rows in the prefix basis.
+The new clocks are \(1/4,1/2,5/6\). The construction used the seven
+prefix probes above to prescribe incoming rows. Set \(\mathbf y=0\)
+on the three new stages and set the new entries of \(\mathbf x\)
+to \(9/64,513/8,-1/24\). The weights pay quadrature through degree
+six, four zero moments of \(\mathbf x\) against powers zero through
+three of the clock, and a zero moment of \(\mathbf x^{\odot2}\).
+The remaining linear moments prescribe the rows in the prefix basis.
 
 The shared [exact checker](check.py) verifies all 85 rooted conditions
 through order seven with `python -B check.py --extend-seven`.
-For the order-eight tree with three leaf children and one four-vertex
-bushy child it gives the cleared defect $-1/1575$. The denominators
-use only $2,3,5,7,13$, so the construction has exact order seven
-over every nonzero commutative unital ring with $7!$ and $13$
-invertible. In that domain ten is therefore the exact minimum for
-this literal prefix. The witness is not a Lean certificate.
+For the order-eight bushy tree it gives the cleared defect \(-1/2268\).
+All coefficients and this defect lie in \(\mathbb Z[1/7!]\), and
+the defect is a unit there. Thus the method has exact order seven
+over **every nonzero commutative unital ring with \(7!\) invertible**.
+Ten is the minimum within this fixed prefix; without \(7!\) invertible
+the tall order-seven equation excludes any tableau. The witness is not
+a Lean certificate.

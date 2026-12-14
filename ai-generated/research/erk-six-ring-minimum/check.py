@@ -68,27 +68,23 @@ assert factorial(tall) * read(tall) - 1 == F(-10, 3)
 print("order seven tall-tree defect: -10/3")
 
 if argv[1:] == ["--extend-seven"]:
-    extension = A + tuple(tuple(map(F, row)) for row in (
-        ("187/1280", "9/64", "-9/20", "-819/2560", "123/2560", "219/320", "1/1280"),
-        ("629/4608", "993/16", "-38877/512", "-46041/512", "3437/512",
-         "33215/288", "65/384", "-325/18"),
-        ("437/5120", "27/64", "-2889/5120", "-4131/5120", "411/5120",
-         "13361/10400", "3/1280", "1/4", "-9/2600"),
+    extension = A + tuple(tuple(map(F, row.split())) for row in (
+        "739/15360 9/64 2211/5120 2877/5120 -767/15360 -53/60 1/1280",
+        "-41729/2880 513/8 17021/320 2479/64 -22151/2880 -10339/90 7/40 -56/3",
+        "1/1152 -1/24 363/640 -623/1920 -1151/51840 -223/1080 67/12960 70/81 -1/108",
     ))
-    weights = tuple(map(F, (
-        "151/2520", 0, "-243/280", "-243/280", "341/6300", "34184/34125",
-        "73/12600", "256/315", "-128/11375", "256/315",
-    )))
-    assert tuple(map(sum, extension[7:])) == (F(1, 4), F(1, 2), F(3, 4))
+    weights = tuple(map(F, ("53/840 0 -27/280 -171/280 83/2100 454/735 "
+                            "19/4200 512/735 -2/245 72/245").split()))
+    assert tuple(map(sum, extension[7:])) == (F(1, 4), F(1, 2), F(5, 6))
     assert all(len(row) == i for i, row in enumerate(extension))
     for x in (*weights, *(x for row in extension for x in row)):
-        assert ((5040 * 13)**8) % x.denominator == 0
+        assert (5040**8) % x.denominator == 0
     for n, expected in enumerate((1, 1, 2, 4, 9, 20, 48), start=1):
         ts = trees(n)
         assert len(ts) == len(set(ts)) == expected
         assert all(factorial(t) * read(t, extension, weights) == 1 for t in ts)
         print(f"extension order {n}: {len(ts)} exact conditions")
-    witness = ((), (), (), ((), (), ()))
+    witness = ((),) * 7
     assert size(witness) == 8
-    assert factorial(witness) * read(witness, extension, weights) - 1 == F(-1, 1575)
-    print("extension order eight cleared defect: -1/1575")
+    assert factorial(witness) * read(witness, extension, weights) - 1 == F(-1, 2268)
+    print("extension order eight cleared defect: -1/2268")

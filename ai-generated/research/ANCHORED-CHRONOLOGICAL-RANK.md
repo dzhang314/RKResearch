@@ -18,16 +18,19 @@ if strictly lower triangular. For \(k\ge1\), the following widths
 force \(g\ge k\):
 \[
  N\ge\begin{cases}
- (5k^2-k+2)/2 & \epsilon=0,\\
- (5k^2-3k)/2 & \epsilon=1,\ k\ge2,\\
- 2 & \epsilon=1,\ k=1 .
+ 2k^2+k & \epsilon=0,\\
+ 2k^2-k+1 & \epsilon=1 .
  \end{cases}
 \]
 No restriction on the diagonal of a weak \(B\) or on the characteristic
 is needed. Only \(N Bh_{N-1}-Xh_{N-1}\in W\) is used at the last index.
 This argument uses one increasing family of row spaces for strict and
-weak triangularity and works over the base field. The general local
-thresholds and their compression wrapper are [checked in Lean](anchored-chronological-rank/REPLAY.md#anchor-and-the-common-residual-space).
+weak triangularity and works over the base field. The
+[Lean verification](anchored-chronological-rank/REPLAY.md#anchor-and-the-common-residual-space)
+covers the previous local thresholds and their compression wrapper,
+which give the earlier leading coefficient \(2/(3\sqrt5)\) in the
+written application. The sharper thresholds above and their two-sided
+stage-count application are written proofs, not Lean certificates.
 
 **Work with rows only.** Write \(P_a\) for rows supported on the
 first \(a\) coordinates, numbered from zero. Let \(T h_0=0\),
@@ -57,14 +60,21 @@ the last residual combination tested by \(\mu\).
 Let \(f_a\) be the dimension of \(L_a\) modulo \(E\), that is, the
 dimension of its image in the row space modulo \(E\). Likewise let
 \(\eta_a\) be the dimension of \(P_{a-\epsilon}\) modulo \(C\).
-Both are nondecreasing. We have
+Both are nondecreasing. We count a third dimension
+\[
+ \kappa_a\coloneqq\dim(L_a\cap C)=\dim(P_a\cap R).
+\]
+Indeed right multiplication by \(B\) sends \(P_a\cap R\) into
+\(L_a\cap C\) by triangularity and (A), and right multiplication by
+\(T\) is its inverse there: for \(\lambda=\mu B\in L_a\cap C\)
+with \(\mu\in R\), one has \(\mu=\lambda T\in P_a\).
+Thus \(\kappa_a\) increases by at most one per cut. We have
 \[
  \dim(L_a\cap C)\ge a-g-1,\qquad \eta_a\le r,\qquad
  f_a\le g+\eta_a\le 2k-1-\epsilon=:M.                           \tag{B}
 \]
-Indeed \((R\cap P_a)B\subseteq L_a\cap C\) by triangularity and (A),
-and this multiplication by \(B\) is injective by (A). This gives
-the first two bounds. The last follows from \(\dim C-\dim E\le g\).
+The first two bounds follow from the codimension of \(R\), at most
+\(g+1\). The last follows from \(\dim C-\dim E\le g\).
 For a nonempty \(P_{a-\epsilon}\), also \(\eta_a\ge1\): the first
 coordinate row annihilates \(W\), but cannot belong to \(E\)
 by the second identity in (A) at its first coordinate.
@@ -105,78 +115,73 @@ on \(S\) is precisely \(L_a\). From (C) and
 \[
                         d_c-2s+d_a\le\epsilon.
 \]
-On the other hand the image of \(L_c\) modulo \(P_{a-\epsilon}\)
-contains that of \(L_c\cap C\). By (B),
-\[
- d_c-s\ge (c-g-1)-(a-\epsilon-\eta_a)\ge c-a-r+\eta_a.
-\]
-
-Finally \(S\subseteq L_a+E\), and both \(S\) and \(L_a\) are supported
+Also \(S\subseteq L_a+E\), and both \(S\) and \(L_a\) are supported
 on \(P_{a-\epsilon}\). Thus \(S\subseteq L_a+(P_{a-\epsilon}\cap C)\), giving
 \[
  s-d_a\le\dim(P_{a-\epsilon}\cap C)-\dim(L_a\cap C)
       \le r-\eta_a .
 \]
 
-There is a second bound on \(s-d_a\) at every positive level. The
-first coordinate row belongs to \(P_a\cap W^\perp\) but not to \(E\).
-Consequently
+There is a second bound on \(s-d_a\). Now take \(a\) to be the **first**
+cut of a positive level \(f_a=i\), so \(a>\epsilon\). Write
+\(b=a-\epsilon\). The first coordinate row belongs to
+\(P_b\cap W^\perp\) but not to \(E\). Consequently
 \[
- \dim(S\cap E)+1\le\dim(P_a\cap W^\perp)
-       \le\dim(P_a\cap R)+1\le\dim(L_a\cap C)+1.
+ \dim(S\cap E)+1\le\dim(P_b\cap W^\perp)
+       \le\dim(P_b\cap R)+1=\kappa_b+1 .
 \]
-The middle inequality costs only the one test against \(h_0\);
-the last uses the injection by \(B\) from (B). This is where using
-the same \(W\) for both residuals matters. Since
-\(L_a\subseteq S\subseteq L_a+E\), their images modulo \(E\)
-coincide. Hence
+The middle inequality costs only the one test against \(h_0\).
+This is where using the same \(W\) for both residuals matters.
+Since \(L_a\subseteq S\subseteq L_a+E\), their images modulo \(E\)
+coincide, and \(L_b\subseteq L_a\). Hence
 \[
  s-d_a=\dim(S\cap E)-\dim(L_a\cap E)
-      \le\dim(L_a\cap C)-\dim(L_a\cap E)\le f_a .
+      \le\kappa_b-\dim(L_b\cap E)\le f_b\le i-\epsilon .
 \]
-Together these estimates give
+The last inequality uses the preceding cut in the strict case;
+in the weak case it is equality. Put
+\(u_i=\min(i-\epsilon,r-1,M-i)\). By (B),
+\(\eta_a\ge\max(1,i-k+1)\), hence \(s-d_a\le u_i\).
+Since \(E\subseteq C\), the images of \(L_a\) and \(L_c\) modulo
+\(C\) coincide as well. Thus \(d_a-\kappa_a=d_c-\kappa_c\) and
 \[
- c-a\le d_c-s+r-\eta_a\le s-d_a+\epsilon+r-\eta_a
-      \le r-\eta_a+\epsilon+\min(r-\eta_a,f_a).                \tag{D}
+ \kappa_c-\kappa_a=d_c-d_a=(d_c-s)+(s-d_a)
+      \le 2u_i+\epsilon.                                      \tag{D}
 \]
 
 **Sum the ranks.** At level zero, \(L_c\subseteq E\) makes \(L_c\)
 invariant under \(X\) by (A). Its projection to any single clock is
-zero by (A) restricted to that clock, so \(L_c=0\) and (B) gives
-\(c\le k\). This level occurs since \(L_\epsilon=0\).
+zero by (A) restricted to that clock, so \(L_c=0\) and \(\kappa_c=0\).
+This level occurs since \(L_\epsilon=0\).
 
-At every positive level \(f_a=i\), (B) gives
-\(\eta_a\ge t_i:=\max(1,i-k+1)\). Apply (D) to the first and last cuts
-of each positive level. Each strict increase costs one coordinate;
+Apply (D) to the first and last cuts of each positive level.
+Each strict increase of \(f\) costs at most one in \(\kappa\);
 there are at most \(M\) such increases. Including skipped levels at
 their nonnegative upper costs gives
 \[
- N\le k+M+\sum_{i=1}^{M}
-     \bigl(r-t_i+\epsilon+\min(r-t_i,i)\bigr)
- =3k^2-(2+2\epsilon)k+1+\epsilon
-   -\binom{\max(r-1,0)}{2}.
+ N-k\le\dim R=\kappa_N\le M+\sum_{i=1}^{M}(2u_i+\epsilon)
+       =(1+\epsilon)M+2r(r-1).
 \]
-Indeed \(\sum_i t_i=k-1+r(r+1)/2\); compared to charging
-\(r-t_i\) twice, the saving is \(r-1-i\) for \(1\le i\le r-2\)
-and zero otherwise. This gives the three thresholds above, including
-\(k=1,\epsilon=1\) where the sum is empty and \(N\le1\).
+Indeed for \(1\le h\le r-1\) the indices with \(u_i\ge h\)
+range from \(h+\epsilon\) through \(M-h\), a total of
+\(2r-2h\). Thus \(\sum_i u_i=r(r-1)\), also when \(r\le1\)
+and the sum is zero. Substituting \(r=k-\epsilon\) and
+\(M=2k-1-\epsilon\) proves both thresholds.
 
-The [preceding row-flag bound](https://github.com/dzhang314/RKResearch/blob/4032ce149c9374a0b35bc522ad273f4d8848a8d7/ai-generated/research/ANCHORED-CHRONOLOGICAL-RANK.md)
-did not use this second estimate. The
-[two-version audit](anchored-chronological-rank/REPLAY.md) checks
-the local rank bound, not its two-ended RK stage-count application.
+The [preceding row-flag bound](https://github.com/dzhang314/RKResearch/blob/e9cdda4c0f1e87fe60291b05011fd9635bf82d78/ai-generated/research/ANCHORED-CHRONOLOGICAL-RANK.md)
+counted the cut lengths rather than the growth of \(\kappa\).
 
 [Application to Runge–Kutta stage bounds](DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends).
 
 ### How much can repeated clocks cost?
 
-The minimum term in (D) can be dropped if each interval of constant
+One of the two copies of \(u_i\) in (D) can be dropped if each interval of constant
 rank uses distinct clocks. More generally, only **disjoint pairs of
 equal clocks** can contribute to its second charge. Write \(m_t\)
 for the multiplicity of clock \(t\) among the \(N\) retained rows
 *excluding row zero*. Under the same hypotheses, if \(g<k\), then
 \[
- N\le \frac{3k^2+k}{2}-\epsilon+\sum_t\lfloor m_t/2\rfloor.    \tag{E}
+ N\le k^2+2k-1-\epsilon+\sum_t\lfloor m_t/2\rfloor.    \tag{E}
 \]
 As before this is a written argument, with no assertion of Lean verification.
 
@@ -210,13 +215,12 @@ does not assume that \(B_I\) itself preserves clock fibers.
 
 Consequently \(d_c-s\le\epsilon+\sum_t\lfloor\dim F_t/2\rfloor\):
 restricting to \(I\) loses at most the skipped coordinate beyond \(S\).
-Use this in the first inequality of (D).
+In (D) use this for \(d_c-s\), retaining \(s-d_a\le u_i\).
 The intervals of positive levels are disjoint, and none contains
 row zero, so the pair counts sum to at most \(\sum_t\lfloor m_t/2\rfloor\).
 The remaining budget is
 \[
- k+M+\sum_{i=1}^M(r-t_i+\epsilon)
- =\frac{3k^2+k}{2}-\epsilon .
+ k+(1+\epsilon)M+\sum_{i=1}^M u_i=k+(1+\epsilon)M+r(r-1)=k^2+2k-1-\epsilon.
 \]
 This proves (E).
 
@@ -234,7 +238,7 @@ size at most \(1+g\le k\) under the contradiction hypothesis.
 Thus the first eligible grade for each \(k\) may be lowered to the
 minimum of the earlier threshold and
 \[
- \frac{3k^2+k}{2}+1-\epsilon+
+ k^2+2k-\epsilon+
  \sum_t\min\{\lfloor n_t/2\rfloor,\lfloor k/2\rfloor\}.      \tag{F}
 \]
 The first thresholds at \(k=1\) are unchanged, as is \(d_2=6\) for ERK.
@@ -243,14 +247,14 @@ If the number of stages beyond first occurrences is \(o(p)\),
 or just the number of *distinct values occurring more than once* is
 \(o(\sqrt p)\), the summand total in (F) is \(o(p)\) uniformly for
 \(k=O(\sqrt p)\). Summing the layers through
-\(k\le\lfloor\sqrt{p/3}\rfloor\), with negative summands replaced by
+\(k\le\lfloor\sqrt{p/2}\rfloor\), with negative summands replaced by
 zero, gives
 \[
- \liminf_{p\to\infty}s/p^{3/2}\ge 2/(3\sqrt3).
+ \liminf_{p\to\infty}s/p^{3/2}\ge \sqrt2/3.
 \]
 Indeed the positive-part sum differs from
-\(\sum_{k\le\sqrt{p/3}}(p-3k^2)\) by at most \(o(p^{3/2})\).
+\(\sum_{k\le\sqrt{p/2}}(p-2k^2)\) by at most \(o(p^{3/2})\).
 For example, at order 256 with distinct physical clocks the resulting
-lower bounds are 1,524 DIRK and 1,544 ERK stages from the linear tests,
-or 1,545 ERK stages with full rooted order. These figures and the leading
+lower bounds are 1,709 DIRK and 1,731 ERK stages from the linear tests,
+or 1,732 ERK stages with full rooted order. These figures and the leading
 coefficient above are conditional; the unconditional bounds are unchanged.

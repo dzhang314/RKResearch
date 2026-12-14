@@ -8,8 +8,8 @@ surplus for full rooted order.
 
 ## Count the same residual layers from both ends
 
-At order 256, linear word conditions alone force **1242 DIRK stages**
-and **1312 ERK stages**. Ordinary rooted order raises the explicit bound to **1313**. The
+At order 256, linear word conditions alone force **1312 DIRK stages**
+and **1427 ERK stages**. Ordinary rooted order raises the explicit bound to **1428**. The
 change is to stop near the middle and use the same matrix estimate on
 both sides. There is no need to turn the backward rows into a tableau
 or divide by individual weights.
@@ -19,8 +19,8 @@ the following sequence of first eligible grades:
 \[
 \begin{array}{c|ccc}
  &d_1&d_2&d_k\ (k\ge3)\\ \hline
- \mathrm{DIRK}&3&10&(5k^2-k+2)/2\\
- \mathrm{ERK}&2&6&(5k^2-3k)/2 .
+ \mathrm{DIRK}&3&10&2k^2+k\\
+ \mathrm{ERK}&2&6&2k^2-k+1 .
 \end{array}
 \]
 Over **any nonzero commutative unital ring**, the denominator-cleared
@@ -119,8 +119,8 @@ are the usual residual calculations, carried one coefficient further.
 Every vector of \(W\) has first entry zero, and
 \(\dim W\le\dim V-\dim U\).
 The [sharper triangular rank lemma](ANCHORED-CHRONOLOGICAL-RANK.md)
-applies with width \(d\), giving \((5k^2-k+2)/2\) for DIRK
-and \((5k^2-3k)/2\) for ERK at \(k\ge2\), with \(d_1=2\) for ERK.
+applies with width \(d\), giving \(2k^2+k\) for DIRK
+and \(2k^2-k+1\) for ERK.
 The only exception retained in the table is ERK at \(k=2\):
 the [seven-row obstruction](../lean/RKCert/ReviewedNative/Chronological/JetReduction.lean)
 gives \(d_2=6\) rather than seven, using the first \(d+1\)
@@ -212,51 +212,62 @@ condition for ERK and quadrature for DIRK.
 | 20 | 27 | 37 | 38 |
 | 28 | 47 | 57 | 58 |
 | 30 | 52 | 62 | 63 |
-| 70 | 179 | 200 | 201 |
-| 256 | 1242 | 1312 | 1313 |
+| 70 | 181 | 214 | 215 |
+| 256 | 1312 | 1427 | 1428 |
 
-At \(p=256\), the DIRK layers total 1113 and the ERK layers
-total 1183. The central count is 129 in both cases.
+At \(p=256\), the DIRK layers total 1183 and the ERK layers
+total 1298. The central count is 129 in both cases.
 
-### The all-order coefficient
+### Asymptotic and all-order coefficients
 
-At every positive order the displayed word bound \(L(p)\) satisfies
+The displayed word bounds in both classes have leading coefficient
+\(1/3\), but opposite linear corrections:
 \[
- L(p)>\frac{2}{3\sqrt5}p^{3/2}.
+ L_{\mathrm{DIRK}}(p)=p^{3/2}/3-p/4+O(\sqrt p),\qquad
+ L_{\mathrm{ERK}}(p)=p^{3/2}/3+p/4+O(\sqrt p).
 \]
-It suffices to check DIRK, whose thresholds are at least as large.
-For \(p\ge45\) write \(t=\sqrt{p/5}=m+\delta\) with
-\(m=\lfloor t\rfloor\ge3\) and \(0\le\delta<1\). The first \(m\)
-layers contribute, so
+The ERK count strictly exceeds \(p^{3/2}/3\) at every positive
+order. For DIRK, \(1/3\) is only asymptotic. The sharp shared
+coefficient for this count at all positive orders is \(23/18^{3/2}\).
+
+For \(p\ge4\) write \(t=\sqrt p/2=m+\delta\), with
+\(m=\lfloor t\rfloor\) and \(0\le\delta<1\). Use the comparison sum
 \[
- L(p)\ge p/2+1+\sum_{i=1}^m(p-5i^2+i-1)
-       =(m+1/2)p+1-m-m(m+1)(5m+1)/3 .
+ H=p/2+1+\sum_{i=1}^m(p+1-4i^2)
+   =(m+1/2)p+1-4m^3/3-2m^2+m/3.
 \]
-Subtracting \(10t^3/3=2p^{3/2}/(3\sqrt5)\) gives
+Then
 \[
- \frac{m^2}{2}-\frac{4m}{3}+1+5m\delta(1-\delta)
-         +\frac52\delta^2-\frac{10}3\delta^3
- \ \ge\ \frac{m^2}{2}-\frac{4m}{3}+\frac16>0.
+ H-p^{3/2}/3=1+m/3+4m\delta(1-\delta)
+        +\delta^2(2-8\delta/3)\ge (1+m)/3 .
 \]
-For orders 4 through 44 the even-order count is affine on each of
-\([4,4],[6,18],[20,42],[44,44]\). At the six endpoints
-\(4,6,18,20,42,44\), the values of \(45L(p)^2-4p^3\) are
-\(149,261,477,805,6228,7744\), respectively. Convexity of
-\(p^{3/2}\) covers the even orders between them. Each intervening
-odd value of \(L\) is at least the average of the adjacent even
-values: the ceiling pays for at most one new layer at the next even
+Retaining even a negative last term gives
+\[
+ L_{\mathrm{DIRK}}(p)\ge H-m(m+1),\qquad
+ L_{\mathrm{ERK}}(p)\ge H+m(m-1).
+\]
+Indeed the DIRK thresholds subtract \(2i\) per layer from the
+comparison sum, and ERK adds at least \(2i-2\). These estimates
+are exact up to \(O(m)\): only \(O(1)\) layers near \(m\) might
+need inserting or removing, each worth \(O(m)\), and the ceiling
+and ERK grade-six exception change the sum by at most three.
+This proves the expansions and the strict ERK inequality.
+
+For DIRK the same bounds give \(L(p)\ge p^{3/2}/3-p/4-\sqrt p/3\).
+For \(p\ge100\) the ratio \(L(p)/p^{3/2}\) is at least
+\(1/3-1/40-1/300=61/200>23/18^{3/2}\). Up to 100 the DIRK
+count on even orders is affine between successive jumps in the
+active layer count. Its endpoint pairs \((p,L(p))\) are
+\[
+ (4,3),(6,5),(18,23),(20,27),(40,77),(42,83),
+ (70,181),(72,189),(100,315).
+\]
+Each satisfies \(18^3L(p)^2\ge23^2p^3\), with equality at 18.
+Convexity of \(p^{3/2}\) covers the intervening even orders.
+Each intervening odd count is at least the average of its even neighbors:
+the ceiling pays for at most one new layer at the next even
 order. Orders one through three follow from the table.
-
-For DIRK the first \(m\) layers therefore give a correction
-\(m^2/2+O(m)\) to the leading term. For ERK they add a further
-\(m^2+O(m)\) relative to DIRK. Since \(2d_i=5i^2+O(i)\), only
-\(O(1)\) further layers are possible, each worth \(O(m)\). Hence
-\[
- L(p)=\frac{2}{3\sqrt5}p^{3/2}
- +\begin{cases}p/10&\text{DIRK},\\ 3p/10&\text{ERK}\end{cases}
- +O(\sqrt p).
-\]
-The leading coefficient is optimal for this count, not necessarily
+The coefficient is sharp for this calculation, not necessarily
 for the actual minimum number of stages.
 
 ## Earlier one-sided bound, verified in Lean

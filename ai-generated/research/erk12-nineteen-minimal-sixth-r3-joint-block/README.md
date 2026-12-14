@@ -2047,3 +2047,213 @@ On the \(m\) strictly later primal positions the raw axes together with the sepa
 independent actual prefix reads. The sum of clock-local effective ranks is at least this global quotient rank, since \(U\) is the direct sum of its clock-local parts.
 
 Finally \(T=S\mathbf e_s\) belongs to \(E_6\) because \(WS\mathbf e_s=0\). It vanishes on the prefix, is supported at the primal unit and has nonzero ordinary weight \(v_s\). Its scalar model vanishes at zero; the five vanishing \(\mathbf b^\top(I-C)P_4(C)T\) moments therefore make the model a nonzero multiple of \(XD_5\), where \(D_5\) is the degree-five orthogonal polynomial for \(X(1-X)\,dX\). This is exactly the forbidden marker. Neither an equality between \(W\) and the genuine fifth backward room nor a claim of ordinary order on \(A_*\) entered the proof.
+
+## A two-plane in the third annihilator must advance out of it
+
+**Claim.** In a real strict nineteen-stage order-twelve tableau with
+\((f_5,f_6)=(5,6)\), suppose
+\(H_3=\operatorname{Ann}(E_8)\) has dimension three and contains an
+invariant two-plane \(K\) for the clock. Then \(KA\not\subseteq H_3\).
+In particular \(H_2=\operatorname{Ann}(E_9)\) has dimension at most
+one in this branch. No assumption on alignment, physical weight signs,
+or the genuine backward ranks is needed. This is a written restriction,
+not a Lean certificate or an unrestricted width-nineteen exclusion.
+
+We use the same two possibilities for a small reverse room. If its
+genuine advances fill the whole sixth-grade annihilator, one
+stationary unit marker pays for the forward veto. If they do not fill
+it, the first two weighted primitives fit in one line; this forces a
+two-clock limit incompatible with quadrature.
+
+### One line shared by the first two weighted primitive errors
+
+Let \(T\) be strictly lower triangular in a chosen chronology,
+\(Y\) the diagonal clock, and \(\boldsymbol\beta,\mathbf z\) two
+columns. A scored coordinate means \(\beta_i\ne0\); require the
+score to vanish at clock zero. Suppose
+\[
+  T(\boldsymbol\beta Y^j)
+    =\boldsymbol\beta Y^{j+1}/(j+2)-\mathbf z p_j(Y),
+  \qquad p_0,p_1\in P_0,\quad p_2\in P_1,\quad p_3\in P_2,
+  \qquad T\mathbf z\in\mathbf zP_1 .
+\]
+As usual a scalar polynomial multiplies the column componentwise.
+Under these hypotheses there are at most two distinct scored clocks.
+
+Suppose there are three. Divide \(Y,T\) by the first scored clock.
+At that nonzero clock the first strict zero advance requires a nonzero
+head, so normalize \(\mathbf z\) to match \(\boldsymbol\beta\) there.
+The first two equations then give \(p_0=1/2,p_1=1/3\).
+Every preceding unscored row has \(z_i=0\), so
+\(T\mathbf z=\kappa (Y-1)\mathbf z\). Let \(u\ne0,1\) be the
+second distinct scored clock. Through its first score all strict
+scored donors are at \(1\), so \(T(Y\boldsymbol\beta)=T\boldsymbol\beta\)
+there. At each such row of clock \(x\) this gives
+\(z_i=x(3-2x)\beta_i\), including the unscored rows. In particular
+\(T\mathbf z=T\boldsymbol\beta\) through that first score at \(u\).
+Its equation and the two first-score equations for \(p_2\) give
+\[
+       \kappa(3-2u)=1,\qquad
+       p_2(X)=\bigl(1+\kappa(u-1)(X-1)\bigr)/4 .
+\]
+For the first equality, the two sides at \(u\) are
+\(\kappa(u-1)u(3-2u)\beta_i\) and \(u(u-1)\beta_i\);
+no division by the second head read is made.
+
+Before the third distinct score, we aim to keep \(z_i/\beta_i\)
+equal to \(1\) at scored clock \(1\) and to \(u(3-2u)\) at scored
+clock \(u\), and \(z_i=0\) at all unscored rows. At the first
+possible failure, or the third distinct score if earlier, let
+\(q_1,q_u\) be the two contributions of these clock blocks to
+\((T\boldsymbol\beta)_i\). The first two equations give their sum
+and first clock moment. Substitute them in
+\((T\mathbf z)_i=q_1+u(3-2u)q_u\) and
+\((T(\boldsymbol\beta Y^2))_i=q_1+u^2 q_u\).
+The resulting two equations at clock \(x\) are
+\[
+ \begin{aligned}
+ \left(\kappa(x-1)+(1+u)/3\right) z_i
+    &= x\bigl(3u-(2u-1)x\bigr)\beta_i/3,\\
+ \left((2u-1)/12+\kappa(u-1)(x-1)/4\right) z_i
+    &= \bigl(x^3/4-(1+u)x^2/3+ux/2\bigr)\beta_i .
+ \end{aligned}
+\]
+Subtract \((u-1)/4\) times the first coefficient on the left
+from the second; the difference is \(u(2-u)/12\). Thus no
+unscored row or repetition can fail unless \(u=2\); in that
+case the two left coefficients can vanish together only at
+\(x=2\). Eliminating \(z_i\) gives
+\[
+                   \frac{\kappa}{4}x(x-1)(x-u)^2\beta_i=0 .
+\]
+The factorization may also be seen by substituting
+\(\kappa(3-2u)=1\) and collecting powers of \(x\).
+It forbids a third distinct scored clock.
+
+When \(u=2\), the remaining possible failure at clock \(2\) is
+also impossible. The input
+\(\boldsymbol\beta Y(Y-1)(Y-2)\) vanishes on all strict predecessors
+of every row up to the third scored clock. The corresponding
+combination of the four primitive equations has scalar coefficient
+\(x^4/5-3x^3/4+2x^2/3\) on \(\beta_i\), which equals \(-2/15\)
+at \(2\). At the first score there \(z_i=-2\beta_i\), so the
+coefficient on \(\mathbf z\) in its discrepancy is \(1/15\).
+Consequently every later row at \(2\) in the prefix also satisfies
+\(z_i=-2\beta_i\), including unscored rows. This completes the
+two-clock argument.
+
+### Pay the identities on the actual numerical comparison
+
+Suppose \(KA\subseteq H_3\). With \(H_4=\operatorname{Ann}(E_7)\),
+\(W=\operatorname{Ann}(E_6)\), and the genuine original
+\(\ell_j=\mathbf b^\top Y^{j-1}A-\mathbf b^\top Y^j/j\), put
+\[
+ N_3\coloneqq H_3,\qquad
+ N_{j+1}\coloneqq N_j+N_jA+N_jY+\mathbb R\ell_{j+1}
+ \quad(j=3,4).
+\]
+The genuine grade inclusions give \(N_4\subseteq H_4\), \(N_5\subseteq W\).
+Take \(s\in H_3\setminus K\). The
+[numerical three-plane obstruction](#the-third-numerical-annihilator-cannot-be-an-invariant-three-plane)
+gives that \(H_3\) is not invariant; hence \(K+sP_1\) has dimension
+four in \(N_4\). If \(sY^2\in K+sP_1\), this would be an invariant
+four-plane in \(H_4\), already excluded. Thus \(K+sP_2\) has
+dimension five in \(N_5\).
+
+Use the same earliest reconstruction \(S,\pi\) on \(K^\perp\),
+\(A_*=\pi AS\) strict, \(T=A_*^\top\) in reverse order,
+\(\mathbf v^\top=\mathbf b^\top S\), \(\mathbf z^\top=sS\).
+Insertion of \(S\pi\) changes a row by a member of \(K\), and
+its \(A\)-advance changes by a member of \(H_3\), by the hypothesis
+on \(KA\). This holds for every original row, whether or not that
+row is a genuine backward primitive. In particular
+\[
+ T(\mathbf vY^j)-\mathbf vY^{j+1}/(j+1)\in\mathbb R\mathbf z
+ \qquad (0\le j\le2),
+\]
+since the corresponding original \(\ell_{j+1}\) belongs to \(H_3\).
+
+If \(N_5=W\), these three equations give the
+[same stationary unit prefix](../erk12-nineteen-six-pure-invariant-adjoint/README.md#2-a-unit-marker-with-a-paid-late-pure-rank-reimbursement).
+Here the prefix ends at the first scored reflected zero for the
+**unweighted** \(\mathbf v\). There are at least six nonzero
+reflected scored clocks by transported quadrature. If the first
+score is already zero, strictness gives \(z_i=0\) there and at all
+earlier unscored rows (the three discrepancy coefficients cannot
+all vanish, by testing \(T(\mathbf vY)\) at the first nonzero
+clock). Otherwise the first score at \(t\ne0\) normalizes the
+three coefficients to \(t^{j+1}/(j+1)\). Before the first different
+scored clock \(x\), the three strict equations reduce to a single
+donor at \(t\), giving head-to-score ratio \(x(2t-x)/t^2\) and
+\(x(x-t)^2=0\). Thus the first different score is zero with zero
+head, repeats at \(t\) keep the ratio, and subtracting \(t\) times
+the first primitive equation from the second gives zero head on
+all preceding unscored rows. In both cases \(T\mathbf v=0\) through
+the marker, by the first equation.
+
+Let \(\mathbf v_t\) equal the scored \(t\)-block on that prefix
+and vanish elsewhere (zero if the block is absent). Every row of
+\(H_3S\) restricts to a multiple of \(\mathbf v_t\).
+Right clock marks preserve this restriction and strict advances
+kill it, except for the insertion correction in \(H_3S\).
+For \(\ell_4,\ell_5\), the compressed primitive advance is zero
+on this prefix because all strict scored donors are at \(t\)
+and \(T\mathbf v=0\); its scalar term only sees the \(t\)-block.
+The same insertion correction applies. Thus the whole \(N_5 S\)
+restricts to the stated line, including repetitions and vacant
+scores. The marker and the separate ordinary-neutral late
+directions therefore kill \(WS\). If there are \(m\) strictly
+preceding representatives and \(k\in\{0,1\}\) nonzero scored
+labels before the marker, the suffix rank is exactly \(k\).
+The [exact prefix calculation](#exact-prefix-rank-and-the-unit-marker)
+now gives \(6+r\) actual earlier effective reveals for the lifted
+unit marker in \(E_6\), the forbidden forward condition.
+
+It follows that \(N_5=K+sP_2\). Also \(N_4=K+sP_1\): otherwise
+\(N_4=N_5\) and \(N_4Y\subset N_5\) would give an invariant
+subspace of dimension five in \(H_4\). Take
+\(\boldsymbol\beta=\mathbf vY\). Its \(j\)-th weighted primitive
+in the comparison is precisely the ordinary primitive of \(Y^{j+1}\):
+\[
+ T(\boldsymbol\beta Y^j)
+        -\boldsymbol\beta Y^{j+1}/(j+2)
+       =\bigl((\ell_{j+2}+\xi_j A)S\bigr)^\top,
+ \qquad
+ \xi_j=\mathbf b^\top Y^{j+1}(S\pi-I)\in K .
+\]
+This formula is a literal identity on the retained coordinates. Its four original primitive rows
+\(\ell_2,\ell_3,\ell_4,\ell_5\) are paid in \(H_3,H_3,N_4,N_5\);
+all corrections are paid in \(H_3\), and \(sA\in N_4\) pays
+\(T\mathbf z\in\mathbf zP_1\). The preceding two-clock lemma
+therefore applies. But \(\boldsymbol\beta\) has exactly the
+nonzero reflected clock labels of \(\mathbf v\), at least six,
+and vanishes at every zero clock. No row is removed to invoke
+the lemma, and no repeated clock is counted twice. This is a
+contradiction.
+
+Finally, \(H_2Y\subset H_3\) gives \(H_2\subset K\): a member
+of \(H_2\setminus K\) would span \(H_3/K\), making \(H_3\)
+invariant. If \(\dim H_2=2\), then \(K=H_2\), with \(KA\subset H_3\)
+by grade, a case just excluded. In an aligned method \(\ell_2\ne0\):
+otherwise the nonzero ordinary shifted row \(\mathbf b^\top Y\)
+would have advance \(\mathbf b^\top Y^2/2\), impossible at its
+first nonzero reverse score. Hence the surviving aligned branch
+here has \(H_2=\mathbb R\ell_2\), and in particular
+\(\operatorname{diag}(\mathbf b)(A\mathbf c-\mathbf c^{\odot2}/2)\)
+is a multiple of \(\ell_2^\top\) by its true grade-two pairing.
+
+The same proof gives a conditional bound without requiring
+\(\dim H_3=3\). Let \(K\) be any invariant two-plane in \(H_3\)
+with \(KA\subseteq H_3\), and set
+\[
+ \Gamma\coloneqq K+KA+\operatorname{span}\{\ell_1,\ell_2,\ell_3\}.
+\]
+Then \(\dim(\Gamma/K)\ge2\). If the quotient were zero, the
+comparison would satisfy \(T(\mathbf vY)=\mathbf vY^2/2\),
+impossible at the first nonzero reflected score. If the
+quotient were one-dimensional, take \(N_3=\Gamma\subseteq H_3\).
+The earlier invariant-three-plane obstruction still shows
+that \(N_3\) is noninvariant. The exact same expansions work
+with \(N_3\) in place of \(H_3\): all first three primitive
+rows and every insertion correction belong to \(N_3\).
+No assertion is made here when \(KA\not\subseteq H_3\).

@@ -186,6 +186,13 @@ not order conditions through any fixed grade.
 
 ### Counting forward and backward in the same tableau
 
+The [complementary kernel argument](research/DIRK-COMPLEMENTARY-ZERO-COUNT.md)
+pairs forward and backward increments at complementary grades. A support cut
+makes both rank losses draw from a single budget of zero diagonal sites.
+The same Hilbert pairing rules out disjoint models and, in even order,
+models touching at one stage. This is a conditional field bound with a
+residue-field transfer, not a change to the unrestricted DIRK bound.
+
 The [balanced rank argument](research/DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends) applies the same compression to the forward weight vectors and the backward linear functionals. The polynomial pairing is the integral of the forward model against the reflected backward model. It makes each backward defect annihilate the forward span at the middle cut, so the two ranks add without counting any auxiliary coordinate.
 
 The [sharper triangular lemma](research/ANCHORED-CHRONOLOGICAL-RANK.md) uses the first dependent coefficient after compression, not an extra independent column. Its primitive and clock errors still land in the same defect space. This simultaneous constraint saves rank at successive cuts, improving the leading lower coefficient for both ERK and DIRK. These proofs are written; the Lean certificates for the older rank estimates are unchanged.

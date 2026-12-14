@@ -24,6 +24,15 @@ If evaluation at \(i\) on the relevant defect space is determined by evaluation 
 
 Only the prefix implication is shared. The constructions of \(\mathbf v\) and the evaluations that determine the target entry remain specific to each proof.
 
+The same chronology also limits pairings between the two kernels of
+a triangular matrix. If lower triangular operators have zero diagonal
+wherever the matrix does, nonzero right and left kernel subspaces that
+are separated by the resulting family of pairings have total dimension
+at most the nullity of that matrix. The proof selects one cut, then
+uses a right vector supported from the cut and a left vector supported
+through it. The [DIRK14 application](research/DIRK-LINEAR-WORD-BOUND.md#triangular-support-bounds-paid-pairings-in-the-terminal-one-c2-chart)
+pays the nonzero pairings separately, by positivity of a scalar moment.
+
 ## 2. How many clock directions linear tests distinguish
 
 Let \(P_d\) be the polynomials of degree at most \(d\) over a field, let \(a\ne0\), and choose one endpoint of \([0,a]\). Evaluation at that endpoint together with the \(r\) moments against \(1,x,\ldots,x^{r-1}\) has rank \(\min(d+1,r+1)\). Use formal integration and assume the integers through \(d+r\) are units if \(r>0\); for \(r=0\) only evaluation is used.

@@ -1106,104 +1106,69 @@ not an unrestricted width-20 exclusion.
 
 
 
-### The saturated C(2) chart is impossible
+### Triangular support bounds paid pairings in the terminal-one C(2) chart
 
-A 20-stage real tableau of full rooted order 14 cannot satisfy
-\(t<u=20\), \(\kappa=2\), and \(C(2)\) together. The
-[saturation argument](#full-rooted-order-the-saturated-two-dimensional-kernel)
-already forces \(t=19\) and full \(E_{11}\). The remaining contradiction
-is between two statements about the same kernel directions: triangularity
-separates their supports, but the order conditions give a nonzero pairing.
-
-**Triangularity separates the supports.**
-Let \(B\) be the principal block of \(L\) on stages \(2,\ldots,t\).
-The first row of \(L\) is zero and \(L\mathbf1=0\), so its first column
-is minus the sum of the other columns. Thus \(\operatorname{rank} B
-=\operatorname{rank} L=t-2\), and \(B\) has nullity one.
-For any lower triangular matrix of nullity one, its right kernel begins
-at its last zero diagonal: set that coordinate to 1, all previous
-coordinates to 0, and solve the subsequent rows using their nonzero
-diagonals. By transposing and reversing the index order, its left
-kernel ends at its first zero diagonal.
-
-Choose \(\mathbf v
-e0\) in \(\ker L\) with \(v_1=0\), and
-\(oldsymbol\ell\in\ker L^{\mathsf T}\) independent of \(\mathbf e_1\).
-Their trailing coordinates span the right and left kernels of \(B\).
-Thus the first nonzero coordinate \(i\) of \(\mathbf v\) is no earlier
-than the last nonzero coordinate \(j\) of \(oldsymbol\ell\). Moreover
-\(a_{jj}=0\), since \(L_{jj}=-a_{jj}^2\). Therefore
-\(A^{\mathsf T}oldsymbol\ell\) is supported strictly before \(j\),
-and its pairing with every diagonal multiple of \(\mathbf v\) vanishes.
-
-**The order conditions give a nonzero pairing.**
-The odd cuts of the preceding count put \(\mathbf v\in E_3^P\).
-Write \(\mathbf v=g(C)\mathbf1+\mathbf f\) with \(\deg g\le3\) and
-\(\mathbf f\in F_3^P\).
-
-Here are the two scalar ingredients, both independent of the clock count:
-
-- The preceding pure-defect identities give
-  \(F_9^P=LE_7^P\) and \(F_{10}^P=LE_8^P\). Write \(N=A^{\mathsf T}\)
-  and \(\boldsymbol\mu=N\boldsymbol\ell\) on the prefix.
-  The actual forward advance \(AF_9^P\subseteq F_{10}^P\) implies
-  \(\boldsymbol\mu\perp F_9^P\). Since \(a_{jj}=0\), the support of
-  \(\boldsymbol\mu\) is strictly before \(j\).
-- Set \(Y=I-C,\ \mathbf w=Y\mathbf b\) and
-  \(\mathbf d=NY^2\mathbf b-Y^3\mathbf b/3\), using the full tableau
-  here and restricting to the prefix. The reflected cubic gives
-  \(\mathbf d\in\operatorname{Ann}E_{10}\) at order \(10+2+2=14\).
-  The terminal mark \(\mathbf e_{20}\in E_7\) makes \(\mathbf d\) supported
-  on the prefix. Full \(E_{11}\) also gives \(NY\mathbf b=Y^2\mathbf b/2\),
-  hence \(a_{tt}=(1-c_t)/2\) and \(d_t=b_t(1-c_t)^3/6\ne0\) at
-  \(t=19\). Thus \(j<t\) and \(\mathbf d\) spans
-  \(\operatorname{Ann}E_{10}^P\). The space
-  \(\operatorname{Ann}F_{10}^P\) is exactly
-  \[
-    \mathbb R\mathbf d\ \oplus\ \{p(C)\mathbf w:\deg p\le2\}\
-      \oplus\ \mathbb R\mathbf e_1 .
-  \]
-  The weighted rows are paid at grade \(10+1+2=13\); testing \(Xp(X)\)
-  gives \(\int_0^1 x(1-x)p(x)^2\,dx\) and proves independence
-  modulo \(\mathbf d,\mathbf e_1\). The constant distinguishes the latter
-  two. These \(1+3+1\) dimensions give the entire annihilator, since
-  \(\dim F_{10}^P=\dim LE_8^P=14\).
-
-Subtract the \(\mathbf e_1\) component from \(\boldsymbol\ell\); this changes
-neither \(\ell_j\) nor \(N\boldsymbol\ell\). Now
-\(\boldsymbol\ell=\theta\mathbf d+p(C)\mathbf w\), with \(p\ne0\) because
-\(\ell_t=0\), \(d_t\ne0\), and \(\ell_j\ne0\). Its moments through degree
-ten are those of the density \((1-x)p(x)\). Therefore the moments of
-\(\boldsymbol\mu\) through degree nine are those of
+Let \(B\) be a lower triangular matrix over a field with nullity \(k\). Take \(V\subseteq\ker B\) and \(W\subseteq\ker B^{\mathsf T}\). Suppose a family of lower triangular matrices has zero diagonal at every zero diagonal of \(B\), and for every nonzero \(\mathbf v\in V,\boldsymbol\ell\in W\) at least one member \(M\) has \(\boldsymbol\ell^{\mathsf T}M\mathbf v\ne0\). Then
 \[
-  R(x)=\int_x^1(1-y)p(y)\,dy=(1-x)^2r_2(x),
-  \qquad r_2\ne0,\quad \deg r_2\le2 .
+                         \dim V+\dim W\le k.
 \]
-Indeed, replace \(Af(C)\mathbf1\) by the evaluation of its polynomial
-primitive using \(F_{10}^P\), then integrate by parts.
+Indeed let \(p,q\) be the codimensions in the right and left kernels. If \(p+q<k\), choose the first index \(s\) where the left kernel supported through \(s\) has dimension \(q+1\). Just before \(s\) that dimension is \(q\), since adding a coordinate costs at most one dimension. The two principal blocks split before \(s\) have nullities with sum at least \(k\): the rank of a block lower triangular matrix is at least the sum of its diagonal-block ranks. Thus the right kernel supported from \(s\) has dimension at least \(k-q>p\) and meets \(V\) nontrivially; the left kernel supported through \(s\) meets \(W\) nontrivially. For such a left vector its last nonzero coordinate \(j\le s\) is a zero diagonal of \(B\). Every \(M\) therefore takes the chosen right vector to one supported strictly after \(j\), a contradiction. This proves the support lemma independently of how the nonzero pairings are paid.
 
-The pure component alone cannot be a nonzero kernel direction.
-Indeed \(C(2)\) gives \(F_3^P=\operatorname{span}\{\mathbf h\}\), where
-\(\mathbf h=A\mathbf c^{\odot2}-\mathbf c^{\odot3}/3\).
-The order-four chain discrepancy is \(\mathbf h/2\), and the other
-profiles at those grades give no further defects. At the first nonzero
-clock \(c_s=v_0\) in the prefix, \(a_{ss}=v_0/2\) by \(C(2)\).
-The preceding entries of \(\mathbf h\) vanish, but \(h_s=v_0^3/6\)
-and \((L\mathbf h)_s=-v_0^5/24\ne0\).
-Thus \(g\ne0\). The first row also gives \(g(0)=0\), so write
-\(g=xg_0\) with \(\deg g_0\le2\).
+**Apply the lemma to real terminal-one \(C(2)\) DIRK14.** Use an ordinary real lower triangular width-20 tableau of full rooted order fourteen with \(C(2)\), \(u=20\), and \(t<u\), where \(u,t\) are the last supports of \(\mathbf b,(I-C)\mathbf b\), respectively. Use the [terminal-one corrections](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#1-the-terminal-one-tableau-admits-two-corrections-preserving-original-low-data): they preserve full order, the needed rooted grades, and the leading commutator block strictly before \(t\). For the resulting prefix through \(t\), let \(L=CA-AC-A^2\) and use \(E_h^P,F_h^P\) for its genuine rooted and pure spaces. Write
+\begin{equation}
+ r_h\coloneqq \dim E_h^P,\qquad
+ \nu_h\coloneqq \dim(\ker L\cap E_h^P),\qquad
+ \kappa\coloneqq\dim\ker L.
+\end{equation}
+Here \(\kappa\) is also the original leading nullity before \(t\) by the nonzero normalized last diagonal. Since \(C(2)\) gives a literal zero first row and \(L\mathbf1=0\), the trailing block \(B\) after removing the origin has nullity \(\kappa-1\). For any polynomial \(q\), the trailing operator \(Aq(C)\) is lower triangular and has zero diagonal wherever \(B\) does.
 
-For \(\deg r\le6\), \(r(C)\mathbf f\in F_9^P\), so the same pairing
-has an exact integral formula:
+The paid right subspace has dimension \(\nu_3-1\): take \(\mathbf v\in\ker L\cap E_3^P\) with \(v_1=0\). Write \(\mathbf v=g(C)\mathbf1+\mathbf f\), with \(\mathbf f\in F_3^P\), \(g=xg_0\), and \(\deg g_0\le2\). As in the [grade-three debut](https://github.com/dzhang314/RKResearch/blob/a3d761a99/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#the-saturated-c2-chart-forces-three-zero-diagonals), \(F_3^P\) meets \(\ker L\) trivially: the cubic defect \(AC^2\mathbf1-C^3\mathbf1/3\) spans it, and the first nonzero clock \(a\) gives entry \(a^3/6\) and commutator entry \(-a^5/24\). Thus \(g_0\ne0\) whenever \(\mathbf v\ne0\); its choice is unique by polynomial separation at grade three.
+
+For the paid left subspace take \(a=9\) or \(10\), write \(\mathbf w=(I-C)\mathbf b\), and set
+\begin{equation}
+ Z_a\coloneqq\operatorname{Ann}E_a^P\ \oplus\
+       \{p(C)\mathbf w:\deg p\le12-a\}\ \oplus\ \mathbb R\mathbf e_1 .
+\end{equation}
+The sum is direct by the positive \(x(1-x)\) Gram test against \(xp(x)\) and then the constant. It lies in \(\operatorname{Ann}F_a^P\), since the weighted rows are paid at \(a+1+(12-a)=13\). In particular \(Z_a\subseteq\operatorname{Ann}LE_{a-2}^P\). Its dimension is \(t-r_a+14-a\). Intersect it with \(\ker L^{\mathsf T}\) inside that ambient annihilator, of dimension \(t-r_{a-2}+\nu_{a-2}\), to obtain dimension at least \(\kappa+14-a+r_{a-2}-r_a-\nu_{a-2}\).
+
+In this intersection the kernel of the map to \(p\) has dimension at most \(t-r_a\). Indeed all left rows have zero coordinate at \(t\); on \(\operatorname{Ann}E_a^P\) this is an effective condition because the [reflected cubic](../lean/RKCert/ReviewedNative/ReflectedMoments.lean#L176-L183) belongs to that annihilator and has entry \(b_t(1-c_t)^3/6\ne0\). The additional line \(\mathbb R\mathbf e_1\) restores at most one dimension. Choose a complement of this kernel and gauge away the origin component. It gives a paid left subspace of the trailing block of dimension at least
 \[
-  oldsymbol\mu^{\mathsf T}r(C)\mathbf v
-  =\int_0^1 x(1-x)^2r_2(x)g_0(x)r(x)\,dx .
+                     \kappa+14-a+r_{a-2}-\nu_{a-2}-t .
 \]
-Taking \(r=r_2g_0\), of degree at most four, makes the integral
-strictly positive. This contradicts the support separation.
-No clock count, number of literal zero diagonals, or reverse-core
-dimension is needed.
 
-The earlier [three-zero consequence](https://github.com/dzhang314/RKResearch/blob/a3d761a998faf77ce7b674866cfdad8c8f23f5a0/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#the-saturated-c2-chart-forces-three-zero-diagonals)
-is retained at its original revision. The non-\(C(2)\) saturated case
-and other width-20 charts are not excluded by this argument.
+For a nonzero chosen left vector \(\boldsymbol\ell\), put \(\boldsymbol\mu=A^{\mathsf T}\boldsymbol\ell\). It annihilates \(F_{a-1}^P\). Its scalar moments through degree \(a-1\) have density
+\[
+ \int_x^1(1-y)p(y)\,dy=(1-x)^2r(x),\qquad
+ r\ne0,\quad\deg r\le12-a .
+\]
+This follows by applying the polynomial primitive discrepancy in \(F_a^P\) and integrating the scalar density \((1-x)p(x)\) of \(\boldsymbol\ell\) by parts. Consequently, for \(\deg q\le a-4\) the mixed moment is
+\[
+ \boldsymbol\ell^{\mathsf T}Aq(C)\mathbf v
+       =\int_0^1 x(1-x)^2r(x)g_0(x)q(x)\,dx.
+\]
+Take \(q=rg_0\); its degree \(14-a\) is within \(a-4\) for both \(a=9,10\). The positive integral proves the required nonzero pairing for each nonzero paid pair.
+
+**What the ranks force.** Applying the support lemma gives
+\[
+ \nu_{a-2}-\nu_3\ge r_{a-2}+14-a-t .
+\]
+For \(a=9\), the [anchored odd cuts](#six-clocks-before-the-later-zero-in-the-saturated-c2-case) give \(r_7\ge18-\nu_3-\nu_5\) using only the literal origin and the true weighted order budget. Hence
+\[
+                      t+\nu_5+\nu_7\ge23,\qquad t+2\kappa\ge23 .
+\]
+In particular \(\kappa=3\) requires \(t\ge17\), and \(t=17\) requires \(\nu_5=\nu_7=3\) and \(r_7+\nu_3=15\). These statements do not require a terminal coordinate mark or full \(E_{11}\).
+
+For \(a=10\), one gets \(\nu_8-\nu_3\ge r_8+4-t\). Since the reverse rank budget gives \(r_8\le t-3\), this forces a new kernel direction between grades three and eight exactly when \(r_8=t-3\). In the saturated case \(\kappa=2\), the [saturation argument](#full-rooted-order-the-saturated-two-dimensional-kernel)
+gives \(t=19,e_7=15,e_8=17\). The terminal coordinate mark then gives
+\(r_7=14,r_8=16\). The odd bound forces \(\nu_3=\nu_5=2\), while this
+new inequality gives \(\nu_8\ge3\). Thus the entire saturated
+terminal-one \(C(2)\) case is impossible. The earlier
+[direct proof](https://github.com/dzhang314/RKResearch/blob/fb8724f92ff3405008b6ec2ca4eb1388957c86af/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#the-saturated-c2-chart-is-impossible)
+is retained at its original revision.
+
+At \(\kappa=3,\nu_3=2,\nu_8=3\), these estimates can guarantee just one
+direction per side, not a second pair. The endpoint dimension credit
+is earned for \(a\le10\); applying it at \(a=11\) would need a separate
+argument on \(\operatorname{Ann}E_{11}^P\).
+
+These are real full-order restrictions on the terminal-one \(C(2)\) chart. The rank proof neither excludes all \(\kappa\ge3\) nor changes the unrestricted width interval.

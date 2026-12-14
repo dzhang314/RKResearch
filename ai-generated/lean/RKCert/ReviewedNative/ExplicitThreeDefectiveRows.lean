@@ -21,38 +21,6 @@ noncomputable section
 variable {K : Type*} [Field K] {n p : Nat}
 variable {A : Matrix (Fin n) (Fin n) K} {b : Fin n → K}
 
-private def liftCoord (S : Finset (Fin n)) : (S → K) →ₗ[K] (Fin n → K) where
-  toFun f i := if h : i∈S then f ⟨i,h⟩ else 0
-  map_add' f g := by ext i; by_cases h : i∈S <;> simp [h]
-  map_smul' a f := by ext i; by_cases h : i∈S <;> simp [h]
-
-private def restrictCoord (S : Finset (Fin n)) : (Fin n → K) →ₗ[K] (S → K) where
-  toFun f i := f i
-  map_add' _ _ := rfl
-  map_smul' _ _ := rfl
-
-private def carrier (S : Finset (Fin n)) : Submodule K (Fin n → K) :=
-  LinearMap.range (liftCoord S)
-
-private theorem mem_carrier (S : Finset (Fin n)) {w : Fin n → K} :
-    w∈carrier S ↔ ∀ i ∉ S, w i = 0 := by
-  constructor
-  · rintro ⟨q,rfl⟩ i hi
-    simp [liftCoord,hi]
-  · intro hw
-    refine ⟨fun i => w i, ?_⟩
-    ext i
-    by_cases hi : i∈S <;> simp [liftCoord,hi,hw]
-
-private theorem rank_carrier (S : Finset (Fin n)) : finrank K (carrier (K:=K) S)=S.card := by
-  have h : Function.Injective (liftCoord (K:=K) S) := by
-    intro v w e
-    ext i
-    have h' := congrFun e i.val
-    simpa [liftCoord,i.prop] using h'
-  rw [carrier, LinearMap.finrank_range_of_inj h,
-    Module.finrank_fintype_fun_eq_card, Fintype.card_coe]
-
 private theorem sum_taps {S : Finset (Fin n)} (i : Fin n) (v : Fin n → K)
     (hz : ∀ j ∉ S, A i j*v j=0) :
     (mat A v) i = row (fun j : S => A i j) (fun j : S => v j) := by
@@ -94,21 +62,37 @@ theorem no_three_physical_defective_rows_field
     (S : Finset (Fin n)) (hs : S.card≤3)
     (supp : ∀ v∈zeroSpace A 4, ∀ j ∉ S, v j=0) : False := by
   classical
-  have hsub : zeroSpace A 4≤carrier S := fun v hv => (mem_carrier _).mpr (supp v hv)
-  have r4 := zeroSpace_finrank ha ho (n:=3) hp
+  -- Restriction to S preserves both defect ranks. In grade four the
+  -- lower bound fills every available coordinate, so each carries zero weight.
+  let res : (Fin n → K) →ₗ[K] (S → K) := LinearMap.pi fun i => LinearMap.proj i.val
+  have rank (d : ℕ) (hd : d ≤ 4) :
+      finrank K (zeroSpace A d) = finrank K ((zeroSpace A d).map res) := by
+    rw [← LinearMap.range_domRestrict]
+    symm
+    apply LinearMap.finrank_range_of_inj
+    apply (injective_iff_map_eq_zero _).mpr
+    intro v hv
+    apply Subtype.ext
+    funext i
+    by_cases hi : i ∈ S
+    · exact congrFun hv ⟨i,hi⟩
+    · exact supp _ (zeroSpace_mono A hd v.prop) i hi
   have r3 : 2 ≤ finrank K (zeroSpace A 3) := zeroSpace_finrank ha ho (n:=2) (by omega : 2+2≤p)
-  have hcar : zeroSpace A 4=carrier S := by
-    apply Submodule.eq_of_le_of_finrank_le hsub
-    rw [rank_carrier]
-    change 3 ≤ finrank K (zeroSpace A 4) at r4
-    omega
+  have full : (zeroSpace A 4).map res = ⊤ := by
+    apply Submodule.eq_of_le_of_finrank_le le_top
+    rw [finrank_top, Module.finrank_fintype_fun_eq_card, Fintype.card_coe, ← rank 4 le_rfl]
+    exact hs.trans (zeroSpace_finrank ha ho (n:=3) hp)
   have hweight : ∀ j∈S,b j=0 := by
     intro j hj
     have hv : coordinate (K:=K) j∈zeroSpace A 4 := by
-      rw [hcar,mem_carrier]
-      intro k hk
-      have hne : k≠j := fun h => hk (h.symm ▸ hj)
-      simp [coordinate,hne]
+      have hmem : res (coordinate j) ∈ (zeroSpace A 4).map res := by rw [full]; trivial
+      obtain ⟨v,hv,eq⟩ := Submodule.mem_map.mp hmem
+      suffices v = coordinate j by rwa [← this]
+      funext k
+      by_cases hk : k ∈ S
+      · exact congrFun eq ⟨k,hk⟩
+      · have hne : k ≠ j := fun h => hk (h.symm ▸ hj)
+        simp [supp v hv k hk, coordinate, hne]
     have q := probe_zeroSpace (j:=4) (k:=0) ho (by omega) hv
     change probe A b 0 (coordinate j) = 0 at q
     simpa only [pow_zero,mul_one,row_coordinate] using q
@@ -128,30 +112,14 @@ theorem no_three_physical_defective_rows_field
       by_cases hj : j∈S
       · simp [hweight j hj]
       · simp [hnone j hj]
-    have q := ho.hasQuadratureOrder 1 (by omega : 1<p)
-    simp only [pow_one] at q
-    change (2:K)*(b ⬝ᵥ c)=1 at q
-    rw [hz,mul_zero] at q
-    exact zero_ne_one q
+    rw [hz,mul_zero] at one
+    exact zero_ne_one one
   obtain ⟨i₀,h₀,early⟩ := wellFounded_lt.has_min {i : Fin n | i∉S ∧ c i≠0} hpos
   have hbefore (j : Fin n) (hj : j < i₀) (hC : j∉S) : c j=0 := by
     by_contra hj0
     exact early j ⟨hC,hj0⟩ hj
-  let q := (zeroSpace A 3).map (restrictCoord S)
-  have rQ : finrank K (zeroSpace A 3) = finrank K q := by
-    let f : zeroSpace A 3 →ₗ[K] (S → K) := (restrictCoord S).comp (zeroSpace A 3).subtype
-    have hf : Function.Injective f := by
-      intro v w h
-      apply Subtype.ext
-      ext i
-      by_cases hi : i∈S
-      · exact congrFun h ⟨i,hi⟩
-      · exact (supp _ (zeroSpace_mono A (by decide : 3≤4) v.prop) i hi).trans
-          (supp _ (zeroSpace_mono A (by decide : 3≤4) w.prop) i hi).symm
-    rw [←LinearMap.finrank_range_of_inj hf]
-    have hq : LinearMap.range f = q := by
-      simp only [f,LinearMap.range_comp,Submodule.range_subtype,q]
-    rw [hq]
+  let q := (zeroSpace A 3).map res
+  have rQ : finrank K (zeroSpace A 3) = finrank K q := rank 3 (by decide)
   let tap (i : Fin n) : S→K := fun j => A i j
   have htap (i : Fin n) (hi : i∉S) : tap i ∈ annih q := by
     apply mem_annih.mpr
@@ -257,14 +225,11 @@ theorem no_three_physical_defective_rows {R : Type*} [CommRing R] [Nontrivial R]
     (ha : ∀ i j, i≤j → T i j=0) (ho : HasOrder p T w) (hp : 5≤p)
     (S : Finset (Fin n)) (hs : S.card≤3)
     (supp : ∀ v∈zeroSpace T 4, ∀ j ∉ S, v j=0) : False := by
-  classical
-  obtain ⟨I,hI⟩ := Ideal.exists_maximal R
-  let _ := hI
-  let _ := Ideal.Quotient.field I
-  let f := Ideal.Quotient.mk I
+  refine ho.of_all_field_images ?_
+  intro F _ f ord
   apply no_three_physical_defective_rows_field
     (A:=T.map f) (fun i j hij => by rw [Matrix.map_apply,ha i j hij,map_zero])
-    (ho.map f) hp S hs
+    ord hp S hs
   intro v hv j hj
   have q : zeroSpace (T.map f) 4 ≤ (LinearMap.proj j).ker := by
     apply Submodule.span_le.mpr

@@ -26,13 +26,7 @@ variable {K : Type*} [Field K] {s d : ℕ}
 /-- The finite coordinate expansion, independent of an RK tableau. -/
 theorem sum_smul_single {n : ℕ} (v : Fin n → K) :
     (∑ j, v j • Pi.single j (1 : K)) = v := by
-  classical
-  funext i
-  rw [Finset.sum_apply, Finset.sum_eq_single i]
-  · simp
-  · intro j _ hj
-    simp [Pi.single_eq_of_ne hj.symm]
-  · simp
+  simp only [← Pi.single_smul', smul_eq_mul, mul_one, Finset.univ_sum_single]
 
 def coefficients (n : ℕ) : Module.Dual K (Fin n → K) →ₗ[K] (Fin n → K) :=
   LinearMap.pi fun k => Module.Dual.eval K _ (Pi.single k (1 : K))
@@ -41,15 +35,8 @@ def coefficients (n : ℕ) : Module.Dual K (Fin n → K) →ₗ[K] (Fin n → K)
     coefficients n f i = f (Pi.single i (1 : K)) := rfl
 
 theorem coefficients_injective (n : ℕ) : Function.Injective (coefficients (K := K) n) := by
-  apply (injective_iff_map_eq_zero _).mpr
-  intro f hf
-  apply LinearMap.ext
-  intro v
-  change f v = 0
-  rw [← sum_smul_single v, map_sum]
-  apply Finset.sum_eq_zero
-  intro i _
-  rw [map_smul, show f (Pi.single i (1 : K)) = 0 from congrFun hf i, smul_zero]
+  intro f g h
+  exact LinearMap.pi_ext' fun i => LinearMap.ext_ring (congrFun h i)
 
 def rowsOf {D : Type*} [AddCommGroup D] [Module K D]
     (F : D →ₗ[K] Stages K s) : Fin s → Module.Dual K D :=
@@ -153,15 +140,10 @@ private theorem rowCompression_exists_core (E : Fin (d + 1) → Stages K (s + 1)
   have li : LinearIndependent K (f ∘ lab) :=
     (pivots_independent f).comp incl (fun i j h => lab.injective (congrArg Subtype.val h))
   have ind : LinearIndependent K (fun i k => E k (lab i)) := by
-    apply Fintype.linearIndependent_iff.mpr
-    intro a ha j
-    have zero : ∑ i, a i • f (lab i) = 0 := by
-      apply coefficients_injective (K := K) (d + 1)
-      rw [map_sum, map_zero]
-      have rows (i : Fin (d + 1)) : coefficients (d + 1) (f (lab i)) =
-          fun k => E k (lab i) := funext (ready (lab i))
-      simpa only [map_smul, rows] using ha
-    exact Fintype.linearIndependent_iff.mp li a zero j
+    have rows (i : Fin (d + 1)) : coefficients (d + 1) (f (lab i)) = fun k => E k (lab i) :=
+      funext (ready (lab i))
+    simpa only [Function.comp_def, rows] using
+      li.map' (coefficients (d + 1)) (LinearMap.ker_eq_bot.mpr (coefficients_injective _))
   let L (i : Fin (d + 1)) : (Fin (d + 1) → K) →ₗ[K] Module.Dual K (Fin (d + 1) → K) :=
     Fintype.linearCombination K (fun j => if j < i then f (lab j) else 0)
   have paid (i : Fin (d + 1)) : rowsOf (S.comp F) (lab i) ∈ (L i).range := by
@@ -267,14 +249,8 @@ theorem weakRowCompression_exists (E : Fin (d + 1) → Stages K (s + 1))
     have old := L.causal i k
     change S (E k) (L.label i) - gamma (L.label i) * E k (L.label i) =
       ∑ j, L.B i j * E k (L.label j) at old
-    have diagSum : (∑ j : Fin (d + 1), (if j = i then gamma (L.label i) else 0) *
-        E k (L.label j)) = gamma (L.label i) * E k (L.label i) := by
-      rw [Finset.sum_eq_single i]
-      · simp
-      · intro j _ hn
-        simp [hn]
-      · simp
-    simp only [B, add_mul, Finset.sum_add_distrib, diagSum, ← old, sub_add_cancel]
+    simp only [B, add_mul, Finset.sum_add_distrib, ite_mul, zero_mul, Finset.sum_ite_eq',
+      Finset.mem_univ, ite_true, ← old, sub_add_cancel]
 
 end
 end RKResearch.Certified.Graded.Chronological

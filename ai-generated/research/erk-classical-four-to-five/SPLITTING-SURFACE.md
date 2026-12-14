@@ -53,3 +53,41 @@ with output weights
 (55/504, 81/208, 40/189, -1375/6552, 125/3024, 11/24).
 ~~~
 Run `python -B verify-six-clock-splitting-surface.py` in this directory (SymPy). This checks the example, not the general geometric proof.
+
+### From a boundary conic to three fresh rational clocks
+
+Use the preceding regular precision-five chart, with scaled root sum \(h\) and product \(p_3=(\zeta-\theta)P(\zeta)\). This chart need not be unirational, but one boundary curve can produce rational points in its interior.
+
+Fix an old nonzero clock \(s\) and introduce
+\[
+ U_s\coloneqq(\zeta-\theta)(\zeta-s),\qquad
+ F_s\coloneqq P(\zeta)/(\zeta-s),\qquad
+ D_s\coloneqq(h-U_s)^2-4F_s .
+\]
+First fix one *formal* new clock to \(s\), without requiring that this be a physical continuation. The other two scaled roots then have sum \(h-U_s\) and product \(F_s\). The discriminant \(D_s\) has degree at most two: \(h-U_s\) has top coefficients \(2,s-S\), while \(F_s\) has top coefficients \(1,s-S\). At any other old nonzero clock \(F_s=0\), so the conic \(d^2=D_s(\zeta)\) has a rational point.
+
+**Sufficient guard.** Suppose \(D_s\) has a simple root away from the zeros of \(\zeta p_3(h-3U_s)\). The rationally parametrized conic then gives infinitely many genuine three-fresh rational continuations, by the following construction and exclusions. It does not parametrize the whole splitting surface.
+
+On the conic take \(u=U_s,\ v=(h-U_s+d)/2,\ w=(h-U_s-d)/2\). These are the scaled root coordinates of a Tate point \(x=-F_s,\ y=F_s v\). Double it by a tangent: put \(m=(3x^2-hy)/(2y+hx+p_3)\), \(n=y-mx\), and take
+\[
+        x_2=m^2+hm-2x,\qquad y_2=-(m+h)x_2-n-p_3 .
+\]
+The addition rule follows by substituting \(y=mx+n\) into the Tate equation and reflecting the third intersection. Recover all three scaled roots, not just the first, by
+\[
+       u_2=-p_3/x_2,\qquad v_2=y_2u_2/p_3,\qquad w_2=h-u_2-v_2.
+\]
+Thus a rational conic point gives three rational clocks after the inverse scaling. In terms of \(u=U_s\), the first scaled coordinate is
+\[
+                   u_2=-\frac{u D_s}{F_s-hu+2u^2}.
+\]
+For instance, the tangent slope is \((3F_s-hv)/(v-w)\), and substitution gives this formula.
+
+At a guarded simple zero of \(D_s\), \(u\) and \(p_3\) are nonzero, while \(F_s-hu+2u^2=(h-3u)^2/4\ne0\). Hence the new middle symmetric coefficient \(B_2=u_2(h-u_2)+p_3/u_2\) has a pole there. If an old clock \(a\) were identically a root, that coefficient would instead be \(U_a(h-U_a)+p_3/U_a\), which is polynomial for an old nonzero \(a\) and has no finite pole except possibly at zero for \(a=0\). The pole also prevents the cubic discriminant from vanishing identically: its term \(-4B_2^3\) has strictly lowest order at that finite place. Thus all three new clocks are distinct and fresh outside finitely many conic parameters.
+
+The same pole rules out \(L(0)\equiv0\) when \(\theta\ne0\): the coefficient of \(B_2\) in the reconstructed \(L(0)\) is \(-\alpha\theta/(\zeta-\theta)\), nonzero and regular at the guarded root, while the rest is regular there. When \(\theta=0\), the earlier formula \(L(0)=G(0)+\alpha P(0)/\zeta\) applies. For generic conic parameters the nonzero old clocks are off \(\phi\)'s zero and satisfy the old affine weight identities without poles because \(Q\) has no old zeros. The old origin weight stays fixed. The three fresh weights are also nonzero: their correction numerator is \(X\phi\), and no fresh clock is zero or \(\zeta\). The signed quadrature and affine criterion then construct the three actual rows. The simple-root guard is only sufficient; failure of that guard does not exclude a continuation.
+
+**Existing control.** In the six-distinct control of the splitting-surface calculation, take \(s=1/3\). Then
+\[
+ D_s=-(1013600871\zeta^2-2071743642\zeta-265507153)/53144100,
+\]
+which is squarefree and coprime to \(\zeta p_3(h-3U_s)\). At \(\zeta_0=1/2\), choose \(d_0=h-U_s\); the horizontal line \(d=d_0\) gives the second base value \(\zeta=4293397/2780798\). Using that point and the tangent formulas above, the exact rational reconstruction checks the affine old weights, all six quadrature moments, three distinct fresh clocks, and nonzero new weights. Evaluation on the physical tableau passes all 17 head and 37 extended rooted conditions, and the seventh-order bush fails. The same head, not a new independently chosen fixture, therefore has a rational exact-order-six continuation in the regular all-fresh chart.

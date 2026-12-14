@@ -88,6 +88,9 @@ This proves (4). Conversely, full agreement includes all listed tests.
 The [optimal fixed-list theorem](FIXED-SPINE-LISTS.md) gives the exact
 number and maximum order for each coefficient ring when the list must
 be chosen without seeing the tableau.
+For a local ring, a [tail-generator test](LOCAL-SPINE-UPPER.md) can
+use fewer forks than the annihilator rule. Over prime-power residue
+rings it restores the quadratic worst-case test count.
 
 ## Exact coordinates and optimality at fixed active width
 

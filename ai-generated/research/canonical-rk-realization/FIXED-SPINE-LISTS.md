@@ -135,6 +135,22 @@ required forks contain a leaf branch. Outside them, the respective
 sharpness examples require two nonleaf children at a vertex, so they
 agree on all affine tree weights at every order.
 
+## How much does adaptivity help?
+
+Over a domain at equal widths, even knowing the left tableau, the
+exact adaptive worst case for **individual** tree queries is
+$n+\binom{n-1}2+\epsilon_R(n-1)$, minus one for consistency. The
+one-level rule in the direct proof gives the upper bound, omitting
+diagonal forks when $\epsilon_R=0$. For the lower bound fix the left
+coordinates at all $\lambda_j=1$, with $\alpha_{n-1}=1$ and all
+lower $\alpha_j=0$ except the leaf in the consistent case. On the
+path of equal answers, varying a lower $\alpha_j$ requires one
+balanced test at that height. At height $n-1$, the same exponent
+and off-diagonal perturbations used above force the full
+single-level count. Each perturbation changes only the right
+tableau and passes every query on the equal-answer path unless
+the required test is present.
+
 ## Even a known left tableau can require the cubic count over a finite local ring
 
 At equal widths $n$, the worst case over rings still needs

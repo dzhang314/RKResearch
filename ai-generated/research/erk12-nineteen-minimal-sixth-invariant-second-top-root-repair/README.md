@@ -13,7 +13,7 @@ eigenrow with a later living stage, or there are two
 distinct-clock living stages strictly after its support.
 The latter is a separate chronology guard, not an
 unrestricted two-label theorem. The real interval remains
-**19–21**.
+**19–20**.
 
 Use true grade equal to rooted size minus one,
 \(Y=I-C\), \(\Phi(t)\) for the actual Butcher weight
@@ -123,6 +123,89 @@ as proved in the cited unit ingress.
 Thus the repaired ordinary tableau has eighteen stages,
 contradiction. This does not use \(\ell A=0\),
 \(\ell A^2\in K\), or equality of any last phase.
+
+### Repair at a new zero-clock stage
+
+The same argument works at any order \\(p\\ge3\\) when the first-adjoint
+deletion has only a top-degree unary deficit. More precisely, assume
+\\(\\ell\\) is supported at a single abscissa, annihilates all profiles
+through grade \\(p-2\\), and annihilates all nonunary root profiles of
+grade \\(p-1\\). Use the last coordinate of \\(\\operatorname{supp}\\ell\\)
+in the reconstruction from §1. With \\(w=bS\\) and
+\\(r=\\lambda\\ell AS\\), the deficit at \\([u]\\) of grade \\(p-1\\)
+is exactly \\(r\\Phi_0(u)\\). The row \\(r\\) annihilates all retained
+profiles through grade \\(p-3\\), by unary extension. In particular
+\\(r\\mathbf1=0\\).
+
+One may remove further coordinates whose columns in \\(A_0\\) and
+entries in both \\(w\\) and \\(r\\) are zero. They cannot affect a
+surviving stage, an elementary weight, or the deficit. If no surviving
+nonzero output follows the support of \\(r\\), append the surviving part
+of \\(r\\) as a new strict last row, with output weight one, and subtract
+one from the weight of the earliest survivor. That survivor is a
+true zero row: any earlier deleted column was zero in \\(A_0\\).
+The new row has the same weight-vector entries as the zero row
+through grade \\(p-2\\). At a grade-\\((p-1)\\) nonunary root every factor
+has grade at most \\(p-2\\), so the two rows still agree. Their difference
+on the top unary roots is exactly \\(r\\Phi_0(u)\\). If \\(r=0\\), neither
+the new stage nor the offset is necessary. Whenever a surviving
+nonzero output follows the support, the scored-row repair above
+also works, including at a stage earlier than the deleted one.
+
+**Application to the open width-nineteen chart.** Assume real strict
+ordinary order twelve, \\(f_5=5,f_6=6\\), actual \\(\\dim L_5=6\\), a
+single-clock first adjoint, and the vanishing of its top nonunary
+profiles as above. The first adjoint must use the terminal coordinate:
+otherwise its nonzero weight forces \\(c_{19}=1\\). All the genuine
+backward seeds and their marks then vanish at that coordinate,
+so \\(L_5=\\operatorname{Ann}(E_6)\\) would give the forbidden literal
+unit vector in \\(E_6\\) of the
+[minimal-sixth marker argument](../erk12-nineteen-minimal-sixth-backward-surplus/README.md).
+If \\(a_{19,18}=0\\), columns 18 and 19 in the original tableau are
+zero. After deleting 19 by the reconstruction, column 18 in
+\\(A_0\\) and \\(r_{18}\\) are still zero, because the copy of the 18th
+coordinate is supported on these two original columns. If \\(w_{18}\\ne0\\),
+repair there. Otherwise remove 18 also and append the one zero-clock
+stage. Both give a tableau of width at most eighteen, contradicting
+the real lower bound. Hence this slice requires \\(a_{19,18}\\ne0\\).
+Now \\(r_{18}=\\lambda\\ell_{19}a_{19,18}\\ne0\\), since the terminal
+output is nonzero. Strictness gives \\((wA_0)_{18}=0\\), and
+\\(wA_0=w(I-C_0)-r\\) follows from \\(S\\pi=I-\\mathbf e_{19}\\ell/\\ell_{19}\\)
+and the single-clock reconstruction. Thus \\(w_{18}(1-c_{18})=r_{18}\\);
+the final folded output is at physical row 18, at a nonunit
+abscissa (that is, \\(c_{18}\\ne1\\)).
+These are necessary conditions, not a closure of the chart.
+
+### Folding stages with zero columns
+
+A related reduction needs no adjoint. Let \\(D\\) be a set of stages
+whose columns of \\(A\\) are zero, and suppose every weight vector
+through grade \\(p-2\\) is constant on \\(D\\). Removing \\(D\\) does not
+change any surviving stage value. Write \\(B=\\sum_{i\\in D}b_i\\) and
+\\(R=\\sum_{i\\in D} b_i A_i\\), with \\(A_i\\) the restriction of row \\(i\\)
+to the survivors. Over a field, if \\(B\\ne0\\), append the row \\(R/B\\)
+with weight \\(B\\). If \\(B=0\\), append \\(R\\) with weight one and
+subtract one from the earliest surviving zero row. The same origin
+argument works even when the original first row belongs to \\(D\\).
+An order-\\(p\\) method with \\(p\\ge2\\) must have a survivor, since
+otherwise \\(A=0\\).
+
+Unary root weights are preserved by linearity in the receiving row.
+At a nonunary root through grade \\(p-1\\), each factor has grade at most
+\\(p-2\\). The averaged row therefore has the original common factors;
+in the zero-total case the new row and the offset agree on all
+nonunary roots. The leaf weights also agree. Thus all elementary
+weights through order \\(p\\) are unchanged and \\(|D|-1\\) stages are
+saved. For instance, the strict rows \\(()\\), \\((2/3)\\), \\((1/2,0)\\),
+\\((1/4,1/4,0)\\), with weights \\((1/4,3/4,-1,1)\\), have order
+three. Folding the last two stages gives the rows \\(()\\),
+\\((2/3)\\), \\((-1/4,1/4)\\) with weights \\((-3/4,3/4,1)\\).
+The four elementary weights through order three are \\(1,1/2,1/3,1/6\\)
+before and after the fold.
+
+This reduction and the zero-clock append are written
+arguments; the Lean file alongside this note concerns the original
+scored-row repairs.
 
 ## 3. Two later distinct living clocks also repair the mixed root
 

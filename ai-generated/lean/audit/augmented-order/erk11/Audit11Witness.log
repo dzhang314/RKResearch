@@ -1,0 +1,5 @@
+@noOrderTwelve : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R] (f : ℤ →+* R) {A : Matrix (Fin 23) (Fin 23) R}
+  {b : Fin 23 → R}, Matrix.map B ⇑f = f D • A → ⇑f ∘ bD = f D • b → IsUnit (f D) → ¬RKResearch.HasOrder 12 A b
+'RKResearch.Certified.Graded.AugmentedOrder.OrderEleven.noOrderTwelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

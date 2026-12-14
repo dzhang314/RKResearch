@@ -50,3 +50,7 @@ lake build RKCert.ReviewedNative.AugmentedIntegerPacket
 lake env lean -DwarningAsError=true audit/augmented-order/AuditPacket.lean
 lake env lean -DwarningAsError=true audit/augmented-order/AuditPacketConcrete.lean
 ~~~
+
+The [archived 23-stage ERK11 replay](erk11/README.md) scales the same
+certificate to 640 graft pairs and an exact next-order exclusion on both
+pins. The generated modules are reproducible, not stored twice.

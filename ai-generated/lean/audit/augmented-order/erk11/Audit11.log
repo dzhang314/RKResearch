@@ -1,0 +1,5 @@
+@exists_23 : ∀ {R : Type u_1} [inst : CommRing R],
+  IsUnit ↑(Nat.factorial 11) → ∃ A b, (∀ (i j : Fin 23), i ≤ j → A i j = 0) ∧ RKResearch.HasOrder 11 A b
+'RKResearch.Certified.Graded.AugmentedOrder.OrderEleven.exists_23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -12,7 +12,7 @@ five distinct abscissae occur in the order \((0,a,b,x,z,x)\).
   solving for the pair parameters. The last degree-19 locus is excluded by
   a nonzero centered quadratic norm at one place above 31.
 
-One [omitted-stage identity](erk6-homogeneous-repeat-four-six-one-omission.md) restricts the regular nonzero-tap branch to finitely many clock lists over characteristic zero without a joint large resultant. The lists are not enumerated or excluded. These are written restrictions
+One [omitted-stage identity](erk6-homogeneous-repeat-four-six-one-omission.md) restricts the regular nonzero-tap branch to finitely many clock lists over characteristic zero without a joint large resultant. A [finite-flat count](erk6-homogeneous-repeat-four-six-clock-count.md) bounds the regular branch by 144 clock pairs, or 288 ordered clock lists. It does not enumerate these lists or establish existence. These are written restrictions
 on this repeat chronology, not a new unrestricted stage lower bound or
 a Lean certificate.
 

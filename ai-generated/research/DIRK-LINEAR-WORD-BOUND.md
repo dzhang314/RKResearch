@@ -1269,9 +1269,13 @@ Thus the tuple \((8,\kappa,t-3)\) is impossible. In the other tuple the canonica
 
 ### A reverse plateau excludes a full eighth commutator image
 
-In the same normalized chart, \(\nu_3\ge2,\ r_8=t-3\) and
-\(r_6-\nu_6=t-9\) cannot all hold. This argument needs no terminal
-coordinate mark or count of later clocks.
+In the same normalized chart, a full eighth commutator image gives
+the following rank inequality:
+\begin{equation}
+  r_8-r_6+\nu_6=6,\quad \nu_3\ge2
+  \qquad\Longrightarrow\qquad r_8+\nu_3\le t-2.
+\end{equation}
+The argument needs no terminal coordinate mark or count of later clocks.
 
 #### Scalar advance span
 
@@ -1288,17 +1292,20 @@ since \(b_*-a\le2\); back-substitution in \(xg,g\) gives \(x^{a+1},x^a\).
 
 #### Moving the left row before the right pivot
 
-Because \(\nu_3\ge2\) and \(\mathbf1\in\ker L\), take a nonzero
-\(\mathbf u\in E_3^P\cap\ker L\) with \(u_1=0\). Its scalar profile
-\(g\) is nonzero by the cubic debut, and anchored. At its first
-nonzero position \(k\), \((L\mathbf u)_k=0\) gives \(a_{kk}=0\).
-On the prefix through \(k\), the restrictions of \(\mathbf1,\mathbf u\)
-are independent right-kernel vectors. Thus there is a left-kernel
-row \(\boldsymbol\lambda\) of that prefix independent of
-\(\mathbf e_1\); extend it by zero. Whenever the full left kernel
-kills \(F_6^P\), the rooted square from (18) forces \(\lambda_k=0\), since
-\(A(g'(C)\mathbf u)\) vanishes through \(k\). Hence the row stops
-strictly before \(k\).
+Because \(\nu_3\ge2\) and \(\mathbf1\in\ker L\), choose a nonzero
+\(\mathbf u\in E_3^P\cap\ker L\) with \(u_1=0\) whose first nonzero
+position \(k\) is as late as possible. Its scalar profile \(g\) is
+nonzero by the cubic debut, and anchored. At position \(k\),
+\((L\mathbf u)_k=0\) gives \(a_{kk}=0\). The whole grade-three
+kernel restricts injectively through \(k\): a nonzero vector in
+the restriction kernel would be anchored and start later.
+Thus the left kernel of this crop has at least \(\nu_3\)
+independent rows. Extend them by zero to the full prefix.
+Whenever that prefix's left kernel kills \(F_6^P\), the rooted
+square from (18) forces the \(k\)-entry of each row to vanish,
+since \(A(g'(C)\mathbf u)\) vanishes through \(k\). Excluding the
+origin line gives \(\nu_3-1\) independent rows modulo
+\(\mathbb R\mathbf e_1\), all ending strictly before \(k\).
 
 #### Annihilators through grade eight
 
@@ -1311,11 +1318,11 @@ The dimensions give
 \]
 The rows on the left annihilate \(F_8^P\) by \(8+4=12\) and the zero
 origin. The \(xp\) test and then the constant test prove directness.
-Their dimension \(3+5+1=9\) is the codimension of \(LE_6^P\), which
-lies in \(F_8^P\).
+Their dimension \(t-r_8+6\) equals the codimension of \(LE_6^P\),
+which lies in \(F_8^P\), by the assumed rank equality.
 
 Here the left kernel kills \(F_8^P=LE_6^P\), hence also \(F_6^P\).
-Use the preceding supported pair \(\mathbf u,\boldsymbol\lambda\).
+Use the preceding vector \(\mathbf u\) and any of its left rows.
 Decompose \(\boldsymbol\lambda=p(C)\mathbf w+\sigma\mathbf e_1+
 \boldsymbol\zeta\) by the displayed direct sum. It vanishes on
 all actual descendants of \(\mathbf u\) supported from \(k\) on.
@@ -1323,16 +1330,17 @@ The [scalar advance span](#scalar-advance-span) realizes \(x^a p(x)\)
 with at most four advances. These descendants have grade at most
 seven, so \(\boldsymbol\zeta\) kills them; the origin term vanishes.
 The \(\mathbf w\) term gives \(\int_0^1 x^a(1-x)p^2=0\), paid through
-grade eleven. Thus \(p=0\), yielding a nonzero row in \(M_5\)
-supported strictly before \(k\).
+grade eleven. Thus \(p=0\). The map
+\(\boldsymbol\lambda\mapsto\boldsymbol\zeta\) has only the origin
+line as its kernel; this puts at least \(\nu_3-1\) independent rows
+of \(M_5\) strictly before \(k\).
 
 #### Use the reverse flag on the remaining rows
 
 Restrict \(M_3\subseteq M_4\subseteq M_5\) to rows \(k,\ldots,t\).
 The first space has a nonzero restriction since
-\(\mathbf d=D_3\in M_3\) has \(d_t\ne0\). The last has restricted
-dimension at most two by the row just found. Two consecutive spaces
-therefore coincide. Restricted \(Y,N\) preserve this common space
+\(\mathbf d=D_3\in M_3\) has \(d_t\ne0\). If \(r_8+\nu_3\ge t-1\), the last has restricted dimension at most
+\(t-r_8-(\nu_3-1)\le2\). Two consecutive spaces therefore coincide. Restricted \(Y,N\) preserve this common space
 because they commute with suffix restriction and advance each
 reverse grade by one. The space contains the restriction of
 \(\mathbf d\).
@@ -1363,7 +1371,7 @@ In the normalized real terminal-one \(C(2)\) width-20 full rooted order-14 chart
 is impossible by the reverse plateau, as follows.
 
 The preceding pullback gives a nonpure canonical last-zero vector \(\mathbf v\in E_6^P\setminus E_5^P\), so \(\nu_5=2\). The anchored cut \((5,6)\) gives \(r_7\ge r_5+5\). The prefix ranks cannot plateau through grade ten: an invariant annihilator at such a plateau would contain both normalized reverse seeds \(D_2=0,D_3\) and hence \(\mathbf w\), by the [two-seed lemma](../lean/RKCert/ReviewedNative/DIRKSeedReduction.lean#L125-L154), contrary to the constant pairing. Here \(Y=I-C,\ N=A^{\mathsf T}\), and \(D_k=NY^{k-1}\mathbf b-Y^k\mathbf b/k\). Hence \(r_7\le14\), while the six anchored clock columns and strict pure growth give \(r_5\ge9\). It follows that \(r_5=9,\ r_7=14\); also \(\nu_3=2\) since \(LE_3^P\subseteq F_5^P\) has ambient dimension three. The even cuts already gave \(r_6=12,\nu_6=3\), so
-\(r_6-\nu_6=9=t-9\). This pays the hypotheses of the plateau.
+\(r_6-\nu_6=9=t-9\). Thus \(r_8-r_6+\nu_6=6\) but \(r_8+\nu_3=17>t-2\).
 
 ### The boundary moments
 
@@ -1373,41 +1381,42 @@ Choose the grade-ten row \(\boldsymbol\ell\) from (15), with scalar density \((1
  U\coloneqq(1-x)R,\qquad
  U_i\coloneqq(J^*)^{i-1}T/(1-x)\quad (i=2,3),
 \end{equation}
-where \(J^*\) integrates from \(x\) to 1. The primitive columns vanish through \(z\), so the grade-ten payments are
+where \(J^*\) integrates from \(x\) to 1, and put \(U_1=U\).
+For \(i=1,2,3\) the true profile \(A^i(f(C)\mathbf v)\) vanishes
+through \(z\). Its grade is at most \(6+i+\deg f\), so
 \begin{equation}
- M(Uf)=0\quad(\deg f\le3),\qquad
- M(pq)=Kq(a)\quad(\deg q\le4),\qquad M(U_2)=M(U_3)=0 .             \tag{20}
+   M(U_i f)=0\quad(\deg f\le4-i),\qquad
+   M(pq)=Kq(a)\quad(\deg q\le4).                                    \tag{20}
 \end{equation}
-The last two tests are the genuine columns \(A^2\mathbf v,A^3\mathbf v\) of grades eight and nine. A polarized product with any grade-four column shows \(K(u_z-h(a))=0\) for such a column \(\mathbf u\) with scalar profile \(h\). Thus a nonzero \(K\) makes the pivot clean through grade four, but this relation alone does not rule out the pivot.
+The pooled weights \(w_jv_j\) realize \(M\) through degree six by
+the order-fourteen budget \(6+1+6=13\). They are nonzero by
+\(M(G)>0\), with no mass at clock \(1\).
 
-Let \(m=\deg R\le2\) and \(D=\gcd(U,p)\), up to a nonzero scale. We have \(p=2R-(1-x)R'\), of degree \(m\), and
-\begin{equation}
-                 U\mathcal P_3+p\mathcal P_4
-                       =D\mathcal P_{m+4-\deg D}.                  \tag{21}
-\end{equation}
-Indeed the intersection consists of \(Up/D\) times polynomials of degree at most \(3-m+\deg D\), giving equality by dimension. At 1 the multiplicity in \(D\) is the multiplicity in \(R\); away from 1 only a repeated root of \(R\) contributes, with multiplicity one less. Thus \(D=(1-x)^k\) unless \(R\) is quadratic with a double root \(b\ne1\), in which case \(D=x-b\).
+If there were at most four distinct live labels, interpolation in
+the \(i=1\) tests would make every live label a root of \(R\), so
+there would be at most two. The \(i=2,3\) tests would then force
+\(U_2(\xi)=U_3(\xi)=0\) at any such label \(\xi\).
+Write \(R(x)=(x-\xi)H(x)\), with \(\deg H\le1\). These two
+primitives make the integrals of \((1-x)^2(x-\xi)H(x)\) from
+\(\xi\) to \(1\) vanish against \(1,x-\xi\). Testing against
+\(H\) instead gives a strictly positive integral, also when
+\(\xi>1\) since both the orientation and \(x-\xi\) change sign.
+This is a contradiction.
 
-We will repeatedly use the following physical consequence of these scalar moments. The pooled weights \(w_i v_i\) on the actual clocks realize \(M\) through degree six, since \(6+1+6=13\). They are nonzero by \(M(G)>0\), and have no mass at clock 1; multiplying by any power of \(1-x\) preserves their distinct live clock count. If such a nonzero pooled row annihilates \(\mathcal P_j\) within this budget, it has at least \(j+2\) live clocks by interpolation, each needing a distinct physical row. Here nonzero pooled weights, not the original dimension of any column space, are counted.
-
-**If \(K=0\).** For \(D=x-b\), \(U_2(b)=\alpha(1-b)^4/30\ne0\) with \(R(x)=\alpha(x-b)^2\). Thus (20)–(21) kill all of \(\mathcal P_6\), impossible by \(M(G)>0\). Otherwise \(D=(1-x)^k\), and \(k<m\) gives the positive test \(M(DG)\) in (21). Consequently \(k=m\), \(p\) is proportional to \((1-x)^m\), and \(M((1-x)^m q)=0\) through degree four in \(q\). This pays even for \(m=2\), since the clock multiplier has degree \(m+4\le6\). At least six weighted-live clocks occur from \(z\) onward, so at least five occur strictly after it.
-
-**If \(K\ne0\).** Comparing the common polynomial \(Up/D\) in (20) forces \((U/D)(a)=0\). By coprimality \((p/D)(a)\ne0\), and (21) becomes
-\[
- M(DQ)=\lambda Q(a),\qquad \lambda=K/(p/D)(a)\ne0,
-                      \qquad \deg Q\le m+4-\deg D .
-\]
-If \(D=(1-x)^k\) and \(a\ne1\), then \(R=(x-a)H\) with \(\deg H\le1\). The endpoint factor \(D\) divides \(U_2,U_3\), and the tests \(U_2/D,U_3/D\) force both primitives of \(T\) to vanish at \(a\). Equivalently \((1-x)^2(x-a)H\) integrates to zero on the interval from \(a\) to 1 against \(1,x-a\). Testing against \(H\) contradicts the positive oriented integral of \((1-x)^2(x-a)H^2\), including \(a>1\) where both the sign and orientation reverse. For a double root \(b\ne1\), if \(a=b\) the formula is \(M(Q)=\lambda Q'(b)+\eta Q(b)\) on \(\mathcal P_6\). The two tests \(U_2,U_3\) are independent there: \(U_2(b)\ne0\) and \(U_2U_3'-U_3U_2'=-U_2^2\) at \(b\), by differentiating the primitives. If \(a=1\), the formula is a sum of evaluations at \(1,b\); \(U_2(1)=0\ne U_2(b)\) kills the second atom, and \(Q=(1-x)G\) then gives a positive contradiction. These are the only possible roots of \(U/D\) in the double-root case. Thus \(a=1,\ D=(1-x)^k\). Testing \(Q=(1-x)q\) for \(\deg q\le3\) now gives five weighted-live clocks strictly after \(z\), since \(k+1+3\le6\) and \(w_z=0\).
+Hence there are at least five live labels from \(z\) onward.
+If there are exactly five and \(a\) is one of them, interpolation
+in the \(pq\) test makes \(p\) vanish at the other four,
+impossible. Thus at least five distinct weighted-live labels
+occur strictly after \(z\). This argument replaces the earlier
+[case split on the boundary moments](https://github.com/dzhang314/RKResearch/blob/7ef15ac54fa280942880bd7dec58fa63ff01f500/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#the-boundary-moments).
 
 <a id="five-tail-evaluations-and-two-supported-annihilators"></a>
 
 #### Five tail clocks determine the adjoint
 
 Suppose the codimensions of \(E_9^P,E_{10}^P\) on the prefix are
-\(2,1\), respectively. The boundary moments give
-at least five distinct weighted-live clocks strictly after \(z\):
-if \(K=0\) there are six from \(z\) onward, and if \(K\ne0\) all five
-are already strictly after it. First use those clocks to determine the
-left row's first adjoint.
+\(2,1\), respectively. Use the five weighted-live clocks from
+(20) to determine the left row's first adjoint.
 
 Put \(P(y)=p(1-y)\) and \(\mathbf d=D_3\). As \(d_t\ne0\) and \(D_3\)
 annihilates \(E_{10}^P\), write
@@ -1475,13 +1484,13 @@ The [earlier degree-eight and zero-chain analysis](https://github.com/dzhang314/
 Keep the normalized real terminal-one \(C(2)\) width-20 hypotheses
 with \(t=19,\kappa=3\). We prove
 \[
-                 r_8=15,\qquad r_6=12,\qquad \nu_6=3.
+                 r_8=15,\qquad r_6=12,\qquad \nu_6=3,\qquad \nu_3\le2.
 \]
-Suppose first that \(r_8=16\). The terminal coordinate vector is not
-in \(E_6\): if its degree-six scalar profile is \(p\), the
+The terminal coordinate vector is not in \(E_6\): if its degree-six scalar profile is \(p\), the
 \((1-x)p(x)\) test gives \(\int_0^1(1-x)p(x)^2\,dx=0\) through
 grade thirteen, making the vector pure, contrary to \(b_{20}\ne0\).
 Thus \(r_6=e_6\ge12\) and \(r_5=6+f_5\).
+Suppose first that \(r_8=16\).
 
 Formula (15) pays the grade-ten left density since \(\nu_8\le3\).
 The crop consequence of (18)–(19) gives \(f_5\ge3\), and if
@@ -1499,8 +1508,9 @@ The same inclusion now gives the upper bound \(f_5\le1+\nu_5\le4\).
 If \(\nu_6\le2\), the even cut \(r_8\ge r_6+6-\nu_6\) and
 \(r_6\ge12\) force \(\nu_6=2,r_6=12\). Then \(f_5=3\) by
 the bound above. Since \(LE_3^P\subseteq F_5^P\) and \(r_3=5\),
-we have \(\nu_3\ge2\), so the reverse plateau applies with
-\(r_6-\nu_6=10=t-9\). Thus \(\nu_6=3\).
+we have \(\nu_3\ge2\), so the reverse plateau with
+\(r_6-\nu_6=10\) gives \(18\le r_8+\nu_3\le t-2=17\).
+Thus \(\nu_6=3\).
 
 Let \(\mathbf v\) be the canonical last-zero vector, in \(E_6^P\)
 since \(\nu_6=3\). If \(f_5=3\), the crop consequence of
@@ -1520,7 +1530,7 @@ consequence.
 Thus \(\mathbf v\) is nonpure and \(f_5=3,\ \nu_5=2\). Since
 \(LE_3^P\subseteq F_5^P\) and \(r_3=5\), also \(\nu_3=2\).
 The even cut leaves \(r_6=12\) or \(13\). In the latter case
-\(r_6-\nu_6=10=t-9\), and the reverse plateau applies again.
+\(r_6-\nu_6=10\), and the same plateau inequality is impossible.
 It remains to rule out \(r_6=12,\nu_6=3\).
 
 The [boundary moments](#the-boundary-moments) supply five distinct
@@ -1534,7 +1544,8 @@ with \(d\ne0\) at those five clocks. The contradiction now uses
 #### Second cut: a left-kernel row would annihilate every scalar power through seven
 
 The row \(\boldsymbol\mu\) is supported through \(z\).
-At its last live index \(j\le z\), \(y_j\ne0\) and \(a_{jj}=y_j/(B+1)\). The first weighted seed
+At its last live index \(j\le z\), \(y_j\ne0\) and \(a_{jj}=y_j/(B+1)\ne0\).
+Hence \(j<z\), since \(a_{zz}=0\). The first weighted seed
 \[
           h_1=(B+2)NY\mu-Y^2\mu
 \]
@@ -1560,13 +1571,16 @@ By support, \(M\) kills all scalar descendants of \(g\) obtained using at most f
 
 Two further genuine scalar readings fill the missing powers:
 
-* Let \(\chi\) be the nonzero scalar model of \(v\in E_6^P\). The column \(v\) vanishes on \(Q\), since \(r\le z\). Thus \(M(\chi)=M(x\chi)=0\) by purity through grade seven. Also \(\int_0^1(1-x)^B\chi(x)q(x)\,dx=0\) for \(\deg q\le3\) by the grade-nine \(\mu\)-payment and support. The exponent spread of \(\chi\) is at least four: otherwise remove its lowest power of \(x\) and test with the remaining polynomial to obtain a positive integral. As it is anchored and has degree at most six, the only endpoint exponent pairs are \((1,5),(1,6),(2,6)\).
+* Let \(\chi\) be the nonzero scalar model of \(v\in E_6^P\). Since \(\mathbf v\) starts at \(z>j\ge k\), it vanishes on the
+  supports of \(\boldsymbol\lambda\) and \(\boldsymbol\mu\).
+  Thus \(M(\chi)=M(x\chi)=0\) by purity through grade seven. Also \(\int_0^1(1-x)^B\chi(x)q(x)\,dx=0\) for \(\deg q\le3\) by the grade-nine \(\mu\)-payment and support. The exponent spread of \(\chi\) is at least four: otherwise remove its lowest power of \(x\) and test with the remaining polynomial to obtain a positive integral. As it is anchored and has degree at most six, the only endpoint exponent pairs are \((1,5),(1,6),(2,6)\).
 * Let \(H\) be a scalar model of the actual terminal axis \(\mathbf e_{20}\in E_7\). Then \(M(H)=0\) by restriction and purity. Its ordinary integral is \(b_{20}\ne0\), and \(H(0)=0\) by the zero origin. Testing the terminal axis with \(b(1-c)q(c)\) gives \(\int_0^1(1-x)H(x)q(x)\,dx=0\) for \(\deg q\le5\) at grade \(7+1+5=13\). The same spread argument forces its lowest and highest exponents to be precisely 1 and 7. No value of its pure part at the terminal is presumed.
 
 If \(a=1\), use \(\chi\) or \(x\chi\) to obtain the sixth moment, then \(H\) for the seventh. If \(a=3\), use \(\chi\) or \(x\chi\) to obtain the second, then \(H\) for the first. If \(a=2\), use \(\chi\) for the first when its lowest exponent is one, otherwise \(x\chi\) for the seventh; \(H\) gives the other one. Hence all seven positive moments vanish.
 
 Consequently \(\lambda-M(1)\mathbf e_1\) is a nonzero member of \(\operatorname{Ann}E_7^P\), since \(\lambda\) also kills \(F_7^P\) and the literal zero origin reads just the constant term. It stops strictly before \(k\le j\). Independence after \(z\) removes its entire \(d\,\mathcal P_3(Y)\) part, while the nonzero \(j\)-entry removes its \(h_1\) part. This excludes the final case at \(r_8=16\). The reverse upper bound
 \(r_8\le t-3=16\), the even cut and \(r_6\ge12,\nu_6\le3\)
-now force \(r_8=15,r_6=12,\nu_6=3\) as claimed. This is a written
+now force \(r_8=15,r_6=12,\nu_6=3\). The plateau inequality
+then gives \(\nu_3\le2\) since \(r_8-r_6+\nu_6=6\). This is a written
 restriction on the normalized real terminal-one \(C(2)\) chart,
 not an unrestricted width-20 exclusion.

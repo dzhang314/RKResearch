@@ -13,6 +13,10 @@ If a candidate has four distinct clocks with two doubles, then:
 - It [cannot contain clock 1](clock-one.md).
 - Its last two clocks [cannot coincide](consecutive.md), even without
   an assumption that clock 1 occurs.
+- If the terminal clock is zero, its penultimate clock must be the
+  other double. The [terminal-origin proof](terminal-origin.md) uses
+  the equal-clock affine similarity to reduce the calculation to
+  two mixed scalar coefficients.
 
 The shared calculation is the quadratic path-moment matrix:
 polynomial moments determine it up to two scalar directions, which
@@ -25,10 +29,13 @@ From this directory, with SymPy installed, run:
 ~~~sh
 python3 clock-one-check.py
 python3 consecutive-check.py
+python3 terminal-origin-check.py
 ~~~
 
 The replays check the displayed arithmetic and use finite-field
 reductions only to certify nonzero expressions in characteristic zero.
 The remaining two-double case has no clock 1 and ends at a repeat
-whose first occurrence precedes the penultimate stage. This packet
+whose first occurrence precedes the penultimate stage. When that
+repeat is zero, the penultimate stage is at the other repeated clock.
+This packet
 does not exclude that case or the single-double case.

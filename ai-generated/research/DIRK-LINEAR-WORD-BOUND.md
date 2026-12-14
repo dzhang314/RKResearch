@@ -273,6 +273,73 @@ order. Orders one through three follow from the table.
 The coefficient is sharp for this calculation, not necessarily
 for the actual minimum number of stages.
 
+## A limitation of reusing the rational clock grid
+
+The [localized upper construction](moenius-localized-upper/README.md) uses the grid \(i/p\) to make site differences units. It does not
+permit a Gaussian-sized output rule. The following constraint concerns
+only the quadrature condition shared by word order and ordinary order,
+not the number of actions in a local word block.
+
+Combine the weights at each equal clock and discard zero totals. Write
+\(r\) for the number of remaining clocks, and write each in lowest
+terms as \(n_i/d_i\) with \(d_i>0\). Exactness through degree \(p-1\)
+already gives \(2r\ge p\): otherwise the squared nodal polynomial
+vanishes at all clocks but has positive integral on \([0,1]\).
+
+**Prime lemma.** If \(\ell\) is prime and
+\(\max(r,p/2)<\ell\le p\), then at least \(p-\ell+1\) of the \(d_i\)
+are divisible by \(\ell\).
+
+Indeed, let \(P(t)=\prod_{i=1}^r(d_i t-n_i)\). For every
+\(k=\ell-1-r,\ldots,p-1-r\), the polynomial \(t^kP(t)\) vanishes at
+the clocks and has degree at most \(p-1\), so its integral is zero.
+Multiply these integrals by \(\ell\) and reduce modulo \(\ell\) in
+\(\mathbb Z_{(\ell)}\). The only integration denominator divisible by
+\(\ell\) is \(\ell\) itself, since \(p<2\ell\). The surviving term is
+the coefficient of \(t^{\ell-1-k}\) in \(P\). Thus the top
+\(p-\ell+1\) coefficients of \(P\) vanish modulo \(\ell\). Each
+linear factor remains nonzero modulo \(\ell\), and loses its degree
+exactly when \(\ell\mid d_i\). The degree drop gives the claimed count.
+
+For clocks in any grid \(i/D\), a prime \(\ell\in(p/2,p]\) with
+\(\ell\nmid D\) therefore forces \(r\ge\ell\). In particular the
+grid \(i/p\) requires \(r\ge(1-o(1))p\): by the prime number theorem
+every interval \(((1-\delta)p,p]\) with fixed \(0<\delta<1/2\)
+eventually contains two primes, and at most one can divide \(p\).
+
+More generally, if \(r\le\eta p\) for a fixed \(1/2\le\eta<1\),
+sum the prime lemma over \(\eta p<\ell\le p\):
+\[
+ \sum_{i=1}^r\log d_i
+ \ \ge\ \sum_{\eta p<\ell\le p}(p+1-\ell)\log\ell
+ \ =\ \left(\frac{(1-\eta)^2}{2}+o(1)\right)p^2 .
+\]
+The equality follows by integrating
+\(\vartheta(x)-\vartheta(\eta p)\) from \(\eta p\) to \(p\), using
+\(\vartheta(x)=\sum_{\ell\le x}\log\ell=x+o(x)\); the remaining
+term \(\vartheta(p)-\vartheta(\eta p)\) is \(O(p)\).
+Thus a fixed fractional reduction below \(p\) live rational clocks
+requires quadratic total log denominator size. This is a conditional
+arithmetic tradeoff, not a lower bound of \(p\) clocks over
+\(\mathbb Q\) without a denominator restriction.
+
+Two small exact checks:
+
+- At \(p=3\), clocks \(0,2/3\) and weights \(1/4,3/4\) give the
+  moments \(1,1/2,1/3\). The one denominator divisible by \(3\)
+  attains the prime lemma's requirement.
+- At \(p=8\), the grid \(i/8\) needs at least seven live clocks by
+  \(\ell=7\). The clocks \(i/8\), \(1\le i\le7\), attain this for
+  quadrature: the weights are
+  \((460,-954,2196,-2459,2196,-954,460)/945\). For \(0\le k\le7\)
+  their numerator dot product with \((1^k,\ldots,7^k)\) is
+  \(945\cdot8^k/(k+1)\).
+
+These checks are moment rules only. The terminal forcing contributes
+\(O(p)\) stages in the construction. The obstruction does not change
+the leading \(4/3\) upper coefficient or the \(1/3\) word lower
+coefficient.
+
 ## Earlier one-sided bound, verified in Lean
 
 The [zero-stage bound](DIRK-ZERO-STAGE-ANCHOR.md) needs only the order

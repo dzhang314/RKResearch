@@ -182,19 +182,15 @@ def four_score_norm():
     assert len(set(roots))==6 and all(t not in (0,1) for t in roots)
     assert all(sum(int(a.p)*pow(int(a.q),-1,prime)*pow(t,k,prime)
                    for (k,),a in cert.terms())%prime==0 for t in roots)
-    groups=origin_role_products(roots+[1],lambda *v:core(*v)%prime)
-    products=[prod(g)%prime for g in groups]
-    assert products==[25755,32781,5263,7793]
-    print(f"Four reduced norm factors nonzero at tau=0 mod {prime}; products={products}")
+    value=norm_product(roots,lambda *v:core(*v)%prime,prime)
+    assert value==25755
+    print(f"180 reduced factors nonzero at tau=0 mod {prime}; product={value}.")
 
-def origin_role_products(labels,value):
-    groups=[[],[],[],[]]
-    for t,u in combinations(labels,2):
-        for w,x in permutations([i for i in labels if i not in (t,u)],2):
-            role=1 if 1 in (t,u) else 2 if w==1 else 3 if x==1 else 0
-            groups[role].append(value(t,u,w,x))
-    assert [len(g) for g in groups]==[180,120,60,60] and all(all(g) for g in groups)
-    return groups
+def norm_product(labels,evaluate,prime):
+    factors=[evaluate(t,u,w,x) for t,u in combinations(labels,2)
+             for w,x in permutations([i for i in labels if i not in (t,u)],2)]
+    assert len(factors)==180 and all(factors)
+    return prod(factors)%prime
 
 def leading_norm_check():
     # Five bounded roots tend to reflected J5. None marks the escaping root.
@@ -214,10 +210,9 @@ def leading_norm_check():
         difference=sum((-1)**(degree-j)*comb(degree,j)*core(*(v[:i]+(j,)+v[i+1:]))
                        for j in range(degree+1))
         return difference*pow(factorial(degree),-1,prime)%prime
-    groups=origin_role_products(limit+[None,1],top)
-    products=[prod(g)%prime for g in groups]
-    assert products==[1972,98,142,675]
-    print(f"Exact leading coefficients of the four norms mod {prime}: {products}.")
+    value=norm_product(limit+[None],top,prime)
+    assert value==1972
+    print(f"Leading coefficient of the degree-330 norm mod {prime}: {value}.")
 
 def origin_pool_check():
     # With zero origin pool, the six scored nodes are shifted Legendre.
@@ -230,9 +225,9 @@ def origin_pool_check():
     assert len(set(roots))==6 and all(t not in (0,1) for t in roots)
     assert all(sum(int(a.p)*pow(int(a.q),-1,prime)*pow(t,k,prime)
                    for (k,),a in cert.terms())%prime==0 for t in roots)
-    groups=origin_role_products(roots+[1],lambda *v:core(*v)%prime)
-    assert prod(prod(g)%prime for g in groups)%prime==444
-    print(f"Zero origin pool: all four shifted-Legendre groups nonzero mod {prime}.")
+    value=norm_product(roots,lambda *v:core(*v)%prime,prime)
+    assert value==24
+    print(f"Zero origin pool: shifted-Legendre norm nonzero mod {prime}; product={value}.")
 
 def fixed_unit_check():
     prime=787
@@ -282,6 +277,65 @@ def fixed_unit_check():
     assert product==671 and res_product*res_product%prime==361
     print(f"Fixed unit pencil: {count} reduced factors and {resultants} coprime tests nonzero mod {prime}.")
 
+def fourth_amplitude_check():
+    a,y,t=s.symbols("a y t")
+    j5,j6=[s.Poly(j.as_expr().subs(X,1-y),y) for j in (J5,J6)]
+    assert s.gcd(j5,j6).degree()==0
+    pencil=j6.as_expr()*j5.eval(t)-j5.as_expr()*j6.eval(t)
+    other=s.Poly(pencil,y).exquo(s.Poly(y-t,y))
+    hull=y**3-a*y**2+(a*t-s.Rational(9,10)*t**2)*y-a*t**2/6+t**3/5
+    r=s.Poly(s.rem(other.as_expr(),hull,y),y)
+    e=[s.cancel(r.nth(i)).as_numer_denom()[0] for i in range(3)]
+    r01,r02=[s.resultant(e[0],e[i],a) for i in (1,2)]
+    assert r01!=0 and r02!=0
+    assert s.Poly(s.gcd(r01,r02),t).monic()==s.Poly(j5.eval(t)**3,t).monic()
+    print("Zero fourth reverse amplitude excluded for the scored pencil.")
+
+def later_clean_indicator_check():
+    x,t=s.symbols("x t")
+    j5,j6=J5.as_expr(),J6.as_expr()
+    chi=X*j5
+    divider=j6*j5.subs(X,t)-j5*j6.subs(X,t)
+    Q=s.Poly(divider,X).exquo(s.Poly(X-t,X)).as_expr()
+    J=s.integrate(X*Q,X)
+    assert J.subs(X,0)==0
+    cross=chi.subs(X,t)*J.subs(X,x)-chi.subs(X,x)*J.subs(X,t)
+    e,den=s.cancel(cross/x).as_numer_denom()
+    assert not den.free_symbols
+    result=s.resultant(Q.subs(X,x),e,x)
+    factors=s.factor_list(result)[1]
+    assert sorted((s.degree(f,t),e) for f,e in factors)==[(1,5),(1,5),(5,5),(10,1),(40,1)]
+    polys={(s.degree(f,t),e):s.Poly(f,t) for f,e in factors if s.degree(f,t)>1}
+    assert polys[5,5].monic()==s.Poly(j5.subs(X,t),t).monic()
+    assert result.subs(t,0)==result.subs(t,1)==0
+    assert polys[10,1].count_roots(-s.oo,s.oo)==0
+    R40=polys[40,1]
+    possible=set(range(41))
+    for prime,shape in [(19,[9,12,19]),(23,[1,5,34])]:
+        f=s.Poly(R40.as_expr(),t,modulus=prime)
+        pieces=f.factor_list()[1]
+        assert f.degree()==40 and all(e==1 for _,e in pieces)
+        assert sorted(g.degree() for g,_ in pieces)==shape
+        sums={0}
+        for degree in shape:
+            sums|={u+degree for u in sums}
+        possible&=sums
+    assert possible=={0,40}
+
+    prime,lam=593,330
+    assert int(R40.LC())%prime and int(R40.eval(lam))%prime==0
+    assert int(R40.diff().eval(lam))%prime
+    def ev(f,a):
+        n,d=s.fraction(f.subs(X,a))
+        return int(n)*pow(int(d)%prime,-1,prime)%prime
+    tau=-ev(j6,lam)*pow(ev(j5,lam),-1,prime)%prime
+    clean=[49,54,294,330,406,488]
+    assert tau==70 and len(set(clean))==6 and all(a not in (0,1) for a in clean)
+    assert all((ev(j6,a)+tau*ev(j5,a))%prime==0 for a in clean)
+    value=norm_product([(1-a)%prime for a in clean],lambda *v:core(*v)%prime,prime)
+    assert value==495
+    print(f"Later clean indicator excluded: degree-40 factor has norm {value} at its good place mod {prime}.")
+
 if __name__=='__main__':
     quadratic()
     cubic()
@@ -289,3 +343,5 @@ if __name__=='__main__':
     leading_norm_check()
     origin_pool_check()
     fixed_unit_check()
+    fourth_amplitude_check()
+    later_clean_indicator_check()

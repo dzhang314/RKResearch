@@ -942,46 +942,44 @@ of those labels, of degree at most eleven). Thus the monic
 scalar relation is \(F=X(J_6+\tau J_5)\). This does not require
 any mask or phase copies.
 
-If the unit scores, the parameter must be
-\(\tau=-J_6(1)/J_5(1)=-7/26\), treated below. Otherwise take
-products of the reduced factor over the unordered first pair
-and ordered third and fourth labels from the six reflected
-pencil roots and the fixed reflected origin \(1\). Split them
-by the role of that fixed label, so every product is separately
-symmetric in the six moving roots:
+The literal origin cannot occur among the first four reverse
+scores. On clock zero the local image of \(E_6\) is the sum of
+the constant and the pure trace, and it equals the corresponding
+trace of \(K^\perp\). The ordinary row on that clock annihilates
+the pure trace: apply \(BF_6\subset K\) to the clock projection
+of the constant. The literal first read also annihilates every
+pure and reads the constant as one. Thus the local ordinary
+row is its pool times the literal first read. The earliest
+reconstruction retains that first read; any other individual
+score at clock zero vanishes. In reverse the origin comes after
+all six distinct nonzero labels. The scored-unit case below
+excludes the remaining possibility of a reflected zero.
 
-| Reflected origin | Factors | Degree in \(\tau\) | Value at \(\tau=0\bmod40849\) | Leading coefficient mod 2267 |
-|---|---:|---:|---:|---:|
-| Absent | 180 | 330 | 25755 | 1972 |
-| In the first pair | 120 | 160 | 32781 | 98 |
-| Third | 60 | 80 | 5263 | 142 |
-| Fourth | 60 | 90 | 7793 | 675 |
-
-For each row, count the occurrences of a given moving root in
-the first pair, third and fourth positions with weights
-\(3,3,2\). The counts are respectively \((60,30,30)\),
-\((20,20,20)\), \((20,0,10)\), and \((20,10,0)\).
-These give the individual-degree ceilings in the table.
+It therefore suffices to use the product of the reduced factor
+over the unordered first pair and ordered third and fourth labels
+of the six reflected pencil roots. There are 180 factors and
+the product is symmetric. Each root occurs in the first pair,
+third and fourth positions 60, 30 and 30 times, respectively;
+the individual degree bound is \(3\cdot60+3\cdot30+2\cdot30=330\).
 A symmetric polynomial with individual degree at most \(D\)
-is a polynomial in elementary symmetric functions of ordinary
-degree at most \(D\): eliminate its lexicographically leading
-sorted exponents \(\lambda_i\) by the product
-\(e_1^{\lambda_1-\lambda_2}\cdots e_6^{\lambda_6}\), whose
-ordinary \(e\)-degree and individual root degree are at most
-\(\lambda_1\le D\). Here each \(e_i\) is affine in \(\tau\).
-The [shared replay](q3-r3-clean-jacobi.py) verifies that the
-degree ceilings are attained. As \(|\tau|\) grows, five roots
-converge to the five simple reflected \(J_5\) roots and the
-remaining one is \(\tau+O(1)\), by the \(Y^5\) coefficient
-\(-\tau-36/13\) of the monic reflected pencil. For each factor
-with the escaping root, take its top coefficient in that slot;
-otherwise evaluate at the limiting roots. These four leading
-products are nonzero modulo the split prime 2267 for reflected
-\(J_5\). The replay separately confirms the \(\tau=0\) products
-modulo 40849. Thus the exact enumeration can use four
-polynomials of degree at most 330, rather than one larger
-one. The modular values certify polynomial degrees and
-nonvanishing, not absence of real candidates.
+has ordinary elementary-symmetric degree at most \(D\):
+eliminate its lexicographically leading sorted exponents
+\(\lambda_i\) by \(e_1^{\lambda_1-\lambda_2}\cdots e_6^{\lambda_6}\),
+whose elementary-symmetric and individual root degrees are
+at most \(\lambda_1\le D\). Since each \(e_i\) is affine in
+\(\tau\), the reduced product has degree at most 330 in \(\tau\).
+
+The [shared replay](q3-r3-clean-jacobi.py) proves the degree is
+exactly 330. As \(|\tau|\) grows, five roots converge to the five
+simple reflected \(J_5\) roots and the remaining one is
+\(\tau+O(1)\), by the \(Y^5\) coefficient \(-\tau-36/13\) of the
+monic reflected pencil. For each factor with the escaping root,
+take the leading coefficient in that slot; otherwise evaluate
+at the limiting roots. This leading product is \(1972\ne0\)
+modulo the split prime 2267 for reflected \(J_5\).
+The value at \(\tau=0\) is \(25755\ne0\) modulo 40849.
+These checks establish degree and nonvanishing, not absence
+of real candidates.
 
 For example, \(BF_6\subset K\) is automatic in the \(r=4\)
 case above from the paid \(\mathbf wP_3\), before any global
@@ -991,16 +989,63 @@ assumption. This proves finiteness of possible scored clock
 sets in these cases; it neither isolates all real parameters
 nor excludes all tableaux.
 
+### Exact reconstruction: 80 real parameter values
+
+Use \(T\coloneqq26\tau/7\), so the reflected numerator pencil is
+\(1716J_6(1-Y)+462T J_5(1-Y)\), with constant leading
+coefficient 1716. The no-origin norm is now available as a
+[compressed exact integer polynomial](q3-r2-norm330-coeffs.json.gz),
+in primitive form. It is irreducible of degree 330 over
+\(\mathbb Q\), and its 80 distinct real roots are enclosed by
+the [rational brackets](q3-r2-norm330-real-boxes.json). These are
+possible scalar parameters, not 80 candidate tableaux or an
+assertion that each root admits physical scores.
+
+Here is why the reconstruction is exact. The elementary-symmetric
+degree bound above shows that scaling by \(1716^{330}\) clears the
+integer denominators. On \(|T|=1\) every nonleading coefficient
+of the numerator pencil has modulus at most 6000, giving root
+radius less than 5. The reduced factor has coefficient
+\(\ell^1\) norm 244 and total degree six, so each scaled norm
+coefficient is bounded by \(1716^{330}(244\cdot 5^6)^{180}\)
+using the unit-circle coefficient bound. At prime 400009 the
+replay Hensel-lifts 331 split interpolation fibres modulo
+\(400009^{403}\), with unit node differences. This modulus
+exceeds twice the bound, so balanced interpolation recovers
+the integer coefficients uniquely. Four reserved fibres
+and the old nonzero evaluation at \(\tau=0\bmod40849\)
+are checked separately. The compression changes only the
+storage, not the pinned digest of the uncompressed coefficients.
+
+At primes 17, 19 and 23 the primitive polynomial keeps degree
+330 and the exact, squarefree factor-degree lists are,
+respectively, \((4,24,33,130,139)\), \((14,19,49,248)\), and
+\((2,3,6,19,20,52,228)\). A proper rational factor's degree
+would have to be a subset sum in all three lists, but the
+intersection is only 0 and 330. This proves irreducibility.
+Exact integer real-root isolation gives 80 roots. The replay
+uses integer bit lengths for every base-two logarithm in the
+isolation bound. The stored brackets are disjoint and each
+has opposite endpoint signs under exact integer evaluation.
+
+Run `python3 -B q3-r2-norm330-exact.py` for reconstruction
+and the digest check (it writes nothing by default). Run the
+same script with `--verify --isolate` for the modular
+irreducibility checks and the complete real count with
+bracket validation (SymPy required). The polynomial applies
+to the actual origin chronology and the scored-unit exclusion
+here; the broader four-score discrepancy lemma alone does
+not make any clock set realizable.
+
 ### The origin must have a nonzero ordinary pool
 
 If the origin's ordinary pool were zero, the six nonzero
 scored labels alone would integrate all polynomials through
 degree eleven. Their monic hull would then be the shifted
 Legendre polynomial of degree six (orthogonal for \(dX\)),
-namely \(J_6+(3/13)J_5\). The same four exact norm tests
-on this fixed pencil rule it out: the six reflected roots
-split modulo 479, and all 420 reduced factors, including
-the optional reflected origin, are nonzero (product 444).
+namely \(J_6+(3/13)J_5\). The exact norm on this fixed pencil rules it out: the six
+reflected roots split modulo 479 and all 180 reduced factors
+are nonzero (product 24).
 This is nonvanishing at an exact rational parameter, not
 an inference from a failed finite-field tableau search.
 Hence the origin's total output weight cannot vanish,
@@ -1093,3 +1138,81 @@ moments. The [actual early-only marker
 veto](../erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#1-broad-ingress-noninvariance-and-the-true-forward-marker)
 excludes it. This removes the scored-unit exception without
 any fitted-degree or flat-grade-seven assumption.
+
+
+### The fourth reverse score has nonzero discrepancy amplitude
+
+In the actual scope above, the first four distinct reverse scores
+are all on nonzero primal roots of the pencil, and none is at the
+unit. Suppose the fourth has reflected clock \(s\) and zero
+\(z\)-amplitude. With \(H\) the monic cubic hull of the first
+three labels, the paid tests \(H,YH\) kill every strict predecessor
+and therefore give \(JH(s)=J(YH)(s)=0\). Solving the two linear
+conditions at \(s\ne0\) writes the hull in the form
+\[
+H(Y)=Y^3-aY^2+(as-9s^2/10)Y-as^2/6+s^3/5.
+\]
+Let \(j_i(Y)\coloneqq J_i(1-Y)\) denote the reflected Jacobi
+polynomials (here \(J_i\) with an index is the polynomial, not
+the primitive \(J\)). The four labels are pencil roots, and
+\(j_5(s)\ne0\) by adjacent coprimality. Thus \(H\) divides
+\[
+\frac{j_6(Y)j_5(s)-j_5(Y)j_6(s)}{Y-s}.
+\]
+Both divisions are by monic polynomials. The shared exact
+replay takes the three remainder coefficients \(e_0,e_1,e_2\)
+and computes the gcd of the two resultants
+\(\operatorname{Res}_a(e_0,e_1)\), \(\operatorname{Res}_a(e_0,e_2)\).
+It is a nonzero constant times \(j_5(s)^3\) in characteristic
+zero. No specialization can give a finite common \(a\)
+without annihilating both Sylvester determinants, even if
+a leading coefficient drops. This contradicts \(j_5(s)\ne0\).
+So all four reverse score ratios are defined in this scope.
+
+### A genuine clean indicator cannot occur after the first nonzero reveal
+
+This restriction uses the actual clean phases and their grade-seven
+pure error line \(\mathbb R\chi\), with \(\chi=XJ_5\). Suppose the
+indicator of a nonzero, nonunit clean clock \(\lambda\) is genuine
+in \(E_6\), and another nonzero clean reveal \(x\) precedes it.
+The indicator's scalar interpolation model is proportional to
+\(XQ_\lambda(X)\), where
+\[
+Q_\lambda(X)\coloneqq
+\frac{J_6(X)J_5(\lambda)-J_5(X)J_6(\lambda)}{X-\lambda}.
+\]
+Its actual advance vanishes at the two earliest clean representatives
+\(x,\lambda\) by strictness. The same grade-seven pure coefficient
+therefore gives
+\[
+ \chi(\lambda)J[XQ_\lambda](x)
+       -\chi(x)J[XQ_\lambda](\lambda)=0,\qquad Q_\lambda(x)=0.
+\]
+The exact univariate elimination in \(x\) has only the factors
+\(\lambda^5,(\lambda-1)^5,J_5(\lambda)^5\) and factors of degrees
+ten and forty. The degree-ten factor has no real roots. The
+degree-forty factor is irreducible: its squarefree modular factor
+degrees \(9,12,19\) at 19 and \(1,5,34\) at 23 have no common
+proper subset sum. All leading degrees survive both reductions.
+
+At the place \(\lambda=330\bmod593\) of that degree-forty factor,
+\(J_5(\lambda)\) is a unit and the associated \(\tau\) reduces
+to 70. All six pencil roots are distinct mod 593 and the
+degree-330 norm evaluates to \(495\bmod593\) in the reduced
+normalization. This rules out **every** real root of the
+degree-forty factor: if a characteristic-zero root were
+admissible, the irreducible factor would divide the norm with
+\(\tau=-J_6(\lambda)/J_5(\lambda)\) after clearing the denominator.
+Its leading coefficient is a unit at 593, so the divisibility
+would force a zero at the checked residue. This is not an
+assumption that an arbitrary real root reduces to 330.
+
+In particular, when the affine divisor has a root \(\lambda\)
+at which the head coefficient \(Q_j(\lambda)=0\) (for \(j=3\)
+or \(5\)), a genuine indicator is available: divide the two
+polynomials \(F,Q_j\) by \(X-\lambda\), normalize by \(F'(\lambda)\)
+and clear the mask by \(U\). On heads the remaining numerator
+is a multiple of their hull. The degrees are at most six and
+\(j-1\), so the lift is genuinely \(E_6\), also at a shared
+clock. It can only occur at the origin or the first nonzero
+forward clean reveal. The scored unit was already excluded.

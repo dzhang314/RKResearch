@@ -1,0 +1,100 @@
+{
+  "authored_source_sha256": {
+    "export-primitive-terminal-grid.py": "fa33554ef0df172bf080b63d0b8d7ef2c4f431ac1fe798bfb0304e3ffd07b09c",
+    "src/AuditSDIRK8PrimitiveTerminalGrid.lean": "15cda3eb86b1c14f10dced8a366bf8380444c2f6a3c54cc2ef2348773b25c769",
+    "src/RKCert/ReviewedNative/IntegerPolyGridObservation.lean": "a86b69516a379e7b9791c4f8c90278e6c7d41395002a472a5fc5275a7a1821a0"
+  },
+  "compile_and_kernel_order": [
+    "RKCert.ReviewedNative.IntegerPolyGridObservation",
+    "AuditSDIRK8PrimitiveTerminalGrid",
+    "RKCert.ReviewedNative.SDIRK8PrimitiveTerminalData",
+    "TerminalGridGate0",
+    "TerminalGridGate1",
+    "TerminalGridGate2",
+    "TerminalGridGate3",
+    "TerminalGridGate4",
+    "TerminalGridComplete"
+  ],
+  "declaration": "RKResearch.Certified.SDIRK8ACWordWitness.PrimitiveCTerminal.terminal_read_checked",
+  "generated_source_sha256": {
+    "src/RKCert/ReviewedNative/SDIRK8PrimitiveTerminalData.lean": "78b097ff0f1df882d7a9c86a395bc870540dc34335b4af2252c5f7ff664d6747",
+    "src/TerminalGridComplete.lean": "d86cc68138ad6081f66607f8932b4307868d6fbb0a03ad2649504d64be85de37",
+    "src/TerminalGridGate0.lean": "b5970976c429a4dc11abdcbd3d16d24076992f4632ffc5f73f67cf48c8b399a9",
+    "src/TerminalGridGate1.lean": "e90f564f9d65bbc576493e47f6b9cc38290cf99066011fa5972a9b11c02667f7",
+    "src/TerminalGridGate2.lean": "ac03d9fab1c39c1371d37d3e83a2b9fa23bae502e4a826fa8c8cb1490bc20939",
+    "src/TerminalGridGate3.lean": "ad8a5f658b17f2c90ac00a2b6bf8e55ef439526988cd533acb97c55866baf092",
+    "src/TerminalGridGate4.lean": "650c40eed433686d41b207922a7c9ea4442fc30fbf3830d18031d45ee9f67db5"
+  },
+  "grid": {
+    "blocks": 5,
+    "maximum": 27,
+    "maximum_integer_bits": 10867,
+    "minimum": -27,
+    "points_per_block": 11
+  },
+  "grouped_c_receipt_sha256": "5acd375da7dfbdd3f60d5770f4b3a51e97b18305e5bc7e3f9b977697ca3bd92d",
+  "not_checked": [
+    "actual E factor interpretation",
+    "legacy positive scalars",
+    "reciprocal correctness",
+    "selected real root",
+    "full tableau order",
+    "Lean 4.37 RC"
+  ],
+  "pins": {
+    "4.34.1": {
+      "kernel_logs_sha256": {
+        "AuditSDIRK8PrimitiveTerminalGrid": "3e1c1cdfb26d48d4bfd1ab86efc1182a314cdbeaddb25a2359af2b944980c5bd",
+        "RKCert.ReviewedNative.IntegerPolyGridObservation": "f5742e7d410228aa42ed48b50372187b6fcfe7655af680fbd22695b0e6aaadca",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveTerminalData": "ac0b64c32048ea340b67dc152597686568476f0922bf907e585539a5d9d1c084",
+        "TerminalGridComplete": "ebe8eccd0ac856e4794d15ef4780a2d346c3a0003d72bb5e0049a672f06c0271",
+        "TerminalGridGate0": "6a787d6969abad745ededaf19cbb8aed78b095c09119ad792f6ba1978acbe8da",
+        "TerminalGridGate1": "f48571e89b8b0662590d03118175723f4e123d1e9cc8b355fb0b3c9968a46007",
+        "TerminalGridGate2": "d3a3448c38a9c0c7d2aa312b83a1d1ae4187243cf7f2b44b8f7e29f9b417ee90",
+        "TerminalGridGate3": "45804801794a07919614e2b00bc4c0c0c0850a0c054c160d68eba54760b07113",
+        "TerminalGridGate4": "b0a3629c6eac1bc48a5064b22e4098075f34f716bd517e45cf13f73e6aec9677"
+      },
+      "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "produced_oleans_sha256": {
+        "AuditSDIRK8PrimitiveTerminalGrid": "1c1a4b2f1ff7a0316339fd0f60cf685ad99ca483bbe8a6cefc5ab71ec53601b0",
+        "RKCert.ReviewedNative.IntegerPolyGridObservation": "fe3fd139f0cc7f2a25968eaab86f82bc6362886c7068baf52a2186e716606d33",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveTerminalData": "fafa60b1ebf2ed99f05fa9188f5468f923c04e6ed828d81148cefbf73125d40b",
+        "TerminalGridComplete": "1dde43fb981a30e53e2fa8d0e7f423f15f9ccd6d6cf4f4835078ee6a880dea21",
+        "TerminalGridGate0": "c252485ca503164a126a8995ef28ebdb5bd17c9e547b44a56dac19e7a4b7a165",
+        "TerminalGridGate1": "0ceb2788edeb12793834d6451dc99e1e498263b0f7a7ae7d59f472c36510c90b",
+        "TerminalGridGate2": "4455b7d579cb680ca1d9e02e308dddd157397d3c78a7ecfb846126a8c367eb71",
+        "TerminalGridGate3": "fa67bbf2a30f7da34c106e1ef52215efd0222721f23d0c8c947ab6c6a25c28b3",
+        "TerminalGridGate4": "eb7a2d881ecf6cb41db25354b601788533d43287fb7c222cc0934b9f069f043f"
+      }
+    },
+    "4.36.0": {
+      "kernel_logs_sha256": {
+        "AuditSDIRK8PrimitiveTerminalGrid": "3e1c1cdfb26d48d4bfd1ab86efc1182a314cdbeaddb25a2359af2b944980c5bd",
+        "RKCert.ReviewedNative.IntegerPolyGridObservation": "f5742e7d410228aa42ed48b50372187b6fcfe7655af680fbd22695b0e6aaadca",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveTerminalData": "ac0b64c32048ea340b67dc152597686568476f0922bf907e585539a5d9d1c084",
+        "TerminalGridComplete": "ebe8eccd0ac856e4794d15ef4780a2d346c3a0003d72bb5e0049a672f06c0271",
+        "TerminalGridGate0": "6a787d6969abad745ededaf19cbb8aed78b095c09119ad792f6ba1978acbe8da",
+        "TerminalGridGate1": "f48571e89b8b0662590d03118175723f4e123d1e9cc8b355fb0b3c9968a46007",
+        "TerminalGridGate2": "d3a3448c38a9c0c7d2aa312b83a1d1ae4187243cf7f2b44b8f7e29f9b417ee90",
+        "TerminalGridGate3": "45804801794a07919614e2b00bc4c0c0c0850a0c054c160d68eba54760b07113",
+        "TerminalGridGate4": "b0a3629c6eac1bc48a5064b22e4098075f34f716bd517e45cf13f73e6aec9677"
+      },
+      "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "produced_oleans_sha256": {
+        "AuditSDIRK8PrimitiveTerminalGrid": "52dfb543fd6ebcc7501b640ea3d7835b18ee249cecac17bd312d5ec0207a9982",
+        "RKCert.ReviewedNative.IntegerPolyGridObservation": "621cadd04bc7896c7f1216e9997fe81df5627cc08e4d8d9060e53703589f390d",
+        "RKCert.ReviewedNative.SDIRK8PrimitiveTerminalData": "c59505bd45f60a792704fa1d6382375debd0c6137dfc23080f3eb57fac39eede",
+        "TerminalGridComplete": "b7a63a82c597c7010b78a335cd0aaf6d2332e38589d0810ce74cbd1dbb9c8a53",
+        "TerminalGridGate0": "d4b1a7e96c0631daf09b314bae880e66f81d46b5e6ce1d822a6be5e5df2800e6",
+        "TerminalGridGate1": "3442086a5689d757da4093d9a91554d27a162874ca03628252fd70c66f68659d",
+        "TerminalGridGate2": "a71949682c939fc2832761ea5249c42381620c44e00e9c1222ae8d2212586d8e",
+        "TerminalGridGate3": "3e8ee10f944db45abe470dc3ca61e30239bd862505a82d388633f141732a193f",
+        "TerminalGridGate4": "23bc2bae108df12e7432192aca77e0da8a060c59a6a5854a6fdf42da8d74231e"
+      }
+    }
+  },
+  "scope": "eval(C0)*eval(E0)=tau0 at any root of P over a commutative ring",
+  "source_base": "2a281e12e9afa737d83170505254f54d8682fc84"
+}

@@ -116,6 +116,9 @@ for endpoint in Audit11 Audit11Witness Audit13; do
 done
 ~~~
 
+The [exactness criterion and examples](../../../research/canonical-rk-realization/EXACT-ORDER-WITNESSES.md)
+explain when one or several next-grade witnesses are necessary.
+
 The recorded checks are targeted module replays with matching Lean
 and Mathlib versions, not a whole-package build. For another pin,
 use its corresponding dependency checkout and toolchain together.

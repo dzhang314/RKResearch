@@ -132,3 +132,21 @@ After replaying both sets with the same pin, run
 `replay_modules AuditSDIRK8CenterJoin`. The one-file join compiled
 warning-free and passed kernel replay on both Lean versions. See
 the [join receipt](CENTER-JOIN-REPLAY.json).
+
+## The reflected nodal-product identity
+
+The [standalone orbital lemma](src/AuditSDIRK8OrbitalDenominatorProduct.lean)
+groups the five leading nodal rows of a reflected ten-clock list.
+The twenty ordered pairs give the factor $4^{20}$, and the ten
+reversed pairs give a positive sign. The fixed-head factors and the
+seven centered factors stay visible. The identity is division-free
+and needs neither distinct clocks nor a field.
+
+It does not yet connect the symbolic identity to the cleared
+polynomial evaluations or certify the inverse. The one source
+compiled warning-free and passed kernel replay on both pins; see the
+[orbital receipt](ORBITAL-REPLAY.json). It imports only Mathlib.
+With `PACKET`, `WORK`, and the pinned Mathlib paths set as above, place the
+one source in `$WORK/src`, create `$WORK/lib`, and run
+`replay_modules AuditSDIRK8OrbitalDenominatorProduct`. No data generation
+or other packet module is needed for this check.

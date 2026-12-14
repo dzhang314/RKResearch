@@ -1,0 +1,149 @@
+{
+  "checks": {
+    "compile_logs_empty": true,
+    "kernel": "leanchecker --verbose",
+    "lean": "-M 2048 -j1 -DwarningAsError=true",
+    "resource_caps": {
+      "disk_growth_bytes": 150000000,
+      "lean_jobs": 1,
+      "lean_memory_MiB": 2048,
+      "min_free_per_mount_bytes": 1073741824,
+      "rss_watchdog_GiB": 1.55,
+      "seconds_per_compile_or_kernel": 90
+    }
+  },
+  "closure": {
+    "direct_mathlib": 4,
+    "first_party": 1,
+    "fresh": 1,
+    "reused_first_party": 0
+  },
+  "declaration": "RKResearch.Certified.SDIRK8ACWordWitness.mirrored_head_orbital_product",
+  "direct_imports": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring"
+  ],
+  "not_checked": [
+    "evaluation bridge to the cleared polynomials",
+    "full determinant or inverse",
+    "root selection",
+    "tableau or order",
+    "Lean 4.37 RC"
+  ],
+  "original_dual_receipt_sha256": "e7162f29b89e7e70183dd9947be23607c5cd7726315dacfd01020a3d11c53a63",
+  "pins": {
+    "4.34.1": {
+      "artifact_ledger_sha256": "df9e0a8f6be69a9e311bd1c96422c8be4e704433776b0948649c1a03f97fdde0",
+      "compile_seconds": 3.091,
+      "direct_imports": {
+        "Mathlib.Algebra.BigOperators.Fin": {
+          "artifacts_sha256": {
+            "Mathlib/Algebra/BigOperators/Fin.olean": "beffc6565902630cc3603b2fa9a45fe22d6136d366b9bd9736beeff736bacda9",
+            "Mathlib/Algebra/BigOperators/Fin.olean.private": "f13b331006098879e6c6a4e3110166e53d50f79179265699c7ba1d67ced211b1",
+            "Mathlib/Algebra/BigOperators/Fin.olean.server": "4006c0a836a73465f2ac9efba84b809dd66ef588a2f4545dbddf9ee2f1a45127"
+          },
+          "source_sha256": "798914333dd97eada9032afc50a9106cc5cf481b57477c4a6f198220ffd17304"
+        },
+        "Mathlib.Tactic.FinCases": {
+          "artifacts_sha256": {
+            "Mathlib/Tactic/FinCases.olean": "e80fb01a9bef8506a127fac53604c59cb50a43ead804ed43a601c85931d898d3",
+            "Mathlib/Tactic/FinCases.olean.private": "57a3ff4d1a6ac701a740d4b977fa3f24616ec7ace849be5012fb5f2247b97d24",
+            "Mathlib/Tactic/FinCases.olean.server": "84273005a36a7dcfe82e69213292216e40d604dc5b849a8f593bc2c22778accc"
+          },
+          "source_sha256": "a7ecb037ebbeb09cb9d5460012119e2ce37d3db65361353f50ea200a26bf4d97"
+        },
+        "Mathlib.Tactic.NormNum": {
+          "artifacts_sha256": {
+            "Mathlib/Tactic/NormNum.olean": "325bbf27940bd90c94aafe405e154131ffec26fccef767b5d1206148c8c239f9",
+            "Mathlib/Tactic/NormNum.olean.private": "db0182f53e810d7ffc0dc49cdc6e2c96a6cd1a13e1081e29ccff3e5917854f82",
+            "Mathlib/Tactic/NormNum.olean.server": "50c69c3b7802042769b10cd792b2667b923fd34afaea98e446eeaa0ff9132f95"
+          },
+          "source_sha256": "dca9500572c6d887000f3de17c7145b53bf35233afc1ad8026cca908cec7a2fe"
+        },
+        "Mathlib.Tactic.Ring": {
+          "artifacts_sha256": {
+            "Mathlib/Tactic/Ring.olean": "301e95fbad73634f1e47fe918723c2d5443cec154d15622c3475e766e9405077",
+            "Mathlib/Tactic/Ring.olean.private": "1e6ea493507e19ba0b83ef29df46046f7d877031344abeab2f36b92869bfda26",
+            "Mathlib/Tactic/Ring.olean.server": "3e71f635c6460f93f7e1452b88b5de8660b953448dcc66dfacad7ae7392225d1"
+          },
+          "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+        }
+      },
+      "kernel_log_sha256": "783f511e1a70484048b145bfdff119564a2a39298f4ffd89b0da49acd0f98019",
+      "kernel_peak_rss_kib": 1491672,
+      "kernel_seconds": 5.518,
+      "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+      "leanchecker_binary_sha256": "ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe",
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "original_lock_sha256": "b69ea7b09aa5454c4a1f90e44cf90b10d257f184f9691d7dd697f9fda01443bf",
+      "original_manifest_sha256": "87ac8a3cc0847e58da8d703ad356feb62536f9d3955575a417e44cd57c06c936",
+      "original_receipt_sha256": "1c75063df80cd911143e6bc184a6d9fc826af53df2dbba71e0ea49b492dd4ab9",
+      "status": "PASS"
+    },
+    "4.36.0": {
+      "artifact_ledger_sha256": "18b9f72c8a2b70bd347935aaf9714b21d282f8cdcf91da023596802eb4a01e00",
+      "compile_seconds": 4.854,
+      "direct_imports": {
+        "Mathlib.Algebra.BigOperators.Fin": {
+          "artifacts_sha256": {
+            "Mathlib/Algebra/BigOperators/Fin.olean": "de36820757af309e8fb53e397b3d6df6b69bf1608f57537e828cf1859f5f96a4",
+            "Mathlib/Algebra/BigOperators/Fin.olean.private": "5bc59eab61d9ebe6825dfa517df50c2c451d3283cb9e122b0fd66dd2de8fad1b",
+            "Mathlib/Algebra/BigOperators/Fin.olean.server": "cdd2af85899d1bf913401e5bf2e550f3fd06934acc16f5b15f7915719dd7b005"
+          },
+          "source_sha256": "b68854ca28f56de8a58284ae90ae2fc07887b75c720ad6e3a81fd58e6340da50"
+        },
+        "Mathlib.Tactic.FinCases": {
+          "artifacts_sha256": {
+            "Mathlib/Tactic/FinCases.olean": "1271d87647c93114aae7c6ba99e16248dd0b29a69cc90d0a5d541e183cbe513f",
+            "Mathlib/Tactic/FinCases.olean.private": "e5cfb1905ab6951e9bee60a6a8532df42c71c3c72d595a73a6b5122d6124029e",
+            "Mathlib/Tactic/FinCases.olean.server": "7ebd8d3bd83aaa2a3be7a5b8a234ffa995de12f2c58f04eda0507a589740d413"
+          },
+          "source_sha256": "6e7169614b2cf5eccb0f2a520d2f36030ed5384b633277b61b54a5e9dc490ac0"
+        },
+        "Mathlib.Tactic.NormNum": {
+          "artifacts_sha256": {
+            "Mathlib/Tactic/NormNum.olean": "480ebc7f2e8d9370016d90be1babe5c26d8bfa3f597e0fa8fcd718528133826c",
+            "Mathlib/Tactic/NormNum.olean.private": "e080a9e474f4eaaff64e6768242260b8f896144c99a48e5eb72a92bad778695a",
+            "Mathlib/Tactic/NormNum.olean.server": "f3c7fddfd3679453a935f0fbad1c87346e6e4f5b1bd15d28631835e5cad722e5"
+          },
+          "source_sha256": "e8518656033db0bf6ad08bcde2b251dcfbb6a0c77f6e51ba67ef93232f29b51c"
+        },
+        "Mathlib.Tactic.Ring": {
+          "artifacts_sha256": {
+            "Mathlib/Tactic/Ring.olean": "a8692039dfd1a85e1a1f422f0f9d6ec69ccc4ba24e829b034f94c2e435e815f4",
+            "Mathlib/Tactic/Ring.olean.private": "a89a7272f9de266cf8fb1b32a5398046d62392ae4cdfda141a8f925078afe1d9",
+            "Mathlib/Tactic/Ring.olean.server": "23337820527ec7d3ae8d8069f8e7de7e30035cddac0a122c88cddc13e2693847"
+          },
+          "source_sha256": "1e849bf79141f242dd92d5a39c69b715b6db24737b88c1c8bf139d28c5c56457"
+        }
+      },
+      "kernel_log_sha256": "783f511e1a70484048b145bfdff119564a2a39298f4ffd89b0da49acd0f98019",
+      "kernel_peak_rss_kib": 1595732,
+      "kernel_seconds": 2.676,
+      "lean_binary_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+      "leanchecker_binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "original_lock_sha256": "71658e0b20ce36f4211f427f43dccee32d05a6583fbb5db3714ba46e25e5be43",
+      "original_manifest_sha256": "9e8d88e9d9fd61266fddd9e92c16be7def72f418a2aec0437671effb041b998f",
+      "original_receipt_sha256": "46cc064c6cb7b88f73d690adb39fb7019800313f4e58dc836c5d64f3d670306d",
+      "status": "PASS"
+    }
+  },
+  "proof_only_repair": {
+    "final_local_patch_sha256": "a3ed6afe9eab787615b313b8f787c2369b0ca826b4d21a2a9937271e26c2847a",
+    "original_failure_receipts": {
+      "generalized_receipt_sha256": "cd7fe4b3f41fd2f6b3f506bb65303e8eab2f798a627e2cb47e0eed67eb3500fc",
+      "initial_receipt_sha256": "9cfd961fe903b95f69e251182c1ef4b321190e4c35bdf16139f0205093196583"
+    },
+    "original_source_sha256": "15970d33803cef43a9c993bd4b303119ace94c64f8234f72827a4b898dce0349",
+    "summary": "Abstract the ten signs-normalized differences, then normalize the resulting two monomials; no change to theorem statement or imports."
+  },
+  "same_bytes_on_both_pins": true,
+  "scope": "One division-free mirrored-head orbital product identity over a commutative ring; standalone, no generated data or first-party imports.",
+  "source_base": "599a95117da79a4d8ebb5c5b77426da5fcc47c9d",
+  "source_path": "src/AuditSDIRK8OrbitalDenominatorProduct.lean",
+  "source_sha256": "67df3104a1f123edb91f343dd6bab297f3643a94c3bae45c7407e7f4b6c2fef0",
+  "status": "PASS"
+}

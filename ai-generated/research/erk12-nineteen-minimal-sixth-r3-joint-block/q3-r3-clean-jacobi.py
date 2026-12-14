@@ -151,9 +151,42 @@ def certify_resultant_degree(f,g,x,t,bidegrees,bound):
     assert u.degree()==m and v.degree()==n and u.resultant(v)%17
     print(f"Nonzero degree-at-most-{bound} resultant: specialization at 2 is {int(u.resultant(v))%17} mod 17.")
 
+def clock_field_degree_check():
+    from sympy.polys.agca.extensions import MonogenicFiniteExtension
+    # The integral reflected pencil is 1716 J6 + 462 T J5 with T = 26 tau/7.
+    f,g=[s.Poly(k*j.as_expr().subs(X,1-X),X,domain=s.ZZ)
+         for k,j in ((1716,J6),(462,J5))]
+    variables=s.symbols('t u w x')
+    partials=[s.Poly(s.diff(core(*variables),v),*variables) for v in variables]
+    for prime,tau,d,linears,a,b,role,slope in (
+        (53,27,2,(12,17,18,52),34,35,(0,1,2,3),26),
+        (79,6,3,(50,54,64,78),22,25,(4,5,2,3),2),
+    ):
+        assert prime not in (2,3,7,11,13) and s.isprime(prime)
+        defining=s.Poly(X**2-d,X,modulus=prime)
+        assert defining.is_irreducible
+        field=MonogenicFiniteExtension(defining)
+        e=field.generator
+        roots=[field.convert(r) for r in linears]+[a+b*e,a-b*e]
+        assert len(set(roots))==6
+        def ev(poly,values):
+            return sum((int(c)*prod(v**k for v,k in zip(values,ks))
+                        for ks,c in poly.terms()),field.zero)
+        pencil=f+tau*g
+        assert all(ev(pencil,(r,))==field.zero for r in roots)
+        speeds=[-ev(g,(r,))/ev(pencil.diff(),(r,)) for r in roots]
+        zeros=[(i,j,k,l) for i,j in combinations(range(6),2)
+               for k,l in permutations([v for v in range(6) if v not in (i,j)],2)
+               if core(*(roots[v] for v in (i,j,k,l)))==field.zero]
+        assert zeros==[role]
+        vals=tuple(roots[v] for v in role)
+        assert sum(ev(q,vals)*speeds[v] for q,v in zip(partials,role))==field.convert(slope)
+        print(f"Simple clock norm root: tau={tau} mod {prime}, unique roles {role}, derivative {slope}.")
+
 if __name__=='__main__':
     four_score_norm()
     leading_norm_check()
     fixed_unit_check()
     fourth_amplitude_check()
     later_clean_indicator_check()
+    clock_field_degree_check()

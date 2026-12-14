@@ -966,6 +966,46 @@ to the actual origin chronology and the scored-unit exclusion
 here; the broader four-score discrepancy lemma alone does
 not make any clock set realizable.
 
+### The six clock roots generate a field of degree 1,320
+
+This is a property of the clock pencil, not an existence claim
+for an RK tableau. If \(\tau\) satisfies the irreducible
+no-origin degree-330 norm, any number field containing all six
+moving clocks has degree divisible by 1,320.
+
+Over \(F=\mathbb Q(\tau)\) the six pencil roots are distinct:
+the pencil discriminant is a nonzero polynomial in \(\tau\)
+of degree at most ten, and the parameter has degree 330.
+The norm root is simple. In the local power series at \(\tau\)
+the six distinct clock roots lift separately, so exactly one
+of the 180 indexed factors of the norm can vanish. The unique
+choice of the unordered first pair and the distinguished third
+and fourth roots is therefore fixed by the Galois action over
+\(F\). The third and fourth roots belong to \(F\), and the
+first pair and the two unused roots each define a quadratic
+over \(F\).
+
+The [same replay](q3-r3-clean-jacobi.py) checks two simple
+reductions of the norm. At the place \(\tau=27\bmod53\), the
+first pair is \(\{12,17\}\), and the unused pair comes from the
+irreducible quadratic \(20Y^2+18Y+37\). At the place
+\(\tau=6\bmod79\), the first pair comes from the irreducible
+quadratic \(57Y^2+20Y+29\) and the unused pair is \(\{50,54\}\).
+In each residue field the six pencil roots are distinct. Among
+all 180 factors exactly one vanishes, with derivative 26
+modulo 53 and 2 modulo 79, respectively, with respect to
+\(\tau\). Thus Hensel lifting gives two embeddings of \(F\)
+into the corresponding prime-adic fields and preserves the
+indicated split and nonsplit quadratic patterns.
+
+Both quadratic discriminants are nonsquares in \(F\), and so
+is their product: the two local square-class patterns are
+opposite. The compositum is therefore of degree four over
+\(F\). The six roots recover \(\tau\) from the coefficient of
+\(Y^5\) in their monic nodal polynomial. Their splitting field
+over \(\mathbb Q\) thus has degree exactly \(4\cdot330=1320\).
+The separate scored-unit pencil is not covered by this test.
+
 ### The origin must have a nonzero ordinary pool
 
 If the origin's ordinary pool were zero, the six nonzero

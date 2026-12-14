@@ -133,6 +133,66 @@ since \(a\ge1/L\) and \(L\ge512\). Consequently at most \(d\)
 lanes were discarded globally. Counting \(1+\ell\) distinct
 clocks in every remaining lane proves the bound.
 
+## Placement of signed coefficients
+
+For output-only masking, take any polynomial \(W\) for which
+\(\mathbf v_0^\top=\mathbf b^\top W(C)\) is nonnegative with a positive
+clock in its support. Its degree replaces the cost \(2e\) in the paid
+square tests. While propagation is nonnegative, the small-node
+localization supplies each subsequent positive minimum.
+
+**Sign changes in the output.** If \(A\ge0\), let \(h\) be the number of
+clock labels carrying both positive and negative output weights. Sort
+the remaining active labels and let \(v\) count sign changes between
+consecutive labels. Square the factors for the mixed labels, and put
+one linear factor at the midpoint of each sign change. Choose the
+overall sign to match the output signs at all pure-sign labels.
+This gives a mask of degree \(2h+v\le2e\), with all pure-sign weights
+surviving. If a surviving abscissa is strictly positive, the original bound
+holds at order \(p-2h-v\); no positivity of the signed polynomial
+integral is needed. For distinct active clocks and \(p\ge2\) a
+positive clock exists by \(\mathbf b^\top\mathbf c=1/2\).
+In particular a single consecutive block of negative weights at
+distinct clocks costs at most two orders, regardless of its length.
+
+**First reachable signed row.** For any such output mask set
+\(N=\lfloor(p-\deg W)/8\rfloor\), and let \(H\) be the first depth at
+which a row with a negative entry is reachable from its support by
+nonzero taps. Before that depth the traversed rows are nonnegative.
+For \(N\ge512\) and \(H\ge3\) put
+\(L=\min(N,\lfloor(H-1)/2\rfloor)\), or \(L=N\) if no such row
+is reachable. Then
+\[
+ s\ge L\lfloor\log_{16}N\rfloor\lfloor N/20\rfloor
+                (1+\lfloor L/64\rfloor).
+\]
+In the original packing use \(L\) layers and \(\lfloor L/64\rfloor\)
+path edges, leaving the clock bins at resolution \(N\). The last
+endpoint has depth at most \(L+1+\lfloor L/64\rfloor\le2L\), so
+all tested rows are still nonnegative. Thus when \(\deg W=o(p)\),
+width \(O(p^{3/2})\) requires reaching a signed row within
+\(O(p^{1/4}/\sqrt{\log p})\) taps.
+
+**A few labels can cover many negative taps.** Let \(E\) instead be
+any set such that every negative \(a_{ij}\) has \(c_i\in E\) or
+\(c_j\in E\). Keep \(d,e,N,L,D\) as in the mixed bound. Since
+\(DAD\ge0\), the filtered rows remain nonnegative and the same
+moment budget holds, though an active row may have negative taps
+into \(E\). The masked sign test vanishes at these targets, so
+its outside contributions are nonpositive even in this case.
+Use this test at every localization and run the original packing
+with bins at resolution \(L\): each bin contains three angular
+windows of length \(\pi/L\), hence at least \(6(d+1)\) of the
+\(N\) Gauss nodes, enough for the \(d+3\)-node test. For
+\(L\ge512\) this gives
+\[
+ s\ge L\lfloor\log_{16}L\rfloor\lfloor L/20\rfloor
+                (1+\lfloor L/64\rfloor).
+\]
+For example, arbitrarily many signed rows still obey the cubic-log
+lower bound if their negative taps all lead to the same clock
+and the output has only a bounded number of negative clocks.
+
 The unfiltered square argument can fail. Add two identical stages at clock \(x>0\),
 each tapping only an explicit origin; both have \(A\mathbf c=0\) and nonzero degree-one
 primitive defect. We can give these stages opposite output

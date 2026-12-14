@@ -6,6 +6,7 @@
 
 ## December 14: shared rank bounds and fixed-prefix order raising
 
+- At the real ERK12 19-stage endpoint, [at least three distinct abscissae outside 0 and 1 must satisfy the quadratic stage condition](research/erk12-nineteen-clean-clock-requirement/README.md), and at least four if the grade-four pure rank is three. The written proof uses the same clean-support rank test in both cases. The unrestricted real interval remains 19–20.
 - The [nonnegative tableau stage bound](research/canonical-rk-realization/NONNEGATIVE-STAGE-COMPLEXITY.md) matches the shared-clock construction: **\(\Theta(p^3\log p)\) stages** for ordinary ERK, DIRK, and strict SDIRK over every ordered field when all entries of \(A,b\) are nonnegative. The written lower bound needs no triangularity or SSP hypothesis; signed tableaux are outside its scope.
 - The [reflected Lean certificate](research/sdirk8-packed-seed-proof/WORD-ORDER-REPLAY.md) proves the real strict SDIRK affine-test minimum of **ten stages** at order eight on Lean 4.34.1 and 4.36.0. The witness fails affine order nine. Lean also proves its ordinary order is exactly four; the ordinary order-eight minimum remains **eleven**.
 - The [DIRK14 terminal-one result](research/DIRK14-TERMINAL-ONE-NULLITY.md) raises the required leading commutator nullity to four in the real, width-20 \(C(2)\) chart. The unrestricted real interval remains **20–21**.

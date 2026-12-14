@@ -1,0 +1,122 @@
+{
+  "authored_source_sha256": {
+    "export-centered-moments.py": "6f00ac2b3631a1a90ecd847fea8e86e455e76d9e32f83125657eb826c3ecb06f",
+    "src/AuditSDIRK8CenteredMomentCore.lean": "7ba7b224fa12f7e5adc20c2103ddca91d3e09241aa25c50cdfb98570dca2d36e",
+    "src/AuditSDIRK8CenteredMomentCross.lean": "35dbb47cca1cfdea0f1a6c4ef9a43b05de5c6ad33e4a2547076c3f5879f37f8c",
+    "src/AuditSDIRK8CenteredMomentQ3.lean": "ed818e4f64883960f90003a3de7f9046df3f3489dcb9d983f068de52b2e2de93",
+    "src/AuditSDIRK8FixedCenteredMomentCircuit.lean": "21bb176f39b00713204963fc873908deb8004cc6338d763b131270626a7601e8",
+    "src/AuditSDIRK8Q4CenteredMoment.lean": "b96ef6a3a094d4e6c48469470deb367dec1836b7c2fd65253d03e867671ef516",
+    "src/RKCert/ReviewedNative/PackedExprObservation.lean": "73c94b646b0b20713eb60fe9b718435a652084d5975fb3d7428b4b620814827a"
+  },
+  "generated_source_sha256": {
+    "src/AuditSDIRK8CenteredMomentQ0.lean": "024b1f78df454b5ea3ab75c9ea9144ed20979537c1bbdcc89e3e2ad8bc6dec6c",
+    "src/AuditSDIRK8CenteredMomentQ1.lean": "4a3d7271dbfeee73a65078e223369ea900b7d5209b26db8a7550ae64ba55e581",
+    "src/AuditSDIRK8CenteredMomentQ2.lean": "25f5ea3adc4256a9983c5dd46e7df4f8910465abc31e91d93dcf9777df742526",
+    "src/RKCert/ReviewedNative/SDIRK8CenteredOtherMomentsData.lean": "378cc34b459608fead48bdbccaadd585f5d7aa3c048baaf29f772d2ff97bb0d2",
+    "src/RKCert/ReviewedNative/SDIRK8Q4CenteredMomentData.lean": "1166136d7490e9ef7c38031ca18801dd41b4851538cff01334baaa6edd639d8c"
+  },
+  "normalized_gate_widths": [
+    960,
+    960,
+    960,
+    960,
+    960
+  ],
+  "not_checked": [
+    "whole product identity for F0",
+    "final interpretation of all legacy moments",
+    "reciprocal correctness",
+    "selected real root",
+    "full tableau order",
+    "Lean 4.37 RC"
+  ],
+  "pins": {
+    "4.34.1": {
+      "compile_logs_sha256": {
+        "AuditSDIRK8CenteredMomentCore": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentCross": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentQ0": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentQ1": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentQ2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentQ3": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8FixedCenteredMomentCircuit": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8Q4CenteredMoment": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "RKCert.ReviewedNative.PackedExprObservation": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "RKCert.ReviewedNative.SDIRK8CenteredOtherMomentsData": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "RKCert.ReviewedNative.SDIRK8Q4CenteredMomentData": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel_logs_sha256": {
+        "AuditSDIRK8CenteredMomentCore": "c17649d6204de03eb15689622f409b551501f09c73868a586d502e270aaf0762",
+        "AuditSDIRK8CenteredMomentCross": "ca5980c0da0b1afc0f6b06d65a038bc17c1bf0162f1ca9f2aafd591238ae6894",
+        "AuditSDIRK8CenteredMomentQ0": "4777343aefd8b32f9b867dbbae31fdec2b25071410b2ac9cf86bed4d5a66cecb",
+        "AuditSDIRK8CenteredMomentQ1": "eda7639ac06ce6742ebf7b335a7231e15f4d36e55b2cd2bac70d9986ebad565d",
+        "AuditSDIRK8CenteredMomentQ2": "413e6471b646da13892f0743fd9a5dc638cd395dae974d4d2945529b4ba18247",
+        "AuditSDIRK8CenteredMomentQ3": "73f6bd334c203e79e46ccbf4c24c220a36a94103fceae799fba9b14c3d0d1574",
+        "AuditSDIRK8FixedCenteredMomentCircuit": "35e2f75fad878d56b953afb6b3fd41a971c29f79fd5b4d8da627052201b0ed00",
+        "AuditSDIRK8Q4CenteredMoment": "cf957642bb69a9cc9ab2163a392c394932ec8d93de54011d7546d8931e5b95ba",
+        "RKCert.ReviewedNative.PackedExprObservation": "7c1eee8ae184049ad8f0d981493dcc8093c07c0cab03ee059ab1775bb591d12e",
+        "RKCert.ReviewedNative.SDIRK8CenteredOtherMomentsData": "1da820d2a38b6a6d7ce5251670be477e4fa2d009b7c4c1008c77571fe8afc365",
+        "RKCert.ReviewedNative.SDIRK8Q4CenteredMomentData": "68ce9c27a3bf5e60bb005b178ab4f54ac0976db241e921a545fbf41c50b03ac4"
+      },
+      "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "produced_oleans_sha256": {
+        "AuditSDIRK8CenteredMomentCore.olean": "eb7d657dd0a83811173e15609dd87afe038b14fee33e7e8a3429ca258b79f050",
+        "AuditSDIRK8CenteredMomentCross.olean": "3f3e16abba2a7def41faf92504c8db3cbc53146159042df71d77599a115ca1c0",
+        "AuditSDIRK8CenteredMomentQ0.olean": "0ae8d6a72fa8791a3946e4f4d86f8bad5ee51b97d5afd808c9f25d1254c6a327",
+        "AuditSDIRK8CenteredMomentQ1.olean": "9a51787a1cfef121aa15a121a699a5b1e2ff0e862633b775401fc4487f17e16e",
+        "AuditSDIRK8CenteredMomentQ2.olean": "e3e1a6402da95f220234eaa08b079205d29d9db32cedbc95b503bdb3c3ac46b1",
+        "AuditSDIRK8CenteredMomentQ3.olean": "3a0de2d1e87c3267e3cc80c4d67ff717ee0981b1e820d508b2379ce1ddb0cbc5",
+        "AuditSDIRK8FixedCenteredMomentCircuit.olean": "525f1953599c4dfa7895c06085ee656782d6255db90c0aaef0a2237c534aafdf",
+        "AuditSDIRK8Q4CenteredMoment.olean": "e6f48834220160e2aac26cd29c483d2356a8258fe824ff963129a8ccddf68c41",
+        "RKCert/ReviewedNative/PackedExprObservation.olean": "e41f2be0cea53ee78f6d4f9dd15976fe40af3cba45cee146c6028f366a33e6ad",
+        "RKCert/ReviewedNative/SDIRK8CenteredOtherMomentsData.olean": "e0593206170a15704c41ecacc3eb1a2f96cfd7c2c8c3fe88a256ebc04aef9d40",
+        "RKCert/ReviewedNative/SDIRK8Q4CenteredMomentData.olean": "0368215cab1a3ce0a887df3ae1291b0cf67c317826b58d6c42c9e7e3a8668842"
+      }
+    },
+    "4.36.0": {
+      "compile_logs_sha256": {
+        "AuditSDIRK8CenteredMomentCore": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentCross": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentQ0": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentQ1": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentQ2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8CenteredMomentQ3": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8FixedCenteredMomentCircuit": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "AuditSDIRK8Q4CenteredMoment": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "RKCert.ReviewedNative.PackedExprObservation": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "RKCert.ReviewedNative.SDIRK8CenteredOtherMomentsData": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "RKCert.ReviewedNative.SDIRK8Q4CenteredMomentData": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel_logs_sha256": {
+        "AuditSDIRK8CenteredMomentCore": "c17649d6204de03eb15689622f409b551501f09c73868a586d502e270aaf0762",
+        "AuditSDIRK8CenteredMomentCross": "ca5980c0da0b1afc0f6b06d65a038bc17c1bf0162f1ca9f2aafd591238ae6894",
+        "AuditSDIRK8CenteredMomentQ0": "4777343aefd8b32f9b867dbbae31fdec2b25071410b2ac9cf86bed4d5a66cecb",
+        "AuditSDIRK8CenteredMomentQ1": "eda7639ac06ce6742ebf7b335a7231e15f4d36e55b2cd2bac70d9986ebad565d",
+        "AuditSDIRK8CenteredMomentQ2": "413e6471b646da13892f0743fd9a5dc638cd395dae974d4d2945529b4ba18247",
+        "AuditSDIRK8CenteredMomentQ3": "73f6bd334c203e79e46ccbf4c24c220a36a94103fceae799fba9b14c3d0d1574",
+        "AuditSDIRK8FixedCenteredMomentCircuit": "35e2f75fad878d56b953afb6b3fd41a971c29f79fd5b4d8da627052201b0ed00",
+        "AuditSDIRK8Q4CenteredMoment": "cf957642bb69a9cc9ab2163a392c394932ec8d93de54011d7546d8931e5b95ba",
+        "RKCert.ReviewedNative.PackedExprObservation": "7c1eee8ae184049ad8f0d981493dcc8093c07c0cab03ee059ab1775bb591d12e",
+        "RKCert.ReviewedNative.SDIRK8CenteredOtherMomentsData": "1da820d2a38b6a6d7ce5251670be477e4fa2d009b7c4c1008c77571fe8afc365",
+        "RKCert.ReviewedNative.SDIRK8Q4CenteredMomentData": "68ce9c27a3bf5e60bb005b178ab4f54ac0976db241e921a545fbf41c50b03ac4"
+      },
+      "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "produced_oleans_sha256": {
+        "AuditSDIRK8CenteredMomentCore.olean": "7039d17ab50349607e4c409d3c432551e94646ce56569aa06545f6b494aa7c85",
+        "AuditSDIRK8CenteredMomentCross.olean": "fbfcd36b5b7289e6a0dbd580a472c75313e86fd1f58ccec62124f8ac4b9808b9",
+        "AuditSDIRK8CenteredMomentQ0.olean": "06f9d3b9baedc5ff52cdb58577726f4bfaec652c6fe6488c5189f1dc9039ee7c",
+        "AuditSDIRK8CenteredMomentQ1.olean": "bccff816055d1af3b8f7cfc40da161064ed3d02d6bafbd3cfe1a4942a150deee",
+        "AuditSDIRK8CenteredMomentQ2.olean": "02da2980f78ac0b3984160df572f4c59f068baf25a6842d1b6fe3290b8eb30d3",
+        "AuditSDIRK8CenteredMomentQ3.olean": "f7db0edf237331168d0658f12be87c36cc99a10337a7c3138dc66238a20989be",
+        "AuditSDIRK8FixedCenteredMomentCircuit.olean": "97de29cc13482e7bff5e32ef0d061a619ba5076797bde1fdede08c29c173995e",
+        "AuditSDIRK8Q4CenteredMoment.olean": "82e8681bf0acecfb3819d8e672a5aa41ba058ac0074841481581587485ec9e22",
+        "RKCert/ReviewedNative/PackedExprObservation.olean": "5dbe9225f4b19254c62d09c6df3aab40609cad19fafc02dbd3f639fbb0da2c8b",
+        "RKCert/ReviewedNative/SDIRK8CenteredOtherMomentsData.olean": "81314cae209973bda5ae879abaf2b42baede5c0eb5b4de04ef25f707e95df97e",
+        "RKCert/ReviewedNative/SDIRK8Q4CenteredMomentData.olean": "d4dc586851bd8bd6711dc2ffc18b706c18b71c63393fa6e1810c3355f1ede6ea"
+      }
+    }
+  },
+  "shared_cross_product_width": 1344
+}

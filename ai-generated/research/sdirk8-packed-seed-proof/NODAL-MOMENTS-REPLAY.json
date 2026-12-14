@@ -1,0 +1,70 @@
+{
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "compile_and_kernel_order": [
+    "RKCert.ReviewedNative.CenteredMomentsDegreeNine",
+    "RKCert.ReviewedNative.CenteredAffineEvenMoments",
+    "RKCert.ReviewedNative.CenteredMonomialMoments",
+    "RKCert.ReviewedNative.ObservedIndexedFold",
+    "AuditSDIRK8NodalMoments"
+  ],
+  "declaration": "RKResearch.Certified.SDIRK8ACWordWitness.IntegerGuard.eval_momentNum_reflected",
+  "existing_provider_source_sha256": {
+    "RKCert.ReviewedNative.DirectedRatBox": "cba5b539a8b789e8fdb714966e4f76dc36340e89193d31ded813abc16ddd5865",
+    "RKCert.ReviewedNative.IntegerPolyClearDen": "0d84b8df083441f28e3dcc034f3051c43bc720f5582f5b3d4a697325cfa41309",
+    "RKCert.ReviewedNative.IntegerPolyClearedObservation": "de0bb955b13ef7e9e9d5a6753178d957ce81132ec7bbe72e42f040d9dd463a5d",
+    "RKCert.ReviewedNative.IntegerPolyPacking": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "RKCert.ReviewedNative.IntegerPolyRootReplay": "d9ddcbf697d52832eafa2d7de4b2ff3c4259553d48e431cffa87dba693805e57",
+    "RKCert.ReviewedNative.RationalListResidue": "837d0091296ff85a9ac1a4866625670f4626d755d1d6fea3f986a2ae2c7e0f24",
+    "RKCert.ReviewedNative.SDIRK8ACWordWitnessData": "c46942bad653539cbddce811cdb915b872ce21a8c6f3008b0ba99724c246365c",
+    "RKCert.ReviewedNative.SDIRK8ACWordWitnessIntegerGuard": "537cee367c23a5093fdc0c7b096acba1809c41fcc1011227a84a1d19b52648a3",
+    "RKCert.ReviewedNative.SmallIntegerRootResidue": "131beabab70e46616af1871a2c660f2265aa8c9481d481ec1fc333c3a23f7da4"
+  },
+  "not_checked": [
+    "selected real root",
+    "nonzero denominators",
+    "stored reciprocal",
+    "full tableau order",
+    "Lean 4.37 RC"
+  ],
+  "pins": {
+    "4.34.1": {
+      "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "produced_oleans_sha256": {
+        "AuditSDIRK8NodalMoments": "74d181fa4a0122f39aaa732ac606e6fb38630502c09505fadb8849980f2c6dda",
+        "RKCert.ReviewedNative.CenteredAffineEvenMoments": "4126b8255162f4bb283200a3fd80d0c9d9534a488ba0fa6f50fa223101598747",
+        "RKCert.ReviewedNative.CenteredMomentsDegreeNine": "f13fda42606b2108e745dc1309cfd989e61486aefd1ebfe6b0540ef4bf9a05de",
+        "RKCert.ReviewedNative.CenteredMonomialMoments": "0494978c8f8c13a8880cb3469e3a64e2d2c3c73bda3ae05f5d51f4fc40089586",
+        "RKCert.ReviewedNative.ObservedIndexedFold": "5ee7dc09e61b535437d4f88c115cf67bb1dd261056cd998a52828a63cf1004e6"
+      },
+      "root_client_kernel_log_sha256": "8bb6e659a979c40d86573640221abd2a9632081f44da92d0d4d23607978adac9",
+      "root_client_kernel_peak_KiB": 1538736
+    },
+    "4.36.0": {
+      "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "produced_oleans_sha256": {
+        "AuditSDIRK8NodalMoments": "b79f13db624cce97c8721992a083156c9235493770f5f117d8dc1e50cdf86cd5",
+        "RKCert.ReviewedNative.CenteredAffineEvenMoments": "5d1eac4346cf17d89d00d83463c3972332d1320a80ad10df2b8ef88b3ed69f03",
+        "RKCert.ReviewedNative.CenteredMomentsDegreeNine": "87a3b6cc856da1f34f879497bd24047fcf948dc12ee955789b5a64ea1ffea94e",
+        "RKCert.ReviewedNative.CenteredMonomialMoments": "4ef5f6a2c7a997e45e3e4d4ce327af553a52668efe80ce06d400c119b3f44629",
+        "RKCert.ReviewedNative.ObservedIndexedFold": "57a67157673967f18178fcc672edb285630518c1db76880ddea1d40e7e9ed8a2"
+      },
+      "root_client_kernel_log_sha256": "8bb6e659a979c40d86573640221abd2a9632081f44da92d0d4d23607978adac9",
+      "root_client_kernel_peak_KiB": 1643680
+    }
+  },
+  "scope": "All ten omissions at a selector root over a commutative ring, without cancellation of 2^9",
+  "source_base": "764037436c36b0f4d9117cfe74e6d32b93607969",
+  "source_sha256": {
+    "src/AuditSDIRK8NodalMoments.lean": "6662628874140e2b47f0c6a0378b533fc6d22cd8327bd12073951ece814ac85e",
+    "src/RKCert/ReviewedNative/CenteredAffineEvenMoments.lean": "9ee0ce66a5276f7fd069da7f106404c1ca7caf5efb07e42596640bfa92ecf9ea",
+    "src/RKCert/ReviewedNative/CenteredMomentsDegreeNine.lean": "3c622146312c42d37d93057edb38d38da922cdba8a3771223e803c25de2f7969",
+    "src/RKCert/ReviewedNative/CenteredMonomialMoments.lean": "465f40d284acc33f1b649669fce07ab2cfd645b16dd19f8a5bd2c14faaa75eb7",
+    "src/RKCert/ReviewedNative/ObservedIndexedFold.lean": "9a4fd9f081ca871286173566a7e26f15b9bc15a84eac25725d27ecdf309f3062"
+  }
+}

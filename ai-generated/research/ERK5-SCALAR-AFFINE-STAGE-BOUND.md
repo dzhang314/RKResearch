@@ -10,6 +10,43 @@ over every nonzero commutative ring with identity in which $5!$ is a
 unit. If $5!$ is not a unit, no stage count suffices. This is a written
 proof, not a new Lean certificate.
 
+## Without scalar forcing, five stages suffice
+
+For the homogeneous scalar equation \(y'=a(t)y\), the minimum
+at order five is **five**. The constant-coefficient case \(y'=y\)
+forces the fifth-degree term in the stability polynomial, so fewer
+than five explicit stages cannot work. The following tableau attains
+five. Its rows are listed below the diagonal; all omitted entries
+are zero.
+
+| Stage | Entries below the diagonal | Weight |
+|---|---|---|
+| 1 | | \(1/36\) |
+| 2 | \(1\) | \(11/96\) |
+| 3 | \(1/4,\;1/4\) | \(-4/9\) |
+| 4 | \(23/125,\;-22/125,\;24/125\) | \(125/288\) |
+| 5 | \(0,\;6/25,\;4/25,\;1/5\) | \(125/144\) |
+
+Write \(a_j,g_j\) for the Taylor coefficients at the start of the
+step. For \(y'=a(t)y+g(t)\), the exact step and the tableau agree
+through degree four in the step size. At degree five, the tableau
+minus exact coefficient is
+\[
+ \frac{(a_0^2+a_1)g_2-(a_0a_1+a_2)g_1+(a_1^2-a_0a_2)g_0}{60}.
+\]
+The [exact replay](erk5-scalar-homogeneous-replay.py) obtains this
+polynomial directly from the scalar ODE and the stage equations.
+It vanishes when \(g=0\). But for \(y'=ty+t^2,\ y(0)=0\), the
+tableau gives coefficient \(1/12\) in place of \(1/15\).
+Thus the tableau does not pass scalar affine order five.
+The same replay checks all ordinary conditions through order four.
+
+This distinguishes the sharp stage counts: five on homogeneous
+scalar tests, six on scalar affine tests, and six for ordinary order
+five. The rational identities also verify the corresponding cleared
+formal conditions over nonzero commutative unital rings with \(5!\)
+invertible. This witness is exact arithmetic, not a Lean certificate.
+
 ## Which equations are needed?
 
 For a tableau $(A,\mathbf b)$ put

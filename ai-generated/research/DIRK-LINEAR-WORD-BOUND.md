@@ -228,6 +228,50 @@ from word order alone. The [earlier balanced estimate](https://github.com/dzhang
 used only the old square-band relations; it required no last
 coefficient. The earlier explicit finite coefficient also remains valid.
 
+### The all-order coefficient
+
+Let \(L(p)\) denote
+the word bound above, using the elementary entries at orders one
+through three. Then over all positive integer orders,
+\[
+ \min_p\frac{L_{\rm DIRK}(p)}{p^{3/2}}
+   =\frac{114}{58^{3/2}},\qquad
+ \inf_p\frac{L_{\rm ERK}(p)}{p^{3/2}}
+   =\frac{2}{3\sqrt6}.
+\]
+Thus a uniform coefficient is approximately \(0.258085\) for DIRK
+and \(0.272166\) for ERK. The first ratio is minimized only at order 58; the second is never attained
+and is unchanged by the rooted-order bonus. These are constants of the
+bound, not claims of stage attainability.
+
+Indeed each odd-order count from order five on is at least the average
+of its even neighbors: the ceiling contributes an extra half, enough
+to pay for the onset of at most one layer. On even orders the count
+is affine from each onset to two orders before the next. By convexity
+of \(p^{3/2}\), it suffices to compare these endpoints and the initial
+orders.
+
+Take \((\sigma,A)=(1,3)\) for DIRK and \((-1,9)\) for ERK. For
+\(k\ge3\), the onset and its even predecessor are, for \(\delta=0,1\),
+\[
+ P=6k^2+2\sigma k-2\delta,\qquad
+ L(P)=4k^3+\sigma k^2-2\delta k+A.
+\]
+The sign of the derivative of \(L(P)/P^{3/2}\) in \(k\) is that of
+\[
+ 2P L'-3P'L=2(6k+\sigma)(\sigma k^2-3A)-4\delta(\sigma k-2).
+\]
+This is positive for DIRK from \(k=4\) and negative for ERK from
+\(k=3\); both ratios tend to \(2/(3\sqrt6)\). Apart from orders
+one through three, the remaining finite comparisons of \(L^2/P^3\)
+use just these \((P,L)\) pairs:
+\[
+\begin{array}{c|l}
+ \mathrm{DIRK}&(4,3),(6,5),(26,35),(28,39),(58,114),(60,120),(102,267),(104,275)\\
+ \mathrm{ERK}&(4,4),(10,13),(12,17).
+\end{array}
+\]
+
 ## Earlier one-sided bound, verified in Lean
 
 The [zero-stage bound](DIRK-ZERO-STAGE-ANCHOR.md) needs only the order

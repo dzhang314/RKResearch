@@ -16,17 +16,18 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 | 10 | 14 / 11 / 15 | 14 / 11 / 15 | **15** / 11 / 15 |
 | 11 | 17 / 13 / 18 | 17 / 13 / 18 | 17 / 13 / 18 |
 | 12 | 18 / 15 / 21 | 18 / 15 / 21 | **19** / 15 / 21 |
-| 13 | 20 / 17 / 25 | 20 / **18** / 25 | 20 / **18** / 25 |
-| 14 | 21 / 19 / 28 | 21 / 19 / 28 | 21 / **20** / 28 |
-| 15 | 23 / 20 / 32 | 23 / 21 / 32 | 23 / 21 / 32 |
-| 16 | **25** / 21 / 36 | 25 / 22 / 36 | **26** / 22 / 36 |
-| 17 | 27 / 23 / 41 | 27 / 24 / 41 | 27 / 24 / 41 |
-| 18 | 28 / 25 / 45 | 28 / 25 / 45 | 29 / 25 / 45 |
-| 19 | 30 / 27 / 50 | 30 / 27 / 50 | 30 / 27 / 50 |
-| 20 | 31 / 28 / 55 | 31 / 29 / 55 | 32 / 29 / 55 |
+| 13 | 21 / 17 / 25 | 21 / **18** / 25 | 21 / **18** / 25 |
+| 14 | 23 / 19 / 28 | 23 / 19 / 28 | 23 / **20** / 28 |
+| 15 | 26 / 20 / 32 | 26 / 21 / 32 | 26 / 21 / 32 |
+| 16 | 28 / 21 / 36 | 28 / 22 / 36 | 28 / 22 / 36 |
+| 17 | 31 / 23 / 41 | 31 / 24 / 41 | 31 / 24 / 41 |
+| 18 | 33 / 25 / 45 | 33 / 25 / 45 | 33 / 25 / 45 |
+| 19 | 36 / 27 / 50 | 36 / 27 / 50 | 36 / 27 / 50 |
+| 20 | 38 / 28 / 55 | 38 / 29 / 55 | 38 / 29 / 55 |
 
 Every real statement in the last column transfers by real-closed-field theory: for a fixed order and stage count the question is a finite rational-polynomial feasibility problem. The proof itself can still use properties of the reals. Neither real nor ordered feasibility implies an unordered characteristic-zero lower bound. The ring column uses uniform proofs and is not a claim that the stronger characteristic-zero bounds have counterexamples in positive characteristic.
 
+- [Shared chronological ERK and DIRK bound](../research/DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends): the ordinary ERK entries at orders 13–20 follow over every nonzero commutative unital ring. The sharper rank estimate is a written proof, not a new Lean certification.
 - [Strict SDIRK order eight in characteristic zero](../research/sdirk-eight-width-ten-no-positive-diagonal-valuation-at-786433/README.md): at least eleven stages. The [coefficient-domain transfer](../research/sdirk-eight-coefficient-domain-transfer/README.md) proves the same floor for every nonzero characteristic-zero commutative ring, without a unit hypothesis on the diagonal, and for fields in all but finitely many characteristics. The bound matches the real Lean-certified construction. The lower proof is exact but not fully formalized; the uniform arbitrary-characteristic floor remains ten.
 - [Strict SDIRK order seven in characteristic zero](../research/strict-sdirk7-eight-complete/README.md): the full mathematical proof requires at least nine stages, with no assumption on which weights are zero. The universal arbitrary-ring floor remains eight.
 - [Strict SDIRK order seven over the prime field of order 19](../research/strict-sdirk7-eight-stage-face/README.md): at least nine stages there and over rings admitting a unital map to it. This does not change the universal eight-stage floor.

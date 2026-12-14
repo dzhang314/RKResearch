@@ -9,7 +9,27 @@ SDIRK still permits the previously displayed diagonals of size
 \(\exp(-2p\log p+O(p))\). The lower bound uses only signs, not triangularity,
 nor the size of a diagonal, nor an SSP hypothesis.
 
-**Explicit lower bound.** Put \(n=\lfloor p/8\rfloor\). Over any ordered
+**Stronger Lean bound.** Take integers \(N\ge512\) and \(J\ge0\) with
+\(6N\le p\) and \(8^J\le N\). The
+[shared packing theorem](../../lean/RKCert/ReviewedNative/ClockPackingTheorem.lean)
+gives at least
+\[
+ \bigl(2N+1-\lfloor N/2\rfloor\bigr)\,(J+1)\,
+      \lfloor N/64\rfloor\,\bigl(\lfloor N/2\rfloor+1\bigr)
+\]
+stages. The proof is checked on Lean 4.34.1 and 4.36.0. It uses
+the exact donor quadrature described below, algebraic orthogonal-polynomial
+spacing, and one disjoint-lane count. Each successive left tap
+serves as the next anchor, without taking a minimum over the support.
+The last endpoint does not need to donate, so the budget covers
+more layers and more taps per lane.
+
+With \(N=\lfloor p/6\rfloor\) and \(J=\lfloor\log_8 N\rfloor\),
+the lower bound has leading coefficient \(1/(18432\log 8)\) on
+\(p^3\log p\), about 47.4 times the coefficient in the estimate
+below. This only concerns fully nonnegative tableaux.
+
+**Earlier lower bound.** Put \(n=\lfloor p/8\rfloor\). Over any ordered
 field, if \(n\ge512\), every such tableau has at least
 \[
  n\,\lfloor\log_{16}n\rfloor\,\lfloor n/20\rfloor

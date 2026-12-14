@@ -467,6 +467,80 @@ This constrains where the weighted output can end, not the
 unrestricted stage floor, and is a written transfer rather than
 an additional Lean certificate.
 
+### Order 14: count the actual kernel before the last weighted stage
+
+Take a real lower triangular tableau satisfying the word conditions through
+order 14. Let \(\mathbf w\coloneqq(I-C)\mathbf b\), and let \(u,t\) be the last
+nonzero positions of \(\mathbf b,\mathbf w\), respectively. The quadrature
+conditions give \(\mathbf w^{\mathsf T}\!\mathbf1=1/2\), so \(t\) exists.
+If \(t<u\), the following constraint holds for the **original** tableau:
+\begin{equation}
+ K\coloneqq CA-AC-A^2,\qquad
+ \kappa\coloneqq\dim\ker K_{<t},\qquad
+ t+3\kappa\ge24 ,
+\end{equation}
+where \(K_{<t}\) is the leading \(t-1\) block. In particular, if \(t\le19\),
+there must be two independent kernel directions before \(t\), not just
+two zero diagonal slots.
+
+First [normalize the two adjoint rows](dirk14-width-twenty-terminal-one-cubic-normalization/README.md)
+without changing any clocks or row before \(t\). In the notation of (2), use
+\begin{equation}
+ \begin{aligned}
+ A'&\coloneqq A-\mathbf e_u\mathbf r_0(A)^{\mathsf T}/b_u,\\
+ \mathbf v&\coloneqq-\mathbf e_t/w_t+\mathbf e_u/[b_u(1-c_t)],\\
+ \widehat A&\coloneqq A'+\tfrac12\mathbf v\mathbf r_1(A')^{\mathsf T}.
+ \end{aligned}
+\end{equation}
+The first correction preserves word columns through grade 13 by (3).
+For the second, \(\mathbf r_1(A')\) is supported through \(t\);
+(3) preserves columns through grade 12, and any change to a grade-13
+column is a multiple of \(\mathbf v\), which the ordinary output kills.
+Thus word order 14 survives both corrections. Since
+\(\mathbf b^{\mathsf T}\!\mathbf v=0\) and
+\(\mathbf w^{\mathsf T}\!\mathbf v=-1\), the normalized rows
+\(\mathbf r_0,\mathbf r_1\) vanish. The last weighted stage now has
+\(\widehat a_{tt}=(1-c_t)/2\ne0\), by the \(t\)-th entry of
+\(2\widehat A^{\mathsf T}\mathbf w=(I-C)\mathbf w\).
+For the prefix of \(\widehat A\) through \(t\), write \(L\) for its
+commutator defect. The last diagonal of \(L\) is nonzero; solving the last
+equation in \(L\mathbf x=0\) identifies \(\ker L\) with \(\ker K_{<t}\).
+
+On that prefix, \(\mathbf w\) supplies the moments against \(1-x\)
+through word grade 12. Write \(\nu_j\coloneqq\dim(\ker L\cap V_j)\)
+using prefix column spaces. The commutator sends \(V_j\) into \(D_{j+2}\).
+Separate the degree-\(d\) clock columns modulo \(D_{j+2}\) using the
+weighted moments through degree \(d\): if the evaluation of \(f\) is
+a defect, they give \(\int_0^1(1-x)f(x)^2\,dx=0\).
+The two order budgets are \(j+d+3\le13\) and \(2d+1\le13\).
+It follows that \(\dim V_{j+2}\ge d+1+\dim V_j-\nu_j\).
+Use \((j,d)=(0,2),(2,4),(4,6),(6,4)\).
+If \(L\mathbf1\ne0\), there is no loss at \(j=0\).
+Otherwise its first entry forces the first row to vanish. This gives
+\(f(0)=0\) in the separation argument, so for \(f=xg\) the weighted
+tests on \(g\) need just degrees through \(d-1\).
+The budgets become \(j+d+2\le13,\ 2d\le13\), allowing \(d=5\) at \(j=6\)
+and restoring the one lost direction. Either way
+\(\dim V_8\ge21-\nu_2-\nu_4-\nu_6\).
+
+Finally use the ordinary output of the full normalized tableau to form
+\(R_4\) in (4). Its seed \(\mathbf r_0\) vanishes and the higher seeds
+are supported through \(t\), as are their reverse iterates. The same
+two-seed argument gives \(\dim R_4\ge3\). The exact budget \(8+4+2=14\)
+makes \(R_4\) annihilate the grade-eight columns. Lower triangularity
+identifies their restrictions with the prefix columns, giving
+\(\dim V_8+3\le t\). Combining the counts proves the stronger inequality
+\(t+\nu_2+\nu_4+\nu_6\ge24\); each \(\nu_j\le\kappa\).
+
+This is a written prefix restriction, not an exclusion of all real
+twenty-stage DIRK tableaux. For instance, if \(t\le19\) and there are
+exactly two zero diagonals before \(t\), eliminating the other rows
+must leave zero coupling between those two sites in \(K_{<t}\).
+That elimination preserves strict lower triangularity on the two
+sites: a correction from the earlier site to the later one must pass
+through an intermediate row. Thus for consecutive sites \(i,i+1\),
+the single coupling is \((c_{i+1}-c_i)a_{i+1,i}\), which must vanish.
+
 ## Which ODEs detect the conditions?
 
 For nonnegative integers $a_0,\ldots,a_k$, use the chain

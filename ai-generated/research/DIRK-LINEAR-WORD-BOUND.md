@@ -1112,7 +1112,8 @@ Keep the saturated real order-fourteen assumptions \(t=19,\kappa=2\)
 and \(C(2)\) used in the preceding count. The leading 19 stages must have
 **at least three zero diagonals**. More precisely, the nonorigin right
 kernel direction begins strictly before the nonorigin left kernel
-direction ends. No clock count or reverse-core dimension is assumed.
+direction ends, with at least two distinct contributing clocks in between.
+No clock count or reverse-core dimension is assumed.
 
 Choose a nonzero \(\mathbf v\in\ker L\) with \(v_1=0\), and
 \(\boldsymbol\ell\in\ker L^{\mathsf T}\) independent of \(\mathbf e_1\).
@@ -1122,7 +1123,7 @@ Triangularity and the diagonal of \(L\), which is \(-a_{kk}^2\), imply
 \(a_{ii}=a_{jj}=0\). The first stage is already zero by \(C(2)\).
 The odd cuts of the preceding count put \(\mathbf v\in E_3^P\).
 Write \(\mathbf v=g(C)\mathbf1+\mathbf f\) with \(\deg g\le3\) and
-\(\mathbf f\in F_3^P\). It remains to prove \(i<j\).
+\(\mathbf f\in F_3^P\). It remains to prove that the two supports genuinely overlap.
 
 Here are the two scalar ingredients, both independent of the clock count:
 
@@ -1165,25 +1166,33 @@ ten are those of the density \((1-x)p(x)\). Therefore the moments of
 Indeed, replace \(Af(C)\mathbf1\) by the evaluation of its polynomial
 primitive using \(F_{10}^P\), then integrate by parts.
 
-Suppose \(i\ge j\). By disjoint supports,
-\(\boldsymbol\mu^{\mathsf T}r(C)\mathbf v=0\) for every polynomial \(r\).
-For \(\deg r\le6\), also \(r(C)\mathbf f\in F_9^P\), so the remaining
-scalar equation is \(\int_0^1 R(x)r(x)g(x)\,dx=0\).
-Take \(r=r_2g\), of degree at most five, to get
-\[
-  \int_0^1(1-x)^2(r_2(x)g(x))^2\,dx=0 .
-\]
-Thus \(g=0\) and \(\mathbf v\in F_3^P\). But \(C(2)\) gives
-\(F_3^P=\operatorname{span}\{\mathbf h\}\), where
+The pure component alone cannot be a nonzero kernel direction.
+Indeed \(C(2)\) gives \(F_3^P=\operatorname{span}\{\mathbf h\}\), where
 \(\mathbf h=A\mathbf c^{\odot2}-\mathbf c^{\odot3}/3\).
-Indeed the order-four chain discrepancy is \(\mathbf h/2\),
-and the other tree profiles at those grades give no further defects.
-At the first nonzero clock \(c_s=v_0\), which is in the prefix,
-\(a_{ss}=v_0/2\) by \(C(2)\); the preceding entries of \(\mathbf h\)
-are zero and \(h_s=v_0^3/6\). Consequently
-\((L\mathbf h)_s=-v_0^5/24\ne0\).
-No nonzero vector of \(F_3^P\) belongs to \(\ker L\), a contradiction.
-Hence the three ordered zero positions are \(1<i<j\).
+The order-four chain discrepancy is \(\mathbf h/2\), and the other
+profiles at those grades give no further defects. At the first nonzero
+clock \(c_s=v_0\) in the prefix, \(a_{ss}=v_0/2\) by \(C(2)\).
+The preceding entries of \(\mathbf h\) vanish, but \(h_s=v_0^3/6\)
+and \((L\mathbf h)_s=-v_0^5/24\ne0\).
+Thus \(g\ne0\). The first row also gives \(g(0)=0\), so write
+\(g=xg_0\) with \(\deg g_0\le2\).
+
+The two supports can overlap only in rows \(i,\ldots,j-1\).
+For \(\deg r\le6\), \(r(C)\mathbf f\in F_9^P\), so their product has
+the exact scalar moments
+\[
+  \boldsymbol\mu^{\mathsf T}r(C)\mathbf v
+  =\int_0^1 x(1-x)^2r_2(x)g_0(x)r(x)\,dx .
+\]
+If at most one clock had a nonzero pooled coefficient of
+\(\boldsymbol\mu\odot\mathbf v\), let \(J\) be the product of
+\(X-a\) over those clocks (or \(1\) if none). Then
+\(r=r_2g_0J^2\) has degree at most six and vanishes at all contributing
+clocks. Its integral above would be
+\(\int_0^1 x(1-x)^2(r_2g_0J)^2\,dx>0\), a contradiction.
+Thus at least two distinct clocks contribute in the overlap.
+In particular \(j\ge i+2\); the three ordered zero positions are
+\(1<i<j\).
 
 This uses physical support, not just clock sums. The earlier
 [seven-clock proof](https://github.com/dzhang314/RKResearch/blob/7cc366b06/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#seven-clocks-before-the-later-zero-in-the-saturated-c2-case)

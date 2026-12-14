@@ -46,7 +46,15 @@ Indeed \(B[P_a,P_{a-\epsilon}]\) followed by reduction modulo
 of \(B\) use only the first \(a-\epsilon\) inputs. Its kernel
 contains the indicated sum: use \(BTu=u-Gu\) for \(u\) supported
 on \(Q_a\), and \(Bu\in S\) for \(u\in H\). Rank-nullity gives
-(A). This is the only use of triangularity.
+(A). This is the only use of triangularity. The
+[Lean cut lemma](../lean/RKCert/ReviewedNative/Chronological/AugmentedCut.lean)
+proves equality in (A), even for rectangular readouts. If the
+observed part of \(Bu\) lies in the projection of \(S\), choose
+\(s\in S\) with the same observed part. Then \(u=T(Bu-s)+[u-T(Bu-s)]\).
+The first summand comes from a vector vanishing on the output prefix,
+and \(B\) sends the second to \(s+G(Bu-s)\in S\). This proves the reverse
+kernel inclusion. The [two-version audit](anchored-chronological-rank/REPLAY.md)
+checks this local equality, not the block packing below.
 
 **Ordered pairs.** Suppose \(g<k\), and put \(r=k-\epsilon\).
 By (A) every augmented cut has dimension at most \(r\); in particular

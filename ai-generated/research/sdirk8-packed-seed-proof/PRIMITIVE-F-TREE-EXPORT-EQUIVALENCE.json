@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "scope": "Exact old/new Python source emission only; no new Lean compilation or kernel replay.",
+  "historical_lean_replay": {
+    "revision": "4adac64b051f751bf5d8fe1697fb14e39afb4271",
+    "source_path": "export-primitive-f-tree.py",
+    "source_sha256": "5b3e38d911784c64f3164f2ff143413986916a608275d3587ff1340b62205247",
+    "receipt_path": "PRIMITIVE-F-TREE-REPLAY.json",
+    "receipt_sha256": "e53b9bfc14b9dad4a5669c221a864015f7f2c70f21ce789c12a3be8bd349bbab"
+  },
+  "active_generator": {
+    "path": "export-primitive-f-tree.py",
+    "sha256": "675c6061da278194aceeca0d999b15b2c4cd8b1e895b26225e592fd46ab1e4ea"
+  },
+  "authenticated_provider_sha256": {
+    "export-centered-moments.py": "6f00ac2b3631a1a90ecd847fea8e86e455e76d9e32f83125657eb826c3ecb06f",
+    "export-primitive-centered-arms.py": "c4fd4b46ad7a15cf2bb9dcb94d4dd315dcb05516a5410fb6f9aa86d34d40afe2",
+    "export-primitive-c.py": "d600685ff5d574f72af704511451037a591da298a8287eb630d2fe15e9c4072f",
+    "export-primitive-e-attachment.py": "25fd3ae88e64e61ce354e6b3bb4675e6d4333a8427ceb1026ad4616e6e63bd29",
+    "export-primitive-terminal-grid.py": "fa33554ef0df172bf080b63d0b8d7ef2c4f431ac1fe798bfb0304e3ffd07b09c"
+  },
+  "authenticated_input_sha256": {
+    "DATA.lean": "c46942bad653539cbddce811cdb915b872ce21a8c6f3008b0ba99724c246365c",
+    "C_DATA.lean": "2f48f537a4fd9b7a904c748b5460d2feb467134636b4c923ecedb4fc2730f8f3",
+    "T_DATA.lean": "78b097ff0f1df882d7a9c86a395bc870540dc34335b4af2252c5f7ff664d6747"
+  },
+  "load_graph": {
+    "export-primitive-e-attachment.py": [
+      "export-primitive-terminal-grid.py"
+    ],
+    "export-primitive-terminal-grid.py": [
+      "export-primitive-c.py",
+      "export-primitive-centered-arms.py"
+    ],
+    "export-primitive-f-tree.py": [
+      "export-centered-moments.py",
+      "export-primitive-c.py",
+      "export-primitive-centered-arms.py",
+      "export-primitive-e-attachment.py"
+    ],
+    "export-centered-moments.py": [
+      "export-primitive-c.py",
+      "export-primitive-centered-arms.py",
+      "export-primitive-e-attachment.py"
+    ]
+  },
+  "generated_source": {
+    "src/RKCert/ReviewedNative/SDIRK8PrimitiveFData.lean": {
+      "bytes": 184531,
+      "sha256": "23d597651706e6db4bd73a047ce2da95aee99f524ccccf47825d15f46eeba2ce"
+    },
+    "src/PrimitiveFBand0.lean": {
+      "bytes": 486,
+      "sha256": "ba6bd3d1043f40b68b99dd4411afea1e9d85a20422cddb126181206c47218ce5"
+    },
+    "src/PrimitiveFBand1.lean": {
+      "bytes": 486,
+      "sha256": "26fe9da8dfc2ed09f621d446919c25075fef2832d482a40196099b8eaf47f047"
+    },
+    "src/PrimitiveFBand2.lean": {
+      "bytes": 472,
+      "sha256": "72c2842fcaee8d6fd4a0e67930e208d98051816601e6e2193b1cb69b2798d76f"
+    },
+    "src/PrimitiveFBand3.lean": {
+      "bytes": 450,
+      "sha256": "37c0afe6c0b23825404c96241922de0f05693aa756cdfbf0f79ced4aacffdfcc"
+    },
+    "src/PrimitiveFBand4.lean": {
+      "bytes": 511,
+      "sha256": "746c139d5113f4dad207c48d4a06a81291349547398850af39ad21f9a96ae910"
+    },
+    "src/PrimitiveFGrid0.lean": {
+      "bytes": 776,
+      "sha256": "2dab5ef9fbf9f0c319389e2664d202820cdc92760d122665fd1011aa6663eb78"
+    },
+    "src/PrimitiveFGrid1.lean": {
+      "bytes": 776,
+      "sha256": "b1e12fc44bac129f0d1fccce3f822176ea7624ae53a8c5cd2c27343e9db1e7b5"
+    },
+    "src/PrimitiveFGrid2.lean": {
+      "bytes": 775,
+      "sha256": "676b7cea691e03df1f80c1df5cb2d2daf9c3261e231fce865af182e81b482452"
+    },
+    "src/PrimitiveFGrid3.lean": {
+      "bytes": 772,
+      "sha256": "1021e241bbff3d6d06452f542ad7ffcd7e03272dc13563296f96999b17d8ca3d"
+    },
+    "src/PrimitiveFGrid4.lean": {
+      "bytes": 773,
+      "sha256": "dfc4cb7765cc4abfddfdf369a27c4d7ac2fab176aec3e4d848ad178e5f1c883b"
+    }
+  },
+  "unchanged_legacy_cli_stdout": {
+    "src/RKCert/ReviewedNative/SDIRK8Q4CenteredMomentData.lean": {
+      "bytes": 8796,
+      "sha256": "1166136d7490e9ef7c38031ca18801dd41b4851538cff01334baaa6edd639d8c"
+    },
+    "src/RKCert/ReviewedNative/SDIRK8CenteredOtherMomentsData.lean": {
+      "bytes": 56966,
+      "sha256": "378cc34b459608fead48bdbccaadd585f5d7aa3c048baaf29f772d2ff97bb0d2"
+    },
+    "src/AuditSDIRK8CenteredMomentQ0.lean": {
+      "bytes": 435,
+      "sha256": "024b1f78df454b5ea3ab75c9ea9144ed20979537c1bbdcc89e3e2ad8bc6dec6c"
+    },
+    "src/AuditSDIRK8CenteredMomentQ1.lean": {
+      "bytes": 435,
+      "sha256": "4a3d7271dbfeee73a65078e223369ea900b7d5209b26db8a7550ae64ba55e581"
+    },
+    "src/AuditSDIRK8CenteredMomentQ2.lean": {
+      "bytes": 435,
+      "sha256": "25f5ea3adc4256a9983c5dd46e7df4f8910465abc31e91d93dcf9777df742526"
+    },
+    "default summary": {
+      "bytes": 6793,
+      "sha256": "538fbec1aff364ea4ff81feceff5b4cf46dabc0e47ad98fb76a912c64bb1e06c"
+    }
+  },
+  "outputs_used_as_generator_inputs": false,
+  "interpreter": {
+    "python": "3.12.16",
+    "python_flint": "0.9.0"
+  },
+  "tampered_centered_provider_rejected": true
+}

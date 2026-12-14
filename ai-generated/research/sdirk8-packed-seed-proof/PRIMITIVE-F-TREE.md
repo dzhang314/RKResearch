@@ -15,9 +15,15 @@ remains separate. See [CENTERED-MOMENTS.md](CENTERED-MOMENTS.md) for the
 already checked arithmetic of those values.
 
 Both Lean 4.34.1 and 4.36.0 passed strict compilation and independent
-kernel replay of all fifteen units in this package. The [receipt](PRIMITIVE-F-TREE-REPLAY.json) records
-exact authored and generated sources, logs and output hashes. The
-generated coefficient tables and gate modules are not duplicated in Git.
+kernel replay of all fifteen units in this package. The
+[original Lean receipt at the proof revision](https://github.com/dzhang314/RKResearch/blob/4adac64b051f751bf5d8fe1697fb14e39afb4271/ai-generated/research/sdirk8-packed-seed-proof/PRIMITIVE-F-TREE-REPLAY.json)
+records the original [exporter](https://github.com/dzhang314/RKResearch/blob/4adac64b051f751bf5d8fe1697fb14e39afb4271/ai-generated/research/sdirk8-packed-seed-proof/export-primitive-f-tree.py),
+generated sources, logs and output hashes. The current exporter reuses
+the authenticated centered arithmetic. Its
+[source-equivalence receipt](PRIMITIVE-F-TREE-EXPORT-EQUIVALENCE.json)
+pins the new driver and records that all eleven generated Lean sources
+are byte-identical. This comparison is a source replay, not a new Lean
+build. The generated coefficient tables and gates remain untracked.
 
 ## Reproducible build order
 

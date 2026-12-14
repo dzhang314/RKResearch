@@ -337,6 +337,142 @@ In particular \\(s\\ge (p-2z)_+^2/8\\). An
 restriction on the diagonal, not an improvement to the unrestricted
 DIRK stage floor.
 
+### The transition between the two zero-diagonal bounds
+
+Suppose \\(z=p/2-\\beta p^{3/4}+o(p^{3/4})\\) for a fixed
+\\(\\beta\\ge0\\). After division by \\(p^{3/2}\\), the shifted parity
+bound tends to \\(\\beta^2/2\\) and the plateau bound tends to
+\\((1+\\beta^2)/3\\). In particular the plateau bound is stronger to
+leading order when \\(0<\\beta<\\sqrt{2}\\).
+
+To see the second limit, write each plateau summand as the maximum
+of \\((p+1-4k^2-2k)_+\\) and \\((p+1-6k-2z)_+\\).
+The first sequence is supported on \\(O(\\sqrt p)\\) terms and its
+sum is \\((1/3+o(1))p^{3/2}\\), by the Riemann sum for
+\\(1-4x^2\\) on \\([0,1/2]\\). The second sequence is an arithmetic
+progression cut off at zero. Its sum is
+\\((p+1-2z)_+^2/12+O((p+1-2z)_++1)\\).
+Replacing the sum of the two sequences by their pointwise maximum
+loses only the sum of their pointwise minima. That loss is at most
+\\(O(\\sqrt p)(p+1-2z)_+=O(p^{5/4})\\).
+
+Consequently, if \\(s\\le(C+o(1))p^{3/2}\\), then \\(C\\ge1/3\\) and
+\\[
+ (p/2-z)_+
+ \\le \\bigl(\\min\\{\\sqrt{2C},\\sqrt{3C-1}\\}+o(1)\\bigr)p^{3/4}.
+\\]
+Indeed parity first bounds the normalized left-hand side. Each of
+its positive subsequential limits must satisfy both limiting
+inequalities. The plateau term improves the parity-only constant
+when \\(C<1\\).
+
+### Bounds on a consecutive block of stages
+
+The same rank argument can use zeros on a block rather than across the
+whole tableau. The price is the degree of a polynomial that makes the
+moment equations ignore the discarded stages. Every mask uses the
+original physical abscissae, not row sums recomputed after cropping.
+
+For a leading block \\(I\\), choose a nonzero polynomial \\(P\\) vanishing
+at each abscissa \\(c_i\\) with \\(i\\notin I\\) and \\(b_i\\ne0\\). Write
+\\(d=\\deg P\\). The row \\(\\mathbf b^{\\mathsf T}\\!P(C)Q(C)\\) is supported
+on \\(I\\). Its pairing with a grade-\\(j\\) word column with scalar model
+\\(f\\) is \\(\\int_0^1 P Q f\\) provided \\(j+d+\\deg Q\\le p-1\\).
+Restriction to \\(I\\) commutes with word evaluation because \\(A\\) is
+lower triangular. For a trailing block use the reverse words with
+\\(A^{\\mathsf T}\\), reflected abscissae \\(1-c_i\\), and seed \\(\\mathbf b\\).
+In this direction \\(P\\) must vanish at **all** omitted reflected
+abscissae: the forward test starts from \\(\\mathbf1\\), not \\(\\mathbf b\\).
+
+Over an ordered field, give each distinct omitted abscissa in
+\\((0,1)\\) a double root, and use the single factors \\(x-u\\) for
+\\(u\\le0\\) or \\(u-x\\) for \\(u\\ge1\\). Then \\(\\int_0^1 P f^2>0\\)
+and \\(\\int_0^1 xP f^2>0\\) for every nonzero polynomial \\(f\\).
+In fact the exterior factors expand the product into a nonnegative
+combination of Beta weights times one square, and each corresponding
+rational Gram matrix is positive definite over any ordered field.
+Thus a scalar relation of degree \\(q\\) in grade \\(\\max(j,q)\\)
+is separated by testing with \\(Q=f\\) if
+\\(\\max(j,q)+q\\le\\mu-1\\), where \\(\\mu\\coloneqq p-d\\).
+For the anchored relation \\(f=xg\\), test with \\(Q=g\\), saving one degree.
+Over a field without an ordering, use the ordinary and shifted Hilbert
+tests on \\(Pf\\) and \\(Pg\\) instead, with \\(\\mu\\coloneqq p-2d\\).
+The moment budget guarantees that all denominators and the Cauchy
+determinant factors are units.
+
+**Rank on one block.** The two-grade parity argument applies at order
+\\(\\mu\\), with the number \\(z_I\\) of zero diagonal entries of the
+principal block. The local Volterra operator is triangular with
+diagonal \\(-a_{ii}^2\\). For the plateau argument, a layer with threshold
+\\(N_k\\coloneqq\\min(2k^2+k,3k+z_I)\\) can be counted at every ending
+grade \\(\\ell\\in[N_k,\\mu+1-N_k]\\) if \\(2N_k\\le\\mu\\). The anchored test
+costs \\(\\max(\\ell-1,N_k)+N_k-1\\) in effective degree, and chronological
+compression retains the physical diagonal on each selected row.
+All counted steps end by grade \\(\\mu-2\\), where the two clock columns
+of degrees zero and one still separate. Hence, for \\(\\mu\\ge3\\),
+\\[
+ |I|\\ge 2+\\sum_{2N_k\\le\\mu}(\\mu+2-2N_k).
+\\]
+For disjoint leading and trailing blocks one may add their separately
+certified ranks. The argument does not assert that a general
+nonconstant density yields the usual two-ended estimate on one block.
+
+Parity also works on an interior block. Multiply forward seeds by a
+mask vanishing at all preceding abscissae and test with a mask
+vanishing at subsequent abscissae carrying nonzero output weights.
+The forward seed and every advance already vanish before the block;
+the test vanishes after it. Use the restrictions of these
+prefix-zero word spaces, shifted in grade by the degree of the
+forward mask. Their pure subspaces are preserved under the paid
+two-grade advance. The product of the two masks is the density
+in the moment test, so the effective order is reduced by the sum
+of their degrees in the ordered case, or by twice that sum in the
+Hilbert test. The original masked seed need not be preserved by
+integration, so this does not transport the plateau argument to a
+general interior block.
+
+**Two-ended bound for an endpoint mask.** Suppose the only omitted
+abscissa carrying nonzero output weight after a leading block is \\(1\\).
+For \\(P=(1-x)^d\\), \\(d\\ge1\\), put \\(\\mu=p-d\\ge4\\).
+The masked output is a genuine reverse seed of grade \\(d\\), supported
+in the leading block. After reflection and division of its scalar
+model by \\(y^d\\), the numerical reverse advance has scalar model
+\\(J_d(y^i)=y^{i+1}/(i+d+1)\\). This follows by integrating
+\\(y^d y^i\\) from zero and dividing by \\(y^d\\); the forward primitive
+is unchanged. In particular \\([X,J_d]=J_d^2\\) on monomials.
+
+For the reverse plateau argument use shifted divided powers
+\\(d!y^i/(d+i)!\\). In the
+[local row identities](ANCHORED-CHRONOLOGICAL-RANK.md), this changes
+\\((\\lambda X)T=(\\lambda T)X-\\lambda\\) by the extra term
+\\(-d(\\lambda\\mathbf h_0)\\mathbf e_0^{\\mathsf T}\\).
+Indeed the offset cancels at each basis index except zero. The extra
+row belongs to every positive cut, so the plateau inclusions and the
+squared-kernel charge are unchanged there. The anchor is still excluded
+since its row equation at index zero would force \\(d+1=0\\).
+At level zero, projecting the row equation onto its single abscissa
+forces the row to vanish, except possibly a multiple of that same
+excluded anchor row. Thus both orientations have the original
+thresholds \\(N_k\\).
+
+At the midpoint the central Gram pairing uses Beta density
+\\(x(1-x)^{d+(\\mu\\bmod2)}\\) and size \\(\\lfloor\\mu/2\\rfloor\\).
+Its factorial cutoff is \\(p\\). The forward boundary counts are unchanged;
+for the possible extra reverse terminal coordinate the first two
+defects cannot both vanish at the last nonzero masked output:
+their vanishing gives \\(a_{tt}=y_t/(d+1)\\) and
+\\(a_{tt}y_t=y_t^2/(d+2)\\), whereas \\(y_t=1-c_t\\ne0\\).
+The two-ended formula therefore holds at \\((\\mu,z_I)\\).
+
+For example, at \\(p=256\\), let a prefix have 76 zero diagonals
+and the other 29 stages all have zero diagonals, with \\(1\\) the only
+abscissa carrying nonzero output weight there. Taking \\(P=1-x\\)
+gives local floors of 1,428 by parity, 1,501 by the one-ended
+plateau count, and 1,611 by the two-ended count. The last gives
+**1,640 stages** total, versus **1,312** from the unconditional
+word bound. These are written, conditional bounds, not a new
+unrestricted DIRK floor or a Lean certificate.
+
 ## A limitation of reusing the rational clock grid
 
 The [localized upper construction](moenius-localized-upper/README.md)

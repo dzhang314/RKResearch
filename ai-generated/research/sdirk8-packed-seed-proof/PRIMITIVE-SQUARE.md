@@ -61,9 +61,15 @@ python "$PACKET/export-a-pair-chain.py" "$DATA" > \
 ```
 
 Use the same replay setup, with the square check already built.
-Copy the shared chain source and replay it, the generated data,
-`AuditSDIRK8PrimitiveAPairChain`, then its negative audit.
-Both pinned versions, Lean 4.34.1 and 4.36.0, checked all four
-modules in the kernel. The typed pair and negative claims use only
-the standard three axioms. This is one three-operation block,
-not the full grouped inverse.
+For the current source, build the shared chain and
+`RKCert.ReviewedNative.SDIRK8CenteredArmCircuit` before the generated
+data, `AuditSDIRK8PrimitiveAPairChain`, and its negative audit.
+See [both centered arms](PRIMITIVE-ARMS.md) for the complete replay.
+
+The initial pair and both negative controls were checked on Lean
+4.34.1 and 4.36.0 at commit `f17e47dd51dc1240537c153203d6f161e0a911dd`.
+The new pair reader reuses the circuit's proof and leaves the same
+program, checks, and typed claim. To reproduce the original source
+rather than the current reader, use that exact commit and its
+unchanged exporter. This is one three-operation block, not the
+full grouped inverse.

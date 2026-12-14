@@ -3,6 +3,8 @@ module
 public import RKCert.ReviewedNative.SDIRK8PrimitiveAPairChainData
 public import AuditSDIRK8PrimitiveASquare
 
+import RKCert.ReviewedNative.SDIRK8CenteredArmCircuit
+
 @[expose] public section
 
 /-! Two linear combinations and the first actual centered-a product. -/
@@ -77,26 +79,14 @@ set_option maxHeartbeats 3000000 in
 theorem bad_index_rejected : ¬ traceOK P seeds badIndexProgram rows := by
   decide +kernel
 
-private theorem run_program {K : Type*} [CommRing K] (u v w : K) :
-    run [u,v,w] program = some [u,v,w,u-w,v-w,(u-w)*(v-w)] := by
-  let a : K := ((1 : Int) : K)*u + ((-1 : Int) : K)*w
-  let b : K := ((1 : Int) : K)*v + ((-1 : Int) : K)*w
-  change some [u,v,w,a,b,a*b] = _
-  simp only [a, b, Int.cast_one, Int.cast_neg, one_mul, neg_mul, sub_eq_add_neg]
-
 theorem eval_pair {K : Type*} [CommRing K] {x : K} (root : eval P x = 0) :
     pairOut.read x =
       ((eval (CenterAProduct.fixedCenter 1) x)^2 - (eval CenterAProduct.centerA x)^2) *
       ((eval (CenterAProduct.fixedCenter 4) x)^2 - (eval CenterAProduct.centerA x)^2) := by
-  have ht := trace_read root program rows seeds checked
-  change run [(fixedLeaf false).read x, (fixedLeaf true).read x, variableLeaf.read x] program =
-    some [(fixedLeaf false).read x, (fixedLeaf true).read x, variableLeaf.read x,
-      leftOut.read x, rightOut.read x, pairOut.read x] at ht
-  rw [run_program] at ht
-  have h := congrArg (fun s : Option (List K) => s.bind (fun l => l[5]?)) ht
-  change some (((fixedLeaf false).read x-variableLeaf.read x) *
-    ((fixedLeaf true).read x-variableLeaf.read x)) = some (pairOut.read x) at h
+  have h := CenteredArm.pair_read root (fixedLeaf false) (fixedLeaf true) variableLeaf
+    (⟨leftOut,leftWitness⟩ : Row) (⟨rightOut,rightWitness⟩ : Row)
+    (⟨pairOut,productWitness⟩ : Row) checked
   rw [fixed_read false x, fixed_read true x, variable_read root] at h
-  exact (Option.some.inj h).symm
+  exact h
 
 end RKResearch.Certified.SDIRK8ACWordWitness.PrimitiveAPairChain

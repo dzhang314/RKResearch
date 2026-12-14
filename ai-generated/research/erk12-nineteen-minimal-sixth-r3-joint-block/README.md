@@ -1217,19 +1217,143 @@ is a multiple of their hull. The degrees are at most six and
 clock. It can only occur at the origin or the first nonzero
 forward clean reveal. The scored unit was already excluded.
 
+## The rational head and its pole
+
+Stay in the same backward chart with \(r=4\). We remove the global
+polynomial-fit hypothesis of the rank-one forward core. No new
+arithmetic check is needed: the rational head gives the same
+genuine scalar inputs as above. The only potential failure of
+copying is at its pole; a single localized pure will handle it.
+
+Take the genuine grade-three input \(\mathbf h=A\mathbf d\) from
+the uniform mask, and gauge the true grade-five \(\mathbf w\)
+to vanish there, as in the rank-one argument. The lower flag
+then gives \(\mathbf h=R(C)\mathbf w\) for a nonzero affine-or-constant
+\(R\), and \(\mathbf h^{\odot2}=\mathbf w\odot P(\mathbf c)\)
+for \(P\in P_4\); the mask component is zero. At a nonzero
+head value this says \(R(c)^2w=P(c)\). Constant \(R\) gives
+the fitted case already excluded. For nonconstant \(R\), let
+\(\xi\) be its root. We will not divide by \(R\) in a numerical
+read at \(\xi\).
+
+### The phase count, including the pole
+
+On each clock the local trace of \(K^\perp\) equals that of
+\(E_6\), as above, and is spanned by the constant, the uniform
+mask and the head. There are sixteen retained dimensions.
+After the one mask dimension, each distinct head label spends
+one dimension for its head direction. Each of the six nonzero
+scored roots of \(F\) also spends one scalar dimension, because
+the ordinary row kills the head but reads the constant
+nontrivially. The literal origin reads one on the constant
+and zero on all pures, giving the seventh scalar dimension
+whether or not its pool is used. Therefore there are at most
+eight head labels.
+
+If the head pools of the row \(\boldsymbol{s}\odot\mathbf w\)
+all vanished, the local \(z\) reads would vanish on every
+head direction and on the mask. They would factor through
+only the seven scalar dimensions; \(zP_8=0\) would then kill
+the whole row, impossible. But those head pools have seven
+vanishing moments by the genuine \(\mathbf wP_6\subset F_8\).
+Thus there are exactly eight head labels, all with nonzero
+head pools, and no spare dimension. At a nonpole head the
+nonzero physical values coincide by \(R^2w=P\). At a head
+outside \(F\), including the pole if it is outside \(F\), the
+nonmask local space is one-dimensional and \(F=wQ_5\) makes
+the head value uniform. Consequently the only possible mixed
+fibre that need not copy its clean and head values separately
+is at \(\xi\) when it is both a clean and a head label.
+
+Let \(\mathcal T\) be the monic hull of the eight head labels.
+Then
+\[
+                       R^2F-PQ_5=\mathcal T L,\qquad \deg L\le1 .
+\]
+The head pools of \(\boldsymbol{s}\odot\mathbf w\) are
+\(\kappa/\mathcal T'(a)\), by their seven moments. If
+\(H(X)=\sum_a(\boldsymbol{s}^\top\mathbf 1_a)/(X-a)\) is the
+scalar Cauchy sum for the adjoint row, the proof of the
+clean-weight identity gives \(F\mathcal T H=\kappa Q_5\).
+At a shared root both sides vanish, so this does not assume
+disjoint hulls. Hence
+\[
+                 PH-\kappa R^2/\mathcal T=-\kappa L/F .
+\]
+Here \(\kappa R^2/\mathcal T\) is the head contribution, since
+\(P=R^2w\) there and this fraction has no polynomial part.
+On every unmixed clean phase, taking the residue gives
+\(z_aP(a)=-\kappa L(a)/F'(a)\), as in the fitted case.
+
+### One localized pure removes the mixed pole when \(L\ne0\)
+
+If there is any head at \(\xi\), then \(P(\xi)=0\) and
+\(P/R\) is a polynomial of degree at most three. The original
+vector
+\[
+           \mathbf q\coloneqq
+           \mathbf w\odot\mathbf h-\mathbf w\odot (P/R)(\mathbf c)
+\]
+is a genuine \(F_8\) pure: the product costs \(5+3\) and the
+second term is in the true \(\mathbf wP_3\) bank. It vanishes
+away from \(\xi\), and its value there is
+\(-(P/R)(\xi)\mathbf w\). The true \(L_3\) reads already span
+all \(W\) reads on a single clock, placing this localized
+vector numerically in \(E_6\). Its literal origin and ordinary
+pool vanish. Consequently every numerical ordinary marked
+pool also vanishes there; anchored grade-six model separation
+makes it a true \(F_6\) pure in \(U\). It vanishes on the
+mask, whereas a nonzero element of \(U\) cannot. This forces
+\((P/R)(\xi)=0\), or \(R^2\mid P\).
+
+At a mixed pole, \(F,Q_5,P\) all vanish, and already the
+undivided identity implies \(L(\xi)=0\). Now \(R^2F-PQ_5\)
+vanishes to order at least three, while \(\mathcal T L\)
+has order exactly two if \(L\ne0\). This is impossible.
+Thus **all phases copy when \(L\ne0\)**. This step uses no
+comparison chronology at a mixed fibre and no new exact replay.
+
+### Reuse of the constant, factor and affine tests
+
+The true contrast
+\[
+                  \mathbf g\coloneqq P(\mathbf c)-R(C)\mathbf h-\mathbf u
+\]
+uses a genuine mask correction \(\mathbf u\in U\) and belongs to
+\(E_4\). It reads \(P\) on clean copies and vanishes on the
+mask, heads, and any mixed pole. If \(L=0\), the first four
+distinct reverse scores have nonzero \(z\) by the existing
+guard. On their unmixed labels the clean-weight identity forces
+\(P=0\); a mixed one already has \(P=0\). Thus \(P\) has four
+nonzero clean roots and is a quartic factor of \(F/X\).
+The two omitted nonzero roots give true \(E_6\) clean indicators,
+because their \(z\) reads are zero. They and the origin are
+unmixed since \(P\ne0\) there. This is exactly the previous
+oriented quartic-factor argument; it makes no read at a mixed
+pole. If \(L\ne0\) and \(P(0)=0\), all phases copy and \(L(0)=0\).
+The true \(\mathbf g,C\mathbf g,C^2\mathbf g\) have scalar models
+\(XG,X^2G,X^3G\), where \(G=P/X\). The earlier anchored selectors
+and reverse ratio \(G/J_5\) apply unchanged.
+
+The remaining nonanchored, nonfactor cases use the same
+divisor proof as the polynomial head. In that proof set
+\(D=R^2\) for the rational head, and \(D=1\) for the
+polynomial clients.
+
 ## One good place excludes constant, singular and on-grid divisors
 
-Work in the real width-19 first-\(L_3\), full-primitive chart, in either
-of the established fitted copy-phase clients: \(r=2,f_4=4\) with
-\(Bh\in K\), or the fitted quartic \(r=4\) case. Let
-\(F=X(J_6+\tau J_5)\) be the seven-clock clean hull, write
-\(F-PQ_{r+1}=\mathcal T L\), \(\deg L\le1\), and set \(\chi=XJ_5\).
-The actual \(E_4\) contrast \(g=P(c)-w-u\) reads \(P(c)\) on clean
-phases and zero elsewhere; \(u\) is a genuine mask correction.
-The anchored and \(L=0\) cases have already exited. We exclude
-constant nonzero \(L\); and for \(L=d(X-\lambda)\) we exclude
-\(Q_{r+1}(\lambda)=0\) and \(F(\lambda)=0\). The regular off-grid branch \(dQ_{r+1}(\lambda)F(\lambda)\ne0\)
-then requires one more true stage identity, given below.
+Work in the real width-19 first-\(L_3\), full-primitive chart, in
+the established clients \(r=2,f_4=4\) with \(B\mathbf h\in K\),
+or \(r=4\). Let \(F=X(J_6+\tau J_5)\) and write
+\(DF-PQ_{r+1}=\mathcal T L\), \(\deg L\le1\), with
+\(D=1\) or \(D=R^2\) as above. On heads \(F=wQ_{r+1}\) and
+\(P=wD\). The actual \(E_4\) contrast
+\(\mathbf g=P(\mathbf c)-D(C)\mathbf w-\mathbf u\) reads \(P\)
+on clean phases and zero elsewhere, where \(\mathbf u\) genuinely
+clears the mask. The anchored and factor cases have already exited.
+For \(L\ne0\) all phases copy, and their clean Cauchy numerator
+is \(-\kappa L/F'\) in both clients. We exclude the remaining
+divisors using the same matrices and \(\chi=XJ_5\).
 No grade-nine transport is used.
 
 **Good place.** All six nonzero clean labels score, their earliest
@@ -1260,31 +1384,38 @@ with the same two rows from \(Cg,C^2g,(C-x)Cg\):
  \chi(x)J[X(X-x)P](y)-\chi(y)J(X^2P)(x)=0 .
 \]
 The rank tests below need only the first reverse Hermite row
-\(R(a_3)A(r,s,u)-R(a_1)(u-s)/(r-s)=0\), where \(r,s,u\) are the
+\(\rho(a_3)A(r,s,u)-\rho(a_1)(u-s)/(r-s)=0\), where \(r,s,u\) are the
 reflected first three reverse labels and \(A\) is the existing
 anchored Hermite cardinal.
 
 **Constant nonzero \(L\).** The inputs \(C^jg\), \(j=1,2,3\), have
 genuine \(E_6\) models \(XP,X^2P,\psi=X^3P-p_4F\), with \(p_4=[X^4]P\).
-For the third use head correction \(p_4Q_{r+1}-X^3\) and an actual
-mask correction: the head expression is \(-p_4\mathcal T L\).
-The head correction has degree at most two for \(r=2\) by the
-degree-seven coefficients, and at most four for \(r=4\) because
-\(\deg Q_5\le4\); the scalar degree is at most six. If \(B_j=Jf_j\),
+For the third use head correction \(p_4Q_{r+1}-X^3 D\)
+and an actual mask correction. Since \(F=wQ_{r+1}\) and
+\(P=wD\) on each head, its total head read is zero.
+The correction has degree at most two for \(r=2\) by the
+leading degree-seven equality. For \(r=4\) and \(D=1\),
+\(\deg Q_5\le4\); for \(D=R^2\), the degree-nine equality
+cancels the degree-five head term. In every case the scalar
+degree is at most six and the correction is in the true head bank.
+If \(B_j=Jf_j\),
 clear earlier reveals at \(y,t\) using the same numerical marks.
 The two common lift rows are
 \[
  \chi(x)[B_3(y)-xB_2(y)]-\chi(y)[B_3(x)-xB_2(x)]=0,\qquad
- \chi(x)D(t)-\chi(t)D(x)=0,\quad D=B_3-(x+y)B_2+xyB_1 .
+ \chi(x)\Psi(t)-\chi(t)\Psi(x)=0,\quad \Psi=B_3-(x+y)B_2+xyB_1 .
 \]
-Here the reverse ratio is \(R=P/J_5\) up to scale. The five-row
+Here the reverse ratio is \(\rho=P/J_5\) up to scale. The five-row
 determinants are \(234,54,151,320\bmod337\), respectively.
 
 **Singular \(Q_{r+1}(\lambda)=0\).** The clean indicator \(t_\lambda\)
 is true \(E_6\) with model \(K_\lambda=F/((X-\lambda)F'(\lambda))\):
-use head correction \(-Q_{r+1}/((X-\lambda)F'(\lambda))\), whose
-combined head read is \(d\mathcal T/F'(\lambda)\) even if the clock
-is shared. Thus \(z_\lambda=0\). The paid squared hull excludes
+use the head correction \(-Q_{r+1}/((X-\lambda)F'(\lambda))\).
+At a shared head \(\lambda\) one has \(D(\lambda)\ne0\),
+since the mixed rational pole has been excluded. Differentiating
+the hull identity at this double root gives
+\(D(\lambda)F'(\lambda)=P(\lambda)Q_{r+1}'(\lambda)\), so the
+combined head read vanishes there as well. Thus \(z_\lambda=0\). The paid squared hull excludes
 the first three reverse scores; at the fourth, \(JH,J(YH)\) would
 both vanish, whereas their residues are \(146,318\). Thus
 \(\lambda=0,x,y\). At \(y\), strictness of \(At_y\) at \(x,y\) gives
@@ -1294,30 +1425,31 @@ At zero, use \(g-P(0)t_0\) at \(x\), then its \((C-x)\) and
 \((C-x)(C-y)\) marks at \(y,t\). These are genuine \(E_6\) using the
 exact identity \(Ct_\lambda=\lambda t_\lambda\); the first zero hit
 calibrates the relevant coefficient of \(\chi\). At the tested
-reverse labels, \(R=P/((X-\lambda)J_5)\) up to scale. The five-row
+reverse labels, \(\rho=P/((X-\lambda)J_5)\) up to scale. The five-row
 determinants for \(\lambda=x\) are \(1,78,158,192\bmod337\); for
 \(\lambda=0\) they are \(44,62,176,248\bmod337\).
 
 **Regular on-grid supplement.** If \(F(\lambda)=0\) but
 \(Q_{r+1}(\lambda)\ne0\), put \(P=(X-\lambda)G\). The five homogeneous
-unknowns are four coefficients of \(G\) and \(\beta=1/Q_{r+1}(\lambda)\).
+unknowns are four coefficients of \(G\) and \(\beta=D(\lambda)/Q_{r+1}(\lambda)\).
 For \(j=1,2,3\) use polynomial quotients
 \[
  f_j=X^jG-\beta\lambda^j F/(X-\lambda),\qquad
- q_j=(\beta\lambda^j Q_{r+1}-X^j)/(X-\lambda).
+ q_j=(\beta\lambda^j Q_{r+1}-X^jD)/(X-\lambda).
 \]
 The scalar degree is at most six, the head degree at most \(r\).
 Their genuine \(E_6\) columns clear the masks and vanish on heads
-by \(f_j+Pq_j=-\beta\lambda^j d\mathcal T\). On clean phases they
+by \(D f_j+Pq_j=-\beta\lambda^j d\mathcal T\) and the actual
+head relations above. On clean phases they
 are the marks of \(f_0(c)\), including at \(\lambda\), so use the
 same common lift rows, plus the analogous \(B_2-xB_1\) row at \(y\).
-The reverse ratio is \(R=f_0/J_5\): away from \(\lambda\) this is
+The reverse ratio is \(\rho=f_0/J_5\): away from \(\lambda\) this is
 the clean numerator formula \(z_af_0(a)=-\kappa d/F'(a)\).
 At \(\lambda\) the Cauchy residue is
 \(\kappa Q_{r+1}(\lambda)/(F'(\lambda)\mathcal T(\lambda))\), since
-\(P(\lambda)=0\) rules out a head there and \(z\) kills all mask
-representatives, including at a shared clock. Differentiation gives
-\(f_0(\lambda)=-\beta d\mathcal T(\lambda)\). Thus the same product
+\(F(\lambda)=0\) and \(Q_{r+1}(\lambda)\ne0\) rule out a head
+there, and \(z\) kills the mask. Differentiation gives
+\(f_0(\lambda)=-d\mathcal T(\lambda)/Q_{r+1}(\lambda)\). Thus the same product
 holds there with no rational-pole evaluation. Nonanchoring rules
 out \(\lambda=0\). Evaluating these six true low rows at the other
 six grid residues gives rank five off \(x\) and rank four with
@@ -1336,32 +1468,34 @@ above. The same replay also checks the off-grid rows below.
 
 Keep the good-place setup, the seven clean copy phases, and the true
 head flag \(wP_r\subset F_6\). We now exclude the remaining fitted
-nonanchored case \(F-PQ_{r+1}=\mathcal T d(X-\lambda)\),
-\(dQ_{r+1}(\lambda)F(\lambda)\ne0\), for \(\deg P\le4\).
-Here \(r=2\) uses its genuine grade-four head, and \(r=4\) uses the
-established global polynomial fit. These are not phase-free exclusions.
-
-Set \(\beta=1/Q_{r+1}(\lambda)=P(\lambda)/F(\lambda)\) and
+nonanchored case \(DF-PQ_{r+1}=\mathcal T d(X-\lambda)\)
+with \(F(\lambda)\ne0\). Set \(\beta=P(\lambda)/F(\lambda)\);
+then \(\beta Q_{r+1}(\lambda)=D(\lambda)\), even if \(Q_{r+1}\)
+and \(D\) both vanish there. Define
 \[
  f_j=D_\lambda(X^jP)-\beta\lambda^jD_\lambda F,\qquad
  D_\lambda H=(H(X)-H(\lambda))/(X-\lambda),\quad 0\le j\le3 .
 \]
 The true E6 lift \(u_j\) has scalar \(f_j\), head correction
-\(q_j=(\beta\lambda^jQ_{r+1}-X^j)/(X-\lambda)\) of degree
-at most \(r\), and an actual mask correction in \(U\). The head
-identity \(f_j+Pq_j=-\beta\lambda^j d\mathcal T\) and the polynomial
-division make these true lifts even if a head clock equals \(\lambda\).
+\(q_j=(\beta\lambda^jQ_{r+1}-X^jD)/(X-\lambda)\) of degree
+at most \(r\), and an actual mask correction in \(U\).
+At a head \(a\ne\lambda\) it vanishes by direct substitution of
+\(F=wQ_{r+1}\) and \(P=wD\). If \(\lambda\) is itself a head,
+\(Q_{r+1}(\lambda)\ne0\) since \(F(\lambda)\ne0\).
+At that double zero of \(\mathcal T L\), differentiating the
+hull identity gives \(P'-\beta F'+w(\beta Q_{r+1}'-D')=0\),
+which is the required head read of the polynomial quotients.
 Numerically they are clean-only and \(u_j=C^ju_0\).
 The clean Cauchy formula is \(z_a f_0(a)=-\kappa d/F'(a)\).
-Thus reverse ratios use \(R(a)=f_0(a)/J_5(a)\) up to common scale.
+Thus reverse ratios use \(\rho(a)=f_0(a)/J_5(a)\) up to common scale.
 
 Let \(x,y,t,a_3,a_2,a_1\) be the six nonzero clean names in actual
 physical order. Write \(B_j(a)=J f_j(a)\) and \(\chi=XJ_5\).
 The six-row matrix on \(p_0,\ldots,p_4,\beta\) consists of the two
 original \(g\) rows, the two genuine E6 advances
 \[
- \chi(x)D(y)-\chi(y)D(x)=0\quad (D=B_2-xB_1),\qquad
- \chi(x)D(t)-\chi(t)D(x)=0\quad (D=B_3-(x+y)B_2+xyB_1),
+ \chi(x)\,[B_2(y)-xB_1(y)]-\chi(y)\,[B_2(x)-xB_1(x)]=0,\qquad
+ \chi(x)\Psi(t)-\chi(t)\Psi(x)=0,\quad \Psi=B_3-(x+y)B_2+xyB_1,
 \]
 the first reverse Hermite row, and \(P(\lambda)-\beta F(\lambda)=0\).
 In each advance the tested input kills all strict predecessors at
@@ -1448,10 +1582,10 @@ first two reverse scores. All six \(F'(a),f_0(a)\) are units.
 The replay gives residue **70**, not zero, for the sum in all
 four orders. This rules out the regular off-grid arm.
 
-Thus in this backward chart all established global polynomial
-fits are excluded. In the \(r=2,\ f_4=4,\ B\mathbf h\in K\)
-case the fit is forced, so this exhausts that case. The
-\(r=4\) cases without a global polynomial fit, other forward
-flags, and other backward charts are not excluded by this
-argument. It is a written proof with an exact replay, not an
-unrestricted ERK12 lower bound.
+This exhausts \(r=4\) in the stated \(q=3\), first-\(L_3\)-surplus,
+full-primitive chart, including the rational head and its pole.
+It also exhausts the \(r=2,f_4=4,B\mathbf h\in K\) case, where the
+global fit is forced. Other forward flags and backward charts
+are not excluded by these arguments. The shared proofs are written
+and checked by exact replay, not by a Lean proof of an unrestricted
+ERK12 lower bound.

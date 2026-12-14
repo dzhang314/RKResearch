@@ -593,26 +593,38 @@ The adjoint identity (M3) gives \(\mathbf b^{\mathsf T}\mathbf g=\mathbf b^{\mat
 
 To verify the rooted order, through size four the stage defects are combinations of \(\mathbf g,C\mathbf g\). The size-five unary trees also use \(\mathbf f,\mathbf v\); the other size-five trees either have a leaf child or consist of two size-two children, whose weight is \(\mathbf c^{\odot4}/4+C^2\mathbf g+\mathbf g^{\odot2}\). Thus ordinary and clock-marked output values through size five are exact. At size six, the unary trees follow from (M3) using the old size-five accuracy, and the trees with a leaf child are the clock marks just paid. The two other shapes pair a size-two child with a size-three child. Their deviations are a polynomial in \(C\) of degree at most three applied to \(\mathbf g\), plus a polynomial of degree at most one applied to \(\mathbf g^{\odot2}\). These vanish by (M1).
 
+#### Nodal sums and square corrections
+
+For \(n\) distinct clocks with monic nodal polynomial \(N\), Lagrange interpolation gives
+\[
+ \sum_s\frac{P(s)}{N'(s)}=[X^{n-1}](P\bmod N),\qquad
+ \sum_s\frac{1}{(s-\zeta)N'(s)}=-\frac{1}{N(\zeta)}\quad(N(\zeta)\ne0).
+ \tag{M4}
+\]
+Take the top coefficient of the interpolant, or interpolate \(1\) at \(\zeta\). For masses \(m_s=P(s)/N'(s)\) with \(\deg P<n\), moments through \(j\) vanish exactly when \(\deg P<n-j-1\), by removing successive top coefficients. If \(j\ge n-1\), this means \(P=0\).
+
+At a singleton of defect \(g\), append \(Y\ne g\). For target weight \(W\) and first moment \(M\), the new weight and group square moment are
+\[
+ b_{\rm new}=\frac{M-gW}{Y-g},\qquad S=gM+(M-gW)Y.
+ \tag{M5}
+\]
+For weight and first-moment changes \(\delta,\delta f\), subtract the baseline square change \(\delta f^2\). The remainder is \((M-gW)(Y-f)\) at a singleton, or \(-\delta(f-g^-)(f-g^+)\) in a split over two old defects, where \(S=(g^-+g^+)M-g^-g^+W\). At fixed \(W,M\), a third defect \(Y\) of weight \(b_{\rm new}\) adds \(b_{\rm new}(Y-g^-)(Y-g^+)\) to \(S\), by summing \((X-g^-)(X-g^+)\) over the group.
+
 ### Five distinct old clocks and precision five
 
 If such a six-stage head has exactly five distinct old clocks and its original quadrature integrates degree five, it always has a rational continuation in at most three new rows. Keep the total quadrature weight at each old clock. For each clock, choose the weighted first and second moments of the defects at that clock; the required aggregate conditions are the last two sets of (M1). If there is already a clean nonzero clock, the earlier clean-support criterion applies. Otherwise every old nonzero clock has a nonzero defect. The total old weight at a nonzero clock is nonzero, by the four-node rational quadrature obstruction. At the repeated clock the two old defect values are distinct, by independence of the six head columns.
 
-* **A nonzero clock is repeated.** Set every clock's first defect moment to zero. Split the old weights at the repeated clock and append one stage at each of the three other nonzero clocks. With old defect \(\gamma\), total weight \(W\), desired first moment \(M\), and new defect \(G\ne\gamma\), the new weight and the second moment are
-  \[
-       b_{\rm new}=\frac{M-\gamma W}{G-\gamma},\qquad
-       S=\gamma M+(M-\gamma W)G.
-  \]
-  Here \(M=0\), so all three second moments are freely adjustable with nonzero slopes. Their zeroth and first clock equations leave one rational parameter. Choose it to avoid all collisions \(G=\gamma\); the kernel on the three distinct clocks has no zero coordinate. Then apply (M1)–(M3).
-* **The origin is repeated and \(R_1\ne0\).** For the five distinct clocks, write \(P(X)\) for their nodal polynomial. The old first-defect moments times \(P'(c_i)\) form an affine function with slope \(R_1=\mathbf b_H^{\mathsf T}C^3\mathbf g\), by polynomial interpolation and the moments of degree \(0,1,2\). Choose the new moments times \(P'(c_i)\) to be constant, agreeing with the old value at one untouched nonzero clock. This pays all four first moment equations. Split the two old origin weights to realize its moment. Append at the other three nonzero clocks, where each desired first moment differs from the old one. The displayed two-row formula again gives three freely adjustable square moments and nonzero new weights.
-* **The origin is repeated and \(R_1=0\).** Keep the old first moments. The old squared moments sum to zero and have first clock moment \(R_2=\mathbf b_H^{\mathsf T}C\mathbf g^{\odot2}\). If \(R_2\ne0\), choose a nonzero clock \(s\) and change its second defect moment by \(-R_2/s\), and the origin's by \(R_2/s\). Add one row at the repeated origin and two at the singleton \(s\). In each group the resulting three distinct defect values give an invertible three-by-three Vandermonde system for the total, first, and second moments. The new origin weight is nonzero because its second moment changed while its first two remained fixed. Both new weights at \(s\) are also nonzero: otherwise the first moment would force the remaining new weight to be zero, since its defect differs from the old value. Choose one of the rows at \(s\) last. If \(R_2=0\), all the old moments already meet (M1); split weights between equal-defect copies at two distinct clocks with nonzero old weights and use (M3).
+* **A nonzero clock is repeated.** Set every clock's first defect moment to zero. Split the old weights at the repeated clock and append one stage at each of the three other nonzero clocks. In the [single-clock formula (M5)](#nodal-sums-and-square-corrections), \(M=0\) and both the old defect and total weight are nonzero, so all three square moments are freely adjustable with nonzero slopes. Their zeroth and first clock equations leave one rational parameter. Choose it so no new defect equals the old defect at its clock; the kernel on the three distinct clocks has no zero coordinate. Then apply (M1)–(M3).
+* **The origin is repeated and \(R_1\ne0\).** For the five distinct clocks, write \(P(X)\) for their nodal polynomial. The old first-defect moments times \(P'(c_i)\) form an affine function with slope \(R_1=\mathbf b_H^{\mathsf T}C^3\mathbf g\), by (M4) and the three vanishing lower moments. Choose the new moments times \(P'(c_i)\) to be constant, agreeing with the old value at one untouched nonzero clock. This pays all four first moment equations. Split the two old origin weights to realize its moment. Append at the other three nonzero clocks, where each desired first moment differs from the old one. Equation (M5) again gives freely adjustable square moments and nonzero new weights.
+* **The origin is repeated and \(R_1=0\).** Keep the old first moments. The old squared moments sum to zero and have first clock moment \(R_2=\mathbf b_H^{\mathsf T}C\mathbf g^{\odot2}\). If \(R_2\ne0\), choose a nonzero clock \(s\) and change its second defect moment by \(-R_2/s\), and the origin's by \(R_2/s\). Use the third-defect correction at the repeated origin, with nonzero new weight since \(R_2/s\ne0\). Add two defects distinct from each other and from the old one at \(s\) and solve the three moment equations by a Vandermonde system. Both new weights must be nonzero: by (M5), a lone added weight cannot change only the square moment. Choose one of the rows at \(s\) last. If \(R_2=0\), all the old moments already meet (M1); split weights between equal-defect copies at two distinct clocks with nonzero old weights and use (M3).
 
 ### Six distinct old clocks: the boundary for recycling clocks
 
-Suppose all six old clocks are distinct and new stages are restricted to those clocks. Let \(N(X)=\prod_i(X-c_i)\), let \(W_i\) be the unique degree-five quadrature weights on those clocks, and define \(D_i\coloneqq W_i g_i N'(c_i)\). The four actual first-defect moment equations imply that the combined first defect moment at \(c_i\) is \(L(c_i)/N'(c_i)\) for an affine polynomial \(L\). Each untouched clock forces \(L(c_i)=D_i\). Hence **three appended rows require three collinear old points \((c_i,D_i)\)**, irrespective of the continuation's lower-profile relations.
+Suppose all six old clocks are distinct and new stages are restricted to those clocks. Let \(N(X)=\prod_i(X-c_i)\), let \(W_i\) be the unique degree-five quadrature weights on those clocks, and define \(D_i\coloneqq W_i g_i N'(c_i)\). By (M4), the four vanishing first-defect moments require \(L(c_i)/N'(c_i)\) at each clock for an affine polynomial \(L\). Each untouched clock forces \(L(c_i)=D_i\). Hence **three appended rows require three collinear old points \((c_i,D_i)\)**, irrespective of the continuation's lower-profile relations.
 
-If a line contains exactly three of the points, this condition suffices: append at the other three clocks, where the desired first moments differ from \(W_i g_i\). Then the same two-row formula gives three freely adjustable square moments on distinct clocks and the signed construction applies. With more than three points on the line the square moments require a separate check.
+If a line contains exactly three of the points, this condition suffices: append at the other three clocks, where the desired first moments differ from \(W_i g_i\). Then (M5) gives three freely adjustable square moments and the signed construction applies. With more than three points on the line the square moments require a separate check.
 
-In particular, if the old quadrature is already exact through degree five and \(R_1\ne0\), no recycling-only three-row continuation is possible. For the five nonzero clocks the old first moments times \(\prod_{j\ne i,\,c_j\ne0}(c_i-c_j)\) form an affine polynomial with slope \(R_1\). Multiplying by \(c_i\), including the zero clock where \(g_i=0\), shows that \(D_i\) is a nondegenerate quadratic in \(c_i\). A line cannot meet it at three distinct clocks. More generally, shifting the old weights to degree-five quadrature replaces this quadratic by its values minus \(R_0 g_i\), since \(W_i-b_{H,i}=-R_0/N'(c_i)\). This obstruction includes the possibility of appending at the old origin. It gives no obstruction to using fresh clocks.
+In particular, if the old quadrature is already exact through degree five and \(R_1\ne0\), no recycling-only three-row continuation is possible. On the five nonzero clocks apply (M4) to the old first moments: the numerator is affine with slope \(R_1\). Multiplying by \(c_i\), including the zero clock where \(g_i=0\), shows that \(D_i\) is a nondegenerate quadratic in \(c_i\). A line cannot meet it at three distinct clocks. More generally, shifting the old weights to degree-five quadrature replaces this quadratic by its values minus \(R_0 g_i\), since \(W_i-b_{H,i}=-R_0/N'(c_i)\). This obstruction includes the possibility of appending at the old origin. It gives no obstruction to using fresh clocks.
 
 ### One fresh clock suffices for the six-distinct precision-five case
 
@@ -643,7 +655,7 @@ The cubic terms in \(P_t\) cancel. At each of the seven clocks \(s\), prescribe 
  W_s\coloneqq b_{H,s}+\tau/N_t'(s),\qquad M_s\coloneqq P_t(s)/N_t'(s),
  \tag{F3}
 \]
-using \(b_{H,t}=0\). By Lagrange interpolation, the weights \(1/N_t'(s)\) annihilate every polynomial of degree at most five. Thus the total weights preserve precision five and the first moments annihilate degrees \(0,\ldots,3\). At each untouched node (F1) gives \(M_s=W_s g_s\). The fresh stage has weight \(\tau/N(t)\ne0\) and defect \(G_U(t)\).
+using \(b_{H,t}=0\). By (M4), these degrees preserve precision five and make the first defect moments vanish through degree three. At each untouched node (F1) gives \(M_s=W_s g_s\). The fresh stage has weight \(\tau/N(t)\ne0\) and defect \(G_U(t)\).
 
 At each recycled clock \(c_i\), for \(i=j,k\), put
 \[
@@ -653,7 +665,7 @@ At each recycled clock \(c_i\), for \(i=j,k\), put
 \]
 For an assigned new defect \(Y_i\ne g_i\), the new stage weight is \(d_i/(Y_i-g_i)\), and the old weight is the remainder of \(W_{c_i}\).
 
-**Balance the two square moments.** Relative to the original squared-defect weights, the baseline correction on all seven clocks is \(\tau G_U(s)^2/N_t'(s)\). At a recycled clock the additional correction is \(s_i\coloneqq d_i(Y_i-G_U(c_i))\), by the two-stage weight formula. Let \(\gamma_2\) be the quadratic coefficient of \(G_U\), and let \(R_2=\mathbf b_H^{\mathsf T}C\mathbf g^{\odot2}\). The old square sums are \(0,R_2\). The contributions of the baseline use the degree-six coefficients of \(G_U^2\) and the remainder of \(XG_U^2\) modulo \(N_t\), respectively. Thus the two required corrections are determined by
+**Balance the two square moments.** Relative to the original squared-defect weights, the baseline correction on all seven clocks is \(\tau G_U(s)^2/N_t'(s)\). At a recycled clock the additional correction is \(s_i\coloneqq d_i(Y_i-G_U(c_i))\) by (M5). Let \(\gamma_2\) be the quadratic coefficient of \(G_U\), and let \(R_2=\mathbf b_H^{\mathsf T}C\mathbf g^{\odot2}\). The old square sums are \(0,R_2\). The contributions of the baseline use the degree-six coefficients of \(G_U^2\) and the remainder of \(XG_U^2\) modulo \(N_t\), respectively. Thus the two required corrections are determined by
 \[
  s_j+s_k=-\tau\gamma^2,\qquad
  c_j s_j+c_k s_k=-R_2-\tau\bigl(2\gamma\gamma_2+\gamma^2(\Sigma+t)\bigr).
@@ -676,7 +688,7 @@ Indeed, \(\mu=0\) contradicts alias-freeness, while \(\gamma=0\) would make \(C\
 
 **Exactly one fresh clock value.** With a fresh clock \(t\), put \(N_t=(X-t)N\). Degree-five quadrature and the first defect moments force the same forms as (F3): a quadrature correction \(\tau/N_t'\) and a first moment numerator \(P_t\) of degree at most two. At each untouched old clock,
 \(P_t(c_i)-(c_i-t)\lambda c_i=\tau g_i\).
-If \(\tau=0\), four or more untouched clocks force the first moments to remain unchanged. The fresh group then has zero total weight and first defect moment; with one or two new stages its squared moment is also zero. With three at that clock its squared moment must vanish by the zeroth square equation. At old clocks, adding one stage while holding the total and first moments fixed cannot change the squared moment; two recycled stages at the same clock change at most one squared moment, which the zeroth equation again forces to be unchanged. Thus \(\tau=0\) cannot work. If \(\tau\ne0\), the untouched defects must fit a quadratic. Five untouched clocks cannot do so by (B1), so exactly one stage is fresh and the other two recycle distinct old clocks \(a,b\).
+If \(\tau=0\), four or more untouched clocks force the first moments to remain unchanged. The fresh group then has zero total weight and first defect moment; with one or two new stages its squared moment is also zero. With three at that clock its squared moment must vanish by the zeroth square equation. By (M5), one added stage cannot change an old group's square moment when total weight and first moment stay fixed. Thus only two recycled stages at the same clock could change a square moment, and the zeroth equation forbids that single change. Thus \(\tau=0\) cannot work. If \(\tau\ne0\), the untouched defects must fit a quadratic. Five untouched clocks cannot do so by (B1), so exactly one stage is fresh and the other two recycle distinct old clocks \(a,b\).
 
 Four untouched values fit a quadratic exactly when \(a,b\ne0\) and
 \[
@@ -685,7 +697,7 @@ Four untouched values fit a quadratic exactly when \(a,b\ne0\) and
 \]
 If the origin is omitted, the four values lie on \(p\) with cubic coefficient \(\gamma\ne0\). Otherwise write \(Q_3\) for the nodal polynomial of the three nonzero untouched clocks. Their interpolant together with the origin is \(G_U=p+\mu abQ_3\); its cubic coefficient is \(\gamma+\mu ab\). In the quadratic case its extrapolation differs from the old defect at both omitted clocks: \(G_6-G_U=\mu(X-a-b)XQ_3\).
 
-For such a pair, choose any \(\tau\ne0\) and set \(P_t=(X-t)\lambda X+\tau G_U\). The fresh defect is \(G_U(t)\), and at each recycled clock \(c_i\) the first-moment mismatch is \(d_i=\tau(G_U(c_i)-g_i)/N_t'(c_i)\ne0\). The baseline square correction \(\tau G_U^2/N_t'\) contributes zero to both square moments by degree. Choose \(s_a+s_b=0,\ as_a+bs_b=-R_2\), and set the new recycled defects to \(G_U(c_i)+s_i/d_i\). Both \(s_i\) are nonzero. Each collision with \(g_i\) excludes at most one fresh clock \(t\), because \(1/d_i\) is nonconstant affine in \(t\). All three new weights are nonzero away from these exclusions and the old clocks. Thus (B2) is necessary and sufficient for the one-fresh-clock construction, with necessity following from actual moment equations even if several added stages share the fresh clock.
+For such a pair, choose any \(\tau\ne0\) and set \(P_t=(X-t)\lambda X+\tau G_U\). The fresh defect is \(G_U(t)\), and at each recycled clock \(c_i\) the first-moment mismatch is \(d_i=\tau(G_U(c_i)-g_i)/N_t'(c_i)\ne0\). By (M4), the baseline \(\tau G_U^2/N_t'\) contributes zero to both square moments. Choose \(s_a+s_b=0,\ as_a+bs_b=-R_2\), and set the new recycled defects to \(G_U(c_i)+s_i/d_i\). Both \(s_i\) are nonzero. Each collision with \(g_i\) excludes at most one fresh clock \(t\), because \(1/d_i\) is nonconstant affine in \(t\). All three new weights are nonzero away from these exclusions and the old clocks. Thus (B2) is necessary and sufficient for the one-fresh-clock construction, with necessity following from actual moment equations even if several added stages share the fresh clock.
 
 **Two fresh clocks when there is no such pair.** Choose a nonzero recycled clock \(a\) with \(a^2\ne-\gamma/\mu\), and write \(Q_U=N/(X-a)\) for the five untouched nodes. Set
 \[
@@ -710,7 +722,7 @@ The degrees pay the zeroth through fifth clock moments and the zeroth through th
 \]
 since \(K(a)-(a-\zeta)g_a=-kQ_U(a)\).
 
-The baseline square correction is \(\tau K(s)^2/((s-\zeta)N_8'(s))\). Its zeroth and first moments are \(-\tau\zeta^j K(\zeta)^2/N_8(\zeta)\) for \(j=0,1\): polynomial division leaves degree at most six plus the simple pole, and the Lagrange sum of that pole is \(-1/N_8(\zeta)\). Set
+The baseline square correction is \(\tau K(s)^2/((s-\zeta)N_8'(s))\). Its zeroth and first moments are \(-\tau\zeta^j K(\zeta)^2/N_8(\zeta)\) for \(j=0,1\) by (M4): the polynomial quotients have degree at most six. Set
 \[
  \tau\coloneqq\frac{R_2(\zeta-x)(\zeta-y)}{\alpha^2 Q_U(\zeta)},\qquad
  Y_a\coloneqq f(a)-\frac{R_2}{(a-\zeta)d}.
@@ -745,16 +757,16 @@ The polynomial \(K\) has degree at most three and cubic coefficient \(\kappa=R_1
  M_s\coloneqq\frac{(s-t)D(s)-R_0K(s)}{N_t'(s)},
  \tag{I2}
 \]
-where \(b_{H,t}=0\). The correction weights preserve degrees \(0,\ldots,4\) and supply \(-R_0\) at degree five. The first-moment numerator is quadratic, so the first four defect moments vanish. At untouched nodes \(M_s=W_sg_s\). At the fresh node the weight is nonzero if \(t\ne\zeta\), and its defect is \(f(t)=K(t)/(t-\zeta)\).
+where \(b_{H,t}=0\). By (M4), the linear correction numerator preserves quadrature through degree four and supplies \(-R_0\) at degree five; the quadratic first-moment numerator pays the first four defect moments. At untouched nodes \(M_s=W_sg_s\). At the fresh node the weight is nonzero if \(t\ne\zeta\), and its defect is \(f(t)=K(t)/(t-\zeta)\).
 
-For each recycled clock \(c_l\), write \(\delta_l=-R_0K(c_l)-\Phi(c_l)g_l\) and \(d_l=\delta_l/N_t'(c_l)\). These are nonzero: the polynomial \(-R_0K+R_1X^3\) has degree at most two, and \(\delta_l\) is precisely the omitted residual of its fit together with \(-R_0\zeta\mathbf g\) in the four-column matrix above. Thus prescribing a new defect \(Y_l\ne g_l\) gives the nonzero new weight \(d_l/(Y_l-g_l)\). It remains to choose the two defects for the square moments.
+For each recycled clock \(c_l\), write \(\delta_l=-R_0K(c_l)-\Phi(c_l)g_l\) and \(d_l=\delta_l/N_t'(c_l)\). These are nonzero: the polynomial \(-R_0K+R_1X^3\) has degree at most two, and \(\delta_l\) is precisely the omitted residual of its fit together with \(-R_0\zeta\mathbf g\) in the four-column matrix above. By (M5), it remains to choose two defects \(Y_l\ne g_l\) to pay the square moments.
 
 **Square moments when \(\zeta\) is not a recycled clock.** The baseline correction on each node is \(-R_0K(s)^2/((s-\zeta)N_t'(s))\), with any cancelled factor evaluated polynomially. At a recycled clock the additional correction is \(s_l=d_l(Y_l-f(c_l))\). When \(\zeta\) is outside the old clocks, the zeroth and first baseline sums are
 \[
  A_t,\quad \zeta A_t-R_0\kappa^2,
  \qquad A_t\coloneqq R_0K(\zeta)^2/N_t(\zeta).
 \]
-Indeed, dividing each numerator by \(X-\zeta\) leaves a polynomial of degree at most five or six and a simple pole. The pole sum uses \(\sum_s1/((s-\zeta)N_t'(s))=-1/N_t(\zeta)\). Solve
+Apply (M4) after division by \(X-\zeta\): the quotient contributes only to the first moment, with coefficient \(-R_0\kappa^2\) at \(X^6\). Solve
 \[
  s_i+s_j=-A_t,\qquad c_i s_i+c_j s_j=-R_2+R_0\kappa^2-\zeta A_t .
  \tag{I3}
@@ -770,7 +782,7 @@ If \(\zeta\in U\), then \(K(\zeta)=0\), the baseline is polynomial, and the same
  \qquad
  B_a=-R_0\kappa^2+\frac{R_0K(a)^2}{Q_t(a)}.
 \]
-These follow from polynomial division and the simple-pole formula and its derivative. Choose
+These follow by division and (M4), differentiating the pole identity with \(Q_t\) fixed for \(B_0\). Choose
 \[
  s_b=\frac{-R_2-B_a}{b-a},\qquad
  Y_b=f(b)+s_b/d_b,\qquad
@@ -786,12 +798,11 @@ Together with the precision-five cases, this proves the nine-stage upper bound f
 
 Let \(H,\mathbf b_H\) be a rational explicit six-stage order-five head with five distinct clocks, full alias-free \(E_3\), and independent \(\mathbf g,C\mathbf g\). Suppose \(R_0=\mathbf b_H^{\mathsf T}\mathbf c^{\odot5}-1/6\ne0\). Then there is a rational continuation of order at least six using **one fresh clock and two recycled clocks**. The proof is the same whether the repeated clock is the origin or not.
 
-Let \(a\) be the repeated clock, with distinct old defects \(g_a^-,g_a^+\). At each old clock \(s\), write \(w_s,m_s\) for the old total weight and the weighted first defect moment. If \(N_5\) is the old nodal polynomial, the first three vanishing moments give
+Let \(a\) be the repeated clock, with distinct old defects \(g_a^-,g_a^+\). At each old clock \(s\), write \(w_s,m_s\) for the old total weight and the weighted first defect moment. The first three vanishing moments give, by (M4) on the old nodal polynomial \(N_5\),
 \[
                  m_sN_5'(s)=\lambda+R_1s ,
  \qquad R_1=\mathbf b_H^{\mathsf T}C^3\mathbf g.
 \]
-This follows by interpolation on the five distinct clocks.
 
 **Select the two recycled singletons.** Put \(r=R_1/R_0\) and consider the four points \((c_i,g_i-r c_i^2)\) at the singleton clocks. They are not all collinear. Otherwise a quadratic \(G\) would agree with \(\mathbf g\) on all four singletons, so \((C-aI)\mathbf g=(C-aI)G(\mathbf c)\) would be both a zero-model defect and a pure clock polynomial of degree at most three, contradicting alias-freeness and independence. A noncollinear set of four points has a line through exactly two of them: if three are collinear, join the fourth to one of those three; if not, use any pair. Leave those two clocks untouched. Use their line plus \(rX^2\) as the quadratic \(G(X)\), and recycle the two remaining singleton clocks \(c_i,c_j\). Thus \(G(c_l)\ne g_l\) at both recycled clocks.
 
@@ -801,20 +812,18 @@ This follows by interpolation on the five distinct clocks.
  M_s\coloneqq \frac{P_t(s)}{N_t'(s)},\qquad
  P_t(X)\coloneqq (X-t)(\lambda+R_1X)-R_0G(X),
 \]
-using \(w_t=0\). The correction weights preserve degrees zero through four and correct degree five. The leading quadratic terms cancel in \(P_t\), so the first defect moments vanish through degree three. At each untouched singleton \(M_s=W_sg_s\). At the old repeated clock, the two distinct defects let us split \(W_a\) to realize \(M_a\), without adding a row. The fresh stage has weight \(-R_0/N_5(t)\ne0\) and defect \(G(t)\).
+using \(w_t=0\). By (M4), the constant correction numerator corrects only degree five among the required quadrature moments. The quadratic terms cancel in \(P_t\), paying the four first-defect moments. At each untouched singleton \(M_s=W_sg_s\). At the old repeated clock, the two distinct defects let us split \(W_a\) to realize \(M_a\), without adding a row. The fresh stage has weight \(-R_0/N_5(t)\ne0\) and defect \(G(t)\).
 
 For each recycled singleton let
 \[
  d_l\coloneqq M_{c_l}-W_{c_l}g_l
        =-\frac{R_0(G(c_l)-g_l)}{N_t'(c_l)}\ne0.
 \]
-Given an assigned new defect \(Y_l\ne g_l\), the new weight at that clock is \(d_l/(Y_l-g_l)\).
-
-**Pay the squared moments.** Relative to the old squared sums, the baseline correction on the six clocks is \(-R_0G(s)^2/N_t'(s)\). Its zeroth and first clock moments are \(0,-R_1^2/R_0\), by the degree of \(G^2\). At the repeated clock the correction to this baseline from the actual two-point split is
+**Pay the squared moments.** By (M4), the baseline \(-R_0G(s)^2/N_t'(s)\) changes the zeroth and first square moments by \(0,-R_1^2/R_0\). The two-defect split at \(a\) adds
 \[
  B(t)\coloneqq\frac{R_0(G(a)-g_a^-)(G(a)-g_a^+)}{N_t'(a)}.
 \]
-Indeed, for two fixed defects the squared sum is \((g_a^-+g_a^+)M_a-g_a^-g_a^+W_a\). At each recycled singleton the correction is \(s_l\coloneqq d_l(Y_l-G(c_l))\). Thus choose
+At each recycled singleton (M5) adds \(s_l\coloneqq d_l(Y_l-G(c_l))\). Thus choose
 \[
  s_i+s_j=-B(t),\qquad c_i s_i+c_j s_j=-R_2+R_1^2/R_0-aB(t),
 \]
@@ -832,7 +841,7 @@ Suppose there are four distinct clocks and \(\mathbf g,C\mathbf g\) are independ
 
 Let \(N_4\) be the old monic nodal polynomial. Here \(R_0\ne0\) by the rational four-node quadrature obstruction. In fact any order-six continuation must use **at least two distinct fresh clock values**, regardless of its rows or weights: \(\int N_4=0\), but \(\int XN_4=-R_0\ne0\). Thus \((X-t)N_4\) rules out a quadrature on the old clocks plus just one \(t\), even with repeated stages at \(t\).
 
-**Moment construction.** Write \(w_s,m_s\) for the old group weight and first defect moment; the latter satisfies \(m_sN_4'(s)=R_1\) by interpolation. Introduce two distinct rational fresh clocks \(x,y\), and put \(N_6=(X-x)(X-y)N_4\), \(r=R_1/R_0\). For a quadratic \(G\) with leading coefficient \(r\), prescribe
+**Moment construction.** Write \(w_s,m_s\) for the old group weight and first defect moment; the latter satisfies \(m_sN_4'(s)=R_1\) by (M4). Introduce two distinct rational fresh clocks \(x,y\), and put \(N_6=(X-x)(X-y)N_4\), \(r=R_1/R_0\). For a quadratic \(G\) with leading coefficient \(r\), prescribe
 \[
  W_s\coloneqq w_s-\frac{R_0}{N_6'(s)},\qquad
  M_s\coloneqq\frac{R_1(s-x)(s-y)-R_0G(s)}{N_6'(s)},
@@ -840,17 +849,17 @@ Let \(N_4\) be the old monic nodal polynomial. Here \(R_0\ne0\) by the rational 
 \]
 using old weight zero at the fresh clocks. The first values give degree-five quadrature, and the numerator in the second is affine, so the first defect moments through degree three vanish. At each fresh clock use defect \(G(s)\); an untouched singleton requires \(G(s)=g_s\). Each duplicate's old weights can be split to give \(W_s,M_s\).
 
-Relative to the old square sums, the baseline correction is \(-R_0G(s)^2/N_6'(s)\), with zeroth and first moments \(0,-R_1^2/R_0\). At a duplicate \(s\in\{a,b\}\), the two-old-row split contributes the extra
+By (M4), the baseline \(-R_0G(s)^2/N_6'(s)\) changes the zeroth and first square moments by \(0,-R_1^2/R_0\). At a duplicate \(s\in\{a,b\}\), the two-defect split adds
 \[
  B_s\coloneqq\frac{R_0\Pi_s}{N_6'(s)},\qquad
  \Pi_s\coloneqq (G(s)-g_s^-)(G(s)-g_s^+).
 \]
-This follows because the squared sum of two fixed defects is \((g_s^-+g_s^+)M_s-g_s^-g_s^+W_s\). Set \(E\coloneqq R_2-R_1^2/R_0\), and \(J_s\coloneqq(s-x)(s-y)\). If we recycle clock \(z\), the required condition and the remaining square adjustment are
+Set \(E\coloneqq R_2-R_1^2/R_0\), and \(J_s\coloneqq(s-x)(s-y)\). If we recycle clock \(z\), the required condition and the remaining square adjustment are
 \[
  E+(a-z)B_a+(b-z)B_b=0,\qquad \sigma=-B_a-B_b.
  \tag{4B}
 \]
-At a recycled singleton \(z\), require \(G(z)\ne g_z\), let \(d=-R_0(G(z)-g_z)/N_6'(z)\), and set the new defect to \(G(z)+\sigma/d\). Its new weight is nonzero if this avoids \(g_z\). At a recycled duplicate \(z\), choose a new defect \(Y\ne g_z^-,g_z^+\); the new weight is \(\sigma/((Y-g_z^-)(Y-g_z^+))\), so only \(\sigma\ne0\) is needed.
+At a recycled singleton, (M5) gives the new defect \(G(z)+\sigma/d\), with \(d=-R_0(G(z)-g_z)/N_6'(z)\ne0\). It must differ from \(g_z\) for the new weight to exist and be nonzero. At a duplicate only \(\sigma\ne0\) is needed: choose any third distinct defect.
 
 **Solve (4B).**
 

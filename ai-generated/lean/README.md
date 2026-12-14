@@ -249,3 +249,18 @@ modules, use the original revision
 [3cd010d69279552e0b4a4fac423adda8073d67a2](https://github.com/dzhang314/RKResearch/tree/3cd010d69279552e0b4a4fac423adda8073d67a2).
 Existing release snapshots and historical source-hash records refer to
 their original revisions and are not regenerated.
+
+### Explicit stage lower bound from word order
+
+[ACWordERKSpine](RKCert/ReviewedNative/ACWordERKSpine.lean) proves that the
+denominator-cleared order conditions on the (A,C) word trees alone force at
+least (p+1) explicit stages for (pge5) over any nonzero commutative unital
+ring. The proof identifies each top-spine tree with a literal word tree, so
+it reuses the existing sparse obstruction without repeating its algebra or
+altering the original certificate.
+
+Run `lake build RKCert.ReviewedNative.ACWordERKSpine` from this package.
+Targeted source replays passed on Lean 4.34.1 and 4.36.0, including typed
+order-five and order-six examples and the unchanged standard axiom set
+`[propext, Classical.choice, Quot.sound]`. The separate `leanchecker`
+runs did not finish within the memory cap.

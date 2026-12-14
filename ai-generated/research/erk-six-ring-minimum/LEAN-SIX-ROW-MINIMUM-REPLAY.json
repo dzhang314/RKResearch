@@ -1,0 +1,91 @@
+{
+  "source": "ai-generated/lean/RKCert/ReviewedNative/ERK7FixedPrefixTenLower.lean",
+  "source_sha256": "97b0d2aa70081356215910fd547b4bfa836680bbb1a9042e22374ee9f5d2c56a",
+  "typed_audit": "ai-generated/research/erk-six-ring-minimum/AuditSixRowPrefixMinimum.lean",
+  "typed_audit_sha256": "7720d021d042c8eb7513a27e2c6a4cc4cf3dde09a1220f719d0b35c04462a64e",
+  "input_source_revision": "a9ecd25fc6adde6d324e626eef3d9738c070fec8",
+  "scope": "The literal first six strict rows force at least ten stages at order seven. The typed audit combines this with the earlier upper witness; no unrestricted lower bound.",
+  "flags": [
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true"
+  ],
+  "checks": {
+    "4.34.1": {
+      "inputs": {
+        "RKResearch/ERK.lean": "9c63b30e93864865cd1d5fceede1b0381f5258539af3223269c6c57fd320d25e",
+        "RKResearch/OrderConditions.lean": "c979b6d7d376a78029591091e331a7bfe3484e26cda483f2c0a38367124a01a2",
+        "RKResearch/FiniteRootedTree.lean": "b83c146d56c2c4e712def29aea213b078ca55056eb0ba99c0bbfb75e54f52869",
+        "ai-generated/lean/RKCert/ReviewedNative/FiniteScaledOrderCheck.lean": "eb08a56cb8a4df7e5c03c1f1757ab3254d440c06fb19f1ecadb678be725a4cae",
+        "ai-generated/lean/RKCert/ReviewedNative/FiniteOrderCheck.lean": "2e251617b2e73e634ff4fae852fe1814920fabb90ca607fa63dcbbae78da2b71",
+        "ai-generated/lean/RKCert/ReviewedNative/ChangeCoefficients.lean": "497d39d0894f35491387a88120285d07886ef5c34103441fc6e802935d7f77d2",
+        "ai-generated/lean/RKCert/ReviewedNative/ERK6FactorialSeven.lean": "9f844ba9ecd1412d3b69cb7b90877ed608089ce17b4bfabd6306f167787996bf",
+        "ai-generated/lean/RKCert/ReviewedNative/ERK7FixedPrefixTen.lean": "03f6d497a44619dbe31ecbe17bfe05d629c62207dc95891279c380897bc10aea",
+        "ai-generated/lean/RKCert/ReviewedNative/RootMomentCuts.lean": "bad53684ecc9e1d74abc5653c9448e2fd481d287906942ef0e3ca96f69873184",
+        "ai-generated/lean/RKCert/ReviewedNative/BushyMoments.lean": "911a42e91d83cfdfa0e5ffba3665298b8cb93abc872c5fa0065003f754c6ff2e",
+        "ai-generated/lean/RKCert/ReviewedNative/GradedColumns.lean": "e2a1cfa9280ea49c3e3347dee50ea9e3f6b8d4c4c8b8e75dee105ade60c0f198",
+        "ai-generated/lean/RKCert/ReviewedNative/GradedDefects.lean": "f3e7b4eafdb469306d61a28b4a6ba4521501dc719344f727a9ebbcc2a3156b7f",
+        "ai-generated/lean/RKCert/ReviewedNative/GradedPrefix.lean": "4c34ca8f579a75efe4d3f4f0b5b92ac194b4aceb102e9c4215873cf1be1f4daa",
+        "ai-generated/lean/RKCert/ReviewedNative/CausalSuffix.lean": "f86f62d0001526266b1af94b9e154130cdbdc951c44707cbc2163887b70d097b"
+      },
+      "calls": [
+        {
+          "label": "compile",
+          "exit": 0,
+          "elapsed": 2.573,
+          "peakRSSKiB": 1344636,
+          "output_sha256": "c8e0f2ba24608403356f679314d7c1d9c179286ceb11f9f51a390a04e393db14"
+        },
+        {
+          "label": "typed",
+          "exit": 0,
+          "elapsed": 1.359,
+          "peakRSSKiB": 1300716,
+          "output_sha256": "a6388d42232437910cb0228851294d1267993028b05f0bffa7d1576310013870"
+        }
+      ],
+      "output_olean_sha256": "866c5f47e9fe50aeb84bb34759806c0dc5815f81b570646460e9e9a72e3dc581"
+    },
+    "4.36.0": {
+      "inputs": {
+        "RKResearch/ERK.lean": "9c63b30e93864865cd1d5fceede1b0381f5258539af3223269c6c57fd320d25e",
+        "RKResearch/OrderConditions.lean": "c979b6d7d376a78029591091e331a7bfe3484e26cda483f2c0a38367124a01a2",
+        "RKResearch/FiniteRootedTree.lean": "b83c146d56c2c4e712def29aea213b078ca55056eb0ba99c0bbfb75e54f52869",
+        "ai-generated/lean/RKCert/ReviewedNative/FiniteScaledOrderCheck.lean": "eb08a56cb8a4df7e5c03c1f1757ab3254d440c06fb19f1ecadb678be725a4cae",
+        "ai-generated/lean/RKCert/ReviewedNative/FiniteOrderCheck.lean": "2e251617b2e73e634ff4fae852fe1814920fabb90ca607fa63dcbbae78da2b71",
+        "ai-generated/lean/RKCert/ReviewedNative/ChangeCoefficients.lean": "497d39d0894f35491387a88120285d07886ef5c34103441fc6e802935d7f77d2",
+        "ai-generated/lean/RKCert/ReviewedNative/ERK6FactorialSeven.lean": "9f844ba9ecd1412d3b69cb7b90877ed608089ce17b4bfabd6306f167787996bf",
+        "ai-generated/lean/RKCert/ReviewedNative/ERK7FixedPrefixTen.lean": "03f6d497a44619dbe31ecbe17bfe05d629c62207dc95891279c380897bc10aea",
+        "ai-generated/lean/RKCert/ReviewedNative/RootMomentCuts.lean": "bad53684ecc9e1d74abc5653c9448e2fd481d287906942ef0e3ca96f69873184",
+        "ai-generated/lean/RKCert/ReviewedNative/BushyMoments.lean": "911a42e91d83cfdfa0e5ffba3665298b8cb93abc872c5fa0065003f754c6ff2e",
+        "ai-generated/lean/RKCert/ReviewedNative/GradedColumns.lean": "e2a1cfa9280ea49c3e3347dee50ea9e3f6b8d4c4c8b8e75dee105ade60c0f198",
+        "ai-generated/lean/RKCert/ReviewedNative/GradedDefects.lean": "f3e7b4eafdb469306d61a28b4a6ba4521501dc719344f727a9ebbcc2a3156b7f",
+        "ai-generated/lean/RKCert/ReviewedNative/GradedPrefix.lean": "4c34ca8f579a75efe4d3f4f0b5b92ac194b4aceb102e9c4215873cf1be1f4daa",
+        "ai-generated/lean/RKCert/ReviewedNative/CausalSuffix.lean": "f86f62d0001526266b1af94b9e154130cdbdc951c44707cbc2163887b70d097b"
+      },
+      "calls": [
+        {
+          "label": "compile",
+          "exit": 0,
+          "elapsed": 2.016,
+          "peakRSSKiB": 1190956,
+          "output_sha256": "c8e0f2ba24608403356f679314d7c1d9c179286ceb11f9f51a390a04e393db14"
+        },
+        {
+          "label": "typed",
+          "exit": 0,
+          "elapsed": 1.304,
+          "peakRSSKiB": 1147276,
+          "output_sha256": "a6388d42232437910cb0228851294d1267993028b05f0bffa7d1576310013870"
+        }
+      ],
+      "output_olean_sha256": "de0ac57a0a93fe89d668825e7535f06af8f43564fd9300bd9c3cbf2ccb0fe808"
+    }
+  },
+  "typed_output_sha256_both_pins": "a6388d42232437910cb0228851294d1267993028b05f0bffa7d1576310013870",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

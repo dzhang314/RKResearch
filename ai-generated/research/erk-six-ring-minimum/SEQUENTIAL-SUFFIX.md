@@ -380,4 +380,28 @@ and the unit bush defect. The [typed import](AuditFixedPrefixTen.lean)
 additionally checks the old exact order-six output on those same rows.
 The certificate and typed audit [compiled on both target versions](LEAN-FIXED-PREFIX-REPLAY.json),
 Lean 4.34.1 and 4.36.0, including exact arithmetic via the reused checker.
-The fixed-prefix **lower bound** above remains a written proof.
+The universal lower bound for an arbitrary seven-stage prefix
+remains a written proof.
+
+### Only the first six literal rows need be fixed
+
+The minimum is still ten if the seventh row is also free. Set
+\begin{equation}
+ \mathbf q\coloneqq \mathbf c-5\mathbf c^{\odot2}
+      -3A\mathbf c^{\odot2}+6\mathbf c^{\odot3}.
+\end{equation}
+On the first six literal rows, direct evaluation gives zero.
+With at most nine rows, strict triangularity then gives
+\(A^3\mathbf q=0\). But the four word conditions for the three
+extensions of each term give
+\[
+ 2520\,\mathbf b^{\mathsf T}\!A^3\mathbf q
+   =21-35-3+18=1 .
+\]
+This contradiction works directly in any nonzero commutative unital
+ring. The upper witness above keeps all seven rows, so it also
+attains ten with only six rows fixed. Lean proves the
+[lower bound](../../lean/RKCert/ReviewedNative/ERK7FixedPrefixTenLower.lean)
+using the same prefix and chronological support lemmas as other
+stage bounds. The [combined minimum statement](AuditSixRowPrefixMinimum.lean)
+[compiled on both target versions](LEAN-SIX-ROW-MINIMUM-REPLAY.json).

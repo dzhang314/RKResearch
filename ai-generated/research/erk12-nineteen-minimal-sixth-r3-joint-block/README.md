@@ -221,3 +221,194 @@ a genuine grade-three operation.
 checks the exact marking and grade gates on
 stock Lean. The actual graded tableau proof is
 written and reuses the published Jacobi checks.
+
+## A different client: the quadratic fit behind an early backward surplus
+
+This section is a **written conditional exclusion** at real width 19 and
+rooted order 12, not a new unrestricted stage floor. It reuses the joint
+blocks rather than imposing a uniform-mask hypothesis. The first goal is
+to align the **same six scored nonzero clocks** in forward and reverse
+chronology. Forward restrictions then leave two exact Jacobi pencils;
+reverse restrictions rule out both.
+
+Work in the $(f_5,f_6)=(5,6)$ chart with a first adjoint supported at
+a single clock. The backward input is the three-mark one-escape flag
+\(W=K+\mathbb R\boldsymbol{s}P_2\) with invariant part \(K\) of rank 3,
+\(L_4=K+\mathbb R\boldsymbol{s}P_1\),
+\(L_3=K+\mathbb R\boldsymbol{s}\), and \(E_8=L_3^\perp\).
+Use \(P_j=\mathbb R[X]_{\le j}\), \(S\) the earliest local
+reconstruction of \(K^\perp\), and \(\boldsymbol{z}=\boldsymbol{s}S\).
+Forward, assume \(F_5=U+\boldsymbol{w}P_2\),
+\(F_6=U+\boldsymbol{w}P_3\), with rank-two invariant \(U\).
+Take an actual head \(\mathbf h\) generating those rooms modulo \(U\)
+such that either \(\mathbf h\in F_3\), or \(\mathbf h,C\mathbf h\in F_4\).
+The joint-block construction applies once \(\mathbf h\odot U\subset U\)
+and \(\mathbf h^{\odot2}\in F_6\) are earned. In the first option the
+square is already through grade six. In the second, its two marks
+\(\mathbf h\odot C\mathbf h,(C\mathbf h)^{\odot2}\) are simultaneously
+through grade eight. The three marks annihilate the whole backward
+band, placing the square in \(E_6\); the grade-six model and its first
+two marks have zero ordinary moments against \(P_3\), hence the model
+vanishes by anchored separation. The same localization argument as in
+§1 gives \(\mathbf h\odot U\subset U\) when these local products are
+genuine through grade eight: \(L_3\) tests on that clock already separate
+all restrictions of \(W\).
+
+For this exclusion take \(B=\operatorname{diag}(\mathbf b)\) and
+\(B\mathbf h\in K\). The grade-five pure moment identities and
+localization give \(BU\subset K\), hence \(BF_6\subset K\) by clock
+invariance. The grade-seven forward relation is
+\(F(\mathbf c)=\mathbf u_0+\mathbf w Q_4(\mathbf c)\), where \(F\)
+is monic of degree seven and \(Q_4\) has degree at most four. Its nonzero scored clean pools force its form
+\(F=X(J_6+\tau J_5)\): ordinary quadrature is exact through degree
+eleven, and \(F\) vanishes on all nonzero scored labels and at zero.
+Thus \(F/X\) is monic and orthogonal to \(P_4\) for the measure
+\(X\,dX\). Write \(\mathbf v^\top=\mathbf b^\top S\) and use the
+standard restricted advance \(A_* = \pi A S\).
+The first four reverse primitive discrepancies belong to
+\(\boldsymbol{z}P_1\) by the genuinely paid insertion into
+\(L_4\) (the correction row is in \(K\subset L_3\)).
+No ordinary rooted order on \(A_*\) is asserted.
+
+**Phase-quotient chronology lemma.** Given the
+joint-block projection described in §1, the local E₆
+image M=span(1,U,w) is invariant under multiplication
+by h, since h·U⊂U and h·w=wP(c). Split M and U by the
+joint (c,h) blocks.
+On a head block w≠0 and h=P(c)≠0; since w=h−u with
+u∈U, its quotient M_block/U_block is the one-dimensional
+scalar read with w≡P(c)1. On w=0,h≠0 the constant is
+already in U, so the quotient read is zero. On a
+w=h=0 block the quotient is a clean scalar read
+exactly when 1 is not in U. These are at most one head
+and one clean scalar block per clock. Earliest S
+respects the joint blocks, since the local spaces
+are a direct sum with disjoint physical supports.
+
+Both v and z kill U. On any one-dimensional scalar
+quotient their individual representative coefficients
+are therefore proportional to the *same* row ω on that
+block, normalized by ω1=1. The proportionality factors
+are their respective pools there. Moreover Bh∈K means
+v vanishes on every h≠0 block (h is constant there and
+S respects it). Thus all nonzero ordinary scored
+labels occur in clean scalar blocks.
+
+For a clean block call its first reveal the earliest
+physical prefix where 1 cannot be matched by actual U
+on that block. Equivalently its normalized ω functional
+first lies in the span of the physical read rows of
+that prefix (linear separation); in the earliest greedy
+representative basis this is exactly the last nonzero
+coefficient of ω. At a clock with nonzero ordinary
+pool this is its first scored row in reverse
+chronology, so these two label orders reverse exactly.
+The literal origin is in its clean scalar block and is
+itself its first reveal: its coordinate functional
+kills every true pure U and reads 1. Thus ω on the
+origin block is the literal first coordinate functional,
+and any zero-clock ordinary score is physically first
+and cannot enter the first reverse scored triples.
+No claim that the literal origin **axis** is in E₆
+is needed.
+
+**r=3, Bh∈K: quadratic clean-head filter.** Use the low head and joint-block projection from the
+hypotheses of this section. Suppose its fitted P has degree
+at most two. No uniform
+mask or genuine F₄ lift of the whole U is assumed.
+At any clean scalar block
+the scalar relation F(c)=u+wQ₄ makes F(c)=0 modulo U.
+The literal origin itself is clean (all pure origin
+reads zero); together with the six distinct nonzero
+scored labels this forces exactly seven clean scalar
+blocks at all roots of the monic grade-seven
+F=X(J₆+τJ₅), where J_j is monic orthogonal for X dX.
+There are 16−2=14 quotient dimensions in total, so
+there are exactly seven head scalar blocks, at distinct
+labels. On them F=P Q₄ modulo U. Thus F−P Q₄=T₇,
+the monic hull of those head labels. P has no zero at
+a clean label: that would also be a head label, where
+P is nonzero.
+
+For the actual g=P(c)−h−u, choose genuine u∈U to clear
+all zero-quotient blocks: on them the contrast is a
+constant in U. Head blocks are already zero. Hence g
+has only clean scalar blocks, where it equals P(c)1.
+Its \(C^j g∈E₈\) for j≤5: either h is true F₃,
+or Ch is true F₄ and four further marks still cost
+eight. Scalar and U marks stay within budget.
+So the clean pools z_clean P(c) annihilate P₅ and have
+entries β/F'(c) on the clean nodes. β≠0, otherwise
+z has only the at most seven head block pools, contrary
+to zP₈ moments and the uniqueness of a head block per
+clock (on scalar blocks z is determined by its pool).
+The exact quadrature for X dX
+on the six nonzero clean roots gives, with hats denoting
+clock pools,
+\(\widehat v_i F'(c_i) J₅(c_i)=\int_0^1 XJ₅(X)^2\,dX\):
+pair the corresponding degree-five cardinal with
+J₅, using exactness to degree ten for X dX and
+monicity of the cardinal numerator. Thus on those
+six scored nodes \(\widehat v_i/\widehat z_i\) is a common nonzero
+multiple of \(P(c_i)/J₅(c_i)\). At the first reverse
+representative the individual ratio equals the pool ratio,
+since both individual reads have the same nonzero factor
+from the normalized quotient functional.
+
+Let x,y be the first two nonzero clean reveals in
+forward chronology. The first literal occurrence of a
+clock need not be its reveal. On the prefix of x, clear
+Cg by true U up to the last strict predecessor; the same
+correction marked by C clears C²g. A local detector on
+the offending clean block kills U, hence F₆ (w=0), and
+has constant read one. The two advanced inputs are
+genuinely through grade five and have zero strict
+predecessors, giving J(XP)(x)=J(X²P)(x)=0. By positivity
+P cannot have degree≤1. Normalized monic it is
+\(P(X)=X²-(6/5)xX+(3/10)x²\).
+Next \(C(C-xI)g\) clears the origin and x. In the same
+way, the first other nonzero clean reveal y plus its
+actual prefix U correction gives J[X(X−x)P](y)=0.
+The primitive is
+\(X²(X-x)²(4X-3x)/20\); different nonzero y forces
+y=3x/4. Both are roots of the same Jacobi pencil, so
+x is a nonzero root of
+\(J₆(X)J₅(3X/4)-J₅(X)J₆(3X/4)\).
+Its decic factor has exactly two real roots by
+exact rational isolation (approximately 0.833053
+and 1.269683).
+
+The first three distinct scored reverse labels
+t,u,w in reflected units are chosen from the
+other four divided-clock roots: the origin lies
+physically first, and all six nonzero clean nodes
+are scored. The exact boxes also exclude c=1.
+On P₃ the primitive functionals have an affine
+clock fit z_i L(y_i), since Δ₀,…,Δ₃∈zP₁.
+Repeated earlier scores at either of the first two labels
+contribute only to the same two point evaluations. Modulo
+these two evaluations, the first three discrepancies have
+the values \(-v_i M_{y_i}\) where M_y is
+integration from 0 to y. The anchored Hermite
+cardinals for the two integrated values have
+coefficient
+\[
+A(t,u,w)=\frac{w(w-u)^2}{t(t-u)^2}
+ \left[1-\left(\frac1t+\frac2{t-u}\right)(w-t)\right]
+\]
+and its swapped version. Thus with R(c)=P(c)/J₅(c)
+the required relations are
+\[
+R(1-w)A(t,u,w)=R(1-t)(w-u)/(t-u),\quad
+R(1-w)A(u,t,w)=R(1-u)(w-t)/(u-t).
+\]
+The short exact replay [q3-r3-clean-jacobi.py](q3-r3-clean-jacobi.py) isolates
+both possible real x, uses rational interval sign
+changes to bracket all four other roots for each,
+checks all divisor signs, and excludes all 48
+ordered triples by interval evaluation of these
+two relations. This is a full finite exclusion of
+the stated quadratic-fit sector, not point samples.
+Run it with `python3 q3-r3-clean-jacobi.py` (SymPy required).
+The fit of degree three is not closed here. This
+argument does not require genuine F₄ core lifts.

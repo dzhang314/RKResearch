@@ -909,4 +909,152 @@ Every earlier supported row, including the appended endpoint, gives its exact pr
 
 The four-node Lobatto rule uses \(0,(1-1/\sqrt5)/2,(1+1/\sqrt5)/2,1\) with weights \((1,5,5,1)/12\). After the endpoint, it appends only two interior rows. The rational rule uses \(0,1/5,1/2,4/5,1\) with weights \((1/16,125/432,8/27,125/432,1/16)\), so it appends three interior rows after the endpoint. Both have precision five; their cleared seventh-order bush defects are \(1/300\) and \(1/1000\), making the resulting order exactly six.
 
-An independent exact replay reused the [two existing aliased heads](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) and the earlier Lobatto evaluator. For the portable Hairer–Nørsett–Wanner head and the classical RK4 completion, respectively, the old numeric/joint ranks through order four are \(6/7\) and \(5/6\); after the endpoint the numeric ranks are \(7\) and \(6\). For both fixed heads, each construction passes all 37 conditions with the stated cleared bush defect. The prefix-null lower bound makes nine the minimum over \(\mathbb Q(\sqrt5)\) and over \(\mathbb R\) for these aliased six-stage heads. Over \(\mathbb Q\) this gives nine or ten, not a minimum claim.
+An independent exact replay reused the [two existing aliased heads](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) and the earlier Lobatto evaluator. For the portable Hairer–Nørsett–Wanner head and the classical RK4 completion, respectively, the old numeric/joint ranks through order four are \(6/7\) and \(5/6\); after the endpoint the numeric ranks are \(7\) and \(6\). For both fixed heads, each construction passes all 37 conditions with the stated cleared bush defect. The prefix-null lower bound makes nine the minimum over \(\mathbb Q(\sqrt5)\) and over \(\mathbb R\) for these aliased six-stage heads. The [clean-clock construction](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock) below also attains nine over \(\mathbb Q\) for these two heads.
+
+### The possible grade-three ranks of a six-stage order-five head
+
+Over a characteristic-zero field let \(E_3\) be the numeric span of weight vectors through order four, and keep both numeric and polynomial components in the paired space. Let \(F_3\) consist of numeric vectors paired with model zero and let \(Z_3\) consist of models paired with numeric zero. The pure powers through degree three surject onto the model coordinates. The four other possible generators are the exact defects \(\mathbf g,C\mathbf g,\mathbf h,A\mathbf g\). Hence
+\[
+                    \dim E_3=4+\dim F_3-\dim Z_3.
+\]
+The origin and two paid ordinary moments give \(Z_3\subseteq K R\), where \(R=(5/6)X^3-X^2+X/4\). Also \(\dim F_3\ge2\): \(\mathbf g\ne0\) at the first nonzero clock, and if \(C\mathbf g,A\mathbf g\) both lay in its line, diagonal inversion at the nonzero clocks and strict nilpotence would put \(\mathbf c\) in the same line. This contradicts the paid outputs \(\mathbf b_H^{\mathsf T}\mathbf g=0\), \(\mathbf b_H^{\mathsf T}\mathbf c=1/2\).
+
+Since \(E_3\) fits in six stage coordinates, the only triples \((\dim E_3,\dim F_3,\dim Z_3)\) are
+\[
+                     (6,2,0),\qquad(5,2,1),\qquad(6,3,1).
+\]
+Thus absence of a grade-three alias already forces full rank. The [existing exact rational controls](verify-minimal-prefix-beta.py) realize both aliased cases: the classical RK4 completion has rank five and null model \(R\); the portable Hairer–Nørsett–Wanner head has rank six and null model \(-20R\). The coefficient anchors are [the classical literal](README.md#one-rational-example-and-the-field-exception) and [the portable HNW tableau](../erk-five-ring-witness/README.md). The existing replay checks the nonzero minors and both exact null identities; no additional fixture is required.
+
+### What three appended rows must do when an alias is present
+
+Suppose now that \(Z_3\ne0\) and that there is an order-six continuation with exactly three new rows. Normalize a relation through tree order four to the pair \((0,R)\) on the head. On the suffix let its actual vector be \(\mathbf r\), the clocks be \(x,y,z\) in stage order, and write \(Z=\operatorname{diag}(x,y,z)\), \(\boldsymbol\beta\) for the suffix output and
+\[
+ D=\begin{pmatrix}0&0&0\\ d&0&0\\ e&f&0\end{pmatrix},\qquad
+ \delta\coloneqq\ell_2(R)=1/1440 .
+\]
+Unary extension propagates the zero-head vector using \(D\), and clock marking uses \(Z\). Evaluating the actual paid combinations through order six gives
+\[
+\begin{gathered}
+ \boldsymbol\beta^{\mathsf T}\mathbf r
+ =\boldsymbol\beta^{\mathsf T}Z\mathbf r
+ =\boldsymbol\beta^{\mathsf T}D\mathbf r=0,\\
+ \boldsymbol\beta^{\mathsf T} Z^2\mathbf r=2\delta,\qquad
+ \boldsymbol\beta^{\mathsf T} D^2\mathbf r=\delta,\qquad
+ \boldsymbol\beta^{\mathsf T} ZD\mathbf r=-\delta,\qquad
+ \boldsymbol\beta^{\mathsf T} DZ\mathbf r=-2\delta .
+\end{gathered}
+\]
+The last two signs follow from integrating \(XJR\) and \(J(XR)\), respectively, where \(JP(X)=\int_0^X P\). These are consequences of the order conditions of the actual continuation; no decoder or factorization on the new stages is assumed.
+
+In particular \(\beta_3fd r_1=\delta\). Subtracting \(z\boldsymbol\beta^{\mathsf T}D\mathbf r\) from the \(ZD\) equation gives \(\beta_2(y-z)d r_1=-\delta\). Subtracting \(x\boldsymbol\beta^{\mathsf T}D\mathbf r\) from the \(DZ\) equation gives \(\beta_3f(y-x)r_2=-2\delta\). Thus \(y\ne x,z\); if \(x=z\), the first two clock moments of \(\mathbf r\) contradict the nonzero \(\beta_2r_2\). The three clocks are distinct, and Vandermonde inversion gives, with \(c_1'=x,c_2'=y,c_3'=z\),
+\[
+       \beta_i r_i=\frac{2\delta}{\prod_{j\ne i}(c_i'-c_j')}.
+\]
+All three new weights and alias values are nonzero. The same equations give
+\[
+ \beta_2d=\frac{\beta_1(y-x)(z-x)}{2(z-y)},\qquad
+ \beta_3f=\beta_2(z-y),\qquad
+ \beta_3e=\beta_1(z-x)-\beta_2d .
+\]
+In particular \(\boldsymbol\beta^{\mathsf T}D=\boldsymbol\beta^{\mathsf T}(zI-Z)\) and \(D^2\ne0\). The three suffix taps are determined entirely by the new clocks and weights. These identities do not give a rational continuation by themselves; they impose the necessary chain on any putative nine-stage continuation of an aliased six-stage head.
+
+### A signed-moment criterion for an aliased head
+
+Let \(H,\mathbf b_H\) be a rational six-stage order-five head with an alias through tree order four. Its null models are exactly the multiples of \(R\). The criterion below also works over any characteristic-zero field. It uses the three forced suffix taps, rather than a square-zero suffix.
+
+Choose distinct new clocks \(x,y,z\), nonzero new weights, and arbitrary old output weights. Prescribe values of \(\mathbf g,\mathbf h,\mathbf k=A\mathbf g\) at the three new stages, retaining the actual old values. These determine all proposed profiles through order four, using the pure clock powers and \(C\mathbf g\). Require the following paid moments, with \(\boldsymbol\beta\) the combined output:
+\[
+\begin{gathered}
+ \boldsymbol\beta^{\mathsf T}\mathbf c^{\odot j}=1/(j+1)\quad(0\le j\le5),\\
+ \boldsymbol\beta^{\mathsf T}C^j\mathbf g=0\quad(0\le j\le3),\qquad
+ \boldsymbol\beta^{\mathsf T}C^j\mathbf h
+   =\boldsymbol\beta^{\mathsf T}C^j\mathbf k=0\quad(0\le j\le2),\\
+ \boldsymbol\beta^{\mathsf T}\mathbf g^{\odot2}
+ =\boldsymbol\beta^{\mathsf T}C\mathbf g^{\odot2}
+ =\boldsymbol\beta^{\mathsf T}(\mathbf g\odot\mathbf h)
+ =\boldsymbol\beta^{\mathsf T}(\mathbf g\odot\mathbf k)=0 .
+\end{gathered}                                                        \tag{A2}
+\]
+Also require that the first new stage's proposed reads \(g_1,xg_1,h_1,k_1\) respect every linear relation among the four head defect columns \(\mathbf g,C\mathbf g,\mathbf h,\mathbf k\). This means precisely that they define a linear functional on \(F_3\).
+
+These conditions are necessary and sufficient for an order-six continuation with the prescribed data. Necessity of (A2) comes from clock marks and products of the homogeneous zero-model defects. To see the first-stage restriction, apply the paid functional \(\boldsymbol\beta^{\mathsf T}(zI-C)A\) to a relation with both numeric head vector and model zero. Only the first new value can contribute, with coefficient \(B=\beta_2(z-y)d\ne0\) from the forced suffix taps. Hence that value must also be zero. This uses actual order conditions and assumes no common factorization of the new stage profiles.
+
+**Constructing the rows.** Set \(d,e,f\) to the forced tap formulas. Let \(\psi_1(v,P)\) be the first new stage's proposed evaluation on the paired space through order four: it reads \(P(x)\) on the pure clock model and is linear on \(F_3\) by the extra requirement. For a head pair \((v,P)\) prescribe the head covector \(L\) by
+\[
+       L v\coloneqq\int_0^1(z-X)JP(X)\,dX-B\psi_1(v,P).
+       \tag{A3}
+\]
+This depends only on \(v\). Indeed, on the sole null direction \((0,R)\), the integral is \(\delta=1/1440\). By (A2) the three evaluations \(r_i\) of this null pair satisfy \(\sum\beta_i r_i=\sum\beta_i c_i'r_i=0\), \(\sum\beta_i(c_i')^2r_i=2\delta\). Their Vandermonde values give \(B r_1=\delta\) with the forced \(d\). Thus (A3) kills every null pair. Extend \(L\) arbitrarily off \(E_3\).
+
+Choose the first incoming head row \(S_1\) to give the prescribed unary profiles through child order three. This is a linear solve on the independent columns \(\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf g\); independence follows from the paid quadratic Hilbert moments and \(\mathbf g\ne0\). Set the second incoming head row \(S_2\) by
+\[
+ \beta_2(z-y)S_2=L-\sum_{\rm old}\beta_i(z-c_i)H_{i,:}-\beta_1(z-x)S_1 .
+\]
+This makes the actual second low profiles agree with their assignments: \(\boldsymbol\beta^{\mathsf T}(zI-C)A\) now has the exact value on each child through order three by (A3), and its value on the prescribed unary extensions agrees by (A2). The old and first new rows already agree, and the second new coefficient is nonzero.
+
+Finish with the generalized adjoint row (A1). Its suffix entries are exactly \(e,f,0\) by the forced tap identities. Its clock and its values of \(\mathbf g,\mathbf h,\mathbf k\) are the proposed ones, by the adjoint, the paid moments (A2), and its nonzero output weight. The output and its clock mark are therefore exact through size four. At size five, branching conditions and their clock marks follow from (A2); the unary conditions use the adjoint and (A3). At size six, the unary conditions again use the adjoint, the trees with a leaf child use the clock marks, and the remaining two forks use the \( \mathbf g\odot\mathbf h,\mathbf g\odot\mathbf k\) moments in (A2). This checks all shapes without any assumption that the whole suffix has a common profile factorization.
+
+### A rational nine-stage consequence for every aliased head with a clean nonzero clock
+
+If an old stage has \(c_i\ne0\) and \(g_i=0\), retain this stage and the origin as the only old output-supported stages. Choose a rational degree-five quadrature on these two clocks and three further distinct rational clocks by the [one-clean-clock construction](#exactly-when-three-rational-rows-suffice-with-stage-order-two-on-the-output-support). All three new weights are nonzero. Assign \(g=0\) at each new stage. For each of the old defects \(\mathbf h,\mathbf k\), solve the three-by-three weighted Vandermonde system for its three new values so the zeroth through second clock moments vanish. These solves are linear in the old numeric defect column. They therefore preserve every relation in \(F_3\) at the first new stage, including those involving \(\mathbf g,C\mathbf g\), whose prescribed values are zero. All the remaining defect moments in (A2) already vanish because \(g=0\) on the output support. This proves a rational continuation with three added rows. The alias lower bound makes nine total stages minimal for a six-stage head.
+
+In particular this covers the aliased proportional-clock case: if \(C\mathbf g=a\mathbf g\) and no nonzero clock were clean, all old clocks would lie in \(\{0,a\}\), contradicting degree-four quadrature applied to the square of their nodal polynomial. It also covers every classical RK4 completion above, whose old first endpoint stage is clean.
+
+Both existing alias controls have a clean old clock at \(1\). Use original stages at \(0,1\) with weights \(1/16,1/16\), new clocks \(1/5,1/2,4/5\) with weights \(125/432,8/27,125/432\), and zero weights at the other old stages. Their forced suffix taps are \(d=75/256,\ e=3/10,\ f=192/625\). The specified new \(h,k\) values are:
+\[
+\begin{array}{c|cc}
+ & (h_1,h_2,h_3)&(k_1,k_2,k_3)\\
+\text{portable HNW}&(-17/100,17/32,-17/25)&(3/100,-3/32,3/25)\\
+\text{classical control}&(1/100,-1/32,1/25)&(-3/200,3/64,-3/50).
+\end{array}
+\]
+The canonical linear solves above were independently evaluated on the existing literal heads with exact arithmetic, verifying all 37 conditions and the cleared seventh-order bush defect \(1/1000\) for each. The next section handles rank-five heads without a clean clock. The rank-six case with no clean nonzero clock remains open.
+
+**At least four rational clocks.** The origin is always a clock; no assumption on the last clock is needed here. On at most two distinct nodes the squared nodal polynomial contradicts degree-four quadrature. If the three clocks were \(0,a,b\), integrating \(X(X-a)(X-b)\) and its product with \(X\) would give \(a+b=6/5\) and \(ab=3/10\). The discriminant \(6/25\) is not a rational square.
+
+**Four clocks.** There must be unequal defects among old origin stages: otherwise actual \(E_3\) in this independent-\(C\mathbf g\) branch would have rank at most four. Thus \(\alpha=0\), and the three nonzero clock groups each have the single defect \(P_2=R/(\eta X)\), even if there are multiple stages there. The old first moments on the four clocks are \(R_1/N_4'\); \(R_1\ne0\), because otherwise all nonzero clocks would have zero weight and fail quadrature. Let \(p_0=P_2(0)\). The old output of \(g\) and \(g^2\) makes the origin's first and second defect moments \(p_0(w_0-1/9)\) and \(p_0^2(w_0-1/9)\), since \(\int P_2=p_0/9\) and \(\int P_2^2=p_0^2/9\). The first is nonzero. If there are exactly two distinct origin defects, they must therefore be \(0,p_0\), even if three physical stages use those two values. If there are three distinct origin defects, their three old weights can instead realize arbitrary total, first and squared moments there by a Vandermonde solve. Both cases below use only the prescribed total and first moments initially.
+
+The centered square residual is
+\[
+ E=R_2-\frac{R_1^2}{R_0}
+ =-\frac1{864\eta^2}-\frac1{518400\eta^2 R_0}\ne0:
+\]
+the formula uses \(\int X P_2^2=1/(864\eta^2)\), and zero on the right would force \(R_0=-1/600\) and \(R_1=0\) in (P1). Recycle one nonzero clock \(a\), and choose \(G\) with leading coefficient \(R_1/R_0\) that fits \(P_2\) at the other two nonzero clocks. Its leading coefficient differs from that of \(P_2\) by \(1/(720\eta R_0)\), so \(G(a)\ne g_a\). Use the four-clock total and first moments with two fresh \(x,y\).
+
+With two origin defect values, choose the omitted nonzero clock so \(G(0)\) differs from both \(0,p_0\). This is possible: the three choices give distinct values \(G(0)=p_0+(R_1/R_0-5/(6\eta))uv\), where \(u,v\) are the other two nonzero clocks, and none equals \(p_0\). The origin then has a nonzero duplicate-square correction. Fix \(xy\ne0\) so \(E-a B_0=0\); the recycled adjustment is \(-B_0\ne0\). Its collision is not an identity because the reciprocal mismatch is proportional to \((a-x)(a-y)\), which has a pole as \(x\) approaches zero with \(xy\) fixed.
+
+With three origin defect values, prescribe the recycled squared adjustment \(-E/a\ne0\) to fix the first square moment. Then set the arbitrary origin squared moment to cancel the zeroth, without affecting the first. Now use generic rational fresh \(x,y\): the reciprocal mismatch is again proportional to \((a-x)(a-y)\), so the recycled collision is not an identity. Thus the construction covers triple origin as well as two duplicate clock groups.### Rank-five aliased heads also admit nine rational stages
+
+Let a rational explicit six-stage order-five head have \(\dim E_3=5\). Then it has a rational continuation of order at least six in exactly three new physical rows. The alias lower bound makes nine total stages minimal. The proportional-clock branch has a clean nonzero clock and was covered above. In the independent branch \(F_3=\operatorname{span}(\mathbf g,C\mathbf g)\), and the alias gives
+\[
+ R(\mathbf c)=(\alpha I+\eta C)\mathbf g,\qquad
+                \eta R_1=\tfrac1{720}+\tfrac56 R_0 .                 \tag{P1}
+\]
+The second equation is the weighted evaluation after multiplication by \(C^2\). Every rational nonzero clock has nonzero defect, since \(R\) has no nonzero rational root. Repeated clocks have equal defects except possibly at the origin, where unequal defects require \(\alpha=0\).
+
+Both \(\mathbf h,\mathbf k\) lie in \(\operatorname{span}(\mathbf g,C\mathbf g)\). Thus any of the clock, first and squared moment data in (M1) suffice for the aliased criterion (A2)–(A3): assign \(h,k\) at every new stage using their fixed affine-in-clock multiples of \(g\). Their paid moments are then in (M1), and the first-row defect relation is respected. It remains to find that signed data; no square-zero suffix is assumed.
+
+**Six distinct clocks.** If \(R_0=0\), (P1) gives \(\eta R_1\ne0\). The six-node interpolant of \(g\) has degree at least four: degree at most three would force \((\alpha+\eta X)G(X)=R(X)\) as a polynomial, hence \(\deg G\le2\). A nonzero quadratic profile \(g\) is impossible by its three vanishing clock moments and degree-four quadrature. The precision-five one-fresh proof therefore applies verbatim from its choice of four untouched nodes onward.
+
+If \(R_0\ne0\), the four-column space \(L=\operatorname{span}(\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf g)\) has rank four, again by the three vanishing moments. The column \(R_1\mathbf c^{\odot3}-R_0C\mathbf g\) is independent of \(L\). For \(\eta=0\), \(g=R(c)/\alpha\) is cubic and the column has a nonzero quartic part. For \(\eta\ne0\), \(g\) cannot be cubic by the same polynomial identity as above, and modulo \(L\) the column is \(\mathbf c^{\odot3}/(720\eta)\), by (P1). Use the cofactor selection in the one-fresh inexact-quadrature proof, choosing the first omitted clock \(a\ne0\) in the support of the left null vector. At most one other omission can give a quadratic fit on the four untouched nodes. Otherwise two fits agree on a shared triple and put \(g\) on a quadratic \(P_2\) off \(a\). Then \((C-aI)\mathbf g\) equals the clock polynomial \((X-a)P_2(X)\) in the head. This is a nonzero pure model alias (by independent \(\mathbf g,C\mathbf g\)); hence it is a multiple of \(R\), impossible at rational \(a\ne0\). The same one-fresh proof now gives the moment data.
+
+**Five distinct clocks.** For \(R_0\ne0\), the four adjusted singleton points in the five-clock proof cannot be collinear: a quadratic \(G\) of leading coefficient \(R_1/R_0\) fitting all four would give \((\alpha+\eta X)G=R\) as a polynomial. Its cubic coefficient would imply \(\eta R_1=5R_0/6\), contrary to (P1). Thus the same ordinary-line construction works.
+
+For \(R_0=0\) we again have \(\eta R_1\ne0\). An unequal-defect repeat must be at the origin, and the previous precision-five duplicate-origin moment construction applies. Otherwise each of the five clock groups has one defect value, counting an equal-defect repeat as one group. All four nonzero groups have nonzero weights by the rational four-node quadrature obstruction, and their \(g\) values are orthogonal to the three-dimensional quadratic space on those nodes. The vector is isotropic, so these values themselves fit a quadratic \(P_2\). As \((\alpha+\eta X)P_2=R\), a nonzero \(\alpha\) would give \(P_2(0)=0\) and a global quadratic \(g\), impossible. Thus \(\alpha=0\), \(P_2=R/(\eta X)\) and \(P_2(0)\ne0\).
+
+In this last case recycle any nonzero clock \(a\). The global five-node interpolant is \(P_2+\mu N_4\), where \(N_4\) is monic on the nonzero clocks and \(\mu\ne0\) makes the value at the origin zero. The interpolant \(G\) on the other four clocks has cubic coefficient \(\gamma=-\mu a\ne0\) and \(G(a)\ne g_a\). Add fresh clocks \(x,y\), use total-weight corrections \(\tau/N_7'\) with \(\tau=-R_1/\gamma\) and \(N_7\) the seven-node polynomial. Set first moment numerator \( (X-x)(X-y)(\lambda+R_1X)+\tau G(X)\), of degree at most two. The untouched and fresh defects agree with \(G\); at \(a\) the first-moment mismatch is nonzero. If \(\Sigma\) is the sum of the five old clocks, balance the squared moments by choosing
+\[
+ x+y=a-\Sigma-\frac{2\gamma[X^2]G+R_2/\tau}{\gamma^2}.
+\]
+The square adjustment at \(a\) is \(-\tau\gamma^2\ne0\). Dividing it by the first-moment mismatch to obtain the recycled defect makes a genuine quadratic in the free \(x\); avoid its finite collision set and the old-clock coincidences. Both fresh weights and the recycled weight are then nonzero.
+
+**Four distinct clocks.** There must be an unequal-defect origin repeat, because otherwise the actual \(E_3\) would have rank at most four. Thus \(\alpha=0\), and all nonzero groups have the defect \(P_2=R/(\eta X)\). The other repeated group has equal defects. The old first moments on the four clocks are \(R_1/N_4'\); \(R_1\ne0\), because otherwise all nonzero clocks would have zero weight and fail quadrature. Write \(p_0=P_2(0)\). The old output of \(g\) and \(g^2\) makes the origin's first and second defect moments \(p_0(w_0-1/9)\) and \(p_0^2(w_0-1/9)\), since \(\int P_2=p_0/9\) and \(\int P_2^2=p_0^2/9\). The first moment at the origin is nonzero, so its two physical defects are \(0,p_0\). Also
+\[
+ R_2-\frac{R_1^2}{R_0}
+ =-\frac1{864\eta^2}-\frac1{518400\eta^2 R_0}\ne0:
+\]
+the formula uses \(\int X P_2^2=1/(864\eta^2)\), and zero on the right would force \(R_0=-1/600\) and \(R_1=0\) in (P1).
+
+Recycle one nonzero clock \(a\), and choose \(G\) with leading coefficient \(R_1/R_0\) that fits \(P_2\) at the two other nonzero clocks. Its leading coefficient differs from that of \(P_2\) by \(1/(720\eta R_0)\), so \(G(a)\ne g_a\). The three choices of omission give distinct values \(G(0)\), none equal to \(p_0\); choose one also not zero. In the four-clock moment construction there is then just one duplicate-square correction, at the origin, since the other group has equal defects and may be treated as one stage for moments. Fix the product of the two fresh clocks so this nonzero origin correction balances \(R_2-R_1^2/R_0\) in the first squared moment centered at \(a\). The recycled adjustment is nonzero. Its defect collision is not an identity: the reciprocal first-moment mismatch is proportional to \((a-x)(a-y)\), which has a pole as \(x\) approaches zero with \(xy\) fixed and nonzero. Generic rational fresh clocks therefore complete the signed data.
+
+All three clock counts give actual three-row continuations by (A3). This does not resolve rank-six aliased heads with independent \(C\mathbf g\) and no clean nonzero clock.

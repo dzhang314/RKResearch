@@ -56,55 +56,41 @@ by the row-functional identity and the moments, and
 $\mathbf b\cdot C\mathbf d_4=\lambda(\mathbf c^3)-
 (\mathbf b\cdot\mathbf c^5)/4=0$.
 
-For a rooted tree $t$ of order at most six, set
-$$
- \alpha_t\coloneqq |t|/t!,\qquad
- \mathbf D_t\coloneqq
- \boldsymbol{\Phi}_t(A)-\alpha_t\mathbf c^{|t|-1}.
-$$
-These divisions are paid in $U$. The leaf and the one-edge
-tree have zero defect. Unary graft gives
-$\mathbf D_{[t]}=A\mathbf D_t+\alpha_t\mathbf d_{|t|}$.
-For root merge, the factorial identity gives
-$$
- \mathbf D_{t\mathbin{\#}u}
- =\alpha_t C^{|t|-1}\mathbf D_u
-  +\alpha_u C^{|u|-1}\mathbf D_t
-  +\mathbf D_t\odot\mathbf D_u .
-$$
-Every nonleaf rooted tree is either a unary graft or can split its
-root forest into two nonempty lists for the root merge. These two
-formulas show that the spans of all defects through orders three,
-four, and five lie in
-$$
-\begin{split}
- V_3&\coloneqq\operatorname{span}(\mathbf e_2),\\
- V_4&\coloneqq\operatorname{span}(\mathbf e_2,\mathbf x),\\
- V_5&\coloneqq
- \operatorname{span}(\mathbf e_2,\mathbf x,C\mathbf x,A\mathbf x,\mathbf d_4),
-\end{split}
-$$
-respectively. In particular $CV_3\subseteq V_3$ and
-$CV_4\subseteq V_5$. For order six, unary graft lands in
-$AV_5+\operatorname{span}(\mathbf d_5)$. In the root merge the
-only new product of potentially nonzero defects uses orders
-three and four, and $V_3\odot V_4\subseteq V_3$. The two
-clock-multiplied terms are in $CV_5$: higher powers in those
-terms reduce using the two inclusions just stated. Thus all
-defects through order six belong to
-$$
-             V_5+CV_5+AV_5+\operatorname{span}(\mathbf d_5).
-$$
-The displayed row identities annihilate $V_5$ and $CV_5$
-under $\mathbf b\cdot$; they then annihilate $AV_5$ by
-$\mathbf b\cdot A\mathbf v=\mathbf b\cdot(I-C)\mathbf v$.
-They annihilate $\mathbf d_5$ as well. It follows for every
-rooted tree through order six that
-$$
- \mathbf b\cdot\boldsymbol{\Phi}_t(A)
- =\alpha_t\,(\mathbf b\cdot\mathbf c^{|t|-1})
- =\alpha_t/|t|=1/t!.
-$$
+Use the [shared defect-filtration theorem](../../lean/RKCert/ReviewedNative/DefectFiltrationOrder.lean)
+with the degree spaces
+\begin{equation}
+\begin{aligned}
+F_0&\coloneqq 0,\quad F_1\coloneqq 0, &
+F_2&\coloneqq U\mathbf e_2, &
+F_3&\coloneqq U\mathbf e_2+U\mathbf x,\\
+F_4&\coloneqq \ker(\mathbf b^{\mathsf T})
+                 \cap\ker(\mathbf b^{\mathsf T}\!C), &
+F_5&\coloneqq \ker(\mathbf b^{\mathsf T}).
+\end{aligned}
+\end{equation}
+The theorem places the normalized defect of a tree of order
+$n$ in $F_{n-1}$. Each $F_j$ is annihilated by the output row, so
+the quadrature moments then imply all the tree conditions.
+The tableau-specific hypotheses are as follows:
+
+- **Application of $C$ and $A$.** Both maps send $F_2$ into $F_3$.
+  To send $F_3$ into $F_4$, the only additional evaluations needed
+  are on $C\mathbf x$ and $A\mathbf x$. These vanish by the displayed
+  identities, using $\mathbf b^{\mathsf T}\!A=\mathbf b^{\mathsf T}(I-C)$
+  for $\mathbf b^{\mathsf T}\!A\mathbf x$.
+  The same row identity shows that both maps send $F_4$ into $F_5$.
+- **Monomial defects.** The theorem uses the cleared defects
+  $j\mathbf d_j$. These belong to $F_j$ for $1\le j\le5$:
+  $\mathbf d_1=0$, and the displayed identities give the claims
+  for $\mathbf d_2,\ldots,\mathbf d_5$.
+- **Entrywise products.** The only pairs of nonzero grades with
+  degree sum at most five are $(2,2)$, $(2,3)$ and $(3,2)$. Their
+  products lie in $U\mathbf e_2$ because one factor is supported
+  only at stage 2. This submodule lies in both $F_4$ and $F_5$.
+
+The general induction is already formalized in Lean. The concrete
+filtration above is checked by the displayed identities, not by a
+separate Lean certificate.
 
 For the seven-vertex tall tree, the strict path is unique. Its
 weighted coefficient is

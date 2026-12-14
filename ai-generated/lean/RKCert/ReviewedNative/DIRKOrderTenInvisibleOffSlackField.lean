@@ -16,7 +16,8 @@ open Lean.Grind
 section
 variable {K : Type} [Field K]
 
-private theorem scalar_cancel (a x : K) (ha : a ≠ 0) (h : a*x=0) : x=0 := by
+/-- Cancel a nonzero left factor in the scalar field calculation. -/
+theorem scalar_cancel (a x : K) (ha : a ≠ 0) (h : a*x=0) : x=0 := by
   have ht := congrArg (fun z => a⁻¹*z) h
   rw [←Semiring.mul_assoc, Field.inv_mul_cancel ha, Semiring.one_mul, Semiring.mul_zero] at ht
   exact ht

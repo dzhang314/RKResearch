@@ -13,7 +13,7 @@ interior-duplicate DA certificate. -/
 namespace RKResearch.Certified.Graded.InvisibleDistinctSlackField
 
 open Lean.Grind
-open InvisibleOffSlackField (three_reads_live)
+open InvisibleOffSlackField (three_reads_live scalar_cancel)
 
 section RingGates
 variable {K : Type} [CommRing K]
@@ -78,16 +78,11 @@ end RingGates
 section FieldGates
 variable {K : Type} [Field K]
 
-private theorem cancelScalar (a x : K) (ha : a ≠ 0) (h : a*x=0) : x=0 := by
-  have ht := congrArg (fun z => a⁻¹*z) h
-  rw [←Semiring.mul_assoc, Field.inv_mul_cancel ha, Semiring.one_mul, Semiring.mul_zero] at ht
-  exact ht
-
 theorem one_label_has_no_debit (V b e t : K) (hV : V≠0)
     (h₁ : 2*(V*t)=b*V^2) (h₂ : 6*(V^2*t)=(2*b+e)*V^3) : b=e := by
   have hh := one_label_has_no_debit_polynomial V b e t h₁ h₂
   have h : V*(V*(V*(b-e)))=0 := by grind
-  have q := cancelScalar V _ hV (cancelScalar V _ hV (cancelScalar V _ hV h))
+  have q := scalar_cancel V _ hV (scalar_cancel V _ hV (scalar_cancel V _ hV h))
   grind
 
 /-- Every interpolation weight for evaluation at zero on three
@@ -100,9 +95,9 @@ theorem three_nonzero_head_weights (a b c wa wb wc m : K)
     wa≠0 ∧ wb≠0 ∧ wc≠0 := by
   have ne : ¬(a*wa=0 ∧ b*wb=0 ∧ c*wc=0) := by
     rintro ⟨x,y,z⟩
-    have xa := cancelScalar a wa ha x
-    have xb := cancelScalar b wb hb y
-    have xc := cancelScalar c wc hc z
+    have xa := scalar_cancel a wa ha x
+    have xb := scalar_cancel b wb hb y
+    have xc := scalar_cancel c wc hc z
     exact hm (by grind)
   obtain ⟨A,B,C⟩ := three_reads_live a b c (a*wa) (b*wb) (c*wc)
     hd₁ hd₂ hd₃ (by grind) (by grind) ne
@@ -117,7 +112,7 @@ theorem debit_from_distinct_weighted_head (b h hJ : K)
   have ii := Field.mul_inv_cancel hJ₀
   rw [Field.div_eq_mul_inv] at hzero
   have h : b*(hJ-h)=0 := by grind
-  exact hd (cancelScalar b _ hb h)
+  exact hd (scalar_cancel b _ hb h)
 
 theorem marked_mass (b e bJ : K) (hbJ : bJ≠0) :
     b-(e/bJ)*bJ=b-e := by

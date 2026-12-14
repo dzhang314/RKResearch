@@ -8,12 +8,8 @@ public import RKCert.ReviewedNative.DIRKOrderTenInvisibleConstantHeadField
 namespace RKResearch.Certified.Graded.InvisibleConstantFourHeadField
 
 open Lean.Grind
+open RKResearch.Certified.Graded.InvisibleOffSlackField (scalar_cancel)
 variable {K : Type} [Field K]
-
-private theorem cancelScalar (a x : K) (ha : a ≠ 0) (h : a*x=0) : x=0 := by
-  have ht := congrArg (fun z => a⁻¹*z) h
-  rw [←Semiring.mul_assoc, Field.inv_mul_cancel ha, Semiring.one_mul, Semiring.mul_zero] at ht
-  exact ht
 
 /-- The literal zero Volterra row and A h=0 at the first regular
 stage force the h-affine slope to be −1. All earlier donor
@@ -33,11 +29,11 @@ theorem first_five_h_slope
       _ = (wB*ba)*hA+(r-a-da)*(wB*hB) := by rw [h₄]; grind
       _ = (r-a-da)*(wA*hA+wB*hB) := by rw [h₁]; grind
       _ = 0 := by rw [h₀,Semiring.mul_zero]
-  have z := cancelScalar hB _ hnHB (cancelScalar wB _ hnWB v)
+  have z := scalar_cancel hB _ hnHB (scalar_cancel wB _ hnWB v)
   have f : (b-a)*(n+1)=0 := by
     clear h₀ h₁ h₄ v
     grind
-  have g := cancelScalar (b-a) _ hba f
+  have g := scalar_cancel (b-a) _ hba f
   clear h₀ h₁ h₂ h₃ h₄ v z f
   grind
 

@@ -1739,3 +1739,90 @@ rule out the first-\(L_3\), full-primitive chart with
 patterns remain; the unrestricted real interval is **19–20**.
 A single chart exclusion is not a Lean certificate for the
 stage bound.
+
+## The numerical annihilator is enough
+
+In the real width-nineteen order-twelve chart with
+\((f_5,f_6)=(5,6)\), put
+\[
+                  H_j\coloneqq\operatorname{Ann}(E_{11-j}).
+\]
+If \(\dim H_3\ge4\), its maximal clock-invariant subspace has
+dimension at most two. This statement uses neither the rank of
+the primitive discrepancy family nor the number of clocks
+supporting the first adjoint. In particular it gives a common
+proof for the previously settled
+[three-label case](../erk12-nineteen-minimal-sixth-three-label-r2-two-port-complete/README.md).
+
+Right multiplication by \(A\) or \(C\) sends \(H_j\) into
+\(H_{j+1}\), by the true forward grade inclusions. The
+original reverse primitive discrepancy with input of degree
+\(k\) belongs to \(H_{k+1}\) by paid integration by parts.
+By the [minimal-sixth ingress](../erk12-nineteen-minimal-sixth-invariant-adjoint/README.md),
+\(W=H_5\) has dimension six and is not clock-invariant.
+Thus \(H_4\subsetneq W\): equality would give \(WC\subset W\).
+
+If \(H_3\) were invariant, reconstruct on \(H_3^\perp\)
+using earliest clock-local pivots. The difference between
+the original and comparison primitive discrepancies is the
+advance of a row in \(H_3\). Thus all comparison discrepancies
+for polynomials through degree three lie in the image of
+\(H_4/H_3\), of dimension at most one. This is impossible:
+for the first two distinct nonzero visible reflected clocks
+\(a,b\), use \(G=X(X-a)\) and \(XG\), which clear all strict
+predecessors of the first appearances of both labels.
+A dependence would make the primitive of a nonzero
+combination vanish at \(a,b\), with double roots at \(0,a\),
+in degree at most four. This argument allows a preceding
+scored unit, since the two inputs vanish at reflected zero.
+The same argument rules out invariant \(H_4\) of dimension
+five, now using the image of \(W/H_4\).
+
+It follows that \(\dim H_3=4\), \(\dim H_4=5\). If \(H_3\)
+contains a clock-invariant three-plane \(K\), choose
+\(s\in H_3\setminus K\). The two noninvariance conclusions force
+\[
+                 H_3=K+\mathbb R s,\qquad
+                 H_4=K+sP_1,\qquad W=K+sP_2 .
+\]
+With \(S\) the earliest reconstruction on \(K^\perp\),
+\(sS\) has at least four distinct active labels. Otherwise
+its quadratic marks interpolate every clock mark, making
+\(W\) invariant since the kernel of \(r\mapsto rS\) is \(K\).
+This does not assert that any pooled scores are nonzero.
+
+Now the reverse proof applies with \(H_3,H_4,W\) in place of
+the corresponding true flags: in the comparison, the
+primitive discrepancies belong to \(zP_1,zP_2\) at degrees
+three and four, and \(zA_*\in zP_1\). Each insertion starts
+in \(K\), so its advance is paid in \(H_4\). The
+[scored-unit argument](#the-scored-unit-parameter-is-excluded)
+uses these containments, not equality of the primitive span.
+Its final marker is genuinely in \(E_6=W^\perp\). The
+[three-head nonzero-score exit](#9-two-low-forward-exits)
+likewise uses only the numerical \(E_8=H_3^\perp\), the
+local equality of restrictions of \(H_3,W\), and the genuine
+grade bounds. In the remaining three-head case and the
+four-head case \(BF_6\subset K\) follows from the respective
+clock marks, as before. Therefore the shared reverse
+obstruction excludes both. The two-head and zero-core
+cases were excluded without backward hypotheses.
+
+If the first adjoint \(\ell=b^\top A-b^\top(I-C)\) is nonzero,
+the same conclusion holds without the hypothesis
+\(\dim H_3\ge4\). Only the case of invariant \(H_3\) of
+dimension three remains to be considered. By strict true
+backward growth, \(L_3=H_3=K\) and \(\dim L_2=2\).
+The invariant outgoing gain gives \(\dim L_4\ge5\), hence
+\(L_5=W\). Since \(L_2 A\subset K\), the comparison advance
+\(KA S\) has rank at most one. The first three true
+primitive discrepancies belong to this one line after
+insertion (their original rows are in \(L_3\) and vanish
+on \(S\)). The line is nonzero by strict comparison at the
+first nonunit score. The
+[stationary comparison argument](../erk12-nineteen-minimal-sixth-three-label-chronology/README.md#1-actual-invariant-comparison-and-the-stationary-exit)
+now applies: it uses \(K\)-invariance, its dimension three,
+the one primitive line, and \(L_5=W\), but not a support
+description for \(\ell\). Its terminal marker gives the
+contradiction. This leaves the aligned case with an invariant
+three-dimensional \(H_3\) open.

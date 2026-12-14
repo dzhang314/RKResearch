@@ -1045,3 +1045,61 @@ Either way the crop strictly before \(t\) has dimension at most one.
 This includes the saturated \(C(2)\) rank tuple. It provides the
 needed later coordinate, but does not place the Hermite
 discrepancies in \(U\) or prove pooling injective in that case.
+
+### Six clocks before the later zero in the saturated \(C(2)\) case
+
+Keep the hypotheses of the [saturated two-dimensional kernel](#full-rooted-order-the-saturated-two-dimensional-kernel), with \(C(2)\) and exactly two zero diagonals in the leading 19 stages. The first row is literally zero by \(C(2)\); denote the second zero pivot by \(j\). The predecessor cone including \(j\) and the origin must contain at least **six distinct clocks**. At equality, the clock of \(j\) must already occur in that cone before \(j\).
+
+The anchored odd cuts \((1,3),(3,5),(5,6)\) give
+\(14=\dim E_7^P\ge19-\nu_1-\nu_3-\nu_5\), where
+\(\nu_i=\dim(\ker L\cap E_i^P)\). The first nonzero clock
+\(v\) gives \((L\mathbf c)_i=-v^3/4\) at its debut, so
+\(\nu_1=1\). Since \(\dim\ker L=2\), both remaining losses
+are two. In particular \(\ker L\subseteq E_3^P\).
+
+The actual commutator images give
+\[
+ F_9^P=LE_7^P,\qquad F_{10}^P=LE_8^P .
+\]
+For the upper dimensions on the left, work first on the full
+tableau. A clock polynomial of degree at most five (at grade
+nine) or four (at grade ten) that evaluates into the pure
+defect space must vanish at zero. Write it as \(xq(x)\).
+Pairing its evaluation with the ordinary weights times \(q\) is
+paid through grade thirteen and gives \(\int_0^1xq(x)^2\,dx=0\).
+Thus the dimensions are at most \(18-6=12\) and \(19-5=14\).
+The two images on the right attain these bounds, since the
+projected dimensions are \(14,16\) and the kernel has dimension
+two in both.
+
+The triangular \(L\) has exactly two zero diagonal entries and
+nullity two. Its zero eigenvalue is semisimple, so
+\(\ker L^{\mathsf T}\) and \(\ker L\) pair nondegenerately.
+If a left-kernel vector has zero sum on each clock, it annihilates
+the clock columns; it also annihilates \(F_3^P\subseteq LE_8^P\).
+It therefore annihilates \(E_3^P\), hence \(\ker L\), and must
+be zero. This proves injectivity of clock sums without a hypothesis
+on the reverse core.
+
+Let \(T\) be the clocks in the predecessor cone of \(j\), including
+\(j\) and the origin. The full left kernel is supported there,
+because the complementary triangular block has no zero diagonal.
+Let \(D\subseteq T\) be the clocks at which some
+\(A^{\mathsf T}\boldsymbol\ell\), for
+\(\boldsymbol\ell\in\ker L^{\mathsf T}\), has nonzero clock sum.
+The primitive defects in \(F_{10}^P\) imply that the value and
+derivative coefficients supplied by \(\boldsymbol\ell\)
+annihilate all polynomials \(g\) with \(g(0)=0\) and
+\(\deg g\le10\). These coefficients determine the left-kernel
+vector modulo \(\mathbf e_1\): subtract the remaining zero-clock
+sum times \(\mathbf e_1\) and use the clock injectivity just proved.
+With \(m=|T|+|D|\), the polynomial evaluation on the \(m-1\)
+recorded coefficients has rank \(\min(10,m-1)\) by divisibility
+by the prescribed simple and double roots. A nonzero coefficient
+vector annihilating it therefore requires \(m\ge12\).
+Consequently \(|T|\ge6\). At equality every clock in \(T\) is
+derivative-live. The coordinate
+\((A^{\mathsf T}\boldsymbol\ell)_j\) vanishes by support and
+the zero diagonal, so the clock of \(j\) must have an earlier
+occurrence. This remains a restriction on a saturated chart,
+not an unrestricted width-20 exclusion.

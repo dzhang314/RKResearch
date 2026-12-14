@@ -284,7 +284,7 @@ one may take the number of nonunit diagonal entries as a bound on
 
 First use the [zero-diagonal plateau threshold](ANCHORED-CHRONOLOGICAL-RANK.md#vanishing-diagonal-entries-pay-for-the-weak-plateaus)
 in the existing two-ended count, replacing \\(d_k\\) by
-\\(\\min(2k^2+k,3k+2z)\\). The normalized primitive retains its physical
+\\(\\min(2k^2+k,3k+z)\\). The normalized primitive retains its physical
 diagonal at each selected row: a selected row cannot be a normalization
 pivot because every normalized column vanishes at those pivots. Applying
 the triangular primitive to the coordinate vector at a selected row
@@ -295,7 +295,7 @@ reversed \\(A^\\mathsf T\\). The virtual leading zero is not counted.
 For \\(p\\ge4\\) this gives
 \\[
  s\\ge \\lceil p/2\\rceil+1+
- \\sum_{k\\ge1}\\bigl(p+1-2\\min(2k^2+k,3k+2z)\\bigr)_+ .
+ \\sum_{k\\ge1}\\bigl(p+1-2\\min(2k^2+k,3k+z)\\bigr)_+ .
 \\]
 
 A stronger bound for small \\(z\\) comes from the existing
@@ -326,10 +326,10 @@ give \\(s\\ge\\lceil p/2\\rceil\\).
 
 The two bounded-zero refinements are written deductions from the
 shared proofs; the \\(z=0\\) parity theorem was already Lean-checked.
-At \\(p=256\\) that theorem gives 8,256 stages, versus 5,505 by the
-plateau refinement. With \\(z=16\\) the two bounds give 6,344 and
-3,313 respectively, versus 1,312 from the unconditional word count.
-These results do not require a common diagonal.
+At \\(p=256,z=16\\) parity gives 6,344 and plateaus give 4,300.
+At \\(z=78\\) the plateau count gives 1,585, exceeding the parity
+bound of 1,353 and the unconditional 1,312. These results do not
+require a common diagonal.
 
 In particular \\(s\\ge (p-2z)_+^2/8\\). An
 \\(O(p^{3/2})\\)-stage family therefore needs at least

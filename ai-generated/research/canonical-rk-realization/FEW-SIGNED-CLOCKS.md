@@ -526,3 +526,59 @@ that an output mask has the required positive starting moment.
 The minimum-degree formula and the concavity criterion were
 checked against an exact enumeration of 16,384 sign and
 zero profiles, including both endpoint labels.
+
+## The signs may depend on both abscissae
+
+The proof also works for a polynomial \\(D(x,y)\\) of total degree
+at most \\(q\\) in the parent and donor abscissae. Require the
+same nonnegative output mask and positive starting moment.
+For every retained parent, the effective taps \\(a_{ij}D(c_i,c_j)\\)
+must be nonnegative, and zero into any discarded stage. At each
+retained parent abscissa \\(x\\in(0,1)\\), require that the one-variable
+polynomial \\(D(x,xX)\\) be nonzero and nonnegative on \\([0,1]\\).
+There is no positivity requirement on a whole square of pairs of
+abscissae.
+
+Write \\(D(x,y)=\\sum_{a,b}d_{ab}x^ay^b\\). The effective advance is
+\\[
+                  M_D\\coloneqq\\sum_{a,b}d_{ab} C^a A C^b .
+\\]
+Each term costs at most \\(q+1\\) letters in the paid word
+conditions. Thus the nonnegative row
+\\(\\mathbf b^{\\mathsf T}\\!W(C)M_D^k\\) has the same order budget
+as before. At parent abscissa \\(x>0\\) the donor test uses the
+density \\(D(x,xX)\\), within the same degree limit. The positive
+quadrature witness makes the interval test strict, and its
+effective tap propagates to the next nonnegative row. This gives
+the same stage count and the same arbitrary-degree order budget.
+If the normalized density is always affine or concave quadratic,
+one can use the corresponding cheaper two-root budget. These
+two-abscissa extensions are written; the Lean theorem above uses
+a target-only mask.
+
+For example, \\(D(x,y)=x-y\\) allows negative taps to overshooting
+donors. At a positive parent abscissa \\(x\\) the normalized
+density is \\(x(1-X)\\), so the affine budget \\(m+8G+3\\) applies.
+The same donor abscissa can receive positive taps from one parent
+and negative taps from another.
+
+This is a genuine separation from the target-only test. An exact
+order-five rational ERK tableau with 216 stages and positive
+nonzero output weights has \\(a_{ij}(c_i-c_j)\\ge0\\) and five
+distinct interior abscissae with both signs of incoming tap.
+A sign-fixed target-only mask must have degree at least ten
+(two roots counted with multiplicity at each of the five
+interior labels); their squared product attains ten. The
+two-abscissa mask is degree one. To reproduce the fixture,
+use output abscissae \\((1,3,5,7,9)/10\\) and weights
+\\((275/1152,25/288,67/192,25/288,275/1152)\\). Recursively
+use normalized interpolatory donor nodes
+\\((1,3,5,7)/8,(1,3,5)/6,1/2,0\\) at levels 5 to 2,
+sharing only the origin. At parents \\(3/10\\) and \\(7/10\\)
+insert normalized weights \\(-10^{-5}\\) and \\(10^{-5}\\),
+respectively, at physical abscissae \\((8,9,10,11,12)/20\\);
+subtract their four cardinal moment contributions from the
+original level-five weights. Exact rational evaluation checks
+all 17 tree conditions through order five and an order-six
+failure. This checks the scope of the sign hypothesis, not
+the asymptotic lower bound.

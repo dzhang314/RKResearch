@@ -1112,7 +1112,17 @@ Let \(B\) be a lower triangular matrix over a field with nullity \(k\). Take \(V
 \[
                          \dim V+\dim W\le k.
 \]
-Indeed let \(p,q\) be the codimensions in the right and left kernels. If \(p+q<k\), choose the first index \(s\) where the left kernel supported through \(s\) has dimension \(q+1\). Just before \(s\) that dimension is \(q\), since adding a coordinate costs at most one dimension. The two principal blocks split before \(s\) have nullities with sum at least \(k\): the rank of a block lower triangular matrix is at least the sum of its diagonal-block ranks. Thus the right kernel supported from \(s\) has dimension at least \(k-q>p\) and meets \(V\) nontrivially; the left kernel supported through \(s\) meets \(W\) nontrivially. For such a left vector its last nonzero coordinate \(j\le s\) is a zero diagonal of \(B\). Every \(M\) therefore takes the chosen right vector to one supported strictly after \(j\), a contradiction. This proves the support lemma independently of how the nonzero pairings are paid.
+If \(W=0\), this follows from \(V\le\ker B\), including the empty index set. Otherwise choose \(0\ne w\in W\) whose last nonzero index \(j\) is as early as possible, and let \(P=\{i:i<j\}\) and \(B_P=B[P,P]\). Lower triangularity and \(w_i=0\) for \(i>j\) give
+\((B^{\mathsf T}w)_j=B_{jj}w_j=0\), so \(B_{jj}=0\).
+
+Restriction to \(P\) maps \(V\) into \(\ker B_P\): rows \(i\in P\) of \(B\) have no input from the complement of \(P\). It is injective. Indeed, if \(v\) vanishes on \(P\), then \((Mv)_i=0\) for \(i<j\) by triangularity, and \((Mv)_j=M_{jj}v_j=0\) by the diagonal condition. As \(w_i=0\) for \(i>j\), every \(w^{\mathsf T}Mv\) is zero, forcing \(v=0\). Thus \(\dim V\le\dim\ker B_P\).
+
+Extending by zero maps \(\ker B_P^{\mathsf T}\) injectively into \(\ker B^{\mathsf T}\): on \(P\) the restricted equation is unchanged, and outside \(P\) each entry is zero since \(B_{ik}=0\) for \(i\in P,\ k\notin P\). Its image is disjoint from \(W\), since any nonzero vector supported in \(P\) ends before \(j\). Consequently
+\[
+\dim V+\dim W\ \le\ \dim\ker B_P^{\mathsf T}+\dim W
+\ \le\ \dim\ker B^{\mathsf T}\ =\ \dim\ker B,
+\]
+using equality of the nullities of a square matrix and its transpose, also for \(B_P\).
 
 **Apply the lemma to real terminal-one \(C(2)\) DIRK14.** Use an ordinary real lower triangular width-20 tableau of full rooted order fourteen with \(C(2)\), \(u=20\), and \(t<u\), where \(u,t\) are the last supports of \(\mathbf b,(I-C)\mathbf b\), respectively. Use the [terminal-one corrections](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#1-the-terminal-one-tableau-admits-two-corrections-preserving-original-low-data): they preserve full order, the needed rooted grades, and the leading commutator block strictly before \(t\). For the resulting prefix through \(t\), let \(L=CA-AC-A^2\) and use \(E_h^P,F_h^P\) for its genuine rooted and pure spaces. Write
 \begin{equation}

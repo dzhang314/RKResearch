@@ -729,3 +729,78 @@ The remaining globally fitted quartic has \(P(0)\ne0\)
 and \(L\ne0\). Nonpolynomial fits are still separate. These
 are reductions within one width-nineteen chart, not a new
 unrestricted bound.
+
+## An affine clean divisor with a three-dimensional forward core
+
+In the same backward chart, let \(r=2\) and \(f_4=4\).
+Assume a genuine head \(\mathbf h\in F_4\) with
+\(B\mathbf h\in K\), a global fit \(P\ne0\) of degree at most
+two on the nonzero head reads after the mask correction below,
+and the actual flat grade-seven flag \(F_7=U+\mathbf wP_3\).
+The true lower flags are \(F_4=U+\mathbb R\mathbf h\),
+\(F_5=U+\mathbf wP_1\), and \(F_6=U+\mathbf wP_2\).
+We only exclude this no-spill case, not a grade-seven spill
+or a cubic or quartic fit.
+
+**The same local phases.** On any single clock, \(E_4\) and
+\(E_6\) have the same image, spanned by the constant, \(U\)
+and the head. Products of true \(E_4\) lifts are through
+grade eight. On that clock, \(L_3\) and \(W\) have the same
+local span, so these product reads land in the local \(E_6\)
+image. It is therefore an algebra of coordinatewise functions.
+Localized products with a member of \(U\) also have zero
+origin and ordinary pool. As in §1, numerical membership
+in \(E_6\) then gives an actual single-clock \(F_6\) pure,
+hence membership in \(U\). Thus the local pieces of \(U\) are
+ideals in the local algebras. Each such ideal is spanned
+by the indicators of its coordinate classes: finite
+interpolation splits any coordinatewise subalgebra into
+classes of equal evaluations. There are three mask classes.
+Gauge \(\mathbf h\) to zero on them using a genuine \(U\)
+correction, giving the fitted head \(\mathbf w\in F_4\).
+
+The earliest comparison copies each class. The true
+\(B\mathbf h\) and \(BU\) conditions and clock invariance give
+\(BF_6\subset K\); hence ordinary nonzero phase scores are
+clean. The origin and six nonzero ordinary labels force
+seven clean classes, given by the roots of the same monic
+\(F=X(J_6+\tau J_5)\) in the grade-seven relation
+\(F(\mathbf c)=\mathbf u_0+\mathbf wQ_3(\mathbf c)\).
+The 16 retained classes then leave six head classes.
+They have distinct head labels by the global fit. Apply the
+clean-weight identity with \(n=6\), using
+\(\mathbf wP_4\subset F_8\). Because \(\deg(PQ_3)\le5\),
+\[
+                  F-PQ_3=T_6(X-\lambda)
+\]
+for some real \(\lambda\). This yields an affine clean divisor,
+without paying a fifth mark of the true grade-four head.
+
+**The same quadratic clocks, two linear equations for that
+divisor.** Clear \(P(\mathbf c)-\mathbf h\) on the masks by
+a true \(U\) correction to form the clean-only \(\mathbf g\).
+At the first two nonzero clean reveals, the inputs
+\(C\mathbf g,C^2\mathbf g,C(C-xI)\mathbf g\) advance through
+\(E_6\) or \(E_7\); both pure flags are silent on clean classes
+by hypothesis. Thus the earlier quadratic forward tests
+apply verbatim. They give the same two exact pencils,
+nonzero \(P\) at all nonzero clean clocks, and \(c\ne1\) on
+each of those clocks.
+
+At any of the first three distinct reverse scored clocks
+the corresponding \(z\)-read is nonzero. Otherwise test
+with the squared hull of the earlier distinct scored
+clocks in reflected coordinates. Its degree is at most
+four and its genuine discrepancy lies in \(L_5S=zP_2\),
+including for degree four; no affine discrepancy fit is
+needed for this guard. Every earlier scored donor is killed,
+but the integral to the nonzero current reflected clock
+is nonzero. This contradiction proves the guard, which also
+gives \(c\ne\lambda\) at the three scores. Thus the reverse
+ratios are proportional to \(P(c)/[J_5(c)(c-\lambda)]\).
+Plugging them into the two degree-three Hermite equations
+and clearing the clean denominators gives two linear
+equations in \(\lambda\). The same quadratic replay uses
+one extra \(2\times2\) determinant to rule out joint
+solvability on all 48 ordered triples. No separate clock
+isolation or replay file is required.

@@ -46,16 +46,26 @@ for n,j in ((5,J5),(6,J6)):
 def hermite(t,u,w):
     return w*(w-u)**2/(t*(t-u)**2)*(1-(1/t+2/(t-u))*(w-t))
 
-def exclude_reverse_triples(candidates, ratio):
+def exclude_reverse_triples(candidates, ratio, *, affine=False):
     count=0
     for f,g,h in permutations(candidates,3):
         t,u,w=1-f,1-g,1-h
-        e1=ratio(h)*hermite(t,u,w)-ratio(f)*(w-u)/(t-u)
-        e2=ratio(h)*hermite(u,t,w)-ratio(g)*(w-t)/(u-t)
-        assert e1.sign() or e2.sign(), (f.around(),g.around(),h.around())
+        c1=ratio(f)*(w-u)/(t-u)
+        c2=ratio(g)*(w-t)/(u-t)
+        d1=ratio(h)*hermite(t,u,w)
+        d2=ratio(h)*hermite(u,t,w)
+        if affine:
+            # Clear the unknown divisor X-lambda in both equations.
+            # c1*(h-lambda)=d1*(f-lambda); c2*(h-lambda)=d2*(g-lambda).
+            determinant=d1*c2*(h-f)+c1*d2*(g-h)+d1*d2*(f-g)
+            excluded=determinant.sign()
+        else:
+            excluded=(d1-c1).sign() or (d2-c2).sign()
+        assert excluded, (f.around(),g.around(),h.around())
         count+=1
     assert count==24
     return count
+
 
 def quadratic():
     G=s.Poly(s.cancel((J6.as_expr()*J5.as_expr().subs(X,3*X/4)-J5.as_expr()*J6.as_expr().subs(X,3*X/4))/X),X)
@@ -65,6 +75,7 @@ def quadratic():
     other=[[(452690,452692),(1808925,1808928),(3895188,3895191),(9667235,9667238)],
            [(906481,906485),(2832832,2832837),(5320215,5320219),(7768751,7768755)]]
     counts=[]
+    affine_counts=[]
     for (((a,b),_), raw) in zip(boxes,other):
         x=I(fq(a),fq(b)); y=3*x/4
         assert x.sign()==y.sign()==1 and subs(J5,x).sign() and subs(J5,y).sign()
@@ -79,8 +90,9 @@ def quadratic():
         assert all(P(r).sign() and subs(J5,r).sign() for r in [x,y]+cand)
         def R(q): return P(q)/subs(J5,q)
         counts.append(exclude_reverse_triples(cand,R))
-    assert counts==[24,24]
-    print('Two exact real x-isolators; four other Jacobi roots per branch; 48 ordered reverse triples excluded by interval signs.')
+        affine_counts.append(exclude_reverse_triples(cand,R,affine=True))
+    assert counts==affine_counts==[24,24]
+    print('Two exact real x-isolators; four other Jacobi roots per branch; 48 ordered reverse triples excluded, for both constant and affine clean divisors.')
 
 def cubic():
     D=(5*Z-2)*(7*Z-6); N=100*Z**4-460*Z**3+819*Z**2-672*Z+210

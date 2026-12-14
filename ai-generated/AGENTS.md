@@ -10,6 +10,10 @@ Keep Lean sources within 10,000 physical lines per file. Generators must emit
 module-style Lean, including source packaged into archives. Check exported
 interfaces and proof entry points on the pinned toolchain before publishing.
 Run `python3 ai-generated/tools/check-lean-modules.py` from the repository root.
+The checker recognizes a closed list of 28 historical standalone audit
+inputs in `tools/legacy-lean-module-headers.tsv`. Only their module headers are
+grandfathered, against the exact source and bundle checksum bytes. Do not
+extend the list for new source or rewrite the sealed replay inputs in place.
 
 # Proof-bundle dependency verification
 

@@ -54,3 +54,26 @@ prove the exact suffix read and the stage floor from a nonzero read
 over any semiring. They passed strict compilation and independent
 kernel replay on Lean 4.34.1 and 4.36.0. The tree-model and literal
 tableau applications above remain written and exactly replayed.
+
+## Exactly which fifth-order prefixes admit two parallel layers
+
+Here “two layers” means that the **strict suffix block has square zero**, not that there are only two new physical rows. For any explicit order-five prefix over a field with \(6!\ne0\), these are equivalent:
+
+1. There is an exact order-six extension with \(D^2=0\).
+2. Every zero combination of actual head profiles of tree order at most four has zero polynomial model.
+
+If the prefix has six stages, the construction uses at most **twelve physical stages** over any such field, and at most **eleven** if the field contains \(\sqrt5\). These counts preserve the entire prefix but do not preserve its old output weights. They neither decide extension by exactly two new rows nor improve the unrestricted seven-stage minimum.
+
+Necessity is the [prefix-null test above](#a-prefix-null-test-that-forces-a-longer-sequential-suffix): a nonzero model at tree order at most four is a nonzero multiple of \(R\), and its two successive extensions have nonzero sixth-order target \(\ell_2(R)=1/1440\). A square-zero suffix cannot produce that target.
+
+For sufficiency, the absence of a model alias says precisely that the polynomial model is a well-defined linear image of actual head profiles through order four. For any chosen clock \(x\), compose this decoder with \(P\mapsto\int_0^x P\) to give a new strict incoming row on the head. This stage then gives the exact point value at \(x\) for every tree profile through order five: each child has order at most four and the actual root just multiplies its primitives.
+
+The first layer must supply enough exact point values to determine the polynomial model **through order five**. Let \(Z\) be the polynomial models of actual zero combinations on the original head through that order. Its polynomials have degree at most four and satisfy \(P(0)=\int_0^1P=0\) by the explicit first stage and the order-five output. Hence \(\dim Z\le3\). Choose new point evaluations injective on \(Z\); the extended prefix then has the required order-five decoder. Such points can be chosen successively: a nonzero polynomial of degree at most four cannot vanish on this whole field, which has at least seven elements. In characteristic zero the same argument works using only rational choices.
+
+Include the clock \(1\) in this first layer, giving it the old output row as its incoming row. At this stage, every weight vector through order six takes its exact point value, since the old output is already exact through order five. If evaluation at \(1\) is nonzero on \(Z\), use it as the first separating point. Otherwise \(\dim Z\le2\), since the endpoint condition is independent of the two previous conditions (use \(X(1-X)\)). Allowing this endpoint as an extra point still uses at most three new rows in the first layer.
+
+Now apply the order-five decoder and a primitive to create second-layer stages with exact point values through order six. The original stage at zero and the newly appended stage at one already have the required point values. Use a scalar quadrature of precision five using both, giving zero final output to every row outside the rule. Boole's rule on \((0,1/4,1/2,3/4,1)\), of weights \((7,32,12,32,7)/90\), needs just **three** new second-layer rows. If \(\sqrt5\) is present, the four-point Lobatto rule with interior clocks \((1\pm1/\sqrt5)/2\) and weights \((1,5,5,1)/12\) needs just **two**. The rooted order conditions now follow by quadrature on the actual point values. Only second-layer rows can tap the first layer, so \(D^2=0\). The two rules have cleared seventh-order bush defects \(1/384\) and \(1/300\), respectively; these are units in the stated fields, including characteristic seven. Thus the construction gives **exact** order six.
+
+### An actual minimal fifth-order head with no alias
+
+Use the previously checked [Dormand–Prince family literal](../erk-five-six-stage-stability-polynomial-realization/README.md) at \(u=3/10,\ v=4/5\), with six physical stages and clocks \((0,1/5,3/10,4/5,1/2,1)\). This is that specific family member, not the commonly tabulated embedded RK45 coefficients. Its output weights are \((7/72,0,25/63,25/72,1/9,1/21)\). The exact replay lists every strict entry. Through order four, the actual and augmented vector/polynomial ranks are both six, so there is no grade-three alias. Through order five those ranks are six and nine. With first-layer clocks \(1,1/3,2/3\) and three new Boole stages, the [standalone rational replay](verify-two-layer-six.py) checks all 37 order conditions on the actual twelve rows and the unpaid \(1/384\) bush defect. Its check is independent of the decoder proof and uses no approximation.

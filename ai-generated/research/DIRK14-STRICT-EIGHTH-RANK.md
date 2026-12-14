@@ -1,0 +1,140 @@
+# A strict eighth-grade rank cut for terminal-one DIRK14
+
+**Theorem.** In the normalized ordinary real width-20 triangular order-14 chart with \(C(2), b_{20}\ne0, c_{20}=1\), write \(t\) for the last support of \(w=(I-C)b\). Use the notation of [the terminal-one proof, §§1–3](DIRK14-TERMINAL-ONE-NULLITY.md) on the actual prefix \(P=1{:}t\), with \(L=(CA-AC-A^2)^P\), \(r_i=\dim E_i^P\), \(\nu_i=\dim(E_i^P\cap\ker L)\) and \(M_i=\operatorname{Ann}E_{13-i}^P\). Then
+\[
+                  r_8-r_6+\nu_6\ge7 .
+\]
+There is no hypothesis on total nullity. This is a written result using the earlier localized signed-cubic chronology, not a new Lean certificate or an unrestricted width-20 exclusion. At \(t=19\) it gives \(\nu_6\ge3\) when \(r_6=12\), and \(\nu_6\ge4\) when \(r_6=13\), because \(r_8\le16\).
+
+The argument treats the possible seventh ranks together. The idea is to compare two kernel columns starting at different stages. The earlier stages already distinguish every pure column of grade six. Thus scalar identities among the two columns and their first advances become exact vector identities. A supported left row forces one of only two kinds of scalar identities; either contradicts the later first entry.
+
+## 1. A scalar lemma
+
+For \(Jg(x)=\int_0^x g(t)\,dt\), the descendants of an anchored polynomial \(g\) through three advances are obtained by applying up to three operations \(x,J\), where \(x\) denotes multiplication. Suppose
+\[
+  0\ne g\in x\mathcal P_4,\qquad W=(1-x)p,\quad 0\ne p\in\mathcal P_4,
+  \qquad \int_0^1 W f=0
+\]
+for all these descendants \(f\). Then either:
+
+1. \(g\) is a monomial of degree \(m\), with \(W\) killing \(x^m,\ldots,x^{m+3}\); or
+2. up to scale \(W=(1-x)^s\) for an integer \(1\le s\le5\), and \(g\) has degree five and is orthogonal to \(\mathcal P_3\) under \(W\).
+
+In particular **a single nonzero density cannot work for two independent inputs**. In the first case the moments are
+\[
+ M_n=\int_0^1 W x^n=\frac{P(n)}{(n+1)\cdots(n+6)},\qquad \deg P\le4.
+\]
+This follows by expanding \(p\) and integrating \((1-x)x^{n+i}\). The numerator is nonzero by testing \(p\) and has at most four roots, determining \(m\) uniquely. The second case has no zero moments and determines a line of inputs by positivity of \(x W\) on \((0,1)\).
+
+**Proof.** Write \(g=\sum_{i=1}^5 g_i x^i\). At shift \(d\), the descendants \(x^d g,x^{d-j}J(x^{j-1}g)\) for \(1\le j\le d\) multiply the shifted coefficients by \(1,1/(i+j)\). Any \(d+1\) or fewer active exponents are separated, by clearing denominators and interpolating. With two nonzero terms use shifts one through three; with three terms use shifts two and three. They give at least five distinct monomials, or four in the consecutive case, where the next lower clock shift supplies a fifth. With four terms shift three gives four monomials. At shift two at most two terms are missing from this set (one at the start of each consecutive block); isolate them after subtracting the known terms. In every case five distinct zero moments are impossible.
+
+With all five terms present put \(D_i=\prod_{j\ne i,\ 1\le j\le5}(i-j)\). The shift-\(d\) equations imply
+\[
+ g_i M_{i+d}=\frac{(i+1)\cdots(i+d)}{D_i}Q_d(i),
+ \qquad \deg Q_d\le3-d,\quad 0\le d\le3 .
+\]
+Indeed, after division by the rising product the five coefficients annihilate all polynomials through degree \(d\). Lagrange interpolation gives the displayed nullspace by taking the top coefficient, and dimensions agree. Here \(Q_3\) is a nonzero constant by the four-root bound. Comparing shifts two and three gives
+\[
+ n M_{n-1}=(\alpha n+\beta)M_n\qquad(4\le n\le8).
+\]
+This extends to \(n=3\), then \(n=2\): the relations
+\(Q_{d-1}(i)=(\alpha(i+d)+\beta)Q_d(i)\)
+for \(d=2,1\) hold at \(i=2,3,4,5\) by the already established recurrence. Both sides have degree at most three, so they hold at \(i=1\) as well.
+
+Integrate by parts. The polynomial \(-(1-\alpha x)W'+(\alpha-\beta)W\), of degree at most five, is orthogonal to \(x^2,\ldots,x^8\), hence zero. The positive vanishing order of \(W\) at 1 forces \(\alpha=1\); expansion in \(1-x\) leaves one power only. This proves the lemma.
+
+## 2. What the localized cubic bound needs
+
+A suffix supporting a nonzero anchored grade-five column with nonzero scalar model still admits **no plateau** of the projected \(M_3,\ldots,M_6\). Indeed, exactly as in [the localized cubic bound](DIRK14-TERMINAL-ONE-NULLITY.md#3-a-localized-reverse-cubic-bound), a plateau gives an invariant space containing \(w\) on the suffix. It then contains \(g(C)w\); pair with the supported column itself, in grade five, to obtain \(\int(1-x)g^2>0\). The multiplier is on the **row**, so one does not require grade ten in \(E_7\).
+
+The same localized proof gives at least five dimensions of projected \(M_6\) in either of the following cases:
+
+* The suffix supports two grade-five columns with independent anchored scalar models.
+* It supports a grade-five column with the second scalar model of §1.
+
+Here are the only changes to its hypotheses. The number of proper labels supporting \(b\), or detected modulo a clock-invariant \(U_4\) or \(U_5\), is at least five. If there were at most four, their hull \(p\) in the \(c\)-variable would give \(p(C)w\) zero or in that invariant space. It would annihilate all the supported descendants through three advances, of grade at most eight. The first case contradicts §1. In the second case §1 forces \(p\) to be a power of \(1-x\) up to scale. No positive-degree such hull can occur since proper labels exclude \(c=1\). An empty hull gives \(w\) zero or in the invariant space, already impossible by the supported test above.
+
+In the monomial alternatives of the signed cubic chronology, \(Yd=\gamma Y^{j+1}b\in U_4\), \(\gamma\ne0,1\le j\le3\), annihilates the same descendants. Again §1 excludes two independent inputs. For one input it forces \((1-x)^{j+1}=W\). But \(U_4\) kills grade nine too, so also test the column multiplied by \((1-x)^4\). This would make \(g\) orthogonal to all of \(\mathcal P_4\) under \(W\), impossible by testing \(g/x\). The grade is \(9+j+1\le13\). All other parts of §3 use only the reverse flag and the proper-label count.
+
+For clarity, uniqueness of the power for a given full-support \(g\) follows at shift three: \(g_i M_{i+3}\) is fixed up to scale by the displayed interpolation formula. The five moments \(M_4,\ldots,M_8\) determine \(p\) by positivity of \(x^4(1-x)\).
+
+## 3. The fourth-grade kernel on every leading crop
+
+First \(\dim M_6\ge5\), for any \(t\). In the [width-independent terminal-zero cubic proof](dirk14-width-nineteen-full-eleven-forces-marked-c2/README.md#1-a-genuinely-saturated-terminal-zero-cubic-flag-is-impossible-at-any-size), take \(M_i\) padded by zeros after \(t\) in place of the terminal-zero flag there. All the required hypotheses hold. The corrected \(D_1,D_2\) vanish, all \(D_i\) for \(i\ge2\) are supported through \(t\) by triangularity, and \((D_3)_t=b_t(1-c_t)^3/6\ne0\): the equation \(D_2=0\)
+at \(t\) first gives \(a_{tt}=(1-c_t)/2\). Keep all the original
+physical rows through 20 in each reverse calculation; the
+annihilators are padded by zero on \(t+1{:}20\). Both reverse
+advances preserve this padding and advance the grade. The first reversed zero row and clock, the full scalar moments and annihilation of the constant are unchanged.
+
+Put \(q=t-r_7-4\ge1\), so \(\dim M_6=q+4\). For the moment use the actual cropped ranks \(f_i^P=\dim F_i^P\). The output \(w\) evaluates profiles through grade twelve with density \(1-x\). The literal origin and the test of \(xS\) against \(S\), \(\deg S\le5\), separate seven scalar directions modulo \(F_7^P\). Pure growth is strict through seven: a plateau contains the cubic and would be invariant under \(A,C\), hence contain \(c\) by the cropped cubic argument, contrary to the positive weighted moment. Consequently
+\[
+ f_7^P\le r_7-7,\qquad f_6^P\le r_7-8=t-12-q\le7-q .
+\]
+The weighted degree-four rows and origin row of (1) give \(r_8-r_6+\nu_6\ge6\). Suppose equality. Then as in (1)
+\[
+ LE_6^P=F_8^P,\qquad \operatorname{Ann}F_8^P=M_5\oplus w\mathcal P_4(C)\oplus\mathbb R e_1.
+\]
+
+**Every nonempty leading crop has at most \(q\) grade-four kernel directions.** Otherwise choose a shortest such crop with more, then choose an anchored kernel column whose first nonzero position \(j\) is latest. Through \(j\) all those directions still restrict independently, and \(a_{jj}=0\). Lift the column to grade four on \(P\); the lift need only solve the kernel equations through \(j\).
+
+The left kernel through \(j\) extends by zero, and all its rows kill \(F_8^P\). As in §2 of the original proof, the rooted square \(u^2-2A(g'(C)u)\) forces them to stop strictly before \(j\). If the lifted column is nonpure, the four-advance test and the localized cubic bound give at least \(q\) independent rows of \(M_5\subset M_6\) strictly before \(j\), and at least five dimensions on the suffix. This contradicts \(\dim M_6=q+4\). Neither argument uses the kernel equations after the first entry.
+
+So the column is pure. Every grade-four column vanishing on \(Q=1{:}j-1\) must be pure too: otherwise add a multiple of the given column to get a nonpure first entry at \(j\), with the same cropped left kernel. Thus the restriction loses identical ranks on \(E_4^P,F_4^P\), giving \(\dim E_4^Q=5+\dim F_4^Q\). In particular the crop has at least five distinct clocks. Then \(\dim F_4^Q\ge2\), since otherwise its nonzero cubic line would be invariant under \(A,C\) and contain \(c^Q\) by the cropped cubic argument, allowing at most one nonzero clock. By shortest choice the kernel loss on \(E_4^Q\) is at most \(q\), so
+\[
+ 7-q\le \dim L^Q E_4^Q\le \dim F_6^Q\le f_6^P-1\le6-q,
+\]
+where the pure column was lost. This proves the crop bound.
+
+Now \(t-12-q\ge f_6^P\ge r_4-\nu_4\ge7-q\), using \(r_4=5+f_4^P\) and \(f_4^P\ge2\). Hence \(t=19\). Pure restriction then loses no rank since \(b_{20}\ne0\), so write \(f_i=f_i^P\) again. The [full grade-six ingress](dirk14-width-twenty-original-terminal-rank-ingress/README.md#2-uniform-width-20-caps-and-terminal-alternatives) gives \(f_6\ge5\), hence \(q=1\) or \(2\). Thus
+\[
+      f_4=2,\quad f_6=7-q,\quad f_7=8-q,\quad
+      \nu_4=q,\qquad F_6^P=LE_4^P .
+\]
+Choose the latest first entry \(j\) among the grade-four kernel directions on \(P\), so the \(q\) directions restrict independently through \(j\). For \(q=1\) this is just the origin. For \(q=2\) the column is nonpure: otherwise \(\dim F_4^{1:j-1}\le1\), impossible by the low-clock argument in §2 of the original proof (using full \(E_{12}\)). Thus the crop through \(j\) has **total** nullity exactly \(q\): for \(q=2\) any extra left direction would again give two early \(M_5\)-rows in addition to five suffix dimensions.
+
+If \(f_5=3\), then \(\nu_3\ge r_3-f_5=2\), so \(q=2\) and \(\nu_3=\nu_4=2\). This is exactly the earlier clock-algebra contradiction in §§4–5 of the original proof. Indeed the grade-three pivot gives the single earlier annihilator, which is clock-local and killed by \(N\); \(F_6^P=LE_4^P,F_8^P=LE_6^P\) and \(f_4=2,f_5=3,f_6=5\) are all the remaining rank inputs. Neither the total nullity nor \(\nu_5\) is used in that contradiction.
+
+## 4. Two fifth-grade pivots and a faithful restriction
+
+We have \(f_5\ge4\) and \(f_7\ge6+f_5-\nu_5\), hence \(\nu_5\ge q+2\). Since the crop through \(j\) has total nullity \(q\), choose two independent grade-five kernel columns vanishing through \(j\). Eliminate the earlier first entry from one so their first positions are \(j<k<l\); denote the columns by \(u,v\) and their scalar models by \(g,h\). Both diagonals vanish.
+
+No pure grade-six column starts at any zero diagonal after \(j\). Indeed its preimage in \(E_4^P\) would solve the kernel equations strictly before that position. The crop bound shows that this restriction already comes from a global grade-four kernel direction, since all \(q\) restrict independently. Subtract that direction; the zero diagonal prevents a nonzero image at the next row. Thus \(g,h\) are independent: a pure combination would start at \(k\) or \(l\).
+
+The left kernel through \(k\) has dimension at least \(q+1\) by the independent earlier directions and \(u\). Extend it by zero and apply (1). Its rows with zero polynomial part, modulo the origin, lie in \(M_5\) and end strictly before \(k\) by pairing with \(u\). There are at most \(q-1\) such independent rows modulo the origin by §2 above, since the suffix carries both models and \(\dim M_6=q+4\). Consequently, subtracting an origin multiple, there is a row through \(k\)
+\[
+             \lambda=p(C)w+\zeta,\qquad \zeta\in M_5,\quad 0\ne p\in\mathcal P_4.
+\]
+Thus \(W=(1-x)p\) annihilates all descendants of \(h\) through three advances because \(v\) starts later. For \(g\), its direct clock tests read
+\[
+ \int W x^j g=\lambda_k u_k c_k^j \quad(0\le j\le3),
+ \qquad \int W x^{d-j}J(x^{j-1}g)=0\quad(1\le j\le d\le3).
+\]
+The second equality uses \(a_{kk}=0\).
+
+Restriction to \(Q=1{:}k-1\) is injective on \(F_6^P\). Indeed any grade-four column vanishing there must also vanish at \(k\) because otherwise its restriction through \(k\) gives an additional grade-four kernel direction, contrary to the crop bound. A nonzero scalar model is impossible by §2 of the original terminal-one proof: its four advances realize \(x^a p\), making \(\int x^a(1-x)p^2=0\). Thus \(\dim E_4^Q=5+\dim F_4^Q\ge7\) by the same five-clock cubic test. Applying \(L^Q\) loses at most \(q\) directions, and \(f_6=7-q\), proving injectivity. Consequently **every scalar identity among \(g,h,xg,xh,Jg,Jh\) is a true vector identity**: its difference is pure of grade at most six and vanishes on \(Q\).
+
+## 5. The monomial alternative
+
+Scale \(h=x^m\). The moments \(M_n\) vanish exactly at \(m,\ldots,m+3\). If \(m\ge2\), the primitive tests on \(g\) at shift three are
+\[
+          \sum_{i=1}^5 \frac{g_i M_{i+3}}{i+j}=0,\qquad 1\le j\le3 .
+\]
+At most three coefficients have nonzero multipliers (indices \(i>m\) or \(i<m-3\)); the Cauchy matrix forces them all to vanish. At shift two, then one, the only possible remaining indices with nonzero multipliers are respectively \(m-3,m-2\) when positive. Thus \(g\) is supported on \(m-1,m\).
+
+If \(m=1\), the shift-three Cauchy nullspace on indices \(2,3,4,5\) is a line. Unless all four coefficients vanish, they are all nonzero. The shift-two equations then require \((i+3)M_{i+2}/M_{i+3}\) to be affine on these four indices (the same interpolation argument as §1 with multipliers \(1/(i+j)\) only). But the moment formula gives \((i-2)(i+9)/(i+2)\), which is not affine there. Hence \(g\) would be proportional to \(h\), impossible.
+
+For \(m\ge2\), subtracting a multiple of \(v\) and rescaling \(u\) gives \(g=x^{m-1}\). The scalar identities lift to \(Cu=v, Au=v/m\). Substitution in \(Lu=0\) gives \(Av=Cv/(m+1)\). At \(l\), \(Av\) vanishes, so \(c_l=0\), contradicting \(v_l=c_lu_l\ne0\).
+
+## 6. The power-density alternative
+
+Scale \(W=(1-x)^s\). The direct test on \(g\) has \(\lambda_k u_k\ne0\), since otherwise both \(g,h\) are orthogonal to \(\mathcal P_3\) under \(W\). The primitive test on \(Jg\) says \(\int(1-x)Wg=0\), so \(c_k=1\). The two models therefore span exactly the subspace of \(x\mathcal P_4\) orthogonal to \((1-x)W\mathcal P_2\), of dimension two by positivity.
+
+The crop through \(l\) has at least \(q+2\) kernel directions from the earlier grade-four directions and both columns. Its left kernel yields **two independent densities** in \((1-x)\mathcal P_4\) by the same decomposition: modulo the origin, zero-density rows lie in \(M_5\) strictly before \(l\), of dimension at most \(q-1\) by §2 for \(h\). Both densities annihilate every primitive descendant \(x^{d-j}J(x^{j-1}h)\), \(1\le j\le d\le3\).
+
+In \(\mathcal P_5\) the annihilator of these primitive descendants under integration has dimension at most two. Indeed they span at least five dimensions in \(x^2\mathcal P_6\): shift three gives three independent columns by Cauchy and shifts two and one supply earlier lowest powers. The pairing on \(x^2\mathcal P_6\) against \(\mathcal P_5\) has rank six by positivity, so the restriction loses at most one dimension. Two independent densities in the annihilator are \(W,W_0=(1-x)^{s-1}\): reversing integration for \(W_0\) gives \(W\) times a polynomial of degree at most two against \(h\). If \(s=1\), the two-dimensional realized density space would
+contain \(1\), contrary to its divisibility by \(1-x\).
+Otherwise \(W_0\) is itself realized by a supported left row. We have \(\int W_0 h\ne0\); otherwise \(W_0\mathcal P_4=\operatorname{span}(W_0,W\mathcal P_3)\) would annihilate \(h\). Since \(\int W_0 xh=\int W_0 h\), the direct readings at \(l\) give \(c_l=1\).
+
+Finally \((1-x)g,(1-x)h,Jh\) lie in the three-dimensional subspace of \(x\mathcal P_5\) orthogonal to \(W\mathcal P_2\), by reversing integration. They are independent: \(Jh(1)\ne0\), for otherwise \(Jh=x^2(1-x)R\) with \(\deg R\le3\). Integration by parts in the four orthogonality equations for \(h\) shows that \(Jh\) is orthogonal to \(W_0\mathcal P_3\), since \(q\mapsto(1-x)q'-s q\) is invertible there on \(\mathcal P_3\); testing \(R\) contradicts positivity. The same subspace contains \(h\). The scalar identity therefore expresses \(v\) as a combination of \((I-C)u,(I-C)v,Av\). Each vanishes at \(l\), a contradiction.
+
+This proves the claim.

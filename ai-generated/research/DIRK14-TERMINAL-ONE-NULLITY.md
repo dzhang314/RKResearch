@@ -2,6 +2,8 @@
 
 **Theorem.** In the normalized, ordinary, real, 20-stage lower triangular order-14 chart with \(C(2)\), \(b_{20}\ne0,\ c_{20}=1,\ t=19,\ \kappa=3\), the remaining tuple \(r_6=12,\ r_8=15,\ \nu_6=3,\ \nu_3\le2\) is impossible. The [preceding support cuts](DIRK-LINEAR-WORD-BOUND.md#a-second-support-cut-at-t19-kappa3) reduce \(\kappa=3\) to this tuple. With the earlier exclusion of \(\kappa\le2\), the normalized real terminal-one \(C(2)\) chart therefore requires \(\kappa\ge4\). The unrestricted real interval stays **20–21**.
 
+The [later eighth-grade rank cut](DIRK14-STRICT-EIGHTH-RANK.md) excludes equality in the shared rank budget without a total-nullity hypothesis.
+
 This is a written proof depending on the linked earlier chronological eliminants. The projection and grade bookkeeping were independently reviewed; the earlier eliminants were not replayed anew, and this is not a new Lean certificate.
 
 **Main idea.** The grade-eight equality moves a nonzero annihilator strictly before a low-grade right-kernel onset. The reversed flag still needs at least five dimensions on the suffix alone: low-grade columns supported there supply the missing positivity tests. This leaves exactly one earlier annihilator, so it is clock-local and has zero transpose advance. The resulting low forward ranks force its support to be indistinguishable through too many grades.

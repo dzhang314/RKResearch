@@ -339,6 +339,10 @@ They are not settled by (1) or by the calibration map.
 
 ## Ten stages attain the order-seven bound for the literal prefix
 
+The [signed-moment criterion](SIGNED-MOMENT-COMPLETION.md) explains
+why the three appended rows below can be found from scalar moments.
+For this prefix the remaining test is that a single scalar be a unit.
+
 Append the following three rows to the [seven-stage seed](README.md).
 These are all the entries strictly to the left of each new diagonal.
 
@@ -359,7 +363,7 @@ on the three new stages and set the new entries of \(\mathbf x\)
 to \(9/64,513/8,-1/24\). The weights pay quadrature through degree
 six, four zero moments of \(\mathbf x\) against powers zero through
 three of the clock, and a zero moment of \(\mathbf x^{\odot2}\).
-The remaining linear moments prescribe the rows in the prefix basis.
+The remaining moments determine the incoming rows up to one free parameter.
 
 The shared [exact checker](check.py) verifies all 85 rooted conditions
 through order seven with `python -B check.py --extend-seven`.
@@ -368,5 +372,12 @@ All coefficients and this defect lie in \(\mathbb Z[1/7!]\), and
 the defect is a unit there. Thus the method has exact order seven
 over **every nonzero commutative unital ring with \(7!\) invertible**.
 Ten is the minimum within this fixed prefix; without \(7!\) invertible
-the tall order-seven equation excludes any tableau. The witness is not
-a Lean certificate.
+the tall order-seven equation excludes any tableau.
+
+The [Lean certificate](../../lean/RKCert/ReviewedNative/ERK7FixedPrefixTen.lean)
+checks the physical prefix, all rooted conditions through order seven,
+and the unit bush defect. The [typed import](AuditFixedPrefixTen.lean)
+additionally checks the old exact order-six output on those same rows.
+The certificate and typed audit [compiled on both target versions](LEAN-FIXED-PREFIX-REPLAY.json),
+Lean 4.34.1 and 4.36.0, including exact arithmetic via the reused checker.
+The fixed-prefix **lower bound** above remains a written proof.

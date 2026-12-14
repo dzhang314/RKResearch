@@ -1,0 +1,77 @@
+{
+  "source": "ai-generated/lean/RKCert/ReviewedNative/ERK7FixedPrefixTen.lean",
+  "source_sha256": "03f6d497a44619dbe31ecbe17bfe05d629c62207dc95891279c380897bc10aea",
+  "typed_audit": "ai-generated/research/erk-six-ring-minimum/AuditFixedPrefixTen.lean",
+  "typed_audit_sha256": "b376594e1ff396546f5df629775027b3523ebf47c0513b6a9e5afd9057a25d50",
+  "input_source_revision": "3f67987d2bc64ee86967b1625f23b8e85d90e4c6",
+  "scope": "Fixed literal ERK6 physical prefix and exact ERK7 extension; no formalized fixed-prefix lower bound or independent executable kernel replay.",
+  "flags": [
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true"
+  ],
+  "checks": {
+    "4.34.1": {
+      "inputs": {
+        "RKResearch/ERK.lean": "9c63b30e93864865cd1d5fceede1b0381f5258539af3223269c6c57fd320d25e",
+        "RKResearch/OrderConditions.lean": "c979b6d7d376a78029591091e331a7bfe3484e26cda483f2c0a38367124a01a2",
+        "RKResearch/FiniteRootedTree.lean": "b83c146d56c2c4e712def29aea213b078ca55056eb0ba99c0bbfb75e54f52869",
+        "ai-generated/lean/RKCert/ReviewedNative/FiniteScaledOrderCheck.lean": "eb08a56cb8a4df7e5c03c1f1757ab3254d440c06fb19f1ecadb678be725a4cae",
+        "ai-generated/lean/RKCert/ReviewedNative/FiniteOrderCheck.lean": "2e251617b2e73e634ff4fae852fe1814920fabb90ca607fa63dcbbae78da2b71",
+        "ai-generated/lean/RKCert/ReviewedNative/ChangeCoefficients.lean": "497d39d0894f35491387a88120285d07886ef5c34103441fc6e802935d7f77d2",
+        "ai-generated/lean/RKCert/ReviewedNative/ERK6FactorialSeven.lean": "9f844ba9ecd1412d3b69cb7b90877ed608089ce17b4bfabd6306f167787996bf"
+      },
+      "calls": [
+        {
+          "label": "compile",
+          "exit": 0,
+          "elapsed": 13.469,
+          "peakRSSKiB": 1526120,
+          "output_sha256": "50a119a90ee5c95d9e81ced7e50ba679049fc8b78ad6f6efd3dcb4867874f9ba"
+        },
+        {
+          "label": "typed",
+          "exit": 0,
+          "elapsed": 1.848,
+          "peakRSSKiB": 1287236,
+          "output_sha256": "9893ad10f05b09ec94b6b38d1b0b92d56c02c0b62cb3e452d0cb4596e70be746"
+        }
+      ],
+      "output_olean_sha256": "59adcde248c3b7716b3afd7c983d8a9f271dabfe573cee4acbbf19ed78729af0"
+    },
+    "4.36.0": {
+      "inputs": {
+        "RKResearch/ERK.lean": "9c63b30e93864865cd1d5fceede1b0381f5258539af3223269c6c57fd320d25e",
+        "RKResearch/OrderConditions.lean": "c979b6d7d376a78029591091e331a7bfe3484e26cda483f2c0a38367124a01a2",
+        "RKResearch/FiniteRootedTree.lean": "b83c146d56c2c4e712def29aea213b078ca55056eb0ba99c0bbfb75e54f52869",
+        "ai-generated/lean/RKCert/ReviewedNative/FiniteScaledOrderCheck.lean": "eb08a56cb8a4df7e5c03c1f1757ab3254d440c06fb19f1ecadb678be725a4cae",
+        "ai-generated/lean/RKCert/ReviewedNative/FiniteOrderCheck.lean": "2e251617b2e73e634ff4fae852fe1814920fabb90ca607fa63dcbbae78da2b71",
+        "ai-generated/lean/RKCert/ReviewedNative/ChangeCoefficients.lean": "497d39d0894f35491387a88120285d07886ef5c34103441fc6e802935d7f77d2",
+        "ai-generated/lean/RKCert/ReviewedNative/ERK6FactorialSeven.lean": "9f844ba9ecd1412d3b69cb7b90877ed608089ce17b4bfabd6306f167787996bf"
+      },
+      "calls": [
+        {
+          "label": "compile",
+          "exit": 0,
+          "elapsed": 20.379,
+          "peakRSSKiB": 1198448,
+          "output_sha256": "50a119a90ee5c95d9e81ced7e50ba679049fc8b78ad6f6efd3dcb4867874f9ba"
+        },
+        {
+          "label": "typed",
+          "exit": 0,
+          "elapsed": 1.666,
+          "peakRSSKiB": 1062640,
+          "output_sha256": "9893ad10f05b09ec94b6b38d1b0b92d56c02c0b62cb3e452d0cb4596e70be746"
+        }
+      ],
+      "output_olean_sha256": "deace1ca759e1d14cfe53f0d2bc4c87c45b6fa913437bbf13ea9966738f43a74"
+    }
+  },
+  "typed_output_sha256_both_pins": "9893ad10f05b09ec94b6b38d1b0b92d56c02c0b62cb3e452d0cb4596e70be746",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

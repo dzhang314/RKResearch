@@ -1,10 +1,16 @@
-"""Exact interval depletion for the r=3, Bh-in-K quadratic clean branch."""
+"""Exact real exclusion of the quadratic and cubic clean-Jacobi fits. SymPy + Fraction."""
 from fractions import Fraction as Q
 from itertools import permutations
 import sympy as s
 
+GRID=10**360
+def floor(x): return x.numerator//x.denominator
+def ceil(x): return -floor(-x)
 class I:
-    def __init__(self, a, b=None): self.a,self.b=Q(a),Q(a if b is None else b)
+    def __init__(self,a,b=None):
+        a,b=Q(a),Q(a if b is None else b)
+        assert a<=b
+        self.a,self.b=Q(floor(a*GRID),GRID),Q(ceil(b*GRID),GRID)
     def __add__(self,o):
         o=conv(o); return I(self.a+o.a,self.b+o.b)
     __radd__=__add__
@@ -18,51 +24,123 @@ class I:
         o=conv(o); assert o.sign(); return self*I(1/o.b,1/o.a)
     def __rtruediv__(self,o): return conv(o)/self
     def __pow__(self,n):
+        assert n>=0
         r=I(1)
         for _ in range(n): r=r*self
         return r
     def sign(self): return 1 if self.a>0 else -1 if self.b<0 else 0
+    def around(self): return float((self.a+self.b)/2)
+    def overlaps(self,o): return self.a<=o.b and o.a<=self.b
 
 def conv(o): return o if isinstance(o,I) else I(o)
-def subs(f,z):
-    r=I(0)
-    for a in s.Poly(f,X).all_coeffs(): r=r*z+Q(int(a.p),int(a.q))
-    return r
 def fq(x): return Q(int(x.p),int(x.q))
-X=s.symbols('X')
-J5=X**5-s.Rational(30,11)*X**4+s.Rational(30,11)*X**3-s.Rational(40,33)*X**2+s.Rational(5,22)*X-s.Rational(1,77)
-J6=X**6-s.Rational(42,13)*X**5+s.Rational(105,26)*X**4-s.Rational(350,143)*X**3+s.Rational(105,143)*X**2-s.Rational(14,143)*X+s.Rational(7,1716)
-for n,J in [(5,J5),(6,J6)]:
-    assert all(s.integrate(X**(j+1)*J,(X,0,1))==0 for j in range(n))
-G=s.Poly(s.cancel((J6*J5.subs(X,3*X/4)-J5*J6.subs(X,3*X/4))/X),X)
-boxes=G.intervals(eps=s.Rational(1,10**27))
-assert len(boxes)==2 and [m for _,m in boxes]==[1,1]
-# Each pair brackets one of the OTHER four roots of J6+tau J5.
-other=[[(452690,452692),(1808925,1808928),(3895188,3895191),(9667235,9667238)],
-       [(906481,906485),(2832832,2832837),(5320215,5320219),(7768751,7768755)]]
-counts=[]
-for (((a,b),_), raw) in zip(boxes,other):
-    x=I(fq(a),fq(b)); y=3*x/4
-    assert x.sign()==y.sign()==1 and subs(J5,x).sign() and subs(J5,y).sign()
-    tau=-subs(J6,x)/subs(J5,x)
-    cand=[I(Q(a,10**7),Q(b,10**7)) for a,b in raw]
-    for j,r in enumerate([x,y]+cand):
-        assert r.sign() and (1-r).sign()
-        assert all((r-q).sign() for q in ([x,y]+cand)[:j])
-    for r in cand:
-        assert (subs(J6,I(r.a))+tau*subs(J5,I(r.a))).sign()*(subs(J6,I(r.b))+tau*subs(J5,I(r.b))).sign()==-1
-    def P(q): return q*q-Q(6,5)*x*q+Q(3,10)*x*x
-    assert all(P(r).sign() and subs(J5,r).sign() for r in [x,y]+cand)
-    def R(q): return P(q)/subs(J5,q)
-    def A(t,u,w):
-        return w*(w-u)**2/(t*(t-u)**2)*(1-(1/t+2/(t-u))*(w-t))
-    c=0
-    for f,g,h in permutations(cand,3):
+def subs(f,v):
+    r=I(0)
+    for a in f.all_coeffs(): r=r*v+fq(a)
+    return r
+X,Z=s.symbols('X Z')
+J5=s.Poly(X**5-s.Rational(30,11)*X**4+s.Rational(30,11)*X**3-s.Rational(40,33)*X**2+s.Rational(5,22)*X-s.Rational(1,77),X)
+J6=s.Poly(X**6-s.Rational(42,13)*X**5+s.Rational(105,26)*X**4-s.Rational(350,143)*X**3+s.Rational(105,143)*X**2-s.Rational(14,143)*X+s.Rational(7,1716),X)
+for n,j in ((5,J5),(6,J6)):
+    assert all(s.integrate(X**(k+1)*j.as_expr(),(X,0,1))==0 for k in range(n))
+def hermite(t,u,w):
+    return w*(w-u)**2/(t*(t-u)**2)*(1-(1/t+2/(t-u))*(w-t))
+
+def exclude_reverse_triples(candidates, ratio):
+    count=0
+    for f,g,h in permutations(candidates,3):
         t,u,w=1-f,1-g,1-h
-        e1=R(h)*A(t,u,w)-R(f)*(w-u)/(t-u)
-        e2=R(h)*A(u,t,w)-R(g)*(w-t)/(u-t)
-        assert e1.sign() or e2.sign(), (f.a,g.a,h.a)
-        c+=1
-    counts.append(c)
-assert counts==[24,24]
-print('Two exact real x-isolators; four other Jacobi roots per branch; 48 ordered reverse triples excluded by interval signs.')
+        e1=ratio(h)*hermite(t,u,w)-ratio(f)*(w-u)/(t-u)
+        e2=ratio(h)*hermite(u,t,w)-ratio(g)*(w-t)/(u-t)
+        assert e1.sign() or e2.sign(), (f.around(),g.around(),h.around())
+        count+=1
+    assert count==24
+    return count
+
+def quadratic():
+    G=s.Poly(s.cancel((J6.as_expr()*J5.as_expr().subs(X,3*X/4)-J5.as_expr()*J6.as_expr().subs(X,3*X/4))/X),X)
+    boxes=G.intervals(eps=s.Rational(1,10**27))
+    assert len(boxes)==2 and [m for _,m in boxes]==[1,1]
+    # Each pair brackets one of the OTHER four roots of J6+tau J5.
+    other=[[(452690,452692),(1808925,1808928),(3895188,3895191),(9667235,9667238)],
+           [(906481,906485),(2832832,2832837),(5320215,5320219),(7768751,7768755)]]
+    counts=[]
+    for (((a,b),_), raw) in zip(boxes,other):
+        x=I(fq(a),fq(b)); y=3*x/4
+        assert x.sign()==y.sign()==1 and subs(J5,x).sign() and subs(J5,y).sign()
+        tau=-subs(J6,x)/subs(J5,x)
+        cand=[I(Q(a,10**7),Q(b,10**7)) for a,b in raw]
+        for j,r in enumerate([x,y]+cand):
+            assert r.sign() and (1-r).sign()
+            assert all((r-q).sign() for q in ([x,y]+cand)[:j])
+        for r in cand:
+            assert (subs(J6,I(r.a))+tau*subs(J5,I(r.a))).sign()*(subs(J6,I(r.b))+tau*subs(J5,I(r.b))).sign()==-1
+        def P(q): return q*q-Q(6,5)*x*q+Q(3,10)*x*x
+        assert all(P(r).sign() and subs(J5,r).sign() for r in [x,y]+cand)
+        def R(q): return P(q)/subs(J5,q)
+        counts.append(exclude_reverse_triples(cand,R))
+    assert counts==[24,24]
+    print('Two exact real x-isolators; four other Jacobi roots per branch; 48 ordered reverse triples excluded by interval signs.')
+
+def cubic():
+    D=(5*Z-2)*(7*Z-6); N=100*Z**4-460*Z**3+819*Z**2-672*Z+210
+    alpha=-2*(5*Z**2+4*Z-6)/(3*(4*Z-3))
+    fit=X**3+alpha*X**2-s.Rational(6,5)*(alpha+1)*X+s.Rational(3,10)*alpha+s.Rational(2,5)
+    J=lambda expr,end:s.integrate(expr,(X,0,end))
+    assert s.cancel(J(X*fit,1))==s.cancel(J(X**2*fit,1))==0
+    assert s.cancel(J(X*(X-1)*fit,Z))==0
+    assert s.cancel(J(X**3*fit,1)+D/(6300*(4*Z-3)))==0
+    assert s.cancel(J(X**2*(X-1)*fit,Z)-Z**4*N/(6300*(4*Z-3)))==0
+    PencilTests=[s.Poly(s.cancel((D*j.as_expr().subs(X,X*Z)+Z**3*N*j.as_expr())/(Z-1)),X,Z).clear_denoms()[1].primitive()[1].as_expr() for j in (J5,J6)]
+    sub=s.subresultants(*PencilTests,X)
+    assert [s.degree(f,X) for f in sub]==[6,5,4,3,2,1,0]
+    res=s.Poly(sub[-1],Z).primitive()[1]
+    fac=s.factor_list(res)[1]
+    assert [(f.degree(),k) for f,k in fac]==[(1,15),(6,1),(50,1)] and fac[0][0].monic().as_expr()==Z
+    f6,f50=fac[1][0],fac[2][0]
+    A,B=[s.Poly(q,Z) for q in s.Poly(sub[-2],X).all_coeffs()]
+    assert s.gcd(A,f6).degree()==0 and (B%f6).is_zero
+    assert s.gcd(A,f50).degree()==s.gcd(B,f50).degree()==0
+    A,B=A%f50,B%f50
+    boxes=f50.intervals(eps=s.Rational(1,10**240))
+    assert len(boxes)==12 and all(k==1 for _,k in boxes)
+
+    allcount=0
+    for j,((a,b),_) in enumerate(boxes):
+        z=I(fq(a),fq(b))
+        assert all((z-v).sign() for v in (0,1,Q(3,4),Q(2,5),Q(6,7)))
+        x=-subs(B,z)/subs(A,z); y=x*z
+        assert x.sign() and y.sign() and not x.overlaps(y)
+        assert subs(J5,x).sign() and subs(J5,y).sign()
+        tau=-subs(J6,x)/subs(J5,x)
+        mid=Q(round((tau.a+tau.b)/2*10**30),10**30)
+        midpoly=J6+s.Rational(mid.numerator,mid.denominator)*J5
+        near=midpoly.intervals(eps=s.Rational(1,10**20))
+        assert len(near)==6 and all(k==1 for _,k in near)
+        margin=Q(1,10**15)
+        roots=[I(fq(c)-margin,fq(d)+margin) for ((c,d),_) in near]
+        exact=[x,y]; cand=[]
+        for r in roots:
+            assert (subs(J6,I(r.a))+tau*subs(J5,I(r.a))).sign()*(subs(J6,I(r.b))+tau*subs(J5,I(r.b))).sign()==-1
+            if not r.overlaps(x) and not r.overlaps(y): cand.append(r)
+        assert sum(r.overlaps(x) for r in roots)==sum(r.overlaps(y) for r in roots)==1 and len(cand)==4
+        exact+=cand
+        for i,r in enumerate(exact):
+            assert r.sign() and (1-r).sign() and subs(J5,r).sign()
+            assert all(not r.overlaps(q) for q in exact[:i])
+        alpha=-2*(5*z**2+4*z-6)/(3*(4*z-3))
+        def p(c):
+            q=c/x
+            return q**3+alpha*q**2-Q(6,5)*(alpha+1)*q+Q(3,10)*alpha+Q(2,5)
+        assert all(p(q).sign() for q in exact)
+        ratio=lambda c:p(c)/subs(J5,c)
+        count=exclude_reverse_triples(cand,ratio)
+        print(j+1,'z,x,y:',*[f'{q.around():.9f}' for q in (z,x,y)],
+              'reverse triples excluded',count,flush=True)
+        allcount+=count
+    assert allcount==288
+    print('Resultant: zero-clock factors rejected, all 12 real cubic candidates and all 288 ordered reverse triples excluded exactly.')
+
+if __name__=='__main__':
+    quadratic()
+    cubic()

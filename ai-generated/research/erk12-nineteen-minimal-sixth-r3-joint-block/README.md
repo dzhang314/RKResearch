@@ -422,8 +422,9 @@ ordered triples by interval evaluation of these
 two relations. This is a full finite exclusion of
 the stated quadratic-fit sector, not point samples.
 Run it with `python3 q3-r3-clean-jacobi.py` (SymPy required).
-The fit of degree three is not closed here. This
-argument does not require genuine F₄ core lifts.
+The script shares the exact interval and reverse-triplet tests with
+the cubic argument below. Neither argument requires genuine
+grade-four lifts of the whole core.
 
 ### A cubic fit must add a genuine pure at grade seven
 
@@ -473,6 +474,82 @@ cubic sector must satisfy
  F_7=(U+mathbf wP_4)oplus
        mathbb Rigl(c_iJ_5(c_i)igr)_{i=1}^{19}.
 ]
-This identifies the extra grade-seven direction but does not
-exclude it. The numerical check in the preceding section is
-only used for the quadratic fit.
+
+### The same pure coefficient excludes the cubic fit
+
+The extra line above lets us compare two forward advances
+without going one grade over budget. Define
+(chi(X)coloneqq XJ_5(X)). On the clean quotient the
+genuine discrepancy (AC^3mathbf g-J(X^3P)(mathbf c))
+is a scalar multiple of (chi(mathbf c)).
+Use an actual (U) correction to clear all predecessors at the
+first nonzero clean reveal (x). Its advance lies in (F_6),
+so strictness makes that scalar times (chi(x)) equal to
+(-J(X^3P)(x)). At the second reveal (y), use the input
+(C^2(C-xI)mathbf g). Subtracting (xC^2mathbf g) and the
+new genuine (U) correction only changes the pure discrepancy
+by terms in (F_6). The *same* scalar times (chi(y)) is
+therefore (-J[X^2(X-x)P](y)). This gives
+[
+chi(x)J[X^2(X-x)P](y)=chi(y)J(X^3P)(x).
+]
+None of the prefix corrections or these comparisons divides
+by a value of (P).
+
+Write (z=y/x). The first two zero-discrepancy tests at (x)
+give, after rescaling and making it monic,
+(p(Z)=Z^3+aZ^2-	frac65(a+1)Z+	frac3{10}a+	frac25).
+The zero-discrepancy test (J[X(X-x)P](y)=0) forces
+[
+a=-rac{2(5z^2+4z-6)}{3(4z-3)}.
+]
+Here (z
+otin{0,1,3/4}): the first two exclusions are by
+distinctness and nonzero clocks, and at (z=3/4) the remaining
+linear equation in (a) has zero coefficient and nonzero
+constant. Define
+[
+egin{aligned}
+D(z)&coloneqq(5z-2)(7z-6),\
+N(z)&coloneqq100z^4-460z^3+819z^2-672z+210 .
+end{aligned}
+]
+The two rescaled primitives in the comparison have values
+(-D/[6300(4z-3)]) at (1) and
+(z^4N/[6300(4z-3)]) at (z), respectively.
+Substituting (chi=XJ_5) gives
+(D J_5(xz)+z^3N J_5(x)=0). Since (x,xz) are roots of the
+same pencil (J_6+	au J_5), the identical relation holds
+with (J_6) instead of (J_5).
+
+The [exact replay](q3-r3-clean-jacobi.py) removes the common
+factor (z-1) from each equation and eliminates (x). The
+resultant is a nonzero constant times (z^{15}H_6(z)H_{50}(z)),
+with subscripts indicating degrees. The linear subresultant
+(A(z)x+B(z)) forces (x=0) on the (H_6) factor. On
+(H_{50}), (A) does not vanish, so the replay recovers (x)
+by rational interval evaluation on all 12 simple real isolators.
+For each pencil it certifies six distinct nonzero real roots,
+including (x,y), and (P
+e0) at all six. Consequently
+(F=P Q_4) is impossible: a cubic factor of (F), which has
+seven distinct real roots, would vanish at at least two nonzero
+clean roots. This step requires no separate identity case.
+In particular (x,y) are now the first two nonzero clean reveals
+without any qualification on (P).
+
+Now (F-P Q_4) is a nonzero polynomial of degree at most
+seven vanishing at the seven head labels. This shows
+(P(0)
+e0) as well: otherwise the clean origin would also be a
+head label, where (P
+e0). The clean weight ratios are therefore
+the same (P(c)/J_5(c)) ratios derived in the quadratic case.
+For each of the 12 pencils the exact interval calculation rules out
+all 24 ordered reverse triples from the other four roots, using
+the same two Hermite equations. The 288 comparisons include
+overshooting clocks; no interval restriction on stage clocks is
+assumed. This closes the stated (r=3, Bmathbf hin K) sector
+for both fitted degrees. It is a written proof with an exact
+arithmetic replay, not a Lean proof of the sector or a new
+unrestricted ERK12 lower bound.

@@ -40,11 +40,11 @@ section Field
 variable {K : Type*} [Field K] {s p : ℕ}
 variable {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
 
-private theorem nonsingular_acWord_rank_step (h : HasACWordOrder p A b)
-    (ha : A.IsLowerTriangular) (hn : ∀ i, A i i ≠ 0) (j q : ℕ)
+private theorem acWord_rank_step_of_volterra_nullity (h : HasACWordOrder p A b)
+    {z : ℕ} (kernel : finrank K (volterra A).ker ≤ z) (j q : ℕ)
     (grade : q ≤ j+2) (paid : q+j+3 ≤ p) :
-    q+1+finrank K (acWordSpace A j) ≤ finrank K (acWordSpace A (j+2)) := by
-  exact nonsingular_rank_step_of_separation ha hn (q:=q)
+    q+1+(finrank K (acWordSpace A j)-z) ≤ finrank K (acWordSpace A (j+2)) :=
+  volterra_rank_step_of_separation kernel (q:=q)
     (volterra_acWordSpace h j (by omega))
     (coeff_separated_acWord_paid h (q:=q) (j:=j+2) (by omega) (by omega))
     (acWordMidpoint_le_wordSpace A grade)
@@ -56,27 +56,44 @@ private theorem nonsingular_acWord_rank_base (h : HasACWordOrder p A b) {a q : �
   have upper := Submodule.finrank_mono (acWordMidpoint_le_wordSpace A grade)
   omega
 
-private theorem acWord_parityCensus_le_finrank (h : HasACWordOrder p A b)
-    (ha : A.IsLowerTriangular) (hn : ∀ i, A i i ≠ 0) :
-    ∀ a, a+1 ≤ p → parityCensus p a ≤ finrank K (acWordSpace A a)
+private theorem acWord_localNullityCensus_le_finrank (h : HasACWordOrder p A b)
+    {z : ℕ} (kernel : finrank K (volterra A).ker ≤ z) :
+    ∀ a, a+1 ≤ p → localNullityCensus p z a ≤ finrank K (acWordSpace A a)
   | 0, hp => nonsingular_acWord_rank_base h (q := 0) (by decide) hp
   | 1, hp => nonsingular_acWord_rank_base h (Nat.min_le_left ..) (by omega)
   | a+2, hp => by
-    have ih := acWord_parityCensus_le_finrank h ha hn a (by omega)
+    have ih := acWord_localNullityCensus_le_finrank h kernel a (by omega)
     let q := min (a+2) (p-1-(a+2))
-    have step := nonsingular_acWord_rank_step h ha hn a q
+    have step := acWord_rank_step_of_volterra_nullity h kernel a q
       (Nat.min_le_left ..) (by dsimp [q]; omega)
-    change q+1+parityCensus p a ≤ _
+    change q+1+(localNullityCensus p z a-z) ≤ _
     omega
+
+/-- An actual kernel bound gives the sharper clipped, recentered
+parity floor using only the A,C word equations. -/
+theorem HasACWordOrder.stageFloor_of_volterra_nullity (h : HasACWordOrder p A b)
+    {z : ℕ} (kernel : finrank K (volterra A).ker ≤ z) (hp : 0 < p) :
+    localNullityCutFloor p z ≤ s := by
+  apply localNullityCutFloor_of_census hp
+  intro a paid
+  have count := (acWord_localNullityCensus_le_finrank h kernel a paid).trans (Submodule.finrank_le _)
+  simpa only [Module.finrank_fin_fun] using count
+
+/-- Every lost Volterra direction in a lower triangular tableau
+is charged to a physical zero diagonal. -/
+theorem HasACWordOrder.zero_diagonal_stageFloor_field (h : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) {z : ℕ}
+    (budget : (zeroDiagonalSites A Finset.univ).card ≤ z) (hp : 0 < p) :
+    localNullityCutFloor p z ≤ s :=
+  h.stageFloor_of_volterra_nullity ((volterra_finrank_ker_le_zeroDiagonalSites ha).trans budget) hp
 
 /-- The existing nonsingular parity floor needs only the A,C word equations. -/
 theorem HasACWordOrder.nonsingular_stageFloor_field (h : HasACWordOrder p A b)
     (ha : A.IsLowerTriangular) (hn : ∀ i, A i i ≠ 0) (hp : 0 < p) :
     nonsingularStageFloor p ≤ s := by
-  have count (a : ℕ) (paid : a+1 ≤ p) : parityCensus p a ≤ s := by
-    have z := (acWord_parityCensus_le_finrank h ha hn a paid).trans (Submodule.finrank_le _)
-    simpa only [Module.finrank_fin_fun] using z
-  exact max_le (count _ (by omega)) (count _ (by omega))
+  have hk : finrank K (volterra A).ker ≤ 0 := by
+    rw [LinearMap.ker_eq_bot.mpr (volterra_injective ha hn),finrank_bot]
+  simpa only [localNullityCutFloor_zero hp] using h.stageFloor_of_volterra_nullity hk hp
 
 end Field
 
@@ -85,16 +102,28 @@ section UnitDiagonal
 variable {R : Type*} [CommRing R] [Nontrivial R] {s p : ℕ}
 variable {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
 
-/-- Unit diagonal entries survive passage to a maximal residue field. -/
-theorem HasACWordOrder.nonsingular_stageFloor (h : HasACWordOrder p A b)
-    (ha : A.IsLowerTriangular) (hu : ∀ i, IsUnit (A i i)) (hp : 0 < p) :
-    nonsingularStageFloor p ≤ s := by
+/-- Over a ring, an exceptional set of possibly nonunit diagonal
+coordinates still pays the same floor, by residue-field descent. -/
+theorem HasACWordOrder.stageFloor_of_unit_diagonal_off (h : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (S : Finset (Fin s))
+    (units : ∀ i ∉ S, IsUnit (A i i)) (hp : 0 < p) :
+    localNullityCutFloor p S.card ≤ s := by
   obtain ⟨I, hI⟩ := Ideal.exists_maximal R
   let _ := hI
   let _ := Ideal.Quotient.field I
   let f := Ideal.Quotient.mk I
-  exact (h.map f).nonsingular_stageFloor_field (ha.map f)
-    (fun i => ((hu i).map f).ne_zero) hp
+  apply (h.map f).zero_diagonal_stageFloor_field (ha.map f) _ hp
+  apply Finset.card_le_card
+  intro i hi
+  by_contra outside
+  exact ((units i outside).map f).ne_zero (mem_zeroDiagonalSites_iff.mp hi).2
+
+/-- Unit diagonal entries survive passage to a maximal residue field. -/
+theorem HasACWordOrder.nonsingular_stageFloor (h : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (hu : ∀ i, IsUnit (A i i)) (hp : 0 < p) :
+    nonsingularStageFloor p ≤ s := by
+  simpa only [Finset.card_empty,localNullityCutFloor_zero hp] using
+    h.stageFloor_of_unit_diagonal_off ha ∅ (fun i _ => hu i) hp
 
 /-- Word order eight needs at least ten stages with unit diagonal. -/
 theorem HasACWordOrder.nonsingular_order_eight_stages (h : HasACWordOrder 8 A b)

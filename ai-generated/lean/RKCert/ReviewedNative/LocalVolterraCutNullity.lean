@@ -18,17 +18,6 @@ noncomputable section
 variable {K : Type*} [Field K] {s p k : ℕ}
 variable {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
 
-/-- The zero diagonals in a selected original-stage set. -/
-def zeroDiagonalSites (A : Matrix (Fin s) (Fin s) K) (S : Finset (Fin s)) :
-    Finset (Fin s) := by
-  classical
-  exact S.filter (fun i => A i i = 0)
-
-theorem mem_zeroDiagonalSites_iff {S : Finset (Fin s)} {i : Fin s} :
-    i ∈ zeroDiagonalSites A S ↔ i ∈ S ∧ A i i = 0 := by
-  classical
-  exact Finset.mem_filter
-
 /-- A column Volterra kernel supported outside S injects into the local
 zero-diagonal coordinates. No condition is needed on the diagonals in S. -/
 theorem volterra_column_cutKer_le_zeroSites (ha : A.IsLowerTriangular) (S : Finset (Fin s)) :
@@ -47,18 +36,12 @@ theorem volterra_column_cutKer_le_zeroSites (ha : A.IsLowerTriangular) (S : Fins
     have hz := (mem_cutZeroSpace Z (v : Fin s → K)).mp
       (show (v : Fin s → K) ∈ cutZeroSpace K Z from hv)
     apply Subtype.ext
-    funext i
-    change (v : Fin s → K) i = 0
-    induction i using Fin.strong_induction_on with
-    | _ i ih =>
-      by_cases hi : i ∈ S
-      · exact (mem_cutZeroSpace S (v : Fin s → K)).mp hs i hi
-      · by_cases hzero : A i i = 0
-        · exact hz i (mem_zeroDiagonalSites_iff.mpr
-            ⟨Finset.mem_sdiff.mpr ⟨Finset.mem_univ i,hi⟩,hzero⟩)
-        · have hv' : (volterra A) (v : Fin s → K) i = 0 := congrFun hk i
-          rw [volterra_pivot ha i _ ih] at hv'
-          exact (mul_eq_zero.mp hv').resolve_left (neg_ne_zero.mpr (pow_ne_zero 2 hzero))
+    refine volterra_eq_zero_of_zeroDiagonal ha hk ?_
+    intro i hzero
+    by_cases hi : i ∈ S
+    · exact (mem_cutZeroSpace S (v : Fin s → K)).mp hs i hi
+    · exact hz i (mem_zeroDiagonalSites_iff.mpr
+        ⟨Finset.mem_sdiff.mpr ⟨Finset.mem_univ i,hi⟩,hzero⟩)
   simpa only [Module.finrank_fintype_fun_eq_card,Fintype.card_coe] using
     LinearMap.finrank_le_finrank_of_injective hf
 

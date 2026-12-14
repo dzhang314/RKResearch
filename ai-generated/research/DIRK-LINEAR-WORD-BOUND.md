@@ -324,8 +324,15 @@ Indeed the full triangular sum on \\(0\\le t<M\\) is
 at most one. When \\(M\\le0\\), the middle clock columns alone
 give \\(s\\ge\\lceil p/2\\rceil\\).
 
-The two bounded-zero refinements are written deductions from the
-shared proofs; the \\(z=0\\) parity theorem was already Lean-checked.
+The [bounded-zero parity theorem](../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean)
+is Lean-checked on 4.34.1 and 4.36.0. Both the nonsingular case and the
+existing masked nullity argument reuse its rank and counting lemmas.
+The field theorem charges zero diagonals; over a nonzero commutative
+ring it charges the sites whose diagonals are not known to be units,
+by passage to a maximal residue field. The
+[typed audit](../lean/AuditNonsingularACWordStageFloor.lean) checks
+6,344 at order 256 with at most sixteen exceptional sites.
+The plateau and position-sensitive refinements below are written deductions.
 At \\(p=256,z=16\\) parity gives 6,344 and plateaus give 4,300.
 At \\(z=78\\) the plateau count gives 1,585, exceeding the parity
 bound of 1,353 and the unconditional 1,312. These results do not

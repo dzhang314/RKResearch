@@ -217,63 +217,6 @@ private theorem paidMaskRankCensus_full (m z : ℕ) :
   | r+2 => by
       simp only [paidMaskRankCensus,localNullityCensus,paidMaskWidth,paidMaskRankCensus_full m z r]
 
-/-- Numeric part of the local-nullity floor. It is exposed here without
-changing the original two-charge leaf, whose private optimization was
-coupled to that particular packet. -/
-theorem localNullityCutFloor_of_census {m z N : ℕ} (hm : 0 < m)
-    (count : ∀ r, r+1 ≤ m → localNullityCensus m z r ≤ N) :
-    localNullityCutFloor m z ≤ N := by
-  have hw (r : ℕ) : paidMaskWidth m r ≤ localNullityCensus m z r := by
-    cases r with
-    | zero => simpa only [paidMaskWidth,Nat.zero_min,zero_add,localNullityCensus] using (le_refl 1)
-    | succ r =>
-      cases r with
-      | zero =>
-        change min 1 (m-1-1)+1 ≤ min 1 (m-2)+1
-        rw [show m-1-1 = m-2 by omega]
-      | succ r =>
-        change paidMaskWidth m (r+2) ≤ paidMaskWidth m (r+2) + (localNullityCensus m z r-z)
-        omega
-  by_cases hcut : 2*z < m
-  · let u := m-2*z
-    have hu : 0 < u := by dsimp [u]; omega
-    have hshift (r : ℕ) (hr : r+1 ≤ u) : paidMaskWidth m (r+z) = z+paidMaskWidth u r := by
-      change min (r+z) (m-1-(r+z))+1 = z+(min r (u-1-r)+1)
-      dsimp [u] at hr ⊢
-      omega
-    have hinner : ∀ r, r+1 ≤ u → z+parityCensus u r ≤ localNullityCensus m z (r+z) := by
-      intro r
-      induction r using Nat.twoStepInduction with
-      | zero =>
-        intro hr
-        have e := (hshift 0 hr).symm.le.trans (hw (0+z))
-        simpa only [paidMaskWidth,Nat.zero_min,zero_add,parityCensus] using e
-      | one =>
-        intro hr
-        have e := (hshift 1 hr).symm.le.trans (hw (1+z))
-        have he : u-1-1 = u-2 := by omega
-        simpa only [paidMaskWidth,he,parityCensus] using e
-      | more r ih _ =>
-        intro hr
-        have hb := ih (by omega)
-        rw [show r+2+z = (r+z)+2 by omega,localNullityCensus,
-          show (r+z)+2 = r+2+z by omega,hshift (r+2) hr]
-        have he : parityCensus u (r+2) = paidMaskWidth u (r+2)+parityCensus u r := rfl
-        omega
-    have bounds (r : ℕ) (hr : r+1 ≤ u) : z+parityCensus u r ≤ N :=
-      (hinner r hr).trans (count (r+z) (by dsimp [u] at hr; omega))
-    rw [localNullityCutFloor,if_pos hcut]
-    change z + max (parityCensus u (u-1)) (parityCensus u (u-2)) ≤ N
-    cases le_total (parityCensus u (u-2)) (parityCensus u (u-1)) with
-    | inl h => rw [max_eq_left h]; exact bounds _ (by omega)
-    | inr h => rw [max_eq_right h]; exact bounds _ (by omega)
-  · let j := (m-1)/2
-    have hj := (hw j).trans (count j (by dsimp [j]; omega))
-    change min j (m-1-j)+1 ≤ N at hj
-    rw [localNullityCutFloor,if_neg hcut]
-    dsimp [j] at hj
-    omega
-
 /-- Full Hankel injection through each paid width gives the closed
 local-nullity floor for the one-charge effective order. -/
 theorem maskedParityPacket_oneCharge_cut_floor

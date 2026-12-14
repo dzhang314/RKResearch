@@ -106,6 +106,28 @@ theorem volterra_support_pivot (ha : A.IsLowerTriangular) (i : Fin s) (v : Fin s
 
 end Triangular
 
+section RankNullity
+variable {K : Type*} [Field K] {V : Type*} [AddCommGroup V] [Module K V]
+variable [FiniteDimensional K V]
+
+/-- Rank-nullity on a selected domain, with the kernel left in the
+original coordinates. This is independent of invariance. -/
+theorem finrank_map_add_localKer (T : V →ₗ[K] V) (W : Submodule K V) :
+    finrank K (W.map T) + finrank K (W ⊓ T.ker : Submodule K V) = finrank K W := by
+  let f := T.comp W.subtype
+  have hr : f.range = W.map T := by
+    dsimp only [f]
+    rw [LinearMap.range_comp,Submodule.range_subtype]
+  have hk : f.ker.map W.subtype = W ⊓ T.ker := by
+    dsimp only [f]
+    rw [LinearMap.ker_comp,Submodule.map_comap_subtype]
+  have hd := f.finrank_range_add_finrank_ker
+  rw [hr] at hd
+  rw [← hk,Submodule.finrank_map_subtype_eq]
+  exact hd
+
+end RankNullity
+
 section Field
 
 variable {K : Type*} [Field K] {s p : ℕ}
@@ -115,17 +137,69 @@ theorem volterra_pivot (ha : A.IsLowerTriangular) (i : Fin s) (v : Fin s → K)
     (hv : ∀ j, j < i → v j = 0) : volterra A v i = -(A i i)^2 * v i :=
   (volterra_support_pivot ha i v hv).2
 
-/-- The diagonal entries may differ. -/
-theorem volterra_injective (ha : A.IsLowerTriangular) (hn : ∀ i, A i i ≠ 0) :
-    Function.Injective (volterra A) := by
-  apply (injective_iff_map_eq_zero _).mpr
-  intro v h
+/-- The zero diagonals in a selected original-stage set. -/
+noncomputable def zeroDiagonalSites (A : Matrix (Fin s) (Fin s) K) (S : Finset (Fin s)) :
+    Finset (Fin s) := by
+  classical
+  exact S.filter (fun i => A i i = 0)
+
+theorem mem_zeroDiagonalSites_iff {S : Finset (Fin s)} {i : Fin s} :
+    i ∈ zeroDiagonalSites A S ↔ i ∈ S ∧ A i i = 0 := by
+  classical
+  exact Finset.mem_filter
+
+/-- A Volterra kernel vector is determined by its zero-diagonal reads. -/
+theorem volterra_eq_zero_of_zeroDiagonal (ha : A.IsLowerTriangular) {v : Fin s → K}
+    (hv : volterra A v = 0) (hz : ∀ i, A i i = 0 → v i = 0) : v = 0 := by
   ext i
   induction i using Fin.strong_induction_on with
   | _ i ih =>
-    have z := congrFun h i
-    rw [volterra_pivot ha i v ih] at z
-    simpa [hn i] using z
+    by_cases hi : A i i = 0
+    · exact hz i hi
+    · have z := congrFun hv i
+      rw [volterra_pivot ha i v ih] at z
+      simpa [hi] using z
+
+/-- The physical zero-diagonal coordinates bound the global nullity. -/
+theorem volterra_finrank_ker_le_zeroDiagonalSites (ha : A.IsLowerTriangular) :
+    finrank K (volterra A).ker ≤ (zeroDiagonalSites A Finset.univ).card := by
+  let V := (volterra A).ker
+  let S := zeroDiagonalSites A Finset.univ
+  let f : V →ₗ[K] (S → K) :=
+    (LinearMap.pi (fun i : S => LinearMap.proj i.val)).comp V.subtype
+  have hf : Function.Injective f := by
+    apply (injective_iff_map_eq_zero _).mpr
+    intro v hv
+    apply Subtype.ext
+    have hk : volterra A (v : Fin s → K) = 0 := v.property
+    refine volterra_eq_zero_of_zeroDiagonal ha hk ?_
+    intro i hi
+    let j : S := ⟨i,mem_zeroDiagonalSites_iff.mpr ⟨Finset.mem_univ i,hi⟩⟩
+    exact congrFun hv j
+  simpa only [Module.finrank_fintype_fun_eq_card,Fintype.card_coe] using
+    LinearMap.finrank_le_finrank_of_injective hf
+
+/-- The diagonal entries may differ. -/
+theorem volterra_injective (ha : A.IsLowerTriangular) (hn : ∀ i, A i i ≠ 0) :
+    Function.Injective (volterra A) :=
+  (injective_iff_map_eq_zero _).mpr fun _ hv =>
+    volterra_eq_zero_of_zeroDiagonal ha hv (fun i hi => (hn i hi).elim)
+
+/-- Paid separated clocks are added to the image after debiting the
+kernel bound on the same domain. Use the exact nullity when it is known. -/
+theorem volterra_rank_step_of_separation {z q : ℕ} {F Z E : Submodule K (Fin s → K)}
+    (kernel : finrank K (volterra A).ker ≤ z)
+    (image : F ≤ Z.comap (volterra A))
+    (sep : ∀ a, coeffEval A q a ∈ Z → a = 0)
+    (inside : (coeffEval A q).range ⊔ Z ≤ E) :
+    q+1+(finrank K F-z) ≤ finrank K E := by
+  have rank := finrank_map_add_localKer (volterra A) F
+  have loss := (Submodule.finrank_mono (inf_le_right :
+    F ⊓ (volterra A).ker ≤ (volterra A).ker)).trans kernel
+  have low := Submodule.finrank_mono (Submodule.map_le_iff_le_comap.mpr image)
+  have high := Submodule.finrank_mono inside
+  rw [finrank_range_sup_eq_of_separation (coeffEval A q) Z sep] at high
+  omega
 
 /-- Count the old columns through the injective commutator and adjoin
 the separated clock columns. No equality of the containing spaces is needed. -/
@@ -135,16 +209,9 @@ theorem nonsingular_rank_step_of_separation (ha : A.IsLowerTriangular)
     (sep : ∀ a, coeffEval A q a ∈ Z → a = 0)
     (inside : (coeffEval A q).range ⊔ Z ≤ E) :
     q+1+finrank K F ≤ finrank K E := by
-  let e : (Fin s → K) ≃ₗ[K] (Fin s → K) :=
-    LinearEquiv.ofBijective (volterra A)
-      ⟨volterra_injective ha hn, LinearMap.surjective_of_injective (volterra_injective ha hn)⟩
-  have dim : finrank K (F.map (volterra A)) = finrank K F := e.finrank_map_eq _
-  have low : finrank K (F.map (volterra A)) ≤ finrank K Z :=
-    Submodule.finrank_mono (Submodule.map_le_iff_le_comap.mpr image)
-  have high := Submodule.finrank_mono inside
-  rw [dim] at low
-  rw [finrank_range_sup_eq_of_separation (coeffEval A q) Z sep] at high
-  exact (Nat.add_le_add le_rfl low).trans high
+  have hk : finrank K (volterra A).ker ≤ 0 := by
+    rw [LinearMap.ker_eq_bot.mpr (volterra_injective ha hn),finrank_bot]
+  simpa only [Nat.sub_zero] using volterra_rank_step_of_separation hk image sep inside
 
 /-- Paid clock columns and the commutator image are independent inside the native grade. -/
 theorem nonsingular_rank_step (ho : HasOrder p A b) (ha : A.IsLowerTriangular)
@@ -207,6 +274,88 @@ theorem finrank_eq_of_tight_parity_end (ho : HasOrder p A b)
 /-- The larger of the two parity counts, valid at every positive order. -/
 def nonsingularStageFloor (p : ℕ) : ℕ :=
   max (parityCensus p (p-1)) (parityCensus p (p-2))
+
+/-- Width of an affordable full shifted clock block. -/
+abbrev paidMaskWidth (m r : ℕ) := min r (m-1-r)+1
+
+/-- Grade-by-grade lower rank under a uniform upper bound on the
+kernel intersection. Natural subtraction is the exact clipping. -/
+def localNullityCensus (m z : ℕ) : ℕ → ℕ
+  | 0 => 1
+  | 1 => min 1 (m-2)+1
+  | r+2 => paidMaskWidth m (r+2) + (localNullityCensus m z r-z)
+
+/-- Closed optimized uniform loss bound, at positive effective m. -/
+def localNullityCutFloor (m z : ℕ) : ℕ :=
+  if 2*z < m then z+nonsingularStageFloor (m-2*z) else (m+1)/2
+
+theorem localNullityCutFloor_zero {m : ℕ} (hm : 0 < m) :
+    localNullityCutFloor m 0 = nonsingularStageFloor m := by
+  simp [localNullityCutFloor,hm]
+
+private theorem width_le_localNullityCensus (m z r : ℕ) :
+    paidMaskWidth m r ≤ localNullityCensus m z r := by
+  cases r with
+  | zero => simp only [paidMaskWidth,Nat.zero_min,zero_add,localNullityCensus,le_rfl]
+  | succ r =>
+    cases r with
+    | zero =>
+      change min 1 (m-1-1)+1 ≤ min 1 (m-2)+1
+      rw [show m-1-1 = m-2 by omega]
+    | succ r =>
+      change paidMaskWidth m (r+2) ≤
+        paidMaskWidth m (r+2) + (localNullityCensus m z r-z)
+      omega
+
+private theorem maskWidth_shift (m z r : ℕ) (hr : r+1 ≤ m-2*z) :
+    paidMaskWidth m (r+z) = z+paidMaskWidth (m-2*z) r := by
+  change min (r+z) (m-1-(r+z))+1 = z+(min r (m-2*z-1-r)+1)
+  omega
+
+private theorem localNullityCensus_inner (m z : ℕ) :
+    ∀ r, r+1 ≤ m-2*z →
+      z+parityCensus (m-2*z) r ≤ localNullityCensus m z (r+z)
+  | 0, hr => by
+      have h := width_le_localNullityCensus m z (0+z)
+      rw [maskWidth_shift m z 0 hr] at h
+      simpa only [paidMaskWidth,Nat.zero_min,zero_add,parityCensus] using h
+  | 1, hr => by
+      have h := width_le_localNullityCensus m z (1+z)
+      rw [maskWidth_shift m z 1 hr] at h
+      have he : m-2*z-1-1 = m-2*z-2 := by omega
+      simpa only [paidMaskWidth,he,parityCensus] using h
+  | r+2, hr => by
+      have h := localNullityCensus_inner m z r (by omega)
+      rw [show r+2+z = (r+z)+2 by omega,localNullityCensus,
+        show (r+z)+2 = r+2+z by omega,maskWidth_shift m z (r+2) hr]
+      have he : parityCensus (m-2*z) (r+2) =
+        paidMaskWidth (m-2*z) (r+2)+parityCensus (m-2*z) r := rfl
+      omega
+
+/-- The common arithmetic count for both masked and unmasked Volterra packets. -/
+theorem localNullityCutFloor_of_census {m z N : ℕ} (hm : 0 < m)
+    (count : ∀ r, r+1 ≤ m → localNullityCensus m z r ≤ N) :
+    localNullityCutFloor m z ≤ N := by
+  by_cases hcut : 2*z < m
+  · let u := m-2*z
+    have hu : 0 < u := by dsimp [u]; omega
+    have h₁ := (localNullityCensus_inner m z (u-1) (by omega)).trans
+      (count (u-1+z) (by dsimp [u]; omega))
+    have h₂ := (localNullityCensus_inner m z (u-2) (by omega)).trans
+      (count (u-2+z) (by dsimp [u]; omega))
+    rw [localNullityCutFloor,ite_eq_left hcut]
+    change z + max (parityCensus u (u-1)) (parityCensus u (u-2)) ≤ _
+    rcases le_total (parityCensus u (u-2)) (parityCensus u (u-1)) with hh | hh
+    · rw [max_eq_left hh]
+      exact h₁
+    · rw [max_eq_right hh]
+      exact h₂
+  · let j := (m-1)/2
+    have hJ := (width_le_localNullityCensus m z j).trans (count j (by dsimp [j]; omega))
+    rw [localNullityCutFloor,ite_eq_right hcut]
+    change min j (m-1-j)+1 ≤ _ at hJ
+    dsimp [j] at hJ
+    omega
 
 theorem nonsingular_stageFloor_field (ho : HasOrder p A b) (ha : A.IsLowerTriangular)
     (hn : ∀ i, A i i ≠ 0) (hp : 0 < p) : nonsingularStageFloor p ≤ s := by

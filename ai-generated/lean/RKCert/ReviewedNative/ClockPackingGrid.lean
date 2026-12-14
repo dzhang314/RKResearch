@@ -31,6 +31,32 @@ private theorem seedRight_eq (n s : ℕ) :
 
 variable {ι : Type*} [Fintype ι] [LinearOrder K] [IsStrictOrderedRing K]
 
+private theorem scaleClock_sep {i j : ℕ} (h : i < j) :
+    2*(scaleClock j : K) ≤ scaleClock i/4 := by
+  have small : (scaleClock j : K) ≤ 1/(8:K)^(i+1) :=
+    one_div_pow_le_one_div_pow_of_le (by norm_num) (Nat.succ_le_of_lt h)
+  rw [pow_succ, ← div_div] at small
+  change (scaleClock j : K) ≤ scaleClock i/8 at small
+  linarith only [small]
+
+/-- The anchor j = 0 needs no scale witness. -/
+theorem scaleClock_bounds {J D : ℕ} (groups : 8^J ≤ D) (j : Fin (J+1)) :
+    1/(D:K) ≤ scaleClock j.val ∧ (0 < j.val → 2*(scaleClock j.val : K) ≤ 1) := by
+  have bound : (8:K)^J ≤ (D:K) := by exact_mod_cast groups
+  exact ⟨one_div_le_one_div_of_le (pow_pos (by norm_num : (0:K) < 8) _)
+    ((pow_le_pow_right₀ (by norm_num) (Nat.le_of_lt_succ j.isLt)).trans bound),
+    fun hj => (scaleClock_sep (K := K) hj).trans (by norm_num [scaleClock])⟩
+
+theorem seedRight_le_one {N : ℕ} (s : Fin (N/64)) : (seedRight N s.val : K) ≤ 1 := by
+  have ticks : (s.val+1)*64 ≤ N :=
+    (Nat.mul_le_mul_right 64 (Nat.succ_le_of_lt s.isLt)).trans (Nat.div_mul_le_self N 64)
+  have npos : 0 < (N:K) := by exact_mod_cast (show 0 < N by omega)
+  have ticks' : ((s.val:K)+1)*64 ≤ (N:K) := by exact_mod_cast ticks
+  have q : (40*(s.val:K)+40)/(N:K) ≤ 5/8 :=
+    (div_le_iff₀ npos).mpr (by linarith only [ticks'])
+  rw [seedRight_eq]
+  linarith only [q]
+
 theorem clock_count_of_geometric_hits (c : ι → K) (R : ℕ → ι → Prop) (E : Finset K)
     {T D N J : ℕ} (hD : 512 ≤ D) (hDN : D ≤ N) (hJ : 8^J ≤ D)
     {δ : K} (hδ : δ ≤ 1/(8*(D:K)))
@@ -47,46 +73,29 @@ theorem clock_count_of_geometric_hits (c : ι → K) (R : ℕ → ι → Prop) (
       ∃ z, R (k+1) z ∧ c z ∈ Set.Ioo l r) :
     (T*((J+1)*(N/64))-E.card)*(D/2+1) ≤ Fintype.card ι := by
   have dK : (512 : K) ≤ (D : K) := by exact_mod_cast hD
-  have nK : (512 : K) ≤ (N : K) := dK.trans (Nat.cast_le.mpr hDN)
   have dpos : 0 < (D : K) := by linarith
-  have npos : 0 < (N : K) := by linarith
+  have npos : 0 < (N : K) := dpos.trans_le (Nat.cast_le.mpr hDN)
   have delta : δ ≤ 1 := hδ.trans ((div_le_iff₀ (mul_pos (by norm_num) dpos)).mpr (by
     linarith only [dK]))
   let α (g : Fin (J+1)) : K := scaleClock g.val
   let Lo (g : Fin (J+1)) : K := α g / 4
   let Hi (g : Fin (J+1)) : K := if g.val = 0 then 1 else 2*α g
-  have p8 (g : Fin (J+1)) : 0 < (8 : K)^g.val := pow_pos (by norm_num) _
-  have apos (g : Fin (J+1)) : 0 < α g := one_div_pos.mpr (p8 g)
-  have lower_scale (g : Fin (J+1)) : 1/(D:K) ≤ α g := by
-    have bound : (8:K)^J ≤ (D:K) := by exact_mod_cast hJ
-    exact one_div_le_one_div_of_le (p8 g)
-      ((pow_le_pow_right₀ (by norm_num) (Nat.le_of_lt_succ g.isLt)).trans bound)
+  have apos (g : Fin (J+1)) : 0 < α g := one_div_pos.mpr (pow_pos (by norm_num : (0:K) < 8) _)
   have group (g : Fin (J+1)) : δ ≤ Lo g ∧ Hi g ≤ 1 := by
+    obtain ⟨lo,hi⟩ := scaleClock_bounds (K := K) hJ g
     constructor
     · calc
         δ ≤ 1/(8*(D:K)) := hδ
         _ = (1/(D:K))/8 := by rw [div_div, mul_comm (8:K)]
-        _ ≤ α g/8 := div_le_div_of_nonneg_right (lower_scale g) (by norm_num)
+        _ ≤ α g/8 := div_le_div_of_nonneg_right lo (by norm_num)
         _ ≤ Lo g := by dsimp only [Lo]; linarith only [(apos g).le]
     · by_cases g0 : g.val = 0
       · simp only [Hi, ite_eq_left g0, le_refl]
-      · have small : α g ≤ 1/8 := by
-          simpa only [α, scaleClock, pow_one] using
-            (one_div_pow_le_one_div_pow_of_le (a := (8:K)) (by norm_num)
-              (show 1 ≤ g.val by omega))
-        dsimp only [Hi]
-        rw [ite_eq_right g0]
-        linarith only [small]
+      · simpa only [Hi, ite_eq_right g0, α] using hi (Nat.pos_of_ne_zero g0)
   have group_sep (g h : Fin (J+1)) (gh : g < h) : Hi h ≤ Lo g := by
-    have gh' : g.val+1 ≤ h.val := Nat.succ_le_of_lt gh
     have h0 : h.val ≠ 0 := by omega
-    have small : α h ≤ (1:K)/(8:K)^(g.val+1) :=
-      one_div_pow_le_one_div_pow_of_le (by norm_num) gh'
-    rw [pow_succ, ← div_div] at small
-    change α h ≤ α g/8 at small
-    dsimp only [Hi, Lo]
-    rw [ite_eq_right h0]
-    linarith only [small]
+    simpa only [Hi, Lo, ite_eq_right h0, α] using
+      scaleClock_sep (K := K) (show g.val < h.val from gh)
   have drift : ((D/2 : ℕ):K)*tapLoss N ≤ 32/(N:K) := by
     have steps : (D/2)*2 ≤ N := (Nat.div_mul_le_self D 2).trans hDN
     have steps' : ((D/2 : ℕ):K)*2 ≤ (N:K) := by exact_mod_cast steps
@@ -100,16 +109,8 @@ theorem clock_count_of_geometric_hits (c : ι → K) (R : ℕ → ι → Prop) (
   let b (s : Fin (N/64)) : K := seedRight N s.val
   have seed (s : Fin (N/64)) : (1/4 : K) ≤ l s ∧
       l s+((D/2 : ℕ):K)*tapLoss N ≤ a s ∧ b s ≤ 1 := by
-    refine ⟨le_add_of_nonneg_right (div_nonneg (mul_nonneg (by norm_num) (Nat.cast_nonneg _)) npos.le),
-      add_le_add_right drift _, ?_⟩
-    have ticks : (s.val+1)*64 ≤ N :=
-      (Nat.mul_le_mul_right 64 (Nat.succ_le_of_lt s.isLt)).trans (Nat.div_mul_le_self N 64)
-    have ticks' : ((s.val:K)+1)*64 ≤ (N:K) := by exact_mod_cast ticks
-    have q : (40*(s.val:K)+40)/(N:K) ≤ 5/8 :=
-      (div_le_iff₀ npos).mpr (by linarith only [ticks'])
-    change seedRight N s.val ≤ (1:K)
-    rw [seedRight_eq]
-    linarith only [q]
+    exact ⟨le_add_of_nonneg_right (div_nonneg (mul_nonneg (by norm_num) (Nat.cast_nonneg _)) npos.le),
+      add_le_add_right drift _, seedRight_le_one s⟩
   have seed_sep (s t : Fin (N/64)) (st : s < t) : b s ≤ l t := by
     have st' : s.val+1 ≤ t.val := Nat.succ_le_of_lt st
     have h : (s.val:K)+1 ≤ (t.val:K) := by exact_mod_cast st'

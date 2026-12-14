@@ -192,8 +192,8 @@ order certificate for a single tableau.
 The [complementary kernel argument](research/DIRK-COMPLEMENTARY-ZERO-COUNT.md)
 pairs forward and backward increments at complementary grades. A support cut
 makes both rank losses draw from a single budget of zero diagonal sites.
-The same Hilbert pairing rules out disjoint models and, in even order,
-models touching at one stage. This is a conditional field bound with a
+One primitive clears the possible contact at the cut. Two Cauchy matrices
+then separate the scalar models at a broader range of grades on both parities. This is a conditional field bound with a
 residue-field transfer, not a change to the unrestricted DIRK bound.
 
 The [balanced rank argument](research/DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends) applies the same compression to the forward weight vectors and the backward linear functionals. The polynomial pairing is the integral of the forward model against the reflected backward model. It makes each backward defect annihilate the forward span at the middle cut, so the two ranks add without counting any auxiliary coordinate.

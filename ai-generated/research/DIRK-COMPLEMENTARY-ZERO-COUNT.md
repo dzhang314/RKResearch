@@ -7,15 +7,12 @@ For a lower triangular tableau of linear word order \(p\ge4\) over a field, let 
  q=\lfloor p/2\rfloor,\qquad v=p-1-q,\qquad
  r=p\bmod 2,\qquad b_0=1+r,\qquad m=\lfloor(q-2)/2\rfloor.
 \]
-Then
+The zero diagonal sites must satisfy
 \[
- \boxed{\displaystyle s\ \ge\ v+2+m\,(v+2-r-Z)_+.} \tag{1}
+ \boxed{\displaystyle Z\ \ge\ 2p/3-O(p^{3/4})\qquad
+     \text{if }s=O(p^{3/2}).}                                      \tag{1}
 \]
-At \(p=256,\ Z\le78\), this gives **3,342 stages**: \(129+63\cdot51\). It is a conditional bound, not a change to the unrestricted 1,312. Since \(m=p/4+O(1)\), a family with \(s\le(C+o(1))p^{3/2}\) must have
-\[
-               Z\ge p/2-(4C+o(1))\sqrt p .
-\]
-In particular the deficit below half the order is \(O(\sqrt p)\), not merely \(O(p^{3/4})\).
+The argument pairs losses in the two kernels at carefully chosen grades. At \(p=256,\ Z\le78\), it gives **3,808 stages**. This is a conditional bound, not a change to the unrestricted 1,312.
 
 **The two-grade step.** Use the [two physical filtrations](DIRK-LINEAR-WORD-BOUND.md#pairing-the-two-filtrations), with data \((T,D,g)=(A,C,\mathbf1)\) and \((A^{\mathsf T},I-C,\mathbf b)\), respectively. Let \(E_j^\pm\) denote the stage-vector spaces, \(F_j^\pm\) their pure defects and \(f_j^\pm=\dim F_j^\pm\). Through grade \(j\le v\), the scalar model of a vector is unique. Indeed, a polynomial representing zero pairs to zero against all opposite clock polynomials of degree at most \(j\), and the Hilbert matrix is nonsingular since \(2j+1\le p\). Every monomial is represented, so \(\dim E_j^\pm=f_j^\pm+j+1\).
 
@@ -30,10 +27,11 @@ and the one-grade closure of defects. No reverse tableau or division by a weight
                   f_{h+2}^\pm-f_h^\pm\ \ge\ h+1-\nu_h^\pm .        \tag{2}
 \]
 
-**A common support cut.** For \(h+\ell=v\), put
+**A common support cut.** Let \(h,\ell\le v\) and put
 \(X=E_h^+\cap\ker K,\ Y=E_\ell^-\cap\ker K^{\mathsf T}\). We claim
 \[
-                         \dim X+\dim Y\le Z+r .                     \tag{3}
+        h+\ell+\max(h,\ell)\le p-2
+        \quad\Longrightarrow\quad \dim X+\dim Y\le Z .              \tag{3}
 \]
 Cut the physical stages into a prefix \(P\) and suffix \(S\), allowing either to be empty. Write \(c=\dim(X|_P),\ d=\dim(Y|_S)\). The subspace of \(X\) supported on \(S\) has dimension \(\dim X-c\). Its pure part restricts injectively into
 \[
@@ -41,26 +39,71 @@ Cut the physical stages into a prefix \(P\) and suffix \(S\), allowing either to
 \]
 where \(K_S=K[S,S]\). Indeed a pure vector pairs to zero with all of \(Y\). Also \(Y|_S\subseteq\ker K_S^{\mathsf T}\) by triangularity, so \((Y|_S)^\perp\) contains \(\operatorname{im}K_S\). Thus \(K_S\) on this orthogonal complement has rank at least \(\operatorname{rank} K_S^2\ge |S|-Z_S\), by the triangular minor on the nonzero diagonal sites. Here \(Z_S\) counts the zeros of \(A\) on \(S\), since \(K_{ii}=-a_{ii}^2\). The pure part therefore has dimension at most \(Z_S-d\).
 
-Symmetrically, the pure part of \(Y\) supported on \(P\) has dimension at most \(Z_P-c\). Consequently the dimensions of the scalar models of suffix-supported \(X\) and prefix-supported \(Y\) sum to at least \(\dim X+\dim Y-Z\) at **every** cut. Moving a cut one stage changes each dimension by at most one, because imposing one more zero coordinate costs at most one dimension before applying the scalar-model map.
+Symmetrically, the pure part of \(Y\) supported on \(P\) has dimension at most \(Z_P-c\). Consequently the dimensions of the scalar models of suffix-supported \(X\) and prefix-supported \(Y\) sum to at least \(\dim X+\dim Y-Z\) at **every** cut.
 
-If the excess is positive, take the first cut at which the prefix model space is nonzero. Such a cut exists by taking the full prefix. For excess at least two, the suffix model space is also nonzero there. Take corresponding vectors with models \(u(x),w(y)\ne0\). They are disjointly supported, hence
+If the excess is positive, take the first cut at which the prefix model space is nonzero. Such a cut exists by taking the full prefix. Take a prefix vector with nonzero model \(w(y)\) at this cut and a suffix vector with nonzero model \(u(x)\) at the preceding cut. Their supports can meet only at the newly included stage \(i\). Since \(K\mathbf u=0\) and \(\mathbf u\) vanishes before \(i\), we have \(-a_{ii}^2 u_i=0\); thus \(AP(C)\mathbf u\) vanishes through \(i\) for any polynomial \(P\).
+
+**Why one primitive separates the models.** Put \(L=p-2-h-\ell\ge\max(h,\ell)\). For \(0\le b\le n\le L\), disjoint support and the word pairing give
 \[
-                     \int_0^1 u(x)w(1-x)P(x)\,dx=0
-                          \qquad(\deg P\le v).
+ \begin{aligned}
+ 0&=\mathbf w^{\mathsf T}(I-C)^b A(I-C)^{n-b}\mathbf u\\
+  &=\sum_{j\in \mathcal J}\frac{w_j}{j+b+1}
+       \int_0^1 u(x)(1-x)^{n+1+j}\,dx ,
+ \end{aligned}                                                     \tag{4}
 \]
-Clock multiplication preserves support, and \(h+\ell+v=2v\le p-1\). The product has degree at most \(v\), so the nonsingular Hilbert matrix forces it to vanish, a contradiction.
+where \(w(y)=\sum_{j\in \mathcal J} w_j y^j\) has nonzero coefficients on \(\mathcal J\).
+Indeed, transfer the primitive to the reflected side: \(J y^{j+b}=y^{j+b+1}/(j+b+1)\). The total grade is \(h+\ell+n+1\le p-1\).
 
-For even \(p\), even excess one is impossible. At the preceding cut the suffix space has a nonzero model \(u\); take \(w\ne0\) from the first cut as before. The supports now touch at most at the newly included stage \(i\). The right vector \(\mathbf u\) vanishes before \(i\); \(K\mathbf u=0\) gives \(-a_{ii}^2u_i=0\), so \(A\mathbf u\) vanishes through \(i\). Thus the same integral is zero with \(u\) replaced by \(Ju\). This costs \(2v+1=p-1\). Now \((Ju)(x)w(1-x)=xQ(x)\) for \(\deg Q\le v\). The shifted Hilbert matrix \((1/(i+j+2))_{0\le i,j\le v}\) is nonsingular, since \(2v+2=p\). This is impossible: \(Ju\ne0\) and the field polynomial ring has no zero divisors. This proves (3).
+Let \(t=|\mathcal J|\le\ell+1\le L+1\). For every \(n=t-1,\ldots,L\), take \(b=0,\ldots,t-1\). The Cauchy matrix in \(b,j\) is nonsingular, so all moments displayed in (4) vanish. Their exponents run through
+\[
+                       \bigcup_{j\in \mathcal J}[t+j,L+1+j]\cap\mathbb Z .
+\]
+The first interval has \(L-t+2\) exponents and each later interval contributes at least its new maximum. Thus there are at least \(L+1\ge h+1\) different exponents. Expand \(u(x)\) in powers of \(1-x\) through degree \(h\). Any \(h+1\) of these moment equations form another nonsingular Cauchy system, forcing \(u=0\), a contradiction. Both matrices use only positive denominators and nonzero index differences of absolute value at most \(p\); the largest possible denominator in the second is \(L+1+\ell+h+1=p\). This proves (3) without a parity exception.
 
 **Pair increments in opposite order.** The [physical middle budget](../lean/RKCert/ReviewedNative/ACWordDIRKUniform.lean) (\(\texttt{physical_rank_budget}\), \(e=0,\ n=v-1\)) is
 \[
                  s\ge v+2+(f_q^+-f_2^+)+(f_v^--f_{b_0}^-).
 \]
-Here the reverse Lean index is one below the physical grade. Pair the forward increment starting at \(h=2+2i\) with the backward increment starting at \(\ell=v-2-2i\), for \(0\le i<m\). They are disjoint two-grade increments in each filtration; they need not be visited in the same order. Each pair gains at least \(v+2-Z-r\) by (2) and (3), and at least zero by monotonicity. Any unpaired increments are nonnegative. This gives (1).
+Here the reverse Lean index is one below the physical grade. For any disjoint two-grade increments in each filtration, pair the forward start \(h\) with a backward start \(\ell\) satisfying (3). By (2) and (3), their combined gain is at least \(h+\ell+2-Z\). Each separate two-grade step also gains at least \(h+1-Z\) or \(\ell+1-Z\) by (2) and triangularity. A [chronological step](../lean/RKCert/ReviewedNative/Chronological/WordRankStep.lean) ending at \(j\) gains at least \(k_j=\max\{k\ge0:2k^2+k\le j\}\). These alternatives may be maximized on the same interval, but not added there.
 
-One can retain the [chronological steps](../lean/RKCert/ReviewedNative/Chronological/WordRankStep.lean) by taking the maximum for each pair with \(k_{h+1}+k_{h+2}+k_{\ell+1}+k_{\ell+2}\), where \(k_j=\max\{k\ge0:2k^2+k\le j\}\). If \(q-2\) is odd, add \(k_q+k_{b_0+1}\) for the two leftover one-grade steps. In particular \(k_1=k_2=0,\ k_3=1,\ k_{10}=2\); there is no ERK seven-row exception in this DIRK formula.
+For example, pair \(h=2+2i\) with \(\ell=v-2-2i\), \(0\le i<m\). They sum to \(v\) and have maximum at most \(v-1\), so (3) holds. Dropping unpaired steps gives \(s\ge v+2+m(v+2-Z)_+\), i.e. \(129+63\cdot51=3342\) at \(p=256,\ Z\le78\).
 
-All Hilbert tests here are formal over the field; the tall word forces \(p!\) invertible. For a nonzero commutative unital ring use one maximal residue field throughout the proof. A bound on the number of nonunit diagonal sites bounds the zero count there. Counting only literal ring zeros need not work. In (3), unlike (2), \(Z\) is **not** an arbitrary upper bound on \(\dim\ker K\): the proof uses the triangular ranks of the squares of its two principal blocks.
+For **3,596** at the same order and zero count:
+
+* Use the chronological steps through grades \(24,25\), contributing \(41+44\).
+* Pair \(h=24+2i,\ \ell=115-2i\) for \(0\le i<46\). Their sum is \(139\) and maximum at most \(115\), so (3) holds. Gain \(46(141-78)=2898\).
+* Use separate two-grade steps starting at \(116,118,\ldots,126\) forward and \(117,119,\ldots,125\) backward, gaining \(264+220\).
+
+The total including the middle is \(129+41+44+2898+264+220=3596\).
+
+**Allow different grade sums.** A grid calculation raises this to **3,808**. Start at \((i,j)=(2,v)\) and go to \((q,b_0)\); the forward grade increases while the backward grade decreases. Let \(R(i,j)\) be the maximum remaining credit. At each point take the largest of zero and the following expressions, omitting moves outside the rectangle:
+\[
+ \begin{array}{ll}
+ k_{i+1}+R(i+1,j), & k_j+R(i,j-1),\\
+ i+1-Z+R(i+2,j),  & j-1-Z+R(i,j-2),\\
+ i+j-Z+R(i+2,j-2) &\text{if }i+j-2+\max(i,j-2)\le p-2 .
+ \end{array}
+\]
+The last move pairs starts \(i,j-2\); the others use a single filtration. Each move charges only the grades it removes, so induction gives \(R(i,j)\le f_q^+-f_i^++f_j^--f_{b_0}^-\). Thus \(s\ge v+2+R(2,v)\). This optimizes the displayed moves, not all possible word-order arguments. The [integer replay](replay_complementary_zero_count.py) gives 3,808 at \((p,Z)=(256,78)\), 2,711 at \((256,100)\) and 3,765 at \((255,78)\).
+
+**How many zero diagonal sites are necessary?** Set \(N=p-2\ge36\), \(D=(2N/3-Z)_+\) and \(x=\min(D,N/6)\). Assume \(D>0\) and take
+\[
+    d=\lfloor 2N/3-x/2\rfloor,\qquad
+    h=2d-N,\,2d-N+2,\ldots\le N-d,\qquad \ell=d-h .
+\]
+The two starts lie in \([2d-N,N-d]\subseteq[2,v-2]\), since \(2d-N\ge N/6-2\) and \(N-d\le5N/12+1\). Both sets of increments are disjoint. By (3) each pair contributes at least \(d+2-Z\ge x/2\), and their number \(M=1+\lfloor(2N-3d)/2\rfloor\) lies between \(3x/4\) and \(3x/4+5/2\). Thus \(s\ge 3x^2/8\). If \(s=O(p^{3/2})\), the cap \(N/6\) eventually cannot be active, proving (1).
+
+Retaining all chronological increments outside the paired ones gives
+\[
+ s\ge B_{\rm word}(p)+3x^2/8-4M k_q ,
+\]
+where \(B_{\rm word}\) is the unconditional two-sided DIRK word floor. If \(Z=2p/3-\beta p^{3/4}+o(p^{3/4})\), \(\beta\ge0\), the last term is \(O(p^{5/4})\), so
+\[
+       \liminf s/p^{3/2}\ge 1/3+3\beta^2/8 .
+\]
+In particular \(s\le (C+o(1))p^{3/2}\) requires \((2p/3-Z)_+\le(\sqrt{8(C-1/3)/3}+o(1))p^{3/4}\), by (1) and taking convergent subsequences of the normalized deficit.
+
+All moment tests here are formal over the field; the tall word forces \(p!\) invertible. For a nonzero commutative unital ring use one maximal residue field throughout the proof. A bound on the number of nonunit diagonal sites bounds the zero count there. Counting only literal ring zeros need not work. In (3), unlike (2), \(Z\) is **not** an arbitrary upper bound on \(\dim\ker K\): the proof uses the triangular ranks of the squares of its two principal blocks.
 
 This is a written deduction from the word-order framework; the numerical replay checks the counting, not the new theorem in Lean.
 

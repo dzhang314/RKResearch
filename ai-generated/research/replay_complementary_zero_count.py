@@ -36,7 +36,8 @@ def counts(p, Z):
         assert h+l == v and 2*v + (1-r) == p-1
         F.extend((h+1, h+2))
         R.extend((l+2, l+1))
-        credit = (h+1)+(l+1)-Z-r
+        assert h+l+max(h, l) <= p-2
+        credit = (h+1)+(l+1)-Z
         simple += max(0, credit)
         merged += max(credit, k(h+1)+k(h+2)+k(l+1)+k(l+2))
     if (q-2) % 2:
@@ -44,23 +45,113 @@ def counts(p, Z):
         R.append(b+1)
         merged += k(q)+k(b+1)
     assert F == list(range(3, q+1)) and R == list(range(v, b, -1))
-    assert simple == v+2+m*max(0, v+2-r-Z)
+    assert simple == v+2+m*max(0, v+2-Z)
     ordinary = v+2+sum(k(i) for i in F+R)
     by_layer = v+2+sum(p+1-2*(2*i*i+i) for i in range(1, k(q)+1))
     assert ordinary == by_layer and merged >= max(ordinary, simple)
     return ordinary, simple, merged
 
 
+def unpaired(a, b, Z):
+    """Independent best sequence of chronological and isolated two-grade steps."""
+    assert a <= b
+    old, now = 0, 0
+    for j in range(a+1, b+1):
+        single = now+k(j)
+        old, now = now, max(single, old+j-1-Z) if j >= a+2 else single
+    return now
+
+
+def block(p, Z, a, b, m):
+    """m disjoint increments in each flag starting at a,b; pair in opposite order."""
+    q, v = p//2, (p-1)//2
+    assert 2 <= a <= a+2*m <= q and 1+p%2 <= b <= b+2*m <= v
+    d = a+b+2*m-2
+    for i in range(m):
+        h, l = a+2*i, b+2*(m-1-i)
+        assert h+l == d and max(h, l) <= p-2-d
+    return (v+2, unpaired(2, a, Z), unpaired(1+p%2, b, Z),
+            m*(d+2-Z), unpaired(a+2*m, q, Z), unpaired(b+2*m, v, Z))
+
+
+def grid(p, Z):
+    """Best monotone interleaving, not a claim of optimality over all bounds."""
+    q, v, b = p//2, (p-1)//2, 1+p%2
+    D = [[0]*(v+1) for _ in range(q+1)]
+    for i in range(q, 1, -1):
+        for j in range(b, v+1):
+            choices = [0]
+            if i < q:
+                choices.append(k(i+1)+D[i+1][j])
+            if j > b:
+                choices.append(k(j)+D[i][j-1])
+            if i+2 <= q:
+                choices.append(i+1-Z+D[i+2][j])
+            if j-2 >= b:
+                choices.append(j-1-Z+D[i][j-2])
+            if i+2 <= q and j-2 >= b and i+j-2+max(i, j-2) <= p-2:
+                choices.append(i+j-Z+D[i+2][j-2])
+            D[i][j] = max(choices)
+    return v+2+D[2][v]
+
+
+def asymptotic(p, Z, ordinary):
+    """Check the finite paired interval behind the 2/3 asymptotic threshold."""
+    N, v = p-2, (p-1)//2
+    X = min(4*N-6*Z, N)  # 6x, so no floating-point rounding
+    if X <= 0:
+        return
+    d = (8*N-X)//12
+    lo, hi = 2*d-N, N-d
+    m = 1+(hi-lo)//2
+    assert 2 <= lo <= hi <= v-2
+    assert X <= 8*m <= X+20 and 12*(d+2-Z) >= X
+    parts = block(p, Z, lo, hi-2*(m-1), m)
+    assert parts[3]*96 >= X*X
+    assert 96*(sum(parts)-ordinary+4*m*k(p//2)) >= X*X
+
+
+def verify_support():
+    """Exhaust small coefficient supports for the interval-union and Cauchy budgets."""
+    for L in range(10):
+        for mask in range(1, 2**(L+1)):
+            J = [j for j in range(L+1) if (mask >> j) & 1]
+            t = len(J)
+            exps = {n+1+j for n in range(t-1, L+1) for j in J}
+            assert len(exps) >= L+1
+            for h in range(L+1):
+                p = h+max(J)+L+2
+                assert max(J)+t <= p and max(exps)+h+1 == p
+
+
 if __name__ == "__main__":
+    verify_support()
     assert [k(i) for i in (0, 1, 2, 3, 9, 10, 20, 21)] == [0, 0, 0, 1, 1, 2, 2, 3]
     for p in range(4, 513):
         for z in sorted({0, 1, p//4, max(0, p//2-2), p//2, p}):
             ordinary, simple, merged = counts(p, z)
             assert losses(p, z) >= ordinary
+            if p <= 54:
+                assert grid(p, z) >= max(merged, losses(p, z))
+            if p >= 38:
+                asymptotic(p, z, ordinary)
     assert [counts(p, p)[0] for p in range(4, 13)] == [3, 4, 5, 7, 8, 10, 11, 13, 14]
     assert counts(256, 78) == (1312, 3342, 3342)
     assert losses(256, 78) == 1968
-    print("p Z ordinary nullity-only physical-only merged")
+    assert block(256, 78, 24, 25, 46) == (129, 41, 44, 2898, 264, 220)
+    for p, z, a, b, m, expected in ((256, 78, 24, 25, 46, 3596),
+                                     (255, 78, 27, 27, 44, 3561),
+                                     (256, 100, 30, 30, 42, 2375),
+                                     (256, 128, 62, 62, 18, 1486)):
+        parts = block(p, z, a, b, m)
+        assert sum(parts) == expected
+        print("paired interval", p, z, parts, "total", expected)
+    for p, z, expected in ((256, 16, 7269), (256, 78, 3808), (255, 78, 3765),
+                           (256, 100, 2711), (256, 128, 1562)):
+        result = grid(p, z)
+        print("grid", p, z, result)
+        assert result == expected
+    print("p Z ordinary nullity-only simple paired+chronological")
     for p, z in [(p, 0) for p in range(4, 13)] + [(256, z) for z in (0, 16, 76, 78, 96, 100, 108, 128)]:
         ordinary, simple, merged = counts(p, z)
         print(p, z, ordinary, losses(p, z), simple, merged)

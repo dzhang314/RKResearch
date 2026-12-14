@@ -279,9 +279,9 @@ The [complementary kernel bound](DIRK-COMPLEMENTARY-ZERO-COUNT.md)
 strengthens the bounds below when physical zero diagonals are limited.
 It jointly charges the same sites to forward and backward increments.
 For example, at order 256 with at most 78 zero diagonal entries over a
-field, it raises the conditional floor from 1,585 to 3,342; the
+field, it raises the conditional floor from 1,585 to 3,808; the
 unrestricted floor remains 1,312. It also shows that stage growth of
-order at most \(p^{3/2}\) requires at least \(p/2-O(\sqrt p)\)
+order at most \(p^{3/2}\) requires at least \\(2p/3-O(p^{3/4})\\)
 zero diagonals. This additional proof is written, not a Lean certificate.
 
 Let \\(z\\) be the number of zero diagonal entries of a DIRK tableau

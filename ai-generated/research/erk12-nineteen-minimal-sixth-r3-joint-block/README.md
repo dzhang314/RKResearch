@@ -13,8 +13,8 @@ In particular this holds if \(U\) has no numerical support at
 \(\eta\), or if the normalized accessory is genuinely through
 backward grade three. The case \(F_3=U\) and the case of forward
 core support at the pole with a genuinely later accessory
-and no proved stability remain separate. The unrestricted real
-interval stays **19–21**.
+and no proved stability remain separate. This is a restricted exclusion; the current unrestricted real
+interval is **19–20**.
 
 Use actual grade (rooted size minus one), \(C\) the original
 diagonal clocks, \(P_j\) the scalar degree rooms and \(J\) the

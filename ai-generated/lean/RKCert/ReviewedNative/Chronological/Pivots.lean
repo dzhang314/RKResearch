@@ -76,36 +76,17 @@ theorem row_mem_pivot_span (v : Fin s → M) (i : Fin s) :
 
 theorem pivots_independent (v : Fin s → M) :
     LinearIndependent K (fun j : pivots (K := K) v => v j.val) := by
-  classical
-  apply Fintype.linearIndependent_iff.mpr
-  intro a ha j
-  by_contra hn
-  let T : Finset (pivots (K := K) v) := Finset.univ.filter (fun j => a j ≠ 0)
-  have hnT : T.Nonempty := ⟨j, by simp [T, hn]⟩
-  let m := T.max' hnT
-  have am : a m ≠ 0 := by
-    have h : m ∈ T := Finset.max'_mem T hnT
-    simpa [T] using h
-  let Q := earlier (K := K) v m.val
-  let w := ∑ i ∈ (Finset.univ : Finset (pivots (K := K) v)).erase m, a i • v i.val
-  have wQ : w ∈ Q := by
-    apply Q.sum_mem
-    intro i hi
-    by_cases z : a i = 0
-    · simp [z]
-    · have im : i < m := lt_of_le_of_ne
-          (Finset.le_max' T i (by simp [T, z])) (Finset.mem_erase.mp hi).1
-      have ih : v i.val ∈ Q := Submodule.subset_span ⟨i.val, im, rfl⟩
-      exact Q.smul_mem _ ih
-  have e : w + a m • v m.val = 0 :=
-    (Finset.sum_erase_add Finset.univ (fun i => a i • v i.val) (Finset.mem_univ m)).trans ha
-  have e' : a m • v m.val = -w := by
-    calc
-      _ = -w + (w + a m • v m.val) := by simp [← add_assoc]
-      _ = -w := by rw [e, add_zero]
-  have h : a m • v m.val ∈ Q := e'.symm ▸ Q.neg_mem wQ
-  exact (mem_pivots v m.val).mp m.property
-    ((Q.smul_mem_iff_of_isUnit (isUnit_iff_ne_zero.mpr am)).mp h)
+  suffices ∀ S : Finset (Fin s), S ⊆ pivots (K := K) v → LinearIndepOn K v S from
+    this _ (Finset.Subset.refl _)
+  intro S
+  induction S using Finset.induction_on_max with
+  | empty => exact fun _ => by simp
+  | insert i S lt ih =>
+    intro sub
+    rw [Finset.coe_insert]
+    apply (ih (Finset.subset_insert i S |>.trans sub)).insert
+    exact fun h => (mem_pivots v i).mp (sub (Finset.mem_insert_self i S))
+      (Submodule.span_mono (Set.image_mono (fun j hj => lt j hj)) h)
 
 def evalAtPivots (v : Fin s → Module.Dual K M) :
     M →ₗ[K] (pivots (K := K) v → K) :=
@@ -160,13 +141,9 @@ theorem pivots_map_subset (v : Fin s → M) (f : M →ₗ[K] N) :
   intro i hi
   apply (mem_pivots (K := K) v i).mpr
   intro h
-  have inc : earlier (K := K) v i ≤
-      (earlier (K := K) (fun j => f (v j)) i).comap f := by
-    refine Submodule.span_le.mpr ?_
-    rintro _ ⟨j, hj, rfl⟩
-    change f (v j) ∈ earlier (K := K) (fun j => f (v j)) i
-    exact Submodule.subset_span ⟨j, hj, rfl⟩
-  exact (mem_pivots (K := K) (fun j => f (v j)) i).mp hi (inc h)
+  apply (mem_pivots (K := K) (fun j => f (v j)) i).mp hi
+  unfold earlier at h ⊢
+  simpa only [Set.image_image] using Submodule.apply_mem_span_image_of_mem_span f h
 
 /-- Data from an arbitrary readout match the subspace precisely when every
 observable functional annihilating the subspace also annihilates the data. -/

@@ -77,3 +77,56 @@ Now apply the order-five decoder and a primitive to create second-layer stages w
 ### An actual minimal fifth-order head with no alias
 
 Use the previously checked [Dormand–Prince family literal](../erk-five-six-stage-stability-polynomial-realization/README.md) at \(u=3/10,\ v=4/5\), with six physical stages and clocks \((0,1/5,3/10,4/5,1/2,1)\). This is that specific family member, not the commonly tabulated embedded RK45 coefficients. Its output weights are \((7/72,0,25/63,25/72,1/9,1/21)\). The exact replay lists every strict entry. Through order four, the actual and augmented vector/polynomial ranks are both six, so there is no grade-three alias. Through order five those ranks are six and nine. With first-layer clocks \(1,1/3,2/3\) and three new Boole stages, the [standalone rational replay](verify-two-layer-six.py) checks all 37 order conditions on the actual twelve rows and the unpaid \(1/384\) bush defect. Its check is independent of the decoder proof and uses no approximation.
+
+## Two physical rows can suffice: an eight-stage extension of the same head
+
+The six-stage Dormand–Prince family member above has an order-six continuation with **only two new physical stages**. The first new stage does not evaluate every degree-three model at its abscissa. Its role is determined by the order conditions for trees whose root has one child.
+
+### The two-stage necessity and the divided-difference construction
+
+Write \(L_1=\mathbf b^{\mathsf T}\!H\) on the six-stage order-five head. In an order-six extension by two rows, let \(x=c_7\) and \(\rho=\beta_8 a_{87}\). The new output after one extension is supported on the first seven stages, and its seventh coefficient is \(\rho\ne0\): if that coefficient were zero, the head would admit a first Beta output through order five, which the preceding parallel obstruction rules out. Write this shifted output on the first seven stages as
+\[
+ L_1+\rho\bigl(\mathbf e_7^{\mathsf T}-\sigma_x\bigr),
+\]
+with head rows padded by zeros. Since \(L_1\) already satisfies the first Beta conditions through size four, \(\sigma_x\) represents the actual seventh-stage evaluation on all those head profiles. Moreover for **any** linear combination of trees through size five with head vector \(\mathbf v\) and polynomial \(P\), the actual value \(v_x\) at that stage must satisfy
+\[
+ \rho\bigl(v_x-\sigma_x\mathbf v\bigr)=\ell_1(P)-L_1\mathbf v.       \tag{2}
+\]
+In particular on the head's degree-four model-alias space (\(\mathbf v=0\)), its evaluation is the scaled first Beta functional. This is not pointwise polynomial evaluation at \(x\).
+
+Here is a sufficient construction using **two** such one-stage first Beta lifts, at distinct clocks \(x,y\), with strict incoming rows \(s_z\) and nonzero \(\rho_z\). Assume the head profiles through size four span, and suppose the old adjoint is \(L_1=\mathbf b^{\mathsf T}(I-C)\). Assume also that \(H\mathbf c=\mathbf c^{\odot2}/2\) on the support of \(\mathbf b^{\mathsf T},\sigma_x,\sigma_y\), and that \(s_z\mathbf c=z^2/2\) for both lifts. These last hypotheses concern only the size-two child.
+
+Apply (2) to the unary extension and the clock mark of every tree through size four. The actual new-stage values are \(s_z\mathbf v\) and \(z\sigma_z\mathbf v\); the corresponding head vectors are \(H\mathbf v\) and \(C\mathbf v\). Spanning gives the two covector identities
+\[
+ \rho_z(s_z-\sigma_zH)\quad\text{and}\quad
+ \rho_z(z\sigma_z-\sigma_z C)\quad\text{are independent of }z.       \tag{3}
+\]
+Give the new stages weights
+\[
+ \beta_7\coloneqq\frac{\rho_x}{y-x},\qquad
+ \beta_8\coloneqq-\frac{\rho_y}{y-x}.
+\]
+Change the old weights to \(\mathbf b^{\mathsf T}-\beta_7\sigma_x-\beta_8\sigma_y\). Use incoming row \(s_x\) at stage seven and at stage eight use \(s_y\) plus \((\rho_x/\beta_8)(\mathbf e_7^{\mathsf T}-\sigma_x)\). This coupling changes no read on a child through size four, by the defining property of \(\sigma_x\). In particular it preserves the clock and causes no change to a nonunary profile through size six.
+
+For every tree through size five, the final ordinary output is unchanged from the old head: the two corrections from (2) cancel because \(\beta_7/\rho_x+\beta_8/\rho_y=0\). After one unary graft the output row is literally the \(x\)-lift: the uncoupled head terms cancel by the first identity in (3), and the coupling adds \(\rho_x(\mathbf e_7^{\mathsf T}-\sigma_x)\). This proves every unary condition through order six.
+
+For a clock mark on a tree through size five, the second identity in (3) cancels the two commutator terms. The remaining change from the old head's clock-marked read is **minus** \(\ell_1(P)-L_1\mathbf v\), since \(\beta_7 x/\rho_x+\beta_8 y/\rho_y=-1\). With the old adjoint, the resulting scalar is \(\mathbf b^{\mathsf T}\mathbf v-\ell_1(P)=\ell_0(XP)\). Every nonunary tree of size six has a child of size one or two. At the active stages, a size-two child can be replaced by two leaves with factor \(1/2\), by the assumed size-two exactness identities. Removing one leaf now reduces the condition to a clock mark on a size-five tree. This proves the whole order.
+
+### A rational witness
+
+For the same Dormand–Prince head put \(\mathbf g\coloneqq H\mathbf c-\mathbf c^{\odot2}/2\) and \(\mathbf k\coloneqq H\mathbf g\). Its six columns \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g,\mathbf k)\) are a basis. Define the row \(\sigma_z\) by its values on this basis:
+\begin{equation}
+ \sigma_z(\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g,\mathbf k)
+ \coloneqq(1,z,z^2,z^3,0,j_z).
+\end{equation} Let \(L_2\) be the unique second Beta output through size four on this basis; define
+\[
+ s_z\coloneqq \sigma_z H+(L_2-L_1H)/\rho_z .
+\]
+Use the following rational data:
+\[
+ (x,\rho_x,j_x)=(1/4,304/675,83/7296),\qquad
+ (y,\rho_y,j_y)=(2/3,567/4400,-106/1701).
+\]
+The [exact replay](verify-two-layer-six.py) checks all seventeen rooted conditions of **each** first Beta lift, and verify the size-four evaluation and support hypotheses. In particular \(j_x,j_y\) are nonzero, so these are not exact polynomial stage evaluations. The construction gives
+\(\beta=(13/225,0,-695/693,5/12,53/75,79/1575,1216/1125,-1701/5500)\).
+The same replay constructs the two literal rows, verifies all 37 ordinary conditions, and finds a cleared seventh-order bush defect \(-41/120000\). Thus the method has exactly order six. The preceding no-parallel result makes two the minimum number of new stages for this specific prefix. This is a fixed-prefix result, not a new unrestricted sixth-order upper bound or a claim of novelty.

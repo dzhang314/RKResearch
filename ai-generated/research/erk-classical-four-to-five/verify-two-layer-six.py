@@ -117,3 +117,67 @@ assert 7*(Q(1,6)+Q(5,6*5**3)-Q(1,7))/64==Q(1,300)
 print("Dormand–Prince head: order 5; actual/joint ranks 6/6, then 6/9.")
 print("12-stage rational two-layer extension: all 37 rooted conditions; cleared bush-seven defect 1/384.")
 print("Lobatto centered moments: precision 5; cleared bush-seven defect 1/300.")
+
+def two_physical_rows():
+    def right(row,A):
+        return [dot(row,col) for col in zip(*A)]
+
+    v=stage_weights(HEAD)
+    one=list(v(()))
+    c=list(v(((),)))
+    d=list(v((((),),)))
+    g=[d_i-Q(1,2)*c_i*c_i for d_i,c_i in zip(d,c)]
+    k=[dot(row,g) for row in HEAD]
+    cols=[one,c,[a*a for a in c],[a**3 for a in c],g,k]
+
+    def read(values):
+        a,piv=eliminate([col+[z] for col,z in zip(cols,values,strict=True)],6)
+        assert len(piv)==6
+        out=[row[-1] for row in a]
+        assert [dot(out,col) for col in cols]==values
+        return out
+
+    L1=right(OLD,HEAD)
+    L2=read([Q(1,6),Q(1,24),Q(1,60),Q(1,120),0,0])
+    assert L1==[b*(1-x) for b,x in zip(OLD,c)]
+    correction=[a-b for a,b in zip(L2,right(L1,HEAD))]
+    for t in [t for shapes in T[1:5] for t in shapes]:
+        n,f=tree_data(t)
+        assert dot(L2,v(t))==Q(1,(n+1)*(n+2)*f)
+
+    def lift(z,rho,j):
+        sigma=read([1,z,z*z,z**3,0,j])
+        s=[a+b/rho for a,b in zip(right(sigma,HEAD),correction)]
+        R=[a-rho*b for a,b in zip(L1,sigma)]+[rho]
+        V=stage_weights([row+[0] for row in HEAD+[s]])
+        assert sum(s)==z and dot(s,c)==z*z/2
+        assert all(q==0 or w==0 for q,w in zip(g,sigma))
+        for t in [t for shapes in T[1:6] for t in shapes]:
+            n,f=tree_data(t)
+            actual=V(t)
+            if n<=4:
+                assert dot(sigma,v(t))==actual[-1]
+            assert dot(R,actual)==Q(1,(n+1)*f)
+        return s,sigma,R
+
+    x,y=Q(1,4),Q(2,3)
+    u,w=Q(304,675),Q(567,4400)
+    sx,X,Rx=lift(x,u,Q(83,7296))
+    sy,Y,Ry=lift(y,w,Q(-106,1701))
+    b7,b8=u/(y-x),-w/(y-x)
+    tap=u/b8
+    A8=[row+[0,0] for row in HEAD]+[sx+[0,0],[a-tap*b for a,b in zip(sy,X)]+[tap,0]]
+    beta=[a-b7*b-b8*c0 for a,b,c0 in zip(OLD,X,Y)]+[b7,b8]
+    assert beta==[Q(13,225),0,Q(-695,693),Q(5,12),Q(53,75),Q(79,1575),Q(1216,1125),Q(-1701,5500)]
+    assert all(not any(row[i:]) for i,row in enumerate(A8))
+    assert [sum(row) for row in A8]==c+[x,y]
+    assert right(beta,A8)==Rx+[0] and beta[7]*A8[7][6]==u
+
+    V=stage_weights(A8)
+    for t in [t for shapes in T[1:7] for t in shapes]:
+        assert dot(beta,V(t))==Q(1,tree_data(t)[1]),t
+    assert 7*dot(beta,V(((),)*6))-1==Q(-41,120000)
+    print("Eight-stage rational two-row extension: two 17-condition Beta lifts; all 37 ordinary order-six conditions.")
+    print("Cleared unpaid bush-seven defect -41/120000.")
+
+two_physical_rows()

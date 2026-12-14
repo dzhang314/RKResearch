@@ -1,0 +1,26 @@
+{
+  "base": "d99d88168653cd366c4b34a10c4a9ed1b08cbb38",
+  "guard_logs_equal_sha256": "c1756a53345ee8bc44bac040ea57449e9f8d06bacdba798bd1077beaada76a4f",
+  "scope": "arbitrary Fintype index/CommSemiring/hp\u22654 gives full rooted HasOrder 4; no coefficient storage or triangularity assumptions",
+  "source_hashes": {
+    "AuditACWordOrderFour": "59b29c8d20383bcda7e63c0a476e217a09dc270524b57e1090e32be0a500d149",
+    "RKCert.ReviewedNative.ACWordOrderFour": "b510ff709cb3beff83b6075e87b94b36b8bb2dc2fa77561f5c1eb787cf5bf67b"
+  },
+  "versions": {
+    "4.34.1": {
+      "manifest_sha256": "3056cfee5899cd8df3b7d67a625fd2657f6274dc8e28038faf2dcd4fd8aa468d",
+      "outputs_sha256": "c5b1df27286633683f5d3020238c053a306b2d19827e4ce0fabc101541b1d555",
+      "receipt_sha256": "7b535df4fc17023c4656a25453fa086b8e4f4e53320787b8149f7f923c3ffaf3",
+      "scope": 20,
+      "workspace": "<local path omitted>"
+    },
+    "4.36.0": {
+      "manifest_sha256": "96c400fc7db0bd3f7f61bc891ea4d32a2e8c4add9fb244002fdb0d1a570bda17",
+      "outputs_sha256": "52a52ac1a9ef25e7e3cf18d0cd6006af06e65bc875ba5e56874249cea1388272",
+      "receipt_sha256": "89783ac057f9ddb128e021a1c5822c392c25430fd912fac407e6ff2c6cde501c",
+      "scope": 20,
+      "workspace": "<local path omitted>"
+    }
+  },
+  "original_dual_receipt_sha256": "89dae49a09da8c70f278c4eb052c3a54ee80311f7497fae01d8ca4f3255b8ab1"
+}

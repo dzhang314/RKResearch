@@ -1,4 +1,4 @@
-"""Good-place replay for the fitted ERK12 divisors.
+"""Good-place replay for the ERK12 divisor and zero-pool exclusions.
 
 The existing norm artifact/irreducibility replay is a separate prerequisite.
 Only genuine grade <= 7 primitive outputs occur in the rank matrices here.
@@ -21,48 +21,50 @@ def div(a, b):
     return a * pow(b % P, -1, P) % P
 
 
-def mod(a):
+def mod(a, modulus=P):
     a = Q(a)
-    return div(a.numerator, a.denominator)
+    return (a.numerator * pow(a.denominator, -1, modulus)) % modulus
 
 
-def value(poly, x):
+def value(poly, x, modulus=P):
     out = 0
     for a in reversed(poly):
-        out = (out*x + a) % P
+        out = (out*x + a) % modulus
     return out
 
 
-def product(xs):
+def product(xs, modulus=P):
     out = 1
     for x in xs:
-        out = out*x % P
+        out = out*x % modulus
     return out
 
 
-def hull(xs):
+def hull(xs, modulus=P):
     c = [1]
     for x in xs:
-        c = [(a-x*b) % P for a, b in zip([0]+c, c+[0])]
+        c = [(a-x*b) % modulus for a, b in zip([0]+c, c+[0])]
     return c
 
 
-def integral(poly, x, mark=0):
-    return sum(a*div(pow(x, k+mark+1, P), k+mark+1)
-               for k, a in enumerate(poly)) % P
+def integral(poly, x, mark=0, modulus=P):
+    return sum(a*pow(x, k+mark+1, modulus)*pow(k+mark+1, -1, modulus)
+               for k, a in enumerate(poly)) % modulus
 
 
 def monomial(k, x):
     return div(pow(x, k+1, P), k+1)
 
 
-def cardinal(i, x, nodes):
-    return product(div(x-j, i-j) for j in nodes if j != i)
+def cardinal(i, x, nodes, modulus=P):
+    return product(((x-j)*pow(i-j, -1, modulus) for j in nodes if j != i), modulus)
 
 
-J5 = list(map(mod, [Q(-1,77), Q(5,22), Q(-40,33), Q(30,11), Q(-30,11), 1]))
-J6 = list(map(mod, [Q(7,1716), Q(-14,143), Q(105,143), Q(-350,143),
-                   Q(105,26), Q(-42,13), 1]))
+J5_RATIONAL = [Q(-1,77), Q(5,22), Q(-40,33), Q(30,11), Q(-30,11), 1]
+J6_RATIONAL = [Q(7,1716), Q(-14,143), Q(105,143), Q(-350,143),
+               Q(105,26), Q(-42,13), 1]
+J5 = list(map(mod, J5_RATIONAL))
+J6 = list(map(mod, J6_RATIONAL))
 F = [0] + [(a+TAU*b) % P for a, b in zip(J6, J5+[0])]
 ROOTS = [41, 96, 212, 243, 279, 290]
 
@@ -250,6 +252,47 @@ def regular_affine(order):
     return int(d.LC()) % p, ex, moment
 
 
+def forward_four(s, x, y, t, modulus):
+    nodes = (s,x,y)
+    g, h = [0]+hull(nodes[:2],modulus), [0]+hull(nodes,modulus)
+    d = (x-y,y-s,s-x)
+    def J(f,a,mark=0):
+        return integral(f,a,mark,modulus)
+    r, q = ([e*J(g,a,k) for a,e in zip(nodes,d)] for k in (0,1))
+    u = [r[i-2]*q[i-1]-r[i-1]*q[i-2] for i in range(3)]
+    def interpolation(mark, degree):
+        return sum(u[i]*J(h,a,mark)*cardinal(a,t,nodes[:degree+1],modulus)
+                   for i,a in enumerate(nodes[:degree+1]))
+    return (interpolation(0,1)*J(h,t,1)-interpolation(1,2)*J(h,t)) % modulus
+
+
+def zero_pool_checks(coeff):
+    modulus = P**2
+    def lift(poly,root):
+        derivative = [i*c for i,c in enumerate(poly)][1:]
+        assert value(poly,root)==0 and value(derivative,root)
+        lift = (root-value(poly,root,modulus)*
+                pow(value(derivative,root,modulus),-1,modulus)) % modulus
+        assert lift%P==root and value(poly,lift,modulus)==0
+        return lift
+    T = lift(coeff,177)
+    tau = 7*T*pow(26,-1,modulus)%modulus
+    pencil = [mod(a+tau*b,modulus) for a,b in zip(J6_RATIONAL,J5_RATIONAL+[0])]
+    roots = [lift(pencil,a) for a in ROOTS]
+    assert T==76002 and tau==11726
+    assert roots==[98445,47276,110074,32258,100705,27587]
+    checks = [forward_four(*o,modulus) for o in permutations(roots,4) if o[0]%P<o[1]%P]
+    assert len(checks)==180 and [a for a in checks if a%P==0]==[18535]
+    assert product(checks,modulus)==14491
+    modulus = 787
+    lobatto = [-1,20,-120,300,-330,132]
+    roots = [a for a in range(modulus) if value(lobatto,a,modulus)==0]
+    assert roots==[21,253,394,535,767]
+    checks = [forward_four(*o,modulus) for o in permutations(roots,4) if o[0]<o[1]]
+    assert len(checks)==60 and all(checks) and product(checks,modulus)==9
+    print("Zero-pool forward determinant: 180 nonzero checks mod 337² and 60 mod 787.")
+
+
 def run(norm_path):
     assert all(P%j for j in range(2,isqrt(P)+1))
     path = Path(norm_path)
@@ -292,6 +335,7 @@ def run(norm_path):
     result = [regular_affine(o) for o in orders]
     assert result == [(234,137,70),(54,137,70),(151,27,70),(320,27,70)]
     print("Regular off-grid: determinant leaders, remaining residues, and nonzero E7 moments:",result)
+    zero_pool_checks(coeff)
 
 
 if __name__ == "__main__":

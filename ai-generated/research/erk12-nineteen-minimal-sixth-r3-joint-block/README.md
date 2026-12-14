@@ -1677,3 +1677,150 @@ Together with the nonzero-score exit, this excludes all
 \(r=3\) in the stated first-\(L_3\), full-primitive chart.
 Other backward charts and other forward ranks remain
 separate; the overall real interval is still 19–20.
+
+### The two-head chart with a nonzero head score
+
+Retain \(r=2,f_4=4\) and the first-\(L_3\), full-primitive
+backward hypotheses, but do not assume \(Bh\in K\). The local
+algebra argument above uses only the equal local spans of
+\(L_3,W\) and genuine products through grade eight, so it still
+gives three mask classes and at most two nonmask classes per
+numerical clock. Gauge the true grade-four head \(w\) to zero on
+the masks. Earliest reconstruction copies every class and
+preserves diagonal clock marks. Each mask has zero ordinary
+pool and zero \(z\)-score: its indicator belongs to \(U\).
+The genuine \(w,Cw\in F_5\) pair to zero against \(E_6\)
+after multiplication by \(B\), at total grade at most eleven.
+Thus the corresponding rows restrict to \(zP_2\). Since
+there are at least four effective \(z\) labels, a polynomial
+and its clock mark can both fit in \(P_2\) only if the
+original polynomial has degree at most one. Hence
+\((Bw)^\top S=zR(c)\) with \(0\ne R\in P_1\).
+Here an effective label need not have nonzero pooled \(z\).
+
+Write \(F(c)=u+wQ_3(c)\) for a nonzero scalar relation
+from the rank-fourteen clock spread \(E_6+CE_6\), where
+\(u\in U,\ \deg F\le7,\ Q_3\in P_3\).
+The stage-one evaluation gives \(F(0)=0\).
+For \(H\in P_4\), true quadrature and the head score give
+\[
+  \int_0^1 F(X)H(X)\,dX
+   = b^\top F(C)H(C)\mathbf1
+   = z\,R(C)Q_3(C)H(C)\mathbf1 =0 .
+\]
+The last test is through degree eight. Thus
+\(F\in X\operatorname{span}(J_5,J_6)\) even when the scores
+are not all clean. This conclusion alone does not give
+the degree-330 norm.
+
+If all pooled \(z\) values vanish, each active \(z\) label
+has two nonmask classes with distinct \(w\)-values. Subtract
+their scalar relations to obtain \(Q_3=0\) on at least four
+labels, hence \(Q_3\equiv0\). Then \(F\) vanishes at every
+nonmask clock. There are at least six distinct nonzero
+ordinary clocks by quadrature (otherwise use \(X\) times
+the squared hull of those clocks), as well as the literal
+origin. Thus there are exactly seven nonmask clocks. There
+are thirteen nonmask classes and at most two per clock:
+six clocks are double and one is single. The row with
+entries \(z_i w_i\) annihilates all \(P_4\) clock marks by
+the genuine \(3+4+4\le11\) payment. Its pool is nonzero
+at each active double because the \(z\)-scores sum to zero
+and the two \(w\)-values are different. Vandermonde gives
+at least six active doubles, so all six are active. If
+\(R(0)\ne0\), the origin is the single clock: otherwise
+its clean class \(w=0\) would have \(z=0\), contradicting
+activity with the two opposite nonzero scores.
+
+The zero-pool case is impossible. To see why, use a genuine
+scalar input \(f(c)\), for \(f\in XP_4\), and subtract its
+three mask values times the mask indicators. The corrected
+input has unchanged scalar model and true grade at most
+\(\max(4,\deg f)\). At a first representative \(a\) where
+\(f\) kills all strictly preceding nonmask donors, its
+advance is zero by strictness. Hence \(Jf(a)=w_a p_f(a)\),
+with \(p_f\) affine for \(\deg f\le4\) and quadratic for
+\(\deg f=5\), by the actual \(F_5,F_6\) flags.
+
+Let \(s,x,y,t\) be the first four distinct nonzero nonmask
+clocks, in physical order. The first three have nonzero
+head values: integrate \(X\) times the squared hull of their
+preceding nonzero clocks. This primitive at the new clock
+is nonzero even for a negative clock. Set \(G=X(X-s)(X-x)\),
+\(H=G(X-y)\), and \(d=(x-y,y-s,s-x)\) on the first three
+clocks. The affine equations for \(G,XG\) say that
+\((1/w_a)_a\) lies in the kernel of the two rows
+\((d_a JG(a))_a,(d_a J(XG)(a))_a\).
+Take their cross product \(u\). With \(L\) the affine
+interpolant of \(u_a JH(a)\) at \(s,x\), and \(Q\) the
+quadratic interpolant of \(u_aJ(XH)(a)\) at \(s,x,y\),
+the remaining two evaluations at \(t\) imply
+\[
+                    L(t)J(XH)(t)-Q(t)JH(t)=0.
+\]
+If the two rows are dependent this equation holds trivially;
+if \(w_t=0\), both primitives vanish. Swapping \(s,x\)
+only changes the determinant's sign.
+
+There is no nonliteral origin score in reverse: for
+\(R(0)\ne0\) the origin is single, and for \(R(0)=0\)
+any other origin class has \(w\ne0\) and zero score by
+\((Bw)^\top S=zR(c)\). If no unit is scored, the
+[four-score argument](#four-reverse-scores-give-finitely-many-clock-pencils)
+uses only the six nonzero scored labels of this hull and
+the full primitive discrepancy rank. It places \(\tau\)
+on the same degree-330 norm. At \(T=177\bmod337\) the
+norm root and the six split clock roots are simple.
+The [existing good-place replay](q3-good-place-exits.py)
+lifts to \(T=76002\bmod337^2\) and proves the forward
+determinant nonzero for all 180 choices of the four
+primal labels. Because the norm is irreducible, every
+admissible parameter embeds at this place. The unique
+zero modulo 337 gives \(18535\ne0\bmod337^2\).
+
+If a unit is scored, the
+[paid reverse discrepancy tests](#the-scored-unit-parameter-is-excluded)
+before the marker lift still apply: their hypotheses are
+the fixed Lobatto hull and the true primitive discrepancy
+ranks, not that the head scores vanish. Four distinct
+nonunit scores before the unit are impossible. With at
+most three, the unit has \(z=0\), and repeated preceding
+scores at any one label have the same \(z/v\) ratio, where
+\(v\) is the ordinary score. Each double here has two
+opposite nonzero \(z\)-scores, so the unit would have to
+be the unique single clock. Thus \(R(0)=0\). At any other
+nonzero label \(a\), \(R(a)\ne0\) and both scores are
+nonzero with distinct ratios \(z/v=w/R(a)\). The two
+copies therefore cannot both be before the unit in reverse.
+All five other nonzero labels then have a representative
+before the unit in primal order. Their first four give
+the same forward determinant, now on the fixed Lobatto
+roots. The same replay rules out all 60 choices modulo
+787. This eliminates the scored unit without a marker lift.
+
+Thus some pooled \(z\) is nonzero. The true \(zP_8=0\) moments
+give at least ten nonzero pools. Off the possible root of
+\(R\) each such clock has an actual head phase, so there are
+at least nine distinct head clocks. If \(R(0)\ne0\), the
+literal-origin class \(w=0\) has \(z=0\). Its true comparison
+indicator lifts to \(E_6=W^\perp\), since \(K\) and \(zP_2\)
+kill it. Its scalar model \(p_0\) satisfies \(p_0(0)=1\)
+and is orthogonal to \(XP_4\) by the true moments through
+grade eleven. Thus \(p_0\in\operatorname{span}(J_5,J_6)\).
+There is a \(Q_2\in P_2\) such that on every nonorigin head
+\(p_0(c)=wQ_2(c)\); on a nonorigin clean class \(p_0(c)=0\).
+On each of the ten pooled labels the relation
+\(FQ_2=p_0Q_3\) holds: at a nonorigin head substitute
+both models, at a clean class both vanish, and if zero is
+active there is a head at zero forcing \(Q_3(0)=0\).
+The degrees are at most nine, so the identity holds over
+the whole field. The polynomial \(Q_2\) is nonzero since
+otherwise \(p_0\) vanishes on at least eight nonorigin head
+labels. Adjacent Jacobi polynomials are coprime and
+\(p_0(0)=1\). If \(F/X\) were not proportional to \(p_0\),
+then \(\gcd(F,p_0)=1\) and the identity would force
+\(p_0\mid Q_2\), contrary to the degrees. Hence
+\(F=\kappa Xp_0,\ Q_3=\kappa XQ_2\) with \(\kappa\ne0\).
+This yields a degree-two rational head description away
+from the zeros of \(Q_2\), not a global fitted polynomial
+or a tableau exclusion. No claim about a mixed pole is made.

@@ -1,0 +1,11 @@
+p= 269  a=  46  gradient rank=15  cubic family rank=3  Gauss split residues=[232, 234, 209, 119, 184, 246]
+p= 269  a=  74  gradient rank=15  cubic family rank=3  Gauss split residues=[231, 209, 166, 163, 139, 173]
+p= 269  a= 135  gradient rank=15  cubic family rank=3  Gauss split residues=[135, 11, 151, 151, 256, 10]
+p= 269  a= 196  gradient rank=15  cubic family rank=3  Gauss split residues=[231, 209, 163, 166, 139, 173]
+p= 269  a= 224  gradient rank=15  cubic family rank=3  Gauss split residues=[232, 234, 119, 209, 184, 246]
+p= 313  a=  46  gradient rank=15  cubic family rank=3  Gauss split residues=[101, 261, 291, 296, 295, 118]
+p= 313  a=  84  gradient rank=15  cubic family rank=3  Gauss split residues=[303, 121, 13, 290, 312, 14]
+p= 313  a= 157  gradient rank=15  cubic family rank=3  Gauss split residues=[152, 40, 77, 77, 49, 117]
+p= 313  a= 230  gradient rank=15  cubic family rank=3  Gauss split residues=[303, 121, 290, 13, 312, 14]
+p= 313  a= 268  gradient rank=15  cubic family rank=3  Gauss split residues=[101, 261, 296, 291, 295, 118]
+PASS: smooth cubic, finite fixed-clock fibers, and nonzero link at all five Gauss nodes.

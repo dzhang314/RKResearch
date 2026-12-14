@@ -7,7 +7,7 @@
 ## December 14: shared rank bounds and fixed-prefix order raising
 
 - **Factorial-unit ERK upper bounds.** The [order-13 and order-14 tableaux](research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md) use **29 and 32 stages**, respectively, down from 30 and 33. The same exact verifier checks every rooted condition and exact order over all allowed base rings. The smaller real upper bounds and Lean certification status are unchanged. The [two-grid construction](research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md#one-fewer-stage-over-fields-and-local-rings) improves these to 28 and 31 over admissible fields, local rings and finite-characteristic rings.
-- **Strict SDIRK10 (15–17 stages over the reals).** In the width-15 case with exactly one vanishing quadratic stage defect, the clean stage [must be physical row eight](research/sdirk-ten-fifteen-central-singleton/README.md). The written proof and exact arithmetic rule out both seven and nine in characteristic zero without counting distinct abscissae. This is not a Lean or unrestricted exclusion.
+- **Strict SDIRK10 (15–17 stages over the reals).** In the width-15 case with exactly one vanishing quadratic stage defect, the clean stage [must be physical row eight](research/sdirk-ten-fifteen-central-singleton/README.md). The written proof and exact arithmetic rule out both seven and nine in characteristic zero without counting distinct abscissae. This is not a Lean or unrestricted exclusion. In the central case, the [two half profiles](research/sdirk-ten-fifteen-half-clock/README.md) form a smooth cubic with a common projective clock. The three cross-center primitive tests suffice for the cross-center entries only; within-half feasibility remains open.
 
 
 

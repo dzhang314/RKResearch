@@ -128,6 +128,15 @@ invariant three-plane in \(\operatorname{Ann}(E_8)\) without a clock
 pencil elimination or a determinant replay. It does not close the
 unrestricted order-12 bound.
 
+### Complementary ranks across a clean stage
+
+The [central SDIRK10 split](research/sdirk-ten-fifteen-half-clock/README.md)
+pairs the earliest forward and backward pivots through the diagonal
+weight and defect form. The complementary grades leave exactly three
+primitive tests across the clean stage. This identifies the cross-cut
+part of triangular feasibility without testing every cross-cut entry;
+the tests within each half remain necessary.
+
 ### One exact verification for all rooted order conditions
 
 The [graded-span verifier](research/erk-signed-reverse/AUGMENTED-SPANS.md) uses

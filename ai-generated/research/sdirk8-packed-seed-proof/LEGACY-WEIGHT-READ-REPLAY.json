@@ -1,0 +1,58 @@
+{
+  "base": "c6a7f8aad07718dc83845b9f9e4947c6ab4b7056",
+  "declaration": "RKResearch.Certified.SDIRK8ACWordWitness.LegacyRead.eval_legacy_L_eq_weightNum_fraction",
+  "legacy_monolithic_source_sha256": "4e0478400d224654005dc0556919f85c3da13fe8b17f4523b0980c5a6d2936b9",
+  "nodal_receipt_sha256": "62ff1f68e476bb1b83268cde02a7518e5c7f429209736c723679354dd8306bf5",
+  "pins": {
+    "4.34.1": {
+      "api_audit_sha256": "b5edf40d48d84dfc6c2e45174771ed9a2d8330951d09d8eceab371a2d4b10d17",
+      "artifact_sha256": {
+        "AuditSDIRK8LegacyL": "28ba689c21bef70e173c48a55cbd7108a334a3e590c90b752eebc63ac0bee3aa",
+        "RKCert.ReviewedNative.SDIRK8ACWordWitnessConstruct": "704d1158c63252a2a7d587021fdaa59d3ac0cb0f1c4db3d45759df8e70f784d6",
+        "RKCert.ReviewedNative.SDIRK8ACWordWitnessConstructCore": "bb1a4d543852d51fcb00c541bfe0b7c68233f09b92fcadbc47b59f892f4f34bc"
+      },
+      "kernel_log_sha256": {
+        "AuditSDIRK8LegacyL": "ccd59236ceab1bda43cec52bd63649685c6587441baaa007e00d0d1f3f507e74",
+        "RKCert.ReviewedNative.SDIRK8ACWordWitnessConstructCore": "fc7688173345f08f8c05cd3fbea032113728e609bf9c8cf0ea2fc93eba8d1c78"
+      },
+      "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "legacy_equality_kernel_peak_KiB": 1611200,
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+    },
+    "4.36.0": {
+      "api_audit_sha256": "b5edf40d48d84dfc6c2e45174771ed9a2d8330951d09d8eceab371a2d4b10d17",
+      "artifact_sha256": {
+        "AuditSDIRK8LegacyL": "f4225029ecc1f01a969d4f9c4ea11c3693aa48fd7075ff3bc6f55a1b1eb74d34",
+        "RKCert.ReviewedNative.SDIRK8ACWordWitnessConstruct": "b3e0a47b905a682f9f48f659bc9092e38b1b1cb479a42fcf96fc79d348124eb0",
+        "RKCert.ReviewedNative.SDIRK8ACWordWitnessConstructCore": "efe10af7c93216ef3a73eb18ad1117d8cc8c1cca333077e9ca185993b6591637"
+      },
+      "kernel_log_sha256": {
+        "AuditSDIRK8LegacyL": "ccd59236ceab1bda43cec52bd63649685c6587441baaa007e00d0d1f3f507e74",
+        "RKCert.ReviewedNative.SDIRK8ACWordWitnessConstructCore": "fc7688173345f08f8c05cd3fbea032113728e609bf9c8cf0ea2fc93eba8d1c78"
+      },
+      "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "legacy_equality_kernel_peak_KiB": 1683168,
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+    }
+  },
+  "scope": {
+    "compile_and_typed_api_only": "RKCert/ReviewedNative/SDIRK8ACWordWitnessConstruct",
+    "excluded": [
+      "real root existence",
+      "nonzero L factors",
+      "stored reciprocal",
+      "tableau order",
+      "Lean 4.37 RC"
+    ],
+    "field": "characteristic zero at a selector root",
+    "kernel": [
+      "RKCert/ReviewedNative/SDIRK8ACWordWitnessConstructCore",
+      "AuditSDIRK8LegacyL"
+    ]
+  },
+  "source_sha256": {
+    "src/AuditSDIRK8LegacyL.lean": "3c6b277458610f5c73e3ff5ccfa3a0c93224ed189259c993856c8d5190d48c3c",
+    "src/RKCert/ReviewedNative/SDIRK8ACWordWitnessConstruct.lean": "ebe50b70e3b0ad94008f7dd2635f1a350db892db8270be314e6cb90831e820d9",
+    "src/RKCert/ReviewedNative/SDIRK8ACWordWitnessConstructCore.lean": "f3b582310f06220b4e4513550b9d32789837b042e8131e72200021fefa2512e1"
+  }
+}

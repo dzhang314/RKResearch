@@ -21,12 +21,7 @@ theorem rank_le_finrank_add_one_of_col_mem_except {m n : Type*} [Fintype m] [Fin
     (h : ∀ j, j ≠ j₀ → C.col j ∈ W) :
     C.rank ≤ finrank K W + 1 := by
   let E := Submodule.span K {C.col j₀}
-  have hE : finrank K E ≤ 1 := by
-    by_cases hz : C.col j₀ = 0
-    · change finrank K (Submodule.span K {C.col j₀}) ≤ 1
-      rw [Submodule.span_singleton_eq_bot.mpr hz, finrank_bot]
-      decide
-    · exact (finrank_span_singleton hz).le
+  have hE : finrank K E ≤ 1 := finrank_span_le_card ({C.col j₀} : Set (m → K))
   have hle : Submodule.span K (Set.range C.col) ≤ W ⊔ E := by
     apply Submodule.span_le.mpr
     rintro _ ⟨j, rfl⟩
@@ -194,33 +189,53 @@ theorem bandPrimitive_product (P : ResidualBand K d g) :
       rw [sub_mul, Matrix.mul_assoc H, bandUpShift_mul_bandDownShift, mul_sub, Matrix.mul_one]
       abel
 
+/-- Test an image on the divided-power basis. -/
+private theorem range_le_of_basis_cols (P : ResidualBand K d g)
+    (C : Matrix (Fin (d+1)) (Fin (d+1)) K) (V : Submodule K (Stages K (d+1)))
+    (cols : ∀ j, (C * P.basisMatrix).col j ∈ V) :
+    LinearMap.range C.mulVecLin ≤ V := by
+  have h : LinearMap.range (C * P.basisMatrix).mulVecLin ≤ V := by
+    rw [Matrix.range_mulVecLin]
+    exact Submodule.span_le.mpr (by rintro _ ⟨j, rfl⟩; exact cols j)
+  rw [← Matrix.mul_nonsing_inv_cancel_right P.basisMatrix C P.h_det_isUnit,
+    Matrix.mulVecLin_mul]
+  exact (LinearMap.range_comp_le_range _ _).trans h
+
+/-- The same space pays for the primitive and every augmented cut. -/
+@[expose] def primitiveSpace (P : ResidualBand K d g) : Submodule K (Stages K (d+1)) :=
+  P.W ⊔ K ∙ P.basisMatrix.col 0
+
+theorem primitiveSpace_rank (P : ResidualBand K d g) : finrank K P.primitiveSpace ≤ g + 1 := by
+  have h : finrank K (K ∙ P.basisMatrix.col 0) ≤ 1 :=
+    finrank_span_le_card ({P.basisMatrix.col 0} : Set (Stages K (d+1)))
+  exact (Submodule.finrank_add_le_finrank_add_finrank _ _).trans (Nat.add_le_add P.rank h)
+
+theorem bandPrimitive_range (P : ResidualBand K d g) :
+    LinearMap.range (1 - P.primitiveMatrix * P.bandTransport).mulVecLin ≤ P.primitiveSpace := by
+  apply P.range_le_of_basis_cols
+  intro j
+  rw [sub_mul, Matrix.one_mul, Matrix.mul_assoc, P.bandTransport_mul_h]
+  change P.basisMatrix.col j - P.primitiveMatrix *ᵥ
+    (P.basisMatrix * bandDownShift d).col j ∈ P.primitiveSpace
+  rw [Matrix.col_mul_eq_mulVec_col]
+  cases j using Fin.cases with
+  | zero =>
+    rw [bandDownShift_col_zero, Matrix.mulVec_zero, Matrix.mulVec_zero, sub_zero]
+    exact Submodule.mem_sup_right (Submodule.mem_span_singleton_self _)
+  | succ k =>
+    rw [bandDownShift_col_succ, Matrix.mulVec_single_one]
+    exact Submodule.mem_sup_left (P.primDefect k)
+
+theorem bandPrimitive_mem (P : ResidualBand K d g) (y : Stages K (d+1)) :
+    y - P.primitiveMatrix.mulVecLin (P.bandTransport.mulVecLin y) ∈ P.primitiveSpace := by
+  have h := P.bandPrimitive_range (LinearMap.mem_range_self _ y)
+  simpa only [Matrix.mulVecLin_apply, Matrix.sub_mulVec, Matrix.one_mulVec,
+    ← Matrix.mulVec_mulVec] using h
+
 /-- Rank of the primitive residual, without normalizing any clock. -/
 theorem bandPrimitive_rank (P : ResidualBand K d g) :
-    (1 - P.primitiveMatrix * P.bandTransport).rank ≤ g + 1 := by
-  let H : Matrix (Fin (d+1)) (Fin (d+1)) K  := P.basisMatrix
-  let B : Matrix (Fin (d+1)) (Fin (d+1)) K  := P.primitiveMatrix
-  change (1 - B * P.bandTransport).rank ≤ _
-  rw [← Matrix.rank_mul_eq_left_of_isUnit_det H (1 - B * P.bandTransport) P.h_det_isUnit]
-  refine (rank_le_finrank_add_one_of_col_mem_except _ P.W 0 ?_).trans
-    (Nat.add_le_add_right P.rank _)
-  intro j hj
-  cases j using Fin.cases with
-  | zero => exact (hj rfl).elim
-  | succ k =>
-    change (((1 - P.primitiveMatrix * P.bandTransport) * P.basisMatrix).col
-      k.succ) ∈ P.W
-    rw [P.bandPrimitive_product]
-    change ((H * bandProjection 0).col k.succ +
-      ((H * bandUpShift d - B * H) * bandDownShift d).col k.succ) ∈ P.W
-    have hz : (H * bandProjection 0).col k.succ = 0 := by
-      rw [Matrix.col_mul_eq_mulVec_col, bandProjection_col]
-      simp
-    rw [hz, zero_add, Matrix.col_mul_eq_mulVec_col, bandDownShift_col_succ,
-      Matrix.mulVec_single_one]
-    change ((H * bandUpShift d).col k.castSucc - (B * H).col k.castSucc) ∈ P.W
-    rw [Matrix.col_mul_eq_mulVec_col, bandUpShift_col_castSucc, Matrix.mulVec_single_one]
-    exact P.primDefect k
-
+    (1 - P.primitiveMatrix * P.bandTransport).rank ≤ g + 1 :=
+  (Submodule.finrank_mono P.bandPrimitive_range).trans P.primitiveSpace_rank
 
 /-- The diagonal clock operator in the stage coordinates. -/
 @[expose] def clockMatrix (P : ResidualBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
@@ -294,6 +309,55 @@ theorem bandDisplacement_product (P : ResidualBand K d g) :
       simp only [Matrix.mul_assoc]
       abel
 
+/-- Separate the shared clock error from the transported, corrected column.
+The old rank bound and the augmented-cut bound use different target spaces. -/
+private theorem bandDisplacement_col_mem (P : ResidualBand K d g)
+    (j : Fin (d+1)) (U : Submodule K (Stages K (d+1)))
+    (lift : P.bandTransport.mulVecLin (P.clockResidual.col j) +
+      ((d+1 : ℕ) : K) • (P.basisMatrix * bandProjection (Fin.last d)).col j ∈ U) :
+    ((1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix) *
+      P.basisMatrix).col j ∈ P.W ⊔ U := by
+  rw [P.bandDisplacement_product]
+  change P.bandTransport.mulVecLin (P.clockResidual.col j) -
+    (P.clockResidual * bandDownShift d).col j +
+    ((d+1 : ℕ) : K) • (P.basisMatrix * bandProjection (Fin.last d)).col j ∈ P.W ⊔ U
+  rw [sub_add_eq_add_sub]
+  exact (P.W ⊔ U).sub_mem (Submodule.mem_sup_right lift)
+    (Submodule.mem_sup_left (P.clockResidual_mul_down_col_mem j))
+
+/-- One more paid column puts the entire displacement in W + B⁻¹(S).
+The top scalar need not be a unit. -/
+theorem bandDisplacement_range (P : ResidualBand K d g)
+    (top : P.TopPaid) :
+    LinearMap.range (1 + P.clockMatrix * P.bandTransport -
+      P.bandTransport * P.clockMatrix).mulVecLin ≤
+        P.W ⊔ P.primitiveSpace.comap P.primitiveMatrix.mulVecLin := by
+  apply P.range_le_of_basis_cols
+  intro j
+  apply P.bandDisplacement_col_mem
+  have paid : P.clockResidual.col j + P.primitiveMatrix.mulVecLin
+      (((d+1 : ℕ) : K) • (P.basisMatrix * bandProjection (Fin.last d)).col j) ∈ P.W := by
+    rw [Matrix.col_mul_eq_mulVec_col, bandProjection_col]
+    cases j using Fin.lastCases with
+    | cast k => simpa using P.clockResidual_col_mem k
+    | last =>
+      rw [Pi.single_eq_same, Matrix.mulVec_single_one, map_smul]
+      change (P.basisMatrix * bandClockShift d).col (Fin.last d) -
+        (P.clockMatrix * P.basisMatrix).col (Fin.last d) +
+        ((d+1 : ℕ) : K) • (P.primitiveMatrix *ᵥ P.basisMatrix.col (Fin.last d)) ∈ P.W
+      rw [Matrix.col_mul_eq_mulVec_col, bandClockShift_col_last, Matrix.mulVec_zero,
+        zero_sub, add_comm (-_), ← sub_eq_add_neg, Matrix.col_mul_eq_mulVec_col]
+      have diag (v : Stages K (d+1)) : P.clockMatrix *ᵥ v = P.x * v :=
+        funext (Matrix.mulVec_diagonal P.x v)
+      rw [diag]
+      exact top
+  have h := P.primitiveSpace.sub_mem (Submodule.mem_sup_left paid)
+    (P.bandPrimitive_mem (P.clockResidual.col j))
+  have eq (a b c : Stages K (d+1)) : a + b - (a - c) = c + b := by abel
+  rw [eq] at h
+  rw [Submodule.mem_comap, map_add]
+  exact h
+
 /-- The column space of the displacement is bounded by two copies of
 the shared defect space and one exceptional column. -/
 theorem bandDisplacement_rank (P : ResidualBand K d g) :
@@ -302,12 +366,9 @@ theorem bandDisplacement_rank (P : ResidualBand K d g) :
   let C := 1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix
   let V := P.W ⊔ P.W.map P.bandTransport.mulVecLin
   have hV : finrank K V ≤ 2*g := by
-    have hs := Submodule.finrank_add_le_finrank_add_finrank P.W
-      (P.W.map P.bandTransport.mulVecLin)
-    have hm := Submodule.finrank_map_le P.bandTransport.mulVecLin P.W
-    change finrank K V ≤ finrank K P.W + finrank K (P.W.map P.bandTransport.mulVecLin) at hs
-    have hb := P.rank
-    omega
+    rw [two_mul]
+    exact (Submodule.finrank_add_le_finrank_add_finrank _ _).trans
+      (Nat.add_le_add P.rank ((Submodule.finrank_map_le _ _).trans P.rank))
   change C.rank ≤ _
   rw [← Matrix.rank_mul_eq_left_of_isUnit_det P.basisMatrix C P.h_det_isUnit]
   refine (rank_le_finrank_add_one_of_col_mem_except _ V (Fin.last d) ?_).trans
@@ -316,26 +377,12 @@ theorem bandDisplacement_rank (P : ResidualBand K d g) :
   cases j using Fin.lastCases with
   | last => exact (hj rfl).elim
   | cast k =>
-    change (((1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix) *
-      P.basisMatrix).col k.castSucc) ∈ V
-    rw [P.bandDisplacement_product]
-    have hz : (((d+1 : ℕ) : K) •
-        (P.basisMatrix * bandProjection (Fin.last d))).col k.castSucc = 0 := by
-      change ((d+1 : ℕ) : K) • (P.basisMatrix * bandProjection (Fin.last d)).col
-        k.castSucc = 0
+    refine P.bandDisplacement_col_mem k.castSucc (P.W.map P.bandTransport.mulVecLin) ?_
+    have hz : (P.basisMatrix * bandProjection (Fin.last d)).col k.castSucc = 0 := by
       rw [Matrix.col_mul_eq_mulVec_col, bandProjection_col]
       simp
-    change ((P.bandTransport * P.clockResidual - P.clockResidual * bandDownShift d).col
-      k.castSucc + ((((d+1 : ℕ) : K) •
-        (P.basisMatrix * bandProjection (Fin.last d))).col k.castSucc)) ∈ V
-    rw [hz, add_zero]
-    change ((P.bandTransport * P.clockResidual).col k.castSucc -
-      (P.clockResidual * bandDownShift d).col k.castSucc) ∈ V
-    apply V.sub_mem
-    · apply Submodule.mem_sup_right
-      rw [Matrix.col_mul_eq_mulVec_col]
-      exact Submodule.mem_map_of_mem (P.clockResidual_col_mem k)
-    · exact Submodule.mem_sup_left (P.clockResidual_mul_down_col_mem k.castSucc)
+    rw [hz, smul_zero, add_zero]
+    exact Submodule.mem_map_of_mem (P.clockResidual_col_mem k)
 
 end ResidualBand
 

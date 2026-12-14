@@ -193,12 +193,11 @@ private theorem rowCompression_exists_core (E : Fin (d + 1) → Stages K (s + 1)
     · simp [B, h, ready]
     · simp [B, h]
 
-theorem rowCompression_exists (E : Fin (d + 1) → Stages K (s + 1))
-    (S : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) (strict : StrictCausal S)
-    (sep : Function.Injective (Fintype.linearCombination K E))
-    (anchor : E 0 0 ≠ 0) : Nonempty (RowCompression E S) := by
+/-- The greedy labels retain a nonzero zeroth row, irrespective of the diagonal. -/
+theorem WeakRowCompression.first_of_anchor {E : Fin (d + 1) → Stages K (s + 1)}
+    {S : Stages K (s + 1) →ₗ[K] Stages K (s + 1)}
+    (L : WeakRowCompression E S) (anchor : E 0 0 ≠ 0) : L.label 0 = 0 := by
   classical
-  obtain ⟨L⟩ := rowCompression_exists_core E S strict sep
   let F := Fintype.linearCombination K E
   let f := rowsOf F
   have hzero : (0 : Fin (s + 1)) ∈ pivots (K := K) f := by
@@ -216,13 +215,25 @@ theorem rowCompression_exists (E : Fin (d + 1) → Stages K (s + 1))
     rw [L.labels]
     exact hzero
   obtain ⟨j, hj⟩ := inRange
-  have first : L.label 0 = 0 :=
-    le_antisymm ((L.label.monotone (Fin.zero_le j)).trans_eq hj) (Fin.zero_le _)
-  refine ⟨⟨L.label, first, L.independent, L.B, ?_, L.causal⟩⟩
+  exact le_antisymm ((L.label.monotone (Fin.zero_le j)).trans_eq hj) (Fin.zero_le _)
+
+theorem WeakRowCompression.strict_of_strict {E : Fin (d + 1) → Stages K (s + 1)}
+    {S : Stages K (s + 1) →ₗ[K] Stages K (s + 1)}
+    (L : WeakRowCompression E S) (strict : StrictCausal S) :
+    ∀ i j, i ≤ j → L.B i j = 0 := by
   intro i j hij
   rcases hij.lt_or_eq with h | rfl
   · exact L.weak i j h
   · exact (L.diagonal i).trans (strictCausal_diagonal_zero strict _)
+
+theorem rowCompression_exists (E : Fin (d + 1) → Stages K (s + 1))
+    (S : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) (strict : StrictCausal S)
+    (sep : Function.Injective (Fintype.linearCombination K E))
+    (anchor : E 0 0 ≠ 0) : Nonempty (RowCompression E S) := by
+  classical
+  obtain ⟨L⟩ := rowCompression_exists_core E S strict sep
+  exact ⟨⟨L.label, L.first_of_anchor anchor, L.independent, L.B,
+    L.strict_of_strict strict, L.causal⟩⟩
 
 /-- Subtract the physical diagonal, apply the strict factorization, and
 then restore the same diagonal at the retained labels. -/

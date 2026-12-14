@@ -54,7 +54,9 @@ observed part of \(Bu\) lies in the projection of \(S\), choose
 The first summand comes from a vector vanishing on the output prefix,
 and \(B\) sends the second to \(s+G(Bu-s)\in S\). This proves the reverse
 kernel inclusion. The [two-version audit](anchored-chronological-rank/REPLAY.md)
-checks this local equality, not the block packing below.
+checks the local equality and, from the same compressed tableau,
+both residual images and the last seed. The block packing below
+remains a written proof.
 
 **Ordered pairs.** Suppose \(g<k\), and put \(r=k-\epsilon\).
 By (A) every augmented cut has dimension at most \(r\); in particular

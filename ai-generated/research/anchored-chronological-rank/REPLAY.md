@@ -21,3 +21,42 @@ SHA-256 of the checked [module](../../lean/RKCert/ReviewedNative/Chronological/A
 651df4f4ec8fe2a6f212a65ce5c5d4d070d47c3866bf485f0e4dabaea8db371e  RKCert/ReviewedNative/Chronological/AugmentedCut.lean
 7707aaf69bb7963fe308ebcb6d3bd13433fc7aacb36f340c3c03a19a83ffeaa3  AuditAugmentedCut.lean
 ```
+
+### The two images and the last seed
+
+Using the same compiler flags and pins, compiled
+[Compression](../../lean/RKCert/ReviewedNative/Chronological/Compression.lean),
+[Band](../../lean/RKCert/ReviewedNative/Chronological/Band.lean),
+[BandRank](../../lean/RKCert/ReviewedNative/Chronological/BandRank.lean)
+and the [joint audit](AuditAnchoredImages.lean) on both versions.
+The audit checks both images, a vector of the common preimage with
+first entry one, and every weak and strict augmented cut on that same
+witness. Its eight axiom reports contain only the three axioms above.
+The rank-packing and stage-count steps remain written arguments.
+
+On both pins, the unchanged JetReduction, LargeBandRank, GradedSeparation
+and GradedStep sources from `500e1c22f` recompiled against these modules.
+All 43 commands of the previous strict signature/axiom audit produced
+byte-identical output (SHA-256
+`425ac9b30404dafd93a201b0c7787abf2575df87e63f58e2b5793a4ff3d39215`).
+
+The compressor needs only the last monomial seed, not a new column or
+an inverse of the width. Put \(v=E_d\), \(n=d+1\), and \(w=v-Mv\in U\).
+To \(nTv-Cv\in V\) add \(Cw-nTw\in V\); normalization gives
+\(nMTMv-CMv\in MV\) because \(MCM=CM\). The existing compressed row
+action on \(v\) now gives \(nBh_d-Xh_d\in W\). The previous strict
+and weak existence theorems project the same constructor, without
+assuming this last seed.
+
+SHA-256:
+
+```
+8e0643a477da84445ab7dc48716b33549e7d9a13760f3308e2468747b8800b81  RKCert/ReviewedNative/Chronological/Compression.lean
+37fe807efe7f01a62493bf91caf06d6ef68644808ecd39d67f79a3ebc63b1084  RKCert/ReviewedNative/Chronological/Band.lean
+e69943656ef2880f3dc568f0bc7d0a08937f74131ee1b7bc193b127d95d24253  RKCert/ReviewedNative/Chronological/BandRank.lean
+fd63e0c05b5daf9fa673a859f99e04e78ff26439adf3944db7129946820792e8  AuditAnchoredImages.lean
+```
+
+Historical receipts for the previous compression and band sources remain
+unchanged. For the exact old source bytes in those receipts, see the
+[pre-consolidation revision](https://github.com/dzhang314/RKResearch/tree/500e1c22fe7010cb8dc32f3cc6358f84d1b6165b/ai-generated/lean/RKCert/ReviewedNative/Chronological).

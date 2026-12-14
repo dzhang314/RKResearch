@@ -16,7 +16,11 @@ parser.add_argument('--previous', action='store_true', help='check the earlier c
 parser.add_argument("--literal", type=Path, help="independent factorial-unit tableau JSON; requires --all, --stages and --witness")
 parser.add_argument("--stages", type=int, help="expected number of distinct strict rows in --literal")
 parser.add_argument("--witness", type=Path, help="JSON list of [tree, normalized defect] pairs for --literal")
+parser.add_argument("--localized-at", type=int, metavar="D",
+                    help="allow exactly the specified common denominator of a literal")
 args=parser.parse_args()
+if args.localized_at is not None and (args.literal is None or args.localized_at <= 0):
+    parser.error("--localized-at requires --literal and a positive denominator")
 if args.literal is not None:
     if not __debug__:
         parser.error("literal verification requires assertions enabled")
@@ -57,10 +61,16 @@ assert len(A) == len(b) == s
 assert all(len(row) >= i and not any(row[i:]) for i, row in enumerate(A))
 assert len({row[:i] + (0,) * (s - i) for i, row in enumerate(A)}) == s
 D = lcm(*(v.denominator for row in A for v in row), *(v.denominator for v in b))
-assert args.rational_grid or paid_remainder(D) == 1
+if args.localized_at is not None:
+    assert D == args.localized_at
+else:
+    assert args.rational_grid or paid_remainder(D) == 1
 if args.literal is not None:
     assert str(D) == data["coefficient_common_denominator"]
-    print(f"common denominator {D}, supported on primes at most {p}")
+    if args.localized_at is not None:
+        print(f"checking literal only where {D} is invertible")
+    else:
+        print(f"common denominator {D}, supported on primes at most {p}")
 
 # Scaling A by D scales the weight vector of a size-n tree by D**(n-1).
 scaled_A = [

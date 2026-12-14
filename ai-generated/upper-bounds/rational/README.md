@@ -2,7 +2,7 @@
 
 Examples at current stage counts: ERK orders 1–4; DIRK orders 1, 2, 4, 5, 6 and 7; and strict SDIRK orders 1 and 2. Quadratic radicals are unnecessary for the newer 7-stage order-7 DIRK witness. The order-20 rational midpoint extrapolation fixture below is a certified alternative, not the 42-stage best-known construction in this archive.
 
-- [Exact factorial-unit ERK tableaux at orders thirteen and fourteen](../../research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md): 29 and 32 stages, respectively, over every nonzero commutative ring inverting the corresponding factorial. Independent exact arithmetic, not Lean.
+- [Exact factorial-unit ERK tableaux at orders thirteen and fourteen](../../research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md): 29 and 32 stages, respectively, over every nonzero commutative ring inverting the corresponding factorial. Independent exact arithmetic, not Lean. The [complementary denominator pairs](../../research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md#one-fewer-stage-over-fields-and-local-rings) take 28 and 31 stages over admissible fields, local rings, and finite-characteristic rings.
 - [Exact rational DIRK order twelve in 17 stages](../../research/dirk12-seventeen-rational-boole/README.md): the current rational upper bound.
 
 - [Exact 18-stage DIRK order twelve over every nonzero commutative ring inverting 12!](../../research/dirk12-eighteen-factorial-boole/README.md): the current single-tableau uniform upper bound.

@@ -1,0 +1,14 @@
+checking literal only where 63108149635365825844864236060394560000000 is invertible
+order 13, 28 stages: all 20299 rooted conditions
+2 next-order defects generate the unit ideal
+checking literal only where 76728555216729869827296596299340936819165568000000 is invertible
+order 13, 28 stages: all 20299 rooted conditions
+2 next-order defects generate the unit ideal
+order 13, 28 stages: denominator gcd 75518194752000000 divides (13!)^4
+checking literal only where 834155253846235310480960446874856960000 is invertible
+order 14, 31 stages: all 53272 rooted conditions
+1 next-order defects generate the unit ideal
+checking literal only where 1682474566943325550559387075745862069900800000 is invertible
+order 14, 31 stages: all 53272 rooted conditions
+1 next-order defects generate the unit ideal
+order 14, 31 stages: denominator gcd 274611617280000 divides (14!)^4

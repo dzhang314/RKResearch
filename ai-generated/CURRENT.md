@@ -6,7 +6,7 @@
 
 ## December 14: shared rank bounds and fixed-prefix order raising
 
-- **Factorial-unit ERK upper bounds.** The [order-13 and order-14 tableaux](research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md) use **29 and 32 stages**, respectively, down from 30 and 33. The same exact verifier checks every rooted condition and exact order over all allowed base rings. The smaller real upper bounds and Lean certification status are unchanged.
+- **Factorial-unit ERK upper bounds.** The [order-13 and order-14 tableaux](research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md) use **29 and 32 stages**, respectively, down from 30 and 33. The same exact verifier checks every rooted condition and exact order over all allowed base rings. The smaller real upper bounds and Lean certification status are unchanged. The [two-grid construction](research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md#one-fewer-stage-over-fields-and-local-rings) improves these to 28 and 31 over admissible fields, local rings and finite-characteristic rings.
 - **Strict SDIRK10 (15–17 stages over the reals).** In the width-15 case with exactly one vanishing quadratic stage defect, [a clean seventh stage forces an arithmetic opening](research/sdirk-ten-fifteen-star-exclusion/README.md), and a clean ninth stage forces the reversed arithmetic opening. This is a scoped written proof supported by exact arithmetic, not a Lean or unrestricted exclusion.
 
 

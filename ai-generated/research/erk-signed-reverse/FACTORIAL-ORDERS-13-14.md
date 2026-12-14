@@ -52,3 +52,47 @@ python -B verify.py 14 --all --stages 32 \
 
 The two witness files give the actual nested rooted trees.
 The previous verifier commands and literals are unchanged.
+## One fewer stage over fields and local rings
+
+Every field, every local ring and every nonzero commutative ring of
+finite characteristic in which the relevant factorial is invertible
+admits **28 stages at order 13** and **31 at order 14**. These are
+upper bounds for ordinary explicit methods, not minima and not new
+upper bounds over the reals.
+
+The [shared constructor](projected_middle.py) projects away two
+reverse coordinates in both cases. For order 13, retain six rows of
+the [eight-row chart](SHARP-PAID-ERK-GRADE-FIVE.md) instead of seven.
+For order 14, retain the same nine rows but remove one scalar site.
+The two grids use the origin and both signs of the following radii
+in the centered reverse coordinate:
+
+- Grid 1: (1,2,3,4,5,6), all divided by six.
+- Grid 2: (1,2,3,6,7,8), all divided by six.
+
+Each grid gives (11+6+13-2=28) or (11+9+13-2=31) stages after the
+two endpoint identifications. There are seven measurements for seven
+unknowns, so the reconstruction now uses rational inverses, rather
+than requiring a left inverse over the factorial localization.
+This is why one must check the actual denominators for each grid.
+
+The [pair replay](verify_projected_pair.py) pins four JSON digests and
+denominators. It regenerates each tableau, checks its digest, and
+runs the same exhaustive literal verifier and the same next-order
+witnesses as above. For each order, the gcd of its two denominators
+divides the fourth power of the corresponding factorial. Consequently
+the denominators generate the unit ideal in every admissible ring.
+
+In a local ring at least one denominator must then be a unit. In
+finite characteristic, decompose the ring into its prime-power
+characteristic factors by the Chinese remainder theorem. In each
+factor one of the two denominators is prime to its characteristic
+and hence invertible. Combine the tableaux entry by entry in the
+product of the factors. The same next-order defects hold in each
+factor. This argument does not give a single shorter tableau over the
+factorial localization or imply the shorter bounds over arbitrary
+nonlocal rings.
+
+From this directory, run `python -B verify_projected_pair.py`.
+For either individual shorter tableau use, for example,
+`python -B projected_middle.py 13 --grid 2` to print the JSON.

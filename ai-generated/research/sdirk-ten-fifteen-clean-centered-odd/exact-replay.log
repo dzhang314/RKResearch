@@ -1,0 +1,11 @@
+prime 1997, a= 176: star/arithmetic degrees 2/8, all quotient checks passed.
+prime 1997, a= 716: star/arithmetic degrees 2/8, all quotient checks passed.
+prime 1997, a= 999: star/arithmetic degrees 2/8, all quotient checks passed.
+prime 1997, a=1282: star/arithmetic degrees 2/8, all quotient checks passed.
+prime 1997, a=1822: star/arithmetic degrees 2/8, all quotient checks passed.
+prime 2203, a= 537: star/arithmetic degrees 2/8, all quotient checks passed.
+prime 2203, a= 740: star/arithmetic degrees 2/8, all quotient checks passed.
+prime 2203, a=1102: star/arithmetic degrees 2/8, all quotient checks passed.
+prime 2203, a=1464: star/arithmetic degrees 2/8, all quotient checks passed.
+prime 2203, a=1667: star/arithmetic degrees 2/8, all quotient checks passed.
+PASS: the clean-centered odd coefficient is excluded at every Gauss node.

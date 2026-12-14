@@ -1,33 +1,33 @@
-# A clean-clock requirement at the nineteen-stage ERK12 endpoint
+# Clean-clock requirements for strict ERK12
 
-**Result.** A real strict explicit nineteen-stage tableau of ordinary
-rooted order twelve needs at least three distinct clocks outside
+A real nineteen-stage strict explicit tableau of ordinary rooted
+order twelve needs at least three distinct clocks outside
 \(\{0,1\}\) on actual rows satisfying \((Ac)_i=c_i^2/2\).
-If the true grade-four pure space has dimension three, it needs at
-least four such clocks. This is a physical restriction even with
-repeated clocks and arbitrary individual output weights. It does not
-settle the real interval
+Separately, over any characteristic-zero field and at any width,
+ordinary rooted order at least twelve with grade-four pure rank
+\(f_4=3\) needs at least four such clocks.
+
+Neither result requires distinct abscissae or a sign condition on
+the weights. Only the first uses the width-nineteen rank ledger.
+The unrestricted real order-twelve interval remains
 [19](../erk12-eighteen-last-minimum-complete/README.md)–[20](../erk12-f9-offmesh-interleaved-repeat-twelve/README.md).
-The proof is written, with an exact arithmetic replay below.
+This is a written proof with an exact arithmetic replay.
 
 ## 1. The clean-support rank test
 
 Write \(c=A\mathbf{1}\), \(C=\operatorname{diag}(c)\) and
 \(d=Ac-c^{\odot2}/2\). Let \(E_j,F_j\) be the true numerical
 and zero-polynomial spaces through grade \(j\) (rooted size at most
-\(j+1\)), and \(f_j=\dim F_j\). The
-[width-nineteen rank ledger](../erk12-nineteen-high-pure-rank/README.md)
-gives
-\[
- (f_5,f_6)\in\{(5,6),(5,7),(5,8),(6,7)\}.
-\]
-For \(j\le4\), the ordinary pairing against clock polynomials separates
-the scalar models: a zero numerical profile of model \(P\) pairs to
-\(\int_0^1 P(x)^2\,dx=0\), since \(2j\le11\).
-Thus \(E_j=\mathcal P_j(c)\oplus F_j\) has dimension \(j+1+f_j\),
-where \(\mathcal P_j\) denotes polynomials through degree \(j\).
-On true columns the scalar models of \(C,A\) are multiplication by
-\(x\) and the primitive from zero, respectively.
+\(j+1\)), and \(f_j=\dim F_j\). Write \(\int_0^a\) for evaluation
+of the formal primitive from zero at \(a\). For \(j\le4\), a
+zero numerical profile with model \(P\) pairs against the paid
+clock tests \(1,x,\ldots,x^j\) to give
+\(\int_0^1x^kP(x)\,dx=0\) for \(0\le k\le j\).
+The rational Hilbert matrix of these tests is nonsingular by the
+Cauchy determinant formula. Thus \(E_j=\mathcal P_j(c)\oplus F_j\)
+has dimension \(j+1+f_j\), where \(\mathcal P_j\) denotes polynomials
+through degree \(j\). On true columns the scalar models of \(C,A\)
+are multiplication by \(x\) and the primitive from zero, respectively.
 
 The diagonal partial inverse \(C^\dagger\) (zero on clock zero) is
 a polynomial in \(C\). If \(d=0\), then \(C^\dagger Ac=c/2\), impossible
@@ -81,7 +81,14 @@ vanishes at each \(u_\ell\):
  \operatorname{span}\bigl(D_{10-r-j},\ldots,D_{r+j}\bigr),      \tag{3}
 \]
 where \(D_i\) are the monic orthogonal polynomials for
-\(x(1-x)\,dx\) on \([0,1]\). The particular polynomial
+\(x(1-x)\,dx\) on \([0,1]\), taken over \(\mathbb Q\).
+Their orthogonality and nonzero norms transfer to any characteristic-zero
+field. Indeed the Rodrigues expression for \(D_i\) is the monic
+normalization of \((x(1-x))^{-1}(d/dx)^i[x^{i+1}(1-x)^{i+1}]\).
+Integrating by parts \(i\) times proves orthogonality and computes
+the norm \(\int_0^1x(1-x)D_i x^i\) as a nonzero rational multiple
+of \(((i+1)!)^2/(2i+3)!\).
+The particular polynomial
 \[
  D(x)=132x^5-330x^4+300x^3-120x^2+20x-1
 \]
@@ -93,7 +100,13 @@ We use one elementary evaluation fact: a relation on \(h\) distinct
 nodes killing \(H,xH,\ldots,x^{h-1}H\) is supported on the roots of
 \(H\), by Vandermonde.
 
-## 3. Two proper clean clocks do not suffice
+## 3. The nineteen-stage requirement over the reals
+
+Only here use the
+[width-nineteen rank ledger](../erk12-nineteen-high-pure-rank/README.md):
+\[
+ (f_5,f_6)\in\{(5,6),(5,7),(5,8),(6,7)\}.
+\]
 
 Assume at most two proper clean labels. Cover them by \(0,1,u,v\),
 choosing any padding labels distinct from each other and both
@@ -147,39 +160,26 @@ then excludes \(f_4=3\), so \(f_4\ge4\).
   vanishes at that row. This would give
   \(\int_0^\eta x(x-\sigma)P_*(x)\,dx=0\), again excluded in §5.
 
-## 4. Grade-four rank three needs a fourth proper label
+## 4. Grade-four rank three needs four proper labels in characteristic zero
 
-Assume \(f_4=3\) and exactly three proper clean labels \(u,v,w\).
+Assume \(f_4=3\) and cover the proper clean labels by \(u,v,w\),
+padding with distinct nonendpoint nonroots of \(D\) if necessary.
 For the quartic case of (3), the relevant span is \(D_3,\ldots,D_7\).
-Any two evaluation rows are independent: a relation on at most two
-nodes kills \(D_5,xD_5\) and \(D_4,xD_4\), but these two consecutive
-polynomials have no common root. Therefore \(\sigma_4\le3\),
-so \(m\ge2\) by (2). Section 1 forces \(\sigma_4=3\) and \(K_4^0=0\).
-The three evaluation rows must have rank exactly two. Their relation
-has all three coefficients nonzero and kills
-\(D_5,xD_5,x^2D_5\) by the recurrence. Thus \(u,v,w\) are all roots
-of \(D\).
+Any two evaluation rows on this span are independent: a relation
+on at most two nodes kills \(D_5,xD_5\) and \(D_4,xD_4\), but
+\(D_4,D_5\) have no common root. Thus \(\sigma_4\le3\) and \(m\ge2\).
+Section 1 gives \(F_4=d\mathcal P_2(c)\) and writes \(d_i=R(c_i)\)
+on dirty rows, with \(0\ne R\in\mathcal P_2\).
 
-The dirty projection of \(E_4\) has rank \(8-3=5\), so \(m\ge5\).
-On those rows \(F_3=d\mathcal P_1(c)\) reads as
-\(R(c)\mathcal P_1(c)\), with \(\deg R\le2\) from §1.
-The dirty projection of \(E_3\) is therefore exactly the cubic
-evaluation space of rank four, giving \(\dim K_3=2\).
-For these cubic models, (3) gives the span of \(D_4,D_5,D_6\)
-before imposing the three roots. At roots of \(D_5\) the evaluation
-rank is one, since \(D_6=-\beta_5D_4\) there and \(D_4\) is nonzero.
-Consequently the actual supported models are \(P_*\mathcal P_1\)
-with \(P_*=D/Q\).
-
-Choose \(z,z_1\in K_3\) with respective models \(P_*,xP_*\).
-Since \(Cz-z_1\in F_4\cap U=0\), \(ACz=Az_1\) genuinely has
-grade at most four. At the first nonzero clean label \(\eta\),
-strictness and the clean support of \(z\) give a zero actual read.
-The difference from its scalar model evaluation is in \(F_4\) and
-also vanishes on that clean row. This would force
-\(\int_0^\eta xP_*(x)\,dx=0\).
-The ordered-triple receipts below exclude this at either \(\eta=1\)
-or any of \(u,v,w\).
+The actual grade-two column \(z=R(c)-d\) is supported on the clean
+rows and has scalar model \(R\). With \(Q=(x-u)(x-v)(x-w)\),
+(3) at grade two now gives \(QR\) proportional to \(D_5\). In particular
+\(R\) is a nonzero multiple of \(P_*=D/Q\) and all three proper labels really occur.
+At the first nonzero clean clock \(\eta\), the true grade-four
+column \(ACz\) reads zero by strictness. Its error from the scalar
+model is in \(F_4\), supported only on dirty rows. It follows that
+\(\int_0^\eta xP_*(x)\,dx=0\), contrary to the ordered-triple receipts
+at \(\eta=1\) or any proper label.
 
 ## 5. Exact nonzero primitive reads
 
@@ -211,5 +211,5 @@ Write \(I_\eta=\int_0^\eta xP_*\) and
 \]
 Other labellings follow by permuting the ordered roots. A nonzero
 residue proves a unit in the rational algebra, so every actual
-evaluation is nonzero. The real tableau itself is never reduced
+evaluation in characteristic zero is nonzero. No tableau is reduced
 modulo 13.

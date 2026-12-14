@@ -151,5 +151,38 @@ def evalAtPivotsEquiv [FiniteDimensional K M] (v : Fin s → Module.Dual K M)
     (sep : ∀ x, (∀ i, v i x = 0) → x = 0) (x : M) (i : pivots (K := K) v) :
     evalAtPivotsEquiv v sep x i = v i.val x := rfl
 
+variable {N : Type*} [AddCommGroup N] [Module K N]
+
+/-- A linear readout can remove greedy pivots, but cannot create a pivot at
+an index already dependent before that readout. -/
+theorem pivots_map_subset (v : Fin s → M) (f : M →ₗ[K] N) :
+    pivots (K := K) (fun i => f (v i)) ⊆ pivots (K := K) v := by
+  intro i hi
+  apply (mem_pivots (K := K) v i).mpr
+  intro h
+  have inc : earlier (K := K) v i ≤
+      (earlier (K := K) (fun j => f (v j)) i).comap f := by
+    refine Submodule.span_le.mpr ?_
+    rintro _ ⟨j, hj, rfl⟩
+    change f (v j) ∈ earlier (K := K) (fun j => f (v j)) i
+    exact Submodule.subset_span ⟨j, hj, rfl⟩
+  exact (mem_pivots (K := K) (fun j => f (v j)) i).mp hi (inc h)
+
+/-- Data from an arbitrary readout match the subspace precisely when every
+observable functional annihilating the subspace also annihilates the data. -/
+theorem exists_matching_iff_mem_dualCoannihilator
+    (P : M →ₗ[K] N) (U : Submodule K M) (x : M) :
+    (∃ u ∈ U, P u = P x) ↔
+      x ∈ (P.dualMap.range ⊓ U.dualAnnihilator).dualCoannihilator := by
+  rw [LinearMap.range_dualMap_eq_dualAnnihilator_ker,
+    ← Submodule.dualAnnihilator_sup_eq, Subspace.dualAnnihilator_dualCoannihilator_eq]
+  constructor
+  · rintro ⟨u, hu, h⟩
+    refine Submodule.mem_sup.mpr ⟨x - u, ?_, u, hu, sub_add_cancel _ _⟩
+    rw [LinearMap.mem_ker, map_sub, h, sub_self]
+  · intro h
+    obtain ⟨z, hz, u, hu, rfl⟩ := Submodule.mem_sup.mp h
+    exact ⟨u, hu, by rw [map_add, LinearMap.mem_ker.mp hz, zero_add]⟩
+
 end
 end RKResearch.Certified.Graded.Chronological

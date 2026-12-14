@@ -302,23 +302,27 @@ v vanishes on every h≠0 block (h is constant there and
 S respects it). Thus all nonzero ordinary scored
 labels occur in clean scalar blocks.
 
-For a clean block call its first reveal the earliest
-physical prefix where 1 cannot be matched by actual U
-on that block. Equivalently its normalized ω functional
-first lies in the span of the physical read rows of
-that prefix (linear separation); in the earliest greedy
-representative basis this is exactly the last nonzero
-coefficient of ω. At a clock with nonzero ordinary
-pool this is its first scored row in reverse
-chronology, so these two label orders reverse exactly.
-The literal origin is in its clean scalar block and is
-itself its first reveal: its coordinate functional
-kills every true pure U and reads 1. Thus ω on the
-origin block is the literal first coordinate functional,
-and any zero-clock ordinary score is physically first
-and cannot enter the first reverse scored triples.
-No claim that the literal origin **axis** is in E₆
-is needed.
+A clean block's first reveal is the first prefix on which
+its constant cannot be matched by (U). Apply the
+[shared pivot and prefix-matching lemmas](../../lean/RKCert/ReviewedNative/Chronological/Pivots.lean)
+to the local space (M) and its actual prefix restriction.
+The prefix fails precisely when its dual span contains the
+normalized (omega) that annihilates (U). In the earliest
+greedy basis this is the last nonzero coefficient of (omega).
+Thus, for a clock with nonzero ordinary pool, the forward reveal
+is its first scored stage in reverse. At the origin (omega)
+is the literal first read, which kills (U) and reads the constant
+as one. Its score cannot enter the first reverse triples. No
+claim about the literal origin axis belonging to (E_6) is needed.
+
+More generally the new quotient pivots are the pivots of (M)
+minus those of (U): their prefix count is the difference of
+the two prefix ranks. This is also the coordinate substitution
+in the [width-18 ERK common-root proof](../erk12-eighteen-wholly-raw-full-exit/COMMON-ROOT.md)
+and the [two-direction DIRK14 trace proof](../dirk14-m4-two-two-active-grid-first-clean-exclusion/README.md).
+When two functional rows have the same last nonzero coordinate,
+use a basis of their span with distinct last coordinates;
+do not replace the same read twice.
 
 **r=3, Bh∈K: quadratic clean-head filter.** Use the low head and joint-block projection from the
 hypotheses of this section. Suppose its fitted P has degree

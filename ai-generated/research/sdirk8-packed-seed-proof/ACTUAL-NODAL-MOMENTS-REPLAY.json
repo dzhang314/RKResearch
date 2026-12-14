@@ -1,0 +1,82 @@
+{
+  "provider_revision": "f0871efb059b7f9e3b51f03ef555a6d65a66d055",
+  "provider_source_sha256": {
+    "AuditSDIRK8PhysicalClipping": "657d85a08ecc2d0cd21c9627e6ba1cb6a4a78b101dce5d6b95c964fb2c4aafb2",
+    "AuditSDIRK8RearActionJoin": "baf3fb775e2629f3bda57c7e9275662ff62a1afa97ec71f586ea5aa2909edf67",
+    "AuditSDIRK8FactorSlots": "5c54f96f91d313f8cce420f730b67788d6acbe8ac154774fe30f7a3138e09155",
+    "AuditSDIRK8LegacyL": "6f8008058a519ba12c4182ef69a004c3b03e3a457541d725766f9a0587d20fd8",
+    "AuditSDIRK8NodalMoments": "6662628874140e2b47f0c6a0378b533fc6d22cd8327bd12073951ece814ac85e",
+    "AuditSDIRK8ActualDecodeAction": "4ec125a9305fd6b4cf4dbb702fab77f2d311e792bca20237a58a88ba131209ab",
+    "AuditSDIRK8RowWeight": "128f354ac361cabe8ffce2379477c7645ffb58b3bc2677179ae067931c90767f"
+  },
+  "replay_order": [
+    "RKCert.ReviewedNative.LagrangeNodalCorrection",
+    "AuditSDIRK8ReflectionMoments",
+    "AuditSDIRK8ClockDistinct",
+    "AuditSDIRK8BarycentricLowMoments",
+    "AuditSDIRK8NodalWeightFactor",
+    "AuditSDIRK8ActualNodalWeight",
+    "AuditSDIRK8DefectCubic",
+    "AuditSDIRK8ActualNodalDefect"
+  ],
+  "source_sha256": {
+    "ai-generated/lean/RKCert/ReviewedNative/LagrangeNodalCorrection.lean": "70e3b7144f168314533d10cc65228894caa74df3aeb51f2926c031639af00db7",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8ReflectionMoments.lean": "00c4f1fae0e927a29bedd2cfaf9d8a11d5c98fc4aab22d1500d7603e30355f9b",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8ClockDistinct.lean": "d1d68c7952680d03e1cd8d66cb6817cb83dc5f027dcfb0abde03135af68d624c",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8BarycentricLowMoments.lean": "e7b62715880d8a9c03151e56de0ebcd87342e041df324c6220d2f1b357374fc9",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8NodalWeightFactor.lean": "c321eee4921c3730fe7390c5a01186e3c8f7fdb3397a9806558b27296f60ac3d",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8ActualNodalWeight.lean": "30351a0b62465dcbcb3cdb0ad637c8fbff1bfb261b373b19976f50de1a8ec3b9",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8DefectCubic.lean": "bcadb14d3160cbc43f8c5a82e5f7546ee750659631c8fc7581a72f8ce852e1fa",
+    "ai-generated/research/sdirk8-packed-seed-proof/src/AuditSDIRK8ActualNodalDefect.lean": "ffd00d2852af79bcb6d45ae3fa82c3d7eeb0f763b0f0f42d23d8f15d0edfa342"
+  },
+  "typed_endpoints": [
+    "eval_selected_clock_injective",
+    "eval_selected_nodal_weight_read",
+    "eval_selected_pure_moments",
+    "eval_selected_nodal_defect_read",
+    "eval_selected_one_defect_moments"
+  ],
+  "expected_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "compile_options": "-M2048 -j1 -DwarningAsError=true (local deprecation exceptions only at cross-pin Finsupp conversions)",
+  "runs": {
+    "4.34.1": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1307640,
+        "log_sha256": "a9a240ef4bed8c9f373b00461428eb7f8eeac4c7e3eec7ee9d2ada085c24a42f"
+      },
+      "kernel": {
+        "pass": false,
+        "exit": -9,
+        "stop": "rss",
+        "rss_kib": 1884384,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "4.36.0": {
+      "strict_compile": "pass",
+      "typed": {
+        "pass": true,
+        "exit": 0,
+        "stop": null,
+        "rss_kib": 1180652,
+        "log_sha256": "a9a240ef4bed8c9f373b00461428eb7f8eeac4c7e3eec7ee9d2ada085c24a42f"
+      },
+      "kernel": {
+        "pass": false,
+        "exit": -9,
+        "stop": "rss",
+        "rss_kib": 1887956,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "scope": "Characteristic-zero selector root: selected clock injectivity, pure moments j<=7, signed cubic load, and single-defect moments j<=5. No weighted adjoint or word order."
+}

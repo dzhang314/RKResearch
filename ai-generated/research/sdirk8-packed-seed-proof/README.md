@@ -232,3 +232,31 @@ typed axiom check, and independent final kernel replay on Lean 4.34.1
 and 4.36.0. This supplies a real root for the selected-action theorem.
 It does not give uniqueness, reflected symmetry, or full affine-test
 order for the physical tableau.
+
+## Pure and single-defect moments of the physical tableau
+
+One [Lagrange coefficient identity](../../lean/RKCert/ReviewedNative/LagrangeNodalCorrection.lean)
+recovers both sets of moments. The physical weights are the cardinal
+quadrature weights plus an affine correction in nodal-derivative
+coordinates. The products of weights and selected defects are a single
+cubic in the same coordinates. In each case the correction has no
+degree-nine coefficient in the required range. This proves the pure
+moments through clock degree seven and the vanishing single-defect
+moments through degree five at a characteristic-zero selector root.
+
+The concrete reads use the existing [legacy divisor](LEGACY-DIVISORS.md)
+and [nodal numerator](NODAL-MOMENTS.md) proofs rather than rechecking their
+coefficient tables. The signed tail factors follow from the same clock
+and weight reflection, without a positivity assumption. The final
+[weight](src/AuditSDIRK8ActualNodalWeight.lean) and
+[defect](src/AuditSDIRK8ActualNodalDefect.lean) modules apply these reads.
+
+With their same-pin providers built, stage the shared Lagrange source
+under `RKCert/ReviewedNative` in the overlay and run `replay_modules`
+in the order recorded in [the receipt](ACTUAL-NODAL-MOMENTS-REPLAY.json).
+Retain the provider private object companions for the nonpublic
+`import all` proof dependencies. The historical provider sources are
+unchanged. Targeted strict compilation and five typed axiom checks
+passed on Lean 4.34.1 and 4.36.0; both independent `leanchecker` runs
+stopped at the memory limit. This is not a proof of the two-defect moments,
+the weighted adjoint, or affine-test order eight.

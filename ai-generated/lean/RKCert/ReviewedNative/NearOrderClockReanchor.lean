@@ -2,6 +2,7 @@ module
 
 public import RKResearch.OrderConditions
 public import Mathlib.Tactic.Ring
+import RKCert.ReviewedNative.StageCovariance
 
 @[expose] public section
 
@@ -238,31 +239,24 @@ theorem phi_edited (A : Matrix ι ι R) {k j l : ι} {a : R}
     {p : ℕ} (heq : ∀ t : FiniteRootedTree, (t.order : ℕ) + 2 ≤ p →
       Φ t A k = Φ t A l) (t : FiniteRootedTree) (ht : (t.order : ℕ) ≤ p) :
     Φ t (editedMatrix k j l a A) = rowEdit k j l a *ᵥ Φ t A := by
-  induction t with
-  | leaf => exact (rowEdit_mulVec_one k j l a).symm
-  | butcherProduct u v ihu ihv =>
-    have total : (u.order : ℕ) + (v.order : ℕ) ≤ p := by
-      simpa only [FiniteRootedTree.order, PNat.add_coe] using ht
-    have hp := u.order.pos
-    have hq := v.order.pos
-    have hu : (u.order : ℕ) ≤ p := by omega
-    have hv : (v.order : ℕ) ≤ p := by omega
-    simp only [Φ, ihu hu, ihv hv, editedMatrix_intertwine A hk hj ha]
-    symm
-    let e := leaf ◂ v
-    have hsize : (e.order : ℕ) = 1 + (v.order : ℕ) := by
-      simp only [e, FiniteRootedTree.order, PNat.add_coe, PNat.one_coe]
-    have he : Φ e A = A *ᵥ Φ v A := by simp only [e, Φ, one_mul]
-    rw [← he]
-    by_cases hlo : (u.order : ℕ) + 2 ≤ p
-    · by_cases hle : (e.order : ℕ) + 2 ≤ p
-      · exact rowEdit_mul_eq_pair k j l a (heq u hlo) (heq e hle)
-      · have hsmall : (u.order : ℕ) ≤ 2 := by omega
-        exact rowEdit_mul_const_left k j l a
-          (phi_order_le_two A hck u hsmall) (phi_order_le_two A hcj u hsmall)
-    · have hsmall : (e.order : ℕ) ≤ 2 := by omega
-      exact rowEdit_mul_const_right k j l a
-        (phi_order_le_two A hck e hsmall) (phi_order_le_two A hcj e hsmall)
+  refine StageCovariance.phi_eq_of_paid_graft
+    (fun v => rowEdit k j l a *ᵥ v)
+    (rowEdit_mulVec_one k j l a) (editedMatrix_intertwine A hk hj ha) ?_ t ht
+  intro u v total
+  let e := leaf ◂ v
+  have hsize : (e.order : ℕ) = 1 + (v.order : ℕ) := by
+    simp only [e, FiniteRootedTree.order, PNat.add_coe, PNat.one_coe]
+  have he : Φ e A = A *ᵥ Φ v A := by simp only [e, Φ, one_mul]
+  rw [← he]
+  by_cases hlo : (u.order : ℕ) + 2 ≤ p
+  · by_cases hle : (e.order : ℕ) + 2 ≤ p
+    · exact rowEdit_mul_eq_pair k j l a (heq u hlo) (heq e hle)
+    · have hsmall : (u.order : ℕ) ≤ 2 := by omega
+      exact rowEdit_mul_const_left k j l a
+        (phi_order_le_two A hck u hsmall) (phi_order_le_two A hcj u hsmall)
+  · have hsmall : (e.order : ℕ) ≤ 2 := by omega
+    exact rowEdit_mul_const_right k j l a
+      (phi_order_le_two A hck e hsmall) (phi_order_le_two A hcj e hsmall)
 
 
 theorem phi_edited_of_ne (A : Matrix ι ι R) {k j l i : ι} {a : R}

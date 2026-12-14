@@ -66,3 +66,11 @@ Sharpness for every \(d\ge2\) over \(\mathbb Q\): use \(d+1\) stages with unit f
 The [exact replay](verify-stage-covariance.py) validates the row identity in 360 finite-ring examples including characteristic two and zero divisors; checks exact enumerated and recurrent discrepancy spaces in 44 rational \(d=2\) cases and one \(d=3\) case; verifies all eight order-1-through-4 RK4 conditions and the stated order-five weight; checks the sharp chain example through \(d=9\). The identities above supply the general claims independently of the finite probes.
 
 The need to retain both components of each pair is also what makes the [terminal-pair order test](TERMINAL-PAIRS.md) exact. The [parallel terminal construction](../erk-quadratic-terminal-banks/README.md) uses a related degree count to reduce the order conditions to a signed moment matrix.
+
+The [Lean transport module](../../lean/RKCert/ReviewedNative/StageCovariance.lean)
+checks the row formula, unary and rooted-sum discrepancy identities,
+and exact transport below grade \(2d\). Two existing transport proofs
+now call its shared induction without changing their public statements.
+The module, both clients, and their existing audits compiled and passed
+independent kernel replay on Lean 4.34.1 and 4.36.0. The equality of
+the later discrepancy spaces is a written theorem here.

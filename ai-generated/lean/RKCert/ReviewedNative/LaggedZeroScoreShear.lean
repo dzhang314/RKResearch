@@ -2,6 +2,7 @@ module
 
 public import RKCert.ReviewedNative.NearOrderClockReanchor
 public import Mathlib.Tactic.Ring
+import RKCert.ReviewedNative.StageCovariance
 
 @[expose] public section
 
@@ -25,6 +26,7 @@ structure Edit (A A' S : Matrix ι ι R) (i j : ι) (a : R) : Prop where
 
 variable {A A' S : Matrix ι ι R} {i j : ι} {a : R} {k : ℕ}
 
+omit [Fintype ι] in
 /-- A one-row numerical difference is an exact supported axis. -/
 private theorem eq_add_single_of_agree {v w : ι → R} {j : ι}
     (h : ∀ z, z ≠ j → v z = w z) :
@@ -61,26 +63,9 @@ theorem phi_exact (D : Edit A A' S i j a)
     (shared : ∀ t : FiniteRootedTree, (t.order : ℕ) ≤ k + 1 → Φ t A i = Φ t A j)
     (t : FiniteRootedTree) (ht : (t.order : ℕ) ≤ 2 * k + 2) :
     Φ t A' = S *ᵥ Φ t A := by
-  induction t with
-  | leaf =>
-    simpa only [Φ] using D.mapOne.symm
-  | butcherProduct u v ihu ihv =>
-    have huPos := u.order.pos
-    have hvPos := v.order.pos
-    simp only [FiniteRootedTree.order, PNat.add_coe] at ht
-    have hu : (u.order : ℕ) ≤ 2 * k + 2 := by omega
-    have hv : (v.order : ℕ) ≤ 2 * k + 2 := by omega
-    simp only [Φ, ihu hu, ihv hv, D.advance]
-    symm
-    by_cases huSmall : (u.order : ℕ) ≤ k + 1
-    · exact mul_of_equal_left D (shared u huSmall)
-    · have hvSmall : ((leaf ◂ v).order : ℕ) ≤ k + 1 := by
-        simp only [FiniteRootedTree.order, PNat.add_coe, PNat.one_coe]
-        omega
-      have hvEq : (A *ᵥ Φ v A) i = (A *ᵥ Φ v A) j := by
-        simpa only [Φ, one_mul] using shared (leaf ◂ v) hvSmall
-      simpa only [mul_comm] using
-        (mul_of_equal_left D (u := A *ᵥ Φ v A) (v := Φ u A) hvEq)
+  exact StageCovariance.phi_exact_of_small_left D.mapOne D.advance
+    (d := k + 1) (fun u hu v => mul_of_equal_left D (v := v) (shared u hu)) t
+    (by omega)
 
 /-- At grade 2k+2 the first possible error is only at the edited row. -/
 theorem phi_one_axis (D : Edit A A' S i j a)

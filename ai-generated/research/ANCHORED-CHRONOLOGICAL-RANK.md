@@ -2,9 +2,9 @@
 
 At a rank jump \(j\to j+1\), compress only the first \(N\le j+1\)
 divided powers, keeping the next power available for the residuals.
-This gives one extra relation at the top of the square band. The primitive
-recovers the original rows on each interval of constant rank. This saves
-another \(k-\epsilon\) coordinates over the previous estimate.
+The key is that both residuals lie in the **same** space. On an
+interval of constant rank, the dimensions already paid before the
+interval limit the number of new rows that can use the old prefix.
 
 **Local lemma.** Over a field let \(h_0,\ldots,h_{N-1}\) be a basis,
 \(X\) diagonal, \(B\) lower triangular, and \(\dim W\le g\). Assume
@@ -14,9 +14,14 @@ another \(k-\epsilon\) coordinates over the previous estimate.
 for some additional vector \(h_N\), not required to be independent,
 and suppose every vector in \(W\) has zero first entry.
 Use \(\epsilon=0\) for arbitrary lower triangular \(B\), or \(\epsilon=1\)
-if strictly lower triangular. Then for \(k\ge1\),
+if strictly lower triangular. For \(k\ge1\), the following widths
+force \(g\ge k\):
 \[
- N\ \ge\ 3k^2-(2+2\epsilon)k+2+\epsilon \quad\Longrightarrow\quad g\ge k .
+ N\ge\begin{cases}
+ (5k^2-k+2)/2 & \epsilon=0,\\
+ (5k^2-3k)/2 & \epsilon=1,\ k\ge2,\\
+ 2 & \epsilon=1,\ k=1 .
+ \end{cases}
 \]
 No restriction on the diagonal of a weak \(B\) or on the characteristic
 is needed. Only \(N Bh_{N-1}-Xh_{N-1}\in W\) is used at the last index.
@@ -111,10 +116,27 @@ on \(P_{a-\epsilon}\). Thus \(S\subseteq L_a+(P_{a-\epsilon}\cap C)\), giving
  s-d_a\le\dim(P_{a-\epsilon}\cap C)-\dim(L_a\cap C)
       \le r-\eta_a .
 \]
-Together these give
+
+There is a second bound on \(s-d_a\) at every positive level. The
+first coordinate row belongs to \(P_a\cap W^\perp\) but not to \(E\).
+Consequently
+\[
+ \dim(S\cap E)+1\le\dim(P_a\cap W^\perp)
+       \le\dim(P_a\cap R)+1\le\dim(L_a\cap C)+1.
+\]
+The middle inequality costs only the one test against \(h_0\);
+the last uses the injection by \(B\) from (B). This is where using
+the same \(W\) for both residuals matters. Since
+\(L_a\subseteq S\subseteq L_a+E\), their images modulo \(E\)
+coincide. Hence
+\[
+ s-d_a=\dim(S\cap E)-\dim(L_a\cap E)
+      \le\dim(L_a\cap C)-\dim(L_a\cap E)\le f_a .
+\]
+Together these estimates give
 \[
  c-a\le d_c-s+r-\eta_a\le s-d_a+\epsilon+r-\eta_a
-      \le 2(r-\eta_a)+\epsilon.                              \tag{D}
+      \le r-\eta_a+\epsilon+\min(r-\eta_a,f_a).                \tag{D}
 \]
 
 **Sum the ranks.** At level zero, \(L_c\subseteq E\) makes \(L_c\)
@@ -128,15 +150,18 @@ of each positive level. Each strict increase costs one coordinate;
 there are at most \(M\) such increases. Including skipped levels at
 their nonnegative upper costs gives
 \[
- N\le k+M+\sum_{i=1}^{M}\bigl(2(r-t_i)+\epsilon\bigr)
-   =3k^2-(2+2\epsilon)k+1+\epsilon .
+ N\le k+M+\sum_{i=1}^{M}
+     \bigl(r-t_i+\epsilon+\min(r-t_i,i)\bigr)
+ =3k^2-(2+2\epsilon)k+1+\epsilon
+   -\binom{\max(r-1,0)}{2}.
 \]
-Here \(\sum_{i=1}^M t_i=k-1+r(r+1)/2\), also when \(k=1\) and
-\(\epsilon=1\), in which case the sum is empty and \(N\le1\).
-This is the required contradiction.
+Indeed \(\sum_i t_i=k-1+r(r+1)/2\); compared to charging
+\(r-t_i\) twice, the saving is \(r-1-i\) for \(1\le i\le r-2\)
+and zero otherwise. This gives the three thresholds above, including
+\(k=1,\epsilon=1\) where the sum is empty and \(N\le1\).
 
-The [previous row-flag argument](https://github.com/dzhang314/RKResearch/blob/5eeb087a906d388497014e1de6dc1d2a07ea6329/ai-generated/research/ANCHORED-CHRONOLOGICAL-RANK.md)
-used the weaker threshold \(3k^2-(1+2\epsilon)k+2\). The
+The [preceding row-flag bound](https://github.com/dzhang314/RKResearch/blob/4032ce149c9374a0b35bc522ad273f4d8848a8d7/ai-generated/research/ANCHORED-CHRONOLOGICAL-RANK.md)
+did not use this second estimate. The
 [two-version audit](anchored-chronological-rank/REPLAY.md) checks
 the earlier cut equality, both residual images and the last seed,
 not this new rank bound.
@@ -145,7 +170,7 @@ not this new rank bound.
 
 ### How much can repeated clocks cost?
 
-The factor two in (D) can be dropped if each interval of constant
+The minimum term in (D) can be dropped if each interval of constant
 rank uses distinct clocks. More generally, only **disjoint pairs of
 equal clocks** can contribute to its second charge. Write \(m_t\)
 for the multiplicity of clock \(t\) among the \(N\) retained rows
@@ -185,7 +210,7 @@ does not assume that \(B_I\) itself preserves clock fibers.
 
 Consequently \(d_c-s\le\epsilon+\sum_t\lfloor\dim F_t/2\rfloor\):
 restricting to \(I\) loses at most the skipped coordinate beyond \(S\).
-Use this instead of \(d_c-s\le\epsilon+r-\eta_a\) in (D).
+Use this in the first inequality of (D).
 The intervals of positive levels are disjoint, and none contains
 row zero, so the pair counts sum to at most \(\sum_t\lfloor m_t/2\rfloor\).
 The remaining budget is

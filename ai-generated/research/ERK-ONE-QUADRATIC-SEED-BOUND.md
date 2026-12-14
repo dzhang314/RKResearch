@@ -197,7 +197,7 @@ After rescaling by units, the remaining multipliers
 $(1-X)^{i-1}$ form a basis through degree $d-1$. The
 [Beta determinant](../lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md#the-two-polynomial-calculations-behind-the-count)
 with $(a,b,h)=(1,m+1,d)$ costs exactly $(m+2d+1)!$ and forces
-$Q=0$. Now (1) gives $2d+1$ dimensions in $2d$ positions. This
+$Q=0$. Now (5) gives $2d+1$ dimensions in $2d$ positions. This
 replaces the full-tree dense-width step, also when $d=5$.
 
 **What the detector uses.** The [penultimate-tap lemma](clock-localized-tail/PENULTIMATE-PAID-TAP.md)

@@ -226,13 +226,15 @@ written and reuses the published Jacobi checks.
 
 This section is a **written conditional exclusion** at real width 19 and
 rooted order 12, not a new unrestricted stage floor. It reuses the joint
-blocks rather than imposing a uniform-mask hypothesis. The first goal is
-to align the **same six scored nonzero clocks** in forward and reverse
-chronology. Forward restrictions then leave two exact Jacobi pencils;
-reverse restrictions rule out both.
+blocks rather than imposing a uniform-mask hypothesis. The forward
+restrictions and the common reverse clock pencil yield incompatible
+algebraic degrees. The
+[earlier interval-based proof and replay](https://github.com/dzhang314/RKResearch/tree/3a8189621417dd5b2e54d0c0b0335c622b0ded4f/ai-generated/research/erk12-nineteen-minimal-sixth-r3-joint-block)
+remain pinned independently.
 
 Work in the $(f_5,f_6)=(5,6)$ chart with a first adjoint supported at
-a single clock. The backward input is the three-mark one-escape flag
+a single clock and full primitive discrepancy rank. The backward input
+is the three-mark one-escape flag
 \(W=K+\mathbb R\boldsymbol{s}P_2\) with invariant part \(K\) of rank 3,
 \(L_4=K+\mathbb R\boldsymbol{s}P_1\),
 \(L_3=K+\mathbb R\boldsymbol{s}\), and \(E_8=L_3^\perp\).
@@ -401,9 +403,10 @@ on each nonzero clean clock is proportional to \(P(c)/J_5(c)\).
 The higher clock marks of \(\mathbf g\) are not needed for this
 weight ratio.
 
-Let x,y be the first two nonzero clean reveals in
-forward chronology. The first literal occurrence of a
-clock need not be its reveal. On the prefix of x, clear
+Let \(x,y\) be the first two distinct nonzero clean reveals
+where the contrast polynomial is nonzero. The first literal
+occurrence of a clock need not be its reveal. An earlier
+clean reveal at a root of the polynomial already vanishes. On the prefix of x, clear
 Cg by true U up to the last strict predecessor; the same
 correction marked by C clears C²g. A local detector on
 the offending clean block kills U, hence F₆ (w=0), and
@@ -420,9 +423,9 @@ The primitive is
 y=3x/4. Both are roots of the same Jacobi pencil, so
 x is a nonzero root of
 \(J₆(X)J₅(3X/4)-J₅(X)J₆(3X/4)\).
-Its decic factor has exactly two real roots by
-exact rational isolation (approximately 0.833053
-and 1.269683).
+The displayed polynomial has degree eleven, with nonzero leading
+coefficient and a root at zero. Thus \(x\ne0\) has degree at most
+ten, contradicting the degree-330 norm in the full-primitive chart.
 
 The first three distinct scored reverse labels
 t,u,w in reflected units are chosen from the
@@ -448,17 +451,8 @@ the required relations are
 R(1-w)A(t,u,w)=R(1-t)(w-u)/(t-u),\quad
 R(1-w)A(u,t,w)=R(1-u)(w-t)/(u-t).
 \]
-The short exact replay [q3-r3-clean-jacobi.py](q3-r3-clean-jacobi.py) isolates
-both possible real x, uses rational interval sign
-changes to bracket all four other roots for each,
-checks all divisor signs, and excludes all 48
-ordered triples by interval evaluation of these
-two relations. This is a full finite exclusion of
-the stated quadratic-fit sector, not point samples.
-Run it with `python3 q3-r3-clean-jacobi.py` (SymPy required).
-The script shares the exact interval and reverse-triplet tests with
-the cubic argument below. Neither argument requires genuine
-grade-four lifts of the whole core.
+These reverse equations are retained for the later divisor argument;
+they are not needed for the quadratic degree comparison.
 
 ### A cubic fit must add a genuine pure at grade seven
 
@@ -544,31 +538,9 @@ at \(1\) and \(z^4N/[6300(4z-3)]\) at \(z\). Substituting
 \(x,xz\) are roots of the same pencil \(J_6+\tau J_5\), the
 same relation holds for \(J_6\) in place of \(J_5\).
 
-The [exact replay](q3-r3-clean-jacobi.py) removes the common
-factor \(z-1\) from both equations and eliminates \(x\). The
-resultant is a nonzero constant times \(z^{15}H_6(z)H_{50}(z)\),
-with subscripts indicating degrees. The linear subresultant
-\(A(z)x+B(z)\) is a polynomial combination of the original
-two equations, so it vanishes even if a leading coefficient
-drops. It forces \(x=0\) on the \(H_6\) factor. On \(H_{50}\),
-\(A\) does not vanish, so the replay recovers \(x\) by rational
-interval evaluation on all 12 simple real isolators. Each
-pencil has six distinct nonzero real roots, including \(x,y\),
-and the replay certifies \(P\ne0\) at all six. Thus \(x,y\) are
-the first two nonzero clean reveals without qualification, and
-\(F=P Q_4\) is impossible: a cubic factor of \(F\) would have
-at least two nonzero clean roots.
-
-Now \(F-P Q_4\) is a nonzero multiple of the seven-head hull.
-At the origin \(P\) is nonzero, since otherwise zero would also
-be a head root, where \(P\ne0\). In the clean-weight identity
-\(L\) is constant, so the ratios are again \(P(c)/J_5(c)\) up to
-one common factor. The same two Hermite equations rule out all 24 ordered
-reverse triples from the other four roots in each pencil.
-These 288 exact comparisons include overshooting clocks. This
-closes the stated \(r=3,\ B\mathbf h\in K\) case for both degrees,
-by a written argument with an exact replay, not a Lean proof of
-the full case or an unrestricted ERK12 lower bound.
+These equations are the input to the
+[shared degree obstruction](#three-heads-one-degree-comparison-replaces-the-reverse-triplet-checks).
+They do not require certifying \(P\ne0\) at every nonzero clean clock.
 
 ## The same tests with a one-dimensional forward core
 
@@ -578,7 +550,7 @@ whole \(f_4=4\) case and, for \(f_4=3\), all global polynomial
 fits through degree three and the quartic fit with \(P(0)=0\).
 A global fit here means that on every nonzero head phase the
 actual head value is \(P(c)\); it need not hold on zero head
-phases. This uses the same exact replay as above.
+phases. The proof reuses the same forward degree obstruction.
 
 [The rank-one forward ingress](../erk12-nineteen-minimal-sixth-rank-one-core/README.md) gives \(U=\mathbb R\mathbf d\),
 with a genuine grade-two uniform mask at one clock, and
@@ -646,22 +618,10 @@ most three, even when the low direction and the head differ.
 Clear \(G(\mathbf c)-A\mathbf d\) on the mask with a genuine
 \(U\) correction. The resulting clean-only contrast is in
 \(E_3\); the shared forward restrictions apply to \(G\).
-The first two zero-discrepancy tests exclude degree at most
-one, and the quadratic and cubic selectors certify \(G\ne0\)
-at every nonzero clean root. The normalized quadratic also
-has nonzero constant. If \(\deg P\le2\), then \(F-PQ_5\) has
-degree at most seven and eight head roots, so \(P\) divides
-\(F\). A nonzero root of \(P\) in \(F\) contradicts the
-selector. A linear \(P\) with its root at zero would make
-\(G\) at most quadratic with zero constant; a constant \(P\)
-would make \(G\) at most linear. These cases are excluded.
-
-For cubic \(P\), the same nonzero-root test rules out
-\(F=PQ_5\), so \(F-PQ_5\) is a nonzero multiple of the
-eight-head hull. In the clean-weight identity use \(n=8\)
-and the true bank \(\mathbf wP_6\subset F_8\). The numerator
-\(L\) is constant, giving the same reverse ratio \(G/J_5\)
-up to scale. The shared 288 reverse triples exclude the fit.
+The first two zero-discrepancy tests exclude degree at most one.
+Degrees two and three contradict the degree-330 norm by the same
+[degree obstruction](#three-heads-one-degree-comparison-replaces-the-reverse-triplet-checks).
+This does not require determining whether \(P\) divides \(F\).
 
 ### The quartic with zero constant
 
@@ -677,15 +637,8 @@ and in \(E_4\). Its first two clock marks are through grades
 five and six, so these inputs give exactly the cubic primitive
 tests for \(XG,X^2G,X^3G\) at the first clean reveal, and the
 two tests with the additional \(X-x\) factor at the second
-reveal. The shared grade-seven spill and selector therefore
-certify \(G\ne0\) at all nonzero clean roots. Since \(P(0)=0\)
-there is no head at zero; evaluating \(F-PQ_5=TL\) there
-gives \(L(0)=0\). If \(L=0\), \(P\) divides \(F\), contradicting
-that nonvanishing of \(G\). Otherwise \(L=aX\) with \(a\ne0\),
-and the actual reverse ratio \(P/(J_5 L)\) is proportional to
-\(G/J_5\). The same 288 exact comparisons now exclude this
-quartic as well. This argument does not assume a fifth paid
-mark.
+reveal. They give the same degree contradiction for \(G\), without
+determining the affine divisor \(L\).
 
 ### The nonanchored factor case
 
@@ -798,27 +751,9 @@ At the first two nonzero clean reveals, the inputs
 \(C\mathbf g,C^2\mathbf g,C(C-xI)\mathbf g\) advance through
 \(E_6\) or \(E_7\); both pure flags are silent on clean classes
 by hypothesis. Thus the earlier quadratic forward tests
-apply verbatim. They give the same two exact pencils,
-nonzero \(P\) at all nonzero clean clocks, and \(c\ne1\) on
-each of those clocks.
-
-At any of the first three distinct reverse scored clocks
-the corresponding \(z\)-read is nonzero. Otherwise test
-with the squared hull of the earlier distinct scored
-clocks in reflected coordinates. Its degree is at most
-four and its genuine discrepancy lies in \(L_5S=zP_2\),
-including for degree four; no affine discrepancy fit is
-needed for this guard. Every earlier scored donor is killed,
-but the integral to the nonzero current reflected clock
-is nonzero. This contradiction proves the guard, which also
-gives \(c\ne\lambda\) at the three scores. Thus the reverse
-ratios are proportional to \(P(c)/[J_5(c)(c-\lambda)]\).
-Plugging them into the two degree-three Hermite equations
-and clearing the clean denominators gives two linear
-equations in \(\lambda\). The same quadratic replay uses
-one extra \(2\times2\) determinant to rule out joint
-solvability on all 48 ordered triples. No separate clock
-isolation or replay file is required.
+apply verbatim and give the same decic, contrary to degree 330.
+This use of the quadratic argument requires the flat flag; it does
+not apply to the genuine grade-seven spill case.
 
 ### Two other fits require no flat grade-seven flag
 
@@ -828,16 +763,10 @@ and six and models \(XG,X^2G,X^3G\). Their first two forward
 reveal comparisons are exactly those in the
 [anchored quartic argument](#the-quartic-with-zero-constant):
 a true \(E_6\) input has \(F_7\) primitive error, whose clean
-projection is a multiple of \(\chi\); subtracting a true
-\(E_5\) input preserves that multiple. Degree at most one
-for \(G\) fails the first two tests. Degrees two and three
-give the same exact quadratic and cubic checks, respectively,
-and \(G\ne0\) at all six nonzero clean labels. At the origin
-there is no head, so \(F-PQ_3=T_6L\) forces \(L(0)=0\).
-If \(L=0\), the degrees force \(P\) to be a quartic factor
-of \(F\), contrary to the nonvanishing of \(G\). Otherwise
-\(L=aX\) and the actual reverse ratio is proportional to
-\(G/J_5\), so the existing exact comparisons exclude the fit.
+projection is a multiple of \(\chi\); subtracting a true \(E_5\)
+input preserves that multiple. As above, degree at most one for
+\(G\) fails the first two tests; degrees two and three contradict
+the norm. No affine-divisor case split is needed.
 
 If \(P(0)\ne0\) and \(L=0\), the degrees force \(P\) to be
 a quartic factor of \(F/X\). The two omitted nonzero clean
@@ -1043,13 +972,9 @@ If the origin's ordinary pool were zero, the six nonzero
 scored labels alone would integrate all polynomials through
 degree eleven. Their monic hull would then be the shifted
 Legendre polynomial of degree six (orthogonal for \(dX\)),
-namely \(J_6+(3/13)J_5\). The exact norm on this fixed pencil rules it out: the six
-reflected roots split modulo 479 and all 180 reduced factors
-are nonzero (product 24).
-This is nonvanishing at an exact rational parameter, not
-an inference from a failed finite-field tableau search.
-Hence the origin's total output weight cannot vanish,
-regardless of cancellation among same-clock scores.
+namely \(J_6+(3/13)J_5\). The rational parameter \(3/13\)
+contradicts the degree-330 norm, so the origin's total output
+weight cannot vanish, regardless of same-clock cancellation.
 
 ### The scored-unit parameter is excluded
 
@@ -1159,14 +1084,14 @@ the primitive \(J\)). The four labels are pencil roots, and
 \[
 \frac{j_6(Y)j_5(s)-j_5(Y)j_6(s)}{Y-s}.
 \]
-Both divisions are by monic polynomials. The shared exact
-replay takes the three remainder coefficients \(e_0,e_1,e_2\)
-and computes the gcd of the two resultants
-\(\operatorname{Res}_a(e_0,e_1)\), \(\operatorname{Res}_a(e_0,e_2)\).
-It is a nonzero constant times \(j_5(s)^3\) in characteristic
-zero. No specialization can give a finite common \(a\)
-without annihilating both Sylvester determinants, even if
-a leading coefficient drops. This contradicts \(j_5(s)\ne0\).
+Both divisions are by monic polynomials. As polynomials in
+\((a,s)\), the constant and linear remainder coefficients have
+bidegrees at most \((3,10)\) and \((3,9)\). Their resultant in
+\(a\) is nonzero of degree at most 57 in \(s\). The
+[shared check](q3-r3-clean-jacobi.py) specializes \(s=2\) and reduces
+modulo 17 to verify nonvanishing with both leading degrees retained.
+A common root would give \([\mathbb Q(s):\mathbb Q]\le57\), yet
+\(\tau=-j_6(s)/j_5(s)\) is in that field and has degree 330.
 So all four reverse score ratios are defined in this scope.
 
 ### A genuine clean indicator cannot occur after the first nonzero reveal
@@ -1188,24 +1113,14 @@ therefore gives
  \chi(\lambda)J[XQ_\lambda](x)
        -\chi(x)J[XQ_\lambda](\lambda)=0,\qquad Q_\lambda(x)=0.
 \]
-The exact univariate elimination in \(x\) has only the factors
-\(\lambda^5,(\lambda-1)^5,J_5(\lambda)^5\) and factors of degrees
-ten and forty. The degree-ten factor has no real roots. The
-degree-forty factor is irreducible: its squarefree modular factor
-degrees \(9,12,19\) at 19 and \(1,5,34\) at 23 have no common
-proper subset sum. All leading degrees survive both reductions.
-
-At the place \(\lambda=330\bmod593\) of that degree-forty factor,
-\(J_5(\lambda)\) is a unit and the associated \(\tau\) reduces
-to 70. All six pencil roots are distinct mod 593 and the
-degree-330 norm evaluates to \(495\bmod593\) in the reduced
-normalization. This rules out **every** real root of the
-degree-forty factor: if a characteristic-zero root were
-admissible, the irreducible factor would divide the norm with
-\(\tau=-J_6(\lambda)/J_5(\lambda)\) after clearing the denominator.
-Its leading coefficient is a unit at 593, so the divisibility
-would force a zero at the checked residue. This is not an
-assumption that an arbitrary real root reduces to 330.
+Divide the first polynomial by \(x\), which is nonzero. In the
+variables \((x,\lambda)\), the bidegrees of \(Q_\lambda\) and
+this divided equation are at most \((5,5)\) and \((6,12)\).
+Their \(x\)-resultant has degree at most 90 in \(\lambda\)
+and is nonzero by the same degree-preserving specialization
+\(\lambda=2\bmod17\). Thus \(\lambda\) has degree at most 90,
+contradicting degree 330 for \(\tau=-J_6(\lambda)/J_5(\lambda)\).
+No root isolation or further modular place is needed.
 
 In particular, when the affine divisor has a root \(\lambda\)
 at which the head coefficient \(Q_j(\lambda)=0\) (for \(j=3\)
@@ -1332,8 +1247,8 @@ unmixed since \(P\ne0\) there. This is exactly the previous
 oriented quartic-factor argument; it makes no read at a mixed
 pole. If \(L\ne0\) and \(P(0)=0\), all phases copy and \(L(0)=0\).
 The true \(\mathbf g,C\mathbf g,C^2\mathbf g\) have scalar models
-\(XG,X^2G,X^3G\), where \(G=P/X\). The earlier anchored selectors
-and reverse ratio \(G/J_5\) apply unchanged.
+\(XG,X^2G,X^3G\), where \(G=P/X\). The same anchored degree
+comparison applies unchanged.
 
 The remaining nonanchored, nonfactor cases use the same
 divisor proof as the polynomial head. In that proof set
@@ -1698,10 +1613,10 @@ where \(z=y/x\notin\{0,1,3/4\}\) and \(D,N\) are as above.
 Divide each equation by \(z-1\); this is an exact polynomial
 division. The two polynomials have bidegrees in \((x,z)\)
 at most \((5,6)\) and \((6,7)\). Their \(x\)-resultant
-is nonzero: at \(z=2\), scale the two inputs by 462 and
-1716, respectively, to clear denominators. They retain degrees
-five and six modulo 17, and the resultant is 3 there.
-Its degree in \(z\) is at most \(6\cdot6+5\cdot7=71\).
+is nonzero: its coefficient in degree \(6\cdot6+5\cdot7=71\)
+in \(z\) is the resultant of the two leading coefficient
+polynomials \(35x^5+100J_5(x)\) and \(35x^6\). They have
+degrees five and six and are coprime since \(J_5(0)\ne0\).
 The coefficient of \(x^j\) in either polynomial is divisible
 by \(z^{\min(j,3)}\), hence has order at least \(j/2\).
 Every nonzero Sylvester determinant term has total selected
@@ -1715,9 +1630,8 @@ could vanish together only if \(D(z)(z-1)=0\) and
 \(z^3N(z)=0\); \(D,N\) have no common root. Consequently
 \([\mathbb Q(x,z):\mathbb Q]\le5\cdot56=280\). Since this
 field contains \(\tau\), again there is a contradiction.
-This shorter proof does not need the earlier interval
-isolations or reverse triplet comparisons, which remain
-as independent checks of the original scoped argument.
+The earlier interval isolations and reverse triplet checks
+are independent and remain available at the pinned revision above.
 
 Together with the nonzero-score exit, this excludes all
 \(r=3\) in the stated first-\(L_3\), full-primitive chart.

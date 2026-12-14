@@ -6,7 +6,9 @@ can one matrix realize them all by varying only its output weights?
 The [profile module](#one-module-for-finite-prefixes) answers both.
 The results here use written proofs, not Lean certificates.
 The [Newton test](#which-prefixes-are-attainable-when-not-all-are)
-makes its constraints explicit for many coefficient rings.
+makes its constraints explicit for many coefficient rings. For a single
+target, the [diagonal-source example](POSITIVE-DIAGONAL-PREFIX.md) gives
+an exact nonnegative stage count that chronology, not moment rank, controls.
 
 ## Uniqueness for complete series
 

@@ -868,6 +868,90 @@ the union to have at least six clocks. In particular this applies
 to the later zero if its clock does not repeat. These constraints
 do not settle the unrestricted real 20–21 stage interval.
 
+### When two zero diagonals use exactly eleven Hermite conditions
+
+Keep the previous hypotheses and suppose the two zero diagonals are
+at \(i<j\), with no others in the prefix. Use the union of their
+predecessor sets for \(S\). When \(|T\cup\{0\}|+|D|=11\), if \(c_i\in D\)
+and row \(i\) is unique at its clock **in its own predecessor set**,
+then \(c_i=c_j\). In particular \(c_i\in D\) is automatic if the
+union has five clocks. This puts a constraint on which actual rows
+can realize equality in the abstract count.
+
+Write \(N=A^{\mathsf T}\) on the prefix, and let \(\lambda_a,\mu_a\)
+be the sums of \(\boldsymbol\ell,N\boldsymbol\ell\) at clock \(a\).
+Set
+\[
+ V(x)=\prod_{a\in T\cup\{0\}}(x-a)\prod_{a\in D}(x-a).
+\]
+For affine \(K\), sum the finite residues of \(gK/V\). This linear
+functional on the Hermite data vanishes on every \(g\) of degree
+at most eight, since \(gK/V\) has no \(x^{-1}\) coefficient at infinity.
+The functions \(K=1,x\) give independent data rows. At each nonzero
+simple node, the value coefficient is \(K(a)/V'(a)\); at each double
+node the derivative coefficient is \(\gamma_a K(a)\), where
+\(\gamma_a=1/(V/(x-a)^2)(a)\ne0\). Thus a zero data row forces the
+affine \(K\) to vanish at every nonzero node. There are at least five
+such nodes since \(\deg V=11\) and each multiplicity is at most two.
+
+By the tight count and injectivity of the pooled Hermite read, these
+data rows lift to a basis \(\boldsymbol\ell_1,\boldsymbol\ell_x\)
+of the actual kernel. Multiplication of the test polynomial by \(x\)
+gives \(\mu_{x,a}=a\mu_{1,a}\) at every node, and
+\(\lambda_{x,a}=a\lambda_{1,a}-\mu_{1,a}\) at every nonzero node.
+Consequently
+\(\boldsymbol\delta=\boldsymbol\ell_x-(C-N)\boldsymbol\ell_1\)
+can have a nonzero sum only at zero. Also \(N\boldsymbol\delta\)
+has zero sums by \(L^{\mathsf T}=N(C-N)-CN\).
+
+Let \(p_1,p_x\) be the weighted scalar signatures from the previous
+proof, of degree at most four. The primitive discrepancy for a
+polynomial \(f\) of degree at most seven belongs to \(F_8^P\).
+Using it and integrating the polynomial primitive by parts gives
+\[
+ \boldsymbol\delta^{\mathsf T}f(C)\mathbf1=\int_0^1G(x)f(x)\,dx,
+ \qquad G(x)=(1-x)(p_x(x)-xp_1(x))+\int_x^1(1-y)p_1(y)\,dy.
+\]
+Since \(\deg G\le6\), the test \(f=xG\) is paid. Its read vanishes
+at zero, so \(\int_0^1 xG^2\,dx=0\). Thus \(G=0\) and \(f=1\)
+clears the remaining sum.
+
+Now \(\boldsymbol\delta\) annihilates \(F_7^P\) because \(C-A\)
+advances it into \(F_8^P\); zero clock sums kill the scalar columns.
+Extending by zero gives \(\boldsymbol\delta\in M_6\) and
+\(N\boldsymbol\delta\in M_7^0\). The actual reverse flags give
+\(M_6=U+q\mathcal P_3\), \(M_7^0=U+q\mathcal P_4\). The at least
+twelve nonzero clock sums of \(q\) force each zero-pooled vector
+in either space into \(U\). If \(\boldsymbol\delta\ne0\), then
+\(N\boldsymbol\delta=\eta\boldsymbol\delta\) because \(U\) is a line.
+The line is clock-local, so \(L^{\mathsf T}\boldsymbol\delta
+=-\eta^2\boldsymbol\delta\), and \(\eta\ne0\) by injectivity of
+clock sums on the kernel. But the \(j\)-th coordinate of
+\(N\boldsymbol\delta\) is zero by support and \(a_{jj}=0\). In
+either case \(\delta_j=0\), so \((\ell_x)_j=c_j(\ell_1)_j\).
+
+The earlier supported kernel has dimension one. This forces
+\((\ell_1)_j\ne0\), since otherwise both basis vectors would lie in
+it. Hence \(\boldsymbol\ell_x-c_j\boldsymbol\ell_1\) spans that
+line, which is already supplied by the predecessor set of \(i\).
+Its derivative coefficient at \(a\in D\) is \(\gamma_a(a-c_j)\).
+At \(c_i\) this coefficient is zero by uniqueness in the earlier
+predecessor set and \(a_{ii}=0\). Thus \(c_i=c_j\).
+
+The scalar count alone cannot exclude five clocks. On the five
+Gaussian nodes \(a\) for \((1-x)\,dx\), with weights \(G_a\) exact
+through degree nine, the two pooled pairs
+\[
+ (\lambda_a,\mu_a)=(G_a,(1-a)G_a/2),\qquad
+ (\lambda_a,\mu_a)=((3a-1)G_a/2,a(1-a)G_a/2)
+\]
+satisfy the paid scalar and primitive identities. The two scalar
+signatures are \(1,(3x-1)/2\). Gaussian exactness and integration
+by parts give the derivative pairings with densities
+\((1-x)^2/2,x(1-x)^2/2\), respectively. This example realizes
+the abstract two-dimensional pooled space, not a physical tableau.
+The equality of clocks above uses actual stage coordinates.
+
 ## Which ODEs detect the conditions?
 
 For nonnegative integers $a_0,\ldots,a_k$, use the chain

@@ -1143,24 +1143,15 @@ and each preceding repeated scored label has a common ratio
   both \(JH\) and \(Jg\) are zero, so \(z\ne0\) would force
   \(L(0)=N(0)=0\) and hence \(m(0)=0\), impossible.
 
-In each case the unit indicator and all separate ordinary-neutral
-directions strictly before it in reverse kill \(WS\).
-Their actual \(S\)-lifts are therefore in \(E_6\), and the
-localized neutral lifts have zero origin and ordinary pools,
-so belong to \(U\). If there are \(m\) strictly preceding
-representatives and \(k\) distinct scored labels, these
-lifts account for \(m-k\) independent pure directions.
-The earlier primal prefix has \(15-m\) retained independent
-local reads because \(K\) is the maximal invariant part
-of \(W\). After the origin anchor and the at most
-\(5-r-(m-k)\) pure directions still visible there, the marker
-has at least \(9+r-k\ge6+r\) actual reveals. Its true nonzero
-unit score forces the \(XD_5\) model by the anchored ordinary
-moments. The [actual early-only marker
-veto](../erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#1-broad-ingress-noninvariance-and-the-true-forward-marker)
-excludes it. This removes the scored-unit exception without
-any fitted-degree or flat-grade-seven assumption.
-
+The first score at each preceding nonunit label has nonzero
+\(z\): use the derivative of \(Y\) times the squared hull of
+its strictly earlier nonunit scores. Its input clears those
+predecessors, yet its primitive at the new clock is nonzero.
+Since \(WS=zP_2\), Vandermonde shows that its restriction
+through the unit in reverse has rank exactly \(k\).
+The [exact prefix-rank argument below](#exact-prefix-rank-and-the-unit-marker)
+then gives the forbidden true grade-six marker. No
+fitted-degree or flat-grade-seven assumption enters.
 
 ### The fourth reverse score has nonzero discrepancy amplitude
 
@@ -1826,3 +1817,48 @@ the one primitive line, and \(L_5=W\), but not a support
 description for \(\ell\). Its terminal marker gives the
 contradiction. This leaves the aligned case with an invariant
 three-dimensional \(H_3\) open.
+
+## No four-dimensional clock-invariant subspace of the seventh-grade annihilator
+
+**Claim.** For a strictly explicit nineteen-stage real tableau of ordinary order twelve with \((f_5,f_6)=(5,6)\), the maximal clock-invariant subspace of \(H_4=\operatorname{Ann}(E_7)\) has dimension at most three. This is a written restriction on an actual numerical space, not an assertion that every member is a genuine backward row through grade four. It assumes neither alignment nor a particular support of the first residual.
+
+Use the [minimal-sixth ingress](../erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#1-broad-ingress-noninvariance-and-the-true-forward-marker): \(E_6\) has rank thirteen, \(W=\operatorname{Ann}(E_6)\) has rank six and is not clock-invariant, and
+\[
+ F_5=U+wP_{r-1},\qquad F_6=U+wP_r,\qquad
+ \dim U=5-r,\qquad 2\le r\le5 .
+\]
+Every single-clock pure in \(F_6\) lies in \(U\). We will produce the forbidden true grade-six unit marker with at least \(6+r\) earlier effective reveals.
+
+**Why a four-plane leaves just two primitive discrepancies.** Right multiplication by either \(C\) or \(A\) sends \(H_4\) into \(W\), because \(CE_6,AE_6\subseteq E_7\). Hence \(H_4\subsetneq W\): equality would make \(W\) invariant. Thus \(\dim H_4\le5\). If its invariant part has dimension at least four, choose an invariant four-plane \(K\) there, by splitting into numerical clock fibres. This includes both \(H_4=K\) and \(\dim H_4=5\). No maximality of \(K\) inside \(W\) is required.
+
+Choose earliest independent coordinate reads on each clock fibre of \(K^\perp\), with retained-coordinate map \(\pi\) and reconstruction \(S\). Thus \(\pi S=I\), \(S\pi\) is the identity on \(K^\perp\), and every omitted original read uses only earlier retained reads at its own clock. In particular \(S\mathbf1=\mathbf1\), and \(A_*=\pi AS\) is strict in the retained physical order. Write \(Y=I-C\), \(Y_*\) for its restriction, \(v=\mathbf b^\top S\), and \(J\) for the primitive anchored at zero. For \(f\in P_4\) put
+\[
+ \Delta(f)\coloneqq v f(Y_*) A_*-v(Jf)(Y_*).
+\]
+The unreduced discrepancy belongs to \(W\) by the actual order conditions, since its grade is at most five. Inserting \(S\pi\) before \(A\) changes the input by a member of \(K\), whose advance is in \(W\). Hence \(\Delta(P_4)\subseteq WS\). The latter has dimension exactly two: the kernel of multiplication by \(S\) on rows is \(K\), already contained in \(W\).
+
+In reversed retained order call an index scored when \(v_i\ne0\). At least six distinct nonzero reflected clocks are scored, by transported quadrature through degree eleven applied to \(Y\) times the squared hull of any putative five or fewer such clocks. Let \(a,b\) be the first two distinct nonzero scored reflected clocks. The inputs for \(G=Y(Y-a)\) and \(YG\) vanish on all strict predecessors through the first \(b\), even if a scored zero occurs earlier. A dependence of their discrepancies would give a nonzero primitive of degree at most four vanishing doubly at \(0,a\) and at least simply at \(b\). Therefore
+\[
+                   \Delta(P_3)=\Delta(P_4)=WS .
+\]
+This argument would itself preclude an invariant five-plane in \(H_4\).
+
+**The unit and its preceding scores.** Apply the [five-primitive chronology](../erk12-nineteen-minimal-sixth-five-label-ingress/README.md#3-a-rank-two-scalar-chronology-with-five-primitives). Here is the rank argument, to specify exactly which hypotheses it uses. Let \(B_i(f)=\Delta(f)_i\), \(E_t(f)=f(t)\), \(M_t(f)=Jf(t)\). Each \(B_i\) is a combination of evaluations at strictly earlier scored reflected clocks minus \(v_i M_{y_i}\), where \(y_i\) is its reflected clock. The \(B_i\) span a plane on \(P_4\).
+
+If the first score is at reflected zero, the column of discrepancies there and at all earlier positions vanishes. Otherwise the first score at \(t\ne0\) gives \(-v_i M_t\). Before the next distinct scored clock \(u\), or at that clock if \(u=0\), any nonzero \(E_t\) contribution would make the plane \(\langle M_t,E_t\rangle\). At the first subsequent scored nonzero clock different from \(t\), testing \((Y^2(Y-t)^2)'\) contradicts this plane: the polynomial and its primitive kill the prescribed evaluations and moments, but the primitive at the new clock is nonzero. So if \(u=0\) its discrepancy is zero, all earlier raw discrepancies vanish and each earlier scored discrepancy equals \(-v_i M_t\).
+
+If \(u\ne0\), its discrepancy \(\alpha E_t-v_iM_u\) is independent of \(M_t\). Indeed \(E_t,E_u,M_t,M_u\) are independent even on \(P_3\), by the five primitive roots counted with multiplicity at \(0,t,t,u,u\). The derivative of \(Y(Y-t)^2(Y-u)^2\) kills the entire discrepancy plane and all preceding inputs at the first third distinct scored clock. Therefore this new clock is zero. Its discrepancy lies in the intersection of the plane with \(\langle E_t,E_u\rangle\), hence vanishes. The same independence shows that the preceding raw discrepancies vanish, and within each of \(t,u\) the scored ratios \(B_i/v_i\) agree. No property of a five-label first residual was used.
+
+Thus at the first scored unit in primal coordinates, say the retained position \(s\), the discrepancy column is zero. Among its \(m\) strict predecessors in reverse there are \(k\le2\) distinct scored labels. The restriction of \(WS\) to these \(m+1\) positions has rank **exactly** \(k\): zero for \(k=0\), the nonzero \(M_t\) direction for \(k=1\), and the two independent first-score functionals for \(k=2\).
+
+### Exact prefix rank and the unit marker
+
+Let the original prefix end immediately before the physical representative of \(s\). It contains the physical origin since at least six nonzero reflected labels are scored. Under \(E_6=S\ker(WS)\), the kernel of restriction to that original prefix corresponds precisely to the elements of \(\ker(WS)\) supported on the stated \(m+1\) positions. One direction follows by taking retained coordinates; the converse uses earliest reconstruction, since omitted earlier reads involve only earlier representatives. Consequently the restricted \(E_6\) has dimension \(13-(m+1-k)\).
+
+On the \(m\) strictly later primal positions the raw axes together with the separately \(v\)-neutral columns at each scored label form a direct sum of dimension \(m-k\). They annihilate \(WS\) by the computed ratios. Their clock-local basis lifts are in \(E_6\), vanish at the origin and have zero ordinary pool, hence belong to \(F_6\) by anchored scalar separation and to \(U\) by localization. Thus the prefix restriction of \(U\) has dimension at most \(5-r-(m-k)\). Anchoring at the origin and taking the quotient by this restricted invariant subspace leaves at least
+\[
+       13-(m+1-k)-1-\bigl(5-r-(m-k)\bigr)=6+r
+\]
+independent actual prefix reads. The sum of clock-local effective ranks is at least this global quotient rank, since \(U\) is the direct sum of its clock-local parts.
+
+Finally \(T=S\mathbf e_s\) belongs to \(E_6\) because \(WS\mathbf e_s=0\). It vanishes on the prefix, is supported at the primal unit and has nonzero ordinary weight \(v_s\). Its scalar model vanishes at zero; the five vanishing \(\mathbf b^\top(I-C)P_4(C)T\) moments therefore make the model a nonzero multiple of \(XD_5\), where \(D_5\) is the degree-five orthogonal polynomial for \(X(1-X)\,dX\). This is exactly the forbidden marker. Neither an equality between \(W\) and the genuine fifth backward room nor a claim of ordinary order on \(A_*\) entered the proof.

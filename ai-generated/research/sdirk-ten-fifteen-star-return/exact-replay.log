@@ -1,0 +1,11 @@
+prime  313  a=  46  gamma= 105  v= 273  m= 146  resultant= 242
+prime  313  a=  84  gamma= 244  v= 301  m= 293  resultant= 252
+prime  313  a= 157  gamma=  85  v=  66  m=  39  resultant= 153
+prime  313  a= 230  gamma= 244  v=   5  m=  87  resultant=  84
+prime  313  a= 268  gamma= 105  v=  49  m=  38  resultant=  70
+prime 1997  a= 176  gamma=1840  v= 364  m=  45  resultant=  19
+prime 1997  a= 716  gamma= 794  v= 964  m=1046  resultant=1409
+prime 1997  a= 999  gamma=1722  v=1820  m= 177  resultant= 809
+prime 1997  a=1282  gamma= 794  v= 125  m=  29  resultant=1277
+prime 1997  a=1822  gamma=1840  v=1571  m= 643  resultant=1488
+PASS: no simultaneous root of the two quadratics in any of the ten reductions.

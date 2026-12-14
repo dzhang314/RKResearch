@@ -721,3 +721,61 @@ Because \(K(\zeta)=-\alpha Q_U(\zeta)\), the baseline makes the first square mom
 This polynomial is not identically zero, as is seen by setting \(x=\zeta\) formally. Avoid it. Both fresh weights \(T(s)/N_8'(s)\) and the recycled weight \(d/(Y_a-g_a)\) are nonzero. The signed-moment criterion now completes the three physical rows.
 
 With \(R_2\ne0\), all-old clocks cannot work: the first moments are already the required affine barycentric data, and with at most three added rows at most one old clock can change its square moment (it needs two added stages). The zeroth square equation precludes that single change. Thus among continuations with at most three new stages the minimum number of distinct fresh clocks is **one if (B2) holds and two otherwise**. The necessity uses only actual moments, not a hypothesis on the unknown rows. With only two appended rows the only remaining case would be two distinct fresh clocks and no recycled row. At all six old nodes the first moment equations would give \(P(X)-(X-x)(X-y)\lambda X=T(X)\mathbf g\) at the level of stage values. The left side is cubic and the right is a combination of \(\mathbf g,C\mathbf g\), so independence forces \(T=0\). Then the fresh weights vanish and the old squared moment \(R_2\) remains. Thus the blind case has minimum total count nine.
+
+### One fresh clock when the old quadrature is not exact through degree five
+
+Let \(H,\mathbf b_H\) be a rational six-stage explicit order-five head with six distinct clocks, full alias-free \(E_3\), and independent \(\mathbf g,C\mathbf g\). Suppose \(R_0=\mathbf b_H^{\mathsf T}\mathbf c^{\odot5}-1/6\ne0\). Then a rational continuation of order at least six exists with **one fresh clock and two recycled clocks**. For the choice of recycled clocks below, only finitely many rational fresh clocks are excluded.
+
+**Choose the recycled clocks.** Form the six-by-four matrix with columns \(\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf g\), and append the column \(R_1\mathbf c^{\odot3}-R_0C\mathbf g\). The augmented matrix has rank five by the full six-column basis and \(R_0\ne0\). A nonzero left null vector \(\ell\) has support of size at least four, since it annihilates the first three powers on distinct clocks.
+
+Choose omitted indices \(i,j\) in that support so that the cubic interpolant \(G_U\) of the old defects on the other four clocks \(U\) has nonzero cubic coefficient \(\gamma\). This choice is always possible. For fixed \(i\), if removing either of two different other nodes left a quadratic interpolant, those two polynomials would agree at their three common nodes. One quadratic \(p\) would then fit all five nodes other than \(i\). But \((C-c_iI)\mathbf g=(C-c_iI)p(\mathbf c)\) would contradict independence of the six head columns. Thus at most one choice of \(j\) is excluded. On \(U\) the four-column matrix is now invertible. Fit the appended column using those four columns on \(U\). The two omitted residuals are nonzero: each is, up to sign and the nonzero four-by-four determinant, the five-by-five minor omitting the *other* node, and both relevant cofactors of \(\ell\) are nonzero.
+
+**Choose quadrature and first moments.** Let \(N\) be the monic old nodal polynomial, \(D(X)=X(\lambda+R_1 X)\) the old first-moment numerator from (F1), and \(Q_U\) the monic nodal polynomial on \(U\). With \(\gamma_2=[X^2]G_U\), set
+\[
+ \zeta\coloneqq\sum_{s\in U}s+(\gamma_2-R_1/R_0)/\gamma,\qquad
+ K\coloneqq(X-\zeta)G_U-\gamma Q_U,\qquad
+ \Phi\coloneqq-R_0(X-\zeta).
+ \tag{I1}
+\]
+The polynomial \(K\) has degree at most three and cubic coefficient \(\kappa=R_1/R_0\). For a fresh clock \(t\) put \(N_t=(X-t)N\), and at each of its seven nodes \(s\) set
+\[
+ W_s\coloneqq b_{H,s}+\frac{\Phi(s)}{N_t'(s)},\qquad
+ M_s\coloneqq\frac{(s-t)D(s)-R_0K(s)}{N_t'(s)},
+ \tag{I2}
+\]
+where \(b_{H,t}=0\). The correction weights preserve degrees \(0,\ldots,4\) and supply \(-R_0\) at degree five. The first-moment numerator is quadratic, so the first four defect moments vanish. At untouched nodes \(M_s=W_sg_s\). At the fresh node the weight is nonzero if \(t\ne\zeta\), and its defect is \(f(t)=K(t)/(t-\zeta)\).
+
+For each recycled clock \(c_l\), write \(\delta_l=-R_0K(c_l)-\Phi(c_l)g_l\) and \(d_l=\delta_l/N_t'(c_l)\). These are nonzero: the polynomial \(-R_0K+R_1X^3\) has degree at most two, and \(\delta_l\) is precisely the omitted residual of its fit together with \(-R_0\zeta\mathbf g\) in the four-column matrix above. Thus prescribing a new defect \(Y_l\ne g_l\) gives the nonzero new weight \(d_l/(Y_l-g_l)\). It remains to choose the two defects for the square moments.
+
+**Square moments when \(\zeta\) is not a recycled clock.** The baseline correction on each node is \(-R_0K(s)^2/((s-\zeta)N_t'(s))\), with any cancelled factor evaluated polynomially. At a recycled clock the additional correction is \(s_l=d_l(Y_l-f(c_l))\). When \(\zeta\) is outside the old clocks, the zeroth and first baseline sums are
+\[
+ A_t,\quad \zeta A_t-R_0\kappa^2,
+ \qquad A_t\coloneqq R_0K(\zeta)^2/N_t(\zeta).
+\]
+Indeed, dividing each numerator by \(X-\zeta\) leaves a polynomial of degree at most five or six and a simple pole. The pole sum uses \(\sum_s1/((s-\zeta)N_t'(s))=-1/N_t(\zeta)\). Solve
+\[
+ s_i+s_j=-A_t,\qquad c_i s_i+c_j s_j=-R_2+R_0\kappa^2-\zeta A_t .
+ \tag{I3}
+\]
+Here \(K(\zeta)=-\gamma Q_U(\zeta)\ne0\), and both \(s_l\) have a nonzero simple pole as \(t\) approaches \(\zeta\), since both recycled clocks differ from \(\zeta\). Consequently \(Y_l=f(c_l)+s_l/d_l\) also has a pole there and cannot identically equal \(g_l\).
+
+If \(\zeta\in U\), then \(K(\zeta)=0\), the baseline is polynomial, and the same equations hold with \(A_t=0\). Each \(s_l\) is constant. If it is nonzero, \(Y_l-g_l\) is nonconstant affine in \(t\); if it is zero, \(Y_l=f(c_l)\ne g_l\) by \(\delta_l\ne0\). Thus each collision excludes only finitely many clocks in either chart.
+
+**Square moments when \(\zeta\) is a recycled clock.** Call that clock \(a\), the other \(b\), and put \(Q_t=N_t/(X-a)\). Now \(K(a)\ne0\). On the other six nodes the baseline is \(-R_0K(s)^2/((s-a)^2Q_t'(s))\). Its zeroth sum \(B_0\) and its first sum centered at \(a\), \(B_a\), are
+\[
+ B_0=\frac{2R_0K(a)K'(a)}{Q_t(a)}
+       -\frac{R_0K(a)^2Q_t'(a)}{Q_t(a)^2},
+ \qquad
+ B_a=-R_0\kappa^2+\frac{R_0K(a)^2}{Q_t(a)}.
+\]
+These follow from polynomial division and the simple-pole formula and its derivative. Choose
+\[
+ s_b=\frac{-R_2-B_a}{b-a},\qquad
+ Y_b=f(b)+s_b/d_b,\qquad
+ Y_a=-g_a-(B_0+s_b)/d_a,\qquad d_a=-R_0K(a)/Q_t(a).
+\]
+This zeros both sums: at \(a\), where \(\Phi(a)=0\), the change in the squared moment is \(d_a(g_a+Y_a)\). The collision at \(b\) is not an identity because \(s_b/d_b\) has a nonzero pole as \(t\) approaches \(a\). At \(a\), \(s_b/d_a\) is affine in \(t\), whereas \(B_0/d_a=-2K'(a)+K(a)Q_t'(a)/Q_t(a)\) has a nonzero pole there, from \(1/(a-t)\). Thus neither collision is identically true.
+
+In all three charts choose rational \(t\) away from the old clocks, \(\zeta\), and the finitely many collision roots. The fresh weight \(\Phi(t)/N(t)\) and the two recycled weights \(d_l/(Y_l-g_l)\) are nonzero at three distinct clocks. The signed-moment criterion then completes the three physical rows.
+
+Together with the precision-five cases, this proves the nine-stage upper bound for **every six-distinct rational head with full alias-free \(E_3\) and independent \(\mathbf g,C\mathbf g\)**. It does not cover the five-distinct case without the old degree-five quadrature assumption, and does not exclude eight-stage continuations.

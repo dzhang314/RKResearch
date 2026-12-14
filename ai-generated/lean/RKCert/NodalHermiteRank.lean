@@ -176,17 +176,21 @@ theorem finrank_add_of_independent_mod {U Z : Submodule K (Fin s → K)}
   have hr := LinearMap.finrank_le_finrank_of_injective hin
   simpa only [Module.finrank_prod,Module.finrank_pi,Fintype.card_fin] using hr
 
-/-- A common family of simultaneous prefix lifts: Bq is in the block-invariant
-space U, Dq is N(Bq) minus one genuine primitive defect of degree at most
-2r, and Dq in U forces q to vanish. The same family gives both directions
-of the Hermite rank estimate, without choosing unrelated local rows. -/
-theorem exists_causal_hermite_family (c v : Fin s → K) (U : Submodule K (Fin s → K))
+omit [CharZero K] in
+/-- Build the causal Hermite family from the chosen linear primitive and
+the corresponding scalar nodal observation test. The prefix and rank
+argument does not need characteristic zero or any particular primitive. -/
+theorem exists_causal_hermite_family_of_primitive (c v : Fin s → K) (U : Submodule K (Fin s → K))
     (N : (Fin s → K) →ₗ[K] (Fin s → K)) (hN : StrictlyCausal N) (hU : MaskInvariant c U)
-    (r : ℕ) (hrpos : 0<r) (hcount : r≤(failedNodes c v U s).card) :
+    (J : K[X] →ₗ[K] K[X]) (r : ℕ)
+    (detect : ∀ (S : Finset K) (z : K) (Q : K[X]), S.card=r → z ∉ S →
+      Q.natDegree < S.card → (∀ a ∈ S, a ≠ 0 → (J (nodalHull S * Q)).IsRoot a) →
+      (J (nodalHull S * Q)).IsRoot z → Q=0)
+    (hrpos : 0<r) (hcount : r≤(failedNodes c v U s).card) :
     ∃ (m : ℕ), m=r ∧ ∃ (B D : (Fin m → K) →ₗ[K] (Fin s → K)),
       (∀ q, B q ∈ U) ∧
       (∀ q, ∃ P : K[X], P.natDegree+1 ≤ 2*r ∧ D q =
-        weightedEval c v (formalPrimitive P) - N (weightedEval c v P) + N (B q)) ∧
+        weightedEval c v (J P) - N (weightedEval c v P) + N (B q)) ∧
       (∀ q, D q∈U → q=0) := by
   classical
   obtain ⟨k,hs,hnew,hkbad⟩ := exists_rth_failure c v U hrpos hcount
@@ -204,14 +208,14 @@ theorem exists_causal_hermite_family (c v : Fin s → K) (U : Submodule K (Fin s
   let Bv := weightedEval c v
   let Bw := weightedEval c w
   let LH := LinearMap.mulLeft K H
-  let G := (Bv.comp formalPrimitiveLinear - N.comp Bv).comp LH + N.comp Bw
+  let G := (Bv.comp J - N.comp Bv).comp LH + N.comp Bw
   let L := G.comp (ofFn S.card)
   have eqL (q : Fin S.card → K) : L q =
-      weightedEval c v (formalPrimitive (H * ofFn S.card q)) -
+      weightedEval c v (J (H * ofFn S.card q)) -
       N (weightedEval c v (H*ofFn S.card q)) + N (weightedEval c w (ofFn S.card q)) := rfl
   have hker (q : Fin S.card → K) (hqu : L q∈U) : q=0 := by
     let Q := ofFn S.card q
-    let F := formalPrimitive (H*Q)
+    let F := J (H*Q)
     have hprefix (i : Fin s) (hi : i.val < k.val+1) : L q i = F.eval (c i)*v i := by
       have he : N (weightedEval c v (H*Q)) i = N (weightedEval c w Q) i := by
         apply hN
@@ -233,7 +237,7 @@ theorem exists_causal_hermite_family (c v : Fin s → K) (U : Submodule K (Fin s
       rw [hprefix i hi,hci,← mul_assoc,inv_mul_cancel₀ h,one_mul]
     apply injective_ofFn S.card
     rw [map_zero]
-    apply nodal_primitive_zero S hzS Q (ofFn_natDegree_lt (by omega) q)
+    apply detect S z Q hScard hzS (ofFn_natDegree_lt (by omega) q)
     · intro a ha han
       obtain hab := (Finset.mem_insert.mp ha).resolve_left han
       exact vanish a (failedNodes_mono c v U (Nat.le_succ _) hab)
@@ -242,7 +246,7 @@ theorem exists_causal_hermite_family (c v : Fin s → K) (U : Submodule K (Fin s
   refine ⟨S.card,hScard,E,L,?_,?_,hker⟩
   · intro q
     have e : E q = (fun i => (ofFn S.card q).eval (c i)*w i) := by
-      ext i; exact weightedEval_apply .. 
+      ext i; exact weightedEval_apply ..
     rw [e]; exact mulByBlock_mem c hU (fun a => (ofFn S.card q).eval a) hw
   · intro q
     refine ⟨H*ofFn S.card q,?_,eqL q⟩
@@ -250,6 +254,21 @@ theorem exists_causal_hermite_family (c v : Fin s → K) (U : Submodule K (Fin s
     have dH : H.natDegree = S.card := natDegree_nodalHull S
     have dHQ := natDegree_mul_le (p:=H) (q:=ofFn S.card q)
     omega
+
+/-- A common family of simultaneous prefix lifts: Bq is in the block-invariant
+space U, Dq is N(Bq) minus one genuine primitive defect of degree at most
+2r, and Dq in U forces q to vanish. The same family gives both directions
+of the Hermite rank estimate, without choosing unrelated local rows. -/
+theorem exists_causal_hermite_family (c v : Fin s → K) (U : Submodule K (Fin s → K))
+    (N : (Fin s → K) →ₗ[K] (Fin s → K)) (hN : StrictlyCausal N) (hU : MaskInvariant c U)
+    (r : ℕ) (hrpos : 0<r) (hcount : r≤(failedNodes c v U s).card) :
+    ∃ (m : ℕ), m=r ∧ ∃ (B D : (Fin m → K) →ₗ[K] (Fin s → K)),
+      (∀ q, B q ∈ U) ∧
+      (∀ q, ∃ P : K[X], P.natDegree+1 ≤ 2*r ∧ D q =
+        weightedEval c v (formalPrimitive P) - N (weightedEval c v P) + N (B q)) ∧
+      (∀ q, D q∈U → q=0) := by
+  exact exists_causal_hermite_family_of_primitive c v U N hN hU formalPrimitiveLinear r
+    (fun S z Q _ hz hd => nodal_primitive_zero S hz Q hd) hrpos hcount
 
 /-- General outgoing nodal Hermite gain. U need only be node-mask invariant.
 Strictness is an actual prefix condition on N. Each primitive defect and N(U)

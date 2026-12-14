@@ -70,69 +70,9 @@ theorem exists_causal_hermite_family_paid (c v : Fin s → K) (U : Submodule K (
       (∀ q, ∃ P : K[X], P.natDegree+1 ≤ 2*r ∧ D q =
         weightedEval c v (primitive P) - N (weightedEval c v P) + N (B q)) ∧
       (∀ q, D q∈U → q=0) := by
-  classical
-  obtain ⟨k,hs,hnew,hkbad⟩ := exists_rth_failure c v U hrpos hcount
-  let B := failedNodes c v U k.val
-  let S := insert 0 B
-  let z := c k
-  have hz : z≠0 := (mem_failedNodes.mp hkbad).1
-  have h0B : 0∉B := fun h => (mem_failedNodes.mp h).1 rfl
-  have hScard : S.card=r := by simpa [S,B,Finset.card_insert_of_notMem h0B] using hs
-  have hzS : z∉S := fun h => (Finset.mem_insert.mp h).elim hz hnew
-  have h0S : 0∈S := Finset.mem_insert_self _ _
-  let H := nodalHull S
-  obtain ⟨w,hw,hwP⟩ := exists_masked_prefix_lift c v hU k.val H
-    (nodalHull_eval_of_mem h0S) (fun a ha => nodalHull_eval_of_mem (Finset.mem_insert_of_mem ha))
-  let Bv := weightedEval c v
-  let Bw := weightedEval c w
-  let LH := LinearMap.mulLeft K H
-  let G := (Bv.comp primitive - N.comp Bv).comp LH + N.comp Bw
-  let L := G.comp (ofFn S.card)
-  have eqL (q : Fin S.card → K) : L q =
-      weightedEval c v (primitive (H * ofFn S.card q)) -
-      N (weightedEval c v (H*ofFn S.card q)) + N (weightedEval c w (ofFn S.card q)) := rfl
-  have hker (q : Fin S.card → K) (hqu : L q∈U) : q=0 := by
-    let Q := ofFn S.card q
-    let F := primitive (H*Q)
-    have hprefix (i : Fin s) (hi : i.val < k.val+1) : L q i = F.eval (c i)*v i := by
-      have he : N (weightedEval c v (H*Q)) i = N (weightedEval c w Q) i := by
-        apply hN
-        intro j hj
-        have hjk : j.val<k.val := by change j.val < i.val at hj; omega
-        rw [weightedEval_apply,weightedEval_apply,hwP j hjk,eval_mul]
-        ac_rfl
-      rw [eqL]
-      simp only [Pi.add_apply,Pi.sub_apply]
-      change _ - N (weightedEval c v (H*Q)) i + N (weightedEval c w Q) i = _
-      rw [he,sub_add_cancel,weightedEval_apply]
-    have vanish (a : K) (ha : a∈failedNodes c v U (k.val+1)) : F.IsRoot a := by
-      change F.eval a=0
-      by_contra h
-      apply (mem_failedNodes.mp ha).2
-      refine ⟨(F.eval a)⁻¹ • L q,U.smul_mem _ hqu,?_⟩
-      intro i hi hci
-      change (F.eval a)⁻¹*L q i=v i
-      rw [hprefix i hi,hci,← mul_assoc,inv_mul_cancel₀ h,one_mul]
-    apply injective_ofFn S.card
-    rw [map_zero]
-    apply nodal_primitive_zero_paid S hzS Q (ofFn_natDegree_lt (by omega) q)
-      (fun n pos lt => units n pos (by omega))
-    · intro a ha han
-      obtain hab := (Finset.mem_insert.mp ha).resolve_left han
-      exact vanish a (failedNodes_mono c v U (Nat.le_succ _) hab)
-    · exact vanish z hkbad
-  let E := Bw.comp (ofFn S.card)
-  refine ⟨S.card,hScard,E,L,?_,?_,hker⟩
-  · intro q
-    have e : E q = (fun i => (ofFn S.card q).eval (c i)*w i) := by
-      ext i; exact weightedEval_apply .. 
-    rw [e]; exact mulByBlock_mem c hU (fun a => (ofFn S.card q).eval a) hw
-  · intro q
-    refine ⟨H*ofFn S.card q,?_,eqL q⟩
-    have dQ := ofFn_natDegree_lt (n:=S.card) (by omega) q
-    have dH : H.natDegree = S.card := natDegree_nodalHull S
-    have dHQ := natDegree_mul_le (p:=H) (q:=ofFn S.card q)
-    omega
+  exact exists_causal_hermite_family_of_primitive c v U N hN hU primitive r
+    (fun S z Q hS hz hd => nodal_primitive_zero_paid S hz Q hd (by simpa only [hS] using units))
+    hrpos hcount
 
 /-- General outgoing nodal Hermite gain. U need only be node-mask invariant.
 Strictness is an actual prefix condition on N. Each primitive defect and N(U)

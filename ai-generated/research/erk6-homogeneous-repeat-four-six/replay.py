@@ -25,13 +25,15 @@ PINS = {
                      "a3f3a0f0fe48b9331cb9628d187a04adf486ecb8f2ca5c7dabe2eee86f748f7f"),
     "clock-count": ("erk6-homogeneous-repeat-four-six-clock-count-check.py",
                     "0b3bf88d43b8c5262f67f4d8706ebb813d666d70962deba0f091e5de3fec9caf"),
+    "rational": ("erk6-homogeneous-repeat-four-six-rational-check.py",
+                 "cd7ebd9be166d295fa8a96b51bf5d4c5439cd53380cce049199fb8bd16a4f2a3"),
 }
 here = Path(__file__).resolve().parent
 research = Path(argv[1]) if len(argv) == 2 else here.parent
 adjacent = research / "erk6-homogeneous-adjacent-terminal-double"
 src = {}
 for key, (name, want) in PINS.items():
-    folder = research if key == "helper" else here if key in ("reduction", "zero-pair", "one-omission", "clock-count") else adjacent
+    folder = research if key == "helper" else here if key in ("reduction", "zero-pair", "one-omission", "clock-count", "rational") else adjacent
     raw = (folder / name).read_bytes()
     assert sha256(raw).hexdigest() == want, name
     src[key] = raw.decode("utf-8")
@@ -63,4 +65,5 @@ ns = setup()
 run("reduction", ns, "H0=env['H'].exquo(co)")
 run("one-omission", ns, "K=s.GF(31);r,t")
 run("clock-count", ns)
-print("PASS: scoped exclusions and upper bound on remaining clock lists.")
+run("rational", ns)
+print("PASS: scoped exclusions, clock count, and rational closure of the regular chart.")

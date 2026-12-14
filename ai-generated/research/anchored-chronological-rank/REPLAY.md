@@ -60,3 +60,24 @@ fd63e0c05b5daf9fa673a859f99e04e78ff26439adf3944db7129946820792e8  AuditAnchoredI
 Historical receipts for the previous compression and band sources remain
 unchanged. For the exact old source bytes in those receipts, see the
 [pre-consolidation revision](https://github.com/dzhang314/RKResearch/tree/500e1c22fe7010cb8dc32f3cc6358f84d1b6165b/ai-generated/lean/RKCert/ReviewedNative/Chronological).
+
+### Anchor and the common residual space
+
+The [rank theorem](../../lean/RKCert/ReviewedNative/Chronological/AnchoredWindow.lean)
+now proves the width thresholds of the written estimate with leading
+coefficient \(2/(3\sqrt5)\). It uses the shared clock projections and
+both residual images, including the last seed. The
+[causal wrapper](../../lean/RKCert/ReviewedNative/Chronological/AnchoredCausal.lean)
+takes the original triangular compression data and calls
+`causal_residualBand_exists` directly. No old public theorem or source
+receipt changed.
+
+The four new modules and both typed audits ([window](AuditAnchoredWindow.lean),
+[causal compression](AuditAnchoredCausal.lean)) compiled serially under the
+same Lean and Mathlib pins and warnings-as-errors settings listed above.
+Thirteen typed declarations and their axiom reports agreed across pins,
+with only `propext`, `Classical.choice`, and `Quot.sound`. The causal audit
+instantiates seven weak and strict cases, including widths 88, 120 and 112.
+This checks the local rank jump on actual compression inputs, not the
+two-ended RK stage count, the exceptional strict grade-six threshold
+(which uses its separate certificate), or the repeated-clock refinement.

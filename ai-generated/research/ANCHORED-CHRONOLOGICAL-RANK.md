@@ -25,8 +25,9 @@ force \(g\ge k\):
 \]
 No restriction on the diagonal of a weak \(B\) or on the characteristic
 is needed. Only \(N Bh_{N-1}-Xh_{N-1}\in W\) is used at the last index.
-This is a written proof. It uses one increasing family of row spaces
-for strict and weak triangularity and works over the base field.
+This argument uses one increasing family of row spaces for strict and
+weak triangularity and works over the base field. The general local
+thresholds and their compression wrapper are [checked in Lean](anchored-chronological-rank/REPLAY.md#anchor-and-the-common-residual-space).
 
 **Work with rows only.** Write \(P_a\) for rows supported on the
 first \(a\) coordinates, numbered from zero. Let \(T h_0=0\),
@@ -163,8 +164,7 @@ and zero otherwise. This gives the three thresholds above, including
 The [preceding row-flag bound](https://github.com/dzhang314/RKResearch/blob/4032ce149c9374a0b35bc522ad273f4d8848a8d7/ai-generated/research/ANCHORED-CHRONOLOGICAL-RANK.md)
 did not use this second estimate. The
 [two-version audit](anchored-chronological-rank/REPLAY.md) checks
-the earlier cut equality, both residual images and the last seed,
-not this new rank bound.
+the local rank bound, not its two-ended RK stage-count application.
 
 [Application to Runge–Kutta stage bounds](DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends).
 

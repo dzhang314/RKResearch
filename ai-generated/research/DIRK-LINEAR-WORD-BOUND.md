@@ -1324,44 +1324,29 @@ By (17) and \(\ell_z\ne0\), the crop \(Q\) has nullity \(\kappa-1=2\); the two g
 
 The canonical last-zero vector of \(L_Q\) is anchored and belongs to \(E_3^Q\). Use (18)–(19) at \(d=3,a=7\): the rooted square is grade six, and \(q=Rg'\) in (19) has degree at most four, paid at grade seven. Hence the vector is pure. But the cubic line has nonzero commutator image at its first nonzero clock, so \(F_3^Q\cap\ker L_Q=0\). This is the contradiction.
 
-### The remaining equality tuple requires a zero Jordan chain
+<a id="the-remaining-equality-tuple-requires-a-zero-jordan-chain"></a>
 
-The only remaining equality tuple for \(t+2\kappa=24\) is \((r_4,\nu_4,r_8)=(7,\kappa,t-4)\). Here \(\nu_5=\kappa\), so the odd cut \((5,6)\) gives \(r_5+7-\kappa\le r_7\le r_8-1=19-2\kappa\). Again \(r_5\ge9\), forcing \(\kappa=3,t=18\), and in fact \(r_5=9,r_7=13\). The even cuts give \(r_6=11,\nu_6=\nu_8=3\). Thus the full real terminal-one \(C(2)\) chart has \(t+2\kappa\ge25\) for \(\kappa\ge4\).
+### Two terminal rows exclude the remaining equality tuple
 
-The remaining grade-eight rank is exactly saturated by a commutator image. The literal origin and the \(\mathbf w\)-tests through degree four separate the six clock columns of degree at most five from \(F_8^P\), at ordinary grade \(8+1+4=13\). Hence
+Keep the normalized real terminal-one \(C(2)\) width-20 hypotheses. The
+only remaining tuple at \(t+2\kappa=24\) has
+\((t,\kappa,r_4,\nu_4,r_8)=(18,3,7,3,14)\). Use \(E_j,F_j\) for
+the full rooted and pure spaces, with grades equal to tree order minus
+one, and superscript \(P\) for their restrictions to the leading
+prefix. A pure vector has a zero scalar profile in some formal
+representative. The ordinary order conditions pair products through
+total stage grade thirteen.
+
+**Two-row tail test.** More generally, at rooted order \(2d+2\), suppose the first row is zero and the last two clocks are both \(1\), with both ordinary weights nonzero. If restriction to the preceding prefix loses a direction of \(E_d\), then
 \[
-                    \dim F_8^P\le14-6=8=11-3=\dim LE_6^P ,
+                    \dim E_{d+1}^P=\dim F_{d+1}^P+d+2.             \tag{*}
 \]
-and \(F_8^P=LE_6^P\). In contrast to the other two tuples, (15) at grade ten gives only \(3+4+r_8-\nu_8-t=0\), not a nonzero scalar density.
+Indeed, let \(0\ne f=p(C)\mathbf1+f_0\in E_d\) be supported on those two rows. Testing with \((I-C)p(C)\mathbf b\) gives \(0=\int_0^1(1-x)p(x)^2\,dx\), at grade \(d+d+1=2d+1\). Thus \(f\in F_d\). The scalar read gives \(b_{s-1}f_{s-1}+b_s f_s=0\); both products are nonzero. For every \(v\in E_{d+1}\) the pure product \(f\odot v\) is paid at grade \(d+(d+1)=2d+1\), so the same equality with the two multipliers \(v_{s-1},v_s\) forces \(v_{s-1}=v_s\). In both \(E_{d+1}\) and \(F_{d+1}\), the kernel of restriction is therefore exactly \(\mathbb R f\). On the full tableau, the clock polynomials of degree at most \(d+1\) are independent modulo \(F_{d+1}\): if \(q(C)\mathbf1\in F_{d+1}\), the zero origin gives \(q=xQ\), and testing by \(Q(C)\mathbf b\), \(\deg Q\le d\), gives \(\int_0^1 xQ^2\,dx=0\). Hence \(\dim E_{d+1}-\dim F_{d+1}=d+2\), and subtracting one from both ranks proves (*). The equal profiles are only through grade \(d+1\); this argument does not identify or remove the two stages.
 
-**The entire left kernel has an exact degree-eight decomposition.** In this sole surviving tuple \(t=18,\kappa=3,(r_4,\nu_4,r_8)=(7,3,14)\), define
-\begin{equation}
- Z_8\coloneqq\operatorname{Ann}E_8^P\ \oplus\
-           \{p(C)\mathbf w:\deg p\le4\}\ \oplus\ \mathbb R\mathbf e_1.
-\end{equation}
-The sum is direct by testing against \(xp(x)\) and then the constant, as in (15). It lies in \(\operatorname{Ann}F_8^P\) at ordinary grade \(8+1+4=13\). Its dimension is \((18-14)+5+1=10=18-\dim F_8^P\). Thus \(Z_8=\operatorname{Ann}F_8^P=\operatorname{Ann}(LE_6^P)\), not merely a subspace with a lower dimension bound. Every left-kernel row belongs to \(Z_8\), and consequently acts through grade eight by \((1-x)p(x)\,dx\) plus a possible origin evaluation, with \(\deg p\le4\).
+**Apply the test with \(d=6\).** The order-preserving normalization leaves all weights and clocks fixed and keeps the genuine rooted order conditions. If \(b_{19}=0\), the nineteenth coordinate of \(A^{\mathsf T}\mathbf b=(I-C)\mathbf b\) gives \(b_{20}a_{20,19}=0\). No other retained row uses row 19 by lower triangularity. Deleting row and column 19 leaves the other entries of every rooted stage vector unchanged, by induction on the tree, and preserves \(C(2)\) and the elementary weights, since \(b_{19}=0\). This would be an ordinary real lower-triangular order-fourteen method of width 19, contrary to the [independent width-19 exclusion](dirk14-width-nineteen-original-complete-audit/README.md). Thus \(b_{19}\ne0\). By \(t=18\), both \(c_{19}\) and \(c_{20}\) equal 1.
 
-Let \(\mathbf v\in E_4^P\) be the canonical vector at the last zero \(z\), and write its scalar profile as \(g=xG\), \(\deg G\le3\). It is nonpure: purity alone would trigger the cubic collapse in the two-dimensional \(F_4^P\) and contradict the two anchored reachable kernel directions. All left rows stop at or before \(z\) by (17). The discrepancy (18) lies in \(F_8^P=LE_6^P\); applying any left row gives \(\ell_zv_z^2=0\), since the primitive vanishes through the pivot. Thus every left row actually stops strictly before \(z\).
+The [full grade-six ingress](dirk14-width-twenty-original-terminal-rank-ingress/README.md#2-uniform-width-20-caps-and-terminal-alternatives) gives \(e_6=f_6+7\) and \(f_6\ge f_3+4\). Here \(f_3=1\) by \(C(2)\), so \(e_6\ge12\). The existing prefix equality computation gives \(r_5=9,\nu_5=3,r_6=11,r_7=13\): the odd cut gives \(r_7\ge r_5+4\) against \(r_7\le r_8-1=13\), and the even cuts give \(r_6\ge 7+r_4-\nu_4=11\) and \(r_8\ge6+r_6-\nu_6=r_6+3\). Thus a nonzero direction of \(E_6\) is supported on those last two rows. Applying (*) gives \(\dim F_7^P=r_7-8=5\). But \(L E_5^P\subseteq F_7^P\) has dimension \(r_5-\nu_5=6\): the two-grade identity is \(xJ-Jx-J^2=0\) on scalar profiles. This is the contradiction.
 
-**At this degree, a nonzero polynomial density is impossible.** The following scalar argument also works for a Beta factor \((1-x)^B\), \(B\) a nonnegative integer, in place of \(1-x\). Suppose the paid density is \((1-x)^B p(x)\), \(p\ne0\), \(\deg p\le4\). Write \(T=J^*((1-x)^B p)=(1-x)^{B+1}R\), as in (16), so
-\[
- p=(B+1)R-(1-x)R',\qquad m=\deg R=\deg p\le4 .
-\]
-Put \(M(Q)=\int_0^1x(1-x)^B G(x)Q(x)\,dx\), \(U=(1-x)R\), and \(U_2=J^*T/(1-x)^B\). Direct tests have zero value for clock degree at most four. One-primitive tests have zero value for clock degree at most three. Two-primitive tests \(A^2 f(C)\mathbf v\), \(\deg f\le2\), also vanish, since the first \(A\) pushes the support strictly after \(z\). These are paid at grades \(4+4=8\), \(4+1+3=8\), and \(4+2+2=8\), respectively. Moving the primitives to the scalar density gives
-\[
-          M(p\mathcal P_4)=0,\qquad M(U\mathcal P_3)=0,\qquad
-          M(U_2\mathcal P_2)=0 .
-\]
-Any origin term vanishes in all three families.
+This uses the full ordinary grade-\((6,7)\) product and full anchored grade-seven separation, not just low ranks or the zero-chain identities. Together with the already excluded other two equality tuples, it gives \(t+2\kappa\ge25\) in the normalized real terminal-one \(C(2)\), width-20 branch with \(\kappa\ge3\); if \(\kappa=3\) then \(t=19\). It does not claim that every width-20 tableau is in that branch.
 
-Let \(D=\gcd(U,p)\) and \(k=\deg D\). The span identity (21) still holds for \(m\le4\): the intersection is \(Up/D\) times polynomials of degree at most \(3-m+k\), interpreted as zero if this bound is negative. The resulting dimension is \(m+5-k\). At 1 the multiplicity in \(D\) equals that in \(R\), since a factor \((1-x)^e\) occurs in \(p\) with leading endpoint coefficient \(B+1+e\ne0\). At a nonendpoint root of multiplicity \(s\) in \(R\), the derivative term gives multiplicity exactly \(s-1\) in \(D\).
-
-Thus \(M(DQ)=0\) for \(\deg Q\le m+4-k\). If \(D\) has fixed sign on \((0,1)\), use \(Q=G\); the moment is a nonzero signed square. If \(D\) changes sign and \(2k\le m+1\), use \(Q=DG\), giving a positive square. Otherwise \(D\) has an odd-multiplicity interior root and \(k\le m-1\), so \(2k>m+1\) forces \(m=4,k=3\). Since \(m-k\) counts the distinct nonendpoint roots, there is exactly one, \(b\in(0,1)\), and its multiplicity in \(R\) is even. Thus \(R\) is proportional to \((1-x)^e(x-b)^{4-e}\), with \(e=0\) or \(2\).
-
-In these two cases write \(D=(1-x)^e(x-b)^{3-e}\) up to scale. The polynomial \(U_2\) is divisible by \((1-x)^{e+2}\). The quotient \(U_2/(1-x)^e\) is nonzero at \(b\): its defining primitive integrates a fixed-sign nonzero density from \(b\) to 1. It is therefore invertible modulo \((x-b)^{3-e}\). Multiplying \(U_2\) by polynomials of degree at most \(2-e\) spans the missing quotient of \((1-x)^e\mathcal P_{8-e}\) by \(D\mathcal P_5\). In fact \(U_2\) has degree at most six, so the lifts have degree at most \(6+(2-e)\le8\) and use only the paid multipliers of degree at most two. The three families would now annihilate all of \((1-x)^e\mathcal P_{8-e}\), contrary to the positive test \(M((1-x)^e G)\). This completes the scalar argument.
-
-**Two zero chains persist after cropping.** It follows that every left-kernel row in the surviving tuple has \(p=0\). Hence the left kernel is the origin line plus a two-dimensional subspace of \(\operatorname{Ann}E_8^P\). This latter subspace kills the entire right kernel, since the latter is in \(E_4^P\); the origin row pairs nontrivially with \(\mathbf1\). Therefore the kernel of the left/right pairing on the right has dimension two. Equivalently \(\dim(\ker L\cap\operatorname{im}L)=2\), and \(\dim\ker L^2=5\). The two dimensions added by squaring are the two independent zero chains of length at least two, not two extra independent eigenvectors.
-
-Let \(Q\) be the strict predecessor crop before \(z\). A grade-six preimage of (18) supplies the missing right restriction, since its image vanishes on \(Q\) but has entry \(v_z^2\ne0\) at \(z\). By (17), the cropped kernel has dimension three and is in \(E_6^Q\): the two independent restrictions of the full grade-four kernel and this transverse direction span it. For left rows the transfer is \(\boldsymbol\ell\mapsto\boldsymbol\ell|_Q\). Every such row is zero outside \(Q\), so restricting \(L^{\mathsf T}\boldsymbol\ell\) gives \(L_Q^{\mathsf T}(\boldsymbol\ell|_Q)\); restriction is injective and therefore exhausts the three-dimensional cropped left kernel. The two annihilators of \(E_8^P\) transfer to annihilators of \(E_8^Q\), because rooted stage columns restrict along this leading crop. They therefore kill the cropped right kernel. The cropped kernel still contains \(\mathbf1_Q\) by triangularity, and the origin pairs nontrivially with it, so \(\dim\ker L_Q^2=5\) too. Since \(L_Q\) is triangular with diagonal \(-a_{ii}^2\), at least five physical zero diagonals already occur before \(z\). Including \(z\), at least six occur in this surviving prefix. The normalization changes no row before \(t\), and \(z<t\), so these diagonal slots also vanish in the original tableau. This rank-controlled crop cannot simply be repeated: the new kernel is reached through grade six, whose square could have grade twelve, and we have not placed that discrepancy in an image with an earned low-grade preimage on the next crop.
-
-This strengthens the necessary chronology, not the unrestricted width-20 lower bound. The grade-ten density count remains zero. If \(r_{10}=16\), its missing dimension still amounts to the unique \(t\)-zero line of \(\operatorname{Ann}E_{10}^P\): if this line is not in the left kernel, (15) has at least two dimensions in its intersection but only the origin in its density-free part, and the fourth pure space test would exclude the chart. If \(r_{10}=17\), that count can be exhausted by the origin. The present argument does not exclude the remaining tuple.
+The [earlier degree-eight and zero-chain analysis](https://github.com/dzhang314/RKResearch/blob/65c55a9785c912eb0b2645a9da6dcf1170784036/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#the-remaining-equality-tuple-requires-a-zero-jordan-chain) is preserved at its original revision; this exit does not need it.

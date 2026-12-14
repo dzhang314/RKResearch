@@ -1,101 +1,47 @@
 #!/usr/bin/env python3
-"""Generate and audit the real three-node primitive Ga-pair chain as Lean source or exact JSON."""
-import ast, hashlib, json, math, re, sys
+"""Replay the primitive Ga-pair Lean source or JSON with the pinned centered arithmetic.
+
+The self-contained original at f17e47dd51dc1240537c153203d6f161e0a911dd
+remains the generator for the historical replay.
+"""
+import hashlib, json, re, sys
 from pathlib import Path
-from flint import fmpz_poly as Z
 
 if not __debug__:
     raise RuntimeError("do not use Python -O")
 if len(sys.argv) not in (2, 3) or (len(sys.argv) == 3 and sys.argv[2] != "--json"):
     raise SystemExit("usage: export-a-pair-chain.py DATA.lean [--json]")
-raw = Path(sys.argv[1]).read_bytes()
-pin = "c46942bad653539cbddce811cdb915b872ce21a8c6f3008b0ba99724c246365c"
-assert hashlib.sha256(raw).hexdigest()==pin
-s = raw.decode()
 
-def seed(n):
-    m = re.search(r"^def "+n+r" : QP := fractions\s+(\d+)\s+(\[[^]]+\])",s,re.M)
-    return int(m[1]),Z(ast.literal_eval(m[2]))
+source = Path(__file__).resolve().with_name("export-primitive-centered-arms.py")
+core = source.read_bytes()
+if hashlib.sha256(core).hexdigest() != "c4fd4b46ad7a15cf2bb9dcb94d4dd315dcb05516a5410fb6f9aa86d34d40afe2":
+    raise RuntimeError("unexpected SHA-256 for the centered arm exporter")
+A = {"__file__": str(source), "__name__": "_pinned_centered_arm_pair"}
+exec(compile(core, str(source), "exec"), A)
+P, D, t = A["inputs"](Path(sys.argv[1]))
+_, _, _, pair, _ = A["make"](P, D, t["a"], "a")
 
-P = Z(ast.literal_eval(re.search(r"^def P : ZP := (\[[^]]+\])",s,re.M)[1]))
-assert P.degree()==28 and P[28]==1
-da,a = seed("aSeed")
-dm,_ = seed("mSeed")
-D = math.lcm(13,da,dm)
-z = Z([0,D//13])
-ta = 2*(D//da)*a-z
-cg = lambda p: math.gcd(*(int(x) for x in p)) or 1
-norm = lambda p: sum(abs(int(x)) for x in p)
-prim = lambda p,g: Z([int(c)//g for c in p])
-scalar = lambda n: str(int(n))
-coeff = lambda p,n: [scalar(p[i]) for i in range(n)]
-ga = cg(ta)
-ra = prim(ta,ga)**2%P
-ka = cg(ra)
-va = (ga**2*ka,prim(ra,ka))
-fixed = [((D//13)**2,Z([26*j,-1])**2) for j in (1,4)]
-leaves = fixed+[va]
-stack = list(leaves)
-program = [
-    ["lin",0,2,"1","-1"],
-    ["lin",1,2,"1","-1"],
-    ["mul",3,4],
-]
-data = []
-linear_costs = []
+# The shared exporter checks the pair itself and the tail's negative control.
+# This entry point also keeps the original pair-specific negative control.
+left, right, result = pair["rows"]
+_, p = A["unpack"](left["value"])
+_, q = A["unpack"](right["value"])
+_, r = A["unpack"](result["value"])
+w, k, qs = result["check"]["mul"]
+Z, pack, norm = A["Z"], A["pack"], A["norm"]
+k, quotient = int(k), Z(list(map(int, qs)))
+assert w == 1280
+B = 1 << w
+bad = r+Z([B,-1])
+assert pack(k*bad,w) == pack(k*r,w)
+assert norm(p)*norm(q)+k*norm(bad)+norm(P)*norm(quotient) >= B
+assert (p*q-k*bad)%P == Z([-k*B,k])
 
-def entry(v):
-    return [scalar(v[0]),coeff(v[1],28)]
-
-for op,i,j,*scalars in program:
-    assert 0<=i<len(stack) and 0<=j<len(stack)
-    (a,p),(b,q) = stack[i],stack[j]
-    if op=="lin":
-        u,v = map(int,scalars)
-        g = math.gcd(a*u,b*v)
-        aa,bb = a*u//g,b*v//g
-        r = aa*p+bb*q
-        k = cg(r)
-        assert r==k*prim(r,k) and g*aa==a*u and g*bb==b*v
-        out = g*k,prim(r,k)
-        linear_costs.append((abs(aa)*norm(p)+abs(bb)*norm(q)+k*norm(out[1])).bit_length())
-        d = {"lin":list(map(scalar,(g,aa,bb,k)))}
-    else:
-        quotient,r = divmod(p*q,P)
-        k = cg(r)
-        out = a*b*k,prim(r,k)
-        cost = norm(p)*norm(q)+k*norm(out[1])+norm(P)*norm(quotient)
-        w = 1280
-        B = 1<<w
-        assert cost.bit_length()==1238 and cost<B
-        def pack(p):
-            x = 0
-            for c in reversed(list(p)):
-                x = B*x+int(c)
-            return x
-        assert p*q==P*quotient+k*out[1]
-        assert pack(p)*pack(q)-pack(k*out[1])==pack(P)*pack(quotient)
-        bad = out[1]+Z([B,-1])
-        assert pack(k*bad)==pack(k*out[1])
-        assert norm(p)*norm(q)+k*norm(bad)+norm(P)*norm(quotient)>=B
-        assert (p*q-k*bad)%P==Z([-k*B,k])
-        d = {"mul":[w,scalar(k),coeff(quotient,27)]}
-    data.append({"value":entry(out),"check":d})
-    stack.append(out)
-s,r = stack[-1]
-x0,x1 = (2*j*D-z for j in (1,4))
-assert s*r==((x0*x0-ta*ta)*(x1*x1-ta*ta))%P
-raw = (json.dumps({"format":"scaled-residue-chain-1",
-                  "source_packet_sha256":pin,
-                  "selector":[str(int(c)) for c in P],
-                  "degree":28,
-                  "leaves":[entry(v) for v in leaves],
-                  "program":program,
-                  "rows":data,
-                  "neg_control":{"row":2,"remainder_delta":["2^1280","-1"]},
-                  "verified":{"addition_cost_bits":linear_costs,"packing_width":w,
-                              "product_cost_bits":cost.bit_length()}},sort_keys=True,
-                 separators=(",",":")) + "\n").encode("ascii")
+v = pair["verified"]
+raw = A["js"](pair | {
+    "neg_control":{"row":2,"remainder_delta":["2^1280","-1"]},
+    "verified":{"addition_cost_bits":[q["cost_bits"] for q in v[:2]],
+        "packing_width":v[2]["width"],"product_cost_bits":v[2]["cost_bits"]}})
 
 if len(sys.argv) == 3:
     sys.stdout.buffer.write(raw)

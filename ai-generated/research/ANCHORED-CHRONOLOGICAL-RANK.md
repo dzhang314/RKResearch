@@ -258,3 +258,63 @@ For example, at order 256 with distinct physical clocks the resulting
 lower bounds are 1,709 DIRK and 1,731 ERK stages from the linear tests,
 or 1,732 ERK stages with full rooted order. These figures and the leading
 coefficient above are conditional; the unconditional bounds are unchanged.
+
+## A rank bound on taps from dirty to clean stages
+
+For an explicit tableau, let \\(F_h\\) be the span of differences of
+normalized Butcher weight vectors of the same order, through order
+\\(h+1\\). Fix \\(\mathbf w\in F_g\\), where \\(g<h\\), and call a stage
+clean if \\(w_i=0\\). Let \\(m\\) count the distinct abscissae of the
+remaining, dirty stages, and let \\(n\\) count distinct nonzero clean
+abscissae. An abscissa can occur in both sets.
+
+Suppose \\(F_h\\) vanishes on the clean stages and \\(w_i\\) is constant
+among the dirty stages at any one abscissa. Form the matrix \\(T\\) with
+one row per clean recipient and one column per dirty abscissa; sum the
+taps from that abscissa's dirty stages in each entry. Over any field
+in which \\(1,\ldots,h\\) are nonzero,
+\\[
+ \min(n,\lfloor h/2\rfloor)\le \operatorname{rank} T
+ \le m-\min(m,h-g).
+\\]
+For the upper bound, \\(AC^k\mathbf w\in F_h\\) for \\(k<h-g\\). Its
+clean coordinates vanish, so \\(T\\) kills the corresponding
+Vandermonde columns scaled by the nonzero dirty amplitudes.
+
+For the lower bound, write \\(a_1,a_2,\ldots\\) for the distinct nonzero
+clean abscissae in order of first appearance among the clean stages.
+For each \\(j\le\min(n,\lfloor h/2\rfloor)\\), use the polynomial
+\\begin{equation}
+ H_j(X)\coloneqq X^2\prod_{k<j}(X-a_k)^2.
+\\end{equation}
+The genuine defect \\(A H'_j(\mathbf c)-H_j(\mathbf c)\\) lies in
+\\(F_h\\); here polynomials are evaluated coordinatewise. This follows
+on monomials from the normalized unary bush minus the normalized
+next bush. At the first clean stage at \\(a_i\\), for \\(i\le j\\),
+every preceding clean abscissa is a root of \\(H'_j\\). The tap sum
+therefore uses only dirty inputs and equals \\(H_j(a_i)\\). These
+reads form a lower triangular matrix with nonzero diagonal.
+
+**Consequence for ordinary order.** Suppose the method has order
+\\(p\\), \\(h\ge 2g\\), \\(h-g+1\le m\le p-g\\), and
+\\(\dim F_h\le h-g+1\\). The independent vectors \\(C^k\mathbf w\\)
+for \\(0\le k\le h-g\\) span \\(F_h\\). This gives vanishing at clean
+stages, and expressing \\(\mathbf w^{\odot2}\in F_h\\) in this basis
+gives the shared dirty amplitude at each label. The output conditions
+\\(\mathbf b^\mathsf{T}C^k\mathbf w=0\\), for \\(0\le k<m\\), force
+zero total weight on the dirty stages at each label. All quadrature
+moments thus come from clean stages.
+
+With \\(r=\lfloor p/2\rfloor\\), the shifted moment matrix
+\\((1/(i+j+2))_{0\le i,j<r}\\) is a nonsingular Cauchy matrix.
+Its factorization through the nonzero clean abscissae gives \\(n\ge r\\).
+The inverses used here exist because the tall-tree condition makes
+\\(p!\\) a unit. The rank bounds above now give
+\\[
+                    m\ge h-g+\lfloor h/2\rfloor.
+\\]
+For \\(g=2,h=4\\), take \\(\mathbf w=A\mathbf c-\mathbf c^{\odot2}/2\\).
+An order-five or higher ERK tableau with three dirty abscissae
+therefore has \\(\dim F_4\ge4\\), over every field admitting the
+stated order. This excludes a rank case at every width, not a whole
+stage count. The proof is written, not Lean-checked.

@@ -8,8 +8,8 @@ surplus for full rooted order.
 
 ## Count the same residual layers from both ends
 
-At order 256, linear word conditions alone force **1145 DIRK stages**
-and **1232 ERK stages**. Ordinary rooted order raises the explicit bound to **1233**. The
+At order 256, linear word conditions alone force **1185 DIRK stages**
+and **1272 ERK stages**. Ordinary rooted order raises the explicit bound to **1273**. The
 change is to stop near the middle and use the same matrix estimate on
 both sides. There is no need to turn the backward rows into a tableau
 or divide by individual weights.
@@ -19,8 +19,8 @@ the following sequence of first eligible grades:
 \[
 \begin{array}{c|ccc}
  &d_1&d_2&d_k\ (k\ge3)\\ \hline
- \mathrm{DIRK}&3&12&3k^2-k+2\\
- \mathrm{ERK}&2&6&3k^2-3k+2 .
+ \mathrm{DIRK}&3&10&3k^2-2k+2\\
+ \mathrm{ERK}&2&6&3k^2-4k+3 .
 \end{array}
 \]
 Over **any nonzero commutative unital ring**, the denominator-cleared
@@ -119,16 +119,13 @@ are the usual residual calculations, carried one coefficient further.
 Every vector of \(W\) has first entry zero, and
 \(\dim W\le\dim V-\dim U\).
 The [sharper triangular rank lemma](ANCHORED-CHRONOLOGICAL-RANK.md)
-applies with width \(d\), giving the degrees \(3k^2-k+2\) for DIRK
-and \(3k^2-3k+2\) for ERK. This use of the extra coefficient is not
-part of the earlier Lean certificate.
-
-For the retained smaller thresholds use the first \(d+1\)
-columns instead, without the extra coefficient. The [weak band
-inequality](../lean/RKCert/ReviewedNative/Chronological/LargeBandRank.lean)
-gives \(d_1=3\) for DIRK. For ERK, \(d_1=2\) is already covered by
-the sharper lemma, and the [seven-row obstruction](../lean/RKCert/ReviewedNative/Chronological/JetReduction.lean)
-gives \(d_2=6\); here \(p\ge12\) pays the integers through seven.
+applies with width \(d\), giving the degrees \(3k^2-2k+2\) for DIRK
+and \(3k^2-4k+3\) for ERK. It covers both first thresholds.
+The only exception retained in the table is ERK at \(k=2\):
+the [seven-row obstruction](../lean/RKCert/ReviewedNative/Chronological/JetReduction.lean)
+gives \(d_2=6\) rather than seven, using the first \(d+1\)
+columns without the extra coefficient. Here \(p\ge12\) pays the
+integers through seven.
 
 ### Physical dimensions at the middle
 
@@ -212,60 +209,47 @@ condition for ERK and quadrature for DIRK.
 | 17 | 22 | 30 | 31 |
 | 18 | 23 | 32 | 33 |
 | 19 | 25 | 35 | 36 |
-| 20 | 26 | 37 | 38 |
-| 28 | 43 | 57 | 58 |
-| 30 | 48 | 62 | 63 |
-| 70 | 167 | 193 | 194 |
-| 256 | 1145 | 1232 | 1233 |
+| 20 | 27 | 37 | 38 |
+| 28 | 47 | 57 | 58 |
+| 30 | 52 | 62 | 63 |
+| 70 | 177 | 198 | 199 |
+| 256 | 1185 | 1272 | 1273 |
 
-At \(p=256\), the DIRK layers total 1016 and the ERK layers
-total 1103. The central count is 129 in both cases.
-
-The leading coefficient improves from \(\sqrt2/6\) to
-\(2/(3\sqrt6)\). In either class, \(2d_k=6k^2+O(k)\), so the
-last active \(k\) is \(\sqrt{p/6}+O(1)\). Summing the quadratic
-terms in the displayed bound gives
-\[
- s \ \ge\ \frac{2}{3\sqrt6}\,p^{3/2}-O(p)
-\]
-from word order alone. The [earlier balanced estimate](https://github.com/dzhang314/RKResearch/blob/d40f59ebeee80c9fce40353d5e9ed2659952120d/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends)
-used only the old square-band relations; it required no last
-coefficient. The earlier explicit finite coefficient also remains valid.
+At \(p=256\), the DIRK layers total 1056 and the ERK layers
+total 1143. The central count is 129 in both cases.
 
 ### The all-order coefficient
 
-The displayed word bound \(L(p)\) satisfies
+At every positive order the displayed word bound \(L(p)\) satisfies
 \[
- L(p)>\frac{2}{3\sqrt6}p^{3/2}
+ L(p)>\frac{2}{3\sqrt6}p^{3/2}.
 \]
-at every positive order, in both classes. The normalized bound tends
-to this coefficient, so the constant is optimal for the count, not
-necessarily for the actual minimum number of stages.
+For \(p\ge4\), write \(t=\sqrt{p/6}=m+\delta\), where
+\(m=\lfloor t\rfloor\) and \(0\le\delta<1\). Both sequences satisfy
+\(d_i\le3i^2\), so all layers \(1\le i\le m\) contribute. Thus
+\[
+ L(p)\ge p/2+1+\sum_{i=1}^m(p+1-6i^2)
+       =(m+1/2)p-2m^3-3m^2+1.
+\]
+Subtracting \(4t^3=2p^{3/2}/(3\sqrt6)\) gives
+\[
+ 1+6m\delta(1-\delta)+3\delta^2-4\delta^3
+ \ \ge\ 1-\delta^2>0.
+\]
+Orders one through three follow directly from the table.
 
-It suffices to check the even orders where a layer first contributes
-and the even orders just before these. Between these endpoints the
-count is affine and \(p^{3/2}\) is convex. At each intervening odd order
-the ceiling pays for any new layer at the next even order, so the
-count is at least the average of the two even values.
-
-Write \(a=1\) for DIRK and \(a=3\) for ERK. For \(k\ge3\) (also
-\(k=2\) for DIRK), the two even endpoints, for \(\delta=0,1\), are
+The exact first \(m\) layers add
+\(\sum_{i=1}^m(6i^2-2d_i)\) to this estimate: \(2m^2+O(m)\) for
+DIRK and \(4m^2+O(m)\) for ERK. The ceiling changes it by at most
+one, and \(2d_i=6i^2+O(i)\) leaves only \(O(1)\) further layers,
+each worth \(O(m)\). Hence
 \[
- P=6k^2-2ak+4-2\delta,\qquad
- L(P)=4k^3-ak^2-2\delta k+a+4.
+ L(p)=\frac{2}{3\sqrt6}p^{3/2}
+ +\begin{cases}p/3&\text{DIRK},\\ 2p/3&\text{ERK}\end{cases}
+ +O(\sqrt p).
 \]
-With \(z=(ak-2+\delta)/(3k^2)\), we have \(0\le z\le a/(3k)<1\).
-The inequality \(\sqrt{1-z}\le1-z/2\) gives
-\[
- \frac{2}{3\sqrt6}P^{3/2}
- =4k^3(1-z)^{3/2}\le4k^3(1-3z/2+z^2/2).
-\]
-Subtracting shows the gap is at least
-\(ak^2-(4+2a^2/9)k+a+4\), which is positive
-(\((k-19/9)^2+44/81\) for DIRK, \(3(k-1)^2+4\) for ERK).
-The remaining even endpoints are \((p,L)=(4,3),(6,5)\) for
-DIRK and \((4,4),(10,13),(12,17)\) for ERK. Orders one through
-three follow directly from their elementary stage bounds.
+The leading coefficient is optimal for this count, not necessarily
+for the actual minimum number of stages.
 
 ## Earlier one-sided bound, verified in Lean
 

@@ -108,5 +108,8 @@ put all these bands in \((M_{k+1},M_k)\), disjoint for distinct \(k\).
 Thus every clock counted is distinct. Multiplying certifies the bound.
 
 The [exact arithmetic check](check_cubic_log_floor.py) verifies the
-rational interval counts for three example sizes. The asymptotic result
-is a written proof, not an end-to-end Lean certificate.
+rational interval counts for three example sizes. A separate [Lean lemma](../../lean/RKCert/ReviewedNative/TwoRootIntervalWitness.lean)
+constructs a positive formal moment from two roots of an orthogonal
+polynomial over an ordered field, without Gaussian weights. It was
+checked on Lean 4.34.1 and 4.36.0. It does not certify the required root
+spacing, the clock count, or the asymptotic result end to end.

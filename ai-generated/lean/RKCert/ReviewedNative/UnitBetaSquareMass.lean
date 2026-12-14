@@ -58,7 +58,7 @@ theorem derivative_raise (a b : ℕ) (Q : K[X]) :
       -(C (slope a b) * Q) + raise (a+1) (b+1) Q.derivative := by
   simp only [raise_apply, derivative_add, derivative_sub, derivative_mul,
     derivative_C, derivative_one, derivative_X, zero_sub, zero_mul, zero_add,
-    mul_zero, mul_one, one_mul, slope, Nat.cast_add, Nat.cast_one, C_add, C_1]
+    mul_one, one_mul, slope, Nat.cast_add, Nat.cast_one, C_add, C_1]
   ring
 
 private theorem X_mul_derivative_power (n : ℕ) :
@@ -66,9 +66,8 @@ private theorem X_mul_derivative_power (n : ℕ) :
   cases n with
   | zero => simp
   | succ n =>
-      change (X : K[X]) * (X^(n+1)).derivative = C ((n+1 : ℕ) : K) * X^(n+1)
       rw [derivative_X_pow_succ]
-      simp only [Nat.cast_add, Nat.cast_one, pow_succ] <;> ring
+      simp only [Nat.cast_add, Nat.cast_one, pow_succ]; ring
 
 theorem raise_power (a b n : ℕ) :
     raise a b (X^n : K[X]) =
@@ -146,7 +145,7 @@ theorem mass_raise_sq (a b : ℕ) (Q : K[X]) :
   have sq : betaWeight (a+1+1) (b+1+1) * Q.derivative^2 =
       betaWeight (a+1+1) (b+1+1) * Q.derivative * Q.derivative := by ring
   calc
-    _ = mass (betaWeight a b * raise a b Q * raise a b Q) := by congr 1 <;> ring
+    _ = mass (betaWeight a b * raise a b Q * raise a b Q) := by congr 1; ring
     _ = -mass (betaWeight (a+1) (b+1) * Q * (raise a b Q).derivative) :=
       mass_pair_raise a b Q (raise a b Q)
     _ = _ := by
@@ -178,6 +177,60 @@ private theorem mass_C_sq (a b : ℕ) (c : K) :
     simp only [map_pow, mul_comm]
   rw [step, mass_C_mul]
 
+/-- Raise once from the next symmetric beta weight. No root census,
+explicit coefficients, analytic integral or normalization is required. -/
+theorem exists_beta_eigen (a n : ℕ) :
+    ∃ P : K[X], P ≠ 0 ∧ P.natDegree = n ∧
+      (∀ Q : K[X], Q.natDegree < n → mass (betaWeight a a * P * Q) = 0) ∧
+      raise a a P.derivative = -(C ((n * (n+a+a+1) : ℕ) : K) * P) := by
+  induction n generalizing a with
+  | zero =>
+    refine ⟨1, one_ne_zero, natDegree_one, ?_, by simp⟩
+    intro Q h
+    omega
+  | succ n ih =>
+    obtain ⟨P, pn, pd, orth, eig⟩ := ih (a+1)
+    let k : K := (((n+1) * (n+1+a+a+1) : ℕ) : K)
+    have kn : k ≠ 0 :=
+      Nat.cast_ne_zero.mpr (Nat.mul_ne_zero (Nat.succ_ne_zero _) (Nat.succ_ne_zero _))
+    have step : k = slope a a + ((n * (n+(a+1)+(a+1)+1) : ℕ) : K) := by
+      simp only [k, slope, Nat.cast_add, Nat.cast_mul, Nat.cast_one]
+      ring
+    have dr : (raise a a P).derivative = -(C k * P) := by
+      rw [derivative_raise, eig, step, C_add]
+      ring
+    have dn : (raise a a P).derivative ≠ 0 := by
+      rw [dr]
+      exact neg_ne_zero.mpr (mul_ne_zero (C_ne_zero.mpr kn) pn)
+    have deg : (raise a a P).natDegree = n+1 := by
+      have nz := derivative_ne_zero.mp dn
+      have h := natDegree_derivative (raise a a P)
+      rw [dr, natDegree_neg, natDegree_mul (C_ne_zero.mpr kn) pn, natDegree_C, pd] at h
+      omega
+    refine ⟨raise a a P, fun h => dn (by rw [h, derivative_zero]), deg, ?_, ?_⟩
+    · intro Q h
+      rw [mass_pair_raise]
+      by_cases q : Q.natDegree = 0
+      · rw [derivative_of_natDegree_zero q, mul_zero, map_zero, neg_zero]
+      · rw [orth _ ((natDegree_derivative_lt q).trans_le (by omega)), neg_zero]
+    · rw [dr, map_neg]
+      simpa only [smul_eq_C_mul] using
+        congrArg Neg.neg ((raise a a).map_smul k P)
+
+/-- The actual uniform formal moment functional, over any field of
+characteristic zero. Root spacing is a separate ordered-field input. -/
+theorem exists_unit_eigen (n : ℕ) :
+    ∃ P : K[X], P ≠ 0 ∧ P.natDegree = n ∧
+      (∀ Q : K[X], Q.natDegree < n → mass (P * Q) = 0) ∧
+      (X * (1-X) * P.derivative).derivative = -(C ((n : K) * (n+1)) * P) := by
+  obtain ⟨P, pn, pd, orth, eig⟩ := exists_beta_eigen (K := K) 0 n
+  refine ⟨P, pn, pd, ?_, ?_⟩
+  · simpa [betaWeight] using orth
+  · have e := derivative_weight_mul 0 0 P.derivative
+    rw [eig] at e
+    simpa [betaWeight] using e
+
+
 end Formal
 
 section Ordered
@@ -207,6 +260,7 @@ theorem mass_beta_pos (a b : ℕ) : 0 < mass (betaWeight (K := K) a b) := by
       exact lt_of_not_ge fun bad =>
         (not_lt_of_ge (mul_nonpos_of_nonneg_of_nonpos (nat_plus_one_pos a).le bad)) h
 
+omit [LinearOrder K] [IsStrictOrderedRing K] in
 private theorem eq_constant_of_natDegree_le_zero {P : K[X]} (h : P.natDegree ≤ 0) :
     P = C (P.coeff 0) :=
   eq_C_of_natDegree_eq_zero (p := P) (by omega)

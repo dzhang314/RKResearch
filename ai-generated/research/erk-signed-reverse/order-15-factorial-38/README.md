@@ -33,4 +33,6 @@ python -B verify.py 15 --all --stages 38 \
   --witness order-15-factorial-38/witness-15-factorial-38.json
 ~~~
 
-This is an exact arithmetic certificate, not a Lean certificate.
+The [Lean certificate](../../../lean/audit/augmented-order/erk15/README.md)
+now verifies the same literal and both witnesses on Lean/Mathlib
+4.34.1 and 4.36.0, using the shared graded-span checker.

@@ -20,11 +20,13 @@ DIGESTS = {
     "order-13-factorial-29/witness-13-factorial-29.json": "228543cb3b650ed1159dfb2773c51369b4f8f90bc0b30bc4e985c4873de236d1",
     "order-14-factorial-32/tableau-14-factorial-32.json": "46cf0d0385b89312d9770738070f47d6fdddd96ed8a039d80fbe51a60fae9fa8",
     "order-14-factorial-32/witness-14-factorial-32.json": "1786588adc845690572fc63267bbd03d7921965aac0fe0e59ca6fb87d4a40fe6",
+    "order-15-factorial-38/tableau-15-factorial-38.json": "ae98a6595c71605d4c5c1d93f09f7fad5f83f152eae02dacf3badd311be2f10e",
+    "order-15-factorial-38/witness-15-factorial-38.json": "6d81e1b3c0de2e7ef87465d49ae7123cbf54f03daff02fbbd55b1cbfeca7fee4",
 }
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("repo", type=Path)
-parser.add_argument("order", type=int, choices=(11, 13, 14))
+parser.add_argument("order", type=int, choices=(11, 13, 14, 15))
 args = parser.parse_args()
 if not __debug__:
     parser.error("generation requires Python assertions")
@@ -41,6 +43,7 @@ else:
     s, name, next_name, block = {
         13: (29, "Thirteen", "fourteen", 8),
         14: (32, "Fourteen", "fifteen", 5),
+        15: (38, "Fifteen", "sixteen", 3),
     }[p]
     tag = f"{p}-factorial-{s}"
     stem = f"order-{tag}/"
@@ -68,7 +71,8 @@ A = [list(map(Fraction, r)) for r in tableau["A"]]
 weights = list(map(Fraction, tableau["b"]))
 assert len(A) == len(weights) == s and all(len(r) == i for i, r in enumerate(A))
 D = lcm(*(x.denominator for r in A for x in r), *(x.denominator for x in weights))
-assert str(D) == tableau["coefficient_common_denominator"] and factorial(p)**4 % D == 0
+power = 3 if p == 15 else 4
+assert str(D) == tableau["coefficient_common_denominator"] and factorial(p)**power % D == 0
 B = [[(j, int(D*x)) for j, x in enumerate(r) if x] for r in A]
 b = [int(D*x) for x in weights]
 
@@ -150,6 +154,24 @@ def cases(label):
     return "".join(f"  | {n} => {label}{n}\n" for n in grades) + f"  | _ => {label}1"
 
 
+def row_providers(label, items):
+    """Split even a single large grade, with no Array.append in kernel checks."""
+    header = f"""module
+
+{imports(prefix+"Data")}
+@[expose] public section
+
+namespace {ns}
+
+noncomputable section
+"""
+    end = f"end\nend {ns}\n"
+    parts = (f"\ndef {key} : PackedRow := {pack(v)}\n" for key, v in items)
+    budget = 88_000 - len((header + end).encode())
+    for part, body in enumerate(source_bands(parts, budget), 1):
+        yield f"{label}{part}", header + body + end
+
+
 def data_modules():
     if block:
         comment = "Each short block of entries is stored as signed digits in one natural number."
@@ -182,11 +204,15 @@ def D : ℤ := {D}
 def rawB : Array PackedRow := {array([r.get(i, 0) for i in range(s)] for r in dense)}
 
 def B (i j : Fin {s}) : ℤ := if j < i then read rawB[i.val]! j.val else 0
-
+"""
+    output = f"""
 def rawb : PackedRow := {pack(b)}
 
 def bD (i : Fin {s}) : ℤ := read rawb i.val
-
+"""
+    if p < 15:
+        data += output
+    data += f"""
 def makeCol (v : PackedRow) : ICol {s} :=
   (fun i => read v i.val, read v {s})
 
@@ -202,6 +228,8 @@ def packet{n} : IntegerPacket {s} :=
   ⟨{len(rows[n])}, {scale[n]}, fun i => pivot{n}[i.val]!, fun i => makeCol rows{n}[i.val]!⟩
 """ for n in range(2, p+1)]
     dispatch = f"\ndef packets : ℕ → IntegerPacket {s}\n{cases('packet')}\n"
+    if p >= 15:
+        dispatch = output + dispatch
     if p < 14:
         # Preserve the archived single-module layout byte for byte.
         yield "Data", data + "".join(bundles) + dispatch + end
@@ -218,17 +246,27 @@ def packet{n} : IntegerPacket {s} :=
         yield "Data", f"module\n\n{imports(*parents)}\n{header}{start}{dispatch}{end}"
 
     deps = ["AugmentedPacketPivots"]
-    for part, band in groups(branch_starts):
-        text = f"module\n\n{imports(prefix+'Data')}\n{header}{start}"
-        for n in band:
-            text += f"\ndef branches{n} : Array PackedRow := {array(images[n])}\n"
-        deps.append(f"{prefix}Branches{part}")
-        yield f"Branches{part}", text + end
+    refs = ""
+    if p < 15:
+        for part, band in groups(branch_starts):
+            text = f"module\n\n{imports(prefix+'Data')}\n{header}{start}"
+            for n in band:
+                text += f"\ndef branches{n} : Array PackedRow := {array(images[n])}\n"
+            deps.append(f"{prefix}Branches{part}")
+            yield f"Branches{part}", text + end
+    else:
+        items = [(f"branchRow{n}_{j}", v) for n in grades for j, v in enumerate(images[n])]
+        for label, source in row_providers("Branches", items):
+            deps.append(prefix + label)
+            yield label, source
+        for n in grades:
+            names = ", ".join(f"branchRow{n}_{j}" for j in range(len(images[n])))
+            refs += f"\ndef branches{n} : Array PackedRow := #[{names}]\n"
 
     text = f"""module
 
 {imports(*deps)}
-{header}{start}
+{header}{start}{refs}
 def rawBranches : ℕ → Array PackedRow
 {cases("branches")}
 
@@ -245,114 +283,254 @@ def transforms (n : ℕ) (j : Fin (packets n).rank) : ICol {s} :=
     yield "Transforms", text + end
 
 
-def batched(n):
-    return p >= 13 and n >= (6 if p == 14 else 8)
+# Bound the number of inner summands in one order-fifteen kernel reduction.
+# This is a work proxy, not a bound on Lean's memory or heartbeat consumption.
+TERM_BUDGET = 4096
 
 
-def branch_check(n):
-    def statement(label, bound, j):
-        return f"""{label} : ∀ (j : Fin {bound}) (i : Fin {k}),
-    entry i (branch B D {n} ((packets {n}).rows {j})) = entry i (transforms {n} {j}) := by
-"""
-    rank = f"(packets {n}).rank"
-    goal = statement(f"theorem branch{n}_ok", rank, "j")
-    if not batched(n):
-        return goal + "  decide +kernel\n"
+def branch_width(n):
+    if p >= 15:
+        return TERM_BUDGET // (s*k)
+    if p >= 13 and n >= (6 if p == 14 else 8):
+        return 4
+    return len(rows[n])
 
-    # Bound the kernel's work per theorem, then cover the original domain.
-    r = len(rows[n])
-    runs = [(off, min(4, r-off)) for off in range(0, r, 4)]
-    text = ""
+
+def kernel_check(n, width, theorem, key, statement):
+    """Check consecutive subranges of the first binder and prove their coverage."""
+    parts, cover = kernel_parts(n, width, theorem, key, statement, "private theorem")
+    return "".join(text for _, text in parts) + cover
+
+
+def kernel_parts(n, width, theorem, key, statement, batch_scope):
+    """Return weighted kernel checks and the noncomputational coverage proof."""
+    r, rank = len(rows[n]), f"(packets {n}).rank"
+    assert width > 0
+    goal = statement(theorem, rank, "j")
+    if r <= width:
+        return [(r, goal + "  decide +kernel\n")], ""
+
+    runs = [(off, min(width, r-off)) for off in range(0, r, width)]
+    parts = []
     for off, count in runs:
         arg = f"(batchIndex (r := {rank}) {off} (by decide) j)"
-        text += statement(f"private theorem branch{n}_batch{off}", count, arg)
-        text += "  decide +kernel\n\n"
+        text = statement(f"{batch_scope} {key}_batch{off}", count, arg)
+        parts.append((count, text + "  decide +kernel\n\n"))
     split = " ∨ ".join(f"({off} ≤ j.val ∧ j.val < {off+count})" for off, count in runs)
     arms = " | ".join(["⟨hlo,hhi⟩"] * len(runs))
-    text += goal + f"""  intro j i
+    cover = goal + f"""  intro j i
   have jlt : j.val < {r} := j.isLt
   rcases (show {split} from by omega) with {arms}
 """
     for off, count in runs:
-        text += f"""  · let l : Fin {count} := ⟨j.val-{off}, by omega⟩
+        cover += f"""  · let l : Fin {count} := ⟨j.val-{off}, by omega⟩
     have eq : batchIndex (r := {rank}) {off} (by decide) l = j := by
       apply Fin.ext
       change {off}+(j.val-{off})=j.val
       omega
-    exact eq ▸ branch{n}_batch{off} l i
+    exact eq ▸ {key}_batch{off} l i
 """
-    return text
+    return parts, cover
+
+
+def branch_statement(n):
+    def statement(label, bound, j):
+        return f"""{label} : ∀ (j : Fin {bound}) (i : Fin {k}),
+    entry i (branch B D {n} ((packets {n}).rows {j})) = entry i (transforms {n} {j}) := by
+"""
+    return statement
+
+
+def branch_check(n):
+    return kernel_check(n, branch_width(n), f"theorem branch{n}_ok", f"branch{n}", branch_statement(n))
+
+
+def closure_check(a, m):
+    n = a + m
+    binders = f"(i : Fin (packets {a}).rank) (j : Fin (packets {m}).rank)"
+    product = f"((packets {a}).rows i * transforms {m} j)"
+    key = f"projected{a}_{m}"
+
+    def projected(label, args, v):
+        return f"""{label} : ∀ {args} l,
+    (packets {n}).scale * entry (nonpivot{n} l) {v} =
+      ∑ k : Fin (packets {n}).rank, entry ((packets {n}).pivot k) {v} *
+        entry (nonpivot{n} l) ((packets {n}).rows k) := by
+"""
+
+    terms = len(rows[n]) * (k - len(rows[n]))
+    order = "i j"
+    if p < 15 or terms * len(rows[a]) * len(rows[m]) <= TERM_BUDGET:
+        proof = projected("private theorem " + key, binders, product) + "  decide +kernel\n"
+    else:
+        # Split the longer axis, without interchanging the factors of a graft.
+        major, minor = sorted((a, m), key=lambda t: -len(rows[t]))
+        width = TERM_BUDGET // (terms * len(rows[minor]))
+        if major != a:
+            order = "j i"
+
+        def statement(label, bound, j):
+            left, right = (j, "i") if major == a else ("i", j)
+            args = f"(j : Fin {bound}) (i : Fin (packets {minor}).rank)"
+            return projected(label, args, f"((packets {a}).rows {left} * transforms {m} {right})")
+
+        proof = kernel_check(major, width, "private theorem " + key, key, statement)
+    return f"""
+
+{proof}
+theorem closure{a}_{m}_ok : ∀ {binders}, (packets {n}).rep {product} :=
+  fun i j => IntegerPacket.rep_of_nonpivots _ nonpivot{n} diag{n} cover{n} _ ({key} {order})
+"""
 
 
 options = "set_option maxRecDepth 8192\nset_option maxHeartbeats 2000000\n"
+index = """
+private def batchIndex {k r : ℕ} (off : ℕ) (h : off + k ≤ r) (j : Fin k) : Fin r :=
+  ⟨off+j.val, (Nat.add_lt_add_left j.isLt off).trans_le h⟩
+
+"""
 
 
-def checks(band):
-    text = f"""module
+def check_module(text, *deps):
+    return f"""module
 
-{imports(prefix+"Transforms")}
+{imports(*(prefix+d for d in deps))}
 public section
 
 open scoped BigOperators
 
 namespace {ns}
 
-{options}"""
-    if any(map(batched, band)):
-        text += """
-private def batchIndex {k r : ℕ} (off : ℕ) (h : off + k ≤ r) (j : Fin k) : Fin r :=
-  ⟨off+j.val, (Nat.add_lt_add_left j.isLt off).trans_le h⟩
-
+{options}{text}
+end {ns}
 """
-    for n in band:
-        text += f"""
-{branch_check(n)}
+
+
+def invariants(n, visibility):
+    text = f"""
 theorem silent{n}_ok : ∀ i : Fin (packets {n}).rank,
     balance bD D {n} ((packets {n}).rows i) = 0 := by
   decide +kernel
 """
-        if n == 1:
-            continue
+    if n > 1:
         text += f"""
-private theorem diag{n} : ∀ i j, entry ((packets {n}).pivot i) ((packets {n}).rows j) =
+{visibility}theorem diag{n} : ∀ i j, entry ((packets {n}).pivot i) ((packets {n}).rows j) =
     if j=i then (packets {n}).scale else 0 := by
   decide +kernel
 
-private theorem cover{n} : ∀ j, (∃ i, (packets {n}).pivot i=j) ∨
+{visibility}theorem cover{n} : ∀ j, (∃ i, (packets {n}).pivot i=j) ∨
     (∃ i, nonpivot{n} i=j) := by
   decide +kernel
 """
-        for a in range(1, n):
-            m = n-a
-            binders = f"(i : Fin (packets {a}).rank) (j : Fin (packets {m}).rank)"
-            product = f"((packets {a}).rows i * transforms {m} j)"
-            text += f"""
+    return text
 
-private theorem projected{a}_{m} : ∀ {binders} l,
-    (packets {n}).scale * entry (nonpivot{n} l) {product} =
-      ∑ k : Fin (packets {n}).rank, entry ((packets {n}).pivot k) {product} *
-        entry (nonpivot{n} l) ((packets {n}).rows k) := by
-  decide +kernel
 
-theorem closure{a}_{m}_ok : ∀ {binders}, (packets {n}).rep {product} :=
-  fun i j => IntegerPacket.rep_of_nonpivots _ nonpivot{n} diag{n} cover{n} _ (projected{a}_{m} i j)
-"""
-    return text + f"\nend {ns}\n"
+def checks(band):
+    text = index if any(branch_width(n) < len(rows[n]) for n in band) else ""
+    for n in band:
+        text += f"\n{branch_check(n)}" + invariants(n, "private ")
+        text += "".join(closure_check(a, n-a) for a in range(1, n))
+    return check_module(text, "Transforms")
+
+
+def work_bands(parts, limit):
+    """Pack consecutive complete declarations by arithmetic work, not text size."""
+    current, total = [], 0
+    for work, text in parts:
+        if work > limit:
+            raise ValueError(f"individual check work {work} exceeds budget {limit}")
+        if total + work > limit:
+            yield "".join(current)
+            current, total = [], 0
+        current.append(text)
+        total += work
+    if current:
+        yield "".join(current)
+
+
+def split_checks():
+    yield "CheckIndex", check_module(
+        index.replace("private def batchIndex", "@[expose] def batchIndex"), "Transforms")
+
+    # Closure jobs need only the pivot and coverage lemmas, not branch checks.
+    meta, deps = [], []
+    for n in grades:
+        r = len(rows[n])
+        # One balance dot product, rank-squared pivots and one index cover.
+        meta.append((r*(s+r)+k*k, invariants(n, "")))
+    for i, band in enumerate(work_bands(meta, 16_000), 1):
+        label = f"CheckMeta{i}"
+        deps.append(label)
+        yield label, check_module(band, "Transforms")
+    meta_deps = tuple(deps)
+
+    # Each branch batch is checked once; the disjunction proof reuses them.
+    pieces, covers = [], {}
+    for n in grades:
+        chunks, cover = kernel_parts(
+            n, branch_width(n), f"theorem branch{n}_ok", f"branch{n}", branch_statement(n), "theorem")
+        pieces.extend((count*s*k, "\n" + stmt) for count, stmt in chunks)
+        if cover:
+            covers[n] = cover
+    branch_deps = []
+    by_grade = {n: [] for n in grades}
+    for i, band in enumerate(work_bands(pieces, 18_000), 1):
+        label = f"CheckBranch{i}"
+        if any(f"theorem branch{n}_ok" in band for n in grades if n not in covers):
+            branch_deps.append(label)
+        for n in covers:
+            if f"theorem branch{n}_batch" in band:
+                by_grade[n].append(label)
+        yield label, check_module(band, "CheckIndex")
+    # Each grade proof is small on its own. Joining these proof terms into
+    # one module would exceed the private artifact budget on both pins.
+    for n, cover in covers.items():
+        label = f"CoverBranch{n}"
+        branch_deps.append(label)
+        yield label, check_module("\n" + cover, *by_grade[n])
+    yield "CheckBranches", check_module("", *branch_deps)
+
+    # Check the complement of the pivots. Keep a pair and its small batches
+    # together; use consecutive bands within each grade to ease local replay.
+    closure_deps = {a: [] for a in range(1, p)}
+    for n in range(2, p+1):
+        r = len(rows[n])
+        parts = [(len(rows[a])*len(rows[n-a])*r*(k-r), closure_check(a, n-a))
+                 for a in range(1, n)]
+        for i, band in enumerate(work_bands(parts, 26_000), 1):
+            label = f"CheckClosure{n}_{i}"
+            for a in range(1, n):
+                if f"theorem closure{a}_{n-a}_ok" in band:
+                    closure_deps[a].append(label)
+            yield label, check_module(band, "CheckIndex", *meta_deps)
+    for a, part in closure_deps.items():
+        yield f"CoverClosure{a}", check_module(closure_cover(a), *part)
 
 
 # The order-eleven archive exposes separate order and next-order endpoints.
 exclusion = "noOrderTwelve" if p == 11 else "noOrderNext"
 
 
-def wrapper():
-    def split(var, bound):
-        disj = " ∨ ".join(f"{var} = {i}" for i in range(1, bound+1))
-        return f"rcases (show {disj} from by omega) with " + " | ".join(["rfl"]*bound)
+def split(var, bound):
+    disj = " ∨ ".join(f"{var} = {i}" for i in range(1, bound+1))
+    return f"rcases (show {disj} from by omega) with " + " | ".join(["rfl"]*bound)
 
+
+def closure_cover(a):
+    text = f"""
+theorem closedAt{a} (n : ℕ) (hn : 0 < n) (hp : {a}+n ≤ {p}) :
+    ∀ i j, (packets ({a}+n)).rep ((packets {a}).rows i * transforms n j) := by
+  {split("n", p-a)}
+"""
+    bullet = "· " if p-a > 1 else ""
+    return text + "".join(f"  {bullet}exact closure{a}_{n}_ok\n" for n in range(1, p-a+1))
+
+
+def wrapper(checks):
     def apply_all(label):
         return "".join(f"  · exact {label}{n}_ok\n" for n in grades)
 
-    deps = imports(*(f"{prefix}Checks{i}" for i, _ in groups(check_starts)))
+    deps = imports(*(prefix+label for label in checks))
     desc, nontrivial, goal, proof = "order at least", "", "", ""
     if p != 11:
         deps += "\n" + imports(prefix+"Witness")
@@ -372,10 +550,10 @@ open RKResearch
 
 theorem D_unit {{R : Type*}} [CommRing R] (h : IsUnit ((Nat.factorial {p} : ℕ) : R)) :
     IsUnit ((Int.castRingHom R) D) := by
-  have e : (((Nat.factorial {p} : ℕ) : ℤ) ^ 4) = D * {factorial(p)**4//D} := by decide
+  have e : (((Nat.factorial {p} : ℕ) : ℤ) ^ {power}) = D * {factorial(p)**power//D} := by decide
   have v := congrArg (Int.castRingHom R) e
   rw [map_pow, map_natCast, map_mul] at v
-  exact isUnit_of_mul_isUnit_left (v ▸ h.pow 4)
+  exact isUnit_of_mul_isUnit_left (v ▸ h.pow {power})
 
 private theorem packet_leaf : 1 ∈ (packets 1).span :=
   Submodule.subset_span ⟨(0 : Fin 1), rfl⟩
@@ -396,9 +574,12 @@ private theorem packet_closed (a n : ℕ) (ha : 0 < a) (hn : 0 < n) (hp : a+n �
   {split("a", p-1)}
 """
     for a in range(1, p):
-        text += f'  · {split("n", p-a)}\n'
-        bullet = "" if a == p-1 else "· "
-        text += "".join(f"    {bullet}exact closure{a}_{n}_ok\n" for n in range(1, p-a+1))
+        if p < 15:
+            text += f'  · {split("n", p-a)}\n'
+            bullet = "" if a == p-1 else "· "
+            text += "".join(f"    {bullet}exact closure{a}_{n}_ok\n" for n in range(1, p-a+1))
+        else:
+            text += f"  · exact closedAt{a} n hn hp\n"
 
     # Preserve the stricter 13! wording of the historical ERK11 comment only.
     return text + f"""
@@ -429,7 +610,7 @@ end {ns}
 """
 
 
-def witness():
+def witness_modules():
     # Memoize shared subtrees and the left prefixes used for grafts.
     bank = []
 
@@ -472,9 +653,15 @@ def witness():
         combination = f"({x} * {terms[0]} +\n           ({y}) * {terms[1]})"
         rules = f"map_mul, map_add, map_pow, {evals}, mul_zero,\n    add_zero"
 
+    deps = [prefix+"Data"]
+    if p >= 15:
+        items = ((f"witnessRow{i}", v) for i, (_, v, _, _) in enumerate(bank[1:], 1))
+        for label, source in row_providers("WitnessRows", items):
+            deps.append(prefix + label)
+            yield label, source
     text = f"""module
 
-{imports(prefix+"Data")}
+{imports(*deps)}
 @[expose] public section
 
 open RKResearch FiniteRootedTree
@@ -495,7 +682,7 @@ private theorem col0 : column B D t0 = v0 := column_leaf B D
         simp = ", ".join(sorted({f"col{h}", f"col{j}"}))
         text += f"""
 private def t{i} := t{h} ◂ t{j}
-private def v{i} : ICol {s} := makeCol {pack(v)}
+private def v{i} : ICol {s} := makeCol {pack(v) if p < 15 else f"witnessRow{i}"}
 
 private theorem arithmetic{i} : ∀ k : Fin {k},
     entry k (graft B D {m} v{h} v{j}) = entry k v{i} := by
@@ -510,7 +697,7 @@ private theorem col{i} : column B D t{i} = v{i} := by
       simp only [{simp}]
       exact entries_injective (funext arithmetic{i})
 """
-    return text + f"""
+    yield "Witness", text + f"""
 private theorem bezout :
     {q} * {combination} = D ^ {p+1} := by
   rw [{cols}]
@@ -540,10 +727,14 @@ end {ns}
 
 def modules():
     yield from data_modules()
-    for part, band in groups(check_starts):
-        yield f"Checks{part}", checks(band)
-    yield "Witness", witness()
-    yield "", wrapper()
+    if p < 15:
+        generated_checks = [(f"Checks{part}", checks(band)) for part, band in groups(check_starts)]
+    else:
+        generated_checks = list(split_checks())
+    yield from generated_checks
+    yield from witness_modules()
+    yield "", wrapper(label for label, _ in generated_checks
+                      if p < 15 or label == "CheckBranches" or label.startswith("CoverClosure"))
 
 
 # Check the complete file list, not just the subset named in a manifest.

@@ -154,8 +154,9 @@ exact order criterion after a coefficient map. A small Lean fixture
 uses the same integer tableau data to prove order at least three
 modulo 25 and to disprove it modulo 125. The same integer-packet
 proof now certifies the archived [ERK11](lean/audit/augmented-order/erk11/README.md),
-[ERK13](lean/audit/augmented-order/erk13/README.md) and
-[ERK14](lean/audit/augmented-order/erk14/README.md) literals,
+[ERK13](lean/audit/augmented-order/erk13/README.md),
+[ERK14](lean/audit/augmented-order/erk14/README.md) and
+[ERK15](lean/audit/augmented-order/erk15/README.md) literals,
 including exactness after coefficient change, on both Lean pins.
 Their generator reproduces checked modules without storing them
 or duplicating the source tableau. Other high-order Python tableaux

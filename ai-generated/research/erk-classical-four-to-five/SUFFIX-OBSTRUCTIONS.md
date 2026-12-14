@@ -1,6 +1,6 @@
 # Parallel tails cannot promote a minimal fifth- or sixth-order ERK prefix
 
-Fix the stage matrix of a six-stage order-five or seven-stage order-six explicit method. **No purely parallel terminal extension can raise the order by one**, even if every output weight is changed and the new stages have arbitrary clocks. Two classes of six-stage prefixes have a stronger obstruction: even a sequential suffix needs at least three new stages to attain order six. These are fixed-prefix results, not unconditional stage lower bounds.
+Fix the stage matrix of a six-stage order-five or seven-stage order-six explicit method. **No purely parallel terminal extension can raise the order by one**, even if every output weight is changed and the new stages have arbitrary clocks. Some six-stage prefixes require at least three new stages even when sequential coupling is allowed. These are fixed-prefix results, not unconditional stage lower bounds.
 
 ## The span test at a closed prefix
 
@@ -348,9 +348,46 @@ nine**: eight exactly when a compatible two-lift pair passes the Gram
 test, and nine otherwise. The parallel obstruction rules out seven,
 and the endpoint construction always supplies nine.
 
-The endpoint construction above attains nine stages over the reals,
-so this head's **real fixed-prefix minimum is exactly nine**. It
-attains ten stages over the rationals, where the fixed-prefix
-minimum is still nine or ten. The [same exact replay](verify-two-row-gram.js)
-checks both smaller tableaux and keeps the earlier twelve-stage
-rational continuation as a separate control.
+The endpoint construction attains nine real stages for this head and
+ten rational stages. The next construction attains nine rational
+stages without requiring all new output stages to have exact profiles.
+
+### The same head reaches order six in nine rational stages
+
+The nine-stage minimum for the repeated-clock head also holds over \(\mathbb Q\). Instead of replacing the entire head output by weights on exact stage profiles, retain the old stages at \(x=1/4\) and \(y=7/10\) in the quadrature. At each of these stages \((A\mathbf c)_i=c_i^2/2\), but the order-four defects are nonzero. Two new rows balance those defects before a final endpoint row enforces the adjoint identity.
+
+Use the quadrature on the six distinct rational clocks \(0,x,y,1/3,2/3,1\), which integrates degree five by interpolation. The head supplies \(0,x,y\); the new rows supply \(1/3,2/3,1\). In this section \(A,\mathbf b\) denote the extended tableau. In physical stage order the quadrature weights are
+\[
+ \mathbf b^{\mathsf T}\coloneqq
+ (23/280,0,0,512/2025,5000/6237,0,81/440,-81/200,91/1080).
+ \tag{R1}
+\]
+In particular the old endpoint is not used in the output. As above, let \(\mathbf g=A\mathbf c-\mathbf c^{\odot2}/2\), \(\mathbf h=A\mathbf c^{\odot2}-\mathbf c^{\odot3}/3\), and \(\mathbf k=A\mathbf g\), and put
+\[
+                   \mathbf f\coloneqq A\mathbf c^{\odot3}-\mathbf c^{\odot4}/4.
+                   \tag{R2}
+\]
+The head satisfies \(C\mathbf g=\mathbf g/3\) and \(\mathbf h=(2/9)\mathbf g-(2/3)\mathbf k\).
+
+**Choose the two new rows before the endpoint.** They use only head stages. At each of their clocks set \(g_i=0\) and \(h_i=-2k_i/3\). Choose their values of \(k_i\) so that
+\[
+ \mathbf b^{\mathsf T}(I-C)\mathbf k=\mathbf b^{\mathsf T}C(I-C)\mathbf k=0.
+ \tag{R3}
+\]
+The last stage does not enter (R3), since its clock is \(1\). The coefficient matrix on the two unknown \(k_i\) is invertible: the clocks are distinct and their weights \(b_i(1-c_i)\) are nonzero. It gives \(k_7=1/54,\ k_8=1/27\). The remaining two values we can prescribe in each row are \(f_i\) and \((A\mathbf k)_i\). Set both to zero at stage 8; set them to \(59/1620\) and \(1/60\) at stage 7. These are the values that give
+\[
+ \mathbf b^{\mathsf T}(I-C)\mathbf f=\mathbf b^{\mathsf T}(I-C)A\mathbf k=0.
+ \tag{R4}
+\]
+These choices determine genuine incoming rows because the six head columns \((\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3},\mathbf g,\mathbf k)\) form a basis. For example, at clock \(z\) the row must take these columns to \((z,z^2/2,z^3/3-2k_i/3,z^4/4+f_i,k_i,(A\mathbf k)_i)\).
+
+**Choose the endpoint and verify the order.** Set the last row by the endpoint adjoint formula above. Its clock is \(1\), it is strictly lower triangular, and \(\mathbf b^{\mathsf T}\!A=\mathbf b^{\mathsf T}(I-C)\). Thus \(\mathbf b^{\mathsf T}\mathbf g=\mathbf b^{\mathsf T}\mathbf h=0\) by quadrature. Before the endpoint, \(g_i=0\) at every stage with \(b_i\ne0\), so \(g_9=0\) as well. It follows that \(\mathbf b^{\mathsf T}\mathbf k=0\) by the adjoint identity. The earlier relation \(\mathbf h=(2/9)\mathbf g-(2/3)\mathbf k\) therefore extends to the endpoint, and \(C\mathbf g=\mathbf g/3\) holds on all nine stages.
+
+The adjoint identity gives \(\mathbf b^{\mathsf T}\mathbf f=0\). From (R3) and (R4) we now get
+\[
+ \mathbf b^{\mathsf T} C^j\mathbf k=0\ (j=0,1,2),\qquad
+ \mathbf b^{\mathsf T}C^j\mathbf f=\mathbf b^{\mathsf T}C^jA\mathbf k=0\ (j=0,1).
+\]
+These identities give the exact elementary weights for trees of size five and for their rooted sums with \([\bullet]\). In detail, the deviations from the polynomial terms through size four are combinations of \(\mathbf g,\mathbf k\). The size-five unary trees therefore have deviations in the span of \(\mathbf f,\mathbf k,A\mathbf k\). The other size-five trees either have a leaf child at the root or combine two size-two children. The latter have the exact stage value on the output support, where \(\mathbf g=0\). For size six, the adjoint identity handles unary trees and the clock marks handle trees with a leaf child at the root. The only other shapes have one size-two child and one size-three child. Their deviations on the output support are multiples of \(C^2\mathbf k\), whose weighted sum is zero.
+
+The [same exact replay](verify-two-row-gram.js) constructs the three rows by these linear equations and checks all 37 rooted conditions, with cleared order-seven bush residual \(1/300\). The two-row obstruction already proved above makes **nine** the minimum for this fixed head over both \(\mathbb Q\) and \(\mathbb R\). There is still only one new row with taps into other new stages. The rational four-node quadrature obstruction is unchanged: this construction uses six quadrature nodes by retaining two earlier stages whose order-four defects cancel in the output.

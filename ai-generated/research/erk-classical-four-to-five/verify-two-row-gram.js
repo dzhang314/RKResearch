@@ -329,4 +329,36 @@ text("No two physical rows: E3/model joint rank 6, incompatible honest Beta targ
  }
  endpointReplay([z,new Q(5,10,-1),new Q(5,10,1),o],[q(1,12),q(5,12),q(5,12),q(1,12)],q(1,300));
  endpointReplay([z,q(1,5),h,q(4,5),o],[q(1,16),q(125,432),q(8,27),q(125,432),q(1,16)],q(1,1000));
+
+ // Keep two regular head stages in the quadrature; their order-four
+ // defects are cancelled by the pair of new donor rows.
+ {
+ const s=q(1,3), t=q(2,3), nodes=[z,x,y,s,t,o], ix=[0,3,4,6,7,8];
+ const B=Array(9).fill(z);ix.forEach((i,j)=>B[i]=lweight(nodes,j));
+ insist([B[6],B[7],B[8]].every(w=>!w.zero()),"three active new rows");
+ const W=[B[6].mul(o.sub(s)),B[7].mul(o.sub(t))];
+ const old=B.slice(0,6).map((w,i)=>w.mul(o.sub(c[i])));
+ const [k1,k2]=solve([W,[W[0].mul(s),W[1].mul(t)]],
+      [z.sub(dot(old,k)),z.sub(dot(old,c.map((v,i)=>v.mul(k[i]))))])[0];
+ const F=minus(matv(A,powers(c,3)),scaled(q(1,4),powers(c,4))), U=matv(A,k);
+ const f1=z.sub(dot(old,F)).div(W[0]), u1=z.sub(dot(old,U)).div(W[0]);
+ const donor=(X,kX,Fx,Ux)=>solve(E,[X,X.pow(2).mul(h),X.pow(3).div(q(3)).sub(q(2,3).mul(kX)),
+   X.pow(4).div(q(4)).add(Fx),kX,Ux])[0].concat(z,z,z);
+ const M=A.map(r=>r.concat(z,z,z)).concat([donor(s,k1,f1,u1),donor(t,k2,z,z)]);
+ const cc=c.concat(s,t,o);
+ let last=B.map((v,i)=>v.mul(o.sub(cc[i])));
+ for(let i=0;i<M.length;i++)last=minus(last,scaled(B[i],M[i]));
+ M.push(scaled(o.div(B[8]),last));
+ insist(M.every((r,i)=>sum(r).eq(cc[i])&&r.slice(i).every(v=>v.zero())),"three new rows strict and clocks");
+ insist(rowm(B,M).every((v,i)=>v.eq(B[i].mul(o.sub(cc[i])))),"new exact adjoint");
+ const gg=minus(matv(M,cc),scaled(h,powers(cc,2))), KK=matv(M,gg);
+ insist(gg.every((v,i)=>B[i].zero()||v.zero()),"stage order two on the output support");
+ insist([0,1,2].every(d=>dot(B,KK.map((v,i)=>v.mul(cc[i].pow(d)))).zero()),"balanced cubic defect");
+ const hh=minus(matv(M,powers(cc,2)),scaled(q(1,3),powers(cc,3)));
+ insist(hh.every((v,i)=>v.eq(q(2,9).mul(gg[i]).sub(q(2,3).mul(KK[i])))),"extended cubic relation");
+ const V9=checked(M,B,6,0), unpaid=dot(B,V9(t7)).mul(q(7)).sub(o);
+ insist(unpaid.eq(q(1,300)),"rational nine-stage exact order six");
+ text({stages:9,clocks:cc.map(String),weights:B.map(String),K:[k1,k2].map(String),F:f1.toString(),U:u1.toString(),
+  append:M.slice(6).map(row=>row.map(String)),clearedBush7:unpaid.toString()});
+ }
 }

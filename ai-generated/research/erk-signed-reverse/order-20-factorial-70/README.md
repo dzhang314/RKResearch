@@ -41,6 +41,32 @@ The now-silent \(F_d\) and scalar quadrature through degree 19 suffice by the [s
 
 Two actual size-21 order defects have an integer linear combination equal to one. This excludes order 21 after every nonzero allowed base change. The replay evaluates each witness on the folded literal and verifies both the unit combination and the factorial divisibilities. The earlier [71-stage construction](../order-20-factorial-71/README.md) remains available. This is exact arithmetic, not a Lean certificate.
 
+## The block argument also covers the 24-stage order-12 method
+
+The mechanism does not require an interpolation decoder. For a block
+tableau with prefix matrix \(A_F\), suffix matrix \(T\), and forward-to-suffix
+block \(B\), use the full suffix clocks \(B\mathbf1+T\mathbf1\).
+Let \(G_j\) be a prefix defect filtration, silent under the prefix weights.
+To obtain a filtration \(G_j\oplus S_j\) on the whole tableau, it suffices
+that \(T S_j\), \(C_S S_j\) and \(B G_j\) lie in \(S_{j+1}\), that the
+suffix primitive defect of grade \(j+1\) lies there, and that the suffix
+weights annihilate \(S_j\). If \(S_0,\ldots,S_r=0\), every product through
+grade \(2r+1\) has one zero suffix factor. Thus only the prefix product
+inclusion remains to check for order at most \(2r+2\). These inclusions
+do not need division or strict triangularity.
+
+For the [24-stage order-12 construction](../../erk12-twenty-four-forward-alias/README.md),
+the rank-one change to \(B\) advances the first nonzero suffix defect
+from grade seven to grade six. The same argument applies with \(r=5\).
+The [exact replay](../../erk12-twenty-four-forward-alias/verify-block-filtration.py)
+checks the two block filtrations and the fold from 42 virtual rows to
+24 physical stages. The first suffix defect is \(-\mathbf k/12288\);
+its squared output is 15 modulo 17. The product argument cannot simply
+be reused at grade twelve, even though the relevant linear sources
+are silent. The original order-thirteen failures and
+[separate Lean certificate](../../erk12-twenty-four-forward-alias/LEAN.md)
+are unchanged.
+
 ## Reproduction
 
 The [short exact filtration replay](verify-block-filtration.py)

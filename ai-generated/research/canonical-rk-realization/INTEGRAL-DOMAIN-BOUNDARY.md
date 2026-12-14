@@ -110,7 +110,8 @@ invertible, and the bushes show that this particular construction
 requires them. At \(x_j=j\), the factors \(s(t)\) are the rooted
 automorphism counts, recovering the exact \((p-1)!\) unit condition.
 Over a field, distinct nodes suffice even in small characteristic.
-For the integer nodes there is a shorter proof: each matrix entry
+For the integer nodes and a zero diagonal there is a shorter proof:
+each matrix entry
 counts root-preserving parent-to-child maps. Grouping maps by their
 image factors the matrix into a unit lower triangular subtree-count
 matrix and an upper triangular surjection-count matrix. The latter
@@ -174,3 +175,153 @@ terms until all lists belong to \(D\). All exponents here are at
 most \(p-1\). Thus in lexicographic order the change from the
 \(X\)-monomials is triangular with the stated leading coefficients.
 These supply precisely the remaining child factors in the formula.
+
+## Which prefixes are attainable when not all are?
+
+Use \(T,m_u(t),s(t)\) and the nodes above. The following one-variable
+condition turns the determinant factors into **independent constraints**
+on the prescribed list \(f\):
+\[
+ N_k(z)\coloneqq\prod_{j<k}(z-x_j),\qquad
+ \Delta_k\coloneqq N_k(x_k),\qquad
+ N_k(z)\in\Delta_kR \quad(z\in R,\ 0\le k<p).                 \tag{1}
+\]
+Neither nonzero nor invertible factors are required. Over a discrete
+valuation ring this is the defining minimum-valuation property of a
+[Bhargava \(P\)-ordering](https://collaborate.princeton.edu/en/publications/p-orderings-and-polynomial-functions-on-arbitrary-subsets-of-dede/).
+In the formal tree module, use rooted sum as multiplication, with unit \(\bullet\);
+write \([\,]\) for linear unary extension. Define
+\[
+ P_t\coloneqq\prod_u\prod_{j<m_u(t)}
+             \bigl([P_u]-s(u)x_j\bullet\bigr).
+\]
+These form a basis: each is \(t\) plus strictly smaller terms. Extend
+\(f\) and the stage evaluations linearly to this basis.
+
+**Theorem.** Under (1), a prefix is attainable precisely when
+\[
+                        f(P_t)\in s(t)R\qquad(t\in T).       \tag{2}
+\]
+Necessity holds even for fully implicit matrices. One explicit matrix
+with one stage per \(t\) in \(S\coloneqq\{t:s(t)\ne0\}\) suffices for
+all compatible lists. This fixed-matrix width is optimal over local
+rings and integral domains.
+
+Indeed, inductively write the stage column of \(P_u\) as \(s(u)V_u\).
+At each stage \(i\) the factors contributed by \(u\) to \(P_t\) are
+\(s(u)^{m_u(t)}N_{m_u(t)}((AV_u)_i)\). By (1) their product over
+\(u\) belongs to \(s(t)R\). In particular a zero factor \(s(t)\)
+forces the entire \(P_t\) column to vanish on every tableau.
+
+For sufficiency, choose \(h_{kn}\) satisfying
+\(\Delta_k h_{kn}=N_k(x_n)\), taking \(0\) for \(n<k\) and \(1\)
+for \(n=k\), even if \(\Delta_k=0\). Build directly on \(S\):
+\[
+ B_{v,t}\coloneqq\prod_{u\in S}h_{m_u(t),m_u(v)},\qquad
+ X_{v,u}\coloneqq x_{m_u(v)},\qquad A\coloneqq XB^{-1}.
+\]
+Every child of a retained tree is retained, since its factor divides
+the parent's. Thus \(B_{v,t}\) vanishes unless the branches of \(t\)
+form a submultiset of those of \(v\). So \(B\) is unit lower triangular
+by size and \(A\) strictly lower triangular. Induction gives
+\[
+ \boldsymbol{\Phi}_{P_t}(A)=s(t)B_{\cdot,t}\qquad(t\in S):
+\]
+for each child use \(AB_{\cdot,u}=X_{\cdot,u}\), then multiply the
+defining identities for \(h\). No assertion about deleting physical
+stages of a different matrix is needed. Solve \(\mathbf b^\top B=(d_t)\)
+with \(s(t)d_t=f(P_t)\) on \(S\); omitted coordinates are already zero.
+
+The output module in this basis is \(\bigoplus_{t\in S}s(t)R\).
+Over a local ring each nonzero principal ideal contributes one
+dimension modulo the maximal ideal times that module, by Nakayama's
+lemma. Over a domain each summand is free of rank one. Either way a
+surjection onto the module requires at least \(|S|\) stages.
+
+**Specializations.** This gives a common proof of the
+[integer congruences and finite-field tests](../rk-tree-prefix-integral-finite-field/README.md).
+
+* For \(\mathbb Z\) or \(\mathbb Z/m\), take \(x_j=j\):
+  \(N_k(z)=k!\binom zk\) on integer lifts, so \(s(t)=\sigma(t)\).
+  For a finite product of local rings, take the maximum of the local
+  widths: project for necessity, pad the local matrices and assemble
+  componentwise for sufficiency.
+* Over \(\mathbb F_q\), enumerate the field starting at zero and
+  repeat. Then \(\Delta_k\) is a unit for \(k<q\), and \(N_k\)
+  vanishes as a function for \(k\ge q\). Retained trees have every
+  child multiplicity below \(q\). They are exactly the normal forms
+  obtained bottom-up by replacing each positive multiplicity \(m\)
+  of identical normalized children by \(1+((m-1)\bmod(q-1))\).
+  All stages respect this reduction by \(z^q=z\); conversely (2)
+  leaves arbitrary values on normal forms, since there are \(|S|\)
+  independent parameters and \(|S|\) forms.
+* For a discrete valuation ring with uniformizer \(\pi\) and residue
+  field of size \(q\), represent the base-\(q\) digits of \(j\)
+  by residue representatives (zero by zero), using powers of \(\pi\)
+  in place of powers of \(q\) to form \(x_j\). Among \(x_0,\ldots,x_{k-1}\),
+  every residue modulo \(\pi^r\) occurs at least \(\lfloor k/q^r\rfloor\)
+  times, with equality for the residue of \(x_k\). Summing over \(r\ge1\)
+  proves (1) and \(v(\Delta_k)=\sum_{r\ge1}\lfloor k/q^r\rfloor\).
+  The same formula, capped at \(a\), works modulo \(\pi^a\) and in
+  every finite local ring with principal maximal ideal \((\pi)\)
+  of nilpotency index \(a\). Indeed successive division by \(\pi\)
+  gives a unique expansion through \(a\) digits: a first differing
+  digit at position \(i<a\) gives a unit times \(\pi^i\). Count the
+  first \(a\) residue levels, since any exact repeat already forces
+  the product to vanish.
+
+**Clocks and diagonal.** For [independent clocks](../rk-colored-tree-profile-library-correction/README.md),
+include the time leaf as one extra child kind in the products for
+\(s,P,B\). Give it factor one, use the tree with one time leaf in
+place of its unary extension, and set the clock at \(v\) to the node
+indexed by its time-leaf multiplicity. There is no extra state column
+in \(X\). The proof is unchanged. In either convention the same
+criterion and widths hold with any prescribed common diagonal:
+adding \(\gamma I\) induces the invertible edge contraction transform
+on prefixes. This transform preserves the attainable module since its
+inverse subtracts \(\gamma I\) on any realizing tableau. The independent
+clock shift works likewise by deleting time leaves.
+
+### First missing order over any local ring
+
+Suppose \(R\) has maximal ideal \(\mathfrak m\) and residue field
+\(\mathbb F_q\). At \(p=q+1\) no assumption (1) is needed. The **only**
+condition is
+\[
+             f(\text{bush with }q\text{ leaves})-
+             f([\bullet])\in\mathfrak m.
+\]
+Every compatible list needs at most \(|T|\) stages, but a single
+matrix for all of them needs exactly \(|T|-1+\mu(\mathfrak m)\)
+stages when \(\mathfrak m\) has a finite minimal number \(\mu\) of
+generators. Otherwise no finite matrix works for all lists.
+
+Necessity is reduction to the residue field. Lift its elements to
+nodes \(x_0=0,\ldots,x_{q-1}\). Omit just the indicated bush. All
+remaining multiplicities are below \(q\), so the construction with
+\(XB^{-1}\) uses only unit \(\Delta_k\) and matches the remaining
+weights arbitrarily. It includes the \(q\) pure bush rows of clocks
+\(x_j\): their only possible tap is into the leaf stage, since the
+leaf row of \(B^{-1}\) is the leaf coordinate row.
+
+The remaining deficit \(d\) lies in \(\mathfrak m\). Append a pure
+bush row with clock \(y\in\mathfrak m\), and subtract the Lagrange
+combination of the \(q\) old pure rows at \(y\). All non-bush terms
+vanish and the lower moments cancel. The sole change is
+\(N_q(y)=y\prod_{j=1}^{q-1}(y-x_j)\), a unit times \(y\).
+Use \(y=d\) and rescale, or append one such row per ideal generator
+for a fixed library. Conversely, the attainable module is isomorphic
+to \(R^{|T|-1}\oplus\mathfrak m\), giving the lower bound by finite
+generation and reduction modulo \(\mathfrak m\) as above.
+
+For example, over \(\mathbb F_q[e_1,\ldots,e_d]/(e_i e_j:1\le i,j\le d)\)
+the fixed width is \(|T|-1+d\), unbounded even at fixed \(q\).
+With independent time leaves there are two exceptional bushes, pure
+state and pure time. Each must agree modulo \(\mathfrak m\) with its
+own one-leaf version. The two corrections act separately by setting
+the other clock to zero, giving fixed width
+\(|T_{\rm col}|-2+2\mu(\mathfrak m)\) when the ideal is finitely generated.
+
+These are written proofs. Exact replays checked the tree column identities
+and output solves over finite fields, composite residue rings, and truncated
+polynomial rings, with and without independent clocks and diagonal shifts.

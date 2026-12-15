@@ -700,3 +700,7 @@ took 3.86 seconds. All constructions here are clock-only
 necessary conditions with independently checkable arithmetic;
 no physical strict taps are fitted, and no Lean or global
 stage-bound claim is made.
+
+The [paid third-old kernel](SDIRK16-THIRD-OLD-KERNEL.md) changes the
+distinguished pair and gives separate endpoint restrictions when the
+second old defect is nonzero. It does not cover all such tableaux.

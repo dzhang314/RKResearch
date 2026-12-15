@@ -199,3 +199,153 @@ As \(F_4\subseteq U+wP_1(C)\) and \(f_4>f_3\ge2\), the only possible
 fourth ranks are 3 and 4. Thus every length-three chart with no duplicate
 rows, \(f_6\le7\), and failure of the displayed early repeat or core
 composition must have \(f_4=4\), irrespective of its third-core status.
+
+## Actual adjoint signatures on the forced early repeat
+
+**Scoped consequence.** Retain the audited rank-one-escape length-three
+chart proved above
+in a hypothetical real ordinary width-19 ERK12 tableau:
+\[
+ F_5=U\oplus wP_2(C),\quad CU\subseteq U,\quad\dim U=2,
+ \quad f_6\le7,\quad f_4=3 .
+\]
+There is no alignment, pole, living-list, or raw-space assumption.
+The deductions are necessary conditions, not a width-19 exclusion.
+Order twelve is used for the paid \(b,h\) moments and the indicated
+separation rank; the local-row test itself only uses the true \(E_6\)
+features.
+
+Use \(a=c_2\ne0,\ t=c_3\ne0,\ q=2t=c_4=c_5\), \(u=Ad\) with
+\(d=Ac-c^2/2\), and \(Y=I-C\). The preceding proof gives
+\(A_{54}\ne0,\ d_i\in\{0,d_2\}\) everywhere, with \(d_2=-a^2/2\)
+and every nonzero \(d_i\) at clock \(a\). Rows 3 and 4 are clean.
+If row 5 is clean, \(u_5\ne u_4\); if dirty, \(q=a\) and \(u_5\ne0\),
+whereas \(u_2=0\). At row 4, \(u_4/u_3=-4\), and \(u_3=-at^2/4\),
+so \(A_{42}=u_4/d_2=-2t^2/a\ne0\).
+Define the early set and its size by
+\[
+ I_q=\{4,5\}\text{ if }q\ne a,\qquad
+ I_q=\{2,4,5\}\text{ if }q=a,\qquad m=|I_q|.
+\]
+Let \(G_q\) denote both the entire physical clock fibre and, in
+intersections, its coordinate plane; \(U_q=U\cap G_q\).
+The two-clock core result gives \(\dim U_q=m-1\).
+
+### One extra nonzero adjoint read forces a literal pair
+
+The actual grade-three local feature space at \(q\) is
+\(\langle\mathbf1,d,u\rangle|_{G_q}\), since \(F_3=\langle d,u\rangle\)
+and polynomial clock reads are locally constant. It has rank exactly
+\(m\) and is onto on \(I_q\). If \(q\ne a\), this is because the two
+early \(u\)-values differ. If \(q=a\), group the three early reads by
+\(d\): if row 5 is clean, rows 4 and 5 have different \(u\); if dirty,
+rows 2 and 5 have \(u_2=0\ne u_5\). The other \(d\)-group is a
+singleton, and the two \(d\)-values \(0,d_2\) are distinct.
+Equivalently, the displayed three-feature matrix has nonzero
+determinant at \(2,4,5\).
+
+In \(\operatorname{Ann}(E_3)\), the space of rows supported on \(G_q\)
+therefore has dimension \(|G_q|-m\). Its coefficients outside \(I_q\)
+determine each row uniquely (use the invertible first \(m\) features).
+In particular no nonzero localized adjoint at this label can have all
+its support contained in \(I_q\).
+
+More strongly let \(0\ne\rho\in\operatorname{Ann}(E_6)\) be supported
+at \(q\), with at most one nonzero read outside \(I_q\).
+It must have that read, say \(j\). The true protected local features
+\[
+       \mathbf1,\ d,\ u,\ d\odot u,\ u^{\odot2}\ \in E_6
+\]
+have grades \(0,2,3,5,6\). Group by the two possible \(d\)-values.
+The first four tests give vanishing zeroth and first \(u\)-moments in
+each \(d\)-group (use \(d/d_2\) as the dirty indicator). Any group
+not containing \(j\) has at most two early reads with distinct \(u\),
+so all its coefficients vanish. In the group containing \(j\), the
+quadratic \(u\)-moment is now also zero. There are at most three
+physical reads here, of which the early ones have distinct \(u\).
+Vandermonde separates the \(u\)-pools; as \(\rho_j\ne0\),
+\(u_j\) must equal one early value \(u_i\), and
+\[
+                     \rho=\rho_j(e_j^{\mathsf T}-e_i^{\mathsf T}),
+                     \qquad i\in I_q .
+\]
+Consequently the two original rows coincide on every true \(E_6\)
+profile. If \(\rho\) is a genuine adjoint of grade \(k\le5\), the
+same literal pair coincides on \(E_{11-k}\) by its paid annihilation;
+in particular \(E_8\) at grade three. No claim about arbitrary
+tableau coefficients or equality above that grade is made.
+
+For any \(z\in U_q\), \(b\odot z\) annihilates \(E_6\) by grade
+\(5+6=11\). Hence the preceding implication applies also to such
+a row when nonzero and supported on at most one extra peer. In this
+case the twin has \(z_i=z_j\ne0\) since \(z\in F_5\subset E_6\);
+thus \(b_i=-b_j\), not just opposite weighted-\(z\) reads.
+When \(|G_q|=m+1\), the one-extra support hypothesis is automatic
+for every localized \(\operatorname{Ann}(E_6)\) row. With more peers
+it remains a support condition.
+
+### Minimal fibre: double silence, and a causal receiver cost
+
+Put \(h=2bYA-bY^2\). No alignment \(bA=bY\) is needed for
+\(hE_9=0\): on a true model \(P\) of degree at most nine, the order
+identities evaluate \(h\) by
+\(2\int_0^1(1-X)JP\,dX-\int_0^1(1-X)^2P\,dX=0\)
+by integration by parts. Thus for \(z\in U_q\), both \(b\odot z\)
+and \(h\odot z\) annihilate \(E_3\): \(z\odot E_3\subset E_8\)
+and ordinary output and \(h\) are paid there. More precisely
+\(h\odot z\) also annihilates \(E_4\), but that supplies no new
+\(q\)-local features. For a general \(G_q\) both images lie in the
+\((|G_q|-m)\)-dimensional local annihilator just described.
+
+If the entire physical fibre is \(G_q=I_q\), this annihilator
+is zero. At least \(m-1\) stages in it are therefore double-silent,
+meaning \(b_i=h_i=0\), since the \((m-1)\)-dimensional \(U_q\)
+is supported only on double-silent sites. If exactly one stage is
+scored (\((b_i,h_i)\ne(0,0)\)), every other axis of the fibre is
+literally in \(U\), so all adjoints through grade six vanish at
+those sites. In the coincident \(q=a\) dirty-fifth case the core
+is the span of \(d,d\odot u\), hence on a minimal fibre it equals
+the two literal axes \(e_2,e_5\), whether or not row 4 is scored.
+
+If the fifth is scored on a minimal fibre, \(e_4\in U\) and
+\(v=Ae_4\in F_6\) has \(v_5=A_{54}\ne0\). All its nonzero
+reads are strictly after row 4. At \(q\) its \(b\)-pool is
+\(b_5A_{54}\), and its \(h\)-pool \(h_5A_{54}\) since all other
+peers are double-silent. The moments
+\[
+                 b C^j v=0\ (j\le5),\qquad
+                 h C^j v=0\ (j\le3)
+\]
+force at least seven distinct nonzero \(b\)-pools if \(b_5\ne0\),
+and at least five distinct nonzero \(h\)-pools if \(h_5\ne0\).
+Each is a physical receiver clock with a nonzero scored tap.
+In particular a wholly raw \(F_6\) forbids a **living fifth** on
+a minimal fibre (it does not forbid an \(h\)-only fifth).
+For \(q=a\) with row 4 scored instead, row 2 is quiet and
+\(e_2\in U\), and the same count applies to \(v=Ae_2\) using
+\(A_{42}=-2t^2/a\ne0\). This latter clock count follows from
+the same unique scored status at \(q\).
+
+### Exact grade-five local covector rank
+
+In every such fibre (even with extra peers),
+\(E_5\cap G_q=F_5\cap G_q=U_q\).
+Indeed a vector \(z\in E_5\) supported at \(q\ne0\) has zero
+literal origin read, so its genuine scalar model is \(P(X)=XR(X)\)
+with \(\deg R\le4\). Its true quadrature with the multiplier
+\((X-q)^2R(X)\) of degree at most six has zero left side by support
+and right side \(\int_0^1 X(X-q)^2R(X)^2\,dX\).
+Positivity implies \(R=0\), hence the vector is pure. A localized
+pure in \(F_5\) belongs to \(U\) by the actual chain erosion
+\(C^3w\notin F_5\): all marks of a clock eigenvector must stay in
+\(F_5\), successively killing its three head coefficients.
+Therefore the restriction of \(\operatorname{Ann}(E_5)\) to
+the fibre has rank \(|G_q|-m+1\), in particular exactly one
+on a minimal fibre. This statement is about restriction of
+all adjoint rows, not the distinct space of rows supported there.
+
+Provider: preceding audited thin-fourth result for all forward
+ingress, and the ordinary grade rules \(CF_j,AF_j\subset F_{j+1}\),
+\(E_i\odot E_j\subset E_{i+j}\), and true scalar quadrature/primitive
+identities. No published choice of \(b,h,\sigma\) beyond the defined
+\(h\) and its true scalar pairing is used.

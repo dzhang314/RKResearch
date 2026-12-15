@@ -52,3 +52,7 @@ If \(F'(s)\ne0\), choose the above \(P\) with \(T(P')=C\omega\). Because \(B_{d,
         P-XF=\kappa X^2(X-1)(X-r)(X-s)(X-d).
 \]
 The derivatives at \(1,r\) are \(-a,-b\); they give exactly the displayed gate, without dividing by either head read. This proof uses the comparison only to retain scalar primitive defects, not as a lower-width order-preserving tableau.
+
+Under the additional calibration, rank and terminal hypotheses, the
+[six-label proof](ERK12-FOUR-CORE-SIX-LABEL-EXCLUSION.md) rules out the
+full stated prefix, including the critical third label.

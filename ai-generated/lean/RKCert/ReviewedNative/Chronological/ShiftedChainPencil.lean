@@ -113,10 +113,30 @@ theorem shiftedChainPencil_sample_iff (a : K) (r : Fin (t+1) → ι → K) :
     · change _ = (0 : K)
       rw [z,hg,Pi.zero_apply]
 
+/-- The two constant row families remain jointly onto at every finite
+specialization, when both the read and the head guard are onto. -/
+theorem shiftedChainPencil_constant_onto (a : K)
+    (ontoP : Function.Surjective P) (ontoG : Function.Surjective G) :
+    Function.Surjective (((shiftedChainPencil (t := t) P T D G).map (evalRingHom a)).submatrix
+      (Sum.inr : (Fin t × κ ⊕ η) → ChainPencilRow t κ η) id).mulVecLin := by
+  intro z
+  obtain ⟨u,hu⟩ := ontoG (fun k => z (.inr k))
+  obtain ⟨r,head,shift⟩ := chainShiftRows_lift P T ontoP t u (fun i k => z (.inl (i,k)))
+  refine ⟨fun j => r j.1 j.2,?_⟩
+  funext i
+  change (((shiftedChainPencil (t := t) P T D G).map (evalRingHom a)).mulVecLin
+    (fun j => r j.1 j.2)) (.inr i) = z i
+  rw [sample_eq_map]
+  rcases i with ⟨j,k⟩ | k
+  · change (chainShiftRows P T t r j k) + a*0 = z (.inl (j,k))
+    simp only [mul_zero,add_zero,shift]
+  · change G (r 0) k+a*0 = z (.inr k)
+    simp only [head,hu,mul_zero,add_zero]
+
 variable [Fintype κ]
 
 /-- The set of variable rows; both constant families are excluded. -/
-def shiftedChainVariableRows : Finset (ChainPencilRow t κ η) :=
+@[expose] def shiftedChainVariableRows : Finset (ChainPencilRow t κ η) :=
   Finset.univ.map ⟨Sum.inl,Sum.inl_injective⟩
 
 theorem shiftedChainPencil_affine [DecidableEq κ] [DecidableEq η] (i : ChainPencilRow t κ η) (j : Fin (t+1) × ι) :
@@ -137,6 +157,63 @@ theorem shiftedChainPencil_affine [DecidableEq κ] [DecidableEq η] (i : ChainPe
       rw [LinearMap.toMatrix'_apply]
       rfl
     simp only [h,ite_false,shiftedChainPencil,Matrix.of_apply,z,C_0,mul_zero,add_zero,natDegree_C,le_refl]
+
+private def chainLeadingMap : (Fin (t+1) × ι → K) →ₗ[K] (ChainPencilRow t κ η → K) :=
+  LinearMap.pi fun i =>
+    match i with
+    | .inl q => (LinearMap.proj (.inl q)).comp (chainSlope (t := t) (η := η) D)
+    | .inr q => (LinearMap.proj (.inr q)).comp (chainBase (t := t) P T D G)
+
+/-- The infinity specialization drops the clock only from the primitive
+rows. Both constant families are unchanged, including the head read. -/
+theorem shiftedChainPencil_leading_iff [DecidableEq κ] [DecidableEq η]
+    (r : Fin (t+1) → ι → K) :
+    (fun j : Fin (t+1) × ι => r j.1 j.2) ∈
+      (affineLeading (shiftedChainPencil (t := t) P T D G) shiftedChainVariableRows).mulVecLin.ker ↔
+    (∀ i : Fin (t+1), D (r i) = 0) ∧ chainShiftRows P T t r = 0 ∧ G (r 0) = 0 := by
+  let A := chainLeadingMap (t := t) P T D G
+  have eq : affineLeading (shiftedChainPencil (t := t) P T D G) shiftedChainVariableRows =
+      A.toMatrix' := by
+    ext i j
+    rcases i with q | q
+    · have h : Sum.inl q ∈ shiftedChainVariableRows (t := t) (κ := κ) (η := η) :=
+        Finset.mem_map.mpr ⟨q,Finset.mem_univ _,rfl⟩
+      change (C ((chainBase (t := t) P T D G).toMatrix' (.inl q) j) +
+        X*C ((chainSlope (t := t) (η := η) D).toMatrix' (.inl q) j)).coeff
+          (if Sum.inl q ∈ shiftedChainVariableRows (t := t) (κ := κ) (η := η) then 1 else 0) = A.toMatrix' (.inl q) j
+      have b : A.toMatrix' (.inl q) j = (chainSlope (t := t) (η := η) D).toMatrix' (.inl q) j := by
+        rw [LinearMap.toMatrix'_apply,LinearMap.toMatrix'_apply]
+        rfl
+      simp only [h,ite_true,coeff_add,coeff_C_succ,coeff_X_mul,coeff_C_zero,zero_add,b]
+    · have h : Sum.inr q ∉ shiftedChainVariableRows (t := t) (κ := κ) (η := η) := by
+        intro h
+        obtain ⟨_,_,eq⟩ := Finset.mem_map.mp h
+        cases eq
+      change (C ((chainBase (t := t) P T D G).toMatrix' (.inr q) j) +
+        X*C ((chainSlope (t := t) (η := η) D).toMatrix' (.inr q) j)).coeff
+          (if Sum.inr q ∈ shiftedChainVariableRows (t := t) (κ := κ) (η := η) then 1 else 0) = A.toMatrix' (.inr q) j
+      have b : A.toMatrix' (.inr q) j = (chainBase (t := t) P T D G).toMatrix' (.inr q) j := by
+        rw [LinearMap.toMatrix'_apply,LinearMap.toMatrix'_apply]
+        rfl
+      simp only [h,ite_false,coeff_add,coeff_C_zero,coeff_X_mul_zero,add_zero,b]
+  rw [eq,LinearMap.mem_ker,Matrix.mulVecLin_apply,LinearMap.toMatrix'_mulVec]
+  let v : Fin (t+1) × ι → K := fun j => r j.1 j.2
+  change A v=0 ↔ _
+  constructor
+  · intro h
+    refine ⟨fun i => funext fun k => ?_, ?_, ?_⟩
+    · have e := congrFun h (.inl (i,k))
+      change -D (r i) k=0 at e
+      exact neg_eq_zero.mp e
+    · exact funext fun i => funext fun k => congrFun h (.inr (.inl (i,k)))
+    · exact funext fun k => congrFun h (.inr (.inr k))
+  · rintro ⟨h,s,z⟩
+    funext i
+    rcases i with ⟨i,k⟩ | (⟨j,k⟩ | k)
+    · change -D (r i) k=0
+      rw [h,Pi.zero_apply,neg_zero]
+    · exact congrFun (congrFun s j) k
+    · exact congrFun z k
 
 /-- The mixed-row degree budget applies to every selected square minor
 of the actual shift/primitive/head layout. Only selected primitive rows

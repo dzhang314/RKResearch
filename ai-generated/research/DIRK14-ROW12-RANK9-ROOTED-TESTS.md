@@ -126,3 +126,7 @@ two-dimensional complement.
 
 The [exact replay](dirk14-row12-rooted-tests.py) checks the endpoint
 Gram constants and shows why the local rank fixture fails these tests.
+
+The [cyclic-pool analysis](DIRK14-ROW12-CYCLIC-POOLS.md) applies these
+rooted equations to the nondegenerate pencil. Its sign, distinct-label
+and repeated-label tests remain necessary conditions.

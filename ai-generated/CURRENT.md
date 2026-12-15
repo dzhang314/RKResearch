@@ -22,6 +22,9 @@ spill. It reuses the earlier exact determinant and spill proofs.
 The [eleven-anchored-raw result](research/erk12-nineteen-aligned-earlier-localized-reconstruction/ELEVEN-ANCHORED-RAW.md)
 separately covers the stated eight-distinct-living and seven-living
 raw-origin configurations.
+In a different rank-one-head chart, the [calibrated six-label proof](research/ERK12-FOUR-CORE-SIX-LABEL-EXCLUSION.md)
+excludes both the critical and noncritical third label under the
+stated early comparison and terminal hypotheses.
 
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior

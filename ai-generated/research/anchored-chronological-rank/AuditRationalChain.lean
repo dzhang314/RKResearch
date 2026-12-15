@@ -1,0 +1,16 @@
+module
+
+public import RKCert.ReviewedNative.Chronological.AnchoredRationalChain
+
+open RKResearch.Certified.Graded.Chronological
+
+#print axioms shiftedChainPencil_constant_onto
+#print axioms shiftedChainPencil_leading_iff
+#print axioms shiftedChainPencil_zero_nullity
+#print axioms shiftedChainPencil_infinity_nullity
+#print axioms ResidualBand.first_deficient_guarded_endpoint_nullities
+#print axioms ResidualBand.first_deficient_full_minor_zero
+#print axioms exists_full_minor_retaining_onto_rows
+#print axioms exists_polynomial_minor_retaining_constant_rows
+#print axioms ResidualBand.first_deficient_rational_kernel
+#check ResidualBand.first_deficient_rational_kernel

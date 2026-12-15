@@ -351,3 +351,22 @@ All named source builds and both [sample](AuditActualChain.lean) and
 Lean 4.34.1 and 4.36.0 with identical reported theorem types and standard
 axioms. Full-column minor selection, exact endpoint rank losses,
 and the rational transfer remain to be formalized.
+
+### A nonzero rational chain
+
+The [concrete endpoint calculation](../../lean/RKCert/ReviewedNative/Chronological/AnchoredChainEndpoints.lean)
+charges both zero and infinity by at least the paid shift length,
+keeping the constant equations unchanged at infinity.
+The [minor exit](../../lean/RKCert/ReviewedNative/Chronological/AnchoredFullMinorExit.lean)
+then makes every full-column minor retaining those constant rows
+vanish. The [row selector](../../lean/RKCert/ReviewedNative/Chronological/RationalMinorSelection.lean)
+shows that such a nonzero minor would have been available at full rank.
+Together these give a [nonzero rational chain kernel](../../lean/RKCert/ReviewedNative/Chronological/AnchoredRationalChain.lean)
+for the first-deficient bank, with an onto head guard complementary
+to the joint clock/primitive kernel and physical quotient coordinates.
+
+Both Lean 4.34.1 and 4.36.0 emitted the five named modules and passed the
+[rational-chain audit](AuditRationalChain.lean). The prior shifted-pencil
+theorem signatures are unchanged. The result is existence of a rational
+chain, not an invertible rational transfer, and does not yet raise the
+Lean-certified stage floor.

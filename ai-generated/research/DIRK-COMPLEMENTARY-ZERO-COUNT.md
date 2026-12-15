@@ -555,6 +555,37 @@ the order, and at least four if all its clocks are rational. If the
 last row violates the relevant threshold, the stage bound under the
 same zero-diagonal cap is at least 19.
 
+**Physical taps on the three-Gauss-donor face (real coefficients).**
+On this three-zero face, nonnegative output weights and exactly three
+effective terminal donor clocks require at least five nonzero physical
+terminal taps: at least two must be at an off-Gauss clock whose total
+tap weight is zero. In particular, exactly three nonzero physical
+terminal taps force a negative output weight.
+
+Indeed, the pure grade-six column \(d=\mathbf e_s-H(\mathbf c)\)
+above satisfies \(\mathbf b^{\mathsf T}d^{\odot2}=0\) by ordinary
+order at grade twelve. With \(b_r\ge0\), every nonterminal \(b_r\ne0\)
+has \(H(c_r)=0\), hence \(c_r\ne1\). Let \(m<s\) be the last such
+output-weighted row; it exists since \(b_s=1/49\) and the weights
+sum to one. With \(y=1-c\), the identities
+\(A^{\mathsf T}\mathbf b=\mathbf b\odot\mathbf y\) and
+\(A^{\mathsf T}(\mathbf b\odot\mathbf y)=
+\mathbf b\odot\mathbf y^{\odot2}/2\) follow from \(f_2^-=0\).
+At \(m\) only rows \(m,s\) contribute, so
+\[
+ a_{mm}=y_m/2,\qquad a_{sm}=b_m y_m/(2b_s)\ne0 .
+\]
+For \(m<r<s\) the first identity gives \(a_{sr}=0\).
+
+The clock \(c_m\) is not Gaussian. In \(t=2x-1\),
+\((t-1)H(x)=(P_7(t)-P_6(t))/7\) by the Legendre kernel formula,
+where \(P_k(1)=1\). At \(t=0\) the numerator is \(5/16\), and
+modulo \(t^2-3/5\) it is \((43-22t)/125\), nonzero at both roots.
+Thus the nonzero physical tap at \(m\) is off the three effective
+clocks and must be canceled by other taps at the same clock,
+necessarily before \(m\). Three effective donor clocks with such
+canceled taps are not excluded.
+
 **Descent to a coefficient ring.** Suppose an 18-stage tableau over
 a nonzero commutative ring has ordinary order 13 and at most three
 nonunit diagonal entries. In every maximal residue field, the

@@ -431,3 +431,154 @@ for the exact rational interval checks. It reuses the sealed
 three-port arithmetic and root proof, without changing that
 packet. The reasoning above is written mathematics; no new
 Lean theorem or unrestricted SDIRK10 bound is claimed.
+
+### Allowing both later old reverse clocks to vary
+
+Keep the assumptions of the preceding sixteen-stage exclusion except
+that the common second old and live clock is an arbitrary $a\ne1$ in
+the coordinate $X=Y/G$. The third old clock $b$ may be any other live
+site. In particular the seven-row head, exact feed, weighted adjoint,
+isolated protected redirects, distinct live sites off the ports with
+nonzero pooled masses and fresh shares, and grouped decoder (3) with
+its invertible old frame all remain in force. This does not tighten the unrestricted
+strict SDIRK10 stage bounds.
+
+Let $t$ be the second strict tap in old row three, so its strict taps
+are $(b-1-t,t)$. The calculations below use
+$$
+ g_1=\tfrac12,\qquad
+ g_2=2a-1-a^2/2,\qquad
+ g_3=2b-1-b^2/2+t(a-1).
+ \tag{6}
+$$
+
+**When $(g_3,(L\mathbf g)_3)\ne(0,0)$.**
+The five zero-mean profiles $\mathbf g,X\mathbf g,X^2\mathbf g,
+L\mathbf g,XL\mathbf g$ span the three old coordinates in length
+at most four. If $g_2\ne0$, use the first three when $g_3\ne0$,
+or $\mathbf g,X\mathbf g,L\mathbf g$ otherwise. If $g_2=0$,
+$(L\mathbf g)_2=(a-1)/2\ne0$; use $\mathbf g,X\mathbf g,
+L\mathbf g$ when $g_3\ne0$, or $\mathbf g,L\mathbf g,
+XL\mathbf g$ otherwise. The means vanish by (3) and same-clock
+multiplication. Correcting $\mathbf d,X\mathbf d$ on the old block
+then puts $M\mathbf d,XM\mathbf d$ in $Z$, hence $M\mathbf d=0$.
+
+The old restrictions of $\mathbf g,X\mathbf g,L\mathbf g,\mathbf d$
+span all old zero-model profiles through length three. For $K$
+of degree at most three whose old values are in this span,
+subtract those old values using these now zero-mean profiles.
+After applying $L$ and subtracting the clock evaluation of $JK$,
+the length-four corrections above clear the old block again.
+Thus $SEK-EJK\in Z$. For $K(1)=0$ its first two coordinates
+are $-\mu_1 K,-\mu_a K$. If the old length-three span had rank
+three, use $K=(X-1)X^j$, $0\le j\le2$. The first two minors of
+these two rows have gcd $a-1$, so their rank is two, contradicting
+$\dim Z\le1$. The old span has rank at least two (use
+$\mathbf g,X\mathbf g$ when $g_2\ne0$, and $\mathbf g,L\mathbf g$
+otherwise). It therefore has rank two.
+
+Write $Q=X^2-D_r\mathbf x^{\odot2}$. The decoder frame implies
+$Q(\mathbf x)$ on the old block is proportional to $\mathbf g$.
+The grouped identity gives $M\mathbf d=SEQ-EJQ=0$, so the first
+row forces the $X$ coefficient of $Q$ to be $-4/3$. If $g_2=0$,
+$g_3\ne0$ would already give rank three, as above. For $g_3=0$,
+$Q=(X-a)(X-b)$, and $d_2=(a-1)/3$ with
+$(L\mathbf g)_2=(a-1)/2$ gives $3d_3=2(L\mathbf g)_3$ from
+the old span $\mathbf g,L\mathbf g$.
+
+If $g_2\ne0$, the old span is $\mathbf g,X\mathbf g$.
+The first two old rows determine
+$L\mathbf g=\mathbf g+(X-1)\mathbf g/(2g_2)$ and
+$3\mathbf d=2(L+X)\mathbf g$ there and hence throughout that block.
+Thus in both cases the third row satisfies
+$$
+ 0=3d_3-2\bigl((L\mathbf g)_3+b g_3\bigr)
+   =2t(a-1)(2a-b-1).
+ \tag{7}
+$$
+For $g_2=0$ this gives $b=2a-1$ or, if $t=0$, $b=4-a$:
+in the latter case $a,b$ are the two roots of $X^2-4X+2$.
+Neither candidate has $a+b=4/3$ at a root of this quadratic,
+contrary to the required $X$ coefficient of $Q$.
+
+For $g_2\ne0$, the third old row of the $L\mathbf g$ relation
+gives $b=4-a$ if $t=0$, or
+$t=-2(a-1)(3a-5)/(a^3-7a^2+10a-2)$ if $b=2a-1$.
+The undivided equation cannot hold with zero denominator:
+$a\ne1$ would force $a=5/3$, where the denominator is $-4/27$.
+The two old equalities $Q(a)=2g_2Q(1)$ and $Q(b)=2g_3Q(1)$
+first determine the constant term $-2(a+1)/(3(a-3))$
+(the undivided first equality forbids $a=3$), then force $a=2$
+for $b=4-a$ and $4a^2-7a+1=0$ for $b=2a-1$. The former is a
+collision. In the latter branch $K=(X-1)h$ with $\deg h\le2$
+is correctable exactly when $g_3h(a)-g_2h(b)=0$.
+Append this constraint to the two rows $\mu_1 K,\mu_a K$.
+Their determinant on $h=1,X,X^2$ must vanish since $\dim Z\le1$.
+After removing nonzero factors, the resulting sextic has
+remainder $(885-2039a)/512$ modulo $4a^2-7a+1$. This cannot
+vanish at a root of the quadratic, which has no rational roots.
+
+**When $g_3=(L\mathbf g)_3=0$.**
+Project the four-dimensional zero-model space through length four
+onto the third old coordinate and the first two live means:
+$$
+ \pi(\mathbf v)\coloneqq(v_3,(M\mathbf v)_1,(M\mathbf v)_2)^{\mathsf T}.
+ \tag{8}
+$$
+The kernel contains $\mathbf g,L\mathbf g$, independent since their
+first two old values have determinant $(a-1)/4$. They can also
+correct any first two old values, leaving $\pi$ unchanged. Thus the
+image has dimension at most two, whether or not $g_2$ vanishes.
+
+The two third-row equations give, without any division by $g_2$,
+$$
+ \Delta\coloneqq b^2-4b+2,\qquad
+ (a-3)\Delta=2(b-1),\qquad (a-1)(a-3)t=b-1 .
+ \tag{9}
+$$
+Here $b\ne1$ ensures $\Delta,a-3\ne0$. After substituting
+$a=3+2(b-1)/\Delta$, the old frame determinant is
+$b^2(b^2-3b+1)/\Delta^2\ne0$.
+Put $z=S_{21}$. For the three polynomials $K_j=(X-b)X^j$,
+$0\le j\le2$, correct their first two old values using
+$\mathbf g,L\mathbf g$ (the third is already zero), apply $L$, and
+subtract the clock evaluation of $JK_j$. The projections are
+$$
+ \mathbf v_j\coloneqq
+ \bigl(-(JK_j)(b),-\mu_1K_j,zK_j(1)-\mu_a K_j\bigr)^{\mathsf T}.
+ \tag{10}
+$$
+The old input vanishes and its means equal $EK_j$, so these entries
+follow from triangularity and (3). The degree of $K_j$ is at most
+three, and the primitive costs one additional letter.
+
+The polynomial $Q$ above is $(X-b)(X-r)$ with
+$r=(b^3-6b^2+12b-4)/b^2$, by the old frame. The primitive defect
+of $Q$ corrected to old zero differs from $\mathbf d$ only by
+multiples of $\mathbf g,L\mathbf g$, since $D_r\mathbf x^{\odot2}$
+is affine. Consequently, writing $(d_3,u,v)^{\mathsf T}=
+\mathbf v_1-r\mathbf v_0=\pi(\mathbf d)$, the image also contains
+$$
+ (b d_3,u,av)^{\mathsf T}
+ \quad\text{and}\quad (b d_3,u,v+zu+(a-1-z)d_3)^{\mathsf T}.
+ \tag{11}
+$$
+The first is the projection of $X\mathbf d$. For the second correct
+$\mathbf d$ to the constant $d_3$ on the old block, then apply $L$.
+Triangularity gives the third old value $b d_3$, and (3) gives the
+two means using the constant decoder value $d_3$.
+
+The three determinants with first two columns $\mathbf v_0,\mathbf v_1$
+and third column $\mathbf v_2$ or one of (11) all vanish.
+Their numerators are affine in $z$. Eliminating $z$ from the first
+against the other two gives resultants whose gcd is, up to a
+nonzero rational factor,
+$$
+ b^2(b-2)(b-1)^3(b^2-5b+2)\Delta^3(b^2-3b+1).
+$$
+This cannot vanish: $(b-2)(b^2-5b+2)=(b-a)\Delta$ and the other
+factors are excluded by the frame and distinct clocks. The
+[exact replay](sdirk16-movable-clocks.py) checks the denominator
+guards and all polynomial identities. This closes only the stated
+sixteen-stage architecture; the real strict SDIRK10 interval remains
+15–17. The proof is written mathematics with exact algebra, not Lean.

@@ -527,3 +527,247 @@ argument](../erk12-nineteen-five-pure-localized-spill/README.md#5-a-physical-pre
 then makes \(F_6\) inject into 1–12, so a raw \(h,\sigma\)-silent
 slot must be by physical 12. This does not exclude a living
 nonunit slot at 13.
+
+## 11. Twelve pools with head length four
+
+Keep §10, take \(r=4\), and suppose there are twelve nonzero
+\(h\)-pools. We exclude three raws with either origin status, and
+two raws if \(R\) is constant or divides the adjusted fit
+\(\varphi(X)=S(1-X)\). Here \(R\) is expressed in forward clocks:
+\(f=u_0+wR(C)\), \(u_0\in U=\mathbb Rd\), \(\deg R\le1\).
+No exclusion of a nonconstant coprime \(R\) or an \(r=3\) chart is
+asserted.
+
+**Clean census.** The constant \(P=\alpha\ne0\) of §7 gives
+\(Bw=\alpha h+\tau\sigma\), so raw \(h\) is proportional to
+\(\sigma\) and has zero pools. There are eleven or twelve living
+nonzero \(f\)-reads. If eleven, the exceptional pool gives a
+living \(h\)-active clean slot with \(R=\varphi=0\). Thus with
+two raws there are five or six physical clean slots, and with
+three raws four or five. The extra slot, when present, includes
+that ineffective exception. All \(\sigma\)-supported raws
+fit \(\varphi\), by the adjusted §8 identity.
+
+At least three clean clocks are effective. Exactly three omits
+each endpoint by the cubic endpoint test. If a living endpoint
+has \(\varphi(e)=0\), the paid signed test
+\(H_3^2\varphi/(X-e)\) is impossible. Otherwise each omitted
+living endpoint costs two slots; with living origin this needs
+seven clean slots, and with raw origin the terminal's two
+would be additional to the distinct ineffective exception in
+the five-slot case (already too many in the four-slot case).
+Thus there are at least four effective clocks. With three
+raws there are exactly four; any ineffective physical slot
+is the sole exceptional root. With two raws, exactly four
+would make both endpoints factors of \(H_4\varphi\): a nonroot
+cancellation needs two slots, in addition to the ineffective
+exception when six slots are available. The degree-eight
+\(H_4P_4\) tests then give monic \(H_4\varphi/[X(X-1)]=D_5/132\).
+The true \(C(\varphi(c)-f)\) clears both raws, the origin and
+every earlier slot at the first nonzero effective receiver.
+Its grade-five read is exact (\(h=0\) there, so \(w=0\)).
+The shared quartic veto rules out this four-node case.
+Consequently with two raws there are five distinct effective
+slots, including 0 and 1: neither silent endpoint can be the
+sole \(h\)-active ineffective slot or share its root.
+
+### Two raws with a quadratic head fit
+
+Suppose \(\varphi=Ru\), \(\deg u\le2\). Rechoose \(w\) modulo
+\(\mathbb Rd\) to fit \(u\) at both raws; their \(w\)-reads are
+equal by \(\sigma w=0\) and \(d\) is equal nonzero there.
+All regular living nonzero \(f\)-reads now fit \(w=u(c)\).
+Any living exception is the sole ineffective slot, with
+\(w_i\ne0\) because \(Bw=\alpha h\) on living slots. The paid
+\(b(w\odot(u(c)-w))=0\) has only that possible nonzero
+summand and forces it to fit too. Thus \(g=u(c)-w\) is
+supported on the five effective clean slots.
+
+The literal \(C^j g\), \(0\le j\le3\), have true grade-five
+models \(X^j u\) because \(wP_3\subset F_5\) and \(\deg u\le2\).
+Pair with any \(v\in F_6\) (true \(5+6\)); the origin is
+anchored, and the four weighted Vandermonde rows at the
+remaining clocks force \(v_i=0\) at them. Also \(b wP_9(C)=0\):
+\(hP_3(Y)\) kills \(E_6\) and \(\sigma\) has zero pool.
+The five-node clean \(u\) rule pays its hull times \(P_4\),
+giving \(D_5/132\) after the endpoints and forcing \(u\)
+quadratic. At the first nonzero clean receiver the actual
+grade-five \(C^2g\) clears every predecessor, so its exact
+grade-six read gives the impossible mod-5 quartic primitive.
+This covers any nonzero exceptional pool (\(R=\varphi=0\)
+there), and covers degree at most two when \(R\) is constant.
+
+### Three raws and living origin
+
+Both endpoints occur in \(H_4\varphi\), including a possible
+sole ineffective endpoint root. Hence the same fixed
+\(D_5/132\) fit holds. If all raws are \(\sigma\)-supported,
+the grade-four quartic veto applies directly. Otherwise the
+extra \(h,\sigma\)-silent raw axis \(e_i\) is genuine pure
+\(F_6\) (zero anchor and ordinary moments). It is outside
+\(U+wP_5\): on the at least eleven living active labels the
+\(w\)-reads are nonzero, and \(e_i\notin U=\mathbb Rd\).
+Thus \(F_6=V+\mathbb R e_i\), \(V=U+wP_4\), vanishes at all
+effective clean slots and at the terminal. The
+[literal marker ledger](../erk12-nineteen-aligned-five-seven-terminal-alias-ranks/README.md#1-two-genuine-zero-numerical-profiles-at-every-new-grade)
+gives \(T=e_{19}\) model \(F=XD_5\) here (the terminal read
+is exact through grade six), \(JF(c)\in F_7\) by \(AT=0\),
+and \(f_7=9\). The rank-eight \(F_6+CF_6=U+wP_5+\mathbb Re_i\)
+vanishes at those slots and \(JF(1)\ne0\); consequently
+\(A e_i\) reads as one multiple of \(JF\) on effective cleans.
+
+Let \(x,y\) be the first two nonzero effective clean clocks
+and \(I_j(t)=J[X^j\varphi](t)\). Use actual \(C^j(\varphi(c)-f)\),
+\(j=1,2\); at \(x,y\) the grade-six read is exact. Subtract
+\(x I_1\) from \(I_2\) to cancel the only earlier effective
+nonzero tap, the one at \(x\). The other possible tap is the
+one to raw \(i\); thus
+\[
+   JF(x)\,[I_2(y)-xI_1(y)]-JF(y)\,[I_2(x)-xI_1(x)]=0.
+\]
+If both endpoints are effective then monic
+\(\varphi=(D_5/132)/((X-x)(X-y))\). If an endpoint \(e\)
+is ineffective then
+\(\varphi=(X-e)(D_5/132)/((X-x)(X-y)(X-z))\) with a
+third nonendpoint effective \(z\). The terminal is literally
+last, so \(x,y\) are nonendpoint in either case.
+Modulo 113 the five distinct roots of \(D_5\) are
+\(7,21,57,93,107\). The [small exact replay](four_clean_mod113.py)
+gives products **24** on ordered pairs and **49, 101** on
+ordered triples for \(e=0,1\), respectively. These are the
+multiplication determinants on the free rank-20 and rank-60
+successive monic residual-root algebras over \(\mathbb Z_{(113)}\).
+Their nonzero reductions forbid any actual distinct roots
+satisfying the displayed equation.
+
+### The remaining two fits and a shared two-read veto
+
+Write \(F=XD_5\), and let
+\[
+ L=924X^6-2772X^5+3150X^4-1680X^3+420X^2-42X+1,\qquad
+ D_6=429X^6-1287X^5+1485X^4-825X^3+225X^2-27X+1 .
+\]
+With **three raws and raw origin**, the terminal is effective
+(it is silent, not the potential sole exception). The raw
+origin is not \(\sigma\)-supported since \(d_1=0\ne d_p\).
+A living effective zero clock would supply both endpoints
+and the usual \(D_5\) quartic contradiction: both supported
+raws fit and the clock mark kills the origin. Thus the four
+effective clocks are \(x,y,z,1\). The raw \(e_1\in E_6\)
+has model \(L\) from the anchor and six zero moments.
+The true \(L(c)-e_1\) lies outside \(V\) by its terminal
+value, and generates the sixth spill modulo \(V\).
+The unit marker gives \(F-kL=0\) at \(x,y,z\), where
+\(k=1-1/(42b_{19})\). The clean hull times \(P_4\) gives
+\(P_*=\varphi(X)(X-x)(X-y)(X-z)\) orthogonal to \(P_4\)
+for weight \(1-X\). This room is spanned by \(F,L\).
+They have no common root since \(F=XL'/42\) and \(L\)
+has simple roots and \(L(0)=1\). Thus \(P_*\propto F-kL\).
+
+With **two raws, constant \(R\), cubic \(\varphi\)**, there
+are five effective clocks \(0,x,y,z,1\). Now \(bfP_9(C)=0\)
+by \(Bf=R Bw\), and the clean hull times \(P_4\) gives
+\(P_*\propto D_6-kD_5\): \(D_5,D_6\) are the consecutive
+degree-five and degree-six orthogonal polynomials for
+\(X(1-X)\), up to scaling. Their three-term recurrence
+with nonzero lower coefficients makes them coprime.
+Thus \(F(x)\ne0\), so the true \(F(c)-T/(42b_{19})\)
+generates the sixth spill modulo \(V\).
+
+In each fit take \(x,y\) first in physical order. Put
+\(M=L\) in the first fit and \(M=F\) in the second.
+The literal \(C(\varphi(c)-f)\), \(C^2(\varphi(c)-f)\)
+have grades four and five. They clear before \(x\) and
+only the earlier clean \(x\) can contribute before \(y\).
+The grade-five read is exact and the grade-six correction
+is one multiple of \(M\) on these receivers by the respective
+spill. With \(E(t)=I_2(t)-xI_1(t)\) this yields the shared
+\[
+                       I_1(x)=0,\qquad M(x)E(y)=M(y)E(x).
+                       \tag{*}
+\]
+
+Use an additive valuation \(v(5)=1\) on a splitting field
+of the actual scalars: take Gauss valuation on a transcendence
+basis if needed, then extend algebraically. Thus no tableau
+entry or original pencil parameter is assumed integral.
+Normalize \(\varphi\) to monic. In the first fit \(P_*\)
+may have degree five, necessarily proportional to \(7F-L\);
+its reduction is \(2(X-3)^5\), so \(\varphi\equiv(X-3)^2\)
+and \(I_1(x)\) reduces to \(3^4/12\ne0\).
+
+For a cubic fit use the following common valuation test.
+If all roots are integral and \(x\) is a unit, \(5I_1(x)\)
+reduces to \(x^5\ne0\). If \(x\) instead reduces to zero
+and the other roots all reduce to 3, the constant and
+quadratic coefficients of \(\varphi\) are units.
+From \(I_1(x)/x^2=0\) we get \(v(x)=1/3\); then \(v(E(y))=-1\)
+and \(v(E(x))>0\). Here \(v(M(x))\le1/3\) and \(M(y)\)
+is integral, so (*) fails. If exactly one root \(\rho\)
+is nonintegral and all others reduce to 3, it must be a
+root of \(\varphi\); otherwise \(x\) is a unit or the leading
+\(x^5/5\) strictly dominates at \(x=\rho\). Write
+\(\varphi=(X-\rho)\psi\) with \(\psi\equiv(X-3)^2\).
+The first test compares \(J[X^2\psi](x)\) of valuation \(-1\)
+and \(\rho J[X\psi](x)\) with the second primitive a unit;
+hence \(v(\rho)=-1\). Then \(v(E(x))=-2\). For \(s=v(y-x)>0\),
+expand \(E'(t)=t(t-x)\varphi(t)\) about \(x\): the constant
+vanishes and coefficient valuations are at least \(-1\).
+Integration gives \(v(E(y)-E(x))\ge-2+2s\).
+Consequently (*) is impossible whenever
+\[
+                      v(M(y)-M(x))=v(M(x))+s.           \tag{**}
+\]
+Indeed \(M(x)(E(y)-E(x))\) then has higher valuation than
+\((M(y)-M(x))E(x)\).
+
+Here are the residue and trace checks in the two pencils.
+We have \(\bar F=-X(1-2X)^5,\ \bar L=(1-2X)^6,\)
+\(\bar D_5=-(1-2X)^5,\ \bar D_6=(1-2X)^6\).
+In \(F-kL\), nonintegral \(k\) gives all six roots integral
+reducing to 3 after scaling. Integral \(k\) with \(2\bar k-1\ne0\)
+gives five reducing to 3 and a singleton; in the nonunit-\(x\)
+case \(L(x)\) is a unit. In \(D_6-kD_5\), integral \(k\)
+gives five reducing to 3 and one more (possibly the same
+residue); for \(x\) reducing to zero \(v(F(x))=1/3\).
+The outstanding cases \(F-kL\) with \(\bar k=3\) and
+\(D_5-\lambda D_6\) with \(\lambda=1/k\) of positive valuation
+have a nonunit leader, unit coefficient of degree five
+and unit constant. Their reciprocal polynomials have just
+one simple residue root zero, giving the unique divergent
+root above, of valuation \(-1\) by (*). Comparing the
+highest two terms gives leader valuation 1.
+
+For \(F-kL\), \(F(3)=37275\) has valuation 2 and \(L(3)=213445\)
+valuation 1. The pencil shifted by 3 has constant valuation 1,
+its first four coefficients divisible by 5, a unit fifth
+and sixth of valuation 1. Each cluster displacement has
+valuation \(1/5\); its leading fifth-power residual equation
+gives \(s>1/5\). The coefficients of \(L(3+S)\), ascending, are
+\[
+  (213445,521850,529620,285600,86310,13860,924).
+\]
+They give \(v(L(x))=1\), and \(L'(x)=42kL(x)/x\) gives
+\(v(L'(x))=1\). At \(x\) the Taylor degrees \(2\) to \(4\)
+have valuation at least 1 (including \(5\mid\binom6j\));
+degrees 5, 6 have valuation at least \(1/5,0\).
+Thus the linear term uniquely attains \(1+s\), proving (**).
+
+For \(D_5-\lambda D_6\), \(v(\lambda)=1\), \(D_5(3)=12425\)
+has valuation 2 and \(D_6(3)=99955\) valuation 1. Hence
+the shifted constant has valuation at least 2; powers
+\(1\) to \(4\) are divisible by 5, the fifth is a unit,
+and the sixth has valuation 1. A cluster displacement
+of valuation below \(1/4\) would make the fifth term uniquely
+lowest, so \(s\ge1/4\). The coefficients of \(D_6(3+S)\) are
+\[
+  (99955,243675,246735,132825,40095,6435,429).
+\]
+They give \(v(D_6(x))=1\), \(v(D_6'(x))>1\); Taylor degrees
+\(2\) to \(4\) at \(x\) have valuation at least 1 and
+degrees \(5,6\) at least \(1/4,0\).
+Thus \(v(D_6(y)-D_6(x))>1+s\). On the actual roots
+\(F(t)=t\lambda D_6(t)\), so \(v(F(x))=2\) and in the
+difference the term \(\lambda(y-x)D_6(x)\) uniquely gives
+\(2+s\). This is (**) in the second fit. The shared
+veto completes the stated cubic cases without another replay.

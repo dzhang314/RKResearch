@@ -58,3 +58,12 @@ for p in range(4,257):
     assert words(p,8)-words(p,10)==min(4,max(0,p-15))
 for p in [*range(12,21),256]:
     print(p, words(p,10), words(p,8), words(p,8)+1)
+
+def H(r):
+    thresholds = [3,8] + [k*(2*k+1) for k in range(3,r+1)]
+    return sum(max(r+1-d,0) for d in thresholds)
+
+assert (H(128), H(127)) == (597, 590)
+for p, bound in [(16,23),(18,28),(20,33),(256,1318)]:
+    q, v = p//2, p-1-p//2
+    assert H(q)+H(v)+q+3 == words(p,8)+2 == bound

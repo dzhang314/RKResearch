@@ -531,3 +531,97 @@ The word improvement is \(1,2,3\) at orders 16,17,18 and exactly
 four at all orders from 19 onward. In particular the leading
 asymptotic coefficient does not change. The ERK and strict SDIRK
 bounds are not improved by this count.
+
+### An additional stage at every even order from fourteen
+
+For ordinary rooted order \(p\ge14\) over an ordered field,
+\[
+ s\ge L(p)+1+\mathbf 1_{\{p\ \mathrm{even}\}},
+\]
+where \(L\) uses the DIRK second threshold eight above. This is
+a written result. It gives **23, 28, 33** at orders **16, 18, 20**
+and **1,318** at order **256**. The odd-order count stays the
+same as in the all-ring proof. At order fourteen it gives 19,
+weaker than the separate ordered-field bound 20.
+
+**The extra reflected dimension.** Work first over the reals.
+Delete trailing zero-weight stages, which preserves every order
+condition by lower triangularity. We use the actual remaining
+tableau, with \(b_s\ne0\); no change of coefficients or terminal
+normalization is needed. In forward indices write
+\[
+ Y=I-C,\qquad N=A^{\mathsf T},\qquad
+ D_i=NY^{i-1}\mathbf b-Y^i\mathbf b/i,\qquad
+ M_j=\operatorname{Ann} E_{p-1-j},\qquad m_j=\dim M_j.
+\]
+In reverse chronology \(N\) is lower triangular. We have
+\(D_i\in M_i\) by integration by parts and
+\(YM_j,NM_j\subset M_{j+1}\). We claim \(m_6\ge5\).
+
+If \(D_1\) or \(D_2\) is nonzero, then \(m_2\ge1\). Four
+strict gains suffice. Indeed any plateau starting at
+\(2\le j\le5\) gives an invariant space containing
+\(D_2,D_3\) and killed by summation. The causal same-clock
+quotient in the [paid no-plateau argument](../lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md#weighted-gram-and-triangular-rank-inputs)
+would have distinct diagonal requirements \(y/2,y/3\) at the
+first nonzero entry of its projected \(Y\mathbf b\), which
+survives since its sum is \(1/2\).
+
+If both vanish, the terminal equations give
+\(a_{ss}=1-c_s\) and \((1-c_s)^2=0\), so the first reverse
+clock and the entire first reverse row are zero. Apply the
+[width-independent signed cubic obstruction](dirk14-width-nineteen-full-eleven-forces-marked-c2/README.md#1-a-genuinely-saturated-terminal-zero-cubic-flag-is-impossible-at-any-size)
+to \(M_j^0=M_j\cap\{z_s=0\}\) for \(3\le j\le6\).
+The reflected seed has nonzero first entry \(b_s\); the first
+two defects vanish; all reflected defects are terminal-zero;
+the two genuine advances preserve the terminal-zero condition.
+These spaces kill summation and the original reflected moments
+through degree twelve are exact. Those are precisely the inputs
+of that cubic obstruction: the ranks \(1,2,3,4\) that
+\(\dim M_6^0\le4\) would force are impossible. Hence
+\(m_6\ge\dim M_6^0\ge5\) in this case too. This invocation
+uses the real signed chronology, not just a rational Gram check.
+
+**Counting through the middle.** Write \(q=\lfloor p/2\rfloor\),
+\(v=p-1-q\), and
+\(H(r)=\sum_{d_k\le r}(r+1-d_k)\).
+For \(6\le j<v\) the two-sided word proof's local gains also
+hold for \(M_j\). In detail take \(U=0\oplus M_j\) and
+\(V=0\oplus M_{j+1}\) in its
+[one-step matrix argument](DIRK-LINEAR-WORD-BOUND.md#one-rank-step-with-no-physical-endpoint-assumption).
+The advances and all scalar primitive defects needed through
+degree \(d_k\le j+1\) have just been verified. If an augmented
+scalar column of degree at most \(d_k\) lies in \(U\), its
+constant term is zero and the physical column annihilates all
+reflected powers of degrees below \(d_k\), since
+\(d_k-1\le p-1-j\). Thus the same shifted Gram is invertible.
+This justifies the existing thresholds for the **actual**
+annihilators, not merely their word subspaces. The new
+second threshold uses the preceding shifted lemma directly on
+\(M_j\) for \(7\le j<v\). Since \(H(6)=4\), we have
+\[
+ m_v\ge H(v)+1.
+\]
+
+On the forward side \(f_q\ge H(q)+1+\epsilon\) by the paid
+rooted grade-six surplus, where \(\epsilon=1\) if \(C(2)\)
+fails, zero otherwise. For odd \(p\), scalar separation through
+degree \(q\) is direct by the ordinary Gram. For even \(p\)
+and \(\epsilon=0\) the true first row is zero; a scalar
+relation has zero constant term and the shifted Gram through
+degree \(q-1\) again gives direct separation. For even \(p\)
+and \(\epsilon=1\) use scalar degrees only through \(q-1\);
+the lost dimension is paid by \(\epsilon\). Thus
+\[
+ e_q\ge H(q)+q+2,\qquad
+ s=e_q+m_v\ge H(q)+H(v)+q+3.
+\]
+This is the stated formula. In particular \(H(128)=597\) and
+\(H(127)=590\) at order 256.
+
+Finally the nonexistence statement at each fixed order and
+width is a finite first-order assertion over the rationals
+using the cleared rooted equations. Completeness of real closed
+fields and embedding an ordered field into its real closure
+extend the real lower bound to every ordered field. This does
+not transfer it to every characteristic-zero field.

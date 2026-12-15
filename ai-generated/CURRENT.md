@@ -6,7 +6,7 @@
 
 ## December 15: stronger DIRK lower bounds
 
-The [double-gain theorem](research/DIRK14-PRIMITIVE-CORE.md#consequence-for-dirk-stage-counts) raises the real DIRK lower bounds at orders 17–20 from **24, 25, 27, 29** to **25, 27, 30, 32**. The new floors hold over every nonzero commutative unital ring. A common triangular rank argument makes the forward and backward spaces each gain at least two dimensions throughout the applicable grades. At order 256, the same written bound gives **1,316** stages on time-dependent linear tests alone and **1,317** under full rooted order. These are written results with exact symbolic checks, not updates to the Lean certificate.
+The [double-gain theorem](research/DIRK14-PRIMITIVE-CORE.md#consequence-for-dirk-stage-counts) gives at least **22, 25, 27, 30, 32** DIRK stages at orders 16–20 over every nonzero commutative unital ring. A common triangular rank argument makes the forward and backward spaces each gain at least two dimensions throughout the applicable grades. Over ordered fields the [additional reflected dimension](research/DIRK14-PRIMITIVE-CORE.md#an-additional-stage-at-every-even-order-from-fourteen) raises the even floors to **23, 28, 33** at orders 16, 18, and 20. At order 256 the bounds are **1,316** on time-dependent linear tests alone, **1,317** under full rooted order over rings, and **1,318** over ordered fields. These are written results with exact symbolic checks, not updates to the Lean certificate.
 
 ## December 14: shared rank bounds and fixed-prefix order raising
 
@@ -238,11 +238,11 @@ In the corresponding canceled-origin chart, the [off-grid unheaded reverse-clock
 | 13 | 21–23 | **18** | 25–26 |
 | 14 | 23–26 | 20–21 | 28–30 |
 | 15 | 26–31 | 21–24 | 32–34 |
-| 16 | 28–34 | 22–27 | 36–38 |
+| 16 | 28–34 | 23–27 | 36–38 |
 | 17 | 31–38 | 25–30 | 41–43 |
-| 18 | 33–42 | 27–34 | 45–48 |
+| 18 | 33–42 | 28–34 | 45–48 |
 | 19 | 36–46 | 30–38 | 50–54 |
-| 20 | 38–51 | 32–42 | 55–59 |
+| 20 | 38–51 | 33–42 | 55–59 |
 
 The [exact 21-stage real ERK12 tableau](research/erk12-twenty-one-real/README.md) improves the separate 22-stage construction. The [native Lean theorem](research/erk12-twenty-one-native-ordinary/README.md) now certifies the unchanged strict tableau end to end: reviewed ordinary order twelve and failure of order thirteen, using the pinned Lean/Mathlib 4.36.0 build and only standard axioms. An independent exact replay also checks all 7,813 rooted conditions through order twelve and the next-order bush defect. The [complete width-18 exclusion](research/erk12-eighteen-last-minimum-complete/README.md) gives a real minimum in **19–21** and a lower bound of 19 over every ordered field. It is a written proof with exact replays and Lean-checked components, not an end-to-end Lean lower-bound theorem.
 

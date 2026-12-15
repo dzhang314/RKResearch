@@ -3118,3 +3118,182 @@ the existing finite algebra of §17. This excludes (25.1).
 All assertions here are written deductions under the stated
 guards, with ordered-field transfer as in §14. No new elimination
 or unrestricted nineteen-stage claim is involved.
+
+## 26. The nonconstant length-three pole is impossible
+
+Keep the surviving length-three hypotheses above. Thus \(P(\theta)=0\)
+in \(Bf=kP(C)\), and the genuine grade-three generator \(f\) is
+nonconstant on \(J_0=\operatorname{supp}\sigma\). Keep
+\(g=\varphi(c)-f\), \(h\odot g=-\nu\sigma\),
+\(F_5=U+fP_2(C)\), \(V=U+fP_3(C)\) and \(\dim U=2\).
+We exclude this case using only the original forward and reverse
+moments, the fifth-degree factor \(D_5\), and one finite check on
+ordered pairs of its roots.
+
+**Slots outside the pole support.** The three true tests
+\(\sigma\mathbf1=\sigma f=\sigma(f^{\odot2})=0\) require
+\(|J_0|\ge4\): otherwise Vandermonde kills each equal-value
+pool, and a nonconstant assignment on at most three positions
+has a singleton. At least ten positions outside \(J_0\) have
+\(h_i\ne0\) at distinct clocks different from \(\theta\), by
+the eleven nonzero pools. These are living since \(P\) has
+only the one root. Every \(h\)-active slot outside \(J_0\)
+fits, including any additional one at \(\theta\).
+Row two is a separate silent raw by §22. This leaves at most
+four further positions, denoted by \(D\): the silent slots
+other than row two, with no restriction on their clocks.
+The quadrature
+\[
+        b\big(g\odot q(c)\big)=\int_0^1\varphi(X)q(X)\,dX,
+                         \qquad \deg q\le8,                \tag{26.1}
+\]
+can therefore use only \(D\) and the single clock \(\theta\).
+The terminal lies in \(D\). Three effective nodes would omit the
+terminal; the signed test with \(H_3^2\varphi/(X-1)\) rules out
+\(\varphi(1)=0\), so its cancellation would need two further
+positions in \(D\).
+
+**No living contribution from the support.** First suppose
+\(J_0\) is entirely raw or \(\varphi(\theta)=0\). All living
+positions at the pole have \(f_i=0\) by \(P(\theta)=0\).
+Consequently \(D\) alone must supply four distinct effective
+clocks, including the terminal. Equality in the count gives
+\(|J_0|=4\), precisely the ten offpole active positions, and no
+other stages. If zero is effective or \(\varphi(0)=0\), the
+usual \(H_4P_4\) test makes \(H_4\varphi/[X(X-1)]\) proportional
+to \(D_5\). Every contributor now has literal axis in \(E_6\).
+The reverse \(R_X\) quartic test of §18 at the last contributor
+with nonzero reflected clock gives a contradiction.
+
+Otherwise the origin is a raw member of \(J_0\),
+\(\theta=0\) and \(\varphi(0)\ne0\); indeed it cannot be an
+offpole active living position since \(f_1=0\). Here \(d\) is
+supported only at row two. The restriction of \(g\) to \(J_0\)
+belongs to \(E_6\): it kills \(\sigma\) by the true tests and
+kills \(h\) there because \(h\odot g=-\nu\sigma\). This
+restriction divided by \(\varphi(0)\) is raw with origin read
+one, so has grade-six model \(L\), the shifted Legendre polynomial
+of §11. Subtracting it from \(L(c)\) supplies the sixth spill
+modulo \(V\) by its terminal value. Hence the trace on the four
+receivers is the line of \(L\). The terminal marker gives the
+same \(F-\lambda L\) pencil as §11, \(F=XD_5\). Correct
+\(f_2\) by \(d\); the actual \(Cg,C^2g\) clear every raw
+position because the support is at zero. The first two nonzero
+receivers thus give exactly the §11 two-read veto.
+
+**The mixed census.** It remains that \(J_0\) has a living
+position and \(\varphi(\theta)\ne0\). We claim that at most
+three positions of \(D\) are living, every raw axis in \(D\)
+belongs to \(U\), and \(e_2\in U\).
+
+If \(|D|=4\), then \(|J_0|=4\) and all ten exterior active
+positions are living at distinct offpole clocks. In particular
+\(\sum_{i\in J_0}h_i\ne0\) by the eleven-pool floor. Let
+\(J_R\) and \(J_L\) be the raw and living parts of \(J_0\).
+All living reads of \(f\) on \(J_0\) are zero, and
+\(h_i=-\nu\sigma_i/\varphi(\theta)\) there. On \(J_R\)
+the rows \(h,\sigma\) are independent. Otherwise \(h=\rho\sigma\)
+there, with \(\rho\ne0\) by the raw \(p\). This forces a common
+raw value for \(f\), nonzero by nonconstancy. Then \(\sigma f=0\)
+makes both parts of \(\sigma\) sum to zero separately, so the
+\(h\)-pool would vanish.
+
+In fact every \(u\in U\) vanishes on \(J_R\). Otherwise a
+nonzero restriction is killed by \(h,\sigma,\sigma\odot f\)
+on those positions. This uses \(BU=0\), the absence of any
+exterior active raw, and the paid \(\sigma(f\odot u)=0\)
+of grade \(3+5\) against \(\sigma\in L_3\). Independence and
+\(|J_R|\le3\) force \(|J_R|=3\) and
+\[
+           \sigma_i f_i=a h_i+e\sigma_i\qquad(i\in J_R).
+\]
+There is exactly one living peer, so \(\sum_{J_R}\sigma_i\ne0\).
+If \(a=0\), \(\sigma f=0\) makes the raw values identically
+zero, impossible. Otherwise the \(h\)-fit gives
+\((f_i-e)(f_i-\varphi(\theta))=a\nu\) on \(J_R\). Sum against
+\(\sigma\) there; the first two powers of \(f\) have zero
+sums, so \(e\varphi(\theta)=a\nu\). Consequently
+\[
+             \sum_{J_R}h_i=-\frac{\nu}{\varphi(\theta)}
+                                         \sum_{J_R}\sigma_i ,
+\]
+the same ratio as on the living part, again a zero pool.
+
+Thus when \(|D|=4\), the two-dimensional \(U\) is supported
+on row two and raws of \(D\). At least three living positions
+of \(D\) are needed: with only two, even using the pole the
+three-node endpoint test fails. Hence exactly one member of
+\(D\) is raw, and \(U\) is the span of that axis and \(e_2\).
+When \(|D|\le3\), all three slots are needed and living;
+the silent raw support of \(d\) is then just row two. This
+proves the claim.
+
+We now have exactly three living contributors off \(J_0\)
+and the pole as a fourth effective clock. Indeed three effective
+nodes would need a terminal cancellation in addition to at
+least two other exterior contributors. If \(\theta\ne0\),
+the origin lies outside the support, cannot be an active
+offpole slot, and cannot be a raw in \(D\) since \(U\) is
+anchored. It must contribute. Thus in either case both
+endpoints occur among the four effective clocks. The \(H_4P_4\)
+test gives
+\[
+                   H_4\varphi/[X(X-1)]\ \propto\ D_5.
+\]
+In particular the three roots of monic \(\varphi\) and the
+two interior clocks are the five distinct roots of \(D_5\).
+
+**Which grade-six reads are exact?** For \(v\in F_6\), the
+three paid tests \(b(g\odot C^jv)=0\), \(0\le j\le2\),
+give three Vandermonde equations on the four pooled reads
+\(\sum_{c_i=t}b_i g_i v_i\). Their one-dimensional nullspace
+is spanned by \(L(t)\sum_{c_i=t}b_i g_i\), since (26.1)
+pays \(X^j L\) and \(L\) is orthogonal to \(\varphi P_2\).
+The terminal component of this spanning vector is nonzero.
+
+If \(\theta\ne0\), the origin contribution is a single
+anchored read; hence all four pooled reads are zero.
+Let \(x\) be the interior clock different from \(\theta\).
+Its sole contributor is therefore exact through grade six.
+In the true grade-five input \(C(C-\theta I)g\), subtract the
+raw entries at row two and any raw of \(D\) along their axes
+in \(U\). The pole, origin and all active exterior slots
+are already cleared; besides \(x\) only the terminal remains.
+The exact primitive at \(x\) would give
+\[
+                    J[X(X-\theta)\varphi](x)=0 .
+\]
+For monic \(\varphi\) the quartic coefficient of this quintic
+integrand reduces to \(-4\cdot3\) modulo five since all
+\(D_5\)-roots reduce to 3. Multiplying by five and reducing
+therefore gives a nonzero residue as in §22.
+
+If \(\theta=0\), the origin pool need not be a single read.
+Let \(x,y\) be the two interior clocks in physical order. Each
+has a single contributor and the grade-six trace there is in
+the span of \((L(x),L(y))\) by the same three moments.
+Now use the true grade-five input \(C(C-xI)g\) with the same
+raw corrections. It clears every predecessor of both receivers.
+Consequently, with \(E=J[X(X-x)\varphi]\),
+\[
+                    L(x)E(y)-L(y)E(x)=0 .
+\]
+For monic \(\varphi\) the integrand is
+\(XD_5/[132(X-y)]\). The product of the left sides over
+all twenty ordered pairs of distinct \(D_5\)-roots is a
+symmetric polynomial in the roots over \(\mathbb Z_{(113)}\)
+and is therefore rational and integral at 113. The [finite
+replay](zero_pole_pairs_mod113.py) gives residue **49** using
+the five distinct reduced roots, excluding every pair.
+
+This excludes the nonconstant pole and completes the latest-clean
+branch under §§22–24. All arguments are written, with ordered-field
+transfer by §14. They do not remove the assumptions \(BF_5\ne0\)
+and \(F_3\not\subset U\), nor address other backward flags or
+establish a general nineteen-stage exclusion.
+
+Together with §21, this removes the quadratic-defect distinction:
+under the original §§4–6 hypotheses, with the latest supported
+position raw and at a clock different from one, \(BF_5\ne0\)
+and \(F_3\not\subset U\) cannot both hold, whether \(d_p\) is zero
+or nonzero.

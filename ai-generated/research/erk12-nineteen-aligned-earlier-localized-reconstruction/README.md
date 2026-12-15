@@ -3568,3 +3568,220 @@ interior living position and becomes a unit-clock spill axis
 after folding. Thus repeated living clocks do not require a
 separate eight-living-stage analysis. Eight distinct living
 clocks are not covered by this reduction.
+
+### Four active late receivers exclude head length four
+
+Consider either eight distinct living clocks, or seven living clocks
+with a raw literal origin. In the second case assume \(\lambda\ne0\)
+in the terminal pencil, or keep the surviving \(\lambda=0\) placement
+of §27. Suppose the last four nonterminal living sites are all
+\(h\)- or \(\sigma\)-active. This condition follows from the quartic
+reverse test when the living clocks are integral above five and
+their nonterminal reflections are units. In both cases
+\(N\cap F_6=V\).
+
+The four active sites are the living \(\sigma\) peer at \(\theta\)
+and the three distinct roots of the cubic \(S\). These clocks are
+all nonzero, including in the surviving \(\lambda=0\) placement.
+Write \(x,y\) for the two earlier nonorigin living clocks in
+physical order, using numerical zero as \(y\) in that last
+placement. Both precede the living pole, and hence the latest
+raw support \(p\). The grade \(2+2+7\) product puts \(h\odot d\)
+in \(L_4\); the three living roots and the supported peer kill
+its polynomial part and then its local part. Also
+\(\sigma\odot d=0\) since \(d\) is constant on the support and
+vanishes at its living peer. Thus \(d\) is supported on silent
+raw axes, and its literal-origin read is zero. Every nonorigin
+silent raw axis is in \(N\cap F_6=V\), hence in \(U\) by locality.
+Consequently \(d\in U\); since \(d_2\ne0\), \(r\le4\). The two
+genuine clock marks of \(f=u+wR(C)\) give \(\deg R\le r-3\)
+and \(r\ge3\), as in §27.
+
+When eight clocks are living, the true marker
+\(G=F(c)-e_{19}/(42b_{19})\), \(F=XD_5\), spans \(F_6/V\).
+Indeed \(F\) does not vanish at all six distinct nonzero
+nonterminal living clocks. The six \(bP_5(C)\) moments and the
+literal origin anchor force all seven other living reads of
+\(G\) to be nonzero. In particular \(F\) is nonzero at \(x,y,\theta\).
+When the literal origin is raw, \(S(0)\ne0\) and \(\theta\ne0\)
+give \(h_1=\sigma_1=0\) by the \(h\)-fit. Thus \(e_1\in E_6\),
+and the sixth spill is \(L(c)-e_1\) from the anchor and six
+moments. The living trace is the line of \(L\), nonzero at every
+nonterminal living clock because \(F,L\) are coprime and
+\(F=\lambda L\) there.
+
+**When \(r=4\), the latest raw pole fits.** We have \(U=\mathbb Kd\).
+The pure \(f^{\odot2}\) is anchored and supported on raws, so
+it belongs to \(N\cap F_6=V\). Write it as \(u_*+wQ(C)\),
+\(\deg Q\le4\). At least seven distinct offpole \(h\)-active raw
+labels are not roots of \(S\): among the eleven nonzero pools
+discard the pole and the three roots. At each such label the
+active stage has \(d=0\) and \(f=S(c)\ne0\), so \(Q=RS\) there.
+The polynomials have degree at most four and agree identically.
+On \(\operatorname{supp}\sigma\) we have \(d=0\), so
+\(f_i^2=S(\theta)f_i\).
+
+If \(f_p\ne0\), then \(f_p=S(\theta)\), and its \(h\)-fit
+gives \(\nu=0\). The tests \(\sigma f=\sigma\mathbf1=0\)
+make the \(\sigma\)-sum within the group \(f=0\) equal to zero.
+This group contains the unique living \(\sigma\)-peer \(\ell\)
+and therefore also a raw peer \(q\) in \(\operatorname{supp}\sigma\).
+Since \(f_p\ne0\) implies \(R(\theta)\ne0\), both peers \(q,\ell\)
+have \(w=d=0\). They agree on the sixth spill \(G\) or \(L(c)-e_1\),
+respectively, because they share a clock and neither is the
+literal origin or terminal. Thus they agree on all of \(E_6\).
+Their coordinate contrast would be local in \(W\) and hence
+a multiple of \(\sigma\), which has nonzero coefficient at
+\(p\notin\{q,\ell\}\). Contradiction. Hence \(f_p=0\).
+
+**Reuse the existing moment tests.** Write \(g=S(c)-f\).
+At the living pole peer, \(h_\ell/\sigma_\ell=h_p/\sigma_p\)
+by \(f_p=f_\ell=0\) and the \(h\)-fit. The whole pole vector of
+\(g\) kills both \(\sigma\) and \(h\): the first by \(\sigma g=0\),
+the second by \(h\odot g=-\nu\sigma\) and the zero \(\sigma\)-sum.
+Subtract its living read and add
+\(S(\theta)(\sigma_\ell/\sigma_p)e_p\). The adjusted raw
+clock-local vector belongs to \(N\cap F_6=V\), hence to \(U\).
+Away from the pole all raw misfits other than the literal
+origin lie on silent axes in \(U\). Thus, after marking by a
+polynomial with factor \(X\) and subtracting in \(U\), the
+only extra raw entry may be at \(p\), later than \(x,y,\theta\).
+
+Use the marks \(X\) and \(X(X-x)\). The correction stays in
+\(U=\mathbb Kd\subset F_2\), so their advances have grades
+at most five and six. The marked inputs vanish before \(x\),
+and before \(x,y\), respectively. Thus
+\[
+ J[XS](x)=0,\qquad
+ \frac{J[X(X-x)S]}{\text{sixth spill trace}}
+           \ \text{is constant on }x,y .
+\]
+With seven living clocks and a raw origin, the trace is \(L\),
+and \((X-x)(X-y)(X-\theta)S\) is proportional to
+\(F-\lambda L\). For \(\lambda\ne0\) these are exactly the
+two conditions excluded by the corresponding pencil test
+in §11. For the surviving \(\lambda=0\) case the first
+condition alone fails: \(x\) and the roots of \(S\) are
+integral above five and \(x\) is a unit there; multiplying
+the primitive of \(XS\) by five leaves its nonzero leading
+term.
+
+With eight living clocks the trace is \(F\) on the interior
+sites. The mark \(X(X-x)(X-y)\) gives zero preceding input
+at all three receivers \(x,y,\theta\). The grade-seven
+correction is in the span of \(F,XF\) there: \(V+CV\) has
+rank seven and no living trace, and \(G,CG\) supply independent
+traces to the paid \(f_7=9\). Thus \(J[X(X-x)(X-y)S]/F\)
+is affine on \(x,y,\theta\). The true \(b\odot g\) quadrature
+on \(0,x,y,\theta,1\) integrates \(SP_8\), giving the hull
+orthogonality for the shared cubic calculation in §§12–13.
+That calculation excludes these three conditions.
+Thus only \(r=3\) remains under the stipulated late activity,
+with no new scalar elimination or unrestricted stage bound.
+
+### The raw-origin pencil leaves at most one quiet late receiver
+
+Retain the seven-living-stage raw-origin case with \(\lambda\ne0\).
+All six nonterminal living clocks are distinct roots of \(F-\lambda L\),
+where \(F=XD_5\), and none equals 0 or 1. In reflected coordinates
+their polynomial is
+\[
+              (X-1)D_5(X)-\lambda L(X).
+\]
+A quiet living site here means \(h_i=\sigma_i=0\); its actual axis
+belongs to \(E_6\). If its reflected clock is \(t\), the genuine
+reverse primitive at grades \(6+k+1\le11\) says that
+\[
+ \sum_{\ell>i} b_\ell A_{\ell i} Q(1-c_\ell)=b_i JQ(t)
+                                \quad (Q\in P_4).
+\]
+In particular the later living clocks, after division by \(t\),
+must support uniform quadrature through degree four. The terminal
+contributes the candidate clock zero. Two or fewer such clocks
+are impossible by the squared hull test with the endpoint factor
+\(X\). With exactly three candidate clocks \(0,r/t,s/t\), the
+monic hull times \(1,X\) shows that \(r/t,s/t\) are the two
+roots of \(10X^2-12X+3\). At any place above five they have
+valuations \(-1,0\), since their sum and product both have
+valuation \(-1\); the unit root reduces to \(4\).
+
+Choose a valuation extending the five-adic valuation to a field
+containing all the scalars (as in §11). If \(\lambda\) has negative
+valuation, rescaling the pencil gives reduction \(L\), with all
+six reflected clocks reducing to \(3\). For integral \(\lambda\)
+the reduction is
+\[
+        (1-2X)^5\bigl((2\bar\lambda-1)X+1-\bar\lambda\bigr).
+\]
+If \(\bar\lambda\ne3\), all reflected clocks are integral,
+and the only possible nonunit reflected clock is a single
+root at zero when \(\bar\lambda=1\). If \(\bar\lambda=3\),
+the reversed polynomial has a unit leading coefficient and
+a simple residue root zero. Hence exactly one reflected
+clock is nonintegral and the other five reduce to \(3\).
+
+None of these cases permits the normalized pair just obtained.
+With all clocks integral, either the receiving clock is a unit,
+so neither ratio is nonintegral, or it is the unique nonunit
+and both ratios are nonintegral. With a single nonintegral
+clock, it cannot be the receiver since then both ratios have
+positive valuation. If it is one of the later clocks, the
+unit ratio reduces to \(3/3=1\), not \(4\).
+Thus the last three nonterminal living sites are always
+\(h\)- or \(\sigma\)-active.
+
+The only possible quiet site among the last four is the earliest
+one, with four later living clocks. Its three later nonterminal
+reflections \(r,s,u\) give the necessary quartic primitive
+identity
+\[
+        M(t;r,s,u)\coloneqq
+              12t^3-15(r+s+u)t^2+20(rs+ru+su)t-30rsu=0 .
+\]
+This confines \(\lambda\) to a fixed finite set. With the monic
+pencil written using the parameter \(v=\lambda/(1-7\lambda)\),
+its roots are those of the reflection of \(F+v(7F-L)\), whose
+leading coefficient is the fixed \(132\). Take the product
+of \(M(t;r,s,u)\) over the six choices of receiving root and
+the ten unordered triples of other roots. This is a polynomial
+in \(v\), by symmetry. The degree-five polynomial \(7F-L\)
+has five simple roots: between consecutive roots of \(L\),
+\(F/L=(X/42)L'/L\) decreases strictly from positive to
+negative infinity because \(L\) has six simple roots in
+\((0,1)\). Thus as \(v\) tends to infinity only one root
+diverges, linearly. It is the receiving root in ten factors
+and a member of the triple in thirty factors, so the degree
+of the product is at most \(10\cdot3+30=60\). At \(v=0\)
+every reflected root is a five-unit and every factor
+reduces to \(2t^3\ne0\). The product is not identically zero.
+
+More precisely, the same quartic test gives only two
+valuation possibilities for this exceptional quiet receiver,
+for each place above five:
+* If \(\bar\lambda=1\), the receiver must be the sole nonunit
+  reflection \(t\), and the three later nonterminal clocks
+  reduce to \(3\). Divide the primitive by \(t^2\). Only its
+  constant term \(-rsu/2\) and highest term \(t^3/5\) can
+  cancel at minimum valuation, so \(v_5(t)=1/3\) and
+  \(t^3/5\) reduces to \(1\). The linear coefficient of the
+  reflected pencil at zero is \(42\lambda-21\), a unit
+  reducing to \(1\), so \(v_5(\lambda-1)=1/3\) and
+  \((\lambda-1)^3/5\) reduces to \(1\).
+* If \(\bar\lambda=3\), the receiver is finite and the sole
+  nonintegral reflection \(w\) must be later. Otherwise the
+  monic quartic either gives the unit-clock reduction or its
+  highest primitive term strictly dominates at the divergent
+  receiver. Divide the quartic by \(-w\); its lower primitive
+  terms now have sum reducing to
+  \(\int_0^3 X(X-3)^2\,dX=81/12\equiv3\pmod5\).
+  Its highest primitive term has valuation \(-v_5(w)-1\).
+  Cancellation forces \(v_5(w)=-1\) and \(5w\equiv1\).
+  The two leading coefficients of the reflected pencil
+  are \(132-924\lambda\) and \(2772\lambda-462\);
+  substituting \(w\), dividing by \(w^5\) and reducing
+  gives \((132-924\lambda)/5\equiv1\). Equivalently
+  \((\lambda-3)/5\) reduces to \(4\).
+
+In all other cases the four-activity hypothesis of the preceding
+argument is automatic. In the exceptional cases the result is a
+finite guard for \(\lambda\), not an exclusion or a new stage bound.

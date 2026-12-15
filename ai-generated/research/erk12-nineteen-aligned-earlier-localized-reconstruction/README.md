@@ -284,3 +284,47 @@ test](../erk12-nineteen-five-pure-localized-spill/README.md#late-clock-fibres-an
 excludes this. A nonzero \(h\)-pool requires at least eleven,
 since \(hP_3\) kills all scalars through degree six. This does
 not exclude the case \(F_3\subseteq U\).
+
+## 7. A clean-slot cap with raw localized accessory
+
+In the genuine-spill form of §6 assume \(\sigma\) is entirely
+raw, \(BF_5\ne0\), and \(F_3\not\subset U\). In the raw
+rank-three case of §4 a nonzero \(d_j\) implies that raw
+support condition: \(d\) is constant on the \(\sigma\)-support
+and \(Bd=0\). We now show there are at most fourteen nonzero
+\(h\)-pools, or thirteen under the constant fit below.
+
+There are at least eleven \(h\)-active labels by §6. Thus
+\(\sigma\) is independent of \(hP_4\) (localization would
+require at least ten other roots). Each additional required
+\(Y\)-mark in \(W=hP_3+\mathbb R\sigma\) drops the allowed
+\(h\)-polynomial degree by one. Its maximal invariant room
+is \(\mathbb R\sigma\), so \(BU=0\) by \(BF_5\subset W\)
+and the raw support. In \(F_5=U+wP_{r-1}\), the \(r-1\)
+paid marks of \(Bw\ne0\) then give
+\(Bw=hP(Y)+\tau\sigma\) with \(P\ne0,\ \deg P\le4-r\).
+Choose a genuine \(f=u_0+wR(Y)\in F_3\setminus U\).
+Its two further marks belong to \(F_5\); comparing on
+the at least \(r+2\) effective labels of the head modulo
+\(U\) gives \(\deg R\le r-3\). Thus \(r=3\) or \(4\), and
+\(PR\ne0\) has degree at most one.
+
+The true \(3+6\) tests give \(h\odot f=hS(Y)+\nu\sigma\)
+in \(W\), with \(\deg S\le3\). On living slots \(Bf=hPR\),
+so every living nonzero \(f_i\) fits \(S(Y_i)\). The fit is nonzero:
+some offpole active label has \(PR\ne0\), so its nonzero
+\(Bf\)-read is living. The living terminal is \(f\)-zero by
+\(Bf\in W\). The [shared cubic clean-slot floor](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting)
+with \(\varphi(X)=S(1-X)\) gives at least four living
+\(f\)-zero slots. Also \(\sigma\) is nonzero, entirely raw,
+and \(\sigma\mathbf1=0\), so it needs at least two physical
+raw slots. Thus there are at most thirteen living \(f\)-nonzero slots.
+
+At a regular label \(PR(y)\ne0\), summing \(Bw=hP+\tau\sigma\)
+over its raw peers gives zero raw \(h\)-pool: \(P(y)\ne0\)
+and the local entirely raw \(\sigma\) has zero total pool.
+Each regular nonzero \(h\)-pool therefore supplies a living
+\(f\)-nonzero slot at its own clock. There is at most one
+exceptional label, so there are **eleven to fourteen nonzero
+\(h\)-pools**; if \(PR\) is constant there are at most
+thirteen. Neither bound closes this localized chart.

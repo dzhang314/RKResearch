@@ -286,3 +286,39 @@ peer. If \(a(\eta)\ne0\), an ordinary-neutral pole column
 reading \(\sigma\) needs a silent living peer by the active
 weight proportionality. Every such nonterminal peer is by 13.
 No existence of that peer or usable column edit is asserted.
+
+## The rational pool cap and the quadratic fit
+
+Keep the nonzero-\(Bd\) assumptions of the pool count. Use the
+[shared clean-slot budget](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting)
+with clean meaning living \(d_i=0\) and fitted meaning living
+\(d_i\ne0\). Both literal endpoints are clean whenever all
+stages are living; the living terminal is always clean.
+For \(g=3\), take \(v=a(Y)d\) and \(\varphi(X)=P(1-X)\).
+The two paid product rows give this fit on every living dirty
+slot. In the extremal four-clean-slot case, each effective
+\(\varphi(c_i)\ne0\). Since \(0=b_i d_i^2=\sigma_i P(Y_i)\)
+on clean slots, they are all \(\sigma\)-silent and their
+literal axes belong to \(E_6\). The first nonzero clean
+receiver is therefore paid, giving at most fourteen dirties.
+
+Whenever \(P/a\) is polynomial of degree at most two, take
+\(g=2,\ v=d,\ \varphi(X)=P(1-X)/a(1-X)\) for the same fit.
+At most one clean numerical label can be \(\sigma\)-active,
+namely the root of \(a\); in the extremal five-clean-slot
+case at least one of the first two nonzero clean receivers
+has literal axis in \(E_6\). The shared budget then gives at
+most thirteen living dirties.
+
+If at least fifteen \(\sigma\)-pools were nonzero, some
+must be at the root of \(a\): every regular nonzero pool
+requires a living dirty slot at its own clock. That active
+root forces \(a\mid P\) by the squared read, triggering the
+quadratic cap, contrary to at least fourteen regular pools.
+Thus there are **twelve to fourteen nonzero pools**, the
+preceding quadratic fit always applies, and there are at
+most thirteen living dirty slots. At fourteen pools the
+exceptional root has nonzero pool, and its thirteen other
+labels each give one distinct living dirty slot. There
+are at least five living clean slots and at most one raw.
+This is an inventory, not an exclusion of the rational chart.

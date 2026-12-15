@@ -172,6 +172,57 @@ In the [exactly-two DIRK14 chart](research/dirk14-m6-coprime-hard-exactly-two-mo
 
 The DIRK quartic and the [ERK terminal cardinal](research/erk12-nine-row-rank-five-eight-terminal-cardinal/README.md#1-determine-the-actual-terminal-model-from-paid-tests) use the same scalar reconstruction. After rescaling the interval to \([0,1]\), the model has the form \(tg(t)\), with \(\deg g\le d-1\). Both proofs annihilate its integrals against all polynomials of degree at most \(d-2\), with weight \(1\) for DIRK and \(1-t\) for the terminal ERK test. For the lower coefficients of \(g\), the first system is a square Cauchy system. In the second, the weighted equations say that the ordinary moments are consecutive and equal. Subtracting every moment from the first reduces this again to a shifted square Cauchy system. The order conditions pay for the divisions in both cases. Thus the leading coefficient fixes the model in each chart; positivity is not needed for this scalar step. The physical tests that earn the moment equations are different, and the chart conclusions still have their original scope.
 
+### A clean-slot budget from polynomial fitting
+
+Take a real strict nineteen-stage tableau of ordinary order twelve
+with a living terminal at clock one. For \(g=2\) or \(3\), suppose
+\(v\in F_g\) and \(0\ne\varphi\in P_g\). Partition the living
+positions into fitted slots with \(v_i=\varphi(c_i)\) and clean
+slots with \(v_i=0\), including the terminal in the clean part.
+The clean quadrature integrates \(\varphi Q\) for every
+\(Q\in P_{11-g}\): subtract the true pure read \(b(Q(c)\odot v)=0\)
+from ordinary quadrature. Put \(k=6-g\). The test \(Q=\varphi H^2\)
+excludes fewer than \(k\) effective clean nodes, where \(H\)
+is their monic hull. With exactly \(k\) nodes, an endpoint
+\(e\in\{0,1\}\) is impossible by \(Q=\varphi(X)(X-e)H_{k-1}(X)^2\)
+of degree at most \(11-g\): its integral has strict sign but
+its numerical read vanishes. Thus the terminal requires at
+least \(k+1\) living clean slots.
+
+Suppose there are \(12+g\) fitted slots. All nineteen stages
+are living, with exactly \(k+1\) clean slots. If the literal
+origin is clean, these are distinct effective nodes including
+both endpoints: \(k\) effective nodes would exclude both endpoints
+and leave only \(k-1\) other slots. The clean hull times \(P_4\)
+is paid (\(k+5=11-g\)). It makes \(\varphi\) times its \(k-1\)
+inner factors orthogonal to \(P_4\) for \(X(1-X)\,dX\). This
+product is nonzero and has degree at most five, so its monic
+form is \(D_5/132\), where
+\[
+ D_5(X)=132X^5-330X^4+300X^3-120X^2+20X-1.
+\]
+The five weighted moments vanish by integrating the monomials.
+In particular \(\deg\varphi=g\). The roots, including the inner
+clean clocks, are integral over \(\mathbb Z_{(5)}\) and are units
+in the resulting integral algebra, since the leading and
+constant coefficients of \(D_5\) are units at 5.
+
+If one of the first \(4-g\) nonzero clean receivers \(t\) in
+physical order has literal axis in \(E_6\), choose a monic mark
+\(M\) of degree \(4-g\) vanishing at 0 and all earlier clean
+clocks. The true grade-four input \(M(c)(\varphi(c)-v)\) is
+zero on every strict predecessor of \(t\). The grade-six axis
+paired with \(F_5\) makes the grade-five read at \(t\) exact
+because its ordinary weight is nonzero. Its primitive
+\(\int_0^t M(X)\varphi(X)\,dX\) must therefore vanish.
+Normalize \(\varphi\) to be monic in this scalar equation.
+The integrand is monic quartic over the finite integral algebra
+of the fixed roots. Multiplying its zero primitive by 5 and
+reducing in any residue field above 5 leaves \(t^5\ne0\).
+This excludes the fitted-slot equality under precisely the
+clean origin and actual receiver conditions, without reducing
+the tableau itself modulo 5.
+
 ### A terminal pairing fixes a two-clock Lobatto lift
 
 Assume real order \(2m\), \(m\ge2\), a zero first row, and a

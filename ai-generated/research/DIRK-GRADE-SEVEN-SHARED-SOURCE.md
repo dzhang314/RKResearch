@@ -276,3 +276,43 @@ The resulting word-only lower bounds at orders 14–20 are
 rings. When a previous rooted proof gives a stronger bound,
 retain it. Do not add its grade-six surplus to this cumulative
 count: that proof may already be paying the same dimension.
+
+### Order fourteen in characteristic zero
+
+The order-fourteen word floor is 19 over characteristic-zero
+fields and nonzero characteristic-zero commutative unital rings.
+Only one extra backward dimension beyond the uniform count is
+needed here.
+
+Trim trailing zero output weights so \(b_s\ne0\), and cancel the
+first actual backward discrepancy
+\(D_1=A^{\mathsf T}b-(I-C)b\) by replacing \(A\) with
+\(A-e_s D_1^{\mathsf T}/b_s\). This preserves the clocks and all
+forward word columns through grade thirteen: the correction kills
+all forward inputs through grade twelve by the word pairing.
+The modified matrix is still lower triangular and has the same
+word order. On the reflected side reverse the indices so the
+primitive is lower triangular.
+
+The true reflected word rank at six is at least five. If
+\(D_2\ne0\), the four strict gains after rank one at grade two
+suffice. If \(D_2=0\), \(D_1=D_2=0\) and the nonzero first
+seed force the first reflected clock and first row to be zero.
+The [signed cubic obstruction, with its characteristic-zero transfer](DIRK14-PRIMITIVE-CORE.md#an-additional-stage-at-every-even-order-from-fourteen)
+then excludes rank four at grade six. Here it applies directly
+to the actual pure word spaces: the first two defects vanish,
+the next four pure ranks would be \(1,2,3,4\), and the genuine
+advances and reflected moments through degree twelve supply
+the six scalar and three head identities in the high-support
+case and the two smaller support tests. No rooted products
+are used in this application.
+
+At \(p=14\) the forward side reaches seven and the reflected
+side reaches six. The new cumulative theorem gives six forward
+directions beyond the endpoint reserve. The reflected rank gives
+five directions, and the [bordered midpoint dimension](DIRK-LINEAR-WORD-BOUND.md#physical-dimensions-at-the-middle)
+pays eight (including the unused initial reserve if the forward
+endpoint row is missing). Thus \(s\ge 8+6+5=19\).
+Localizing the nonzero integers and passing to a maximal residue
+field transfers this separate improvement to characteristic-zero
+rings. No such transfer is asserted for positive characteristic.

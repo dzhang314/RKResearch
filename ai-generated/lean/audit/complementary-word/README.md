@@ -41,8 +41,11 @@ The [orthogonal crossing tests](../../RKCert/ReviewedNative/ACWordComplementaryC
 also admit a one-grade extension in either direction: a literal
 zero first row or an initial block containing every explicit
 clock-zero stage supplies the corresponding rank increment.
-Both generic extensions are checked below; the written 3,828
-schedule is not part of this replay.
+Under both endpoint hypotheses the same path checker now certifies
+**3,828 stages** at word order 256 with at most 78 zero diagonal
+entries over a field. The fixed path earns 3,699 plus the same
+129 from the middle; its last rear move earns zero by monotonicity.
+This certificate does not add an unrestricted or general-ring claim.
 
 Using the corresponding pinned Lean and Mathlib from `ai-generated/lean`:
 

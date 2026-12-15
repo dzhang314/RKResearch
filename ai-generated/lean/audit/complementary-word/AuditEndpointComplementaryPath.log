@@ -1,0 +1,17 @@
+@HasACWordOrder.dirk_stages_of_endpoint_complementary_path : ∀ {K : Type u_1} [inst : Field K] {p s z : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} [inst_1 : NeZero s],
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      4 ≤ p →
+        (zeroDiagonalSites A Finset.univ).card ≤ z →
+          (∀ (k : Fin s), A 0 k = 0) →
+            (∀ (k : Fin s), A k k = 0 → nodes A k = 0 → ∀ l ≤ k, nodes A l = 0) →
+              ∀ {moves : List DirkChargeMove} {g : ℕ},
+                endpointComplementaryPathCredit p z moves 2 ((p - 1) / 2) = some g → (p - 1) / 2 + 2 + g ≤ s
+'_private.AuditEndpointComplementaryPath.0.endpointReceipt' does not depend on any axioms
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stages_of_endpoint_complementary_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditEndpointComplementaryPath.0.order256_z78_endpoint_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -447,8 +447,9 @@ the final reflected clock-one block. No condition on the physical
 last stage is required. The assumption holds, for example, if the
 first row is the only explicit clock-zero stage.
 
-At order 256 with at most 78 zero diagonals, this gives a written
-bound of **3,828 stages**. In the grid coordinates above, take the
+At order 256 with at most 78 zero diagonals, this gives a
+[Lean-checked](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean)
+field bound of **3,828 stages**. In the grid coordinates above, take the
 following paid pairs and connect them by one-grade moves on the
 indicated side:
 

@@ -43,15 +43,36 @@ def DirkChargeMove.paid (p z i j : ℕ) : DirkChargeMove → Bool
   | .rear => dirkPathLayerPaid j
   | .pair => decide (i+(j-2)+max i (j-2)+2 ≤ p ∧ z ≤ i+j)
 
-/-- Replay a proposed path from grade pair (i,j). Reject overspending,
-any unpaid move, or an incorrect final grade pair. -/
-def complementaryPathCredit (p z : ℕ) : List DirkChargeMove → ℕ → ℕ → Option ℕ
+/-- Shared arithmetic replay with one extra admissibility predicate. -/
+def complementaryPathCreditWith (p z : ℕ)
+    (extra : DirkChargeMove → ℕ → ℕ → Bool) : List DirkChargeMove → ℕ → ℕ → Option ℕ
   | [], i, j => if i = p/2 ∧ j = 1+p%2 then some 0 else none
   | m::ms, i, j =>
-    if i+m.frontWidth ≤ p/2 ∧ 1+p%2+m.rearWidth ≤ j ∧ m.paid p z i j = true then
-      (complementaryPathCredit p z ms (i+m.frontWidth) (j-m.rearWidth)).map
+    if i+m.frontWidth ≤ p/2 ∧ 1+p%2+m.rearWidth ≤ j ∧
+        (extra m i j || m.paid p z i j) = true then
+      (complementaryPathCreditWith p z extra ms (i+m.frontWidth) (j-m.rearWidth)).map
         (fun g => g + m.credit z i j)
     else none
+
+/-- Replay a proposed path from grade pair (i,j). Reject overspending,
+any unpaid move, or an incorrect final grade pair. -/
+def complementaryPathCredit (p z : ℕ) : List DirkChargeMove → ℕ → ℕ → Option ℕ :=
+  complementaryPathCreditWith p z (fun _ _ _ => false)
+
+/-- Extra payments available with the two physical endpoint anchors. -/
+def endpointPathExtra (p z : ℕ) (m : DirkChargeMove) (i j : ℕ) : Bool :=
+  match m with
+  | .front => false
+  | .rear => decide (j = 2)
+  | .pair =>
+    let r := j-2
+    decide (1 ≤ i ∧ 1 ≤ r ∧ z ≤ i+j ∧
+      ((r < i ∧ 2*i+r+1 ≤ p) ∨ (i < r ∧ i+2*r+1 ≤ p)))
+
+/-- The same arithmetic replay, also accepting the two unequal-grade
+endpoint pairs and the last zero-credit rear move. -/
+def endpointComplementaryPathCredit (p z : ℕ) : List DirkChargeMove → ℕ → ℕ → Option ℕ :=
+  complementaryPathCreditWith p z (endpointPathExtra p z)
 
 end RKResearch.Certified.Graded.Chronological
 
@@ -80,6 +101,15 @@ private theorem layer_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular
   change F A (j-2+1)+k ≤ F A (j-2+2) ∧ R A b (j-2+1)+k ≤ R A b (j-2+2) at step
   rwa [show j-2+1 = j-1 by omega, show j-2+2 = j by omega] at step
 
+private theorem pair_credit_of_step
+    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) {i j : ℕ}
+    (room : 2 ≤ j) (credit : z ≤ i+j)
+    (step : F A i + R A b (j-2) + i+(j-2)+2 ≤
+      F A (i+2) + R A b (j-2+2) + (zeroDiagonalSites A Finset.univ).card) :
+    F A i + R A b (j-2) + (i+j-z) ≤ F A (i+2) + R A b j := by
+  rw [show j-2+2 = j by omega] at step
+  omega
+
 private theorem move_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
     (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) {i j : ℕ}
     (high : j ≤ (p-1)/2) (m : DirkChargeMove)
@@ -99,21 +129,46 @@ private theorem move_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
     omega
   | pair =>
     have ⟨pay, credit⟩ : i+(j-2)+max i (j-2)+2 ≤ p ∧ z ≤ i+j := of_decide_eq_true paid
-    have step := ho.complementary_two_grade_step ha pay
-    simp only [DirkChargeMove.rearWidth, DirkChargeMove.frontWidth, DirkChargeMove.credit] at rl ⊢
-    change F A i + R A b (j-2) + i+(j-2)+2 ≤ F A (i+2) + R A b (j-2+2) +
-      (zeroDiagonalSites A Finset.univ).card at step
-    rw [show j-2+2 = j by omega] at step
-    omega
+    exact pair_credit_of_step hz (by simp only [DirkChargeMove.rearWidth] at rl; omega) credit
+      (ho.complementary_two_grade_step ha pay)
+
+private theorem endpoint_extra_gain [NeZero s] (ho : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (hz : (zeroDiagonalSites A Finset.univ).card ≤ z)
+    (first : ∀ k, A 0 k = 0)
+    (block : ∀ k : Fin s, A k k = 0 → nodes A k = 0 → ∀ l, l ≤ k → nodes A l = 0)
+    {i j : ℕ} (m : DirkChargeMove) (paid : endpointPathExtra p z m i j = true) :
+    F A i + R A b (j-m.rearWidth) + m.credit z i j ≤ F A (i+m.frontWidth) + R A b j := by
+  cases m with
+  | front => cases paid
+  | rear =>
+    have j2 : j = 2 := of_decide_eq_true paid
+    subst j
+    have mono : R A b 1 ≤ R A b 2 :=
+      Submodule.finrank_mono (Reverse.adjointFlag_le_succ (Reverse.monomialCredit A b) 0)
+    have zero : dirkPathLayer 2 = 0 := by decide +kernel
+    simp only [DirkChargeMove.rearWidth, DirkChargeMove.frontWidth, DirkChargeMove.credit,
+      Nat.reduceSub, zero, Nat.add_zero]
+    exact Nat.add_le_add_left mono _
+  | pair =>
+    have ⟨hi, hr, credit, direction⟩ : 1 ≤ i ∧ 1 ≤ j-2 ∧ z ≤ i+j ∧
+        ((j-2 < i ∧ 2*i+(j-2)+1 ≤ p) ∨ (i < j-2 ∧ i+2*(j-2)+1 ≤ p)) :=
+      of_decide_eq_true paid
+    apply pair_credit_of_step hz (by omega) credit
+    rcases direction with ⟨less, cost⟩ | ⟨less, cost⟩
+    · exact ho.complementary_two_grade_step_of_zero_first_row ha first hr less cost
+    · exact ho.complementary_two_grade_step_of_initial_clock_zero_block ha hi less cost block
 
 private theorem replay_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
-    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) (moves : List DirkChargeMove) :
-    ∀ {i j g}, j ≤ (p-1)/2 → complementaryPathCredit p z moves i j = some g →
+    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) (extra : DirkChargeMove → ℕ → ℕ → Bool)
+    (extraGain : ∀ {i j : ℕ} (m : DirkChargeMove), extra m i j = true →
+      F A i + R A b (j-m.rearWidth) + m.credit z i j ≤ F A (i+m.frontWidth) + R A b j)
+    (moves : List DirkChargeMove) :
+    ∀ {i j g}, j ≤ (p-1)/2 → complementaryPathCreditWith p z extra moves i j = some g →
       F A i + R A b (1+p%2) + g ≤ F A (p/2) + R A b j := by
   induction moves with
   | nil =>
     intro i j g high verify
-    unfold complementaryPathCredit at verify
+    unfold complementaryPathCreditWith at verify
     split at verify
     · rename_i h
       obtain ⟨rfl, rfl⟩ := h
@@ -122,17 +177,35 @@ private theorem replay_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangula
     · contradiction
   | cons m ms ih =>
     intro i j g high verify
-    unfold complementaryPathCredit at verify
+    unfold complementaryPathCreditWith at verify
     split at verify
     · rename_i h
-      cases hr : complementaryPathCredit p z ms (i+m.frontWidth) (j-m.rearWidth) with
+      cases hr : complementaryPathCreditWith p z extra ms (i+m.frontWidth) (j-m.rearWidth) with
       | none => simp [hr] at verify
       | some c =>
         simp only [hr, Option.map_some, Option.some.injEq] at verify
         have next := ih (by omega) hr
-        have step := move_gain ho ha hz high m h.1 h.2.1 h.2.2
+        have step := (Bool.or_eq_true_iff.mp h.2.2).elim
+          (extraGain m) (move_gain ho ha hz high m h.1 h.2.1)
         omega
     · contradiction
+
+private theorem stages_of_complementary_path_with
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
+    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z)
+    (extra : DirkChargeMove → ℕ → ℕ → Bool)
+    (extraGain : ∀ {i j : ℕ} (m : DirkChargeMove), extra m i j = true →
+      F A i + R A b (j-m.rearWidth) + m.credit z i j ≤ F A (i+m.frontWidth) + R A b j)
+    {moves : List DirkChargeMove} {g : ℕ}
+    (verify : complementaryPathCreditWith p z extra moves 2 ((p-1)/2) = some g) :
+    (p-1)/2+2+g ≤ s := by
+  have pay := replay_gain ho ha hz extra extraGain moves le_rfl verify
+  have budget := ho.dirk_stage_lower_of_disjoint_charges ha hp ({()} : Finset Unit)
+    (fun _ => 2) (fun _ => p/2) (fun _ => 1+p%2) (fun _ => (p-1)/2) (fun _ => g)
+    (fun _ _ => ⟨le_rfl, by omega, le_rfl⟩) (fun _ _ => ⟨le_rfl, by omega, le_rfl⟩)
+    (by simp [Set.Pairwise]) (by simp [Set.Pairwise])
+    (fun _ _ => by change g ≤ F A (p/2) - F A 2 + (R A b ((p-1)/2) - R A b (1+p%2)); omega)
+  simpa using budget
 
 /-- Any fixed path accepted by the arithmetic checker gives a stage bound.
 No optimality claim for the path or algorithm for finding one is needed. -/
@@ -140,13 +213,21 @@ theorem HasACWordOrder.dirk_stages_of_complementary_path
     (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
     (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) {moves : List DirkChargeMove} {g : ℕ}
     (verify : complementaryPathCredit p z moves 2 ((p-1)/2) = some g) :
-    (p-1)/2+2+g ≤ s := by
-  have pay := replay_gain ho ha hz moves le_rfl verify
-  have budget := ho.dirk_stage_lower_of_disjoint_charges ha hp ({()} : Finset Unit)
-    (fun _ => 2) (fun _ => p/2) (fun _ => 1+p%2) (fun _ => (p-1)/2) (fun _ => g)
-    (fun _ _ => ⟨le_rfl, by omega, le_rfl⟩) (fun _ _ => ⟨le_rfl, by omega, le_rfl⟩)
-    (by simp [Set.Pairwise]) (by simp [Set.Pairwise])
-    (fun _ _ => by change g ≤ F A (p/2) - F A 2 + (R A b ((p-1)/2) - R A b (1+p%2)); omega)
-  simpa using budget
+    (p-1)/2+2+g ≤ s :=
+  stages_of_complementary_path_with ho ha hp hz (fun _ _ _ => false) (fun _ e => by cases e) verify
+
+/-- A fixed path may also use the two critical endpoint pairs. The
+physical hypotheses are only the zero first row and the initial
+clock-zero block containing every explicit clock-zero stage. -/
+theorem HasACWordOrder.dirk_stages_of_endpoint_complementary_path [NeZero s]
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
+    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z)
+    (first : ∀ k, A 0 k = 0)
+    (block : ∀ k : Fin s, A k k = 0 → nodes A k = 0 → ∀ l, l ≤ k → nodes A l = 0)
+    {moves : List DirkChargeMove} {g : ℕ}
+    (verify : endpointComplementaryPathCredit p z moves 2 ((p-1)/2) = some g) :
+    (p-1)/2+2+g ≤ s :=
+  stages_of_complementary_path_with ho ha hp hz (endpointPathExtra p z)
+    (endpoint_extra_gain ho ha hz first block) verify
 
 end RKResearch.Certified.Graded

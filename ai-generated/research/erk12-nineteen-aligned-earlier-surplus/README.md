@@ -902,3 +902,151 @@ model the shifted Legendre \(L\) as in the preceding
 proof; \(L(c)-e_1\in F_6\) reads 1 at the terminal.
 Thus **two raw stages require \(U\ne0\)**. This argument
 does not exclude one raw or no raws.
+
+## This rational twelve-pool chart needs a nonzero forward core
+
+Keep the real aligned strict width-nineteen ordinary order-twelve
+rational rank-two chart with \(Bd\ne0\), \((f_5,f_6)=(5,7)\),
+\(W=L_5=\sigma P_4(Y)\) and genuine sixth spill. Suppose \(U=0\).
+The preceding argument gives at most one raw, \(Bw=\sigma\),
+\(F_5=wP_4(c)\) and \(V=wP_5(c)\). Thus \(B\) is injective
+on \(F_5\) by the twelve active labels, and the actual
+\(d=wA_0(c)\), where \(A_0(X)=a(1-X)\). Write \(g=u(c)-d\in E_2\)
+for the quadratic fit difference and \(I_j(t)=J[X^ju](t)\).
+
+**Weighted fit.** Either \(A_0\) is constant or it divides \(u\).
+Indeed, if its root \(r\) has \(u(r)\ne0\), let \(\mu_t,\nu_t\)
+be the pools of \(\sigma,\sigma\odot w\). Raws are
+\(\sigma\)-silent and regular active peers fit, so \(\sigma g=0\)
+gives \(u(r)\mu_r=0\). At regular labels
+\(\nu_t=u(t)\mu_t/A_0(t)\). As \(\sigma w=0\), the exceptional
+\(\nu_r\) is minus the sum of these regular pools, which is
+nonzero: the polynomial part of \(u/A_0\) drops by the zero
+moments, and the simple reciprocal moment at \(r\) is nonzero
+by the constant nonzero Cauchy numerator of the twelve
+nonzero \(\mu\)-pools. But the
+[actual rational accessory](#1-two-invariant-gains-and-the-normal-form)
+\(\sigma\) lies in **genuine \(L_4\)** and \(w\odot g\in F_7\)
+by the true \(5+2\) rooted product. Thus the paid \(4+7\)
+pairing gives \(0=\sigma(w\odot g)=u(r)\nu_r\), impossible.
+No raw contributes to this read. If \(A_0\) is constant,
+then \(C^5d\in V\); pairing it with \(\sigma C^4\in W\)
+gives \(\sigma C^9d=0\). At all active slots \(d=u(c)\)
+in that case. A quadratic \(u\) would force moment eleven
+zero, beyond the moments through ten, contradicting
+Vandermonde on twelve nonzero pools.
+
+Every living mismatch (\(g_i\ne0\)) now has \(w_i=0\),
+since at an exceptional root \(u=0=d_i\).
+The clean rule has at least four distinct effective clocks
+by the squared hull times \(u\); in particular there are
+two distinct nonzero living mismatches before the terminal.
+
+**One raw with living origin.** The nonorigin raw axis is
+pure \(F_6\) outside \(V\) as above, giving exact grade-six
+reads at living mismatches. At the first nonzero one \(t\),
+the actual grade-at-most-five \(C^jg\), \(j=1,2,3\), thus
+give \(I_j(t)=Kr^j\) with one possible raw tap clock \(r\).
+If there is no prior nonzero raw misfit, these three
+zero moments kill \(u\) by \(\int_0^t X u(X)^2\,dX\).
+Otherwise the raw-supported \(\Delta=d^{\odot2}-u(c)\odot d\)
+is zero by \(B\)-injectivity; the misfitting raw has \(d=0\),
+and is regular because \(u\ne0\) there, so \(w=0\) there.
+The true \(Cg,C^2g\) clear before that raw and its grade-five
+read gives \(I_1(r)=I_2(r)=0\). This is precisely the earlier
+[calibrated one-tap veto](#exactly-twelve-rational-pools-are-necessary):
+\(I_2(t)-rI_1(t)=I_3(t)-rI_2(t)=0\) would give \(t/r=1\)
+or \(3/4\) and then the nonzero second primitive.
+
+**First two reads in the remaining cases.** With a sole
+raw origin or no raws, take the first two distinct nonzero
+living mismatch clocks \(x,y\), neither literal terminal.
+The actual \(Cg,C^2g\) (grades three and four) clear before
+\(x\). The actual \(C(C-xI)g\) (grade four) clears before
+\(y\), including every earlier \(x\)-peer and all zero
+clocks. The exact grade-five reads give \(I_1(x)=I_2(x)=0\),
+\(I_2(y)=xI_1(y)\). Hence by the same two-read calculation,
+in monic normalization \(u=X^2-6xX/5+3x^2/10\) and \(y=3x/4\).
+Thus \(A_0\) is nonconstant and \(v=u/A_0\) is affine.
+Its root \(\lambda\), distinct from \(x,y\), satisfies
+\(10(\lambda/x)^2-12(\lambda/x)+3=0\).
+
+**Sole raw origin.** The silent raw origin has model \(L=L_6\);
+the actual \(L(c)-e_1\) generates the sixth spill by its
+terminal read. With \(D=D_5\), \(F=XD\), \(T=e_{19}\), the
+terminal model gives
+\[
+ F(c)-kL(c)=wQ(c)+T/(42b_{19})-k e_1,\qquad
+ k=1-1/(42b_{19}),\quad Q\in P_5 .
+\]
+Thus \(F-kL\) vanishes at \(x,y\); on the at least eleven
+regular living dirty labels \(w\) equals \(v\) up to a
+constant, so degree-six comparison gives \(v\mid F-kL\).
+Use the same [5-adic pencil reductions](../erk12-nineteen-aligned-earlier-localized-reconstruction/README.md#the-remaining-two-fits-and-a-shared-two-read-veto)
+on a splitting field of the actual scalars. Five roots
+reduce to 3, with at most one singleton or divergent
+root. As \(y/x=3/4\) has residue 2, both clocks are units
+and one is the singleton (two nonunit or divergent roots
+are impossible). Thus \((\bar x,\bar y)=(3,1)\) or
+\((4,3)\), and \(\bar\lambda=3\) because the singleton
+was used. But the unit-led reduction of the equation for
+\(\lambda/x\) gives \(\overline{\lambda/x}=4\), a contradiction.
+
+**All living: the third read.** Since \(\sigma_1=0\)
+by the pure anchor, the actual \(e_1\in E_6\) has model
+\(M=42b_1(X-1)D+(1-42b_1)L\). Here \((X-1)D=F(1-X)\)
+has integral \(1/42\) and zero moments on \(XP_4\);
+the anchor and ordinary moments determine the model.
+The true pure packets \(\Phi=F(c)-T/(42b_{19})\),
+\(\Psi=M(c)-e_1\) have a nonzero linear combination in \(V\).
+Its scalar polynomial \(P=(\alpha X+\beta)D+\gamma L\)
+is nonzero (\(F(0)=0,M(0)=1\)), vanishes at \(x,y\), and
+is divisible by \(v\) by the same dirty degree comparison.
+So \(P(\lambda)=0\).
+
+The actual \(C^3g\) costs grade five. Its grade-six pure
+advance difference \(A(C^3g)-I_3(c)\) at \(x,y\) has
+negative values \(I_3(x)\) and \(I_3(y)-x^2I_1(y)\):
+strictness clears before \(x\), and before \(y\) all
+surviving taps are at \(x\), where \(C^3g=x^2 Cg\).
+These two positive-sign expressions are
+\(x^6/600\) and \(351x^6/204800\) in the monic
+normalization. Since \(V\) vanishes at both receivers
+and \(F_6/V\) is a line, \(\Phi\) has that same trace
+ratio, giving \(F(y)=(1053/1024)F(x)\) without division
+by \(F(x)\) or a tap.
+
+Extend \(v_{13}\) to the actual coefficients and roots.
+The denominator 1024 is a unit. Dividing the last equality
+by \(x\ne0\), the polynomial \(sD(sx)-(1053/1024)D(x)\),
+\(s=3/4\), has unit leader at 13 and reduces to \(sD(sx)\).
+Thus \(x,y\) are integral and \(D(\bar y)=0\), so both
+are units. The ratio \(\delta=\lambda/x\) is integral
+by its quadratic. Since \(\bar x=10\bar y\) and
+\(\bar\lambda=10\bar y\bar\delta\), the following exact
+remainders on the three irreducible factors of \(D/2\)
+modulo 13 suffice:
+\[
+\begin{array}{c|ccc}
+ &X+6&X^2+4X+6&X^2-6X-2\\ \hline
+ L(X)&-6&3-6X&6X-3\\
+ D(10X)&-2&-2X-2&-6\\
+ \operatorname{Res}_Z(D(10XZ),10Z^2-12Z+3)&-6&-4X&2X-1
+\end{array}
+\]
+The last row follows by reducing \(D(10XZ)\) to \(A+BZ\)
+using \(Z^2=9Z+1\), and taking \(10^5(A^2+9AB-B^2)\).
+Thus \(L(\bar y),D(\bar x),D(\bar\lambda)\ne0\).
+Scale \((\alpha,\beta,\gamma)\) by a coefficient of
+minimum valuation. Now \(P(y)=0\) forces \(\bar\gamma=0\),
+and \(P(x)=P(\lambda)=0\) makes the remaining line
+zero (the residues are distinct since \(\bar\delta\ne1\)).
+This contradicts the normalization and excludes the
+all-living case as well.
+
+The actual invariant core \(U\) is therefore nonzero
+in this rational twelve-pool chart with \(Bd\ne0\).
+In particular there is at least one raw, since \(BU=0\)
+by genuine weighted localization (no nonzero clock-local
+row in \(\sigma P_4\) on twelve active labels). Other
+rational and localized charts are not covered here.

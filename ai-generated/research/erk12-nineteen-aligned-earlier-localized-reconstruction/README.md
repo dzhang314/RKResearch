@@ -1391,6 +1391,59 @@ are integral 5-units and \(\bar\lambda=-\bar x\), impossible
 by the no-opposite-roots test in §12. The coprime quadratic
 and cubic fits are excluded by §§12 and 13 respectively.
 
+### Coefficient fields for the eleven-pool implication
+
+The same implication holds over **every ordered coefficient field**, with
+exactly the width-nineteen localized hypotheses of §§8 and 14. It is a
+transfer of the real theorem, not a transfer of its valuation proof.
+
+There are finitely many rooted trees through order twelve. For a tree
+\(\tau\), its actual stage column \(\Phi_\tau(A)\) is polynomial in \(A\);
+its scalar model \(p_\tau\in\mathbb Q[X]\) comes from \(1\) at the leaf
+and the product of the zero-based primitives of the children at each
+root. The ordinary conditions \(b\Phi_\tau=\int_0^1 p_\tau\) have
+rational coefficients. At grade \(g\), fix a rational basis of the kernel
+of the finite linear map sending the formal \(\tau\) of size at most
+\(g+1\) to \(p_\tau\). Applying the actual stage evaluation to
+that basis gives a polynomial matrix \(M_g\) spanning the genuine
+\(F_g\) over any characteristic-zero field \(\mathbb K\). The actual backward \(L_j\) are likewise
+spanned by the polynomial rows \(\ell_i\omega(A,Y)\) for words of
+length \(\lvert\omega\rvert\le j-i\), where \(\ell_i=bY^{i-1}A-bY^i/i\).
+In particular \(h=2\beta A-\beta Y=2\ell_2\) is the original row,
+with \(c=A\mathbf1,\ C=\operatorname{diag}(c),\ Y=I-C,\ \beta=bA=bY\).
+
+Thus strictness, alignment, the ranks of \(F_5,F_6,L_3\) and the
+six-dimensional \(F_5+CF_5\), and the actual localized spans
+\(L_4=hP_2+\mathbb K\sigma,\ L_5=hP_3+\mathbb K\sigma\)
+(with reflected marks \(Y\)) are polynomial and minor predicates. The local accessory has
+\(\sigma\ne0,\ \sigma\notin hP_3,\ \sigma Y=\eta\sigma\).
+A finite disjunction over \(p=1,\ldots,19\) specifies its last
+physical support and \(b_p=0,\ c_p\ne1,\ (Ac-c^{\odot2}/2)_p\ne0\).
+The invariant core is the largest \(C\)-invariant subspace of
+\(F_5\) (a nonzero quotient head reaches the missing next degree).
+By Cayley–Hamilton it is precisely
+\[
+                U=\{u:\ C^j u\in F_5\quad (0\le j\le18)\}.
+\]
+Thus \(BF_5\ne0\) says \(BM_5\ne0\), and \(F_3\not\subset U\)
+says some \([M_5\mid C^jM_3]\) has rank greater than \(M_5\), with
+\(B=\operatorname{diag}(b)\). A partition of the nineteen indices by
+equality of \(c_i\) expresses the at-least-five active \(h\)-labels and
+the nonzero original \(h\)-pool count: on a block \(S\) the pool is
+\(\sum_{i\in S}h_i\). All these predicates survive field extension.
+
+Clear the fixed rational denominators in characteristic zero,
+retaining the explicit nonvanishing tests. A counterexample with
+its \(\sigma,\eta\) would solve one finite existential formula,
+with no fixed numerical real parameter. It has no solution over
+\(\mathbb R\) by §14. The width-eighteen exclusion is used in
+that real proof, not added as a hypothesis of the transfer.
+By [completeness of real closed fields](../erk12-twenty-coefficient-domains/README.md#transfer-of-the-bounds)
+it has no solution in the real closure of an ordered field, and hence
+none in the field itself. This does not address unordered fields or
+the distinct rational-pole form \(\sigma(Y-\eta I)=\lambda h\) with
+\(\lambda\ne0\), and it asserts no existence at eleven pools.
+
 ## 15. Five raws and the origin read on the neutral room
 
 Keep §14, take \(r=3\) and five actual raw stages, and let

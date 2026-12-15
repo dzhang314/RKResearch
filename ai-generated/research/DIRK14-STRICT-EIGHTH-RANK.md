@@ -399,3 +399,17 @@ is at most **6**. This restricts the indicated normalized chart;
 it is not a width-20 exclusion.
 
 If the last zero weight is at row 7, its tap is at row 8; the above pure escape gives \(F_6|_{1:7}\) rank six, so \(F_6\) also restricts injectively through row 11 and the supported-model cut gives \(\operatorname{rank} E_6|_{1:11}=11\).
+
+### Six ordinary-live clocks through row 11
+
+In the normalized real width-20 lower triangular terminal-one \(C(2)\) chart of ordinary order 14 with \(b_{20}\ne0,\ c_{20}=1,\ t=19,\ (f_6,f_7)=(6,7)\), take the one- or two-zero ordinary weight mask with last zero weight at row 7. Then the first eleven rows contain **at least six distinct clocks of individually nonzero ordinary weights**. If any zero-weight clock in these rows has no live occurrence there, there are **at least seven distinct physical clocks**. No assertion about the signs or sums of a live clock's weights is made.
+
+Use the [supported-rank conclusion](#a-grade-six-supported-model-cut) and the [ordinary weight mask](#a-live-anchor-constrains-the-ordinary-weight-mask): \(E_6\) has full row rank on \(Q=1{:}11\), and each ordinary zero-weight axis is in \(F_6\) (both axes in the two-zero case). Let \(Z\) be these \(z\) zero-weight indices and \(L=Q\setminus Z\). Then \(E_6|_L\) and \(E_7|_L\) both have dimension \(11-z\), whereas \(F_6|_L\) and \(F_7|_L\) have ranks at most \(6-z,7-z\) from the literal axes in the restriction kernels. At most four live labels is therefore impossible by the scalar-plus-pure decomposition.
+
+Suppose there are five live labels. Let \(S_L\) be all clock functions on \(L\), and \(R\) the monic hull of the five labels. Both \(\mathcal P_6(c)|_L\) and \(\mathcal P_7(c)|_L\) equal \(S_L\), so
+\[
+ \dim(F_7|_L\cap S_L)\le (7-z)+5-(11-z)=1.
+\]
+For \(P=R,XR\), the input \(P(c)\) agrees throughout the entire leading crop \(Q\) with \(\sum_{j\in Z}P(c_j)\mathbf e_j\in F_6\). Lower triangularity gives the same \(A\)-read on \(Q\), and this read belongs to \(F_7|_Q\). The true primitive defect \(A P(c)-(JP)(c)\in F_7\) is paid because \(\deg P\le6\). Thus both \(JR\) and \(J(XR)\) evaluated on \(L\) lie in \(F_7|_L\cap S_L\). They are independent there: a vanishing combination would have five double roots, since its derivative is \((a+bX)R\), in degree at most seven. This contradicts the rank-one bound.
+
+The argument uses the normalized physical \(A\) on the whole leading crop, not a tableau formed by deleting its zero-weight rows. Six physical clocks would all have to appear on live rows of \(Q\); an unconditional seventh clock, the row-12 rank, and the width-20 chart remain open.

@@ -355,40 +355,52 @@ from grade \(j\), its image under \(A\) is available in every grade
 the grade multiplier. At any grade we may erase coordinates whose
 axes are already available **in that grade**.
 
-**Stages 7–15 by grade 12.** Use
+**Stages 7–15 and 17 by grade 10.** Use the difference between
+extension of the grade-\(n-1\) bush and the grade-\(n\) bush:
 \[
-  \mathbf u\coloneqq A\mathbf e_2,\quad
-  \mathbf v\coloneqq A\mathbf e_3,\quad
-  \mathbf w\coloneqq 6A\mathbf c^{\odot5}-\mathbf c^{\odot6}. \tag{9}
+  \mathbf q_n\coloneqq (n-1)A\mathbf c^{\odot(n-2)}-\mathbf c^{\odot(n-1)} .
+  \tag{9}
 \]
-All three vanish from stage 16 on. The first two are available from
-grade 8; the third is a difference of two grade-seven columns. Why
-include it? At stages 7 and 15 the clock is one and
+We need more than clock powers of the first five known columns of
+\(A\). At stages 7 and 15 the clock is one and
 \[
   21a_{15,j}=29a_{7,j}\pmod {31}\qquad(2\le j\le6).
 \]
-Thus no number of clock powers applied just to these five columns of
-\(A\) can separate the two stages in characteristic 31.
+Thus those columns and all their clock powers cannot separate these
+two stages in characteristic 31.
 
-At grade 12 erase stages 1–6. On stages 7–15 take the eight columns
-\(C^j\mathbf u,C^j\mathbf v\) for \(0\le j\le3\), and append in turn
-\(C^4\mathbf u,C^4\mathbf v,C^5\mathbf w\). The three determinants
-have reduced numerators with gcd \(3^{11}\). Every denominator is a
-unit, so these determinants generate the unit ideal. The adjugate
-of each square matrix produces each axis times its determinant;
-Bézout's identity gives the axes themselves without dividing by 31.
+At grade 10 the six vectors \(C^jA\mathbf e_i\) for \(i=5,6\) and
+\(0\le j\le2\) are available by extending the axes at grades
+\(9-j\) before applying the clock powers. Also take
+\(C^3\mathbf q_7,C^2A\mathbf q_7,C^3A\mathbf q_6\).
+In turn append \(C^2\mathbf q_8\) and \(C^2A^2\mathbf q_6\).
+These vectors all belong to grade ten and vanish outside stages
+1–15 and 17. Erase the known axes 1–6. The two determinants on
+stages 7–15 and 17 have reduced numerators with gcd \(125\).
+All denominators are units. The adjugates produce every axis times
+each determinant; Bézout's identity gives the axes themselves.
+No stage-16 axis is used.
 
-**Stages 17–21.** At grade 13, modulo the known axes 7–15,
+Over a nonzero ring inverting the factorial, grade ten is sharp for
+stages 8–15. At grade nine,
 \[
- A\left(\tfrac{16}{15}\mathbf e_8
- -\tfrac{75}{136}(\mathbf e_9+\mathbf e_{10})
- -2400\mathbf e_{11}-\tfrac{64}{315}\mathbf e_{15}\right)=\mathbf e_{17}.
+ \begin{aligned}
+ -176975z_7+162000z_8&+139264(z_9+z_{10})-8z_{11}\\
+  &-137781(z_{12}+z_{13})-8z_{14}+189000z_{15}=21000z_* .
+ \end{aligned}
 \]
-In particular, no stage-16 axis is used. The column \(A\mathbf e_{17}\)
-is supported on stages 18–21, with entries
+The replay verifies this homogeneous equation on the grade-nine word span.
+All coefficients on stages 8–15 are units after inverting \(18!\),
+and persistence rules out earlier appearances as well. This also
+proves sharpness for stage 7 over the rationals, but its coefficient
+need not be a unit in the target ring. It does not address the
+earliest grade of stage 17.
+
+**Stages 18–21 by grade 14.** The column \(A\mathbf e_{17}\) is
+supported on stages 18–21, with entries
 \((-64/729,64/729,-768/78125,14080/729)\) at clocks
 \((1/3,2/3,4/5,-1/3)\). All entries and pairwise clock differences
-are units. Interpolating over grades 14–17 gives all four axes.
+are units. Interpolating over grades 11–14 gives all four axes.
 
 **Stages 22–26, only for order 20.** The combinations
 \[
@@ -396,8 +408,8 @@ are units. Interpolating over grades 14–17 gives all four axes.
  \mathbf y_j\coloneqq A(\mathbf e_j-r_j\mathbf e_{21})
  \quad(18\le j\le20) \tag{10}
 \]
-vanish outside stages 22–26. Use the three columns at grade 19
-and the \(C\)-images of the first two from grade 18. The absolute
+vanish outside stages 22–26. Use the three columns at grade 16
+and the \(C\)-images of the first two from grade 15. The absolute
 determinant on these five stages is \(3^6 5^8 7^4 11/2^{25}\), a unit.
 
 The [replay](check_leaf_axes.py) checks the support identities and

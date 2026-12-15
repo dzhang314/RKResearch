@@ -54,3 +54,28 @@
 '_private.AuditEndpointComplementaryPath.0.order256_z78_endpoint_tail' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+@HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path_ring : ∀ {p s z : ℕ} {R : Type u_1} [inst : CommRing R]
+  [Nontrivial R] {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      4 ≤ p →
+        ∀ (S : Finset (Fin s)),
+          (∀ i ∉ S, IsUnit (A i i)) →
+            S.card ≤ z →
+              ∀ {forwardCap reverseCap : ℕ},
+                (∀ (i : Fin s),
+                    ¬IsUnit (A i i) →
+                      ¬IsUnit (nodes A i - 1) →
+                        (endpointTailClockValues (reflectedClock A) fun x => i < x).card ≤ forwardCap) →
+                  (∀ (i : Fin s),
+                      ¬IsUnit (A i i) →
+                        ¬IsUnit (nodes A i) → (endpointTailClockValues (nodes A) fun x => x < i).card ≤ reverseCap) →
+                    ∀ {moves : List DirkChargeMove} {g : ℕ},
+                      endpointTailComplementaryPathCredit p z forwardCap reverseCap moves 2 ((p - 1) / 2) = some g →
+                        (p - 1) / 2 + 2 + g ≤ s
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditEndpointComplementaryPath.0.order256_nonunit78_endpoint_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

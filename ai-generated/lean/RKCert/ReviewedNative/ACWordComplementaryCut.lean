@@ -151,9 +151,30 @@ theorem complementary_overlap_explicit (ha : A.IsLowerTriangular)
   exact live (by rw [z, mul_zero])
 
 /-- Distinct nonzero oriented clocks on one side of the crossing. -/
-noncomputable def endpointTailClocks (r : Fin s → K) (side : Fin s → Prop) : Finset K := by
+noncomputable def endpointTailClockValues {ι R : Type*} [Fintype ι] [Zero R]
+    (r : ι → R) (side : ι → Prop) : Finset R := by
   classical
   exact ((Finset.univ.filter side).image r).erase 0
+
+/-- Field interface for the chronological clock sets. -/
+noncomputable def endpointTailClocks (r : Fin s → K) (side : Fin s → Prop) : Finset K :=
+  endpointTailClockValues r side
+
+/-- A zero-preserving map can identify clocks or move them to the
+excluded endpoint, but cannot introduce new off-endpoint clocks. -/
+theorem endpointTailClockValues_card_map_le {ι R L : Type*} [Fintype ι] [Zero R] [Zero L]
+    (f : R → L) (zero : f 0 = 0) (r : ι → R) (side : ι → Prop) :
+    (endpointTailClockValues (f ∘ r) side).card ≤ (endpointTailClockValues r side).card := by
+  classical
+  have cover : endpointTailClockValues (f ∘ r) side ⊆ (endpointTailClockValues r side).image f := by
+    intro x hx
+    rw [endpointTailClockValues] at hx ⊢
+    obtain ⟨live, source⟩ := Finset.mem_erase.mp hx
+    obtain ⟨i, hi, eq⟩ := Finset.mem_image.mp source
+    have ni : r i ≠ 0 := fun z => live (eq.symm.trans (by change f (r i) = 0; rw [z, zero]))
+    exact Finset.mem_image.mpr ⟨r i,
+      Finset.mem_erase.mpr ⟨ni, Finset.mem_image.mpr ⟨i, hi, rfl⟩⟩, eq⟩
+  exact (Finset.card_le_card cover).trans Finset.card_image_le
 
 /-- Count distinct non-clock-one values strictly after each explicit
 clock-one stage. Reflection preserves distinctness. -/

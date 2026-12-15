@@ -63,3 +63,19 @@ private theorem order256_z78_endpoint_tail {K : Type*} [Field K] {s : ℕ}
 #print axioms endpointTailReceipt
 #print axioms HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path
 #print axioms order256_z78_endpoint_tail
+
+private theorem order256_nonunit78_endpoint_tail {R : Type*} [CommRing R] [Nontrivial R]
+    {s : ℕ} {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
+    (ho : HasACWordOrder 256 A b) (ha : A.IsLowerTriangular)
+    (S : Finset (Fin s)) (units : ∀ i ∉ S, IsUnit (A i i)) (hz : S.card ≤ 78)
+    (forward : ∀ i : Fin s, ¬ IsUnit (A i i) → ¬ IsUnit (nodes A i - 1) →
+      (endpointTailClockValues (reflectedClock A) (i < ·)).card ≤ 104)
+    (reverse : ∀ i : Fin s, ¬ IsUnit (A i i) → ¬ IsUnit (nodes A i) →
+      (endpointTailClockValues (nodes A) (· < i)).card ≤ 105) :
+    3828 ≤ s :=
+  ho.dirk_stages_of_endpoint_tail_complementary_path_ring ha (by decide) S units hz
+    forward reverse endpointTailReceipt
+
+#check @HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path_ring
+#print axioms HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path_ring
+#print axioms order256_nonunit78_endpoint_tail

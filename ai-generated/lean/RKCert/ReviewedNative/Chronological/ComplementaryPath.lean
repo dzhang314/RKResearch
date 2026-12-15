@@ -275,6 +275,11 @@ theorem HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path
         ho.complementary_two_grade_step_of_reverse_endpoint_tail ha positive less pay
           (fun i explicit clock => (reverse i explicit clock).trans room))) verify
 
+private theorem endpoint_clock_map {R L : Type*} [CommSemiring R] [CommSemiring L]
+    {A : Matrix (Fin s) (Fin s) R} (f : R →+* L) (i : Fin s) :
+    nodes (A.map f) i = f (nodes A i) := by
+  simp [nodes, Matrix.mulVec_apply_eq_sum, map_sum]
+
 /-- An explicit clock-zero stage in a field image cannot be outside the
 zero prefix: the unit diagonal or unit clock there would survive. -/
 theorem initial_clock_zero_block_map_of_unit_tail {R : Type*} {L : Type*}
@@ -284,14 +289,22 @@ theorem initial_clock_zero_block_map_of_unit_tail {R : Type*} {L : Type*}
     (later : ∀ i : Fin s, cut ≤ i.val → IsUnit (A i i) ∨ IsUnit (nodes A i)) :
     ∀ i : Fin s, (A.map f) i i = 0 → nodes (A.map f) i = 0 →
       ∀ j, j ≤ i → nodes (A.map f) j = 0 := by
-  have clock_map (i : Fin s) : nodes (A.map f) i = f (nodes A i) := by
-    simp [nodes, Matrix.mulVec_apply_eq_sum, map_sum]
   intro i hd hc j hj
   have inside : i.val < cut := lt_of_not_ge fun hi =>
     (later i hi).elim (fun d => (d.map f).ne_zero hd)
-      (fun c => (c.map f).ne_zero ((clock_map i).symm.trans hc))
+      (fun c => (c.map f).ne_zero ((endpoint_clock_map f i).symm.trans hc))
   have le : j.val ≤ i.val := hj
-  rw [clock_map, initial j (lt_of_le_of_lt le inside), map_zero]
+  rw [endpoint_clock_map, initial j (lt_of_le_of_lt le inside), map_zero]
+
+private theorem unit_guarded_endpoint_tail_map {R L : Type*} [CommSemiring R] [Field L]
+    {A : Matrix (Fin s) (Fin s) R} (f : R →+* L)
+    (r : Fin s → R) (side : Fin s → Fin s → Prop) {cap : ℕ}
+    (count : ∀ i, ¬ IsUnit (A i i) → ¬ IsUnit (r i) →
+      (endpointTailClockValues r (side i)).card ≤ cap)
+    (i : Fin s) (diag : (A.map f) i i = 0) (clock : (f ∘ r) i = 0) :
+    (endpointTailClockValues (f ∘ r) (side i)).card ≤ cap :=
+  (endpointTailClockValues_card_map_le f (map_zero f) r (side i)).trans
+    (count i (fun u => (u.map f).ne_zero diag) (fun u => (u.map f).ne_zero clock))
 
 section Ring
 
@@ -316,6 +329,41 @@ theorem HasACWordOrder.dirk_stages_of_endpoint_complementary_path_ring [NeZero s
     order.dirk_stages_of_endpoint_complementary_path tri hp (cap.trans hz)
       (fun k => by change f (A 0 k) = 0; rw [first, map_zero])
       (initial_clock_zero_block_map_of_unit_tail f initial later) verify)
+
+/-- The directional clock caps survive residue descent. Count only at
+stages where both the diagonal and the relevant clock offset are
+nonunits; a unit in either position prevents the image crossing. -/
+theorem HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path_ring
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
+    (S : Finset (Fin s)) (units : ∀ i ∉ S, IsUnit (A i i)) (hz : S.card ≤ z)
+    {forwardCap reverseCap : ℕ}
+    (forward : ∀ i : Fin s, ¬ IsUnit (A i i) → ¬ IsUnit (nodes A i - 1) →
+      (endpointTailClockValues (reflectedClock A) (i < ·)).card ≤ forwardCap)
+    (reverse : ∀ i : Fin s, ¬ IsUnit (A i i) → ¬ IsUnit (nodes A i) →
+      (endpointTailClockValues (nodes A) (· < i)).card ≤ reverseCap)
+    {moves : List DirkChargeMove} {g : ℕ}
+    (verify : endpointTailComplementaryPathCredit p z forwardCap reverseCap
+      moves 2 ((p-1)/2) = some g) :
+    (p-1)/2+2+g ≤ s := by
+  refine ho.of_field_images_of_unit_diagonal_off ha S units (fun _ _ f order tri cap => ?_)
+  have direct : nodes (A.map f) = f ∘ nodes A := funext (endpoint_clock_map f)
+  have reflected : reflectedClock (A.map f) = f ∘ reflectedClock A := by
+    funext i
+    simp [reflectedClock, direct]
+  refine order.dirk_stages_of_endpoint_tail_complementary_path tri hp (cap.trans hz) ?_ ?_ verify
+  · intro i diag clock
+    change (endpointTailClockValues (reflectedClock (A.map f)) (i < ·)).card ≤ forwardCap
+    rw [reflected]
+    refine unit_guarded_endpoint_tail_map f (reflectedClock A) (fun i j => i < j)
+      (fun j dj rj => forward j dj (fun u => rj (by simpa [reflectedClock] using u.neg)))
+      i diag ?_
+    rw [← reflected]
+    simp [reflectedClock, clock]
+  · intro i diag clock
+    change (endpointTailClockValues (nodes (A.map f)) (· < i)).card ≤ reverseCap
+    rw [direct]
+    exact unit_guarded_endpoint_tail_map f (nodes A) (fun i j => j < i) reverse i diag
+      (by rw [← direct]; exact clock)
 
 end Ring
 

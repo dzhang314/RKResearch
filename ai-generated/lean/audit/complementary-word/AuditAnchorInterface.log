@@ -1,0 +1,24 @@
+RKResearch.Certified.Graded.exists_weighted_clock_reflection.{u_2, u_3} {ι : Type u_2} {R : Type u_3} [CommRing R]
+  {n : ℕ} (c m : ι → R) (a : Fin (n + 1) → R) : ∃ v, ∑ k, v k • (m * (1 - c) ^ ↑k) = ∑ k, a k • (m * c ^ ↑k)
+RKResearch.Certified.Graded.Reverse.LastActive.dirk_primitiveBack_tail.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} {t : Fin s} (L : LastActive b t) (ha : A.IsLowerTriangular)
+  (h₁ : reflectedStageRow A b 0 = 0) (h₂ : reflectedStageRow A b 1 = 0) (n : ℕ) : primitiveBack A b n ≤ tailZero t
+RKResearch.Certified.Graded.Reverse.LastActive.dirk_primitiveBack_tail_of_explicit_one.{u_1} {K : Type u_1} [Field K]
+  {s : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} {t : Fin s} (L : LastActive b t) (ha : A.IsLowerTriangular)
+  (diagonal : A t t = 0) (clock : nodes A t = 1) (n : ℕ) : primitiveBack A b n ≤ tailZero t
+RKResearch.Certified.Graded.Reverse.LastActive.dirk_reverseWordDefect_tail_of_explicit_one.{u_1} {K : Type u_1}
+  [Field K] {s : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} {t : Fin s} (L : LastActive b t)
+  (ha : A.IsLowerTriangular) (diagonal : A t t = 0) (clock : nodes A t = 1) (n : ℕ) :
+  reverseWordDefect A b n ≤ tailZero t
+'RKResearch.Certified.Graded.exists_weighted_clock_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.LastActive.dirk_primitiveBack_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.LastActive.dirk_primitiveBack_tail_of_explicit_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.LastActive.dirk_reverseWordDefect_tail_of_explicit_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

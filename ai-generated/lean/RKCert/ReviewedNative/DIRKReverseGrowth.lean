@@ -109,10 +109,9 @@ theorem dirk_transpose_tail {t : Fin s} (ha : A.IsLowerTriangular)
   · rw [Matrix.transpose_apply,ha ji,zero_mul]
   · rw [mem_tailZero.mp hv j (hi.trans (le_of_not_gt ji)),mul_zero]
 
-theorem LastActive.dirk_primitiveBack_tail {t : Fin s} (L : LastActive b t)
-    (ha : A.IsLowerTriangular) (h₁ : reflectedStageRow A b 0 = 0)
-    (h₂ : reflectedStageRow A b 1 = 0) (n : ℕ) : primitiveBack A b n ≤ tailZero t := by
-  have yt := L.dirk_reflected_zero ha h₁ h₂
+private theorem LastActive.dirk_primitiveBack_tail_of_seed {t : Fin s} (L : LastActive b t)
+    (ha : A.IsLowerTriangular) (yt : reflectedClock A t = 0)
+    (seed : reflectedStageRow A b 0 ∈ tailZero t) (n : ℕ) : primitiveBack A b n ≤ tailZero t := by
   have wt (k : ℕ) : reflectedStageWeight A b (k+1) ∈ tailZero t := by
     apply mem_tailZero.mpr
     intro i hi
@@ -121,7 +120,7 @@ theorem LastActive.dirk_primitiveBack_tail {t : Fin s} (L : LastActive b t)
     · simp [reflectedStageWeight,yt]
   have seeds (k : ℕ) : reflectedStageRow A b k ∈ tailZero t := by
     cases k with
-    | zero => rw [h₁]; exact Submodule.zero_mem _
+    | zero => exact seed
     | succ k =>
       change ((k+1+1:ℕ):K) • mat A.transpose (reflectedStageWeight A b (k+1)) -
         reflectedStageWeight A b (k+1+1) ∈ tailZero t
@@ -140,5 +139,28 @@ theorem LastActive.dirk_primitiveBack_tail {t : Fin s} (L : LastActive b t)
     · apply Submodule.span_le.mpr
       rintro _ ⟨k,rfl⟩
       exact seeds k.val
+
+theorem LastActive.dirk_primitiveBack_tail {t : Fin s} (L : LastActive b t)
+    (ha : A.IsLowerTriangular) (h₁ : reflectedStageRow A b 0 = 0)
+    (h₂ : reflectedStageRow A b 1 = 0) (n : ℕ) : primitiveBack A b n ≤ tailZero t :=
+  L.dirk_primitiveBack_tail_of_seed ha (L.dirk_reflected_zero ha h₁ h₂)
+    (by rw [h₁]; exact Submodule.zero_mem _) n
+
+/-- An explicit last live stage at clock one kills the whole closed tail
+of every actual reverse defect. No global seed vanishing is needed. -/
+theorem LastActive.dirk_primitiveBack_tail_of_explicit_one {t : Fin s} (L : LastActive b t)
+    (ha : A.IsLowerTriangular) (diagonal : A t t = 0) (clock : nodes A t = 1)
+    (n : ℕ) : primitiveBack A b n ≤ tailZero t := by
+  have yt : reflectedClock A t = 0 := by simp [reflectedClock, clock]
+  refine L.dirk_primitiveBack_tail_of_seed ha yt (mem_tailZero.mpr fun i hi => ?_) n
+  rcases lt_or_eq_of_le hi with lt | rfl
+  · have m := transpose_mat_pivot ha i (reflectedStageWeight A b 0)
+      (fun j hj => by simp only [reflectedStageWeight, L.after j (lt.trans hj), zero_mul])
+    change ((0+1:ℕ):K) * mat A.transpose (reflectedStageWeight A b 0) i -
+      reflectedStageWeight A b 1 i = 0
+    rw [m]
+    simp [reflectedStageWeight, L.after i lt]
+  · rw [L.dirk_seed_value ha 0, diagonal, yt]
+    simp
 
 end RKResearch.Certified.Graded.Reverse

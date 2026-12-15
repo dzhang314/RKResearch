@@ -3,13 +3,14 @@ module
 public import RKCert.ReviewedNative.ACWordDIRKUniform
 public import RKCert.ReviewedNative.ComplementaryMoments
 
+import Mathlib.Algebra.Polynomial.OfFn
 import Lean.Elab.Tactic.Omega
 
 @[expose] public section
 
 /-! # A split reflected primitive on the physical word spaces
 
-Both scalar models use powers of 1−x. Their remainders are actual forward
+The scalar models use either c or 1−c. Their remainders are actual forward
 word differences and the adjoint flag, not assumed moment identities. -/
 
 namespace RKResearch.Certified.Graded
@@ -26,6 +27,42 @@ noncomputable def reverseWordDefect (A : Matrix (Fin s) (Fin s) K) (b : Fin s �
     ℕ → Submodule K (Fin s → K)
   | 0 => ⊥
   | j+1 => primitiveBack A b j
+
+open Polynomial in
+/-- Same-degree transport between direct and reflected clock coefficients,
+also for polynomial rows with arbitrary coordinate weights. -/
+theorem exists_weighted_clock_reflection {ι R : Type*} [CommRing R] {n : ℕ}
+    (c m : ι → R) (a : Fin (n+1) → R) :
+    ∃ v : Fin (n+1) → R, (∑ k, v k • (m * (1 - c) ^ k.val)) =
+      ∑ k, a k • (m * c ^ k.val) := by
+  classical
+  let P : R[X] := ofFn _ a
+  let Q := P.comp (1 - X)
+  have aff : (1 - X : R[X]).natDegree ≤ 1 := (natDegree_sub_le _ _).trans (max_le (by simp) natDegree_X_le)
+  have degree : Q.natDegree < n+1 := (natDegree_comp_le.trans
+    (by simpa only [Nat.mul_one] using Nat.mul_le_mul_left P.natDegree aff)).trans_lt
+      (ofFn_natDegree_lt (Nat.succ_pos n) a)
+  have eval (u : Fin (n+1) → R) (z : R) : (ofFn _ u).eval z = ∑ k, u k * z^k.val := by
+    simp only [ofFn_eq_sum_monomial, eval_finsetSum, eval_monomial]
+  let v := toFn (n+1) Q
+  refine ⟨v, funext fun i => ?_⟩
+  have e : (∑ k, v k * (1-c i)^k.val) = ∑ k, a k * (c i)^k.val := by
+    rw [← eval v (1 - c i), show ofFn (n+1) v = Q from
+      ofFn_comp_toFn_eq_id_of_natDegree_lt degree]
+    simpa only [Q, eval_comp, eval_sub, eval_one, eval_X, sub_sub_cancel] using eval a (c i)
+  simpa only [Finset.sum_apply, Pi.smul_apply, smul_eq_mul, Pi.mul_apply,
+    Pi.pow_apply, Pi.sub_apply, Pi.one_apply, mul_left_comm _ (m i), ← Finset.mul_sum]
+    using congrArg (m i * ·) e
+
+/-- Use the real terminal stage to kill every graded reverse defect there
+and on all later stages. No other row needs to satisfy a seed equation. -/
+theorem Reverse.LastActive.dirk_reverseWordDefect_tail_of_explicit_one {t : Fin s}
+    (L : LastActive b t) (ha : A.IsLowerTriangular)
+    (diagonal : A t t = 0) (clock : nodes A t = 1) (n : ℕ) :
+    reverseWordDefect A b n ≤ tailZero t := by
+  cases n with
+  | zero => exact bot_le
+  | succ n => exact L.dirk_primitiveBack_tail_of_explicit_one ha diagonal clock n
 
 private theorem graded_clock_pow (D : ℕ → Submodule K (Fin s → K)) (c : Fin s → K)
     (step : ∀ j, D j ≤ (D (j+1)).comap (diag c)) {v : Fin s → K}

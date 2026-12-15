@@ -16,7 +16,8 @@ is still 20–21.
 
 The same fixed norm also excludes \(r_8=14\) when the numerical
 \(wH\)-pools are live and the eighth square \(v^2\) has zero scalar
-part (§4). This does not address the other rank-14 cases.
+part (§4). In the whole rank-14 subcell \(M_4=V\) by §5;
+this equality alone does not exclude the remaining cases.
 
 ## 1. The fourth square selects one physical block
 
@@ -414,13 +415,8 @@ and zero scalar part of \(v^2\) in \(E_8=W_8\).
 It uses the same five factor tests, including a simple pole at
 which the first head moment vanishes.
 
-**Fourth space and square.** Here \(M_5=V+q\mathcal P_1\).
-If \(M_4\) has a \(q\)-part, the fourth-square shift argument
-of §1 applies because \(v^2\in X\) already. It gives a genuine
-grade-four clean contrast with model \(R\), \(\deg R\le4\);
-the live pools give at least eleven active labels, so \(LG=SR\)
-identically and the same fixed first-clean test is contradictory.
-Thus \(M_4=V\) by strict growth. The genuine pairings of
+**Fourth space and square.** Here \(M_5=V+q\mathcal P_1\)
+and \(M_4=V\) by §5. The genuine pairings of
 \(wH,CwH\) with \(E_8\) put both in \(M_5\), using
 \(H,CH,C^2H\in F_5\) and the injective lifts through \(F_7\).
 Comparison of the two affine multipliers modulo \(V\) gives
@@ -574,3 +570,126 @@ test. No new replay is needed.
 This excludes only the rank-14 live-pool, scalar-free square.
 The rank-14 zero-pool and nonzero scalar-part cases are
 not excluded here.
+
+## 5. The invariant fourth in the whole rank-14 subcell
+
+Keep \(t=18,z=1,f_5=4,k=2,r_8=14\) in the same real chart
+but make no assumption on the moving weighted pools or
+the scalar component of \(v^2\). The inclusion \(W_8\subseteq E_8\)
+is an equality since both have dimension fourteen, giving
+\(M_5=V+q\mathcal P_1\) by the direct bands of §1.
+We prove \(M_4=V\).
+
+Suppose \(M_4\ne V\). By the cap and strict growth it has
+a \(q\)-component. Since \(v^2\in E_8=W_8\subset X\),
+localization puts \(LH^2\) in \(X\). The genuine grade-nine
+products \(vH\mathcal P_2=LH^2\mathcal P_2\), paid by
+\(v\in F_4,\ H\mathcal P_2\subset F_5\), are thus killed
+by \(q\) as well and lie in \(W_9\). The two shifts in
+\(W_{10}\) from §1 make the anchored scalar term zero and
+give \(LH=R(c)\) on active rows, \(\deg R\le4\). The same
+fixed first-clean test in §1 excludes \(LG=SR\) without
+a pool assumption: the grade-four
+\(\Theta=R(c)-v-R(\tau)T\) is clean-only with divisor
+model \(R\mid LG\), \(3+\deg L\le\deg R\le4\).
+
+Otherwise \(LG-SR\) has degree at most eight and vanishes
+at all at least eight active labels, hence is a nonzero
+multiple of their squarefree hull \(K\). Each label has
+one nonzero amplitude: at a root of \(L\) the fit gives
+\(R=0\); if also \(G=0\) the clock identity gives \(S=0\)
+and a double root of \(LG-SR\). Thus \(G\ne0\) there and
+\(G=HS\) fixes the amplitude. Also \(R,G\) are coprime,
+since any common root belongs to the active hull and
+would force the excluded common \(L,G\) root. The local
+trace \(1,T,H\) is now all class indicators (separate
+mask, clean and active states even at the same clock).
+Rank sixteen counts one mask, eight active classes and
+a clean class at every one of the seven roots of \(G\).
+
+Pairing \(H\mathcal P_3\subset F_6\) with scalar \(\mathcal P_6\)
+under the weight \(w\) gives the \(wH\) moments through nine.
+They make all eight active pools zero, hence each active class
+has weighted sum zero. The mask has weighted sum zero separately,
+by \(w(T)=0\); also \(q(T)=0\) since \(T\in W_8\).
+Clean ordinary class sums are the positive
+fixed Lobatto weights \(\beta_r^0\). This does not
+force the ordinary sum of an active or mask class
+at forward clock 1 to vanish. The \(qH\)-pools kill
+degrees through six by \(q\mathcal P_3\subset M_7\)
+and \(H\mathcal P_3\subset F_6\). They are not all
+zero: otherwise \(G=G(\tau)T+HS\) confines the
+scalar \(q\)-pools to the seven roots, where moments
+through nine kill them, and the local trace would
+put \(q\) in \(V\). Therefore the eight \(qH\)-pools
+are a nonzero multiple of \(1/K'\), all nonzero.
+Testing \(q\mathcal P_3\) on
+\(\Theta\mathcal P_2\subset E_6\) gives clean sums
+\(\lambda/(R(r)G'(r))\), with \(\lambda\ne0\):
+if it were zero the scalar \(q\)-moments would
+kill the eight active sums too.
+
+The [five forward evaluations](DIRK14-LAST-WEIGHTED-LOCAL-CUBIC.md#4-transfer-to-the-fixed-five-forward-and-three-reverse-evaluations)
+now apply to \(\Theta\) and the first two distinct
+proper clean labels \(a,b_*\). The first commutator
+on \(C\Theta\) is zero on clean rows. The second, on
+\(C(C-a)\Theta\), is zero at \(a\) by causality, which
+kills its sole visible eighth scalar line \(H_8\).
+The two actual diagonals are zero and the five reads are
+\[
+ J[xR](a)=J[x^2R](a)=J[x(x-a)R](b_*)=0,\qquad
+ J[x^3R](a)+\gamma H_8(a)=
+ J[x^2(x-a)R](b_*)+\gamma H_8(b_*)=0 .
+\]
+The higher pure errors have the same scalar coefficient
+because their difference is grade at most seven. The
+five-row cofactor below fixes \(R\) up to scale and
+has nonzero quartic coordinate.
+
+Project in actual reverse order by class sums at the
+last reverse (earliest forward) representatives.
+Then \(N'=\pi N\iota\) is triangular, \(\ker\pi=V\),
+\(B=\pi b,\ W=\pi q\). Only anchored \(p(y)\) are used
+at \(y=1-c\), since the omitted two inverse rows are
+at zero. For \(\deg p\le5\),
+\[
+ N'(Bp)-B Jp\in W\mathcal P_2,\qquad N'W\in W\mathcal P_2 .
+\]
+The actual scalar discrepancy is padded \(M_6\).
+For the two insertion corrections \(q,\ker\pi\)
+are in \(M_5=V+q\mathcal P_1\) and advance to \(M_6\).
+No fourth-space refund is used.
+
+Let \(y_1,\ldots,y_6\) be the proper clean labels in
+retained reverse order, so \(a=1-y_6,\ b_*=1-y_5\);
+the origin representative is last. The ratios
+\(V_i=B_i/W_i\) are proportional to
+\(R(1-y_i)G'(1-y_i)\beta_{1-y_i}^0\). For
+\(p=y\prod_{i=1}^3(y-y_i)\), both \(Bp\) and \(Byp\)
+vanish before the fourth proper clean class. This
+includes active and mask classes at \(y=0\), even if
+their ordinary weight is nonzero. At an earlier active
+class \(W\ne0\) and both ideal outputs vanish, so the
+two quadratics fitted through \(V_i Jp(y_i)\) and
+\(V_i J[yp](y_i)\) at \(i\le3\) would have a common
+root. The replay rules this out in all orders.
+
+Fit anchored \(\deg h\le4\) by \(h(y_i)=1/V_i\)
+at the first four proper clean labels. Now \(Bh=W\)
+through the fourth (the mask has \(W=0\) and silent
+anchored input). The two quadratic caps and causality
+would make the four values \(V_i Jh(y_i)\) quadratic.
+Their third divided difference is nonzero in every
+order, the contradiction.
+
+Run python3 -B dirk14-saturated-fifth-origin/proper.py --invariant-fourth
+from this research directory. The existing scalar
+helpers check thirty forward pairs and \(6!\) reverse
+orders. The products (resultants, mixed differences)
+are \((1276,85),(166098,54511),(168046,154115)\) at
+the split primes \(1361,202751,202987\). The fixed
+roots are simple and all fitting divisors have unit
+reductions; a zero at any real fixed-root assignment
+would force the full product zero at a split place.
+This proves the fourth-space equality, not an exclusion
+of the remaining zero-pool rank-14 chart.

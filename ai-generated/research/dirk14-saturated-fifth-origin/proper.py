@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Exact factor tests for the proper exceptional block in the saturated fifth chart."""
+"""Exact fixed-root factor and invariant-fourth tests for the saturated fifth chart."""
 from itertools import combinations, permutations
 from math import comb, isqrt, prod
+from sys import argv
 
 D = [1,-27,225,-825,1485,-1287,429]
 def leg(n,j):
@@ -9,7 +10,7 @@ def leg(n,j):
 assert [56*d for d in D] == [(j+1)*leg(7,j+1) for j in range(7)]
 H8 = [leg(6,j)+leg(7,j) for j in range(8)]
 
-def run(p, expected):
+def run(p, expected, *, invariant_fourth=False):
     assert p>8 and 429 % p and all(p % i for i in range(2,isqrt(p)+1))
     inv = lambda x: pow(x,-1,p)
     def ev(f,x):
@@ -58,6 +59,32 @@ def run(p, expected):
     grid=[0,1]+roots
     beta={x:J(hull(y for y in grid if y!=x),1)*inv(ev(hull(y for y in grid if y!=x),x))%p for x in grid}
     assert all(beta.values()) and all(ev(H8,x) for x in roots)
+    if invariant_fourth:
+        assert sorted((1-r)%p for r in roots)==roots
+        ratios={}
+        for a,b in permutations(roots,2):
+            # Five forward contacts on (R_0,...,R_4,gamma).
+            reads=[([0,1],a,0),([0,0,1],a,0),([0,0,0,1],a,ev(H8,a)),
+                   ([0,-a,1],b,0),([0,0,-a,1],b,ev(H8,b))]
+            rows=[[J(f,x,k) for k in range(5)]+[h] for f,x,h in reads]
+            cof=[(-1)**j*det([row[:j]+row[j+1:] for row in rows])%p
+                 for j in range(6)]
+            assert cof[4] and all(sum(u*v for u,v in zip(row,cof))%p==0 for row in rows)
+            ratios[a,b]={(1-x)%p: ev(cof[:5],x)*df([0]+D,x)*beta[x]%p for x in roots}
+            assert all(ratios[a,b].values())
+        rprod=mprod=1
+        for ys in permutations(roots):
+            V=ratios[(1-ys[5])%p,(1-ys[4])%p]
+            xs=ys[:3]
+            u=hull((0,*xs))
+            f,g=[fit(xs,[V[x]*J(u,x,k) for x in xs]) for k in (0,1)]
+            rprod=rprod*det([f+[0],[0]+f,g+[0],[0]+g])%p
+            xs=ys[:4]
+            h=[0]+fit(xs,[inv(x*V[x]) for x in xs])
+            mprod=mprod*sum(V[x]*J(h,x)*inv(prod(x-y for y in xs if y!=x)) for x in xs)%p
+        assert (rprod,mprod)==expected and rprod*mprod
+        print(f"{p}: 30 forward pairs, 720 orders, resultant={rprod} mixed={mprod}")
+        return
     rec=[1]*5
     for a in roots:
         f_roots=[x for x in roots if x!=a]
@@ -87,10 +114,15 @@ def run(p, expected):
     assert rec == list(expected) and all(rec)
     print(f"{p}: 6 fixed quintics, 30 ordered placements; products {rec}")
 
-for prime, expected in [
-    (1237,[274,288,751,461,540]),
-    (1361,[372,1258,155,1178,1334]),
-    (202751,[1692,181623,13663,125532,59420]),
-    (202987,[193449,58757,32264,56253,169646]),
-]:
-    run(prime,expected)
+if argv[1:]==["--invariant-fourth"]:
+    for prime, expected in [(1361,(1276,85)),(202751,(166098,54511)),(202987,(168046,154115))]:
+        run(prime,expected,invariant_fourth=True)
+else:
+    assert not argv[1:], "expected no argument or --invariant-fourth"
+    for prime, expected in [
+        (1237,[274,288,751,461,540]),
+        (1361,[372,1258,155,1178,1334]),
+        (202751,[1692,181623,13663,125532,59420]),
+        (202987,[193449,58757,32264,56253,169646]),
+    ]:
+        run(prime,expected)

@@ -4769,3 +4769,262 @@ Finally \(d_2\ne0\) gives \(r\le4\), and the two genuine clock
 marks of any noncore \(f\in F_3\) give \(r\ge3\) as before.
 These deductions use the §27 hypotheses and hold over ordered
 coefficient fields. Neither alone closes the cubic branch.
+
+### Three living roots and the actual raw correction
+
+Retain the eight-distinct case of §27. The preceding four-node
+argument gives \(d\in U\) and \(r=3\) or \(4\). Keep a genuine
+\(f\in F_3\setminus U\) with its nonzero polynomial part \(S\),
+and put \(g=S(c)-f\). The marker \(G=F(c)-e_{19}/(42b_{19})\)
+with \(F=XD_5\) spans \(F_6/V\); \(F\) is nonzero at every
+interior living clock. We first show that every interior with
+\(S(c_i)\ne0\) is reverse-exact, including any living pole peer.
+
+If \(\sigma_i=0\), the fit makes \(h_i=0\) and the axis is literal.
+For a living \(\sigma\)-peer \(\ell\) with \(S(\theta)\ne0\) we
+need \(f_p=0\). Here \(d\) is zero on \(\sigma\)-support. More
+generally, the true \(2+2+7\) fit of \(h\odot d\) has no
+polynomial part: the invariant \(U\) kills each \(h\)-pool of
+\(d\), and there are at least eleven nonzero pools of \(h\).
+Thus \(h\odot d=\mu\sigma\), and \(d_p=0\) forces \(\mu=0\).
+In particular \(d\) is silent in this case, meaning it is
+supported on raws with \(h=\sigma=0\), and physical row two
+is one of them.
+
+If \(f_p\ne0\), the tests \(\sigma\mathbf1=\sigma f=
+\sigma f^{\odot2}=0\) imply there are at least three supported
+raws (the living peer's value is zero). There are at least
+seven offpole active raw labels away from the roots of \(S\):
+discard the pole and the at most three roots from the eleven
+nonzero \(h\)-pools. With silent row two these exhaust eleven
+raws. Since there are at most three further offpole pools
+from living roots, the pole pool must be nonzero.
+
+For \(r=3\), \(U\) has dimension two and must project
+nontrivially to the three supported raws: localization of
+\(hU=0\) kills its seven solitary nonpole active reads.
+Thus \(h,\sigma,\sigma\odot f\) on these three raws have
+a common nonzero null vector, the last by the true
+\(3+3+5=11\) product. The first two rows are independent:
+otherwise the \(h\)-fit makes \(f\) constant on these three,
+and \(f_p\ne0\) contradicts \(\sigma f=0\), since their total
+\(\sigma\)-sum cancels the nonzero living coefficient.
+Consequently \(\sigma_i f_i=A_0h_i+e\sigma_i\) there,
+with \(A_0\ne0\) by the same constant-value argument.
+The fit gives \((f_i-e)(f_i-S(\theta))=A_0\nu\).
+Summing against their \(\sigma\)-weights and using the two
+zero \(f\)-moments gives \(eS(\theta)=A_0\nu\). Thus their
+\(h\)-sum has the same ratio \(-\nu/S(\theta)\) to their
+\(\sigma\)-sum as the living peer, and the pole pool is zero.
+
+For \(r=4\), \(U=\mathbb Kd\). Write
+\(f=u+wR(C)\), \(\deg R\le1\), and
+\(f^{\odot2}=u_*+wQ(C)\in N=V\), \(\deg Q\le4\).
+At the seven regular offpole labels \(d=0\), \(f=S\ne0\);
+hence \(Q=RS\) there and identically. At each supported
+pole \(d=0\), so \(f_i^2=S(\theta)f_i\). The \(f=0\)
+group of \(\sigma\)-weights sums to zero and includes
+the living peer, so it has a raw peer \(q\ne p\). These
+two peers have \(d=w=0\) because \(R(\theta)\ne0\) follows
+from \(f_p\ne0\), and \(f_q=f_\ell=0\). They agree on
+\(P_6(c),V,G\), thus on \(E_6\), including if \(\ell\)
+is the literal origin. Their contrast is a pole-local
+element of \(W\), hence is a multiple of \(\sigma\),
+which has a nonzero coefficient at \(p\notin\{q,\ell\}\).
+This is impossible.
+
+So \(f_p=0\) whenever there is a living peer with
+\(S(\theta)\ne0\); no conclusion is needed when there is
+no such peer. The \(h/\sigma\) ratios at \(\ell,p\) agree,
+and their corrected axis is in \(E_6\). Every interior
+with \(S(c_i)\ne0\) is now reverse-exact. By the four-node
+chronology test at least three of the last four interiors
+are not reverse-exact. Hence \(S\) is cubic, all three
+distinct roots are among those last four interiors, and
+none of the three root sites is reverse-exact. In
+particular the two endpoints contribute to \(b\odot g\).
+If the living pole is a nonroot interior, the three
+root interiors are all \(h\)-active and \(\sigma\)-silent;
+the four-active-interior argument excludes this case
+without requiring a particular physical ordering.
+
+In the remaining case the three effective interiors
+(all nonroots of \(S\)) are literal quiet sites. The raw
+part of \(g\) is \(n+\kappa e_p\), \(n\in U\): away from
+the pole all misfits are on silent raw axes in \(N=V\),
+hence in \(U\). The full pole part of \(g\) kills \(h\)
+and \(\sigma\) by \(h\odot g=-\nu\sigma\),
+\(\sigma g=0\), and \(\sigma\mathbf1=0\).
+If there is a nonzero living \(\sigma\)-peer contribution, its
+site is the origin and \(\theta=0\); subtract its value
+times \(e_\ell-(\sigma_\ell/\sigma_p)e_p\) to get a
+raw clock-local pure column in \(V\), hence \(U\).
+If no living \(\sigma\)-peer contributes, the whole raw pole
+part already lies in \(U\). All nonterminal contributors
+precede \(p\), since every later nonterminal physical
+site is \(h\)-active and \(\sigma\)-silent by §5.
+
+### Apply the shared moment and prefix tests
+
+Let \(a_1,a_2,a_3\) be the three effective interior clocks
+in forward physical order. For \(r=4\) the corrected forward
+marks \(X,\ X(X-a_1),\ X(X-a_1)(X-a_2)\) on \(g-n\)
+have the same true grades and zero preceding inputs as in
+the four-active-interior proof. Indeed \(U=\mathbb Kd\)
+so the correction always has grade two, and a possible
+extra raw entry is after the receivers (in fact its
+clock is zero). The traces of \(F_5,F_6,F_7\) on the
+interiors are \(0,\ \mathbb K F,\ \operatorname{span}(F,XF)\).
+The five effective clocks with endpoints give the same
+\(X(1-X)\) hull orthogonality. The shared three tests
+of §§12–13 exclude this case without any prefix calculation.
+
+Keep \(r=3\). The three effective interiors and the
+origin and terminal satisfy (17.1) with \(u(X)=S(1-X)\),
+since \(b\odot g=bS(C)\) and ordinary degree eleven
+quadrature is exact. For the reverse primitive \(R_Q\) of
+§17, \(Q(0)=0\) gives \(R_Qe_p=0\) by the physical
+chronology just checked. The first effective reverse axis
+is literal in \(E_6\); the first primitive follows with
+\(Q=X\). For \(Q\) of degree two with \(Q(0)=0\), the
+three \(Y^jg\), \(j\le2\), are paid in \(E_5\), and their
+raw corrections are killed in \(U+\mathbb K e_p\).
+Thus (17.1) again identifies the same \(F\)-trace on the
+effective interiors in the three Vandermonde equations.
+The second reverse identity follows with the mark killing
+the first reverse and terminal slots. Finally \(R_QCg=0\)
+for the degree-three mark of (17.2), without removing the
+true \(Cg\) from the test. The \(ACg\) read at \(a_1\)
+is exact through grade five since \(BF_5=0\).
+If \(J[XS](a_1)=0\), (17.2) would give the third
+scalar identity and §§12–13 would exclude it. Therefore
+\[
+                        J[XS](a_1)\ne0.
+\]
+
+At \(a_1\), strictness and the corrected raw part of \(Cg\)
+make \(ACn\) the only possible preceding contribution.
+If \(Cn\in F_4\) its advance would be pure in \(F_5\)
+and have a zero living read, contrary to the displayed
+inequality. Thus \(U\cap F_4=\mathbb Kd\) and the usual
+one-mark comparison gives \(F_4=\mathbb Kd+fP_1(C)\).
+We have \(Cd\in\mathbb Kd\); this places \(d\) on one
+clock. Now \(d^{\odot2}\) is clock-local in \(F_4\subset V\),
+so locality puts it in \(U\cap F_4=\mathbb Kd\).
+Consequently the nonzero \(d\)-reads all have one
+amplitude. This establishes the two actual prefix
+identities needed by §17, without claiming that an
+invariant core is closed under all pointwise products.
+
+**A dirty all-raw pole.** If \(d_p\ne0\), there is no
+living \(\sigma\)-peer. With \(h\odot d=\mu\sigma\),
+all supported raws have \(d_i=d_p\), and
+\(h_i=(\mu/d_p)\sigma_i\ne0\). Their combined \(h\)-pool
+is zero. The \(h\)-fit makes \(f\), hence \(g\), constant
+on this support. Off support \(d\) can be nonzero only on
+silent raws; so can the raw \(g\), by the fit. There are
+at least eleven \(h\)-active \(\sigma\)-silent positions,
+of which at most three are living. Thus the number of
+supported raws is at most three, and at least two by
+\(\sigma\mathbf1=0\). With no silent raw, \(n=g_{\rm raw}\)
+would be a multiple of \(d\), contrary to \(Cn\notin F_4\).
+Three supported raws leave no silent raw, so there are
+exactly two supported raws and one silent raw, say \(i\).
+The other eleven active positions have distinct clocks,
+as they alone supply the eleven nonzero pools. Now
+\(U=\operatorname{span}(d,e_i)\), with silent \(i\) and
+the same two supported dirty peers as in the original
+§17. In particular that prefix argument allows \(i=2\)
+when row five is the earlier supported peer.
+
+**A clean pole.** If \(d_p=0\), \(d\) is supported on
+silent raws, including row two. Every such literal axis
+is in \(U\), so there are at most two silent raws. There
+are at most three supported raws by the seven offpole
+nonroot labels and silent row two. If there are exactly
+three, the census is exhausted. The pole pool is nonzero
+and \(\theta\) is not a root of \(S\), since otherwise
+the seven offpole raw labels and at most two offpole
+living roots and the pole give only ten pools.
+
+If in this three-supported case there is a living peer,
+\(f_p=0\) by the fit above. The other two supported raw
+values either are both zero or share one nonzero value
+with cancelling \(\sigma\)-weights, by the two
+\(\sigma f,\sigma f^{\odot2}\) moments. Since \(\nu\ne0\)
+from the \(p\)-fit, no supported value equals \(S(\theta)\).
+Each value group then has \(h\) proportional to \(\sigma\)
+and zero sum; the pole pool would vanish. With no living
+peer, the same three Vandermonde rows imply all three
+supported raw values are equal: any proper split of
+three weights has a singleton group, forbidden. If the
+common value differs from \(S(\theta)\), the pool again
+vanishes; if it agrees, the raw misfit is supported only
+on row two and \(Cn\in\mathbb Kd\). Thus the number of
+supported raws is at most two.
+
+If row two is the only silent raw, the direction \(n\)
+outside \(\mathbb Kd=\mathbb K e_2\) must be on the
+supported raws. Since \(n\) kills \(\sigma\), there are
+exactly two of them, \(j,p\), and
+\(U=\operatorname{span}(e_2,e_j-(\sigma_j/\sigma_p)e_p)\).
+If there are two silent raws, \(2,j\), their axes span \(U\).
+In that case a single supported raw is \(p\) itself.
+If instead there are two supported raws, the two silent
+raws and seven offpole regular raws again exhaust the
+census. The pole is not a root and its pool is nonzero.
+A living peer is impossible, since \(f_p=0\) would make
+both raw values zero and force \(h\) proportional to
+\(\sigma\) on the whole pole. Without a living peer the
+two raw values agree; the nonzero pool forces the common
+value \(S(\theta)\). Thus the earlier supported site is
+also regular for the prefix: it has the exact fit and
+zero \(U\)-read, and shares its clock only with \(p\)
+among these eleven raw sites.
+
+**The actual prefix and determinant reuse.** In the clean
+case, outside \(2,j,p\) and the living sites, all prefix
+reads are regular, with exact fit and vanishing \(U\)-read.
+For \(\sigma\)-silent regular raws, any repetition would
+give their nonzero \(h\)-neutral coordinate contrast in
+\(N=V\), hence a clock-local contrast in \(U\), impossible
+because \(U\) has zero reads there. The possible extra
+supported regular raw in the last census has a distinct
+clock from every other regular prefix raw since its only
+regular raw peer is \(p=16\) or \(17\). In the dirty case
+all regular sites were distinct by the pool census.
+
+Every nonorigin living site has at least six predecessors:
+its exact grade-five read gives an order-five normalized
+predecessor. All three non-effective roots are among the
+last four interiors, so the first two nonorigin living
+sites are effective, and the first root cannot occur in
+physical rows one through eight. Also \(p>8\).
+Thus the initial eight rows have exactly the hypotheses
+of the genuine prefix tests in §17 and their clean
+application above: outside the origin and the one core
+exception in the range \(3\)–\(8\), if any, each read
+is regular or a zero pure living read; the dirty case
+has the original two-peer support. The degree-four
+identities and the commuting shear are the same as in
+those tests; no transported nonlinear identity is used.
+They give the five distinct regular prefix clocks and
+the two fit interpolation constraints of §17, excluding
+any living read in rows six, seven or eight.
+
+The final determinant reuse is in the original coordinates.
+For \(k=1,2\), subtract \(C^k n\in U\) from \(C^k g\in E_5\).
+Its advance is zero through the first effective interior
+\(a_1\), since the origin is killed, raw misfits other
+than \(p\) are removed, and \(p\) is later. The true grade-six
+model error at \(a_1\) fixes the \(F_6/V\) coefficient.
+At the five regular prefix raws, \(G\) reads \(F\),
+\(U\) vanishes, and the head reads the fitted polynomial.
+These are exactly the two determinants of §17, whose
+existing finite cubic replay excludes them.
+
+Together these arguments exclude all eight distinct living
+clocks under §27. This is an exclusion only of the earlier
+aligned chart with latest raw nonunit pole, genuine ranks,
+\(BF_5=0\), and \(F_3\not\subset U\). It does not prove a new
+unrestricted width bound or a Lean certificate.

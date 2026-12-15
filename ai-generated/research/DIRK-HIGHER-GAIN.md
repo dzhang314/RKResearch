@@ -328,4 +328,5 @@ The [two-slack continuation](DIRK-SUPPORTED-TWO-SLACK.md)
 uses a common dead-kernel quotient to rule out the supported
 central intervals. The [grade-thirty-three proof](DIRK-FOURTH-GAIN-33.md) also eliminates the
 first-deficient interval for the fourth gain, giving 1,344 stages at
-order 256. For fifth and higher gains that interval remains open.
+order 256. The [general first-deficient proof](DIRK-ALL-FIRST-DEFICIENT.md)
+eliminates that interval for every higher gain, giving 1,350 at order 256.

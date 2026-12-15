@@ -10,8 +10,9 @@ def count(p, policy):
     q, v = p // 2, (p - 1) // 2
     thresholds = [3, 6]
     for k in range(3, isqrt(p) + 1):
-        if policy in ("slack", "eighteen", "fourth"):
-            improved = (k == 3 and policy != "slack") or (k == 4 and policy == "fourth")
+        if policy in ("slack", "eighteen", "fourth", "first_deficient"):
+            improved = (policy == "first_deficient" or (k == 3 and policy != "slack")
+                        or (k == 4 and policy == "fourth"))
             shift = 3 if improved else 2
         else:
             shift = int(policy == "all" or (policy == "third" and k == 3))
@@ -41,4 +42,10 @@ assert [count(p, "eighteen") for p in (34, 35, 36, 37, 38, 39, 40, 70, 128, 256)
 for p in range(12, 4097):
     assert count(p, "fourth") - count(p, "eighteen") == min(2, max(0, p - 65))
 assert [count(p, "fourth") for p in (66, 67, 70, 128, 256)] == [182, 187, 200, 484, 1344]
-print("PASS: shared higher-rank counts, including third threshold 18 and fourth threshold 33")
+for p in range(12, 4097):
+    paid = sum(min(2, max(0, p - 2*(2*k*k + k - 3) + 1))
+               for k in range(5, isqrt(p) + 1))
+    assert count(p, "first_deficient") - count(p, "fourth") == paid
+assert [count(p, "fourth") for p in (104, 105)] == [353, 358]
+assert [count(p, "first_deficient") for p in (104, 105, 128, 256)] == [354, 360, 486, 1350]
+print("PASS: shared higher-rank counts, including all first-deficient thresholds")

@@ -1,5 +1,6 @@
 """Integer audit of complementary DIRK word counts, not a proof of the rank lemmas."""
 from math import isqrt
+import sys
 
 
 def k(j):
@@ -74,8 +75,10 @@ def block(p, Z, a, b, m):
             m*(d+2-Z), unpaired(a+2*m, q, Z), unpaired(b+2*m, v, Z))
 
 
-def grid(p, Z):
-    """Best monotone interleaving, not a claim of optimality over all bounds."""
+def grid(p, Z, solo=None):
+    """Best monotone interleaving with pair charge Z and optional solo charge."""
+    if solo is None:
+        solo = Z
     q, v, b = p//2, (p-1)//2, 1+p%2
     D = [[0]*(v+1) for _ in range(q+1)]
     for i in range(q, 1, -1):
@@ -86,9 +89,9 @@ def grid(p, Z):
             if j > b:
                 choices.append(k(j)+D[i][j-1])
             if i+2 <= q:
-                choices.append(i+1-Z+D[i+2][j])
+                choices.append(i+1-solo+D[i+2][j])
             if j-2 >= b:
-                choices.append(j-1-Z+D[i][j-2])
+                choices.append(j-1-solo+D[i][j-2])
             if i+2 <= q and j-2 >= b and i+j-2+max(i, j-2) <= p-2:
                 choices.append(i+j-Z+D[i+2][j-2])
             D[i][j] = max(choices)
@@ -131,7 +134,25 @@ def verify_support():
                 assert max(J)+t <= p and max(exps)+h+1 == p
 
 
+def local_squares():
+    """Audit the fixed run charges and the conditional order-256 grid counts."""
+    p, Z, run = 256, 78, 40
+    square_loss = max(min(j, 2) + min(run-j, 2) for j in range(run+1))
+    pair = Z-run+square_loss
+    solo = Z-run+1
+    assert (pair, solo) == (42, 39)
+    for a, b, expected in ((Z, Z, 3808), (Z, solo, 4257),
+                           (pair, pair, 5750), (pair, solo, 5752)):
+        actual = grid(p, a, b)
+        assert actual == expected, (p, a, b, actual, expected)
+        print("local squares grid", p, a, b, actual)
+    assert losses(p, solo) == 4257
+
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--local-squares"]:
+        local_squares()
+        raise SystemExit
     verify_support()
     assert [k(i) for i in (0, 1, 2, 3, 9, 10, 20, 21)] == [0, 0, 0, 1, 1, 2, 2, 3]
     for p in range(4, 513):

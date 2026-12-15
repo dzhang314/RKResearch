@@ -36,31 +36,48 @@ and the one-grade closure of defects. No reverse tableau or division by a weight
         h+\ell+\max(h,\ell)\le p-2
         \quad\Longrightarrow\quad \dim X+\dim Y\le Z .              \tag{3}
 \]
-It is enough to prove that whenever \(\mathbf u\in X\) starts at a stage
-\(i\) or later and \(\mathbf w\in Y\) ends at \(i\) or earlier, one of
-them annihilates the entire opposite space. To see why, enlarge \(X\)
-by the directions supplied by the nonzero diagonal entries.
+Write \(K=\begin{pmatrix}B&0\\D&E\end{pmatrix}\) at any chronological
+cut, with \(B\) leading and \(E\) trailing. Use the uniform charge
+\[
+       z_{\square}=\max_{\text{cuts}}\{s-\operatorname{rank}(B^2)
+                                     -\operatorname{rank}(E^2)\}.
+\]
+The cuts include both endpoints, with an empty block of rank zero.
+In fact (3) holds with \(z_{\square}\) in place of \(Z\).
 
-Let \(R\) be the image under \(K\) of the vectors vanishing at the zero
-diagonal sites of \(A\). Then \(R\subseteq Y^\perp\), and
-\(\dim R=s-Z\) by triangularity. Moreover, if
-\(\mathbf u+K\mathbf z\), with \(\mathbf u\in X\) and \(K\mathbf z\in R\)
-represented by such a \(\mathbf z\), vanishes on a prefix, so does
-\(K^2\mathbf z\). Induction on that prefix gives \(\mathbf z=0\) there:
-at each site either \(z_i=0\) by definition or the triangular diagonal
-\((K^2)_{ii}=a_{ii}^4\) is nonzero. Thus \(\mathbf u\) also vanishes on
-the prefix; taking the whole stage set shows \(X\cap R=0\).
+Cut immediately before the first stage \(i\) at which a vector of \(Y\)
+can end without annihilating \(X\). Let \(S\) be the suffix coordinate
+space and \(P=S^\perp\) the prefix. Minimality gives
+\(Y\cap P\subseteq X^\perp\). The shared-stage separation below says
+that for \(x\in X\) starting no earlier than \(i\) and \(y\in Y\)
+ending no later than \(i\), one annihilates the whole opposite
+space. Applying it to the chosen nonannihilating \(y\) gives
+\(X\cap S\subseteq Y^\perp\). If no such \(y\) exists, take the cut at
+the end: \(Y\subseteq X^\perp\) and \(S=0\) give both inclusions.
 
-Cut immediately before the first stage at which a vector of \(Y\)
-can end without annihilating \(X\). If no such vector exists,
-\(Y\subseteq(X+R)^\perp\) already gives the bound. Otherwise let \(S\)
-be the subspace supported on the suffix and \(U=X+R\). The prefix
-argument and the separation proved below give \(U\cap S\subseteq Y^\perp\).
-Minimality of the cut gives \(Y\cap S^\perp\subseteq U^\perp\).
-Thus \(U\cap S\) and \(Y+S^\perp\) are orthogonal, as are
-\(Y\cap S^\perp\) and \(U+S\). Adding the two bounds on dimensions
-gives \(\dim U+\dim Y+s\le2s\); now cancel the \(s-Z\) dimensions of
-\(R\) to obtain (3).
+Lift \(\operatorname{im}E\) to \(S\) and
+\(\operatorname{im}B^{\mathsf T}\) to \(P\).
+They are \(K(S)\) and \(K^{\mathsf T}(P)\), so
+\[
+ (X\cap S)+\operatorname{im}E\ \perp\ Y+P,\qquad
+ (Y\cap P)+\operatorname{im}B^{\mathsf T}\ \perp\ X+S.
+\]
+The first image meets \(X\cap S\) only in \(\ker E\).
+On \(\operatorname{im}E\), rank-nullity therefore gives an enlargement
+by at least \(\operatorname{rank}(E^2)\). Similarly the second
+enlargement is at least \(\operatorname{rank}(B^2)\).
+Adding the orthogonal dimension bounds cancels \(\dim(X\cap S)\)
+and \(\dim(Y\cap P)\), since \(\dim P+\dim S=s\). Thus at the selected cut
+\[
+            \dim X+\dim Y\le s-\operatorname{rank}(B^2)
+                                -\operatorname{rank}(E^2)
+                           \le z_{\square}.
+\]
+The diagonal entries of either square at its original stages are
+\(a_{ii}^4\). Their nonzero triangular pivots give \(z_{\square}\le Z\),
+recovering (3). Endpoint cuts give \(z_{\square}\ge s-\operatorname{rank}(K^2)
+\ge\dim\ker K\). The same argument applies in any wider grade window
+where endpoint hypotheses establish the same shared-stage separation.
 
 **Why one primitive separates the models.** Suppose \(\mathbf u,\mathbf w\)
 have the indicated supports. If the scalar model \(w\) is zero, then
@@ -113,6 +130,38 @@ The total including the middle is \(129+41+44+2898+264+220=3596\).
 \]
 The last move pairs starts \(i,j-2\); the others use a single filtration. Each move charges only the grades it removes, so induction gives \(R(i,j)\le f_q^+-f_i^++f_j^--f_{b_0}^-\). Thus \(s\ge v+2+R(2,v)\). This optimizes the displayed moves, not all possible word-order arguments. The [integer replay](replay_complementary_zero_count.py) gives 3,808 at \((p,Z)=(256,78)\), 2,711 at \((256,100)\) and 3,765 at \((255,78)\).
 
+**One long run of explicit stages.** In this grid one may charge
+\(z_{\square}\) on paired moves and \(z=\dim\ker K\) on separate
+two-grade moves. Suppose \(p=256\), \(Z\le78\), and 40 consecutive
+physical stages have zero diagonal and \(K_{i,i-1}\ne0\) at each
+adjacency within the run. At consecutive explicit stages this entry
+is \(a_{i,i-1}(c_i-c_{i-1})\). A fragment of length \(L\) has square
+rank \((L-2)_+\): the second subdiagonal is a product of adjacent
+nonzero taps and gives that many shifted triangular pivots. A
+principal square restricts to the square on a contiguous fragment,
+since every intermediate index is between the two entries.
+Stack these pivots with the other nonzero diagonal pivots in
+chronological order; upper off-block entries are zero. A cut splits
+the run into at most two fragments, so it loses at most four places
+in the square charge and \(z_{\square}\le78-40+4=42\).
+The unsquared run has \(39\) consecutive pivots, so \(z\le39\).
+
+These charges give **5,752 stages**, using the ordinary grade
+window, with no endpoint conditions. For a literal schedule, let
+\(F,R\) be single chronological front/rear moves, \(P\) a pair and
+\(F_2\) a separate front two-grade move. From \((2,127)\) take
+\[
+       (F^2P)^5 F^2 P^{46}(RP)(R^2P)^4 R^5 F_2.
+\]
+It ends at \((128,1)\). The three pair groups pay
+\(465+4554+470=5489\), the single moves pay \(22+24\), and
+\(F_2\) pays \(88\); add the middle \(129\).
+The integer replay's `--local-squares` option checks the grid total
+and its comparisons: \(3808\) with only \(Z=78\), \(4257\) retaining
+that pair charge and taking \(z=39\), and \(5750\) charging \(42\) on
+both types. The 5,752 bound is conditional on the run, not an
+unrestricted floor or a construction.
+
 **How many zero diagonal sites are necessary?** Take \(H=\lfloor(p-2)/3\rfloor\ge4\), \(D=(2H+2-Z)_+\) and \(d=\min(D,\lfloor H/2\rfloor-2)\). Set \(a=\lfloor d/2\rfloor,\ b=\lfloor(d+4)/8\rfloor\). When \(d=0\) use only the ordinary bound. Otherwise pair these starts:
 \[
  \begin{array}{ll}
@@ -145,6 +194,17 @@ In particular \(s\le(C+o(1))p^{3/2}\) requires
 \]
 by (1) and taking convergent subsequences of the normalized deficit.
 
+The same packing proves \(z_{\square}\ge2p/3-O(p^{3/4})\)
+for \(s=O(p^{3/2})\). Partition the zero-diagonal sites into
+consecutive physical runs of lengths \(L\), breaking at a missing
+first-subdiagonal tap of \(K\). The stacked square pivots give
+\(z_{\square}\le\sum_{\text{runs}}\min(L,2)+2\), since one cut can
+split at most one run. Thus that sum is at least \(2p/3-O(p^{3/4})\).
+For ERK in this asymptotic size range there are at least
+\(p/3-O(p^{3/4})\) runs, hence linearly many adjacent pairs where
+the tap vanishes or the two numerical clocks coincide. This is a
+condition on adjacent physical stages, not a count of distinct clocks.
+
 **Limit of the paired-credit calculation.** The coefficient \(9/16\) is sharp for the sum of disjoint pair credits alone in this transition, not necessarily for actual tableaux. Put \(H_*=(p-2)/3,\ D_*=(2H_*+2-Z)_+\), and
 \(\phi(t)=(\min(D_*/2+t,D_*-t))_+\). For offsets \(t=h-H_*, u=\ell-H_*\), (3) requires \(2t+u,t+2u\le0\). Thus
 \[
@@ -155,6 +215,13 @@ When both offsets are at most \(D_*/4\), add the two increasing branches; when \
 Indeed intervals of length two centered on the offsets are disjoint on each side, and \(\phi\) is 1-Lipschitz with support of length \(3D_*/2\) when \(D_*>0\).
 
 All moment tests here are formal over the field; the tall word forces \(p!\) invertible. For a nonzero commutative unital ring use one maximal residue field throughout the proof. A bound on the number of nonunit diagonal sites bounds the zero count there. Counting only literal ring zeros need not work. In (3), unlike (2), \(Z\) is **not** an arbitrary upper bound on \(\dim\ker K\): the proof uses the triangular ranks of the squares of its two principal blocks.
+Use the same residue field for both square ranks, the single
+nullity, and the two filtrations. Unit minors in the principal
+blocks' squares give uniform rank guarantees; arbitrary nonzero
+ring minors need not survive. For the 40-stage application a
+sufficient ring hypothesis is at most 78 nonunit diagonals and a
+literal consecutive run of 40 zero diagonals with unit consecutive
+\(K_{i,i-1}\) entries.
 
 The [scalar separation step](../lean/audit/shared-algebra/README.md) now has a Lean proof on both pins. The support-cut and tableau arguments are written deductions from the word-order framework; the numerical replay checks the counting.
 

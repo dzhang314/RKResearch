@@ -260,3 +260,49 @@ contradict the [real width-19 exclusion](dirk14-width-nineteen-original-complete
 Its diagonal need not be zero, nor are the original pre-correction
 taps asserted zero. This is a written rank restriction, not a
 native or unrestricted width-20 exclusion.
+
+### A sole zero weight cannot occupy row 17
+
+In the same normalized terminal \(t=19\) case with \(f_6=6,f_7=7\),
+suppose \(b_{17}\) is the only zero ordinary weight. Since
+\(\mathbf e_{17}\in F_6\), the pure vector
+\(u=A\mathbf e_{17}-a_{17,17}\mathbf e_{17}\in F_7\) is supported
+on rows 18 and 19. If it is zero, delete row 17. Otherwise the
+tests of \(u\) against \(1,c\) give two nonzero entries and a
+common clock \(a=c_{18}=c_{19}\ne1\). The ordinary paid product
+\(F_7\cdot E_6\) (grade \(7+6=13\)) then gives identical
+\(E_6\) reads at those rows. Write \(B=b_{18}+b_{19}\).
+
+* If \(B\ne0\), merge the adjacent pair using its \(b\)-weighted
+  mean, keeping every other read. For \(j=18,19\), the normalized
+  \(D_2=D_1=0\) equations give
+  \[
+  b_{18}a_{18,j}+b_{19}a_{19,j}=\tfrac{1-a}{2}b_j,\qquad
+  b_{20}a_{20,j}=\tfrac{1-a}{2}b_j.
+  \]
+  Thus the pair-block mean and the only later row see the two
+  columns through the same functional, and \(A\) descends to the
+  lower triangular quotient. The mean preserves the seed and
+  the output with merged weight \(B\). Each rooted product of
+  total grade at most thirteen has at most one factor of grade
+  greater than six; the other factors agree on the pair. This
+  preserves all order-fourteen outputs by induction, contradicting
+  width nineteen.
+* If \(B=0\), \(u\) is proportional to the pair indicator. On
+  \(S=\{b_i\ne0\}\), equality in (*) gives
+  \((E_6|_S)^\perp=F_7|_S\oplus\mathbb R L_7(c)|_S\), with
+  radical \(F_6|_S\) by the nondegenerate scalar block in \(E_6|_S\).
+  The indicator is self-isotropic and orthogonal to the Legendre
+  line, since the weights cancel at one clock. If it were outside
+  \(F_6|_S\), it would span the extra pure line and thus belong to
+  that radical, impossible. The sole dropped axis \(\mathbf e_{17}\)
+  was already pure, so \(u\in F_6\) before restriction. The leading
+  sixteen rows lose both pure columns and have sixth pure rank at
+  most four. Their restricted \(w=(I-C)b\) retains the scalar
+  moments through degree twelve and pure annihilation through six:
+  rows 17 and 20 contribute zero, and the pair cancels on every
+  scalar and \(E_6\) read. The
+  [forward cubic proof](DIRK14-TWO-TERMINAL-ROWS.md#the-forward-cubic-on-the-prefix)
+  uses only these measurements and the actual cropped \(C(2)\)
+  stage identities to give pure sixth rank at least five.
+  No full weighted rooted order on the crop is used.

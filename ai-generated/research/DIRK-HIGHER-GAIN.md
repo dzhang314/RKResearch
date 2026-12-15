@@ -309,7 +309,10 @@ is unchanged. A method over a nonzero commutative unital ring
 has \(p!\) a unit by the tall word; reducing modulo any maximal
 ideal now gives the same stage floor over the ring. The floors
 at orders 38, 39, 40, 70, 128 and 256 are
-**81, 85, 88, 196, 480 and 1,340**.
+**81, 85, 88, 196, 480 and 1,340** for these thresholds.
+The [grade-eighteen proof](DIRK-THIRD-GAIN-18.md#consequence-for-the-stage-floor)
+lowers the third threshold by one further grade, giving
+**83, 87, 90, 198, 482 and 1,342** at the same orders.
 
 ### Consequence for the uniform stage count
 

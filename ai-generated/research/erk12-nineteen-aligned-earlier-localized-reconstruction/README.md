@@ -2561,3 +2561,326 @@ merely from identically zero evaluations.
 
 These written results transfer to ordered fields by the same finite
 real-closed transfer as §14. They are not Lean certificates.
+
+## 23. The latest-clean grade-three quotient has dimension one
+
+Keep the hypotheses of the preceding living-fit result. Then
+\[
+                       \dim((F_3+U)/U)=1 .
+\]
+In fact when \(r=4\) no head \(w\) in the above representation can
+simultaneously satisfy
+\[
+   w,Cw,C^2w\in F_4,\qquad
+   w_i\in\{0,u(c_i)\}\quad(b_i\ne0),\qquad 0\ne u\in P_2 .
+\]
+
+To see the implication, a two-dimensional image would force
+\(r=4\) by \(\deg R\le r-3\). Then \(U=\mathbb R d\subset F_2\),
+so both \(w,Cw\) lift genuinely to \(F_3\) and \(C^2w\in F_4\).
+The fit for \(w\) has degree at most two: both \(h\odot w\) and
+its next clock mark belong to \(W=hP_3+\mathbb R\sigma\), and
+the offpole labels distinguish polynomials through degree four.
+The preceding result gives precisely the asserted living fit.
+
+**The census and the literal raw positions.** Write
+\(Bw=\alpha(h-\rho\sigma)\) with \(\alpha\ne0\) and
+\(\rho=h_p/\sigma_p\). The eleven nonzero \(h\)-pools give at
+least eleven distinct living nonzero \(w\)-reads, since
+\(\sigma\mathbf1=0\). Also \(bwP_9(C)=0\) by
+\(hP_3(C)E_6=0\) and the zero pool of \(\sigma\).
+Consequently the living slots with \(w_i=0\), called clean here,
+integrate \(uP_9\). They include the terminal. The
+[quadratic clean-slot test](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting)
+uses only these moments: it requires at least five physical clean
+slots, and four effective nodes could include neither endpoint.
+There are two or three raws, including row two and \(p\).
+All nonterminal clean slots precede \(p\), since each position
+strictly between \(p\) and 19 is \(h\)-active and \(\sigma\)-silent
+by §5, hence \(b_iw_i\ne0\).
+
+Replace \(w\) by \(w+\lambda d\) so \(w_2=u(c_2)\), using
+\(d_2\ne0\). This does not change living reads or any needed
+grade: \(d\) belongs to the invariant \(U\subset F_4\).
+Set \(g=u(c)-w\). The inputs \(Cg,C^2g\) have grade at most four,
+and \(C^3g\) has grade at most five because \(C^3w\in F_5\).
+Clean slots annihilate \(F_5=U+wP_3(C)\), so their reads of
+the first two advances are exact. These are assertions about
+the actual numerical inputs and their true grades.
+
+**At least five effective clean clocks.** With a living origin both
+endpoints are clean. Four effective nodes would need six physical
+clean slots, leaving both endpoints as sole ineffective slots.
+Then \(u\) vanishes at both and the square of the four-node hull
+gives a strict sign in the clean quadrature, impossible. With a
+raw origin there are exactly three raws and five clean slots.
+Four effective nodes would leave a lone ineffective terminal,
+so \(u(1)=0\), and the square of the four-node hull times
+\(u/(X-1)\) gives the same contradiction.
+
+**Five effective nodes and a living origin.** Each endpoint is
+effective or the sole extra ineffective slot, hence in the latter
+case a root of \(u\). Write \(H_5\) for the effective hull.
+Testing against \(H_5P_4\) therefore gives
+\(H_5u/[X(X-1)]\) proportional to \(D_5\). In particular
+\(u\) is quadratic, monic after scaling, and the nonendpoint
+effective nodes are units at five. Any ineffective slot is a root
+of \(u\); cancellation at an ineffective clock would need two
+extra slots. At the first nonendpoint effective receiver \(x\)
+all strict predecessors give zero on \(C^j g\), \(j=1,2,3\),
+except possibly the third raw stage. The raw \(p\) comes later
+and row two was corrected literally.
+
+With two raws, the exact read of \(C^2g\) already gives the
+impossible primitive of a monic quartic at a five-unit. With
+three raws, the restriction of \(W\) to the raw positions has
+rank one by \(Bw=\alpha(h-\rho\sigma)\). Thus
+\(N=E_6\cap\ker B\) is a plane, pure in \(F_6\) by the living
+origin and the six ordinary moments. The eleven living labels
+give \(N\cap(U+wP_4(C))=U\), hence
+\(F_6=N+wP_4(C)\) and all clean reads are exact through grade
+six. The three numbers \(J[X^j u](x)\), \(j=1,2,3\), are
+therefore \(K t^j\) for a single possible earlier raw clock \(t\).
+The [single-clock primitive test](../erk12-nineteen-five-pure-localized-spill/README.md#a-raw-spill-and-a-single-clock-primitive-test)
+excludes this without reducing that clock or its tap.
+
+**The two remaining inventories.** With six effective clocks
+there are exactly two raws and both endpoints are effective.
+With a raw origin all five clean clocks are effective, including
+the terminal. If one is zero the same \(H_5u\) quartic obstruction
+applies: the extra raw is the origin, cleared by the marks.
+Otherwise the clocks are the terminal and four nonendpoint clocks.
+
+In both remaining cases, at the first two nonzero clean receivers
+\(x,y\) the literal inputs \(Cg,C^2g\) clear row two, all living
+fits and the origin; \(p\) follows both. Thus the only possible
+earlier nonzero input at \(y\) is at \(x\). The exact grade-five
+reads at these two positions are precisely those at the end of §9:
+they give, up to an overall scale,
+\[
+          u=X^2-6xX/5+3x^2/10,\qquad y=3x/4 .
+\]
+The remaining two nonendpoint clocks would then give the common
+zero of the two coprime-minor tests already excluded by
+[two_weights_mod13.py](two_weights_mod13.py), with weight
+\(X(1-X)\) in the six-clock case and \(1-X\) in the five-clock
+case. Only these two receiver equations and the indicated clean
+quadrature are reused; no earlier dirty-pole assumption is used.
+This written exclusion transfers to ordered fields as in §14.
+
+## 24. The latest-clean branch cannot have head length four
+
+Retain the hypotheses of the latest-clean living-fit result and the
+preceding two-dimensional exclusion. We show that \(r=4\) is impossible.
+The argument reuses the numerical tests of §§9, 11–14 and 19–20, not
+their assumptions about which raw positions fit. What replaces those
+assumptions is a correction on the *latest* raw coordinate in reverse,
+and one on the *second* coordinate going forward.
+
+**Which rows and columns can be used?** Suppose \(r=4\). In
+forward clocks write
+\[
+    k=h-\rho\sigma,\qquad \rho=h_p/\sigma_p,\qquad
+    F_5=\mathbb R d+wP_3(C),\qquad Bw=\alpha k,\quad \alpha\ne0 .
+\]
+Thus \(k\) vanishes on all raws and has the same pools as \(h\).
+Use the word *clean* here only for a living position with \(w_i=0\).
+At least eleven distinct living clocks have \(w_i\ne0\). Every
+nonterminal clean slot precedes \(p\): §5 makes all intervening
+positions \(h\)-active and \(\sigma\)-silent. Every clean slot
+annihilates \(F_5\), including the terminal.
+
+Choose \(f=\gamma d+R(C)w\in F_3\setminus U\) with its cubic-or-lower
+fit \(\varphi\). On every living position where \(w_i\ne0\),
+\[
+                         R(c_i)w_i=\varphi(c_i).
+\]
+Indeed this follows from the living fit if \(R(c_i)\ne0\), and
+from the \(h\)-equation off the pole even when \(R(c_i)=0\).
+If \(R(\theta)=0\) then \(f_p=0\) because \(d_p=0\). Subtracting
+the local term determined at \(p\) from the \(h\)-equation at a
+living pole peer gives \(k_i\varphi(\theta)=0\), as required.
+Consequently the clean slots integrate \(\varphi P_8\). In
+particular the residual \(b\odot(\varphi(c)-f)\) vanishes at every
+other position, including all raws.
+
+For any clean \(i\), the actual column
+\[
+                      v_i=e_i-(\sigma_i/\sigma_p)e_p
+\]
+is killed by \(W=kP_3(C)+\mathbb R\sigma\), hence lies in \(E_6\).
+We do not assert this of \(e_i\) itself. Put \(s_i=1-c_i\).
+Consider either of the following true rows \(a\) with polynomial
+model \(q\) in reflected clocks:
+\[
+ \begin{array}{c|c|c}
+ a&q(X)&\text{available marks }j\\ \hline
+ b\odot(\varphi(c)-f)&\varphi(1-X)&0,1\\
+ b\odot(u(c)-w)&u(1-X),\quad \deg u\le2&0,1,2 .
+ \end{array}
+\]
+Use the second row only after establishing a fit for \(w\) on
+all living nonzero reads. If \(aY^j\) kills the terminal,
+it is supported strictly before \(p\), so \(aY^jAe_p=0\).
+The [reverse primitive](../../PROOF-CORE.md#a-reverse-primitive-for-a-weighted-row)
+on \(v_i\) therefore gives
+\[
+                (aY^jA)_i=b_iJ[X^jq](s_i).                     \tag{*}
+\]
+Indeed the polynomial row has cost at most \(4+1+6=11\)
+and \(b_p=0\). In the first row the subtracted pure part of
+grade three is paid for \(j\le1\). In the second, do not assign
+grade two to \(w\): instead \(hY^j A\in W\) for \(j\le2\) and
+\(\sigma Y^j A=(1-\theta)^j\sigma A\in W\). Hence the subtracted
+row \(Bw=\alpha k\) contributes zero on \(v_i\).
+
+**Raw and clean counts.** Let \(m\) count raws,
+\(N=E_6\cap\ker B\), \(V=\mathbb R d+wP_4(C)\). The raw
+restriction of \(W\) has rank one. Thus \(\dim N=m-1\), and
+\(N\cap V=\mathbb R d\) by the eleven labels. The vectors of
+\(N\) vanishing at the origin are pure in \(F_6\) by the six
+ordinary moments. If the origin is raw, the vector
+\(z=e_1-(\sigma_1/\sigma_p)e_p\in N\) has origin read one,
+hence has model the shifted Legendre polynomial \(L\) of §11
+by the same moments. Then \(K=L(c)-z\in F_6\) has terminal
+entry one, independent of \(V\) and the raw vectors. In either
+origin status \(7=\dim F_6\ge6+(m-2)\). Rows two and \(p\)
+are distinct raws, so \(m=2\) or \(3\).
+
+If \(m=3\), equality gives \(F_6=V+N\) with a living origin,
+or \(F_6=V+\mathbb R K\) with a raw one. On the clean slots,
+the trace of \(F_6\) is thus zero or a multiple of \(L(c)\).
+The clocks of these slots are distinct because each \(v_i\in E_6\)
+restricts there to its individual axis and must agree there with
+a polynomial in the clock. There are at most five such slots.
+At least four clocks are effective in the clean \(\varphi P_8\)
+quadrature: the cubic endpoint test excludes fewer than three
+and excludes the terminal with three. In that last case
+\(\varphi(1)=0\) by distinctness, so testing with
+\(H_3^2\varphi/(X-1)\) gives a strict sign.
+
+With a living origin and at most five clean slots, four effective
+clocks are impossible, even without assuming distinctness of the
+physical clocks. Each endpoint is effective or a sole ineffective
+slot and a root of \(\varphi\). Thus \(H_4\varphi/[X(X-1)]\)
+is proportional to \(D_5\) by the \(H_4P_4\) tests. Use (*) for
+the first row with \(j=1\) at the physically last contributing
+slot with nonzero reflected clock. Its reflected clock is one
+or the reflection of a nonendpoint factor of \(D_5\): an
+ineffective nonendpoint clock cannot contribute a nonzero
+individual residual since that would need two extra slots.
+Thus this reflected clock is a five-unit, and the monic
+quartic primitive cannot vanish as in §8. This argument
+needs neither distinct physical clocks nor clearance of a
+forward raw tap. With at most four slots,
+three effective clocks would omit both living endpoints, which
+needs at least five slots. Therefore for \(m=2\) there are at
+least five clean slots, and if there are exactly five they are
+all effective (three effective would force both endpoint roots,
+again excluded by the signed terminal test).
+
+**Three raws.** Four effective clocks with a raw origin and
+effective terminal reduce directly to §11. If zero is effective,
+the same \(H_4\) argument and reverse (*) apply because the
+effective clocks include both endpoints.
+Otherwise the effective clocks are \(x,y,z',1\), the first three
+in physical order. The marker \(F(c)-e_{19}/(42b_{19})\),
+\(F=XD_5\), has clean trace a multiple of \(L\) by the formula
+for \(F_6\), so the same \(F-\lambda L\) pencil applies.
+Correct \(f\) by a multiple of \(d\) so
+\(f_2=\varphi(c_2)\), preserving its grade and fit. On \(x,y\), the true
+\(C(\varphi(c)-f),C^2(\varphi(c)-f)\) clear the raw origin,
+row two and every living fit; \(p\) follows both. Any extra
+ineffective slot has zero residual. The grade-five advance is
+exact; the grade-six error is a multiple of \(L\) on these
+receivers. These are exactly the first two-read equations of
+§11, already excluded there.
+
+For five effective clocks, write \(M=F\) if the origin is living
+and \(M=F-\lambda L\) otherwise, subtracting the multiple of
+\(K\) in the terminal marker. Then \(M(c_i)=w_i S(c_i)\) at
+all living nonterminal positions with \(\deg S\le4\). The four
+nonterminal clean clocks are distinct roots disjoint from the
+roots of \(\varphi\), and the eleven active labels give
+\(RM=\varphi S\). The degree comparison of §19 gives
+\(R\mid\varphi\), \(u=\varphi/R\in P_2\). The sole possible
+active exception at a root of \(R\) fits too by
+\(b(w\odot(u(c)-w))=0\). Thus the five slots integrate \(uP_9\)
+since \(Bw=\alpha k\) kills all scalar degrees through nine.
+Use (*) for the second row at marks one and two.
+
+For four effective clocks omitting the terminal,
+\(\varphi(1)=0\). Use (*) for the first row at marks zero and
+one, writing \(\varphi(1-X)=Xq_0(X)\). In both cases the
+four nonterminal contributors in reflected clocks give exactly
+the two primitive tests at the first contributor, the one at the
+second, and the hull orthogonality with weight \(X\) of §19.
+The [same replay](reflected_weight_mod13.py) excludes them.
+Thus three raws are impossible.
+
+**Two raws: recover the grade-four marks.** Here \(d\) is supported
+only at row two since \(d_p=0\). Put \(t=c_3\), \(v=Ad\).
+As in §20, \(t\ne0\) by no duplicate origin and
+\(v_3=-c_2t^2/4\ne0\). Hence \(F_3=\langle d,v\rangle\) by
+the preceding dimension-one result. If \(f_4=3\) then
+\(F_4=\langle d,v,Cv\rangle\) by the eleven active labels and
+the nonzero affine multiplier of \(v\). The first-five argument
+of §20 applies unchanged: \(v_2=0\), \(d_3=d_4=d_5=0\),
+the cubic and quartic primitive defects have the stated spaces,
+and \(Av=\lambda(C-tI)v\) by rows two and three. It forces
+\(c_4=c_5=2t\) and \(A_{54}v_4\ne0\). Then
+\(A((C-tI)v)\in F_5\) has row four zero and row five nonzero,
+contradicting rank at most one on those two rows. No value of
+\(v_p\) is used in this prefix calculation. The one-mark
+comparison into \(F_5\) therefore gives
+\(F_4=\mathbb R d+wP_2(C)\). By the preceding quadratic
+exclusion, it remains only to force that fit or reuse the
+coprime tests.
+
+**Eleven or twelve pools.** At least five clean slots leave
+eleven or twelve living nonzero \(w\)-reads. At eleven nonzero
+pools use the calculation of §20 with \(k\), not \(h\).
+In detail, \(k\) is supported exactly on those living nonzero
+reads, kills \(P_9(c)\), and cannot kill degree ten. An affine
+\(R\) coprime to \(\varphi\) has no active root and is excluded
+by \(kw=0\) and the independence of \(P_9+\langle1/R\rangle\)
+on eleven clocks. If \(R\) is constant, \(kC^7w=0\) by
+\(kC^3\in W\), \(C^4w\in F_6\), excluding a cubic. Thus
+\(u=\varphi/R\in P_2\). At the possible exceptional root of
+\(R\), the two sums against \(k_i\) and \(k_iw_i\) of
+\(w_i-u(c_i)\) vanish just as in §20: \(kE_8=0\) suffices
+since \(w\in F_4\). At most two slots occur there and the pool
+is nonzero, so all fit. This is the excluded quadratic case.
+
+At twelve pools all active positions have distinct clocks, and
+there are exactly five clean slots, all effective, at
+\(0,x,y,z',1\) with the three nonendpoint slots in physical order.
+If \(\varphi/R\in P_2\), the single possible exception again fits
+by the first sum. Otherwise use the original twelve-pool tests
+with the following explicit checks of their premises:
+
+* Correct \(f_2\) by \(d\). For the true inputs
+  \(C^j(\varphi(c)-f)\) of grades at most \(3+j\),
+  \(j=1,2,3\), the raw position two is now zero and \(p\)
+  follows \(x,y,z'\). Every other nonclean position fits.
+  Thus all strict-predecessor equalities used in §§11–14 hold,
+  including the grade-six input with mark \(X(X-x)(X-y)\).
+* The clean slots integrate \(\varphi P_8\), and for constant
+  \(R\) even \(\varphi P_9\) by \(Bf=\alpha Rk\). The room
+  \(V=\mathbb R d+wP_4(C)\) vanishes on the clean slots.
+  The same marker \(G=F(c)-e_{19}/(42b_{19})\) lies in
+  \(F_6\). Whenever it has a nonzero interior clean read it
+  therefore spans the spill. Whenever the original proof instead
+  tests membership in \(V\), membership would still imply
+  \(RF=\varphi S\) by interpolation at the twelve active labels,
+  \(\deg S\le4\). The grade-seven ledger \(f_7=9\) is unchanged.
+* These are the two-read \(D_6-\lambda D_5\) case in §11 for
+  constant \(R\) and cubic \(\varphi\), and for nonconstant
+  coprime \(R\), the degree-zero/one veto of §14, quadratic
+  test of §12 and cubic test of §13, including its common-factor
+  branch. Their arithmetic and rank conclusions are identical.
+
+This excludes \(r=4\) in the stated latest-clean chart. The same
+finite transfer as §14 applies over ordered fields. It is a
+written reduction to the indicated prior tests, not a general
+nineteen-stage exclusion.

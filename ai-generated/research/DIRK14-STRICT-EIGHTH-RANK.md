@@ -468,3 +468,59 @@ Suppose there are five live labels. Let \(S_L\) be all clock functions on \(L\),
 For \(P=R,XR\), the input \(P(c)\) agrees throughout the entire leading crop \(Q\) with \(\sum_{j\in Z}P(c_j)\mathbf e_j\in F_6\). Lower triangularity gives the same \(A\)-read on \(Q\), and this read belongs to \(F_7|_Q\). The true primitive defect \(A P(c)-(JP)(c)\in F_7\) is paid because \(\deg P\le6\). Thus both \(JR\) and \(J(XR)\) evaluated on \(L\) lie in \(F_7|_L\cap S_L\). They are independent there: a vanishing combination would have five double roots, since its derivative is \((a+bX)R\), in degree at most seven. This contradicts the rank-one bound.
 
 The argument uses the normalized physical \(A\) on the whole leading crop, not a tableau formed by deleting its zero-weight rows. Six physical clocks would all have to appear on live rows of \(Q\); an unconditional seventh clock among these eleven and the width-20 chart remain open.
+
+### Two zero diagonals in rows 8 through 12
+
+In the same normalized real \(t=19\) case with one or two zero
+weights, the last at row 7, at least two of \(a_{88},\ldots,a_{12,12}\) vanish.
+In particular the first of these zeros occurs by row 11. This is a
+restriction on ordinary DIRK, which permits zero diagonals, not an
+exclusion at width 20. We prove that the commutator on these five
+rows has rank at most three.
+
+Let \(H=1{:}7\) and \(I=8{:}12\). From the
+[supported-model cut](#a-grade-six-supported-model-cut) we use only
+\(\dim(F_6|_H)=6\) and full row rank of \(E_6\) through row 12;
+we need no crop rank of \(E_7\). Globally \(f_6=6, f_7=7\).
+By \(C(2)\), \(a_{11}^2=a_{11}^2/2\), so row one is zero.
+Every stage column therefore has first entry equal to its scalar
+model at zero. Models through grade seven are unique: a zero
+column has model \(g=xq\), and pairing with \(q(c)\) gives
+\(\int_0^1 xq(x)^2\,dx=0\) at grade at most \(7+6=13\).
+
+For \(g\in x\mathcal P_6\), subtract from \(g(c)\) the unique
+member of \(F_6\) agreeing with it on \(H\); the restriction of
+\(F_6\) there is exactly the space with first entry zero. Denote
+the resulting column restricted to \(I\) by \(P(g)\). Then
+\(P(x\mathcal P_5)=\mathbb R^5\): prescribe zeros on \(H\) and
+arbitrary values on \(I\) using \(E_6\), then take the scalar model.
+
+Put \(X=C_{I,I}\), \(B=A_{I,I}\), and let \(u\) be the restriction
+to \(I\) of a generator of the one-dimensional kernel of restriction
+from \(F_7\) to \(H\). For \(g\in x\mathcal P_5\) there are linear
+functionals \(\delta,\varepsilon\) such that
+\[
+ XP(g)=P(xg)+\delta(g)u,\qquad
+ BP(g)=P(Jg)+\varepsilon(g)u.
+\]
+Indeed, before restriction both differences are pure through grade
+seven and vanish on \(H\); triangularity lets us use the physical
+block \(B\). For \(g\in x\mathcal P_4\) apply these identities twice.
+Since \(xJg-J(xg)-J^2g=0\), we obtain
+\[
+ (XB-BX-B^2)P(g)\equiv
+ \varepsilon(g)Xu-(\delta(g)+\varepsilon(g))Bu
+ \pmod{\mathbb R u}.
+\]
+Neither advance requires a model of grade eight.
+
+If \(P(x\mathcal P_4)\) has dimension five, the image of the
+commutator lies in \(\operatorname{span}(u,Xu,Bu)\), as needed.
+Otherwise it has dimension four. Choose nonzero \(g\in x\mathcal P_4\)
+with \(P(g)=0\). It spans the kernel even on \(x\mathcal P_5\), so
+\(P(xg)\ne0\) and hence \(\delta(g)\ne0\). The displayed congruence
+then gives a nontrivial dependence among \(u,Xu,Bu\). The commutator
+maps the four-dimensional space into at most two dimensions, again
+giving rank at most three. If \(u=0\), only the first case is possible
+and the commutator vanishes. Its diagonal entries are \(-a_{ii}^2\);
+triangularity proves the claim.

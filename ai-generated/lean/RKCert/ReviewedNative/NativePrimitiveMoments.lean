@@ -8,9 +8,8 @@ public import RKCert.ReviewedNative.GradedPrimitives
 
 /-! # Exact unit moments with an endpoint equation
 
-The beta moment kernel is an ordinary Cauchy system fed one extra row.
-For a polynomial with both endpoints zero, the added row at index −1
-is precisely the sum-of-coefficients endpoint condition. This requires
+For a polynomial with both endpoints zero, the sum-of-coefficients
+condition supplies the mass row of the finite Cauchy system. This requires
 no positivity or tabulated matrix computation. -/
 namespace RKResearch.Certified.Graded.NativeMoments
 open Polynomial
@@ -63,59 +62,23 @@ theorem x_moments_detect {P : K[X]} {n : ℕ} (d : P.natDegree≤n)
   have z := cauchy_kernel x y a xi yi nz m
   rw [←e,show a=0 from funext z,map_zero]
 
-/-- At an extra artificial index −1 the rescaled coefficient row is
-exactly the endpoint equation, so it completes the finite Cauchy system. -/
+/-- The endpoint equation supplies the row of ones. -/
 private theorem extra_row_cauchy {n : ℕ} (a : Fin (n+1)→K) (mass : (∑ j,a j)=0)
     (tests : ∀ i : Fin n, (∑ j : Fin (n+1), a j/((i.val+j.val+2:ℕ):K))=0) :
     ∀ j,a j=0 := by
-  let y : Fin (n+1)→K := fun j => ((j.val+2:ℕ):K)
-  let x : Fin (n+1)→K := Fin.cases (-1) (fun i : Fin n => (i.val:K))
-  let a' : Fin (n+1)→K := fun j => (y j-1)*a j
-  have cast_ne (i : Fin n) : (i.val:K)≠ -1 := by
-    intro h
-    apply (Nat.cast_ne_zero.mpr (Nat.succ_ne_zero i.val) : ((i.val+1:ℕ):K)≠0)
-    rw [Nat.cast_add,Nat.cast_one,h,neg_add_cancel]
-  have hx : Function.Injective x := by
-    intro i j
-    refine Fin.cases ?_ (fun i => ?_) i
-    · refine Fin.cases (fun _ => rfl) (fun j h => ?_) j
-      exact (cast_ne j (by simpa only [x,Fin.cases_zero,Fin.cases_succ] using h.symm)).elim
-    · refine Fin.cases (fun h => ?_) (fun j h => ?_) j
-      · exact (cast_ne i (by simpa only [x,Fin.cases_zero,Fin.cases_succ] using h)).elim
-      · have e : (i.val:K)=(j.val:K) := by simpa only [x,Fin.cases_succ] using h
-        exact congrArg Fin.succ (Fin.ext (Nat.cast_injective e))
-  have hy : Function.Injective y := by
-    intro i j h
-    have e : i.val+2=j.val+2 := Nat.cast_injective h
-    exact Fin.ext (by omega)
-  have ny (j : Fin (n+1)) : y j-1≠0 := by
-    have e : y j-1 = (((j.val+1:ℕ):K)) := by dsimp [y]; push_cast; ring
-    rw [e]
+  let x : Fin n → K := fun i => (i.val : K)
+  let y : Fin (n+1) → K := fun j => ((j.val+2 : ℕ) : K)
+  refine cauchy_kernel_with_ones x y a ?_ ?_ ?_ mass ?_
+  · exact fun _ _ h => Fin.ext (Nat.cast_injective h)
+  · intro i j h
+    have same : i.val + 2 = j.val + 2 := Nat.cast_injective h
+    exact Fin.ext (Nat.add_right_cancel same)
+  · intro i j
+    change (i.val : K) + ((j.val+2 : ℕ) : K) ≠ 0
+    rw [← Nat.cast_add]
     exact Nat.cast_ne_zero.mpr (by omega)
-  have nz (i j : Fin (n+1)) : x i+y j≠0 := by
-    refine Fin.cases ?_ (fun i => ?_) i
-    · change -1+y j≠0
-      rw [add_comm,←sub_eq_add_neg]
-      exact ny j
-    · simp only [x,Fin.cases_succ,y,←Nat.cast_add]
-      exact Nat.cast_ne_zero.mpr (by omega)
-  have test (i : Fin (n+1)) : (∑ j : Fin (n+1), a' j/(x i+y j))=0 := by
-    refine Fin.cases ?_ (fun i => ?_) i
-    · rw [←mass]
-      apply Finset.sum_congr rfl
-      intro j _
-      change (y j-1)*a j/(-1+y j)=a j
-      rw [add_comm,←sub_eq_add_neg,mul_comm,mul_div_cancel_right₀ _ (ny j)]
-    · have t : (∑ j : Fin (n+1), a j/(x i.succ+y j))=0 := by
-        simpa only [x,Fin.cases_succ,y,←Nat.cast_add,Nat.add_assoc] using tests i
-      have split (j : Fin (n+1)) :
-          a' j/(x i.succ+y j)=a j-(x i.succ+1)*(a j/(x i.succ+y j)) := by
-        dsimp only [a']
-        field_simp [nz i.succ j]
-        ring
-      simp_rw [split,Finset.sum_sub_distrib,←Finset.mul_sum,mass,t,mul_zero,sub_zero]
-  intro j
-  exact (mul_eq_zero.mp (cauchy_kernel x y a' hx hy nz test j)).resolve_left (ny j)
+  · intro i
+    simpa only [x, y, Nat.cast_add, add_assoc] using tests i
 
 /-- N moments of (1−X)·P plus P(0)=0 detect a polynomial of degree ≤N in
 any characteristic-zero field; the endpoint at 1 is automatic. -/

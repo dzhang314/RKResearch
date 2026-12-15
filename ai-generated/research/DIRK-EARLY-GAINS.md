@@ -217,6 +217,12 @@ has degree below \(q+1\) in either case of (6), giving (6).
 
 ## When the errors are proportional
 
+The [Lean opening contradiction](../lean/RKCert/ReviewedNative/Chronological/DIRKProportionalOpening.lean)
+rules out four independent sampled rows in the six-input nondegenerate
+proportional case, given the compressed causal taps and clock guard.
+It derives the row fits before comparing the two continuation ratios.
+The extraction from an actual tableau and the other rank cases remain separate.
+
 First take \(m=5,6\) and suppose \(f_h-f_{h-1}=1\). For five
 inputs also suppose \(f_h-f_{h-2}=2\), exactly the two equalities
 needed to contradict a failure of the first line of (1).

@@ -351,27 +351,74 @@ proves \(\dim U_6\ge5\).
 
 ### A grade-six supported-model cut
 
-In the normalized real width-20 lower triangular \(C(2)\) chart of ordinary order 14 with \(b_{20}\ne0,\ c_{20}=1\), assume \(t=19,\ f_6=6\). For a leading \(Q=1{:}q\), \(1\le q\le18\), write \(e_Q=\dim(E_6|_Q)\), \(f_Q=\dim(F_6|_Q)\). Then
+In the normalized real width-20 terminal-one chart of ordinary order
+14, let \((\dim E_6,\dim E_7)=(13,15)\), \(b_{20}\ne0\) and \(c_{20}=1\).
+For every proper leading crop \(Q=1{:}q\), write \(e_Q=\dim(E_6|_Q)\)
+and \(f_Q=\dim(F_6|_Q)\). Then
 \[
-                 e_Q=q\quad\text{or}\quad e_Q-f_Q\ge5.
+                      e_Q=\min(q,7+f_Q).
 \]
-In particular, if restriction is injective on \(F_6\), \(e_Q\ge\min(q,11)\).
+If \(e_Q<q\), then \(\dim(E_7|_Q)>e_Q\) as well.
+The proof uses neither \(C(2)\) nor \(t=19\) beyond the stated
+normalization and ranks. It is a written result, not a width-20
+exclusion or a new Lean certificate.
 
-All \(\mathcal P_6\) models occur by clock evaluation, and they are unique by the paid square of a model difference (degree at most twelve), so \(\dim E_6=13\). Put \(I=Q^c\). The model of each actual \(E_6\) column supported on \(I\) has zero constant term by its literal origin read. Write this model image as \(xH\), \(H\subset\mathcal P_5\). Their model kernel consists exactly of the supported pure columns. Hence \(\dim H=7-e_Q+f_Q\). It suffices to show that \(\operatorname{codim}_{\mathcal P_5}H\le3\) forces full row rank on \(Q\).
+Use \(N=A^{\mathsf T},\ Y=I-C,\ w=Y\mathbf b\), and the terminal-zero
+annihilator \(M_j^0=\operatorname{Ann}E_{13-j}\cap\{\lambda_{20}=0\}\),
+in forward labels. The [terminal normalization and mark](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#2-the-minimal-cubic-obstruction-pays-one-more-terminal-rank)
+give \(D_1=D_2=0\), a zero first row of \(N\) in reverse chronology,
+and \(\mathbf e_{20}\in E_7\). Thus \(\dim M_6^0=5\).
+The grade-six model map \(E_6\to\mathcal P_6\) is onto by the clock
+columns; it is well-defined by testing the model of a zero vector
+against itself with \(\mathbf b\), at grade at most twelve. Its kernel
+is \(F_6\). If \(\mathbf e_{20}\in E_6\) has model \(g\), then its
+pairing with \(g(C)w\) is zero on the tableau but equals
+\(\int_0^1(1-x)g(x)^2\,dx\), paid at grade at most \(6+6+1=13\).
+This makes the axis pure, contrary to \(b_{20}\ne0\). Hence
+\(\dim M_7^0=6\).
 
-Use \(U_j=(\operatorname{Ann}E_{13-j}\cap\{\lambda_{20}=0\})|_I\) for \(3\le j\le7\). The physical \(N=A^\mathsf{T},Y=\operatorname{diag}(1-c)\) restrict and advance these spaces; the genuine \(D_j\) belong to them. Rows 19 and 20 remain physical, with the first reversed row and clock zero and \(b_{20}\ne0\). The normalized \(D_1=D_2=0\), and \(d_{19}=D_{3,19}=b_{19}(1-c_{19})^3/6\ne0\). Every \(U_j\) kills columns of grade at most \(13-j\) supported on \(I\). We use the [localized cubic split](DIRK14-TERMINAL-ONE-NULLITY.md#3-a-localized-reverse-cubic-bound), with the following three checks:
+**No invariant subspace can be lost from \(M_6^0\).** Suppose
+\(0\ne K\subset M_6^0\) is preserved by \(N,Y\).
+In reverse chronology, eliminate a first-pivot basis of \(K\)
+separately on each clock (possible by \(Y\)-invariance), then read
+the nonpivot coordinates. This gives a quotient map \(T\) with
+kernel \(K\), reading each retained coordinate from itself and
+earlier coordinates only. With \(S\) inserting zeros at the pivots,
+\(ST\) differs from the identity by a map into \(K\).
+Thus \(TNS\) is lower triangular in reverse order and intertwines
+\(N\) via \(T\); the retained diagonal clock intertwines \(Y\).
+The first reversed coordinate is unchanged because \(K\) is
+terminal-zero. Since \(K\) kills \(\mathbf1\), ordinary summation
+on the quotient preserves all summed reflected moments through degree
+thirteen. The image flag \(TM_j^0\) still kills summation, has both
+advances, and contains the reflected defects of \(T\mathbf b\), with
+the first two zero. The first reversed row and clock are still zero
+and its scalar weight is \(b_{20}\ne0\).
+These are the structural hypotheses of the
+[width-independent signed cubic obstruction](https://github.com/dzhang314/RKResearch/blob/e20de8fcd3624c9e9a06f37d63ad922dcf4b9893/ai-generated/research/dirk14-width-nineteen-full-eleven-forces-marked-c2/README.md#1-a-genuinely-saturated-terminal-zero-cubic-flag-is-impossible-at-any-size),
+which rules out \(\dim TM_6^0\le4\). No rooted order of a quotient
+tableau is asserted.
 
-* **No stall through \(U_7\).** Equality makes the common space invariant, so [two-seed forcing](DIRK-LINEAR-WORD-BOUND.md#use-the-reverse-flag-on-the-remaining-rows) puts \(w=Yb\), restricted to \(I\), in it. For \(0\ne p\in H\) the clock multiple \(p(C)w|_I\) then kills the supported lift \(g_{xp}\), but the full moment is \(\int_0^1 x(1-x)p^2>0\), at grade at most \(6+5+1=12\).
-* **Five proper labels and detector blocks.** A hull \(R\) of at most four proper \(w\)-live labels, or of the proper \(b\)-blocks outside an invariant \(U_4\) or \(U_5\), would make \(R(C)w|_I\) zero or in that space, as in the localized proof. Its clock multiples test \(R\mathcal P_j\) on \(H\) under the positive density \(\rho=x(1-x)\); invariance is on the row. Its reads on \(AC^r g_{xp}\) test \(x^rT_R\) under \(\rho\), since
-  \[
-    \int_0^1 (1-t)R(t)\!\int_0^t x^{r+1}p(x)\,dx\,dt
-       =\int_0^1 \rho(x)p(x)x^rT_R(x)\,dx,\qquad
-    T_R(x)=\frac{\int_x^1 (1-t)R(t)\,dt}{1-x}.
-  \]
-  These advanced columns are still supported on \(I\) and have grade at most eight for \(r\le1\). If \(a=\deg R\le2\), use \(R\mathcal P_3\subset\mathcal P_5\). If \(a=3,4\), use the five polynomials spanning \(R\mathcal P_{6-a}+T_R\mathcal P_{a-3}\subset\mathcal P_6\). The numerator of \(T_R\) has degree \(a+2\), a double zero at 1, and a double zero at every shared root of \(T_R\) and \(R\); thus \(T_R\) is nonzero at at least two distinct roots of \(R\). The sum is direct by evaluation at those roots. Clock reads cost at most \(6+6+1=13\), and the primitive reads cost \(6+r+1+a+1\): \(11\) for \(a=3,r=0\), and \(12,13\) for \(a=4,r=0,1\). Restricting the positive \(\rho\)-pairing from \(\mathcal P_6\) to \(\mathcal P_5\) loses at most one dimension. In both cases at least four independent forms cannot all kill \(H\).
-* **Monomial alternative.** Use only the local chronology in the cited split, not its standalone quadrature theorem. The remaining \(Yd=\gamma Y^m b|_I\in U_4\), \(2\le m\le4,\ \gamma\ne0\), and its first three clock advances lie in \(U_4,\ldots,U_7\). They would kill the lifts, but they give four independent polynomial tests \((1-x)^\ell\), \(0\le\ell\le3\), on \(\mathcal P_5\) under the positive weight \(x(1-x)^m\), paid through \(6+m+3\le13\).
-
-The split gives \(\dim U_6\ge5\); strictness to \(U_7\) gives \(\dim U_7\ge6\). Its full space has dimension six: \(e_6=13\) and \(\mathbf e_{20}\notin E_6\), since testing a model \(p_0\) of that axis against \(p_0(C)w\) gives \(\int_0^1 (1-x)p_0^2=0\); a pure axis is then impossible by \(b_{20}\ne0\). Six at \(U_6\) would violate strictness, so \(\dim U_6=5,\ \dim U_7=6\), and restriction at \(U_7\) is injective. Every \(E_6\)-annihilator supported on \(Q\) lies in its kernel, proving full row rank. All payments are on the full physical tableau, not a quadrature on \(I\).
+**A deficient crop loses only pure columns.** If \(e_Q<q\), let
+\(K_j\) be the subspace of \(M_j^0\) supported on \(Q\), for \(j=6,7\).
+Then \(K_7\ne0\) by row deficiency and \(K_6\subset K_7\).
+Equality would make the common space invariant by triangular
+support and the grade advances, which the quotient argument forbids.
+This also gives the strict \(E_7\) rank increase on \(Q\).
+On the complementary suffix \(I\), the spaces \(U_j=M_j^0|_I\)
+therefore coincide: the full ranks differ by one and at least one
+more dimension is lost at grade seven. The common space is invariant
+under the restricted \(N,Y\). It contains the two seeds
+\(2D_2|_I=0,\ 3D_3|_I\), since suffix restriction commutes with
+both reverse operators. The
+[Lean two-seed lemma](https://github.com/dzhang314/RKResearch/blob/e20de8fcd3624c9e9a06f37d63ad922dcf4b9893/ai-generated/lean/RKCert/ReviewedNative/DIRKSeedReduction.lean#L25-L32)
+puts \(w|_I\) in this space. If a grade-six column \(u\) supported
+on \(I\) has model \(g\), then \(g(C)w|_I\in U_7\) kills \(u|_I\),
+yet the paid pairing on the full tableau is again
+\(\int_0^1(1-x)g(x)^2\,dx\) at grade at most thirteen.
+Thus \(g=0\). The restriction kernels on \(E_6,F_6\) coincide,
+so \(e_Q-f_Q=7\). Together with \(e_Q\le q,7+f_Q\), this proves
+the formula.
 
 Return to the normalized terminal \(t=19,\ f_6=6,f_7=7\) cell.
 If \(u\in F_7\setminus F_6\) vanishes on a leading crop \(Q\), then
@@ -398,7 +445,15 @@ later tap is at most **8**, and with two zero weights the first
 is at most **6**. This restricts the indicated normalized chart;
 it is not a width-20 exclusion.
 
-If the last zero weight is at row 7, its tap is at row 8; the above pure escape gives \(F_6|_{1:7}\) rank six, so \(F_6\) also restricts injectively through row 11 and the supported-model cut gives \(\operatorname{rank} E_6|_{1:11}=11\).
+If the last zero weight is at row 7, its tap is at row 8.
+The above pure escape gives \(F_6|_{1:7}\) rank six, so \(F_6\)
+restricts injectively on all longer crops. The formula gives full
+\(E_6\) row rank through row 13, and the strict rank increase gives
+full \(E_7\) row rank through row 14. On rows \(1{:}13\) the ordinary-live
+restriction of \(E_6\) still has full row rank \(13-z\), where \(z\)
+is the number of ordinary zero weights. Their axes belong to \(F_6\),
+so the restricted pure rank is at most \(6-z\). At least seven
+distinct ordinary-live clocks are therefore needed on that crop.
 
 ### Six ordinary-live clocks through row 11
 
@@ -412,4 +467,4 @@ Suppose there are five live labels. Let \(S_L\) be all clock functions on \(L\),
 \]
 For \(P=R,XR\), the input \(P(c)\) agrees throughout the entire leading crop \(Q\) with \(\sum_{j\in Z}P(c_j)\mathbf e_j\in F_6\). Lower triangularity gives the same \(A\)-read on \(Q\), and this read belongs to \(F_7|_Q\). The true primitive defect \(A P(c)-(JP)(c)\in F_7\) is paid because \(\deg P\le6\). Thus both \(JR\) and \(J(XR)\) evaluated on \(L\) lie in \(F_7|_L\cap S_L\). They are independent there: a vanishing combination would have five double roots, since its derivative is \((a+bX)R\), in degree at most seven. This contradicts the rank-one bound.
 
-The argument uses the normalized physical \(A\) on the whole leading crop, not a tableau formed by deleting its zero-weight rows. Six physical clocks would all have to appear on live rows of \(Q\); an unconditional seventh clock, the row-12 rank, and the width-20 chart remain open.
+The argument uses the normalized physical \(A\) on the whole leading crop, not a tableau formed by deleting its zero-weight rows. Six physical clocks would all have to appear on live rows of \(Q\); an unconditional seventh clock among these eleven and the width-20 chart remain open.

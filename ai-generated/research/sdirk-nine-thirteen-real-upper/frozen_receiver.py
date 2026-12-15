@@ -13,7 +13,7 @@ assert sha256(raw).hexdigest() == '824794a915237949399e5a13d270235c8a8bb07c18bb6
 data = json.loads(raw)
 
 
-def full_trace(data, report=True, signed=False):
+def full_trace(data, report=True, signed=False, terminal_cuts=False):
     from functools import reduce
     from math import comb, gcd, lcm
     D8,C3=data['field']
@@ -145,30 +145,51 @@ def full_trace(data, report=True, signed=False):
         assert not (x[-1]-(T-1))
         print('archived signed D(1) and terminal normalized clock verified exactly')
 
-        p0,uq,zq=193,7*143%193,172
-        def ev(a,t):
-            y=0
-            for c in reversed(a):
-                y=(t*y+c)%p0
-            return y
-        assert not ev(U,uq) and not ev(C3,zq)
-        def red(a):
-            return sum(c*pow(uq,j%8,p0)*pow(zq,j//8,p0) for j,c in enumerate(a.v))*pow(a.d,-1,p0)%p0
-        di=pow(red(dem),-1,p0)
-        eta,aa,bb=(red(a)*di%p0 for a in (u,v,w))
-        def legr(m,xx):
-            return sum((-1)**(m-j)*comb(m,j)*comb(m+j,j)*pow(red(T),m-j,p0)*pow(xx,j,p0)
-                       for j in range(m+1))%p0
-        assert (aa*legr(4,eta)+bb*legr(5,eta))%p0
-        xx=[]
-        for block in bs:
-            y=list(map(red,block))
-            roots=y if len(y)==1 else [h for h in range(p0) if (h*h-y[1]*h+y[0])%p0==0]
-            assert len(roots)==len(y)
-            xx.extend((h+1)%p0 for h in roots)
-        assert len(set(xx))==13
-        assert eta not in [xx[i] for i in (3,4,6,7,8,9,10,11,12)]
+        def fixed_place(p0,q0,z0):
+            uq=7*q0%p0
+            def ev(a,t):
+                y=0
+                for c in reversed(a):
+                    y=(t*y+c)%p0
+                return y
+            for f,r in ((U,uq),(C3,z0)):
+                assert not ev(f,r) and ev([j*a for j,a in enumerate(f) if j],r)
+            def red(a):
+                return sum(c*pow(uq,j%8,p0)*pow(z0,j//8,p0) for j,c in enumerate(a.v))*pow(a.d,-1,p0)%p0
+            di=pow(red(dem),-1,p0)
+            eta,aa,bb=(red(a)*di%p0 for a in (u,v,w))
+            D=red(T)
+            def leg_poly(m):
+                return [(-1)**(m-j)*comb(m,j)*comb(m+j,j)*pow(D,m-j,p0)
+                        for j in range(m+1)]
+            l4,l5=leg_poly(4)+[0],leg_poly(5)
+            Q=[(aa*v+bb*w)%p0 for v,w in zip(l4,l5)]
+            assert aa and ev(Q,eta)
+            x,b,delta=[],[],[]
+            start=0
+            for block,weight in zip(bs,densities):
+                z=list(map(red,block))
+                roots=z if len(z)==1 else [h for h in range(p0) if (h*h-z[1]*h+z[0])%p0==0]
+                assert len(roots)==len(z)
+                x.extend((h+1)%p0 for h in roots)
+                b.extend(ev(list(map(red,weight)),h) for h in roots)
+                defect=list(map(red,D4[start:start+len(z)]))
+                delta.extend(ev(defect,h) for h in roots)
+                start+=len(z)
+            assert len(set(x))==13 and eta not in [x[i] for i in chosen]
+            if p0==193:
+                assert eta not in x
+            assert x[-1]==(D-1)%p0
+            assert all(bool(w)==(i in chosen) for i,w in enumerate(b))
+            assert all(((x[i]-eta)*delta[i]-ev(Q,x[i]))%p0==0 for i in chosen)
+            return D,eta,Q,x,b,delta,chosen
+
+        place193=fixed_place(193,143,172)
         print('distinct old live clocks and old graph pole units verified')
+        if terminal_cuts:
+            print('all 13 old clocks distinct from the graph pole')
+            terminal_replay(193,place193,subset=True)
+            terminal_replay(983,fixed_place(983,618,835))
     return dem,u,v,w
 
 def five_mark_causal():
@@ -397,8 +418,252 @@ def five_mark_causal():
     assert sum(check(c) for m in range(4) for c in combinations(range(3),m))==19
 
 
+
+def terminal_replay(p, place, subset=False):
+    """Old-clock subset guard and finite-free units for the terminal cuts."""
+    D,eta,Q,x,b,D4,active=place
+
+    def trim(a):
+        while len(a)>1 and not a[-1]:a.pop()
+        return a
+
+    def add(a,b):
+        return trim([((a[i]if i<len(a)else 0)+(b[i]if i<len(b)else 0))%p
+                     for i in range(max(len(a),len(b)))])
+    def sub(a,b):
+        return add(a,[-z for z in b])
+    def mul(a,b):
+        out=[0]*(len(a)+len(b)-1)
+        for i,x in enumerate(a):
+            for j,y in enumerate(b):out[i+j]=(out[i+j]+x*y)%p
+        return trim(out)
+    def scale(a,c):
+        return [(z*c)%p for z in a]
+    def val(a,t):
+        y=0
+        for x in reversed(a):
+            y=y*t+x
+            if isinstance(y,int):y%=p
+        return y
+    def polyprod(a):
+        r=[1]
+        for t in a:r=mul(r,[-t,1])
+        return r
+    def prodi(a):
+        r=1
+        for v in a:r=r*v%p
+        return r
+    def interp(x,y):
+        M=[0]
+        for j,t in enumerate(x):
+            other=x[:j]+x[j+1:]
+            d=prodi(t-z for z in other)
+            M=add(M,scale(polyprod(other),y[j]*pow(d,-1,p)))
+        return M
+    def by_linear(a,t):
+        # Exact polynomial division by X-t, monic.
+        assert len(a)>1
+        z=[0]*(len(a)-1)
+        z[-1]=a[-1]
+        for j in range(len(z)-2,-1,-1):z[j]=(a[j+1]+t*z[j+1])%p
+        assert (z[0]*t+a[0])%p==0
+        return z
+    def cut_J(a):
+        return sub([0]+[y*pow(j+1,-1,p)%p for j,y in enumerate(a)],a)
+    def I(f):
+        z=sum(a*pow(D,j,p)*pow(j+1,-1,p)for j,a in enumerate(f))
+        return z%p if isinstance(z,int)else z
+
+    G=polyprod(x[i]for i in active)
+    Gprime={i:prodi(x[i]-x[j]for j in active if j!=i)for i in active}
+    C=-I([0]*4+Q)%p
+    L=I(G)
+    Q0=val(Q,eta)
+
+
+
+    assert L and C and Q0 and val(G,eta)
+    if subset:
+        target=-C*val(G,eta)*pow(Q0*L%p,-1,p)%p
+        products=[prodi(eta-x[i] for i in I) for I in combinations(active,4)]
+        assert len(products)==126 and target not in products
+        print('old scalar hull moment nonzero mod 193:',L)
+        print('excluded four-old-clock product residue:',target,'out of',len(products),'choices')
+        return
+
+    def certificate(s0,t0,last):
+        both=t0!=last
+        r,s,t=x[12],x[s0],x[t0]
+        G7=polyprod(x[i]for i in active if i not in (s0,t0))
+        F0=by_linear(G7,r)
+        if both:F0=by_linear(F0,x[last])
+        K=C*val(G,eta)*pow(Q0*prodi(eta-v for v in (r,s,t))%p,-1,p)%p
+
+        def qvalue(F,i,S,P):
+            j=t0 if i==s0 else s0
+            # Literal -F(x_i) B_i H'(x_i)/C, canceling P(x_i) before reduction.
+            BH=(x[i]-x[j])*(x[i]-r)*(b[i]*(x[i]**2-S*x[i]+P)
+                                     -(K+L*(eta-x[i]))*pow(Gprime[i],-1,p))
+            return -val(F,x[i])*BH*pow(C,-1,p)%p
+
+        def read6(u,y):
+            S,P=(u+y)%p,u*y%p
+            q=interp([eta,s,t],[val(G7,eta)*pow(Q0,-1,p)%p,qvalue(G7,s0,S,P),qvalue(G7,t0,S,P)])
+            v=by_linear(sub(G7,mul(q,Q)),eta)
+            return I(mul(polyprod([r,y]),cut_J(v)))
+
+        def read5(F,S,P):
+            q=interp([eta,s],[val(F,eta)*pow(Q0,-1,p)%p,qvalue(F,s0,S,P)])
+            v=by_linear(sub(F,mul(q,Q)),eta)
+            a=(val(q,t)-qvalue(F,t0,S,P))%p if both else 0
+            return a,I(mul([(-r*P)%p,(P+r*S)%p,-(S+r)%p,1],cut_J(v)))
+
+        c0=read6(0,0);cU=(read6(1,0)-c0)%p;cY=(read6(0,1)-c0)%p
+        cUY=(read6(1,1)-c0-cU-cY)%p
+        assert (c0*cUY-cU*cY)%p
+        den=[cU,cUY];num=[-c0,-cY]
+        Snum=add([0]+den,num)
+        Pnum=[0]+num
+        Fs=[F0,[0]+F0]if both else [F0]
+        signed=[]
+        for F in Fs:
+            o=read5(F,0,0);ss=read5(F,1,0);pp=read5(F,0,1)
+            signed.append([add(add(scale(den,c),scale(Snum,d-c)),scale(Pnum,e-c))
+                           for c,d,e in zip(o,ss,pp)])
+        poly=sub(mul(signed[1][0],signed[0][1]),mul(signed[0][0],signed[1][1])) if both else signed[0][1]
+        assert len(poly)==(5 if both else 3)
+        poly=scale(poly,pow(poly[-1],-1,p))
+
+        def divrem(a,b):
+            a=trim(a[:]);b=trim(b[:])
+            q=[0]*max(1,len(a)-len(b)+1)
+            e=pow(b[-1],-1,p)
+            while any(a) and len(a)>=len(b):
+                j=len(a)-len(b);c=a[-1]*e%p
+                q[j]=c
+                for k,v in enumerate(b):a[j+k]=(a[j+k]-c*v)%p
+                trim(a)
+            return trim(q),a
+
+        class R:
+            def __init__(self,a):
+                if isinstance(a,R):self.a=a.a
+                else:self.a=divrem([a]if isinstance(a,int)else a,poly)[1]
+            def __bool__(self):return any(self.a)
+            def __add__(self,o):return R(add(self.a,R(o).a))
+            __radd__=__add__
+            def __neg__(self):return R([-a for a in self.a])
+            def __sub__(self,o):return self+-R(o)
+            def __rsub__(self,o):return -self+o
+            def __mul__(self,o):return R(mul(self.a,R(o).a))
+            __rmul__=__mul__
+            def inv(self):
+                a,b=poly[:],self.a[:];r,s=[0],[1]
+                while any(b):
+                    q,c=divrem(a,b);a,b=b,c
+                    r,s=s,sub(r,mul(q,s))
+                assert len(a)==1 and a[0],(s0,t0,last,self.a,a)
+                return R(scale(r,pow(a[0],-1,p)))
+            def __truediv__(self,o):return self*R(o).inv()
+            def __rtruediv__(self,o):return R(o)*self.inv()
+            def __pow__(self,n):
+                v=R(1)
+                for _ in range(n):v=v*self
+                return v
+        def prod(a):
+            v=R(1)
+            for u in a:v=v*u
+            return v
+        def rmul(a,b):
+            out=[R(0)]*(len(a)+len(b)-1)
+            for i,x in enumerate(a):
+                for j,y in enumerate(b):out[i+j]=out[i+j]+x*y
+            return out
+        def radd(a,b):
+            return [(a[i]if i<len(a)else R(0))+(b[i]if i<len(b)else R(0))
+                    for i in range(max(len(a),len(b)))]
+        def rinterp(nodes,vals):
+            q=[R(0)]*len(nodes)
+            for j,z in enumerate(nodes):
+                rest=[v for i,v in enumerate(nodes)if i!=j]
+                a=vals[j]/prod(z-u for u in rest)
+                q=radd(q,[a*b for b in polyprod(rest)])
+            return q
+        def rdivide(a,t):
+            p=[R(0)]*(len(a)-1)
+            p[-1]=a[-1]
+            for i in range(len(p)-2,-1,-1):p[i]=a[i+1]+t*p[i+1]
+            assert not (p[0]*t+a[0])
+            return p
+        def read(p,mask):
+            a=radd([R(0)]+[c/(j+1)for j,c in enumerate(p)],[-c for c in p])
+            return I(rmul(a,mask))
+        y=R([0,1]);u=(-c0-cY*y)/(cU+cUY*y)
+        (y-eta).inv();(u-eta).inv()
+        Au=(K-L*(u-eta))/(y-u);Ay=L-Au
+        wu,wy=Au/val(G,u),Ay/val(G,y)
+        mass={i:b[i]-(K+L*(eta-x[i]))/((u-x[i])*(y-x[i])*Gprime[i])for i in active}
+        H=[r,s,t,u,y]
+        E=[C/(prod(v-w for j,w in enumerate(H)if j!=i)*m)
+           for i,(v,m)in enumerate(zip(H,[1,mass[s0],mass[t0],wu,wy])) if i]
+        Es,Et,Eu,Ey=E
+        delta={i:R(D4[i])for i in active}
+        delta[s0]=delta[s0]+Es/(s-eta);delta[t0]=delta[t0]+Et/(t-eta)
+        du,dy=(val(Q,u)+Eu)/(u-eta),(val(Q,y)+Ey)/(y-eta)
+        F=(u-r)*wu*du**2+(y-r)*wy*dy**2
+        F+=sum((x[i]-r)*mass[i]*delta[i]**2 for i in active if i!=12)
+        F.inv()
+
+        # Independent physical-row check: construct q from F(s)/E_s, with
+        # E_s using the actual marked mass and H', not the affine formula.
+        q=rinterp([eta,s,t],[R(val(G7,eta))/Q0,-val(G7,s)/Es,-val(G7,t)/Et])
+        p6=rdivide(radd(G7,[-c for c in rmul(q,Q)]),eta)
+        assert all(not (val(p6,x[j])+val(q,x[j])*delta[j]) for j in active)
+        P2=[r*y,-(r+y),R(1)]
+        assert not read(p6,P2)
+
+        Q5=[]
+        for F0 in Fs:
+            q=rinterp([eta,s],[R(val(F0,eta))/Q0,-val(F0,s)/Es])
+            p5=rdivide(radd(F0,[-c for c in rmul(q,Q)]),eta)
+            Q5.append((p5,q))
+        if both:
+            a,b0=[val(p5,t)+val(q,t)*delta[t0]for p5,q in Q5]
+            p5=radd([b0*v for v in Q5[0][0]],[-a*v for v in Q5[1][0]])
+            q=radd([b0*v for v in Q5[0][1]],[-a*v for v in Q5[1][1]])
+            # The unchanged old12 stage uses its original D4, not a modified value.
+            assert not (delta[last]-D4[last])
+        else:
+            p5,q=Q5[0]
+        assert all(not (val(p5,x[j])+val(q,x[j])*delta[j])
+                   for j in active if j not in (last,12))
+        P3=rmul([-r,R(1)],rmul([-u,R(1)],[-y,R(1)]))
+        assert not read(p5,P3)
+        return True
+
+
+    counts=[0,0]
+    # The indices of the two residue roots of the old11/12 block
+    # are not their physical order. Test either image of old12.
+    for t in (10,11):
+        early=[3,4,6,7,8,9,21-t]
+        for s in early:
+            assert certificate(s,t,t)
+            counts[0]+=1
+        for s,u in combinations(early,2):
+            assert certificate(s,u,t)
+            counts[1]+=1
+    assert counts==[14,42]
+    print('fixed place 983: literal prefix/causal evaluations, pole offsets, leading and square units')
+    print('second-change old12 / both-earlier specializations:',*counts)
+
+
 if sys.argv[2:] == ['--five-mark-causal']:
     five_mark_causal()
+    raise SystemExit
+
+if sys.argv[2:] == ['--terminal-cuts']:
+    full_trace(data, report=False, signed=True, terminal_cuts=True)
     raise SystemExit
 
 if sys.argv[2:] == ['--signed-terminal']:

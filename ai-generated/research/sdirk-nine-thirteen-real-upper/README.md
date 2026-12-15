@@ -184,72 +184,192 @@ data from the unchanged archive and prints all nineteen bounds.
 The zero-prefix proof uses only these low data, not any proposed
 higher primitive repair.
 
-## A replica-first extension forces the old terminal clock
+## Two old fourth-column changes do not suffice for three clean appends
 
-Keep the archived thirteen clocks and $Ac,Ac^2$, changing $Ac^3$
-only at two distinct supported old clocks $s,t$. Append a replica
-at a third supported old clock $r$, then two distinct clocks $y,z$
-off the nine supported old clocks and different from $\eta$. All
-three new rows are C(3)-clean. This template cannot give order ten.
-The common diagonal is fixed by the old first row. Output weights
-and remaining taps are free; no unrestricted stage floor follows.
+Keep the archived thirteen clocks and columns $Ac,Ac^2$. Allow $Ac^3$
+to change on at most two of the nine supported old rows. Append three
+C(3)-clean rows after all old rows. This cannot give ordinary order
+ten. Replicas, a new row at the old graph pole $\eta$, signed or zero
+weights, and changes to the higher taps are allowed. The old first row fixes
+$\gamma$; this is not an unrestricted sixteen-stage lower bound.
 
-The literal archive satisfies signed D(1), in normalized coordinates
+### Signed terminal inheritance
+
+The paid $D_2,D_3$ moments kill the four old exceptional weights (the
+new rows are C(3)-clean). The five-mark argument above then forces
+two changed live old clocks $s,t$ and three live new clocks $u,y,z$ in
+chronological order, all five distinct. On these marks the weighted
+$E=(x-\eta)D_4-Q(x)$ masses equal $C_0/H'(v)$, by the five moments,
+where $C_0=-\mathcal I(X^4Q)\ne0$ and
+$$
+ G=\prod_{v\,\text{old supported}}(X-v),\quad
+ G_7=G/((X-s)(X-t)),\quad W=(X-u)(X-y)(X-z),\quad
+ H=(X-s)(X-t)W.
+$$
+Let $A_j=w_jG(j)$ for each new row, $L=\mathcal I(G)$,
+$Q_0=Q(\eta)$, and $R(X)=\sum_j A_j W(X)/(X-j)$ (polynomial
+quotients). Scalar cardinal interpolation and the test $G$ give the
+old physical masses $B_v=b_v^0+R(v)/(W(v)G'(v))$ at $v=s,t$
+(and pooled old-clock masses by the same formula at nonreplicated
+old clocks), and $\sum_j A_j=L$. At a new replica $A_j=0$.
+The base $D_4$ moment gives $R(\eta)=-C_0G_7(\eta)/Q_0$:
+when no new row is at $\eta$, the old cardinal error of $Q/(X-\eta)$
+is $Q_0G(X)/(G(\eta)(X-\eta))$ and the marked partial fractions
+sum to $-1/H(\eta)$ at the inverse clock offsets. At a new pole,
+$E_\eta=-Q_0$ gives $w_\eta=-C_0/[Q_0H_0(\eta)]$, $H_0=H/(X-\eta)$,
+and the same $R(\eta)$ follows directly. Here $\eta$ is distinct
+from all thirteen old clocks. At any new off-grid row $j$,
+$E_j=C_0G_7(j)/R(j)\ne0$.
+
+The literal old archive satisfies signed D(1),
 $(b^0)^\top(T-I)=(b^0)^\top\operatorname{diag}(a-x)$ with
-$a=x_{13}=\gamma^{-1}-1$. Write $G$ for the old nine-clock hull,
-$G_7=G/((X-s)(X-t))$, $V=(X-r)(X-s)(X-t)$, and
-$H=V(X)(X-y)(X-z)$. Let $C_0=-\mathcal I(X^4Q)\ne0$,
-$L=\mathcal I(G)$, $Q_0=Q(\eta)$ and
-$K=C_0G(\eta)/(Q_0V(\eta))$.
-The paid lower-defect moments remove the four old exceptional weights.
-On the five marks the weighted $(x-\eta)D_4-Q$ mass is $C_0/H'(u)$,
-by its first five moments. In particular every mark is live.
-
-For $A_u=w_uG(u)$ at the off-grid rows, scalar interpolation
-and the base $D_4$ moment give
-$$
- A_y+A_z=L,\qquad A_y(z-\eta)+A_z(y-\eta)=K,\qquad
- B_i=b_i^0-\frac{K+L(\eta-x_i)}{(y-x_i)(z-x_i)G'(x_i)} .
-$$
-Here $B_i$ is the pooled old-clock mass. Interpolating on the old
-hull pays through degree eight and testing $G$ pays degree nine.
-The second relation uses the cardinal error
-$Q_0G(X)/(G(\eta)(X-\eta))$ of $Q(X)/(X-\eta)$ and the
-partial-fraction sum $\sum_{u:H(u)=0}1/[H'(u)(u-\eta)]=-1/H(\eta)$.
-
-For $i=0,1$, choose the cubic $q_i$ by the four reads
-$q_i(\eta)=\eta^iG_7(\eta)/Q_0$, $q_i(r)=0$ and
-$q_i(u)=-u^iG_7(u)/E_u$ at $u=s,t$, where $E_u=C_0/(B_uH'(u))$.
-Use the actual stage input $U_i=p_i(x)+q_i(x)D_4$,
-$p_i=(X^i G_7-q_iQ)/(X-\eta)$. Add a pure correction in
-$D_2,D_3,xD_3,x^2D_3$ to zero the four old low exceptions.
-The input vanishes at all old rows and the replica. On the
-*original* seed its values at supported old rows instead equal
-$x^iG_7(x)/(x-\eta)$. By archived order nine and signed D(1),
+$a=x_{13}=\gamma^{-1}-1$. For $i=0,1$, use $F_i=X^iG_7$, and
+interpolate $q_i$ of degree at most three at $\eta,s,t,u$, with
+$q_i(\eta)=F_i(\eta)/Q_0$ and $q_i(v)=-F_i(v)/E_v$ at the
+three other sites (the Hermite read for $u=\eta$ is below). The grade-seven input
+$U_i=p_i(x)+q_i(x)D_4$, $p_i=(F_i-q_iQ)/(X-\eta)$, is zero
+on the whole old prefix and first new row after the same
+zero-model $D_2,D_3,xD_3,x^2D_3$ correction as above. For a
+replica $u$, its equation simply reads $q_i(u)=0$. On the
+original supported rows the input instead reads $F_i/(x-\eta)$.
+Archived order nine and signed D(1) give its formal primitive read
 $$
  \ell_i=\mathcal I((J-I)p_i)
- = (a-s)s^i A_s^0+(a-t)t^i A_t^0,\qquad
- A_u^0=b_u^0G_7(u)/(u-\eta),\qquad Jf(X)=\int_0^X f .
+ =(a-s)s^i A_s^0+(a-t)t^i A_t^0,\qquad
+ A_v^0=b_v^0G_7(v)/(v-\eta).
 $$
+Set $e_i=X^iR+C_0q_i$ and $P(X)=(X-y)(X-z)$. The cubic
+$e_i$ has zeros at $\eta,u$ (including when $u$ is a replica)
+and values $-v^i b_v^0G'(v)W(v)$ at $v=s,t$. Thus
+$$
+ e_i(X)=-(X-\eta)(X-u)
+ [s^iA_s^0P(s)(X-t)+t^iA_t^0P(t)(X-s)].
+$$
+For $y\ne\eta$, the actual $U_i(y)$ equals $e_i(y)$ times a common
+nonzero factor, $G_7(y)/[(y-\eta)R(y)]$ off-grid or
+$E_y/[C_0(y-\eta)]$ at a replica. Cancel that row using the two
+inputs. Only the last row may remain, and $T-I$ kills that
+column. The grade-eight read gives
+$$
+ 0=e_1(y)\ell_0-e_0(y)\ell_1
+  =(s-t)^2 A_s^0 A_t^0 (y-\eta)(y-u)(y-s)(y-t)(a-z).
+$$
+If a new row is a pole, the missing evaluation is a literal
+Hermite read. Subtract the old and new base $D_4$ moments, using
+the polynomial $(Q-Q_0)/(X-\eta)$ and the old cardinal for
+$1/(X-\eta)$ with value $-G'(\eta)/G(\eta)$ at $\eta$.
+The new nonpole reciprocal sum minus the old sum is
+$w_\eta G'(\eta)/G(\eta)+G(\eta)^{-1}\sum_{j\ne\eta}A_j/(j-\eta)$,
+where $j$ ranges over new rows and replicas have $A_j=0$.
+The finite part of $1/H$ at $\eta$ is
+$-H_0'(\eta)/H_0(\eta)^2$, so the other marks' sum at the inverse
+offsets has the opposite sign. Substituting $w_\eta$ gives its
+actual fourth defect
+$$
+ \delta_\eta=Q'(\eta)+Q_0\left[
+ \frac{H_0'}{H_0}-\frac{G'}G
+ -\frac{1}{A_\eta}\sum_{j\ne\eta}\frac{A_j}{j-\eta}\right]_{\eta}
+ =Q'(\eta)+Q_0\left[\frac{R'}R-\frac{G_7'}{G_7}\right]_{\eta}.
+$$
+The second equality follows by differentiating the polynomial
+$R$ and cancelling the two changed clock factors. Consequently
+$U_i(\eta)=F_i'(\eta)-Q_0q_i'(\eta)+q_i(\eta)(\delta_\eta-Q'(\eta))
+=-Q_0 e_i'(\eta)/C_0$.
+At $u=\eta$ the zero input uses $q_i'(\eta)$ instead of a distinct
+fourth read, giving the required double zero of $e_i$. At
+$y=\eta$ the terminal read uses $e_i'(\eta)$; differentiate the
+factor $(X-\eta)$ in $e_1(X)\ell_0-e_0(X)\ell_1$ while
+holding $P(s),P(t)$ fixed. This drops just the factor $y-\eta$
+from the displayed determinant. If $z=\eta$, the first two reads
+are unchanged and the determinant would force $\eta=a$.
 
-Set $R(Y)=K-L(Y-\eta)$ and
-$e_i(Y)=Y^iR(Y)-C_0 q_i(Y)/(Y-r)$. At $y$ the inputs equal
-$e_i(y)$ times the same nonzero factor $G_7(y)/[(y-\eta)R(y)]$.
-A linear combination also zero at $y$ is supported only at the
-last row. There $T-I$ kills the input, so its grade-eight
-primitive read requires $e_1(y)\ell_0-e_0(y)\ell_1=0$.
-But $e_i(\eta)=0$ and at $u=s,t$ the pooled mass formula gives
-$e_i(u)=u^i b_u^0 G'(u)P(u)$, where $P(X)=(X-y)(X-z)$.
-Interpolating these three values yields
-$$
- e_i(Y)=(Y-\eta)[s^i A_s^0P(s)(Y-t)+t^i A_t^0P(t)(Y-s)] .
-$$
-Thus the required read is exactly
-$-(s-t)^2 A_s^0 A_t^0(y-\eta)(y-s)(y-t)(a-z)$.
-It forces the actual last clock to equal the old terminal clock,
-contrary to the off-grid hypothesis.
+Thus in all cases the **actual** last clock is $a$. Three replicas
+fail $L\ne0$. With just one off-grid row, $R(\eta)$ requires
+$Q_0 L\prod_{v\,\text{four marked old clocks}}(\eta-v)=-C_0G(\eta)$.
+The fixed archive check rules out that product: at the
+characteristic-193 place the required residue is 78, absent
+from all 126 four-subsets. So $u,y$ must both be off the nine
+old supported clocks, and $s,t\ne a$.
 
-Run `python3 -B frozen_receiver.py tableau.json.gz --signed-terminal`. The checker
-verifies the literal signed identity in the exact trace-dual
-basis, reusing the old graph certificate and checking its pole
-and clock guards at the fixed archive place. No new clock is reduced.
+### Two physical prefix cuts and a fixed-place exclusion
+
+Write $S=u+y$, $P_0=uy$ and
+$K=C_0G(\eta)/[Q_0(\eta-a)(\eta-s)(\eta-t)]$.
+For either changed site $v$, with $w$ the other one, its
+actual interpolation datum $-F(v)/E_v=-F(v)B_vH'(v)/C_0$ uses
+$$
+ B_vH'(v)=(v-w)(v-a)\left[
+ b_v^0(v^2-Sv+P_0)-\frac{K+L(\eta-v)}{G'(v)}\right].
+$$
+The same mass formulas give
+$A_u=(K-L(u-\eta))/(y-u)$, $A_y=L-A_u$ and
+$w_j=A_j/G(j)$ for $j=u,y$.
+
+The causal cut above works at any row: a prefix-zero input
+has $(T-I)U=0$ through the next row, and a mask of all later
+clocks then pays $\mathcal I(P(J-I)p)=0$ within the grade budget.
+At the first appended row, use $F=G_7$ and quadratic $q$ matched
+at $\eta,s,t$ with the same data as above. The grade-six input
+is zero on all thirteen old rows, so the quadratic mask
+$(X-a)(X-y)$ pays the grade-nine read. Variation of $p$ with
+$S,P_0$ is $Q$ times an affine polynomial; the $J-I$ adjoints of
+$1,X$ have degree at most two. Thus only the monic quadratic
+mask coefficient sees this variation. The read is bilinear
+$c_0+c_u u+c_y y+c_{uy}uy=0$.
+
+The second cut uses the **actual old row 12**, masking its four
+later rows by the cubic $P_3=(X-a)(X-u)(X-y)$. If old12 was
+changed, use $F=G_7/(X-a)$ and linear $q$ matched at $\eta$
+and the earlier changed site. Its grade-five input already
+vanishes on the first eleven rows, giving one affine read
+in $S,P_0$. Otherwise remove the old12 factor from this $F$,
+obtaining the five unchanged supported labels' hull $G_5$ in
+the first eleven rows. Use $F_i=X^iG_5$, $i=0,1$, and linear
+$q_i$ matched at $\eta,s$. With the same zero-model corrections,
+only the other changed row $t$ may still be nonzero. Put
+$r_i=q_i(t)+F_i(t)/E_t$ and $d_i=\mathcal I(P_3(J-I)p_i)$.
+The input $r_1U_0-r_0U_1$ cancels that row and pays
+$r_1d_0-r_0d_1=0$ at grade $5+1+3=9$, without dividing by
+either mismatch. Each $r_i,d_i$ is affine in $S,P_0$:
+variation of $p_i$ is a scalar multiple of $Q$, orthogonal
+to the $J-I$ adjoints of powers through degree two. These
+adjoints are $(D^{j+1}-X^{j+1})/(j+1)-X^j$ for $D=1/\gamma$.
+
+Use the first cut to solve $u=N(y)/D_1(y)$ with affine
+$N,D_1$. Their coefficient determinant is nonzero, so a
+zero denominator cannot satisfy the first cut. Substitution
+$S=(yD_1+N)/D_1$, $P_0=yN/D_1$ gives a polynomial of degree
+at most two or four from the second cut, respectively. At the
+fixed simple place $(983,618,835)$ for the original archive,
+the checker treats both assignments of the old12 root in
+its physical pair, with complete blocks on all other prefixes.
+This covers 14 placements with old12 changed and 42 with both
+changes earlier. Neither causal cut divided by $u-\eta$ or
+$y-\eta$: their inputs use the changed old defects only, and
+the new rows enter the masks by clock. The checker certifies
+the leading coefficient and Möbius determinant, then both
+pole-offset units in the candidate quotient. This rules out a
+pole before evaluating any new defect there. It also checks
+the other denominators and the paid square $b^\top (x-a)D_4^2$ (both
+terminal-clock weights masked).
+The square is a unit in every monic residue quotient, although
+order ten would require zero. The check also reconstructs the
+literal old-row inputs there from $-F(v)/E_v$ and verifies both
+causal readouts.
+
+The simple seed place lifts to the archive coefficient field
+with the block roots; each pair splits simply, and the two
+possible old12 images are checked. Over that local ring the checked leading
+coefficient makes the candidate polynomial monic. The resulting
+algebra is finite free. A residue unit has a unit multiplication
+determinant, hence the corresponding element is invertible over
+the archive's characteristic-zero extension as well. Applying
+this to each denominator and the square rules out **every**
+extension root of the candidate polynomial, not merely new
+clocks in the residue field.
+
+Run `python3 -B frozen_receiver.py tableau.json.gz --terminal-cuts`.
+It uses the original archive, exact signed D(1) in the trace-dual
+basis and the two fixed-place checks, without reducing unknown
+clocks. The earlier `--signed-terminal` command still checks just
+the inherited signed identity and graph guards.

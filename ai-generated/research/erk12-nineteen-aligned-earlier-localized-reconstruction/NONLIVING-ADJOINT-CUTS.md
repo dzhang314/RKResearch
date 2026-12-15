@@ -353,3 +353,9 @@ In either case **every usable raw class precedes that
 fourth proper living stage**, since the protected row
 \(p\) cannot itself be a first representative (it is a
 later paired member or a copied raw).
+
+The [copy normal form](NONLIVING-COPY-NORMAL-FORM.md) makes the two
+remaining active missing-clock configurations equivalent for existence.
+It also gives a separate obstruction to deleting the pair while retaining
+the original fourth-grade profiles. Neither result excludes the surviving
+canonical chart.

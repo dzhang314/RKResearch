@@ -379,21 +379,13 @@ of the cut and vanishing at the anchor. For
 Pairing either degree-four model with opposite canonical clock
 columns represents its moments through degree eight on its support.
 
-For the suffix, if there are at most four distinct nonzero effective
-clocks, form a monic degree-five polynomial \(S\) vanishing on them
-and at zero, padding by powers of \(y\) if necessary. If \(j<4\),
-the test \(y^jS\) adds \(M_{j+5}=0\); the five consecutive zero
-moments contradict the shifted Hilbert pairing on polynomials of
-degree at most four. If \(j=4\), write \(S=y^5+yR\), \(\deg R\le3\).
-The four tests \(y^k S\), \(0\le k\le3\), give a linear system on
-\(R\) with anti-diagonal \(M_4\ne0\) and all entries past that
-anti-diagonal zero. Thus \(R=0\); \(S=y^5\) cannot vanish at a
-nonzero clock. If there were no nonzero effective clocks,
-\(M_4=0\) would follow directly. Neither \(i\) nor stage 18 supplies
-a nonzero reflected clock, so \(i\le12\). The same suffix argument
-works with grade \(h\) in place of four, \(1\le j\le h\), \(h\)
-consecutive vanishing moments after \(j\), and tests through
-degree \(2h\).
+For the suffix, let \(R\) be the monic polynomial with roots the
+distinct nonzero clocks on its support. If there were at most four,
+\(y^jR(y)\) would vanish on the support and would have degree at
+most eight. Its scalar pairing is \(R(0)M_j\ne0\), since the
+subsequent four moments vanish. This contradiction forces five
+distinct nonzero clocks. Neither \(i\) nor stage 18 supplies one,
+so \(i\le12\).
 
 For the prefix, at most four effective clocks give a monic nodal
 polynomial of degree \(r\le4\) orthogonal against degrees \(0\)
@@ -480,33 +472,44 @@ If \(i,j\) are the other two exceptional positions, then
 at least one clock-one position in each residue field, not a fixed
 choice of \(i\) or \(j\) over a general ring.
 
-### An endpoint block pays the same critical pair
+### A cap on endpoint-tail clocks pays the same critical pair
 
-In the critical case \(p=2h+\ell+1\), \(h>\ell\ge1\), orient
-the larger-grade vector as the suffix vector. The argument above
-shows that any surviving shared stage must be explicit at oriented
-clock \(x=1\). If all such stages lie in the final contiguous
-clock-one block, the suffix vector is supported entirely at
-\(y=1-x=0\). Its pairing against each opposite canonical clock
-power \(y^k\), \(1\le k\le h+1\), therefore vanishes. These tests
-are paid since \(h+k\le p-1\). On the scalar model \(u(1-y)\),
-they form an invertible shifted Hilbert matrix, so the suffix model
-is zero. The same common-cut bound thus holds at the critical pair
-without a hypothesis on the endpoint weight.
+In the critical case \(p=2h+\ell+1\), \(h>\ell\ge1\), orient the
+larger-grade vector as the suffix. Any exceptional cut meets at an
+explicit stage of oriented clock \(x=1\), with reflected clock
+\(y=1-x=0\). The opposite model is \(\eta y^j\),
+\(0\le j\le\ell\), with \(\eta\ne0\). The no-primitive pairings give
+\(M_j\ne0\) and \(M_{j+1}=\cdots=M_{j+h}=0\).
+The suffix model represents its moments through degree \(h+\ell\)
+on actual suffix clocks by pairing with the opposite clock powers.
 
-In particular, an explicit first row, with all explicit clock-zero
-stages in the initial contiguous clock-zero block, pays the critical
-pair in both orientations. The original first zero row is the
-forward anchor. In reverse chronology that same clock block becomes
-the final reflected clock-one block. No condition on the physical
-last stage is required. The assumption holds, for example, if the
-first row is the only explicit clock-zero stage.
+Let \(R\) be the monic nodal polynomial of the distinct nonzero
+reflected clocks on the suffix support. If there are at most \(h\)
+and \(j>0\), pair with \(y^jR(y)\). It vanishes on the support
+but its scalar pairing is \(R(0)M_j\ne0\). If \(j=0\), multiply
+\(yR(y)\) by a power of \(y\) to make it monic of degree \(h+1\).
+The pairing then gives \(M_{h+1}=0\), because \(M_1,\ldots,M_h\)
+vanish. This degree is paid since \(\ell\ge1\); the \(h+1\)
+shifted Hilbert moments force the suffix model to be zero.
+So an exceptional cut needs at least \(h+1\) distinct non-endpoint
+clocks strictly after its shared stage in the oriented chronology.
 
-At order 256 with at most 78 zero diagonals, this gives a
-[Lean-checked](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean)
-field bound of **3,828 stages**. In the grid coordinates above, take the
-following paid pairs and connect them by one-grade moves on the
-indicated side:
+Consequently, a critical forward-larger pair is paid if there are
+at most \(h\) distinct clocks different from one **after** every
+explicit clock-one stage. A reverse-larger pair is paid if there
+are at most \(h\) distinct nonzero clocks **before** every explicit
+clock-zero stage in physical chronology. Neither condition requires
+an explicit first or last row. In particular, nondecreasing clocks
+in \([0,1]\) satisfy both conditions with zero off-endpoint clocks.
+
+At order 256 with at most 78 zero diagonals, a cap of **104**
+on these distinct-clock counts in both directions suffices for
+**3,828 stages** over every admissible field (written). The
+following path uses the same arithmetic as the existing
+[Lean certificate](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean).
+That certificate assumes instead an explicit first row and an
+initial contiguous clock-zero block containing every explicit
+clock-zero stage. It does not yet certify the count hypothesis.
 
 | Pairs | One-grade moves | Pair gain | One-grade gain |
 |---|---|---:|---:|
@@ -514,8 +517,8 @@ indicated side:
 | 28 consecutive pairs, ending at \((104,49)\) | None | 2,100 | 0 |
 | \((104,49),(106,45),(108,41),(110,35),(112,33),(114,29),(116,25),(118,20),(120,17),(122,13),(124,9),(126,5)\), ending at \((128,1)\) | Backward | 765 | 66 |
 
-Add the 129 middle dimensions. All pairs use the old or critical
-order window; the last backward one-grade move can use monotonicity
+The 21 critical pairs all have larger start grade at least 104.
+Add the 129 middle dimensions to the 3,699 path credit; the last backward one-grade move can use monotonicity
 with zero gain. The previous [Lean-certified 3,808 bound](../lean/audit/complementary-word/README.md)
 does not require the endpoint hypothesis. The new bound does not
 change the unrestricted floor.

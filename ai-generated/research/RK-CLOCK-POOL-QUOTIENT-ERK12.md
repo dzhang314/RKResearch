@@ -17,6 +17,50 @@ Indeed the pool map factors through \(W/K\), and on \(wP(C)\),
 Evaluation at the distinct nonzero-pool labels has the asserted rank
 by Vandermonde. No sign or distinctness of physical rows is assumed.
 
+## Paid defect growth in the clock-pool quotient
+
+Let an ordinary rooted order-\(p\) tableau over a field have true
+stage spaces \(E_j\), zero-model spaces \(F_j\), clock \(C\), and output
+weights \(b\). Write \(Bv=(b_i v_i)_i\) as a row. Fix \(m\le p-1\)
+and put \(n=p-1-m\), \(W=\operatorname{Ann}(E_m)\), and \(U\) the
+largest clock-invariant row space in \(W\). No width or triangularity
+assumption is needed in the following count.
+
+For a linear subspace \(H\subseteq E_m\), let \(P_t\) be the diagonal projector on
+the full physical clock fibre \(t\), and take the local pairings
+\[
+ \Gamma_H(w)_t(u)=wP_tu\quad(u\in H),\qquad
+ r_j(H)=\dim\Gamma_H(BF_j)\quad(0\le j\le n).
+\]
+The case \(H=\langle\mathbf1\rangle\) gives the usual weighted
+clock pools. On the product of the dual spaces \(H^*\), clock multiplication
+\(D\) acts by scalar \(t\) on the \(t\)-block. Then
+\[
+ r_j(H)>0\quad\Longrightarrow\quad
+ r_j(H)+(n-j)\ \le\ \dim\Gamma_H(W)\ \le\ \dim(W/U).
+ \tag{1}
+\]
+For \(H=E_m\), the second inequality is equality, and equivalently
+one may take \(r_j(E_m)=\dim((BF_j+U)/U)\).
+
+**Proof.** The original paid products \(F_j\odot E_m\) put \(BF_j\)
+in \(W\). Clock marks give
+\(\Gamma_H(BF_j)+D\Gamma_H(BF_j)\subseteq\Gamma_H(BF_{j+1})\).
+Every vector in \(\Gamma_H(W)\) sums to zero across its blocks.
+It contains no nonzero \(D\)-invariant space: spectral projection
+of such a space would give a nonzero vector in a single block,
+contrary to that zero sum. Consequently each paid step grows
+any nonzero image by at least one.
+
+The invariant \(U\) is annihilated by \(\Gamma_H\) since
+\(wP_t\in W\) for \(w\in U\). Conversely, if \(H=E_m\) and
+\(\Gamma_H(w)=0\), all \(wP_t\) lie in \(W\) and their span
+is invariant, so \(w\in U\). This proves (1). If the starting
+image and all its paid clock marks are in a measured subspace
+of \(\Gamma_H(W)\), the span of the starting image and successive
+marks gives the same lower bound inside that subspace. In particular
+a measured missing coordinate can lower the right-hand dimension.
+
 ## The invariant-third ERK12 chart with four proper clean labels
 
 Let a strict explicit tableau in nineteen physical stages have ordinary

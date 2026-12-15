@@ -138,3 +138,57 @@ Otherwise \(W_0\) is itself realized by a supported left row. We have \(\int W_0
 Finally \((1-x)g,(1-x)h,Jh\) lie in the three-dimensional subspace of \(x\mathcal P_5\) orthogonal to \(W\mathcal P_2\), by reversing integration. They are independent: \(Jh(1)\ne0\), for otherwise \(Jh=x^2(1-x)R\) with \(\deg R\le3\). Integration by parts in the four orthogonality equations for \(h\) shows that \(Jh\) is orthogonal to \(W_0\mathcal P_3\), since \(q\mapsto(1-x)q'-s q\) is invertible there on \(\mathcal P_3\); testing \(R\) contradicts positivity. The same subspace contains \(h\). The scalar identity therefore expresses \(v\) as a combination of \((I-C)u,(I-C)v,Av\). Each vanishes at \(l\), a contradiction.
 
 This proves the claim.
+
+## One unit of slack at the fourth-grade cut
+
+In the same normalized chart let \(t=19\) be the last nonzero position
+of \(w=(I-C)b\), and put \(\sigma=r_8-r_6+\nu_6-6\).
+If \(r_7=14\), \(f_6=5\), and \(\sigma=1\), then every leading crop
+\(Q\subseteq P\) has \(\dim(E_4^Q\cap\ker L^Q)\le2\).
+In particular \(f_4=\nu_4=2\) and \(LE_4^P=F_6^P\).
+
+The direct sum \(Z=M_5\oplus w\mathcal P_4(C)\oplus\mathbb R e_1\)
+from [the terminal-one proof](DIRK14-TERMINAL-ONE-NULLITY.md#1-conventions-and-elementary-ranks)
+still kills \(F_8^P\). Since \(LE_6^P\subset F_8^P\),
+\[
+ \operatorname{codim}_{\operatorname{Ann}(LE_6^P)}Z
+   =(19-r_6+\nu_6)-(19-r_8+6)=1.
+\]
+This does not assume \(LE_6^P=F_8^P\).
+
+Suppose a grade-four column \(u\) starts at \(i>1\) with
+\(a_{ii}=0\) and nonzero scalar model \(g\). If the raw left
+nullity through \(i\) is at least three, extend those left rows by
+zero into \(\operatorname{Ann}(LE_6^P)\). At least two dimensions
+survive the intersection with \(Z\). The
+[rooted square and four-advance tests](DIRK14-TERMINAL-ONE-NULLITY.md#2-moving-rows-strictly-before-a-right-onset)
+apply to the surviving rows: \(g(0)=0\), and the pure
+\(u^{\odot2}-2A(g'(C)u)\) forces their entry at \(i\) to vanish.
+Tests against the supported descendants of \(u\) then kill the
+degree-four polynomial part of each row. Removing the origin line leaves a
+nonzero \(M_5\) row strictly before \(i\). But the
+[localized reverse cubic bound](DIRK14-TERMINAL-ONE-NULLITY.md#3-a-localized-reverse-cubic-bound)
+gives five dimensions of \(M_6\) on \(i{:}19\), exhausting
+\(\dim M_6=19-r_7=5\). As in the strict cut above, these tests
+use no right-kernel equations after \(i\).
+
+Now take a shortest crop \(1{:}n\) violating the claimed bound.
+Restriction of its **modeled** kernel to \(Q=1{:}n-1\) loses a
+nonzero column supported at \(n\). Thus \(n>1\), \(a_{nn}=0\),
+and the column lifts to \(E_4^P\). If any grade-four column
+vanishing on \(Q\) is nonpure, combining with this lift gives a
+nonpure onset at \(n\), impossible by the preceding left-nullity
+argument. Otherwise the restriction kernels on \(E_4^P,F_4^P\)
+are identical. Hence \(r_4^Q=5+f_4^Q\), giving at least five
+distinct clocks and \(f_4^Q\ge2\) by the same cropped cubic test
+as in §3. Therefore \(\dim L^QE_4^Q\ge7-2=5\), whereas
+\(\dim F_6^Q\le4\) because a nonzero pure grade-four column was
+lost. This contradicts \(L^QE_4^Q\subset F_6^Q\).
+On \(P\), \(5+f_4-\nu_4\le f_6=5\) gives the stated equality.
+
+In particular at \(t=19\), \(\kappa=\dim\ker L=4\),
+\(r_7=14\), and \(r_8=15\), the strict cut
+\(15-r_6+\nu_6\ge7\), together with \(r_6\ge12\) and
+\(\nu_6\le4\), gives \(r_6=12\), \(\nu_6=4\), \(f_6=5\), and
+\(\sigma=1\). Thus this case excludes \(f_4\ge3\). It leaves
+the \(f_4=2\) case open and is not an exclusion at width 20.

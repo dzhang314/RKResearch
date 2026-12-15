@@ -13,7 +13,7 @@ assert sha256(raw).hexdigest() == '824794a915237949399e5a13d270235c8a8bb07c18bb6
 data = json.loads(raw)
 
 
-def full_trace(data, report=True):
+def full_trace(data, report=True, signed=False):
     from functools import reduce
     from math import comb, gcd, lcm
     D8,C3=data['field']
@@ -111,6 +111,64 @@ def full_trace(data, report=True):
         assert not (dem*d-u*a-v*b-w*c), ('rational graph fails old place',chosen[j]+1)
     if report:
         print('nine old rows: exact (x-eta)D4 = alpha J4 + beta J5 with alpha nonzero')
+
+    if signed:
+        densities = [list(map(read, row)) for row in data['b']]
+        for i,(block, weight) in enumerate(zip(bs,densities)):
+            if i in (0,1,3):
+                assert not any(weight)
+            elif len(block)==1:
+                assert weight[0]
+            else:
+                P,S=block
+                a,b=weight
+                assert a*a+S*a*b+P*b*b
+        def trace_dual(y):
+            row=[]
+            j=0
+            for block in bs:
+                if len(block)==1:
+                    row.append(y[j])
+                else:
+                    P,S=block
+                    a,b=y[j:j+2]
+                    row += [2*a+S*b,S*a+(S*S-2*P)*b]
+                j+=len(block)
+            return row
+        density=[a for row in densities for a in row]
+        omega=trace_dual(density)
+        unit=powers[0]
+        expected=trace_dual(prod([T*a-b for a,b in zip(unit,x)],density))
+        actual=[a+sum((aa*row[j] for aa,row in zip(omega,A) if aa and row[j]),nil)
+                for j,a in enumerate(omega)]
+        assert not any(a-b for a,b in zip(actual,expected))
+        assert not (x[-1]-(T-1))
+        print('archived signed D(1) and terminal normalized clock verified exactly')
+
+        p0,uq,zq=193,7*143%193,172
+        def ev(a,t):
+            y=0
+            for c in reversed(a):
+                y=(t*y+c)%p0
+            return y
+        assert not ev(U,uq) and not ev(C3,zq)
+        def red(a):
+            return sum(c*pow(uq,j%8,p0)*pow(zq,j//8,p0) for j,c in enumerate(a.v))*pow(a.d,-1,p0)%p0
+        di=pow(red(dem),-1,p0)
+        eta,aa,bb=(red(a)*di%p0 for a in (u,v,w))
+        def legr(m,xx):
+            return sum((-1)**(m-j)*comb(m,j)*comb(m+j,j)*pow(red(T),m-j,p0)*pow(xx,j,p0)
+                       for j in range(m+1))%p0
+        assert (aa*legr(4,eta)+bb*legr(5,eta))%p0
+        xx=[]
+        for block in bs:
+            y=list(map(red,block))
+            roots=y if len(y)==1 else [h for h in range(p0) if (h*h-y[1]*h+y[0])%p0==0]
+            assert len(roots)==len(y)
+            xx.extend((h+1)%p0 for h in roots)
+        assert len(set(xx))==13
+        assert eta not in [xx[i] for i in (3,4,6,7,8,9,10,11,12)]
+        print('distinct old live clocks and old graph pole units verified')
     return dem,u,v,w
 
 def five_mark_causal():
@@ -341,6 +399,10 @@ def five_mark_causal():
 
 if sys.argv[2:] == ['--five-mark-causal']:
     five_mark_causal()
+    raise SystemExit
+
+if sys.argv[2:] == ['--signed-terminal']:
+    full_trace(data, report=False, signed=True)
     raise SystemExit
 
 if sys.argv[2:] == ['--full-trace']:

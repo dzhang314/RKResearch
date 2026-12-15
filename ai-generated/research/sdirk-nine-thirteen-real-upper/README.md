@@ -183,3 +183,73 @@ existing [`real.py`](real.py) interval helper. It recomputes the prescribed
 data from the unchanged archive and prints all nineteen bounds.
 The zero-prefix proof uses only these low data, not any proposed
 higher primitive repair.
+
+## A replica-first extension forces the old terminal clock
+
+Keep the archived thirteen clocks and $Ac,Ac^2$, changing $Ac^3$
+only at two distinct supported old clocks $s,t$. Append a replica
+at a third supported old clock $r$, then two distinct clocks $y,z$
+off the nine supported old clocks and different from $\eta$. All
+three new rows are C(3)-clean. This template cannot give order ten.
+The common diagonal is fixed by the old first row. Output weights
+and remaining taps are free; no unrestricted stage floor follows.
+
+The literal archive satisfies signed D(1), in normalized coordinates
+$(b^0)^\top(T-I)=(b^0)^\top\operatorname{diag}(a-x)$ with
+$a=x_{13}=\gamma^{-1}-1$. Write $G$ for the old nine-clock hull,
+$G_7=G/((X-s)(X-t))$, $V=(X-r)(X-s)(X-t)$, and
+$H=V(X)(X-y)(X-z)$. Let $C_0=-\mathcal I(X^4Q)\ne0$,
+$L=\mathcal I(G)$, $Q_0=Q(\eta)$ and
+$K=C_0G(\eta)/(Q_0V(\eta))$.
+The paid lower-defect moments remove the four old exceptional weights.
+On the five marks the weighted $(x-\eta)D_4-Q$ mass is $C_0/H'(u)$,
+by its first five moments. In particular every mark is live.
+
+For $A_u=w_uG(u)$ at the off-grid rows, scalar interpolation
+and the base $D_4$ moment give
+$$
+ A_y+A_z=L,\qquad A_y(z-\eta)+A_z(y-\eta)=K,\qquad
+ B_i=b_i^0-\frac{K+L(\eta-x_i)}{(y-x_i)(z-x_i)G'(x_i)} .
+$$
+Here $B_i$ is the pooled old-clock mass. Interpolating on the old
+hull pays through degree eight and testing $G$ pays degree nine.
+The second relation uses the cardinal error
+$Q_0G(X)/(G(\eta)(X-\eta))$ of $Q(X)/(X-\eta)$ and the
+partial-fraction sum $\sum_{u:H(u)=0}1/[H'(u)(u-\eta)]=-1/H(\eta)$.
+
+For $i=0,1$, choose the cubic $q_i$ by the four reads
+$q_i(\eta)=\eta^iG_7(\eta)/Q_0$, $q_i(r)=0$ and
+$q_i(u)=-u^iG_7(u)/E_u$ at $u=s,t$, where $E_u=C_0/(B_uH'(u))$.
+Use the actual stage input $U_i=p_i(x)+q_i(x)D_4$,
+$p_i=(X^i G_7-q_iQ)/(X-\eta)$. Add a pure correction in
+$D_2,D_3,xD_3,x^2D_3$ to zero the four old low exceptions.
+The input vanishes at all old rows and the replica. On the
+*original* seed its values at supported old rows instead equal
+$x^iG_7(x)/(x-\eta)$. By archived order nine and signed D(1),
+$$
+ \ell_i=\mathcal I((J-I)p_i)
+ = (a-s)s^i A_s^0+(a-t)t^i A_t^0,\qquad
+ A_u^0=b_u^0G_7(u)/(u-\eta),\qquad Jf(X)=\int_0^X f .
+$$
+
+Set $R(Y)=K-L(Y-\eta)$ and
+$e_i(Y)=Y^iR(Y)-C_0 q_i(Y)/(Y-r)$. At $y$ the inputs equal
+$e_i(y)$ times the same nonzero factor $G_7(y)/[(y-\eta)R(y)]$.
+A linear combination also zero at $y$ is supported only at the
+last row. There $T-I$ kills the input, so its grade-eight
+primitive read requires $e_1(y)\ell_0-e_0(y)\ell_1=0$.
+But $e_i(\eta)=0$ and at $u=s,t$ the pooled mass formula gives
+$e_i(u)=u^i b_u^0 G'(u)P(u)$, where $P(X)=(X-y)(X-z)$.
+Interpolating these three values yields
+$$
+ e_i(Y)=(Y-\eta)[s^i A_s^0P(s)(Y-t)+t^i A_t^0P(t)(Y-s)] .
+$$
+Thus the required read is exactly
+$-(s-t)^2 A_s^0 A_t^0(y-\eta)(y-s)(y-t)(a-z)$.
+It forces the actual last clock to equal the old terminal clock,
+contrary to the off-grid hypothesis.
+
+Run `python3 -B frozen_receiver.py tableau.json.gz --signed-terminal`. The checker
+verifies the literal signed identity in the exact trace-dual
+basis, reusing the old graph certificate and checking its pole
+and clock guards at the fixed archive place. No new clock is reduced.

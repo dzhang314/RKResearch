@@ -1914,3 +1914,151 @@ same real-closed-field argument in §14, adding only
 the rank conditions for the actual clock core and the
 raw restrictions. No claim over unordered fields is
 made.
+
+## 17. Exclude five effective receivers at head length three
+
+Under the hypotheses of §14, let \(r=3\) and
+\(\dim N=2\), where \(N=E_6\cap\ker B\) as in §16.
+Then **at most four clocks are effective** for the quadrature of
+\(g=\varphi(c)-f\). The key is to integrate from the terminal
+rather than from the origin: the backward row \(b\odot g\) drops
+every raw entry, even a silent raw where the fit fails.
+This is a written reduction to the existing arithmetic exclusions,
+not a new unrestricted stage bound.
+
+As in §16, \(N=U\) by dimension. The raw restrictions have
+rank one or two. There are respectively three or four raws,
+and at least eleven or ten living \(h\)-active slots from the
+eleven nonzero pools. Thus at most five living slots are
+\(h\)-silent. If five clocks are effective, these five slots
+are distinct in clock and each is effective. They include the
+literal terminal. Every other living slot fits; each effective
+axis belongs to \(E_6\). Write \(s_i=1-c_i\),
+\(u(X)=\varphi(1-X)\), and let \(S\) index the five slots.
+For every \(Q\in P_8\),
+\[
+       \sum_{i\in S} b_i u(s_i)Q(s_i)=\int_0^1 u(X)Q(X)\,dX .
+                                                               \tag{17.1}
+\]
+Only \(H_5P_3\) is paid for the five-node hull \(H_5\), not
+\(H_5P_4\). We treat the origin according to \(\varphi(0)\).
+
+### Both endpoints effective
+
+If \(\varphi(0)\ne0\), the origin must be living and effective:
+it has \(f_1=0\), so \(h_1=0\) by the adjusted fit, and
+\(\sigma_1=0\) by \(d_1=0\). A silent raw origin would put
+\(e_1\) in the anchored \(U\). Denote the reflected clocks in
+**reverse physical order** by \(0,x,y,z,1\).
+
+For \(Q\in P_k\), \(k=1,2,3\), form the row
+\[
+ R_Q\coloneqq
+ (b\odot g)\,Q(Y)A - b\,J[Qu](Y),
+ \qquad Y=I-C,\qquad J[P](t)=\int_0^tP(v)\,dv .
+\]
+It kills \(E_{7-k}\): for a column with scalar model \(p\)
+the two exact integrals coincide by reversing the order of
+integration on \(0\le v\le t\le1\). Both cost at most
+\(3+k+1+7-k=11\). Its terminal entry is zero by strictness.
+For \(k=1\) it therefore vanishes at the effective axes directly.
+For \(k=2,3\), test against \(Y^jg\) for \(0\le j\le4-k\).
+The four ratios \((R_Q)_i/b_i\) on the nonterminal slots of
+\(S\) satisfy the corresponding homogeneous Vandermonde
+equations with weights \(b_i u(s_i)\). All four weights are
+nonzero, not necessarily positive, so the nullities are one
+and two respectively.
+
+Put \(F=XD_5\) as in §13. The values
+\[
+          v_i\coloneqq F(s_i)-\frac{\mathbf 1_{i=1}}{42b_1}
+\]
+solve the three equations for \(k=2\). Indeed (17.1) pays
+\(X^j F\) through \(j=2\), and
+\(\int_0^1 F P=P(1)/42\) for \(P\in P_5\) by §15's terminal
+moments, here with \(P=X^j u\). The correction is at the
+**literal origin**, which has reflected clock one. If any of
+\(F(x),F(y),F(z)\) is nonzero, \(v\) has all four entries
+nonzero by Vandermonde. Thus \(v\) spans the first nullspace
+and \(v,s v\) span the second.
+
+For \(Q=X,X(X-x),X(X-x)(X-y)\) the first term of \(R_Q\)
+vanishes respectively at the first one, two, three interior
+receivers, since the marks clear all physically later effective
+slots. Consequently
+\[
+ J[Xu](x)=0,\qquad
+ \frac{J[X(X-x)u]}F\ \text{is constant on }x,y,\qquad
+ \frac{J[X(X-x)(X-y)u]}F\ \text{is affine on }x,y,z .
+\]
+By (17.1), \(u(X)(X-x)(X-y)(X-z)\) is orthogonal to \(P_3\)
+for \(X(1-X)\). These are exactly the scalar hypotheses of the
+affine exclusion in §14 (a constant is impossible), the nonzero
+pencil-parameter quadratic exclusion in §12, and the nondegenerate
+cubic exclusion in §13, after normalizing \(u\). No \(r=4\)
+rank assumption from the derivation of those tests is needed.
+
+If all three interior \(F\)-values vanish, use the **forward**
+clock instead. The original interior clocks are also \(D_5\)
+roots by reflection. The true sixth-grade column
+\(G=F(c)-e_{19}/(42b_{19})\) lies outside
+\(V=U+fP_3(C)\): otherwise \(F=\varphi Q\), \(Q\in P_3\),
+on at least ten distinct living \(f\)-nonzero clocks, hence
+identically. The degrees force a cubic factor of the square-free
+\(F\) avoiding zero and the three interior roots, leaving only
+two possible roots. Therefore \(F_6=V+\mathbb R G\) vanishes
+on the three interior slots. The raw part of \(g\) lies in
+\(N=U\subset F_5\) by the adjusted fit and \(\sigma g=0\);
+its clock marks stay there. At the first forward interior clock
+\(a\), the true advances of \(Cg,C^2g\) thus have zero raw
+contribution and zero model error. Hence
+\(J[X\varphi](a)=J[X^2\varphi](a)=0\).
+The same orthogonality in forward clocks now gives exactly
+the zero-parameter quadratic case of §12 or the common-factor
+case of §13 with the extra root in the fit. Lower degrees
+are already excluded by §14.
+
+### The fit vanishes at the origin
+
+Now \(h_1\ne0\): a living silent origin would waste one of
+the five slots, and a raw silent origin is impossible as above.
+Since \(f_1=\sigma_1=0\), the nonzero affine multiplier in §7
+must vanish at zero. Write
+\[
+    Bf=a\,h C+\tau\sigma,\qquad
+    \varphi(X)=X\psi(X),\qquad
+    \rho\coloneqq b\,\psi(C)-a h ,
+\]
+identifying rows and their coordinate lists. Then
+\(\rho C=b\odot g+\tau\sigma\). More precisely, \(\rho\)
+is supported on \(S\) up to a multiple of \(\sigma\) and
+the literal origin. On the raw support of \(\sigma\) this
+uses \(h\propto\sigma\), even at clock zero. Off that support
+the only \(h\)-active zero-clock slot is the origin: in raw
+rank one all eleven active living slots must have distinct
+clocks; in rank two the ten active living slots and the one
+possible off-support raw label (zero) must account for eleven
+distinct pools. In rank two the origin is therefore raw, and
+a second active off-support raw at zero would give a linear
+combination in \(N=U\) with nonzero origin entry. A silent
+raw contributes nothing.
+
+Put \(q(X)=\psi(1-X)\). For \(k=1,2\) and \(i\in S\),
+\[
+            (\rho Y^k A)_i=b_i J[X^k q](s_i).
+\]
+Indeed \(\rho\) has backward grade two and model \(\psi\):
+the \(h\)-term is a genuine zero-model row. The same integral
+identity costs \(2+k+1+6\le11\). The extra origin row contributes
+nothing by strictness, and the \(\sigma\)-part nothing since it
+is localized and \(\sigma A\in W\).
+
+Write \(0,x,y,z,w\) for the reflected clocks in reverse physical
+order. The two left sides vanish at \(x\); subtracting \(x\)
+times the first from the second also gives zero at \(y\).
+Thus §9's two moments force \(q\) proportional to
+\(X^2-6xX/5+3x^2/10\) and \(y=3x/4\).
+Now \(u=(1-X)q\), so (17.1) on \(H_5P_3\) gives precisely
+the \(\epsilon=1\) pair of incompatible minors in §9
+([existing mod-13 replay](two_weights_mod13.py)).
+This excludes the remaining five-receiver case.

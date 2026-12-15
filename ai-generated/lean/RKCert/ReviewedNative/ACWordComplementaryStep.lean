@@ -124,6 +124,26 @@ private theorem forward_image (ho : HasACWordOrder p A b) (pay : h+2 ≤ p) :
     (forwardWordModel A h).map (volterra A) ≤ acWordZeroSpace A (h+2) :=
   Submodule.map_le_iff_le_comap.mpr ((forwardWordModel_le A h).trans (volterra_acWordSpace ho h pay))
 
+private theorem forward_two_grade_step_of_local_loss (ho : HasACWordOrder p A b)
+    (pay : 2*h+2 ≤ p) :
+    finrank K (acWordZeroSpace A h) + h+1 ≤ finrank K (acWordZeroSpace A (h+2)) +
+      finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) := by
+  have rank := finrank_map_add_localKer (volterra A) (forwardWordModel A h)
+  rw [(ho.complementary_model_ranks (h:=h) pay).1] at rank
+  have image := Submodule.finrank_mono (forward_image ho (h:=h) (by omega))
+  omega
+
+/-- An actual (not a diagonal) Volterra kernel budget pays a solo
+forward two-grade increment. No reverse step is charged here. -/
+theorem HasACWordOrder.forward_two_grade_step_of_kernel_budget (ho : HasACWordOrder p A b)
+    (pay : 2*h+2 ≤ p) {z : ℕ} (kernel : finrank K (volterra A).ker ≤ z) :
+    finrank K (acWordZeroSpace A h) + (h+1-z) ≤ finrank K (acWordZeroSpace A (h+2)) := by
+  have step := forward_two_grade_step_of_local_loss ho (h:=h) pay
+  have loss := Submodule.finrank_mono (inf_le_right :
+    forwardWordModel A h ⊓ (volterra A).ker ≤ (volterra A).ker)
+  have mono := Submodule.finrank_mono (acWordZeroSpace_mono A (show h ≤ h+2 by omega))
+  omega
+
 private theorem complementary_two_grade_step_of_loss (ho : HasACWordOrder p A b) {z : ℕ}
     (pay : 2 * max h ℓ + 2 ≤ p)
     (joint : finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
@@ -133,11 +153,9 @@ private theorem complementary_two_grade_step_of_loss (ho : HasACWordOrder p A b)
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         z := by
   obtain ⟨R, ker, image⟩ := reverse_image ho (ℓ:=ℓ) (by omega)
-  have front := finrank_map_add_localKer (volterra A) (forwardWordModel A h)
+  have front := forward_two_grade_step_of_local_loss ho (h:=h) (by omega)
   have rear := finrank_map_add_localKer R (reverseWordModel A b ℓ)
-  rw [(ho.complementary_model_ranks (h:=h) (by omega)).1] at front
   rw [(ho.complementary_model_ranks (h:=ℓ) (by omega)).2] at rear
-  have front_cap := Submodule.finrank_mono (forward_image ho (h:=h) (by omega))
   have rear_cap := Submodule.finrank_mono image
   have loss := Submodule.finrank_mono (inf_le_inf (le_refl (reverseWordModel A b ℓ)) ker)
   omega

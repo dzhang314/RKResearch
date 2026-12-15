@@ -55,3 +55,48 @@ private theorem order256_square42_mixed {K : Type*} [Field K] {s : ℕ}
 #print axioms HasACWordOrder.complementary_two_grade_step_of_square_budget
 #print axioms HasACWordOrder.dirk_stages_of_square_complementary_path
 #print axioms order256_square42_mixed
+
+-- The original public checker still computes by the original two equations.
+example (p z i j : ℕ) (extra : DirkChargeMove → ℕ → ℕ → Bool) :
+    complementaryPathCreditWith p z extra [] i j =
+      (if i = p/2 ∧ j = 1+p%2 then some 0 else none) := rfl
+
+example (p z i j : ℕ) (extra : DirkChargeMove → ℕ → ℕ → Bool)
+    (m : DirkChargeMove) (ms : List DirkChargeMove) :
+    complementaryPathCreditWith p z extra (m::ms) i j =
+      (if i+m.frontWidth ≤ p/2 ∧ 1+p%2+m.rearWidth ≤ j ∧
+          (extra m i j || m.paid p z i j) = true then
+        (complementaryPathCreditWith p z extra ms (i+m.frontWidth) (j-m.rearWidth)).map
+          (fun g => g + m.credit z i j)
+      else none) := rfl
+
+-- Drop the written path's zero-credit final rear move (2 to 1).
+-- This stops at (126,2); the last two front grades are still unspent.
+private def squareSoloPrefix : List DirkChargeMove :=
+  (List.replicate 5 [.front, .front, .pair]).flatten ++ [.front, .front] ++
+    List.replicate 46 .pair ++ [.rear, .pair] ++
+    (List.replicate 4 [.rear, .rear, .pair]).flatten ++ List.replicate 4 .rear
+
+set_option maxRecDepth 4096 in
+private theorem square_solo_prefix_receipt :
+    complementaryPathCreditTo 256 42 (126,2) squareSoloPrefix 2 127 = some 5535 := by
+  decide +kernel
+
+/-- Two supplied actual budgets. The linked-run proof of either budget is
+separate, as is any gain from a live terminal endpoint. -/
+private theorem order256_square42_kernel39 {K : Type*} [Field K] {s : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (ho : HasACWordOrder 256 A b) (ha : A.IsLowerTriangular)
+    (budget : ∀ t ≤ s, s ≤ 42 + volterraCutSquareRank A t)
+    (kernel : Module.finrank K (volterra A).ker ≤ 39) : 5752 ≤ s :=
+  ho.dirk_stages_of_square_complementary_prefix ha (by decide) budget
+    (stop:=(126,2)) (finish:=88) (by decide) (by decide)
+    (ho.forward_two_grade_step_of_kernel_budget (h:=126) (by decide) kernel)
+    square_solo_prefix_receipt
+
+#check @HasACWordOrder.forward_two_grade_step_of_kernel_budget
+#check @HasACWordOrder.dirk_stages_of_square_complementary_prefix
+#print axioms square_solo_prefix_receipt
+#print axioms HasACWordOrder.forward_two_grade_step_of_kernel_budget
+#print axioms HasACWordOrder.dirk_stages_of_square_complementary_prefix
+#print axioms order256_square42_kernel39

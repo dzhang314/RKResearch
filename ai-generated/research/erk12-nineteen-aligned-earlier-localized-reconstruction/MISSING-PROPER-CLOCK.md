@@ -321,3 +321,195 @@ above five. Multiplying by five leaves the nonzero residue
 \(\tau^5\) on the left and zero on the right. This contradiction
 forces \(i\ge8\). The proof does not constrain all the taps at an
 exceptional receiver with more preceding regular stages.
+
+## Three earliest regular rows: a genuine Hermite identity
+
+Let \(a,b,c\) be the first three distinct regular clocks
+in physical order, all before \(i\) when \(i\ge8\).
+For each core representative, take its genuinely paid
+axis or balanced pair \(u\in U\subset F_4\). Since
+\(Au\in F_5=U+wP_1(C)\), the tap on that early
+representative at any regular row is \(P(t)\) times
+an affine function of its clock \(t\). This includes
+the third core coordinate. If its physical position
+is later than a given regular row, its tap is zero
+by strictness, not deleted from the argument.
+A later balanced partner \(p\) is not a predecessor
+of any of these regular rows.
+
+Use a grade-four gauge to make \(w\) zero at all
+three core representatives (their \(U\)-reads are
+independent). This does not change the head reads
+at regular coordinates. At the first regular row
+\(a\), \(Aw\) is then zero because it has no regular
+predecessor. Since \(Aw\in F_5\), at each of the
+three regular rows of clock \(t\) it reads
+\(\nu(t-a)P(t)\) with one scalar \(\nu\).
+For any \(Q\in XP_3\), the true primitive error
+\(A Q(c)-J[Q](c)\) is in \(F_5\). The literal
+origin contributes nothing because \(Q(0)=0\).
+Absorbing the three core tap contributions into
+its affine head term therefore gives
+\[
+    \sum_{\substack{y<t\\ \mathrm{physically\ earlier}\\
+                    y\ \mathrm{regular}}} A_{t,y}Q(y)
+        =J[Q](t)+P(t)L_Q(t)
+\]
+at \(t=a,b,c\), with \(L_Q\) affine.
+The order \(y<t\) in this sum means strictly earlier
+physical stage, never numerical clock order.
+
+At \(a\) this fixes \(L_Q(a)=-J[Q](a)/P(a)\).
+Subtract that relation from the normalized rows at
+\(b,c\) and take their divided-difference difference.
+The common affine slope of \(L_Q\) cancels. The
+\(Aw\) equation at \(b\) has only the regular
+predecessor \(a\); at \(c\) it has \(a,b\).
+It follows that for a scalar \(\Lambda\) independent
+of \(Q\),
+\[
+ \sum_{y=a,b,c}\frac{J[Q](y)}{P(y)S'(y)}
+       =\Lambda\left(\frac{Q(b)}{P(b)}-\frac{Q(a)}{P(a)}\right),
+       \qquad S(X)=(X-a)(X-b)(X-c).
+ \tag{1}
+\]
+Explicitly \(\Lambda=A_{c,b}P(b)/(P(c)(c-a)(c-b))\).
+This is the three-row identity with the third
+core slope retained and canceled, not assigned zero.
+
+Write \(p=J[Q]\), so \(p\) ranges over \(X^2P_3\).
+If \(\Lambda=0\), interpolation on the distinct
+nonzero subset of \(a,b,c\) in (1) contradicts
+the nonzero weights \(y^2/(P(y)S'(y))\).
+Testing \(p=X^2S(X)\) next excludes \(a=0\) or
+\(b=0\): the derivative at that zero would
+vanish while the other derivative would not.
+If \(c=0\), use \(p=X^2(X-a)^2(X-b)\) to
+make all three values and the derivative at
+\(a\) zero but not the derivative at \(b\).
+Thus \(a,b,c\) are all nonzero.
+
+Define \(D_y=y^2/P(y)\). Substituting
+\(p=X^2q\) in (1) gives an identity on \(P_3\)
+between values and derivatives at the nodes
+\(a,a,b,b,c\). Up to scale the coefficients are
+the confluent barycentric coefficients of
+\(K=(X-a)^2(X-b)^2(X-c)\): the value and
+derivative ratios at \(a\) and \(b\) are
+\(-2/(a-b)-1/(a-c)\) and
+\(-2/(b-a)-1/(b-c)\), respectively.
+For example these follow by partial fraction
+expansion of \(q/K\) and its coefficient of
+\(1/X\) at infinity; the functional is unique
+by degree-four Hermite interpolation.
+Comparing the ratios and the derivative and
+simple-node coefficients gives
+\[
+\begin{aligned}
+ \Lambda^{-1}&=-2(a-c)-(a-b)-2(a-b)(a-c)/a,\\
+ c&=\frac{ab(a+b)}{4ab-a^2-b^2},\\
+ D_a(a-c)&=-D_b(b-c),\\
+ \Lambda D_a(a-b)^2&=-D_c(c-b).
+\end{aligned}
+\tag{2}
+\]
+For the second formula, comparing the two
+ratios yields
+\(a+b-2c+c(a-b)^2/(ab)=0\).
+A zero denominator would force \(a+b=0\),
+which itself gives a nonzero denominator;
+the displayed quotient is therefore legitimate.
+The formulae require no sign or interval
+for the regular raw clocks.
+
+## At row eight the exact origin tap contradicts (2)
+
+Suppose \(i=8\). Its complete nonzero-tap
+predecessor support is contained in the origin
+and the three regular raws \(a,b,c\):
+all three literal core taps vanish at the
+exact raw \(i\), and its first proper living
+successor has not occurred. The quartic hull
+test for this exact quadrature gives
+\[
+ 12\tau^3-15\tau^2(a+b+c)+20\tau(ab+ac+bc)-30abc=0.
+ \tag{3}
+\]
+The true \(Aw\in F_5\) test gives the origin tap
+\(J[P](\tau)/P(0)\), of valuation \(-1\) above
+five. Its cubic cardinal expression is
+\[
+ T_0=\tau-\frac{\tau^2}{2}(1/a+1/b+1/c)
+       +\frac{\tau^3}{3}(1/(ab)+1/(ac)+1/(bc))
+       -\frac{\tau^4}{4abc}.
+ \tag{4}
+\]
+Equation (4) requires at least one positive
+clock valuation, while (3) requires at least
+one negative one (otherwise \(12\tau^3\)
+would be the only unit term).
+
+Choose an extension of the 5-adic valuation
+to the coefficient field. All proper Lobatto
+nodes have valuation zero and reduce to \(3\),
+so \(P(0)\) is a unit. For a small regular
+argument \(y\), \(P(y)\) is a unit; for a
+divergent argument, \(v(P(y))=4v(y)\).
+
+* **Unequal valuations of \(a,b\).** For the
+  valuation comparison rename them if necessary
+  so \(s=v(a)<t=v(b)\). The second formula
+  of (2) gives \(v(c)=t\) and \(c/b\equiv-1\)
+  to leading residue. Hence \(s<0<t\).
+  The only lowest-order candidates in (3)
+  are \(12\tau^3\) and the \(a\)-term, so \(s=-1\).
+  Then \(D_a(a-c)=-D_b(b-c)\) gives \(1=3t\):
+  \(b-c\) has valuation \(t\), while
+  \(v(D_a)=2\). Thus \(t=1/3\).
+  With \(r=b/a\) the actual formula is
+  \(b+c=b\,r(r-5)/(1-4r+r^2)\), so
+  \(v(b+c)=8/3\). In (4) the quadratic
+  reciprocal \(1/(bc)\) is the unique
+  lowest-valuation part, of valuation
+  \(-2/3\): the linear reciprocal pair
+  \((b+c)/(bc)\) has valuation two and
+  the cubic reciprocal has valuation \(1/3\).
+  Thus \(v(T_0)=-2/3\), not \(-1\).
+
+* **Equal positive valuations of \(a,b\).**
+  The clock \(c\) must diverge, so the
+  denominator of \(c/a=r(1+r)/(4r-1-r^2)\)
+  vanishes in the residue. This gives
+  \(\bar r^2+\bar r+1=0\). Since \(a-c\)
+  and \(b-c\) have the same leading term
+  and both \(P(a),P(b)\) reduce to \(P(0)\),
+  the third relation in (2) gives
+  \(\bar r^2=-1\), impossible.
+
+* **Equal negative valuations of \(a,b\).**
+  Now \(u=v(c)>0\), forcing \(b/a\equiv-1\)
+  to leading residue and \(v(a+b)=u\).
+  Equation (3) has only its constant
+  and the \(ab\)-term as possible lowest
+  terms. Therefore \(v(a)=v(b)=-1/2\).
+  The first formula in (2) has leading
+  term \(-8a\), so \(v(\Lambda)=1/2\).
+  The last formula gives
+  \(1/2=2u-1/2\), hence \(u=1/2\).
+  In (4) the unique lowest term is its
+  \(1/c\) term of valuation \(-1/2\):
+  the quadratic reciprocal sum has
+  valuation at least one and the cubic
+  reciprocal valuation \(1/2\).
+  Again this is not \(-1\).
+
+Equal valuation zero cannot supply both signs,
+so the list is exhaustive. The contradiction
+proves \(i\ge9\) in this subchart. This is a
+characteristic-zero proof using an extension
+of the 5-adic valuation on the original scalars,
+not a finite-characteristic RK theorem. The
+first three regular clock relations (1)–(2)
+also remain available when \(i\ge9\), but the
+degree-three cardinal at row eight was essential
+to this particular exclusion.

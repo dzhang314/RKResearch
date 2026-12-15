@@ -198,6 +198,14 @@ theorem counted_clock_product_dvd (S : Finset (K×K)) {F : K[X]} (fn : F≠0)
     (clocks_le_roots S fn paid)
   simpa only [Multiset.map_map,Function.comp_def] using h
 
+/-- Each literal pair contributes one copy of its clock to the eliminant
+roots, without a degree-saturation or nonzero-mesh hypothesis. -/
+theorem eliminant_roots_cover (S : Finset (K×K))
+    (mesh : ∀ p∈S, G.eval p.1=Q.eval p.1*p.2)
+    (square : ∀ p∈S, p.2^2=R.eval p.1*p.2+P.eval p.1)
+    (fn : eliminant G Q R P≠0) : S.val.map Prod.fst≤(eliminant G Q R P).roots :=
+  clocks_le_roots S fn (eliminant_factors S mesh square)
+
 /-- Exact multiset of eliminant roots when the pair count spends the
 entire degree. This rules out a hidden extra copy of any clock. -/
 theorem eliminant_roots_eq (S : Finset (K×K))
@@ -205,11 +213,7 @@ theorem eliminant_roots_eq (S : Finset (K×K))
     (square : ∀ p∈S, p.2^2=R.eval p.1*p.2+P.eval p.1)
     (fn : eliminant G Q R P≠0) (sat : (eliminant G Q R P).natDegree=S.card) :
     (eliminant G Q R P).roots=S.val.map Prod.fst := by
-  have paid := eliminant_factors S mesh square
-  have prod := counted_clock_product_dvd S fn paid
-  have cover : S.val.map Prod.fst≤(eliminant G Q R P).roots := by
-    apply (Multiset.prod_X_sub_C_dvd_iff_le_roots fn (S.val.map Prod.fst)).mp
-    simpa only [Multiset.map_map,Function.comp_def] using prod
+  have cover := eliminant_roots_cover S mesh square fn
   apply (Multiset.eq_of_le_of_card_le cover ?_).symm
   rw [Multiset.card_map,Finset.card_val,←sat]
   exact card_roots' _
@@ -217,10 +221,7 @@ theorem eliminant_roots_eq (S : Finset (K×K))
 private theorem eq_zero_of_counted_clocks (S : Finset (K×K)) {T : K[X]}
     (cap : T.natDegree<S.card) (paid : ∀ a,(X-C a)^(clockFiber S a).card∣T) : T=0 := by
   by_contra tn
-  have prod := counted_clock_product_dvd S tn paid
-  have cover : S.val.map Prod.fst≤T.roots := by
-    apply (Multiset.prod_X_sub_C_dvd_iff_le_roots tn (S.val.map Prod.fst)).mp
-    simpa only [Multiset.map_map,Function.comp_def] using prod
+  have cover := clocks_le_roots S tn paid
   have deg := (Multiset.card_le_card cover).trans (card_roots' T)
   rw [Multiset.card_map,Finset.card_val] at deg
   omega

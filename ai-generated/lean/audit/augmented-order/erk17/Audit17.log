@@ -1,0 +1,11 @@
+@exists_50 : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R],
+  IsUnit ↑(Nat.factorial 17) →
+    ∃ A b, (∀ (i j : Fin 50), i ≤ j → A i j = 0) ∧ RKResearch.HasOrder 17 A b ∧ ¬RKResearch.HasOrder 18 A b
+'RKResearch.Certified.Graded.AugmentedOrder.OrderSeventeen.exists_50' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@noOrderNext : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R] (f : ℤ →+* R) {A : Matrix (Fin 50) (Fin 50) R}
+  {b : Fin 50 → R}, Matrix.map B ⇑f = f D • A → ⇑f ∘ bD = f D • b → IsUnit (f D) → ¬RKResearch.HasOrder 18 A b
+'RKResearch.Certified.Graded.AugmentedOrder.OrderSeventeen.noOrderNext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

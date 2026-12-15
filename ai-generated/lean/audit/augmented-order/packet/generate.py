@@ -13,6 +13,7 @@ from tempfile import TemporaryDirectory
 
 REF = "bcd8fc0d5f518415ccec11e7f5e0e7feaa4a5a4a"
 DIRECTORY = "ai-generated/research/erk-signed-reverse"
+PAID9_SEED = "erk-eleven-twelve-moment-splice/paid9-seed.json"
 PROJECTED_SOURCES = {
     "projected_middle.py": "e34f7de0ff099fa78781e7cda6ebccffb149059b51ea29b7bec53e6830cfa8ba",
     "construct.py": "74ee0b15daa00996a506ecb2c1fc09a5ebc979e35f26c74eed368b1104dc21c7",
@@ -24,6 +25,7 @@ PROJECTED_SOURCES = {
 }
 DIGESTS = {
     **PROJECTED_SOURCES,
+    PAID9_SEED: "8d066b0962766081b81d29c5f2c8331c6f814ed137a440f04674cc71829b1c39",
     "verify_projected_pair.py": "babfee2f89e4e5e7611310506bb9cd5a61c30bef5ff0dc9e8fd1a982f26b79aa",
     "augmented_span.py": "3f6d029f7b2dcb0ccca1330529c01ea45f9b7c1c605b928254822f6fc08e5ecf",
     "tableau-11-weighted.json": "5e674b8cff3abc9d9a20f59a080be13665f8bddd3d58774949dc059cc993cce6",
@@ -38,7 +40,7 @@ DIGESTS = {
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("repo", type=Path)
-parser.add_argument("order", type=int, choices=(11, 13, 14, 15, 16))
+parser.add_argument("order", type=int, choices=(11, 13, 14, 15, 16, 17))
 args = parser.parse_args()
 if not __debug__:
     parser.error("generation requires Python assertions")
@@ -57,6 +59,7 @@ else:
         14: (32, "Fourteen", "fifteen", 5),
         15: (38, "Fifteen", "sixteen", 3),
         16: (44, "Sixteen", "seventeen", 2),
+        17: (50, "Seventeen", "eighteen", 2),
     }[p]
     tag = f"{p}-factorial-{s}"
     stem = f"order-{tag}/"
@@ -68,9 +71,9 @@ prefix = f"ERK{p}Augmented"
 ns = f"RKResearch.Certified.Graded.AugmentedOrder.Order{name}"
 
 
-def pinned(filename):
+def pinned(filename, directory=DIRECTORY):
     data = subprocess.check_output(
-        ["git", "-C", args.repo, "show", f"{REF}:{DIRECTORY}/{filename}"])
+        ["git", "-C", args.repo, "show", f"{REF}:{directory}/{filename}"])
     if sha256(data).hexdigest() != DIGESTS[filename]:
         raise ValueError(f"pinned content mismatch: {filename}")
     return data
@@ -82,30 +85,39 @@ def archived(filename):
     return scope
 
 
-def projected_sixteen():
+def projected_uniform():
     """Reconstruct the uniform (not paired) grid from the pinned sources only."""
     receipt = archived("verify_projected_pair.py")
-    denominator, digest = receipt["UNIFORM"][16]
+    denominator, digest = receipt["UNIFORM"][p]
     with TemporaryDirectory() as tmp:
+        base = Path(tmp) / Path(DIRECTORY).name
         for filename in PROJECTED_SOURCES:
-            path = Path(tmp) / filename
+            path = base / filename
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(pinned(filename))
-        raw = subprocess.check_output([sys.executable, "-ISB", "projected_middle.py", "16"], cwd=tmp)
+        if p == 17:
+            seed = Path(tmp) / PAID9_SEED
+            seed.parent.mkdir(parents=True, exist_ok=True)
+            seed.write_bytes(pinned(PAID9_SEED, Path(DIRECTORY).parent.as_posix()))
+        raw = subprocess.check_output([sys.executable, "-ISB", "projected_middle.py", str(p)], cwd=base)
     if sha256(raw).hexdigest() != digest:
-        raise ValueError("unexpected uniform order-16 tableau")
+        raise ValueError(f"unexpected uniform order-{p} tableau")
     literal = json.loads(raw)
     assert literal["coefficient_common_denominator"] == str(denominator)
-    tall = []
-    for _ in range(16):
-        tall = [tall]
-    t, b = receipt["DEFECTS_17"][0]
-    return literal, [(tall, t), ([[]]*16, b)]
+    if p == 16:
+        first = []
+        for _ in range(p):
+            first = [first]
+        t, b = receipt["DEFECTS_17"][0]
+    else:
+        first = [[[]]*(p-7)] + [[]]*6
+        t, b = receipt["GRAFT_DEFECTS"][p][0]
+    return literal, [(first, t), ([[]]*p, b)]
 
 
 engine = archived("augmented_span.py")
-if p == 16:
-    tableau, witnesses = projected_sixteen()
+if p >= 16:
+    tableau, witnesses = projected_uniform()
 else:
     tableau = json.loads(pinned(f"{stem}tableau-{tag}.json"))
     witnesses = json.loads(pinned(f"{stem}witness-{tag}.json"))
@@ -113,7 +125,7 @@ A = [list(map(Fraction, r)) for r in tableau["A"]]
 weights = list(map(Fraction, tableau["b"]))
 assert len(A) == len(weights) == s and all(len(r) == i for i, r in enumerate(A))
 D = lcm(*(x.denominator for r in A for x in r), *(x.denominator for x in weights))
-power = 3 if p == 15 else 4
+power = 3 if p in (15, 17) else 4
 assert str(D) == tableau["coefficient_common_denominator"] and factorial(p)**power % D == 0
 B = [[(j, int(D*x)) for j, x in enumerate(r) if x] for r in A]
 b = [int(D*x) for x in weights]
@@ -211,7 +223,7 @@ noncomputable section
     parts = (f"\ndef {key} : PackedRow := {pack(v)}\n" for key, v in items)
     # Small entries can cost more artifact bytes per source byte than huge
     # decimal literals. At order sixteen cap the count as well as the text.
-    limit, count = (80_000, 44) if p >= 16 else (88_000, None)
+    limit, count = (80_000, 1012 // ((k+1)//2)) if p >= 16 else (88_000, None)
     budget = limit - len((header + end).encode())
     for part, body in enumerate(source_bands(parts, budget, count), 1):
         yield f"{label}{part}", header + body + end
@@ -352,10 +364,12 @@ def transforms (n : ℕ) (j : Fin (packets n).rank) : ICol {s} :=
 
 # Bound the number of inner summands in one split branch or closure reduction.
 # This is a work proxy, not a bound on Lean's memory or heartbeat consumption.
-TERM_BUDGET = 4096
+TERM_BUDGET = 3300 if p == 17 else 4096
 
 
 def branch_width(n):
+    if p == 17:
+        return 2  # 5,100 dense summands at most; keeps coverage at <=25 arms
     if p >= 15:
         return TERM_BUDGET // (s*k)
     if p >= 13 and n >= (6 if p == 14 else 8):
@@ -369,7 +383,8 @@ def kernel_check(n, width, theorem, key, statement):
     return "".join(text for _, text in parts) + cover
 
 
-def kernel_parts(n, width, theorem, key, statement, batch_scope):
+def kernel_parts(n, width, theorem, key, statement, batch_scope, *,
+                 reindex="batchIndex", tail=" i"):
     """Return weighted kernel checks and the noncomputational coverage proof."""
     r, rank = len(rows[n]), f"(packets {n}).rank"
     assert width > 0
@@ -380,22 +395,22 @@ def kernel_parts(n, width, theorem, key, statement, batch_scope):
     runs = [(off, min(width, r-off)) for off in range(0, r, width)]
     parts = []
     for off, count in runs:
-        arg = f"(batchIndex (r := {rank}) {off} (by decide) j)"
+        arg = f"({reindex} (r := {rank}) {off} (by decide) j)"
         text = statement(f"{batch_scope} {key}_batch{off}", count, arg)
         parts.append((count, text + "  decide +kernel\n\n"))
     split = " ∨ ".join(f"({off} ≤ j.val ∧ j.val < {off+count})" for off, count in runs)
     arms = " | ".join(["⟨hlo,hhi⟩"] * len(runs))
-    cover = goal + f"""  intro j i
+    cover = goal + f"""  intro j{tail}
   have jlt : j.val < {r} := j.isLt
   rcases (show {split} from by omega) with {arms}
 """
     for off, count in runs:
         cover += f"""  · let l : Fin {count} := ⟨j.val-{off}, by omega⟩
-    have eq : batchIndex (r := {rank}) {off} (by decide) l = j := by
+    have eq : {reindex} (r := {rank}) {off} (by decide) l = j := by
       apply Fin.ext
       change {off}+(j.val-{off})=j.val
       omega
-    exact eq ▸ {key}_batch{off} l i
+    exact eq ▸ {key}_batch{off} l{tail}
 """
     return parts, cover
 
@@ -427,12 +442,16 @@ def closure_check(a, m):
 
     terms = len(rows[n]) * (k - len(rows[n]))
     order = "i j"
-    if p < 15 or terms * len(rows[a]) * len(rows[m]) <= TERM_BUDGET:
+    widest = max(len(rows[a]), len(rows[m]))
+    if p < 15 or (terms * len(rows[a]) * len(rows[m]) <= TERM_BUDGET
+                  and (p != 17 or widest <= 16)):
         proof = projected("private theorem " + key, binders, product) + "  decide +kernel\n"
     else:
         # Split the longer axis, without interchanging the factors of a graft.
         major, minor = sorted((a, m), key=lambda t: -len(rows[t]))
         width = TERM_BUDGET // (terms * len(rows[minor]))
+        if p == 17:
+            width = min(width, 16)
         if major != a:
             order = "j i"
 
@@ -473,23 +492,65 @@ end {ns}
 """
 
 
-def invariants(n, visibility):
-    text = f"""
+def silent_check(n):
+    return f"""
 theorem silent{n}_ok : ∀ i : Fin (packets {n}).rank,
     balance bD D {n} ((packets {n}).rows i) = 0 := by
   decide +kernel
 """
-    if n > 1:
-        text += f"""
+
+
+def diag_check(n, visibility):
+    return f"""
 {visibility}theorem diag{n} : ∀ i j, entry ((packets {n}).pivot i) ((packets {n}).rows j) =
     if j=i then (packets {n}).scale else 0 := by
   decide +kernel
+"""
 
+
+def cover_check(n, visibility):
+    return f"""
 {visibility}theorem cover{n} : ∀ j, (∃ i, (packets {n}).pivot i=j) ∨
     (∃ i, nonpivot{n} i=j) := by
   decide +kernel
 """
+
+
+def invariants(n, visibility):
+    text = silent_check(n)
+    if n > 1:
+        text += diag_check(n, visibility) + cover_check(n, visibility)
     return text
+
+
+def split_meta_check(n, label, *, diagonal):
+    """Two Data-only kernel checks, retaining the original public theorem."""
+    key = f"diag{n}" if diagonal else f"silent{n}_ok"
+    theorem, rank = f"theorem {key}", f"(packets {n}).rank"
+
+    def statement(name, bound, j):
+        if name == theorem:
+            original = diag_check(n, "") if diagonal else silent_check(n)
+            return original.removesuffix("  decide +kernel\n")
+        if diagonal:
+            return f"""
+{name} : ∀ (j : Fin {bound}) (i : Fin {rank}),
+    entry ((packets {n}).pivot {j}) ((packets {n}).rows i) =
+    if i={j} then (packets {n}).scale else 0 := by
+"""
+        return f"""
+{name} : ∀ (j : Fin {bound}),
+    balance bD D {n} ((packets {n}).rows {j}) = 0 := by
+"""
+
+    parts, cover = kernel_parts(
+        n, (len(rows[n])+1)//2, theorem, key, statement, "theorem",
+        reindex="metaBatchIndex", tail=" i" if diagonal else "")
+    assert len(parts) == 2 and cover
+    lo, hi = parts
+    first = label + "Lo"
+    yield first, check_module(lo[1], "CheckMetaIndex")
+    yield label, check_module(hi[1] + cover, first)
 
 
 def checks(band):
@@ -520,10 +581,19 @@ def split_checks():
         index.replace("private def batchIndex", "@[expose] def batchIndex"), "Transforms")
     meta_cap, branch_cap, closure_cap = ((12_000, 16_000, 21_000) if p >= 16
                                          else (16_000, 18_000, 26_000))
+    if p == 17:
+        closure_cap = 30_000  # largest single pair: 29,900, split at TERM_BUDGET
 
     # Closure jobs need only the pivot and coverage lemmas, not branch checks.
     meta, deps = [], []
+    # The highest ranks need separate balance and pivot workers.
+    split_meta = (14, 15, 16, 17) if p == 17 else ()
+    if split_meta:
+        yield "CheckMetaIndex", check_module(
+            index.replace("private def batchIndex", "@[expose] def metaBatchIndex"), "Data")
     for n in grades:
+        if n in split_meta:
+            continue
         r = len(rows[n])
         # One balance dot product, rank-squared pivots and one index cover.
         meta.append((r*(s+r)+k*k, invariants(n, "")))
@@ -531,6 +601,20 @@ def split_checks():
         label = f"CheckMeta{i}"
         deps.append(label)
         yield label, check_module(band, "Transforms")
+    for n in split_meta:
+        label = f"CheckMeta{len(deps)+1}"
+        balance, diagonal = f"CheckMetaBalance{n}", f"CheckMetaDiag{n}"
+        yield from split_meta_check(n, balance, diagonal=False)
+        deps.append(label)
+        if n == 14:
+            text = diag_check(n, "") + cover_check(n, "")
+            yield label, check_module(text, "Transforms", balance)
+            continue
+        if n in (16, 17):
+            yield from split_meta_check(n, diagonal, diagonal=True)
+        else:
+            yield diagonal, check_module(diag_check(n, ""), "Data")
+        yield label, check_module(cover_check(n, ""), "Transforms", balance, diagonal)
     meta_deps = tuple(deps)
 
     # Each branch batch is checked once; the disjunction proof reuses them.

@@ -60,7 +60,10 @@ thirteen with the same packet theorem. The [32-stage ERK14 certificate](erk14/RE
 reuses it with one next-order witness. The [38-stage ERK15 certificate](erk15/README.md)
 adds module-level batching for the larger graft calculations. The
 [44-stage ERK16 certificate](erk16/README.md) reuses that batching
-with finer partitions for the larger literals. All five instances use the [same generator](packet/generate.py), which
+with finer partitions for the larger literals. The
+[50-stage ERK17 certificate](erk17/README.md) uses the same
+branch and closure checks, with two witnesses for the next-order
+exclusion. All six instances use the [same generator](packet/generate.py), which
 writes final Lean modules without intermediate JSON or rewriting
 passes.
 
@@ -83,7 +86,7 @@ set -eu
 repo=$(git rev-parse --show-toplevel)
 audit="$repo/ai-generated/lean/audit/augmented-order"
 work=$(mktemp -d)
-for p in 11 13 14 15 16; do
+for p in 11 13 14 15 16 17; do
   mkdir "$work/$p"
   (
     cd "$work/$p"
@@ -95,7 +98,8 @@ done
 
 ## Lean overlay
 
-For orders [15](erk15/README.md) and [16](erk16/README.md), use the
+For orders [15](erk15/README.md), [16](erk16/README.md), and
+[17](erk17/README.md), use the
 guarded replays rather than adding their large packets to this temporary
 overlay. Give each replay an isolated base build and do not run a Lake
 build or mutate dependencies in that base until the replay finishes.

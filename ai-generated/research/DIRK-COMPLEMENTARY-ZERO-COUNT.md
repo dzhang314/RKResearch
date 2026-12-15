@@ -291,13 +291,18 @@ An ordinary order-thirteen DIRK method in eighteen stages with a
 literal zero first row (in particular, a C(2) method) has at least
 **four zero diagonal entries**. With only three zeros the first
 stage must instead be implicit, and at least two stages, including the
-physical last, must be explicit at clock one. This holds over
-every characteristic-zero coefficient field. It is not an
-unconditional increase in the minimum stage count.
+physical last, must be explicit at clock one. These statements
+hold over every field admitting the cleared order conditions,
+not just characteristic-zero fields. They do not raise the
+unrestricted stage floor.
 
-The physical final weight is nonzero: otherwise triangularity
-allows its row and column to be deleted, contradicting the
-[ordinary order-thirteen floor](dirk13-characteristic-zero-eighteen-lower/README.md).
+The ordinary refunded middle bound and pairs \((2,4),(4,2)\)
+give \(s\ge 8+2(8-Z)\) at word order thirteen. Thus under
+\(Z\le3\) the physical final weight of an eighteen-stage method
+is nonzero: otherwise triangularity allows the last row and
+column to be deleted, contradicting this same bound at width
+seventeen. No unrestricted order-thirteen lower bound in positive
+characteristic is needed.
 At the balanced cut \(q=v=6\) the ordinary seven-square moment
 matrix gives \(s\ge7+f_6^++f_6^-\), without either endpoint border.
 The existing pairs \((2,4),(4,2)\) give
@@ -355,6 +360,34 @@ But their supports meet only at \(i\), so the numerical value is
 at \(Z=3\) without taking a product of reverse rows. The only
 remaining anchor is the physical terminal, and its clock one
 must occur at the additional explicit stage.
+
+**The terminal weight on the three-zero face.** Let \(T_6\) and
+\(D_6\) be the genuine rooted stage and pure spaces; thus
+\(F_6^+\subseteq D_6\). On this face \(f_2^+=1\) and \(f_2^-=0\).
+The same two paid pairs give \(f_6^++f_6^-\ge11\). Seven
+separated clock columns and ordinary opposite pairing give
+\(18\ge7+\dim D_6+f_6^-\), so equality holds and
+\(\operatorname{Ann}T_6=F_6^-\). The terminal anchor therefore
+puts \(\mathbf e_s\) in \(T_6\).
+
+Write \(\mathbf e_s=H(\mathbf c)+d\), with \(\deg H\le6\) and
+\(d\in D_6\). The genuine product of \(d\) and \(\mathbf e_s\) at
+grade \(6+6=12\) gives \(b_s d_s=0\), hence \(H(1)=1\).
+Pairing with every degree-at-most-six clock polynomial \(Q\)
+gives \(\int H Q=b_s Q(1)\). The evaluation kernel at 1 is
+\(\sum_{j=0}^{6}(2j+1)L_j(x)\) for shifted Legendre polynomials
+normalized by \(L_j(1)=1\). Its value there is \(49\), so
+**\(b_{18}=1/49\)**. This fixed rational moment identity uses only
+denominators paid by \(13!\).
+
+At the earlier explicit clock-one stage \(i\) from the support
+cut, take any genuine grade-at-most-four forward column
+\(\mathbf v\) with model \(P\). The ordinary product pairing
+of \(\mathbf u\odot\mathbf v\) with \(\mathbf w\), of total
+grade at most 12, equals \(\lambda v_i\) by support and
+\(\int u(x)w(1-x)P(x)\,dx=\lambda P(1)\) by the no-primitive
+moments. Thus \(v_i=P(1)\). In particular
+\((A\mathbf c^{\,r})_i=1/(r+1)\) for \(0\le r\le3\).
 
 ### An endpoint block pays the same critical pair
 

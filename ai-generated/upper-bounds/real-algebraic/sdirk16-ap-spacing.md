@@ -649,3 +649,129 @@ excluded by the frame and distinct old clocks. The minor on $023$ removes a spur
 Finally take $y=1$, $z\ne1,b$. Eliminate $k$ from $012$ against $013,014$, and divide both resultants by $b^2(b-1)^3(z-1)(z-b)$. The two remaining polynomials have resultant in $z$ proportional to $(b-1)^4$ times an irreducible degree-sixteen polynomial with exactly six real roots. Their penultimate subresultant is linear in $z$ with leading coefficient coprime to that polynomial; hence each possible $b$ gives at most one $z$. Eliminating $b$ instead yields $(z^2-5z+1)^2$ times an irreducible degree-sixteen polynomial, up to a constant. A quadratic $z$ is impossible: the second remaining equation has degree four in $b$ and retains its leading coefficient at both quadratic roots, which would bound the degree of $b$ by eight. This completes both assertions.
 
 Run `python3 -B sdirk16-live-chronology.py` for the exact SymPy arithmetic, including the irreducibility checks and real-root counts. This is a written proof with exact elimination, not a Lean theorem.
+
+### The first live clock cannot be 1
+
+Under the preceding grouped sixteen-stage hypotheses, **the first
+live clock cannot be $1$**, regardless of the second live clock $z$
+or the order of the other four. This excludes the at most twelve candidate
+triples left by the first two rows. It does not change the
+unrestricted strict SDIRK10 bounds.
+
+**Four equations at the last live site.** Denote its clock by $T$.
+Let $\mathbf v$ be a zero-model combination through length four
+and let $R$ interpolate $M\mathbf v$ at the first five distinct
+live sites, with $\deg R\le4$. In the exceptional case we require
+the additional equality $R(b)=v_3$. Define
+$$
+ \mathcal M(F)\coloneqq\int_0^1P(Y)F(Y/G)\,dY .
+$$
+We claim
+$$
+ \mathcal M(X^j(X-T)R)=\mathcal M(X^j(JR-R))=0,
+ \qquad j=0,1 .                                         \tag{12}
+$$
+Indeed correct $R(\mathbf x)-\mathbf v$ to zero on the three old
+rows without changing its means or model. In the regular case use
+the length-four zero-mean profiles after (6). In the exceptional
+case the third entry is already zero, and $\mathbf g,L\mathbf g$
+clear the other two. The resulting vector $\mathbf f$ has length
+at most four, model $R$ and decoder zero. Thus (3) gives
+$ML\mathbf f=SM\mathbf f$. But $M\mathbf f=ER-M\mathbf v$ is
+supported on the last site, so $X-TI$ and $S-I$ both kill it.
+Equation (1) now gives (12): the clock terms need powers through
+two and the primitive terms through one. Here the physical weights
+times $P$ pool on each site because $M$ takes the normalized
+same-clock means. No assumption that arbitrary corrections have
+zero means is needed.
+
+**A nonzero vector of means.** Choose $\mathbf w=SEK-EJK\in Z$
+with $K(1)=0$. In the regular case take
+$$
+ K(X)\coloneqq (X-1)\big(ag_3-bg_2+(g_2-g_3)X\big).
+$$
+Its second factor $h$ satisfies $g_3h(a)=g_2h(b)$, so the earlier
+correctability argument applies. In the exceptional case use
+$$
+ H(X)\coloneqq(X-1)(X-b),\qquad
+ K(X)\coloneqq H(X)\big(X(JH)(b)-(J(XH))(b)\big).
+$$
+Here $K(b)=(JK)(b)=0$. Clear the first two old coordinates of
+$K(\mathbf x)$ using $\mathbf g,L\mathbf g$, apply $L$, subtract
+$(JK)(\mathbf x)$ and clear the first two coordinates again.
+The old third entry stays zero by triangularity and
+$K(b)=(JK)(b)=0$. This gives the required zero-model vector of length at most
+four with means $\mathbf w$. In both cases
+$w_1=-\mu_1 K$ and $w_z=-\mu_z K$, indexing means by live clock:
+the only strict tap in the first two rows multiplies $K(1)=0$.
+The replay proves $|w_1|\ge2^{-10}$.
+
+Write $\mathbf v_0$ for an old-null preimage of $\mathbf w$ in
+the zero-model space. With $\mathbf v=\mathbf v_0$, interpolation
+gives $R(1)=w_1\ne0$ and
+$$
+                 w_1R(z)-w_zR(1)=0 .                    \tag{13}
+$$
+Whenever (12) applies, the determinant $F(T)$ of (12) and (13)
+on $1,X,\ldots,X^4$ vanishes. Only two rows depend on $T$, both
+affinely, so its degree is at most two.
+
+**Regular case.** Direct evaluation excludes $T=a,b$. Thus the live
+set is $\{1,z,a,b,u,T\}$. Let $B$ be the monic hull of the first
+four sites. Apply the same correction argument to $B(\mathbf x)$:
+the means are $EB$, supported on the final two sites. Since
+$(S-I)EB$ is supported on the last site, (1) gives
+$$
+ D_T(B)\coloneqq\mathcal M((X-T)(JB-B))=0 .
+$$
+Let $L_4$ be the monic hull of $1,z,a,b$. If $u$ is penultimate,
+$B=L_4$. Otherwise remove the penultimate site ($a$ or $b$) from
+$L_4$ to form $L_3$; then $B=(X-u)L_3$. Define
+$$
+ U(T)\coloneqq\mathcal M((X-T)L_4),\qquad
+ V(T)\coloneqq\mathcal M(X(X-T)L_4).
+$$
+Apply (1) to \(L_4(\mathbf x)\) and the degree-two mark
+\((X-u)(X-T)\). It gives \(V(T)=uU(T)\):
+the marked column vanishes on all six live sites and \(P\)
+vanishes on the three protected ones. Hence
+$U(T)D_T(XL_3)-V(T)D_T(L_3)=0$, without division. In every case
+the required penultimate polynomial has nonzero Sylvester
+determinant with $F$.
+
+**Exceptional case.** Put $\mathbf u=M\mathbf d$. Equation (3)
+on the quadratic $Q=(X-b)(X-r)$ of the earlier argument gives
+$u_1=2/3-(b+r)/2$. The replay checks $u_1d_3\ne0$.
+The vector $(X-b)\mathbf d$ has zero third old entry; clear its
+other two old entries with $\mathbf g,L\mathbf g$ without changing
+its means. Thus $(X-b)\mathbf u\in Z$, and its first entry is
+nonzero. Since $\dim Z\le1$, it is proportional to $\mathbf w$.
+Consequently
+$$
+ w_b=0,\qquad w_1(z-b)u_z=w_z(1-b)u_1.                  \tag{14}
+$$
+
+If $T\ne b$, take $\mathbf v=\mathbf v_0$. Then
+$R(b)=w_b=0=v_3$, so (12) applies. The determinant obtained from
+$F$ by replacing (13) with $R(b)=0$ must vanish too. Their
+Sylvester determinant is nonzero.
+
+If $T=b$, choose a nonzero combination
+$\mathbf v=\alpha\mathbf v_0+\beta\mathbf d$ satisfying $R(b)=v_3$.
+This is one linear constraint on two coefficients. Its interpolant
+is nonzero: otherwise $\beta d_3=0$ forces $\beta=0$, then
+$\alpha w_1=0$ forces $\alpha=0$. Now $R(b)=\beta d_3$,
+$R(1)=\alpha w_1+\beta u_1$ and $R(z)=\alpha w_z+\beta u_z$.
+Using (14) gives
+$$
+ d_3(z-b)\big(w_1R(z)-w_zR(1)\big)+w_z u_1(z-1)R(b)=0 .
+$$
+This row and (12) at $T=b$ have nonzero determinant, also
+impossible.
+
+Run `python3 -B sdirk16-last-gate.py` with SymPy. The exact
+interval checks use the sealed head and Cartesian supersets of
+the preceding real root pairs: $2\times6$ regular and $6\times6$
+exceptional. The terminal determinants have absolute lower bounds
+$2^{-33}$ and $2^{-64}$ respectively. This is a written proof
+with exact arithmetic, not a Lean theorem.

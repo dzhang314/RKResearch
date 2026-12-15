@@ -14,8 +14,12 @@ of the zero-model columns through grade \(h\). Over a field with
 In particular \(f_7\ge f_3+6\): if the seventh gain is single
 use the second line and strict growth, otherwise use the first.
 The two cumulative gains through grades six and seven count
-separate extra dimensions. The proof is written mathematics with
-an [exact arithmetic replay](dirk-early-gains.py), not a Lean certificate.
+separate extra dimensions. The written argument has an
+[exact arithmetic replay](dirk-early-gains.py). A separate
+[native Lean proof](../lean/RKCert/ReviewedNative/Chronological/DIRKWordEarlyCount.lean)
+now certifies the cumulative threshold-six count over nonzero commutative
+unital rings for word order at least 12. It does not certify the later
+third-and-higher threshold improvements.
 
 The idea is to look at the first few rows after eliminating \(F_h\).
 If only one direction is gained, both the clock and primitive errors

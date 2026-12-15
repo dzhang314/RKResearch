@@ -212,28 +212,31 @@ The earlier contribution is a cumulative credit, not a rank step. -/
 def dirkCumulativeWordCharge (m j : ℕ) : ℕ :=
   dirkDoubleGainWordCharge m j + if 2 ≤ m ∧ 7 ≤ j then 1 else 0
 
+private theorem dirkDoubleGainWordCharge_through_seven (m j : ℕ) (hj : j ≤ 7) :
+    dirkDoubleGainWordCharge m j = if m = 0 then 0 else j-2 := by
+  by_cases hm : m = 0
+  · simp [hm,dirkDoubleGainWordCharge]
+  simp only [hm,ite_false]
+  unfold dirkDoubleGainWordCharge
+  rw [Finset.sum_eq_single_of_mem 1 (Finset.mem_Icc.mpr ⟨le_rfl, by omega⟩)]
+  · change j+1-3 = j-2
+    omega
+  · intro k hk ne
+    have pos := (Finset.mem_Icc.mp hk).1
+    have ge : 8 ≤ dirkDoubleGainThreshold k := by
+      have mul := Nat.mul_le_mul (show 4 ≤ 2*k by omega) (show 2 ≤ k by omega)
+      by_cases h₂ : k = 2
+      · simp [h₂]
+      · simp [h₂, wordRankThreshold]
+        omega
+    exact Nat.sub_eq_zero_of_le (by omega)
+
 private theorem dirk_charge_five_to_seven (m : ℕ) :
     dirkDoubleGainWordCharge m 7 ≤ dirkDoubleGainWordCharge m 5 + 2 := by
-  by_cases hm : m = 0
-  · simp [hm, dirkDoubleGainWordCharge]
-  have initial (j : ℕ) (hj : j ≤ 7) : dirkDoubleGainWordCharge m j = j-2 := by
-    unfold dirkDoubleGainWordCharge
-    rw [Finset.sum_eq_single_of_mem 1 (Finset.mem_Icc.mpr ⟨le_rfl, by omega⟩)]
-    · change j+1-3 = j-2
-      omega
-    · intro k hk ne
-      have pos := (Finset.mem_Icc.mp hk).1
-      have ge : 8 ≤ dirkDoubleGainThreshold k := by
-        have mul := Nat.mul_le_mul (show 4 ≤ 2*k by omega) (show 2 ≤ k by omega)
-        by_cases h₂ : k = 2
-        · simp [h₂]
-        · simp [h₂, wordRankThreshold]
-          omega
-      exact Nat.sub_eq_zero_of_le (by omega)
-  rw [initial 7 (by decide), initial 5 (by decide)]
+  rw [dirkDoubleGainWordCharge_through_seven m 7 (by decide),
+    dirkDoubleGainWordCharge_through_seven m 5 (by decide)]
+  split <;> omega
 
-/-- Splice the two-grade credit only on bands which reach grade seven.
-Both ordinary pieces use the original accumulator. -/
 private theorem dirk_cumulative_charge (D : ℕ → ℕ) (mono : ∀ n, D n ≤ D (n+1))
     {m t J p : ℕ} (early : t ≤ 1) (le : t ≤ J) (cut : J+1 ≤ p/2)
     (block : 6 ≤ J → D 4 + 3 ≤ D 6)
@@ -279,6 +282,79 @@ theorem HasACWordOrder.dirk_two_sided_stages_field_of_cumulative_gain
   have rear := dirk_cumulative_charge (fun n => finrank K (primitiveBack A b n))
     (fun n => Submodule.finrank_mono (adjointFlag_le_succ (monomialCredit A b) n))
     (p:=p) (m:=m) (t:=p%2) (J:=(p-1)/2-1) (by omega) (by omega) (by omega) (fun reach => block.2 (by omega))
+    (fun n _ pos cut act => (dirk_double_gain_step h htri (fun lo hi => doubleGain n lo hi cut) pos cut act).2)
+  rw [show p/2-1+1 = p/2 by omega] at front
+  rw [show (p-1)/2-1+1 = (p-1)/2 by omega] at rear
+  have mid := h.physical_rank_budget (q:=p/2) (n:=(p-1)/2-1) (e:=0) (r:=p%2)
+    (by decide) htri (by omega) (by omega) (by omega) (by omega)
+  simp only [Nat.sub_zero, Nat.reduceAdd] at front mid
+  omega
+
+/-- One more nonoverlapping early credit lowers the second threshold
+from seven to six. Later layer thresholds are unchanged. -/
+def dirkGradeSixWordCharge (m j : ℕ) : ℕ :=
+  dirkCumulativeWordCharge m j + if 2 ≤ m ∧ 6 ≤ j then 1 else 0
+
+/-- Replace one initial block by its proved cumulative gain. A flag
+cut off at grade six pays the 3→6 block; a longer flag pays 3→7
+instead. In particular the extensions are not charged independently. -/
+private theorem dirk_grade_six_charge (D : ℕ → ℕ) (mono : ∀ n, D n ≤ D (n+1))
+    {m t J p : ℕ} (early : t ≤ 1) (le : t ≤ J) (cut : J+1 ≤ p/2)
+    (atSix : D 2+4 ≤ D 5) (atSeven : D 2+6 ≤ D 6)
+    (step : ∀ n k, 0 < k → n+2 ≤ p/2 → dirkDoubleGainThreshold k ≤ n+2 →
+      D n+k ≤ D (n+1)) :
+    D t + dirkGradeSixWordCharge m (J+1) ≤ D J := by
+  have zero := dirkDoubleGainWordCharge_small m (t+1) (by omega)
+  unfold dirkGradeSixWordCharge dirkCumulativeWordCharge
+  by_cases reach : 5 ≤ J
+  · let k := if 6 ≤ J then 6 else 5
+    let bonus := if 6 ≤ J then 6 else 4
+    have block : D 2+bonus ≤ D k := by
+      by_cases more : 6 ≤ J
+      · simpa [more,k,bonus] using atSeven
+      · simpa [more,k,bonus] using atSix
+    have start := accumulate D mono dirkDoubleGainThreshold (p:=p) (m:=m) (t:=t) (J:=2)
+      (by omega) (by omega) step
+    have finish := accumulate D mono dirkDoubleGainThreshold (p:=p) (m:=m) (t:=k) (J:=J)
+      (by dsimp only [k]; split <;> omega) cut step
+    change D t+dirkDoubleGainWordCharge m 3 ≤ D 2+dirkDoubleGainWordCharge m (t+1) at start
+    change D k+dirkDoubleGainWordCharge m (J+1) ≤ D J+dirkDoubleGainWordCharge m (k+1) at finish
+    have paid : dirkDoubleGainWordCharge m (k+1)+(if 2 ≤ m ∧ 7 ≤ J+1 then 1 else 0)+
+        (if 2 ≤ m ∧ 6 ≤ J+1 then 1 else 0) ≤ dirkDoubleGainWordCharge m 3+bonus := by
+      rw [dirkDoubleGainWordCharge_through_seven m (k+1) (by dsimp only [k]; split <;> omega),
+        dirkDoubleGainWordCharge_through_seven m 3 (by decide)]
+      by_cases more : 6 ≤ J <;> simp [k,bonus,more] <;> split_ifs <;> omega
+    omega
+  · have ordinary := accumulate D mono dirkDoubleGainThreshold (p:=p) (m:=m) (t:=t) (J:=J) le cut step
+    change D t+dirkDoubleGainWordCharge m (J+1) ≤ D J+dirkDoubleGainWordCharge m (t+1) at ordinary
+    have h₇ : ¬ (2 ≤ m ∧ 7 ≤ J+1) := by omega
+    have h₆ : ¬ (2 ≤ m ∧ 6 ≤ J+1) := by omega
+    simp only [h₇,h₆,ite_false]
+    omega
+
+/-- Count the threshold-six schedule once the two native cumulative
+blocks in each flag and the later double steps have been proved. -/
+theorem HasACWordOrder.dirk_two_sided_stages_field_of_grade_six_blocks
+    {K : Type*} [Field K] {s p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (h : HasACWordOrder p A b) (tri : A.IsLowerTriangular) (hp : 12 ≤ p) (m : ℕ)
+    (frontBlock : finrank K (acWordZeroSpace A 3)+4 ≤ finrank K (acWordZeroSpace A 6) ∧
+      finrank K (acWordZeroSpace A 3)+6 ≤ finrank K (acWordZeroSpace A 7))
+    (rearBlock : finrank K (primitiveBack A b 2)+4 ≤ finrank K (primitiveBack A b 5) ∧
+      finrank K (primitiveBack A b 2)+6 ≤ finrank K (primitiveBack A b 6))
+    (doubleGain : ∀ n, 6 ≤ n → n ≤ 7 → n+2 ≤ p/2 →
+      finrank K (acWordZeroSpace A (n+1))+2 ≤ finrank K (acWordZeroSpace A (n+2)) ∧
+      finrank K (primitiveBack A b n)+2 ≤ finrank K (primitiveBack A b (n+1))) :
+    (p+1)/2+1+dirkGradeSixWordCharge m (p/2)+dirkGradeSixWordCharge m ((p-1)/2) ≤ s := by
+  have htri : ∀ i j, i.val < j.val+0 → A i j = 0 := fun i j lt => tri lt
+  have front := dirk_grade_six_charge (fun n => finrank K (acWordZeroSpace A (n+1)))
+    (fun _ => Submodule.finrank_mono (acWordZeroSpace_mono A (Nat.le_succ _)))
+    (p:=p) (m:=m) (t:=1) (J:=p/2-1) (by decide) (by omega) (by omega)
+    frontBlock.1 frontBlock.2
+    (fun n _ pos cut act => (dirk_double_gain_step h htri (fun lo hi => doubleGain n lo hi cut) pos cut act).1)
+  have rear := dirk_grade_six_charge (fun n => finrank K (primitiveBack A b n))
+    (fun n => Submodule.finrank_mono (adjointFlag_le_succ (monomialCredit A b) n))
+    (p:=p) (m:=m) (t:=p%2) (J:=(p-1)/2-1) (by omega) (by omega) (by omega)
+    rearBlock.1 rearBlock.2
     (fun n _ pos cut act => (dirk_double_gain_step h htri (fun lo hi => doubleGain n lo hi cut) pos cut act).2)
   rw [show p/2-1+1 = p/2 by omega] at front
   rw [show (p-1)/2-1+1 = (p-1)/2 by omega] at rear

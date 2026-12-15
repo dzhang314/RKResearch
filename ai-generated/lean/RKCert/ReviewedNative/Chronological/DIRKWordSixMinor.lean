@@ -7,6 +7,7 @@ public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import Mathlib.LinearAlgebra.Dimension.RankNullity
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
+import RKCert.ReviewedNative.Chronological.Band
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Tactic.FinCases
@@ -427,9 +428,9 @@ private theorem six_head_minor_singular_of_paid_bank {s p : ℕ}
 
 /-- The first retained row is the first nonzero row of the inputs.
 No rank or independence hypotheses beyond the scan's own fields. -/
-private theorem first_compressed_input {s : ℕ} {E : Fin 6 → Stages K (s+1)}
+private theorem first_compressed_input {s d : ℕ} {E : Fin (d+1) → Stages K (s+1)}
     {T : Stages K (s+1) →ₗ[K] Stages K (s+1)}
-    (C : WeakRowCompression (d:=5) E T) :
+    (C : WeakRowCompression (d:=d) E T) :
     (∃ j, E j (C.label 0) ≠ 0) ∧ (∀ j k, k < C.label 0 → E j k = 0) := by
   let F := Fintype.linearCombination K E
   let r := rowsOf F
@@ -453,6 +454,189 @@ private theorem first_compressed_input {s : ℕ} {E : Fin 6 → Stages K (s+1)}
     have h' := LinearMap.congr_fun h (Pi.single j (1 : K))
     simpa only [r, rowsOf_apply, F, Fintype.linearCombination_apply_single, one_smul,
       LinearMap.zero_apply] using h'
+
+/-- The centered five-input head has proportional early errors and
+three paid clock reads of rank at most two. This reuses the same
+first-label primitive lift as the six-input minor, but needs none
+of the latter's five-form replacements. -/
+theorem five_head_payment_of_paid_scan {s p : ℕ}
+    (T : Stages K (s+1) →ₗ[K] Stages K (s+1)) (z : Stages K (s+1))
+    (weak : WeakCausal T) (L B U V : Submodule K (Stages K (s+1)))
+    (stepL : L ≤ B ∧ L ≤ B.comap T ∧ L ≤ B.comap (diag z))
+    (stepB : B ≤ U ∧ B ≤ U.comap T ∧ B ≤ U.comap (diag z))
+    (stepU : U ≤ V ∧ U ≤ V.comap T ∧ U ≤ V.comap (diag z))
+    (two : finrank K U ≤ finrank K L+2)
+    (previous : finrank K U ≤ finrank K B+1) (exit : finrank K V ≤ finrank K U+1)
+    (f : Fin 5 → Stages K (s+1))
+    (clock : ∀ j : Fin 4, f j.succ = z*f j.castSucc)
+    (primitive : ∀ j : Fin 4, T (f j.castSucc) -
+      (((j.val+2 : ℕ) : K)⁻¹) • f j.succ ∈ U)
+    (lowerPrimitive : ∀ j : Fin 3, T (f j.castSucc.castSucc) -
+      (((j.val+2 : ℕ) : K)⁻¹) • f j.succ.castSucc ∈ B)
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (pay : 5 ≤ p)
+    (C : WeakRowCompression (d:=4) (fun j => normalize U (f j)) ((normalize U).comp T))
+    (w a : Fin 4 → K)
+    (headClock : ∀ j : Fin 4, normalize U (f j.succ) (C.label 0) =
+      z (C.label 0)*normalize U (f j.castSucc) (C.label 0)+w j)
+    (headPrimitive : ∀ j : Fin 4, normalize U (f j.succ) (C.label 0) =
+      ((j.val+2 : ℕ) : K)*((∑ l, C.B 0 l*normalize U (f j.castSucc) (C.label l))+a j)) :
+    ((∀ j, w j = 0) ∨ ∃ μ : K, ∀ j, a j = μ*w j) ∧
+    w 0*w 2*w 3-3*(w 1)^2*w 3+2*w 1*(w 2)^2 = 0 := by
+  let i := C.label 0
+  let R := normalize U
+  let I := U.subtype.comp (liftDefect U)
+  let Z := LinearMap.mulLeft K z
+  let W := (LinearMap.proj i).comp (R.comp Z)
+  let E := (LinearMap.proj i).comp (R.comp T)
+  have dec (v : Stages K (s+1)) : v = I v+R v := by
+    change v = (liftDefect U v : Stages K (s+1))+(v-liftDefect U v)
+    abel
+  have killW (v : Stages K (s+1)) (hv : v ∈ B) : W v = 0 := by
+    have hz : R (Z v) = 0 := LinearMap.mem_ker.mp ((normalize_ker U).symm ▸ stepB.2.2 hv)
+    change R (Z v) i = 0
+    rw [hz,Pi.zero_apply]
+  have killE (v : Stages K (s+1)) (hv : v ∈ B) : E v = 0 := by
+    have hz : R (T v) = 0 := LinearMap.mem_ker.mp ((normalize_ker U).symm ▸ stepB.2.1 hv)
+    change R (T v) i = 0
+    rw [hz,Pi.zero_apply]
+  have wRead (j : Fin 4) : W (I (f j.castSucc)) = w j := by
+    have e : R (f j.succ) = R (Z (I (f j.castSucc)))+Z (R (f j.castSucc)) := by
+      rw [clock j]
+      change R (Z (f j.castSucc)) = _
+      conv_lhs => rw [dec (f j.castSucc)]
+      rw [map_add,map_add,normalize_on_diag]
+    have atHead := congrFun e i
+    change R (f j.succ) i = W (I (f j.castSucc))+z i*R (f j.castSucc) i at atHead
+    have h := headClock j
+    change R (f j.succ) i = z i*R (f j.castSucc) i+w j at h
+    linear_combination h-atHead
+  have aRead (j : Fin 4) : E (I (f j.castSucc)) = a j := by
+    let n : K := ((j.val+2 : ℕ) : K)
+    have nz : n ≠ 0 := units _ (by omega) (by have := j.isLt; omega)
+    have norm : R (T (f j.castSucc)) = n⁻¹ • R (f j.succ) := by
+      have q := LinearMap.mem_ker.mp ((normalize_ker U).symm ▸ primitive j)
+      simpa only [map_sub,map_smul,sub_eq_zero] using q
+    let S := ∑ l, C.B 0 l*R (f j.castSucc) (C.label l)
+    have eq : R (T (f j.castSucc)) i = E (I (f j.castSucc))+S := by
+      have taps : R (T (R (f j.castSucc))) i = S := C.causal 0 j.castSucc
+      conv_lhs => rw [dec (f j.castSucc),map_add,map_add,Pi.add_apply,taps]
+      rfl
+    have sc : n*(E (I (f j.castSucc))+S) = R (f j.succ) i := by
+      rw [←eq,norm]
+      change n*(n⁻¹*R (f j.succ) i) = _
+      rw [←mul_assoc,mul_inv_cancel₀ nz,one_mul]
+    have h : R (f j.succ) i = n*(S+a j) := headPrimitive j
+    have summed := mul_left_cancel₀ nz (sc.trans h)
+    rw [add_comm _ S] at summed
+    exact add_left_cancel summed
+  constructor
+  · by_cases zero : ∀ j, w j = 0
+    · exact Or.inl zero
+    · obtain ⟨j,nz⟩ := not_forall.mp zero
+      have source : I (f j.castSucc) ∈ U := (liftDefect U (f j.castSucc)).property
+      have outside : Z (I (f j.castSucc)) ∉ U := by
+        intro mem
+        have zz : R (Z (I (f j.castSucc))) = 0 :=
+          LinearMap.mem_ker.mp ((normalize_ker U).symm ▸ mem)
+        exact nz ((wRead j).symm.trans (congrFun zz i))
+      obtain ⟨μ,prop⟩ := exists_proportional_mod_of_line_steps (T:=T) (Z:=Z) stepB.1 stepU.1
+        previous exit stepB.2.1 stepB.2.2 stepU.2.1 stepU.2.2 source outside
+      refine Or.inr ⟨μ,fun k => ?_⟩
+      have raw : T (I (f k.castSucc))-μ • Z (I (f k.castSucc)) ∈ U :=
+        prop (liftDefect U (f k.castSucc)).property
+      have eq := congrFun (LinearMap.mem_ker.mp ((normalize_ker U).symm ▸ raw)) i
+      change R (T (I (f k.castSucc))-μ • Z (I (f k.castSucc))) i = 0 at eq
+      rw [map_sub,map_smul,Pi.sub_apply,Pi.smul_apply,smul_eq_mul,sub_eq_zero] at eq
+      change E (I (f k.castSucc)) = μ*W (I (f k.castSucc)) at eq
+      simpa only [aRead,wRead] using eq
+  · obtain ⟨live,before⟩ := first_compressed_input C
+    have np : i ∉ pivots (K := K) (coordinateRows U) := by
+      obtain ⟨j,hj⟩ := live
+      exact fun k => hj (normalize_pivot U (f j) ⟨i,k⟩)
+    have zC : WeakCausal Z := by
+      intro j v zeros
+      change z j*v j=0
+      rw [zeros _ le_rfl,mul_zero]
+    have localW (v : Stages K (s+1)) (hv : ∀ j ≤ i, v j=0) : W v = 0 :=
+      normalize_comp_weak U zC i v hv
+    have liftZ (v : Stages K (s+1)) : I (Z (I v)) = I (Z v) := by
+      have vanish : I (Z (R v)) = 0 := by
+        have eq := normalize_on_diag U z v
+        change Z (R v)-I (Z (R v)) = Z (R v) at eq
+        exact sub_eq_self.mp eq
+      calc
+        _ = I (Z (I v))+I (Z (R v)) := by rw [vanish,add_zero]
+        _ = I (Z (I v+R v)) := by rw [map_add,map_add]
+        _ = _ := by rw [←dec v]
+    let H := L.comap U.subtype
+    let seed (j : Fin 3) := liftDefect U (f j.castSucc.castSucc)
+    let forms : Fin 3 → U →ₗ[K] K :=
+      ![W.comp U.subtype, W.comp (I.comp (Z.comp U.subtype)), W.comp (I.comp (T.comp U.subtype))]
+    have kills (k : Fin 3) : H ≤ (forms k).ker := by
+      intro v hv
+      have hv' : (v : Stages K (s+1)) ∈ L := hv
+      fin_cases k
+      · exact killW v (stepL.1 hv')
+      · change W (liftDefect U (Z v) : Stages K (s+1)) = 0
+        rw [liftDefect_of_mem U (stepB.1 (stepL.2.2 hv'))]
+        exact killW _ (stepL.2.2 hv')
+      · change W (liftDefect U (T v) : Stages K (s+1)) = 0
+        rw [liftDefect_of_mem U (stepB.1 (stepL.2.1 hv'))]
+        exact killW _ (stepL.2.1 hv')
+    let M : Matrix (Fin 3) (Fin 3) K := Matrix.of fun j =>
+      ![w j.castSucc,w j.succ,w j.succ/((j.val+2 : ℕ) : K)]
+    have literal (j k : Fin 3) : forms k (seed j) = M j k := by
+      fin_cases k
+      · exact wRead j.castSucc
+      · change W (I (Z (I (f j.castSucc.castSucc)))) = _
+        rw [liftZ,show Z (f j.castSucc.castSucc)=f j.succ.castSucc from (clock j.castSucc).symm]
+        exact wRead j.succ
+      · have eq := read_of_paid_lift_advance stepB.1 T weak W i np localW killW
+          (before j.castSucc.castSucc) (lowerPrimitive j)
+        change W (I (T (I (f j.castSucc.castSucc)))) =
+          (((j.val+2 : ℕ) : K)⁻¹)*W (I (f j.succ.castSucc)) at eq
+        rw [wRead j.succ] at eq
+        change W (I (T (I (f j.castSucc.castSucc)))) = w j.succ/((j.val+2 : ℕ) : K)
+        simpa only [div_eq_mul_inv,mul_comm] using eq
+    have cap : finrank K (U ⧸ H) ≤ 2 := by
+      have eq := H.finrank_quotient_add_finrank
+      have hEq : finrank K H = finrank K L :=
+        (Submodule.comapSubtypeEquivOfLe (stepL.1.trans stepB.1)).finrank_eq
+      omega
+    let F := H.mkQ.comp (Fintype.linearCombination K seed)
+    obtain ⟨coeff,nz,zero⟩ : ∃ c, c ≠ 0 ∧ F c = 0 := by
+      by_contra! all
+      have inj := (injective_iff_map_eq_zero F).mpr (fun v z => by
+        by_contra n
+        exact all v n z)
+      have le := LinearMap.finrank_le_finrank_of_injective inj
+      rw [Module.finrank_fin_fun] at le
+      omega
+    have within : (Fintype.linearCombination K seed) coeff ∈ H :=
+      (Submodule.Quotient.mk_eq_zero H).mp zero
+    have sing : M.det = 0 := by
+      apply Matrix.det_eq_zero_of_not_linearIndependent_rows
+      intro ind
+      apply nz ((linearIndependent_iff_injective_fintypeLinearCombination.mp ind) ?_)
+      rw [map_zero]
+      funext k
+      change (∑ j, coeff j*M j k)=0
+      have h : forms k ((Fintype.linearCombination K seed) coeff) = 0 := kills k within
+      simpa only [Fintype.linearCombination_apply,map_sum,map_smul,smul_eq_mul,literal] using h
+    have u2 : (2 : K) ≠ 0 := units 2 (by decide) (by omega)
+    have u3 : (3 : K) ≠ 0 := units 3 (by decide) (by omega)
+    have u4 : (4 : K) ≠ 0 := units 4 (by decide) (by omega)
+    have u12 : (12 : K) ≠ 0 := by
+      rw [show (12 : K) = 3*4 by ring]
+      exact mul_ne_zero u3 u4
+    have form : M.det = -(w 0*w 2*w 3-3*(w 1)^2*w 3+2*w 1*(w 2)^2)/12 := by
+      rw [Matrix.det_fin_three]
+      change w 0*w 2*(w 3/4)-w 0*(w 2/3)*w 3-w 1*w 1*(w 3/4)+
+        w 1*(w 2/3)*w 2+(w 1/2)*w 1*w 3-(w 1/2)*w 2*w 2 = _
+      field_simp [u2,u3,u4,u12]
+      ring
+    have z := (div_eq_zero_iff.mp (form.symm.trans sing)).resolve_right u12
+    exact neg_eq_zero.mp z
 
 /-- The paid six-input minor depends only on the actual scan and
 its three preceding submodules. Either order of the physical stages

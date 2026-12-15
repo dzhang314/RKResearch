@@ -198,15 +198,15 @@ private theorem two_exact_clock_links_impossible {n : ℕ}
       s i.succ.succ/((i.val+3 : ℕ) : K),
       s i.succ.succ/(((i.val+2)*(i.val+3) : ℕ) : K)]
 
-private theorem centered_rows_opening {m : ℕ}
+/-- Exact clock advances through a run of zero head entries force a
+repeated primitive diagonal. All paid scan widths share this exclusion. -/
+theorem centered_paid_zero_runs {m : ℕ}
     (r B : Fin (m+2) → Fin (m+2) → K) (x u : Fin (m+2) → K)
     (ind : LinearIndependent K r) (lower : ∀ i j, i < j → B i j = 0)
     (clock : ∀ i (j : Fin (m+1)), r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc))
     (center : ∀ i (j : Fin (m+2)), ((j.val+2 : ℕ) : K)*((∑ l, B i l*r l j)-u i*B 0 0*r 0 j) =
       x i*r i j-x 0*u i*r 0 j)
     (guard : ∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0) :
-    (∀ j : Fin (m+2), let n : K := ((j.val+2 : ℕ) : K)
-      (x 1-n*B 1 1)*r 1 j = (x 0*u 1+n*(B 1 0-u 1*B 0 0))*r 0 j) ∧
     (∀ j : Fin m, ¬ (r 0 j.castSucc.castSucc = 0 ∧
       r 0 j.succ.castSucc = 0 ∧ r 0 j.succ.succ = 0)) ∧
     (x 0 = 0 → ∀ j : Fin (m+1), ¬ (r 0 j.castSucc = 0 ∧ r 0 j.succ = 0)) := by
@@ -225,7 +225,22 @@ private theorem centered_rows_opening {m : ℕ}
     intro q
     have nonzero : x 0*u i ≠ 0 := guard i hi q
     exact nonzero (by rw [h,zero_mul])
-  obtain ⟨noThree,noPair⟩ := paid_zero_runs r B x ind lower next paid zeroHead
+  exact paid_zero_runs r B x ind lower next paid zeroHead
+
+private theorem centered_rows_opening {m : ℕ}
+    (r B : Fin (m+2) → Fin (m+2) → K) (x u : Fin (m+2) → K)
+    (ind : LinearIndependent K r) (lower : ∀ i j, i < j → B i j = 0)
+    (clock : ∀ i (j : Fin (m+1)), r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc))
+    (center : ∀ i (j : Fin (m+2)), ((j.val+2 : ℕ) : K)*((∑ l, B i l*r l j)-u i*B 0 0*r 0 j) =
+      x i*r i j-x 0*u i*r 0 j)
+    (guard : ∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0) :
+    (∀ j : Fin (m+2), let n : K := ((j.val+2 : ℕ) : K)
+      (x 1-n*B 1 1)*r 1 j = (x 0*u 1+n*(B 1 0-u 1*B 0 0))*r 0 j) ∧
+    (∀ j : Fin m, ¬ (r 0 j.castSucc.castSucc = 0 ∧
+      r 0 j.succ.castSucc = 0 ∧ r 0 j.succ.succ = 0)) ∧
+    (x 0 = 0 → ∀ j : Fin (m+1), ¬ (r 0 j.castSucc = 0 ∧ r 0 j.succ = 0)) := by
+  let n (j : Fin (m+2)) : K := ((j.val+2 : ℕ) : K)
+  obtain ⟨noThree,noPair⟩ := centered_paid_zero_runs r B x u ind lower clock center guard
   let e := B 1 0-u 1*B 0 0
   have taps (j : Fin (m+2)) : (∑ l, B 1 l*r l j) = B 1 0*r 0 j+B 1 1*r 1 j := by
     rw [Fin.sum_univ_succ,Fin.sum_univ_succ]

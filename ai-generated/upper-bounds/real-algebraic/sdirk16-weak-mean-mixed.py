@@ -1,4 +1,5 @@
 """Mixed terminal clocks in the weak-mean, two-old-zero SDIRK10 chart."""
+from math import prod
 from pathlib import Path
 from runpy import run_path
 
@@ -11,6 +12,15 @@ zero,one=Ball.fromval(0),Ball.fromval(1)
 M=lambda Q:dot(m,Q)
 mu=lambda K,x:peval([zero]+[v/(j+1) for j,v in enumerate(K)],x)-peval(K,x)
 
+def refine(f,x,steps):
+    # Every successful signed bisection keeps the already isolated root.
+    for bits in steps:
+        try:
+            x=narrow(f,x,bits)
+        except AssertionError:
+            break
+    return x
+
 def mixed_cases():
     assert len(tab["terminal_old_fresh_penul_fibers"])==22
     for label,a,b,T,P in tab["terminal_old_fresh_penul_fibers"]:
@@ -18,15 +28,17 @@ def mixed_cases():
             b=narrow(lambda v:peval(phi(T),v),b,110)
         else:
             assert T is b
-        P=narrow(lambda v:penul(a,b,T,v),P,72)
+        P=narrow(lambda v:penul(a,b,T,v),P,92)
         yield (label,a,b,T,P,True)
     assert len(tab["terminal_fresh_fibers"])==10
     for label,a,b,T in tab["terminal_fresh_fibers"]:
-        b=narrow(lambda v:peval(phi(T),v),b,87)
+        T=refine(lambda v:peval(phi(v),a),T,range(116,131))
+        b=refine(lambda v:peval(phi(T),v),b,range(87,113))
         for P in (a,b):
             yield (label,a,b,T,P,False)
 
-seen=nonmissing=0
+seen=nonmissing=exceptional=0
+minimum=Ball.unit
 for label,a,b,T,P,old_T in mixed_cases():
     C=T if old_T else P
     c=b if C is a else a
@@ -67,41 +79,67 @@ for label,a,b,T,P,old_T in mixed_cases():
     test=(yc-c)*(1-gamma(yc,vc)/cardinal(yc,yc,vc))*mu(D2,c)/peval(D2,yc)+c*c/2
     assert not test.contains0()
 
-    # Nonmissing first two labels, with 1 in first, second, or neither.
-    for chi in (0,1,2):
-        good=False
+
+    assert not r0.contains0()
+    assert all(not (r1-r0*v).contains0() for v in (C,c))
+    def probes(u,v,chi,exception=False):
+        y,z=((one,u),(u,one),(u,v))[chi]
+        dy,dz=peval(D2,y),peval(D2,z)
+        ny,nz=cardinal(y,u,v),cardinal(z,u,v)
+        g0=gamma(u,v)
+        la=(z-y)*(y-c)*(z-c)/(C-c)
+        ey=(y-c)/(C-c)
+        ds=(z-y)*(z-C)
+        p=hull([y,a,b])
+        def B0(Q):
+            return dy*nz*mu(Q,z)-dz*ny*mu(Q,y)+g0*la*mu(Q,C)
+        b0=B0(p)
+        if exception:return b0
+        mc=mu(p,c)
+        e=lambda Q:mc*B0(Q)-mu(Q,c)*b0
+        f=ds*mc
+        eD=e(D2)
+        def G(Q):
+            return f*dy*ny*e(Q)-eD*(f*(ny*peval(Q,y)-g0*ey*peval(Q,C))+peval(Q,c)*b0)
+        divisor=(z-y)**2*(z-C)**2*(y-C)**2*(y-c)**2*(z-c)
+        assert not divisor.contains0()
+        d=r0*u-r1
+        W=d**(1 if chi==2 else 2)/divisor
+        return [W*G(Q) for Q in ([one],[zero,one])]
+
+    for chi in (1,2):
+        assert not probes(yc,vc,chi,True).contains0(),(seen,label,chi)
+        exceptional+=1
+    def interp(samples,j):
+        vals=[zero]*(len(samples))
+        for x,fx in samples:
+            xs=[t for t,_ in samples if t!=x]
+            dd=prod(x-t for t in xs)
+            hh=hull([Ball.fromval(t) for t in xs])
+            for i,cc in enumerate(hh):
+                vals[i]+=cc*fx[j]/dd
+        return vals
+
+    for chi,dg in enumerate((3,3,2)):
+        samples=[]
         for ui in (2,-2,3,-3,4,-4,5,-5,6,-6,7,-7,8,-8):
             u=Ball.fromval(ui)
-            if (r0*u-r1).contains0():
-                continue
+            if (r0*u-r1).contains0():continue
             v=pair(u)
             q=(one,u,v)
-            if any((x-y).contains0() for x in q for y in (a,b,xi)):
-                continue
-            if any((x-y).contains0() for j,x in enumerate(q) for y in q[j+1:]):
-                continue
-            y,z=((one,u),(u,one),(u,v))[chi]
-            dy,dz=peval(D2,y),peval(D2,z)
-            ny,nz=cardinal(y,u,v),cardinal(z,u,v)
-            if ny.contains0() or nz.contains0():
-                continue
-            g0=gamma(u,v)
-            la=(z-y)*(y-c)*(z-c)/(C-c)
-            lb=(z-y)*(y-C)*(z-C)/(c-C)
-            def B(K,g):
-                return dy*nz*mu(K,z)-dz*ny*mu(K,y)+g0*la*mu(K,C)+g*lb*mu(K,c)
-            K=hull([y,a,b])
-            B1=lb*mu(K,c)
-            if B1.contains0():
-                continue
-            g=-B(K,zero)/B1
-            gy=g0*(y-c)/(C-c)+g*(y-C)/(c-C)
-            G1=dy*ny*B([one],g)-B(D2,g)*(ny-gy)
-            if not G1.contains0():
-                good=True
-                break
-        assert good,(label,a,b,T,P,chi)
+            if any((x-y).contains0() for x in q for y in (a,b,xi)):continue
+            if any((x-y).contains0() for j,x in enumerate(q) for y in q[j+1:]):continue
+            samples.append((ui,probes(u,v,chi)))
+            if len(samples)==dg+2:break
+        assert len(samples)==dg+2
+        f,g=(interp(samples[:dg+1],j) for j in (0,1))
+        ui,q=samples[-1]
+        assert all((f-qq).contains0() for f,qq in zip((peval(f,Ball.fromval(ui)),peval(g,Ball.fromval(ui))),q)), (seen,label,chi,'degree')
+        R=det([[zero]*j+r+[zero]*(dg-1-j) for r in (f,g) for j in range(dg)])
+        assert not R.contains0(),(seen,label,chi)
+        minimum=min(minimum,min(abs(R.lo),abs(R.hi)))
         nonmissing+=1
     seen+=1
-assert (seen,nonmissing)==(42,126)
-print("Mixed terminal labels: 42 missing-second exclusions and 126 finite first-two fibers.")
+assert (seen,nonmissing,exceptional)==(42,126,84)
+assert minimum >= Ball.unit >> 143
+print('Mixed terminal labels: 42 missing-second, 84 exceptional and 126 ordinary exclusions.')

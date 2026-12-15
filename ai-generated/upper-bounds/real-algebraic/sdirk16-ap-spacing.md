@@ -2043,8 +2043,7 @@ or changes to the unrestricted strict SDIRK10 stage bounds.
 Keep the hypotheses of the sparse weak-mean result: \(M\mathbf g=0\),
 \(g_2=g_3=0\) on the old block, and \(ML\mathbf g,M\mathbf d\)
 linearly independent. If precisely one of the last two live labels
-belongs to \(\{a,b\}\), there are at most **1,344 ordered live clock
-configurations**. The mixed case has at most 42 terminal tuples:
+belongs to \(\{a,b\}\), **the tableau is impossible in this chart**. The mixed case has at most 42 terminal tuples:
 twenty with a fresh last label and a missing penultimate label,
 and twenty-two with a missing last label and a fresh penultimate
 label. In this subcase the second live label is not missing either.
@@ -2174,15 +2173,6 @@ For \(V=1,D_2\) the primitive defect has degree at most three in
 its evaluation point; for \(V=K\) it is affine in \(y\) and degree
 at most four in the evaluation point. These bounds give the displayed rows.
 
-A polynomial of bidegree \((i,j)\) gives a polynomial of degree at most
-\(i+j\) in \(u\) after substituting \(v\) and clearing \(d^j\). The
-nonidentity sample separates \(d\). The ordinary fibers therefore contribute
-at most \(10,10,16\) roots. The second-label calculation already separates
-\(\mu\) for \(y=1\); in each other family \(\mu=0\) fixes at most one
-additional \(u\), since both \(c\) and \(6C-2c\) were separated.
-Each \(u\) fixes \(v\) and leaves at most two orders of the remaining
-positions three and four. The following factorization reduces this count.
-
 **Remove the forced collision factors.**
 
 The polynomial in (18) has the additional divisor
@@ -2202,14 +2192,107 @@ vanish. At \(y=C\), the same identity gives \(\gamma_C=n_y\), so
 \(\mathcal B_V^0=D_y n_z(JV-V)(c)\), so \(E_V\) vanishes.
 Each product in (18) therefore has at least the stated multiplicities.
 
-The directed replay guards every removed factor, so the reduced polynomial
-still has a nonidentity sample in every fiber. The removed factors have
-bidegrees \((5,0),(6,0),(6,5)\) in the respective families.
-The reduced bidegrees are at most \((3,2),(2,2),(2,3)\), and the ordinary
-root counts become \(5,4,5\). Adding \(0,1,1\) exceptional roots gives
-\(42\cdot2(5+5+6)=1{,}344\) mixed ordered live clock configurations, or
-\(1{,}584\) total. As before, this is scoped to the sparse weak-mean
-independent chart and counts no taps, tableaux, or changes in stage bounds.
+Every removed factor is nonzero on an actual placement; the resulting
+bidegrees are at most ((3,2),(2,2),(2,3)).
 
-The argument is written mathematics with a [directed exact replay](sdirk16-weak-mean-mixed.py),
-not a Lean theorem.
+#### Exclusion by the two remaining primitive equations
+
+For \(V=1,X\) the elimination used in (18) gives
+\[
+ \mathcal F_V=\mu d_*D_y n_y E_V-E_{D_2}
+ [\mu d_*(n_yV(y)-\gamma_C\ell_C(y)V(C))+V(c)\mathcal B_K^0]=0 .
+\]
+Indeed this is \(\mu^2d_*\mathcal G_V\) after eliminating \(\gamma_c\).
+The same factor
+\[
+ D_*=(z-y)^2(z-C)^2(y-C)^2(y-c)^2(z-c)
+\]
+divides \(\mathcal F_V\), term for term. For \(V=X\) the earlier
+collision proof is unchanged: at \(y=C\) the two \(V(C)\) values
+coincide, and at \(y=c\) the bracket is
+\(V(c)(\mu D_z n_y+\mathcal B_K^0)=0\).
+Thus \(Q_V=\mathcal F_V/D_*\) is a polynomial with bidegrees at most
+\((3,2),(2,2),(2,3)\) for \((y,z)=(1,u),(u,1),(u,v)\), respectively.
+The matrix of \(\mathcal B_V^0\) degrees is unchanged because
+\((JX-X)(x)=x^2/2-x\) has degree two, and
+\(n_y y-\gamma_C\ell_C(y)C\) has the same bounds as the constant-\(V\)
+counterpart. All removed factors are nonzero on actual first-two
+labels.
+
+**Degrees after the scalar relation.** Write
+\(d=r_0u-r_1\), \(v=(r_1u-r_2)/d\). In addition to the earlier
+\(r_0r_2-r_1^2\ne0\), the replay separates \(r_0\) and \(r_1-r_0 C\),
+\(r_1-r_0c\). Thus at infinity \(v\) tends to
+\(u_0=r_1/r_0\notin\{C,c\}\); at \(u_0\), \(v\) has a simple pole.
+The factor-deleted cardinal polynomials give, identically on this
+scalar relation,
+\[
+ n_u=r_1-r_0v=(r_0r_2-r_1^2)/d,\qquad n_v=-d.
+\]
+When one of \(u,v\) grows and the other stays bounded, both \(n_1\)
+and \(\gamma_C\) grow at most linearly in the growing label, by
+their cardinal and Bezout formulas. All of these are formal bounds
+on rational functions, so no existence of a tableau at a pole or at
+infinity is assumed.
+
+If \(z\) grows, \(y\) stays bounded away from \(C,c\), and
+\(n_z=O(1/z)\), \(n_y,\gamma_C=O(z)\). Then
+\(\mathcal B_K^0,\mathcal B_V^0,\mathcal B_{D_2}^0=O(z^3)\) and
+\(E_V,E_{D_2}=O(z^3)\). Since \(d_*=O(z^2)\), the two terms of
+\(\mathcal F_V\) are \(O(z^6)\), while \(D_*\) grows as a nonzero
+constant times \(z^5\). Therefore \(Q_V=O(z)\). This applies to
+\(z=u\) at infinity for \((1,u)\), and to \(z=v\) at the pole for
+\((u,v)\).
+
+If \(y=u\) grows, \(z\) stays bounded away from \(C,c\), and
+\(n_y=O(1/y)\), \(n_z,\gamma_C=O(y)\). The bounds
+\(\mathcal B_K^0=O(y^4)\), \(\mathcal B_V^0=O(y^3)\) give
+\(E_V=O(y^4)\). The leading \(y\) cancels in the special row
+\[
+ E_{D_2}=\mathcal B^0_{\, (J(XD_2)-XD_2)(c)D_2
+                                    -(JD_2-D_2)(c)XD_2}.
+\]
+This is the \(\mathcal B^0\) row of a fixed cubic, so
+\(E_{D_2}=O(y^3)\): the only quartic primitive term is at \(y\)
+and is multiplied by \(n_y\); the terms at bounded \(z,C\) give
+at most cubic growth. The bracket in \(\mathcal F_V\) is
+\(O(y^4)\), and \(\mu,d_*=O(y)\), \(D_y=O(y^2)\), hence
+\(\mathcal F_V=O(y^7)\). The structural divisor grows as a
+nonzero constant times \(y^6\). Again \(Q_V=O(y)\). This applies
+at infinity for both \((u,1)\) and \((u,v)\).
+
+For \((1,u)\) and \((u,1)\), the bidegree already shows
+\(d^2Q_V(u,v(u))\) is a polynomial, and the growth at infinity
+bounds its degree by three. For \((u,v)\), the bidegree first
+gives \(d^3Q_V(u,v(u))\) polynomial. The simple-pole bound
+\(Q_V=O(v)=O(1/d)\) shows its numerator is divisible by \(d^2\).
+Thus \(d Q_V(u,v(u))\) is a polynomial of degree at most two by
+its growth at infinity. The three degree bounds are \(3,3,2\).
+
+**Exact checks.** For each of the 126 ordinary fibers, interpolate
+these two known degree-bounded polynomials at four, four, or
+three guarded integer values of \(u\), respectively. Every
+evaluation encloses the same polynomial by the degree proof and
+the true isolated clock intervals. One additional sample on each
+fiber is checked against the reconstructed polynomial. The
+corresponding padded Sylvester determinants all have absolute
+value at least \(2^{-143}\) in the stated normalization. A
+common finite root would force the padded determinant to vanish;
+no claim about actual leading-degree equality is needed.
+
+For \(\mu=0\), \(y=1\) is already excluded by the earlier
+evaluation. Otherwise \(y=u=y_c\) and the Moebius relation fixes
+\(v\). The coefficient of \(\gamma_c\) vanishes, so the necessary
+condition is directly \(\mathcal B_K^0=0\). The replay separates
+this value in each of the 84 choices of terminal tuple and
+placement \((u,1),(u,v)\). It also retains the existing 42
+missing-second exclusions. Together they exclude every mixed
+terminal arrangement. With the both-nonmissing exclusion and
+the prior both-missing result, at most 240 ordered live clock
+configurations remain in the sparse \(g_2=g_3=0\),
+\(ML\mathbf g,M\mathbf d\) independent weak-mean subcase.
+
+This is not a claim about the dependent or unrestricted
+sixteen-stage class, exact taps or tableaux, stage bounds, or
+Lean certification. The [exact replay](sdirk16-weak-mean-mixed.py) only refines existing isolated
+terminal boxes by sign brackets and uses directed dyadic arithmetic.

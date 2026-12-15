@@ -444,7 +444,9 @@ Separate nonnilpotence is weaker: in a product of two fields,
 `(1,0)` and `(0,1)` are each nonnilpotent but their product vanishes.
 
 The [reviewed word bound](lean/RKCert/ReviewedNative/ACWordExceptionalDiagonalField.lean)
-then applies in that one field image. For example, the [typed audit](lean/audit/complementary-word/AuditACWordExceptionalDiagonalField.lean)
-checks at least 46 stages at linear word order 20 with at most one
-exception and a nonnilpotent product of the other diagonals. Those
-diagonals need not be units. Both Lean 4.34.1 and 4.36.0 passed.
+then applies in that one field image. The [typed audit](lean/audit/complementary-word/AuditACWordExceptionalDiagonalField.lean)
+checks at least 51 stages at linear word order 20 with at most one
+exception and a nonnilpotent product of the other diagonals. The
+single-sided bound gives 46; four complementary pairs raise it to 51
+under the same hypotheses. Those diagonals need not be units.
+Both Lean 4.34.1 and 4.36.0 passed.

@@ -21,6 +21,13 @@ Both bounds extend to nonzero commutative rings if all but at most 78
 diagonal entries are units. The former parity bound and the new
 bounds use the same reduction to a residue field. These are
 conditional results; the unconditional order-256 bound is unchanged.
+
+At ordinary order 12 with a last active stage at clock one and
+zero diagonal, the [terminal rank theorem](../../RKCert/ReviewedNative/DIRKOrderTwelveTerminalRank.lean)
+gives \(s+Z\ge19+f_2^++f_2^-\), where \(f_2^\pm\) are the
+forward and reverse word defect dimensions. The terminal condition
+is a hypothesis here, not a consequence of the width.
+
 The [written analysis](../../../research/DIRK-COMPLEMENTARY-ZERO-COUNT.md)
 explains how to discover good schedules. Lean checks the specified
 moves, not that the schedule is optimal.
@@ -28,7 +35,8 @@ moves, not that the schedule is optimal.
 Using the corresponding pinned Lean and Mathlib from `ai-generated/lean`:
 
 ```sh
-lake build RKCert.ReviewedNative.Chronological.ComplementaryPath
+lake build RKCert.ReviewedNative.Chronological.ComplementaryPath \
+  RKCert.ReviewedNative.DIRKOrderTwelveTerminalRank
 for f in audit/complementary-word/Audit*.lean; do
   lake env lean -DwarningAsError=true "$f"
 done

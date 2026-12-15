@@ -1,0 +1,5 @@
+module
+
+import RKCert.ReviewedNative.DIRKOrderTwelveTerminalRank
+
+#print axioms RKResearch.Certified.Graded.dirk_order_twelve_terminal_rank

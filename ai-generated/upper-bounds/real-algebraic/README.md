@@ -7,6 +7,7 @@ This first batch includes exact radical or isolated algebraic-root constructions
 - [erk_nested_four_mark_contrasts_order20_51_20261123.md](erk_nested_four_mark_contrasts_order20_51_20261123.md)
 - [erk_nested_four_mark_contrasts_order20_51_replay_20261123.md](erk_nested_four_mark_contrasts_order20_51_replay_20261123.md)
 - [Exact 13-stage strict SDIRK order nine](../../research/sdirk-nine-thirteen-real-upper/README.md), matching the lower bound.
+- The [14-stage AP/AP order-nine witness](sdirk14-order9-movable-double-merge/README.md) has a [scoped order-ten continuation obstruction](sdirk16-ap-spacing.md): no guarded spacing completes the fixed sixteen-stage one-line design.
 - [Exact 18-stage DIRK order thirteen](../../research/dirk13-eighteen-repeated-pair-real/README.md), matching the lower bound.
 - [Exact 17-stage ERK order eleven](../../research/erk11-seventeen-double-real/README.md), matching the lower bound.
 - [Native exact 15-stage ERK10 certificate](../../research/erk10-stepanov-native-upper/README.md)

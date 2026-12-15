@@ -4,7 +4,9 @@ We use the fixed head, normalized moments and numbered equations of the
 [three-port proof](sdirk16-ap-spacing.md). Here the actual length-three
 defects differ by a multiple of the first defect; this is more specific
 than dependence of their means. The reduction below does not assert
-order ten. The exclusion is for the stated live-label placement only.
+order ten. The exclusion covers every position of clock one in the
+early four when the two missing donor labels come last. Other terminal
+placements and the remaining dependent cases are open.
 
 ### When the dependent length-three defects differ by the first defect
 
@@ -380,3 +382,366 @@ replay uses only outward dyadic interval arithmetic and integer square
 roots, with no floating searches. The directed bracket endpoints
 printed for the clocks and residuals are in units of \(10^{-9}\).
 This is an exact computational subcase exclusion, not a Lean theorem.
+
+## Arbitrary-first clock gate in the dependent both-missing-last chart
+
+Keep the real, causal, fixed-head dependent subcase
+\(\mathbf d=2(L\mathbf g+\mathbf g)/3\) with both missing labels last,
+as in the first-live-1 proof. Let the live clocks now be
+\((y,c,u,v,\tau,T)\), distinct, and with one of the first four equal to
+\(1\). The terminal pair has the same six possibilities.
+The result below closes the second-live-1 case and, for
+\(Q=X^2-4X+2\), the regular branch with arbitrary position of \(1\).
+The next two sections finish the other positions of clock 1 in this same terminal arrangement.
+
+### The determinant requires no rank assumption
+
+Use \(Q=(X-\tau)(X-T)\), \(F=RQ\), the four functionals
+\((\mathcal A,\mathcal B,\mathcal D,\mathcal N)\) from (20), and the
+early responses \(Z_j\) and corrected final covector in (21)–(25).
+Only the first clock in \(C_4\) changes. Define
+\begin{equation}
+ G\coloneqq R(XQ),\quad H\coloneqq RF,\qquad
+ \begin{split}
+ (f_1,f_2,f_3,f_4)&\coloneqq
+ (G-yF,\ XF-cF,\ H,\ Q(X-y)(X-c)),\\
+ (U_1,U_2,U_3,U_4)&\coloneqq
+ (Z_1-yZ_0,\ Z_2-cZ_0,\ Z_3,\ (C_4-yI)(C_4-cI)\mathbf t).
+ \end{split}
+ \tag{31}
+\end{equation}
+All \(U_i\) are supported on early coordinates 3 and 4. The three
+rows \((\mathcal A(f_i))_i\), \((\mathcal B(f_i))_i\), and
+\((\mathcal N(f_i)-\kappa\mathcal D(f_i))_i\) evaluate three
+covectors on these four columns, so they span a space of dimension
+at most two. Adding \((\mathcal D(f_i))_i\) raises that dimension
+by at most one. This proves the clock-only determinant is zero,
+even if the \(\mathcal A,\mathcal B\) rows are dependent:
+\begin{equation}
+ \det\bigl[(\mathcal A,\mathcal B,\mathcal D,\mathcal N)(f_i)\bigr]_{i=1}^4=0.
+ \tag{32}
+\end{equation}
+The total degree in \(y,c\) is at most three and the individual
+degrees are at most two. The apparent degree-four term vanishes
+because the \(y\) term in \(f_1\) and the \(c\) term in \(f_2\)
+are both multiples of \(F\).
+
+In fact we can recover rank two uniformly. Write
+\(m(f,g)=\mathcal A(f)\mathcal B(g)-\mathcal A(g)\mathcal B(f)\).
+The replay checks \(m(F,H)\ne0\) for every terminal pair. Thus
+\(m(f_1,H)=m(f_2,H)=0\) would fix
+\[
+ y=\frac{m(G,H)}{m(F,H)},\qquad
+ c=\frac{m(XF,H)}{m(F,H)}.
+\]
+At exactly this pair the replay checks \(m(f_4,H)\ne0\)
+for each orientation. Therefore the two rows always have rank two
+on all four columns, even where the first three columns lose rank.
+In particular the row relation (27) and the supported residual row
+\(\Psi=\mathcal N-\lambda\mathcal A-\mu\mathcal B-\kappa\mathcal D\)
+apply throughout the general early-clock chart. This rank check is
+six exact evaluations, not an enumeration of possible clocks.
+
+The reconstruction in (28)–(30) uses \(y\) in place of \(1\).
+In particular
+\begin{equation}
+ s=\frac{(Z_0)_2}{Q(c)(c-y)},\quad
+ s\Psi(Q(X-y))=\Psi(F),\quad
+ (U_3)_3=s(U_1)_3 .
+ \tag{33}
+\end{equation}
+When the corresponding denominators are nonzero, these identities
+fix \(s\), then \(\xi=p_4/w_4\), then \(u\), and finally the scalar
+nodal moment fixes \(v\). The final check is
+\((\mathbf p^\mathsf T-\xi\mathbf w^\mathsf T)Z_0=\phi(F)\) with
+\(\phi=\mathcal B-\xi\mathcal A\), as before.
+
+### Exact transfer to second live clock 1
+
+Set \(c=1\) in (32), giving a quadratic in \(y\) in each orientation.
+For the balanced \(Q\) the exact relation below gives the discarded
+collision \(y=1\). For the other four orientations, one has strictly
+negative discriminant and three have strictly positive discriminant.
+Together this gives eight retained candidates. The first three
+columns of (27) have nonzero determinant in
+\((\mathcal A,\mathcal B,\mathcal D)\) at each candidate, so they
+determine \(\Psi\), and every divisor in the reconstruction is
+separated. All eight frames fail the final check, with certified
+residual magnitude greater than \(1/512\).
+
+### Balanced pair: a symmetric gate and the exceptional line
+
+For \(Q=X^2-4X+2\), two polynomial identities are
+\begin{equation}
+ 3G-2XF-H=F,\qquad 2Q=-5F+G-3H.
+ \tag{34}
+\end{equation}
+Consequently
+\(3f_1-2f_2-H=(1-3y+2c)F\) and the determinant in (32) is,
+up to a fixed nonzero normalization, a product of \(1-3y+2c\)
+and a symmetric linear function of \(y+c\).
+This is a genuine loss of one polynomial relation on the line,
+not a license to discard the line.
+
+Off the line, \(\Psi(F)=\Psi(G)=\Psi(H)=0\), so the first
+three functionals on \(F,G,H\) fix \(\Psi\) independently of
+the clocks. Equation (34) gives \(\Psi(Q)=0\), and the replay
+checks \(\Psi(XQ)\ne0\) in both orientations. Thus
+\begin{equation}
+ y+c=\frac{\Psi(X^2Q)}{\Psi(XQ)},\qquad s=0 .
+ \tag{35}
+\end{equation}
+Then \(\xi=\mathcal B(H)/\mathcal A(H)\), and
+\(u=\phi(XF)/\phi(F)\) is fixed and is not \(1\).
+Only \(v=1\) needs a new test; \(y=1\) and \(c=1\) were already
+handled. Put \(G_4=Q(X-u)(X-1)\). Scalar precision gives
+\(\mathcal M(G_4(X-y)(X-c))=0\). This fixes
+\(yc=((y+c)\mathcal M(XG_4)-\mathcal M(X^2G_4))/\mathcal M(G_4)\).
+For each orientation the sum and product give two distinct roots,
+in either chronological order. The four ordered frames fail the
+same final residual test, with magnitudes greater than \(1/4\).
+The rank-drop line \(1-3y+2c=0\) is treated next and can only
+have \(1\) in the third or fourth slot.
+
+For the four unbalanced orientations the replay also checks that
+the map \((\mathcal A,\mathcal B,\mathcal D,\mathcal N)\) has
+rank four on \(F,G,XF,H\). Hence a putative \(\Psi\) satisfies
+\(\Psi(F)\ne0\): otherwise (31) would force it to vanish on all
+four, contrary to its nonzero \(\mathcal N\) coefficient.
+The projective data for \(\Psi/\Psi(F)\) are
+\((1,y,c,0)\) on that basis. This is a useful low-degree
+parameterization for the unbalanced third- and fourth-live-1 cases below.
+
+## Balanced rank-drop line in the dependent both-missing-last chart
+
+This closes only the line \(c=(3y-1)/2\) for the balanced
+\(Q=X^2-4X+2\), supplementing the arbitrary-first four-column
+clock gate and the off-line argument. Together those arguments
+cover every placement of \(1\) for this balanced old pair.
+
+Use \(F=RQ\), \(G=R(XQ)\), \(H=RF\), and the four fixed
+functionals \(\mathcal A,\mathcal B,\mathcal D,\mathcal N\).
+The rank guard on all four early profiles gives a nonzero
+covector \(\Psi=\mathcal N-\lambda\mathcal A-\mu\mathcal B-\kappa\mathcal D\)
+annihilating \(G-yF,\ XF-cF,\ H,\ Q(X-y)(X-c)\).
+On the line \(1-3y+2c=0\), the middle relation is redundant by
+\(3G-2XF-H=F\). Also \(2Q=-5F+G-3H\).
+
+### A projective formula on the exceptional line
+
+The four fixed functionals have invertible evaluation matrix
+on \(F,G,H,XQ\) in both terminal orientations, verified exactly.
+Let their common kernel polynomial with coefficient 1 on \(X^2Q\)
+in the listed basis be
+\begin{equation}
+ K\coloneqq X^2Q+k_F F+k_G G+k_H H+k_X XQ .
+ \tag{36}
+\end{equation}
+The invertible minor makes this polynomial well defined. The
+projective argument below only needs injectivity of the moment
+representation on the four test polynomials, not a separate basis
+calculation.
+
+If a covector \(\Psi\) is admissible, put
+\(p'=\Psi(F)\), \(q'=\Psi(XQ)\).
+Then \(\Psi(G)=yp'\), \(\Psi(H)=0\), and
+\(\Psi(Q)=(y-5)p'/2\). The equation on the fourth early
+profile gives
+\(\Psi(X^2Q)=(y+c)q'-yc(y-5)p'/2\). Evaluating \(K\) now shows
+\begin{equation}
+ (k_F+k_Gy-yc(y-5)/2)p'+(k_X+y+c)q'=0.
+ \tag{37}
+\end{equation}
+Consequently the values of \(\Psi\) are projectively given by
+\begin{equation}
+ p\coloneqq k_X+y+c,\quad q\coloneqq-k_F-k_Gy+yc(y-5)/2,\quad
+ L\coloneqq q-y(y-5)p/2=-k_F-k_Gy-y(y-5)(k_X+y)/2 .
+ \tag{38}
+\end{equation}
+Here \(L\) represents \(\Psi(Q(X-y))\) in the same scaling as
+\(p\) represents \(\Psi(F)\). The pair \(p,q\) cannot vanish
+simultaneously: \(p\) has the unique affine root
+\(y=(1-2k_X)/5\), where the replay separates \(q\).
+Thus (37) really specifies a projective ratio.
+If \(L=0\) in a feasible frame, (33) would force \(p=0\), and
+then \(q=0\), which is impossible. In particular \(s=p/L\).
+
+### Two univariate gates
+
+Write \(Q_m=Q(X-y)\), \(f_1=RQ_m\), and form
+\begin{equation}
+ h\coloneqq L\mathcal A(H)-p\mathcal A(f_1),\qquad
+ j\coloneqq L\mathcal B(H)-p\mathcal B(f_1),\qquad
+ \widehat\phi\coloneqq h\mathcal B-j\mathcal A .
+ \tag{39}
+\end{equation}
+Even without dividing by \(h\), the argument of (29) gives
+\(h p_4=jw_4\); thus \(h\mathbf p^\mathsf T-j\mathbf w^\mathsf T\)
+has zero fourth component. Apply it as in (30), using \(s=p/L\)
+and clearing the nonzero \(L\). The result is \(u g_0=g_1\), with
+\begin{equation}
+ g_0\coloneqq L\widehat\phi(F)-p\widehat\phi(Q_m),\qquad
+ g_1\coloneqq L\widehat\phi(XF)-p\widehat\phi(XQ_m).
+ \tag{40}
+\end{equation}
+These polynomials have degree at most six in \(y\):
+\(p\) is affine, \(L,h,j\) have degree at most three, and
+\(Q_m\) is affine.
+
+If the third clock is 1, \(g_1-g_0=0\). If the fourth is 1,
+put \(B_5=Q(X-y)(X-c)(X-1)\); scalar precision on
+\((X-u)B_5\), combined with \(ug_0=g_1\) without division by
+\(g_0\), gives \(g_1\mathcal M(B_5)-g_0\mathcal M(XB_5)=0\).
+This polynomial has degree at most eight. No first- or
+second-live-1 case occurs on the line since either would force
+\(y=c=1\).
+
+The exact replay interpolates these two polynomials up to the
+proved degree bounds, with nonzero leading coefficients.
+For the two signs of \(y=\pm t/(1-t)\), multiplication by
+\((1-t)^n\) gives Bernstein coefficients equal, up to the
+positive common factor \(1/n!\), to
+\((\pm1)^j a_j j!(n-j)!\) for power coefficients \(a_j\).
+A subdivision interval with all coefficients of one strict sign
+cannot contain a root. Subdivision covers all \(0\le t<1\);
+it leaves two intervals for the third-live-1 case and six for
+the fourth-live-1 case in each orientation. These are root-cover
+intervals, not an assertion that every interval contains a root.
+At every retained interval \(h\) is nonzero; for the fourth-live-1
+case \(g_0\) is also nonzero. The replay uses the same frame
+reconstruction and checks the same final residual as in the
+regular branch. All sixteen intervals are excluded, with
+residual magnitude greater than \(1/128\).
+No numerical clock sweep or unrestricted stage bound is claimed.
+
+## Unbalanced old pairs: third or fourth live clock 1
+
+This closes the remaining both-missing-last cases in the fixed-head,
+real, causal, dependent cyclic-source chart. Combined with the
+first-live-1 and second-live-1 arguments and the two balanced
+arguments, it excludes every position of \(1\) among the first four
+live clocks \((y,c,u,v,\tau,T)\). The assumed defect relation is
+\(\mathbf d=2(L\mathbf g+\mathbf g)/3\); the two missing donor
+labels are last. This is not an exclusion of other placements of
+the missing labels or of an unrestricted sixteen-stage tableau.
+
+### Project one clock using a monic quadratic
+
+For an unbalanced \(Q\), the matrix of our four fixed functionals
+on \(F=RQ,\ G=R(XQ),\ XF,\ H=RF\) is invertible. This is verified
+in both orientations of each unbalanced pair. The universal rank
+guard on the four early profiles gives the covector \(\Psi\) of
+(27). Its \(\mathcal N\) coefficient is 1, so it is nonzero.
+Because its values on \(G-yF,\ XF-cF,\ H\) vanish,
+\(\Psi(F)=0\) would contradict invertibility of that matrix.
+Normalize \(\psi=\Psi/\Psi(F)\). Its values on \(F,G,XF,H\)
+are \((1,y,c,0)\), so its values on any fixed polynomial are affine
+in \(y,c\). Compute the six fixed affine coefficients
+\begin{equation}
+ \psi(XQ)\coloneqq A_0+A_1y+A_2c,\qquad
+ \psi(X^2Q)\coloneqq B_0+B_1y+B_2c .
+ \tag{41}
+\end{equation}
+The identity \(Q=XF-G-H-2F\) follows from
+\(XJ-JX=J^2\) and \(R=J-I\). Thus \(\psi(Q)=c-y-2\).
+
+The useful projection variable is \(L=\psi(Q(X-y))\), not \(c\):
+the equation in \(c\) can lose degree and has artificial roots
+at infinity in a padded resultant. Set
+\begin{equation}
+ \begin{split}
+ d&\coloneqq y-A_2,\qquad
+ L_0\coloneqq y^2+(A_1+2)y+A_0,\\
+ K_0&\coloneqq -A_1y^2+(B_1-A_0)y+B_0,\qquad
+ K_1\coloneqq B_2-A_2y.
+ \end{split}
+ \tag{42}
+\end{equation}
+Then \(L=L_0-dc\). The fourth-profile equation
+\(\psi(Q(X-y)(X-c))=0\) gives \(c(L-K_1)=K_0\).
+Eliminating \(c\) without division gives the monic quadratic
+\begin{equation}
+ P_y(L)\coloneqq (L-L_0)(L-K_1)+dK_0=0 .
+ \tag{43}
+\end{equation}
+For a retained fiber, either \(d\) or \(L-K_1\) may be used to
+reconstruct \(c\); the replay accepts no fiber with both pivots
+uncertain.
+
+### Use the same homogeneous endpoint relation
+
+Equation (33) now gives \(sL=1\), so \(L\ne0\).
+Use the formulas (39)–(40) with \(p=1\).
+They remain homogeneous in the endpoint ratio and give \(ug_0=g_1\)
+even where the ratio cannot yet be divided out. For \(u=1\),
+require \(g_1-g_0=0\), of \(L\)-degree at most two.
+For \(v=1\), use the scaled scalar nodal polynomial
+\begin{equation}
+ B_5^*\coloneqq Q(X-y)(X-1)\bigl((L-K_1)X-K_0\bigr).
+ \tag{44}
+\end{equation}
+On a candidate, this polynomial equals
+\((L-K_1)Q(X-y)(X-1)(X-c)\), including when \(L-K_1=0\).
+Scalar precision on \((X-u)B_5^*\) and \(ug_0=g_1\) imply
+\(g_1\mathcal M(B_5^*)-g_0\mathcal M(XB_5^*)=0\), of
+\(L\)-degree at most three. These gates are necessary before
+any clock or tap division.
+
+The resultant of the monic quadratic (43) and either gate is
+a polynomial in \(y\). The following degree bounds justify its
+interpolation. As \(y\) tends to positive infinity, the sum of
+the two quadratic roots is \(y^2+O(y)\), their product is
+\(O(y^3)\), and the discriminant is positive for all sufficiently
+large \(y\). The roots therefore have sizes \(O(y^2)\), \(O(y)\):
+one is asymptotic to \(y^2\), and the product bound gives the
+other estimate. On these roots, \(h,j=O(|L|+y)\) and both
+\(g_0,g_1=O((|L|+y)^2)\), because \(Q(X-y)\) is affine in \(y\).
+Thus the third-slot gate has sizes \(O(y^4)\), \(O(y^2)\).
+The coefficients of \(B_5^*\) have size \(O(y^3)\) on either
+root, so the fourth-slot gate has sizes \(O(y^7)\), \(O(y^5)\).
+By the monic resultant product formula, the degrees are at most
+six and twelve respectively. The padded Sylvester determinant
+used in the replay gives the same product even if the second
+polynomial drops degree at a particular \(y\), since the first
+polynomial is monic.
+
+### Exact replay covers all real fibers
+
+The replay uses the same sealed head root. It narrows the
+enclosure to radius \(2^{-300}\) about the same rational center
+by verifying that the same preconditioned fixed-point map sends
+the smaller box into itself and has derivative norm \(<1/2\).
+This identifies the same root by uniqueness in the previously
+verified outer box. The narrower box prevents the projected
+coefficients from accumulating unnecessary interval width.
+
+For each pair, orientation, and slot, the replay computes the
+entire projected polynomial by exact-size interpolation and
+checks its leading coefficient. It covers both real half-lines
+by the Bernstein substitution \(y=\pm t/(1-t)\) from the
+balanced-line replay. Every subdivision interval is discarded
+either by a strict Bernstein sign or by an exact fiber test.
+For the fiber test it encloses *both* real roots of (43) by
+monic quadratic formulas (a strictly negative discriminant can
+discard the entire fiber). It rejects a root interval only if
+the slot gate separates from zero or if its reconstructed frame
+passes the nonzero penultimate residual check. A zero-containing
+divisor, label collision interval, or unresolved residual never
+counts as a rejection; it instead requests another subdivision
+and would fail the replay at the fixed depth limit.
+
+All eight projections close. Every tested penultimate residual
+used in a final rejection has magnitude greater than \(2^{-18}\).
+No root count is inferred from subdivision counts. The
+construction uses exact outward interval arithmetic throughout;
+there is no sweep over sampled clocks.
+
+## Reproduce the complete both-missing-last exclusion
+
+Run the [first-live-one replay](sdirk16-weak-mean-dependent-first-one.py)
+and the [remaining-placements replay](sdirk16-weak-mean-dependent-early-ap.py)
+with Python assertions enabled. The latter loads the balanced-line and
+early-one calculations in sequence, and verifies the sealed head only
+once. The subsequent tight enclosure uses the same designated root.
+These runs establish the stated fixed-head subcase, not an unrestricted
+sixteen-stage exclusion or Lean theorem.

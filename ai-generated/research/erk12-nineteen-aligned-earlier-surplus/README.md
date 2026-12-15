@@ -485,22 +485,16 @@ Now let the origin be living, so the five effective nodes
 include both endpoints and give the fixed \(D_5\) fit, with
 a genuinely quadratic \(u\). Write \(V=F_5+CF_5\) and let
 \(U\) be its [actual one-escape core of \(F_5\)](../erk12-nineteen-five-pure-localized-spill/README.md).
-If \(F_6\) vanishes at all living clean slots, their
-grade-six reads at the first nonzero clean clock \(t\)
-give the [same single-extra-raw relation](../erk12-nineteen-aligned-earlier-localized-reconstruction/README.md#9-the-two-dimensional-grade-three-head-is-impossible-when-the-raw-pole-is-dirty):
-the three true inputs \(C^k(u(c)-d)\), \(k=1,2,3\), have
-grade at most five and only the raw predecessor can contribute.
-Thus \(I_k=J[X^ku](t)=Kc_j^k\) and \(I_2^2=I_1 I_3\).
-After monic normalization, \(5I_1\equiv0,\ 5I_2\equiv
-t^5\ne0\) and \(5I_3\) is integral at 5, a contradiction.
-
-The invariant row space \(BU\subset W=\sigma P_4\) is zero:
-no nonzero row of \(W\) can localize to one of the at least
-thirteen active labels. Thus \(U=0\) or \(U=\mathbb R e_j\).
-If \(U=0\), the genuine pure \(e_j\in F_6\) is outside \(V\)
-because any single-clock member of \(V\) lies in \(U\).
-Then \(F_6=V+\mathbb R e_j\) vanishes at every clean living
-slot, giving the grade-six veto.
+The [single-clock primitive test](../erk12-nineteen-five-pure-localized-spill/README.md#a-raw-spill-and-a-single-clock-primitive-test)
+applies at the first nonzero clean \(t\) if it reads grade
+six exactly: only the raw may contribute to the strict
+advances of the true \(C^k(u(c)-d)\), \(k=1,2,3\).
+The fixed fit gives monic
+integral \(u\) and a unit \(t\) at 5. Nonlocality of
+\(W=\sigma P_4\) gives \(BU=0\), hence \(U=0\) or
+\(U=\mathbb R e_j\). If \(U=0\), the silent \(e_j\)
+is outside \(V\) by clock locality. The living clean
+slots are silent, so the same spill lift gives exactness.
 
 If \(U=\mathbb R e_j\), the true \(dP_3(c)\) gives
 \(BF_5=\sigma aP_3\) and \(V=U+dP_4(c)\).
@@ -685,16 +679,15 @@ integral at 5 (removed roots can be 0 or 1), and each
 nonendpoint effective clock reduces to 3. Let \(t\) be the
 first nonzero effective clean clock. The earlier quartic veto
 applies if a genuine grade-four input with model \(X(X-r)u\),
-\(r\) integral at 5, clears before \(t\). If \(t\) reads grade
-six exactly, \(C^jg\) for \(j=1,2,3\) along a single remaining
-raw clock gives the earlier \(I_2(t)^2=I_1(t)I_3(t)\) veto,
-with \(I_j(t)=J[X^ju](t)\). True pure corrections do not
-change these models.
+\(r\) integral at 5, clears before \(t\). At exact grade
+six the [single-clock primitive test](../erk12-nineteen-five-pure-localized-spill/README.md#a-raw-spill-and-a-single-clock-primitive-test)
+applies to \(C^jg\), \(j=1,2,3\), marking any correction
+in \(U\) inside \(U\).
 
-**Living origin.** Both endpoints are effective. The neutral
-raw plane \(N=\mathcal R\cap\ker\sigma\) is genuine \(F_6\)
-(zero anchor and ordinary moments, and \(W\) kills \(N\)).
-Thus \(F_6=V+N\) and the clean grades through six are exact.
+**Living origin.** Both endpoints are effective. On raws
+\(W\) is the nonzero line of \(\sigma\)-reads, and its
+neutral plane meets \(V\) in \(U\). The same spill lift
+gives exact grade six at every living clean.
 All active raws share a clock \(r\). If all are active, only
 this clock can contribute to \(C^jg\) before \(t\). If just
 one is active, it fits, and either the other two raw clocks

@@ -340,3 +340,23 @@ vanishing](../../lower-bounds/paid-beta/08-ORDER-ELEVEN-THRESHOLD.md#the-penulti
 with ordinary row \(b\), grade six and last weighted position 19.
 Thus the columns of \(W\) among 14–18 are independent **within each
 numerical fibre**. This does not assert independence across fibres.
+
+### A raw spill and a single-clock primitive test
+
+A raw-supported \(\eta\) with \(W\eta=0\) and zero origin
+read is pure \(F_6\) by anchored moment separation over
+the coefficient field: its \(bP_5\) reads vanish. If \(V\)
+has codimension one in \(F_6\) and \(\eta\notin V\), their
+span is \(F_6\), so it reads zero at
+each living clean receiver where \(V\) reads zero.
+
+At any exact grade-six receiver of clock \(t\ne0\), take
+true grade-at-most-five inputs with models \(X^ju\),
+\(j=1,2,3\). If their strict predecessor values are
+\(\theta^j\) times a common residual on one raw clock
+\(\theta\) (allowing true pure corrections in that grade
+budget), then \(I_j=J[X^ju](t)=K\theta^j\) by strictness.
+Thus \(I_2^2=I_1I_3\). For monic quadratic \(u\) integral
+at 5 and \(t\) a 5-unit, all \(5I_j\) are integral with
+first two residues \(0,t^5\), a contradiction without
+reducing any raw clock or tap.

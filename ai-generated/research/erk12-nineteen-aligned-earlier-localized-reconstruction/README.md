@@ -397,19 +397,15 @@ With three raw slots and a living origin, the five clean slots are
 all distinct and effective, with both endpoints by the
 [clean-slot test](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting).
 The clean hull times \(P_4\) gives the fixed \(D_5/132\) fit as there.
-If all raw slots are \(\sigma\)-supported, they fit and the same
-\(C^2(u(c)-w)\) quartic veto applies. Otherwise the extra raw axis
-\(e_i\) kills \(W\) and is genuine \(F_6\) by its anchor and zero
-ordinary moments. It is outside \(V=F_5+CF_5\), because a clock-local
-member of \(V\) belongs to \(U=\mathbb Rd\) and \(d_j\ne0\) at \(j\ne i\).
-Thus \(F_6=V+\mathbb R e_i\) vanishes on all living clean slots. At
-its first nonzero clock \(t\), the true inputs \(C^k(u(c)-w)\),
-\(k=1,2,3\), have grade at most five and only the extra raw slot can
-contribute. The exact grade-six reads give
-\(I_k=\int_0^t X^ku(X)\,dX=Kc_i^k\) with a common \(K\), so
-\(I_2^2=I_1I_3\). For monic \(u\), all \(5I_k\) are integral at 5,
-\(5I_1\equiv0\) and \(5I_2\equiv t^5\ne0\), contradiction. The raw
-clock is not reduced modulo 5.
+If all raws are \(\sigma\)-supported, use the quartic veto.
+Otherwise the extra raw axis \(e_i\) kills \(W\) and lies
+outside \(V\) by clock locality and \(d_j\ne0\) at \(j\ne i\).
+At the first nonzero clean \(t\), \(V\) vanishes, and only
+the extra raw can contribute to the strict advances of
+the genuine \(C^k(u(c)-w)\), \(k=1,2,3\).
+The fixed fit supplies monic integral \(u\)
+and a unit \(t\) at 5 for the
+[single-clock primitive test](../erk12-nineteen-five-pure-localized-spill/README.md#a-raw-spill-and-a-single-clock-primitive-test).
 
 With a raw origin the other two raw slots are the supported fits.
 The five clean slots are all effective: if only four contributed,

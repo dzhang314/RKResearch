@@ -251,7 +251,11 @@ Lean 4.34.1, including a typed check of its 56 basis rows in 58
 coordinates. This tests the generated proof at its highest grade.
 A positive-order graft through order 18 only needs input branches
 through grade 17, so the branch check does not verify the whole
-tableau in Lean. The exact arithmetic replay below is separate.
+tableau in Lean. Lean 4.34.1 separately checked all 55 grade-17
+branch rows, with 58 entries each, and all 55 ordered grafts using
+the grade-1 left basis and the grade-17 right basis. The reverse
+ordering and the other partitions were not checked by these audits.
+The exact arithmetic replay below is separate.
 
 ## Reproduction
 

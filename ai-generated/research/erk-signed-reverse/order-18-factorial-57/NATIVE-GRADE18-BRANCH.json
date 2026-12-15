@@ -44,6 +44,30 @@
       0,
       54
     ],
+    "all_basis_audit": {
+      "audited_declaration": "auditAllRootedGrafts1_17",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "basis_pairs": 55,
+      "basis_ranks": [
+        1,
+        55
+      ],
+      "derivation": "Recheck the warm grade-17 branch proof in the same report, then transport closure1_17_ok to the true graft and apply integer saturation.",
+      "generated_source_manifest_sha256": "075e281f57cab0d769df9e6cc9eaf7b463cb9e75da53369bd671e089b9ca2394",
+      "lean_version": "4.34.1",
+      "module": "AuditTypedGraftAll1x17",
+      "output_sha256": "26e5d55cde5fc62ada4d923b4b3c5668c15d5956978c3578d025e7271235d5e0",
+      "peak_rss_kib": 1070412,
+      "raw_receipt_sha256": "ca15e820f72d096acc289640c11e89301b69cf5dec8416c9f3c3c67af5e430a5",
+      "report_only": true,
+      "reused_proofs": 177,
+      "seconds": 3.597,
+      "source_sha256": "72fe282fce6bcdde141c7a4c50c497c75632fe0a97abc5c2dab38802d9830a98"
+    },
     "declarations": {
       "actual_graft": "auditRootedGraft1_17",
       "branch": "branch17_batch54",
@@ -63,7 +87,7 @@
       "sparse_projection": "0db4712955d94ab1bbc9346626976aacfca59c137dfb695a180e3a0ac788ce64",
       "typed_audit": "e93d8f34cdc979f7220a61a72ee9032c1ac67e1594136e5601a6b3d052b32b92"
     },
-    "scope": "All 55 normalized products with stored transforms pass. Actual grade-18 graft saturation is checked only for grade-1 basis row 0 and grade-17 basis row 54 (zero-based).",
+    "scope": "The initial singleton replay checked grade-1 row 0 and grade-17 row 54. The separate all-basis audit verifies all 55 actual ordered (1,17) basis grafts into grade-18 saturation. It does not verify (17,1), another pair, whole order 18, or a second Lean pin.",
     "source_reproduction": "Join source_lines with LF and append LF to reproduce the audit only; it still needs the exact generated imports, which are not tracked.",
     "typed_audit": {
       "axioms": [
@@ -130,5 +154,30 @@
     "reused_proofs": 115,
     "seconds": 2.686,
     "source_sha256": "9d38d6be8a79b6cfa791b9e3e8f30c121ca071c87bd69f3edd8c58c0bb62119f"
+  },
+  "warm_grade17_branch": {
+    "audited_declaration": "warmBranch17_ok",
+    "basis_rows": 55,
+    "coordinates": 58,
+    "derivation": "Match rows by pivot. The 6,270 scalar equalities check a factor 18 on live input coordinates, a factor 17 on transformed stages, and the augmented output separately. Strict lower triangularity annihilates the last input column. One finite-sum lemma transfers the audited grade-18 branch after balanced coverage of all 55 cases.",
+    "generated_source_manifest_sha256": "075e281f57cab0d769df9e6cc9eaf7b463cb9e75da53369bd671e089b9ca2394",
+    "lean_version": "4.34.1",
+    "scope": "Actual integer grade-17 branch transform on every packet basis row and augmented entry. This check does not establish further graft closure or whole order 18.",
+    "typed_audit": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "fresh_checks": 1,
+      "module": "AuditWarmBranch17All",
+      "output_sha256": "7229ea823f0492027d2f270bd4247b604dc36ebec486f8e0a0db2460d777e6dd",
+      "peak_rss_kib": 1071404,
+      "raw_receipt_sha256": "88e1db8830f943464cf3889e7e12009f83c797d4be35b86e1398e2aec0f6528e",
+      "report_only": true,
+      "reused_proofs": 177,
+      "seconds": 2.66,
+      "source_sha256": "78a2385e3537a55a76dddcfa834ac095d0c29f11c0b30063e7a61b1c4ac7a91a"
+    }
   }
 }

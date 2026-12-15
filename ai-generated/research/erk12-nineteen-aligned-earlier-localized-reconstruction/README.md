@@ -2062,3 +2062,82 @@ Now \(u=(1-X)q\), so (17.1) on \(H_5P_3\) gives precisely
 the \(\epsilon=1\) pair of incompatible minors in §9
 ([existing mod-13 replay](two_weights_mod13.py)).
 This excludes the remaining five-receiver case.
+
+## 18. Close the rank-two neutral raw room
+
+Keep §17. Its five-slot count holds without assuming five effective
+clocks: every living slot that contributes to \(b\odot g\) is
+\(h\)-silent, and at most five such slots are available. The subset
+of contributing slots has genuine axes in \(E_6\), since \(h=\sigma=0\)
+there. We show that neither three nor four effective clocks can occur.
+
+Fewer than three are impossible by the positive squared-hull test
+of the [clean-slot bound](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting).
+With three, neither endpoint is effective by the signed endpoint
+test. If \(\varphi(e)=0\) for \(e=0\) or \(1\), the test
+\[
+              Q(X)=H_3(X)^2\,\varphi(X)/(X-e)
+\]
+is a polynomial of degree at most eight; its exact integral against
+\(\varphi\) has strict sign, but the three-node rule gives zero.
+Thus neither endpoint is a root of \(\varphi\).
+The terminal contributes at 1. Also \(f_1=0\) and the adjusted fit
+force \(h_1=0\) since \(\varphi(0)\ne0\); and \(\sigma_1=0\)
+because \(d_1=0\). If the origin were raw, its axis would belong
+to \(N=U\), contradicting the anchored \(U\). So the literal origin
+contributes at 0. Canceling these two endpoint contributions requires
+two slots at each endpoint besides the three effective slots. Seven
+slots cannot fit.
+
+Now let there be four effective clocks. Every endpoint omitted
+from the effective set must be a root of \(\varphi\): otherwise
+the corresponding literal stage contributes as above, and canceling
+its contribution requires two additional slots. Thus in reflected
+clocks \(H_4u\) contains \(X(1-X)\), whether or not either endpoint
+is effective. The \(H_4P_4\) tests cost only \(4+4=8\) on top of
+the grade-three \(g\). They show that the nonzero quotient
+\[
+                  \frac{H_4(X)u(X)}{X(1-X)}
+\]
+is orthogonal to \(P_4\) for \(X(1-X)\,dX\). Its degree is at
+most five, so the quotient is proportional to \(D_5\), and
+\(u\) is cubic. Normalize \(u\) to be monic.
+
+Any clock with an actual nonzero contribution but zero pooled
+contribution needs at least two further slots beyond the four
+effective ones. Hence every contributing slot is at an effective
+clock, even if that clock occurs more than once. Choose the first
+contributing slot of nonzero reflected clock \(t\) in **reverse
+physical order**. Such a slot exists because the four effective
+clocks are distinct. In the row \(R_X\) from §17 the first term
+vanishes at this slot: any later physical contributing rows have
+reflected clock zero, killed by the mark. The entire row vanishes
+at this slot since its axis is in \(E_6\). As its weight is
+nonzero, this gives \(J[Xu](t)=0\).
+
+All roots of \(u\) are among \(0,1\) and the roots of \(D_5\), hence
+integral at an extending place above 5. The nonzero effective
+clock \(t\) is either 1 or a root of \(D_5\), so it is a unit
+there. The coefficient of \(X^4\) in \(Xu\) is one, and its
+lower coefficients are integral. Multiplying the primitive
+equation by 5 and reducing gives \(t^5=0\), a contradiction.
+A repeated endpoint, or the fifth slot being otherwise
+unused by the quadrature, does not change the argument.
+
+Together with §§16–17 this excludes \(r=3\) under §14.
+To see that these are all ranks, \(N\) contains the rank-two \(U\).
+There are always at least four living \(h\)-silent slots: at least
+three effective clocks are needed; with exactly three the terminal
+is omitted, \(\varphi(1)\ne0\) by the signed test above, and
+cancellation requires two additional slots. A rank-one raw restriction
+leaves at least eleven living \(h\)-active slots, so at most four raws;
+rank two leaves at least ten, so at most five raws. In either case
+\(\dim N\le3\), and §16 excludes dimension three.
+The \(r=4\) case of §14 is not excluded here; the unrestricted
+real ERK12 stage interval remains **19–20**.
+
+The exclusion of \(r=3\) transfers to every ordered coefficient
+field by the same finite existential argument as in §14. The extra
+condition is \(\dim U=2\), a rank predicate in the polynomial data
+used there. The valuation argument is used over the reals; it is
+not imposed as an additional field hypothesis.

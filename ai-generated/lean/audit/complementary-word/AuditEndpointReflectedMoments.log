@@ -1,0 +1,45 @@
+@paid_natCast_injective : ∀ {K : Type u_1} [inst : Field K] {p : ℕ} {ι : Type u_2},
+  (∀ (k : ℕ), 0 < k → k ≤ p → ↑k ≠ 0) →
+    ∀ (z : ι → ℕ), Function.Injective z → (∀ (i : ι), z i ≤ p) → Function.Injective fun i => ↑(z i)
+@paid_cauchy_with_ones : ∀ {K : Type u_1} [inst : Field K] {p n : ℕ},
+  (∀ (k : ℕ), 0 < k → k ≤ p → ↑k ≠ 0) →
+    ∀ (x : Fin n → ℕ) (y : Fin (n + 1) → ℕ),
+      Function.Injective x →
+        Function.Injective y →
+          (∀ (i : Fin n) (j : Fin (n + 1)), x i + y j + 1 ≤ p) →
+            ∀ (a : Fin (n + 1) → K),
+              ∑ j, a j = 0 → (∀ (i : Fin n), ∑ j, a j / ↑(x i + y j + 1) = 0) → ∀ (j : Fin (n + 1)), a j = 0
+@reflected_moments_zero_of_anchor : ∀ {K : Type u_1} [inst : Field K] {p h d : ℕ},
+  (∀ (k : ℕ), 0 < k → k ≤ p → ↑k ≠ 0) →
+    d + 2 * h ≤ p → ∀ (u : Fin (h + 1) → K), ∑ k, u k = 0 → (∀ (i : Fin h), reflectedMoment u (d + ↑i) = 0) → u = 0
+@isolate_reflected_moments : ∀ {K : Type u_1} [inst : Field K] {p t n : ℕ},
+  (∀ (k : ℕ), 0 < k → k ≤ p → ↑k ≠ 0) →
+    ∀ (J : Fin t → ℕ),
+      Function.Injective J →
+        t ≤ n + 1 →
+          (∀ (j : Fin t), n + J j + 1 ≤ p) →
+            ∀ (w : Fin t → K),
+              (∀ (j : Fin t), w j ≠ 0) →
+                ∀ (M : ℕ → K),
+                  (∀ b ≤ n, ∑ j, w j / ↑(b + J j + 1) * M (n + 1 + J j) = 0) → ∀ (j : Fin t), M (n + 1 + J j) = 0
+@reflected_primitive_separates : ∀ {K : Type u_1} [inst : Field K] {p h ℓ L : ℕ},
+  (∀ (k : ℕ), 0 < k → k ≤ p → ↑k ≠ 0) →
+    h ≤ L →
+      ℓ ≤ L →
+        L + ℓ + h + 2 ≤ p →
+          ∀ (w : Fin (ℓ + 1) → K) (u : Fin (h + 1) → K),
+            w ≠ 0 →
+              (∀ (n b : ℕ), b ≤ n → n ≤ L → ∑ j, w j / ↑(b + ↑j + 1) * ∑ k, u k / ↑(n + 1 + ↑j + ↑k + 1) = 0) → u = 0
+'RKResearch.Certified.Graded.Chronological.paid_natCast_injective' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.Chronological.paid_cauchy_with_ones' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Chronological.reflected_moments_zero_of_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Chronological.isolate_reflected_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Chronological.reflected_primitive_separates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

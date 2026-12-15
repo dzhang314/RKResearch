@@ -18,6 +18,22 @@ open scoped BigOperators
 
 variable {K : Type*} [Field K] {p h ℓ L t : ℕ}
 
+/-- Nonzero casts through p preserve distinctness of labels in [0,p],
+even when the field has positive characteristic. -/
+theorem paid_natCast_injective {ι : Type*}
+    (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0)
+    (z : ι → ℕ) (hz : Function.Injective z) (small : ∀ i, z i ≤ p) :
+    Function.Injective (fun i => (z i : K)) := by
+  have apart (l r : ℕ) (lt : l < r) (hr : r ≤ p) : (l : K) ≠ (r : K) := by
+    intro eq
+    have unit := nz (r - l) (by omega) (by omega)
+    exact unit (by rw [Nat.cast_sub lt.le, eq, sub_self])
+  intro i j eq
+  rcases lt_trichotomy (z i) (z j) with lt | e | gt
+  · exact (apart _ _ lt (small j) eq).elim
+  · exact hz e
+  · exact (apart _ _ gt (small i) eq.symm).elim
+
 /-- Natural row and column labels need not form consecutive intervals. -/
 private theorem paid_cauchy {n : ℕ}
     (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0)
@@ -25,25 +41,64 @@ private theorem paid_cauchy {n : ℕ}
     (pay : ∀ i j, x i + y j + 1 ≤ p) (a : Fin n → K)
     (test : ∀ i, (∑ j, a j / ((x i + y j + 1 : ℕ) : K)) = 0) :
     ∀ j, a j = 0 := by
-  have apart (l r : ℕ) (lt : l < r) (hr : r ≤ p) : (l : K) ≠ (r : K) := by
-    intro eq
-    have unit := nz (r - l) (by omega) (by omega)
-    exact unit (by rw [Nat.cast_sub lt.le, eq, sub_self])
-  have inj (z : Fin n → ℕ) (hz : Function.Injective z) (small : ∀ i, z i ≤ p) :
-      Function.Injective (fun i => (z i : K)) := by
-    intro i j eq
-    rcases lt_trichotomy (z i) (z j) with lt | e | gt
-    · exact (apart _ _ lt (small j) eq).elim
-    · exact hz e
-    · exact (apart _ _ gt (small i) eq.symm).elim
   apply cauchy_kernel (fun i => (x i : K)) (fun j => (y j : K) + 1) a
-  · exact inj x hx (fun i => by have := pay i i; omega)
-  · exact fun i j e => inj y hy (fun k => by have := pay k k; omega) (add_right_cancel e)
+  · exact paid_natCast_injective nz x hx (fun i => by have := pay i i; omega)
+  · exact fun i j e => paid_natCast_injective nz y hy
+      (fun k => by have := pay k k; omega) (add_right_cancel e)
   · intro i j
     simpa only [Nat.cast_add, Nat.cast_one, add_assoc] using
       nz (x i + y j + 1) (by omega) (pay i j)
   · intro i
     simpa only [Nat.cast_add, Nat.cast_one, add_assoc] using test i
+
+/-- Natural-label Cauchy tests plus a mass row, with only the indicated
+finite range of characteristic exclusions. With no reciprocal rows,
+the single coefficient is read directly by the mass equation. -/
+theorem paid_cauchy_with_ones {n : ℕ}
+    (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0)
+    (x : Fin n → ℕ) (y : Fin (n+1) → ℕ) (hx : Function.Injective x)
+    (hy : Function.Injective y) (pay : ∀ i j, x i + y j + 1 ≤ p)
+    (a : Fin (n+1) → K) (mass : (∑ j, a j) = 0)
+    (test : ∀ i, (∑ j, a j / ((x i + y j + 1 : ℕ) : K)) = 0) :
+    ∀ j, a j = 0 := by
+  cases n with
+  | zero =>
+    change (∑ j : Fin 1, a j) = 0 at mass
+    intro j
+    rw [Fin.eq_zero j]
+    simpa only [Fin.sum_univ_one] using mass
+  | succ n =>
+    refine cauchy_kernel_with_ones (fun i => (x i : K)) (fun j => (y j : K) + 1)
+      a ?_ ?_ ?_ mass ?_
+    · exact paid_natCast_injective nz x hx (fun i => by have := pay i 0; omega)
+    · exact fun i j e => paid_natCast_injective nz y hy (fun k => by have := pay 0 k; omega)
+        (add_right_cancel e)
+    · intro i j
+      simpa only [Nat.cast_add, Nat.cast_one, add_assoc] using
+        nz (x i + y j + 1) (by omega) (pay i j)
+    · intro i
+      simpa only [Nat.cast_add, Nat.cast_one, add_assoc] using test i
+
+/-- Moment against the d-th reflected clock monomial for a polynomial
+already expressed in the basis of reflected powers. -/
+def reflectedMoment (u : Fin (h+1) → K) (d : ℕ) : K :=
+  ∑ k, u k / ((d + k.val + 1 : ℕ) : K)
+
+/-- Vanishing at the unreflected origin gives the sum of the reflected
+coefficients. This replaces the missing moment when the opposite model
+has a single term. The displayed bound covers every denominator. -/
+theorem reflected_moments_zero_of_anchor {d : ℕ}
+    (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0)
+    (pay : d + 2*h ≤ p) (u : Fin (h+1) → K) (origin : (∑ k, u k) = 0)
+    (test : ∀ i : Fin h, reflectedMoment u (d + i.val) = 0) : u = 0 := by
+  refine funext (paid_cauchy_with_ones nz (fun i : Fin h => d + i.val)
+    (fun j : Fin (h+1) => j.val) ?_ Fin.val_injective ?_ u origin test)
+  · intro i j eq
+    exact Fin.ext (Nat.add_left_cancel eq)
+  · intro i j
+    have hi := i.isLt
+    have hj := j.isLt
+    omega
 
 /-- At fixed total clock degree n, the first t splittings isolate every
 moment with a nonzero multiplier. J enumerates the support, in any order. -/
@@ -110,7 +165,7 @@ theorem reflected_primitive_separates
         (∑ k, u k / ((n + 1 + j.val + k.val + 1 : ℕ) : K))) = 0) :
     u = 0 := by
   classical
-  let M (d : ℕ) := ∑ k, u k / ((d + k.val + 1 : ℕ) : K)
+  let M := reflectedMoment u
   let S := {j : Fin (ℓ + 1) // w j ≠ 0}
   let t := Fintype.card S
   let e : Fin t ≃ S := (Fintype.equivFin S).symm

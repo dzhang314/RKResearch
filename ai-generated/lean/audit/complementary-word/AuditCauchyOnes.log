@@ -1,0 +1,11 @@
+@cauchy_kernel : ∀ {K : Type u_1} [inst : Field K] {n : ℕ} (x y a : Fin n → K),
+  Function.Injective x →
+    Function.Injective y →
+      (∀ (i j : Fin n), x i + y j ≠ 0) → (∀ (i : Fin n), ∑ j, a j / (x i + y j) = 0) → ∀ (j : Fin n), a j = 0
+@cauchy_kernel_with_ones : ∀ {K : Type u_1} [inst : Field K] {n : ℕ} (x : Fin n → K) (y a : Fin (n + 1) → K),
+  Function.Injective x →
+    Function.Injective y →
+      (∀ (i : Fin n) (j : Fin (n + 1)), x i + y j ≠ 0) →
+        ∑ j, a j = 0 → (∀ (i : Fin n), ∑ j, a j / (x i + y j) = 0) → ∀ (j : Fin (n + 1)), a j = 0
+'RKResearch.Certified.Graded.cauchy_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.cauchy_kernel_with_ones' depends on axioms: [propext, Classical.choice, Quot.sound]

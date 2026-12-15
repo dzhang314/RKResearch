@@ -73,4 +73,33 @@ theorem cauchy_kernel {n:ℕ} (x y a : Fin n→K)
   rw [p0,eval_zero] at pole
   exact (mul_eq_zero.mp pole.symm).resolve_right nz
 
+/-- A square Cauchy system with one reciprocal row replaced by a row of
+ones still has trivial kernel. Multiplying each reciprocal equation by
+its first denominator and subtracting the mass equation removes the first
+pole, reducing to the ordinary finite Cauchy kernel. -/
+theorem cauchy_kernel_with_ones {n : ℕ} (x : Fin n → K) (y a : Fin (n+1) → K)
+    (hx : Function.Injective x) (hy : Function.Injective y)
+    (hxy : ∀ i j, x i + y j ≠ 0) (mass : (∑ j, a j) = 0)
+    (test : ∀ i, (∑ j, a j / (x i + y j)) = 0) : ∀ j, a j = 0 := by
+  have dropped (i : Fin n) : (∑ j : Fin (n+1), a j * (y 0 - y j) / (x i + y j)) = 0 := by
+    calc
+      _ = (x i + y 0) * (∑ j, a j / (x i + y j)) - ∑ j, a j := by
+        rw [Finset.mul_sum, ← Finset.sum_sub_distrib]
+        apply Finset.sum_congr rfl
+        intro j _
+        apply (div_eq_iff (hxy i j)).mpr
+        rw [sub_mul, mul_assoc, div_mul_cancel₀ _ (hxy i j), mul_comm (x i + y 0),
+          ← mul_sub, add_sub_add_left_eq_sub]
+      _ = 0 := by rw [test, mass, mul_zero, sub_zero]
+  have tail := cauchy_kernel x (y ∘ Fin.succ) (fun j => a j.succ * (y 0 - y j.succ))
+    hx (hy.comp (Fin.succ_injective n)) (fun i j => hxy i j.succ)
+    (fun i => by simpa only [Fin.sum_univ_succ, sub_self, mul_zero, zero_div, zero_add,
+      Function.comp_apply] using dropped i)
+  have tail_zero (j : Fin n) : a j.succ = 0 :=
+    (mul_eq_zero.mp (tail j)).resolve_right
+      (sub_ne_zero.mpr (fun eq => Fin.succ_ne_zero j (hy eq).symm))
+  intro j
+  refine Fin.cases ?_ tail_zero j
+  simpa only [Fin.sum_univ_succ, tail_zero, Finset.sum_const_zero, add_zero] using mass
+
 end RKResearch.Certified.Graded

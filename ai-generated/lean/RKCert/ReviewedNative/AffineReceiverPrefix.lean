@@ -77,6 +77,26 @@ theorem ClockAffineProbe.diag_pairing (P : ClockAffineProbe A l x cut) (v : Fin 
   · have z : l i=0 := not_not.mp live
     simp only [z,zero_mul,mul_zero]
 
+/-- A normalized affine receiver earns order on any causal prefix that
+contains its actual output row, whether or not the matrix has a diagonal. -/
+theorem ClockAffineProbe.prefix_hasOrder_of_tail
+    (P : ClockAffineProbe A l x cut) (lower : ∀ i j, i < j → A i j = 0)
+    {k : ℕ} (hk : k ≤ s) (tail : ∀ j : Fin s, k ≤ j.val → affineReceiverRow A l j = 0)
+    (nz : x ≠ 0) (q : ℕ) (paid : ∀ v ∈ zeroSpace A q, row l v = 0) :
+    HasOrder q (x⁻¹ • prefixMatrix A hk)
+      (fun j : Fin k => x⁻¹ * affineReceiverRow A l (Fin.castLE hk j)) := by
+  intro T hT
+  have hz := paid _ (zeroSpace_mono A hT (rootStageResidual_mem A T))
+  change row l ((T.factorial : K) • (A *ᵥ Φ T A) -
+      (fun i => (nodes A i)^(T.order : ℕ))) = 0 at hz
+  rw [map_sub, map_smul, smul_eq_mul, P.power_pairing, sub_eq_zero] at hz
+  have z : (T.factorial : K) * (affineReceiverRow A l ⬝ᵥ Φ T A) = x^(T.order : ℕ) := by
+    simpa only [row_apply, affineReceiverRow_pairing] using hz
+  change (T.factorial : K) * ((x⁻¹ • (affineReceiverRow A l ∘ Fin.castLE hk)) ⬝ᵥ
+    Φ T (x⁻¹ • prefixMatrix A hk)) = 1
+  rw [dot_Φ_smul, scalar_prefix_lower lower hk tail, mul_left_comm, z, ← mul_pow]
+  simp [nz]
+
 /-- The original prefix before the latest possible probe row has the
 full native order q after the literal clock normalization. -/
 theorem ClockAffineProbe.prefix_hasOrder
@@ -84,40 +104,8 @@ theorem ClockAffineProbe.prefix_hasOrder
     (strict : ∀ i j,i≤j→A i j=0) (nz : x≠0) (q : ℕ)
     (paid : ∀ v∈zeroSpace A q, row l v=0) :
     HasOrder q (x⁻¹ • prefixMatrix A cut.isLt.le)
-      (fun j : Fin cut.val=>x⁻¹*affineReceiverRow A l (Fin.castLE cut.isLt.le j)) := by
-  intro T hT
-  let r := x⁻¹
-  let B := prefixMatrix A cut.isLt.le
-  let b₀ : Fin cut.val→K := fun j=>r*affineReceiverRow A l (Fin.castLE cut.isLt.le j)
-  have hz := paid _ (zeroSpace_mono A hT (rootStageResidual_mem A T))
-  change row l ((T.factorial:K) • (A *ᵥ Φ T A) -
-      (fun i=>(nodes A i)^(T.order:ℕ)))=0 at hz
-  rw [map_sub,map_smul,smul_eq_mul,P.power_pairing,sub_eq_zero] at hz
-  have z : (T.factorial:K)*(affineReceiverRow A l ⬝ᵥ Φ T A)=x^(T.order:ℕ) := by
-    simpa only [row_apply,affineReceiverRow_pairing] using hz
-  have scal : r*r^((T.order:ℕ)-1)=r^(T.order:ℕ) := by
-    rw [←pow_succ']
-    congr 1
-    have hp := T.order.pos
-    omega
-  have mass : b₀ ⬝ᵥ Φ T (r•B)=r^(T.order:ℕ)*(affineReceiverRow A l ⬝ᵥ Φ T A) := by
-    unfold B
-    rw [Φ_smul,Φ_prefix strict cut.isLt.le,dotProduct]
-    simp only [b₀,Pi.smul_apply,smul_eq_mul,prefixRestrict_apply]
-    have term (j : Fin cut.val) :
-        r*affineReceiverRow A l (Fin.castLE cut.isLt.le j) *
-          (r^((T.order:ℕ)-1)*Φ T A (Fin.castLE cut.isLt.le j)) =
-        r^(T.order:ℕ)*(affineReceiverRow A l (Fin.castLE cut.isLt.le j) *
-          Φ T A (Fin.castLE cut.isLt.le j)) := by
-      rw [←scal]
-      ac_rfl
-    rw [Finset.sum_congr rfl (fun j _=>term j),←Finset.mul_sum]
-    rw [sum_prefix_zero_tail cut.isLt.le (fun j=>affineReceiverRow A l j*Φ T A j)
-      (fun j hj=>by rw [P.row_tail strict j hj,zero_mul])]
-    rfl
-  change (T.factorial:K)*(b₀ ⬝ᵥ Φ T (r•B))=1
-  rw [mass,mul_left_comm,z,←mul_pow]
-  simp [r,nz]
+      (fun j : Fin cut.val=>x⁻¹*affineReceiverRow A l (Fin.castLE cut.isLt.le j)) :=
+  P.prefix_hasOrder_of_tail (fun i j h => strict i j h.le) cut.isLt.le (P.row_tail strict) nz q paid
 
 end
 end RKResearch.Certified.Graded

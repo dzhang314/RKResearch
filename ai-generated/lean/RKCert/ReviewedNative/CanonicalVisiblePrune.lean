@@ -1,6 +1,7 @@
 module
 
 public import RKCert.ReviewedNative.RowAnnihilator
+public import RKCert.ReviewedNative.StageRestriction
 public import Mathlib.RingTheory.Ideal.Quotient.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.BigOperators
@@ -120,14 +121,16 @@ theorem path_readout {i : ι} (hit : Visible A b i) :
     refine ⟨.multiply (coordinate i) .empty, b i, nz, ?_⟩
     intro v
     change row b (coordinate i*v) = b i*v i
-    simp only [gate_coordinate, map_smul, row_coordinate, smul_eq_mul] <;> ac_rfl
+    simp only [gate_coordinate, map_smul, row_coordinate, smul_eq_mul]; ac_rfl
   | @step i j edge seen ih =>
     obtain ⟨C, a, nz, law⟩ := ih
     refine ⟨.multiply (coordinate i) (.through C), a*A j i, mul_ne_zero nz edge, ?_⟩
     intro v
-    change row b (C.eval A (mat A (coordinate i*v))) = (a*A j i)*v i
+    simp only [Context.eval, LinearMap.comp_apply]
+    have gate : diag (coordinate (K:=K) i) v = coordinate i * v := rfl
+    rw [gate]
     rw [law]
-    simp only [gate_coordinate, map_smul, Pi.smul_apply, smul_eq_mul, mat_coordinate] <;> ac_rfl
+    simp only [gate_coordinate, map_smul, Pi.smul_apply, smul_eq_mul, mat_coordinate]; ac_rfl
 
 private theorem mat_zero_visible {v : ι → K} (hv : ∀ i, Visible A b i → v i = 0)
     (i : ι) (hi : Visible A b i) : mat A v i = 0 := by
@@ -201,51 +204,37 @@ def prunedMatrix : Matrix (VisibleIndex A b) (VisibleIndex A b) K :=
 
 def prunedWeight (i : VisibleIndex A b) : K := b i.val
 
-private theorem sum_visible_of_off (f : ι → K) (zero : ∀ i, ¬ Visible A b i → f i = 0) :
-    (∑ i : VisibleIndex A b, f i.val) = ∑ i, f i := by
-  rw [Finset.sum_coe_sort (visibleSet A b)]
-  apply Finset.sum_subset (Finset.subset_univ _)
-  intro i _ off
-  exact zero i (fun hit => off ((mem_visibleSet A b i).mpr hit))
+private def visibleEmbedding : VisibleIndex A b ↪ ι := ⟨Subtype.val, Subtype.val_injective⟩
+
+private theorem not_visible {i : ι} (off : i ∉ Set.range (visibleEmbedding A b)) :
+    ¬ Visible A b i :=
+  fun hit => off ⟨⟨i, (mem_visibleSet A b i).mpr hit⟩, rfl⟩
+
+private theorem visible_closed (i : VisibleIndex A b) (j : ι)
+    (off : j ∉ Set.range (visibleEmbedding A b)) : A i.val j = 0 :=
+  entry_eq_zero_off A b ((mem_visibleSet A b i.val).mp i.property) (not_visible A b off)
 
 theorem pruned_mulVec (v : ι → K) :
-    prunedMatrix A b *ᵥ pruneRestrict A b v = pruneRestrict A b (A *ᵥ v) := by
-  funext i
-  simp only [prunedMatrix, pruneRestrict, Matrix.mulVec_apply_eq_sum]
-  exact sum_visible_of_off A b (fun j => A i.val j*v j) (fun j off => by
-    rw [entry_eq_zero_off A b ((mem_visibleSet A b i.val).mp i.property) off, zero_mul])
-
-private theorem pruneRestrict_mul (v w : ι → K) :
-    pruneRestrict A b (v*w) = pruneRestrict A b v * pruneRestrict A b w := rfl
+    prunedMatrix A b *ᵥ pruneRestrict A b v = pruneRestrict A b (A *ᵥ v) :=
+  Certified.StageRestriction.mulVec_principal _ (visible_closed A b) v
 
 theorem Φ_pruned (t : FiniteRootedTree) :
-    Φ t (prunedMatrix A b) = pruneRestrict A b (Φ t A) := by
-  induction t with
-  | leaf => rfl
-  | butcherProduct t u ht hu =>
-    simp only [Φ, ht, hu, pruned_mulVec, pruneRestrict_mul]
+    Φ t (prunedMatrix A b) = pruneRestrict A b (Φ t A) :=
+  Certified.StageRestriction.Φ_principal _ (visible_closed A b) t
 
 theorem pruned_scalar_output (t : FiniteRootedTree) :
-    prunedWeight A b ⬝ᵥ Φ t (prunedMatrix A b) = b ⬝ᵥ Φ t A := by
-  rw [Φ_pruned]
-  simp only [prunedWeight, pruneRestrict, dotProduct]
-  exact sum_visible_of_off A b (fun i => b i*Φ t A i) (fun i off => by
-    rw [weight_eq_zero_off A b off, zero_mul])
+    prunedWeight A b ⬝ᵥ Φ t (prunedMatrix A b) = b ⬝ᵥ Φ t A :=
+  Certified.StageRestriction.scalar_principal _ (visible_closed A b)
+    b (fun _ hi => weight_eq_zero_off A b (not_visible A b hi)) t
 
 theorem pruned_hasOrder_iff (p : ℕ) :
     HasOrder p (prunedMatrix A b) (prunedWeight A b) ↔ HasOrder p A b := by
-  constructor
-  · intro h t ht
-    simpa only [pruned_scalar_output A b t] using h t ht
-  · intro h t ht
-    change (t.factorial : K) * (prunedWeight A b ⬝ᵥ Φ t (prunedMatrix A b)) = 1
-    rw [pruned_scalar_output]
-    exact h t ht
+  simp only [HasOrder, pruned_scalar_output A b]
 
 private theorem visible_pruned_of_path {i : ι} (hi : Visible A b i) :
     Visible (prunedMatrix A b) (prunedWeight A b) ⟨i, (mem_visibleSet A b i).mpr hi⟩ := by
   induction hi with
-  | output i nz => exact .output _ nz
+  | output _ nz => exact .output _ nz
   | @step i j e hj ih =>
     refine Visible.step (j:=⟨j, (mem_visibleSet A b j).mpr hj⟩) ?_ ih
     change A j i ≠ 0

@@ -264,11 +264,7 @@ theorem all_trees_of {m : ℕ} {M : Matrix (Fin m) (Fin m) R} {w : Fin m → R}
   have ap : Spine (prefixMatrix M nm) :=
     ⟨prefix_strict_lower a.strict nm,
       fun i j eq => a.edge (Fin.castLE nm i) (Fin.castLE nm j) eq⟩
-  have pre (T : FiniteRootedTree) :
-      (w ∘ Fin.castLE nm) ⬝ᵥ Φ T (prefixMatrix M nm) = w ⬝ᵥ Φ T M := by
-    rw [Φ_prefix a.strict nm, dotProduct, dotProduct]
-    exact sum_prefix_zero_tail nm (fun i => w i * Φ T M i)
-      (fun i hi => by rw [tail i hi, zero_mul])
+  have pre := scalar_prefix_lower (fun i j h => a.strict i j h.le) nm tail
   have pairs := recover _ ap pre
   intro T
   rw [← pre, dotProduct, dotProduct]

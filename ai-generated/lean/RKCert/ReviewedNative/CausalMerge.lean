@@ -1,6 +1,7 @@
 module
 
 public import RKCert.ReviewedNative.GradedPrefix
+public import RKCert.ReviewedNative.CausalStageMerge
 public import Mathlib.Data.Finset.Sort
 
 @[expose] public section
@@ -18,13 +19,14 @@ variable {K : Type*} [Field K] {s n : ℕ}
 
 def causalMergeMatrix (A : Matrix (Fin s) (Fin s) K) (e : Fin n→Fin s) (r : Fin s→Fin n) :
     Matrix (Fin n) (Fin n) K :=
-  fun i j => ∑ l ∈ Finset.univ.filter (fun l => r l=j), A (e i) l
+  CausalStageMerge.foldedMatrix r e A
 
 theorem causalMerge_strict {A : Matrix (Fin s) (Fin s) K}
     (ha : ∀ i j,i≤j → A i j=0) {e : Fin n→Fin s} {r : Fin s→Fin n}
     (order : Monotone e) (previous : ∀ j,e (r j) ≤ j) :
     ∀ i j,i≤j → causalMergeMatrix A e r i j=0 := by
   intro i j ij
+  change (∑ l ∈ CausalStageMerge.fiber r j, A (e i) l) = 0
   apply Finset.sum_eq_zero
   intro l hl
   have eq := (Finset.mem_filter.mp hl).2
@@ -34,16 +36,9 @@ theorem causalMerge_strict {A : Matrix (Fin s) (Fin s) K}
 private theorem causalMerge_mat_value (A : Matrix (Fin s) (Fin s) K) (e : Fin n→Fin s)
     (r : Fin s→Fin n) (v : Fin s→K) (matchV : ∀ j, v (e (r j))=v j) (i : Fin n) :
     mat (causalMergeMatrix A e r) (fun t=>v (e t)) i = mat A v (e i) := by
-  simp only [mat_apply,Matrix.mulVec,dotProduct,causalMergeMatrix]
-  rw [← Finset.sum_fiberwise_of_maps_to (s:=Finset.univ) (t:=Finset.univ) (g:=r)
-    (fun j _=>Finset.mem_univ _) (fun j=>A (e i) j*v j)]
-  apply Finset.sum_congr rfl
-  intro t _
-  rw [Finset.sum_mul]
-  apply Finset.sum_congr rfl
-  intro j hj
-  have eq := (Finset.mem_filter.mp hj).2
-  rw [←eq,matchV]
+  change CausalStageMerge.foldedWeights r (A (e i)) ⬝ᵥ (v ∘ e) = A (e i) ⬝ᵥ v
+  rw [CausalStageMerge.dot_foldedWeights]
+  exact congrArg (fun x => A (e i) ⬝ᵥ x) (funext matchV)
 
 /-- The preserved input budget is q+1 in tree order. At the kept rows
 one additional root application is valid, giving q+2. -/

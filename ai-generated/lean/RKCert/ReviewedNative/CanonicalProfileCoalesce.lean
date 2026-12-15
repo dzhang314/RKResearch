@@ -3,9 +3,7 @@ module
 public import RKCert.ReviewedNative.CausalMerge
 public import RKCert.ReviewedNative.GradedProducts
 public import RKCert.ReviewedNative.NativeCoordinateClassAlgebra
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Data.Fintype.EquivFin
-import Lean.Elab.Tactic.Omega
 
 @[expose] public section
 
@@ -15,7 +13,7 @@ minimality, or uniqueness is asserted in this module. -/
 namespace RKResearch.CanonicalProfile
 
 open RKResearch FiniteRootedTree RKResearch.Certified.Graded
-open RKResearch.Certified.Graded.PhysicalCensus
+open RKResearch.Certified.Graded.PhysicalCensus RKResearch.Certified.CausalStageMerge
 open scoped Classical BigOperators FiniteRootedTree Matrix
 
 noncomputable section
@@ -156,9 +154,9 @@ theorem mem_reachable_iff (v : Fin s → K) :
       funext i
       simp only [f, Finset.sum_apply, Pi.smul_apply, smul_eq_mul, labelSlice_apply, Pi.one_apply]
       rw [Finset.sum_eq_single_of_mem (P.label i) (Finset.mem_univ _)]
-      · simpa only [if_pos rfl, ite_true, mul_one] using agree _ _ (P.label_rep (P.label i))
+      · simpa only [ite_eq_left rfl, ite_true, mul_one] using agree _ _ (P.label_rep (P.label i))
       · intro a _ ne
-        rw [if_neg ne.symm, mul_zero]
+        rw [ite_eq_right ne.symm, mul_zero]
     rwa [eq] at inside
 
 theorem sum_into_class_eq {i j : Fin s} (same : P.label i = P.label j) (a : Fin n) :
@@ -179,46 +177,29 @@ theorem aggregateMatrix_value (i : Fin s) (a : Fin n) :
   exact P.sum_into_class_eq (P.label_rep (P.label i)) a
 
 def aggregateWeight (b : Fin s → K) (a : Fin n) : K :=
-  ∑ i ∈ Finset.univ.filter (fun i => P.label i=a), b i
+  foldedWeights P.label b a
+
+private theorem respects : Respects A P.label P.rep :=
+  fun i a => (P.aggregateMatrix_value i a).symm
+
+theorem Φ_pullback (t : FiniteRootedTree) (i : Fin s) :
+    Φ t P.aggregateMatrix (P.label i) = Φ t A i :=
+  (congrFun (phi_pullback P.respects t) i).symm
 
 theorem Φ_aggregate (t : FiniteRootedTree) :
     Φ t P.aggregateMatrix = fun a => Φ t A (P.rep a) := by
-  refine Φ_causalMerge (A:=A) (e:=P.rep) (r:=P.label) (q:=(t.order : ℕ)) ?_ t (by omega)
-  intro v hv i
-  exact P.agree_of_mem (treeSpace_le_reachable A _ hv) (P.label_rep (P.label i))
-
-theorem Φ_pullback (t : FiniteRootedTree) (i : Fin s) :
-    Φ t P.aggregateMatrix (P.label i) = Φ t A i := by
-  rw [P.Φ_aggregate t]
-  exact (P.label_eq_iff _ _).mp (P.label_rep (P.label i)) t
-
-private theorem aggregate_weight_eval (b : Fin s → K) (v : Fin n → K) :
-    P.aggregateWeight b ⬝ᵥ v = b ⬝ᵥ (fun i => v (P.label i)) := by
-  simp only [aggregateWeight, dotProduct]
-  rw [← Finset.sum_fiberwise_of_maps_to (s:=Finset.univ) (t:=Finset.univ) (g:=P.label)
-    (fun i _ => Finset.mem_univ _) (fun i => b i * v (P.label i))]
-  apply Finset.sum_congr rfl
-  intro a _
-  rw [Finset.sum_mul]
-  apply Finset.sum_congr rfl
-  intro i hi
-  rw [← (Finset.mem_filter.mp hi).2]
+  funext a
+  simpa only [P.label_rep] using P.Φ_pullback t (P.rep a)
 
 /-- Actual raw rooted outputs, not just a finite list of order conditions. -/
 theorem scalar_output (b : Fin s → K) (t : FiniteRootedTree) :
     P.aggregateWeight b ⬝ᵥ Φ t P.aggregateMatrix = b ⬝ᵥ Φ t A := by
-  rw [P.aggregate_weight_eval]
-  exact congrArg (fun v : Fin s → K => b ⬝ᵥ v) (funext (P.Φ_pullback t))
+  change foldedWeights P.label b ⬝ᵥ Φ t (foldedMatrix P.label P.rep A) = _
+  rw [dot_foldedWeights, ← phi_pullback P.respects]
 
 theorem hasOrder_iff (b : Fin s → K) (p : ℕ) :
     HasOrder p P.aggregateMatrix (P.aggregateWeight b) ↔ HasOrder p A b := by
-  constructor
-  · intro h t ht
-    simpa only [P.scalar_output b t] using h t ht
-  · intro h t ht
-    change (t.factorial : K) * (P.aggregateWeight b ⬝ᵥ Φ t P.aggregateMatrix) = 1
-    rw [P.scalar_output b t]
-    exact h t ht
+  simp only [HasOrder, P.scalar_output]
 
 end Partition
 end

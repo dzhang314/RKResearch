@@ -3938,3 +3938,113 @@ finite-pencil guard, only the bounded set of \(\lambda\) for which
 the earliest of the last four nonterminal living stages is quiet
 can remain in this chart. The conclusion transfers to ordered
 fields by §14, and is not a general width-nineteen exclusion.
+
+### The length-three head with eight distinct living clocks
+
+Keep eight distinct living clocks and the last-four activity
+hypothesis. Continue the notation of the preceding argument and
+take \(r=3\). We use the same actual prefix identities and finite
+elimination as §17, after checking the raw support requirements.
+
+**Pole reads and the ordinary reverse tests.** If \(f_p\ne0\),
+at least three supported raws are needed, as in the raw-origin
+pole count. The eleven raws then consist of silent row two, seven
+solitary offpole active labels away from the roots of \(S\), and
+exactly three supported raws. In particular the pole pool is
+nonzero. The same true \(3+3+5\) test as in that count forces the
+contradiction: \(U\) has a nonzero restriction to the three
+supported raws, since clock invariance kills its seven solitary
+offpole active reads and row two alone cannot carry rank two.
+Thus the restrictions of \(h,\sigma,\sigma\odot f\) have a
+common nonzero null vector. Independence of \(h,\sigma\) and
+the two moments of \(f\) give the vanishing pole pool.
+Consequently \(f_p=0\).
+
+Use \(g=S(c)-f\) and the same correction as above:
+\(g_{\rm raw}\) differs from a vector \(n\in U\) only at \(p\).
+At the living pole the corrected axis
+\(e_\ell-(\sigma_\ell/\sigma_p)e_p\) lies in \(E_6\).
+In reverse physical order the contributing reflected clocks
+are \(0,1-\theta,1-y,1-x,1\). For \(Q(0)=0\), \(R_Qe_p=0\)
+since the nonterminal contributors all precede \(p\).
+The \(R_X\) test at the corrected pole axis gives the first
+primitive identity of §17. For the degree-two \(R_Q\), test the
+three \(Y^j g\), \(0\le j\le2\); after subtracting the raw
+correction in \(U\) the \(p\)-entry is also killed. This is
+exactly the weighted Vandermonde test of §17, since the four
+nonterminal contributors are distinct and effective. The
+values of \(F\) at the three reflected interior sites are
+nonzero by the living trace argument above and the reflection
+of \(D_5\). The second reverse identity follows. Finally the
+degree-three \(R_Q\) annihilates the genuine grade-four input
+\(Cg\); this gives (17.2), since its advance at the first
+forward interior \(x\) is exact through grade five.
+If \(J[XS](x)=0\), the right side of (17.2) vanishes and
+the cubic calculation in §§12–13 gives a contradiction.
+Hence \(J[XS](x)\ne0\).
+
+**The actual raw and regular sites.** There are at most two
+supported raws. Otherwise the same eleven-slot census above
+applies. Since the living and latest raw pole values are zero,
+if the other two supported raw values are not both zero the
+\(\sigma f,\sigma f^{\odot 2}\) tests make them equal to a
+common nonzero value, and each of the two \(f\)-value groups
+has zero \(\sigma\)-sum. That nonzero value cannot be
+\(S(\theta)\), since the \(h\)-fit at \(p\) gives \(\nu\ne0\).
+Thus in either case \(h\) is proportional to \(\sigma\)
+within each group by the \(h\)-fit, and the pole pool is zero,
+impossible by the census.
+
+With two supported raws \(p,j\), both \(f\)-reads are zero.
+Their \(h/\sigma\) ratios agree, and the corrected axis
+\(e_j-(\sigma_j/\sigma_p)e_p\) is clock-local in \(N=V\),
+so belongs to \(U\). Together with silent \(e_2\) it spans
+\(U\); no other silent raw axis is possible. With only \(p\)
+supported raw, an additional silent raw \(j\) is necessary:
+otherwise \(n\) is supported just at row two, and is a
+multiple of \(d\). Then \(ACn\in F_3\) vanishes at \(x\)
+and the true grade-five advance of \(Cg\) at \(x\) is zero
+by strictness, contrary to its model \(J[XS](x)\).
+The two silent axes \(e_2,e_j\) then span \(U\).
+
+In either case all rows except \(2,j,p\) and the five living
+contributors are regular: they have the actual fit, zero
+\(d\)-read, and zero \(U\)-read. No two regular raw sites can
+share a clock: their \(h\)-neutral difference is a nonzero
+clock-local vector in \(N=V\), hence in \(U\), which has no
+support there. The first nonorigin living site \(x\) is at
+physical index at least seven, by its normalized order-five
+predecessor tableau (its grade-five read is exact and
+\(x\ne0\)). The second \(y\) is at least row eight. Thus the
+pole and the three living \(S\)-root sites do not occur in
+the first eight rows, and the regular sites in that prefix
+have distinct clocks.
+
+**Apply the actual prefix calculation.** Since only \(Cn\)
+can contribute to the nonzero forward read at \(x\), we have
+\(U\not\subseteq F_4\). The one-mark comparison gives
+\(F_4=\mathbb Kd+fP_1(C)\), with \(F_4\cap U=\mathbb Kd\).
+The dirty support lies in \(\{2,j\}\), and \(Cd,d^{\odot2}\)
+lie on the line of \(d\), so have the same clock and amplitude
+constraints as in §17. The duplicate and first-five arguments
+there now give \(F_3=\langle d,Ad\rangle\) and \(j=4\) or \(5\).
+In the dirty case \(j=5\), the same commuting triangular
+coordinate change transports only the linear prefix identities.
+In the first-eight-row entry to those tests, every row other
+than the origin and \(2,j\) is regular or an effective receiver.
+The sixth-, seventh-, and eighth-row calculations then rule out
+the possible clean receivers using their zero \(F_5\)-reads. This application only needs distinct regular
+clocks through row eight, not at later regular sites.
+
+For the final determinants in the original coordinates,
+subtract \(C^k n\in U\) from \(C^k g\) for \(k=1,2\). The
+inputs have true grade at most five and the only remaining
+raw coordinate may be \(p\), after all five regular prefix
+rows and the first interior \(x\). The advance is zero
+through \(x\), and its true grade-six error fixes the
+\(G=F(c)-e_{19}/(42b_{19})\) coefficient at \(x\).
+This is exactly the determinant construction and derivative
+condition of §17; the same finite cubic replay excludes
+them. Thus eight distinct living stages with all four late
+nonterminal sites active are excluded. A quiet site among
+those four remains a separate condition.

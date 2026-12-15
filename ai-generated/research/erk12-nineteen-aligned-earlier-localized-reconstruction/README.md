@@ -2344,3 +2344,220 @@ exclude four. The finite transfer of §14 applies to the complete
 exclusion over ordered coefficient fields. This is a written proof
 with exact arithmetic replay, not a Lean certificate or a general
 nineteen-stage exclusion.
+
+## 22. Nonzero living reads fit in the latest-clean branch
+
+Keep §§4–6: a real order-twelve explicit tableau of width nineteen
+with earlier localized alignment, pure ranks \((5,7)\), \(\dim L_3=3\),
+latest raw \(\sigma\)-support \(p\) at a clock \(\theta=c_p\ne1\), and
+the resulting genuine sixth spill. Suppose
+\[
+                 d_p=0,\qquad BF_5\ne0,\qquad F_3\not\subset U .
+\]
+Use forward-clock polynomials throughout. For any \(f\in F_3\setminus U\)
+write
+\[
+  F_5=U+wP_{r-1}(C),\quad Bw=hP(C)+\tau\sigma,\qquad
+  f=u_0+R(C)w,\quad h\odot f=h\varphi(C)+\nu\sigma.
+\]
+Then every living read satisfies
+\[
+                           f_i\in\{0,\varphi(c_i)\}.
+\]
+In particular the cubic clean-slot bound applies without assuming
+that \(\sigma\) is entirely raw or adjusting \(f\) by \(d\).
+If \(\sigma\) has a living support position and \(P(\theta)\ne0\),
+the same conclusion holds at the latest raw position \(p\).
+The latter multiplier condition is automatic when \(r=4\).
+This is not an exclusion of every latest-clean placement.
+
+**The available fits.** Section 6 gives at least eleven nonzero
+\(h\)-pools. As in §7, \(BU\) lies in the maximal invariant part of
+\(W\), namely \(\mathbb R\sigma\). The single raw position \(p\) with
+\(\sigma_p\ne0\) already gives \(BU=0\). The mark counts of §7 therefore
+apply: \(P\ne0\), \(\deg P\le4-r\), \(0\ne R\in P_{r-3}\),
+\(r=3,4\), and \(\deg\varphi\le3\). On at least nine distinct offpole
+labels there is a living \(h\)-active slot with \(w_i\ne0\): discard the
+pole and at most one root of \(P\). At such slots \(f_i=\varphi(c_i)\);
+the fit is nonzero as a polynomial since \(R\) is at most affine.
+Interpolation also gives \(F_5\cap\ker B=U\), so \(d\in U\) by §4.
+In particular when \(r=4\), \(U=\mathbb R d\); indeed \(c_2\ne0\)
+since otherwise row two duplicates row one, contrary to the width
+eighteen exclusion. Thus \(d_2=-c_2^2/2\ne0\).
+
+Call a slot silent if \(h_i=\sigma_i=0\). We have
+\(Bd=h\odot d=\sigma\odot d=0\): §4 gives \(Bd=0\) and constancy
+of \(d\) on the support of \(\sigma\), where \(d_p=0\).
+The grade \(2+7\) product and \(E_9=\ker h\) give
+\(h\odot d\in L_4\) as in §8; the nine living labels kill the
+quadratic part, then \(p\) kills the local coefficient.
+Thus every dirty position is raw and silent. Every nonorigin
+silent raw axis belongs to \(E_6=\operatorname{Ann}(W)\);
+it is pure since its origin read and its six ordinary moments
+through degree five are zero. The rank-thirteen restriction of
+\(E_6\) to 1–13 in §5 leaves rank at least twelve on 1–12, so
+[prefix injectivity](../erk12-nineteen-five-pure-localized-spill/README.md#5-a-physical-prefix-sees-every-pure-in-the-aligned-genuine-spill-case)
+puts every such position in 2–12.
+
+**A living misfit would supply the extra pure direction.**
+Suppose instead that \(Q=f\odot(f-\varphi(c))\in F_6\) has
+a nonzero living read. It must be on the support of \(\sigma\):
+elsewhere \(h_i\ne0\) implies the fit, and a silent living slot
+has \(w_i=f_i=0\). Put \(\rho=h_p/\sigma_p\ne0\).
+The raw read of \(Bw\) gives \(\tau=-\rho P(\theta)\). At each
+\(i\in\operatorname{supp}\sigma\),
+\[
+ h_i(f_i-\varphi(\theta))=\nu\sigma_i,\qquad
+ b_i f_i=P(\theta)R(\theta)(h_i-\rho\sigma_i).
+\]
+In particular \(P(\theta)R(\theta)\ne0\). Every supported raw
+has \(h_i=\rho\sigma_i\) and \(f_i=f_p\); a nonzero living
+\(Q_i\) has \(f_i\ne f_p\), since otherwise the first identity
+at \(i,p\) gives the same ratio and hence \(b_if_i=0\).
+
+The nine offpole living labels and \(BU=0\) show that
+\(Q\notin U+wP_r(C)\): the zero reads there would kill the
+multiplier and then all living reads would vanish. Thus
+\[
+                   F_6=U+wP_r(C)+\mathbb R Q .
+\]
+Every living silent slot annihilates \(F_6\). Moreover every
+nonorigin silent raw axis lies in \(U\): it belongs to \(F_6\)
+as proved above, and the nine labels followed by the nonzero
+living \(Q_i\) kill its multiplier and its \(Q\)-coefficient.
+
+No two supported living positions can have equal \(f\)-values.
+They would have equal \(w\)-values, since \(R(\theta)\ne0\),
+and hence equal reads on \(F_6\) and all of
+\(E_6=P_6(c)+F_6\). The difference of their coordinate rows
+would lie in \(W=hP_3+\mathbb R\sigma\) and be supported at
+the pole, so it would be a multiple of \(\sigma\) by the offpole
+labels. That is impossible at the raw \(p\).
+The nonzero living \(Q_i\) therefore gives a singleton among the
+equal-value groups on the support. By the true tests
+\(\sigma\mathbf1=\sigma f=\sigma(f^{\odot2})=0\) and Vandermonde,
+at least four distinct values occur; at least three distinct
+living values differ from \(f_p\). They are all nonzero, since a
+zero value would give \(h_i=\rho\sigma_i\) and \(f_i=f_p\).
+
+**The terminal fixes the fit.** Put
+\(D_5=132X^5-330X^4+300X^3-120X^2+20X-1\) and \(T=XD_5\).
+The [terminal model](../erk12-nineteen-aligned-five-seven-terminal-alias-ranks/README.md#1-two-genuine-zero-numerical-profiles-at-every-new-grade)
+gives \(42b_{19}T(c)-e_{19}\in F_6\). The terminal is living
+and silent, hence exact through grade six; evaluating there gives
+\(42b_{19}=1\). Write
+\[
+       T(c)-e_{19}=u+wS(C)+aQ,\qquad u\in U,\quad\deg S\le r.
+\]
+At the supported living pole positions this gives
+\[
+       T(\theta)=\frac{S(\theta)}{R(\theta)} f_i
+                     +a f_i(f_i-\varphi(\theta)).
+\]
+The three distinct living values force \(a=0\) and
+\(T(\theta)=S(\theta)=0\). The nine offpole labels now give
+the polynomial identity
+\[
+                            \varphi S=R X D_5
+\]
+by interpolation (degrees at most seven). In particular
+\(\deg\varphi\ge2\), and if \(r=3\) it is cubic and divides \(XD_5\).
+
+There is a living silent receiver of clock \(x\notin\{0,1,\theta\}\).
+Otherwise the true quadrature
+\[
+ \int_0^1 \varphi(X)q(X)\,dX
+   =b\big(q(c)\odot(\varphi(c)-f)\big),\qquad \deg q\le8
+\]
+fails for \(q=\varphi X(1-X)(X-\theta)^2\), by strict positivity
+of the integral and the offpole fit. At every such receiver
+\(T(x)=0\), so \(x\) is a root of \(D_5\). Silent living clocks
+are distinct: each such axis lies in \(E_6\), and its model
+agrees with it at all silent living slots. Thus the only silent
+living unit is the terminal.
+
+**Clear actual inputs.** First let \(\varphi\mid XD_5\).
+Use the following mark:
+\[
+ M=\begin{cases}
+     X-\theta & \deg\varphi=3,\quad\varphi(0)=0,\\
+     X(X-\theta)&\text{otherwise}.
+   \end{cases}
+\]
+The actual grade-at-most-five input \(M(C)(\varphi(c)-f)\)
+has model \(M\varphi\). It vanishes at the origin, the pole and
+every \(h\)-active position off the pole. Subtract its literal
+nonorigin silent raw entries along the axes in \(U\subset F_5\).
+At the first living silent receiver off \(\{0,1,\theta\}\) in physical
+order the corrected input is zero on every strict predecessor:
+any silent living zero clock also gives zero since \(f_i=0\) and
+\(M(0)\varphi(0)=0\), and the sole silent living unit is last.
+The exact grade-six read thus gives
+\[
+                         \int_0^x M(X)\varphi(X)\,dX=0 .
+\]
+
+Scale the integrand to monic. All its roots are zero or roots of
+\(D_5\); they are integral at five and the latter all reduce to
+\(3\) since \(D_5\equiv 2(X-3)^5\pmod5\). The receiver reduces to
+\(3\). In the quartic case multiplying the primitive by five and
+reducing gives \(x^5\ne0\). In the quintic case the quartic
+coefficient is the negative sum of three roots of \(D_5\) and
+\(\theta\), hence is \(-9\) or \(-12\) modulo five, again nonzero.
+This contradiction uses no reduction of numerical taps or of the
+tableau.
+
+**Possible affine cancellation.** If \(\varphi\nmid XD_5\), then
+\(r=4\) and the identity forces \(R\) nonconstant,
+\(u_* = \varphi/R\) quadratic and \(u_*\mid XD_5\).
+There must be at least two distinct living silent clocks outside
+\(\{0,1,\theta\}\). If there were just one, say \(x\), the quadrature
+tested against \(X(1-X)(X-\theta)(X-x)P_4\) would make
+\((X-\theta)(X-x)\varphi\) proportional to \(D_5\) by orthogonality,
+contrary to the case.
+
+Now \(P\) is constant. At least ten distinct offpole active labels
+are living. Together with the three nonzero living supported reads
+different from \(f_p\), the raw \(p\), row two, the two interior silent
+receivers, and the terminal, this leaves only one position: the
+origin. Indeed \(f_1=w_1=0\), so it cannot be one of the three
+nonzero reads or an offpole active slot. Thus there is only one
+active position per offpole label and no other active offpole slots.
+These slots fit \(w_i=u_*(c_i)\) except possibly at a root of \(R\).
+The true test
+\[
+         b\big(w\odot(C-\theta I)(u_*(c)-w)\big)=0
+\]
+has cost at most \(5+5\) since \(Cw\in F_5\), and only that possible
+term, where \(b_iw_i(c_i-\theta)\ne0\); hence it fits as well.
+Use the actual input \(C(C-\theta I)(u_*(c)-w)\): its model is
+quartic, and it has grade at most five because \(wP_3(C)\subset F_5\).
+The same raw correction, first exact receiver and quartic primitive
+contradiction apply.
+
+This proves the living assertion. Finally, if \(P(\theta)\ne0\)
+and \(Q_p\ne0\), then \(R(\theta)\ne0\) (constant at length three;
+at length four \((u_0)_p=0\) because \(U=\mathbb R d\)). At any
+living supported peer \(\nu\ne0\) forbids the fitted value, and
+a zero read would give \(h_i=\rho\sigma_i\) and \(f_i=f_p\ne0\).
+Thus a living supported peer is impossible in that case.
+
+**Simultaneous alternatives.** The coefficients \(\varphi_f,\nu_f\)
+in \(h\odot f=h\varphi_f(C)+\nu_f\sigma\) are uniquely determined
+and linear in \(f\in F_3\). For \(f\in F_3\cap U\), the nine living
+labels and \(BU=0\) give \(\varphi_f=0\). If there is a living
+supported peer, that peer gives \(\nu_f=0\), and then \(f_p=0\)
+as well. Thus the asserted products vanish on all of \(F_3\) under
+their respective hypotheses. A vector space cannot be a union
+of two proper linear subspaces. Consequently each living position
+either vanishes on all of \(F_3\) or reads \(\varphi_f(c_i)\) for
+all \(f\). If any living supported peer is nonzero as a functional
+on \(F_3\), the fitted identity there gives \(\nu_f=0\) identically,
+so every \(h\)-active position fits simultaneously, including \(p\).
+With a living supported peer and \(P(\theta)\ne0\), the same
+two-subspace argument at \(p\) gives either \(f_p=0\) identically
+or \(\nu_f=0\) identically. No vanishing of \(\nu_f\) is inferred
+merely from identically zero evaluations.
+
+These written results transfer to ordered fields by the same finite
+real-closed transfer as §14. They are not Lean certificates.

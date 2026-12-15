@@ -1295,3 +1295,83 @@ one sign. The integer interval checks terminate for all twelve
 ordered choices within seventeen bisections in depth. This proves
 the exclusion without treating the sampled values as exact or
 assuming that the leading terms stay nonzero away from the samples.
+
+### The exceptional vertical fibers cannot occur
+
+Still in the grouped sixteen-stage design, suppose
+$g_3=(L\mathbf g)_3=0$. We show that $d_3\ne0$, eliminating the
+six exceptional pairs left by the vertical-fiber check.
+
+By (9), $3d_3=-(b^3-9b^2+18b-6)$. If $d_3=0$, both $M\mathbf d$
+and $XM\mathbf d$ are in $Z$: use $\mathbf g,L\mathbf g$ to clear
+the first two old entries. Hence $M\mathbf d=0$. Now $r=b/3$ in
+$Q=(X-b)(X-r)$, so the first mean gives
+$$
+ 0=3\mu_y Q=(y-b)\bigl(y^2-(b+3)y+b\bigr).
+$$
+Thus we need only the three cubic roots $b$ and two quadratic
+roots $y$ for each. We derive two incompatible equations in $z$.
+
+Write the live sites in order as $y,z,x,w,\ldots,T$, so the last
+four are a permutation of $1,a,b,u$, with $u=V/U$ as in (15).
+Take the terminal equation $F(T)=0$ from (15), using the
+exceptional row built from $H=(X-b)(X-y)$ and $XH$. Its entries
+have degree at most four in $z$ and vanish at $z=b,y$ by equal rows.
+Divide by $(z-b)(z-y)$, nonzero by distinctness.
+
+For the second equation let $B$ be the monic hull of $y,z,x,w$.
+If $b=x$ or $b=w$, we need $D_T(B)=0$: $B(b)=0$, so the same
+correction as in (12) clears the old rows. The remaining means are
+supported on the final two sites and $S-I$ maps them to the last.
+
+**If $b$ is last or penultimate**, put
+$$
+ K\coloneqq(X-b)(X-y)(X-z),\qquad q\coloneqq K-JK,\qquad
+ L_3\coloneqq(X-y)(X-z)(X-x).
+$$
+Use the primitive defect $\mathbf v$ for $K$ from the previous
+penultimate-site argument. It has third old entry $q(b)$ and first
+three means $q(y),q(z),q(x)$; the strict taps multiply zeros.
+Interpolate its first five means by a quartic $R$. Then
+$R=q+\alpha L_3+\beta B$ since $B=(X-w)L_3$. The same correction
+to constant old values works for either last-site choice:
+$$
+ B(b)D_T(R)=(R(b)-q(b))D_T(B).
+$$
+Indeed, the means of $R(\mathbf x)-\mathbf v$ and $B(\mathbf x)$
+are supported on the last one and last two sites, respectively;
+pooling (3) against $X-T$ removes both strict contributions.
+Dividing by $L_3(b)\ne0$ eliminates $\beta$. With
+$A_j(f)\coloneqq\mathcal M(X^j(X-T)f)$, the two clock equations
+and this relation give
+$$
+ \det\begin{pmatrix}
+ A_0(q)&A_0(L_3)&A_0(B)\\
+ A_1(q)&A_1(L_3)&A_1(B)\\
+ (b-w)D_T(q)& bD_T(L_3)-D_T(XL_3)&0
+ \end{pmatrix}=0 .
+$$
+
+**Degree and replay.** Let $e=[T=u]$, $f=[u\in\{x,w\}]$.
+The affine polynomials $U,V$ in $z$ give these denominator
+multipliers and degree bounds:
+$$
+ \begin{array}{c|cc}
+ &\text{multiplier}&\deg_z\text{ at most}\\\hline
+ F(T)/((z-b)(z-y))&U^{2e}&2+2e\\
+ D_T(B)&U^{e+f}&1+e+f\\
+ 3\times3\text{ determinant}&U^{3e+2f}&3+3e+2f
+ \end{array}
+$$
+In the determinant each column has degree at most one in $z$
+before substitution, and each term uses $T$ at most three times
+and either $x$ or $w$ at most twice. The replay interpolates at
+consecutive integers starting at zero, checking all divisions
+there, and takes the Sylvester determinant at these padded degrees.
+A common finite root forces zero even after degree loss. All 108
+determinants have absolute value at least $2^{-127}$, covering six
+pairs, twelve ordered choices of the last two labels per pair, and
+both orders of $x,w$ whenever $b$ is last or penultimate.
+
+Run `python3 -B sdirk16-vertical.py` for the directed interval
+checks. This closes only the exceptional $d_3=0$ fibers.

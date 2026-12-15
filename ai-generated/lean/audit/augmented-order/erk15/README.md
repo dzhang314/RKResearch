@@ -41,4 +41,7 @@ and [typed endpoint](Audit15.log). Both Lean/Mathlib 4.34.1 and 4.36.0
 checked the same sources with warnings treated as errors. The receipt
 marks the unchanged modules carried over from the earlier checked
 batches; the split coverage proofs and final audit were checked afresh.
-This is not a whole-package or 4.37 RC replay.
+A separate, fresh [Lean 4.37.0-rc2 replay](REPLAY-4.37.0-rc2.json)
+checked all 111 steps against the matching Mathlib tag. Every generated
+source hash and output hash, including the typed endpoint, matched the
+record above. This checks the order-15 packet, not the whole package.

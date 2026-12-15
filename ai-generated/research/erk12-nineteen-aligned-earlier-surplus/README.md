@@ -11,8 +11,9 @@ four \(h\)-labels are impossible in every form.
 Five labels are impossible in the cyclic form and the
 rational form with a silent pole. The latter form's
 active pole and the larger/smaller label cases are
-not excluded here. The real unrestricted stage
-interval remains **19–21**.
+not excluded in general. The [unit-pole suffix restriction](#the-active-rational-unit-pole-at-width-nineteen)
+below concerns width nineteen only. The [verified 20-stage witness](../erk12-f9-offmesh-interleaved-repeat-twelve/README.md)
+leaves the unrestricted real interval **19–20**.
 
 Use actual grades equal to rooted size minus one.
 All rows here are on the original strict tableau;
@@ -132,3 +133,59 @@ checks the rank and degree counts on all four stock
 versions. The exact invariance and flag argument
 is written and leaves the remaining early surplus
 geometries open.
+
+## The active rational unit pole at width nineteen
+
+Keep real width nineteen, \((f_5,f_6)=(5,7)\), and the rational
+form above with \(\eta=0\), so \(h=\sigma Y\) in row notation and
+\(W=L_5=\operatorname{Ann}(E_6)=\sigma P_4(Y)\). Suppose some unit
+peer has \(\sigma_i\ne0\). Let \(p\) be the latest such peer and
+\(m\) the number of distinct individually \(h\)-active labels
+strictly after \(p\). Then **\(m\ge3\)**. If \(\dim L_3=2\) and
+\(m=3\), every \(\sigma\)-active unit peer must be living and
+quadratically dirty, and \((\dim E_8,\dim E_9)=(16,17)\).
+This last case is impossible if \(d\) lies in the invariant
+\(F_5\) core, in particular for a single dirty clock.
+
+If \(m\le k+1\), interpolate \(1/y\) on those actual nonunit
+reflected labels by \(q\in P_k\). Then \(r=\sigma-hq(Y)\) is
+supported through \(p\) and \(r_p=\sigma_p\ne0\): at later unit
+peers \(\sigma\) vanishes by the choice of \(p\), and at
+every nonunit peer \(h_i=Y_i\sigma_i\). Normalize \(r_p=1\) and put
+\(D=Ae_p\). At rank-three \(L_3\), an affine \(q\) is enough to
+put \(r\) in \(hP_1+\mathbb R\sigma=L_3\). The [unit-column refund](../../PROOF-CORE.md#refund-a-strict-unit-column-by-paid-contexts)
+with one further context grade applies since \(\ell_2(p)=0\).
+Thus \(m\le2\) is excluded in that rank.
+
+At rank-two \(L_3=hP_1\), for \(m\le3\) a quadratic \(q\) gives
+\(r\in L_4\), and \(L_3e_p=0\). Noninvariance means \(\sigma\) has
+at least six distinct active labels. Hence the rows of \(W\) whose
+first \(j\) clock marks stay in \(W\) are \(\sigma P_{4-j}(Y)\)
+for \(j\le3\): each comparison of degree-at-most-five multipliers
+on six active labels forces its top coefficient to vanish. The
+genuine spread \(\sum_{i=0}^j Y^i E_6\subseteq E_{6+j}\) then gives
+\(\operatorname{Ann}(E_9)\subseteq\sigma P_1(Y)\). The paid product
+\(2+9\) puts \(b\odot d=\sigma(a_0+a_1Y)\) in that space. If
+\(a_0=0\), this row is in \(L_2\) and its advance kills \(e_p\);
+the two-context refund applies. A raw or clean active unit peer
+forces \(a_0=0\) by its literal read. When \(p\) is raw, the edit
+also makes it deletable, contradicting the [real width-eighteen
+floor](../erk12-eighteen-real-coverage-join/PROOF.md) directly.
+
+Therefore avoiding the refund forces \(a_0\ne0\), so every active
+unit read of \(b\odot d\) is nonzero. This row and \(h\) are
+independent in \(\operatorname{Ann}(E_9)\), proving \(\dim E_9=17\).
+The same spread gives \(\dim E_8\ge16\). At rank seventeen it
+would equal \(\operatorname{Ann}(L_3)\); its next clock mark would
+then force \(\dim E_9\ge18\) by noninvariance of \(hP_1\). Thus
+\(\operatorname{Ann}(E_8)=\sigma P_2(Y)\). If \(m\le2\), choose
+\(q\) affine: now \(r\) kills \(E_8\) as well, so one context
+grade again suffices despite \(r\in L_4\), with \(\ell_2(p)=0\).
+This excludes \(m\le2\) also at rank two.
+
+If \(d\) is in the invariant \(F_5\) core, each localized piece
+has a \(B=\operatorname{diag}(b)\)-weighted row in \(W\) by the
+paid \(5+6\) pairing. No nonzero row of \(\sigma P_4\) is
+localized at one clock, since its multiplier would vanish at the
+other five or more active labels. Consequently \(b\odot d=0\),
+leaving no late active unit pole with \(m\le3\) in that core case.

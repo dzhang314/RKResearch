@@ -146,3 +146,49 @@ The forbidden aligned rank-four endpoint is the
 checks the real proof's relevant ordinal and grade budget
 on four stock releases. The exact tableau edits, order
 verification and row-space comparison are written.
+
+## A compensated unit pivot in the aligned two-escape chart
+
+In the [aligned full-spread two-escape \((5,7)\) chart](../erk12-nineteen-aligned-five-seven-two-escape-structure/README.md),
+at most one of the five right-to-left \(L_5\) pivots can have clock
+one. Here a pivot \(p\) means some genuine \(r\in L_5\) is zero after
+\(p\) but has \(r_p\ne0\). This chart has \(E_7=\operatorname{Ann}(L_4)\)
+and local \(L_4\) rank at most one on clock one: \(hP_2(Y)\) there only
+reads the constant mark of \(h\); in the single-clock form
+\(\langle h,g,gY\rangle\), only \(g\) can read that clock.
+
+At a unit pivot \(p\), if \(L_4e_p=0\), the literal \(e_p\) is
+already an actual \(E_7\) column. The
+[paid context refund](../../PROOF-CORE.md#refund-a-strict-unit-column-by-paid-contexts)
+at grade five would contradict the original rank-five \(L_5\).
+Otherwise if two pivots \(p<q\) are at unit, the two nonzero \(L_4\)
+reads are proportional. Choose \(v=e_p-\kappa e_q\) killing \(L_4\),
+so \(v\in E_7\) on the actual unit fibre. Strictness makes \(Av\)
+zero through \(p\), while the earlier pivot row has \(rv=r_p\ne0\).
+The same paid refund applies to this compensated vector, without
+requiring \(bv\ne0\) or assuming it is inert before the edit.
+
+In particular physical 15–18 are four of these pivots. To earn that
+placement, the two-escape ledger gives \(T=e_{19}\in E_6\) with scalar
+model of exact degree six, and \(F_5=\{z\in F_6:Cz\in F_6\}\).
+A proper suffix with \(L_5\)-kernel \(\langle T,v\rangle\), where \(v\)
+is clock-local and \(bv=0\), would have \(v\in E_6\) by \(L_5=\operatorname{Ann}(E_6)\).
+Its anchored model is zero by its neutral ordinary moments, so \(v\) is
+pure and then lies in \(F_5\) by the clock preimage identity. The
+suffix-supported \(E_5\) kernel is exactly \(\mathbb Rv\); the preceding
+prefix would determine all grade-five models with pure rank four,
+contrary to the [dense size-six decoder bound](../erk-dense-width/README.md).
+
+The [two-dimensional suffix no-stall argument](../erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#no-backward-rank-stall-on-a-physical-suffix-in-the-aligned-rank-five-chart)
+therefore applies: equality of successive restricted adjoints gives an
+\(A,Y\)-invariant primal kernel, whose shortest subsuffix of dimension
+two has \(A^2=0\). Alignment and the second primitive give \(bY^2=0\)
+there, so localization gives the forbidden ordinary-neutral second
+direction (subtract a multiple of \(T\) on the unit fibre). All higher
+seeds and marks kill this invariant kernel, and containment of the lower
+adjoint in \(L_5\) makes it exactly the \(L_5\)-kernel. The protected
+second primitive has nonzero 18th read. Successively no-stall gives ranks
+\(1,2,3,4\) on the last \(2,3,4,5\) physical rows for \(L_2,L_3,L_4,L_5\),
+respectively; the same ranks hold upon using \(L_5\) on each suffix
+because its terminal read is zero. Thus at most one of physical 15–18
+is unit. This is a placement restriction, not a width-nineteen exclusion.

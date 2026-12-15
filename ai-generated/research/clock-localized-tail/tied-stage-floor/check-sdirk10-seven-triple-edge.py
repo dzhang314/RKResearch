@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Exclude last-triple row 6 in the seven-clock nowhere-zero SDIRK10 face."""
+"""Seven-clock SDIRK10 triple-edge replay; --interior adds rank-five graph gates."""
 from sympy import symbols, Poly
 from sympy.polys.agca.extensions import MonogenicFiniteExtension as Ext
-from sympy.polys.rings import ring
+from sympy.polys.rings import ring, PolyElement
 from itertools import combinations
+import sys
+
+interior = "--interior" in sys.argv[1:]
 
 b=symbols('u')
 shapes=[
@@ -31,9 +34,11 @@ def run(label,f,initial,p):
                 M[j]=[v*inv for v in M[j]]
                 for i in range(len(M)):
                     if i!=j:
-                        M[i]=[v-M[i][j]*w for v,w in zip(M[i],M[j])]
+                        M[i]=[v-w*M[i][j] for v,w in zip(M[i],M[j])]
             return [r[-1] for r in M]
         def dot(a,c):
+            if any(isinstance(v,PolyElement) for v in list(a)+list(c)):
+                return sum(R(u)*R(v) for u,v in zip(a,c))
             return sum((u*v for u,v in zip(a,c)),zero)
         def e2(x,z):return [one,x,x*x,z]
         def kapa(x):return (x*(-x+2)+1)
@@ -60,6 +65,12 @@ def run(label,f,initial,p):
                 one/(s-x)
             z4=-delta(s,zero)/(delta(s,one)-delta(s,zero))
             t5=s
+            if interior:
+                reg=lambda var: var*f[1]+var*var*f[2]+f[0]
+                ng=delta(X,reg(X))
+                h0=X*(X-u)*(X-2*u)
+                quo,rem=ng.div(h0)
+                assert not rem and quo.degree()==0 and quo
         else:
             s0=xs[initial]
             assert delta(s0,one)!=delta(s0,zero)
@@ -78,6 +89,8 @@ def run(label,f,initial,p):
             one/((s-xs[ii])*(s-xs[jj]))
             z4=q(s+one)*scale
             t5=s0
+            reg=lambda var:q(var+one)*scale
+            h0=(X-xs[ii])*(X-xs[jj])*(X-s)
         assert z4 and z4-dot(f,[one,s,s*s])
         x4=xs+[s];z4s=zs+[z4]
         E2=[e2(x,z) for x,z in zip(x4,z4s)]
@@ -90,6 +103,18 @@ def run(label,f,initial,p):
         def err(t,z):
             row=solve(list(map(list,zip(*E2))),low(t,z))
             return dot(row,p1)-J3(t)-z*dot(A,e2(t,z)), dot(row,p2)-z*dot(B,e2(t,z))
+        if interior:
+            rz=reg(X)
+            tapes=solve(list(map(list,zip(*E2))),low(X,rz))
+            Err=[dot(tapes,p1)-J3(X)-rz*dot(e2(X,rz),A),
+                 dot(tapes,p2)-rz*dot(e2(X,rz),B)]
+            ee=[]
+            for F0 in Err:
+                D0,mm=F0.div(h0)
+                assert not mm and D0.degree()<=1
+                ee.append(D0)
+            det=ee[0].get((1,),zero)*ee[1].get((0,),zero)-ee[0].get((0,),zero)*ee[1].get((1,),zero)
+            assert det
         vals=[err(t5,K(i)) for i in (0,1,2)]
         co1=solve([[K(i*i),K(i),one] for i in (0,1,2)],[q for q,r in vals])
         co2=solve([[K(i*i),K(i),one] for i in (0,1,2)],[r for q,r in vals])
@@ -119,6 +144,30 @@ def run(label,f,initial,p):
             except StopIteration:
                 continue
         assert picked
+        if interior:
+            oo=o3(X,rz)
+            n6r=solve(picked,[oo[i] for i in ids])
+            # E3's unique omitted direction (X-s)(Z-f) vanishes
+            # on the regular graph, so E3 interpolation there is exact.
+            exprs=[([x**4 for x in Xs],(X**5+1)*(one/K(5))-X**4),
+                   ([x*x*z for x,z in zip(Xs,Zs)],R.zero),
+                   ([z*z for z in Zs],R.zero)]
+            rr=[]
+            for vals,model in exprs:
+                nv=[(dot(n,vals)-model.evaluate(X,x))/z for n,x,z in zip(N+[nn5],Xs,Zs)]
+                cc=solve(list(map(list,zip(*picked))),nv)
+                zterm=[e3(X,rz)[i] for i in ids]
+                err6=dot(n6r,vals)-model-rz*dot(zterm,cc)
+                out,rem=err6.div(h0)
+                assert not rem and out.degree()<=2
+                rr.append(out)
+            def gcd(f,g):
+                while g:
+                    g=g*(one/g.LC)
+                    f,g=g,f.rem(g)
+                return f*(one/f.LC)
+            assert rr[1].degree()==rr[2].degree()==2
+            assert gcd(rr[1],rr[2]).degree()==0
         j4=(s**5+1)/K(5)-s**4
         hh=[([x**4 for x in Xs],j4),
             ([x*x*z for x,z in zip(Xs,Zs)],zero),
@@ -148,3 +197,5 @@ for (name,F,slot), p, expect in zip(shapes,
     got=run(name,F,slot,p)
     assert got==expect
     print(name, 'mod', p, ':', got)
+if interior:
+    print('rank-five regular graph gates: all fifth determinants units; both sixth residual pairs coprime')

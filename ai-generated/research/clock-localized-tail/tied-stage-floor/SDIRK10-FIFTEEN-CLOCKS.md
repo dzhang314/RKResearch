@@ -335,3 +335,111 @@ multiplicities. The bound there is \(16-i_1\ge7\), hence
 \(i_1\le9\).
 
 Exact replay: run `python3 -B check-sdirk10-seven-triple-edge.py` in this directory.
+
+## 5. Both regular end banks have full quadratic rank
+
+In the same seven-clock nowhere-zero chart of §4, the actual
+regular rows before the last triple, and those after the first
+triple, each have rank four on \(1,c,c^2,g\). Equivalently
+the actual prefix through the last triple has \(E_3\)-rank
+six in both chronologies. This restricts the interior without
+excluding the seven-clock face.
+
+A grade-three polynomial \(f_3(c)+gL_1(c)\) vanishing on the
+full triple at \(a\) has \(f_3(a)=L_1(a)=0\), so it is
+\((c-a)\) times a grade-two polynomial. On the regular
+rows that multiplier never vanishes. Thus a grade-three
+relation on the literal prefix through its last triple is
+exactly a grade-two relation on its regular rows.
+
+### The rank-five graph persists to every row of that prefix
+
+The earlier virtual point through grade five gives
+\(\operatorname{rank}E_3\ge5\) on the prefix. If it has rank
+five, its unique cubic relation is the same
+\((c-a)[c^2-4ac/5+a^2/10+\nu g]=0\) as at the edge.
+This uses the virtual read to the same cutoff, not the
+assumption that the cutoff is row six. In the normalized
+variables \(X=c/\gamma-1\), \(Z=2g/\gamma^2\), \(t=a/\gamma\),
+all its regular rows obey
+\[
+ Q_t(1+X)+\nu' Z=0,\qquad Q_t(Y)=Y^2-4tY/5+t^2/10 .
+\]
+The coefficient \(\nu'\) cannot vanish. Otherwise its
+regular clock labels lie in the two roots of \(Q_t\); the
+three distinct opening clocks in physical units must
+then be \(a,a(4-\sqrt6)/10,a(4+\sqrt6)/10\).
+Those three are not arithmetic in any order; a star would
+make the first clock their sum divided by five, \(9a/25\),
+which is not in the set. In particular there is no
+complete regular double label in a rank-five prefix, as
+two different defects at the same regular clock would
+force \(\nu'=0\). Write \(Z=q(X)\) for the quadratic graph.
+The same finite opening families from §4 are
+now forced, regardless of where the last triple lies.
+
+### The regular graph cannot supply a new fifth or sixth row
+
+With an initial triple, the fourth row is regular and
+determined by the exact graph and the \(N\Delta\) equation
+of §4. Without an initial triple, the first
+three regular pairs interpolate the graph \(f=q\) and the
+opening is arithmetic. Substitution into the genuine
+\(N\Delta\), \(\Delta=Z-f(X)\), has the factorization
+\[
+ (N\Delta)(X,f(X))
+   =\text{nonzero constant in }u\cdot X(X-u)(X-2u).
+\]
+Indeed the constant is
+\(-2u^3(u-2)(u-1)^2/[3(u^2-2u-1)D^2]\), with
+\(D=u^3-4u^2-u+2\); all factors are guarded by
+\(u,h,D\ne0\) and nonzero leading coefficient of \(f\).
+All three clock roots are old pairs, so the fourth row
+must then be the first triple and is determined. In both
+situations the actual first four have the three known
+regular graph pairs and one triple pair, and \(E_2\) has
+rank four.
+
+At a possible regular fifth row, insert \(Z=q(X)\) into the
+two genuine grade-three primitive discrepancies from the
+edge proof. The strict tap solve from \(E_2\) is affine in
+its low read data, and the two comparisons have degree at
+most four in \(X\). Each vanishes at the three known
+regular clocks: the graph gives their exact old pair, the
+old strict taps padded by zeros are the unique low solve,
+and give the correct higher outputs. Divide by that exact
+three-clock hull. The two remaining linears have nonzero
+determinant in every indicated fixed residue factor.
+Thus a regular fifth row is impossible. The existing
+triple fifth-row comparison then excludes all initial-triple
+families; in the no-initial-triple family it fixes the
+second triple defect at row five. The existing triple
+sixth-row comparison forbids a third triple there.
+
+For a regular sixth row in that last family, the first
+five have \(E_3\)-rank five, using the checked five-input
+minor. The omitted polynomial direction is exactly
+\((X-(t-1))(Z-q(X))\), so every \(E_3\) correction whose
+values were read on the first five has a unique induced
+evaluation on the entire regular graph. Solve the actual
+sixth strict taps from the five fixed grade-three reads.
+Apply \(F_5=ZE_3\) to the grade-four inputs \(X^2Z,Z^2\).
+Their discrepancies on the graph have degree at most
+five; again both vanish at the same three exact old
+regular clocks. After dividing by their hull, the
+remaining two quadratics keep degree two and are coprime
+in both fixed mod-19 factors. So a regular sixth row is
+also impossible. All first six rows would have to be in
+the graph-or-triple prefix, by the timing bound of §4.
+This contradicts rank five. No new free normalized
+clock or defect was reduced to a residue field.
+
+The signed-weight transpose applies just as in the edge
+proof. For example if the last triple is at row seven,
+its four regular predecessors must have at least three
+numerical labels; four different labels cannot all lie
+on one quadratic defect graph. The corresponding rear
+condition holds at first triple row nine.
+
+Exact replay: run `python3 -B check-sdirk10-seven-triple-edge.py --interior`
+from this directory. The default run remains the boundary check of §4.

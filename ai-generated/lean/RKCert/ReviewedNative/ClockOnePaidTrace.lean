@@ -1,6 +1,6 @@
 module
 
-public import RKCert.ReviewedNative.GradedProducts
+public import RKCert.ReviewedNative.GradedPolynomialPairing
 public import RKCert.ReviewedNative.PolynomialStageSeparation
 public import RKCert.ReviewedNative.RowAnnihilator
 public import Mathlib.Algebra.Polynomial.OfFn
@@ -125,24 +125,10 @@ theorem clock_one_coordinate_paid_trace
   have XRd : (X*R).natDegree ≤ n+1 := by
     have d := natDegree_mul_le_of_le (show (X : K[X]).natDegree ≤ 1 from natDegree_X.le) Rd
     omega
-  have prodD := natDegree_mul_le_of_le XRd Hd
-  have z : f * evalNodes A H ∈ zeroSpace A (n+1+n) :=
-    zeroSpace_mul_treeSpace ho (by omega) hf (evalNodes_mem_treeSpace A H Hd)
-  have f0 : probe A b 0 (f * evalNodes A H) = 0 :=
-    probe_zeroSpace (k := 0) ho (by omega) z
-  have m := probe_evalNodes ho (X*R*H) 0 (by omega)
-  have vmul : evalNodes A (X*R*H) = evalNodes A (X*R) * evalNodes A H := by
-    ext r
-    simp only [evalNodes_apply, eval_mul, Pi.mul_apply]
-  have e : coordinate (K := K) i * evalNodes A H =
-      evalNodes A (X*R*H) + f * evalNodes A H := by
-    rw [← eq', add_mul, vmul]
-  calc
-    clockOneUnitMass (X*R*H) = probe A b 0 (evalNodes A (X*R*H)) := by
-      simpa only [clockOneUnitMass_apply, pow_zero, one_mul] using m.symm
-    _ = probe A b 0 (coordinate (K := K) i * evalNodes A H) := by
-      rw [e, map_add, f0, add_zero]
-    _ = b i * H.eval 1 := by rw [probe_coordinate_polynomial, one]
+  have model : coordinate (K := K) i - evalNodes A (X*R) ∈ zeroSpace A (n+1) := by
+    rwa [← eq', add_sub_cancel_left]
+  rw [clockOneUnitMass_apply, ← row_mul_evalNodes_eq_primitive ho XRd model (by omega)]
+  simpa only [probe, pow_zero, mul_one, one] using probe_coordinate_polynomial (A := A) (b := b) i H
 
 end
 end RKResearch.Certified.Graded.Reverse

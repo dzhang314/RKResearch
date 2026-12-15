@@ -14,6 +14,10 @@ exact arithmetic, not a Lean stage certificate; other
 width-20 cells remain, and the unrestricted real interval
 is still 20–21.
 
+The same fixed norm also excludes \(r_8=14\) when the numerical
+\(wH\)-pools are live and the eighth square \(v^2\) has zero scalar
+part (§4). This does not address the other rank-14 cases.
+
 ## 1. The fourth square selects one physical block
 
 Use the [two-terminal ranks](DIRK14-TWO-TERMINAL-ROWS.md),
@@ -400,3 +404,173 @@ zero would make the full product zero. No moving
 clock or tableau row is reduced modulo a prime.
 This excludes proper \(\rho\) and completes the
 announced saturated subcell exclusion.
+
+## 4. The rank-14 scalar-free square with live weighted pools
+
+Keep \(t=18,\ z=1,\ f_5=4,\ k=2\) in the same normalized
+real terminal-one \(C(2)\) chart. This separate subcell assumes
+\(r_8=14\), a numerical \(wH\)-pool vector not identically zero,
+and zero scalar part of \(v^2\) in \(E_8=W_8\).
+It uses the same five factor tests, including a simple pole at
+which the first head moment vanishes.
+
+**Fourth space and square.** Here \(M_5=V+q\mathcal P_1\).
+If \(M_4\) has a \(q\)-part, the fourth-square shift argument
+of §1 applies because \(v^2\in X\) already. It gives a genuine
+grade-four clean contrast with model \(R\), \(\deg R\le4\);
+the live pools give at least eleven active labels, so \(LG=SR\)
+identically and the same fixed first-clean test is contradictory.
+Thus \(M_4=V\) by strict growth. The genuine pairings of
+\(wH,CwH\) with \(E_8\) put both in \(M_5\), using
+\(H,CH,C^2H\in F_5\) and the injective lifts through \(F_7\).
+Comparison of the two affine multipliers modulo \(V\) gives
+\(wH\equiv k_0q\bmod V\) with \(k_0\ne0\).
+With \(wT\in M_3\), the live Gram and clean-indicator arguments
+of §1 give radical \(\mathbb RT\) on \(X\), \(F_6^\perp=E_6\)
+there, and no unmasked row at clock 1. A clean indicator at a
+clock with at most one nonzero unmasked amplitude again has
+fixed mass \(\omega_r\) and its degree-six \(G\)-cardinal model.
+
+The scalar-free square is \(v^2=H R_5(c)\), \(\deg R_5\le5\)
+(the mask coefficient is zero). Hence \(L^2H=R_5(c)\) on
+active rows and \(L^2G=SR_5\) by at least eleven reads.
+For the active hull \(K\) of degree \(m\), the numerical pools
+\(\mu=wH,\eta=wH^2\) have numerators \(U_\mu,U_\eta\) over
+\(K'\), of degrees \(\le m-11,\le m-8\), respectively.
+The moments of \(\mu\) vanish through nine. Those of \(\eta\)
+vanish through six: split \(j=i+i'\) with \(i,i'\le3\) and
+pair \(Hc^i,Hc^{i'}\in F_6\) against \(w\) at weighted total
+grade at most thirteen. The pool identity \(S\eta=G\mu\)
+gives \(S U_\eta=G U_\mu\) identically, and thus
+\(L^2 U_\eta=R_5 U_\mu\).
+
+* For \(L=1\), \(\deg R_5\le4\) gives the fixed clean
+  contradiction with model \(R_5\). Otherwise set
+  \(P=F=R_5,\ D=1\), a quintic divisor model.
+* For affine \(L\) coprime to \(R_5\), set \(P=F=R_5,\ D=L^2\).
+  Here \(P\mid G\) is quintic and the zero of \(L\) is
+  inactive. In these first two regular cases set \(s=0\)
+  and \(D_{\rm in}=D\).
+* If \(L^2\mid R_5\), set \(P=R_5/L^2\mid G\), cubic.
+  The contrast \((C-\lambda)(P(c)-H-P(\tau)T)\), with
+  \(\lambda\) the root of \(L\), clears its only exception.
+  Its first two clock multiples are in \(E_5,E_6\);
+  the affine-times-cubic fixed first-clean test excludes it.
+* If \(L\mid R_5\) simply, set \(P=R_5/L\mid G,\ D=L\),
+  \(F=LP,\ D_{\rm in}=L^2,\ s=1\). Here \(P\) is a quartic
+  coprime to \(L\). If \(\lambda\) is inactive or zero,
+  the fixed test on \(P(c)-v-P(\tau)T\) applies (the clock
+  multiples clear the zero exception). Thus \(\lambda\) is
+  proper and active; \(S(\lambda)=0\) gives \(G(\lambda)=0\).
+
+In the remaining cases \(H=P/D\) on regular active rows and
+\(U_\mu=D U_0,\ U_\eta=P U_0\). At the optional pole
+\(\mu_\lambda=0\); a single nonzero amplitude there would
+have zero class mass and a radical indicator outside the
+mask. So there are at least two distinct nonzero amplitudes
+there (a clean amplitude is not excluded).
+The degree bounds give \(m\ge13-s\). The genuine grade-five
+contrast
+\[
+             \Theta=F(c)-D_{\rm in}(C)H-F(\tau)T
+\]
+is clean-only, clearing the whole pole. Pairing \(C\Theta\)
+with \(wF(c)\) gives \(\int x(1-x)F(x)^2\,dx>0\), so some
+proper clean label \(a\) reads nonzero. In the rank-sixteen
+local trace there are one mask, \(m\) head directions, extra
+clean units at 0 and \(a\), and one more direction at the
+optional pole. Hence \(m=13-s\), and there are no additional
+clean classes outside that pole. The clean indicators at 0
+and \(a\) have their fixed scalar cardinal models, so the
+scalar part of \(\Theta\) vanishes at the other five proper
+nodes. Take \(F\) monic by rescaling \(H,v\) together (and
+rescale the fitted \(P,R_5\) accordingly). Thus \(F\) is the
+same fixed quintic as in §2, and \(U_0=\kappa\ne0\) is constant.
+
+**Transfer of the two physical fits.** Outside the fixed
+nodes the weighted masses are exactly the residues of
+\(\kappa D^2/(P K)\), since \(\mu_r=\kappa D(r)/K'(r)\).
+The degree gap is at least fourteen, including the numerator
+\(L^4\) when \(D=L^2\). Adding those residues to the fixed
+weighted Lobatto rule reproduces all masses by moments
+through twelve on the seven fixed nodes. The roots of \(P\)
+are disjoint from \(K\) and have zero actual pooled \(w\)
+(including the mask, which has zero \(w\)-sum). Therefore
+\[
+ \frac{\kappa D(r)^2}{P'(r)K(r)}=-\omega_r\quad(P(r)=0).
+\]
+At the simple pole the prospective Cauchy pole is removable:
+\(\chi_\lambda=\omega_\lambda,\ \mu_\lambda=0,\
+\eta_\lambda=\kappa P(\lambda)/K'(\lambda)\ne0\).
+
+Use \(T_0,S_0\) from §2; the first clean \(a\) row again has
+actual \(\delta=T_0(a)/(aF(a))\ne0\).
+If the pole exists, an unmasked pole row precedes it:
+otherwise the grade-five \(C(P(c)-v-P(\tau)T)\) first reads
+nonzero there and its grade-seven commutator forces
+\(\delta=0\). Earlier unmasked pole rows read
+\(T_0(\lambda)+H_e U_4(\lambda)=0\) on the strict zero
+prefix of \(A(C\Theta)\), so have one amplitude \(H_e\ne0\)
+and the first different amplitude \(H_l\) occurs later.
+
+Project reverse by sums on \((c,T,H)\)-classes at their
+earliest forward reps, keeping clean and active amplitudes
+at the same \(a\) separate. At the pole preserve \(1,H\)
+using the two actual pivots \(H_e,H_l\), with the mask still
+separate. This is causal: before the second pivot the
+unmasked pole block has only the first amplitude. Then
+\(\ker\pi=V,\ B=\pi b,\ W=\pi(wH)\) as in §2. On regular
+heads \(W_i=(1-r)H_i B_i\) by class summation. The pole reads
+\[
+ (1-\lambda)\sum B_i=\omega_\lambda,\qquad
+ (1-\lambda)\sum H_iB_i=\sum W_i=0,\qquad
+ \sum H_iW_i=\eta_\lambda
+\]
+give \(B_l/(H_e W_l)=-\beta_\lambda^0/\eta_\lambda\);
+\(W_l\ne0\) even if the later pivot is clean.
+
+With the earlier/later regular head hulls \(\Omega,\Lambda\)
+and \(j=\deg\Omega\), the fits of §2 are again
+\[
+ D T_0+P U_4=\Omega A_*,\qquad
+ D S_0/(1-x)+P R_3=\Lambda B_*,
+ \qquad
+ \deg A_*\le9-s-j,\quad \deg B_*\le j+s-5 .
+\]
+The reverse input is now \(\pi(w\Theta)=\pi((1-c)bF)-D_{\rm in}W\);
+the mask projects to zero. The scalar degree-six discrepancy
+is padded \(M_7\); the degree-two head multiplier on
+\(wH\equiv k_0q\bmod V\) is in \(M_6\) and advances to
+\(M_7\), as do insertion corrections from \(V\subset M_6\).
+Thus the true reverse output is \(BS_0+W R_3\), vanishing
+at the later heads (the literal origin column is zero).
+At roots of \(P\), the pooled residue gives the same product
+\(\kappa A_* B_*=-\beta_r^0 F'(r)T_0(r)S_0(r)\).
+At the pole the two numerators are \(-P T_0/H_e\) and
+\(-P B_l S_0/W_l\); the actual pivot ratio,
+\(K'(\lambda)=\Omega(\lambda)\Lambda(\lambda)\), and
+\(F'(\lambda)=P(\lambda)\) give exactly the same product.
+So \(\kappa A_*B_*=F_a\) of §2.
+
+**Reuse of the five tests.** For \(j=5-s,6-s,7-s\), the
+anchored interpolation of §3 still pays
+\(U=(DR-\Omega)/P\) of degree at most two, including \(D=L^2\).
+At the earlier pole the numerator \(-P T_0/H_e\) gives
+\(U(\lambda)=R(\lambda)/H_e\) from the same fit.
+Thus the commutator at the nonzero clean diagonal forces
+\(R(a)=0\), failing the same degree \(4,3,2\) divisor tests.
+For \(j=8-s,9-s\), the pure eighth commutator on \(C\Theta\)
+has only the scalar line \(H_8\) on clean rows, with nonzero
+coefficient as in §3 (there is no extra column in \(E_8\)).
+Normalize it to one and use its earlier zeros for
+\(D H_8+P U_5=\Omega C_*\), \(\deg C_*\le10-s-j\le2\).
+At the roots of \(P\), \(C_*T_0=A_*H_8\).
+Take these four roots if \(s=1\), or omit any one of the
+five roots of \(P=F\) if \(s=0\); each is an actual choice of
+omitted root in the existing norm. The third divided
+difference contradicts the same linear or constant factor
+test. No new replay is needed.
+
+This excludes only the rank-14 live-pool, scalar-free square.
+The rank-14 zero-pool and nonzero scalar-part cases are
+not excluded here.

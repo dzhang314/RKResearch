@@ -539,15 +539,23 @@ passes on Lean 4.34.1 and 4.36.0.
 
 ### A zero row and one binary fork replace the clock caps
 
-**Written result.** A DIRK tableau of word order \(256\) with at most
+**Result.** A DIRK tableau of word order \(256\) with at most
 \(78\) zero diagonals and a zero row needs at least \(3{,}828\) stages
 if it satisfies the cleared tree conditions through order \(196\)
 for trees in which every vertex has at most one nonleaf child, except
 that one vertex may have exactly two. Any vertex may have leaf children.
 In particular, ordinary order \(256\) suffices. No
 restriction on the clocks, their ordering, or their repetitions is
-needed. This is a different hypothesis from the Lean-certified clock
-caps.
+needed. This is a different hypothesis from the clock caps.
+
+The [native endpoint audit](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean)
+now checks the bound for a **zero first row** or cleared \(C(2)\),
+with at most 78 zero diagonals over a field or 78 nonunit diagonals
+over a nonzero commutative unital ring. The native fork family consists
+of one root join of two word trees followed by unary roots and leaf
+attachments. The full tree-shape hypothesis above includes these tests.
+Relabelling an arbitrary zero row to the first position is still a
+written step.
 
 Move the zero row first by simultaneously permuting the stages and
 output weights. This preserves lower triangularity: the zero row has
@@ -582,8 +590,9 @@ and a leaf attachment. The resulting conditions have order at most
 On the same audited path above, the reverse-heavy starts are
 \((\ell,h)=(5+4r,125-2r)\), \(0\le r\le10\). The additional tree
 orders are therefore \(136+6r\), at most \(196\). All other moves and
-the middle rank bound are unchanged. This argument reuses the existing path
-receipt; the new tree-to-rank step is not yet certified in Lean.
+the middle rank bound are unchanged. The native proof reuses the same
+path receipt: its minimum reverse grade of 105 is a numerical budget
+guard, not a bound on clock counts.
 
 The tall word of order \(256\) makes \(256!\) a unit, so the formal
 moments and Hilbert tests above work in every admissible field.

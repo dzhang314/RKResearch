@@ -188,6 +188,19 @@ theorem HasACWordOrder.complementary_two_grade_step_of_zero_first_row [NeZero s]
   complementary_two_grade_step_of_zero_sites ho (by omega)
     (ho.complementary_zero_sites_of_zero_first_row ha first less pay)
 
+/-- The literal zero first row and one paid root join pay the
+critical step with larger reverse grade. -/
+theorem HasACWordOrder.complementary_two_grade_step_of_reverse_zero_first_row_fork [NeZero s]
+    (ho : HasACWordOrder p A b) {q : ℕ} (fork : HasACWordForkOrder q A b)
+    (ha : A.IsLowerTriangular) (first : ∀ j, A 0 j = 0)
+    (positive : 1 ≤ h) (less : h < ℓ) (pay : h+2*ℓ+1 ≤ p) (forkPay : 2*h+ℓ+1 ≤ q) :
+    finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
+      finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
+        (zeroDiagonalSites A Finset.univ).card :=
+  complementary_two_grade_step_of_zero_sites ho (by omega)
+    (ho.complementary_zero_sites_of_reverse_zero_first_row_fork fork ha first positive less
+      (by omega) (by omega))
+
 /-- A cap on distinct off-endpoint suffix clocks pays a forward-larger pair. -/
 theorem HasACWordOrder.complementary_two_grade_step_of_forward_endpoint_tail
     (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)

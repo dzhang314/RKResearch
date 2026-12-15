@@ -79,3 +79,66 @@
 '_private.AuditEndpointComplementaryPath.0.order256_nonunit78_endpoint_tail' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+@HasACWordOrder.complementary_two_grade_step_of_reverse_zero_first_row_fork : ∀ {K : Type u_1} [inst : Field K]
+  {s h ℓ p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} [inst_1 : NeZero s],
+  HasACWordOrder p A b →
+    ∀ {q : ℕ},
+      HasACWordForkOrder q A b →
+        A.IsLowerTriangular →
+          (∀ (j : Fin s), A 0 j = 0) →
+            1 ≤ h →
+              h < ℓ →
+                h + 2 * ℓ + 1 ≤ p →
+                  2 * h + ℓ + 1 ≤ q →
+                    Module.finrank K ↥(acWordZeroSpace A h) + Module.finrank K ↥(reverseWordDefect A b ℓ) + h + ℓ + 2 ≤
+                      Module.finrank K ↥(acWordZeroSpace A (h + 2)) +
+                          Module.finrank K ↥(reverseWordDefect A b (ℓ + 2)) +
+                        (zeroDiagonalSites A Finset.univ).card
+@HasACWordOrder.dirk_stages_of_fork_complementary_path : ∀ {K : Type u_1} [inst : Field K] {p s z : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} [inst_1 : NeZero s],
+  HasACWordOrder p A b →
+    ∀ {q : ℕ},
+      HasACWordForkOrder q A b →
+        A.IsLowerTriangular →
+          4 ≤ p →
+            (zeroDiagonalSites A Finset.univ).card ≤ z →
+              (∀ (j : Fin s), A 0 j = 0) →
+                ∀ {forwardMin reverseMin : ℕ},
+                  2 * p ≤ q + 3 * reverseMin + 1 →
+                    ∀ {moves : List DirkChargeMove} {g : ℕ},
+                      endpointTailComplementaryPathCredit p z forwardMin reverseMin moves 2 ((p - 1) / 2) = some g →
+                        (p - 1) / 2 + 2 + g ≤ s
+@HasACWordOrder.dirk_stages_of_fork_complementary_path_ring : ∀ {p s z : ℕ} {R : Type u_1} [inst : CommRing R]
+  [Nontrivial R] {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R} [inst_2 : NeZero s],
+  HasACWordOrder p A b →
+    ∀ {q : ℕ},
+      HasACWordForkOrder q A b →
+        A.IsLowerTriangular →
+          4 ≤ p →
+            ∀ (S : Finset (Fin s)),
+              (∀ i ∉ S, IsUnit (A i i)) →
+                S.card ≤ z →
+                  (∀ (j : Fin s), A 0 j = 0) ∨ RKResearch.monomialStageDefect A 1 = 0 →
+                    ∀ {forwardMin reverseMin : ℕ},
+                      2 * p ≤ q + 3 * reverseMin + 1 →
+                        ∀ {moves : List DirkChargeMove} {g : ℕ},
+                          endpointTailComplementaryPathCredit p z forwardMin reverseMin moves 2 ((p - 1) / 2) = some g →
+                            (p - 1) / 2 + 2 + g ≤ s
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_zero_sites_of_reverse_zero_first_row_fork' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stages_of_fork_complementary_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stages_of_fork_complementary_path_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditEndpointComplementaryPath.0.order256_z78_zero_first_row_fork' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditEndpointComplementaryPath.0.order256_nonunit78_zero_first_row_fork' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditEndpointComplementaryPath.0.order256_nonunit78_C2_fork' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

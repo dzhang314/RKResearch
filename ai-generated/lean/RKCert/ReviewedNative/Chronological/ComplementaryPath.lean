@@ -92,6 +92,7 @@ end RKResearch.Certified.Graded.Chronological
 namespace RKResearch.Certified.Graded
 
 open Chronological Module
+open scoped Matrix
 
 variable {K : Type*} [Field K] {p s z : ℕ}
     {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
@@ -275,6 +276,25 @@ theorem HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path
         ho.complementary_two_grade_step_of_reverse_endpoint_tail ha positive less pay
           (fun i explicit clock => (reverse i explicit clock).trans room))) verify
 
+/-- Reuse the endpoint replay as a numerical guard, not a hypothesis on
+the tableau's clocks. The minimum reverse grade caps the paid tree size. -/
+theorem HasACWordOrder.dirk_stages_of_fork_complementary_path [NeZero s]
+    (ho : HasACWordOrder p A b) {q : ℕ} (fork : HasACWordForkOrder q A b)
+    (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
+    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) (first : ∀ j, A 0 j = 0)
+    {forwardMin reverseMin : ℕ} (forkPay : 2*p ≤ q+3*reverseMin+1)
+    {moves : List DirkChargeMove} {g : ℕ}
+    (verify : endpointTailComplementaryPathCredit p z forwardMin reverseMin
+      moves 2 ((p-1)/2) = some g) :
+    (p-1)/2+2+g ≤ s :=
+  stages_of_complementary_path_with ho ha hp hz (endpointPathExtraWith p z forwardMin reverseMin)
+    (endpoint_extra_gain hz
+      (fun positive less pay _ =>
+        ho.complementary_two_grade_step_of_zero_first_row ha first positive less pay)
+      (fun {i r} positive less pay minimum =>
+        ho.complementary_two_grade_step_of_reverse_zero_first_row_fork fork ha first positive less
+          pay (by omega))) verify
+
 private theorem endpoint_clock_map {R L : Type*} [CommSemiring R] [CommSemiring L]
     {A : Matrix (Fin s) (Fin s) R} (f : R →+* L) (i : Fin s) :
     nodes (A.map f) i = f (nodes A i) := by
@@ -364,6 +384,39 @@ theorem HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path_ring
     rw [direct]
     exact unit_guarded_endpoint_tail_map f (nodes A) (fun i j => j < i) reverse i diag
       (by rw [← direct]; exact clock)
+
+/-- Descent needs only the square of the first diagonal to vanish.
+This follows from a literal zero first row or from cleared C(2). -/
+theorem HasACWordOrder.dirk_stages_of_fork_complementary_path_ring [NeZero s]
+    (ho : HasACWordOrder p A b) {q : ℕ} (fork : HasACWordForkOrder q A b)
+    (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
+    (S : Finset (Fin s)) (units : ∀ i ∉ S, IsUnit (A i i)) (hz : S.card ≤ z)
+    (anchor : (∀ j, A 0 j = 0) ∨ monomialStageDefect A 1 = 0)
+    {forwardMin reverseMin : ℕ} (forkPay : 2*p ≤ q+3*reverseMin+1)
+    {moves : List DirkChargeMove} {g : ℕ}
+    (verify : endpointTailComplementaryPathCredit p z forwardMin reverseMin
+      moves 2 ((p-1)/2) = some g) :
+    (p-1)/2+2+g ≤ s := by
+  have sq : (A 0 0)^2 = 0 := by
+    rcases anchor with first | c2
+    · simp [first 0]
+    · have pivot (v : Fin s → R) : (A *ᵥ v) 0 = A 0 0 * v 0 :=
+        lowerTriangular_mulVec_pivot ha 0 v (fun j hj => (Fin.not_lt_zero j hj).elim)
+      have c0 : nodes A 0 = A 0 0 := by
+        change (A *ᵥ (1 : Fin s → R)) 0 = _
+        rw [pivot, Pi.one_apply, mul_one]
+      have eq := congrFun c2 (0 : Fin s)
+      change (2 : R) * (A *ᵥ (nodes A)^1) 0 - (nodes A 0)^2 = 0 at eq
+      rw [pow_one, pivot, c0] at eq
+      simpa only [pow_two, two_mul, add_sub_cancel_right] using eq
+  refine ho.of_field_images_of_unit_diagonal_off ha S units (fun _ _ f order tri cap => ?_)
+  refine order.dirk_stages_of_fork_complementary_path (fork.map f) tri hp (cap.trans hz)
+    ?_ forkPay verify
+  intro j
+  rcases eq_or_lt_of_le (Fin.zero_le j) with rfl | hj
+  · have mapped : (f (A 0 0))^2 = 0 := by rw [← map_pow, sq, map_zero]
+    exact sq_eq_zero_iff.mp mapped
+  · exact tri hj
 
 end Ring
 

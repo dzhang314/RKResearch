@@ -1,6 +1,6 @@
 module
 
-public import RKCert.ReviewedNative.ACWordComplementaryMoments
+public import RKCert.ReviewedNative.ACWordForkAdjunction
 public import RKCert.ReviewedNative.ComplementaryCut
 
 import Lean.Elab.Tactic.Omega
@@ -312,10 +312,13 @@ theorem HasACWordOrder.reflected_crossing_exception (ho : HasACWordOrder p A b)
 
 private theorem HasACWordOrder.complementary_zero_sites_of_mirrored_exclusion
     (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (less : ℓ < h) (pay : 2*h+ℓ+1 ≤ p)
-    (exclude : ∀ (i : Fin s) (y : Fin s → K) (u : Fin (h+1) → K),
-      A i i = 0 → nodes A i = 0 → (∀ j, i < j → y j = 0) → y i ≠ 0 →
-      (∑ k, u k) ≠ 0 → MonomialMomentWindow u ℓ →
-      y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h → False) :
+    (exclude : ∀ (i : Fin s) (x y : Fin s → K) (v : Fin (ℓ+1) → K) (u : Fin (h+1) → K),
+      x ∈ (volterra A).ker → (∀ j, j < i → x j = 0) → (∀ j, i < j → y j = 0) →
+      x ∈ acWordSpace A ℓ →
+      x - (∑ j, v j • nodes A ^ j.val) ∈ acWordZeroSpace A ℓ →
+      y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h →
+      (A i i = 0 ∧ nodes A i = 0 ∧ y i * x i ≠ 0 ∧ (∑ k, u k) ≠ 0 ∧
+        ∃ j, v j ≠ 0 ∧ ∀ k ≠ j, v k = 0) → False) :
     finrank K (forwardWordModel A ℓ ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
       finrank K (reverseWordModel A b h ⊓ annih (volterra A).range :
         Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
@@ -333,12 +336,8 @@ private theorem HasACWordOrder.complementary_zero_sites_of_mirrored_exclusion
     rwa [eq]
   have vlive : v ≠ 0 := fun z => fpure (by simpa [z] using fx)
   have qlive : q ≠ 0 := fun z => rpure (by simpa [z] using ry)
-  obtain ⟨explicit, ci, live, lead, mono⟩ := ho.mirrored_crossing_exception ha less pay
-    ker start stop fx ry qlive vlive
-  have mass := (ho.mirrored_crossing_moments ha pay ker start stop fx ry).1
-  have window : MonomialMomentWindow q ℓ := critical_monomial_window live mono
-    (fun d hd => by simpa only [ci] using mass d hd)
-  exact exclude i y q explicit ci stop (fun z => live (by rw [z, zero_mul])) lead window ry
+  exact exclude i x y v q ker start stop (mem_acWordSpace_of_reflected_model hw) fx ry
+    (ho.mirrored_crossing_exception ha less pay ker start stop fx ry qlive vlive)
 
 /-- The actual explicit last live stage at clock one rules out the
 higher-reverse critical crossing. Both kernel losses are still charged to
@@ -350,14 +349,14 @@ theorem HasACWordOrder.complementary_zero_sites_of_terminal_anchor (ho : HasACWo
       finrank K (reverseWordModel A b h ⊓ annih (volterra A).range :
         Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
   apply ho.complementary_zero_sites_of_mirrored_exclusion ha less pay
-  intro i y q _ ci stop live lead _ ry
+  rintro i x y _ q _ _ stop _ _ ry ⟨_, ci, live, lead, _⟩
   have tail := last.dirk_reverseWordDefect_tail_of_explicit_one ha diagonal clock h ry
   have it : i ≤ t := by
     by_contra! e
     have z := mem_tailZero.mp tail i e.le
     simp only [Pi.sub_apply, Finset.sum_apply, Pi.smul_apply, smul_eq_mul, directStageWeight,
       last.after i e, zero_mul, mul_zero, Finset.sum_const_zero, sub_zero] at z
-    exact live z
+    exact live (by rw [z, zero_mul])
   have lt : i < t := lt_of_le_of_ne it (by
     intro e
     rw [e, clock] at ci
@@ -378,7 +377,7 @@ theorem HasACWordOrder.complementary_zero_sites_of_initial_clock_zero_block
       finrank K (reverseWordModel A b h ⊓ annih (volterra A).range :
         Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
   apply ho.complementary_zero_sites_of_mirrored_exclusion ha less pay
-  intro i y u explicit ci stop _ lead _ ry
+  rintro i _ y _ u _ _ stop _ _ ry ⟨explicit, ci, _, lead, _⟩
   have pure := ho.mirrored_model_zero_of_clock_zero_support (by omega) ry
     (fun j nz => stop j (lt_of_not_ge (fun le => nz (block i explicit ci j le))))
   exact lead (by simp [pure])
@@ -409,6 +408,45 @@ theorem HasACWordOrder.complementary_zero_sites_of_zero_first_row [NeZero s]
   simp only [Pi.sub_apply, start 0 before, Finset.sum_apply, Pi.smul_apply, smul_eq_mul,
     Pi.pow_apply, r0, one_pow, mul_one, zero_sub, neg_eq_zero] at anch
   exact lead anch
+
+/-- One paid root join excludes the reverse-larger endpoint crossing
+when the literal first row vanishes, without a clock-count hypothesis. -/
+theorem HasACWordOrder.complementary_zero_sites_of_reverse_zero_first_row_fork [NeZero s]
+    (ho : HasACWordOrder p A b) {q : ℕ} (fork : HasACWordForkOrder q A b)
+    (ha : A.IsLowerTriangular) (first : ∀ j, A 0 j = 0)
+    (positive : 1 ≤ ℓ) (less : ℓ < h) (pay : 2*h+ℓ+1 ≤ p) (forkPay : h+2*ℓ+1 ≤ q) :
+    finrank K (forwardWordModel A ℓ ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
+      finrank K (reverseWordModel A b h ⊓ annih (volterra A).range :
+        Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
+  have c0 : nodes A 0 = 0 := by simp [nodes, Matrix.mulVec, dotProduct, first]
+  apply ho.complementary_zero_sites_of_mirrored_exclusion ha less pay
+  rintro i x y v u _ start stop raw fx ry ⟨_, ci, live, lead, _⟩
+  have before : (0 : Fin s) < i := lt_of_le_of_ne (Fin.zero_le i) (by
+    intro e
+    subst i
+    have pure := ho.mirrored_model_zero_of_clock_zero_support (by omega) ry
+      (fun j nz => stop j (lt_of_le_of_ne (Fin.zero_le j) (fun ej => nz (by rw [← ej, ci]))))
+    exact lead (by simp [pure]))
+  let P : Fin s → K := ∑ j, v j • nodes A ^ j.val
+  have at0 : (x - P) 0 = 0 :=
+    LinearMap.mem_ker.mp (acWordZeroSpace_at_zero_row first ℓ fx)
+  have P0 : P 0 = 0 := by
+    simpa only [Pi.sub_apply, start 0 before, zero_sub, neg_eq_zero] using at0
+  have Pi0 : P i = 0 := by
+    have e : P i = P 0 := by
+      simp only [P, Finset.sum_apply, Pi.smul_apply, Pi.pow_apply, ci, c0]
+    rwa [e]
+  have quiet : row y ((x - P)*x) = 0 :=
+    fork.direct_model_wordDefect_mul_zero (h:=h) (a:=ℓ) (l:=ℓ) ry (by omega) fx raw
+  rw [sub_mul, map_sub, sub_eq_zero] at quiet
+  have square : row y (x*x) = (y i*x i)*x i := by
+    change row y (diag x x) = _
+    simpa only [pow_one] using complementary_clock_overlap start stop x 1
+  have mixed : row y (P*x) = (y i*x i)*P i := by
+    change row y (diag P x) = _
+    simpa only [pow_one] using complementary_clock_overlap start stop P 1
+  rw [square, mixed, Pi0, mul_zero] at quiet
+  exact (mul_ne_zero live (fun e => live (by rw [e, mul_zero]))) quiet
 
 /-- A small off-clock-one suffix excludes a nonpure critical crossing
 with larger forward grade, without any literal initial row. -/
@@ -447,7 +485,10 @@ theorem HasACWordOrder.complementary_zero_sites_of_reverse_endpoint_tail
       finrank K (reverseWordModel A b h ⊓ annih (volterra A).range :
         Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
   apply ho.complementary_zero_sites_of_mirrored_exclusion ha less pay
-  intro i y u explicit ci stop _ _ window ry
+  rintro i x y v u ker start stop _ fx ry ⟨explicit, ci, live, _, mono⟩
+  have mass := (ho.mirrored_crossing_moments ha pay ker start stop fx ry).1
+  have window : MonomialMomentWindow u ℓ := critical_monomial_window live mono
+    (fun d hd => by simpa only [ci] using mass d hd)
   refine ho.moment_window_excluded_by_tail positive pay (r:=nodes A) (μ:=y)
     (· < i) (count i explicit ci) ?_ ?_ window
   · intro k side ne

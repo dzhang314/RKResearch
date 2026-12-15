@@ -79,3 +79,41 @@ private theorem order256_nonunit78_endpoint_tail {R : Type*} [CommRing R] [Nontr
 #check @HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path_ring
 #print axioms HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path_ring
 #print axioms order256_nonunit78_endpoint_tail
+
+
+private theorem order256_z78_zero_first_row_fork {K : Type*} [Field K] {s : ℕ} [NeZero s]
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (ho : HasACWordOrder 256 A b) (fork : HasACWordForkOrder 196 A b)
+    (ha : A.IsLowerTriangular) (hz : (zeroDiagonalSites A Finset.univ).card ≤ 78)
+    (first : ∀ j, A 0 j = 0) :
+    3828 ≤ s :=
+  ho.dirk_stages_of_fork_complementary_path fork ha (by decide) hz first (by decide)
+    endpointTailReceipt
+
+private theorem order256_nonunit78_zero_first_row_fork {R : Type*} [CommRing R] [Nontrivial R]
+    {s : ℕ} [NeZero s] {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
+    (ho : HasACWordOrder 256 A b) (fork : HasACWordForkOrder 196 A b)
+    (ha : A.IsLowerTriangular) (S : Finset (Fin s))
+    (units : ∀ i ∉ S, IsUnit (A i i)) (hz : S.card ≤ 78) (first : ∀ j, A 0 j = 0) :
+    3828 ≤ s :=
+  ho.dirk_stages_of_fork_complementary_path_ring fork ha (by decide) S units hz (Or.inl first)
+    (by decide) endpointTailReceipt
+
+private theorem order256_nonunit78_C2_fork {R : Type*} [CommRing R] [Nontrivial R]
+    {s : ℕ} [NeZero s] {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
+    (ho : HasACWordOrder 256 A b) (fork : HasACWordForkOrder 196 A b)
+    (ha : A.IsLowerTriangular) (S : Finset (Fin s))
+    (units : ∀ i ∉ S, IsUnit (A i i)) (hz : S.card ≤ 78) (c2 : RKResearch.monomialStageDefect A 1 = 0) :
+    3828 ≤ s :=
+  ho.dirk_stages_of_fork_complementary_path_ring fork ha (by decide) S units hz (Or.inr c2)
+    (by decide) endpointTailReceipt
+
+#check @HasACWordOrder.complementary_two_grade_step_of_reverse_zero_first_row_fork
+#check @HasACWordOrder.dirk_stages_of_fork_complementary_path
+#check @HasACWordOrder.dirk_stages_of_fork_complementary_path_ring
+#print axioms HasACWordOrder.complementary_zero_sites_of_reverse_zero_first_row_fork
+#print axioms HasACWordOrder.dirk_stages_of_fork_complementary_path
+#print axioms HasACWordOrder.dirk_stages_of_fork_complementary_path_ring
+#print axioms order256_z78_zero_first_row_fork
+#print axioms order256_nonunit78_zero_first_row_fork
+#print axioms order256_nonunit78_C2_fork

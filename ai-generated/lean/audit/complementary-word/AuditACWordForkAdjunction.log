@@ -1,0 +1,24 @@
+@HasTreeOrderOn.direct_model_normTree_pair : ∀ {T : FiniteRootedTree → Prop} {q : ℕ} {K : Type u_1} [inst : Field K]
+  {s h : ℕ} {A : Matrix (Fin s) (Fin s) K} {b y : Fin s → K} {u : Fin (h + 1) → K},
+  HasTreeOrderOn T q A b →
+    RootWrapClosed T →
+      y - ∑ k, u k • directStageWeight A b ↑k ∈ reverseWordDefect A b h →
+        ∀ {t : FiniteRootedTree}, T t → h + ↑t.order ≤ q → (row y) (normTree A t) = ∑ k, u k / ↑(↑k + ↑t.order)
+@HasACWordForkOrder.direct_model_wordDefect_mul_zero : ∀ {q : ℕ} {K : Type u_1} [inst : Field K] {s h a l : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b y d x : Fin s → K} {u : Fin (h + 1) → K},
+  HasACWordForkOrder q A b →
+    y - ∑ k, u k • directStageWeight A b ↑k ∈ reverseWordDefect A b h →
+      h + a + l + 1 ≤ q → d ∈ acWordZeroSpace A a → x ∈ acWordSpace A l → (row y) (d * x) = 0
+'RKResearch.Certified.Graded.HasTreeOrderOn.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.HasTreeOrderOn.direct_model_normTree_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordForkOrder.direct_model_wordDefect_mul_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditACWordForkAdjunction.0.normalized_size5_fork_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditACWordForkAdjunction.0.quadratic_defect_square_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

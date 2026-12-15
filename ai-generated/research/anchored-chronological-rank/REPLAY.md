@@ -291,3 +291,19 @@ passed on Lean 4.34.1 and 4.36.0 with matching output; the five audited
 theorems use only the standard axioms. The lifted prefix kernel and
 rational transfer are not covered, so no new unconditional stage count
 is certified here.
+
+### The physical prefix kernel
+
+The [prefix theorem](../../lean/RKCert/ReviewedNative/Chronological/AnchoredPrefixKernel.lean)
+identifies the primitive kernel after quotienting by errors with the
+zero-extension of the literal block kernel. The
+[clock–primitive entrance](../../lean/RKCert/ReviewedNative/Chronological/AnchoredPrefixPencil.lean)
+proves surjectivity to the error quotient and identifies the joint
+clock and primitive kernel as the zero-extended zero-clock block part.
+These use the physical prefix and do not assume isolation of the
+compressed virtual stage or any additional diagonal regularity.
+
+Both versions and the [named audit](AuditAnchoredPrefixPencil.lean)
+passed on Lean 4.34.1 and 4.36.0, with identical reported axioms and theorem
+type. This supplies the entrance to the written shifted-chain argument;
+it does not yet verify that argument or change the certified stage count.

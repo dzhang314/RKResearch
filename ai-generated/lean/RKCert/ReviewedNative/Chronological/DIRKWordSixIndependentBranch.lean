@@ -22,13 +22,6 @@ open scoped BigOperators Polynomial Matrix
 
 variable {K : Type*} [Field K]
 
-private def six_head_minor (s : Fin 6 → K) (t : K) : Matrix (Fin 4) (Fin 4) K :=
-  Matrix.of fun i =>
-    ![s i.succ.castSucc-t*s i.castSucc.castSucc,
-      s i.succ.castSucc/((i.val+2 : ℕ) : K),
-      s i.succ.succ/((i.val+3 : ℕ) : K),
-      s i.succ.succ/(((i.val+2)*(i.val+3) : ℕ) : K)]
-
 private theorem affine_profile_minor_forces_constant {p : ℕ}
     (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (pay : 6 ≤ p)
     (s v : Fin 6 → K) (x c t γ δ : K)
@@ -211,60 +204,6 @@ private theorem affine_profile_minor_forces_constant {p : ℕ}
   exact zero_ne_one e
 
 
-/-- The anchor and five clock links put every zero-clock row in a
-single line. This includes the case where both labels are later
-than the first retained row. -/
-private theorem unique_zero_clock_six {s : ℕ} (A : Matrix (Fin (s+1)) (Fin (s+1)) K)
-    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1)
-    (C : WeakRowCompression (d:=5)
-      (fun j => normalize (acWordZeroSpace A 6) (nodes A ^ (j.val+1)))
-      ((normalize (acWordZeroSpace A 6)).comp (mat A))) :
-    ∀ i j, nodes A (C.label i) = 0 → nodes A (C.label j) = 0 → i = j := by
-  let U := acWordZeroSpace A 6
-  let V := acWordZeroSpace A 7
-  let Z := LinearMap.mulLeft K (nodes A)
-  let restrict : Stages K (s+1) →ₗ[K] Stages K 6 :=
-    LinearMap.pi fun i => LinearMap.proj (C.label i)
-  let W₀ := V.map (normalize U)
-  let W := W₀.map restrict
-  have small : finrank K W ≤ 1 := by
-    have le : finrank K W ≤ finrank K W₀ := Submodule.finrank_map_le _ _
-    have he : finrank K W₀ + finrank K U = finrank K V :=
-      finrank_map_normalize_add (acWordZeroSpace_mono A (by decide))
-    change finrank K V ≤ finrank K U+1 at cap
-    omega
-  obtain ⟨u,line⟩ := line_of_finrank_le_one small
-  let E (j : Fin 6) := normalize U (nodes A ^ (j.val+1))
-  have col (j : Fin 6) : restrict (E j-Z (normalize U (nodes A ^ j.val))) ∈ W := by
-    have step : nodes A ^ (j.val+1)-Z (nodes A ^ j.val) ∈ V := by
-      rw [show Z (nodes A ^ j.val) = nodes A ^ (j.val+1) from (pow_succ' _ _).symm,sub_self]
-      exact V.zero_mem
-    have z := normalize_transport (diag_acWordZeroSpace A 6) step
-    rw [normalize_on_diag] at z
-    exact Submodule.mem_map_of_mem z
-  choose w hw using fun j => line _ (col j)
-  have row (i : Fin 6) (zero : nodes A (C.label i) = 0) (j : Fin 6) :
-      E j (C.label i) = u i*w j := by
-    have e := congrFun (hw j) i
-    change E j (C.label i)-nodes A (C.label i)*normalize U (nodes A ^ j.val) (C.label i) = w j*u i at e
-    simpa only [zero,zero_mul,sub_zero,mul_comm (w j)] using e
-  intro i j zi zj
-  by_contra hij
-  have un : u j ≠ 0 := by
-    intro z
-    apply C.independent.ne_zero j
-    funext k
-    change E k (C.label j) = 0
-    rw [row j zj k,z,zero_mul]
-  have prop : (fun k => E k (C.label i)) = (u i/u j) • (fun k => E k (C.label j)) := by
-    funext k
-    change E k (C.label i) = (u i/u j)*E k (C.label j)
-    rw [row i zi,row j zj,←mul_assoc,div_mul_cancel₀ _ un]
-  apply (linearIndependent_iff_notMem_span.mp C.independent) i
-  change (fun k => E k (C.label i)) ∈ _
-  rw [prop]
-  exact Submodule.smul_mem _ _ (Submodule.subset_span ⟨j,⟨Set.mem_univ _,Ne.symm hij⟩,rfl⟩)
-
 private theorem sum_first_six {m : ℕ} (hm : m ≤ 6) (f : Fin 6 → K)
     (tail : ∀ j : Fin 6, m ≤ j.val → f j = 0) :
     (∑ j,f j) = ∑ j : Fin m, f ⟨j.val,j.isLt.trans_le hm⟩ := by
@@ -362,41 +301,34 @@ private theorem independent_affine_model {p : ℕ}
 /-- The six-column chart cannot have both a one-dimensional exit
 and a paid singular minor. The two affine cases use the same minor;
 the proof does not depend on which rank cap made it singular. -/
-private theorem forward_word_six_singular_minor_impossible {s p : ℕ}
-    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
-    (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
-    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
-    let U := acWordZeroSpace A 6
-    let f (j : Fin 6) := normalize U (nodes A ^ (j.val+1))
-    ∀ C : WeakRowCompression (d:=5) f ((normalize U).comp (mat A)),
-      (six_head_minor (fun j => f j (C.label 0)) (nodes A (C.label 0))).det = 0 → False := by
-  dsimp only
-  intro C singular
-  let r (i j : Fin 6) := normalize (acWordZeroSpace A 6) (nodes A ^ (j.val+1)) (C.label i)
-  let x (i : Fin 6) := nodes A (C.label i)
+theorem six_centered_scan_singular_minor_impossible {p : ℕ}
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (hp : 7 ≤ p)
+    (P : Fin 7 → Fin 6 → K) (B : Fin 6 → Fin 6 → K) (x u w : Fin 6 → K)
+    (independent : LinearIndependent K (fun i (j : Fin 6) => P j.castSucc i))
+    (lower : ∀ i j, i < j → B i j = 0) (u0 : u 0 = 1)
+    (clock : ∀ i (j : Fin 6), P j.succ i = x i*P j.castSucc i+u i*w j)
+    (cent : ∀ i (j : Fin 6), ((j.val+2 : ℕ) : K)*
+      ((∑ l, B i l*P j.castSucc l)-u i*B 0 0*P j.castSucc 0) =
+      x i*P j.castSucc i-x 0*u i*P j.castSucc 0)
+    (guard : ∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0)
+    (unique : ∀ i j, x i = 0 → x j = 0 → i = j)
+    (singular : (six_head_minor (fun j => P j.castSucc 0) (x 0)).det = 0) : False := by
+  let r (i j : Fin 6) := P j.castSucc i
   let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
-  obtain ⟨u,_,clock,center,guard,noThree,_,nondep⟩ :=
-    forward_word_six_dependent_affine_excluded_of_singular_minor ho hp cap C singular
   have clock₅ (i : Fin 6) (j : Fin 5) :
-      r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc) := clock i j.castSucc
-  have cent (i j : Fin 6) : n j*((∑ l, C.B i l*r l j)-u i*C.B 0 0*r 0 j) =
-      x i*r i j-x 0*u i*r 0 j := center i j
-  have units (j : ℕ) (pos : 0 < j) (pay : j ≤ p) : (j : K) ≠ 0 :=
-    (ho.hasQuadratureOrder.isUnit pos pay).ne_zero
-  let c := C.B 1 1
-  let e := C.B 1 0-u 1*C.B 0 0
+      r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc) := by
+    have h₀ : r 0 j.succ = x 0*r 0 j.castSucc+u 0*w j.castSucc := clock 0 j.castSucc
+    have hᵢ : r i j.succ = x i*r i j.castSucc+u i*w j.castSucc := clock i j.castSucc
+    rw [u0,one_mul] at h₀
+    rw [hᵢ,h₀]
+    ring
+  obtain ⟨affine,noThree,_,nondep⟩ := six_centered_affine_opening units hp r B x u
+    independent lower clock₅ cent guard singular
+  let c := B 1 1
+  let e := B 1 0-u 1*B 0 0
   let κ := x 1*e+x 0*u 1*c
   let δ := (e+u 1*c)/κ
   let γ := δ+u 1*(x 0-x 1)/κ
-  have affine (j : Fin 6) : (x 1-n j*c)*r 1 j = (x 0*u 1+n j*e)*r 0 j := by
-    have taps : (∑ l, C.B 1 l*r l j) = C.B 1 0*r 0 j+C.B 1 1*r 1 j := by
-      rw [sum_first_six (m:=2) (by decide) _ (fun l hl => by
-        rw [C.weak _ _ (by exact hl),zero_mul]), Fin.sum_univ_two]
-      rfl
-    have he := cent 1 j
-    rw [taps] at he
-    dsimp only [c,e]
-    linear_combination -he
   obtain ⟨v,sModel,zModel,model,live,key⟩ :=
     independent_affine_model units hp (r 0) (r 1) (x 0) (u 1) (x 1) c e nondep affine (clock₅ 1) noThree
   let L : K[X] := Polynomial.C (x 1)-Polynomial.C c*X
@@ -423,29 +355,29 @@ private theorem forward_word_six_singular_minor_impossible {s p : ℕ}
     let keep (j : Fin (q+2)) : Fin 6 := ⟨j.val,by have := j.isLt; omega⟩
     let rows := r ∘ keep
     have ind : LinearIndependent K rows :=
-      C.independent.comp keep (fun j k e => Fin.ext (congrArg (fun l : Fin 6 => l.val) e))
-    let tap (j : Fin (q+1)) := C.B i (keep j.castSucc)-if j=0 then u i*C.B 0 0 else 0
+      independent.comp keep (fun j k e => Fin.ext (congrArg (fun l : Fin 6 => l.val) e))
+    let tap (j : Fin (q+1)) := B i (keep j.castSucc)-if j=0 then u i*B 0 0 else 0
     have prev (l : Fin (q+1)) (j : Fin 6) : rows l.castSucc j = (P l).eval (n j)*v j := old l j
     have prim (j : Fin 6) :
-        n j*(C.B i i*rows (Fin.last (q+1)) j+∑ l, tap l*rows l.castSucc j) =
+        n j*(B i i*rows (Fin.last (q+1)) j+∑ l, tap l*rows l.castSucc j) =
           x i*rows (Fin.last (q+1)) j-x 0*u i*rows (0 : Fin (q+1)).castSucc j := by
       have taps := sum_first_six (m:=q+2) (by omega)
-        (fun l => C.B i l*r l j) (fun l hl => by
+        (fun l => B i l*r l j) (fun l hl => by
           have lt : i < l := by change q+1 < l.val; omega
-          rw [C.weak _ _ lt,zero_mul])
-      change (∑ l, C.B i l*r l j) = ∑ l : Fin (q+2), C.B i (keep l)*r (keep l) j at taps
+          rw [lower _ _ lt,zero_mul])
+      change (∑ l, B i l*r l j) = ∑ l : Fin (q+2), B i (keep l)*r (keep l) j at taps
       conv_rhs at taps => rw [Fin.sum_univ_castSucc]
       have adjust : (∑ l, tap l*rows l.castSucc j) =
-          (∑ l : Fin (q+1), C.B i (keep l.castSucc)*r (keep l.castSucc) j)-u i*C.B 0 0*r 0 j := by
+          (∑ l : Fin (q+1), B i (keep l.castSucc)*r (keep l.castSucc) j)-u i*B 0 0*r 0 j := by
         simp only [tap,rows,Function.comp_apply,sub_mul,Finset.sum_sub_distrib,ite_mul,zero_mul,
           Finset.sum_ite_eq',Finset.mem_univ,ite_true]
         rfl
       have he := cent i j
       rw [taps] at he
-      change n j*(C.B i i*r i j+∑ l, tap l*rows l.castSucc j) = x i*r i j-x 0*u i*r 0 j
+      change n j*(B i i*r i j+∑ l, tap l*rows l.castSucc j) = x i*r i j-x 0*u i*r 0 j
       rw [adjust]
-      change n j*((∑ l : Fin (q+1), C.B i (keep l.castSucc)*r (keep l.castSucc) j)+C.B i i*r i j-
-        u i*C.B 0 0*r 0 j) = x i*r i j-x 0*u i*r 0 j at he
+      change n j*((∑ l : Fin (q+1), B i (keep l.castSucc)*r (keep l.castSucc) j)+B i i*r i j-
+        u i*B 0 0*r 0 j) = x i*r i j-x 0*u i*r 0 j at he
       linear_combination he
     have hclock (j : Fin 5) :
         rows (Fin.last (q+1)) j.succ = x i*rows (Fin.last (q+1)) j.castSucc+
@@ -456,7 +388,7 @@ private theorem forward_word_six_singular_minor_impossible {s p : ℕ}
       have nonzero : x 0*u i ≠ 0 := guard i ne yz
       have nonzero₂ : x 1 ≠ 0 := by
         intro zz
-        have eq := unique_zero_clock_six A cap C (1 : Fin 6) i zz yz
+        have eq := unique (1 : Fin 6) i zz yz
         have h := congrArg (fun k : Fin 6 => k.val) eq
         change 1 = q+1 at h
         omega
@@ -464,7 +396,7 @@ private theorem forward_word_six_singular_minor_impossible {s p : ℕ}
       exact mul_ne_zero nonzero nonzero₂
     obtain ⟨_,prod,Q,deg,form,_,ratio⟩ :=
       polynomial_continuation_of_rows (m:=4) units hp v rows ind P bounds tap
-        (x i) (C.B i i) (x 0) (u i) γ δ S size nz zg prev prim model hclock
+        (x i) (B i i) (x 0) (u i) γ δ S size nz zg prev prim model hclock
     exact ⟨prod,Q,deg,form,by simpa only [base] using ratio⟩
   let P₁ : Fin 2 → K[X] := Fin.cases L (fun _ => G)
   let S₁ := Finset.univ.erase (0 : Fin 5)
@@ -525,6 +457,24 @@ private theorem forward_word_six_singular_minor_impossible {s p : ℕ}
   apply one_ne_zero (α:=K)
   linear_combination two-three
 
+
+private theorem forward_word_six_singular_minor_impossible {s p : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
+    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
+    let U := acWordZeroSpace A 6
+    let f (j : Fin 6) := normalize U (nodes A ^ (j.val+1))
+    ∀ C : WeakRowCompression (d:=5) f ((normalize U).comp (mat A)),
+      (six_head_minor (fun j => f j (C.label 0)) (nodes A (C.label 0))).det = 0 → False := by
+  dsimp only
+  intro C singular
+  obtain ⟨u,w,_,u0,clock,_,center,guard,unique⟩ :=
+    forward_word_six_common_exit_with_unique_clock ho hp cap C
+  exact six_centered_scan_singular_minor_impossible
+    (fun _ pos pay => (ho.hasQuadratureOrder.isUnit pos pay).ne_zero) hp
+    (fun j i => normalize (acWordZeroSpace A 6) (nodes A ^ (j.val+1)) (C.label i))
+    C.B (fun i => nodes A (C.label i)) u w
+    C.independent C.weak u0 clock center guard unique singular
 
 /-- The shifted Hilbert moments supply the same scan for either
 minor payment. No row or coefficient data are reselected on the

@@ -15,32 +15,33 @@ open scoped BigOperators
 
 variable {K : Type*} [Field K]
 
-/-- On the given six-input scan, one native exit direction pays
-both operators, including the seventh output. The centered primitive
-identity and the zero-clock guard are two direct consequences. -/
-theorem forward_word_six_common_exit {s p : ℕ}
-    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
-    (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
-    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
-    let U := acWordZeroSpace A 6
-    let f (j : Fin 7) := normalize U (nodes A ^ (j.val+1))
-    ∀ C : WeakRowCompression (d:=5) (fun j => f j.castSucc) ((normalize U).comp (mat A)),
+/-- The same rank-one exit acts on both operators of a paid scan.
+The raw anchor is a column, not a scalar or a physical origin
+condition. The seventh column is used only as an output. -/
+theorem six_common_exit_of_paid_scan {s p : ℕ}
+    (U V : Submodule K (Stages K (s+1))) (inc : U ≤ V)
+    (cap : finrank K V ≤ finrank K U+1)
+    (T : Stages K (s+1) →ₗ[K] Stages K (s+1)) (c : Stages K (s+1))
+    (clT : U ≤ V.comap T) (clZ : U ≤ V.comap (diag c))
+    (h : Fin 7 → Stages K (s+1)) (base : Stages K (s+1))
+    (rawAnchor : h 0 = c*base)
+    (rawClock : ∀ j : Fin 6, h j.succ = c*h j.castSucc)
+    (paid : ∀ j : Fin 6, ((j.val+2 : ℕ) : K) • T (h j.castSucc)-h j.succ ∈ V)
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (hp : 7 ≤ p) :
+    let f (j : Fin 7) := normalize U (h j)
+    ∀ C : WeakRowCompression (d:=5) (fun j => f j.castSucc) ((normalize U).comp T),
       let P (j : Fin 7) (i : Fin 6) := f j (C.label i)
-      let x (i : Fin 6) := nodes A (C.label i)
+      let x (i : Fin 6) := c (C.label i)
       let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
       ∃ u w a : Fin 6 → K, u 0 = 1 ∧
         (∀ i j, P j.succ i = x i * P j.castSucc i + u i*w j) ∧
         (∀ i j, P j.succ i = n j*((∑ l, C.B i l * P j.castSucc l) + u i*a j)) ∧
         (∀ i j, n j*((∑ l, C.B i l * P j.castSucc l) - u i*C.B 0 0*P j.castSucc 0) =
           x i*P j.castSucc i-x 0*u i*P j.castSucc 0) ∧
-        (∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0) := by
-  let U := acWordZeroSpace A 6
-  let V := acWordZeroSpace A 7
+        (∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0) ∧
+        (∀ i j, x i = 0 → x j = 0 → i = j) := by
   let N := normalize U
-  let c := nodes A
-  let T := mat A
   let Z := LinearMap.mulLeft K c
-  let h (j : Fin 7) := c ^ (j.val+1)
   let f (j : Fin 7) := N (h j)
   dsimp only
   intro C
@@ -51,23 +52,16 @@ theorem forward_word_six_common_exit {s p : ℕ}
     LinearMap.pi fun i => LinearMap.proj (C.label i)
   let W₀ := V.map N
   let W := W₀.map R
-  have inc : U ≤ V := acWordZeroSpace_mono A (by decide)
-  have clT : U ≤ V.comap T := mat_acWordZeroSpace ho 6 hp
-  have clZ : U ≤ V.comap Z := diag_acWordZeroSpace A 6
   have small : finrank K W ≤ 1 := by
     have lc : finrank K W ≤ finrank K W₀ := Submodule.finrank_map_le _ _
     have eq : finrank K W₀ + finrank K U = finrank K V := finrank_map_normalize_add inc
-    change finrank K V ≤ finrank K U + 1 at cap
     omega
   obtain ⟨u,line⟩ := line_of_finrank_le_one small
-  have paid (j : Fin 6) :
-      (n j) • T (h j.castSucc) - h j.succ ∈ V :=
-    acWordZeroSpace_mono A (by have := j.isLt; omega)
-      (monomialStageDefect_mem_acWordZeroSpace A (j.val+1))
   have clockW (j : Fin 6) :
       R (f j.succ - Z (f j.castSucc)) ∈ W := by
     have raw : h j.succ - Z (h j.castSucc) ∈ V := by
-      rw [show Z (h j.castSucc) = h j.succ from (pow_succ' _ _).symm, sub_self]
+      change h j.succ-c*h j.castSucc ∈ V
+      rw [←rawClock j,sub_self]
       exact V.zero_mem
     have z := normalize_transport clZ raw
     rw [normalize_on_diag] at z
@@ -84,7 +78,7 @@ theorem forward_word_six_common_exit {s p : ℕ}
   choose a₀ ha₀ using fun j => line _ (primitiveW j)
   let a (j : Fin 6) := a₀ j / n j
   have nzN (j : Fin 6) : n j ≠ 0 :=
-    (ho.hasQuadratureOrder.isUnit (n := j.val+2) (by omega) (by have := j.isLt; omega)).ne_zero
+    units _ (by omega) (by have := j.isLt; omega)
   have clk (i j : Fin 6) : P j.succ i = x i*P j.castSucc i+u i*w j := by
     have eq := congrFun (hw j) i
     change P j.succ i - x i*P j.castSucc i = w j*u i at eq
@@ -100,18 +94,18 @@ theorem forward_word_six_common_exit {s p : ℕ}
       rw [mul_left_comm (n j), mul_div_cancel₀ _ (nzN j), mul_comm]
     rw [mul_add,rescale]
     exact eq_add_of_sub_eq eq |>.trans (add_comm _ _)
-  have anchorW : R (f 0-Z (N 1)) ∈ W := by
-    have raw : h 0-Z 1 ∈ V := by
-      change c ^ (0+1) - c * 1 ∈ V
-      rw [zero_add, pow_one, mul_one, sub_self]
+  have anchorW : R (f 0-Z (N base)) ∈ W := by
+    have raw : h 0-Z base ∈ V := by
+      change h 0-c*base ∈ V
+      rw [rawAnchor,sub_self]
       exact V.zero_mem
     have eq := normalize_transport clZ raw
     rw [normalize_on_diag] at eq
     exact Submodule.mem_map_of_mem eq
   obtain ⟨β,hβ⟩ := line _ anchorW
-  have anchor (i : Fin 6) : P 0 i = x i*(N 1) (C.label i)+u i*β := by
+  have anchor (i : Fin 6) : P 0 i = x i*(N base) (C.label i)+u i*β := by
     have e := congrFun hβ i
-    change P 0 i-x i*(N 1) (C.label i)=β*u i at e
+    change P 0 i-x i*(N base) (C.label i)=β*u i at e
     exact eq_add_of_sub_eq e |>.trans (by rw [add_comm, mul_comm β])
   have firstNZ (i : Fin 6) (ui : u i = 0) : P 0 i ≠ 0 := by
     intro zero
@@ -155,34 +149,98 @@ theorem forward_word_six_common_exit {s p : ℕ}
   have prim₁ (i j : Fin 6) :
       P j.succ i = n j*((∑ l, C.B i l * P j.castSucc l)+v i*a₁ j) := by
     rw [prim,show v i*a₁ j = u i*a j from prod _ _]
-  refine ⟨v,w₁,a₁,v0,clk₁,prim₁,?_,?_⟩
+  have zeroLive (i : Fin 6) (xi : x i = 0) : u i ≠ 0 := fun e =>
+    firstNZ i e (by simpa only [xi,e,zero_mul,add_zero] using anchor i)
+  have unique (i j : Fin 6) (xi : x i = 0) (xj : x j = 0) : i = j := by
+    by_contra ij
+    have uj := zeroLive j xj
+    have col : (fun k : Fin 6 => P k.castSucc i) =
+        (u i/u j) • (fun k : Fin 6 => P k.castSucc j) := by
+      have eqmul (q : K) : u i*q = (u i/u j)*(u j*q) := by
+        rw [←mul_assoc,div_mul_cancel₀ _ uj]
+      funext k
+      change P k.castSucc i = u i/u j*P k.castSucc j
+      refine Fin.cases ?_ (fun k => ?_) k
+      · change P 0 i = u i/u j*P 0 j
+        rw [anchor i,anchor j,xi,xj,zero_mul,zero_mul,zero_add,zero_add]
+        exact eqmul _
+      · rw [Fin.castSucc_succ,clk,clk j k.castSucc,xi,xj,zero_mul,zero_mul,zero_add,zero_add]
+        exact eqmul _
+    apply (linearIndependent_iff_notMem_span.mp C.independent) i
+    change (fun k : Fin 6 => P k.castSucc i) ∈ _
+    rw [col]
+    exact Submodule.smul_mem _ _ (Submodule.subset_span ⟨j,⟨Set.mem_univ _,Ne.symm ij⟩,rfl⟩)
+  refine ⟨v,w₁,a₁,v0,clk₁,prim₁,?_,?_,unique⟩
   · intro i j
     have c₀ := clk₁ 0 j
     have p₀ := prim₁ 0 j
     rw [v0,one_mul] at c₀
     rw [v0,one_mul,headDiag] at p₀
     linear_combination clk₁ i j-prim₁ i j-v i*c₀+v i*p₀
-  · intro i hi zx
-    have zx' : x i = 0 := zx
-    have ui : u i ≠ 0 := fun e => firstNZ i e (by simpa only [zx',e,zero_mul,add_zero] using anchor i)
-    refine mul_ne_zero ?_ (div_ne_zero ui headNZ)
-    intro z0
-    have z0' : x 0 = 0 := z0
-    have col : (fun j : Fin 6 => P j.castSucc 0) =
-        (u 0/u i) • (fun j : Fin 6 => P j.castSucc i) := by
-      have eqmul (q : K) : u 0*q = (u 0/u i)*(u i*q) := by
-        rw [←mul_assoc,div_mul_cancel₀ _ ui]
-      funext j
-      change P j.castSucc 0 = u 0/u i*P j.castSucc i
-      refine Fin.cases ?_ (fun j => ?_) j
-      · change P 0 0 = u 0/u i*P 0 i
-        rw [anchor 0,anchor i,z0',zx',zero_mul,zero_mul,zero_add,zero_add]
-        exact eqmul _
-      · rw [Fin.castSucc_succ,clk,clk i j.castSucc,z0',zx',zero_mul,zero_mul,zero_add,zero_add]
-        exact eqmul _
-    apply (linearIndependent_iff_notMem_span.mp C.independent) 0
-    change (fun j : Fin 6 => P j.castSucc 0) ∈ _
-    rw [col]
-    exact Submodule.smul_mem _ _ (Submodule.subset_span ⟨i,⟨Set.mem_univ _,hi⟩,rfl⟩)
+  · intro i hi zi
+    have xi : x i = 0 := zi
+    exact mul_ne_zero (fun x0 => hi (unique i 0 xi x0)) (div_ne_zero (zeroLive i xi) headNZ)
+
+/-- The native forward bank is a specialization of the common exit,
+with the constant-one column as anchor. -/
+theorem forward_word_six_common_exit_with_unique_clock {s p : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
+    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
+    let U := acWordZeroSpace A 6
+    let f (j : Fin 7) := normalize U (nodes A ^ (j.val+1))
+    ∀ C : WeakRowCompression (d:=5) (fun j => f j.castSucc) ((normalize U).comp (mat A)),
+      let P (j : Fin 7) (i : Fin 6) := f j (C.label i)
+      let x (i : Fin 6) := nodes A (C.label i)
+      let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
+      ∃ u w a : Fin 6 → K, u 0 = 1 ∧
+        (∀ i j, P j.succ i = x i * P j.castSucc i + u i*w j) ∧
+        (∀ i j, P j.succ i = n j*((∑ l, C.B i l * P j.castSucc l) + u i*a j)) ∧
+        (∀ i j, n j*((∑ l, C.B i l * P j.castSucc l) - u i*C.B 0 0*P j.castSucc 0) =
+          x i*P j.castSucc i-x 0*u i*P j.castSucc 0) ∧
+        (∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0) ∧
+        (∀ i j, x i = 0 → x j = 0 → i = j) := by
+  let U := acWordZeroSpace A 6
+  let V := acWordZeroSpace A 7
+  let c := nodes A
+  let h (j : Fin 7) := c ^ (j.val+1)
+  dsimp only
+  intro C
+  have paid (j : Fin 6) :
+      ((j.val+2 : ℕ) : K) • mat A (h j.castSucc)-h j.succ ∈ V :=
+    acWordZeroSpace_mono A (by have := j.isLt; omega)
+      (monomialStageDefect_mem_acWordZeroSpace A (j.val+1))
+  have clock (j : Fin 6) : h j.succ = c*h j.castSucc := pow_succ' _ _
+  have anchor : h 0 = c*(1 : Stages K (s+1)) := by change c^(0+1)=c*1; simp
+  have units (n : ℕ) (pos : 0 < n) (bound : n ≤ p) : (n : K) ≠ 0 :=
+    (ho.hasQuadratureOrder.isUnit pos bound).ne_zero
+  exact six_common_exit_of_paid_scan U V
+    (acWordZeroSpace_mono A (by decide)) cap (mat A) c
+    (mat_acWordZeroSpace ho 6 hp) (diag_acWordZeroSpace A 6) h 1 anchor clock paid units hp C
+
+/-- On the given six-input scan, one native exit direction pays
+both operators, including the seventh output. The centered primitive
+identity and the zero-clock guard are two direct consequences. -/
+theorem forward_word_six_common_exit {s p : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
+    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
+    let U := acWordZeroSpace A 6
+    let f (j : Fin 7) := normalize U (nodes A ^ (j.val+1))
+    ∀ C : WeakRowCompression (d:=5) (fun j => f j.castSucc) ((normalize U).comp (mat A)),
+      let P (j : Fin 7) (i : Fin 6) := f j (C.label i)
+      let x (i : Fin 6) := nodes A (C.label i)
+      let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
+      ∃ u w a : Fin 6 → K, u 0 = 1 ∧
+        (∀ i j, P j.succ i = x i * P j.castSucc i + u i*w j) ∧
+        (∀ i j, P j.succ i = n j*((∑ l, C.B i l * P j.castSucc l) + u i*a j)) ∧
+        (∀ i j, n j*((∑ l, C.B i l * P j.castSucc l) - u i*C.B 0 0*P j.castSucc 0) =
+          x i*P j.castSucc i-x 0*u i*P j.castSucc 0) ∧
+        (∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0) := by
+  dsimp only
+  intro C
+  obtain ⟨u,w,a,u0,clock,prim,center,guard,_⟩ :=
+    forward_word_six_common_exit_with_unique_clock ho hp cap C
+  exact ⟨u,w,a,u0,clock,prim,center,guard⟩
 
 end RKResearch.Certified.Graded.Chronological

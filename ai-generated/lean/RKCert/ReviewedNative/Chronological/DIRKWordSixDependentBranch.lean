@@ -93,6 +93,80 @@ private theorem paid_six_zero_runs (r B : Fin 6 → Fin 6 → K) (x : Fin 6 → 
     exact conflict j z₀ z₁ i hi before (zeroHead h i ne)
 
 
+/-- The four paid first-row reads, used by both affine branches. -/
+@[expose] def six_head_minor (s : Fin 6 → K) (t : K) : Matrix (Fin 4) (Fin 4) K :=
+  Matrix.of fun i =>
+    ![s i.succ.castSucc-t*s i.castSucc.castSucc,
+      s i.succ.castSucc/((i.val+2 : ℕ) : K),
+      s i.succ.succ/((i.val+3 : ℕ) : K),
+      s i.succ.succ/(((i.val+2)*(i.val+3) : ℕ) : K)]
+
+/-- The two leading rows of a centered paid scan give the same
+affine relation in either stage orientation. A singular clock minor
+excludes the dependent affine factors and both causal zero runs. -/
+theorem six_centered_affine_opening {p : ℕ}
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (hp : 7 ≤ p)
+    (r B : Fin 6 → Fin 6 → K) (x u : Fin 6 → K)
+    (ind : LinearIndependent K r) (lower : ∀ i j, i < j → B i j = 0)
+    (clock : ∀ i (j : Fin 5), r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc))
+    (center : ∀ i (j : Fin 6), ((j.val+2 : ℕ) : K)*((∑ l, B i l*r l j)-u i*B 0 0*r 0 j) =
+      x i*r i j-x 0*u i*r 0 j)
+    (guard : ∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0)
+    (singular : (six_head_minor (r 0) (x 0)).det = 0) :
+    (∀ j : Fin 6, let n : K := ((j.val+2 : ℕ) : K)
+      (x 1-n*B 1 1)*r 1 j = (x 0*u 1+n*(B 1 0-u 1*B 0 0))*r 0 j) ∧
+    (∀ j : Fin 4, ¬ (r 0 j.castSucc.castSucc = 0 ∧
+      r 0 j.succ.castSucc = 0 ∧ r 0 j.succ.succ = 0)) ∧
+    (x 0 = 0 → ∀ j : Fin 5, ¬ (r 0 j.castSucc = 0 ∧ r 0 j.succ = 0)) ∧
+    x 1*(B 1 0-u 1*B 0 0)+x 0*u 1*B 1 1 ≠ 0 := by
+  let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
+  have next (j : Fin 5) (a : r 0 j.castSucc = 0) (b : r 0 j.succ = 0) (i : Fin 6) :
+      r i j.succ = x i*r i j.castSucc := by
+    have eq : r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc) :=
+      clock i j
+    simpa only [a,b,mul_zero,sub_zero,add_zero] using eq
+  have paid (j : Fin 6) (z : r 0 j = 0) (i : Fin 6) :
+      n j*(∑ l, B i l*r l j) = x i*r i j := by
+    have eq : n j*((∑ l, B i l*r l j)-u i*B 0 0*r 0 j) =
+        x i*r i j-x 0*u i*r 0 j := center i j
+    simpa only [z,mul_zero,sub_zero] using eq
+  have zeroHead (h : x 0 = 0) (i : Fin 6) (hi : i ≠ 0) : x i ≠ 0 := by
+    intro q
+    have nonzero : x 0*u i ≠ 0 := guard i hi q
+    exact nonzero (by rw [h,zero_mul])
+  obtain ⟨noThree,noPair⟩ := paid_six_zero_runs r B x ind lower next paid zeroHead
+  let e := B 1 0-u 1*B 0 0
+  have taps (j : Fin 6) : (∑ l, B 1 l*r l j) = B 1 0*r 0 j+B 1 1*r 1 j := by
+    rw [Fin.sum_univ_succ,Fin.sum_univ_succ]
+    have z : (∑ l : Fin 4, B 1 l.succ.succ*r l.succ.succ j) = 0 := by
+      apply Finset.sum_eq_zero
+      intro l _
+      have lt : (1 : Fin 6) < l.succ.succ := by
+        change 1 < (l.val+1)+1
+        omega
+      rw [lower _ _ lt,zero_mul]
+    rw [z,add_zero]
+    rfl
+  have affine (j : Fin 6) :
+      (x 1-n j*B 1 1)*r 1 j = (x 0*u 1+n j*e)*r 0 j := by
+    have hh : n j*((∑ l, B 1 l*r l j)-u 1*B 0 0*r 0 j) =
+        x 1*r 1 j-x 0*u 1*r 0 j := center 1 j
+    rw [taps] at hh
+    dsimp only [e]
+    linear_combination -hh
+  refine ⟨affine,noThree,noPair,?_⟩
+  intro dependent
+  have independent : LinearIndependent K (Fin.cases (r 0) (fun _ : Fin 1 => r 1)) := by
+    let keep (j : Fin 2) : Fin 6 := ⟨j.val,by have := j.isLt; omega⟩
+    have inj : Function.Injective keep := fun i j z => Fin.ext (congrArg (fun k : Fin 6 => k.val) z)
+    have eq : r ∘ keep = Fin.cases (r 0) (fun _ : Fin 1 => r 1) := by
+      funext j
+      fin_cases j <;> rfl
+    exact eq ▸ ind.comp keep inj
+  exact dependent_affine_six_impossible units hp (r 0) (r 1) independent (x 0) (u 1)
+    (x 1) (B 1 1) e dependent (guard 1 (by decide)) noThree noPair affine (clock 1)
+    singular
+
 /-- For a paid singular minor the actual common exit cannot have
 dependent affine factors. The proof also supplies both causal zero
 exclusions for this same scan. -/
@@ -126,10 +200,9 @@ theorem forward_word_six_dependent_affine_excluded_of_singular_minor {s p : ℕ}
   let r (i j : Fin 6) := normalize (acWordZeroSpace A 6)
     (nodes A ^ (j.val+1)) (C.label i)
   let x (i : Fin 6) := nodes A (C.label i)
-  let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
   let P (i : Fin 6) (j : Fin 7) := normalize (acWordZeroSpace A 6)
     (nodes A ^ (j.val+1)) (C.label i)
-  obtain ⟨u,w,a,u0,clock,_,center,guard⟩ := forward_word_six_common_exit ho hp cap C
+  obtain ⟨u,w,_,u0,clock,_,center,guard⟩ := forward_word_six_common_exit ho hp cap C
   have clockHead (j : Fin 6) : w j = P 0 j.succ-x 0*r 0 j := by
     have eq : P 0 j.succ = x 0*r 0 j+u 0*w j := clock 0 j
     rw [u0,one_mul] at eq
@@ -138,57 +211,12 @@ theorem forward_word_six_dependent_affine_excluded_of_singular_minor {s p : ℕ}
       P i j.succ = x i*r i j+u i*(P 0 j.succ-x 0*r 0 j) := by
     rw [←clockHead]
     exact clock i j
-  have next (j : Fin 5) (a : r 0 j.castSucc = 0) (b : r 0 j.succ = 0) (i : Fin 6) :
-      r i j.succ = x i*r i j.castSucc := by
-    have eq : r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc) :=
-      advance i j.castSucc
-    simpa only [a,b,mul_zero,sub_zero,add_zero] using eq
-  have paid (j : Fin 6) (z : r 0 j = 0) (i : Fin 6) :
-      n j*(∑ l, C.B i l*r l j) = x i*r i j := by
-    have eq : n j*((∑ l, C.B i l*r l j)-u i*C.B 0 0*r 0 j) =
-        x i*r i j-x 0*u i*r 0 j := center i j
-    simpa only [z,mul_zero,sub_zero] using eq
-  have zeroHead (h : x 0 = 0) (i : Fin 6) (hi : i ≠ 0) : x i ≠ 0 := by
-    intro q
-    have nonzero : x 0*u i ≠ 0 := guard i hi q
-    exact nonzero (by rw [h,zero_mul])
-  obtain ⟨noThree,noPair⟩ := paid_six_zero_runs r C.B x C.independent C.weak next paid zeroHead
-  refine ⟨u,u0,advance,center,guard,noThree,noPair,?_⟩
-  intro dependent
-  let e := C.B 1 0-u 1*C.B 0 0
-  have taps (j : Fin 6) : (∑ l, C.B 1 l*r l j) = C.B 1 0*r 0 j+C.B 1 1*r 1 j := by
-    rw [Fin.sum_univ_succ,Fin.sum_univ_succ]
-    have z : (∑ l : Fin 4, C.B 1 l.succ.succ*r l.succ.succ j) = 0 := by
-      apply Finset.sum_eq_zero
-      intro l _
-      have lt : (1 : Fin 6) < l.succ.succ := by
-        change 1 < (l.val+1)+1
-        omega
-      rw [C.weak _ _ lt,zero_mul]
-    rw [z,add_zero]
-    rfl
-  have affine (j : Fin 6) :
-      (x 1-n j*C.B 1 1)*r 1 j = (x 0*u 1+n j*e)*r 0 j := by
-    have hh : n j*((∑ l, C.B 1 l*r l j)-u 1*C.B 0 0*r 0 j) =
-        x 1*r 1 j-x 0*u 1*r 0 j := center 1 j
-    rw [taps] at hh
-    dsimp only [e]
-    linear_combination -hh
-  have clock₂ (j : Fin 5) :
-      r 1 j.succ = x 1*r 1 j.castSucc+u 1*(r 0 j.succ-x 0*r 0 j.castSucc) :=
-    advance 1 j.castSucc
-  have independent : LinearIndependent K (Fin.cases (r 0) (fun _ : Fin 1 => r 1)) := by
-    let keep (j : Fin 2) : Fin 6 := ⟨j.val,by have := j.isLt; omega⟩
-    have inj : Function.Injective keep := fun i j z => Fin.ext (congrArg (fun k : Fin 6 => k.val) z)
-    have eq : r ∘ keep = Fin.cases (r 0) (fun _ : Fin 1 => r 1) := by
-      funext j
-      fin_cases j <;> rfl
-    exact eq ▸ C.independent.comp keep inj
   have units (j : ℕ) (pos : 0 < j) (pay : j ≤ p) : (j : K) ≠ 0 :=
     (ho.hasQuadratureOrder.isUnit pos pay).ne_zero
-  exact dependent_affine_six_impossible units hp (r 0) (r 1) independent (x 0) (u 1)
-    (x 1) (C.B 1 1) e dependent (guard 1 (by decide)) noThree noPair affine clock₂
-    singular
+  obtain ⟨_,noThree,noPair,nondep⟩ := six_centered_affine_opening units hp r C.B x u
+    C.independent C.weak (fun i j => advance i j.castSucc) center guard singular
+  exact ⟨u,u0,advance,center,guard,noThree,noPair,nondep⟩
+
 /-- The two dimension caps and the same native six-column scan
 exclude the dependent affine factors. The surviving witness keeps
 its centered and clock recurrences, not just its nonzero coupling. -/

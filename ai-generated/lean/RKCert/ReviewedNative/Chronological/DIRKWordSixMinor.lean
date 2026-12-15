@@ -454,6 +454,33 @@ private theorem first_compressed_input {s : ℕ} {E : Fin 6 → Stages K (s+1)}
     simpa only [r, rowsOf_apply, F, Fintype.linearCombination_apply_single, one_smul,
       LinearMap.zero_apply] using h'
 
+/-- The paid six-input minor depends only on the actual scan and
+its three preceding submodules. Either order of the physical stages
+can use this statement after reindexing the primitive and the clock. -/
+theorem six_head_minor_of_paid_scan {s p : ℕ}
+    (L B U : Submodule K (Stages K (s+1))) (incLB : L ≤ B) (incBU : B ≤ U)
+    (small : finrank K U ≤ finrank K L+3 ∨ finrank K U ≤ finrank K B+1)
+    (T : Stages K (s+1) →ₗ[K] Stages K (s+1)) (weak : WeakCausal T) (z : Stages K (s+1))
+    (tLB : L ≤ B.comap T) (zLB : L ≤ B.comap (LinearMap.mulLeft K z))
+    (tBU : B ≤ U.comap T) (zBU : B ≤ U.comap (LinearMap.mulLeft K z))
+    (f : Fin 6 → Stages K (s+1))
+    (C : WeakRowCompression (d:=5) (fun j => normalize U (f j)) ((normalize U).comp T))
+    (clock : ∀ j : Fin 5, f j.succ = z*f j.castSucc)
+    (paid : ∀ j : Fin 4, T (f j.castSucc.castSucc) -
+      (((j.val+2 : ℕ) : K)⁻¹) • f j.succ.castSucc ∈ B)
+    (paidEnd : T (f 4) - (6 : K)⁻¹ • f 5 ∈ U)
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (pay : 6 ≤ p) :
+    let i := C.label 0
+    let a (j : Fin 6) := normalize U (f j) i
+    (Matrix.of fun j : Fin 4 =>
+      ![a j.succ.castSucc-z i*a j.castSucc.castSucc,
+        a j.succ.castSucc/((j.val+2 : ℕ) : K),
+        a j.succ.succ/((j.val+3 : ℕ) : K),
+        a j.succ.succ/(((j.val+2)*(j.val+3) : ℕ) : K)]).det = 0 := by
+  obtain ⟨live,before⟩ := first_compressed_input C
+  exact six_head_minor_singular_of_paid_bank L B U incLB incBU small T weak z tLB zLB tBU zBU
+    (C.label 0) f before live clock paid paidEnd units pay
+
 /-- The actual forward word data pay the four inputs and final
 advance needed to force a singular minor at the first scan label.
 Either a two-grade cap of three or an adjacent cap of one pays the rank.
@@ -478,7 +505,6 @@ theorem forward_word_six_greedy_minor_of_dim_caps {s p : ℕ}
   let f (j : Fin 6) := c ^ (j.val+1)
   dsimp only
   intro C
-  obtain ⟨live,before⟩ := first_compressed_input C
   have units (n : ℕ) (hn : 0 < n) (hpay : n ≤ p) : (n : K) ≠ 0 :=
     (ho.hasQuadratureOrder.isUnit hn hpay).ne_zero
   have causal : WeakCausal (mat A) := by
@@ -495,11 +521,11 @@ theorem forward_word_six_greedy_minor_of_dim_caps {s p : ℕ}
     change (((n+1 : ℕ) : K)⁻¹) •
       (((n+1 : ℕ) : K) • mat A (c ^ n) - c ^ (n+1)) ∈ F (n+1) at lm
     rwa [smul_sub, smul_smul, inv_mul_cancel₀ (units _ (by omega) (by omega)), one_smul] at lm
-  exact six_head_minor_singular_of_paid_bank (F 4) (F 5) (F 6)
+  exact six_head_minor_of_paid_scan (F 4) (F 5) (F 6)
     (acWordZeroSpace_mono A (by decide)) (acWordZeroSpace_mono A (by decide)) small
     (mat A) causal c (mat_acWordZeroSpace ho 4 (by omega)) (diag_acWordZeroSpace A 4)
     (mat_acWordZeroSpace ho 5 (by omega)) (diag_acWordZeroSpace A 5)
-    (C.label 0) f before live clock (fun j => acWordZeroSpace_mono A (by have := j.isLt; omega)
+    f C clock (fun j => acWordZeroSpace_mono A (by have := j.isLt; omega)
       (paid (j.val+1) (by have := j.isLt; omega))) (paid 5 (by omega))
     units hp
 

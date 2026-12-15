@@ -909,3 +909,250 @@ Vandermonde kernel has no zero entry. No exclusion
 of this three-active configuration is claimed.
 
 Run `python3 -B dirk14-measured-triple-jacobi-check.py` for the exact Jacobi conditions and common-root check.
+
+
+## The pure measured double has exactly three live cubic-active sites
+
+**Result.** Consider the measured
+canceled-double survivor with **seven** distinct measured labels,
+so there is no additional same-clock zero-cubic tail member.
+The common active clock `lambda=c2=c19` has exactly three live
+cubic-active stages (one early and the measured pair). It has
+no inactive live stage there unless it is a proper terminal
+Jacobi root; at a terminal Jacobi root it has exactly one
+such inactive live stage, necessarily early. The paired
+placements `{12,19}` and `{13,19}` are not excluded.
+
+### The invariant subspace at this clock
+
+Use the preceding survivor decomposition, in which the actual
+fourth head is `H`, the extra sixth pure `K` reads differently
+on the measured active pair, and on the live sites
+```
+(C-lambda I)K=H S3(c),     deg S3<=3 .
+```
+Here `S3(lambda)!=0`: otherwise
+`K-H[S3/(x-lambda)](C)` would be a sixth pure supported
+on the live lambda block, and its signed active-pair pool
+would be nonzero because its two reads differ. There is
+no other lambda site on the suffix, so this contradicts
+pairing with the actual supported `Z`.
+
+It follows that `H=0` at **every** live lambda site,
+including any inactive one. The part of the global
+reflected sixth space supported on this live block is
+exactly `span(Bd)`. Indeed the live sixth pure basis is
+`d,H,CH,C^2 H,K). If a combination supported on the
+block has `K`-coefficient `beta` and moving part
+`H P2(c)`, then on the six distinct measured inactive
+clocks (all different from lambda), the nonzero head
+and the primitive relation give
+```
+beta S3(x) + (x-lambda) P2(x)=0 .
+```
+The degree is at most three, so the equality at six
+points is identical. Evaluating at lambda gives
+`beta=0`, then `P2=0`. Thus only `Bd) remains.
+
+The live seventh pure room follows from the published
+mask identity `BF7^+=F6^-+CF6^-`: it is
+`span(d,K,H,CH,C^2H,C^3H)`, since the additional
+clock on `K` has the displayed relation. The trace of
+`E7^+` at the live lambda block is therefore exactly
+`span(1,d,K)` there. Its rank is two if all sites are
+active, or three if one is inactive: compare the two
+different active `K` values and then an inactive `d=0)
+read. The full trace annihilator supported in the block
+is precisely the one-dimensional reflected sixth
+subspace just calculated (the tight seam
+`F6^-=(E7^+)^perp`). Thus the number of live lambda
+sites is three in the first case and four in the
+second. There are already at least three live active
+sites: the observed measurement pair does not cancel
+in the original output weights, so the
+actual cubic weight pool needs an additional early
+active site. The stated exact active/inactive counts
+follow.
+
+### Jacobi clock if and only if the inactive site exists
+
+The literal terminal axis now has live representation
+```
+e20 = phi(c) + alpha d + beta K + H J3(c),
+```
+with `phi=xD6` its fixed Jacobi model, and `J3` of
+degree at most three. The active pair has equal clock
+and cubic and different `K` reads, forcing `beta=0`.
+Since `H` vanishes at every live lambda site, an
+inactive lambda site would give `phi(lambda)=0`.
+
+Conversely suppose `phi(lambda)=0` and there is no
+inactive lambda site. Divide
+`J3=eta S3+(x-lambda) Q2` with `deg Q2<=2`
+using `S3(lambda)!=0`. The genuine grade-six column
+```
+U_lambda = [phi(x)/(x-lambda)](c) + eta K + H Q2(c)
+```
+has read `e20/(c-lambda)` on live sites off lambda.
+At the sole early active lambda site its read can be
+canceled by subtracting a multiple of `d`.
+Hence after removal of any dead-coordinate read it
+is a supported vector with true grade-six lift.
+Such a vector is in `W0`, so its scalar model has
+to belong to `x^k P1+span(phi)`. But the model
+`phi(x)/(x-lambda)` has degree six, rules out the
+degree-seven terminal component, and is not in
+`x^k P1` (degree if `k<=4`, or simple origin zero
+if `k=5`). Contradiction. Exactly one early live
+inactive lambda site is therefore required when
+lambda is a Jacobi root.
+
+In the group of three live active sites, all three
+`K` reads are distinct. The equations
+`sum_D b=0,sum_D b K=0` follow from the cubic and its
+product with the true sixth pure. Two value groups
+would force each aggregate to vanish, impossible
+for a singleton group. Consequently
+`sum_D b K^2!=0` by the three-node Vandermonde.
+Equivalently `b^T(d Z^2)!=0`, since on that block
+`Z=constant+gamma K` with `gamma!=0`. This last
+expression is an **order-sixteen** contraction,
+not a paid zero at order fourteen.
+
+Finally, if the one early inactive lambda site
+sees only one earlier distinct nonzero label
+`t!=lambda`, its zero cubic **and** zero fourth
+primitive defect (both `d,H` vanish there) give
+`t=lambda/2`. The pooled primitive weights on
+`0,lambda/2,lambda` are exactly
+`lambda/6,2lambda/3,lambda/6` by the first three
+power moments. The actual tap from the sole early
+active stage to this inactive site is zero because
+`Ad` vanishes there and the dead stage cannot yet
+tap it. This is a conditional local shape, not
+a promise that only one buffer occurs.
+
+## One scalar determines the earlier copy's reverse taps
+
+**Result.** Keep the pure measured
+canceled double of the real ordinary width-20 DIRK14 monomial
+plane. The two cubic-active tail rows are `p,19` with
+`p=12` or `13`; the other six nonterminal tail clocks are
+distinct and inactive. The actual reverse taps from row
+`p` into those six sites are determined up to one nonzero
+scalar by a fixed endpoint kernel. This is an exact
+smaller residual, not an exclusion of either placement
+or of any allowed common clock.
+
+### The endpoint representer selects the unique tap direction
+
+Write `I0` for the six inactive nonterminal tail sites,
+`s_i=b_i Z_i`, and `T=B_S^(-1) A_SS^T B_S` for the
+actual normalized reverse primitive. Set `y=1-c` and
+`tau=a19,19=(1-lambda)/2`. Let `H` be the one genuine
+fourth head; normalize it by
+```
+s_i H_i N'(c_i)=1  (i in I0),     N(x)=product_(i in I0)(x-c_i).
+```
+This is allowed by the nonzero barycentric line of the
+six inactive reads. The polynomial quadrature on `I0`
+is exact through degree eight for the signed functional
+`mu=x^k dx-delta_1/56`: only the canceled pair's
+measure was removed. In the diagonal form of weights
+`s_i` on `I0`, the degree-four clock space has a
+positive Gram and `H` spans its nondegenerate
+one-dimensional orthogonal complement.
+
+With `ell_i=T_p,i` on `I0`, use zero entries before
+row `p`. The paid placement equations already give
+```
+sum ell_i y_i^m=0   (1<=m<=4),       sum ell_i H_i=0 .
+```
+Thus the vector with reads `ell_i/s_i` is orthogonal
+to `(1-x)P3` and to `H`. The latter puts it in
+the degree-four clock space, since that positive
+five-space has full orthogonal complement `span(H)`.
+Within the clock space, the former four equations
+leave exactly the endpoint evaluation representer
+`R`, normalized by
+```
+<R,f>_mu=f(1)   for every f in P4.
+```
+Therefore for some nonzero real `t`,
+```
+T_p,i=t s_i R(c_i),          a_i,p=t b_p Z_i R(c_i)
+                                      (i in I0).
+```
+Here `t!=0` because if the intervening taps were all
+zero the two normalized reflected rows would agree
+on every word, contrary to full `E11^-`. The shape
+formula is valid also at row twelve when `p=13):
+there the structural zero on the left forces
+`R(c12)=0`.
+
+The representer is a degree-four polynomial and is
+proportional to the fixed orthogonal direction for
+`x^k(1-x) dx`: test it against `(1-x)P3`.
+Thus the published formal fifth generator
+`Q(1-x)` is proportional to `(1-x)R(x)`.
+On actual inactive sites it equals `H` times a
+nonzero affine polynomial, by the normalized
+fifth basis `d,H,CH`. This multiplier is not zero:
+otherwise a nonzero formal polynomial of degree
+five would vanish at all six distinct inactive
+labels. Since `H_i!=0`, at most one inactive
+site can have `R(c_i)=0`. Hence:
+
+* If `p=12`, at least five of the six actual later
+  inactive taps `a_i,p` are nonzero.
+* If `p=13`, row twelve is the unique omitted
+  root and **all five** actual intervening taps
+  `a_i,p` are nonzero.
+
+### Exact endpoint and sixth-pure calibrations
+
+The active copy tap sum is `T_pp+T_p,19=tau` from
+the actual cubic-head read. Since `sum_(I0) s_iR(c_i)=1`,
+the exact first reflected identity `T1=y` gives
+```
+T_p,20=tau-t,                 a20,p=b_p(tau-t)/b20.
+```
+Define the signed row `omega` supported on `I0`
+by `omega_i=s_i R(c_i)`. Then the entire normalized
+reverse row difference is explicitly
+```
+(e_p-e19)^T T
+  = a_pp(e_p-e19)^T + t(omega^T-e20^T).
+```
+In particular the endpoint and active row corrections
+do not add another tap degree of freedom.
+
+There is a canonical true forward sixth pure whose
+live reads equal the normalized `T(CH)): indeed
+`A^T C B H` is an actual reflected sixth pure,
+and `BF6^+=F6^-`. Call this lift `K^flat`.
+The literal right end gives `K^flat_19=0`, while
+the row-difference formula gives
+```
+K^flat_p = t sum_(i in I0) s_i c_i H_i R(c_i)
+         = t · leading_coefficient(R) != 0 .
+```
+The second equality is exactly the top coefficient
+of degree-five interpolation on the six distinct
+inactive clocks, by the barycentric normalization.
+Thus `K^flat` is the extra pure outside
+`span(d,H,CH,C^2H)), determined from the actual
+matrix rather than an arbitrary complement. In the
+monomial lift decomposition the coefficient of
+`K^flat` in `Z` is consequently calibrated as
+```
+(Z_p-Z_19)/(t · leading_coefficient(R)).
+```
+
+These orthogonal mean tests give a unique tap
+direction and the explicit endpoint correction,
+not a determined scale `t` or a restriction forcing
+`lambda` to be a terminal Jacobi root. The previously
+proved Jacobi-root dichotomy concerns whether an
+additional live inactive lambda site exists. No
+higher-order square is used here.

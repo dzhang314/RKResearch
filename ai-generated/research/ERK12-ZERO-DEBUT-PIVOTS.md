@@ -11,8 +11,9 @@ and [quadratic](ERK12-QUADRATIC-HEAD-PIVOTS.md) proofs at \(f_4=4\), and the
 [one- and four-dirty proof](ERK12-FOUR-DIRTY-TERMINAL.md) at \(f_4=3\).
 The actual donor and shifted reads are consequences, not additional
 hypotheses. No reflected debut, clock-alias, or ordinary-pool guard is
-imposed. This does not close other rank or adjoint flags or change the
-unrestricted real interval **19–20**.
+imposed. The [joint corollary](#the-aligned-third-adjoint-is-noninvariant)
+removes the forward-rank restriction for aligned invariant \(L_3\).
+The unrestricted real interval remains **19–20**.
 
 Use genuine rooted grade (tree size minus one), numerical \(E_j\),
 pure \(F_j\) (rank \(f_j\)), backward \(L_j\), \(Y=I-C\),
@@ -719,3 +720,30 @@ The clean-peer argument also works with four literal core
 indicators in the single-dirty branch if they and the genuine
 early relation (3) are earned there; this section does not
 supply those separate steps.
+
+## The aligned third adjoint is noninvariant
+
+In every real strictly explicit width-nineteen tableau of ordinary
+order twelve with \(bA=b(I-C)\), the true \(L_3\) is not clock-invariant.
+
+Indeed, alignment gives \(L_1=0\). The [strict growth and degree caps](erk12-nineteen-high-pure-rank/README.md#1-adjoints-and-exact-degree-caps)
+give \(\dim L_3\ge2\), and the [outgoing two-detector gain](erk12-nineteen-aligned-minimum-small-labels/README.md#1-two-labels-three-labels-and-the-intervening-invariance-obstructions)
+for invariant \(L_3\) would give
+\[
+       \dim L_5\ge \dim L_4+1\ge \dim L_3+3\ge 5.
+\]
+The [width-nineteen rank ledger](erk12-nineteen-high-pure-rank/README.md)
+leaves \((f_5,f_6)=(5,6),(5,7),(6,7),(5,8)\). The cap
+\(\dim L_5\le12-f_6\) excludes \((5,8)\) here, and the
+[complete six-quintic-pure join](erk12-nineteen-six-pure-aligned-mixed/README.md)
+excludes \((6,7)\).
+
+For \((5,7)\) the same cap gives \(\dim L_5\le5\). For \((5,6)\),
+the living terminal is at clock one, and the
+[literal unit obstruction](erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#1-broad-ingress-noninvariance-and-the-true-forward-marker)
+gives \(e_{19}\notin E_6\); the terminal-zero \(L_5\) lies in a
+rank-five hyperplane of the rank-six \(\operatorname{Ann}(E_6)\).
+Thus both remaining pairs would have invariant \(L_3\) of rank two,
+excluded [above for \((5,7)\)](#exhausting-the-forward-heads) and by the
+[separate \((5,6)\) reverse comparison](erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#aligned-invariant-third-adjoint-no-tableau).
+No conclusion about nonaligned tableaux or a new stage floor is implied.

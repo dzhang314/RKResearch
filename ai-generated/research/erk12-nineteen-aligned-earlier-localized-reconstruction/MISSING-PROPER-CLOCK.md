@@ -621,3 +621,82 @@ Together with the grade-five Radau and three-row
 proper missing-offpole-clock branch. It does not cover
 a missing numerical pole, different head-pool inventory,
 or general rank-two/unrestricted ERK12.
+
+## Nonliving missing clocks: the row-seven receiver cannot be continued
+
+This extension uses the same real aligned width-19 invariant-third rank-two chart with \(BF_5=0\), \(U_{\rm loc}=U\), seven distinct living stages (including the literal origin), and seven effective raw head labels. A single nonliving clock is missing, either at the numerical pole or off it, and its discrepancy pool is nonzero. This is a written exclusion of the missing-first row-seven branch only. The living-first row-eight branch and the unrestricted 19–20 interval are unchanged.
+
+At a missing numerical pole the indicator-block description of \(U\) has codimension two on the raw coordinates. If \(Z\) denotes omitted coordinates, then \(|Z|+\sum_B (|B|-1)=2\). The nonzero missing pool implies \(|Z|\ge1\). If \(|Z|=2\), the blocks are singletons and the opposite pair is on \(Z\); its later member is the protected raw position. If \(|Z|=1\), the only nonsingleton block is a pair, supporting the opposite pair, again with its later member protected. Thus in either case the only core sites before the first proper living stage are the three early representatives. Use the gauge with \(w\) zero on the indicator blocks. The corresponding off-pole inventory has the same three early core sites.
+
+The prior prefix count excludes a missing-first row eight by the
+shared fourth-regular factor. Suppose the earliest missing raw
+read \(i\) is row seven. Its scalar rule through degree four uses
+only the origin and two regular raws at distinct clocks \(a,b\);
+all three prior core block tap sums vanish by \(AU\subset F_5\).
+Normalize all clocks and matrix taps by the nonzero missing
+clock, making it one. The usual three-node left Radau rule on
+\([0,1]\) now gives \(a+b=6/5\) and \(ab=3/10\).
+Write \(\omega_a,\omega_b\) for the two regular donor weights.
+Writing \(p(y)\) for the nonzero head read at the normalized
+regular label \(y\), the genuine \(Aw\) condition at \(i\) gives
+\(\omega_a p(a)+\omega_b p(b)=0\).
+
+The first proper living stage \(x\) cannot immediately follow
+\(i\): its seven-stage order-six normalized predecessor would
+have its final predecessor \(i\) at clock \(x\) by the native
+midpoint endpoint, contrary to the missing clock being nonliving.
+A new regular raw \(t\) must occur before \(x\), because all
+three core representatives already precede \(i=7\) and any
+other literal core or omitted pole peer is the protected later
+position \(p\ge16\), after \(x\). Take the first such \(t\).
+Before that regular read the only noncore donors are \(0,a,b,1\).
+
+For any \(Q\in X P_3\), the true degree-at-most-five primitive
+defect is in \(F_5=U+wP_1(C)\). At the three regular receivers
+\(a,b,t\), its \(U\)-part vanishes. Every core indicator's
+total tap at these receivers is \(p(y)\) times a fixed affine
+polynomial in \(y\), by \(AU\subset F_5\); multiplying its
+common \(Q\)-read can be absorbed into the affine term.
+The literal origin contributes zero. With \(S(X)=(X-a)(X-b)(X-t)\),
+eliminate the affine term by the divided difference on \(a,b,t\).
+The \(Aw\)-row likewise has degree-at-most-one quotient, and the
+missing raw head read is zero. Consequently
+\[
+ \sum_{y=a,b,t}\frac{JQ(y)}{p(y)S'(y)}
+   =\Lambda\left(\frac{Q(b)}{p(b)}-\frac{Q(a)}{p(a)}\right)
+      +\Xi Q(1).
+\]
+For example the term \(\Xi\) is the actual tap to \(i\) at the
+third regular receiver divided by \(p(t)S'(t)\). The actual
+tap to \(b\) there times \(p(b)/(p(t)S'(t))\) is \(\Lambda\).
+All chronological core taps are included, even if one earlier
+member of a balanced block is available and its later member
+is not. Normalizing by a possibly negative missing clock does
+not change which physical stage precedes which.
+
+Now use the two explicit primitives, writing \(U_0(X)=X^2(X-1)^2\):
+\[
+ \begin{array}{ll}
+ Q_0=X(X-1)(X-a)(X-b), & JQ_0=(4X-3)U_0/20,\\[1mm]
+ Q_1=X(X-1)(X-\tfrac12), & JQ_1=U_0/4.
+ \end{array}
+\]
+The first primitive uses precisely the two Radau symmetric
+coefficients above. \(Q_0\) kills both terms on the right.
+So does \(Q_1\): it vanishes at one and zero, and its integral
+to one is zero, so the normalized Radau rule gives
+\(\omega_aQ_1(a)+\omega_bQ_1(b)=0\).
+Together with \(Aw=0\) and nonzero regular taps this makes
+\(Q_1(a)/p(a)=Q_1(b)/p(b)\).
+
+The two displayed \(JQ\)'s now imply that
+\(U_0(y)/(p(y)S'(y))\) has its two moments of degrees zero and
+one zero on the three distinct regular clocks. The kernel is
+the barycentric line \(1/S'(y)\). In particular
+\(U_0(a)/p(a)=U_0(b)/p(b)\). Thus \(Aw=0\) implies
+\(\omega_a U_0(a)+\omega_b U_0(b)=0\), but exact Radau
+quadrature gives \(J[U_0](1)=1/30\). Contradiction.
+This proof does not need a determinant, distinctness of \(t\)
+from the numerical origin, or a particular valuation of the
+missing clock or \(P\). It uses no grade above five in the
+scalar equations at regular receivers.

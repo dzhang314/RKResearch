@@ -26,52 +26,83 @@ Use Python with `python-flint` and SymPy. Run:
 
 The SHA-256 of the uncompressed exact archive is `824794a915237949399e5a13d270235c8a8bb07c18bb674e612da890115dda40`.
 
-## Why three clean receivers cannot finish order ten
+## Keeping the old donor trace requires five new live clocks
 
-Retaining this seed's thirteen clocks and the three actual columns
-$Ac,Ac^2,Ac^3$ on those coordinates, an order-ten extension with at most
-three added stages needs a nonzero-output added stage that fails C(4).
-Old output weights are free. Even old taps may change if those particular
-columns stay fixed. Individually silent new rows may be dirty. This is a
-construction obstruction, not a sixteen-stage lower bound.
+An order-ten extension that keeps this seed's thirteen clocks and actual
+columns $Ac,Ac^2,Ac^3$ needs at least **five distinct clocks among added
+rows with nonzero output weight**, counted even when they also occur in
+the old array. Old weights may change, old taps may change if the donor
+trace stays fixed, and signed weights and individually silent rows are
+allowed. This rules out the frozen route with at most four new rows.
+It is not an unrestricted 18-stage lower bound.
 
-Use the seed's scale $\gamma$, $T=A/\gamma$ and $x=c/\gamma$. Put
-$D_j=jTx^{j-1}-x^j$ for $j=2,3,4$, with coordinatewise powers.
-Every product of $x$ and these defects of grade at most nine is
-output-null if it contains a defect. Expanding a $D_j$ replaces an
-attached size-$j$ bush by $j$ attached leaves, with the normalization
-making their scalar contributions equal. All terms are paid at the
-same ordinary rooted order (one plus the grade).
+### The old donor identity
 
-Assume now that every nonzero-output added row is C(4)-clean. The old
-output covector annihilates
+Normalize by the seed's $\gamma$, so $T=A/\gamma$, $x=c/\gamma$, and
+$D_j=jTx^{j-1}-x^j$ for $j=2,3,4$. In a putative order-ten tableau
 $$
- D_2,\qquad x^i D_3\ (0\le i\le2),\qquad
- x^i D_4\ (0\le i\le5),\qquad D_4^2.
+ b^\top(x^k D_j)=0 \qquad (j=2,3,4,\ 0\le k\le9-j).
 $$
-These eleven columns are independent by the replay below. Write the old
-covector $aU+bV$ in a basis of their annihilator. Homogenize the remaining
-scalar moments by a target scale $m$:
-$$
- R_j=m\gamma^{-j}/(j+1)-aU(x^j)-bV(x^j),\qquad 0\le j\le9.
-$$
-If $m=1$ is attained, the $5\times6$ Hankel matrix
-$(R_{i+j})_{0\le i<5,\ 0\le j<6}$ factors through the at most three new
-row evaluations, even with repeated clocks and signed weights. Its
-$4\times4$ minors are ternary quartics in $m,a,b$. The replay shows that
-they span all fifteen quartics. Their simultaneous vanishing therefore
-implies $m^4=0$, excluding $m=1$.
+Indeed $jTx^{j-1}$ and $x^j$ replace one attached bush of size $j$ by
+$j$ attached leaves with matching exact normalizations. The other $k$
+leaf attachments give ordinary order $j+k+1$.
 
-Run `python3 -B frozen_receiver.py tableau.json.gz`. The checker reads the
-[original archive](tableau.json.gz) and uses its actual
-[block algebra](base.py) and [matrix convention](construct.py): the
-archived coordinate is $h=x-1=N\mathbf1$ and each pair satisfies
-$h^2-Sh+P=0$. The real splitting verified above identifies its coefficient
-coordinates with the real physical stages. Both ranks are computed at
-$p=193,\ q=143,\ z=172$, a good reduction of the same two fixed defining
-root relations. All archive
-denominators and chosen pivots reduce to units. The first selection
-therefore gives a characteristic-zero annihilator basis with the
-computed reduction. The second rank gives a nonzero quartic coefficient
-determinant over the same field, hence also over its real embedding.
-No unknown clock or weight is reduced modulo $193$.
+The exact replay verifies three facts on the old coordinates. The only
+nonzero $D_2$ is at row 1. The $D_3$ support is contained in rows
+$1,2,3,6$, with nonzero values at each of $2,3,6$; these four old clocks
+are distinct. On the **other nine rows** it checks the common identity
+$$
+ (x-\eta)D_4=Q(x),\qquad Q=\alpha J_4+\beta J_5,\qquad \alpha\ne0 ,
+$$
+where $J_j$ is the shifted Legendre polynomial on the normalized scalar
+interval, scaled as $J_j(X)=\gamma^{-j}P_j(2\gamma X-1)$ with standard
+Legendre $P_j$. The scalar functional is
+$\mathcal I(X^k)=\gamma^{-k}/(k+1)$. Hence $\mathcal I(X^kQ)=0$ for
+$0\le k\le3$ and $\mathcal I(X^4Q)\ne0$:
+$X^4$ has a nonzero $J_4$ coefficient and $J_5$ is orthogonal to it.
+
+### Borrow matched old weights before counting the new clocks
+
+Suppose the set $S$ of added nonzero-output clocks has size at most four.
+The paid $D_2$ moments interpolate on $S$ together with the first old
+clock. They force the first old weight to vanish unless its clock is
+already in $S$. The weighted $D_3$ support is now contained in $S$
+and at most three other labels (the old rows $2,3,6$). The seven
+moments $0\le k\le6$ interpolate on this set. Thus all old
+lower-defective rows outside $S$ have zero weight. This also handles a
+new clock coinciding with any of the four exceptional old clocks:
+the old and new weighted contributions there belong to the same pool.
+
+On the full tableau set $E=(x-\eta)D_4-Q(x)$. The weighted vector $bE$
+is supported only at clocks in $S$, since the nine other old rows have
+zero $E$. For $0\le k\le4$, the marked fourth-defect moments give
+$b^\top x^k(x-\eta)D_4=0$, and scalar quadrature gives
+$b^\top x^kQ=\mathcal I(X^kQ)$ (degree at most nine). The first four
+moments of the pooled $bE$ at $S$ therefore vanish, forcing all its
+masses to be zero by the Vandermonde matrix. Its fourth moment is
+$-\mathcal I(X^4Q)\ne0$, a contradiction.
+
+The same proof permits changes to the thirteen designated old tuples
+$(c,Ac,Ac^2,Ac^3)$. Mark the actual clocks of all live added rows and
+of all live old rows with a changed tuple, not the pre-move clocks.
+Outside these marks the argument still sees only the unchanged old
+donor trace, so there must be at least five distinct marked clocks.
+In particular, with three added rows at least two actual live
+changed-old clocks must be distinct and outside the added live labels.
+
+### Exact replay
+
+The checker uses the original [`tableau.json.gz`](tableau.json.gz), with its declared real
+embedding and real splitting above. It checks the original
+$u=7q,z$ monic-field equations in rational arithmetic. Each pair's
+coordinate is $h=x-1$ and $h^2-Sh+P=0$; the two physical $D_3$ values
+in the first pair are nonzero because the checked defect is a nonzero
+multiple of $h$ and $P\ne0$. For the common fourth identity, three
+block-coefficient rows give a Cramer determinant and a nonzero
+$J_4$ numerator. The checker verifies the resulting identity on all
+nine block-coefficient coordinates without choosing a second real
+root or doing any modular transfer.
+
+Run `python3 -B frozen_receiver.py tableau.json.gz --full-trace`.
+Omit the flag to replay the earlier clean-receiver Hankel certificate
+with its original output.

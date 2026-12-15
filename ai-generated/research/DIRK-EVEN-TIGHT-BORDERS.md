@@ -618,3 +618,118 @@ at least five diagonal entries belong to each maximal ideal: reduce
 to its residue field, where \(14!\) remains a unit. In particular at
 least five diagonal entries are nonunits, though they need not be
 zero in the ring.
+
+## The output weight mask at width twenty
+
+Assume full rooted order fourteen and the two exact middle seams.
+Let \(B\coloneqq\operatorname{diag}(\mathbf b)\) and \(D\coloneqq\ker B\),
+and write \(z\coloneqq\dim D\), \(d\coloneqq\dim(D\cap F_6^+)\).
+The rooted product through total grade thirteen gives
+\[
+ BF_6^+\subseteq(E_7^+)^\perp=F_6^-.
+\]
+Indeed a forward pure of grade at most six multiplied entrywise
+by any forward word profile of grade at most seven has zero
+output. The image of this map has dimension \(5-d\).
+It vanishes on \(D\), and \(F_6^-\) also annihilates \(D\cap F_6^+\)
+by the middle seam. Thus
+\[
+ \operatorname{rank}(F_6^-\longrightarrow D^*)
+       \ \le\ \min(d,z-d).                                      \tag{*}
+\]
+
+### Outgoing taps of dead stages
+
+For each dead stage \(j\) the associated column of six moments is
+\(\bigl(\sum_{i>j} b_i a_{ij}c_i^k\bigr)_{k=0}^5\).
+These are the dead-coordinate restrictions of six grade-six
+reflected primitive discrepancies: use the input \(Bc^k\)
+and note that the scalar clock-profile term vanishes at \(j\).
+Hence this moment matrix has rank at most the bound in (*).
+With one dead stage all six moments vanish. If at most six
+distinct live clocks occur downstream, Vandermonde makes every
+weighted tap **pool** at one clock vanish. A pool gives a raw
+zero tap only when its single contributor has nonzero weight.
+In particular, if at most six live stages lie downstream and
+have pairwise distinct clocks, the single dead stage can be
+deleted, contradicting the width-twenty word lower bound.
+
+If the forward cubic is silent, \(B\mathbf d_3^+=0\), and there
+is just one dead coordinate, it must be stage two. The first
+nonzero clock occurs there: otherwise the first two forward
+rows agree on every word, since the two low primitive identities
+hold, contradicting full \(E_{11}^+\). At the second stage the
+clock \(c_2\ne0\), the diagonal is \(c_2/2\), and the cubic
+defect is \(c_2^3/6\). Thus \(\mathbf e_2\in F_3^+\), and
+the high seam improves the six moment equations to ten:
+\[
+        \sum_{i>2} b_i a_{i2}c_i^k=0,\qquad 0\le k\le9.
+\]
+Indeed \(A^{\mathsf T} Bc^k\) belongs to \(E_{10}^-\) at those
+grades and is killed by \(\mathbf e_2^{\mathsf T}\).
+These are again pooled equations for up to ten downstream clocks.
+There are in fact at least seven distinct downstream live clocks
+in this single-dead situation: the weight-\((1-x)\) Hilbert matrix
+of size seven is nonsingular by the degree-thirteen moments,
+so there are at least seven distinct live labels other than
+the terminal clock one. Counting that clock and allowing the
+first-stage label leaves at least seven labels after stage two.
+
+An optional real refinement is available for the tapped fibers.
+Since \(A\mathbf e_2\in F_4^+\), its entrywise square gives the
+six equations \(\sum_{i>2} b_i a_{i2}^2 c_i^k=0\), \(0\le k\le5\).
+If at most six clock fibers have any nonzero outgoing tap
+and all weights within each such fiber have the same sign,
+pooling these equations also kills every individual tap.
+With mixed signs and repeated clocks neither the linear nor
+the quadratic tests justify replacing their pools by raw taps.
+
+### The reflected terminal and the real weight signs
+
+With no dead weights \(BF_6^+=F_6^-\). All forward pures vanish
+at the literal first stage, so all reflected grade-six pures
+vanish at their terminal. In standard stage order let \(P\)
+reverse the stages; the reflected matrix is
+\(P B^{-1}A^{\mathsf T}BP\) with weights \(P\mathbf b\).
+Its first two primitive identities are exact. Consequently
+every reflected elementary profile through grade five is
+already a word profile: in a product of total grade at most
+five at most one factor can deviate from its clock polynomial,
+as each such factor costs at least three grades. Applying the
+reflected matrix therefore gives a word primitive discrepancy
+through grade six, zero at the terminal. That stage has zero
+diagonal and clock one, so its row, restricted to the other
+nineteen stages, is a genuine order-six output. This does not
+assert ordinary order fourteen of the reflected tableau.
+In particular \(\sum_i b_i a_{i1}c_i^k=b_1/(k+1)\) for \(0\le k\le5\).
+
+Over the reals let \(p_+,p_-\) count the strictly positive and
+negative output weights. On the live coordinates the weighted
+form is nondegenerate, and the degree-six clock polynomials
+give a positive definite space of dimension seven by quadrature.
+The restricted \(F_6^+\) is a totally isotropic space of
+dimension \(5-d\) in its orthogonal complement. Hence
+\[
+                  p_-\ge5-d,\qquad p_+\ge12-d .
+\]
+If \(p_-=5-d\), the orthogonal complement of that isotropic
+space, modulo itself and after removing the clock-polynomial
+space, is positive semidefinite. Subtracting from the two
+endpoint axes their projections onto the clock polynomials
+therefore gives the positive semidefinite Gram matrix
+\[
+ D_b-D_b
+   \begin{pmatrix}49&7\\7&49\end{pmatrix}D_b,\qquad
+ D_b=\operatorname{diag}(b_1,b_s).
+\]
+Here a dead endpoint contributes the zero vector and the three
+kernel values are those of the shifted Legendre polynomials
+through degree six. If both endpoint weights are live, each
+is strictly between zero and \(1/49\), and
+\((1-49b_1)(1-49b_s)\ge49b_1b_s\). In particular equal endpoint
+weights in this case are at most \(1/56\).
+
+These tests are necessary conditions only. The remaining
+clock multiplicities, signed tap cancellations, and weight
+masks are open; none of the pooled moment equations is a
+classification of the surviving tableaux.

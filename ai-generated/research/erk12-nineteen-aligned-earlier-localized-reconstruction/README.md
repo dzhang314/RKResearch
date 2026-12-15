@@ -3785,3 +3785,156 @@ for each place above five:
 In all other cases the four-activity hypothesis of the preceding
 argument is automatic. In the exceptional cases the result is a
 finite guard for \(\lambda\), not an exclusion or a new stage bound.
+
+### The raw-origin chart with four active late receivers is impossible
+
+Keep seven living stages with a raw literal origin and
+\(\lambda\ne0\) in the terminal pencil. Assume the last four
+nonterminal living sites are \(h\)- or \(\sigma\)-active.
+They are the single living \(\sigma\)-peer and the three
+distinct roots of \(S\). Since all these clocks are nonzero,
+\(\theta\ne0\) and \(S(0)\ne0\). The \(h\)-fit at the literal
+origin gives \(h_1=\sigma_1=0\). The common late-activity lemma
+above puts \(d\in U\) and leaves \(r=3\); its proof of
+\(f_p=0\) also already covers \(r=4\).
+
+**The raw pole fits at \(p\) for \(r=3\).** If \(f_p\ne0\),
+the tests \(\sigma f=\sigma(f^{\odot2})=0\) require at least
+three raw positions on the support of \(\sigma\). Indeed,
+there is just one living peer, with \(f=0\) and nonzero
+\(\sigma\)-coefficient. With at most two raw peers, either a
+nonzero value of \(f\) is a singleton and its \(\sigma\)-sum
+cannot vanish, or both raw values are the same nonzero value
+and their sum of \(\sigma\)-coefficients is the negative of the
+living coefficient. Here the singleton condition follows from
+the three Vandermonde rows with powers \(0,1,2\).
+
+The twelve raw positions are now exhausted by the literal
+origin, silent row two, seven distinct offpole active raws
+away from the roots of \(S\), and the three supported raws.
+Thus there are ten offpole \(h\)-pools at most, and the pole
+pool must be nonzero. Every \(U\)-vector vanishes at the seven
+offpole active raws, by clock invariance and \(hU=0\): at
+each label there is only one such active raw and any row-two
+peer is silent. The origin read is zero. Since \(\dim U=2\),
+there is a nonzero restriction of a \(U\)-vector to the three
+supported raws. It kills the restrictions of \(h,\sigma\)
+and \(\sigma\odot f\), the last by true grade \(3+3+5=11\).
+The first two rows are independent there: proportionality
+would make \(f\) constant nonzero on those raws, contradicting
+\(\sigma f=0\) since their \(\sigma\)-sum is nonzero.
+Thus on the three raws we have
+\(\sigma_i f_i=a h_i+e\sigma_i\). The case \(a=0\) gives the
+same constant-value contradiction. Otherwise the \(h\)-fit
+gives \((f_i-e)(f_i-S(\theta))=a\nu\). Sum against \(\sigma\)
+there. Since the first two powers of \(f\) have zero weighted
+sum, this gives \(eS(\theta)=a\nu\), hence
+\[
+               \sum_{\rm raw,\ pole}h_i
+                 =-\frac{\nu}{S(\theta)}
+                              \sum_{\rm raw,\ pole}\sigma_i .
+\]
+The living pole read has the same ratio. This contradicts the
+nonzero pole pool, proving \(f_p=0\).
+
+**Two paid reverse primitives.** Put \(g=S(c)-f\) and \(u(X)=S(1-X)\).
+The nonzero ordinary row \(b\odot g\) is supported on the terminal
+and the three nonterminal living clocks \(x,y,\theta\), in that
+physical order. In reflected reverse order let \(t=1-\theta\)
+and \(z=1-y\). All three nonterminal contributors are strictly
+before \(p\). For \(Q(0)=0\) the row
+\[
+ R_Q=(b\odot g)Q(Y)A-bJ[Qu](Y)
+\]
+therefore kills \(e_p\). The corrected living pole axis
+\(e_\ell-(\sigma_\ell/\sigma_p)e_p\) belongs to \(E_6\),
+since the two \(h/\sigma\) ratios agree by \(f_p=f_\ell=0\).
+Applying \(R_X\) gives \(J[Xu](t)=0\), since the first term
+has no strictly later nonterminal contributor.
+
+As in the common late-activity argument, after removing the
+literal origin the raw part of \(g\) differs from a member of
+\(U\) only at \(p\). For \(Q=X(X-t)\), \(R_Q\) kills \(E_5\).
+Apply it to \(CY^jg\), \(j=0,1\). The factor \(C\) kills
+the literal raw origin, the \(U\)-part has grade at most five,
+and \(R_Q\) kills \(e_p\). Its terminal entry is also zero.
+The three remaining ratios \((R_Q)_i/b_i\), on nonterminal
+contributors, therefore satisfy two weighted Vandermonde
+equations with nonzero weights \(b_i g_i c_i\). The values
+of \(F=XD_5\) span their nullspace: the quadrature for \(uP_8\)
+makes the two moments equal to the integrals against
+\(X(1-X)D_5\) of \(u\) and \(Xu\). All three values of \(F\)
+are nonzero, since the forward clocks are roots of
+\(F-\lambda L\), \(F,L\) are coprime, \(\lambda\ne0\), and
+\(D_5(1-X)=-D_5(X)\). Strictness kills the first term of
+\(R_Q\) at the first two reverse contributors, since \(Q\)
+kills the terminal and the first reflected clock \(t\).
+Thus, with \(E=J[X(X-t)u]\), the two paid identities are
+\[
+                  J[Xu](t)=0,\qquad F(t)E(z)=F(z)E(t).
+\]
+Normalization of \(u\) to monic does not change these identities.
+
+**The reflected pencil cannot meet these identities.** Use the
+five-adic root classification for \((X-1)D_5-\lambda L\)
+above. If all its roots are integral and \(t\) is a unit,
+multiplying \(J[Xu](t)\) by five leaves \(t^5\ne0\).
+The remaining cases are the following.
+
+* If \(\bar\lambda=1\), \(t\) must be the unique small
+  reflection and \(\bar u=(X-3)^3\). Dividing the first
+  identity by \(t^2\) gives \(v_5(t)=1/3\) by comparing its
+  constant and \(t^3/5\) terms. Now \(E(t)=J[X^2u](t)\)
+  has valuation \(2/3\), from the term \(u_2t^5/5\).
+  At \(z\), a unit reducing to 3, the quartic coefficient
+  of the integrand of \(E\) is \(u_2-t\), a unit, so
+  \(v_5(E(z))=-1\). But \(v_5(F(t))=1/3\) and
+  \(v_5(F(z))>0\). The second identity fails.
+
+* If \(\bar\lambda=3\), the single divergent reflection \(w\)
+  must be a root of \(u\): a divergent \(t\) makes the highest
+  primitive term strictly dominate, and an integral \(u\)
+  with unit \(t\) fails as above. Write \(u=(X-w)q\) with
+  \(\bar q=(X-3)^2\). The first identity equates \(wJ[Xq](t)\)
+  and \(J[X^2q](t)\), of which the unmultiplied primitives
+  have valuations \(0,-1\), respectively. Hence
+  \(v_5(w)=-1\) and \(v_5(E(t))=-2\).
+  For \(s=v_5(z-t)>0\), expand \(E'\) at \(t\).
+  It has zero constant and coefficient valuations at least
+  \(-1\), giving \(v_5(E(z)-E(t))\ge-2+2s\).
+
+  The pencil shifted by 3 has constant of valuation 1:
+  \(2D_5(3)\) has valuation 2 and \(L(3)\) has valuation 1.
+  Its coefficients of degrees 1 through 4 are divisible
+  by five, the degree-five coefficient is a unit, and the
+  leader has valuation 1 by the divergent root. Thus the
+  five cluster displacements have valuation \(1/5\), with
+  the same leading fifth-power residue. In particular
+  \(s>1/5\). The Taylor coefficients of \(L\) at the cluster
+  have the bounds of §11: \(v_5(L(t))=1\), degrees 2 through
+  4 have valuation at least 1, and degrees 5 and 6 have
+  valuation at least \(1/5,0\), respectively. These follow
+  directly from the displayed coefficients of \(L(3+X)\)
+  there. Thus \(L(z)-L(t)-(z-t)L'(t)\) has valuation
+  strictly greater than \(1+s\).
+
+  On the actual reflected roots \(F(X)=\lambda X L(X)/(X-1)\),
+  and \(L'(t)=42\lambda L(t)/(t-1)\). Computing the
+  difference \(F(z)-F(t)\) using the Taylor expansion,
+  the linear term is
+  \[
+       \frac{\lambda L(t)(z-t)(42\lambda z-1)}
+            {(z-1)(t-1)}.
+  \]
+  The factor \(42\lambda z-1\) is a unit, reducing to \(2\),
+  so \(v_5(F(z)-F(t))=1+s\), whereas \(v_5(F(t))=1\).
+  In the second identity, \(F(t)(E(z)-E(t))\) has valuation
+  at least \(-1+2s\), strictly higher than that of
+  \((F(z)-F(t))E(t)\), which is \(-1+s\). Again impossible.
+
+This excludes the all-four-active case for seven living stages
+with a raw origin and \(\lambda\ne0\). Together with the
+finite-pencil guard, only the bounded set of \(\lambda\) for which
+the earliest of the last four nonterminal living stages is quiet
+can remain in this chart. The conclusion transfers to ordered
+fields by §14, and is not a general width-nineteen exclusion.

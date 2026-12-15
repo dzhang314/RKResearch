@@ -17,12 +17,10 @@ noncore fourth-column square at forward clock zero: that
 column is \(HL(C)\) with \(\deg L\le1\), so a local nonzero
 \(e_0((HL)^2)\) implies \(e_0(H^2)\ne0\).
 If additionally no nonzero forward clock in the prefix has a
-clean row (\(T_i=H_i=0\)), the first endpoint is not the fourth
-weighted nonzero debut. Any third must have a nonzero projected
-head and its first two literal reflected clocks must sum to 1.
-The additional assumption is used only in the weighted cuts.
-The first and second weighted debuts, and the resonant live-head
-third, remain open. These are written chart restrictions with
+clean row (\(T_i=H_i=0\)), the first endpoint is neither the third
+nor fourth weighted nonzero debut. The additional assumption
+is used only in the weighted cuts. The first and second weighted
+debuts remain open. These are written chart restrictions with
 exact arithmetic, not Lean certificates or a theorem that the
 exceptional clock is always zero. The unrestricted real interval
 remains 20–21.
@@ -932,6 +930,112 @@ and \(d\ne c\), respectively, by the replayed
 formulas. Thus the live-head nonresonant third
 endpoint is impossible.
 
+## Direct cut at a live-head resonant third endpoint
+
+Keep the same actual-origin and no-proper-clean assumptions
+as in the nonresonant third cut, now with \(S=1\).
+The literal first two clocks are the roots of
+\(R=x^2-x+1/5\). They remain compatible on all physical
+repeats: \(D_L\bmod R=11/125\), so the non-Lobatto
+forward identity fixes the active \(H\)-amplitude at each.
+Use \(F=J[xR]\), \(p_4=x(x-1)R\).
+At the first endpoint the head ratio is \(F(1)=1/60\),
+and the lower fit is \(Jp_4=LF-xp_4/10\), \(L=6(x-1)/5\).
+The endpoint moments are
+\[
+ Jp_4(1)=J[xp_4](1)=JF(1)=J[xF](1)=0,\qquad
+ J[x^2p_4](1)=-1/2100 .
+\]
+
+**Sextic endpoint test.** If two genuine quintic zero outputs
+have independent top pairs \(([p]_5,[q]_1)\) and their
+ideal primitives vanish at 1, at least one of their
+endpoint coefficients \(\alpha[p]_5+\beta[q]_1\) is nonzero.
+Indeed \((\alpha,\beta)\ne(0,0)\) by the weighted four-knot
+theorem (recover the fourth commutator from \(xJ-Jx=J^2\)).
+The zero read forces \(\Omega\) proportional to \(E\) on
+any two endpoint rows in the prefix. A genuine sextic
+zero output with nonzero ideal value at 1 would force
+\(B\) into the same line. Such two rows have rank one,
+against rank three of \(B,\Omega,E\) on the three
+retained endpoint rows.
+
+Before the fourth debut the quintics \(Bxp_4,(x-1)(BF-\Omega)\)
+and the sextic \(Bx^2p_4\) have zero input. Their scalar
+parts are anchored, \(\Omega=0\) at reflected zero, and
+\(B=0\) off the endpoint implies \(\Omega=0\), so the two
+old weighted labels and the endpoint account for all rows.
+The quintics have top pairs \((1,0),(1/4,1)\); their two
+ideal zeros and the sextic nonzero moment exclude a second
+endpoint before the fourth.
+
+Choose \(P=F+\kappa p_4\) to match the fourth head ratio
+at \(d\). The input \(z=BP-\Omega\) is zero through \(d\).
+The genuine lower fit and match are
+\[
+ L_P=\ell(x-1),\quad \ell=(6\kappa-1)/5,\quad
+ JP=L_PF-(\kappa-1)xp_4/10,\quad
+ -(\kappa-1)d/10=\kappa L_P(d).
+\]
+The lower match has nonzero constant \(\kappa\ell\) since
+\(d\ne0,1\); its slope \((4\kappa+1)(1-3\kappa)/10\) is
+therefore nonzero. In particular \(k_0=[P]_4\ne0\) and
+\(\delta=(6/5-(1+\ell))k_0\ne0\).
+The quartic commutator is refunded by \(a,b,d\) and the
+first endpoint. A first mismatch at a \(d\)-repeat would
+force \(L_P(d)=0\) by the two independent lower reads,
+against the match (\(\kappa=1\) would give \(d=1\)).
+The \(a,b\) blocks cannot mismatch. At a second endpoint
+before the fifth, \(xz\) has zero output, whether \(z\)
+matches there or that row borrows a zero diagonal.
+Together with \(Bv_5\), \(v_5=(x-d)p_4\), it gives top pairs
+\((k_0,1),(1,0)\) and both ideal values zero at 1. The
+sextic \(Bxv_5\) still has zero input and ideal value
+\(-1/2100\), so the same endpoint test excludes that row.
+
+The fifth debut \(g\) must fail the match, since the affine
+lower match cannot have another root. It has zero diagonal.
+The actual fits \(L_P,Q,M\) to \(JP,Jv_5,J[xP]\) agree with
+a common head ratio on \(a,b,d,g\). For
+\(D_Q=Q JP-L_PJv_5\), \(D_M=L_PJ[xP]-M JP\),
+the shared identity gives \((1+\ell)D_M=\delta D_Q\).
+After division by \(x-1\) the two endpoint values are
+\(Q(1)/60,-M(1)/60\), since \(P(1)=1/60\). They are not
+both zero: the first endpoint reads for \(Bv_5,xz\) would
+kill \(\alpha,k_0\alpha+\beta\). Thus \(M(1)\ne0\) by
+\(\delta\ne0\). The degree-seven bound and all known roots
+now give
+\[
+ D_M=A x^2 R(x)(x-d)(x-1)(x-g),\qquad A\ne0 .
+\]
+
+Use the shared pair \(z_1=(x-g)z,\ z_2=Bv_5-\xi z\).
+Their first later failure must occur by the sixth debut,
+and both quintic and both clock-multiple sextic outputs
+are zero through it by the commutator refund. A second
+endpoint through this prefix again fails the endpoint
+test: the paired quintics have independent top pairs
+and zero ideal values at 1, and \(B(x-g)v_5\) has zero
+input through that endpoint (even at a failure, since
+\(v_5(1)=0\)) and ideal value \(-1/2100\).
+
+The paired determinant is \((x-g)D_M/\delta\).
+No new clock is a root; an incompatible old off-endpoint
+repeat requires a double root because both ideal/head
+pairs vanish separately. Thus only a repeat of \(g\)
+could fail. On such a repeat the zero reads of \(z_1,xz_1\)
+give \(J^2P(g)=J^3P(g)=0\), by integrating
+\((x-g)P,x(x-g)P\). But
+\[
+ \frac{J^2P(x)}{x^3}=\frac{(x-1)^2(4\kappa(x-1)+x)}{120},
+ \qquad
+ \left.\frac{J^3P(x)}{x^4}\right|_{\kappa=-x/[4(x-1)]}
+   =\frac{x(10x^2-28x+21)}{50400(x-1)}.
+\]
+At \(g\ne0,1\) the first forces the substitution and
+the second is nonzero (discriminant \(-56\)).
+This excludes the resonant third endpoint too.
+
 ## Exact replays
 
 For the shared and pure arithmetic, run:
@@ -957,6 +1061,11 @@ second-root chronology. Its five small checks run separately:
     python3 -B live_third.py repeat-g
     python3 -B live_third.py generic
     python3 -B live_third.py singular
+
+The resonant live-head third uses only the elementary
+fixed-clock integrations and a quadratic sign test:
+
+    python3 -B live_third.py resonant
 
 The repeat-ab and repeat-g checks use complete, integral
 degree-six clock quotients at prime 103, not samples of

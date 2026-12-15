@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact repeat and dual-root checks for the live-head nonresonant third."""
+"""Exact arithmetic for the live-head third endpoint cuts."""
 import sys
 import sympy as s
 from sympy.polys.agca.extensions import FiniteExtension as Extension
@@ -278,9 +278,28 @@ def singular():
 
 
 
+def resonant():
+    x, k = s.symbols("x k")
+    R = x*x-x+s.Rational(1, 5)
+    J = lambda p: s.integrate(s.expand(p), x)
+    F, p4 = J(x*R), x*(x-1)*R
+    P, L = F+k*p4, 6*(x-1)/5
+    ell = (6*k-1)/5
+    assert lobatto(x).rem(s.Poly(R, x)) == s.Poly(s.Rational(11, 125), x)
+    assert F.subs(x, 1) == s.Rational(1, 60)
+    assert s.expand(J(p4)-L*F+x*p4/10) == 0
+    assert [J(p).subs(x, 1) for p in (p4, x*p4, F, x*F, x*x*p4)] == [
+        0, 0, 0, 0, -s.Rational(1, 2100)]
+    assert s.expand(J(P)-ell*(x-1)*F+(k-1)*x*p4/10) == 0
+    assert s.expand(-(k-1)/10-k*ell-(4*k+1)*(1-3*k)/10) == 0
+    assert s.cancel(J(J(P))/x**3-(x-1)**2*(4*k*(x-1)+x)/120) == 0
+    A = 10*x*x-28*x+21
+    assert s.cancel((J(J(J(P)))/x**4).subs(k,-x/(4*(x-1)))-x*A/(50400*(x-1))) == 0
+    assert s.discriminant(A, x) == -56
+
 
 if __name__=='__main__':
     branch=sys.argv[1]
     {'repeat-ab':repeat_ab, 'repeat-d':repeat_d, 'repeat-g':repeat_g,
-     'generic':generic, 'singular':singular}[branch]()
+     'generic':generic, 'singular':singular, 'resonant':resonant}[branch]()
     print('Live-head third closure:',branch,'PASS')

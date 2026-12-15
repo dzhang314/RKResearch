@@ -164,3 +164,76 @@ quot,rem=syn(N)
 res=(area(quot)+rem*resol-sum(b*ev(N,c)*pow((c-gamma)%prime,-1,prime) for b,c in zip(b31,c31)))%prime
 assert res==22
 print("Quartic rank four, three dirty labels: rational seven-label residual 22 modulo 31.")
+
+# When the true raw indicator is pure, omit both raw suffix outputs.
+# The off-raw residual is over Q(gamma); all operations here are Fraction.
+def raw_indicator_seven_label_test():
+    tau,kap=F(531,361),F(363,722)
+    def con(x): return F(x),F(0)
+    z,o,g=con(0),con(1),(F(0),F(1))
+    def add(x,y): return x[0]+y[0],x[1]+y[1]
+    def sc(a,x): return a*x[0],a*x[1]
+    def sub(x,y): return add(x,sc(-1,y))
+    def mul(x,y):
+        return x[0]*y[0]-kap*x[1]*y[1],x[0]*y[1]+x[1]*y[0]+tau*x[1]*y[1]
+    def trace(x): return 2*x[0]+tau*x[1]
+    def norm(x): return x[0]**2+tau*x[0]*x[1]+kap*x[1]**2
+    def inv(x): return sc(1/norm(x),(x[0]+tau*x[1],-x[1]))
+    def exact_solve(A,b=None):
+        n=len(A);det=o
+        A=[row.copy()+([b[i]] if b is not None else []) for i,row in enumerate(A)]
+        for j in range(n):
+            k=next(i for i in range(j,n) if A[i][j]!=z)
+            if k!=j:A[k],A[j],det=A[j],A[k],sc(-1,det)
+            p=A[j][j];det=mul(det,p);ip=inv(p)
+            for i in range(j+1,n):
+                f=mul(A[i][j],ip)
+                A[i][j:]=[sub(x,mul(f,y)) for x,y in zip(A[i][j:],A[j][j:])]
+        if b is None:return det,None
+        q=[z]*n
+        for j in range(n-1,-1,-1):
+            q[j]=A[j][-1]
+            for i in range(j+1,n):q[j]=sub(q[j],mul(A[j][i],q[i]))
+            q[j]=mul(q[j],inv(A[j][j]))
+        return det,q
+
+    H=[con(w.p[-1])]
+    for q in w.p[-2:0:-1]:H.append(add(con(q),mul(g,H[-1])))
+    H.reverse()
+    pg=add(con(w.p[0]),mul(g,H[0]))
+    R=add(inv(sub(con(F(1,2)),g)),sc(F(5,16),inv(sub(o,g))))
+    for i,q in enumerate(H):R=sub(R,sc(F(1,i+1),q))
+    M=[mul(R,inv(pg))]
+    for j in range(1,13):M.append(add(con(F(1,j)),mul(g,M[-1])))
+
+    # The conjugate physical clocks 15/16, both with weight 5/12.
+    pt,pn=F(3,2),F(11,20)
+    assert w.c8[3]+w.c8[4]==pt and w.c8[3]*w.c8[4]==pn
+    assert w.b8[3]==w.b8[4]==F(5,12)
+    S=[mul(sub(con(pt),sc(2,g)),inv(add(mul(g,g),sub(con(pn),sc(pt,g)))))]
+    cprev,ccur=F(2),pt
+    for j in range(12):
+        S.append(add(con(cprev),mul(g,S[-1])))
+        cprev,ccur=ccur,pt*ccur-pn*cprev
+    L=[]
+    for j,u in enumerate(M):
+        u=sub(u,sc(F(5,12),S[j]))
+        for i in (0,1,2,7):
+            x,b=w.c8[i],w.b8[i]
+            assert x.v==b.v==0
+            u=sub(u,sc(b.u*x.u**j,inv(sub(con(x.u),g))))
+        L.append(u)
+    D,q=exact_solve([[L[i+j+1] for j in range(6)] for i in range(6)],
+                    [sc(-1,L[i+7]) for i in range(6)])
+    assert norm(D)<0
+    q.append(o)
+    dq=[sc(i,q[i]) for i in range(1,7)]
+    rows=[]
+    for p,sz in [(q[::-1],5),(dq[::-1],6)]:
+        rows.extend([[z]*i+p+[z]*(11-i-len(p)) for i in range(sz)])
+    result,_=exact_solve(rows)
+    disc=sc(-1,result)  # (-1)^(6*5/2) Res(q,q') for monic q
+    assert trace(disc)<0 and norm(disc)>0
+    print("Rank-three pure raw indicator: seven-label discriminant negative in both embeddings.")
+
+raw_indicator_seven_label_test()

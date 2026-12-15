@@ -1092,11 +1092,13 @@ Thus there are nine distinct core-clean physical prefix rows, each
 living except possibly the physical origin, and \(U\) clears the other
 two coordinates.
 
-Let \(\theta=c_2\ne0\); otherwise row 2 duplicates row 1, contrary
-to the [width-eighteen exclusion](../erk12-eighteen-last-minimum-complete/README.md).
-Here \(d_2=-\theta^2/2\). If row 3 were dirty then uniformity gives
-\(c_3=\theta\), \(d_3=d_2\), so \(A_{32}\theta=0\) and row 3
-duplicates row 2. Also \(d_3=c_3=0\) would duplicate row 1. Thus
+Let \(\theta=c_2\ne0\); otherwise row 2 duplicates the core-clean
+origin, violating the distinct census. Then \(d_2=-\theta^2/2\).
+If row 3 were dirty, uniformity would give \(c_3=\theta\) and
+\(d_3=d_2\), so its two \(U=\langle d,\mathbf1_t\rangle\) reads
+would agree with row 2, contrary to surjectivity onto the two
+core-unclean reads. Also \(d_3=c_3=0\) repeats the core-clean clock
+zero. Thus
 \(d_3=0\), \(c_3\ne0\) and \((Ad)_3=-\theta c_3^2/4\ne0\).
 If \(c_3\ne t\), this row is core-clean but has \(b_3=0\) by
 \(BF_3\subset K\), contradicting saturation. Hence \(c_3=t\);
@@ -1121,3 +1123,105 @@ all 280 designated-fourth determinants gives \(24\ne0\bmod29\).
 Thus the fixed real suffix cannot have maximal invariant core of
 rank two. Rank three with the actual raw indicator remains; this
 does not exclude the whole fixed suffix or change the unrestricted bound.
+
+## The saturated rank-three trace excludes two uniform dirty labels
+
+The remaining maximal core has rank three and contains \(\mathbf1_t\).
+Use the same single-resolvent read with marker \(X-\gamma\), but
+subtract only the fixed **off-raw** suffix. All raw output pools
+are zero. Count distinct living off-raw prefix labels and adjoin
+the origin even if its weight is zero. There are at most eight,
+by prefix rank three of \(U\). If there are at most six, adjoining
+\(t\) and padding gives one of the preceding six- or seven-label
+residual contradictions. If there are exactly seven, their nodal
+\(Xq_6\) satisfies the six single-resolvent residual equations with
+numerator multipliers \(1,X,\ldots,X^5\).
+
+The exact residual for this last test is in \(\mathbb Q(\gamma)\):
+the only \(a\)-dependent off-raw clocks have the same weight
+\(5/12\) and are exchanged by conjugation, with sum \(3/2\) and
+product \(11/20\). The [shared replay](quartic_rank_three.py) solves
+the six-by-six system using the monic marker equation for \(\gamma\).
+The coefficient determinant has nonzero norm. For the resulting
+monic \(q_6\) its discriminant has negative trace and positive norm,
+so it is negative at both real embeddings. This contradicts the
+six distinct real nonzero roots of \(q_6\). Thus all eight actual
+core-clean prefix rows are distinct and living except possibly
+the physical origin; \(U\) is onto the other three physical reads.
+
+### The one missing cubic read and its timing
+
+In this saturated prefix \(F_3\subset U\). Its reads vanish on
+all core-clean prefix rows by \(BF_3\subset K\) (or by the origin
+at row 1). Match its other three reads by \(U\); the difference
+is genuine pure and in the prefix kernel \(\mathbb RQ\), hence zero.
+Let \(I\) be the three core-unclean physical indices and \(\ell\) any
+nonzero row on \(I\) killing \(F_3|_I\); its kernel is exactly \(F_3|_I\).
+
+Physical rows 2 and 3 are core-unclean. If \(c_2=0\), row 2
+duplicates the core-clean origin. Thus \(d_2=-c_2^2/2\ne0\).
+A core-clean row 3 would be living off \(t\), with \(c_3\ne0\) and
+\(d_3=0\), but then \((Ad)_3=-c_2c_3^2/4\ne0\).
+Moreover \(F_3\) has rank two on rows 2 and 3: if \(A_{32}\ne0\),
+use \(d,Ad\). If \(A_{32}=0\), the two clocks must be nonzero
+and distinct, since otherwise row 3 duplicates the origin or
+row 2, contrary to its core-unclean status or the independent
+\(U\)-reads. Then \(d,Cd\) separate these rows.
+
+Let \(x,y,z\) be the first three nonzero core-clean clocks in physical
+order. If the third core-unclean row were after \(y\), both genuine
+grade-three inputs \(H,XH\), \(H=X(X-x)\), could be corrected by
+\(F_3\) on rows 2 and 3 and would vanish at every strict predecessor
+of \(y\). Their primitive reads at \(x,y\) would lie in the single
+\(F_4\) clean trace line, but their determinant is
+\(-x^3 y^2(x-y)^2/24\ne0\). Thus \(I\) consists of rows 2, 3 and
+one of 4 or 5, and \(y,z\) occur at 6, 7.
+
+### A cubic kernel that cannot live only at the raw clock
+
+The grade-four inputs in the preceding rank-three pair proof are
+valid on these same \(x,y,z\), because \(U\) clears all three
+core-unclean reads. In particular, with \(w_s=-p(s)/(s-\gamma)\)
+on these clocks, that proof gives \(w_x,w_y\ne0\) and
+\[
+ x^2w_y(x-z)+y^2w_x(y-z)=0,\qquad
+ z=\frac{-xy(x+y)}{D},\qquad D=x^2-4xy+y^2\ne0 .
+\]
+
+For \(f\in HP_1\) with \(\ell f(c)=0\), a genuine \(F_3\) correction
+clears all of \(I\). The advance vanishes on \(x,y\), so \(Jf\) on
+these clocks is in the \(F_4\) clean trace line \((w_x,w_y)\).
+For \(f=H(X-s)\), the line test, after eliminating \(w_y/w_x\)
+with the preceding relation, is
+\[
+ (x-z)\bigl(3y^2-4xy+s(6x-4y)\bigr)+x(y-z)(2s-x)=0.
+\]
+Substituting \(z=-xy(x+y)/D\), its left hand side is
+\(6x(x-y)^3(s-y)/D\). Thus the line test is nonzero on
+\(HP_1\) and its kernel is \(\mathbb R\,H(X-y)\). The kernel of
+\(f\mapsto\ell f(c)\) on that two-dimensional room is contained
+in this line, so it equals it. In particular
+\[
+ \ell\,H(c)\ne0,\qquad \ell\bigl(X(X-x)(X-y)\bigr)(c)=0 .
+\]
+If all nonzero clock pools of \(\ell\) lie at \(t\), this is impossible:
+then either \(\ell\) vanishes on all scalars, or the second read is
+a nonzero multiple of \(t(t-x)(t-y)\).
+
+With two uniform dirty labels, \(U=F_3+\mathbb R\mathbf1_t\) and
+\(F_3=dP_1(c)\). There are two quadratic-dirty coordinates in \(I\)
+and one d-clean raw coordinate: each nonraw direction has its own
+prefix coordinate and any dirty raw phase has exactly one earlier
+peer. The row \(\ell\) is supported on the d-clean raw coordinate,
+contradicting the cubic kernel. This excludes two dirty labels in the
+fixed suffix, not the unrestricted real nineteen-stage chart.
+
+In the single-dirty case, a surviving \(\ell\) needs a nonzero
+off-raw clock pool. If the dirty amplitude is uniform, at least one
+off-raw core-unclean row must therefore be d-clean: otherwise the
+off-raw unclean reads are all at one dirty clock and \(\ell d=0\)
+kills their pool. If the amplitude is nonuniform, its dirty label
+must differ from \(t\), since \(U=\langle d,d^{\odot2},\mathbf1_t\rangle\)
+would otherwise be entirely raw. Then the two off-raw core-unclean
+coordinates are dirty at the same clock with distinct amplitudes,
+and the unique earlier raw peer has weight \(-2\).

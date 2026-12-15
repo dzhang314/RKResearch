@@ -39,6 +39,76 @@
     "actual_use": "The shared saturation proof only uses the right-input branch at n when a>0 and a+n<=18, hence n<=17. Grade 18 checks the generated branch machinery at its highest rank but supplies no positive-order-18 graft by itself.",
     "existing_api": "The current HasOrder wrapper asks for branch identities through grade 18."
   },
+  "rooted_graft_1_17": {
+    "actual_basis_indices_zero_based": [
+      0,
+      54
+    ],
+    "declarations": {
+      "actual_graft": "auditRootedGraft1_17",
+      "branch": "branch17_batch54",
+      "normalized_pair": "closure1_17_ok"
+    },
+    "generated_source_manifest_sha256": "cf2c580db812e7e2d6c3c6383c0e9e2e69cd527af8eb35ec225aee637e0effe5",
+    "grades": [
+      1,
+      17,
+      18
+    ],
+    "lean_version": "4.34.1",
+    "normalized_product_count": 55,
+    "raw_receipt_sha256": {
+      "branch": "2610d881c43022cb5f714ec7e64dcda85f347dd36d92559b3730d19e29377d2a",
+      "pair": "2541161a5c0f9e552ec7ea3f9cbe89db7a960bd3bf5bb920d58807d01b7c2175",
+      "sparse_projection": "0db4712955d94ab1bbc9346626976aacfca59c137dfb695a180e3a0ac788ce64",
+      "typed_audit": "e93d8f34cdc979f7220a61a72ee9032c1ac67e1594136e5601a6b3d052b32b92"
+    },
+    "scope": "All 55 normalized products with stored transforms pass. Actual grade-18 graft saturation is checked only for grade-1 basis row 0 and grade-17 basis row 54 (zero-based).",
+    "source_reproduction": "Join source_lines with LF and append LF to reproduce the audit only; it still needs the exact generated imports, which are not tracked.",
+    "typed_audit": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "AuditTypedGraft1x17",
+      "output_sha256": "8462105b9c63612f9f7b849c65532c021bb64af20f3bd34735c9b9096759b4e6",
+      "reused_proofs": 121,
+      "seconds": 2.35,
+      "source_lines": [
+        "module",
+        "",
+        "import RKCert.ReviewedNative.ERK18AugmentedCheckBranch106",
+        "import RKCert.ReviewedNative.ERK18AugmentedPairRep1_17",
+        "",
+        "namespace RKResearch.Certified.Graded.AugmentedOrder.OrderEighteen",
+        "",
+        "#check (closure1_17_ok : ∀ (i : Fin (packets 1).rank) (j : Fin (packets 17).rank),",
+        "  (packets 18).rep ((packets 1).rows i * transforms 17 j))",
+        "",
+        "private def auditedRight17 (j : Fin 1) : Fin (packets 17).rank :=",
+        "  batchIndex (r := (packets 17).rank) 54 (by decide) j",
+        "",
+        "theorem auditRootedGraft1_17 (i : Fin (packets 1).rank) (j : Fin 1) :",
+        "    graft B D 17 ((packets 1).rows i) ((packets 17).rows (auditedRight17 j)) ∈",
+        "      saturation (packets 18).span := by",
+        "  have e : branch B D 17 ((packets 17).rows (auditedRight17 j)) =",
+        "      transforms 17 (auditedRight17 j) :=",
+        "    entries_injective (funext (branch17_batch54 j))",
+        "  let x := (packets 1).rows i",
+        "  let y := (packets 17).rows (auditedRight17 j)",
+        "  have hg : graft B D 17 x y = x * transforms 17 (auditedRight17 j) :=",
+        "    (graft_eq_mul_branch B D 17 x y).trans (congrArg (fun v => x * v) e)",
+        "  exact Eq.mpr (congrArg (fun v => v ∈ saturation (packets 18).span) hg)",
+        "    (IntegerPacket.sat_of_rep (packets 18) (by decide) (closure1_17_ok i (auditedRight17 j)))",
+        "",
+        "#print axioms auditRootedGraft1_17",
+        "",
+        "end RKResearch.Certified.Graded.AugmentedOrder.OrderEighteen"
+      ],
+      "source_sha256": "21712e31815f8d876eff6d3f6f262e29f7c3e9ba825a020aad0705889187788a"
+    }
+  },
   "scope": "Native architecture and resource stress check for grade 18 on Lean 4.34.1; not an order-18 endpoint.",
   "stages": 57,
   "standalone_native_replay": {

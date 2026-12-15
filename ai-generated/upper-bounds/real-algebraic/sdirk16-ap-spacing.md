@@ -198,3 +198,236 @@ magnitude at most $S_*(1-S_*)^3<10^{-4}$, too small. Exactly one
 must therefore exceed $S_*$ in that interval. This is a scalar
 restriction on this support change, not a stage or nonlinear-order
 result.
+
+### A rank obstruction before the grouped reverse equations
+
+The three-port design cannot give order ten in **fifteen stages**, even
+if both later old reverse clocks move and one abandons the archived
+grouped reverse equations. With the archived reverse decoder and the
+first two live clocks fixed, it cannot give order ten in **sixteen
+stages** either. These are restrictions on the specified three-port
+design, not on all strict SDIRK methods.
+
+For the first claim keep the seven-row forward head, common diagonal
+$G$, three exact twin redirects, and a suffix with the archive's exact
+forward feed through tree size five. Let $B$ be the forward suffix
+primitive in reverse chronological coordinates and assume a lower
+triangular reverse primitive $L$ with diagonal $G$ satisfying
+$$
+ \sum_i b_i u_i(B\mathbf v)_i=\sum_i b_i(L\mathbf u)_i v_i
+ \tag{A}
+$$
+for the actual virtual suffix weights $b_i$. In the archive, nonzero
+individual weights allow literal weighted transposition; if any
+weight is zero, (A) is still an assumption. All three protected
+columns of $L$ are unread by the unprotected rows. No hypothesis on
+the number of scalar sites, the signs of the weights, or a reverse
+decoder is needed.
+
+Write $P(Y)\coloneqq\prod_{i=1}^3(Y-p_i)$ for the hull of the three
+fixed reflected port labels $p_i$. The [head's actual null sources
+through size five](../../research/real-sdirk9-triple-port-altered-grade/README.md#a-third-protected-port-at-net-zero-stage-cost)
+realize both $P$ and $YP$ on the suffix, by the exact feed. They
+remain zero on the head under multiplication by $I-C$ or extension.
+An order condition for an extension or a root leaf attachment costs
+at most one additional vertex. Thus up to five such operations are
+available. Transposing their suffix matrices against the actual
+weights reverses the word, and the corresponding formal operation
+for a transposed primitive is $JK(Y)\coloneqq\int_0^Y K(x)\,dx$:
+in the reflected variable the forward integral runs from $Y$ to $1$.
+This transposition uses a bilinear weighted sum, not positivity. The
+exact twin redirects preserve the rooted weights, so the calculation
+can be made before contraction.
+
+After deleting the protected reverse coordinates, write $C_r$ for
+the diagonal matrix of reflected clocks and define $q_i\coloneqq
+b_iP(Y_i)$ using the physical reverse weights $b_i$. A reverse word
+of length at most four produces a vector $\mathbf v$ and a model
+polynomial $K$ from $(\mathbf1,1)$ by $(C_r,Y)$ and $(L,J)$.
+The preceding tests give
+$$
+ \begin{pmatrix}
+ \mathbf q^{\mathsf T}\\ \mathbf q^{\mathsf T}C_r\\
+ \mathbf q^{\mathsf T}C_r^2\\ \mathbf q^{\mathsf T}\! L\\
+ \mathbf q^{\mathsf T}C_rL
+ \end{pmatrix}\mathbf v
+ =
+ \begin{pmatrix}
+ \mathcal I(PK)\\ \mathcal I(YPK)\\ \mathcal I(Y^2PK)\\
+ \mathcal I(PJK)\\ \mathcal I(YPJK)
+ \end{pmatrix}.
+ \tag{1}
+$$
+The third test uses $YP$ followed by one additional mark, so it
+also costs only five operations on a size-five source. All five
+formulas extend to linear combinations of words. On the five
+monomial columns the determinant lies in
+$[-15119180,-15119179]\cdot10^{-24}$ by the sealed root box:
+column $j=0,\ldots,4$ is
+$(m_j,m_{j+1},m_{j+2},m_{j+1}/(j+1),m_{j+2}/(j+1))^{\mathsf T}$,
+where $m_j=\mathcal I(PY^j)$. Thus the five rows are independent
+and kill all length-at-most-four vectors of zero model.
+
+Conversely, there are four independent vectors of zero model.
+The [same commutator as in the word stage floor](../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean)
+does this without fitting any reverse taps:
+$$
+ H\coloneqq C_rL-LC_r-L^2 .
+ \tag{2}
+$$
+It is invertible (triangular with diagonal $-G^2$) and raises
+the word length by at most two while killing the model, since
+$YJ-JY=J^2$. Apply it to $\mathbf1,C_r\mathbf1,C_r^2\mathbf1,
+H\mathbf1$. The first three are distinguished by (1), and
+$H\mathbf1$ is nonzero and has zero model. This gives at least
+$5+4=9$ unprotected reverse rows, hence at least $7+9=16$
+stages after the three redirects.
+
+### Exclusion at sixteen stages with the archived reverse decoder
+
+Only in this part use the grouped design with six distinct
+live sites disjoint from the three isolated protected sites.
+Use three old rows and one fresh representative per site.
+Each live site has nonzero pooled mass and nonzero fresh share. Keep the first two old and first two live group clocks at
+$G,R$ in that order, and put the moved third old clock at a
+distinct live site. The three fresh live labels other than the old
+ones are unrestricted. Keep the degree-one reverse decoder, but
+do not impose the prototype's particular taps or any pointwise
+exactness through length three.
+
+From now on use the unit coordinate $X=Y/G$ and divide the reverse
+primitive $L$ by $G$; $J$ is integration in $X$ and
+$\mu_y K=(JK)(y)-K(y)$. Let $\mathbf x=L\mathbf1$ be the literal
+unit clocks. Write $M$ for the normalized signed means of physical
+rows, $E$ for evaluation at the six live sites, and $S$ for the
+unit lower triangular grouped transport there. The assumed
+literal row identity and decoder are
+$$
+ \begin{aligned}
+ ML&=EJD_r+S(M-ED_r),\\
+ D_r\mathbf1&=1,\qquad D_r\mathbf x=X,\qquad D_r\mathbf g=0,\\
+ \mathbf g&\coloneqq L\mathbf x-\mathbf x^{\odot2}/2,\qquad
+ \mathbf d\coloneqq L\mathbf x^{\odot2}-\mathbf x^{\odot3}/3.
+ \end{aligned}
+ \tag{3}
+$$
+Here $D_r$ uses only the three old rows, where it has the archived
+frame $(\mathbf1,\mathbf x,\mathbf g)$. The physical row sums
+agree with the assigned clocks: (3) on constants gives
+$ML\mathbf1=EX$, the old row sums are prescribed, and the unique
+fresh share at each live site is nonzero. In a vector expression,
+multiplication by $X$ means multiplication by the appropriate
+diagonal clock matrix; it commutes with taking a same-clock mean.
+
+Equality in the rank count gives exactly four independent
+length-at-most-four vectors of zero model. Their projection onto
+the first three physical reverse rows has rank three: apply (2)
+to the first three clock monomials and use the distinct old
+clocks and the invertible leading block of $H$. Let $Z$ be the
+space of means of such vectors whose first three physical
+coordinates are zero. Then $\dim Z\le1$. Also $Z$ is annihilated
+by the row of pooled weights times $P$ by (1). Every entry of
+that row is nonzero. Therefore if both $\mathbf u$ and
+$X\mathbf u$ belong to $Z$, then $\mathbf u=0$: otherwise
+$\mathbf u$ is a singleton-supported eigenvector of the diagonal
+matrix of distinct live clocks, which the row cannot kill.
+
+By (3) the means of $\mathbf g,X\mathbf g,X^2\mathbf g,L\mathbf g$
+are all zero. If $g_3\ne0$, the first three of these vectors span
+the three old coordinates, because $g_1,g_2,g_3$ are nonzero.
+If $g_3=0$ but $(L\mathbf g)_3\ne0$, use
+$\mathbf g,X\mathbf g,L\mathbf g$ instead. In either case the
+mean $\mathbf u=M\mathbf d$ and its mark $X\mathbf u$ belong to
+$Z$: subtract the required combinations of the zero-mean vectors
+to cancel the old coordinates. Consequently $M\mathbf d=0$
+in these cases.
+
+All zero-model word vectors of length at most three are
+generated by $\mathbf g,X\mathbf g,L\mathbf g,\mathbf d$:
+expanding the length-three words using $L\mathbf1=\mathbf x$
+leaves exactly these defects and the clock monomials. Whenever
+$K$ of degree at most three has its old values in the span of
+those four profiles, subtract them from $K(\mathbf x)$ to get
+an old-null word combination of model $K$ and mean $EK$. Its
+primitive minus the literal clock evaluation $(JK)(\mathbf x)$
+is a zero-model word of length at most four. Cancel its old coordinates using
+the same zero-mean spanning set of length at most four as
+before. It follows from (3) that $SEK-EJK$ belongs to $Z$.
+
+The first two live rows, at $1,a=R/G$, have only one possible
+strict tap between them. On $K(1)=0$ the first two entries of
+$SEK-EJK$ are therefore $-\mu_1K,-\mu_a K$. If the old
+zero-model span at length three has rank three, take
+$K=X-1,X(X-1)$: the two rows have nonzero determinant. That
+already contradicts $\dim Z\le1$.
+
+Otherwise the three old rows have pure rank two. If the third
+old clock is $b$, write its strict taps as $(b-1-t,t)$.
+Here $g_1=1/2$, $g_2=2a-1-a^2/2$, and
+$g_3=2b-1-b^2/2+t(a-1)$. The rank-two span is
+$(\mathbf g,X\mathbf g)$ on those rows. The first two rows
+fix $L\mathbf g=\mathbf g+(X-1)\mathbf g/(2g_2)$ and
+$\mathbf d=2(L+X)\mathbf g/3$ on the old block.
+At row three the second relation factors as
+$3d_3-2((L\mathbf g)_3+bg_3)=2t(a-1)(2a-b-1)$.
+If $t=0$, the first relation is
+$(a-b)(b-1)(a+b-4)=0$. Substituting $b=2a-1$ in
+the first relation otherwise gives the two possibilities
+$$
+ (b,t)=
+ \left(2a-1,\frac{-2(a-1)(3a-5)}{a^3-7a^2+10a-2}\right),
+ \quad (4-a,0).
+$$
+Now $K=(X-1)h$, $h\in\mathcal P_2$, has correctable old values
+exactly when $g_3h(a)-g_2h(b)=0$. The $3\times3$ determinant
+on $h=1,X,X^2$ of the two rows $\mu_1K,\mu_a K$ and this
+constraint is respectively in $(-1076,-1075)$ and $(98,99)$.
+Thus the two rows remain independent on the allowed inputs,
+contradicting $\dim Z\le1$ in both cases.
+
+It remains to check $g_3=(L\mathbf g)_3=0$, where the previously
+used zero-mean vectors need not span the old block. Directly
+from the third row, $t=(b-1)/((a-1)(a-3))$, so the possible
+third clocks satisfy
+$$
+ b^2-4b+2-\frac{2(b-1)}{a-3}=0.
+ \tag{4}
+$$
+Write $Q=X^2-D_r\mathbf x^{\odot2}=(X-b)(X-r)$.
+Its old evaluations are proportional to $\mathbf g$, by
+the decoder frame. Their values at $1,a$ give
+$r=(2g_2(1-b)-a(a-b))/(2g_2(1-b)-(a-b))$.
+Thus $\mathbf u=M\mathbf d=SEQ-EJQ$ by (3), with
+$u_1=2/3-(b+r)/2$. The vector $(X-b)\mathbf u$ is in
+$Z$: $(X-b)\mathbf d$ is already zero on the third old row,
+and the first two old coordinates can be removed by
+$\mathbf g,X\mathbf g$ without changing the means.
+
+For $K_j=(X-b)(X-1)X^j$, $j=0,1$, use the same two
+profiles to remove its first two old values; its third is
+already zero. Apply $L$, subtract the clock polynomial
+$JK_j$, and add $(JK_j)(b)\mathbf d/d_3$ to remove the
+third old value, where $d_3=b^2+b-1+t(a^2-1)-b^3/3$.
+Corrections on the first two old rows again have zero mean.
+This puts $SEK_j-EJK_j+(JK_j)(b)\mathbf u/d_3$ in $Z$.
+Since $(1-b)u_1\ne0$, its first two coordinates must be
+proportional to those of $(X-b)\mathbf u$. Eliminating the
+proportionality factors forces a zero determinant of these
+two rows on $j=0,1$:
+$$
+ \mu_a K_j,\qquad
+ (a-b)d_3\mu_1 K_j+(1-a)u_1(JK_j)(b).
+ \tag{5}
+$$
+The exact interval replay brackets both roots of (4) in
+$(0.715595435,0.715595436)$ and $(4.516117969,4.516117970)$
+using opposite endpoint signs. It checks the divisions,
+$d_3\ne0$ and $(1-b)u_1\ne0$, and puts the determinants in
+$(0.392,0.393)$ and $(10.747,10.748)$. This excludes the last
+case, without assuming interior clocks or sign restrictions.
+
+Run `python3 -B sdirk16-triple-port.py` from this directory
+for the exact rational interval checks. It reuses the sealed
+three-port arithmetic and root proof, without changing that
+packet. The reasoning above is written mathematics; no new
+Lean theorem or unrestricted SDIRK10 bound is claimed.

@@ -31,11 +31,4 @@ theorem separate_dot {k r : ℕ} (D : Profile (edgeMatrix A g) b H) {x y : I→K
   obtain ⟨ay,low⟩:=hy i (left_ne_zero_of_mul nz)
   exact (Nat.not_lt_of_ge (le_trans (hx i ay (right_ne_zero_of_mul nz)) low)) sep
 
-omit [DecidableEq I] in
-theorem read_run (A : Matrix I I K) (b : I→K) (w : List (Letter K)) (x : I→K) :
-    reading A b w x=b ⬝ᵥ run A w x := by
-  induction w generalizing x with
-  | nil=>rfl
-  | cons p w ih=>exact ih (act A p x)
-
 end RKResearch.Certified.Graded.ShiftedProbes

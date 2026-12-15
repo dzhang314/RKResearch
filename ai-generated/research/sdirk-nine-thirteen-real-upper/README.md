@@ -106,3 +106,80 @@ root or doing any modular transfer.
 Run `python3 -B frozen_receiver.py tableau.json.gz --full-trace`.
 Omit the flag to replay the earlier clean-receiver Hankel certificate
 with its original output.
+
+## The fixed five-mark trace cannot be completed by interleaving
+
+There is a different scaled low trace, changing old rows 12 and 13
+and adding a replica, a pole row, and a moving row, which also
+cannot have order ten in **any chronology preserving the old row
+order**. Only the tuples $(c,Ac,Ac^2,Ac^3)$ are fixed; output weights
+and other taps are free. Neither this example nor the preceding
+obstruction is an unrestricted sixteen-stage lower bound.
+
+**The prescribed data.** Use $\eta,Q$ from the old graph and
+$r=x_7,\ s=x_{12},\ t=x_{13}$. The new normalized clocks are
+$r,\eta,\kappa$, with the root $\kappa$ in
+$(32268153143/8388608000,\ 1032580900577/268435456000)$ as specified
+below. Every new row is C(3)-clean. Keep all old low columns except
+the fourth defect at $s,t$. Let $O=\{4,5,7,8,9,10,11,12,13\}$,
+$G=\prod_{i\in O}(X-x_i)$, $V=(X-r)(X-s)(X-t)$,
+$H=V(X)(X-\eta)(X-\kappa)$, $C_0=-\mathcal I(X^4Q)$,
+$L=\mathcal I(G)$ and $K=C_0G(\eta)/(Q(\eta)V(\eta))$.
+Use the following masses to *define the donor defects*, not to
+constrain the weights of any putative order-ten realization:
+$$
+ w_\eta=\frac{K}{G(\eta)(\kappa-\eta)},\qquad
+ w_\kappa=\frac{L-K/(\kappa-\eta)}{G(\kappa)},\qquad
+ B_i=b_i^{\rm old}-\frac{L+K/(\eta-x_i)}{(\kappa-x_i)G'(x_i)} .
+$$
+Let $d(z)=Q(z)/(z-\eta)$ and $e_z=C_0/[H'(z)(z-\eta)]$.
+On changed old $s,t$ and new $\kappa$, set
+$\delta_z=D_4(z)=d(z)+e_z/W_z$ with
+$W_s=B_{12},W_t=B_{13},W_\kappa=w_\kappa$.
+Use $w_\eta$ to choose $\delta_\eta$ so that the total weighted
+$D_4$ moment vanishes, the old-clock masses being $B_i$ and the
+replica's added defect mass being $e_r$. For $j=0,1$, let $U_j$
+be the square-defect moment assigning the aggregate
+$r^j(B_7d(r)^2+2d(r)e_r)$ at the replicated clock (all other sites
+use their prescribed masses and defects). Choose the least root of
+$U_1-rU_0=0$ in the displayed interval, and set the replica's
+defect to $d(r)+e_r/v$, $v=-e_r^2/U_0$. The replay proves opposite
+endpoint signs and all divisions valid on the interval.
+
+**The causal cut.** A new C(2)-clean row cannot be first in a
+nonzero-diagonal strict SDIRK tableau, since at the first row
+$Ac=c^2\ne c^2/2$. So the seed's first old row fixes the common
+diagonal $\gamma$. If a grade-six rooted combination $U$, with
+scalar model $p$, vanishes on the first thirteen rows, let $P$ be
+the product of the clock factors at rows 15 and 16. Then
+$P(x)(T-I)U=0$ by lower triangularity and diagonal one, and order
+ten requires $\mathcal I(P(J-I)p)=0$, $Jf(X)=\int_0^X f(Y)\,dY$.
+
+To build $U$, let $m$ be the number of new rows in the first
+thirteen. For $m\le2$ let $F$ be the hull of the seven unchanged
+old supported clocks. Seek
+$p=(F-qQ)/(X-\eta)$ and $U=p(x)+q(x)D_4$ up to a pure correction.
+Set $q(\eta)=F(\eta)/Q(\eta)$, and for each of the two other
+specified prefix rows (changed old or new) at $z\ne\eta$, set
+$q(z)=-F(z)/E(z)$, $E=(x-\eta)D_4-Q(x)$ on that actual row.
+Thus $q(r)=0$ if the replica is included. At the pole use the
+Hermite condition
+$q'(\eta)=[F'(\eta)+q(\eta)(\delta_\eta-Q'(\eta))]/Q(\eta)$ instead.
+For $m=3$ omit old row 11 from the hull and multiply it by
+$X+a$; determine the quadratic $q$ by the three new clocks, and
+$a$ by the additional Hermite condition. Lastly use
+$D_2,D_3,xD_3,x^2D_3$ to cancel the four inherited low exceptions
+(the exact old support checks above apply). This preserves the
+formal model $p$ and makes $U$ zero on the entire prefix.
+
+The first thirteen contain the first $13-m$ old rows plus one of
+eight subsets of new rows. Row 14 is the next old row or any
+remaining new row, giving $3+9+6+1=19$ masks. The exact interval
+replay excludes zero for every readout; the smallest certified
+absolute separation is greater than $0.756$.
+
+Run `python3 -B frozen_receiver.py tableau.json.gz --five-mark-causal`, also using the
+existing [`real.py`](real.py) interval helper. It recomputes the prescribed
+data from the unchanged archive and prints all nineteen bounds.
+The zero-prefix proof uses only these low data, not any proposed
+higher primitive repair.

@@ -13,7 +13,7 @@ assert sha256(raw).hexdigest() == '824794a915237949399e5a13d270235c8a8bb07c18bb6
 data = json.loads(raw)
 
 
-def full_trace(data):
+def full_trace(data, report=True):
     from functools import reduce
     from math import comb, gcd, lcm
     D8,C3=data['field']
@@ -84,7 +84,8 @@ def full_trace(data):
     assert P and S*S-4*P
     s0,s1=bs[0][0],bs[3][0]
     assert s1-s0 and all(v*v-S*v+P for v in (s0,s1))
-    print('D2 only at old row 1; D3 nonzero at old rows 2, 3 and 6, zero off 1, 2, 3, 6')
+    if report:
+        print('D2 only at old row 1; D3 nonzero at old rows 2, 3 and 6, zero off 1, 2, 3, 6')
     powers=[[t for b in bs for t in ([one]if len(b)==1 else [one,nil])],x,x2,x3]
     for j in range(3,5):powers.append(prod(x,powers[-1]))
     D4=[4*a-b for a,b in zip(action(powers[3]),powers[4])]
@@ -108,7 +109,239 @@ def full_trace(data):
     assert v, 'Legendre4 coefficient vanishes'
     for j,(a,b,c,d) in enumerate(test):
         assert not (dem*d-u*a-v*b-w*c), ('rational graph fails old place',chosen[j]+1)
-    print('nine old rows: exact (x-eta)D4 = alpha J4 + beta J5 with alpha nonzero')
+    if report:
+        print('nine old rows: exact (x-eta)D4 = alpha J4 + beta J5 with alpha nonzero')
+    return dem,u,v,w
+
+def five_mark_causal():
+    from fractions import Fraction
+    from itertools import combinations
+    from math import comb, isqrt
+    from real import Box as ArchiveBox, vals
+
+    class Box:
+        S = 2**180
+
+        def __init__(self, a=0, b=None):
+            if isinstance(a, Box):
+                self.a, self.b = a.a, a.b
+                return
+            if isinstance(a, ArchiveBox):
+                a, b = a.a, a.b
+            a = Fraction(a)
+            b = a if b is None else Fraction(b)
+            self.a = a.numerator*self.S//a.denominator
+            self.b = -(-b.numerator*self.S//b.denominator)
+
+        @classmethod
+        def raw(cls, a, b):
+            v = cls.__new__(cls)
+            v.a, v.b = a, b
+            return v
+
+        def __add__(self, b):
+            b = Box(b)
+            return Box.raw(self.a+b.a, self.b+b.b)
+
+        __radd__ = __add__
+
+        def __neg__(self):
+            return Box.raw(-self.b, -self.a)
+
+        def __sub__(self, b):
+            return self + (-Box(b))
+
+        def __rsub__(self, b):
+            return -self+b
+
+        def __mul__(self, b):
+            b = Box(b)
+            p = [a*c for a in (self.a, self.b) for c in (b.a, b.b)]
+            return Box.raw(min(p)//self.S, -(-max(p)//self.S))
+
+        __rmul__ = __mul__
+
+        def __truediv__(self, b):
+            b = Box(b)
+            assert b.a*b.b > 0
+            return self*Box.raw(self.S**2//b.b, -(-self.S**2//b.a))
+
+    def style(v):
+        return [v.a*10**6//v.S, -(-v.b*10**6//v.S)]
+
+    def prod(xs):
+        r = Box(1)
+        for z in xs:
+            r = r*z
+        return r
+
+    def mul(a, b):
+        out = [Box(0)]*(len(a)+len(b)-1)
+        for i, x in enumerate(a):
+            for j, y in enumerate(b):
+                out[i+j] = out[i+j]+x*y
+        return out
+
+    def add(a, b):
+        return [a[i]+b[i] if i < len(a) and i < len(b)
+                else (a[i] if i < len(a) else b[i])
+                for i in range(max(len(a), len(b)))]
+
+    def val(a, x):
+        y = Box(0)
+        for z in reversed(a):
+            y = x*y+z
+        return y
+
+    def hull(xs):
+        a = [Box(1)]
+        for x in xs:
+            a = mul(a, [-x, Box(1)])
+        return a
+
+    ga, _, read0, model_data = vals()
+    assert model_data == data
+    scale = Box(1)/Box(ga)
+    read = lambda c: Box(read0(c))
+    blocks = [list(map(read, row)) for row in data['clock_blocks']]
+    weights = [list(map(read, row)) for row in data['b']]
+    assert all(not any(c[1:]) for i in (0, 1, 3) for a in data['b'][i] for c in a)
+    power = [prod([scale]*j) for j in range(10)]
+
+    def I(a):
+        return sum(z*power[j]/(j+1) for j, z in enumerate(a))
+
+    def leg(m):
+        return [(-1)**(m-j)*comb(m,j)*comb(m+j,j)*power[m-j] for j in range(m+1)]
+
+    def field_box(a):
+        return read([[a.d]+[a.v[8*k+j]*7**j for j in range(8)] for k in range(3)])
+
+    den,n_eta,n4,n5 = map(field_box,full_trace(data, report=False))
+    eta, alpha, beta = n_eta/den,n4/den,n5/den
+    qc = add([alpha*z for z in leg(4)], [beta*z for z in leg(5)])
+    Q0 = val(qc,eta)
+    x, b0 = [], []
+    for block, mass in zip(blocks,weights):
+        if len(block) == 1:
+            h = block
+        else:
+            pp, ss = block
+            disc = ss*ss-4*pp
+            assert disc.a>0
+            z = Box.raw(isqrt(disc.a*disc.S), isqrt(disc.b*disc.S)+1)
+            h = [(ss-z)/2,(ss+z)/2]
+        x += [1+y for y in h]
+        b0 += [mass[0]+(mass[1]*y if len(block) == 2 else Box(0)) for y in h]
+    live = [3,4,6,7,8,9,10,11,12]
+    old = [6,11,12]  # replica clock and two changed rows, zero-based
+    r,s,t = [x[i] for i in old]
+    G = hull(x[i] for i in live)
+    V = hull(x[i] for i in old)
+    Vp = {i:prod(x[i]-x[j] for j in old if j!=i) for i in old}
+    Gp = {i:prod(x[i]-x[j] for j in live if j!=i) for i in live}
+    C = -alpha*power[8]/630
+    L = I(G)
+    K = C*val(G,eta)/(Q0*val(V,eta))
+    d = {i:val(qc,x[i])/(x[i]-eta) for i in live}
+
+    def low_data(k):
+        w_eta = K/(val(G,eta)*(k-eta))
+        w_k = (L-K/(k-eta))/val(G,k)
+        mass = {i:b0[i]-(L+K/(eta-x[i]))/((k-x[i])*Gp[i]) for i in live}
+        e = {i:C/((x[i]-eta)*(x[i]-eta)*(x[i]-k)*Vp[i]) for i in old}
+        ek = C/((k-eta)*(k-eta)*val(V,k))
+        delta = {i:d[i]+(e[i]/mass[i] if i in (11,12) else Box(0)) for i in live}
+        d_k = val(qc,k)/(k-eta)+ek/w_k
+        d_eta = -(sum(mass[i]*d[i] for i in live)+sum(e.values())+w_k*d_k)/w_eta
+        a,b = w_eta*d_eta*d_eta,w_k*d_k*d_k
+        z = {i:mass[i]*delta[i]*delta[i] for i in live}
+        F = (eta-r)*a+(k-r)*b+sum((x[i]-r)*z[i] for i in live if i!=6)
+        U0 = a+b+sum(z.values())+2*d[6]*e[6]
+        v = -e[6]*e[6]/U0
+        assert v.a>0
+        E = {i:e[i]*(x[i]-eta)/mass[i] for i in (11,12)}
+        return F,E,ek*(k-eta)/w_k,d_eta
+
+    lo,hi = Fraction(32268153143,8388608000),Fraction(1032580900577,268435456000)
+    assert low_data(Box(lo))[0].b<0<low_data(Box(hi))[0].a
+    k = Box(lo,hi)
+    _,E,E_k,d_eta = low_data(k)
+    new = [r,eta,k]
+    G7 = hull(x[i] for i in live if i not in (11,12))
+    G6 = hull(x[i] for i in live if i not in (10,11,12))
+    der = lambda a: [j*y for j,y in enumerate(a) if j]
+    Q1 = val(der(qc),eta)
+
+    def interp(data):
+        q = [Box(0)]*3
+        for j,(z,y) in enumerate(data):
+            others = [u for i,(u,_) in enumerate(data) if i!=j]
+            den = (z-others[0])*(z-others[1])
+            q = add(q,[a*y/den for a in hull(others)])
+        return q
+
+    def q_for(F, which):
+        m = len(which)
+        qe = val(F,eta)/Q0
+        data = [(eta,qe)]
+        for j in [11,12][:max(0,2-m)]:
+            data.append((x[j],-val(F,x[j])/E[j]))
+        if 0 in which:
+            data.append((r,Box(0)))
+        if 2 in which:
+            data.append((k,-val(F,k)/E_k))
+        if 1 not in which:
+            assert len(data)==3
+            return interp(data)
+        dq = (val(der(F),eta)+qe*(d_eta-Q1))/Q0
+        if len(data)==2:
+            z,y = data[1]
+            c = (y-qe-dq*(z-eta))/((z-eta)*(z-eta))
+            return [qe-dq*eta+c*eta*eta,dq-2*c*eta,c]
+        assert m==3
+        q = interp(data)
+        return q,val(der(q),eta)-dq
+
+    def check(which):
+        m = len(which)
+        if m<3:
+            F,q = G7,q_for(G7,which)
+        else:
+            XG6 = [Box(0)]+G6
+            q0,h0 = q_for(G6,which)
+            q1,h1 = q_for(XG6,which)
+            a = -h1/h0
+            print('all-new-prefix Hermite coefficient (millionths):',style(h0))
+            F,q = add(XG6,[a*x for x in G6]),[v+a*u for u,v in zip(q0,q1)]
+        f = add(F,[-z for z in mul(q,qc)])
+        p = [Box(0)]*7
+        p[-1] = f[-1]
+        for j in range(5,-1,-1):
+            p[j] = f[j+1]+eta*p[j+1]
+        Jp = [Box(0)]+[a/(j+1) for j,a in enumerate(p)]
+        names = ['replica','pole','moving']
+        remaining_new = [(names[i],z) for i,z in enumerate(new) if i not in which]
+        remaining_old = [('old11',x[10]),('old12',s),('old13',t)][3-m:]
+        remaining = remaining_old+remaining_new
+        assert len(remaining)==3
+        possible = remaining_old[:1]+remaining_new
+        out = []
+        for name,_ in possible:
+            P = hull(x for u,x in remaining if u!=name)
+            value = I(mul(P,add(Jp,[-a for a in p])))
+            assert value.a*value.b>0
+            out.append((name,style(value)))
+        print('new prefix',tuple(names[i]for i in which),'row 14:',out)
+        return len(out)
+
+    print('certified fixed five-mark root bracket:',lo,hi)
+    assert sum(check(c) for m in range(4) for c in combinations(range(3),m))==19
+
+
+if sys.argv[2:] == ['--five-mark-causal']:
+    five_mark_causal()
+    raise SystemExit
 
 if sys.argv[2:] == ['--full-trace']:
     full_trace(data)

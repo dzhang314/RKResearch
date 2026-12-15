@@ -277,3 +277,17 @@ These lemmas verify the interval and detection parts of the
 [written rank argument](../DIRK-ALL-FIRST-DEFICIENT.md), not its rational
 transfer or the resulting higher stage floors. Earlier receipts describe
 their original source revisions.
+
+### Rows and columns of the final full block
+
+The [clock-fiber identity](../../lean/RKCert/ReviewedNative/Chronological/ClockPlateauFiber.lean)
+and the [full-block row theorem](../../lean/RKCert/ReviewedNative/Chronological/AnchoredFullBlock.lean)
+give kernel equal to image, of dimension (g), for the restricted primitive,
+which also commutes with its clock. The [column bridge](../../lean/RKCert/ReviewedNative/Chronological/AnchoredBlockColumns.lean)
+gives the corresponding column equalities for the literal block as well
+as an abstract lemma with arbitrary finite row and column index set.
+The three modules and a fresh [named import audit](AuditAnchoredBlockColumns.lean)
+passed on Lean 4.34.1 and 4.36.0 with matching output; the five audited
+theorems use only the standard axioms. The lifted prefix kernel and
+rational transfer are not covered, so no new unconditional stage count
+is certified here.

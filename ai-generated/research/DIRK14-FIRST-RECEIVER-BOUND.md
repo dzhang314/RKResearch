@@ -200,3 +200,72 @@ The [exact arithmetic replay](dirk14-first-receiver-twelve.py) checks the
 formal-polynomial ranks, finite grade budgets and the crop bookkeeping.
 The [stage-thirteen proof](https://github.com/dzhang314/RKResearch/blob/c04290c714815939264fae603a436cb3296902e0/ai-generated/research/DIRK14-FIRST-RECEIVER-BOUND.md)
 and its original replay remain available at their pinned revision.
+
+## If the zero-weight axis is grade-six pure, the cutoff is eleven
+
+**Independently audited corollary.** Keep the hypotheses and notation above.
+If \(e_j\in F_6^+\), then \(j<h\le11\).
+This is separate from the unconditional one-dead cutoff twelve.
+
+Suppose \(h=12\), and take the least \(d\le6\) with
+\(e_j\in F_d^+\). The same topmost-branch deletion proof gives
+a witness \(U\in E_{d-1}^+\) equal to \(e_j\) through row twelve:
+every replaced child has grade at least \(d\), and rooted profiles
+through grade five are word combinations. Let
+\[
+   S=12{:}20,\quad w=U-e_j,\quad V=AU-a_{jj}e_j,\quad
+   z=Ae_j-a_{jj}e_j.
+\]
+Then \(z\ne0\) is pure of grade at most seven, starting at twelve.
+Use \(r_i=\dim E_i^-|_S,\ q_i=\dim F_i^-|_S\).
+The same suffix strict-growth argument applies on nine sites:
+\(q_4\ge2,\ q_6\ge4\). Since \(z\perp E_6^-\),
+\(r_6\le8\), so \(r_4\le6\).
+
+Let \(G\) be the model of \(U\), in \(x\mathcal P_4\) by the
+literal origin (\(e_j\in F_6^+\) excludes \(j=1\)).
+If \(G=0\), then \(w\in F_6^+\) is supported
+on the last eight sites. It must vanish by fullness of the reflected
+seventh space there. This puts \(e_j\in F_{d-1}^+\), contrary to minimality.
+
+As in the [proper grade-five contact proof](DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md#the-jacobi-constraint), we compare the descendants of a polynomial model with the available scalar directions.
+The following columns all lie in \(E_7^+\) and are supported
+on \(S\):
+\[
+        w,\ Cw,\ C^2w,\ V,\ CV,\ AV,\ e_{20},\ z .
+\]
+Here \(C^2w=C^2U-c_j^2e_j\), and \(V\) has grade at most six.
+Since \(q_6\ge4\), their space has dimension at most five.
+The nonzero pure \(z\) therefore leaves at most four independent
+scalar models. The first six models are
+\[
+                   G,\ xG,\ x^2G,\ JG,\ xJG,\ J^2G .
+\]
+If \(G\) has at least three occupied exponents, then
+\(x^2G,xJG,J^2G\) are independent: clearing
+\((i+1)(i+2)\) at those exponents gives quadratic, linear and
+constant columns. The two lower least degrees of \(G,xG\) give
+five models, impossible. If \(G\) is a binomial, the same
+argument gives four independent models using \(x^2G,xJG\)
+and \(G,xG\). These six descendants together involve at most
+six distinct powers, but the terminal model is proportional to
+\[
+        x(429x^6-1287x^5+1485x^4-825x^3+225x^2-27x+1),
+\]
+with all seven positive powers present by the tight-seam formula.
+This again gives five independent models.
+
+Finally if \(G=a x^k\) is a monomial, the formal polynomial room
+\[
+ T_4=\{P\in\mathcal P_4:(B P(1-c))|_S\in F_4^-|_S\}
+\]
+has dimension \(5+q_4-r_4\ge1\). For nonzero \(P\in T_4\),
+\(P(0)=0\) by the literal terminal, so \(Q(y)=P(y)/y\) has
+degree at most three. Pair \(w\in E_6^+\) with that reflected
+fourth pure marked by \(Q(1-c)\). The marks cost at most
+\(6+4+3=13\); since \(w\) is supported on \(S\), the numerical
+pairing equals the scalar-polynomial test
+\[
+             0=a\int_0^1 x^k(1-x)Q(1-x)^2\,dx ,
+\]
+a contradiction. This excludes the last case.

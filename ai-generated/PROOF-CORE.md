@@ -326,15 +326,16 @@ For a real strictly explicit ordinary order-twelve tableau with
 \(bA=bY\), \(Y=I-C\), let \(L_j\) be the genuine backward rooms
 built from \(\ell_i=bY^{i-1}A-bY^i/i\) and right \(A,Y\)-marks.
 Here \(L_1=0\) by alignment. Take \(2\le j\le5\), \(0\le k\le3\),
-\(r\in L_j\) with \(rE_{9-k}=0\), and a column \(v\) with
-\(Yv=0,\ rv=1,\ L_{j-1}v=0\). Put \(D=Av\) and suppose \(Dr\)
+\(r\in L_j\) with \(rE_{9-k}=0\), and a clock-local column \(v\) with
+\(Yv=\eta v,\ bYv=0,\ rv=1,\ L_{j-1}v=0\). Put \(D=Av\) and suppose \(Dr\)
 is strictly lower triangular. A context on \(D\) is a sequence of
 original advances and componentwise products with original rooted
 profiles, charging one grade for each advance and the profile's
 grade for each product. If \(b\) kills all such contexts of cost at
 most \(k\) (including the empty context), then \(A'=A-Dr\) preserves
 alignment and order twelve and lowers \(\dim L_5\) by at least one.
-The numerical unit condition \(Yv=0\) does not require \(bv\ne0\).
+At the numerical unit (\(\eta=0\)) there is no condition on \(bv\);
+at any other clock the column must be ordinary-neutral (\(bv=0\)).
 
 Indeed \(r\mathbf1=0\) keeps the clocks, and \(bD=bYv=0\) gives
 \(bA'=bA\). The unchanged profiles extend through grade \(10-k\)
@@ -347,12 +348,14 @@ original contexts on \(D\) with at most \(k\) further grades; the
 assumed tests kill all changes in the output.
 
 The primitive seed change is \(-(bY^{i-1}D)r\), and a right
-advance of a row \(R\) changes by \(-(RD)r\). For \(i<j\),
-\(bY^{i-1}D=\ell_i v=0\) and \(R D=0\) on \(L_{i-1}\) since
+advance of a row \(R\) changes by \(-(RD)r\). As \(bY^iv=0\) for
+\(i\ge1\), for \(i<j\) we have \(bY^{i-1}D=\ell_i v=0\); also
+\(RD=0\) on \(L_{i-1}\) since
 \(L_{i-1}A\subset L_i\) and \(L_{j-1}v=0\). Earlier rooms are
 unchanged. From grade \(j\) on these changes lie in the original
 \(L_j\), giving \(L'_5\subseteq L_5\) by the graded recursion.
-All new seeds and marks kill \(v\) because \(A'v=Yv=0\).
+The new seeds kill \(v\) since \(A'v=0\) and \(bY^iv=0\) for \(i\ge1\);
+right marks preserve this since \(A'v=0\) and \(Yv=\eta v\).
 The old \(r\in L_5\) reads \(v\) nontrivially, so the rank drops.
 In real width nineteen an aligned rank-five \(L_5\) is therefore
 impossible under these guards by the [rank floor and aligned
@@ -365,8 +368,9 @@ original primitive as an upper-end primitive and each product as
 multiplication by the side model. The inner \(Av\) makes the last
 transposed operation an upper-end primitive. Its test polynomial
 \(H\) has \(H(1)=0\), \(\deg H\le k+1=j-1\); both pairings are
-paid through grade eleven, and \(bH(C)v=0\) by \(Yv=0\).
-The model need not be unique.
+paid through grade eleven. The numerical test is
+\(bH(C)v=H(1-\eta)bv=0\), using \(H(1)=0\) at unit and \(bv=0\)
+elsewhere. The model need not be unique.
 
 Literal \(v=e_p\) needs only that \(r\) be supported through \(p\)
 for strictness. In the weaker moment tests, \(k=0\) needs nothing

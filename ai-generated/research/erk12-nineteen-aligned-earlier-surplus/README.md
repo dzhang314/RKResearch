@@ -189,3 +189,27 @@ paid \(5+6\) pairing. No nonzero row of \(\sigma P_4\) is
 localized at one clock, since its multiplier would vanish at the
 other five or more active labels. Consequently \(b\odot d=0\),
 leaving no late active unit pole with \(m\le3\) in that core case.
+
+## A late raw nonunit pole
+
+In the same real width-nineteen aligned \((5,7)\) rational chart,
+let the reflected pole be \(\eta\ne0\), so \(h=\sigma(Y-\eta I)\).
+Suppose the latest \(\sigma\)-active pole index \(p\) is raw (\(b_p=0\)),
+and let \(m\) count actual distinct \(h\)-active labels after \(p\).
+Then \(m\ge3\) if \(\dim L_3=3\), and \(m\ge4\) if \(\dim L_3=2\).
+
+As at the unit pole, choose \(q\) interpolating \(1/(y-\eta)\) on
+those later labels. The actual row \(r=\sigma-hq(Y)\) vanishes
+strictly after \(p\) and has \(r_p\ne0\). Take the literal neutral
+\(v=e_p\), with \(Yv=\eta v\), for the
+[clock-local context refund](../../PROOF-CORE.md#refund-a-strict-unit-column-by-paid-contexts).
+At rank three an affine \(q\) gives \(r\in L_3\); \(h_p=0\) pays
+the one-context guard. At rank two a quadratic \(q\) gives
+\(r\in L_4\), \(L_3e_p=0\). The same actual clock-spread argument
+gives \(b\odot d\in\operatorname{Ann}(E_9)\subseteq\sigma P_1(Y)\).
+Its zero read at the raw active pole forces its multiplier to
+vanish at \(\eta\), hence \(b\odot d\in\mathbb Rh=L_2\). This
+pays the final two-context guard \((b\odot d)Ae_p=0\). In both
+cases the strict edit clears the raw column, and deletion
+contradicts the real width-eighteen floor. This does not exclude
+earlier raw poles or otherwise determine the rational chart.

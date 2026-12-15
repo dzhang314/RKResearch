@@ -964,3 +964,77 @@ For the 360 ordered proper four-tuples the products are
 and pivot divisors reduce to units. The determinants use
 only fixed roots, so a characteristic-zero zero would
 force a zero among the fixed orders at a split place.
+
+## 7. Two fixed-origin constraints on live scalar leakage
+
+Keep \(t=18,z=1,f_5=4,k=2,r_8=14\). If the numerical
+\(wH\)-pools are live and the scalar eighth component of
+\(v^2\) is nonzero, then \(S(0)=0\) and the reduced head-pool
+numerator below is constant. Neither conclusion assumes
+constant \(L\), a literal \(H^2\)-trace, or local pivots.
+This narrows but does not exclude the remaining subcell.
+
+Let \(K\) be the active hull of degree \(m\), and write
+the \(wH,wH^2\) pools as \(U/K',W/K'\). Pairing
+\(H\mathcal P_3\subset F_6\) with \(\mathcal P_6\) and
+with itself under \(w\) pays their moments through nine
+and six (ordinary total grade at most thirteen), so
+\(\deg U\le m-11,\ \deg W\le m-8\). The clock identity
+gives \(SW=GU\) by comparison at all active labels.
+With \(d=\gcd(G,S)\), \(G=dG_1,\ S=dS_1\), write
+\(U=S_1 U_0,\ W=G_1 U_0\) with \(U_0\ne0\).
+Here \(S\ne0\) since the live pools need at least eleven
+labels.
+
+The scalar \(w\)-pool Cauchy fraction differs from the
+fixed weighted Lobatto fraction by \(S U/(G K)\).
+Its residues match off-grid by the clock identity and
+there is no double pole on a shared root (there \(S=0\)).
+The degree gap is at least fourteen, so the remaining
+fixed-node difference vanishes by the weighted moments.
+Write \(v^2=\sigma Z+H R_5+\text{mask}\) with
+\(Z=H_8\) in the degree-six representative modulo \(G\)
+and \(\sigma\ne0\). The fixed \(wZ\) fraction is
+\(\lambda x/G\) with \(\lambda\ne0\), by its zero at the
+origin and its five vanishing moments. Pool the square:
+\[
+       G L^2 W-(\sigma Z S+G R_5) U=\sigma\lambda xK .
+\]
+There are no polynomial parts when multiplying the two
+head fractions by \(L^2,R_5\), or the scalar difference
+by \(Z\), by their degree gaps; the mask has zero
+weighted sum. In particular \(d U_0\mid xK\).
+
+**Origin.** The live Gram argument of §1 again gives
+radical \(\mathbb RT\) on \(X\) and
+\(F_6^\perp\cap X=E_6\). At the literal first row real
+\(C(2)\) gives \(c_1^2/2=0\), so the origin fibre exists.
+If \(S(0)\ne0\), all its \(H\)-entries vanish. The local
+unit \(e={\bf1}_{c=0}\) belongs to \(X\) and is orthogonal
+to \(F_6\), hence is a genuine \(E_6\) vector. Its weighted
+mass \(\chi_0\ne0\), since otherwise \(e\) would be
+radical outside the mask (the local trace is constant
+there). Comparing scalar moments gives model
+\((\chi_0/\omega_0)\) times the fixed \(G\)-cardinal at
+zero, with \(\omega_0>0\) the fixed weighted mass.
+As in §1 the pure component is isotropic and orthogonal
+to scalars. Taking the norm gives
+\(\chi_0=\chi_0^2/\omega_0\), hence \(\chi_0=\omega_0\).
+The scalar Cauchy residue at zero then gives \(U(0)=0\)
+since \(S(0)K(0)\ne0\). From \(SW=GU\), \(x^2\mid W\).
+Both terms on the left of the square identity are
+divisible by \(x^2\) since \(G(0)=Z(0)=0\), while the
+right has simple \(x\). Thus \(S(0)=0\).
+
+**Reduced numerator.** At any active clock \(r\), the
+localized \(H_r={\bf1}_{c=r}H\) belongs to \(X\) by clock
+invariance. The local trace \(a+bT+cH\) pairs with \(H_r\)
+as \(a\mu_r+c\eta_r\), where \(\mu_r,\eta_r\) are the
+two weighted head pools. If \(U_0(r)=0\), both pools
+are zero, contradicting the radical because \(H_r\ne0\)
+and \(TH_r=0\). This uses no sign or equality of individual
+weights. In the real polynomial ring \(xK\) splits into
+the actual active labels and zero. Thus \(dU_0\mid xK\)
+can leave only an origin factor for \(U_0\); when the
+origin is inactive its simple \(x\) is already in \(d\)
+by \(S(0)=0\). Hence \(U_0\) is constant.

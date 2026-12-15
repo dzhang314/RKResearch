@@ -1,0 +1,64 @@
+{
+  "audited_declaration": "RKResearch.Certified.Graded.AugmentedOrder.OrderEighteen.branch18_ok",
+  "basis_rows": 56,
+  "coordinates": 58,
+  "cover": {
+    "helper_and_cover_artifact_bytes": 185088,
+    "imports": 57,
+    "interval_joins": 55,
+    "peak_rss_kib": 1079512,
+    "private_artifact_bytes": 58304,
+    "proof_seconds": 1.932,
+    "raw_receipt_sha256": "c9c07757b3266d692b49c1fcb64e6506f2f07bacd05610726312b3dd131cff74",
+    "source_sha256": "58f7883435138993b9900f5ff17e906add393e26ac1f7d4e204d2ffe8b65620c"
+  },
+  "generated_source_manifest_sha256": "9b6199f8a3e3960a8289c1eec554cee3b6d6ecb48d58c07ab9df7268762a80c3",
+  "integration": {
+    "existing_family_index": "ai-generated/research/erk-signed-reverse/README.md",
+    "existing_index_target": "research/erk-signed-reverse/order-18-factorial-57/README.md",
+    "existing_top_level_index": "ai-generated/CURRENT.md",
+    "index_scope": "Use the existing order-eighteen link; do not include this work in the whole Lean certificate table.",
+    "proposed_path": "ai-generated/research/erk-signed-reverse/order-18-factorial-57/NATIVE-GRADE18-BRANCH.json"
+  },
+  "not_verified_here": [
+    "ordinary order-18 native endpoint",
+    "native proof that this tableau fails order 19",
+    "Lean 4.36.0 or newer proof replay"
+  ],
+  "pins": {
+    "4.34.1": {
+      "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+      "lock_sha256": "95532f255f6fd7c08efd6f9eee20c4f6e267622de9963fba474058ace548c161",
+      "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "runner_receipt_sha256": "caa6d543316cac3a9c002e646cded33f79e86ee1b6bc1b9791bf3b3d1e0f2eaa",
+      "setup_base_sha256": "bec827c5c5d7d6234c555f9778ea11c87041fb03e5a6f25c9c7348eb11c2c5fa"
+    }
+  },
+  "publication_note": "Status of an isolated native replay. No cache artifacts or whole-packet receipt.",
+  "role_in_order_proof": {
+    "actual_use": "The shared saturation proof only uses the right-input branch at n when a>0 and a+n<=18, hence n<=17. Grade 18 checks the generated branch machinery at its highest rank but supplies no positive-order-18 graft by itself.",
+    "existing_api": "The current HasOrder wrapper asks for branch identities through grade 18."
+  },
+  "scope": "Native architecture and resource stress check for grade 18 on Lean 4.34.1; not an order-18 endpoint.",
+  "stages": 57,
+  "standalone_native_replay": {
+    "available_from_tracked_sources": false,
+    "cache_exported": false,
+    "generator_status": "The opt-in p18 generator and scoped source seal are retained in research scratch, not a sealed tracked native packet.",
+    "tracked_arithmetic_replay": true,
+    "vcs_proof_source_receipts": false
+  },
+  "tableau_sha256": "2e6443820eea633d500b86f75d22935551d32f518289ed3f9a9cb244f07cd61d",
+  "typed_audit": {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fresh_checks": 1,
+    "output_sha256": "b352962f218f7848e94a78887dacf8a167c9bd8195840df527b9fa097020eaf8",
+    "reused_proofs": 115,
+    "seconds": 2.686,
+    "source_sha256": "9d38d6be8a79b6cfa791b9e3e8f30c121ca071c87bd69f3edd8c58c0bb62119f"
+  }
+}

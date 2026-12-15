@@ -244,6 +244,15 @@ The literal common denominator is
 receipt for the unpunctuated literals, actual witnesses, and
 numerator scale \(e d^{18}\); no inverse of 19 is used.
 
+## Lean verification status
+
+The [grade-18 branch transform](NATIVE-GRADE18-BRANCH.json) passed
+Lean 4.34.1, including a typed check of its 56 basis rows in 58
+coordinates. This tests the generated proof at its highest grade.
+A positive-order graft through order 18 only needs input branches
+through grade 17, so the branch check does not verify the whole
+tableau in Lean. The exact arithmetic replay below is separate.
+
 ## Reproduction
 
 Run these commands from this directory. The checker uses exact rational arithmetic and does not import the builder. It verifies the rooted forward closure, the weighted reverse identities, every literal fold, and two distinct next-order unit identities.

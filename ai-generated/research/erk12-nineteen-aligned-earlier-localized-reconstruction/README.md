@@ -376,4 +376,100 @@ input zero on all strict predecessors of the first nonzero
 clean receiver. The same quartic contradiction leaves at most
 eleven nonzero living \(w\)-reads. Since \(Bw=hP+\tau\sigma\)
 has constant \(P\ne0\), this gives **exactly eleven nonzero
-\(h\)-pools** by §6. Neither physical pole position is excluded.
+\(h\)-pools** by §6. The pool count alone does not decide either placement.
+
+## 9. The two-dimensional grade-three head is impossible when the raw pole is dirty
+
+Keep §8 with actual \(d_j\ne0\), \(BF_5\ne0\), and
+\(\dim((F_3+U)/U)=2\). Use its adjusted quadratic fit \(u(X)=S(1-X)\)
+for \(w\), with true \(w,Cw\in F_3\), \(C^2w\in F_4\), and \(C^3w\in F_5\).
+The eleven nonzero \(h\)-pools supply exactly eleven living nonzero
+\(w\)-reads, and the degree-nine clean quadrature gives at least five
+living clean (zero \(w\)-read) slots. Hence there are two or three raw
+slots. On the entirely raw \(\sigma\)-support each row fits \(u\):
+\(Bw=hP+\tau\sigma\) with constant \(P\ne0\) makes \(h\) proportional to
+\(\sigma\) there with nonzero ratio, and the adjusted \(h\odot w=hS(Y)\)
+gives the fit. The origin is not on that support because \(d_1=0\).
+An effective living clean receiver has actual axis in \(E_6\) because
+\(w_i=0,u(c_i)\ne0\) imply \(h_i=0\), and \(\sigma_i=0\) there.
+
+With three raw slots and a living origin, the five clean slots are
+all distinct and effective, with both endpoints by the
+[clean-slot test](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting).
+The clean hull times \(P_4\) gives the fixed \(D_5/132\) fit as there.
+If all raw slots are \(\sigma\)-supported, they fit and the same
+\(C^2(u(c)-w)\) quartic veto applies. Otherwise the extra raw axis
+\(e_i\) kills \(W\) and is genuine \(F_6\) by its anchor and zero
+ordinary moments. It is outside \(V=F_5+CF_5\), because a clock-local
+member of \(V\) belongs to \(U=\mathbb Rd\) and \(d_j\ne0\) at \(j\ne i\).
+Thus \(F_6=V+\mathbb R e_i\) vanishes on all living clean slots. At
+its first nonzero clock \(t\), the true inputs \(C^k(u(c)-w)\),
+\(k=1,2,3\), have grade at most five and only the extra raw slot can
+contribute. The exact grade-six reads give
+\(I_k=\int_0^t X^ku(X)\,dX=Kc_i^k\) with a common \(K\), so
+\(I_2^2=I_1I_3\). For monic \(u\), all \(5I_k\) are integral at 5,
+\(5I_1\equiv0\) and \(5I_2\equiv t^5\ne0\), contradiction. The raw
+clock is not reduced modulo 5.
+
+With a raw origin the other two raw slots are the supported fits.
+The five clean slots are all effective: if only four contributed,
+the endpoint test would exclude 1, its sole clean terminal slot
+would force \(u=(X-1)q\), and the paid test \(H_4^2q\) with the
+four-node hull gives a strict sign. If one of the five effective
+clocks were zero, their fixed \(D_5\) fit would give the same
+\(C^2(u(c)-w)\) quartic veto (the only misfit, raw origin, is
+killed by the clock mark). Thus the five effective nodes are
+1 and four nonendpoint clocks.
+
+With two raw slots both fit, the origin is living, and there
+are six physical clean slots. Four effective nodes would leave
+both endpoints ineffective at sole slots, so \(u\) would vanish
+at both; the squared hull then gives a strict sign. For five
+effective nodes, either both endpoints are effective or exactly
+one is a sole ineffective slot and a root of \(u\). In both
+cases the effective hull times \(u\) contains \(X(X-1)\), and
+the hull times \(P_4\) tests again give monic \(D_5/132\) after
+dividing out the endpoints. At most one physical clean slot
+is ineffective, with clock a root of \(u\) if it is present.
+At the first effective nonzero clean clock use \(C^2(u(c)-w)\),
+or \(C(C-xI)(u(c)-w)\) if an earlier ineffective nonzero
+clock \(x\) needs clearing. Both are true grade four and the
+extra mark is integral at 5 (a \(D_5\)-root or endpoint). The
+same primitive veto applies; hence all six clean slots are
+distinct and effective, including both endpoints.
+
+In each remaining inventory let \(x,y\) be the first two nonzero
+clean clocks in physical order, distinct and nonterminal. The
+inputs \(C^k(u(c)-w)\), \(k=1,2\), have true grade at most four.
+Before \(x\) they vanish; before \(y\) only row \(x\) can
+contribute. Their exact scalar primitive reads force the
+monic quadratic \(u(X)=X^2-6xX/5+3x^2/10\) at \(x\), by
+scaling the two moments with \(X=xs\). Eliminating the common
+tap at \(y\) gives \(J[X(X-x)u](y)=0\), with scaled factor
+\(s^2(s-1)^2(4s-3)/20\) at \(s=y/x\); hence \(y=3x/4\).
+
+Write the other two nonendpoint clocks as \(z,z'\). Testing
+the clean hull times \(P_3\) (paid through degree nine) gives
+orthogonality of \(F(X;x)(X-z)(X-z')\) to \(P_3\) for
+\(X^\epsilon(1-X)\,dX\), with \(\epsilon=0\) for raw origin,
+\(\epsilon=1\) for two raw slots, and
+\[
+ F(X;x)=(X-x)(4X-3x)(10X^2-12xX+3x^2).
+\]
+Thus in the matrix \(M_{lk}=\int_0^1 X^{\epsilon+l+k}(1-X)F(X;x)\,dX\)
+(\(0\le l\le3,\ 0\le k\le2\)), both the \(012\) and \(013\)
+row minors must vanish at \(x\). Entry denominators are products
+of adjacent integers at most twelve. For each weight the two
+minors have degree at most twelve, and their full-degree mod-13
+reductions are coprime. The single [coefficient replay](two_weights_mod13.py)
+(`python3 -B two_weights_mod13.py` here) checks both reductions.
+Their characteristic-zero resultants are therefore nonzero,
+contradicting the actual common clock.
+
+This excludes precisely the stated dirty raw-pole subclass with
+a two-dimensional genuine grade-three head. With a one-dimensional
+head, \(Cw\) need not be in true \(F_3\), so the degree-nine clean
+quadrature and true grade-four second mark are not supplied.
+The cases \(d_j=0\), \(BF_5=0\), other adjoint flags or forward ranks,
+and nonalignment are not excluded here. No unrestricted stage
+endpoint changes.

@@ -771,3 +771,153 @@ Thus \(v(D_6(y)-D_6(x))>1+s\). On the actual roots
 difference the term \(\lambda(y-x)D_6(x)\) uniquely gives
 \(2+s\). This is (**) in the second fit. The shared
 veto completes the stated cubic cases without another replay.
+
+## 12. Two further twelve-pool cases
+
+Keep §10 and suppose there are twelve nonzero \(h\)-pools.
+This section excludes \(r=3\), and the \(r=4\) two-raw case
+with nonconstant \(R\) coprime to a quadratic \(\varphi\).
+The coprime cubic case is not decided here.
+
+### Head length three
+
+There are at least eleven distinct living nonzero \(f\)-reads
+and four physical clean slots, hence at most four raws.
+The invariant raw \(U\) has rank two, but \(\sigma\) is a
+nonzero read on the raw plane; thus at least three raws are
+needed. If there are three, \(h,\sigma\) must be dependent
+on the raw plane, and \(U\) is its full neutral plane. The
+origin is living: it is not \(\sigma\)-supported by \(d_1=0\),
+and a silent raw origin axis would belong to the anchored
+pure \(U\). There are four or five physical clean slots;
+with five, the nonzero exceptional \(h\)-pool is living
+and contributes an ineffective \(\varphi\)-root. Three
+effective nodes cannot include either endpoint. The signed
+\(H_3^2\varphi/(X-e)\) test forbids an endpoint root in
+that case, and cancellation at both endpoints needs four
+additional slots. Thus exactly four nodes are effective.
+
+If there are four raws, exactly four clean slots remain,
+all effective (three would omit the terminal and need its
+extra cancellation slot or the forbidden endpoint root).
+The exceptional pool is entirely raw, so \(h,\sigma\) are
+independent on the raw plane and \(U\) is again their full
+joint kernel. At least two raw slots support \(\sigma\),
+with \(h\ne0\) there by \(h\odot d=\mu\sigma\), and at least
+one more raw is \(h\)-active off that support. A silent
+raw axis lies in the anchored \(U\), so a raw origin must be
+active and consequently \(\varphi(0)=f_1=0\).
+
+In either case every active raw fits by \(h\odot f=h\varphi(c)\);
+there is at most one silent raw \(i\), with \(e_i\in U\subset F_5\).
+Both endpoints occur in \(H_4\varphi\) (any missing endpoint is
+a sole ineffective root, or the raw origin just handled).
+Thus its monic quotient by \(X(X-1)\) is \(D_5/132\).
+Set \(v=Ae_i\in F_6\) if there is a silent raw and \(v=0\)
+otherwise. The genuine \(C^j(\varphi(c)-f)\), \(0\le j\le2\),
+are of grade at most five. Pairing with \(v\) gives
+\(\sum_t\omega_t t^j v_{\mathrm{row}(t)}=0\) at the four
+effective clocks, with \(\omega_t=b_{\mathrm{row}(t)}\varphi(t)\).
+Raw entries have zero weight and every ineffective clean
+input is zero. If the living literal origin is effective,
+the anchor and three remaining Vandermonde reads make
+the silent raw tap zero at each effective receiver. The
+true \(C(\varphi(c)-f)\) then gives the usual quartic veto
+at the first nonzero clean receiver (its grade-five read
+is exact since \(F_5\) vanishes there).
+
+Otherwise \(\varphi(0)=0\); the effective clocks are \(x,y,z,1\)
+with \(x,y\) first in physical order. The same three masks
+make \(\omega_t H_4'(t)v_{\mathrm{row}(t)}\) constant.
+The degree-three clean cardinal test gives
+\(W(t)=\omega_t H_4'(t)=\int_0^1 X(X-1)(D_5(X)/132)/(X-t)\,dX\)
+for \(t=x,y\). The exact grade-four/five reads of the advances
+of \(g=\varphi(c)-f,Cg\) have only the silent raw tap before
+\(x\); subtracting \(x I_0\) from \(I_1\) also kills the
+preceding clean \(x\)-tap before \(y\).
+Thus \(W(y)(I_1(y)-xI_0(y))-W(x)(I_1(x)-xI_0(x))=0\).
+With \(\varphi=X(D_5/132)/((X-x)(X-y)(X-z))\), the same
+rank-60 split mod-113 algebra gives determinant **67** on
+all ordered distinct triples (the optional \(\texttt{--barycentric}\)
+mode of [the existing replay](four_clean_mod113.py)).
+This excludes twelve pools at \(r=3\).
+
+### Coprime affine multiplier and quadratic fit
+
+Take \(r=4\) and two raws. The census of §11 applies. In
+this case there is no exceptional nonzero pool (it would
+force a common root), and all twelve regular pools supply
+distinct living nonzero \(f\)-reads. Normalize \(\varphi\)
+to monic. The five-node hull times \(P_3\) gives
+\[
+ P_*=\varphi(X)(X-x)(X-y)(X-z)\ \propto\ D_5-kD_4,\qquad
+ D_4=42X^4-84X^3+56X^2-14X+1 ,
+\]
+by orthogonality for \(X(1-X)\). These are consecutive
+orthogonal polynomials and hence coprime. With \(F=XD_5\),
+the true \(F(c)-T/(42b_{19})\) spans the sixth spill modulo
+\(V\) when \(k\ne0\), by its nonzero clean read at \(x\).
+When \(k=0\) it is still outside \(V\): membership would
+give \(RF=\varphi Q\), \(Q\in P_4\), on the twelve distinct
+regular living clocks where \(w=\varphi/R\), impossible
+at degrees 7 and at most 6. Then the \(F_6\) trace vanishes
+at \(x\), and the exact advance of \(C^2(\varphi(c)-f)\)
+is excluded by the fixed mod-5 quartic veto.
+
+For \(k\ne0\) the same two true marked inputs as in §11 give
+\(I_1(x)=0\) and \(F(x)E(y)=F(y)E(x)\), where \(E(t)=I_2(t)-xI_1(t)\).
+Use an extension of \(v_5\) as there. Now
+\(\bar D_5=2(X-3)^5\), \(\bar D_4=X^4+(X-1)^4\).
+
+If \(k\) is integral, all roots of the pencil are integral.
+If \(\bar k=0\) they all reduce to 3, giving
+\(I_1(x)\equiv3^4/12\ne0\). Otherwise let \(\kappa=\bar k\ne0\).
+A zero residue root is possible only at \(\kappa=-1\) and
+is simple. Thus if \(\bar x=0\), \(I_1(x)/x^2\) is a unit
+from the constant \(\varphi(0)/2\). If \(s=v(y)>0\), then
+\(F(x)\) is a unit, \(v(F(y))=s\), \(v(E(x))=-1\), but
+\(v(E(y))\ge\min(2s,5s-1)>s-1\). Both are impossible.
+
+With unit \(x,y\), multiplying the second test by 5 and
+using the pencil root equation gives equal residues
+\(D_4(x)/x^4\) and \(D_4(y)/y^4\). Put \(u=(\bar x-1)/\bar x\),
+\(v=(\bar y-1)/\bar y\); thus \(u^4=v^4\). If they differ,
+\(v=\xi u\), \(u\ne0\), \(\xi^4=1\), \(\xi\ne1\).
+The residue root equations \((1+u)^5=K(1-u)\) and
+\((1+v)^5=K(1-v)\), \(K=\kappa(1+u^4)\), force
+\(u^5=-Ku\), then \(K=1,\ u^4=-1\), a contradiction.
+Their common residue \(t\) is a multiple root. Since
+\(\bar D_4'=-2(X+2)(X^2-X+1)\) and \(3\) is not a root
+of the pencil, \(t^2-t+1=0,\ \kappa=2t-1\).
+The monic residual cubic after \((X-t)^2\) is
+\(Q=X^3+X^2-X+t-1\). Writing the remaining residues
+as \(\bar z,\bar a,\bar b\), with \(a,b\) the fit roots,
+\(I_1(x)=0\) implies \(3t^2+(\bar a+\bar b)t+\bar a\bar b=0\).
+Using \(Q=(X-\bar z)(X-\bar a)(X-\bar b)\) puts \(\bar z\)
+on \(X^2+(1-t)X+2t+1\), whose resultant with \(Q\) is
+\(t-1\ne0\) in \(\mathbb F_5[t]/(t^2-t+1)\).
+
+If \(k\) is nonintegral, scale to \(D_4-D_5/k\).
+The reciprocal has one simple residue root zero; thus
+there is one divergent root \(\rho\) and four distinct
+unit residues of \(D_4\). If \(\rho=x\) the \(x^4/4\)
+term dominates \(I_1(x)\); if \(\rho=y\) with \(v(y)=-s\),
+then \(v(E(y))=-5s-1\), \(v(F(y))=-6s\), \(F(x)\) is a unit
+and \(v(E(x))=-1\), violating the second test. If it
+belongs to \(\varphi=(X-\rho)(X-a)\), dividing the first
+test by \(\rho\) and reducing yields \(\bar a=-\bar x\).
+There are no opposite roots of \(\bar D_4\): the difference
+at \(X,-X\) is \(2X(X^2+1)\), and the value at \(X^2=-1\)
+is 2. Finally if \(\rho=z\), use the four roots of
+\(\bar D_4\), in order \(3t,1+2t,3+2t,3+3t\) in the same
+quadratic field. The divided first test \(3\bar x^2+
+(\bar a+\bar b)\bar x+\bar a\bar b\) on the twelve
+ordered distinct pairs (with \(\bar a,\bar b\) the other
+two roots) has exact values
+\[
+ \begin{pmatrix}
+ -&1+t&4t&3t\\2t&-&3+t&3\\4+t&3+2t&-&2+4t\\
+ 4+4t&3&2+3t&-
+ \end{pmatrix}.
+\]
+All are nonzero. This exhausts the stated quadratic fit.

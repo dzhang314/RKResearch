@@ -19,11 +19,14 @@ The seven-row test saves one grade in the strict second layer. -/
 def wordRankThreshold (e k : ℕ) : ℕ :=
   if e = 1 ∧ k = 2 then 6 else 2*k*(k-e) + k + e
 
+local notation "layerCharge" threshold:arg m:arg j:arg =>
+  ∑ k ∈ Finset.Icc 1 m, (j+1 - threshold k)
+
 /-- Contribution of the first m layers through grade j. No monotonicity
 of the thresholds is needed: the activated layers at a step are distinct
 positive integers bounded by the actual rank gain. -/
 def wordRankCharge (e m j : ℕ) : ℕ :=
-  ∑ k ∈ Finset.Icc 1 m, (j+1 - wordRankThreshold e k)
+  layerCharge (wordRankThreshold e) m j
 
 /-- Before grade six, only the first layer can be active. -/
 theorem wordRankCharge_small {e j : ℕ} (gap : e ≤ 1) (m : ℕ) (early : j ≤ 5) :
@@ -40,18 +43,18 @@ theorem wordRankCharge_small {e j : ℕ} (gap : e ≤ 1) (m : ℕ) (early : j �
     unfold wordRankThreshold
     split <;> omega
 
+/-- Accumulate a paid rank step without making its proof depend on the rate schedule. -/
 private theorem accumulate (D : ℕ → ℕ) (mono : ∀ n, D n ≤ D (n+1))
-    {e m t J p : ℕ} (gap : e ≤ 1) (le : t ≤ J) (cut : J+1 ≤ p/2)
-    (step : ∀ n d k, 0 < d → 2*k*(k-e) + k + e ≤ d+1 → 2*d ≤ p → n+1+d ≤ p →
-      (d ≤ n+1 ∨ e = 1 ∧ d = 6 ∧ k = 2 ∧ n = 4) → D n + k ≤ D (n+1)) :
-    D t + wordRankCharge e m (J+1) ≤ D J + wordRankCharge e m (t+1) := by
+    (threshold : ℕ → ℕ) {m t J p : ℕ} (le : t ≤ J) (cut : J+1 ≤ p/2)
+    (step : ∀ n k, 0 < k → n+2 ≤ p/2 → threshold k ≤ n+2 → D n + k ≤ D (n+1)) :
+    D t + layerCharge threshold m (J+1) ≤ D J + layerCharge threshold m (t+1) := by
   induction J,le using Nat.le_induction with
   | base => exact le_rfl
   | succ j h ih =>
     have old := ih (by omega)
-    let S := (Finset.Icc 1 m).filter fun k => wordRankThreshold e k ≤ j+2
-    have update : wordRankCharge e m (j+1+1) = wordRankCharge e m (j+1) + S.card := by
-      unfold wordRankCharge S
+    let S := (Finset.Icc 1 m).filter fun k => threshold k ≤ j+2
+    have update : layerCharge threshold m (j+1+1) = layerCharge threshold m (j+1) + S.card := by
+      unfold S
       rw [Finset.card_filter, ← Finset.sum_add_distrib]
       apply Finset.sum_congr rfl
       intro k _
@@ -60,22 +63,7 @@ private theorem accumulate (D : ℕ → ℕ) (mono : ∀ n, D n ≤ D (n+1))
       intro k hk
       obtain ⟨mem, act⟩ := Finset.mem_filter.mp hk
       have pos := (Finset.mem_Icc.mp mem).1
-      let d := 2*k*(k-e) + k + e - 1
-      have grade : d ≤ j+1 ∨ e = 1 ∧ d = 6 ∧ k = 2 ∧ j = 4 := by
-        unfold wordRankThreshold at act
-        unfold d
-        split at act
-        · rename_i hc
-          obtain ⟨rfl,rfl⟩ := hc
-          omega
-        · omega
-      have hd : 0 < d := by
-        unfold d
-        by_cases he : e = 0
-        · have := Nat.mul_le_mul (show 2 ≤ 2*k by omega) (show 1 ≤ k-e by omega)
-          omega
-        · omega
-      have := step j d k hd (by unfold d; omega) (by omega) (by omega) grade
+      have := step j k pos (by omega) act
       exact Finset.mem_Icc.mpr ⟨pos, by omega⟩
     have hc := Finset.card_le_card sub
     rw [Nat.card_Icc] at hc
@@ -83,18 +71,68 @@ private theorem accumulate (D : ℕ → ℕ) (mono : ∀ n, D n ≤ D (n+1))
     have := mono j
     omega
 
-private theorem backward_charge {K : Type*} [Field K] {s p e : ℕ}
+private theorem scheduled_step {P : ℕ → ℕ → Prop} {e p n k : ℕ}
+    (gap : e ≤ 1) (pos : 0 < k) (cut : n+2 ≤ p/2) (act : wordRankThreshold e k ≤ n+2)
+    (step : ∀ n d k, 0 < d → 2*k*(k-e) + k + e ≤ d+1 → 2*d ≤ p → n+1+d ≤ p →
+      (d ≤ n+1 ∨ e = 1 ∧ d = 6 ∧ k = 2 ∧ n = 4) → P n k) : P n k := by
+  let d := 2*k*(k-e) + k + e - 1
+  have grade : d ≤ n+1 ∨ e = 1 ∧ d = 6 ∧ k = 2 ∧ n = 4 := by
+    unfold wordRankThreshold at act
+    unfold d
+    split at act
+    · rename_i hc
+      obtain ⟨rfl,rfl⟩ := hc
+      omega
+    · omega
+  have hd : 0 < d := by
+    unfold d
+    by_cases he : e = 0
+    · have := Nat.mul_le_mul (show 2 ≤ 2*k by omega) (show 1 ≤ k-e by omega)
+      omega
+    · omega
+  exact step n d k hd (by unfold d; omega) (by omega) (by omega) grade
+
+private theorem backward_charge_of_schedule {K : Type*} [Field K] {s p e : ℕ}
     {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
-    (h : HasACWordOrder p A b) (gap : e ≤ 1) (tri : ∀ i j, i.val < j.val + e → A i j = 0)
-    (hp : 4 ≤ p) (m : ℕ) :
-    finrank K (primitiveBack A b (p%2-e)) + wordRankCharge e m ((p-1)/2) ≤
+    (hp : 4 ≤ p) (threshold : ℕ → ℕ) (m : ℕ)
+    (early : layerCharge threshold m (p%2-e+1) = 0)
+    (step : ∀ n k, 0 < k → n+2 ≤ p/2 → threshold k ≤ n+2 →
+      finrank K (primitiveBack A b n) + k ≤ finrank K (primitiveBack A b (n+1))) :
+    finrank K (primitiveBack A b (p%2-e)) + layerCharge threshold m ((p-1)/2) ≤
       finrank K (primitiveBack A b ((p-1)/2-1)) := by
   have rear := accumulate (fun n => finrank K (primitiveBack A b n))
     (fun n => Submodule.finrank_mono (adjointFlag_le_succ (monomialCredit A b) n))
-    (p:=p) (m:=m) (t:=p%2-e) (J:=(p-1)/2-1) gap (by omega) (by omega)
-    (fun _ _ _ hd w sq pay gr => (h.two_sided_rank_step gap tri hd w sq pay gr).2)
-  rw [show (p-1)/2-1+1 = (p-1)/2 by omega] at rear
-  have := wordRankCharge_small gap m (j:=p%2-e+1) (by omega)
+    threshold (p:=p) (m:=m) (t:=p%2-e) (J:=(p-1)/2-1) (by omega) (by omega) step
+  rw [show (p-1)/2-1+1 = (p-1)/2 by omega, early, Nat.add_zero] at rear
+  exact rear
+
+private theorem old_word_step {K : Type*} [Field K] {s p e n k : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (h : HasACWordOrder p A b) (gap : e ≤ 1) (tri : ∀ i j, i.val < j.val + e → A i j = 0)
+    (pos : 0 < k) (cut : n+2 ≤ p/2) (act : wordRankThreshold e k ≤ n+2) :
+    finrank K (acWordZeroSpace A (n+1)) + k ≤ finrank K (acWordZeroSpace A (n+2)) ∧
+    finrank K (primitiveBack A b n) + k ≤ finrank K (primitiveBack A b (n+1)) :=
+  scheduled_step (n:=n) (k:=k) gap pos cut act (fun _ _ _ => h.two_sided_rank_step gap tri)
+
+private theorem two_sided_of_schedule {K : Type*} [Field K] {s p e : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (h : HasACWordOrder p A b) (gap : e ≤ 1) (tri : ∀ i j, i.val < j.val + e → A i j = 0)
+    (hp : 4 ≤ p) (threshold : ℕ → ℕ) (m : ℕ)
+    (early : layerCharge threshold m (1-e+1) = 0 ∧
+      layerCharge threshold m (p%2-e+1) = 0)
+    (step : ∀ n k, 0 < k → n+2 ≤ p/2 → threshold k ≤ n+2 →
+      finrank K (acWordZeroSpace A (n+1)) + k ≤ finrank K (acWordZeroSpace A (n+2)) ∧
+      finrank K (primitiveBack A b n) + k ≤ finrank K (primitiveBack A b (n+1))) :
+    (p+1)/2 + 1 + layerCharge threshold m (p/2) + layerCharge threshold m ((p-1)/2) ≤ s := by
+  have front := accumulate (fun n => finrank K (acWordZeroSpace A (n+1)))
+    (fun _ => Submodule.finrank_mono (acWordZeroSpace_mono A (Nat.le_succ _)))
+    threshold (p:=p) (m:=m) (t:=1-e) (J:=p/2-1) (by omega) (by omega)
+    (fun n k pos cut act => (step n k pos cut act).1)
+  rw [show p/2-1+1 = p/2 by omega, early.1, Nat.add_zero] at front
+  have rear := backward_charge_of_schedule (A:=A) (b:=b) (e:=e) hp threshold m early.2
+    (fun n k pos cut act => (step n k pos cut act).2)
+  have mid := h.physical_rank_budget (q:=p/2) (n:=(p-1)/2-1) (r:=p%2) gap tri
+    (by omega) (by omega) (by omega) (by omega)
   omega
 
 /-- Both parities, arbitrary field, linear word conditions only. The
@@ -104,16 +142,59 @@ theorem HasACWordOrder.two_sided_stages_field {K : Type*} [Field K] {s p e : ℕ
     (h : HasACWordOrder p A b) (gap : e ≤ 1) (tri : ∀ i j, i.val < j.val + e → A i j = 0)
     (hp : 4 ≤ p) (m : ℕ) :
     (p+1)/2 + 1 + wordRankCharge e m (p/2) + wordRankCharge e m ((p-1)/2) ≤ s := by
-  have front := accumulate (fun n => finrank K (acWordZeroSpace A (n+1)))
-    (fun _ => Submodule.finrank_mono (acWordZeroSpace_mono A (Nat.le_succ _)))
-    (p:=p) (m:=m) (t:=1-e) (J:=p/2-1) gap (by omega) (by omega)
-    (fun _ _ _ hd w sq pay gr => (h.two_sided_rank_step gap tri hd w sq pay gr).1)
-  rw [show p/2-1+1 = p/2 by omega] at front
-  have := wordRankCharge_small gap m (j:=1-e+1) (by omega)
-  have rear := backward_charge h gap tri hp m
-  have mid := h.physical_rank_budget (q:=p/2) (n:=(p-1)/2-1) (r:=p%2) gap tri
-    (by omega) (by omega) (by omega) (by omega)
-  omega
+  refine two_sided_of_schedule h gap tri hp (wordRankThreshold e) m ?_ ?_
+  · change wordRankCharge e m (1-e+1) = 0 ∧ wordRankCharge e m (p%2-e+1) = 0
+    have hf := wordRankCharge_small gap m (j:=1-e+1) (by omega)
+    have hb := wordRankCharge_small gap m (j:=p%2-e+1) (by omega)
+    omega
+  · exact fun _ _ => old_word_step h gap tri
+
+local notation "dirkDoubleGainThreshold" =>
+  (fun k : ℕ => ite (k = 2) 8 (wordRankThreshold 0 k))
+
+/-- DIRK word charge when a separate argument supplies the rank jump
+from physical grade seven. -/
+def dirkDoubleGainWordCharge (m j : ℕ) : ℕ :=
+  layerCharge dirkDoubleGainThreshold m j
+
+private theorem dirkDoubleGainWordCharge_small (m j : ℕ) (early : j ≤ 2) :
+    dirkDoubleGainWordCharge m j = 0 := by
+  unfold dirkDoubleGainWordCharge
+  apply Finset.sum_eq_zero
+  intro k hk
+  have pos := (Finset.mem_Icc.mp hk).1
+  by_cases h : k = 2
+  · simp [h]
+    omega
+  · simp [h, wordRankThreshold]
+    have := Nat.mul_le_mul (show 2 ≤ 2*k by omega) (show 1 ≤ k by omega)
+    omega
+
+/-- Count the DIRK stages from a **supplied** double gain on each
+interior step. This theorem does not prove that rank gain. The
+forward word flag has grade n+1; the reverse flag starts at D₁. -/
+theorem HasACWordOrder.dirk_two_sided_stages_field_of_double_gain {K : Type*} [Field K] {s p : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (h : HasACWordOrder p A b) (tri : A.IsLowerTriangular) (hp : 4 ≤ p) (m : ℕ)
+    (doubleGain : ∀ n, 6 ≤ n → n ≤ 7 → n+7 ≤ p →
+      finrank K (acWordZeroSpace A (n+1)) + 2 ≤ finrank K (acWordZeroSpace A (n+2)) ∧
+      finrank K (primitiveBack A b n) + 2 ≤ finrank K (primitiveBack A b (n+1))) :
+    (p+1)/2 + 1 + dirkDoubleGainWordCharge m (p/2) +
+      dirkDoubleGainWordCharge m ((p-1)/2) ≤ s := by
+  have htri : ∀ i j, i.val < j.val + 0 → A i j = 0 := fun _ _ lt => tri lt
+  refine two_sided_of_schedule h (e:=0) (by decide) htri hp dirkDoubleGainThreshold m
+    ⟨dirkDoubleGainWordCharge_small m (1-0+1) (by omega),
+      dirkDoubleGainWordCharge_small m (p%2-0+1) (by omega)⟩ ?_
+  intro n k pos cut act
+  by_cases h₂ : k = 2
+  · subst k
+    by_cases old : wordRankThreshold 0 2 ≤ n+2
+    · exact old_word_step h (e:=0) (by decide) htri pos cut old
+    · simp at act
+      simp [wordRankThreshold] at old
+      exact doubleGain n (by omega) (by omega) (by omega)
+  · simp [h₂] at act
+    exact old_word_step h (e:=0) (by decide) htri pos cut act
 
 /-- Pass to one residue field before using the rank argument. Set e=0
 for arbitrary lower triangular matrices and e=1 for strict ones. -/
@@ -140,15 +221,26 @@ theorem erk_two_sided_of_rank {K : Type*} [Field K] {s p t : ℕ}
   have h : HasACWordOrder p A b := fun u _ => ho u
   have tri : ∀ i j, i.val < j.val + 1 → A i j = 0 :=
     fun i j lt => strict i j (Nat.le_of_lt_succ lt)
-  have front := accumulate (fun n => finrank K (zeroSpace A (n+1)))
-    (fun _ => Submodule.finrank_mono (zeroSpace_mono A (Nat.le_succ _)))
-    (p:=p) (m:=m) (e:=1) (t:=t) (J:=p/2-1) le_rfl (by omega) (by omega)
-    (fun n d k hd w sq pay gr => h.forward_rank_step le_rfl tri w sq pay gr
-      (zeroSpace_mono A (Nat.le_succ _)) (mat_zeroSpace ho _ (by omega)) (diag_zeroSpace A _)
-      (fun _ hi => probe_zeroSpace ho (by omega))
-      (fun l hl => zeroSpace_mono A (by omega) (monomialStageDefect_mem A l)))
-  rw [show p/2-1+1 = p/2 by omega] at front
-  have rear := backward_charge h (e:=1) le_rfl tri hp m
+  have front : finrank K (zeroSpace A (t+1)) + wordRankCharge 1 m (p/2) ≤
+      finrank K (zeroSpace A (p/2)) + wordRankCharge 1 m (t+1) := by
+    have z := accumulate (fun n => finrank K (zeroSpace A (n+1)))
+      (fun _ => Submodule.finrank_mono (zeroSpace_mono A (Nat.le_succ _)))
+      (wordRankThreshold 1) (p:=p) (m:=m) (t:=t) (J:=p/2-1) (by omega) (by omega)
+      (fun n k pos cut act => scheduled_step
+        (P:=fun j r => finrank K (zeroSpace A (j+1)) + r ≤ finrank K (zeroSpace A (j+2)))
+        le_rfl pos cut act
+        (fun n d k _ w sq pay gr => h.forward_rank_step (n:=n) (d:=d) (k:=k) le_rfl tri
+          w sq pay gr (zeroSpace_mono A (Nat.le_succ _)) (mat_zeroSpace ho _ (by omega))
+          (diag_zeroSpace A _) (fun _ hi => probe_zeroSpace ho (by omega))
+          (fun l hl => zeroSpace_mono A (by omega) (monomialStageDefect_mem A l))))
+    rw [show p/2-1+1 = p/2 by omega] at z
+    exact z
+  have rear := backward_charge_of_schedule (A:=A) (b:=b) (e:=1) hp
+    (wordRankThreshold 1) m
+    (by have := wordRankCharge_small (e:=1) le_rfl m (j:=p%2-1+1) (by omega)
+        change wordRankCharge 1 m (p%2-1+1) = 0
+        omega)
+    (fun _ _ pos cut act => (old_word_step h le_rfl tri pos cut act).2)
   rw [show p%2-1 = 0 by omega] at rear
   let n := (p-1)/2-1
   change finrank K (primitiveBack A b 0) + wordRankCharge 1 m ((p-1)/2) ≤

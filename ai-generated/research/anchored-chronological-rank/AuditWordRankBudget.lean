@@ -185,3 +185,32 @@ example (h : HasACWordOrder 4 A b) (ha : A.IsLowerTriangular) : 3 ≤ s := by
 example (h : HasACWordOrder 4 A b) (ha : ∀ i j, i ≤ j → A i j = 0) : 4 ≤ s := by
   have floor := h.two_sided_stages (e:=1) (by decide) (fun i j lt => ha i j (Nat.le_of_lt_succ lt)) (by decide) 1
   exact le_trans (by decide) floor
+
+section ConditionalDIRK
+open RKResearch.Certified.Graded.Reverse Module
+
+#check @dirkDoubleGainWordCharge
+#print axioms dirkDoubleGainWordCharge
+#check @HasACWordOrder.dirk_two_sided_stages_field_of_double_gain
+#print axioms HasACWordOrder.dirk_two_sided_stages_field_of_double_gain
+
+private def doubleGainFloor (p m : ℕ) : ℕ :=
+  (p+1)/2 + 1 + dirkDoubleGainWordCharge m (p/2) + dirkDoubleGainWordCharge m ((p-1)/2)
+
+example : (List.range 10).map (fun n => doubleGainFloor (11+n) 2) =
+    [13,14,16,17,19,21,24,26,29,31] := by decide +kernel
+
+variable {K : Type*} [Field K] {t : ℕ}
+    {B : Matrix (Fin t) (Fin t) K} {w : Fin t → K}
+
+/-- This check deliberately assumes the rank gains; it does not assert
+the six-row obstruction or a new unconditional stage bound. -/
+example (h : HasACWordOrder 256 B w) (ha : B.IsLowerTriangular)
+    (step : ∀ n, 6 ≤ n → n ≤ 7 → n+7 ≤ 256 →
+      finrank K (acWordZeroSpace B (n+1)) + 2 ≤ finrank K (acWordZeroSpace B (n+2)) ∧
+      finrank K (primitiveBack B w n) + 2 ≤ finrank K (primitiveBack B w (n+1))) :
+    1316 ≤ t := by
+  have floor := h.dirk_two_sided_stages_field_of_double_gain ha (by decide) 7 step
+  exact le_trans (by decide +kernel) floor
+
+end ConditionalDIRK

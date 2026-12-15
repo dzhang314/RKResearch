@@ -154,3 +154,44 @@ across both pins; the twelve earlier reports also match their previous
 versions. No separate checker run was made. This verifies the finite
 stage bound, not the asymptotic expansion or the conditional repeated-clock
 refinement.
+
+### Conditional DIRK word budget at threshold eight
+
+The [native stage count](../../lean/RKCert/ReviewedNative/Chronological/WordRankBudget.lean)
+now reuses the same accumulator for both the old schedules and
+the second DIRK threshold eight. The new theorem is conditional:
+the caller must supply both rank gains of at least two at the
+two ranks where the schedules differ. It does **not** prove the
+shifted six-row obstruction, the ordinary rooted surplus, or
+the extra characteristic-zero stage. Those are written results.
+
+From the Lean package, with its matching Mathlib dependencies:
+
+```sh
+lake build RKCert.ReviewedNative.Chronological.WordRankBudget
+lake env lean -j1 -DwarningAsError=true \
+  RKCert/ReviewedNative/Chronological/WordRankCoefficient.lean
+lake env lean -j1 -DwarningAsError=true \
+  --root=../research/anchored-chronological-rank \
+  ../research/anchored-chronological-rank/AuditWordRankBudget.lean
+```
+
+The revised module and expanded [typed audit](AuditWordRankBudget.lean),
+plus the unchanged coefficient-bound consumer, passed direct Lean
+compilation on 4.34.1 (Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`)
+and 4.36.0 (Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`), using
+warm dependency objects, one Lean worker, and warnings as errors.
+The Lean 4.37 release candidate and full projects were not rebuilt.
+The prior six public signature and axiom printouts are byte-identical
+on both pins. The audit checks conditional word floors
+21, 24, 26, 29, 31 at orders 16–20 and 1316 at order 256, as well
+as the old unconditional bounds 1312 and 1427 at order 256.
+The [pre-refactor revision](https://github.com/dzhang314/RKResearch/tree/3691026ce4663a88dd2dc30768557818d4a47057)
+preserves the old source bytes for historical receipts.
+
+SHA-256 of checked inputs:
+
+```text
+9b2968932bb45a4201940bd7aabf6deef28c33b246cf3d928f98f7a406b30cd9  WordRankBudget.lean
+aecf62be8bb588de77942ff03058a264ad9817e58e57804bfb9a0fb010821c95  AuditWordRankBudget.lean
+```

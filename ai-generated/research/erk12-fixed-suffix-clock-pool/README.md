@@ -1,13 +1,10 @@
-# A cubic-rank obstruction for one fixed real ERK12 suffix
+# An exclusion of one fixed real ERK12 suffix
 
-**Result.** The fixed physical suffix described below cannot extend
-to a real order-twelve, width-nineteen tableau with \(f_3=3\)
-or \(f_4=3\).
-Every genuine completion in the indicated chart makes all living
-rows off the repeated omitted clock exact through grade three.
-At \(f_4=4\), any remaining completion must contain the actual raw-clock
-indicator in its maximal invariant forward core. Neither the seven-row
-word class nor the unrestricted nineteen-stage case is excluded.
+**Result.** The exact physical suffix below cannot extend to a real
+strict aligned order-twelve width-nineteen tableau with
+\((f_5,f_6)=(5,7)\) and the stated invariant backward rank two.
+This uses genuine rooted spaces, not merely the seven-row word
+class. It does not exclude the unrestricted nineteen-stage case.
 
 ## Exact input data
 
@@ -1124,7 +1121,7 @@ Thus the fixed real suffix cannot have maximal invariant core of
 rank two. Rank three with the actual raw indicator remains; this
 does not exclude the whole fixed suffix or change the unrestricted bound.
 
-## The saturated rank-three trace excludes two uniform dirty labels
+## The remaining maximal rank-three core is impossible
 
 The remaining maximal core has rank three and contains \(\mathbf1_t\).
 Use the same single-resolvent read with marker \(X-\gamma\), but
@@ -1208,20 +1205,82 @@ If all nonzero clock pools of \(\ell\) lie at \(t\), this is impossible:
 then either \(\ell\) vanishes on all scalars, or the second read is
 a nonzero multiple of \(t(t-x)(t-y)\).
 
-With two uniform dirty labels, \(U=F_3+\mathbb R\mathbf1_t\) and
-\(F_3=dP_1(c)\). There are two quadratic-dirty coordinates in \(I\)
-and one d-clean raw coordinate: each nonraw direction has its own
-prefix coordinate and any dirty raw phase has exactly one earlier
-peer. The row \(\ell\) is supported on the d-clean raw coordinate,
-contradicting the cubic kernel. This excludes two dirty labels in the
-fixed suffix, not the unrestricted real nineteen-stage chart.
+### The fourth clean read closes the core
 
-In the single-dirty case, a surviving \(\ell\) needs a nonzero
-off-raw clock pool. If the dirty amplitude is uniform, at least one
-off-raw core-unclean row must therefore be d-clean: otherwise the
-off-raw unclean reads are all at one dirty clock and \(\ell d=0\)
-kills their pool. If the amplitude is nonuniform, its dirty label
-must differ from \(t\), since \(U=\langle d,d^{\odot2},\mathbf1_t\rangle\)
-would otherwise be entirely raw. Then the two off-raw core-unclean
-coordinates are dirty at the same clock with distinct amplitudes,
-and the unique earlier raw peer has weight \(-2\).
+Keep the saturated rank-three notation. The clean \(F_5\) trace is
+\(wP_1(c)\), not the quadratic trace of rank two, because
+\(F_5=U+wP_1(c)\) and \(U\) vanishes at the selected reads. Write
+\(q=c_8\) for the fourth nonzero core-clean clock, immediately
+after \(z=c_7\), and set \(H_3=X(X-x)(X-y)\).
+The cubic kernel supplies an actual grade-three input \(Z_3\),
+of model \(H_3\), by correcting \(H_3(c)\) using \(F_3\) on \(I\).
+It is zero at every physical index before \(z\), and
+\((Z_3)_z=H_3(z)\ne0\). Thus \(AZ_3\) is zero through \(z\),
+and \(A^2 Z_3\) is zero through \(q\). The resulting double
+primitive \(J^2 H_3\) belongs to the clean \(F_5\) trace on
+\(x,y,z,q\). Also \(H_3(X-z)\) is a genuine degree-four scalar
+input whose \(U\)-correction is zero before \(q\), so its primitive
+belongs to that trace. Adding the two and integrating by parts
+puts \((X-z)JH_3\) in \(wP_1\) on these four reads.
+
+Let \(\kappa=JH_3(x)/w_x\). The grade-four actual defect
+\(AZ_3-JH_3(c)\) has clean trace \(-\kappa w\), by its zero
+advance at \(x\). If \(w_z\ne0\), the affine multiplier of
+\((X-z)JH_3\) vanishes at \(z\) and evaluates to
+\((x-z)\kappa\) at \(x\), so it equals \((X-z)\kappa\). At
+\(q\) this gives \(JH_3(q)=\kappa w_q\), hence \((AZ_3)_q=0\).
+Strictness and the consecutiveness of \(z,q\) leave only the
+source at \(z\), so \(A_{q,z}=0\) since \(H_3(z)\ne0\).
+
+This conflicts with the same genuine grade-four three-read kernel
+used in the pair proof. Its nonzero model \(f\) comes from
+\(F\in H_3P_2\) via \(h=-F(\gamma)/p(\gamma)\),
+\(f=(F+hp)/(X-\gamma)\). Choose \(u_4\in U\) so that \(Z_4=f(c)+hw+u_4\)
+vanishes at all physical indices before \(z\), and taking a
+nontrivial kernel of the three primitive reads gives
+\(Jf=\sigma X^2(X-x)(X-y)(X-z)\), \(\sigma\ne0\).
+Its \(F_5\) defect \(AZ_4-Jf(c)\) vanishes at \(x,y\), so its
+affine clean multiplier is zero since \(w_x,w_y\ne0\) and \(x\ne y\).
+It follows that
+\((AZ_4)_q=Jf(q)=\sigma q^2(q-x)(q-y)(q-z)\ne0\),
+as all four clocks are distinct and nonzero. Again the only possible
+source is at \(z\), contradicting \(A_{q,z}=0\).
+Thus \(w_z=0\).
+
+The same true grade-four inputs \(H_3,XH_3\), corrected before
+\(z\), then have \(JH_3(z)=J(XH_3)(z)=0\) because the clean
+trace vanishes at \(z\). Divide these two scalar equalities by
+\(z^2/12\) and \(z^3/60\), respectively:
+\[
+ 3z^2-4(x+y)z+6xy=0,\qquad
+ 12z^2-15(x+y)z+20xy=0.
+\]
+Hence \(xy=3z^2/10,\ x+y=6z/5\). Also \(p(z)=0\), by the
+marker relation at the genuine core-clean row \(z\). Put
+\(\xi=x/z,\ \eta=y/z\) and
+\[
+ P(Z)=132Z^4-264Z^3+168Z^2-36Z+2,\qquad p(X)=(\lambda/2)XP(X).
+\]
+Thus \(P(z)=0\), \(\xi+\eta=6/5\), \(\xi\eta=3/10\).
+The earlier equation \(x^2w_y(x-z)+y^2w_x(y-z)=0\), with the
+genuine marker reads substituted and the nonzero factors cancelled,
+now requires
+\[
+ G=\xi(\xi z-\gamma)(\xi-1)P(\eta z)
+   +\eta(\eta z-\gamma)(\eta-1)P(\xi z)=0 .
+\]
+Reduce \(\xi\) by \(X^2-(6/5)X+3/10\); \(G\) is symmetric in
+\(\xi,\eta\) and the remainder is \(A(z)+B(z)\gamma\).
+Take its norm against the other root of \(\Delta\), and reduce
+modulo the monic \(P/132\). The [same small replay](quartic_rank_three.py)
+finds norm coefficients \([1,8,14,6]\) and its multiplication
+determinant \(26\ne0\) modulo 29. All monic-basis coefficients
+are integral at this place, so the rational norm is a unit in
+\(\mathbb Q[Z]/(P/132)\). Its evaluation cannot vanish at \(z\),
+contradicting \(G=0\). This transfer uses no reduction of the
+unknown real clocks themselves.
+
+This excludes the remaining maximal rank-three core and hence the
+exact fixed real width-nineteen suffix under the stated chart
+hypotheses. It does not exclude the general \((5,7)\) chart,
+the general zero-clock alignment, or unrestricted width nineteen.

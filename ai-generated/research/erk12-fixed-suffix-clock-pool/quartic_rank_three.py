@@ -237,3 +237,50 @@ def raw_indicator_seven_label_test():
     print("Rank-three pure raw indicator: seven-label discriminant negative in both embeddings.")
 
 raw_indicator_seven_label_test()
+
+# The only possible fourth-read escape has P(z)=0 and x/z,y/z
+# the complementary roots of X^2-(6/5)X+3/10.
+def fourth_read_norm():
+    r=29
+    def rat(x):
+        x=F(x)
+        return x.numerator*pow(x.denominator,-1,r)%r
+    def plus(a,b): return [(x+y)%r for x,y in zip(a,b)]
+    def sc(a,b): return [a*x%r for x in b]
+    def conv(a,b):
+        c=[0]*(len(a)+len(b)-1)
+        for i,x in enumerate(a):
+            for j,y in enumerate(b): c[i+j]=(c[i+j]+x*y)%r
+        return c
+    def reduce(a,M):
+        n=len(M)-1
+        a=a.copy()+[0]*max(n-len(a),0)
+        for k in range(len(a)-1,n-1,-1):
+            for i,x in enumerate(M[:-1]): a[k-n+i]=(a[k-n+i]-a[k]*x)%r
+        return a[:n]
+    Xi=[rat(F(3,10)),rat(F(-6,5)),1]
+    def xm(a,b):return reduce(conv(a,b),Xi)
+    x,y=[0,1],[rat(F(6,5)),r-1]
+    p=[2,-36,168,-264,132]
+    assert [F(16,105)*a for a in w.p[1:]]==p
+    a,b=[0],[]
+    xp=yp=[1,0]
+    xm1,ym1=xm(x,[-1,1]),xm(y,[y[0]-1,y[1]])
+    for t in p:
+        u,v=xm(xm1,yp),xm(ym1,xp)
+        A=plus(xm(x,u),xm(y,v))
+        B=plus(u,v)
+        assert A[1]==B[1]==0
+        a.append(t*A[0]%r)
+        b.append(-t*B[0]%r)
+        xp,yp=xm(xp,x),xm(yp,y)
+    M=sc(pow(p[-1],-1,r),p)
+    tau,kap=rat(F(531,361)),rat(F(363,722))
+    aa,ab,bb=[reduce(conv(s,t),M) for s,t in [(a,a),(a,b),(b,b)]]
+    norm=plus(plus(aa,sc(tau,ab)),sc(kap,bb))
+    assert norm==[1,8,14,6]
+    mat=[reduce([0]*i+norm,M) for i in range(4)]
+    assert solve(mat,[0]*4,r)[0]==26
+    print("Rank-three fourth-read norm determinant 26 modulo 29.")
+
+fourth_read_norm()

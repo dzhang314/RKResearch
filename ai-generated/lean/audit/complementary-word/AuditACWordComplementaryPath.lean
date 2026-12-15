@@ -100,3 +100,19 @@ private theorem order256_square42_kernel39 {K : Type*} [Field K] {s : ℕ}
 #print axioms HasACWordOrder.forward_two_grade_step_of_kernel_budget
 #print axioms HasACWordOrder.dirk_stages_of_square_complementary_prefix
 #print axioms order256_square42_kernel39
+
+/-- The linked run supplies both actual budgets for the existing 5,752 path. -/
+private theorem order256_z78_linked40 {K : Type*} [Field K] {s a : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (ho : HasACWordOrder 256 A b) (ha : A.IsLowerTriangular)
+    (cap : (zeroDiagonalSites A Finset.univ).card ≤ 78) (room : a+40 ≤ s)
+    (zeros : ∀ i : Fin s, a ≤ i.val → i.val < a+40 → A i i = 0)
+    (links : ∀ i j : Fin s, a ≤ i.val → j.val = i.val+1 → j.val < a+40 →
+      volterra A (Reverse.coordinate i) j ≠ 0) : 5752 ≤ s := by
+  obtain ⟨square, solo⟩ := volterra_linked_run_budgets ha room zeros links
+  exact order256_square42_kernel39 ho ha
+    (fun t ht => (square t ht).trans (Nat.add_le_add_right (Nat.sub_le_sub_right cap 36) _))
+    (solo.trans (Nat.sub_le_sub_right cap 39))
+
+#check @order256_z78_linked40
+#print axioms order256_z78_linked40

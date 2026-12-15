@@ -162,6 +162,12 @@ that pair charge and taking \(z=39\), and \(5750\) charging \(42\) on
 both types. The 5,752 bound is conditional on the run, not an
 unrestricted floor or a construction.
 
+The [linked-run rank lemma](../lean/RKCert/ReviewedNative/ComplementaryCut.lean)
+and [typed order-256 audit](../lean/audit/complementary-word/AuditACWordComplementaryPath.lean)
+verify this conditional bound over any field in Lean 4.34.1 and
+4.36.0. The kernel and cut-rank bounds follow from the same ordered
+minor argument, without endpoint conditions or an order on the field.
+
 **How many zero diagonal sites are necessary?** Take \(H=\lfloor(p-2)/3\rfloor\ge4\), \(D=(2H+2-Z)_+\) and \(d=\min(D,\lfloor H/2\rfloor-2)\). Set \(a=\lfloor d/2\rfloor,\ b=\lfloor(d+4)/8\rfloor\). When \(d=0\) use only the ordinary bound. Otherwise pair these starts:
 \[
  \begin{array}{ll}

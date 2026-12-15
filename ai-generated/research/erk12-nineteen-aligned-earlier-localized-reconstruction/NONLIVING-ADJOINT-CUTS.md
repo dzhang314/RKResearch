@@ -1,5 +1,11 @@
 # Active nonliving missing clocks in ERK12
 
+The [shared three-primitive proof](EIGHT-GROUP-LIVING-FIRST.md) now
+excludes the two active nonliving omissions under these living-first
+hypotheses. It also covers the eight-effective-label case without an
+omission. The adjoint count below is retained as an input to that proof.
+
+
 This is a written, independently audited argument. The notation is as in
 [the invariant-third chart](INVARIANT-THIRD.md) and the
 [earlier first-receiver exclusion](MISSING-PROPER-CLOCK.md#nonliving-missing-clocks-the-row-seven-receiver-cannot-be-continued). It replaces the older

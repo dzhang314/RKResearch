@@ -4593,3 +4593,104 @@ eight-living antecedent with a repeated zero clock after
 the exact same-clock fold. It says nothing further about
 eight distinct living stages or the unrestricted
 nineteen-stage problem.
+
+### The remaining seven-living-stage literal origin is impossible
+
+Keep \(BF_5=0\), \(F_3\not\subset U\), and the seven living stages
+with a living literal origin of §27. Their clocks are Lobatto.
+Among the last four nonterminal living stages there is the unique
+living \(\sigma\)-peer \(\ell\) at the pole \(\theta\); the other
+three are the roots of the cubic \(S\) in the \(h\)-fit of a true
+\(f\in F_3\setminus U\). We already have \(d\in U\), supported
+on silent raw axes, \(r=3\) or \(4\), and a silent raw axis
+\(\eta=e_j\) in \(F_6\setminus V\).
+
+**The latest raw pole cannot fit.** If \(f_p=0\), its
+\(h/\sigma\) ratio agrees with that at \(\ell\), by evaluating
+the \(h\)-fit with \(S(\theta)\ne0\) and \(f_\ell=0\).
+Thus \(e_\ell-(\sigma_\ell/\sigma_p)e_p\) is in \(E_6\).
+Apply the honest polynomial row \(bS(C)\) with reverse mark
+\(X\) to this axis, at grade \(3+1+1+6=11\). Every later
+nonterminal living position is a root of \(S\) (besides
+\(\ell\), whose own column entry is excluded by strictness).
+The terminal is killed by \(Y=I-C\). Therefore the actual
+row \(bS(C)YA\) vanishes at both \(\ell\) and \(p>\ell\),
+and the model read at \(p\) is multiplied by \(b_p=0\).
+We obtain \(J[XS(1-X)](1-\theta)=0\).
+Normalize \(S\) to monic. The reflected fifth-degree
+primitive, multiplied by five, reduces to
+\(-(1-\theta)^5\ne0\): the coefficients are integral
+above five and the reflected Lobatto clock is a unit there.
+This proves \(f_p\ne0\).
+
+**The exact raw census.** The tests
+\(\sigma\mathbf1=\sigma f=\sigma(f^{\odot2})=0\)
+require at least three supported raws: with fewer, a nonzero
+raw value is either a singleton among the \(f\)-values
+(forbidden by the three Vandermonde equations) or a common
+nonzero value on all raws (forbidden by their nonzero total
+\(\sigma\)-sum, the negative of the living peer's coefficient).
+There are at least seven distinct offpole active labels
+away from the roots of \(S\), by discarding the pole and
+the at most three roots from the eleven nonzero \(h\)-pools.
+Each has an active raw site since every such read fits
+\(S\ne0\), while \(f\) vanishes on all living sites.
+There are also at least two silent raws: \(d\ne0\) is
+supported on silent raw axes and lies in \(U\), while
+a silent raw axis exists outside \(U\). A single silent
+axis cannot satisfy both. The twelve raw positions are
+therefore exactly seven solitary active offpole raws
+away from the roots of \(S\), three supported raws, and
+two silent raws. There are at most ten offpole \(h\)-pools:
+the seven just counted and the three living roots of \(S\);
+the origin, terminal and first interior living clock
+are silent. Thus the pole pool is nonzero.
+
+**Length three.** Here \(\dim U=2\), and clock invariance
+and \(hU=0\) kill every read of \(U\) at the seven
+solitary active offpole raws (a same-clock silent peer
+does not matter). Its intersection with the two silent
+axes has dimension one because it contains \(d\ne0\)
+and at least one of these axes is outside \(U\).
+Thus \(U\) has a nonzero restriction to the three
+supported raws. This restriction annihilates their
+\(h,\sigma,\sigma\odot f\) rows, the last by the genuine
+\(3+3+5=11\) test. The first two rows are independent:
+if proportional, \(h_p\ne0\) makes \(f\) constant on the
+three raws by the \(h\)-fit, and \(f_p\ne0\) contradicts
+\(\sigma f=0\) since their \(\sigma\)-sum is nonzero.
+Hence \(\sigma_i f_i=A_0h_i+e\sigma_i\) on these raws.
+The case \(A_0=0\) gives the same constant-value
+contradiction. Otherwise the \(h\)-fit gives
+\((f_i-e)(f_i-S(\theta))=A_0\nu\). Sum against \(\sigma\):
+the two \(f\)-moments vanish, so \(eS(\theta)=A_0\nu\).
+Thus the raw \(h\)-sum has the same ratio
+\(-\nu/S(\theta)\) to the raw \(\sigma\)-sum as the
+living peer does. The pole pool is zero, a contradiction.
+
+**Length four.** Here \(U=\mathbb Kd\), and the pure
+\(f^{\odot2}\) lies in \(F_6=V+\mathbb K\eta\).
+Write \(f^{\odot2}=u_*+wQ(C)+a\eta\), \(\deg Q\le4\).
+At each of the seven regular raw labels both \(d\) and
+\(\eta\) vanish, and \(f=S(c)\ne0\), so \(Q=RS\) there
+and hence identically. On \(\sigma\)-support, \(d\) and
+\(\eta\) also vanish, so \(f_i^2=S(\theta)f_i\).
+Now \(f_p=S(\theta)\ne0\). The two tests
+\(\sigma f=\sigma\mathbf1=0\) force a raw supported
+peer \(q\) with \(f_q=0\), to cancel the living peer in
+the zero-value group. At both \(q,\ell\), \(d=w=\eta=0\):
+\(R(\theta)\ne0\) follows from \(f_p\ne0\). The two
+peers have the same clock, so they agree on all of
+\(E_6=P_6(c)+V+\mathbb K\eta\). Their coordinate
+contrast belongs to \(W\) and is localized at \(\theta\).
+It must be a multiple of \(\sigma\), which has
+nonzero coefficient at \(p\notin\{q,\ell\}\).
+This gives the final contradiction.
+
+This excludes seven living stages with a living literal
+origin under the §27 hypotheses, over ordered fields by
+the same transfer. With the raw-origin exclusion, all
+seven-living configurations and their eight-living
+antecedents with repeated clocks are excluded. Eight
+distinct living clocks and other \(F_5,F_3\) hypotheses
+are not addressed by this argument.

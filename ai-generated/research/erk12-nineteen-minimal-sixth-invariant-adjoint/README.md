@@ -8,8 +8,11 @@ the truly compressed reverse rows force a late unit candidate. Whenever the extr
 that candidate lift using an ordinary-neutral late compensation, the
 tableau is impossible. A precise nonzero obstruction on the
 extra row is stated in §4. No saturation of the actual \(E_9\)
-rank is needed. Actual \(\dim L_5=6\) is separate. The unrestricted
-real interval remains **19–21**.
+rank is needed. Actual \(\dim L_5=6\) is separate. The
+[aligned invariant-third flag](#aligned-invariant-third-adjoint-no-tableau)
+is excluded separately below. With the [verified 20-stage real upper
+witness](../erk12-f9-offmesh-interleaved-repeat-twelve/README.md), the
+unrestricted real interval remains **19–20**.
 
 Use true grade equal to rooted size minus one, and \(F_j,E_j,L_j\)
 for actual pure, numerical and backward spaces. Write
@@ -196,6 +199,52 @@ In particular the actual \\(E_6\\) restriction to the first fourteen
 stages is injective. This is a necessary condition in the aligned
 rank-five chart, not an exclusion of that chart or a new
 unrestricted stage bound.
+
+### Aligned invariant third adjoint: no tableau
+
+Keep real strict width nineteen, order twelve, \((f_5,f_6)=(5,6)\),
+and alignment, with genuine clock-invariant \(K=L_3\) of rank two.
+The literal terminal \(T=e_{19}\) has clock one and is not in \(E_6\)
+by §1. Thus the terminal-zero \(L_5\) has rank at most five in
+\(\operatorname{Ann}(E_6)\). The
+[outgoing two-detector gain](../erk12-nineteen-aligned-minimum-small-labels/README.md#1-two-labels-three-labels-and-the-intervening-invariance-obstructions)
+from invariant \(L_3\), and strict growth, give \(\dim L_4=4\),
+\(\dim L_5=5\); the same gain makes \(L_4\) noninvariant. The
+preceding \(L_4\)-to-\(L_5\) suffix argument gives the two omitted
+pivots of \(K\) at 17,18 and \(b_{18}Y_{18}\ne0\).
+
+Use the strict same-clock compression \(S_R\) of the
+[shared reverse score comparison](../ERK12-ZERO-DEBUT-PIVOTS.md#reverse-score-comparison).
+Its two- and three-dimensional projected rooms are \(L_4S_R,L_5S_R\).
+The insertion error belongs to \(K\); its advance lies in \(L_4\),
+with at most a one-dimensional projected image because
+\(0\ne\ell_2\in K\) has \(\ell_2A\in K\). The paid scalar square test
+still gives six distinct nonzero reflected scored pools. Also
+\(T\notin E_5\) gives the rank-seven terminal-zero cap on \(L_6\)
+inside rank-eight \(\operatorname{Ann}(E_5)\), hence \(\dim L_6S_R\le5\).
+These are exactly the reverse comparison's inputs, with no use of
+\(T\in E_6\) or of the later forward ranks.
+
+The [first repeated-score calculation](../ERK12-ZERO-DEBUT-PIVOTS.md#the-first-repeated-score-and-its-independent-advance)
+gives rank five for \(L_6S_R\) and two retained reads at the same
+nonzero reflected clock \(\xi\) having proportional \(L_6S_R\)-profiles
+but an independent \(\beta=bYS_R\)-profile. Their annihilating contrast
+lifts to a single-clock \(P\) with \(L_6P=0\), \(bP\ne0\). The clock
+\(a_*\) of \(P\) is not one since \(\xi\ne0\). These reads need not
+be located at any prescribed physical rows. Since projection loses
+exactly \(K\), \(L_6\) fills the terminal-zero rank-seven room in
+\(\operatorname{Ann}(E_5)\). Its one remaining equation gives
+\(Q=P+\lambda T\in E_5\) for some \(\lambda\).
+
+If \(\lambda=0\), the scalar model \(p\) of \(P\) is nonzero by
+\(bP\ne0\). For \(a_*=0\), the paid degree-at-most-six scalar test
+\(Xp\) has zero numerical read but integral \(\int_0^1 Xp^2>0\).
+Otherwise \(P\) is zero at the literal origin, so \(p=Xq\) with
+\(\deg q\le4\). The paid test \((X-a_*)^2q\) again has zero numerical
+read but integral \(\int_0^1 X(X-a_*)^2q^2>0\). Thus \(\lambda\ne0\),
+and the true mark \((C-a_*I)Q=(1-a_*)\lambda T\) gives
+\(T\in E_6\), contradiction. This excludes only the stated aligned
+invariant-third flag of the \((5,6)\) chart.
 
 ## 2. Exact compressed invariant second room, with one accessory row
 

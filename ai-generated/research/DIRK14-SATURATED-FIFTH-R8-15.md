@@ -633,8 +633,16 @@ The [five forward evaluations](DIRK14-LAST-WEIGHTED-LOCAL-CUBIC.md#4-transfer-to
 now apply to \(\Theta\) and the first two distinct
 proper clean labels \(a,b_*\). The first commutator
 on \(C\Theta\) is zero on clean rows. The second, on
-\(C(C-a)\Theta\), is zero at \(a\) by causality, which
-kills its sole visible eighth scalar line \(H_8\).
+\(C(C-a)\Theta\), is in \(F_8\subset W_8\). Its scalar part
+vanishes at the literal origin and is orthogonal to
+\(\mathcal P_4\) for weight \(1-x\). Within the degree-six
+representatives modulo \(G\) this is one line: after
+factoring out \(x\), the five tests are independent by
+positivity for weight \(x(1-x)\). The line is represented by
+\(H_8=L_6+L_7\) modulo \(G\). At a proper root \(a\) of
+\(G\), the Legendre derivative identity gives
+\(H_8(a)=2aL_7(a)\ne0\). The second commutator is zero
+at \(a\) by causality, so it kills that line on all clean rows.
 The two actual diagonals are zero and the five reads are
 \[
  J[xR](a)=J[x^2R](a)=J[x(x-a)R](b_*)=0,\qquad

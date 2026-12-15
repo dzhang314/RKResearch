@@ -284,3 +284,74 @@ Over a nonzero commutative ring, reduction modulo a maximal ideal
 gives at least four **nonunit** diagonal entries. It gives at least
 five if the \(C(2)\) defect remains nonzero in some residue field.
 Nonzero defect over the ring itself need not suffice.
+
+### A zero first row at optimal order thirteen costs a fourth zero diagonal
+
+An ordinary order-thirteen DIRK method in eighteen stages with a
+literal zero first row (in particular, a C(2) method) has at least
+**four zero diagonal entries**. With only three zeros the first
+stage must instead be implicit, and at least two stages, including the
+physical last, must be explicit at clock one. This holds over
+every characteristic-zero coefficient field. It is not an
+unconditional increase in the minimum stage count.
+
+The physical final weight is nonzero: otherwise triangularity
+allows its row and column to be deleted, contradicting the
+[ordinary order-thirteen floor](dirk13-characteristic-zero-eighteen-lower/README.md).
+At the balanced cut \(q=v=6\) the ordinary seven-square moment
+matrix gives \(s\ge7+f_6^++f_6^-\), without either endpoint border.
+The existing pairs \((2,4),(4,2)\) give
+\[
+ s\ge7+f_2^++f_2^-+2(8-Z).
+\]
+Hence at width eighteen \(Z\ge3\), and \(Z=3\) implies
+\(f_2^++f_2^-\le1\). If \(f_2^+=0\), the quadratic word defect
+vanishes and its first component forces the first row to be zero.
+If \(f_2^-=0\), both initial reflected primitive defects vanish.
+Evaluating them at the live physical last row gives
+\(a_{ss}=1-c_s\) and \(2a_{ss}(1-c_s)=(1-c_s)^2\), so
+\(a_{ss}=0,c_s=1\). Thus at least one actual anchor is present.
+
+At \(Z=3\) use the refunded middle bound
+\(s\ge8+(f_6^+-f_2^+)+(f_6^--f_2^-)\), where initial defects
+pay for any missing endpoint borders. The four single steps
+from grade two through grade four then give
+\[
+ (f_6^+-f_4^+)+(f_6^--f_4^-)\le18-8-4=6.
+\]
+By (2), this forces \(\nu_4^++\nu_4^-\ge4>Z\). Choose the original
+first row whenever it is an anchor, and orient the support cut
+so the chosen anchor is at the **end** of physical chronology,
+where the opposite profile reads its constant term times a
+nonzero seed. If the shared support cut were this last
+stage, \(u\) would be supported only there. Opposite clock tests
+of degrees one through five would give five shifted Hilbert
+moments equal to zero, impossible for its nonzero degree-at-most-four
+model. The support cut therefore precedes the anchor, and the
+opposite model \(w\) has \(w(0)=0\).
+
+For \((h,\ell)=(4,4)\) at order thirteen, the one-primitive
+budget is \(n\le3\) and the no-primitive budget is \(k\le4\).
+The preceding one-missing-moment proof uses the strict inequality
+\(h>\ell\) only to have at most \(h\) nonzero coefficients of
+\(w\); here \(w(0)=0\) gives that same bound. It forces the shared
+stage to be explicit at clock one in this orientation, distinct
+from the available anchor.
+
+If the chosen anchor is the original first row, the opposite
+vector \(\mathbf w\) is an original **forward** grade-four column,
+and the shared stage has original clock zero. Its scalar model
+\(w(x)\) has \(w(0)=0\). The no-primitive moments give
+\[
+ \int_0^1 u(1-x)w(x)Q(x)\,dx=\lambda Q(0)\qquad(\deg Q\le4).
+\]
+Take \(Q=w\), obtaining zero. Merging two ordinary trees at their
+roots adds profile grades and multiplies their scalar models, so
+the genuine forward product \(\mathbf w^{\odot 2}\) has grade at
+most eight. The reverse word pairing with \(\mathbf u\) is paid
+by ordinary rooted order at total grade \(8+4=12\).
+But their supports meet only at \(i\), so the numerical value is
+\(u_iw_i^2=\lambda w_i\ne0\). This excludes the first-row anchor
+at \(Z=3\) without taking a product of reverse rows. The only
+remaining anchor is the physical terminal, and its clock one
+must occur at the additional explicit stage.

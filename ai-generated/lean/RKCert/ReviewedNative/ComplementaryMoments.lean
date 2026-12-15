@@ -117,16 +117,36 @@ theorem isolate_reflected_moments {n : ℕ}
       simpa only [div_mul_eq_mul_div] using test i.val (by have := i.isLt; omega))
   exact fun j => (mul_eq_zero.mp (zero j)).resolve_left (live j)
 
-/-- Use the maximum of each exponent interval, then descend within the
-interval with least label. No ordering of the other labels is needed. -/
-private theorem distinct_exponents (J : Fin t → ℕ) (inj : Function.Injective J)
-    (pos : 0 < t) (room : t ≤ L + 1) (hh : h ≤ L) :
-    ∃ x : Fin (h + 1) → ℕ, Function.Injective x ∧
-      ∀ i, ∃ (n : ℕ) (j : Fin t), t ≤ n + 1 ∧ n ≤ L ∧ x i = n + 1 + J j := by
+/-- The mass row replaces one split: on t+1 live labels it suffices
+to use the first t reciprocal tests. -/
+theorem isolate_reflected_moments_with_ones {n : ℕ}
+    (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0)
+    (J : Fin (t+1) → ℕ) (inj : Function.Injective J)
+    (room : t ≤ n + 1) (pay : ∀ j, n + J j + 1 ≤ p)
+    (w : Fin (t+1) → K) (live : ∀ j, w j ≠ 0) (M : ℕ → K)
+    (mass : (∑ j, w j * M (n + 1 + J j)) = 0)
+    (test : ∀ b : ℕ, b ≤ n →
+      (∑ j, w j / ((b + J j + 1 : ℕ) : K) * M (n + 1 + J j)) = 0) :
+    ∀ j, M (n + 1 + J j) = 0 := by
+  have zero := paid_cauchy_with_ones nz (fun i : Fin t => i.val) J Fin.val_injective inj
+    (fun i j => by have := i.isLt; have := pay j; omega)
+    (fun j => w j * M (n + 1 + J j)) mass (by
+      intro i
+      simpa only [div_mul_eq_mul_div] using test i.val (by have := i.isLt; omega))
+  exact fun j => (mul_eq_zero.mp (zero j)).resolve_left (live j)
+
+/-- The shifted intervals [first,last]+J j contribute distinct right
+endpoints. The least interval supplies the remaining sites below all of
+those endpoints, without ordering or disjointness of the intervals. -/
+private theorem distinct_shifted_exponents {first last count : ℕ}
+    (J : Fin t → ℕ) (inj : Function.Injective J)
+    (pos : 0 < t) (start : first ≤ last) (room : count + first ≤ last + t) :
+    ∃ x : Fin count → ℕ, Function.Injective x ∧
+      ∀ i, ∃ (d : ℕ) (j : Fin t), first ≤ d ∧ d ≤ last ∧ x i = d + J j := by
   obtain ⟨a, _, least⟩ := Finset.exists_min_image Finset.univ J
     ⟨⟨0, pos⟩, Finset.mem_univ _⟩
-  let x (i : Fin (h + 1)) : ℕ :=
-    if hi : i.val < t then L + 1 + J ⟨i.val, hi⟩ else L + t - i.val + J a
+  let x (i : Fin count) : ℕ :=
+    if hi : i.val < t then last + J ⟨i.val, hi⟩ else last + t - (i.val + 1) + J a
   refine ⟨x, ?_, ?_⟩
   · intro i k e
     have hi := i.isLt
@@ -147,10 +167,30 @@ private theorem distinct_exponents (J : Fin t → ℕ) (inj : Function.Injective
   · intro i
     have hi := i.isLt
     by_cases it : i.val < t
-    · exact ⟨L, ⟨i.val, it⟩, room, le_rfl, by simp only [x, dite_eq_left it]⟩
-    · refine ⟨L + t - i.val - 1, a, by omega, by omega, ?_⟩
-      simp only [x, dite_eq_right it]
-      omega
+    · exact ⟨last, ⟨i.val, it⟩, start, le_rfl, by simp only [x, dite_eq_left it]⟩
+    · exact ⟨last+t-(i.val+1), a, by omega, by omega, by simp only [x, dite_eq_right it]⟩
+
+private theorem reflected_moment_intervals_separate {first last : ℕ}
+    (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0)
+    (J : Fin t → ℕ) (inj : Function.Injective J) (pos : 0 < t)
+    (start : first ≤ last) (room : h+1+first ≤ last+t)
+    (pay : ∀ j, last + J j + h + 1 ≤ p)
+    (u : Fin (h+1) → K)
+    (vanish : ∀ d, first ≤ d → d ≤ last → ∀ j, reflectedMoment u (d + J j) = 0) :
+    u = 0 := by
+  obtain ⟨x, xi, repr⟩ := distinct_shifted_exponents J inj pos start room
+  refine funext (paid_cauchy nz x (fun j : Fin (h+1) => j.val) xi
+    Fin.val_injective ?_ u ?_)
+  · intro i k
+    obtain ⟨d, j, _, dl, eq⟩ := repr i
+    have := pay j
+    have := k.isLt
+    omega
+  · intro i
+    obtain ⟨d, j, hd, dl, eq⟩ := repr i
+    change reflectedMoment u (x i) = 0
+    rw [eq]
+    exact vanish d hd dl j
 
 /-- If all split one-primitive pairings vanish, the two scalar models
 cannot both be nonzero. Here w is the reverse model and u is the forward
@@ -202,17 +242,54 @@ theorem reflected_primitive_separates
       by_contra live
       exact outside (Finset.mem_filter.mpr ⟨hj, live⟩)
     simp only [f, z, zero_div, zero_mul]
-  obtain ⟨x, xi, repr⟩ := distinct_exponents J inj pos room hh
-  refine funext (paid_cauchy nz x (fun j : Fin (h + 1) => j.val) xi
-    Fin.val_injective ?_ u ?_)
-  · intro i k
-    obtain ⟨n, j, _, nl, eq⟩ := repr i
-    have := bound j
-    have := k.isLt
-    omega
-  · intro i
-    obtain ⟨n, j, hn, nl, eq⟩ := repr i
-    rw [eq]
-    exact vanish n hn nl j
+  apply reflected_moment_intervals_separate (first := t) (last := L+1) nz J inj pos room
+    (by omega) (fun j => by have := bound j; omega) u
+  intro d hd dl j
+  have e := vanish (d-1) (by omega) (by omega) j
+  rwa [Nat.sub_add_cancel (by omega : 1 ≤ d)] at e
+
+/-- Critical split budget on at least two distinct live labels. At the top
+primitive grade the ordinary Cauchy tests kill the geometric mass. Each
+positive-degree mass row can then replace one reciprocal test. No
+physical origin observation is needed for this multi-term case. -/
+theorem reflected_critical_multi_separates
+    (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0)
+    (J : Fin (t+2) → ℕ) (inj : Function.Injective J) (room : t+2 ≤ h)
+    (pay : ∀ j, 2*h + J j + 1 ≤ p)
+    (u : Fin (h+1) → K) (w : Fin (t+2) → K) (live : ∀ j, w j ≠ 0)
+    (scale z : K)
+    (mass : ∀ d, 0 < d → d ≤ h →
+      (∑ j, w j * reflectedMoment u (d + J j)) = scale * z^d)
+    (split : ∀ n b : ℕ, b ≤ n → n < h →
+      (∑ j, w j / ((b + J j + 1 : ℕ) : K) *
+        reflectedMoment u (n + 1 + J j)) = 0) :
+    u = 0 := by
+  have hp : 0 < h := by omega
+  have last (j : Fin (t+2)) : reflectedMoment u (h + J j) = 0 := by
+    have e := isolate_reflected_moments (n := h-1) nz J inj (by omega)
+      (fun j => by have := pay j; omega) w live (reflectedMoment u)
+      (fun b hb => split (h-1) b hb (by omega)) j
+    rwa [Nat.sub_add_cancel (by omega : 1 ≤ h)] at e
+  have leading : scale * z^h = 0 := by
+    rw [← mass h hp le_rfl]
+    simp only [last, mul_zero, Finset.sum_const_zero]
+  have positive_mass (d : ℕ) (hd : 0 < d) : scale * z^d = 0 := by
+    rcases mul_eq_zero.mp leading with e | e
+    · rw [e, zero_mul]
+    · have zero : z = 0 := by
+        by_contra live
+        exact pow_ne_zero h live e
+      rw [zero, zero_pow (ne_of_gt hd), mul_zero]
+  apply reflected_moment_intervals_separate (first := t+1) (last := h) nz J inj
+    (by omega) (by omega) (by omega) (fun j => by have := pay j; omega) u
+  intro d hd dh j
+  have pos : 0 < d := by omega
+  have shift : d-1+1 = d := Nat.sub_add_cancel (by omega)
+  have m : (∑ j, w j * reflectedMoment u (d-1+1+J j)) = 0 := by
+    rw [shift, mass d pos dh, positive_mass d pos]
+  have e := isolate_reflected_moments_with_ones (n := d-1) nz J inj (by omega)
+    (fun j => by have := pay j; omega) w live (reflectedMoment u) m
+    (fun b hb => split (d-1) b hb (by omega)) j
+  rwa [shift] at e
 
 end RKResearch.Certified.Graded.Chronological

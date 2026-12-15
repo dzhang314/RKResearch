@@ -343,7 +343,7 @@ is added again for the rooted grade-six surplus. The word-only
 stage floors at orders 12–20 are respectively
 **15, 18, 20, 23, 25, 28, 30, 33, 35**, and at order 256
 this argument alone gives **1,320**. The [third-rank theorem](DIRK-THIRD-GAIN.md#the-sharper-balanced-count)
-raises it to **1,322** and improves the same count from order 40 onward. Passing to a maximal residue field
+raises it to **1,322** and improves the same count from order 40 onward. The [higher-rank extension](DIRK-HIGHER-GAIN.md#consequence-for-the-uniform-stage-count) raises it further to **1,330**. Passing to a maximal residue field
 gives the same stage bounds over every nonzero commutative
 unital ring admitting the method. All sample indices, differences,
 denominators and determinant constants above require only prime

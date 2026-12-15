@@ -700,3 +700,8 @@ This proof does not need a determinant, distinctness of \(t\)
 from the numerical origin, or a particular valuation of the
 missing clock or \(P\). It uses no grade above five in the
 scalar equations at regular receivers.
+
+For the remaining living-first case, see the
+[shared adjoint cuts](NONLIVING-ADJOINT-CUTS.md). These replace the
+separate forward-selector calculations for the stage-ordering bounds,
+and identify the seventh independent direction at adjoint grade six.

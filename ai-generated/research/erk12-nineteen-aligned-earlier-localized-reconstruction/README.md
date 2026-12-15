@@ -4138,3 +4138,158 @@ Two vanishing factors of the product would make the root of
 root and later triple are fixed as a root and a set, respectively,
 by the Galois group over \(\mathbb Q(v)\). This is a finite
 candidate filter, not an exclusion of the residual tableau chart.
+
+### A quiet late receiver forces a four-step head
+
+Keep the remaining raw-origin, seven-live, \(\lambda\ne0\) case.
+Write \(t\) for the reflected clock of the quiet third living
+site, and \(a,b,c\) for the reflections of the three later
+nonterminal sites. The latter are all active. The norm is
+squarefree, so the receiving root \(t\) and the unordered
+triple \(a,b,c\) are the unique zero of \(M\) among the 60
+labeled possibilities in the actual pencil.
+
+**The living pole is after the quiet site.** If all three later
+reads of \(g=S(c)-f\) were zero, the three clocks would be the
+roots of a monic cubic \(S\). Its \(b\odot g\) rule would then
+use only the first three living stages and the terminal.
+In this case the whole raw pole part of \(g\) kills \(W\):
+the whole pole part kills \(\sigma\) and \(h\) (use
+\(\sigma g=0\), \(h\odot g=-\nu\sigma\), and the zero
+\(\sigma\)-sum), and the living pole, if any, contributes
+nothing. If the pole is nonzero this is an anchored
+clock-local vector in \(N\cap F_6=V\), hence in \(U\);
+if it is zero, a factor \(C\) clears it. The other raw
+misfits are silent axes in \(U\), except the literal
+origin, also killed by \(C\).
+
+Now \(R_Xe_i=0\) at the quiet site \(i\) with reflected
+clock \(t\) gives \(J[Xu](t)=0\), where \(u(X)=S(1-X)\)
+is scaled to be monic. For \(Q=X(X-t)\), test \(R_Q\) on
+\(CY^jg\), \(j=0,1\). The raw part is killed as just shown,
+and the terminal gives zero. On the three nonterminal
+contributors the ratios \((R_Q)_i/b_i\) satisfy the same
+two weighted Vandermonde equations as in the all-active
+raw-origin argument. The values of \(F=XD_5\) span their
+nullspace by orthogonality of \(D_5\) to \(uP_1\) for
+\(X(1-X)\). At the first two reverse contributors the
+actual marked advance vanishes. Thus the same two
+primitive identities \(J[Xu](t)=0\) and
+\(F(t)E(z)=F(z)E(t)\), with \(E=J[X(X-t)u]\), follow.
+The reflected-pencil valuation proof above excludes them.
+
+Therefore the unique living \(\sigma\)-peer is one of the
+three sites after the quiet site, and \(S(\theta)\ne0\).
+The other two later sites are distinct roots of \(S\).
+These conclusions apply to any choice of \(f\in F_3\setminus U\).
+
+**A paid primitive at the living pole.** If \(f_p=0\), the
+living pole axis corrected by a multiple of \(e_p\) is
+in \(E_6\), as in the preceding raw-origin argument. Every
+nonterminal contributor precedes \(p\), and the living pole
+is the latest such contributor. Thus \(R_Xe_p=0\) and
+strictness gives
+\[
+                           J[Xu](1-\theta)=0.             \tag{*}
+\]
+In particular if the three roots of \(S\) are three distinct
+pencil nodes, (*) gives a second vanishing \(M\) factor, now
+at \(1-\theta\ne t\), impossible by squarefreeness.
+
+If \(S\) is quadratic, take \(u\) monic. Its roots are the
+other two late reflections \(r,s\). In the quiet guard with
+\(\bar\lambda=1\), all three later reflections reduce to
+3, so \(J[Xu](1-\theta)\) reduces to
+\(\int_0^3 X(X-3)^2\,dX=81/12\ne0\). With
+\(\bar\lambda=3\), the divergent reflection is one of these
+three. If it is \(1-\theta\), the highest primitive term
+dominates. Otherwise \(u=(X-w)(X-s)\) with \(w\) divergent
+and \(s\) reducing to 3. The \(w\)-term dominates, because
+\(J[X(X-s)](1-\theta)\) reduces to \(-9/2\), a unit,
+while \(J[X^2(X-s)](1-\theta)\) is integral.
+Thus quadratic \(S\) and \(f_p=0\) are impossible.
+
+**Only a cubic fit and \(r=4\) remain.** If \(d\notin U\),
+choose \(f=d\). Its fit has degree at most two by the
+\(2+2+7\) pairing, and \(d_p=0\) by constancy on the
+\(\sigma\)-support and its living peer. The quadratic
+argument excludes this. Hence \(d\in U\), \(r\le4\),
+and \(r\ge3\) as before by the two genuine clock marks
+of \(f\). Clock invariance of \(U\) kills every \(h\)-pool
+of \(h\odot d\). Its polynomial part must be zero and
+then its supported coefficient also zero, so row two is
+silent raw.
+
+If \(S\) is quadratic, its two nonzero roots give \(S(0)\ne0\)
+and the raw literal origin is silent. If \(f_p\ne0\) there
+must be at least three supported raws by the \(\sigma\)
+moments, besides the origin, row two and at least eight
+offpole active raws away from the roots of \(S\). That
+exceeds twelve raws, so \(f_p=0\) and the quadratic case
+is excluded. Thus \(S\) is cubic. If there is a further
+earlier active living stage it is the third distinct root
+of \(S\). The raw-pole fit \(f_p=0\) proved in the all-active
+argument uses just these three living roots and the pole
+peer, not their positions. Thus (*) would duplicate the
+quiet factor. Consequently both of the earlier living
+sites are quiet: there are exactly three active living
+nonterminal sites, all strictly after the quiet third.
+
+Suppose \(r=3\). If \(f_p\ne0\), the raw count is exhausted
+by the origin, row two, seven offpole active raws away
+from the roots of \(S\), and three supported raws. The
+origin is not included among the seven: if \(S(0)=0\)
+its clock is excluded, and otherwise it is silent.
+The offpole pools comprise at most those seven labels,
+the two living \(h\)-root labels, and the origin. Hence
+the pole pool is nonzero. The rank-two invariant \(U\)
+has a nonzero projection to the supported raws, since its
+origin read is zero and each of the seven solitary offpole
+active reads is zero by localizing \(hU=0\).
+The same supported-row argument as above (independence of
+\(h,\sigma\) there, the true \(3+3+5\) test, and the
+two \(\sigma\)-moments of \(f\)) contradicts the nonzero
+pole pool. Thus \(f_p=0\).
+
+If \(S(0)=0\), the third reflected root of \(u\) is \(1\),
+besides the two other late reflections. In the
+\(\bar\lambda=1\) case (*) fails by the monic quartic
+integrand and unit receiver. For \(\bar\lambda=3\), a
+divergent receiver again fails by its leading term. If
+one of the other late roots is divergent, write
+\(u=(X-w)(X-s)(X-1)\) with \(s\) reducing to 3. The
+primitive in (*) would force
+\[
+                  5w\equiv
+                  3\big/\int_0^3 X(X-3)(X-1)\,dX
+                  =3/(-9/4)\equiv2\pmod5 ,
+\]
+whereas the quiet quartic guard requires \(5w\equiv1\).
+So \(S(0)=0\) fails for \(r=3\).
+
+If \(S(0)\ne0\), the origin is silent and its literal
+axis \(e_1\) is in \(E_6\) with model \(L\).
+The pure marker
+\((F-\lambda L)(c)-e_{19}/(42b_{19})+\lambda e_1\)
+vanishes at every living position and lies in
+\(N\cap F_6=V\). Writing it as \(u_*+wQ(C)\) gives
+\[
+                    R(F-\lambda L)=S Q .
+\]
+Indeed the clock-pools of any \(U\)-column under \(h\)
+vanish, \(h_1=h_{19}=0\), and \(h\odot f=hS+\nu\sigma\)
+has zero \(\sigma\)-pools. The equality follows by
+interpolating at the eleven nonzero \(h\)-pools, since
+both degrees are at most eight. For \(r=3\), \(R\) is
+constant, so \(S\) divides the six-node pencil. Then (*)
+duplicates the unique quiet factor. This finishes \(r=3\).
+
+In the remaining \(r=4\) chart, if \(S(0)\ne0\), \(f_p=0\)
+by the preceding \(r=4\) pole-fit proof, which likewise
+uses only the actual living peer and \(d\in U=\mathbb Kd\).
+The pooled identity still holds. Since \(S\) cannot divide
+the pencil by (*), its remaining linear factor after the
+two later \(S\)-root factors must divide the affine \(R\);
+the fit of \(S\) may in particular have a repeated root.
+This is a restriction on the residual chart, not an
+unrestricted stage-count result.

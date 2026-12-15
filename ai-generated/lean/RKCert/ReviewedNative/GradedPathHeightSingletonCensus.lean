@@ -2,6 +2,8 @@ module
 
 public import RKCert.ReviewedNative.GradedPathHeightWindows
 public import Mathlib.Data.Fintype.Card
+import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+import Mathlib.Data.Finset.Sort
 
 @[expose] public section
 
@@ -44,147 +46,70 @@ theorem one_census {r : ℕ} (h : D.census r=1) : ∃ j,D.Alone r j := by
   exact Finset.mem_singleton.mp z
 end Finite
 
+/-- Every occupied height uses one coordinate, and every nonsingleton
+height uses another. Removing the two ends leaves at least `k`
+ordered singleton fibres when the width is at most `2*H-k`. -/
+private theorem ordered_interior_singletons {N : Matrix I I R} {b : I→R}
+    {H k : ℕ} (D : Profile N b H) (width : Fintype.card I+k≤2*H)
+    (occ : ∀ r,r≤H → ∃ i,D.active i ∧ D.level i=r) :
+    ∃ f : Fin k ↪o ℕ, ∀ j, 0<f j ∧ f j<H ∧ ∃ i,D.Alone (f j) i := by
+  classical
+  let singles := (Finset.range (H+1)).filter (fun r => D.census r=1)
+  let tail := singles.erase 0
+  let interior := tail.erase H
+  have parts : singles.card + ((Finset.range (H+1)).filter (fun r => D.census r≠1)).card = H+1 := by
+    simpa only [singles,Finset.card_range] using
+      (Finset.card_filter_add_card_filter_not (s:=Finset.range (H+1)) (fun r => D.census r=1))
+  have charge :
+      (∑ r ∈ Finset.range (H+1), ((1:ℕ)+(if D.census r≠1 then 1 else 0))) ≤
+        ∑ r ∈ Finset.range (H+1), D.census r := by
+    apply Finset.sum_le_sum
+    intro r hr
+    have paid := D.pos_census r (occ r (Nat.le_of_lt_succ (Finset.mem_range.mp hr)))
+    by_cases e : D.census r=1
+    · simp [e]
+    · rw [ite_eq_left e]
+      omega
+  rw [Finset.sum_add_distrib,Finset.sum_const,nsmul_one,Finset.card_range,
+    ← Finset.card_filter (fun r => D.census r≠1) (Finset.range (H+1))] at charge
+  have bound : H+1 + ((Finset.range (H+1)).filter (fun r => D.census r≠1)).card ≤ Fintype.card I :=
+    charge.trans (D.sum_census (H+1))
+  have drop0 : singles.card-1≤tail.card :=
+    Finset.pred_card_le_card_erase (s:=singles) (a:=0)
+  have dropH : tail.card-1≤interior.card :=
+    Finset.pred_card_le_card_erase (s:=tail) (a:=H)
+  have enough : k≤interior.card := by omega
+  let f := interior.orderEmbOfCardLe enough
+  refine ⟨f,?_⟩
+  intro j
+  have here : f j∈interior := Finset.orderEmbOfCardLe_mem interior enough j
+  simp only [interior,tail,singles,Finset.mem_erase,Finset.mem_filter,Finset.mem_range] at here
+  obtain ⟨neH,ne0,up,one⟩ := here
+  exact ⟨by omega,by omega,D.one_census one⟩
+
 theorem two_of_seven_levels {N : Matrix I I R} {b : I→R} (D : Profile N b 6)
     (width : Fintype.card I≤10) (occ : ∀ r,r≤6 → ∃ i,D.active i ∧ D.level i=r) :
     ∃ (a t : ℕ) (ia it : I),
       0<a ∧ a<t ∧ t<6 ∧
       D.Alone a ia ∧ D.Alone t it := by
-  classical
-  have bound := (D.sum_census 7).trans width
-  simp only [Finset.sum_range_succ,Finset.sum_range_zero,Nat.zero_add] at bound
-  have occ0 := D.pos_census 0 (occ 0 (by decide))
-  have occ1 := D.pos_census 1 (occ 1 (by decide))
-  have occ2 := D.pos_census 2 (occ 2 (by decide))
-  have occ3 := D.pos_census 3 (occ 3 (by decide))
-  have occ4 := D.pos_census 4 (occ 4 (by decide))
-  have occ5 := D.pos_census 5 (occ 5 (by decide))
-  have occ6 := D.pos_census 6 (occ 6 (by decide))
-  have counts : ∃ a t : ℕ,0<a ∧ a<t ∧ t<6 ∧ D.census a=1 ∧ D.census t=1 := by
-    by_cases h1 : D.census 1=1
-    · by_cases h2 : D.census 2=1
-      · exact ⟨1,2,by decide,by decide,by decide,h1,h2⟩
-      · by_cases h3 : D.census 3=1
-        · exact ⟨1,3,by decide,by decide,by decide,h1,h3⟩
-        · by_cases h4 : D.census 4=1
-          · exact ⟨1,4,by decide,by decide,by decide,h1,h4⟩
-          · by_cases h5 : D.census 5=1
-            · exact ⟨1,5,by decide,by decide,by decide,h1,h5⟩
-            · omega
-    · by_cases h2 : D.census 2=1
-      · by_cases h3 : D.census 3=1
-        · exact ⟨2,3,by decide,by decide,by decide,h2,h3⟩
-        · by_cases h4 : D.census 4=1
-          · exact ⟨2,4,by decide,by decide,by decide,h2,h4⟩
-          · by_cases h5 : D.census 5=1
-            · exact ⟨2,5,by decide,by decide,by decide,h2,h5⟩
-            · omega
-      · by_cases h3 : D.census 3=1
-        · by_cases h4 : D.census 4=1
-          · exact ⟨3,4,by decide,by decide,by decide,h3,h4⟩
-          · by_cases h5 : D.census 5=1
-            · exact ⟨3,5,by decide,by decide,by decide,h3,h5⟩
-            · omega
-        · by_cases h4 : D.census 4=1
-          · by_cases h5 : D.census 5=1
-            · exact ⟨4,5,by decide,by decide,by decide,h4,h5⟩
-            · omega
-          · omega
-  obtain ⟨a,t,pos,gat,up,ha,ht⟩ := counts
-  obtain ⟨ia,ua⟩ := D.one_census ha
-  obtain ⟨it,ut⟩ := D.one_census ht
-  exact ⟨a,t,ia,it,pos,gat,up,ua,ut⟩
+  obtain ⟨f,h⟩ := D.ordered_interior_singletons (k:=2) (by omega) occ
+  obtain ⟨a0,_,ia,ha⟩ := h 0
+  obtain ⟨_,t6,it,ht⟩ := h 1
+  exact ⟨f 0,f 1,ia,it,a0,f.strictMono (by decide : (0:Fin 2)<1),t6,ha,ht⟩
 
 theorem four_of_eight_levels {N : Matrix I I R} {b : I→R} (D : Profile N b 7)
     (width : Fintype.card I≤10) (occ : ∀ r,r≤7 → ∃ i,D.active i ∧ D.level i=r) :
     ∃ (a k l d : ℕ) (ia ik il id : I),
       0<a ∧ a<k ∧ k<l ∧ l<d ∧ d<7 ∧
       D.Alone a ia ∧ D.Alone k ik ∧ D.Alone l il ∧ D.Alone d id := by
-  classical
-  have bound := (D.sum_census 8).trans width
-  simp only [Finset.sum_range_succ,Finset.sum_range_zero,Nat.zero_add] at bound
-  have occ0 := D.pos_census 0 (occ 0 (by decide))
-  have occ1 := D.pos_census 1 (occ 1 (by decide))
-  have occ2 := D.pos_census 2 (occ 2 (by decide))
-  have occ3 := D.pos_census 3 (occ 3 (by decide))
-  have occ4 := D.pos_census 4 (occ 4 (by decide))
-  have occ5 := D.pos_census 5 (occ 5 (by decide))
-  have occ6 := D.pos_census 6 (occ 6 (by decide))
-  have occ7 := D.pos_census 7 (occ 7 (by decide))
-  have counts : ∃ a k l d : ℕ,0<a ∧ a<k ∧ k<l ∧ l<d ∧ d<7 ∧ D.census a=1 ∧ D.census k=1 ∧ D.census l=1 ∧ D.census d=1 := by
-    by_cases h1 : D.census 1=1
-    · by_cases h2 : D.census 2=1
-      · by_cases h3 : D.census 3=1
-        · by_cases h4 : D.census 4=1
-          · exact ⟨1,2,3,4,by decide,by decide,by decide,by decide,by decide,h1,h2,h3,h4⟩
-          · by_cases h5 : D.census 5=1
-            · exact ⟨1,2,3,5,by decide,by decide,by decide,by decide,by decide,h1,h2,h3,h5⟩
-            · by_cases h6 : D.census 6=1
-              · exact ⟨1,2,3,6,by decide,by decide,by decide,by decide,by decide,h1,h2,h3,h6⟩
-              · omega
-        · by_cases h4 : D.census 4=1
-          · by_cases h5 : D.census 5=1
-            · exact ⟨1,2,4,5,by decide,by decide,by decide,by decide,by decide,h1,h2,h4,h5⟩
-            · by_cases h6 : D.census 6=1
-              · exact ⟨1,2,4,6,by decide,by decide,by decide,by decide,by decide,h1,h2,h4,h6⟩
-              · omega
-          · by_cases h5 : D.census 5=1
-            · by_cases h6 : D.census 6=1
-              · exact ⟨1,2,5,6,by decide,by decide,by decide,by decide,by decide,h1,h2,h5,h6⟩
-              · omega
-            · omega
-      · by_cases h3 : D.census 3=1
-        · by_cases h4 : D.census 4=1
-          · by_cases h5 : D.census 5=1
-            · exact ⟨1,3,4,5,by decide,by decide,by decide,by decide,by decide,h1,h3,h4,h5⟩
-            · by_cases h6 : D.census 6=1
-              · exact ⟨1,3,4,6,by decide,by decide,by decide,by decide,by decide,h1,h3,h4,h6⟩
-              · omega
-          · by_cases h5 : D.census 5=1
-            · by_cases h6 : D.census 6=1
-              · exact ⟨1,3,5,6,by decide,by decide,by decide,by decide,by decide,h1,h3,h5,h6⟩
-              · omega
-            · omega
-        · by_cases h4 : D.census 4=1
-          · by_cases h5 : D.census 5=1
-            · by_cases h6 : D.census 6=1
-              · exact ⟨1,4,5,6,by decide,by decide,by decide,by decide,by decide,h1,h4,h5,h6⟩
-              · omega
-            · omega
-          · omega
-    · by_cases h2 : D.census 2=1
-      · by_cases h3 : D.census 3=1
-        · by_cases h4 : D.census 4=1
-          · by_cases h5 : D.census 5=1
-            · exact ⟨2,3,4,5,by decide,by decide,by decide,by decide,by decide,h2,h3,h4,h5⟩
-            · by_cases h6 : D.census 6=1
-              · exact ⟨2,3,4,6,by decide,by decide,by decide,by decide,by decide,h2,h3,h4,h6⟩
-              · omega
-          · by_cases h5 : D.census 5=1
-            · by_cases h6 : D.census 6=1
-              · exact ⟨2,3,5,6,by decide,by decide,by decide,by decide,by decide,h2,h3,h5,h6⟩
-              · omega
-            · omega
-        · by_cases h4 : D.census 4=1
-          · by_cases h5 : D.census 5=1
-            · by_cases h6 : D.census 6=1
-              · exact ⟨2,4,5,6,by decide,by decide,by decide,by decide,by decide,h2,h4,h5,h6⟩
-              · omega
-            · omega
-          · omega
-      · by_cases h3 : D.census 3=1
-        · by_cases h4 : D.census 4=1
-          · by_cases h5 : D.census 5=1
-            · by_cases h6 : D.census 6=1
-              · exact ⟨3,4,5,6,by decide,by decide,by decide,by decide,by decide,h3,h4,h5,h6⟩
-              · omega
-            · omega
-          · omega
-        · omega
-  obtain ⟨a,k,l,d,pos,gak,gkl,gld,up,ha,hk,hl,hd⟩ := counts
-  obtain ⟨ia,ua⟩ := D.one_census ha
-  obtain ⟨ik,uk⟩ := D.one_census hk
-  obtain ⟨il,ul⟩ := D.one_census hl
-  obtain ⟨id,ud⟩ := D.one_census hd
-  exact ⟨a,k,l,d,ia,ik,il,id,pos,gak,gkl,gld,up,ua,uk,ul,ud⟩
+  obtain ⟨f,h⟩ := D.ordered_interior_singletons (k:=4) (by omega) occ
+  obtain ⟨a0,_,ia,ha⟩ := h 0
+  obtain ⟨_,_,ik,hk⟩ := h 1
+  obtain ⟨_,_,il,hl⟩ := h 2
+  obtain ⟨_,d7,id,hd⟩ := h 3
+  exact ⟨f 0,f 1,f 2,f 3,ia,ik,il,id,a0,
+    f.strictMono (by decide : (0:Fin 4)<1),
+    f.strictMono (by decide : (1:Fin 4)<2),
+    f.strictMono (by decide : (2:Fin 4)<3),d7,ha,hk,hl,hd⟩
 
 end RKResearch.Certified.GradedPathHeight.Profile

@@ -1,17 +1,18 @@
-# Nonexceptional split and physical pivots in the ERK12 zero-debut branch
+# The one-distinct-raw affine ERK12 zero-debut branch is impossible
 
 This uses the true normalized suffix reduction in the invariant-third,
 zero-reflected-debut, affine-forward-head branch, with one nonunit raw
 clock \(t=c_{17}=c_{18}\) distinct from the retained suffix clocks.
-It excludes that branch **only** when the donor split and prefix pole
-guards below hold. It does not assert an unrestricted \(v=0\) result.
+It excludes this branch at all donor splits and prefix poles, not
+unrestricted \(v=0\) or unrestricted width nineteen.
 
 ## Actual hypotheses from the reduced chart
 
 The tableau is real strict aligned width nineteen of ordinary order
 twelve, \(f_4=4,\ (f_5,f_6)=(5,7)\), and \(\dim L_4=4\).
-The true \(W=\operatorname{Ann}(E_6)=L_5\) has rank five on 12–19. Its maximal invariant part \(K=L_3\) is
-supported on \(t\), with independent pivots at 17,18. The first
+The true \(W=\operatorname{Ann}(E_6)=L_5\) has rank five on
+12–19. Its maximal invariant part \(K=L_3\) is supported on \(t\),
+with independent pivots at 17,18. The first
 retained \(g\)-read is at row 14 (primal clock 1), so actual
 evaluation on coordinate 14 is nonzero on \(W/K\), since the
 clock-local reconstruction at raw \(t\ne1\) does not modify it.
@@ -30,8 +31,20 @@ On the literal shifted tail \(M=(A/\delta)|_{13:19}\), the true
 word reads on \(G\) through grade five are those of the constant
 model on \([0,1]\) after dividing by \(bP\); \(MG=\zeta G\),
 and the shifted degree-two discrepancy
-\(D=M\zeta G-\zeta^2G/2\) is nonzero. This is the affine-head branch: the maximal invariant subspace \(U\)
-of \(F_5\) has dimension three.
+\(D=M\zeta G-\zeta^2G/2\) is nonzero. The maximal invariant
+subspace \(U\) of \(F_5\) has dimension three.
+
+Alignment gives \(bAP=b(I-C)P\). Since \(bG=bP\) and
+\(AP=\delta G\), it follows that \((c_{12}-a_*)b_{12}P_{12}=0\).
+Thus the **weighted** support of \(P\) lies at \(a_*\), whether
+or not row 12 carries weight. Write \(p=XR\) by the origin
+anchor and let \(D_5=132X^5-330X^4+300X^3-120X^2+20X-1\).
+The paid \((1-X)D_5\) test on \(Q\) forces \(D_5(a_*)=0\):
+its scalar integral vanishes by \(X(1-X)\)-orthogonality and
+its numerical value is \(\delta bP D_5(a_*)\).
+The paid \((1-X)(X-a_*)P_4\) tests then make \((X-a_*)R\)
+proportional to \(D_5\). Thus \(p\) is a nonzero multiple of
+\(X D_5(X)/(X-a_*)\).
 
 The [invariant-intermediate debit](erk12-eighteen-two-ghost-f6seven-k2-complete/README.md#1-the-small-clock-spread-would-contain-an-invariant-forward-intermediate)
 at \(n=6\) forbids invariant intermediates at gain two, so
@@ -87,60 +100,163 @@ constant nonzero then \(w,Cw\) reduce to \(U\) and scalar
 polynomials through degree six. In either case rank ten forces
 \(U\) to have prefix rank three.
 
-## A donor guard produces the scalar sixth spill
+## Three possible detector types and their order
 
-Put \(\rho=Q_{13}\) and \(S=bP+\lambda/42=\int_0^1p\).
-The genuine grade-eleven mixed read is
+Put \(S=P_6(c)+V\), where \(V=U+wP_2(c)\). Its codimension in
+\(E_6\) is at most one, hence its prefix restriction has rank
+at least ten, independently of the choice of sixth spill.
+For a prefix fibre of clock \(s\), use the flag of local spaces
 \[
- b(Q\odot AQ)=\delta\bigl((bP/12)\rho+\lambda b_{19}G_{19}\bigr)=S^2/2 .
+ U_s\ \subseteq\ U_s+k\mathbf1_s\
+       \subseteq\ U_s+k\mathbf1_s+kw_s=S|_s\
+       \subseteq\ k^{n_s}.
 \]
-Here \(AQ=\delta G\), \(G_{12}=0\), and \(b_{13}G_{13}=bP/12\).
-Since the true \(F_5\) is terminal-zero by the paid \(T\) pair,
-so is \(V\). The actual sixth defect \(g=G-Jp(c)/\delta\)
-then lies outside \(V\) whenever
+There is at most one extra direction in the second step at each
+clock. There is at most one extra direction in the third step
+**over all clocks**: on the prefix \(Q=0\), so \(L(s)w_s\)
+lies in \(U_s+k\mathbf1_s\), and only the possible root \(\gamma\)
+of \(L\) can contribute. There is at most one extra direction in
+the last step over all clocks, because
+\(\sum_s\dim(S|_s)\ge \operatorname{rank}(S|_{1:11})\ge10\).
+
+Dualize the flag. A passive row kills \(S|_s\) and hence the true
+\(E_5\) on its support. A head row kills \(U_s,\mathbf1_s\) and
+reads \(w_s\) nonzero. A scalar row kills \(U_s\) and reads
+\(\mathbf1_s\) as one. On each fibre choose these annihilator
+rows starting with the passive, then the head, then the scalar,
+omitting missing types. Subtract already chosen rows to give
+distinct last nonzero physical indices: clear the earlier chosen
+pivots in decreasing index order, preserving the row type by
+the dual flag. This gives a basis of the annihilator of \(U_s\).
+Deleting the pivots leaves independent free \(U\)-coordinates,
+by triangular solution of these row equations.
+
+There are eight pivots in all, because \(U\) has prefix rank
+three and is invariant. At most one is passive and at most one
+head; at least six are scalar, including the literal origin.
+The remaining three physical indices \(I\) are onto under \(U\).
+Rows 2,3 lie in \(I\). Their \(F_3\) reads are independent:
+use \(d,Ad\) if \(A_{32}\ne0\), or \(d,Cd\) otherwise (duplicate
+rows would violate full prefix rank). Since \(F_3\subset U\), the
+\(n=4\) debit forbids \(f_3=3\), so \(f_3=2\). The only detector
+through those two rows is the earlier origin. For corrected scalar inputs,
+passive and head detectors read zero automatically; scalar
+detectors evaluate the polynomial. The same two \(E_3\) inputs
+\(X(X-x),X^2(X-x)\) at the first two nonzero scalar reads \(x,y\)
+therefore force the third index of \(I\) before \(y\), exactly
+as in the guarded inlet. It follows that there are no further
+\(I\)-indices after \(y\).
+
+A head detector cannot occur before the third nonzero scalar
+read \(z\). If it did, correct \(H_3=X(X-x)(X-y)\) and \(XH_3\)
+by \(U\) to zero before the later of \(y\) and the head pivot.
+No preceding scalar labels other than \(0,x,y\) need clearing,
+and all nonscalar input reads are zero. Both genuine advances then
+read zero at \(x,y\) and the head. At the head their scalar models
+read zero, so their affine fifth trace multipliers both vanish at
+\(\gamma\), where the head has nonzero \(w\)-read. This forces
+their \(x,y\) traces to have rank at most one, contrary to the
+nonzero three-read bridge minor.
+
+## The next nonpassive pivot after the third scalar read
+
+Use the true three-read bridge on \(x,y,z\); there is no earlier
+head, and a passive detector kills each genuine grade-four input.
+The cubic fitting argument on the same \(I\) gives corrected
+\(Z_3\in E_3\) of model \(H_3\), and the bridge gives corrected
+\(Z_4\in E_4\) of model \(f\) with
 \[
-                 \rho\ne \frac{6((bP)^2-(\lambda/42)^2)}{\delta bP}.
+  Jf=X^2(X-x)(X-y)(X-z),\qquad
+  x^2 w_y(x-z)+y^2 w_x(y-z)=0,\qquad
+  z=-xy(x+y)/(x^2-4xy+y^2).
 \]
-Thus \(F_6=V+kg\), with \(g\) scalar on the prefix. Assume also
-that \(L(s)\ne0\) at every prefix clock. More weakly, it suffices
-to check \(w|_s\in k\mathbf1+U|_s\) on the prefix at the
-possible root of \(L\): at the other fibres this follows from
-the marker relation and \(Q=0\) on the prefix.
+Both inputs are physically zero before \(j_z\); the affine fifth
+trace of the defect of \(Z_4\) is zero (it vanishes at \(x,y\)).
+The fourth trace of \(AZ_3-JH_3(c)\) is \(-\kappa w\), with
+\(JH_3(s)=\kappa w_s\) at \(x,y,z\) and \(\kappa\ne0\) by the
+same primitive minor. In particular \((Z_3)_{j_z}\ne0\).
 
-## Eight causal effective pivots without literal cleanness
+Let \(r\) be the next nonpassive pivot after \(j_z\).
+There can be only one intervening physical row, the passive
+pivot. By the [passive-pivot calculation](RK-FOUR-CLEAN-READS.md#a-single-passive-intervening-pivot),
+in either case the two reads \(\ell_r(AZ_i)\) share the same
+source factor multiplying \((Z_i)_{j_z}\), and \(A^2Z_3\)
+vanishes through \(j_r\). The \(U\)-corrected scalar input
+\(H_3(X-z)\) is zero before \(j_r\), since all preceding scalar
+pivots are at \(0,x,y,z\), and any passive input read is zero.
+Adding the two true fifth-defect traces shows that
+\((X-z)JH_3\) has multiplier \(\kappa(X-z)\) through \(r\),
+determined at \(x,y\).
 
-On a prefix fibre \(s\) with \(n_s\) physical reads let \(d_s\)
-be the rank of the prefix \(U|_s\). Full prefix \(E_6\) rank
-and its representation above give \(E_6|_s=k\mathbf1+U|_s\).
-Hence \(n_s-d_s\) is zero or one, and clock invariance and prefix
-injection give \(\sum_s d_s=3\). There are exactly eight
-fibres of deficit one. For each, take its unique normalized
-annihilator \(\ell_s\) of \(U|_s\), with last nonzero physical
-index \(j_s\). At clock zero the detector is the literal origin.
-After removing these eight indices the three remaining \(I\)
-coordinates are free under \(U\), since locally the omitted
-coefficient of \(\ell_s\) is nonzero.
+If \(r\) is scalar, it is the fourth distinct nonzero scalar
+clock \(q\): \(\ell_q(AZ_3)=0\) and
+\(\ell_q(AZ_4)=Jf(q)\ne0\), contradicting their common source.
+If \(r\) is head at \(\gamma\ne z\), the scalar read of
+\((X-z)JH_3\) there is zero, while its trace multiplier gives
+\(\kappa(\gamma-z)\ell_r w\ne0\), also impossible.
+Thus only a head at \(\gamma=z\) could remain.
 
-Rows 2,3 are in \(I\), and \(F_3\) has rank two on them.
-Indeed \(c_2\ne0\) by full prefix rank (otherwise row 2 duplicates
-the origin). If \(A_{32}\ne0\), use \(d,Ad\). Otherwise both
-clocks are nonzero and distinct by the duplicate guard, so use
-\(d,Cd\). These two independent \(U\)-reads preclude a normalized
-detector supported through either such index, except the
-already-earlier origin at zero. Since \(F_3\subset U\), rank three would make \(F_3=U\)
-invariant at gain one in grade four, contrary to the \(n=4\)
-debit. Thus \(f_3=2\) and its restriction to \(I\) has codimension one.
+## The coincident scalar and head clocks
 
-If the third \(I\)-index were not before the second nonzero
-effective read \(y\), rank two on rows 2,3 would allow \(F_3\)
-to correct both \(X(X-x)\) and \(X^2(X-x)\) through every
-strict physical predecessor of \(y\): earlier detector zeros
-clear their leading coordinates successively. The two primitive
-reads have determinant \(-x^3y^2(x-y)^2/24\ne0\), contrary to
-the fourth trace line. Thus \(I\) is \(\{2,3,4\}\) or
-\(\{2,3,5\}\), so the effective \(y,z,q\) pivots are 6,7,8.
-Same-clock support and annihilation of \(U\) give the required
-fourth and affine fifth traces on all four detectors. The
-[causal fourth-read lemma](RK-FOUR-CLEAN-READS.md#causal-leading-coordinate-detectors)
-applies. Neither the exceptional donor split
-nor a prefix pole with an independent head read is excluded here.
+In this last case \(\ell_r(AZ_3)=-\kappa\ell_r w\ne0\) and
+\(\ell_r(AZ_4)=0\). The common nonzero source factor therefore
+gives \((Z_4)_{j_z}=0\); its earlier physical entries vanish too,
+so its scalar read at \(z\) is zero. Write
+\(\Phi=JH_3\). With \(h\) the head coefficient of \(Z_4\), the
+two relations \(f(z)+h w_z=0,\ f(x)+h w_x=0\) and
+\(\Phi(x)=\kappa w_x,\ \Phi(z)=\kappa w_z\) give
+\(\Phi(x)f(z)-f(x)\Phi(z)=0\). Neither \(\Phi(x)\) nor
+\(\Phi(y)\) is zero, so \(x-2y\) and \(2x-y\) are nonzero.
+Write \(D_0=x^2-4xy+y^2\). Substituting
+\(z=-xy(x+y)/D_0\) in the last equality factors its left hand side as
+\[
+ \frac{x^2z^2(z-x)}{12}\,
+ \frac{6xy(x-2y)(x-y)(2x-y)(x^2-3xy+y^2)}{D_0^2}.
+\]
+All but the last factor are nonzero. Hence \(z=x+y\) and
+\(xy=z^2/5\). The bridge's first equation now gives
+\(xw_y+yw_x=0\).
+
+Here \(L\) is a nonzero multiple of \(X-z\), and \(p(z)=0\)
+because the scalar detector at \(z\) reads the actual marker
+relation and kills \(U\). The terminal pairing gives
+\(p(X)\) proportional to \(X D_5(X)/(X-a_*)\). Both \(a_*,z\)
+are distinct proper roots of \(D_5\). Let \(\Pi_3\) be the
+monic complementary cubic of the other three roots.
+Evaluating the marker at \(x,y\ne z\) yields
+\(w_s\) proportional to \(s\Pi_3(s)\), with the same nonzero
+factor at both. Therefore \(\Pi_3(x)+\Pi_3(y)=0\).
+
+Put \(a=a_*\). For the monic \(D_5/132\), its first three
+elementary coefficients are \(e_1=5/2,e_2=25/11,e_3=10/11\).
+If \(S_i\) are the three for \(\Pi_3\), use
+\[
+ S_1=e_1-a-z,\quad S_2=e_2-(a+z)S_1-az,\quad
+ S_3=e_3-(a+z)S_2-azS_1 .
+\]
+The impossible gate is
+\[
+ K(a,z)=(2z^3-3S_1z^2)/5+S_2z-2S_3=0 .
+\]
+Indeed, for \(P=D_5/132\) the two monic equations
+\(P(z)=0,\ (P(a)-P(z))/(a-z)=0\) give a free rank-20 algebra
+over \(\mathbb Z_{(43)}\). The second equation uses
+polynomial divided difference, not division at a specialized
+pair. Modulo 43 the roots of \(P\) are \(2,9,22,35,42\).
+On the 20 ordered distinct pairs, \(K\) has the following
+residues (rows \(z\) in that order, \(a\) increasing except \(z\)):
+\[
+\begin{pmatrix}
+14&40&42&6\\
+23&11&18&4\\
+41&20&23&29\\
+8&1&19&42\\
+39&25&29&20
+\end{pmatrix}.
+\]
+The [shared exact check](erk12-fixed-suffix-clock-pool/quartic_rank_three.py)
+gives product 36 modulo 43, so the multiplication determinant
+on the monic algebra is nonzero in characteristic zero. Hence
+\(K\) cannot vanish on the actual pair. This exhausts all
+passive, scalar and head pivot orders, removing both guarded
+assumptions for the stated single-distinct-raw affine inlet.

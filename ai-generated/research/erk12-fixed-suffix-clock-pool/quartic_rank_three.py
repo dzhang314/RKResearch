@@ -284,3 +284,26 @@ def fourth_read_norm():
     print("Rank-three fourth-read norm determinant 26 modulo 29.")
 
 fourth_read_norm()
+
+
+def coincident_head_lobatto_gate():
+    from math import prod as __prod
+
+    r = 43
+    def d5(x):
+        return (((((132*x-330)*x+300)*x-120)*x+20)*x-1)%r
+    nodes = [x for x in range(r) if d5(x) == 0]
+    assert nodes == [2, 9, 22, 35, 42]
+    e1, e2, e3 = [b*pow(c, -1, r)%r for b,c in [(5,2),(25,11),(10,11)]]
+    def gate(a,z):
+        s1=(e1-a-z)%r
+        s2=(e2-(a+z)*s1-a*z)%r
+        s3=(e3-(a+z)*s2-a*z*s1)%r
+        return ((2*z**3-3*s1*z*z)*pow(5,-1,r)+s2*z-2*s3)%r
+    values = [[gate(a,z) for a in nodes if a != z] for z in nodes]
+    assert values == [[14,40,42,6],[23,11,18,4],[41,20,23,29],
+                      [8,1,19,42],[39,25,29,20]]
+    assert __prod(v for row in values for v in row)%r == 36
+    print("Coincident head/scalar Lobatto gate: determinant 36 modulo 43.")
+
+coincident_head_lobatto_gate()

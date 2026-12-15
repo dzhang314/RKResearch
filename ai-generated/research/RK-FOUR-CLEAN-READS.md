@@ -136,5 +136,23 @@ The same zero and nonzero conclusions give the contradiction.
 This proof does not assign a stage to an arbitrary virtual reading
 or assume triangularity of any projected matrix.
 
-The [ERK12 zero-debut inlet](ERK12-ZERO-DEBUT-PIVOTS.md) supplies
-these causal detectors under a nonexceptional split and prefix guard.
+### A single passive intervening pivot
+
+The same calculation allows one physical row \(j_e\) between \(j_z\)
+and the next detector \(j_r\), if its leading-coordinate detector
+\(\ell_e\) kills the genuine \(E_5\). Both inputs \(Z_i\)
+vanish before \(j_z\), and \(\ell_e Z_i=\ell_e(AZ_i)=0\) for
+\(i=3,4\). Consequently
+\[
+ (Z_i)_{j_e}=-\frac{\ell_e(e_{j_z})}{\ell_e(e_{j_e})}(Z_i)_{j_z},
+ \qquad (AZ_i)_{j_e}=0 .
+\]
+The final detector therefore reads both true advances as the
+same factor times \((Z_i)_{j_z}\), using the effective source
+coefficient \(A_{j_r,j_z}-A_{j_r,j_e}\ell_e(e_{j_z})/\ell_e(e_{j_e})\).
+Also \(A^2 Z_3\) is physically zero through \(j_r\).
+This is an identity on actual physical advances, including when
+the next detector kills scalar models rather than evaluating them.
+
+The [ERK12 zero-debut inlet](ERK12-ZERO-DEBUT-PIVOTS.md) uses this
+calculation when one of its prefix pivots is passive.

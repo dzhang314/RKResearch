@@ -170,6 +170,25 @@ private theorem dirkDoubleGainWordCharge_small (m j : ℕ) (early : j ≤ 2) :
     have := Nat.mul_le_mul (show 2 ≤ 2*k by omega) (show 1 ≤ k by omega)
     omega
 
+private theorem dirk_double_gain_step {K : Type*} [Field K] {s p n k : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (h : HasACWordOrder p A b) (tri : ∀ i j, i.val < j.val + 0 → A i j = 0)
+    (extra : 6 ≤ n → n ≤ 7 →
+      finrank K (acWordZeroSpace A (n+1)) + 2 ≤ finrank K (acWordZeroSpace A (n+2)) ∧
+      finrank K (primitiveBack A b n) + 2 ≤ finrank K (primitiveBack A b (n+1)))
+    (pos : 0 < k) (cut : n+2 ≤ p/2) (act : dirkDoubleGainThreshold k ≤ n+2) :
+    finrank K (acWordZeroSpace A (n+1)) + k ≤ finrank K (acWordZeroSpace A (n+2)) ∧
+    finrank K (primitiveBack A b n) + k ≤ finrank K (primitiveBack A b (n+1)) := by
+  by_cases h₂ : k = 2
+  · subst k
+    by_cases old : wordRankThreshold 0 2 ≤ n+2
+    · exact old_word_step h (e:=0) (by decide) tri pos cut old
+    · simp at act
+      simp [wordRankThreshold] at old
+      exact extra (by omega) (by omega)
+  · simp [h₂] at act
+    exact old_word_step h (e:=0) (by decide) tri pos cut act
+
 /-- Count the DIRK stages from a **supplied** double gain on each
 interior step. This theorem does not prove that rank gain. The
 forward word flag has grade n+1; the reverse flag starts at D₁. -/
@@ -185,16 +204,88 @@ theorem HasACWordOrder.dirk_two_sided_stages_field_of_double_gain {K : Type*} [F
   refine two_sided_of_schedule h (e:=0) (by decide) htri hp dirkDoubleGainThreshold m
     ⟨dirkDoubleGainWordCharge_small m (1-0+1) (by omega),
       dirkDoubleGainWordCharge_small m (p%2-0+1) (by omega)⟩ ?_
-  intro n k pos cut act
-  by_cases h₂ : k = 2
-  · subst k
-    by_cases old : wordRankThreshold 0 2 ≤ n+2
-    · exact old_word_step h (e:=0) (by decide) htri pos cut old
-    · simp at act
-      simp [wordRankThreshold] at old
-      exact doubleGain n (by omega) (by omega) (by omega)
-  · simp [h₂] at act
-    exact old_word_step h (e:=0) (by decide) htri pos cut act
+  exact fun n _ pos cut act =>
+    dirk_double_gain_step h htri (fun lo hi => doubleGain n lo hi (by omega)) pos cut act
+
+/-- Charge the second DIRK layer from grade seven rather than eight.
+The earlier contribution is a cumulative credit, not a rank step. -/
+def dirkCumulativeWordCharge (m j : ℕ) : ℕ :=
+  dirkDoubleGainWordCharge m j + if 2 ≤ m ∧ 7 ≤ j then 1 else 0
+
+private theorem dirk_charge_five_to_seven (m : ℕ) :
+    dirkDoubleGainWordCharge m 7 ≤ dirkDoubleGainWordCharge m 5 + 2 := by
+  by_cases hm : m = 0
+  · simp [hm, dirkDoubleGainWordCharge]
+  have initial (j : ℕ) (hj : j ≤ 7) : dirkDoubleGainWordCharge m j = j-2 := by
+    unfold dirkDoubleGainWordCharge
+    rw [Finset.sum_eq_single_of_mem 1 (Finset.mem_Icc.mpr ⟨le_rfl, by omega⟩)]
+    · change j+1-3 = j-2
+      omega
+    · intro k hk ne
+      have pos := (Finset.mem_Icc.mp hk).1
+      have ge : 8 ≤ dirkDoubleGainThreshold k := by
+        have mul := Nat.mul_le_mul (show 4 ≤ 2*k by omega) (show 2 ≤ k by omega)
+        by_cases h₂ : k = 2
+        · simp [h₂]
+        · simp [h₂, wordRankThreshold]
+          omega
+      exact Nat.sub_eq_zero_of_le (by omega)
+  rw [initial 7 (by decide), initial 5 (by decide)]
+
+/-- Splice the two-grade credit only on bands which reach grade seven.
+Both ordinary pieces use the original accumulator. -/
+private theorem dirk_cumulative_charge (D : ℕ → ℕ) (mono : ∀ n, D n ≤ D (n+1))
+    {m t J p : ℕ} (early : t ≤ 1) (le : t ≤ J) (cut : J+1 ≤ p/2)
+    (block : 6 ≤ J → D 4 + 3 ≤ D 6)
+    (step : ∀ n k, 0 < k → n+2 ≤ p/2 → dirkDoubleGainThreshold k ≤ n+2 →
+      D n + k ≤ D (n+1)) :
+    D t + dirkCumulativeWordCharge m (J+1) ≤ D J := by
+  have zero := dirkDoubleGainWordCharge_small m (t+1) (by omega)
+  unfold dirkCumulativeWordCharge
+  by_cases reach : 6 ≤ J
+  · have before := accumulate D mono dirkDoubleGainThreshold (p:=p) (m:=m) (t:=t) (J:=4)
+      (by omega) (by omega) step
+    have after := accumulate D mono dirkDoubleGainThreshold (p:=p) (m:=m) (t:=6) (J:=J)
+      reach cut step
+    change D t + dirkDoubleGainWordCharge m 5 ≤ D 4 + dirkDoubleGainWordCharge m (t+1)
+      at before
+    change D 6 + dirkDoubleGainWordCharge m (J+1) ≤ D J + dirkDoubleGainWordCharge m 7 at after
+    have := dirk_charge_five_to_seven m
+    have paid := block reach
+    split <;> omega
+  · have base := accumulate D mono dirkDoubleGainThreshold (p:=p) (m:=m) le cut step
+    change D t + dirkDoubleGainWordCharge m (J+1) ≤ D J + dirkDoubleGainWordCharge m (t+1)
+      at base
+    split <;> omega
+
+/-- Conditional word-stage count. The grade-five to grade-seven gains
+and the later double steps are explicit inputs, not conclusions of this
+theorem. In the reverse flag, index n has physical grade n+1. -/
+theorem HasACWordOrder.dirk_two_sided_stages_field_of_cumulative_gain
+    {K : Type*} [Field K] {s p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (h : HasACWordOrder p A b) (tri : A.IsLowerTriangular) (hp : 14 ≤ p) (m : ℕ)
+    (block : finrank K (acWordZeroSpace A 5) + 3 ≤ finrank K (acWordZeroSpace A 7) ∧
+      (15 ≤ p → finrank K (primitiveBack A b 4) + 3 ≤ finrank K (primitiveBack A b 6)))
+    (doubleGain : ∀ n, 6 ≤ n → n ≤ 7 → n+2 ≤ p/2 →
+      finrank K (acWordZeroSpace A (n+1)) + 2 ≤ finrank K (acWordZeroSpace A (n+2)) ∧
+      finrank K (primitiveBack A b n) + 2 ≤ finrank K (primitiveBack A b (n+1))) :
+    (p+1)/2 + 1 + dirkCumulativeWordCharge m (p/2) +
+      dirkCumulativeWordCharge m ((p-1)/2) ≤ s := by
+  have htri : ∀ i j, i.val < j.val + 0 → A i j = 0 := fun _ _ lt => tri lt
+  have front := dirk_cumulative_charge (fun n => finrank K (acWordZeroSpace A (n+1)))
+    (fun _ => Submodule.finrank_mono (acWordZeroSpace_mono A (Nat.le_succ _)))
+    (p:=p) (m:=m) (t:=1) (J:=p/2-1) (by decide) (by omega) (by omega) (fun _ => block.1)
+    (fun n _ pos cut act => (dirk_double_gain_step h htri (fun lo hi => doubleGain n lo hi cut) pos cut act).1)
+  have rear := dirk_cumulative_charge (fun n => finrank K (primitiveBack A b n))
+    (fun n => Submodule.finrank_mono (adjointFlag_le_succ (monomialCredit A b) n))
+    (p:=p) (m:=m) (t:=p%2) (J:=(p-1)/2-1) (by omega) (by omega) (by omega) (fun reach => block.2 (by omega))
+    (fun n _ pos cut act => (dirk_double_gain_step h htri (fun lo hi => doubleGain n lo hi cut) pos cut act).2)
+  rw [show p/2-1+1 = p/2 by omega] at front
+  rw [show (p-1)/2-1+1 = (p-1)/2 by omega] at rear
+  have mid := h.physical_rank_budget (q:=p/2) (n:=(p-1)/2-1) (e:=0) (r:=p%2)
+    (by decide) htri (by omega) (by omega) (by omega) (by omega)
+  simp only [Nat.sub_zero, Nat.reduceAdd] at front mid
+  omega
 
 /-- Pass to one residue field before using the rank argument. Set e=0
 for arbitrary lower triangular matrices and e=1 for strict ones. -/

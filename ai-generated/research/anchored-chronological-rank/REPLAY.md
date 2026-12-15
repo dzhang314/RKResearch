@@ -195,3 +195,36 @@ SHA-256 of checked inputs:
 9b2968932bb45a4201940bd7aabf6deef28c33b246cf3d928f98f7a406b30cd9  WordRankBudget.lean
 aecf62be8bb588de77942ff03058a264ad9817e58e57804bfb9a0fb010821c95  AuditWordRankBudget.lean
 ```
+
+### Conditional cumulative DIRK count at grade seven
+
+The [same module](../../lean/RKCert/ReviewedNative/Chronological/WordRankBudget.lean)
+now has a second conditional consumer. For each side that reaches
+grade seven, a supplied gain of three dimensions from grades five
+through seven replaces the two ordinary unit gains on that interval.
+The accumulator then resumes with the previous threshold-eight
+steps as separate hypotheses. This counts no earlier rooted
+grade-six surplus a second time.
+
+On both earlier pinned toolchains, the revised module and expanded
+[typed audit](AuditWordRankBudget.lean) and unchanged
+`WordRankCoefficient` passed the same direct Lean checks with
+warnings as errors and warm exact dependencies. The prior signatures
+and axiom printouts are byte-identical, including the conditional
+threshold-eight API. The new theorem uses only the usual three
+axioms. No full build or 4.37 RC check was run.
+
+The audit derives the conditional word floors 18, 21, 23, 26, 28,
+31, 33 at orders 14–20 and 1318 at order 256. At order fourteen,
+it instantiates the theorem with only the forward block gain and
+no tail obligation. It does not prove either rank gain, the
+new grade-six written theorem, or the separate order-fourteen
+characteristic-zero word floor 19. The earlier conditional source
+and typed audit are preserved at [the previous revision](https://github.com/dzhang314/RKResearch/tree/cd3af5a634d80e0a7415a882e27bf2dfef26cbfe).
+
+SHA-256 of checked inputs:
+
+```text
+44f58340c7248a9db7053ffa630c74e7b6eed35ec382c25bf863d6a91ec7b583  WordRankBudget.lean
+8d8b2f2f97301b38756a18d796e1482631f643210d6570adb9314d1597f3666b  AuditWordRankBudget.lean
+```

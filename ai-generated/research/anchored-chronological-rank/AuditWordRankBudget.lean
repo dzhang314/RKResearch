@@ -214,3 +214,42 @@ example (h : HasACWordOrder 256 B w) (ha : B.IsLowerTriangular)
   exact le_trans (by decide +kernel) floor
 
 end ConditionalDIRK
+
+section ConditionalCumulativeDIRK
+open RKResearch.Certified.Graded.Reverse Module
+
+#check @dirkCumulativeWordCharge
+#print axioms dirkCumulativeWordCharge
+#check @HasACWordOrder.dirk_two_sided_stages_field_of_cumulative_gain
+#print axioms HasACWordOrder.dirk_two_sided_stages_field_of_cumulative_gain
+
+private def cumulativeFloor (p m : ℕ) : ℕ :=
+  (p+1)/2 + 1 + dirkCumulativeWordCharge m (p/2) + dirkCumulativeWordCharge m ((p-1)/2)
+
+example : (List.range 7).map (fun n => cumulativeFloor (14+n) 2) =
+    [18,21,23,26,28,31,33] := by decide +kernel
+
+variable {K : Type*} [Field K] {t : ℕ}
+    {B : Matrix (Fin t) (Fin t) K} {w : Fin t → K}
+
+/-- The grade-five to grade-seven credit is supplied as a single block. -/
+example (h : HasACWordOrder 256 B w) (ha : B.IsLowerTriangular)
+    (block : finrank K (acWordZeroSpace B 5) + 3 ≤ finrank K (acWordZeroSpace B 7) ∧
+      (15 ≤ 256 → finrank K (primitiveBack B w 4) + 3 ≤ finrank K (primitiveBack B w 6)))
+    (step : ∀ n, 6 ≤ n → n ≤ 7 → n+2 ≤ 256/2 →
+      finrank K (acWordZeroSpace B (n+1)) + 2 ≤ finrank K (acWordZeroSpace B (n+2)) ∧
+      finrank K (primitiveBack B w n) + 2 ≤ finrank K (primitiveBack B w (n+1))) :
+    1318 ≤ t := by
+  have floor := h.dirk_two_sided_stages_field_of_cumulative_gain ha (by decide) 7 block step
+  exact le_trans (by decide +kernel) floor
+
+/-- At order fourteen only the forward end reaches grade seven, and no
+later double step is needed. -/
+example (h : HasACWordOrder 14 B w) (ha : B.IsLowerTriangular)
+    (front : finrank K (acWordZeroSpace B 5) + 3 ≤ finrank K (acWordZeroSpace B 7)) :
+    18 ≤ t := by
+  have floor := h.dirk_two_sided_stages_field_of_cumulative_gain ha
+    (by decide) 2 ⟨front, fun impossible => by omega⟩ (fun _ lo _ cut => by omega)
+  exact le_trans (by decide +kernel) floor
+
+end ConditionalCumulativeDIRK

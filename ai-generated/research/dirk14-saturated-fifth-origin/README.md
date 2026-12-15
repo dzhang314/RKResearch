@@ -184,6 +184,34 @@ To check the top degrees, expand with \(xJ-Jx=J^2\), and
 use \(N'E\) in projected \(M_7\), paid by \(V\subset M_6\).
 Thus all upper reads are those of the original operator.
 
+### Zero-prefix payment and same-clock reads
+
+For a matched input \(z=Bp-\Omega q\) in grade \(m=3,4,5\), let
+\(\Omega\) be any nonzero multiple of \(W\); \(q=0\) in grade
+three. For \(m=4,5\), \(Kz\in\Omega\mathcal P_{m-2}+\mathbb RE\):
+the scalar cap is above, and the head term takes at most two
+paid advances. Triangularity makes \(Kz\) zero on the matching
+prefix. Two distinct live heads kill its affine multiplier in
+grade three; in grades four and five \(m-1\) distinct live heads
+off the endpoint and one nonzero \(E\)-entry kill both parts.
+At the first nonzero row \(i\) of any such refunded input,
+\(0=-(N'_{ii})^2 z_i\). Thus \(N'_{ii}=0\), and **every** input
+zero strictly before \(i\) has zero output through \(i\), including
+clock multiples whenever their primitive grade is paid.
+
+Write a zero primitive read as \(BJp-\Omega L+\epsilon E=0\).
+If it is zero at two endpoint rows, subtract \(E_i/E_e\) times
+the earlier read at \(e\), with \(E_e\ne0\). All tested reads use
+the same effective pair \((B_i,\Omega_i)-(E_i/E_e)(B_e,\Omega_e)\).
+It is nonzero at a genuine mismatch of an input matched at \(e\);
+at a weighted row after a pure endpoint it retains \(B_i\ne0\).
+A nonzero pair annihilating two reads forces their determinant
+to vanish. At an off-endpoint repeat, an earlier nonzero matched
+pair and a later failing pair are independent, so each common
+zero read gives \(Jp=L=0\); a paired determinant then has a
+double root. The rank-two argument also applies to an \(E\)-free
+read at an endpoint, not to the individual upper reads there.
+
 ### Chronological entrance
 
 A weighted debut is the first actual nonzero \(B\)-entry
@@ -248,13 +276,10 @@ off-endpoint. Use \(b\) for the earlier \(b_*\).
 
 Put \(p_3=x(x-a)(x-b)\) and \(F=Jp_3\). Its actual input is zero
 through \(b\) and its constant error multiplier \(\lambda\) is nonzero
-by the two primitive values above. Rescale the head to
-\(\Omega=-\lambda W\); all caps are unchanged. The true commutator
-on \(Bp_3\) is zero through those two weighted debuts. Its affine
-head multiplier therefore vanishes identically, and the first
-nonzero \(Bp_3\)-pivot at \(c\) has zero diagonal, by the
-diagonal-square commutator formula. The primitives of
-\(p_3,xp_3,x^2p_3\) all have zero actual output through this row.
+by the two primitive values above. Rescale to \(\Omega=-\lambda W\).
+The grade-three zero-prefix payment at \(a,b\) gives zero
+diagonal at \(c\) and zero outputs there for the inputs
+\(Bp_3,Bxp_3,Bx^2p_3\).
 If \(\Omega_c=0\), their integrals there would all vanish because
 \(E_c=0\), contradicting the nonzero integral of the real test
 \(x(x-a)^2(x-b)^2\) from zero to \(c\) (also nonzero when \(c<0\)).
@@ -303,10 +328,8 @@ At the pure endpoint this gives \(L(\theta)=0\), so
 All strict pre-fourth rows at labels \(1,b,c\) have
 \(\Omega=BF\); all other nonzero head-only entries have clock
 \(\theta\). A weighted zero clock also has head zero: \(Jp_4(0)=0\)
-but \(L(0)\ne0\). The commutator of \(Bp_4\) is zero through
-\(i_e\); three live head reads force its quadratic part to vanish,
-and the nonzero \(E_{i_e}\) kills the remaining endpoint coefficient.
-Thus the fourth weighted debut \(d_4\) has zero diagonal.
+but \(L(0)\ne0\). The three live heads and \(E_{i_e}\) pay
+the zero diagonal at the first nonzero \(Bp_4\)-pivot \(d_4\).
 
 If \(d_4=\theta\), the true quartic read at \(d_4\) forces
 \(Jp_4(\theta)=0\), but the exact identity
@@ -341,13 +364,10 @@ about the sign of the weights.
 
 Let \(g\) be the fifth weighted nonzero label in chronological order.
 Set \(v_5=(x-d_4)p_4\), \(U_5=Jv_5\), \(U_6=J[xv_5]\).
-The commutator on \(Bv_5\) is zero on its physical prefix through
-the first four weighted debuts, and at the earlier endpoint.
-The four nonzero head reads at these distinct off-endpoint labels
-kill its cubic part, and the endpoint entry kills its \(E\)-part.
-Thus the fifth weighted debut too has zero diagonal. The primitives
-of \(v_5,xv_5\) therefore give the quadratic and cubic fits \(Q_5,Q_6\)
-defined by
+The four off-endpoint live heads and the pure endpoint pay
+the zero diagonal at the first nonzero \(Bv_5\)-pivot \(g\).
+The primitives of \(v_5,xv_5\) give the quadratic and cubic fits
+\(Q_5,Q_6\) defined by
 \[
  U_5(r)=u_r Q_5(r),\qquad U_6(r)=u_r Q_6(r)
  \quad (r=1,b,c,d_4).
@@ -363,20 +383,11 @@ shared bank ensures that all other strict pre-fifth
 off-endpoint rows have zero head whenever their anchored
 scalar input is zero.
 
-All remaining mixed inputs will vanish strictly before the fifth
-debut. Because its diagonal is zero, their outputs there vanish
-as well. If \(g\ne\theta\), their primitive equations simply use
-\(u_g=\Omega_g/B_g\). If \(g=\theta\), use the same equations with
-\[
- u_g=\frac{\Omega_g-(E_g/E_{i_e})\Omega_{i_e}}{B_g}.
-\]
-Indeed at the earlier pure endpoint \(B_{i_e}=0\), so its zero
-primitive read fixes the coefficient of \(E\) from the head
-multiplier at \(\theta\). Subtract this read, scaled by
-\(E_g/E_{i_e}\), at the fifth row. This works for each tested
-primitive with the **same** \(u_g\), and uses only actual
-prefix-zero inputs, not a new projection. It does not divide by
-\(u_g\).
+The remaining mixed inputs vanish strictly before \(g\), hence
+their outputs vanish there. The common receiving amplitude is
+\(\Omega_g/B_g\) off the endpoint, and
+\((\Omega_g-(E_g/E_{i_e})\Omega_{i_e})/B_g\) at \(g=\theta\)
+by the same-clock read. Neither case divides by the amplitude.
 
 ### A paired quintic finish
 
@@ -398,6 +409,89 @@ It is nonzero at \(g\). No primitive fit of the old quartic
 is asserted at the fifth clock; only these two actual quintic
 zero-prefix reads are used.
 
+## Shared second-root read for a matched quartic
+
+Let \(z=BP-\Omega\), \(P(0)=0,\deg P\le4\), vanish on the actual
+prefix through four distinct nonzero weighted debuts, three off-endpoint with
+live head. Assume \(Kz=0\) and its first failure is the distinct
+fifth debut \(g\). Write \(N'z=BJP-\Omega L_P\), \(L_P=\ell x+b_0\),
+and let \(v_5\) be \(x\) times the four-label hull. The zero
+diagonal at \(g\) pays the zero outputs of \(z,Bv_5,xz\)
+through \(g\). At the three old off-endpoint labels, and at
+\(g\) if off the endpoint, the true fits obey
+\(JP=uL_P,\ Jv_5=uQ,\ J[xP]=uM\), with \(u=\Omega/B\).
+
+Put \(k_0=[P]_4,\ \gamma=1+\ell,\ \delta=(6/5-\gamma)k_0\)
+and \(\xi=B_gv_5(g)/z_g\). In the applications \(g\) is
+off the endpoint and \(P=F+\kappa p_4,\ v_5=(x-d)p_4\), with
+\(JP=L_PF+K_0xp_4,\ A_*=K_0 x-\kappa L_P\),
+\(K_0\ne0\), \(A_*(d)=0\), \(A_*'\ne0\). Then \(L_P(g)\ne0\)
+by the true \(JP\) read and
+\((P(g)-u_g)L_P(g)=-p_4(g)A_*(g)\) gives \(\xi=-L_P(g)/A_*'\).
+
+The inputs \(z_1=(x-g)z,\ z_2=Bv_5-\xi z\) match through \(g\).
+Their scalar primitive and quadratic head fits are
+\[
+ F_1=J[(x-g)P],\quad L_1=M-gL_P,\qquad
+ F_2=J[v_5-\xi P],\quad L_2=Q-\xi L_P .
+\]
+
+The vector
+\[
+ \gamma xz+\delta Bv_5-(xz+N'z)+b_0 z
+\]
+is a scalar input \(Bp\) of anchored degree at most four:
+its head cancels, as does the scalar leading coefficient
+\((\gamma-6/5)k_0+\delta\). It vanishes through the four old
+weighted debuts, hence is identically zero. At \(g\), using
+\(z_g\ne0\), \((N'z)_g=0\) and both matches, this gives
+\(\gamma g+\delta\xi=g-b_0\). The scalar equation \(p=0\)
+now gives \(\gamma(x-g)P+\delta(v_5-\xi P)=(x-g)P+JP\),
+the derivative of \((x-g)JP\). Applying \(N'\) to the vector
+identity and using \(Kz=0\) gives the corresponding head equation.
+Together they yield
+\[
+ \gamma F_1+\delta F_2=(x-g)JP,\qquad
+ \gamma L_1+\delta L_2=(x-g)L_P .
+\]
+The three old off-endpoint live heads determine the quadratic
+head equation independently of \(E\). With \(D_Q=Q\,JP-L_PJv_5\)
+and \(D_M=L_PJ[xP]-M\,JP\), these identities give
+\(\gamma D_M=\delta D_Q\). If \((\gamma,\delta)\ne(0,0)\)
+(as holds for \(k_0\ne0\)), the paired determinant \(L_2F_1-L_1F_2\)
+is \(x-g\) times \(D_Q/\gamma\) if \(\gamma\ne0\), or
+\(D_M/\delta\) otherwise.
+
+If the first four debuts include a nonzero \(E\)-entry and \(g\)
+is off the endpoint with live head, the four off-endpoint live
+heads and the endpoint refund both quintics. Their first later
+failure pays the zero reads of both and their clock multiples;
+the paired determinant vanishes by the same-clock rule. This
+failure occurs by the sixth weighted debut, since matching both
+at a sixth distinct label \(h\) would give \(v_5(h)=0\).
+
+If the failure is a genuinely new off-endpoint live label \(h\),
+the paired combination gives \(JP=u L_P\) there algebraically.
+Then the two actual zero reads give \(J[xP]=uM,\ Jv_5=uQ\).
+No zero output of \(z\) or \(xz\) at \(h\) is asserted. The two
+paid clock-multiple reads, adding back \(gM,\xi M\), give cubic
+fits of \(Jf/u\) at the three old off-endpoint labels and \(g,h\),
+for \(f=x^2P,xv_5\).
+
+For a quadratic \(H\) with roots \(g,h\), let \(D_3\) be the
+three-old-label hull and \(Q_f^0\) the genuine quadratic fit
+of \(Jf/u\) on those labels. The cubic differs from \(Q_f^0\)
+by a constant multiple of \(D_3\). Consequently
+\[
+ j=JP/x^2,\qquad V_f=(L_PJf-JP Q_f^0)/(x^2D_3)
+\]
+have the same ratio \(V_f/j\) at both roots if \(j(g)j(h)\ne0\).
+The anchored inputs and three old fits make the division exact.
+Reduce \(V_f,j\) modulo \(H\): their linear remainders have
+zero determinant.
+In the above pencil \(L_P(h)\ne0\) by the same lower identity
+as at \(g\), so nonzero \(u\) gives \(j(g)j(h)\ne0\).
+
 ## Direct cut at a weighted fourth endpoint
 
 In this part, assume the stated no-clean-row condition and
@@ -407,19 +501,6 @@ suppose the first endpoint is the fourth weighted debut
 duplicate support of \(d\) and is zero on the origin fibre.
 Thus \(xB\ne0\) off the endpoint forces \(T=0\), and \(H=0\)
 would be a clean row at nonzero forward clock.
-
-**Matched commutator.** For \(j=4,5\) and \(z=Bp-\Omega q\)
-with \(\deg p\le j,\deg q\le j-4\), its commutator
-\(Kz\) lies in \(\Omega\mathcal P_{j-2}+\mathbb RE\).
-For the head term start in \(M_4\), pay its clock degree,
-and take two advances. If \(z\) vanishes on a prefix with
-\(j-1\) distinct off-endpoint live head labels and an endpoint
-entry, then \(Kz=0\) globally: these prefix reads kill the
-moving polynomial and the endpoint coefficient. At the first
-subsequent failure to match, the diagonal is zero by the
-triangular diagonal-square read, so \(N'z\) and \(N'(xz)\)
-are zero through that row. This also applies to scalar tests
-\(q=0\) in the pure cut.
 
 ### All old blocks match through the fifth debut
 
@@ -448,10 +529,9 @@ For \(z=BP-\Omega\), its true degree-four head fit is
 \]
 The last equation is the fourth primitive read, and excludes
 \(\kappa=0,1\). This matched input refunds its commutator.
-At any first mismatch repeating an old clock, its true
-primitive reads (one earlier matched, one failing) have two
-independent \((B,\Omega)\) pairs. The degree-four read has
-no \(E\) term, so \(JP=L_P=0\) there. At \(\theta\) this
+The rank-two repeat read gives \(JP=L_P=0\) at any
+first mismatch on an old clock, since the quartic read
+is \(E\)-free. At \(\theta\) this
 would give \(\kappa=1\) by (1). At an off-endpoint repeat
 the degree-five read of \(xz\) also gives \(M_P=0\), with
 \[
@@ -505,33 +585,10 @@ The factorizations use
  g=\frac{(2\kappa-1)\theta-\kappa c}{\kappa-1}.
 \]
 In particular \(\kappa\ne\tfrac12\) since \(g\ne c\).
-Let \(s_*=A_*'\ne0,\ u_g=\Omega_g/B_g\). Since
-\(JP(g)=u_g L_P(g)\),
-\(JP-L_P F=K_0xp_4\) forces \(L_P(g)\ne0\), and
-\[
- \xi=\frac{v_5(g)}{P(g)-u_g}=-\frac{L_P(g)}{s_*}\ne0 .
-\]
-
-Now \(z_1=(x-g)z\) and \(z_2=Bv_5-\xi z\) match through
-the fifth debut. Their refunded commutators vanish globally
-by the four nonendpoint live head labels. At the first
-later failure of either input, the diagonal and both
-outputs are zero. A failure must occur by the sixth weighted
-debut: if both matched at a new weighted label \(h\ne g\),
-then \(P(h)=\Omega_h/B_h\) and \(v_5(h)=0\), impossible.
-The quintic primitive and head polynomials of these two
-inputs are
-\[
- F_1=J[(x-g)P],\quad L_1=M_P-gL_P,\qquad
- F_2=J[v_5-\xi P],\quad L_2=Q_5-\xi L_P .
-\]
-At an off-endpoint failure their zero reads make
-\(L_2F_1-L_1F_2=0\) at its clock. At a failure on the
-endpoint, subtract the first endpoint read for each
-primitive scaled by the ratio of \(E\)-entries. The
-effective pair of base and head is nonzero, since a zero
-pair could not produce a first mismatch at this same
-clock. Thus the same determinant must vanish there too.
+Apply the borrowed-quintic transfer with \(s_*=A_*'\),
+\(Q=Q_5,\ M=M_P\). It gives \(\xi=-L_P(g)/s_*\ne0\) and
+a first later failure by the sixth debut, at which the
+paired determinant vanishes, including at the endpoint.
 
 In fact the exact determinant is
 \[
@@ -548,9 +605,7 @@ dividing by \(L_P(c)\). The cubic leading coefficient is
 the repeated \(g\) root. A failure at the endpoint or any
 new weighted clock is impossible.
 
-At an old off-endpoint repeat, both \(F_i,L_i\) must vanish
-because of the independent base/head pair; hence the determinant
-would have a double root. This excludes simple roots \(1,b\).
+The rank-two repeat read excludes the simple roots \(1,b\).
 At \(g\), the exact identity \(L_1(g)=-g(2\kappa-1)A'L_P(g)/(2\kappa)\)
 excludes failure. At \(c\) with \(I\ne0\), the two
 conditions \(L_1(c)=L_2(c)=0\) give
@@ -565,69 +620,15 @@ failing row, so its two incompatible \(c\)-reads force
 the signed integral. This exhausts all possible first
 failures and excludes the weighted fourth endpoint.
 
-## Shared second-root read for a matched quartic
-
-Suppose \(z=BP-\Omega\), \(P(0)=0,\deg P\le4\), is zero
-on the actual prefix through four distinct nonzero weighted debuts, three of them
-live-head and off-endpoint. Suppose \(Kz=0\) and the first
-failure is the distinct fifth \(g\). Write
-\(N'z=BJP-\Omega L_P\), \(L_P=\ell x+b_0\), and let \(v_5\)
-be \(x\) times the four-label hull. Put
-\[
- k_0=[P]_4,\qquad \gamma=1+\ell,\qquad
- \delta=(6/5-\gamma)k_0,\qquad \xi=B_gv_5(g)/z_g .
-\]
-For the paired conclusion assume \((\gamma,\delta)\ne(0,0)\),
-as holds if \(k_0\ne0\). The shared matched inputs are
-\(z_1=(x-g)z,\ z_2=Bv_5-\xi z\). Their scalar primitives are
-\(F_1=J[(x-g)P],F_2=J[v_5-\xi P]\), with actual quadratic
-head fits \(L_1,L_2\). If \(Q,M\) are the genuine degree-five
-head fits of \(Bv_5,xz\), then \(L_1=M-gL_P,\ L_2=Q-\xi L_P\).
-
-The vector
-\[
- \gamma xz+\delta Bv_5-(xz+N'z)+b_0 z
-\]
-is a scalar input \(Bp\) of anchored degree at most four:
-its head cancels, as does the scalar leading coefficient
-\((\gamma-6/5)k_0+\delta\). It vanishes through the four old
-weighted debuts, hence is identically zero. At \(g\), using
-\(z_g\ne0\), \((N'z)_g=0\) and both matches, this gives
-\(\gamma g+\delta\xi=g-b_0\). The scalar equation \(p=0\)
-now gives \(\gamma(x-g)P+\delta(v_5-\xi P)=(x-g)P+JP\),
-the derivative of \((x-g)JP\). Applying \(N'\) to the vector
-identity and using \(Kz=0\) gives the corresponding head equation.
-Together they yield
-\[
- \gamma F_1+\delta F_2=(x-g)JP,\qquad
- \gamma L_1+\delta L_2=(x-g)L_P .
-\]
-For the head equation use three distinct off-endpoint live
-head reads, as in the matched refund: they determine the
-quadratic independent of the \(E\)-line. Thus
-\(L_2F_1-L_1F_2\) is \(x-g\) times
-\(Q\,JP-L_P Jv_5\) divided by \(\gamma\) if \(\gamma\ne0\);
-if \(\gamma=0\), it is \(x-g\) times
-\(L_P J[xP]-M JP\) divided by \(\delta\).
-At a subsequent new failure, if the commutator refunds give
-zero actual outputs for both matched inputs, that clock must
-be another root of the same quintic eliminant after removing
-the old knots.
-This is a consequence of the genuine chronology, not a
-new operator or an interpolation at hypothetical rows.
-
 ## Direct cut at a headless weighted third endpoint
 
 Assume the same no-clean-row condition as in the weighted
 fourth proof. Suppose the first endpoint is the third
 weighted debut \(c=1\) and \(\Omega_c=0\); here keep the
-literal reflected clock. At the first two labels \(a,b\)
-the mates make the head live. The compensated cubic
-commutator on \(Bp_3\), \(p_3=x(x-a)(x-b)\), has no \(E\)
-term and its two head reads kill it. Hence the third
-diagonal is zero. The genuine cubic and quartic reads
-give \(Jp_3(1)=J[xp_3](1)=0\), since the third head is
-zero. Thus \(a+b=6/5,\ ab=3/10\). Define
+literal reflected clock. The live heads at \(a,b\) pay the
+grade-three pivot for \(p_3=x(x-a)(x-b)\) even at the endpoint.
+As its third head is zero, the cubic and quartic reads give
+\(Jp_3(1)=J[xp_3](1)=0\). Thus \(a+b=6/5,\ ab=3/10\). Define
 \[
  R=x^2-6x/5+3/10,\quad F=x^2(x-1)(5x-3)/20,\quad
  p_4=x(x-1)R,\quad U=Jp_4=LF-xp_4/5,\quad L=(8x-7)/5.
@@ -711,30 +712,15 @@ nonzero guarded constant times
  &+246\kappa^4-129\kappa^3-132\kappa^2 .
  \end{split}
 \]
-It vanishes at \(g\). The genuine \(JP(g)\) read gives
-\(u_g=JP(g)/L_P(g)\) with nonzero denominator: \(JP-L_PF
-=(\kappa-1)(-1/5)xp_4\) is nonzero there.
+It vanishes at \(g\) by the borrowed-quintic transfer.
 
 ### The two roots cannot both be new clocks
 
-Use the shared matched pair \(z_1,z_2\). Four off-endpoint
-head reads and the first endpoint refund their commutators.
-At the first later mismatch their true quintic and clock-
-multiple sextic outputs all vanish. There must be such a
-mismatch by the sixth weighted debut: if both matched at
-a new \(h\ne g\), they would imply \(P(h)=\Omega_h/B_h\)
-and \(v_5(h)=0\). The shared second-root identity applies
-with \(\gamma=(8\kappa+2)/5\ne0\); its paired determinant
-forces \(H_\kappa(h)=0\) at a new mismatch. It also forces
-this at a second endpoint mismatch by subtracting the
-first same-clock \(E\)-read: the effective base/head pair
-cannot be zero for a failure. But \(H_\kappa(1)=
--(\kappa-1)(\kappa+1)^2(2\kappa-1)\ne0\).
-
-For any old off-endpoint repeat mismatch, the two
-base/head readings at the same clock are independent,
-so *every* tested ideal primitive there is zero. Old
-\(a,b\) are already compatible. For a repeat at \(d\)
+The transfer uses \(\gamma=(8\kappa+2)/5\ne0\) and forces
+\(H_\kappa(h)=0\) at a new mismatch. It also excludes an
+endpoint mismatch: \(H_\kappa(1)=-(\kappa-1)(\kappa+1)^2
+(2\kappa-1)\ne0\). The rank-two repeat read leaves only
+\(d,g\), since \(a,b\) are compatible. For a repeat at \(d\)
 the two quintic zeros give
 \(g=J[xP](d)/JP(d)\) and \(J[v_5-\xi P](d)=0\).
 Substitution into the latter and \(H_\kappa(g)\) gives
@@ -745,28 +731,11 @@ Solving the affine \(J^2P(g)/g^3=0\) in \(\kappa\)
 into \(J^3P(g),H_\kappa(g)\) gives exact gcd \(g\), also
 forbidden.
 
-Thus the mismatch is a new weighted \(h\). Both distinct
-new clocks \(g,h\) are the roots of the quadratic \(H_\kappa\).
-At \(h\) the shared paired combination gives \(JP(h)=u_h L_P(h)\)
-with \(L_P(h)\ne0\), and the true zero read of \(z_1\)
-then gives \(J[xP](h)=u_h M(h)\) by adding \(gJP(h)\);
-no zero output for \(xz\) at \(h\) is asserted. At \(g\)
-these equations were already paid by the zero diagonal.
-
-For either \(f=x^2P\) or \(f=xv_5\), let \(Q_f^0\) be
-the quadratic fit of \(Jf/u\) at \(a,b,d\).
-The true clock-multiple reads of \(z_1,z_2\) fit \(Jf/u\)
-by a cubic at \(a,b,d,g,h\), after adding back \(gM\)
-or \(\xi M\). The cubic differs from \(Q_f^0\) by a
-constant multiple of \(R(x)(x-d)\). Therefore
-\[
- N_f=L_P Jf-JP Q_f^0,\qquad D_*=JP R(x)(x-d)
-\]
-have equal quotient at both roots of \(H_\kappa\).
-All actual denominators are nonzero. Reducing modulo
-the degree-two \(H_\kappa\), write \(N_f=n_0+n_1x\),
-\(D_*=d_0+d_1x\); the condition is \(n_1d_0-n_0d_1=0\).
-The two exact numerators have gcd, up to constants,
+Thus \(g,h\) are distinct new roots of \(H_\kappa\).
+Apply the cubic-fit remainders with \(D_3=R(x)(x-d)\);
+the replay uses the equivalent undivided ratios
+\((L_PJf-JP Q_f^0)/(JP D_3)\). The two exact numerators have
+gcd, up to constants,
 \[
  \kappa^6(\kappa-1)^4(\kappa+1)^{10} A^2 B,\qquad
  A=H_\kappa(0)/(3\kappa^2),\quad
@@ -783,10 +752,9 @@ Assume the same no-clean-row condition as in the other
 weighted cuts. Suppose the first endpoint is the third
 weighted debut at literal reflected clock 1, with nonzero
 head. Write \(a,b\) for the first two literal reflected
-labels, \(S=a+b,\ T=ab\). The cubic commutator kills the
-third diagonal as above, even at the endpoint, because
-that commutator and the cubic/quartic primitive reads
-have no \(E\)-term. The three-debut calculation gives
+labels, \(S=a+b,\ T=ab\). The grade-three zero-prefix
+payment also applies at this endpoint pivot. The three-debut
+calculation gives
 \(S^2-6T+ST=0\) and, in literal clock,
 \[
  \begin{gathered}
@@ -826,28 +794,18 @@ real distinct pair discriminant \(S^2(2-S)/(6-S)>0\),
 and the latter was already excluded. Also \(\kappa\ne0,1\)
 by the fourth lower match and \(d\ne0,1\).
 
-The three off-endpoint heads \(a,b,d\) and the endpoint
-refund \(Kz\). If its first mismatch were a repeat at
-\(1,d\), the two degree-four reads would force \(L_P=0\)
-there, against \(L(1)\ne0\) or the match equation at \(d\).
-At repeats \(a,b\) the degree-four and degree-five reads
-would make both \(L_P\) and the genuine \(J[xP]\) head
-fit zero; the same positive-quartic test from the fourth
-proof excludes this, since only its two off-endpoint
-values are used. A compatible fifth new clock would be
+The matched quartic is refunded. The rank-two repeat read
+would force \(L_P=0\) at \(1,d\), against \(L(1)\ne0\) or
+the match equation at \(d\); at \(a,b\) it would also make
+the genuine \(J[xP]\) head fit zero, which the positive-quartic
+test excludes using only those two off-endpoint values. A compatible fifth new clock would be
 a second root of the same nonzero affine lower match.
 Therefore the first failure is the new fifth \(g\), with
 zero actual diagonal. Everything through that row uses
 the original operator.
 
-Let \(v_5=(x-d)p_4\), and let \(Q,M\) be the genuine
-quadratic head fits for \(Jv_5,J[xP]\) at \(a,b,d\).
-The two adjacent quintic minors
-\[
- D_Q=Q\,JP-L_PJv_5,\qquad D_M=L_PJ[xP]-M\,JP
-\]
-satisfy \(\gamma D_M=\delta D_Q\) by the shared matched
-identity, with \(\gamma=1+L_P'\), \(\delta=(6/5-\gamma)[P]_4\).
+Use the transfer at \(a,b,d,g\), with
+\(\xi=-10(2S-3)L_P(g)/D_1\) and \(\gamma D_M=\delta D_Q\).
 At the earlier endpoint \(JP(1)=F(1)L_P(1)\ne0\).
 The actual zero reads of \(Bv_5,xz\) there express
 \(D_Q(1),D_M(1)\) as nonzero scalar multiples of
@@ -858,22 +816,15 @@ caps hold (recover the degree-four commutator cap using
 \(xJ-Jx=J^2\)), a contradiction. Thus use \(D_Q\) if
 \(\gamma\ne0\), and \(D_M\) if \(\gamma=0\); the selected
 minor is nonzero at 1. Its quotient by \(x^2R(x)(x-d)\)
-has degree at most two and vanishes at \(g\).
-The shared second-root identity applies, since
-\([P]_4=\kappa+1/4\ne0\). A second endpoint failure is
-impossible: subtracting the first same-clock \(E\)-read
-would force this same selected minor to vanish at 1.
-The effective pair cannot be zero at a failing input.
+has degree at most two and vanishes at \(g\). Since
+\([P]_4\ne0\), the shared determinant applies and a same-clock
+endpoint mismatch would force the selected minor to vanish at 1.
 
 ### Old repeat failures are impossible
 
-Use \(z_1=(x-g)z,\ z_2=Bv_5-\xi z\) and
-\(\xi=-10(2S-3)L_P(g)/D_1\). Their refunded commutators
-give zero diagonal at their first later mismatch. At
-an incompatible repeat \(r\) off endpoint, the two
-base/head rows are independent, so each actual
-quintic and clock-multiple sextic ideal must vanish.
-Writing \(J_i=J[x^iP](r),V_i=J[x^iv_5](r)\) gives
+At an incompatible off-endpoint repeat \(r\), the rank-two
+read kills every tested ideal. Writing \(J_i=J[x^iP](r)\),
+\(V_i=J[x^iv_5](r)\) gives
 \(J_1=gJ_0,\ J_2=gJ_1,\ V_0=\xi J_0,\ V_1=\xi J_1\).
 Moreover such a repeat must be a proper Lobatto root
 \(D_L(r)=0\): distinct nonzero amplitudes \(H\) at this
@@ -929,13 +880,8 @@ This is the same four-knot contradiction.
 
 ### The dual-root sextic obstruction
 
-At all five distinct off-endpoint labels \(a,b,d,g,h\),
-the actual head ratios \(u\) fit \(JP=u L_P\),
-\(Jv_5=uQ,\ J[xP]=uM\). At \(h\) the first comes from
-the shared identity and the latter two from the matched
-zero reads, not zeros of the earlier unmatched inputs.
-The paid \(xz_1\) read, with \(gM\) added back, also
-gives a cubic fit of \(J[x^2P]/u\) on all five sites.
+Use the transferred reads at \(a,b,d,g,h\), including the
+cubic fit of \(J[x^2P]/u\).
 
 In the literal variable let \(j=JP/x^2\), a cubic.
 Set \(i_0=Jv_5/x^2\) if \(\gamma\ne0\), and
@@ -971,19 +917,10 @@ and this \(L(1)\ne0\) since \(c\ne1\).
 Use the nonzero combined fifth minor
 \(D_Q+D_M/k_0\), \(k_0=[P]_4\ne0\), divided by
 \(x^2(x-1)(x-b)(x-d)\) as \(H\). Its two distinct
-roots are the new \(g,h\), hence its leading
-coefficient is nonzero. For either \(f=x^2P\) or
-\(xv_5\), let \(Q_f^0\) be the quadratic fit of
-\(Jf/u\) on \(1,b,d\). The genuine cubic sextic fit
-at both new roots says
-\[
- \frac{L_PJf-JP Q_f^0}{JP(x-1)(x-b)(x-d)}
-\]
-has equal values there. Reduce the numerator after
-its exact old-root division and the denominator
-\(j\) modulo \(H\); the determinant of their linear
-coefficients must vanish. The two exact rational
-numerators have gcd, up to constants,
+roots are the new \(g,h\), hence its leading coefficient is
+nonzero. Use the cubic-fit remainder test with
+\(D_3=(x-1)(x-b)(x-d)\), without cancelling \(L_P\).
+The two exact rational numerators have gcd, up to constants,
 \[
  b^4(b-1)(b+1)^3(2b-1)^2(3b-1)(5b-2)
  (b^2+2b-1)(5b^3-28b^2+18b-3)^2 .

@@ -6,7 +6,23 @@ There are at least TWO surplus dimensions beyond the 2d−(d−1)=d+1 ordinary u
 
 Conventions: E_j,F_j are the ordinary numerical stage and pure (zero formal polynomial) spaces through grade j, tree order minus one; f_j=dim F_j. C=diag(c), c=A1. A induces JH(x)=∫₀ˣH, C induces xH and coordinate products multiply profiles/add grades. The residual R=CA−AC−A² is lower triangular, maps E_j into F_(j+2), and has diagonal −a_ii²; this uses xJ−Jx=J². Every F_j with j≤p−1 is killed by the output. No single-valued polynomial profile at high grade is assumed.
 
-**Inputs.** Strict forward growth costs at least one in the range used here. If F_j is C-invariant, its incoming gain from F_(j−1) is at least floor((j−1)/2). For ANY C-invariant U⊂F_j, f_(j+1)≥dim U+floor(j/2). Both apply within p−1. Here is the shared direct verification of the second version. Choose r=floor(j/2) nonzero chronological detections of 1 modulo U, with earliest supporting prefix row λ_i killing U and normalized at its node on 1. There are enough: every aggregate nonzero-weight node detects 1, and a squared nodal polynomial times x forces at least floor(p/2) nonzero such nodes. At the selected node values a_i use H=x∏_(i=1)^r(x−a_i), including the final factor. For every T of degree ≤r−1, nodal localization assembles u∈U coinciding with H(c)T(c) up through the final detecting row inclusive, since it vanishes on every already-detected node and on 0, and before failure a nodewise prefix match exists on each other node. Thus the r functionals λ_i on F_(j+1) attain the vector of primitive values (∫₀^{a_i} HT) modulo the contributions λ_i A u, themselves from F_(j+1); all λ_i kill U. These vectors have rank r by sign changes across the r sorted gaps of {0,a_1,…,a_r}. The primitive residual fits since deg(HT)+1≤2r+1≤j+1. For the incoming version use U=F_j, 2r+1≤j, and λ_iA kills F_(j−1), as proved in the cited note. In particular a unit outgoing gain at j≥4 forbids invariance of F_j, and a unit incoming gain at j≥5 forbids it too.
+**Inputs.** Strict forward growth costs at least one in the range used here.
+For the Hermite bounds use the
+[generic inclusive gains](../../lean/RKCert/DirkHermite.lean#L40-L66)
+on the actual \(A,c,\mathbf1\). A clock-invariant pure space is
+block-mask invariant. For \(j\le p-1\) the paid output kills
+\(F_j\), so every nonzero clock with nonzero pooled weight
+detects the constant; \(x\) times a squared hull gives at least
+\(\lfloor p/2\rfloor\) such labels.
+
+For the outgoing gain take \(U\subseteq F_j,\ Z=F_{j+1}\) and
+\(r=\lfloor j/2\rfloor\); \(AU\subseteq Z\), and \(2r\le j\)
+pays the scalar primitive errors in \(Z\).
+For the incoming gain take \(V=F_{j-1},\ U=F_j\) invariant and
+\(r=\lfloor(j-1)/2\rfloor\); \(AV\subseteq U\), and \(2r\le j-1\)
+pays the errors in \(U\). Thus within the paid grades a unit
+outgoing gain at \(j\ge4\) forbids invariance of \(F_j\), and a
+unit incoming gain at \(j\ge5\) forbids it too.
 
 **A unit band.** If the dimension gain after F_j is one and F_j is not C-invariant, the self-adjoint compression of the diagonal C gives its maximal C-invariant summand U and a single head w:
     F_j=U⊕w P_(f_j−dim U−1)(c).

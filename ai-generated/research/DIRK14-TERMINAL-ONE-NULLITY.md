@@ -51,9 +51,25 @@ No consecutive spaces can coincide. A plateau makes a common \(N,Y\)-invariant s
 
 **Replacement for suffix quadrature.** At least five distinct proper \(y\ne0\) labels on the suffix support \(b\). More generally, if \(U=U_4\) or \(U_5\) is \(Y\)-invariant, at least five proper labels have \(b\)-block outside the corresponding block of \(U\). Indeed, for at most four such labels take their hull \(q\) in the original \(c\) coordinates. In the first case the suffix row \(w q(C)\) is zero. In the second it belongs to \(U\), by the direct splitting of an invariant space over diagonal eigenspaces (the zero-\(y\) block contributes zero). It kills the supported grade-eight descendant realizing \(x^a q(x)\). But the full paid pairing is \(\int_0^1(1-x)x^a q^2>0\). No pooled-coordinate summation on the suffix was used.
 
-**Two detectors.** For an invariant \(U=U_j,\ j=4,5\), take the first two distinct proper labels \(z_1,z_2\) in reverse chronology at which the scalar block is detected modulo \(U\), meaning the restricted \(b\)-block has left the restricted corresponding block of \(U\) on the prefix so far. This eventually happens at every label just counted. There are two functionals supported on their respective clock blocks through detection, killing \(U\) and reading 1 on \(b\). For \(p=X(X-z_1)(X-z_2)q,\ \deg q\le1\), choose \(u_p\in U\) matching \(b p(Y)\) on the prefix through the second detection. This is possible blockwise: take zero at the three roots and use undetected membership on other labels. Then \(N(b p-u_p)-b Jp\in U_{j+1}\); its two reads are \(-Jp(z_i)\) by triangularity. These are independent because simultaneous zeros give the degree-at-most-five primitive double roots at all three points. This contradicts unit gain. This is the detector proof of [the earlier two-detector proof](dirk13-real-seventeen-forces-c2/README.md) with block detection supplied by the preceding support test.
+**Two detectors.** Use the
+[generic inclusive outgoing gain](../lean/RKCert/DirkHermite.lean#L40-L66)
+with \(r=2,\ U=U_j,\ Z=U_{j+1}\), for \(j=4,5\).
+Read the actual suffix in reverse chronology, with reflected
+clock and restricted base \(b\); \(N\) is inclusive causal.
+Clock invariance gives the block masks, and the preceding
+supported test supplies at least five failed proper blocks.
+The move \(NU\subseteq Z\) is already paid. Input degree at
+most four gives primitive errors from \(D_1,\ldots,D_5\),
+all in \(Z\). Hence \(\dim Z\ge\dim U+2\), contrary to unit
+growth. No order hypothesis on a suffix tableau is needed.
 
-The identical argument works in the *forward* flag, replacing \(Y,N,b,U_j,U_{j+1}\) with \(C,A,\mathbf1,F_4,F_5\) on the full tableau, when \(f_5=f_4+1\). At least two proper labels are detected: the \(b\)-pooled nonzero proper labels suffice, since \(b\) kills \(F_4\), and \(x\) times a squared hull excludes a single such label. Thus then \(F_4\) is not invariant and \(F_5=F_4+CF_4\).
+For the forward variant, if \(F_4\) is invariant, use the
+same gain on \(A,C,\mathbf1\) with \(U=F_4,\ Z=F_5\).
+At least two nonzero blocks are detected: nonzero ordinary
+pooled labels suffice since \(b\) kills \(F_4\), and \(x\)
+times a squared hull excludes a single such label.
+Thus if \(f_5=f_4+1\), \(F_4\) is noninvariant and
+\(F_5=F_4+CF_4\).
 
 **Cubic chronology, including vertical labels.** Let \(r\) count distinct labels carrying the restricted \(d\).
 

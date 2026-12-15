@@ -240,3 +240,7 @@ All conclusions are scoped to the stated real chart (the residue
 checks certify characteristic-zero nonvanishing). No general ring
 extension, new Lean certificate, or full ERK12 width-19 exclusion
 is claimed.
+
+The [exact seventh adjoint space](NONLIVING-EXACT-L7.md) sharpens the
+second cut: in both active charts at least two new effective regular
+labels must occur before the second proper living stage.

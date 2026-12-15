@@ -273,7 +273,10 @@ onward both sides do. There is no change to the endpoint reserves.
 The resulting word-only lower bounds at orders 14–20 are
 **18, 21, 23, 26, 28, 31, 33**, and at order 256 the bound is
 **1,318**. These hold uniformly over nonzero commutative unital
-rings. When a previous rooted proof gives a stronger bound,
+rings. The [native Lean count](../lean/RKCert/ReviewedNative/Chronological/DIRKWordEarlyCount.lean)
+now proves this cumulative bound unconditionally for word order at least 14.
+It uses the same checked six- and seven-input proof in both directions;
+the later written improvements are separate. When a previous rooted proof gives a stronger bound,
 retain it. Do not add its grade-six surplus to this cumulative
 count: that proof may already be paying the same dimension.
 

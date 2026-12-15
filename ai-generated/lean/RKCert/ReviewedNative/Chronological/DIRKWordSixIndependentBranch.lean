@@ -204,12 +204,12 @@ private theorem affine_profile_minor_forces_constant {p : ℕ}
   exact zero_ne_one e
 
 
-private theorem sum_first_six {m : ℕ} (hm : m ≤ 6) (f : Fin 6 → K)
-    (tail : ∀ j : Fin 6, m ≤ j.val → f j = 0) :
+private theorem sum_first {m k : ℕ} (hm : m ≤ k) (f : Fin k → K)
+    (tail : ∀ j : Fin k, m ≤ j.val → f j = 0) :
     (∑ j,f j) = ∑ j : Fin m, f ⟨j.val,j.isLt.trans_le hm⟩ := by
-  let g (j : ℕ) := if h : j<6 then f ⟨j,h⟩ else 0
+  let g (j : ℕ) := if h : j<k then f ⟨j,h⟩ else 0
   calc
-    _ = ∑ j ∈ Finset.range 6,g j := by
+    _ = ∑ j ∈ Finset.range k,g j := by
       rw [← Fin.sum_univ_eq_sum_range]
       simp [g]
     _ = ∑ j ∈ Finset.range m,g j := by
@@ -225,34 +225,34 @@ private theorem sum_first_six {m : ℕ} (hm : m ≤ 6) (f : Fin 6 → K)
       intro j _
       simp [g,j.isLt.trans_le hm]
 
-private theorem independent_affine_model {p : ℕ}
-    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (hp : 7 ≤ p)
-    (s z : Fin 6 → K) (t b x c e : K) (kap : x*e+t*b*c ≠ 0)
-    (affine : ∀ j : Fin 6, (x-((j.val+2 : ℕ) : K)*c)*z j = (t*b+((j.val+2 : ℕ) : K)*e)*s j)
-    (clock : ∀ j : Fin 5, z j.succ = x*z j.castSucc+b*(s j.succ-t*s j.castSucc))
-    (noThree : ∀ j : Fin 4, ¬
+private theorem independent_affine_model {m p : ℕ}
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (hp : m+3 ≤ p)
+    (s z : Fin (m+2) → K) (t b x c e : K) (kap : x*e+t*b*c ≠ 0)
+    (affine : ∀ j : Fin (m+2), (x-((j.val+2 : ℕ) : K)*c)*z j = (t*b+((j.val+2 : ℕ) : K)*e)*s j)
+    (clock : ∀ j : Fin (m+1), z j.succ = x*z j.castSucc+b*(s j.succ-t*s j.castSucc))
+    (noThree : ∀ j : Fin m, ¬
       (s j.castSucc.castSucc = 0 ∧ s j.succ.castSucc = 0 ∧ s j.succ.succ = 0)) :
     let δ := (e+b*c)/(x*e+t*b*c)
     let γ := δ+b*(t-x)/(x*e+t*b*c)
-    ∃ v : Fin 6 → K,
+    ∃ v : Fin (m+2) → K,
       (∀ j, s j = (x-c*((j.val+2 : ℕ) : K))*v j) ∧
       (∀ j, z j = (t*b+e*((j.val+2 : ℕ) : K))*v j) ∧
-      (∀ j : Fin 5, ((j.val+2 : ℕ) : K)*v j.castSucc = (γ+δ*((j.val+2 : ℕ) : K))*v j.succ) ∧
-      (∀ j : Fin 6, 2 ≤ j.val → v j ≠ 0) ∧ c*(γ-δ)+δ*x = 1 := by
+      (∀ j : Fin (m+1), ((j.val+2 : ℕ) : K)*v j.castSucc = (γ+δ*((j.val+2 : ℕ) : K))*v j.succ) ∧
+      (∀ j : Fin (m+2), 2 ≤ j.val → v j ≠ 0) ∧ c*(γ-δ)+δ*x = 1 := by
   let κ := x*e+t*b*c
   let δ := (e+b*c)/κ
   let γ := δ+b*(t-x)/κ
-  let v (j : Fin 6) := (e*s j+c*z j)/κ
-  let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
+  let v (j : Fin (m+2)) := (e*s j+c*z j)/κ
+  let n (j : Fin (m+2)) : K := ((j.val+2 : ℕ) : K)
   have nk : κ ≠ 0 := kap
-  have scaled (j : Fin 6) : v j*κ = e*s j+c*z j := div_mul_cancel₀ _ nk
-  have sEq (j : Fin 6) : s j = (x-c*n j)*v j := by
+  have scaled (j : Fin (m+2)) : v j*κ = e*s j+c*z j := div_mul_cancel₀ _ nk
+  have sEq (j : Fin (m+2)) : s j = (x-c*n j)*v j := by
     apply mul_right_cancel₀ nk
     rw [mul_assoc,scaled]
     have h : (x-n j*c)*z j = (t*b+n j*e)*s j := affine j
     dsimp only [κ]
     linear_combination -c*h
-  have zEq (j : Fin 6) : z j = (t*b+e*n j)*v j := by
+  have zEq (j : Fin (m+2)) : z j = (t*b+e*n j)*v j := by
     apply mul_right_cancel₀ nk
     rw [mul_assoc,scaled]
     have h : (x-n j*c)*z j = (t*b+n j*e)*s j := affine j
@@ -262,7 +262,7 @@ private theorem independent_affine_model {p : ℕ}
   have fracγ : γ*κ = (e+b*c)+b*(t-x) := by
     dsimp only [γ]
     rw [add_mul,fracδ,div_mul_cancel₀ _ nk]
-  have model (j : Fin 5) :
+  have model (j : Fin (m+1)) :
       n j.castSucc * v j.castSucc = (γ+δ*n j.castSucc)*v j.succ := by
     have ea := clock j
     rw [sEq,zEq,zEq,sEq] at ea
@@ -278,13 +278,13 @@ private theorem independent_affine_model {p : ℕ}
     rw [←mul_assoc,←mul_assoc,comb]
     dsimp only [κ]
     linear_combination -ea
-  have back (j : Fin 5) (z : v j.succ = 0) : v j.castSucc = 0 := by
+  have back (j : Fin (m+1)) (z : v j.succ = 0) : v j.castSucc = 0 := by
     have q := model j
     rw [z,mul_zero] at q
     exact (mul_eq_zero.mp q).resolve_left (units _ (by omega) (by have := j.isLt; omega))
   refine ⟨v,sEq,zEq,model,?_,?_⟩
   · intro j high hz
-    let i : Fin 4 := ⟨j.val-2,by have := j.isLt; omega⟩
+    let i : Fin m := ⟨j.val-2,by have := j.isLt; omega⟩
     have eq : j = i.succ.succ := Fin.ext (by simp only [Fin.val_succ,i]; omega)
     have z₂ : v i.succ.succ = 0 := eq ▸ hz
     have z₁ : v i.succ.castSucc = 0 := back i.succ z₂
@@ -298,32 +298,26 @@ private theorem independent_affine_model {p : ℕ}
     dsimp only [κ]
     ring
 
-/-- The six-column chart cannot have both a one-dimensional exit
-and a paid singular minor. The two affine cases use the same minor;
-the proof does not depend on which rank cap made it singular. -/
-theorem six_centered_scan_singular_minor_impossible {p : ℕ}
-    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (hp : 7 ≤ p)
-    (P : Fin 7 → Fin 6 → K) (B : Fin 6 → Fin 6 → K) (x u w : Fin 6 → K)
-    (independent : LinearIndependent K (fun i (j : Fin 6) => P j.castSucc i))
-    (lower : ∀ i j, i < j → B i j = 0) (u0 : u 0 = 1)
-    (clock : ∀ i (j : Fin 6), P j.succ i = x i*P j.castSucc i+u i*w j)
-    (cent : ∀ i (j : Fin 6), ((j.val+2 : ℕ) : K)*
-      ((∑ l, B i l*P j.castSucc l)-u i*B 0 0*P j.castSucc 0) =
-      x i*P j.castSucc i-x 0*u i*P j.castSucc 0)
+/-- The same nondegenerate affine model continues the sampled rows at
+any width of at least six. At width six a singular paid minor supplies
+the missing comparison; one more input supplies it directly. -/
+private theorem independent_affine_chart_impossible {m p : ℕ} (wide : 4 ≤ m)
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (hp : m+3 ≤ p)
+    (r B : Fin (m+2) → Fin (m+2) → K) (x u : Fin (m+2) → K)
+    (independent : LinearIndependent K r) (lower : ∀ i j, i < j → B i j = 0)
+    (clock₅ : ∀ i (j : Fin (m+1)), r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc))
+    (cent : ∀ i (j : Fin (m+2)), ((j.val+2 : ℕ) : K)*((∑ l, B i l*r l j)-u i*B 0 0*r 0 j) =
+      x i*r i j-x 0*u i*r 0 j)
     (guard : ∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0)
     (unique : ∀ i j, x i = 0 → x j = 0 → i = j)
-    (singular : (six_head_minor (fun j => P j.castSucc 0) (x 0)).det = 0) : False := by
-  let r (i j : Fin 6) := P j.castSucc i
-  let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
-  have clock₅ (i : Fin 6) (j : Fin 5) :
-      r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc) := by
-    have h₀ : r 0 j.succ = x 0*r 0 j.castSucc+u 0*w j.castSucc := clock 0 j.castSucc
-    have hᵢ : r i j.succ = x i*r i j.castSucc+u i*w j.castSucc := clock i j.castSucc
-    rw [u0,one_mul] at h₀
-    rw [hᵢ,h₀]
-    ring
-  obtain ⟨affine,noThree,_,nondep⟩ := six_centered_affine_opening units hp r B x u
-    independent lower clock₅ cent guard singular
+    (affine : ∀ j : Fin (m+2), let n : K := ((j.val+2 : ℕ) : K)
+      (x 1-n*B 1 1)*r 1 j = (x 0*u 1+n*(B 1 0-u 1*B 0 0))*r 0 j)
+    (noThree : ∀ j : Fin m, ¬ (r 0 j.castSucc.castSucc = 0 ∧
+      r 0 j.succ.castSucc = 0 ∧ r 0 j.succ.succ = 0))
+    (nondep : x 1*(B 1 0-u 1*B 0 0)+x 0*u 1*B 1 1 ≠ 0)
+    (minorWhenSix : m = 4 → (six_head_minor
+      (fun j => r 0 ⟨j.val,by have := j.isLt; omega⟩) (x 0)).det = 0) : False := by
+  let n (j : Fin (m+2)) : K := ((j.val+2 : ℕ) : K)
   let c := B 1 1
   let e := B 1 0-u 1*B 0 0
   let κ := x 1*e+x 0*u 1*c
@@ -337,31 +331,31 @@ theorem six_centered_scan_singular_minor_impossible {p : ℕ}
     (max_le (by simp) ((natDegree_C_mul_le _ _).trans (by simp)))
   have Gcap : G.natDegree ≤ 1 := (natDegree_add_le _ _).trans
     (max_le (by rw [natDegree_C]; decide) ((natDegree_C_mul_le _ _).trans (by simp)))
-  have first (j : Fin 6) : r 0 j = L.eval (n j)*v j := by
+  have first (j : Fin (m+2)) : r 0 j = L.eval (n j)*v j := by
     simpa only [L,eval_sub,eval_mul,eval_C,eval_X] using sModel j
-  have second (j : Fin 6) : r 1 j = G.eval (n j)*v j := by
+  have second (j : Fin (m+2)) : r 1 j = G.eval (n j)*v j := by
     simpa only [G,eval_add,eval_mul,eval_C,eval_X] using zModel j
-  have extend (q : ℕ) (lo : 1 ≤ q) (hi : q ≤ 2) (P : Fin (q+1) → K[X])
+  have extend (q : ℕ) (lo : 1 ≤ q) (hi : q ≤ 3) (P : Fin (q+1) → K[X])
       (base : P 0 = L) (bounds : ∀ j, (P j).natDegree ≤ q)
-      (old : ∀ (i : Fin (q+1)) (j : Fin 6),
+      (old : ∀ (i : Fin (q+1)) (j : Fin (m+2)),
         r ⟨i.val,by have := i.isLt; omega⟩ j = (P i).eval (n j)*v j)
-      (S : Finset (Fin 5)) (size : q+2 < S.card) (nz : ∀ i ∈ S, v i.succ ≠ 0) :
-      let i : Fin 6 := ⟨q+1,by omega⟩
+      (S : Finset (Fin (m+1))) (size : q+2 < S.card) (nz : ∀ i ∈ S, v i.succ ≠ 0) :
+      let i : Fin (m+2) := ⟨q+1,by omega⟩
       x i*δ = 1 ∧ ∃ Q : K[X], Q.natDegree = q+1 ∧
         (∀ k, r i k = Q.eval (n k)*v k) ∧
         (x 0*δ = 1 ∨ L.degree < (q : WithBot ℕ) → γ/δ = ((q+1 : ℕ) : K)) := by
     dsimp only
-    let i : Fin 6 := ⟨q+1,by omega⟩
-    let keep (j : Fin (q+2)) : Fin 6 := ⟨j.val,by have := j.isLt; omega⟩
+    let i : Fin (m+2) := ⟨q+1,by omega⟩
+    let keep (j : Fin (q+2)) : Fin (m+2) := ⟨j.val,by have := j.isLt; omega⟩
     let rows := r ∘ keep
     have ind : LinearIndependent K rows :=
-      independent.comp keep (fun j k e => Fin.ext (congrArg (fun l : Fin 6 => l.val) e))
+      independent.comp keep (fun j k e => Fin.ext (congrArg (fun l : Fin (m+2) => l.val) e))
     let tap (j : Fin (q+1)) := B i (keep j.castSucc)-if j=0 then u i*B 0 0 else 0
-    have prev (l : Fin (q+1)) (j : Fin 6) : rows l.castSucc j = (P l).eval (n j)*v j := old l j
-    have prim (j : Fin 6) :
+    have prev (l : Fin (q+1)) (j : Fin (m+2)) : rows l.castSucc j = (P l).eval (n j)*v j := old l j
+    have prim (j : Fin (m+2)) :
         n j*(B i i*rows (Fin.last (q+1)) j+∑ l, tap l*rows l.castSucc j) =
           x i*rows (Fin.last (q+1)) j-x 0*u i*rows (0 : Fin (q+1)).castSucc j := by
-      have taps := sum_first_six (m:=q+2) (by omega)
+      have taps := sum_first (m:=q+2) (by omega)
         (fun l => B i l*r l j) (fun l hl => by
           have lt : i < l := by change q+1 < l.val; omega
           rw [lower _ _ lt,zero_mul])
@@ -379,84 +373,162 @@ theorem six_centered_scan_singular_minor_impossible {p : ℕ}
       change n j*((∑ l : Fin (q+1), B i (keep l.castSucc)*r (keep l.castSucc) j)+B i i*r i j-
         u i*B 0 0*r 0 j) = x i*r i j-x 0*u i*r 0 j at he
       linear_combination he
-    have hclock (j : Fin 5) :
+    have hclock (j : Fin (m+1)) :
         rows (Fin.last (q+1)) j.succ = x i*rows (Fin.last (q+1)) j.castSucc+
           u i*(rows (0 : Fin (q+1)).castSucc j.succ-x 0*rows (0 : Fin (q+1)).castSucc j.castSucc) :=
       clock₅ i j
     have zg (yz : x i = 0) : x 0*u i*(P 0).eval 0 ≠ 0 := by
-      have ne : i ≠ 0 := fun z => by have h := congrArg (fun k : Fin 6 => k.val) z; change q+1 = 0 at h; omega
+      have ne : i ≠ 0 := fun z => by have h := congrArg (fun k : Fin (m+2) => k.val) z; change q+1 = 0 at h; omega
       have nonzero : x 0*u i ≠ 0 := guard i ne yz
       have nonzero₂ : x 1 ≠ 0 := by
         intro zz
-        have eq := unique (1 : Fin 6) i zz yz
-        have h := congrArg (fun k : Fin 6 => k.val) eq
+        have eq := unique (1 : Fin (m+2)) i zz yz
+        have h := congrArg (fun k : Fin (m+2) => k.val) eq
         change 1 = q+1 at h
         omega
       rw [base,show L.eval 0 = x 1 by simp [L]]
       exact mul_ne_zero nonzero nonzero₂
     obtain ⟨_,prod,Q,deg,form,_,ratio⟩ :=
-      polynomial_continuation_of_rows (m:=4) units hp v rows ind P bounds tap
+      polynomial_continuation_of_rows (m:=m) units hp v rows ind P bounds tap
         (x i) (B i i) (x 0) (u i) γ δ S size nz zg prev prim model hclock
     exact ⟨prod,Q,deg,form,by simpa only [base] using ratio⟩
   let P₁ : Fin 2 → K[X] := Fin.cases L (fun _ => G)
-  let S₁ := Finset.univ.erase (0 : Fin 5)
+  let S₁ := Finset.univ.erase (0 : Fin (m+1))
   have b₁ (j : Fin 2) : (P₁ j).natDegree ≤ 1 := by
     fin_cases j
     · exact Lcap
     · exact Gcap
-  have a₁ (i : Fin 2) (j : Fin 6) :
+  have a₁ (i : Fin 2) (j : Fin (m+2)) :
       r ⟨i.val,by have := i.isLt; omega⟩ j = (P₁ i).eval (n j)*v j := by
     fin_cases i
     · exact first j
     · exact second j
-  have fresh (i : Fin 5) (hi : i ∈ S₁) : v i.succ ≠ 0 := by
+  have fresh (i : Fin (m+1)) (hi : i ∈ S₁) : v i.succ ≠ 0 := by
     have ne := (Finset.mem_erase.mp hi).1
     have val : i.val ≠ 0 := fun e => ne (Fin.ext e)
     exact live i.succ (by rw [Fin.val_succ]; omega)
-  obtain ⟨prod,Q,degree,fit,ratio₁⟩ := extend 1 (by decide) (by decide) P₁ rfl b₁ a₁ S₁ (by decide) fresh
+  obtain ⟨prod,Q,degree,fit,ratio₁⟩ := extend 1 (by decide) (by decide) P₁ rfl b₁ a₁ S₁
+    (by simp [S₁]; omega) fresh
   have dnz : δ ≠ 0 := by
     intro z
-    change x 2*δ=1 at prod
     rw [z,mul_zero] at prod
     exact zero_ne_one prod
-  have hcase : x 0*δ = 1 ∨ L.degree < (1 : WithBot ℕ) := by
-    by_cases tδ : x 0*δ = 1
-    · exact Or.inl tδ
-    · have cz := affine_profile_minor_forces_constant units (by omega) (r 0) v (x 1) c (x 0) γ δ
-        sModel model live key dnz tδ singular
-      right
-      rw [show L = Polynomial.C (x 1) by simp [L,cz]]
-      exact (degree_C_le).trans_lt (by decide)
-  have two : γ/δ = 2 := ratio₁ hcase
-  have γ₂ : γ = 2*δ := (div_eq_iff dnz).mp two
-  have v₂ : v 1 ≠ 0 := by
-    intro z
-    have he : (3 : K)*v 1 = (γ+δ*3)*v 2 := model 1
-    rw [z,mul_zero,γ₂,show (2:K)*δ+δ*3=5*δ by ring] at he
-    exact mul_ne_zero (mul_ne_zero (units 5 (by decide) (by omega)) dnz) (live 2 (by decide)) he.symm
   let P₂ : Fin 3 → K[X] := Fin.cases L (Fin.cases G (fun _ => Q))
   have b₂ (j : Fin 3) : (P₂ j).natDegree ≤ 2 := by
     fin_cases j
     · exact Lcap.trans (by decide)
     · exact Gcap.trans (by decide)
     · exact degree.le
-  have a₂ (i : Fin 3) (j : Fin 6) :
+  have a₂ (i : Fin 3) (j : Fin (m+2)) :
       r ⟨i.val,by have := i.isLt; omega⟩ j = (P₂ i).eval (n j)*v j := by
     fin_cases i
     · exact first j
     · exact second j
     · exact fit j
-  have fresh₂ (i : Fin 5) (_ : i ∈ Finset.univ) : v i.succ ≠ 0 := by
-    by_cases z : i = 0
-    · subst i; exact v₂
-    · exact fresh i (Finset.mem_erase.mpr ⟨z,Finset.mem_univ _⟩)
-  obtain ⟨_,_,_,_,ratio₂⟩ := extend 2 (by decide) (by decide) P₂ rfl b₂ a₂ Finset.univ (by decide) fresh₂
-  have low : L.degree < (2 : WithBot ℕ) :=
+  have L₂ : L.degree < (2 : WithBot ℕ) :=
     (degree_le_of_natDegree_le Lcap).trans_lt (WithBot.coe_lt_coe.mpr (by decide))
-  have three : γ/δ = 3 := ratio₂ (Or.inr low)
-  apply one_ne_zero (α:=K)
-  linear_combination two-three
+  have L₃ : L.degree < (3 : WithBot ℕ) := L₂.trans (by decide)
+  have fullyLive (a : ℕ) (pay : a+3 ≤ p) (ratio : γ/δ = (a : K)) :
+      ∀ i : Fin (m+1), v i.succ ≠ 0 := by
+    intro i
+    by_cases z : i = 0
+    · subst i
+      intro hz
+      have eq : (3 : K)*v (0 : Fin (m+1)).succ = (γ+δ*3)*v ⟨2,by omega⟩ :=
+        model ⟨1,by omega⟩
+      have g : γ = (a : K)*δ := (div_eq_iff dnz).mp ratio
+      have combine : (a : K)*δ+δ*3 = ((a+3 : ℕ) : K)*δ := by
+        push_cast
+        ring
+      rw [hz,mul_zero,g,combine] at eq
+      exact mul_ne_zero (mul_ne_zero (units _ (by omega) pay) dnz)
+        (live ⟨2,by omega⟩ (by change 2 ≤ 2; decide)) eq.symm
+    · exact fresh i (Finset.mem_erase.mpr ⟨z,Finset.mem_univ _⟩)
+  by_cases short : m = 4
+  · subst m
+    have singular : (six_head_minor (r 0) (x 0)).det = 0 := minorWhenSix rfl
+    have hcase : x 0*δ = 1 ∨ L.degree < (1 : WithBot ℕ) := by
+      by_cases tδ : x 0*δ = 1
+      · exact Or.inl tδ
+      · have cz := affine_profile_minor_forces_constant units (by omega) (r 0) v (x 1) c (x 0) γ δ
+          sModel model live key dnz tδ singular
+        right
+        rw [show L = Polynomial.C (x 1) by simp [L,cz]]
+        exact (degree_C_le).trans_lt (by decide)
+    have two : γ/δ = 2 := ratio₁ hcase
+    obtain ⟨_,_,_,_,ratio₂⟩ := extend 2 (by decide) (by decide) P₂ rfl b₂ a₂ Finset.univ
+      (by decide) (fun i _ => fullyLive 2 (by omega) two i)
+    have three : γ/δ = 3 := ratio₂ (Or.inr L₂)
+    exact one_ne_zero (α:=K) (by linear_combination two-three)
+  · have size₂ : 2+2 < S₁.card := by simp [S₁]; omega
+    obtain ⟨_,R,degR,fitR,ratio₂⟩ := extend 2 (by decide) (by decide) P₂ rfl b₂ a₂ S₁ size₂ fresh
+    have three : γ/δ = 3 := ratio₂ (Or.inr L₂)
+    let P₃ : Fin 4 → K[X] := Fin.cases L (Fin.cases G (Fin.cases Q (fun _ => R)))
+    have b₃ (i : Fin 4) : (P₃ i).natDegree ≤ 3 := by
+      fin_cases i
+      · exact Lcap.trans (by decide)
+      · exact Gcap.trans (by decide)
+      · exact degree.le.trans (by decide)
+      · exact degR.le
+    have a₃ (i : Fin 4) (j : Fin (m+2)) :
+        r ⟨i.val,by have := i.isLt; omega⟩ j = (P₃ i).eval (n j)*v j := by
+      fin_cases i
+      · exact first j
+      · exact second j
+      · exact fit j
+      · exact fitR j
+    have size₃ : 3+2 < (Finset.univ : Finset (Fin (m+1))).card := by simp; omega
+    obtain ⟨_,_,_,_,ratio₃⟩ := extend 3 (by decide) (by decide) P₃ rfl b₃ a₃ Finset.univ size₃
+      (fun i _ => fullyLive 3 (by omega) three i)
+    have four : γ/δ = 4 := ratio₃ (Or.inr L₃)
+    exact one_ne_zero (α:=K) (by linear_combination three-four)
 
+/-- Seven independent paid profiles exclude nondegenerate affine
+factors without requiring a singular minor or an incoming rank cap. -/
+theorem seven_centered_independent_affine_impossible {p : ℕ}
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (hp : 8 ≤ p)
+    (r B : Fin 7 → Fin 7 → K) (x u : Fin 7 → K)
+    (independent : LinearIndependent K r) (lower : ∀ i j, i < j → B i j = 0)
+    (clock : ∀ i (j : Fin 6), r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc))
+    (cent : ∀ i (j : Fin 7), ((j.val+2 : ℕ) : K)*((∑ l, B i l*r l j)-u i*B 0 0*r 0 j) =
+      x i*r i j-x 0*u i*r 0 j)
+    (guard : ∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0)
+    (unique : ∀ i j, x i = 0 → x j = 0 → i = j)
+    (affine : ∀ j : Fin 7, let n : K := ((j.val+2 : ℕ) : K)
+      (x 1-n*B 1 1)*r 1 j = (x 0*u 1+n*(B 1 0-u 1*B 0 0))*r 0 j)
+    (noThree : ∀ j : Fin 5, ¬ (r 0 j.castSucc.castSucc = 0 ∧
+      r 0 j.succ.castSucc = 0 ∧ r 0 j.succ.succ = 0))
+    (nondep : x 1*(B 1 0-u 1*B 0 0)+x 0*u 1*B 1 1 ≠ 0) : False :=
+  independent_affine_chart_impossible (m:=5) (by decide) units hp r B x u independent
+    lower clock cent guard unique affine noThree nondep (fun z => False.elim ((by decide : (5 : ℕ) ≠ 4) z))
+
+/-- The six-column chart cannot have both a one-dimensional exit
+and a paid singular minor. The two affine cases use the same minor;
+the proof does not depend on which rank cap made it singular. -/
+theorem six_centered_scan_singular_minor_impossible {p : ℕ}
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (hp : 7 ≤ p)
+    (P : Fin 7 → Fin 6 → K) (B : Fin 6 → Fin 6 → K) (x u w : Fin 6 → K)
+    (independent : LinearIndependent K (fun i (j : Fin 6) => P j.castSucc i))
+    (lower : ∀ i j, i < j → B i j = 0) (u0 : u 0 = 1)
+    (clock : ∀ i (j : Fin 6), P j.succ i = x i*P j.castSucc i+u i*w j)
+    (cent : ∀ i (j : Fin 6), ((j.val+2 : ℕ) : K)*
+      ((∑ l, B i l*P j.castSucc l)-u i*B 0 0*P j.castSucc 0) =
+      x i*P j.castSucc i-x 0*u i*P j.castSucc 0)
+    (guard : ∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0)
+    (unique : ∀ i j, x i = 0 → x j = 0 → i = j)
+    (singular : (six_head_minor (fun j => P j.castSucc 0) (x 0)).det = 0) : False := by
+  let r (i j : Fin 6) := P j.castSucc i
+  have clock₅ (i : Fin 6) (j : Fin 5) :
+      r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc) := by
+    have h₀ : r 0 j.succ = x 0*r 0 j.castSucc+u 0*w j.castSucc := clock 0 j.castSucc
+    have hᵢ : r i j.succ = x i*r i j.castSucc+u i*w j.castSucc := clock i j.castSucc
+    rw [u0,one_mul] at h₀
+    rw [hᵢ,h₀]
+    ring
+  obtain ⟨affine,noThree,_,nondep⟩ := six_centered_affine_opening units hp r B x u
+    independent lower clock₅ cent guard singular
+  exact independent_affine_chart_impossible (m:=4) (by decide) units hp r B x u
+    independent lower clock₅ cent guard unique affine noThree nondep (fun _ => singular)
 
 private theorem forward_word_six_singular_minor_impossible {s p : ℕ}
     {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}

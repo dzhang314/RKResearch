@@ -2,6 +2,7 @@ module
 
 public import RKCert.ReviewedNative.Chronological.Compression
 public import RKCert.ReviewedNative.ACWordReverseFlag
+public import RKCert.ReviewedNative.ACWordSeparation
 public import RKCert.ReviewedNative.ChangeCoefficients
 
 import RKCert.ReviewedNative.GradedSeparation
@@ -18,12 +19,36 @@ open scoped BigOperators Matrix
 
 variable {K : Type*} [Field K]
 
-/-- Reverse the physical rows, not the grades: reflected grade j+1
-is primitiveBack j. All six positive weighted clock powers survive
-cleanup, and a single weakly causal scan retains their rank. -/
-theorem reflected_word_six_scan_and_transport {s p : ℕ}
+/-- Shifted Hilbert moments keep all positive clock columns independent
+after normalization and justify one chronological scan. -/
+private theorem clock_scan_of_shifted_moments {s p q : ℕ}
+    (U : Submodule K (Stages K (s+1))) (T : Stages K (s+1) →ₗ[K] Stages K (s+1))
+    (E : Fin (q+1) → Stages K (s+1)) (probe : Fin (q+1) → Stages K (s+1) →ₗ[K] K)
+    (weak : WeakCausal T) (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0)
+    (pay : 2*(q+1) ≤ p) (zero : ∀ i, U ≤ (probe i).ker)
+    (cells : ∀ i j, probe i (E j) = 1/((i.val+j.val+2 : ℕ) : K)) :
+    Nonempty (WeakRowCompression (fun j => normalize U (E j)) ((normalize U).comp T)) := by
+  let P (j : Fin (q+1)) := normalize U (E j)
+  have sep : Function.Injective (Fintype.linearCombination K P) := by
+    apply (injective_iff_map_eq_zero _).mpr
+    intro a az
+    let v := ∑ j, a j • E j
+    have eq : normalize U v = 0 := by
+      simpa only [Fintype.linearCombination_apply,v,map_sum,map_smul,P] using az
+    have mem : v ∈ U := (normalize_ker U) ▸ LinearMap.mem_ker.mpr eq
+    apply _root_.funext
+    apply moments_detect_of_units units (d:=2) (by decide) (by omega)
+      (fun i j => by have := i.isLt; have := j.isLt; omega) a
+    intro i
+    have hz : probe i v = 0 := zero i mem
+    simpa only [v,map_sum,map_smul,smul_eq_mul,cells,mul_one_div] using hz
+  exact weakRowCompression_exists P _ (normalize_comp_weak U weak) sep
+
+/-- The reflected positive powers retain independence after cleanup.
+The grade index is one below the physical forward grade. -/
+theorem reflected_word_scan_and_transport {s p q g : ℕ}
     {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
-    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 12 ≤ p) :
+    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (momentPay : 2*(q+1) ≤ p) (defectPay : g+q+2 ≤ p) :
     let ρ := LinearMap.funLeft K K (Fin.rev : Fin (s+1) → Fin (s+1))
     let F (j : ℕ) := (primitiveBack A b j).map ρ
     let T := ρ.comp ((mat A.transpose).comp ρ)
@@ -33,8 +58,8 @@ theorem reflected_word_six_scan_and_transport {s p : ℕ}
     (∀ j, F j ≤ F (j+1) ∧ F j ≤ (F (j+1)).comap T ∧ F j ≤ (F (j+1)).comap (diag x)) ∧
     (∀ j, h (j+1) = x*h j) ∧
     (∀ j, ((j+1 : ℕ) : K) • T (h j)-h (j+1) ∈ F j) ∧
-    WeakCausal T ∧ Nonempty (WeakRowCompression (d:=5)
-      (fun j => normalize (F 5) (h (j.val+1))) ((normalize (F 5)).comp T)) := by
+    WeakCausal T ∧ Nonempty (WeakRowCompression (d:=q)
+      (fun j => normalize (F g) (h (j.val+1))) ((normalize (F g)).comp T)) := by
   let ρ := LinearMap.funLeft K K (Fin.rev : Fin (s+1) → Fin (s+1))
   let F (j : ℕ) := (primitiveBack A b j).map ρ
   let T := ρ.comp ((mat A.transpose).comp ρ)
@@ -87,48 +112,84 @@ theorem reflected_word_six_scan_and_transport {s p : ℕ}
       ρ (reflectedStageWeight A b (j+1)) ∈ F j
     rw [comm,←map_smul,←map_sub]
     exact Submodule.mem_map_of_mem seed
-  · let E (j : Fin 6) := reflectedStageWeight A b (j.val+1)
-    let P (j : Fin 6) := normalize (F 5) (ρ (E j))
-    have units (j : ℕ) (pos : 0 < j) (paid : j ≤ p) : (j : K) ≠ 0 :=
-      (ho.hasQuadratureOrder.isUnit pos paid).ne_zero
-    have sep : Function.Injective (Fintype.linearCombination K P) := by
-      apply (injective_iff_map_eq_zero _).mpr
-      intro a zero
-      let w := ∑ j, a j • E j
-      have eq : normalize (F 5) (ρ w) = 0 := by
-        simpa only [Fintype.linearCombination_apply,w,map_sum,map_smul,P] using zero
-      have mem : ρ w ∈ F 5 := (normalize_ker (F 5)) ▸ LinearMap.mem_ker.mpr eq
-      obtain ⟨v,hv,hv'⟩ := mem
-      have hw : w ∈ primitiveBack A b 5 := inj hv' ▸ hv
-      have power (k : ℕ) : reflectedClock A ^ k ∈ acWordSpace A k := by
-        induction k with
-        | zero => simpa using Φ_mem_acWordSpace A (j:=0) ACWordTree.leaf (by decide)
-        | succ k ih =>
-          rw [pow_succ']
-          exact one_sub_diag_acWordSpace A k ih
-      have cell (i j : Fin 6) : row (reflectedClock A ^ i.val) (E j) =
-          1/((i.val+j.val+2 : ℕ) : K) := by
-        apply (eq_div_iff (units _ (by omega) (by have := i.isLt; have := j.isLt; omega))).mpr
-        have same : row (reflectedClock A ^ i.val) (E j) =
-            reflectedProbe A b 0 (i.val+(j.val+1)) 1 := by
-          simp only [E,reflectedStageWeight,reflectedProbe,row_apply,dotProduct,Pi.pow_apply,
-            Pi.one_apply,pow_zero,mul_one,pow_add]
-          apply Finset.sum_congr rfl
-          intro l _
-          ring
-        rw [same,mul_comm]
-        have mass := ho.reflected_power_mass (i.val+(j.val+1)) (by have := i.isLt; have := j.isLt; omega)
-        exact mass
-      apply _root_.funext
-      apply moments_detect_of_units units (d:=2) (by decide) (by omega)
-        (fun i j => by have := i.isLt; have := j.isLt; omega) a
-      intro i
-      have hz := mem_annih.mp (primitiveBack_acWord_annih ho i.val 5 (by have := i.isLt; omega) hw)
+  · let test (i : Fin (q+1)) := (row (reflectedClock A ^ i.val)).comp ρ
+    have units (j : ℕ) (pos : 0 < j) (pay : j ≤ p) : (j : K) ≠ 0 :=
+      (ho.hasQuadratureOrder.isUnit pos pay).ne_zero
+    have power (k : ℕ) : reflectedClock A ^ k ∈ acWordSpace A k := by
+      induction k with
+      | zero => simpa using Φ_mem_acWordSpace A (j:=0) ACWordTree.leaf (by decide)
+      | succ k ih =>
+        rw [pow_succ']
+        exact one_sub_diag_acWordSpace A k ih
+    have zero (i : Fin (q+1)) : F g ≤ (test i).ker := by
+      rintro _ ⟨v,hv,rfl⟩
+      rw [LinearMap.mem_ker]
+      change row (reflectedClock A ^ i.val) (ρ (ρ v)) = 0
+      rw [inv,row_apply,dotProduct_comm,←row_apply]
+      exact mem_annih.mp (primitiveBack_acWord_annih ho i.val g (by have := i.isLt; omega) hv)
         _ (power i.val)
-      have real : row (reflectedClock A ^ i.val) w = 0 := by
-        rw [row_apply,dotProduct_comm,←row_apply]
-        exact hz
-      simpa only [w,map_sum,map_smul,smul_eq_mul,cell,mul_one_div] using real
-    exact weakRowCompression_exists P _ (normalize_comp_weak (F 5) weak) sep
+    have cells (i j : Fin (q+1)) : test i (h (j.val+1)) =
+        1/((i.val+j.val+2 : ℕ) : K) := by
+      apply (eq_div_iff (units _ (by omega) (by have := i.isLt; have := j.isLt; omega))).mpr
+      have same : test i (h (j.val+1)) = reflectedProbe A b 0 (i.val+(j.val+1)) 1 := by
+        change row (reflectedClock A ^ i.val) (ρ (ρ (reflectedStageWeight A b (j.val+1)))) = _
+        rw [inv]
+        simp only [reflectedStageWeight,reflectedProbe,row_apply,dotProduct,Pi.pow_apply,
+          Pi.one_apply,pow_zero,mul_one,pow_add]
+        apply Finset.sum_congr rfl
+        intro l _
+        ring
+      rw [same,mul_comm]
+      exact ho.reflected_power_mass (i.val+(j.val+1)) (by have := i.isLt; have := j.isLt; omega)
+    exact clock_scan_of_shifted_moments (F g) T (fun j => h (j.val+1)) test weak units
+      momentPay zero cells
+
+/-- Reverse the physical rows, not the grades: reflected grade j+1
+is primitiveBack j. All six positive weighted clock powers survive
+cleanup, and a single weakly causal scan retains their rank. -/
+theorem reflected_word_six_scan_and_transport {s p : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 12 ≤ p) :
+    let ρ := LinearMap.funLeft K K (Fin.rev : Fin (s+1) → Fin (s+1))
+    let F (j : ℕ) := (primitiveBack A b j).map ρ
+    let T := ρ.comp ((mat A.transpose).comp ρ)
+    let x := ρ (reflectedClock A)
+    let h (j : ℕ) := ρ (reflectedStageWeight A b j)
+    (∀ j, finrank K (F j) = finrank K (primitiveBack A b j)) ∧
+    (∀ j, F j ≤ F (j+1) ∧ F j ≤ (F (j+1)).comap T ∧ F j ≤ (F (j+1)).comap (diag x)) ∧
+    (∀ j, h (j+1) = x*h j) ∧
+    (∀ j, ((j+1 : ℕ) : K) • T (h j)-h (j+1) ∈ F j) ∧
+    WeakCausal T ∧ Nonempty (WeakRowCompression (d:=5)
+      (fun j => normalize (F 5) (h (j.val+1))) ((normalize (F 5)).comp T)) :=
+  reflected_word_scan_and_transport (q:=5) (g:=5) ha ho (by omega) (by omega)
+
+/-- The forward positive clock scan uses the same shifted Hilbert
+kernel and agrees with the actual chronological normalization. -/
+theorem forward_word_positive_scan {s p q g : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b)
+    (momentPay : 2*(q+1) ≤ p) (defectPay : g+q+1 ≤ p) :
+    Nonempty (WeakRowCompression (d:=q)
+      (fun j => normalize (acWordZeroSpace A g) (nodes A ^ (j.val+1)))
+      ((normalize (acWordZeroSpace A g)).comp (mat A))) := by
+  have weak : WeakCausal (mat A) := by
+    intro i v h
+    change (A *ᵥ v) i = 0
+    rw [lowerTriangular_mulVec_pivot ha i v (fun k hk => h k hk.le),h _ le_rfl,mul_zero]
+  have units (j : ℕ) (pos : 0 < j) (pay : j ≤ p) : (j : K) ≠ 0 :=
+    (ho.hasQuadratureOrder.isUnit pos pay).ne_zero
+  refine clock_scan_of_shifted_moments (acWordZeroSpace A g) (mat A)
+    (fun j => nodes A ^ (j.val+1)) (fun i => probe A b i.val) weak units momentPay ?_ ?_
+  · intro i
+    exact ho.zeroSpace_le_probe_ker (by have := i.isLt; omega)
+  · intro i j
+    apply (eq_div_iff (units _ (by omega) (by have := i.isLt; have := j.isLt; omega))).mpr
+    rw [mul_comm]
+    let k := i.val+(j.val+1)
+    have mass := ho.hasQuadratureOrder k (by dsimp only [k]; have := i.isLt; have := j.isLt; omega)
+    have bound : k+1 = i.val+j.val+2 := by dsimp only [k]; omega
+    change ((k+1 : ℕ) : K)*(b ⬝ᵥ (nodes A ^ k)) = 1 at mass
+    rw [bound] at mass
+    simpa only [k,probe,row_apply,dotProduct,Pi.pow_apply,pow_add,Pi.mul_apply,mul_assoc,Nat.add_assoc] using mass
 
 end RKResearch.Certified.Graded.Chronological

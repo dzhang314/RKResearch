@@ -18,6 +18,112 @@ variable {K : Type*} [Field K]
 
 open scoped BigOperators Matrix
 
+/-- Dependent affine factors localize the adjusted row and its head
+profile to one index and its immediate successor. Both input counts
+use this same support argument before their different exclusions. -/
+theorem dependent_affine_head_support {m p : ℕ} (width : 4 ≤ m)
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (pay : m+3 ≤ p)
+    (s z : Fin (m+2) → K) (ind : LinearIndependent K (Fin.cases s (fun _ : Fin 1 => z)))
+    (t b x c e : K) (dependent : x*e+t*b*c = 0)
+    (zeroClock : x = 0 → t*b ≠ 0)
+    (noThree : ∀ j : Fin m, ¬
+      (s j.castSucc.castSucc = 0 ∧ s j.succ.castSucc = 0 ∧ s j.succ.succ = 0))
+    (row : ∀ j : Fin (m+2), (x-((j.val+2 : ℕ) : K)*c)*z j = (t*b+((j.val+2 : ℕ) : K)*e)*s j)
+    (clock : ∀ j : Fin (m+1), z j.succ = x*z j.castSucc+b*(s j.succ-t*s j.castSucc)) :
+    ∃ k : Fin (m+2), (∀ i : Fin (m+1), i.succ ≠ k → i.castSucc ≠ k → s i.succ = 0) ∧
+      (∀ i : Fin (m+1), i.succ = k → s i.succ ≠ 0) ∧
+      (∀ i : Fin (m+1), i.castSucc = k → s i.succ ≠ 0) := by
+  let n (j : Fin (m+2)) : K := ((j.val+2 : ℕ) : K)
+  have distinct : Function.Injective n := paid_natCast_injective units (fun j => j.val+2)
+    (fun _ _ eq => Fin.ext (Nat.add_right_cancel eq)) (fun j => by have := j.isLt; omega)
+  by_cases xz : x = 0
+  · exfalso
+    have tb := zeroClock xz
+    have cp : t*b*c = 0 := by simpa only [xz, zero_mul, zero_add] using dependent
+    have cz := (mul_eq_zero.mp cp).resolve_left tb
+    have root (j : Fin (m+2)) (live : s j ≠ 0) : t*b+n j*e = 0 := by
+      have eq : (x-n j*c)*z j = (t*b+n j*e)*s j := row j
+      simp only [xz, cz, mul_zero, sub_self, zero_mul] at eq
+      exact (mul_eq_zero.mp eq.symm).resolve_right live
+    obtain ⟨i, iLeft, iLive⟩ : ∃ j : Fin (m+2), j.val < 3 ∧ s j ≠ 0 := by
+      by_contra! all
+      let j : Fin m := ⟨0,by omega⟩
+      exact noThree j ⟨all j.castSucc.castSucc (by change 0 < 3; decide),
+        all j.succ.castSucc (by change 1 < 3; decide), all j.succ.succ (by change 2 < 3; decide)⟩
+    obtain ⟨j, jRight, jLive⟩ : ∃ j : Fin (m+2), 3 ≤ j.val ∧ s j ≠ 0 := by
+      by_contra! all
+      let j : Fin m := ⟨3,by omega⟩
+      exact noThree j ⟨all j.castSucc.castSucc (by change 3 ≤ 3; decide),
+        all j.succ.castSucc (by change 3 ≤ 4; decide), all j.succ.succ (by change 3 ≤ 5; decide)⟩
+    have nd : n i - n j ≠ 0 := sub_ne_zero.mpr fun eq => by
+      have he := congrArg (fun k : Fin (m+2) => k.val) (distinct eq)
+      omega
+    have ez : e = 0 := (mul_eq_zero.mp (show (n i-n j)*e = 0 by
+      linear_combination root i iLive - root j jLive)).resolve_left nd
+    exact tb (by simpa only [ez, mul_zero, add_zero] using root i iLive)
+  · let ell := (t*b)/x
+    have ell_mul : ell*x = t*b := div_mul_cancel₀ _ xz
+    have e_eq : e = -ell*c := by
+      apply mul_left_cancel₀ xz
+      linear_combination dependent + c*ell_mul
+    let d (j : Fin (m+2)) := z j - ell*s j
+    have killed (j : Fin (m+2)) : (x-n j*c)*d j = 0 := by
+      have eq : (x-n j*c)*z j = (t*b+n j*e)*s j := row j
+      rw [e_eq] at eq
+      dsimp only [d]
+      linear_combination eq - s j*ell_mul
+    obtain ⟨k, knz⟩ : ∃ k, d k ≠ 0 := by
+      by_contra! all
+      have zeq : z = ell • s := funext fun j => sub_eq_zero.mp (all j)
+      apply (linearIndependent_iff_notMem_span.mp ind) 1
+      change z ∈ Submodule.span K _
+      rw [zeq]
+      apply Submodule.smul_mem
+      exact Submodule.subset_span ⟨0, by simp, rfl⟩
+    have atRoot : x = n k*c := sub_eq_zero.mp ((mul_eq_zero.mp (killed k)).resolve_right knz)
+    have cnz : c ≠ 0 := fun cz => xz (by simpa only [cz, mul_zero] using atRoot)
+    have off (j : Fin (m+2)) (ne : j ≠ k) : d j = 0 := by
+      apply (mul_eq_zero.mp (killed j)).resolve_left
+      intro otherRoot
+      exact ne (distinct (mul_right_cancel₀ cnz ((sub_eq_zero.mp otherRoot).symm.trans atRoot)))
+    have link (i : Fin (m+1)) : d i.succ - x*d i.castSucc = (b-ell)*s i.succ := by
+      dsimp only [d]
+      linear_combination clock i + s i.castSucc*ell_mul
+    have adjacent (i : Fin (m+1)) : i.castSucc ≠ i.succ := by
+      intro eq
+      have ev := congrArg (fun j : Fin (m+2) => j.val) eq
+      simp only [Fin.val_castSucc, Fin.val_succ] at ev
+      omega
+    have β : b-ell ≠ 0 := by
+      intro zero
+      cases k using Fin.cases with
+      | zero =>
+        have eq := link 0
+        have dz := off (0 : Fin (m+1)).succ (by simp)
+        rw [dz, zero, zero_mul, zero_sub] at eq
+        exact mul_ne_zero xz knz (neg_eq_zero.mp eq)
+      | succ i =>
+        have eq := link i
+        rw [off _ (adjacent i), zero, zero_mul, mul_zero, sub_zero] at eq
+        exact knz eq
+    have absent (i : Fin (m+1)) (hj : i.succ ≠ k) (hi : i.castSucc ≠ k) : s i.succ = 0 := by
+      have eq := link i
+      rw [off _ hj, off _ hi, mul_zero, sub_zero] at eq
+      exact (mul_eq_zero.mp eq.symm).resolve_left β
+    have enters (i : Fin (m+1)) (eqk : i.succ = k) : s i.succ ≠ 0 := by
+      intro zero
+      have eq := link i
+      have hprev : i.castSucc ≠ k := fun r => adjacent i (r.trans eqk.symm)
+      rw [off _ hprev, zero, eqk, mul_zero, sub_zero, mul_zero] at eq
+      exact knz eq
+    have leaves (i : Fin (m+1)) (eqk : i.castSucc = k) : s i.succ ≠ 0 := by
+      intro zero
+      have eq := link i
+      have hnext : i.succ ≠ k := fun r => adjacent i (eqk.trans r.symm)
+      rw [off _ hnext, eqk, zero, mul_zero, zero_sub] at eq
+      exact mul_ne_zero xz knz (neg_eq_zero.mp eq)
+    exact ⟨k,absent,enters,leaves⟩
+
 /-- The dependent affine factors in the six-input row pair leave only
 the two supports needed for the final minor. In the first alternative
 the adjusted second row is at physical slot 3, in the second at slot 4.
@@ -33,106 +139,24 @@ private theorem dependent_affine_six_exceptions {p : ℕ}
     (clock : ∀ j : Fin 5, z j.succ = x*z j.castSucc+b*(s j.succ-t*s j.castSucc)) :
     (s 1 = 0 ∧ s 4 = 0 ∧ s 5 = 0 ∧ s 2 ≠ 0 ∧ s 3 ≠ 0) ∨
       (s 1 = 0 ∧ s 2 = 0 ∧ s 5 = 0 ∧ s 0 ≠ 0 ∧ s 3 ≠ 0 ∧ s 4 ≠ 0) := by
-  let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
-  have distinct : Function.Injective n := paid_natCast_injective units (fun j => j.val+2)
-    (fun _ _ eq => Fin.ext (Nat.add_right_cancel eq)) (fun j => by have := j.isLt; omega)
-  by_cases xz : x = 0
-  · exfalso
-    have tb := zeroClock xz
-    have cp : t*b*c = 0 := by simpa only [xz, zero_mul, zero_add] using dependent
-    have cz := (mul_eq_zero.mp cp).resolve_left tb
-    have root (j : Fin 6) (live : s j ≠ 0) : t*b+n j*e = 0 := by
-      have eq : (x-n j*c)*z j = (t*b+n j*e)*s j := row j
-      simp only [xz, cz, mul_zero, sub_self, zero_mul] at eq
-      exact (mul_eq_zero.mp eq.symm).resolve_right live
-    obtain ⟨i, iLeft, iLive⟩ : ∃ j : Fin 6, j.val < 3 ∧ s j ≠ 0 := by
-      by_contra! all
-      exact noThree 0 ⟨all 0 (by decide), all 1 (by decide), all 2 (by decide)⟩
-    obtain ⟨j, jRight, jLive⟩ : ∃ j : Fin 6, 3 ≤ j.val ∧ s j ≠ 0 := by
-      by_contra! all
-      exact noThree 3 ⟨all 3 (by decide), all 4 (by decide), all 5 (by decide)⟩
-    have nd : n i - n j ≠ 0 := sub_ne_zero.mpr fun eq => by
-      have he := congrArg (fun k : Fin 6 => k.val) (distinct eq)
-      omega
-    have ez : e = 0 := (mul_eq_zero.mp (show (n i-n j)*e = 0 by
-      linear_combination root i iLive - root j jLive)).resolve_left nd
-    exact tb (by simpa only [ez, mul_zero, add_zero] using root i iLive)
-  · let ell := (t*b)/x
-    have ell_mul : ell*x = t*b := div_mul_cancel₀ _ xz
-    have e_eq : e = -ell*c := by
-      apply mul_left_cancel₀ xz
-      linear_combination dependent + c*ell_mul
-    let d (j : Fin 6) := z j - ell*s j
-    have killed (j : Fin 6) : (x-n j*c)*d j = 0 := by
-      have eq : (x-n j*c)*z j = (t*b+n j*e)*s j := row j
-      rw [e_eq] at eq
-      dsimp only [d]
-      linear_combination eq - s j*ell_mul
-    obtain ⟨k, knz⟩ : ∃ k, d k ≠ 0 := by
-      by_contra! all
-      have zeq : z = ell • s := funext fun j => sub_eq_zero.mp (all j)
-      apply (linearIndependent_iff_notMem_span.mp ind) 1
-      change z ∈ Submodule.span K _
-      rw [zeq]
-      apply Submodule.smul_mem
-      exact Submodule.subset_span ⟨0, by simp, rfl⟩
-    have atRoot : x = n k*c := sub_eq_zero.mp ((mul_eq_zero.mp (killed k)).resolve_right knz)
-    have cnz : c ≠ 0 := fun cz => xz (by simpa only [cz, mul_zero] using atRoot)
-    have off (j : Fin 6) (ne : j ≠ k) : d j = 0 := by
-      apply (mul_eq_zero.mp (killed j)).resolve_left
-      intro otherRoot
-      exact ne (distinct (mul_right_cancel₀ cnz ((sub_eq_zero.mp otherRoot).symm.trans atRoot)))
-    have link (i : Fin 5) : d i.succ - x*d i.castSucc = (b-ell)*s i.succ := by
-      dsimp only [d]
-      linear_combination clock i + s i.castSucc*ell_mul
-    have adjacent (i : Fin 5) : i.castSucc ≠ i.succ := by
-      intro eq
-      have ev := congrArg (fun j : Fin 6 => j.val) eq
-      simp only [Fin.val_castSucc, Fin.val_succ] at ev
-      omega
-    have β : b-ell ≠ 0 := by
-      intro zero
-      cases k using Fin.cases with
-      | zero =>
-        have eq := link 0
-        have dz := off (0 : Fin 5).succ (by decide)
-        rw [dz, zero, zero_mul, zero_sub] at eq
-        exact mul_ne_zero xz knz (neg_eq_zero.mp eq)
-      | succ i =>
-        have eq := link i
-        rw [off _ (adjacent i), zero, zero_mul, mul_zero, sub_zero] at eq
-        exact knz eq
-    have absent (i : Fin 5) (hj : i.succ ≠ k) (hi : i.castSucc ≠ k) : s i.succ = 0 := by
-      have eq := link i
-      rw [off _ hj, off _ hi, mul_zero, sub_zero] at eq
-      exact (mul_eq_zero.mp eq.symm).resolve_left β
-    have enters (i : Fin 5) (eqk : i.succ = k) : s i.succ ≠ 0 := by
-      intro zero
-      have eq := link i
-      have hprev : i.castSucc ≠ k := fun r => adjacent i (r.trans eqk.symm)
-      rw [off _ hprev, zero, eqk, mul_zero, sub_zero, mul_zero] at eq
-      exact knz eq
-    have leaves (i : Fin 5) (eqk : i.castSucc = k) : s i.succ ≠ 0 := by
-      intro zero
-      have eq := link i
-      have hnext : i.succ ≠ k := fun r => adjacent i (eqk.trans r.symm)
-      rw [off _ hnext, eqk, zero, mul_zero, zero_sub] at eq
-      exact mul_ne_zero xz knz (neg_eq_zero.mp eq)
-    fin_cases k
-    · exact False.elim (noThree 2 ⟨absent 1 (by decide) (by decide),
-        absent 2 (by decide) (by decide), absent 3 (by decide) (by decide)⟩)
-    · exact False.elim (noThree 3 ⟨absent 2 (by decide) (by decide),
-        absent 3 (by decide) (by decide), absent 4 (by decide) (by decide)⟩)
-    · exact Or.inl ⟨absent 0 (by decide) (by decide), absent 3 (by decide) (by decide),
-        absent 4 (by decide) (by decide), enters 1 rfl, leaves 2 rfl⟩
-    · have s₁ := absent 0 (by decide) (by decide)
-      have s₂ := absent 1 (by decide) (by decide)
-      exact Or.inr ⟨s₁, s₂, absent 4 (by decide) (by decide),
-        fun hz => noThree 0 ⟨hz, s₁, s₂⟩, enters 2 rfl, leaves 3 rfl⟩
-    · exact False.elim (noThree 1 ⟨absent 0 (by decide) (by decide),
-        absent 1 (by decide) (by decide), absent 2 (by decide) (by decide)⟩)
-    · exact False.elim (noThree 1 ⟨absent 0 (by decide) (by decide),
-        absent 1 (by decide) (by decide), absent 2 (by decide) (by decide)⟩)
+  obtain ⟨k,absent,enters,leaves⟩ :=
+    dependent_affine_head_support (m:=4) (by decide) units pay s z ind t b x c e dependent
+      zeroClock noThree row clock
+  fin_cases k
+  · exact False.elim (noThree 2 ⟨absent 1 (by decide) (by decide),
+      absent 2 (by decide) (by decide), absent 3 (by decide) (by decide)⟩)
+  · exact False.elim (noThree 3 ⟨absent 2 (by decide) (by decide),
+      absent 3 (by decide) (by decide), absent 4 (by decide) (by decide)⟩)
+  · exact Or.inl ⟨absent 0 (by decide) (by decide), absent 3 (by decide) (by decide),
+      absent 4 (by decide) (by decide), enters 1 rfl, leaves 2 rfl⟩
+  · have s₁ := absent 0 (by decide) (by decide)
+    have s₂ := absent 1 (by decide) (by decide)
+    exact Or.inr ⟨s₁, s₂, absent 4 (by decide) (by decide),
+      fun hz => noThree 0 ⟨hz, s₁, s₂⟩, enters 2 rfl, leaves 3 rfl⟩
+  · exact False.elim (noThree 1 ⟨absent 0 (by decide) (by decide),
+      absent 1 (by decide) (by decide), absent 2 (by decide) (by decide)⟩)
+  · exact False.elim (noThree 1 ⟨absent 0 (by decide) (by decide),
+      absent 1 (by decide) (by decide), absent 2 (by decide) (by decide)⟩)
 
 private theorem det_one_entry_row {n : ℕ} (A : Matrix (Fin (n+1)) (Fin (n+1)) K)
     (i : Fin (n+1)) (zeros : ∀ j ≠ 0, A i j = 0) :
@@ -222,5 +246,37 @@ theorem dependent_affine_six_impossible {p : ℕ}
       exact div_ne_zero
         (mul_ne_zero (mul_ne_zero (mul_ne_zero aLive cLive) (pow_ne_zero _ eLive)) tnz) den singular
     exact noPairAtZero tz 1 ⟨h₂,h₃⟩
+
+/-- The seven-input dependent case needs no minor. The only support
+not already excluded by the zero triples leaves the two specified
+disjoint exact clock links, excluded by the causal bank. -/
+theorem dependent_affine_seven_impossible {p : ℕ}
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) (pay : 8 ≤ p)
+    (s z : Fin 7 → K) (ind : LinearIndependent K (Fin.cases s (fun _ : Fin 1 => z)))
+    (t b x c e : K) (dependent : x*e+t*b*c = 0)
+    (zeroClock : x = 0 → t*b ≠ 0)
+    (noThree : ∀ j : Fin 5, ¬
+      (s j.castSucc.castSucc = 0 ∧ s j.succ.castSucc = 0 ∧ s j.succ.succ = 0))
+    (noTwo : ¬ (s 1 = 0 ∧ s 2 = 0 ∧ s 5 = 0 ∧ s 6 = 0))
+    (row : ∀ j : Fin 7, (x-((j.val+2 : ℕ) : K)*c)*z j = (t*b+((j.val+2 : ℕ) : K)*e)*s j)
+    (clock : ∀ j : Fin 6, z j.succ = x*z j.castSucc+b*(s j.succ-t*s j.castSucc)) : False := by
+  obtain ⟨k,absent,_,_⟩ :=
+    dependent_affine_head_support (m:=5) (by decide) units pay s z ind t b x c e dependent
+      zeroClock noThree row clock
+  fin_cases k
+  · exact noThree 2 ⟨absent 1 (by decide) (by decide),
+      absent 2 (by decide) (by decide), absent 3 (by decide) (by decide)⟩
+  · exact noThree 3 ⟨absent 2 (by decide) (by decide),
+      absent 3 (by decide) (by decide), absent 4 (by decide) (by decide)⟩
+  · exact noThree 4 ⟨absent 3 (by decide) (by decide),
+      absent 4 (by decide) (by decide), absent 5 (by decide) (by decide)⟩
+  · exact noTwo ⟨absent 0 (by decide) (by decide), absent 1 (by decide) (by decide),
+      absent 4 (by decide) (by decide), absent 5 (by decide) (by decide)⟩
+  · exact noThree 1 ⟨absent 0 (by decide) (by decide),
+      absent 1 (by decide) (by decide), absent 2 (by decide) (by decide)⟩
+  · exact noThree 1 ⟨absent 0 (by decide) (by decide),
+      absent 1 (by decide) (by decide), absent 2 (by decide) (by decide)⟩
+  · exact noThree 1 ⟨absent 0 (by decide) (by decide),
+      absent 1 (by decide) (by decide), absent 2 (by decide) (by decide)⟩
 
 end RKResearch.Certified.Graded.Chronological

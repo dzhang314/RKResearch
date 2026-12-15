@@ -8,7 +8,7 @@ surplus for full rooted order.
 
 The [later double-gain proof](DIRK14-PRIMITIVE-CORE.md#consequence-for-dirk-stage-counts) lowers the second DIRK threshold from ten to eight. Its stronger stage counts are written results; the table and Lean certificates below retain the earlier threshold.
 
-The [shared-source proof](DIRK-GRADE-SEVEN-SHARED-SOURCE.md#the-new-balanced-count) now also pays the second DIRK threshold at grade seven cumulatively. It does not claim that grade seven alone always gains two or that the earlier rooted surplus is additive.
+The [shared-source proof](DIRK-GRADE-SEVEN-SHARED-SOURCE.md#the-new-balanced-count) now also pays the second DIRK threshold at grade seven cumulatively. The [native cumulative theorem](../lean/RKCert/ReviewedNative/Chronological/DIRKWordEarlyCount.lean) verifies that count over nonzero commutative unital rings for word order at least 14, giving 1,318 at order 256. It does not claim that grade seven alone always gains two or that the earlier rooted surplus is additive.
 
 The [unified early-rank proof](DIRK-EARLY-GAINS.md#count) now permits the second DIRK threshold six cumulatively in the written count. It is not a new unconditional Lean certificate.
 

@@ -389,6 +389,27 @@ grade at most 12, equals \(\lambda v_i\) by support and
 moments. Thus \(v_i=P(1)\). In particular
 \((A\mathbf c^{\,r})_i=1/(r+1)\) for \(0\le r\le3\).
 
+**The terminal donor clocks.** The terminal stage annihilates the
+pure word column (Amathbf c^k-mathbf c^{k+1}/(k+1)) for
+(0le kle5), with powers taken entrywise. Its strict taps
+therefore integrate polynomials through degree five, after pooling
+coefficients at equal clocks and discarding pools with zero weight.
+If the monic polynomial (Q) vanishing at these clocks has degree
+(rle2), testing (x^jQ(x)) for (0le jle r) contradicts the
+invertible Hilbert matrix. If (r=3), the first three such tests
+force the shifted Legendre cubic
+[
+             Q(x)=x^3-rac32x^2+rac35x-rac1{20}.
+]
+Over the reals the clocks must then be (1/2) and
+((1pmsqrt{3/5})/2), with weights (4/9) and (5/18),
+respectively, by the first three moments. Thus an 18-stage tableau
+with at most three zero diagonals needs at least three effective
+terminal donor clocks over every field admitting the order, and
+at least four if all its clocks are rational. If the last row
+violates the relevant threshold, the stage bound under the same
+zero-diagonal cap is at least 19.
+
 **Descent to a coefficient ring.** Suppose an 18-stage tableau over
 a nonzero commutative ring has ordinary order 13 and at most three
 nonunit diagonal entries. In every maximal residue field, the

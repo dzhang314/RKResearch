@@ -199,8 +199,11 @@ A fifteen-stage DIRK method of ordinary order twelve has **at least four
 zero diagonal entries**, and **at least five if `C(2)` fails**. These are
 restrictions on the diagonal at the established width, not a larger
 unrestricted stage floor. They hold over every coefficient field that
-admits the cleared order conditions. The argument below is written;
-it reuses the native equality frame.
+admits the cleared order conditions. Lean certifies the result in
+[characteristic zero](../lean/RKCert/ReviewedNative/DIRKOrderTwelveTerminalCutCharZero.lean)
+and, over a general field, conditional on the grade-six surplus at
+widths 14 and 15. The all-admissible-field argument below reuses the
+native equality frame.
 
 **Save one grade on the anchored side.** Use the support cut from (3),
 orienting the larger grade \(h>\ell\) as forward, and suppose

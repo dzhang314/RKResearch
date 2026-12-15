@@ -104,7 +104,7 @@ theorem equality_frame (ha : A.IsLowerTriangular) (ho : HasOrder 12 A b)
   have tout := endpoint_coordinate_out_unanchored ho (q:=5) (by decide) live nt
   have clean (f : Fin 15 → K) (hf : f∈zeroSpace A 5) : f t=0 := by
     have z : probe A b 0 (f * coordinate (K:=K) t)=0 := probe_zeroSpace (j:=11) (k:=0) ho (by decide)
-      (zeroSpace_mul_treeSpace ho (by decide) hf tin)
+      (zeroSpace_mul_treeSpace (m:=5) (n:=6) ho (by decide) hf tin)
     have eq : f * coordinate (K:=K) t=f t • coordinate (K:=K) t := by
       ext i
       by_cases hi : i=t <;> simp [hi,coordinate]
@@ -121,7 +121,7 @@ theorem equality_frame (ha : A.IsLowerTriangular) (ho : HasOrder 12 A b)
     have q : coordinate (K:=K) i ∈ treeSpace A 9 := by rw [all]; trivial
     have h : probe A b 0 (monomialStageDefect A 1 * coordinate (K:=K) i)=0 :=
       probe_zeroSpace (j:=11) (k:=0) ho (by decide)
-      (zeroSpace_mul_treeSpace ho (by decide) (monomialStageDefect_mem A 1) q)
+      (zeroSpace_mul_treeSpace (m:=2) (n:=9) ho (by decide) (monomialStageDefect_mem A 1) q)
     have eq : monomialStageDefect A 1 * coordinate (K:=K) i =
         monomialStageDefect A 1 i • coordinate (K:=K) i := by
       ext j

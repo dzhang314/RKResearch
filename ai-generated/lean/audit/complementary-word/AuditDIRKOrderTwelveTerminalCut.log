@@ -1,0 +1,35 @@
+RKResearch.Certified.Graded.dirk_order_twelve_terminal_rank.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ha : A.IsLowerTriangular) (ho : RKResearch.HasOrder 12 A b)
+  {t : Fin s} (last : Reverse.LastActive b t) (diagonal : A t t = 0) (clock : nodes A t = 1) :
+  19 + Module.finrank K ↥(acWordZeroSpace A 2) + Module.finrank K ↥(reverseWordDefect A b 2) ≤
+    s + (zeroDiagonalSites A Finset.univ).card
+RKResearch.Certified.Graded.dirk_grade_six_surplus_charZero.{u_1} {K : Type u_1} [Field K] [CharZero K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ha : A.IsLowerTriangular) (ho : RKResearch.HasOrder p A b)
+  (pay : 8 ≤ p) : Module.finrank K ↥(zeroSpace A 3) + 4 ≤ Module.finrank K ↥(zeroSpace A 6)
+RKResearch.Certified.Graded.OrderTwelveFifteen.zero_sites_of_grade_six_of_last_live.{u_1} {K : Type u_1} [Field K]
+  {A : Matrix (Fin 15) (Fin 15) K} {b : Fin 15 → K} (ha : A.IsLowerTriangular) (ho : RKResearch.HasOrder 12 A b)
+  (surplus : Module.finrank K ↥(zeroSpace A 3) + 4 ≤ Module.finrank K ↥(zeroSpace A 6)) (live : b (Fin.last 14) ≠ 0) :
+  4 ≤ (zeroDiagonalSites A Finset.univ).card ∧
+    (RKResearch.monomialStageDefect A 1 ≠ 0 → 5 ≤ (zeroDiagonalSites A Finset.univ).card)
+RKResearch.Certified.Graded.OrderTwelveFifteen.zero_sites_of_grade_six.{u_1} {K : Type u_1} [Field K]
+  {A : Matrix (Fin 15) (Fin 15) K} {b : Fin 15 → K} (ha : A.IsLowerTriangular) (ho : RKResearch.HasOrder 12 A b)
+  (surplus :
+    ∀ {n : ℕ} {T : Matrix (Fin n) (Fin n) K} {w : Fin n → K},
+      14 ≤ n →
+        n ≤ 15 →
+          T.IsLowerTriangular →
+            RKResearch.HasOrder 12 T w → Module.finrank K ↥(zeroSpace T 3) + 4 ≤ Module.finrank K ↥(zeroSpace T 6)) :
+  4 ≤ (zeroDiagonalSites A Finset.univ).card ∧
+    (RKResearch.monomialStageDefect A 1 ≠ 0 → 5 ≤ (zeroDiagonalSites A Finset.univ).card)
+RKResearch.Certified.Graded.OrderTwelveFifteen.zero_sites_charZero.{u_1} {K : Type u_1} [Field K] [CharZero K]
+  {A : Matrix (Fin 15) (Fin 15) K} {b : Fin 15 → K} (ha : A.IsLowerTriangular) (ho : RKResearch.HasOrder 12 A b) :
+  4 ≤ (zeroDiagonalSites A Finset.univ).card ∧
+    (RKResearch.monomialStageDefect A 1 ≠ 0 → 5 ≤ (zeroDiagonalSites A Finset.univ).card)
+'RKResearch.Certified.Graded.dirk_order_twelve_terminal_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.dirk_grade_six_surplus_charZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.OrderTwelveFifteen.zero_sites_of_grade_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.OrderTwelveFifteen.zero_sites_charZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

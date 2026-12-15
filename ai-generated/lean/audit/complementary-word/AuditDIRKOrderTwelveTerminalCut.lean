@@ -1,0 +1,16 @@
+module
+
+import RKCert.ReviewedNative.DIRKOrderTwelveTerminalCutCharZero
+
+open RKResearch.Certified.Graded
+
+#check dirk_order_twelve_terminal_rank
+#check dirk_grade_six_surplus_charZero
+#check OrderTwelveFifteen.zero_sites_of_grade_six_of_last_live
+#check OrderTwelveFifteen.zero_sites_of_grade_six
+#check OrderTwelveFifteen.zero_sites_charZero
+
+#print axioms dirk_order_twelve_terminal_rank
+#print axioms dirk_grade_six_surplus_charZero
+#print axioms OrderTwelveFifteen.zero_sites_of_grade_six
+#print axioms OrderTwelveFifteen.zero_sites_charZero

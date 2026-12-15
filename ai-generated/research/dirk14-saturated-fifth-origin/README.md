@@ -17,16 +17,13 @@ noncore fourth-column square at forward clock zero: that
 column is \(HL(C)\) with \(\deg L\le1\), so a local nonzero
 \(e_0((HL)^2)\) implies \(e_0(H^2)\ne0\).
 If additionally no nonzero forward clock in the prefix has a
-clean row (\(T_i=H_i=0\)), the first endpoint is neither the third
-nor fourth weighted nonzero debut. The additional assumption
-is used only in the weighted cuts. At a first or second weighted
-debut the second retained endpoint must be strictly after the fifth
-distinct nonzero weighted debut (it repeats the endpoint label, so
-cannot itself be that debut). Later placements remain open. These
-are written chart restrictions with
-exact arithmetic, not Lean certificates or a theorem that the
-exceptional clock is always zero. The unrestricted real interval
-remains 20–21.
+clean row (\(T_i=H_i=0\)), **this actual origin chart is impossible**.
+The pure first-endpoint exclusion uses only the origin
+axis premise; the full exclusion uses the added no-clean
+hypothesis. This is a written chart proof with exact arithmetic,
+not a Lean stage-bound certificate or a proof that the exceptional
+clock must be zero. Other width-20 charts are not addressed here;
+the unrestricted real DIRK14 interval remains 20–21.
 
 ## The shared one-endpoint bank
 
@@ -450,8 +447,13 @@ its head cancels, as does the scalar leading coefficient
 \((\gamma-6/5)k_0+\delta\). It vanishes through the four old
 weighted debuts, hence is identically zero. At \(g\), using
 \(z_g\ne0\), \((N'z)_g=0\) and both matches, this gives
-\(\gamma g+\delta\xi=g-b_0\). The scalar equation \(p=0\)
-now gives \(\gamma(x-g)P+\delta(v_5-\xi P)=(x-g)P+JP\),
+\(\gamma g+\delta\xi=g-b_0\). Consequently the exact vector
+identity and its primitive, using \(Kz=0\), are
+\[
+ \gamma z_1+\delta z_2=(x-g)z+N'z,\qquad
+ \gamma N'z_1+\delta N'z_2=(x-g)N'z.
+\]
+The scalar equation \(p=0\) now gives \(\gamma(x-g)P+\delta(v_5-\xi P)=(x-g)P+JP\),
 the derivative of \((x-g)JP\). Applying \(N'\) to the vector
 identity and using \(Kz=0\) gives the corresponding head equation.
 Together they yield
@@ -1214,6 +1216,206 @@ identity restricts failure to 1 or \(g\). But \(z\)
 always vanishes at 1, and a repeat of \(g\) is
 excluded by the same proper-root resultant.
 
+## The second endpoint must also follow the sixth debut
+
+Keep the same first/second placement and no-proper-clean
+assumption, with the second endpoint now after the fifth.
+The off-endpoint \(b,c,d\) checks of the preceding cut
+give \(y=BP-\Omega\) matched through \(d\) and refunded
+\(Ky=0\); no earlier repeat can fail. The nonzero affine
+lower match \(A_*\) makes the distinct fifth \(g\) the
+first mismatch of \(y\), with zero diagonal. Use the
+shared pair \(y_1,y_2\), and put \(z=N'y\), \(U=JP\),
+\(V=J[xP]\). The shared vector identities give
+\(z=(\gamma-1)y_1+\delta y_2\) and
+\(\gamma N'y_1+\delta N'y_2=(x-g)z\). In particular
+\(Kz=K(xy)=0\).
+
+At a first paired failure repeating \(b,c,d\), the old
+and failing base/head pairs are independent (a failure
+there is a mismatch of \(y\)). The shared outputs give
+\(z=0\) at both rows, hence \(U=L_P=0\). At \(d\) this
+contradicts the lower match. At \(b\), the individual
+\(y_1\) zero primitive gives \(V(b)=0\), contradicting
+the positive-quartic check where \(L_P(b)=0\).
+At \(c\) the only possibility is \(I=0\); the paid
+scalar sextic \(B(x-g)v_5=(x-g)y_2+\xi y_1\) then
+has ideal \(J[x^2p_4](c)\ne0\), against the two zero reads.
+
+**The fifth repeat.** If the first paired failure repeats
+\(g\), the two incompatible reads of \(y_1,xy_1\) yield
+\(J^2P(g)=J^3P(g)=0\), and the two reads of \(y_2\)
+give \(Q(g)-\xi L_P(g)=0\). The incompatible off-endpoint
+repeat forces the proper Lobatto equation \(D_L(g)=0\).
+Write
+\[
+ A_2=60D\,J^2p_4(g)/g^3,\quad A_3=840D\,J^3p_4(g)/g^4,\qquad
+ B_2=120J^2F(g)/g^4,\quad B_3=2520J^3F(g)/g^5 .
+\]
+The nested moments give
+\(\kappa A_2=-DgB_2/2,\ \kappa A_3=-DgB_3/3\).
+Their \(b\)-eliminant \(2A_2B_3-3B_2A_3\) has degree
+four and leading coefficient \(-7(3g^2-10g+15)\),
+a unit in the degree-six proper-clock field modulo 103.
+As in the earlier fifth-repeat probe, the entire
+degree-six by degree-four residue quotient is used.
+
+Use \(\kappa=-DgB_2/(2A_2)\), \(d=\kappa L_P(0)/A_*'\),
+and \(\xi=-L_P(g)/A_*'\). The genuine fit \(Q\) here
+uses \(b,c,d\): set \(R=(x-b)(x-c)\) and
+\(q_0=(Jv_5/F)\bmod R\). Its necessary cleared head zero is
+\[
+ P(d)R(d)\bigl(q_0(g)-\xi L_P(g)\bigr)
+ +\bigl(Jv_5(d)-P(d)q_0(d)\bigr)R(g)=0 .
+\]
+The replay verifies that all used denominators and the
+displayed expression are units in the whole residue
+quotient, without inverting \(P(d)R(d)\) there.
+Since the two monic equations make \(g,b\) integral at
+the prime, any physical solution would reduce in a
+nonzero quotient of this bank. The unit excludes it.
+
+**An endpoint failure.** If a second endpoint matched both
+quintics before their first failure, it would be compatible
+and the independent top pairs would kill the two endpoint
+coefficients. A first failure must occur by the sixth
+distinct weighted debut. With the old repeats excluded,
+a second endpoint before that debut must itself be the
+first failure. At that row \(y\ne0\) (because \(v_5(1)=0\)
+and \(1\ne g\)), but the shared outputs force \(z=0\).
+The two independent quartic endpoint reads then give
+\(U(1)=L_P(1)=0\). This is precisely the singular scalar
+parameter in the preceding cut. The input \(z\) is now
+matched through the second endpoint: it is already a
+linear combination of the matched pair on the strict
+prefix, and zero on the failing row itself.
+
+The same middle-cut pseudo-remainder proves
+\(M U-L_P V\ne0\); its roots from \(b,c,d,g\), the double
+anchor and the endpoint exhaust degree seven. A new
+matched \(z,N'z\) at the sixth would give another root,
+using \(N'(xy)=xz-N'z\). At its first failure by the
+sixth, the mixed sextic \((x-1)(x-g)y\) is zero on the
+strict prefix: it vanishes at \(1,g\), and at \(b,c,d\)
+a matched \(z\) preserves \(y=0\) by
+\(U(r)=P(r)L_P(r)\), \(L_P(r)\ne0\). Reflected zero
+and off-endpoint weight-zero rows are silent.
+The double-advance identity restricts the failing clock
+to 1 or \(g\), since the genuinely borrowed zero
+diagonal pays the sextic and \(N'z,N'(xz)\).
+The lower fit \(z\) is identically zero at 1, and an
+incompatible \(g\) repeat would give the two nested
+zeros excluded by the preceding cut's singular
+proper-Lobatto resultant. This excludes a second
+endpoint before the sixth distinct weighted debut.
+
+## A genuinely new sixth cannot fail in the first/second placement
+
+The early endpoint can no longer occur through the
+sixth debut, and the paired inputs must first fail
+by that debut. All earlier incompatible repeats
+have been excluded, so suppose their first failure
+is a genuinely new sixth \(h\). In the literal clock
+the five actual off-endpoint labels are \(b,c,d,g,h\),
+not the first pair and the three new labels.
+Let \(U=JP,V=J[xP]\). The shared transferred reads
+give \(U=uL_P,\ Jv_5=uQ,\ V=uM\) at all five.
+The paid clock multiples also give cubic fits of
+\(J[x^2P]/u\) and \(J[xv_5]/u\) there.
+
+### Coprime cubic test on the actual five-label hull
+
+Put \(j=U/x^2\) and first suppose \(\gcd(L_P,j)=1\).
+Since \(p_4(1)=0\), the old identity for \(U-L_PF\)
+gives \(L_P(1)\ne0\) and \(U(1)\ne0\) at the actual
+endpoint. Its two true zero reads of \(Bv_5,xy\)
+make \(D_Q(1),D_M(1)\) proportional, up to a nonzero
+common factor, to \(\alpha,-(k_0\alpha+\beta)\).
+Thus the shared dependence selects a nonzero \(D_Q\)
+when \(\gamma\ne0\), and a nonzero \(D_M\) otherwise.
+After removing \(x^2\), that minor is a nonzero
+constant times \((x-b)(x-c)(x-d)(x-g)(x-h)\); the
+sextic minor is an affine multiple of the same hull.
+As in the third-endpoint proof this makes the
+remainders of \(i_0,xi_0,i_1\) dependent modulo \(j\),
+where \(i_0=Jv_5/x^2\) or \(V/x^2\) according to the
+selected minor, and \(i_1=J[x^2P]/x^2\).
+
+Now normalize the **arithmetic** third clock by \(X=x/c\).
+Scale \(F,P,p_4,u\) by \(c^{-4}\), \(v_5\) by \(c^{-5}\),
+\(L_P\) by \(c^{-1}\) and the quadratic and cubic head
+fits by \(c^{-2}\) and \(c^{-3}\), evaluating at \(cX\).
+Integration from zero preserves all the scalar identities,
+also when \(c<0\). The three true old fits have clocks
+\(b/c,1,d/c\), and the physical endpoint is \(1/c\).
+The normalized **scalar first pair** \(1/c,b/c\) has
+sum \(w=(1+b)/c\) and product \(t=b/c^2\), with
+\(w^2-6t+wt=0\) by the formula for \(c\). The scalar
+coefficients of the published generic checker are
+therefore exactly the normalized coefficients with
+\(S=w\). The first-pair quadratic used by that checker
+defines the scalar primitives only; it does not replace
+the actual five-label hull already canceled.
+
+The normalized affine slope is \(-Z/[10(2w-3)]\),
+\(Z=(4\kappa+1)(3(w-2)\kappa+w)\ne0\).
+We have \(w\ne0,6\) and \(2w-3\ne0\) (otherwise
+one first-pair root would equal the normalized
+third, 1). The factor \(\Delta=w+6(w-1)\kappa\)
+is nonzero because \(d/c-1=(\kappa-1)\Delta/Z\ne0\).
+The additional factor in the \(Jv_5\) determinant
+is proportional to \(\gamma\) and used only when
+\(\gamma\ne0\). The other guards are unchanged.
+Thus the published pseudo-remainder determinant
+is nonzero, a contradiction. This scalar transfer
+does not require \(w\ne1\).
+
+### Shared-root multiplicity and the true singular fit
+
+Since \(j-L_PF/x^2=K_0(x-1)(x-b)(x-c)\), a shared
+root is at \(1,b\) or \(c\); \(L_P\) is nonzero by
+its value at \(d\). If it is the actual endpoint 1,
+the middle singular pseudo-remainder check makes
+\(D_M\ne0\), yet \(U(1)=L_P(1)=0\) adds an eighth
+root counted with multiplicity to that minor.
+If it is \(c\), then \(I=0,\ c=1+b\) and the scalar
+third-clock normalization has \(w=1\). The resonant
+third scalar moment identities give
+\(U(c)=V(c)=Jv_5(c)=0\), so the true off-endpoint
+fits give \(Q(c)=M(c)=0\). Both minors are at least
+double at \(c\). At least one is nonzero by the
+first endpoint detection (\(L_P(1)\ne0\)), so the
+eighth multiplicity is again impossible.
+
+For the remaining shared root, scale by that old
+off-endpoint first-pair label, now named 1; the
+physical endpoint in this variable is \(b\).
+The published singular scalar formulas still apply,
+since \(L_P(1)=0\) at a first-pair root. But the
+genuine old interpolation is now at \(1,c,d\), with
+head ratios \(F(1),F(c),P(d)\). The endpoint reads
+detect a nonzero canonical minor \(D_Q+D_M/k_0\)
+as before. Divide by \(x^2(x-1)(x-c)(x-d)\) to get
+the genuine quadratic with distinct new roots
+\(g,h\). The same cubic-fit remainder test for
+\(x^2P,xv_5\) applies using the true old hull.
+Its two exact numerators have gcd equal to the
+earlier singular guard product times
+\((b^2-3b+1)(5b^2-14b+5)\), up to constants.
+All earlier guards remain in force. Of the new
+factors, \(b^2-3b+1\) divides the guarded numerator
+of \(P(d)\), and
+\[
+ F(c)=\frac{c^2 b(b-2)(2b-1)(5b^2-14b+5)}{12D^2}
+\]
+is nonzero on the live third row. This eliminates
+the last singular case.
+
+The required first paired failure has no possible
+clock. Together with the pure, third and fourth
+cuts this exhausts the stated actual no-proper-clean
+origin chart.
+
 ## Exact replays
 
 For the shared and pure arithmetic, run:
@@ -1250,6 +1452,15 @@ small exact nested-integral resultants:
 
     python3 -B live_third.py early-second
     python3 -B live_third.py second-between
+    python3 -B live_third.py delayed-repeat-g
+
+The delayed-repeat-g mode drives the same proper-Lobatto
+head-fit check with the actual old off-endpoint labels \(b,c,d\).
+The new-sixth generic cut uses the same generic replay above;
+its remaining off-endpoint shared root changes the three old
+labels in the singular replay:
+
+    python3 -B live_third.py early-off-endpoint-singular
 
 The repeat-ab and repeat-g checks use complete, integral
 degree-six clock quotients at prime 103, not samples of

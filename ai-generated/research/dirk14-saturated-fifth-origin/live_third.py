@@ -70,6 +70,17 @@ def finite_bank(K,f):
     return Ael,inv,ad,sc,ml,rm,ev,JJ
 
 
+def cleared_repeat_head(F, P, V, R, d, g, xi, lp, rm, ml, ev):
+    """Clear P(d) R(d) in the true quadratic head fit at a clock repeat."""
+    u, v = rm(F, R)
+    S, T = -R[1], R[0]
+    norm = u*u+S*u*v+T*v*v
+    q0 = rm(ml([(u+S*v)/norm, -v/norm], V), R)
+    ud = ev(P, d)
+    return (ud*ev(R, d)*(ev(q0, g)-xi*lp) +
+            (ev(V, d)-ud*ev(q0, d))*ev(R, g))
+
+
 def repeat_g():
     x,w,g,k=s.symbols('x w g k')
     K=Extension(lobatto(g,103)); G=K.generator
@@ -94,15 +105,9 @@ def repeat_g():
     D0=10*kk*(2*ss-3)-2*kk*(kk-1)*(15-9*ss)
     dd=-D0/D1
     V=JJ(ml([-dd,Ael(1)],p4))
-    fa,fb=rm(F,r)   # fa+fb*x
-    n=fa*fa+ss*fa*fb+T0*fb*fb
-    iF=[(fa+ss*fb)/n,-fb/n]
-    q0=rm(ml(iF,V),r)
     Lp=gg-1+(kk-1)*(6*(ss-2)*gg+15-9*ss)/(5*(2*ss-3))
     xi=-10*(2*ss-3)*Lp/D1
-    ud=ev(P,dd)
-    test=ud*ev(r,dd)*(ev(q0,gg)-xi*Lp)+(ev(V,dd)-ud*ev(q0,dd))*ev(r,gg)
-    assert inv(test.p)
+    assert inv(cleared_repeat_head(F,P,V,r,dd,gg,xi,Lp,rm,ml,ev).p)
 
 
 def repeat_ab():
@@ -218,7 +223,7 @@ def generic():
     assert det(prem(y),prem([A.zero]+y),prem(u))==364500*common
 
 
-def singular():
+def singular(endpoint_is_b=False):
     x,b=s.symbols('x b')
     K=s.QQ.frac_field(b)
     p=lambda f:s.Poly(f,x,domain=K)
@@ -250,18 +255,18 @@ def singular():
     assert eq(U,-2*b**3*(b-2)*(b+1)**2*(2*b-1)*(5*b-2)**3*(b*b-3*b+1)*
               (b*b+2*b-1)*A/(3*(3*b-1)**4*J**3))
     v=p(x-d)*p4
-    Pi=p((x-1)*(x-b))
+    r2=c if endpoint_is_b else b
+    Pi=p((x-1)*(x-r2))
     hull=X*X*Pi*p(x-d)
     JP=P.integrate()
 
-    bb=K.gens[0]
     dd=K.convert(d)
     def ev(P,t):
         return P.rep.eval(K.convert(t))
-    f1,fb,ud,rdd=ev(F,1),ev(F,bb),ev(P,dd),ev(Pi,dd)
+    f1,f2,ud,rdd=ev(F,1),ev(F,r2),ev(P,dd),ev(Pi,dd)
     def fit(I):
-        q,r=ev(I,1)/f1,ev(I,bb)/fb
-        A0=p(1).mul_ground(q)+p(x-1).mul_ground((r-q)/(bb-1))
+        q,r=ev(I,1)/f1,ev(I,r2)/f2
+        A0=p(1).mul_ground(q)+p(x-1).mul_ground((r-q)/(K.convert(r2)-1))
         return A0+Pi.mul_ground((ev(I,dd)/ud-ev(A0,dd))/rdd)
     I0=(v-(X*P).mul_ground(1/k0)).integrate()
     H=(fit(I0)*JP-LP*I0).exquo(hull)
@@ -274,6 +279,10 @@ def singular():
         terms.append(s.Poly(num.as_expr(),b,domain=s.QQ))
     gcd=s.gcd(*terms).monic()
     guard_product=b**4*(b-1)*(b+1)**3*(2*b-1)**2*(3*b-1)*(5*b-2)*(b*b+2*b-1)*C**2
+    if endpoint_is_b:
+        Pstar=5*b*b-14*b+5
+        assert eq(F.eval(c),c*c*b*(b-2)*(2*b-1)*Pstar/(12*D*D))
+        guard_product *= (b*b-3*b+1)*Pstar
     assert gcd==s.Poly(guard_product,b,domain=s.QQ).monic()
 
 
@@ -345,10 +354,46 @@ def second_between():
     assert res.degree() == 19 and s.gcd(res, lobatto(x)).degree() == 0
 
 
+def delayed_repeat_g():
+    b, x, D, _, F, dp4, _ = early_pair_polys()
+    g = s.Symbol('g')
+    A2, A3 = (f.subs(x, g) for f in nested_bank(dp4, x))
+    B2, B3 = (s.cancel(k*f.subs(x, g)/g)
+              for k, f in zip((2, 3), nested_bank(F, x)))
+    f = s.Poly(2*A2*B3-3*B2*A3, b)
+    assert f.degree() == 4
+    assert s.expand(f.LC()+7*(3*g*g-10*g+15)) == 0
+    K = Extension(lobatto(g, 103))
+    bp = lambda p: s.Poly(p, b, domain=K)
+    Ael, inv, ad, sc, ml, rm, ev, JJ = finite_bank(K, bp(f.as_expr()))
+    a, bb, D0, gg, b0 = (Ael(bp(p)) for p in (A2, B2, D, g, b))
+    X = (b0-2)*(2*b0-1)
+    Y = b0*(b0+1)
+    Z = 3*b0*b0-7*b0+3
+    k = -D0*gg*bb/(2*a)
+    c = -Y/D0
+    m = 6*(b0-1)*(b0-1)/(5*X)
+    eta = D0/(10*X)
+    Lp = lambda t: t-c+(k-1)*(m*t+3*Y*Z/(5*X*D0))
+    Ast = (k-1)*eta-k*(1+(k-1)*m)
+    d = k*Lp(Ael(0))/Ast
+    xi = -Lp(gg)/Ast
+    one = Ael(1)
+    p3 = [Ael(0), b0, -(1+b0), one]
+    p4 = ml([-c, one], p3)
+    F = JJ(p3)
+    P = ad(F, sc(p4, k))
+    V = JJ(ml([-d, one], p4))
+    R = ml([-b0, one], [-c, one])
+    assert inv(cleared_repeat_head(F,P,V,R,d,gg,xi,Lp(gg),rm,ml,ev).p)
+
+
 if __name__=='__main__':
     branch=sys.argv[1]
     {'repeat-ab':repeat_ab, 'repeat-d':repeat_d, 'repeat-g':repeat_g,
      'generic':generic, 'singular':singular, 'resonant':resonant,
-     'early-second':early_second, 'second-between':second_between}[branch]()
-    label = 'Origin endpoint arithmetic:' if branch in {'early-second', 'second-between'} else 'Live-head third closure:'
+     'early-second':early_second, 'second-between':second_between,
+     'delayed-repeat-g':delayed_repeat_g,
+     'early-off-endpoint-singular':lambda:singular(endpoint_is_b=True)}[branch]()
+    label = 'Origin endpoint arithmetic:' if branch in {'early-second', 'second-between', 'delayed-repeat-g', 'early-off-endpoint-singular'} else 'Live-head third closure:'
     print(label,branch,'PASS')

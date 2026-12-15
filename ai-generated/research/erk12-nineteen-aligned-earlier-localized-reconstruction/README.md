@@ -473,3 +473,57 @@ quadrature and true grade-four second mark are not supplied.
 The cases \(d_j=0\), \(BF_5=0\), other adjoint flags or forward ranks,
 and nonalignment are not excluded here. No unrestricted stage
 endpoint changes.
+
+## 10. The dirty raw pole has at most twelve nonzero pools
+
+Keep §8 (\(d_j\ne0\), \(BF_5\ne0\), and \(F_3\not\subset U\)).
+If there were thirteen nonzero \(h\)-pools, §8 would force
+exactly twelve living nonzero adjusted \(f\)-reads and one
+exceptional nonzero pool at a root of \(PR\). There are two or
+three raw slots. At the exceptional clock a living \(h\)-active
+peer must have \(f_i=0\) by \(Bf=hPR\) on living slots. It then
+has \(S(Y_i)=0\) by the adjusted fit \(h\odot f=hS(Y)\), so it
+is an ineffective clean slot of the \(\varphi(X)=S(1-X)\) rule.
+
+With two raw slots the raw \(h\)-pool is zero everywhere:
+both raws are \(\sigma\)-supported and the relation
+\(h\odot d=\mu\sigma\) makes \(h\) proportional to \(\sigma\)
+on them. Thus there is a living ineffective clean slot,
+among exactly five physical clean slots including both endpoints.
+The [cubic clean-slot tests](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting)
+require at least three effective nodes. With exactly three,
+both endpoints are ineffective and must each occupy only one
+physical slot (otherwise too few slots supply the three nodes).
+Then \(\varphi=X(X-1)\psi\), and the signed test \(H_3^2\psi\)
+with their three-node hull is impossible. Thus exactly four
+nodes are effective. Any missing endpoint is the sole extra
+ineffective slot and is a root of \(\varphi\), so the four-node
+hull times \(P_4\) gives the fixed \(D_5/132\) after removing
+both endpoint factors. The first nonzero effective receiver is
+an actual \(E_6\) axis (\(h=\sigma=0\)). The grade-four input
+\(C(\varphi(c)-f)\) clears earlier living fits, the origin and
+the sole ineffective slot (a root of \(\varphi\)); both raws
+also fit by §8. The shared monic quartic veto contradicts this read.
+
+With three raws all four physical clean slots must be effective.
+Otherwise three effective nodes exclude the terminal by the endpoint
+test. If \(\varphi(1)=0\), the test \(H_3^2\psi\) with
+\(\varphi=(X-1)\psi\) has strict sign; otherwise a cancellation
+at 1 takes two slots, leaving too few effective nodes. Hence
+the exceptional nonzero pool is entirely raw. The \(\sigma\)-supported
+raw peers have \(h\) proportional to \(\sigma\) and zero pool,
+so there must be exactly two of them and the extra raw has
+nonzero \(h\). If \(r=4\), \(Bw=hP+\tau\sigma\) on raw slots
+with \(P\) constant nonzero forbids that extra read. If \(r=3\),
+the raw restrictions of \(h,\sigma\) are independent on three
+slots, so \(E_6\cap\ker B\) has rank at most one, though it
+contains the rank-two \(U\). This is also impossible. Thus the
+number of nonzero pools is **eleven or twelve**, without
+assuming the origin is living or specifying the head dimension.
+
+Independently, the rank-thirteen \(E_6\) restriction to 1–13 in
+§5 gives rank twelve on 1–12. The [same one-spill prefix
+argument](../erk12-nineteen-five-pure-localized-spill/README.md#5-a-physical-prefix-sees-every-pure-in-the-aligned-genuine-spill-case)
+then makes \(F_6\) inject into 1–12, so a raw \(h,\sigma\)-silent
+slot must be by physical 12. This does not exclude a living
+nonunit slot at 13.

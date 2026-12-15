@@ -549,16 +549,15 @@ restriction on the clocks, their ordering, or their repetitions is
 needed. This is a different hypothesis from the clock caps.
 
 The [native endpoint audit](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean)
-now checks the bound for a **zero first row** or cleared \(C(2)\),
+checks the bound for **any literal zero row** or cleared \(C(2)\),
 with at most 78 zero diagonals over a field or 78 nonunit diagonals
 over a nonzero commutative unital ring. The native fork family consists
 of one root join of two word trees followed by unary roots and leaf
 attachments. The full tree-shape hypothesis above includes these tests.
-Relabelling an arbitrary zero row to the first position is still a
-written step.
 
-Move the zero row first by simultaneously permuting the stages and
-output weights. This preserves lower triangularity: the zero row has
+The [certified relabelling](../lean/RKCert/ReviewedNative/Chronological/ForkZeroRow.lean)
+moves the zero row first while keeping all other stages in order and
+permutes the output weights with the stages. This preserves lower triangularity: the zero row has
 no dependencies, and every row originally before it has zero in its
 column. The forward-heavy critical pairs are now paid by the leading
 anchor argument above. It remains to pay a reverse-heavy pair, with

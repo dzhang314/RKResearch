@@ -1,6 +1,6 @@
 module
 
-import RKCert.ReviewedNative.Chronological.ComplementaryPath
+import RKCert.ReviewedNative.Chronological.ForkZeroRow
 
 open RKResearch.Certified.Graded Chronological
 
@@ -117,3 +117,28 @@ private theorem order256_nonunit78_C2_fork {R : Type*} [CommRing R] [Nontrivial 
 #print axioms order256_z78_zero_first_row_fork
 #print axioms order256_nonunit78_zero_first_row_fork
 #print axioms order256_nonunit78_C2_fork
+
+private theorem order256_z78_zero_row_fork {K : Type*} [Field K] {s : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} {o : Fin s}
+    (ho : HasACWordOrder 256 A b) (fork : HasACWordForkOrder 196 A b)
+    (ha : A.IsLowerTriangular) (hz : (zeroDiagonalSites A Finset.univ).card ≤ 78)
+    (zeroRow : ∀ j, A o j = 0) :
+    3828 ≤ s :=
+  ho.dirk_stages_of_fork_complementary_path_of_zero_row fork ha (by decide) hz zeroRow
+    (by decide) endpointTailReceipt
+
+private theorem order256_nonunit78_zero_row_fork {R : Type*} [CommRing R] [Nontrivial R]
+    {s : ℕ} {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R} {o : Fin s}
+    (ho : HasACWordOrder 256 A b) (fork : HasACWordForkOrder 196 A b)
+    (ha : A.IsLowerTriangular) (S : Finset (Fin s))
+    (units : ∀ i ∉ S, IsUnit (A i i)) (hz : S.card ≤ 78) (zeroRow : ∀ j, A o j = 0) :
+    3828 ≤ s :=
+  ho.dirk_stages_of_fork_complementary_path_of_zero_row_ring fork ha (by decide) S units hz
+    zeroRow (by decide) endpointTailReceipt
+
+#check @HasACWordOrder.dirk_stages_of_fork_complementary_path_of_zero_row
+#check @HasACWordOrder.dirk_stages_of_fork_complementary_path_of_zero_row_ring
+#print axioms HasACWordOrder.dirk_stages_of_fork_complementary_path_of_zero_row
+#print axioms HasACWordOrder.dirk_stages_of_fork_complementary_path_of_zero_row_ring
+#print axioms order256_z78_zero_row_fork
+#print axioms order256_nonunit78_zero_row_fork

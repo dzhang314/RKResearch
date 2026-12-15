@@ -142,3 +142,45 @@
 '_private.AuditEndpointComplementaryPath.0.order256_nonunit78_C2_fork' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+@HasACWordOrder.dirk_stages_of_fork_complementary_path_of_zero_row : ∀ {K : Type u_1} [inst : Field K] {s p q z : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    HasACWordForkOrder q A b →
+      A.IsLowerTriangular →
+        4 ≤ p →
+          (zeroDiagonalSites A Finset.univ).card ≤ z →
+            ∀ {o : Fin s},
+              (∀ (j : Fin s), A o j = 0) →
+                ∀ {forwardMin reverseMin : ℕ},
+                  2 * p ≤ q + 3 * reverseMin + 1 →
+                    ∀ {moves : List DirkChargeMove} {g : ℕ},
+                      endpointTailComplementaryPathCredit p z forwardMin reverseMin moves 2 ((p - 1) / 2) = some g →
+                        (p - 1) / 2 + 2 + g ≤ s
+@HasACWordOrder.dirk_stages_of_fork_complementary_path_of_zero_row_ring : ∀ {R : Type u_1} [inst : CommRing R]
+  [Nontrivial R] {s p q z : ℕ} {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R},
+  HasACWordOrder p A b →
+    HasACWordForkOrder q A b →
+      A.IsLowerTriangular →
+        4 ≤ p →
+          ∀ (S : Finset (Fin s)),
+            (∀ i ∉ S, IsUnit (A i i)) →
+              S.card ≤ z →
+                ∀ {o : Fin s},
+                  (∀ (j : Fin s), A o j = 0) →
+                    ∀ {forwardMin reverseMin : ℕ},
+                      2 * p ≤ q + 3 * reverseMin + 1 →
+                        ∀ {moves : List DirkChargeMove} {g : ℕ},
+                          endpointTailComplementaryPathCredit p z forwardMin reverseMin moves 2 ((p - 1) / 2) = some g →
+                            (p - 1) / 2 + 2 + g ≤ s
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stages_of_fork_complementary_path_of_zero_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stages_of_fork_complementary_path_of_zero_row_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditEndpointComplementaryPath.0.order256_z78_zero_row_fork' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditEndpointComplementaryPath.0.order256_nonunit78_zero_row_fork' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

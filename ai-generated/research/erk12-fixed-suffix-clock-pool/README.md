@@ -1,7 +1,8 @@
 # A cubic-rank obstruction for one fixed real ERK12 suffix
 
 **Result.** The fixed physical suffix described below cannot extend
-to a real order-twelve, width-nineteen tableau with \(f_3=3\).
+to a real order-twelve, width-nineteen tableau with \(f_3=3\)
+or \(f_4=3\).
 Every genuine completion in the indicated chart makes all living
 rows off the repeated omitted clock exact through grade three.
 Neither the seven-row word class nor the unrestricted nineteen-stage
@@ -302,3 +303,178 @@ at grade four. Hence only a single dirty label remains at \(f_4=3\).
 
 Run `python3 -B quartic_rank_three.py`. It reuses the existing
 fixture and generates no new tableau.
+
+## The remaining single-dirty quartic-rank-three case is impossible
+
+The preceding reduction leaves one dirty clock \(\theta=c_2\)
+if \(f_4=3\). Here \(c_2\ne0\), since otherwise row 2 duplicates
+the zero first row. Put \(u=Ad\) and retain \(v=Q-p(c)\);
+a row is **core-clean** if both \(d,u\) vanish there.
+We exclude this case only for the fixed real physical suffix.
+
+### An invariant four-dimensional two-layer core
+
+The nonzero \(d\) has one constant amplitude \(d_2=-\theta^2/2\)
+on its dirty support, as proved above. Row 3 cannot be dirty at
+\(\theta\) or clean at zero: \(Ac=0\) in either case would kill
+\(A_{32}\) and make it a literal duplicate. Thus \(s=c_3\ne0\),
+\(d_3=0\), and \(u_3=-\theta s^2/4\ne0\).
+Consequently \(F_3=\langle d,u\rangle\) and
+\(F_4=\langle d,u,Cu\rangle\) by the grade-four invariant debit.
+That debit also makes \(F_4\) noninvariant, so
+\(U=d\mathbb R+uP_2(c)\) has rank four in \(F_5\).
+At living off-\(t\) rows 13 and 14, \(U\) vanishes by
+\(BF_3\subseteq K\), whereas \(v\) is nonzero at both (distinct)
+clocks. Thus \(F_5=U+\mathbb Rv\), and \(U\) is invariant:
+otherwise \(U+CU\) would give five dimensions in \(F_5+CF_5\)
+and \(v,Cv\) would add two, contradicting the rank-six spread.
+
+There is just one more dimension in \(F_6\). It is supplied by
+\(g=G-Jp(c)/\delta\), where \(J\) is primitive from zero:
+at living off-\(t\) row 12, \(U,v,Cv\) vanish and
+\(g_{12}=-231/256\ne0\). Thus \(F_6=U+vP_1(c)+\mathbb Rg\).
+The true product \(du\in F_5\) lies in \(U\) by its zero coordinate
+at row 14. The true square \(u^2\in F_6\) also lies in \(U\):
+the coordinate at 12 removes \(g\) and the coordinates at 13 and 14 remove the
+affine \(v\)-factor. On every clock this makes all nonzero
+\(u\)-values on quadratically clean rows equal. Moreover \(du\)
+is supported at \(\theta\), so in \(U\) it is a combination of
+\(d\) and the \(\theta\)-piece of \(u\). Row 2 removes the
+\(d\)-coefficient. Thus if \(du\ne0\), no quadratically clean
+row at \(\theta\) can have \(u\ne0\).
+
+### The first two nonzero core-clean clocks
+
+The low actual primitives here are those in the
+[first-six calculation](../erk12-nineteen-nonneutral-four-three-first-six/README.md#1-the-actual-primitive-inlet-and-physical-fourth-row):
+\[
+ Ac^2=c^3/3+(2\theta/3)d+\beta u,\qquad
+ Ac^3=c^4/4+(\theta^2/2)d+L(c)u,\qquad
+ Au=\mu(C-sI)u,
+\]
+where \(\beta=(4s-6\theta)/(3\theta)\) and \(L\) is affine.
+These follow from \(F_3,F_4\) and the literal first rows.
+Before making any disjointness assumption, a dirty row 4
+would be a duplicate of row 2: its quadratic and cubic
+primitive reads reduce to
+\(\theta A_{42}+s A_{43}=0\) and
+\(2s\theta A_{42}/3+s^2 A_{43}=0\).
+Nor can a clean row 4 have \(A_{43}=0\), which by these same
+two equations gives a duplicate of 1 or 3. Thus \(u_4\ne0\)
+from \(Au\), and with \(R=c_4/s\) the cited calculation gives
+\(R\ne0,1\), \(\Delta=3-2R\ne0\),
+\(u_4/u_3=R^2\Delta\) and \(\mu=1/\Delta\).
+
+A dirty row 5 with \(u_5=0\) would again duplicate row 2.
+For a dirty row 5 with \(W=u_5/u_3\ne0\), put \(S=\theta/s\).
+Use the same four primitive equations of the cited proof,
+but the nominal quadratic, cubic and quartic contributions
+at the dirty row cancel against its \(d\)-terms. In the notation
+\(Y=A_{53}/s,\ Z=c_4A_{54}/s^2\), the resulting first two
+equations give \(Y+Z=-W/2,\ (R-1)Z=W/6\).
+The \(Au\) equation then gives
+\((S-1)/\Delta=-(R+1)/3\).
+The quartic equation is \(Y+R^2 Z=W M(S)\), with the same
+already calibrated \(M(S)=-1/4-(R-1)(S-1)/(4\Delta)\).
+It now states \((R-2)/6=(R^2-4)/12\), so \(R=2\) and
+\(S=2\). Thus row 4 would be clean with \(u_4\ne0\) at the
+same \(\theta\) where \(d_5u_5\ne0\), contrary to the
+one-clock product relation above. Row 5 is therefore clean.
+The cited clean-row equations give
+\(c_4=c_5=2s,\ u_4=-4u_3,\ u_5\ne u_4\), and
+\(Au=(sI-C)u\). The clean square restriction at this repeated
+clock then gives \(u_5=0\).
+
+For a hypothetical dirty row 6 with \(u_6\ne0\), use \(S=\theta/s\),
+\(W=u_6/u_3\), and \(Z=2(A_{64}+A_{65})/s\) in the same
+cubic and quartic equations. Now \(Y+Z=-W/2,\ Z=W/6\), so
+\(0=Y+4Z=W(S-2)/4\). Again \(\theta=2s\) is impossible when
+\(du\ne0\). The dirty case with \(u_6=0\) duplicates row 2
+by the quadratic, cubic and \(Au\) reads (the two \(2s\)-peers
+have different \(u\)-values). Thus row 6 is clean. The
+[cited sixth-row calculation](../erk12-nineteen-nonneutral-four-three-first-six/README.md#3-a-pure-fifth-grade-accessory-and-the-sixth-row-advance)
+then gives \(r=c_6/s\notin\{0,1,2\}\) and
+\(u_6/u_3=r^2(2-r)\ne0\). For its repeated-\(2s\) veto the
+true square in \(U\) used here already provides the requisite
+two amplitudes \(0,u_4\).
+
+The three \(u\)-labels \(s,2s,rs\) already contribute three
+localized lines of \(U\) independent of \(d\), by their nonzero
+clean reads. If \(du\ne0\), its label \(\theta\) is different
+from all three, and \(u_\theta\) is independent of \(d\) by
+its zero coordinate at row 2, exceeding rank four. Hence \(du=0\).
+It follows that \(U\) is the sum of four disjoint indicator
+lines: one \(d\)-block and three constant-amplitude \(u\)-blocks.
+
+The restriction of \(E_4\) to the first six rows is onto:
+scalar cubics separate clocks \(0,s,2s,rs\), \(u\) separates
+4 from 5, and \(d\) separates row 2. Any matched row 7
+(same clock and same indicator profile as an old row) would
+read identically on \(A E_4\): their primitive models, \(U\)
+reads, and \(v=-p(c)\) agree. The padded incoming rows would
+then be identical. Thus row 7 is a new nonzero core-clean
+row, not at \(2s\).
+
+To identify it, use \(X=c/s\) and the normalized primitive
+\(A/s\). Form the two scalar
+polynomials
+\[
+ P_1=X(X-2)(X-1)(X-r),\qquad P_2=X(X-2)[r-(r-1)X].
+\]
+For each \(i\), the actual grade-four input
+\(P_i(X)-P_i(\theta/s)d/d_2+P_i(1)(X-2)u/u_3\)
+vanishes on rows 1–6 by the established inlet.
+At the two core-clean rows 5,7 its advance is zero and the
+scalar primitive discrepancy is proportional to \(v\).
+Direct integration gives \(JP_2(2)=-4/3\ne0\) and
+\[
+ JP_2(2)JP_1(X)-JP_1(2)JP_2(X)
+                 =\tfrac4{15}X^2(X-2)^2(r-X).
+\]
+Thus row 7 has clock \(rs\), and its \(v\)-ratio to row 5 is
+\(JP_2(r)/JP_2(2)=r^3(3r^2-15r+20)/16\). Equivalently,
+for \(x=c_5=2s,\ y=c_7=rs\), the same polynomial \(B(x,y)\)
+from the four-dirty certificate must vanish.
+
+### The same residual test with a second possible fixed node
+
+The prefix \(E_5\) rank ten proved above depends only on the
+fixed suffix, not on the dirty count. Here it again restricts
+to degree-five polynomials and the invariant \(U\): \(v=-p(c)\)
+on rows 1–11. Its four indicator blocks must already have
+appeared, and at least six distinct core-clean physical labels
+have appeared (at most seven core-clean rows), including 0.
+The ordinary output kills each indicator, so the scalar
+quadrature is entirely on core-clean rows.
+
+At raw clock \(t\), the restriction of \(E_6\) consists of a
+constant and these indicator reads: \(v,Cv,g\) are all constant
+on that fibre since \(Q,G\) vanish there. It is an algebra.
+Thus multiplying a raw row in \(K\) by \(d\) or \(u\) stays
+in \(K\) (the product kills \(E_6\) and is clock-local).
+Using the two separate late pivots of \(\ell_2,\ell_2 A\), a
+core-clean late raw row therefore requires a core-clean earlier
+peer at \(t\), independently of that peer's weight.
+
+If an earlier core-clean label is \(t\), the preceding six/seven
+label modular certificate is unchanged: the factor \(X(X-t)\)
+kills either late raw contribution regardless of its status,
+and \(B(x,y)=0\) is the identical gate. Otherwise neither raw
+row is core-clean. Row 17 is already quadratically clean, so
+\(u_{17}\ne0\) and \(t\) is one of \(s,2s,rs\). The latter two
+are earlier core-clean at 5 and 7, so necessarily \(t=s\),
+and now \(x=2t\) is a known earlier core-clean label.
+
+In this last case subtract only late rows 12–16 and 19 from
+Lebesgue. The nodal polynomial of the earlier core-clean labels
+is \(X(X-2t)q\). At the same mod-19 place as above, the six-label
+quartic system has determinant 7 and next residual 11; the
+seven-label monic quintic system has determinant 1, with
+\(q=[13,13,13,18,17,1]\) (ascending coefficients).
+In the latter case \(y\ne0,x\) is a root of \(q\), with \(x=2t\)
+known. The multiplication determinant of
+\(x^5p(Y)-Y^3(6Y^2-15xY+10x^2)p(x)\) modulo \(q(Y)\) is
+4 modulo 19, excluding that root. The same monic-basis and
+local Cramer transfer as above applies. This excludes the
+remaining single-dirty case and hence \(f_4=3\) for this fixed
+suffix; the \(f_4=4\) alternative is not excluded.

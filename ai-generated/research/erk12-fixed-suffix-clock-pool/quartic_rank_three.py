@@ -87,3 +87,32 @@ for j in range(6):
         columns.append(col)
 assert solve(columns,[0]*36)[0]==3  # transposing leaves the determinant unchanged
 print("Six-label residual 8; seven-label pair determinant 3 (modulo 19).")
+
+# The single-dirty two-layer core: no earlier fully clean peer at t.
+Jp=w.primitive(w.p)
+assert G[0]-sum(q*w.c8[0]**j for j,q in enumerate(Jp))/w.delta == F(-231,256)
+fixed=[0,1,2,3,4,7]  # both repeated raw rows are core-dirty
+x_fixed=2*t%r
+assert x_fixed==15
+h2=[(pow(j+1,-1,r)-sum(weights[i]*pow(clocks[i],j,r) for i in fixed))%r
+    for j in range(12)]
+z2=[(h2[j+2]-x_fixed*h2[j+1])%r for j in range(10)]
+def fixed_nodal(n):
+    D,q=solve([[z2[i+j] for j in range(n)] for i in range(n)],[-z2[i+n] for i in range(n)])
+    return D,q+[1]
+D4,q4=fixed_nodal(4)
+assert D4==7 and sum(c*z2[j+4] for j,c in enumerate(q4))%r==11
+D5,q5=fixed_nodal(5)
+assert D5==1 and q5==[13,13,13,18,17,1]
+px=sum(c*pow(x_fixed,j,r) for j,c in enumerate(p))%r
+f=[pow(x_fixed,5,r)*c%r for c in p]
+for j,c in [(5,6),(4,-15*x_fixed),(3,10*x_fixed*x_fixed)]:
+    f[j]=(f[j]-c*px)%r
+ypowers=[[1,0,0,0,0]]
+for _ in range(9):
+    high=ypowers[-1][-1]
+    ypowers.append([(c-high*q)%r for c,q in zip([0]+ypowers[-1][:-1],q5)])
+columns=[[sum(c*ypowers[i+j][k] for j,c in enumerate(f))%r
+          for k in range(5)] for i in range(5)]
+assert solve(columns,[0]*5)[0]==4
+print("Two-layer fixed-node case: six-label residual 11, pair determinant 4 (modulo 19).")

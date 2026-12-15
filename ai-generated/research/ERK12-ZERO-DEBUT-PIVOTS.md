@@ -13,7 +13,9 @@ including the donor and shifted reads, is a consequence, not an
 additional hypothesis. There is no extra omitted-clock distinctness
 hypothesis, nor a prescribed clock for the first unscored or repeated
 debut. The [quadratic forward head](ERK12-QUADRATIC-HEAD-PIVOTS.md)
-uses the same normalization below. The \(f_4=3\) case is separate.
+uses the same normalization below. A separate
+[four-dirty pooled-zero restriction](#the-four-dirty-pooled-zero-branch)
+covers part of the \(f_4=3\) case.
 The unrestricted real interval remains **19–20**.
 
 Use genuine rooted grade (tree size minus one), numerical \(E_j\),
@@ -604,3 +606,99 @@ on the monic algebra is nonzero in characteristic zero. Hence
 scalar and head pivot orders for the stated affine invariant-third
 chart, at every debut and without an extra omitted-clock guard.
 It is a written proof, not a Lean certificate.
+
+## The four-dirty pooled-zero branch
+
+Keep the actual aligned invariant-third inlet above, but take
+\(f_4=3,\ \dim U=4\), exactly four physical dirty clocks
+(\(d_i\ne0\) on at least one stage of each), and zero clock pools
+of \(Bw\) for the genuine marker \(w=Q-p(c)\). This branch is
+impossible, including scored-repeat debuts and omitted-clock aliases.
+The nonzero pooled case is not excluded.
+
+Strict growth and four dirty clocks give \(F_3=dP_1(C)\) and
+\(F_4=dP_2(C)\). Since \(F_5/U\) has rank one and \(F_5+CF_5\)
+has rank six, \(CF_4\subset F_5\) forces \(F_4\subset U\).
+Consequently \(U=dP_3(C)\). The true square \(d^2\in F_4\)
+gives \(d_i=D(c_i)\) on dirty rows for a polynomial \(D\) of
+degree at most two. Thus \(U\) is spanned by the four disjoint
+literal dirty-part indicators. Also \(BU\subset K\), since
+\(Bd\in L_2\subset K\) and \(K\) is invariant.
+
+The [first-seven transfer](erk12-fixed-suffix-clock-pool/README.md#two-small-scalar-eliminations)
+through physical row 7 needs only these genuine forward rooms,
+four dirty labels and \(D(0)\ne0\), not its fixed suffix.
+For the intercept guard, if \(D(0)=0\), the clean-supported
+\(D(c)-d\) and its clock mark vanish strictly before the first
+nonzero clean clock \(\sigma\). Their primitive discrepancies
+are in \(F_3,F_4\), supported on dirt, so
+\(JD(\sigma)=J(XD)(\sigma)=0\); for \(D=X(r+sX)\) these two
+equations force \(D=0\). The transfer therefore gives distinct
+nonzero earlier clean clocks \(x=c_5,y=c_7\) with
+\[
+ p(x)\ne0,\qquad x^5p(y)-y^3(6y^2-15xy+10x^2)p(x)=0.       \tag{3}
+\]
+
+Since \(w=Q-p(c)\), zero \(Bw\)-pools restrict every nonzero
+ordinary pool to the seven global Lobatto nodes. Each pool
+there is nonzero: the paid test \(X(1-X)\) times the squared
+hull of the other four proper nodes isolates any proper node;
+\((1-X)D_5^2\) and \(XD_5^2\) isolate the endpoints.
+All these integrals are positive.
+
+Let \(\chi=1-\sum_\ell\chi_\ell\) denote the clean indicator,
+where \(\chi_\ell\) are the four dirty indicators. Its localizations
+are copied by \(S_R\), since they are in \(K^\perp\). The ordinary
+pool at a clock is the sum of \(\bar b_i\) over its retained clean
+coordinates: the dirty-phase weights project to zero by \(B\chi_\ell
+\in K\). A clean omitted row must have a clean retained peer on
+the same clock by copying the local \(\chi\). The five global nodes
+other than \(a_*,1\) therefore require clean peers through row 11:
+12,13 have clock \(a_*\), 19 has clock 1, 15,16 are not global
+nodes, and 14 either has zero projected weight at a fresh nonzero
+debut, or adds only the unit or one of the two score clocks.
+
+Each score clock also needs an early clean peer, since its ordinary
+pool is zero. If it has one late retained coordinate and that
+coordinate is clean, its nonzero \(\bar b_i\) forces an earlier
+clean peer. If it is dirty, its projected weight can only come
+from a clean omitted row, because the dirty weights project to
+zero. Copying \(\chi\) then forces the clean retained peer,
+necessarily earlier. At a scored repeat, the matched projected
+eigenrow \(\rho=e\) or \(f\) is localized there, with
+\(\rho_i=\beta_i\) at its first score and
+\(\rho_{14}=\beta_{14}-A_0g_{14}\), \(A_0\ne0\), by the
+first-\(g\) comparison. It kills \(\chi_R\), being projected from \(W\).
+If there is no earlier clean peer and both late positions are
+clean, the ordinary pool gives \(\beta_i+\beta_{14}=0\) while
+\(\rho_i+\rho_{14}=0\), impossible. If only \(i\) is clean,
+its ordinary weight contradicts the zero pool; if only 14 is
+clean, \(\beta_{14}=0\) but \(\rho_{14}\ne0\). If neither
+is clean there can be no clean omitted peer, and the dirty-phase
+projections would make \(\bar b_i=0\).
+
+The prefix rank-ten marker representation forces all four
+\(U\)-blocks to be present on 1–11. Thus at most seven clean
+positions remain there, all accounted for by the five global and
+two score clocks. In (3) neither \(p(x)\) nor \(p(y)\) is zero
+(the quadratic factor in \(y/x\) has negative discriminant),
+so \(x,y\) must be the two score clocks.
+
+For the final gate put \(a=a_*\) and \(u^2-u+1/5=0\) in this
+paragraph, so \(x=a+(1-a)u,\ y=a+(1-a)(1-u)\).
+Use \(p/\lambda=(1-a)X[D_5(X)-D_5(a)]/(X-a)\) as a polynomial
+divided difference in (3). Its numerator operates on the free
+rank-ten algebra over \(\mathbb Z_{(43)}\) with monic equations
+\(D_5(a)/132=0,\ u^2-u+1/5=0\). At the same ordered five
+\(a\)-roots \(2,9,22,35,42\) as in the shared gate above, the
+residues in basis \(1,u\) are
+\(33+30u,\ 12u,\ 26+6u,\ 16,\ 42+23u\).
+Their products with the \(u\mapsto1-u\) conjugates are
+\(23,3,5,41,15\), with product 13 modulo 43. The numerator
+is therefore a unit in characteristic zero, excluding both
+actual orientations. No extra replay is needed.
+
+The clean-peer argument also works with four literal core
+indicators in the single-dirty branch if they and the genuine
+early relation (3) are earned there; this section does not
+supply those separate steps.

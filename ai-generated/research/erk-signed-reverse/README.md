@@ -33,8 +33,8 @@ factorial is invertible.
 The [proof](CONSTRUCTION.md) uses a short reverse chart and two copies of each donor, with weights +1 and −1. The two copies have identical reverse reads, so their contributions cancel in the adjoint order calculation. Only the copy of weight +1 supplies donor columns. The other copy has a pure primitive row in the forward tableau and merges with an existing row at its clock. The [shorter scalar grids](SHORT-SYMMETRIC-GRIDS.md) use one or two next-order defects to show exact order, without needing an inverse of the next order. Order eleven uses the [eight-row reverse chart through size five](SHARP-PAID-ERK-GRADE-FIVE.md).
 
 - `python construct.py 13` rebuilds the former 30-stage literal JSON for order 13, using exact rational arithmetic and the pinned order-nine seed. The original tableaux at the other orders use the same command with a different number. The current tableaux at orders 12, 15, 17, 18, 19, and 20 have separate constructors below.
-- `python verify.py 11 --all` through `python verify.py 14 --all` replay every rooted condition of the default tableaux, using exact integer arithmetic. The new [29- and 32-stage tableaux](FACTORIAL-ORDERS-13-14.md) use the same verifier with explicit literal paths.
-- `python verify.py 15` through `python verify.py 20` perform sampled replays. The complete proof of order at these orders is symbolic. All ten verifier runs also verify exactness at the next order.
+- `python verify.py 11 --all` through `python verify.py 16 --all` replay every rooted condition of the default tableaux using exact integers. The verifier streams the large grades by following the unique large child, then reuses the linear maps for the stages of that descent. The smaller factorial-unit tableaux use the same verifier with explicit literal paths.
+- Without `--all`, `python verify.py 15` through `python verify.py 20` perform sampled checks. For exact verification without enumerating trees, use [`--span`](AUGMENTED-SPANS.md). The verifier also checks the supplied next-order defects.
 
 This is not a new Lean certificate.
 

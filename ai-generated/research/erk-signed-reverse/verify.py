@@ -1,4 +1,4 @@
-"""Verify signed-reverse tableaux using exact integers; enumeration through 15 or full span."""
+"""Verify signed-reverse tableaux using exact integers; enumeration through 16 or full span."""
 
 from argparse import ArgumentParser
 import json
@@ -10,7 +10,7 @@ from pathlib import Path
 
 parser=ArgumentParser(description=__doc__)
 parser.add_argument("p", type=int, choices=range(11,21))
-parser.add_argument("--all", action="store_true", help="exhaustive replay (through order 15)")
+parser.add_argument("--all", action="store_true", help="exhaustive replay (through order 16)")
 parser.add_argument('--rational-grid', action='store_true', help='use the 70-stage rational grid at order 19')
 parser.add_argument('--previous', action='store_true', help='check the earlier construction for orders 11–16 or 18–20')
 parser.add_argument("--literal", type=Path, help="independent factorial-unit tableau JSON; requires --all or --span, --stages and --witness")
@@ -26,19 +26,20 @@ if args.complete_defect and args.literal is None:
     parser.error("--complete-defect requires --literal")
 if args.span and (args.all or not __debug__):
     parser.error("--span requires assertions enabled and cannot be combined with --all")
+if args.all and (args.p > 16 or not __debug__):
+    parser.error("--all requires assertions enabled and order at most 16")
 if args.localized_at is not None and (args.literal is None or args.localized_at <= 0):
     parser.error("--localized-at requires --literal and a positive denominator")
 if args.literal is not None:
     if not __debug__:
         parser.error("literal verification requires assertions enabled")
-    if args.previous or args.rational_grid or not (args.span or (args.all and args.p <= 15)):
-        parser.error("--literal requires --span or --all (through 15), and no other tableau selection")
+    if args.previous or args.rational_grid or not (args.span or args.all):
+        parser.error("--literal requires --span or --all, and no other tableau selection")
     if args.witness is None or args.stages is None or args.stages <= 0:
         parser.error("--literal requires --witness and a positive --stages")
 elif args.stages is not None or args.witness is not None:
     parser.error("--witness and --stages require --literal")
 p=args.p
-assert not args.all or p<=15
 assert not args.rational_grid or p==19
 assert not args.previous or (p!=17 and not args.rational_grid)
 suffix = '-rational' if args.rational_grid else ('-weighted' if p!=17 and not args.previous else '')
@@ -120,31 +121,89 @@ def weighted(t):
     return tuple(prod(branch[i] for branch in branches) for i in range(s))
 
 
+def dot(row, v):
+    return sum(a * v[j] for j, a in row)
+
+
+def attach(matrix, n, v):
+    return tuple(n * dot(row, v) for row in matrix)
+
+
 # Only child vectors are cached. Bound memory when the last grade is large.
 @lru_cache(maxsize=10000)
 def extension(t):
-    v = weighted(t)
-    return tuple(sum(a * v[j] for j, a in row) for row in scaled_A)
+    return attach(scaled_A, size(t), weighted(t))
 
 
 def defect_numerator(t):
-    return factorial(t) * sum(a * v for a, v in zip(scaled_b, weighted(t))) - D**size(t)
+    n = size(t)
+    return n * sum(a * v for a, v in zip(scaled_b, weighted(t))) - D**n
 
 
+def exhaustive_counts():
+    """Stream every tree's condition without storing the large grades."""
+    # u(T) is the product of its child vectors |U| B u(U), with B = DA.
+    # Its cleared order condition is |T| (Db)^T u(T) = D^|T|.
+    def mul(x, y):
+        return tuple(a * b for a, b in zip(x, y, strict=True))
 
-counts=(1,1,2,4,9,20,48,115,286,719,1842,4766,12486,32973,87811)
+    cut = (p+1)//2
+    small = [(n, extension(t)) for n in range(1, cut) for t in trees(n)]
+    one = (1,)*s
+
+    def products(weight, first=0):
+        if not weight:
+            yield one
+            return
+        # Nondecreasing child IDs enumerate multisets. Keep equal vectors
+        # with different IDs; they still represent different trees.
+        for j in range(first, len(small)):
+            n, branch = small[j]
+            if n > weight:
+                break
+            for tail in products(weight-n, j):
+                yield mul(branch, tail)
+
+    # At most one child has order >= cut. Follow it to a bottom root
+    # with only small children. Every forest beside this path weighs < cut.
+    transpose = [[] for _ in range(s)]
+    for i, row in enumerate(scaled_A):
+        for j, a in row:
+            transpose[j].append((i, a))
+    sides = [list(products(w)) for w in range(p-cut)]
+
+    @cache
+    def contexts(n, extra):
+        """Rows acting on u(T) of order n after adding extra vertices above it."""
+        if not extra:
+            return [tuple(n * b for b in scaled_b)]
+        return [attach(transpose, n, mul(row, side))
+                for w in range(extra)
+                for row in contexts(n+w+1, extra-w-1)
+                for side in sides[w]]
+
+    powers = [D**n for n in range(p+1)]
+    counts = [0]*(p+1)
+    for n in range(1, p+1):
+        limit = p if n >= cut else n
+        checks = [(m, tuple((i, a) for i, a in enumerate(row) if a), powers[m])
+                  for m in range(n, limit+1) for row in contexts(n, m-n)]
+        for v in products(n-1):
+            for m, row, target in checks:
+                assert dot(row, v) == target, m
+                counts[m] += 1
+    return tuple(counts[1:])
+
+
+counts=(1,1,2,4,9,20,48,115,286,719,1842,4766,12486,32973,87811,235381)
 if args.span:
     from augmented_span import verify_span
     ranks = verify_span(p, scaled_A, scaled_b, D)
     print(f"order {p}, {s} stages: all rooted conditions, augmented ranks {ranks}")
 elif args.all:
-    test_count=0
-    for n in range(1,p+1):
-        ts=trees(n)
-        assert len(ts)==counts[n-1]
-        assert all(defect_numerator(t)==0 for t in ts),n
-        test_count+=len(ts)
-    print(f"order {p}, {s} stages: all {test_count} rooted conditions")
+    checked = exhaustive_counts()
+    assert checked == counts[:p]
+    print(f"order {p}, {s} stages: all {sum(checked)} rooted conditions")
 else:
     tested={t for n in range(1,9) for t in trees(n)}
     for n in range(9,p+1):

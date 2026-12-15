@@ -2884,3 +2884,237 @@ This excludes \(r=4\) in the stated latest-clean chart. The same
 finite transfer as §14 applies over ordered fields. It is a
 written reduction to the indicated prior tests, not a general
 nineteen-stage exclusion.
+
+## 25. The remaining length-three head must vary on the pole
+
+Retain §§22–24. Use a genuine \(f\in F_3\setminus U\) as the
+length-three generator. Write
+\[
+ F_5=U+fP_2(C),\quad V=U+fP_3(C),\quad
+ k=h-\rho\sigma,\quad \rho=h_p/\sigma_p,\quad
+ Bf=kP(C),\quad h\odot f=h\varphi(C)+\nu\sigma,
+\]
+where \(\deg P\le1\), \(P\ne0\), and \(0\ne\varphi\in P_3\).
+Here \(Bf=kP(C)\) follows by evaluating the original row fit at
+\(p\). We show that the following conditions are necessary:
+\[
+           P(\theta)=0,\qquad
+           f\text{ nonconstant on }\operatorname{supp}\sigma .
+\]
+These are still only restrictions on the earlier localized
+latest-clean chart, not a general order-twelve bound.
+
+Indeed
+\[
+  k\odot(f-\varphi(c))
+       =\rho\,\sigma\odot(f_p\mathbf1-f).
+\]
+If \(P(\theta)\ne0\), the left side is zero: off the pole this
+is the original fit, and a pole read with \(k_i\ne0\) gives
+\(b_i f_i\ne0\) and hence the living fit of §22. It therefore
+suffices to exclude the case
+\[
+                         k\odot g=0,\qquad g=\varphi(c)-f .
+                                                            \tag{25.1}
+\]
+
+**Which corrections are paid.** Let \(N=E_6\cap\ker B\), let
+\(m\) count raw positions, and let \(t\) be the rank of the
+restriction of \(W=kP_3(C)+\mathbb R\sigma\) to the raw positions.
+A raw nonzero \(k\)-coefficient must be at the single possible root
+of \(P\). As \(k_p=0\) and \(\sigma_p\ne0\), this gives \(t=1\)
+if \(k\) vanishes on all raws and \(t=2\) otherwise.
+Thus \(N\) is clock-invariant of dimension \(m-t\).
+The eleven nonzero \(k\)-pools need at least eleven distinct
+living \(k\)-active positions when \(t=1\), or ten when \(t=2\).
+At least ten labels have a living nonzero \(f\)-read, so
+\(V\cap N=U\) by interpolation.
+
+Every living contributor to the \(\varphi P_8\) quadrature
+\(b\odot g\) has \(k_i=0\), and every nonterminal contributor
+precedes \(p\) by §5 and (25.1). The terminal also has \(k_i=0\).
+There are at least four living \(k\)-zero positions by the
+endpoint test in §18: with three effective nodes the terminal
+would be omitted and \(\varphi(1)=0\) is excluded by
+\(H_3^2\varphi/(X-1)\), so cancellation would need two further
+positions. Hence \(2\le\dim N\le3\); the number of living
+\(k\)-zero positions is at most four or five when \(\dim N\)
+is three or two, respectively.
+
+Unlike §§16–18, the raw part \(g_{\rm raw}\) need not lie in
+\(N\), nor a contributing axis \(e_i\) in \(E_6\). Instead
+\[
+  n=g_{\rm raw}-\frac{\sigma g_{\rm raw}}{\sigma_p}e_p\in N,
+    \qquad
+  v_i=e_i-\frac{\sigma_i}{\sigma_p}e_p\in E_6
+                         \quad(k_i=0).
+\]
+If \(i\) is raw the latter column also belongs to \(N\).
+These are exact identities by (25.1) and \(k_p=0\).
+For a forward mark \(M(C)g\), replacing its raw part by
+\(M(C)n\) changes only coordinate \(p\), and makes no difference
+to its advance on the prefix through \(p\). In reverse, for
+\(Q(0)=0\) the row
+\[
+ R_Q=(b\odot g)Q(Y)A-b J[Q\varphi(1-X)](Y)
+\]
+kills \(e_p\) by the same support and \(b_p=0\).
+Thus for such marks the corrected axes and raw part give
+exactly the original scalar reads. No assertion is made for
+an arbitrary unmarked reverse row or an advance past \(p\).
+
+**Three-dimensional \(N\).** There are exactly four distinct
+effective slots including the terminal, as in §16. All other
+living entries of \(g\) vanish. If the origin read on \(N\)
+is zero then \(F_6=V+N\) by anchoring and the six ordinary
+moments. If the origin is raw then \(k_1\ne0\) (otherwise
+\(v_1\in N\)), so \(\varphi(0)=0\). If it is living it either
+contributes or \(\varphi(0)=0\) as well. Thus both endpoint
+factors occur in \(H_4\varphi\).
+
+Thus the hull test gives \(D_5\) as in §18, and the
+quartic reverse test there applies directly using
+\(R_Xe_p=0\) to test on the corrected axis at the last
+contributor with nonzero reflected clock.
+
+If \(N\) has nonzero origin read, choose its zero-clock
+\(\xi\) with \(\xi_1=1\), as in §16. Then
+\(F_6=V+\mathbb R(L(c)-\xi)\), and the zero-origin-read
+part of \(N\) is exactly \(U\). In particular for every
+mark \(M(0)=0\), the entire corrected raw input \(M(C)n\)
+belongs to \(U\), and its advance to \(F_6\).
+This replaces the single silent raw axis of §16. The marks
+\(X(X-x)\) and \(X(X-x)(X-y)\) clear the same living
+predecessors there, and \(p\) follows all three nonterminal
+receivers. The trace on them is therefore still \(L\) for
+the grade-six corrections and in \(LP_1\) at grade seven,
+by the same \(f_7=9\) count. The marker, (16.2), the third
+read and the scalar pencil exclusion of §16 apply unchanged.
+
+**Two-dimensional \(N\).** Now \(N=U\) is anchored.
+If \(\varphi(0)\ne0\), (25.1) gives \(k_1=0\) and the
+corrected column \(v_1\) forces the origin to be living.
+It then contributes. Three effective clocks omit both endpoints.
+In this case neither endpoint can be a root of \(\varphi\), by
+the signed \(H_3^2\varphi/(X-e)\) test for a root \(e=0,1\).
+Both literal endpoints therefore contribute, and canceling their
+pools needs seven slots in all. With four effective clocks, any
+omitted endpoint must be a root: otherwise its literal stage
+contributes and cancellation needs two extra slots, with only
+one available. Thus \(H_4\varphi\) contains both endpoint factors
+regardless of the origin status; the same \(R_X\) contradiction
+on the corrected axis as in §18 applies. At five
+effective clocks all five living \(k\)-zero positions
+contribute, including the terminal. There are eleven distinct
+\(k\)-active labels: there are
+exactly eleven living such positions for \(t=1\), or ten
+living and a single active raw label for \(t=2\). In the latter
+case when several raws at the exceptional label are possible,
+count the label only once until the physical-prefix argument
+below.
+
+If \(\varphi(0)=0\), then \(k_1\ne0\): a living zero would
+waste one of the five slots, and a raw zero would give
+\(v_1\in N\). Thus \(P=aX\), \(a\ne0\). The origin is
+the only \(k\)-active position at zero. For \(t=1\) this is
+the distinct living census. For \(t=2\) all ten living active
+clocks must be different from the raw exceptional clock zero;
+the origin is raw and a second active raw there would allow a
+linear combination with nonzero origin entry killing \(k\),
+then corrected by \(e_p\) to belong to \(N\). Writing
+\(\varphi=X\psi\), the row \(b\psi(C)-ak\) is thus supported
+on the five receivers and possibly the origin, whose matrix
+row is zero. At marks \(Y,Y^2\) it has the very same reverse
+tests as §17 by (*) of the length-four proof: the polynomial
+row is paid, \(kY^jA\in W\), the corrected axes apply and
+the terminal is killed. The \(X(1-X)\) two-minor veto of §9
+excludes this case.
+
+**Five receivers including the origin.** For \(\varphi(0)\ne0\)
+the first two reverse equations of §17 only need \(Q=X\)
+and \(Q=X(X-x)\). They are valid on the corrected columns:
+at degree two the raw part is in \(U+\mathbb R e_p\), whose
+marks are killed by these rows since \(U\subset F_5\) and
+\(R_Q e_p=0\). At degree three retain \(R_Q Cg=0\) on the
+actual input, exactly as in (17.2); the grade-five read at
+the first forward interior receiver is exact by the vanishing
+of \(F_5\) there. If all three interior \(F\)-values vanish,
+the same forward \(G\)-spill argument of §17 applies: remove
+the \(U\)-parts of \(Cg,C^2g\) at grade five, and the remaining
+raw term at \(p\) is later. Thus the first interior advances
+of the corrected inputs are zero and their models are
+unchanged. The same scalar tests leave only the nondegenerate
+cubic with nonzero right side in (17.2).
+
+It remains to justify the physical prefix of §17 in that
+case. We give the details because its two originally dirty
+\(\sigma\)-peers cannot be assumed here.
+Let \(a\) be the first interior receiver. At that receiver
+\((ACg)_a\ne0\); only \(C n\) can contribute. Hence
+\(U\not\subset F_4\), since otherwise \(AU\subset F_5\).
+The mark comparison \(F_4\subset U+fP_1(C)\) and
+\(d,f,Cf\in F_4\) now give
+\[
+      F_4=\mathbb R d+fP_1(C),\qquad
+      F_4\cap U=\mathbb R d .
+\]
+In particular \(Cd,d^{\odot2}\in\mathbb R d\), so the
+dirty slots have the same clock and amplitude.
+
+There are precisely three raws for \(t=1\), four for \(t=2\).
+In the first case the raws are \(2,p,j\), all \(k\)-silent.
+In the second case the two raws other than \(2,p\) are either
+one active and one silent, or both active at the same
+exceptional clock. The latter possibility needs separate
+attention: \(U\) is then generated by \(d\) and the corrected
+neutral combination of the two active positions, but \(n\)
+is supported at \(2,p\) because both actives fit. Therefore
+\(n\in\mathbb R d\), impossible since \(ACn\) would vanish
+at \(a\). Thus again there is exactly one extra silent
+raw \(j\). We have
+\[
+       U=\operatorname{span}(d,e_j-(\sigma_j/\sigma_p)e_p)
+\]
+since the second vector lies in \(N\) and \(d_2\ne0\).
+Hence \(j\) precedes \(a\); before \(p\) the second vector
+is literally \(e_j\). All stages except \(2,j,p\) and the
+five effective receivers are the eleven regular positions,
+with distinct clocks, actual fit, zero \(d\)-reads and zero
+\(U\)-reads. This includes the possible single active raw.
+
+These are the prefix premises of §17, with the following
+identifications. The dirty support lies in \(\{2,j\}\);
+rows three and four cannot be dirty by the same duplicate
+argument there. For \(v=Ad\), \(v_3\ne0\) and \(v\notin U\)
+since \(F_4\cap U=\mathbb R d\). The grade-three comparison
+gives \(F_3=\langle d,v\rangle\); on regular positions \(v\)
+is a fixed nonzero multiple of \(\varphi(c)\) and on effective
+positions it vanishes. The coefficient is nonzero by the
+grade-three quotient. The first-five equations of §17 give
+the following alternatives. If \(d_5=0\), \(A((C-c_3I)v)\)
+separates the repeated rows four and five, so \(j=4\) or
+\(5\); otherwise both rows have zero \(U\)-read and would
+have rank at most one there. If \(d_5\ne0\), then \(j=5\),
+and row four is regular by its nonzero \(v_4\).
+The other of rows four and five when \(d_5=0\) is regular:
+row four has nonzero \(v_4\); if row five is the other
+position and \(v_5=0\), the nonzero separating read there
+excludes an effective receiver. Row three is regular as well.
+
+The same change of coordinates when \(d_5\ne0\), and the same
+row-six through row-eight equations of §17, now use only
+these literal initial rows and the regular fit. In particular
+\(p>8\) and the correction to \(e_j\) does not enter them.
+For the final two determinants replace the raw subtraction
+in §17 by subtracting \(C^\ell n\in U\) from \(C^\ell g\),
+\(\ell=1,2\). The resulting genuine grade-five inputs need
+not be supported just on the effective positions, but their
+only extra entry is at \(p\), later than the first interior
+receiver and every row through eight. Thus the five regular
+zeros through row eight and the coefficient read at \(a\) are
+unchanged. The same derivative condition and determinant enter
+the existing finite algebra of §17. This excludes (25.1).
+
+All assertions here are written deductions under the stated
+guards, with ordered-field transfer as in §14. No new elimination
+or unrestricted nineteen-stage claim is involved.

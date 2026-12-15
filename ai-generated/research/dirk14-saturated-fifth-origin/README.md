@@ -21,9 +21,11 @@ clean row (\(T_i=H_i=0\)), **this actual origin chart is impossible**.
 The pure first-endpoint exclusion uses only the origin
 axis premise; the full exclusion uses the added no-clean
 hypothesis. This is a written chart proof with exact arithmetic,
-not a Lean stage-bound certificate or a proof that the exceptional
-clock must be zero. Other width-20 charts are not addressed here;
-the unrestricted real DIRK14 interval remains 20–21.
+not a Lean stage-bound certificate. The separate
+[saturated rank-15 subcell proof](../DIRK14-SATURATED-FIFTH-R8-15.md)
+forces this inlet by excluding the nonzero exceptional clock.
+Other width-20 charts are not addressed here; the unrestricted
+real DIRK14 interval remains 20–21.
 
 ## The shared one-endpoint bank
 

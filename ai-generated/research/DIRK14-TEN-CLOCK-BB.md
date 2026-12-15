@@ -17,15 +17,12 @@ grade-six early gains, respectively: the values of
 \((f_3,f_4,f_5,f_6)\) are \((1,3,4,5),(1,2,4,5),(1,2,3,5)\).
 We assume the forward placement is B.
 
-**Result.** Reflected placement A or C is impossible under these
-hypotheses. For reflected placement B, the only remaining case
-has a singleton terminal abscissa, a doubled origin, and seven
-proper pairs with nonzero squared tap sums. The eighth proper
-pair is canceled. The reflected cubic discrepancy is supported
-on only one of the canceled proper pair and the doubled origin,
-with last physical site nineteen. The two middle columns satisfy
-the exact transport identities below. This is a restriction of the
-width-twenty case, not a new stage lower bound.
+**Result.** All three reflected placements are impossible under these
+hypotheses. Sections 1–5 reduce the reflected B case to one arrangement
+with seven nonzero proper squared tap sums and exact middle transports.
+Section 6 excludes that arrangement by finding six independent grade-at-most-six
+columns in a five-dimensional space. The unrestricted real DIRK14 bound
+remains 20–21 stages.
 
 ## 1. The clock pools at the dead column
 
@@ -431,6 +428,122 @@ as well by straddling. Thus the transports are exact:
                          +\delta(Y-y_bI)\boldsymbol\lambda_b ,
  \qquad \beta\delta\ne0 .
 \]
-This is the final restriction proved here. In particular the
-seven-nonzero-square, terminal-singleton B/B case is neither
-constructed nor ruled out.
+The last remaining seven-square, terminal-singleton B/B
+case is excluded in Section 6.
+
+## 6. Six supported columns close the seven-square B/B case
+
+In the setting of Sections 4–5,
+the remaining seven-square B/B chart is impossible. The argument
+uses the word columns and the previously proved centered flags and
+middle transports. In particular no reflected rooted product is
+needed.
+
+Choose the physical orientation in which the middle pivot has
+index \(m\ge11\), renumbering from one in that orientation.
+Write \(a\) for its first interior zero, \(X\) for its clock
+(\(C\) or \(I-C\)), and \(T\) for its triangular primitive
+(\(A\) or \(A^{\mathsf T}\) in the corresponding order).
+Write \(x_i=X_{ii}\). In the reflected orientation, an entry
+on a live pair in the formulas below means the actual entry
+divided by its nonzero weight. This convention does not
+change support or linear independence; \(T\) always acts
+on the actual columns.
+
+Let \(U\) be the grade-four low column starting at \(a\), and
+put \(V=TU\). On the seven nondegenerate proper pairs,
+\[
+ U_i=G(x_i)+k h_i,\qquad
+ V_i=JG(x_i)+p(x_i)h_i ,
+\]
+where \(J\) integrates from zero, \(G\) is the full anchored
+quartic, \(k\ne0\), \(p\) has degree at most one and the two
+values of \(h\) in every pair differ. These are just the
+grade-four and grade-five proper contrasts; for grade four
+the clock advance also lies in the affine grade-five plane,
+so its own contrast is constant. The exact transport gives a
+grade-five column
+\[
+ M=(X-x_a I)U+sV
+\]
+starting at \(m\), for some \(s\), possibly zero.
+
+**The low pivot is at eight.** No nondegenerate proper pair
+lies wholly before \(a\), by the nonzero contrast of \(U\).
+The opposite high column ending at \(a\) has a nonzero
+quadratic-or-lower proper contrast, so at most two such pairs
+lie wholly after \(a\). Indeed if that contrast were zero,
+its scalar model would vanish on the six other labels and
+at its own anchor, impossible for its nonzero degree-at-most-six
+model. Thus at least four labels occur strictly before \(a\).
+
+Since \(U\) vanishes strictly before \(a\) and \(V\) vanishes
+through \(a\), the polynomial
+\[
+ F=JG-(p/k)G
+\]
+vanishes at every earlier label, as well as at zero. Its
+degree is at most five. It is not zero: comparing degrees
+one, two and three in \(JG=(p/k)G\) would force \(p/k=x/2\)
+and then \(1/2=1/3\), since the first two coefficients of
+\(G\) are nonzero. Therefore there are exactly four earlier
+labels \(\Lambda\), and \(0,\Lambda\) are all its roots.
+The pivot \(a\) is its pair's first site, since otherwise
+at least five labels would already have occurred. Both
+special pairs straddle the pivots. The other three earlier
+sites are thus one site of each special pair, and the dead
+stage in the forward orientation or the literal terminal in
+the reflected orientation. Hence \(a=8\).
+
+**The supported dimension is five.** The projection of
+\(E_6\) onto its first seven sites has rank seven. In the
+forward orientation there are six distinct live clocks, read
+independently by scalar powers through degree five, and
+the dead axis \(\mathbf e_2\in F_3^+\) supplies the seventh.
+In the reflected orientation there are seven distinct live
+clocks, read independently by weighted scalar powers through
+degree six. The dead forward row 2 is now reverse row 19,
+so it is after the middle pivot; it cannot enter this prefix. Since \(\dim E_6=12\), its columns vanishing
+strictly before \(a\) form a space of dimension five.
+
+**Six independent columns.** All intervening sites \(a<j<m\)
+are nondegenerate proper sites. Each has \(V_j\ne0\).
+If \(x_j\ne x_a\), then \(V_j=0\) would imply \(U_j=0\)
+from \(M_j=0\). Thus \(F(x_j)=0\), so \(x_j\in\Lambda\)
+and \(U\) would vanish at both sites of that pair. If
+\(x_j=x_a\), then \(V_j=V_a=0\) would give
+\(p(x_a)=JG(x_a)=0\), contrary to \(F(x_a)\ne0\).
+
+In particular \(V_9 V_{10}\ne0\), and \(x_9\ne x_{10}\).
+Indeed, a common label \(\theta\) would be distinct from
+\(x_a\) and absent from \(\Lambda\). If \(s=0\), vanishing
+of \(M\) on that pair forces both entries of \(U\) to
+vanish. If \(s\ne0\), use
+\[
+ M_i=(x_i-x_a+s p(x_i)/k)U_i+s F(x_i).
+\]
+The distinct entries of \(U\) force first the coefficient
+of \(U_i\) to vanish and then \(F(\theta)=0\), again
+impossible.
+
+Consequently \(U,V,XV\) are independent on the strict
+prefix before \(m\), using sites \(8,9,10\) and
+\(U_8\ne0,\ V_8=0\). The column \(M\) adds its pivot at
+\(m\). Finally \(TM,(X-x_m I)M\) both vanish through \(m\)
+and are independent. Their models are \(JQ,(x-x_m)Q\),
+where \(Q=(x-x_a)G+sJG\) has nonzero linear coefficient
+and \(x_m\ne0\). The former starts in degree two and the
+latter in degree one. Thus
+\[
+ U,\ V,\ XV,\ M,\ TM,\ (X-x_m I)M
+\]
+are six independent grade-at-most-six columns vanishing
+strictly before \(a\), contradicting the supported
+dimension five.
+
+This closes the ten-live-clock, multiplicity-at-most-two,
+one silent dead cubic, exactly five zero diagonals,
+forward-placement-B case under the hypotheses of that note.
+It does not change the unrestricted real DIRK14 interval
+of twenty to twenty-one stages. This is a written proof,
+not a Lean verification.

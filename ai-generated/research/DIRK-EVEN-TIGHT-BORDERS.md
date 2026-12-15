@@ -738,7 +738,7 @@ classification of the surviving tableaux.
 
 With one zero output weight and a silent forward cubic,
 [the ten-live-clock argument](DIRK14-TEN-CLOCK-BB.md) rules out
-two of the three reflected placements when each live clock has
-multiplicity at most two. The remaining placement requires seven
-nonzero proper square masses and exact middle-column transport.
-It does not raise the unrestricted lower bound.
+all three reflected placements when the forward placement is B
+and each live clock has multiplicity at most two. At the last
+placement six independent columns must lie in a five-dimensional
+supported space. This does not raise the unrestricted lower bound.

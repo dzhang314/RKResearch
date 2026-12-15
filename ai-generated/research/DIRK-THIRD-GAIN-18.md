@@ -336,9 +336,10 @@ earlier end or deleting the axis. Visibility then gives
 \(X\mathbf u=\mathbf h\) exactly, hence \(\mathbf h=0\).
 The same argument applied to a difference determines a predecessor
 through \(b\) when its successor is known modulo \(H\). These
-claims hold at finite samples as well as rationally. For \(H=0\)
-the predecessor on the whole prefix is unique, since \(T\) is
-injective on \(K(n)\) for \(n\ne0\).
+claims hold rationally and at any nonzero finite value, also
+after extension of the field. For \(H=0\) the predecessor on
+the whole prefix is unique, since \(T\) is injective on \(K(n)\)
+for \(n\ne0\).
 
 ### Multiplier and exceptional samples
 
@@ -372,20 +373,33 @@ The primitive pair is
 \((\alpha\mathbf r^\circ(n),\beta\mathbf r(n+1))/q_0\).
 The cofactors use thirteen primitive rows, giving
 \(d+\deg\beta-\deg q_0+\nu\le13\) without endpoint losses.
-At a nonzero root \(a\) of \(\beta\), \(\mathbf r(a)\) is
-a nonzero member of \(H\) (also over an algebraic closure),
-and its full multiplicity divides \(\mathbf r^\circ\),
-since \((T,D)\) is injective off \(H\). The no-predecessor
-property forces \(\beta(a-1)=0\) if \(a\ne1\). A chain
-starting at one still forces \(\beta(0)=0\) by
-\(\alpha T\mathbf r=\beta P\mathbf r(n+1)\) at zero.
-No cycle is possible: characteristic is zero or exceeds 34,
-and the cofactor degree bounds the number of roots by 13.
-Zero must be simple and \(\mathbf r(0)\notin H\),
-since the contrary gives a forbidden predecessor at \(-1\).
-Hence \(q_0=\beta/n\) up to a unit, and \(d+\nu\le12\).
-At the good edges both nondead projected columns lie in
-the coefficient span of \(\mathbf r^\circ/q_0\), even if
+At a nonzero root of \(\beta\), the corresponding value of
+\(\mathbf r\) lies in \(H\). Its full multiplicity divides
+\(\mathbf r^\circ\), since \(T\mathbf r\) and \(D\mathbf r=T\mathbf r/n\)
+vanish to that order and \((T,D)\) is injective off \(H\).
+The [valuation form of no-predecessor](DIRK-SUPPORTED-TWO-SLACK.md#a-valuation-form-of-no-predecessor)
+applies to the finite predecessor property just proved.
+It shows that the only possible nonzero root is one,
+and \(\mathbf r(0)\notin H\). Thus zero is simple if it is
+a root, and it is indeed a root: if one is a root use the
+clock equation at zero, while with no other roots (5) excludes
+a constant numerator. Hence \(q_0=\beta/n\) up to a unit and
+\(d+\nu\le12\).
+
+For the two-short or second-\((1,1)\) profile, the first block's
+end kernel is supported on that block. The final clock-invariant
+kernel has one proper direction and the later axis of its zero pair.
+On that pair the primitive image and kernel are both \(H\).
+After quotienting by \(H\), the projected proper direction and
+the earlier zero axis span the new end kernel; the detecting prefix
+is unchanged. These are the hypotheses of the
+[dead-kernel quotient argument](DIRK-SUPPORTED-TWO-SLACK.md#a-quotient-supported-on-the-final-block).
+It excludes a nonzero numerator root, leaving the linear multiplier
+with the \(d+\nu\le12\) budget above.
+
+For the remaining first-\((1,1)\) profile we do not use that
+quotient exclusion. At the good edges both nondead projected
+columns lie in the coefficient span of \(\mathbf r^\circ/q_0\), even if
 the projected pair is zero. Good edges miss at most \(\nu\)
 vertices of the 17-vertex path. The projected basis spans
 dimension 12, so \(12\le d-\deg\beta+2+\nu\).
@@ -478,6 +492,7 @@ This contradicts (1).
 
 ## 5. The quadratic multiplier fails on the first paid plateau
 
+Only the first-\((1,1)\) profile remains for this multiplier.
 Scale the clock to make the nonzero limit one: divide \(X,B,G\)
 by \(\tau\) and replace each actual \(\mathbf p_a\) by
 \(\tau^{-a}\mathbf p_a\). This preserves (1) and the anchored flag
@@ -519,18 +534,19 @@ The eleven rows of \(P\) give all multiples of \(q\) in
 \(\mathcal P_{12}\). Also every proper profile is divisible
 by \(n(n-1)\). At one the column lies in \(H\). At zero,
 \(T\mathbf r(0)=0,\ D\mathbf r(0)=-P\mathbf r(1)/\alpha(0)\).
-The same earlier-end restriction or dead-axis deletion as in §4
-makes \(\mathbf r(0)\) vanish through the normalization prefix.
-Hence \(X\mathbf r(0)=0\).
+Deleting the final dead axis as in §4 makes both residuals
+zero on the deleted prefix, whose primitive kernel is supported
+on \(J\). Thus \(\mathbf r(0)\) vanishes through the normalization
+prefix and \(X\mathbf r(0)=0\).
 
-There is a proper repeated clock other than one. In the both-short
-case it is the first pair, since both singleton clocks are one.
-In the second-\((1,1)\) case the first full interval has two distinct
-proper pairs. In the first-\((1,1)\) case the final proper pair is at
-clock one, and the first pair is proper and must differ by the
-multiplicity bound. If \(q(0)=0\), the two independent proper
-profiles at the other clock would read only one dimension of \(W\),
-as both vanish at zero. Their nonzero \(W\)-neutral combination
+The final proper pair is at clock one. The first central
+interval's fiber bound \(d_c-s=1\) supplies a separate repeated clock,
+also when its physical length exceeds the \(\kappa\)-gain.
+This clock is proper because the final pair uses both zero
+labels, and it differs from one by the multiplicity bound.
+If \(q(0)=0\), the two independent proper profiles at that
+clock would read only one dimension of \(W\), as both vanish
+at zero. Their nonzero \(W\)-neutral combination
 would satisfy \(G(n)F(n+1)=xF(n)\), forcing \(x=1\) by leading
 terms. Thus \(q\) is coprime to \(n(n-1)\) (and \(q(1)=\alpha(0)\ne0\)).
 

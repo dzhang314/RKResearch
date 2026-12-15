@@ -323,3 +323,8 @@ Relative to that count, each improved layer first adds one stage at
 order \(2d_k\), and two at every higher order. The
 [exact count check](dirk-higher-rank-count.py) verifies the
 arithmetic, not the rank argument.
+
+The [two-slack continuation](DIRK-SUPPORTED-TWO-SLACK.md)
+uses a common dead-kernel quotient to rule out the supported
+central intervals. For fourth and higher gains, the first-deficient
+interval remains open and the thresholds above are unchanged.

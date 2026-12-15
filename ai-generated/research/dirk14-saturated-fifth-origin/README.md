@@ -18,12 +18,12 @@ column is \(HL(C)\) with \(\deg L\le1\), so a local nonzero
 \(e_0((HL)^2)\) implies \(e_0(H^2)\ne0\).
 If additionally no nonzero forward clock in the prefix has a
 clean row (\(T_i=H_i=0\)), the first endpoint is not the fourth
-weighted nonzero debut; it must be one of the first three.
-The additional assumption is used only for the fourth-weighted
-proof. Both statements concern exact written chart restrictions,
+weighted nonzero debut, and is not the third when its projected
+head is zero. The additional assumption is used only for the two
+weighted proofs. These are exact written chart restrictions,
 not a Lean certificate or a theorem that the exceptional clock
-is always zero. The earlier weighted cases remain open, and
-the unrestricted real interval remains 20–21.
+is always zero. The first and second weighted debuts, and a third
+with live head, remain open. The unrestricted real interval remains 20–21.
 
 ## The shared one-endpoint bank
 
@@ -563,6 +563,218 @@ failing row, so its two incompatible \(c\)-reads force
 the signed integral. This exhausts all possible first
 failures and excludes the weighted fourth endpoint.
 
+## Shared second-root read for a matched quartic
+
+Suppose \(z=BP-\Omega\), \(P(0)=0,\deg P\le4\), is zero
+on the actual prefix through four distinct nonzero weighted debuts, three of them
+live-head and off-endpoint. Suppose \(Kz=0\) and the first
+failure is the distinct fifth \(g\). Write
+\(N'z=BJP-\Omega L_P\), \(L_P=\ell x+b_0\), and let \(v_5\)
+be \(x\) times the four-label hull. Put
+\[
+ k_0=[P]_4,\qquad \gamma=1+\ell,\qquad
+ \delta=(6/5-\gamma)k_0,\qquad \xi=B_gv_5(g)/z_g .
+\]
+For the paired conclusion assume \((\gamma,\delta)\ne(0,0)\),
+as holds if \(k_0\ne0\). The shared matched inputs are
+\(z_1=(x-g)z,\ z_2=Bv_5-\xi z\). Their scalar primitives are
+\(F_1=J[(x-g)P],F_2=J[v_5-\xi P]\), with actual quadratic
+head fits \(L_1,L_2\). If \(Q,M\) are the genuine degree-five
+head fits of \(Bv_5,xz\), then \(L_1=M-gL_P,\ L_2=Q-\xi L_P\).
+
+The vector
+\[
+ \gamma xz+\delta Bv_5-(xz+N'z)+b_0 z
+\]
+is a scalar input \(Bp\) of anchored degree at most four:
+its head cancels, as does the scalar leading coefficient
+\((\gamma-6/5)k_0+\delta\). It vanishes through the four old
+weighted debuts, hence is identically zero. At \(g\), using
+\(z_g\ne0\), \((N'z)_g=0\) and both matches, this gives
+\(\gamma g+\delta\xi=g-b_0\). The scalar equation \(p=0\)
+now gives \(\gamma(x-g)P+\delta(v_5-\xi P)=(x-g)P+JP\),
+the derivative of \((x-g)JP\). Applying \(N'\) to the vector
+identity and using \(Kz=0\) gives the corresponding head equation.
+Together they yield
+\[
+ \gamma F_1+\delta F_2=(x-g)JP,\qquad
+ \gamma L_1+\delta L_2=(x-g)L_P .
+\]
+For the head equation use three distinct off-endpoint live
+head reads, as in the matched refund: they determine the
+quadratic independent of the \(E\)-line. Thus
+\(L_2F_1-L_1F_2\) is \(x-g\) times
+\(Q\,JP-L_P Jv_5\) divided by \(\gamma\) if \(\gamma\ne0\);
+if \(\gamma=0\), it is \(x-g\) times
+\(L_P J[xP]-M JP\) divided by \(\delta\).
+At a subsequent new failure, if the commutator refunds give
+zero actual outputs for both matched inputs, that clock must
+be another root of the same quintic eliminant after removing
+the old knots.
+This is a consequence of the genuine chronology, not a
+new operator or an interpolation at hypothetical rows.
+
+## Direct cut at a headless weighted third endpoint
+
+Assume the same no-clean-row condition as in the weighted
+fourth proof. Suppose the first endpoint is the third
+weighted debut \(c=1\) and \(\Omega_c=0\); here keep the
+literal reflected clock. At the first two labels \(a,b\)
+the mates make the head live. The compensated cubic
+commutator on \(Bp_3\), \(p_3=x(x-a)(x-b)\), has no \(E\)
+term and its two head reads kill it. Hence the third
+diagonal is zero. The genuine cubic and quartic reads
+give \(Jp_3(1)=J[xp_3](1)=0\), since the third head is
+zero. Thus \(a+b=6/5,\ ab=3/10\). Define
+\[
+ R=x^2-6x/5+3/10,\quad F=x^2(x-1)(5x-3)/20,\quad
+ p_4=x(x-1)R,\quad U=Jp_4=LF-xp_4/5,\quad L=(8x-7)/5.
+\]
+Here \(F=Jp_3\) and the head is normalized by the cubic
+read on \(a,b\). The reflected proper Lobatto polynomial
+has residue \((3967-7758x)/25000\bmod R\), so it is coprime
+to \(R\). The forward identity \(G=G(\tau)T+SH\) at these
+two non-grid labels fixes their active \(H\)-amplitude;
+the mask has zero projected base off reflected zero.
+Thus the blocks at \(a,b\) stay compatible globally.
+
+For the endpoint block, \(B,\Omega,E\) have local rank
+three. Here is the needed rank argument. On \(X=\operatorname{Ann}V\)
+the weighted form with \(w=(I-C)b\) has the mask \(T\) in
+its radical and the scalar \(\mathcal P_6\) positive
+definite. The four mutually isotropic directions \(H\mathcal P_3\)
+are orthogonal to it and independent modulo the radical:
+the pooled \(wH\) has at least eleven nonzero numerical
+entries, by its zero moments through nine. If all these
+pools were zero, the reverse generator \(q\) would also
+have all scalar pools zero since \(wH\) is a nonzero
+multiple of \(q\) modulo \(V\). Then its \(qH\) pools
+would be confined to the at most four roots of \(S\)
+by the clock identity, and the moments through six
+would kill them (use \(q\mathcal P_3\subset M_7\) against
+\(H\mathcal P_3\)). The polynomial \(S\) is nonzero
+since there are at least eight active head labels and
+\(G\) has seven roots. This would put \(q\) in \(V\) by
+the local \(1,T,H\) trace. Hence the Gram rank is at
+least \(7+2\cdot4=15\); in dimension sixteen its only
+radical is the mask. At origin the local \(1,H\) Gram
+is nondegenerate and reads \(B,W\), while \(E\) kills
+both local columns. The projection preserves these
+reads; rescaling \(W\) to \(\Omega\) does not change
+independence.
+
+Before the fourth, \(BU=\Omega L\) on all physical
+rows, so every endpoint row there is headless
+(\(U(1)=0,L(1)=1/5\)). The first endpoint coefficient
+\(\alpha\) of the scalar degree-five primitive is
+nonzero: \(Bx^2p_3\) has zero output through that row,
+giving \(\alpha E_c/B_c=-\int_0^1 xR(x)^2\,dx\).
+If a second endpoint row occurred before the fourth,
+the zero input \(Bxp_4\) would force \(\alpha=0\) by the
+two independent \(B,E\) readings (their heads vanish).
+Thus only the first endpoint appears on that prefix.
+
+### A matched fourth and the fifth quadratic
+
+Let \(d\) be the off-endpoint fourth debut. Match its
+head ratio with \(P=F+\kappa p_4\), so \(BP-\Omega\) is
+zero through that row. The true lower read is
+\[
+ L_P=((8\kappa-3)x+2-7\kappa)/5,\qquad
+ -(\kappa-1)d/5=\kappa L_P(d),\qquad
+ d=\frac{\kappa(7\kappa-2)}{(4\kappa+1)(2\kappa-1)} .
+\]
+In particular \(\kappa,\,\kappa\pm1,\,(4\kappa+1)(2\kappa-1)\)
+are nonzero, by the unsolved matching equation and \(d\ne0,1\).
+The commutator refund uses \(a,b,d\) and the endpoint.
+A first mismatch at a repeat of 1 or \(d\) would give
+\(JP=L_P=0\) there by the two lower reads, contradicting
+\(L_P(1)=(\kappa-1)/5\) or the equation at \(d\).
+The fixed head ratios rule out a first mismatch at \(a,b\).
+A new fifth debut \(g\) cannot match, since then the
+nonzero affine lower matching equation for \(d\) would
+have two roots. Thus its diagonal is zero.
+A second endpoint before this fifth would be compatible;
+the two reads of the zero scalar hull \(v_5=(x-d)p_4\)
+would again kill \(\alpha\).
+
+Fit \(Q,M\) on \(a,b,d\) as above. The fifth determinant
+\(Q\,JP-L_P Jv_5\), divided by \(x^2R(x)(x-d)\), is a
+nonzero guarded constant times
+\[
+ \begin{split}
+ H_\kappa(x)={}&
+ (268\kappa^4-132\kappa^3-168\kappa^2-2\kappa+9)x^2\\
+ &+(-516\kappa^4+260\kappa^3+303\kappa^2+3\kappa-10)x\\
+ &+246\kappa^4-129\kappa^3-132\kappa^2 .
+ \end{split}
+\]
+It vanishes at \(g\). The genuine \(JP(g)\) read gives
+\(u_g=JP(g)/L_P(g)\) with nonzero denominator: \(JP-L_PF
+=(\kappa-1)(-1/5)xp_4\) is nonzero there.
+
+### The two roots cannot both be new clocks
+
+Use the shared matched pair \(z_1,z_2\). Four off-endpoint
+head reads and the first endpoint refund their commutators.
+At the first later mismatch their true quintic and clock-
+multiple sextic outputs all vanish. There must be such a
+mismatch by the sixth weighted debut: if both matched at
+a new \(h\ne g\), they would imply \(P(h)=\Omega_h/B_h\)
+and \(v_5(h)=0\). The shared second-root identity applies
+with \(\gamma=(8\kappa+2)/5\ne0\); its paired determinant
+forces \(H_\kappa(h)=0\) at a new mismatch. It also forces
+this at a second endpoint mismatch by subtracting the
+first same-clock \(E\)-read: the effective base/head pair
+cannot be zero for a failure. But \(H_\kappa(1)=
+-(\kappa-1)(\kappa+1)^2(2\kappa-1)\ne0\).
+
+For any old off-endpoint repeat mismatch, the two
+base/head readings at the same clock are independent,
+so *every* tested ideal primitive there is zero. Old
+\(a,b\) are already compatible. For a repeat at \(d\)
+the two quintic zeros give
+\(g=J[xP](d)/JP(d)\) and \(J[v_5-\xi P](d)=0\).
+Substitution into the latter and \(H_\kappa(g)\) gives
+exact numerator gcd \(\kappa\), forbidden. For a repeat
+at \(g\) the \(z_1,xz_1\) zeros give \(J^2P(g)=J^3P(g)=0\).
+Solving the affine \(J^2P(g)/g^3=0\) in \(\kappa\)
+(its coefficient and constant are coprime) and substituting
+into \(J^3P(g),H_\kappa(g)\) gives exact gcd \(g\), also
+forbidden.
+
+Thus the mismatch is a new weighted \(h\). Both distinct
+new clocks \(g,h\) are the roots of the quadratic \(H_\kappa\).
+At \(h\) the shared paired combination gives \(JP(h)=u_h L_P(h)\)
+with \(L_P(h)\ne0\), and the true zero read of \(z_1\)
+then gives \(J[xP](h)=u_h M(h)\) by adding \(gJP(h)\);
+no zero output for \(xz\) at \(h\) is asserted. At \(g\)
+these equations were already paid by the zero diagonal.
+
+For either \(f=x^2P\) or \(f=xv_5\), let \(Q_f^0\) be
+the quadratic fit of \(Jf/u\) at \(a,b,d\).
+The true clock-multiple reads of \(z_1,z_2\) fit \(Jf/u\)
+by a cubic at \(a,b,d,g,h\), after adding back \(gM\)
+or \(\xi M\). The cubic differs from \(Q_f^0\) by a
+constant multiple of \(R(x)(x-d)\). Therefore
+\[
+ N_f=L_P Jf-JP Q_f^0,\qquad D_*=JP R(x)(x-d)
+\]
+have equal quotient at both roots of \(H_\kappa\).
+All actual denominators are nonzero. Reducing modulo
+the degree-two \(H_\kappa\), write \(N_f=n_0+n_1x\),
+\(D_*=d_0+d_1x\); the condition is \(n_1d_0-n_0d_1=0\).
+The two exact numerators have gcd, up to constants,
+\[
+ \kappa^6(\kappa-1)^4(\kappa+1)^{10} A^2 B,\qquad
+ A=H_\kappa(0)/(3\kappa^2),\quad
+ B=(100/3)\operatorname{Res}_x(H_\kappa,R).
+\]
+All remaining factors are forbidden-root tests:
+\(A=0\) would put 0 among the two roots, and \(B=0\)
+would put \(a\) or \(b\) among them. Neither can be a new
+weighted label. This excludes the headless third endpoint.
+
 ## Exact replays
 
 For the shared and pure arithmetic, run:
@@ -573,8 +785,15 @@ For that same replay plus the weighted fourth identities, run:
 
     python3 -B weighted_fourth.py
 
-Both use SymPy exact rationals and polynomial gcds. In the
+The headless third uses fixed literal clocks and one remaining
+parameter. Check its three exact branches separately:
+
+    python3 -B headless_third.py repeat-d
+    python3 -B headless_third.py repeat-g
+    python3 -B headless_third.py second-root
+
+All use SymPy exact rationals and polynomial gcds. In the
 pure case the additional guards \(I\) and \(h_6\) are nonzero
 respectively by \(\theta=t_0\ne c\) and by the fourth-head
-test; the weighted proof does not remove \(I=0\).
+test; the weighted proofs do not remove \(I=0\).
 The earlier fixed Lobatto replay cited above is reused unchanged.

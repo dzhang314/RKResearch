@@ -47,7 +47,14 @@ Such a nonpure \(u\) exists. Otherwise take the earliest onset of the \(\nu_4-1\
 
 Work on indices \(k{:}20\), padding every \(M_j\) by a zero at 20 before restriction, and call the resulting spaces \(U_j,\ 3\le j\le6\). This does not change the restricted ranks. \(N,Y\) commute with suffix restriction by upper triangularity; reverse the index order for the lower triangular chronological lemmas. The restricted \(D_j\in U_j\), \(j=3,\ldots,6\), by genuine scalar integration by parts on the full method, \(D_1=D_2=0\), and \(N U_j,Y U_j\subset U_{j+1}\). The first reversed row and clock are zero, \(b_{20}\ne0\), \(d_{19}\ne0\). Every \(U_j\) kills supported rooted columns of grade \(\le13-j\), because those columns vanish on the omitted prefix and the added terminal entry of each row is zero.
 
-No consecutive spaces can coincide. A plateau makes a common \(N,Y\)-invariant space containing \(d\) and hence \(w\), by the already established inverse argument in [the previous reverse plateau proof](DIRK-LINEAR-WORD-BOUND.md#use-the-reverse-flag-on-the-remaining-rows). Explicitly \((6(YN-NY)-Y^2)w=-6d\); project to nonzero \(Y\)-clocks and invert the compressed triangular operator with diagonal \(-y_i^2\). An invariant space is preserved by the inverse there. Pairing \(w\) with the supported \(g(C)u\) has value \(\int(1-x)g^2>0\). For this test the original grade-four representative of \(u\) can be lifted to the full tableau; its entry at 20 is immaterial. Thus if \(\dim U_6\le4\), the ranks are \(1,2,3,4\).
+No consecutive spaces coincide: on the actual suffix \(N,Y,b\),
+equality traps \(2D_2=0,\ 3D_3=3d\) in an invariant space, hence
+\(w\) by the [same two-seed step](DIRK-LINEAR-WORD-BOUND.md#use-the-reverse-flag-on-the-remaining-rows).
+Its clock multiple \(g(C)w\) pairs with the supported grade-four
+\(u\) as \(\int_0^1(1-x)g^2>0\), paid at grade
+\(4+\deg g+1\le9\), contrary to annihilation of \(u\) itself.
+Any terminal entry of the full lift is irrelevant since \(w_{20}=0\).
+Thus if \(\dim U_6\le4\), the ranks are \(1,2,3,4\).
 
 **Replacement for suffix quadrature.** At least five distinct proper \(y\ne0\) labels on the suffix support \(b\). More generally, if \(U=U_4\) or \(U_5\) is \(Y\)-invariant, at least five proper labels have \(b\)-block outside the corresponding block of \(U\). Indeed, for at most four such labels take their hull \(q\) in the original \(c\) coordinates. In the first case the suffix row \(w q(C)\) is zero. In the second it belongs to \(U\), by the direct splitting of an invariant space over diagonal eigenspaces (the zero-\(y\) block contributes zero). It kills the supported grade-eight descendant realizing \(x^a q(x)\). But the full paid pairing is \(\int_0^1(1-x)x^a q^2>0\). No pooled-coordinate summation on the suffix was used.
 

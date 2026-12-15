@@ -1970,22 +1970,18 @@ because they commute with suffix restriction and advance each
 reverse grade by one. The space contains the restriction of
 \(\mathbf d\).
 
-On this suffix the normalized identities give
-\[
-                   (6(YN-NY)-Y^2)\mathbf w=-6\mathbf d .
-\]
-Indeed \(N\mathbf w=Y\mathbf w/2\) and
-\(\mathbf d=NY\mathbf w-Y^2\mathbf w/3\). Project onto nonzero
-\(Y\)-clocks by polynomial interpolation in \(Y\); this preserves
-the common space and fixes \(\mathbf w\). Compress the displayed
-operator to that projection. It preserves the projected space
-and is upper triangular with nonzero diagonal \(-y_i^2\).
-Its inverse preserves the projected space by finite-dimensional
-injectivity. Hence the restriction of \(\mathbf w\) itself belongs
-to the common space. So does \(g(C)\mathbf w\) there, which must
-pair to zero with \(\mathbf u\) since \(\mathbf u\) is supported on
-the suffix and belongs to \(E_8^P\). But the genuine weighted
-pairing is \(\int_0^1(1-x)g(x)^2\,dx>0\). This is the contradiction.
+Use the
+[two-seed forcing lemma](../lean/RKCert/ReviewedNative/DIRKSeedReduction.lean#L25-L32)
+with the actual suffix \(N,Y,b\) and the diagonal of the normalized transpose.
+Its seeds \(2D_2=0,\ 3D_3=3d\) restrict unchanged since
+\(Yb,Y^2b\) vanish after \(t\). The lemma puts \(w=Yb\), hence
+\(g(C)w\), in this invariant space. The supported \(u\in E_3^P\)
+must annihilate that row, but their paid pairing is
+\(\int_0^1(1-x)g^2>0\) (grade \(3+\deg g+1\le7\)).
+Here the [two-seed rank step](../lean/RKCert/ReviewedNative/TwoSeedRank.lean#L18-L27)
+excludes \(g(C)w\); the
+[word-order reverse proof](../lean/RKCert/ReviewedNative/ACWordReverseRank.lean#L18-L29)
+excludes \(w\) itself by the constant read.
 
 ### Excluding the second 18-stage prefix rank tuple
 

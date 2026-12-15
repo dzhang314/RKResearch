@@ -257,21 +257,31 @@ pures through grade eight. These polynomials of degree at most seven
 form a plane by positivity of \(x(1-x)\). A basis is \(G\) and
 \(L_6+L_7\); only the latter is seen on the seven clean clocks.
 
-This pays the exact inputs of
+### The two clean refunds
+
+Let \(\Theta\in E_4\) have model \(Q\). Assume \(C\Theta\) vanishes
+off the clean rows, and \(F_7\) vanishes on the clean rows. There \(F_8\)
+reads only \(\mathbb R H_8(c)\), \(H_8=L_6+L_7\) modulo \(G\). Take the first
+physical reads of the first two distinct nonzero clean clocks
+\(u_1,u_2\), proper \(G\)-roots with \(Q(u_1)Q(u_2)\ne0\).
+The commutator on \(C\Theta\) is in \(F_7\); on \(C(C-u_1I)\Theta\)
+it is in \(F_8\) and vanishes at \(u_1\) by causality. The Legendre
+derivative identity and adjacent coprimality give
+\(H_8(u_1)=2u_1L_7(u_1)\ne0\), so its clean trace is zero. The
+[principal-entry test](../PROOF-CORE.md#1-where-a-defect-first-becomes-visible)
+forces both diagonals to vanish: the inputs first read nonzero at
+\(u_1,u_2\), respectively.
+
+The actual primitives at those rows therefore give
+\[
+ J[XQ](u_1)=J[X^2Q](u_1)=J[X(X-u_1)Q](u_2)=0,\qquad
+ J[X^3Q](u_1)+\gamma H_8(u_1)
+ =J[X^2(X-u_1)Q](u_2)+\gamma H_8(u_2)=0 .
+\]
+The two higher inputs differ by \(u_1 C^2\Theta\in E_6\), so their
+pure errors have the same clean coefficient \(\gamma\).
+In the present chart these are the five forward rows of
 [the fixed quartic comparison, §§2–4](dirk14-m5-two-reverse-zero-forward-exclusion/README.md#2-the-first-two-ordinary-clean-pivots-fix-the-forward-projective-quartic).
-Specifically take the first two distinct nonzero clean clocks \(u_1,u_2\)
-in chronological order. On \(C\Theta\) the grade-seven commutator
-forces zero diagonal at \(u_1\). On \(C(C-u_1 I)\Theta\) its grade-eight
-commutator vanishes already at \(u_1\). At such a node \(L_6=(2x-1)L_7\) by the Legendre
-derivative identity, so \(L_6+L_7=2xL_7\ne0\) by adjacent
-coprimality. This kills the sole visible
-\(L_6+L_7\) coefficient, and forces zero diagonal at \(u_2\).
-The three lower primitive values on \(xQ,x^2Q\) at \(u_1\) and
-\(x(x-u_1)Q\) at \(u_2\) therefore vanish. The two higher primitive
-values on \(x^3Q\) and \(x^2(x-u_1)Q\) there have the same scalar
-error coefficient since their inputs differ in grade at most six.
-These are exactly the five rows determining the projective quartic;
-no synthetic last-row equality is needed.
 
 In reverse chronology restrict to the eighteen rows and use **only
 anchored scalar polynomials** \(p(y)\), \(p(0)=0\). The last two

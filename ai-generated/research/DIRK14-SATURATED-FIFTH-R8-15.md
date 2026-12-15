@@ -630,30 +630,16 @@ Testing \(q\mathcal P_3\) on
 if it were zero the scalar \(q\)-moments would
 kill the eight active sums too.
 
-The [five forward evaluations](DIRK14-LAST-WEIGHTED-LOCAL-CUBIC.md#4-transfer-to-the-fixed-five-forward-and-three-reverse-evaluations)
-now apply to \(\Theta\) and the first two distinct
-proper clean labels \(a,b_*\). The first commutator
-on \(C\Theta\) is zero on clean rows. The second, on
-\(C(C-a)\Theta\), is in \(F_8\subset W_8\). Its scalar part
-vanishes at the literal origin and is orthogonal to
-\(\mathcal P_4\) for weight \(1-x\). Within the degree-six
-representatives modulo \(G\) this is one line: after
-factoring out \(x\), the five tests are independent by
-positivity for weight \(x(1-x)\). The line is represented by
-\(H_8=L_6+L_7\) modulo \(G\). At a proper root \(a\) of
-\(G\), the Legendre derivative identity gives
-\(H_8(a)=2aL_7(a)\ne0\). The second commutator is zero
-at \(a\) by causality, so it kills that line on all clean rows.
-The two actual diagonals are zero and the five reads are
-\[
- J[xR](a)=J[x^2R](a)=J[x(x-a)R](b_*)=0,\qquad
- J[x^3R](a)+\gamma H_8(a)=
- J[x^2(x-a)R](b_*)+\gamma H_8(b_*)=0 .
-\]
-The higher pure errors have the same scalar coefficient
-because their difference is grade at most seven. The
-five-row cofactor below fixes \(R\) up to scale and
-has nonzero quartic coordinate.
+On clean rows \(F_8\subset W_8\) reads only its scalar part,
+of degree at most six, anchored at zero and orthogonal to
+\(\mathcal P_4\) for \(1-x\) by the paid pure tests. The
+[shared trace calculation](DIRK14-LAST-WEIGHTED-LOCAL-CUBIC.md#4-transfer-to-the-fixed-five-forward-and-three-reverse-evaluations)
+puts these reads in \(\mathbb R(L_6+L_7)\).
+Apply the [two clean refunds](DIRK14-LAST-WEIGHTED-LOCAL-CUBIC.md#the-two-clean-refunds)
+with \(Q=R\) at the first two distinct proper clean clocks \(a,b_*\):
+\(F_7\) vanishes on every clean row and \(R,G\) are coprime. The five tests
+give the cofactor below, fixing \(R\) up to scale with nonzero
+quartic coordinate.
 
 Project in actual reverse order by class sums at the
 last reverse (earliest forward) representatives.

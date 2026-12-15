@@ -141,6 +141,35 @@ def json_digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
+def artifact_files(root):
+    return {f for f in root.rglob("*") if f.is_file() and f.name.endswith(ART_EXTS)}
+
+
+def artifact_stat(path):
+    st = path.stat()
+    return st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, st.st_ctime_ns
+
+
+def dependency_drift(snapshot, roots, before):
+    changes = [("added", f) for f in set().union(*(artifact_files(p) for p in roots)) - before]
+    for f, old in snapshot.items():
+        try:
+            now = artifact_stat(f)
+        except (FileNotFoundError, NotADirectoryError):
+            changes.append(("removed", f))
+            continue
+        if now != old:
+            changes.append(("modified", f))
+
+    def label(f):
+        for i, root in enumerate(roots):
+            if f.is_relative_to(root):
+                return f"search[{i}]/{f.relative_to(root).as_posix()}"
+        return f"explicit/{f.name}"
+
+    return sorted((tag, label(f)) for tag, f in changes)
+
+
 def dep_snapshot(lean, imports, needed):
     """Pin the setup's actual artifacts and all file-search fallbacks.
 
@@ -172,23 +201,24 @@ def dep_snapshot(lean, imports, needed):
         if directory.is_dir():
             important.update(p for p in directory.glob("*.so*") if p.is_file())
     snapshot = {}
-    for p in {*paths, builtins}:
+    roots = list(dict.fromkeys([*paths, builtins]))
+    for p in roots:
         if p.is_dir():
-            found = {f for f in p.rglob("*") if f.is_file() and f.name.endswith(ART_EXTS)}
+            found = artifact_files(p)
             snapshot.update((f, None) for f in found)
             if p == builtins:
                 important.update(found)
+    before = set(snapshot)
     snapshot.update((f, None) for f in important)
     for f in snapshot:
-        st = f.stat()
-        snapshot[f] = (st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, st.st_ctime_ns)
+        snapshot[f] = artifact_stat(f)
     runtime_env = {k: v for k, v in os.environ.items()
                    if k.startswith("LEAN_") or k in ("LD_PRELOAD", "LD_LIBRARY_PATH")}
     # No host paths are included in the receipt; they enter only this digest.
     key = json_digest([runtime_env, [(str(f), *snapshot[f]) for f in sorted(snapshot)],
                        [(str(f), digest(f)) for f in sorted(important - {f for f in important
                                                                        if f.is_relative_to(builtins)})]])
-    return key, snapshot, important, fallback
+    return key, snapshot, important, fallback, roots, before
 
 
 def old_checks(args, receipt, setup_fields, snapshot, important, fallback, modules):
@@ -345,7 +375,7 @@ def main():
         imports = {n: a for n, a in base["importArts"].items() if n not in modules}
         receipt["setup_base_sha256"] = digest(args.setup_base)
     setup_fields = dict(isModule=True, importArts=imports, plugins=[], dynlibs=[], options={})
-    snapshot_key, snapshot, important, fallback = dep_snapshot(lean, imports, needed)
+    snapshot_key, snapshot, important, fallback, roots, before = dep_snapshot(lean, imports, needed)
     receipt["resume_context"] = json_digest([snapshot_key, receipt.get("setup_base_sha256"),
                                              LEAN_OPTIONS, RSS_KIB, SECONDS, args.max_bytes])
     prior = old_checks(args, receipt, setup_fields, snapshot, important, fallback, modules) if args.reuse else {}
@@ -401,11 +431,13 @@ def main():
             count = len(re.findall(rb"(?m)^#print axioms\s", source.read_bytes()))
             if not count or output.count(b"depends on axioms:") != count:
                 fail = "missing axiom output"
-            for f, old in snapshot.items():
-                st = f.stat()
-                if (st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, st.st_ctime_ns) != old:
-                    fail = "base dependencies changed during replay"
-                    break
+            changed = dependency_drift(snapshot, roots, before)
+            if changed:
+                fail = "base dependencies changed during replay"
+                details = [f"\n{fail} ({len(changed)} paths):"] + [
+                    f"  {tag}: {path}" for tag, path in changed[:24]]
+                output += ("\n".join(details) + "\n").encode()
+                log.write_bytes(output)
         if digest(source) != sha:
             fail = "source changed during replay"
         fail = fail or low_space(run)

@@ -627,5 +627,6 @@ pair retains the nonzero pooled weight.
 This falls under the seven-distinct proof, with a raw literal
 origin only when clock zero was repeated. No placement claim from
 the noncore argument of §27 is used. Together the cases exclude
-this aligned \(r=3\), \(BF_5=0\), \(F_3\subset U\) branch. Ranks
-\(r=1,2\) and other nineteen-stage charts remain open.
+this aligned \(r=3\), \(BF_5=0\), \(F_3\subset U\) branch. The
+[missing-proper-clock proof](MISSING-PROPER-CLOCK.md) narrows a separate
+head-rank-two chart. Head ranks one and two remain open in general.

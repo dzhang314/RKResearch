@@ -1519,3 +1519,71 @@ ordered triples modulo 113 (`--legendre` in the
 [existing replay](four_clean_mod113.py)). This unit excludes
 the nonzero-origin-read case with \(\varphi(0)=0\); it does not
 treat \(\varphi(0)\ne0\).
+
+### A prefix restriction with nonzero origin read and fit
+
+Keep the nonzero origin read on \(N\), now with \(\varphi(0)\ne0\).
+The adjusted fit and \(f_1=0\) force \(h_1=0\). With \(\sigma_1=0\)
+this gives \(e_1\in N\), so the preceding \(\xi\) may be \(e_1\)
+and the clean \(F_6\) trace is still along \(L\). The raw part of
+\(g=\varphi(c)-f\) is \(\varphi(0)e_1+\delta e_i\), with \(i\)
+the only possible nonorigin silent raw, \(e_i\in U\) and
+\(\theta=c_i\). Omit the second summand when there is no misfit.
+
+Let \(x,y\) be the first two nonzero effective clean clocks in
+physical order. If \(\theta\delta=0\), or \(i\) is not strictly
+before \(x\), then the true grade-four \(Cg\) clears every
+strict predecessor of \(x\): all fit reads are zero and the
+clock mark clears any zero-clock clean predecessor and the
+raw origin. Its exact grade-five advance gives \(I_1(x)=0\),
+where \(I_1=J[X\varphi]\). For either arrangement the true
+grade-five \(C(C-xI)g\) clears all living predecessors of \(x,y\),
+since the only possible earlier clean clocks are \(0,x\).
+The remaining raw input is \(\delta\theta(\theta-x)e_i\).
+Both its advance and the grade-six pure correction have clean
+trace along \(L\), so for \(E=J[X(X-x)\varphi]\) one has
+\[
+                       L(x)E(y)-L(y)E(x)=0.
+\]
+
+If 0 is effective, the monic hull calculation above gives
+\(\varphi(X)(X-x)(X-y)=D_5/132\). Its roots are 5-integral units
+reducing to 3, so \(5I_1(x)\) reduces to \(x^5\ne0\).
+Otherwise the clean clocks are \(x,y,z,1\).
+The true terminal model \(\alpha F\), \(\alpha=42b_{19}\ne0\),
+gives the pure \(F_6\) column \(F(c)-T/\alpha\); its terminal
+read fixes its clean trace to \(kL\), \(k=1-1/\alpha\).
+Then \(F-kL\) vanishes at \(x,y,z\). The \(H_4P_4\) moments
+put \(\varphi(X)(X-x)(X-y)(X-z)\) in \(\operatorname{span}(F,L)\)
+by orthogonality to \(P_4\) for \((1-X)dX\); the zero at \(x\)
+makes it proportional to \(F-kL\) because \(F,L\) have no common
+root. The two read equations are now exactly those of the
+[raw-origin pencil in §11](#the-remaining-two-fits-and-a-shared-two-read-veto).
+Thus any survivor needs \(\theta\delta\ne0\) and \(i\) strictly
+before the first nonzero clean receiver \(x\).
+
+When **0 is effective**, this early misfit cannot have just
+the three distinct strict predecessor clocks \(\{0,\theta,a\}\)
+at \(x\) if \(f\) vanishes on the entire preceding zero fibre
+(in particular, if only the literal origin precedes \(x\) at zero).
+Let \(\alpha_a\) be the sum of the entries in row \(x\) at the
+preceding \(a\)-peers. The true scalar grade-four input
+\(X^2(X-\theta)^2\) gives
+\[
+ \alpha_a a^2(a-\theta)^2=\int_0^x X^2(X-\theta)^2\,dX\ne0
+\]
+by exactness at \(x\); the oriented integral is nonzero for
+either sign of \(x\). The genuine pure grade-four
+\((C-\theta I)f\) clears the \(\theta\)- and zero-fibres, and
+the \(a\)-peers all fit. Its pure grade-five advance at \(x\)
+therefore gives \(\alpha_a(a-\theta)\varphi(a)=0\), so
+\(\varphi(a)=0\).
+
+The scalar hull \(H=X(X-\theta)(X-a)\) and \(XH\) also clear
+the strict prefix and have exact advances at \(x\). Substituting
+\(X=xt\) into \(JH(x)=J[XH](x)=0\), with \(u=a/x,\ v=\theta/x\),
+gives \(1/4-(u+v)/3+uv/2=1/5-(u+v)/4+uv/3=0\).
+Thus \(u+v=6/5,\ uv=3/10\), so \(10u^2-12u+3=0\).
+But \(a,x\) are both roots of the fixed \(D_5/132\), hence
+\(u\) reduces to 1 at 5 and the quadratic to 1, a contradiction.
+No exclusion of other early-misfit prefixes is asserted.

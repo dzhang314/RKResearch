@@ -2,4 +2,5 @@ module
 
 import RKCert.ReviewedNative.DIRKOrderTwelveTerminalRank
 
+#check RKResearch.Certified.Graded.dirk_order_twelve_terminal_rank
 #print axioms RKResearch.Certified.Graded.dirk_order_twelve_terminal_rank

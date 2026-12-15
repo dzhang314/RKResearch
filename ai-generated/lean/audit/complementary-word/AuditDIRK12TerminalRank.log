@@ -1,1 +1,8 @@
+RKResearch.Certified.Graded.dirk_order_twelve_terminal_rank.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ha : A.IsLowerTriangular) (ho : RKResearch.HasOrder 12 A b)
+  {t : Fin s} (last : RKResearch.Certified.Graded.Reverse.LastActive b t) (diagonal : A t t = 0)
+  (clock : RKResearch.Certified.Graded.nodes A t = 1) :
+  19 + Module.finrank K ↥(RKResearch.Certified.Graded.acWordZeroSpace A 2) +
+      Module.finrank K ↥(RKResearch.Certified.Graded.reverseWordDefect A b 2) ≤
+    s + (RKResearch.Certified.Graded.zeroDiagonalSites A Finset.univ).card
 'RKResearch.Certified.Graded.dirk_order_twelve_terminal_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

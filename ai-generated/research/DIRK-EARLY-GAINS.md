@@ -154,6 +154,11 @@ Three simple exclusions will be useful.
 
 ## Polynomial continuation
 
+The [Lean scalar lemma](../lean/RKCert/ReviewedNative/Chronological/DIRKPolynomialContinuation.lean)
+checks the continuation below from the row recurrences, paid samples,
+and the failure of a lower-degree fit. The chronological rank cases
+that supply these hypotheses remain outside that certificate.
+
 Suppose scalars \(v_1,\ldots,v_m\) satisfy
 \[
  n v_{n-1}=(\gamma+\delta n)v_n\quad(2\le n\le m),\qquad

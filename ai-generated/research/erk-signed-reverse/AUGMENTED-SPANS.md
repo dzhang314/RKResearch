@@ -98,6 +98,49 @@ and [70-stage order-20 tableau](order-20-factorial-70/README.md#order-via-two-de
 have \(m=9\), covering right sizes 1–9, not the \(10+10\) split
 at order 20. This is a written reduction, not a Lean check.
 
+### Why Euler and midpoint branches cannot do this
+
+In every grade \(n\ge3\), their weighted profiles span a module
+containing a split copy of \(R^2\). Assume only \(2\mathbf b^{\mathsf T}\!\mathbf c=1\)
+over a nonzero commutative ring \(R\) with \(6\) and the mesh denominators
+invertible. Take any disjoint union of
+[signed Euler and midpoint branches](../MIDPOINT-CENTERED-PRIMITIVE.md),
+with arbitrary output weights. Literal folds as above are allowed:
+\(Q\) has one 1 per row, zeros elsewhere, hits every physical stage,
+and \(\widetilde A Q=QA\). Thus any preimage of a stage gives the
+same values of rooted columns there. Use \(D=1\) in the profile
+(rescaling its blocks by units does not affect splitting).
+
+Put
+\[
+ \mathbf c\coloneqq A\mathbf1,\quad C\coloneqq\operatorname{diag}(\mathbf c),\quad
+ \mathbf g\coloneqq 2A\mathbf c-C\mathbf c,\quad
+ \mathbf d\coloneqq(2A-C)\mathbf g . \tag{W}
+\]
+In every row \(d_i=\mu_i c_i\) with \(\mu_i\) a unit. For Euler
+\(\mathbf g=-\eta\mathbf c\), giving \(\mu_i=\eta^2\); for implicit
+midpoint \(\mathbf g=(h^2/4)\mathbf1\), giving \(\mu_i=h^2/4\).
+Explicit midpoint has \(g_j=0,-h^2\) at even, odd indices respectively.
+Rows use the opposite parity, so \((A\mathbf g)_j=-h^2 c_j,0\)
+respectively and \(\mu_j=-2h^2,h^2\).
+
+At grade three the normalized chain minus bush gives
+\((W_0\mathbf g,3W_0 A\mathbf g,0)\). Its entries generate the unit
+ideal, since \(c_i=\mu_i^{-1}(\tfrac23(3A\mathbf g)_i-c_i g_i)\).
+At grade \(n\ge4\) use the zero-augmentation combination
+\[
+ C^{n-4}(2(3A\mathbf g)-3C\mathbf g)=3C^{n-4}\mathbf d .
+\]
+Indeed \(3A\) extends the normalized size-three trees, and each
+\(C\) adds a root leaf. The first weighted block has entries
+\(3\mu_i b_i c_i^{n-3}\). No maximal ideal contains all of these:
+in its residue field every \(b_i c_i\) would vanish, contrary to
+\(2\mathbf b^{\mathsf T}\!\mathbf c=1\). Thus in either case a
+linear functional takes this profile to 1. Subtract its value on the
+bush times the last-coordinate functional. Together with that last
+coordinate this gives a left inverse on the two profiles, not just
+independence over a field.
+
 Ordinary order and a weighted transpose do not suffice. In the
 unmerged [order-six Euler extrapolation](../exact-order-over-rings/EULER-EXTRAPOLATION.md#extrapolation-with-no-extra-inverses)
 all weights are nonzero, so the weighted transpose exists over
@@ -105,6 +148,58 @@ all weights are nonzero, so the weighted transpose exists over
 \(2/3\), clock \(1/2\), and \((Ac)_i=0\). The size-three bush and
 chain have \(N_t\) values \(1/4\) and \(0\) there, so their first
 weighted blocks differ despite the same nonzero augmentation.
+
+## Reducing the top order to the two grafts involving a leaf
+
+At order \(p\ge4\), it suffices to check the two types of graft
+\((p-1,1)\) and \((1,p-1)\) under the following hypotheses. Work with
+integer augmented columns, \(D\ne0\), and componentwise multiplication
+including the last entry. Define
+\[
+ E_j(\mathbf u,\xi)\coloneqq(jB\mathbf u,D\xi),\qquad
+ \mathcal C\mathbf x\coloneqq\mathbf x\odot E_1\mathbf1 .
+ \tag{4}
+\]
+Here \(E_j\) is extension at size \(j\), and \(\mathcal C\) attaches a
+leaf to the root. Use graded modules through size \(p-1\) that contain the actual tree
+columns, for example the exact spans or superspaces verified by the
+lower-grade graft checks. At size one take the span of the leaf. Require
+closure under extension and leaf attachment whenever the resulting size
+is at most \(p-1\). Assume that, at each size
+\(2\le k\le\lceil p/2\rceil\), columns with zero last coordinate
+vanish at every stage of nonzero weight. This applies to saturated
+packets as well: an integer linear equality on generators passes to
+their saturation by cancelling a nonzero integer multiplier.
+
+For any graft \(\mathbf x\odot E_n\mathbf y\) with input sizes
+\(a,n\ge2\) and \(a+n=p\), the two factors have sizes \(a,n+1\).
+Write the smaller factor as \(\mathbf q\), of size
+\(k=\min(a,n+1)\le\lceil p/2\rceil\), and the other as \(\mathbf r\).
+Since \(\mathcal C^{k-1}\mathbf1\) has last coordinate \(D^{k-1}\),
+the column
+\(D^{k-1}\mathbf q-q_*\mathcal C^{k-1}\mathbf1\)
+has zero last coordinate. Multiplication by \(\mathbf r\) preserves
+both that zero and every zero at a stage of nonzero weight. Thus the
+residual in (2) on the original graft, multiplied by \(D^{k-1}\),
+is \(q_*\) times the residual on \(\mathcal C^{k-1}\mathbf r\).
+The latter is a graft of type \((p-1,1)\), since
+\(\mathcal C^{k-2}\mathbf r\) has size \(p-1\). Cancellation over the
+integers proves the claim. No new unit is needed upon base change.
+
+At \(p=20\), the \(10+10\) graft has factors of sizes 10 and 11.
+Only the first factor needs the stage identity. The decoder through
+size nine gives it: the root product at size ten uses primitives of
+size at most nine. No size-ten primitive identity is needed. An exact-arithmetic replay
+checked all 625 pairs of the two grade-ten bases for the 70-stage tableau.
+For the 57-stage order-18 tableau, the same identity passed all 3,217
+nonleaf pairs, in addition to the two leaf cases (55 rows each). Neither
+replay replaces the missing lower-grade Lean closure.
+
+This argument proves the top residuals, not closure at lower grades.
+To certify the top order one can take the kernel of (2) itself as the
+terminal module. A prescribed top packet may need a separate membership
+argument.
+
 
 ## Which coefficient rings preserve an order condition?
 

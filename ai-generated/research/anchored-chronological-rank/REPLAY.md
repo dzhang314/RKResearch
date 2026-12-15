@@ -257,3 +257,23 @@ SHA-256 of checked inputs:
 b9b483985a154d9d0399308d3e7733314aa2ea20e8f16e9ada10dd61f35137d4  Band.lean
 87afc2280847c4bab17bc0151e6fba19dbe57c3e94b438295f2fa3deb667aa19  AuditCommonSourceTransport.lean
 ```
+
+### Exact first-deficient block and error detection
+
+The [anchored row witness](../../lean/RKCert/ReviewedNative/Chronological/AnchoredWindow.lean)
+now supplies the actual prefix kernel and clock-image intersection. The
+[plateau rank lemma](../../lean/RKCert/ReviewedNative/Chronological/AnchoredPlateau.lean)
+uses that witness to split the exact charge of a flat interval. The
+[saturation calculation](../../lean/RKCert/ReviewedNative/Chronological/AnchoredSaturation.lean)
+then locates the three intervals of the first-deficient allocation. Finally
+[error detection](../../lean/RKCert/ReviewedNative/Chronological/AnchoredDetection.lean)
+proves that the primitive detects the error space at the start of the final
+block, whose physical endpoints are \(g^2+3g-1\) and \(g^2+5g-1\).
+
+The named modules and [import audit](AuditAnchoredDetection.lean) check
+against Lean 4.34.1 and 4.36.0. The five previous AnchoredWindow theorem
+signatures and two AnchoredCausal signatures are unchanged on both pins.
+These lemmas verify the interval and detection parts of the
+[written rank argument](../DIRK-ALL-FIRST-DEFICIENT.md), not its rational
+transfer or the resulting higher stage floors. Earlier receipts describe
+their original source revisions.

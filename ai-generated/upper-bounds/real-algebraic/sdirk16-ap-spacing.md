@@ -2398,3 +2398,9 @@ weak-mean chart. The exclusion retains all its ingress assumptions,
 including the sealed head and physical old-before-fresh chronology.
 It is not an unrestricted SDIRK10 stage bound or a Lean theorem.
 The [exact replay](sdirk16-weak-mean-both-last.py) uses the same terminal provider.
+
+The [dependent-defect companion](SDIRK16-WEAK-MEAN-DEPENDENT.md)
+covers a separate branch. A single source generates its paid
+contractions, and the case with first live label one and both missing
+labels last is excluded by a clock-only quadratic and an exact
+residual replay. Other placements and the unrestricted case remain open.

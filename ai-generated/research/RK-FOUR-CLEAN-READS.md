@@ -96,3 +96,45 @@ so its affine clean multiplier is identically zero. Consequently
 \((AZ_4)_q=q^2(q-x)(q-y)(q-z)\ne0\), again with \(z\) the only
 possible physical source. This contradiction excludes the four
 reads outright. It needs no marker or exceptional scalar bank.
+
+## Causal leading-coordinate detectors
+
+The same fourth-read contradiction holds with virtual evaluations that
+have consecutive **physical pivots**. Precisely, take four distinct
+nonzero clocks \(x,y,z,q\) with increasing physical indices \(j_s\)
+and \(j_q=j_z+1\). For each \(s\), use a row \(\ell_s\) supported
+only on clock \(s\) at physical indices at most \(j_s\), normalized
+by \(\ell_s\mathbf1=1\), with \(\ell_s U=0\) and
+\(\ell_s(e_{j_s})\ne0\). Use the literal first physical coordinate
+at the origin. Let \(I\) be the physical predecessors of \(j_q\)
+except row 1 and \(j_x,j_y,j_z\). Require the same surjection
+\(U|_I\) and codimension at most one of \(F_3|_I\), with
+\(F_3\subseteq U\). On **all four** detectors require traces of
+\(F_4,F_5\) in \(kw_s,w_sP_1(s)\), respectively, where
+\(w_s=\ell_s w\).
+
+Beyond scalar polynomial evaluation, clock-local support is used
+to give \(\ell_s(Cw)=s\ell_s(w)\). If the intended earlier detector
+reads of an input are zero, clear its \(I\)-coordinates by a genuine
+\(U\)-correction, or by \(F_3\) when fitting its restriction.
+Induction on the physical indices strictly before the receiving pivot
+then clears every actual input there: at an earlier pivot, all prior
+entries vanish, while its detector equation has a nonzero coefficient
+on that pivot. Thus the three-read bridge and the cubic fitting
+argument apply with actual strict-prefix zeros. Both corrected
+\(Z_3,Z_4\) vanish before \(j_z\), and
+\(\ell_z Z_3=H_3(z)\ne0\) gives \((Z_3)_{j_z}\ne0\).
+
+The double advance of \(Z_3\) is zero through \(j_q\), as before;
+the affine comparison is unchanged. At the final read **both** true
+advances are zero through \(j_z\), so
+\[
+ \ell_q(AZ_i)=\ell_q(e_{j_q})\,A_{j_q,j_z}(Z_i)_{j_z},
+ \qquad i=3,4.
+\]
+The same zero and nonzero conclusions give the contradiction.
+This proof does not assign a stage to an arbitrary virtual reading
+or assume triangularity of any projected matrix.
+
+The [ERK12 zero-debut inlet](ERK12-ZERO-DEBUT-PIVOTS.md) supplies
+these causal detectors under a nonexceptional split and prefix guard.

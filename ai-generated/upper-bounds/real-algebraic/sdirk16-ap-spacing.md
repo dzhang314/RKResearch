@@ -582,3 +582,70 @@ factors are excluded by the frame and distinct clocks. The
 guards and all polynomial identities. This closes only the stated
 sixteen-stage architecture; the real strict SDIRK10 interval remains
 15–17. The proof is written mathematics with exact algebra, not Lean.
+
+### Separating the old and live reverse chronologies
+
+Keep the sixteen-stage hypotheses of [the movable-clock argument](sdirk16-ap-spacing.md#allowing-both-later-old-reverse-clocks-to-vary), except for the link between the old and live chronologies. Write the old clocks as $1,a,b$ and the first two distinct live clocks as $y,z$, all in units of $G$. The other four live clocks can be in any order. The three old labels still occur among the six live ones.
+
+* **No permutation works** if both $y,z$ are old labels. In particular, one must introduce a label outside the old three in one of the first two live positions.
+* If $y=1$ but $z$ is completely free, **at most twelve real triples** $(a,b,z)$ survive the first-two-row conditions. In six or fewer, $z$ has algebraic degree six; in the other six or fewer, it has degree sixteen. In particular no rational $z$ can work.
+
+These are necessary conditions in the specified seven-row-head, three-port grouped architecture, not existence claims or a new unrestricted strict SDIRK10 bound.
+
+**Regular case.** Suppose $(g_3,(L\mathbf g)_3)\ne(0,0)$. The proof of $M\mathbf d=0$ and the rank-at-most-one restriction on $SE-EJ$ on correctable cubics in the linked argument use no live ordering. We first exclude old pure rank three through length three, in which case every cubic is correctable. On $(X-y)X^j$, $j=0,1,2$, the first two rows are $-\mu_y,-\mu_z$. For $y\ne0$, divide their minors on columns $(0,1),(0,2)$ by $y^2(z-y)$. They become
+$$
+ \frac{yz-y-z^2+3z}{6},\qquad
+ \frac{2y^2z-2y^2+yz^2-3z^3+12z^2}{24}.
+$$
+Their resultant in $z$ is $y^2/6912$. For $y=0$ the first row is evaluation at zero, so the second must vanish on both $X,X^2$, requiring $z=2$ and $z=3$. This rules out rank three for **any** distinct $y,z$.
+
+Thus the old pure rank is two. Equations (6) and (7) of the linked argument, including the undivided relation
+$2g_2((L\mathbf g)_3-g_3)=(b-1)g_3$, give the two cases below. That relation remains true for $g_2=0$, since then $g_3=0$ by rank two. The monic quadratic $Q=X^2-D_r\mathbf x^{\odot 2}$ is obtained by matching its old evaluations to $2Q(1)\mathbf g$. With $D=a^3-7a^2+10a-2$ the cases are
+$$
+\begin{array}{c|c|c}
+ b&t&Q\\ \hline
+ 4-a&0&X^2-4X+2\\
+ 2a-1&-2(a-1)(3a-5)/D&
+ X^2-\dfrac{2(a-1)(2a-3)}{(a-2)^2}X+
+ \dfrac{2(a-1)^2}{(a-3)(a-2)} .
+\end{array}
+$$
+The denominators are nonzero by the old frame determinant and the undivided third-row equation. Since $M\mathbf d=0$, the first row requires $\mu_y Q=0$. For each old choice of $y$ this numerator is coprime to $a^2-4a+2$, so $g_2\ne0$ in the cases at issue.
+
+For $K_j=(X-y)X^j$, $0\le j\le2$, append to the rows $\mu_y K_j,\mu_z K_j$ the row
+$$
+ \det[\mathbf g, X\mathbf g, K_j(\mathbf x)]_{\rm old}.
+$$
+This last row tests correctability. The resulting determinant must vanish, since on its last row's kernel the first two rows have rank at most one. For each ordered pair $y,z$ of distinct old labels, its numerator and the numerator of $\mu_yQ$ are coprime in $a$, with just the following exception. When $b=2a-1$ and $y=b$, the gcd is proportional to $4a^3-24a^2+39a-17$, a factor of the numerator of $g_3$. Its vanishing also forces $(L\mathbf g)_3=0$ by the undivided relation above, outside the regular case.
+
+If $y=1$ and $z$ is free, only $b=2a-1$ survives, with $4a^2-7a+1=0$. For each such $a$, after dividing out $z-1$ the determinant is a cubic in $z$. Eliminating $a$ requires
+$$
+ 11z^6-110z^5+307z^4-124z^3-172z^2+96z-12=0,
+$$
+irreducible over the rationals. This gives at most six triples.
+
+**Exceptional case.** Suppose $g_3=(L\mathbf g)_3=0$. Use (9) in the linked argument, so $a=3+2(b-1)/(b^2-4b+2)$, and put $k=S_{21}$. The projection (8) onto old row three and the first two live means has rank at most two on zero-model words through length four. For $K_j=(X-b)X^j$, $0\le j\le2$, the columns in that image are now
+$$
+ \mathbf v_j=
+ (-(JK_j)(b),-\mu_y K_j,kK_j(y)-\mu_z K_j)^{\mathsf T}.
+$$
+With $r=(b^3-6b^2+12b-4)/b^2$ and $(d,u,v)^{\mathsf T}=\mathbf v_1-r\mathbf v_0$, the two further columns from (11) are
+$$
+ \mathbf v_3=(bd,yu,zv)^{\mathsf T},\qquad
+ \mathbf v_4=(bd,u+(y-1)d,v+ku+(z-1-k)d)^{\mathsf T}.
+$$
+Here the $y-1$ term is necessary when the first live label moves. The same correction of $\mathbf d$ to the constant $d$ on all old rows gives that term directly from (3).
+
+A live row at $b$ with no strict live taps is impossible. In fact the old row $\mathbf e_3^{\mathsf T}(L-I)$ equals $\mu_bD_r$: both use only old coordinates and they agree on $\mathbf 1,\mathbf x,\mathbf g$ by the clock and the two exceptional equalities. Thus the difference $\lambda$ of the mean row at $b$ and $\mathbf e_3^{\mathsf T}$ satisfies $\lambda L=\lambda$, $\lambda X=b\lambda$, $\lambda\mathbf 1=0$. It kills every word, but the five polynomial and four zero-model columns already span all nine coordinates. This contradicts the nonzero fresh share.
+
+This excludes $y=b$. If $z=b$, the determinant on columns $0,1,2$ is $-b^2(y-b)^4y^2k/24$, forcing $k=0$ when $y\ne0$. If $y=a=0$, then $br\ne0$ by coprimality. Each of columns $0,1,2$ has third coordinate equal to its first plus $k$ times its second; the first two columns are independent since $b\ne0$. The same relation on column 3 forces $bkbr=0$, again $k=0$.
+
+For $(y,z)=(a,1)$ eliminate $k$ by taking resultants of the minor on columns $012$ against the minors on $013,014,023$. Every irreducible factor of their gcd divides
+$$
+ b(b-1)(b-2)(b^2-4b+2)(b^2-5b+2)(b^2-3b+1),
+$$
+excluded by the frame and distinct old clocks. The minor on $023$ removes a spurious quintic factor.
+
+Finally take $y=1$, $z\ne1,b$. Eliminate $k$ from $012$ against $013,014$, and divide both resultants by $b^2(b-1)^3(z-1)(z-b)$. The two remaining polynomials have resultant in $z$ proportional to $(b-1)^4$ times an irreducible degree-sixteen polynomial with exactly six real roots. Their penultimate subresultant is linear in $z$ with leading coefficient coprime to that polynomial; hence each possible $b$ gives at most one $z$. Eliminating $b$ instead yields $(z^2-5z+1)^2$ times an irreducible degree-sixteen polynomial, up to a constant. A quadratic $z$ is impossible: the second remaining equation has degree four in $b$ and retains its leading coefficient at both quadratic roots, which would bound the degree of $b$ by eight. This completes both assertions.
+
+Run `python3 -B sdirk16-live-chronology.py` for the exact SymPy arithmetic, including the irreducibility checks and real-root counts. This is a written proof with exact elimination, not a Lean theorem.

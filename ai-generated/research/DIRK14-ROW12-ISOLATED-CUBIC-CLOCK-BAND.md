@@ -594,3 +594,217 @@ not a folding theorem. This leaves the full signed-model
 exception open without the unpaid fourth-profile square.
 
 Replay the partial fixture and Gram test with `python3 -B dirk14-isolated-fourth-gram-replay.py`.
+
+
+## The remaining square reservoir at inactive rank three
+
+**Result.** Keep ordinary real width-20,
+one-dead DIRK14, the critical monomial model plane `x^k P1`,
+`1<=k<=5`, and the isolated distinct-seven tail: stage nineteen
+is unmeasured and the seven sites `I=12:18` are measured at
+distinct clocks. After the rank-four exclusion, the inactive
+band has one fourth head and rank three. The conclusions below
+are necessary conditions and an order-payment barrier, not an
+exclusion of this remaining band.
+
+Use the previous notation: `B=diag(b)`, `Z,CZ` have true
+grade-six lifts differing only at the dead site,
+`s_i=b_i Z_i` on `I`; the positive degree-four clock form
+for `s` has two-dimensional nondegenerate orthogonal
+complement `U` on `I`. The isolated cubic `d` is a
+single-clock indicator; on the tail it is supported at
+nineteen. The unique fourth head `H` vanishes on the live
+cubic-active sites, and may be chosen from the two heads
+above. All true pures through grade seven have zero read at
+the literal terminal. Masked forward seventh pures belong
+to the reflected seventh pure space, which, like the sixth,
+restricts injectively to the tail. A "lift" below concerns
+the actual grade of a forward profile; statements only about
+its live reads allow a correction at the single dead position.
+
+### A constant barycentric base and its lifts
+
+Put `N(x)=product_(i in I)(x-c_i)`. Since `H,CH,C^2H` have
+grades four, five, six, their paid cyclic tests give the
+five linear moments of `s_i H_i` through exponent four.
+In particular
+```
+s_i H_i N'(c_i) = ell(c_i)
+```
+for a nonzero affine polynomial `ell`. Nonzeroness follows
+from pure restriction injectivity, as the head is zero at
+nineteen and twenty. Every masked sixth pure, after normalizing
+at the measured sites, has a polynomial numerator of degree
+at most three, by the three tests of `Z,CZ,C^2 Z).
+The four independent measured restrictions are exactly this
+cubic polynomial room: the fifth pure direction is the
+isolated axis supplied by `Bd). Subtract a multiple of
+`d` to cancel the nineteenth read before extracting these
+four measured coordinates.
+
+Choose the true sixth pure `K` normalized by
+```
+s_i K_i N'(c_i)=1  (i in I),   K19=0.
+```
+If `ell` is constant, `K` is just the fourth head after
+rescaling. The polynomial numerator `x^3` has a true
+sixth pure lift with zero read at nineteen, so this lift
+agrees with `C^3K` on the tail. Their difference is seventh
+pure, and the masked seventh restriction is injective,
+hence they agree on all live sites. If `ell` is not
+constant, rescale the fourth head to `ell=x-a`. Then
+`(C-a)K-H` is seventh pure and has zero tail restriction,
+so vanishes on all live sites by the same argument.
+Polynomial division by `x-a` now gives true sixth-pure
+lifts of `C^j K` on live for all `0<=j<=3):
+use `K` and the head multiplied by scalar polynomials
+through degree two. Thus in either branch the live sixth
+pure space is exactly
+```
+span(d,K,CK,C^2 K,C^3 K).
+```
+And `K,CK` span `U` by their barycentric numerators.
+
+Comparing the actual true grade-six lifts of `Z,CZ`
+on the seven distinct sites, where `K_i!=0` and `d_i=0`,
+gives on all live sites
+```
+Z  = c^k     + alpha d + K P(c),
+CZ = c^(k+1) + beta  d + K x P(c),    deg P<=2.
+```
+Indeed initial norms allow two multipliers of degree at most
+three; their comparison gives `Q=xP` identically by the
+seven evaluations (degree at most four).
+
+### Exactly what a shorter lift could do
+
+Any nonzero advancing-plane column with a true grade-five
+lift is proportional to `Z`. To see this, such a lift agrees
+with a multiple of the dead axis strictly before row twelve.
+Its product by `C-c_j I` is therefore a grade-six column
+supported on the tail, hence a multiple of the supported
+line `R`. The scalar equation
+`(x-c_j)F in span(model(R))`, with `F in x^k P1` and
+`F != 0`, forces `F` proportional to `x^k` by degree.
+Thus no advancing vector has a grade-four lift: the only
+candidate is `Z`, whose clock multiple would then also
+have a grade-five lift and is independent.
+
+If `Z` does have a fifth-grade lift, necessarily
+`R` has model proportional to `(x-c_j)x^k`. The actual
+primitive of the lift, on live sites, equals its clock
+advance divided by `k+1` by the paid cyclic transfer.
+Both sides are now grade-six, so the pure error at the dead
+site is zero as well. The lift's dead-site value is nonzero
+(no supported fifth vector exists), hence
+`a_jj=c_j/(k+1)`. This possibility is **not** ruled out.
+In particular the bank only forbids a fifth lift for the
+row-twelve-zero witness and for the literal supported line,
+not for every mixture considered separately.
+
+More generally, a nonzero reweight `q(C)Z` with a true
+grade-five lift belongs to `W0` by its next clock advance.
+Writing it in `W0=L+span(e20)`, the scalar model of degree
+at most five forces the terminal axis coefficient to zero
+(the terminal model has degree seven). The preceding argument
+then leaves only the original `Z` direction. Thus a genuinely
+new clock reweight cannot obtain a shorter advancing lift.
+
+To track the paid degrees precisely, the measured numerator
+of any fifth pure has degree at most two, by four linear
+moments (use its first clock advance and the cyclic bank).
+After subtraction of the isolated `d` read this is the
+full live congruence, by sixth restriction injectivity.
+The fifth pure dimension is three or four.
+In the constant branch, dimension three means its head
+part is `span(K,CK)`; dimension four also gives a true
+fifth-grade lift of `C^2K`. In the affine branch,
+dimension three means head part `span(H,CH)`; dimension
+four gives a true grade-five lift of `K`, and of
+`CK,C^2K` by division by `x-a`. These statements do not
+assert that both branches have fifth rank three.
+
+### Constant numerator: two order-fifteen contractions
+
+Normalize `K=H` in this branch and write
+`P=p0+p1 x+p2 x^2`. The pure `C^3H` has a genuine grade-six
+lift modulo the dead site. Its square and one clock moment,
+together with the literal fourth-grade costs, give
+`b^T c^m H^2=0` for every `0<=m<=7`. The active part
+in the formula for `Z` drops out. Put
+```
+T_j=b^T c^j H^3,     M_n=sum_(i in I) s_i c_i^n H_i^2.
+```
+Here `T0=T1=0` are paid (grade at most thirteen), and
+```
+M0 = p2 T2,
+M1 = p1 T2 + p2 T3,
+M2 = p0 T2 + p1 T3 + p2 T4.
+```
+The two-by-two matrix with entries `M0,M1,M2` is the
+Gram on the basis `H,CH` of the nondegenerate `U).
+Hence `T2,T3` cannot both vanish. Both have cost at most
+fourteen before the output root: use the grade-six lift of
+`C^3H` for `T3`. This is a precise order-fifteen
+reservoir, without needing a condition for `T4`.
+
+If `Z` has no grade-five lift, `P` is quadratic and the
+fifth pure dimension is three. If `Z` has a fifth lift and
+the fifth pure dimension is three, `p2=0` and invertibility
+forces `p1 T2!=0`. If the fifth pure dimension is four,
+`Z` has a fifth lift and `T2=0` is paid by the fifth lift
+of `C^2H`; then invertibility forces `p2 T3!=0`.
+These are all exact alternatives, not proposed additional
+order-fourteen conditions.
+
+### Affine numerator: the residual sixth component
+
+Write `H=(C-a)K` on live and
+`P=P(a)+(x-a)P1`, with `deg P1<=1`.
+The two complement pairings with the nonzero `H` are
+```
+R_n=sum_(i in I) s_i c_i^n K_i H_i
+    = b^T[c^n P1(c) K H^2] + P(a) b^T[c^n K^2 H],
+      n=0,1.
+```
+The clock term of the expansion is paid: use the true
+sixth lifts of `C^j K`, `j<=3`, to pay
+`b^T c^(k+n) K H=0` (cost at most thirteen).
+The active term vanishes because `dH=0` on live sites.
+Since `K,CK` are a basis of the nondegenerate complement,
+`R0,R1` cannot both vanish.
+
+* If the fifth pure dimension is four, `K,CK,C^2K`
+  have true fifth lifts, and the first term in `R_n`
+  is paid. Hence `P(a)!=0` and one of the two
+  `K^2 H` contractions is a nonzero order-fifteen
+  remainder.
+* If the fifth pure dimension is three and `Z` has a
+  fifth lift, `P(a)=0`, and one of the two `K H^2 P1`
+  contractions is a nonzero order-fifteen remainder.
+* Otherwise `K` and `Z` need grade six and `P(a)!=0`.
+  The displayed complement contractions have terms of
+  ordinary orders fifteen and seventeen; the latter
+  cannot be dropped by simply dividing by the head's
+  clock factor. If `k<=4`, `P` must be quadratic:
+  otherwise the true lift of `(C-a)Z` would have
+  model degree at most five and defect `H P` of
+  grade at most five, contrary to the unique possible
+  fifth-lift direction.
+
+There is a smaller conditional test in this last branch.
+The two contractions `S_n=sum_I s_i c_i^n H_i^2`, `n=0,1`,
+cost at most order fifteen by expansion; in particular
+`S0=P(a)b^T K H^2`, since its clock and `H^3P1` terms
+are paid. If both `S0,S1` vanished, the actual compressed
+clock `T=Pi_U C|_U` would have to be a size-two Jordan
+block at `a`. Indeed `TK=CK` and `H=(T-a)K`. The two
+zeros make `H` null and `TH` orthogonal to `H`, so
+`TH=rho H`. The cyclic pair `K,TK` gives eigenvalues
+`a,rho`. Distinct eigenvalues of a self-adjoint operator
+on this nondegenerate two-space would make the null
+eigenline orthogonal to both eigenlines, impossible.
+Hence `rho=a` and the operator is not scalar because
+`K,TK` are independent. This only identifies a remaining
+spectral exception; it does not assert either contraction
+vanishes at order fourteen.

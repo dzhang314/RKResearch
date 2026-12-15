@@ -8,6 +8,8 @@ surplus for full rooted order.
 
 The [later double-gain proof](DIRK14-PRIMITIVE-CORE.md#consequence-for-dirk-stage-counts) lowers the second DIRK threshold from ten to eight. Its stronger stage counts are written results; the table and Lean certificates below retain the earlier threshold.
 
+The [shared-source proof](DIRK-GRADE-SEVEN-SHARED-SOURCE.md#the-new-balanced-count) now also pays the second DIRK threshold at grade seven cumulatively. It does not claim that grade seven alone always gains two or that the earlier rooted surplus is additive.
+
 ## Count the same residual layers from both ends
 
 At order 256, linear word conditions alone force **1312 DIRK stages**

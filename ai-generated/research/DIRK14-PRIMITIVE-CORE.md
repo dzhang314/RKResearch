@@ -716,3 +716,7 @@ needs more than the stated truncated advances, triangularity,
 and basis ranks. In particular the replay does not assert
 realization by causal projection of actual RK profiles or
 their forward–adjoint moment pairings.
+
+The [shared-source proof](DIRK-GRADE-SEVEN-SHARED-SOURCE.md) exploits
+that missing interpolation structure to pay the second rank layer
+through grade seven cumulatively.

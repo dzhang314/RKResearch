@@ -4109,3 +4109,32 @@ a proper algebraic condition even if the quiet site is
 fourth-last. These are necessary scalar guards, not
 constructions or an exclusion of eight distinct living
 stages with a quiet late site.
+
+### The raw-origin quiet norm is irreducible
+
+For the seven-live raw-origin pencil in the variable
+\(v=\lambda/(1-7\lambda)\), let \(N(v)\) be the 60-factor
+product in the quiet-receiver guard above. Then \(N\) is
+squarefree and irreducible over \(\mathbb Q\), of degree 60.
+In particular an admissible root \(v\) identifies a unique
+receiving root and unordered triple satisfying the quartic
+identity \(M=0\).
+
+Indeed \(N\) has degree at most 60 and belongs to
+\(\mathbb Z[1/132][v]\) by symmetry in the six roots of the
+pencil with constant leading coefficient \(132\). The
+[exact replay](raw_origin_quiet_norm.py) uses split fibres
+modulo \(900001\) and \(50021\): it checks all six distinct
+roots of each sampled pencil, interpolates from 61 fibres,
+then checks nine more fibres in each characteristic.
+The degree is 60 at both primes. The irreducible factor degrees
+are \(1,2,57\) and \(15,45\), respectively, all with
+multiplicity one. There is no common proper positive subset sum
+among these two degree lists, so Gauss's lemma excludes any rational
+factor. Near an admissible complex parameter the six pencil roots
+are distinct, so one can choose them as local analytic functions.
+Two vanishing factors of the product would make the root of
+\(N\) multiple, contradicting squarefreeness. Thus the receiving
+root and later triple are fixed as a root and a set, respectively,
+by the Galois group over \(\mathbb Q(v)\). This is a finite
+candidate filter, not an exclusion of the residual tableau chart.

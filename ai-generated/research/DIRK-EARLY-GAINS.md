@@ -342,6 +342,10 @@ The [Lean proof for the six-input case](../lean/RKCert/ReviewedNative/Chronologi
 checks the dependent affine split and both literal minors. It takes
 the compressed-row equations, the zero-pattern exclusions and
 singularity of the displayed minor as hypotheses.
+The [native forward-word minor lemma](../lean/RKCert/ReviewedNative/Chronological/DIRKWordSixMinor.lean)
+derives that singularity from the two-grade dimension cap and
+the existing six-column chronological compression. The compressed
+recurrences and zero-pattern exclusions are separate.
 
 ## Count
 

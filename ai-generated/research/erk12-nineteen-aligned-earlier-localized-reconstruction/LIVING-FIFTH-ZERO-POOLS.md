@@ -1,0 +1,697 @@
+# Clock pools for a nonzero living fifth profile
+
+In the real ordinary order-12, width-19, aligned earlier-localized case with a raw nonunit pole, suppose \(F_3\subseteq U\), \((f_5,f_6)=(5,7)\), and the fifth pure space has a living read. The weighted-head fit below makes \(U\) raw, then gives a shared clock-fibre rank argument. When all ordinary \(h\)-clock pools vanish, head length three runs out of active sites. Head length two reduces to seven opposite-weight clock pairs; the forced early repeat and the paid sixth conditions then contradict the quadrature rule. These exclude only the stated zero-pool cases for head lengths two and three. The unrestricted lower bound is unchanged.
+
+## Living fifth pure space with invariant third: raw count and an ordinary-pool exclusion
+
+**Scope.** The real strict ordinary order-12 width-19 aligned
+earlier-localized \((f_5,f_6)=(5,7)\) chart of §§4–6 in
+ai-generated/research/erk12-nineteen-aligned-earlier-localized-reconstruction/README.md.
+Use the genuine sixth spill and the actual one-escape form
+\[
+ F_5=U+w\mathcal P_{r-1}(C),\quad
+ V=F_5+CF_5=U+w\mathcal P_r(C),\quad \dim U=5-r,
+ \qquad F_3\subseteq U,\quad BU=0\text{ not assumed},
+\]
+where \(C\) is the forward clock, \(B=\operatorname{diag}(b)\),
+and \(w\) is a fifth pure. The actual localized \(\sigma\in L_3\)
+has clock \(\theta\ne1\) and raw latest support \(p\)
+with \(h_p\sigma_p\ne0\). Use original
+\[
+ W=\operatorname{Ann}E_6=h\mathcal P_3(C)+\mathbb R\sigma,\quad
+ \sigma\notin h\mathcal P_4(C),\quad hE_9=0.
+\]
+The chart supplies at least five distinct active \(h\)-labels,
+terminal literal clock one, and the invariant-intermediate debit
+at grade six. Assume \(BF_5\ne0\); this is *not* the wholly-raw
+fifth-space branch. As usual \(F_3\) has rank at least two by
+the original no-duplicate floor at width eighteen, so \(1\le r\le3\).
+
+**Results.** Without a pooled-label assumption:
+1. \(BU=0\), \(BF_5\) has rank \(r\),
+   \(V\cap\ker B=U\), and the number \(m^\circ\) of anchored
+   raw positions (literal origin excluded) satisfies
+   \[
+       m^\circ\le 7-r+\deg P\le11-2r,\quad
+       Bw=(h-\rho\sigma)P(C),\quad
+       0\ne P\in \mathcal P_{4-r},\quad \rho=h_p/\sigma_p .
+   \]
+   Row/column identifications in the weighted products are
+   componentwise.
+2. For \(r=3\), the ordinary pools
+   \(H_a:=\sum_{c_i=a}h_i\) cannot all vanish. Thus this
+   remaining living-fifth, length-three branch has at least
+   eleven nonzero \(H_a\). No claim about its existence, or
+   the zero-pool cases \(r=1,2\), is made.
+
+### The same paid weighted-head fit in both pool regimes
+
+The actual \(5+6\) output pairing gives \(BF_5\subset W\).
+Since \(U\) is clock invariant, \(BU\) is a clock-invariant
+subspace in \(W\). Every successive allowed mark drops the
+polynomial degree bound by one: compare \(hCP(C)\) with its
+new representation in \(h\mathcal P_3+\mathbb R\sigma\),
+using independence of \(h\mathcal P_4\) and \(\sigma\), and
+injectivity of the degree-at-most-four evaluation on the active
+labels. Hence the only invariant part of \(W\) is \(\mathbb R\sigma\).
+The raw \(p\)-read now forces \(BU=0\). Apply the same mark
+calculation to \(Bw,C Bw,\ldots,C^{r-1}Bw\in W\).
+It yields \(Bw=hP(C)+\tau\sigma\) with \(\deg P\le4-r\).
+The raw \(p\)-read gives \(\tau=-\rho P(\theta)\). If \(P=0\)
+then \(Bw=0\) and \(BF_5=0\), excluded.
+
+If some \(H_a\ne0\), there are at least eleven such labels:
+the ten tests \(h c^j=0\), \(0\le j\le9\), follow from
+\(hE_9=0\). If all \(H_a=0\), define
+\(\gamma_a=\sum_{c_i=a}h_i w_i\). Not all \(\gamma\) can
+vanish. Otherwise each clock restriction \(w^a\) kills
+\(h\mathcal P_3\) and \(\sigma\), the latter by clock locality,
+and its ordinary weighted read is zero by the weighted-head
+fit since \(H_a=0\) and \(\sigma\mathbf1=0\). The anchored
+\(w^a\) is therefore in \(F_6\): it lies in \(E_6\) and
+its scalar model, with zero constant and zero ordinary moments
+through degree five, is zero by testing the model divided by
+\(X\). The invariant span of \(U,w^a\) would be an intermediate
+between \(F_5\) and \(F_6\), impossible at gain two. The paid
+pairings between \(h\mathcal P_3\) and \(w\mathcal P_r\subset
+F_6\) give the zero \(\gamma\)-moments through degree \(r+3\);
+hence at least \(r+5\) of the \(\gamma_a\) are nonzero.
+
+Thus in either regime at least \(r+5\) distinct labels are
+\(h\)-active. After excluding the pole and all roots of \(P\),
+at least \(r+5-1-(4-r)=2r\ge r+1\) are left. At each such label
+some living stage has nonzero \(w\)-read, since \(Bw=hP(C)\)
+off the pole. The same distinct labels therefore detect a
+multiplier through degree \(r\) in the weighted \(V\)-reads.
+This proves both pure-kernel identities and weighted rank.
+
+Restrict \(W=(h-\rho\sigma)\mathcal P_3+
+\mathbb R\sigma\) to the anchored raw positions. The weighted
+head fit shows \(h-\rho\sigma\) there is supported only on
+roots of \(P\), so the restriction has rank at most
+\(1+\deg P\). Its kernel consists of anchored raw vectors of
+\(E_6\), hence belongs to \(F_6\cap\ker B\) by the same scalar
+separation. Since \(F_6/V\) is one-dimensional and the raw
+kernel in \(V\) is \(U\), that kernel has dimension at most
+\(6-r\). This proves the raw bound in (1).
+
+### The zero-pool count at length three
+
+Suppose \(r=3\) and all \(H_a=0\). Then \(\dim U=2\) and
+\(F_3=U\). For \(u\in U\), the actual \(3+6\) pairing with
+\(hE_9=0\) puts \(h\odot u\) in \(W\). The proof above gives
+at least six distinct offpole active living labels; on these
+\(u=0\) by rawness. It follows that
+\[
+                 h\odot U\subseteq\mathbb R\sigma.
+\]
+Each of at least eight nonzero \(\gamma\)-labels has at
+least two \(h\)-active positions, because \(H_a=0\).
+The literal terminal has \(h_{19}=0\) by strictness and
+its unit clock, and is living.
+
+If some \(u\in U\) has a nonzero active read, write
+\(h\odot u=\mu\sigma\), \(\mu\ne0\). Then \(\sigma\) is
+supported only on the active pole positions; the active
+read rank of \(U\) is at most one. Since \(U\) is raw and
+two-dimensional, at least one additional actual raw position
+is \(h\)-silent. Thus at most seventeen positions are active.
+The pole must itself be a nonzero \(\gamma\)-label: if not,
+its nonzero \(h_p\) and \(H_\theta=0\) would add two more
+positions to the sixteen already needed. There are therefore
+two or three active pole positions. Write their nonzero
+\(h\)-reads as \(H_i\). Since \(\sigma\mathbf1=\sigma u=0\),
+\[
+        \sum_i H_i=0,\qquad
+        \sum_i\sigma_i=0,\qquad
+        \sum_i\sigma_i^2/H_i=0 .
+\]
+The nondegenerate form \(\operatorname{diag}(1/H_i)\)
+restricted to the zero-sum hyperplane has radical precisely
+\(\mathbb R(H_i)\); its quotient has dimension at most one
+and is therefore anisotropic. Consequently \(\sigma\) is
+proportional to \(h\) on the entire active pole fibre, which
+gives \(\gamma_\theta=0\) from \(\sigma w=0\), a contradiction.
+
+It follows \(U\) has no active read. Its two dimensions
+require two silent raw positions in addition to the silent
+living terminal. This leaves exactly sixteen active positions:
+eight \(\gamma\)-labels with exactly two active positions each,
+necessarily including the pole. The two silent raw axes span
+\(U\), so \(\sigma\) vanishes on them. The nonunit pole is
+not terminal, hence \(\sigma\) is supported on the two active
+pole reads. Since both its sum and the pool of \(h\) are zero,
+it is again proportional to the full active pole row and
+\(\gamma_\theta=0\), the final contradiction.
+
+No fitted numerical expressions or lower-width comparison are
+used. No repository edits.
+
+## A clock-fibre Gram budget for the living fifth space
+
+Use the true real aligned order-12 width-19 earlier-localized
+hypotheses of [weighted-head fit](#living-fifth-pure-space-with-invariant-third-raw-count-and-an-ordinary-pool-exclusion)
+and suppose \(BF_5\ne0\), \(F_3\subseteq U\), and all ordinary
+\(h\)-pools vanish. The weighted-head fit, rawness of \(U\),
+and \(g\ge r+5\) nonzero head pools are proved there.
+Here take \(r=2\) or \(3\). The two-head rank lemma for \(r=2\)
+gives \(F_4=U+\mathbb Rw\); for \(r=3\), \(F_3=U\) and the
+grade-four debit gives \(f_4=4\). Since \(CF_4\subset F_5\),
+the length-three head restriction of \(F_4\) is coefficients
+in \(\mathcal P_1(C)\), of dimension two, so \(w,Cw\in F_4\).
+Thus for both ranks \(U,w\subset F_4\), and no grade higher
+than eight is used for the following product tests.
+
+At one numerical label, retain only the \(m_a\) coordinates
+with \(h_i\ne0\). Set \(\gamma_a=\sum h_i w_i\) on this
+fibre, and let \(t_a\) be the dimension of the actual retained
+reads of the local part \(U_a\). Since \(CU\subset U\), all
+localizations into \(U_a\) are genuine \(F_4\) pures.
+For the nondegenerate real symmetric form
+\[
+              \langle x,y\rangle_a=\sum_{i:c_i=a}h_i x_i y_i
+\]
+on the active coordinates, the local \(U_a\) reads are
+totally isotropic, orthogonal to \(1\), and orthogonal to \(w\):
+these are \(hu^a\), \(h(u^a w)\) and \(h(u^a v^a)\) tests,
+paid by \(hE_9=0\). If \(\gamma_a\ne0\), the \(1,w\)
+Gram determinant is \(-\gamma_a^2\), since the ordinary
+pool \(\langle 1,1\rangle_a=0\). Their span is nondegenerate.
+Thus on a nonzero head label
+\[
+                       m_a\ge 2+2t_a .
+\]
+On any other active label \(m_a\ge 2t_a\), by isotropy in
+the full nondegenerate form, and also \(m_a\ge2\) because its
+ordinary pool is zero. These are raw core constraints even
+if the active \(h\)-coordinates are living. In particular
+\(U_a\) has zero active read at any nonzero head label with
+just two or three active coordinates.
+
+Let \(M\) count all active physical positions and
+\(t=\sum_a t_a\) be the active read rank of \(U\).
+There are at least \((5-r)-t\) silent raw positions to hold
+the remaining dimensions of \(U\), and the literal terminal
+is a separate silent living position. Therefore
+\[
+ 19\ \ge\ M+(5-r)-t+1
+       \ \ge\ 2g+(5-r)+t+1
+       \ \ge\ 16+r+t .
+\]
+For \(r=3\) this gives \(t=0,\ g=8,\ M=16\), so the two raw
+silent positions are literal axes spanning \(U\). The pole is
+among the eight head labels, with exactly two active reads;
+all silent positions are the two \(U\)-axes and the unit
+terminal. Hence \(\sigma\) supported at this nonunit clock
+is proportional to the \(h\)-pole row (each sums to zero),
+giving \(\gamma_\theta=0\), contradiction. This is a simpler
+replacement for the special pole argument in the first note.
+
+For \(r=2\), \(g=7\) and \(t\le1\). More precisely:
+
+* \(t=0,M=14\): every head label has two active reads, and
+  there are no other active labels. The pole must use a
+  silent position outside \(U\)'s annihilator constraints:
+  if \(\sigma\) vanished at every silent position, it would
+  be supported on the two active pole reads and kill their
+  head pool as above. In particular at least one silent
+  nonterminal position shares the pole clock and has nonzero
+  \(\sigma\). This assertion does not make the three silent
+  raw core directions literal axes when four raw silent
+  sites are available.
+* \(t=0,M=15\): there is one head label with three active
+  reads, six with two, and no others. All three silent raw
+  positions are literal axes spanning \(U\). The three-active
+  label must be the pole, by the same two-active contradiction.
+  At that pole \(\sigma\) is supported on exactly two of the
+  three active positions, with opposite reads. Indeed if it
+  used all three, the paid \(\sigma\) moments of \(1,w,w^2\)
+  (degrees \(0,4,8\)) make \(w\) constant on its support:
+  three distinct values give a Vandermonde contradiction,
+  and exactly two values would force the singleton
+  coefficient to vanish. Constancy on all three would kill
+  the pole head pool, so support is exactly two.
+* \(t=1,M=16\): precisely two silent raw sites are literal
+  axes in \(U\). Either there is a single four-active head
+  label, the other head labels each double, or all seven
+  head labels are double and there is a single two-active
+  non-head label. The exceptional label is exactly the pole:
+  every other label is double with nonzero head, impossible
+  for the pole since all silent sites are the two axes
+  and the terminal. In the two-active non-head alternative,
+  the active core direction is constant on the two positions
+  (the \(h\)-reads are opposite), so both positions are raw.
+  The localized \(\sigma\) is then a literal opposite pair,
+  and the \(w\)-reads there coincide.
+
+The three alternatives are genuine necessary inventories, not an
+exclusion of the living-fifth \(r=2\) chart. No claim about \(r=1\)
+from this Gram count: the full core/head products at grade eight
+are not generally paid there. No repository edits.
+
+### All three inventories give the same literal-pair comparison
+
+In the four-active \(t=1\) type, the span of \(1,w,u\) on
+the four active pole sites has dimension three, where \(u\)
+is an active \(U\) generator. This follows from the
+nondegenerate \(1,w\)-block and orthogonality of \(u\).
+All pair products of these three vectors kill \(\sigma\):
+\(U,w\subset F_4\) and \(\sigma E_8=0\). If \(\sigma\) used
+all four coordinates it would have a three-dimensional totally
+isotropic space in a nondegenerate four-dimensional diagonal
+form. If it used three, restriction retains rank at least
+two in a nondegenerate dimension-three diagonal form. Both
+are impossible. Thus \(\sigma\) is a literal opposite pair,
+where \(w\) and \(u\) have equal reads. The two \(h\)-reads
+of this pair sum to zero: otherwise aggregate the pair and
+use the same \(1,w\)-Gram argument on the resulting three
+nonzero \(h\)-weights. The one-dimensional nondegenerate
+complement cannot contain the nonzero isotropic \(u\).
+It follows from \(hu=h(uw)=0\) and \(\gamma_\theta\ne0\)
+that \(u\) vanishes on the other two active pole sites.
+Thus its common pair read is nonzero and both pair sites
+are physically raw. This is a core direction just as in
+the other \(t=1\) type.
+
+For \(t=0,M=14\), the three-dimensional \(U\) is supported
+on the four silent nonterminal positions, excluding the
+living terminal. Since \(\sigma\) must use one of these
+and kills \(U\), \(U\) is exactly the kernel of \(\sigma\)
+restricted to these four positions. Let \(m\) count its
+nonzero reads within them. On the \(m\) sites the projected
+\(U\)-rank is \(m-1\), and its products kill \(\sigma\);
+the diagonal form is nondegenerate, hence \(m\le2\).
+If \(m=2\), their \(\sigma\)-weights are opposite
+(the local one-dimensional kernel is isotropic).
+The sum of their axes is a genuine \(U\) direction, so
+\(\sigma(uw)=0\) makes \(w\) equal on the two silent sites.
+Their cancelled \(\sigma\)-sum then means the two active
+pole \(\sigma\)-reads are also opposite, and \(\sigma w=0\)
+makes \(w\) equal on the two active sites, contrary to
+\(\gamma_\theta\ne0\). Thus \(m=1\). The total \(\sigma\)
+support has size at most three. All its supported \(w\)-reads
+coincide by the paid \(\sigma(1,w,w^2)\) tests (three distinct
+values would be Vandermonde, and two values among a support
+of size at most three would leave a forbidden singleton).
+It cannot include both active pole sites. Consequently
+\(\sigma\) is a literal opposite pair at raw \(p\) and one
+silent mate. The other three silent positions are axes in
+\(U\). Both this argument and the \(t=0,M=15\) argument allow
+the earlier mate to be living.
+
+It follows that the genuine raw-pole projection into the
+earlier mate, followed by removal of the three now-literal
+\(U\)-axes, has one common shape for *all* zero-pool \(r=2\)
+inventories:
+* exactly fourteen active coordinates forming seven opposite
+  two-site \(h\)-pairs at distinct numerical labels, including
+  the literal origin at zero within its pair;
+* the silent literal terminal at clock one, possibly sharing a
+  numerical label with an active pair;
+* each \(w\)-contrast within an active pair is nonzero.
+
+For \(t=0,M=14\) folding moves the weight at \(p\) onto its
+silent mate. For \(t=0,M=15\) it aggregates two active weights
+with nonzero sum: if their sum vanished, the third nonzero
+weight could not make the ordinary pool zero. In either
+\(t=1\) case, the balanced raw pair becomes the third silent
+\(U\)-axis. These observations account for all fourteen active
+sites and the retained terminal, so the retained literal origin
+is necessarily one of the active sites. No claim of order
+twelve after either comparison deletion is needed.
+
+The literal origin has \(w_1=0\) but nonzero \(\bar h_1\).
+The true transported fit \(Bw=\bar h P(C)\) therefore
+forces \(P(0)=0\). Indeed the localized \(\sigma\) kills
+under the first insertion and the \(B\)-weights are unchanged
+because \(p\) was raw. Thus \(P\) has at most one *nonzero*
+root. Every active pair at any other nonzero clock consists
+of two living stages, and the sum of their two ordinary weights is
+nonzero: otherwise both ordinary weights and the two distinct
+head values violate the zero weighted head-pool identity.
+
+### Exact sixth contrast and terminal extension
+
+In the fifteen-dimensional strict comparison the exact
+\(E_6\) annihilator is still \(\bar h\mathcal P_3(C)\).
+The two-site contrast map \(\mathcal D\) at the seven
+active pairs has rank seven on the full coordinate space;
+inside \(E_6\), its image has rank \(7-4=3\).
+The three columns \(w,Cw,C^2w\) give independent contrasts,
+since all seven head contrasts are nonzero and the clocks
+are distinct. Thus every sixth profile's contrast is the
+head contrast times a polynomial through degree two.
+Its contrast-free space has dimension eight and equals
+the span of the clock functions and the literal terminal axis:
+if terminal clock is new, there are eight clock functions
+including that axis; if it repeats an active label, there
+are seven and the axis adds one.
+
+In particular the genuine terminal marker
+\(\tau=XD_5(X)(c)-e_{19}/(42b_{19})\), in physical units,
+has zero contrast on every active pair. It is not zero:
+seven distinct active labels cannot all be roots of the
+degree-six polynomial \(XD_5(X)\). The marker is a sixth
+pure by the actual paid terminal-axis argument (not a
+Lobatto assumption). It is independent of the three head
+marks, which have independent contrasts. Consequently
+\[
+             \pi F_6=\langle w,Cw,C^2w,\tau\rangle
+\]
+in this zero-pool rank-two comparison. This gives the
+previously unmeasured sixth direction in terms of the
+known literal terminal; it does not yet rule out the
+remaining comparison.
+
+## The first four reads in the rank-two living-fifth zero-pool chart
+
+Use the genuine fifteen-coordinate comparison at the end of
+[clock-fibre Gram](#a-clock-fibre-gram-budget-for-the-living-fifth-space): seven
+distinct active \(h\)-pairs (including the literal initial
+origin at numerical zero), one literal terminal, all head
+contrasts nonzero, and \(Bw=\bar h P(C)\), \(\deg P\le2\),
+\(P(0)=0\). In this note \(B\) denotes the strict retained **stage
+matrix**, while the displayed weighted fit means
+\(\operatorname{diag}(b)w=\bar h P(C)\).
+Use \(AU\subset F_5\), \(w\in F_4\),
+\(F_5=U+w\mathcal P_1(C)\) from the true two-head rank lemma.
+No actual order is assumed for the comparison.
+
+**Result.** The first four post-origin clocks are necessarily
+\(a,b,c,c\), with nonzero distinct \(a,b,c\). Their head at
+\(a,b,c\) is nonzero (the second \(c\)-read need not be).
+Moreover
+\[
+              a+b=c,\qquad ab=c^2/5,\qquad w_b/w_a=-b/a.
+\]
+If the fifth read is head-zero (other than terminal, which is
+last), its clock must be \(c/2\). These are actual prefix
+constraints, not a chart exclusion.
+
+### Paid primitive relation and the first three reads
+
+For each polynomial \(Q\) of degree at most four,
+\[
+             BQ(c)=JQ(c)+wL_Q(c),\qquad
+             Bw=wL_w(c),\qquad \deg L_\bullet\le1 .
+\]
+The first is the genuine grade-five scalar primitive error:
+projecting past the three \(U\)-axes adds only an \(AU\)
+contribution in \(F_5\). The second follows from \(w\in F_4\)
+and the same insertion error. These formulas are global in
+the retained comparison. The pole deletion commutes with
+scalar clock polynomials and transports the paid profiles.
+There is at most one nonterminal head-zero row outside the
+literal origin: the other zero-clock site has nonzero head,
+any nonzero head-zero active label must be a root of \(P\),
+and there is at most one nonzero root and at most one
+head-zero read in its pair.
+
+For a repeated nonzero clock \(a\), its head contrast is nonzero.
+Combining the two rows with coefficients that cancel the head
+in the first primitive relation, then dividing by the contrast,
+gives an exact degree-four primitive on the interval from \(0\)
+to \(a\), supported only on earlier comparison labels and
+possibly \(a\) itself. At least two distinct nonzero labels
+other than \(a\) must already have appeared. Otherwise test
+\(X(X-a)\) times the squared hull of these at most one other
+nonzero label: degree at most four, zero donor values, and
+constant strict sign off finitely many points inside the
+interval. This works for either sign of \(a\).
+A head-zero nonzero receiver also requires at least two
+distinct nonzero preceding labels, by the same test without
+the factor \(X-a\).
+
+The numerical-zero mate cannot occur among the first two
+nonzero regular reads \(a,b\). For \(Q(0)=Q(a)=0\), such a
+mate forces \(L_Q(0)=0\), and row \(a\) has exact zero
+advance on that input. The next nonzero label \(b\) is distinct
+and regular by the preceding restrictions, and its \(Q\)-advance
+is still zero. Normalize \(a=1\). Testing \(Q=X(X-1)\) and
+\(X^2(X-1)\) forces the ratio of their primitives at \(b\) to
+be the same as at \(1\); the linear combination is
+\(b^2(b-1)^2/4\ne0\).
+If the zero mate is third, then \(a,b\) are already distinct
+nonzero regular, and testing \(Q=X(X-1)(X-b)\) and \(XQ\)
+gives the same ratio lock from \(L_Q(0)=0\); their cross
+product is \(-b^3(b-1)^3/120\ne0\).
+A repeat of \(a\) or \(b\) at the third row was already excluded
+by the paired primitive donor count.
+
+The only other third-row possibility is the sole head-zero
+site \(e\ne0\). Normalize \(e=1\). Its true degree-four
+primitive on \(0,a,b\) is the left Radau rule, so
+\(a+b=6/5,\,ab=3/10\), and both nonzero donor taps are nonzero.
+The fourth row has nonzero head. If it repeats \(a\) or \(b\),
+the paired primitive on \(0,a,b,1\) gives
+\(\int_0^t X(X-a)(X-b)(X-1)dX=0\), \(t=a\) or \(b\).
+Modulo \(t^2-6t/5+3/10\) the integral is
+\((456t-369)/50000\), which shares no root.
+Otherwise it is a third distinct regular label \(t\) (possibly
+zero or one). With \(U_0=X^2(X-1)^2\), the two Radau models
+\[
+ Q_0=X(X-1)(X-a)(X-b),\ JQ_0=(4X-3)U_0/20,\qquad
+ Q_1=X(X-1)(X-\tfrac12),\ JQ_1=U_0/4
+\]
+give \(JQ_0/w,JQ_1/w\) affine on \(a,b,t\). Indeed \(Q_0\)
+vanishes on all previous donors. The previous donor vector
+\(Q_1\) is proportional to \(w\): both vanish at \(0,1\)
+and both are killed by the Radau row on \(a,b\).
+Therefore \(U_0/w\) is constant on \(a,b,t\), since its product
+with \(4X-3\) is also affine there. But the Radau row kills
+\(w\) and reads \(J U_0(1)=1/30\), contradiction.
+This is the shared two-primitive veto independently of
+the living or raw status of the three regular rows.
+
+### The fourth row is the third-label repeat
+
+The first three rows are now distinct nonzero regulars.
+Apply the three-row Hermite calculation and fourth-regular
+factor (A)–(D) from
+ai-generated/research/erk12-nineteen-aligned-earlier-localized-reconstruction/MISSING-PROPER-CLOCK.md
+to the actual primitive relations above. Those calculations
+use only the common affine errors, the \(Bw\) relation and
+chronological strictness; no measured status of these rows
+is used. In its first-clock normalization let \(r=b/a\)
+and \(u=c/a\). The two models \(Q_0,Q_b\) in that argument
+are zero, respectively proportional to \(w\), on their
+three early donor positions. Therefore, even if the fourth
+head read is zero, their two primitives at its clock \(t\)
+have the two form identities
+\(JQ_0(t)=w_t L_0(t),\ JQ_b(t)=w_t L_b(t)\).
+The eliminated factor (D) forces the clock one of
+\(0,1,r,u\). At zero the head is nonzero (it is the mate of
+literal origin), so the second identity would give \(L_b(0)=0\),
+hence \(r=-1\), forcing \(u=0\), already excluded.
+
+At the repeated label the head contrast is nonzero. The
+same two primitive identities held at the first occurrence,
+so both affine fits vanish at that label. Their coefficient
+determinant, the explicit expansion in LOCAL-SPILL-TWO-ACTIVE.md,
+is
+\[
+             -\frac{r(r+1)(r^2-3r+1)}
+                          {20(r-2)(r^2-4r+1)} .
+\]
+The nonzero guards of (A) force \(r^2-3r+1=0\).
+Then the common root is \(u=1+r\) (the \(L_0\) slope is
+nonzero). Equation (2) of the three-row calculation gives
+\(w_b/w_a=-b/a\), and scaling back gives \(a+b=c,\ ab=c^2/5\).
+Thus neither of the earlier first two labels is repeated at
+the fourth site.
+
+At a head-zero fifth row its clock is nonzero and is not
+\(c\), whose two positions are already used. Normalize
+\(c=1\). The polynomial \(X(X-1)(X^2-X+1/5)\) vanishes
+on every previous donor, so exactness there requires its
+primitive \(X^2(X-1)^2(2X-1)/10\) to vanish. Only \(1/2\)
+remains. No assumption that the fifth row is head-zero is
+made in the main result. No repository edits.
+
+## Exclusion of the rank-two living-fifth all-zero ordinary-pool case
+
+**Scope.** The real strict ordinary order-12 width-19 aligned
+earlier-localized \((f_5,f_6)=(5,7)\) raw nonunit-pole chart,
+with \(F_3\subset U,\ BF_5\ne0\), and head length \(r=2\).
+There is no such tableau with every ordinary \(h\)-clock
+pool zero. Other rank-two ordinary-pool cases and the
+unrestricted ERK12 bound are not claimed.
+
+Use the exact literal-pair comparison, head/core grade lifts,
+terminal sixth extension and forced prefix proved in
+[clock-fibre Gram](#a-clock-fibre-gram-budget-for-the-living-fifth-space) and
+[forced early pair](#the-first-four-reads-in-the-rank-two-living-fifth-zero-pool-chart).
+After the genuine raw pole and the three raw literal core axes
+are deleted, there are seven two-site active head-contrast
+labels, including the literal origin at zero, and the silent
+literal living terminal at one. In the retained weights the true
+fit is \(\operatorname{diag}(b)w=\bar h P(C)\) for nonzero
+\(\deg P\le2,\ P(0)=0\). A pair at a nonzero clock outside
+the roots of \(P\), unless the terminal shares its label,
+has nonzero pooled ordinary weight: both sites are living,
+and \(\sum b_iw_i=0\) on the pair with unequal \(w\)-reads.
+The retained weights still give the original degree-eleven
+ordinary quadrature.
+
+### The first repeated clock is a proper Lobatto node
+
+The first four post-origin retained labels are \(a,b,c,c\),
+where \(a+b=c,\ ab=c^2/5\) and \(w_b/w_a=-b/a\).
+Normalize the stage matrix and clocks by the nonzero physical
+\(c\). For this section \(c=1,\ a+b=1,\ ab=1/5\) in normalized
+units. Scale the head so that \(w=p_*(X)\) on \(a,b\), where
+\(p_*(X)=X^2(X-1)(2X-1)\); the nonzero ratio permits this.
+Write
+\[
+       J=X^2(X-1)^2,\quad V=(1,X,X^2),\quad
+       D=(JV)'(C)+10(C-I)w(1,1/2,1/5).
+\]
+These are genuine projected grade-five inputs with models
+\((JV)'\). They vanish through the fourth row, including
+both reads at \(1\). On \(a,b\) this follows from the three
+explicit input factors
+\[
+ 2X(X-1)(5X^2-5X+1)\,(2X-1,\ X,\ X).
+\]
+At zero and at one, \(JV\) has a double root and the remaining
+factor in the input vanishes. Their strict advances are
+therefore zero through the fifth row, and have true sixth
+models \(JV\) (the insertion error advances \(U\subset F_4\)
+only into \(F_5\)).
+
+In this comparison the known sixth pure basis is
+\(w,Cw,C^2w,\tau\), where off the terminal the terminal
+marker \(\tau\) reads \(T(X)=XD_5(cX)\) with \(c\) here the
+original physical scale. Thus the three advances away from
+the literal terminal read
+\[
+                   JV(X)-w\,Q(X)-T(X)\lambda,
+                    \qquad \deg Q_i\le2 .
+\]
+At the two clocks \(1,1\), the advances and \(J\) are zero
+and the head values are different. Hence \(Q(1)=0\) and
+\(T(1)\lambda=0\).
+
+Let \(d\) be the fifth normalized clock. The primitive of
+\(q=X(X-1)(X^2-X+1/5)\) is \(J(2X-1)/10\). Its input
+vanishes through the first four, so its advance is zero
+at \(d\). Its true grade-five error is \(w\) times an affine
+fit, whose reads at \(a,b\) make it \(-(X-1)/10\) in the
+formula \(Bq(c)=Jq(c)+wL_q(c)\). Therefore \(w_d=p_*(d)\),
+since the fifth row is not a third occurrence of \(1\).
+It cannot repeat \(a,b\) (head contrast would vanish) or
+be the separate numerical-zero mate (whose head is nonzero).
+If its head is zero, it is at \(d=1/2\).
+
+Suppose \(T(1)\ne0\), so \(\lambda=0\). If the fifth head
+vanished at \(1/2\), the advance there would be \(JV(1/2)\ne0\),
+a contradiction. Otherwise the four distinct labels \(a,b,1,d\)
+have nonzero head reads and zero advances. Thus the cubics
+\(Q_1-XQ_0,\ Q_2-XQ_1\) vanish at four distinct labels, and
+are zero identically (component indices here are \(0,1,2\)).
+It follows \(Q_0\) is constant. But \(D_1-D_0/2\) is a purely
+scalar polynomial of degree four, with primitive
+\((X-1/2)J\). Its true grade-five pure error is \(w\) times
+an affine, which must be \((X-1)/2\) in the negative-error
+convention at \(a,b\), since
+\((X-1/2)J(X)/p_*(X)=(X-1)/2\) there.
+Thus \(Q_1-Q_0/2=(X-1)/2\); to identify the polynomial,
+use also the nonzero first head at \(1\) (both sides are
+zero there). This is incompatible with constant \(Q_0\)
+and \(Q_1=XQ_0\).
+Consequently \(T(1)=D_5(c)=0\): the physical first repeated
+clock is a proper Lobatto node.
+
+### Effective quadrature closes the inventory
+
+A degree-eleven rule has at least six distinct effective
+(nonzero pooled-weight) nodes by the squared hull. If it
+includes either endpoint, it needs at least seven: multiply
+the squared hull of the other at most five nodes by \(X\)
+or \(1-X\). There are at most eight available physical labels
+in the present comparison, including numerical zero and one,
+so any seven effective nodes include an endpoint.
+
+We first show that \(c\) is **not effective**. If six nodes
+are effective, their monic hull is the shifted Legendre
+polynomial of degree six. It cannot contain a zero of its
+derivative \(D_5\), because its roots are simple.
+
+If seven are effective and include endpoint one, the monic
+hull of their six other nodes is orthogonal to \(\mathcal P_4\)
+for \((1-X)\,dX\); hence it is in the pencil of the degree
+six and five monic polynomials for this weight. The monic
+version of \(XD_5(X)\) is in that pencil by the Jacobi
+orthogonality of \(D_5\) for \(X(1-X)\,dX\). A common root \(c\)
+forces the two monic pencil members to coincide, since
+adjacent monic orthogonal polynomials have no common root.
+The endpoint-zero version is the same using weight \(X\,dX\)
+and \((X-1)D_5(X)\). Thus if \(c\) is effective the seven
+nodes are the endpoint Lobatto set.
+
+But neither \(a\) nor \(b\) is a proper Lobatto node:
+each satisfies \(5a^2-5ac+c^2=0\) (or the same with \(b\))
+and lies strictly between \(0\) and \(c\), and the exact
+split-prime test below excludes this relation between
+different roots of \(D_5\). At least one of \(a,b\) is not
+a root of \(P\), since it has at most one nonzero root.
+That pair therefore contributes an effective clock, outside
+the Lobatto set, contradiction.
+
+If eight nodes are effective, both endpoints are effective.
+The monic hull \(Q_6\) of the other six is orthogonal to
+\(\mathcal P_3\) for \(X(1-X)\,dX\). With monic orthogonal
+polynomials \(J_i\) for this weight, write
+\(Q_6=J_6+\alpha J_5+\beta J_4\), with \(J_5\) the monic
+\(D_5\). The three-term recurrence has
+\(J_6=(X-\delta)J_5-\gamma J_4,\ \gamma\ne0\).
+If \(c\) is effective, \(J_5(c)=Q_6(c)=0\) and
+\(J_4(c)\ne0\) force \(\beta=\gamma\), so \(Q_6\) is
+the product of \(J_5\) and one linear factor. The sum of
+the quadrature on \(X(1-X)D_5(X)\) now has only the extra
+node's contribution. Its integral is zero by orthogonality
+and its value at the extra distinct node is nonzero. Thus
+that node's weight vanishes, contrary to eight effective.
+The adjacent no-common-root property used here and above
+follows immediately by descending the positive-weight three-term
+recurrence (every subdiagonal norm ratio is nonzero).
+
+We have exhausted the possibilities with effective \(c\).
+Since \(c\ne0,1\), the unequal-head pair there could be
+ineffective only if \(P(c)=0\). Thus \(0,c\) are all the roots
+of \(P\); the five other nonzero active labels are generic.
+If the terminal clock one matches one of these five, its
+pooled weight either survives, with at most six effective
+nodes including an endpoint, or cancels, with at most five.
+Both are impossible. Hence the terminal is a new numerical
+label, necessarily effective, and zero must also be effective
+to reach seven. This gives exactly seven effective nodes
+including both endpoints and therefore the endpoint Lobatto
+rule (the five interior hull roots are fixed by the same
+positive \(X(1-X)\)-orthogonality). They must include
+the proper Lobatto node \(c\), the final contradiction.
+
+#### Finite ratio certificate
+
+At a place above 113, the leading coefficient of \(D_5\)
+is a unit and the polynomial splits into five distinct nonzero
+residues. Distinct proper real roots of \(D_5\) stay distinct
+under reduction. The following checks all 20 ordered ratios.
+
+```python
+from itertools import permutations
+from math import prod
+p=113
+D=(-1,20,-120,300,-330,132)
+def ev(x):
+    h=0
+    for u in reversed(D): h=(h*x+u)%p
+    return h
+roots=[x for x in range(p) if not ev(x)]
+assert roots==[7,21,57,93,107]
+assert prod(5*a*a-5*a*c+c*c
+            for a,c in permutations(roots,2))%p==85
+```
+
+No fit to unknown tableau parameters or numerical search.
+No repository edits.

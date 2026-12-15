@@ -10,9 +10,9 @@ def count(p, policy):
     q, v = p // 2, (p - 1) // 2
     thresholds = [3, 6]
     for k in range(3, isqrt(p) + 1):
-        shift = policy == "all" or (policy == "third" and k == 3)
-        thresholds.append(2*k*k + k - int(shift))
-    return q + 1 + sum(max(0, q + 1 - d) + max(0, v + 1 - d)
+        shift = 2 if policy == "slack" else int(policy == "all" or (policy == "third" and k == 3))
+        thresholds.append(2*k*k + k - shift)
+    return (p+1)//2 + 1 + sum(max(0, q + 1 - d) + max(0, v + 1 - d)
                        for d in thresholds)
 
 
@@ -21,6 +21,12 @@ for p in range(12, 1025):
     paid = sum(int(q >= 2*k*k + k - 1) + int(v >= 2*k*k + k - 1)
                for k in range(4, isqrt(p) + 1))
     assert count(p, "all") - count(p, "third") == paid
-assert [count(p, "all") for p in (40, 69, 70, 71, 128, 256)] == [86, 187, 192, 196, 474, 1330]
+assert [count(p, "all") for p in (40, 69, 70, 71, 128, 256)] == [86, 188, 192, 197, 474, 1330]
 assert [count(256, case) for case in ("previous", "third", "all")] == [1320, 1322, 1330]
-print("PASS: shared higher-rank counts")
+for p in range(12, 1025):
+    q, v = p // 2, (p - 1) // 2
+    paid = sum(int(q >= 2*k*k + k - 2) + int(v >= 2*k*k + k - 2)
+               for k in range(3, isqrt(p) + 1))
+    assert count(p, "slack") - count(p, "all") == paid
+assert [count(p, "slack") for p in (38, 39, 40, 70, 128, 256)] == [81, 85, 88, 196, 480, 1340]
+print("PASS: shared higher-rank counts and one-unit-slack improvement")

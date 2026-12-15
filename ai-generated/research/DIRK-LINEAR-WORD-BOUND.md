@@ -16,9 +16,9 @@ The [third-rank proof](DIRK-THIRD-GAIN.md) replaces 21 by 20 for the third
 threshold in the written balanced count, starting at order 40. It retains
 the table below as the earlier Lean-verified baseline.
 
-The [shared higher-rank theorem](DIRK-HIGHER-GAIN.md#consequence-for-the-uniform-stage-count)
-makes the same one-grade improvement for every written DIRK threshold
-from the third onward. At order 256 this gives 1,330 stages.
+The [shared higher-rank theorem](DIRK-HIGHER-GAIN.md#the-resulting-uniform-floors)
+improves every written DIRK threshold from the third onward by two grades.
+At order 256 this gives 1,340 stages.
 
 ## Count the same residual layers from both ends
 

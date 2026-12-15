@@ -268,3 +268,137 @@ For a method over a nonzero commutative unital ring, reduce the
 tableau and the word identities modulo any maximal ideal; \(p!\)
 is a unit whenever such a method exists. This gives the same
 stage floor over the ring, without asserting ranks for its modules.
+
+## Saving a second column with one unit of slack
+
+Replace \(N\) there by \(2k^2+k-2\), so that
+\(g=k-1\ge2\) and \(m=N-1=2g^2+5g\).
+The same local conclusion holds in either word filtration:
+\[
+ \dim F_{j+1}-\dim F_j\ge k
+       \qquad(p!\ne0,\quad p\ge2m,\quad m\le j\le p-m).
+\]
+The isolated-origin compression is unchanged: it tests the
+positive powers through \(m\) with opposite grades through \(m-1\)
+and uses degree \(m+1\) only in the errors. This is a written
+argument, not a Lean certificate.
+
+### Only one interval can be short
+
+Assuming a gain at most \(g\), the old anchored count now has
+at most **one unit of slack**:
+\[
+  N-k=2g+1+2\sum_{i=1}^{2g+1}\min(i,g,2g+1-i)-1.
+\]
+The error space has dimension \(g\), since even a dimension less
+would violate the old bound at \(k-1\). In the count, entry
+increments cost at most one each, and each missing positive level
+loses its full interval cost as well. Thus both central levels
+\(g,g+1\) occur. Each has \(\kappa\)-increase at least \(2g-1\),
+and at most one is short of \(2g\).
+
+At either central level,
+\[
+  2g-1\le d_c-d_a=(d_c-s)+(s-d_a),\qquad
+               d_c-s\le s-d_a\le g ,
+\]
+so \(s-d_a=g\). At the start of level \(g\) this gives exactly
+the same \(L_a\subset C\) and rank assertions as before:
+the prefix through \(b=a-1=\kappa_a+g\le g^2+g\) sees all of
+\(W\), and \(\operatorname{rank}(D_i|_{W_i})=g\) for \(i\ge b\).
+After that point \(\kappa\) grows at every cut, so \(I,J\)
+have lengths \(2g\) or \(2g-1\), separated by one row.
+Their last index is \(\ell\le g^2+5g+1\), with the stronger
+\(\ell\le g^2+5g\) if an interval is short.
+
+### What survives on a short interval
+
+Here \(\dim U|_L=g-1\) and \(\dim V|_L=g\).
+The [clock-fiber proof](ANCHORED-CHRONOLOGICAL-RANK.md#how-much-can-repeated-clocks-cost)
+puts \(U|_L\) in the row image of \(B_L\) and \(V|_L\) in its
+row kernel. Hence both inclusions are equalities by rank-nullity.
+In particular the **column** kernel of \(B_L\) is the annihilator
+of \(U|_L\); it is clock-invariant of dimension \(g\).
+Since \(U|_L\) has dimension \(g-1\) on \(2g-1\) coordinates,
+its component on each clock fiber of size \(d\) has dimension
+exactly \(\lfloor d/2\rfloor\) (the upper bounds sum to at most
+\(g-1\)). The column kernel on the zero clock therefore has
+dimension at most \(\lceil g/2\rceil\).
+
+Thus on **both** intervals \(\ker D_{\max L}\) is the extended
+column kernel of \(B_L\), supported on \(L\) and clock-invariant,
+as required for the rational transfer. In particular
+\(h=\dim H\le\lceil g/2\rceil\), with
+\(h\le\lfloor g/2\rfloor\) if \(J\) is full. In all cases \(h<g\).
+
+### The determinant still has enough roots
+
+For the same chain of \(g+1\) states, the degree after the two
+endpoint losses is bounded by
+\[
+          \ell+g^2-h-2(g-h)=\ell+g^2-2g+h .
+\]
+There are \(m-g\) available roots. Unless \(g=2,\ h=1\),
+the previous nonvanishing argument still applies: for \(g\ge3\)
+the final three states suffice, and with \(h=0\) the entire
+chain is available. With \(\ell\le g^2+5g\), the degree is at most
+\(m-2g+h<m-g\). Otherwise \(J\) is full and the bound is
+\(m+1-2g+h\), still strictly below \(m-g\) for \(g\ge3\)
+or \(h=0\).
+
+**Two-state case \(g=2,\ h=1\).**
+Here \(m=18,\ \ell\le15\). Only a single transition out of a
+state not in \(H\) is needed: then \(S_1\) contains \(H\) strictly,
+so \(S_1=K(n)\) and the descending flag is already stable.
+Take the two-state pencil with the same initial complement.
+Its degree after both endpoint losses is at most
+\[
+             \ell+2-1-2=\ell-1.
+\]
+There are 17 starts. Each vanishing projected pair has its
+first column restricting into \(H\) and its second column
+restricting to zero through \(\ell\). Thus the union of all
+\(r\) such pairs consists of independent columns in a space
+of dimension \(19-\ell\).
+
+If \(\ell=15\), both intervals are full, so the nonzero \(H\)
+requires a zero-clock pair in \(J\). No two consecutive columns
+can vanish through row 15: their exact clock and primitive
+relations on the remaining proper clocks would conflict. Hence
+vanishing pairs cannot overlap, giving \(2r\le4\).
+
+If \(\ell\le14\), three successive vanishing pairs are impossible:
+their three second columns would all vanish through \(\ell\),
+contrary to the usual three-input argument. Thus each run of
+vanishing pairs has length one or two, and their union has
+at least \(3r/2\) columns. Hence \(3r/2\le19-\ell\).
+In both cases \(17-r>\ell-1\), so the required chain exists.
+
+### Degree growth
+
+The no-predecessor argument, stable-image construction,
+prefix normalization and upper bound of two degrees at a
+nonzero clock are unchanged. One full interval forces growth
+by two as before. For a short interval use the same block equation
+\[
+               (X_L-nB_L)R_L=(C+nA)R_{\le c}.
+\]
+The lifting argument used only that \(\ker D_{\max L}\)
+is supported on \(L\), so \(A\) is still injective on
+\(\ker D_c\) modulo \(\operatorname{im}B_L\).
+If \(d\) is the degree through \(c\), the right side therefore
+has degree \(d+1\) even in that quotient. The left side there
+is just \(X_L R_L\), so some nonzero-clock row has degree at
+least \(d+1\). Two intervals force growth by at least three
+in total, contradicting the upper bound.
+
+### The resulting uniform floors
+
+Now use \(d_k=2k^2+k-2\) for all \(k\ge3\), with the first two
+thresholds unchanged. Relative to the count above, each such layer
+adds one stage at order \(2d_k\) and two at every higher order.
+The first change is at order 38; the floors at orders 38, 39, 40,
+70, 128, and 256 are **81, 85, 88, 196, 480, and 1,340**.
+These are written, all-ring word-stage bounds by the same residue-field
+argument. The [count check](dirk-higher-rank-count.py) includes this
+second threshold improvement.

@@ -2043,7 +2043,7 @@ or changes to the unrestricted strict SDIRK10 stage bounds.
 Keep the hypotheses of the sparse weak-mean result: \(M\mathbf g=0\),
 \(g_2=g_3=0\) on the old block, and \(ML\mathbf g,M\mathbf d\)
 linearly independent. If precisely one of the last two live labels
-belongs to \(\{a,b\}\), there are at most **10,080 ordered live clock
+belongs to \(\{a,b\}\), there are at most **1,344 ordered live clock
 configurations**. The mixed case has at most 42 terminal tuples:
 twenty with a fresh last label and a missing penultimate label,
 and twenty-two with a missing last label and a fresh penultimate
@@ -2125,37 +2125,91 @@ the replay separates this rational expression at a guarded
 integer sample of \(u\), proving its numerator is not the zero
 polynomial.
 
-Here is a coarse degree count, including the coefficient-zero
-case. With \(d=r_0u-r_1\), every live label can be written with
-denominator \(d\) and numerator of degree at most two. The
-quantities \(n_y,n_z,\gamma_C\) can each be written with
-denominator \(d\) and numerator of degree at most two: their
-expressions are at most affine in each of \(u,v\), including the
-Bezout evaluation which is linear in \(A\). For \(K=(X-y)D_2\),
-\(\mu_xK\) has total degree at most four in \(x,y\). Hence the
-constant part of \(\mathcal B_K\) in \(\gamma_c\) has denominator
-\(d^7\) and numerator of degree at most fourteen; the linear
-coefficient has denominator \(d^4\) and numerator \(L\) of degree
-at most eight. The solved \(\gamma_c\) has denominator
-\(Q=d^3L\), of degree at most eleven, and numerator of degree at
-most fourteen. The same denominator can be used for \(\gamma_C\).
-Consequently \(\mathcal B_1,\mathcal B_{D_2},n_y-\Gamma_1(y)\)
-can be given denominators \(d^4Q,d^6Q,dQ\) with numerator degrees
-at most \(21,23,16\), respectively. Equation (17) has denominator
-\(d^7Q^2\) and numerator degree at most \(39\), since the numerator
-degrees of its two terms are at most \(38\) and \(39\).
-Thus there are at most 39 parameter values per ordinary fiber,
-plus at most one at the separated linear-coefficient zero.
-Once \(u\) is fixed, \(v\) is fixed, and the two remaining labels
-in slots three and four have at most two orders. The total is
-at most \(42\cdot3\cdot40\cdot2=10{,}080\).
+Let \(\ell_c(X)=(X-C)/(c-C)\) and let \(\ell_C\) be the other affine cardinal polynomial. Write
+\(\mathcal B_V^0=\mathcal B_V|_{\gamma_c=0}\), \(K=(X-y)D_2\),
+\(\mu=(JK-K)(c)\), and \(d_*=(z-y)(z-C)\). The coefficient of
+\(\gamma_c\) in \(\mathcal B_V\) is \(d_*\ell_c(y)(JV-V)(c)\).
+For \(\mu\ne0\), solving \(\mathcal B_K=0\) gives
+\(d_*\ell_c(y)\gamma_c=-\mathcal B_K^0/\mu\).
+Thus, setting \(E_V=\mu\mathcal B_V^0-(JV-V)(c)\mathcal B_K^0\),
+equation (17) for the constant polynomial becomes the polynomial equation
+\[
+  \mu d_*D_y n_yE_1
+   -E_{D_2}\bigl[\mu d_*(n_y-\gamma_C\ell_C(y))+\mathcal B_K^0\bigr]=0.
+  \tag{18}
+\]
+The left side is exactly \(\mu^2d_*\mathcal G_1\) after substitution.
+All divisors in deriving it are nonzero on the ordinary fibers:
+\(c-C\ne0\), \(y-C\ne0\), \(z-C\ne0\), \(z-y\ne0\), and \(\mu\ne0\).
+The current \(\mathcal G_1\) sample in each of 126 fibers therefore certifies
+nonidentity of (18) on that fiber. The same sample already separates
+\(d=r_0u-r_1\) and every collision of the six live labels.
 
-Combining with the 240 both-missing clock placements and the
-both-nonmissing exclusion gives at most **10,320 ordered clock
-configurations** in the full \(g_2=g_3=0\), independent
-\(ML\mathbf g,M\mathbf d\) weak-mean subcase. This is a bound
-on necessary clock placements, not on tableaux or taps. It
-does not assert existence, exclude the unrestricted
-sixteen-stage class, or change an unrestricted stage bound.
+Here is the degree calculation before substituting \(v=(r_1u-r_2)/d\).
+An entry \((i,j)\) is an upper bound in the independent variables \(u,v\).
+
+| Quantity | \((y,z)=(1,u)\) | \((y,z)=(u,1)\) | \((y,z)=(u,v)\) |
+|---|---:|---:|---:|
+| \(n_y\) | (1,1) | (0,1) | (0,1) |
+| \(n_z\) | (0,1) | (1,1) | (1,0) |
+| \(D_y\) | (0,0) | (2,0) | (2,0) |
+| \(\mu\) | (0,0) | (1,0) | (1,0) |
+| \(d_*\) | (2,0) | (1,0) | (1,2) |
+| \(n_y-\gamma_C\ell_C(y)\) | (1,1) | (2,1) | (2,1) |
+| \(\mathcal B_K^0\) | (4,1) | (4,1) | (4,4) |
+| \(\mathcal B_1^0,\mathcal B_{D_2}^0\) | (3,1) | (3,1) | (3,3) |
+| \(E_1,E_{D_2}\) | (4,1) | (4,1) | (4,4) |
+| Left side of (18) | (8,2) | (8,2) | (8,8) |
+
+The cardinal polynomials for \(n_y,n_z\) omit the indicated root from
+\(A=(X-1)(X-\xi)(X-u)(X-v)\). The Bezout evaluation defining \(\gamma_C\)
+is linear in \(A\), hence of bidegree at most \((1,1)\).
+For the \(\mathcal B\) rows, use
+\[
+ \mathcal B_V^0
+ =D_y n_z(JV-V)(z)-D_z n_y(JV-V)(y)
+ +\gamma_C\frac{(z-y)(y-c)(z-c)}{C-c}(JV-V)(C).
+\]
+For \(V=1,D_2\) the primitive defect has degree at most three in
+its evaluation point; for \(V=K\) it is affine in \(y\) and degree
+at most four in the evaluation point. These bounds give the displayed rows.
+
+A polynomial of bidegree \((i,j)\) gives a polynomial of degree at most
+\(i+j\) in \(u\) after substituting \(v\) and clearing \(d^j\). The
+nonidentity sample separates \(d\). The ordinary fibers therefore contribute
+at most \(10,10,16\) roots. The second-label calculation already separates
+\(\mu\) for \(y=1\); in each other family \(\mu=0\) fixes at most one
+additional \(u\), since both \(c\) and \(6C-2c\) were separated.
+Each \(u\) fixes \(v\) and leaves at most two orders of the remaining
+positions three and four. The following factorization reduces this count.
+
+**Remove the forced collision factors.**
+
+The polynomial in (18) has the additional divisor
+\[
+ (z-y)^2(z-C)^2(y-C)^2(y-c)^2(z-c).
+\]
+These are nonzero constants or distinct irreducible linear factors
+in the three independent \((u,v)\) cases. To see the orders of vanishing,
+write \(L=\mu d_*(n_y-\gamma_C\ell_C(y))+\mathcal B_K^0\). At \(z=y\),
+the factor-deleted hulls for \(n_y,n_z\) agree, so all \(\mathcal B_V^0\)
+vanish; therefore \(E_V,L,d_*\) vanish. At \(z=C\) use the off-scalar-shell
+Bezout identity \(\gamma_C=n_z\), then all \(\mathcal B_V^0\), \(E_V,L,d_*\)
+vanish. At \(y=C\), the same identity gives \(\gamma_C=n_y\), so
+\(\mathcal B_V^0,E_V,L,D_y\) vanish. At \(y=c\) use
+\(\mathcal B_V^0=-D_z n_y(JV-V)(c)\) and \(d_*=D_z\). Thus
+\(E_V,L,D_y\) vanish. At \(z=c\) use
+\(\mathcal B_V^0=D_y n_z(JV-V)(c)\), so \(E_V\) vanishes.
+Each product in (18) therefore has at least the stated multiplicities.
+
+The directed replay guards every removed factor, so the reduced polynomial
+still has a nonidentity sample in every fiber. The removed factors have
+bidegrees \((5,0),(6,0),(6,5)\) in the respective families.
+The reduced bidegrees are at most \((3,2),(2,2),(2,3)\), and the ordinary
+root counts become \(5,4,5\). Adding \(0,1,1\) exceptional roots gives
+\(42\cdot2(5+5+6)=1{,}344\) mixed ordered live clock configurations, or
+\(1{,}584\) total. As before, this is scoped to the sparse weak-mean
+independent chart and counts no taps, tableaux, or changes in stage bounds.
+
 The argument is written mathematics with a [directed exact replay](sdirk16-weak-mean-mixed.py),
 not a Lean theorem.

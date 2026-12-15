@@ -4694,3 +4694,85 @@ seven-living configurations and their eight-living
 antecedents with repeated clocks are excluded. Eight
 distinct living clocks and other \(F_5,F_3\) hypotheses
 are not addressed by this argument.
+
+### A four-node reverse-chronology test when eight distinct clocks live
+
+Keep §27 with eight distinct living clocks. The six reflected
+interior clocks are the roots of the pencil \(H_6\) already given
+above. Here an interior site \(i\) is **reverse-exact** if either
+\(e_i\in E_6\), or \(e_i-\alpha e_p\in E_6\) for some scalar
+\(\alpha\) and the latest supported raw site \(p>i\).
+The second case is a genuine chronological condition, not a
+claim that the literal \(i\)-axis is in \(E_6\).
+
+In either case the honest degree-four reverse primitive gives
+exact integration on \([0,t]\), \(t=1-c_i\), using only strictly
+later living reflected clocks. Indeed the shifted tap is
+\(b_j(A_{ji}-\alpha A_{jp})/b_i\), which vanishes at \(j\le i\)
+by strictness, and the model read at \(p\) vanishes because
+\(b_p=0\). The terminal lives at reflected zero. The last two
+interiors cannot be reverse-exact: with at most one other
+later interior clock \(a\), use \(Q=X(X-a)^2\) (pad if
+necessary). Its integral is
+\[
+ t^2\left((a-2t/3)^2/2+t^2/36\right)\ne0.
+\]
+
+If the third-last interior, with reflected clock \(t\), is
+reverse-exact, the other two later interior clocks are the
+roots of
+\[
+               q_t(X)=X^2-\frac65tX+\frac3{10}t^2 .
+\]
+Indeed, if the two later clocks are \(a,b\), then the marks
+\(X(X-a)(X-b)\) and \(X^2(X-a)(X-b)\) give the two ordinary
+moments that determine this monic quadratic. If the fourth-last
+interior, with reflected clock \(s\), is also reverse-exact,
+use the mark \(X(X-t)q_t(X)\) there. It has degree four,
+kills every later living slot, and gives
+\[
+   0=J[X(X-t)q_t](s)=\frac{s^2(s-t)^2(4s-3t)}{20},
+       \qquad s=3t/4 .
+\]
+
+These four nodes cannot all be in \(H_6\). For
+\(a=1,3/4\) form a matrix on the columns \(D_5,D_4,XD_5\),
+whose rows are evaluation at \(at\) and the constant and
+linear coefficients of the remainder modulo \(q_t\).
+The numerator \(XD_5-\tau D_5-\eta D_4\) puts
+\((-\tau,-\eta,1)\) in the two kernels. After dividing each
+determinant by \(t^2\), the [exact replay](
+erk12-quadratic-eight-distinct.py) gives primitive integral
+polynomials retaining degree twelve and coprime modulo 13.
+They have no common zero in characteristic zero, and \(t\ne0\).
+Thus the last four interiors contain at least three sites that
+are not reverse-exact.
+
+### The quadratic defect is in the invariant core
+
+Suppose \(d\notin U\) and choose \(f=d\). The true \(2+2+7=11\)
+product gives \(h\odot d\in L_4=hP_2(C)+\mathbb K\sigma\), so its
+nonzero fit \(S\) from §27 has degree at most two. Put
+\(u(X)=S(1-X)\). Since every living read of \(d\) vanishes,
+the numerator of the reverse primitive is the honest row
+\(bS(C)Q(Y)A\). For \(\deg Q\le2\), the primitive
+\[
+                  R_Q=bS(C)Q(Y)A-bJ[Qu](Y)
+\]
+annihilates \(E_6\), since \(2+2+1+6=11\).
+
+Call a living interior an effective site if \(S(c_i)\ne0\).
+If it is \(\sigma\)-silent, the \(h\)-fit gives \(h_i=0\),
+so it is reverse-exact. Otherwise \(c_i=\theta\), and
+\(d_p=d_i=0\) by constancy of \(d\) on \(\sigma\)-support.
+The \(h\)-fit gives equal \(h/\sigma\) ratios at \(i,p\), so
+\(e_i-(\sigma_i/\sigma_p)e_p\in E_6\). A supported living peer precedes \(p\),
+by the last-slice chronology of §5.
+Thus every effective interior is reverse-exact. At most two
+interiors are ineffective, contradicting the four-node
+chronology test. This already proves \(d\in U\).
+
+Finally \(d_2\ne0\) gives \(r\le4\), and the two genuine clock
+marks of any noncore \(f\in F_3\) give \(r\ge3\) as before.
+These deductions use the §27 hypotheses and hold over ordered
+coefficient fields. Neither alone closes the cubic branch.

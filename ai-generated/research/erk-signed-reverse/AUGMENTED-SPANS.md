@@ -259,10 +259,32 @@ list and adds 22–26 at grade 10. Each axis need only be checked once.
 
 At grade \(m\) the two counts are \(\sum_{j=1}^{m-1}\dim U_j\dim U_{m-j}\)
 and \(2\dim U_{m-1}\), counting the common size-two column just once.
-These are candidate counts, not timings or Lean checks. For the given
-rational output weights the resulting integer identities (2) descend
-as before. This does not transfer rational span equality to positive
-characteristic.
+These are candidate counts, not timings or Lean checks.
+
+### Arbitrary output weights after base change
+
+For these two matrices the implication also holds **for every output
+vector over every commutative ring inverting \(p!\)**. This needs an
+additional argument: clearing rational identities for one output vector
+does not establish equality of spans after base change.
+
+Form (5) over \(\mathbb Z[1/p!]\), without saturation. The replay checks
+\(D\mid(p!)^5\). Outside the sets (6) the coordinate identities still
+hold, since this ring embeds into \(\mathbb Q\). What remains is to
+produce the axes in the actual modules and check that the corresponding
+\(h_i\) are units.
+
+The separate computation `local_axes` starts at the leaf. Every row at
+the next grade comes from (4), integer linear combinations and removal
+of common factors supported on primes dividing \(p!\). This includes the
+Euclidean steps: a quotient is an integer multiplier, not an inverse of
+the pivot. The rows need not span the module; each is a member. A row
+supported at \(i\) alone certifies the axis when its entry is a unit.
+Both this entry and \(h_i\) reduce to absolute value one by repeatedly
+removing the gcd with \(p!\). All required axes occur by grade 10 for
+the 57-stage matrix and by grade 11 for the 70-stage matrix, each by
+its own deadline \(2k-1\). Thus the only factors cancelled are units.
+Mapping these linear combinations to the target ring proves the claim.
 
 
 ## Which coefficient rings preserve an order condition?

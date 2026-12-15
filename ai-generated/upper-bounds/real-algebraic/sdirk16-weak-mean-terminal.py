@@ -73,6 +73,7 @@ def fresh_last_penul(a,b,T):
 q = isqrt(2*Ball.unit**2)
 assert q*q < 2*Ball.unit**2 < (q+1)**2
 sqrt2 = Ball(q,q+1)
+terminal_old_fibers, terminal_fresh_fibers = [], []
 for label, a, terminals, root_ints in (
     ("minus", 2-sqrt2, (5427269322243462306839639,35495373224179490289761692),
         ((-294548491,20350905338,48715711876,56841437191),
@@ -127,6 +128,7 @@ for label, a, terminals, root_ints in (
         if label=="minus" else
         ((513873,679050),(489214,598582),(324604,563306),(),(83987,601354),(-815334,536242))
     )
+    terminal_old_fibers.extend((label,a,b,T) for b,T in old_fibers)
     assert len(old_fibers)==len(penboxes)==6
     tested = 0
     for (b,T),boxes in zip(old_fibers,penboxes):
@@ -147,6 +149,7 @@ for label, a, terminals, root_ints in (
     assert tested == (12 if label=="minus" else 10)
     print(label, "old-terminal penultimate roots",tested)
 
+    terminal_fresh_fibers.extend((label,a,b,T) for b,T in fresh_fibers)
     ps=[fresh_last_penul(a,b,T) for b,T in fresh_fibers]
     assert len(ps)==(4 if label=="minus" else 6)
     print(label, "fresh-terminal penultimate targets",len(ps))

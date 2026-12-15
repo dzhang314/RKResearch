@@ -1839,3 +1839,201 @@ most one nonmissing \(\tau\) per fresh-terminal triple.
 This counts at most \(10(2+1)+12+22=64\) tuples. Run the
 [exact directed replay](sdirk16-weak-mean-terminal.py) with the
 sealed head provider. This is not a Lean theorem.
+
+### Two terminal configurations in the sparse weak-mean case
+
+Keep the preceding hypotheses \(M\mathbf g=0\), \(g_2=g_3=0\) on the old
+block, and \(ML\mathbf g,M\mathbf d\) linearly independent. The terminal
+and penultimate live labels are \(T,\tau\). Call \(a,b\) the two missing
+labels, referring to the zero entries of \(\mathbf g\) on the old block;
+both labels still occur among the six live sites. If both terminal
+labels are outside \(\{a,b\}\), no tableau in this chart is possible.
+If both belong to \(\{a,b\}\), there are at most **240 ordered live clock
+configurations**, and label \(1\) cannot occur in either of the first
+two positions. The mixed terminal case and the taps are not classified.
+
+Put \(D_2=(X-a)(X-b)\), \(N(F)=\mathcal M(D_2F)\). At any live label
+\(x_i\), set \(n_i=q_iB_6'(x_i)\ne0\) and \(m_i=1/n_i\). For \(c=a,b\),
+write \(\gamma_c\) for the reciprocal of the proportionality between
+the mean numerator's value at \(c\) and its old coordinate, and let
+\(\Gamma_K\) be the affine interpolant with values \(\gamma_cK(c)\).
+The old-null input of model \(K\) can be chosen with means
+\(F(K)=EK-\mathbf m E\Gamma_K\). Indeed, clear its old coordinates
+using \(\mathbf g,L\mathbf g,\mathbf d\), whose mean numerators are of
+degree at most one and whose old projections span all three rows.
+Any other old-null input of model \(K\) has mean differing from \(F(K)\)
+by a multiple of \(\mathbf m E D_2\).
+
+**The first two rows.** For \(\deg K\le3\) these corrections cost at
+most length three, and the same correction for \(JK\) costs at most
+four. Thus \(SF(K)-F(JK)\in Z=\mathbb R\mathbf m E D_2\), by applying
+\(L\) to the old-null input of model \(K\) and subtracting the chosen
+old-null input of model \(JK\). The first live label cannot be a
+missing label \(c\): at such a row the identity would require
+\((1-\rho_c)\mu_cK=0\) for every cubic, contradicted by \(K=1,X\).
+Here \(\mu_x K=(JK-K)(x)\).
+
+For first two labels \(y,z\) outside \(\{a,b\}\), put
+\(D_y=D_2(y)\), \(D_z=D_2(z)\). The two coordinates of the defect
+are proportional to \(D_y/n_y,D_z/n_z\). Write \(k=S_{21}\) and let
+\(\Gamma_{\mu K}\) interpolate \(\gamma_c\mu_cK\) at \(a,b\). Then
+\[
+ \begin{aligned}
+ \mathcal B_K &\coloneqq
+ D_y(n_z\mu_zK-\Gamma_{\mu K}(z))
+ -D_z(n_y\mu_yK-\Gamma_{\mu K}(y)),\\
+ 0&=\mathcal B_K-kD_y(n_z/n_y)
+       \bigl(n_yK(y)-\Gamma_K(y)\bigr).
+ \end{aligned}
+\]
+In particular both \(\Gamma_{\mu K}\) terms are retained even if
+\(K(a)=K(b)=0\). Taking \(K=D_2\) gives
+\(kD_y^2n_z=\mathcal B_{D_2}\), so
+\[
+ \mathcal G_K\coloneqq D_y n_y\mathcal B_K
+     -\mathcal B_{D_2}\bigl(n_yK(y)-\Gamma_K(y)\bigr)=0.
+ \tag{17}
+\]
+For \(K=(X-y)D_2\) we obtain \(\mathcal B_K=0\) directly, without
+eliminating the tap.
+
+**Both terminal labels outside \(\{a,b\}\).** On the ten fresh-terminal
+triples, the previous replay determines the single nonmissing
+penultimate candidate \(\tau\) and separates it from \(0,1,a,b,T\).
+Then the full label set is \(1,a,b,T,\tau,w\); with \(B_5\) the hull of
+the five listed fixed labels, \(\mathcal M((X-w)B_5)=0\) fixes \(w\).
+The replay separates that coefficient and all collisions.
+
+The first label \(y\) is \(1\) or \(w\). If the second label is a
+missing label \(c\), take \(K=(X-y)D_2\). Its mean input vanishes at
+the first two positions, so \(F(JK)\) has zero value at \(c\) by the
+defect relation. There \(F_c(JK)=(1-\rho_c)(JK)(c)\), hence
+\[
+   0=-12(JK)(c)/c^2=c^2-2c(c'+y)+6c'y,
+\]
+where \(c'\) is the other missing label. The replay separates this
+quantity by \(1/8\) on all forty cases. Otherwise \((y,z)\) is \(1,w\)
+or \(w,1\). In \(\mathcal B_{(X-y)D_2}=0\) the coefficient of
+\(\gamma_a\) separates from zero on all twenty orders. Eliminate it
+and use (17) with \(K=1,X\). The resulting two polynomials of degree
+at most two in the remaining scale have padded Sylvester determinant
+of absolute value at least \(1/4\) in the replay normalization.
+Thus neither order works.
+
+**Both missing labels last: recovering the scales.** Let \(A_4\) be
+the hull of the first four labels. All of these are nonmissing;
+\(A_4=(X-y)(X-z)V\) with a monic quadratic \(V\). The four sites give a
+cardinal quadrature for \(N\), exact through degree four since
+\(N(A_4)=\mathcal M(B_6)=0\); at them \(n_x=N(A_4/(X-x))\).
+Put \(U=R_T/(X-\tau)\), with arbitrary nonzero normalization. The
+penultimate unit-mean model has the form \((X-T)H\), of degree at most
+four. Its first-four values give \(H(x)n_x\) affine in \(x\):
+the interpolation correction divided by \(X-T\) is constant, and
+the old-null zero-model correction divided by \(X-T\) is linear.
+Therefore \(N(H)=N(XH)=0\) by the four-site cardinal leading-coefficient
+sums. Also \(D_T((X-T)H)=0\) from the penultimate column of \(S\).
+The replay separates at \(\tau\) the signed-cofactor kernel of these
+three rows on \(\mathcal P_3\), so \(H\) is determined up to scale
+and \(H(\tau)\ne0\). Likewise \(N(U)=N(XU)=0\) by the terminal moments
+and \(U(T)\ne0\).
+
+For \(W=H,U\) let
+\[
+ \Lambda_{A_4}(W)(X)=
+ N_Y\!\left(\frac{W(X)A_4(Y)-A_4(X)W(Y)}{Y-X}\right).
+\]
+The divided polynomial is evaluated literally, with \(N_Y\) acting
+on \(Y\). It is linear in \(A_4\), and at a root \(x\) of \(A_4\) it
+equals \(W(x)n_x\). Its coefficients at \(X^3,X^2\) vanish on
+\(N(A_4)=0\), by \(N(W)=N(XW)=0\). The terminal unit-mean model is
+\(q_TR_T=q_T(X-\tau)U\) if \(R_T\) has the moment normalization of the
+preceding proof. On the first four sites its zero means give
+\(q_TU(x)n_x=q_T\gamma_T U(T)-\beta_T(x-T)\) for some scalar
+\(\beta_T\). The penultimate model similarly gives
+\(H(x)n_x=\gamma_\tau H(\tau)-\beta_\tau(x-\tau)\).
+Hence
+\[
+ \gamma_T=\frac{\Lambda_{A_4}(U)(T)}{U(T)},\qquad
+ \gamma_\tau=\frac{\Lambda_{A_4}(H)(\tau)}{H(\tau)}.
+\]
+Both formulas are unchanged by scaling \(U,H\). Off the scalar
+hyperplane use the full polynomial evaluation in these definitions.
+In particular if \(c\in\{a,b\}\) is formally a root \(y\) or \(z\) of
+\(A_4\), its scale still equals \(N(A_4/(X-c))\). This gives the exact
+collision factors without taking numerical limits.
+
+**Both missing labels last: finite reduction.** For \(K=(X-y)D_2\),
+\(\mathcal B_K\) has coefficients of bidegree at most \((4,4)\) in
+\(y,z\) for fixed \(V\). It vanishes at \(z=y\), and at either old
+collision by the preceding evaluation of \(\gamma_c\). Thus
+\[
+ \mathcal Q(V)=\frac{\mathcal B_{(X-y)D_2}}{(z-y)D_yD_z}
+\]
+is a linear row in \(V\) of bidegree at most \((1,1)\).
+The scalar row \(N(A_4)=N(X(X-y)V)-z n_z\) has top \(z\)
+coefficient \(-n_z\), while the top \(z\) coefficient of \(\mathcal Q\)
+is \(n_z/4\), from the top term of \(J((X-y)D_2)\). The cross
+product \(\widehat V\) of the two coefficient rows on \(1,X,X^2\)
+therefore has bidegree at most \((2,1)\). In rank two an admissible
+\(V\) is proportional to \(\widehat V\); at rank drop the cross
+product is zero and still satisfies all required homogeneous
+equations. No division by its leading coefficient is used.
+
+For \(K=1,X\), evaluate (17) on this cross product. It has
+bidegree at most \((9,6)\): \(n_y,n_z\) have bidegrees bounded by
+\((2,2),(3,1)\), \(\Gamma(y),\Gamma(z)\) by \((4,2),(3,3)\), and
+\(\mathcal B_{D_2}\) by \((5,4)\). Its structural divisor is
+\((z-y)D_y^2D_z\). At equality the two rows coincide. At \(z=c\)
+both \(\mathcal B\) terms vanish because \(\gamma_c=n_z\).
+At \(y=c\), both \(\mathcal B\) terms and
+\(n_yK(y)-\Gamma_K(y)\) vanish because \(\gamma_c=n_y\); the
+first product already contains \(D_y\). None of the removed factors
+vanishes on actual first-two labels in this subcase.
+
+If \(y=1\), the cross product is affine in \(z\). The scalar
+equation gives \(n_z\) constant in \(z\), so the degrees of
+\(\Gamma(y),\Gamma(z),\mathcal B_{D_2}\) are at most \(2,3,4\);
+equation (17) has degree at most six. If \(z=1\) the cross product
+has degree at most two in \(y\), and the scalar equation gives
+\(\deg_y n_y\le1\). The corrected linear equation also gives
+\(\mathcal B_{XD_2}=y\mathcal B_{D_2}\). Its left side has degree
+at most five, so \(\mathcal B_{D_2}\) has degree at most four, and
+(17) has degree at most eight. In these twenty-four cases, a
+separated Sylvester determinant between two coefficients of the
+cross product rules out rank loss. In the two cases, remove the
+factors \((z-1)D_z\) or \((y-1)D_y^2\), respectively. The two gates
+have degree at most three; the replay's Sylvester determinants
+have absolute value at least \(2^{-148}\) in its normalization.
+Thus \(1\) is not in either of the first two slots.
+
+Now \(y,z\) are both fresh and \(V=(X-1)(X-w)\).
+The necessary equation \(\widehat V(1)=0\) is
+\(C_0(y)+zC_1(y)=0\) with \(\deg C_i\le2\).
+All twelve Sylvester determinants of \(C_0,C_1\) separate, so
+\(C_1(y)=0\) gives no placement, and otherwise \(z=-C_0(y)/C_1(y)\).
+After removing the structural divisor from \(\mathcal G_1\) its
+bidegree is at most \((4,3)\); substituting that rational value
+of \(z\) and clearing the denominator yields degree at most ten
+in \(y\). The replay separates the unreduced \(\mathcal G_1\) at
+\(y=-2,z=-C_0(-2)/C_1(-2)\) on each fiber, with all factors
+nonzero, proving nonidentity. This sample does not require a
+monic or nonzero-top-coefficient guard on \(\widehat V\).
+
+For each \(y,z\), the scalar equation is affine in \(w\).
+If both coefficients vanish, the equations
+\(N(X^j(X-1)(X-y)(X-z))=0\), \(j=0,1\), determine \(y+z,yz\)
+by a separated \(2\times2\) determinant. The replay checks both
+orders of the resulting distinct roots and separates
+\(\mathcal Q(X-1)\), so even there the corrected row fixes \(w\).
+There are twelve old-terminal triples, at most ten choices of
+\(y\) on each, and at most two orders for \(1,w\) in positions
+three and four. This gives the stated bound of 240.
+
+The [both-missing replay](sdirk16-weak-mean-both-last.py) and
+[both-nonmissing replay](sdirk16-weak-mean-both-fresh.py) use the
+sealed-head provider of the preceding
+clock theorem; the extra higher moments in the both-last replay
+are integrals used in the Bezout polynomial, not additional
+quadrature assumptions. Both results are written mathematics with
+directed exact arithmetic, not Lean theorems, tableau constructions,
+or changes to the unrestricted strict SDIRK10 stage bounds.

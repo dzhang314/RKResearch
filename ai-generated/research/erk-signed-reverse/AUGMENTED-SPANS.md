@@ -200,6 +200,70 @@ To certify the top order one can take the kernel of (2) itself as the
 terminal module. A prescribed top packet may need a separate membership
 argument.
 
+## When extension and leaf attachment generate every grade
+
+For the two folded matrices above, **the word conditions imply all rooted
+conditions**, grade by grade through the stated order, for arbitrary output
+weights over a characteristic-zero field. The key is to account for each
+coordinate where a small tree differs from the bush. This is a property
+of these fixed matrices, not a sufficiency theorem for arbitrary tableaux.
+
+Work over \(\mathbb Q\). Start with the leaf and generate only by (4):
+\[
+ U_1\coloneqq\mathbb Q\mathbf1,\qquad
+ U_{j+1}\coloneqq\mathcal C U_j+E_j U_j . \tag{5}
+\]
+These are the spans of augmented columns for trees with at most one
+nonleaf child at each vertex. Indeed, either remove a leaf at the root
+or undo an extension. Put \(\mathbf h\coloneqq E_1\mathbf1\) and set
+\[
+ S_k\coloneqq\{i<s:\ D^{k-1}z_i\ne z_*h_i^{k-1}
+                  \text{ for some }\mathbf z\in U_k\}. \tag{6}
+\]
+Stage indices start at zero; the last coordinate is not a stage.
+
+**Criterion.** For each \(2\le k\le\lceil p/2\rceil\) and \(i\in S_k\),
+suppose \(h_i\ne0\) and \(\mathbf e_i\in U_{2k-1}\).
+Then \(U_m\) is the full rooted span for every \(m\le p\).
+
+Indeed, \(\mathcal C\mathbf e_i=h_i\mathbf e_i\), so the axis persists
+at every later grade. For a nonleaf graft of total size \(m\), use the
+same smaller factor \(\mathbf q\) and larger factor \(\mathbf r\) as
+in the top-order proof. By induction and (5) their grades are \(k\)
+and \(m+1-k\), with \(m\ge2k-1\). Hence
+\[
+ D^{k-1}(\mathbf q\odot\mathbf r)
+ = q_*\mathcal C^{k-1}\mathbf r
+   + \sum_{i\in S_k}(D^{k-1}q_i-q_*h_i^{k-1})r_i\mathbf e_i
+ \ \in U_m . \tag{7}
+\]
+The sum also accounts for the augmentation: the difference there is
+zero. Cancel \(D^{k-1}\). Grafts involving a leaf are already in (5),
+which completes the induction. The same closure proof works for
+saturated integer modules: cancel nonzero integers by saturation,
+not by assuming they are units in a target ring.
+
+Run `python3 check_leaf_axes.py` in this directory. The
+[exact replay](check_leaf_axes.py) checks (2), (6) and each required
+axis, not merely the dimensions. For the 57-stage matrix the new
+exceptional indices at grades 3, 4, 7, 8 and 9 are respectively
+1; 2–6; 8–15; 7 and 17; 18–21. The 70-stage matrix has the same
+list and adds 22–26 at grade 10. Each axis need only be checked once.
+
+| Matrix | Through grade | Full graft candidates | Candidates in (5) |
+|---|---:|---:|---:|
+| 57 stages | 17 | 8,123 | 715 |
+| 57 stages | 18 | 11,450 | 825 |
+| 70 stages | 19 | 16,330 | 1,023 |
+| 70 stages | 20 | 22,393 | 1,159 |
+
+At grade \(m\) the two counts are \(\sum_{j=1}^{m-1}\dim U_j\dim U_{m-j}\)
+and \(2\dim U_{m-1}\), counting the common size-two column just once.
+These are candidate counts, not timings or Lean checks. For the given
+rational output weights the resulting integer identities (2) descend
+as before. This does not transfer rational span equality to positive
+characteristic.
+
 
 ## Which coefficient rings preserve an order condition?
 

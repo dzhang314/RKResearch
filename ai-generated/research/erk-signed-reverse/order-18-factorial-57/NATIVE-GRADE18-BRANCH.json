@@ -39,6 +39,59 @@
     "actual_use": "The shared saturation proof only uses the right-input branch at n when a>0 and a+n<=18, hence n<=17. Grade 18 checks the generated branch machinery at its highest rank but supplies no positive-order-18 graft by itself.",
     "existing_api": "The current HasOrder wrapper asks for branch identities through grade 18."
   },
+  "rooted_graft_17_1": {
+    "basis_ranks": [
+      55,
+      1
+    ],
+    "grade1_branch": {
+      "basis_rows": 1,
+      "coordinates": 58,
+      "declaration": "branch1_only",
+      "generated_source_manifest_sha256": "2536e4828ac556b4198e2d164e0dc987e42ad02f1232559cee954d3f96e652a2",
+      "raw_receipt_sha256": "c726537bbac085f02a7229401f2da0c362994a814e81bb03a0081147236acc74",
+      "source_sha256": {
+        "CheckBranch1Only": "b32d5af6b6c0bdf03cd33a8f69644c2b4780d91eb54684c27b6bb473c5fcb9af",
+        "CheckBranch1SumsUpper": "8499b6c284f80554d1deee731d75e06cc8d218bac08fc7f2cb66a3e788720d08"
+      }
+    },
+    "grades": [
+      17,
+      1,
+      18
+    ],
+    "lean_version": "4.34.1",
+    "normalized_products": {
+      "basis_pairs": 55,
+      "declaration": "closure17_1_ok",
+      "generated_source_manifest_sha256": "288017f24a723831ea6ff68786d9be70e06f258580281ef9981f12a465b64501",
+      "raw_receipt_sha256": "8cad15638f23082b923ab4f15f29ac75a66a8e1609956bf3a1136b4a20ca697d",
+      "source_sha256": {
+        "CheckClosureReverse17_1A": "96e1b01aa00c46f3b3de0f0d4e5b45deecb4a4a409612cd9346ee3dcb5dd5255",
+        "CheckClosureReverse17_1B": "afc3ab7b014ce7320dc43b24e1ed94bfe6fcc0634eba6b67934bb521f99dd9e1",
+        "PairRep17_1Reuse": "0e96ec12cffbebee7c42e67f344609e3ef4a971463814b0e59bb603ec7d45476"
+      },
+      "support": "Reuse the checked target-column complement from (1,17); the input-drop binder is empty."
+    },
+    "scope": "All 55 actual ordered (17,1) basis grafts into grade-18 integer saturation. No other partition, whole order-18 endpoint, or second Lean pin is established here.",
+    "typed_audit": {
+      "audited_declaration": "auditAllRootedGrafts17_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "basis_pairs": 55,
+      "module": "AuditTypedGraftAll17x1",
+      "output_sha256": "5f93d315e98b50129b38978b73185fbb5f471227ed4ac40dcfd875a95d0744eb",
+      "peak_rss_kib": 1055216,
+      "raw_receipt_sha256": "063f908f4305183982996e96c6ccf101e11d103971b83a5355041cfbb47ac089",
+      "report_only": true,
+      "reused_proofs": 182,
+      "seconds": 1.737,
+      "source_sha256": "4ce53473291e85f4bb734800ab2d1d77b6ea9a67972ce1cc33b9c071176ad34d"
+    }
+  },
   "rooted_graft_1_17": {
     "actual_basis_indices_zero_based": [
       0,
@@ -87,7 +140,7 @@
       "sparse_projection": "0db4712955d94ab1bbc9346626976aacfca59c137dfb695a180e3a0ac788ce64",
       "typed_audit": "e93d8f34cdc979f7220a61a72ee9032c1ac67e1594136e5601a6b3d052b32b92"
     },
-    "scope": "The initial singleton replay checked grade-1 row 0 and grade-17 row 54. The separate all-basis audit verifies all 55 actual ordered (1,17) basis grafts into grade-18 saturation. It does not verify (17,1), another pair, whole order 18, or a second Lean pin.",
+    "scope": "The initial singleton replay checked grade-1 row 0 and grade-17 row 54. The separate all-basis audit verifies all 55 actual ordered (1,17) basis grafts into grade-18 saturation. See rooted_graft_17_1 for the independent reverse audit.",
     "source_reproduction": "Join source_lines with LF and append LF to reproduce the audit only; it still needs the exact generated imports, which are not tracked.",
     "typed_audit": {
       "axioms": [

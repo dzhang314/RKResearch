@@ -1395,13 +1395,12 @@ are integral 5-units and \(\bar\lambda=-\bar x\), impossible
 by the no-opposite-roots test in §12. The coprime quadratic
 and cubic fits are excluded by §§12 and 13 respectively.
 
-## 15. Five raws with zero origin read on the neutral room
+## 15. Five raws and the origin read on the neutral room
 
 Keep §14, take \(r=3\) and five actual raw stages, and let
-\(N=E_6\cap\ker B\) be the neutral raw room. Suppose every
-\(v\in N\) has \(v_1=0\); this includes a living literal
-origin. The case of a nonzero origin read on \(N\) is not
-treated here.
+\(N=E_6\cap\ker B\) be the neutral raw room. We exclude a zero
+origin read on \(N\) (including a living origin), and a nonzero
+origin read with \(\varphi(0)=0\).
 
 Eleven pools supply at least ten distinct living nonzero
 \(f\)-reads, and the clean floor supplies four living clean
@@ -1422,13 +1421,18 @@ is at the root of \(P\), since \(Bw=0\) there. Hence
 \(W|_{\rm raw}\) is spanned by two independent local rows:
 \(\sigma\) and the nonzero off-support \(h\)-part (even
 if their clocks coincide). Their joint kernel \(N\) is
-an actual rank-three invariant raw room. The zero anchor
-and ordinary moments make \(N\) genuine pure \(F_6\).
-The actual \(V=U+wP_3(C)\) meets \(N\) only in \(U\), by
-the ten distinct living nonzero head reads. Thus
-\(F_6=V+N\). Clock projection in the invariant spaces
-chooses \(v_0\in N\) supported at a single clock \(\theta\)
-with \(N=U+\mathbb Rv_0\).
+an actual rank-three invariant raw room. The actual
+\(V=U+wP_3(C)\) meets \(N\) only in \(U\), by the ten
+distinct living nonzero head reads. It vanishes on the
+four clean slots: \(R\) is a nonzero constant and \(BU=0\),
+so a living \(f\)-zero read is a \(w\)-zero read.
+
+### Zero origin read on the neutral room
+
+The zero anchor and ordinary moments make \(N\) genuine
+pure \(F_6\), so \(F_6=V+N\). Clock projection in the
+invariant spaces chooses \(v_0\in N\) supported at a
+single clock \(\theta\) with \(N=U+\mathbb Rv_0\).
 
 For a living origin the clean clocks are \(0,x,y,1\).
 For a raw origin, \(\sigma_1=0\) since \(d_1=0\ne d_p\).
@@ -1476,3 +1480,46 @@ and omitted-zero triple test of §11, respectively. Their
 unit products **24** and **49** in the
 [existing mod-113 replay](four_clean_mod113.py) exclude
 both origins under the stated zero-anchor condition.
+
+### Nonzero origin read with \(\varphi(0)=0\)
+
+Now the origin is raw. Projecting to the zero-clock fibre gives
+\(\xi\in N\) with \(\xi_1=1\), whose genuine grade-six model is
+the polynomial \(L\) in §11 (anchor 1 and six zero ordinary
+moments). Since \(L(1)=1\), the true \(L(c)-\xi\in F_6\)
+has terminal read 1 and generates the sixth spill modulo \(V\).
+Thus \(F_6\) has clean trace proportional to \(L\). Also
+\(U=N\cap\{v:v_1=0\}\), by dimension and the pure anchor.
+
+At least two \(\sigma\)-supported raws have nonzero \(h\), and
+there is an active off-support raw. At the origin \(\sigma_1=0\)
+since \(d_1=0\ne d_p\). If the origin is active, the off-support
+row needs another nonzero entry to annihilate a vector in \(N\)
+with nonzero origin read. If the origin is silent, that already
+uses one silent slot. Either way at most one nonorigin silent
+raw \(i\) is possible. Its literal \(e_i\) belongs to \(U\), so
+\(Ae_i\) is genuine \(F_6\) and has clean trace proportional to \(L\).
+
+All four effective clean clocks are nonzero since \(\varphi(0)=0\);
+write them \(x,y,z,1\) in physical order. Put \(g=\varphi(c)-f\).
+It clears the origin, and the adjusted fit clears all living
+nonclean slots and all active raws. Its only possible raw misfit
+is at \(i\), with value \(\delta\) and clock \(\theta\).
+The true grades three and four of \(g,Cg\) give advances with
+exact reads \(I_j=J[X^j\varphi]\), \(j=0,1\), on the clean slots
+because \(F_5\subset V\) vanishes there. At \(x,y\), the input
+\((C-xI)g\) cancels the only possible earlier nonzero clean tap,
+the one at \(x\). Strictness leaves just
+\(\delta(\theta-x)Ae_i\), or zero if there is no misfit. Hence
+\[
+ L(x)\big(I_1(y)-xI_0(y)\big)-L(y)\big(I_1(x)-xI_0(x)\big)=0 .
+\]
+
+With monic fit the same \(H_4P_4\) rule gives
+\(\varphi=X(D_5/132)/[(X-x)(X-y)(X-z)]\).
+In the rank-sixty monic residual-root algebra from §11,
+the new determinant has product **42** over the distinct
+ordered triples modulo 113 (`--legendre` in the
+[existing replay](four_clean_mod113.py)). This unit excludes
+the nonzero-origin-read case with \(\varphi(0)=0\); it does not
+treat \(\varphi(0)\ne0\).

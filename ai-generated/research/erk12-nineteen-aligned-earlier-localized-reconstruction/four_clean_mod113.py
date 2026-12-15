@@ -29,15 +29,19 @@ def fit(prior, endpoint=None):
     return coeff
 
 
-def value(prior, endpoint=None):
+def JF(t):
+    return sum(c*pow(t,i+2,p)*pow(i+2,-1,p) for i,c in enumerate(D))%p
+
+
+def value(prior, endpoint=None, *, mark=1, trace=JF):
     x,y=prior[:2]
     coeff=fit(prior,endpoint)
     def I(k,t):
         return sum(c*pow(t,k+i+1,p)*pow(k+i+1,-1,p)
                    for i,c in enumerate(coeff))%p
-    def JF(t):
-        return sum(c*pow(t,i+2,p)*pow(i+2,-1,p) for i,c in enumerate(D))%p
-    return (JF(x)*(I(2,y)-x*I(1,y))-JF(y)*(I(2,x)-x*I(1,x)))%p
+    def E(t):
+        return I(mark+1,t)-x*I(mark,t)
+    return (trace(x)*E(y)-trace(y)*E(x))%p
 
 for n,e,expected in [(2,None,24),(3,0,49),(3,1,101)]:
     product=1
@@ -185,3 +189,14 @@ def replay_cubic_fit_mod5():
 
 if "--cubic-p5" in sys.argv[1:]:
     replay_cubic_fit_mod5()
+
+
+if "--legendre" in sys.argv[1:]:
+    L = [1,-42,420,-1680,3150,-2772,924]
+    def legendre(t):
+        return sum(c*pow(t,i,p) for i,c in enumerate(L))%p
+    product=1
+    for tup in permutations(roots,3):
+        product=product*value(tup,0,mark=0,trace=legendre)%p
+    assert product==42
+    print("legendre",product)

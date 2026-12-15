@@ -1180,3 +1180,129 @@ used before the polynomial identity. That identity now gives
 Thus \(w=\tau\), forcing \(\xi=1\), the forbidden repetition.
 This exhausts the chart. The argument is written, not a Lean
 certificate.
+
+## Chronological pure pivots remove the weight-mask hypothesis
+
+**Claim.** An ordinary real lower triangular order-14 tableau of
+width 20 with \(C(2), b_{20}\ne0, c_{20}=1\) cannot have \(f_6=6\).
+The argument is written, not a Lean certificate. It does not
+exclude terminal-one tableaux with smaller sixth pure rank, or
+nonterminal tableaux.
+
+Assume \(f_6=6\). The [terminal normalization and mark](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#2-the-minimal-cubic-obstruction-pays-one-more-terminal-rank)
+preserve the original low data and order, put \(D_1=D_2=0\),
+and give \(e_7\le15\), with \(\mathbf e_{20}\in E_7\) at equality.
+The argument of [the live anchor](#a-live-anchor-constrains-the-ordinary-weight-mask)
+*before* the weight-mask split gives \(e_6=13,e_7=15,f_7=7\):
+the literal first row is zero by \(C(2)\), so the scalar split
+through seven is direct by testing \(g=xq\) against \(q\);
+the pure rank increases strictly by the
+[cropped cubic argument](DIRK-LINEAR-WORD-BOUND.md#the-cubic-and-the-fourth-pure-space).
+In particular \(\mathbf e_{20}\in E_7\).
+The [supported-model formula](#a-grade-six-supported-model-cut)
+therefore applies:
+\[
+ \dim(E_6|_Q)=\min(|Q|,7+\dim(F_6|_Q))
+\]
+on every proper leading crop. These inputs require no value of
+\(t\), no bound on the number of zero weights and no specified
+location of a zero weight.
+
+**Project along the pure columns, in stage order.** Scanning
+physical rows 2 through 20, select as pivots the rows whose
+evaluation functional on \(F_6\) is independent of those previously
+selected. There are six, since pure columns vanish at row 1.
+For a column \(v\), let \(\widehat v\) be the member of \(F_6\)
+agreeing with \(v\) on those pivots. Retain the remaining rows
+other than 1 in their original order. Write \(\pi v\) for the
+restriction of \(v-\widehat v\) to the retained rows, and let
+\(S\) reinsert zeros at row 1 and the pivots. Then
+\[
+ \pi S=I,\qquad S\pi v=v-\widehat v\quad(v_1=0).
+\]
+Every retained row of \(\widehat v\) depends only on earlier
+pivot values, by the pivot rule. Thus \(\pi\) is causal,
+\(B=\pi A S\) is lower triangular, and \(X=\pi C S\) is the
+retained diagonal clock. This is not an RK tableau formed by
+deleting stages. In particular no commutator of the original
+tableau is being restricted to nonconsecutive rows.
+
+Let \(Q\) end at the \(k\)-th retained row, \(1\le k\le6\).
+Then \(|Q|=1+\dim(F_6|_Q)+k\le13\). The supported-model formula
+gives full row rank of \(E_6\) there. In particular the six
+columns \(p_j=\pi\mathbf c^{\odot j}\), \(1\le j\le6\), span
+the first six retained coordinates. Indeed prescribe an arbitrary
+target there and zeros at row 1 and the intervening pivots in
+\(Q\), using \(E_6\). Its pure part dies under \(\pi\), and
+its scalar model has zero constant term by its first entry.
+The prescribed retained values survive no matter how the column
+continues after \(Q\). In the contiguous special case of pure rank
+six through row 7 the pivots are exactly 2 through 7, so this gives
+full \(E_6\) rank through row 13 in physical coordinates.
+
+Write \(u\) for a generator of the line \(\pi F_7\); it is a line
+since \(\ker(\pi|_{F_7})=F_6\) by the zero first entry.
+Also put \(p_7=\pi\mathbf c^{\odot7}\). For \(1\le k\le6\),
+\[
+ Xp_k\equiv p_{k+1},\qquad Bp_k\equiv p_{k+1}/(k+1)
+ \pmod{\mathbb R u}.
+\]
+Indeed \(S p_k=\mathbf c^{\odot k}-\widehat{\mathbf c^{\odot k}}\);
+the two advances of the subtracted lift lie in \(F_7\) and the
+true primitive defect of the clock power is in \(F_{k+1}\subset F_7\).
+Likewise \(P(G)=\sum_j g_j p_j\in\mathbb R u\) on the first
+six retained coordinates: the scaled terminal column with model
+\(G\) has zero projection there by causality. The same polynomial
+\(G\) is determined before projection by the first zero row
+and the terminal weighted moments of grades at most \(7+1+5=13\).
+
+**The first retained entry and zero clocks.** Choose \(f\in F_6\)
+equal to one on the six pivots. The column
+\(Cf-\widehat{\mathbf c}\in F_7\) vanishes at the pivots and
+at row 1. On every retained zero clock its entry equals that
+of \(p_1\). Thus \(p_1\) agrees there with a single multiple
+of \(u\). In particular, every row supported on zero clocks
+and killing \(u\) kills \(p_1\) and hence every \(p_k\) through
+six by the clock advance.
+
+The first entry of \(u\) is nonzero. Otherwise at the first
+retained clock \(x\), with diagonal \(d\) of \(B\), the entries
+\(v_k\) of \(p_k\) satisfy
+\(v_{k+1}=xv_k=(k+1)dv_k\) for \(1\le k\le6\).
+Spanning gives \(v_1\ne0\), so the zero-clock observation gives
+\(x\ne0\). Now \(x=2d=3d\), impossible. In the contiguous special
+case this also proves that no member of \(F_7\setminus F_6\)
+can vanish through row 8: its projection is a nonzero multiple
+of \(u\), and its first projected entry would have to be zero.
+
+**Transfer of the obstruction.** For clarity label the first
+six retained rows 8 through 13 in the preceding algebra, not in
+the physical tableau. All matrices below are the corresponding
+leading blocks of \(X,B\). Here are the dependencies.
+
+* A row \(\lambda\) on a leading block killing both \(B\) and
+  \(u\) kills \(p_2,\ldots,p_7\) by the primitive advance,
+  hence \(\lambda X=0\) by the clock advance and spanning.
+  The zero-clock observation kills this row. Thus singular leading
+  blocks have nullity one, their left kernel pairs with \(u\),
+  and the consecutive Schur links are nonzero as before.
+  A row on one clock \(x\) killing \(u\) reads
+  \(\lambda p_k=x^{k-1}\lambda p_1\); hence multiplicity is at
+  most two, and at zero at most one.
+* The [leading three-row calculation](#a-further-zero-if-both-rows-8-and-9-have-zero-diagonal)
+  uses only the two advances through input six, row independence,
+  the first nonzero entry of \(u\), and the zero-clock observation.
+  It gives distinct first two clocks and nonzero second entry
+  of \(u\). The [five-row commutator calculation](#two-zero-diagonals-in-rows-8-through-12)
+  applies to \(L=XB-BX-B^2\) by the two advances, spanning and
+  \(xJ-Jx-J^2=0\) alone. Thus there are at least two zero
+  diagonals. No assertion about \(f_5\), or physical axis in
+  \(F_6\), is used.
+* The placement, monomial and Newton arguments use only these
+  facts and the projected terminal relation. They give a basis
+  \(p_1,\ldots,p_5\) on the first five retained rows and exclude
+  a monomial sextic there. The projected commutator image argument
+  and the sextic and quartic descents then exclude both possibilities
+  for the last of these five diagonals, exactly as above.
+
+This contradiction removes the entire stated sixth-rank case.

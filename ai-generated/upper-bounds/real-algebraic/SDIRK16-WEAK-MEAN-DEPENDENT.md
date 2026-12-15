@@ -3,10 +3,10 @@
 We use the fixed head, normalized moments and numbered equations of the
 [three-port proof](sdirk16-ap-spacing.md). Here the actual length-three
 defects differ by a multiple of the first defect; this is more specific
-than dependence of their means. The reduction below does not assert
-order ten. The exclusion covers every position of clock one in the
-early four when the two missing donor labels come last. Other terminal
-placements and the remaining dependent cases are open.
+than dependence of their means. The missing donor labels cannot
+occupy the first three live slots. When both come last, all four
+possible early positions of clock one are excluded. These are
+fixed-head exclusions, not an unrestricted stage bound.
 
 ### When the dependent length-three defects differ by the first defect
 
@@ -149,6 +149,387 @@ structural identities and scalar precision do not by themselves
 close this branch. This is an exact reverse-block fixture and
 a paid-system reduction, not a new RK tableau, exclusion,
 stage bound, or Lean theorem.
+
+## No missing label among the first three live rows
+
+Keep the real fixed-head chart, with old rows before the fresh rows,
+six distinct live labels off the protected hull, nonzero pooled
+weights and nonzero fresh shares. In the sparse case
+\(M\mathbf g=0,\ g_2=g_3=0\) on the old block, assume the actual
+proportional relation \(\mathbf d=2(L\mathbf g+\mathbf g)/3\).
+Under the paid subsystem above, neither root of \(Q\) can be first,
+second or third live. The cyclic basis already excludes the first
+slot. We first rule out both roots in slots two and three, then
+exclude each slot separately. This is not an unrestricted
+sixteen-stage exclusion or a Lean theorem.
+
+### Causal support rules out slots two and three together
+
+Write \(R=J-I\) and \(\Delta=S-I\). If the live chronology were
+\((y,a,b,u,\tau,T)\), put \(F_y=(X-y)Q\). The receivers
+\(\Delta E F_y,\ \Delta^2 E F_y,\ \Delta E((X-u)F_y)\)
+are supported on \(\{\tau,T\},\{T\},\{T\}\), respectively:
+\(EF_y\) is zero in the first three rows and the extra factor
+also clears row four. Their model moments through degrees two,
+one and one are paid by the cyclic subsystem. Define the affine
+polynomials
+\[
+ \begin{split}
+ A_j(y)&=\mathcal M(X^j R^2F_y),&
+ C_j(y)&=\mathcal M(X^j R(XF_y))\qquad(j=0,1),\\
+ B_j(y)&=\mathcal M(X^j RF_y)\qquad(j=0,1,2).
+ \end{split}
+\]
+The supports give
+\[
+ A_1=TA_0,\qquad C_1-uB_1=T(C_0-uB_0),\qquad
+ B_2-(\tau+T)B_1+\tau T B_0=0.
+\]
+The replay separates the resultants of \(A_0,A_1\) and of
+\(K_b=B_1A_0-B_0A_1,\ K_c=C_1A_0-C_0A_1\).
+Consequently \(T=A_1/A_0,\ u=K_c/K_b\), including at all
+possible first-clock values. Exactly one of \(y,u,\tau,T\)
+equals \(1\), giving, respectively,
+\[
+ y=1,\quad K_c-K_b=0,\quad
+ (B_2-B_1)A_0-(B_1-B_0)A_1=0,\quad A_1-A_0=0.
+\]
+These are affine or quadratic gates. For \(\tau=1\) test the
+six-site scalar hull directly; otherwise use scalar precision to
+complete \(\tau\) from the other five labels and test the last
+support equation.
+
+Here and below the completion of a sixth live clock \(w\) from
+the hull \(B_5\) of the other five is
+\(w=\mathcal M(XB_5)/\mathcal M(B_5)\). These moments are
+paid through degree six, and the denominator is
+\(q_w B_5(w)\ne0\) on the chart: the signed weight \(q_w\)
+includes the head hull and the live labels are distinct and off
+its roots. In this support test, four discriminants are
+negative and all ten remaining boxes give a contradiction by
+a residual of magnitude at least \(2^{-9}\). The order of
+\(a,b\) in the two slots does not affect the supports.
+
+### Old-null lifts and terminal models
+
+For either ordering \(c,d\) of the roots of \(Q\), let
+\(\mathbf t=EQ,\ \mathbf p=S\mathbf t,\ \mathbf Z=(XS-SX-S^2)\mathbf t\).
+Write \(\mathbf r=\mathbf p-EJQ\) and
+\(\omega=2/3-2Q(1)\). The reconstruction above gives
+\(\mathbf r=\omega M\mathbf h\) with \(\mathbf h=L\mathbf g\).
+Taking the primitive of the old-null source shows
+\(\omega h_x=-JQ(x)\) for \(x=c,d\).
+For \(K\in\mathcal P_4\), clear its old reads by a combination
+of \(\mathbf h,X\mathbf h,\mathbf g\). Its mean, modulo
+\(\mathbb R\mathbf Z\), is
+\[
+ \mathbf F(K)=EK+\mathbf r\,EL_K,\qquad
+ L_K=\operatorname{Interp}_{c,d}
+                \big(K(c)/JQ(c),K(d)/JQ(d)\big).
+\]
+The product is entrywise. The first two correction vectors
+remove the reads at \(c,d\), by the two old values of
+\(\mathbf h\); the last removes the read at \(1\) and has
+zero mean. The primitive values \(JQ(c),JQ(d)\) are nonzero
+on every old pair. Equivalently, put
+\[
+ \widehat K=\frac{K+(Q-JQ)L_K}{Q}.
+\]
+This is a polynomial of degree at most two by divisibility at
+the two old roots. Thus
+\(F(K)_x=Q(x)\widehat K(x)+(p_x-Q(x))L_K(x)\).
+The first live clock \(y\) is nonmissing, with
+\(p_y=Q(y)\) and \(Z_y=-Q(y)\).
+
+A terminal normalized mean \(\mathbf e_T/q_T\) is fixed by
+\(S\). Its model \(R_T\in\mathcal P_4\) therefore has three
+ordinary moments \(1,T,T^2\) and the two primitive moments
+\(1,T\), in the five rows of (1) in the three-port proof.
+The penultimate normalized mean \(\mathbf e_\tau/q_\tau\) is
+sent to itself plus a scalar multiple of \(\mathbf e_T/q_T\),
+so its model is \(R_\tau+kV_T\), where \(V_T\) has three zero
+ordinary moments and primitive moments \(1,T\).
+The same invertible five-row matrix defines all these models.
+Every endpoint mean with first row zero has correction
+\(\widehat K(y)\mathbf Z\) to \(\mathbf F(K)\). In particular
+its other vanishing rows impose homogeneous linear conditions
+on \(K\), and the two-by-two determinant of two such conditions
+on \(R_\tau,V_T\) must vanish.
+
+### One missing label cannot be second
+
+Let \(c\) be the second live label. Its first strict tap is
+nonzero: otherwise all six cyclic basis means have second
+entry zero. Thus \(p_c\ne0\), and
+\(Z_c=(c-y-2)p_c,\ F(K)_c=p_c K(c)/JQ(c)\).
+Let \(G=J(XQ),\ \beta=L_G,\ f=\widehat G-X\).
+The primitive of the old-null length-three source
+\(X\mathbf f\) has mean \(\mathbf F(G)+f(y)\mathbf Z\),
+where the correction follows from its first row.
+Its second row gives the necessary clock equation
+\[
+                  y-\beta(c)=(c-y-2)f(y).
+\]
+The second row of a normalized endpoint mean gives the condition
+\[
+                 E_c(K)=K(c)/JQ(c)+(c-y-2)\widehat K(y)=0 .
+\]
+The exact quadratic-field norm of the first-clock equation,
+with a check of the chosen embedding, gives 14 first-clock
+boxes. The quadratic \(E_c(R_T)=0\) gives 28 terminal boxes
+by the two guarded quadratic formulas. All five labels
+\(y,c,d,1,T\) are separated; scalar precision supplies the
+sixth label \(w\).
+
+By the support exclusion the third live label \(u\) is \(1\)
+or \(w\), not \(d\). Write \(\lambda=\widehat R_T(y)\);
+the replay separates \(\lambda\) and the terminal mean gives
+\(\lambda\mathbf Z=\mathbf e_T/q_T-\mathbf F(R_T)\).
+The group input \(E((X-y)Q)\) vanishes in the first two
+rows. Transport its old-null representative of length three
+and read the third row to get
+\[
+ F\big(J((X-y)Q)-f(y)R_T/\lambda\big)_u=(u-y)Q(u).
+\]
+It is a scalar linear equation for \(r_u\), the entry of
+\(\mathbf r\), with separated coefficient \(L_K(u)\) for the
+displayed model \(K\). The terminal then fixes
+\(Z_u=-F(R_T)_u/\lambda\). The second homogeneous penultimate
+condition is \(F(K)_u+\widehat K(y)Z_u=0\).
+The penultimate label \(\tau\) is \(d\) or the unused
+member of \(\{1,w\}\). All 112 two-model determinants have
+magnitude greater than eight. This excludes the entire
+second-slot case without a hypothesis on the terminal label.
+
+### One missing label cannot be third: shared equations
+
+Let \(c\) be third, \(d\) the other missing root, and \(y,z\)
+the two preceding labels. Both precedents are now nonmissing.
+Keep \(f,\beta\) from the second-slot proof and set
+\[
+ s=z-y,\quad \eta=(p_z/Q(z)-1)/s,\quad
+ r=\widehat R_T,\quad \Lambda=L_{R_T},\quad u=\Lambda(c).
+\]
+Use subscripts for polynomial coefficients. The second
+commutator entry is \(Z_z=Q(z)[-1+s(s-2)\eta]\).
+The second rows of the transported \(X\mathbf f\) and the
+terminal mean, after canceling \(Q(z)\) and \(s\), give
+\[
+ \begin{split}
+ f_2s+f'(y)+\eta[(\beta'+f(y))s-y+\beta(y)-2f(y)]&=0,\\
+ r_2s+r'(y)+\eta[(\Lambda'+r(y))s+\Lambda(y)-2r(y)]&=0.
+ \end{split}
+\]
+On row three put \(j=S_{32}Q(z)\). Causality gives
+\((SX\mathbf t)_c=yp_c+sj\) and
+\((S\mathbf p)_c=2p_c+\eta sj\), whence
+\(Z_c=(c-y-2)p_c-(1+\eta)sj\).
+The paid transport gives \(yp_c+sj=\beta(c)p_c+f(y)Z_c\).
+Eliminating \(j\) gives \(G_0 Z_c=G_1p_c\), where
+\[
+       G_0=1+(1+\eta)f(y),\qquad
+       G_1=c-2-\beta(c)+\eta(y-\beta(c)).
+\]
+Also \(r(y)Z_c+up_c=0\) by the terminal mean.
+The pair \((Z_c,p_c)\) cannot vanish, since this would make
+the entire old-null mean basis vanish at \(c\).
+The determinant of these two equations gives \(a_0+\eta a_1=0\), with
+\[
+ a_0=u(1+f(y))+r(y)(c-2-\beta(c)),\qquad
+ a_1=uf(y)+r(y)(y-\beta(c)).
+\]
+These three equations need no division by either third-row read.
+
+For any penultimate model \(K\), its zero third row gives
+\(\widehat K(y)Z_c+K(c)p_c/JQ(c)=0\). Its zero second row
+gives the polynomial divided difference condition
+\[
+ E_z(K)=\widehat K_2(y+z)+\widehat K_1+
+        \eta[L_K(z)+(z-y-2)\widehat K(y)]=0.
+\]
+The third-row relation, compared with the paid or terminal
+equation there, gives both additional linear conditions
+\[
+ \begin{split}
+ E_c(K)&=G_0K(c)/JQ(c)+G_1\widehat K(y)=0,\\
+ \widetilde E_c(K)&=R_T(c)\widehat K(y)-r(y)K(c)=0 .
+ \end{split}
+\]
+Each can be paired with \(E_z\) for a two-model determinant.
+No terminal model value is assumed nonzero in the fresh case.
+
+#### Fixed terminal \(T=d\) or \(1\)
+
+A separated resultant of \(a_0,a_1\) gives
+\(\eta=-a_0/a_1\). Clearing the pivot, the two equations in
+\(s\) are \(As=B,\ Cs=D\), where, at \(y\),
+\[
+ \begin{split}
+ A&=-a_0(\beta'+f)+a_1 f_2,& B&=-a_0(y-\beta+2f)-a_1 f',\\
+ C&=a_1r_2-a_0(\Lambda'+r),& D&=-a_1r'+a_0(\Lambda-2r).
+ \end{split}
+\]
+If \(\alpha=[y^2]a_0\), their degree-four coefficients are
+\((-\alpha f_2,-2(\alpha+r_2)f_2)\) and
+\((-\alpha r_2,-2(\alpha+r_2)r_2)\), respectively.
+Thus \(AD-BC=0\) has degree at most seven. Every covered
+first-clock box is lifted with a separated \(A\) or \(C\).
+The sixth clock \(w\) comes from the known labels
+\(y,z,c,d,1\). If \(T=d\) then \(\tau=1\) or \(w\);
+if \(T=1\) then \(\tau=d\) or \(w\).
+The replay separates \(R_T(c)\) in this case, and uses
+\(\widetilde E_c/R_T(c)\) with \(E_z\). The 50 boxes give 100 strict cuts, each of
+magnitude at least one.
+
+#### Genuinely fresh terminal
+
+If \(y=1\), the third-row determinant fixes \(\eta\);
+the same affine coefficients \(A,B,C,D\) give a projected
+polynomial in \(T\) of degree at most six. The replay
+separates the \(a_0,a_1\) resultant, lifts using a separated
+linear coefficient and tests compatibility. If \(z=1\), put
+\[
+ D_1=(y+1)f(y)+y-\beta(1),\qquad E_1=f_1+(y+1)f_2.
+\]
+The first equation gives \(D_1\eta=E_1\). The cleared second
+equation is
+\[
+ D_1[r_1+r_2(y+1)]+E_1[\Lambda(1)-(y+1)r(y)]=0.
+\]
+The cubic and quadratic terms of
+\(f(r_1+r_2(y+1))-E_1r\) cancel, so this equation has
+\(y\)-degree at most two. The cleared third equation
+\(D_1a_0+E_1a_1=0\) has degree at most five in \(y\);
+both are quadratic in \(T\). Their padded resultant has
+degree at most 14 in \(y\). For the balanced \(Q=X^2-4X+2\),
+\(\beta=(3X-1)/4,\ f=-1/4\) exactly. Then \(z=1\) forces
+\(\eta=0\) for \(y\ne1\), the second equation gives \(r(y)=r(1)\),
+and the projected degree is at most two. With an early label
+\(1\), the sixth clock comes from \(y,z,c,d,T\); the penultimate
+is \(d\) or that sixth clock. The lifted tests are polynomial
+in \(s\), so a cover box that intersects \(y=z=1\) does not
+require dividing by the clock difference.
+
+If both \(y,z\) are fresh, the full set is \(y,z,c,d,1,T\),
+with \(\tau=d\) or \(1\). Set \(m_j=\mathcal M(X^j(X-1)Q)\)
+for \(0\le j\le3\). The scalar completion now gives \(z=A/B\),
+where
+\[
+ B=m_2-m_1(y+T)+m_0yT,\qquad
+ A=m_3-m_2(y+T)+m_1yT,\qquad \sigma=A-yB.
+\]
+In particular \(B\ne0\) on an admissible frame.
+
+For balanced \(Q\), the first equation factors into
+\(\eta=0\) or \(z=(3y-1)/2\).
+In the first branch, both \(y,z\) are roots of
+\(r(X)+3u/(4\xi)\), where \(\xi=c-2-\beta(c)\ne0\).
+Integrating this polynomial times \((X-T)(X-1)Q\)
+gives a cubic gate in \(T\) by scalar precision, even before
+requiring the quadratic leading coefficient to be nonzero.
+Each retained terminal box separates that coefficient;
+derivative separation on each quadratic cover box puts at
+most one root there. Since \(y,z\) are distinct, both root
+orders in the two boxes exhaust the possibilities.
+In the linear-clock branch the scalar completion gives \(T\)
+as a ratio of polynomials in \(y\) of degree at most two.
+After multiplying all \(R_T\) coefficients by the squared
+denominator, the second and third linear equations in
+\(\eta\) have a compatibility numerator of degree at most 13:
+their two coefficient pairs have degrees at most
+\((5,7)\) and \((6,7)\). The replay checks the scalar and
+linear pivots on every lifted box.
+
+For unbalanced \(Q\), insert \(s=\sigma/B\) and multiply
+the first two equations by \(B\), giving rows
+\(J_0+\eta J_1,\ K_0+\eta K_1\). The necessary minors are
+\[
+        P=J_0a_1-a_0J_1,\qquad H=J_0K_1-K_0J_1,
+\]
+of \(T\)-degrees at most three and four.
+Their \(y\)-degrees are at most six and four, respectively.
+For \(H\), expand \(H=\sigma^2 U+\sigma B V+B^2 W\), with
+\[
+ \begin{split}
+ U={}&f_2(\Lambda'+r)-r_2(\beta'+f),\\
+ V={}&f_2(\Lambda-2r)+f'(\Lambda'+r)+r_2(y-\beta+2f)
+                        -r'(\beta'+f),\\
+ W={}&f'(\Lambda-2r)+r'(y-\beta+2f).
+ \end{split}
+\]
+Their degrees in \(y\) are at most \(1,2,2\), with
+\([y^2]V=[y]U\). Substituting \(\sigma=A-yB\) cancels
+the degree-three terms in \(W-yV+y^2U\).
+
+The padded resultant eliminating \(T\) has degree at most 34 in \(y\).
+Indeed \(P/y^6\) tends at infinity to
+\(f_2(m_0T-m_1)\alpha(T)\) with
+\(\alpha=uf_2+(c-2-\beta(c))r_2\).
+The leading coefficient of \(\alpha\), \(f_2,m_0\), and
+\(\alpha(T_*)\) at \(T_*=m_1/m_0\) are separated.
+All three roots of \(P\) in \(T\) stay bounded. One tends
+to the simple root \(T_*\) with error \(O(1/|y|)\),
+so \(B=O(1)\) there. In \(P=0\) the coefficient of
+\(\sigma\) is asymptotic to \(-\alpha(T_*)f_2 y^4\),
+and the rest is \(O(By^4)\). Thus \(\sigma=O(1)\)
+and \(H=O(y^2)\) on that root. On the other two roots
+\(H=O(y^4)\), giving \(4\cdot6+2\cdot4+2=34\) by
+the resultant product formula.
+
+The two pole pairs \(A=B=0\) are the two orders of the
+distinct roots of a quadratic \(K_{\rm pole}\):
+solve the two linear equations in \(y+T,yT\).
+The replay separates the discriminant and derivatives on
+its two cover boxes so each root has its own box.
+At either exact pole pair \((y_0,T_0)\), replacing \(A,B\)
+by their slopes in \(T\) computes the fiber polynomials
+\(P^\sharp=P/(T-T_0)\) and \(H^\sharp=H/(T-T_0)^2\)
+at \(y_0\). The separated \(P^\sharp(T_0)\) gives a
+simple analytic root of \(P\) near the pole; \(H\) has
+joint vanishing order at least two there. Factor off this
+monic root locally and apply the padded resultant product
+formula, valid also if a leading coefficient vanishes on the
+pole fiber. It follows that \(K_{\rm pole}^2\) divides the projection.
+The other \(T\) on either pole fiber are excluded by the
+separated resultant of \(P^\sharp,H^\sharp\);
+\(T_0\) itself violates \(B\ne0\). Thus dividing by the
+pole factor loses no admissible fiber, and the saturated
+projection has degree at most 30.
+
+The exact replay interpolates only this proved projection,
+covers its real roots and lifts \(T,z\), tests all three
+linear equations in \(\eta\) using a separated coefficient,
+and tests both permitted penultimate labels. Together with
+the early-one and balanced branches this gives 152
+compatible boxes and 304 penultimate tests. On each test
+at least one of the two determinants using \(E_z\)
+has magnitude at least four.
+
+### Reproduce the early-placement exclusions
+
+From a repository checkout, run the four scripts with Python
+assertions enabled (the second uses SymPy):
+
+```sh
+cd ai-generated/upper-bounds/real-algebraic
+python3 -B sdirk16-weak-mean-dependent-support.py
+python3 -B sdirk16-weak-mean-dependent-second-old.py
+python3 -B sdirk16-weak-mean-dependent-third-old-fixed-terminal.py
+python3 -B sdirk16-weak-mean-dependent-third-old-fresh-terminal.py
+```
+
+These respectively replay the [causal support gate](sdirk16-weak-mean-dependent-support.py),
+the [second slot](sdirk16-weak-mean-dependent-second-old.py),
+and the third slot with [fixed](sdirk16-weak-mean-dependent-third-old-fixed-terminal.py)
+or [fresh](sdirk16-weak-mean-dependent-third-old-fresh-terminal.py)
+terminal. They use the same [sealed head provider](sdirk16-triple-port.py).
+The fresh proof narrows the verified head box by a second
+contraction check. Its projected covers use outward dyadic
+Bernstein subdivision on both real half-lines, not sampled
+clocks; the counts are cover boxes, not exact solution counts.
+The third-slot partition \(T=d,\ T=1,\ T\) fresh is exhaustive
+because \(c\) is already third. No other late placement is
+settled by this early-placement argument.
 
 ## Both missing labels last, first live clock 1
 

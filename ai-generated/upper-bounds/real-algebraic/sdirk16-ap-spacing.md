@@ -2401,9 +2401,10 @@ The [exact replay](sdirk16-weak-mean-both-last.py) uses the same terminal provid
 
 The [dependent-defect companion](SDIRK16-WEAK-MEAN-DEPENDENT.md)
 covers a separate branch. A single source generates its paid
-contractions. Exact clock gates and replays exclude all four early
-positions of clock one when both missing labels come last. Other
-terminal placements and the unrestricted case remain open.
+contractions. The [early-placement proof](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-among-the-first-three-live-rows)
+excludes either missing label in the first three live slots.
+The both-missing-last proof excludes all four positions of clock one
+in the early four. These are scoped results, not an unrestricted bound.
 
 The [nonproportional companion](SDIRK16-WEAK-MEAN-NONPROPORTIONAL.md)
 excludes the distinct sparse dependent-mean branch in which the actual

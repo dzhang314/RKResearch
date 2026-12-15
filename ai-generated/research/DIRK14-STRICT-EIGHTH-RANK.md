@@ -644,3 +644,64 @@ If all three diagonals at 10, 11, 12 were nonzero, this entry and
 the three corresponding commutator diagonals would form a triangular
 minor of size four, contradicting the rank-three bound. Thus at least
 one further diagonal vanishes in \(10{:}12\).
+
+### Placement when exactly two diagonals vanish in rows 8 through 12
+
+In the same normalized last-zero-seven case, **a zero diagonal at
+either 8 or 9 forces at least three zeros in 8:12**. If there are
+exactly two zeros, the only remaining possibilities are:
+
+* The pair is 10,11 or 11,12, with a common nonzero clock.
+* The pair is 10,12. Write \(d=a_{11,11}\ne0\) and
+  \(s=a_{12,10}-a_{12,11}a_{11,10}/d\ne0\). Then \(c_{11}\) differs
+  from both endpoint clocks, and
+  \[
+  (c_{12}-c_{10})s+
+  (c_{12}-c_{11})(c_{11}-c_{10})\frac{a_{12,11}a_{11,10}}{d^2}=0.
+  \]
+  In particular, the endpoints have equal clocks if and only if
+  \(a_{12,11}a_{11,10}=0\).
+
+These are necessary conditions, not realizability assertions.
+
+Indeed, put \(I=8{:}12\), \(L=XB-BX-B^2\), and
+\(W=\operatorname{span}(u,Xu,Bu)\) on this block. With exactly two
+zeros, the three nonzero diagonals and the commutator bound give
+\(\operatorname{rank}L=3\). The advance identities in the
+[two-zero proof](#two-zero-diagonals-in-rows-8-through-12) give
+\(L P(x\mathcal P_4)\subseteq W\). If \(P(x\mathcal P_4)\) has
+dimension five, this inclusion is an equality. If it has dimension
+four, the same proof gives \(\dim W\le2\), while restricting a
+rank-three map to a hyperplane loses at most one rank. Thus again
+there is equality. In both cases \(u,Xu\in\operatorname{im}L\).
+Their projections on rows 8 and 9 are independent since
+\(u_8u_9(c_9-c_8)\ne0\). Lower triangularity forces the leading
+two-by-two block of \(L\) to be invertible, proving the first claim.
+
+Eliminate the three nonzero diagonal positions of \(L\). The Schur
+complement on the zero pair must vanish, since the three pivots
+already exhaust the rank. By triangularity only positions strictly
+between the two zeros can affect the surviving off-diagonal entry.
+For adjacent zeros \(i<j\) this entry is
+\((c_j-c_i)a_{ji}\), with \(a_{ji}\ne0\) by the middle-kernel link.
+Their common clock is nonzero since zero occurs at most once.
+
+For the pair 10,12 the entry is
+\[
+ (c_{12}-c_{10})a_{12,10}-a_{12,11}a_{11,10}
+ +\frac{(c_{12}-c_{11}-d)(c_{11}-c_{10}-d)}{d^2}
+ a_{12,11}a_{11,10}.
+\]
+Collecting terms gives the displayed identity. If the middle clock
+equals either endpoint clock, then \(s\ne0\) forces all three equal,
+contrary to the clock multiplicity bound. This also proves the last
+equivalence.
+
+For completeness, the exceptional dimension-four case above has
+a **monomial kernel**. A nonzero \(g\in x\mathcal P_4\) with
+\(P(g)=0\) spans the kernel even on \(x\mathcal P_5\). Both
+\(P(xg)\) and \(P(Jg)\) are multiples of \(u\), the first nonzero
+since \(xg\) is independent of \(g\). Hence \(Jg-\alpha xg\)
+is proportional to \(g\) for some \(\alpha\). The lowest degree
+forces the proportionality constant to vanish, so all nonzero
+coefficients of \(g\) have the same exponent.

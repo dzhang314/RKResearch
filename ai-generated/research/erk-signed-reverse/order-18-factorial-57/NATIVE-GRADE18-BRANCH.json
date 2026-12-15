@@ -38,7 +38,7 @@
       "premise": "The swap law assumes both input balances vanish.",
       "source_sha256": "10f02fbb391609a457c552f72a65299791c3806379a313f3b5a263a8b7cb325d"
     },
-    "scope": "The single grade-2 basis row, 57 stage coordinates only. No augmented output equality or actual (16,2) or (2,16) graft.",
+    "scope": "The defect audit uses the single grade-2 basis row, 57 stage coordinates only. Its augmented output and the two mixed grafts are checked separately in rooted_grafts_16_2_and_2_16.",
     "stage_coordinates": 57,
     "typed_reports": {
       "assembly": "The unconditional report re-elaborates the independently audited stage and conditional proofs. Neither report is a cache artifact.",
@@ -79,7 +79,7 @@
     "ordinary order-18 native endpoint",
     "native proof that this tableau fails order 19",
     "Lean 4.36.0 or newer proof replay",
-    "grade-2 branch augmentation or actual (16,2) and (2,16) grafts"
+    "actual ordered grafts other than (1,17), (17,1), (16,2), and (2,16)"
   ],
   "pins": {
     "4.34.1": {
@@ -240,6 +240,52 @@
         "end RKResearch.Certified.Graded.AugmentedOrder.OrderEighteen"
       ],
       "source_sha256": "21712e31815f8d876eff6d3f6f262e29f7c3e9ba825a020aad0705889187788a"
+    }
+  },
+  "rooted_grafts_16_2_and_2_16": {
+    "arithmetic_providers": {
+      "forward_nonzero_weighted_products": 78,
+      "generated_source_manifest_sha256": "f4fe4d4e457c2d85a9d24c58bc8c6b2e3a9ff50eb2ecaf371d88cba1f1c99b9b",
+      "grade2_last_declaration": "primary162Grade2Last",
+      "grade2_last_provider_source_sha256": "8bb3dfc319e09ab9429cf3e1b7bf289c65457d9952d303b84d8c4844db8c1380",
+      "raw_receipt_sha256": "9c551b2e327018f0145f4375946b3e181a03784991ccaf5707b404a117e28005",
+      "reused_by_typed_reports": 192
+    },
+    "basis_pairs_per_ordering": 53,
+    "derivation": "Direct balances and the top pivot/first-stage criterion prove (16,2). The silent-input swap and zero stage pairing prove the opposite balance; triangularity gives stage zero without a grade-16 branch transform. The same integer saturation bridge proves (2,16).",
+    "grade16_input_pairing": {
+      "audited_declaration": "auditGrade16InputsAndGrade2PairZero",
+      "output_sha256": "d04a081c77aa1c3bfbe277885239dca09923cf91f29b563c72fd2956f311318b",
+      "raw_receipt_sha256": "ca9838b57c41e367071a6f66b155354c0d06b1f6b48f939dea2bf0a5a75eb314",
+      "scope": "All 53 inputs are silent and have zero stage-only pairing with grade 2.",
+      "source_sha256": "e5a456fb5c090a5f57c9f2f57ebb9405375164a82cfbb874831df2efef8a3921"
+    },
+    "lean_version": "4.34.1",
+    "scope": "Actual basis grafts in (16,2) and (2,16) only, with balance zero and membership in the grade-18 integer saturation.",
+    "typed_reports": {
+      "assembly": "The reverse report re-elaborates the verified forward and pairing proofs with a shared grade-2 stage proof. No report is a cache artifact.",
+      "forward": {
+        "audited_declaration": "auditAllActualPrimary16_2",
+        "output_sha256": "b65c321a08f3eb99504fbe9edbe07f9d333c2980dcd1ceeac49c6269d4f0dec5",
+        "peak_rss_kib": 1066756,
+        "raw_receipt_sha256": "fb7ddebf16e0de1df5101ed5ffb7b8ec463f11fd4ac75f3e9f4cf9df83d096e4",
+        "seconds": 3.138,
+        "source_sha256": "59d5b6a823b23ebd5443329eef61e2d3acb9027a9a8b268586d6f46824950d52"
+      },
+      "report_only": true,
+      "reverse": {
+        "audited_declaration": "auditAllActualReverse2_16",
+        "output_sha256": "2342b16795c19d175190fdae2ed56ff7be11dcebf70ffebb0bcac82eca0fceb7",
+        "peak_rss_kib": 1091040,
+        "raw_receipt_sha256": "0f827b8fdcce8ff099b7b296a60a0b91f9e01a56d716c6ec0aa1eded67be2115",
+        "seconds": 3.084,
+        "source_sha256": "a38a541f1fed9c554263d6f82ebf971fc5fd591024b16951be37a47a27b97927"
+      },
+      "standard_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   },
   "scope": "Native architecture and resource stress check for grade 18 on Lean 4.34.1; not an order-18 endpoint.",

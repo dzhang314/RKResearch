@@ -254,8 +254,7 @@ through grade 17, so the branch check does not verify the whole
 tableau in Lean. Lean 4.34.1 also checked the single grade-1 branch
 row and all 55 grade-17 branch rows, with 58 entries each. Separate
 typed audits verified all 55 actual basis grafts in each ordered
-partition, (1,17) and (17,1). No other partition, whole-order
-theorem, or second Lean pin was checked.
+partition, (1,17) and (17,1).
 
 Lean 4.34.1 also checked the graft-balance swap identity for silent inputs,
 all 57 stage entries of the grade-2 branch, and the unconditional integer
@@ -263,8 +262,16 @@ identity \(6H_{\mathrm{def}}x_2=20D^2(e_{55}-e_{31})\). Here \(x_2\) is the
 grade-2 basis stage vector, indices are zero-based, and
 \(H_{\mathrm{def}}=\operatorname{diag}(b_D)B+B^\mathsf{T}\operatorname{diag}(b_D)-b_Db_D^\mathsf{T}\)
 uses the integer-scaled tableau \(B=DA,\ b_D=Db\).
-These checks do not cover the augmented grade-2 entry or either ordered
-graft \((16,2)\), \((2,16)\). The arithmetic replay below is separate.
+A separate scalar check verified the augmented grade-2 entry.
+
+The two mixed audits verified balance zero and grade-18 integer
+saturation membership for all 53 actual basis grafts in each of
+\((16,2)\) and \((2,16)\). The first uses direct balance checks.
+For the reverse, the silent-input swap law and zero stage pairing give
+the balance, and triangularity gives the zero first stage without
+computing a grade-16 branch transform. Both use the same integer
+saturation argument. No other partition, whole-order theorem, or
+second Lean pin was checked. The arithmetic replay below is separate.
 
 ## Reproduction
 

@@ -25,3 +25,53 @@ Use Python with `python-flint` and SymPy. Run:
 - `python3 -Bu table.py` to verify the rounded ordinary 13-row CSV from rational enclosures.
 
 The SHA-256 of the uncompressed exact archive is `824794a915237949399e5a13d270235c8a8bb07c18bb674e612da890115dda40`.
+
+## Why three clean receivers cannot finish order ten
+
+Retaining this seed's thirteen clocks and the three actual columns
+$Ac,Ac^2,Ac^3$ on those coordinates, an order-ten extension with at most
+three added stages needs a nonzero-output added stage that fails C(4).
+Old output weights are free. Even old taps may change if those particular
+columns stay fixed. Individually silent new rows may be dirty. This is a
+construction obstruction, not a sixteen-stage lower bound.
+
+Use the seed's scale $\gamma$, $T=A/\gamma$ and $x=c/\gamma$. Put
+$D_j=jTx^{j-1}-x^j$ for $j=2,3,4$, with coordinatewise powers.
+Every product of $x$ and these defects of grade at most nine is
+output-null if it contains a defect. Expanding a $D_j$ replaces an
+attached size-$j$ bush by $j$ attached leaves, with the normalization
+making their scalar contributions equal. All terms are paid at the
+same ordinary rooted order (one plus the grade).
+
+Assume now that every nonzero-output added row is C(4)-clean. The old
+output covector annihilates
+$$
+ D_2,\qquad x^i D_3\ (0\le i\le2),\qquad
+ x^i D_4\ (0\le i\le5),\qquad D_4^2.
+$$
+These eleven columns are independent by the replay below. Write the old
+covector $aU+bV$ in a basis of their annihilator. Homogenize the remaining
+scalar moments by a target scale $m$:
+$$
+ R_j=m\gamma^{-j}/(j+1)-aU(x^j)-bV(x^j),\qquad 0\le j\le9.
+$$
+If $m=1$ is attained, the $5\times6$ Hankel matrix
+$(R_{i+j})_{0\le i<5,\ 0\le j<6}$ factors through the at most three new
+row evaluations, even with repeated clocks and signed weights. Its
+$4\times4$ minors are ternary quartics in $m,a,b$. The replay shows that
+they span all fifteen quartics. Their simultaneous vanishing therefore
+implies $m^4=0$, excluding $m=1$.
+
+Run `python3 -B frozen_receiver.py tableau.json.gz`. The checker reads the
+[original archive](tableau.json.gz) and uses its actual
+[block algebra](base.py) and [matrix convention](construct.py): the
+archived coordinate is $h=x-1=N\mathbf1$ and each pair satisfies
+$h^2-Sh+P=0$. The real splitting verified above identifies its coefficient
+coordinates with the real physical stages. Both ranks are computed at
+$p=193,\ q=143,\ z=172$, a good reduction of the same two fixed defining
+root relations. All archive
+denominators and chosen pivots reduce to units. The first selection
+therefore gives a characteristic-zero annihilator basis with the
+computed reduction. The second rank gives a nonzero quartic coefficient
+determinant over the same field, hence also over its real embedding.
+No unknown clock or weight is reduced modulo $193$.

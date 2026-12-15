@@ -130,6 +130,64 @@ The total including the middle is \(129+41+44+2898+264+220=3596\).
 \]
 The last move pairs starts \(i,j-2\); the others use a single filtration. Each move charges only the grades it removes, so induction gives \(R(i,j)\le f_q^+-f_i^++f_j^--f_{b_0}^-\). Thus \(s\ge v+2+R(2,v)\). This optimizes the displayed moves, not all possible word-order arguments. The [integer replay](replay_complementary_zero_count.py) gives 3,808 at \((p,Z)=(256,78)\), 2,711 at \((256,100)\) and 3,765 at \((255,78)\).
 
+**One zero diagonal at order 20: a local refund.**
+Suppose the only explicit stage is \(e\). Let \(U\) have as its
+columns the words of length at most 8 in \(A,C\) applied to
+\(\mathbf1\); let \(V\) have the words of length at most 7 in
+\(A^{\mathsf T},D=I-C\) applied to \(\mathbf b\). Include the empty
+word in both. A word-order-20 tableau over a field needs **at least 55
+stages** if adding row \(e\) increases neither the rank of the rows
+\(i<e\) in \(U\) nor the rank of the rows \(i>e\) in \(V\).
+
+There is a smaller sufficient test using two polynomial identities.
+Write \(c=A\mathbf1\), \(\Delta^- = A^{\mathsf T}\mathbf b-D\mathbf b\)
+and \(\Delta^+=2Ac-Cc\), and let \(\mathbf e_i\) be a coordinate vector.
+Find \(u=\mathbf e_e-\sum_{i<e,\ c_i=c_e}\lambda_i\mathbf e_i\)
+and \(v=\mathbf e_e-\sum_{i>e,\ c_i=c_e}\mu_i\mathbf e_i\) such that
+\[
+ u^{\mathsf T}\mathbf1=0,\qquad v^{\mathsf T}\mathbf b=0,\qquad
+ A^{\mathsf T}u=Q(D)\Delta^-,\qquad Av=P(C)\Delta^+,
+ \qquad \deg P,\deg Q\le11.
+\]
+Each identity is a linear test: it needs only 12 polynomial power
+columns on the defect side, not the full word matrix.
+
+To see the rank implication, read a forward word with \(u\). Initial
+clock factors on the left are scalars under this read, since \(Cu=c_eu\);
+an all-clock word is zero by the empty read. The first primitive moves
+to \(A^{\mathsf T}u\), testing a reverse defect of grade at most 12
+against a forward word of length at most 7. In the reverse word read
+with \(v\), strip \(D\) using \(Dv=(1-c_e)v\); the first primitive
+\(A^{\mathsf T}\) moves to \(Av\), testing a forward defect of grade
+at most 13 against length at most 6. Both tests cost at most 19
+letters, hence order at most 20. More explicitly, moving \(D^j\Delta^-\)
+back to the output uses the formal identity
+\(\int Jf=\int (1-x)f\), for integration \(Jf(x)=\int_0^x f\).
+Moving the reverse word onto \(C^j\Delta^+\) uses \(2Jx-x^2=0\).
+The integrals are formal paid moments. Expanding \(D=I-C\) never
+raises length, and no reverse row-sum assumption is used.
+
+For the stage count, the forward models through grade 8 and reverse
+models through grade 7 lie in the two column spans: their scalar
+monomials are words, and the defects are differences or propagated
+seeds \(\delta_j\) of length \(j+1\). Triangular substitution for \(K\)
+or \(K^{\mathsf T}\) kills a kernel vector strictly before or strictly
+after \(e\), respectively. The corresponding row dependence then
+kills its \(e\)-th read, and substitution kills the rest. Thus both
+local losses in (2) are zero for these grades, even though the global
+nullity is one (delete row and column \(e\) to see an invertible minor).
+Use the paid starts \((h,\ell)=(2,7),(4,5),(6,3),(8,1)\), with
+disjoint intervals covering grades 2 to 10 forward and 1 to 9 backward.
+Each pays 11, giving the middle budget \(11+4\cdot11=55\).
+This is a written conditional argument, not a native audit.
+
+The first stage cannot pass the forward rank test because of
+\(\mathbf1\); the last active stage cannot pass the reverse one
+because its \(b_e\ne0\) and all later adjoint reads are zero. An
+exception strictly after the last nonzero output weight can instead
+be removed together with the following rows. The retained nonsingular
+prefix has at most \(s-1\) stages, so the nonsingular floor gives \(s-1\ge55\).
+
 **One long run of explicit stages.** In this grid one may charge
 \(z_{\square}\) on paired moves and \(z=\dim\ker K\) on separate
 two-grade moves. Suppose \(p=256\), \(Z\le78\), and 40 consecutive

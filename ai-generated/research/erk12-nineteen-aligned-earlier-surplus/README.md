@@ -322,3 +322,90 @@ exceptional root has nonzero pool, and its thirteen other
 labels each give one distinct living dirty slot. There
 are at least five living clean slots and at most one raw.
 This is an inventory, not an exclusion of the rational chart.
+
+## Fourteen rational pools are impossible
+
+Keep the preceding nonzero-\(Bd\) rational assumptions. At fourteen
+pools there are thirteen living dirty stages at distinct clocks,
+either five or six living clean slots, and at most one raw slot.
+Write \(u(X)=P(1-X)/a(1-X)\) for the quadratic fit. The nonzero
+exceptional pool \(s_*\) is at the root \(y_*\) of \(a\); let
+\(c_*=1-y_*\).
+
+The [shared clean-slot tests](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting)
+give at least four effective clean nodes for the \(u\)-weighted
+rule, and four cannot include an endpoint. In the four-node case
+an endpoint root \(u=(X-e)\psi\) is also impossible: for their hull
+\(H_4\), the test \(Q=H_4^2\psi\) has degree at most nine and gives
+a strictly signed integral of \((X-e)(H_4\psi)^2\).
+Thus each living endpoint would require two clean slots for
+cancellation, not supplying an effective node. This leaves
+at most three slots with one raw (terminal living), or two
+with all living. There are at least five effective nodes.
+
+A unique raw slot \(j\) must be \(\sigma\)-silent: otherwise
+the zero raw read in \(BF_5\subset\sigma P_4\) restricts its
+rank to four, forcing \(e_j\in F_5\subset E_6\) despite
+\(\sigma_j\ne0\). For each \(f\in F_5\), write \(Bf=\sigma Q_f(Y)\).
+The true pure product \((u(c)-d)\odot f\) gives the ordinary read
+\[
+                          0=u(c_*)Q_f(y_*)s_*.
+\]
+The living dirty contributions cancel, and the exceptional
+label is the only one with a living clean \(\sigma\)-active
+read. If \(u(c_*)\ne0\), this forces \(a\mid Q_f\) for all
+\(f\); in particular every living clean receiver has zero
+\(F_5\) reads, and their scalar evaluations are exact through
+grade five.
+
+In either inventory below there are five effective clean nodes.
+Their hull \(H_5\) times \(P_4\) is a paid clean test. If
+\(X(X-1)\) divides \(uH_5\), the monic form of the quotient
+is \(D_5/132\) by the weighted orthogonality in the shared proof.
+In particular monic \(u\) has 5-integral coefficients and the
+inner effective clocks are 5-units. Use the same shared quartic
+veto: a genuine grade-four input with model \(Mu\), for a
+5-integral monic quadratic mark \(M\), cannot vanish before an
+inner effective receiver reading grade five exactly. Five times
+its zero primitive at \(t\) would reduce to \(t^5\ne0\).
+
+**All living.** Injectivity of \(B\) on \(F_5\) forces \(u(c_*)=0\).
+Among the six living clean slots one is therefore ineffective,
+so there are exactly five effective nodes, with both endpoints
+supplied by \(H_5\) or the root of \(u\). The first nonzero
+effective receiver is \(\sigma\)-silent, so its literal \(E_6\)
+axis gives the required exact grade-five read. The input
+\(C^2(u(c)-d)\) vanishes before it, including at origin and at
+the ineffective slot. The quartic veto applies.
+
+**One raw.** There are exactly five living clean slots, all
+effective, so \(u(c_*)\ne0\). The weighted read now forces
+\(e_j\in F_5\) at the sole raw slot; thus \(j\) is not the origin
+and \(H_5\) includes 0 and 1. Let \(t\) be the first nonzero
+living clean clock, with its exact grade-five read as above.
+If \(e_j\in F_4\), subtract the actual raw coefficient from
+\(C^2(u(c)-d)\) using this genuine pure axis; the input of model
+\(X^2u\) clears every strict predecessor of \(t\).
+
+Otherwise \(B\) is injective on \(F_4\). The paid \(4+7\)
+product gives \(BF_4\subset\operatorname{Ann}(E_7)=\sigma P_3\),
+which the exceptional read improves to \(\sigma aP_2\).
+Hence \(F_4=dP_2(c)\), since those three pure columns are
+independent on the thirteen distinct living dirty labels.
+The genuine pure \(d^{\odot2}-u(c)\odot d\in F_4\) is supported
+only on the raw slot, so \(d_j=0\) or \(d_j=u(c_j)\).
+If the raw fits or follows \(t\), the input \(C^2(u(c)-d)\)
+already works. Otherwise \(d_j=0\), \(j\) precedes \(t\), and
+all \(F_4\) reads at \(j\) vanish. The grade-three input
+\(C(u(c)-d)\) clears every strict predecessor of \(j\).
+Its exact grade-four model read at \(j\) therefore gives
+\(J[Xu](c_j)=0\), where \(J\) is primitive from zero.
+For monic \(u=X^2+\alpha X+\gamma\) this is
+\(c_j^2(c_j^2/4+\alpha c_j/3+\gamma/2)=0\); hence \(c_j\)
+is 5-integral. The grade-four input \(C(C-c_j I)(u(c)-d)\)
+now clears the raw and every other strict predecessor of \(t\).
+This is again forbidden by the quartic read.
+
+Thus this rational rank-two nonzero-\(Bd\) chart can have
+**only twelve or thirteen nonzero pools**. Neither remaining
+count is excluded here.

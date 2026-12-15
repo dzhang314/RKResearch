@@ -74,6 +74,34 @@ theorem normalize_transport {U V : Submodule K (Stages K s)} {T : Stages K s →
   rw [← map_sub]
   exact Submodule.mem_map_of_mem (by simpa only [sub_add_sub_cancel] using V.add_mem h hw)
 
+/-- Two maps from adjacent rank-one filtration steps share a source:
+if both take U into V and V into W, a map nonzero modulo V on V
+determines the other up to a single scalar modulo V. -/
+theorem exists_proportional_mod_of_line_steps
+    {E : Type*} [AddCommGroup E] [Module K E] [FiniteDimensional K E]
+    {U V W : Submodule K E} {T Z : E →ₗ[K] E}
+    (hUV : U ≤ V) (hVW : V ≤ W)
+    (dimUV : finrank K V ≤ finrank K U + 1) (dimVW : finrank K W ≤ finrank K V + 1)
+    (hTU : U ≤ V.comap T) (hZU : U ≤ V.comap Z)
+    (hTV : V ≤ W.comap T) (hZV : V ≤ W.comap Z)
+    {w : E} (hw : w ∈ V) (hZw : Z w ∉ V) :
+    ∃ μ : K, V ≤ V.comap (T - μ • Z) := by
+  have line {L M : Submodule K E} (inc : L ≤ M) (cap : finrank K M ≤ finrank K L + 1)
+      {x : E} (mem : x ∈ M) (out : x ∉ L) : M = L ⊔ K ∙ x :=
+    (Submodule.eq_of_le_of_finrank_le
+      (sup_le inc ((Submodule.span_singleton_le_iff_mem _ _).mpr mem))
+      (cap.trans_eq (Submodule.finrank_sup_span_singleton out).symm)).symm
+  have out : w ∉ U := fun mem => hZw (hZU mem)
+  have hT : T w ∈ V ⊔ K ∙ Z w := line hVW dimVW (hZV hw) hZw ▸ hTV hw
+  obtain ⟨v, hv, z, hz, eq⟩ := Submodule.mem_sup.mp hT
+  obtain ⟨μ, rfl⟩ := Submodule.mem_span_singleton.mp hz
+  refine ⟨μ, (line hUV dimUV hw out).le.trans ?_⟩
+  refine sup_le (fun x hx => ?_) ((Submodule.span_singleton_le_iff_mem _ _).mpr ?_)
+  · exact V.sub_mem (hTU hx) (V.smul_mem μ (hZU hx))
+  · change T w - μ • Z w ∈ V
+    rw [← eq, add_sub_cancel_right]
+    exact hv
+
 /-- Once the retained rows and their primitive action are known, both
 normalized defects are paid by the same restricted image of V. -/
 private def residualBandOnRows

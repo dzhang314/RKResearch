@@ -228,3 +228,32 @@ SHA-256 of checked inputs:
 44f58340c7248a9db7053ffa630c74e7b6eed35ec382c25bf863d6a91ec7b583  WordRankBudget.lean
 8d8b2f2f97301b38756a18d796e1482631f643210d6570adb9314d1597f3666b  AuditWordRankBudget.lean
 ```
+
+### Common-source transport on two adjacent subspace steps
+
+The generic [Band lemma](../../lean/RKCert/ReviewedNative/Chronological/Band.lean)
+`exists_proportional_mod_of_line_steps` uses only finite-dimensional
+linear algebra over a field. If two linear maps advance the same
+filtration and each of the two adjacent quotient dimensions is at
+most one, a nonzero clock exit makes the other map proportional to
+it modulo the middle space. The [typed audit](AuditCommonSourceTransport.lean)
+tests the separate lower-grade memberships and the normalized residual
+equality, including the exact-clock alternative when there is no exit.
+This is the transport hypothesis for the DIRK written proof; it is
+not the six-row bank obstruction or a new stage bound.
+
+The module, audit and unchanged BandRank consumer passed direct Lean
+checks with warnings as errors on both preceding pins (4.34.1,
+4.36.0), using warm exact dependencies. The new lemma reports only
+`propext`, `Classical.choice` and `Quot.sound`. The historical
+Band hashes above remain tied to their recorded revisions; the exact
+pre-change source and its consumers are at
+[repository revision aa0de9c92](https://github.com/dzhang314/RKResearch/tree/aa0de9c9225837f6b1722779c2266ebd42da43c4).
+No full project or 4.37 RC check was run.
+
+SHA-256 of checked inputs:
+
+```text
+b9b483985a154d9d0399308d3e7733314aa2ea20e8f16e9ada10dd61f35137d4  Band.lean
+87afc2280847c4bab17bc0151e6fba19dbe57c3e94b438295f2fa3deb667aa19  AuditCommonSourceTransport.lean
+```

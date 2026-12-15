@@ -9,7 +9,7 @@ import Lean.Elab.Tactic.Omega
 
 public section
 
-/-! # Odd weighted word order and the last live physical position -/
+/-! # Weighted word order and the last live physical position -/
 
 namespace RKResearch.Certified.Graded
 
@@ -81,7 +81,8 @@ private theorem weightedForward (ho : HasWeightedACWordOrder m r A b)
       exact nz (LinearMap.mem_ker.mp (weightedBaseZero ho (by omega) mem)))
   omega
 
-private def weightedSeed (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K) (m k : ℕ) :
+/-- The actual reflected adjoint defect at weight shift `m` and probe power `k`. -/
+@[expose] def weightedSeed (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K) (m k : ℕ) :
     Fin s → K :=
   ((m+k+1 : ℕ) : K) • mat A.transpose (reflectedStageWeight A b k) -
     reflectedStageWeight A b (k+1)
@@ -139,11 +140,14 @@ private theorem weightedSeedTail (strict : ∀ i j, i ≤ j → A i j = 0)
   simp only [weightedSeed, Pi.sub_apply, Pi.smul_apply,
     transpose_tail_zero strict f hi, smul_zero, zero_sub]
 
-private theorem weightedOddAtLast {s' : ℕ} (n : ℕ)
+private theorem weightedAtLast {s' : ℕ} (n ε : ℕ)
     {B : Matrix (Fin (s'+1)) (Fin (s'+1)) K} {β : Fin (s'+1) → K}
     (ho : HasWeightedACWordOrder m r B β) (paid : IsUnit ((m+r).factorial : K))
-    (pay : 2*(n+1)+1 ≤ r) (strict : ∀ i j, i ≤ j → B i j = 0) (live : β (Fin.last s') ≠ 0) :
-    3*(n+1) ≤ s'+1 := by
+    (pay : 2*(n+1)+ε ≤ r) (parity : ε ≤ 1) (level : 1 ≤ n+ε)
+    (strict : ∀ i j, i ≤ j → B i j = 0) (live : β (Fin.last s') ≠ 0)
+    {a d : ℕ} (aCap : a ≤ 1) (dCap : d ≤ ε)
+    (seed : 0 < a → weightedSeed B β m 0 ≠ 0) (anchor : 0 < d → nodes B (Fin.last s') = 1) :
+    3*n+1+ε+a+d ≤ s'+1 := by
   let t := Fin.last s'
   have last : LastActive β t := ⟨live, fun i hi => (not_lt_of_ge (Fin.le_last i) hi).elim⟩
   let H : Submodule K (Fin (s'+1) → K) := (coeffEval B (n+1)).range ⊔ acWordZeroSpace B (n+1)
@@ -190,7 +194,7 @@ private theorem weightedOddAtLast {s' : ℕ} (n : ℕ)
       (isUnit_natCast_of_factorial paid (k := m+1) (by omega) (by omega)).ne_zero
     exact nz (by simpa only [wordBetaRise, Nat.ascFactorial_succ, Nat.add_zero,
       Nat.ascFactorial_zero, Nat.mul_one] using e.symm)
-  have gain (j : ℕ) (one_le : 1 ≤ j) (jq : j < n+1) : W j < W (j+1) := by
+  have gain (j : ℕ) (one_le : 1 ≤ j) (jq : j < n+ε) : W j < W (j+1) := by
     refine lt_of_le_of_ne (adjointFlag_le_succ C j) ?_
     intro eq
     let c : K := ((m+2 : ℕ) : K)/2
@@ -223,9 +227,18 @@ private theorem weightedOddAtLast {s' : ℕ} (n : ℕ)
       rw [smul_smul, factor]
       simpa only [weightedSeed, w1, w2] using qs
     exact targetRead (mem_annih.mp (ann 0 j (by omega) forced) 1 one)
+  -- Keep the initial rank even when the terminal coordinate is also marked.
+  have initial : a ≤ finrank K (W 1) := by
+    by_cases ha : 0 < a
+    · have inc : (K ∙ weightedSeed B β m 0) ≤ W 1 := adjointFlag_credit C 0
+      have dim := Submodule.finrank_mono inc
+      rw [finrank_span_singleton (seed ha)] at dim
+      omega
+    · omega
+  -- At n=0, only ε=1 is allowed and there are no growth steps.
   have room := RKCert.ReviewedNative.RankFlags.finrank_gain_of_steps W
-    (a := 1) (b := n+1) (by omega) gain
-  have cut : W (n+1) ≤ annih H := (ann (n+1) (n+1) (by omega)).trans
+    (a := 1) (b := n+ε) level gain
+  have cut : W (n+ε) ≤ annih H := (ann (n+1) (n+ε) (by omega)).trans
     (annih_antitone (acWordMidpoint_le_wordSpace B (q := n+1) (j := n+1) le_rfl))
   have rankH : 2*(n+1) ≤ finrank K H := by
     have mid := ho.midpoint_rank_succ n paid (by omega) (o := 0)
@@ -235,8 +248,12 @@ private theorem weightedOddAtLast {s' : ℕ} (n : ℕ)
     omega
   have cap := finrank_annih H
   rw [Fintype.card_fin] at cap
-  by_cases endpoint : reflectedClock B t = 0
-  · have seed (k : ℕ) : weightedSeed B β m k ∈ tailZero t := by
+  by_cases hd : 0 < d
+  · have clock : nodes B t = 1 := anchor hd
+    have endpoint : reflectedClock B t = 0 := by
+      change 1 - nodes B t = 0
+      rw [clock, sub_self]
+    have seedTail (k : ℕ) : weightedSeed B β m k ∈ tailZero t := by
       apply mem_tailZero.mpr
       intro i hi
       rw [weightedSeedTail strict last hi]
@@ -246,37 +263,30 @@ private theorem weightedOddAtLast {s' : ℕ} (n : ℕ)
     have bt : ∀ j, C j ≤ tailZero t := by
       intro j
       cases j with
-      | zero => exact (Submodule.span_singleton_le_iff_mem ..).mpr (seed 0)
-      | succ j => exact (Submodule.span_singleton_le_iff_mem ..).mpr (seed 1)
-    have tail : W (n+1) ≤ tailZero t := adjointFlag_tail strict z C bt (n+1)
-    have mark : W (n+1) ≤ zeroAt (annih H) t :=
+      | zero => exact (Submodule.span_singleton_le_iff_mem ..).mpr (seedTail 0)
+      | succ j => exact (Submodule.span_singleton_le_iff_mem ..).mpr (seedTail 1)
+    have tail : W (n+ε) ≤ tailZero t := adjointFlag_tail strict z C bt (n+ε)
+    have mark : W (n+ε) ≤ zeroAt (annih H) t :=
       fun v hv => mem_zeroAt.mpr ⟨cut hv, mem_tailZero.mp (tail hv) t le_rfl⟩
-    have clock : nodes B t = 1 := (sub_eq_zero.mp endpoint).symm
     have out : coordinate (K := K) t ∉ H :=
-      ho.endpoint_out_succ n paid pay (o := 0) (fun i => strict 0 i (Fin.zero_le i)) last.live clock
+      ho.endpoint_out_succ n paid (by omega) (o := 0)
+        (fun i => strict 0 i (Fin.zero_le i)) last.live clock
     have debit := finrank_zeroAt_annih H t out
     have le := Submodule.finrank_mono mark
     omega
-  · have nonzero : weightedSeed B β m 0 ≠ 0 := by
-      intro e
-      have q := congrFun e t
-      rw [weightedSeedTail strict last le_rfl] at q
-      have h : β t * reflectedClock B t = 0 := by
-        simpa only [reflectedStageWeight, Pi.zero_apply, Nat.zero_add, pow_one,
-          neg_eq_zero] using q
-      exact endpoint ((mul_eq_zero.mp h).resolve_left last.live)
-    have initial : (K ∙ weightedSeed B β m 0) ≤ W 1 := adjointFlag_credit C 0
-    have initRank := Submodule.finrank_mono initial
-    rw [finrank_span_singleton nonzero] at initRank
-    have le := Submodule.finrank_mono cut
+  · have le := Submodule.finrank_mono cut
     omega
 
-/-- At odd weighted size 2(n+1)+1, the last nonzero output lies at or
-after physical position 3(n+1), regardless of the number of live taps. -/
-theorem HasWeightedACWordOrder.last_position_at_least_odd_midpoint
-    (ho : HasWeightedACWordOrder m r A b) (n : ℕ) (paid : IsUnit ((m+r).factorial : K))
-    (pay : 2*(n+1)+1 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
-    (last : LastActive b t) : 3*(n+1) ≤ t.val+1 := by
+/-- Spend size `2(n+1)+ε` with `ε=0` or `1`. A nonzero first adjoint seed
+pays credit `a=1`. At the odd cutoff, a last active clock equal to one pays
+credit `d=1` independently. The count is physical positions, not live taps. -/
+theorem HasWeightedACWordOrder.last_position_at_least_midpoint_refunds
+    (ho : HasWeightedACWordOrder m r A b) (n ε : ℕ) (paid : IsUnit ((m+r).factorial : K))
+    (pay : 2*(n+1)+ε ≤ r) (parity : ε ≤ 1) (level : 1 ≤ n+ε)
+    (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s} (last : LastActive b t)
+    {a d : ℕ} (aCap : a ≤ 1) (dCap : d ≤ ε)
+    (seed : 0 < a → weightedSeed A b m 0 ≠ 0) (anchor : 0 < d → nodes A t = 1) :
+    3*n+1+ε+a+d ≤ t.val+1 := by
   let k := t.val+1
   let hk : k ≤ s := Nat.succ_le_of_lt t.isLt
   have zero (i : Fin s) (hi : k ≤ i.val) : b i = 0 :=
@@ -290,8 +300,71 @@ theorem HasWeightedACWordOrder.last_position_at_least_odd_midpoint
     rw [same]
     exact ho u hu pu
   have last_i : Fin.castLE hk (Fin.last t.val) = t := Fin.ext rfl
-  apply weightedOddAtLast n pref paid pay (prefix_strict_lower strict hk)
-  simpa only [Function.comp_apply, last_i] using last.live
+  have clocks (j : Fin k) : nodes (prefixMatrix A hk) j = nodes A (Fin.castLE hk j) :=
+    congrFun (prefix_mulVec strict hk (1 : Fin s → K)) j
+  have prefSeed (ha : 0 < a) :
+      weightedSeed (prefixMatrix A hk) (b ∘ Fin.castLE hk) m 0 ≠ 0 := by
+    intro nil
+    apply seed ha
+    funext i
+    by_cases hi : i.val < k
+    · let j : Fin k := ⟨i.val, hi⟩
+      have ji : Fin.castLE hk j = i := Fin.ext rfl
+      have tap : mat (prefixMatrix A hk).transpose (b ∘ Fin.castLE hk) j =
+          mat A.transpose b (Fin.castLE hk j) := by
+        simp only [mat_apply, Matrix.mulVec_apply_eq_sum, Matrix.transpose_apply, prefixMatrix,
+          Matrix.submatrix_apply, Function.comp_apply]
+        exact sum_prefix_zero_tail hk (fun l => A l (Fin.castLE hk j) * b l)
+          (fun l hl => by rw [zero l hl, mul_zero])
+      have reflect : reflectedClock (prefixMatrix A hk) j = reflectedClock A (Fin.castLE hk j) := by
+        change 1 - nodes (prefixMatrix A hk) j = 1 - nodes A (Fin.castLE hk j)
+        rw [clocks j]
+      have w0 {l : ℕ} (M : Matrix (Fin l) (Fin l) K) (v : Fin l → K) :
+          reflectedStageWeight M v 0 = v := by
+        funext u
+        simp only [reflectedStageWeight, pow_zero, mul_one]
+      have same : weightedSeed (prefixMatrix A hk) (b ∘ Fin.castLE hk) m 0 j =
+          weightedSeed A b m 0 (Fin.castLE hk j) := by
+        simp only [weightedSeed, w0]
+        simp only [Pi.sub_apply, Pi.smul_apply, reflectedStageWeight, Function.comp_apply, tap, reflect]
+      have read := congrFun nil j
+      rw [same, ji] at read
+      exact read
+    · have after : t < i := by
+        change t.val < i.val
+        dsimp [k] at hi
+        omega
+      rw [weightedSeedTail strict last after.le]
+      simp only [reflectedStageWeight, last.after i after, zero_mul, neg_zero, Pi.zero_apply]
+  apply weightedAtLast n ε pref paid pay parity level (prefix_strict_lower strict hk)
+    (by simpa only [Function.comp_apply, last_i] using last.live) aCap dCap prefSeed
+  intro hd
+  rw [clocks, last_i]
+  exact anchor hd
+
+/-- At odd weighted size 2(n+1)+1, the last nonzero output lies at or
+after physical position 3(n+1), regardless of the number of live taps. -/
+theorem HasWeightedACWordOrder.last_position_at_least_odd_midpoint
+    (ho : HasWeightedACWordOrder m r A b) (n : ℕ) (paid : IsUnit ((m+r).factorial : K))
+    (pay : 2*(n+1)+1 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
+    (last : LastActive b t) : 3*(n+1) ≤ t.val+1 := by
+  by_cases clock : nodes A t = 1
+  · have bound := ho.last_position_at_least_midpoint_refunds n 1 paid pay (by decide) (by omega)
+      strict last (a := 0) (d := 1) (by decide) (by decide)
+      (fun h => (Nat.lt_irrefl 0 h).elim) (fun _ => clock)
+    omega
+  · have nonzero : weightedSeed A b m 0 ≠ 0 := by
+      intro e
+      have q := congrFun e t
+      rw [weightedSeedTail strict last le_rfl] at q
+      have h : b t * reflectedClock A t = 0 := by
+        simpa only [reflectedStageWeight, Pi.zero_apply, Nat.zero_add, pow_one,
+          neg_eq_zero] using q
+      exact clock (sub_eq_zero.mp ((mul_eq_zero.mp h).resolve_left last.live)).symm
+    have bound := ho.last_position_at_least_midpoint_refunds n 1 paid pay (by decide) (by omega)
+      strict last (a := 1) (d := 0) (by decide) (by decide)
+      (fun _ => nonzero) (fun h => (Nat.lt_irrefl 0 h).elim)
+    omega
 
 /-- Size-nine weighted word order pays twelve *physical positions* through
 the last nonzero output coefficient, regardless of how many taps are live. -/

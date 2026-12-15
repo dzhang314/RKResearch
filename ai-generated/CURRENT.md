@@ -6,6 +6,14 @@
 
 ## December 15: stronger DIRK lower bounds
 
+The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
+rules out a matched forward and reflected grade-five pivot at an interior
+clock other than zero or one using word order fourteen alone. At width
+twenty, five zero diagonals and two fifth defect ranks equal to four now
+force an interior zero-diagonal stage at an endpoint clock. The unrestricted
+real DIRK14 interval remains **20–21**. The proof is written and independently
+audited, not yet formalized in Lean.
+
 The [unified early-rank theorem](research/DIRK-EARLY-GAINS.md#count) gives uniform DIRK stage floors **15, 18, 20, 23, 25, 28, 30, 33, 35** at orders 12–20 over every nonzero commutative unital ring. Only time-dependent linear word conditions are needed. The new rank test shows why the extra direction at grade six cannot also pay the entire grade-seven surplus. The real lower bounds at orders 15–20 are therefore **23, 25, 28, 30, 33, 35**. The [shared higher-rank theorem](research/DIRK-HIGHER-GAIN.md#the-resulting-uniform-floors) improves every threshold from the third onward. The [grade-eighteen proof](research/DIRK-THIRD-GAIN-18.md#consequence-for-the-stage-floor) lowers the third threshold again, from 19 to 18. The [grade-thirty-three proof](research/DIRK-FOURTH-GAIN-33.md#stage-count) lowers the fourth threshold from 34 to 33. The [general first-deficient proof](research/DIRK-ALL-FIRST-DEFICIENT.md) gives the same improvement for every higher gain. The uniform DIRK floors at orders 38, 40, 70, 128, and 256 are **83, 90, 200, 486, and 1,350**. The 1,350 bound is independently audited in writing and its scalar arithmetic has an exact replay. The [unconditional Lean cumulative count](lean/RKCert/ReviewedNative/Chronological/DIRKWordEarlyCount.lean) certifies the early-rank table above and gives **1,320** at order 256, without the third-and-higher refinements.
 
 The separate [grade-six word surplus](research/DIRK-SIXTH-SURPLUS.md) gives uniform DIRK lower bounds **15, 18, 19** at orders 12–14, including the previously unresolved characteristic-independent order-13 floor of 18. It counts only the ends that stop at grade six, so it is not added to the grade-seven surplus at higher orders.

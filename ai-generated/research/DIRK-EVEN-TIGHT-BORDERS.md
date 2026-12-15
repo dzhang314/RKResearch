@@ -275,6 +275,9 @@ Therefore the two pivot sets are disjoint whenever
 \(\ell\ge\max(j,k)\). In particular they are disjoint at
 \((j,k)=(3,3),(4,4),(3,5),(5,3)\).
 
+The [proper grade-five contact theorem](DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
+also rules out a common grade-five pivot at clocks other than zero and one.
+
 ### The count and the four-zero cases
 
 The dimension losses from \(LE_j^+\subseteq F_{j+2}^+\) give

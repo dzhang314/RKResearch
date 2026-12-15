@@ -32,6 +32,11 @@ at most the nullity of that matrix. The proof selects one cut, then
 uses a right vector supported from the cut and a left vector supported
 through it. The [DIRK14 application](research/DIRK-LINEAR-WORD-BOUND.md#triangular-support-bounds-paid-pairings-in-the-terminal-one-c2-chart)
 pays the nonzero pairings separately, by positivity of a scalar moment.
+The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
+instead uses the codimension of the pairing: two opposite descendants
+annihilate the supported forward descendants, forcing their scalar span
+to contain a fixed Jacobi polynomial. This gives a field-level obstruction
+without imposing positivity or a specific clock count.
 
 ## 2. How many clock directions linear tests distinguish
 

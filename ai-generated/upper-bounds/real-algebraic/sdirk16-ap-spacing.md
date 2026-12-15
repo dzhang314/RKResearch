@@ -1175,3 +1175,123 @@ site and its possible chronological placements are finite as claimed.
 Run `python3 -B sdirk16-finite.py` for the exact ideal
 membership and dyadic interval checks. This proof certifies
 finiteness without enumerating the roots of (16).
+
+### Excluding the remaining regular clocks
+
+Under the same grouped hypotheses **the regular case is impossible**.
+Only the exceptional case $g_3=(L\mathbf g)_3=0$ remains. This is
+not an exclusion of arbitrary sixteen-stage methods.
+
+The proof compares two necessary polynomials in $a$ for each
+choice of the last two live sites. The terminal polynomial comes
+from the interpolation argument. The other comes from the first
+four sites: if $B$ is their monic hull, the regular case permits
+correction on all three old rows and hence requires $D_T(B)=0$.
+It suffices to separate the real zeros of the two polynomials;
+we do not have to isolate individual roots.
+
+**Equations.** Now $b=2a-1$, and $y,z$ are fresh. Use the regular
+$C,R$ of (16) and $U,V$ of the five-site hull. For clarity, in this
+section $C$ and $R$ denote polynomials, not the diagonal matrix and
+interpolant. Normalize by
+$$
+ C\coloneqq 3(a-3)(a-2)^2\mu_y Q,\qquad
+ \widehat c_j\coloneqq
+ \frac{2(a^3-7a^2+10a-2)}{(a-1)^3}c_j .
+$$
+Use the three-row determinant with row $\widehat c$ divided by
+$y^2(y-z)$ for $R$, up to a rational constant. For the terminal
+equation use $K=\widehat c_1 K_0-\widehat c_0 K_1$ and divide the
+last row by $y-z$, again up to a rational constant. All these
+rescalings are nonzero. The degrees of $C,R$ in each of $a,y,z$
+are at most three. The terminal row has respective degrees at most
+$3,5,3$ after division. Use $F(T)$ for an old last label $T$
+and $U^2F(V/U)$ for a fresh last label.
+
+Here are all the penultimate equations, with $u=V/U$ the one
+remaining fresh label.
+
+* Last $T$ old and penultimate $u$: take $D_T(B)$ with $B$
+  the hull of $y,z$ and the other two old labels.
+* Last $T$ old and penultimate old: let $L$ be the hull of
+  $y,z$ and the remaining old label. Take
+  $U D_T(XL)-V D_T(L)$.
+* Last $u$ and penultimate old: take $U D_{V/U}(B)$ for the hull
+  of $y,z$ and the two old labels other than the penultimate one.
+
+For each polynomial $H$ just specified put
+$$
+ G_H(a)\coloneqq\operatorname{Res}_y\big(C,\operatorname{Res}_z(R,H)\big).
+$$
+Use the indicated upper degrees, padding with zero coefficients,
+also when specializing. For bounds $(h_a,h_y,d)$ on $H$, the
+inner determinant has degrees at most $3(h_a+d),3(h_y+d)$ in
+$a,y$ by homogeneity, and the outer has degree at most
+$9(h_a+h_y+2d)$ in $a$. The replay uses
+$$
+\begin{array}{l|c|r}
+ H & (h_a,h_y,d)& \deg G_H\ \text{at most}\\ \hline
+ \text{terminal }1 &(3,5,3)&126\\
+ \text{terminal }a,b &(5,5,3)&144\\
+ \text{terminal }u &(7,7,5)&216\\
+ \text{penultimate }u &(2,1,1)&45\\
+ \text{penultimate old, last }1 &(3,2,2)&81\\
+ \text{penultimate old, other last} &(4,2,2)&90
+\end{array}
+$$
+
+**Removing forced common zeros.** For each penultimate equation,
+$h_y=d$. Its eliminant is divisible by
+$$
+ \big((a-3)(a-1)^2(4a^3-24a^2+39a-17)\big)^d.
+$$
+These factors have already been excluded in the regular case.
+To see the divisibility, consider the cubic $C$ in homogeneous
+coordinates for $y$. Evaluate the inner determinant, homogenized
+to degree $6d$, on its three roots. Their product gives $G_H$
+up to a locally nonvanishing factor if we normalize each root in
+a chart containing its limit. This is the homogeneous resultant
+product formula: factor the cubic into three linear forms with
+bounded normalized coefficients, up to a nonvanishing scalar.
+The inner determinant is homogeneous of degree $d$ in the four
+coefficients of $R$ as a cubic in $z$, homogenized to degree three
+in $y$. Its other entries are bounded on each such chart.
+
+* At $a=1$, $C=-2y^2(y-3)$. The constant coefficient vanishes
+  to order at least two and the linear coefficient to order at
+  least one in $a-1$. Thus the two small roots are $O(|a-1|)$,
+  by absorbing the cubic term into the quadratic term. All four
+  coefficients of $R$ vanish at $(1,0)$. The two evaluations
+  contribute order at least $2d$ together.
+* At $a=3$, $C=24(y-1)$ and its ordinary cubic coefficient is
+  $(a-3)(a-2)^2$. In the reciprocal chart the two small roots
+  are $O(|a-3|^{1/2})$ by the same quadratic estimate. The
+  $y^3$ coefficients of $R$ vanish at $a=3$. The two evaluations
+  contribute order at least $d$ together.
+* At each root of the final cubic in $a$, $y=2a-1$ is a simple
+  root of $C$ and all four coefficients of $R$ vanish there.
+  This root varies analytically, so its evaluation contributes
+  order at least $d$. The cubic in $a$ is square-free.
+
+**Exact arithmetic.** Run `python3 -B sdirk16-regular-close.py`. The
+replay tightens the sealed head enclosure using the same contracting
+map. It evaluates each univariate eliminant at one more than its
+degree bound in rational samples $a=t/16$, avoiding $1,2,3$,
+then encloses its coefficients by Lagrange interpolation. Fixed
+nonzero overall scales are immaterial. To evaluate the outer
+resultant with an inner polynomial of padded degree $n$, first
+pseudo-reduce it modulo $C$, multiplying by the leading coefficient
+$c$ of $C$ at every step. The quadratic remainder is $c^{n-2}$
+times the ordinary remainder. By the cubic product formula divide
+its resultant by $c^{2(n-2)}$ to restore the padded resultant.
+Only at sampling points is this division used.
+
+After the proved divisions on the penultimate side, map the two
+real half-lines by $a=\pm t/(1-t)$, clearing $(1-t)$ denominators.
+For a power coefficient $p_j$ at degree bound $n$, the new
+Bernstein control is $(\pm1)^jp_j/\binom nj$. On each subdivided
+interval one of the two polynomials has all controls strictly of
+one sign. The integer interval checks terminate for all twelve
+ordered choices within seventeen bisections in depth. This proves
+the exclusion without treating the sampled values as exact or
+assuming that the leading terms stay nonzero away from the samples.

@@ -44,3 +44,22 @@ private theorem order256_nonunit78_endpoint_block {R : Type*} [CommRing R] [Nont
 #check @HasACWordOrder.dirk_stages_of_endpoint_complementary_path_ring
 #print axioms HasACWordOrder.dirk_stages_of_endpoint_complementary_path_ring
 #print axioms order256_nonunit78_endpoint_block
+
+set_option maxRecDepth 4096 in
+private theorem endpointTailReceipt :
+    endpointTailComplementaryPathCredit 256 78 104 105 endpointPath 2 127 = some 3699 := by
+  decide +kernel
+
+private theorem order256_z78_endpoint_tail {K : Type*} [Field K] {s : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (ho : HasACWordOrder 256 A b) (ha : A.IsLowerTriangular)
+    (hz : (zeroDiagonalSites A Finset.univ).card ≤ 78)
+    (forward : ForwardEndpointTailCap A 104) (reverse : ReverseEndpointTailCap A 105) :
+    3828 ≤ s :=
+  ho.dirk_stages_of_endpoint_tail_complementary_path ha (by decide) hz forward reverse
+    endpointTailReceipt
+
+#check @HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path
+#print axioms endpointTailReceipt
+#print axioms HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path
+#print axioms order256_z78_endpoint_tail

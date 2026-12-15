@@ -60,20 +60,32 @@ any unpaid move, or an incorrect final grade pair. -/
 def complementaryPathCredit (p z : ℕ) : List DirkChargeMove → ℕ → ℕ → Option ℕ :=
   complementaryPathCreditWith p z (fun _ _ _ => false)
 
-/-- Extra payments available with the two physical endpoint anchors. -/
-def endpointPathExtra (p z : ℕ) (m : DirkChargeMove) (i j : ℕ) : Bool :=
+/-- A critical pair must have enough larger-side grades to cover the
+corresponding off-endpoint clock cap. Zero caps leave both pairs enabled. -/
+def endpointPathExtraWith (p z forwardCap reverseCap : ℕ)
+    (m : DirkChargeMove) (i j : ℕ) : Bool :=
   match m with
   | .front => false
   | .rear => decide (j = 2)
   | .pair =>
     let r := j-2
     decide (1 ≤ i ∧ 1 ≤ r ∧ z ≤ i+j ∧
-      ((r < i ∧ 2*i+r+1 ≤ p) ∨ (i < r ∧ i+2*r+1 ≤ p)))
+      ((r < i ∧ 2*i+r+1 ≤ p ∧ forwardCap ≤ i) ∨
+       (i < r ∧ i+2*r+1 ≤ p ∧ reverseCap ≤ r)))
+
+/-- Extra payments available with the two physical endpoint anchors. -/
+def endpointPathExtra (p z : ℕ) (m : DirkChargeMove) (i j : ℕ) : Bool :=
+  endpointPathExtraWith p z 0 0 m i j
 
 /-- The same arithmetic replay, also accepting the two unequal-grade
 endpoint pairs and the last zero-credit rear move. -/
 def endpointComplementaryPathCredit (p z : ℕ) : List DirkChargeMove → ℕ → ℕ → Option ℕ :=
   complementaryPathCreditWith p z (endpointPathExtra p z)
+
+/-- Reuse the same path ledger with a clock count for each orientation. -/
+def endpointTailComplementaryPathCredit (p z forwardCap reverseCap : ℕ) :
+    List DirkChargeMove → ℕ → ℕ → Option ℕ :=
+  complementaryPathCreditWith p z (endpointPathExtraWith p z forwardCap reverseCap)
 
 end RKResearch.Certified.Graded.Chronological
 
@@ -133,11 +145,19 @@ private theorem move_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
     exact pair_credit_of_step hz (by simp only [DirkChargeMove.rearWidth] at rl; omega) credit
       (ho.complementary_two_grade_step ha pay)
 
-private theorem endpoint_extra_gain [NeZero s] (ho : HasACWordOrder p A b)
-    (ha : A.IsLowerTriangular) (hz : (zeroDiagonalSites A Finset.univ).card ≤ z)
-    (first : ∀ k, A 0 k = 0)
-    (block : ∀ k : Fin s, A k k = 0 → nodes A k = 0 → ∀ l, l ≤ k → nodes A l = 0)
-    {i j : ℕ} (m : DirkChargeMove) (paid : endpointPathExtra p z m i j = true) :
+private abbrev EndpointPairStep
+    (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K) (i r : ℕ) : Prop :=
+  F A i + R A b r + i+r+2 ≤
+    F A (i+2) + R A b (r+2) + (zeroDiagonalSites A Finset.univ).card
+
+private theorem endpoint_extra_gain (hz : (zeroDiagonalSites A Finset.univ).card ≤ z)
+    {forwardCap reverseCap : ℕ}
+    (frontStep : ∀ {i r : ℕ}, 1 ≤ r → r < i → 2*i+r+1 ≤ p → forwardCap ≤ i →
+      EndpointPairStep A b i r)
+    (rearStep : ∀ {i r : ℕ}, 1 ≤ i → i < r → i+2*r+1 ≤ p → reverseCap ≤ r →
+      EndpointPairStep A b i r)
+    {i j : ℕ} (m : DirkChargeMove)
+    (paid : endpointPathExtraWith p z forwardCap reverseCap m i j = true) :
     F A i + R A b (j-m.rearWidth) + m.credit z i j ≤ F A (i+m.frontWidth) + R A b j := by
   cases m with
   | front => cases paid
@@ -152,12 +172,13 @@ private theorem endpoint_extra_gain [NeZero s] (ho : HasACWordOrder p A b)
     exact Nat.add_le_add_left mono _
   | pair =>
     have ⟨hi, hr, credit, direction⟩ : 1 ≤ i ∧ 1 ≤ j-2 ∧ z ≤ i+j ∧
-        ((j-2 < i ∧ 2*i+(j-2)+1 ≤ p) ∨ (i < j-2 ∧ i+2*(j-2)+1 ≤ p)) :=
+        ((j-2 < i ∧ 2*i+(j-2)+1 ≤ p ∧ forwardCap ≤ i) ∨
+         (i < j-2 ∧ i+2*(j-2)+1 ≤ p ∧ reverseCap ≤ j-2)) :=
       of_decide_eq_true paid
     apply pair_credit_of_step hz (by omega) credit
-    rcases direction with ⟨less, cost⟩ | ⟨less, cost⟩
-    · exact ho.complementary_two_grade_step_of_zero_first_row ha first hr less cost
-    · exact ho.complementary_two_grade_step_of_initial_clock_zero_block ha hi less cost block
+    rcases direction with ⟨less, cost, room⟩ | ⟨less, cost, room⟩
+    · exact frontStep hr less cost room
+    · exact rearStep hi less cost room
 
 private theorem replay_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
     (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) (extra : DirkChargeMove → ℕ → ℕ → Bool)
@@ -229,7 +250,30 @@ theorem HasACWordOrder.dirk_stages_of_endpoint_complementary_path [NeZero s]
     (verify : endpointComplementaryPathCredit p z moves 2 ((p-1)/2) = some g) :
     (p-1)/2+2+g ≤ s :=
   stages_of_complementary_path_with ho ha hp hz (endpointPathExtra p z)
-    (endpoint_extra_gain ho ha hz first block) verify
+    (endpoint_extra_gain (forwardCap:=0) (reverseCap:=0) hz
+      (fun positive less pay _ =>
+        ho.complementary_two_grade_step_of_zero_first_row ha first positive less pay)
+      (fun positive less pay _ =>
+        ho.complementary_two_grade_step_of_initial_clock_zero_block ha positive less pay block)) verify
+
+/-- The same replay gives a bound under directional off-endpoint clock
+caps. There is no first-row, last-row, or nonzero-weight premise. -/
+theorem HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
+    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) {forwardCap reverseCap : ℕ}
+    (forward : ForwardEndpointTailCap A forwardCap) (reverse : ReverseEndpointTailCap A reverseCap)
+    {moves : List DirkChargeMove} {g : ℕ}
+    (verify : endpointTailComplementaryPathCredit p z forwardCap reverseCap
+      moves 2 ((p-1)/2) = some g) :
+    (p-1)/2+2+g ≤ s :=
+  stages_of_complementary_path_with ho ha hp hz (endpointPathExtraWith p z forwardCap reverseCap)
+    (endpoint_extra_gain hz
+      (fun positive less pay room =>
+        ho.complementary_two_grade_step_of_forward_endpoint_tail ha positive less pay
+          (fun i explicit clock => (forward i explicit clock).trans room))
+      (fun positive less pay room =>
+        ho.complementary_two_grade_step_of_reverse_endpoint_tail ha positive less pay
+          (fun i explicit clock => (reverse i explicit clock).trans room))) verify
 
 /-- An explicit clock-zero stage in a field image cannot be outside the
 zero prefix: the unit diagonal or unit clock there would survive. -/

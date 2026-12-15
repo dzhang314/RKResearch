@@ -502,14 +502,12 @@ clock-zero stage in physical chronology. Neither condition requires
 an explicit first or last row. In particular, nondecreasing clocks
 in \([0,1]\) satisfy both conditions with zero off-endpoint clocks.
 
-At order 256 with at most 78 zero diagonals, a cap of **104**
-on these distinct-clock counts in both directions suffices for
-**3,828 stages** over every admissible field (written). The
-following path uses the same arithmetic as the existing
-[Lean certificate](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean).
-That certificate assumes instead an explicit first row and an
-initial contiguous clock-zero block containing every explicit
-clock-zero stage. It does not yet certify the count hypothesis.
+At order 256 with at most 78 zero diagonals, caps of **104 forward**
+and **105 reverse** suffice for **3,828 stages** over every
+admissible field. A common cap of 104 is therefore sufficient.
+The [Lean audit](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean)
+verifies this alternative and preserves the older endpoint-block
+certificate. Both use the same path and middle rank bound.
 
 | Pairs | One-grade moves | Pair gain | One-grade gain |
 |---|---|---:|---:|
@@ -517,7 +515,8 @@ clock-zero stage. It does not yet certify the count hypothesis.
 | 28 consecutive pairs, ending at \((104,49)\) | None | 2,100 | 0 |
 | \((104,49),(106,45),(108,41),(110,35),(112,33),(114,29),(116,25),(118,20),(120,17),(122,13),(124,9),(126,5)\), ending at \((128,1)\) | Backward | 765 | 66 |
 
-The 21 critical pairs all have larger start grade at least 104.
+The ten forward-larger critical pairs have larger start grade
+at least 104; the eleven reverse-larger pairs have at least 105.
 Add the 129 middle dimensions to the 3,699 path credit; the last backward one-grade move can use monotonicity
 with zero gain. The previous [Lean-certified 3,808 bound](../lean/audit/complementary-word/README.md)
 does not require the endpoint hypothesis. The new bound does not
@@ -531,6 +530,7 @@ stage beyond that block to have a unit diagonal or a unit clock.
 In the residue field used for the stage-bound proof, those units
 stay nonzero, so no later stage becomes an explicit clock-zero
 stage. This uses the same field argument and arithmetic receipt;
-it does not yet certify the alternative 104-clock condition.
+the alternative clock-count condition above is certified over fields,
+not over general rings.
 The [endpoint audit](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean)
 passes on Lean 4.34.1 and 4.36.0.

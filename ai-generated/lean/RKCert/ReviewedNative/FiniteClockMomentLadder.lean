@@ -104,7 +104,9 @@ theorem mass_zero_of_tilted_tests {H E : Finset K} (mass : K → K) {count : ℕ
 def paidCount (T S : Finset K) (D : ℕ) : ℕ :=
   D + 1 - (T \ S).card
 
-theorem paidCount_eq_add {T S : Finset K} {D : ℕ}
+-- Keep the existing field binder without pulling it in as a section variable.
+omit [Field K] in
+theorem paidCount_eq_add [Field K] {T S : Finset K} {D : ℕ}
     (sub : S ⊆ T) (base : T.card ≤ D + 1) :
     paidCount T S D = (D + 1 - T.card) + S.card := by
   have card := Finset.card_sdiff_add_card_eq_card sub

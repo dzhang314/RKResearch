@@ -150,6 +150,71 @@ theorem complementary_overlap_explicit (ha : A.IsLowerTriangular)
   intro z
   exact live (by rw [z, mul_zero])
 
+/-- Distinct nonzero oriented clocks on one side of the crossing. -/
+noncomputable def endpointTailClocks (r : Fin s → K) (side : Fin s → Prop) : Finset K := by
+  classical
+  exact ((Finset.univ.filter side).image r).erase 0
+
+/-- Count distinct non-clock-one values strictly after each explicit
+clock-one stage. Reflection preserves distinctness. -/
+def ForwardEndpointTailCap (A : Matrix (Fin s) (Fin s) K) (cap : ℕ) : Prop :=
+  ∀ i : Fin s, A i i = 0 → nodes A i = 1 →
+    (endpointTailClocks (reflectedClock A) (i < ·)).card ≤ cap
+
+/-- Count distinct nonzero clocks strictly before each explicit
+clock-zero stage, the tail in reverse chronology. -/
+def ReverseEndpointTailCap (A : Matrix (Fin s) (Fin s) K) (cap : ℕ) : Prop :=
+  ∀ i : Fin s, A i i = 0 → nodes A i = 0 → (endpointTailClocks (nodes A) (· < i)).card ≤ cap
+
+private abbrev MonomialMomentWindow (u : Fin (h+1) → K) (ℓ : ℕ) : Prop :=
+  ∃ j : Fin (ℓ+1), reflectedMoment u j.val ≠ 0 ∧
+    ∀ d, 0 < d → d ≤ h → reflectedMoment u (d+j.val) = 0
+
+private theorem critical_monomial_window {u : Fin (h+1) → K} {w : Fin (ℓ+1) → K}
+    {scale : K} (live : scale ≠ 0) (mono : ∃ j, w j ≠ 0 ∧ ∀ k ≠ j, w k = 0)
+    (mass : ∀ d ≤ h, (∑ j, w j * reflectedMoment u (d+j.val)) = scale * (0:K)^d) :
+    MonomialMomentWindow u ℓ := by
+  classical
+  obtain ⟨j, wlive, off⟩ := mono
+  have single (d : ℕ) (hd : d ≤ h) :
+      w j * reflectedMoment u (d+j.val) = scale * (0:K)^d := by
+    rw [← mass d hd]
+    symm
+    apply Finset.sum_eq_single_of_mem j (Finset.mem_univ j)
+    intro k _ ne
+    rw [off k ne, zero_mul]
+  refine ⟨j, ?_, ?_⟩
+  · intro z
+    exact live (by simpa only [Nat.zero_add, z, mul_zero, pow_zero, mul_one]
+      using (single 0 (Nat.zero_le h)).symm)
+  · intro d hd dh
+    have read := single d dh
+    rw [zero_pow (ne_of_gt hd), mul_zero] at read
+    exact (mul_eq_zero.mp read).resolve_left wlive
+
+private theorem HasACWordOrder.moment_window_excluded_by_tail (ho : HasACWordOrder p A b)
+    (positive : 1 ≤ ℓ) (pay : 2*h+ℓ+1 ≤ p) {u : Fin (h+1) → K} {r μ : Fin s → K}
+    (side : Fin s → Prop) (cap : (endpointTailClocks r side).card ≤ h)
+    (support : ∀ i, ¬side i → r i ≠ 0 → μ i = 0)
+    (read : ∀ n ≤ h+ℓ, (∑ i, μ i * (r i)^n) = reflectedMoment u n)
+    (window : MonomialMomentWindow u ℓ) : False := by
+  classical
+  obtain ⟨j, jlive, rest⟩ := window
+  have degree : max (j.val+h) (h+1) ≤ h+ℓ := max_le (by have := j.isLt; omega) (by omega)
+  apply jlive
+  refine reflected_moment_window_zero_of_clock_cap
+    (fun _ hn hp => (ho.hasQuadratureOrder.isUnit hn hp).ne_zero) (by omega)
+    u r μ (endpointTailClocks r side) cap ?_ ?_ (fun n hn => read n (hn.trans degree)) rest
+  · rw [endpointTailClocks]
+    exact Finset.notMem_erase _ _
+  · intro i ne off
+    apply support i ?_ ne
+    intro inside
+    apply off
+    rw [endpointTailClocks]
+    exact Finset.mem_erase.mpr ⟨ne,
+      Finset.mem_image.mpr ⟨i, Finset.mem_filter.mpr ⟨Finset.mem_univ i, inside⟩, rfl⟩⟩
+
 /-- Critical physical tests with the larger-grade model in reverse chronology.
 The original primitive is used throughout; the mirrored reflected clock is c. -/
 theorem HasACWordOrder.mirrored_crossing_moments (ho : HasACWordOrder p A b)
@@ -190,6 +255,17 @@ theorem HasACWordOrder.mirrored_crossing_exception (ho : HasACWordOrder p A b)
       less pay u w ulive wlive (y i * x i) (nodes A i) mass split
   exact ⟨complementary_overlap_explicit ha ker start live, clock, live, leading, mono⟩
 
+private theorem HasACWordOrder.reflected_crossing_mass (ho : HasACWordOrder p A b)
+    (pay : 2*h+ℓ+1 ≤ p) {i : Fin s} {x y : Fin s → K}
+    {u : Fin (h+1) → K} {w : Fin (ℓ+1) → K}
+    (start : ∀ j, j < i → x j = 0) (stop : ∀ j, i < j → y j = 0)
+    (hx : x - (∑ k, u k • reflectedClock A ^ k.val) ∈ acWordZeroSpace A h)
+    (hy : y - (∑ j, w j • reflectedStageWeight A b j.val) ∈ reverseWordDefect A b ℓ)
+    (d : ℕ) (hd : d ≤ h) :
+    (∑ j, w j * reflectedMoment u (d+j.val)) = (y i * x i) * (reflectedClock A i)^d :=
+  (ho.reflected_clock_pair hx hy d (by omega)).symm.trans
+    (complementary_clock_overlap start stop _ d)
+
 /-- In the unmirrored orientation the same crossing exception is
 explicit at original clock one. -/
 theorem HasACWordOrder.reflected_crossing_exception (ho : HasACWordOrder p A b)
@@ -202,17 +278,14 @@ theorem HasACWordOrder.reflected_crossing_exception (ho : HasACWordOrder p A b)
     (ulive : u ≠ 0) (wlive : w ≠ 0) :
     A i i = 0 ∧ nodes A i = 1 ∧ y i * x i ≠ 0 ∧ (∑ k, u k) ≠ 0 ∧
       ∃ j, w j ≠ 0 ∧ ∀ k ≠ j, w k = 0 := by
-  have mass (d : ℕ) (hd : d ≤ h) :
-      (∑ j, w j * reflectedMoment u (d+j.val)) = (y i * x i) * (reflectedClock A i)^d :=
-    (ho.reflected_clock_pair hx hy d (by omega)).symm.trans
-      (complementary_clock_overlap start stop _ d)
   have split (n d : ℕ) (hd : d ≤ n) (hn : n < h) :
       (∑ j, w j / ((d+j.val+1 : ℕ) : K) * reflectedMoment u (n+1+j.val)) = 0 :=
     (ho.reflected_primitive_pair hx hy n d hd (by omega)).symm.trans
       (complementary_split_test_zero ha ker start stop (reflectedClock A) d (n-d))
   obtain ⟨live, clock, leading, mono⟩ :=
     reflected_critical_exception (fun _ hn hp => (ho.hasQuadratureOrder.isUnit hn hp).ne_zero)
-      less pay u w ulive wlive (y i * x i) (reflectedClock A i) mass split
+      less pay u w ulive wlive (y i * x i) (reflectedClock A i)
+      (ho.reflected_crossing_mass pay start stop hx hy) split
   exact ⟨complementary_overlap_explicit ha ker start live,
     (sub_eq_zero.mp clock).symm, live, leading, mono⟩
 
@@ -220,7 +293,7 @@ private theorem HasACWordOrder.complementary_zero_sites_of_mirrored_exclusion
     (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (less : ℓ < h) (pay : 2*h+ℓ+1 ≤ p)
     (exclude : ∀ (i : Fin s) (y : Fin s → K) (u : Fin (h+1) → K),
       A i i = 0 → nodes A i = 0 → (∀ j, i < j → y j = 0) → y i ≠ 0 →
-      (∑ k, u k) ≠ 0 →
+      (∑ k, u k) ≠ 0 → MonomialMomentWindow u ℓ →
       y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h → False) :
     finrank K (forwardWordModel A ℓ ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
       finrank K (reverseWordModel A b h ⊓ annih (volterra A).range :
@@ -239,9 +312,12 @@ private theorem HasACWordOrder.complementary_zero_sites_of_mirrored_exclusion
     rwa [eq]
   have vlive : v ≠ 0 := fun z => fpure (by simpa [z] using fx)
   have qlive : q ≠ 0 := fun z => rpure (by simpa [z] using ry)
-  obtain ⟨explicit, ci, live, lead, _⟩ := ho.mirrored_crossing_exception ha less pay
+  obtain ⟨explicit, ci, live, lead, mono⟩ := ho.mirrored_crossing_exception ha less pay
     ker start stop fx ry qlive vlive
-  exact exclude i y q explicit ci stop (fun z => live (by rw [z, zero_mul])) lead ry
+  have mass := (ho.mirrored_crossing_moments ha pay ker start stop fx ry).1
+  have window : MonomialMomentWindow q ℓ := critical_monomial_window live mono
+    (fun d hd => by simpa only [ci] using mass d hd)
+  exact exclude i y q explicit ci stop (fun z => live (by rw [z, zero_mul])) lead window ry
 
 /-- The actual explicit last live stage at clock one rules out the
 higher-reverse critical crossing. Both kernel losses are still charged to
@@ -253,7 +329,7 @@ theorem HasACWordOrder.complementary_zero_sites_of_terminal_anchor (ho : HasACWo
       finrank K (reverseWordModel A b h ⊓ annih (volterra A).range :
         Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
   apply ho.complementary_zero_sites_of_mirrored_exclusion ha less pay
-  intro i y q _ ci stop live lead ry
+  intro i y q _ ci stop live lead _ ry
   have tail := last.dirk_reverseWordDefect_tail_of_explicit_one ha diagonal clock h ry
   have it : i ≤ t := by
     by_contra! e
@@ -281,7 +357,7 @@ theorem HasACWordOrder.complementary_zero_sites_of_initial_clock_zero_block
       finrank K (reverseWordModel A b h ⊓ annih (volterra A).range :
         Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
   apply ho.complementary_zero_sites_of_mirrored_exclusion ha less pay
-  intro i y u explicit ci stop _ lead ry
+  intro i y u explicit ci stop _ lead _ ry
   have pure := ho.mirrored_model_zero_of_clock_zero_support (by omega) ry
     (fun j nz => stop j (lt_of_not_ge (fun le => nz (block i explicit ci j le))))
   exact lead (by simp [pure])
@@ -312,5 +388,50 @@ theorem HasACWordOrder.complementary_zero_sites_of_zero_first_row [NeZero s]
   simp only [Pi.sub_apply, start 0 before, Finset.sum_apply, Pi.smul_apply, smul_eq_mul,
     Pi.pow_apply, r0, one_pow, mul_one, zero_sub, neg_eq_zero] at anch
   exact lead anch
+
+/-- A small off-clock-one suffix excludes a nonpure critical crossing
+with larger forward grade, without any literal initial row. -/
+theorem HasACWordOrder.complementary_zero_sites_of_forward_endpoint_tail
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
+    (positive : 1 ≤ ℓ) (less : ℓ < h) (pay : 2*h+ℓ+1 ≤ p)
+    (count : ForwardEndpointTailCap A h) :
+    finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
+      finrank K (reverseWordModel A b ℓ ⊓ annih (volterra A).range :
+        Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
+  apply ho.complementary_zero_sites_of_nonpure_exclusion ha (by omega)
+  intro i x y u w ker start stop hx hy fpure rpure
+  have ulive : u ≠ 0 := fun z => fpure (by simpa [z] using hx)
+  have wlive : w ≠ 0 := fun z => rpure (by simpa [z] using hy)
+  obtain ⟨explicit, ci, live, _, mono⟩ := ho.reflected_crossing_exception ha less pay
+    ker start stop hx hy ulive wlive
+  have ri : reflectedClock A i = 0 := by simp [reflectedClock, ci]
+  have window : MonomialMomentWindow u ℓ := critical_monomial_window live mono
+    (fun d hd => by simpa only [ri] using ho.reflected_crossing_mass pay start stop hx hy d hd)
+  refine ho.moment_window_excluded_by_tail positive pay (r:=reflectedClock A)
+    (μ:=fun k => b k * x k) (i < ·) (count i explicit ci) ?_ ?_ window
+  · intro k side ne
+    have before : k < i := lt_of_le_of_ne (le_of_not_gt side)
+      (fun eq => ne (by rw [eq, ri]))
+    rw [start k before, mul_zero]
+  · intro n hn
+    exact ho.reflected_model_moment hx n (by omega)
+
+/-- A small off-clock-zero prefix excludes a nonpure critical crossing
+with larger reverse grade, using the actual reverse row and original clocks. -/
+theorem HasACWordOrder.complementary_zero_sites_of_reverse_endpoint_tail
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
+    (positive : 1 ≤ ℓ) (less : ℓ < h) (pay : 2*h+ℓ+1 ≤ p)
+    (count : ReverseEndpointTailCap A h) :
+    finrank K (forwardWordModel A ℓ ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
+      finrank K (reverseWordModel A b h ⊓ annih (volterra A).range :
+        Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
+  apply ho.complementary_zero_sites_of_mirrored_exclusion ha less pay
+  intro i y u explicit ci stop _ _ window ry
+  refine ho.moment_window_excluded_by_tail positive pay (r:=nodes A) (μ:=y)
+    (· < i) (count i explicit ci) ?_ ?_ window
+  · intro k side ne
+    exact stop k (lt_of_le_of_ne (le_of_not_gt side) (fun eq => ne (by rw [← eq, ci])))
+  · intro n hn
+    exact ho.mirrored_model_moment ry n (by omega)
 
 end RKResearch.Certified.Graded

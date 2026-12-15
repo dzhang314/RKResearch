@@ -188,4 +188,26 @@ theorem HasACWordOrder.complementary_two_grade_step_of_zero_first_row [NeZero s]
   complementary_two_grade_step_of_zero_sites ho (by omega)
     (ho.complementary_zero_sites_of_zero_first_row ha first less pay)
 
+/-- A cap on distinct off-endpoint suffix clocks pays a forward-larger pair. -/
+theorem HasACWordOrder.complementary_two_grade_step_of_forward_endpoint_tail
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
+    (positive : 1 ≤ ℓ) (less : ℓ < h) (pay : 2*h+ℓ+1 ≤ p)
+    (count : ForwardEndpointTailCap A h) :
+    finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
+      finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
+        (zeroDiagonalSites A Finset.univ).card :=
+  complementary_two_grade_step_of_zero_sites ho (by omega)
+    (ho.complementary_zero_sites_of_forward_endpoint_tail ha positive less pay count)
+
+/-- A cap on distinct off-endpoint prefix clocks pays a reverse-larger pair. -/
+theorem HasACWordOrder.complementary_two_grade_step_of_reverse_endpoint_tail
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
+    (positive : 1 ≤ h) (less : h < ℓ) (pay : h+2*ℓ+1 ≤ p)
+    (count : ReverseEndpointTailCap A ℓ) :
+    finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
+      finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
+        (zeroDiagonalSites A Finset.univ).card :=
+  complementary_two_grade_step_of_zero_sites ho (by omega)
+    (ho.complementary_zero_sites_of_reverse_endpoint_tail ha positive less (by omega) count)
+
 end RKResearch.Certified.Graded

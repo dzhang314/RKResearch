@@ -114,6 +114,17 @@ private theorem reflected_read (ho : HasACWordOrder p A b)
   simpa only [reflectedProbe, row_apply, dotProduct, pow_zero, Pi.one_apply,
     Pi.pow_apply, pow_add, mul_one, mul_assoc] using eq_inv_of_mul_eq_one_right mass
 
+/-- The forward reflected model reads a clock law with masses bᵢxᵢ. -/
+theorem HasACWordOrder.reflected_model_moment (ho : HasACWordOrder p A b)
+    (hx : x - (∑ k, u k • reflectedClock A ^ k.val) ∈ acWordZeroSpace A h)
+    (d : ℕ) (pay : h+d+1 ≤ p) :
+    (∑ i, b i * x i * (reflectedClock A i)^d) = reflectedMoment u d := by
+  calc
+    _ = row (reflectedStageWeight A b d) x := by
+      simp only [row_apply, dotProduct, reflectedStageWeight]
+      exact Finset.sum_congr rfl (fun _ _ => mul_right_comm _ _ _)
+    _ = reflectedMoment u d := reflected_read ho hx d (by omega)
+
 /-- A column given by its reflected coefficients modulo the forward defects
 still belongs to the actual raw word space, without any order assumption. -/
 theorem mem_acWordSpace_of_reflected_model
@@ -272,6 +283,13 @@ private theorem direct_read_power (ho : HasACWordOrder p A b)
   apply Finset.sum_congr rfl
   intro i _
   ac_rfl
+
+/-- In reverse chronology the defect row already includes its weights. -/
+theorem HasACWordOrder.mirrored_model_moment (ho : HasACWordOrder p A b)
+    (hy : y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h)
+    (d : ℕ) (pay : h+d+1 ≤ p) :
+    (∑ i, y i * (nodes A i)^d) = reflectedMoment u d := by
+  simpa only [row_apply, dotProduct, Pi.pow_apply] using direct_read_power ho hy d pay
 
 /-- A reverse model supported at original clock zero has only a pure
 defect part. The positive clock probes read a square shifted moment test,

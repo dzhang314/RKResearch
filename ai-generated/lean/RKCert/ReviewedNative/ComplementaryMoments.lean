@@ -1,6 +1,7 @@
 module
 
 public import RKCert.ReviewedNative.FiniteCauchy
+import RKCert.ReviewedNative.FiniteClockMomentLadder
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.EquivFin
@@ -83,6 +84,94 @@ theorem paid_cauchy_with_ones {n : ℕ}
 already expressed in the basis of reflected powers. -/
 def reflectedMoment (u : Fin (h+1) → K) (d : ℕ) : K :=
   ∑ k, u k / ((d + k.val + 1 : ℕ) : K)
+
+section NodalTail
+
+open Polynomial RKCert.Endpoint RKCert.ReviewedNative.FiniteClockMoments
+
+/-- A positive shift removes the zero clock. If all remaining clocks
+are roots of the hull, a single nonzero monomial read can only multiply
+a vanishing coefficient of that hull. -/
+private theorem nodalHull_read_single {ι : Type*} [Fintype ι]
+    (r μ : ι → K) (S : Finset K) {e q : ℕ} (positive : 0 < e)
+    (cover : ∀ i, r i ≠ 0 → r i ∉ S → μ i = 0) (a : K)
+    (test : ∀ k ≤ S.card, (∑ i, μ i * (r i)^(e+k)) = if k = q then a else 0) :
+    a * (nodalHull S).coeff q = 0 := by
+  classical
+  let L : K[X] →ₗ[K] K := ∑ i, (μ i * (r i)^e) • leval (r i)
+  have eval (P : K[X]) : L P = ∑ i, (μ i * (r i)^e) * P.eval (r i) := by
+    simp only [L, LinearMap.sum_apply, LinearMap.smul_apply, leval_apply, smul_eq_mul]
+  have mono (k : ℕ) (hk : k < S.card+1) : (L - a • lcoeff K q) (X ^ k) = 0 := by
+    simp only [LinearMap.sub_apply, LinearMap.smul_apply, eval, eval_pow, eval_X,
+      mul_assoc, ← pow_add, lcoeff_apply, coeff_X_pow, smul_eq_mul]
+    rw [test k (Nat.le_of_lt_succ hk)]
+    by_cases eq : k = q
+    · rw [ite_eq_left eq, ite_eq_left eq.symm, mul_one, sub_self]
+    · rw [ite_eq_right eq, ite_eq_right (Ne.symm eq), mul_zero, sub_self]
+  have roots : L (nodalHull S) = 0 := by
+    rw [eval]
+    apply Finset.sum_eq_zero
+    intro i _
+    by_cases zero : r i = 0
+    · simp only [zero, zero_pow (ne_of_gt positive), mul_zero, zero_mul]
+    by_cases mem : r i ∈ S
+    · rw [nodalHull_eval_of_mem mem, mul_zero]
+    · simp only [cover i zero mem, zero_mul]
+  have read := linearMap_zero_of_monomials (L - a • lcoeff K q) mono (nodalHull S)
+    (by rw [natDegree_nodalHull]; omega)
+  simpa only [LinearMap.sub_apply, LinearMap.smul_apply, roots, lcoeff_apply, smul_eq_mul,
+    zero_sub, neg_eq_zero] using read
+
+/-- At most `h` nonzero clocks cannot realize a moment window beginning
+with a nonzero read and followed by `h` zeros. The zero-shift case uses
+one more paid moment, then the square shifted Cauchy test. -/
+theorem reflected_moment_window_zero_of_clock_cap {ι : Type*} [Fintype ι]
+    (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0) (pay : 2*h+2 ≤ p)
+    (u : Fin (h+1) → K) (r μ : ι → K) (S : Finset K)
+    (cap : S.card ≤ h) (off : 0 ∉ S)
+    (cover : ∀ i, r i ≠ 0 → r i ∉ S → μ i = 0) {j : ℕ}
+    (read : ∀ n ≤ max (j+h) (h+1), (∑ i, μ i * (r i)^n) = reflectedMoment u n)
+    (window : ∀ k, 0 < k → k ≤ h → reflectedMoment u (k+j) = 0) :
+    reflectedMoment u j = 0 := by
+  by_cases j0 : j = 0
+  · subst j
+    let e := h+1-S.card
+    have top : reflectedMoment u (h+1) = 0 := by
+      have single := nodalHull_read_single r μ S (e:=e) (q:=S.card)
+        (by dsimp only [e]; omega) cover (reflectedMoment u (h+1)) (by
+          intro k hk
+          rw [read (e+k) (by dsimp only [e]; omega)]
+          by_cases eq : k = S.card
+          · rw [ite_eq_left eq, show e+k = h+1 by dsimp only [e]; omega]
+          · rw [ite_eq_right eq]
+            simpa only [Nat.add_zero] using
+              window (e+k) (by dsimp only [e]; omega) (by dsimp only [e]; omega))
+      have one : (nodalHull S).coeff S.card = 1 := by
+        simpa only [natDegree_nodalHull] using (monic_nodalHull S).coeff_natDegree
+      simpa only [one, mul_one] using single
+    have pure : u = 0 := by
+      refine funext (paid_cauchy nz (fun i : Fin (h+1) => 1+i.val)
+        (fun i => i.val) (fun i k eq => Fin.ext (Nat.add_left_cancel eq))
+        Fin.val_injective (fun i k => by have := i.isLt; have := k.isLt; omega) u ?_)
+      intro i
+      change reflectedMoment u (1+i.val) = 0
+      by_cases eq : 1+i.val = h+1
+      · exact (congrArg (reflectedMoment u) eq).trans top
+      · simpa only [Nat.add_zero] using
+          window (1+i.val) (by omega) (by have := i.isLt; omega)
+    simp only [pure, reflectedMoment, Pi.zero_apply, zero_div, Finset.sum_const_zero]
+  · have single := nodalHull_read_single r μ S (e:=j) (q:=0) (by omega) cover
+      (reflectedMoment u j) (by
+        intro k hk
+        rw [read (j+k) (by omega)]
+        by_cases eq : k = 0
+        · rw [ite_eq_left eq, eq, Nat.add_zero]
+        · rw [ite_eq_right eq, Nat.add_comm j k]
+          exact window k (by omega) (hk.trans cap))
+    rw [coeff_zero_eq_eval_zero] at single
+    exact (mul_eq_zero.mp single).resolve_right (hull_eval_ne_zero S off)
+
+end NodalTail
 
 /-- Vanishing at the unreflected origin gives the sum of the reflected
 coefficients. This replaces the missing moment when the opposite model

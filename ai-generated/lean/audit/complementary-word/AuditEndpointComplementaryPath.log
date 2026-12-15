@@ -15,3 +15,42 @@
 '_private.AuditEndpointComplementaryPath.0.order256_z78_endpoint_block' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+@HasACWordOrder.dirk_stages_of_endpoint_complementary_path_ring : ∀ {p s z : ℕ} {R : Type u_1} [inst : CommRing R]
+  [Nontrivial R] {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R} [inst_2 : NeZero s],
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      4 ≤ p →
+        ∀ (S : Finset (Fin s)),
+          (∀ i ∉ S, IsUnit (A i i)) →
+            S.card ≤ z →
+              (∀ (k : Fin s), A 0 k = 0) →
+                ∀ {cut : ℕ},
+                  (∀ (i : Fin s), ↑i < cut → nodes A i = 0) →
+                    (∀ (i : Fin s), cut ≤ ↑i → IsUnit (A i i) ∨ IsUnit (nodes A i)) →
+                      ∀ {moves : List DirkChargeMove} {g : ℕ},
+                        endpointComplementaryPathCredit p z moves 2 ((p - 1) / 2) = some g → (p - 1) / 2 + 2 + g ≤ s
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stages_of_endpoint_complementary_path_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditEndpointComplementaryPath.0.order256_nonunit78_endpoint_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path : ∀ {K : Type u_1} [inst : Field K] {p s z : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      4 ≤ p →
+        (zeroDiagonalSites A Finset.univ).card ≤ z →
+          ∀ {forwardCap reverseCap : ℕ},
+            ForwardEndpointTailCap A forwardCap →
+              ReverseEndpointTailCap A reverseCap →
+                ∀ {moves : List DirkChargeMove} {g : ℕ},
+                  endpointTailComplementaryPathCredit p z forwardCap reverseCap moves 2 ((p - 1) / 2) = some g →
+                    (p - 1) / 2 + 2 + g ≤ s
+'_private.AuditEndpointComplementaryPath.0.endpointTailReceipt' does not depend on any axioms
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditEndpointComplementaryPath.0.order256_z78_endpoint_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

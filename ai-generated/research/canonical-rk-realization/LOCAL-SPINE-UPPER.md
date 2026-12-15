@@ -53,4 +53,5 @@ the output perturbations to sum to zero saves exactly one query.
 
 The [exact check](check_local_spine.py) covers all tall-matched
 width-three pairs modulo four and samples higher prime powers.
-This refinement is a written proof, not part of the Lean replay.
+The [Lean replay](../../lean/audit/local-spine/README.md) verifies
+sufficiency of the selector. The counts and sharpness are written proofs.

@@ -1,0 +1,24 @@
+{
+  "4.34.1": {
+    "compiler_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "lock_sha256": "c40c499e7692a88f3e06a0ee262e697aa3d0c94c1063a8e0fecd8218b3b9a4ce",
+    "output_sha256": "179624917ae24b54042d88535a6ffe7205be1c38b188c052ddfe821f0bb041fe",
+    "sources": {
+      "ai-generated/lean/audit/local-spine/AuditLocalSpine.lean": "22161d84c200d7ae48e6e27000b59502095e2904e6ebfce3a9e712afef3f668e",
+      "ai-generated/lean/RKCert/ReviewedNative/UnitSpine.lean": "2f65e9428f1cf0dc3e1f35fdcd9ac68adfe69838f584faef99bfe996469dd3c0",
+      "ai-generated/lean/RKCert/ReviewedNative/LocalSpine.lean": "869eef380032df5f333238524a1ae7a8db6ec7c9d07e08015d646ff0836ae019"
+    }
+  },
+  "4.36.0": {
+    "compiler_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "lock_sha256": "97529f04901aa15b40ee74d7832fd40d08a9a6b3185b7fa20f7a9fb0b3d6b269",
+    "output_sha256": "179624917ae24b54042d88535a6ffe7205be1c38b188c052ddfe821f0bb041fe",
+    "sources": {
+      "ai-generated/lean/audit/local-spine/AuditLocalSpine.lean": "22161d84c200d7ae48e6e27000b59502095e2904e6ebfce3a9e712afef3f668e",
+      "ai-generated/lean/RKCert/ReviewedNative/UnitSpine.lean": "2f65e9428f1cf0dc3e1f35fdcd9ac68adfe69838f584faef99bfe996469dd3c0",
+      "ai-generated/lean/RKCert/ReviewedNative/LocalSpine.lean": "869eef380032df5f333238524a1ae7a8db6ec7c9d07e08015d646ff0836ae019"
+    }
+  }
+}

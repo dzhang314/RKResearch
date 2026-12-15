@@ -181,10 +181,15 @@ theorem weighted_entries (a : Spine A) (d : Spine B) {w : R} {t : Fin n}
 def Paid (b : Fin n → R) (t : Fin n) : Prop :=
   ∃ x : R, (∀ u, t < u → b u * x = 0) ∧ b t * x ≠ 0
 
-theorem weighted_prefixes (a : Spine A) (d : Spine B)
+/-- A fork selector may depend on both the output row and the sampled row.
+Only omitted tall differences need to descend from the later weights. -/
+theorem weighted_prefixes_of (a : Spine A) (d : Spine B) (pick : Fin n → Fin n → Prop)
     (talls : ∀ t : Fin n, b ⬝ᵥ Φ (tall t.val) A = c ⬝ᵥ Φ (tall t.val) B)
-    (forks : ∀ t : Fin n, Paid b t → ∀ h ≤ t, ∀ i : ℕ, 0 < i → i ≤ h.val →
-      b ⬝ᵥ Φ (fork i h.val (t.val-h.val)) A = c ⬝ᵥ Φ (fork i h.val (t.val-h.val)) B) :
+    (forks : ∀ t : Fin n, ∀ h ≤ t, pick t h → ∀ i : ℕ, 0 < i → i ≤ h.val →
+      b ⬝ᵥ Φ (fork i h.val (t.val-h.val)) A = c ⬝ᵥ Φ (fork i h.val (t.val-h.val)) B)
+    (skip : ∀ t : Fin n, ∀ h ≤ t, ¬ pick t h → ∀ i : ℕ, 0 < i → i ≤ h.val →
+      (∀ u, t < u → b u * (Φ (tall i) A h - Φ (tall i) B h) = 0) →
+      b t * (Φ (tall i) A h - Φ (tall i) B h) = 0) :
     ∀ t, b t = c t ∧ ∀ k ≤ t, ∀ j, b t * A k j = b t * B k j := by
   apply descend
   intro t ih
@@ -203,35 +208,46 @@ theorem weighted_prefixes (a : Spine A) (d : Spine B)
     (fun j hj => d.tall_zero t.val j hj)
   have cols (i : ℕ) (h : Fin n) (ht : h ≤ t) :
       b t * Φ (tall i) A h = b t * Φ (tall i) B h := by
-    by_cases pay : Paid b t
-    · by_cases zi : i = 0
-      · simp only [zi, Φ_tall, pow_zero]
-      by_cases high : h.val < i
-      · rw [a.tall_zero i h high, d.tall_zero i h high]
-      have e := focus _ (forks t pay h ht i (by omega) (by omega))
+    by_cases zi : i = 0
+    · simp only [zi, Φ_tall, pow_zero]
+    by_cases high : h.val < i
+    · rw [a.tall_zero i h high, d.tall_zero i h high]
+    by_cases pay : pick t h
+    · have e := focus _ (forks t h ht pay i (by omega) (by omega))
         (fun j hj => a.fork_zero _ _ _ j (by omega))
         (fun j hj => d.fork_zero _ _ _ j (by omega))
       rw [a.fork_front i h t ht, d.fork_front i h t ht, ← mul_assoc, ← mul_assoc, ← live] at e
       apply (a.tall_unit t).mul_right_cancel
       rwa [mul_right_comm (b t) _ (Φ (tall t.val) A t),
         mul_right_comm (b t) (Φ (tall i) B h) (Φ (tall t.val) A t)]
-    · by_contra ne
-      apply pay
-      refine ⟨Φ (tall i) A h - Φ (tall i) B h, ?_, ?_⟩
-      · intro u tu
-        rw [mul_sub, sub_eq_zero]
-        exact later u tu _ h (ht.trans tu.le)
-      · rw [mul_sub]; exact sub_ne_zero.mpr ne
+    · rw [← sub_eq_zero, ← mul_sub]
+      apply skip t h ht pay i (by omega) (by omega)
+      intro u tu
+      rw [mul_sub, sub_eq_zero]
+      exact later u tu _ h (ht.trans tu.le)
   exact ⟨(d.tall_unit t).mul_right_cancel ((cols t.val t le_rfl).symm.trans live),
     weighted_entries a d cols⟩
 
-/-- Width reduction, the finite test, and transport to all literal rooted weights. -/
-theorem all_trees {m : ℕ} {M : Matrix (Fin m) (Fin m) R} {w : Fin m → R}
+theorem weighted_prefixes (a : Spine A) (d : Spine B)
+    (talls : ∀ t : Fin n, b ⬝ᵥ Φ (tall t.val) A = c ⬝ᵥ Φ (tall t.val) B)
+    (forks : ∀ t : Fin n, Paid b t → ∀ h ≤ t, ∀ i : ℕ, 0 < i → i ≤ h.val →
+      b ⬝ᵥ Φ (fork i h.val (t.val-h.val)) A = c ⬝ᵥ Φ (fork i h.val (t.val-h.val)) B) :
+    ∀ t, b t = c t ∧ ∀ k ≤ t, ∀ j, b t * A k j = b t * B k j := by
+  refine weighted_prefixes_of a d (fun t _ => Paid b t) talls
+    (fun t h ht pay => forks t pay h ht) ?_
+  intro t h _ pay i _ _ later
+  by_contra ne
+  exact pay ⟨_, later, ne⟩
+
+/-- Common width reduction for all selectors. The callback recovers weighted
+prefixes at equal width, using the original reads via the supplied identity. -/
+theorem all_trees_of {m : ℕ} {M : Matrix (Fin m) (Fin m) R} {w : Fin m → R}
     (nm : n ≤ m) (a : Spine M) (d : Spine B)
     (talls : ∀ t : Fin m, w ⬝ᵥ Φ (tall t.val) M = c ⬝ᵥ Φ (tall t.val) B)
-    (forks : ∀ t : Fin n, Paid (w ∘ Fin.castLE nm) t → ∀ h ≤ t, ∀ i : ℕ,
-      0 < i → i ≤ h.val → w ⬝ᵥ Φ (fork i h.val (t.val-h.val)) M =
-        c ⬝ᵥ Φ (fork i h.val (t.val-h.val)) B) :
+    (recover : ∀ A : Matrix (Fin n) (Fin n) R, Spine A →
+      (∀ T, (w ∘ Fin.castLE nm) ⬝ᵥ Φ T A = w ⬝ᵥ Φ T M) →
+      ∀ t, (w ∘ Fin.castLE nm) t = c t ∧
+        ∀ k ≤ t, ∀ j, (w ∘ Fin.castLE nm) t * A k j = (w ∘ Fin.castLE nm) t * B k j) :
     ∀ T, w ⬝ᵥ Φ T M = c ⬝ᵥ Φ T B := by
   have tail : ∀ i : Fin m, n ≤ i.val → w i = 0 := by
     apply descend
@@ -253,13 +269,25 @@ theorem all_trees {m : ℕ} {M : Matrix (Fin m) (Fin m) R} {w : Fin m → R}
     rw [Φ_prefix a.strict nm, dotProduct, dotProduct]
     exact sum_prefix_zero_tail nm (fun i => w i * Φ T M i)
       (fun i hi => by rw [tail i hi, zero_mul])
-  have pairs := weighted_prefixes ap d (b := w ∘ Fin.castLE nm) (c := c)
-    (fun t => (pre _).trans (talls (Fin.castLE nm t)))
-    (fun t p h ht i zi ih => (pre _).trans (forks t p h ht i zi ih))
+  have pairs := recover _ ap pre
   intro T
   rw [← pre, dotProduct, dotProduct]
   apply Finset.sum_congr rfl
   intro t _
   rw [weighted_Φ ap.strict d.strict (pairs t).2 T t le_rfl, (pairs t).1]
+
+/-- Width reduction, the finite test, and transport to all literal rooted weights. -/
+theorem all_trees {m : ℕ} {M : Matrix (Fin m) (Fin m) R} {w : Fin m → R}
+    (nm : n ≤ m) (a : Spine M) (d : Spine B)
+    (talls : ∀ t : Fin m, w ⬝ᵥ Φ (tall t.val) M = c ⬝ᵥ Φ (tall t.val) B)
+    (forks : ∀ t : Fin n, Paid (w ∘ Fin.castLE nm) t → ∀ h ≤ t, ∀ i : ℕ,
+      0 < i → i ≤ h.val → w ⬝ᵥ Φ (fork i h.val (t.val-h.val)) M =
+        c ⬝ᵥ Φ (fork i h.val (t.val-h.val)) B) :
+    ∀ T, w ⬝ᵥ Φ T M = c ⬝ᵥ Φ T B := by
+  apply all_trees_of nm a d talls
+  intro A ap pre
+  exact weighted_prefixes ap d (b := w ∘ Fin.castLE nm) (c := c)
+    (fun t => (pre _).trans (talls (Fin.castLE nm t)))
+    (fun t p h ht i zi ih => (pre _).trans (forks t p h ht i zi ih))
 
 end RKResearch.Certified.UnitSpine

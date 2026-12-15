@@ -638,3 +638,243 @@ again applies.
 This excludes thirteen pools and leaves **exactly twelve nonzero
 pools** as necessary in this chart. It does not assert existence
 or decide the full rational or unrestricted ERK12 chart.
+
+## Twelve pools cannot have three raw stages
+
+Keep the real width-nineteen rational rank-two chart with genuine
+sixth spill and \(Bd=\sigma a(Y)\ne0\). The regular-pool count
+and the shared clean floor give at least eleven distinct living
+dirties and five living clean slots, leaving at most three
+actual raw stages (\(b_i=0\)). If there are three, both counts
+are exact and the exceptional pool
+\(s_*\ne0\) at the \(a\)-root \(Y=1-c_*\) is necessary.
+All five clean slots are distinct and effective, including 1:
+four effective clocks exclude the endpoint, cannot have
+\(u(1)=0\) by the signed \(H_4^2u/(X-1)\) test, and a terminal
+cancellation would use two slots besides the four effective ones.
+
+Write \(g=u(c)-d\in E_2\) with model \(u\), and
+\(\Delta=d^{\odot2}-u(c)\odot d\in F_4\) supported on the raws.
+Every active raw \(\sigma\)-read is at \(c_*\). There is at least
+one: otherwise \(\sigma g=0\) would force \(u(c_*)s_*=0\) at
+an effective living exceptional clock. As above this raw read
+forces \(BF_5=\sigma aP_3\) by the independent \(dP_3(c)\) columns.
+The invariant core \(U\) is killed by \(B\) (no local row in
+\(W=\sigma P_4\)); if \(U=0\) the four paid marks of \(Bw\) for
+\(F_5=wP_4\) would give weighted rank zero or five, not four.
+Thus \(U=F_5\cap\ker B\) is a single-clock raw line, neutral
+for \(\sigma\) and zero at the origin anchor. We have
+\(F_5=U+dP_3(c)\), \(V=F_5+CF_5=U+dP_4(c)\), and \(V\) meets
+the raw plane precisely in \(U\). By the same \(4+7\) pairing
+as above, either \(U\subset F_4\) or \(F_4=dP_2(c)\).
+In particular \(\Delta\in U\), and \(\Delta=0\) in the latter
+case. All living clean reads are exact through grade five
+since \(BF_5=\sigma aP_3\).
+
+A sole active raw fits \(u\): neutrality of \(\Delta\) makes
+its \(d\)-read either zero or \(u(c_*)\), and a misfit would
+give \(\sigma g=u(c_*)s_*\ne0\). Then no living active clean
+peer at \(c_*\) can occur: \(\sigma g=0\) makes it ineffective
+or requires a zero pool with only one clean slot there.
+
+**Fixed-node tests.** When the five-node clean hull \(H_5\)
+and \(u\) supply both endpoint factors, the paid \(H_5P_4\)
+tests give the same \(D_5/132=\operatorname{monic}(uH_5/[X(X-1)])\)
+as above. Thus \(u\) is quadratic with monic coefficients
+integral at 5 (removed roots can be 0 or 1), and each
+nonendpoint effective clock reduces to 3. Let \(t\) be the
+first nonzero effective clean clock. The earlier quartic veto
+applies if a genuine grade-four input with model \(X(X-r)u\),
+\(r\) integral at 5, clears before \(t\). If \(t\) reads grade
+six exactly, \(C^jg\) for \(j=1,2,3\) along a single remaining
+raw clock gives the earlier \(I_2(t)^2=I_1(t)I_3(t)\) veto,
+with \(I_j(t)=J[X^ju](t)\). True pure corrections do not
+change these models.
+
+**Living origin.** Both endpoints are effective. The neutral
+raw plane \(N=\mathcal R\cap\ker\sigma\) is genuine \(F_6\)
+(zero anchor and ordinary moments, and \(W\) kills \(N\)).
+Thus \(F_6=V+N\) and the clean grades through six are exact.
+All active raws share a clock \(r\). If all are active, only
+this clock can contribute to \(C^jg\) before \(t\). If just
+one is active, it fits, and either the other two raw clocks
+agree or \(U\) is one of their literal axes and corrects it.
+If exactly two are active and the silent raw has clock
+\(s\ne r\), either \(U\) is the silent axis or it is the active
+pair's neutral line. The former corrects the silent raw;
+in the latter, with no living active exceptional peer,
+\(\sigma g=0\) corrects the pair. Each gives the single-clock
+veto; so does \(s=r\).
+
+It remains that \(U\) is the active pair's line and \(r\) is
+a living clean clock. If the silent raw does not misfit
+before \(t\), the grade-four mark \(C(C-rI)g\) gives the quartic
+veto. Otherwise \(\Delta\in U\) forces \(d_s=0\) at that raw;
+\(F_5=U+dP_3(c)\) reads zero there. The genuine
+\(C(C-rI)g\) clears before it, so \(J[X(X-r)u](s)=0\).
+Five times this primitive is monic integral at 5 reducing
+to \(s^5\), hence \(s\) is integral with zero residue.
+Now \(C(C-rI)(C-sI)g\) clears before \(t\). Its exact
+grade-six primitive, multiplied by 5, has residue
+\(-(\lambda_1+\lambda_2+r+s)t^5\), where the roots
+\(\lambda_i\) of monic \(u\) reduce to 3, \(r\) reduces to
+0, 1 or 3, and \(s\) to 0. This is nonzero.
+
+**Raw origin with \(\sigma_1\ne0\).** Every active raw has
+clock zero. With only the origin active it fits, so \(u(0)=0\).
+The two silent raw axes form a pure \(F_6\) plane, giving exact
+grade-six clean reads as above. Their clocks agree or \(U\)
+corrects one, and the marked single-clock veto applies. With
+all three raws active, positive marks kill them. If \(uH_5\)
+supplies zero, use the quartic veto; otherwise the first two
+nonzero clean grade-five reads give the same previously
+checked \(1-X\) two-read gate (only the earlier clean tap
+can contribute at the second).
+
+With two active raws, \(U\) is the silent raw axis (the origin
+entry is zero and the other active entry is then zero by
+neutrality). Either \(u(0)=0\) or \(\sigma g=0\) and \(s_*\ne0\)
+force the other active raw to fit by \(\Delta\in U\). In the
+latter case the living \(\sigma\)-pool at zero is
+\(-\sigma_1\ne0\), so zero is an effective clean clock.
+Thus the fixed-node quartic veto is available. If \(U\subset F_4\)
+correct \(C^2g\) by the true axis. Otherwise \(F_4=dP_2(c)\)
+and \(\Delta=0\). Any preceding nonzero silent misfit then
+has \(d\)-read zero, so the strict advance of \(Cg\) there
+gives \(J[Xu](r)=0\) at its clock \(r\). Dividing by \(r^2\)
+gives a unit-led quadratic at 5, so the mark \(C(C-rI)g\)
+works; if no such misfit, \(C^2g\) works.
+
+### Silent raw origin
+
+The genuine \(e_1\in E_6\) has model the shifted Legendre
+polynomial \(L=L_6\) (anchor 1 and six zero ordinary moments).
+Thus \(F_6=V+\mathbb R(L(c)-e_1)\) by the nonzero terminal
+read of the second summand. As in the
+[shared localized valuation proof](../erk12-nineteen-aligned-earlier-localized-reconstruction/README.md#the-remaining-two-fits-and-a-shared-two-read-veto),
+the literal terminal has model \(42b_{19}F\), \(F=XD_5=XL'/42\).
+Its pure difference gives \(F-kL=0\) at each nonterminal
+clean node, \(k=1-1/(42b_{19})\). The clean hull times \(P_4\)
+puts \(u\prod_{\text{nonterminal clean }t}(X-t)\) in the
+degree-six space orthogonal to \(P_4\) for weight \(1-X\).
+This room is spanned by the coprime \(F,L\); evaluating
+at any nonterminal clean node shows that the product is
+proportional to \(F-kL\). Thus \(u\) has degree one or two.
+
+Let \(x,y\) be the first two distinct nonzero clean clocks
+in physical order, neither terminal. With one active raw
+it fits and \(U\) is the other nonorigin raw axis. With
+two active raws their shared clock \(r\) is either a pencil
+root (if it has a living active clean peer, necessarily
+nonterminal) or their residual is in \(U\) by \(\sigma g=0\).
+In the one-active case use \(r\) for the silent raw's clock.
+If no nonzero misfit precedes \(x\), including \(r=0\),
+or if \(U\subset F_4\) permits correcting the entire
+marked raw residual, true \(Cg,C^2g\) give \(I_1(x)=I_2(x)=0\).
+Otherwise \(r\ne0\) and either \(r\) is a pencil root from
+a living peer or the same calibrated grade-four zero read
+of \(A(Cg)\) at the earliest misfitting raw yields \(J[Xu](r)=0\).
+Indeed in the latter case \(F_4=dP_2(c)\), \(\Delta=0\),
+and the misfit has \(d\)-read zero. The actual grade-four
+\(C(C-rI)g\) then clears before \(x\); the actual grade-five
+\(C(C-rI)(C-xI)g\) clears before both \(x,y\), including
+the preceding clean \(x\), any raw misfit and all zero clocks.
+We have obtained either
+\[
+ I_1(x)=I_2(x)=0, \quad\text{or}\quad
+ I_2(x)=rI_1(x),\quad L(x)E(y)=L(y)E(x),\quad
+ E(t)=J[X(X-r)(X-x)u](t).
+\]
+The determinant uses only the paid grade-six \(L\)-trace.
+
+Use one extension of \(v_5\) as in the linked proof and
+normalize \(u\) to monic in these scalar tests. In degree
+five the pencil \(7F-L\) reduces to \(2(X-3)^5\); with
+\(u=X-\lambda\), \(I_1(x)\equiv-3^3/6\ne0\).
+For the two-read determinant case, \(r\) reduces to 3 as
+a pencil root or to \(3\lambda/2\equiv2\) by its calibrated
+equation. Hence \((I_2(x)-rI_1(x))/x^2\equiv x(2r-x)/12\ne0\).
+
+For a sextic pencil \(\bar F=-X(1-2X)^5,\ \bar L=(1-2X)^6\).
+Except when \(k\) is integral with \(\bar k=3\), its roots
+are all integral: five reduce to 3, with at most one
+other residue (scale by \(k\) if nonintegral). In the
+determinant case \(r\) is then integral, either a root
+or by \(r^2/4+u_1r/3+u_0/2=0\) for \(u=X^2+u_1X+u_0\).
+At a unit \(x\), \(x^5/5\) vetoes both first tests. A
+nonunit \(x\) is the singleton, \(y\) and both \(u\)-roots
+reduce to 3, and \(I_1(x)/x^2\) is a unit. In the determinant
+case the first equation gives \(v(x)=1/2\) if \(r=x\)
+(compare \(-x^5/20-u_1x^4/12-u_0x^3/6\)); otherwise \(r\)
+is a unit and \(v(x)=1/3\) by comparing the unit constant
+and \(x^3/5\) after dividing by \(x^2\). The unit \(r\)
+has residue 3 or satisfies \(3\bar r^2+\bar r+4=0\), so
+never reduces to 4. Consequently \(E(x)\) has positive
+valuation but \(v(E(y))=-1\) from the degree-four
+coefficient \(u_1-r-x\) of \(E'\). Since \(L(x)\) is a
+unit and \(L(y)\) integral, this is impossible.
+
+When \(\bar k=3\), the leader has valuation \(m>0\);
+the reciprocal polynomial gives one divergent root \(\rho\)
+of valuation \(-m\), and five cluster roots reducing to 3.
+The two zero primitives are impossible: if \(u\) is
+integral, the \(x^5/5\) term in \(I_2(x)\) dominates;
+otherwise \(u=(X-\rho)\psi\), \(\psi=X-\lambda\), and
+\(\rho J[X\psi](x)\) dominates \(I_1(x)\) since this
+primitive is a unit and \(J[X^2\psi](x)\) integral.
+For the determinant case note \(E(x)=I_3(x)-rI_2(x)\).
+
+* If \(u\) is integral, \(r=\rho\): integral \(r\)
+  cannot cancel \(x^5/5\), and the raw quadratic
+  cannot make \(r\) divergent. At \(x=r\) the \(x^5/20\)
+  term dominates, so \(x\) is in the cluster. Since \(I_1(x)\)
+  is a unit and \(v(I_2(x))=-1\), we get \(m=1\) and
+  \(v(E(x))=-2\). If \(y=\rho\), the degree-five term
+  of \(E(y)\) dominates, with valuation \(-7\);
+  \(v(L(y))=-6,\ v(L(x))=1\), so the determinant fails.
+* If \(u=(X-\rho)\psi\) and \(r\) is integral, \(x,y\)
+  are in the cluster. The residue of \(r\) is 3 as a
+  pencil root, or 2 by dividing the raw quadratic by
+  \(\rho\). The first equation compares the quartic-integrand
+  primitive \(J[X^2(X-r)\psi](x)\), valuation \(-1\), and
+  \(\rho J[X(X-r)\psi](x)\), with the second primitive a
+  unit of residue \(x^3(2r-x)/12\) before multiplication
+  by \(\rho\). Thus \(m=1\) and
+  \(v(E(x))=-2\) from the term \(-\rho J[X^3\psi](x)\).
+* If \(u=(X-\rho)\psi\) and \(r\) is divergent, the
+  simple divergent pencil root already belongs to \(u\).
+  The raw quadratic forces \(v(r)=-m\) and
+  \(\overline{r/\rho}=4/3=3\). The first equation
+  balances \(r\rho J[X\psi](x)\) of valuation \(-2m\)
+  with \(x^5/5\) of valuation \(-1\) (other terms
+  have valuation at least \(-m\)), giving \(m=1/2\).
+  In \(E(x)=J[X^4\psi](x)-(\rho+r)J[X^3\psi](x)
+  +r\rho J[X^2\psi](x)\), only the middle term
+  attains valuation \(-3/2\).
+
+For \(x,y\) in the cluster, the linked Taylor calculation
+for \(F-kL\) works at both \(m=1,1/2\): the shifted constant
+has valuation 1, the first four coefficients valuation at
+least 1, the fifth a unit and the sixth positive valuation.
+Thus each cluster displacement from 3 has valuation \(1/5\)
+and their fifth-power residual equation gives \(s=v(y-x)>1/5\).
+The displayed coefficients of \(L\) in that proof give
+\(v(L(x))=1,\ v(L(y)-L(x))=1+s\).
+At \(m=1\) the expansion of
+\(E'(X)=X(X-r)(X-x)u(X)\) about \(x\) has zero constant
+and coefficient valuations at least \(-1\), so
+\(v(E(y)-E(x))\ge-2+2s\).
+At \(m=1/2\), let \(\delta=v(x-\lambda)>1/5\).
+The coefficients of \(Z(x+Z)(x-r+Z)(x-\rho+Z)(x-\lambda+Z)\)
+through \(Z^5\) have respective bounds
+\(-1+\delta,-1,-1,-1/2,0\).
+Integration and multiplication by \(L(x)\) give the lower
+bound \(\min(\delta+2s,3s,4s,-1/2+5s,1+6s)\).
+In either case \(L(x)(E(y)-E(x))\) has strictly higher
+valuation than \((L(y)-L(x))E(x)\), whose valuations
+are \(-1+s\) and \(-1/2+s\) respectively. This excludes
+the silent raw origin and completes the three-raw case.
+
+The rational rank-two chart with \(Bd\ne0\) therefore
+requires twelve pools and **at most two raw stages**.
+This does not exclude those placements or other ERK12 charts.

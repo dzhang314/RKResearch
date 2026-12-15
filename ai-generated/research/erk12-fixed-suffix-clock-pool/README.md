@@ -764,3 +764,136 @@ uniform dirty amplitudes. With one dirty label,
 \(d\odot E_3\) is clock invariant, so it cannot have rank three.
 These are remaining alternatives for the fixed real suffix
 at \(f_4=4\), not claims of existence or unrestricted bounds.
+
+## The maximal rank-two dirty core is impossible
+
+In the fixed real suffix at \(f_4=4\), suppose the **maximal**
+clock-invariant part \(U\) of \(F_5\) has rank two and is
+supported on physical rows with \(d\ne0\). We exclude it
+without assuming \(U=F_3\) or distinct dirty prefix clocks.
+
+### The genuine quadratic marker and its paid square
+
+Grade-five gain one gives \(F_5=F_4+CF_4\). The grade-six
+invariant debit forces \(U\subset F_4\); otherwise \(F_4+U=F_5\)
+would be invariant. In the quotient by \(U\) the grade-four
+room has dimension two and its clock spread dimension three.
+The clock map to the one-dimensional increment has a nonzero
+kernel. A kernel vector and its first mark are independent:
+an eigenline would lift to a larger invariant subspace of
+\(F_5\). Taking its genuine grade-four lift \(w\) gives
+\(F_4=U+wP_1(c)\), \(F_5=U+wP_2(c)\).
+
+On clean 13–16 the genuine \(Bw,BCw,BC^2w\in W\) give three
+zero-sum tests, so the four entries of \(Bw\) are a nonzero
+multiple of the barycentric row. It is nonzero because
+\(v=Q-p(c)\in F_5\) has nonzero reads there. Interpolation
+of its multiplier of \(w\) therefore gives, up to scale,
+the same measured quadratic Cauchy numerator as above.
+Normalize \(w\) so that
+\[
+ v=u_0+\Delta(C)w,\qquad
+ \Delta(X)=X^2-(531/361)X+363/722,\qquad u_0\in U.
+\]
+Both roots of \(\Delta\) are genuine, distinct and real with
+\(p\ne0\) there, by the pinned quadratic and the previous
+guard. They differ from \(1/2,1,t\) by the nonzero reads of
+\(v\) at true clean 13,14,17. At any other clean row \(Q=0\),
+so \(\Delta(c)=0\) would contradict \(v=-p(c)\) and the pure
+relation. No living dirty row is at either root, since any
+living dirty row has clock \(t\).
+
+The square \(w^{\odot2}\) is genuine pure grade eight. For
+\(j=0,\ldots,3\), pay \(bC^j(w^{\odot2})=0\).
+On any dirty fibre with living rows, \(Q=0\) and
+\(w=-(p(c)+u_0)/\Delta(c)\). All three terms of the weighted
+square cancel there: the dirty-only pool is zero, and the
+clock-local component of \(u_0\) is a genuine grade-four
+pure by invariance of \(U\); its square is genuine pure grade
+eight. Both have zero ordinary read. At clean rows 12 and 19
+one has \(Q=p(c)\); at all other clean rows \(Q=0\).
+Consequently the paid square gives
+\[
+ \sum_i b_i\,\frac{c_i^j p(c_i)^2}{\Delta(c_i)^2}
+ =\frac{b_{12}(1/2)^j\rho^2}{\Delta(1/2)^2}
+  +\frac{b_{19}\lambda^2}{\Delta(1)^2},\qquad 0\le j\le3 .
+\]
+Rational sums only use nonzero weights. Divide the four
+numerators by \(\Delta^2\); their polynomial quotients are
+paid, and their remainders span the four-dimensional residue
+room because \(p^2\) is a unit modulo \(\Delta^2\).
+This fixes the scalar rational reads with denominator
+\(\Delta^2\) through numerator degree fifteen, by ordinary
+division. No integral through a pole is used.
+
+### The unique clean hull and a four-clock primitive determinant
+
+The fixed-suffix prefix \(E_5\) rank is ten, and \(v=-p(c)\)
+on rows 1–11, so it is spanned there by scalar degree five,
+\(U\), and \(w,Cw\). Hence \(U\) has prefix rank two and at
+least two physical dirty rows occur; there are at most nine
+clean labels. They include \(0,t\), the latter by the
+earlier physical clean raw peer even if its weight is zero.
+
+In the rational residual after subtracting the suffix, the
+prefix clean nodal has factor \(X(X-t)\). Multiplication by
+that factor kills either raw suffix contribution regardless
+of row 18's status; all dirty-only pools vanish. If there
+were at most eight clean labels, pad to a degree-eight
+monic nodal with fresh real dummy roots: all earlier weighted
+clean reads still vanish. At \(29,\ a\mapsto11\), the four
+square-moment equations have determinant 23 and suffix
+denominators are units. The monic degree-six block after
+\(X(X-t)\) has determinant 27 and its next paid residual is
+11, impossible. With nine labels the monic degree-seven
+block has determinant 7 and hence a unique solution over
+\(\mathbb Q(a)\); its ascending coefficients reduce to
+\[
+                     q_7\equiv[10,5,28,18,1,27,27,1].
+\]
+The determinant and Cramer transfers use the same monic
+localized-place argument as the earlier residual tests.
+Thus the prefix has exactly nine distinct clean rows and
+two physical dirty rows, and the rank-two restriction of
+\(U\) clears arbitrary reads on those two coordinates.
+
+Let \(x,y,z,q\) be the first four nonzero clean clocks in
+physical order, and \(H=X(X-x)(X-y)(X-z)\). Correct \(H(c)\)
+by a genuine \(U\) column to clear the two dirty prefix rows.
+The genuine grade-four input is zero before the read at
+\(q\); no assumption about the onset of the dirty rows is
+needed. Its primitive therefore reads zero on all four
+clean rows. The original grade-five discrepancy there is
+in the span of \(w,Cw,C^2w\), and \(w=-p/\Delta\) there.
+It follows that the determinant with rows
+\[
+ [\,p(r),\,r p(r),\,r^2p(r),\,
+       \Delta(r)(12r^5-15s_1r^4+20s_2r^3-30s_3r^2)\,],
+ \qquad r=x,y,z,q,
+\]
+vanishes, where \(s_1,s_2,s_3\) are the elementary symmetric
+functions of \(x,y,z\). The last column uses \(60JH\).
+This argument does not divide by \(p\) or require \(U=F_3\).
+
+In the monic degree-eight hull \(M=(X-t)q_7\), take the
+product over four-root subsets with fourth root designated.
+It is a symmetric polynomial of its roots: a relabeling
+changes each row-order sign four times for its subset.
+The [small exact replay](rank_two_core.py) evaluates it
+modulo 29 in the tensor quotient of the cubic and quartic
+factors of \(q_7\), checking the monic splitting and all
+280 determinants. The product is the constant \(7\ne0\).
+Thus the original product cannot vanish in either real
+orientation. This excludes the maximal dirty-supported
+rank-two core of this fixed suffix.
+
+With two uniform dirty labels \(F_3=dP_1(c)\) is already
+such a dirty-supported invariant space of rank two, so a
+maximal core of rank two is impossible. The same result
+applies at one dirty label whenever that maximal rank-two
+core is physically dirty-supported. No other core or
+unrestricted stage bound is settled here.
+
+Run the [shared exact probe](rank_two_core.py) with
+`python3 -B rank_two_core.py`. It reuses the fixed suffix and
+does not construct another tableau.

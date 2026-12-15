@@ -2165,8 +2165,8 @@ transferred.
 Keep §14 and take \(r=4\), writing \(f=u_0+R(C)w\) as in §11.
 Then exactly two stages are raw. This is a written exclusion, with
 [exact arithmetic replay](reflected_weight_mod13.py), for the dirty
-latest raw pole under §14, not a new Lean certificate. The two-raw
-case remains open here and the unrestricted real ERK12 interval
+latest raw pole under §14, not a new Lean certificate. Section 20 below excludes the
+two-raw case as well. The unrestricted real ERK12 interval
 remains **19–20**.
 
 ### Count the raw stages
@@ -2293,3 +2293,148 @@ and verifies they retain degree twelve with constant gcd. Their
 characteristic-zero resultant is therefore nonzero. This excludes
 three raws. Since \(\sigma\) requires two, exactly two remain.
 The same finite transfer as §14 applies to ordered fields.
+
+## 20. At head length four the two raw stages are impossible as well
+
+Under §14, the head cannot have length four. The key is to recover
+the two grade-four clock marks used in §9 without assuming that the
+grade-three quotient has dimension two. We then show that its cubic
+fit descends to a quadratic fit for the head generator. This is a
+written exclusion, not a new Lean certificate or an unrestricted
+stage bound.
+
+### Recover the grade-four marks
+
+Suppose \(r=4\). By §§4–5, 8, 14 and 19 the raw slots are precisely
+the two \(\sigma\)-supported peers. The defect \(d=Ac-c^2/2\) is
+constant nonzero on them and zero elsewhere. Row 2 cannot duplicate
+row 1 by the width-eighteen exclusion, so \(\theta=c_2\ne0\)
+and \(d_2=-\theta^2/2\). Hence the raw indices are 2 and
+\(p\in\{16,17\}\). Write
+\[
+ F_5=\mathbb R d+wP_3(C),\qquad Bw=\alpha h+\tau\sigma,\quad
+ \alpha\ne0 .
+\]
+The two raw values of \(w\) agree since \(\sigma w=0\);
+subtract a multiple of \(d\) so both are zero. Raw \(h\)-pools
+vanish. The eleven nonzero \(h\)-pools therefore supply eleven
+distinct living clocks with \(w_i\ne0\). On living slots,
+\(w_i=0\) exactly when \(h_i=0\); call these slots silent.
+They include 1 and 19 by the origin anchor and strictness, respectively.
+
+Multiplication by \(C\) sends \(F_4\) into \(F_5\), so
+\(F_4\subseteq\mathbb R d+wP_2(C)\) by comparison on the eleven
+clocks. Two marks likewise put \(F_3\) in \(\mathbb R d+wP_1(C)\).
+Set \(u=Ad\), \(t=c_3\). Since \(d_3=0\), we have
+\(A_{32}=t^2/(2\theta)\); \(t=0\) would duplicate the origin.
+Thus \(u_3=-\theta t^2/4\ne0\), while \(u_2=u_p=0\) by strictness
+and \(\sigma u=0\). By §9, \(F_3=\langle d,u\rangle\).
+The nonzero affine multiplier of \(u\) in the head makes
+\(d,u,Cu\) independent.
+
+If \(f_4=3\), then \(F_4=\langle d,u,Cu\rangle\).
+These are exactly the forward premises of the
+[first-five calculation, §§1–2](../erk12-nineteen-nonneutral-four-three-first-six/README.md#1-the-actual-primitive-inlet-and-physical-fourth-row),
+with its \(w\) replaced by our \(u\). Indeed
+\(Ac^2-c^3/3\in F_3\), \(Ac^3-c^4/4\in F_4\), and
+\(Au\in F_4\) has form \(\lambda(C-tI)u\) by reading rows 2
+and 3. The two primitive coefficients along \(d\) are fixed by row 2,
+and \(d\) vanishes on rows 3–5. The calculation gives
+\(c_4=c_5=2t\) and \(A_{54}u_4\ne0\). But
+\(v=A((C-tI)u)\in F_5\) has \(v_4=0\) and
+\(v_5=tA_{54}u_4\ne0\). Hence \(u,v\) give rank two on
+rows 4 and 5, whereas \(\mathbb R d+wP_3(C)\) gives rank at most
+one there. Consequently
+\[
+                    F_4=\mathbb R d+wP_2(C).
+\]
+
+### The eleven pools force a quadratic fit
+
+Take the adjusted \(f\in F_3\) of §8. In forward clocks,
+\(f=\gamma d+R(C)w\), with \(R\ne0\) of degree at most one.
+We have \(h\odot f=h\varphi(C)\), \(0\ne\varphi\in P_3\).
+Thus \(R(c_i)w_i=\varphi(c_i)\) on every living \(h\)-active
+slot, and \(f_i=\varphi(c_i)\) at both raw slots.
+
+First there are at least five silent slots. Indeed the quadrature
+for \(\varphi\) through degree eight, obtained by subtracting the
+pure \(f\)-moments, uses only silent slots. By the
+[clean-slot bound](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting)
+it has at least three effective clocks, with neither endpoint
+effective in case of three. Since both literal endpoints are silent,
+at most four silent slots would force four distinct effective clocks
+including both endpoints. Their hull times \(P_4\) then gives the
+monic \(D_5/132\) after multiplying by \(\varphi\) and dividing by
+\(X(X-1)\), as in that bound. At the first nonzero silent receiver,
+\(C(\varphi(c)-f)\) is a true grade-four input vanishing on
+all predecessors, including the raws. Its advance is exact there
+since \(F_5\) vanishes there. The mod-5 quartic primitive veto
+applies. Thus there are eleven or twelve living \(h\)-active slots.
+In particular no living \(h\)-active clock can have zero pool
+(that would cost two extra slots), and at most two such slots
+can share any clock.
+
+The row \(h\) kills \(P_9(c)\), by §4. Its eleven nonzero
+pools cannot also kill \(c^{10}\), by Vandermonde. If \(R\) is
+nonconstant and does not divide \(\varphi\), it has no root at
+any of the eleven clocks. Since \(hw=0\) and the raw \(w\)-reads
+are zero, dividing \(\varphi\) by \(R\) would make the eleven
+pools kill \(1/R\) as well as \(P_9\). This is impossible:
+multiplying \(P_9+\langle 1/R\rangle\) by \(R\) gives \(P_{10}\).
+If \(R\) is constant, then
+\[
+          0=(hC^3)(C^4w)=hC^7w
+\]
+because \(hC^3\in W\) and \(C^4w\in F_6\). A nonzero cubic
+coefficient in \(\varphi/R\) would contradict \(h c^{10}\ne0\).
+We conclude that \(\varphi=Ra\) with \(0\ne a\in P_2\).
+
+Only the possible root of \(R\) could still have living active
+slots with \(w_i\ne a(c_i)\). Denote the living active slots
+there by \(T\). We have
+\[
+       \sum_{i\in T} h_i(w_i-a(c_i))=0,\qquad
+       \sum_{i\in T} h_i(w_i-a(c_i))w_i=0 .
+\]
+Indeed \(h\) kills \(w,a(c),a(c)\odot w,w^2\): the last is
+in \(E_8\) since \(w\in F_4\), and §4 gives \(hE_9=0\).
+The two raw contributions cancel since both have \(w_i=0\) and
+their \(h\)-pool vanishes. If the two possible \(w\)-values
+are distinct, the two equations separate them. If there is only
+one value, its nonzero pool forces the fit. Finally add a multiple
+of \(d\) to \(w\) to fit \(a\) at the two raw slots too.
+
+### Apply the two-raw calculation of §9
+
+The difference \(g=a(c)-w\) is supported on the silent slots.
+There are five or six of them including both endpoints, and they
+integrate \(aQ\) for every \(Q\in P_9\): \(Bw=\alpha h+\tau\sigma\)
+kills \(P_9(c)\). The inputs \(Cg,C^2g\) have genuine grade
+at most four with scalar models \(Xa,X^2a\), and their advances
+are exact at every silent receiver since \(F_5\) vanishes there.
+These are the premises needed in the two-raw argument of §9.
+
+For clarity, fewer than four effective clocks are impossible by
+testing the quadrature against \(a H^2\), where \(H\) is their
+hull. Four effective clocks exclude both endpoints by the signed
+endpoint test of the clean-slot bound;
+each would then occupy its sole slot and be a root of \(a\),
+so the integral of \(a H^2\) has strict sign, while the test
+\(Q=H^2\) gives zero. At five effective clocks
+either both endpoints are effective or the omitted one is a sole
+slot and a root of \(a\). Hence the hull times \(a\) again gives
+\(D_5/132\) after removing the endpoint factors. At the first physical slot
+of nonzero effective clock \(C^2g\) clears every predecessor:
+an extra slot, if present, either has zero \(g_i\) or repeats
+an effective clock. This gives the quartic veto again, without
+requiring the eleven active clocks to occupy exactly eleven slots.
+
+The remaining six silent slots are distinct and effective.
+As in §9, the first two nonzero ones \(x,y\) in physical order
+give, after monic normalization,
+\(a(X)=X^2-6xX/5+3x^2/10\) and \(y=3x/4\).
+The hull times \(P_3\) contradicts the two coprime minors for
+\(\epsilon=1\) in the [same exact replay](two_weights_mod13.py).
+This excludes \(r=4\) under §14. The ordered-field transfer of
+§14 applies unchanged.

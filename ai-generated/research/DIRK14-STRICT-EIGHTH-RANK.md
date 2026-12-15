@@ -1328,3 +1328,13 @@ above rules out equality. The same rank ingress gives
 fails. These force \(f_6=5\) and \(C(2)\). The conclusion remains
 limited to real width 20, ordinary order fourteen, and
 \(b_{20}\ne0,c_{20}=1\). It is written, not Lean-verified.
+
+## A width-free cut at a one-dimensional seventh advance
+
+The [shared primitive-advance lemma](DIRK14-PRIMITIVE-CORE.md)
+gives a separate route that needs neither a zero first row nor
+\(C(2)\). For an ordinary order-fourteen lower-triangular tableau
+over any characteristic-zero field with \(f_7=f_6+1\), the scalar
+split at grade seven is direct; if \(b_s\ne0,c_s=1\), the terminal
+axis is not in \(E_7\). Neither statement assumes width 20. This
+does not exclude a two-dimensional seventh advance.

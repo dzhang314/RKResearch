@@ -37,6 +37,11 @@ instead uses the codimension of the pairing: two opposite descendants
 annihilate the supported forward descendants, forcing their scalar span
 to contain a fixed Jacobi polynomial. This gives a field-level obstruction
 without imposing positivity or a specific clock count.
+The [shared finite pairing](research/DIRK-MATCHED-FINITE-BANK.md) shows that
+single-primitive tests span every paid primitive-word test at a fixed
+shift. It also identifies the limit of this argument: the same scalar
+conditions admit proper grade-five/grade-six contacts, without providing
+a numerical tableau.
 
 ## 2. How many clock directions linear tests distinguish
 

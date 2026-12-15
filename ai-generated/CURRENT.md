@@ -15,7 +15,10 @@ was independently audited, with an exact determinant replay. The same inputs now
 clock-local sixth spill when the literal opposite pair persists, in both
 the [nonsingular](research/erk12-nineteen-aligned-earlier-localized-reconstruction/LOCAL-SPILL-TWO-ACTIVE.md)
 and [singular](research/erk12-nineteen-aligned-earlier-localized-reconstruction/LOCAL-SPILL-SILENT-COMPRESSION.md)
-raw Gram cases.
+raw Gram cases. The [shared two-head ingress](research/erk12-nineteen-aligned-earlier-localized-reconstruction/TWO-HEAD-LIVING-ORIGIN.md)
+now removes the literal-pair and separate missing-label assumptions
+in the stated living-origin aligned chart, with or without one local
+spill. It reuses the earlier exact determinant and spill proofs.
 
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior

@@ -1471,3 +1471,8 @@ and if both come last then clock \(1\) must occupy one of the first
 four. Thus the sparse actual-proportional weak-mean chart is
 excluded under its fixed-head hypotheses. This is not an unrestricted
 sixteen-stage exclusion or Lean theorem.
+
+The [ordinary order-six counterexample](SDIRK16-NONSPARSE-LOW-ORDER-FIXTURE.md)
+shows that the lower ordinary order conditions do not force the reverse
+zero-mean hypothesis in the decoder-free architecture. It is not an
+order-ten tableau or an example satisfying the grouped reverse law.

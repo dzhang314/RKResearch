@@ -51,6 +51,53 @@ directions modulo the pure space. In particular
 At order fourteen and width twenty these ranks are
 \(f_6^+=f_6^-=5,\ f_7^+=f_7^-=7\).
 
+## The opposite high-grade spans are full even for words
+
+There is a stronger consequence than vanishing of the two
+actual low defects. For \(2\le j\le q-1\) put
+\[
+ M_j^\pm\coloneqq(E_{p-1-j}^{\mp})^\perp,\qquad
+ m_j^\pm\coloneqq\dim M_j^\pm .
+\]
+The word pairing gives \(F_j^\pm\subseteq M_j^\pm\), with
+equality at \(q-1\) by the two tight cuts. The same rank gains apply to these enlarged spaces. The inclusions
+\(M_j^\pm\subseteq M_{j+1}^\pm\) follow from the opposite filtration.
+For \(z\in M_j^\pm\), testing an advance of \(z\) against an
+opposite word of grade at most \(p-2-j\) moves the advance onto
+that word. The opposite clock on the other side is its complement,
+so this still has grade at most \(p-1-j\). Thus both advances carry
+\(M_j^\pm\) into \(M_{j+1}^\pm\). The spaces also contain the
+primitive discrepancies in \(F_j^\pm\), and the opposite scalar
+powers give \(SY^i M_j^\pm=0\) for \(i+j\le p-1\). These are the
+inputs to the [early interpolation](DIRK-EARLY-GAINS.md) and
+[later rank steps](DIRK-LINEAR-WORD-BOUND.md#one-rank-step-with-no-physical-endpoint-assumption).
+
+Counting from grade three, separately in either direction, yields
+\[
+ r_{q-1}=m_{q-1}\ge m_3+r_{q-1}-1,\qquad m_3\ge m_2+1 .
+\]
+For a cutoff at five this uses strict growth, at six the
+sixth surplus, and at seven or higher the seventh surplus
+followed by the individual gains. Hence \(m_2=0,\ m_3=1\).
+Since \(f_3\ge1\), in fact \(M_3=F_3\). Equivalently
+\[
+ E_{p-3}^\pm=\mathbb F^s,\qquad
+ E_{p-4}^\pm=(F_3^\mp)^\perp .
+\]
+For ordinary rooted order the same forward conclusions hold
+for the larger rooted spans: they contain the word spans and
+are still annihilated by the reflected word defects in range.
+
+In particular at order fourteen and width twenty, **both** word
+directions, and also the forward rooted direction when assumed,
+have
+\[
+  (\dim E_6,\dim E_7,\dim E_{10},\dim E_{11})=(12,15,19,20).
+\]
+The case \(\dim E_{11}=19\) is therefore excluded outright, without
+any assumption that a particular quadratic defect spans its
+annihilator. This does not exclude width twenty itself.
+
 ## The forced profiles and one unpaid pairing
 
 Define the shifted Jacobi polynomial by

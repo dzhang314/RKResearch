@@ -277,6 +277,34 @@ This excludes the fitted-slot equality under precisely the
 clean origin and actual receiver conditions, without reducing
 the tableau itself modulo 5.
 
+### A reverse primitive for a weighted row
+
+For ordinary rooted order \(p\) over a commutative unital ring,
+write \(b\) as a row and \(Y=I-C\). Suppose a row \(\rho\) and
+a polynomial \(u\) of degree at most \(d\) satisfy
+\((\rho-bu(Y))E_{p-1-d}=0\). For \(\deg Q\le k\),
+\[
+   \big(\rho Q(Y)A-bJ[Qu](Y)\big)E_j=0
+   \qquad (j+d+k+2\le p).                         \tag{R}
+\]
+Indeed \(Q(Y)AE_j\subseteq E_{j+k+1}\), so we may replace
+\(\rho\) by \(bu(Y)\). For each monomial \(X^n\) of \(Qu\)
+we need \(((n+1)bY^nA-bY^{n+1})E_j=0\), since \(j+n+2\le p\).
+This is [`reflectedStageRow_treeSpace`](lean/RKCert/ReviewedNative/ReflectedMoments.lean).
+The tall tree makes \(p!\), hence every \(n+1\) here, a unit.
+The monomial identity is formalized; (R) is a written consequence.
+
+In particular take \(\rho_i=b_i g_i\) if
+\(\mathbf g-\varphi(\mathbf c)\in F_d\) and \(u(X)=\varphi(1-X)\)
+has degree at most \(d\). The premise follows by multiplying
+each normalized difference by a tree column (rooted sum);
+the two resulting terms have equal elementary weights after scaling.
+For a strictly lower triangular \(A\), if \(\mathbf e_i\in E_j\)
+and \(\rho_l Q(1-c_l)=0\) for all \(l>i\), (R) gives
+\(b_iJ[Qu](1-c_i)=0\). This uses only the support of the row.
+A zero \(b_l\) need not remove input coordinate \(l\) from
+\(\rho Q(Y)A\).
+
 ### A terminal pairing fixes a two-clock Lobatto lift
 
 Assume real order \(2m\), \(m\ge2\), a zero first row, and a

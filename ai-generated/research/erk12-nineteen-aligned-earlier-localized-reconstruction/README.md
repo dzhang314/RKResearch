@@ -1962,22 +1962,18 @@ For \(Q\in P_k\), \(k=1,2,3\), form the row
  (b\odot g)\,Q(Y)A - b\,J[Qu](Y),
  \qquad Y=I-C,\qquad J[P](t)=\int_0^tP(v)\,dv .
 \]
-It kills \(E_{7-k}\): for a column with scalar model \(p\)
-the two exact integrals coincide by reversing the order of
-integration on \(0\le v\le t\le1\). Both cost at most
-\(3+k+1+7-k=11\). Its terminal entry is zero by strictness.
-For \(k=1\) it therefore vanishes at the effective axes directly.
-For \(k=2,3\), test against \(Y^jg\) for \(0\le j\le4-k\).
-At \(k=2\), \(R_Q\) kills \(E_5\) and hence the raw
-part of \(g\), which belongs to \(U\subset F_5\). The four
-ratios \((R_Q)_i/b_i\) on the nonterminal slots therefore
-satisfy three homogeneous Vandermonde equations with nonzero
-weights \(b_i u(s_i)\). At \(k=3\), the two analogous
-equations still contain the term \(R_Q(Y^j g_{\mathrm{raw}})\)
-unless it can independently be shown to vanish. The paid
-annihilator is \(E_4\); membership of \(g_{\mathrm{raw}}\)
-in \(F_5\) does not justify omitting that term. If the two raw
-terms vanish, the \(k=3\) nullity is two.
+By the [reverse primitive (R)](../../PROOF-CORE.md#a-reverse-primitive-for-a-weighted-row)
+with \(d=3\), it kills \(E_{7-k}\). Its terminal entry is zero
+by strictness. For \(k=1\) it vanishes at the effective axes.
+For \(k=2\), test against \(Y^jg\) for \(0\le j\le2\).
+The row \(R_Q\) kills \(E_5\) and hence the raw
+part of every such input: \(g_{\rm raw}\in U\subset F_5\)
+by the adjusted fit and \(\sigma g=0\), and \(U\) is
+clock-invariant. The four ratios \((R_Q)_i/b_i\) on
+the nonterminal slots therefore satisfy three homogeneous
+Vandermonde equations with nonzero weights \(b_i u(s_i)\).
+At \(k=3\) the guaranteed annihilator is only \(E_4\);
+we must retain the raw contribution.
 
 Put \(F=XD_5\) as in §13. The values
 \[
@@ -1989,24 +1985,50 @@ solve the three equations for \(k=2\). Indeed (17.1) pays
 moments, here with \(P=X^j u\). The correction is at the
 **literal origin**, which has reflected clock one. If any of
 \(F(x),F(y),F(z)\) is nonzero, \(v\) has all four entries
-nonzero by Vandermonde. Thus \(v\) spans the first nullspace
-and, conditional on the raw terms vanishing, \(v,s v\) span the second.
-
-For \(Q=X,X(X-x),X(X-x)(X-y)\) the first term of \(R_Q\)
-vanishes respectively at the first one, two, three interior
-receivers, since the marks clear all physically later effective
-slots. The first two equalities below are proved; the third requires
-the raw terms just identified to vanish.
+nonzero by Vandermonde. Thus \(v\) spans the nullspace at \(k=2\).
+For \(Q=X,X(X-x)\),
+the first term of \(R_Q\) vanishes respectively at the first
+one and two interior receivers, by strictness. Hence
 \[
  J[Xu](x)=0,\qquad
- \frac{J[X(X-x)u]}F\ \text{is constant on }x,y,\qquad
- \frac{J[X(X-x)(X-y)u]}F\ \text{is affine on }x,y,z .
+ \frac{J[X(X-x)u]}F\ \text{is constant on }x,y .
 \]
+
+Take \(Q=X(X-x)(X-y)\) and index the five contributing stages
+by reflected clock. Since \(Cg\in E_4\), \(R_Q Cg=0\) gives
+\[
+ K\coloneqq J[Qu],\qquad
+ \sum_{t\in\{x,y,z\}} b_t u(t)(1-t)K(t)
+   =b_z u(z) Q(z)\,J[X\varphi](1-z).                  \tag{17.2}
+\]
+Indeed only \(z\) and the literal origin survive to the left
+of \(A\). The origin row is zero and \(ACg\) is exact at \(z\)
+since \(F_5\) vanishes there. The weights on the left annihilate
+\(F,XF\) by the same three moments. These columns have rank two,
+so \(K/F\) is affine on \(x,y,z\) **if and only if** the
+forward primitive on the right vanishes.
+
+The [exact scalar diagnostic](rk17cert.py) shows why the first
+two conditions and (17.1) alone do not suffice. For a monic cubic
+\(u\) and \(H=X(X-x)(X-y)(X-z)(X-1)\), it imposes
+\(\int_0^1 HuX^j=0\) for \(0\le j\le3\) and the first two
+conditions. Polynomial division by \(H\) and interpolation give
+(17.1). With these six polynomial equations \(G=0\), the map
+\(w\mapsto w-DG(m)^{-1}G(w)\) on the sup-norm box of radius
+\(10^{-24}\) about the listed rational center \(m\) has
+Lipschitz bound \(7\cdot10^{-10}\) and center displacement below
+\(5\cdot10^{-17}\) radii. Thus a root exists. All five weights,
+the values of \(u\) there and the three interior \(F\)-values
+are nonzero, and \(2.34\cdot10^{-8}<\det[F,XF,K]_{x,y,z}<2.36\cdot10^{-8}\).
+This is not an RK tableau. Run `python rk17cert.py` with
+SymPy and assertions enabled.
+
 By (17.1), \(u(X)(X-x)(X-y)(X-z)\) is orthogonal to \(P_3\)
-for \(X(1-X)\). These are exactly the scalar hypotheses of the
+for \(X(1-X)\). Together with the first two conditions, this gives
+the scalar hypotheses of the
 affine exclusion in §14 (a constant is impossible), the nonzero
 pencil-parameter quadratic exclusion in §12. The nondegenerate
-cubic exclusion in §13 would additionally require the third equality,
+cubic exclusion in §13 would additionally require the affine condition,
 which is not established here. The common-factor cases needing only
 the first two reads are unaffected.
 
@@ -2059,9 +2081,8 @@ Put \(q(X)=\psi(1-X)\). For \(k=1,2\) and \(i\in S\),
 \[
             (\rho Y^k A)_i=b_i J[X^k q](s_i).
 \]
-Indeed \(\rho\) has backward grade two and model \(\psi\):
-the \(h\)-term is a genuine zero-model row. The same integral
-identity costs \(2+k+1+6\le11\). The extra origin row contributes
+This is (R) with \(d=2\), since \(h E_9=0\) and
+\(2+k+1+6\le11\). The extra origin row contributes
 nothing by strictness, and the \(\sigma\)-part nothing since it
 is localized and \(\sigma A\in W\).
 
@@ -2105,36 +2126,20 @@ Now let there be four effective clocks. Every endpoint omitted
 from the effective set must be a root of \(\varphi\): otherwise
 the corresponding literal stage contributes as above, and canceling
 its contribution requires two additional slots. Thus in reflected
-clocks \(H_4u\) contains \(X(1-X)\), whether or not either endpoint
-is effective. The \(H_4P_4\) tests cost only \(4+4=8\) on top of
-the grade-three \(g\). They show that the nonzero quotient
-\[
-                  \frac{H_4(X)u(X)}{X(1-X)}
-\]
-is orthogonal to \(P_4\) for \(X(1-X)\,dX\). Its degree is at
-most five, so the quotient is proportional to \(D_5\), and
-\(u\) is cubic. Normalize \(u\) to be monic.
+clocks \(H_4u\) contains \(X(1-X)\). Testing the four-clock
+version of (17.1) on \(H_4P_4\) makes the quotient
+orthogonal to \(P_4\) for \(X(1-X)\,dX\). It has degree at
+most five, hence is proportional to \(D_5\) and \(u\) is cubic.
 
-Any clock with an actual nonzero contribution but zero pooled
-contribution needs at least two further slots beyond the four
-effective ones. Hence every contributing slot is at an effective
-clock, even if that clock occurs more than once. Choose the first
-contributing slot of nonzero reflected clock \(t\) in **reverse
-physical order**. Such a slot exists because the four effective
-clocks are distinct. In the row \(R_X\) from §17 the first term
-vanishes at this slot: any later physical contributing rows have
-reflected clock zero, killed by the mark. The entire row vanishes
-at this slot since its axis is in \(E_6\). As its weight is
-nonzero, this gives \(J[Xu](t)=0\).
-
-All roots of \(u\) are among \(0,1\) and the roots of \(D_5\), hence
-integral at an extending place above 5. The nonzero effective
-clock \(t\) is either 1 or a root of \(D_5\), so it is a unit
-there. The coefficient of \(X^4\) in \(Xu\) is one, and its
-lower coefficients are integral. Multiplying the primitive
-equation by 5 and reducing gives \(t^5=0\), a contradiction.
-A repeated endpoint, or the fifth slot being otherwise
-unused by the quadrature, does not change the argument.
+Every contributing slot is at an effective clock: cancellation
+elsewhere would need two slots beyond the four. Take the last
+physical contributing slot with nonzero reflected clock \(t\).
+Its axis lies in \(E_6\), so (R) with \(d=3,Q=X\) gives
+\(J[Xu](t)=0\) since its weight is nonzero. Normalize \(u\)
+to be monic. Its roots are among \(0,1\) and the roots of
+\(D_5\), hence integral above 5, and \(t\) is a unit there.
+Multiplying the primitive by 5 and reducing gives the
+contradiction \(t^5=0\).
 
 With §16, this leaves only the unresolved five-effective case
 described in §17 at \(r=3\). To see that these are all ranks,

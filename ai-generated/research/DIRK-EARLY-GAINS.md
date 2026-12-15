@@ -345,7 +345,11 @@ singularity of the displayed minor as hypotheses.
 The [native forward-word minor lemma](../lean/RKCert/ReviewedNative/Chronological/DIRKWordSixMinor.lean)
 derives that singularity from the two-grade dimension cap and
 the existing six-column chronological compression. The compressed
-recurrences and zero-pattern exclusions are separate.
+zero-pattern exclusions are separate. The
+[native common-exit lemma](../lean/RKCert/ReviewedNative/Chronological/DIRKWordSixExit.lean)
+uses the same chronological compression and the one-dimensional exit cap
+to derive both recurrences through the seventh output, the centered
+primitive identity, and the later zero-clock guard.
 
 ## Count
 

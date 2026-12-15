@@ -56,6 +56,44 @@ theorem HasWeightedACWordOrder.clock_probe
     rw [same, ← show (u.order : ℕ)+a = (t.order : ℕ)+(a+1) by omega]
     exact ih (ACWordTree.clock ht) (by omega)
 
+private theorem wordBetaDen_head (m n : ℕ) :
+    wordBetaDen R (m+1) n = (n : R) * wordBetaDen R m (n+1) := by
+  simpa only [wordBetaDen, Nat.ascFactorial_succ, Nat.cast_mul, Nat.succ_eq_add_one] using
+    congrArg (fun z : ℕ => (z : R)) (Nat.succ_ascFactorial n (m+1)).symm
+
+/-- One actual transpose tap spends one paid word size and raises the
+weight shift by one. This is the cleared unary wrap, even over a semiring. -/
+theorem HasWeightedACWordOrder.transpose_step
+    (ho : HasWeightedACWordOrder m (r+1) A b) :
+    HasWeightedACWordOrder (m+1) r A (mat A.transpose b) := by
+  intro t ht pay
+  have eo : ((.leaf ◂ t).order : ℕ) = (t.order : ℕ)+1 := by
+    simp only [order, PNat.add_coe, PNat.one_coe, Nat.add_comm]
+  have raw := ho (.leaf ◂ t) (ACWordTree.primitive ht) (by rw [eo]; omega)
+  rw [eo, normTree_unary, map_smul, smul_eq_mul] at raw
+  have dual : row (mat A.transpose b) (normTree A t) =
+      row b (mat A (normTree A t)) := by
+    rw [row_apply, row_apply, mat_apply, mat_apply, Matrix.dotProduct_mulVec,
+      Matrix.mulVec_transpose]
+  rw [wordBetaDen_head, dual]
+  rw [mul_assoc, mul_left_comm]
+  exact raw
+
+/-- Every actual transpose power preserves the combined shift/size budget. -/
+theorem HasWeightedACWordOrder.transpose_pow {k : ℕ}
+    (ho : HasWeightedACWordOrder m (r+k) A b) :
+    HasWeightedACWordOrder (m+k) r A ((mat A.transpose ^ k) b) := by
+  induction k generalizing r with
+  | zero =>
+    rw [pow_zero]
+    exact ho
+  | succ k ih =>
+    have smaller : HasWeightedACWordOrder m ((r+1)+k) A b := by
+      rwa [show (r+1)+k = r+(k+1) by omega]
+    rw [pow_succ']
+    change HasWeightedACWordOrder (m+(k+1)) r A (mat A.transpose ((mat A.transpose ^ k) b))
+    simpa only [Nat.add_assoc] using (ih smaller).transpose_step
+
 end Cleared
 
 section Reflected
@@ -66,11 +104,6 @@ variable {ι R : Type*} [Fintype ι] [CommRing R]
 private theorem wordBetaDen_tail (m n : ℕ) :
     wordBetaDen R (m+1) n = ((n+m+1 : ℕ) : R) * wordBetaDen R m n := by
   simp only [wordBetaDen, Nat.ascFactorial_succ, Nat.cast_mul, Nat.add_assoc]
-
-private theorem wordBetaDen_head (m n : ℕ) :
-    wordBetaDen R (m+1) n = (n : R) * wordBetaDen R m (n+1) := by
-  simpa only [wordBetaDen, Nat.ascFactorial_succ, Nat.cast_mul, Nat.succ_eq_add_one] using
-    congrArg (fun z : ℕ => (z : R)) (Nat.succ_ascFactorial n (m+1)).symm
 
 /-- The reflected shift works on admitted word columns with no divisions. -/
 theorem HasWeightedACWordOrder.reflected_probe

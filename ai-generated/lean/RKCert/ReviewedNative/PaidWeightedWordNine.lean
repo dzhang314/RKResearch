@@ -292,4 +292,65 @@ theorem HasWeightedACWordOrder.last_position_at_least_twelve
   apply weightedNineAtLast pref paid pay (prefix_strict_lower strict hk)
   simpa only [Function.comp_apply, last_i] using last.live
 
+-- Each genuine transpose hop advances the last possible nonzero input
+-- by at least one slot toward the origin.
+private theorem transposePow_zero_beyond
+    (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s} (last : LastActive b t)
+    (k : ℕ) {i : Fin s} (after : t.val < i.val+k) :
+    ((mat A.transpose ^ k) b) i = 0 := by
+  induction k generalizing i with
+  | zero =>
+    rw [pow_zero]
+    change b i = 0
+    exact last.after i (by change t.val < i.val; omega)
+  | succ k ih =>
+    rw [pow_succ']
+    change mat A.transpose ((mat A.transpose ^ k) b) i = 0
+    refine causal_transpose strict i _ ?_
+    intro j hj
+    have ij : i.val < j.val := Fin.rev_lt_rev.mp (show j.rev < i.rev from hj)
+    exact ih (by omega)
+
+/-- Weighted word order through size `r ≥ 9` needs `r+3` physical
+positions through the last live output. Spend `r-9` levels as actual
+transpose taps, then apply the fixed size-nine count. -/
+theorem HasWeightedACWordOrder.last_position_at_least_size_add_three
+    (ho : HasWeightedACWordOrder m r A b) (paid : IsUnit ((m+r).factorial : K))
+    (pay : 9 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
+    (last : LastActive b t) : r+3 ≤ t.val+1 := by
+  let k := r-9
+  have len : 9+k = r := by dsimp [k]; omega
+  let v := (mat A.transpose ^ k) b
+  have base : HasWeightedACWordOrder m (9+k) A b := by rwa [len]
+  have tap : HasWeightedACWordOrder (m+k) 9 A v := base.transpose_pow
+  have p9 : IsUnit ((m+k+9).factorial : K) := by
+    rwa [show m+k+9 = m+r by omega]
+  -- The shifted leaf read normalizes the tap to a quadrature of size one.
+  let d := wordBetaDen K (m+k) 1
+  have mass : d * row v 1 = 1 := by
+    simpa only [d, order, PNat.one_coe, normTree_leaf] using
+      tap .leaf ACWordTree.leaf (by decide)
+  have dn := (IsUnit.of_mul_eq_one _ mass).ne_zero
+  have quad : HasQuadratureOrder 1 (d • v) (nodes A) := by
+    intro j hj
+    have hz : j = 0 := by omega
+    subst j
+    change ((1 : ℕ) : K) * ((d • v) ⬝ᵥ (nodes A)^0) = 1
+    rw [Nat.cast_one, one_mul, pow_zero, smul_dotProduct, smul_eq_mul, ← row_apply]
+    exact mass
+  obtain ⟨u, live⟩ := exists_lastActive_of_quadrature (A := A) quad (by decide)
+  have lastTap : LastActive v u := by
+    constructor
+    · intro e
+      apply live.live
+      change d * v u = 0
+      rw [e, mul_zero]
+    · intro i hi
+      exact (mul_eq_zero.mp (show d * v i = 0 from live.after i hi)).resolve_left dn
+  have short := tap.last_position_at_least_twelve p9 (by decide) strict lastTap
+  have support : u.val+k ≤ t.val := by
+    by_contra bad
+    exact lastTap.live (transposePow_zero_beyond strict last k (by omega))
+  omega
+
 end RKResearch.Certified.Graded

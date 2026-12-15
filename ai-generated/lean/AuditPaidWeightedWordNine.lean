@@ -24,3 +24,40 @@ end
 
 #check @HasWeightedACWordOrder.last_position_at_least_twelve
 #print axioms HasWeightedACWordOrder.last_position_at_least_twelve
+
+section Shift
+
+variable {ι R : Type*} [Fintype ι] [CommSemiring R]
+variable {A : Matrix ι ι R} {b : ι → R}
+
+-- Actual transpose weights and no field, division, or ordinary-order premise.
+example (h : HasWeightedACWordOrder 2 6 A b) :
+    HasWeightedACWordOrder 3 5 A (mat A.transpose b) := h.transpose_step
+
+example (h : HasWeightedACWordOrder 2 7 A b) :
+    HasWeightedACWordOrder 4 5 A ((mat A.transpose ^ 2) b) := h.transpose_pow (r := 5) (k := 2)
+
+end Shift
+
+section Physical
+
+variable {K : Type*} [Field K] {s m : ℕ}
+variable {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} {t : Fin s}
+variable (strict : ∀ i j, i ≤ j → A i j = 0) (last : LastActive b t)
+
+example (h : HasWeightedACWordOrder m 10 A b) (paid : IsUnit ((m+10).factorial : K)) :
+    13 ≤ t.val+1 :=
+  h.last_position_at_least_size_add_three paid (by decide) strict last
+
+example (h : HasWeightedACWordOrder m 11 A b) (paid : IsUnit ((m+11).factorial : K)) :
+    14 ≤ t.val+1 :=
+  h.last_position_at_least_size_add_three paid (by decide) strict last
+
+end Physical
+
+#check @HasWeightedACWordOrder.transpose_step
+#check @HasWeightedACWordOrder.transpose_pow
+#check @HasWeightedACWordOrder.last_position_at_least_size_add_three
+#print axioms HasWeightedACWordOrder.transpose_step
+#print axioms HasWeightedACWordOrder.transpose_pow
+#print axioms HasWeightedACWordOrder.last_position_at_least_size_add_three

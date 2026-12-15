@@ -22,8 +22,11 @@ regard to the pole clock or its coincidence with active
 \(h\). This handles the silent-h unit pole in this earlier
 localized case, not all unit or nonunit poles. It also
 bounds the position of the last actual \(\sigma\)-support
-in the remaining higher-advance cases. The unrestricted
-real interval remains **19–21**.
+in the remaining higher-advance cases. The [raw rank-three
+case](#4-a-neutral-peer-restriction-at-width-nineteen) has an exact
+ninth room and a further same-clock restriction. The [verified
+20-stage witness](../erk12-f9-offmesh-interleaved-repeat-twelve/README.md)
+leaves the unrestricted real interval **19–20**.
 
 Use actual grade equal to rooted size minus one.
 The [earlier-surplus normal form](../erk12-nineteen-aligned-earlier-surplus/README.md)
@@ -168,3 +171,48 @@ early surplus geometries remain open.
 checks the genuine cut, degree and surviving-label
 counts on stock Lean. All actual tableau and
 state-transfer deductions are written.
+
+## 4. A neutral-peer restriction at width nineteen
+
+Keep the localized form above, with actual \((f_5,f_6)=(5,7)\),
+\(\dim L_3=3\), and reflected pole \(\eta\ne0\) (clock different from
+\(1\)). If the last supported coordinate \(j\) of \(\sigma\) is raw
+(\(b_j=0\)), §3 gives \(h_j\ne0\) and \(\deg Q=2\).
+
+Anchored separation and the paid cap give \(W=L_5=\operatorname{Ann}(E_6)\).
+The accessory \(\sigma\) is independent even of \(hP_4\): with at least
+six active \(h\)-labels a degree-four multiplier cannot localize to the
+pole, and with exactly five, \(\sigma\in hP_4\) would make \(W=hP_4\)
+clock-invariant. Comparing successive clock marks therefore gives
+\[
+ \operatorname{Ann}\Bigl(\sum_{i=0}^k Y^i E_6\Bigr)
+       =hP_{3-k}+\mathbb R\sigma\qquad(0\le k\le3).
+\]
+At \(k=2\) the spread lies in \(E_8\), while the true \(L_3\) kills
+\(E_8\), so \(E_8=\operatorname{Ann}(L_3)\). At \(k=3\) any row
+annihilating \(E_9\) has form \(a h+t\sigma\) and its advance belongs
+to \(L_3\), because \(AE_8\subseteq E_9\). But \(hA\in L_3\) and the
+quadratic \(Q\) gives \(\sigma A\notin L_3\). Thus \(E_9=\ker h\).
+
+For the quadratic defect \(d=Ac-c^2/2\), the paid \(2+9\) pairing
+now gives \(b\odot d\in\mathbb Rh\); its raw read at \(j\) forces
+\(b\odot d=0\). Thus **every living stage is quadratically clean**.
+Also \(\sigma\odot d\in W\) since \(d\odot E_6\subseteq E_8\).
+The local row room of \(W\) at the pole is exactly \(\mathbb R\sigma\)
+(a degree-three multiplier on \(h\) would need at least four
+other roots), so \(d\) is constant on the support of \(\sigma\).
+
+If \((b_j,h_j)\) were in the span of the pairs \((b_i,h_i)\) from
+later physical peers of the same clock, choose the corresponding
+\(v=e_j-\sum_{i>j}a_i e_i\) with \(bv=hv=0\). Then \(v\in E_9\) and
+\(Yv=\eta v\). Put \(r=\sigma/\sigma_j\), so \(rv=1\) and \((Av)r\)
+is strict by the physical support through \(j\) of \(r\), and strictly
+later support of \(Av\). The [neutral clock-local context
+refund](../../PROOF-CORE.md#refund-a-strict-unit-column-by-paid-contexts)
+at true grade three lowers \(L_5\) below its allowed rank, whether or
+not any literal column is cleared. In particular no later same-clock
+raw peer can have nonzero \(h_i\), and all later living peers there
+must share the same \(h_i/b_i\). This does not force a later peer, or
+exclude the remaining localized chart. The exact \(E_8,E_9\) calculation
+and span veto also apply at a living latest support if \(\deg Q=2\) is
+earned independently; the zero defect on living stages used the raw read.

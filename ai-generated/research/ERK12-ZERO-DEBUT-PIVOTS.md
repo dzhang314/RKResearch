@@ -211,6 +211,44 @@ giving only scores \(1,u,\xi\) again. Thus \(Xg,h\) are
 independent modulo \(H\), and the genuine \(L_6S\) is exactly
 \(\langle e,f,g,Xg,h\rangle\) by its dimension cap five.
 
+### The next actual forward ranks
+
+The comparison already yields \(Xg\notin H\): at the first nonzero
+\(h\) read, \(g\ne0\) and \(\xi\ne v\), and the two independent
+score reads force any representation of \(Xg\) in \(H\) to be
+proportional to \(g\). Thus \(r\in W,\ rC\in W\) is equivalent
+to \(r\in L_4\), by the two clock relations for \(e,f\).
+Since \(E_7\) contains \(E_6+CE_6\) and is killed by \(L_4\),
+\[
+                     E_7=E_6+CE_6=\operatorname{Ann}(L_4).
+\]
+
+If \(r\) kills \(E_8\), it is in \(L_4\) and both \(rC,rA\)
+are in \(L_4\), by the two genuine \(E_7\)-marks. Write its
+projection as \(\alpha e+\beta f\). The clock test gives
+\(\alpha s+\beta t=0\); the advance test gives
+\(\alpha k+\beta l=0\), since the insertion term \(KAS_R\)
+lies in \(V_*\) and cannot affect the \(g\)-coefficient.
+These tests are independent: \(R_1,R_2\) above give
+\(k=u^2/2,\ l=u/2\). In a fresh debut the score vanishes
+at the first \(g\), and the two coefficients \(A,B_*\) of \(R_j\)
+are equal and nonzero at \(u^2-3u+1=0\). Thus
+\(s=-A(v-1),\,t=-A(v-u)\), and
+\(sl-tk=Au(u-1)(v-u-1)/2\ne0\) by the first-\(h\) read.
+At a scored repeat exactly one of \(s,t\) is zero, while
+both \(k,l\) are nonzero. Hence \(r\in K\); \(K\) already kills
+\(E_8\) by its true grade. This proves \(E_8=K^\perp\).
+
+Finally the nonzero \(z_1=z_2\) belongs to \(KAS_R\), and
+\(0\ne\ell_2\in K\) has \(\ell_2A\in K\). Thus
+\(k\mapsto kAS_R\) on \(K\) has kernel \(L_2=\mathbb R\ell_2\).
+It follows that \(E_8+AE_8=\operatorname{Ann}(L_2)\);
+the spread lies in \(E_9\), which \(L_2\) kills, so both agree.
+The original product tests at grades \(3+8=11\) and \(2+9=11\)
+now give \(BF_3\subset K\) and \(Bd\in L_2\), with
+\(Bv=(b_i v_i)_i\) and \(d=Ac-c^2/2\). This pays cubic silence
+before the donor and shifted words are constructed.
+
 ## Actual positions and the terminal lift
 
 The [suffix no-stall argument](erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#no-backward-rank-stall-on-a-physical-suffix-in-the-aligned-rank-five-chart)
@@ -320,12 +358,7 @@ The genuine \(D_1=MG-\zeta G\in E_7\) is zero through 13 and
 copied by \(S_R\). Its five paid tests \(b\zeta^jD_1=0\) for
 \(0\le j\le4\) cost at most \(7+4=11\), and kill every retained
 weighted clock pool. Thus \(bY^5D_1=0\), without a pointwise
-first-defect assumption. The genuine \(D=M\zeta G-\zeta^2G/2\in E_8\)
-has four zero shifted moments through grade eleven. It is nonzero:
-otherwise the actual strict \(\zeta^\dagger M\), using partial
-diagonal inverse \(\zeta^\dagger\), would have the nonzero vector
-\(\zeta G\) as eigenvector of eigenvalue \(1/2\), whereas it is
-nilpotent. The vector is nonzero since \(b\zeta G=bP/2\).
+first-defect assumption.
 
 Any invariant subspace of \(H\) lies in \(\langle e,f\rangle\):
 \(Xg\notin H\) by the independent two score reads and the unequal
@@ -337,29 +370,6 @@ of \(R_j\) are nonzero at \(u^2-3u+1=0\).
 Thus the maximal invariant \(K_{\max}\) of \(W\) is \(K\)
 at fresh \(v\) (including zero), and has one extra projected
 line at a scored repeat.
-
-For \(u_3\in F_3\) the three genuine rows \(Bu_3,(Bu_3)C,(Bu_3)C^2\)
-belong to \(W\). The [paid clock-growth rule](RK-CLOCK-POOL-QUOTIENT-ERK12.md#paid-defect-growth-in-the-clock-pool-quotient)
-makes these rows independent modulo \(K_{\max}\) unless \(Bu_3\)
-is in \(K_{\max}\): a first dependence would enlarge the maximal
-invariant space. At a scored repeat the quotient has rank two,
-so \(BF_3\subset K_{\max}\) immediately. At any fresh \(v\), the
-four paid moments of \(D\) kill all its retained weighted pools:
-\(D\) is zero through 13, and there are at most four remaining
-shifted clocks. The nonzero \(\bar b_{15},\bar b_{16}\) force
-\(D_{15}=D_{16}=0\). Thus the retained support is in 14,19
-(in 14 alone if \(v\ne0\)). Moreover \(D_{14}\ne0\), since
-\(D=S_R D_R\ne0,\ bD=0,\ \bar b_{19}=b_{19}\ne0\).
-The paid product is exactly
-\[
- 0=b(u_3\odot D)=((Bu_3)S_R)D_R
-                =D_{14}((Bu_3)S_R)_{14}.
-\]
-Here \((u_3)_{19}=0\) by the paid \(T\)-product, and this is
-not a product of shortened columns. The two marked rows stay in the
-same rank-two projected hyperplane, since \(S_R\) intertwines clocks
-and \(g_{14}\ne0\). The same growth rule therefore gives \(BF_3\subset
-K_{\max}\) for fresh \(v\) too.
 
 The restriction rank of \(W\) on 12–19 is five by the three retained
 reads and the two raw pivots. Thus the prefix 1–11 has \(E_6\)

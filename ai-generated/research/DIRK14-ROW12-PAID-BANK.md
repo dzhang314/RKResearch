@@ -187,3 +187,26 @@ It does not satisfy the first reflected seam: the third local site has
 clock zero and a nonzero weight, but its column in the fixture is zero.
 Nor does it realize the full lower-grade rooted spaces. It makes no
 claim about existence in this chart.
+
+## The nonpure row-twelve case has full reflected sixth rank
+
+Under the hypotheses of this note, \(r_6=9\). Indeed \(j=1\) is impossible here: the literal first row is zero, and \(h>2\) would make \(a_{21}=0,\ c_2=a_{22}\). The tight identity \(Ac=c^{\odot2}/2\) then makes row two zero as well. Its word reads agree with row one, contrary to full \(E_{11}^+\).
+
+Let \(P\) be the model of \(R\). The preceding endpoint argument gives \(e_j\in F_7^+\), so \(w,V\) have models \(G,JG\), and \(G,P\) both vanish at the literal origin. Suppose \(r_6\le8\). The formal reflected room \(T_6\) has dimension \(7+q_6-r_6=12-r_6\ge4\), and its members vanish at reflected zero by the literal terminal. Write its members in forward coordinates as \((1-x)q(x)\), with \(q\in\mathcal P_5\). Let \(K\subset\mathcal P_5\) be the orthogonal complement of these \(q\)'s for the weight \(x(1-x)\). Thus \(\dim K\le2\).
+
+Let \(D_6\) be monic of degree six, orthogonal to \(\mathcal P_5\) for the same weight. Pairing \(w,R,Cw,CR,V\) with the formal test room shows that \(G/x,P/x\) and the remainders of \(G,P,JG/x\) modulo \(D_6\) all lie in \(K\). Indeed these grade-seven columns are supported on the tail and annihilate \(H\), so that a scalar model \(Z\) satisfies \(\int_0^1 Z(x)(1-x)q(x)\,dx=0\); reducing \(Z/x\) modulo \(D_6\) preserves this test.
+
+If \(G/x,P/x\) are independent, they span \(K\), which is invariant under multiplication by \(x\) modulo \(D_6\). At the six simple interior roots of \(D_6\), this is a diagonal action with distinct eigenvalues, so \(K\) is supported on exactly two evaluation coordinates. At the other four roots both \(G\) and \(JG\) vanish, since \(JG/x\) has the same reads as its remainder there. Thus \(JG\) has four double roots despite degree at most seven. This is impossible, and \(P=\kappa G\). If \(\kappa=0\), set \(u=R\); otherwise set \(u=w-\kappa^{-1}R\). In either case \(u\) is supported on \(S\), pure through grade seven, and \(u_{12}\ne0\).
+
+There is no grade-five witness on the prefix through twelve, so choose a row \(v^{\mathsf T}\) supported there, with \(v_j=-1\), killing \(E_5^+\). Set
+\[
+                  A'=A+(a_{12,j}/u_{12})u v^{\mathsf T}.
+\]
+This is lower triangular, keeps the clocks, and clears column \(j\) through row twelve below its diagonal. In a marked-edge expansion, each surviving bottommost mark has child grade at least six, so every topmost marked branch uses at least seven vertices below its parent. Replace each such factor by its scalar child contraction times \(u\), inserted directly as a pointwise factor at the parent. Each term of \(u\) adds at most seven vertices when its root is merged with the parent. This does not increase total size, including when adjacent marked branches meet there, and its zero model makes the paid ordinary output vanish. Thus \(A'\) still has ordinary order fourteen. Either crop the unused stage or apply the stage-twelve cutoff to its now-later first receiver, a contradiction.
+
+The direct-parent edit alone works even when \(j=1\), whenever a supported seventh pure with nonzero row-twelve read and the no-grade-five-witness condition are given. The literal-origin guard above is what excludes \(j=1\) from the particular row-twelve cell in the first place. The rank-nine nonpure cell still remains; there is no unrestricted stage-bound improvement.
+
+The [exact retap example](dirk14-row12-direct-parent.py) pushes a
+zero-weight stage's first tap from row three to four in an order-four
+fixture, preserving all eight paid rooted outputs while changing two
+of order five. It is a check of the edit, not an order-fourteen tableau.

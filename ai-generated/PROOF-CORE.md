@@ -173,13 +173,13 @@ Strictness therefore gives a primitive error first nonzero at marker
 
 ### The invariant two-head application
 
-Suppose a real ERK method of order at least seven has \(F_3\subseteq U\),
-where \(U\) is clock-invariant of dimension three, and
+Suppose a real ERK method of order at least seven has a clock-invariant
+three-dimensional space \(U\), with
 \[
  F_5=U\oplus\operatorname{span}\{w,Cw\},\qquad \dim F_6\le7.
 \]
-Then the earlier ranks are forced: \(f_3=2\) and
-\(F_4=U\oplus\mathbb Rw\), hence \(f_4=4\).
+Then \(F_3\subseteq U\), \(f_3=2\), and \(F_4=U\oplus\mathbb Rw\),
+hence \(f_4=4\).
 
 The quadratic pure is nonzero at the first nonzero clock.
 If \(f_3=1\), then \(F_2=F_3\) is invariant under \(C\),
@@ -187,13 +187,16 @@ contradicting the grade-three debit. If \(C^2w\) were in \(F_5\),
 then \(F_5\) would be invariant, and the grade-six debit would force
 \(f_6-f_5\ge3\). Therefore \(C^2w\notin F_5\).
 Since \(CF_4\subseteq F_5\), this gives \(F_4\subseteq U+\mathbb Rw\).
+In turn \(CF_3\subseteq F_4\) forces \(F_3\subseteq U\): a nonzero
+\(w\)-coefficient in a grade-three column would contribute a
+\(Cw\)-coefficient outside \(F_4\).
 If \(f_3=3\), then \(F_3=U\), and the grade-four debit would force
 \(f_4\ge5\), impossible. Thus \(f_3=2\).
 If \(f_4\le3\), either \(F_3\) is invariant or
 \(F_3+CF_3\subseteq F_4\cap U\) forces \(F_4=U\).
 In both cases the grade-four debit forces \(f_4-f_3\ge2\).
 
-Only the two low-rank assumptions become redundant in the
+The grade-three containment and two low-rank assumptions become redundant in the
 [living-origin](research/erk12-nineteen-aligned-earlier-localized-reconstruction/TWO-HEAD-LIVING-ORIGIN.md)
 and [eleven-anchored-raw](research/erk12-nineteen-aligned-earlier-localized-reconstruction/ELEVEN-ANCHORED-RAW.md)
 closures. Their alignment, localization and raw/living hypotheses

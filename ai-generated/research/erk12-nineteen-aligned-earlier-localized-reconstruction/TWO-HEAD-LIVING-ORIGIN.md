@@ -2,12 +2,12 @@
 
 **Result.** In the real ordinary order-twelve width-19 [earlier-localized aligned chart](README.md#4-a-neutral-peer-restriction-at-width-nineteen), the following [invariant-third](INVARIANT-THIRD.md) configuration is impossible. Seven distinct living stages include the literal origin and terminal one. Assume
 \[
- F_3\subseteq U,\qquad F_5=U\oplus\operatorname{span}\{w,Cw\},
+ F_5=U\oplus\operatorname{span}\{w,Cw\},
  \qquad f_6=7,
 \]
 with \(U\) clock invariant of dimension three and \(F_6\) wholly raw.
 The [invariant two-head rank lemma](../../PROOF-CORE.md#the-invariant-two-head-application)
-gives \(f_3=2,\ F_4=U+\mathbb Rw,\ f_4=4\). Use \(Y=I-C,\ bA=bY,\ h=2bYA-bY^2,\ hE_9=0\) and the genuine localized \(\sigma\in L_3\) at a nonunit clock \(\theta\). Its latest support \(p\in\{16,17\}\) is raw with \(h_p\ne0\). Retain the actual flags
+gives \(F_3\subseteq U,\ f_3=2,\ F_4=U+\mathbb Rw,\ f_4=4\). Use \(Y=I-C,\ bA=bY,\ h=2bYA-bY^2,\ hE_9=0\) and the genuine localized \(\sigma\in L_3\) at a nonunit clock \(\theta\). Its latest support \(p\in\{16,17\}\) is raw with \(h_p\ne0\). Retain the actual flags
 \[
  L_j=\operatorname{Ann}(E_{11-j})=hP_{j-2}(C)+\mathbb R\sigma,\qquad 3\le j\le5 .
 \]

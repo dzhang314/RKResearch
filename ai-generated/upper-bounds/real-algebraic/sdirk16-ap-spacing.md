@@ -1375,3 +1375,125 @@ both orders of $x,w$ whenever $b$ is last or penultimate.
 
 Run `python3 -B sdirk16-vertical.py` for the directed interval
 checks. This closes only the exceptional $d_3=0$ fibers.
+
+### The first three live clocks are fresh and the last is b
+
+Only two orders of the six live labels survive these tests:
+$$
+ (y,z,u,1,a,b)\qquad\text{or}\qquad(y,z,u,a,1,b),
+$$
+where $y,z,u$ are precisely the three labels outside the old set.
+The result is necessary, not sufficient. We continue to assume the
+same grouped design, now with $g_3=(L\mathbf g)_3=0$ and
+$d=d_3\ne0$.
+
+**Using the third live site.** Every zero-model vector $\mathbf v$
+through length four satisfies, at each live label $s$,
+$$
+ (M\mathbf v)_s=\lambda_s v_3+\rho_s(M\mathbf v)_y .
+$$
+Indeed $\mathbf g,L\mathbf g$ annihilate both coordinates and all
+means, and the primitive defects for $H=(X-b)(X-y)$ and $XH$ have
+independent pairs of coordinates by the pivot in the second-clock
+proof. The zero-model space has dimension four.
+
+Put $U_s\coloneqq(M\mathbf d)_s$. Applying this relation to
+$\mathbf d,X\mathbf d$ gives
+$$
+ U_s=\lambda_s d+\rho_s U_y,\qquad
+ (s-b)\lambda_s d+(s-y)\rho_s U_y=0.
+$$
+If $U_y=0$, the means $U_s$ vanish off $b$, hence everywhere by (1).
+Then $\mathbf g,L\mathbf g,\mathbf d$ span the old coordinates
+with zero means through length three, impossible by the arbitrary
+first-two-live-row rank-three argument. Thus $U_y\ne0$. It follows
+that $\rho_b=0$. Also $\lambda_b\ne1$, since otherwise the mean
+at $b$ equals old coordinate three on the zero-model space and
+all five polynomial columns, contradicting the nonzero fresh share.
+
+To determine $U_z$, use the same two defects. At $s=b$ (old)
+and $s=y,z$ (means) their pairs of values are
+$(-\mu_sH,-\mu_s(XH))$, the strict tap at $z$ multiplying zero.
+Let $\pi(t)$ be the determinant of the rows at $t,y$. Thus
+$$
+ \pi(b)=-b^2y^2(y-b)^3/24,\qquad
+ U_y=-\mu_yQ,\qquad
+ U_z=\frac{(b-y)\pi(z)d}{(z-y)\pi(b)}.
+$$
+The last formula follows by solving for $\lambda_z$.
+
+Write $x$ for the third live clock, $h,k$ for its strict taps on
+$y,z$, and $K=(X-b)(X-y)(X-z)$. If $x=b$, the primitive defect
+for $K$ has equal values $-\mu_b K$ at old row three and live $b$.
+Since $\rho_b=0$ and $\lambda_b\ne1$, this requires
+$$
+ b^2-2b(y+z)+6yz=0 .
+$$
+In particular $3y-b\ne0$ since $b\ne0$. Substitute
+$z=b(2y-b)/(2(3y-b))$ into $F_3,F_4$ and eliminate $y$.
+
+For $x=1,a$, the following five rows annihilate
+$(h,k,\lambda_x,\rho_x,1)^{\mathsf T}$:
+$$
+\begin{aligned}
+ &\bigl(p(y),p(z),\mu_b p,\mu_y p,-\mu_x p\bigr),
+                   &&p=X-b,H,K;\\
+ &\bigl(0,0,(x-b)d,(x-y)U_y,0\bigr);\\
+ &\bigl(U_y-d,U_z-d,(1-b)d,-(y-1)d,(x-1)d\bigr).
+\end{aligned}
+$$
+The first three rows use the corresponding primitive defects.
+The fourth is the marked relation above. For the fifth, correct
+$\mathbf d$ to the constant $d$ on the old rows and apply $L$,
+as in (11). The old third entry is $bd$, the first mean
+$U_y+(y-1)d$, and the third mean
+$U_x+hU_y+kU_z+(x-1-h-k)d$.
+
+Multiply this determinant by
+$1296b^2/((z-b)(x-b)(x-y))$ to obtain a polynomial with degrees
+$(10,6,2,3)$ in $(b,y,z,x)$. Substitute $x=1,a$, clearing the
+denominator $\Delta^3$ for $a$. Take the resultant in $z$ with
+the linear subresultant from (16), divided first by
+$3y^2(y-b)^2$. Equivalently, take the pseudo-remainder by the
+linear polynomial. Take the resultant in $y$ with the exceptional
+$C$ of (16). This gives two polynomials in $b$ of degrees 602 and
+672. These operations do not divide by the leading coefficient of
+the linear subresultant: even if both its coefficients vanish, the
+pseudo-remainder vanishes there.
+
+The square-free union of the three projected conditions in $b$,
+removing only factors of $b\Delta d$, has degree 181 and 59 real
+roots. To test them we need only supersets of the possible $y,z$.
+For $y$ use $C$, and for $z$ use the square-free part of
+$\operatorname{Res}_y(F_3,F_4)$, retaining also its pure $b$
+factors. At $b^3-6b^2+12b-4=0$ both inputs acquire a factor $y$:
+reduce modulo this cubic, divide by $y\ne0$, and recompute the
+resultant there. On each irreducible $b$ factor one may discard
+vanishing leading coefficients and roots forcing $y=0,b$ or $z=b$.
+On all resulting Cartesian boxes none of the four terminal
+equations (15) holds. To treat boxes meeting the diagonals, divide
+the terminal row symbolically by $(z-b)(z-y)(y-b)$ before evaluation.
+This excludes every old choice at the third site.
+
+**The last clock.** Now $T\in\{1,a,b\}$. If $T\ne b$, take
+$\mathbf v=(X-b)\mathbf d$, a zero-model vector of length four.
+Its first mean is nonzero while both its old third entry and
+its mean at live $b$ vanish. The interpolant at the first five
+sites therefore satisfies (12) and $R(b)=0$. Append the row
+$(1,b,\ldots,b^4)$ to (12) and set the determinant to zero.
+After clearing $\Delta^2$ if $T=a$, this is a polynomial in $b$
+of degree at most four or eight respectively. On its real root
+boxes repeat the same test for $y,z$ without discarding any
+roots or pure factors. The corresponding terminal equation
+(15) again excludes zero. This proves $T=b$.
+
+**Replay.** Run `python3 -B sdirk16-three-fresh.py`. For the two
+large integer resultants the script interpolates by finite
+differences at consecutive integers starting at 20. For inputs
+of bidegrees $(i,j),(k,l)$ in $y,b$, the degree bound is $il+jk$
+by homogeneity. Both inputs keep full $y$ degree at all samples.
+The script isolates the 59 roots over the rationals. For the
+last-clock test and the $y,z$ projections it covers the two real
+half-lines by signed Bernstein subdivision as before, retaining
+every box not separated from zero. This requires no assertion
+of root simplicity or even existence inside those boxes.

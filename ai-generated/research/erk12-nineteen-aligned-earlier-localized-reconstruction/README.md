@@ -1915,16 +1915,21 @@ the rank conditions for the actual clock core and the
 raw restrictions. No claim over unordered fields is
 made.
 
-## 17. Exclude five effective receivers at head length three
+## 17. Five effective receivers at head length three
 
 Under the hypotheses of §14, let \(r=3\) and
 \(\dim N=2\), where \(N=E_6\cap\ker B\) as in §16.
-Then **at most four clocks are effective** for the quadrature of
-\(g=\varphi(c)-f\). The key is to integrate from the terminal
-rather than from the origin: the backward row \(b\odot g\) drops
-every raw entry, even a silent raw where the fit fails.
-This is a written reduction to the existing arithmetic exclusions,
-not a new unrestricted stage bound.
+We obtain exclusions for the five-effective case, but one
+subcase remains open. Integrating from the terminal makes
+\(b\odot g\) zero on all raw entries of \(g=\varphi(c)-f\).
+This does not make its product with \(A\) zero on the raw
+input coordinates.
+
+**Status.** The nondegenerate cubic case with both endpoints
+effective needs an additional identity to eliminate a raw term
+in the third backward read. The first two backward reads and
+the other cases below do not use that identity. In particular
+we do not yet exclude five effective clocks in full generality.
 
 As in §16, \(N=U\) by dimension. The raw restrictions have
 rank one or two. There are respectively three or four raws,
@@ -1963,11 +1968,16 @@ integration on \(0\le v\le t\le1\). Both cost at most
 \(3+k+1+7-k=11\). Its terminal entry is zero by strictness.
 For \(k=1\) it therefore vanishes at the effective axes directly.
 For \(k=2,3\), test against \(Y^jg\) for \(0\le j\le4-k\).
-The four ratios \((R_Q)_i/b_i\) on the nonterminal slots of
-\(S\) satisfy the corresponding homogeneous Vandermonde
-equations with weights \(b_i u(s_i)\). All four weights are
-nonzero, not necessarily positive, so the nullities are one
-and two respectively.
+At \(k=2\), \(R_Q\) kills \(E_5\) and hence the raw
+part of \(g\), which belongs to \(U\subset F_5\). The four
+ratios \((R_Q)_i/b_i\) on the nonterminal slots therefore
+satisfy three homogeneous Vandermonde equations with nonzero
+weights \(b_i u(s_i)\). At \(k=3\), the two analogous
+equations still contain the term \(R_Q(Y^j g_{\mathrm{raw}})\)
+unless it can independently be shown to vanish. The paid
+annihilator is \(E_4\); membership of \(g_{\mathrm{raw}}\)
+in \(F_5\) does not justify omitting that term. If the two raw
+terms vanish, the \(k=3\) nullity is two.
 
 Put \(F=XD_5\) as in §13. The values
 \[
@@ -1980,12 +1990,13 @@ moments, here with \(P=X^j u\). The correction is at the
 **literal origin**, which has reflected clock one. If any of
 \(F(x),F(y),F(z)\) is nonzero, \(v\) has all four entries
 nonzero by Vandermonde. Thus \(v\) spans the first nullspace
-and \(v,s v\) span the second.
+and, conditional on the raw terms vanishing, \(v,s v\) span the second.
 
 For \(Q=X,X(X-x),X(X-x)(X-y)\) the first term of \(R_Q\)
 vanishes respectively at the first one, two, three interior
 receivers, since the marks clear all physically later effective
-slots. Consequently
+slots. The first two equalities below are proved; the third requires
+the raw terms just identified to vanish.
 \[
  J[Xu](x)=0,\qquad
  \frac{J[X(X-x)u]}F\ \text{is constant on }x,y,\qquad
@@ -1994,9 +2005,10 @@ slots. Consequently
 By (17.1), \(u(X)(X-x)(X-y)(X-z)\) is orthogonal to \(P_3\)
 for \(X(1-X)\). These are exactly the scalar hypotheses of the
 affine exclusion in §14 (a constant is impossible), the nonzero
-pencil-parameter quadratic exclusion in §12, and the nondegenerate
-cubic exclusion in §13, after normalizing \(u\). No \(r=4\)
-rank assumption from the derivation of those tests is needed.
+pencil-parameter quadratic exclusion in §12. The nondegenerate
+cubic exclusion in §13 would additionally require the third equality,
+which is not established here. The common-factor cases needing only
+the first two reads are unaffected.
 
 If all three interior \(F\)-values vanish, use the **forward**
 clock instead. The original interior clocks are also \(D_5\)
@@ -2061,7 +2073,7 @@ Thus §9's two moments force \(q\) proportional to
 Now \(u=(1-X)q\), so (17.1) on \(H_5P_3\) gives precisely
 the \(\epsilon=1\) pair of incompatible minors in §9
 ([existing mod-13 replay](two_weights_mod13.py)).
-This excludes the remaining five-receiver case.
+This excludes the five-receiver case when the fit vanishes at the origin.
 
 ## 18. Close the rank-two neutral raw room
 
@@ -2124,8 +2136,9 @@ equation by 5 and reducing gives \(t^5=0\), a contradiction.
 A repeated endpoint, or the fifth slot being otherwise
 unused by the quadrature, does not change the argument.
 
-Together with §§16–17 this excludes \(r=3\) under §14.
-To see that these are all ranks, \(N\) contains the rank-two \(U\).
+With §16, this leaves only the unresolved five-effective case
+described in §17 at \(r=3\). To see that these are all ranks,
+\(N\) contains the rank-two \(U\).
 There are always at least four living \(h\)-silent slots: at least
 three effective clocks are needed; with exactly three the terminal
 is omitted, \(\varphi(1)\ne0\) by the signed test above, and
@@ -2136,8 +2149,8 @@ rank two leaves at least ten, so at most five raws. In either case
 The \(r=4\) case of §14 is not excluded here; the unrestricted
 real ERK12 stage interval remains **19–20**.
 
-The exclusion of \(r=3\) transfers to every ordered coefficient
-field by the same finite existential argument as in §14. The extra
-condition is \(\dim U=2\), a rank predicate in the polynomial data
-used there. The valuation argument is used over the reals; it is
-not imposed as an additional field hypothesis.
+The established three- and four-effective exclusions at \(r=3\)
+transfer to every ordered coefficient field by the same finite
+existential argument as in §14, including the rank and pool
+predicates. No conclusion about the unresolved cubic subcase is
+transferred.

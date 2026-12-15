@@ -1,5 +1,9 @@
 # The sixth and seventh gains cannot be paid by a single extra direction
 
+The [unified continuation proof](DIRK-EARLY-GAINS.md) is the
+shorter route for the current stage count. This file and its
+replay preserve the independently checked overlap argument.
+
 **Result.** Either pure-word filtration of a lower triangular
 tableau at order \(p\ge12\) over a field with \(p!\ne0\) satisfies
 \[

@@ -6,7 +6,7 @@
 
 ## December 15: stronger DIRK lower bounds
 
-The [six–seven overlap theorem](research/DIRK-SIX-SEVEN-OVERLAP.md#count) gives uniform DIRK stage floors **15, 18, 20, 23, 25, 28, 30, 33, 35** at orders 12–20 over every nonzero commutative unital ring. Only time-dependent linear word conditions are needed. The new rank test shows why the extra direction at grade six cannot also pay the entire grade-seven surplus. The real lower bounds at orders 15–20 are therefore **23, 25, 28, 30, 33, 35**. At order 256 the uniform word-only floor is **1,320**. The proof is written and its scalar arithmetic has an exact replay; the unconditional Lean certificate has not been changed.
+The [unified early-rank theorem](research/DIRK-EARLY-GAINS.md#count) gives uniform DIRK stage floors **15, 18, 20, 23, 25, 28, 30, 33, 35** at orders 12–20 over every nonzero commutative unital ring. Only time-dependent linear word conditions are needed. The new rank test shows why the extra direction at grade six cannot also pay the entire grade-seven surplus. The real lower bounds at orders 15–20 are therefore **23, 25, 28, 30, 33, 35**. At order 256 the uniform word-only floor is **1,320**. The proof is written and its scalar arithmetic has an exact replay; the unconditional Lean certificate has not been changed.
 
 The separate [grade-six word surplus](research/DIRK-SIXTH-SURPLUS.md) gives uniform DIRK lower bounds **15, 18, 19** at orders 12–14, including the previously unresolved characteristic-independent order-13 floor of 18. It counts only the ends that stop at grade six, so it is not added to the grade-seven surplus at higher orders.
 

@@ -18,12 +18,14 @@ column is \(HL(C)\) with \(\deg L\le1\), so a local nonzero
 \(e_0((HL)^2)\) implies \(e_0(H^2)\ne0\).
 If additionally no nonzero forward clock in the prefix has a
 clean row (\(T_i=H_i=0\)), the first endpoint is not the fourth
-weighted nonzero debut, and is not the third when its projected
-head is zero. The additional assumption is used only for the two
-weighted proofs. These are exact written chart restrictions,
-not a Lean certificate or a theorem that the exceptional clock
-is always zero. The first and second weighted debuts, and a third
-with live head, remain open. The unrestricted real interval remains 20–21.
+weighted nonzero debut. Any third must have a nonzero projected
+head and its first two literal reflected clocks must sum to 1.
+The additional assumption is used only in the weighted cuts.
+The first and second weighted debuts, and the resonant live-head
+third, remain open. These are written chart restrictions with
+exact arithmetic, not Lean certificates or a theorem that the
+exceptional clock is always zero. The unrestricted real interval
+remains 20–21.
 
 ## The shared one-endpoint bank
 
@@ -775,6 +777,224 @@ All remaining factors are forbidden-root tests:
 would put \(a\) or \(b\) among them. Neither can be a new
 weighted label. This excludes the headless third endpoint.
 
+## Direct cut at a live-head nonresonant third endpoint
+
+Assume the same no-clean-row condition as in the other
+weighted cuts. Suppose the first endpoint is the third
+weighted debut at literal reflected clock 1, with nonzero
+head. Write \(a,b\) for the first two literal reflected
+labels, \(S=a+b,\ T=ab\). The cubic commutator kills the
+third diagonal as above, even at the endpoint, because
+that commutator and the cubic/quartic primitive reads
+have no \(E\)-term. The three-debut calculation gives
+\(S^2-6T+ST=0\) and, in literal clock,
+\[
+ \begin{gathered}
+ T=S^2/(6-S),\quad R=x^2-Sx+T,\quad F=J[xR],\quad
+ p_4=x(x-1)R,\\
+ L=[6(S-2)x+15-9S]/[5(2S-3)],\quad
+ \eta=S/[10(2S-3)],\quad Jp_4=LF+\eta xp_4 .
+ \end{gathered}
+\]
+The displayed fit follows from \(J[x^2R]/F\) at \(a,b\)
+and the third read. The first three head ratios equal
+\(F\) and are nonzero. Here \(S,6-S,2S-3\) are nonzero; \(S=3/2\) would make one
+of the first two reflected clocks 1. Assume \(S\ne1\), equivalently \(L(1)\ne0\).
+
+### Genuine fifth diagonal and a shared second-root test
+
+The zero-input quartic read of \(p_4\) matches repeats at
+1 strictly before the fourth because \(L(1)\ne0\). At
+\(a,b\) use the true degree-five read of \(xp_4\): its
+values of the quadratic head fit at these two clocks are
+the same nonzero ones as in the weighted fourth proof,
+even though the fit can differ at the endpoint.
+With \(d\) the fourth weighted label, the anchored
+quartic \(P=F+\kappa p_4\) now matches all four old
+blocks; \(z=BP-\Omega\) has fit \(L_P=x-1+(\kappa-1)L\)
+and \(JP=L_PF+(\kappa-1)\eta xp_4\). Its lower match
+\((\kappa-1)\eta d=\kappa L_P(d)\) is
+\[
+ \begin{gathered}
+ dD_1+D_0=0,\quad D_1=-(4\kappa+1)Z_2,\quad
+ Z_2=3(S-2)\kappa+S,\quad D_0=2\kappa[S+3(3S-5)\kappa].
+ \end{gathered}
+\]
+Here \(D_1\ne0\): joint vanishing with \(D_0\) would
+give \(S=3\) or \(S=3/2\). The former is impossible by the
+real distinct pair discriminant \(S^2(2-S)/(6-S)>0\),
+and the latter was already excluded. Also \(\kappa\ne0,1\)
+by the fourth lower match and \(d\ne0,1\).
+
+The three off-endpoint heads \(a,b,d\) and the endpoint
+refund \(Kz\). If its first mismatch were a repeat at
+\(1,d\), the two degree-four reads would force \(L_P=0\)
+there, against \(L(1)\ne0\) or the match equation at \(d\).
+At repeats \(a,b\) the degree-four and degree-five reads
+would make both \(L_P\) and the genuine \(J[xP]\) head
+fit zero; the same positive-quartic test from the fourth
+proof excludes this, since only its two off-endpoint
+values are used. A compatible fifth new clock would be
+a second root of the same nonzero affine lower match.
+Therefore the first failure is the new fifth \(g\), with
+zero actual diagonal. Everything through that row uses
+the original operator.
+
+Let \(v_5=(x-d)p_4\), and let \(Q,M\) be the genuine
+quadratic head fits for \(Jv_5,J[xP]\) at \(a,b,d\).
+The two adjacent quintic minors
+\[
+ D_Q=Q\,JP-L_PJv_5,\qquad D_M=L_PJ[xP]-M\,JP
+\]
+satisfy \(\gamma D_M=\delta D_Q\) by the shared matched
+identity, with \(\gamma=1+L_P'\), \(\delta=(6/5-\gamma)[P]_4\).
+At the earlier endpoint \(JP(1)=F(1)L_P(1)\ne0\).
+The actual zero reads of \(Bv_5,xz\) there express
+\(D_Q(1),D_M(1)\) as nonzero scalar multiples of
+\(\alpha,\, [P]_4\alpha+\beta\), respectively, where
+\(\alpha[p]_5+\beta[q]_1\) is the degree-five \(E\) coefficient.
+These cannot both vanish: otherwise the ordinary four-knot
+caps hold (recover the degree-four commutator cap using
+\(xJ-Jx=J^2\)), a contradiction. Thus use \(D_Q\) if
+\(\gamma\ne0\), and \(D_M\) if \(\gamma=0\); the selected
+minor is nonzero at 1. Its quotient by \(x^2R(x)(x-d)\)
+has degree at most two and vanishes at \(g\).
+The shared second-root identity applies, since
+\([P]_4=\kappa+1/4\ne0\). A second endpoint failure is
+impossible: subtracting the first same-clock \(E\)-read
+would force this same selected minor to vanish at 1.
+The effective pair cannot be zero at a failing input.
+
+### Old repeat failures are impossible
+
+Use \(z_1=(x-g)z,\ z_2=Bv_5-\xi z\) and
+\(\xi=-10(2S-3)L_P(g)/D_1\). Their refunded commutators
+give zero diagonal at their first later mismatch. At
+an incompatible repeat \(r\) off endpoint, the two
+base/head rows are independent, so each actual
+quintic and clock-multiple sextic ideal must vanish.
+Writing \(J_i=J[x^iP](r),V_i=J[x^iv_5](r)\) gives
+\(J_1=gJ_0,\ J_2=gJ_1,\ V_0=\xi J_0,\ V_1=\xi J_1\).
+Moreover such a repeat must be a proper Lobatto root
+\(D_L(r)=0\): distinct nonzero amplitudes \(H\) at this
+unmasked clock force both scalars in the local identity
+\(G=SH\) to vanish. Below \(D_L\) is the degree-six
+shifted Legendre derivative divided by 56.
+
+* At \(d\), \(dD_1+D_0=0\) solves the literal sum
+  \(S=N/A\) with coprime coefficient and constant over
+  \(\mathbb Q[d]/D_L\). Clear \(A(6A-N)\) in all scalar
+  polynomials. Then \(J_0J_2-J_1^2,\ J_0V_1-J_1V_0\),
+  and \(V_0-\xi J_0\) (use \(g=J_1/J_0\)) give
+  degrees 10,9,7 in \(\kappa\) and exact gcd one.
+  Here \(J_0=P(d)L_P(d)\ne0\).
+* At either old \(a,b\), the repeated proper root \(r\)
+  gives \((r+1)S^2-r(6+r)S+6r^2=0\).
+  At prime 103 the degree-six clock polynomial is
+  irreducible and \(r+1\) is a unit, so \(r,S\) are
+  integral. In the full degree-six by degree-two
+  residue quotient, \(6-S\) is a unit. The quadratic
+  \(J_0J_2-J_1^2\) and cubic \(D_1(J_0V_1-J_1V_0)\)
+  have unit pseudo-resultant there. For a quadratic
+  \(aX^2+bX+c\), if \(UX+V\) is the cubic remainder
+  scaled by \(a^2\), the test is
+  \(aV^2-bUV+cU^2\), zero also when \(a=0\).
+  It is a condition on integral coefficients; no
+  integrality assumption on \(\kappa\) is needed.
+* At \(g\), \(J^2P(g)=J^3P(g)=0\) follows from the
+  \(z_1,xz_1\) zeros. After removing the harmless
+  powers of \(g\) and scaling by \(6-S\), write these
+  affine tests \(A\kappa+B=0,C\kappa+E_0=0\).
+  All four coefficients are polynomials of degree
+  at most two in \(S\). Thus \(AE_0-BC\) has degree
+  at most four, and its reduction at 103 has degree
+  four and unit leading coefficient in the six-root
+  field. This makes \(S\) integral. In the full
+  degree-six by degree-four quotient, \(A\) and the
+  denominators for \(\kappa=-B/A,d,\xi\) and the
+  inverse of \(F\bmod R\) are units. Put
+  \(Q_{\rm aff}=Jv_5/F\bmod R\). Then the numerator
+  of \(Q(g)-\xi L_P(g)\), after multiplying by
+  \(P(d)R(d)\), is a unit. But this head fit must
+  vanish at the repeat, impossible.
+
+Therefore the next mismatch is a genuinely new sixth
+label \(h\). A second endpoint before it would have
+matched the two quintic inputs (which impose the old
+head ratio at 1); the two independent top coefficient
+pairs \(([P]_4,1),(1,0)\) would then kill
+\(\alpha,\beta\), since \(B,E\) are independent on a
+compatible endpoint pair by the local Gram rank above.
+This is the same four-knot contradiction.
+
+### The dual-root sextic obstruction
+
+At all five distinct off-endpoint labels \(a,b,d,g,h\),
+the actual head ratios \(u\) fit \(JP=u L_P\),
+\(Jv_5=uQ,\ J[xP]=uM\). At \(h\) the first comes from
+the shared identity and the latter two from the matched
+zero reads, not zeros of the earlier unmatched inputs.
+The paid \(xz_1\) read, with \(gM\) added back, also
+gives a cubic fit of \(J[x^2P]/u\) on all five sites.
+
+In the literal variable let \(j=JP/x^2\), a cubic.
+Set \(i_0=Jv_5/x^2\) if \(\gamma\ne0\), and
+\(i_0=J[xP]/x^2\) otherwise; set \(i_1=J[x^2P]/x^2\).
+The selected nonzero quintic minor is a nonzero constant
+times \(x^2R(x)(x-d)(x-g)(x-h)\). The paid sextic minor
+is an affine multiple of that same hull. Subtracting
+gives \(L_P(i_1-A_0 i_0)\equiv0\bmod j\) for an affine
+\(A_0\). If \(L_P,j\) are coprime, the remainders of
+\(i_0,xi_0,i_1\) are dependent. The exact degree-three
+pseudo-remainder determinants, after the nonzero
+scalings in the replay, are up to constants
+\[
+ \kappa^2(4\kappa+1)^6 Z_2\,\Delta_d^2 S^6(S-6)^7
+ \begin{cases}
+ (3(S-2)\kappa+7S-9)^2,&i_0=Jv_5/x^2,\\
+ 1,&i_0=J[xP]/x^2,
+ \end{cases}
+ \qquad \Delta_d=S+6(S-1)\kappa .
+\]
+Every factor is nonzero in its branch: the extra
+factor is proportional to \(\gamma\) and \(d-1=
+(\kappa-1)\Delta_d/[(4\kappa+1)Z_2]\).
+
+If \(L_P,j\) share a root, \(j-L_PF/x^2=
+(\kappa-1)\eta(x-1)R\) makes it an old \(a,b\);
+\(L_P(1)\ne0\) in the literal clock. Rescale by the
+offending old label, naming it 1 and the other \(b\)
+algebraically, without moving any physical row.
+The endpoint is now \(c=-b(b+1)/D\), \(D=b^2-4b+1\);
+\(\kappa=1+(c-1)/L(1)\) is fixed by \(L_P(1)=0\)
+and this \(L(1)\ne0\) since \(c\ne1\).
+Use the nonzero combined fifth minor
+\(D_Q+D_M/k_0\), \(k_0=[P]_4\ne0\), divided by
+\(x^2(x-1)(x-b)(x-d)\) as \(H\). Its two distinct
+roots are the new \(g,h\), hence its leading
+coefficient is nonzero. For either \(f=x^2P\) or
+\(xv_5\), let \(Q_f^0\) be the quadratic fit of
+\(Jf/u\) on \(1,b,d\). The genuine cubic sextic fit
+at both new roots says
+\[
+ \frac{L_PJf-JP Q_f^0}{JP(x-1)(x-b)(x-d)}
+\]
+has equal values there. Reduce the numerator after
+its exact old-root division and the denominator
+\(j\) modulo \(H\); the determinant of their linear
+coefficients must vanish. The two exact rational
+numerators have gcd, up to constants,
+\[
+ b^4(b-1)(b+1)^3(2b-1)^2(3b-1)(5b-2)
+ (b^2+2b-1)(5b^3-28b^2+18b-3)^2 .
+\]
+The old three-read guards exclude \(b,b\pm1,2b-1\).
+The last four factors are excluded by nonzero
+lower-match slope, \(\kappa\ne0\), \(P(d)\ne0\),
+and \(d\ne c\), respectively, by the replayed
+formulas. Thus the live-head nonresonant third
+endpoint is impossible.
+
 ## Exact replays
 
 For the shared and pure arithmetic, run:
@@ -791,6 +1011,19 @@ parameter. Check its three exact branches separately:
     python3 -B headless_third.py repeat-d
     python3 -B headless_third.py repeat-g
     python3 -B headless_third.py second-root
+
+The live-head nonresonant third shares the old scalar fits and
+second-root chronology. Its five small checks run separately:
+
+    python3 -B live_third.py repeat-ab
+    python3 -B live_third.py repeat-d
+    python3 -B live_third.py repeat-g
+    python3 -B live_third.py generic
+    python3 -B live_third.py singular
+
+The repeat-ab and repeat-g checks use complete, integral
+degree-six clock quotients at prime 103, not samples of
+numeric clocks. The other checks are characteristic zero.
 
 All use SymPy exact rationals and polynomial gcds. In the
 pure case the additional guards \(I\) and \(h_6\) are nonzero

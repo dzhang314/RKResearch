@@ -306,3 +306,84 @@ common clock \(a=c_{18}=c_{19}\ne1\). The ordinary paid product
   uses only these measurements and the actual cropped \(C(2)\)
   stage identities to give pure sixth rank at least five.
   No full weighted rooted order on the crop is used.
+
+### A cubic quotient rules out later zero weights
+
+In any real ordinary lower triangular \(C(2)\) tableau of order
+at least thirteen, a common \(A,C\)-invariant subspace \(K\subseteq F_6\)
+satisfies \(\dim F_6-\dim K\ge5\). To see this, eliminate a
+first-pivot basis of \(K\) separately on each clock fiber, then
+read the nonpivot coordinates. The resulting \(T\), with kernel
+\(K\), commutes with the clocks and each read uses only rows up
+to that coordinate. Let \(E\) reinsert zeros at the pivots. Then
+\(N=TAE\) is lower triangular and \(NT=TA\). The zero first row
+is untouched, since all pure columns vanish there. Use the
+retained clock \(Y\), the scalar seed \(v=T\mathbf1\), and
+\(U_j=TF_j\). The seed need not be one away from the first row;
+no multiplication of two quotient profiles is assumed.
+
+The ordinary output descends since it kills \(K\). It integrates
+\(Y^kv\) through degree twelve and kills \(U_6\).
+The two exact primitive reads, the errors through input
+degree five and the \(N,Y\) advances of \(U_j\) are inherited.
+In particular \(U_3=\mathbb R d\), \(d=NY^2v-Y^3v/3\ne0\):
+the second primitive read gives diagonal \(y_i/2\) at the
+first \(y_iv_i\ne0\), so \(d_i=y_i^3v_i/6\).
+The [cubic first-pivot argument](DIRK-LINEAR-WORD-BOUND.md#the-cubic-and-the-fourth-pure-space)
+with \(Yv\) in place of \(c\) forbids a pure plateau by its
+nonzero first moment. If \(\dim U_6\le4\), the four ranks
+are \(1,2,3,4\). The squared hull gives at least seven
+nonzero scalar pools of the descended functional, at least six
+at nonzero clocks. Use the
+[weighted two-detector and one-mark arguments](DIRK14-TERMINAL-ONE-NULLITY.md#3-a-localized-reverse-cubic-bound):
+two or three support clocks of \(d\) make \(U_4\) or \(U_5\)
+invariant against the detectors. One support clock allows the
+first-pivot removal of \(d\); the primitive and commutator
+corrections are paid by \(Nd,YNd,N^2d\) at grades four and
+five, leaving at least five nonzero scalar clocks where the
+weighted pre-quadrature test allows at most three. For at
+least four support clocks the ranks give \(U_j=d\mathcal
+P_{j-3}(Y)\). These are exactly the nine actual primitive
+reads of the
+[general-functional cubic chronology](dirk13-real-forward-grade-six-four-impossible/README.md),
+with its ordinary moments and both pure annihilations. This
+proves \(\dim U_6\ge5\).
+
+Return to the normalized terminal \(t=19,\ f_6=6,f_7=7\) cell
+above with one or two ordinary zero weights. An \(F_7\) column
+outside \(F_6\) supported after a leading crop \(Q\) forces
+\(F_7|_Q=F_6|_Q\) by the unit step. This makes \(F_6|_Q\)
+invariant under the two cropped operators. The same cubic
+pivot argument puts \(c|_Q\) in it, without crop quadrature;
+clock invariance then puts every \(P(c)|_Q\) with \(P(0)=0\)
+in it. If there are at most five distinct \(w=(I-C)b\)-live
+clocks after \(Q\), let \(R\) be their hull and take \(P=xR\).
+Lift \(f\in F_6\) matching \(P(c)\) on \(Q\).
+The grade-at-most-six \(g=P(c)-f\) now gives
+\(0=w^{\mathsf T}R(C)g=\int_0^1x(1-x)R^2>0\) by support
+and ordinary payment: \(6+\deg R+1\le12\) including the
+output factor. Thus every such \(F_7\) suffix column is in \(F_6\).
+
+Suppose some zero-weight row \(j\) has at most seven **ordinary**
+live rows strictly after it and before row 20. Let \(U\) be
+the \(F_7\) space supported on those live rows, and \(Z_{\ge j}\)
+the zero-weight axes from \(j\) onward. If the later \(w\)-live
+clocks number at most five, the leading-cut test gives
+\(U\subseteq F_6\), hence \(CU\subseteq U\). Otherwise there
+are at least six ordinary live clocks (\(w_{20}=0\)), so at
+most one is repeated. Ordinary scalar cardinals of degree at
+most six show that \(U\) vanishes on singleton clocks. It is
+therefore clock-invariant and lies in \(F_6\): otherwise
+\(F_7=F_6+U\) would violate the upper-unit cut above.
+
+Now \(Z_{\ge j}+U\subseteq F_6\) is invariant under both
+operators. For \(A\) this uses \(AF_6\subseteq F_7\), the
+zero terminal read, lower triangularity, and subtraction of
+later zero-weight entries using their actual pure axes. The
+quotient bound forces \(Z_{\ge j}+U=\mathbb R\mathbf e_j\).
+Thus literal deletion of row \(j\) in the normalized
+representative preserves order fourteen, contrary to the
+[width-19 exclusion](dirk14-width-nineteen-original-complete-audit/README.md).
+Every zero weight is therefore at row at most **11**; with two,
+their first is at row at most **10**. This is a written
+restriction on the indicated chart, not a width-20 exclusion.

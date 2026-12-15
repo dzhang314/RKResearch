@@ -328,3 +328,52 @@ Each regular nonzero \(h\)-pool therefore supplies a living
 exceptional label, so there are **eleven to fourteen nonzero
 \(h\)-pools**; if \(PR\) is constant there are at most
 thirteen. Neither bound closes this localized chart.
+
+## 8. The clean fit also clears the two raw slots at equality
+
+Keep §7 and take the raw rank-three case with \(d_j\ne0\).
+In fact \(F_5\cap\ker B=U\): \(Bw\) is nonzero at at least
+\(r+1\) offpole active labels (at least six \(h\)-labels and
+\(\deg P\le4-r\)), so any multiplier in \(P_{r-1}\) with zero
+weighted read is zero. Thus \(d\in U\). The clock spread in §4
+also gives \(E_7=\operatorname{Ann}(L_4)\); \(d\odot E_7\subset E_9\)
+then gives \(h\odot d\in L_4\). The at least \(r+1\) offpole
+labels above have living \(h\)-active peers, so \(Bd=0\) kills
+the degree-two multiplier of this row. Consequently
+\(h\odot d=\mu\sigma\), \(\mu=h_jd_j/\sigma_j\ne0\).
+
+Replace \(f\) by \(f-(\nu/\mu)d\). It remains genuine \(F_3\)
+and has the same head multiplier \(R\), weighted read \(Bf\),
+and scalar fit \(S\); now \(h\odot f=hS(Y)\). If exactly two raw
+slots occur, they are the two \(\sigma\)-supported peers. The fit
+at \(j\) follows from \(h_j\ne0\), and \(\sigma f=0\) makes both
+raw values equal, hence **both fit \(S\)**. The origin is living
+in this case since \(d_1=0\) and \(d=d_j\ne0\) on the support.
+
+Thirteen living nonzero \(f\)-reads would give exactly four clean
+and two raw slots. The [cubic clean-slot
+argument](../../PROOF-CORE.md#a-clean-slot-budget-from-polynomial-fitting)
+again gives four distinct effective clean nodes including the
+endpoints. An effective clean axis kills \(h\) and \(\sigma\),
+so is genuine \(E_6\). At the first nonzero clean receiver the
+true grade-four input \(C(S(Y)-f)\) also vanishes on the raw
+predecessors, as just proved. Thus the same monic quartic
+primitive contradiction applies, leaving at most twelve living
+nonzero reads. The pool count of §7 gives **at most thirteen
+nonzero \(h\)-pools**, or **twelve** when \(PR\) is constant.
+
+If additionally \(\dim((F_3+U)/U)=2\), then \(r=4\) and
+\(U=\mathbb Rd\subset F_2\), so the quotient lifts of \(w,Yw\)
+can be made genuinely in \(F_3\). Clearing the \(\sigma\)-term
+of \(h\odot w\) by \(d\) preserves this. Its scalar fit has
+degree at most two because the next \(Y\)-mark still belongs
+to \(W\). The test \(bwP_9=0\) is paid by \(Yw\in F_3\),
+and \(C^2w\) is true grade four. Thus the quadratic clean-slot
+argument gives at least five clean slots. Twelve nonzero
+living \(w\)-reads would give exactly five clean and two raw;
+both raw fit, so \(C^2(S(Y)-w)\) is again a true grade-four
+input zero on all strict predecessors of the first nonzero
+clean receiver. The same quartic contradiction leaves at most
+eleven nonzero living \(w\)-reads. Since \(Bw=hP+\tau\sigma\)
+has constant \(P\ne0\), this gives **exactly eleven nonzero
+\(h\)-pools** by §6. Neither physical pole position is excluded.

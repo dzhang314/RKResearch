@@ -2052,6 +2052,196 @@ the zero-parameter quadratic case of §12 or the common-factor
 case of §13 with the extra root in the fit. Lower degrees
 are already excluded by §14.
 
+### Physical-stage constraints on the remaining cubic
+
+Keep the nondegenerate cubic case above with both endpoints effective
+and a nonzero right-hand side in (17.2). Let \(a=1-z\) be the first
+interior clock in physical order, with physical index \(j_a\), so
+\(F(a)\ne0\). The raw correction is \(\delta e_i\) for a single
+physical stage \(i<j_a\): rank one needs two active raws and rank two
+needs three, leaving at most one silent raw. At \(j_a\), strictness
+gives \((ACg)_{j_a}=\delta c_i A_{j_a,i}=J[X\varphi](a)\ne0\).
+Thus \(e_i\in U\setminus F_4\); otherwise \(Ae_i\in F_5\) would
+vanish there. Since \(CF_4\subset F_5\), interpolation on ten or
+more nonzero living head reads gives \(F_4\subset U+fP_1(C)\).
+It contains \(d,f,Cf\) but not \(e_i\), so
+\(F_4=\mathbb Kd+fP_1(C)\). Both \(Cd\) and \(d^{\odot2}\) lie in
+\(F_4\cap U=\mathbb Kd\) by grade and support, so the nonzero entries
+of \(d\) have the same clock and amplitude.
+
+The first-five calculation forces \(i\in\{2,4,5\}\) and
+\(c_i=c_4=c_5=2c_3\). The next three rows give further necessary
+equations on the fit. These do not exclude this case.
+
+**Necessary conditions.** With t = c₃ ≠ 0 and φ₃ its cubic leading
+coefficient,
+\[
+ t\varphi'(2t)+\varphi(2t)=0,\quad
+ \varphi(2t)\varphi(t)\ne0,\qquad
+ \xi=c_8={t\varphi(0)\over3\varphi(2t)-4t^3\varphi_3}.
+\]
+Except in the silent-4 case, φ(2t) = −4φ(t) as well.
+In ℝ[X]/(φ), form coefficient columns in degrees 0,1,2. Put
+\[
+ M=X^2(X-2t)^2(X-\xi),\qquad
+ D_k=F(a)J[X^k\varphi]-J[X^k\varphi](a)F.
+\]
+Then det[M,XM,D_k]=0 for k=1,2. These last conditions use actual
+F₅ and F₆ membership, not just the scalar five-node quadrature.
+
+#### Support and the repeated clock
+
+The rank-one case has three raw slots, the rank-two case four;
+hence with a silent raw there are exactly two σ peers, plus one
+off-support h-active raw in rank two. The two peers are on d-support;
+there is no other d-support except possibly i by h⊙d=μσ.
+One peer p lies at 16 or 17 by the latest-dirty hypothesis of §5. The remaining eleven slots
+(after subtracting both peers, i, and the five effective receivers)
+are h-active at eleven distinct clocks since the σ pair contributes
+zero to the h pools. Call these eleven slots regular (the extra
+active raw, if present, **is included**). On all regular slots the
+adjusted fit is exact and d=0; U=span(d,e_i) vanishes there.
+It also vanishes on all effective receivers.
+
+Let θ=c₂. Any padded duplicate violates the real width-18 exclusion.
+Thus θ≠0, d₂=−θ²/2; d₃≠0 would imply c₃=θ and A₃₂=0, a duplicate.
+Then t=c₃≠0 (else duplicate), w=Ad has w₂=0 and w₃=−θt²/4≠0.
+Since w∈F₄ and w₃≠0 but d₃=0, we have w∉U. As F₅=U+fP₂(C), the two further marks force
+every genuine grade-three multiplier to be constant by interpolation
+on the ≥10 nonzero active reads. Thus F₃=span(d,w), F₄=ℝd+wP₁(C)
+and F₅=U+wP₂(C). Normalize
+\(x=c/t,\ r=\theta/t,\ D=d/d_2,\ V=w/w_3,\ A_0=A/t\);
+on regular slots V=P(x) for a common rescaling P(X)=const·φ(tX);
+at effective receivers V=0. The pure A₀V reads zero at 2,3,
+hence A₀V=α(x−1)V. Write T for A₀ omitting D-supported donor
+columns, so A₀D=V/(2r). The scalar primitives through grade four
+in the [first-five calculation, §1](../erk12-nineteen-nonneutral-four-three-first-six/README.md#1-the-actual-primitive-inlet-and-physical-fourth-row)
+give, by calibrating the d terms at 2 and V term at 3,
+\[
+ Tx=(x^2-r^2D-V)/2,\quad Tx^2=(x^3-r^3D-V)/3,\quad
+ Tx^3=(x^4-r^4D)/4+M_1(x)V,\quad \deg M_1\le1.
+\]
+At row 4 with D₄=1, the only nonzero unomitted donor clock is 1,
+so the first two equations give −V₄/2=−V₄/3. The resulting zero
+V₄ and the first equation eliminate the stage-2 and stage-3 taps,
+duplicating stage 2.
+Thus the cited §1 derivation applies at 4: with R=x₄,
+B=3−2R, one has R∉{0,1}, B≠0, V₄=R²B, α=1/B,
+\(M_1(X)=-1/4-(R-1)(X-1)/(4B)\).
+
+If D₅=0 the algebra of cited §2 applies unchanged, giving
+x₄=x₅=2 and V₄=−4, V₅≠−4. If D₅=1, x₅=r and V₅≠0:
+otherwise the two distinct nonzero remaining donor clocks force
+a duplicate of stage 2. Here the equations in §2 are homogeneous
+in V₅ since the x₅ powers are canceled by r^j D₅. In detail, put
+Z=R(A₀)₅₄/V₅=1/[6(R−1)], Y=(A₀)₅₃/V₅=−1/2−Z.
+Then Y+RBZ=(r−1)/B gives 3r=R(2R−1), and after substitution
+Y+R²Z−M₁(r)=−R(R−2)/12, hence r=R=2.
+Now one of 2,5 is the silent slot: D₂=D₅=D_p=1, and the active fit
+would give V₂=V₅ if both were active.
+In the D₅=0 case use W=A₀((x−1)V)∈F₅. At 4,5 the values
+W₄=0 and W₅=−(4+V₅)/3≠0 cannot be V times one scalar there.
+Thus i=4 or 5. In all cases 3,6,7,8 are regular or effective;
+exactly one of 4,5 is regular: in the dirty case it is 4; in the
+clean case a zero V at 5 would give nonzero W there, so it could
+not be an effective receiver.
+Denote that regular slot by j; put K=V_j=P(2)≠0. Also 3 is
+regular and P(1)=1.
+
+#### Linear change and rows six and seven
+
+For D₅=1 only, perform the invertible change S of the marked
+equations replacing coordinate 5 by 5+4−2, replacing A₀ by
+SA₀S⁻¹ and every column by its S-image. All three clocks equal 2,
+so S commutes with x and fixes every scalar polynomial column.
+D₅ becomes zero and V₅ becomes old V₅−4≠−4. U is transported to
+SU and need only vanish on 3,4,6,7,8. Support of SD in the first
+eight slots is now just 2. The transformed row 5 is distinct from
+4 and the transformed A₀ is strictly lower triangular. No nonlinear
+identity is transported by this change. In particular the archived
+square argument is **not** used. A duplicate among rows 1,2,3,4,6,7
+in transformed coordinates would also be an original duplicate,
+since these rows are unchanged on the left by S and multiplication
+on the right is invertible. Any comparison to transformed row 5
+below occurs only with D₅ originally zero, when S is the identity.
+
+Use x,V,W etc. for these coordinates and k=V₅. In either case the
+linear computations of first-six §3 give, for s=x₆,
+\[
+ (s-2)(V_6+s^2(s-2))=0.
+\]
+At s=2 the affine line of rows in that proof has W₆=−(4+V₆)/3.
+A clean row would require V₆=W₆=0, impossible; a regular row
+cannot repeat j's regular clock. The 0,1 branches give duplicates
+as there. Thus s∉{0,1,2}, V₆=s²(2−s)≠0, and
+W₆=s²(s−1)(3s−7)/3. Now F₅=span(D,W)+VP₂ since W separates
+4 and 5. The linear compensation in the [seventh-row calculation](../erk12-nineteen-nonneutral-four-three-seventh-row/README.md#paid-grade-five-identity) therefore applies through row 8:
+\[
+ Tx^4=x^5/5-W/5+(x^2+x-3)V/5
+\]
+on nondirty receivers. This uses the T-column correction
+r³V/2, and the three calibrating clocks 1,2,s. In fact for
+\(\Delta=Tx^4-x^5/5\), the reads at 3,4,5 are
+\(-1/5,-12/5,(10k+4)/15\), while those of W are
+\(0,0,-(k+4)/3\). The read at 6 gives
+\((\Delta_6+W_6/5)/V_6=(s^2+s-3)/5\). Only linear identities
+are transported.
+
+The same archive's row-7 computation gives, for z=x₇,
+\[
+ (z-s)(z-2)(V_7+z^2(z-2))=0.
+\]
+At 0,1 there are duplicates; at 2 argue as for row 6.
+If z=s, the regular clock cannot repeat, so V₇=W₇=0.
+But substituting V₇=0,z=s into its W₇ formula gives
+−s³(3s²−15s+20)/12≠0 (discriminant −15). Thus 6,7 are regular,
+with distinct s,z outside {0,1,2}, both following the same V,W
+formulas as row 6.
+
+#### Two interpolation constraints and the eighth clock
+
+On regular slots W=q(x)V with deg q≤2; q(1)=0. Therefore
+\[
+ P(X)=X^2(2-X)+\kappa(X-1)(X-s)(X-z),\quad
+ q(X)=(X-1)\left(-1+{s+z-2-X\over3(s-2)(z-2)}\right).
+\]
+Here κ≠0 by P(0)≠0, and K=κ(s−2)(z−2).
+Write L=1/(s−2)+1/(z−2)=3+3q(2). If j=4 then K=−4 and
+q(2)=0; if j=5 then q(2)=−(4+K)/(3K). Both imply
+P′(2)=−4+K(1−L)=−K, the derivative condition claimed above.
+
+The grade-four marked input (x−2)V+x²(x−2)², subtracting
+r²(r−2)²D to clear donor 2, vanishes through row 7. Its advance
+at rows 3 through 8, using A₀V=(1−x)V and the compensated
+identities, gives
+\[
+ 0=3x^5-15x^4+20x^3+(3x^2+3x-14)V+12W.
+\]
+An effective interior at 8 is impossible by 3x²−15x+20>0.
+On regular slots substitute V=P(x), W=q(x)P(x), a polynomial of
+degree ≤5 vanishing at the five distinct regular clocks 1,2,s,z,x₈.
+Dividing by (X−1)(X−s)(X−z) gives a quadratic with constant
+2P(0)/[(s−2)(z−2)]≠0 and leading coefficient
+[3K+4(1−κ)]/[(s−2)(z−2)]. Its two roots are 2 and x₈; their product gives
+x₈=P(0)/[3K+4(1−κ)], hence ξ as stated.
+
+#### The two determinants in the original coordinates
+
+Let g_S be the restriction of φ(c)−f to the effective slots,
+zero elsewhere. Its deleted part lies in U⊂F₅, invariant under C.
+Thus Cᵏg_S for k=1,2 lies in true E₅ with scalar model Xᵏφ.
+Its A-advance vanishes through the first interior effective
+receiver a, since the literal origin is killed by the clock mark.
+As F₆=U+fP₃(C)+ℝG and G=F(c)−e₁₉/(42b₁₉), evaluating there
+fixes the G coefficient to −J[Xᵏφ](a)/F(a). At the five regular
+slots through 8 the same advance therefore gives zeros of a
+polynomial D_k+φP₃ of degree ≤6. Their monic hull divides it.
+Modulo φ, that hull is proportional to X²(X−2t)²(X−ξ), using
+the formula for P−X²(2−X) in normalized variables. This proves
+the two determinant conditions, also when φ has a repeated root.
+They remain separate from the first two backward reads of §17;
+no assertion of independence or global closure is made.
+
 ### The fit vanishes at the origin
 
 Now \(h_1\ne0\): a living silent origin would waste one of

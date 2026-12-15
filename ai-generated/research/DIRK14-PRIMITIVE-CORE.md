@@ -45,7 +45,7 @@ strictly lower triangular matrix on the zero positions has nonzero
 consecutive lower links, since otherwise it loses rank. In particular
 a nonzero right kernel column starts at the last zero diagonal.
 
-The [three-row argument](#a-further-zero-if-both-rows-8-and-9-have-zero-diagonal)
+The [three-row argument](DIRK14-STRICT-EIGHTH-RANK.md#a-further-zero-if-both-rows-8-and-9-have-zero-diagonal)
 gives \(u_1u_2(x_2-x_1)\ne0\). It needs only independence of the
 first three rows across the input columns, the two advances,
 \(u_1\ne0\) and the zero-clock observation. Here the input indices
@@ -65,7 +65,7 @@ diagonal of \(u\), the primitive advance acts on evaluations by
 \]
 For \(j=2,3,4\), triangularity applied to \(U_j=\prod_{i\le j}(x-x_i)\)
 forces \(FU_j=U_j(x)(x-\rho_j)/(j+D)\). The
-[Newton coefficient comparison](#three-or-more-zeros-the-newton-comparison)
+[Newton coefficient comparison](DIRK14-STRICT-EIGHTH-RANK.md#three-or-more-zeros-the-newton-comparison)
 gives
 \[
  \sum_{i\le j}x_i+h_1=(j+D-1)\rho_j,\qquad
@@ -77,7 +77,7 @@ Hence \(x_3=\rho_2=\rho_3=x_4\), impossible. This uses no ordering
 of the field; the largest input index is \(a+4\le6\).
 
 **Earn a nonmonomial sextic.** The map \(P_6\) through degree six
-has a one-dimensional kernel. The [commutator calculation](#two-zero-diagonals-in-rows-8-through-12)
+has a one-dimensional kernel. The [commutator calculation](DIRK14-STRICT-EIGHTH-RANK.md#two-zero-diagonals-in-rows-8-through-12)
 maps the image through degree five under \(L=XB-BX-B^2\) into
 \(W=\operatorname{span}(u,Xu,Bu)\). This uses advances only
 through input six. If that image has dimension five, choose a

@@ -2154,3 +2154,137 @@ transfer to every ordered coefficient field by the same finite
 existential argument as in §14, including the rank and pool
 predicates. No conclusion about the unresolved cubic subcase is
 transferred.
+
+## 19. At head length four only two raw stages can remain
+
+Keep §14 and take \(r=4\), writing \(f=u_0+R(C)w\) as in §11.
+Then exactly two stages are raw. This is a written exclusion, with
+[exact arithmetic replay](reflected_weight_mod13.py), for the dirty
+latest raw pole under §14, not a new Lean certificate. The two-raw
+case remains open here and the unrestricted real ERK12 interval
+remains **19–20**.
+
+### Count the raw stages
+
+The multiplier \(P=\alpha\ne0\) is constant, so \(Bw=\alpha h+\tau\sigma\).
+Consequently the raw restriction of \(W\) has rank one and all raw
+\(h\)-pools vanish. Thus \(N=E_6\cap\ker B\) has dimension one less
+than the number of raws. There are at least eleven distinct living
+\(h\)-active clocks. By interpolation
+\(V=U+wP_4(C)\) meets \(N\) in \(U=\mathbb R d\); moreover \(V\)
+vanishes on each living \(h\)-silent slot, including the terminal.
+
+Put \(N_0=N\cap\{v:v_1=0\}\). The anchor and six ordinary moments
+put \(N_0\) in \(F_6\). If the origin is living, \(N_0=N\). If it
+is raw, then \(d_1=0\) implies \(\sigma_1=0\), so \(h_1=0\) and
+\(e_1\in N\). As in §16, \(K=L(c)-e_1\in F_6\) has terminal entry
+one, independent of \(V+N_0\). In either case
+\[
+                7=\dim F_6\ \ge\ 6+\dim N-1 .
+\]
+There are therefore at most three raw stages.
+
+### Consequences of equality
+
+Suppose there are three. Then \(F_6=V+N\) for a living origin and
+\(F_6=V+\mathbb RK\) for a raw one. On the living \(h\)-silent
+slots, the trace of \(F_6\) is zero or a multiple of \(L(c)\).
+To see why two such slots cannot share a clock, take either actual
+axis \(e_i\in E_6\) (it kills \(hP_3\) and \(\sigma\)). For its
+grade-six scalar model \(p_i\), subtract the actual polynomial
+column \(p_i(c)\). The difference is genuinely in \(F_6\) by the
+definition of the model kernel. Hence \(e_i\) on the silent living
+slots agrees with a single polynomial in the clock, either \(p_i\)
+or \(p_i+\lambda L\). It cannot take values 1 and 0 at the same
+clock.
+
+Write \(g=\varphi(c)-f\). Only these at most five silent slots
+can contribute to the quadrature for \(\varphi\) through degree
+eight. A silent slot contributes precisely when \(\varphi(c_i)\ne0\),
+and contributions cannot cancel by clock. As in §18 at least four
+clocks are effective: three would omit the terminal, forcing the
+forbidden endpoint root \(\varphi(1)=0\).
+
+With four effective clocks and a living origin, the origin is
+\(h\)-silent since \(w_1=\sigma_1=0\). Hence each endpoint is
+effective or a root of \(\varphi\). Section 18's \(D_5\) and
+reverse \(R_X\) argument applies unchanged. With four effective clocks
+and a raw origin, the remaining two raw slots are \(\sigma\)-supported
+and fit. If the terminal is effective, the four-clock raw-origin
+argument of §11 applies: a possible effective zero clock gives the
+fixed \(D_5\) veto, and otherwise \(F-kL\) and the two marked reads
+give the first pencil exclusion there. The possible extra silent
+slot has \(g_i=0\), so neither marked input receives any extra term;
+the raw origin is killed by either mark. This leaves four effective
+clocks omitting the terminal, or five including it.
+
+### A polynomial divisibility test at five clocks
+
+In the five-clock case the five silent slots include the terminal and
+the other eleven living slots have distinct active clocks. Put
+\(F=XD_5\). The terminal marker \(F(c)-e_{19}/(42b_{19})\in F_6\)
+is in \(V+N\) for a living origin; for a raw origin subtract a
+multiple \(kK\) to put it in \(V\). Thus with \(M=F\) or \(F-kL\)
+respectively,
+\[
+              M(c_i)=w_i Q(c_i)\qquad
+              (b_i\ne0,\ i\ne19),\qquad \deg Q\le4 .
+\]
+The polynomial \(M\ne0\) has four distinct zeros at the nonterminal
+silent clocks, none shared with \(\varphi\). At the eleven active
+clocks \(Rw=\varphi\); hence \(RM=\varphi Q\) identically by degree.
+For \(D=\gcd(R,\varphi)\), the factor \(\varphi/D\) divides \(M\).
+Counting degrees gives
+\[
+       \deg M-4+\deg R\le\deg\varphi
+          \le\deg M-4+\deg D .
+\]
+It follows that \(R\mid\varphi\) and \(a=\varphi/R\) has degree at
+most two. Every living active slot fits \(w_i=a(c_i)\), except
+possibly one at the root of \(R\). The paid identity
+\(b(w\odot(a(c)-w))=0\) forces that slot to fit too, since
+\(w_i\ne0\) there.
+
+### One reflected moment test for both cases
+
+In reflected clocks \(s_i=1-c_i\) there are four distinct nonzero
+contributors \(x,y,z,z'\), in reverse physical order. For five
+effective clocks put \(q(X)=a(1-X)\) and \(\rho=b\,q(Y)-\alpha h\).
+The row is supported on the five silent slots up to a multiple
+of \(\sigma\); the latter contributes nothing on their axes after
+an advance since \(\sigma A\in W\). For \(j=1,2\) the grade-two
+row with model \(q\) gives, at each of the four axes,
+\[
+                  (\rho Y^j A)_i=b_iJ[X^j q](s_i)
+\]
+by \(2+j+1+6\le11\) as in §17. Also \(b wP_9(C)=0\)
+from \(Bw=\alpha h+\tau\sigma\). Thus the five silent slots
+integrate \(q\) times every polynomial through degree nine.
+
+For four effective clocks omitting the terminal, write
+\(\varphi(1-X)=Xq(X)\) since \(\varphi(1)=0\). The same primitive
+equalities now use the row \(b\odot g\) with marks \(1,Y\)
+instead of \(\rho\) with marks \(Y,Y^2\): these are \(R_1,R_X\)
+of §17, and the terminal does not contribute. The four clocks
+integrate \(Xq\) times every polynomial through degree eight.
+
+In both cases strictness at \(x,y\) gives
+\[
+       J[Xq](x)=J[X^2q](x)=J[X(X-x)q](y)=0 .
+\]
+By §9, after normalization \(q=X^2-6xX/5+3x^2/10\) and \(y=3x/4\).
+Applying the respective quadratures to the node hull times \(P_4\)
+makes \(F(X;x)(X-z)(X-z')\) of §9 orthogonal to \(P_4\) for
+\(X\,dX\) in both cases. Already \(P_3\) is impossible. In §9's
+minor test replace each denominator by \(j+k+6-i\) for this weight.
+The \(012,013\) minors modulo 13, in descending order, are
+\[
+ (1,4,1,5,9,3,10,10,7,3,0,3,1),\qquad
+ (11,7,2,12,8,9,0,12,10,4,4,6,1).
+\]
+The [replay](reflected_weight_mod13.py) checks the two determinants
+at thirteen points, sufficient since each degree is at most twelve,
+and verifies they retain degree twelve with constant gcd. Their
+characteristic-zero resultant is therefore nonzero. This excludes
+three raws. Since \(\sigma\) requires two, exactly two remain.
+The same finite transfer as §14 applies to ordered fields.

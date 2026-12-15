@@ -2,6 +2,7 @@ module
 
 public import RKCert.ReviewedNative.SDIRK8LevelMarksNonzero
 public import RKCert.ReviewedNative.SDIRK8ActiveReachCover
+public import Mathlib.LinearAlgebra.Matrix.Block
 
 @[expose] public section
 

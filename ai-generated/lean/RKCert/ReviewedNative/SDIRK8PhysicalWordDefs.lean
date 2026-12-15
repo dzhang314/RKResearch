@@ -1,6 +1,8 @@
 module
 
-public import RKCert.ReviewedNative.ScalarWordMoments
+public import RKCert.ReviewedNative.RootedWordScalar
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
 
 @[expose] public section
 

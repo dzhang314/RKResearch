@@ -9,15 +9,9 @@ Here restrict to the old family \(b=4-a,\ t=0\) (third old row
 taps \(b-1,0\)). Both final live clocks \(T,\tau\) are outside the
 old labels. The sixth site, outside those five, is \(w\).
 
-With exactly one masked old label the chart is impossible. With no
-mask there is a nonzero polynomial cut in \((a,T)\) for each
-generic second-live placement, after rational projection of
-\(w,\tau\). Degenerate projection and first-live placements are
-explicit below; no exclusion of the zero-mask branch is claimed.
-Two or more masks are impossible under the paid physical-input
-hypotheses, independently of the complementary old-pair assumption.
-The family \(b=2a-1\) is otherwise not treated here.
-This does not change the unrestricted strict SDIRK stage bound.
+**Conclusion.** This chart is impossible. Two or more masks contradict the paid old-null rank; the one-mask replay excludes the next case. With no mask, the [generic proof](SDIRK16-COMPLEMENTARY-GENERIC.md) handles a first live clock at the fresh site when the second old clock has nonzero correction factor. The [exceptional proof](SDIRK16-COMPLEMENTARY-EXCEPTIONAL.md) excludes a first old clock with zero correction factor or reduces to it by swapping an unprotected pair whose connecting coefficient is zero. If an old clock comes first, first-row consistency forces its correction factor to vanish. The provisional polynomial cuts below are retained as derivations; they are not needed as additional assumptions.
+
+The family \(b=2a-1\), a paid short kernel, and an old endpoint are outside this result. The unrestricted strict SDIRK10 interval remains **15–17**.
 
 ## Paid spaces and endpoint projection
 

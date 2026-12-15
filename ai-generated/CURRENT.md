@@ -34,6 +34,8 @@ unrestricted real interval.
 
 Lean now verifies the [generic rank bound for the actual first-deficient terminal pencil](lean/RKCert/ReviewedNative/Chronological/AnchoredGenericPencilRank.lean) on 4.34.1 and 4.36.0. The [shared affine-matrix lemma](lean/RKCert/ReviewedNative/Chronological/AffineLeadingRank.lean) reverses only the variable rows, keeping constant equations, so a nonzero minor of the mixed leading matrix survives generically. This bounds the primitive kernel in the same quotient coordinates as the rational chain; it does not yet give a new stage bound.
 
+The [complementary-old-clock exclusion](upper-bounds/real-algebraic/SDIRK16-COMPLEMENTARY-OLD-PAIR.md) closes the real width-16 fixed-head case with nonzero defect mean, no paid length-three mean kernel, and both terminal live clocks outside the old labels. The written proof and exact replays cover all mask placements in the stated complementary family. The unrestricted real strict SDIRK10 interval remains **15–17**.
+
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior
 clock other than zero or one using word order fourteen alone. At width

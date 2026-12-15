@@ -389,6 +389,18 @@ grade at most 12, equals \(\lambda v_i\) by support and
 moments. Thus \(v_i=P(1)\). In particular
 \((A\mathbf c^{\,r})_i=1/(r+1)\) for \(0\le r\le3\).
 
+**Descent to a coefficient ring.** Suppose an 18-stage tableau over
+a nonzero commutative ring has ordinary order 13 and at most three
+nonunit diagonal entries. In every maximal residue field, the
+refunded count forces all three exceptional entries to be zero.
+Thus there are exactly three nonunit diagonal entries, all in the
+Jacobson radical. The first diagonal and the last output weight are
+units, and \(c_{18}-1\) and \(49b_{18}-1\) lie in the Jacobson radical.
+If \(i,j\) are the other two exceptional positions, then
+\((c_i-1)(c_j-1)\) lies in the radical. The field argument gives
+at least one clock-one position in each residue field, not a fixed
+choice of \(i\) or \(j\) over a general ring.
+
 ### An endpoint block pays the same critical pair
 
 In the critical case \(p=2h+\ell+1\), \(h>\ell\ge1\), orient

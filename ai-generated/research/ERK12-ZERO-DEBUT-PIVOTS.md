@@ -12,7 +12,8 @@ This is the affine forward head. The reverse normalization,
 including the donor and shifted reads, is a consequence, not an
 additional hypothesis. There is no extra omitted-clock distinctness
 hypothesis, nor a prescribed clock for the first unscored or repeated
-debut. The \(f_4=3\) and quadratic forward heads are separate.
+debut. The [quadratic forward head](ERK12-QUADRATIC-HEAD-PIVOTS.md)
+uses the same normalization below. The \(f_4=3\) case is separate.
 The unrestricted real interval remains **19–20**.
 
 Use genuine rooted grade (tree size minus one), numerical \(E_j\),
@@ -23,6 +24,9 @@ then derives the hypotheses of the same scalar/head/passive prefix
 veto used at zero debut.
 
 ## The actual reverse inlet
+
+The reverse inlet, terminal lift, shifted payments, weighted cubic
+silence and prefix ranks do not use the affine head assumption.
 
 The [outgoing gain from invariant adjoints](erk12-nineteen-aligned-minimum-small-labels/README.md#1-two-labels-three-labels-and-the-intervening-invariance-obstructions)
 gives \(\dim L_4=4\) by strict growth and the cap
@@ -334,22 +338,6 @@ Thus the maximal invariant \(K_{\max}\) of \(W\) is \(K\)
 at fresh \(v\) (including zero), and has one extra projected
 line at a scored repeat.
 
-The \(n=5\) [invariant-intermediate debit](erk12-eighteen-two-ghost-f6seven-k2-complete/README.md#1-the-small-clock-spread-would-contain-an-invariant-forward-intermediate)
-forbids invariant \(F_4\), hence \(F_5=F_4+CF_4\) and \(U\subset F_4\)
-(otherwise \(F_4+U=F_5\) is invariant). For genuine \(w\in F_4\),
-\[
- F_4=U+\mathbb Rw,\qquad F_5=U+wP_1(C),\qquad V=U+wP_2(C),
- \qquad Q-p(c)=u_0+L(C)w,\quad L\in P_1.
-\]
-We have \(BU\subset K_{\max}\), since \(B\) intertwines the clocks and
-\(BF_5\subset W\) by paid products. In fact \(Bw\notin K_{\max}\):
-otherwise \(BV\subset K_{\max}\) and so is \(B(T-F(c))\), from
-\((C-a_*I)(Q-p(c))=\delta\lambda(T-F(c))\).
-But at a retained score not supporting the possible extra invariant
-line, its projection reads \(-F(c_i)\bar b_i\ne0\).
-At the same score \(B(Q-p(c))S_R\) reads \(-p(c_i)\bar b_i\ne0\)
-by the single-clock donor and the literal terminal. Thus \(L\ne0\).
-
 For \(u_3\in F_3\) the three genuine rows \(Bu_3,(Bu_3)C,(Bu_3)C^2\)
 belong to \(W\). The [paid clock-growth rule](RK-CLOCK-POOL-QUOTIENT-ERK12.md#paid-defect-growth-in-the-clock-pool-quotient)
 makes these rows independent modulo \(K_{\max}\) unless \(Bu_3\)
@@ -371,8 +359,7 @@ Here \((u_3)_{19}=0\) by the paid \(T\)-product, and this is
 not a product of shortened columns. The two marked rows stay in the
 same rank-two projected hyperplane, since \(S_R\) intertwines clocks
 and \(g_{14}\ne0\). The same growth rule therefore gives \(BF_3\subset
-K_{\max}\) for fresh \(v\) too. Since \(Bw\notin K_{\max}\), it follows
-that \(F_3\subset U\).
+K_{\max}\) for fresh \(v\) too.
 
 The restriction rank of \(W\) on 12–19 is five by the three retained
 reads and the two raw pivots. Thus the prefix 1–11 has \(E_6\)
@@ -384,6 +371,49 @@ sixth normalized reflected Lobatto moment \(43/300\) gives
 \(\ell_6G=-bP\,\delta^6/1800\ne0\).
 It kills \(P,T\), and \(T\)'s model has exact degree six, so the
 \(E_5\) prefix kernel is exactly \(\mathbb R Q\); its rank is ten.
+
+## The paid cyclic head and marker
+
+For a genuine one-escape decomposition \(F_5=U+wP_{r-1}(C)\),
+\(V=U+wP_r(C)\), write \(Q-p(c)=u_0+L(C)w\) in \(F_5\),
+with \(u_0\in U,\ L\in P_{r-1}\).
+We have \(BU\subset K_{\max}\), since \(B\) intertwines the clocks and
+\(BF_5\subset W\) by paid products. In fact \(Bw\notin K_{\max}\):
+otherwise \(BV\subset K_{\max}\) and so is \(B(T-F(c))\), from
+\((C-a_*I)(Q-p(c))=\delta\lambda(T-F(c))\).
+But at a retained score not supporting the possible extra invariant
+line, its projection reads \(-F(c_i)\bar b_i\ne0\).
+At the same score \(B(Q-p(c))S_R\) reads \(-p(c_i)\bar b_i\ne0\)
+by the single-clock donor and the literal terminal. Thus \(L\ne0\).
+
+### Why the two heads exhaust \(f_4=4\)
+
+The rank-six spread of \(F_5\) gives the [one-escape filtration](erk-midpoint-adjoint-no-first-saturation/README.md#3-exact-original-fourth-grade-head-only-at-its-stated-rank)
+used above. The \(r\) paid rows \(BC^j w\), \(0\le j<r\), are
+independent modulo \(K_{\max}\). A first dependence, together with
+\(Bw\notin K_{\max}\), would give a larger invariant subspace of \(W\).
+Thus \(BF_3\subseteq K_{\max}\) gives \(F_3\subseteq U\).
+The two independent prefix reads at rows 2 and 3 give \(\dim U\ge2\).
+
+The \(n=5\) [rank gain across an invariant intermediate](../PROOF-CORE.md#rank-gain-across-an-invariant-intermediate)
+applies at \(F_4\) itself, so \(F_4\) cannot be invariant when
+\(f_5-f_4=1\). If \(U\not\subseteq F_4\), then \(F_4+U=F_5\)
+is invariant since \(CF_4\subseteq F_5\), contradicting its rank-six
+spread. Therefore \(U\subsetneq F_4\), so \(\dim U\le3\).
+The affine and quadratic arguments exhaust this inlet at \(f_4=4\);
+they do not cover \(f_4=3\).
+
+## The affine head
+
+The \(n=5\) [invariant-intermediate debit](erk12-eighteen-two-ghost-f6seven-k2-complete/README.md#1-the-small-clock-spread-would-contain-an-invariant-forward-intermediate)
+forbids invariant \(F_4\), hence \(F_5=F_4+CF_4\) and \(U\subset F_4\)
+(otherwise \(F_4+U=F_5\) is invariant). For genuine \(w\in F_4\),
+\[
+ F_4=U+\mathbb Rw,\qquad F_5=U+wP_1(C),\qquad V=U+wP_2(C),
+ \qquad Q-p(c)=u_0+L(C)w,\quad L\in P_1.
+\]
+Since \(F_3\subset F_4\), \(BF_3\subset K_{\max}\) and
+\(Bw\notin K_{\max}\), we have \(F_3\subset U\).
 With \(Q=0\) on this prefix, \(Q-p(c)=u_0+L(C)w\) eliminates
 the highest \(w\)-mark when \(L\) is nonconstant, leaving six
 scalar marks and \(w\) besides \(U\); if \(L\) is constant nonzero
@@ -525,7 +555,12 @@ Evaluating the marker at \(x,y\ne z\) yields
 \(w_s\) proportional to \(s\Pi_3(s)\), with the same nonzero
 factor at both. Therefore \(\Pi_3(x)+\Pi_3(y)=0\).
 
-Put \(a=a_*\). For the monic \(D_5/132\), its first three
+### The shared complementary-cubic gate
+
+For distinct proper roots \(a,z\) of \(D_5\), the relations
+\(x+y=z,\ xy=z^2/5,\ \Pi_3(x)+\Pi_3(y)=0\) are incompatible,
+where \(\Pi_3\) is the monic cubic of the other three roots.
+For the monic \(D_5/132\), its first three
 elementary coefficients are \(e_1=5/2,e_2=25/11,e_3=10/11\).
 If \(S_i\) are the three for \(\Pi_3\), use
 \[
@@ -555,6 +590,7 @@ residues (rows \(z\) in that order, \(a\) increasing except \(z\)):
 The [shared exact check](erk12-fixed-suffix-clock-pool/quartic_rank_three.py)
 gives product 36 modulo 43, so the multiplication determinant
 on the monic algebra is nonzero in characteristic zero. Hence
-\(K\) cannot vanish on the actual pair. This exhausts all passive, scalar and head pivot orders for the
-stated affine invariant-third chart, at every debut and with any
-omitted-clock aliases. It is a written proof, not a Lean certificate.
+\(K\) cannot vanish on the actual pair. This exhausts all passive,
+scalar and head pivot orders for the stated affine invariant-third
+chart, at every debut and without an extra omitted-clock guard.
+It is a written proof, not a Lean certificate.

@@ -657,46 +657,19 @@ the raw suffix row 18 is dirty.
 
 Let \(x,y,z\) be the first three nonzero clean clocks in the
 physical prefix. They are distinct and are roots of
-\(M_\tau=(X-t)q_\tau\). Set \(H=X(X-x)(X-y)\).
-For the two scalar inputs \(H,XH\), genuine \(U\)-corrections
-clear the dirty rows before \(z\). Their advances are zero on
-the first three clean rows, so \(JH,J(XH)\) at \(x,y,z\) belong
-to the clean \(F_5\) plane spanned by \(w,Xw\).
-The first two primitive coordinates have determinant
-\(x^3y^3(x-y)^3/120\ne0\); in particular \(w_x,w_y\ne0\).
-On these clean rows \(w=-p/(X-\gamma)\).
-
-There is also a third genuine grade-four direction. For any
-\(F\in HP_2\), put \(h=-F(\gamma)/p(\gamma)\) and
-\(f=(F+hp)/(X-\gamma)\), of degree at most four. The actual
-\(f(c)+hw\), corrected by \(U\), vanishes before the clean read
-at \(z\): there are only three physical dirty rows
-to clear, and the preceding clean clocks are \(0,x,y\).
-The primitive read of \(f\) thus lies in the same two-dimensional
-plane. As \(p(x),p(y)\ne0\), the map \(F\mapsto f\) is injective.
-A nontrivial kernel of the three primitive reads satisfies
-\(Jf\propto X^2(X-x)(X-y)(X-z)\), using \(f(0)=0\).
-Reading \((X-\gamma)f=hp\) at \(x,y\) gives
+\(M_\tau=(X-t)q_\tau\). Apply the [three-read bridge](../RK-FOUR-CLEAN-READS.md#the-three-read-bridge):
+\(U\) clears the dirty prefix coordinates and the fifth clean trace is
+\(wP_1(c)\). The genuine grade-four kernel is built directly with the
+two clean zeros of \(f(c)+hw\), not by marker division. The bridge
+gives \(w_x,w_y\ne0\). The clean marker guards
+\(x,y,z\ne\gamma\) remain in force, so \(p(x),p(y)\ne0\).
+Substituting the marker into the bridge equation gives
 \[
  A_x(x-z)+A_y(y-z)=0,\quad
- A_x=x^2(x-\gamma)p(y),\quad A_y=y^2(y-\gamma)p(x).
+ A_x=x^2(x-\gamma)p(y),\quad A_y=y^2(y-\gamma)p(x),
 \]
-
-For clarity the other equation follows from the two primitive
-minors. With
-\(K_x=3xy-2xz-5y^2+4yz\), \(K_y=5x^2-3xy-4xz+2yz\), the
-\(x,z\) and \(y,z\) minors are respectively
-\(x^3z^2(x-z)^2K_x/120\) and
-\(-y^3z^2(y-z)^2K_y/120\). Comparing them with the common
-multiple of the \((w,Xw)\) minors and eliminating \(w_z\) gives
-\[
- x A_x(z-x)K_x+y A_y(z-y)K_y=0.
-\]
-The preceding kernel identity and the nonzero factors
-\(A_x,A_y,z-x,z-y\) reduce this to \(xK_x=yK_y\).
-Consequently, writing \(n=-xy(x+y)\) and
-\(d_0=x^2-4xy+y^2\), one has \(z=n/d_0\).
-Indeed \(d_0=0\) would also give \(x+y=0\), impossible.
+Also \(z=n/d_0\), where
+\(n=-xy(x+y)\) and \(d_0=x^2-4xy+y^2\ne0\).
 Substituting back and cancelling \(x-y\) gives a symmetric
 polynomial gate
 \[
@@ -1033,11 +1006,11 @@ The primitive defect, after subtracting \(Jf(c)\), is genuine \(F_5\).
 At each selected effective clock \(s\) the detector kills \(U\),
 evaluates scalar polynomials at \(s\), and reads \(w=-p(s)/L(s)\);
 for \(t\) these follow from the same-clock support and normalization
-of \(\ell\). Thus the actual primitive equations are the preceding
-clean-trace equations. At rank three use \(H,XH\) and the third
-input with \(Lf-ph\in HP_2\), at the first three nonzero effective
-reads; the same pair gates yield the degree-preserved resultant
-contradiction. At rank two use \(H=X(X-x)(X-y)(X-z)\) at the
+of \(\ell\). At rank three these are exactly the detector
+hypotheses of the [three-read bridge](../RK-FOUR-CLEAN-READS.md#the-three-read-bridge),
+so the same pair gates yield the degree-preserved resultant
+contradiction. The strictly physical consecutive fourth-read
+lemma is not used here. At rank two use \(H=X(X-x)(X-y)(X-z)\) at the
 first four nonzero effective reads; the same determinant and its
 mod-29 product yield the contradiction. This forces \(\mathbf1_t\in U\)
 without a new arithmetic test.
@@ -1152,8 +1125,8 @@ In this saturated prefix \(F_3\subset U\). Its reads vanish on
 all core-clean prefix rows by \(BF_3\subset K\) (or by the origin
 at row 1). Match its other three reads by \(U\); the difference
 is genuine pure and in the prefix kernel \(\mathbb RQ\), hence zero.
-Let \(I\) be the three core-unclean physical indices and \(\ell\) any
-nonzero row on \(I\) killing \(F_3|_I\); its kernel is exactly \(F_3|_I\).
+On the three core-unclean physical indices \(I\), \(F_3|_I\)
+has rank two.
 
 Physical rows 2 and 3 are core-unclean. If \(c_2=0\), row 2
 duplicates the core-clean origin. Thus \(d_2=-c_2^2/2\ne0\).
@@ -1174,97 +1147,20 @@ of \(y\). Their primitive reads at \(x,y\) would lie in the single
 \(-x^3 y^2(x-y)^2/24\ne0\). Thus \(I\) consists of rows 2, 3 and
 one of 4 or 5, and \(y,z\) occur at 6, 7.
 
-### A cubic kernel that cannot live only at the raw clock
-
-The grade-four inputs in the preceding rank-three pair proof are
-valid on these same \(x,y,z\), because \(U\) clears all three
-core-unclean reads. In particular, with \(w_s=-p(s)/(s-\gamma)\)
-on these clocks, that proof gives \(w_x,w_y\ne0\) and
-\[
- x^2w_y(x-z)+y^2w_x(y-z)=0,\qquad
- z=\frac{-xy(x+y)}{D},\qquad D=x^2-4xy+y^2\ne0 .
-\]
-
-For \(f\in HP_1\) with \(\ell f(c)=0\), a genuine \(F_3\) correction
-clears all of \(I\). The advance vanishes on \(x,y\), so \(Jf\) on
-these clocks is in the \(F_4\) clean trace line \((w_x,w_y)\).
-For \(f=H(X-s)\), the line test, after eliminating \(w_y/w_x\)
-with the preceding relation, is
-\[
- (x-z)\bigl(3y^2-4xy+s(6x-4y)\bigr)+x(y-z)(2s-x)=0.
-\]
-Substituting \(z=-xy(x+y)/D\), its left hand side is
-\(6x(x-y)^3(s-y)/D\). Thus the line test is nonzero on
-\(HP_1\) and its kernel is \(\mathbb R\,H(X-y)\). The kernel of
-\(f\mapsto\ell f(c)\) on that two-dimensional room is contained
-in this line, so it equals it. In particular
-\[
- \ell\,H(c)\ne0,\qquad \ell\bigl(X(X-x)(X-y)\bigr)(c)=0 .
-\]
-If all nonzero clock pools of \(\ell\) lie at \(t\), this is impossible:
-then either \(\ell\) vanishes on all scalars, or the second read is
-a nonzero multiple of \(t(t-x)(t-y)\).
-
 ### The fourth clean read closes the core
 
-Keep the saturated rank-three notation. The clean \(F_5\) trace is
-\(wP_1(c)\), not the quadratic trace of rank two, because
-\(F_5=U+wP_1(c)\) and \(U\) vanishes at the selected reads. Write
-\(q=c_8\) for the fourth nonzero core-clean clock, immediately
-after \(z=c_7\), and set \(H_3=X(X-x)(X-y)\).
-The cubic kernel supplies an actual grade-three input \(Z_3\),
-of model \(H_3\), by correcting \(H_3(c)\) using \(F_3\) on \(I\).
-It is zero at every physical index before \(z\), and
-\((Z_3)_z=H_3(z)\ne0\). Thus \(AZ_3\) is zero through \(z\),
-and \(A^2 Z_3\) is zero through \(q\). The resulting double
-primitive \(J^2 H_3\) belongs to the clean \(F_5\) trace on
-\(x,y,z,q\). Also \(H_3(X-z)\) is a genuine degree-four scalar
-input whose \(U\)-correction is zero before \(q\), so its primitive
-belongs to that trace. Adding the two and integrating by parts
-puts \((X-z)JH_3\) in \(wP_1\) on these four reads.
-
-Let \(\kappa=JH_3(x)/w_x\). The grade-four actual defect
-\(AZ_3-JH_3(c)\) has clean trace \(-\kappa w\), by its zero
-advance at \(x\). If \(w_z\ne0\), the affine multiplier of
-\((X-z)JH_3\) vanishes at \(z\) and evaluates to
-\((x-z)\kappa\) at \(x\), so it equals \((X-z)\kappa\). At
-\(q\) this gives \(JH_3(q)=\kappa w_q\), hence \((AZ_3)_q=0\).
-Strictness and the consecutiveness of \(z,q\) leave only the
-source at \(z\), so \(A_{q,z}=0\) since \(H_3(z)\ne0\).
-
-This conflicts with the same genuine grade-four three-read kernel
-used in the pair proof. Its nonzero model \(f\) comes from
-\(F\in H_3P_2\) via \(h=-F(\gamma)/p(\gamma)\),
-\(f=(F+hp)/(X-\gamma)\). Choose \(u_4\in U\) so that \(Z_4=f(c)+hw+u_4\)
-vanishes at all physical indices before \(z\), and taking a
-nontrivial kernel of the three primitive reads gives
-\(Jf=\sigma X^2(X-x)(X-y)(X-z)\), \(\sigma\ne0\).
-Its \(F_5\) defect \(AZ_4-Jf(c)\) vanishes at \(x,y\), so its
-affine clean multiplier is zero since \(w_x,w_y\ne0\) and \(x\ne y\).
-It follows that
-\((AZ_4)_q=Jf(q)=\sigma q^2(q-x)(q-y)(q-z)\ne0\),
-as all four clocks are distinct and nonzero. Again the only possible
-source is at \(z\), contradicting \(A_{q,z}=0\).
-Thus \(w_z=0\).
-
-The same true grade-four inputs \(H_3,XH_3\), corrected before
-\(z\), then have \(JH_3(z)=J(XH_3)(z)=0\) because the clean
-trace vanishes at \(z\). Divide these two scalar equalities by
-\(z^2/12\) and \(z^3/60\), respectively:
-\[
- 3z^2-4(x+y)z+6xy=0,\qquad
- 12z^2-15(x+y)z+20xy=0.
-\]
-Hence \(xy=3z^2/10,\ x+y=6z/5\). Also \(p(z)=0\), by the
-marker relation at the genuine core-clean row \(z\). Put
-\(\xi=x/z,\ \eta=y/z\) and
+Here \(q=c_8\) follows \(z=c_7\) immediately, \(U\) is onto
+\(I\), and \(F_3|_I\) has codimension one. The [four-read
+lemma](../RK-FOUR-CLEAN-READS.md#the-fourth-read) acts on the
+genuine \(F_4,F_5\) traces \(w,wP_1(c)\). It forces \(w_z=0\),
+\(xy=3z^2/10\), and \(x+y=6z/5\). In particular \(P(z)=0\)
+for
 \[
  P(Z)=132Z^4-264Z^3+168Z^2-36Z+2,\qquad p(X)=(\lambda/2)XP(X).
 \]
-Thus \(P(z)=0\), \(\xi+\eta=6/5\), \(\xi\eta=3/10\).
-The earlier equation \(x^2w_y(x-z)+y^2w_x(y-z)=0\), with the
-genuine marker reads substituted and the nonzero factors cancelled,
-now requires
+With \(\xi=x/z,\ \eta=y/z\), equation (3) of the
+[real marker bank](../RK-FOUR-CLEAN-READS.md#the-real-lobatto-escape-is-a-finite-bank-of-affine-markers)
+at \(L=X-\gamma\) requires
 \[
  G=\xi(\xi z-\gamma)(\xi-1)P(\eta z)
    +\eta(\eta z-\gamma)(\eta-1)P(\xi z)=0 .

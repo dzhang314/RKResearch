@@ -195,3 +195,9 @@ by \((XR)'=XR'+R\) and the same lift rule. It vanishes through \(e\), hence ever
            (e-f)B_{f,e}\epsilon_e R'(e)=0,\qquad B_{f,e}=0.
 \]
 In the two original identities for \(v\), only \(d\) can now contribute at \(f\), giving \((f-d)v_f=0\). Thus the six columns vanish through \(f\). Their model values force rank six in \(\pi F_7\) on the six labels, contradicting the cap.
+
+Under the genuine real four-core prefix hypotheses, the
+[automatic calibration bridge](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md)
+supplies the ratio used here. Both the one- and four-dirty-clock routes
+retain the same first-six seeded distinct condition and the terminal and
+raw-space hypotheses of this exclusion.

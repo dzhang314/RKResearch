@@ -370,3 +370,20 @@ Both Lean 4.34.1 and 4.36.0 emitted the five named modules and passed the
 theorem signatures are unchanged. The result is existence of a rational
 chain, not an invertible rational transfer, and does not yet raise the
 Lean-certified stage floor.
+
+### Translation and stabilization of rational start spaces
+
+The [rational parameter shift](../../lean/RKCert/ReviewedNative/Chronological/RationalParameterShift.lean)
+extends polynomial translation to the rational function field.
+The [shifted start flag](../../lean/RKCert/ReviewedNative/Chronological/ShiftedStartFlag.lean)
+proves that before the chain length a nested start space stabilizes
+if that length covers the codimension of the dead subspace and a
+chain has its head outside that subspace.
+The [translated pencil client](../../lean/RKCert/ReviewedNative/Chronological/TranslatedChainStarts.lean)
+untwists rational states and identifies the translated kernels.
+
+All three modules and the [named import audit](AuditShiftedStartFlag.lean)
+passed on Lean 4.34.1 and 4.36.0 with identical theorem types and standard
+axioms. This is the abstract stabilization step, not yet the full concrete
+RK transfer: the concrete head and prefix rank estimates and the
+no-predecessor proof are still separate.

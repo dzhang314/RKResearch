@@ -56,3 +56,8 @@ The derivatives at \(1,r\) are \(-a,-b\); they give exactly the displayed gate, 
 Under the additional calibration, rank and terminal hypotheses, the
 [six-label proof](ERK12-FOUR-CORE-SIX-LABEL-EXCLUSION.md) rules out the
 full stated prefix, including the critical third label.
+
+The [repeated-fourth-receiver theorem](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-REPEATED-RECEIVER.md)
+also rules out a first proper living receiver in the fourth comparison
+position when it repeats the immediately preceding label and the
+stated terminal and raw-space hypotheses hold. It needs no calibration.

@@ -54,6 +54,60 @@ Together these arguments separate two jobs: use order conditions to obtain actua
 
 The [direct-caller replay receipt](PROOF-CORE-REPLAY.json) records the shared separator and triangular helper checks on Lean 4.34.1 and 4.36.0. No earlier theorem statement changed.
 
+## Delete a matched stage at a pure pivot
+
+Suppose a lower-triangular tableau has ordinary rooted order at least \(p\). A stage \(k\) can be removed if, for some grade \(1\le d\le p-1\), two facts hold:
+
+1. On \(E_{d-1}\), stage \(k\) has the same evaluation as a stage \(i<k\).
+2. Some \(\mathbf v\in F_d\) vanishes strictly before \(k\) and has \(v_k\) a unit.
+
+Any number of distinct stages meeting these conditions can be removed simultaneously. The smaller tableau retains order at least \(p\) and the original diagonal entries at every retained stage. This applies to ERK, DIRK and strict SDIRK over any nonzero commutative unital ring; no positivity or field rank is needed.
+
+**Make the copies without losing order information.** Normalize \(v_k=1\) and set
+\[
+ r_k^{\mathsf T}\coloneqq\mathbf e_k^{\mathsf T}-\mathbf e_i^{\mathsf T},
+ \qquad S_k\coloneqq I-\mathbf v r_k^{\mathsf T}.
+ \tag{4}
+\]
+The map \(S_k\) changes no read before \(k\), makes the two reads equal, and fixes every vector that already satisfies the equality. On \(E_j\) its change lies in \(F_j\): it is zero if \(j<d\), and otherwise \(\mathbf v\in F_d\subseteq F_j\). Apply these maps in increasing order of the deleted indices to obtain \(S\). Later maps preserve the earlier equalities, so \(S\) projects onto the space satisfying them all. Every application preserves \(E_j\) and changes a vector there only by an element of \(F_j\).
+
+**Build the smaller tableau.** Let \(P\) restrict to the retained indices and let \(R\) restore the copies, recursively following the earlier index until it is retained. Then \(PR=I\) and \(RPS=S\). Define
+\[
+ A'\coloneqq PSAR,\qquad \mathbf b'^{\mathsf T}\coloneqq\mathbf b^{\mathsf T}\!R .
+ \tag{5}
+\]
+All maps use only current or earlier indices, so \(A'\) is lower triangular. At a retained index the diagonal contribution can only come from that same index in each factor, and both reconstruction factors have coefficient one there. Thus \(A'\) keeps each retained diagonal.
+
+For every tree \(t\) of grade \(j\le p-1\), its new weight vector, restored by \(R\), differs from the original by an element of \(F_j\). The leaf is unchanged because \(R\) preserves \(\mathbf1\). For extension, \(RA'=SAR\), and \(A F_j\subseteq F_{j+1}\). For a rooted sum, \(R\) preserves entrywise products exactly, and \(F_g\odot E_h\subseteq F_{g+h}\) at the grades used. These two inclusions hold because extending or joining equal-size normalized trees introduces the same factorial multiplier on each side; the tall-tree condition makes \(p!\) a unit. Thus the two operations prove the claim by induction. The output \(\mathbf b^{\mathsf T}\) kills \(F_j\), so \(\mathbf b'^{\mathsf T}\) gives the original elementary weights through order \(p\).
+
+For a single deletion, the exact advance discrepancy is
+\[
+ T\coloneqq PS_k,\qquad A'T-TA=-(TA\mathbf v)r_k^{\mathsf T}.
+ \tag{6}
+\]
+It factors through one scalar and vanishes when the removed line is \(A\)-invariant. When it does not vanish, the graded argument above, not exact intertwining, supplies full ordinary order. In particular \(q\) such stages cost \(q\) beyond the minimum stage count in the same class over the same ring. This extends the [pure coordinate deletion](research/ERK11-SHARP-PREFIX-PURE-TAIL.md#zero-coefficients-causal-pure-coordinate-deletion-and-scope) to nonliteral pure directions with matching stage profiles; a general linear prediction is not used in place of a copy here.
+
+**A sharp rational example.** The five-stage ERK tableau
+\[
+ A\coloneqq\begin{pmatrix}
+ 0&0&0&0&0\\
+ 1/3&0&0&0&0\\
+ -1/3&1&0&0&0\\
+ 2/3&-1&1&0&0\\
+ 0&1&1&-1&0
+ \end{pmatrix},\qquad
+ \mathbf b^{\mathsf T}\coloneqq\tfrac18(1,3,2,1,1).
+ \tag{7}
+\]
+has order four. Stages three and four agree through grade two, but not through grade three. With
+\[
+ \mathbf d\coloneqq A\mathbf c-\tfrac12\mathbf c^{\odot2},
+ \qquad
+ \mathbf h\coloneqq A\mathbf c^{\odot2}-\tfrac13\mathbf c^{\odot3},
+ \tag{8}
+\]
+the grade-three pure vector \(\tfrac32[(C-I)\mathbf d+3\mathbf h]=\mathbf e_4-\mathbf e_5\) starts at stage four. All five weights are nonzero, so no literal coordinate vector is pure at a paid grade. The corrected deletion yields the classical four-stage 3/8 rule, whereas using \(PAR\) in place of \(PSAR\) gives \(1/18\) instead of \(1/12\) on the order-four condition for \(\mathbf b^{\mathsf T}\!A\mathbf c^{\odot2}\). Thus the conditional five-stage floor is attained, and the correction is necessary in this example. The [exact rational replay](research/graded-pair-cut.py) checks all eight order conditions and both reductions. This is a written theorem, not a Lean certificate or a new unrestricted bound.
+
 ## Rank gain across an invariant intermediate
 
 Let \(F\subseteq U\subseteq H\) be finite-dimensional subspaces and

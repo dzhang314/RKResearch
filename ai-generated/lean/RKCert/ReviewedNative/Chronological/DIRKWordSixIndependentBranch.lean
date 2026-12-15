@@ -360,24 +360,23 @@ private theorem independent_affine_model {p : ℕ}
     ring
 
 /-- The six-column chart cannot have both a one-dimensional exit
-and a two-grade deficit of three. The dependent branch uses the
-literal checked exclusion; the independent branch isolates the
-four polynomial columns of the same minor. -/
-private theorem forward_word_six_caps_impossible {s p : ℕ}
+and a paid singular minor. The two affine cases use the same minor;
+the proof does not depend on which rank cap made it singular. -/
+private theorem forward_word_six_singular_minor_impossible {s p : ℕ}
     {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
-    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
-    (small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4) + 3)
+    (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
     (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
     let U := acWordZeroSpace A 6
     let f (j : Fin 6) := normalize U (nodes A ^ (j.val+1))
-    ∀ _ : WeakRowCompression (d:=5) f ((normalize U).comp (mat A)), False := by
+    ∀ C : WeakRowCompression (d:=5) f ((normalize U).comp (mat A)),
+      (six_head_minor (fun j => f j (C.label 0)) (nodes A (C.label 0))).det = 0 → False := by
   dsimp only
-  intro C
+  intro C singular
   let r (i j : Fin 6) := normalize (acWordZeroSpace A 6) (nodes A ^ (j.val+1)) (C.label i)
   let x (i : Fin 6) := nodes A (C.label i)
   let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
   obtain ⟨u,_,clock,center,guard,noThree,_,nondep⟩ :=
-    forward_word_six_dependent_affine_excluded ha ho hp small cap C
+    forward_word_six_dependent_affine_excluded_of_singular_minor ho hp cap C singular
   have clock₅ (i : Fin 6) (j : Fin 5) :
       r i j.succ = x i*r i j.castSucc+u i*(r 0 j.succ-x 0*r 0 j.castSucc) := clock i j.castSucc
   have cent (i j : Fin 6) : n j*((∑ l, C.B i l*r l j)-u i*C.B 0 0*r 0 j) =
@@ -491,10 +490,8 @@ private theorem forward_word_six_caps_impossible {s p : ℕ}
   have hcase : x 0*δ = 1 ∨ L.degree < (1 : WithBot ℕ) := by
     by_cases tδ : x 0*δ = 1
     · exact Or.inl tδ
-    · have sing : (six_head_minor (r 0) (x 0)).det = 0 :=
-        forward_word_six_greedy_minor_of_dim_cap ha ho (by omega) small C
-      have cz := affine_profile_minor_forces_constant units (by omega) (r 0) v (x 1) c (x 0) γ δ
-        sModel model live key dnz tδ sing
+    · have cz := affine_profile_minor_forces_constant units (by omega) (r 0) v (x 1) c (x 0) γ δ
+        sModel model live key dnz tδ singular
       right
       rw [show L = Polynomial.C (x 1) by simp [L,cz]]
       exact (degree_C_le).trans_lt (by decide)
@@ -529,17 +526,15 @@ private theorem forward_word_six_caps_impossible {s p : ℕ}
   linear_combination two-three
 
 
-/-- At word order at least twelve, a one-dimensional forward exit
-from grade six forces four dimensions since grade four. All six
-positive clock inputs are separated by the shifted Hilbert moments,
-so this statement needs no compression witness as a hypothesis. -/
-theorem forward_word_grade_six_gain_of_small_exit {s p : ℕ}
+/-- The shifted Hilbert moments supply the same scan for either
+minor payment. No row or coefficient data are reselected on the
+two branches of the disjunction. -/
+private theorem forward_word_six_paid_caps_impossible {s p : ℕ}
     {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
     (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 12 ≤ p)
-    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
-    finrank K (acWordZeroSpace A 4) + 4 ≤ finrank K (acWordZeroSpace A 6) := by
-  by_contra z
-  have small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4)+3 := by omega
+    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1)
+    (small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4) + 3 ∨
+      finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 5) + 1) : False := by
   let U := acWordZeroSpace A 6
   let P (j : Fin 6) := normalize U (nodes A ^ (j.val+1))
   have sep : Function.Injective (Fintype.linearCombination K P) := by
@@ -572,6 +567,29 @@ theorem forward_word_grade_six_gain_of_small_exit {s p : ℕ}
     change (A *ᵥ v) i = 0
     rw [lowerTriangular_mulVec_pivot ha i v (fun k hk => h k hk.le),h _ le_rfl,mul_zero]
   obtain ⟨C⟩ := weakRowCompression_exists P _ (normalize_comp_weak U causal) sep
-  exact forward_word_six_caps_impossible ha ho (by omega) small cap C
+  exact forward_word_six_singular_minor_impossible ho (by omega) cap C
+    (forward_word_six_greedy_minor_of_dim_caps ha ho (by omega) small C)
+/-- At word order at least twelve, a one-dimensional forward exit
+from grade six forces four dimensions since grade four. All six
+positive clock inputs are separated by the shifted Hilbert moments,
+so this statement needs no compression witness as a hypothesis. -/
+theorem forward_word_grade_six_gain_of_small_exit {s p : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 12 ≤ p)
+    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
+    finrank K (acWordZeroSpace A 4) + 4 ≤ finrank K (acWordZeroSpace A 6) := by
+  by_contra z
+  have small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4)+3 := by omega
+  exact forward_word_six_paid_caps_impossible ha ho hp cap (Or.inl small)
+
+/-- A single forward exit at grade seven also forces two new
+directions from grade five to grade six. -/
+theorem forward_word_grade_six_adjacent_gain_of_small_exit {s p : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 12 ≤ p)
+    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
+    finrank K (acWordZeroSpace A 5) + 2 ≤ finrank K (acWordZeroSpace A 6) := by
+  by_contra z
+  exact forward_word_six_paid_caps_impossible ha ho hp cap (Or.inr (by omega))
 
 end RKResearch.Certified.Graded.Chronological

@@ -93,13 +93,12 @@ private theorem paid_six_zero_runs (r B : Fin 6 → Fin 6 → K) (x : Fin 6 → 
     exact conflict j z₀ z₁ i hi before (zeroHead h i ne)
 
 
-/-- The two dimension caps and the same native six-column scan
-exclude the dependent affine factors. The surviving witness keeps
-its centered and clock recurrences, not just its nonzero coupling. -/
-theorem forward_word_six_dependent_affine_excluded {s p : ℕ}
+/-- For a paid singular minor the actual common exit cannot have
+dependent affine factors. The proof also supplies both causal zero
+exclusions for this same scan. -/
+theorem forward_word_six_dependent_affine_excluded_of_singular_minor {s p : ℕ}
     {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
-    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
-    (small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4) + 3)
+    (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
     (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
     let U := acWordZeroSpace A 6
     let f (j : Fin 7) := normalize U (nodes A ^ (j.val+1))
@@ -108,6 +107,11 @@ theorem forward_word_six_dependent_affine_excluded {s p : ℕ}
       let r (i j : Fin 6) := P j.castSucc i
       let x (i : Fin 6) := nodes A (C.label i)
       let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
+      (Matrix.of fun j : Fin 4 =>
+        ![r 0 j.succ.castSucc-x 0*r 0 j.castSucc.castSucc,
+          r 0 j.succ.castSucc/((j.val+2 : ℕ) : K),
+          r 0 j.succ.succ/((j.val+3 : ℕ) : K),
+          r 0 j.succ.succ/(((j.val+2)*(j.val+3) : ℕ) : K)]).det = 0 →
       ∃ u : Fin 6 → K, u 0 = 1 ∧
         (∀ i j, P j.succ i = x i*r i j+u i*(P j.succ 0-x 0*r 0 j)) ∧
         (∀ i j, n j*((∑ l, C.B i l*r l j)-u i*C.B 0 0*r 0 j) =
@@ -118,7 +122,7 @@ theorem forward_word_six_dependent_affine_excluded {s p : ℕ}
         (x 0 = 0 → ∀ j : Fin 5, ¬ (r 0 j.castSucc = 0 ∧ r 0 j.succ = 0)) ∧
         (x 1*(C.B 1 0-u 1*C.B 0 0)+x 0*u 1*C.B 1 1 = 0 → False) := by
   dsimp only
-  intro C
+  intro C singular
   let r (i j : Fin 6) := normalize (acWordZeroSpace A 6)
     (nodes A ^ (j.val+1)) (C.label i)
   let x (i : Fin 6) := nodes A (C.label i)
@@ -184,6 +188,32 @@ theorem forward_word_six_dependent_affine_excluded {s p : ℕ}
     (ho.hasQuadratureOrder.isUnit pos pay).ne_zero
   exact dependent_affine_six_impossible units hp (r 0) (r 1) independent (x 0) (u 1)
     (x 1) (C.B 1 1) e dependent (guard 1 (by decide)) noThree noPair affine clock₂
+    singular
+/-- The two dimension caps and the same native six-column scan
+exclude the dependent affine factors. The surviving witness keeps
+its centered and clock recurrences, not just its nonzero coupling. -/
+theorem forward_word_six_dependent_affine_excluded {s p : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 7 ≤ p)
+    (small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4) + 3)
+    (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1) :
+    let U := acWordZeroSpace A 6
+    let f (j : Fin 7) := normalize U (nodes A ^ (j.val+1))
+    ∀ C : WeakRowCompression (d:=5) (fun j => f j.castSucc) ((normalize U).comp (mat A)),
+      let P (j : Fin 7) (i : Fin 6) := f j (C.label i)
+      let r (i j : Fin 6) := P j.castSucc i
+      let x (i : Fin 6) := nodes A (C.label i)
+      let n (j : Fin 6) : K := ((j.val+2 : ℕ) : K)
+      ∃ u : Fin 6 → K, u 0 = 1 ∧
+        (∀ i j, P j.succ i = x i*r i j+u i*(P j.succ 0-x 0*r 0 j)) ∧
+        (∀ i j, n j*((∑ l, C.B i l*r l j)-u i*C.B 0 0*r 0 j) =
+          x i*r i j-x 0*u i*r 0 j) ∧
+        (∀ i ≠ 0, x i = 0 → x 0*u i ≠ 0) ∧
+        (∀ j : Fin 4, ¬ (r 0 j.castSucc.castSucc = 0 ∧
+          r 0 j.succ.castSucc = 0 ∧ r 0 j.succ.succ = 0)) ∧
+        (x 0 = 0 → ∀ j : Fin 5, ¬ (r 0 j.castSucc = 0 ∧ r 0 j.succ = 0)) ∧
+        (x 1*(C.B 1 0-u 1*C.B 0 0)+x 0*u 1*C.B 1 1 = 0 → False) := fun C =>
+  forward_word_six_dependent_affine_excluded_of_singular_minor ho hp cap C
     (forward_word_six_greedy_minor_of_dim_cap ha ho (by omega) small C)
 
 end RKResearch.Certified.Graded.Chronological

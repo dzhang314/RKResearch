@@ -187,7 +187,7 @@ the literal first-row minor singular. The two scalar read equations
 are on the original errors, prior to the rank-preserving replacement. -/
 private theorem six_head_minor_singular_of_causal_lifts {s p : ℕ}
     (A B U : Submodule K (Stages K s)) (incAB : A ≤ B) (incBU : B ≤ U)
-    (dim : finrank K U ≤ finrank K A + 3)
+    (dim : finrank K U ≤ finrank K A + 3 ∨ finrank K U ≤ finrank K B + 1)
     (T : Stages K s →ₗ[K] Stages K s) (causal : WeakCausal T) (z : Stages K s)
     (tAB : A ≤ B.comap T) (zAB : A ≤ B.comap (LinearMap.mulLeft K z))
     (tBU : B ≤ U.comap T) (zBU : B ≤ U.comap (LinearMap.mulLeft K z))
@@ -222,11 +222,6 @@ private theorem six_head_minor_singular_of_causal_lifts {s p : ℕ}
   let forms : Fin 5 → U →ₗ[K] K :=
     ![w.comp U.subtype, a₁.comp U.subtype, a₁.comp (U.subtype.comp IZ),
       w.comp (U.subtype.comp IT), a₁.comp (U.subtype.comp IT)]
-  let V := A.comap U.subtype
-  have vdim : finrank K U ≤ finrank K V + 3 := by
-    change finrank K U ≤ finrank K (A.comap U.subtype) + 3
-    rw [(Submodule.comapSubtypeEquivOfLe (incAB.trans incBU)).finrank_eq]
-    exact dim
   have diagonalCausal : WeakCausal Z := by
     intro j v hz
     change z j * v j = 0
@@ -245,15 +240,51 @@ private theorem six_head_minor_singular_of_causal_lifts {s p : ℕ}
     change readStage L (liftDefect U (S v) : Stages K s) = 0
     rw [liftDefect_of_mem U (incBU (cs hv))]
     exact readZero cl (cs hv)
-  have kills (j : Fin 5) : V ≤ (forms j).ker := by
-    intro v hv
-    have av : (v : Stages K s) ∈ A := hv
-    fin_cases j
-    · exact readZero zBU (incAB av)
-    · exact readZero tBU (incAB av)
-    · exact shiftedZero tBU zAB av
-    · exact shiftedZero zBU tAB av
-    · exact shiftedZero tBU tAB av
+  obtain ⟨V,vdim,kills⟩ :
+      ∃ V : Submodule K U, finrank K U ≤ finrank K V+3 ∧ ∀ j : Fin 5, V ≤ (forms j).ker := by
+    rcases dim with twoGrade | adjacent
+    · let V := A.comap U.subtype
+      refine ⟨V,?_,?_⟩
+      · change finrank K U ≤ finrank K (A.comap U.subtype)+3
+        rw [(Submodule.comapSubtypeEquivOfLe (incAB.trans incBU)).finrank_eq]
+        exact twoGrade
+      · intro j v hv
+        have av : (v : Stages K s) ∈ A := hv
+        fin_cases j
+        · exact readZero zBU (incAB av)
+        · exact readZero tBU (incAB av)
+        · exact shiftedZero tBU zAB av
+        · exact shiftedZero zBU tAB av
+        · exact shiftedZero tBU tAB av
+    · let B₀ := B.comap U.subtype
+      let Q := U ⧸ B₀
+      let q := B₀.mkQ
+      let F : U →ₗ[K] Q × Q × Q := q.prod ((q.comp IZ).prod (q.comp IT))
+      refine ⟨F.ker,?_,?_⟩
+      · have br : finrank K B₀ = finrank K B :=
+          (Submodule.comapSubtypeEquivOfLe incBU).finrank_eq
+        have rq : finrank K Q + finrank K B₀ = finrank K U :=
+          B₀.finrank_quotient_add_finrank
+        have qr : finrank K Q ≤ 1 := by omega
+        have rankF : finrank K F.range ≤ 3 := by
+          refine (Submodule.finrank_le F.range).trans ?_
+          simp only [Module.finrank_prod]
+          omega
+        have eq := F.finrank_range_add_finrank_ker
+        omega
+      · intro j v hv
+        have z : (q v,q (IZ v),q (IT v)) = (0,0,0) := LinearMap.mem_ker.mp hv
+        have b (v : U) (h : q v = 0) : (v : Stages K s) ∈ B :=
+          (Submodule.Quotient.mk_eq_zero B₀).mp h
+        have h₀ := b v (congrArg Prod.fst z)
+        have h₁ := b (IZ v) (congrArg (fun y => y.2.1) z)
+        have h₂ := b (IT v) (congrArg (fun y => y.2.2) z)
+        fin_cases j
+        · exact readZero zBU h₀
+        · exact readZero tBU h₀
+        · exact readZero tBU h₁
+        · exact readZero zBU h₂
+        · exact readZero tBU h₂
   let seed (j : Fin 4) := liftDefect U (f j.castSucc.castSucc)
   have diagonalLift (j : Fin 4) : IZ (seed j) = liftDefect U (f j.succ.castSucc) := by
     apply (evalAtPivotsEquiv (coordinateRows U) (coordinateRows_separates U)).injective
@@ -307,7 +338,7 @@ private theorem six_head_minor_singular_of_causal_lifts {s p : ℕ}
 need a rank-one exit, residual-line normalization, or zero exclusions. -/
 private theorem six_head_minor_singular_of_paid_bank {s p : ℕ}
     (A B U : Submodule K (Stages K s)) (incAB : A ≤ B) (incBU : B ≤ U)
-    (dim : finrank K U ≤ finrank K A + 3)
+    (dim : finrank K U ≤ finrank K A + 3 ∨ finrank K U ≤ finrank K B + 1)
     (T : Stages K s →ₗ[K] Stages K s) (causal : WeakCausal T) (z : Stages K s)
     (tAB : A ≤ B.comap T) (zAB : A ≤ B.comap (LinearMap.mulLeft K z))
     (tBU : B ≤ U.comap T) (zBU : B ≤ U.comap (LinearMap.mulLeft K z))
@@ -425,12 +456,14 @@ private theorem first_compressed_input {s : ℕ} {E : Fin 6 → Stages K (s+1)}
 
 /-- The actual forward word data pay the four inputs and final
 advance needed to force a singular minor at the first scan label.
+Either a two-grade cap of three or an adjacent cap of one pays the rank.
 The scan is reused, so no new row-rank hypothesis or Cauchy proof
 is needed in this statement. This does not assert a rank-one exit. -/
-theorem forward_word_six_greedy_minor_of_dim_cap {s p : ℕ}
+theorem forward_word_six_greedy_minor_of_dim_caps {s p : ℕ}
     {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
     (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 6 ≤ p)
-    (small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4) + 3) :
+    (small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4) + 3 ∨
+      finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 5) + 1) :
     let U := acWordZeroSpace A 6
     let P (j : Fin 6) := normalize U (nodes A ^ (j.val+1))
     ∀ C : WeakRowCompression (d:=5) P ((normalize U).comp (mat A)),
@@ -470,5 +503,20 @@ theorem forward_word_six_greedy_minor_of_dim_cap {s p : ℕ}
       (paid (j.val+1) (by have := j.isLt; omega))) (paid 5 (by omega))
     units hp
 
+/-- The original two-grade payment is one case of the shared minor. -/
+theorem forward_word_six_greedy_minor_of_dim_cap {s p : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b) (hp : 6 ≤ p)
+    (small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4) + 3) :
+    let U := acWordZeroSpace A 6
+    let P (j : Fin 6) := normalize U (nodes A ^ (j.val+1))
+    ∀ C : WeakRowCompression (d:=5) P ((normalize U).comp (mat A)),
+      let i := C.label 0
+      (Matrix.of fun j : Fin 4 =>
+        ![P j.succ.castSucc i-nodes A i*P j.castSucc.castSucc i,
+          P j.succ.castSucc i/((j.val+2 : ℕ) : K),
+          P j.succ.succ i/((j.val+3 : ℕ) : K),
+          P j.succ.succ i/(((j.val+2)*(j.val+3) : ℕ) : K)]).det = 0 :=
+  forward_word_six_greedy_minor_of_dim_caps ha ho hp (Or.inl small)
 
 end RKResearch.Certified.Graded.Chronological

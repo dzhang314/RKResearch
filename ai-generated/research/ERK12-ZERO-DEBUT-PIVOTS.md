@@ -1,24 +1,18 @@
-# The aligned affine ERK12 invariant-third chart is impossible
+# The aligned ERK12 invariant-third (5,7) chart is impossible
 
-**Result.** There is no real strict nineteen-stage tableau of ordinary
-order twelve with
+**Result.** No real strictly explicit nineteen-stage tableau of ordinary
+order twelve has the genuine flags
 \[
- bA=b(I-C),\qquad (f_4,f_5,f_6)=(4,5,7),\qquad
- K=L_3\text{ clock-invariant of rank two},\qquad
- \dim U=3,
+ bA=b(I-C),\qquad (f_5,f_6)=(5,7),\qquad
+ K=L_3\text{ clock-invariant of rank two}.
 \]
-where \(U\) is the maximal clock-invariant part of \(F_5\).
-This is the affine forward head. The reverse normalization,
-including the donor and shifted reads, is a consequence, not an
-additional hypothesis. There is no extra omitted-clock distinctness
-hypothesis, nor a prescribed clock for the first unscored or repeated
-debut. The [quadratic forward head](ERK12-QUADRATIC-HEAD-PIVOTS.md)
-uses the same normalization below. A separate
-[four-dirty pooled-zero restriction](#the-four-dirty-pooled-zero-branch)
-gives a shorter pooled-zero exit; the
-[four-dirty seventh-suffix proof](ERK12-FOUR-DIRTY-TERMINAL.md) closes
-that four-label \(f_4=3\) head at every debut, without the pool assumption.
-The unrestricted real interval remains **19–20**.
+The [forward dispatcher](#exhausting-the-forward-heads) uses the affine
+and [quadratic](ERK12-QUADRATIC-HEAD-PIVOTS.md) proofs at \(f_4=4\), and the
+[one- and four-dirty proof](ERK12-FOUR-DIRTY-TERMINAL.md) at \(f_4=3\).
+The actual donor and shifted reads are consequences, not additional
+hypotheses. No reflected debut, clock-alias, or ordinary-pool guard is
+imposed. This does not close other rank or adjoint flags or change the
+unrestricted real interval **19–20**.
 
 Use genuine rooted grade (tree size minus one), numerical \(E_j\),
 pure \(F_j\) (rank \(f_j\)), backward \(L_j\), \(Y=I-C\),
@@ -400,22 +394,38 @@ line, its projection reads \(-F(c_i)\bar b_i\ne0\).
 At the same score \(B(Q-p(c))S_R\) reads \(-p(c_i)\bar b_i\ne0\)
 by the single-clock donor and the literal terminal. Thus \(L\ne0\).
 
-### Why the two heads exhaust \(f_4=4\)
+### Exhausting the forward heads
 
 The rank-six spread of \(F_5\) gives the [one-escape filtration](erk-midpoint-adjoint-no-first-saturation/README.md#3-exact-original-fourth-grade-head-only-at-its-stated-rank)
 used above. The \(r\) paid rows \(BC^j w\), \(0\le j<r\), are
 independent modulo \(K_{\max}\). A first dependence, together with
 \(Bw\notin K_{\max}\), would give a larger invariant subspace of \(W\).
-Thus \(BF_3\subseteq K_{\max}\) gives \(F_3\subseteq U\).
-The two independent prefix reads at rows 2 and 3 give \(\dim U\ge2\).
+Since \(BU\subseteq K_{\max}\), \(BF_3\subseteq K_{\max}\) gives
+\(F_3\subseteq U\). In fact \(f_3\ge2\): at rows 2 and 3, use \(d,Ad\)
+if \(A_{32}\ne0\) and \(d,Cd\) otherwise. Here \(c_2\ne0\), and in
+the latter case \(c_3\notin\{0,c_2\}\), since equal padded rows
+would merge to width eighteen. If \(F_3=F_4\) then it is clock-invariant by
+\(CF_3\subseteq F_4\), violating the [invariant-intermediate debit](../PROOF-CORE.md#rank-gain-across-an-invariant-intermediate)
+at \(n=4\). Equality \(F_4=F_5\) would likewise make \(F_5\) invariant,
+contrary to the rank-six spread. Thus \(f_4=3\) or \(4\).
 
-The \(n=5\) [rank gain across an invariant intermediate](../PROOF-CORE.md#rank-gain-across-an-invariant-intermediate)
-applies at \(F_4\) itself, so \(F_4\) cannot be invariant when
-\(f_5-f_4=1\). If \(U\not\subseteq F_4\), then \(F_4+U=F_5\)
-is invariant since \(CF_4\subseteq F_5\), contradicting its rank-six
-spread. Therefore \(U\subsetneq F_4\), so \(\dim U\le3\).
-The affine and quadratic arguments exhaust this inlet at \(f_4=4\);
-they do not cover \(f_4=3\).
+* If \(f_4=4\), the \(n=5\) debit forbids invariant \(F_4\) because
+  \(f_5-f_4=1\). If \(U\not\subseteq F_4\), then \(F_4+U=F_5\) is
+  invariant since \(CF_4\subset F_5\), a contradiction. Hence
+  \(U\subsetneq F_4\), so \(\dim U=2\) or \(3\). The quadratic and
+  affine proofs cover these cases on the same actual normalization,
+  including fresh, zero and scored-repeat debuts.
+* If \(f_4=3\), then \(f_3=2\). If \(F_4\not\subseteq U\), then
+  \(F_4\cap U=F_3\) and \(CF_3\subseteq F_4\cap U=F_3\), prohibited
+  by the \(n=4\) debit. Thus \(F_4\subseteq U\); equality would make
+  \(F_4\) invariant and violate the same debit. Consequently \(\dim U=4\).
+  The localizations of nonzero \(d\) in invariant \(U\) give one to
+  four dirty clocks. Exactly two would make \(F_3=dP_1(C)\) invariant;
+  exactly three would make \(F_4=dP_2(C)\) invariant (the displayed
+  marks are independent by Vandermonde and exhaust the rank). Both
+  violate the \(n=4\) debit. The one- and four-dirty cases are precisely
+  those closed by the [shared detector and suffix proof](ERK12-FOUR-DIRTY-TERMINAL.md).
+
 
 ## The affine head
 

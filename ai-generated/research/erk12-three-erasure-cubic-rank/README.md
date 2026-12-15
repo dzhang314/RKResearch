@@ -15,7 +15,8 @@ stages with zero output weight.
 
 Here \(E_j\) is the span of Butcher weight vectors for trees with at most
 \(j+1\) vertices. The space \(F_j\) is spanned by the differences of
-weight vectors for trees of equal size, each multiplied by its tree factorial. Thus \(E_3=F_3+P_3(\mathbf c)\),
+weight vectors for trees of equal size, each multiplied by its tree factorial.
+Thus \(E_3=F_3+P_3(\mathbf c)\),
 where \(P_d\) denotes polynomials of degree at most \(d\).
 Equivalently, if
 \[
@@ -43,8 +44,8 @@ degree at most three, and clears the erased clocks even if they are
 repeated. This would violate (1). In particular the degree-\(d\) rank
 difference survives any \(6-d\) middle-coordinate deletions: choose
 the clocks of up to \(3-d\) of those coordinates and erase the other
-three individually. Erasing additional peers can only make the
-rank-difference assertion stronger.
+three individually. The respective minimum support counts outside the endpoint
+blocks are \(7,6,5,4\).
 
 ## Why three cuts suffice
 
@@ -184,6 +185,31 @@ There are only two cases for the **physical** first mark:
 No pooling has reordered the marks. In particular a cancelling
 clock never has to be assumed absent as a donor.
 
+## A sufficient subset of the order equations
+
+The proof uses only
+294 distinct rooted-tree order equations. Let \(S_j\) denote the
+bushy tree with \(j\) leaves joined to its root (\(S_0=\bullet\)).
+For \(t,w\) among the eight rooted trees of order at most four, the
+following list suffices:
+\[
+ \begin{array}{ll}
+  t\#S_j, &0\le j\le8,\\
+  t\#S_j\#[w\#S_k],&1\le k\le3,\quad 0\le j\le4-k .
+ \end{array}
+\]
+Indeed the first family gives (4)'s quadrature and evaluates
+\(L_k J[B_ku]\), of degree at most eight. The second family
+evaluates the corresponding actual pairing since \(B_k(0)=0\).
+To see equality term by term, the scalar polynomial associated to a
+weight vector for \(t\) is \((|t|/t!) X^{|t|-1}\);
+extension integrates it and rooted sum multiplies it. The elementary
+weight prescribed by the order equation is its integral over
+\([0,1]\). Thus both reads of the pairing are the same integral.
+The two families have 40 and 268 distinct trees, 294 in union.
+Each tree has at most two nonleaf children at its root and at most
+one at every other vertex. The test is not claimed minimal.
+
 ## Exact arithmetic and scope
 
 Run the existing §12–13 replay and the supplementary check:
@@ -199,6 +225,6 @@ of \(D_5\) modulo 113. The products in the order of (8), followed by
 differences, roots, and all integration denominators are units there.
 Thus the checks cover every characteristic-zero assignment: take a
 place above 113 in the splitting field, or use symmetry of each
-product over all distinct assignments. The result uses ordinary
-rooted order, not just linear order. It is a written proof with exact
+product over all distinct assignments. The sufficient list includes nonlinear trees, not just linear
+order conditions. It is a written proof with exact
 arithmetic, not a new unrestricted stage floor or a Lean certificate.

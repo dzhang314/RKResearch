@@ -60,3 +60,14 @@ if __name__ == '__main__':
     products=verify(113)
     assert products==[6,106,15,79,15,57]
     print("D5 products modulo 113:",*products)
+
+    # Rooted sums: a tree is the sorted tuple of its branches.
+    def bush(j): return ((),)*j
+    def join(*ts): return tuple(sorted(sum(ts,())))
+    trees=[(),bush(1),bush(2),(bush(1),),bush(3),
+           ((),bush(1)),(bush(2),),((bush(1),),)]
+    a={join(t,bush(j)) for t in trees for j in range(9)}
+    b={join(t,bush(j),(join(u,bush(k)),))
+       for t in trees for u in trees for k in range(1,4) for j in range(5-k)}
+    assert (len(a),len(b),len(a|b))==(40,268,294)
+    print("Sufficient rooted-tree equations:",len(a|b))

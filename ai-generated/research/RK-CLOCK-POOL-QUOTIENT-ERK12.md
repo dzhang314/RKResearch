@@ -1,0 +1,62 @@
+# Clock pools charge a quotient of the adjoint space
+
+Let \(C=\operatorname{diag}(\mathbf c)\) on finitely many physical stages over a
+field, and let \(K\subseteq W\) be row spaces. Assume \(KC\subseteq K\)
+and that \(K\) annihilates \(\mathbf1\). For a row \(r\), write
+\(\operatorname{pool}_t(r)=\sum_{i:c_i=t}r_i\), where \(t\) ranges over
+the distinct physical clocks. Every row in \(K\) has zero pool at every
+clock: the Lagrange polynomial of \(C\) for the entire fibre at \(t\)
+preserves \(K\), and summing that localized row gives its pool.
+
+If \(w,wC,\ldots,wC^{m-1}\in W\), then
+\[
+  \dim(W/K)\ \ge\ \min\bigl(m,\#\{t:\operatorname{pool}_t(w)\ne0\}\bigr).
+\]
+Indeed the pool map factors through \(W/K\), and on \(wP(C)\),
+\(\deg P<m\), its coordinates are \(\operatorname{pool}_t(w)P(t)\).
+Evaluation at the distinct nonzero-pool labels has the asserted rank
+by Vandermonde. No sign or distinctness of physical rows is assumed.
+
+## The invariant-third ERK12 chart with four proper clean labels
+
+Let a strict explicit tableau in nineteen physical stages have ordinary
+rooted order twelve over a characteristic-zero field. Write \(E_j,F_j\)
+for the numerical rooted and zero-model spaces, with grade equal to tree
+size minus one, and \(f_j=\dim F_j\). Put
+\(\mathbf d=A\mathbf c-\mathbf c^{\odot2}/2\), and call a row clean if \(d_i=0\); a proper clean
+clock is a clock outside \(\{0,1\}\) with at least one clean row. Assume
+\(f_4=3\), exactly four proper clean clocks, and \((f_5,f_6)=(5,7)\).
+Let \(K=L_3\) be a two-dimensional clock-invariant genuine third
+adjoint, so \(K\subseteq\operatorname{Ann}(E_8)\).
+
+Set \(W=\operatorname{Ann}(E_6)\). At grade six the scalar band
+separates from \(F_6\): if \(P(c)\in F_6\) with \(\deg P\le6\), the
+literal zero first row gives \(P(0)=0\), and writing \(P=xR\) the six
+paid tests against \(1,x,\ldots,x^5\) give the nonsingular shifted
+Hilbert system for \(R\). Thus \(\dim E_6=7+f_6=14\) and
+\(\dim(W/K)=19-14-2=3\). The vector \(\mathbf d\) is a genuine grade-two
+defect. For \(0\le j\le3\), the product of \(C^j\mathbf d\) with any
+genuine \(E_6\) column is pure of grade at most \(2+j+6\le11\), so
+\(wC^j\in W\) for \(w_i=b_i d_i\).
+
+The [four-clean-clock result](erk12-nineteen-clean-clock-requirement/README.md#5-restrictions-with-exactly-four-proper-clean-labels)
+gives a polynomial \(R\) through degree two with \(d_i=R(c_i)\)
+on every dirty row, and at least eleven distinct clocks with nonzero
+dirty-only pool
+\(\beta_t=\sum_{i:c_i=t,\ d_i\ne0} b_i\). At each of these clocks,
+\(R(t)\ne0\) because it takes the value of a dirty row, and
+\(\operatorname{pool}_t(w)=R(t)\beta_t\ne0\). Clean rows at the same
+clock contribute exactly zero to this computation. More generally,
+even without one global \(R\), each nonzero \(\beta_t\) at which the
+dirty \(d_i\) agree supplies a live pool of \(w\). Hence the four
+modulation rows force
+\[
+  4=\min(4,11)\ \le\ \dim(W/K)=3,
+\]
+a contradiction.
+
+This is a written exclusion of the indicated chart, not a new
+unrestricted stage bound. The argument itself only needs \(f_6\ge7\)
+and a two-dimensional clock-invariant subspace of
+\(\operatorname{Ann}(E_6)\); it does not need the alignment, exact suffix
+positions, or any choice of raw clock representatives.

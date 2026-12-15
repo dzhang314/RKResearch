@@ -878,3 +878,27 @@ the silent raw origin and completes the three-raw case.
 The rational rank-two chart with \(Bd\ne0\) therefore
 requires twelve pools and **at most two raw stages**.
 This does not exclude those placements or other ERK12 charts.
+
+## Two raws require a nonzero invariant forward core
+
+Keep this rational rank-two twelve-pool chart with \(Bd\ne0\).
+If \(U=0\), the actual one-escape form is \(F_5=wP_4(c)\),
+\(V=wP_5(c)\). The true \(5+6\) pairing puts \(Bw\) and
+\(B(C^4w)\) in \(W=\sigma P_4(c)\); comparing their
+multipliers on twelve active labels forces \(Bw\) proportional
+to \(\sigma\). This multiple is nonzero by \(Bd\ne0\), so
+normalize \(Bw=\sigma\). Every raw is \(\sigma\)-silent.
+No nonzero element of \(V\) is supported only on raws,
+since the weighted head is seen on twelve living labels.
+
+Each nonorigin raw axis \(e_j\in E_6\) kills \(W\) and has
+zero anchor and ordinary moments, hence is actual pure
+\(F_6\). Two such axes would be independent modulo \(V\),
+against the one-dimensional spill. If instead the two
+raws include the origin, the other axis gives
+\(F_6=V+\mathbb R e_j\), vanishing at the living silent
+terminal. But the silent raw origin \(e_1\in E_6\) has
+model the shifted Legendre \(L\) as in the preceding
+proof; \(L(c)-e_1\in F_6\) reads 1 at the terminal.
+Thus **two raw stages require \(U\ne0\)**. This argument
+does not exclude one raw or no raws.

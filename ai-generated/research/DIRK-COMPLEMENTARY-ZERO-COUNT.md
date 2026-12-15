@@ -364,6 +364,62 @@ at \(Z=3\) without taking a product of reverse rows. The only
 remaining anchor is the physical terminal, and its clock one
 must occur at the additional explicit stage.
 
+**Location of the earlier clock-one stage (written).** The same
+support cut gives \(5\le i\le12\) over every admissible field and
+\(6\le i\le12\) over \(\mathbb Q\). At least five distinct non-one
+clocks lie strictly between \(i\) and stage 18. This locates the
+particular witness from the cut, not every explicit clock-one stage.
+
+Use reflected clocks \(y=1-x\) in forward physical chronology.
+The two vectors are supported on the suffix and prefix at \(i\).
+Write the suffix model as \(U(y)=u(1-y)\); the prefix model is
+\(\eta y^j\), \(1\le j\le4,\ \eta\ne0\), by the one-power conclusion
+of the cut and vanishing at the anchor. For
+\(M_k=\int_0^1 U(y)y^k\,dy\), the no-primitive identities give
+\(M_j=\lambda/\eta\ne0\) and \(M_{j+1}=\cdots=M_{j+4}=0\).
+Pairing either degree-four model with opposite canonical clock
+columns represents its moments through degree eight on its support.
+
+For the suffix, if there are at most four distinct nonzero effective
+clocks, form a monic degree-five polynomial \(S\) vanishing on them
+and at zero, padding by powers of \(y\) if necessary. If \(j<4\),
+the test \(y^jS\) adds \(M_{j+5}=0\); the five consecutive zero
+moments contradict the shifted Hilbert pairing on polynomials of
+degree at most four. If \(j=4\), write \(S=y^5+yR\), \(\deg R\le3\).
+The four tests \(y^k S\), \(0\le k\le3\), give a linear system on
+\(R\) with anti-diagonal \(M_4\ne0\) and all entries past that
+anti-diagonal zero. Thus \(R=0\); \(S=y^5\) cannot vanish at a
+nonzero clock. If there were no nonzero effective clocks,
+\(M_4=0\) would follow directly. Neither \(i\) nor stage 18 supplies
+a nonzero reflected clock, so \(i\le12\). The same suffix argument
+works with grade \(h\) in place of four, \(1\le j\le h\), \(h\)
+consecutive vanishing moments after \(j\), and tests through
+degree \(2h\).
+
+For the prefix, at most four effective clocks give a monic nodal
+polynomial of degree \(r\le4\) orthogonal against degrees \(0\)
+through \(r\) with weight \(y^j\), again contradicting the shifted
+Hilbert pairing. Hence \(i\ge5\). If \(i=5\), zero is one of five
+distinct effective clocks. The other four are roots of the
+degree-four orthogonal polynomial for weight \(y^{j+1}\). In
+ascending coefficient order, up to scale, the four polynomials
+for \(j=1,2,3,4\) have coefficients
+\[
+\begin{array}{rrrrr}
+15&-140&420&-504&210\\
+35&-280&756&-840&330\\
+70&-504&1260&-1320&495\\
+126&-840&1980&-1980&715 .
+\end{array}
+\]
+They follow by integrating the four coefficients against each
+of \(1,y,y^2,y^3\) with the indicated weight and checking that
+all four integrals vanish. The reciprocal of the first and the
+second are Eisenstein at \(7\); the last two are Eisenstein at \(2\).
+They have no rational roots, excluding \(i=5\) over \(\mathbb Q\).
+All field-uniform moment calculations use only denominators
+invertible when \(13!\) is a unit.
+
 **The terminal weight on the three-zero face.** Let \(T_6\) and
 \(D_6\) be the genuine rooted stage and pure spaces; thus
 \(F_6^+\subseteq D_6\). On this face \(f_2^+=1\) and \(f_2^-=0\).
@@ -393,25 +449,24 @@ moments. Thus \(v_i=P(1)\). In particular
 \((A\mathbf c^{\,r})_i=1/(r+1)\) for \(0\le r\le3\).
 
 **The terminal donor clocks.** The terminal stage annihilates the
-pure word column (Amathbf c^k-mathbf c^{k+1}/(k+1)) for
-(0le kle5), with powers taken entrywise. Its strict taps
-therefore integrate polynomials through degree five, after pooling
-coefficients at equal clocks and discarding pools with zero weight.
-If the monic polynomial (Q) vanishing at these clocks has degree
-(rle2), testing (x^jQ(x)) for (0le jle r) contradicts the
-invertible Hilbert matrix. If (r=3), the first three such tests
-force the shifted Legendre cubic
-[
-             Q(x)=x^3-rac32x^2+rac35x-rac1{20}.
-]
-Over the reals the clocks must then be (1/2) and
-((1pmsqrt{3/5})/2), with weights (4/9) and (5/18),
-respectively, by the first three moments. Thus an 18-stage tableau
-with at most three zero diagonals needs at least three effective
-terminal donor clocks over every field admitting the order, and
-at least four if all its clocks are rational. If the last row
-violates the relevant threshold, the stage bound under the same
-zero-diagonal cap is at least 19.
+pure word column \(A\mathbf c^{\odot k}-\mathbf c^{\odot(k+1)}/(k+1)\)
+for \(0\le k\le5\). Its strict taps therefore integrate polynomials
+through degree five, after pooling coefficients at equal clocks and
+discarding pools with zero weight. If the monic polynomial \(Q\)
+vanishing at these clocks has degree \(r\le2\), testing \(x^jQ(x)\)
+for \(0\le j\le r\) contradicts the invertible Hilbert matrix.
+If \(r=3\), the first three such tests force the shifted Legendre cubic
+\[
+             Q(x)=x^3-\frac32x^2+\frac35x-\frac1{20}.
+\]
+Over the reals the clocks must then be \(1/2\) and
+\((1\pm\sqrt{3/5})/2\), with weights \(4/9\) for the center and
+\(5/18\) for each of the other two nodes, by the first three moments.
+Thus an 18-stage tableau with at most three zero diagonals needs at
+least three effective terminal donor clocks over every field admitting
+the order, and at least four if all its clocks are rational. If the
+last row violates the relevant threshold, the stage bound under the
+same zero-diagonal cap is at least 19.
 
 **Descent to a coefficient ring.** Suppose an 18-stage tableau over
 a nonzero commutative ring has ordinary order 13 and at most three

@@ -1040,3 +1040,138 @@ Both checks exclude zero, finishing the branch.
 The same `python3 -B sdirk16-old-second.py` replay checks these
 nine pairs. This leaves only the regular $b=2a-1$ and exceptional
 branches, both with two fresh initial live clocks.
+
+### The first live label is nonzero
+
+It remains to exclude $y=0$ in the exceptional case when both
+$y,z$ are fresh. Reuse $Z_0=z^2-(b+4)z+2b$ and the minors at
+$y=0$ above. Distinctness and $N_{012}=0$ give $Z_0=0$. Put
+$r_0=b^3-6b^2+12b-4$. The coefficient of $k$ in $N_{014}$ is
+proportional to $b^3r_0$. When $r_0=0$, the constant term of
+$N_{014}$ would have to vanish, but its resultant with $Z_0$ in
+$z$ is coprime to $r_0$.
+
+The resultant of $N_{013},N_{014}$ in $k$, followed by the
+resultant with $Z_0$ in $z$, equals $b^{11}r_0^2$ times a degree-nine
+polynomial in $b$ with five real roots. The remainder of the first
+resultant modulo $Z_0$ is linear in $z$ with leading coefficient
+coprime to the degree-nine factor. Thus $z$ and then $k$ are fixed
+at each candidate $b$.
+
+Use the two primitive defects for $X-b$ and $X(X-b)$ in the
+exceptional terminal argument. Their old third entries and means
+at zero have determinant $b^4/6$; at $z$ the first mean now includes
+the strict contribution $-kb$. The resulting terminal determinant
+$F(T)$ is nonzero at $1,a,b$. With $B$ the hull of $0,z,1,a,b$,
+the last label must therefore satisfy $\mathcal M((X-T)B)=0$.
+This is (1) on a quartic with a quadratic mark. Its Sylvester
+determinant with $F$ is nonzero on all five boxes.
+
+Run `python3 -B sdirk16-fresh-zero.py` for the exact replay. The
+regular case already excluded $y=0$ by $\mu_yQ=0$.
+
+### Only finitely many clock configurations remain
+
+For the fixed head and grouped sixteen-stage architecture above,
+there are only finitely many choices of the three normalized old
+clocks and the ordered six live clocks. This does **not** assert
+finiteness of taps, existence of a surviving method, or an
+unrestricted stage bound.
+
+**The four terminal equations.** We have reduced to two fresh
+initial labels $y,z$ with $y\ne0$. For a given triple of old labels
+$1,a,b$ and pair $y,z$, let $B_5$ be the monic hull of these five.
+Write
+$$
+ U\coloneqq\mathcal M(B_5),\qquad V\coloneqq\mathcal M(XB_5).
+$$
+The only remaining label $u$ satisfies $uU=V$ by (1), splitting the
+degree-six polynomial into a quartic and a quadratic mark. Likewise
+$U$ is the pooled weight times $P$ at $u$ multiplied by $B_5(u)$,
+so $U\ne0$. Thus $u$ is fixed. The last clock $T$ must be one of
+$1,a,b,u$. With $F$ the terminal determinant from (12) and the
+respective additional row in the second-clock proof, at least one of
+$$
+ F(1),\qquad F(a),\qquad F(b),\qquad U^2F(V/U)
+ \tag{15}
+$$
+vanishes. The last expression is evaluated homogeneously, as $F$
+has degree at most two. In the regular case use $K=c_1K_0-c_0K_1$.
+If either known mean $w_y,w_z$ is nonzero, the interpolant of
+the corresponding old-null defect is nonzero and gives the row.
+If both are zero, the determinant already vanishes identically.
+In the exceptional case use the two defects for $H=(X-b)(X-y)$
+and $XH$ as before; their pivot is nonzero since $by(y-b)\ne0$.
+
+**Eliminants.** Use the following two polynomials $C,R$ with old
+parameter $t$. Every surviving triple satisfies $C(t,y)=R(t,y,z)=0$.
+
+* Regular: $t=a$, $b=2a-1$. Take $C$ the numerator of $\mu_yQ$
+  and $R$ the numerator of the three-row determinant on
+  $K_j=(X-y)X^j$ divided by $y^2(y-z)(a-1)^3$. These have degrees
+  three in $y$ and $z$ respectively.
+* Exceptional: $t=b$, $a=3+2(b-1)/\Delta$. Use the two polynomials
+  $F_3,F_4$ from the paired minor calculation **before** substituting
+  any value of $z$. Take
+  $C=\operatorname{Res}_z(F_3,F_4)/(y^4(y-b)^4)$ and $R$ their
+  linear subresultant in $z$. Here $C$ has degree ten in $y$.
+  The subresultant vanishes at every common root by its polynomial
+  determinant identity; we do not divide by its leading coefficient.
+
+Multiply each expression (15) by $a^3-7a^2+10a-2$ in the regular
+case or $\Delta^2$ in the exceptional case to obtain polynomials
+$\Psi_i$; these factors only clear the old denominators and are
+nonzero. For the actual last-site choice $i$, the necessary
+univariate equation is
+$$
+ \operatorname{Res}_y\!\left(C,\operatorname{Res}_z(R,\Psi_i)\right)(t)=0 .
+ \tag{16}
+$$
+Use Sylvester determinants at the generic degrees, without dividing
+out any parameter factors. Degree loss on specialization cannot
+invalidate necessity: a common finite root annihilates the determinant
+even if leading coefficients vanish.
+
+To prove that (16) is not identically zero for any of the four
+choices, one specialization per branch suffices. In each, $C$ keeps
+its full degree and the leading $z$ coefficient of $R$ is coprime
+to $C$. The product formula for resultants then only requires
+checking all finite roots over $\mathbb C$, even if $\Psi_i$ drops
+degree: the padded determinant just uses the corresponding power
+of the nonzero leading coefficient of $R$.
+
+* At $a=4$, all three $y$ roots are real and all nine roots of
+  $\operatorname{Res}_y(C,R)$ in $z$ are real. None of (15)
+  vanishes on the $3\times9$ Cartesian product.
+* At $b=-1$, eight of the ten $y$ roots are real. Subtract their
+  first two power sums from the totals given by Viète's formulas.
+  If the remaining sums are $s_1,s_2$, the other roots are
+  $s_1/2\pm i\sqrt{s_1^2/4-s_2/2}$, with strictly positive radicand.
+  Evaluate the linear equation for $z$ at each root. The four checks
+  pass on all real boxes and a complex rectangle for one member of
+  the pair; conjugation gives the other.
+
+**Specializations with a vanishing equation.** Finitely many $t$
+therefore remain. The regular $C$ stays cubic by the old frame,
+and the exceptional $C$ has constant content in $y$ over
+$\mathbb Q[b]$, so each gives finitely many $y$. We must still rule
+out a continuum of $z$ at a fixed $(t,y)$.
+
+In the regular case the ideal generated by $C$ and the coefficients
+of $R$ in $z$ contains $(a-1)^2(4a^3-24a^2+39a-17)$, nonzero on
+this branch. In the exceptional case revert to $F_3,F_4$. If both
+vanish identically in $z$, their coefficient ideal contains
+$$
+ b^2(b^3-9b^2+18b-6)(b^3-6b^2+12b-4)^2 .
+$$
+Adding the last cubic to the ideal gives $y$ as an element, excluded.
+Adding the other cubic gives $y^2-(b+3)y+b$. On the resulting six
+real pairs $(b,y)$, direct interval evaluation at $z=-1$ shows that
+none of the four polynomials (15) is identically zero in $z$.
+This last substitution checks a polynomial, not a proposed tableau.
+Hence these pairs, too, allow only finitely many $z$. The remaining
+site and its possible chronological placements are finite as claimed.
+
+Run `python3 -B sdirk16-finite.py` for the exact ideal
+membership and dyadic interval checks. This proof certifies
+finiteness without enumerating the roots of (16).

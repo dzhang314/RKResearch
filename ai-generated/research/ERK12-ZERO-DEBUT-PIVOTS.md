@@ -1,115 +1,395 @@
-# The normalized affine ERK12 zero-debut suffix is impossible
+# The aligned affine ERK12 invariant-third chart is impossible
 
-Keep the actual normalized suffix hypotheses below in the invariant-third,
-zero-reflected-debut, affine-forward-head branch. The two omitted clocks
-may coincide with each other or with retained clocks. This excludes the
-stated suffix at all donor splits and prefix poles; the earlier one-distinct-raw
-result is the special case of one common nonunit omitted clock off the
-retained suffix clocks. Unrestricted \(v=0\) and width nineteen remain open.
+**Result.** There is no real strict nineteen-stage tableau of ordinary
+order twelve with
+\[
+ bA=b(I-C),\qquad (f_4,f_5,f_6)=(4,5,7),\qquad
+ K=L_3\text{ clock-invariant of rank two},\qquad
+ \dim U=3,
+\]
+where \(U\) is the maximal clock-invariant part of \(F_5\).
+This is the affine forward head. The reverse normalization,
+including the donor and shifted reads, is a consequence, not an
+additional hypothesis. There is no extra omitted-clock distinctness
+hypothesis, nor a prescribed clock for the first unscored or repeated
+debut. The \(f_4=3\) and quadratic forward heads are separate.
+The unrestricted real interval remains **19–20**.
 
-## Actual hypotheses from the reduced chart
+Use genuine rooted grade (tree size minus one), numerical \(E_j\),
+pure \(F_j\) (rank \(f_j\)), backward \(L_j\), \(Y=I-C\),
+polynomials \(P_j\) of degree at most \(j\), and primitive \(J\)
+from zero. The proof first obtains the two-clock terminal lift and
+then derives the hypotheses of the same scalar/head/passive prefix
+veto used at zero debut.
 
-The tableau is real strict aligned width nineteen of ordinary order
-twelve, \(f_4=4,\ (f_5,f_6)=(5,7)\), and \(\dim L_4=4\).
-The true \(W=\operatorname{Ann}(E_6)=L_5\) has rank five on
-12–19, and its maximal clock-invariant part \(K=L_3\) has rank two.
-The normalized reverse ingress supplies the nonzero first retained
-\(g\)-read at row 14 (primal clock 1): \(r\mapsto(rS_R)_{14}\)
-is nonzero on \(W/K\), where \(S_R\) is the exact reconstruction
-from the retained rows \(R=(1,\ldots,16,19)\) defined below.
+## The actual reverse inlet
 
-Write \(\delta=1-a_*\), \(\zeta=(c-a_*)/\delta\). The retained
-rows 13–16,19 have shifted clocks \(0,1,\alpha,\beta,1\), respectively,
-with \(\alpha+\beta=1,\ \alpha\beta=1/5\).
-There is a living unit \(T=e_{19}\in E_6\), \(b_{19}=1/42\),
-with model of exact degree six. The actual \(Q=P+\lambda T\in E_5\)
-has model \(p\), where \(P\) is literally zero outside the
-physical rows 12,13, with \(P_{12}\ne0,\ L_6P=0,\ bP\ne0,\ \lambda\ne0\).
-The subinterval-versus-global Lobatto guard gives \(p(c_{15})\ne0\).
-
-Put \(G=AP/\delta\), beginning on row 13 with \(G_{13}\ne0\).
-On the literal shifted tail \(M=(A/\delta)|_{13:19}\), the true
-word reads on \(G\) through grade five are those of the constant
-model on \([0,1]\) after dividing by \(bP\); \(MG=\zeta G\),
-and the shifted degree-two discrepancy
-\(D=M\zeta G-\zeta^2G/2\) is nonzero. The maximal invariant
-subspace \(U\) of \(F_5\) has dimension three.
-
-Alignment gives \(bAP=b(I-C)P\). Since \(bG=bP\) and
-\(AP=\delta G\), it follows that \((c_{12}-a_*)b_{12}P_{12}=0\).
-Thus the **weighted** support of \(P\) lies at \(a_*\), whether
-or not row 12 carries weight. Write \(p=XR\) by the origin
-anchor and let \(D_5=132X^5-330X^4+300X^3-120X^2+20X-1\).
-The paid \((1-X)D_5\) test on \(Q\) forces \(D_5(a_*)=0\):
-its scalar integral vanishes by \(X(1-X)\)-orthogonality and
-its numerical value is \(\delta bP D_5(a_*)\).
-The paid \((1-X)(X-a_*)P_4\) tests then make \((X-a_*)R\)
-proportional to \(D_5\). Thus \(p\) is a nonzero multiple of
-\(X D_5(X)/(X-a_*)\).
-
+The [outgoing gain from invariant adjoints](erk12-nineteen-aligned-minimum-small-labels/README.md#1-two-labels-three-labels-and-the-intervening-invariance-obstructions)
+gives \(\dim L_4=4\) by strict growth and the cap
+\(\dim\operatorname{Ann}(E_6)=5\); it also makes \(L_4\) noninvariant.
+Thus \(W=L_5=\operatorname{Ann}(E_6)\).
 The [invariant-intermediate debit](erk12-eighteen-two-ghost-f6seven-k2-complete/README.md#1-the-small-clock-spread-would-contain-an-invariant-forward-intermediate)
-at \(n=6\) forbids invariant intermediates at gain two, so
-\(F_5+CF_5\) has dimension at least six. The
-[rank-four full-spread exclusion](erk12-nineteen-aligned-five-seven-full-spread-fourth-rank/README.md)
-rules out seven. The \(n=5\) debit forbids invariant \(F_4\), hence
-\(F_5=F_4+CF_4\); also \(U\subset F_4\) since otherwise
-\(F_4+U=F_5\) is invariant. Thus for genuine \(w\in F_4\),
+at \(n=6\) and the [rank-four full-spread veto](erk12-nineteen-aligned-five-seven-full-spread-fourth-rank/README.md)
+give \(\dim V=6\) for \(V=F_5+CF_5\).
+The [genuine-spill suffix theorem](erk12-nineteen-five-pure-localized-spill/README.md#5-a-physical-prefix-sees-every-pure-in-the-aligned-genuine-spill-case)
+gives the living unit \(T=e_{19}\in E_6\) with model of exact
+degree six, nonzero \(b_{18}Y_{18}\), and restricted ranks
+\(2,3,4\) for \(L_3,L_4,L_5\) on the last three, four, five
+physical positions, respectively. Since these rows vanish at 19,
+\(K\) has its two pivots at 17,18. The same theorem forbids a
+proper suffix kernel of \(L_5\) spanned by \(T\) and one
+clock-local ordinary-neutral second vector.
+
+Let \(R=(1,\ldots,16,19)\), let \(\pi\) restrict columns to \(R\),
+and let \(S_R\) be its inverse on \(K^\perp\). Clock invariance
+gives \(CS_R=S_R C_R\), and \(S_Re_{19,R}=T\).
+The only reconstructed entries use earlier retained columns of
+the same clock, so \(\pi A S_R\) is strict. For a true row \(r\)
+the insertion error \(r(S_R\pi-I)\) lies in \(K\);
+after an advance its projection lies in \(KAS_R\).
+Set \(V_*=L_4S_R,\ H=L_5S_R\), of dimensions two and three.
+Noninvariance of \(L_4\) gives \(H=V_*+C_R V_*\) in transposed
+notation. Also \(\dim L_6S_R\le5\): \(L_6\) kills \(E_5\) and has
+terminal read zero, whereas \(T\notin E_5\). Hence \(L_6\) is in a
+rank-seven subspace of the rank-eight \(\operatorname{Ann}(E_5)\);
+and projection
+loses exactly the two rows of \(K\). The clock and advance of any
+\(L_5S_R\) row belong to \(L_6S_R\) by genuine marking plus the
+insertion term \(KAS_R\).
+
+### Reverse score comparison
+
+For the scalar comparison put the projected rows in reversed,
+transposed order. Scale the reflected diagonal \(X\) and strict
+reversed advance \(N\) by the first nonzero clock of
+\(\beta=bYS_R\), so that this score has clock 1. There are at least
+six distinct nonzero scored labels: otherwise the ordinary
+\(Y\)-weighted squared-hull test has zero read and positive
+integral at paid degree at most eleven. The clock-local projection
+preserves those pooled reads.
+
+Write \(\ell_j=bY^{j-1}A-bY^j/j\). The residuals
+\(z_j=X^j\beta-(j+1)N(X^{j-1}\beta)\) satisfy
+\(z_1,z_2,z_3\in V_*,z_4\in H\). In particular \(z_1,z_2\)
+lie on the same at-most-one-dimensional insertion line:
+\(\ell_2,\ell_3\in K\) and the nonzero \(\ell_2\) has
+\(\ell_2A\in K\). Their first score reads agree, so \(z_1=z_2\).
+Let \(u\) be the second distinct nonzero score clock. Through its
+first read all earlier scores are at 1. Then \(N\beta=(X^2-X)\beta\)
+there, and \(z_1=X(3-2X)\beta,\ z_3=X(X-2)^2\beta\) span
+\(V_*\) by the two score reads (the difference at \(u\) has factor
+\(u(u-1)^2\)). Take \(e,f\in V_*\) equal there to the separate
+\(\beta\)-blocks at 1 and \(u\), and \(g\in H\) spanning the line zero at
+these two scores. In particular \(g\) vanishes through both score
+positions, since \(H=V_*+XV_*\) on that prefix. The two reads give
 \[
- F_4=U+kw,\quad F_5=U+wP_1(c),\quad V=F_5+CF_5=U+wP_2(c).
+ (X-1)e=s g,\quad (X-u)f=t g,\quad
+ Ne=u(u-1)f+kg,\quad Nf=lg,\quad (s,t)\ne(0,0).
 \]
-Write \(Q-p(c)=u_0+L(C)w\) with \(u_0\in U,\ L\in P_1\).
 
-## Cubic silence and the prefix ranks without pinned taps
-
-The [aligned-spill suffix argument](erk12-nineteen-five-pure-localized-spill/README.md#5-a-physical-prefix-sees-every-pure-in-the-aligned-genuine-spill-case)
-gives rank two for \(K\) on 17–19. Its rows kill \(T=e_{19}\), so
-the two pivots are at 17,18. Thus restriction to \(R\) is an isomorphism
-on \(K^\perp\), with inverse \(S_R\). Clock invariance gives
-\(CS_R=S_R C_R\), and \(S_Re_{19,R}=e_{19}\).
-
-The actual \(G\in E_6,D\in E_8\) lie in \(K^\perp\), so their shifted
-moments are the moments of \(G_R,D_R\) under \(bS_R\). The retained
-Lobatto masses at 15,16 give \((bS_R)_iG_i=5bP/12\) there, so
-both coefficients are nonzero. Since \(D_R\) is zero through 13,
-the four zero moments at \(0,\alpha,\beta,1\) leave \(D_R\) supported
-on 14,19. Now \(D_{14}\ne0\), since \(D=S_R D_R\ne0\), \(bD=0\),
-and \((bS_R)_{19}=b_{19}\ne0\).
-
-For genuine \(u\in F_3\), terminal pairing gives \(u_{19}=0\).
-Writing \(Bu=(b_i u_i)_i\), the original grade-eleven payment is
+Put \(D_j=X^j\beta-e-u^j f\), \(0\le j\le4\). Then
 \[
-  0=b(u\odot D)=(Bu)S_R D_R=D_{14}\bigl((Bu)S_R\bigr)_{14}.
+ D_{j+1}-X D_j=(s+u^jt)g,\qquad
+ D_j=R_jg+(j+1)N D_{j-1}.
+ \tag{1}
 \]
-This uses the actual product, not a product of compressed columns.
-The two paid clock marks stay in the same projected hyperplane
-because \(CS_R=S_R C_R\). The
-[paid clock-growth lemma](RK-CLOCK-POOL-QUOTIENT-ERK12.md#paid-defect-growth-in-the-clock-pool-quotient)
-then gives \(BF_3\subseteq K\); also \(BU\subseteq K\) by invariance.
-
-The literal support of \(Q\) is in retained rows 12,13,19. Thus
+The ranges are \(0\le j\le3\) and \(1\le j\le4\), respectively.
+For \(j=1,2,3\), \(R_j=(j+1)(k+u^{j-1}l)\), by the two
+reads of \(z_j\) and their membership in \(V_*\). Define
 \[
- \bigl(B(Q-p(c))S_R\bigr)_{15}=-p(c_{15})(bS_R)_{15}\ne0.
+ {\cal C}(A)=A_3/4-(1+u)A_2/3+u A_1/2,\quad
+ M_j(A)=A_{j+2}-(1+u)A_{j+1}+uA_j,\quad
+ L_j(A,x)=(j+2)A_j-(j+1)x A_{j-1}.
 \]
-If \(Bw\) were in \(K\), invariance and \(BU\subseteq K\) would give
-\(B(Q-p(c))\in K\) from its affine representation. Therefore
-\(Bw\notin K\), \(L\ne0\), and \(F_3\subset U\) since \(F_4=U+kw\)
-and \(BF_3\subseteq K\).
+Thus \({\cal C}(R)=0\) and
+\({\cal C}(L(A,x))={\cal C}(A)+M_1(A)-xM_0(A)\).
 
-The restriction rank of \(W\) gives full \(E_6\) rank eleven on
-the prefix 1–11; its suffix-supported kernel is
-\(\langle P,T,G\rangle\) by the independent first reads.
-The genuine \(\ell_6=bY^5A-bY^6/6\), \(Y=I-C\), annihilates
-\(E_5\). From \(AG=(C-a_*)G\) and the four normalized reflected
-Lobatto pools of \(G_R\) under \(bS_R\), the moments through degree
-five are the usual ones and the sixth is \(1/12+5(\alpha^6+\beta^6)/12=43/300\).
-Hence \(\ell_6G=-bP\,\delta^6/1800\ne0\).
-Since \(\ell_6\) kills \(P,T\) and \(T\)'s model has degree six,
-the \(E_5\) prefix kernel is exactly \(kQ\); its rank is ten.
+Before the first \(g\), all \(D_j\) vanish by (1): where
+\(x\ne0\) use \(D_1=xD_0\), and at zero use the two reads
+\(D_1=-e-uf,D_2=-e-u^2f\) since \(\beta=0\).
+At the first \(g\), of clock \(v\), write the ratios
+\((\beta,e,f)/g=(B,E,F)\). With \(R_0\) so defined,
+\(R_j=v^jB-E-u^jF\) through \(j=4\), and
+\(M_1(R)=vM_0(R)\).
+
+If on predecessors \(D_j=R_jg+A_jd\), write \(h=Ng\),
+\(p=(Nd)_i\), \(x=X_i,\ G=g_i\). At the current row (1) gives,
+for \(j=1,2,3\),
+\[
+ (x-v)R_jG=L_j(R,x)h_i+L_j(A,x)p .
+ \tag{2}
+\]
+It also gives \(D_j=R_jG+(j+1)(R_{j-1}h_i+A_{j-1}p)\)
+for \(1\le j\le4\). Use (2) with the extra term absent, or
+add a second extra term by linearity.
+
+If \(M_0(R)=B(v-1)(v-u)\ne0\), then \(v\ne0\).
+Until a new term opens, applying \({\cal C}\) to (2)
+forces \(h_i=G=0\) off \(v\). At \(v\) a nonzero \(h_i\)
+requires \(R_j=2R_0v^j/(j+2)\) through \(j=3\), \(R_0\ne0\).
+Thereafter keep \(D_j=R_jg+v^j d\) with \(d\) supported at
+\(v\); (1) gives the form automatically on that clock.
+Off \(v\), (2) divided by \(v^{j-1}\) reads
+\[
+ 2 R_0 v(x-v)G/(j+2)
+     =2R_0(v-x)h_i+\big((j+2)v-(j+1)x\big)p .
+\]
+Independence of \(1/(j+2),1,j\) for \(j=1,2,3\) gives
+\(G=h_i=p=0\). Hence all scores stay at \(1,u,v\),
+a contradiction. The same contradiction holds if the new
+term never opens.
+
+Thus \(M_0(R)=0\), so \(R_j=A+u^jB_*\) through \(4\)
+(the score at the debut is zero, or its label is 1 or \(u\)).
+The pair is nonzero and \({\cal C}(R)=0\) calibrates it.
+Rescale \(g\), giving
+\[
+ (R_0,\ldots,R_4)=
+ (u^2-u+1,\ u(u+1),\ 3u^2,\ 2u^2(u+1),\ u^2(2u^2+u+2)).
+\]
+The two coefficients are \(A=u^2(u-2)/(u-1)\),
+\(B_*=(2u-1)/(u-1)\), with no division by their numerators.
+
+### The first repeated score and its independent advance
+
+Until the first nonzero \(h\), (2) gives \(g\) supported at \(v\)
+and \(D_j=R_jg\). Such an \(h\) must occur, since
+\(M_1(D)=X(X-1)(X-u)\beta\).
+The first two components of (2) at the first nonzero \(h\)
+give
+\[
+ D_0^*=u^2-4u+1\ne0,\quad
+ \xi=-u(u+1)/D_0^*,\quad
+ (\xi-v)G=\lambda_*h_i,\quad
+ \lambda_*=(5u^2-14u+5)/D_0^* .
+\]
+Indeed the proportionality minor is
+\(3u^2(D_0^*x+u(u+1))\). Here \(\xi\) is scored and is
+outside \(0,1,u\), since \(M_1(D)_i=-uD_0^* h_i\ne0\).
+Put
+\[
+ H_0=(2-\lambda_*)R_0/\xi,\qquad H_j=(j+1)R_{j-1}\ (1\le j\le4).
+\]
+Until the first nonzero \(k'=Nh\), (2) propagates
+\(D_j=R_jg+H_jh\); at each new nonzero \(h\) the same minor
+forces its clock \(\xi\) and the same ratio. Here
+\({\cal C}(H)=0\) and \(M_1(H)=\xi M_0(H)=-uD_0^*\).
+A first \(k'\) is necessary or no fourth score occurs.
+Applying \({\cal C}\) to (2) with this extra term forces
+its clock also to be \(\xi\). Since \(L_j(R,\xi)=\lambda_*R_j\),
+\(L(H,\xi)\) must be proportional to \(R\). Its first minor is
+\[
+ R_1L_2(H,\xi)-R_2L_1(H,\xi)=-18u^2(u^2-3u+1).
+\]
+Thus \(u^2-3u+1=0,\ \xi=u+1,\ \lambda_*=-1\), and
+\(L(H,\xi)=0\). The corresponding \(g\)-read at the first
+nonzero \(h\) is nonzero and \(v\ne\xi\).
+At these two retained \(\xi\) reads, \(e,f,h\) are proportional
+to \(g\), but \(\beta\) is not: the \(D_1\) equation has the
+additional \(2H_0k'\) at the second, and \(H_0\ne0\).
+
+Finally \(Xg\) is independent of \(H\) by the first two score
+reads and the distinct \(g\)-clocks \(v,\xi\). If \(h\) were
+dependent modulo \(H+ kXg\), the first two scores, first \(g\)
+and first \(h\) would give \(h=-(X-v)g\) globally.
+Propagate \(D_j=R_jg+H_jh+\xi^j d\), \(d\) on \(\xi\).
+At \(\xi\) this follows from (1) using
+\(H_{j+1}-\xi H_j=-R_j\). Off \(\xi\), use (2) with
+\((x-v)G=-h_i\), and
+\((j+1)(j+2)R_{j-1}=6R_0\xi^{j-1}\),
+\((j+1)H_{j-1}=6R_0\xi^{j-2}\). Dividing by \(\xi^{j-1}\)
+gives
+\[
+ 0=(\xi-x)\left(6R_0 h_i/(j+2)+6R_0 k'_i/\xi+(j+1)p\right)+\xi p .
+\]
+The same three independent functions force \(h_i,k'_i,p=0\),
+giving only scores \(1,u,\xi\) again. Thus \(Xg,h\) are
+independent modulo \(H\), and the genuine \(L_6S\) is exactly
+\(\langle e,f,g,Xg,h\rangle\) by its dimension cap five.
+
+## Actual positions and the terminal lift
+
+The [suffix no-stall argument](erk12-nineteen-minimal-sixth-invariant-adjoint/README.md#no-backward-rank-stall-on-a-physical-suffix-in-the-aligned-rank-five-chart)
+also applies from \(L_5\) to \(L_6\) here. Equality of restricted
+successive rooms makes the primal suffix kernel invariant under both
+\(A,Y\), since restriction commutes with both genuine next marks.
+If its dimension is at least two, intersect with the shortest
+terminal subsuffix giving dimension two. Strict nilpotence there
+gives \(A^2=0\); alignment and the second primitive show
+\(bY^2/2=bYA=bA^2=0\). Localization then kills all nonunit \(b\)
+reads there, hence all later primitive defects and advances.
+This gives the exact forbidden \(L_5\) suffix kernel, by choosing a
+one-clock second direction and subtracting a multiple of \(T\) if
+it has unit clock. Thus a stall is allowed only at rank one less
+than the suffix size.
+
+Through the first score \(V_*\) has its first nonzero read, and
+\(H\) has rank one until the second distinct score. The restricted
+ranks of \(L_4,L_5\) on 16–19 and 15–19 put the first two scores
+at 16,15. If \(g\) were still zero through 14 (in reverse order)
+the rank-four physical \(L_4,L_5\) restrictions there would stall.
+If \(h=Ng\) were still zero through 13, the five directions of
+\(L_6S_R\) would reduce there to \(H\), because \(Xg=vg\) before
+\(h\) opens. The rank-five \(L_5,L_6\) restrictions on 13–19
+would stall. Thus \(g,h\) first read at 14,13. These physical
+rank comparisons use the same two late pivots: on these suffixes
+projected reads are original reads changed by combinations of the
+two raw read columns already in the suffix.
+
+If \(k'=Nh\) were still zero through 12, the five projected
+\(L_6\) directions there would be spanned by four clock-local
+pieces: the two score features and the pieces of \(g\) at \(v,\xi\).
+This follows from the ratios above, or from \(Xg=vg-h,\ Xh=\xi h\)
+on that restriction. The recurrence \(D_0=\beta-e-f=R_0g+H_0h\)
+places all localized nonunit ordinary weighted reads in the same
+span, by spectral projection and division by the nonzero reflected
+clock. A genuine \(E_5\) column supported on 12–19 must therefore
+have zero nonunit weighted pools. For its anchored model \(X_0q\)
+with \(X_0\) the primal scalar variable, the paid \((1-X_0)q\)
+test gives \(\int_0^1 X_0(1-X_0)q^2=0\), so it is pure.
+But the original \(L_6\) restriction would have rank at most six
+on these eight rows, and \(L_6\) has codimension one in
+\(\operatorname{Ann}(E_5)\). The supported \(E_5\) kernel would be
+nonzero and entirely pure. The first eleven physical rows would
+determine all degree-five models with pure rank at most four,
+contrary to the [dense size-six decoder bound](erk-dense-width/README.md).
+So \(k'\) first reads at 12.
+
+The retained 12,13 have the same clock \(a_*\ne1\), corresponding
+to reflected \(\xi=u+1\). Their two read profiles on \(L_6S_R\)
+are proportional, unlike their \(\beta\)-profile, by the comparison
+above. Take their vector annihilating the \(g\)-read but not \(\beta\).
+Its lift \(P\) through \(S_R\) has literally single-clock support
+at \(a_*\), \(bP\ne0,\ P_{12}\ne0\), and annihilates \(L_6\),
+the terminal-zero part of \(\operatorname{Ann}(E_5)\).
+By [terminal pairing](../PROOF-CORE.md#a-terminal-pairing-fixes-a-two-clock-lobatto-lift),
+\[
+ Q=P+\lambda T\in E_5,\qquad
+ p(X_0)=\delta\lambda\,\frac{F(X_0)}{X_0-a_*},\quad
+ F(X_0)=X_0D_5(X_0),\quad \delta=1-a_*,\quad \lambda\ne0,
+\]
+with \(D_5=132X_0^5-330X_0^4+300X_0^3-120X_0^2+20X_0-1\).
+The origin read \(Q_1=0\) excludes \(a_*=0\), so \(a_*\) is a
+proper Lobatto root. The marked identity
+\((C-a_*I)Q=\delta\lambda T\) gives \(T\)'s model \(F\).
+In particular \(b_{19}=\int_0^1 F=1/42\).
+The clock-local lift ensures the entrywise identity
+\(B(C-a_*I)P=0\) for \(Bv=(b_i v_i)_i\), even at raw aliases.
+
+Renormalize reflected clocks by \(\delta\), so the retained positions
+16,15,14,13,12,19 have \(X=a,b_*,v,1,1,0\), respectively, with
+\(a+b_*=1,\ ab_*=1/5,\ v\ne1\). The ratios involving \(e,f,g\)
+are unchanged up to the rescaling of constants. For later use the
+proper global Lobatto roots are in
+\((.08,.09),(.26,.27),\{.50\},(.73,.74),(.91,.92)\), from the
+centered quartic \(33u^4-30u^2+5\).
+The products of the smaller score in \((.27,.28)\) with these
+intervals lie below .08 or in \((.09,.26)\). For the larger score
+in \((.72,.73)\) they lie below .08 or in the gaps
+\((.09,.26),(.27,.50),(.50,.73)\).
+Since \(\delta\) is also a proper reflected Lobatto root by symmetry,
+the subinterval score clocks \(c_{15},c_{16}\) are not global
+Lobatto roots and both \(F,p\) are nonzero there.
+
+## True shifted payment, cubic silence and the prefix ranks
+
+Write \(G=AP/\delta=AQ/\delta\), \(M=(A/\delta)|_{13:19}\),
+and \(\zeta=(c-a_*)/\delta\). In particular \(G\) is zero through 12.
+A word of length \(j\le5\) in \(M,\zeta\) on \(G\) starts with the
+actual advance of \(Q\). In the scalar integral transpose its operators
+to the test polynomials using the upper-end primitive as adjoint of
+\(J\). The test on \(Q\) has degree at most \(j+1\) and vanishes at
+1 by the last upper-end primitive. This pairing on true grade five
+is paid (\(5+j+1\le11\)); only the \(bP\) at \(a_*\) contributes.
+Changing variables to \([a_*,1]\) gives exactly \(bP\) times the
+shifted word on the constant on \([0,1]\), not a shortened tableau order.
+
+Set \(\bar b=bS_R\). Since \(G\in E_6\subset K^\perp\), its
+moments are the \(\bar b\)-moments on \(R\). Moments of degree
+zero through four identify its retained weighted clock pools:
+the four Lobatto masses at \(0,a,b_*,1\), with a zero mass at any
+fresh fifth clock, solve that Vandermonde system. Thus \(G_{13}\ne0\) from the singleton shifted zero on
+its support. The reverse scores give \(\bar b_{15},\bar b_{16}\ne0\)
+regardless of whether one shares its clock with 14.
+
+The genuine \(D_1=MG-\zeta G\in E_7\) is zero through 13 and
+copied by \(S_R\). Its five paid tests \(b\zeta^jD_1=0\) for
+\(0\le j\le4\) cost at most \(7+4=11\), and kill every retained
+weighted clock pool. Thus \(bY^5D_1=0\), without a pointwise
+first-defect assumption. The genuine \(D=M\zeta G-\zeta^2G/2\in E_8\)
+has four zero shifted moments through grade eleven. It is nonzero:
+otherwise the actual strict \(\zeta^\dagger M\), using partial
+diagonal inverse \(\zeta^\dagger\), would have the nonzero vector
+\(\zeta G\) as eigenvector of eigenvalue \(1/2\), whereas it is
+nilpotent. The vector is nonzero since \(b\zeta G=bP/2\).
+
+Any invariant subspace of \(H\) lies in \(\langle e,f\rangle\):
+\(Xg\notin H\) by the independent two score reads and the unequal
+\(g\)-clocks \(v,1\). The two score relations show that an invariant
+line in this span is only the matched one at \(v=a\) or \(v=b_*\).
+For a fresh \(v\) both spill constants are nonzero: \(\beta\)
+vanishes at that first \(g\)-read and the two displayed coefficients
+of \(R_j\) are nonzero at \(u^2-3u+1=0\).
+Thus the maximal invariant \(K_{\max}\) of \(W\) is \(K\)
+at fresh \(v\) (including zero), and has one extra projected
+line at a scored repeat.
+
+The \(n=5\) [invariant-intermediate debit](erk12-eighteen-two-ghost-f6seven-k2-complete/README.md#1-the-small-clock-spread-would-contain-an-invariant-forward-intermediate)
+forbids invariant \(F_4\), hence \(F_5=F_4+CF_4\) and \(U\subset F_4\)
+(otherwise \(F_4+U=F_5\) is invariant). For genuine \(w\in F_4\),
+\[
+ F_4=U+\mathbb Rw,\qquad F_5=U+wP_1(C),\qquad V=U+wP_2(C),
+ \qquad Q-p(c)=u_0+L(C)w,\quad L\in P_1.
+\]
+We have \(BU\subset K_{\max}\), since \(B\) intertwines the clocks and
+\(BF_5\subset W\) by paid products. In fact \(Bw\notin K_{\max}\):
+otherwise \(BV\subset K_{\max}\) and so is \(B(T-F(c))\), from
+\((C-a_*I)(Q-p(c))=\delta\lambda(T-F(c))\).
+But at a retained score not supporting the possible extra invariant
+line, its projection reads \(-F(c_i)\bar b_i\ne0\).
+At the same score \(B(Q-p(c))S_R\) reads \(-p(c_i)\bar b_i\ne0\)
+by the single-clock donor and the literal terminal. Thus \(L\ne0\).
+
+For \(u_3\in F_3\) the three genuine rows \(Bu_3,(Bu_3)C,(Bu_3)C^2\)
+belong to \(W\). The [paid clock-growth rule](RK-CLOCK-POOL-QUOTIENT-ERK12.md#paid-defect-growth-in-the-clock-pool-quotient)
+makes these rows independent modulo \(K_{\max}\) unless \(Bu_3\)
+is in \(K_{\max}\): a first dependence would enlarge the maximal
+invariant space. At a scored repeat the quotient has rank two,
+so \(BF_3\subset K_{\max}\) immediately. At any fresh \(v\), the
+four paid moments of \(D\) kill all its retained weighted pools:
+\(D\) is zero through 13, and there are at most four remaining
+shifted clocks. The nonzero \(\bar b_{15},\bar b_{16}\) force
+\(D_{15}=D_{16}=0\). Thus the retained support is in 14,19
+(in 14 alone if \(v\ne0\)). Moreover \(D_{14}\ne0\), since
+\(D=S_R D_R\ne0,\ bD=0,\ \bar b_{19}=b_{19}\ne0\).
+The paid product is exactly
+\[
+ 0=b(u_3\odot D)=((Bu_3)S_R)D_R
+                =D_{14}((Bu_3)S_R)_{14}.
+\]
+Here \((u_3)_{19}=0\) by the paid \(T\)-product, and this is
+not a product of shortened columns. The two marked rows stay in the
+same rank-two projected hyperplane, since \(S_R\) intertwines clocks
+and \(g_{14}\ne0\). The same growth rule therefore gives \(BF_3\subset
+K_{\max}\) for fresh \(v\) too. Since \(Bw\notin K_{\max}\), it follows
+that \(F_3\subset U\).
+
+The restriction rank of \(W\) on 12–19 is five by the three retained
+reads and the two raw pivots. Thus the prefix 1–11 has \(E_6\)
+rank eleven and suffix-supported kernel \(\langle P,T,G\rangle\).
+The first reads of these three columns (and \(G\) at 13) are
+independent. The genuine \(\ell_6=bY^5A-bY^6/6\) annihilates \(E_5\).
+Using \(AG=(C-a_*I)G+\delta D_1\), \(bY^5D_1=0\) and the
+sixth normalized reflected Lobatto moment \(43/300\) gives
+\(\ell_6G=-bP\,\delta^6/1800\ne0\).
+It kills \(P,T\), and \(T\)'s model has exact degree six, so the
+\(E_5\) prefix kernel is exactly \(\mathbb R Q\); its rank is ten.
 With \(Q=0\) on this prefix, \(Q-p(c)=u_0+L(C)w\) eliminates
-the highest \(w\)-mark if \(L\) is nonconstant. If \(L\) is
-constant nonzero then \(w,Cw\) reduce to \(U\) and scalar
-polynomials through degree six. In either case rank ten forces
-\(U\) to have prefix rank three.
+the highest \(w\)-mark when \(L\) is nonconstant, leaving six
+scalar marks and \(w\) besides \(U\); if \(L\) is constant nonzero
+all noncore reads reduce to polynomials through degree six.
+In either case the other generators number at most seven, so
+\(U\) has prefix rank three.
 
 ## Three possible detector types and their order
 
@@ -154,9 +434,11 @@ through those two rows is the earlier origin. For corrected scalar inputs,
 passive and head detectors read zero automatically; scalar
 detectors evaluate the polynomial. The same two \(E_3\) inputs
 \(X(X-x),X^2(X-x)\) at the first two nonzero scalar reads \(x,y\)
-therefore force the third index of \(I\) before \(y\), exactly
-as in the guarded inlet. It follows that there are no further
-\(I\)-indices after \(y\).
+force the third index of \(I\) before \(y\): otherwise correction
+by \(F_3\) at 2,3 clears both strict prefixes and the two primitives
+on \(x,y\) would be in the single line \(w\), contrary to their
+minor \(-x^3 y^2(x-y)^2/24\ne0\).
+Thus there are no further \(I\)-indices after \(y\).
 
 A head detector cannot occur before the third nonzero scalar
 read \(z\). If it did, correct \(H_3=X(X-x)(X-y)\) and \(XH_3\)
@@ -167,13 +449,17 @@ read zero at \(x,y\) and the head. At the head their scalar models
 read zero, so their affine fifth trace multipliers both vanish at
 \(\gamma\), where the head has nonzero \(w\)-read. This forces
 their \(x,y\) traces to have rank at most one, contrary to the
-nonzero three-read bridge minor.
+primitive minor \(x^3y^3(x-y)^3/120\ne0\).
 
 ## The next nonpassive pivot after the third scalar read
 
-Use the true three-read bridge on \(x,y,z\); there is no earlier
-head, and a passive detector kills each genuine grade-four input.
-The cubic fitting argument on the same \(I\) gives corrected
+Use the [true three-read bridge](RK-FOUR-CLEAN-READS.md#the-three-read-bridge)
+on \(x,y,z\). There is no earlier head; all three \(U\)-coordinates
+are clearable and a passive detector kills each genuine \(E_4\)
+input, giving the actual strict-prefix zeros required there.
+The [cubic fitting calculation](RK-FOUR-CLEAN-READS.md#the-fourth-read)
+uses only the three-read strict-prefix guards and codimension one at
+this point, before a fourth scalar read is known. On the same \(I\) gives corrected
 \(Z_3\in E_3\) of model \(H_3\), and the bridge gives corrected
 \(Z_4\in E_4\) of model \(f\) with
 \[
@@ -187,7 +473,8 @@ The fourth trace of \(AZ_3-JH_3(c)\) is \(-\kappa w\), with
 \(JH_3(s)=\kappa w_s\) at \(x,y,z\) and \(\kappa\ne0\) by the
 same primitive minor. In particular \((Z_3)_{j_z}\ne0\).
 
-Let \(r\) be the next nonpassive pivot after \(j_z\).
+Let \(r\) be the next nonpassive pivot after \(j_z\); it exists since
+there are at least six distinct scalar clocks including zero.
 There can be only one intervening physical row, the passive
 pivot. By the [passive-pivot calculation](RK-FOUR-CLEAN-READS.md#a-single-passive-intervening-pivot),
 in either case the two reads \(\ell_r(AZ_i)\) share the same
@@ -268,6 +555,6 @@ residues (rows \(z\) in that order, \(a\) increasing except \(z\)):
 The [shared exact check](erk12-fixed-suffix-clock-pool/quartic_rank_three.py)
 gives product 36 modulo 43, so the multiplication determinant
 on the monic algebra is nonzero in characteristic zero. Hence
-\(K\) cannot vanish on the actual pair. This exhausts all
-passive, scalar and head pivot orders under the stated actual
-normalized suffix hypotheses, including omitted-clock aliases.
+\(K\) cannot vanish on the actual pair. This exhausts all passive, scalar and head pivot orders for the
+stated affine invariant-third chart, at every debut and with any
+omitted-clock aliases. It is a written proof, not a Lean certificate.

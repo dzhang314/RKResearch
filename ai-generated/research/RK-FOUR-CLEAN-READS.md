@@ -154,5 +154,5 @@ Also \(A^2 Z_3\) is physically zero through \(j_r\).
 This is an identity on actual physical advances, including when
 the next detector kills scalar models rather than evaluating them.
 
-The [ERK12 zero-debut inlet](ERK12-ZERO-DEBUT-PIVOTS.md) uses this
+The [affine ERK12 invariant-third chart](ERK12-ZERO-DEBUT-PIVOTS.md) uses this
 calculation when one of its prefix pivots is passive.

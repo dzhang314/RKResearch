@@ -67,6 +67,9 @@ passes.
 
 ## Generate and check the packets
 
+To prepare the base imports in a fresh checkout, use the
+[isolated two-pin bootstrap](../../../tools/RK-VERIFY-BOOTSTRAP.md).
+
 From a checkout containing Git object
 `bcd8fc0d5f518415ccec11e7f5e0e7feaa4a5a4a`, use Python 3.11 or newer.
 The generator verifies SHA-256 digests before using the archived

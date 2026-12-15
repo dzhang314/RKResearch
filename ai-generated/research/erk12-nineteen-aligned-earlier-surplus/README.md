@@ -522,3 +522,119 @@ entire \(F_6\) does. The grade-six veto completes the case.
 Thus thirteen pools require a **nonzero exceptional pool**
 and **one or two actual raw stages**. This does not exclude
 those exceptional cases or the twelve-pool chart.
+
+## Exactly twelve rational pools are necessary
+
+Keep the preceding real aligned width-nineteen rank-two rational
+assumptions with \(Bd\ne0\). Suppose there are thirteen pools. We now
+have one or two raws and a nonzero exceptional pool \(s_*\) at the
+root \(y_*\) of \(a\), with \(c_*=1-y_*\). The quadratic fit \(u\)
+on living dirties gives the two genuine reads
+\[
+ \sigma(u(c)-d)=0,\qquad d^{\odot2}-u(c)\odot d\in F_4 .
+\]
+The first uses \(E_2\subset E_6\); the second is supported on raws.
+
+**Five effective clean nodes.** Two raws leave exactly twelve dirty
+and five clean slots. A unique raw is \(\sigma\)-silent, so in that
+case \(\sigma(u(c)-d)=u(c_*)s_*=0\) and the exceptional clean clock
+is ineffective, among at most six physical clean slots.
+In either case four effective nodes would exclude the terminal,
+and \(u(1)=0\) is impossible by the signed \(H_4^2\psi\) test above.
+Cancellation at 1 then uses two slots. With two raws that leaves
+at most three others; with one raw it also leaves a distinct
+ineffective \(c_*\) and at most three others. Thus there are five
+effective nodes. In the one-raw case \(c_*\) is the single
+ineffective slot; it cannot equal the silent terminal's clock,
+which would give a second ineffective slot.
+
+**Actual raw correction.** When the five-node hull \(H_5\) and \(u\)
+supply both endpoint factors, the earlier \(D_5/132\) argument
+applies. At an exact grade-five receiver \(t\) at a nonzero inner
+effective clock, a monic 5-integral quadratic mark on \(u(c)-d\)
+cannot clear all predecessors (allowing a genuine \(F_4\) pure
+correction): the quartic primitive would reduce to \(t^5\ne0\)
+after multiplication by 5. If \(BF_5=\sigma aP_3\), all living
+clean are such exact readers, and its pure raw kernel is a line
+\(L\). The paid \(4+7\) tests give \(BF_4\subseteq\sigma aP_2\).
+Thus either \(L\subset F_4\) or \(F_4=dP_2(c)\). In the first case
+subtract a raw residual in \(L\) from \(C^2(u(c)-d)\). In the
+second, the raw-supported \(d^{\odot2}-u(c)\odot d\) must vanish
+by the independent living \(dP_2\) reads. If a raw misfits before
+\(t\), take the earliest such raw. Its \(d\)-read is zero, so
+its pure \(F_4\) reads vanish. The strict advance of the true
+grade-three \(C(u(c)-d)\) gives \(J[Xu](c_j)=0\) there, hence
+\(c_j\) is 5-integral by the monic quadratic factor of this
+primitive. If every raw misfit is at that clock, the mark
+\(X(X-c_j)\) clears them. If none precedes \(t\), use \(X^2\).
+The ineffective living \(c_*\) input in the one-raw case already
+vanishes since \(u(c_*)=d_i=0\).
+
+**One raw.** All five effective clean slots are \(\sigma\)-silent.
+If the origin is raw, the clock marks clear it. A living clean
+clock at 0 gives the five-node quartic veto; otherwise the first
+two effective clean reads give the same checked \(\epsilon=0\)
+minor bank used above. Now suppose the origin is living. Both
+endpoints belong to \(uH_5\), since only the root \(c_*\) of \(u\)
+could be ineffective. If the invariant core \(U\ne0\), it is the
+sole raw axis by \(BU=0\). Then \(BF_5=\sigma aP_3\) by the four
+independent \(dP_3\) columns, and the actual raw correction applies.
+
+For \(U=0\), the actual one-spill form is \(F_5=wP_4\), and its
+four paid marks in \(W\) make \(Bw\) proportional to \(\sigma\).
+Normalize \(Bw=\sigma\). Injectivity of \(B\) on \(F_5\) then
+gives the actual \(d=wa(Y)\). The silent raw axis \(e_j\) is pure
+\(F_6\) and outside \(V=F_5+CF_5\) by its clock locality, so
+\(F_6=V+\mathbb R e_j\) vanishes at every effective living clean
+slot, where \(w=0\). They read exactly through grade six.
+
+Write \(r=c_j\), and let \(t\) be the first nonzero effective clean
+clock. The true inputs \(C^k(u(c)-d)\), \(k=1,2,3\), cost at most
+five and have at most the raw predecessor contributing. Their
+exact reads give \(I_k=J[X^ku](t)=Kr^k\). All \(I_k=0\) would
+kill the quadratic \(u\) by the three moments with weight
+\(s\,ds\) after \(X=ts\). Thus the raw is earlier, \(r\ne0\)
+and \(d_j\ne u(r)\). The raw-supported pure vector in the first
+display vanishes by injectivity, so \(d_j=0,\ u(r)\ne0\).
+As \(u(c_*)=0\), \(a(Y_j)\ne0\) and \(w_j=0\).
+The raw reads exactly through grade five by actual \(F_5=wP_4\).
+At that row the inputs \(C^k(u(c)-d)\), \(k=1,2\), clear all
+predecessors; thus \(J[Xu](r)=J[X^2u](r)=0\).
+After scaling, \(u(rs)\) is proportional to \(s^2-6s/5+3/10\).
+Then \(I_2-rI_1=0\) gives \(t/r=1\) or \(3/4\), since the
+scaled primitive is \(x^2(x-1)^2(4x-3)/20\).
+But \(I_3-rI_2=0\) is impossible: its scaled primitive at
+those two values is \(1/600\) and \(351/204800\).
+
+**Two raws.** They cannot both be silent: \(u(c_*)=0\) would
+make an exceptional living clean slot ineffective among exactly
+five effective slots. Each active raw is at \(c_*\). Its weighted
+zero read forces \(BF_5=\sigma aP_3\), with equality from the
+four independent \(dP_3\) columns. Thus \(L\) is the neutral
+line of \(\sigma\) on the two-dimensional raw plane.
+
+If both raws are active, their common clock is \(r=c_*\) and
+their neutral line is nonzero on both. So the origin is living
+and the clean hull includes both endpoints. If a clean slot
+shares \(r\), it is 5-integral and \(X(X-r)\) works. Otherwise
+all living clean \(\sigma\)-reads are zero and the raw residual
+of \(C^2(u(c)-d)\) lies in \(L\), by \(\sigma(u(c)-d)=0\) and
+the common raw clock. Apply the actual correction above.
+
+If only one raw \(j\) is active, \(L\) is the other raw axis.
+The raw-supported pure vector in the first display has zero
+read at \(j\) by \(\sigma\)-neutrality. Thus \(d_j=0\) or
+\(u(c_*)\); a misfit would give \(\sigma(u(c)-d)=u(c_*)s_*\ne0\).
+Hence \(j\) fits. The same zero read gives \(u(c_*)\) times the
+living exceptional pool equal to zero. There are no active
+living peers there: if \(u(c_*)=0\) they would be ineffective,
+and otherwise their zero pool would require a repeated clean
+clock. If the origin is raw it is \(j\), since the other axis
+is pure, and the fit gives \(u(0)=0\). Otherwise the origin is
+a clean node. The hull and \(u\) thus supply both endpoints.
+Only the silent raw can misfit; the actual correction above
+again applies.
+
+This excludes thirteen pools and leaves **exactly twelve nonzero
+pools** as necessary in this chart. It does not assert existence
+or decide the full rational or unrestricted ERK12 chart.

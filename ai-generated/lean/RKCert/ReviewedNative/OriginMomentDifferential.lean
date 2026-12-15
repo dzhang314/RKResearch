@@ -13,7 +13,8 @@ import Mathlib.Tactic.Ring
 The kernel is one-dimensional by a shifted Cauchy system. A polynomial
 differential operator preserves the kernel; the ordinary root multiplicity
 at a regular point then rules out a common root with the derivative.
-No tableaux, order assumptions, or orthogonal polynomial families occur.
+The same finite-cast proof supplies the characteristic-zero and paid-field
+criteria. No tableau or orthogonal polynomial family is used.
 -/
 
 namespace RKResearch.Certified.Graded.OriginMomentDifferential
@@ -90,24 +91,28 @@ private theorem Window.const_mul {n : ℕ} {P : K[X]} (H : Window n P) (s : K) :
   · intro T d
     rw [mul_left_comm, ← Polynomial.smul_eq_C_mul, map_smul, H.moments T d, smul_zero]
 
-variable [CharZero K]
+/-- The positive natural scalars through a specified bound are nonzero.
+Over a field this is exactly the corresponding finite unit condition. -/
+abbrev WindowNatCasts (K : Type*) [Field K] (D : ℕ) : Prop :=
+  ∀ k : ℕ, 0 < k → k ≤ D → (k : K) ≠ 0
 
-private theorem integral01_derivative (P : K[X]) :
-    integral01 P.derivative = P.eval 1 - P.eval 0 := by
-  let S := P-C (P.eval 0)
-  have s0 : S.coeff 0 = 0 := by
-    rw [coeff_zero_eq_eval_zero]
-    simp [S]
-  have sd : S.derivative = P.derivative := by
-    simp only [S, derivative_sub, derivative_C, sub_zero]
-  change (primitive P.derivative).eval 1 = _
-  rw [← sd, primitive_derivative S s0]
-  simp only [S, eval_sub, eval_C]
+private theorem casts_mono {D E : ℕ} (hz : WindowNatCasts K E) (de : D ≤ E) :
+    WindowNatCasts K D :=
+  fun k kp kle => hz k kp (kle.trans de)
 
-/-- The first n moments detect degree ≤ n+1 when both origin values vanish.
-Only the fixed Cauchy matrix with offset 3 is used. -/
-theorem Window.eq_zero_of_lower_degree {n : ℕ} {P : K[X]} (H : Window n P)
-    (d : P.natDegree ≤ n+1) : P = 0 := by
+private theorem cast_eq_of_le {D i j : ℕ} (hz : WindowNatCasts K D)
+    (hi : i ≤ D) (hj : j ≤ D) (e : (i : K) = (j : K)) : i = j := by
+  have no_lt {a b : ℕ} (ab : a < b) (hb : b ≤ D) (h : (a : K) = (b : K)) : False := by
+    apply hz (b-a) (Nat.sub_pos_of_lt ab) ((Nat.sub_le b a).trans hb)
+    rw [Nat.cast_sub ab.le, h, sub_self]
+  rcases lt_trichotomy i j with lt | same | gt
+  · exact (no_lt lt hj e).elim
+  · exact same
+  · exact (no_lt gt hi e.symm).elim
+
+/-- The degree n+1 kernel is zero using the bounded Cauchy cast window. -/
+theorem Window.eq_zero_of_lower_degree_paid {n : ℕ} {P : K[X]} (H : Window n P)
+    (d : P.natDegree ≤ n+1) (hz : WindowNatCasts K (2*n+1)) : P = 0 := by
   classical
   by_contra hp
   have c0 : P.coeff 0 = 0 := (coeff_zero_eq_eval_zero P).trans H.origin
@@ -131,15 +136,21 @@ theorem Window.eq_zero_of_lower_degree {n : ℕ} {P : K[X]} (H : Window n P)
   let y : Fin n → K := fun j => ((j.val + 3 : ℕ) : K)
   have hx : Function.Injective x := by
     intro i j e
-    exact Fin.ext (Nat.cast_injective (R:=K) e)
+    have hi := i.isLt
+    have hj := j.isLt
+    exact Fin.ext (cast_eq_of_le (i:=i.val) (j:=j.val) hz (by omega) (by omega) e)
   have hy : Function.Injective y := by
     intro i j e
-    have h : i.val + 3 = j.val + 3 := Nat.cast_injective (R:=K) e
+    have hi := i.isLt
+    have hj := j.isLt
+    have h := cast_eq_of_le (i:=i.val+3) (j:=j.val+3) hz (by omega) (by omega) e
     exact Fin.ext (by omega)
   have hxy (i j : Fin n) : x i + y j ≠ 0 := by
+    have hi := i.isLt
+    have hj := j.isLt
     change (i.val : K) + ((j.val + 3 : ℕ) : K) ≠ 0
     rw [← Nat.cast_add]
-    exact Nat.cast_ne_zero.mpr (by omega)
+    exact hz _ (by omega) (by omega)
   have test (i : Fin n) : (∑ j : Fin n, S.coeff j.val / (x i+y j))=0 := by
     have m := H.moments (X^(i.val))
       ((natDegree_X_pow_le (R:=K) i.val).trans_lt i.isLt)
@@ -163,7 +174,36 @@ theorem Window.eq_zero_of_lower_degree {n : ℕ} {P : K[X]} (H : Window n P)
     · exact coeff_eq_zero_of_natDegree_lt (by omega)
   exact S0 Sz
 
-omit [CharZero K] in
+private theorem primitive_derivative_of_degree_casts {P : K[X]} {D : ℕ}
+    (d : P.natDegree ≤ D) (p0 : P.coeff 0 = 0)
+    (hz : WindowNatCasts K D) : primitive P.derivative = P := by
+  ext k
+  cases k with
+  | zero => rw [primitive_coeff_zero, p0]
+  | succ j =>
+    rw [primitive_coeff_succ, coeff_derivative, ← Nat.cast_add_one]
+    by_cases paid : j+1 ≤ D
+    · exact mul_div_cancel_right₀ _ (hz (j+1) (Nat.succ_pos j) paid)
+    · have outside : P.coeff (j+1) = 0 :=
+        coeff_eq_zero_of_natDegree_lt (by omega)
+      rw [outside, zero_mul, zero_div]
+
+private theorem integral01_derivative_of_degree_casts {P : K[X]} {D : ℕ}
+    (d : P.natDegree ≤ D) (hz : WindowNatCasts K D) :
+    integral01 P.derivative = P.eval 1 - P.eval 0 := by
+  let S := P-C (P.eval 0)
+  have s0 : S.coeff 0 = 0 := by
+    rw [coeff_zero_eq_eval_zero]
+    simp [S]
+  have sd : S.derivative = P.derivative := by
+    simp only [S, derivative_sub, derivative_C, sub_zero]
+  have bound : S.natDegree ≤ D := by
+    change (P-C (P.eval 0)).natDegree ≤ D
+    exact (natDegree_sub_le _ _).trans (max_le d (by simp))
+  change (primitive P.derivative).eval 1 = _
+  rw [← sd, primitive_derivative_of_degree_casts bound s0 hz]
+  simp only [S, eval_sub, eval_C]
+
 private theorem degree_lower {n : ℕ} {P : K[X]} (h : P.natDegree ≤ n+2)
     (t : P.coeff (n+2) = 0) : P.natDegree ≤ n+1 := by
   rw [natDegree_le_iff_coeff_eq_zero]
@@ -177,29 +217,26 @@ private noncomputable def edgeWeight : K[X] := X*(1-X)
 private noncomputable def differential (P : K[X]) : K[X] :=
   edgeWeight * P.derivative.derivative - P.derivative
 
-omit [CharZero K] in
 private theorem edgeWeight_degree : (edgeWeight : K[X]).natDegree ≤ 2 := by
   unfold edgeWeight
   apply natDegree_mul_le_of_le (m:=1) (n:=1)
   · simp
   · exact (natDegree_sub_le _ _).trans (by simp)
 
-omit [CharZero K] in
 private theorem edge_eval_zero : (edgeWeight : K[X]).eval 0 = 0 := by simp [edgeWeight]
 
-omit [CharZero K] in
 private theorem edge_eval_one : (edgeWeight : K[X]).eval 1 = 0 := by simp [edgeWeight]
 
-omit [CharZero K] in
 private theorem edge_deriv_eval_zero : (edgeWeight : K[X]).derivative.eval 0 = 1 := by
   simp [edgeWeight, derivative_mul, derivative_sub]
 
-omit [CharZero K] in
 private theorem edge_deriv_eval_one : (edgeWeight : K[X]).derivative.eval 1 = -1 := by
   simp [edgeWeight, derivative_mul, derivative_sub]
 
 /-- One exact formal integration by parts, with both endpoint terms zero. -/
-private theorem adjoint_test {P : K[X]} (h0 : P.eval 0 = 0) (T : K[X]) :
+private theorem adjoint_test_of_casts {P : K[X]} {n : ℕ}
+    (d : P.natDegree ≤ n+2) (h0 : P.eval 0 = 0)
+    (hz : WindowNatCasts K (2*n+2)) (T : K[X]) (dT : T.natDegree < n) :
     integral01 (T * differential P) =
       integral01 (((edgeWeight*T).derivative.derivative + T.derivative)*P) := by
   let U := (edgeWeight : K[X])*T
@@ -216,7 +253,22 @@ private theorem adjoint_test {P : K[X]} (h0 : P.eval 0 = 0) (T : K[X]) :
   have eq : B.derivative =
       T*differential P - (U.derivative.derivative+T.derivative)*P := by
     simp only [B, differential, U, derivative_sub, derivative_mul, map_add] <;> ring
-  have eI := integral01_derivative B
+  have udeg : U.natDegree ≤ n+1 :=
+    (natDegree_mul_le_of_le (edgeWeight_degree (K:=K))
+      (show T.natDegree ≤ n-1 by omega)).trans (by omega)
+  have ud' := natDegree_derivative_le U
+  have pd' := natDegree_derivative_le P
+  have ud : U.derivative.natDegree ≤ n := by omega
+  have pd : P.derivative.natDegree ≤ n+1 := by omega
+  have left_degree : (U*P.derivative).natDegree ≤ 2*n+2 :=
+    (natDegree_mul_le_of_le udeg pd).trans (by omega)
+  have sumdeg : (U.derivative+T).natDegree ≤ n :=
+    (natDegree_add_le _ _).trans (max_le ud (by omega))
+  have right_degree : ((U.derivative+T)*P).natDegree ≤ 2*n+2 :=
+    (natDegree_mul_le_of_le sumdeg d).trans (by omega)
+  have dB : B.natDegree ≤ 2*n+2 :=
+    (natDegree_sub_le _ _).trans (max_le left_degree right_degree)
+  have eI := integral01_derivative_of_degree_casts dB hz
   rw [eq, map_sub, b0, b1, sub_zero] at eI
   exact sub_eq_zero.mp eI
 
@@ -229,7 +281,8 @@ private theorem adjoint_degree (T : K[X]) :
   have hT := natDegree_derivative_le T
   exact (natDegree_add_le _ _).trans (max_le (by omega) (by omega))
 
-private theorem Window.differential_mem {n : ℕ} {P : K[X]} (H : Window n P) :
+private theorem Window.differential_mem_of_casts {n : ℕ} {P : K[X]}
+    (H : Window n P) (hz : WindowNatCasts K (2*n+2)) :
     Window n (differential P) := by
   have hdeg := H.degree
   have d1 := natDegree_derivative_le P
@@ -243,50 +296,69 @@ private theorem Window.differential_mem {n : ℕ} {P : K[X]} (H : Window n P) :
   · simp only [differential, derivative_sub, derivative_mul, eval_sub, eval_add, eval_mul,
       edge_deriv_eval_zero, edge_eval_zero, zero_mul, one_mul, add_zero, sub_self]
   · intro T dT
-    rw [adjoint_test H.origin]
+    rw [adjoint_test_of_casts H.degree H.origin hz T dT]
     exact H.moments _ ((adjoint_degree T).trans_lt dT)
 
 /-- The preserved moment line supplies the second-order differential identity.
 No explicit eigenvalue or Jacobi polynomial is needed. -/
-theorem Window.exists_differential_scalar {n : ℕ} {P : K[X]} (H : Window n P) (hp : P ≠ 0) :
+theorem Window.exists_differential_scalar_paid {n : ℕ} {P : K[X]}
+    (H : Window n P) (hp : P ≠ 0) (hz : WindowNatCasts K (2*n+2)) :
     ∃ s : K, (X*(1-X))*P.derivative.derivative = P.derivative + C s*P := by
+  have lower : WindowNatCasts K (2*n+1) := casts_mono hz (by omega)
   have top : P.coeff (n+2) ≠ 0 := fun z =>
-    hp (H.eq_zero_of_lower_degree (degree_lower H.degree z))
+    hp (H.eq_zero_of_lower_degree_paid (degree_lower H.degree z) lower)
+  have HL := H.differential_mem_of_casts hz
   let s := (differential P).coeff (n+2) / P.coeff (n+2)
   let R := differential P-C s*P
-  have HR : Window n R := H.differential_mem.sub (H.const_mul s)
+  have HR : Window n R := HL.sub (H.const_mul s)
   have rTop : R.coeff (n+2)=0 := by
     simp only [R, coeff_sub, coeff_C_mul, s]
     rw [div_mul_cancel₀ _ top, sub_self]
-  have rz : R = 0 := HR.eq_zero_of_lower_degree (degree_lower HR.degree rTop)
+  have rz : R = 0 := HR.eq_zero_of_lower_degree_paid (degree_lower HR.degree rTop) lower
   change differential P-C s*P=0 at rz
   have e : (X*(1-X))*P.derivative.derivative-P.derivative = C s*P :=
     sub_eq_zero.mp rz
   exact ⟨s, (sub_eq_iff_eq_add.mp e).trans (add_comm _ _)⟩
 
-private theorem derivative_ne_zero_of_nonzero_root {P : K[X]} {u : K}
-    (hp : P ≠ 0) (hu : P.eval u = 0) : P.derivative ≠ 0 := by
-  intro dz
-  have e := eq_C_of_derivative_eq_zero dz
-  rw [e, eval_C] at hu
-  exact hp (by rw [e, hu, C_0])
-
-/-- A nonzero polynomial satisfying any regular second-order equation has
-no stationary root away from the zeros of its highest derivative factor. -/
-theorem derivative_eval_ne_zero_of_regular_eq {A B C₀ P : K[X]} {u : K}
+/-- In the regular ODE criterion, only the two casts at an alleged
+multiple root are needed; no global injectivity of natural casts is used. -/
+theorem derivative_eval_ne_zero_of_regular_eq_paid {A B C₀ P : K[X]} {u : K}
     (hp : P ≠ 0) (eq : A*P.derivative.derivative=B*P.derivative+C₀*P)
-    (reg : A.eval u ≠ 0) (hu : P.eval u = 0) :
+    (reg : A.eval u ≠ 0) (hu : P.eval u = 0)
+    (paid : 1 < P.rootMultiplicity u →
+      ((P.rootMultiplicity u : ℕ) : K) ≠ 0 ∧
+        ((P.rootMultiplicity u - 1 : ℕ) : K) ≠ 0) :
     P.derivative.eval u ≠ 0 := by
   intro du
-  have d0 := derivative_ne_zero_of_nonzero_root hp hu
-  have dd0 := derivative_ne_zero_of_nonzero_root d0 du
-  have a0 : A ≠ 0 := fun z => reg (by simp only [z, eval_zero])
+  have root : P.IsRoot u := hu
+  have root' : P.derivative.IsRoot u := du
   let m := P.rootMultiplicity u
-  have two : 1 < m := (one_lt_rootMultiplicity_iff_isRoot hp).mpr ⟨hu,du⟩
+  have two : 1 < m := (one_lt_rootMultiplicity_iff_isRoot hp).mpr ⟨root,root'⟩
+  obtain ⟨m0, pred0⟩ := paid two
   have m1 : P.derivative.rootMultiplicity u = m-1 :=
-    derivative_rootMultiplicity_of_root (show P.IsRoot u from hu)
+    derivative_rootMultiplicity_of_root_of_mem_nonZeroDivisors root
+      (mem_nonZeroDivisors_of_ne_zero m0)
+  have castD : (P.derivative.rootMultiplicity u : K) ≠ 0 := by
+    rw [m1]
+    exact pred0
   have m2 : P.derivative.derivative.rootMultiplicity u = m-2 := by
-    rw [derivative_rootMultiplicity_of_root (show P.derivative.IsRoot u from du), m1] <;> omega
+    rw [derivative_rootMultiplicity_of_root_of_mem_nonZeroDivisors root'
+      (mem_nonZeroDivisors_of_ne_zero castD), m1] <;> omega
+  have d0 : P.derivative ≠ 0 := by
+    intro z
+    have h := m1
+    rw [z, rootMultiplicity_zero] at h
+    omega
+  have dd0 : P.derivative.derivative ≠ 0 := by
+    intro z
+    have root'' : P.derivative.derivative.IsRoot u := by
+      simp only [z, Polynomial.IsRoot, eval_zero]
+    have t := (one_lt_rootMultiplicity_iff_isRoot d0).mpr ⟨root',root''⟩
+    rw [m1] at t
+    have h := m2
+    rw [z, rootMultiplicity_zero] at h
+    omega
+  have a0 : A ≠ 0 := fun z => reg (by simp only [z, eval_zero])
   have dm : (X-C u)^(m-1) ∣ P :=
     (le_rootMultiplicity_iff hp).mp (show m-1≤m from Nat.sub_le _ _)
   have dd : (X-C u)^(m-1) ∣ P.derivative :=
@@ -300,17 +372,58 @@ theorem derivative_eval_ne_zero_of_regular_eq {A B C₀ P : K[X]} {u : K}
   rw [rootMultiplicity_mul (mul_ne_zero a0 dd0), ma, m2, zero_add] at out
   omega
 
+/-- A regular root of the moment-window polynomial is simple under the
+finite natural cast condition through 2n+2. -/
+theorem Window.derivative_eval_ne_zero_paid {n : ℕ} {P : K[X]} {u : K}
+    (H : Window n P) (hp : P ≠ 0) (hz : WindowNatCasts K (2*n+2))
+    (u0 : u ≠ 0) (u1 : u ≠ 1) (hu : P.eval u = 0) :
+    P.derivative.eval u ≠ 0 := by
+  obtain ⟨s,e⟩ := H.exists_differential_scalar_paid hp hz
+  have e' : (X*(1-X))*P.derivative.derivative = 1*P.derivative+C s*P := by
+    simpa only [one_mul] using e
+  have reg : ((X*(1-X)) : K[X]).eval u ≠ 0 := by
+    simp only [eval_mul, eval_X, eval_sub, eval_one]
+    exact mul_ne_zero u0 (sub_ne_zero.mpr u1.symm)
+  refine derivative_eval_ne_zero_of_regular_eq_paid hp e' reg hu (fun hm => ?_)
+  have md : P.rootMultiplicity u ≤ P.natDegree := by
+    simpa only [natDegree_pow, natDegree_X_sub_C, mul_one] using
+      natDegree_le_of_dvd (pow_rootMultiplicity_dvd P u) hp
+  have hd := H.degree
+  exact ⟨hz _ (by omega) (by omega), hz _ (by omega) (by omega)⟩
+
+variable [CharZero K]
+
+private theorem windowNatCasts_of_charZero (D : ℕ) : WindowNatCasts K D :=
+  fun _ pos _ => Nat.cast_ne_zero.mpr (Nat.ne_of_gt pos)
+
+/-- The first n moments detect degree ≤ n+1 when both origin values vanish.
+Only the fixed Cauchy matrix with offset 3 is used. -/
+theorem Window.eq_zero_of_lower_degree {n : ℕ} {P : K[X]} (H : Window n P)
+    (d : P.natDegree ≤ n+1) : P = 0 :=
+  H.eq_zero_of_lower_degree_paid d (windowNatCasts_of_charZero _)
+
+/-- The preserved moment line supplies the second-order differential identity.
+No explicit eigenvalue or Jacobi polynomial is needed. -/
+theorem Window.exists_differential_scalar {n : ℕ} {P : K[X]} (H : Window n P) (hp : P ≠ 0) :
+    ∃ s : K, (X*(1-X))*P.derivative.derivative = P.derivative + C s*P :=
+  H.exists_differential_scalar_paid hp (windowNatCasts_of_charZero _)
+
+/-- A nonzero polynomial satisfying any regular second-order equation has
+no stationary root away from the zeros of its highest derivative factor. -/
+theorem derivative_eval_ne_zero_of_regular_eq {A B C₀ P : K[X]} {u : K}
+    (hp : P ≠ 0) (eq : A*P.derivative.derivative=B*P.derivative+C₀*P)
+    (reg : A.eval u ≠ 0) (hu : P.eval u = 0) :
+    P.derivative.eval u ≠ 0 := by
+  refine derivative_eval_ne_zero_of_regular_eq_paid hp eq reg hu (fun hm => ?_)
+  exact ⟨Nat.cast_ne_zero.mpr (Nat.ne_of_gt (Nat.zero_lt_one.trans hm)),
+    Nat.cast_ne_zero.mpr (Nat.ne_of_gt (Nat.sub_pos_of_lt hm))⟩
+
 /-- Any root in the regular part of the unit clock is simple. The statement
 holds over all characteristic-zero fields, not only ordered fields. -/
 theorem Window.derivative_eval_ne_zero {n : ℕ} {P : K[X]} {u : K}
     (H : Window n P) (hp : P ≠ 0) (u0 : u ≠ 0) (u1 : u ≠ 1)
-    (hu : P.eval u = 0) : P.derivative.eval u ≠ 0 := by
-  obtain ⟨s,e⟩ := H.exists_differential_scalar hp
-  have e' : (X*(1-X))*P.derivative.derivative = 1*P.derivative+C s*P := by
-    simpa only [one_mul] using e
-  refine derivative_eval_ne_zero_of_regular_eq hp e' ?_ hu
-  simp only [eval_mul, eval_X, eval_sub, eval_one]
-  exact mul_ne_zero u0 (sub_ne_zero.mpr u1.symm)
+    (hu : P.eval u = 0) : P.derivative.eval u ≠ 0 :=
+  H.derivative_eval_ne_zero_paid hp (windowNatCasts_of_charZero _) u0 u1 hu
 
 theorem Window.eval_ne_zero_of_derivative_zero {n : ℕ} {P : K[X]} {u : K}
     (H : Window n P) (hp : P ≠ 0) (u0 : u ≠ 0) (u1 : u ≠ 1)

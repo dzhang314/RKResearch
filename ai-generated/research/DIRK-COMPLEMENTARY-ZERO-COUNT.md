@@ -529,8 +529,66 @@ and an initial block has clocks identically zero. Require every
 stage beyond that block to have a unit diagonal or a unit clock.
 In the residue field used for the stage-bound proof, those units
 stay nonzero, so no later stage becomes an explicit clock-zero
-stage. This uses the same field argument and arithmetic receipt;
-the alternative clock-count condition above is certified over fields,
-not over general rings.
+stage. This uses the same field argument and arithmetic receipt.
+The alternative clock-count result also descends to rings: impose the
+forward cap at stages with nonunit diagonal and nonunit \(c_i-1\),
+and the reverse cap at stages with nonunit diagonal and nonunit
+\(c_i\). A residue map cannot create more distinct off-endpoint clocks.
 The [endpoint audit](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean)
 passes on Lean 4.34.1 and 4.36.0.
+
+### A zero row and one binary fork replace the clock caps
+
+**Written result.** A DIRK tableau of word order \(256\) with at most
+\(78\) zero diagonals and a zero row needs at least \(3{,}828\) stages
+if it satisfies the cleared tree conditions through order \(196\)
+for trees in which every vertex has at most one nonleaf child, except
+that one vertex may have exactly two. Any vertex may have leaf children.
+In particular, ordinary order \(256\) suffices. No
+restriction on the clocks, their ordering, or their repetitions is
+needed. This is a different hypothesis from the Lean-certified clock
+caps.
+
+Move the zero row first by simultaneously permuting the stages and
+output weights. This preserves lower triangularity: the zero row has
+no dependencies, and every row originally before it has zero in its
+column. The forward-heavy critical pairs are now paid by the leading
+anchor argument above. It remains to pay a reverse-heavy pair, with
+reverse grade \(h\), forward grade \(\ell\), and \(p=2h+\ell+1\),
+where \(h>\ell\ge1\).
+
+The common-cut exception has a reverse vector \(\mathbf u\) supported
+through stage \(i\) and a forward vector \(\mathbf w\) supported from
+stage \(i\) on, with \(c_i=0\) and \(u_iw_i\ne0\).
+If \(i=1\), testing the reverse model against the forward clock powers
+\(x,\ldots,x^{h+1}\) gives zero. These tests are paid since
+\(2h+2\le p\); the shifted Hilbert matrix forces the reverse model
+to be zero, contradicting the nonzero pairing. So \(i>1\), and the
+zero first row gives \(W(0)=0\) for the scalar forward model \(W\),
+since each positive-grade word vanishes at that row.
+
+The ordinary word pairing from the cut, tested against \(Q=W\), gives
+\(\int_0^1 U(1-x)W(x)^2\,dx = u_iw_i W(0)=0\). On the
+other hand, \(\mathbf w\odot\mathbf w\) has scalar model \(W^2\).
+To see which order conditions pay for its pairing with \(\mathbf u\),
+expand each forward vector into word trees and merge their roots.
+This adds their grades, and the merged root is the only vertex that
+can have two nonleaf children. Transposing the reverse word adds
+unary roots or leaf children; \(I-C\) is a difference of the identity
+and a leaf attachment. The resulting conditions have order at most
+\(h+2\ell+1\). They identify the integral with
+\(u_iw_i^2\ne0\), excluding the cut.
+
+On the same audited path above, the reverse-heavy starts are
+\((\ell,h)=(5+4r,125-2r)\), \(0\le r\le10\). The additional tree
+orders are therefore \(136+6r\), at most \(196\). All other moves and
+the middle rank bound are unchanged. This argument reuses the existing path
+receipt; the new tree-to-rank step is not yet certified in Lean.
+
+The tall word of order \(256\) makes \(256!\) a unit, so the formal
+moments and Hilbert tests above work in every admissible field.
+Over a nonzero commutative unital ring, the same bound holds with at most
+\(78\) nonunit diagonals: reduce the cleared conditions in one maximal
+residue field, where units stay nonzero. One can also replace the zero
+row by \(C(2)\). Over that field, evaluating \(A\mathbf c=
+\mathbf c^{\odot 2}/2\) at the first row forces its diagonal to be zero.

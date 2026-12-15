@@ -2404,3 +2404,9 @@ covers a separate branch. A single source generates its paid
 contractions. Exact clock gates and replays exclude all four early
 positions of clock one when both missing labels come last. Other
 terminal placements and the unrestricted case remain open.
+
+The [nonproportional companion](SDIRK16-WEAK-MEAN-NONPROPORTIONAL.md)
+excludes the distinct sparse dependent-mean branch in which the actual
+defect is not proportional modulo the forward quadratic defect vector.
+It covers every live and terminal placement in that fixed-head
+singleton chart. The proportional companion remains separate.

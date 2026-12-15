@@ -228,6 +228,17 @@ The DIRK quartic and the [ERK terminal cardinal](research/erk12-nine-row-rank-fi
 
 ### A clean-slot budget from polynomial fitting
 
+For strict ERK of ordinary order at least twelve over any
+characteristic-zero field, the [three-cut erasure theorem](research/erk12-three-erasure-cubic-rank/README.md)
+gives a different kind of budget: a nonzero polynomial of degree at
+most three disagrees with every \(F_3\) column at four or more literal
+positions outside the removable endpoint blocks. It needs no terminal
+marker and allows repeated clocks and zero weights. The proof puts
+the earlier clock factors on the donor and later factors on the
+weighted recipient, so strictness gives a zero pairing across \(A\);
+order conditions identify it with a scalar Hankel moment test.
+
+
 Take a real strict nineteen-stage tableau of ordinary order twelve
 with a living terminal at clock one. For \(g=2\) or \(3\), suppose
 \(v\in F_g\) and \(0\ne\varphi\in P_g\). Partition the living

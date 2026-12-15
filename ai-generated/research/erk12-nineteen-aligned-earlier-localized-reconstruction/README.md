@@ -452,15 +452,25 @@ orthogonality of \(F(X;x)(X-z)(X-z')\) to \(P_3\) for
 \[
  F(X;x)=(X-x)(4X-3x)(10X^2-12xX+3x^2).
 \]
-Thus in the matrix \(M_{lk}=\int_0^1 X^{\epsilon+l+k}(1-X)F(X;x)\,dX\)
-(\(0\le l\le3,\ 0\le k\le2\)), both the \(012\) and \(013\)
-row minors must vanish at \(x\). Entry denominators are products
-of adjacent integers at most twelve. For each weight the two
-minors have degree at most twelve, and their full-degree mod-13
-reductions are coprime. The single [coefficient replay](two_weights_mod13.py)
-(`python3 -B two_weights_mod13.py` here) checks both reductions.
-Their characteristic-zero resultants are therefore nonzero,
-contradicting the actual common clock.
+This last step also covers the reflected weight in §19. For each
+of the weights \(\omega\in\{1-X,X(1-X),X\}\), the matrix
+\[
+ M_{lk}=\int_0^1 X^{l+k}\omega(X)F(X;x)\,dX
+ \qquad(0\le l\le3,\ 0\le k\le2)
+\]
+has full column rank for every \(x\) in any field of characteristic zero. Indeed,
+multiplication by \(X\) shifts the moments one place, and multiplication
+by \(1-X\) subtracts that shift. The denominators before subtraction
+are at most twelve. The \(012,013\) row minors have degree at most
+twelve in \(x\). For each weight both retain degree twelve modulo 13
+and have constant gcd there, so their characteristic-zero resultant
+is nonzero. The [shared replay](two_weights_mod13.py) checks all
+coefficients via thirteen evaluations, then runs the polynomial
+Euclidean algorithm. Run `python3 -B two_weights_mod13.py` for the
+first two weights and `python3 -B reflected_weight_mod13.py` for the third.
+
+But the coefficients of \((X-z)(X-z')\) would give a nonzero kernel
+vector for the corresponding weight, a contradiction.
 
 This excludes precisely the stated dirty raw-pole subclass with
 a two-dimensional genuine grade-three head. With a one-dimensional
@@ -2170,18 +2180,9 @@ In both cases strictness at \(x,y\) gives
 By §9, after normalization \(q=X^2-6xX/5+3x^2/10\) and \(y=3x/4\).
 Applying the respective quadratures to the node hull times \(P_4\)
 makes \(F(X;x)(X-z)(X-z')\) of §9 orthogonal to \(P_4\) for
-\(X\,dX\) in both cases. Already \(P_3\) is impossible. In §9's
-minor test replace each denominator by \(j+k+6-i\) for this weight.
-The \(012,013\) minors modulo 13, in descending order, are
-\[
- (1,4,1,5,9,3,10,10,7,3,0,3,1),\qquad
- (11,7,2,12,8,9,0,12,10,4,4,6,1).
-\]
-The [replay](reflected_weight_mod13.py) checks the two determinants
-at thirteen points, sufficient since each degree is at most twelve,
-and verifies they retain degree twelve with constant gcd. Their
-characteristic-zero resultant is therefore nonzero. This excludes
-three raws. Since \(\sigma\) requires two, exactly two remain.
+\(X\,dX\) in both cases. Already \(P_3\) is impossible by §9 with
+\(\omega=X\) ([replay](reflected_weight_mod13.py)). This excludes three
+raws. Since \(\sigma\) requires two, exactly two remain.
 The same finite transfer as §14 applies to ordered fields.
 
 ## 20. At head length four the two raw stages are impossible as well

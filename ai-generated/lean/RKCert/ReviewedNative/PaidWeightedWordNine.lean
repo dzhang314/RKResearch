@@ -9,7 +9,7 @@ import Lean.Elab.Tactic.Omega
 
 public section
 
-/-! # Weighted word size nine needs twelve physical prefix positions -/
+/-! # Odd weighted word order and the last live physical position -/
 
 namespace RKResearch.Certified.Graded
 
@@ -45,9 +45,9 @@ private theorem weightedAdvance (j : ℕ)
   exact ((acWordZeroSpace A (j+1)).smul_mem_iff_of_isUnit
     (units _ t.order.pos hd)).mp advance
 
-private theorem weightedForwardFour (ho : HasWeightedACWordOrder m r A b)
-    (paid : IsUnit ((m+r).factorial : K)) (budget : 4 ≤ r)
-    (strict : ∀ i j, i ≤ j → A i j = 0) : 3 ≤ finrank K (acWordZeroSpace A 4) := by
+private theorem weightedForward (ho : HasWeightedACWordOrder m r A b)
+    (paid : IsUnit ((m+r).factorial : K)) {n : ℕ} (payNode : 2 ≤ r) (budget : n+1 ≤ r)
+    (strict : ∀ i j, i ≤ j → A i j = 0) : n ≤ finrank K (acWordZeroSpace A (n+1)) := by
   have c : diag (nodes A) (1 : Fin s → K) = nodes A := by ext i; simp
   have payNode : wordBetaDen K m 2 * row b (nodes A) = 1 := by
     simpa only [order, PNat.one_coe, normTree_leaf, probe, row_apply, dotProduct,
@@ -58,7 +58,7 @@ private theorem weightedForwardFour (ho : HasWeightedACWordOrder m r A b)
     rw [z, mul_zero] at payNode
     exact zero_ne_one payNode
   have g := RKCert.ReviewedNative.RankFlags.finrank_gain_of_steps (acWordZeroSpace A)
-    (a := 1) (b := 4) (by decide) (fun j hj j4 => by
+    (a := 1) (b := n+1) (by omega) (fun j hj jq => by
       refine lt_of_le_of_ne (acWordZeroSpace_mono A (Nat.le_succ j)) ?_
       intro eq
       have mem : nodes A ∈ acWordZeroSpace A j := by
@@ -139,17 +139,17 @@ private theorem weightedSeedTail (strict : ∀ i j, i ≤ j → A i j = 0)
   simp only [weightedSeed, Pi.sub_apply, Pi.smul_apply,
     transpose_tail_zero strict f hi, smul_zero, zero_sub]
 
-private theorem weightedNineAtLast {n : ℕ}
-    {B : Matrix (Fin (n+1)) (Fin (n+1)) K} {β : Fin (n+1) → K}
+private theorem weightedOddAtLast {s' : ℕ} (n : ℕ)
+    {B : Matrix (Fin (s'+1)) (Fin (s'+1)) K} {β : Fin (s'+1) → K}
     (ho : HasWeightedACWordOrder m r B β) (paid : IsUnit ((m+r).factorial : K))
-    (pay : 9 ≤ r) (strict : ∀ i j, i ≤ j → B i j = 0) (live : β (Fin.last n) ≠ 0) :
-    12 ≤ n+1 := by
-  let t := Fin.last n
+    (pay : 2*(n+1)+1 ≤ r) (strict : ∀ i j, i ≤ j → B i j = 0) (live : β (Fin.last s') ≠ 0) :
+    3*(n+1) ≤ s'+1 := by
+  let t := Fin.last s'
   have last : LastActive β t := ⟨live, fun i hi => (not_lt_of_ge (Fin.le_last i) hi).elim⟩
-  let H : Submodule K (Fin (n+1) → K) := (coeffEval B 4).range ⊔ acWordZeroSpace B 4
+  let H : Submodule K (Fin (s'+1) → K) := (coeffEval B (n+1)).range ⊔ acWordZeroSpace B (n+1)
   let D := diag (reflectedClock B)
-  let ζ : Fin (n+1) → K := 0
-  let C : ℕ → Submodule K (Fin (n+1) → K)
+  let ζ : Fin (s'+1) → K := 0
+  let C : ℕ → Submodule K (Fin (s'+1) → K)
     | 0 => K ∙ weightedSeed B β m 0
     | _+1 => K ∙ weightedSeed B β m 1
   let W := adjointFlag B ζ C
@@ -169,7 +169,7 @@ private theorem weightedNineAtLast {n : ℕ}
       exact (Submodule.span_singleton_le_iff_mem ..).mpr (weightedSeedAnnih ho paid (by omega))
     | succ a =>
       exact (Submodule.span_singleton_le_iff_mem ..).mpr (weightedSeedAnnih ho paid (by omega))
-  have one : (1 : Fin (n+1) → K) ∈ acWordSpace B 0 := by
+  have one : (1 : Fin (s'+1) → K) ∈ acWordSpace B 0 := by
     simpa using Φ_mem_acWordSpace B (j := 0) ACWordTree.leaf (by decide)
   have w1 : reflectedStageWeight B β 1 = D β := by
     ext i
@@ -190,7 +190,7 @@ private theorem weightedNineAtLast {n : ℕ}
       (isUnit_natCast_of_factorial paid (k := m+1) (by omega) (by omega)).ne_zero
     exact nz (by simpa only [wordBetaRise, Nat.ascFactorial_succ, Nat.add_zero,
       Nat.ascFactorial_zero, Nat.mul_one] using e.symm)
-  have gain (j : ℕ) (one_le : 1 ≤ j) (j4 : j < 4) : W j < W (j+1) := by
+  have gain (j : ℕ) (one_le : 1 ≤ j) (jq : j < n+1) : W j < W (j+1) := by
     refine lt_of_le_of_ne (adjointFlag_le_succ C j) ?_
     intro eq
     let c : K := ((m+2 : ℕ) : K)/2
@@ -199,12 +199,12 @@ private theorem weightedNineAtLast {n : ℕ}
       intro i v h
       change c * mat B.transpose v i = 0
       rw [causal_transpose strict i v h, mul_zero]
-    have hm (v : Fin (n+1) → K) (hv : v ∈ W j) : N v ∈ W j := by
+    have hm (v : Fin (s'+1) → K) (hv : v ∈ W j) : N v ∈ W j := by
       change c • mat B.transpose v ∈ W j
       apply (W j).smul_mem c
       rw [eq]
       exact adjointFlag_transpose C j (Submodule.mem_map_of_mem hv)
-    have hd (v : Fin (n+1) → K) (hv : v ∈ W j) : D v ∈ W j := by
+    have hd (v : Fin (s'+1) → K) (hv : v ∈ W j) : D v ∈ W j := by
       rw [eq]
       exact adjointFlag_clock C j (Submodule.mem_map_of_mem hv)
     have qs : weightedSeed B β m 1 ∈ W j := by
@@ -224,13 +224,14 @@ private theorem weightedNineAtLast {n : ℕ}
       simpa only [weightedSeed, w1, w2] using qs
     exact targetRead (mem_annih.mp (ann 0 j (by omega) forced) 1 one)
   have room := RKCert.ReviewedNative.RankFlags.finrank_gain_of_steps W
-    (a := 1) (b := 4) (by decide) gain
-  have cut : W 4 ≤ annih H := (ann 4 4 (by omega)).trans
-    (annih_antitone (acWordMidpoint_le_wordSpace B (q := 4) (j := 4) le_rfl))
-  have rankH : 8 ≤ finrank K H := by
-    have mid := ho.midpoint_rank paid (by omega) (o := 0) (fun i => strict 0 i (Fin.zero_le i))
+    (a := 1) (b := n+1) (by omega) gain
+  have cut : W (n+1) ≤ annih H := (ann (n+1) (n+1) (by omega)).trans
+    (annih_antitone (acWordMidpoint_le_wordSpace B (q := n+1) (j := n+1) le_rfl))
+  have rankH : 2*(n+1) ≤ finrank K H := by
+    have mid := ho.midpoint_rank_succ n paid (by omega) (o := 0)
+      (fun i => strict 0 i (Fin.zero_le i))
     change finrank K H = _ at mid
-    have grow := weightedForwardFour ho paid (by omega) strict
+    have grow := weightedForward ho paid (n := n) (by omega) (by omega) strict
     omega
   have cap := finrank_annih H
   rw [Fintype.card_fin] at cap
@@ -247,12 +248,12 @@ private theorem weightedNineAtLast {n : ℕ}
       cases j with
       | zero => exact (Submodule.span_singleton_le_iff_mem ..).mpr (seed 0)
       | succ j => exact (Submodule.span_singleton_le_iff_mem ..).mpr (seed 1)
-    have tail : W 4 ≤ tailZero t := adjointFlag_tail strict z C bt 4
-    have mark : W 4 ≤ zeroAt (annih H) t :=
+    have tail : W (n+1) ≤ tailZero t := adjointFlag_tail strict z C bt (n+1)
+    have mark : W (n+1) ≤ zeroAt (annih H) t :=
       fun v hv => mem_zeroAt.mpr ⟨cut hv, mem_tailZero.mp (tail hv) t le_rfl⟩
     have clock : nodes B t = 1 := (sub_eq_zero.mp endpoint).symm
     have out : coordinate (K := K) t ∉ H :=
-      ho.endpoint_out paid pay (o := 0) (fun i => strict 0 i (Fin.zero_le i)) last.live clock
+      ho.endpoint_out_succ n paid pay (o := 0) (fun i => strict 0 i (Fin.zero_le i)) last.live clock
     have debit := finrank_zeroAt_annih H t out
     have le := Submodule.finrank_mono mark
     omega
@@ -270,12 +271,12 @@ private theorem weightedNineAtLast {n : ℕ}
     have le := Submodule.finrank_mono cut
     omega
 
-/-- Size-nine weighted word order pays twelve *physical positions* through
-the last nonzero output coefficient, regardless of how many taps are live. -/
-theorem HasWeightedACWordOrder.last_position_at_least_twelve
-    (ho : HasWeightedACWordOrder m r A b) (paid : IsUnit ((m+r).factorial : K))
-    (pay : 9 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
-    (last : LastActive b t) : 12 ≤ t.val+1 := by
+/-- At odd weighted size 2(n+1)+1, the last nonzero output lies at or
+after physical position 3(n+1), regardless of the number of live taps. -/
+theorem HasWeightedACWordOrder.last_position_at_least_odd_midpoint
+    (ho : HasWeightedACWordOrder m r A b) (n : ℕ) (paid : IsUnit ((m+r).factorial : K))
+    (pay : 2*(n+1)+1 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
+    (last : LastActive b t) : 3*(n+1) ≤ t.val+1 := by
   let k := t.val+1
   let hk : k ≤ s := Nat.succ_le_of_lt t.isLt
   have zero (i : Fin s) (hi : k ≤ i.val) : b i = 0 :=
@@ -289,8 +290,16 @@ theorem HasWeightedACWordOrder.last_position_at_least_twelve
     rw [same]
     exact ho u hu pu
   have last_i : Fin.castLE hk (Fin.last t.val) = t := Fin.ext rfl
-  apply weightedNineAtLast pref paid pay (prefix_strict_lower strict hk)
+  apply weightedOddAtLast n pref paid pay (prefix_strict_lower strict hk)
   simpa only [Function.comp_apply, last_i] using last.live
+
+/-- Size-nine weighted word order pays twelve *physical positions* through
+the last nonzero output coefficient, regardless of how many taps are live. -/
+theorem HasWeightedACWordOrder.last_position_at_least_twelve
+    (ho : HasWeightedACWordOrder m r A b) (paid : IsUnit ((m+r).factorial : K))
+    (pay : 9 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
+    (last : LastActive b t) : 12 ≤ t.val+1 :=
+  ho.last_position_at_least_odd_midpoint 3 paid pay strict last
 
 -- Each genuine transpose hop advances the last possible nonzero input
 -- by at least one slot toward the origin.
@@ -311,25 +320,26 @@ private theorem transposePow_zero_beyond
     have ij : i.val < j.val := Fin.rev_lt_rev.mp (show j.rev < i.rev from hj)
     exact ih (by omega)
 
-/-- Weighted word order through size `r ≥ 9` needs `r+3` physical
-positions through the last live output. Spend `r-9` levels as actual
-transpose taps, then apply the fixed size-nine count. -/
-theorem HasWeightedACWordOrder.last_position_at_least_size_add_three
-    (ho : HasWeightedACWordOrder m r A b) (paid : IsUnit ((m+r).factorial : K))
-    (pay : 9 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
-    (last : LastActive b t) : r+3 ≤ t.val+1 := by
-  let k := r-9
-  have len : 9+k = r := by dsimp [k]; omega
+/-- Spend the surplus beyond an odd cutoff as actual transpose taps.
+The same factorial then pays the odd midpoint and the physical
+last position is at least r+n. -/
+theorem HasWeightedACWordOrder.last_position_at_least_size_add_of_odd_cut
+    (ho : HasWeightedACWordOrder m r A b) (n : ℕ) (paid : IsUnit ((m+r).factorial : K))
+    (pay : 2*(n+1)+1 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
+    (last : LastActive b t) : r+n ≤ t.val+1 := by
+  let cut := 2*(n+1)+1
+  let k := r-cut
+  have len : cut+k = r := by dsimp [k, cut]; omega
   let v := (mat A.transpose ^ k) b
-  have base : HasWeightedACWordOrder m (9+k) A b := by rwa [len]
-  have tap : HasWeightedACWordOrder (m+k) 9 A v := base.transpose_pow
-  have p9 : IsUnit ((m+k+9).factorial : K) := by
-    rwa [show m+k+9 = m+r by omega]
+  have base : HasWeightedACWordOrder m (cut+k) A b := by rwa [len]
+  have tap : HasWeightedACWordOrder (m+k) cut A v := base.transpose_pow
+  have paidCut : IsUnit ((m+k+cut).factorial : K) := by
+    rwa [show m+k+cut = m+r by omega]
   -- The shifted leaf read normalizes the tap to a quadrature of size one.
   let d := wordBetaDen K (m+k) 1
   have mass : d * row v 1 = 1 := by
     simpa only [d, order, PNat.one_coe, normTree_leaf] using
-      tap .leaf ACWordTree.leaf (by decide)
+      tap .leaf ACWordTree.leaf (by dsimp [cut]; omega)
   have dn := (IsUnit.of_mul_eq_one _ mass).ne_zero
   have quad : HasQuadratureOrder 1 (d • v) (nodes A) := by
     intro j hj
@@ -347,10 +357,20 @@ theorem HasWeightedACWordOrder.last_position_at_least_size_add_three
       rw [e, mul_zero]
     · intro i hi
       exact (mul_eq_zero.mp (show d * v i = 0 from live.after i hi)).resolve_left dn
-  have short := tap.last_position_at_least_twelve p9 (by decide) strict lastTap
+  have short := tap.last_position_at_least_odd_midpoint n paidCut le_rfl strict lastTap
   have support : u.val+k ≤ t.val := by
     by_contra bad
     exact lastTap.live (transposePow_zero_beyond strict last k (by omega))
+  change 2*(n+1)+1+k = r at len
   omega
+
+/-- Weighted word order through size `r ≥ 9` needs `r+3` physical
+positions through the last live output. Spend `r-9` levels as actual
+transpose taps, then apply the fixed size-nine count. -/
+theorem HasWeightedACWordOrder.last_position_at_least_size_add_three
+    (ho : HasWeightedACWordOrder m r A b) (paid : IsUnit ((m+r).factorial : K))
+    (pay : 9 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
+    (last : LastActive b t) : r+3 ≤ t.val+1 :=
+  ho.last_position_at_least_size_add_of_odd_cut 3 paid pay strict last
 
 end RKResearch.Certified.Graded

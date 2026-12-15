@@ -10,7 +10,7 @@ import Lean.Elab.Tactic.Omega
 
 @[expose] public section
 
-/-! # Weighted separation on the actual degree-four word model -/
+/-! # Paid weighted separation on the actual A,C word model -/
 
 namespace RKResearch.Certified.Graded
 
@@ -165,8 +165,8 @@ private theorem wordBetaProbe_value (ho : HasWeightedACWordOrder m r A b)
   rw [read, mul_left_comm, mul_inv_cancel₀ live, mul_one]
 
 private theorem wordBetaProbe_zeroSpace (ho : HasWeightedACWordOrder m r A b)
-    (paid : IsUnit ((m+r).factorial : K)) (k : ℕ) (pay : 5+k ≤ r) :
-    acWordZeroSpace A 4 ≤ (reflectedProbe A b 0 k).ker := by
+    (paid : IsUnit ((m+r).factorial : K)) (q k : ℕ) (pay : q+1+k ≤ r) :
+    acWordZeroSpace A q ≤ (reflectedProbe A b 0 k).ker := by
   apply Submodule.span_le.mpr
   rintro _ ⟨t,u,ht,hu,he,hdeg,rfl⟩
   change reflectedProbe A b 0 k (normTree A t - normTree A u) = 0
@@ -175,9 +175,10 @@ private theorem wordBetaProbe_zeroSpace (ho : HasWeightedACWordOrder m r A b)
   rw [map_sub, p0, p1, he, sub_self]
 
 private theorem wordBetaProbe_coeffEval (ho : HasWeightedACWordOrder m r A b)
-    (paid : IsUnit ((m+r).factorial : K)) (a : Fin 5 → K) (k : ℕ) (pay : 5+k ≤ r) :
-    reflectedProbe A b 0 k (coeffEval A 4 a) =
-      wordBetaRise K m k * ∑ j : Fin 5, a j * (wordBetaDen K (m+k) (j.val+1))⁻¹ := by
+    (paid : IsUnit ((m+r).factorial : K)) {q : ℕ} (a : Fin (q+1) → K)
+    (k : ℕ) (pay : q+1+k ≤ r) :
+    reflectedProbe A b 0 k (coeffEval A q a) =
+      wordBetaRise K m k * ∑ j : Fin (q+1), a j * (wordBetaDen K (m+k) (j.val+1))⁻¹ := by
   rw [coeffEval_apply, map_sum, Finset.mul_sum]
   apply Finset.sum_congr rfl
   intro j _
@@ -187,15 +188,15 @@ private theorem wordBetaProbe_coeffEval (ho : HasWeightedACWordOrder m r A b)
   ring
 
 private theorem wordBeta_coeff_kernel (ho : HasWeightedACWordOrder m r A b)
-    (paid : IsUnit ((m+r).factorial : K)) {e : ℕ} (pay : e+8 ≤ r)
-    (a : Fin 5 → K) (origin : a 0 = 0)
-    (tests : ∀ i : Fin 4, reflectedProbe A b 0 (e+i.val) (coeffEval A 4 a) = 0) :
+    (paid : IsUnit ((m+r).factorial : K)) {n e : ℕ} (pay : e+2*(n+1) ≤ r)
+    (a : Fin (n+2) → K) (origin : a 0 = 0)
+    (tests : ∀ i : Fin (n+1), reflectedProbe A b 0 (e+i.val) (coeffEval A (n+1) a) = 0) :
     a = 0 := by
-  have hp : IsUnit ((2+(m+e)+2*3).factorial : K) :=
-    RingNodeInterpolation.factorialUnit_mono (by omega : 2+(m+e)+2*3 ≤ m+r) paid
-  have z : (fun j : Fin 4 => a j.succ) = 0 := by
+  have hp : IsUnit ((2+(m+e)+2*n).factorial : K) :=
+    RingNodeInterpolation.factorialUnit_mono (by omega : 2+(m+e)+2*n ≤ m+r) paid
+  have z : (fun j : Fin (n+1) => a j.succ) = 0 := by
     refine RingNodeInterpolation.reflected_invAscFactorial_kernel
-      (a := 2) (m := m+e) (n := 3) (by decide) hp _ ?_
+      (a := 2) (m := m+e) (n := n) (by decide) hp _ ?_
     intro i
     have hi := i.isLt
     have ri : wordBetaRise K m (e+i.val) ≠ 0 :=
@@ -216,30 +217,30 @@ section Midpoint
 variable {ι K : Type*} [Fintype ι] [Field K] {m r : ℕ}
     {A : Matrix ι ι K} {b : ι → K} {o t : ι}
 
-/-- Five genuine clock dimensions in addition to the fourth word defects.
-Through size eight, a zero physical row replaces one reflected probe. -/
-theorem HasWeightedACWordOrder.midpoint_rank
-    (ho : HasWeightedACWordOrder m r A b)
-    (paid : IsUnit ((m+r).factorial : K)) (pay : 8 ≤ r) (hr : ∀ j, A o j = 0) :
-    finrank K ↥((coeffEval A 4).range ⊔ acWordZeroSpace A 4) =
-      5 + finrank K (acWordZeroSpace A 4) := by
+/-- The degree-(n+1) clock range adds n+2 dimensions to the corresponding
+word defects through size 2(n+1), using a zero physical row. -/
+theorem HasWeightedACWordOrder.midpoint_rank_succ
+    (ho : HasWeightedACWordOrder m r A b) (n : ℕ)
+    (paid : IsUnit ((m+r).factorial : K)) (pay : 2*(n+1) ≤ r) (hr : ∀ j, A o j = 0) :
+    finrank K ↥((coeffEval A (n+1)).range ⊔ acWordZeroSpace A (n+1)) =
+      n+2 + finrank K (acWordZeroSpace A (n+1)) := by
   apply finrank_range_sup_eq_of_separation
   intro a ha
-  have h0 : coeffEval A 4 a o = 0 :=
-    LinearMap.mem_ker.mp (acWordZeroSpace_at_zero_row hr 4 ha)
-  apply wordBeta_coeff_kernel ho paid (e := 0) (by omega) a
-    ((coeffEval_at_zero_row hr 4 a).symm.trans h0)
+  have h0 : coeffEval A (n+1) a o = 0 :=
+    LinearMap.mem_ker.mp (acWordZeroSpace_at_zero_row hr (n+1) ha)
+  apply wordBeta_coeff_kernel ho paid (n := n) (e := 0) (by omega) a
+    ((coeffEval_at_zero_row hr (n+1) a).symm.trans h0)
   intro i
   have hi := i.isLt
-  exact LinearMap.mem_ker.mp (wordBetaProbe_zeroSpace ho paid (0+i.val) (by omega) ha)
+  exact LinearMap.mem_ker.mp (wordBetaProbe_zeroSpace ho paid (n+1) (0+i.val) (by omega) ha)
 
-/-- At size nine the same reflected kernel, at shift m+1, excludes the
-actual live clock-one coordinate from the weighted word midpoint. -/
-theorem HasWeightedACWordOrder.endpoint_out
-    (ho : HasWeightedACWordOrder m r A b)
-    (paid : IsUnit ((m+r).factorial : K)) (pay : 9 ≤ r) (hr : ∀ j, A o j = 0)
+/-- One extra paid size shifts the same kernel by one and excludes the
+actual live clock-one coordinate from the weighted midpoint. -/
+theorem HasWeightedACWordOrder.endpoint_out_succ
+    (ho : HasWeightedACWordOrder m r A b) (n : ℕ)
+    (paid : IsUnit ((m+r).factorial : K)) (pay : 2*(n+1)+1 ≤ r) (hr : ∀ j, A o j = 0)
     (live : b t ≠ 0) (clock : nodes A t = 1) :
-    coordinate (K := K) t ∉ (coeffEval A 4).range ⊔ acWordZeroSpace A 4 := by
+    coordinate (K := K) t ∉ (coeffEval A (n+1)).range ⊔ acWordZeroSpace A (n+1) := by
   classical
   intro ht
   have zero : nodes A o = 0 := by simp [nodes, Matrix.mulVec, dotProduct, hr]
@@ -248,26 +249,44 @@ theorem HasWeightedACWordOrder.endpoint_out
     exact zero_ne_one (zero.symm.trans clock)
   have e0 : coordinate (K := K) t o = 0 := by simp [coordinate, nt]
   obtain ⟨_,⟨a,rfl⟩,d,hd,eq⟩ := Submodule.mem_sup.mp ht
-  have d0 : d o = 0 := LinearMap.mem_ker.mp (acWordZeroSpace_at_zero_row hr 4 hd)
+  have d0 : d o = 0 := LinearMap.mem_ker.mp (acWordZeroSpace_at_zero_row hr (n+1) hd)
   have at0 := congrFun eq o
   have origin : a 0 = 0 := by
     simpa only [Pi.add_apply, coeffEval_at_zero_row hr, d0, add_zero, e0] using at0
-  have tests (i : Fin 4) :
-      reflectedProbe A b 0 (1+i.val) (coeffEval A 4 a) = 0 := by
+  have tests (i : Fin (n+1)) :
+      reflectedProbe A b 0 (1+i.val) (coeffEval A (n+1) a) = 0 := by
     have hi := i.isLt
     have dy : reflectedProbe A b 0 (1+i.val) d = 0 :=
-      LinearMap.mem_ker.mp (wordBetaProbe_zeroSpace ho paid (1+i.val) (by omega) hd)
+      LinearMap.mem_ker.mp (wordBetaProbe_zeroSpace ho paid (n+1) (1+i.val) (by omega) hd)
     have yt : reflectedClock A t = 0 := by simp [reflectedClock, clock]
     have ty : reflectedProbe A b 0 (1+i.val) (coordinate (K := K) t) = 0 := by
       simp only [reflectedProbe, row_coordinate, pow_zero, mul_one, yt,
         zero_pow (by omega : 1+i.val ≠ 0), mul_zero]
     have e := congrArg (reflectedProbe A b 0 (1+i.val)) eq
     rwa [map_add, dy, add_zero, ty] at e
-  have az := wordBeta_coeff_kernel ho paid (e := 1) (by omega) a origin tests
+  have az := wordBeta_coeff_kernel ho paid (n := n) (e := 1) (by omega) a origin tests
   rw [az, map_zero, zero_add] at eq
   have dz : reflectedProbe A b 0 0 d = 0 :=
-    LinearMap.mem_ker.mp (wordBetaProbe_zeroSpace ho paid 0 (by omega) hd)
+    LinearMap.mem_ker.mp (wordBetaProbe_zeroSpace ho paid (n+1) 0 (by omega) hd)
   exact live (by simpa only [eq, reflectedProbe, row_coordinate, pow_zero, mul_one] using dz)
+
+/-- Five genuine clock dimensions in addition to the fourth word defects.
+Through size eight, a zero physical row replaces one reflected probe. -/
+theorem HasWeightedACWordOrder.midpoint_rank
+    (ho : HasWeightedACWordOrder m r A b)
+    (paid : IsUnit ((m+r).factorial : K)) (pay : 8 ≤ r) (hr : ∀ j, A o j = 0) :
+    finrank K ↥((coeffEval A 4).range ⊔ acWordZeroSpace A 4) =
+      5 + finrank K (acWordZeroSpace A 4) :=
+  ho.midpoint_rank_succ 3 paid pay hr
+
+/-- At size nine the same reflected kernel, at shift m+1, excludes the
+actual live clock-one coordinate from the weighted word midpoint. -/
+theorem HasWeightedACWordOrder.endpoint_out
+    (ho : HasWeightedACWordOrder m r A b)
+    (paid : IsUnit ((m+r).factorial : K)) (pay : 9 ≤ r) (hr : ∀ j, A o j = 0)
+    (live : b t ≠ 0) (clock : nodes A t = 1) :
+    coordinate (K := K) t ∉ (coeffEval A 4).range ⊔ acWordZeroSpace A 4 :=
+  ho.endpoint_out_succ 3 paid pay hr live clock
 
 end Midpoint
 end RKResearch.Certified.Graded

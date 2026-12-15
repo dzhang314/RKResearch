@@ -61,3 +61,25 @@ end Physical
 #print axioms HasWeightedACWordOrder.transpose_step
 #print axioms HasWeightedACWordOrder.transpose_pow
 #print axioms HasWeightedACWordOrder.last_position_at_least_size_add_three
+
+section FifthGrade
+
+variable {K : Type*} [Field K] {s m : ℕ}
+variable {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} {t : Fin s}
+variable (strict : ∀ i j, i ≤ j → A i j = 0) (last : LastActive b t)
+
+example (h : HasWeightedACWordOrder m 11 A b) (paid : IsUnit ((m+11).factorial : K)) :
+    15 ≤ t.val+1 :=
+  h.last_position_at_least_odd_midpoint 4 paid (by decide) strict last
+
+-- One actual tap beyond the size-eleven odd cut, with the same paid factorial.
+example (h : HasWeightedACWordOrder m 12 A b) (paid : IsUnit ((m+12).factorial : K)) :
+    16 ≤ t.val+1 :=
+  h.last_position_at_least_size_add_of_odd_cut 4 paid (by decide) strict last
+
+end FifthGrade
+
+#check @HasWeightedACWordOrder.last_position_at_least_odd_midpoint
+#check @HasWeightedACWordOrder.last_position_at_least_size_add_of_odd_cut
+#print axioms HasWeightedACWordOrder.last_position_at_least_odd_midpoint
+#print axioms HasWeightedACWordOrder.last_position_at_least_size_add_of_odd_cut

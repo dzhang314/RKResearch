@@ -43,3 +43,26 @@ end Midpoint
 #print axioms HasWeightedACWordOrder.reflected_probe
 #print axioms HasWeightedACWordOrder.midpoint_rank
 #print axioms HasWeightedACWordOrder.endpoint_out
+
+section FifthGrade
+
+variable {ι K : Type*} [Fintype ι] [Field K]
+variable {A : Matrix ι ι K} {b : ι → K} {m : ℕ} {o t : ι}
+
+example (h : HasWeightedACWordOrder m 10 A b) (paid : IsUnit ((m+10).factorial : K))
+    (hr : ∀ j, A o j = 0) :
+    finrank K ↥((coeffEval A 5).range ⊔ acWordZeroSpace A 5) =
+      6 + finrank K (acWordZeroSpace A 5) :=
+  h.midpoint_rank_succ 4 paid (by decide) hr
+
+example (h : HasWeightedACWordOrder m 11 A b) (paid : IsUnit ((m+11).factorial : K))
+    (hr : ∀ j, A o j = 0) (live : b t ≠ 0) (clock : nodes A t = 1) :
+    coordinate (K := K) t ∉ (coeffEval A 5).range ⊔ acWordZeroSpace A 5 :=
+  h.endpoint_out_succ 4 paid (by decide) hr live clock
+
+end FifthGrade
+
+#check @HasWeightedACWordOrder.midpoint_rank_succ
+#check @HasWeightedACWordOrder.endpoint_out_succ
+#print axioms HasWeightedACWordOrder.midpoint_rank_succ
+#print axioms HasWeightedACWordOrder.endpoint_out_succ

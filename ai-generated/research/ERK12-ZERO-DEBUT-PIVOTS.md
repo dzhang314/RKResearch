@@ -15,7 +15,9 @@ hypothesis, nor a prescribed clock for the first unscored or repeated
 debut. The [quadratic forward head](ERK12-QUADRATIC-HEAD-PIVOTS.md)
 uses the same normalization below. A separate
 [four-dirty pooled-zero restriction](#the-four-dirty-pooled-zero-branch)
-covers part of the \(f_4=3\) case.
+covers part of the \(f_4=3\) case; the
+[four-dirty terminal proof](ERK12-FOUR-DIRTY-TERMINAL.md) covers every
+nonzero debut in that four-label head, without the pool assumption.
 The unrestricted real interval remains **19–20**.
 
 Use genuine rooted grade (tree size minus one), numerical \(E_j\),
@@ -614,8 +616,11 @@ Keep the actual aligned invariant-third inlet above, but take
 (\(d_i\ne0\) on at least one stage of each), and zero clock pools
 of \(Bw\) for the genuine marker \(w=Q-p(c)\). This branch is
 impossible, including scored-repeat debuts and omitted-clock aliases.
-The nonzero pooled case is not excluded.
+This section does not require a nonzero debut.
 
+### Shared four-dirty forward inlet
+
+The following forward preparation uses no pool assumption.
 Strict growth and four dirty clocks give \(F_3=dP_1(C)\) and
 \(F_4=dP_2(C)\). Since \(F_5/U\) has rank one and \(F_5+CF_5\)
 has rank six, \(CF_4\subset F_5\) forces \(F_4\subset U\).
@@ -638,6 +643,8 @@ nonzero earlier clean clocks \(x=c_5,y=c_7\) with
 \[
  p(x)\ne0,\qquad x^5p(y)-y^3(6y^2-15xy+10x^2)p(x)=0.       \tag{3}
 \]
+
+### The zero-pool cutoff
 
 Since \(w=Q-p(c)\), zero \(Bw\)-pools restrict every nonzero
 ordinary pool to the seven global Lobatto nodes. Each pool

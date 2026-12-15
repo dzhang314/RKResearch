@@ -133,23 +133,25 @@ a singular spacing or for unrestricted stage counts.
 
 ## Scalar obstruction at four degenerate spacings
 
-At $H=0,H_*/2,H_*,2H_*$, order ten is already impossible if all
-nonzero output weights remain at the six prescribed reflected labels
-$Y_0,\ldots,Y_5$ and at most two additional labels. Let $S$ be the
-set of supported reflected labels outside the archived six-site hull
-$B_{H_*}$. At $H=0$ or $H=H_*$ the AP gives no new label. At
-$H=H_*/2$ it retains $Y_2=r$, and at $H=2H_*$ it retains $Y_1=t$.
-Thus $|S|\le3$. The monic degree-nine polynomial
+For any archived six-site hull $B$ with $\mathcal I(Y^jB)=0$
+for $0\le j\le2$ and $\epsilon=\mathcal I(Y^3B)\ne0$, scalar
+precision nine requires at least four new labels of **nonzero
+pooled weight** outside its roots. Otherwise their set $S$ gives
+the monic degree-nine polynomial
 $$
- B_{H_*}(Y)Y^{3-|S|}\prod_{z\in S}(Y-z)
+ B(Y)Y^{3-|S|}\prod_{z\in S}(Y-z).
 $$
-vanishes at every nonzero-weight stage. Its integral is the archived
-$\epsilon\ne0$, since $\mathcal I(Y^jB_{H_*})=0$ for $0\le j\le2$.
-This contradicts the scalar quadrature of order ten in the reflected
-clock $Y=1-c$. Coincident stages may retain independent weights or
-be pooled; this argument assumes neither physical merges nor any
-primitive identities. Other singularities and additional output
-support are outside this corollary.
+It has integral $\epsilon$ but zero quadrature: it vanishes on
+the pooled support, and a cancelling fibre contributes zero
+even when its individual rows are not polynomial zeros.
+
+In the two-port design this rules out $H=0,H_*/2,H_*,2H_*$
+with output supported on the six prescribed reflected labels and
+at most two additional labels. At $H=0$ or $H=H_*$ the AP gives
+no new label; at $H=H_*/2$ it retains $Y_2=r$; at $H=2H_*$
+it retains $Y_1=t$. Hence there are at most three new labels.
+There is no assumption about physical merges or primitive
+identities and no conclusion about other singularities.
 
 Run `python3 -B sdirk16-ap-spacing.py` (requires SymPy for the
 two symbolic payloads). It imports the three original hash-checked
@@ -157,3 +159,42 @@ inputs without copying or changing them, and uses their directed
 seed box and exact symbolic arithmetic. It does not isolate or
 sweep any new clocks. This is written mathematics with an exact
 arithmetic replay, not a new Lean theorem.
+
+## Releasing one old clock in the separate three-port design
+
+The [three-port prototype](../../research/real-sdirk9-triple-port-altered-grade/README.md)
+uses a different reverse decoder and three protected redirects.
+Consider keeping five of its six archived reflected labels,
+moving its last old reverse clock $S_*$, and adding three fresh
+representatives. This would use $7+(3+9)-3=16$ stages, but fixes
+only the support, not a tableau. In $Y=1-c$, assume the pooled
+output support is contained in the five retained labels and the
+four moved or added labels. The preceding test forces the latter
+four, $z_1,\ldots,z_4$, to be distinct, off the old six, and of
+nonzero pooled weight.
+
+Let $B_5$ be the retained hull, $B_6=(Y-S_*)B_5$ and
+$A=\mathcal I(B_5)=W^*_{S_*}B_5(S_*)$. The archived three
+sextic moment equations pay scalar precision eight. Testing
+the new monic degree-nine hull against that old quadrature
+leaves only its value at $S_*$ plus the old discrepancy
+$\epsilon=\mathcal I(Y^3B_6)$. Thus a necessary scalar condition is
+$$
+ \prod_{j=1}^4(S_*-z_j)=-\epsilon/A.
+$$
+Using the sealed [root box](../../research/real-sdirk9-triple-port-altered-grade/root.json)
+(center divided by $2^{312}$, radius $2^{-160}$), form the
+archived labels $G,R,S_*,1-Gv,1-Gw,1-Gz$ and integrate the hulls
+coefficientwise by $\mathcal I(Y^k)=1/(k+1)$. Exact rational
+intervals give $S_*\in[0.954445413,0.954445414]$ as the old
+maximum, $\epsilon\in[1459275,1459276]\cdot10^{-12}$,
+$A\in[2816589,2816590]\cdot10^{-9}$, and
+$-\epsilon/A\in[-518101,-518100]\cdot10^{-9}$.
+
+Keeping the old range is impossible since all factors would be
+nonnegative. Separately, if all clocks are in $[0,1]$, one or
+three of the four labels exceed $S_*$. Three would give product
+magnitude at most $S_*(1-S_*)^3<10^{-4}$, too small. Exactly one
+must therefore exceed $S_*$ in that interval. This is a scalar
+restriction on this support change, not a stage or nonlinear-order
+result.

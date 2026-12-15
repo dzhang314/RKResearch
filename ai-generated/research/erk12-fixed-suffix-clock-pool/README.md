@@ -179,3 +179,126 @@ field algebra under their hypotheses; the application is only
 to the fixed real suffix.
 Run the fixture and the numerical premises with `python3 -B replay.py`
 from this directory. The written argument is not a Lean certificate.
+
+## At quartic rank three only one dirty clock remains
+
+For the fixed physical ERK12 suffix, a genuine completion with
+\(f_4=3\) cannot have four dirty clock labels. In fact it can have
+only one. A dirty label counts any physical row with
+\(d=Ac-c^{\odot2}/2\) nonzero, including zero-weight rows.
+This is not an exclusion of arbitrary zero-reflected-clock suffixes.
+
+### The saturated four-dirty boundary
+
+Use the fixed-suffix notation above:
+\(T=e_{19}\), \(Q=\rho e_{12}+\lambda T\in E_5\), \(v=Q-p(c)\),
+\(P=\rho e_{12}\), \(G=AQ/\delta\), and \(t=c_{17}=c_{18}\).
+Living unit 14 is clean by \(BF_3\subset K\); the paid raw-clock
+calculation gives clean 17, with an earlier physical clean peer
+at \(t\). The evaluations at the two distinct clean clocks of \(v\) are nonzero, since
+\(p(1)=\lambda\) and \(p(t)=-(357+749a)/1080\ne0\).
+The six paid ordinary clock
+moments on genuine \(Q\) identify the replay's model \(p\)
+by Hilbert separation. The clock spread \(V=F_5+CF_5\) has rank
+at most six: rank seven would make it all of \(F_6\), whereas
+the [full-spread exclusion](../erk12-nineteen-aligned-five-seven-full-spread-fourth-rank/README.md)
+forces \(\dim L_4=3\) there and the fixed suffix restriction of \(L_4\)
+already has rank four. Since \(v,Cv\) give two independent clean
+traces, \(V\) has at most four dirty-supported dimensions.
+It contains \(dP_4(c)\), so there are at most four dirty labels.
+
+If there are exactly four, \(F_3=dP_1(c)\), \(F_4=dP_2(c)\) and
+\(F_5=U+\mathbb R v\), \(U=dP_3(c)\), by ranks and the clean coordinates.
+The product \(d^{\odot2}\in F_4\) gives \(d_i=D(c_i)\) at each
+dirty row for a quadratic \(D\). Thus \(U\) is exactly the four
+localized dirty lines. All dirty-only ordinary pools vanish, as
+\(Bd\in K\) has vanishing clock pools and \(D\) is nonzero on dirt.
+
+The rank-five \(W=\operatorname{Ann}(E_6)\) restriction to 12–19
+makes the \(E_6\) kernel on rows 1–11 exactly
+\(\langle P,T,G\rangle\). These three known columns are independent
+by their suffix coordinates. The genuine sixth adjoint
+\(\ell_6=b^{\mathsf T}\!(I-C)^5A-b^{\mathsf T}\!(I-C)^6/6\) annihilates \(E_5\); the replay
+gives \(\ell_6(G)=-1/115200\ne0\), and \(\ell_6(P)=\ell_6(T)=0\).
+From \((C-I/2)Q=(\lambda/2)T\) and \(p=(\lambda/2)XD_5/(X-1/2)\),
+\(T\) has the genuine model \(XD_5\) of exact degree six. Thus
+the corresponding \(E_5\) kernel is exactly \(\mathbb RQ\), and its prefix rank is
+ten. On rows 1–11, \(v=-p(c)\), so \(E_5\) restricts to scalar
+degree at most five plus \(U\). Rank ten demands that all four
+dirty labels have appeared, and that the scalar rank modulo
+\(U\) is six. Indeed, all values on dirty rows of any scalar polynomial
+can be cleared by \(U\) since \(D\) is constant along the dirty
+part of each fibre. Thus at least six distinct clean labels
+already occur there; there are at most seven physical clean
+rows. The earlier clean labels include 0 and \(t\), the latter
+by the earlier clean peer forced by the advance of the second adjoint. These
+are physical labels, so the earlier peer at \(t\) is included
+even if its ordinary weight is zero.
+
+### Two small scalar eliminations
+
+Let \(\Lambda\) be Lebesgue integration minus the fixed clean
+suffix outputs. On polynomials multiplied by \(X(X-t)\) it is
+equivalent to subtracting **all** fixed suffix weights: the
+only possibly dirty suffix row 18 is at \(t\). All dirty-only
+pools vanish, so the monic nodal \(N=X(X-t)q\) of all earlier
+clean physical labels satisfies \(\Lambda(Ns)=0\) for
+\(\deg s\le11-\deg N\): every earlier weighted clean term
+vanishes, whether or not each nodal root carries nonzero weight.
+
+Work in \(\mathbb Q(a)\), \(5a^2-5a+1=0\), at the localization
+of \(\mathbb Z_{(19)}[a]\) for the specialization \(a\mapsto9\)
+in \(\mathbb F_{19}\). All exact suffix weights and moments
+used have denominators prime to 19. For six labels, the
+first four equations for the monic quartic \(q\) have determinant
+4 modulo 19. Their actual real solution is the unique
+Cramer solution in \(\mathbb Q(a)\) and is integral at this place;
+the next required equation has residual 8 modulo 19, impossible.
+For seven labels, the five equations for the monic quintic
+\(q\) have determinant 13, so the same Cramer argument applies.
+The monic hull \(M=(X-t)q\) of the
+nonzero earlier clean labels then has ascending coefficients
+\[
+                         M\equiv[1,9,13,1,12,13,1]\pmod {19}.
+\]
+
+The [uniform first-eight proof](../erk12-three-layer-uniform-first-eight/README.md)
+through its evaluation at physical row 7 uses only the above spaces through
+grade five, four distinct dirty labels, and \(D(0)\ne0\);
+its later fifth-dirty step is not used. The intercept guard
+here is simple: if \(D(0)=0\), then \(D(c)-d\) and its clock
+mark vanish strictly before the first nonzero clean clock
+\(\sigma\). Their primitive discrepancies are in \(F_3,F_4\),
+so \(JD(\sigma)=J(XD)(\sigma)=0\). For
+\(D=X(u+vX)\) and \(\sigma\ne0\), these two equations give
+\(u=v=0\), impossible. Literal incoming-row duplicates are
+excluded by the [real width-eighteen lower bound](../erk12-eighteen-last-minimum-complete/README.md).
+
+The cited proof now gives distinct nonzero clean
+\(x=c_5,y=c_7\) with
+\(v_7/v_5=(y/x)^3(6(y/x)^2-15(y/x)+10)\), and \(v_5\ne0\).
+Since \(v_i=-p(c_i)\) on the prefix, the polynomial
+\[
+ B(X,Y)=\frac{X^5p(Y)-Y^3(6Y^2-15XY+10X^2)p(X)}{Y-X}
+\]
+must vanish at the pair \((x,y)\) of roots of \(M\).
+The [small exact replay](quartic_rank_three.py) computes determinant 3
+modulo 19 for multiplication by \(B\) on the 36-dimensional
+quotient by \(M(X),M(Y)\). The division by \(Y-X\) is a
+monic polynomial division with zero remainder (the numerator
+vanishes on the diagonal); no nonunit scalar is divided.
+As \(M\) is monic, the quotient has the integral basis
+\(X^iY^j\), \(0\le i,j<6\); hence the reduced determinant
+really is the specialization of the original determinant.
+Thus \(B\) is a unit over \(\mathbb Q(a)\) in that quotient,
+and cannot vanish at any such pair. This excludes four dirty
+labels in both real orientations; no real roots of the residual hull were fitted.
+
+Finally \(d\ne0\) by explicitness. Two dirty labels would make
+\(F_3=dP_1(c)\) invariant, and three would make
+\(F_4=dP_2(c)\) invariant. Both violate the gain-one
+[invariant-intermediate debit](../erk12-eighteen-two-ghost-f6seven-k2-complete/README.md#1-the-small-clock-spread-would-contain-an-invariant-forward-intermediate)
+at grade four. Hence only a single dirty label remains at \(f_4=3\).
+
+Run `python3 -B quartic_rank_three.py`. It reuses the existing
+fixture and generates no new tableau.

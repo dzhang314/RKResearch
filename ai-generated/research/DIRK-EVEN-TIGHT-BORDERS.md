@@ -172,3 +172,153 @@ terminal order to \(q\). The terminal model then has \(H(1)=1\);
 since \(D(1)=q\), necessarily \(b_s=1/[q(q+1)]\).
 Thus a different terminal weight forces a genuinely new direction
 beyond the clock advance at the middle grade.
+
+## Four zero diagonals are necessary at width twenty
+
+Keep the order-fourteen word hypotheses and the two exact borders above.
+Let \(\kappa\) be the number of zero entries on the diagonal of \(A\),
+including the two endpoints. Then
+\[
+ \boxed{\quad
+ \kappa\ge
+ \max\bigl(4,\ f_4^++f_4^-,\ 4+|f_5^+-f_5^-|\bigr).
+ \quad}                                                    \tag{1}
+\]
+Thus if the forward and reflected extra dimensions arrive at different
+grades among four, five and six, there are at least five zero diagonals.
+If both extras arrive at grade four, there are at least six.
+The restrictions use only word order and hold over every field in which
+\(14!\ne0\), including finite fields. The weights need not all be nonzero.
+
+### The low-grade kernels and their pivot positions
+
+Define the defect of the clock–primitive commutator
+\[
+ L\coloneqq CA-AC-A^2 .
+\]
+Applying \(XJ-JX-J^2=0\) to the polynomial models gives
+\(LE_j^+\subseteq F_{j+2}^+\); the reflected commutator is \(L^{\mathsf T}\),
+so \(L^{\mathsf T}E_j^-\subseteq F_{j+2}^-\).
+Through grade six \(\dim E_j^\pm=j+1+f_j^\pm\), by the ordinary
+Hilbert pairing. Define the anchored kernel spaces
+\[
+ K_j^+\coloneqq E_j^+\cap\ker L\cap\{\mathbf u:u_1=0\},\qquad
+ K_j^-\coloneqq E_j^-\cap\ker L^{\mathsf T}\cap\{\boldsymbol\lambda:
+ \lambda_s=0\}.
+\]
+The exact first two primitive identities give \(L\mathbf1=0\) and
+\(L^{\mathsf T}\mathbf b=0\); the respective anchor entries of these
+vectors are \(1\) and \(b_s\ne0\). Thus imposing either anchor loses
+exactly one dimension from the corresponding grade-\(j\) kernel.
+
+The remote axes \(\mathbf e_s,\mathbf e_1\) are in the respective
+kernels but outside \(E_6^+,E_6^-\). For instance, if
+\(\mathbf e_s\in E_6^+\) with model \(G\), pairing it with the actual
+reflected clock rows for \((1-x)x^a\), \(0\le a\le6\), forces
+\(\int_0^1(1-x)x^aG(x)\,dx=0\): the physical row vanishes at the
+terminal unit clock. The weighted Hilbert matrix is invertible with
+\(14!\) inverted, so \(G=0\), contrary to the pairing \(b_s\ne0\).
+Reflect to prove the assertion for \(\mathbf e_1\), pairing with the
+forward constant to contradict its having zero model.
+
+Let \(P_j^+\) be the set of all possible first nonzero indices of
+vectors in \(K_j^+\), and \(P_j^-\) the set of possible last nonzero
+indices in \(K_j^-\), both in physical stage order. Their cardinalities
+are the dimensions of the respective kernel spaces: successive
+coordinate conditions each remove at most one dimension and remove
+one exactly at these positions. The sets are nested in \(j\).
+Triangularity of \(L\) makes each position a zero diagonal of \(A\),
+since \(L_{ii}=-a_{ii}^2\). The anchor excludes the local endpoint;
+exclusion of the remote axis from \(E_6^\pm\) excludes the other
+endpoint for \(j\le6\).
+
+### Opposite low-grade pivots cannot meet
+
+Suppose \(r\in P_j^+\cap P_k^-\). Choose \(\mathbf u,\boldsymbol\lambda\)
+of the indicated grades realizing the pivots. Their supports meet
+only at \(r\), so
+\(\boldsymbol\lambda^{\mathsf T}\!\mathbf u=\lambda_r u_r\ne0\).
+In particular the models are both nonzero. The literal zero-clock
+anchors imply that the models \(G(x),H(y)\) vanish at zero in their
+own clock variables. Set \(\ell\coloneqq13-j-k\).
+For \(b\ge1\) and \(a+b\le\ell\),
+\(\boldsymbol\lambda^{\mathsf T}\!C^aA^b\mathbf u=0\) by support and
+\(a_{rr}=0\). These are paid scalar equations.
+
+Write \(G(x)=\sum_{i=1}^j g_i x^i\),
+\(H(y)=\sum_{t=1}^k h_t y^t\), and define
+\(I\coloneqq\{i:g_i\ne0\}\), \(d\coloneqq|I|\), and
+\(m_z\coloneqq\int_0^1 x^zH(1-x)\,dx\).
+For fixed \(n=a+b\) the primitive equations read
+\[
+ \sum_{i\in I}\frac{g_i m_{i+n}}{(i+1)\cdots(i+b)}=0
+ \qquad (1\le b\le n\le\ell).
+\]
+When \(n\ge d\), the first \(d\) equations make all \(m_{i+n}\) vanish.
+Indeed, clearing \((i+1)\cdots(i+d)\) from column \(i\) leaves
+evaluations at the distinct \(i\)'s of monic polynomials of degrees
+\(d-b\). Their matrix is a Vandermonde matrix in a different basis.
+Thus \(m_z=0\) on the integer sumset \(I+\{d,\ldots,\ell\}\),
+which has at least \(\ell\) distinct indices when \(\ell\ge d\).
+The first translated interval has \(\ell-d+1\) indices, and each
+later translate adds at least its new right endpoint.
+
+Multiplying \(m_z\) by \(\prod_{q=1}^{k+1}(z+q)\) gives
+\[
+ \sum_{t=1}^k h_t t!\prod_{q=t+2}^{k+1}(z+q),
+\]
+a nonzero polynomial of degree at most \(k-1\), since the nonzero
+coefficients occur in a basis of different degrees. Its denominators
+before clearing and all differences between sampled indices are
+units: \(z\le j+\ell\) and \(j+\ell+k+1=14\).
+Therefore the two pivot sets are disjoint whenever
+\(\ell\ge\max(j,k)\). In particular they are disjoint at
+\((j,k)=(3,3),(4,4),(3,5),(5,3)\).
+
+### The count and the four-zero cases
+
+The dimension losses from \(LE_j^+\subseteq F_{j+2}^+\) give
+\[
+ |P_3^\pm|\ge4-f_5^\pm,\qquad
+ |P_4^\pm|\ge f_4^\pm-1,\qquad
+ |P_5^\pm|\ge f_5^\pm-2 .
+\]
+Counting disjoint sets at \((4,4),(3,5),(5,3)\), plus the two
+endpoints, gives the last two entries of the maximum in (1).
+For the first entry use \((3,3)\) if both fifth pure ranks are
+three. If both are four, the unanchored grade-five kernel has
+dimension at least three on either side, and the remote axis adds
+another dimension. A lower triangular matrix with \(\kappa\) zero
+diagonals has nullity at most \(\kappa\), as the remaining rows
+determine those entries of a kernel vector successively.
+Unequal fifth pure ranks already give at least five.
+
+If \(\kappa=4\), both directions have the extra dimension at the same
+grade, either five or six.
+
+* **Both extras at grade six.** On either side \(P_3,P_4,P_5\)
+  all equal the same singleton. The two singleton positions are
+  different: each \(P_3\) is nonempty and disjoint from the other
+  direction's \(P_5\).
+* **Both extras at grade five.** Each \(P_5\) is the set of both
+  interior zero diagonals, while the disjoint \(P_4\)'s are
+  singletons. The forward grade-four pivot has clock zero and
+  the reverse grade-four pivot has clock one, in original clock
+  variables. Moreover their grade-four scalar models are monomials.
+
+For the last assertion, pair either grade-four pivot with the
+opposite grade-five kernel at the same position, taking the
+grade-four side as forward in the contact calculation. Now
+\(\ell=4\), the polynomial obtained from \(m_z\) has degree at most
+four, and \(I+\{d,\ldots,4\}\) must have exactly four indices.
+This forces \(I\) to consist of consecutive integers: if \(d<4\),
+a gap of at least two would increase the size of the union of
+translated intervals, and if \(d=4\) then
+\(I=\{1,2,3,4\}\) already. If \(d\ge2\), the equation
+\(n=d-1,\ b=1\) yields the additional zero
+\(m_{\min I+d-1}=0\), since its other terms are already zero.
+This is impossible. Hence \(G(x)=g_i x^i\) is a monomial and
+\(m_{i+1}=0\). The clock pairing now gives
+\(0=\boldsymbol\lambda^{\mathsf T}\!C\mathbf u
+=c_r\lambda_ru_r\), so \(c_r=0\). Reflection replaces \(c_r\) by
+\(1-c_r\), proving the other clock assertion.

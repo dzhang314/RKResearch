@@ -1479,5 +1479,8 @@ order-ten tableau or an example satisfying the grouped reverse law.
 
 In the distinct nonzero-mean branch, the [endpoint reduction](SDIRK16-NONSPARSE-TERMINAL.md)
 isolates the second-old zero and rules out both endpoints being outside
-the distinguished pair. It leaves the one- and two-labelled endpoint cases
-and does not change the unrestricted real interval.
+the distinguished pair. The [single-fresh exclusion](SDIRK16-NONSPARSE-TERMINAL.md#a-single-fresh-endpoint-is-impossible)
+leaves only the two orders of the distinguished endpoints. The
+[both-distinguished exclusion](SDIRK16-NONSPARSE-TERMINAL.md#both-distinguished-endpoints-are-impossible)
+rules out both, completing the fixed-head decoder-free nonzero-mean
+second-old-zero case. The unrestricted real interval is unchanged.

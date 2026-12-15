@@ -210,3 +210,8 @@ The [exact retap example](dirk14-row12-direct-parent.py) pushes a
 zero-weight stage's first tap from row three to four in an order-four
 fixture, preserving all eight paid rooted outputs while changing two
 of order five. It is a check of the edit, not an order-fourteen tableau.
+
+The [rank-nine rooted tests](DIRK14-ROW12-RANK9-ROOTED-TESTS.md) give
+the actual forward Gram identities and a cubic-square cone condition.
+Both reject the local scalar fixture above, not the rank-nine tableau
+case itself.

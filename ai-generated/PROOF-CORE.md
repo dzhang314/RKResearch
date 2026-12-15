@@ -201,6 +201,12 @@ The grade-three containment and two low-rank assumptions become redundant in the
 and [eleven-anchored-raw](research/erk12-nineteen-aligned-earlier-localized-reconstruction/ELEVEN-ANCHORED-RAW.md)
 closures. Their alignment, localization and raw/living hypotheses
 do not follow from this lemma.
+Two neighboring configurations use the same separation of actual and
+polynomial primitive rows. A [length-three head](research/ERK12-THREE-LONG-HEAD-THIN-FOURTH.md)
+with the thinnest fourth space forces a literal early repeat and a two-clock
+core. A [four-dimensional invariant core](research/ERK12-FOUR-CORE-HERMITE-GATE.md)
+instead forces the fourth visible receiver to satisfy a shared Hermite
+identity. Both are necessary conditions, not whole-chart exclusions.
 
 ## The same primitive obstruction forward and backward
 

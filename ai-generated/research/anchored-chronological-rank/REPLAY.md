@@ -334,3 +334,20 @@ Both versions compiled this Mathlib-only source and the
 [named import audit](AuditSampledMinor.lean). This is the degree and
 divisibility engine for the proposed shifted-chain proof; the actual
 shifted-chain existence argument is not part of this certificate.
+
+### Actual RK columns at the finite samples
+
+The [guarded shifted pencil](../../lean/RKCert/ReviewedNative/Chronological/ShiftedChainPencil.lean)
+retains its constant shift equations, and its selected minors satisfy the
+mixed-row budget. The [ordinary-power normalization](../../lean/RKCert/ReviewedNative/Chronological/OrdinaryPowerBank.lean)
+supplies the actual RK sample columns. In the first-deficient case
+[every paid start has a nonzero kernel vector](../../lean/RKCert/ReviewedNative/Chronological/AnchoredChainSamples.lean).
+The [aggregated budget](../../lean/RKCert/ReviewedNative/Chronological/AnchoredSampleBudget.lean)
+counts all \(d-t\) distinct nonzero starts against a nonzero full-column
+minor; the zero and infinity nullities are explicit in that inequality.
+
+All named source builds and both [sample](AuditActualChain.lean) and
+[budget](AuditAnchoredSampleBudget.lean) import audits passed on
+Lean 4.34.1 and 4.36.0 with identical reported theorem types and standard
+axioms. Full-column minor selection, exact endpoint rank losses,
+and the rational transfer remain to be formalized.

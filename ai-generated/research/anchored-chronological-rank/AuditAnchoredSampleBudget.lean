@@ -1,0 +1,10 @@
+module
+
+public import RKCert.ReviewedNative.Chronological.AnchoredSampleBudget
+
+open RKResearch.Certified.Graded.Chronological
+
+#print axioms ResidualBand.first_deficient_sample_nullity
+#print axioms shiftedChainPencil_minor_budget
+#print axioms ResidualBand.first_deficient_full_minor_budget
+#check ResidualBand.first_deficient_full_minor_budget

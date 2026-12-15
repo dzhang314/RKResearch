@@ -433,3 +433,18 @@ only extra grade-two product is by \(Ac=c^2/2+d\), so one also
 needs \((b\odot d)D=0\). An independently stronger annihilation
 by \(r\) can lower \(k\), without changing \(j\). These are
 written rank edits, not Lean certificates.
+
+## Preserve the needed diagonals in one field image
+
+The [field-image lemma](lean/RKCert/ReviewedNative/FieldAvoidance.lean)
+keeps a prescribed multiplicative set nonzero. For a tableau, it
+suffices that the product of all diagonals outside the exceptional
+set, times any other coefficient to be retained, is nonnilpotent.
+Separate nonnilpotence is weaker: in a product of two fields,
+`(1,0)` and `(0,1)` are each nonnilpotent but their product vanishes.
+
+The [reviewed word bound](lean/RKCert/ReviewedNative/ACWordExceptionalDiagonalField.lean)
+then applies in that one field image. For example, the [typed audit](lean/audit/complementary-word/AuditACWordExceptionalDiagonalField.lean)
+checks at least 46 stages at linear word order 20 with at most one
+exception and a nonnilpotent product of the other diagonals. Those
+diagonals need not be units. Both Lean 4.34.1 and 4.36.0 passed.

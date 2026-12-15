@@ -157,7 +157,10 @@ Three simple exclusions will be useful.
 The [Lean scalar lemma](../lean/RKCert/ReviewedNative/Chronological/DIRKPolynomialContinuation.lean)
 checks the continuation below from the row recurrences, paid samples,
 and the failure of a lower-degree fit. The chronological rank cases
-that supply these hypotheses remain outside that certificate.
+that supply the remaining hypotheses remain outside the certificate.
+The [compressed-row client](../lean/RKCert/ReviewedNative/Chronological/DIRKPolynomialContinuationRows.lean)
+derives the no-fit hypothesis from independence of the actual row
+profiles and computes the polynomial from the primitive taps.
 
 Suppose scalars \(v_1,\ldots,v_m\) satisfy
 \[

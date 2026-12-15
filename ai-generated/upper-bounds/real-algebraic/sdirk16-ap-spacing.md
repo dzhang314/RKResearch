@@ -2037,3 +2037,125 @@ are integrals used in the Bezout polynomial, not additional
 quadrature assumptions. Both results are written mathematics with
 directed exact arithmetic, not Lean theorems, tableau constructions,
 or changes to the unrestricted strict SDIRK10 stage bounds.
+
+### One terminal label missing under one mean identity
+
+Keep the hypotheses of the sparse weak-mean result: \(M\mathbf g=0\),
+\(g_2=g_3=0\) on the old block, and \(ML\mathbf g,M\mathbf d\)
+linearly independent. If precisely one of the last two live labels
+belongs to \(\{a,b\}\), there are at most **10,080 ordered live clock
+configurations**. The mixed case has at most 42 terminal tuples:
+twenty with a fresh last label and a missing penultimate label,
+and twenty-two with a missing last label and a fresh penultimate
+label. In this subcase the second live label is not missing either.
+
+Write \(C\) for the missing label in the terminal pair, \(c\) for
+the other missing label, and \(\xi\) for the nonmissing label in
+the terminal pair. The other live labels are \(1,u,v\). Keep
+\(D_2=(X-a)(X-b)\), \(N(F)=\mathcal M(D_2F)\), and the same scales
+\(\gamma_C,\gamma_c\) and two-row expressions in (17).
+
+**One correction scale is fixed.** The old-null input with mean the
+unit vector at \(C\) has a model of the form \((X-c)H\). All four
+nonmissing means are zero, so after dividing out \(X-c\) the
+values \(H(x)n_x\) are affine in \(x\), and that affine function
+takes the value \(\gamma_CH(C)\) at \(C\). The quadrature for
+\(N\) on the four nonmissing sites is exact through degree four
+because their hull \(A=(X-1)(X-\xi)(X-u)(X-v)\) satisfies
+\(N(A)=\mathcal M(B_6)=0\). It follows that \(N(H)=N(XH)=0\).
+If \(C=T\), take \(H=R_T/(X-c)\) up to scale. If \(C=\tau\),
+the penultimate primitive equation \(D_T((X-c)H)=0\) determines
+\(H\) up to scale together with the two \(N\)-moment equations:
+the replay separates the signed-cofactor kernel at \(C\).
+In either case \(H(C)\ne0\) and
+\[
+  \gamma_C=\Lambda_A(H)(C)/H(C)
+\]
+by the same Bezout evaluation as in the both-missing terminal case.
+In particular \(\gamma_C\) is linear in the coefficients of \(A\).
+
+Put \(r_j=\mathcal M(D_2(X)(X-\xi)(X-1)X^j)\) for \(j=0,1,2\).
+Scalar quadrature gives
+\[
+ r_2-r_1(u+v)+r_0uv=0,\qquad
+ v=\frac{r_1u-r_2}{r_0u-r_1}.
+\]
+The replay separates \(r_0r_2-r_1^2\), so a zero denominator
+cannot have a simultaneous zero numerator and gives no placement.
+
+**The second label cannot be missing.** The first label \(y\)
+is nonmissing, as in the preceding proof. If the second label
+is missing, it is \(c\). The paid cubic \(K=(X-y)D_2\) gives
+\((JK)(c)=0\) by its zero input means at the first two rows and
+the zero of \(Z\) at \(c\). Thus
+\(c^2-2c(C+y)+6Cy=0\). This excludes \(y=1\) on all 42 terminal
+tuples. Otherwise \(y=y_c=c(2C-c)/(6C-2c)\) is one of the two
+unspecified fresh labels; the denominator separates and the
+scalar equation determines the other fresh label. On the second
+row, for any \(K\) the condition of zero defect at \(c\) is
+\[
+ (1-\rho_c)\mu_cK=kF_y(K).
+\]
+Apply this first to \(K=D_2\), which has \(F_y(K)=D_y\), and then
+to \(K=X-c\), which has \(\mu_cK=-c^2/2\) and
+\(F_y(K)=(y-c)(1-\gamma_C/n_y)\). The necessary equality is
+\[
+ -c^2/2=\frac{(JD_2)(c)}{D_y}(y-c)(1-\gamma_C/n_y).
+\]
+The replay separates the two sides on all 42 tuples with
+\(y=y_c\), excluding all missing-second orders.
+
+**The two nonmissing first labels.** Up to assigning the names
+\(u,v\) to the remaining fresh labels, the possibilities for
+\((y,z)\) are \((1,u),(u,1),(u,v)\). The paid necessity
+\(\mathcal B_{(X-y)D_2}=0\) is now affine in the one free scale
+\(\gamma_c\). Its coefficient is
+\[
+  \frac{(z-y)(y-C)(z-C)}{c-C}\,
+     (J((X-y)D_2))(c).
+\]
+All prefactors are nonzero on the chart. If this coefficient
+vanishes, then \(y=y_c\) as above; this cannot happen for \(y=1\)
+and otherwise fixes \(u\), whether or not the scales are themselves
+determined on that fiber. For all other placements, solve the
+affine equation for \(\gamma_c\) and substitute into the gate
+\(\mathcal G_1=0\) for the constant polynomial. In each of the
+126 combinations of terminal tuple and first-two placement,
+the replay separates this rational expression at a guarded
+integer sample of \(u\), proving its numerator is not the zero
+polynomial.
+
+Here is a coarse degree count, including the coefficient-zero
+case. With \(d=r_0u-r_1\), every live label can be written with
+denominator \(d\) and numerator of degree at most two. The
+quantities \(n_y,n_z,\gamma_C\) can each be written with
+denominator \(d\) and numerator of degree at most two: their
+expressions are at most affine in each of \(u,v\), including the
+Bezout evaluation which is linear in \(A\). For \(K=(X-y)D_2\),
+\(\mu_xK\) has total degree at most four in \(x,y\). Hence the
+constant part of \(\mathcal B_K\) in \(\gamma_c\) has denominator
+\(d^7\) and numerator of degree at most fourteen; the linear
+coefficient has denominator \(d^4\) and numerator \(L\) of degree
+at most eight. The solved \(\gamma_c\) has denominator
+\(Q=d^3L\), of degree at most eleven, and numerator of degree at
+most fourteen. The same denominator can be used for \(\gamma_C\).
+Consequently \(\mathcal B_1,\mathcal B_{D_2},n_y-\Gamma_1(y)\)
+can be given denominators \(d^4Q,d^6Q,dQ\) with numerator degrees
+at most \(21,23,16\), respectively. Equation (17) has denominator
+\(d^7Q^2\) and numerator degree at most \(39\), since the numerator
+degrees of its two terms are at most \(38\) and \(39\).
+Thus there are at most 39 parameter values per ordinary fiber,
+plus at most one at the separated linear-coefficient zero.
+Once \(u\) is fixed, \(v\) is fixed, and the two remaining labels
+in slots three and four have at most two orders. The total is
+at most \(42\cdot3\cdot40\cdot2=10{,}080\).
+
+Combining with the 240 both-missing clock placements and the
+both-nonmissing exclusion gives at most **10,320 ordered clock
+configurations** in the full \(g_2=g_3=0\), independent
+\(ML\mathbf g,M\mathbf d\) weak-mean subcase. This is a bound
+on necessary clock placements, not on tableaux or taps. It
+does not assert existence, exclude the unrestricted
+sixteen-stage class, or change an unrestricted stage bound.
+The argument is written mathematics with a [directed exact replay](sdirk16-weak-mean-mixed.py),
+not a Lean theorem.

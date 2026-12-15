@@ -9,9 +9,7 @@ tab=run_path(str(base/"sdirk16-weak-mean-terminal.py"))
 from witness import Ball, hull, peval
 
 det,phi,narrow,dot,D=(tab[k] for k in ("det","phi","narrow","dot","D"))
-_,v,w,p3,G,_,_=tab["replay_root"](tab["h"]["packet"]/"root.json")
-ports=hull([1-G*x for x in (v,w,p3)])
-m=tab["m"]+[tab["integ"](ports,j)/G**j for j in (7,8)]
+m=tab["full_moments"]
 zero,one=Ball.fromval(0),Ball.fromval(1)
 
 def syl(p,q,d):

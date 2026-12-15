@@ -13,7 +13,8 @@ from witness import Ball, replay_root, hull, integ, peval
 
 _, v, w, p3, G, _, _ = replay_root(h["packet"] / "root.json")
 p = hull([1-G*x for x in (v,w,p3)])
-m = [integ(p,j)/G**j for j in range(7)]
+full_moments = [integ(p,j)/G**j for j in range(9)]
+m = full_moments[:7]
 D = [[m[j+i+1]/(j+1)-m[j+i] for j in range(5)] for i in (0,1)]
 det = h["det"]
 
@@ -74,6 +75,7 @@ q = isqrt(2*Ball.unit**2)
 assert q*q < 2*Ball.unit**2 < (q+1)**2
 sqrt2 = Ball(q,q+1)
 terminal_old_fibers, terminal_fresh_fibers = [], []
+terminal_old_fresh_penul_fibers = []
 for label, a, terminals, root_ints in (
     ("minus", 2-sqrt2, (5427269322243462306839639,35495373224179490289761692),
         ((-294548491,20350905338,48715711876,56841437191),
@@ -145,6 +147,7 @@ for label, a, terminals, root_ints in (
             for p in ps:
                 opposite(f,Ball(p.lo),Ball(p.hi))
                 assert all(not (p-c).contains0() for c in (0,1,a,b,T))
+                terminal_old_fresh_penul_fibers.append((label,a,b,T,p))
                 tested += 1
     assert tested == (12 if label=="minus" else 10)
     print(label, "old-terminal penultimate roots",tested)

@@ -342,7 +342,8 @@ can use second threshold **six** for both filtrations. Nothing
 is added again for the rooted grade-six surplus. The word-only
 stage floors at orders 12–20 are respectively
 **15, 18, 20, 23, 25, 28, 30, 33, 35**, and at order 256
-the floor is **1,320**. Passing to a maximal residue field
+this argument alone gives **1,320**. The [third-rank theorem](DIRK-THIRD-GAIN.md#the-sharper-balanced-count)
+raises it to **1,322** and improves the same count from order 40 onward. Passing to a maximal residue field
 gives the same stage bounds over every nonzero commutative
 unital ring admitting the method. All sample indices, differences,
 denominators and determinant constants above require only prime

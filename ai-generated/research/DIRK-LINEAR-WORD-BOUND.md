@@ -12,6 +12,10 @@ The [shared-source proof](DIRK-GRADE-SEVEN-SHARED-SOURCE.md#the-new-balanced-cou
 
 The [unified early-rank proof](DIRK-EARLY-GAINS.md#count) now permits the second DIRK threshold six cumulatively in the written count. It is not a new unconditional Lean certificate.
 
+The [third-rank proof](DIRK-THIRD-GAIN.md) replaces 21 by 20 for the third
+threshold in the written balanced count, starting at order 40. It retains
+the table below as the earlier Lean-verified baseline.
+
 ## Count the same residual layers from both ends
 
 At order 256, linear word conditions alone force **1312 DIRK stages**

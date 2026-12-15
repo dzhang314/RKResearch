@@ -1738,3 +1738,104 @@ $2^{-8}$, completing the exclusion.
 Run `python3 -B sdirk16-singular-frame.py` for the cubic and
 terminal checks. This argument does not assert that ordinary
 order ten alone implies the two mean identities.
+
+### Four clock slots under one mean identity
+
+Keep the causal physical six-site assumptions of the decoder-free
+result, but assume only \(M\mathbf g=0\). In the sparse case
+\(g_2=g_3=0\) on the old block, suppose \(ML\mathbf g\) and
+\(M\mathbf d\) are linearly independent. Write the old labels
+as \(1,a,b\), and the last and penultimate live labels as
+\(T,\tau\). There are at most **64 ordered tuples \((a,b,T,\tau)\)**.
+The other live labels and the taps are not classified. This does
+not exclude the weak-mean design or change the unrestricted stage
+bound. Equation (6) gives \(a=2\pm\sqrt2\) and
+\(t=(b^2-4b+2)/(2(a-1))\).
+
+Let \(W\) be the four-dimensional space of zero-model word vectors
+through length four, \(B_6\) the monic hull of the six distinct live
+labels \(x_i\), and \(q_i\) their signed pooled weights times the
+head hull. Put \(m_i=1/(q_iB_6'(x_i))\). The vectors
+\(ML\mathbf g,M\mathbf d\) each annihilate weighted moments of degrees
+zero through three: their first clock marks are still in \(W\),
+so use the first three rows of (1). By cardinal interpolation
+these vectors span \((m_i p(x_i))_i\) for \(p\in P_1\).
+Including their clock marks gives \(MW=\{(m_i p(x_i))_i:p\in P_2\}\):
+the first three rows of (1) give the upper dimension and the two
+marked vectors give the reverse inclusion. Thus
+\(\ker(M|_W)=\mathbb R\mathbf g\).
+
+At each of the two old labels \(c=a,b\), the old coordinate is a
+functional of the mean numerator \(p\in P_2\), since \(g_c=0\).
+Its value on \(Xp\) equals \(c\) times its value on \(p\in P_1\)
+by taking the clock mark of the length-three preimage in
+\(\operatorname{span}\{L\mathbf g,\mathbf d\}\). The functional
+is therefore a nonzero multiple of evaluation at \(c\);
+nonvanishing follows from rank three on the old coordinates.
+Thus the mean at \(c\) on \(W\) is a fixed multiple \(\rho_c\)
+of the old read. If \(\rho_c=1\), the mean and old rows agree
+on both \(W\) and the five clock monomials, contradicting the
+nonzero fresh share. With \(D_2=(X-a)(X-b)\), the means of the
+old-null part of \(W\) are exactly the line of
+\((m_iD_2(x_i))_i\); the two roots clear the old second and third
+rows and a multiple of \(\mathbf g\) clears the first.
+
+An old-null input of model \(K\) consequently has mean
+\((1-\rho_c)K(c)\) at \(c=a,b\), by subtracting the clock
+evaluation of \(K\). If \(D_2\) divides \(K\), its whole mean
+is \(EK\) plus a multiple of \((m_iD_2(x_i))_i\).
+
+**Last label.** On old-null inputs \(ML=SM\). The physical
+old-null input with mean the terminal unit vector exists by the
+nonzero fresh shares, and the fifth monomial columns and four
+pure columns span the nine physical coordinates. The last column
+of \(S\) is the terminal unit vector. By (1) its model divided
+by \(q_T\) is the unique polynomial \(R_T\in P_4\) with
+\(\mathcal M\)-moments \(1,T,T^2\) at degrees \(0,1,2\) and
+two vanishing primitive-defect moments
+\(\mathcal M(X^j(JR_T-R_T))\), \(j=0,1\). The five rows are
+invertible by (1), hence \(R_T\) is at most quadratic in \(T\).
+By the old-coordinate rule, \(R_T(c)=0\) if and only if
+\(c\ne T\) for \(c=a,b\). Thus \(T=a\) or \(R_T(a)=0\),
+and \(b=T\) or \(R_T(b)=0\). The directed replay brackets
+both quadratic \(T\)-roots and counts the real choices of \(b\),
+giving ten triples for \(a=2-\sqrt2\) and twelve for
+\(a=2+\sqrt2\). Ten triples have a fresh terminal label.
+
+**Penultimate label.** If \(\tau\) is one of \(a,b\), count it
+directly. Otherwise the old-null input with penultimate unit mean
+has model \(D_2H\) for nonzero \(H\in P_2\). The model is nonzero
+because the old-null zero-model line has four nonzero mean sites.
+Its \(S\)-image differs from its mean only at \(T\), and (1) gives
+\[
+ D_T(D_2H)=0,\qquad D_T(K)=\mathcal M((X-T)(JK-K)).
+\]
+When \(T\in\{a,b\}\), let \(N_\tau(F)=\mathcal M(D_2(X)(X-\tau)F)\).
+The remaining three nonmissing sites give a degree-three cardinal
+quadrature for \(N_\tau\), since their hull times \(D_2(X)(X-\tau)\)
+is \(B_6\) and \(\mathcal M(B_6)=0\). Their cardinal numerators
+are \(q_iB_6'(x_i)\). The rule for the means shows that \(H(x_i)\)
+there is proportional to \(1/(q_iB_6'(x_i))\), so summing the
+leading cardinal coefficients gives \(N_\tau(H)=N_\tau(XH)=0\).
+Therefore these two rows and \(D_T(D_2\,\cdot)\) are dependent
+on \(P_2\). The determinant is at most quadratic in \(\tau\).
+Exact sign brackets give at most two real choices on eleven
+triples and a negative discriminant on the twelfth, at most 22
+additional choices altogether.
+
+If \(T\notin\{a,b\}\), put \(N(F)=\mathcal M(D_2(X)(X-T)F)\).
+When \(\tau\) is also nonmissing, the two remaining nonmissing
+sites give a degree-two cardinal quadrature for \(N((X-\tau)\cdot)\),
+again by \(\mathcal M(B_6)=0\). The same leading-coefficient
+calculation gives \(N((X-\tau)H)=0\). The terminal model
+divided by \(D_2\) satisfies this equation too by the two clock
+moments at \(T\). The terminal and penultimate models are
+independent, since a nontrivial combination of their two unit
+means cannot lie in the four-site old-null zero-model line.
+Thus the two rows \(N((X-\tau)\cdot)\) and \(D_T(D_2\,\cdot)\)
+are proportional on \(P_2\). A separated minor determines at
+most one nonmissing \(\tau\) per fresh-terminal triple.
+
+This counts at most \(10(2+1)+12+22=64\) tuples. Run the
+[exact directed replay](sdirk16-weak-mean-terminal.py) with the
+sealed head provider. This is not a Lean theorem.

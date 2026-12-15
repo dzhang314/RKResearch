@@ -13,6 +13,61 @@
     "source_sha256": "58f7883435138993b9900f5ff17e906add393e26ac1f7d4e204d2ffe8b65620c"
   },
   "generated_source_manifest_sha256": "9b6199f8a3e3960a8289c1eec554cee3b6d6ecb48d58c07ab9df7268762a80c3",
+  "grade2_symmetry": {
+    "arithmetic_receipts": {
+      "forward": {
+        "generated_source_manifest_sha256": "f97ebcf8589138f6a071eebd9ed54f4858883c14be132b7f5becee053d822e4c",
+        "nonzero_products": 1049,
+        "raw_receipt_sha256": "11583fe72fc13100484fe019ed9ac7871881617752fe0f33033e1e10d6d90515"
+      },
+      "transpose": {
+        "generated_source_manifest_sha256": "d0ecbebf2f2d8291ea64bb9310f30bd3bc0d1add37ac2445513fe2235b3ffd63",
+        "nonzero_products": 808,
+        "raw_receipt_sha256": "d88188c87d218ed56a6a99f76fe5f3ba08a129c4fce12d443160c99e964d8ad0"
+      }
+    },
+    "integer_formula": "H = diag(b_D) B + B^T diag(b_D) - b_D b_D^T; 6 H x_2 = 20 D^2 (e_55 - e_31), with zero-based stages and x_2 the grade-2 basis stage vector.",
+    "lean_version": "4.34.1",
+    "ring_algebra": {
+      "accepted_provider_receipt_sha256": "10aafb0dfb8b6a7e15873d2ff7b7e9596bb1ed46f600545e80c294e59f40ae10",
+      "coefficient_domain": "CommRing",
+      "declarations": [
+        "symplecticPair_apply",
+        "weighted_graft_balance_swap"
+      ],
+      "premise": "The swap law assumes both input balances vanish.",
+      "source_sha256": "10f02fbb391609a457c552f72a65299791c3806379a313f3b5a263a8b7cb325d"
+    },
+    "scope": "The single grade-2 basis row, 57 stage coordinates only. No augmented output equality or actual (16,2) or (2,16) graft.",
+    "stage_coordinates": 57,
+    "typed_reports": {
+      "assembly": "The unconditional report re-elaborates the independently audited stage and conditional proofs. Neither report is a cache artifact.",
+      "conditional_transport_provenance_receipt_sha256": "3c3efa7852756815421422c983f887f660f9fcc332d172da5e5c957a718e5308",
+      "report_only": true,
+      "reused_arithmetic_providers": 188,
+      "stage": {
+        "audited_declaration": "auditGrade2ActualStagePremise",
+        "output_sha256": "992db136a0a90779015a926aadbd09802830d08921059397783f21709f63c6cc",
+        "peak_rss_kib": 1055788,
+        "raw_receipt_sha256": "e4ab846680793e162f1b0f95b838031ca5f63eeaa070f95f3680b7c29a154e74",
+        "seconds": 1.689,
+        "source_sha256": "9e04faccc1602eac63c0c98d0c181d483f5055934ef0ae1b8c3067c54955dffa"
+      },
+      "standard_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unconditional_defect": {
+        "audited_declaration": "auditGrade2ScaledDefectActual",
+        "output_sha256": "95de577caf2537777e1ac164ecc2a7caf7f7c5e2489beec9c41541956a65b375",
+        "peak_rss_kib": 1071984,
+        "raw_receipt_sha256": "e76f38d88d7d153c3473e4e1a9058d94b66f57aae469533de9903d9cb2fb30d0",
+        "seconds": 2.836,
+        "source_sha256": "2b7b5a7ed9d5ab8b0d1246b010c8139daa3766a8f7e8c9e3802ebc666ffa8ced"
+      }
+    }
+  },
   "integration": {
     "existing_family_index": "ai-generated/research/erk-signed-reverse/README.md",
     "existing_index_target": "research/erk-signed-reverse/order-18-factorial-57/README.md",
@@ -23,7 +78,8 @@
   "not_verified_here": [
     "ordinary order-18 native endpoint",
     "native proof that this tableau fails order 19",
-    "Lean 4.36.0 or newer proof replay"
+    "Lean 4.36.0 or newer proof replay",
+    "grade-2 branch augmentation or actual (16,2) and (2,16) grafts"
   ],
   "pins": {
     "4.34.1": {

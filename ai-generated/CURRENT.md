@@ -26,9 +26,13 @@ In a different rank-one-head chart, the [calibrated six-label proof](research/ER
 excludes both the critical and noncritical third label under the
 stated early comparison and terminal hypotheses.
 The [continuation proof](research/erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CONTINUATIONS.md)
-also rules out both later repeated-label alternatives, completing the
-stated calibrated seven-living, wholly raw rank-one-head chart. This
-does not change the unrestricted real interval.
+rules out the stated seven-living, wholly raw rank-one-head chart.
+Its coverage argument derives the early seeded rows and calibration
+from the actual moment annihilator and projected prefix surjectivity,
+so calibration is not an added hypothesis. This does not change the
+unrestricted real interval.
+
+Lean now verifies the [generic rank bound for the actual first-deficient terminal pencil](lean/RKCert/ReviewedNative/Chronological/AnchoredGenericPencilRank.lean) on 4.34.1 and 4.36.0. The [shared affine-matrix lemma](lean/RKCert/ReviewedNative/Chronological/AffineLeadingRank.lean) reverses only the variable rows, keeping constant equations, so a nonzero minor of the mixed leading matrix survives generically. This bounds the primitive kernel in the same quotient coordinates as the rational chain; it does not yet give a new stage bound.
 
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior

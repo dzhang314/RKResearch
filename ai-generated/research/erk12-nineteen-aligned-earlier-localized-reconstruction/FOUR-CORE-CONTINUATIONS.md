@@ -1,8 +1,113 @@
 # Four-core seven-living continuation is impossible
 
-**Scope and case split.** Consider the earlier-localized real ordinary order-twelve width-19 rank-one-head chart with clock-invariant four-dimensional core, seven distinct Lobatto living sites including the literal endpoints, wholly raw sixth pure space, actual nonunit raw pole and terminal marker, and the genuine seventh-grade rank cap. Keep the calibrated first two normalized head reads. The actual [calibration bridge](FOUR-CORE-CALIBRATION.md) supplies that ratio when its retained-seed hypotheses hold. Work in the two causal comparisons; neither comparison is assumed to be an order-twelve tableau.
+**Exhausted chart.** In the real ordinary order-12 width-19, aligned
+\(bA=b(I-C)\), earlier-localized rank-three raw nonunit-pole case,
+there is no **single length-one forward head**
+\[
+ F_5=U\oplus\mathbb Rw,\quad CU\subseteq U,\quad \dim U=4,
+ \qquad f_6=7,\quad F_6\text{ wholly raw}
+\]
+with **exactly seven physical living stages**, seven distinct
+clocks, including the literal origin and the literal terminal at
+clock one. Here the shared original earlier-localized hypotheses
+are a genuine clock-local \(\sigma\in L_3\) at \(\theta\ne1\), its
+latest support \(p\in\{16,17\}\) raw with \(h_p\sigma_p\ne0\),
+and the genuine \(L_j=hP_{j-2}(C)\oplus\mathbb R\sigma\)
+for \(j=3,4,5\) (the usual \(h\)-active-label guard of that chart);
+\(h=2b(I-C)A-b(I-C)^2,\ L_jE_{11-j}=0\).
+These are the scoped §4–5 earlier-localized flags, not a numerical
+adjoint fit. The terminal marker and initial seeded reads are consequences within this chart, not extra hypotheses.
 
-The prefix census below gives three distinct seeded raw labels \(1,r,s\). If \(s=1/2\), the critical-label argument excludes every continuation. Otherwise, a fourth row at a different clock from \(s\) forces a fifth/sixth repeat and that repeat is impossible. If the fourth clock equals \(s\), a living fourth row is excluded by the [repeated-receiver proof](FOUR-CORE-REPEATED-RECEIVER.md) and a raw fourth row is excluded in the last section. Thus these cases exhaust the stated calibrated chart. They do not exclude all real 19-stage ERK tableaux. All branches and replays have independent written audit.
+## Common actual comparison and automatic initial labels
+
+The invariant-intermediate debit at grade six makes \(Cw\notin F_5\),
+since \(f_6-f_5=2\). Then \(CF_4\subset F_5\) gives \(F_4\subset U\).
+The debit at grade five with \(U\) gives \(f_4\le3\);
+the original no-duplicate veto makes the quadratic pure nonzero,
+and the grade-three and grade-four invariant-plateau vetoes give
+\(f_3=2,f_4=3\). No measured early pure ranks are extra assumptions.
+
+Delete the raw \(p\) by the true one-coordinate reconstruction
+\(S_*\pi_*=I-e_p\sigma/\sigma_p\). Since \(\sigma E_8=0\),
+actual profiles and their marked paired tests through the degrees
+used here project without interpolation loss; the later raw core
+quotient uses its own paid grade-five correction \(I-D_U\).
+These are strict comparisons, not order-twelve tableaux.
+The true rank-five \(L_5=\operatorname{Ann}(E_6)\) follows
+from \(f_6=7\) and anchored independence of the seven scalar
+classes through degree six. The p-deleted \(E_6\) annihilator is
+exactly \(h_*P_3(C)\), where \(h_*=hS_*\): a retained vector is
+in the space exactly when its \(S_*\) lift kills \(L_5\), and
+\(\sigma S_*=0\). Similarly \(h_*P_2(C)\) kills projected \(E_7\)
+and \(\dim E_7\le15\) by the true rank-four \(L_4\).
+After quotient by the four invariant raw core pivots, there are
+14 positions (seven living, seven raw). Its \(E_6\) annihilator is
+exactly \(\bar hP_3(C)\), and its \(E_7\) is killed by
+\(\bar hP_2(C)\) and has dimension at most 11. This uses that each
+marked row kills \(U\) by clock invariance; neither raw removal
+changes living output coefficients or their paid moments.
+
+From the original exact degree-eleven rule, the hull of the five
+nonendpoint living clocks is orthogonal to \(P_4\) for
+\(X(1-X)dX\), hence the five distinct proper Lobatto nodes.
+The literal terminal axis is in original \(E_6\): its \(L_5\) reads
+are zero since \(h_{19}=\sigma_{19}=0\), the former by strictness
+and terminal clock one, the latter by nonunit pole. Since \(F_6\)
+is wholly raw, its scalar model is uniquely determined by the
+seven living values and is \(XD_5(X)\). Thus after clock normalization
+by the nonzero first visible clock \(z\) the same actual pure
+marker is \(T(c)-e_{19}/z\), \(T(X)=XD_5(zX)\), in both comparisons.
+The earlier four true reflected residuals reduce to \(h_*P_j\)
+after the first deletion. A zero \(h_*\) at any of the last four
+proper living sites would give a degree-four reflected primitive
+using only its at-most-four later living donors, by testing its
+retained axis. The prime-five reflected hull argument applies
+directly: \(D_5\equiv2(X-3)^5\bmod5\), normalized proper
+reflections reduce to one and the terminal to zero; testing
+the donor hull gives nonzero integral (unit beta integral up
+to degree three, leading term after multiplying by five at
+degree four). This establishes the four nonzero scores without
+importing the rank-two or missing-label chart.
+
+Hence projected \(E_6\) surjects on every prefix before the
+second proper living stage \(x_2\): a row in its annihilator
+supported there would have a cubic vanishing at the four
+distinct active proper sites \(x_2,\ldots,x_5\).
+There are enough globally visible nonzero labels for the base
+Hermite detection because every living seed is one. At the
+first bad seed, zero/repeated label, or proper living among the
+first three retained nonorigin rows, all strictly earlier inputs
+of the Hermite family vanish (their supported labels comprise
+at most the first two good nonzero visible labels). Thus all
+pure sixth restrictions through that row read as seeded scalar
+values. A bad label/seed contradicts \(E_6\) surjectivity
+there; a new proper living read has a nonzero pure from the
+free Hermite values, contrary to wholly raw \(F_6\). This
+argument starts before the first living and does not assume a
+calibrated or even extant initial three-row label list. It proves
+the first three retained nonorigin sites are distinct, nonzero
+seeded raws. Prescribing arbitrary last-four proper living values
+by degree-six scalar interpolation and clearing these first
+three raws using the detected sixth pure space forces the
+four remaining raw sites to have nonzero \(\bar h\)-weights and
+distinct numerical labels.
+
+The first six nonorigin retained reads are at original indices
+at most 11: the only earlier deletions are the four core pivots,
+since \(p>11\). Deleting \(p\) first leaves every early pivot
+decision, core interpolation read, and \(\epsilon,\omega\) read
+unchanged relative to projecting the original core directly
+(earliest independence and causal interpolation make this local
+in the prefix). Therefore the already-audited calibration bridge
+applies to the original method with its now **proved** first-two
+seeded distinct condition. It makes the pivots \(2,3,4,6\)
+and the first retained original rows \(5,7\), with \(k\) equal
+to \(r^3(6r^2-15r+10)\). The same normalized two reads and
+subsequent notation apply in the twice-projected comparison.
+There is no remaining seed assumption or use of calibration to
+prove the ingress that supplies it.
+
+**Case split.** With the calibrated labels established, the critical third label \(s=1/2\) excludes every continuation. In the noncritical case, \(d\ne s\) forces a fifth/sixth repeat and excludes it. If \(d=s\), the fourth row is either living, excluded by the repeated-receiver proof, or raw, excluded in the last section. This exhausts the stated chart, not the unrestricted width-19 problem. The branch arguments and exact replays were independently audited.
 
 ## Four distinct initial labels in the noncritical case
 

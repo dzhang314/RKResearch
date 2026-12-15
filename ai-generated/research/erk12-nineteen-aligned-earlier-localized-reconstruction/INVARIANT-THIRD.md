@@ -3,8 +3,9 @@
 Use the notation and hypotheses of the [earlier-localized aligned reconstruction](README.md),
 especially §§4–5. The earlier [zero-weight fifth-space exclusion](README.md#three-living-roots-and-the-actual-raw-correction)
 assumes the third pure space is not contained in the invariant core.
-Here we treat the complementary case. The \(r=3\) cases with seven
-or eight distinct living clocks are excluded below.
+Here we exclude the complementary \(r=3\) case. The proof handles
+seven and eight distinct living clocks; the repeated pair reduces
+to the seven-clock case.
 
 ### Raw head incidence when the third pure room lies in the core
 
@@ -602,3 +603,29 @@ Together with the eight-distinct argument it does not
 address \(r=1,2\), other rank flags, or the unrestricted
 stage bound. It uses the existing exact pencil checks,
 not a Lean certificate.
+
+### Eight living stages with a repeated clock
+
+The ordinary degree-eleven bound leaves exactly seven distinct
+clocks and a unique repeated pair. Its pooled weight is nonzero:
+otherwise six effective clocks remain, at least one of them an
+endpoint. The endpoint factor times the square of the other five
+clock factors then contradicts exact quadrature.
+
+Apply the [same-clock fold of §27](README.md#the-remaining-seven-living-stage-literal-origin-is-impossible).
+Every grade-at-most-five column agrees at the two living positions:
+its pure part vanishes there and its scalar reads have the same
+clock. In a rooted sum of grade at most eleven one factor has that
+property, so the exact transport of all tree weights applies.
+The fold fixes \(F_5,F_3\) pointwise and commutes with \(C\). Thus
+\(U,V,r,F_3\subset U\), and \(B'F_5'=0\) are preserved. The actual
+backward rows transport by \(M^{-1}\); the fold fixes the raw pole
+\(p\) and cannot add support after it. Rows 18 and 19 stay living
+because their clocks differ and the later position of a folded
+pair retains the nonzero pooled weight.
+
+This falls under the seven-distinct proof, with a raw literal
+origin only when clock zero was repeated. No placement claim from
+the noncore argument of §27 is used. Together the cases exclude
+this aligned \(r=3\), \(BF_5=0\), \(F_3\subset U\) branch. Ranks
+\(r=1,2\) and other nineteen-stage charts remain open.

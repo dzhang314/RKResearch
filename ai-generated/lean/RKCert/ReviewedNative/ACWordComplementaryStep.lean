@@ -124,10 +124,11 @@ private theorem forward_image (ho : HasACWordOrder p A b) (pay : h+2 ≤ p) :
     (forwardWordModel A h).map (volterra A) ≤ acWordZeroSpace A (h+2) :=
   Submodule.map_le_iff_le_comap.mpr ((forwardWordModel_le A h).trans (volterra_acWordSpace ho h pay))
 
-/-- Pair two physical two-grade increments. The two losses are charged
-against the same set of zero diagonal sites, only once in total. -/
-theorem HasACWordOrder.complementary_two_grade_step (ho : HasACWordOrder p A b)
-    (ha : A.IsLowerTriangular) (pay : h+ℓ+max h ℓ+2 ≤ p) :
+private theorem complementary_two_grade_step_of_zero_sites (ho : HasACWordOrder p A b)
+    (pay : 2 * max h ℓ + 2 ≤ p)
+    (joint : finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
+      finrank K (reverseWordModel A b ℓ ⊓ annih (volterra A).range :
+        Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card) :
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         (zeroDiagonalSites A Finset.univ).card := by
@@ -139,7 +140,28 @@ theorem HasACWordOrder.complementary_two_grade_step (ho : HasACWordOrder p A b)
   have front_cap := Submodule.finrank_mono (forward_image ho (h:=h) (by omega))
   have rear_cap := Submodule.finrank_mono image
   have loss := Submodule.finrank_mono (inf_le_inf (le_refl (reverseWordModel A b ℓ)) ker)
-  have joint := ho.complementary_zero_sites ha pay
   omega
+
+/-- Pair two physical two-grade increments. The two losses are charged
+against the same set of zero diagonal sites, only once in total. -/
+theorem HasACWordOrder.complementary_two_grade_step (ho : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (pay : h+ℓ+max h ℓ+2 ≤ p) :
+    finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
+      finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
+        (zeroDiagonalSites A Finset.univ).card :=
+  complementary_two_grade_step_of_zero_sites ho (by omega) (ho.complementary_zero_sites ha pay)
+
+/-- A real explicit last live stage at clock one saves one order on the
+paired rank increment when the larger starting grade is reverse. The
+smaller positive grade still pays the ordinary model rank separation. -/
+theorem HasACWordOrder.complementary_two_grade_step_of_terminal_anchor
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
+    (positive : 1 ≤ h) (less : h < ℓ) (pay : h+2*ℓ+1 ≤ p) {t : Fin s}
+    (last : LastActive b t) (diagonal : A t t = 0) (clock : nodes A t = 1) :
+    finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
+      finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
+        (zeroDiagonalSites A Finset.univ).card :=
+  complementary_two_grade_step_of_zero_sites ho (by omega)
+    (ho.complementary_zero_sites_of_terminal_anchor ha less (by omega) last diagonal clock)
 
 end RKResearch.Certified.Graded

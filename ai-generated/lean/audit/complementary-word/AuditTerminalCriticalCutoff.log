@@ -1,0 +1,20 @@
+RKResearch.Certified.Graded.HasACWordOrder.complementary_zero_sites_of_terminal_anchor.{u_1} {K : Type u_1} [Field K]
+  {s h ℓ p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
+  (less : ℓ < h) (pay : 2 * h + ℓ + 1 ≤ p) {t : Fin s} (last : Reverse.LastActive b t) (diagonal : A t t = 0)
+  (clock : nodes A t = 1) :
+  Module.finrank K ↥(forwardWordModel A ℓ ⊓ (volterra A).ker) +
+      Module.finrank K ↥(reverseWordModel A b h ⊓ Reverse.annih (volterra A).range) ≤
+    (zeroDiagonalSites A Finset.univ).card
+RKResearch.Certified.Graded.HasACWordOrder.complementary_two_grade_step_of_terminal_anchor.{u_1} {K : Type u_1}
+  [Field K] {s h ℓ p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : HasACWordOrder p A b)
+  (ha : A.IsLowerTriangular) (positive : 1 ≤ h) (less : h < ℓ) (pay : h + 2 * ℓ + 1 ≤ p) {t : Fin s}
+  (last : Reverse.LastActive b t) (diagonal : A t t = 0) (clock : nodes A t = 1) :
+  Module.finrank K ↥(acWordZeroSpace A h) + Module.finrank K ↥(reverseWordDefect A b ℓ) + h + ℓ + 2 ≤
+    Module.finrank K ↥(acWordZeroSpace A (h + 2)) + Module.finrank K ↥(reverseWordDefect A b (ℓ + 2)) +
+      (zeroDiagonalSites A Finset.univ).card
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_zero_sites_of_terminal_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_two_grade_step_of_terminal_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

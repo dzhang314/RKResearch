@@ -1,0 +1,9 @@
+import RKCert.ReviewedNative.ACWordComplementaryStep
+
+open RKResearch.Certified.Graded
+
+#check HasACWordOrder.complementary_zero_sites_of_terminal_anchor
+#check HasACWordOrder.complementary_two_grade_step_of_terminal_anchor
+
+#print axioms HasACWordOrder.complementary_zero_sites_of_terminal_anchor
+#print axioms HasACWordOrder.complementary_two_grade_step_of_terminal_anchor

@@ -4293,3 +4293,108 @@ two later \(S\)-root factors must divide the affine \(R\);
 the fit of \(S\) may in particular have a repeated root.
 This is a restriction on the residual chart, not an
 unrestricted stage-count result.
+
+### Four active interior clocks suffice regardless of their locations
+
+Keep the eight-distinct living chart of §27. Suppose there is a
+living \(\sigma\)-peer at an interior clock \(\theta\), and three
+other living \(h\)-active, \(\sigma\)-silent interiors. They are
+the three distinct roots of \(S\). The endpoints contribute to
+\(b\odot g\), \(g=S(c)-f\), as do the pole peer and the two quiet
+interiors; the three roots do not.
+
+The last two nonterminal interiors cannot be quiet by the
+degree-four quadrature test above. The last quiet interior
+therefore has at least three living successors and physical index
+at most 16. Since \(p=16\) or \(17\) is raw, it precedes \(p\);
+the living pole peer likewise precedes \(p\) by definition.
+All nonterminal contributors to \(b\odot g\) thus precede \(p\),
+without any ordering of the numerical clocks.
+
+The \(2+2+7\) test of \(h\odot d\) uses the three living roots
+and the \(\sigma\)-peer, wherever they occur. It again shows
+that \(d\) is supported on silent raws, so \(d\in U\) and
+\(r=3\) or \(4\). The trace of the sixth spill on the interior
+sites is the line of \(F\), just as in the four-late-active
+case: the six nonendpoint clocks are distinct, and the six
+\(bP_5\) moments force all nonorigin components of the trace
+of \(G=F(c)-e_{19}/(42b_{19})\) to be nonzero.
+
+The proofs of \(f_p=0\) in the two values of \(r\) use only
+the three distinct living roots and the one living pole peer,
+not their placement. At \(r=4\) use \(f^{\odot2}\in N=V\)
+and the clock-local contrast. At \(r=3\), if \(f_p\ne0\), the
+three supported raws, seven offpole active nonroot raws and
+silent row two exhaust the raw slots. A nonzero restriction
+of \(U\) to the pole is then annihilated by \(h,\sigma\) and
+\(\sigma\odot f\); the \(3+3+5\) test and the two
+\(\sigma\)-moments force the pole pool to vanish, contradicting
+the census. The corrected pole axis lies in \(E_6\), so the
+same pole and offpole corrections express the raw part of
+\(g\) as \(n+\kappa e_p\) with \(n\in U\).
+
+For \(r=4\), use the three forward marks
+\(X,\ X(X-a_1),\ X(X-a_1)(X-a_2)\) on \(g-n\), where
+\(a_1,a_2,a_3\) are its effective interiors in physical order.
+They have no strict-predecessor inputs at the first one, two,
+and three effective interiors, respectively: \(p\) is later
+and all living \(S\)-roots have zero residual. The traces
+through \(F_5,F_6,F_7\) are \(0,F,\operatorname{span}(F,XF)\),
+so the same three cubic conditions in §§12–13 are impossible.
+
+For \(r=3\), use \(R_X\) at the latest nonterminal contributor:
+its literal axis is in \(E_6\) if quiet, or use the corrected
+axis if it is the living pole. The correction costs no read
+because \(R_Qe_p=0\) whenever \(Q(0)=0\). There is no strictly
+later nonterminal contributor. This gives the first reverse
+identity of §17. For the second, the degree-two \(R_Q\)
+annihilates the three \(Y^j g\), \(j\le2\), after their raw
+correction in \(U\), and the three Vandermonde rows give the
+same \(F\)-trace on the reflected effective interiors. For
+the third use the uncorrected \(Cg\in E_4\) against its paid
+degree-three reverse primitive; this is (17.2). If
+\(J[XS](a_1)\) vanished, the cubic calculation in §§12–13
+would again exclude the three conditions. Thus \(J[XS](a_1)\ne0\).
+
+The same two-supported-raw census gives \(U\) spanned by
+\(e_2\) and either a corrected raw axis at \(j,p\) or a
+second silent axis \(e_j\). In the one-supported-raw case
+the extra silent axis is necessary; otherwise \(ACn\in F_3\)
+would vanish at \(a_1\). All other raws are regular and their
+clocks are distinct by the \(h\)-neutral local contrast.
+Before \(p\) the corrected axis has just \(j\) as support.
+Every nonorigin living stage has at least six predecessors:
+its exact grade-five reads give a normalized order-five
+predecessor tableau. Thus the initial five physical rows of
+the §17 calculation are unchanged. Since \(ACn\) reads
+nonzero at \(a_1\), \(U\not\subset F_4\), and the same
+one-mark comparison and first-five calculation give
+\(F_4=\mathbb Kd+fP_1\) and \(j=4\) or \(5\). If \(j=5\)
+is dirty it is a silent axis; the commuting shear transports
+only the paid linear identities, with no assumption about a
+further dirty read at \(p\).
+
+For rows six through eight, the §17 exceptional tests need
+only \(V_i=W_i=0\) at a living row, not that it be effective:
+both columns are pure through grade five. At row six the
+clock-2 formula \(W=-(4+V)/3\) contradicts a living zero
+read, and every other allowed clock gives nonzero \(V\).
+At row seven the clock-2 case does the same, and its repeated
+clock \(s\) gives \(W=-s^3(3s^2-15s+20)/12\ne0\) when
+\(V=0\). A regular raw repetition was already excluded by
+the local contrast. The paid row-eight identity would give
+\(x_8^3(3x_8^2-15x_8+20)=0\) at a living row, impossible
+at a nonzero interior real clock. Therefore those three
+rows are regular raw, and the five regular prefix clocks
+are distinct.
+
+Finally \(C^k(g-n)\), \(k=1,2\), belongs to \(E_5\) and
+has zero advance through \(a_1\) (the raw residual is at
+\(p\), and all earlier living contributions are zero).
+The genuine \(F_6\) error at \(a_1\) fixes the coefficient
+of \(G\); testing the five regular prefix raws gives exactly
+the first-forward determinant and derivative conditions of
+§17. Its existing cubic replay excludes both. This closes
+four active interior clocks in any placement, not the
+branches without a living interior pole peer or with fewer
+than three living roots of \(S\).

@@ -269,3 +269,8 @@ pairing equals the scalar-polynomial test
              0=a\int_0^1 x^k(1-x)Q(1-x)^2\,dx ,
 \]
 a contradiction. This excludes the last case.
+
+For a nonpure zero-weight axis with first receiver exactly twelve,
+the [nine-site analysis](DIRK14-ROW12-PAID-BANK.md) constrains the
+remaining tableau and exhibits exactly where the existing transfers
+stop short of a contradiction.

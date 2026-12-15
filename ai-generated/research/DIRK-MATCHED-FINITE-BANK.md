@@ -225,3 +225,89 @@ grades six also gives a \((6,6)\) scalar witness at order
 sixteen, still with degrees five and six, not two sextics.
 No tableau, numerical pivot, or stage-count conclusion is
 asserted by either witness.
+
+## An exact full-degree scalar (6,6) witness at word order sixteen
+
+**Scope.** This is an algebraic real example for the scalar contact
+moment bank with three paid advances. It is not a DIRK tableau
+or a pair of numerical stage columns. The preceding full-degree \((5,6)\) witness uses the corresponding two-kernel-mode construction.
+
+Put \(\beta=13/2\), \(Q(x)=\mu zR_5(z)\), \(z=x/\mu\), where \(R_5\)
+is the degree-five polynomial orthogonal through degree four for
+\(z(1-z)^\beta dz\). Define
+\[
+ \Lambda_a(A)=B(2,a)^{-1}\int_0^1(1-z)^{a-1}A(\mu z)\,dz .
+\]
+The same direct adjoint integration as in the two-mode witness gives
+a nonzero geometric contact read for \(\Lambda_\beta\), with all
+primitive words through three advances zero.
+Both \(\Lambda_{\beta+1}\) and \(\Lambda_{\beta+2}\) kill every
+descendant through three advances: after adjoint integration their
+densities are \((1-z)^\beta\) times polynomials of degree at most
+three or four, respectively.
+
+The Gram kernel on anchored polynomials of degree at most nine
+against an anchored opposite sextic is spanned by \(K_6,K_7,K_8\),
+where \(K_n=xD_n\) and \(D_n\) is the degree-\(n\) polynomial for
+\(x(1-x)\,dx\) normalized at zero. As before
+\[
+ \Lambda_a(K_n)=\mu F_n^{(a)}(\mu),\qquad
+ F_n^{(a)}(x)=\sum_{j=0}^n(-1)^j\binom nj
+                    \frac{(n+3)_j}{(a+2)_j} x^j .
+\]
+Set \(f_n=F_n^{(\beta+2)}\) and
+\(W_{abc}=\det[(f_n,f'_n,f''_n)]_{n=a,b,c}\).
+Termwise contiguous identities
+\(F_n^{(a)}=F_n^{(a+1)}+x(F_n^{(a+1)})'/(a+2)\)
+show that the determinant for the three functionals on
+\(K_6,K_7,K_8\) is a nonzero factor times \(W_{678}(\mu)\)
+for interior \(\mu\).
+At 0 the three columns are polynomials in the increasing numbers
+\(d_n=n(n+3)\), with leading coefficients
+\(1,-1/(\beta+4),1/((\beta+4)(\beta+5))\), so \(W_{678}(0)<0\).
+At 1 the same leading signs hold after dividing row \(n\) by
+\[
+ f_n(1)=\frac{(\beta+1-n)_n}{(\beta+4)_n},
+\]
+since the first two derivative ratios are
+\(-d_n/\beta,\ d_n(d_n-4)/(\beta(\beta-1))\).
+The signs of \(f_6(1),f_7(1),f_8(1)\) are \(+,+,-\), so
+\(W_{678}(1)>0\). Exact values are \(-8704/1127\) and
+\(113152/1044249809644085625\). Take an interior root \(\mu\).
+
+The two homogeneous columns are independent at any interior
+point. Otherwise the vector \((f_6,f_7,f_8)\) and its derivative
+would be proportional (the vector itself is nonzero).
+Use the exact three-term identity
+\[
+ xf_7=-175 f_8/306+161 f_7/288+7 f_6/544 .
+\]
+The vector is nonzero because \(f_6,f_7\) are coprime
+(their degrees 6 and 7 are preserved modulo 37, where their
+gcd is 1). Differentiating this identity under
+proportionality gives \(f_7=f'_7=0\). This is impossible at an
+interior point of the regular equation
+\[
+ x(1-x)f_7''+(\beta+4-4x)f_7'+70 f_7=0 .
+\]
+The differential equation follows coefficientwise, and a
+double root there would force every derivative to vanish.
+Thus \(\Lambda_\beta+\lambda_1\Lambda_{\beta+1}
++\lambda_2\Lambda_{\beta+2}\) can kill the three Jacobi modes,
+with coefficient one on \(\Lambda_\beta\); it has an anchored
+opposite representative \(H\) of degree at most six.
+
+If \(H\) had degree at most five, the combined functional
+would also kill \(K_5\), forcing \(W_{567}(\mu)=0\).
+But \(W_{678},W_{567}\) have degrees 18 and 15 preserved
+modulo 37 and are coprime there. Their Euclidean degrees
+are \(18,15,14,\ldots,0\). Hence \(H\) has degree exactly six.
+The paid scalar reads are geometric clocks and zero primitive
+reads by construction.
+
+For replay, \(f_n=\sum_{j=0}^n(-1)^j\binom nj(n+3)_j/
+(\tfrac{21}{2})_j\,x^j\). Symbolic multiplication verifies
+the given three-term identity; compute the two Wronskians
+modulo 37 and use Euclid. This check only certifies a real
+polynomial witness, not an order assertion in positive
+characteristic.

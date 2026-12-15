@@ -19,6 +19,9 @@ raw Gram cases. The [shared two-head ingress](research/erk12-nineteen-aligned-ea
 now removes the literal-pair and separate missing-label assumptions
 in the stated living-origin aligned chart, with or without one local
 spill. It reuses the earlier exact determinant and spill proofs.
+The [eleven-anchored-raw result](research/erk12-nineteen-aligned-earlier-localized-reconstruction/ELEVEN-ANCHORED-RAW.md)
+separately covers the stated eight-distinct-living and seven-living
+raw-origin configurations.
 
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior

@@ -307,3 +307,13 @@ Both versions and the [named audit](AuditAnchoredPrefixPencil.lean)
 passed on Lean 4.34.1 and 4.36.0, with identical reported axioms and theorem
 type. This supplies the entrance to the written shifted-chain argument;
 it does not yet verify that argument or change the certified stage count.
+
+### Clock endpoints and the zero-clock part
+
+The [endpoint lemma](../../lean/RKCert/ReviewedNative/Chronological/AnchoredPencilEndpoint.lean)
+shows that the physical clock map surjects onto the local error quotient
+at every cut, given the actual zero anchor and the nonzero divided-power
+scalars. In the first-deficient allocation the joint clock/primitive
+kernel has dimension at most half the block rank.
+Both pins checked the source and [named audit](AuditAnchoredPencilEndpoint.lean).
+This verifies an input to the shifted-chain cofactor count, not that count.

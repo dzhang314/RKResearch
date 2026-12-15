@@ -921,3 +921,208 @@ two roots) has exact values
  \end{pmatrix}.
 \]
 All are nonzero. This exhausts the stated quadratic fit.
+
+## 13. A third clean read for the remaining coprime cubic fit
+
+Keep the \(r=4\), two-raw part of §12, but let \(\varphi\) be
+cubic and coprime to the genuinely affine \(R\). The twelve
+regular clocks are distinct; the five effective clean slots
+are \(0,x,y,z,1\), with \(x,y,z\) in physical order. Normalize
+\(\varphi\) to monic, and put \(P_*=\varphi(X)(X-x)(X-y)(X-z)\).
+The clean hull times \(P_3\) gives orthogonality for \(X(1-X)\);
+\(D_4,D_5,D_6\) span this room in degree at most six. From
+\(D_6=(13/4)(X-1/2)D_5-(5/8)D_4\) it follows that
+\[
+                 P_*\ \propto\ (X-\theta)D_5-\eta D_4 .
+\]
+We exclude \(\eta=0\), and the cubic pencils with integral
+parameters or with \(v(\theta)<0\), \(v(\theta)\le v(\eta)\)
+at an extending 5-adic place. The remaining branch is
+\(v(\eta)<\min(0,v(\theta))\) at every such place.
+
+**Actual read.** Write \(G=F(c)-T/(42b_{19})\), \(F=XD_5\).
+For \(\eta\ne0\), \(F\ne0\) at \(x,y,z\) by coprimality
+of \(D_4,D_5\); this gives \(F_6=V+\mathbb RG\).
+Then \(F_6+CF_6=U+wP_5+\operatorname{span}(G,CG)\) has
+rank nine: the first room has seven dimensions, by the
+twelve living reads and raw core; the last two are
+independent on the clean reads. This is all of \(F_7\)
+by the [grade-seven ledger](../erk12-nineteen-aligned-five-seven-terminal-alias-ranks/README.md#2-actual-reverse-rank-consequences-at-grade-seven).
+Thus its pure trace at \(x,y,z\) is the span of \(F,XF\).
+The genuine grade-six
+\(C(C-xI)(C-yI)(\varphi(c)-f)\) clears all strict
+predecessors at these three slots: the raws and living
+nonzero reads fit and the earlier clean clocks \(0,x,y\)
+are killed. Its advance has model
+\(K(t)=J[X(X-x)(X-y)\varphi](t)\), so \(K/F\) is affine
+on \(x,y,z\). In addition the same paid first two marks
+as in §11 give
+\[
+                    I_1(x)=0,\qquad E(x)/F(x)=E(y)/F(y),
+ \qquad E(t)=I_2(t)-xI_1(t),\quad I_j(t)=J[X^j\varphi](t).
+ \tag{1}
+\]
+The affine test is a third strict read, not just the
+terminal alias \(JF\).
+
+**Common \(D_5\) factor.** If \(\eta=0\), \(\theta\) is
+either clean or a root of \(\varphi\). If clean it cannot
+also be a \(D_5\)-root (that would make \(\varphi=0\)
+there), so \(F(\theta)\ne0\) and \(G\) spans the spill.
+The three fit roots are \(D_5\)-roots. The first test
+forces \(x=\theta\) reducing to zero: a unit \(x\) fails
+by \(5I_1(x)\), and at a divergent \(x\) the \(x^5/5\)
+term dominates. But \(E(y)\) has valuation \(-1\) since
+the fit roots and \(y\) reduce to 3, whereas \(F(y)=0\).
+The undivided second test fails. If \(\theta\) belongs to
+\(\varphi\), then \(\varphi\nmid F\): \(\theta=0\) would
+make the origin ineffective, and a \(D_5\)-root there
+either repeats in \(\varphi\) or is an ineffective clean
+clock. A putative \(G\in V\) would force \(RF=\varphi Q\),
+\(Q\in P_4\), on twelve regular clocks, hence identically,
+contrary to coprimality with \(R\). Thus \(G\) spans the
+spill and vanishes at all three clean nodes, giving exact
+\(I_1(x)=I_2(x)=0\). At integral \(\theta\) the first test
+fails. Otherwise write \(\varphi=(X-\theta)\psi\) with
+\(\bar\psi=(X-3)^2\). The first test forces \(v(\theta)=-1\)
+since \(J[X\psi](x)\) is a unit and \(J[X^2\psi](x)\)
+has valuation \(-1\). Then \(I_2(x)\) has valuation \(-2\),
+also impossible.
+
+### Integral parameters
+
+Use one extending valuation as in §11. Put
+\(\varphi=X^3+aX^2+bX+c\), with bars denoting residues.
+Here \(\bar D_5=2X^5-1\), \(\bar D_4=X^4+(X-1)^4\).
+For integral \(\theta,\eta\) all roots are integral, and
+\(5I_1(x)\) forces \(\bar x=0\), so \(\bar\theta=\bar\eta=T_0\).
+If \(T_0=0\) the other roots reduce to 3, and the singleton
+calculation of §11 gives \(v(x)=1/3,\ v(E(y))=-1,\ v(E(x))>0\);
+the undivided second test fails. For \(T_0\ne0\), every
+nonzero residue root avoids 3 since \(\bar D_4(3)=2\).
+
+If \(T_0\ne-1\), zero is a simple residue root. Thus \(c\)
+is a unit, \(v(x)=1/3,\ v(E(x))\ge2/3\), and (1) forces
+\(v(E(y))>0\). Its only possible nonintegral term at unit
+\(y\) is \((a-x)y^5/5\), hence \(\bar a=0\).
+Writing \(m=\bar y\bar z\), the reduced pencil divided by
+its factor \(X\), in monic form, gives
+\[
+ \bar y+\bar z=T_0,\quad B=\bar b=-T_0-m,\quad
+ D=\bar c=T_0(2-T_0-m),\quad m B-T_0D=2T_0,\quad mD=2(1+T_0).
+\]
+Here \(B\ne0\) (otherwise \(T_0=-1\)). The affine trace
+of \(5K/F\) reduces to \(B t^5/\bar F(t)\) at unit nodes,
+and to zero at \(x\) (the earliest possible degrees of
+\(K\) are 2, with only the fifth coefficient possibly
+of negative valuation). If \(\bar y=\bar z=t\), its exact
+divided difference reduces to the derivative
+\(-B t^4/\bar F(t)\), since \(\bar F'=\bar D_5\) and the
+denominators are units. This is opposite the nonzero
+slope from \(\bar x=0\) to \(t\).
+For distinct residues, the affine trace instead gives
+\(\bar D_5(\bar y)/\bar y^3=\bar D_5(\bar z)/\bar z^3\):
+subtract \(2t^2-t^{-3}\) and cancel their difference
+to get \(2T_0m^3+T_0^2-m=0\).
+
+The coefficient equations give \(A m+N=0\) for
+\(A=T_0(2-T_0^2)\) and
+\(N=-T_0^4+2T_0^3+2T_0^2-2T_0-2\).
+Here \(A\ne0\), since \(T_0^2=2\) gives \(N=2(T_0-1)\).
+After substituting \(m=-N/A\), the first coefficient
+equation gives \(G_0=T_0^6-T_0^4+T_0^3-T_0+2=0\).
+The cubic equation multiplied by \(A^3\), reduced modulo
+\(G_0\), gives \(H_0=2T_0^5+2T_0^3-T_0^2-2T_0+1=0\).
+The Euclidean remainders after \(H_0\) over \(\mathbb F_5\) are
+\[
+ -2T_0^4-T_0^3+T_0^2+T_0+2,\quad T_0^3+2T_0^2+2T_0,\quad
+ 2-T_0^2,\quad -T_0-1,\quad 1 .
+\]
+This excludes distinct residues too.
+
+If \(T_0=-1\), the reduced pencil has two zero roots
+and remaining monic quartic \(Q_0=X^4+X^3+X^2+3X+3\).
+If a fit root reduces to zero, then \(v(x)>1/3\) from
+\(I_1(x)/x^2=0\) with \(v(c)>0\). The second test forces
+\(\bar a=0\), since \(v(E(x))>v(x)\). This requires
+opposite unit roots of \(Q_0\), impossible: its odd
+difference is \(2t(t^2+3)\), and \(Q_0(t)=4\) at \(t^2=2\).
+With three unit fit roots \(v(x)=1/3\). If \(\bar z=0\),
+the second test again forces \(\bar a=0\), then
+\(\bar y=-1\), not a root of \(Q_0\). If \(\bar y=0\),
+factoring \(Q_0=(X-\bar z)\bar\varphi\) gives units
+\(a,b\): \(Q_0(-1)\ne0\), and \(Q_0(t)=3(t+1)\)
+at \(t^2+t+1=0\). Now \(E(x)/F(x)\) has valuation \(1/3\)
+from \(a x^5/5\). If \(v(y)<1/3\), \((a-x)y^4/5\)
+uniquely dominates \(E(y)/y\) below that valuation;
+if \(v(y)>1/3\) all its terms are higher. Thus both
+\(x,y\) have valuation \(1/3\). The polynomial \(K/t\)
+and its divided difference at \(x,y\) are integral:
+its only possibly nonintegral coefficient is the
+fourth, of valuation at least \(-1\), and the divided
+fourth power has valuation at least \(3/3\).
+Since \(F/t=D_5\) is a unit there, the affine slope
+of \(K/F\) is integral. At unit \(z\) however its
+valuation is \(-1\) from \((b-a(x+y)+xy)z^5/5\).
+This contradicts the affine trace.
+
+### One divergent root
+
+Suppose \(v(\theta)<0\), \(v(\theta)\le v(\eta)\).
+The scaled pencil \((1-X/\theta)D_5+(\eta/\theta)D_4\)
+reduces to a degree-five polynomial, so exactly one
+root \(\rho\) is divergent and has valuation \(v(\theta)\).
+Indeed after factoring each divergent factor as
+\((-\rho)(1-X/\rho)\) all the remaining factors are
+integral with nonzero reduction, so the extracted
+scalar is a unit and reduction counts integral roots.
+The two highest terms give the divergent valuation.
+
+With strict \(v(\theta)<v(\eta)\) all five integral
+roots reduce to 3. The shared §11 test forces
+\(\rho\) into \(\varphi\), \(v(\rho)=-1\), \(v(E(x))=-2\),
+and \(v(E(y)-E(x))\ge-2+2s\) for \(s=v(y-x)>0\).
+Set \(\mu=\eta/\theta\), \(\lambda=1/\theta\). On the
+actual roots \(F(t)=-\mu\,tD_4(t)/(1-\lambda t)\).
+The rational factor is a unit and its divided difference
+reduces to \((tD_4)'(3)=2\ne0\). Thus
+\(v(F(y)-F(x))=v(F(x))+s\), giving the same strict
+valuation contradiction as in §11.
+
+In the equal case the residue pencil is \(D_5-\kappa D_4\)
+with \(\kappa=-\overline{\eta/\theta}\ne0\); zero is a
+residue root only at \(\kappa=-1\) and is simple.
+Write \(m=-v(\rho)>0\). If \(\rho\) belongs to
+\(\varphi=(X-\rho)\psi\), \(\psi\) is integral quadratic.
+For a nonunit \(x\), the first test gives \(3v(x)=1-m\)
+from \(I_1(x)/x^2\). Then unit \(y\) gives \(v(E(y))=-m-1\)
+while \(v(E(x))\ge\min(3v(x)-m,5v(x)-m-1)>v(x)-m-1\),
+contrary to (1). If instead \(y\) is the nonunit, the
+bound \(\min(2v(y)-m,5v(y)-m-1)>v(y)-m-1\) gives the
+same contradiction against \(v(E(x))=-m-1\).
+With both units, \(5E/\rho\) reduces to \(-X^5\).
+Equality of the ratios to \(F\) forces the same residue
+by the \(D_4/t^4\) argument of §12. Their exact divided
+difference is zero, but it reduces to the derivative of
+\(-t^5/\bar F\), namely \(t^4/\bar F(t)\ne0\).
+
+If \(\varphi\) is integral, \(x\) cannot be divergent or a
+unit; it is the simple zero residue, so \(\kappa=-1\) and
+\(v(x)=1/3\). The four other integral residues are roots
+of \(X^4+X^3+3X^2+3X+3\), none \(-1\).
+Divergent \(z\) would force \(\bar a=0\) by the second
+test at unit \(y\), then \(\bar y=-1\) by the root sum.
+Thus \(y=\rho\), and \(v(E(y))\ge-6m+1/3\) from (1).
+Cancellation of its leading \(y^6/6\) with
+\((a-x)y^5/5\) requires \(v(a-x)=1-m\). For \(m<1\)
+the same root sum gives \(\bar z=-1\), impossible.
+Hence \(m=1\) and \(a\) is a unit. In
+\(K(t)=I_3(t)-xI_2(t)-yE(t)\), at \(x\) the result has
+valuation at least \(-1/3\), and at \(y\) the \(y^7/7\)
+term uniquely gives \(-7\). At unit \(z\) the term
+\(-yE(z)\) uniquely gives \(-2\). Therefore \(K/F\)
+at \(x,y,z\) has valuations respectively at least
+\(-2/3\), \(-1\), and \(-2\). An affine slope from
+\(x,y\) has valuation zero, and cannot take the last
+value at unit \(z\). This completes the single-root
+exclusion, not the two-divergent case.

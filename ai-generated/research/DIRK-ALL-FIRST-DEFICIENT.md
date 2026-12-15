@@ -1,7 +1,7 @@
 # The first-deficient interval: use the preceding plateau
 
 **Independently audited written proof; not Lean-certified.** Fix
-\(g=k-1\ge3\), \(m=2g^2+5g-1\), \(N=m+1=2k^2+k-3\).
+\(g=k-1\ge2\), \(m=2g^2+5g-1\), \(N=m+1=2k^2+k-3\).
 Work with the [two-slack bank](DIRK-SUPPORTED-TWO-SLACK.md)
 over a field of characteristic zero or greater than \(2m\).
 We exclude the remaining allocation, in which the first central
@@ -11,8 +11,8 @@ The preceding plateau is saturated. After discarding its single
 possible primitive-invisible error, it forces two degrees of growth.
 The final plateau has already spent those two degrees. The only
 escape would be a transfer confined to the discarded error line
-through the earlier plateau. Such a transfer fits a cubic polynomial
-profile, too small to accommodate the independent actual columns.
+through the earlier plateau. The shared scalar transfer proof shows that such a line
+cannot accommodate the independent actual columns.
 
 ## The terminal transfer
 
@@ -35,35 +35,15 @@ exist and the fibers in \(J\) are even. At and after \(b\),
 the primitive detects \(W\), so \(P_i\) is injective on the
 generic pencil kernel \(\ker(T_i-nD_i)\) and at infinity.
 
-There is a nonzero rational transfer with full column rank \(r\),
+The [common entrance](DIRK-TWO-SLACK-TRANSFER.md#common-entrance)
+gives a nonzero rational transfer with full column rank \(r\),
 \[
              P R(n+1)G(n)=T R(n)=n D R(n),                 \tag{1}
 \]
-with \(G\) invertible, normalized so that \(R\) through \(b\)
-is regular and of full rank at infinity. For detail use the
-[shifted chains](DIRK-HIGHER-GAIN.md#an-invertible-rational-transfer)
-with \(t=g-h\ge2\) shifts, taking the first state modulo \(H\).
-After endpoint losses the square determinant has degree at most
-\[
-             \ell+tg-2g+h=m-2g-h(g-1)<m-t .
-\]
-Each actual start \(n=2,\ldots,m-t+1\) supplies a nonzero
-solution. Otherwise the consecutive columns would vanish through
-\(b\), making their clock and primitive advances exact. The last
-two would then start at the same proper clock and demand distinct
-primitive ratios. Thus the decreasing initial-state flag stabilizes
-with dimension \(h+r>h\) by step \(t-1\).
-
-The generic no-predecessor assertion follows by specializing at
-infinity: \(T\ker D\) has rank \(g-h\), also the generic rank on
-the pencil kernel, and meets \(PH\) trivially since both kernel
-vectors vanish through \(b\) and a clock image cannot supply a
-zero-fiber vector. This gives the invertible transfer on the moving
-complement as in the [supported proof](DIRK-SUPPORTED-TWO-SLACK.md).
-The last projection of the generic \(t\)-chain kernel is exactly
-that complement, shifted by \(t\): a stable start has a unique
-continuation and every transition on the complement is invertible.
-No assertion about predecessors at finite parameters is needed.
+with \(G\) invertible. Normalize \(R\) through \(b\) so it
+is regular and full rank at infinity. The generic chain's
+last-state projection is the shifted moving complement,
+as every transition on that complement is invertible.
 
 Every nonzero constant row combination of \(R\) has growth degree
 at least \(-(m-1)\). Indeed the chain has generic nullity \(r\);
@@ -121,7 +101,10 @@ is zero or greater than \(2m\).
 ## Shorten the preceding block
 
 Level \(g-1\) has \(\kappa\) from \((g-1)^2\) to \(g^2-1\)
-and split \((g-1,g-1)\). Let \(A,C\) now denote the physical
+and split \((g-1,g-1)\). At \(g=2\) this is the saturated
+level one, \(\kappa=1\) to \(3\), split \((1,1)\).
+The shortening below then gives a head of length two and
+a block of length two with one arrow. Let \(A,C\) now denote the physical
 prefixes at its start and end, \(K=C\setminus A\).
 The count \(\dim(S\cap E)=d_a\le\kappa_a\) gives
 \(L_a\subset C_{\rm flag}\) and likewise \(L_c\subset C_{\rm flag}\),
@@ -243,7 +226,7 @@ well. In summary \(R\) through \(C\) is either zero
 (\(v=g-1\)) or a multiple of the lost error \(w_C\)
 (\(v=g\)).
 
-## A cubic transfer
+## The earlier error line
 
 There is now a prefix \(F\subseteq\{1,\ldots,b\}\) seeing all
 \(g\) errors with
@@ -261,132 +244,20 @@ the assertions. In either case \(s\ne0\), since otherwise the
 errors would vanish everywhere and no first nonzero row could
 exist.
 
-Extend \(w\) to the full bank. Let \(x,b_*\in W\) be the unique
-lifts of \(X_F w_F,B_F w_F\). Put \(\delta=Xw-x,\ \gamma=Bw-b_*\)
-and \(Z=R-ws\) through \(\ell\). Reading the errors on \(F\) gives
-\[
-                  Z_+G=XZ+\delta s=nBZ+n\gamma s .
-\]
-There is a first nonzero row \(z\) of \(Z\) by row \(b\)
-since \(P_b\) is injective on the generic pencil kernel.
-With \(y,c\) its clock and diagonal, \(\alpha,\beta\) its
-entries of \(\gamma,\delta\), it satisfies
-\[
-        (y-nc)z=(n\alpha-\beta)s,\qquad z_+G=yz+\beta s .
-\]
-If \(y=c=0\) then \(\alpha=\beta=0\), impossible.
-Otherwise \(K_*=y\alpha-c\beta\ne0\), since \(K_*=0\)
-gives \(z_+G=0\) as well. Write
-\(s=S f,\ S=y-nc,\ z=(n\alpha-\beta)f\) for a rational row \(f\).
-Then \(f_+G=g_*(n)f\), with \(g_*=nK_*/((n+1)\alpha-\beta)\).
-Invertibility of \(G_0\) forces \(\alpha\ne0\) by comparing growth,
-so \(g_*=\tau n/(n+d)\) with \(\tau\ne0\).
+The [first-deficient numerator argument](DIRK-TWO-SLACK-TRANSFER.md#discharging-the-numerator-hypothesis)
+uses the first nonzero adjusted row to reduce this rational
+transfer to a scalar line with numerator dividing \(n\).
+The full \(J\) has already supplied its two-degree gap, so
+the [same sample obstruction](DIRK-TWO-SLACK-TRANSFER.md#the-shared-scalar-obstruction)
+applies. There is no further cubic classification.
 
-Every row of \(Z\) is a polynomial multiple of \(f\). Indeed,
-if earlier multipliers have degree at most \(j\ge1\), a later
-row with its own clock \(y\), diagonal \(c\) and correction
-\(\beta=\delta_i\) has primitive formula
-\[
-   (y-nc)Z_i=(nQ-\beta S)f,\qquad \deg Q\le j ,
-\]
-where \(Q\) uses the earlier \(Z\) multipliers and \(\gamma_i S\).
-For \(y-nc\ne0\) its rational multiplier \(L\) satisfies
-\[
-           \tau n L(n+1)=(n+d)(yL(n)+\beta S(n)).             \tag{4}
-\]
-Substitute \(L=(nQ-\beta S)/(y-nc)\), cancel \(n\) and clear
-both denominators to get
-\[
- \tau((n+1)Q(n+1)-\beta S(n+1))(y-nc)
-        =(n+d)(yQ(n)-c\beta S(n))(y-(n+1)c).                  \tag{5}
-\]
-If \(c\ne0\), evaluation at \(n=y/c-1\) forces the numerator
-of \(L\) to vanish at \(y/c\). If \(y=c=0\), the primitive
-requires \(\beta S(0)=0\), and the shift gives directly
-\[
-               L(n)=\frac{\beta S(n-1)(n-1+d)}{\tau(n-1)} ,    \tag{6}
-\]
-again polynomial. Thus the maximum degree increases by at most
-one per row. A new degree \(D\ge3\) forces \(y=\tau\) and \(d=D\)
-by the top two coefficients of (4). Degrees three and four
-cannot both occur. All rows of \(R\) are therefore polynomial
-multiples of \(f\) of degree at most three.
-
-It follows that \(r=1\); write \(R=\mathbf r(n) f\) for the
-polynomial column \(\mathbf r\). Its entries through \(b\)
-span both independent affine polynomials \(S,n\alpha-\beta\),
-so it is primitive there. The terminal block adds exactly two
-degrees above the maximum through \(b\); hence that maximum is
-one, the final degree is three and \(d=3\).
-
-## Six aligned edges suffice
-
-Let \(\nu\) count actual \(t\)-chain starts of nullity greater
-than one. Keep all constant shift rows in independent maximal
-minors. Their cofactors use \(\ell+tg-h-1\) primitive rows,
-losing \(g-h-1=t-1\) degrees at each endpoint, exactly as in
-the [supported count](DIRK-SUPPORTED-TWO-SLACK.md#the-linear-multiplier-cannot-cover-the-path).
-All have the common factors corresponding to the \(\nu\) exceptional
-starts. After removing those and the zero factors, the last state
-of the cofactor vector is a nonzero polynomial multiple of
-\(\mathbf r(n+t)\), since the latter is primitive. Thus
-\[
-       3+\nu\le \ell+t(g-2)-h+1=m-2g-h(g-1)+1 .              \tag{7}
-\]
-In particular there is a good start. At any good start the actual
-chain is a nonzero scalar multiple of the one built from
-\(\mathbf r\) and \(g_*\): the ratios \(\tau n/(n+3)\) are
-finite and nonzero at every sampled step, and the last state
-is nonzero by the affine pair. Only the initial state is
-projected modulo \(H\).
-
-Retain the **last \(t-1\) edges** of every good chain. Both
-states of each retained edge are then unprojected, and the
-preceding state is known through \(F\), even if projected
-modulo \(H\). Each successive distinct start adds at least
-one edge to the union. Thus at least
-\[
-      (m-t-\nu)+(t-2)=m-\nu-2\ge 2g+h(g-1)\ge6
-\]
-edges remain. On them write the prefix columns at parameter
-\(n\) as \(a_n\mathbf r(n)\), with \(a_n\ne0\) and
-\(a_{n+1}/a_n=g_*(n)\). The scalars are unique by the affine
-pair. Each predecessor through \(F\) has the corresponding
-value \(a_n w_F S(n-1)/g_*(n-1)\).
-
-Continue the polynomial column to the remaining physical rows,
-requiring the actual column on every retained vertex to equal
-\(a_n\mathbf r(n)\). At each row subtract \(w_i S(n)\) from
-the actual entry divided by \(a_n\). Its adjusted value satisfies
-the same primitive formula \((y-nc)L=nQ-\beta S\) on the two
-endpoints and shift equation (4) on each edge, by the readings
-through \(F\) and the already continued earlier rows.
-
-If \(y-nc\ne0\) as a polynomial, clearing the two primitive
-readings in (4) gives (5) at the retained starts without dividing
-by either primitive factor. Only \(n\) was canceled. Both sides
-have degree at most five, so six distinct starts make the
-identity exact. As above \(L\) is polynomial of degree at most
-three, since degree four would require \(d=4\).
-The actual values coincide with \(L\) at both endpoints: the
-two adjacent primitive factors cannot both vanish and the
-clock propagates agreement either way when \(y\ne0\).
-When \(y=0,\ c\ne0\), both factors are nonzero at the samples.
-If \(y=c=0\), the polynomial \(nQ-\beta S\) of degree at most
-four vanishes identically, so (6) applies. It gives both endpoints:
-the second by the clock on the edge, and the first by the
-preceding clock step, using only its known predecessor through
-\(F\), since the clock of this row is zero.
-
-Consequently at least seven independent physical columns lie
-in the coefficient span of a cubic, of dimension at most four.
-This contradiction closes the first-deficient allocation.
+[Earlier expanded proof](https://github.com/dzhang314/RKResearch/blob/0fb4f1030ad4203bb286282fedb5dfc6b2157e37/ai-generated/research/DIRK-ALL-FIRST-DEFICIENT.md).
 
 ## Consequence for the uniform stage count
 
 The two-slack continuation covers the other allocations at the same
-threshold. Together with the grade-eighteen result for the third gain,
-this gives \(d_1=3\), \(d_2=6\), and \(d_k=2k^2+k-3\) for every \(k\ge3\)
+threshold. The same argument includes the grade-eighteen
+entrance for the third gain. This gives \(d_1=3\), \(d_2=6\), and \(d_k=2k^2+k-3\) for every \(k\ge3\)
 in the [balanced count](DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends).
 For each improved layer \(k\ge5\), the new count adds one stage at order
 \(2d_k\) and two at every higher order. In particular:

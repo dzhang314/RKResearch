@@ -58,8 +58,9 @@ pins. The generated modules are reproducible, not stored twice.
 The [29-stage ERK13 certificate](erk13/README.md) checks exact order
 thirteen with the same packet theorem. The [32-stage ERK14 certificate](erk14/README.md)
 reuses it with one next-order witness. The [38-stage ERK15 certificate](erk15/README.md)
-adds module-level batching for the larger graft calculations. All
-four instances use the [same generator](packet/generate.py), which
+adds module-level batching for the larger graft calculations. The
+[44-stage ERK16 certificate](erk16/README.md) reuses that batching
+with finer partitions for the larger literals. All five instances use the [same generator](packet/generate.py), which
 writes final Lean modules without intermediate JSON or rewriting
 passes.
 
@@ -82,7 +83,7 @@ set -eu
 repo=$(git rev-parse --show-toplevel)
 audit="$repo/ai-generated/lean/audit/augmented-order"
 work=$(mktemp -d)
-for p in 11 13 14 15; do
+for p in 11 13 14 15 16; do
   mkdir "$work/$p"
   (
     cd "$work/$p"
@@ -94,8 +95,10 @@ done
 
 ## Lean overlay
 
-For order 15, use the [guarded replay](erk15/README.md) rather than
-adding its large packet to this temporary overlay.
+For orders [15](erk15/README.md) and [16](erk16/README.md), use the
+guarded replays rather than adding their large packets to this temporary
+overlay. Give each replay an isolated base build and do not run a Lake
+build or mutate dependencies in that base until the replay finishes.
 
 The import root of each packet is `core/`, not `core/RKCert/`.
 For a targeted build on the checked-in pin, continue in Bash.

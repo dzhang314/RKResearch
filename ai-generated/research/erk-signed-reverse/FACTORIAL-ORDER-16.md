@@ -38,4 +38,6 @@ tableaux by [exact graded spans](AUGMENTED-SPANS.md), independently of
 the construction. For each tableau the normalized tall and bushy
 order-17 defects have coprime numerators, so checking them also
 establishes exact order over the stated coefficient domains.
-The checks are exact arithmetic, not Lean certificates.
+This Python replay uses exact arithmetic. The 44-stage construction
+also has a [Lean certificate](../../lean/audit/augmented-order/erk16/README.md);
+that certificate does not cover the 43-stage pair.

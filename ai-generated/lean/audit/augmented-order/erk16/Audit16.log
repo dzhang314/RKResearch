@@ -1,0 +1,11 @@
+@exists_44 : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R],
+  IsUnit ↑(Nat.factorial 16) →
+    ∃ A b, (∀ (i j : Fin 44), i ≤ j → A i j = 0) ∧ RKResearch.HasOrder 16 A b ∧ ¬RKResearch.HasOrder 17 A b
+'RKResearch.Certified.Graded.AugmentedOrder.OrderSixteen.exists_44' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@noOrderNext : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R] (f : ℤ →+* R) {A : Matrix (Fin 44) (Fin 44) R}
+  {b : Fin 44 → R}, Matrix.map B ⇑f = f D • A → ⇑f ∘ bD = f D • b → IsUnit (f D) → ¬RKResearch.HasOrder 17 A b
+'RKResearch.Certified.Graded.AugmentedOrder.OrderSixteen.noOrderNext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -9,10 +9,22 @@ from math import factorial, lcm
 from pathlib import Path
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 
 REF = "bcd8fc0d5f518415ccec11e7f5e0e7feaa4a5a4a"
 DIRECTORY = "ai-generated/research/erk-signed-reverse"
+PROJECTED_SOURCES = {
+    "projected_middle.py": "e34f7de0ff099fa78781e7cda6ebccffb149059b51ea29b7bec53e6830cfa8ba",
+    "construct.py": "74ee0b15daa00996a506ecb2c1fc09a5ebc979e35f26c74eed368b1104dc21c7",
+    "weighted_middle.py": "54e072af8ad1a3c254f627e1871ea9db0d44bee41857e57660f267ebd74788ec",
+    "order-15-factorial-39/build.py": "bdd93b67d9183a19cea23fba8849db6378f05283c36bae21431de08e2322dd78",
+    "order-17-factorial-51/design17.py": "05f7ee6518502021b05cbbd27667029ac27b27b6f6db42bab8ef14bfbe78540e",
+    "order-15-factorial-39/receipt_arithmetic.py": "dcb3eb22588bb60e3252c0e33d3566d5d06407dc6c54679b03079c186e839c26",
+    "order-12-factorial-25/receipt_arithmetic.py": "d01c8df19abe1deba54160afc9f63ea0d997af97f4901607d450db7f4b959f16",
+}
 DIGESTS = {
+    **PROJECTED_SOURCES,
+    "verify_projected_pair.py": "babfee2f89e4e5e7611310506bb9cd5a61c30bef5ff0dc9e8fd1a982f26b79aa",
     "augmented_span.py": "3f6d029f7b2dcb0ccca1330529c01ea45f9b7c1c605b928254822f6fc08e5ecf",
     "tableau-11-weighted.json": "5e674b8cff3abc9d9a20f59a080be13665f8bddd3d58774949dc059cc993cce6",
     "witness-11-weighted.json": "cab0e5c0c9cd3022babc72f26894565ca0f651f86d280ad67a221f1c287079fa",
@@ -26,7 +38,7 @@ DIGESTS = {
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("repo", type=Path)
-parser.add_argument("order", type=int, choices=(11, 13, 14, 15))
+parser.add_argument("order", type=int, choices=(11, 13, 14, 15, 16))
 args = parser.parse_args()
 if not __debug__:
     parser.error("generation requires Python assertions")
@@ -44,6 +56,7 @@ else:
         13: (29, "Thirteen", "fourteen", 8),
         14: (32, "Fourteen", "fifteen", 5),
         15: (38, "Fifteen", "sixteen", 3),
+        16: (44, "Sixteen", "seventeen", 2),
     }[p]
     tag = f"{p}-factorial-{s}"
     stem = f"order-{tag}/"
@@ -63,10 +76,39 @@ def pinned(filename):
     return data
 
 
-engine = {}
-exec(compile(pinned("augmented_span.py"), "augmented_span.py", "exec"), engine)
-tableau = json.loads(pinned(f"{stem}tableau-{tag}.json"))
-witnesses = json.loads(pinned(f"{stem}witness-{tag}.json"))
+def archived(filename):
+    scope = {"__file__": filename, "__name__": Path(filename).stem}
+    exec(compile(pinned(filename), filename, "exec"), scope)
+    return scope
+
+
+def projected_sixteen():
+    """Reconstruct the uniform (not paired) grid from the pinned sources only."""
+    receipt = archived("verify_projected_pair.py")
+    denominator, digest = receipt["UNIFORM"][16]
+    with TemporaryDirectory() as tmp:
+        for filename in PROJECTED_SOURCES:
+            path = Path(tmp) / filename
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(pinned(filename))
+        raw = subprocess.check_output([sys.executable, "-ISB", "projected_middle.py", "16"], cwd=tmp)
+    if sha256(raw).hexdigest() != digest:
+        raise ValueError("unexpected uniform order-16 tableau")
+    literal = json.loads(raw)
+    assert literal["coefficient_common_denominator"] == str(denominator)
+    tall = []
+    for _ in range(16):
+        tall = [tall]
+    t, b = receipt["DEFECTS_17"][0]
+    return literal, [(tall, t), ([[]]*16, b)]
+
+
+engine = archived("augmented_span.py")
+if p == 16:
+    tableau, witnesses = projected_sixteen()
+else:
+    tableau = json.loads(pinned(f"{stem}tableau-{tag}.json"))
+    witnesses = json.loads(pinned(f"{stem}witness-{tag}.json"))
 A = [list(map(Fraction, r)) for r in tableau["A"]]
 weights = list(map(Fraction, tableau["b"]))
 assert len(A) == len(weights) == s and all(len(r) == i for i, r in enumerate(A))
@@ -134,14 +176,14 @@ def groups(starts):
     return enumerate((range(a, b) for a, b in pairwise(starts + (p+1,))), 1)
 
 
-def source_bands(parts, budget):
+def source_bands(parts, budget, max_parts=None):
     """Keep complete declarations together, with a deterministic UTF-8 size budget."""
     band, total = [], 0
     for part in parts:
         size = len(part.encode())
         if size > budget:
             raise ValueError(f"single static declaration group exceeds {budget} source bytes")
-        if total + size > budget:
+        if total + size > budget or len(band) == max_parts:
             yield "".join(band)
             band, total = [], 0
         band.append(part)
@@ -154,11 +196,11 @@ def cases(label):
     return "".join(f"  | {n} => {label}{n}\n" for n in grades) + f"  | _ => {label}1"
 
 
-def row_providers(label, items):
+def row_providers(label, items, parent="Data"):
     """Split even a single large grade, with no Array.append in kernel checks."""
     header = f"""module
 
-{imports(prefix+"Data")}
+{imports(prefix+parent)}
 @[expose] public section
 
 namespace {ns}
@@ -167,12 +209,26 @@ noncomputable section
 """
     end = f"end\nend {ns}\n"
     parts = (f"\ndef {key} : PackedRow := {pack(v)}\n" for key, v in items)
-    budget = 88_000 - len((header + end).encode())
-    for part, body in enumerate(source_bands(parts, budget), 1):
+    # Small entries can cost more artifact bytes per source byte than huge
+    # decimal literals. At order sixteen cap the count as well as the text.
+    limit, count = (80_000, 44) if p >= 16 else (88_000, None)
+    budget = limit - len((header + end).encode())
+    for part, body in enumerate(source_bands(parts, budget, count), 1):
         yield f"{label}{part}", header + body + end
 
 
 def data_modules():
+    entries = []
+
+    def literal_rows(label, vectors):
+        if p < 16:
+            return array(vectors)
+        names = []
+        for j, v in enumerate(vectors):
+            names.append(f"{label}_{j}")
+            entries.append((names[-1], v))
+        return "#[" + ", ".join(names) + "]"
+
     if block:
         comment = "Each short block of entries is stored as signed digits in one natural number."
         packed_type, var, idx = "Array (ℕ × ℕ)", "w", f"(i % {block})"
@@ -200,8 +256,9 @@ def read (x : PackedRow) (i : ℕ) : ℤ :=
   if c < base / 2 then c else (c : ℤ) - base
 
 def D : ℤ := {D}
-
-def rawB : Array PackedRow := {array([r.get(i, 0) for i in range(s)] for r in dense)}
+"""
+    body = f"""
+def rawB : Array PackedRow := {literal_rows('matrixRow', [[r.get(i, 0) for i in range(s)] for r in dense])}
 
 def B (i j : Fin {s}) : ℤ := if j < i then read rawB[i.val]! j.val else 0
 """
@@ -211,8 +268,8 @@ def rawb : PackedRow := {pack(b)}
 def bD (i : Fin {s}) : ℤ := read rawb i.val
 """
     if p < 15:
-        data += output
-    data += f"""
+        body += output
+    body += f"""
 def makeCol (v : PackedRow) : ICol {s} :=
   (fun i => read v i.val, read v {s})
 
@@ -220,7 +277,7 @@ def packet1 : IntegerPacket {s} :=
   ⟨1, 1, fun _ => 0, fun _ => 1⟩
 """
     bundles = [f"""
-def rows{n} : Array PackedRow := {array(rows[n])}
+def rows{n} : Array PackedRow := {literal_rows(f'packetRow{n}', rows[n])}
 
 def pivot{n} : Array (Fin {k}) := #{pivots[n]}
 
@@ -230,8 +287,18 @@ def packet{n} : IntegerPacket {s} :=
     dispatch = f"\ndef packets : ℕ → IntegerPacket {s}\n{cases('packet')}\n"
     if p >= 15:
         dispatch = output + dispatch
-    if p < 14:
-        # Preserve the archived single-module layout byte for byte.
+    if p >= 16:
+        # A single order-nine grade already overflows the static source
+        # budget. Reuse row providers for both the matrix and all packets.
+        yield "DataBase", data + end
+        parents = []
+        for label, source in row_providers("DataRows", entries, "DataBase"):
+            parents.append(prefix + label)
+            yield label, source
+        data = f"module\n\n{imports(*parents)}\n{header}{start}"
+    data += body
+    if p < 14 or p >= 16:
+        # At 11/13 these arrays are literals; at 16 they refer to named rows.
         yield "Data", data + "".join(bundles) + dispatch + end
     else:
         # Keep the raw tableau and the packet literals in separate artifacts.
@@ -283,7 +350,7 @@ def transforms (n : ℕ) (j : Fin (packets n).rank) : ICol {s} :=
     yield "Transforms", text + end
 
 
-# Bound the number of inner summands in one order-fifteen kernel reduction.
+# Bound the number of inner summands in one split branch or closure reduction.
 # This is a work proxy, not a bound on Lean's memory or heartbeat consumption.
 TERM_BUDGET = 4096
 
@@ -451,6 +518,8 @@ def work_bands(parts, limit):
 def split_checks():
     yield "CheckIndex", check_module(
         index.replace("private def batchIndex", "@[expose] def batchIndex"), "Transforms")
+    meta_cap, branch_cap, closure_cap = ((12_000, 16_000, 21_000) if p >= 16
+                                         else (16_000, 18_000, 26_000))
 
     # Closure jobs need only the pivot and coverage lemmas, not branch checks.
     meta, deps = [], []
@@ -458,7 +527,7 @@ def split_checks():
         r = len(rows[n])
         # One balance dot product, rank-squared pivots and one index cover.
         meta.append((r*(s+r)+k*k, invariants(n, "")))
-    for i, band in enumerate(work_bands(meta, 16_000), 1):
+    for i, band in enumerate(work_bands(meta, meta_cap), 1):
         label = f"CheckMeta{i}"
         deps.append(label)
         yield label, check_module(band, "Transforms")
@@ -474,7 +543,7 @@ def split_checks():
             covers[n] = cover
     branch_deps = []
     by_grade = {n: [] for n in grades}
-    for i, band in enumerate(work_bands(pieces, 18_000), 1):
+    for i, band in enumerate(work_bands(pieces, branch_cap), 1):
         label = f"CheckBranch{i}"
         if any(f"theorem branch{n}_ok" in band for n in grades if n not in covers):
             branch_deps.append(label)
@@ -497,7 +566,7 @@ def split_checks():
         r = len(rows[n])
         parts = [(len(rows[a])*len(rows[n-a])*r*(k-r), closure_check(a, n-a))
                  for a in range(1, n)]
-        for i, band in enumerate(work_bands(parts, 26_000), 1):
+        for i, band in enumerate(work_bands(parts, closure_cap), 1):
             label = f"CheckClosure{n}_{i}"
             for a in range(1, n):
                 if f"theorem closure{a}_{n-a}_ok" in band:
@@ -659,9 +728,11 @@ def witness_modules():
         for label, source in row_providers("WitnessRows", items):
             deps.append(prefix + label)
             yield label, source
-    text = f"""module
 
-{imports(*deps)}
+    def header(parents):
+        return f"""module
+
+{imports(*parents)}
 @[expose] public section
 
 open RKResearch FiniteRootedTree
@@ -671,24 +742,32 @@ namespace {ns}
 
 {options}
 noncomputable section
+"""
+    # At order sixteen reference earlier subtrees across batches. Each
+    # artifact checks at most eight grafts; the numeric checks stay private.
+    local = "" if p >= 16 else "private "
+    text = header(deps) + f"""
+{local}def t0 := FiniteRootedTree.leaf
+{local}def v0 : ICol {s} := 1
 
-private def t0 := FiniteRootedTree.leaf
-private def v0 : ICol {s} := 1
-
-private theorem col0 : column B D t0 = v0 := column_leaf B D
+{local}theorem col0 : column B D t0 = v0 := column_leaf B D
 """
     for i, (_, v, h, j) in enumerate(bank[1:], 1):
+        if p >= 16 and i > 1 and (i-1) % 8 == 0:
+            label = f"WitnessSteps{(i-1)//8}"
+            yield label, text + f"\nend\nend {ns}\n"
+            text = header([prefix + label])
         m = bank[j][0]
         simp = ", ".join(sorted({f"col{h}", f"col{j}"}))
         text += f"""
-private def t{i} := t{h} ◂ t{j}
-private def v{i} : ICol {s} := makeCol {pack(v) if p < 15 else f"witnessRow{i}"}
+{local}def t{i} := t{h} ◂ t{j}
+{local}def v{i} : ICol {s} := makeCol {pack(v) if p < 15 else f"witnessRow{i}"}
 
 private theorem arithmetic{i} : ∀ k : Fin {k},
     entry k (graft B D {m} v{h} v{j}) = entry k v{i} := by
   decide +kernel
 
-private theorem col{i} : column B D t{i} = v{i} := by
+{local}theorem col{i} : column B D t{i} = v{i} := by
   calc
     column B D t{i} = graft B D t{j}.order (column B D t{h}) (column B D t{j}) :=
       column_join B D t{h} t{j}

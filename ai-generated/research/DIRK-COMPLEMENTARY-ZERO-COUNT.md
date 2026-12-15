@@ -431,6 +431,34 @@ at \(Z=3\) without taking a product of reverse rows. The only
 remaining anchor is the physical terminal, and its clock one
 must occur at the additional explicit stage.
 
+**Rank on the three-zero face (written).** Let \(z=\dim\ker K\).
+At the live explicit terminal, \(K\mathbf e_s=0\), but
+\(\mathbf e_s\notin E_4^+\). If it had scalar model \(P\), tests against
+\((1-x)^d\) for \(1\le d\le5\) would give zero, since \(c_s=1\).
+In powers of \(1-x\) these five shifted Hilbert moments have matrix
+\((1/(i+j+2))_{0\le i,j\le4}\), nonsingular over every admissible
+field. Thus \(P=0\), contradicting the degree-zero read \(b_s\ne0\).
+Consequently \(\nu_4^+\le z-1\) and \(\nu_4^-\le z\). The earlier
+sum \(\nu_4^++\nu_4^-\ge4\) forces \(z\ge3\), and the fifteen
+nonzero diagonal pivots give \(z\le3\). Hence \(\operatorname{rank}K=15\).
+
+For a contiguous principal block, split the index order into the
+preceding, selected and following intervals. Maximal minors of the
+three diagonal blocks stack to a triangular block minor, so their ranks
+sum to at most 15. Each rank is at least its nonzero-diagonal count,
+and those counts sum to 15. Each block therefore attains exactly its
+count, as does its square (squaring preserves the count and cannot
+raise rank). Lower triangularity makes the principal block of \(K^2\)
+on a contiguous interval the square of the corresponding block of
+\(K\). In particular every cut has square-rank sum 15, hence
+\(z_{\square}=Z=3\). Globally and on each interval, eliminating the
+nonzero diagonal positions leaves a zero Schur complement.
+
+For example, if the latest nonzero strict terminal tap is \(a_{sj}\)
+and \(a_{jj}=0\), then \(c_j=1\). Indeed \(K_{sj}=a_{sj}(1-c_j)\)
+and \(K_{sk}=0\) for \(k>j\), so a nonzero \(K_{sj}\) would extend
+the live diagonal minor on \([j,s]\) by row \(s\) and column \(j\).
+
 **Location of the earlier clock-one stage (written).** The same
 support cut gives \(6\le i\le12\) over every admissible field.
 At least five distinct non-one clocks lie strictly between \(i\) and stage 18. This locates the
@@ -538,6 +566,12 @@ If \(i,j\) are the other two exceptional positions, then
 \((c_i-1)(c_j-1)\) lies in the radical. The field argument gives
 at least one clock-one position in each residue field, not a fixed
 choice of \(i\) or \(j\) over a general ring.
+
+The principal block on unit diagonal positions is invertible over
+the ring, so Schur elimination there commutes with every reduction.
+The resulting Schur complement (also on each contiguous interval)
+lies entrywise in the Jacobson radical. It vanishes when the radical
+is zero.
 
 ### A cap on endpoint-tail clocks pays the same critical pair
 

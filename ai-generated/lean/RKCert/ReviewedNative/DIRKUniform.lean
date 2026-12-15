@@ -2,17 +2,16 @@ module
 
 public import RKCert.ReviewedNative.DIRKOrderSix
 public import RKCert.ReviewedNative.DIRKReverseGrowth
+import RKCert.ReviewedNative.ACWordDIRKUniform
 
 public section
 
 /-! # Uniform lower bound for lower triangular Runge–Kutta tableaux
 
-The full-rank argument uses only the reviewed tree spaces, their paid
-annihilators and the actual physical first and last live coordinates. In
-particular it does not replace the tableau by a trimmed one, or require
-distinct nodes, nonzero diagonal entries, positive weights or characteristic
-zero. The result gives the existing uniform DIRK lower bound directly for the
-human tree-order predicate; it does not assert existence at the bound.
+The uniform bound is the specialization of the A,C word theorem to
+ordinary tree order. The parameterized reverse and terminal budgets
+retain the dimension of the actual rooted tree space for stronger
+clients. No tableau trimming or extra coefficient hypothesis is needed.
 -/
 namespace RKResearch.Certified.Graded.Reverse
 open RKResearch Module
@@ -74,29 +73,14 @@ theorem dirk_terminal_rank_budget (ha : A.IsLowerTriangular) (ho : HasOrder p A 
   have grow := dirk_primitiveBack_rank_gain ha ho (r:=1) (by decide) hn (by omega)
   omega
 
-/-- Two-ended physical count, with the one boundary refund paid by C(2),
-one of the first two backward rows, or the last live coordinate itself. -/
+/-- The optimized word count dominates this bound at every paid pair
+of forward and backward grades. -/
 theorem dirk_two_ended_stage_count (ha : A.IsLowerTriangular) (ho : HasOrder p A b)
     {q n : ℕ} (hq : 2 ≤ q) (hn : 1 ≤ n) (pay : q+n+2 ≤ p) (mid : 2*q+1 ≤ p) :
     2*q+n-1 ≤ s := by
-  have fr := dirk_forward_zeroSpace_rank_floor ha ho hq (by omega)
-  have tr := treeSpace_rank_eq_of_separation ho (q:=q) (by omega) (coeff_separated ho mid)
-  have raw := dirk_reverse_rank_budget ha ho hn pay
-  by_cases fc : monomialStageDefect A 1 = 0
-  · by_cases rb : finrank K (primitiveBack A b 1) = 0
-    · obtain ⟨h₁,h₂⟩ := dirk_primitiveBack_one_zero rb
-      cases s with
-      | zero =>
-        obtain ⟨t,_⟩ := exists_lastActive ho (by omega)
-        exact Fin.elim0 t
-      | succ s =>
-        have hr := dirk_first_row_of_zero_quadratic ha
-          (show monomialStageDefect A 1 0 = 0 from congrFun fc 0)
-        have terminal := dirk_terminal_rank_budget ha ho hn pay mid hr h₁ h₂
-        omega
-    · omega
-  · have extra := fr.2 fc
-    omega
+  have word : HasACWordOrder p A b := fun t _ ht => ho t ht
+  have floor := word.dirk_uniform_stages_field ha (by omega)
+  omega
 
 end RKResearch.Certified.Graded.Reverse
 
@@ -106,10 +90,9 @@ namespace RKResearch
 theorem HasOrder.dirk_uniform_stages_field {K : Type*} [Field K] {p s : ℕ}
     {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
     (h : HasOrder p A b) (ha : A.IsLowerTriangular) (hp : 6 ≤ p) :
-    p+(p-1)/2-3 ≤ s := by
-  have count := Certified.Graded.Reverse.dirk_two_ended_stage_count ha h
-    (q:=(p-1)/2) (n:=p-(p-1)/2-2) (by omega) (by omega) (by omega) (by omega)
-  omega
+    p+(p-1)/2-3 ≤ s :=
+  Certified.Graded.HasACWordOrder.dirk_uniform_stages_field
+    (fun t _ ht => h t ht) ha (Nat.le_trans (by decide : 5 ≤ 6) hp)
 
 /-- Over every nontrivial commutative ring, a lower triangular tableau
 satisfying the human rooted-tree conditions needs at least
@@ -118,8 +101,8 @@ theorem HasOrder.dirk_uniform_stages {R : Type*} [CommRing R] [Nontrivial R] {p 
     {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
     (h : HasOrder p A b) (ha : A.IsLowerTriangular) (hp : 6 ≤ p) :
     p+(p-1)/2-3 ≤ s :=
-  h.lower_triangular_of_all_fields ha
-    (fun _ _ _ _ ht h' => h'.dirk_uniform_stages_field ht hp)
+  Certified.Graded.HasACWordOrder.dirk_uniform_stages
+    (fun t _ ht => h t ht) ha (Nat.le_trans (by decide : 5 ≤ 6) hp)
 
 theorem HasOrder.dirk_order_seven_stages {R : Type*} [CommRing R] [Nontrivial R] {s : ℕ}
     {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}

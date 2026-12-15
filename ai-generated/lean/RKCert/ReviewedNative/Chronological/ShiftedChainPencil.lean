@@ -133,6 +133,90 @@ theorem shiftedChainPencil_constant_onto (a : K)
   · change G (r 0) k+a*0 = z (.inr k)
     simp only [head,hu,mul_zero,add_zero]
 
+omit [Fintype ι] in
+private theorem stateRead_single_basis (l : Fin (t+1)) (j : Fin (t+1) × ι) :
+    stateRead l (Pi.single j (1:K)) = if l = j.1 then Pi.single j.2 1 else 0 := by
+  rcases j with ⟨j,s⟩
+  by_cases h : l = j
+  · subst l
+    rw [ite_eq_left rfl]
+    funext k
+    change (Pi.single (j,s) 1 : Fin (t+1) × ι → K) (j,k) = (Pi.single s 1 : ι → K) k
+    by_cases q : k = s
+    · subst k
+      rw [Pi.single_eq_same,Pi.single_eq_same]
+    · rw [Pi.single_eq_of_ne (fun e => q (congrArg Prod.snd e)),Pi.single_eq_of_ne q]
+  · rw [ite_eq_right h]
+    funext k
+    change (Pi.single (j,s) 1 : Fin (t+1) × ι → K) (l,k) = 0
+    have q : (l,k) ≠ (j,s) := fun e => h (congrArg Prod.fst e)
+    rw [Pi.single_eq_of_ne q]
+
+private theorem chain_read_basis {ρ : Type*} (U : (ι → K) →ₗ[K] (ρ → K))
+    (l : Fin (t+1)) (k : ρ) (j : Fin (t+1) × ι) :
+    U (stateRead l (Pi.single j 1)) k =
+      if l = j.1 then U.toMatrix' k j.2 else 0 := by
+  rw [stateRead_single_basis]
+  by_cases h : l = j.1
+  · simp only [h,ite_true,LinearMap.toMatrix'_apply]
+  · simp only [h,ite_false,map_zero,Pi.zero_apply]
+
+private theorem chain_base_primitive (l : Fin (t+1)) (k : κ) (j : Fin (t+1) × ι) :
+    (chainBase (t := t) P T D G).toMatrix' (.inl (l,k)) j =
+      if l = j.1 then T.toMatrix' k j.2 - (l.val:K)*D.toMatrix' k j.2 else 0 := by
+  rw [LinearMap.toMatrix'_apply]
+  change T (stateRead l (Pi.single j 1)) k - (l.val:K)*D (stateRead l (Pi.single j 1)) k = _
+  rw [chain_read_basis,chain_read_basis]
+  by_cases h : l = j.1 <;> simp only [h,ite_true,ite_false,mul_zero,sub_zero]
+
+private theorem chain_base_shift (l : Fin t) (k : κ) (j : Fin (t+1) × ι) :
+    (chainBase (t := t) P T D G).toMatrix' (.inr (.inl (l,k))) j =
+      (if l.succ = j.1 then P.toMatrix' k j.2 else 0) -
+        (if l.castSucc = j.1 then T.toMatrix' k j.2 else 0) := by
+  rw [LinearMap.toMatrix'_apply]
+  change P (stateRead l.succ (Pi.single j 1)) k - T (stateRead l.castSucc (Pi.single j 1)) k = _
+  rw [chain_read_basis,chain_read_basis]
+
+private theorem chain_base_head (k : η) (j : Fin (t+1) × ι) :
+    (chainBase (t := t) P T D G).toMatrix' (.inr (.inr k)) j =
+      if (0 : Fin (t+1)) = j.1 then G.toMatrix' k j.2 else 0 := by
+  rw [LinearMap.toMatrix'_apply]
+  change G (stateRead 0 (Pi.single j 1)) k = _
+  exact chain_read_basis G 0 k j
+
+private theorem chain_slope_primitive (l : Fin (t+1)) (k : κ) (j : Fin (t+1) × ι) :
+    (chainSlope (t := t) (η := η) D).toMatrix' (.inl (l,k)) j =
+      if l = j.1 then -D.toMatrix' k j.2 else 0 := by
+  rw [LinearMap.toMatrix'_apply]
+  change -D (stateRead l (Pi.single j 1)) k = _
+  rw [chain_read_basis]
+  by_cases h : l = j.1 <;> simp only [h,ite_true,ite_false,neg_zero]
+
+private theorem chain_slope_fixed (i : (Fin t × κ) ⊕ η) (j : Fin (t+1) × ι) :
+    (chainSlope (t := t) D).toMatrix' (.inr i) j = 0 := by
+  rw [LinearMap.toMatrix'_apply]
+  rfl
+
+private theorem liftedRead_toMatrix {F ρ : Type*} [Field F] (A : Matrix ρ ι F) :
+    A.mulVecLin.toMatrix' = A := LinearMap.toMatrix'_toLin' A
+
+/-- The polynomial chain pencil commutes with extension of the
+ground field. All four constant reads extend entrywise. -/
+theorem shiftedChainPencil_map_field {F : Type*} [Field F] (φ : K →+* F) :
+    (shiftedChainPencil (t := t) P T D G).map (Polynomial.mapRingHom φ) =
+      shiftedChainPencil (t := t) (P.toMatrix'.map φ).mulVecLin (T.toMatrix'.map φ).mulVecLin
+        (D.toMatrix'.map φ).mulVecLin (G.toMatrix'.map φ).mulVecLin := by
+  ext i j
+  simp only [shiftedChainPencil,Matrix.map_apply,Matrix.of_apply,Polynomial.coe_mapRingHom,
+    Polynomial.map_add,Polynomial.map_mul,Polynomial.map_C,Polynomial.map_X]
+  rcases i with ⟨l,k⟩ | (⟨l,k⟩ | k)
+  · simp only [chain_base_primitive,chain_slope_primitive,liftedRead_toMatrix,Matrix.map_apply]
+    by_cases h : l = j.1 <;> simp [h]
+  · simp only [chain_base_shift,chain_slope_fixed,liftedRead_toMatrix,Matrix.map_apply]
+    by_cases h : l.succ = j.1 <;> by_cases k' : l.castSucc = j.1 <;> simp [h,k']
+  · simp only [chain_base_head,chain_slope_fixed,liftedRead_toMatrix,Matrix.map_apply]
+    by_cases h : (0 : Fin (t+1)) = j.1 <;> simp [h]
+
 variable [Fintype κ]
 
 /-- The set of variable rows; both constant families are excluded. -/

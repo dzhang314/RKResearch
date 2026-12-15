@@ -3483,3 +3483,88 @@ Thus the only \(\lambda=0\) raw-origin case left has
 \(\theta\ne0\), \(S(0)\ne0\), and first living clock \(x\)
 followed by zero. These are written restrictions over ordered
 fields by the transfer in §14, not a general stage-count exit.
+
+### A repeated living clock reduces to seven living stages
+
+Suppose there are eight living stages, but only seven distinct
+living clocks. The literal origin and terminal are living. Let
+\(i<j\) be the repeated pair. Its pooled weight \(b_i+b_j\) is
+nonzero: otherwise, an exact degree-eleven quadrature would use
+just six effective nodes, including at least one of zero and one.
+The squared hull of the five other nodes times the linear factor
+at that endpoint vanishes on the quadrature but has integral of
+strict sign.
+
+Use the invertible lower-triangular map \(M\) that changes only
+row \(j\), replacing its read by
+\[
+             \frac{b_i v_i+b_j v_j}{b_i+b_j}.
+\]
+Conjugate \(A\) by \(M\) and put \(b'=bM^{-1}\). The new matrix
+is still strict: the strictly lower triangular matrices form an
+ideal in the lower triangular matrices. The only weight changes
+are \(b'_i=0\), \(b'_j=b_i+b_j\). In addition \(M\mathbf1=\mathbf1\)
+and \(M\) commutes with \(C\), so the literal stage clocks are
+unchanged.
+
+Every column in \(E_5\) has equal reads at the pair: its model
+depends there on the common clock, and its \(F_5\) part vanishes
+at both living sites. Whenever one factor has equal reads there,
+\(M\) commutes with their entrywise product. In a rooted sum of
+total grade at most eleven at least one of the two factors has
+grade at most five. Induction by extension and rooted sum
+therefore sends each actual weight vector through grade eleven
+to its \(M\)-image. The new tableau has full ordinary order
+twelve, and \(E_k'=ME_k\), \(F_k'=MF_k\) at these grades.
+In fact \(F_5'=F_5\) since both old \(F_5\) reads are zero,
+and likewise \(F_3'=F_3\). Thus \(BF_5=0\) persists, the
+core \(U\) and \(V\) are unchanged, and
+\(d'=Md=d\) at all positions.
+
+Alignment is preserved by commutation with \(Y=I-C\):
+\(b'A'=bAM^{-1}=b'Y\). Each backward seed
+\(bY^{k-1}A-bY^k/k\) and every marked row transform by right
+multiplication by \(M^{-1}\), in particular
+\(h'=hM^{-1}\), \(\sigma'=\sigma M^{-1}\) and
+\(L_k'=L_kM^{-1}\). The two local row forms and their ranks are
+therefore unchanged, as is the polynomial \(Q\) in the advance
+of \(\sigma\). The one-clock support condition is preserved by
+\(\sigma' C=\theta\sigma'\). Also \(p\) was raw and is not one
+of the two mixed positions, so \(b'_p=0\) and its \(h,\sigma,d\)
+reads are untouched. The later mixed adjoint entry only rescales;
+the earlier may also pick up a contribution from the later one.
+Hence neither mixing nor cancellation can create later
+\(\sigma\)-support beyond \(p\). The ordinary clocks and
+\(h\)-pools are unchanged since \(M\) fixes each clock indicator.
+All §§4–6 hypotheses survive. In particular, the nonduplication
+argument for the new tableau uses the original width-eighteen
+lower bound: if a padded duplicate had been created, deleting
+it would preserve full order and contradict that bound. No
+pointwise preservation of old row equality is needed.
+
+The result has seven distinct living clocks. If the repeated
+label was zero, the literal origin is now raw and the numerical
+zero survives: this is the \(\lambda=0\) case above. Its
+surviving order requires that the later zero have precisely one
+living interior predecessor besides the old literal origin.
+For every other repeated label the literal origin stays living.
+Every unchanged silent raw axis already belonged to the old
+\(N=V\), and hence to \(U\) by locality. Therefore the required
+silent spill axis outside \(U\) in the seven-living-stage
+argument must be the newly raw \(e_i\); its clock is the
+repeated label, and it precedes the first nonorigin living
+receiver \(x\) of that argument.
+
+If the repeated label is interior, it cannot be the pole
+because the spill clock differs from \(\theta\), and it cannot
+be a root of \(S\): the original \(f_i=0\) is unchanged, so
+otherwise the marked raw contribution at \(i\) would be zero.
+Every other silent raw axis is in \(U\), which would leave
+no spill contribution at all. Hence the repeated label is
+exactly \(x\). In the original tableau the two \(x\) rows are
+the first two nonorigin living positions. If the repeated
+label is one, its earlier living peer precedes the first
+interior living position and becomes a unit-clock spill axis
+after folding. Thus repeated living clocks do not require a
+separate eight-living-stage analysis. Eight distinct living
+clocks are not covered by this reduction.

@@ -1,0 +1,295 @@
+module
+
+public import RKCert.ReviewedNative.PaidWeightedWordMidpoint
+public import RKCert.ReviewedNative.EndpointAdjoint
+
+import RKCert.ReviewedNative.ACWordDIRKUniform
+import RKCert.ReviewedNative.GradedPrefix
+import Lean.Elab.Tactic.Omega
+
+public section
+
+/-! # Weighted word size nine needs twelve physical prefix positions -/
+
+namespace RKResearch.Certified.Graded
+
+open RKResearch FiniteRootedTree Module Reverse RingNodeInterpolation
+open scoped FiniteRootedTree Matrix
+
+variable {K : Type*} [Field K] {s m r : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+
+private theorem weightedBaseZero (ho : HasWeightedACWordOrder m r A b)
+    {j : ℕ} (pay : j+1 ≤ r) : acWordZeroSpace A j ≤ (row b).ker := by
+  apply Submodule.span_le.mpr
+  rintro _ ⟨t,u,ht,hu,he,hd,rfl⟩
+  change row b (normTree A t - normTree A u) = 0
+  rw [map_sub, sub_eq_zero]
+  have et := ho t ht (hd.trans pay)
+  have eu := ho u hu (by rw [← he]; exact hd.trans pay)
+  rw [← he] at eu
+  exact (IsUnit.of_mul_eq_one _ et).mul_left_cancel (et.trans eu.symm)
+
+-- The same normalized-primitive advance as mat_acWordZeroSpace, with
+-- the unit of the source order supplied directly, not by ordinary order.
+private theorem weightedAdvance (j : ℕ)
+    (units : ∀ n : ℕ, 0 < n → n ≤ j+1 → IsUnit (n : K)) :
+    acWordZeroSpace A j ≤ (acWordZeroSpace A (j+1)).comap (mat A) := by
+  apply Submodule.span_le.mpr
+  rintro _ ⟨t,u,ht,hu,he,hd,rfl⟩
+  have advance : normTree A (.leaf ◂ t) - normTree A (.leaf ◂ u) ∈
+      acWordZeroSpace A (j+1) := Submodule.subset_span
+    ⟨_,_,.primitive ht,.primitive hu,(by simp only [order, he]),
+      (by simp only [order, PNat.add_coe, PNat.one_coe]; omega),rfl⟩
+  rw [normTree_unary, normTree_unary, ← he, ← smul_sub, ← map_sub] at advance
+  exact ((acWordZeroSpace A (j+1)).smul_mem_iff_of_isUnit
+    (units _ t.order.pos hd)).mp advance
+
+private theorem weightedForwardFour (ho : HasWeightedACWordOrder m r A b)
+    (paid : IsUnit ((m+r).factorial : K)) (budget : 4 ≤ r)
+    (strict : ∀ i j, i ≤ j → A i j = 0) : 3 ≤ finrank K (acWordZeroSpace A 4) := by
+  have c : diag (nodes A) (1 : Fin s → K) = nodes A := by ext i; simp
+  have payNode : wordBetaDen K m 2 * row b (nodes A) = 1 := by
+    simpa only [order, PNat.one_coe, normTree_leaf, probe, row_apply, dotProduct,
+      pow_one, Pi.one_apply, mul_one] using
+      ho.clock_probe ACWordTree.leaf 1 (by simp only [order, PNat.one_coe]; omega)
+  have nz : row b (nodes A) ≠ 0 := by
+    intro z
+    rw [z, mul_zero] at payNode
+    exact zero_ne_one payNode
+  have g := RKCert.ReviewedNative.RankFlags.finrank_gain_of_steps (acWordZeroSpace A)
+    (a := 1) (b := 4) (by decide) (fun j hj j4 => by
+      refine lt_of_le_of_ne (acWordZeroSpace_mono A (Nat.le_succ j)) ?_
+      intro eq
+      have mem : nodes A ∈ acWordZeroSpace A j := by
+        rw [← c]
+        apply mem_of_invariant_seed (Equiv.refl _) (mat A) (causal_mat strict)
+          (nodes A) 1 (acWordZeroSpace A j)
+        · intro v hv
+          rw [eq]
+          exact weightedAdvance j
+            (fun n np lim => isUnit_natCast_of_factorial paid np (by omega)) hv
+        · intro v hv
+          rw [eq]
+          exact diag_acWordZeroSpace A j hv
+        · rw [eq, c]
+          have d := acWordZeroSpace_mono A (by omega : 2 ≤ j+1)
+            (monomialStageDefect_mem_acWordZeroSpace A 1)
+          convert d using 1
+          ext i
+          simp [monomialStageDefect, pow_two]
+      exact nz (LinearMap.mem_ker.mp (weightedBaseZero ho (by omega) mem)))
+  omega
+
+private def weightedSeed (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K) (m k : ℕ) :
+    Fin s → K :=
+  ((m+k+1 : ℕ) : K) • mat A.transpose (reflectedStageWeight A b k) -
+    reflectedStageWeight A b (k+1)
+
+private theorem weightedSeedPair (v : Fin s → K) (k : ℕ) :
+    row (weightedSeed A b m k) v =
+      ((m+k+1 : ℕ) : K) * reflectedProbe A b 0 k (mat A v) -
+        reflectedProbe A b 0 (k+1) v := by
+  simp only [row_apply, weightedSeed, sub_dotProduct, smul_dotProduct, smul_eq_mul,
+    mat_apply, Matrix.mulVec_transpose, Matrix.dotProduct_mulVec, reflectedProbe,
+    pow_zero, mul_one]
+
+private theorem weightedSeedAnnih (ho : HasWeightedACWordOrder m r A b)
+    (paid : IsUnit ((m+r).factorial : K)) {j k : ℕ} (pay : j+k+2 ≤ r) :
+    weightedSeed A b m k ∈ annih (acWordSpace A j) := by
+  apply mem_annih.mpr
+  have cut : acWordSpace A j ≤ (row (weightedSeed A b m k)).ker := by
+    apply Submodule.span_le.mpr
+    rintro _ ⟨t,ht,hd,rfl⟩
+    let n := (t.order : ℕ)
+    let D := wordBetaDen K (m+k+1) n
+    have nt : 0 < n := t.order.pos
+    have nd : D ≠ 0 :=
+      (ascFactorial_isUnit_of_factorial (s := n) (k := m+k+2) paid nt
+        (by dsimp [n]; omega)).ne_zero
+    have eo : ((.leaf ◂ t).order : ℕ) = n+1 := by
+      simp only [n, order, PNat.add_coe, PNat.one_coe, Nat.add_comm]
+    have head : wordBetaDen K (m+k) (n+1) * (n : K) = D := by
+      symm
+      rw [mul_comm]
+      simpa only [D, wordBetaDen, Nat.ascFactorial_succ, Nat.cast_mul, Nat.succ_eq_add_one] using
+        congrArg (fun z : ℕ => (z : K)) (Nat.succ_ascFactorial n (m+k+1)).symm
+    have u := ho.reflected_probe (ACWordTree.primitive ht) 0 k (by rw [eo]; dsimp [n]; omega)
+    rw [eo, Nat.add_zero, normTree_unary, map_smul, smul_eq_mul, ← mul_assoc, head] at u
+    have y : D * reflectedProbe A b 0 (k+1) (normTree A t) = wordBetaRise K m (k+1) := by
+      simpa only [D, n, Nat.add_zero, Nat.add_assoc] using ho.reflected_probe ht 0 (k+1) (by omega)
+    have rise : wordBetaRise K m (k+1) = ((m+k+1 : ℕ) : K) * wordBetaRise K m k := by
+      simp only [wordBetaRise, Nat.ascFactorial_succ, Nat.cast_mul, Nat.add_assoc,
+        Nat.add_comm, Nat.add_left_comm]
+    have zn : row (weightedSeed A b m k) (normTree A t) = 0 := by
+      apply mul_left_cancel₀ nd
+      rw [weightedSeedPair, mul_zero, mul_sub, mul_left_comm, u, y, rise, sub_self]
+    have raw := ho t ht (by omega)
+    rw [normTree, map_smul, smul_eq_mul, ← mul_assoc] at raw
+    have unit := isUnit_of_mul_isUnit_right (IsUnit.of_mul_eq_one _ raw)
+    rw [normTree, map_smul, smul_eq_mul] at zn
+    exact (mul_eq_zero.mp zn).resolve_left unit.ne_zero
+  exact fun v hv => LinearMap.mem_ker.mp (cut hv)
+
+private theorem weightedSeedTail (strict : ∀ i j, i ≤ j → A i j = 0)
+    {t : Fin s} (L : LastActive b t) {i : Fin s} (hi : t ≤ i) (k : ℕ) :
+    weightedSeed A b m k i = -reflectedStageWeight A b (k+1) i := by
+  have f : ∀ j, t < j → reflectedStageWeight A b k j = 0 :=
+    fun j hj => by simp only [reflectedStageWeight, L.after j hj, zero_mul]
+  simp only [weightedSeed, Pi.sub_apply, Pi.smul_apply,
+    transpose_tail_zero strict f hi, smul_zero, zero_sub]
+
+private theorem weightedNineAtLast {n : ℕ}
+    {B : Matrix (Fin (n+1)) (Fin (n+1)) K} {β : Fin (n+1) → K}
+    (ho : HasWeightedACWordOrder m r B β) (paid : IsUnit ((m+r).factorial : K))
+    (pay : 9 ≤ r) (strict : ∀ i j, i ≤ j → B i j = 0) (live : β (Fin.last n) ≠ 0) :
+    12 ≤ n+1 := by
+  let t := Fin.last n
+  have last : LastActive β t := ⟨live, fun i hi => (not_lt_of_ge (Fin.le_last i) hi).elim⟩
+  let H : Submodule K (Fin (n+1) → K) := (coeffEval B 4).range ⊔ acWordZeroSpace B 4
+  let D := diag (reflectedClock B)
+  let ζ : Fin (n+1) → K := 0
+  let C : ℕ → Submodule K (Fin (n+1) → K)
+    | 0 => K ∙ weightedSeed B β m 0
+    | _+1 => K ∙ weightedSeed B β m 1
+  let W := adjointFlag B ζ C
+  have z : firstSeed B ζ = 0 := by
+    have wz (k : ℕ) : reflectedStageWeight B ζ k = 0 := by
+      ext i
+      simp [ζ, reflectedStageWeight]
+    simp only [firstSeed, reflectedStageRow, wz, Matrix.mulVec_zero, smul_zero, sub_zero]
+  -- r+1 is the offset index of the dummy zero seed, never an order premise.
+  have ann (j q : ℕ) (cut : j+q+2 ≤ r+1) : W q ≤ annih (acWordSpace B j) := by
+    refine adjointFlag_annih_of_graded_columns (p := r+1) (b := ζ) (acWordSpace B)
+      (mat_acWordSpace B) (one_sub_diag_acWordSpace B)
+      (fun _ _ => by rw [z]; exact Submodule.zero_mem _) C ?_ j q cut
+    intro l a fee
+    cases a with
+    | zero =>
+      exact (Submodule.span_singleton_le_iff_mem ..).mpr (weightedSeedAnnih ho paid (by omega))
+    | succ a =>
+      exact (Submodule.span_singleton_le_iff_mem ..).mpr (weightedSeedAnnih ho paid (by omega))
+  have one : (1 : Fin (n+1) → K) ∈ acWordSpace B 0 := by
+    simpa using Φ_mem_acWordSpace B (j := 0) ACWordTree.leaf (by decide)
+  have w1 : reflectedStageWeight B β 1 = D β := by
+    ext i
+    simp only [D, diag_apply, reflectedStageWeight, pow_one, mul_comm]
+  have w2 : reflectedStageWeight B β (1+1) = D (D β) := by
+    ext i
+    simp only [D, diag_apply, reflectedStageWeight]
+    ring
+  have targetRead : row (D β) 1 ≠ 0 := by
+    have e := ho.reflected_probe ACWordTree.leaf 0 1
+      (by simp only [order, PNat.one_coe, Nat.add_zero]; omega)
+    have read : reflectedProbe B β 0 1 (normTree B .leaf) = row (D β) 1 := by
+      simp only [normTree_leaf, ← w1, reflectedProbe, pow_zero, mul_one]
+    rw [read] at e
+    intro nil
+    rw [nil, mul_zero] at e
+    have nz : ((m+1 : ℕ) : K) ≠ 0 :=
+      (isUnit_natCast_of_factorial paid (k := m+1) (by omega) (by omega)).ne_zero
+    exact nz (by simpa only [wordBetaRise, Nat.ascFactorial_succ, Nat.add_zero,
+      Nat.ascFactorial_zero, Nat.mul_one] using e.symm)
+  have gain (j : ℕ) (one_le : 1 ≤ j) (j4 : j < 4) : W j < W (j+1) := by
+    refine lt_of_le_of_ne (adjointFlag_le_succ C j) ?_
+    intro eq
+    let c : K := ((m+2 : ℕ) : K)/2
+    let N := c • mat B.transpose
+    have causalN : Causal Fin.revPerm N := by
+      intro i v h
+      change c * mat B.transpose v i = 0
+      rw [causal_transpose strict i v h, mul_zero]
+    have hm (v : Fin (n+1) → K) (hv : v ∈ W j) : N v ∈ W j := by
+      change c • mat B.transpose v ∈ W j
+      apply (W j).smul_mem c
+      rw [eq]
+      exact adjointFlag_transpose C j (Submodule.mem_map_of_mem hv)
+    have hd (v : Fin (n+1) → K) (hv : v ∈ W j) : D v ∈ W j := by
+      rw [eq]
+      exact adjointFlag_clock C j (Submodule.mem_map_of_mem hv)
+    have qs : weightedSeed B β m 1 ∈ W j := by
+      rw [eq]
+      apply adjointFlag_credit C j
+      cases j with
+      | zero => omega
+      | succ j => exact Submodule.mem_span_singleton_self _
+    have h2 : (2 : K) ≠ 0 :=
+      (isUnit_natCast_of_factorial paid (k := 2) (by decide) (by omega)).ne_zero
+    have factor : (2 : K)*c = ((m+2 : ℕ) : K) :=
+      (mul_comm _ _).trans (div_mul_cancel₀ _ h2)
+    have forced : D β ∈ W j := by
+      apply mem_of_invariant_seed Fin.revPerm N causalN (reflectedClock B) β (W j) hm hd
+      change (2 : K) • (c • mat B.transpose (D β)) - D (D β) ∈ W j
+      rw [smul_smul, factor]
+      simpa only [weightedSeed, w1, w2] using qs
+    exact targetRead (mem_annih.mp (ann 0 j (by omega) forced) 1 one)
+  have room := RKCert.ReviewedNative.RankFlags.finrank_gain_of_steps W
+    (a := 1) (b := 4) (by decide) gain
+  have cut : W 4 ≤ annih H := (ann 4 4 (by omega)).trans
+    (annih_antitone (acWordMidpoint_le_wordSpace B (q := 4) (j := 4) le_rfl))
+  have rankH : 8 ≤ finrank K H := by
+    have mid := ho.midpoint_rank paid (by omega) (o := 0) (fun i => strict 0 i (Fin.zero_le i))
+    change finrank K H = _ at mid
+    have grow := weightedForwardFour ho paid (by omega) strict
+    omega
+  have cap := finrank_annih H
+  rw [Fintype.card_fin] at cap
+  by_cases endpoint : reflectedClock B t = 0
+  · have seed (k : ℕ) : weightedSeed B β m k ∈ tailZero t := by
+      apply mem_tailZero.mpr
+      intro i hi
+      rw [weightedSeedTail strict last hi]
+      rcases lt_or_eq_of_le hi with lt | rfl
+      · simp only [reflectedStageWeight, last.after i lt, zero_mul, neg_zero]
+      · simp [reflectedStageWeight, endpoint, pow_succ]
+    have bt : ∀ j, C j ≤ tailZero t := by
+      intro j
+      cases j with
+      | zero => exact (Submodule.span_singleton_le_iff_mem ..).mpr (seed 0)
+      | succ j => exact (Submodule.span_singleton_le_iff_mem ..).mpr (seed 1)
+    have tail : W 4 ≤ tailZero t := adjointFlag_tail strict z C bt 4
+    have mark : W 4 ≤ zeroAt (annih H) t :=
+      fun v hv => mem_zeroAt.mpr ⟨cut hv, mem_tailZero.mp (tail hv) t le_rfl⟩
+    have clock : nodes B t = 1 := (sub_eq_zero.mp endpoint).symm
+    have out : coordinate (K := K) t ∉ H :=
+      ho.endpoint_out paid pay (o := 0) (fun i => strict 0 i (Fin.zero_le i)) last.live clock
+    have debit := finrank_zeroAt_annih H t out
+    have le := Submodule.finrank_mono mark
+    omega
+  · have nonzero : weightedSeed B β m 0 ≠ 0 := by
+      intro e
+      have q := congrFun e t
+      rw [weightedSeedTail strict last le_rfl] at q
+      have h : β t * reflectedClock B t = 0 := by
+        simpa only [reflectedStageWeight, Pi.zero_apply, Nat.zero_add, pow_one,
+          neg_eq_zero] using q
+      exact endpoint ((mul_eq_zero.mp h).resolve_left last.live)
+    have initial : (K ∙ weightedSeed B β m 0) ≤ W 1 := adjointFlag_credit C 0
+    have initRank := Submodule.finrank_mono initial
+    rw [finrank_span_singleton nonzero] at initRank
+    have le := Submodule.finrank_mono cut
+    omega
+
+/-- Size-nine weighted word order pays twelve *physical positions* through
+the last nonzero output coefficient, regardless of how many taps are live. -/
+theorem HasWeightedACWordOrder.last_position_at_least_twelve
+    (ho : HasWeightedACWordOrder m r A b) (paid : IsUnit ((m+r).factorial : K))
+    (pay : 9 ≤ r) (strict : ∀ i j, i ≤ j → A i j = 0) {t : Fin s}
+    (last : LastActive b t) : 12 ≤ t.val+1 := by
+  let k := t.val+1
+  let hk : k ≤ s := Nat.succ_le_of_lt t.isLt
+  have zero (i : Fin s) (hi : k ≤ i.val) : b i = 0 :=
+    last.after i (by change t.val < i.val; dsimp [k] at hi; omega)
+  have pref : HasWeightedACWordOrder m r (prefixMatrix A hk) (b ∘ Fin.castLE hk) := by
+    intro u hu pu
+    have same : row (b ∘ Fin.castLE hk) (normTree (prefixMatrix A hk) u) =
+        row b (normTree A u) := by
+      simp only [normTree, map_smul, smul_eq_mul, row_apply]
+      rw [scalar_prefix_lower (fun i j e => strict i j e.le) hk zero]
+    rw [same]
+    exact ho u hu pu
+  have last_i : Fin.castLE hk (Fin.last t.val) = t := Fin.ext rfl
+  apply weightedNineAtLast pref paid pay (prefix_strict_lower strict hk)
+  simpa only [Function.comp_apply, last_i] using last.live
+
+end RKResearch.Certified.Graded

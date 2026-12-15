@@ -4752,14 +4752,7 @@ are not reverse-exact.
 
 Suppose \(d\notin U\) and choose \(f=d\). The true \(2+2+7=11\)
 product gives \(h\odot d\in L_4=hP_2(C)+\mathbb K\sigma\), so its
-nonzero fit \(S\) from §27 has degree at most two. Put
-\(u(X)=S(1-X)\). Since every living read of \(d\) vanishes,
-the numerator of the reverse primitive is the honest row
-\(bS(C)Q(Y)A\). For \(\deg Q\le2\), the primitive
-\[
-                  R_Q=bS(C)Q(Y)A-bJ[Qu](Y)
-\]
-annihilates \(E_6\), since \(2+2+1+6=11\).
+nonzero fit \(S\) from §27 has degree at most two.
 
 Call a living interior an effective site if \(S(c_i)\ne0\).
 If it is \(\sigma\)-silent, the \(h\)-fit gives \(h_i=0\),

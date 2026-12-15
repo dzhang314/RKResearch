@@ -625,3 +625,52 @@ using the cleared rooted equations. Completeness of real closed
 fields and embedding an ordered field into its real closure
 extend the real lower bound to every ordered field. This does
 not transfer it to every characteristic-zero field.
+
+**Characteristic-zero extension.** The same extra stage holds
+over any characteristic-zero field, hence over any nonzero
+characteristic-zero commutative unital ring. The only remaining issue
+is the signed cubic obstruction when \(D_1=D_2=0\). Use
+[items 2–4 of the coefficient-field audit](dirk13-characteristic-zero-eighteen-lower/README.md)
+on the following local hypotheses; no reduction to seventeen
+stages or ordered-field transfer is involved.
+
+Indeed put \(d=D_3\). At the first nonzero entry of \(Y\mathbf b\)
+in reverse order, \(D_2=0\) forces the diagonal \(y/2\), so
+\(d\ne0\). If \(\dim M_6^0\le4\), the same strict gains give
+ranks \(1,2,3,4\) through \(M_3^0,\ldots,M_6^0\). At least seven
+clock labels carry nonzero pooled scalar mass: otherwise their
+monic hull would be orthogonal to **all** degree-six polynomials
+by degree-twelve quadrature, violating the nonsingular rational
+Gram. Now distinguish the number of labels supporting \(d\).
+
+* At four or more, Vandermonde gives
+  \(M_j^0=d\mathcal P_{j-3}(Y)\) for \(3\le j\le6\).
+  These spaces give the [nine physical identities](dirk13-real-forward-grade-six-four-impossible/README.md)
+  directly: the scalar primitive discrepancies through input
+  degree five lie in the corresponding spaces, as do
+  \(N(Y^k d)\) for \(0\le k\le2\). The literal zero first
+  reverse row and clock, nonzero first seed entry, seven pooled
+  labels and vanishing sums of \(d,Yd\) are exactly the global
+  data of the signed chronology. Item 4 supplies the characteristic-zero
+  local eliminations, replacing a sign test by the full family
+  of scaled polynomial tests, not by a single square.
+* At two or three, the same powers fill \(M_4^0\) or \(M_5^0\),
+  making that space \(Y\)-invariant. The [two-detector argument](dirk13-real-seventeen-forces-c2/README.md#weighted-two-detector-gain-with-arbitrary-singular-physical-observations)
+  of item 3 contradicts the next unit gain: its primitive of
+  degree at most five has double roots at three distinct sites.
+* At one, the same noninvariance of \(M_4^0,M_5^0\) forces
+  \(M_j^0=\mathbb Fd+h\mathcal P_{j-4}(Y)\), \(4\le j\le6\),
+  for any complement \(h\) of \(d\) in \(M_4^0\).
+  Apply [the local four-knot projection](../lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md)
+  as audited in item 3: deleting the first pivot of \(d\)
+  preserves the clock and summation, and the corrections
+  \(Nd,YNd,N^2d\) are paid in grades four and five. At most
+  three distinct nonzero scalar labels could survive, whereas
+  even quadrature through degree seven forces four by the
+  \(x\)-weighted degree-three Gram.
+
+Thus \(m_6\ge5\) without an ordering. For a characteristic-zero
+ring first invert all nonzero integers (the localization is
+nonzero), then pass to a maximal residue field. The cleared
+equations and width survive. This does not assert the extra
+even-order stage in every positive characteristic.

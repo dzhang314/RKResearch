@@ -6,7 +6,7 @@ has at least seven distinct numerical abscissae. The substantive
 exclusion is the exactly-five-clock case, without assuming signs,
 clock ordering, or one fixed Gauss diagonal. Exactly six clocks
 are impossible already by the complete intersection. The seven-clock
-case has the placement restriction in §4 but remains open, as do
+case has the restrictions in §§4–6 but remains open, as do
 the wider clock cases and the central singleton. The unrestricted
 \(15\)–\(17\) interval is unchanged.
 
@@ -193,6 +193,29 @@ its actual restriction to \(c=a\) has \(z\)-degree at most
 two. This is a point read supported on the triple, not a
 clean physical row.
 
+### Shared off-fibre Hermite test
+
+More generally, in a lower triangular tableau let a row supported
+in a leading prefix give an exact scalar point read at \(a\) through grade \(h\). If a genuine
+grade-\(d\) column \(F\), of scalar model \(f\), vanishes at every
+off-fibre row of that prefix, then
+\[
+ \int_0^a (x-a)f(x)q(x)\,dx=0
+ \qquad(\deg q\le h-d-2).
+\]
+The actual \((C-aI)q(C)F\) vanishes on the prefix, as does its
+\(A\)-image, of grade at most \(d+\deg q+2\). The point read on
+that image proves the assertion. For \(m\) distinct defects at
+one clock, Lagrange evaluation at \(g=0\) gives this inlet with
+\(h=2m-1\) whenever the genuine pairs have that grade of
+trace-preserving two-coordinate representation (as here by
+\(F_j=GE_{j-2}\)). If \(a\ne0\) is real, the nodal polynomial
+of the off-fibre labels gives at least \(m-1\) labels: a node
+polynomial \(D\) of smaller degree would pay the strictly negative
+square \(a^2\int_0^1(y-1)D(ay)^2\,dy\), also for \(a<0\).
+At equality its scaled monic form is orthogonal through degree
+\(m-2\) for \((1-y)\,dy\).
+
 ### The virtual point costs at least six rows
 
 On the actual prefix through \(i_3\), the functionals
@@ -208,21 +231,20 @@ The actual prefix \(M=CA-AC-A^2\) is invertible and sends grade
 \(j-2\) into pure grade \(j\). The parity recurrence thus gives
 rank bounds \(1,2,4,5,6,6\); in particular \(i_3\ge6\).
 
-If \(i_3=6\), the last bound on grade five also gives
-\(\dim E_3|_{1,\ldots,6}=5\). The six global monomials
-\(1,x,x^2,x^3,z,xz\) have one relation on this prefix.
-Its scalar cubic is nonzero, since \(z(\alpha+\beta x)\)
-cannot vanish on even two distinct dirty clocks unless zero.
-The point tests impose \(p(a)=Jp(a)=J^2p(a)=0\) on that
-cubic; these fix its line as
-\((x-a)(x^2-4ax/5+a^2/10)\).
-The affine pure coefficient vanishes at \(a\) because all
-triple defects are nonzero. Thus, with \(Y=c/\gamma,\ t=a/\gamma\)
-and \(Z=2g/\gamma^2\), every **regular** row among the six
-obeys
+If \(i_3=6\), the three regular rows have a nonzero relation on
+\(1,c,c^2,g\). Its scalar part is nonzero since the regular
+defects are nonzero. The off-fibre Hermite test at \(d=2\)
+identifies that scalar part as a multiple of
+\(x^2-4ax/5+a^2/10\), by orthogonality to \(1,x\).
+Thus with \(Y=c/\gamma,\ t=a/\gamma,\ Z=2g/\gamma^2\) every
+regular row among the six satisfies
 \[
  Q_t(Y)+\nu Z=0,\qquad Q_t(Y)=Y^2-\tfrac45tY+t^2/10 .
 \]
+If \(\nu=0\), the three distinct opening clocks in physical units
+must be \(a\) and \(a(4\pm\sqrt6)/10\). They are not arithmetic
+in any order, and a star would demand first clock \(9a/25\),
+which is not one of them. Thus \(\nu\ne0\).
 
 ### Actual fourth, fifth and sixth reads exclude equality
 
@@ -352,29 +374,18 @@ rows that multiplier never vanishes. Thus a grade-three
 relation on the literal prefix through its last triple is
 exactly a grade-two relation on its regular rows.
 
-### The rank-five graph persists to every row of that prefix
+### A regular rank loss gives the same graph throughout the prefix
 
-The earlier virtual point through grade five gives
-\(\operatorname{rank}E_3\ge5\) on the prefix. If it has rank
-five, its unique cubic relation is the same
-\((c-a)[c^2-4ac/5+a^2/10+\nu g]=0\) as at the edge.
-This uses the virtual read to the same cutoff, not the
-assumption that the cutoff is row six. In the normalized
-variables \(X=c/\gamma-1\), \(Z=2g/\gamma^2\), \(t=a/\gamma\),
-all its regular rows obey
-\[
- Q_t(1+X)+\nu' Z=0,\qquad Q_t(Y)=Y^2-4tY/5+t^2/10 .
-\]
-The coefficient \(\nu'\) cannot vanish. Otherwise its
-regular clock labels lie in the two roots of \(Q_t\); the
-three distinct opening clocks in physical units must
-then be \(a,a(4-\sqrt6)/10,a(4+\sqrt6)/10\).
-Those three are not arithmetic in any order; a star would
-make the first clock their sum divided by five, \(9a/25\),
-which is not in the set. In particular there is no
-complete regular double label in a rank-five prefix, as
-two different defects at the same regular clock would
-force \(\nu'=0\). Write \(Z=q(X)\) for the quadratic graph.
+If the regular \(E_2\) bank loses rank, its grade-two relation
+has nonzero scalar trace and the off-fibre test of §4 forces
+that trace to be the same quadratic. This uses the actual
+prefix through the last triple, not a hypothetical cutoff at
+row six. In normalized variables its regular rows thus obey
+\(Q_t(1+X)+\nu' Z=0\) as in §4.
+The same two-root opening test gives \(\nu'\ne0\).
+In particular there is no complete regular double label in
+a rank-five prefix: two different defects at one regular
+clock would force \(\nu'=0\). Write \(Z=q(X)\) for the quadratic graph.
 The same finite opening families from §4 are
 now forced, regardless of where the last triple lies.
 
@@ -443,3 +454,228 @@ condition holds at first triple row nine.
 
 Exact replay: run `python3 -B check-sdirk10-seven-triple-edge.py --interior`
 from this directory. The default run remains the boundary check of §4.
+
+## 6. The seventh-row triple needs four distinct regular clocks
+
+In the same seven-clock, nowhere-zero width-fifteen face, if
+\(i_3=7\) the four actual regular predecessors have four distinct
+clocks. By the weighted transpose, the four regular rows among
+the last seven also have distinct clocks if \(i_1=9\).
+These positions themselves are not excluded.
+
+The rank-four test of §5 forbids fewer than three regular labels:
+on two labels the scalar quadratic columns have rank at most
+two, and \(g\) adds at most one. Consider precisely three labels
+on the four regular rows, with one doubled label. The argument
+below excludes this remaining possibility using the same
+Hermite test and first five actual rows.
+
+Let its regular labels in normalized \(Y=c/\gamma\) be
+\(Y_r,Y_i,Y_j\), repeated \(r\) and singleton \(i,j\), and
+\(t=a/\gamma\ne0\). The functional
+\(\int_0^t(Y-t)f(Y)\,dY\) on \(E_3\) factors through the four
+regular rows by the lemma at \(d=3,h=5\). The evaluation
+there already has rank four on \(1,Y,Y^2,Z\),
+\(Z=2g/\gamma^2\): scalar quadratics interpolate the three
+labels, and \(Z\) distinguishes the repeated pair. Thus it is
+an honest four-slot functional, with pooled masses \(\beta\),
+exact on cubics and killing \(Z,YZ\). For their cubic nodal
+polynomial \(H\) write
+\[
+ H'\!(Y_\theta)\beta_\theta
+ =-\frac{t^2}{12}Q_t(Y_v,Y_w),\qquad
+ Q_t(v,w)=t^2-2t(v+w)+6vw
+\]
+where \(v,w\) are the other two labels. This is the degree-two
+cardinal integral. The \(Z,YZ\) identities put the pooled
+weighted defects on the barycentric line, giving
+\(Z_i Q_t(Y_r,Y_j)=Z_j Q_t(Y_r,Y_i)\).
+The other necessary condition is \(\int_0^t(Y-t)H(Y)\,dY=0\).
+
+### Common low comparisons
+
+Put \(X=Y-1\), \(N=A/\gamma-I\), and let \(f(X)\) interpolate
+\(Z\) at the opening three distinct clocks. Write \(\Delta=Z-f\)
+and \(\mathcal Jp=\int_{-1}^{X}p-p\).
+Use the four explicit low \(N\)-outputs from §2. For an anchored comparison denote by \(\mathcal N\)
+the corresponding evaluation of \(N\) on \(E_2\) polynomials.
+Row four obeys \(\mathcal N\Delta=0\) on the actual pair
+\((s,v)\). For \(F=X^3\) and \(F=XZ\), let \(F_0\) be its old
+quadratic interpolant and let \(Q_0\) interpolate the three old
+values \((N F-\mathcal J F)/Z\). If \(\Delta(s,v)\ne0\),
+the exact row-five comparison is
+\[
+ \mathcal N F_0+\alpha\mathcal N\Delta
+       -\mathcal J F-ZQ_0-\beta Z\Delta=0,\qquad
+ \alpha=\frac{F(s,v)-F_0(s)}{\Delta(s,v)},\quad
+ \beta=\frac{(\mathcal N F_0-\mathcal JF)(s,v)/v-Q_0(s)}
+                    {\Delta(s,v)} .
+\]
+Indeed the first four rows have \(E_2\)-rank four, and
+\(NF-\mathcal JF\in Z E_2\) by the genuine \(F_4\) cap.
+The right side uses \(\mathcal NF_0\) at row four because
+\(\Delta\) vanishes on its strict predecessors. At an
+already-read clock the comparison polynomial has an
+**exact** old-pair factor: the low interpolation at that
+pair reproduces the old strict tap row padded by zeros.
+When the fresh row-four label repeats at row five, that
+division shifts the linear quotient's constant by
+\(-\beta(v-f(s))\) relative to the opening-based formula.
+The shift is common to the two comparisons, as a multiple
+of their respective slopes, so their determinant is unchanged.
+A second identical pair of stage coordinates is impossible
+by the full \(E_8\) space.
+
+### No triple in the opening
+
+Now all three regular labels are the three opening clocks.
+A star cannot repeat its first label: its two singleton
+defects agree, forcing \(t=3\), where the cubic moment has
+normalized numerator \(-24\). The two star siblings can
+be interchanged since their mutual tap is zero.
+For each remaining possible repeated label, apply the
+resultant in \(t\) to the two Hermite equations. The
+primitive reduction of the second equation removes only
+guards \(u,h,u-2\) in the applicable opening cases, as checked
+in the replay; it does not remove \(u=2\) in an arithmetic
+case. The linear subresultant has constant content, and its
+\(t\)-coefficient is coprime to each surviving factor. The
+linear factors \(u+1\) or \(2u+1\), when present, give \(t=0\)
+and are discarded. The exact irreducible degrees are
+\[
+ \begin{array}{c|c|c}
+ \text{opening / repeat index}&\text{degrees}&
+           \text{prime for other-than-shared factor}\\ \hline
+ \text{star / 2}&5&17\\
+ \text{arithmetic / 1}&3,6&23\\
+ \text{arithmetic / 2}&3,11&17\\
+ \text{arithmetic / 3}&2,3&17
+ \end{array}
+\]
+Thus \(t\) and every candidate row-four read are rational
+functions of a root \(u\) of a fixed rational factor.
+
+For each non-shared factor the slope of \(\mathcal N\Delta\)
+at the old repeated clock is nonzero, so row four must be
+triple. Its slope there determines \(v\) and gives rank four.
+The two comparison determinants after division by their
+old-pair factors are nonzero both at the triple clock and at
+the repeated regular clock, the only two possibilities for
+row five. The replay uses a good prime factor of each fixed
+**irreducible characteristic-zero polynomial**: all
+denominators are defined there, so a nonzero determinant
+residue proves a nonzero field element at every conjugate.
+There is no reduction of an unknown row-five defect.
+
+On the shared cubic \(4u^3-12u^2-3u+6\) one has
+\(t=5u(2u-1)/(2(u-1)^2)\) and the old defect graph is
+proportional to \(q_t(Y)=Y^2-4tY/5+t^2/10\).
+Again row four is triple by the nonzero repeated-clock
+slope, and has \(E_2\)-rank four: \(\mathcal N\Delta\)
+on the opening graph is a nonzero constant times its
+three old clock factors. Use the genuine grade-three
+column \(R=(Y-t)\Delta\), zero before the first regular
+repeat. For \(p=(Y-t)q_t(Y)\),
+\(Jp=Y(Y-t)^2(5Y-2t)/20\). The pure correction of
+\(NR\) divided by \(Z\) takes the old three values
+\(Jp(\theta)/q_t(\theta)-(\theta-t)\) and is zero on the
+first triple because \(Jp(t)=p(t)=0\).
+The quadratic interpolation of the old values already
+vanishes at \(t\): since
+\(\beta_\theta q_t(\theta)=\text{constant}/H'(\theta)\),
+this is just
+\[
+ \sum_\theta\beta_\theta\,Jp(\theta)/(\theta-t)
+ =\int_0^t Jp(Y)\,dY=0 .
+\]
+The barycentric constant is nonzero by \(q_t(\theta)\ne0\)
+and the nonzero total mass, and the displayed quotient is
+a cubic. Rank four gives this same quadratic correction,
+independent of \(Z\). None of its old values is zero by the
+exact cubic gcds. Thus at the old label a regular repeat
+would be the old pair, since \(NR\) there is that correction
+times the change in \(Z\).
+
+### One triple in the opening
+
+There are just five opening types (swap the star siblings
+if needed). Now \(t\) is the opening triple's \(Y\) value.
+The two old regular clocks \(A,B\) are known in \(u\).
+The nodal integral is linear in the remaining regular
+clock \(w\), giving
+\[
+ w=\frac{t(3t^2-5t(A+B)+10AB)}{5Q_t(A,B)}.
+\]
+The numerator and denominator have no allowed common
+zero (exact univariate gcd, with \(t\ne0\)), so the
+division is necessary.
+
+* If the new label \(w\) is repeated, the singleton equation
+  fixes a nonzero polynomial in \(u\) using the two old
+  defects. After the opening guards its surviving
+  polynomials are exactly the four initial-triple
+  edge-family polynomials from §4, including
+  \(u=2\) in the arithmetic third-triple case, and no
+  root in the star first-triple case. The slope at the old
+  triple is nonzero on the candidates, so row four must be
+  \(w\), and \(\mathcal N\Delta=0\) fixes \(Z_w\). Full
+  \(E_2\) rank and the two exact old-factor determinants
+  exclude both possibilities for row five. The only rank
+  loss is \(u=2\) with third initial triple: all four
+  defects are \(1\) and \(N(Z-1)=X(Z-1)\). Every later
+  label in the prefix is either the triple or \(w\), both
+  with \(X\ne0\), so strict causality keeps \(Z=1\).
+  Distinct triple pairs are then impossible.
+* If \(A\) is repeated, the singleton equation fixes
+  \(Z_w=Z_B Q_t(A,w)/Q_t(A,B)\) (similarly for \(B\)
+  repeated). If row four is at \(w\), its known pair
+  must pass \(\mathcal N\Delta=0\), giving a nonzero
+  polynomial in \(u\). The full-rank candidates are
+  excluded by the two old-factor determinants for row
+  five. The only rank losses are arithmetic, initial
+  triple second, old first label repeated, \(u=1,2\).
+  Their four distinct clocks lie on respective affine
+  defect graphs. The cubic coefficient of the four
+  values \((NX^3-\mathcal J X^3)/Z\) is \(29/4\) or
+  \(12/5\), impossible for a correction in \(E_2\) on
+  an affine graph.
+* If row four is at an old label, it can only be the
+  triple or the old repeat label. It must have zero
+  \(\mathcal N\Delta\) slope and leaves the nonzero
+  distinct defect \(v\) free. In the common comparison
+  \(\alpha=\partial_Z F(s,Z)\), and
+  \[
+  \beta=-\frac{b_F}{v Z_s},\qquad
+  b_F=(\mathcal N F_0-\mathcal J F)(s,0).
+  \]
+  Indeed the known and new read numerators at the same
+  clock are values of one affine function of \(Z\)
+  with constant term \(b_F\). Thus after multiplication
+  by \(v\), each comparison is
+  \(vA_F(X,Z)+(b_F/Z_s)Z\Delta=0\), with \(A_F\)
+  affine in \(Z\). If row five uses the other old label,
+  division by its exact old factor gives two homogeneous
+  equations in \(v,Z\), with nonzero determinant.
+  If row five is the fresh label \(w\), the two
+  comparisons are linear in \(v\) since \(Z_w\) is known.
+  Row five cannot repeat row four's old type: it would
+  already complete the triple at row five or create a
+  third pair at an ordinary double label.
+  Their determinant is again nonzero except arithmetic,
+  initial triple second, repeat first, \(u=1,2\);
+  one comparison in each case then forces \(v=0\),
+  forbidden.
+
+The last three bullets use only exact univariate numerator
+gcds over the rationals. The stripped factors are literal
+nonzero clock differences, nonzero defects, nonzero opening
+or Hermite denominators, and rank-loss factors handled
+explicitly. In particular no arithmetic denominator is
+assumed in a star case. The two exceptional cubic
+coefficients and the two forced zero reads are replayed
+exactly. No off-grid order, unknown real clock reduction or
+unearned nonzero diagonal-tap assumption is used.
+
+Exact replay: run `python3 -B check-sdirk10-seven-triple-edge.py --row-seven-no-initial`
+and `python3 -B check-sdirk10-seven-triple-edge.py --row-seven-initial`
+separately. The default and `--interior` modes remain the checks of §§4–5.

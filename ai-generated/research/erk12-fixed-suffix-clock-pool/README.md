@@ -1064,3 +1064,60 @@ amplitude. Rank three adds one localized direction, necessarily
 supplied by \(d^{\odot2}\) if the amplitude is nonuniform. No case
 containing the raw indicator is excluded by this transfer, and the
 unrestricted real nineteen-stage interval is unchanged.
+
+## The pure raw indicator excludes the remaining rank-two core
+
+Suppose the maximal core \(U\) has rank two. By the preceding result
+it contains \(\mathbf1_t\); the remaining dirty-label cases then force
+one dirty label, uniform nonzero amplitudes, and
+\(U=\langle d,\mathbf1_t\rangle\). The fixed order-twelve chart and
+the genuine square-resolvent payment are unchanged.
+
+Subtract only the fixed **off-raw** suffix rows from the rational read
+with denominator \(\Delta^2\), calling the resulting numerator
+functional \(\Lambda_{\rm off}\). The full raw output pool is zero.
+Count the distinct clocks of living off-raw prefix rows, adjoining
+\(0\) if necessary. Any monic nodal on this set has zero residual
+reads through numerator degree fifteen. There are at most nine
+counted labels: \(U\) has prefix rank two, every living off-raw prefix
+row is core-clean, and physical row 1 is core-clean at zero.
+If there are at most seven labels, adjoin \(t\), pad to degree eight
+and apply the preceding rank-two residual with factor \(X(X-t)\).
+If there are eight, adjoining \(t\) gives the preceding unique nonic
+\(X(X-t)q_7\), so the original octic must be \(Xq_7\). But the
+[shared check](rank_two_core.py) gives
+\(\Lambda_{\rm off}(Xq_7)=23\bmod29\), impossible. The monic Cramer
+solution and the residual are integral at the same place as above.
+Thus there are nine distinct core-clean physical prefix rows, each
+living except possibly the physical origin, and \(U\) clears the other
+two coordinates.
+
+Let \(\theta=c_2\ne0\); otherwise row 2 duplicates row 1, contrary
+to the [width-eighteen exclusion](../erk12-eighteen-last-minimum-complete/README.md).
+Here \(d_2=-\theta^2/2\). If row 3 were dirty then uniformity gives
+\(c_3=\theta\), \(d_3=d_2\), so \(A_{32}\theta=0\) and row 3
+duplicates row 2. Also \(d_3=c_3=0\) would duplicate row 1. Thus
+\(d_3=0\), \(c_3\ne0\) and \((Ad)_3=-\theta c_3^2/4\ne0\).
+If \(c_3\ne t\), this row is core-clean but has \(b_3=0\) by
+\(BF_3\subset K\), contradicting saturation. Hence \(c_3=t\);
+rows 2 and 3 exhaust the two core-unclean prefix rows.
+
+At row 4 all genuine cubic defects vanish, since it is living off \(t\).
+Thus \(0=(Ad)_4=A_{42}d_2\), and \(A_{42}=0\). The actual primitive
+reads \((Ac)_4=c_4^2/2\) and \((Ac^{\odot2})_4=c_4^3/3\) now use
+only one nonzero contributing clock \(c_3=t\). Since \(c_4\ne0\),
+they give \(x=c_4=3t/2\).
+
+The nonic nodal \(X(X-x)\widetilde q_7\) is now fixed by its seven
+\(\Lambda_{\rm off}\) equations. At the same mod-29 place \(x=25\),
+the coefficient determinant is 13, and the unique monic solution is
+\(\widetilde q_7=[3,26,8,24,15,4,0,1]\) modulo 29 (ascending).
+The same genuine grade-four input and four-core-clean-read determinant
+apply: \(U\) is onto the two core-unclean prefix coordinates and can
+clear them before the fourth read. The nonzero hull
+\((X-x)\widetilde q_7\) reduces to the four linear roots \(25,28,16,14\)
+and \(X^4+13X^2-6X-4\). The [same product test](rank_two_core.py) on
+all 280 designated-fourth determinants gives \(24\ne0\bmod29\).
+Thus the fixed real suffix cannot have maximal invariant core of
+rank two. Rank three with the actual raw indicator remains; this
+does not exclude the whole fixed suffix or change the unrestricted bound.

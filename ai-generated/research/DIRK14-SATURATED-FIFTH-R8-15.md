@@ -16,8 +16,9 @@ is still 20–21.
 
 The same fixed norm also excludes \(r_8=14\) when the numerical
 \(wH\)-pools are live and the eighth square \(v^2\) has zero scalar
-part (§4). In the whole rank-14 subcell \(M_4=V\) by §5;
-this equality alone does not exclude the remaining cases.
+part (§4). In the whole rank-14 subcell \(M_4=V\) by §5,
+and §6 excludes zero pools. Only live pools with nonzero
+eighth scalar part remain in this saturated rank-14 subcell.
 
 ## 1. The fourth square selects one physical block
 
@@ -567,9 +568,9 @@ omitted root in the existing norm. The third divided
 difference contradicts the same linear or constant factor
 test. No new replay is needed.
 
-This excludes only the rank-14 live-pool, scalar-free square.
-The rank-14 zero-pool and nonzero scalar-part cases are
-not excluded here.
+This excludes the rank-14 live-pool, scalar-free square.
+Zero pools are treated in §6; live nonzero scalar leakage
+remains open in this subcell.
 
 ## 5. The invariant fourth in the whole rank-14 subcell
 
@@ -701,3 +702,279 @@ reductions; a zero at any real fixed-root assignment
 would force the full product zero at a split place.
 This proves the fourth-space equality, not an exclusion
 of the remaining zero-pool rank-14 chart.
+
+## 6. No zero weighted head pools at rank fourteen
+
+Keep \(t=18,z=1,f_5=4,k=2,r_8=14\) in the same real
+normalized chart, and assume the numerical \(wH\)-pools
+vanish. This subcell is impossible. It suffices to
+separate the literal class trace from a single exceptional
+fibre. This does not address live nonzero scalar leakage
+or other DIRK14 width-20 subcells.
+
+**Actual classes and tap fits.** The \(wH^2\)-pools vanish:
+the clock identity confines them to \(S=0\), and the moments
+through six vanish by pairing \(H\mathcal P_3\) with itself
+under \(w\). Here \(S\ne0\) since there are at least eight
+active labels. The scalar \(w\)-pools are the fixed weighted
+Lobatto masses by the same identity, \(w(T)=0\), and the
+weighted moments through twelve. First suppose \(H^2\in X\).
+On each unmasked fibre \(H^2\) is affine in \(H\), so there
+are at most two amplitudes and the local trace \(1,T,H\)
+gives all \((c,T,H)\)-class indicators. At a fixed root
+without a clean class the one or two nonzero amplitudes
+would have zero weighted mass by the two vanishing head
+moments, contrary to its positive fixed mass. Thus every
+fixed root has a clean class and at most one nonzero
+unmasked amplitude. Off the roots \(G=HS\) fixes that
+amplitude. The clean class may contain duplicates: use
+its earliest forward representative throughout, and
+aggregate only actual prefix taps. Since the full localized head span is
+weighted orthogonal to the positive scalar \(\mathcal P_6\),
+rank sixteen gives \(16=7+1+m\), so \(m=8\). Active and
+mask ordinary class sums are zero except possibly at
+\(c=1\), which is silent in all anchored inverse inputs.
+Clean sums are the fixed positive \(\beta_r^0\).
+
+Write \(K\) for the eight-label active hull. As in §5 the
+\(qH\)-pools are \(\kappa/K'\) with \(\kappa\ne0\), and
+\(q(T)=0\). The scalar \(q\)-pool fraction is
+\(\kappa S/(G K)\): its off-grid residues follow from the
+clock identity; shares have \(S=0\), so only simple poles
+are possible. Its degree gap is at least eleven, hence
+the remaining fixed-node differences vanish by moments
+through nine.
+
+At an actual proper clean row \(a\), let \(K_a\) be the
+hull of active labels already occurring strictly before
+it, \(m_a=\deg K_a\), and \(L_a=K/K_a\). The scalar taps
+to each earlier active class, multiplied by its common
+\(H\), annihilate degrees through three since
+\(A(H\mathcal P_3)\subset F_7\); \(AT\in F_4\) gives zero mask tap sum.
+At the first proper clean, \(m_a\le4\) would kill all the
+active taps by Vandermonde and demand incompatible
+diagonals \(a/2\) and \(a/3\) with only 0 and \(a\) left.
+Thus \(m_a\ge5\) there and at later cuts. Let \(U_a\) be
+the numerator of those \(H\)-weighted taps over \(K_a'\),
+\(\deg U_a\le m_a-5\). The scalar tap fraction is the
+interval-\([0,a]\) quadrature on the seven fixed \(G\)-roots
+plus \(S U_a/(G K_a)\): as for \(q\) the off-grid residues
+match and the shared poles are only simple. Its degree
+gap is at least eight, and the actual scalar primitives
+through input degree six are exact on the clean row.
+
+Write \(I_a(r)=J[G/(x-r)](a)\) at a proper fixed root \(r\).
+If \(r\) is a proper clean row later than \(a\), there is
+no clean tap at \(r\) yet. At \(r\notin K_a\) this gives
+\(S(r)U_a(r)/K_a(r)=-I_a(r)\); since \(I_a(r)\ne0\),
+\(S(r)\ne0\) and \(r\) cannot be active anywhere. At a
+share in \(K_a\), subtract the actual scalar head tap
+\(U_a(r)/(H_rK_a'(r))\) from the residue comparison:
+\((G'(r)/H_r-S'(r))U_a(r)/K_a'(r)=I_a(r)\).
+At a share the actual \(q\)-head sum is \(\kappa/(H_rK'(r))\),
+whereas the scalar \(q\)-residue is \(\kappa S'(r)/(G'(r)K'(r))\).
+Subtracting gives in both cases
+\[
+ q_{\rm clean}(r)=-\frac{\kappa I_a(r)}
+                        {G'(r)U_a(r)L_a(r)}.                 \tag{1}
+\]
+All divisors here are nonzero. In particular a later
+proper shared clock must already have a mismatched head
+before \(a\).
+
+**One causal projection, three clean cuts.** Sum classes
+at their last reverse representatives, with zero insertion
+elsewhere. Write \(N'=\pi N\iota,\ B=\pi b,\ Q=\pi q,\ y=1-c\),
+so \(\ker\pi=V\) and \(N'\) is lower triangular. The true
+anchored inverse scalar discrepancies for degrees \(4,5,6\)
+are padded \(M_5,M_6,M_7\) respectively (both omitted rows
+are at \(y=0\)). The insertion from \(V=M_4\) advances into
+\(M_5\). Thus the respective projected error caps are
+\(Q\mathcal P_1,Q\mathcal P_2,Q\mathcal P_3\), and also
+\(N'(Q\mathcal P_1)\subset Q\mathcal P_2\) by
+\(q\mathcal P_1\subset M_5\).
+
+For clean \(a\), use the monic anchored degree-six input
+\(p_a=y\prod_{r\ne a}(y-(1-r))\) over the other five proper
+fixed roots. Write \(F_a=\prod_{r\ne a}(x-r)\),
+\(S_a(x)=\int_x^1(1-u)F_a(u)\,du\), so
+\(Jp_a(1-x)=-S_a(x)\). The input \(Bp_a\) and actual
+advance vanish on the strict forward suffix after \(a\).
+The error \(Q P_a(c)\), \(\deg P_a\le3\), has
+\(L_a\mid P_a\) by its zeros at all those late heads,
+where \(Q\ne0\) and the ideal output is zero (also at
+\(y=0\)). At each later proper clean \(r\),
+\(q_{\rm clean}(r)P_a(r)=\beta_r^0 S_a(r)\).
+
+The single-cut ratio cancels by Fubini:
+\[
+ \beta_r^0 G'(r)S_a(r)=\nu_a I_a(r),
+                  \qquad \nu_a=\beta_a^0(1-a)F_a(a).
+\]
+Indeed integrate \((1-x)L_a^D(x)J[xL_r^D](x)\) in both
+orders, with \(L_r^D=D/((x-r)D'(r)), D=G/x\).
+Exact Lobatto quadrature through thirteen reads only \(a\)
+in the first order and only \(r\) in the second. Therefore
+(1) gives \(P_a=-\nu_a U_a L_a/\kappa\) whenever there
+are more than \(m_a-5\) later proper clean reads. Also,
+\([x^3]P_a\) is common across cuts: the anchored monic
+degree-six inputs differ by degree at most five, and that
+projected error cap is quadratic in the **same** \(Q\)
+direction, nonzero on all eight active labels.
+
+Let \(a,b,c_*\) be the first three distinct proper clean
+labels. Already \(m_b\le6\) is impossible: pad \(U_a\)
+by \(K_b/K_a\) and compare (1) from \(a,b\) on the four
+remaining proper roots. The two affine unknowns have a
+nonzero \(4\times4\) fixed determinant in every order.
+If \(m_{c_*}\le7\), pad each numerator to
+\(Z_i=U_i K_{c_*}/K_i\), \(i=a,b,c_*\), of common
+degree cap \(d=m_{c_*}-5\le2\). The four contacts
+\(I_a Z_b=I_b Z_a\) and three contacts \(I_a Z_{c_*}=I_{c_*}Z_a\)
+follow from (1) at the respective later roots (the shared
+clock guard keeps the cancelled factors nonzero).
+The inverse fits apply at all three cuts since there are
+five, four, three later clean reads. In
+\(P_i=-\nu_i Z_i L_{c_*}/\kappa\), their common cubic
+coefficient gives two linear equalities on
+\(\nu_i[x^d]Z_i\), hence on \(\nu_i[x^2]Z_i\) after padding
+to quadratics (both trivial when \(d<2\)).
+The nine homogeneous contacts have nonzero \(9\times9\)
+determinant in every ordered triple. Thus all eight active
+classes have debuted before the third proper clean.
+The mask representative is at the first nonzero forward
+physical clock, where \(C(2)\) gives cubic defect
+\(\tau^3/6\ne0\) (see the [local-cubic proof](DIRK14-LAST-WEIGHTED-LOCAL-CUBIC.md#5-a-one-dimensional-forward-core-forces-the-fourth-pure-rank-to-be-two)).
+The origin representative is the literal first row.
+So neither interleaves in the first four retained
+inverse rows, which are proper clean.
+
+**Four-read contradiction.** Call those four distinct
+reflected roots \(x_i\), and put \(V_i=B_i/Q_i\ne0\) on
+them by (1). For \(p_k=y\prod_{i=1}^k(y-x_i)\), \(k=3,4\),
+the causal scalar caps above make \(V_iJp_3(x_i)\) affine
+on the first three and \(V_iJp_4(x_i)\) quadratic on all
+four. Denote the two divided-difference rows by \(A_i\)
+and \(B_i^*\) (with \(A_4=0\)). A fixed unit pivot
+\(A_3B_4^*\ne0\) expresses the four \(V_i\) as linear
+forms \(L_i(X,Y)\), with \(X=V_1,\ Y=V_2\).
+
+Fit anchored degree-four \(h_0,h_1\) by \(1/V_i,x_i/V_i\)
+respectively. The actual prefix equalities \(Bh_0=Q\),
+\(Bh_1=yQ\), and \(N'(Q\mathcal P_1)\subset Q\mathcal P_2\)
+make each list \(V_i Jh_j(x_i)\) quadratic, since the
+scalar degree-four error is affine. If \(l_j\) are the
+four cardinal polynomials and
+\(\Delta_i=\prod_{k\ne i}(x_i-x_k)\), these two third
+differences say
+\[
+  \sum_{i,j}\frac{J[y l_j](x_i)}{\Delta_i x_j}
+       \frac{V_i}{V_j}=0,\qquad
+  \sum_{i,j}\frac{J[y l_j](x_i)}{\Delta_i x_j}
+       \frac{x_j V_i}{V_j}=0 .
+\]
+Clear the actual nonzero product of the four \(V_i\)
+and substitute the \(L_i\). The two homogeneous quartics
+would have the common projective zero \((X,Y)\ne(0,0)\).
+The eight degree-seven shifts have a nonzero Sylvester
+determinant in every order, ruling out every such zero,
+including at infinity. No moving value is normalized in
+the fixed-root test.
+
+**The exceptional trace.** It remains to rule out \(H^2\notin X\).
+First \(wT\in M_3\subset V\) by true grade-three/grade-ten
+pairing and clock locality. Also \(wH,CwH\in M_5\) by the
+true \(H,CH,C^2H\in F_5\) lifts. Comparing the two affine
+multipliers gives \(wH\equiv k_0q\bmod V\). If \(k_0\ne0\)
+the zero \(wH\)-pools kill the scalar \(q\)-pools; the clock
+identity and \(q(T)=0\) then confine the \(qH\)-pools to
+\(S=0\), where their moments through six kill them. The
+local trace would give \(q\in V\). Thus \(wH,wT\in V\).
+
+We need the actual two local reverse pivots, before any
+class interpretation. The first raw nonzero \(yb\) pivot
+at \(s\) has diagonal \(s/2\) by \(D_2=0\), and
+\(d=D_3\) first reads there as \(b_i s^3/6\ne0\).
+Strict growth gives \(M_3=\mathbb R d\subset M_4=V\).
+Localize \(u=d|_s\) and choose a local second axis \(e\)
+with zero at the first pivot, so \(d=u+\lambda e\)
+(take \(u=d,\lambda=0\) if \(V\) is all at \(s\)).
+Project causally off \(u\) at the first pivot with base
+\(B_s\), operator \(N_s\), \(E=\pi_s e\),
+\(R=\pi_s Nu\) and \(\kappa_s=b_i/u_i\).
+The actual mates are
+\[
+ N_s(B_s y)=B_s y^2/2-\kappa_s sR,\qquad
+ N_s(B_s y^2)=B_s y^3/3+\lambda E-\kappa_s s^2R .
+\]
+Since \(Nd\in V\) and \(e\) has zero at the erased pivot,
+\(R=\theta E-\lambda N_s E\) for some \(\theta\). Hence
+\(R=0\) strictly before the first \(E\) pivot, where the
+two mates disallow any earlier retained weighted row.
+If the \(E\) pivot were unweighted and \(\lambda\ne0\),
+the first mate would give \(R=0\) there and the second
+\(E=0\). If \(\lambda=0\), \(R=\theta E\ne0\) (otherwise
+the first retained weighted row has incompatible
+diagonals; one exists by the preserved first moment).
+Its first mate then also disallows an unweighted pivot.
+Thus the second local pivot is weighted at \(t_*\ne0\).
+It cannot have \(t_*=s\), when \(\lambda=0\): subtract
+\(s\) times the first mate from the second there, with
+zero input through that row but ideal difference
+\(-B_s s^3/6\ne0\).
+
+Because \(v^2=L^2H^2\in W_8\subset X\), any failing
+\(H^2\)-trace is at the root \(\ell\) of \(L\); its
+three or more unmasked amplitudes force
+\(G(\ell)=S(\ell)=0\). The local axis there detects
+\(H^2\), and the other one kills it. But \(d\) kills
+the genuine \(H^2\in F_{10}\); thus \(d\) is local
+on the other axis \(u=d\), and the exceptional axis
+is exactly the second pivot \(t_*=1-\ell\).
+
+Project causally off both axes, with zero reinsertion
+at their two pivots. For anchored \(p\) through degree
+three the true scalar error is padded \(M_4=V\).
+The insertion differences are fixed pivot ratios of
+\(bp\), thus fixed multiples of \(d\,p(s)\) and
+\(e\,p(t_*)\). Precisely the first ratio is \(\kappa_s\) and the second
+is \(\kappa_*=(B_s)_{i_*}/E_{i_*}\) at the second pivot.
+The first term advances to zero in the quotient by
+\(Nd\in V\). At the actual first nonzero retained \(By\)
+row, of clock \(a\), the one coefficient
+\(\eta=\kappa_*(\pi Ne)_a/B_a\) is thus common to
+\[
+ \delta a^j=a^{j+1}/(j+1)-\eta t_*^j,\qquad j=1,2,3 .
+\]
+Adjacent elimination gives
+\(\eta t_*(a-t_*)=a^3/6\) and
+\(\eta t_*^2(a-t_*)=a^4/12\), so \(a=2t_*\).
+
+The localized \(G(c)w=G(\tau)wT+S(c)wH\in V\) puts
+the ordinary base at each off-grid clock in \(V\)
+by dividing by \(G(c)(1-c)\) there, so the double
+projection erases it. No division is used at \(y=0\),
+which is on-grid and silent. The pivot covectors are
+local and kill constants, so the projections preserve
+the first moment \(1/2\). Thus \(a\) and
+\(t_*=1-\ell\) are both nonzero fixed reflected labels.
+If \(t_*=1\), then \(a=2\) is outside the grid, and if
+\(a=1\), \(D(1/2)=-5/64\ne0\). For two proper labels,
+the Euclidean remainders of \(D(x),D(2x)\) modulo 5
+are \(2+4x+4x^5,\ 3+2x+4x^2,\ 2+3x,\ 4\);
+both leading coefficients are units. Thus the
+characteristic-zero polynomials have no common
+root. This also excludes the exceptional trace.
+
+
+Run python3 -B dirk14-saturated-fifth-origin/proper.py --zero-pool
+from this research directory. At split primes
+\(1361,202751,202987\), the products over 30 clean pairs
+and 120 clean triples are respectively
+\((848,1360),(168513,78975),(133943,191273)\).
+For the 360 ordered proper four-tuples the products are
+\(533,45589,104137\) at \(1237,202751,202987\), respectively
+(1361 is unused for this latter gate). All interpolation
+and pivot divisors reduce to units. The determinants use
+only fixed roots, so a characteristic-zero zero would
+force a zero among the fixed orders at a split place.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact fixed-root factor and invariant-fourth tests for the saturated fifth chart."""
+"""Exact fixed-root tests for saturated DIRK14 fifth-space charts."""
 from itertools import combinations, permutations
 from math import comb, isqrt, prod
 from sys import argv
@@ -10,7 +10,7 @@ def leg(n,j):
 assert [56*d for d in D] == [(j+1)*leg(7,j+1) for j in range(7)]
 H8 = [leg(6,j)+leg(7,j) for j in range(8)]
 
-def run(p, expected, *, invariant_fourth=False):
+def run(p, expected, *, invariant_fourth=False, zero_pool=None):
     assert p>8 and 429 % p and all(p % i for i in range(2,isqrt(p)+1))
     inv = lambda x: pow(x,-1,p)
     def ev(f,x):
@@ -32,6 +32,24 @@ def run(p, expected, *, invariant_fourth=False):
         return out
     def det(M):
         n=len(M)
+        if n >= 8:
+            # The larger fixed-root rank tests use modular elimination.
+            A=[row[:] for row in M]
+            ans=1
+            for j in range(n):
+                k=next((k for k in range(j,n) if A[k][j]),None)
+                if k is None:
+                    return 0
+                if k!=j:
+                    ans=-ans
+                    A[k],A[j]=A[j],A[k]
+                x=A[j][j]
+                ans=ans*x%p
+                v=inv(x)
+                for k in range(j+1,n):
+                    z=A[k][j]*v%p
+                    A[k]=[(u-z*w)%p for u,w in zip(A[k],A[j])]
+            return ans%p
         return sum((-1)**sum(a>b for i,a in enumerate(sig) for b in sig[i+1:])
                    *prod(row[j] for row,j in zip(M,sig))
                    for sig in permutations(range(n)))%p
@@ -59,6 +77,68 @@ def run(p, expected, *, invariant_fourth=False):
     grid=[0,1]+roots
     beta={x:J(hull(y for y in grid if y!=x),1)*inv(ev(hull(y for y in grid if y!=x),x))%p for x in grid}
     assert all(beta.values()) and all(ev(H8,x) for x in roots)
+    if zero_pool=="clean":
+        # Uniformly omit 429 in G=xD; that only scales the contact rows.
+        I={(a,r): J(hull((0,*(s for s in roots if s!=r))),a)
+           for a,r in permutations(roots,2)}
+        assert all(I.values())
+        nu={a:beta[a]*(1-a)*prod(a-r for r in roots if r!=a)%p for a in roots}
+        assert all(nu.values())
+        d2,d3=[],[]
+        for a,b in permutations(roots,2):
+            d2.append(det([[I[a,r],r*I[a,r]%p,I[b,r],r*I[b,r]%p]
+                           for r in roots if r not in (a,b)]))
+        def block(u,v,w,x):
+            return [z*xk%p for z in (u,v,w) for xk in (1,x,x*x)]
+        for a,b,c in permutations(roots,3):
+            rows=[block(-I[b,r],I[a,r],0,r) for r in roots if r not in (a,b)]
+            rows += [block(-I[c,r],0,I[a,r],r) for r in roots if r not in (a,b,c)]
+            rows += [[0,0,nu[a],0,0,-nu[b]%p,0,0,0],
+                     [0,0,nu[a],0,0,0,0,0,-nu[c]%p]]
+            d3.append(det(rows))
+        result=(prod(d2)%p,prod(d3)%p)
+        assert len(d2)==30 and len(d3)==120 and all(result) and result==expected
+        print(f"{p}: 30 two-clean and 120 three-clean orders; products {result}")
+        return
+    if zero_pool=="four":
+        assert sorted((1-r)%p for r in roots)==roots
+        def mul(f,g):
+            out=[0]*(len(f)+len(g)-1)
+            for i,x in enumerate(f):
+                for j,y in enumerate(g):
+                    out[i+j]=(out[i+j]+x*y)%p
+            return out
+        rec=[]
+        for xs in permutations(roots,4):
+            p3,p4=hull((0,*xs[:3])),hull((0,*xs))
+            A=[J(p3,x)*inv(ev(hull(y for y in xs[:3] if y!=x),x))%p
+               for x in xs[:3]]+[0]
+            H=[hull(y for y in xs if y!=x) for x in xs]
+            Id=[inv(ev(f,x)) for f,x in zip(H,xs)]
+            B=[J(p4,x)*v%p for x,v in zip(xs,Id)]
+            assert A[2] and B[3]
+            # Each [v,u] means u X+v Y.
+            L=[[0,1],[1,0],[-A[1]*inv(A[2])%p,-A[0]*inv(A[2])%p]]
+            L.append([-sum(B[j]*L[j][k] for j in range(3))*inv(B[3])%p for k in range(2)])
+            C=[[J([0]+H[j],x)*Id[i]*Id[j]*inv(xs[j])%p
+                for j in range(4)] for i,x in enumerate(xs)]
+            F,G=[0]*5,[0]*5
+            for j in range(4):
+                f=[1]
+                for k in range(4):
+                    if k!=j:
+                        f=mul(f,L[k])
+                for i in range(4):
+                    v=C[i][j]
+                    for k,u in enumerate(mul(f,L[i])):
+                        F[k]=(F[k]+v*u)%p
+                        G[k]=(G[k]+v*xs[j]*u)%p
+            value=det([[0]*k+f+[0]*(3-k) for f in (F,G) for k in range(4)])
+            assert value, (p,xs)
+            rec.append(value)
+        assert len(rec)==360 and prod(rec)%p==expected
+        print(f"{p}: 360 ordered four-read quartic resultants; product {expected}")
+        return
     if invariant_fourth:
         assert sorted((1-r)%p for r in roots)==roots
         ratios={}
@@ -117,8 +197,13 @@ def run(p, expected, *, invariant_fourth=False):
 if argv[1:]==["--invariant-fourth"]:
     for prime, expected in [(1361,(1276,85)),(202751,(166098,54511)),(202987,(168046,154115))]:
         run(prime,expected,invariant_fourth=True)
+elif argv[1:]==["--zero-pool"]:
+    for prime, expected in [(1361,(848,1360)),(202751,(168513,78975)),(202987,(133943,191273))]:
+        run(prime,expected,zero_pool="clean")
+    for prime, expected in [(1237,533),(202751,45589),(202987,104137)]:
+        run(prime,expected,zero_pool="four")
 else:
-    assert not argv[1:], "expected no argument or --invariant-fourth"
+    assert not argv[1:], "expected no argument, --invariant-fourth or --zero-pool"
     for prime, expected in [
         (1237,[274,288,751,461,540]),
         (1361,[372,1258,155,1178,1334]),

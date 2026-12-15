@@ -61,3 +61,9 @@ The [repeated-fourth-receiver theorem](erk12-nineteen-aligned-earlier-localized-
 also rules out a first proper living receiver in the fourth comparison
 position when it repeats the immediately preceding label and the
 stated terminal and raw-space hypotheses hold. It needs no calibration.
+
+The [continuation proof](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CONTINUATIONS.md)
+treats the later comparison labels without assuming either of the last
+two seeds is new. It excludes the calibrated critical third label and
+the noncritical case with four distinct initial labels in the stated
+seven-living chart.

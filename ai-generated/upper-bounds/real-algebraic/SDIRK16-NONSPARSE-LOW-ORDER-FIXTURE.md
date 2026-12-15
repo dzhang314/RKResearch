@@ -106,3 +106,7 @@ ordinary rooted equations through order six, and separates
 satisfied conditions comes from the construction and the
 previous integration argument; the arithmetic separation
 shows the ordinary order is exactly six.
+
+A separate [order-eight fixture](SDIRK16-NO-PAID-KERNEL-FIXTURE.md)
+also shows that one cannot infer a length-three mean-kernel generator
+from lower-order rooted accuracy. It fails the order-ten rank tests.

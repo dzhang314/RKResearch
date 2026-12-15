@@ -25,6 +25,10 @@ raw-origin configurations.
 In a different rank-one-head chart, the [calibrated six-label proof](research/ERK12-FOUR-CORE-SIX-LABEL-EXCLUSION.md)
 excludes both the critical and noncritical third label under the
 stated early comparison and terminal hypotheses.
+The [continuation proof](research/erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CONTINUATIONS.md)
+also rules out both later repeated-label alternatives, completing the
+stated calibrated seven-living, wholly raw rank-one-head chart. This
+does not change the unrestricted real interval.
 
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior

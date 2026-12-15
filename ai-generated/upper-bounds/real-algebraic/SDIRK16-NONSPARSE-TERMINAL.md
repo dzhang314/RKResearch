@@ -704,3 +704,8 @@ stage-bound claim is made.
 The [paid third-old kernel](SDIRK16-THIRD-OLD-KERNEL.md) changes the
 distinguished pair and gives separate endpoint restrictions when the
 second old defect is nonzero. It does not cover all such tableaux.
+
+For the [complementary old pair without an early mean kernel](SDIRK16-COMPLEMENTARY-OLD-PAIR.md),
+the endpoint and first-row conditions exclude the masked cases and
+constrain the unmasked case by a polynomial. This is not a closure
+of the unmasked case or of the other old-pair family.

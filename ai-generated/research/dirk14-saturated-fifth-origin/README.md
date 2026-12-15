@@ -1,4 +1,4 @@
-# The first retained DIRK14 origin endpoint has nonzero projected base
+# Chronology of the first retained DIRK14 origin endpoint
 
 **Scoped result.** Use the normalized real ordinary order-14
 width-20, terminal-one \(C(2)\) chart with \(t=18\) (the last
@@ -16,10 +16,14 @@ This covers an escape of the
 noncore fourth-column square at forward clock zero: that
 column is \(HL(C)\) with \(\deg L\le1\), so a local nonzero
 \(e_0((HL)^2)\) implies \(e_0(H^2)\ne0\).
-This is a written chart restriction with one exact replay, not
-a theorem that the exceptional clock is always zero, a Lean
-certificate, or an exclusion of the remaining weighted case.
-The unrestricted real interval remains 20–21.
+If additionally no nonzero forward clock in the prefix has a
+clean row (\(T_i=H_i=0\)), the first endpoint is not the fourth
+weighted nonzero debut; it must be one of the first three.
+The additional assumption is used only for the fourth-weighted
+proof. Both statements concern exact written chart restrictions,
+not a Lean certificate or a theorem that the exceptional clock
+is always zero. The earlier weighted cases remain open, and
+the unrestricted real interval remains 20–21.
 
 ## The shared one-endpoint bank
 
@@ -234,14 +238,11 @@ vanish. This again forces \(W_{i_e}=0\).
 So a putative pure first endpoint lies strictly between
 the third and fourth weighted debuts.
 
-## Direct cut at a pure first endpoint
+## Common three-debut data
 
-Suppose \(B_{i_e}=0\). The shared bank shows \(W_{i_e}\ne0\)
-and exactly three earlier weighted labels \(a,b,c\), in
-chronological order (rename \(b_*=b\)). None equals \(\theta\)
-because \(E\) is nonzero on every retained endpoint row.
-
-### The fourth clock and head are forced
+In both cuts below, the first three weighted labels \(a,b,c\)
+debut strictly before the first endpoint row, so all are
+off-endpoint. Use \(b\) for the earlier \(b_*\).
 
 Put \(p_3=x(x-a)(x-b)\) and \(F=Jp_3\). Its actual input is zero
 through \(b\) and its constant error multiplier \(\lambda\) is nonzero
@@ -271,15 +272,32 @@ prefactor it is \(cD+b(b+1)\). In particular \(D\ne0\); \(D=0\)
 would require \(b=0\) or \(-1\). The rescaled endpoint \(\theta\) is
 not assumed to be 1 (it was 1 before rescaling).
 
-Put \(p_4=(x-c)p_3\), \(p_5=xp_4\). The quartic actual scalar input is
-zero through the first endpoint and until the fourth weighted
-debut. With our head sign its ideal primitive on that zero input is
-\(BJp_4=\Omega L\). The first three reads give \(L=A_1-c\), and the
-pure endpoint read gives \(L(\theta)=0\). Consequently
+Let \(p_4=(x-c)p_3,\ U=Jp_4,\ V=J[xp_4]\), and
+\(L=A_1-c=m(x-t_0)\). Let \(Q_2\) be the quadratic fit of
+\(V/F\) on \(1,b,c\). These three values fix it. Then
 \[
- L=m(x-\theta),\qquad
- \theta=-\frac{b(b+1)(3b^2-7b+3)}{2(b-1)^2D}.
+ I=b^2-3b+1,\quad P_*=5b^2-14b+5,\quad
+ t_0=-\frac{b(b+1)(3b^2-7b+3)}{2(b-1)^2D},\quad
+ \eta=\frac{D}{10(b-2)(2b-1)}=\frac15-\frac m4.
 \]
+The shared guards \(b,b\pm1,b-2,2b-1,D,P_*\) are nonzero
+by distinct nonzero knots and the nonzero values of \(F\)
+at the three debuts. The scalar replay supplies the formulas
+and the identities used below. In particular
+\(U=LF+\eta xp_4\): the difference \(U-LF\) has leading
+coefficient \(\eta\) and roots \(0\) (double), \(1,b,c\).
+
+## Direct cut at a pure first endpoint
+
+Suppose \(B_{i_e}=0\). The shared bank gives \(W_{i_e}\ne0\)
+strictly between the third and fourth weighted debuts.
+The input \(Bp_4\) is zero on the strict pre-fourth prefix;
+its genuine quartic read is \(BU=\Omega L\) there.
+At the pure endpoint this gives \(L(\theta)=0\), so
+\(\theta=t_0\).
+
+### The fourth clock and head are forced
+
 All strict pre-fourth rows at labels \(1,b,c\) have
 \(\Omega=BF\); all other nonzero head-only entries have clock
 \(\theta\). A weighted zero clock also has head zero: \(Jp_4(0)=0\)
@@ -332,7 +350,7 @@ defined by
  U_5(r)=u_r Q_5(r),\qquad U_6(r)=u_r Q_6(r)
  \quad (r=1,b,c,d_4).
 \]
-In particular \(Q_5=Q_2-dL\). On the strict pre-fifth prefix at any
+In particular \(Q_5=Q_2-d_4L\). On the strict pre-fifth prefix at any
 off-endpoint row the same reads hold with \(B_rJv_5(r)\),
 \(B_rJ[xv_5](r)\) in place of their ordinary-normalized values and
 \(\Omega_r\) as head. The rational replay shows that
@@ -378,22 +396,185 @@ It is nonzero at \(g\). No primitive fit of the old quartic
 is asserted at the fifth clock; only these two actual quintic
 zero-prefix reads are used.
 
-## Exact replay
+## Direct cut at a weighted fourth endpoint
 
-The rational guard is the product of
-\(b,b+1,b-1,b-2,2b-1,D,b^2-3b+1,5b^2-14b+5\).
-They are nonzero respectively by nonzero distinct weighted
-labels and \(c\ne0\), the two nonzero first primitive ratios,
-the formula for \(c\), \(\theta\ne c\) (factorization of
-\(\theta-c\)), and \(F(c)\ne0\) (its numerator is a nonzero
-prefactor times \(5b^2-14b+5\)). The sextic guard \(h_6\)
-is then nonzero by the fourth-head test. Distinctness of
-\(1,b,c,d_4\) supplies the interpolation denominators.
-The replay uses exact rational functions and exact polynomial
-gcds, not floating-point or order-pattern samples.
+In this part, assume the stated no-clean-row condition and
+suppose the first endpoint is the fourth weighted debut
+\(\theta\). Every weighted nonzero nonendpoint row is head-live:
+\(\pi(wT)=xBT=0\), since \(T\) is constant on the off-origin
+duplicate support of \(d\) and is zero on the origin fibre.
+Thus \(xB\ne0\) off the endpoint forces \(T=0\), and \(H=0\)
+would be a clean row at nonzero forward clock.
 
-Run the exact replay from this directory with Python and SymPy:
+**Matched commutator.** For \(j=4,5\) and \(z=Bp-\Omega q\)
+with \(\deg p\le j,\deg q\le j-4\), its commutator
+\(Kz\) lies in \(\Omega\mathcal P_{j-2}+\mathbb RE\).
+For the head term start in \(M_4\), pay its clock degree,
+and take two advances. If \(z\) vanishes on a prefix with
+\(j-1\) distinct off-endpoint live head labels and an endpoint
+entry, then \(Kz=0\) globally: these prefix reads kill the
+moving polynomial and the endpoint coefficient. At the first
+subsequent failure to match, the diagonal is zero by the
+triangular diagonal-square read, so \(N'z\) and \(N'(xz)\)
+are zero through that row. This also applies to scalar tests
+\(q=0\) in the pure cut.
+
+### All old blocks match through the fifth debut
+
+The two scalar tests \(p_4,xp_4\) have zero input strictly
+before the fourth and give \(BU=\Omega L,\ BV=\Omega Q_2\).
+At the old labels \(1,b\), the quadratic \(Q_2\) is nonzero
+by its definite real quadratic numerators; at \(c\) it is
+nonzero unless \(I=0\). If \(I=0\), then \(c=1+b>0\),
+\(c^2=5b\), \(L(c)=Q_2(c)=0\). With \(y=x(c-x)\) one has
+\(p_4=y(y-b)\), \(U(c)=V(c)=0\), and
+\[
+ J[x^2p_4](c)=-\int_0^c y(y-b)^2\,dx<0 .
+\]
+The paid scalar sextic \(x^2p_4\), still zero as an input
+before the fourth, therefore prevents an incompatible \(c\)
+repeat even in this resonance. Thus the three old ratios
+are compatible on the entire strict pre-fourth prefix.
+
+Choose \(\kappa\) so that \(P=F+\kappa p_4\) matches the head
+ratio \(u_\theta=\Omega_\theta/B_\theta\) at the fourth.
+For \(z=BP-\Omega\), its true degree-four head fit is
+\[
+ L_P=x-c+(\kappa-1)L,\quad JP=L_P F+(\kappa-1)\eta xp_4,\quad
+ (\kappa-1)\eta\theta=\kappa L_P(\theta).
+ \tag{1}
+\]
+The last equation is the fourth primitive read, and excludes
+\(\kappa=0,1\). This matched input refunds its commutator.
+At any first mismatch repeating an old clock, its true
+primitive reads (one earlier matched, one failing) have two
+independent \((B,\Omega)\) pairs. The degree-four read has
+no \(E\) term, so \(JP=L_P=0\) there. At \(\theta\) this
+would give \(\kappa=1\) by (1). At an off-endpoint repeat
+the degree-five read of \(xz\) also gives \(M_P=0\), with
+\[
+ M_P=(x^2-c^2)/2-cL/2+(\kappa-\tfrac12)Q_2
+\]
+fitted by \(J[xP]/F\) on \(1,b,c\).
+At \(1,b\), substitution of \(L_P=0\) into \(M_P\) leaves
+nonzero rational prefactors times respectively \(R(b)\),
+\(b^4R(1/b)\), where
+\[
+ R(b)=(5b^2-19b/10)^2+(639b^2/100-5b+1)>0 .
+\]
+The substitution denominators are nonzero since \(L_P(r)=0\)
+and \(r\ne c\) require \(L(r)\ne0\). At \(c\), \(L_P(c)=0\)
+requires \(I=0\); the scalar sextic \(x(x-\theta)p_4\) is
+zero as input strictly before the fifth, and at two
+incompatible \(c\)-rows its true read would force the same
+nonzero integral \(J[x^2p_4](c)\) to vanish.
+
+Thus all four old blocks stay compatible up to the next
+weighted debut \(g\), even when \(I=0\). If the next debut
+also matched, (1) would hold at \(g\ne\theta\). But its
+affine difference
+\(A_*=(\kappa-1)\eta x-\kappa L_P\) is not identically zero:
+the slope and constant have guarded numerators proportional
+to
+\((4\kappa+1)(3(b-1)^2\kappa+D)\) and
+\((9b^2-21b+9)\kappa+D\). Joint vanishing would force
+either \(b^2-b+1=0\) or \((b-2)(2b-1)=0\).
+Hence \(g\) is the first mismatch and has zero actual diagonal.
+
+### The fifth pin and the two matched quintics
+
+Set \(v_5=(x-\theta)p_4,\ Q_5=Q_2-\theta L\),
+\(K_0=(\kappa-1)\eta\), \(A=(V-Q_2F)/(xp_4)\), and
+\(T_1=-c\eta/2+(\kappa-\tfrac12)A\).
+At \(g\) the true reads of \(JP,J[xP],Jv_5\) share one
+head amplitude. The two paired eliminants, after dividing
+by \(xp_4(x-c)\), give
+\[
+ A(g)+(\kappa-1)C_0(g-d_0)=\theta\eta,\qquad
+ (\kappa-\tfrac12)\bigl(A(g)+(\kappa-1)C_0(g-d_0)\bigr)
+       =\eta[c+(\kappa-1)(g+c)]/2,
+\]
+where \(d_0=2t_0-c\) and
+\(C_0=(b-1)^2D/[5(b-2)(2b-1)P_*]\).
+The factorizations use
+\(LA-\eta Q_2=C_0(x-c)(x-d_0)\) and
+\(J[xP]-M_P F=xp_4 T_1\). Therefore
+\[
+ g=\frac{(2\kappa-1)\theta-\kappa c}{\kappa-1}.
+\]
+In particular \(\kappa\ne\tfrac12\) since \(g\ne c\).
+Let \(s_*=A_*'\ne0,\ u_g=\Omega_g/B_g\). Since
+\(JP(g)=u_g L_P(g)\),
+\(JP-L_P F=K_0xp_4\) forces \(L_P(g)\ne0\), and
+\[
+ \xi=\frac{v_5(g)}{P(g)-u_g}=-\frac{L_P(g)}{s_*}\ne0 .
+\]
+
+Now \(z_1=(x-g)z\) and \(z_2=Bv_5-\xi z\) match through
+the fifth debut. Their refunded commutators vanish globally
+by the four nonendpoint live head labels. At the first
+later failure of either input, the diagonal and both
+outputs are zero. A failure must occur by the sixth weighted
+debut: if both matched at a new weighted label \(h\ne g\),
+then \(P(h)=\Omega_h/B_h\) and \(v_5(h)=0\), impossible.
+The quintic primitive and head polynomials of these two
+inputs are
+\[
+ F_1=J[(x-g)P],\quad L_1=M_P-gL_P,\qquad
+ F_2=J[v_5-\xi P],\quad L_2=Q_5-\xi L_P .
+\]
+At an off-endpoint failure their zero reads make
+\(L_2F_1-L_1F_2=0\) at its clock. At a failure on the
+endpoint, subtract the first endpoint read for each
+primitive scaled by the ratio of \(E\)-entries. The
+effective pair of base and head is nonzero, since a zero
+pair could not produce a first mismatch at this same
+clock. Thus the same determinant must vanish there too.
+
+In fact the exact determinant is
+\[
+ L_2F_1-L_1F_2=-\frac{A'}2\,xp_4(x-c)(x-g)^2,\qquad
+ A'=[x]A=D/(3P_*)\ne0 .
+\]
+After division by \(xp_4\) it is \(L_2t_1-L_1t_2\), with
+\(t_1=T_1-gK_0,\ t_2=A-\theta\eta-\xi K_0\).
+The earlier fifth eliminants \(K_0L_2-L_Pt_2\) and
+\(L_Pt_1-K_0L_1\) vanish at \(c,g\); multiplying by
+\(t_1,t_2\) and adding proves those two roots without
+dividing by \(L_P(c)\). The cubic leading coefficient is
+\(-A'/2\), and the replay checks constant \(A'cg^2/2\), giving
+the repeated \(g\) root. A failure at the endpoint or any
+new weighted clock is impossible.
+
+At an old off-endpoint repeat, both \(F_i,L_i\) must vanish
+because of the independent base/head pair; hence the determinant
+would have a double root. This excludes simple roots \(1,b\).
+At \(g\), the exact identity \(L_1(g)=-g(2\kappa-1)A'L_P(g)/(2\kappa)\)
+excludes failure. At \(c\) with \(I\ne0\), the two
+conditions \(L_1(c)=L_2(c)=0\) give
+\(Q_2(c)/L(c)=2\theta-c=\theta+(\kappa-1)\xi\).
+Consequently \(g-\theta=\kappa\xi\), while
+\(s_*\xi=-L_P(g)=-K_0\theta/\kappa-\kappa L_P'\xi\)
+forces \(\xi=-\theta/\kappa\), so \(g=0\), impossible.
+With \(I=0\), \(J[xP](c)=0\) because \(M_P(c)=0\).
+The paid sextic \(xz_2\) also has zero output through the
+failing row, so its two incompatible \(c\)-reads force
+\(J[x(v_5-\xi P)](c)=J[x^2p_4](c)=0\), again contradicting
+the signed integral. This exhausts all possible first
+failures and excludes the weighted fourth endpoint.
+
+## Exact replays
+
+For the shared and pure arithmetic, run:
 
     python3 -B scalar.py
 
+For that same replay plus the weighted fourth identities, run:
+
+    python3 -B weighted_fourth.py
+
+Both use SymPy exact rationals and polynomial gcds. In the
+pure case the additional guards \(I\) and \(h_6\) are nonzero
+respectively by \(\theta=t_0\ne c\) and by the fourth-head
+test; the weighted proof does not remove \(I=0\).
 The earlier fixed Lobatto replay cited above is reused unchanged.

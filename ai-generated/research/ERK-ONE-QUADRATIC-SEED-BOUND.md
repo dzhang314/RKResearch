@@ -241,3 +241,36 @@ the odd bound gives $1+\lceil3(r-1)/2\rceil=3r/2$ positions for
 $\beta$. In particular $r=12$ uses the just-established $r=11$
 case with no additional factorial. This is a written reduction of the
 hypotheses, not a Lean certificate for the restricted statement.
+
+## Why the native mixed-product step needs a different proof
+
+The restricted class is the A/C closure of the leaf and the **fixed**
+size-five fork with branch sizes \((2,2)\), not all trees with one
+binary nonleaf fork. The [native dependent grade-five proof](../lean/RKCert/ReviewedNative/ERKGradeFiveDependent.lean)
+uses the mixed product \(\mathbf g\odot A\mathbf g\) in the grade-five defect
+space, where
+\begin{equation}
+  \mathbf g\coloneqq A\mathbf c-\mathbf c^{\odot2}/2 .
+\end{equation} The restricted
+equations alone do not even imply that the output kills this product.
+
+For an exact example take the [tree-adjacency tableau](ERK-SCALAR-FIXED-CLOCK-POLE-TEST.md#realizing-the-blind-directions-with-one-fixed-integer-stage-matrix):
+one stage per rooted shape through size six, with \(A_{tu}\) the
+multiplicity of \(u\) among the immediate children of \(t\). In
+[`tree_data(6)` order](canonical-rk-realization/minimal_check.py), the
+output row is the following vector divided by 1440:
+
+```text
+475, 897, -560, 600, 355, 1230, -275, 190, -139, 102, 60, -1464,
+-1494, 108, -66, -54, 30, 27, -34, -13, 8, 30, -10, 6, 4, -2, 8,
+1424, -21, 18, 8, -4, -6, 10, -6, -4, 2
+```
+
+All 32 word tests and the three fixed-fork tests through size six
+are exact. The sole changed elementary weight is the root with a
+size-two branch and a tall size-three branch, increased from \(1/72\)
+to \(73/72\). It occurs with coefficient one in \(\mathbf g\odot A\mathbf g\), so
+\(\mathbf b^{\mathsf T}(\mathbf g\odot A\mathbf g)=1\), while
+\(\mathbf b^{\mathsf T}\mathbf g^{\odot2}=0\). This is a nonimplication at
+37 stages, not a claim about minimum width. The written argument
+above replaces the mixed-product step rather than assuming it.

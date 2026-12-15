@@ -88,6 +88,9 @@ This proves (4). Conversely, full agreement includes all listed tests.
 The [optimal fixed-list theorem](FIXED-SPINE-LISTS.md) gives the exact
 number and maximum order for each coefficient ring when the list must
 be chosen without seeing the tableau.
+A [separate comparison model](LINEAR-COMBINATION-QUERIES.md) counts
+one scalar linear combination of elementary weights as one query;
+its bounds do not count the trees in that combination.
 For a local ring, a [tail-generator test](LOCAL-SPINE-UPPER.md) can
 use fewer forks than the annihilator rule. Over prime-power residue
 rings it restores the quadratic worst-case test count.

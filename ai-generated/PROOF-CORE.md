@@ -172,6 +172,50 @@ In the [exactly-two DIRK14 chart](research/dirk14-m6-coprime-hard-exactly-two-mo
 
 The DIRK quartic and the [ERK terminal cardinal](research/erk12-nine-row-rank-five-eight-terminal-cardinal/README.md#1-determine-the-actual-terminal-model-from-paid-tests) use the same scalar reconstruction. After rescaling the interval to \([0,1]\), the model has the form \(tg(t)\), with \(\deg g\le d-1\). Both proofs annihilate its integrals against all polynomials of degree at most \(d-2\), with weight \(1\) for DIRK and \(1-t\) for the terminal ERK test. For the lower coefficients of \(g\), the first system is a square Cauchy system. In the second, the weighted equations say that the ordinary moments are consecutive and equal. Subtracting every moment from the first reduces this again to a shifted square Cauchy system. The order conditions pay for the divisions in both cases. Thus the leading coefficient fixes the model in each chart; positivity is not needed for this scalar step. The physical tests that earn the moment equations are different, and the chart conclusions still have their original scope.
 
+### A terminal pairing fixes a two-clock Lobatto lift
+
+Assume real order \(2m\), \(m\ge2\), a zero first row, and a
+unit axis \(T=e_s\) with \(c_s=1,\ b_s
+e0\). If \(P\) has support at one clock \(a\ne1\),
+\(bP\ne0\), and kills the terminal-zero part of \(\operatorname{Ann}(E_{m-1})\),
+then \(P,T\in E_m\). The unique lift \(Q=P+\lambda T\in E_{m-1}\) has model
+\[
+ p(X)=(1-a)\lambda\,\frac{XD_{m-1}(X)}{X-a},
+ \qquad D_{m-1}\in P_{m-1},\quad D_{m-1}(1)=1,\quad D_{m-1}\perp P_{m-2}\text{ for }X(1-X)\,dX .
+\]
+Thus \(a\) is zero or a proper Lobatto root and
+\(XD_{m-1}(c)-T\in(C-aI)F_{m-1}\).
+
+The annihilator condition gives a lift, with nonzero model since
+\(b(I-C)Q=(1-a)bP\). Since \(a p(0)=a Q_1=0\), \(r=(X-a)p/X\) is a polynomial.
+The paid \((1-X)(X-a)P_{m-2}\) tests give \(r=\kappa D_{m-1}\).
+If \(\lambda=0\), testing \(P\) against \((X-a)r\) gives
+\(0=\int_0^1 Xr^2>0\). This also excludes \(T\in E_{m-1}\), which would allow \(\lambda=0\).
+The actual mark \((C-aI)Q=(1-a)\lambda T\) puts \(P,T\) in \(E_m\).
+The \(T\odot F_{m-1}\) pairing gives \(p(1)=\lambda\), fixing \(\kappa\);
+subtracting the marked scalar model gives the asserted pure difference.
+The paid \(P\odot F_{m-1}\) pairing gives \(p(a)bP=b(P^{\odot2})\).
+
+For the [marked DIRK14 weighted clean axes](research/dirk14-width-twenty-marked-c2-lobatto-clean-axis-support/README.md#1-genuine-lifted-axes-and-their-exact-scalar-profiles),
+take \(P=e_i\). If \(c_i=1\), the \((1-X)p\) test makes the lift pure;
+terminal-zero \(F_6\) would then force \(\lambda=0\), contrary to \(b_i\ne0\).
+Otherwise \(p(c_i)=1\), giving the proper Lobatto cardinal or \(D_6\)
+at the literal origin; a later zero-clock row has first read zero and
+cannot carry the latter. The fixed Lobatto rule integrates \(XD_6\) and
+\(p\), so \(b_s,b_i\) are its weights. Keep the zero-weight Gram argument and the
+paid \(v_i\odot F_7\) test transferring terminal-zero \(F_7\) to row \(i\)
+before the
+[physical primitive veto](research/dirk14-width-twenty-marked-c2-lobatto-clean-axis-support/README.md#2-physical-chronology-permits-at-most-one-proper-weighted-clean-lift).
+
+For the [DIRK14 canceled-cardinal lift](research/dirk14-m6-one-two-live-bw-formal-canceled-cardinal-lifts/README.md#2-true-grade-six-and-its-exact-head-polynomial),
+the one-clock \(Z_t\) kills the terminal-zero rows by its genuine \(q\) test,
+and \(b(Z_t^{\odot2})=bZ_t=\beta_t\) by the local signed calculation.
+Taking \(P=Z_t\) therefore gives \(p(t)=1\), the same grade-six cardinal
+and terminal correction, without the positive-space projection. The
+\(q\)-test for the head polynomial and the
+[physical support-overlap veto](research/dirk14-m6-one-two-live-bw-formal-canceled-cardinal-lifts/README.md#3-a-causal-consequence-for-two-proper-roots)
+are unchanged.
+
 ### How much rooted data can determine an entire series?
 
 For complete rooted data, [minimal realization](research/canonical-rk-realization/PROOF.md) uses the stage algebra generated from the all-ones vector by extension and rooted sum. [The sharp finite cutoff](research/canonical-rk-realization/SHARP-EQUIVALENCE-HORIZON.md) applies the same two operations with a paid grade. One step splits stage classes by an actual weight vector; if the dimension increases by \(k\), all the new class indicators can be found at grade at most \(k(g+1)\) from grade \(g\). Explicit tableaux built by divided differences attain the resulting bound for detecting a nonzero raw rooted series. The full-series question is different from a classical order bound, and its exact detection cutoff still grows exponentially. A [positive-output same-matrix example](research/canonical-rk-realization/POLYNOMIAL-BLIND-SPOT.md) gives identical steps on every time-dependent quadratic-in-state field, yet a cubic field and a tree of order thirteen distinguish the two seven-stage methods.

@@ -164,4 +164,28 @@ theorem HasACWordOrder.complementary_two_grade_step_of_terminal_anchor
   complementary_two_grade_step_of_zero_sites ho (by omega)
     (ho.complementary_zero_sites_of_terminal_anchor ha less (by omega) last diagonal clock)
 
+/-- An initial clock-zero block containing the explicit clock-zero
+stages pays the critical pair with larger reverse grade, regardless of
+the output weights at the endpoints. -/
+theorem HasACWordOrder.complementary_two_grade_step_of_initial_clock_zero_block
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
+    (positive : 1 ≤ h) (less : h < ℓ) (pay : h+2*ℓ+1 ≤ p)
+    (block : ∀ i : Fin s, A i i = 0 → nodes A i = 0 → ∀ j, j ≤ i → nodes A j = 0) :
+    finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
+      finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
+        (zeroDiagonalSites A Finset.univ).card :=
+  complementary_two_grade_step_of_zero_sites ho (by omega)
+    (ho.complementary_zero_sites_of_initial_clock_zero_block ha positive less (by omega) block)
+
+/-- The genuine first row with zero entries pays the critical paired
+step when the larger starting grade is forward. -/
+theorem HasACWordOrder.complementary_two_grade_step_of_zero_first_row [NeZero s]
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (first : ∀ j, A 0 j = 0)
+    (positive : 1 ≤ ℓ) (less : ℓ < h) (pay : 2*h+ℓ+1 ≤ p) :
+    finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
+      finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
+        (zeroDiagonalSites A Finset.univ).card :=
+  complementary_two_grade_step_of_zero_sites ho (by omega)
+    (ho.complementary_zero_sites_of_zero_first_row ha first less pay)
+
 end RKResearch.Certified.Graded

@@ -273,6 +273,28 @@ private theorem direct_read_power (ho : HasACWordOrder p A b)
   intro i _
   ac_rfl
 
+/-- A reverse model supported at original clock zero has only a pure
+defect part. The positive clock probes read a square shifted moment test,
+without any information about an endpoint weight. -/
+theorem HasACWordOrder.mirrored_model_zero_of_clock_zero_support (ho : HasACWordOrder p A b)
+    (pay : 2*h+2 ≤ p)
+    (hy : y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h)
+    (support : ∀ i, nodes A i ≠ 0 → y i = 0) : u = 0 := by
+  refine funext (moments_detect_of_units (fun _ hn hp => (ho.hasQuadratureOrder.isUnit hn hp).ne_zero)
+    (n:=h+1) (d:=2) (by decide) (by omega)
+    (fun i j => by have := i.isLt; have := j.isLt; omega) u ?_)
+  intro i
+  have z : row y (nodes A ^ (i.val+1)) = 0 := by
+    simp only [row_apply, dotProduct, Pi.pow_apply]
+    apply Finset.sum_eq_zero
+    intro j _
+    by_cases hj : nodes A j = 0
+    · rw [hj, zero_pow (Nat.succ_ne_zero _), mul_zero]
+    · rw [support j hj, zero_mul]
+  rw [direct_read_power ho hy (i.val+1) (by have := i.isLt; omega)] at z
+  have shift (j : Fin (h+1)) : i.val+1+j.val+1 = i.val+j.val+2 := by omega
+  simpa only [reflectedMoment, shift] using z
+
 private theorem direct_pair_action (ho : HasACWordOrder p A b)
     (hx : x - (∑ j, w j • nodes A ^ j.val) ∈ acWordZeroSpace A ℓ)
     (hy : y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h)

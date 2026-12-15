@@ -1,0 +1,19 @@
+RKResearch.Certified.Graded.HasACWordOrder.complementary_zero_sites_of_zero_first_row.{u_1} {K : Type u_1} [Field K]
+  {s h ℓ p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} [NeZero s] (ho : HasACWordOrder p A b)
+  (ha : A.IsLowerTriangular) (first : ∀ (j : Fin s), A 0 j = 0) (less : ℓ < h) (pay : 2 * h + ℓ + 1 ≤ p) :
+  Module.finrank K ↥(forwardWordModel A h ⊓ (volterra A).ker) +
+      Module.finrank K ↥(reverseWordModel A b ℓ ⊓ Reverse.annih (volterra A).range) ≤
+    (zeroDiagonalSites A Finset.univ).card
+RKResearch.Certified.Graded.HasACWordOrder.complementary_two_grade_step_of_zero_first_row.{u_1} {K : Type u_1} [Field K]
+  {s h ℓ p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} [NeZero s] (ho : HasACWordOrder p A b)
+  (ha : A.IsLowerTriangular) (first : ∀ (j : Fin s), A 0 j = 0) (positive : 1 ≤ ℓ) (less : ℓ < h)
+  (pay : 2 * h + ℓ + 1 ≤ p) :
+  Module.finrank K ↥(acWordZeroSpace A h) + Module.finrank K ↥(reverseWordDefect A b ℓ) + h + ℓ + 2 ≤
+    Module.finrank K ↥(acWordZeroSpace A (h + 2)) + Module.finrank K ↥(reverseWordDefect A b (ℓ + 2)) +
+      (zeroDiagonalSites A Finset.univ).card
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_zero_sites_of_zero_first_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_two_grade_step_of_zero_first_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

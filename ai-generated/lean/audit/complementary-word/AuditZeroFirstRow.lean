@@ -1,0 +1,10 @@
+module
+
+import RKCert.ReviewedNative.ACWordComplementaryStep
+
+open RKResearch.Certified.Graded
+
+#check HasACWordOrder.complementary_zero_sites_of_zero_first_row
+#check HasACWordOrder.complementary_two_grade_step_of_zero_first_row
+#print axioms HasACWordOrder.complementary_zero_sites_of_zero_first_row
+#print axioms HasACWordOrder.complementary_two_grade_step_of_zero_first_row

@@ -37,6 +37,13 @@ The [written analysis](../../../research/DIRK-COMPLEMENTARY-ZERO-COUNT.md)
 explains how to discover good schedules. Lean checks the specified
 moves, not that the schedule is optimal.
 
+The [orthogonal crossing tests](../../RKCert/ReviewedNative/ACWordComplementaryCut.lean)
+also admit a one-grade extension in either direction: a literal
+zero first row or an initial block containing every explicit
+clock-zero stage supplies the corresponding rank increment.
+Both generic extensions are checked below; the written 3,828
+schedule is not part of this replay.
+
 Using the corresponding pinned Lean and Mathlib from `ai-generated/lean`:
 
 ```sh

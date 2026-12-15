@@ -1,0 +1,27 @@
+RKResearch.Certified.Graded.HasACWordOrder.mirrored_model_zero_of_clock_zero_support.{u_1} {K : Type u_1} [Field K]
+  {s p h : ℕ} {A : Matrix (Fin s) (Fin s) K} {b y : Fin s → K} {u : Fin (h + 1) → K} (ho : HasACWordOrder p A b)
+  (pay : 2 * h + 2 ≤ p) (hy : y - ∑ k, u k • directStageWeight A b ↑k ∈ reverseWordDefect A b h)
+  (support : ∀ (i : Fin s), nodes A i ≠ 0 → y i = 0) : u = 0
+RKResearch.Certified.Graded.HasACWordOrder.complementary_zero_sites_of_initial_clock_zero_block.{u_1} {K : Type u_1}
+  [Field K] {s h ℓ p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : HasACWordOrder p A b)
+  (ha : A.IsLowerTriangular) (positive : 1 ≤ ℓ) (less : ℓ < h) (pay : 2 * h + ℓ + 1 ≤ p)
+  (block : ∀ (i : Fin s), A i i = 0 → nodes A i = 0 → ∀ j ≤ i, nodes A j = 0) :
+  Module.finrank K ↥(forwardWordModel A ℓ ⊓ (volterra A).ker) +
+      Module.finrank K ↥(reverseWordModel A b h ⊓ Reverse.annih (volterra A).range) ≤
+    (zeroDiagonalSites A Finset.univ).card
+RKResearch.Certified.Graded.HasACWordOrder.complementary_two_grade_step_of_initial_clock_zero_block.{u_1} {K : Type u_1}
+  [Field K] {s h ℓ p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : HasACWordOrder p A b)
+  (ha : A.IsLowerTriangular) (positive : 1 ≤ h) (less : h < ℓ) (pay : h + 2 * ℓ + 1 ≤ p)
+  (block : ∀ (i : Fin s), A i i = 0 → nodes A i = 0 → ∀ j ≤ i, nodes A j = 0) :
+  Module.finrank K ↥(acWordZeroSpace A h) + Module.finrank K ↥(reverseWordDefect A b ℓ) + h + ℓ + 2 ≤
+    Module.finrank K ↥(acWordZeroSpace A (h + 2)) + Module.finrank K ↥(reverseWordDefect A b (ℓ + 2)) +
+      (zeroDiagonalSites A Finset.univ).card
+'RKResearch.Certified.Graded.HasACWordOrder.mirrored_model_zero_of_clock_zero_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_zero_sites_of_initial_clock_zero_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_two_grade_step_of_initial_clock_zero_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

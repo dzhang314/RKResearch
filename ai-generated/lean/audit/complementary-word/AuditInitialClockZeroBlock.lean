@@ -1,0 +1,13 @@
+module
+
+import RKCert.ReviewedNative.ACWordComplementaryStep
+
+open RKResearch.Certified.Graded
+
+#check HasACWordOrder.mirrored_model_zero_of_clock_zero_support
+#check HasACWordOrder.complementary_zero_sites_of_initial_clock_zero_block
+#check HasACWordOrder.complementary_two_grade_step_of_initial_clock_zero_block
+
+#print axioms HasACWordOrder.mirrored_model_zero_of_clock_zero_support
+#print axioms HasACWordOrder.complementary_zero_sites_of_initial_clock_zero_block
+#print axioms HasACWordOrder.complementary_two_grade_step_of_initial_clock_zero_block

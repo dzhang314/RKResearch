@@ -89,7 +89,7 @@ section Triangular
 
 variable {R : Type*} [CommRing R] {s : ℕ} {A : Matrix (Fin s) (Fin s) R}
 
-private theorem volterra_apply_eq_mulVec (A : Matrix (Fin s) (Fin s) R) (v : Fin s → R) :
+theorem volterra_apply_eq_mulVec (A : Matrix (Fin s) (Fin s) R) (v : Fin s → R) :
     volterra A v =
       (Matrix.diagonal (nodes A) * A - A * Matrix.diagonal (nodes A) - A * A) *ᵥ v := by
   have hd (w : Fin s → R) : Matrix.diagonal (nodes A) *ᵥ w = diag (nodes A) w := by

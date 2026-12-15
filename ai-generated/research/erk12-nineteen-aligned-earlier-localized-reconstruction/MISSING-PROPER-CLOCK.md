@@ -22,8 +22,9 @@ invariant core. The first two are physical rows two and
 three; the third is row four or five. In particular the
 rank-one, wholly raw \(\sigma\)-pair cannot have both
 supported positions after the missing raw position.
-These are the audited missing-offpole-clock conclusions,
-not an exclusion of general head length two.
+The final two arguments below exclude the remaining receiver
+positions in this missing-offpole-clock subchart. They do not
+exclude general head length two.
 
 ## Recover the quartic and locate the missing raw
 
@@ -513,3 +514,110 @@ first three regular clock relations (1)–(2)
 also remain available when \(i\ge9\), but the
 degree-three cardinal at row eight was essential
 to this particular exclusion.
+
+## The fourth regular row is impossible
+
+Suppose four consecutive regular donors before \(i\)
+have clocks \(a,b,c,d\), in physical order. Here
+"regular donors" skips the three core representatives;
+all those core taps are retained in the affine head
+terms of the paid primitive. The first-three argument
+proves \(a,b,c\ne0\). Normalize the scalar variable by
+\(a\), and normalize the fitted quartic by \(P(a)\).
+Write \(r=b/a\), \(u=c/a\), and let \(p(X)=P(aX)/P(a)\).
+Thus \(p(1)=1\), all four regular fitted reads are nonzero,
+and the three-row Hermite identities give
+\[
+\begin{gathered}
+ K=r^2-4r+1,\qquad u=-r(r+1)/K,\\
+ p(r)=-r^3(r-2)/(2r-1),\\
+ p(u)=r^3(r-2)(r+1)^2(5r^2-14r+5)/K^4 .
+\end{gathered}
+\tag{A}
+\]
+For the last two equations use \(D_a(a-c)=-D_b(b-c)\)
+and \(\Lambda D_a(a-b)^2=-D_c(c-b)\), with
+\(D_y=y^2/P(y)\), and the formula for \(\Lambda^{-1}\)
+in the preceding three-row argument. Indeed
+\((a\Lambda)^{-1}=(r-1)(5r^2-14r+5)/K\).
+The denominators introduce no exceptional actual cases:
+\(r\ne0,1,-1\) by nonzero and distinct clock conditions;
+\(K=0\) is impossible by the nondivided \(c\)-relation
+\(c(4ab-a^2-b^2)=ab(a+b)\).
+If \(r=2\), then \(u=r\), and if \(r=1/2\), then \(u=1\).
+Both violate distinctness. Also \(5r^2-14r+5\ne0\)
+because \((a\Lambda)^{-1}\ne0\) (or \(p(u)\ne0\)).
+No root or denominator is being discarded by
+specializing the generic symbolic identities.
+
+Let \(Q_0(X)=X(X-1)(X-r)(X-u)\), and let \(Q_b\) be the
+unique polynomial of degree at most three with
+\(Q_b(0)=0\) and \(Q_b(y)=p(y)\) for \(y=1,r,u\).
+The exact form is
+\[
+ Q_b(X)=
+ -\frac{X\left((r^3+1)X^2-6r(r^2-r+1)X+3r^2(r+1)\right)}
+        {(2r-1)K}.
+\tag{B}
+\]
+For either \(Q_\bullet\), the genuine primitive on
+\(Q_\bullet(c/a)\) is paid in \(E_5\), since it has
+input degree at most four. The same subtraction of
+the three core coordinates into an affine head term
+used in the preceding three-row argument remains valid. On the first
+three regular donors, \(Q_0/p=0\) and \(Q_b/p=1\).
+Thus at each of the first four regular receivers the
+previous regular taps applied to these two inputs give,
+respectively, zero or a common multiple of the \(Aw\)
+read. The \(Aw\) head term is affine by \(Aw\in F_5\).
+It follows that \(JQ_0(y)/p(y)\) and \(JQ_b(y)/p(y)\)
+are affine on all four normalized regular clocks:
+\(1,r,u,d/a\). The factor \(a\) converting normalized
+to physical primitives does not change affinity.
+
+Let \(L_0,L_b\) be the two affine fits obtained from
+\(1,r\). Their exact coefficients are
+\[
+\begin{aligned}
+ L_0(X)
+ &=\frac{(r-1)^2}{10(r-2)}X
+   +\frac{r(r+1)(3r^2-7r+3)}{20(r-2)K},\\
+ L_b(X)
+ &=\frac K{2(r-2)(2r-1)}X
+   -\frac{r(r^3+1)}{4(r-2)(2r-1)K}.
+\end{aligned}
+\tag{C}
+\]
+The two equations at the fourth regular row require
+\[
+ \left(L_b JQ_0-L_0 JQ_b\right)(d/a)=0 .
+\]
+Exact multiplication, or the [exact rational-function replay](r2_fourth_regular_veto.py),
+gives the factorization
+\[
+ L_b JQ_0-L_0 JQ_b
+ =
+ -\frac{X^2(r-X)(X-1)(KX+r^2+r)^2}
+        {10(r-2)(2r-1)K}.
+\tag{D}
+\]
+Thus a distinct fourth head clock must have \(d/a=0\).
+This is not yet the two original equations: it is only
+their elimination. At that numerical zero, \(p(0)\ne0\)
+and \(JQ_b(0)=0\), so the individual second equation
+additionally requires \(L_b(0)=0\). By (C) this forces
+\(r^3=-1\). Over the ordered coefficient field this
+means \(r=-1\), and then \(u=0\), contrary to the
+already proved nonzero first-three clocks.
+This excludes a fourth regular donor, rather than
+mistaking the regular zero for the literal origin.
+
+If \(i\ge9\), there are at least \(i-5\ge4\) regular
+donors before it: the three early core representatives
+and the literal origin are the only other preceding
+stages. Thus \(i\ge9\) is impossible by the above.
+Together with the grade-five Radau and three-row
+5-adic arguments at \(i=7,8\), this closes the stated
+proper missing-offpole-clock branch. It does not cover
+a missing numerical pole, different head-pool inventory,
+or general rank-two/unrestricted ERK12.

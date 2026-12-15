@@ -19,8 +19,8 @@ the table below as the earlier Lean-verified baseline.
 The [shared higher-rank theorem](DIRK-HIGHER-GAIN.md#the-resulting-uniform-floors)
 improves every written DIRK threshold from the third onward by two grades.
 The [grade-eighteen proof](DIRK-THIRD-GAIN-18.md#consequence-for-the-stage-floor)
-then lowers the third threshold from 19 to 18, giving **1,342 stages**
-at order 256. This is a written bound, not the Lean baseline below.
+then lowers the third threshold from 19 to 18, giving 1,342 stages at order 256. The [fourth-rank improvement](DIRK-FOURTH-GAIN-33.md#stage-count)
+raises it to **1,344**. These are written bounds, not the Lean baseline below.
 
 ## Count the same residual layers from both ends
 

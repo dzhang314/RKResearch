@@ -3,8 +3,8 @@
 Use the notation and hypotheses of the [earlier-localized aligned reconstruction](README.md),
 especially §§4–5. The earlier [zero-weight fifth-space exclusion](README.md#three-living-roots-and-the-actual-raw-correction)
 assumes the third pure space is not contained in the invariant core.
-Here we treat the complementary case. Only the (r=3), eight-distinct
-living-clock case is excluded below.
+Here we treat the complementary case. The \(r=3\) cases with seven
+or eight distinct living clocks are excluded below.
 
 ### Raw head incidence when the third pure room lies in the core
 
@@ -195,38 +195,54 @@ one-dimensional localized row room \(\mathbb K\sigma\).
 Since \(\sigma\mathbf1=0\), its support is exactly a pair \(j,p\)
 with opposite coefficients. In particular \(w_j=w_p\).
 
-For \(r=3\) the additional earned condition \(h\odot U\subset\mathbb K\sigma\)
-gives a short discrepancy calculation for \(g=P(c)-R(C)w\).
-There is at most one \(h\)-active, \(\sigma\)-silent raw \(q\) at the
-pole: two give a nonzero \(h\)-neutral contrast in \(U\).
-If \(j\) lives, the two supported \(w\)-reads are zero. If \(q\)
-exists, its head and square pools are \(h_qw_q,h_qw_q^2\),
-and \(P(\theta)=R(\theta)w_q\) by the effective head ratio.
-Thus the raw discrepancy sum is \(h_pP(\theta)\).
-If \(j\) is raw and \(q\) is absent, the two pools are \(Hz,Hz^2\)
-with \(H=h_j+h_p\) and \(z=w_j=w_p\): either \(H=0\) at rank one
-or \(P(\theta)=R(\theta)z\) at effective rank two. If \(j\) is raw
-and \(q\) exists, the one neutral direction supported on \(j,p,q\)
-lies in \(U\) and has zero \(q\)-read. Its equal nonzero pair reads
-force \(h_j+h_p=0\), so \(q\) alone supplies the two pools and again
-fits. Thus with both pair members raw the raw discrepancy sum is zero.
+### One contributing raw class at each effective head clock
 
-Once the total discrepancy pool is zero, a contributing living
-\(j\) has \(h_j=-h_p\). Its corrected axis is \(e_j+e_p\in E_6\),
-with \(j<p\). If both are raw, any contributing living peer is
-literal quiet instead. Removing the living pole read by the
-appropriate axis leaves a raw neutral correction in \(U\), with
-at most a residual coordinate at \(p\).
+Assume \(U+\mathbb K w\subset F_4\), \(h\in L_2\), and that the
+anchored local raw neutral kernel is contained in \(U\).
 
-No assertion here is needed at the raw-origin zero pole, removed
-from the marked inputs by the factor \(C\); in that case no literal
-reverse-exactness is claimed at a living numerical zero.
-Nor is the lemma needed at a living-origin exceptional clock
-\(\tau\), removed by \(C(C-\tau I)\). A missing head pool at
-\(\tau\) has zero square pool from \(w^{(\tau)}\in U\), not
-from this pair lemma. The literal-pair conclusion can also be used
-at \(r=2\) once \(U,w\subset F_4\) is earned; the short discrepancy
-calculation requires its separately stated \(h\odot U\) condition.
+At a nonexceptional offpole clock, count each anchored raw position as
+a class of weight \(h_i\). At the pole take the already proved literal
+pair \(j,p\). If both pair members are raw, collapse them into a single
+class of weight \(h_j+h_p\), since their \(U,w\)-reads agree.
+If \(j\) lives, omit \(p\) from the contributing classes: \(w_p=w_j=0\),
+and every raw \(\sigma\)-neutral vector has zero read at \(p\).
+All other raw positions at the pole are individual classes.
+In each case drop classes of zero aggregate weight.
+
+For distinct contributing classes with weights \(a,b\ne0\), take the
+actual raw column \(u\) with class reads \(1/a,-1/b\), zero elsewhere.
+It annihilates \(h,\sigma\) and is anchored, so belongs to \(U\).
+The genuinely paid \(2+4+4=10\) identities
+\(h(u^{\odot2})=0\), \(h(u\odot w)=0\) give \(1/a+1/b=0\) and
+equality of the two class \(w\)-reads. Hence three classes are impossible,
+and two cancel from both the head and square pool. At an effective
+head clock there is therefore exactly one contributing class, with
+common value \(z\), and \(\delta=\gamma z\). For the Vandermonde
+numerators this gives \(P(a)=R(a)z\) at that numerical clock.
+
+For \(g=P(c)-R(C)w\) the raw discrepancy consequently vanishes
+at effective offpole clocks and sums to zero at an effective pole
+with both supporters raw. If the earlier supporter \(j\) lives,
+the omitted raw coordinate \(p\) contributes \(h_pP(\theta)\);
+the other raw discrepancies sum to zero. At a rank-one pole there
+are no effective head classes, and the same discrepancy statements
+follow from proportionality of the raw \(h\) and \(\sigma\)-rows.
+At a living-origin exceptional clock or the raw-origin zero pole
+retain the original mark that kills the whole clock; the argument
+makes no assertion there. If a head clock is missing but its local
+raw kernel is in \(U\), \(w^{(a)}\) is itself local neutral and its
+square is pure of grade at most eight, so \(\delta_a=0\) even
+without any literal-pair conclusion at that missing clock.
+
+After the proof-specific scalar moments kill the total discrepancy at
+a contributing living pole, the correction is \(e_j+e_p\) if its earlier
+supporter lives, or the literal quiet living axis otherwise. This is
+the same correction as before. The calculation extends to \(r=2\)
+once grade-four \(U,w\) and the appropriate local equal-read hypothesis
+are available, but does not assert the final stage-count argument at
+that rank. The contrast argument only needs characteristic different
+from two in addition to the existing field hypotheses; it does not
+require positivity of the \(h\)-weights.
 
 ### Eight distinct living clocks exclude the wholly raw two-dimensional third core
 
@@ -509,11 +525,9 @@ The ordinary Vandermonde identities give these from the
 seven head moments and four square moments. For eight
 nodes \(R\) is constant and \(P\in P_3\); for nine nodes
 \(R\in P_1\) and \(P\in P_4\). Here \(R\) is nonzero at
-every effective head node. The numerator (P) is nonzero:
-at any solitary effective offpole node outside (	au),
-(gamma_a=h_iw_i
-e0) and thus (P(a)=R(a)w_i
-e0).
+every effective head node. The numerator \(P\) is nonzero:
+at any solitary effective offpole node outside \(\tau\),
+\(\gamma_a=h_iw_i\ne0\) and thus \(P(a)=R(a)w_i\ne0\).
 There are at least four such offpole nodes by the ledger.
 In the eight-node case we
 may scale \(R\) to one. In the nine-node case the

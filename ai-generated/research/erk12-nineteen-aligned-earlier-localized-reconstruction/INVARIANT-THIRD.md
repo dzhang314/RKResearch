@@ -157,6 +157,77 @@ do not require nonzero ordinary \(h\)-pools or a live trace
 of the low-pure columns. No unrestricted stage bound is
 claimed.
 
+### The shared literal-pole calculation
+
+Retain the aligned raw-head ledger, \(U+\mathbb K w\subset F_4\), and
+\(\sigma\in L_3\) supported on the nonunit clock \(\theta\), with its
+latest supported coordinate \(p\) raw and \(h_p\sigma_p\ne0\).
+We compare the full local restrictions of \(E_4,E_6\), not their
+projections on just the raw positions.
+
+For eight living clocks the extra pure \(G\) has constant read
+\(F(\theta)\). For seven with raw literal origin, use the extra pure
+\(L(c)-\xi\), where \(\xi\) is raw, and treat only \(\theta\ne0\).
+For seven with living literal origin use the extra raw pure
+\(\eta\in F_6\setminus V\), and treat only \(\theta\ne\tau\) when there
+is an exceptional clock \(\tau\).
+In either seven-clock case the indicated raw local part kills \(\sigma\):
+\(\xi\) belongs to \(E_6\) and \(\eta\) to \(F_6\); localization does not
+change the \(\sigma\)-read. The local simultaneous \(h,\sigma\)-kernel
+is in \(U\) by the anchored raw ledger, away from the stated
+exceptions. At raw pole rank one this is already the raw
+\(\sigma\)-kernel. At rank two the effective head has \(\gamma_\theta\ne0\)
+away from the exceptions. Subtracting its local \(w\)-piece times the
+ratio of the \(h\)-read to \(\gamma_\theta\) puts any such local part
+in \(U\). Thus in all three cases the full \(E_6\)-read is already
+spanned by the local reads of \(\mathbf1,U,w\), all in \(E_4\).
+
+For \(v\in U+\mathbb K w\) and \(z\in E_4\) the product is in \(E_8\),
+hence \(\sigma(v\odot z)=0\) by the true \(3+4+4=11\) payment.
+The localized row \(\sigma\odot v\) annihilates \(E_6\) by the
+equality of local reads. Its membership in \(W=hP_3(C)+\mathbb K\sigma\)
+puts it on the line \(\mathbb K\sigma\): a supported cubic multiplier
+of \(h\) would have to vanish at four independent offpole active
+raw clocks from the head ledger. Hence every \(v\)-read agrees on
+\(\operatorname{supp}\sigma\), and so every \(E_6\)-read does too.
+All coordinate contrasts on that support are then in the same
+one-dimensional localized row room \(\mathbb K\sigma\).
+Since \(\sigma\mathbf1=0\), its support is exactly a pair \(j,p\)
+with opposite coefficients. In particular \(w_j=w_p\).
+
+For \(r=3\) the additional earned condition \(h\odot U\subset\mathbb K\sigma\)
+gives a short discrepancy calculation for \(g=P(c)-R(C)w\).
+There is at most one \(h\)-active, \(\sigma\)-silent raw \(q\) at the
+pole: two give a nonzero \(h\)-neutral contrast in \(U\).
+If \(j\) lives, the two supported \(w\)-reads are zero. If \(q\)
+exists, its head and square pools are \(h_qw_q,h_qw_q^2\),
+and \(P(\theta)=R(\theta)w_q\) by the effective head ratio.
+Thus the raw discrepancy sum is \(h_pP(\theta)\).
+If \(j\) is raw and \(q\) is absent, the two pools are \(Hz,Hz^2\)
+with \(H=h_j+h_p\) and \(z=w_j=w_p\): either \(H=0\) at rank one
+or \(P(\theta)=R(\theta)z\) at effective rank two. If \(j\) is raw
+and \(q\) exists, the one neutral direction supported on \(j,p,q\)
+lies in \(U\) and has zero \(q\)-read. Its equal nonzero pair reads
+force \(h_j+h_p=0\), so \(q\) alone supplies the two pools and again
+fits. Thus with both pair members raw the raw discrepancy sum is zero.
+
+Once the total discrepancy pool is zero, a contributing living
+\(j\) has \(h_j=-h_p\). Its corrected axis is \(e_j+e_p\in E_6\),
+with \(j<p\). If both are raw, any contributing living peer is
+literal quiet instead. Removing the living pole read by the
+appropriate axis leaves a raw neutral correction in \(U\), with
+at most a residual coordinate at \(p\).
+
+No assertion here is needed at the raw-origin zero pole, removed
+from the marked inputs by the factor \(C\); in that case no literal
+reverse-exactness is claimed at a living numerical zero.
+Nor is the lemma needed at a living-origin exceptional clock
+\(\tau\), removed by \(C(C-\tau I)\). A missing head pool at
+\(\tau\) has zero square pool from \(w^{(\tau)}\in U\), not
+from this pair lemma. The literal-pair conclusion can also be used
+at \(r=2\) once \(U,w\subset F_4\) is earned; the short discrepancy
+calculation requires its separately stated \(h\odot U\) condition.
+
 ### Eight distinct living clocks exclude the wholly raw two-dimensional third core
 
 Keep the earlier localized aligned width-19 chart of the raw
@@ -201,103 +272,12 @@ Its scalar moments through degree six are zero: the
 \(h\odot w\) head moments are paid through degree six and
 \(hP(C)\) uses only \(hP_9(C)\) on those scalars.
 
-We next check the raw numerical pole, distinguishing it
-from the support of the localized row \(\sigma\). At most
-one \(\sigma\)-silent, \(h\)-active raw can be at the pole:
-a contrast between two such axes killing \(h\) is in the
-raw local kernel \(U\), contrary to \(h\odot U\) being
-supported on \(\sigma\)-support. Denote that extra raw by
-\(q\) when present.
-
-* **Rank one.** On the raw pole fibre \(h=\kappa\sigma\)
-  with \(\kappa=h_p/\sigma_p\). The raw discrepancy sum
-  is \(\kappa P(\theta)\sum_{\rm raw,\,c_i=\theta}\sigma_i\),
-  because \(\sigma w=0\) and \(w=0\) on living stages.
-  It is zero when there is no living \(\sigma\)-peer; when
-  there is one, the numerical pole is already a living
-  clock.
-* **Rank two, dirty pole.** If \(d_p\ne0\), the ledger
-  gives a literal two-coordinate \(\sigma\)-support, all
-  raw. Its two \(h\)-reads are proportional to \(\sigma\)
-  and sum to zero, and \(\sigma w=0\) makes their \(w\)-reads
-  equal. Hence their contributions to both \(\gamma_\theta\)
-  and \(\delta_\theta\) are zero. Rank two needs the raw \(q\);
-  it supplies the nonzero \(\gamma_\theta=h_qw_q\), so
-  \(P(\theta)=w_q\) and the entire raw discrepancy sum is
-  zero.
-* **Rank two, clean pole without a living \(\sigma\)-peer.**
-  Here \(d_p=0\) and \(h\odot d=\mu\sigma\) give silent row
-  two. Its axis is in the two-dimensional \(U\).
-  There can be at most three non-silent raws on the pole:
-  their raw local neutral kernel has dimension their count
-  minus two, and is independent of the silent \(e_2\).
-  There are at least two supported raws because
-  \(\sigma\mathbf1=0\). On two or three supported raws,
-  \(\sigma\mathbf1=\sigma w=\sigma w^{\odot2}=0\) makes
-  their \(w\)-reads all agree (otherwise a value group is
-  a singleton, forbidden by Vandermonde). If there is no
-  \(q\), these common reads therefore give
-  \(P(\theta)=w_i\) by the nonzero \(\gamma_\theta\).
-  If \(q\) exists there are exactly two supported raws.
-  The nonzero local neutral direction on the three
-  non-silent raws belongs to \(U\) and has zero \(q\)-read
-  since \(h\odot U\subset\mathbb K\sigma\). Thus \(h\) is
-  proportional to \(\sigma\) on the two supported raws.
-  They cancel from both head and square pools, and
-  \(P(\theta)=w_q\). In either event the sum of the raw
-  discrepancy vanishes.
-* **Rank two, a living \(\sigma\)-peer and at most two
-  supported raws.** This pole is clean since \(d\) is
-  constant on \(\sigma\)-support and zero on living stages.
-  The same cap of three non-silent raws applies. Since
-  \(w\) is zero at the living peer, the supported raw
-  \(\sigma\)-sum is nonzero and the two \(w\)-moments
-  force every supported raw \(w\)-read to be zero.
-  The nonzero \(\gamma_\theta\) therefore requires \(q\),
-  and \(P(\theta)=w_q\). With two supported raws the
-  same local neutral direction on the three non-silent
-  raws has \(q\)-read zero and makes \(h\) proportional to
-  \(\sigma\) on the two; with one this is automatic.
-  Writing their common ratio as \(\kappa=h_p/\sigma_p\),
-  their contribution to the raw discrepancy sum is
-  \(\kappa P(\theta)\sum_{\rm raw,\,c_i=\theta}\sigma_i\).
-* **Three supported raws and a living \(\sigma\)-peer
-  at rank two are impossible.** The clean cap leaves no \(q\).
-  The local neutral line supported just on these three raws
-  belongs to \(U=F_3\) and is closed under pointwise squares
-  by the anchored raw algebra property. Thus its generator,
-  rescaled, is an indicator \(u\). Its support contains at
-  least two sites by \(\sigma u=0\) and not all three
-  because their total \(\sigma\)-sum is nonzero. It is an
-  indicator of a pair. The row \(h\odot u\) is proportional
-  to \(\sigma\) yet vanishes at the third supported site,
-  hence \(h\) vanishes on the pair and \(p\) is the third.
-  The true \(3+3+4=10\) test \(\sigma(u\odot w)=0\) makes
-  the two \(w\)-reads on the pair equal. Then \(\sigma w=0\)
-  forces \(w_p=0\), and the pole head pool is zero, contrary
-  to \(\rho=2\) in the exact ledger.
-
-Consequently the discrepancy can have nonzero pools only
-at the at most seven nonterminal living clocks: all
-offpole raw reads vanish where \(h\ne0\), and the raw
-numerical pole pool is zero unless there is a living
-\(\sigma\)-peer at that very clock. (The terminal has
-\(h_{19}=0\).) The seven moments kill all these pools
-by Vandermonde. At a living nonroot off the pole this
-forces \(h_i=0\), so its literal axis is in \(E_6\).
-At a living nonroot on the pole with no living
-\(\sigma\)-peer the same is true; if the living
-\(\sigma\)-peer is \(\ell\), the raw discrepancy sum
-just computed and the zero total pool give
-\(h_\ell=\kappa\sigma_\ell\). Thus for
-\(\alpha=\sigma_\ell/\sigma_p\),
-\[
-              e_\ell-\alpha e_p\in E_6 .
-\]
-Both \(h\) and \(\sigma\) annihilate this column, their
-endpoints have one clock, and \(\ell<p\) by actual
-support chronology. So every nonroot interior is
-reverse-exact in the four-node chronology test.
+By the shared pole calculation, the discrepancy can have nonzero
+pools only at the at most seven nonterminal living clocks.
+The seven moments kill all these pools by Vandermonde. Every nonroot
+interior is then reverse-exact: off the pole, use its literal quiet
+axis; at the pole, use the literal or corrected axis from that
+calculation.
 
 The last four interiors consequently include at least
 three roots of \(P\). They are distinct, so \(P\) is cubic,
@@ -308,20 +288,9 @@ nonterminal contributors precede \(p\), since every
 later nonterminal slot in the chart is \(h\)-active and
 \(\sigma\)-silent.
 
-**The same three forward primitives now suffice.** The
-raw part of \(g\) differs from \(n\in U\) only by a possible
-entry at \(p\). Off the pole the misfit is confined to
-literal silent raw axes in \(U\). At the pole the whole
-\(g\)-part annihilates \(h,\sigma\) by the discrepancy
-calculation and by \(\sigma g=0\).
-If a living \(\sigma\)-peer \(\ell\) contributes, subtract
-\(P(\theta)(e_\ell-\alpha e_p)\) from this pole part.
-The result is raw and local in \(E_6\), hence in \(U\).
-It equals the raw pole part plus \(P(\theta)\alpha e_p\).
-If a \(\sigma\)-silent living peer contributes, its axis
-is literal quiet and its removal requires no correction.
-These are the only ways to remove a nonzero living
-read at the numerical pole.
+**The same three forward primitives now suffice.** The shared pole
+calculation and the silent offpole axes put the raw part of
+(g) in (U+mathbb K e_p). Write its (U)-correction as (n).
 
 In the three forward marks \(X\), \(X(X-a_1)\),
 \(X(X-a_1)(X-a_2)\) on \(g-n\), the inputs have genuine
@@ -355,7 +324,267 @@ three-cubic-moment contradiction of §§12–13, with
 Thus eight distinct living clocks are impossible in this
 one branch with \(r=3\), \(F_3\subset U\), \(BF_5=0\) and the
 specified earlier localized aligned rank-(5,7) flags.
-The seven-clock, \(r=1,2\), and other backward/forward
-rank branches are not asserted here. This is a written
+The seven-clock case is treated below; \(r=1,2\), and the other
+backward/forward rank branches are outside this conclusion. This is a written
 transfer to the existing exact cubic replay, not an
 unrestricted stage count or a Lean certificate.
+
+### Seven distinct living clocks in the raw invariant third-core branch
+
+Keep the earlier localized aligned width-19 chart of the raw
+head ledger, with \(BF_5=0,\ F_3\subset U,\ r=3\) and exactly
+seven living stages, hence seven distinct living clocks.
+In particular \(U=F_3\), \(F_4=U+wP_1(C)\), and
+\(h\odot U\subset\mathbb K\sigma\). As in the eight-clock
+proof, the true square pools
+\(\delta_a=\sum_{c_i=a}h_iw_i^2\) kill scalar degrees
+through three by \(w,Cw\in F_4\) and \(3+8=11\);
+\(\sigma w^{\odot2}=0\) is also paid. Work with the anchored
+raw space, so the literal origin, if raw, is left out of
+the local census and its removal changes neither the
+head nor square pools. Both \(w_1\) and \(w_1^2\) are zero.
+
+Away from an exceptional clock, use the shared pole calculation.
+Its treatment of the full local room distinguishes physical
+(sigma)-support from the numerical pole. When the literal origin
+is raw, numerical zero is instead treated by the explicit clock mark.
+
+### Raw literal origin
+
+The anchored raw room has dimension eleven and local
+neutral space \(U\). The exact eight nonzero head pools
+from the ledger recover a nonzero cubic-or-lower \(P\)
+by the same four Vandermonde moment equations for
+\(\delta_a/\gamma_a\). The square pools are supported on
+the head hull as before, including at a rank-one pole
+at zero (the omitted origin has zero \(w\)-read). There
+is literal agreement \(w_i=P(c_i)\) on every anchored
+offpole \(h\)-active raw. If \(\theta\ne0\), the whole
+\(\sigma\)-support is anchored or living, so the local
+pole calculation applies. If \(\theta=0\), all the raw
+pole discrepancy is simply at numerical zero.
+
+With \(g=P(c)-w\), the discrepancy \(h\odot g\) has
+zero moments through six. Its possible bulk is at
+the at most six living nonterminal clocks and numerical
+zero (from the literal origin, and possibly from the
+numerical pole when it is zero). At a nonzero pole the
+only other possible nonzero raw discrepancy sum is
+at a living \(\sigma\)-peer, hence already included.
+Thus each discrepancy pool vanishes. Every nonzero
+living clock with \(P(c_i)\ne0\) is reverse-exact:
+offpole its actual \(h,\sigma\) are zero; at a nonzero
+pole, use the same matching ratio and
+\(e_\ell-(\sigma_\ell/\sigma_p)e_p\) if needed.
+No reverse-exact claim is made at living numerical zero,
+since its \(h\)-pool can cancel the literal raw origin.
+
+Any forward input with a factor \(C\) clears the
+literal origin and, if \(\theta=0\), the whole pole.
+At a nonzero pole, the raw part is corrected into
+\(U+\mathbb K e_p\) by the same actual pole correction
+as before; offpole all raw misfits except the literal
+origin are on silent axes in \(U\). Let \(L\) denote
+the degree-six shifted Legendre polynomial normalized
+by \(L(0)=1\), and \(F=XD_5\).
+The raw-origin marker argument is independent of a
+low-grade head fit: the living pure sixth trace is
+\(\mathbb K L\), and the six nonterminal living clocks
+obey
+\[
+                 F=\lambda L,\qquad
+                 \lambda=1-1/(42b_{19}).
+\]
+Indeed the raw \(E_6\) kernel has rank seven, its
+anchored part is \(V\), and a raw vector with origin
+read one has model \(L\) by the six ordinary moments.
+The literal terminal marker gives the displayed pencil.
+
+If \(\lambda\ne0\), no living clock is numerical zero.
+The existing degree-four reflected-pencil guard forbids
+any of the last three nonterminal living sites from
+being reverse-exact. It applies to corrected axes as
+well as literal quiet ones, since the shifted tap
+\(b_j(A_{ji}-\alpha A_{jp})/b_i\) still has strictly
+later support and \(b_p=0\). Consequently \(P\) is cubic
+with exactly these three later roots; the three earlier
+nonterminal clocks are all effective. They precede
+physical \(p\ge16\) since the latest of them has four
+living successors.
+
+Use the honest polynomial reverse row
+\[
+ R_Q=bP(C)Q(Y)A-bJ[Q u](Y),\qquad u(X)=P(1-X).
+\]
+Its leading row is pointwise the weighted row using \(b\odot g\),
+since \(Bw=0\), but its paid model degree is three
+regardless of the true grade of \(g\). First take \(Q=X\)
+at the latest effective reflected clock \(t\), with cost
+\(3+1+1+6=11\). Then take \(Q=X(X-t)\) on \(CY^jg\),
+\(j=0,1\), with cost \(3+2+1+5=11\). In the second test
+the inputs are genuinely in \(E_5\) because \(w,Cw\in F_4\)
+and \(C^2w\in F_5\). The input factor \(C\) clears the
+literal origin. Any remaining raw correction is in
+\(U+\mathbb K e_p\), killed by the reverse row: it
+annihilates \(E_5\) and vanishes at \(p\) since all
+effective nonterminal rows precede \(p\), with the
+terminal killed by \(Q(0)=0\). The first test uses
+the literal or corrected \(E_6\) axis, and gives
+\(J[Xu](t)=0\). The second supplies the same two
+weighted Vandermonde equations on the three effective
+nonterminal clocks. Thus if \(z\) is the next reflected
+effective clock and \(E=J[X(X-t)u]\), it gives
+\(F(t)E(z)=F(z)E(t)\). All \(F\)-values there are
+nonzero by coprimality of \(F,L\) and \(\lambda\ne0\).
+These two identities are excluded by the already
+proved five-adic reflected-pencil calculation,
+which only uses the two scalar identities and this
+pencil.
+
+If \(\lambda=0\), the numerical zero lives and the
+five nonzero nonterminal clocks are the roots of \(D_5\).
+The honest quartic Lobatto reverse test excludes a
+reverse-exact site among the last four nonterminal
+ones: all reflected clocks, including the reflection
+one of numerical zero, are integral above five, and all
+candidate receivers in the last four are five-units.
+The monic quartic killing all later clocks gives a
+primitive with nonzero leading residue after multiplying
+by five. Therefore the last four sites must be the
+three distinct proper roots of \(P\) and the numerical
+zero. The first two nonterminal living clocks \(x,y\)
+are then nonzero interiors. Scale the whole \(g\) (including its \(w\)-part) so that \(P\) is monic.
+The input \(C(C-xI)g\), with its marked \(U\)-correction
+subtracted, is true in \(E_5\), is zero on all strict
+predecessors of \(x,y\), and has scalar model
+\(XD_5/(132(X-y))\). Here \(C\) clears literal origin
+and zero pole and any possible remaining raw entry at
+\(p\) is later (both \(x,y\) have at least five later
+living stages). Its advance at \(x,y\) is zero, and its
+model \(E=J[XD_5/(132(X-y))]\) must have
+\(L(x)E(y)-L(y)E(x)=0\) by the sixth trace.
+The existing ordered-pair residue check modulo 113
+excludes this. Thus the raw literal origin is excluded
+for every \(\lambda\).
+
+### Living literal origin
+
+The seven living clocks are the fixed Lobatto nodes
+\(0,1,Z(D_5)\) by ordinary quadrature through degree
+eleven, and \(F_6\) is wholly raw by the ledger. Let
+\(U_{\rm loc}\) be its local raw neutral space. We use
+one **exceptional clock** \(\tau\), if needed:
+
+* If \(U_{\rm loc}\ne U\), the quotient has dimension
+  one and has one clock, \(\tau\). Indeed a local pure
+  column outside \(U\) gives the entire quotient by
+  \(V\), and any other local new read must have the same
+  clock eigenvalue. On all other clocks the local
+  neutral kernels are in \(U\). The head ledger now
+  has exactly eight effective head labels, with no
+  eligible label missing.
+* If \(U_{\rm loc}=U\) and there are eight head pools,
+  let \(\tau\) be the unique eligible raw head label
+  missing from the nine allowed by the ledger.
+  Eligibility means offpole active or rank-two pole.
+* If \(U_{\rm loc}=U\) and there are nine head pools,
+  no clock is exceptional.
+
+For either exceptional-clock case, offpole active
+raws outside \(\tau\) are solitary and all eligible
+labels outside \(\tau\) are effective. If a head pool
+is missing at \(\tau\), then \(U_{\rm loc}=U\).
+The raw clock piece \(w^{(\tau)}\) kills \(h,\sigma\),
+so lies in \(U\); its square is pure of grade at most
+eight, proving that the square pool also vanishes.
+A rank-one pole has vanishing head and square pools
+directly by raw proportionality to \(\sigma\).
+
+On the effective head hull \(H\), write
+\[
+           \gamma_a=R(a)/H'(a),\qquad
+           \delta_a=P(a)/H'(a).
+\]
+The ordinary Vandermonde identities give these from the
+seven head moments and four square moments. For eight
+nodes \(R\) is constant and \(P\in P_3\); for nine nodes
+\(R\in P_1\) and \(P\in P_4\). Here \(R\) is nonzero at
+every effective head node. The numerator (P) is nonzero:
+at any solitary effective offpole node outside (	au),
+(gamma_a=h_iw_i
+e0) and thus (P(a)=R(a)w_i
+e0).
+There are at least four such offpole nodes by the ledger.
+In the eight-node case we
+may scale \(R\) to one. In the nine-node case the
+effective ratio is \(P/R\), not necessarily a polynomial.
+Use \(g=P(c)-R(C)w\) in both cases. Away from \(\tau\)
+and the numerical pole, the solitary active raw reads
+fit \(P(c_i)=R(c_i)w_i\). At a nonexceptional numerical
+pole the correction uses the same \(w\)-values scaled
+by the common \(R(\theta)\).
+
+The discrepancy \(h\odot g\) is supported on at most
+six nonterminal living labels plus \(\tau\) in the
+exceptional-clock cases, and the moments through six
+kill all seven. If the pole is \(\tau\) it is already
+the exception; otherwise the raw pole discrepancy is
+zero unless this clock is a living \(\sigma\)-peer.
+In the no-exception case the support is on at most six
+nonterminal living labels and the moments through five
+suffice: \(hP(C)\) uses moments of degree at most nine,
+and \(\gamma\) against \(R X^j\), \(j\le5\), uses head
+moments of degree at most six.
+Thus every living nonroot outside \(\tau\) is
+reverse-exact (literal or corrected). The ordinary
+degree-four fixed Lobatto veto forbids reverse-exact
+sites among the last four nonterminal stages.
+Consequently, if \(\tau\) exists, it must be one of
+these four proper Lobatto clocks and a nonroot,
+and the other three must be the three roots of \(P\).
+If it does not exist, \(P\) has degree four and its
+roots are these four clocks. Scale both \(P,R\) by the
+same nonzero scalar so that \(P\) is monic. Denote
+the first nonorigin living clock, necessarily a
+proper Lobatto node, by \(x\).
+
+Set \(M(X)=X(X-\tau)\) in the exceptional-clock case,
+and \(M(X)=X\) otherwise. On \(M(C)g\), the origin
+and all possible raw misfits at \(\tau\) are killed.
+The other misfits have their usual \(U\)-correction
+and at most an entry at \(p\), which is later than
+the effective \(x\) by the actual late chronology
+and the proved nonroot fit. The marked correction
+stays in the invariant \(U=F_3\), which is sufficient
+even if a silent axis at \(\tau\) would not itself be
+in \(U\), since that entire clock is killed.
+The input has true grade five in both cases:
+\(M R\) has degree at most two, and \(C^2w\in F_5\).
+Its strict advance at \(x\) vanishes. Since \(F_6\)
+is wholly raw, that advance is exact at \(x\).
+This gives \(J[MP](x)=0\).
+
+The integrand \(MP\) is monic of degree five, with
+root zero and the four late proper Lobatto roots.
+Choose an extension of the 5-adic valuation to the
+algebraic field of these roots: \(D_5\) has leading
+coefficient \(132\) a five-unit, so its roots are
+integral and all reduce to \(3\) by
+\(\overline{D_5}=2(X-3)^5\). Therefore the quartic
+coefficient of \(MP\) reduces to \(-12\). In the
+primitive \(J[MP]\) the only denominator divisible
+by five is the denominator \(5\) of this coefficient.
+Consequently \(5J[MP](x)\) has nonzero residue
+\(-12x^5\). This disproves the characteristic-zero
+identity, not a tableau statement over the residue
+field. It excludes both the missing-label and
+localized-spill alternatives by the same marked input,
+as well as the case with no exception.
+
+This closes the seven-distinct \(r=3\) chart for both
+literal origin statuses, with the same earlier
+localized aligned rank assumptions and \(BF_5=0,\ F_3\subset U\).
+Together with the eight-distinct argument it does not
+address \(r=1,2\), other rank flags, or the unrestricted
+stage bound. It uses the existing exact pencil checks,
+not a Lean certificate.

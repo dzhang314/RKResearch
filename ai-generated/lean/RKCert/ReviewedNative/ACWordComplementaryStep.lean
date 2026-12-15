@@ -124,14 +124,14 @@ private theorem forward_image (ho : HasACWordOrder p A b) (pay : h+2 ≤ p) :
     (forwardWordModel A h).map (volterra A) ≤ acWordZeroSpace A (h+2) :=
   Submodule.map_le_iff_le_comap.mpr ((forwardWordModel_le A h).trans (volterra_acWordSpace ho h pay))
 
-private theorem complementary_two_grade_step_of_zero_sites (ho : HasACWordOrder p A b)
+private theorem complementary_two_grade_step_of_loss (ho : HasACWordOrder p A b) {z : ℕ}
     (pay : 2 * max h ℓ + 2 ≤ p)
     (joint : finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
       finrank K (reverseWordModel A b ℓ ⊓ annih (volterra A).range :
-        Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card) :
+        Submodule K (Fin s → K)) ≤ z) :
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
-        (zeroDiagonalSites A Finset.univ).card := by
+        z := by
   obtain ⟨R, ker, image⟩ := reverse_image ho (ℓ:=ℓ) (by omega)
   have front := finrank_map_add_localKer (volterra A) (forwardWordModel A h)
   have rear := finrank_map_add_localKer R (reverseWordModel A b ℓ)
@@ -149,7 +149,17 @@ theorem HasACWordOrder.complementary_two_grade_step (ho : HasACWordOrder p A b)
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         (zeroDiagonalSites A Finset.univ).card :=
-  complementary_two_grade_step_of_zero_sites ho (by omega) (ho.complementary_zero_sites ha pay)
+  complementary_two_grade_step_of_loss ho (by omega) (ho.complementary_zero_sites ha pay)
+
+/-- Pair two ordinary two-grade increments with a budget on the
+actual local square ranks instead of the number of zero diagonals. -/
+theorem HasACWordOrder.complementary_two_grade_step_of_square_budget (ho : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (pay : h+ℓ+max h ℓ+2 ≤ p) {z : ℕ}
+    (budget : ∀ t ≤ s, s ≤ z + volterraCutSquareRank A t) :
+    finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
+      finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
+        z :=
+  complementary_two_grade_step_of_loss ho (by omega) (ho.complementary_square_budget ha pay budget)
 
 /-- A real explicit last live stage at clock one saves one order on the
 paired rank increment when the larger starting grade is reverse. The
@@ -161,7 +171,7 @@ theorem HasACWordOrder.complementary_two_grade_step_of_terminal_anchor
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         (zeroDiagonalSites A Finset.univ).card :=
-  complementary_two_grade_step_of_zero_sites ho (by omega)
+  complementary_two_grade_step_of_loss ho (by omega)
     (ho.complementary_zero_sites_of_terminal_anchor ha less (by omega) last diagonal clock)
 
 /-- An initial clock-zero block containing the explicit clock-zero
@@ -174,7 +184,7 @@ theorem HasACWordOrder.complementary_two_grade_step_of_initial_clock_zero_block
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         (zeroDiagonalSites A Finset.univ).card :=
-  complementary_two_grade_step_of_zero_sites ho (by omega)
+  complementary_two_grade_step_of_loss ho (by omega)
     (ho.complementary_zero_sites_of_initial_clock_zero_block ha positive less (by omega) block)
 
 /-- The genuine first row with zero entries pays the critical paired
@@ -185,7 +195,7 @@ theorem HasACWordOrder.complementary_two_grade_step_of_zero_first_row [NeZero s]
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         (zeroDiagonalSites A Finset.univ).card :=
-  complementary_two_grade_step_of_zero_sites ho (by omega)
+  complementary_two_grade_step_of_loss ho (by omega)
     (ho.complementary_zero_sites_of_zero_first_row ha first less pay)
 
 /-- The literal zero first row and one paid root join pay the
@@ -197,7 +207,7 @@ theorem HasACWordOrder.complementary_two_grade_step_of_reverse_zero_first_row_fo
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         (zeroDiagonalSites A Finset.univ).card :=
-  complementary_two_grade_step_of_zero_sites ho (by omega)
+  complementary_two_grade_step_of_loss ho (by omega)
     (ho.complementary_zero_sites_of_reverse_zero_first_row_fork fork ha first positive less
       (by omega) (by omega))
 
@@ -209,7 +219,7 @@ theorem HasACWordOrder.complementary_two_grade_step_of_forward_endpoint_tail
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         (zeroDiagonalSites A Finset.univ).card :=
-  complementary_two_grade_step_of_zero_sites ho (by omega)
+  complementary_two_grade_step_of_loss ho (by omega)
     (ho.complementary_zero_sites_of_forward_endpoint_tail ha positive less pay count)
 
 /-- A cap on distinct off-endpoint prefix clocks pays a reverse-larger pair. -/
@@ -220,7 +230,7 @@ theorem HasACWordOrder.complementary_two_grade_step_of_reverse_endpoint_tail
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         (zeroDiagonalSites A Finset.univ).card :=
-  complementary_two_grade_step_of_zero_sites ho (by omega)
+  complementary_two_grade_step_of_loss ho (by omega)
     (ho.complementary_zero_sites_of_reverse_endpoint_tail ha positive less (by omega) count)
 
 end RKResearch.Certified.Graded

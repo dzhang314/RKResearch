@@ -93,18 +93,25 @@ private theorem HasACWordOrder.reverse_defect_annih_model (ho : HasACWordOrder p
     exact (primitiveBack_acWord_annih ho h ℓ (by omega)).trans
       (annih_antitone (forwardWordModel_le A h))
 
-private theorem HasACWordOrder.complementary_zero_sites_of_nonpure_exclusion
-    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (pay : h+ℓ+1 ≤ p)
-    (exclude : ∀ (i : Fin s) {x y : Fin s → K} {u : Fin (h+1) → K} {w : Fin (ℓ+1) → K},
-      x ∈ (volterra A).ker →
-      (∀ j, j < i → x j = 0) → (∀ j, i < j → y j = 0) →
-      x - (∑ k, u k • reflectedClock A ^ k.val) ∈ acWordZeroSpace A h →
-      y - (∑ j, w j • reflectedStageWeight A b j.val) ∈ reverseWordDefect A b ℓ →
-      x ∉ acWordZeroSpace A h → y ∉ reverseWordDefect A b ℓ → False) :
-    finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
-      finrank K (reverseWordModel A b ℓ ⊓ annih (volterra A).range :
-        Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
-  refine volterra_complementary_cut ha inf_le_right inf_le_right ?_
+private abbrev ComplementaryModelCrossing
+    (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K) (h ℓ : ℕ) : Prop :=
+  let X := forwardWordModel A h ⊓ (volterra A).ker
+  let Y := reverseWordModel A b ℓ ⊓ annih (volterra A).range
+  ∀ i : Fin s, ∀ x ∈ X, ∀ y ∈ Y,
+    (∀ j, j < i → x j = 0) → (∀ j, i < j → y j = 0) → x ∈ annih Y ∨ y ∈ annih X
+
+private abbrev NonpureModelExclusion
+    (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K) (h ℓ : ℕ) : Prop :=
+  ∀ (i : Fin s) {x y : Fin s → K} {u : Fin (h+1) → K} {w : Fin (ℓ+1) → K},
+    x ∈ (volterra A).ker →
+    (∀ j, j < i → x j = 0) → (∀ j, i < j → y j = 0) →
+    x - (∑ k, u k • reflectedClock A ^ k.val) ∈ acWordZeroSpace A h →
+    y - (∑ j, w j • reflectedStageWeight A b j.val) ∈ reverseWordDefect A b ℓ →
+    x ∉ acWordZeroSpace A h → y ∉ reverseWordDefect A b ℓ → False
+
+private theorem HasACWordOrder.complementary_crossing_of_nonpure_exclusion
+    (ho : HasACWordOrder p A b) (pay : h+ℓ+1 ≤ p)
+    (exclude : NonpureModelExclusion A b h ℓ) : ComplementaryModelCrossing A b h ℓ := by
   intro i x hx y hy start stop
   by_cases fpure : x ∈ acWordZeroSpace A h
   · exact Or.inl (annih_antitone inf_le_left (ho.forward_defect_annih_model pay fpure))
@@ -114,20 +121,49 @@ private theorem HasACWordOrder.complementary_zero_sites_of_nonpure_exclusion
   obtain ⟨w, hw⟩ := split_model (Submodule.mem_inf.mp hy).1
   exact (exclude i (Submodule.mem_inf.mp hx).2 start stop hu hw fpure rpure).elim
 
-/-- Equation (3) on the polynomial-plus-defect spaces. The reverse kernel
-is written as the annihilator of the Volterra image, with no adjoint tableau. -/
-theorem HasACWordOrder.complementary_zero_sites (ho : HasACWordOrder p A b)
-    (ha : A.IsLowerTriangular) (pay : h+ℓ+max h ℓ+2 ≤ p) :
+private theorem HasACWordOrder.complementary_zero_sites_of_nonpure_exclusion
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (pay : h+ℓ+1 ≤ p)
+    (exclude : NonpureModelExclusion A b h ℓ) :
     finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
       finrank K (reverseWordModel A b ℓ ⊓ annih (volterra A).range :
-        Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card := by
-  apply ho.complementary_zero_sites_of_nonpure_exclusion ha (by omega)
+        Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card :=
+  volterra_complementary_cut ha inf_le_right inf_le_right
+    (ho.complementary_crossing_of_nonpure_exclusion pay exclude)
+
+private theorem HasACWordOrder.ordinary_complementary_crossing
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (pay : h+ℓ+max h ℓ+2 ≤ p) :
+    ComplementaryModelCrossing A b h ℓ := by
+  apply ho.complementary_crossing_of_nonpure_exclusion (by omega)
   intro i x y u w ker start stop hu hw fpure rpure
   have live : w ≠ 0 := fun z => rpure (by simpa [z] using hw)
   have pure := ho.reflected_primitive_separates hu hw (le_max_left h ℓ) (le_max_right h ℓ)
     (by omega) live (fun n d _ _ => complementary_split_test_zero ha ker
       start stop (reflectedClock A) d (n-d))
   exact fpure (by simpa [pure] using hu)
+
+/-- Equation (3) on the polynomial-plus-defect spaces. The reverse kernel
+is written as the annihilator of the Volterra image, with no adjoint tableau. -/
+theorem HasACWordOrder.complementary_zero_sites (ho : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (pay : h+ℓ+max h ℓ+2 ≤ p) :
+    finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
+      finrank K (reverseWordModel A b ℓ ⊓ annih (volterra A).range :
+        Submodule K (Fin s → K)) ≤ (zeroDiagonalSites A Finset.univ).card :=
+  volterra_complementary_cut ha inf_le_right inf_le_right (ho.ordinary_complementary_crossing ha pay)
+
+/-- Bound the joint model kernel by a uniform budget on the actual
+principal square ranks. Only the usual one-primitive window is used. -/
+theorem HasACWordOrder.complementary_square_budget (ho : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (pay : h+ℓ+max h ℓ+2 ≤ p) {z : ℕ}
+    (budget : ∀ t ≤ s, s ≤ z + volterraCutSquareRank A t) :
+    finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
+      finrank K (reverseWordModel A b ℓ ⊓ annih (volterra A).range :
+        Submodule K (Fin s → K)) ≤ z := by
+  obtain ⟨t, ht, cap⟩ := volterra_complementary_square_cut
+    (X:=forwardWordModel A h ⊓ (volterra A).ker)
+    (Y:=reverseWordModel A b ℓ ⊓ annih (volterra A).range)
+    ha inf_le_right inf_le_right (ho.ordinary_complementary_crossing ha pay)
+  have count := budget t ht
+  omega
 
 /-- A diagonal action at a crossing reads precisely the shared coordinate. -/
 theorem complementary_clock_overlap {i : Fin s} {x y : Fin s → K}

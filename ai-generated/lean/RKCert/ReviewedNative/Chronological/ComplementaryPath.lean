@@ -115,17 +115,28 @@ private theorem layer_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular
   change F A (j-2+1)+k ≤ F A (j-2+2) ∧ R A b (j-2+1)+k ≤ R A b (j-2+2) at step
   rwa [show j-2+1 = j-1 by omega, show j-2+2 = j by omega] at step
 
-private theorem pair_credit_of_step
-    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) {i j : ℕ}
+private abbrev OrdinaryPairPayment
+    (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K) (p z : ℕ) : Prop :=
+  ∀ {i r : ℕ}, i+r+max i r+2 ≤ p →
+    F A i + R A b r + i+r+2 ≤ F A (i+2) + R A b (r+2) + z
+
+private theorem ordinary_pair_payment_of_zero_sites (ho : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) :
+    OrdinaryPairPayment A b p z := by
+  intro i r pay
+  exact (ho.complementary_two_grade_step (h:=i) (ℓ:=r) ha pay).trans (Nat.add_le_add_left hz _)
+
+private theorem pair_credit_of_step {debit : ℕ}
+    (hz : debit ≤ z) {i j : ℕ}
     (room : 2 ≤ j) (credit : z ≤ i+j)
     (step : F A i + R A b (j-2) + i+(j-2)+2 ≤
-      F A (i+2) + R A b (j-2+2) + (zeroDiagonalSites A Finset.univ).card) :
+      F A (i+2) + R A b (j-2+2) + debit) :
     F A i + R A b (j-2) + (i+j-z) ≤ F A (i+2) + R A b j := by
   rw [show j-2+2 = j by omega] at step
   omega
 
 private theorem move_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
-    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) {i j : ℕ}
+    (ordinary : OrdinaryPairPayment A b p z) {i j : ℕ}
     (high : j ≤ (p-1)/2) (m : DirkChargeMove)
     (fu : i+m.frontWidth ≤ p/2) (rl : 1+p%2+m.rearWidth ≤ j) (paid : m.paid p z i j = true) :
     F A i + R A b (j-m.rearWidth) + m.credit z i j ≤ F A (i+m.frontWidth) + R A b j := by
@@ -143,8 +154,8 @@ private theorem move_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
     omega
   | pair =>
     have ⟨pay, credit⟩ : i+(j-2)+max i (j-2)+2 ≤ p ∧ z ≤ i+j := of_decide_eq_true paid
-    exact pair_credit_of_step hz (by simp only [DirkChargeMove.rearWidth] at rl; omega) credit
-      (ho.complementary_two_grade_step ha pay)
+    exact pair_credit_of_step (le_rfl : z ≤ z)
+      (by simp only [DirkChargeMove.rearWidth] at rl; omega) credit (ordinary (i:=i) (r:=j-2) pay)
 
 private abbrev EndpointPairStep
     (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K) (i r : ℕ) : Prop :=
@@ -182,7 +193,7 @@ private theorem endpoint_extra_gain (hz : (zeroDiagonalSites A Finset.univ).card
     · exact rearStep hi less cost room
 
 private theorem replay_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
-    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) (extra : DirkChargeMove → ℕ → ℕ → Bool)
+    (ordinary : OrdinaryPairPayment A b p z) (extra : DirkChargeMove → ℕ → ℕ → Bool)
     (extraGain : ∀ {i j : ℕ} (m : DirkChargeMove), extra m i j = true →
       F A i + R A b (j-m.rearWidth) + m.credit z i j ≤ F A (i+m.frontWidth) + R A b j)
     (moves : List DirkChargeMove) :
@@ -209,20 +220,20 @@ private theorem replay_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangula
         simp only [hr, Option.map_some, Option.some.injEq] at verify
         have next := ih (by omega) hr
         have step := (Bool.or_eq_true_iff.mp h.2.2).elim
-          (extraGain m) (move_gain ho ha hz high m h.1 h.2.1)
+          (extraGain m) (move_gain ho ha ordinary high m h.1 h.2.1)
         omega
     · contradiction
 
 private theorem stages_of_complementary_path_with
     (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
-    (hz : (zeroDiagonalSites A Finset.univ).card ≤ z)
+    (ordinary : OrdinaryPairPayment A b p z)
     (extra : DirkChargeMove → ℕ → ℕ → Bool)
     (extraGain : ∀ {i j : ℕ} (m : DirkChargeMove), extra m i j = true →
       F A i + R A b (j-m.rearWidth) + m.credit z i j ≤ F A (i+m.frontWidth) + R A b j)
     {moves : List DirkChargeMove} {g : ℕ}
     (verify : complementaryPathCreditWith p z extra moves 2 ((p-1)/2) = some g) :
     (p-1)/2+2+g ≤ s := by
-  have pay := replay_gain ho ha hz extra extraGain moves le_rfl verify
+  have pay := replay_gain ho ha ordinary extra extraGain moves le_rfl verify
   have budget := ho.dirk_stage_lower_of_disjoint_charges ha hp ({()} : Finset Unit)
     (fun _ => 2) (fun _ => p/2) (fun _ => 1+p%2) (fun _ => (p-1)/2) (fun _ => g)
     (fun _ _ => ⟨le_rfl, by omega, le_rfl⟩) (fun _ _ => ⟨le_rfl, by omega, le_rfl⟩)
@@ -237,7 +248,19 @@ theorem HasACWordOrder.dirk_stages_of_complementary_path
     (hz : (zeroDiagonalSites A Finset.univ).card ≤ z) {moves : List DirkChargeMove} {g : ℕ}
     (verify : complementaryPathCredit p z moves 2 ((p-1)/2) = some g) :
     (p-1)/2+2+g ≤ s :=
-  stages_of_complementary_path_with ho ha hp hz (fun _ _ _ => false) (fun _ e => by cases e) verify
+  stages_of_complementary_path_with ho ha hp (ordinary_pair_payment_of_zero_sites ho ha hz)
+    (fun _ _ _ => false) (fun _ e => by cases e) verify
+
+/-- The same ordinary path can charge a supplied uniform budget on the
+actual principal square ranks. There is no zero-diagonal count premise. -/
+theorem HasACWordOrder.dirk_stages_of_square_complementary_path
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
+    (budget : ∀ t ≤ s, s ≤ z + volterraCutSquareRank A t) {moves : List DirkChargeMove} {g : ℕ}
+    (verify : complementaryPathCredit p z moves 2 ((p-1)/2) = some g) :
+    (p-1)/2+2+g ≤ s :=
+  stages_of_complementary_path_with ho ha hp
+    (fun {i r} pay => ho.complementary_two_grade_step_of_square_budget (h:=i) (ℓ:=r) ha pay budget)
+    (fun _ _ _ => false) (fun _ e => by cases e) verify
 
 /-- A fixed path may also use the two critical endpoint pairs. The
 physical hypotheses are only the zero first row and the initial
@@ -250,7 +273,8 @@ theorem HasACWordOrder.dirk_stages_of_endpoint_complementary_path [NeZero s]
     {moves : List DirkChargeMove} {g : ℕ}
     (verify : endpointComplementaryPathCredit p z moves 2 ((p-1)/2) = some g) :
     (p-1)/2+2+g ≤ s :=
-  stages_of_complementary_path_with ho ha hp hz (endpointPathExtra p z)
+  stages_of_complementary_path_with ho ha hp (ordinary_pair_payment_of_zero_sites ho ha hz)
+    (endpointPathExtra p z)
     (endpoint_extra_gain (forwardCap:=0) (reverseCap:=0) hz
       (fun positive less pay _ =>
         ho.complementary_two_grade_step_of_zero_first_row ha first positive less pay)
@@ -267,7 +291,8 @@ theorem HasACWordOrder.dirk_stages_of_endpoint_tail_complementary_path
     (verify : endpointTailComplementaryPathCredit p z forwardCap reverseCap
       moves 2 ((p-1)/2) = some g) :
     (p-1)/2+2+g ≤ s :=
-  stages_of_complementary_path_with ho ha hp hz (endpointPathExtraWith p z forwardCap reverseCap)
+  stages_of_complementary_path_with ho ha hp (ordinary_pair_payment_of_zero_sites ho ha hz)
+    (endpointPathExtraWith p z forwardCap reverseCap)
     (endpoint_extra_gain hz
       (fun positive less pay room =>
         ho.complementary_two_grade_step_of_forward_endpoint_tail ha positive less pay
@@ -287,7 +312,8 @@ theorem HasACWordOrder.dirk_stages_of_fork_complementary_path [NeZero s]
     (verify : endpointTailComplementaryPathCredit p z forwardMin reverseMin
       moves 2 ((p-1)/2) = some g) :
     (p-1)/2+2+g ≤ s :=
-  stages_of_complementary_path_with ho ha hp hz (endpointPathExtraWith p z forwardMin reverseMin)
+  stages_of_complementary_path_with ho ha hp (ordinary_pair_payment_of_zero_sites ho ha hz)
+    (endpointPathExtraWith p z forwardMin reverseMin)
     (endpoint_extra_gain hz
       (fun positive less pay _ =>
         ho.complementary_two_grade_step_of_zero_first_row ha first positive less pay)

@@ -4153,15 +4153,28 @@ labeled possibilities in the actual pencil.
 reads of \(g=S(c)-f\) were zero, the three clocks would be the
 roots of a monic cubic \(S\). Its \(b\odot g\) rule would then
 use only the first three living stages and the terminal.
-In this case the whole raw pole part of \(g\) kills \(W\):
-the whole pole part kills \(\sigma\) and \(h\) (use
-\(\sigma g=0\), \(h\odot g=-\nu\sigma\), and the zero
-\(\sigma\)-sum), and the living pole, if any, contributes
-nothing. If the pole is nonzero this is an anchored
+If there is no nonzero living pole contribution, the whole
+raw pole part of \(g\) kills \(W\) by \(\sigma g=0\),
+\(h\odot g=-\nu\sigma\), and the zero \(\sigma\)-sum.
+If the pole is not at zero, that raw part is an anchored
 clock-local vector in \(N\cap F_6=V\), hence in \(U\);
-if it is zero, a factor \(C\) clears it. The other raw
-misfits are silent axes in \(U\), except the literal
+if it is at zero, the factor \(C\) clears it. The other
+raw misfits are silent axes in \(U\), except the literal
 origin, also killed by \(C\).
+
+If there is a nonzero living pole contribution, its site
+is one of the first two living stages: the third is quiet
+and all later reads of \(g\) were assumed zero. The three
+late sites are then \(\sigma\)-silent active roots of \(S\).
+The pole-fit proofs above for \(r=3,4\) require only these
+three living roots and the unique living pole peer, not
+that the peer be late. Thus \(f_p=0\), and the corrected
+raw part again lies in \(U\) except for the raw origin
+and a possible entry at \(p\). All nonterminal contributors
+are among the first three living sites, at or before
+physical row 15, so they precede \(p=16\) or 17.
+A reverse mark with \(Q(0)=0\) therefore annihilates the
+extra entry at \(p\); \(C\) still kills the raw origin.
 
 Now \(R_Xe_i=0\) at the quiet site \(i\) with reflected
 clock \(t\) gives \(J[Xu](t)=0\), where \(u(X)=S(1-X)\)

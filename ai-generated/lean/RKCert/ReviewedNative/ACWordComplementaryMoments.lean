@@ -27,18 +27,23 @@ noncomputable def reverseWordDefect (A : Matrix (Fin s) (Fin s) K) (b : Fin s �
   | 0 => ⊥
   | j+1 => primitiveBack A b j
 
-private theorem reflected_advance {v : Fin s → K} (hv : v ∈ acWordSpace A h) (r : ℕ) :
-    diag (reflectedClock A ^ r) v ∈ acWordSpace A (h+r) := by
+private theorem graded_clock_pow (D : ℕ → Submodule K (Fin s → K)) (c : Fin s → K)
+    (step : ∀ j, D j ≤ (D (j+1)).comap (diag c)) {v : Fin s → K}
+    (hv : v ∈ D h) (r : ℕ) : diag (c ^ r) v ∈ D (h+r) := by
   induction r with
   | zero =>
     rw [pow_zero, Nat.add_zero]
-    change (1 : Fin s → K) * v ∈ acWordSpace A h
+    change (1 : Fin s → K) * v ∈ D h
     rwa [one_mul]
   | succ r ih =>
     rw [pow_succ']
-    change reflectedClock A * reflectedClock A ^ r * v ∈ acWordSpace A (h+r+1)
+    change c * c ^ r * v ∈ D (h+r+1)
     rw [mul_assoc]
-    exact one_sub_diag_acWordSpace A (h+r) ih
+    exact step (h+r) ih
+
+private theorem reflected_advance {v : Fin s → K} (hv : v ∈ acWordSpace A h) (r : ℕ) :
+    diag (reflectedClock A ^ r) v ∈ acWordSpace A (h+r) :=
+  graded_clock_pow _ _ (one_sub_diag_acWordSpace A) hv r
 
 private theorem reflected_shift (r d : ℕ) (v : Fin s → K) :
     row (reflectedStageWeight A b r) (diag (reflectedClock A ^ d) v) =
@@ -91,11 +96,12 @@ theorem mem_acWordSpace_of_reflected_model
   exact (acWordSpace A h).smul_mem _
     (acWordSpace_mono A (by have := k.isLt; omega) (powers k.val))
 
-private theorem reflected_expand (ho : HasACWordOrder p A b)
+private theorem reverseModel_expand {g : Fin (ℓ+1) → Fin s → K}
+    (ho : HasACWordOrder p A b)
     (hx : x ∈ acWordSpace A h)
-    (hy : y - (∑ j, w j • reflectedStageWeight A b j.val) ∈ reverseWordDefect A b ℓ)
+    (hy : y - (∑ j, w j • g j) ∈ reverseWordDefect A b ℓ)
     (pay : ℓ+h+1 ≤ p) :
-    row y x = ∑ j, w j * row (reflectedStageWeight A b j.val) x := by
+    row y x = ∑ j, w j * row (g j) x := by
   have ann : reverseWordDefect A b ℓ ≤ annih (acWordSpace A h) := by
     cases ℓ with
     | zero => exact bot_le
@@ -115,10 +121,24 @@ theorem HasACWordOrder.reflected_pair (ho : HasACWordOrder p A b)
     (hy : y - (∑ j, w j • reflectedStageWeight A b j.val) ∈ reverseWordDefect A b ℓ)
     (pay : ℓ+h+1 ≤ p) :
     row y x = ∑ j, w j * (∑ k, u k / ((j.val+k.val+1 : ℕ) : K)) := by
-  rw [reflected_expand ho (mem_acWordSpace_of_reflected_model hx) hy pay]
+  rw [reverseModel_expand ho (mem_acWordSpace_of_reflected_model hx) hy pay]
   apply Finset.sum_congr rfl
   intro j _
   rw [reflected_read ho hx j.val (by have := j.isLt; omega)]
+
+/-- Shifting the reflected clock in the zero-primitive pairing spends
+only the shift itself. -/
+theorem HasACWordOrder.reflected_clock_pair (ho : HasACWordOrder p A b)
+    (hx : x - (∑ k, u k • reflectedClock A ^ k.val) ∈ acWordZeroSpace A h)
+    (hy : y - (∑ j, w j • reflectedStageWeight A b j.val) ∈ reverseWordDefect A b ℓ)
+    (d : ℕ) (pay : d+ℓ+h+1 ≤ p) :
+    row y (diag (reflectedClock A ^ d) x) =
+      ∑ j, w j * reflectedMoment u (d+j.val) := by
+  have mem := reflected_advance (mem_acWordSpace_of_reflected_model hx) d
+  rw [reverseModel_expand ho mem hy (by omega)]
+  apply Finset.sum_congr rfl
+  intro j _
+  rw [reflected_shift, reflected_read ho hx _ (by have := j.isLt; omega), reflectedMoment]
 
 /-- Equation (4): the split stage pairing is exactly the double Cauchy sum.
 Only the total grade is charged. No triangularity or diagonal condition is used. -/
@@ -133,7 +153,7 @@ theorem HasACWordOrder.reflected_primitive_pair (ho : HasACWordOrder p A b)
   have hv : v ∈ acWordSpace A (h+(n-d)) := reflected_advance (mem_acWordSpace_of_reflected_model hx) _
   have mem := reflected_advance
     (show mat A v ∈ acWordSpace A (h+(n-d)+1) from mat_acWordSpace A _ hv) d
-  rw [reflected_expand ho mem hy (by omega)]
+  rw [reverseModel_expand ho mem hy (by omega)]
   apply Finset.sum_congr rfl
   intro j _
   have hj := j.isLt
@@ -167,5 +187,120 @@ theorem HasACWordOrder.reflected_primitive_separates (ho : HasACWordOrder p A b)
     (fun _ hr hp => (ho.hasQuadratureOrder.isUnit hr hp).ne_zero) hh hℓ pay w u hw
   intro n d hd hn
   exact (ho.reflected_primitive_pair hx hy n d hd (by omega)).symm.trans (test n d hd hn)
+
+section Mirror
+
+/-! Reverse chronology reflects the clock, not the tableau row sums.
+For the mirrored scalar tests keep the original matrix A and use c as
+the reflected clock of the larger-grade reverse model. -/
+
+/-- A row monomial in the original clock, with its original seed weights. -/
+abbrev directStageWeight (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K)
+    (r : ℕ) : Fin s → K := fun i => b i * (nodes A i)^r
+
+private theorem direct_defect_zero {v : Fin s → K} {j : ℕ}
+    (ho : HasACWordOrder p A b) (hv : v ∈ acWordZeroSpace A j)
+    (hy : y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h)
+    (pay : h+j+1 ≤ p) : row y v = 0 := by
+  have raw := mem_acWordSpace_of_reflected_model (A := A)
+    (u := (0 : Fin (j+1) → K)) (x := v)
+    (by simpa only [Pi.zero_apply, zero_smul, Finset.sum_const_zero, sub_zero] using hv)
+  rw [reverseModel_expand ho raw hy pay]
+  apply Finset.sum_eq_zero
+  intro k _
+  have z : probe A b k.val v = 0 :=
+    ho.zeroSpace_le_probe_ker (j := j) (k := k.val) (by have := k.isLt; omega) hv
+  exact mul_eq_zero_of_right _ z
+
+private theorem direct_read_power (ho : HasACWordOrder p A b)
+    (hy : y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h)
+    (d : ℕ) (pay : h+d+1 ≤ p) :
+    row y (nodes A ^ d) = reflectedMoment u d := by
+  have one : (1 : Fin s → K) ∈ acWordSpace A 0 := by
+    simpa only [Φ] using Φ_mem_acWordSpace A (j := 0) ACWordTree.leaf (by decide)
+  have mem : nodes A ^ d ∈ acWordSpace A d := by
+    have e := graded_clock_pow (acWordSpace A) (nodes A) (diag_acWordSpace A) one d
+    change nodes A ^ d * 1 ∈ acWordSpace A (0+d) at e
+    simpa only [mul_one, Nat.zero_add] using e
+  rw [reverseModel_expand ho mem hy (by omega), reflectedMoment]
+  apply Finset.sum_congr rfl
+  intro k _
+  have q := ho.hasQuadratureOrder (d+k.val) (by have := k.isLt; omega)
+  rw [div_eq_mul_inv]
+  apply congrArg (u k * ·)
+  apply eq_inv_of_mul_eq_one_right
+  convert q using 1
+  simp only [row_apply, dotProduct, directStageWeight, Pi.pow_apply, pow_add]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro i _
+  ac_rfl
+
+private theorem direct_pair_action (ho : HasACWordOrder p A b)
+    (hx : x - (∑ j, w j • nodes A ^ j.val) ∈ acWordZeroSpace A ℓ)
+    (hy : y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h)
+    {T : (Fin s → K) →ₗ[K] (Fin s → K)} {r : ℕ}
+    (closed : acWordZeroSpace A ℓ ≤ (acWordZeroSpace A (ℓ+r)).comap T)
+    (pay : h+(ℓ+r)+1 ≤ p) :
+    row y (T x) = ∑ j, w j * row y (T (nodes A ^ j.val)) := by
+  have e := direct_defect_zero ho (closed hx) hy pay
+  simpa only [map_sub, map_sum, map_smul, smul_eq_mul, sub_eq_zero] using e
+
+/-- Zero-primitive payment in reverse chronology uses powers of c and
+the existing high reverse model, all in the original stage indices. -/
+theorem HasACWordOrder.mirrored_clock_pair (ho : HasACWordOrder p A b)
+    (hx : x - (∑ j, w j • nodes A ^ j.val) ∈ acWordZeroSpace A ℓ)
+    (hy : y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h)
+    (d : ℕ) (pay : d+ℓ+h+1 ≤ p) :
+    row y (diag (nodes A ^ d) x) =
+      ∑ j, w j * reflectedMoment u (d+j.val) := by
+  rw [direct_pair_action ho hx hy (r := d)
+    (fun _ hv => graded_clock_pow _ _ (diag_acWordZeroSpace A) hv d) (by omega)]
+  apply Finset.sum_congr rfl
+  intro j _
+  change w j * row y (nodes A ^ d * nodes A ^ j.val) = _
+  rw [← pow_add, direct_read_power ho hy _ (by have := j.isLt; omega)]
+
+/-- The mirrored one-primitive test is still a physical pairing with A.
+It uses the genuine forward monomial defect for the low input and the
+actual backward annihilator for the high output. -/
+theorem HasACWordOrder.mirrored_primitive_pair (ho : HasACWordOrder p A b)
+    (hx : x - (∑ j, w j • nodes A ^ j.val) ∈ acWordZeroSpace A ℓ)
+    (hy : y - (∑ k, u k • directStageWeight A b k.val) ∈ reverseWordDefect A b h)
+    (n d : ℕ) (hd : d ≤ n) (pay : n+ℓ+h+2 ≤ p) :
+    row y (diag (nodes A ^ (n-d)) (mat A (diag (nodes A ^ d) x))) =
+      ∑ j, w j / ((d+j.val+1 : ℕ) : K) * reflectedMoment u (n+1+j.val) := by
+  let T := (diag (nodes A ^ (n-d))).comp ((mat A).comp (diag (nodes A ^ d)))
+  have closed : acWordZeroSpace A ℓ ≤ (acWordZeroSpace A (ℓ+(n+1))).comap T := by
+    intro v hv
+    have e := graded_clock_pow _ _ (diag_acWordZeroSpace A) hv d
+    have f := mat_acWordZeroSpace ho (ℓ+d) (by omega) e
+    have g := graded_clock_pow _ _ (diag_acWordZeroSpace A) f (n-d)
+    change T v ∈ acWordZeroSpace A (ℓ+(n+1))
+    simpa only [T, LinearMap.comp_apply, show ℓ+d+1+(n-d) = ℓ+(n+1) by omega] using g
+  change row y (T x) = _
+  rw [direct_pair_action ho hx hy closed (by omega)]
+  apply Finset.sum_congr rfl
+  intro j _
+  have hj := j.isLt
+  have defect := graded_clock_pow _ _ (diag_acWordZeroSpace A)
+    (monomialStageDefect_mem_acWordZeroSpace A (d+j.val)) (n-d)
+  have zero := direct_defect_zero ho defect hy (by omega)
+  change row y (diag (nodes A ^ (n-d))
+    (((d+j.val+1 : ℕ) : K) • mat A (nodes A ^ (d+j.val)) - nodes A ^ (d+j.val+1))) = 0 at zero
+  simp only [map_sub, map_smul, smul_eq_mul, sub_eq_zero] at zero
+  have act : diag (nodes A ^ d) (nodes A ^ j.val) = nodes A ^ (d+j.val) := by
+    change nodes A ^ d * nodes A ^ j.val = _
+    rw [pow_add]
+  have clock : diag (nodes A ^ (n-d)) (nodes A ^ (d+j.val+1)) = nodes A ^ (n+1+j.val) := by
+    change nodes A ^ (n-d) * nodes A ^ (d+j.val+1) = _
+    rw [← pow_add, show n-d+(d+j.val+1) = n+1+j.val by omega]
+  rw [clock, direct_read_power ho hy _ (by omega)] at zero
+  rw [div_mul_eq_mul_div]
+  apply (eq_div_iff (ho.hasQuadratureOrder.isUnit (n := d+j.val+1) (by omega) (by omega)).ne_zero).mpr
+  rw [mul_assoc, mul_comm (row _ _), ← zero]
+  simp only [T, LinearMap.comp_apply, act]
+
+end Mirror
 
 end RKResearch.Certified.Graded

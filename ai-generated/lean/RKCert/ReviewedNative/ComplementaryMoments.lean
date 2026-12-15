@@ -292,4 +292,118 @@ theorem reflected_critical_multi_separates
     (fun b hb => split (d-1) b hb (by omega)) j
   rwa [shift] at e
 
+/-- A nonpure critical crossing can only have one live opposite
+coefficient, nonzero overlap, and vanishing reflected clock. Its leading
+evaluation cannot vanish either: that would pay the last missing row. -/
+theorem reflected_critical_exception_of_support_card
+    (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0)
+    (pay : 2*h+ℓ+1 ≤ p)
+    (u : Fin (h+1) → K) (w : Fin (ℓ+1) → K) (ulive : u ≠ 0) (wlive : w ≠ 0)
+    (support : Nat.card {j : Fin (ℓ+1) // w j ≠ 0} ≤ h) (scale z : K)
+    (mass : ∀ d ≤ h, (∑ j, w j * reflectedMoment u (d + j.val)) = scale * z^d)
+    (split : ∀ n b : ℕ, b ≤ n → n < h →
+      (∑ j, w j / ((b + j.val + 1 : ℕ) : K) *
+        reflectedMoment u (n + 1 + j.val)) = 0) :
+    scale ≠ 0 ∧ z = 0 ∧ (∑ k, u k) ≠ 0 ∧
+      ∃ j, w j ≠ 0 ∧ ∀ k ≠ j, w k = 0 := by
+  classical
+  let S := {j : Fin (ℓ+1) // w j ≠ 0}
+  obtain ⟨j, hj⟩ : ∃ j, w j ≠ 0 := by
+    by_contra no
+    apply wlive
+    funext j
+    exact Classical.not_not.mp (fun live => no ⟨j, live⟩)
+  have card : Fintype.card S ≤ h := by
+    change Nat.card S ≤ h at support
+    simpa only [Nat.card_eq_fintype_card] using support
+  have hp : 0 < h := (Fintype.card_pos_iff.mpr (show Nonempty S from ⟨⟨j, hj⟩⟩)).trans_le card
+  by_cases multi : 2 ≤ Fintype.card S
+  · exfalso
+    apply ulive
+    let r := Fintype.card S - 2
+    let E : Fin (r+2) ≃ S :=
+      (finCongr (by dsimp only [r]; omega)).trans (Fintype.equivFin S).symm
+    let J (k : Fin (r+2)) := (E k).val.val
+    have room : r+2 ≤ h := by dsimp only [r]; omega
+    have injE : Function.Injective (fun k : Fin (r+2) => (E k).val) :=
+      Subtype.val_injective.comp E.injective
+    have sumE (f : Fin (ℓ+1) → K) (off : ∀ i, w i = 0 → f i = 0) :
+        (∑ k, f (E k).val) = ∑ i, f i := by
+      refine Fintype.sum_of_injective _ injE _ _ ?_ (fun _ => rfl)
+      intro i hi
+      apply off
+      by_contra live
+      exact hi ⟨E.symm ⟨i, live⟩, congrArg Subtype.val (E.apply_symm_apply ⟨i, live⟩)⟩
+    refine reflected_critical_multi_separates nz J (Fin.val_injective.comp injE) room
+      (fun k => by have := (E k).val.isLt; dsimp only [J]; omega)
+      u (fun k => w (E k).val) (fun k => (E k).property) scale z ?_ ?_
+    · intro d _ dh
+      exact (sumE _ (fun k off => by rw [off, zero_mul])).trans (mass d dh)
+    · intro n b hb hn
+      exact (sumE _ (fun k off => by rw [off, zero_div, zero_mul])).trans (split n b hb hn)
+  have uniq : Subsingleton S := Fintype.card_le_one_iff_subsingleton.mp (by omega)
+  have others (k : Fin (ℓ+1)) (ne : k ≠ j) : w k = 0 := by
+    by_contra live
+    exact ne (congrArg Subtype.val (uniq.elim ⟨k, live⟩ ⟨j, hj⟩))
+  have single (f : Fin (ℓ+1) → K) (off : ∀ k, w k = 0 → f k = 0) :
+      (∑ k, f k) = f j := by
+    apply Finset.sum_eq_single_of_mem j (Finset.mem_univ j)
+    intro k _ ne
+    exact off k (others k ne)
+  let M := reflectedMoment u
+  have mono_mass (d : ℕ) (dh : d ≤ h) : w j * M (d+j.val) = scale * z^d :=
+    (single _ (fun k off => by rw [off, zero_mul])).symm.trans (mass d dh)
+  have moments (n : ℕ) (nh : n < h) : M (n+1+j.val) = 0 := by
+    have e := (single _ (fun k off => by rw [off, zero_div, zero_mul])).symm.trans
+      (split n 0 (Nat.zero_le n) nh)
+    exact (mul_eq_zero.mp e).resolve_left
+      (div_ne_zero hj (nz _ (by omega) (by have := j.isLt; omega)))
+  have s_live : scale ≠ 0 := by
+    intro zero
+    apply ulive
+    apply reflected_moment_intervals_separate (first := 0) (last := h)
+      nz (fun _ : Fin 1 => j.val) (fun k l _ => (Fin.eq_zero k).trans (Fin.eq_zero l).symm)
+      (by decide) (Nat.zero_le h) (by omega) (fun _ => by have := j.isLt; omega) u
+    intro d _ dh _
+    have e := mono_mass d dh
+    rw [zero, zero_mul] at e
+    exact (mul_eq_zero.mp e).resolve_left hj
+  have z0 : z = 0 := by
+    by_contra live
+    have e := mono_mass h le_rfl
+    have top := moments (h-1) (by omega)
+    rw [Nat.sub_add_cancel (by omega : 1 ≤ h)] at top
+    rw [top, mul_zero] at e
+    exact mul_ne_zero s_live (pow_ne_zero h live) e.symm
+  refine ⟨s_live, z0, ?_, j, hj, others⟩
+  intro origin
+  apply ulive
+  apply reflected_moments_zero_of_anchor (d := j.val+1) nz
+    (by have := j.isLt; omega) u origin
+  intro i
+  change M (j.val+1+i.val) = 0
+  rw [show j.val+1+i.val = i.val+1+j.val by omega]
+  exact moments i.val i.isLt
+
+/-- A strict grade difference automatically pays for the support cap. -/
+theorem reflected_critical_exception
+    (nz : ∀ k : ℕ, 0 < k → k ≤ p → (k : K) ≠ 0)
+    (less : ℓ < h) (pay : 2*h+ℓ+1 ≤ p)
+    (u : Fin (h+1) → K) (w : Fin (ℓ+1) → K) (ulive : u ≠ 0) (wlive : w ≠ 0)
+    (scale z : K)
+    (mass : ∀ d ≤ h, (∑ j, w j * reflectedMoment u (d + j.val)) = scale * z^d)
+    (split : ∀ n b : ℕ, b ≤ n → n < h →
+      (∑ j, w j / ((b + j.val + 1 : ℕ) : K) *
+        reflectedMoment u (n + 1 + j.val)) = 0) :
+    scale ≠ 0 ∧ z = 0 ∧ (∑ k, u k) ≠ 0 ∧
+      ∃ j, w j ≠ 0 ∧ ∀ k ≠ j, w k = 0 := by
+  classical
+  have cap : Nat.card {j : Fin (ℓ+1) // w j ≠ 0} ≤ h := by
+    rw [Nat.card_eq_fintype_card]
+    have bound := Fintype.card_le_of_injective
+      (Subtype.val : {j : Fin (ℓ+1) // w j ≠ 0} → Fin (ℓ+1)) Subtype.val_injective
+    rw [Fintype.card_fin] at bound
+    exact bound.trans (Nat.succ_le_of_lt less)
+  exact reflected_critical_exception_of_support_card nz pay u w ulive wlive cap scale z mass split
+
 end RKResearch.Certified.Graded.Chronological

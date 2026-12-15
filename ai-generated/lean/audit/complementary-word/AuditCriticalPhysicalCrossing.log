@@ -1,0 +1,104 @@
+@HasACWordOrder.reflected_primitive_pair : ∀ {K : Type u_1} [inst : Field K] {s p h ℓ : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b x y : Fin s → K} {u : Fin (h + 1) → K} {w : Fin (ℓ + 1) → K},
+  HasACWordOrder p A b →
+    x - ∑ k, u k • reflectedClock A ^ ↑k ∈ acWordZeroSpace A h →
+      y - ∑ j, w j • reflectedStageWeight A b ↑j ∈ reverseWordDefect A b ℓ →
+        ∀ (n d : ℕ),
+          d ≤ n →
+            n + ℓ + h + 2 ≤ p →
+              (row y) ((diag (reflectedClock A ^ d)) ((mat A) ((diag (reflectedClock A ^ (n - d))) x))) =
+                ∑ j, w j / ↑(d + ↑j + 1) * ∑ k, u k / ↑(n + 1 + ↑j + ↑k + 1)
+@HasACWordOrder.mirrored_primitive_pair : ∀ {K : Type u_1} [inst : Field K] {s p h ℓ : ℕ} {A : Matrix (Fin s) (Fin s) K}
+  {b x y : Fin s → K} {u : Fin (h + 1) → K} {w : Fin (ℓ + 1) → K},
+  HasACWordOrder p A b →
+    x - ∑ j, w j • nodes A ^ ↑j ∈ acWordZeroSpace A ℓ →
+      y - ∑ k, u k • directStageWeight A b ↑k ∈ reverseWordDefect A b h →
+        ∀ (n d : ℕ),
+          d ≤ n →
+            n + ℓ + h + 2 ≤ p →
+              (row y) ((diag (nodes A ^ (n - d))) ((mat A) ((diag (nodes A ^ d)) x))) =
+                ∑ j, w j / ↑(d + ↑j + 1) * reflectedMoment u (n + 1 + ↑j)
+@HasACWordOrder.mirrored_crossing_moments : ∀ {K : Type u_1} [inst : Field K] {s h ℓ p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      2 * h + ℓ + 1 ≤ p →
+        ∀ {i : Fin s} {x y : Fin s → K} {u : Fin (h + 1) → K} {w : Fin (ℓ + 1) → K},
+          x ∈ (volterra A).ker →
+            (∀ j < i, x j = 0) →
+              (∀ (j : Fin s), i < j → y j = 0) →
+                x - ∑ j, w j • nodes A ^ ↑j ∈ acWordZeroSpace A ℓ →
+                  y - ∑ k, u k • directStageWeight A b ↑k ∈ reverseWordDefect A b h →
+                    (∀ d ≤ h, ∑ j, w j * reflectedMoment u (d + ↑j) = y i * x i * nodes A i ^ d) ∧
+                      ∀ (n d : ℕ), d ≤ n → n < h → ∑ j, w j / ↑(d + ↑j + 1) * reflectedMoment u (n + 1 + ↑j) = 0
+@HasACWordOrder.mirrored_crossing_exception : ∀ {K : Type u_1} [inst : Field K] {s h ℓ p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      ℓ < h →
+        2 * h + ℓ + 1 ≤ p →
+          ∀ {i : Fin s} {x y : Fin s → K} {u : Fin (h + 1) → K} {w : Fin (ℓ + 1) → K},
+            x ∈ (volterra A).ker →
+              (∀ j < i, x j = 0) →
+                (∀ (j : Fin s), i < j → y j = 0) →
+                  x - ∑ j, w j • nodes A ^ ↑j ∈ acWordZeroSpace A ℓ →
+                    y - ∑ k, u k • directStageWeight A b ↑k ∈ reverseWordDefect A b h →
+                      u ≠ 0 →
+                        w ≠ 0 →
+                          A i i = 0 ∧
+                            nodes A i = 0 ∧
+                              y i * x i ≠ 0 ∧ ∑ k, u k ≠ 0 ∧ ∃ j, w j ≠ 0 ∧ ∀ (k : Fin (ℓ + 1)), k ≠ j → w k = 0
+@HasACWordOrder.reflected_crossing_exception : ∀ {K : Type u_1} [inst : Field K] {s h ℓ p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      ℓ < h →
+        2 * h + ℓ + 1 ≤ p →
+          ∀ {i : Fin s} {x y : Fin s → K} {u : Fin (h + 1) → K} {w : Fin (ℓ + 1) → K},
+            x ∈ (volterra A).ker →
+              (∀ j < i, x j = 0) →
+                (∀ (j : Fin s), i < j → y j = 0) →
+                  x - ∑ k, u k • reflectedClock A ^ ↑k ∈ acWordZeroSpace A h →
+                    y - ∑ j, w j • reflectedStageWeight A b ↑j ∈ reverseWordDefect A b ℓ →
+                      u ≠ 0 →
+                        w ≠ 0 →
+                          A i i = 0 ∧
+                            nodes A i = 1 ∧
+                              y i * x i ≠ 0 ∧ ∑ k, u k ≠ 0 ∧ ∃ j, w j ≠ 0 ∧ ∀ (k : Fin (ℓ + 1)), k ≠ j → w k = 0
+@HasACWordOrder.complementary_zero_sites : ∀ {K : Type u_1} [inst : Field K] {s h ℓ p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      h + ℓ + max h ℓ + 2 ≤ p →
+        Module.finrank K ↥(forwardWordModel A h ⊓ (volterra A).ker) +
+            Module.finrank K ↥(reverseWordModel A b ℓ ⊓ Reverse.annih (volterra A).range) ≤
+          (zeroDiagonalSites A Finset.univ).card
+'RKResearch.Certified.Graded.HasACWordOrder.mirrored_primitive_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.mirrored_crossing_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.mirrored_crossing_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.reflected_crossing_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_zero_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@reflected_critical_exception_of_support_card : ∀ {K : Type u_1} [inst : Field K] {p h ℓ : ℕ},
+  (∀ (k : ℕ), 0 < k → k ≤ p → ↑k ≠ 0) →
+    2 * h + ℓ + 1 ≤ p →
+      ∀ (u : Fin (h + 1) → K) (w : Fin (ℓ + 1) → K),
+        u ≠ 0 →
+          w ≠ 0 →
+            Nat.card { j // w j ≠ 0 } ≤ h →
+              ∀ (scale z : K),
+                (∀ d ≤ h, ∑ j, w j * reflectedMoment u (d + ↑j) = scale * z ^ d) →
+                  (∀ (n b : ℕ), b ≤ n → n < h → ∑ j, w j / ↑(b + ↑j + 1) * reflectedMoment u (n + 1 + ↑j) = 0) →
+                    scale ≠ 0 ∧ z = 0 ∧ ∑ k, u k ≠ 0 ∧ ∃ j, w j ≠ 0 ∧ ∀ (k : Fin (ℓ + 1)), k ≠ j → w k = 0
+'RKResearch.Certified.Graded.Chronological.reflected_critical_exception_of_support_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

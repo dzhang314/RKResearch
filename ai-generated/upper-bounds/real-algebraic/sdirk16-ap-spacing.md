@@ -128,8 +128,28 @@ frames, the nonzero common shifted factor, $G D_H\ne0$, distinct
 AP and eight real scalar sites, nonzero actual weights, and the
 stated two merges and grouped discrepancy. A repeated or coincident
 added site is outside this chart; an otherwise distinct clock at
-zero causes no division. No singular-spacing exclusion or
-unrestricted stage bound follows.
+zero causes no division. The resultant itself gives no conclusion at
+a singular spacing or for unrestricted stage counts.
+
+## Scalar obstruction at four degenerate spacings
+
+At $H=0,H_*/2,H_*,2H_*$, order ten is already impossible if all
+nonzero output weights remain at the six prescribed reflected labels
+$Y_0,\ldots,Y_5$ and at most two additional labels. Let $S$ be the
+set of supported reflected labels outside the archived six-site hull
+$B_{H_*}$. At $H=0$ or $H=H_*$ the AP gives no new label. At
+$H=H_*/2$ it retains $Y_2=r$, and at $H=2H_*$ it retains $Y_1=t$.
+Thus $|S|\le3$. The monic degree-nine polynomial
+$$
+ B_{H_*}(Y)Y^{3-|S|}\prod_{z\in S}(Y-z)
+$$
+vanishes at every nonzero-weight stage. Its integral is the archived
+$\epsilon\ne0$, since $\mathcal I(Y^jB_{H_*})=0$ for $0\le j\le2$.
+This contradicts the scalar quadrature of order ten in the reflected
+clock $Y=1-c$. Coincident stages may retain independent weights or
+be pooled; this argument assumes neither physical merges nor any
+primitive identities. Other singularities and additional output
+support are outside this corollary.
 
 Run `python3 -B sdirk16-ap-spacing.py` (requires SymPy for the
 two symbolic payloads). It imports the three original hash-checked

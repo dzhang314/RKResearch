@@ -1152,29 +1152,12 @@ one of 4 or 5, and \(y,z\) occur at 6, 7.
 Here \(q=c_8\) follows \(z=c_7\) immediately, \(U\) is onto
 \(I\), and \(F_3|_I\) has codimension one. The [four-read
 lemma](../RK-FOUR-CLEAN-READS.md#the-fourth-read) acts on the
-genuine \(F_4,F_5\) traces \(w,wP_1(c)\). It forces \(w_z=0\),
-\(xy=3z^2/10\), and \(x+y=6z/5\). In particular \(P(z)=0\)
-for
-\[
- P(Z)=132Z^4-264Z^3+168Z^2-36Z+2,\qquad p(X)=(\lambda/2)XP(X).
-\]
-With \(\xi=x/z,\ \eta=y/z\), equation (3) of the
-[real marker bank](../RK-FOUR-CLEAN-READS.md#the-real-lobatto-escape-is-a-finite-bank-of-affine-markers)
-at \(L=X-\gamma\) requires
-\[
- G=\xi(\xi z-\gamma)(\xi-1)P(\eta z)
-   +\eta(\eta z-\gamma)(\eta-1)P(\xi z)=0 .
-\]
-Reduce \(\xi\) by \(X^2-(6/5)X+3/10\); \(G\) is symmetric in
-\(\xi,\eta\) and the remainder is \(A(z)+B(z)\gamma\).
-Take its norm against the other root of \(\Delta\), and reduce
-modulo the monic \(P/132\). The [same small replay](quartic_rank_three.py)
-finds norm coefficients \([1,8,14,6]\) and its multiplication
-determinant \(26\ne0\) modulo 29. All monic-basis coefficients
-are integral at this place, so the rational norm is a unit in
-\(\mathbb Q[Z]/(P/132)\). Its evaluation cannot vanish at \(z\),
-contradicting \(G=0\). This transfer uses no reduction of the
-unknown real clocks themselves.
+genuine \(F_4,F_5\) traces \(w,wP_1(c)\) at all four physical
+clean rows. Its cubic kernel supplies a true \(F_3\) correction
+and its two affine trace comparisons force contradictory advances
+from the same single source. No marker avoidance or fourth-read
+norm is needed. The earlier exact norm check is retained in
+[the shared replay](quartic_rank_three.py).
 
 This excludes the remaining maximal rank-three core and hence the
 exact fixed real width-nineteen suffix under the stated chart

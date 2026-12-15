@@ -82,52 +82,17 @@ there. Therefore \(A^2 Z_3\) vanishes through \(q\), and
 grade-four input \(H_3(X-z)\) vanishes before \(q\), so its
 primitive lies in the same trace. Their sum is \((X-z)JH_3\).
 
-If \(w_z\ne0\), this sum must have affine multiplier \((X-z)\kappa\)
-where \(\kappa=JH_3(x)/w_x\). The grade-four defect \(AZ_3-JH_3(c)\)
-has clean trace \(-\kappa w\), hence \((AZ_3)_q=0\). As only
-the single source \(z\) can contribute, \(A_{q,z}=0\).
-But the defect of \(Z_4\) from (1) vanishes at \(x,y\); its clean
-affine multiplier must be zero. Thus \((AZ_4)_q=q^2(q-x)(q-y)(q-z)\ne0\)
-with that same single possible source, a contradiction.
-Consequently \(w_z=0\). Then both \(\Phi(z)\) and \(\Psi(z)\)
-vanish from the three-read bridge, giving
-\[
- xy=3z^2/10,\qquad x+y=6z/5.                                  \tag{2}
-\]
+The grade-four defect \(AZ_3-JH_3(c)\) has clean trace
+\(-\kappa w\) for a single \(\kappa\). Its advance is zero at both
+\(x,y\), so \(JH_3(s)=\kappa w_s\) at those two clocks. As
+\(w_x,w_y\ne0\), these two reads fix the affine multiplier of
+\((X-z)JH_3\) to \(\kappa(X-z)\), without any condition on \(w_z\).
+At \(q\) this gives \(JH_3(q)=\kappa w_q\), so \((AZ_3)_q=0\).
+The only possible physical source is \(z\), and \(H_3(z)\ne0\);
+thus \(A_{q,z}=0\).
 
-## The real Lobatto escape is a finite bank of affine markers
-
-Suppose in addition the clean scalar reads satisfy \(p(s)=-L(s)w_s\)
-for a nonzero affine \(L\) (allowing constants), where
-\(p(X)\) is a nonzero multiple of \(X P(X)\) and
-\[
- P(X)=D_5(X)/(X-a_*),\qquad D_5(X)=132X^5-330X^4+300X^3-120X^2+20X-1
-\]
-with \(D_5(a_*)=0\). Then \(P(z)=0\).
-By (2), \(\{\xi,\eta\}=\{x/z,y/z\}=\{(6-\sqrt6)/10,(6+\sqrt6)/10\}\).
-Multiplying (1) by \(L(x)L(y)\) and cancelling nonzero scalar
-factors gives
-\[
- \xi(\xi-1)P(\eta z)L(\xi z)
- +\eta(\eta-1)P(\xi z)L(\eta z)=0.                            \tag{3}
-\]
-There is no division by \(L\), even at a marker root.
-
-For each of the at most four possible \(z\), (3) is one **nonzero**
-linear constraint on the two coefficients of \(L\), hence specifies
-at most one projective marker. Indeed \(D_5\), in \(u=2X-1\),
-is \(u(33u^4-30u^2+5)/8\). The squared nonzero \(u\)-roots
-are \((15\pm2\sqrt{15})/33\); the corresponding \(X\)-roots lie
-in \((.08,.09),(.26,.27),\{.50\},(.73,.74),(.91,.92)\).
-Multiplying any of those intervals by the larger of \(\xi,\eta\),
-which lies in \((.84,.85)\), lands in a gap between them (or
-strictly below the first). Thus the larger scaled clock is not
-a root of \(P\). At least one of the two coefficients of the
-evaluation functionals in (3) is nonzero, and the evaluations
-at the distinct clocks \(\xi z,\eta z\) are independent on affine
-polynomials. This gives at most four exceptional \([L]\) per
-\(a_*\), with no numerical suffix taps required.
-
-A different suffix needs the physical clearance hypotheses and a
-marker outside this bank. Neither follows from a zero reflected
-debut, or from the shifted linear-word conditions alone.
+But the true fifth defect of \(Z_4\) from (1) vanishes at \(x,y\),
+so its affine clean multiplier is identically zero. Consequently
+\((AZ_4)_q=q^2(q-x)(q-y)(q-z)\ne0\), again with \(z\) the only
+possible physical source. This contradiction excludes the four
+reads outright. It needs no marker or exceptional scalar bank.

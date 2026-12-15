@@ -1,6 +1,10 @@
-# A shared primitive-advance obstruction for DIRK14
+# A primitive-advance obstruction and stronger DIRK stage bounds
 
-This is a written proof over characteristic-zero fields, not a Lean certificate. The stand-alone six-dimensional lemma does not assume a tableau, an ordering of the field, or terminal normalization.
+The six-dimensional lemma is independent of tableaux, field ordering,
+and terminal normalization. It gives a width-free DIRK14 cut in
+characteristic zero and, after shifting the primitive advance,
+[stage lower bounds over arbitrary rings](#consequence-for-dirk-stage-counts).
+These are written proofs with exact symbolic replays, not Lean certificates.
 
 ### A one-dimensional error space forces evaluation at zero
 
@@ -309,3 +313,221 @@ stay nonzero, and the Newton comparison requires only that a
 square-zero field element be zero. This contradiction proves claim 2.
 
 The [exact symbolic replay](dirk14-abstract-primitive-replay.py) checks the coefficient comparisons in the stand-alone lemma. Run it with Python 3 and SymPy. It is not a check of the entire proof.
+
+### The same obstruction after removing the constant monomial
+
+**Shifted lemma.** The conclusion of the six-row primitive
+lemma remains true if its primitive advance is replaced by
+\[
+             Bp_k\equiv p_{k+1}/(k+1+t)\pmod{\mathbb F u}
+             \quad(0\le k\le6),
+\]
+for any fixed nonnegative integer \(t\). The case \(t=1\)
+will suffice. Here are all changes to its proof.
+
+Use \(J_t x^k=x^{k+1}/(k+1+t)\); it still obeys
+\(xJ_t-J_t x=J_t^2\). The first-coordinate argument compares
+\(t+1,t+2\). The three-row calculation uses \(n=k+1+t\) and
+\(v_n=x^{n-t}/n\). Its two normalized recurrences are unchanged
+since \(v_{n+1}/v_n=xn/(n+1)\). The polynomial identity uses
+\(n=t+1,\ldots,t+6\). The Newton comparison uses \(D=a+1+t\).
+The kernel argument, including the predecessor and zero-clock
+tests, is unchanged; whenever the highest term of a degree-\(n\)
+polynomial \(Q\) is canceled, use \(xQ-(n+1+t)J_tQ\).
+In particular, if \(r\) is monomial the multipliers become
+\(a+b/(j+1+t)\), and the surviving linear coefficient of
+\(xq-(7+t)J_tq\) is \(-6q_0/(1+t)\).
+
+The first descent now gives
+\[
+ q=(x-y)r+(d-t)J_t r,\qquad xq-(7+t)J_tq=6yJ_t r .
+\]
+Compare coefficients as before:
+\[
+ (j-6)q_j=6yr_j,\quad
+ yj(j+t)r_j=(j-6)(j+d)r_{j-1},\qquad
+ yj(j+t)q_j=(j-7)(j+d)q_{j-1}.
+\]
+The last endpoint uses \(q_6=(6+d)r_5/(6+t)\). Thus again
+\(j+d\ne0\) for \(1\le j\le6\), and \(d=0\) would give
+\(xq-(7+t)J_tq=y(q-q_0)\), impossible by Newton.
+
+For the two remaining descents to degrees four and three,
+replace \(j^2\) by \(j(j+t)\) in the hypothesis. The monomial
+exception ratios are unchanged, \(yj/(j+d)\). The two expansions
+in \(h\) use \(J_t\) and the same scalars; write
+\(\ell_j=\alpha(j+1+t)+\beta\). Then
+\[
+ (j-n)Q_j=\ell_j h_j,\qquad \ell_0=n\tau,\qquad
+ j(j+t)(\alpha+\tau)h_j=(j-n)(w(j+t)+v)h_{j-1}.
+\]
+Substitution yields the quadratic identity
+\[
+ y(w(j+t)+v)(\alpha(j+1+t)+\beta)
+     =(\alpha+\tau)(j+d)(\alpha(j+t)+\beta),
+\]
+still with evaluations \(1\le j<n\), at least three.
+If \(\alpha\ne0\), evaluate at \(-t-\beta/\alpha\), with
+the same contradiction. Otherwise \(\beta=n\tau\ne0\),
+\(\delta=0\), \(yw=\tau\) and \(yv=\tau(d-t)\), so
+\(\xi=y\) and the shifted recurrence transfers. This again
+forces the forbidden triple clock.
+
+### A double pure gain on every interior grade
+
+Over a characteristic-zero field, any lower triangular tableau of
+order \(p\ge13\) satisfies
+\[
+                  f_{j+1}\ge f_j+2\qquad(7\le j\le p-6).
+\]
+Only the linear clock and primitive advances and the scalar
+pairings are required; in particular the inequality also holds
+using the pure spaces of time-dependent affine word conditions.
+
+Suppose instead the gain is at most one. Project chronologically
+along \(F_j\), as in the two-projection proof. Write \(u\) for
+a generator of the projected \(F_{j+1}\), or zero if it vanishes.
+Let \(p_k=\pi\mathbf c^{\odot(k+1)}\), \(0\le k\le7\).
+The two advances hold with shift \(t=1\): both lifts of a
+subtracted pure column lie in \(F_{j+1}\), as do the scalar
+primitive discrepancies for inputs of degrees one through seven,
+since \(j\ge7\).
+The first six columns are independent. A combination projecting
+to zero belongs to \(F_j\), hence pairing against the ordinary
+weights times powers zero through five gives zero, paid by
+\(j+5\le p-1\). But the resulting matrix is the Gram matrix
+of \(x\,dx\) through degree five, invertible over the rationals.
+
+Keep the earliest six independent rows of the input matrix
+\((p_0,\ldots,p_6)\), truncating immediately after the last
+chosen row. Each earlier skipped row is a combination of earlier
+chosen rows. The second chronological projection thus preserves
+the advances, giving a six-row shifted bank. The shifted lemma
+gives \(\lambda X=0,\ \lambda u=0,\ \lambda p_0=1\).
+Yet before the second projection, the clock advance of the
+constant gives \(p_0\equiv X\pi\mathbf1\pmod{\mathbb F u}\).
+This identity survives by row restriction alone because \(X\)
+is diagonal. Contradiction.
+
+The same double gain holds for \(M_j=\operatorname{Ann}E_{p-1-j}\):
+use the reversed transpose, clock \(I-C\), and scalar columns
+\((I-C)^k\mathbf b\), read in reverse order. Its pure defects
+belong to \(M_j\) by integration by parts, and the two advances
+hold by transposition. Pair against the reflected powers of the
+clock, degrees zero through five, with no additional weights:
+these lie in \(E_{p-1-j}\), and the scalar Gram is identical.
+Thus \(e_{p-1-j}-e_{p-2-j}\ge2\) in the same range.
+
+### Finite-characteristic audit of the shifted lemma
+
+For the stage bounds below use **only** the six-row primitive
+lemma and its shift \(t=1\). Neither an anchored terminal
+polynomial nor a resultant is used. They work over any field
+in which \(p!\ne0\), \(p\ge13\). The unshifted argument is only
+used as a template, not as a black-box characteristic-zero theorem.
+Here are the integer guards.
+
+* The two primitive advances, the commutator and the subtracted
+  highest powers use denominators \(k+2\) for \(0\le k\le6\).
+  Differences of distinct reciprocals are nonzero. If simultaneous
+  first-row equalities require \(x=2B_{11}=3B_{11}\), the conclusion
+  is \(x=B_{11}=0\). Kernel and Schur-complement pivots are used
+  only when independently nonzero.
+* In the [three-row argument](DIRK14-STRICT-EIGHTH-RANK.md#a-further-zero-if-both-rows-8-and-9-have-zero-diagonal)
+  use \(n=k+2\) and \(v_n=x^{n-1}/n\) for \(2\le n\le8\),
+  with \(x\ne0\) by the zero-clock test. The degree-four identity
+  holds at the **six distinct** points \(2,\ldots,7\) before
+  division by its linear denominator \(Q(n)\). If its constant
+  parameter \(b\ne0\), then \(P(0)=-b\ne0\) and \(Q\not\equiv0\).
+  Evaluation at \(-1\) forces \(Q(-1)=0\); at \(-2\), since
+  \(Q(-2)\ne0\), it forces \(P(-1)=0\). Thus cancellation gives
+  an affine expression at *all* indices used: \(n+1\) ranges
+  from 3 through 9. If \(b=0\), the geometric comparison has
+  nonzero \(P,Q\) and compares leading coefficients without
+  division at a possible root. These steps use no order relation.
+* Newton uses \(a=0,1,2\), \(D=a+2\), \(j=2,3,4\). Its
+  denominators \(j+D-2,j+D-1,j+D\) lie between 2 and 8.
+  The difference of the two moment comparisons gives a nonzero
+  integer factor times a square, not a positivity inequality.
+* In the descents, the integer multipliers \(j,j+1,n,6\) and
+  nonzero differences of the exponents are all units. The
+  recurrence through \(q_6\) is cross-multiplied first:
+  any vanishing \(j+d\), \(1\le j\le6\), would propagate a
+  zero to \(q_6\ne0\). The ratio comparison uses \(d\ne0\),
+  already earned by Newton. The factors \(\ell_j\ne0\) follow
+  from the nonzero coefficients of \(Q\); no division by
+  \(\alpha+\tau\) is needed. The quadratic comparison has at
+  least the distinct points \(1,2,3\) and divides by \(\alpha\)
+  only in its nonzero branch.
+* The six input columns modulo the pure space are independent
+  by the shifted Cauchy matrix \((1/(i+l+2))_{0\le i,l<6}\):
+  denominators at most 12, nonzero Vandermonde differences at
+  most 5 in absolute value. The physical pairing grade is at
+  most \(j+5\le p-1\). The largest primitive input degree is
+  seven, permitted since \(j\ge7\).
+
+Consequently the double-gain statement on \(7\le j\le p-6\)
+holds over these fields. It applies equally to the forward and
+backward **word** defect spaces \(F_j^+,F_j^-\) of the
+[two-sided bound](DIRK-LINEAR-WORD-BOUND.md#pairing-the-two-filtrations):
+the latter contain every reflected primitive discrepancy and
+both advances by their definition as vector-polynomial pairs.
+The backward scalar columns are \((I-C)^k\mathbf b\), with
+physical rows reversed to keep triangularity. Their six tests
+are the unweighted reflected clock powers on the forward side.
+After the change of variable \(x\mapsto1-x\) the same shifted
+Cauchy matrix results. Replacing forward words by ordinary rooted
+profiles does not change either scalar test.
+
+### Consequence for DIRK stage counts
+
+**Written bound, not a new Lean certificate.** For a nonzero
+commutative unital ring, the denominator-cleared order-\(p\)
+conditions on time-dependent linear systems force any lower
+triangular tableau to have, for \(p\ge4\),
+\[
+ s\ge L(p)\coloneqq \left\lceil p/2\right\rceil+1+
+                \sum_{d_k\le\lfloor p/2\rfloor}(p+1-2d_k),
+ \qquad d_1=3,\quad d_2=8,\quad d_k=2k^2+k\ (k\ge3).
+\]
+The full rooted conditions imply \(s\ge L(p)+1\) for \(p\ge12\).
+
+Indeed the tall word makes \(p!\) a unit. Pass to a maximal
+residue field, preserving every cleared equation and the number
+of rows; all ranks are computed only there. At
+\(q=\lfloor p/2\rfloor,v=p-1-q\), use the existing
+[two-sided rank count and endpoint tests](DIRK-LINEAR-WORD-BOUND.md#physical-dimensions-at-the-middle).
+Change only the second threshold from ten to eight. Every new
+step \(7\le j<q\) or \(7\le j<v\) is covered by the double
+gain since it requires \(p\ge16\) and \(j+5\le p-1\).
+Larger gains already imply the double gain; nothing is added on
+top of them. Thus precisely \(p+1-16\) dimensions count in the
+second layer when \(p\ge16\). For ordinary rooted conditions,
+the [paid grade-six inequality](../lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md)
+\(f_6^+\ge f_3^++4\) gives one more dimension: only three
+single steps were counted from grades three to six. This leaves
+the early endpoint reserves unchanged. No analogous extra
+backward or word-only surplus is asserted.
+
+| Order | Prior Lean word bound | New word bound | New rooted bound | Prior best rooted, ring / char. 0 / ordered |
+|---:|---:|---:|---:|:---:|
+| 12 | 14 | 14 | 15 | 15 / 15 / 15 |
+| 13 | 16 | 16 | 17 | 17 / 18 / 18 |
+| 14 | 17 | 17 | 18 | 19 / 19 / 20 |
+| 15 | 19 | 19 | 20 | 20 / 21 / 21 |
+| 16 | 20 | 21 | 22 | 21 / 22 / 22 |
+| 17 | 22 | 24 | 25 | 23 / 24 / 24 |
+| 18 | 23 | 26 | 27 | 25 / 25 / 25 |
+| 19 | 25 | 29 | 30 | 27 / 27 / 27 |
+| 20 | 27 | 31 | 32 | 28 / 29 / 29 |
+| 256 | 1312 | 1316 | 1317 | — |
+
+Here the prior domain columns are the
+[pre-change table](https://github.com/dzhang314/RKResearch/blob/41d8b08cb14c7437ff0fcebadaf51f76f7d8c986/ai-generated/lower-bounds/README.md).
+The shifted lemma gives interior gains already at orders 13–15,
+but the balanced count does not use one before order 16. Thus
+there is no claim of a new best bound through order 15.
+The word improvement is \(1,2,3\) at orders 16,17,18 and exactly
+four at all orders from 19 onward. In particular the leading
+asymptotic coefficient does not change. The ERK and strict SDIRK
+bounds are not improved by this count.

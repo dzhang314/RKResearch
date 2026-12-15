@@ -6,6 +6,8 @@ estimate below. The linear-word bounds are verified in Lean. The results need on
 for time-dependent linear systems, except for the stated one-stage
 surplus for full rooted order.
 
+The [later double-gain proof](DIRK14-PRIMITIVE-CORE.md#consequence-for-dirk-stage-counts) lowers the second DIRK threshold from ten to eight. Its stronger stage counts are written results; the table and Lean certificates below retain the earlier threshold.
+
 ## Count the same residual layers from both ends
 
 At order 256, linear word conditions alone force **1312 DIRK stages**

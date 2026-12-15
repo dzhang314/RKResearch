@@ -4,6 +4,10 @@
 
 **Shared proof tools.** The [Lean signed-cofactor lemmas](lean/RKCert/ReviewedNative/SignedCofactorMoments.lean) detect vanishing moments without dividing by clock differences. The [affine ERK test](research/erk-classical-four-to-five/SUFFIX-OBSTRUCTIONS.md#an-affine-test-for-three-added-rows-at-an-aliased-head) reduces three-row completion of a full-rank aliased head to signed three-node quadrature. The [last-zero kernel equivalence](lean/RKCert/ReviewedNative/Chronological/TriangularKernelSupport.lean) compiles on Lean 4.34.1 and 4.36.0; standalone kernel replay reached the memory limit. Separate exclusions cover [one real width-20 terminal-one \(C(2)\) DIRK14 rank tuple](research/DIRK-LINEAR-WORD-BOUND.md#excluding-the-second-18-stage-prefix-rank-tuple) and [the five-clock adjacent terminal double](research/erk6-homogeneous-adjacent-terminal-double/README.md) for six-stage scalar homogeneous ERK6 over characteristic-zero fields.
 
+## December 15: stronger DIRK lower bounds
+
+The [double-gain theorem](research/DIRK14-PRIMITIVE-CORE.md#consequence-for-dirk-stage-counts) raises the real DIRK lower bounds at orders 17–20 from **24, 25, 27, 29** to **25, 27, 30, 32**. The new floors hold over every nonzero commutative unital ring. A common triangular rank argument makes the forward and backward spaces each gain at least two dimensions throughout the applicable grades. At order 256, the same written bound gives **1,316** stages on time-dependent linear tests alone and **1,317** under full rooted order. These are written results with exact symbolic checks, not updates to the Lean certificate.
+
 ## December 14: shared rank bounds and fixed-prefix order raising
 
 - **Factorial-unit ERK upper bounds.** The [order-13 and order-14 tableaux](research/erk-signed-reverse/FACTORIAL-ORDERS-13-14.md) use **29 and 32 stages**, respectively, down from 30 and 33. The same exact verifier checks every rooted condition and exact order over all allowed base rings. The smaller real upper bounds are unchanged. Lean/Mathlib 4.34.1 and 4.36.0 now [certify exact order 13 for the 29-stage literal](lean/audit/augmented-order/erk13/README.md); the same proof also [certifies the 32-stage order-14 literal](lean/audit/augmented-order/erk14/README.md) on both pins. The [38-stage order-15 literal](lean/audit/augmented-order/erk15/README.md)
@@ -235,10 +239,10 @@ In the corresponding canceled-origin chart, the [off-grid unheaded reverse-clock
 | 14 | 23–26 | 20–21 | 28–30 |
 | 15 | 26–31 | 21–24 | 32–34 |
 | 16 | 28–34 | 22–27 | 36–38 |
-| 17 | 31–38 | 24–30 | 41–43 |
-| 18 | 33–42 | 25–34 | 45–48 |
-| 19 | 36–46 | 27–38 | 50–54 |
-| 20 | 38–51 | 29–42 | 55–59 |
+| 17 | 31–38 | 25–30 | 41–43 |
+| 18 | 33–42 | 27–34 | 45–48 |
+| 19 | 36–46 | 30–38 | 50–54 |
+| 20 | 38–51 | 32–42 | 55–59 |
 
 The [exact 21-stage real ERK12 tableau](research/erk12-twenty-one-real/README.md) improves the separate 22-stage construction. The [native Lean theorem](research/erk12-twenty-one-native-ordinary/README.md) now certifies the unchanged strict tableau end to end: reviewed ordinary order twelve and failure of order thirteen, using the pinned Lean/Mathlib 4.36.0 build and only standard axioms. An independent exact replay also checks all 7,813 rooted conditions through order twelve and the next-order bush defect. The [complete width-18 exclusion](research/erk12-eighteen-last-minimum-complete/README.md) gives a real minimum in **19–21** and a lower bound of 19 over every ordered field. It is a written proof with exact replays and Lean-checked components, not an end-to-end Lean lower-bound theorem.
 

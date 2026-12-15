@@ -5,8 +5,9 @@ to a real order-twelve, width-nineteen tableau with \(f_3=3\)
 or \(f_4=3\).
 Every genuine completion in the indicated chart makes all living
 rows off the repeated omitted clock exact through grade three.
-Neither the seven-row word class nor the unrestricted nineteen-stage
-case is excluded.
+At \(f_4=4\), any remaining completion must contain the actual raw-clock
+indicator in its maximal invariant forward core. Neither the seven-row
+word class nor the unrestricted nineteen-stage case is excluded.
 
 ## Exact input data
 
@@ -897,3 +898,169 @@ unrestricted stage bound is settled here.
 Run the [shared exact probe](rank_two_core.py) with
 `python3 -B rank_two_core.py`. It reuses the fixed suffix and
 does not construct another tableau.
+
+## The invariant core must contain the raw-fibre indicator
+
+In the same fixed real suffix at \(f_4=4\), let \(U\) be the maximal
+\(C\)-invariant part of \(F_5\). A genuine completion would have
+\(\mathbf1_t=\mathbf1_{\{i:c_i=t\}}\in U\).
+Here *core-clean* means every read of \(U\) is zero at that physical
+row, not just \(d=0\).
+
+### Cyclic quotient and raw evaluation algebra
+
+The known gain-one identity is \(F_5=F_4+CF_4\). The grade-six debit
+forces \(U\subset F_4\), since otherwise \(F_4+U=F_5\) is invariant.
+Also \(F_4\) is noninvariant, so \(r=\dim U\le3\). In the ambient
+quotient by \(U\), the room \(P=F_4/U\) has a one-dimensional clock
+increment and no invariant subspace. The consecutive-stay spaces
+\(P_j=\{x:C^i x\in P,\ 0\le i\le j\}\) drop by one until zero:
+the first drop is one, each next is at most the preceding by
+\(CP_j\subset P_{j-1}\), and a positive plateau is invariant.
+A vector in the last nonzero \(P_j\) has independent marks in \(P\),
+since a first dependence would span an invariant subspace. Lifting it
+gives \(w\in F_4\) with
+\[
+ F_4=U+wP_{3-r}(c),\qquad F_5=U+wP_{4-r}(c).
+\]
+Here \(BU\subset K\), since \(BU\) is invariant and contained in \(W\).
+Living rows 12–16 and 19 are therefore core-clean. If \(r\le1\), the
+four paid \(BC^j w\in W\), \(j=0,\ldots,3\), give four zero-sum
+moments on the distinct clocks at 13–16. They kill all four \(Bw\)
+reads, contrary to the nonzero \(v=Q-p(c)\) reads there. Thus
+\(r=2\) or \(3\). The same four measured rows give
+\(v=u_0+L(C)w\), \(u_0\in U\), with the monic marker \(L=\Delta\)
+at rank two or \(L=X-\gamma\) at rank three as above. Its roots have
+\(p\ne0\), avoid the measured clocks and avoid \(t\), since
+\(10240N(t)=(2191-14840a)/45\ne0\).
+No core-clean row is a pole: a root of \(L\) outside the two
+supports of \(Q\) would give \(0=v_i=-p(c_i)\), and the supports have
+guarded clocks \(1/2,1\). On 1–11, \(v=-p(c)\) eliminates the highest
+\(w\)-mark from \(E_5\); its rank ten forces \(U\) to have prefix rank
+\(r\), since the other generators number six scalar plus \(4-r\) marks.
+
+Let \(U_t\) be the \(t\)-localization of \(U\), and \(k=\dim U_t\).
+On this whole physical fibre \(Q=G=0\) and \(w\equiv-p(t)/L(t)\)
+modulo \(U_t\) as a constant read. The known six-dimensional spread
+\(V=F_5+CF_5=U+wP_{5-r}(c)\) vanishes at row 12 by \(v_{12}=0\),
+\(U_{12}=0\), \(L(1/2)\ne0\). The genuine
+\(g=G-Jp(c)/\delta\in F_6\), with \(g_{12}=-231/256\), completes
+\(V\) to \(F_6\) and is constant on the raw fibre. Thus
+\[
+ E_6|_t=\mathcal A_t=\operatorname{span}(\mathbf1,U_t).
+\]
+The annihilator here is exactly \(K\): extend a local annihilating
+row by zero to get an eigenrow in \(W\), hence in \(K\); the converse
+holds by its support. As \(K\) kills \(E_8\), the \(E_6,E_8\) raw
+restrictions agree. Products of localized \(U\)-columns have genuine
+grade at most eight, so \(\mathcal A_t\) is a unital coordinate algebra.
+Its phases are the sets of equal \(U\)-reads; it contains their
+indicators by products of affine rescalings of separating reads.
+The separate pivots of \(K\) at 17 and 18 give a bijection of
+\(\mathcal A_t=K^\perp\) onto the earlier raw coordinates: every
+earlier vector has a unique pair of late coordinates solving the two
+equations. Consequently each phase has exactly one earlier physical
+peer, by surjectivity and injectivity. For any phase on which some
+\(u\in U_t\) has common value \(h\ne0\), pair \(Bu\in W\) with an
+\(E_6\) lift of its indicator; \(h\sum_{i\text{ in phase}}b_i=0\).
+Thus each such phase has zero ordinary pool, while off \(t\) any
+core-unclean physical row has zero individual weight by \(BU\subset K\).
+
+### Saturated effective prefix when the raw indicator is absent
+
+The scalar residuals above are unchanged. All living denominators are
+nonzero: off \(t\) living rows are core-clean, and \(L(t)\ne0\).
+At rank three, divide \(v=u_0+(C-\gamma)w\) by the marker and use
+\(bw=0\) and the paid zero read of each localized \(u_0\).
+At rank two expand \(bC^j w^{\odot2}=0\), \(0\le j\le3\).
+At the supports of \(Q\) the \(u_0\)-read is zero. Terms linear
+and quadratic in \(u_0\) cancel clock by clock because localized
+\(u_0\) and its square have genuine pure grades at most four and
+eight. This leaves exactly the preceding \(p^2/\Delta^2\) moments.
+
+Assume \(\mathbf1_t\notin U\). There are \(k+1\) phases and \(k+1\)
+earlier raw rows. Take the off-raw core-clean prefix clocks and add
+\(t\) once, whether or not \(t\) has a core-clean phase. These effective
+labels contain 0 and cover every nonzero prefix output pool.
+A nodal with the factor \(X(X-t)\) gives the very same residuals:
+it kills both fixed raw outputs regardless of their phases.
+At rank three the six-label ordinary test (with padding if needed)
+and seven-label rational test force at least eight distinct effective
+labels. At rank two the degree-eight padded square-resolvent test
+forces at least nine. On the other hand if \(M\) is the number of
+off-raw core-unclean prefix rows, prefix injection gives \(M\ge r-k\).
+There are \(11-(k+1)-M\) off-raw core-clean rows, so the effective
+label count is at most \(11-k-M\le11-r\). Equality holds throughout:
+the core-clean off-raw clocks are distinct, \(M=r-k\), and the off-raw
+part of \(U\) clears arbitrary reads on those \(M\) coordinates.
+The effective labels thus give exactly the same octic pencil or the
+unique nonic nodal, respectively.
+
+### Strict primitives at the effective raw read
+
+Give each off-raw effective label its physical index. Place \(t\) at
+the first physical raw index \(j_t\le11\) where the constant \(1\)
+on the raw prefix no longer fits \(U_t\). This failure exists since
+the earlier raw reads see all phases and \(\mathbf1_t\notin U\).
+Put \(I=\{i<j_t:c_i=t\}\). Evaluation at \(j_t\) on \(U_t\)
+factors through restriction to \(I\): otherwise a column vanishing
+on \(I\) but nonzero at \(j_t\) would repair a match of the constant
+on \(I\), contradicting failure. Extend the factored functional to
+a row \(\eta\) on \(I\). Then \(\eta\mathbf1_I\ne1\), and the row
+\[
+ \ell=\frac{e_{j_t}^{\mathsf T}-\sum_{i\in I}\eta_i e_i^{\mathsf T}}
+            {1-\eta\mathbf1_I}
+\]
+is supported on actual raw rows through \(j_t\), kills \(U\) and
+reads constants as themselves. For \(I\) empty it is the coordinate
+read at \(j_t\). If a core-clean raw phase exists, \(j_t\) is its
+peer: the other \(k\) earlier phase coordinates are free for \(U_t\).
+
+For an effective receiving index \(j\) take a genuine grade-four
+input \(f(c)+h(C)w\), with \(f\in P_4,\ h\in P_{3-r}\). Suppose
+\(Lf-ph\) vanishes at all strictly preceding effective labels.
+A genuine \(U\)-correction makes the input zero at **every physical
+index \(i<j\)**. At off-raw core-clean predecessors this is the marker
+relation; other off-raw coordinates are clearable by saturation.
+On the raw fibre the input is a \(U_t\)-read plus the constant
+\(a_t=f(t)-h(t)p(t)/L(t)\). If \(j_t<j\), the preceding effective
+zero at \(t\) makes \(a_t=0\); if \(j_t\ge j\), the constant fits
+\(U_t\) on the strict raw prefix by minimality of \(j_t\).
+The independent clock pieces of \(U\) combine these corrections.
+
+Strict triangularity gives a zero advance **at every physical row
+\(i\le j\)**: each uses only inputs at indices \(<i\). In particular
+\(\ell\) reads it as zero whenever \(j_t\le j\), even if \(t\) is
+the receiving index or precedes the first nonzero off-raw clean row.
+The primitive defect, after subtracting \(Jf(c)\), is genuine \(F_5\).
+At each selected effective clock \(s\) the detector kills \(U\),
+evaluates scalar polynomials at \(s\), and reads \(w=-p(s)/L(s)\);
+for \(t\) these follow from the same-clock support and normalization
+of \(\ell\). Thus the actual primitive equations are the preceding
+clean-trace equations. At rank three use \(H,XH\) and the third
+input with \(Lf-ph\in HP_2\), at the first three nonzero effective
+reads; the same pair gates yield the degree-preserved resultant
+contradiction. At rank two use \(H=X(X-x)(X-y)(X-z)\) at the
+first four nonzero effective reads; the same determinant and its
+mod-29 product yield the contradiction. This forces \(\mathbf1_t\in U\)
+without a new arithmetic test.
+
+### Raw phase weights and surviving cases
+
+With \(\mathbf1_t\in U\), the raw algebra equals \(U_t\).
+Every phase has pool zero and its unique earlier peer has weight
+minus the number of rows from \(\{17,18\}\) in that phase (both late
+weights are one). This conclusion is independent of \(d\) on the phase.
+
+Two uniform quadratic-dirty labels supply \(F_3=dP_1(c)\subset U\).
+Since \(d_{17}=0\), the raw indicator is independent of \(F_3\).
+Thus \(r=3\) and \(U=F_3+\mathbb R\mathbf1_t\). If \(t\) is not
+dirty there is one earlier raw peer, of weight \(-2\); if \(t\)
+is dirty there are two earlier raw peers, one per quadratic phase.
+With one quadratic-dirty label, \(d,d^{\odot2}\) are localized pure
+columns in \(U\); their span has zero row-17 read. Rank two therefore
+means \(U=\langle d,\mathbf1_t\rangle\) and uniform nonzero dirty
+amplitude. Rank three adds one localized direction, necessarily
+supplied by \(d^{\odot2}\) if the amplitude is nonuniform. No case
+containing the raw indicator is excluded by this transfer, and the
+unrestricted real nineteen-stage interval is unchanged.

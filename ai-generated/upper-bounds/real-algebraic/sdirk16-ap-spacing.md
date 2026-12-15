@@ -1497,3 +1497,110 @@ last-clock test and the $y,z$ projections it covers the two real
 half-lines by signed Bernstein subdivision as before, retaining
 every box not separated from zero. This requires no assertion
 of root simplicity or even existence inside those boxes.
+
+### Excluding the last two orders of the live sites
+
+**The grouped three-port design cannot attain order ten with
+sixteen stages, even with completely independent old and live
+chronologies.** We keep all hypotheses of the grouped argument,
+including its fixed seven-row head, exact feed and three redirects,
+weighted adjoint, six distinct live clocks off the three protected
+sites, nonzero pooled masses and fresh shares, and decoder (3)
+with invertible old frame. This does not exclude other designs
+or improve the unrestricted stage interval.
+
+Both remaining orders start with $y,z,u$ and end in $b$. We will
+show that the first two rows and the terminal condition force
+the third clock $x=u$ to fail its determinant. Neither middle
+old label needs to be assigned a position.
+
+**Projecting the terminal condition.** Let $C$ be the exceptional
+polynomial of (16), now of bidegree $(20,10)$ in $b,y$. Let
+$L_1z+L_0$ denote the linear subresultant used in the third-site
+proof, after removing $3y^2(y-b)^2$. Write $W_j$ for entry $j$
+of the exceptional terminal row multiplied by
+$24/((z-b)(z-y)(y-b))$, indexing monomials from zero. Define
+$$
+ A_j\coloneqq\operatorname{Res}_z(L_1z+L_0,W_j),\qquad
+ R(b)\coloneqq\operatorname{Res}_y\!\left(
+ C,\sum_{j=0}^4\phi_j(b)A_j\right),
+$$
+where $\phi_j(b)$ is the corresponding cofactor of the four rows
+in (12) at $T=b$. Each $W_j$ is quadratic in $z$, so the first
+operation is homogeneous substitution at $(-L_0,L_1)$ and is
+linear in $W_j$. In particular $R(b)=0$ is necessary even if
+$L_1=L_0=0$. The $A_j$ have bidegrees at most $(28,18)$, and
+$\phi_j$ have degree at most two. Use the padded degrees
+$10,18$ throughout the outer resultant.
+
+**Removing structural factors.** Direct projection gives a degree
+bound of 660 and includes large powers at singular parameters.
+We can reduce the bound to 77 before doing interval arithmetic.
+For $t=1,\ldots,41$ compute the integer polynomials
+$$
+ R_t(b)\coloneqq\operatorname{Res}_y\!\left(
+ C,\sum_{j=0}^4t^j A_j\right).
+$$
+Each has degree at most 540 and their gcd $D_*$ has degree 483.
+These are exact checks by the previous integer interpolation with
+the initial bound $10\cdot28+18\cdot20=640$.
+
+Here is why the checks give $D_*\mid R$ and $\deg R\le560$
+for the actual cofactors. At any complex $b$ with full $y$ degree
+of $C$, write $y_i$ for its ten roots with multiplicity. Put
+$q_i(t)=\sum_j A_j(b,y_i)t^j$. There is an absolute constant $K$
+such that
+$$
+ \prod_i\|q_i\|_{\rm coeff,\infty}
+ \le K\max_{1\le t\le41}\left|\prod_i q_i(t)\right|.
+$$
+Indeed, normalize each coefficient maximum to one (a zero factor
+is trivial). On the resulting compact set the maximum on the
+right is positive: a nonzero product of degree at most 40 cannot
+vanish at 41 points. Apply the resultant product formula, with
+the same leading coefficient factor for every polynomial. Since
+the cofactors are quadratic or lower, for a constant $K'$ we get
+$$
+ |R(b)|\le K'(1+|b|)^{20}\max_{1\le t\le41}|R_t(b)|.
+$$
+Continuity extends this to all complex $b$. At each zero of $D_*$
+the inequality preserves its full multiplicity; at infinity it
+gives the degree bound. Thus $R/D_*$ has degree at most 77.
+
+**The removed zeros.** Apart from the excluded factors
+$b\Delta d$, the previous 181-degree union already covers all
+but two irreducible factors of $D_*$, of degrees five and nine.
+The earlier terminal checks at the 59 roots did not assume
+anything about the third clock. Applying the same check at
+$T=b$ to the other ten real roots excludes all 566 Cartesian
+boxes. Thus $D_*(b)\ne0$ for any remaining solution.
+
+**The final 77-degree test.** Interpolate $R/D_*$ at 78 rational
+points $b=\pm j/16$ for $1\le j\le39$, where $D_*$ is nonzero.
+As in the regular proof the replay uses the refined sealed head
+box. At each sample it clears fixed scales and encloses the
+coefficients of the second polynomial in the resultant. Let
+$h$ be the vector of lower endpoints, $\delta$ the sum of the
+interval widths, and $f$ the exact coefficient vector of the
+scaled $C$. The resultant at $h$ is an integer; by expanding the
+difference one perturbed row at a time, its absolute error is at
+most
+$$
+ 10\delta\,\|f\|_1^{18}(\|h\|_1+\delta)^9 .
+$$
+This uses Hadamard's inequality with the sum of absolute entries
+as a row norm bound. Both integer inputs retain their full degrees.
+All sample scalings multiply the interpolated polynomial by the
+same nonzero constant.
+
+Signed Bernstein subdivision gives a cover by 25 boxes in $b$.
+The two projections in $y,z$ give 1,920 Cartesian boxes; here
+the full projections suffice without any fiber divisions. The
+original terminal equation at $T=b$ leaves 25 of them. In each,
+evaluate the earlier third-site polynomial, cubic in $x$, at
+$x=V/U$, multiplied by $U^3$. All these enclosures exclude zero,
+finishing both orders.
+
+Run `python3 -B sdirk16-last-pair.py` for the exact computation.
+It reuses the third-site and regular certificates. This is a
+written proof with exact arithmetic, not a Lean theorem.

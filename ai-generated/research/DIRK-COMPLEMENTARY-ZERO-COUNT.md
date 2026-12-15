@@ -365,15 +365,14 @@ remaining anchor is the physical terminal, and its clock one
 must occur at the additional explicit stage.
 
 **Location of the earlier clock-one stage (written).** The same
-support cut gives \(5\le i\le12\) over every admissible field and
-\(6\le i\le12\) over \(\mathbb Q\). At least five distinct non-one
-clocks lie strictly between \(i\) and stage 18. This locates the
+support cut gives \(6\le i\le12\) over every admissible field.
+At least five distinct non-one clocks lie strictly between \(i\) and stage 18. This locates the
 particular witness from the cut, not every explicit clock-one stage.
 
 Use reflected clocks \(y=1-x\) in forward physical chronology.
 The two vectors are supported on the suffix and prefix at \(i\).
 Write the suffix model as \(U(y)=u(1-y)\); the prefix model is
-\(\eta y^j\), \(1\le j\le4,\ \eta\ne0\), by the one-power conclusion
+\(\eta y^j\), \(1\le j\le4,\ \eta\ne0\), by the monomial conclusion
 of the cut and vanishing at the anchor. For
 \(M_k=\int_0^1 U(y)y^k\,dy\), the no-primitive identities give
 \(M_j=\lambda/\eta\ne0\) and \(M_{j+1}=\cdots=M_{j+4}=0\).
@@ -398,27 +397,28 @@ degree \(2h\).
 
 For the prefix, at most four effective clocks give a monic nodal
 polynomial of degree \(r\le4\) orthogonal against degrees \(0\)
-through \(r\) with weight \(y^j\), again contradicting the shifted
-Hilbert pairing. Hence \(i\ge5\). If \(i=5\), zero is one of five
-distinct effective clocks. The other four are roots of the
-degree-four orthogonal polynomial for weight \(y^{j+1}\). In
-ascending coefficient order, up to scale, the four polynomials
-for \(j=1,2,3,4\) have coefficients
+through \(r\) with weight \(y^j\), contradicting the shifted Hilbert
+pairing. Hence \(i\ge5\). To exclude \(i=5\), note that the first
+five clocks must then be distinct, with \(y_5=0\). Put
+\(\mathbf z=A^{\mathsf T}\mathbf w\), where \(\mathbf w\) is the
+prefix vector. Since the fifth stage is explicit, \(\mathbf z\)
+is supported on rows 1 through 4. Its scalar model
+\(\eta y^{j+1}/(j+1)\) has moments through degree seven. The same
+nodal-polynomial argument for degree at most three now shows that
+\(\mathbf z\) has four effective clocks. In particular \(z_4\ne0\).
+
+For each \(a=1,2\), the reverse vector
 \[
-\begin{array}{rrrrr}
-15&-140&420&-504&210\\
-35&-280&756&-840&330\\
-70&-504&1260&-1320&495\\
-126&-840&1980&-1980&715 .
-\end{array}
+ A^{\mathsf T}(I-C)^a\mathbf w-\frac{j+1}{j+a+1}(I-C)^a\mathbf z
 \]
-They follow by integrating the four coefficients against each
-of \(1,y,y^2,y^3\) with the indicated weight and checking that
-all four integrals vanish. The reciprocal of the first and the
-second are Eisenstein at \(7\); the last two are Eisenstein at \(2\).
-They have no rational roots, excluding \(i=5\) over \(\mathbb Q\).
-All field-uniform moment calculations use only denominators
-invertible when \(13!\) is a unit.
+has zero scalar model and is supported on rows 1 through 4.
+Pairing with the first four clock powers thus gives zero, and the
+four distinct clocks make the Vandermonde matrix invertible.
+At row 4 the contribution from row 5 vanishes since \(y_5=0\).
+Dividing the fourth component by \(y_4^a\ne0\) gives
+\(a_{44}w_4=(j+1)z_4/(j+a+1)\). These two equalities contradict
+\(z_4\ne0\). This excludes row 5 over every admissible field,
+without isolating roots of the prefix orthogonal polynomial.
 
 **The terminal weight on the three-zero face.** Let \(T_6\) and
 \(D_6\) be the genuine rooted stage and pure spaces; thus

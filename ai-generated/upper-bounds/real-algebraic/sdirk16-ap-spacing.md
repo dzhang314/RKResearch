@@ -873,3 +873,170 @@ the regular case and $2^{-75}$ in the exceptional case. This is
 a written argument with exact arithmetic, not Lean. All chronologies
 starting with a fresh label remain outside this exclusion; the
 unrestricted strict SDIRK10 bounds are unchanged.
+
+### The second live clock must also be fresh
+
+In the same grouped sixteen-stage architecture, **the first two
+live labels must both be outside $\{1,a,b\}$**. We now exclude $y$
+fresh and $z$ old. The only cases left after this argument have both
+$y,z$ fresh; this is not an unrestricted stage bound.
+
+**Regular case.** By the rank-two argument we may test old
+correctability against $\mathbf g,L\mathbf g$, whose first two rows
+have determinant $(a-1)/4$. This avoids dividing by $g_2$. When $g_2=0$ the rank-two equations
+give $g_3=0$. For $b=2a-1$ this equation alone determines $t$
+since $a\ne1$; the stated formula for $t$ satisfies it, with
+denominator coprime to $a^2-4a+2$. For
+$K_j=(X-y)X^j$ put
+$$
+ c_j\coloneqq\det[\mathbf g,L\mathbf g,K_j(\mathbf x)]_{\rm old},
+ \qquad j=0,1,2 .
+$$
+Use the two equations $\mu_y Q=0$ and
+$\det[(\mu_yK_j,\mu_zK_j,c_j)^{\mathsf T}]_{j=0}^2=0$.
+Here $y\ne0$ since both choices of $Q$ have nonzero constant.
+Remove $y^2(y-z)$ from the second numerator and eliminate $y$.
+Discard only factors of the excluded frame and clock denominators
+and, for $b=2a-1$, the cubic $4a^3-24a^2+39a-17$ already excluded
+in the regular case. The square-free degrees in $a$ and the numbers
+of retained real pairs $(a,y)$ are
+$$
+ \begin{array}{c|ccc|ccc}
+ &\multicolumn{3}{c|}{\text{degree}}&
+ \multicolumn{3}{c}{\text{pairs}}\\
+ b\backslash z & 1&a&b&1&a&b\\\hline
+ 4-a&0&6&6&0&9&9\\
+ 2a-1&11&20&20&7&14&14
+ \end{array}
+$$
+In the first row intersect the Cartesian root boxes with the divided
+minor. In the second, the linear subresultant determines $y$ with
+leading coefficient coprime to the retained polynomial. The polynomial
+$K=c_1K_0-c_0K_1$ is correctable, and $w_y=-\mu_yK\ne0$ in every
+retained box. Thus the terminal row is $w_yR(z)-w_zR(y)=0$ as before.
+
+**Exceptional case: first two rows.** Use the minors $N_{ijl}$ from
+the previous calculation, now keeping $y$ free. First take $y=0$.
+For $z=1,a$, the preceding resultant in $b$ obtained from
+$N_{013},N_{014}$ and $z^2-(b+4)z+2b$ is coprime to the numerator
+of that quadratic after substituting the prescribed $z$.
+For $z=b$ the unscaled minor $013$ is $b^4k(b^3-6b^2+12b-4)/6$.
+The case $k=0$ duplicates the old row at $b$; otherwise $r=0$.
+Then $\mathbf u=M\mathbf d$ has $u_y=br=0$ and $u_b=d_3\ne0$
+by (10) and coprimality. But $K=(X-b)(X-b/3)$ has
+$K(b)=(JK)(b)=0$, so its primitive defect gives a vector in $Z$
+with first entry $b^2/3\ne0$. As $(X-b)\mathbf u\in Z$ has first
+entry zero, it vanishes. This leaves $\mathbf u$ supported at $b$
+alone, impossible by (1) and nonzero pooled mass times $P$ there.
+
+Now $y\ne0$, and $z=b$ is excluded by $N_{012}$ and the duplicate
+row argument. For $l=3,4$ the two resultants in $k$ of $N_{012}$
+against $N_{01l}$ and $N_{02l}$ factor, up to constants, as
+$$
+ b^2(y-b)^3(z-b)(y-z)F_l(b,y,z)
+ \begin{cases}
+ y^2-(b+3)y+b,\\
+ -2b^2y+2b^2-by^2+3y^3-12y^2.
+ \end{cases}
+$$
+The two final factors have resultant $-18b^2$ in $y$, so both
+$F_3,F_4$ must vanish. Substitute $z=1$ or $z=a$ from (9),
+clear denominators and eliminate $b$. Remove $y=0,1$ from the
+square-free resultant. The linear subresultant then determines $b$
+at every root, since its leading coefficient is coprime to this
+polynomial. Removing only roots forcing $b=y$ or $\Delta=0$ leaves
+degrees $18,33$ in $y$ with respectively $10,19$ real roots.
+
+**Exceptional terminal row without division by $d_3$.** For any
+cubic or lower $K$ with $K(b)=0$, clear the first two old entries
+of $K(\mathbf x)$ with $\mathbf g,L\mathbf g$, apply $L$ and
+subtract $(JK)(\mathbf x)$. The resulting zero-model vector has
+third old entry $-(JK)(b)$ and means $SEK-EJK$. Use this construction
+on $H=(X-b)(X-y)$ and $XH$. Their third old entries and means at
+$y$ form a matrix of determinant $-b^2y^2(y-b)^3/24\ne0$.
+Choose a nonzero combination for which the interpolant satisfies
+$R(b)=v_3$. This is one homogeneous equation. The interpolant cannot
+vanish, by the displayed determinant. Thus (12) holds with the
+additional row
+$$
+ \det\begin{pmatrix}
+ -\mu_bH&-\mu_b(XH)&R(b)\\
+ -\mu_yH&-\mu_y(XH)&R(y)\\
+ -\mu_zH&-\mu_z(XH)&R(z)
+ \end{pmatrix}=0.
+$$
+Here the first row concerns old coordinate three, not a mean at $b$.
+The possible strict tap at $z$ multiplies zero.
+
+**Checking the last two sites.** Write $p,q$ for the other two old
+labels, taking $q=b$ in the exceptional case. In both cases the
+determinant of (12) and the respective additional row is a quadratic
+in $T$, nonzero at $p,q$. Enclose all its real roots. For each root
+take $L_4$ the hull of $y,z,p,q$ and recover the other fresh label
+$u=V(T)/U(T)$ as before; $U(T)$ excludes zero. For $B$ the hull
+of the first four labels, the necessary equation $D_T(B)=0$ fails
+for each possible penultimate label, except that when $b$ is
+penultimate in the exceptional case we have not earned this equation.
+
+For that case let $x$ be the third live site ($p$ or $u$). Take
+$K=(X-b)(X-y)(X-z)$ in the primitive-defect construction above,
+and $R$ interpolating its means on the first five sites. The first
+three values are $R(t)=-\mu_tK$ for $t=y,z,x$ by triangularity.
+We still have the two clock equations in (12), but need not have
+$R(b)=v_3$. Instead correct $R(\mathbf x)-\mathbf v$ to the
+constant $R(b)-v_3$ on the old block and $B(\mathbf x)$ to the
+constant $B(b)$, using $\mathbf g,L\mathbf g$. For either corrected
+vector $\mathbf f$ with old constant $c$, (3) gives
+$$
+ ML\mathbf f-M\mathbf f=(S-I)M\mathbf f+c(EJ-SE)1 .
+$$
+The first term is supported at most on the last site. Multiply by
+$X-T$ and pool using (1). The two equations have the same coefficient
+of $c$, hence
+$$
+ B(b)D_T(R)=(R(b)-v_3)D_T(B),\qquad v_3=-(JK)(b).
+$$
+The three prescribed values, two clock equations and this last
+equation are six affine equations in the five coefficients of $R$.
+The augmented determinant is nonzero for either choice of $x$,
+excluding this final case.
+
+Run `python3 -B sdirk16-old-second.py` with SymPy for the
+eliminations and directed dyadic interval checks, including both
+quadratic roots whenever real. The two augmented determinants have
+absolute lower bounds $2^{-15}$ and $2^{-13}$. This is written
+mathematics with exact arithmetic, not a Lean theorem.
+
+### The regular branch with $b=4-a$ cannot occur
+
+The three old labels must now be among the last four sites.
+In the regular case $b=4-a$ the correctability row
+$(c_0,c_1,c_2)$ from the previous calculation is
+$$
+ -\tfrac12(a-1)(a-2)(a-3)\big(y-1,y-2,2(y-3)\big).
+$$
+Thus the first-row condition $y^3-9y^2+18y-6=0$, the divided
+minor and the terminal polynomial $F(T)$ all become independent
+of $a$, using $K=(X-y)((y-2)-(y-1)X)$. Eliminating $y$ gives six
+possible $z$ values. Nine pairs of root boxes survive the divided
+minor; $F(1)$ is nonzero in all nine.
+
+If $T=a$ or $b$, the other is $4-T$. With $L_4$ the hull of
+$y,z,1,4-T$, the same equation $u=V(T)/U(T)$ fixes the
+remaining fresh label. The denominators are nonzero and
+$D_T(B)\ne0$ for all three possible penultimate sites.
+
+If $T$ is fresh, put $L$ equal to the hull of $y,z,1,T$.
+Equation (1) applied with mark $X^2-4X+ab$ gives
+$$
+ \mathcal M\big((X^2-4X+ab)L\big)=0.
+$$
+Here $\mathcal M(L)\ne0$, so $ab$ is fixed. When $1$ is
+penultimate use $B=(X-y)(X-z)(X^2-4X+ab)$. Otherwise, writing
+$Y=(X-y)(X-z)(X-1)$, $d=D_T(XY)$ and $e=D_T(Y)$, the product of
+the two possible $D_T(B)$ values is $d^2-4de+ab\,e^2$.
+Both checks exclude zero, finishing the branch.
+
+The same `python3 -B sdirk16-old-second.py` replay checks these
+nine pairs. This leaves only the regular $b=2a-1$ and exceptional
+branches, both with two fresh initial live clocks.

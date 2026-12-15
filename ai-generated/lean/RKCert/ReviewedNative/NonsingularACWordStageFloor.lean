@@ -106,6 +106,24 @@ universe u
 variable {R : Type u} [CommRing R] [Nontrivial R] {s p : ℕ}
 variable {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
 
+/-- Keep the residue map available so that additional physical
+hypotheses can be transported into the same counted field. -/
+theorem HasACWordOrder.of_field_images_of_unit_diagonal_off (h : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (S : Finset (Fin s))
+    (units : ∀ i ∉ S, IsUnit (A i i)) {C : Prop}
+    (fieldProof : ∀ (K : Type u) [Field K] (f : R →+* K),
+      HasACWordOrder p (A.map f) (f ∘ b) → (A.map f).IsLowerTriangular →
+      (zeroDiagonalSites (A.map f) Finset.univ).card ≤ S.card → C) : C := by
+  obtain ⟨I, hI⟩ := Ideal.exists_maximal R
+  let _ := hI
+  let _ := Ideal.Quotient.field I
+  let f := Ideal.Quotient.mk I
+  apply fieldProof (R ⧸ I) f (h.map f) (ha.map f)
+  apply Finset.card_le_card
+  intro i hi
+  by_contra outside
+  exact ((units i outside).map f).ne_zero (mem_zeroDiagonalSites_iff.mp hi).2
+
 /-- Use the same maximal residue field for the word equations, triangle and
 exceptional diagonal count. Units outside S do not become zero there. -/
 theorem HasACWordOrder.of_fields_of_unit_diagonal_off (h : HasACWordOrder p A b)
@@ -113,16 +131,9 @@ theorem HasACWordOrder.of_fields_of_unit_diagonal_off (h : HasACWordOrder p A b)
     (units : ∀ i ∉ S, IsUnit (A i i)) {C : Prop}
     (fieldProof : ∀ (K : Type u) [Field K] (T : Matrix (Fin s) (Fin s) K) (w : Fin s → K),
       HasACWordOrder p T w → T.IsLowerTriangular →
-      (zeroDiagonalSites T Finset.univ).card ≤ S.card → C) : C := by
-  obtain ⟨I, hI⟩ := Ideal.exists_maximal R
-  let _ := hI
-  let _ := Ideal.Quotient.field I
-  let f := Ideal.Quotient.mk I
-  apply fieldProof (R ⧸ I) (A.map f) (f ∘ b) (h.map f) (ha.map f)
-  apply Finset.card_le_card
-  intro i hi
-  by_contra outside
-  exact ((units i outside).map f).ne_zero (mem_zeroDiagonalSites_iff.mp hi).2
+      (zeroDiagonalSites T Finset.univ).card ≤ S.card → C) : C :=
+  h.of_field_images_of_unit_diagonal_off ha S units
+    (fun K _ f => fieldProof K (A.map f) (f ∘ b))
 
 /-- Over a ring, an exceptional set of possibly nonunit diagonal
 coordinates still pays the same floor, by residue-field descent. -/

@@ -522,3 +522,15 @@ Add the 129 middle dimensions to the 3,699 path credit; the last backward one-gr
 with zero gain. The previous [Lean-certified 3,808 bound](../lean/audit/complementary-word/README.md)
 does not require the endpoint hypothesis. The new bound does not
 change the unrestricted floor.
+
+**Ring version of the certified endpoint block.** The same Lean path
+gives 3,828 over a nonzero commutative unital ring at word order 256
+if at most 78 diagonal entries are nonunits, the first row is zero,
+and an initial block has clocks identically zero. Require every
+stage beyond that block to have a unit diagonal or a unit clock.
+In the residue field used for the stage-bound proof, those units
+stay nonzero, so no later stage becomes an explicit clock-zero
+stage. This uses the same field argument and arithmetic receipt;
+it does not yet certify the alternative 104-clock condition.
+The [endpoint audit](../lean/audit/complementary-word/AuditEndpointComplementaryPath.lean)
+passes on Lean 4.34.1 and 4.36.0.

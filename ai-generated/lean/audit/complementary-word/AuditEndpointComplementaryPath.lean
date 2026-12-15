@@ -26,7 +26,21 @@ private theorem order256_z78_endpoint_block {K : Type*} [Field K] {s : ℕ} [NeZ
   · exact ha hi
   · rwa [← hi]
 
+private theorem order256_nonunit78_endpoint_block {R : Type*} [CommRing R] [Nontrivial R]
+    {s : ℕ} [NeZero s] {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
+    (ho : HasACWordOrder 256 A b) (ha : A.IsLowerTriangular)
+    (S : Finset (Fin s)) (units : ∀ i ∉ S, IsUnit (A i i)) (hz : S.card ≤ 78)
+    (first : ∀ j, A 0 j = 0) {cut : ℕ}
+    (initial : ∀ i : Fin s, i.val < cut → nodes A i = 0)
+    (later : ∀ i : Fin s, cut ≤ i.val → IsUnit (A i i) ∨ IsUnit (nodes A i)) :
+    3828 ≤ s :=
+  ho.dirk_stages_of_endpoint_complementary_path_ring ha (by decide) S units hz first initial later
+    endpointReceipt
+
 #check @HasACWordOrder.dirk_stages_of_endpoint_complementary_path
 #print axioms endpointReceipt
 #print axioms HasACWordOrder.dirk_stages_of_endpoint_complementary_path
 #print axioms order256_z78_endpoint_block
+#check @HasACWordOrder.dirk_stages_of_endpoint_complementary_path_ring
+#print axioms HasACWordOrder.dirk_stages_of_endpoint_complementary_path_ring
+#print axioms order256_nonunit78_endpoint_block

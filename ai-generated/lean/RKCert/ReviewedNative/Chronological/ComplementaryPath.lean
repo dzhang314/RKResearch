@@ -2,6 +2,7 @@ module
 
 public import RKCert.ReviewedNative.ACWordComplementarySum
 import RKCert.ReviewedNative.Chronological.WordRankStep
+import RKCert.ReviewedNative.NonsingularACWordStageFloor
 import Mathlib.Data.Nat.Sqrt
 import Lean.Elab.Tactic.Omega
 
@@ -229,5 +230,49 @@ theorem HasACWordOrder.dirk_stages_of_endpoint_complementary_path [NeZero s]
     (p-1)/2+2+g ≤ s :=
   stages_of_complementary_path_with ho ha hp hz (endpointPathExtra p z)
     (endpoint_extra_gain ho ha hz first block) verify
+
+/-- An explicit clock-zero stage in a field image cannot be outside the
+zero prefix: the unit diagonal or unit clock there would survive. -/
+theorem initial_clock_zero_block_map_of_unit_tail {R : Type*} {L : Type*}
+    [CommSemiring R] [Field L] {A : Matrix (Fin s) (Fin s) R}
+    (f : R →+* L) {cut : ℕ}
+    (initial : ∀ i : Fin s, i.val < cut → nodes A i = 0)
+    (later : ∀ i : Fin s, cut ≤ i.val → IsUnit (A i i) ∨ IsUnit (nodes A i)) :
+    ∀ i : Fin s, (A.map f) i i = 0 → nodes (A.map f) i = 0 →
+      ∀ j, j ≤ i → nodes (A.map f) j = 0 := by
+  have clock_map (i : Fin s) : nodes (A.map f) i = f (nodes A i) := by
+    simp [nodes, Matrix.mulVec_apply_eq_sum, map_sum]
+  intro i hd hc j hj
+  have inside : i.val < cut := lt_of_not_ge fun hi =>
+    (later i hi).elim (fun d => (d.map f).ne_zero hd)
+      (fun c => (c.map f).ne_zero ((clock_map i).symm.trans hc))
+  have le : j.val ≤ i.val := hj
+  rw [clock_map, initial j (lt_of_le_of_lt le inside), map_zero]
+
+section Ring
+
+universe u
+
+variable {R : Type u} [CommRing R] [Nontrivial R]
+    {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
+
+/-- Replay an endpoint path over one residue field. Outside the zero
+prefix, a unit diagonal or clock keeps the critical overlap from
+appearing there in the field image. -/
+theorem HasACWordOrder.dirk_stages_of_endpoint_complementary_path_ring [NeZero s]
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
+    (S : Finset (Fin s)) (units : ∀ i ∉ S, IsUnit (A i i)) (hz : S.card ≤ z)
+    (first : ∀ k, A 0 k = 0) {cut : ℕ}
+    (initial : ∀ i : Fin s, i.val < cut → nodes A i = 0)
+    (later : ∀ i : Fin s, cut ≤ i.val → IsUnit (A i i) ∨ IsUnit (nodes A i))
+    {moves : List DirkChargeMove} {g : ℕ}
+    (verify : endpointComplementaryPathCredit p z moves 2 ((p-1)/2) = some g) :
+    (p-1)/2+2+g ≤ s :=
+  ho.of_field_images_of_unit_diagonal_off ha S units (fun _ _ f order tri cap =>
+    order.dirk_stages_of_endpoint_complementary_path tri hp (cap.trans hz)
+      (fun k => by change f (A 0 k) = 0; rw [first, map_zero])
+      (initial_clock_zero_block_map_of_unit_tail f initial later) verify)
+
+end Ring
 
 end RKResearch.Certified.Graded

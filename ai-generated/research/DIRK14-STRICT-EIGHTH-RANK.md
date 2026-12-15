@@ -349,41 +349,69 @@ reads of the
 with its ordinary moments and both pure annihilations. This
 proves \(\dim U_6\ge5\).
 
-Return to the normalized terminal \(t=19,\ f_6=6,f_7=7\) cell
-above with one or two ordinary zero weights. An \(F_7\) column
-outside \(F_6\) supported after a leading crop \(Q\) forces
-\(F_7|_Q=F_6|_Q\) by the unit step. This makes \(F_6|_Q\)
-invariant under the two cropped operators. The same cubic
-pivot argument puts \(c|_Q\) in it, without crop quadrature;
-clock invariance then puts every \(P(c)|_Q\) with \(P(0)=0\)
-in it. If there are at most five distinct \(w=(I-C)b\)-live
-clocks after \(Q\), let \(R\) be their hull and take \(P=xR\).
-Lift \(f\in F_6\) matching \(P(c)\) on \(Q\).
-The grade-at-most-six \(g=P(c)-f\) now gives
-\(0=w^{\mathsf T}R(C)g=\int_0^1x(1-x)R^2>0\) by support
-and ordinary payment: \(6+\deg R+1\le12\) including the
-output factor. Thus every such \(F_7\) suffix column is in \(F_6\).
+Return to the normalized terminal \(t=19,\ f_6=6,f_7=7\) cell.
+If \(u\in F_7\setminus F_6\) is supported after a leading crop
+\(Q\), then \(F_7|_Q=F_6|_Q\) makes the latter invariant for
+the cropped \(A,C\). The cubic first-pivot argument puts \(c|_Q\)
+in that space, without crop quadrature. Clock invariance gives
+every \(P(c)|_Q\) with \(P(0)=0\), so \(E_7|_Q\) has rank at
+most seven. For each \(P\in x\mathcal P_5\), lift its crop read
+to \(f_P\in F_6\). Then \(g_P=P(c)-f_P\) is an actual grade-six
+column supported on the suffix \(I=Q^c\), with scalar model \(P\).
 
-Suppose some zero-weight row \(j\) has at most seven **ordinary**
-live rows strictly after it and before row 20. Let \(U\) be
-the \(F_7\) space supported on those live rows, and \(Z_{\ge j}\)
-the zero-weight axes from \(j\) onward. If the later \(w\)-live
-clocks number at most five, the leading-cut test gives
-\(U\subseteq F_6\), hence \(CU\subseteq U\). Otherwise there
-are at least six ordinary live clocks (\(w_{20}=0\)), so at
-most one is repeated. Ordinary scalar cardinals of degree at
-most six show that \(U\) vanishes on singleton clocks. It is
-therefore clock-invariant and lies in \(F_6\): otherwise
-\(F_7=F_6+U\) would violate the upper-unit cut above.
+On \(I\) reuse the
+[localized reverse cubic proof](DIRK14-TERMINAL-ONE-NULLITY.md#3-a-localized-reverse-cubic-bound)
+with \(U_j=(\operatorname{Ann}E_{13-j})|_I\), not a virtual
+reversed tableau. The physical \(N=A^{\mathsf T},Y=I-C\)
+restrict and advance these spaces. Row 20 is the first reversed
+zero row and clock, with \(b_{20}\ne0\); row 19 is retained
+because \(u\) has zero terminal read. The normalized \(D_1,D_2\)
+vanish and \(d_{19}=D_{3,19}=b_{19}(1-c_{19})^3/6\ne0\).
+Only the replacements for supported scalar tests are needed:
 
-Now \(Z_{\ge j}+U\subseteq F_6\) is invariant under both
-operators. For \(A\) this uses \(AF_6\subseteq F_7\), the
-zero terminal read, lower triangularity, and subtraction of
-later zero-weight entries using their actual pure axes. The
-quotient bound forces \(Z_{\ge j}+U=\mathbb R\mathbf e_j\).
-Thus literal deletion of row \(j\) in the normalized
-representative preserves order fourteen, contrary to the
+* A plateau makes the space invariant under \(N,Y\), so the
+  same inverse argument on the nonzero reflected clock block
+  puts \(w|_I\) in it. But \(w^{\mathsf T}g_x=\int x(1-x)>0\).
+* If at most four proper \(w\)-live labels occur, or at most
+  four \(b\)-blocks are detected modulo invariant \(U_4\)
+  or \(U_5\), their hull \(R\) in the \(c\)-coordinate gives
+  \(wR(C)|_I\) zero or in that space. Its test on \(g_{xR}\)
+  gives \(\int x(1-x)R^2>0\), paid at grade \(6+\deg R+1\le11\).
+  Thus the two detectors have actual blocks on the suffix:
+  match \(b p(Y)\) through the second detection with the
+  usual \(p=X(X-a)(X-b)q\), \(\deg q\le1\). Simultaneous
+  zero primitive readings give three double roots in degree
+  at most five. Removing a single mark changes only one
+  label, leaving at least four proper scalar labels where the
+  [weighted pre-quadrature test](../lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md#weighted-single-head-extension-then-true-reverse-projection)
+  allows at most three. Its corrections are still the paid
+  \(Nd,YNd,N^2d\) directions.
+* With at least four support clocks of \(d\) the nine actual
+  primitive reads give the same
+  [signed chronology](dirk13-real-forward-grade-six-four-impossible/README.md).
+  Its remaining monomial \(Yd=\gamma Y^{k+1}b|_I\) in \(U_4\)
+  (\(1\le k\le3,\ \gamma\ne0\)) is impossible on \(g_x\):
+  the model gives \(\gamma\int x(1-x)^{k+1}\ne0\), paid
+  at grade at most ten. No scalar quadrature on the suffix
+  itself is assumed.
+
+Thus the suffix rank of \(U_6\) is at least five, the full
+dimension \(20-e_7\) of \(\operatorname{Ann}E_7\). Restriction
+is injective, so there is no nonzero annihilator supported on
+\(Q\); the crop has full row rank. Therefore \(|Q|\le7\).
+
+Now take either ordinary zero-weight row \(j\) in the one- or
+two-zero mask. Its axis is in \(F_6\). A first later tap at
+\(k>j\) exists, since otherwise literal deletion in the normalized
+representative contradicts the
 [width-19 exclusion](dirk14-width-nineteen-original-complete-audit/README.md).
-Every zero weight is therefore at row at most **11**; with two,
-their first is at row at most **10**. This is a written
-restriction on the indicated chart, not a width-20 exclusion.
+The \(A,C\)-orbit span of the axis is supported on
+\(\{j\}\cup\{k,\ldots,20\}\) and has dimension at least two.
+The cubic quotient bound says it cannot lie in \(F_6\).
+A shortest escaping word lands in \(F_7\); subtract its \(j\)
+entry times the pure axis. This is still outside \(F_6\) and
+is supported from \(k\) onward. The leading-cut result gives
+\(k-1\le7\). Thus every zero row is at most **7**, its first
+later tap is at most **8**, and with two zero weights the first
+is at most **6**. This restricts the indicated normalized chart;
+it is not a width-20 exclusion.

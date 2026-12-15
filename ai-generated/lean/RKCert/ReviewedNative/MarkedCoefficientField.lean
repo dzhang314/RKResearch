@@ -1,5 +1,6 @@
 module
 public import RKCert.ReviewedNative.CoefficientField
+import RKCert.ReviewedNative.FieldAvoidance
 
 @[expose] public section
 
@@ -30,16 +31,8 @@ theorem with_marked_charZero_field {d : R}
   have dis : Disjoint ((⊥ : Ideal R) : Set R) (M : Set R) := Set.disjoint_left.mpr (by
     rintro x hx ⟨n,k,hn,rfl⟩
     exact hd n k hn ((Submodule.mem_bot R).mp hx))
-  obtain ⟨I,hI,_,hdis⟩ := (⊥:Ideal R).exists_le_prime_disjoint M dis
-  let := hI
-  let K := FractionRing (R ⧸ I)
-  let f : R →+* K := (algebraMap (R ⧸ I) K).comp (Ideal.Quotient.mk I)
-  have keeps (x : R) (hx : x ∈ M) : f x ≠ 0 := by
-    intro h
-    apply Set.disjoint_left.mp hdis _ hx
-    apply Ideal.Quotient.eq_zero_iff_mem.mp
-    apply IsFractionRing.injective (R ⧸ I) K
-    simpa [f] using h
+  apply with_field_avoiding M dis
+  intro K _ f keeps
   let : CharZero K := charZero_of_inj_zero (by
     intro n hn
     by_contra h

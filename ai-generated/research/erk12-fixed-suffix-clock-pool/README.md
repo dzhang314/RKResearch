@@ -478,3 +478,134 @@ known. The multiplication determinant of
 local Cramer transfer as above applies. This excludes the
 remaining single-dirty case and hence \(f_4=3\) for this fixed
 suffix; the \(f_4=4\) alternative is not excluded.
+
+## At quartic rank four and three dirty labels, eight early clean labels are forced
+
+This is a necessary condition on the fixed real suffix. The three
+physical dirty labels have uniform dirty amplitudes by the
+clean-restriction argument above. Put \(U=dP_2(c)\); it consists
+of their three disjoint localized indicator lines. Then
+\[
+ F_4=U+\mathbb Rw,\qquad F_5=U+wP_1(c),\qquad v=Q-p(c)\in F_5.
+\]
+The grade-five gain-one step was proved above.
+
+### The one forced resolvent
+
+At rows 13–16 the four nonzero entries \(r_i=b_i v_i\) are
+known. As \(Bw,BCw\in W\), both \(b_iw_i\) and \(b_ic_iw_i\)
+sum to zero across these four rows. The exact numerator
+\[
+ N(X)=\sum_{i=13}^{16}r_i\!\prod_{\substack{13\le j\le16\\j\ne i}}(X-c_j)
+       =(5054X^2-7434X+2541)/10240
+\]
+has nonzero quadratic coefficient, which is \(\sum_i c_i r_i\).
+Thus \(v\) does not have a constant \(w\)-multiplier: rescale
+\(w\) so \(v=u_0+(C-\gamma I)w\) for \(u_0\in U\).
+The four nonzero reads give \(\gamma\ne c_{13},\ldots,c_{16}\),
+and the zero sum of \(Bw\) gives \(N(\gamma)=0\).
+The clean row 17 with \(v_{17}\ne0\) also gives \(\gamma\ne t\).
+
+Let \(p_\gamma=p(\gamma)\) and
+\(H_\gamma(X)=(p(X)-p_\gamma)/(X-\gamma)\).
+The exact check below establishes \(p_\gamma\ne0\).
+No clean stage can then be at \(\gamma\): away from the two
+supports of \(Q\), its pure read would be \(-p_\gamma\) but
+the pure relation gives zero; the two supports were already
+excluded by the clock guards. A dirty stage at \(\gamma\) has
+zero ordinary weight since \(Bd\) is supported at \(t\).
+Thus the following sums use only living stages and have no pole.
+
+On dividing the pure relation by \(c_i-\gamma\), the weighted
+\(u_0\)-sum vanishes fibre by fibre, since \(U\) contains each
+localized dirty line. Also \(bw=0\). Ordinary quartic
+quadrature now gives the exact resolvent
+\[
+ {\cal R}_\gamma:=\sum_i\frac{b_i}{c_i-\gamma}
+  =\frac{(1/2-\gamma)^{-1}+(5/16)(1-\gamma)^{-1}
+          -\int_0^1 H_\gamma(X)\,dX}{p_\gamma}.
+\]
+Here \(b_{12}\rho=1,\ b_{19}\lambda=5/16\).
+Thus for any polynomial \(N_0\) of degree at most twelve,
+the true scalar read of \(N_0(c)/(c-\gamma)\) is the integral
+of its polynomial quotient plus \(N_0(\gamma){\cal R}_\gamma\).
+This is rational quadrature, not an integral through the pole.
+
+### Prefix census, moments, and remaining pencil
+
+The same exact suffix rank test above gives prefix \(E_5\)
+rank ten on 1–11: its only suffix-supported kernel is \(Q\).
+On that prefix \(v=-p(c)\), so the restriction is spanned by
+degree-five polynomials, \(U\), and \(w\). Therefore all three
+dirty labels must occur there and the scalar rank modulo \(U\)
+is six. Uniform dirty amplitudes let \(U\) clear all dirty
+scalar reads, so there are at least six clean labels and at
+most eight clean physical rows on the prefix. The clean nodes
+include \(0,t\), whether or not the earlier clean raw peer has
+nonzero weight. All dirty-only pools vanish.
+
+For six or seven clean labels the ordinary nodal argument
+above uses the same residual after subtracting the fixed suffix
+outputs and multiplying by \(X(X-t)\). It does not depend on
+whether row 18 is clean. Six is already excluded by the
+mod-19 quartic test. At seven, the nodal \(N_0=X(X-t)q_5\)
+is fixed by the ordinary quintic block. The additional
+necessary rational residual read is
+\[
+ \int_0^1\frac{N_0(X)-N_0(\gamma)}{X-\gamma}\,dX
+ +N_0(\gamma){\cal R}_\gamma
+ -\sum_{i=12}^{19}\frac{b_i N_0(c_i)}{c_i-\gamma}=0.
+\]
+Again the factor \(X-t\) removes either raw suffix contribution
+and all earlier weighted clean reads vanish by nodality.
+
+For the [exact check](quartic_rank_three.py) reduce at
+\(31,\ a\mapsto3,\ \gamma\mapsto11\). The discriminant of the
+quadratic for \(\gamma\) is \(70^2\cdot795\); its field and
+\(\mathbb Q(a)=\mathbb Q(\sqrt5)\) are distinct quadratic fields,
+so the joint monic basis over the local ring has rank four.
+Both leading coefficients are units at 31, and the two residue
+roots define a specialization (hence a nonzero reduced value
+also excludes the other real orientations). In this specialization
+\(p_\gamma=6\), all suffix denominators \(c_i-\gamma\) are
+units, and \({\cal R}_\gamma=6\). The ordinary quintic block
+has determinant 18, so Cramer's rule applies at this place.
+The required rational residual is 22 rather than zero.
+Thus all eight earlier physical clean rows are distinct
+and exactly three earlier dirty rows occur, one per label.
+
+For the remaining monic degree-six \(q\), with \(N_0=X(X-t)q\),
+there are four independent ordinary residual equations (the
+quartic block already gives independence) and one independent
+rational equation. Independence of the latter follows since it
+reads the monic \(q_5\) above nonzero, while that polynomial
+kills the four ordinary rows. These five linear constraints
+leave an affine pencil. They do not exclude the eight-label case.
+
+The third dirty label appears before the second nonzero clean clock.
+Otherwise let \(x_1,x_2\) be those first two clocks and
+\(H=X(X-x_1)\). Clean predecessors of the receiving row at \(x_2\)
+have only clocks \(0,x_1\). For every \(q\in P_1\), an actual
+correction in \(dP_1(c)=F_3\) clears the scalar \(Hq\) on the
+at most two earlier dirty labels, using their uniform nonzero
+amplitudes. The resulting genuine grade-three inputs are zero
+before \(x_2\), so their advances are zero at \(x_1,x_2\).
+The original grade-four discrepancies there would therefore
+supply the values of \(J(Hq)\) from the single clean trace line
+of \(F_4=U+\mathbb Rw\). But those two model reads are
+independent: a kernel polynomial has degree at most four,
+zeros at \(0,x_1,x_2\), and derivative zeros at \(0,x_1\).
+Thus all three dirty rows occur before \(x_2\). Row 2 is
+dirty, and a clean nonzero row 3 would have \((Ad)_3=0\),
+forcing \(A_{32}=0\) and then \((Ac)_3=0\). Since the eight
+earlier clean labels are distinct, the only possible order
+through row 6 is \(0,d,d,d,\mathrm{clean},\mathrm{clean}\) or
+\(0,d,d,\mathrm{clean},d,\mathrm{clean}\); rows 6–11 are clean.
+
+The pencil is not obstructed merely by real-rootedness. With
+\(a=(1-1/\sqrt5)/2\), \(\gamma=(3717+35\sqrt{795})/5054\), fixing
+\([X^5]q=-7/2\) in the five residual equations gives exact
+endpoint sign pairs \(+-,-+,+-,-+,+-,-+\) on the intervals with
+hundredth endpoints \((8,9),(25,26),(59,60),(67,68),(88,89),(99,100)\).
+They certify six distinct real roots, none at \(0,t,\gamma\).
+This is only a scalar nodal hull, not a tableau.

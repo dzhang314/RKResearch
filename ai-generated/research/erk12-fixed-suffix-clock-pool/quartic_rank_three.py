@@ -19,7 +19,7 @@ L6=w.backward_flag(w.A8,Y,w.b8,6)
 assert w.dot(L6[-1],G)==F(-1,115200)
 assert w.dot(L6[-1],w.P)==w.dot(L6[-1],w.T)==0
 
-def solve(M,b):
+def solve(M,b,r=r):
     det=1
     n=len(M)
     M=[[x%r for x in row]+[y%r] for row,y in zip(M,b)]
@@ -116,3 +116,51 @@ columns=[[sum(c*ypowers[i+j][k] for j,c in enumerate(f))%r
           for k in range(5)] for i in range(5)]
 assert solve(columns,[0]*5)[0]==4
 print("Two-layer fixed-node case: six-label residual 11, pair determinant 4 (modulo 19).")
+
+# The quartic-rank-four / three-dirty-label rational residual.
+K=w.K
+qv=[w.b8[i]*(w.Qlift[i]-sum(c*w.c8[i]**j for j,c in enumerate(w.p)))
+    for i in range(1,5)]
+assert all(x!=0 for x in qv)
+numer=[K() for _ in range(4)]
+for i,weight in enumerate(qv):
+    term=[weight]
+    for j,c in enumerate(w.c8[1:5]):
+        if i!=j: term=w.poly_mul(term,[-c,K(1)])
+    numer=[x+y for x,y in zip(numer,term)]
+assert numer==[F(2541,10240),F(-7434,10240),F(5054,10240),0]
+
+prime,a31,gamma=31,3,11
+assert (5*a31*a31-5*a31+1)%prime==0
+assert (5054*gamma*gamma-7434*gamma+2541)%prime==0
+def mod31(x):
+    x=K.c(x)
+    return (x.u.numerator*pow(x.u.denominator,-1,prime)+
+            a31*x.v.numerator*pow(x.v.denominator,-1,prime))%prime
+def syn(poly):
+    q=[0]*(len(poly)-1)
+    q[-1]=poly[-1]
+    for j in range(len(q)-2,-1,-1): q[j]=(poly[j+1]+gamma*q[j+1])%prime
+    return q,(poly[0]+gamma*q[0])%prime
+def area(poly):
+    return sum(c*pow(j+1,-1,prime) for j,c in enumerate(poly))%prime
+def ev(poly,x):
+    return sum(c*pow(x,j,prime) for j,c in enumerate(poly))%prime
+
+c31,b31=list(map(mod31,w.c8)),list(map(mod31,w.b8))
+assert gamma not in c31
+H,pg=syn(list(map(mod31,w.p)))
+assert pg==6
+resol=((pow((c31[0]-gamma)%prime,-1,prime)+5*pow(16,-1,prime)*pow((1-gamma)%prime,-1,prime)-area(H))*pow(pg,-1,prime))%prime
+assert resol==6
+h31=[(pow(j+1,-1,prime)-sum(b*pow(c,j,prime) for b,c in zip(b31,c31)))%prime
+     for j in range(12)]
+t31=c31[5]
+z31=[(h31[j+2]-t31*h31[j+1])%prime for j in range(10)]
+D,q=solve([[z31[i+j] for j in range(5)] for i in range(5)],[-z31[i+5] for i in range(5)],prime)
+assert D==18 and q==[8,29,3,4,17]
+N=w.poly_mul(q+[1],[0,-t31,1])
+quot,rem=syn(N)
+res=(area(quot)+rem*resol-sum(b*ev(N,c)*pow((c-gamma)%prime,-1,prime) for b,c in zip(b31,c31)))%prime
+assert res==22
+print("Quartic rank four, three dirty labels: rational seven-label residual 22 modulo 31.")

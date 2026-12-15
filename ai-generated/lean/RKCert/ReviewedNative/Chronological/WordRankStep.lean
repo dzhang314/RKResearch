@@ -26,29 +26,6 @@ private theorem ordered_causal (ord : Fin s ≃ Fin s)
   · rw [tri i j h, zero_mul]
   · rw [z j (le_of_not_gt h), mul_zero]
 
-private theorem reverse_moment (h : HasACWordOrder p A b)
-    (r : ℕ) (hr : r < p) :
-    ((r+1 : ℕ) : K) * reflectedProbe A b 0 r 1 = 1 := by
-  induction r with
-  | zero => simpa [probe, row_apply, dotProduct] using h.hasQuadratureOrder 0 hr
-  | succ r ih =>
-    have old := ih (by omega)
-    have z := h.reflectedStageRow_Φ ACWordTree.leaf r (by
-      change 1+r+1 ≤ p
-      omega)
-    change row (reflectedStageRow A b r) 1 = 0 at z
-    rw [reflectedStageRow_pair] at z
-    have step := reflectedProbe_succ_right A b 0 r 1
-    have eq : reflectedProbe A b 1 r 1 = reflectedProbe A b 0 r (mat A 1) := by
-      simp only [reflectedProbe, row_apply, dotProduct, pow_one, pow_zero, Pi.one_apply, mul_one]
-      apply Finset.sum_congr rfl
-      intro i _
-      change b i * nodes A i * _ = _ * nodes A i
-      ac_rfl
-    rw [eq] at step
-    simp only [Nat.cast_add, Nat.cast_one] at old z ⊢
-    linear_combination old - z + ((r:K)+1) * step
-
 /-- Either homogeneous word defects or full rooted defects can supply
 the forward flag. The only new vectors required are monomial seeds. -/
 theorem HasACWordOrder.forward_rank_step (h : HasACWordOrder p A b)
@@ -103,7 +80,7 @@ theorem HasACWordOrder.two_sided_rank_step (h : HasACWordOrder p A b)
       simp only [reflectedStageWeight, pow_succ', Pi.mul_apply]
       ac_rfl
     · intro i hi m hm
-      have z := reverse_moment h (i+m) (by omega)
+      have z := h.reflected_power_mass (i+m) (by omega)
       refine Eq.trans (congrArg (_ * ·) ?_) z
       simp only [reflectedProbe, row_apply, dotProduct, reflectedStageWeight, pow_zero, mul_one,
         Pi.one_apply, Pi.pow_apply, pow_add]

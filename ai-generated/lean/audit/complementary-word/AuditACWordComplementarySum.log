@@ -1,0 +1,47 @@
+@HasACWordOrder.dirk_stage_lower_of_disjoint_charges : ∀ {K : Type u_1} [inst : Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} {I : Type u_2},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      4 ≤ p →
+        ∀ (T : Finset I) (fl fu rl ru gain : I → ℕ),
+          (∀ i ∈ T, 2 ≤ fl i ∧ fl i ≤ fu i ∧ fu i ≤ p / 2) →
+            (∀ i ∈ T, 1 + p % 2 ≤ rl i ∧ rl i ≤ ru i ∧ ru i ≤ (p - 1) / 2) →
+              ((↑T).Pairwise fun i j => fu i ≤ fl j ∨ fu j ≤ fl i) →
+                ((↑T).Pairwise fun i j => ru i ≤ rl j ∨ ru j ≤ rl i) →
+                  (∀ i ∈ T,
+                      gain i ≤
+                        Module.finrank K ↥(acWordZeroSpace A (fu i)) - Module.finrank K ↥(acWordZeroSpace A (fl i)) +
+                          (Module.finrank K ↥(reverseWordDefect A b (ru i)) -
+                            Module.finrank K ↥(reverseWordDefect A b (rl i)))) →
+                    (p - 1) / 2 + 2 + ∑ i ∈ T, gain i ≤ s
+@HasACWordOrder.dirk_complementary_stage_sum : ∀ {K : Type u_1} [inst : Field K] {s p z : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} {I : Type u_2},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      4 ≤ p →
+        (zeroDiagonalSites A Finset.univ).card ≤ z →
+          ∀ (T : Finset I) (f r : I → ℕ),
+            (∀ i ∈ T, 2 ≤ f i ∧ f i + 2 ≤ p / 2) →
+              (∀ i ∈ T, 1 + p % 2 ≤ r i ∧ r i + 2 ≤ (p - 1) / 2) →
+                ((↑T).Pairwise fun i j => f i + 2 ≤ f j ∨ f j + 2 ≤ f i) →
+                  ((↑T).Pairwise fun i j => r i + 2 ≤ r j ∨ r j + 2 ≤ r i) →
+                    (∀ i ∈ T, f i + r i + max (f i) (r i) + 2 ≤ p) → (p - 1) / 2 + 2 + ∑ i ∈ T, (f i + r i + 2 - z) ≤ s
+@HasACWordOrder.dirk_complementary_pair_floor : ∀ {K : Type u_1} [inst : Field K] {s p z : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      4 ≤ p → (zeroDiagonalSites A Finset.univ).card ≤ z → (p - 1) / 2 + 2 + (p / 2 - 2) / 2 * ((p - 1) / 2 + 2 - z) ≤ s
+'RKResearch.Certified.Graded.Chronological.sum_interval_gains_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stage_lower_of_disjoint_charges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_complementary_stage_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_complementary_pair_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditACWordComplementarySum.0.order256_z78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.AuditACWordComplementarySum.0.order255_z78' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+@HasACWordOrder.dirk_complementary_pair_floor_ring : ∀ {s p z : ℕ} {R : Type u_1} [inst : CommRing R] [Nontrivial R]
+  {T : Matrix (Fin s) (Fin s) R} {w : Fin s → R},
+  HasACWordOrder p T w →
+    T.IsLowerTriangular →
+      4 ≤ p →
+        ∀ (S : Finset (Fin s)),
+          (∀ i ∉ S, IsUnit (T i i)) → S.card ≤ z → (p - 1) / 2 + 2 + (p / 2 - 2) / 2 * ((p - 1) / 2 + 2 - z) ≤ s
+'RKResearch.Certified.Graded.HasACWordOrder.of_fields_of_unit_diagonal_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.stageFloor_of_unit_diagonal_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_complementary_pair_floor_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditACWordComplementaryRing.0.order256_prior_z78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.AuditACWordComplementaryRing.0.order256_nonunit78' depends on axioms: [propext, Classical.choice, Quot.sound]

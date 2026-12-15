@@ -1,0 +1,33 @@
+@HasACWordOrder.complementary_zero_sites : ∀ {K : Type u_1} [inst : Field K] {s h ℓ p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      h + ℓ + max h ℓ + 2 ≤ p →
+        Module.finrank K ↥(forwardWordModel A h ⊓ (volterra A).ker) +
+            Module.finrank K ↥(reverseWordModel A b ℓ ⊓ Reverse.annih (volterra A).range) ≤
+          (zeroDiagonalSites A Finset.univ).card
+@HasACWordOrder.complementary_two_grade_step : ∀ {K : Type u_1} [inst : Field K] {s h ℓ p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      h + ℓ + max h ℓ + 2 ≤ p →
+        Module.finrank K ↥(acWordZeroSpace A h) + Module.finrank K ↥(reverseWordDefect A b ℓ) + h + ℓ + 2 ≤
+          Module.finrank K ↥(acWordZeroSpace A (h + 2)) + Module.finrank K ↥(reverseWordDefect A b (ℓ + 2)) +
+            (zeroDiagonalSites A Finset.univ).card
+'RKResearch.Certified.Graded.HasACWordOrder.reflected_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.reflected_primitive_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.reflected_primitive_separates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.volterra_complementary_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_zero_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_model_ranks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HasACWordOrder.complementary_two_grade_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

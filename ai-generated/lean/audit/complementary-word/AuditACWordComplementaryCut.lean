@@ -1,0 +1,15 @@
+module
+
+import RKCert.ReviewedNative.ACWordComplementaryStep
+
+open RKResearch.Certified.Graded
+
+#check @HasACWordOrder.complementary_zero_sites
+#check @HasACWordOrder.complementary_two_grade_step
+#print axioms HasACWordOrder.reflected_pair
+#print axioms HasACWordOrder.reflected_primitive_pair
+#print axioms HasACWordOrder.reflected_primitive_separates
+#print axioms volterra_complementary_cut
+#print axioms HasACWordOrder.complementary_zero_sites
+#print axioms HasACWordOrder.complementary_model_ranks
+#print axioms HasACWordOrder.complementary_two_grade_step

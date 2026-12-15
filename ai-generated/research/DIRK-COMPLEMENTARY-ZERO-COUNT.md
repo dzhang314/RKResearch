@@ -12,7 +12,10 @@ The zero diagonal sites must satisfy
  \boxed{\displaystyle Z\ \ge\ 2p/3-O(p^{3/4})\qquad
      \text{if }s=O(p^{3/2}).}                                      \tag{1}
 \]
-The argument pairs losses in the two kernels at carefully chosen grades. At \(p=256,\ Z\le78\), it gives **3,808 stages**. This is a conditional bound, not a change to the unrestricted 1,312.
+The argument pairs losses in the two kernels at carefully chosen grades. At \(p=256,\ Z\le78\), it gives **3,808 stages**. This is a conditional bound, not a change to the unrestricted 1,312. Both the mixed 3,808 bound and the simpler 3,342 bound have a
+[Lean audit](../lean/audit/complementary-word/README.md). They also
+hold over nonzero commutative rings with at most 78 nonunit diagonal
+entries. The asymptotic claim is part of the written argument.
 
 **The two-grade step.** Use the [two physical filtrations](DIRK-LINEAR-WORD-BOUND.md#pairing-the-two-filtrations), with data \((T,D,g)=(A,C,\mathbf1)\) and \((A^{\mathsf T},I-C,\mathbf b)\), respectively. Let \(E_j^\pm\) denote the stage-vector spaces, \(F_j^\pm\) their pure defects and \(f_j^\pm=\dim F_j^\pm\). Through grade \(j\le v\), the scalar model of a vector is unique. Indeed, a polynomial representing zero pairs to zero against all opposite clock polynomials of degree at most \(j\), and the Hilbert matrix is nonsingular since \(2j+1\le p\). Every monomial is represented, so \(\dim E_j^\pm=f_j^\pm+j+1\).
 
@@ -33,17 +36,40 @@ and the one-grade closure of defects. No reverse tableau or division by a weight
         h+\ell+\max(h,\ell)\le p-2
         \quad\Longrightarrow\quad \dim X+\dim Y\le Z .              \tag{3}
 \]
-Cut the physical stages into a prefix \(P\) and suffix \(S\), allowing either to be empty. Write \(c=\dim(X|_P),\ d=\dim(Y|_S)\). The subspace of \(X\) supported on \(S\) has dimension \(\dim X-c\). Its pure part restricts injectively into
-\[
-                       \ker K_S\cap(Y|_S)^\perp ,
-\]
-where \(K_S=K[S,S]\). Indeed a pure vector pairs to zero with all of \(Y\). Also \(Y|_S\subseteq\ker K_S^{\mathsf T}\) by triangularity, so \((Y|_S)^\perp\) contains \(\operatorname{im}K_S\). Thus \(K_S\) on this orthogonal complement has rank at least \(\operatorname{rank} K_S^2\ge |S|-Z_S\), by the triangular minor on the nonzero diagonal sites. Here \(Z_S\) counts the zeros of \(A\) on \(S\), since \(K_{ii}=-a_{ii}^2\). The pure part therefore has dimension at most \(Z_S-d\).
+It is enough to prove that whenever \(\mathbf u\in X\) starts at a stage
+\(i\) or later and \(\mathbf w\in Y\) ends at \(i\) or earlier, one of
+them annihilates the entire opposite space. To see why, enlarge \(X\)
+by the directions supplied by the nonzero diagonal entries.
 
-Symmetrically, the pure part of \(Y\) supported on \(P\) has dimension at most \(Z_P-c\). Consequently the dimensions of the scalar models of suffix-supported \(X\) and prefix-supported \(Y\) sum to at least \(\dim X+\dim Y-Z\) at **every** cut.
+Let \(R\) be the image under \(K\) of the vectors vanishing at the zero
+diagonal sites of \(A\). Then \(R\subseteq Y^\perp\), and
+\(\dim R=s-Z\) by triangularity. Moreover, if
+\(\mathbf u+K\mathbf z\), with \(\mathbf u\in X\) and \(K\mathbf z\in R\)
+represented by such a \(\mathbf z\), vanishes on a prefix, so does
+\(K^2\mathbf z\). Induction on that prefix gives \(\mathbf z=0\) there:
+at each site either \(z_i=0\) by definition or the triangular diagonal
+\((K^2)_{ii}=a_{ii}^4\) is nonzero. Thus \(\mathbf u\) also vanishes on
+the prefix; taking the whole stage set shows \(X\cap R=0\).
 
-If the excess is positive, take the first cut at which the prefix model space is nonzero. Such a cut exists by taking the full prefix. Take a prefix vector with nonzero model \(w(y)\) at this cut and a suffix vector with nonzero model \(u(x)\) at the preceding cut. Their supports can meet only at the newly included stage \(i\). Since \(K\mathbf u=0\) and \(\mathbf u\) vanishes before \(i\), we have \(-a_{ii}^2 u_i=0\); thus \(AP(C)\mathbf u\) vanishes through \(i\) for any polynomial \(P\).
+Cut immediately before the first stage at which a vector of \(Y\)
+can end without annihilating \(X\). If no such vector exists,
+\(Y\subseteq(X+R)^\perp\) already gives the bound. Otherwise let \(S\)
+be the subspace supported on the suffix and \(U=X+R\). The prefix
+argument and the separation proved below give \(U\cap S\subseteq Y^\perp\).
+Minimality of the cut gives \(Y\cap S^\perp\subseteq U^\perp\).
+Thus \(U\cap S\) and \(Y+S^\perp\) are orthogonal, as are
+\(Y\cap S^\perp\) and \(U+S\). Adding the two bounds on dimensions
+gives \(\dim U+\dim Y+s\le2s\); now cancel the \(s-Z\) dimensions of
+\(R\) to obtain (3).
 
-**Why one primitive separates the models.** Put \(L=p-2-h-\ell\ge\max(h,\ell)\). For \(0\le b\le n\le L\), disjoint support and the word pairing give
+**Why one primitive separates the models.** Suppose \(\mathbf u,\mathbf w\)
+have the indicated supports. If the scalar model \(w\) is zero, then
+\(\mathbf w\) annihilates \(X\) by the word order conditions, so assume
+\(w\ne0\). Since
+\(K\mathbf u=0\), triangularity gives \(-a_{ii}^2u_i=0\). Thus
+\(AP(C)\mathbf u\) vanishes through stage \(i\) for every polynomial
+\(P\). Put \(L=p-2-h-\ell\ge\max(h,\ell)\). For \(0\le b\le n\le L\)
+the word order conditions give
 \[
  \begin{aligned}
  0&=\mathbf w^{\mathsf T}(I-C)^b A(I-C)^{n-b}\mathbf u\\
@@ -51,14 +77,15 @@ If the excess is positive, take the first cut at which the prefix model space is
        \int_0^1 u(x)(1-x)^{n+1+j}\,dx ,
  \end{aligned}                                                     \tag{4}
 \]
-where \(w(y)=\sum_{j\in \mathcal J} w_j y^j\) has nonzero coefficients on \(\mathcal J\).
+where \(w(y)=\sum_{j\in \mathcal J} w_j y^j\) has nonzero coefficients on \(\mathcal J\). The integral denotes the polynomial functional taking
+\(x^j\) to \(1/(j+1)\); it requires neither an ordering nor a topology.
 Indeed, transfer the primitive to the reflected side: \(J y^{j+b}=y^{j+b+1}/(j+b+1)\). The total grade is \(h+\ell+n+1\le p-1\).
 
 Let \(t=|\mathcal J|\le\ell+1\le L+1\). For every \(n=t-1,\ldots,L\), take \(b=0,\ldots,t-1\). The Cauchy matrix in \(b,j\) is nonsingular, so all moments displayed in (4) vanish. Their exponents run through
 \[
                        \bigcup_{j\in \mathcal J}[t+j,L+1+j]\cap\mathbb Z .
 \]
-The first interval has \(L-t+2\) exponents and each later interval contributes at least its new maximum. Thus there are at least \(L+1\ge h+1\) different exponents. Expand \(u(x)\) in powers of \(1-x\) through degree \(h\). Any \(h+1\) of these moment equations form another nonsingular Cauchy system, forcing \(u=0\), a contradiction. Both matrices use only positive denominators and nonzero index differences of absolute value at most \(p\); the largest possible denominator in the second is \(L+1+\ell+h+1=p\). This proves (3) without a parity exception.
+The first interval has \(L-t+2\) exponents and each later interval contributes at least its new maximum. Thus there are at least \(L+1\ge h+1\) different exponents. Expand \(u(x)\) in powers of \(1-x\) through degree \(h\). Any \(h+1\) of these moment equations form another nonsingular Cauchy system, forcing \(u=0\). Thus \(\mathbf u\) annihilates \(Y\) by the word order conditions. Both matrices use only positive denominators and nonzero index differences of absolute value at most \(p\); the largest possible denominator in the second is \(L+1+\ell+h+1=p\). This proves (3) without a parity exception.
 
 **Pair increments in opposite order.** The [physical middle budget](../lean/RKCert/ReviewedNative/ACWordDIRKUniform.lean) (\(\texttt{physical_rank_budget}\), \(e=0,\ n=v-1\)) is
 \[

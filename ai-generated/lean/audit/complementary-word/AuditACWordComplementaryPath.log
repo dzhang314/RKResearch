@@ -1,0 +1,16 @@
+@HasACWordOrder.dirk_stages_of_complementary_path : ∀ {K : Type u_1} [inst : Field K] {p s z : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K},
+  HasACWordOrder p A b →
+    A.IsLowerTriangular →
+      4 ≤ p →
+        (zeroDiagonalSites A Finset.univ).card ≤ z →
+          ∀ {moves : List DirkChargeMove} {g : ℕ},
+            complementaryPathCredit p z moves 2 ((p - 1) / 2) = some g → (p - 1) / 2 + 2 + g ≤ s
+'_private.AuditACWordComplementaryPath.0.path_receipt' does not depend on any axioms
+'RKResearch.Certified.Graded.HasACWordOrder.dirk_stages_of_complementary_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.AuditACWordComplementaryPath.0.order256_z78_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.AuditACWordComplementaryPath.0.order256_nonunit78_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

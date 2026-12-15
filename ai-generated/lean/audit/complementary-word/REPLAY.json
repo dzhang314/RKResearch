@@ -1,0 +1,37 @@
+{
+  "output_sha256": {
+    "AuditACWordComplementaryCut.log": "326f4e7e0ec2d141488f4470c2e67f1087add2427b7909fc427e3d615e8a3f32",
+    "AuditACWordComplementaryPath.log": "8cf8e448f3b73b44e1af142e86f636f45b0f647cafe9ecb7876afc5521009468",
+    "AuditACWordComplementaryRing.log": "19c35350f38132c8dbcfb1fcfad24bc3abdd3af556e346b85711cb85fe4a5244",
+    "AuditACWordComplementarySum.log": "e6668b0293febd63733e7a522a17ab2d3f183f063435e579d1fbca4e7c7ecd3c"
+  },
+  "pins": {
+    "4.34.1": {
+      "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+      "lock_sha256": "95532f255f6fd7c08efd6f9eee20c4f6e267622de9963fba474058ace548c161",
+      "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+    },
+    "4.36.0": {
+      "lean_binary_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+      "lock_sha256": "207e593bad22fa516ec10372ae95145ce011ab3ac61f7256dc0b8a1c4b55d820",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+    }
+  },
+  "source_sha256": {
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordComplementaryCut.lean": "d2922454e437aad8009e52d41542d5a67eea16aba7a1f4ba8e525d5a9e9c8357",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordComplementaryMoments.lean": "16f1ee4cfc6e94748939852738718bb3877f8f3a997dfd1c954b2f90dc9af45d",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordComplementaryStep.lean": "d3348b69d09d4d7ca9162cc9afd7e68b414c9d4d31fb5cbd45edfb5ba8308ae5",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordComplementarySum.lean": "4aba32c38589a1ef335dee444ab963681a68f2175160a235e43da9965d5455a4",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordReflectedMoments.lean": "626389daca3f11b846be5ae86a9cd8b09241deb6080255029b4e6bad3716edc3",
+    "ai-generated/lean/RKCert/ReviewedNative/Chronological/ComplementaryPath.lean": "1e5892884ba03d84102698468dd2099bffa8d1966cb277f5540d0a7b4a4f18db",
+    "ai-generated/lean/RKCert/ReviewedNative/Chronological/IntervalRankCharge.lean": "9380cfe7d5215b08dc1d48d50e15c2089ab2651e6778ada004b304b1614445f9",
+    "ai-generated/lean/RKCert/ReviewedNative/Chronological/WordRankStep.lean": "acf1d5827fdef00e2ca5c4b9d97109da508a6a26b521ec304aa2e1488f0d2d16",
+    "ai-generated/lean/RKCert/ReviewedNative/ComplementaryCut.lean": "646464eb6068d5813a858130f776c4524ce07e68da7df3f5864fc7090358a1ce",
+    "ai-generated/lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean": "c799b40517ad6988685fb56fe8c1ea20f7c2c9a8fcd8c11efc58f5814ac6b20d",
+    "ai-generated/lean/audit/complementary-word/AuditACWordComplementaryCut.lean": "a16fc606f96143950316c7ab176c3abb51b293c69b6570215f9ab5672bc6b1e4",
+    "ai-generated/lean/audit/complementary-word/AuditACWordComplementaryPath.lean": "2609fa59c1d620b07a9671370677fd4d62840db5cf04451bcf94260291c66895",
+    "ai-generated/lean/audit/complementary-word/AuditACWordComplementaryRing.lean": "a2145cd71eb6cdf566a09abb240f98e694a0317e5c08bf7a6157085bba36d39b",
+    "ai-generated/lean/audit/complementary-word/AuditACWordComplementarySum.lean": "0ba2c0474f37606e836efd836e1c007a01ee93201a0baec4cdbf4a33b6e635b2"
+  },
+  "unchanged_client_audits": 10
+}

@@ -33,4 +33,28 @@ theorem HasACWordOrder.reflectedStageRow_Φ (h : HasACWordOrder p A b)
   apply (isUnit_of_mul_isUnit_right hf).mul_left_cancel
   rwa [mul_zero]
 
+/-- Quadrature in powers of the reflected clock follows from the paid A,C words. -/
+theorem HasACWordOrder.reflected_power_mass (h : HasACWordOrder p A b)
+    (r : ℕ) (hr : r < p) :
+    ((r+1 : ℕ) : R) * reflectedProbe A b 0 r 1 = 1 := by
+  induction r with
+  | zero => simpa [probe, row_apply, dotProduct] using h.hasQuadratureOrder 0 hr
+  | succ r ih =>
+    have old := ih (by omega)
+    have z := h.reflectedStageRow_Φ ACWordTree.leaf r (by
+      change 1+r+1 ≤ p
+      omega)
+    change row (reflectedStageRow A b r) 1 = 0 at z
+    rw [reflectedStageRow_pair] at z
+    have step := reflectedProbe_succ_right A b 0 r 1
+    have eq : reflectedProbe A b 1 r 1 = reflectedProbe A b 0 r (mat A 1) := by
+      simp only [reflectedProbe, row_apply, dotProduct, pow_one, pow_zero, Pi.one_apply, mul_one]
+      apply Finset.sum_congr rfl
+      intro i _
+      change b i * nodes A i * _ = _ * nodes A i
+      ac_rfl
+    rw [eq] at step
+    simp only [Nat.cast_add, Nat.cast_one] at old z ⊢
+    linear_combination old - z + ((r:R)+1) * step
+
 end RKResearch.Certified.Graded

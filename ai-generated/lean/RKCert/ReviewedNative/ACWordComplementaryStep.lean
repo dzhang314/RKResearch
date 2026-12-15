@@ -1,0 +1,145 @@
+module
+
+public import RKCert.ReviewedNative.ACWordComplementaryCut
+import RKCert.ReviewedNative.NonsingularACWordStageFloor
+import Lean.Elab.Tactic.Omega
+
+public section
+
+/-! # Pair one two-grade increment from each physical word filtration -/
+
+namespace RKResearch.Certified.Graded
+
+open Module Reverse
+
+variable {K : Type*} [Field K] {s h ℓ p : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+
+/-- Set one physical vector to zero and use a constant opposite model.
+The split tests already separate both coefficient spaces from their defects. -/
+theorem HasACWordOrder.complementary_model_ranks (ho : HasACWordOrder p A b)
+    (hp : 2*h+2 ≤ p) :
+    finrank K (forwardWordModel A h) = h+1+finrank K (acWordZeroSpace A h) ∧
+    finrank K (reverseWordModel A b h) = h+1+finrank K (reverseWordDefect A b h) := by
+  let a : Fin (0+1) → K := 1
+  have ha : a ≠ 0 := one_ne_zero
+  constructor
+  · apply finrank_range_sup_eq_of_separation
+    intro u hu
+    have hx : (0 : Fin s → K) - (∑ k, u k • reflectedClock A ^ k.val) ∈
+        acWordZeroSpace A h := by
+      rw [zero_sub]
+      exact (acWordZeroSpace A h).neg_mem hu
+    let w := ∑ j, a j • reflectedStageWeight A b j.val
+    have hy : w - (∑ j, a j • reflectedStageWeight A b j.val) ∈ reverseWordDefect A b 0 := by
+      rw [show (∑ j, a j • reflectedStageWeight A b j.val) = w from rfl, sub_self]
+      exact (reverseWordDefect A b 0).zero_mem
+    apply ho.reflected_primitive_separates hx hy le_rfl (Nat.zero_le h) (by omega) ha
+    intro n d _ _
+    simp only [map_zero]
+  · apply finrank_range_sup_eq_of_separation
+    intro w hw
+    have hy : (0 : Fin s → K) - (∑ j, w j • reflectedStageWeight A b j.val) ∈
+        reverseWordDefect A b h := by
+      rw [zero_sub]
+      exact (reverseWordDefect A b h).neg_mem hw
+    let u := ∑ k, a k • reflectedClock A ^ k.val
+    have hx : u - (∑ k, a k • reflectedClock A ^ k.val) ∈ acWordZeroSpace A 0 := by
+      rw [show (∑ k, a k • reflectedClock A ^ k.val) = u from rfl, sub_self]
+      exact (acWordZeroSpace A 0).zero_mem
+    by_contra live
+    apply ha
+    apply ho.reflected_primitive_separates hx hy (Nat.zero_le h) le_rfl (by omega) live
+    intro n d _ _
+    rw [row_apply, zero_dotProduct]
+
+private theorem reverse_image (ho : HasACWordOrder p A b) (pay : ℓ+1 ≤ p) :
+    ∃ R : (Fin s → K) →ₗ[K] (Fin s → K), R.ker ≤ annih (volterra A).range ∧
+      (reverseWordModel A b ℓ).map R ≤ reverseWordDefect A b (ℓ+2) := by
+  let T := mat A.transpose
+  let D := diag (reflectedClock A)
+  let R := D.comp T - T.comp D - T.comp T
+  let F := reverseWordDefect A b
+  let W := reflectedStageWeight A b
+  refine ⟨R, ?_, ?_⟩
+  · intro w hw
+    apply mem_annih.mpr
+    rintro _ ⟨v, rfl⟩
+    have dual : row (R w) v = row w (volterra A v) := by
+      have split (z : Fin s → K) : D z = z - diag (nodes A) z := by
+        funext i
+        simp [D, reflectedClock, sub_mul]
+      simp only [R, T, volterra, LinearMap.sub_apply, LinearMap.comp_apply,
+        map_sub, split, row_diag, row_mat_transpose]
+      ring
+    rw [← dual, LinearMap.mem_ker.mp hw, row_apply, zero_dotProduct]
+  have grow {m : ℕ} {v : Fin s → K} (hv : v ∈ F m) :
+      T v ∈ F (m+1) ∧ D v ∈ F (m+1) := by
+    cases m with
+    | zero =>
+      have v0 : v = 0 := hv
+      simp [v0]
+    | succ m =>
+      exact ⟨adjointFlag_transpose (monomialCredit A b) m (Submodule.mem_map_of_mem hv),
+        adjointFlag_clock (monomialCredit A b) m (Submodule.mem_map_of_mem hv)⟩
+  have seed {j m : ℕ} (hj : j ≤ m) : reflectedStageRow A b j ∈ F (m+1) := by
+    cases m with
+    | zero =>
+      rw [show j = 0 by omega]
+      exact Submodule.mem_span_singleton_self _
+    | succ m => exact adjointFlag_credit (monomialCredit A b) m (monomial_mem_credit m j hj)
+  have step (j : ℕ) : ((j+1 : ℕ) : K) • R (W j) =
+      D (reflectedStageRow A b j) - T (reflectedStageRow A b j) -
+        reflectedStageRow A b (j+1) := by
+    have form (k : ℕ) : reflectedStageRow A b k =
+        ((k+1 : ℕ) : K) • T (W k) - W (k+1) := rfl
+    have advance (k : ℕ) : D (W k) = W (k+1) := by
+      ext i
+      simp only [D, W, diag_apply, reflectedStageWeight, pow_succ]
+      ring
+    simp only [R, LinearMap.sub_apply, LinearMap.comp_apply, form, map_sub, map_smul, advance]
+    ext i
+    simp only [Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Nat.cast_add, Nat.cast_one]
+    ring
+  apply Submodule.map_le_iff_le_comap.mpr
+  intro v hv
+  obtain ⟨_, ⟨w, rfl⟩, z, hz, rfl⟩ := Submodule.mem_sup.mp hv
+  change R ((∑ j, w j • W j.val) + z) ∈ F (ℓ+2)
+  rw [map_add, map_sum]
+  apply (F (ℓ+2)).add_mem
+  · apply (F (ℓ+2)).sum_mem
+    intro j _
+    rw [map_smul]
+    apply (F (ℓ+2)).smul_mem
+    have hj : j.val ≤ ℓ := Nat.le_of_lt_succ j.isLt
+    apply ((F (ℓ+2)).smul_mem_iff_of_isUnit
+      (ho.hasQuadratureOrder.isUnit (n:=j.val+1) (by omega) (by omega))).mp
+    rw [step]
+    obtain ⟨t, d⟩ := grow (seed hj)
+    exact (F (ℓ+2)).sub_mem ((F (ℓ+2)).sub_mem d t) (seed (Nat.succ_le_succ hj))
+  · obtain ⟨t, d⟩ := grow hz
+    exact (F (ℓ+2)).sub_mem ((F (ℓ+2)).sub_mem (grow t).2 (grow d).1) (grow t).1
+
+private theorem forward_image (ho : HasACWordOrder p A b) (pay : h+2 ≤ p) :
+    (forwardWordModel A h).map (volterra A) ≤ acWordZeroSpace A (h+2) :=
+  Submodule.map_le_iff_le_comap.mpr ((forwardWordModel_le A h).trans (volterra_acWordSpace ho h pay))
+
+/-- Pair two physical two-grade increments. The two losses are charged
+against the same set of zero diagonal sites, only once in total. -/
+theorem HasACWordOrder.complementary_two_grade_step (ho : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (pay : h+ℓ+max h ℓ+2 ≤ p) :
+    finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
+      finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
+        (zeroDiagonalSites A Finset.univ).card := by
+  obtain ⟨R, ker, image⟩ := reverse_image ho (ℓ:=ℓ) (by omega)
+  have front := finrank_map_add_localKer (volterra A) (forwardWordModel A h)
+  have rear := finrank_map_add_localKer R (reverseWordModel A b ℓ)
+  rw [(ho.complementary_model_ranks (h:=h) (by omega)).1] at front
+  rw [(ho.complementary_model_ranks (h:=ℓ) (by omega)).2] at rear
+  have front_cap := Submodule.finrank_mono (forward_image ho (h:=h) (by omega))
+  have rear_cap := Submodule.finrank_mono image
+  have loss := Submodule.finrank_mono (inf_le_inf (le_refl (reverseWordModel A b ℓ)) ker)
+  have joint := ho.complementary_zero_sites ha pay
+  omega
+
+end RKResearch.Certified.Graded

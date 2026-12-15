@@ -23,7 +23,9 @@ section Ring
 variable {ι R : Type*} [Fintype ι] [CommRing R]
 variable {A : Matrix ι ι R} {b : ι → R} {p : ℕ}
 
-private theorem volterra_acWordSpace (h : HasACWordOrder p A b) (j : ℕ) (paid : j+2 ≤ p) :
+/-- The Volterra image of the actual word columns consists of two-grade-later
+word defects. This local inclusion also feeds both complementary filtrations. -/
+theorem volterra_acWordSpace (h : HasACWordOrder p A b) (j : ℕ) (paid : j+2 ≤ p) :
     acWordSpace A j ≤ (acWordZeroSpace A (j+2)).comap (volterra A) := by
   apply Submodule.span_le.mpr
   rintro _ ⟨t, ht, hj, rfl⟩
@@ -99,24 +101,37 @@ end Field
 
 section UnitDiagonal
 
-variable {R : Type*} [CommRing R] [Nontrivial R] {s p : ℕ}
+universe u
+
+variable {R : Type u} [CommRing R] [Nontrivial R] {s p : ℕ}
 variable {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
+
+/-- Use the same maximal residue field for the word equations, triangle and
+exceptional diagonal count. Units outside S do not become zero there. -/
+theorem HasACWordOrder.of_fields_of_unit_diagonal_off (h : HasACWordOrder p A b)
+    (ha : A.IsLowerTriangular) (S : Finset (Fin s))
+    (units : ∀ i ∉ S, IsUnit (A i i)) {C : Prop}
+    (fieldProof : ∀ (K : Type u) [Field K] (T : Matrix (Fin s) (Fin s) K) (w : Fin s → K),
+      HasACWordOrder p T w → T.IsLowerTriangular →
+      (zeroDiagonalSites T Finset.univ).card ≤ S.card → C) : C := by
+  obtain ⟨I, hI⟩ := Ideal.exists_maximal R
+  let _ := hI
+  let _ := Ideal.Quotient.field I
+  let f := Ideal.Quotient.mk I
+  apply fieldProof (R ⧸ I) (A.map f) (f ∘ b) (h.map f) (ha.map f)
+  apply Finset.card_le_card
+  intro i hi
+  by_contra outside
+  exact ((units i outside).map f).ne_zero (mem_zeroDiagonalSites_iff.mp hi).2
 
 /-- Over a ring, an exceptional set of possibly nonunit diagonal
 coordinates still pays the same floor, by residue-field descent. -/
 theorem HasACWordOrder.stageFloor_of_unit_diagonal_off (h : HasACWordOrder p A b)
     (ha : A.IsLowerTriangular) (S : Finset (Fin s))
     (units : ∀ i ∉ S, IsUnit (A i i)) (hp : 0 < p) :
-    localNullityCutFloor p S.card ≤ s := by
-  obtain ⟨I, hI⟩ := Ideal.exists_maximal R
-  let _ := hI
-  let _ := Ideal.Quotient.field I
-  let f := Ideal.Quotient.mk I
-  apply (h.map f).zero_diagonal_stageFloor_field (ha.map f) _ hp
-  apply Finset.card_le_card
-  intro i hi
-  by_contra outside
-  exact ((units i outside).map f).ne_zero (mem_zeroDiagonalSites_iff.mp hi).2
+    localNullityCutFloor p S.card ≤ s :=
+  h.of_fields_of_unit_diagonal_off ha S units
+    (fun _ _ _ _ order tri cap => order.zero_diagonal_stageFloor_field tri cap hp)
 
 /-- Unit diagonal entries survive passage to a maximal residue field. -/
 theorem HasACWordOrder.nonsingular_stageFloor (h : HasACWordOrder p A b)

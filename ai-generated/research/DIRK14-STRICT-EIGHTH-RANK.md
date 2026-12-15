@@ -870,6 +870,164 @@ or the displayed coefficients. Integrating
 \(\int_0^y L_7=0\) since \(G(y)=0\). Thus \(JG(y)=yL_7(y)\),
 forcing \(L_7(y)=L_7'(y)=0\), contrary to simplicity of its roots.
 
-The only placements still possible under these hypotheses are
-10,12 and 11,12. This is a written exclusion of one placement,
+This leaves placements 10,12 and 11,12 for the next argument. This is a written exclusion of one placement,
 not a width-20 exclusion.
+
+### Two polynomial descents exclude exactly two zero diagonals
+
+Continue in the normalized real order-14 width-20 terminal-one
+\(C(2)\) chart with \(b_{20}\ne0,c_{20}=1,t=19,(f_6,f_7)=(6,7)\),
+one or two ordinary zero weights, the last at 7.
+Then **at least three diagonals vanish on 8:12**.
+This is a written refinement of the placement result, not a
+width-20 exclusion.
+
+Suppose exactly two vanish. After the preceding exclusion only
+10,12 and 11,12 are possible; in particular \(a_{12,12}=0\).
+Write \(P_i(x^k)=p_k|_{8:i}\), extended linearly on polynomials
+with zero constant term through degree seven. We use the two
+advances in the form
+\[
+ P_i(xf)\equiv X_i P_i(f),\qquad
+ P_i(Jf)\equiv B_i P_i(f)\pmod{\mathbb R u_i}
+ \quad(\deg f\le6),
+\]
+where \(X_i,B_i,u_i\) denote the corresponding restrictions to
+8 through \(i\). In this section a subscript on \(u\) in a span
+denotes this restricted column. The terminal calculation gave
+\(P_i(G)\in\mathbb R u_i\) for every such crop, independently of
+any monomial assumption.
+
+**The sextic.** Since \(p_1,\ldots,p_5\) are a basis, a unique monic
+sextic \(q\) with zero constant term satisfies \(P_{12}(q)=0\).
+It cannot be \(x^6\): the predecessor argument in the monomial
+proof applies unchanged to \(p_6=0\), using only the advances of
+\(p_5,p_4\). For any nonmonomial \(f\), the three polynomials
+\(f,xf,Jf\) are independent: compare the lowest power first,
+then use two distinct exponents of \(f\).
+On the seven-dimensional space of anchored polynomials (zero
+constant term) through degree seven, the kernel of \(P_{12}\)
+modulo \(\mathbb R u_{12}\) has dimension \(7-(5-1)=3\).
+It contains \(q,xq,Jq\), so
+\[
+ G\in\operatorname{span}(q,xq,Jq).
+\]
+In particular \(q_1\ne0\), writing polynomial coefficients as
+subscripts, since \(G_1\ne0\).
+
+**Pass to the quintic.** Choose the anchored polynomial \(r\)
+through degree five with \(P_{12}(r)=\mathbf e_{12}\).
+This \(r\) cannot be a monomial. Otherwise \(P_{12}(Jr)\)
+would lie in \(\mathbb R u_{12}\) by the zero last diagonal, so
+the monomial \(Jr\) belongs to \(\operatorname{span}(q,xq,Jq)\).
+Its zero linear coefficient puts it in \(\operatorname{span}(xq,Jq)\).
+A nontrivial combination of these two can remove at most one
+exponent of \(q\), since its multipliers are \(a+b/(j+1)\).
+Thus \(q\) would have at most two terms, so \(G\) would have at most
+four, contrary to its seven nonzero coefficients.
+
+Consequently
+\(r,xr,Jr\) form a basis for the kernel of \(P_{11}\) modulo
+\(\mathbb R u_{11}\) through degree six, of dimension
+\(6-(4-1)=3\) by the same rank count. This kernel contains both
+\(q\) and \(xq-7Jq\), the latter of degree at most six.
+Thus \(r\) has degree five, and \(r_1\ne0\).
+
+Put \(y=c_{12}\). Modulo \(\mathbb R u_{12}\) the images of
+\(r,xr,Jr\) are respectively \(\mathbf e_{12},y\mathbf e_{12},0\);
+the first is nonzero in this quotient by the entry at 8.
+The coefficient of \(r\) in \(q\) is nonzero by its linear term,
+so \(y\ne0\), and after rescaling \(q\) we have
+\[
+ q=(x-y)r+dJr,\qquad xq-7Jq=5yJr.
+\]
+Indeed the second left side has no linear term and its image
+vanishes modulo \(\mathbb R u_{12}\), leaving only \(Jr\);
+the quadratic coefficient gives \(5y\).
+Comparing coefficients yields
+\[
+ (j-6)q_j=5yr_j,\quad
+ yj(j-1)r_j=(j-6)(j+d)r_{j-1},\quad
+ yj(j-1)q_j=(j-7)(j+d)q_{j-1}.
+\]
+The first identity holds through \(j=6\) with \(r_6=0\);
+the second is used for \(2\le j\le5\), and the third for
+\(2\le j\le6\), including \(q_6=(6+d)r_5/6\).
+All \(q_1,\ldots,q_6\) and \(2+d,\ldots,6+d\) are nonzero:
+a zero would propagate to \(q_6\). Also \(r_1,\ldots,r_5\)
+are nonzero.
+
+Write \(G=(a+bx)q+cJq\) and
+\(R(j)=a(j-7)(j+d)+y(bj+c)(j-1)\). Then
+\[
+ G_j=\frac{q_j R(j)}{(j-7)(j+d)}\quad (2\le j\le6),
+ \qquad
+ \frac{G_j}{G_{j-1}}=\frac{(j-8)(j+7)}{j(j-1)}
+ \quad(2\le j\le7)
+\]
+by the displayed terminal coefficients. Comparing successive
+values gives
+\[
+ (j+d-1)R(j)=y(j+7)R(j-1)\quad(j=3,4,5,6).
+\]
+This is a polynomial identity of degree at most three.
+Since \(R\not\equiv0\), leading coefficients give \(y=1\).
+If 11,12 were the zero pair they would have this common clock.
+A nonzero row \(\nu\) on the pair killing \(u\) then reads
+\(\nu p_k=\mathrm{constant}\ne0\) through \(k=7\) by the clock
+advance and spanning. The terminal relation would give \(G(1)=0\),
+contrary to its coefficients. Only 10,12 remains.
+
+**Pass to the quartic.** Since \(r\) has degree five, the first
+four columns are a basis on 8:11. Take the anchored polynomial
+\(h\) through degree four with \(P_{11}(h)=\mathbf e_{11}\).
+If \(h\) is nonmonomial, then \(h,xh,Jh\) form a basis of the
+kernel of \(P_{10}\) modulo \(\mathbb R u_{10}\) through degree
+five, of dimension \(5-(3-1)=3\). It contains \(r,xr-6Jr\).
+Thus \(h\) has degree four and \(h_1\ne0\).
+Put \(\xi=c_{11},\delta=a_{11,11}\ne0\). Working modulo \(\mathbb R u_{11}\), using the three images
+\(\mathbf e_{11},\xi\mathbf e_{11},\delta\mathbf e_{11}\), gives
+\[
+ r=(wx-\tau)h+vJh,\quad \tau=w\xi+v\delta\ne0,\qquad
+ xr-6Jr=\alpha xh+\beta Jh,\quad \alpha\xi+\beta\delta=0 .
+\]
+Here \(\tau\ne0\) follows from \(r_1\ne0\); the second expansion
+has no \(h\) term by its missing linear coefficient.
+Set \(\ell_j=\alpha(j+1)+\beta\). Then
+\[
+ (j-5)r_j=\ell_j h_j,\quad \ell_1=4\tau,\qquad
+ j(j-1)(\alpha+\tau)h_j=(j-5)(wj+v)h_{j-1}
+ \quad(2\le j\le4).
+\]
+In particular \(\alpha\ne0\), since otherwise \(\beta=0\) by \(\delta\ne0\).
+Substituting \(h_j=(j-5)r_j/\ell_j\) and using the preceding
+recurrence for \(r\) with \(y=1\) gives
+\[
+ (wj+v)(\alpha(j+1)+\beta)=(\alpha+\tau)(j+d)(\alpha j+\beta)
+ \quad(j=2,3,4).
+\]
+The divisions are legitimate by the first identity and
+\(r_1,\ldots,r_4\ne0\). This quadratic identity at
+\(j=-\beta/\alpha\) forces \(v=w\beta/\alpha\), contradicting
+\(\tau=w(\xi+\beta\delta/\alpha)\ne0\).
+
+**The monomial quartic exception.** For monomial \(h\) of exponent \(m\),
+the same three-dimensional kernel through degree five on 8:10
+contains \(x^m,x^{m+1},r\). These are independent since every
+coefficient of \(r\) of degrees 1 through 5 is nonzero. Consequently
+\(xr-6Jr\) must be proportional to \(r\) away from exponents
+\(m,m+1\). Yet for \(j=2,3,4,5\), the ratios are
+\[
+ \frac{(j-6)r_{j-1}}{j r_j}=\frac{j-1}{j+d}.
+\]
+They are all distinct: the degree immediately below the leading
+degree in \((j+d-1)R(j)=(j+7)R(j-1)\) gives
+\(d=8-\deg R\), in particular \(d\ne-1\).
+At least two of these four ratios must agree, impossible.
+
+This exhausts the two-zero placements. The highest input advanced
+was the sextic, so no grade-eight advance or new order hypothesis
+was used.
+
+Run `python3 -B dirk14-sextic-descent-replay.py` with SymPy to check
+the scalar identities. This is a written proof, not a Lean certificate.

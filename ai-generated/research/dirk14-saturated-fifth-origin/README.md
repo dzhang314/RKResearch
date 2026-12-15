@@ -19,8 +19,11 @@ column is \(HL(C)\) with \(\deg L\le1\), so a local nonzero
 If additionally no nonzero forward clock in the prefix has a
 clean row (\(T_i=H_i=0\)), the first endpoint is neither the third
 nor fourth weighted nonzero debut. The additional assumption
-is used only in the weighted cuts. The first and second weighted
-debuts remain open. These are written chart restrictions with
+is used only in the weighted cuts. At a first or second weighted
+debut the second retained endpoint must be strictly after the fifth
+distinct nonzero weighted debut (it repeats the endpoint label, so
+cannot itself be that debut). Later placements remain open. These
+are written chart restrictions with
 exact arithmetic, not Lean certificates or a theorem that the
 exceptional clock is always zero. The unrestricted real interval
 remains 20–21.
@@ -192,6 +195,10 @@ paid advances. Triangularity makes \(Kz\) zero on the matching
 prefix. Two distinct live heads kill its affine multiplier in
 grade three; in grades four and five \(m-1\) distinct live heads
 off the endpoint and one nonzero \(E\)-entry kill both parts.
+Alternatively, two same-clock matched endpoint rows independent
+in \((\Omega,E)\) kill the endpoint coefficient and give one
+moving root; then only \(m-2\) distinct off-endpoint live heads
+are needed.
 At the first nonzero row \(i\) of any such refunded input,
 \(0=-(N'_{ii})^2 z_i\). Thus \(N'_{ii}=0\), and **every** input
 zero strictly before \(i\) has zero output through \(i\), including
@@ -1036,6 +1043,177 @@ At \(g\ne0,1\) the first forces the substitution and
 the second is nonzero (discriminant \(-56\)).
 This excludes the resonant third endpoint too.
 
+## A double advance with two matched quintics
+
+Let \(y=Bp-\Omega q\) be a paid quartic with \(Ky=0\), and
+put \(z=N'y,\ v=(x-\lambda)y\) for a constant \(\lambda\).
+Suppose both quintics are matched on a physical prefix
+that refunds \(Kz=Kv=0\). Then \(K(xy)=0\) as well, and
+the exact operator identities are
+\[
+ \begin{aligned}
+ N'v+N'z&=(x-\lambda)z,\\
+ N'[(x-\lambda)(x-g)y]
+    &=(x-\lambda)(x-g)z+(\lambda+g)N'z-2N'(xz).
+ \end{aligned}
+\]
+Indeed \(N'(xy)=xz-N'z\) by \(Ky=0\); applying \(K(xy)=0\)
+and \(Kz=0\) gives \(N'(x^2y)=x^2z-2N'(xz)\).
+If the first later failure of either quintic is at a
+new \(g\ne\lambda\), the first identity and the zero
+diagonal give \(z_g=0\), so \(z\) stays matched. At its
+next failure the zero diagonal pays the second identity
+whenever its sextic input was zero strictly earlier:
+then the failing clock must be \(\lambda\) or \(g\).
+
+Let \(U=Jp,V=J[xp]\) and write the true reads
+\(z=BU-\Omega L_y,\ N'(xy)=BV-\Omega Q+\epsilon E\).
+Any off-endpoint weighted row where \(z,N'z\) vanish
+is a root of \(QU-L_y V\), since there \(N'(xy)=0\).
+At an incompatible off-endpoint repeat of \(z\), if the
+zero diagonal pays \(N'z,N'(xz)\), their individual
+ideal zeros give \(JU=J^2U=0\) by the independent
+same-clock base/head reads and \(J[xU]=xJU-J^2U\).
+These are actual paid outputs, not a sextic commutator.
+
+## The second endpoint cannot precede the fourth debut
+
+Suppose the first endpoint is the first or second
+weighted nonzero debut and the second endpoint is
+strictly before the fourth debut. As in the other
+weighted cuts assume there are no proper clean rows.
+Name the first two literal labels \(1,b\) algebraically
+in either physical order, and let \(c\) be the third.
+Use the common \(p_3,F,p_4,U=Jp_4,V=J[xp_4],L,m,D\).
+In particular \(N'(Bp_3)=BF-\Omega\) and
+\(N'(Bp_4)=BU-\Omega L\). A compatible endpoint pair
+would make \(B,E\) independent there. Then any two
+zero-output quintics with independent top pairs would
+kill \(\alpha,\beta\), impossible by the weighted
+four-knot theorem.
+
+Strictly before the third, \(Bp_3\) is zero, so
+\(BF-\Omega=0\) and the endpoint pair would be
+compatible. The matched \(Bxp_4,x(BF-\Omega)\) exclude
+this by their independent top pairs. Strictly before
+the fourth, \(y=Bp_4\) is zero everywhere (including
+reflected zero and weight-zero rows). If \(L(1)\ne0\),
+the zero lower output \(BU-\Omega L\) would give a
+compatible endpoint pair. The matched \(xy,N'y\)
+have independent top pairs \((1,0),(1/5,m)\),
+so \(L(1)=U(1)=0\). The exact old fits give
+\[
+ L(1)=\frac{3A(b)}{5(2b-1)D},\qquad
+ A(b)=5b^3-6b^2+4b-1,\qquad
+ V(1)=\frac{(2b-1)(2b^2-2b+1)}{30D}\ne0.
+\]
+The zero output of \(xy\) at the endpoint pair
+makes \(\Omega,E\) independent there: otherwise
+\(V(1)\ne0\) would put \(B\) in their line, against
+the local rank three on the three endpoint rows.
+
+Hence \(Ky=0\) by the two off-endpoint labels \(b,c\)
+and the independent pair. Its first failure is the
+fourth debut \(d\), with zero actual diagonal. The
+quintics \(z=N'y,\ v=(x-d)y\) match through \(d\);
+the labels \(b,c,d\) and the pair refund both. Apply
+the double advance with \(\lambda=d\) and \(L_y=L\).
+
+At the first later failure of either quintic, \(v\)
+cannot fail at an old clock and both quintics vanish
+on all endpoint rows (\(U(1)=L(1)=0\)). A failing old
+off-endpoint repeat would force \(J^2p_4=J^3p_4=0\)
+by the double-advance read. This is impossible: clear
+the two anchored polynomials as \(60D J^2p_4/x^3\) and
+\(840D J^3p_4/x^4\), with \(Dc=-b(b+1)\). They are
+integer polynomials in \(x,b\); their \(x\)-resultant
+has remainder \(-4b^2-4b-3\) modulo \(A\) in
+\(\mathbb F_{11}\), where \(A\) is irreducible (no
+residue root). Hence the primitive \(A\) cannot divide
+the integer resultant and \(A(b)=0\) excludes a
+common nonzero clock root. No integrality of the actual
+clock is assumed.
+
+The fifth debut \(g\) must fail (\(v_g\ne0\)), and
+\(z\) still matches there by the first identity.
+The quintic minor \(QU-LV\) has roots \(b,c,d,g\)
+and a double zero at 0. It has a simple zero at 1
+since \(U(1)=U'(1)=L(1)=0\) but its derivative is
+\(-mV(1)\ne0\). The degree bound seven precludes any
+new weighted root, so \(z\) must fail by the sixth
+debut. Strictly before that failure the sextic
+\((x-d)(x-g)y\) is zero on all weighted labels.
+The second identity restricts the failing clock
+to \(d\) or \(g\), where the same nested-integral
+test excludes an incompatible repeat.
+
+## The second endpoint cannot lie between fourth and fifth
+
+Keep the same first/second placement and literal labels.
+Before \(d\), the weighted-fourth compatibility checks at
+\(b,c\) still apply: the quartic and quintic scalar hulls,
+or the signed sextic at \(c\) when \(I=0\), only use values
+off the endpoint. Match \(P=F+\kappa p_4\) through \(d\)
+and now put \(y=BP-\Omega\). Its true lower fit is
+\(L_P=x-c+(\kappa-1)L\), with
+\((\kappa-1)\eta d=\kappa L_P(d)\), \(\kappa\ne0,1\).
+The three off-endpoint heads and the first endpoint
+refund \(Ky=0\). No earlier first mismatch can repeat
+\(b,c,d\): use the same weighted-fourth lower and higher
+reads at those off-endpoint sites, including the signed
+\(Bx(x-d)p_4\) read when \(I=0\) at \(c\).
+
+If the second endpoint were compatible, the matched
+\(B(x-d)p_4,xy\) would kill both endpoint coefficients.
+It is therefore the first mismatch, with zero diagonal.
+The two lower reads force \(JP(1)=L_P(1)=0\), giving
+\(L_P=\ell(x-1)\) and
+\(\kappa=-(5b-2)D/(3A)\), where \(A\ne0\).
+The affine lower match at \(d\) has nonzero constant
+\(\kappa\ell\), so its slope
+\(-(\kappa+1/4)(4/5+L'(\kappa-1))\) is nonzero and
+\(k_0=[P]_4\ne0\). The genuine zero read of \(xy\)
+on the two endpoint rows gives \(\Omega,E\) independence
+as before: \(12A\,J[xP](1)\) is the positive real
+quartic from the off-endpoint guard divided by 30.
+
+Now \(z=N'y,v=(x-1)y\) match through that second endpoint,
+and \(b,c,d\) and the independent pair refund both.
+Use the double advance with \(\lambda=1\).
+Let \(T=12AP=12AF-4(5b-2)Dp_4\).
+A failing old off-endpoint repeat of \(z,v\) has
+independent base/head reads; the paid \(z,xz\) reads
+force \(J^2P=J^3P=0\) as before. Its clock must also
+be a proper Lobatto root by the no-clean forward
+identity. This time the \(b\)-resultant of
+\(60J^2T/x^3,\ 840J^3T/x^4\) has degree 19 in \(x\)
+and is coprime to \(D_L\), excluding the repeat.
+
+Both matches at a new fifth would give \(y=z=0\)
+there, a second root of the lower affine match besides
+\(d\). Thus the first failure is at \(g\), and the first
+double-advance identity gives \(z_g=0\), and hence
+\(N'(xy)_g=N'v_g+z_g=0\). Now write
+\(U=JP,V=J[xP]\). The minor \(QU-L_PV\) has the
+same degree bound and seven roots counted with
+multiplicity as in the earlier subcell. Here it is
+nonzero by the exact scalar check: otherwise
+\(JT/[x^2(x-1)]\) would divide \(J[xT]/x^2\).
+The two pseudo-remainder coefficients have gcd
+\(b^2(b^3-14b^2+8b-1)\) up to a constant, forbidden
+by \(b\ne0\) and \([T]_4=-5(b^3-14b^2+8b-1)\ne0\).
+The divisor stays quadratic under this guard.
+
+Thus \(z\) must fail by the sixth debut. The mixed
+sextic \((x-1)(x-g)y\) is zero strictly before that
+failure: it vanishes at \(1,g\), and a matched \(z\)
+on \(b,c,d\) preserves the old \(y\) match since
+\(U(r)=P(r)L_P(r)\) and \(L_P(r)\ne0\) at those old reads. Reflected zero and all
+unweighted off-endpoint rows are silent. The second
+identity restricts failure to 1 or \(g\). But \(z\)
+always vanishes at 1, and a repeat of \(g\) is
+excluded by the same proper-root resultant.
+
 ## Exact replays
 
 For the shared and pure arithmetic, run:
@@ -1066,6 +1244,12 @@ The resonant live-head third uses only the elementary
 fixed-clock integrations and a quadratic sign test:
 
     python3 -B live_third.py resonant
+
+The first/second placement cuts use the same double advance and
+small exact nested-integral resultants:
+
+    python3 -B live_third.py early-second
+    python3 -B live_third.py second-between
 
 The repeat-ab and repeat-g checks use complete, integral
 degree-six clock quotients at prime 103, not samples of

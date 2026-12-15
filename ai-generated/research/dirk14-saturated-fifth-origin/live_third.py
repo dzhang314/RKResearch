@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact arithmetic for the live-head third endpoint cuts."""
+"""Exact arithmetic for the live-head third and early endpoint cuts."""
 import sys
 import sympy as s
 from sympy.polys.agca.extensions import FiniteExtension as Extension
@@ -298,8 +298,57 @@ def resonant():
     assert s.discriminant(A, x) == -56
 
 
+def nested_bank(p, x):
+    """Cleared anchored second and third ideal primitives of a quartic."""
+    J = lambda f: s.integrate(s.expand(f), x)
+    J2 = J(J(p))
+    return s.cancel(60*J2/x**3), s.cancel(840*J(J2)/x**4)
+
+
+def early_pair_polys():
+    b, x = s.symbols("b x")
+    D, A = b*b-4*b+1, 5*b**3-6*b*b+4*b-1
+    p3 = x*(x-1)*(x-b)
+    dp4 = p3*(D*x+b*(b+1))
+    J = lambda p: s.integrate(s.expand(p), x)
+    return b, x, D, A, J(p3), dp4, J
+
+
+def early_second():
+    b, x, _, A, F, dp4, J = early_pair_polys()
+    assert s.cancel(J(dp4).subs(x, 1)/F.subs(x, 1)-3*A/(5*(2*b-1))) == 0
+    assert s.cancel(J(x*dp4).subs(x, 1)-(2*b-1)*(2*b*b-2*b+1)/30) == 0
+    P2, P3 = (s.Poly(P, x, b, domain=s.ZZ) for P in nested_bank(dp4, x))
+    res = s.resultant(P2.as_expr(), P3.as_expr(), x)
+    A11, res11 = (s.Poly(P, b, modulus=11) for P in (A, res))
+    assert A11.is_irreducible
+    assert res11.rem(A11) == s.Poly(-4*b*b-4*b-3, b, modulus=11)
+    assert s.gcd(A11, res11).degree() == 0
+
+
+def second_between():
+    b, x, D, A, F, dp4, J = early_pair_polys()
+    C = b**3-14*b*b+8*b-1
+    c = -b*(b+1)/D
+    L1 = s.cancel(J(dp4).subs(x, 1)/(D*F.subs(x, 1)))
+    assert s.cancel(1+(c-1)/L1+(5*b-2)*D/(3*A)) == 0
+    T = s.expand(12*A*F-4*(5*b-2)*dp4)
+    assert T.coeff(x, 4) == s.expand(-5*C)
+    U, V = J(T), J(x*T)
+    assert s.expand(U.subs(x, 1)) == 0
+    assert s.expand(30*V.subs(x, 1)-(25*b**4-19*b**3+10*b*b-5*b+1)) == 0
+    R = s.Poly(s.prem(s.cancel(V/x**2), s.cancel(U/(x*x*(x-1))), x), x)
+    assert R.degree() == 1
+    assert s.Poly(s.gcd(R.nth(0), R.nth(1)), b).monic() == s.Poly(b*b*C, b).monic()
+    P2, P3 = (s.Poly(P, x, b, domain=s.ZZ) for P in nested_bank(T, x))
+    res = s.Poly(s.resultant(P2.as_expr(), P3.as_expr(), b), x)
+    assert res.degree() == 19 and s.gcd(res, lobatto(x)).degree() == 0
+
+
 if __name__=='__main__':
     branch=sys.argv[1]
     {'repeat-ab':repeat_ab, 'repeat-d':repeat_d, 'repeat-g':repeat_g,
-     'generic':generic, 'singular':singular, 'resonant':resonant}[branch]()
-    print('Live-head third closure:',branch,'PASS')
+     'generic':generic, 'singular':singular, 'resonant':resonant,
+     'early-second':early_second, 'second-between':second_between}[branch]()
+    label = 'Origin endpoint arithmetic:' if branch in {'early-second', 'second-between'} else 'Live-head third closure:'
+    print(label,branch,'PASS')

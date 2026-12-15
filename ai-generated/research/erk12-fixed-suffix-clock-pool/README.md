@@ -89,5 +89,93 @@ But living row 15 is off-\(t\), hence truly clean, and
 \(D_5((1+a)/2)=(51-112a)/200\ne0\). This excludes five proper
 clean labels for this fixed suffix at \(f_4=3\).
 
+## The two repeated rows have different paid defect budgets
+
+Put \(\gamma=1-t\), \(k=\ell_2=b^{\mathsf T}\!(I-C)A-b^{\mathsf T}\!(I-C)^2/2\), and \(u=kA\),
+where \(b\) is the column of ordinary weights. At physical rows 17 and 18 their coordinates are
+\(k=(0,-\gamma^2/2)\) and \(u=(-\gamma^3/4,0)\):
+both weights are 1, \(A_{18,17}=\gamma/2\), and the terminal is at
+one. Thus \(k,u\) span \(K\), and \(k\) annihilates \(E_9\).
+
+The grade-nine column \(AR\) is zero on the prefix and has coordinates at 17 and 18 \((-A_{17,14}/2,0)\), with \(A_{17,14}=(9-15a)/32\ne0\).
+Consequently \(u(AR)\ne0\). Since \(Bd\in K\) and the genuine
+product \(d\odot AR\) costs \(2+9=11\), \(Bd\) is a multiple of
+\(k\). **Row 17 is quadratically clean.** If at least two dirty
+labels occur, \(f_3=2\) makes \(F_3=\langle d,Cd\rangle\), so it
+is also cubic-clean.
+
+Every same-clock row in \(W\) belongs to \(K\), its maximal
+invariant part. For \(z\in E_2\), \(u\odot z^{\mathsf T}\) is
+such a row, by \(E_2\odot E_6\subseteq E_8\). Likewise
+\(k\odot z^{\mathsf T}\in K\) for \(z\in E_3\), using \(kE_9=0\).
+Their separate late pivots then give
+\(u\odot d^{\mathsf T}=0\) and
+\(k\odot z^{\mathsf T}=z_{18}k\) for \(z\in E_3\).
+The zero sum and nonzero late pivot of \(u\) require an earlier
+clean peer at \(t\).
+
+If \(d_{18}\ne0\), the earlier nonzero coordinates of \(k\) are exactly
+the living dirty peers at \(t\), all matching the true cubic
+profile of 18. Their ordinary weights sum to \(-1\), since
+\(Bd=(d_{18}/k_{18})k\) and \(b_{18}=1\).
+They are disjoint from the nonempty earlier support of \(u\).
+In particular, overlap of the two earlier supports, or just one
+earlier **physical** peer, forces \(Bd=0\): all living rows are
+quadratically clean, but zero-weight rows need not be. No earlier
+coordinate was discarded in the \(K\) reconstruction: 17 and 18
+are independent pivots, so the earlier coordinates are free within \(K^\perp\).
+Merely one earlier *living* peer does not suffice: the required
+clean peer could have zero weight. The local profile reads
+\((s,v,s,v)\) at two earlier peers and rows 17,18 with weights
+\((0,-1,1,1)\) are consistent with the two separate copy equations
+and the signed square for \(d=(0,1,0,1)\). This is only a local
+pairing example, not a tableau.
+
+This argument does not also force \(d_{18}=0\):
+\((A^2R)_{18}=(\gamma/2)(AR)_{17}\ne0\), giving
+\(b(d\odot A^2R)=d_{18}(A^2R)_{18}\), but this single further
+test costs \(2+10=12\), outside ordinary order twelve. Every
+paid product \(b(d\odot h)\), \(h\in E_9\), already vanishes on
+the surviving \(k\)-line.
+
+## The genuine grade-five lift restricts the dirty clock count
+
+Call a clock dirty if some physical row there has \(d_i\ne0\);
+zero-weight rows count. Write \(S=\{i:d_i=0\}\), the clean
+physical rows. In a one-gain step \(F_5=F_4+CF_4\), if an
+actual \(F_5\) column is nonzero at two distinct clean clocks,
+the restriction \(F_5|_S\) has rank at least two. Otherwise
+\(F_4|_S=F_5|_S\) would be one clock-invariant line, which can
+be supported at only one clock.
+
+For the fixed real suffix at \(f_4=4\), the one-gain equality
+follows from the invariant-intermediate debit and \(f_5=5\).
+Use \(v=Q-p(c)\in F_5\). The six paid clock moments on \(Q\)
+pin its model \(p\) by the nonsingular degree-five Hilbert matrix;
+the replay checks these moments. Living unit row 14 is clean by
+\(BF_3\subseteq K\) and \(1\ne t\); row 17 is clean by the
+paid pairing of \(d\) with \(AR\). The two coordinates of this defect are \(-\lambda,-p(t)\),
+where the exact replay gives
+\(t=1-a/3\) and \(p(t)=-(357+749a)/1080\ne0\) for both real
+roots \(0<a<1\). Thus the kernel of restriction from \(F_5\)
+to clean rows has rank at most three.
+
+The genuine product \(d\odot E_3\) belongs to that kernel.
+It contains \(dP_3(c)\), so the number \(m\) of dirty labels
+is at most three by Vandermonde. If \(m\ge2\), the actual
+\(f_3=2\) gives \(F_3=dP_1(c)\). Hence
+\[
+ d\odot E_3=dP_3(c)+d^{\odot2}P_1(c),\qquad
+ \dim(d\odot E_3)=m+\min(2,\nu),
+\]
+where \(\nu\) counts dirty labels with nonconstant \(d_i\)
+among their dirty physical rows. Indeed \(dP_3(c)\) already
+contains the separate \(m\) localized \(d\)-lines. Modulo
+these, \(d^{\odot2}\) contributes exactly at the \(\nu\)
+nonuniform labels, and its two marks evaluate \(P_1\) there.
+Thus at three dirty labels all are uniform, and at two dirty
+labels at most one is nonuniform. These trace arguments are
+field algebra under their hypotheses; the application is only
+to the fixed real suffix.
 Run the fixture and the numerical premises with `python3 -B replay.py`
 from this directory. The written argument is not a Lean certificate.

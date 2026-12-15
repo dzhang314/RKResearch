@@ -284,3 +284,17 @@ assert had(b8,R) == [0,0,Q(23,960),0,0,0,0,Q(-23,960)]
 x=(1+a)/2
 assert sum(c*x**i for i,c in enumerate(D5)) == (51-112*a)/200!=0
 print("Exact fixed suffix: rank-five L5 restriction, rank-two K restriction, and mixed-pairing data.")
+
+# The added raw-clock read: original rows 17 and 18.
+assert b8[5:7] == [1,1]
+gamma = 1-c8[5]
+AR = mv(A8,R)
+assert A8[5][2] == (9-15*a)/32 != 0
+assert AR[5:7] == [-A8[5][2]/2,0]
+assert A8[6][5] == gamma/2 and all(A8[6][i]==0 for i in range(5))
+assert mv(A8,AR)[6] == gamma*AR[5]/2 != 0
+
+# The grade-five lift has a nonzero read at the repeated clock.
+t=c8[5]
+assert t == 1-a/3 != 1
+assert sum(q*t**j for j,q in enumerate(p)) == -(357+749*a)/1080 != 0

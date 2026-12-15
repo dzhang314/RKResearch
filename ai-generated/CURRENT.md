@@ -37,7 +37,7 @@ The [complementary-old-clock exclusion](upper-bounds/real-algebraic/SDIRK16-COMP
 
 For strict SDIRK10, the [affine second-clock-one proof](upper-bounds/real-algebraic/SDIRK16-AFFINE-SECOND-ONE.md) excludes that generic zero-mask orientation. Labels \(a,b\) are separate. The [old-terminal off-mask proof](upper-bounds/real-algebraic/SDIRK16-OLD-TERMINAL-OFF-MASK.md) excludes exactly one mask off both endpoints when the terminal is old, for either old family and either penultimate type. No unrestricted bound changes.
 
-The [receiver-tail model and cubic proof](research/DIRK14-ROW12-MODEL-PLANE-AND-TERMINAL.md) uses one advancing model plane for three DIRK14 reductions. Its unmeasured row-19 case requires at least six earlier taps with affine barycentric coefficients, but remains open.
+The [receiver-tail model and cubic proof](research/DIRK14-ROW12-MODEL-PLANE-AND-TERMINAL.md) uses one advancing model plane for three DIRK14 reductions. Its unmeasured row-19 case requires at least six earlier taps with affine barycentric coefficients. A [paid fourth-profile Gram](research/DIRK14-ROW12-ISOLATED-CUBIC-CLOCK-BAND.md) rules out rank four in the isolated cubic subcase with seven distinct measured clocks; rank three, with one fourth profile, remains open.
 
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior

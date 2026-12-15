@@ -2400,11 +2400,12 @@ It is not an unrestricted SDIRK10 stage bound or a Lean theorem.
 The [exact replay](sdirk16-weak-mean-both-last.py) uses the same terminal provider.
 
 The [dependent-defect companion](SDIRK16-WEAK-MEAN-DEPENDENT.md)
-covers a separate branch. A single source generates its paid
-contractions. The [early-placement proof](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-among-the-first-three-live-rows)
-excludes either missing label in the first three live slots.
-The both-missing-last proof excludes all four positions of clock one
-in the early four. These are scoped results, not an unrestricted bound.
+excludes the sparse actual-proportional branch by the
+[early-placement proof](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-among-the-first-three-live-rows),
+the [fourth-live proof](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live),
+and the both-missing-last proof. This retains the fixed head,
+causal chronology and nondegenerate pooled chart; it is not an
+unrestricted bound.
 
 The [nonproportional companion](SDIRK16-WEAK-MEAN-NONPROPORTIONAL.md)
 excludes the distinct sparse dependent-mean branch in which the actual

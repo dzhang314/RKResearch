@@ -3,10 +3,10 @@
 We use the fixed head, normalized moments and numbered equations of the
 [three-port proof](sdirk16-ap-spacing.md). Here the actual length-three
 defects differ by a multiple of the first defect; this is more specific
-than dependence of their means. The missing donor labels cannot
-occupy the first three live slots. When both come last, all four
-possible early positions of clock one are excluded. These are
-fixed-head exclusions, not an unrestricted stage bound.
+than dependence of their means. In the sparse proportional
+chart, neither missing donor label can occupy the first four
+live slots, and they cannot both come last. This excludes the
+entire specified fixed-head chart, not an unrestricted stage count.
 
 ### When the dependent length-three defects differ by the first defect
 
@@ -530,6 +530,347 @@ clocks; the counts are cover boxes, not exact solution counts.
 The third-slot partition \(T=d,\ T=1,\ T\) fresh is exhaustive
 because \(c\) is already third. No other late placement is
 settled by this early-placement argument.
+
+## No missing label can be fourth live
+
+Keep the same sparse proportional chart. If a missing label \(c\)
+is fourth, the other missing label \(d\) must be fifth or sixth
+by the first-three exclusion. Write the live chronology as
+\((y,z,u,c,\tau,T)\). The endpoint pair \((\tau,T)\) is either
+\((d,1),(1,d)\), or \((d,e),(e,d)\) for a genuinely fresh label
+\(e\). In the latter case \(1\) occurs at one of \(y,z,u\).
+We use one early system and two third-row residuals for all these
+possibilities.
+
+### One model from the two endpoints
+
+Use the [old-null lift](#old-null-lifts-and-terminal-models) and
+the same \(\mathbf p,\mathbf r,\mathbf Z,f,\beta,s,\eta\) as above.
+Write \(R=R_T,\ P=R_\tau,\ V=V_T,\ r=\widehat R,\ \Lambda=L_R\).
+The models of the two normalized endpoint means are \(R\)
+and \(P+kV\). Their zero reads at \(c\) imply
+\(R(c)\widehat{(P+kV)}(y)-r(y)(P+kV)(c)=0\).
+Indeed, for either model \(K\), its read at \(c\) is
+\(p_c K(c)/JQ(c)+\widehat K(y)Z_c\), and the pair
+\((p_c,Z_c)\) cannot vanish by the old-null basis.
+Thus \(kA_1=A_2\), where
+\[
+ \begin{split}
+ A_1&=R(c)\widehat V(y)-V(c)r(y),\\
+ A_2&=P(c)r(y)-R(c)\widehat P(y),\\
+ A_3&=V(c)\widehat P(y)-P(c)\widehat V(y).
+ \end{split}
+\]
+The common numerator \(A_1P+A_2V+A_3R\) represents
+a combination of the two late means, even if either
+terminal response vanishes. Normalize it to a model \(U\):
+- For fixed endpoints, the replay separates \(R(c)\).
+  Dividing by it amounts to using
+  \(U=\widehat V_0(y)P_0-\widehat P_0(y)V_0\), where
+  \(P_0=P-P(c)R/R(c),\ V_0=V-V(c)R/R(c)\).
+- For fresh endpoints, let \(E\) be the polynomial variable
+  for \(e\). The numerator vanishes at \(E=d\), where \(P=R\).
+  Divide by the exact polynomial factor \(E-d\), also nonzero
+  on an admissible frame. The coefficients of \(U\) then have
+  \(E\)-degree at most two if \(T=E\), at most one if \(\tau=E\).
+
+In either form \(U(c)=\widehat U(y)=0\), so the representative
+of \(U\) is \(\mathbf F(U)\) without any line correction.
+Also \(\widehat U(X;y)\) is alternating in \(X,y\) and of
+degree at most two in each. Hence
+\[
+ L_U(X)=\ell(y)(X-c),\qquad
+ \frac{\widehat U(z;y)}{z-y}=W_0+W_1(y+z)+W_2yz.
+\]
+Here \(\ell\) has degree at most two in \(y\), and \(W_i\)
+are independent of \(y,z\). The polynomial quotient is valid
+also for evaluating an interval that intersects \(z=y\).
+
+### The shared early system and the fixed endpoints
+
+Put \(s=z-y,\ \theta=s\eta\). The first-two transport and terminal
+equations above still apply because \(y,z\) are nonmissing.
+The zero second row of \(\mathbf F(U)\), divided by
+\(Q(z)s\), supplies a third equation. Thus
+\[
+ \begin{array}{ll}
+ F_0+\eta F_1=0,& F_0=f_1+f_2(y+z),\
+       F_1=\beta(z)-y+(z-y-2)f(y),\\
+ R_0+\eta R_1=0,& R_0=r_1+r_2(y+z),\
+       R_1=\Lambda(z)+(z-y-2)r(y),\\
+ U_0+\eta U_1=0,& U_0=W_0+W_1(y+z)+W_2yz,\
+       U_1=\ell(y)(z-c).
+ \end{array}
+\]
+Here \(R_i\) on the left are scalar entries, not terminal models.
+With \(\theta\) independent, the system is linear in
+\((s,\eta,\theta)\), with matrix and right side
+\[
+ \begin{pmatrix}
+ f_2&\beta(y)-y-2f(y)&\beta'+f(y)\\
+ r_2&\Lambda(y)-2r(y)&\Lambda'+r(y)\\
+ \widehat U_2&(y-c)\ell&\ell
+ \end{pmatrix},\qquad
+ -\begin{pmatrix} f'(y)\\ r'(y)\\ \partial_X\widehat U(y;y)\end{pmatrix}.
+\]
+The last derivative is in \(X\) before setting \(X=y\).
+If \(D\) is the determinant and \(N_s,N_\eta,N_\theta\) are
+the Cramer numerators, \(D N_\theta-N_sN_\eta=0\) follows
+even at \(D=0\), by the adjugate and \(\theta=s\eta\).
+
+At fixed endpoints this polynomial has degree at most seven
+in \(y\). In the fixed normalization,
+\(\widehat U(X;y)=a(y)b(X)-b(y)a(X)\) for quadratic \(a,b\).
+Thus \(\deg\widehat U_2\le1\) and
+\(\deg\partial_X\widehat U(y;y)\le2\), by cancellation of
+the respective leading terms. Name the matrix columns
+\(C_0,C_1,C_2\) and the right side \(B_{\rm rhs}\).
+In the first two rows \(C_0\) is constant,
+\(C'_1=C_1+2C_2\) is affine, and \(C_2\) is quadratic
+with leading coefficient \(C_0\). The third entries of
+\(C_0,C'_1,C_2\) have degrees at most \(1,3,2\).
+Expanding in the third row gives \(\deg D\le4\), since
+the top minor of \(C_0,C_2\) has degree at most one.
+For \(N_\eta\), replace the columns by
+\(C_0,B'=B_{\rm rhs}+2y C_0,C_2-y^2C_0+yB'\).
+Their top two rows are constant and the last column's
+third entry is \(\ell+[X^0]\widehat U\), using
+\(\widehat U(y;y)=0\). Thus \(\deg N_\eta\le2\), and
+\(N_\theta=\det(C_0,C'_1,B')+2N_\eta\) has degree at most
+three. For \(N_s=\det(B_{\rm rhs},C'_1,C_2)\) the top
+minor of \(B_{\rm rhs},C_2\) has degree at most two since
+their leading coefficients are proportional. This gives
+\(\deg N_s\le5\) and proves the claimed projection degree.
+The replay separates its leading coefficient, recovers
+\(z,\eta,\theta\) using the separated determinant, and completes
+\(u\) from \(y,z,c,d,1\). The third-row tests below reject
+all 60 fixed-endpoint cover boxes.
+
+### The shared third-row tests
+
+The first four weighted moments of \(\mathbf r\) vanish
+by the \(S\)-row of the paid subsystem. For a live clock
+\(x\), let \(D_x=\mathcal M(B_6/(X-x))=q_x B'_6(x)\).
+These cardinal numerators are nonzero on the signed pooled
+chart. The values \(D_x r_x\) therefore interpolate to an
+affine polynomial \(\pi\): the coefficient of \(X^5\) in the
+remainder of \(X^j\pi\) modulo \(B_6\) equals
+\(\sum_x q_x r_x x^j\). Begin with the degree-five interpolant
+and apply \(j=0,1,2,3\) successively to remove degrees
+\(5,4,3,2\). The two values at \(y,z\) determine \(\pi(u)\),
+since \((\mathbf r)_y=Q(y)-JQ(y)\) and
+\((\mathbf r)_z=(1+\theta)Q(z)-JQ(z)\).
+Consequently \(p_u=JQ(u)+\pi(u)/D_u\).
+
+Set \(\delta=(p_u-Q(u))/Q(u)\) and \(G_0=1+(1+\eta)f(y)\).
+The two necessary zeros are
+\[
+ \begin{split}
+ g_U&=\widehat U(u)+\delta L_U(u),\\
+ H&=-1-(1+\eta)f(u)+
+           \delta[\,u-y-2-(1+\eta)(\beta(u)-y)\,],\\
+ g_R&=G_0[\,r(u)+\delta\Lambda(u)\,]+r(y)H .
+ \end{split}
+\]
+The first comes from \(\mathbf F(U)\) on row three.
+For the other, put \(j=S_{32}Q(z)\), \(p_*=p_u-Q(u)\).
+The third-row causal identities are
+\[
+ (SX\mathbf t)_u=uQ(u)+yp_*+s j,\qquad
+ (S\mathbf p)_u=Q(u)+2p_*+\theta j.
+\]
+Eliminate \(j\) using the paid transport
+\(SX\mathbf t=\mathbf F(J(XQ))+f(y)\mathbf Z\).
+The commutator gives \(G_0 Z_u=Q(u)H\).
+Multiply the zero third read of the terminal mean by
+\(G_0/Q(u)\) to obtain \(g_R=0\). This uses no division by
+\(G_0\), \(p_c\), or \(Z_c\). It remains valid for the fresh
+endpoints even if \(R(c)=0\). No physical tap is fitted.
+
+### Fresh endpoint with clock \(1\) first or second
+
+For \(y=1\) the first Cramer row is constant in \(E\).
+The second and third have degrees at most two each for a
+fresh terminal, or zero and one for a fresh penultimate.
+The compatibility equation thus has degree at most eight
+or two, respectively. On the balanced old pair
+\(Q=X^2-4X+2\), one has \(f=-1/4\), \(\beta=3X/4-1/4\);
+the first row then forces \(\eta=0\) because \(z\ne1\).
+The Cramer numerator for \(\eta\) alone has degree at most
+four or one, respectively. The replay separates each recovered
+Cramer divisor.
+
+For \(z=1\), the same balanced first row gives \(\eta=0\).
+Otherwise the affine \(F_0\) and cubic \(F_1\), now in \(y\),
+have no common root: evaluate \(F_1\) at the root of \(F_0\).
+Eliminate \(\eta\) using
+\[
+ J_1\coloneqq F_1R_0-F_0R_1,\qquad
+ J_2\coloneqq F_1U_0-F_0U_1 .
+\]
+For the balanced pair use the rows \(R_0,U_0\) directly.
+In the unbalanced case \(J_1\) has \(y\)-degree at most two
+and \(J_2\) degree at most four. For \(J_1\), the factor
+\(F_0 r(y)-R_0 f(y)\) multiplying \(z-y-2\) is affine in \(y\)
+at fixed \(z\); the other terms have degree at most two.
+For \(J_2\) use the affine \(U_0\) and quadratic \(U_1\).
+If \(T=d\), the first projection is independent of \(E\). For a fresh terminal, take the quadratic resultant
+of the two rows in \(E\); the two \(E\)-degrees are at most
+two. Its \(y\)-degree is at most 12 (balanced: four).
+The replay covers the projected roots and lifts the compatible
+endpoint clocks with a separated leading coefficient.
+
+In both cases complete \(u\) by the same scalar cardinal
+formula on the five known clocks. The replay separates the
+required denominators and all clock differences. There are 34
+first-live and 44 second-live cuts.
+
+### Fresh endpoint with clock \(1\) third: balanced pair
+
+Put \(m_j\coloneqq\mathcal M(X^j(X-1)Q)\), and let
+\(h=y+z,\ v=yz\). Scalar precision gives
+\[
+ m_3-(h+E)m_2+(v+Eh)m_1-Ev m_0=0 .
+\]
+The first row of the shared early system factors as
+\((2z-3y+1)\eta=0\).
+
+If \(\eta=0\), the terminal row gives \(r_2h=-r_1\).
+Let \(b=m_1-E m_0\). The scalar equation gives
+\(bv=(h+E)m_2-Eh m_1-m_3\).
+Multiply \(W_0+W_1h+W_2v=0\) by \(r_2b\) and
+use these identities to eliminate \(h,v\), without dividing
+by either factor. At every covered root both factors separate.
+The replay uses both orders of the real roots of
+\(X^2-hX+v\), with separated discriminant on the retained cases.
+
+If \(z=(3y-1)/2\), first determine \(E\) rationally in \(y\)
+from the scalar equation. Substitute it in the last two early
+rows, clearing the clock denominator with the common powers
+given by their \(E\)-degrees. The two-by-two determinant
+eliminates \(\eta\). At every covered \(y\) the replay
+separates the scalar divisor and uses a nonzero coefficient
+of \(\eta\) to recover it. These two branches give 20 and 26
+strict third-row cuts, respectively.
+
+### Fresh endpoint with clock \(1\) third: unbalanced pairs
+
+Keep the same \(m_j\). Solve the scalar equation for the
+second clock:
+\[
+ B\coloneqq m_2-m_1(y+E)+m_0yE,\qquad
+ A\coloneqq m_3-m_2(y+E)+m_1yE,\qquad
+ z=A/B .
+\]
+The denominator is the nonzero cardinal numerator of \(z\).
+Multiply the entries of the three early rows by \(B\) after
+substitution and denote them by a bar. Use
+\[
+ P_1\coloneqq\bar F_0\bar R_1-\bar R_0\bar F_1,\qquad
+ P_2\coloneqq\bar F_0\bar U_1-\bar U_0\bar F_1 .
+\]
+Here \(P_1,P_2\) have \(E\)-degrees \(m,n\) bounded by \(4,4\)
+for a fresh terminal and \(2,3\) for a fresh penultimate.
+The respective \(y\)-degrees are at most four and six. In
+fact, put \(\Delta=f_1r_2-r_1 f_2\),
+\(\Xi=f_2r_0-r_2f_0\), and \(\chi=f_1r_0-r_1f_0\).
+Before clearing \(B\),
+\[
+ F_0r(y)-R_0f(y)=\chi+\Xi(y+z)-\Delta yz .
+\]
+It follows by expanding the other terms in the first minor
+that, as a polynomial in \(y\) with \(z\) independent, its
+\(y^2\)-coefficient is \(r_2-\Xi+\Delta z\), with no higher
+terms. Its degree in \(z\) is at most two. After substituting
+\((A,B)\), this gives the degree-four bound. In the second
+minor, \(\bar F_0,\bar F_1,\bar U_0,\bar U_1\) have
+\(y\)-degrees at most \(2,4,2,3\), respectively, giving
+the degree-six bound.
+
+**Loss of two degrees at infinity.** Write
+\(a=m_1E-m_2,\ b=m_0E-m_1\), the coefficients of \(y\)
+in \(A,B\). The leading \(y^4\)-coefficient of \(P_1\)
+is \(b[(r_2-\Xi)b+\Delta a]\). The replay checks that its
+\(E\)-degree is \(m\), and that \(E_\infty=m_1/m_0\) is a
+simple root (separating \(m_0,\Delta(E_\infty),a(E_\infty)\)).
+Work with \(t=1/y\). The simple root lifts in real formal
+power series to \(E=E_\infty+O(t)\). Along this lift
+\(B=O(1)\), \(A=a(E_\infty)y+O(1)\), and
+\[
+ P_1=[A-(y+2)B]\,[\chi B+\Xi(yB+A)-\Delta yA]+O(y^2).
+\]
+The second bracket has nonzero leading term of degree two,
+so \(P_1=0\) gives \(A-(y+2)B=O(1)\). Along this lift
+\(\bar F_0=O(y)\), \(\bar F_1=O(y^2)\),
+\(\bar U_0=O(y^2)\), and \(\bar U_1=O(y^3)\), hence
+\(P_2=O(y^4)\). The simple linear factor of \(t^4P_1\)
+therefore gives a factor \(t^2\) in its resultant with
+\(t^6P_2\). By homogeneity the unsaturated resultant has
+degree at most \(4n+6m-2\).
+
+**Two scalar-pole fibers.** The pairs \(A=B=0\) solve
+two linear equations in \(y+E,yE\). Their coordinates are
+the distinct roots of the same monic quadratic \(K_{\rm pole}\);
+the replay separates its discriminant and both slopes of
+\(B\) in \(E\). On an exact pole fiber \(y=y_0\), divide
+both minors by \((E-E_0)^2\), using the known slopes of
+\(A,B\). The replay separates the first quotient's leading
+coefficient and its value at \(E_0\), and the resultant
+of the two quotients. Thus no endpoint other than \(E_0\)
+in that fiber can satisfy both original equations;
+\(E_0\) itself fails the cardinal guard.
+
+For the exact factor in the projection, put
+\(\epsilon=y-y_0,\ \delta=E-E_0\). Both minors lie in
+\((\epsilon,\delta)^2\). The first minor modulo \(\epsilon\)
+has a double root at \(\delta=0\) and a residual factor
+coprime to \(\delta\). The coprime factorization lifts over
+real formal power series (by solving the coefficient equations
+successively). Its monic quadratic factor is
+\(\delta^2+\alpha\delta+\beta\), with \(\alpha\) divisible
+by \(\epsilon\); since the other factor is a unit at
+\((0,0)\) and \(P_1(y, E_0)\) is divisible by \(\epsilon^2\),
+\(\beta\) is divisible by \(\epsilon^2\). Replace
+\(\delta\) by \(\epsilon D\) in that quadratic and \(P_2\).
+Each acquires a factor \(\epsilon^2\).
+For the monic quadratic factor \(F\), scaling the variable
+multiplies \(\operatorname{Res}(F,P_2)\) by
+\(\epsilon^{2n}\), whereas the two scalar factors just
+found contribute \(\epsilon^{2n+4}\). Their quotient
+gives an \(\epsilon^4\) factor of the original resultant.
+Doing this at the two distinct fibers yields \(K_{\rm pole}^4\). After removing
+it, the degree bound is \(4n+6m-10\), namely 30 or 14.
+
+The replay computes the saturated polynomial at that many
+plus one distinct sample arguments, using the proved degree
+bound to interpolate it exactly by outward intervals. It
+covers every real projected root, lifts the common roots of
+the two minors, and uses a separated coefficient to recover
+\(\eta\). The full lift tests all three equations, not just
+the two minors. Of 132 projected boxes, 108 pass this
+necessary lifting stage, and all 108 fail a third-row cut.
+
+### Reproduce the fourth-live exclusion
+
+From the repository root, run the single
+[exact replay](sdirk16-weak-mean-dependent-fourth-old.py)
+with Python assertions enabled:
+
+```sh
+python3 -B ai-generated/upper-bounds/real-algebraic/sdirk16-weak-mean-dependent-fourth-old.py
+```
+
+It uses the [existing sealed head](sdirk16-triple-port.py)
+and one verified tightening of the designated root, without
+duplicating any input. Outward Bernstein covers and interval
+lifts give 60 fixed-endpoint cuts, 34 and 44 with clock \(1\)
+first and second, and 46 and 108 with clock \(1\) third
+for balanced and unbalanced old pairs. All 292 tests
+separate, with a smallest bound of at least \(1/128\)
+in the respective normalizations. These are checked boxes,
+not counts of genuine solutions. The two missing labels
+are now both forced to lie in slots five and six; the
+following argument excludes that last placement.
 
 ## Both missing labels last, first live clock 1
 
@@ -1124,5 +1465,9 @@ and the [remaining-placements replay](sdirk16-weak-mean-dependent-early-ap.py)
 with Python assertions enabled. The latter loads the balanced-line and
 early-one calculations in sequence, and verifies the sealed head only
 once. The subsequent tight enclosure uses the same designated root.
-These runs establish the stated fixed-head subcase, not an unrestricted
+These runs exclude the last possible placement of the two missing
+labels: the earlier arguments exclude each of the first four slots,
+and if both come last then clock \(1\) must occupy one of the first
+four. Thus the sparse actual-proportional weak-mean chart is
+excluded under its fixed-head hypotheses. This is not an unrestricted
 sixteen-stage exclusion or Lean theorem.

@@ -338,6 +338,11 @@ For \(k=3\), \(M=-CE^3t/288\); for \(k=4\),
 Both require \(t=0\), which forbids the remaining consecutive
 zeros. This proves (1).
 
+The [Lean proof for the six-input case](../lean/RKCert/ReviewedNative/Chronological/DIRKDependentAffineSix.lean)
+checks the dependent affine split and both literal minors. It takes
+the compressed-row equations, the zero-pattern exclusions and
+singularity of the displayed minor as hypotheses.
+
 ## Count
 
 With strict growth, (1) gives \(f_7-f_2\ge7\). For a cutoff

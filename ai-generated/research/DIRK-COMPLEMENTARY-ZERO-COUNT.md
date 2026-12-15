@@ -355,3 +355,42 @@ But their supports meet only at \(i\), so the numerical value is
 at \(Z=3\) without taking a product of reverse rows. The only
 remaining anchor is the physical terminal, and its clock one
 must occur at the additional explicit stage.
+
+### An endpoint block pays the same critical pair
+
+In the critical case \(p=2h+\ell+1\), \(h>\ell\ge1\), orient
+the larger-grade vector as the suffix vector. The argument above
+shows that any surviving shared stage must be explicit at oriented
+clock \(x=1\). If all such stages lie in the final contiguous
+clock-one block, the suffix vector is supported entirely at
+\(y=1-x=0\). Its pairing against each opposite canonical clock
+power \(y^k\), \(1\le k\le h+1\), therefore vanishes. These tests
+are paid since \(h+k\le p-1\). On the scalar model \(u(1-y)\),
+they form an invertible shifted Hilbert matrix, so the suffix model
+is zero. The same common-cut bound thus holds at the critical pair
+without a hypothesis on the endpoint weight.
+
+In particular, an explicit first row, with all explicit clock-zero
+stages in the initial contiguous clock-zero block, pays the critical
+pair in both orientations. The original first zero row is the
+forward anchor. In reverse chronology that same clock block becomes
+the final reflected clock-one block. No condition on the physical
+last stage is required. The assumption holds, for example, if the
+first row is the only explicit clock-zero stage.
+
+At order 256 with at most 78 zero diagonals, this gives a written
+bound of **3,828 stages**. In the grid coordinates above, take the
+following paid pairs and connect them by one-grade moves on the
+indicated side:
+
+| Pairs | One-grade moves | Pair gain | One-grade gain |
+|---|---|---:|---:|
+| \((5+4r,127-2r)\), \(0\le r\le10\), ending at \((48,105)\) | Forward | 704 | 64 |
+| 28 consecutive pairs, ending at \((104,49)\) | None | 2,100 | 0 |
+| \((104,49),(106,45),(108,41),(110,35),(112,33),(114,29),(116,25),(118,20),(120,17),(122,13),(124,9),(126,5)\), ending at \((128,1)\) | Backward | 765 | 66 |
+
+Add the 129 middle dimensions. All pairs use the old or critical
+order window; the last backward one-grade move can use monotonicity
+with zero gain. The previous [Lean-certified 3,808 bound](../lean/audit/complementary-word/README.md)
+does not require the endpoint hypothesis. The new bound does not
+change the unrestricted floor.

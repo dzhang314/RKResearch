@@ -15,9 +15,9 @@ hypothesis, nor a prescribed clock for the first unscored or repeated
 debut. The [quadratic forward head](ERK12-QUADRATIC-HEAD-PIVOTS.md)
 uses the same normalization below. A separate
 [four-dirty pooled-zero restriction](#the-four-dirty-pooled-zero-branch)
-covers part of the \(f_4=3\) case; the
-[four-dirty terminal proof](ERK12-FOUR-DIRTY-TERMINAL.md) covers every
-nonzero debut in that four-label head, without the pool assumption.
+gives a shorter pooled-zero exit; the
+[four-dirty seventh-suffix proof](ERK12-FOUR-DIRTY-TERMINAL.md) closes
+that four-label \(f_4=3\) head at every debut, without the pool assumption.
 The unrestricted real interval remains **19–20**.
 
 Use genuine rooted grade (tree size minus one), numerical \(E_j\),

@@ -1,58 +1,41 @@
-# The four-dirty ERK12 head with nonzero debut
+# The four-dirty ERK12 head is impossible
 
 **Result.** In the [actual aligned invariant-third inlet](ERK12-ZERO-DEBUT-PIVOTS.md#the-actual-reverse-inlet),
-the real strict width-nineteen chart of ordinary order twelve with
-\((f_4,f_5,f_6)=(3,5,7),\ \dim U=4\) and four numerical dirty labels is impossible
-if the normalized reflected debut \(v\ne0\). No condition is placed
-on the numerical \(Bw\)-pools. The separate pooled-zero proof still
-applies at every debut. The zero-debut live-pool and single-dirty
-cases are not settled here; the unrestricted real interval is **19–20**.
-This is a written proof with [exact scalar checks](erk12-fixed-suffix-clock-pool/four_dirty_terminal.py),
+no real strict width-nineteen tableau of ordinary order twelve has
+\((f_4,f_5,f_6)=(3,5,7),\ \dim U=4\) and four numerical dirty labels.
+This holds at every reflected debut, with no condition on the \(Bw\) pools.
+The single-dirty case and other outer flags are separate; the unrestricted
+real interval remains **19–20**. This is a written proof with
+[exact scalar checks](erk12-fixed-suffix-clock-pool/four_dirty_terminal.py),
 not a Lean certificate.
 
-## The actual sixth trace and seven early clean clocks
+## The actual early clean trace
 
-Use the donor and paid ranks of the shared inlet. Write \(a=a_*\),
-\(\delta=1-a\), \(T=e_{19}\), and \(Q=P+\lambda T\in E_5\), with
-model \(p_{\rm phys}(X)=\delta\lambda X R_a(X)\), where
+Use the donor, ranks and [four-dirty forward inlet](ERK12-ZERO-DEBUT-PIVOTS.md#shared-four-dirty-forward-inlet)
+of the shared proof. Write \(a=a_*\), \(\delta=1-a\), \(T=e_{19}\),
+\(Q=P+\lambda T\in E_5\), \(G=AQ/\delta\), and
 \[
- R_a(X)=\frac{D_5(X)-D_5(a)}{X-a}.
+ p_{\rm phys}(X)=\delta\lambda X R_a(X),\qquad
+ R_a(X)=\frac{D_5(X)-D_5(a)}{X-a},\qquad F(X)=X D_5(X).
 \]
-This is a polynomial divided difference, \(a\) is a proper
-\(D_5\)-root, and \(R_a(0)=1/a\). Use the genuine
-\(w=Q-p_{\rm phys}(c)\) and \(G=AQ/\delta\). Because \(v\ne0\),
-only retained row 19 is at shifted clock one on the support of
-\(G\). The paid shifted pool there is \(bP/12\), and the literal
-\(\bar b_{19}=b_{19}=1/42\) gives \(G_{19}=7bP/2\).
+Here \(a\) is a proper \(D_5\)-root, \(R_a(0)=1/a\), and \(T\) has
+model \(F\). The [paid marker](ERK12-ZERO-DEBUT-PIVOTS.md#the-paid-cyclic-head-and-marker)
+\(w=Q-p_{\rm phys}(c)\) gives \(F_5=U+\mathbb Rw\). The genuine pure \(g=G-Jp_{\rm phys}(c)/\delta\) is in \(F_6\).
 
-The pure \(g=G-Jp_{\rm phys}(c)/\delta\in F_6\) is nonzero at 19.
-Indeed \(bP=\lambda I(a)\) by pairing \(Q\) with \(1-X\), with
-\(I(a)=\int_0^1 X(1-X)R_a(X)\,dX\), and
-\(Jp_{\rm phys}(1)=bP+\lambda/42\). If \(g_{19}=0\) then
-\(21(5-7a)I(a)-1=0\). Its five residues at the split \(D_5\)-roots
-modulo 43 are \(12,32,10,11,39\), all nonzero. A pure \(F_5\) column
-vanishes at 19 by pairing it with the true grade-six \(T\) and
-using \(b_{19}\ne0\); the same holds for \(CF_5\). Thus
-\[
- F_6=U+wP_1(C)+\mathbb Rg .
-\]
-Here \(F_5=U+\mathbb R w\) uses the paid nonzero marker modulo
-\(U\). Through row 11 both \(Q\) and \(G\) vanish, so the exact
-rank-eleven \(E_6\) restriction is \(P_6(c)+U\). By the
-[shared four-dirty forward inlet](ERK12-ZERO-DEBUT-PIVOTS.md#shared-four-dirty-forward-inlet),
-\(U\) is spanned by the four literal dirty-part indicators.
-Its restriction must have rank four. Two physical rows with
-the same clock and dirty/clean status would give the same
-\(E_6\) read, impossible in eleven full reads. There are
-therefore exactly four dirty rows and seven distinct clean
-clocks through 11, including the literal origin.
+Through row 11 the \(E_5\) restriction is \(P_5(c)+U\), of rank ten,
+since \(Q=0\) there. The four literal dirty-phase indicators of \(U\)
+can erase every scalar dirty read, including repeated representatives
+of a phase. Hence there are at least six distinct early clean clocks,
+including the literal origin. Scale the nonzero first clean clock
+\(x=c_5\) to one, using \(A/x\) for the normalized advance. Write
+\(0,1,r,z,q,s\) for the first six distinct early clean clocks in this
+scale and \(p\) for a nonzero rescaling of \(X R_a(xX)\).
 
-Use the first nonzero clean clock \(x\ne0\) as scale, and the
-normalized clean clocks \(0,1,r,z,q,s,t/x\) in physical order.
-Scale \(A\) by \(1/x\) as well, so \(J\) is the scalar primitive
-in the normalized variable. On these clean reads the true
-sixth pure trace is contained in \(pP_1+\mathbb R Jp\), with
-\(p\) any fixed nonzero scaling of \(X R_a(xX)\).
+On these clean reads the trace of \(F_6\) has dimension at most three:
+\(V=F_5+CF_5=U+wP_1(C)\) has clean trace \(pP_1\), and \(F_6/V\)
+has dimension one. The trace contains \(Jp\) since \(G=0\) through
+row 11. At this point those three polynomial columns need not be
+independent, and no premise on \(g\) or the debut is used.
 
 ## The common four-read equations
 
@@ -69,8 +52,18 @@ the combination with scalar part \(kP_1-rP_2\) equals
 \(-(2kr-4k+r)X(X-1)(X-r)(X-1/2)\), with nonzero prefactor.
 The two actual corrected inputs vanish through row 6; their
 combination also vanishes on clean 7 by that factorization.
-The four dirty rows have already appeared, so its true fifth
-advance is zero through the third nonzero clean, at row 8.
+All four dirty phases already appeared by row 6, so no later dirty
+repeat changes these corrected reads. The seventh predecessor column
+in the [first-seven calculation](erk12-three-layer-uniform-first-eight/README.md#the-same-two-inputs-place-both-7-and-8),
+together with the first six independent columns there, has rank seven
+on rows 1–7. Their actual advances are in \(E_5\). Since
+\(E_5|_{1:11}=P_5(c)+U\), if row 8 repeated an earlier phase (same
+clock and same dirty/clean status), these advances would have identical
+reads, so its incoming row would repeat.
+The real width-eighteen exclusion forbids that, and there is no new
+dirty phase, so physical row 8 is the third distinct nonzero clean
+read \(z\). The true fifth advance of the displayed combination is
+zero through that read.
 Its defect there and at the earlier clean reads is in
 \(U+\mathbb Rw\). Thus, on choosing \(p(1)=-1/120\),
 \[
@@ -91,8 +84,9 @@ up to its fixed nonzero scale, satisfies \(d(z)=0\), and
 \]
 
 The genuine \(E_5\) inputs of models \(H,XH\) can be corrected
-by \(U\) on all four dirty rows. Their other predecessors are
-the clean zeros \(0,1,r,z\), so their actual strict advances
+by \(U\) on all four dirty phases. Their other predecessors are
+at clean labels \(0,1,r,z\), including any repeats before the
+first occurrence of \(q\). Thus their actual strict advances
 are zero through the fourth nonzero clean \(q\). Therefore
 the four-read evaluations of \(JH,J(XH)\) are in the true
 sixth trace, and so is \(JU_0=Jp-\alpha J(XH)-\beta JH\).
@@ -193,7 +187,18 @@ The five mod-181 components below pay the nonzero \(P_3(r)\)
 norm on this bank, so \(4K(r,1/2)=-P_3(r)\ne0\). This supplies
 \(d(z)=d(q)=0\) from the full trace without using \(\mathcal R\).
 
-## One fifth fit and one residual moment determinant
+## The rank consequence and fifth fit
+
+For each bank the existing three-column minor below is a unit. In
+particular \(p,Xp,Jp\) are independent on the first four nonzero clean
+reads, since remainder coefficients modulo the hull of their four
+*distinct* clocks determine those evaluations. If \(g\in V\), then
+\(Jp\) would be affine times \(p\) on the early clean reads, which this
+minor forbids. Thus \(F_6=U+wP_1(C)+\mathbb Rg\), the actual clean trace
+is \(pP_1+\mathbb RJp\), and the rank-eleven \(E_6\) restriction through
+row 11 is \(P_6(c)+U\) because \(Q,G\) both vanish there. There must be
+exactly four dirty physical rows and seven distinct clean clocks in
+that prefix; any duplicate phase would give equal \(E_6\) reads.
 
 On either bank take
 \(H_5=X(X-1)(X-r)d(X)/d_2\). Its actual \(E_5\) input corrected
@@ -207,42 +212,61 @@ these coefficients. Its residual is divisible by \(H_5\)
 has nonzero slope, so \(s\) is its root. The computation uses
 only monic division and works without adjoining \(z,q\).
 
-In the physical scalar variable form the degree-nine hull
-\[
- H_0(X)=x^5H_5(X/x)(X-xs)(X-a)
-          \bigl((X-a)(X-1)+(1-a)^2/5\bigr).
-\]
-It kills the six known early clean clocks and the donor and two
-subinterval score clocks. Since \(BU\subset K\) in the actual
-adjoint notation of the shared inlet, each dirty numerical
-pool is zero. Each localized clean indicator is copied by
-the clock-local reconstruction \(S_R\), so an ordinary pool is
-the sum of the retained **clean** projected weights there.
-A fresh nonzero debut has \(\bar b_{14}=0\) by the reverse
-comparison; a repeat already belongs to a score clock.
-The retained terminal column is literally \(T\), with
-\(\bar b_{19}=b_{19}=1/42\). Subtract that coordinate, not the
-whole unit pool. The genuine scalar moments through degree
-eleven now give, for \(j=0,1,2\),
-\[
- J_j=\int_0^1 X^j H_0(X)\,dX-\frac{H_0(1)}{42}
-     =\bar b_{\text{last early clean}} H_0(t)t^j.
-\]
-Every retained nonterminal clean term except that one has
-been masked. Thus \(\Delta=J_0J_2-J_1^2=0\), with no division
-by \(t,\,t-1\), or a signed weight, even if a clock repeats
-one of the known labels.
+## The seventh suffix model veto
 
-For each of \(m,m_h\), the five simple \(a\)-residues modulo
-181 are \(52,81,91,101,130\). The leading coefficients in \(x\)
-are units there, so the monic norm algebra over
-\(\mathbb Z_{(181)}\) has rank sixty. The replay asserts all
-inversion guards, including \(s_1\) or \(D\), \(r,d_2\),
-the fixed Cramer minor and the fifth slope. In the five
-degree-twelve components the regular \(\Delta\)-norms are
-\(142,48,56,116,65\), and the half-bank norms are
-\(53,19,23,148,123\). The nonzero reductions make \(\Delta\)
-a unit in either common algebra, contradicting its required
-zero at every actual solution. No tableau data are reduced.
+The genuine \(E_7=\operatorname{Ann}(L_4)\) has rank fifteen. Its
+subspace supported on physical 12–19 has dimension four because its
+prefix restriction already contains all eleven \(E_6\) prefix reads.
+Its basis is \(P,T,G,CG\): \(P_{12}\ne0\) while \(G\) starts at 13,
+and \(G\) has a nonzero read at 13 and at another clock distinct from
+\(a,1\) by the true shifted pools. The literal terminal gives the
+remaining independent read. These are original supported columns,
+including any causal omitted-clock copies.
+
+In the physical scalar variable their model choices in order are
+\(p_{\rm phys}-\lambda F,F,Jp_{\rm phys}/\delta,XJp_{\rm phys}/\delta\).
+The two independent zero numerical grade-seven models are
+\((X-1)F\) from \((C-I)T=0\) and \(JF\) from \(AT=0\). They are
+independent by \(JF(1)=1/42\). There can be no others: a model of a numerically zero combination
+is anchored at 0 and has its five moments against \(P_4\) zero
+at genuine grade \(7+4=11\). The five tests are independent on the
+anchored degree-seven polynomials, as their restriction to \(XP_4\)
+is the positive \(X\)-Gram. Using \(F=(X-a)p_{\rm phys}/(\delta\lambda)\)
+and rescaling to the first clean clock, the four basis models and
+two aliases thus give the following necessary model space for any
+actual supported \(E_7\) column:
+\[
+                  pP_2+(Jp)P_1+\mathbb R J(Xp).
+\]
+This is a statement about its whole polynomial model, not its fit on
+a few clocks or a direct scalar/pure split in grade seven.
+
+Take \(H_6=H_5(X-s)\) and correct its genuine scalar \(E_6\) column
+by \(U\) on the four dirty phases. The corrected column is zero on
+every strict predecessor of the sixth nonzero clean read (physical
+11), so its actual normalized advance by \(A/x\) is supported on
+12–19 and has grade-seven model \(JH_6\). In the quotient of anchored
+polynomials through degree seven by \(pP_2\), represent a column
+\(f\) by the four coefficients of \(\operatorname{rem}(f/X,p/X)\).
+The preceding supported model space requires the determinant of the
+four columns \(Jp,XJp,J(Xp),JH_6\) in this quotient to vanish.
+
+The exact check uses the existing monic banks and Cramer rows. It
+checks every inversion (including the leading coefficient of \(p/X\)
+and the fifth slope). For the regular bank split off the exact
+rational factor \(a=1/2\) of \(D_5\), so that the other four factors
+modulo 181 have residues \(52,81,101,130\). The four regular norms
+there are \(93,93,119,127\). At the rational factor use the same regular
+bank at \(a=1/2\) in \(\mathbb Z_{(43)}\), where \(a\equiv22\);
+its norm is \(21\). For the half-third bank the five
+\(a\)-residues modulo 181 are \(52,81,91,101,130\), and the
+norms are \(45,149,65,118,33\). All these norms are nonzero. Monic
+leading coefficients and the localization guards make the tests
+units in the corresponding characteristic-zero algebras, not
+reductions of any tableau data. This contradicts the required zero
+for every actual root in either bank.
+
 Run `python3 -B erk12-fixed-suffix-clock-pool/four_dirty_terminal.py`
-from this research directory with SymPy.
+from this research directory with SymPy. The earlier
+[nonzero-debut terminal-moment proof](https://github.com/dzhang314/RKResearch/blob/af18901660dd7501da0abdc3759f168f6ea0d08c/ai-generated/research/ERK12-FOUR-DIRTY-TERMINAL.md#one-fifth-fit-and-one-residual-moment-determinant)
+remains available with its corresponding replay.

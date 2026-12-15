@@ -1,4 +1,4 @@
-"""Exact scalar checks for the four-dirty, nonzero-debut ERK12 leaf (SymPy)."""
+"""Exact scalar and seventh-suffix checks for the four-dirty ERK12 leaf."""
 
 from math import prod
 
@@ -155,8 +155,7 @@ def leading_zero(roots):
     print("leading-zero norm products mod 43:", [prod(col) % p for col in cols])
 
 
-def terminal_bank(roots, data, half):
-    p = 181
+def seventh_bank(roots, data, half, p):
     a, x, r = s.symbols("a x r")
     L, F, G, d1, d2, m0, S1, mh, N, D = data
     rows = []
@@ -228,40 +227,39 @@ def terminal_bank(roots, data, half):
         lin, rem = residual.div(H5)
         assert not rem and lin.degree() == 1
         se = -lin.get((0,), K.zero)/unit(lin.get((1,), K.zero))
-        a1 = K.convert(a0)
-        H0 = (Z*(Z-xe)*(Z-xe*re)*(Z**2+Z*xe*d1_over+xe**2*d0_over)*(Z-xe*se)
-              *(Z-a1)*((Z-a1)*(Z-1)+(one-a1)**2/K.convert(5)))
-        endpoint = unit(H0(one))/K.convert(42)
-        j0, j1, j2 = [J(H0*Z**j)(one)-endpoint for j in range(3)]
-        unit(j1-j0)  # Historic support guard; the literal subtraction does not need it.
-        unit(j0*j2-j1*j1)
+        # Quotient the anchored seventh model space by pmodel * P2.
+        divisor = pmodel.exquo(Z)
+        assert divisor.degree() == 4
+        divisor *= one/unit(divisor.LC)
+        functions = [J(pmodel), Z*J(pmodel), J(Z*pmodel), J(H5*(Z-se))]
+        rems = [v.exquo(Z).rem(divisor) for v in functions]
+        mat = [[f.get((i,), K.zero) for f in rems] for i in range(4)]
+        det = sum((-1)**j*mat[0][j]*det3([v[:j]+v[j+1:] for v in mat[1:]])
+                  for j in range(4))
+        row.append(int(m.resultant(PX(K.to_sympy(det)))) % p)
         rows.append(tuple(row))
     return rows
 
 
 def main():
     roots43 = decl_roots(43, [2,9,22,35,42])
-    a = s.Symbol("a")
-    x = s.Symbol("x")
-    I = s.integrate(x*(1-x)*Ra(a, x), (x, 0, 1))
-    values = [21*(5-7*t)*I.subs(a, t)-1 for t in roots43]
-    assert [int(v.p)*pow(int(v.q), -1, 43) % 43 for v in values] == [12,32,10,11,39]
     trace_identities()
     data = universal_banks()
     leading_zero(roots43)
     roots181 = decl_roots(181, [52,81,91,101,130])
-    regular = terminal_bank(roots181, data, half=False)
-    half = terminal_bank(roots181, data, half=True)
-    assert regular == [
-        (52,129,65,16,156,16,80,100,147,142), (81,72,49,76,111,165,47,75,56,48),
-        (91,169,170,61,177,127,105,136,133,56), (101,106,154,41,80,36,143,143,117,116),
-        (130,40,73,125,118,2,84,23,36,65)]
-    assert half == [
-        (52,107,44,34,26,112,80,123,93,119,66,53), (81,107,60,34,20,116,69,125,115,90,174,19),
-        (91,107,29,34,71,127,47,64,131,24,150,23), (101,107,165,34,51,109,45,162,50,168,112,148),
-        (130,107,79,34,74,53,36,176,60,49,13,123)]
-    print("regular terminal rows mod 181:", regular)
-    print("half-third terminal rows mod 181:", half)
+    # The rational donor is exactly a=1/2, with residues 91 and 22.
+    regular = seventh_bank([a for a in roots181 if a != 91], data, half=False, p=181)
+    half = seventh_bank(roots181, data, half=True, p=181)
+    central = seventh_bank([22], data, half=False, p=43)
+    reg_norms = [row[-1] for row in regular]
+    half_norms = [row[-1] for row in half]
+    central_norm = central[0][-1]
+    assert reg_norms == [93, 93, 119, 127]
+    assert half_norms == [45, 149, 65, 118, 33]
+    assert central_norm == 21
+    print("regular seventh norms mod 181:", reg_norms)
+    print("half-third seventh norms mod 181:", half_norms)
+    print("central regular seventh norm mod 43:", central_norm)
 
 
 if __name__ == "__main__":

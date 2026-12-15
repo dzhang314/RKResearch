@@ -322,3 +322,95 @@ This is impossible. Hence \(G(x)=g_i x^i\) is a monomial and
 \(0=\boldsymbol\lambda^{\mathsf T}\!C\mathbf u
 =c_r\lambda_ru_r\), so \(c_r=0\). Reflection replaces \(c_r\) by
 \(1-c_r\), proving the other clock assertion.
+
+### The coincident grade-five placement needs a fifth zero diagonal
+
+In fact the both-grade-five case above cannot have exactly four zero
+diagonals. Denote its forward grade-four pivot by \(r_0\) and reverse
+grade-four pivot by \(r_1\), and write their models as nonzero
+multiples of \(x^i\) and \(y^j\), \(1\le i,j\le4\).
+If \(r_1<r_0\), the corresponding kernel vectors have disjoint supports,
+but their scalar pairing is a nonzero multiple of
+\(\int_0^1 x^i(1-x)^j\,dx=i!j!/(i+j+1)!\), a unit. Hence \(r_0<r_1\).
+
+Take a reflected grade-five vector with last nonzero entry at \(r_0\)
+and a forward grade-five vector with first nonzero entry at \(r_1\).
+Their models are nonzero multiples of \((1-x)Q_i(x)\) and
+\(xQ_j(1-x)\), respectively, in the original variable \(x\), where
+\[
+ Q_i(x)\coloneqq
+ \frac{1}{4!\,x^{i+1}(1-x)}
+ \frac{d^4}{dx^4}\bigl(x^{i+5}(1-x)^5\bigr).
+\]
+Indeed the four primitive tests at \(r_0\), now with \(G(x)\)
+a monomial, make \(H(1-x)\) orthogonal to \(x^{i+1},\ldots,x^{i+4}\).
+After factoring \(1-x\), the resulting weighted Hilbert matrix on
+degrees through three is nonsingular. The polynomials of degree at
+most four satisfying those four conditions therefore form one line.
+Integrating by parts four times shows that \(Q_i\) belongs to it.
+Its leading coefficient is \(\binom{i+10}{4}\), a unit; the same
+argument after reflection gives the other model.
+
+Since \(r_0<r_1\), these two grade-five vectors have disjoint supports.
+The paid clock tests give
+\[
+ M_{ij}^{(a)}\coloneqq
+ \int_0^1x^{a+1}(1-x)Q_i(x)Q_j(1-x)\,dx=0,\quad 0\le a\le3 .
+\]
+In fact the constant moments are
+\[
+ (252M_{ij}^{(0)})_{1\le i,j\le4}
+ =\begin{pmatrix}
+30&30&30&30\\30&15&0&-15\\30&0&-25&-45\\30&-15&-45&-61
+\end{pmatrix}.
+\]
+All nonzero entries are units except possibly \(-61\).
+But \(M_{23}^{(1)}=5/168\), \(M_{32}^{(1)}=-5/168\), and
+\(M_{44}^{(2)}=-19/504\). In particular the latter does not vanish in
+characteristic 61. This contradiction leaves **only the grade-six
+extra on both sides when exactly four diagonals vanish**.
+
+For exact replay, use the coefficient formula obtained by expanding
+the fourth derivative and dividing by \(1-x\):
+
+```python
+from fractions import Fraction as F
+from math import comb, factorial as fac
+
+def Q(i):
+    return [
+        sum((-1)**k * comb(5,k) * comb(i+5+k,4) for k in range(a+1))
+        for a in range(5)
+    ]
+
+def M(i,j,m):
+    return sum(
+        qa*qb*F(fac(a+m+1)*fac(b+1),fac(a+b+m+3))
+        for a,qa in enumerate(Q(i)) for b,qb in enumerate(Q(j))
+    )
+
+assert [[252*M(i,j,0) for j in range(1,5)] for i in range(1,5)] == [
+    [30,30,30,30], [30,15,0,-15], [30,0,-25,-45], [30,-15,-45,-61]
+]
+assert (M(2,3,1),M(3,2,1),M(4,4,2)) == (F(5,168),F(-5,168),F(-19,504))
+print("all contacts excluded in every permitted characteristic")
+```
+
+### Why the weighted moment matrices are invertible
+For the weight \(x^\alpha(1-x)\) and \(r\) rows/columns numbered
+\(0,\ldots,r-1\), entry \((a,b)\) is
+\(1/[(x_a+b)(x_a+b+1)]\) with \(x_a=\alpha+a+1\).
+Multiply row \(a\) by \(\prod_{h=0}^r(x_a+h)\). The resulting
+entries evaluate
+\[
+ p_b(x)=\prod_{h=0}^{b-1}(x+h)\prod_{h=b+2}^{r}(x+h).
+\]
+These polynomials, of degree at most \(r-1\), form a basis: their
+evaluations at \(x=-a\), \(0\le a<r\), have zero entries for \(b>a\)
+and diagonal \(p_a(-a)=(-1)^a a!(r-a)!\).
+All these are units, and evaluating the same basis at the distinct
+\(x_a\)'s is again invertible by Vandermonde. The row factors
+cost at most \(\alpha+2r\), which is \(14\) for the terminal-axis test
+\((\alpha,r)=(0,7)\), and at most \(13\) for the Jacobi uniqueness
+test \((\alpha,r)=(i+1,4)\). This proves both determinant claims
+without positivity or a characteristic restriction beyond \(14!\ne0\).

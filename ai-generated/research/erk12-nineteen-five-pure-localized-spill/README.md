@@ -316,3 +316,27 @@ since removal of row 14 from the rank-thirteen prefix can lose
 at most one dimension. The \\(E_6\\) kernel can still have an
 additional nonpure direction. This is a written rank restriction,
 not an exclusion of the entire one-spill chart.
+
+### Late clock fibres and anchored localization
+
+A true \(E_6\) vector on one numerical clock with zero origin read
+and zero ordinary mass has all six \(bP_5\) reads zero, so is pure
+by [anchored separation](../erk12-nineteen-high-pure-rank/README.md#1-adjoints-and-exact-degree-caps).
+In particular, if every whole-clock restriction of every \(f\in F_5\)
+kills both \(W=\operatorname{Ann}(E_6)\) and \(b\), these restrictions
+are true \(F_6\) (the origin remains zero). Their span is invariant
+between \(F_5\) and \(F_6\), contradicting the [paid gain
+three](../erk12-eighteen-two-ghost-f6seven-k2-complete/README.md#1-the-small-clock-spread-would-contain-an-invariant-forward-intermediate).
+This test of the two local reads itself needs no assumption about
+the spread of \(W\) or the physical position of the clock.
+
+In the actual one-spill cut above, any clock-local \(v\in E_6\) supported
+in 14–19 belongs to \(\mathbb RT\). If \(bv=0\), the preceding test
+makes \(v\) pure, so injectivity on 1–13 kills it. At unit, first subtract
+\((bv/bT)T\). At a nonunit clock \(Y=y\ne0\) with \(bv\ne0\), the
+ordinary primitive tests instead give \(bA^jv=y^j bv/j!\) for \(j=4,5\).
+Both are nonzero, contradicting the [budget-five penultimate
+vanishing](../../lower-bounds/paid-beta/08-ORDER-ELEVEN-THRESHOLD.md#the-penultimate-tap-already-vanishes-at-budget-five)
+with ordinary row \(b\), grade six and last weighted position 19.
+Thus the columns of \(W\) among 14–18 are independent **within each
+numerical fibre**. This does not assert independence across fibres.

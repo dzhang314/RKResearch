@@ -213,3 +213,76 @@ pays the final two-context guard \((b\odot d)Ae_p=0\). In both
 cases the strict edit clears the raw column, and deletion
 contradicts the real width-eighteen floor. This does not exclude
 earlier raw poles or otherwise determine the rational chart.
+
+## Nonzero rational clock pools
+
+Keep the real strict width-nineteen aligned \((f_5,f_6)=(5,7)\)
+rational form with \(\dim L_3=2\), \(h=\sigma(Y-\eta I)\), and
+\(W=L_5=\operatorname{Ann}(E_6)=\sigma P_4\).
+Write \(Bv=b\odot v\) as a row and \(d=Ac-c^2/2\).
+The same actual clock spread as at the unit pole gives
+\(\operatorname{Ann}(E_9)\subseteq\sigma P_1\) and
+\(E_7=\operatorname{Ann}(L_4)\). Thus the true products of costs
+\(2+9\) and \(4+7\) give \(Bd=\sigma a(Y),\ B(d^2)=\sigma P(Y)\),
+where \(\deg a\le1,\ \deg P\le3\). Assume \(Bd\ne0\).
+
+Each active peer at a label \(a(y)\ne0\) is living and dirty, with
+\(d_i=P(y)/a(y)\) and \(b_i\) proportional to \(\sigma_i\).
+Let \(s_y=\sum_{Y_i=y}\sigma_i\). The \(\sigma P_4\) rooms kill
+the scalars through degree six, so \(s_y\) has zero moments
+through degree ten. Vandermonde gives zero pools everywhere or at
+least twelve nonzero ones.
+
+To rule out all pools zero, take \(f\in F_5\). The paid \(5+6\)
+pairing gives \(Bf\in W\); hence \(f_i\) is constant on the
+active peers of any label where \(a(y)\ne0\). Its local
+\(\sigma f\)-read is zero there, and \(\sigma f=0\) clears the
+one possible exceptional label. Every whole-clock restriction
+of \(f\) thus kills \(W\), and kills \(b\) by \(Bf\in\sigma P_4\)
+and the zero pools. The [anchored localization
+test](../erk12-nineteen-five-pure-localized-spill/README.md#late-clock-fibres-and-anchored-localization)
+excludes this. In particular at most eleven individually active
+labels are impossible: at least twelve pools are nonzero, at
+least eleven with nonzero ordinary mass pooled over dirty peers.
+
+**Quadratic read at twelve to fourteen nonzero pools.** For \(q\)
+nonzero pools, the Cauchy transform \(\sum_y s_y/(z-y)=N(z)/H(z)\)
+has \(N\ne0\) and \(\deg N\le q-12\), with \(H\) their monic hull.
+If \(a\) is nonconstant and its root \(y_0\) is active, then
+\(P(y_0)=0\): \(b_i d_i=0\) implies \(b_i d_i^2=0\) at an
+active peer. Otherwise a nondividing root gives an exact
+pole of order \(k-2\) in \(P^{k-1}/a^{k-2}\) for \(k=3,4,5\).
+This ratio gives \(B(d^k)/\sigma\) on active slots, and \(B(d^k)\)
+vanishes on silent slots. Its polynomial part has degree at most
+\(2k-1\le9\), so drops out of the genuine scalar test \(bd^k=0\).
+In increasing \(k\), the nonzero highest-pole coefficients force
+the first three inverse moments at \(y_0\) to vanish. Since
+\(H(y_0)\ne0\), \(N\) would have a triple root, requiring \(q\ge15\).
+If \(a\) is constant and \(P\) cubic, the tests \(b Y^{11-2k}d^k=0\)
+instead successively kill moments \(11,12,13\), by the leading
+degrees \(k+8\) of \(Y^{11-2k}P^{k-1}/a^{k-2}\). Again \(q\ge15\).
+Thus for \(12\le q\le14\), \(d_i=P(Y_i)/a(Y_i)\) is one polynomial
+of degree at most two on the active peers with \(a(Y_i)\ne0\).
+No weighted row of grade above the two initial products was fitted.
+
+## Literal rational pole placement
+
+The [rank-four full-spread exclusion](../erk12-nineteen-aligned-five-seven-full-spread-fourth-rank/README.md)
+and the [invariant-intermediate debit](../erk12-eighteen-two-ghost-f6seven-k2-complete/README.md#1-the-small-clock-spread-would-contain-an-invariant-forward-intermediate)
+give a genuine sixth spill.
+With the [protected penultimate read](../erk12-nineteen-aligned-five-seven-unprotected/README.md),
+the [late fibre test](../erk12-nineteen-five-pure-localized-spill/README.md#late-clock-fibres-and-anchored-localization)
+forces all of 14–18 to be \(\sigma\)-active at pairwise distinct
+clocks: a silent axis or repeated pair would give a one-clock
+kernel for \(\sigma P_4\). Thus \(W\) has rank five on 14–19 and
+\(E_6\) has rank thirteen on 1–13, with prefix kernel exactly
+\(\mathbb R e_{19}\). This part does not assume \(Bd\ne0\).
+
+If \(p\) is the latest active pole and at most three distinct
+\(h\)-active labels follow it, then \(p\in\{15,16,17\}\) and their
+count is \(18-p\). The established unit bound forces \(p=15\)
+at a unit pole; at a nonunit pole there is no later same-clock
+peer. If \(a(\eta)\ne0\), an ordinary-neutral pole column
+reading \(\sigma\) needs a silent living peer by the active
+weight proportionality. Every such nonterminal peer is by 13.
+No existence of that peer or usable column edit is asserted.

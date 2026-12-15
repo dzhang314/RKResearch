@@ -216,3 +216,71 @@ must share the same \(h_i/b_i\). This does not force a later peer, or
 exclude the remaining localized chart. The exact \(E_8,E_9\) calculation
 and span veto also apply at a living latest support if \(\deg Q=2\) is
 earned independently; the zero defect on living stages used the raw read.
+
+## 5. Literal placement of the latest raw nonunit pole
+
+Keep the raw rank-three case of §4. The [full-spread
+exclusion](../erk12-nineteen-aligned-five-seven-full-spread-fourth-rank/README.md)
+and invariant-intermediate debit leave a genuine sixth spill.
+Use the [protected penultimate read](../erk12-nineteen-aligned-five-seven-unprotected/README.md)
+and the [late fibre test](../erk12-nineteen-five-pure-localized-spill/README.md#late-clock-fibres-and-anchored-localization)
+on 14–18. Every later coordinate than the latest \(\sigma\)-support
+\(p\) is \(\sigma\)-silent; strictness and
+\(\sigma A=hQ(Y)+\lambda\sigma\) make every later \(h\)-active label
+a root of the genuine quadratic \(Q\), **even at the pole**.
+If \(p\le15\), the fibre test forces 16–18 all \(h\)-active at
+distinct labels, impossible for \(Q\). Rows 18 and 19 are
+living, hence \(p=16\) or \(17\). Any later peer of the pole has
+nonzero \(h\) by the fibre test, so the neutral veto of §4
+makes it living.
+
+At \(p=16\), the two later exterior labels \(Y_{17},Y_{18}\) are
+distinct and \(h\)-active, and are exactly the roots of \(Q\).
+The literal column \(p\) gives \(\lambda=-h_p Q(\eta)/\sigma_p\),
+so \(\lambda=0\) exactly when one of them matches the pole.
+At \(p=17\), \(Q(Y_{18})=0\) and the same formula applies. The
+two true reads \(bA=bY\) and \(h=2\beta A-\beta Y\) give
+\[
+            A_{18,17}=\frac{h_{17}}{2\beta_{18}}\ne0,\qquad
+            A_{19,17}=-\frac{b_{18}}{b_{19}}A_{18,17}.
+\]
+When \(t=Y_{18}=\eta\) in this case, \(\lambda=0\). In the true \(L_3\)
+write \(hA=hL(Y)+\alpha\sigma,\ \ell_3=hR(Y)+\gamma\sigma\)
+with affine \(L,R\) and \(\ell_3=bY^2A-bY^3/3\). The reads at 18
+give \(L(t)=0,\ R(t)=t/3\); at 17 they give
+\(\alpha\sigma_{17}=-t h_{17}/2,\ \gamma\sigma_{17}=t h_{17}/6\).
+In particular \(\alpha\ne0\) and \(\ell_3+hA/3\in hP_1\).
+
+The nonpole fibres in 14–18 each have one \(h\)-active slot, and
+the pole has at most two slots. If it has two, its two local
+columns are independent and \(hP_3\) sees four distinct active
+labels (since \(h_p\ne0\)); thus \(\sigma\) adds the fifth rank.
+If it has one, an \(h\)-multiplier of degree at most three cannot
+vanish on the four other active labels and represent \(\sigma\).
+In either case \(W\) has rank five on 14–19 and \(E_6\) has rank
+thirteen on 1–13 with kernel \(\mathbb R e_{19}\). If a later
+peer matches \(p\), the pole already occupies both allowed late
+slots. Since \(\sigma\mathbf 1=0\), another \(\sigma\)-supported
+pole peer must then occur by physical 13. Neither \(p\) is excluded.
+
+## 6. A noncore grade-three localized pool test
+
+Keep the genuine sixth spill and actual one-escape forward form
+\(F_5=U+wP_{r-1}(Y)\) with \(U\) invariant, \(r\le5\). If
+\(F_3\not\subset U\), at least eleven actual \(h\)-pools are nonzero.
+Indeed choose a genuine \(u=u_0+wR(Y)\in F_3\setminus U\) with
+\(u_0\in U\) and \(0\ne R\in P_{r-1}\). If all \(h\)-pools vanish,
+so do all pools of \(W=hP_3+\mathbb R\sigma\), since \(\sigma\)
+is local and \(\sigma\mathbf1=0\). The paid \(3+6\) pairing with
+\(h\in L_2\) puts \(h\odot u\) in \(W\), and every clock
+restriction of \(u_0\) already lies in \(U\). Hence a nonzero
+\(h\odot w\) pool must be at one of the at most four roots of \(R\).
+The tests \(hP_3\cdot w=0\) kill all these pools by Vandermonde.
+Thus each clock restriction of each \(f\in F_5\) kills \(hP_3\),
+also kills the local \(\sigma\) by the true \(\sigma f=0\),
+and kills \(b\) from \(Bf\in W\) by the paid \(5+6\) pairing
+(\(Bf=b\odot f\)). The [anchored localization
+test](../erk12-nineteen-five-pure-localized-spill/README.md#late-clock-fibres-and-anchored-localization)
+excludes this. A nonzero \(h\)-pool requires at least eleven,
+since \(hP_3\) kills all scalars through degree six. This does
+not exclude the case \(F_3\subseteq U\).

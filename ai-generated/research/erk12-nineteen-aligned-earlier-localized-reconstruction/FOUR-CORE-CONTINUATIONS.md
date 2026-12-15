@@ -107,7 +107,7 @@ subsequent notation apply in the twice-projected comparison.
 There is no remaining seed assumption or use of calibration to
 prove the ingress that supplies it.
 
-**Case split.** With the calibrated labels established, the critical third label \(s=1/2\) excludes every continuation. In the noncritical case, \(d\ne s\) forces a fifth/sixth repeat and excludes it. If \(d=s\), the fourth row is either living, excluded by the repeated-receiver proof, or raw, excluded in the last section. This exhausts the stated chart, not the unrestricted width-19 problem. The branch arguments and exact replays were independently audited.
+**Case split.** With the calibrated labels established, the critical third label \(s=1/2\) excludes every continuation. In the noncritical case, \(d\ne s\) forces a fifth/sixth repeat and excludes it. If \(d=s\), the [shared repeated-third proof](FOUR-CORE-ELEVEN-COVERAGE.md#the-common-repeated-third-proof) excludes both a raw fourth row and a living one. This exhausts the stated chart, not the unrestricted width-19 problem. The branch arguments and exact replays were independently audited.
 
 ## Four distinct initial labels in the noncritical case
 
@@ -462,78 +462,4 @@ print('PASS: common resultant factors require a=0')
 
 ## The fourth raw cannot repeat the third post-origin clock
 
-**Scope.** Retain the two causal projections, calibrated rank-one-head hypotheses, and seven living Lobatto sites with raw \(F_6\) in the first-four proof. Its prefix census gives seeded distinct nonzero raws \(1,r,s\). We exclude a fourth **raw** at clock \(s\). A fourth living site at that clock was excluded separately. Throughout, \(B,\epsilon,\omega\) are the final comparison matrix, seed and head, \(z\) is the original first clock, \(T=XD_5(zX)\) its normalized terminal polynomial, and \(H=JF\) for the calibrated Hermite polynomial
-\[
- F=-24X^5+(30r+45)X^4-(60r+20)X^3+30rX^2.
-\]
-The fifth and sixth clocks are \(e,f\). Subscripts on repeated sites refer to their physical order. The comparisons retain the stated grades, scalar models, and paid moments; no lower-width tableau is assumed.
-
-## The three-label functional
-
-Put \(N=(X-1)(X-r)(X-s),\ Q=XN\), and, on \(X\mathcal P_5\), put
-\[
- \lambda P=\sum_{Q(i)=0}\frac{P'(i)}{Q'(i)^2}
-          =\sum_{Q(i)=0}\frac{Q''(i)P(i)}{Q'(i)^3}.
-\]
-The equality is the zero residue sum of \(P/Q^2\), which decays at least quadratically, or ordinary partial fractions. This is exactly the test for clearing seeded scalar values on the four rows \(1,r,s,s\) by projected \(F_6\). Indeed the primitive residuals
-\[
- \epsilon P(c)-B\epsilon P'(c),\qquad
- P\in X^2\mathcal P_4,\quad P'(1)=P'(r)=0
-\]
-form a basis family there, with the first three reads free by Hermite interpolation. The fourth read differs from its scalar value times the seed just by \(-B_{4,3}\epsilon_3P'(s)\), using post-origin indices. Here \(B_{4,3}\ne0\), since otherwise projected \(E_6\) could not surject onto this prefix. Since \(P'(s)\) is a nonzero functional on this family, the test follows, even if the fourth seed is zero. In particular a sixth pure has a non-scalar contrast between the two \(s\)-sites.
-
-The terminal marker gives \(\lambda T=0\). Also \(\lambda H=0\): the grade-five projected lift \(\epsilon F-\omega\) vanishes through the third site, so its advance vanishes through the fourth. Put
-\[
- G=JQ,\quad L=J[XQ],\qquad u=B\epsilon Q(c),\quad v=B\epsilon(XQ)(c).
-\]
-Both lifts have grade at most six and vanish through the fifth site. Their pure differences from seeded \(G,L\) are independent already on the first three sites by Hermite detection. Thus \(\epsilon_eQ(e)\ne0\): otherwise scalar columns have rank at most four through the fifth site including the origin, and those two independent pures give no additional reads there. The sole remaining pure direction cannot give the required six-dimensional projection, since this prefix is before the second proper living stage.
-
-## The sixth read
-
-Let \(\mathscr S\) be the projected \(E_7\) supported strictly after the sixth post-origin row. Its seven possible positions include the last three proper living sites, so the three late \(\bar h\)-tests give \(\dim\mathscr S\le4\). This space contains the terminal axis. The projected seventh pure
-\[
-                D=v+Bu-Cu
-\]
-vanishes through the fifth row, with sixth read \((e-f)B_{6,5}\epsilon_e Q(e)\).
-
-If \(B_{6,5}=0\), or if \(e\ne f\), the terminal double-root argument applies. In the nonzero-tap case subtract a multiple of \(D\) to clear the sixth read of **any** projected seventh column already zero through the fifth, without changing its scalar model. Thus for all \(R\in X\mathcal P_5,\ \lambda R=0\), a projected sixth input cleared through the fourth row advances to model \(JR\) in \(\mathscr S\) after the indicated correction. The four tests \((1-t)t^j,\ 0\le j\le3\) have rank at most three there. On the full six-space of \(R\), the moments of \((JR)(t/z)\) have rank four with kernel spanned by \(T,(XT)'\), as in the first-four proof. Hence
-\[
-                          \lambda (XT)'=0.
-\]
-In addition one of the following determinants vanishes:
-
-* If \(B_{6,5}=0\), then \(u,v,Cu,Cv\) are literally in \(\mathscr S\). Their exact values on the five proper living nodes have rank at most three by the independent terminal axis. The corresponding polynomials \(G,L,XG,XL\) have degree at most seven and a double zero at zero, so a nonzero combination in coefficients vanishing at all five nodes is proportional to \(XT\), possibly with zero multiplier. Hence \(A=\det[G,L,XG,XL,XT]_{X^2,\ldots,X^6}=0\).
-* If \(D\) has nonzero sixth read, projected \(F_7\) has rank at most four on the first five rows, since its dimension is at most five. At most three of these directions are seeded scalar evaluations by the earlier contrast. Every \(P\in X^2\mathcal P_5\) with \(\lambda P'=0\) gives such an evaluation: clear its derivative by a sixth pure through the fourth and advance. Since scalar evaluation on \(1,r,s,e\) has rank four, \(\lambda P'\) depends only on those four values. Test
-\[
-                  P=XQ(X)(X-e),\qquad XP.
-\]
-With \(d_i=Q''(i)/Q'(i)\) for \(i=1,r,s\), the two equations are the vanishing moments of orders zero and one of \(d_i(i-e)/N'(i)\). The three-node Vandermonde kernel is spanned by \(1/N'(i)\), so \(d_i(i-e)\) is constant. Consequently \(B_0=\det[1,d_i,i d_i]_{i=1,r,s}=0\).
-
-The exact replay uses \(E=\lambda H,\ P_0=\lambda T,\ W=\lambda(XT)'-2\lambda T\) after removing harmless factors. Eliminate \(z\) from \(W,P_0\) and \(W,A\) separately, then eliminate \(s\) against \(E\) in each result and also in \(B_0\). Remove only nonzero rational factors and factors from \(rsz(r-1)(s-1)(r-s)\). The resulting univariate degrees are \(81,100,5\), and the first polynomial is coprime to each of the other two.
-
-## Equal fifth and sixth clocks with a nonzero tap
-
-The four late raw labels are pairwise distinct, as are the living labels, so this pair consists of one raw and one proper living site, of original clock \(y=ze\). At the fifth read \((u,v)=0\); at the sixth read \(u\ne0,\ v=e u\). Thus \(L(e)=eG(e)\) on the living site. On the raw member the two corresponding sixth pures \(\epsilon G-u,\epsilon L-v\) have the same ratio \(e\) with the first read nonzero: use the nonzero fifth seed when that member comes first, and \(G(e)=0\) when it comes second.
-
-The terminal pure belongs to the span of these two pures: all three have seeded scalar values on \(1,r,s,s\), and the contrast cuts that sixth pure space down to two dimensions. On the raw member of the final pair the terminal pure vanishes, so \(T\) is proportional on \(1,r,s\) to \(L-eG\).
-
-Normalize the repeated final clock to one, writing \(a=1/e,\ b=r/e,\ c=s/e\), and now \(N=(X-a)(X-b)(X-c)\). The polynomial
-\[
-        P=J[X(X-1)N]
-\]
-is the rescaled \(L-eG\), hence \(P(1)=0\). It has double zeros at zero and one, so \(P=X^2(X-1)^2 M\) with \(\deg M=2\) and
-\[
-          N=2(2X-1)M+X(X-1)M'.
-\]
-The difference of \(XD_5(yX)\) and a suitable multiple of \(P\) has the five roots \(0,1,a,b,c\). Consequently the four polynomial columns
-\[
-            X(X-1)M,\quad N,\quad XN,\quad D_5(yX)/(X-1)
-\]
-are dependent. The earlier equation \(\lambda H=0\), after multiplying by the three-node squared Vandermonde, also gives
-\[
-   \sum_{\mathrm{cyc}} \Phi(a)(b-c)^2=0,\qquad
-   \Phi(X)=-24X^3+(30b+45a)X^2-(60ab+20a^2)X+30a^2b.
-\]
-Here \(\Phi\) is fixed while the three evaluations and differences cycle.
-
-For completeness, any characteristic-zero solution of these polynomial constraints gives one over \(\overline{\mathbb Q}\) by the weak Nullstellensatz (retain any necessary nonzero guards by adjoining inverses). Take a place above 113. Since \(132\) is a unit, \(y\) is integral and reduces to one of the five simple roots \(7,21,57,93,107\). Scale \(M=mX^2+uX+v\) projectively to integral coefficients with one a unit, scaling its associated \(N\) too without changing its roots. The four-column minors are homogeneous in these coefficients. In each of the five residue cases their common vanishing rules out \(m=0\) projectively: the replay checks \(u=1\) by a unit ideal and \(u=0,v=1\) directly. Hence \(m\) is a unit. Normalize \(m=1\). Now \(N\) has unit leading coefficient six, so its three roots are integral. Writing \(N=6X^3+UX^2+VX+W\), reduce \(N(a)=0,\ 6(a^2+ab+b^2)+U(a+b)+V=0,\ c=-U/6-a-b\); these identities remain true even at coalescing residues. Together with the four-column minors and the cyclic equation the residue ideal contains one in each case. This rules out the final repeat without any unproved integrality of tableau coefficients.
+The [shared repeated-third proof](FOUR-CORE-ELEVEN-COVERAGE.md#the-common-repeated-third-proof) also excludes a fourth living row at the repeated clock under this calibrated ingress. The nonzero and zero sixth-tap tests no longer need separate proper-node arithmetic. The [uncalibrated repeated-receiver proof](FOUR-CORE-REPEATED-RECEIVER.md) remains available under its weaker ingress. The earlier seven-living-only argument is retained in the Git history, along with its independent exact script.

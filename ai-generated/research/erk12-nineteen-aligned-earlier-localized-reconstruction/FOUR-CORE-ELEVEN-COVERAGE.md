@@ -6,48 +6,73 @@
 
 **Coverage.** The [first-read reduction](../ERK12-FOUR-CORE-ELEVEN-FIRST-READ.md) yields the initial seeded distinct normalized clocks. If the fourth clock repeats the third, the repeated-third argument below forces a second repeat and the norm argument excludes the two pairs. If the fourth is distinct from the third and the third is noncritical, the [commuting-pair proof](FOUR-CORE-ELEVEN-COMMUTING-REPEAT.md) reduces it to the same third/fourth repeat in the strict comparison. The remaining critical case with distinct third and fourth clocks is excluded in the last section. No swap is asserted to preserve an original physical tableau. Each branch and replay was independently audited; the unrestricted real interval remains **19–20**.
 
-## Eleven anchored raws: a repeated third clock forces a second repeat
+## The common repeated-third proof
 
-Use exactly the hypotheses, scalar models and two causal projections of the eleven-anchored first-read proof. This argument tolerates \(s=1/2\). If the third and fourth post-origin sites share a label in the fourteen retained coordinates, then the fifth and sixth sites also share a label and both within-pair taps are nonzero. It applies equally after a commuting permutation fixing the calibrated first two sites, since the literal origin and terminal remain fixed, and the comparison retains the same strictness, projected identities and paid tests.
+The argument in the next two sections is shared by the eleven-anchored case and the [seven-living continuation](FOUR-CORE-CONTINUATIONS.md). Use their actual causal projections, initial seeded distinct nonzero clocks \(1,r,s\), calibrated \(F\), terminal marker, and grade-seven cap. Here \(H=JF\) and \(N=(X-1)(X-r)(X-s)\). A comparison interchange must preserve the first two reads and the ranks used below; it is not an interchange of the physical tableau.
 
-### The same Hermite functional
+Two support bounds suffice: projected \(E_6\) is onto through site five and projected \(E_7\) supported strictly after site six has dimension at most four. The genuine \(\bar h\mathcal P_3(C)\) and \(\bar h\mathcal P_2(C)\) annihilators give these bounds when the corresponding suffixes have at least four and three distinct active labels.
 
-The prefix surjectivity argument of the first-read proof permits up to two exceptions **anywhere** among six or fewer post-origin rows: after excluding their two labels, each of the other four raw labels must occur actively in the suffix if all pooled moments vanish. With \(d=s\) the repeated pair contains one raw and one living site. The third is seeded, the fourth need not be.
+* In the seven-living case, the first three retained sites are raw. The other four raws have distinct active labels by first-three clearance, and the last four proper living sites have distinct active labels by the reverse primitive. After site five at least one of these lists remains intact. After site six either at least three of the latter list or the entire former list remains. This counts labels within one list, not across the two lists. Reapply clearance after a comparison swap and retain the last-four living guard.
+* In the eleven-anchored case the first five have at most two exceptions to the seeded distinct prefix, so the [pooled-moment count](../ERK12-FOUR-CORE-ELEVEN-FIRST-READ.md#prefix-and-support-ranks) gives the first bound. The three-label functional below shows \(\epsilon_eQ(e)\ne0\). There are then still at most two exceptions through site six, so that same count gives the second bound.
 
-Use the three-label functional, notation and proof of the seven-living repeated-third note:
+No assumption that either repeated pair mixes a raw and a living site is needed in the shared proof.
+
+### The three-label functional
+
+Put \(N=(X-1)(X-r)(X-s),\ Q=XN\), and, on \(X\mathcal P_5\), put
 \[
- Q=X(X-1)(X-r)(X-s),\ G=JQ,\ L=J(XQ),\quad
- \lambda R=\sum_{Q(i)=0}R'(i)/Q'(i)^2.
+ \lambda P=\sum_{Q(i)=0}\frac{P'(i)}{Q'(i)^2}
+          =\sum_{Q(i)=0}\frac{Q''(i)P(i)}{Q'(i)^3}.
 \]
-This is the test on \(X\mathcal P_5\) for clearing the first four post-origin reads by a sixth pure. Indeed \(B_{4,3}\ne0\) by prefix surjectivity, and the residuals of \(R\in X^2\mathcal P_4,\ R'(1)=R'(r)=0\) have three free scalar reads and fourth contrast \(-B_{4,3}\epsilon_s R'(s)\). The seeded subspace thus has dimension two, represented by the sixth pures
+The equality is the zero residue sum of \(P/Q^2\), which decays at least quadratically, or ordinary partial fractions. This is exactly the test for clearing seeded scalar values on the four rows \(1,r,s,s\) by projected \(F_6\). Indeed the primitive residuals
 \[
-        \epsilon G-u,\ \epsilon L-v,\qquad
-        u=B\epsilon Q,\quad v=B\epsilon(XQ).
+ \epsilon P(c)-B\epsilon P'(c),\qquad
+ P\in X^2\mathcal P_4,\quad P'(1)=P'(r)=0
 \]
-The polynomial \(H=JF\) and the actual terminal model \(T=XD_5(zX)\) satisfy \(\lambda H=\lambda T=0\). Moreover \(\epsilon_e Q(e)\ne0\): otherwise these two pures are still seeded through the fifth row, where scalar reads including the origin have rank at most four. Even adding one free pure cannot give the required rank six.
+form a basis family there, with the first three reads free by Hermite interpolation. The fourth read differs from its scalar value times the seed just by \(-B_{4,3}\epsilon_3P'(s)\), using post-origin indices. Here \(B_{4,3}\ne0\), since otherwise projected \(E_6\) could not surject onto this prefix. Since \(P'(s)\) is a nonzero functional on this family, the test follows, even if the fourth seed is zero. In particular a sixth pure has a non-scalar contrast between the two \(s\)-sites.
 
-The space \(\mathscr S\) of projected seventh profiles supported strictly after the sixth row has dimension at most four, since the suffix admits the three independent \(\bar h P_2(C)\) tests. Its four paid moments \(M_j,\ 0\le j\le3\) kill the nonzero terminal axis there.
+The terminal marker gives \(\lambda T=0\). Also \(\lambda H=0\): the grade-five projected lift \(\epsilon F-\omega\) vanishes through the third site, so its advance vanishes through the fourth. Put
+\[
+ G=JQ,\quad L=J[XQ],\qquad u=B\epsilon Q(c),\quad v=B\epsilon(XQ)(c).
+\]
+Both lifts have grade at most six and vanish through the fifth site. Their pure differences from seeded \(G,L\) are independent already on the first three sites by Hermite detection. Thus \(\epsilon_eQ(e)\ne0\): otherwise scalar columns have rank at most four through the fifth site including the origin, and those two independent pures give no additional reads there. The sole remaining pure direction cannot give the required six-dimensional projection, by the prefix bound.
 
-### Unless both pairs repeat with nonzero taps
+### The sixth read
 
-The seventh pure \(D=v+Bu-Cu\) vanishes through the fifth row and has sixth read \((e-f)B_{6,5}\epsilon_e Q(e)\). If \(B_{6,5}=0\) or this read is nonzero, the double-root argument of the repeated-third note applies unaltered: clearing a sixth input through the fourth row places its advance in \(\mathscr S\) after subtracting a multiple of \(D\) when necessary. Thus \(\lambda(XT)'=0\). The nonzero-read branch is excluded by the identical determinant \(B_0\) and arithmetic of that note, which use no living trace.
+Let \(\mathscr S\) be the projected \(E_7\) supported strictly after the sixth post-origin row. The suffix bound gives \(\dim\mathscr S\le4\). This space contains the terminal axis. The projected seventh pure
+\[
+                D=v+Bu-Cu
+\]
+vanishes through the fifth row, with sixth read \((e-f)B_{6,5}\epsilon_e Q(e)\).
 
-For \(B_{6,5}=0\), replace the unavailable five-proper-site minor by the first-read determinant
+If \(B_{6,5}=0\), or if \(e\ne f\), the terminal double-root argument applies. In the nonzero-tap case subtract a multiple of \(D\) to clear the sixth read of **any** projected seventh column already zero through the fifth, without changing its scalar model. Thus for all \(R\in X\mathcal P_5,\ \lambda R=0\), a projected sixth input cleared through the fourth row advances to model \(JR\) in \(\mathscr S\) after the indicated correction. The four tests \((1-t)t^j,\ 0\le j\le3\) have rank at most three there. On the full six-space of \(R\), the moments of \((JR)(t/z)\) have rank four with kernel spanned by \(T,(XT)'\), as in the [first-four moment argument](FOUR-CORE-CONTINUATIONS.md#four-distinct-initial-labels-in-the-noncritical-case). Hence
+\[
+                          \lambda (XT)'=0.
+\]
+In addition one of the following determinants vanishes:
+
+If \(D\) has nonzero sixth read, projected \(F_7\) has rank at most four on the first five rows, since its dimension is at most five. At most three of these directions are seeded scalar evaluations by the earlier contrast. Every \(P\in X^2\mathcal P_5\) with \(\lambda P'=0\) gives such an evaluation: clear its derivative by a sixth pure through the fourth and advance. Since scalar evaluation on \(1,r,s,e\) has rank four, \(\lambda P'\) depends only on those four values. Test
+\[
+                  P=XQ(X)(X-e),\qquad XP.
+\]
+With \(d_i=Q''(i)/Q'(i)\) for \(i=1,r,s\), the two equations are the vanishing moments of orders zero and one of \(d_i(i-e)/N'(i)\). The three-node Vandermonde kernel is spanned by \(1/N'(i)\), so \(d_i(i-e)\) is constant. Consequently \(B_0=\det[1,d_i,i d_i]_{i=1,r,s}=0\).
+
+For \(B_{6,5}=0\), write \(M_j(P)=\int_0^1 (1-t)t^jP(t/z)\,dt\) for the paid moments of the model \(P\), and use the first-read determinant
 \[
     \ell(P)=\det[M(JG),M(JL),M(P)]_{j=0,1,2},\qquad
     \ell(G)\ell(XL)-\ell(L)\ell(XG)=0 .
 \]
-Indeed \(u,v,Cu,Cv,Bu,Bv\) are in \(\mathscr S\), and the first nonzero nonterminal read of \(u,v\) kills \(Bu,Bv\) and the terminal axis. The proof in the eleven-anchored first-read note applies verbatim.
+Indeed \(u,v,Cu,Cv,Bu,Bv\) are in \(\mathscr S\), and \(u,v\) cannot both be supported on the terminal axis, since their genuine models \(G,L\) vanish at least twice at zero but \(T\) vanishes only once. The first nonzero nonterminal read of \(u,v\) kills \(Bu,Bv\) and the terminal axis. The proof in the eleven-anchored first-read note applies verbatim.
 
-Here is the exact arithmetic. Write \(E,P,W\) for the cleared \(\lambda H,\lambda T,\lambda(XT)'-2\lambda T\), dropping the factor \(rsz\) in the last. The same saturated \(z\)- then \(s\)-elimination of \(P,W\) against \(E\) as in the repeated-third proof has two irreducible factors in \(r\) of degrees 5 and 76. Use their simple places
+For the nonzero sixth read, the shared exact calculation in `erk12-four-core-repeated-third.py` (through the degree-81 and degree-5 coprimality check) excludes \(B_0=0\). The rest of that script records the older independent seven-living checks. For the zero sixth tap, write \(E,P,W\) for the cleared \(\lambda H,\lambda T,\lambda(XT)'-2\lambda T\), dropping the factor \(rsz\) in the last. The saturated \(z\)- then \(s\)-elimination of \(P,W\) against \(E\) has two irreducible factors in \(r\) of degrees 5 and 76. Use their simple places
 \[
  (\deg,p,\bar r,\bar s)=(5,47,22,6),\quad(76,43,9,10).
 \]
 As in the first-read proof a place can be selected for any root of the relevant irreducible polynomial. At each place \(E\) retains degree three in \(s\), and its gcd with the first saturated resultant forces the displayed residue of \(s\). At the first place \(P\) drops from degree five to four in \(z\). Since \(W=0\) implies \(P'=0\) (here derivative with respect to \(z\)), the degree-at-most-four polynomial \(P-zP'/5\) must vanish; its leading coefficient is a unit. Thus \(z\) is integral, but the reduced \(P,W\) are coprime. At the second place \(W\) retains degree four with unit constant term and the reduced gcd with \(P\) forces \(\bar z=36\). The displayed determinant, each moment scaled by \(z^7\), reduces to 10 modulo 43. This excludes the zero tap.
 
-## Eleven anchored raws: two consecutive pairs are impossible
+## The common two-pair exclusion
 
-Use the scope and notation of the eleven-anchored repeated-third proof. By that result only \(1,r,s,s,e,e\), with all four labels nonzero and distinct and both repeated taps nonzero, remains when the third and fourth sites coincide. This note excludes it. No proper-node formula or terminal-pencil assumption is used.
+Use the scope and notation of the common repeated-third proof. By that result only \(1,r,s,s,e,e\), with all four labels nonzero and distinct and both repeated taps nonzero, remains when the third and fourth sites coincide. This note excludes it. No proper-node formula or terminal-pencil assumption is used.
 
 ### Three polynomial constraints in the original clocks
 

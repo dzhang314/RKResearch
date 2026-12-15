@@ -25,8 +25,7 @@ origin and literal terminal at clock one. No hypothesis that
    trace is necessarily nonzero, the line of the shifted
    \(L_6\) normalized by \(L_6(0)=1\). Eight distinct original
    living clocks also have a nonzero one-dimensional pure trace.
-   These are precise differences from the seven-living consumer,
-   not exclusions of the last two inventories.
+   These traces distinguish the inventories from the older literal-origin consumer. The [eleven-anchored proof](FOUR-CORE-ELEVEN-COVERAGE.md) excludes both under the same flags.
 
 The literal-origin and terminal hypotheses are stated explicitly.
 In the source rank ledger the literal origin for eight living can
@@ -126,7 +125,7 @@ a nonzero repeat case is confined to the two repeated sites
 with opposite weighted reads: pool the same six moments on
 the seven distinct labels and use the literal zero anchor.
 
-## Exact trace obstruction in the two unresolved inventories
+## Exact trace in the two eleven-anchored inventories
 
 If \(a=0\) then \(i=1\) and the fold makes the literal origin
 raw, with the later numerical-zero representative living.
@@ -169,6 +168,4 @@ The same-clock fold is in the adjacent reconstruction
 `README.md`, “A repeated living clock reduces to seven living
 stages”; the genuine transported rooted-product proof there
 does not require \(F_3\not\subset U\) in its present application.
-Only the rank-one seven-living **literal-origin**, raw-\(F_6\)
-closure of the recent continuation audit is consumed; the
-analogous raw-origin branch is not assumed solved.
+The nonzero-repeat fold uses the literal-origin seven-living result. The zero-repeat fold preserves the actual localized pole, terminal and paid flags, and gives precisely eleven raw sites outside the literal origin and seven distinct living clocks there. It therefore uses the eleven-anchored result, as does the original eight-distinct inventory.

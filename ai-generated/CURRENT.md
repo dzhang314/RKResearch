@@ -16,8 +16,9 @@ was independently audited, with an exact determinant replay.
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior
 clock other than zero or one using word order fourteen alone. At width
-twenty, five zero diagonals and two fifth defect ranks equal to four now
-force an interior zero-diagonal stage at an endpoint clock. The unrestricted
+twenty, exactly five zero diagonals [force an interior zero-diagonal
+stage at an endpoint clock](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md#a-consequence-at-width-twenty),
+regardless of the two fifth defect ranks. The unrestricted
 real DIRK14 interval remains **20–21**. The proof is written and independently
 audited, not yet formalized in Lean.
 

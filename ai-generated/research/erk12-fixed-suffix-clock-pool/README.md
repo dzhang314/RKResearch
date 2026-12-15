@@ -580,7 +580,7 @@ quartic block already gives independence) and one independent
 rational equation. Independence of the latter follows since it
 reads the monic \(q_5\) above nonzero, while that polynomial
 kills the four ordinary rows. These five linear constraints
-leave an affine pencil. They do not exclude the eight-label case.
+leave an affine pencil. By themselves these equations do not exclude the eight-label case.
 
 The third dirty label appears before the second nonzero clean clock.
 Otherwise let \(x_1,x_2\) be those first two clocks and
@@ -609,3 +609,158 @@ endpoint sign pairs \(+-,-+,+-,-+,+-,-+\) on the intervals with
 hundredth endpoints \((8,9),(25,26),(59,60),(67,68),(88,89),(99,100)\).
 They certify six distinct real roots, none at \(0,t,\gamma\).
 This is only a scalar nodal hull, not a tableau.
+
+## The shared obstruction for an invariant three-dimensional dirty space
+
+At quartic rank four in the fixed suffix, suppose \(F_5\)
+contains a clock-invariant three-dimensional space \(U\)
+supported on the physical dirty rows. Then \(U\subseteq F_4\):
+otherwise \(F_5=F_4+U\) would be clock invariant, contrary to
+the grade-six invariant debit for a gain of two.
+Thus \(F_4=U+\mathbb Rw,\ F_5=U+wP_1(c)\), as in the
+three-dirty-label pencil above; that case supplies \(U=dP_2(c)\).
+
+The resolvent and census extend to this \(U\) without a dirty
+clock-count hypothesis. All dirty-only pools vanish: if
+\(Bd=0\) this is immediate; otherwise \(Bd\) is a multiple of
+\(\ell_2\), so every living dirty row lies at \(t\) and has the
+same nonzero \(d_{18}\), and \(bd=0\) cancels their weight sum.
+Each clock localization of an invariant pure \(u_0\in U\)
+is itself pure, so its weighted resolvent contribution vanishes
+fibre by fibre. The measured clean clock guards and the same
+rational read therefore apply.
+
+The suffix gives prefix rank ten on \(E_5\), and \(v=-p(c)\)
+there makes the restriction spanned by scalar degree five,
+\(w\), and \(U\). Thus \(U\) has prefix rank three and there
+are at least three physical dirty rows on 1–11.
+The prefix clean labels include \(0,t\) (regardless of weight).
+If there were fewer than six, pad their monic nodal to degree
+six with dummy linear factors: the paid moment equations still
+hold since all clean physical reads vanish on the nodal.
+The ordinary six-label and rational seven-label tests just
+proved therefore force exactly eight distinct clean physical
+rows and exactly three physical dirty rows on the prefix.
+The rank-three prefix restriction of \(U\) is now onto those
+three dirty coordinates, even if some share a clock. The
+before-second chronology specific to three dirty labels is
+not needed for the following pair proof.
+
+The five pencil equations are the residual rational
+reads of \(X(X-t)q\,P_4\). If \(\Lambda_\gamma\) is the rational
+residual and \(\Lambda\) the ordinary one, then
+\(\Lambda_\gamma((X-\gamma)f)=\Lambda(f)\). Dividing a monomial
+test by \(X-\gamma\) therefore makes these exactly the four
+ordinary rows and the single rational row proved above.
+The nodal factor \(X-t\) removes the dependence on whether
+the raw suffix row 18 is dirty.
+
+### Two conditions on the same first clean pair
+
+Let \(x,y,z\) be the first three nonzero clean clocks in the
+physical prefix. They are distinct and are roots of
+\(M_\tau=(X-t)q_\tau\). Set \(H=X(X-x)(X-y)\).
+For the two scalar inputs \(H,XH\), genuine \(U\)-corrections
+clear the dirty rows before \(z\). Their advances are zero on
+the first three clean rows, so \(JH,J(XH)\) at \(x,y,z\) belong
+to the clean \(F_5\) plane spanned by \(w,Xw\).
+The first two primitive coordinates have determinant
+\(x^3y^3(x-y)^3/120\ne0\); in particular \(w_x,w_y\ne0\).
+On these clean rows \(w=-p/(X-\gamma)\).
+
+There is also a third genuine grade-four direction. For any
+\(F\in HP_2\), put \(h=-F(\gamma)/p(\gamma)\) and
+\(f=(F+hp)/(X-\gamma)\), of degree at most four. The actual
+\(f(c)+hw\), corrected by \(U\), vanishes before the clean read
+at \(z\): there are only three physical dirty rows
+to clear, and the preceding clean clocks are \(0,x,y\).
+The primitive read of \(f\) thus lies in the same two-dimensional
+plane. As \(p(x),p(y)\ne0\), the map \(F\mapsto f\) is injective.
+A nontrivial kernel of the three primitive reads satisfies
+\(Jf\propto X^2(X-x)(X-y)(X-z)\), using \(f(0)=0\).
+Reading \((X-\gamma)f=hp\) at \(x,y\) gives
+\[
+ A_x(x-z)+A_y(y-z)=0,\quad
+ A_x=x^2(x-\gamma)p(y),\quad A_y=y^2(y-\gamma)p(x).
+\]
+
+For clarity the other equation follows from the two primitive
+minors. With
+\(K_x=3xy-2xz-5y^2+4yz\), \(K_y=5x^2-3xy-4xz+2yz\), the
+\(x,z\) and \(y,z\) minors are respectively
+\(x^3z^2(x-z)^2K_x/120\) and
+\(-y^3z^2(y-z)^2K_y/120\). Comparing them with the common
+multiple of the \((w,Xw)\) minors and eliminating \(w_z\) gives
+\[
+ x A_x(z-x)K_x+y A_y(z-y)K_y=0.
+\]
+The preceding kernel identity and the nonzero factors
+\(A_x,A_y,z-x,z-y\) reduce this to \(xK_x=yK_y\).
+Consequently, writing \(n=-xy(x+y)\) and
+\(d_0=x^2-4xy+y^2\), one has \(z=n/d_0\).
+Indeed \(d_0=0\) would also give \(x+y=0\), impossible.
+Substituting back and cancelling \(x-y\) gives a symmetric
+polynomial gate
+\[
+ J_2(X,Y)=
+ \frac{X^3(X-\gamma)(X-2Y)p(Y)+Y^3(Y-\gamma)(2X-Y)p(X)}
+      {XY(X-Y)}.
+\]
+The divisions are polynomial: \(p(0)=0\) and the numerator
+is alternating. The actual pair also passes the symmetric gate
+\(J_3(X,Y)=d_0^7 M_\tau(n/d_0)\), since \(z\) is a root.
+
+### Degree-preserved modular coprimality
+
+In the tensor square of the monic hull algebra
+\(k[\tau,X]/(M_\tau)\), each symmetric gate acts on the
+alternating space, free on the 21 pairs \(X^i\wedge X^j\),
+\(0\le i<j\le6\). The two determinants \(D_2,D_3\) are polynomial
+in \(\tau\). For a squarefree hull each is the product of the
+gate on its unordered root pairs. This identity extends to
+repeated roots counted with their multiplicities by polynomial
+continuity. Actual distinct \(x,y\) give a nonzero evaluation functional on the
+alternating space, so a common zero of the gates forces both
+determinants to vanish.
+
+The needed characteristic-zero degree bounds are much smaller
+than a coefficient-count bound. The hull is
+\(M_\tau=(X-t)(A+\tau B)\) with \(A,B\) monic of degrees 6,5.
+As \(|\tau|\to\infty\), five roots of \(A+\tau B\) stay bounded
+(Rouché on a fixed circle enclosing the roots of \(B\)), and
+the remaining root is \(O(|\tau|)\) by the monic root bound.
+Together with \(t\), there are fifteen bounded pairs and six
+one-large pairs. Since \(J_2\) has degree at most four in each
+variable, \(\deg D_2\le24\). For \(J_3\) a bounded pair gives
+\(O(|\tau|)\); on a one-large pair \(n,d_0=O(|\tau|^2)\) so
+the homogeneous degree-seven expression is \(O(|\tau|^{15})\).
+Thus \(\deg D_3\le15+6\cdot15=105\).
+
+Reduce at \(499,\ a\mapsto245,\gamma\mapsto180\).
+The two independent quadratic equations both admit these
+specializations with unit leading coefficients. The existing
+rational moment formulas have unit \(p(\gamma)\) and unit suffix
+denominators there. The five-column coefficient block for
+fixing \([X^5]q_\tau=\tau\) has determinant 280, so its Cramer
+coefficients and both polynomial determinants are integral at
+the place. The [exact probe](rank_four_pairs.py) interpolates the two
+modular determinants within their proved bounds. Their degrees
+are exactly 24 and 105 and their gcd is 1 modulo 499.
+The degrees are therefore preserved and the genuine univariate
+resultant has nonzero specialization. This excludes any common
+characteristic-zero parameter, with no assumption that the real
+parameter itself is integral or has a specified reduction.
+
+Run the [small exact probe](rank_four_pairs.py) with
+`python3 -B rank_four_pairs.py`. It imports the existing suffix
+and moment tests, uses NumPy matrices of bounded signed 64-bit integers
+for the modular arithmetic (not floating point), and builds no
+tableau.
+
+In particular, three dirty labels are excluded. With two dirty
+labels, one nonuniform label would give the invariant rank-three
+space \(dP_3(c)+d^{\odot2}P_1(c)\), so both labels must have
+uniform dirty amplitudes. With one dirty label,
+\(d\odot E_3\) is clock invariant, so it cannot have rank three.
+These are remaining alternatives for the fixed real suffix
+at \(f_4=4\), not claims of existence or unrestricted bounds.

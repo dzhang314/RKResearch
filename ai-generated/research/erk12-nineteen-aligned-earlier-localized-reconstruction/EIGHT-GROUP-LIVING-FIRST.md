@@ -150,3 +150,7 @@ def strong(p):
     return prod
 assert strong(113) == 99
 ```
+
+The same three primitive inputs also treat a literal opposite pair
+with one clock-local sixth spill, split into the [nonsingular raw Gram](LOCAL-SPILL-TWO-ACTIVE.md)
+and [singular raw Gram](LOCAL-SPILL-SILENT-COMPRESSION.md) alternatives.

@@ -11,7 +11,11 @@ closes the eight-group living-first configuration without an omission
 and both active nonliving missing-label configurations in the specified
 aligned invariant-third width-nineteen chart. One proof handles all three.
 The unrestricted real ERK12 interval remains **19–20**. The written argument
-was independently audited, with an exact determinant replay.
+was independently audited, with an exact determinant replay. The same inputs now cover a single
+clock-local sixth spill when the literal opposite pair persists, in both
+the [nonsingular](research/erk12-nineteen-aligned-earlier-localized-reconstruction/LOCAL-SPILL-TWO-ACTIVE.md)
+and [singular](research/erk12-nineteen-aligned-earlier-localized-reconstruction/LOCAL-SPILL-SILENT-COMPRESSION.md)
+raw Gram cases.
 
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior
@@ -25,7 +29,7 @@ audited, not yet formalized in Lean.
 Independently, the [first-receiver theorem](research/DIRK14-FIRST-RECEIVER-BOUND.md)
 shows that in any real twenty-stage ordinary order-fourteen DIRK tableau
 with exactly one zero output weight, some later stage no later than
-stage thirteen must use that stage. The argument permits repeated
+stage twelve must use that stage. The argument permits repeated
 clocks and does not assume special pivot positions or diagonal counts.
 
 The [unified early-rank theorem](research/DIRK-EARLY-GAINS.md#count) gives uniform DIRK stage floors **15, 18, 20, 23, 25, 28, 30, 33, 35** at orders 12–20 over every nonzero commutative unital ring. Only time-dependent linear word conditions are needed. The new rank test shows why the extra direction at grade six cannot also pay the entire grade-seven surplus. The real lower bounds at orders 15–20 are therefore **23, 25, 28, 30, 33, 35**. The [shared higher-rank theorem](research/DIRK-HIGHER-GAIN.md#the-resulting-uniform-floors) improves every threshold from the third onward. The [grade-eighteen proof](research/DIRK-THIRD-GAIN-18.md#consequence-for-the-stage-floor) lowers the third threshold again, from 19 to 18. The [grade-thirty-three proof](research/DIRK-FOURTH-GAIN-33.md#stage-count) lowers the fourth threshold from 34 to 33. The [general first-deficient proof](research/DIRK-ALL-FIRST-DEFICIENT.md) gives the same improvement for every higher gain. The uniform DIRK floors at orders 38, 40, 70, 128, and 256 are **83, 90, 200, 486, and 1,350**. The 1,350 bound is independently audited in writing and its scalar arithmetic has an exact replay. The [unconditional Lean cumulative count](lean/RKCert/ReviewedNative/Chronological/DIRKWordEarlyCount.lean) certifies the early-rank table above and gives **1,320** at order 256, without the third-and-higher refinements.

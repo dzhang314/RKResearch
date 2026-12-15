@@ -1,173 +1,202 @@
-# A single zero weight must be used by stage thirteen
+# A single zero weight must be used by stage twelve
 
-**Independently audited written proof.** In a real ordinary rooted-order-fourteen, twenty-stage
-lower triangular Runge–Kutta tableau with exactly one zero output weight
-\(b_j\), the first later row \(h\) with \(a_{hj}\ne0\) exists and
+**Independently audited written proof.** A twenty-stage
+ordinary real DIRK tableau of order fourteen with exactly one zero
+output weight \(b_j\) must have a nonzero tap \(a_{hj}\) with
 \[
-                         j<h\le13 .
+                         j<h\le12.
 \]
-No placement, diagonal-count, distinct-clock, sign, or cubic-silence
-condition is imposed. The proof uses neither a matched pivot nor a
-commutator. In particular it applies also to nonproper or unmatched
-interior zero-diagonal configurations. It is not an exclusion of width
-twenty. With a silent cubic the known stage-two normalization gives
-the sharper first receiver three; this result targets the other masks
-with one dead stage.
+This imposes no placement, clock multiplicity, sign, cubic-silence
+or zero-diagonal-count hypothesis. It does not exclude width twenty.
+The proof below supersedes the earlier stage-thirteen bound and the
+C/C reduction. It uses the two [tight middle seams](DIRK-EVEN-TIGHT-BORDERS.md)
+and the twenty-stage word lower bound.
 
-## Low-order replacement
+## The interpolation witness
 
-Use the [tight-border results](DIRK-EVEN-TIGHT-BORDERS.md), with
-grade equal to tree size minus one. In particular \(E_{11}^-\) is
-full, \((F_6^-)^\perp=E_7^+\), the full rooted and word forward
-spaces agree at grades six and seven, and the two primitive identities
-are exact on both sides. A zero column below row \(j\) allows deletion
-immediately, contrary to the twenty-stage word floor. The one-dead
-weight-mask lemma gives \(e_j\perp E_6^-\): either \(e_j\in F_6^+\)
-and this follows by pairing through grade seven, or
-\(BF_6^+=F_6^-\) by injectivity and the equal ranks. Here
-\(B=\operatorname{diag}b\); reflected polynomial columns have a
-factor \(b_j\) at \(j\).
-
-There must be \(U\in E_6^+\) with
+Let \(h\) be the first later row with \(a_{hj}\ne0\); otherwise
+crop \(j\) immediately. Assume \(h\ge13\). With
+\(B=\operatorname{diag}b\), the rooted product at grades six and
+seven gives \(BF_6^+\subset F_6^-\). Thus \(e_j\perp E_6^-\):
+either \(e_j\in F_6^+\) and even \(e_j\perp E_7^-\), or the map
+is injective and onto by the two pure ranks five; the polynomial
+rows also vanish at \(j\). In particular \(e_j\in E_7^+\).
+The nonzero column
 \[
-            U_i=\delta_{ij}\qquad(1\le i\le h).
+                    z=Ae_j-a_{jj}e_j
 \]
-Indeed, otherwise there is an interpolation vector \(r\) supported
-on \(i\le h,\ i\ne j\) with \(v=r-e_j\) killing \(E_6^+\).
-Change \(A\) to \(A+(Ae_j)v^T\). Its clocks are unchanged,
-column \(j\) becomes zero, and only the discarded row \(j\) can
-gain above-diagonal entries: all other changed rows have index at
-least \(h\). This edit preserves full rooted order, as follows.
+starts at \(h\) and annihilates \(E_5^-\). On any suffix of size
+\(n\) the reflected total ranks satisfy \(r_i\ge\min(i+1,n)\),
+since the seed has nonzero terminal weight and a plateau would
+be permanent under the two suffix-preserving advances, contrary to
+full \(E_{11}^-\). Thus \(h\le14\); in the case \(e_j\in F_6^+\)
+even \(z\perp E_6^-\), forcing \(h=13\).
 
-Any original whole-subtree-hole output row with at most six vertices
-outside the hole belongs to \(E_6^-\). Its scalar model acts by
-integration against a polynomial of degree at most six: descend the
-path to the hole, multiply by the other branch models, then integrate
-backward along each edge. Pairing with every word profile through
-grade seven agrees with this model by grafting (at most
-\(6+7+1=14\) vertices). Subtracting the matching reflected
-polynomial column leaves a member of
-\((E_7^+)^\perp=F_6^-\). This proves the needed containment only.
+We need a column \(U\in E_k^+\) equal to \(e_j\) through row \(h\),
+where \(k=5\) if \(e_j\in F_6^+\), and \(k=6\) otherwise.
+If none exists, interpolate the row \(j\) from the other rows
+through \(h\). Write \(v=r-e_j\) for the interpolation vector
+minus that axis. Then \(v\) kills the forward rooted profiles
+through grade \(k\): at six the tight seam gives equality with
+words, and through five every rooted profile is a word combination
+by the exact first two primitives (two non-clock branches would
+cost at least six). Change \(A\) to \(A+(Ae_j)v^T\).
+The clocks remain fixed, column \(j\) becomes zero, and only the
+discarded row \(j\) can gain above-diagonal entries: the other
+changed rows have indices at least \(h\).
 
-Expand every rooted output multilinearly in its edge matrices, marking
-the changed factors. A bottommost mark vanishes if its child subtree
-has at most seven vertices, since \(v\) kills all rooted profiles
-through grade six. Two incomparable bottommost marks would need two
-disjoint child subtrees of at least eight vertices. Thus in a possibly
-nonzero term all marks lie on one chain. At the topmost mark the
-original exterior, including the edge \(A\) acting on \(e_j\), is a
-whole-subtree-hole row of grade at most \(14-8=6\). It kills \(e_j\).
-So every changed term vanishes and cropping \(j\) contradicts the
-word floor. This proves the assertion about \(U\) by row duality.
+For completeness this edit preserves *full rooted* order.
+Expand each output tree multilinearly in its edge matrices, marking
+changed factors. The grade of a subtree is its size minus one.
+A bottommost marked edge must have a child subtree of grade
+at least \(k+1\) or its term vanishes.
 
-## The last possible seven-site suffix
+* At \(k=5\), substitute at every topmost mark the rooted linear
+  combination representing the pure axis \(e_j\) times its scalar
+  contraction against the modified child. These child subtrees
+  are disjoint and the replacement cannot increase total order.
+  The exact scalar coefficient vanishes by the zero model.
+* At \(k=6\), two incomparable bottommost marks would need two
+  disjoint subtrees of at least eight vertices. Thus all marks
+  lie on a chain. At the topmost one the exterior row, including
+  the original edge \(A\) acting on \(e_j\), has grade at most
+  \(14-8=6\) and belongs to \(E_6^-\), so kills the axis.
+  Indeed a whole-subtree-hole row of grade at most six acts in
+  the scalar model by integration against a polynomial of degree
+  at most six: multiply the sibling models and apply backward
+  integration down the path to the hole. Grafting each forward
+  word profile through grade seven costs at most \(6+7+1=14\)
+  vertices. Subtracting the matching reflected polynomial row
+  therefore leaves an element of \((E_7^+)^\perp=F_6^-\).
+  Only containment of the hole rows in \(E_6^-\) is needed.
 
-The restriction of \(E_k^-\) to any suffix of size \(n\) has
-rank at least \(\min(k+1,n)\): reverse advances preserve that
-restriction, so a plateau would be permanent, but \(E_{11}^-\)
-is full. The nonzero column
+Cropping \(j\) would contradict the word floor, proving the
+asserted existence of \(U\).
+
+## Two transfers on the final eight sites
+
+Let \(S=13{:}20\) and define
 \[
-          z=Ae_j-a_{jj}e_j
+       w=U-e_j,\qquad V=AU-a_{jj}e_j .
 \]
-starts at \(h\) and annihilates \(E_5^-\) since \(A^TE_5^-
-\subset E_6^-\). Therefore \(h\le14\). If \(h=14\), the
-suffix \(S=14{:}20\) has size seven and its reflected fifth
-rank is exactly six. Hence its reflected third rank is exactly
-four. All stages on \(S\) are live.
+The columns \(w,Cw,V,e_{20}\) are in \(E_7^+\) and supported
+on \(S\): use \(Cw=CU-c_j e_j\), not an unpaid clock advance.
+Both \(w\) and \(e_{20}\) vanish through \(h\), whereas
+\(V_h=z_h\ne0\). The scalar model \(G\) of \(U\) is nonzero.
+Otherwise \(w\perp E_6^-\), giving \(w=0\) by fullness on at
+most seven sites. This would give \(e_j\in F_6^+\) and hence
+\(k=5\), so in fact \(e_j\in F_5^+\). Then \(z\perp E_7^-\)
+on at most eight sites, impossible.
 
-Write \(I=15{:}20\), \(w=U-e_j\), and \(G\) for the scalar
-model of \(U\), of degree at most six. Then
+Write \(m_\theta=\sum_{i\in S:c_i=\theta} b_i w_i\).
+For \(\deg Q\le7\), pairing with the clock powers and integrating
+by parts gives
 \[
-     w,\ Cw,\ e_{20}\in E_7^+\text{ supported on } I,
-      \qquad AU-a_{jj}e_j\in E_7^+\text{ starting at }14 .
+ \int_0^1 G Q=\sum_\theta m_\theta Q(\theta),\qquad
+ \sum_{i\in S} b_i V_i Q'(c_i)=
+    \int_0^1 (JG) Q'=\sum_\theta m_\theta[Q(1)-Q(\theta)].
 \]
-Indeed \(e_j\perp F_6^-\) gives \(e_j\in E_7^+\), and
-\(Cw=CU-c_j e_j\), not an unpaid clock advance of a grade-seven
-profile. The terminal axis belongs to \(E_7^+\) by the tight seam.
+Here \(J\) integrates from zero; both grade costs are at most
+thirteen. The discarded axis has weight zero, even if \(j=1\)
+or \(j=13\). Some \(m_\alpha\ne0\) with \(\alpha\ne1\)
+by taking \(Q=(1-x)G\). In particular \(w,e_{20},V\) are
+independent. The union of labels supporting these columns contains
+at least five elements: otherwise Hermite interpolation at at most
+four labels gives \(Q\) of degree at most seven with zero
+derivatives there and value one at \(\alpha\), zero elsewhere.
+This contradicts the second transfer.
 
-Here \(G\ne0\). Otherwise \(U\in F_6^+\) would annihilate
-\(E_7^-\); subtract \(e_j\) to see that \(w\) annihilates
-\(E_6^-\) and hence is zero by fullness on \(I\). Then
-\(e_j=U\in F_6^+\), forcing \(z\perp E_6^-\), impossible on
-\(S\). Moreover \(w\) is independent of \(e_{20}\):
-for every \(P\in\mathcal P_7\),
+Write \(H=F_6^-|_S\), \(q_i=\dim F_i^-|_S\), and let \(r_i\)
+denote the reflected total ranks on \(S\). The pure ranks grow
+strictly from two through six. A plateau would be invariant under
+both restricted advances and contain the second and third primitive
+discrepancies. In the same-clock causal quotient, the first nonzero
+entry of the clock times the seed would require the same diagonal
+to be both half and one third of that clock. Thus the clock times
+the seed belongs to the plateau. The first primitive identity
+puts the whole generated space in the seed plus the plateau,
+contrary to fullness since \(q_6\le5\). For this quotient
+eliminate earliest independent rows separately on each clock
+fiber in reverse order; the quotient clock stays diagonal and the
+primitive lower triangular. In particular \(q_3=1\) and
+\(4\le q_6\le5\). Also \(H\) is not clock-invariant:
+otherwise \(H^\perp\), of dimension at most four, would contain
+the independent clock pieces on all five labels by spectral
+interpolation.
+
+## The supported restriction and the single-label alternative
+
+Suppose first \(e_j\notin F_6^+\). If \(q_6=4\), choose
+nonzero \(\lambda\in F_6^-\) vanishing on \(S\).
+Then \(\lambda,C\lambda,A^T\lambda\) all vanish on \(S\)
+and at \(j\): for the last use \(\lambda_j=0\) and the absence
+of any later tap from \(j\) before row thirteen. They span at
+least two dimensions, since a common invariant line annihilating
+the forward constant would annihilate the full \(E_{11}^+\).
+Meanwhile \(F_6^-+CF_6^-\) vanishes at \(j\) and restricts to
+at least five dimensions on \(S\) by noninvariance of \(H\).
+Together these are at least seven dimensions in \(F_7^-\)
+vanishing at \(j\). This exhausts \(F_7^-\), and the reflected
+polynomial rows vanish there too, forcing \(e_j\perp E_7^-\),
+i.e. \(e_j\in F_6^+\), a contradiction. Hence \(q_6=5\).
+Now \(H^\perp\) is spanned by \(w,V,e_{20}\), so
+\(Cw\in\operatorname{span}(w,e_{20})\) by row \(h\).
+
+If instead \(e_j\in F_6^+\), then \(w\in E_6^+\) with model
+\(G\) and \(Aw\in E_7^+\) is supported strictly after \(h\).
+The second transfer therefore holds with \(Aw\) in place of
+\(V\), and the same five-label conclusion applies. The space
+of columns in \(H^\perp\) vanishing at \(h\) has dimension
+at most three because \(V_h\ne0\). It contains
+\(w,Cw,C^2w,Aw,e_{20}\); use \(C^2w=C^2U-c_j^2e_j\).
+If \(w,Cw,e_{20}\) were independent, they would span this
+space. Then \(C^2w\) forces all nonterminal nonzero entries
+of \(w\) to occur on at most two labels, and \(Aw\) would
+be supported there and at one, contradicting five labels.
+
+In both cases \(Cw\in\operatorname{span}(w,e_{20})\), so
+\(w\) off the terminal site is supported on one clock
+\(\alpha\ne1\) with nonzero mass.
+
+## A formal polynomial contradiction
+
+Let \(T_i\) be the space of formal polynomials \(P\) of degree
+at most \(i\) with \((BP(1-c))|_S\in F_i^-|_S\). Rank-nullity
+modulo the restricted pures gives
 \[
-              \int_0^1 G P=\sum_{i\in I} b_i w_i P(c_i),
+                   \dim T_i=i+1+q_i-r_i
 \]
-by the paid pairing and \(b_j=0\). A functional supported only at
-clock one is impossible by taking \(P=(1-x)G\). In particular
-this step does not assume \(j>1\) or that \(e_j\) has zero model.
+even for repeated labels and zero weights. These spaces are nested,
+and multiplication by the variable and integration \(J\) each
+raise the index by one, the latter by the reflected primitive
+discrepancy. Every \(P\in T_i\) with \(i\le6\) vanishes at
+zero by the terminal anchor and at \(1-\alpha\) by testing
+against \(w\).
 
-On each of \(I,S\), the restricted \(F_6^-\) has rank at least
-four. Otherwise a plateau occurs from grades two through six. Its
-space is invariant under both reflected operators and contains the
-second and third primitive discrepancies. In the same-clock causal
-quotient, the first nonzero clock times the seed would require the
-same diagonal to equal both half and one third of that clock. Hence
-the clock times the seed belongs to the plateau. The first primitive
-identity then puts the whole generated space in the seed plus this
-plateau, contrary to fullness. For the quotient, eliminate earliest
-independent rows separately on each clock fiber in reverse order;
-the quotient clock stays diagonal and the primitive lower triangular.
-If a plateau occurs already at grade two, all later pure spaces need
-not equal it; use instead that the actual third discrepancy belongs
-to grade three, contained in any plateau beginning at grade two or
-later.
+Thus \(T_3=0\): after rescaling the variable by \(1-\alpha\ne0\),
+a member and its first two primitives vanish at one, and its
+constant term is zero. These are independent conditions on its
+three positive coefficients (equivalently test against the first
+two moments after factoring \(x(1-x)\)). Hence \(r_3=5\).
+Since \(z\) annihilates the restricted \(E_5^-\), strict growth
+forces \(r_4=6,r_5=7,r_6=8\), already impossible if
+\(e_j\in F_6^+\).
 
-Thus \(\dim (F_6^-|_I)^\perp\le2\), forcing
-\(Cw=\alpha w+\beta e_{20}\). The three independent supported
-columns \(w,e_{20},AU-a_{jj}e_j\) similarly force
-\(\dim F_6^-|_S=4\). The same plateau argument excludes any
-vanishing gain through six on \(S\), so its pure ranks at grades
-three through six are \(1,2,3,4\).
-
-All nonterminal nonzero entries of \(w\) have clock \(\alpha\).
-The integral test above implies \(\alpha\ne1\) and
-\(m=\sum_{c_i=\alpha,\ i\in I} b_i w_i\ne0\). For every
-\(P\in\mathcal P_6\), integrate by parts, using the degree-seven
-test with \(x\mapsto\int_x^1 P(t)\,dt\), to obtain
+Finally \(q_4\ge2\) gives \(T_4\ne0\). A nonzero member after
+the same rescaling is proportional to
 \[
-  \sum_{i\in S} b_i (AU)_i P(c_i)
-      =\int_0^1 (JG) P=m\int_\alpha^1 P ,
-      \qquad JG(x)=\int_0^x G(t)\,dt .
+                    P=x(x-1)(5x^2-5x+1)
 \]
-The only earlier possible entry of \(AU\) is at the dead row.
-This quadrature needs at least five distinct labels on \(S\):
-both endpoints \(\alpha,1\) are present, so with at most two
-other labels the product of \((x-\alpha)(1-x)\) and the squared
-nodal product on those other labels is a degree-at-most-six
-contradiction. This holds also for \(\alpha>1\) or \(\alpha<0\).
+by the same vanishing conditions. The five formal polynomials
+\(P,xP,JP,x^2P,xJP\) all belong to the rescaled \(T_6\).
+Their coefficient minor on powers one through five is \(-1/4\).
+But \(\dim T_6=7+5-8=4\). This contradiction proves the claim.
 
-## The restricted cubic cannot fit
+All Hermite tests concern distinct labels with prescribed value
+and derivative. No individual tap is deduced from a pooled sum.
+The argument is written, not a Lean certificate.
 
-On \(S\) put \(y=1-c\), reverse the stage order, and normalize
-each reflected entry by its nonzero weight; the primitive is
-\(N=B_S^{-1}(A_{SS})^T B_S\) in the corresponding order.
-The normalized cubic \(d=Ny^2-y^3/3\) is nonzero by the ranks.
-Since the reflected third total rank is four and at least five
-labels occur, \(d=P(y)\) for a nonzero polynomial \(P\) of
-degree at most three, with \(P(0)=0\) by the literal terminal.
-At least two labels have \(P\ne0\), so \(d,yd\) span the
-two-dimensional normalized fourth pure space. Both \(Nd\)
-and \(Nd-(JP)(y)\) belong to it, by advance and by the scalar
-primitive discrepancy, respectively. Hence
-\[
-                    JP=(a+b y)P
-\]
-on at least five labels, therefore identically in degree at most
-four. The lowest term forces \(a=0\), and the primitive ratios
-\(1/(k+1)\) are distinct, so \(P\) is a monomial. But
-\(w\perp F_6^-\) now implies \(0=mP(1-\alpha)\), impossible.
-
-The denominator-sensitive steps are only the stated field-level
-seam results, live normalizations on \(S\), the two low primitive
-ratios, and scalar integrals of degrees at most thirteen. The
-real sign tests are applied to actual integrals, never to individual
-weights. The tap vector \(z\) was not assumed to vanish
-on repeated labels, and in fact its first component on \(S\) is
-essential. No equality between all reflected words and all rooted
-contexts is asserted.
-
-The [exact arithmetic replay](dirk14-first-receiver-index.py) checks the
-size and support bookkeeping, the integration identities, and a tapped
-order-four example. It does not certify the general theorem in Lean.
+The [exact arithmetic replay](dirk14-first-receiver-twelve.py) checks the
+formal-polynomial ranks, finite grade budgets and the crop bookkeeping.
+The [stage-thirteen proof](https://github.com/dzhang314/RKResearch/blob/c04290c714815939264fae603a436cb3296902e0/ai-generated/research/DIRK14-FIRST-RECEIVER-BOUND.md)
+and its original replay remain available at their pinned revision.

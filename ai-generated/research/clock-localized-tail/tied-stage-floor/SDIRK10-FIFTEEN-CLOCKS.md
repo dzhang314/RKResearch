@@ -5,9 +5,10 @@ tableau of width fifteen with all quadratic stage defects nonzero
 has at least seven distinct numerical abscissae. The substantive
 exclusion is the exactly-five-clock case, without assuming signs,
 clock ordering, or one fixed Gauss diagonal. Exactly six clocks
-are impossible already by the complete intersection. The seven-or-more
-clock cases and the central singleton remain open here; no change
-to the unrestricted \(15\)–\(17\) interval is claimed.
+are impossible already by the complete intersection. The seven-clock
+case has the placement restriction in §4 but remains open, as do
+the wider clock cases and the central singleton. The unrestricted
+\(15\)–\(17\) interval is unchanged.
 
 ## 1. The five-clock face is the fixed triple Gauss grid
 
@@ -157,3 +158,180 @@ No unknown real fifth defect is reduced or assumed integral.
 Exact replay: run `python3 -B check-sdirk10-fifteen-clocks.py` in this directory.
 All arithmetic is modular integer arithmetic at one split
 prime; there is no numerical search or Lean certificate.
+
+## 4. Seven clocks: placement of the Gauss triple
+
+**Scoped consequence.** In a real width-fifteen strict SDIRK
+tableau of ordinary order at least ten with nowhere-zero quadratic
+defect and exactly seven numerical clocks, exactly one clock is
+triple and the other six are double. The actual triple rows
+\(i_1<i_2<i_3\) satisfy \(i_1\le9\) and \(i_3\ge7\). This
+does not exclude the interior placements.
+
+If \(B_1=0\), the capacities in §1 allow at most thirteen
+pairs on seven labels, or at most five labels if \(A_3=0\).
+Thus \(B_1\) is nonzero and the capacity \(3+6\cdot2=15\)
+forces one triple at a Gauss clock \(a\). Factor
+\(U=(x-a)P(x,z)\), where \(P(x,0)=r(x)=L_5(x)/(x-a)\).
+The leading \(z^2\) coefficient of \(P\) is nonzero.
+Modulo \(P\), the second equation is \(S(x)+zD(x)\) with
+\(\deg D\le4\). Its two values at each of the six double
+labels vanish, so \(D=0\), and \(S\) has those six roots.
+Nor can \(S(a)=0\): at a root of \(P(a,z)\) it would give
+an intersection whose \(U\)-gradient vanishes. In particular
+the actual column \(P(\mathbf c,\mathbf g)\) is supported
+on the triple, and every entry there is nonzero by the same
+Jacobian test.
+
+Put \(\lambda_i=b_i P(c_i,g_i)/\int_0^1 r\).
+The denominator is \(\omega_a r(a)\ne0\) by Gauss quadrature.
+The paid moments of \(P g^k\), \(k=0,1,2\), make \(\lambda\)
+the functional evaluating degree-at-most-two polynomials in
+\(z\) at \(0\) on that triple. Hence every genuine grade-five
+profile is read by \(\lambda\) as its scalar value at \(a\):
+its actual restriction to \(c=a\) has \(z\)-degree at most
+two. This is a point read supported on the triple, not a
+clean physical row.
+
+### The virtual point costs at least six rows
+
+On the actual prefix through \(i_3\), the functionals
+\(\lambda^{\mathsf T}A^k\), \(0\le k\le5-j\), annihilate its
+pure grade-\(j\) space and read \(x^m\) as
+\(a^{k+m}m!/(k+m)!\). The first
+\(\min(j+1,6-j)\) consecutive rows and columns of this moment
+matrix have that rank: remove the powers of \(a\) and scale
+column \(m\) by \((m+n-1)!/m!\), with \(n\) the indicated
+minimum. The rows then have consecutive polynomial degrees
+evaluated at the consecutive integers \(m\).
+The actual prefix \(M=CA-AC-A^2\) is invertible and sends grade
+\(j-2\) into pure grade \(j\). The parity recurrence thus gives
+rank bounds \(1,2,4,5,6,6\); in particular \(i_3\ge6\).
+
+If \(i_3=6\), the last bound on grade five also gives
+\(\dim E_3|_{1,\ldots,6}=5\). The six global monomials
+\(1,x,x^2,x^3,z,xz\) have one relation on this prefix.
+Its scalar cubic is nonzero, since \(z(\alpha+\beta x)\)
+cannot vanish on even two distinct dirty clocks unless zero.
+The point tests impose \(p(a)=Jp(a)=J^2p(a)=0\) on that
+cubic; these fix its line as
+\((x-a)(x^2-4ax/5+a^2/10)\).
+The affine pure coefficient vanishes at \(a\) because all
+triple defects are nonzero. Thus, with \(Y=c/\gamma,\ t=a/\gamma\)
+and \(Z=2g/\gamma^2\), every **regular** row among the six
+obeys
+\[
+ Q_t(Y)+\nu Z=0,\qquad Q_t(Y)=Y^2-\tfrac45tY+t^2/10 .
+\]
+
+### Actual fourth, fifth and sixth reads exclude equality
+
+Normalize \(X=Y-1\), \(N=A/\gamma-I\),
+\(k(X)=1+2X-X^2\), \(h=k(u)\), \(u=X_2\).
+Use the first-row identities and the four low primitive outputs
+from §2. The same normalized equations hold irrespective of
+\(\gamma\): \(X=c/\gamma-1,\ Z=2g/\gamma^2,\ N=A/\gamma-I\),
+and all points enter these prefix tests only as the dimensionless
+values \(u\) and \(t=a/\gamma\) below.
+Opening clocks \(X\) are \(0,u,2-u\) for a star, and \(0,u,2u\)
+for arithmetic. Their defects are \(1,h,h\) or \(1,h,hL/D\),
+with \(D=u^3-4u^2-u+2,\ L=4u^3-12u^2+3u+2\).
+The first three clocks are distinct, so at most one is triple.
+
+If all three are regular, the opening interpolant \(f(X)\) of
+\(Z\) must be proportional to \(Q_t(1+X)\). A star gives
+\(f=k\), whose quadratic and linear coefficients demand \(t=5\)
+but whose constant coefficient then fails. In arithmetic the
+coefficients of \(f=1+\alpha X+\beta X^2\) are
+\(\alpha=2(u-2)(u^2+u-1)/D\),
+\(\beta=-(u-2)(u-1)^2/D\). Matching gives
+\(t=5u(2u-1)/(2(u-1)^2)\) and the first line of the table.
+If one opening row is triple, \(t\) is its \(Y\) value.
+Equate the ratios \(Q_t(Y)/Z\) at the two old regular rows.
+In a star the two siblings can be interchanged (no link between
+them, so their simultaneous row-column permutation is causal).
+A first-row triple in a star would require
+\(Q_1(1+u)=Q_1(3-u)\), impossible since the two labels are
+distinct and sum to \(4\ne4/5\). The remaining polynomial
+conditions, after removing the guarded opening factors, are:
+\[
+\begin{array}{c|l|c}
+ \text{opening / initial triple}&\text{necessary vanishing polynomial in }u&
+ \text{good prime}\\ \hline
+ \text{arithmetic / none}&4u^3-12u^2-3u+6&19\\
+ \text{star / second}&u^3-6u^2+21u-32&17\\
+ \text{arithmetic / first}&64u^3+31u^2-24u-12&17\\
+ \text{arithmetic / second}&u^6-11u^5+45u^4-68u^3-20u^2+21u+6&19\\
+ \text{arithmetic / third}&4u^2-12u-3&17
+\end{array}
+\]
+The last line also admits \(u=2\) before removing factors.
+In this case \(t=5\), all three old defects are \(1\),
+\(N(Z-1)=X(Z-1)\). The fourth row cannot have triple
+clock \(X=4\), which forces the old pair. A regular fourth
+row obeys \(Q_5(1+X)+Z/2=0\); if \(X=0\) its defect is \(1\),
+and if \(X\ne0\) the vanishing \(N(Z-1)\) forces \(Z=1\)
+and \(1+X=1\) or \(3\). Again it repeats an old pair.
+
+For each fixed family in the table put \(\Delta=Z-f(X)\),
+zero on the opening. The actual row four obeys \(N\Delta=0\).
+If a triple pair was in the opening, the slope at its clock
+is a unit, so row four cannot repeat that clock. Its regular
+defect is fixed by \(Q_t+\nu Z=0\), using a nonzero old read.
+After substituting this quadratic graph, \(N\Delta\) is
+at most cubic in the new clock and has the two exact old
+regular clock factors. The remaining slope is a unit in every
+tested residue, so the new clock and defect are determined.
+If no triple pair was in the opening, rows four to six must
+all be triple: its known clock at row four and \(N\Delta=0\)
+fix the defect. In either case the first four have full
+\(E_2\) rank, and the fourth strict taps are determined from
+the first three. The \(F_4=Z E_2\) corrections of
+\(NX^3\) and \(N(XZ)\) are therefore fixed by those four
+rows, exactly as in the five-clock proof.
+
+If initially one triple occurred, remaining triples must be
+rows five and six. At row five the two grade-three errors
+are quadratic in \(Z\); the exact old triple-pair factor
+is common, because at a repeated pair the invertible \(E_2\)
+tap solve gives the old row padded by zeros. The two
+remaining linears have a unit determinant, excluding another
+pair there.
+
+If initially none occurred, use one genuine row-five
+quadratic and its exact old root to fix the candidate distinct
+second triple defect. Its modular leading coefficient is a unit;
+all denominators, nonzero defect and rank-five \(E_3\) on the
+first five are checked. For row six use any invertible
+five-input minor of the \(E_3\) reads to determine its five
+strict taps, quadratic in the hypothetical \(Z\).
+For each of the grade-four inputs \(X^4,X^2 Z,Z^2\),
+the genuine \(N\) output minus its scalar primitive is in
+\(F_5=Z E_3\). On the triple fibre this is \(Z\) times a
+linear polynomial in \(Z\), determined already by the
+two known triple reads. Thus comparison at row six gives
+quadratics, each with both old triple defects as **exact**
+roots by the same padded-tap uniqueness. At least one
+quadratic is nonzero modulo the selected prime, excluding
+any third distinct defect.
+
+The replay factors each fixed polynomial from the table at
+its indicated prime, with degree unchanged. It tests only
+units and nonzero polynomials in these finite residue
+factors. The actual \(u\) is integral at that prime by the
+unit leading coefficient of its polynomial; all later
+fixed quantities are reconstructed by tested unit
+inversions. Nonzero residue certificates therefore lift
+without reducing a free unknown real stage. The edge
+case \(i_3=6\) is excluded, giving \(i_3\ge7\).
+
+Finally the [saturated weighted transpose](../../../lower-bounds/characteristic-zero/sdirk_saturated_weighted_mirror_duality_20261123.md)
+in reversed physical order is a genuine strict order-ten
+tableau: \(B=\operatorname{diag}b\) is invertible by the
+complete-intersection weights, irrespective of signs. Its
+clock is \(1-c\) and its defect a nonzero common scalar
+multiple of \(g\), so it preserves the triple and double
+multiplicities. The bound there is \(16-i_1\ge7\), hence
+\(i_1\le9\).
+
+Exact replay: run `python3 -B check-sdirk10-seven-triple-edge.py` in this directory.

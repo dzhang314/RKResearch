@@ -168,6 +168,16 @@ verify this conditional bound over any field in Lean 4.34.1 and
 4.36.0. The kernel and cut-rank bounds follow from the same ordered
 minor argument, without endpoint conditions or an order on the field.
 
+The same Lean audit also allows **separated runs**: choose at least
+39 adjacent links between zero-diagonal stages and at least 38
+sources of two consecutive chosen links. The ordinary matrix gains
+one pivot per link; the square gains one per two-link source except
+for at most two sources crossing any given cut. There is no
+requirement to put all the sources in one run. In particular, given
+38 distinct two-link sources, their union of links has at least
+39 members: the successor of the largest source belongs to the
+union but is not itself one of the chosen sources.
+
 **How many zero diagonal sites are necessary?** Take \(H=\lfloor(p-2)/3\rfloor\ge4\), \(D=(2H+2-Z)_+\) and \(d=\min(D,\lfloor H/2\rfloor-2)\). Set \(a=\lfloor d/2\rfloor,\ b=\lfloor(d+4)/8\rfloor\). When \(d=0\) use only the ordinary bound. Otherwise pair these starts:
 \[
  \begin{array}{ll}

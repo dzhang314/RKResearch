@@ -116,3 +116,22 @@ private theorem order256_z78_linked40 {K : Type*} [Field K] {s a : ℕ}
 
 #check @order256_z78_linked40
 #print axioms order256_z78_linked40
+
+/-- Selected links and two-link sources supply the existing path's budgets. -/
+private theorem order256_z78_selected_links {K : Type*} [Field K] {s : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (ho : HasACWordOrder 256 A b) (ha : A.IsLowerTriangular) (E T : Finset (Fin s))
+    (cap : (zeroDiagonalSites A Finset.univ).card ≤ 78) (edges : 39 ≤ E.card) (chains : 38 ≤ T.card)
+    (links : ∀ i ∈ E, ∃ j : Fin s, j.val = i.val+1 ∧ A i i = 0 ∧ A j j = 0 ∧
+      volterra A (Reverse.coordinate i) j ≠ 0)
+    (triples : ∀ i ∈ T, i ∈ E ∧ ∃ j ∈ E, j.val = i.val+1) : 5752 ≤ s := by
+  obtain ⟨square, solo⟩ := volterra_selected_link_budgets ha E T links triples
+  refine order256_square42_kernel39 ho ha ?_
+    (solo.trans ((Nat.sub_le_sub_right cap _).trans (Nat.sub_le_sub_left edges 78)))
+  intro t ht
+  obtain ⟨small, paid⟩ := square t ht
+  have kept := Nat.le_sub_of_add_le ((Nat.add_le_add_left small 36).trans chains)
+  exact paid.trans (Nat.add_le_add_right ((Nat.sub_le_sub_right cap _).trans (Nat.sub_le_sub_left kept 78)) _)
+
+#check @order256_z78_selected_links
+#print axioms order256_z78_selected_links

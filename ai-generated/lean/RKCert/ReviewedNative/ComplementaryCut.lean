@@ -288,10 +288,9 @@ theorem volterra_complementary_cut (ha : A.IsLowerTriangular)
   omega
 
 private theorem rank_add_shifted_pivots (M : Matrix (Fin s) (Fin s) K)
-    (lower : M.IsLowerTriangular) (D U : Finset (Fin s)) {a b d : ℕ} (room : b ≤ s)
+    (lower : M.IsLowerTriangular) (D U : Finset (Fin s)) {d : ℕ} (room : ∀ i ∈ U, i.val+d < s)
     (dis : Disjoint D U) (live : ∀ i ∈ D, M i i ≠ 0)
-    (inside : ∀ i ∈ U, a ≤ i.val ∧ i.val+d < b)
-    (band : ∀ i j : Fin s, a ≤ j.val → j.val ≤ i.val → i.val < b → i.val < j.val+d → M i j = 0)
+    (band : ∀ i ∈ U, ∀ j k : Fin s, k.val = i.val+d → i < j → j ≤ k → M k j = 0)
     (tap : ∀ i ∈ U, ∀ j : Fin s, j.val = i.val+d → M j i ≠ 0)
     (side : Fin s → Prop) [DecidablePred side]
     (keep : ∀ i ∈ U, ∀ j : Fin s, j.val = i.val+d → side i → side j) :
@@ -299,7 +298,7 @@ private theorem rank_add_shifted_pivots (M : Matrix (Fin s) (Fin s) K)
   classical
   let T := (D ∪ U).filter side
   let c (i : T) : {j : Fin s // side j} := ⟨i.val, (Finset.mem_filter.mp i.property).2⟩
-  let shift (i : Fin s) (hi : i ∈ U) : Fin s := ⟨i.val+d, (inside i hi).2.trans_le room⟩
+  let shift (i : Fin s) (hi : i ∈ U) : Fin s := ⟨i.val+d, room i hi⟩
   let r (i : T) : {j : Fin s // side j} :=
     if hi : i.val ∈ U then ⟨shift i.val hi, keep i.val hi _ rfl (c i).property⟩ else c i
   have count : T.card = (D.filter side).card + (U.filter side).card := by
@@ -309,15 +308,12 @@ private theorem rank_add_shifted_pivots (M : Matrix (Fin s) (Fin s) K)
   rw [← count, ← Fintype.card_coe T]
   refine card_le_rank_of_ordered_minor (M.toBlock side side) r c ?_ ?_
   · intro i j hij
-    have h : i.val.val < j.val.val := hij
     by_cases hi : i.val ∈ U
     · change M (r i).val j.val = 0
       rw [show (r i).val = shift i.val hi by simp [r, hi]]
       by_cases before : shift i.val hi < j.val
       · exact lower before
-      · have near : j.val.val ≤ (shift i.val hi).val := le_of_not_gt before
-        have close : (shift i.val hi).val < j.val.val+d := Nat.add_lt_add_right h d
-        exact band _ _ ((inside _ hi).1.trans h.le) near (inside _ hi).2 close
+      · exact band i.val hi j.val _ rfl (show i.val < j.val from hij) (le_of_not_gt before)
     · change M (r i).val j.val = 0
       rw [show (r i).val = i.val by simp [r, c, hi]]
       exact lower (show i.val < j.val from hij)
@@ -341,6 +337,129 @@ private theorem square_term_outside (M : Matrix (Fin s) (Fin s) K)
     · rw [lower lt, zero_mul]
     · rw [iz, zero_mul]
 
+/-- Selected adjacent explicit links pay kernel pivots. A selected source
+with two consecutive links also pays a square pivot, except when those
+two steps cross the cut. No condition on the gaps between selections is needed. -/
+theorem volterra_selected_link_budgets
+    (ha : A.IsLowerTriangular) (E T : Finset (Fin s))
+    (links : ∀ i ∈ E, ∃ j : Fin s, j.val = i.val+1 ∧ A i i = 0 ∧ A j j = 0 ∧
+      volterra A (coordinate i) j ≠ 0)
+    (triples : ∀ i ∈ T, i ∈ E ∧ ∃ j ∈ E, j.val = i.val+1) :
+    (∀ t ≤ s,
+      let loss := (T.filter (fun i => i.val < t ∧ t ≤ i.val+2)).card
+      loss ≤ 2 ∧ s ≤ ((zeroDiagonalSites A Finset.univ).card - (T.card-loss)) + volterraCutSquareRank A t) ∧
+    finrank K (volterra A).ker ≤ (zeroDiagonalSites A Finset.univ).card - E.card := by
+  classical
+  let M := volterraMat A
+  let D := Finset.univ.filter (fun i : Fin s => A i i ≠ 0)
+  have tri : M.IsLowerTriangular := lowerTriangular_volterraMatrix ha (nodes A)
+  have zdiag (i : Fin s) (h : A i i = 0) : M i i = 0 := by
+    simp only [M, volterraMat, volterraMatrix_diagonal ha, h, zero_pow (by decide : 2 ≠ 0), neg_zero]
+  have edge (i) (mi : i ∈ E) (j : Fin s) (adj : j.val = i.val+1) :
+      A i i = 0 ∧ A j j = 0 ∧ M j i ≠ 0 := by
+    obtain ⟨j', hv, zi, zj, hop⟩ := links i mi
+    have e : j' = j := Fin.ext (hv.trans adj.symm)
+    subst j'
+    refine ⟨zi, zj, ?_⟩
+    rw [volterra_apply_eq_mulVec] at hop
+    change row (M j) (coordinate i) ≠ 0 at hop
+    rwa [row_coordinate] at hop
+  have bound1 (i) (mi : i ∈ E) : i.val+1 < s := by
+    obtain ⟨j, e, _, _, _⟩ := links i mi
+    exact e ▸ j.isLt
+  have dis : Disjoint D E := Finset.disjoint_left.mpr fun i hi mi => by
+    obtain ⟨_, _, zi, _, _⟩ := links i mi
+    exact (Finset.mem_filter.mp hi).2 zi
+  have band1 (i) (mi : i ∈ E) (j k : Fin s) (e : k.val = i.val+1) (ij : i < j) (jk : j ≤ k) :
+      M k j = 0 := by
+    have l : i.val < j.val := ij
+    have r : j.val ≤ k.val := jk
+    rw [show j = k from Fin.ext (by omega)]
+    exact zdiag k (edge i mi k e).2.1
+  have bound2 (i) (mi : i ∈ T) : i.val+2 < s := by
+    obtain ⟨_, j, mj, e⟩ := triples i mi
+    have b := bound1 j mj
+    omega
+  have chain (i) (mi : i ∈ T) (k : Fin s) (e : k.val = i.val+2) :
+      ∃ j : Fin s, j.val = i.val+1 ∧ M i i = 0 ∧ M j j = 0 ∧ M k k = 0 ∧ M j i ≠ 0 ∧ M k j ≠ 0 := by
+    obtain ⟨ei, j, ej, jv⟩ := triples i mi
+    obtain ⟨zi, zj, h⟩ := edge i ei j jv
+    obtain ⟨_, zk, h'⟩ := edge j ej k (by omega)
+    exact ⟨j, jv, zdiag i zi, zdiag j zj, zdiag k zk, h, h'⟩
+  have band2 (i) (mi : i ∈ T) (j k : Fin s) (e : k.val = i.val+2) (ij : i < j) (jk : j ≤ k) :
+      (M*M) k j = 0 := by
+    obtain ⟨m, mv, _, zm, zk, _, _⟩ := chain i mi k e
+    have left : i.val < j.val := ij
+    have right : j.val ≤ k.val := jk
+    have zj : M j j = 0 := by
+      rcases (show j.val = m.val ∨ j.val = k.val by omega) with em | ek
+      · rwa [show j = m from Fin.ext em]
+      · rwa [show j = k from Fin.ext ek]
+    rw [Matrix.mul_apply]
+    refine Finset.sum_eq_zero fun r _ => square_term_outside M tri zk zj ?_
+    rintro ⟨low, high⟩
+    have l : j.val < r.val := low
+    have h : r.val < k.val := high
+    omega
+  have tap2 (i) (mi : i ∈ T) (k : Fin s) (e : k.val = i.val+2) : (M*M) k i ≠ 0 := by
+    obtain ⟨j, jv, zi, _, zk, first, second⟩ := chain i mi k e
+    rw [Matrix.mul_apply, Finset.sum_eq_single j]
+    · exact mul_ne_zero second first
+    · intro r _ ne
+      apply square_term_outside M tri zk zi
+      rintro ⟨low, high⟩
+      have l : i.val < r.val := low
+      have h : r.val < k.val := high
+      exact ne (Fin.ext (by omega))
+    · simp
+  have all := Finset.card_filter_add_card_filter_not (s:=Finset.univ) (fun i : Fin s => A i i = 0)
+  rw [Finset.card_univ, Fintype.card_fin] at all
+  change (zeroDiagonalSites A Finset.univ).card + D.card = s at all
+  have live (i) (mi : i ∈ D) : M i i ≠ 0 := volterra_live_diagonal ha (Finset.mem_filter.mp mi).2
+  constructor
+  · intro t _
+    let crosses (i : Fin s) := i.val < t ∧ t ≤ i.val+2
+    let U := T.filter fun i => ¬ crosses i
+    let head := beforeCut (s:=s) t
+    have picked (i) (mi : i ∈ U) : i ∈ T := (Finset.mem_filter.mp mi).1
+    have gate (i) (mi : i ∈ U) (j : Fin s) (adj : j.val = i.val+2) : head i ↔ head j := by
+      have h : ¬ (i.val < t ∧ t ≤ i.val+2) := (Finset.mem_filter.mp mi).2
+      change i.val < t ↔ j.val < t
+      omega
+    have side (p : Fin s → Prop) [DecidablePred p]
+        (stay : ∀ i ∈ U, ∀ j : Fin s, j.val = i.val+2 → p i → p j) :=
+      rank_add_shifted_pivots (M*M) (tri.mul tri) D U (d:=2) (fun i h => bound2 i (picked i h))
+        (dis.mono_right (show U ⊆ E from fun i h => (triples i (picked i h)).1))
+        (fun i h => by rw [square_diagonal M tri]; exact mul_ne_zero (live i h) (live i h))
+        (fun i h => band2 i (picked i h)) (fun i h => tap2 i (picked i h)) p stay
+    have left := side head (fun i hi j e => (gate i hi j e).mp)
+    have right := side (fun i => ¬ head i) (fun i hi j e => mt (gate i hi j e).mpr)
+    have d := Finset.card_filter_add_card_filter_not (s:=D) head
+    have u := Finset.card_filter_add_card_filter_not (s:=U) head
+    have total := Finset.card_filter_add_card_filter_not (s:=T) crosses
+    change (T.filter crosses).card + U.card = T.card at total
+    have sub : ((T.filter crosses).map Fin.valEmbedding) ⊆ Finset.Ico (t-2) t := by
+      intro j hj
+      obtain ⟨i, mi, rfl⟩ := Finset.mem_map.mp hj
+      obtain ⟨lo, hi⟩ : i.val < t ∧ t ≤ i.val+2 := (Finset.mem_filter.mp mi).2
+      exact Finset.mem_Ico.mpr ⟨by change t-2 ≤ i.val; omega, lo⟩
+    have atMost := Finset.card_le_card sub
+    rw [Finset.card_map, Nat.card_Ico] at atMost
+    refine ⟨by change (T.filter crosses).card ≤ 2; omega, ?_⟩
+    change s ≤ (zeroDiagonalSites A Finset.univ).card-(T.card-(T.filter crosses).card) +
+      (((M*M).toBlock head head).rank + ((M*M).toBlock (fun i => ¬ head i) (fun i => ¬ head i)).rank)
+    omega
+  · have cap := rank_add_shifted_pivots M tri D E (d:=1) bound1 dis live band1
+      (fun i h j e => (edge i h j e).2.2) (fun _ => True) (fun _ _ _ _ _ => trivial)
+    simp only [Finset.filter_true] at cap
+    have mono : (M.toBlock (fun _ => True) (fun _ => True)).rank ≤ M.rank :=
+      Matrix.rank_submatrix_le M Subtype.val Subtype.val
+    have eq : volterra A = M.mulVecLin := LinearMap.ext (volterra_apply_eq_mulVec A)
+    have dim := (volterra A).finrank_range_add_finrank_ker
+    have rankEq : M.rank = finrank K (volterra A).range := by rw [eq, Matrix.rank]
+    rw [Module.finrank_fin_fun, ← rankEq] at dim
+    omega
+
 /-- A consecutive run with zero diagonal and nonzero physical Volterra links
 pays both kernel budgets. No order or output assumptions are needed. -/
 theorem volterra_linked_run_budgets
@@ -351,103 +470,32 @@ theorem volterra_linked_run_budgets
     (∀ t ≤ s, s ≤ ((zeroDiagonalSites A Finset.univ).card - (L-4)) + volterraCutSquareRank A t) ∧
     finrank K (volterra A).ker ≤ (zeroDiagonalSites A Finset.univ).card - (L-1) := by
   classical
-  let M := volterraMat A
-  let D := Finset.univ.filter (fun i : Fin s => A i i ≠ 0)
-  let U (d : ℕ) (B : Finset ℕ) : Finset (Fin s) :=
-    ((Finset.Ico a (a+L-d)) \ B).attachFin fun j hj =>
-      ((Finset.mem_Ico.mp (Finset.mem_sdiff.mp hj).1).2).trans_le ((Nat.sub_le (a+L) d).trans room)
-  have chosen (d B) (i : Fin s) (hi : i ∈ U d B) :
-      (a ≤ i.val ∧ i.val+d < a+L) ∧ i.val ∉ B := by
-    have h := Finset.mem_sdiff.mp ((Finset.mem_attachFin _).mp hi)
-    exact ⟨⟨(Finset.mem_Ico.mp h.1).1, by have := (Finset.mem_Ico.mp h.1).2; omega⟩, h.2⟩
-  have card (d B) : L-d-B.card ≤ (U d B).card := by
-    have c := Finset.le_card_sdiff B (Finset.Ico a (a+L-d))
-    rw [Nat.card_Ico] at c
-    simp only [U, Finset.card_attachFin]
+  let U (d : ℕ) : Finset (Fin s) :=
+    (Finset.Ico a (a+L-d)).attachFin fun j hj =>
+      (Finset.mem_Ico.mp hj).2.trans_le ((Nat.sub_le (a+L) d).trans room)
+  have mem (d) (i : Fin s) : i ∈ U d ↔ a ≤ i.val ∧ i.val+d < a+L := by
+    simp only [U, Finset.mem_attachFin, Finset.mem_Ico]
     omega
-  have dis (d B) : Disjoint D (U d B) := Finset.disjoint_left.mpr fun i hi hu =>
-    (Finset.mem_filter.mp hi).2 (zeros i (chosen d B i hu).1.1 (by have := (chosen d B i hu).1.2; omega))
-  have tri : M.IsLowerTriangular := lowerTriangular_volterraMatrix ha (nodes A)
-  have zdiag (i : Fin s) (lo : a ≤ i.val) (hi : i.val < a+L) : M i i = 0 := by
-    simp only [M, volterraMat, volterraMatrix_diagonal ha, zeros i lo hi, zero_pow (by decide : 2 ≠ 0), neg_zero]
-  have one (i j : Fin s) (lo : a ≤ i.val) (adj : j.val = i.val+1) (hi : j.val < a+L) :
-      M j i ≠ 0 := by
-    have h := links i j lo adj hi
-    rw [volterra_apply_eq_mulVec] at h
-    change row (M j) (coordinate i) ≠ 0 at h
-    rwa [row_coordinate] at h
-  have band1 (i j : Fin s) (lo : a ≤ j.val) (ji : j.val ≤ i.val) (hi : i.val < a+L)
-      (near : i.val < j.val+1) : M i j = 0 := by
-    rw [show j = i from Fin.ext (by omega)]
-    exact zdiag i (lo.trans ji) hi
-  have off (i j : Fin s) (lo : a ≤ j.val) (ji : j.val ≤ i.val) (hi : i.val < a+L)
-      (k : Fin s) (outside : ¬ (j < k ∧ k < i)) : M i k * M k j = 0 :=
-    square_term_outside M tri (zdiag i (lo.trans ji) hi) (zdiag j lo (ji.trans_lt hi)) outside
-  have band2 (i j : Fin s) (lo : a ≤ j.val) (ji : j.val ≤ i.val) (hi : i.val < a+L)
-      (near : i.val < j.val+2) : (M*M) i j = 0 := by
-    rw [Matrix.mul_apply]
-    refine Finset.sum_eq_zero fun k _ => off i j lo ji hi k ?_
-    rintro ⟨left, right⟩
-    have l : j.val < k.val := left
-    have r : k.val < i.val := right
+  have count (d) : (U d).card = L-d := by
+    simp only [U, Finset.card_attachFin, Nat.card_Ico]
     omega
-  have two (i j : Fin s) (lo : a ≤ i.val) (adj : j.val = i.val+2) (hi : j.val < a+L) :
-      (M*M) j i ≠ 0 := by
-    let k : Fin s := ⟨i.val+1, by have := j.isLt; omega⟩
-    rw [Matrix.mul_apply, Finset.sum_eq_single k]
-    · exact mul_ne_zero (one k j (by change a ≤ i.val+1; omega) (by change j.val = i.val+1+1; omega) hi)
-        (one i k lo rfl (by change i.val+1 < a+L; omega))
-    · intro k' _ ne
-      apply off j i lo (by omega) hi k'
-      rintro ⟨left, right⟩
-      apply ne
-      apply Fin.ext
-      change k'.val = i.val+1
-      have l : i.val < k'.val := left
-      have r : k'.val < j.val := right
+  have chosen (i) (mi : i ∈ U 1) : ∃ j : Fin s, j.val = i.val+1 ∧ A i i = 0 ∧ A j j = 0 ∧
+      volterra A (coordinate i) j ≠ 0 := by
+    obtain ⟨lo, hi⟩ := (mem 1 i).mp mi
+    let j : Fin s := ⟨i.val+1, hi.trans_le room⟩
+    exact ⟨j, rfl, zeros i lo (by omega), zeros j (by change a ≤ i.val+1; omega) hi, links i j lo rfl hi⟩
+  have double (i) (mi : i ∈ U 2) : i ∈ U 1 ∧ ∃ j ∈ U 1, j.val = i.val+1 := by
+    obtain ⟨lo, hi⟩ := (mem 2 i).mp mi
+    let j : Fin s := ⟨i.val+1, by omega⟩
+    refine ⟨(mem 1 i).mpr ⟨lo, by omega⟩, j, (mem 1 j).mpr ⟨?_, ?_⟩, rfl⟩
+    · change a ≤ i.val+1
       omega
-    · simp
-  have all := Finset.card_filter_add_card_filter_not (s:=Finset.univ) (fun i : Fin s => A i i = 0)
-  rw [Finset.card_univ, Fintype.card_fin] at all
-  change (zeroDiagonalSites A Finset.univ).card + D.card = s at all
-  have live (i) (mi : i ∈ D) : M i i ≠ 0 := volterra_live_diagonal ha (Finset.mem_filter.mp mi).2
-  constructor
-  · intro t ht
-    let B := Finset.Ico (t-2) t
-    let head := beforeCut (s:=s) t
-    have gate (i) (mi : i ∈ U 2 B) (j : Fin s) (adj : j.val = i.val+2) : head i ↔ head j := by
-      change i.val < t ↔ j.val < t
-      refine ⟨fun pre => ?_, by omega⟩
-      by_contra post
-      exact (chosen 2 B i mi).2 (Finset.mem_Ico.mpr ⟨by omega, pre⟩)
-    have side (p : Fin s → Prop) [DecidablePred p]
-        (stay : ∀ i ∈ U 2 B, ∀ j : Fin s, j.val = i.val+2 → p i → p j) :=
-      rank_add_shifted_pivots (M*M) (tri.mul tri) D (U 2 B) room (dis 2 B)
-        (fun i h => by rw [square_diagonal M tri]; exact mul_ne_zero (live i h) (live i h))
-        (fun i h => (chosen 2 B i h).1) band2
-        (fun i h j e => two i j (chosen 2 B i h).1.1 e (by rw [e]; exact (chosen 2 B i h).1.2)) p stay
-    have left := side head (fun i hi j e => (gate i hi j e).mp)
-    have right := side (fun i => ¬ head i) (fun i hi j e => mt (gate i hi j e).mpr)
-    have d := Finset.card_filter_add_card_filter_not (s:=D) head
-    have u := Finset.card_filter_add_card_filter_not (s:=U 2 B) head
-    have count := card 2 B
-    rw [show B.card = t-(t-2) from Nat.card_Ico (t-2) t] at count
-    change s ≤ (zeroDiagonalSites A Finset.univ).card-(L-4) +
-      (((M*M).toBlock head head).rank + ((M*M).toBlock (fun i => ¬ head i) (fun i => ¬ head i)).rank)
-    omega
-  · have cap := rank_add_shifted_pivots M tri D (U 1 ∅) room (dis 1 ∅) live
-      (fun i h => (chosen 1 ∅ i h).1) band1
-      (fun i h j e => one i j (chosen 1 ∅ i h).1.1 e (by rw [e]; exact (chosen 1 ∅ i h).1.2))
-      (fun _ => True) (fun _ _ _ _ _ => trivial)
-    simp only [Finset.filter_true] at cap
-    have mono : (M.toBlock (fun _ => True) (fun _ => True)).rank ≤ M.rank :=
-      Matrix.rank_submatrix_le M Subtype.val Subtype.val
-    have count := card 1 ∅
-    simp only [Finset.card_empty, Nat.sub_zero] at count
-    have eq : volterra A = M.mulVecLin := LinearMap.ext (volterra_apply_eq_mulVec A)
-    have dim := (volterra A).finrank_range_add_finrank_ker
-    have rankEq : M.rank = finrank K (volterra A).range := by rw [eq, Matrix.rank]
-    rw [Module.finrank_fin_fun, ← rankEq] at dim
-    omega
+    · change i.val+1+1 < a+L
+      omega
+  obtain ⟨square, solo⟩ := volterra_selected_link_budgets ha (U 1) (U 2) chosen double
+  refine ⟨fun t ht => ?_, by simpa only [count] using solo⟩
+  obtain ⟨loss, paid⟩ := square t ht
+  have size := count 2
+  omega
 
 end RKResearch.Certified.Graded

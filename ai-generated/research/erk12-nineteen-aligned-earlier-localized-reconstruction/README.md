@@ -1919,17 +1919,12 @@ made.
 
 Under the hypotheses of §14, let \(r=3\) and
 \(\dim N=2\), where \(N=E_6\cap\ker B\) as in §16.
-We obtain exclusions for the five-effective case, but one
-subcase remains open. Integrating from the terminal makes
-\(b\odot g\) zero on all raw entries of \(g=\varphi(c)-f\).
-This does not make its product with \(A\) zero on the raw
-input coordinates.
-
-**Status.** The nondegenerate cubic case with both endpoints
-effective needs an additional identity to eliminate a raw term
-in the third backward read. The first two backward reads and
-the other cases below do not use that identity. In particular
-we do not yet exclude five effective clocks in full generality.
+All five-effective configurations are excluded. The final cubic
+case uses the first-eight-stage constraints and an exact scalar
+elimination, not a third backward read. Integrating from the
+terminal makes \(b\odot g\) zero on all raw entries of
+\(g=\varphi(c)-f\); it does not make its product with \(A\) zero
+on the raw input coordinates.
 
 As in §16, \(N=U\) by dimension. The raw restrictions have
 rank one or two. There are respectively three or four raws,
@@ -2071,7 +2066,7 @@ of \(d\) have the same clock and amplitude.
 
 The first-five calculation forces \(i\in\{2,4,5\}\) and
 \(c_i=c_4=c_5=2c_3\). The next three rows give further necessary
-equations on the fit. These do not exclude this case.
+equations on the fit for the elimination below.
 
 **Necessary conditions.** With t = c₃ ≠ 0 and φ₃ its cubic leading
 coefficient,
@@ -2242,6 +2237,83 @@ the two determinant conditions, also when φ has a repeated root.
 They remain separate from the first two backward reads of §17;
 no assertion of independence or global closure is made.
 
+#### Exclude the remaining cubic by exact elimination
+
+The first two backward conditions and the first forward determinant
+give a finite algebraic test. It does not require choosing which
+physical raw stage is exceptional.
+
+Work in reflected clocks \(x,y,z\), retaining their specified order
+and normalizing \(u\) to be monic. For \(j=0,1\), define
+\[
+ (M_j)_{mn}=\int_0^1 X^{m+n+j}X(1-X)(X-x)(X-y)\,dX,
+ \qquad 0\le m,n\le3.
+\]
+The hull moments of (17.1) give \(M_1u=zM_0u\), with \(u\)
+identified here with its coefficient column. The first two backward
+conditions give \(pu=qu=0\), where \(p,q\) evaluate
+\(J[Xu](x)\) and
+\(F(x)J[X(X-x)u](y)-F(y)J[X(X-x)u](x)\).
+One can remove the nonzero factors \(x^2\) and \(xy(y-x)\) from
+the respective rows.
+
+The matrix \(M_0\) is invertible. Otherwise a nonzero kernel
+polynomial \(v\in P_3\) gives \((X-x)(X-y)v\) in the span of
+\(D_5,D_4\), by orthogonality to \(P_3\) for \(X(1-X)\).
+Evaluating at \(x,y\) makes their ratios \(D_4/D_5\) equal.
+But the degree-six polynomial \((X-x)(X-y)(X-z)u\) is in
+the same orthogonal space and has the form
+\((\alpha X+\beta)D_5+\gamma D_4\) with \(\alpha\ne0\).
+Its zeros at \(x,y\) contradict equality of the ratios.
+Both span identities follow from the orthogonality of
+\(D_4,D_5,XD_5\) to \(P_3\) and their distinct degrees.
+
+Set \(T=(\operatorname{adj}M_0)M_1\). Each row of the three
+matrices \((p,q,pT,qT)\), \((p,q,pT,pT^2)\), and
+\((p,q,qT,qT^2)\) kills \(u\), so their determinants vanish.
+After dividing out their common \(\det M_0\) factor and
+taking primitive integer parts, call the polynomials
+\(A_*,B_*,D_*\). The gcd of the two \(y\)-resultants of \(A_*\)
+against \(B_*,D_*\) has degree 372 and is proportional to
+\[
+                x^{26}D_5(x)^{36}F'(x)^2G(x),\qquad \deg G=156.
+\]
+Since \(xD_5(x)\ne0\), only \(F'\) and \(G\) need be tested.
+
+Both have leading coefficient a unit at 1009, so \(x\) is integral
+there. In each residue algebra the leading coefficient of \(A_*\)
+as a polynomial in \(y\) is also a unit, giving integrality of \(y\).
+If \(F'(x)=0\), both \(A_*,B_*\) contain \(y-x\) over
+\(\mathbb Q[x]/(F')\). Use the two quotients before reduction
+because \(y\ne x\) in characteristic zero. Their pseudo-remainders
+give a unit constant modulo 1009.
+
+In the \(G\) case the pseudo-remainders of \(A_*,B_*\) instead give
+a linear polynomial with unit leading coefficient, fixing the
+residue of \(y\). The determinant of \(M_0\) and the monic
+normalization cofactor of \((p,q,pT)\) are units at the resulting
+pair. This makes \(u\) integral and reconstructs it from those rows;
+\(M_1u=zM_0u\) gives integral \(z\). With \(a=1-z\) and
+\(\varphi(X)=-u(1-X)\), the derivative condition in \(t\) has
+leading coefficient 20, so \(t\) is integral too. In the forward
+determinant replace \(M\) by the cleared polynomial
+\[
+ X^2(X-2t)^2\left((3\varphi(2t)-4t^3\varphi_3)X-t\varphi(0)\right).
+\]
+No inverse of the eighth-clock denominator is needed after
+reduction. The resulting first determinant and the derivative
+cubic have pseudo-remainders ending in a unit constant modulo 1009.
+
+The [exact replay](rk17_cubic_elimination.py) implements the
+rational projections and the finite algebra tests. This is a
+characteristic-zero contradiction: the nonzero projection and
+successive reconstruction equations make the coordinates algebraic.
+At any valuation above 1009, the checked leading coefficients and
+matrix cofactors allow reduction to the residue field, where the
+unit identities contradict the necessary equations. Thus the last
+case of §17 is excluded without using a third backward identity.
+
+
 ### The fit vanishes at the origin
 
 Now \(h_1\ne0\): a living silent origin would waste one of
@@ -2331,8 +2403,7 @@ to be monic. Its roots are among \(0,1\) and the roots of
 Multiplying the primitive by 5 and reducing gives the
 contradiction \(t^5=0\).
 
-With §16, this leaves only the unresolved five-effective case
-described in §17 at \(r=3\). To see that these are all ranks,
+Together with §§16–17, this excludes \(r=3\). To see that these are all ranks,
 \(N\) contains the rank-two \(U\).
 There are always at least four living \(h\)-silent slots: at least
 three effective clocks are needed; with exactly three the terminal
@@ -2341,14 +2412,11 @@ cancellation requires two additional slots. A rank-one raw restriction
 leaves at least eleven living \(h\)-active slots, so at most four raws;
 rank two leaves at least ten, so at most five raws. In either case
 \(\dim N\le3\), and §16 excludes dimension three.
-The \(r=4\) case of §14 is not excluded here; the unrestricted
-real ERK12 stage interval remains **19–20**.
-
-The established three- and four-effective exclusions at \(r=3\)
-transfer to every ordered coefficient field by the same finite
-existential argument as in §14, including the rank and pool
-predicates. No conclusion about the unresolved cubic subcase is
-transferred.
+The \(r=4\) case is treated separately in §§19–20. The
+\(r=3\) exclusion transfers to every ordered coefficient field
+by the same finite existential argument as in §14, including
+the rank and pool predicates. The unrestricted real ERK12
+stage interval remains **19–20**.
 
 ## 19. At head length four only two raw stages can remain
 
@@ -2628,3 +2696,18 @@ The hull times \(P_3\) contradicts the two coprime minors for
 \(\epsilon=1\) in the [same exact replay](two_weights_mod13.py).
 This excludes \(r=4\) under §14. The ordered-field transfer of
 §14 applies unchanged.
+
+
+## 21. The aligned latest-dirty chart is excluded
+
+No order-twelve nineteen-stage explicit tableau satisfies all the
+hypotheses of §14: earlier localized alignment, pure ranks
+\((f_5,f_6)=(5,7)\), \(\dim L_3=3\), the genuine sixth spill,
+latest raw \(\sigma\)-support at a clock different from 1 with
+\(d_p\ne0\), \(BF_5\ne0\), and \(F_3\not\subset U\).
+Indeed, §14 forces eleven nonzero pools, and the only head lengths
+are three and four. Sections 16–18 exclude three and §§19–20
+exclude four. The finite transfer of §14 applies to the complete
+exclusion over ordered coefficient fields. This is a written proof
+with exact arithmetic replay, not a Lean certificate or a general
+nineteen-stage exclusion.

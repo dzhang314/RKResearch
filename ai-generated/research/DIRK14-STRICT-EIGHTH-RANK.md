@@ -524,3 +524,123 @@ maps the four-dimensional space into at most two dimensions, again
 giving rank at most three. If \(u=0\), only the first case is possible
 and the commutator vanishes. Its diagonal entries are \(-a_{ii}^2\);
 triangularity proves the claim.
+
+### Independent advances and the middle kernel at last zero weight seven
+
+In the same normalized last-zero-seven case, **\(f_5\le4\)** and
+hence \(f_4\le3\) by strict pure growth. Moreover **the stage block
+on rows \(8{:}13\) has nullity exactly one**, although at least two of
+its diagonal entries vanish. This imposes a coupling condition, not
+an exclusion of any pair of zero positions by itself.
+
+Use \(H=1{:}7\). Restriction of \(F_6\) to \(H\) identifies it with
+all head vectors having first entry zero. The two maps
+\[
+  F_6\longrightarrow F_7/F_6,\qquad f\longmapsto Cf+F_6,\quad
+  f\longmapsto Af+F_6
+\]
+are independent: the first is nonzero by \(F_7=F_6+CF_6\) and
+kills \(\mathbf e_7\in F_6\); the second does not kill it, since
+\((A-a_{77}I)\mathbf e_7\) vanishes on \(H\) but not at row 8.
+Both vanish on \(F_5\), proving the rank bound.
+
+Let \(I=8{:}q\) for \(8\le q\le13\), \(B=A_{I,I}\), \(X=C_{I,I}\).
+Write \(u\) for the restriction to \(I\) of the generator
+\((A-a_{77}I)\mathbf e_7\) of the kernel of \(F_7\to F_7|_H\).
+For \(1\le k\le7\) let \(p_k\) be the restriction to \(I\) of
+\(\mathbf c^{\odot k}\) minus its unique \(F_6\) lift from the head.
+Full row rank of \(E_6\) through 13 gives
+\(\operatorname{span}(p_1,\ldots,p_6)=\mathbb R^{|I|}\).
+The same two pure advances used for the five-row commutator give
+\[
+ Xp_k\equiv p_{k+1},\qquad Bp_k\equiv p_{k+1}/(k+1)
+ \pmod{\mathbb R u}\qquad (1\le k\le6).
+\]
+If a row \(\lambda\) kills \(u\) and \(B\), it kills
+\(p_2,\ldots,p_7\), hence \(\lambda X=0\). It therefore lives on
+zero clocks. For any \(f\in F_6\), \(Cf\) differs from its unique
+\(F_6\) head lift by a multiple of the global generator, so
+\(\lambda\) kills the restriction of that lift. Take \(f\) with head \((0,1,1,1,1,1,1)^\mathsf T\).
+Then \(Cf\) agrees with \(\mathbf c\) on \(H\), so \(\lambda p_1=0\)
+as well. Thus \(\lambda=0\).
+
+Consequently every such block has left nullity at most one and,
+when singular, its left kernel pairs nontrivially with \(u\).
+For \(q=12,13\) singularity follows from the two-zero-diagonal
+result. For any consecutive zero positions \(i<j\) among the zero
+diagonals of the block, with \(D=i+1{:}j-1\), one must have
+\[
+ a_{ji}-A_{j,D}(A_{D,D})^{-1}A_{D,i}\ne0,
+\]
+interpreted as \(a_{ji}\ne0\) if \(D\) is empty. Indeed eliminating
+all nonzero diagonal positions leaves a strictly lower triangular
+Schur complement on the zero positions with nullity one. Its first
+row and last column vanish, so deleting them leaves an
+invertible triangular matrix whose diagonal consists of these links.
+
+There is also a clock restriction. On any single clock \(a\), a
+row \(\lambda\) killing \(u\) satisfies
+\(\lambda p_k=a^{k-1}\lambda p_1\) for \(1\le k\le6\). Such rows
+therefore span at most a line, and at clock zero the head-lift
+argument above leaves none. Hence in \(8{:}13\) each nonzero clock
+appears at most twice and zero at most once.
+
+### A further zero if both rows 8 and 9 have zero diagonal
+
+In fact \(c_8\ne c_9\) and \(u_9\ne0\). To prove this use just
+\(I=8{:}10\) in the preceding argument. Let \(r_i(k)=(p_k)_i\),
+\(t_i=u_i/u_8\), and \(z_i=r_i-t_i r_8\) for \(i=9,10\). The three
+rows \(r_8,z_9,z_{10}\) are independent on \(k=1,\ldots,6\).
+For these six indices the advances give
+\[
+ z_i(k+1)=c_i z_i(k)+t_i(c_i-c_8)r_8(k),\qquad
+ \frac{z_i(k+1)}{k+1}=a_{ii}z_i(k)+\sum_{j=8}^{i-1}h_{ij}r_j(k)
+\]
+with fixed scalars \(h_{ij}\).
+
+Suppose \(t_9(c_9-c_8)=0\). Put \(x=c_9\); then \(x\ne0\), since
+otherwise the row \(\mathbf e_9^{\mathsf T}-t_9\mathbf e_8^{\mathsf T}\)
+would be supported on zero clocks and kill \(u\), impossible above.
+So \(z_9(k)\) is a nonzero multiple of \(x^k\).
+Writing \(n=k+1\), divide the three rows by \(v_n=x^n/n\).
+The second advance for \(i=9\) puts \(v\) in the span of \(r_8,z_9\).
+Thus \(z_9(k)/v_n\) is a nonzero multiple of \(n\) and
+\(r_8(k)/v_n=\alpha+\beta n\) with \(\alpha\ne0\).
+
+Put \(F_n=z_{10}(n-1)/v_n\),
+\(a=c_{10}/x,\ d=a_{10,10}/x\), and
+\(b+cn=t_{10}(c_{10}-c_8)(\alpha+\beta n)/x\).
+The advances for \(i=10\) give
+\[
+ nF_{n+1}=(n+1)(aF_n+b+cn)\quad(2\le n\le6),\qquad
+ (a-dn)F_n=P(n)\quad(2\le n\le7),
+\]
+where \(P\) has degree at most two and \(P(0)=-b\).
+
+The row \(F\) cannot be affine on these six indices, by independence
+from the scaled rows \(r_8,z_9\). Put \(Q(n)=a-dn\).
+Eliminating \(F\) gives the polynomial identity
+\[
+ nP(n+1)Q(n)=(n+1)Q(n+1)\bigl(aP(n)+(b+cn)Q(n)\bigr).
+\]
+Indeed both sides have degree at most four and agree at all five
+indices \(2,\ldots,6\), including any denominator zeros.
+
+If \(b\ne0\), then \(P(0)\ne0\) and \(Q\not\equiv0\).
+At \(n=-1\) the identity forces \(Q(-1)=0\), then at \(n=-2\)
+it forces \(P(-1)=0\). Thus \(F_n=P(n)/Q(n)\) is affine throughout
+\(2,\ldots,7\), impossible. Hence \(b=0\).
+Since \(\alpha\ne0\), this means \(t_{10}(c_{10}-c_8)=0\) and
+\(c=0\). As for row 9, \(c_{10}\ne0\) by the zero-clock argument,
+and \(z_{10}\) is a nonzero geometric sequence. Thus \(Q\not\equiv0\)
+and \(P\not\equiv0\), since \(F_n\) never vanishes.
+Leading coefficients in the displayed identity force \(a=1\).
+This makes \(z_{10}\) proportional to \(z_9\), a contradiction.
+
+Finally, if \(a_{88}=a_{99}=0\), the compressed-link condition gives
+\(a_{98}\ne0\). In the five-row commutator \(XB-BX-B^2\) the
+entry at \((9,8)\) is then \((c_9-c_8)a_{98}\ne0\).
+If all three diagonals at 10, 11, 12 were nonzero, this entry and
+the three corresponding commutator diagonals would form a triangular
+minor of size four, contradicting the rank-three bound. Thus at least
+one further diagonal vanishes in \(10{:}12\).

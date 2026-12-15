@@ -58,6 +58,54 @@ pass for the 38-stage order-15 tableau; the span replay also checks
 all the order conditions of the [order-16 tableaux](FACTORIAL-ORDER-16.md).
 The Python span verifier is not a Lean proof.
 
+## When one weighted representative suffices
+
+Set \(B=DA\), \(W=\operatorname{diag}(D\mathbf b)\), and
+\(P_n(v,\eta)=(Wv,nWBv,\eta)\). Against \((u,\xi)\) of size \(a\),
+the two ordered graft balances at \(p=a+n\) have stage terms
+\(p\,u^{\mathsf T}(nWBv)\) and \(p\,(aBu)^{\mathsf T}Wv\);
+both subtract \(D^2\xi\eta\), by (2)–(3).
+
+The [signed reverse feed](CONSTRUCTION.md#every-rooted-order-condition-and-the-exact-next-defect)
+is \((I-TE)\Pi\), with virtual weights only on the suffix. Here
+\(E\) evaluates at suffix clocks and \(I\) evaluates the primitive
+from zero. If \(\Pi\) is exact through tree size \(m\), a child
+of size at most \(m\) has suffix primitive \((I-TE)g_t+TEg_t=Ig_t\):
+inductively its stage values are \(Eg_t\), and products give the
+next root. Thus the virtual normalized column \(N_t=(t!/n)\Phi_t\)
+and its marked primitive \(n\widetilde A N_t\) have exact suffix
+values \(c_S^{n-1}\) and \(c_S^n\) for \(n=|t|\le m\).
+
+For the literal fold, the copy map \(Q\) preserves ones and
+products, so tree columns lift along \(Q\). The owner equations
+are \(\widetilde A Q=QA\) and \(\mathbf b=Q^{\mathsf T}\widetilde{\mathbf b}\).
+With \(W_0=\operatorname{diag}(\mathbf b)\) and similarly
+\(\widetilde W_0\), one has \(Q^{\mathsf T}\widetilde W_0 Q=W_0\) and
+\(Q^{\mathsf T}\widetilde W_0\widetilde A Q=W_0 A\). Pushing down the
+two weighted identities and multiplying by \(D^n,D^{n+1}\),
+respectively, gives, with \(c_D=B\mathbf1=Dc\),
+\[
+    P_n(\mathbf x_t)=(Wc_D^{n-1},\,Wc_D^n,\,D^{n-1})\qquad (n\le m).
+\]
+On the rational grade span the profile therefore depends only on
+the last coordinate. Cross-multiply in the integers against the
+normalized bush, whose last coordinate is \(D^{n-1}\ne0\). One
+representative suffices for both balance tests, not for target
+membership without a separate reconstruction argument.
+
+The [57-stage order-18 tableau](order-18-factorial-57/README.md#chronology-and-the-order-argument)
+and [70-stage order-20 tableau](order-20-factorial-70/README.md#order-via-two-defect-spaces)
+have \(m=9\), covering right sizes 1–9, not the \(10+10\) split
+at order 20. This is a written reduction, not a Lean check.
+
+Ordinary order and a weighted transpose do not suffice. In the
+unmerged [order-six Euler extrapolation](../exact-order-over-rings/EULER-EXTRAPOLATION.md#extrapolation-with-no-extra-inverses)
+all weights are nonzero, so the weighted transpose exists over
+\(\mathbb Q\). The second stage in the two-step block has weight
+\(2/3\), clock \(1/2\), and \((Ac)_i=0\). The size-three bush and
+chain have \(N_t\) values \(1/4\) and \(0\) there, so their first
+weighted blocks differ despite the same nonzero augmentation.
+
 ## Which coefficient rings preserve an order condition?
 
 Keep the **integer span** of each grade instead of its rational span.

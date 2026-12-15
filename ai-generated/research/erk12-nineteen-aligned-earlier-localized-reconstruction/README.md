@@ -3297,3 +3297,189 @@ under the original §§4–6 hypotheses, with the latest supported
 position raw and at a clock different from one, \(BF_5\ne0\)
 and \(F_3\not\subset U\) cannot both hold, whether \(d_p\) is zero
 or nonzero.
+
+## 27. The wholly raw fifth space forces seven or eight living stages
+
+Keep the hypotheses of §§4–6 and assume \(BF_5=0\) and
+\(F_3\not\subset U\). We first count the living stages, then use their
+chronology to constrain the remaining pure directions.
+
+Choose \(f=u+wR(C)\in F_3\setminus U\), \(u\in U\), with nonzero \(R\)
+of degree at most four. The true \(2+3+6\) product gives
+\(h\odot f=hS(C)+\nu\sigma\) with \(\deg S\le3\).
+If \(S=0\), the pools of \(h\odot f\) vanish at every clock because
+\(\sigma\) is local with zero sum. The pools of \(h\odot u\) vanish by
+invariance of \(U\). Hence the possible nonzero pools of \(h\odot w\)
+are at the at most four roots of \(R\); the \(hP_3\) moments kill
+them. Every clock restriction of \(F_5\) then kills \(W\) and \(b\),
+since \(\sigma\) is local and \(BF_5=0\). This contradicts the
+anchored localization test. Thus \(S\ne0\). A living slot with
+\(h_i\ne0\) and \(\sigma_i=0\) is at a root of \(S\), including any
+such slot at the numerical pole.
+
+At least seven of the eleven nonzero \(h\)-pools in §6 are off the pole
+and have a raw active slot: discard the pole and at most three living
+\(h\)-active labels. On the raw coordinate space \(G=\ker B\), \(W\)
+has rank five, by cubic interpolation on these labels and then the
+local read at the latest raw slot \(p\). Its kernel
+\(N=E_6\cap G\) contains the six-dimensional \(V=F_5+CF_5\).
+There are therefore at least eleven raw slots. There must be at least
+seven distinct living clocks: otherwise \((1-X)\) times the squared
+hull of the at most five nonterminal living clocks contradicts the
+degree-eleven quadrature. Thus there are seven or eight living stages.
+
+If physical stage one is raw, its coordinate functional is not in
+\(W|_G\): deleting that coordinate still leaves at least six offpole
+raw active labels to kill the cubic multiplier, and then the read at
+\(p\ne1\) kills the local coefficient. Hence \(N\) is not anchored.
+Eight living stages would give \(N=V\), so their physical origin must
+be living. With seven living stages, all seven clocks are distinct
+and \(\dim N=7\); a living physical origin gives \(N=F_6\) by the
+anchor and the six zero ordinary moments.
+
+**The last four nonterminal positions on the Lobatto grid.** When seven
+living clocks include zero, the degree-eleven quadrature makes their
+set \(0,1,Z(D_5)\) by testing the five-interior-clock hull against
+\(X(1-X)P_4\). Each of the four living stages immediately before the
+terminal has \(h_i\ne0\) or \(\sigma_i\ne0\). Otherwise \(e_i\in E_6\).
+For a monic quartic \(Q\) vanishing at every later living reflected
+clock (add zeros if needed), the true \(4+1+6\) reverse primitive gives
+\[
+              0=(bQ(I-C)A)_i=b_iJQ(1-c_i).
+\]
+The roots of \(Q\) are integral above five, and \(1-c_i\) is a unit
+there, since the interior roots of \(D_5\) reduce to 3. But
+\(5JQ(1-c_i)\) reduces to \((1-c_i)^5\ne0\).
+Therefore exactly one of the four slots is \(\sigma\)-supported at
+\(\theta\), and the other three are the distinct roots of the cubic
+\(S\). In particular \(\dim((F_3+U)/U)=1\): the polynomial-part map
+kills \(F_3\cap U\) by clock invariance and the nonzero \(h\)-pools,
+has no other kernel by the localization argument above, and has image
+in the cubic line with the three prescribed roots.
+
+### A single clock for the sixth spill when the origin lives
+
+Keep the seven-living-stage case with a living literal origin. The last
+four nonterminal living sites are the unique living \(\sigma\)-support
+site at clock \(\theta\) and three \(h\)-active, \(\sigma\)-silent
+sites at the roots of the cubic \(S\). The first nonorigin living
+clock \(x=c_i\) is the fifth interior Lobatto node. Normalize \(S\)
+to be monic, scaling the genuine \(f\in F_3\setminus U\) at the same
+time, and write \(g=S(c)-f\).
+
+Call a raw site silent when \(h\) and \(\sigma\) both vanish there.
+Every such axis is in \(N=F_6\). Any clock-local column in
+\(V=U+wP_r(C)\) belongs to \(U\): noninvariance of \(V\) gives at least
+\(r+2\) distinct effective head labels modulo \(U\), and a polynomial
+multiplier of degree at most \(r\) cannot vanish at all but one of
+them. If a silent raw axis \(\eta=e_j\) is outside \(U\), it is therefore
+outside \(V\). Then
+\[
+                 F_6=(U+\mathbb K\eta)+wP_r(C).
+\]
+The same argument applies because \(U+\mathbb K\eta\) is invariant
+and \(F_6\) is noninvariant by the invariant-intermediate debit.
+Consequently every silent raw axis lies in \(U+\mathbb K\eta\).
+Those outside \(U\) share a clock \(\tau\), since their nonzero
+classes in the quotient \( (U+\mathbb K\eta)/U \) all have the
+same \(C\)-eigenvalue.
+
+The marked input \(C(C-\theta I)g\) has genuine grade at most five
+and differs from a column supported on \(i,19\) only on silent raw
+axes. Offpole \(h\)-active raws fit by the \(h\)-identity, the pole
+and origin are killed by the mark, and the three interior roots
+of \(S\) have zero living input. If all silent raw axes were in
+\(U\), subtract their contributions in \(U\subset F_5\) and advance
+at \(i\). Strictness gives zero, and the grade-six read is exact
+since \(F_6=N\) vanishes at living sites. But the scalar primitive
+\(J[X(X-\theta)S](x)\) is nonzero: multiply it by five and reduce
+above five. The quintic integrand has quartic coefficient congruent
+to \(-12\), since its four roots other than zero reduce to \(3\).
+The residue of the primitive multiplied by five is \(4\), a
+contradiction.
+
+Thus at least one silent raw axis \(\eta=e_j\) is outside \(U\).
+Subtracting only the \(U\)-part of the marked raw input leaves
+\(\eta\) as the only possible preceding contributor at \(i\).
+The same nonzero primitive forces \(j<i\) and \(A_{ij}\ne0\),
+and the mark forces \(\tau\notin\{0,\theta\}\). This holds for any
+choice of silent raw axis outside \(U\); one quotient direction
+does not mean only one literal axis. Since \(Ae_j\in F_7\), its
+living reads kill \(bP_4(C)\) by grade \(7+4=11\). The origin
+read is zero, and the five weighted Vandermonde equations on the
+six other living sites force every one of their taps from \(j\)
+to be nonzero.
+
+The actual \(2+2+7\) pairing gives \(h\odot d\in L_4\), since
+\(L_4=\operatorname{Ann}(E_7)\). Its polynomial part, of degree
+at most two, vanishes at the three living \(\sigma\)-silent roots,
+then the lone living \(\sigma\)-support coefficient kills its local
+part. Also \(\sigma\odot d=0\): \(d\) is constant on the support and
+vanishes at its living peer. Therefore \(d\) is supported on silent
+raw axes and belongs to \((U+\mathbb K\eta)\cap V=U\). Since row
+two cannot duplicate the origin, \(d_2\ne0\), so \(r\le4\).
+The two genuine clock marks of \(f\in F_3\setminus U\) give
+\(r\ge3\): comparing their head coefficients with the degree
+\(r-1\) cap of \(F_5\) gives \(\deg R\le r-3\) for
+\(f=u+wR(C)\), using the \(r+2\) effective labels.
+
+Finally \(i\ge8\). Divide both the predecessor block \(A_{<i,<i}\)
+and the row \(A_{i,<i}\) by \(x\), using them as the matrix and
+output weights of a predecessor tableau. For a tree \(t\) with
+\(|t|\le6\), its elementary weight is
+\(x^{-|t|}\Phi_{[t]}(A)_i=1/t!\), since the extension has grade at
+most six and \(i\) is exact through that grade. Ordinary ERK order
+six requires at least seven stages, so there are at least seven
+strict predecessors.
+
+### The seven-living-stage raw origin at the fixed Lobatto nodes
+
+Now suppose the literal origin is raw. Its coordinate row is
+not in \(W\) restricted to raw positions, by the same cubic
+interpolation on offpole labels and the raw read at \(p\). Thus
+\(N\) has a nonzero origin read and \(N\cap F_6=V\): among the
+seven-dimensional raw room, exactly the anchored subspace is pure
+by the six zero ordinary moments. Choose \(\xi\in N\) with origin
+read one. Its model is the shifted Legendre polynomial \(L\)
+of §11, so \(L(c)-\xi\) spans the sixth spill over \(V\). In
+particular the grade-six pure trace on the living sites is the
+line of \(L\). The literal terminal marker \(F(c)-e_{19}/(42b_{19})\)
+with \(F=XD_5\) gives \(F(t)=\lambda L(t)\) at each of the six
+nonterminal living clocks, where \(\lambda=1-1/(42b_{19})\).
+Thus \(\lambda=0\) is exactly the case of a living numerical zero,
+and its seven living clocks are Lobatto. The quartic reverse
+guard applies, and once more the last four nonterminal sites
+are the unique living \(\sigma\) peer and the three roots of
+monic \(S\).
+
+Any silent raw axis except the literal origin belongs to
+\(N\cap F_6=V\) and hence to \(U\) by locality. In the following
+marks the literal origin is cleared before correction, so only
+these \(U\)-axes need be subtracted. Active raws outside the
+pole already fit.
+
+If \(\theta=0\), the first two living clocks \(x,y\) in physical
+order are interior nodes. Use \(C(C-xI)g\), which kills the pole
+and the raw origin. If \(\theta\ne0\) and \(S(0)=0\), the first two
+living clocks are again interior; use \((C-xI)(C-\theta I)g\).
+Here \(g_1=S(0)-f_1=0\), so the literal raw origin is cleared
+without a clock-zero factor in the mark. In both cases, subtract
+the marked silent raw entries in \(U\). Only \(y\) and the terminal
+can then contribute, so the advance vanishes at both \(x\) and
+\(y\). The true grade-six model is
+\(E=J[XD_5/(132(X-y))]\). Its reads must satisfy
+\(L(x)E(y)-L(y)E(x)=0\) by the pure trace line. The
+[ordered-pair check](zero_pole_pairs_mod113.py) of §26 already
+excludes this equality.
+
+If \(\theta\ne0\) and \(S(0)\ne0\), the first two living clocks
+are \(x\) and zero in one order or the other. The genuine
+\(C(C-\theta I)g\), after correction in \(U\), is supported
+only at \(x\) and the terminal. If the numerical zero were first,
+its advance and that at \(x\) would both vanish. The model also
+vanishes at zero, so \(L(0)=1\) would kill the pure correction
+and the same quintic five-adic veto at \(x\) would apply.
+Thus the only \(\lambda=0\) raw-origin case left has
+\(\theta\ne0\), \(S(0)\ne0\), and first living clock \(x\)
+followed by zero. These are written restrictions over ordered
+fields by the transfer in §14, not a general stage-count exit.

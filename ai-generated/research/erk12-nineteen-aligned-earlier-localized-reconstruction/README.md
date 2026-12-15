@@ -4411,3 +4411,185 @@ the first-forward determinant and derivative conditions of
 four active interior clocks in any placement, not the
 branches without a living interior pole peer or with fewer
 than three living roots of \(S\).
+
+### The remaining seven-living-stage raw origins are impossible
+
+Keep the hypotheses of §27, including \(BF_5=0\),
+\(F_3\not\subset U\), seven living stages and a raw literal
+origin. Thus \(N\cap F_6=V\). Write \(F=XD_5\) and choose
+\(\xi\in N\) with origin read one and scalar model \(L\).
+The living grade-six pure trace is spanned by \(L\), the six
+nonterminal living clocks satisfy \(F=\lambda L\), and
+\(\lambda=1-1/(42b_{19})\). Every nonorigin silent raw axis
+is in \(V\), hence in \(U\) by clock locality.
+
+**A shared pole-fit lemma.** Suppose \(d\in U\), the pole
+\(\theta\ne0\) has a living \(\sigma\)-peer \(\ell\), and
+\(S(\theta)\ne0\) for the chosen genuine \(f\in F_3\setminus U\).
+If \(\lambda\ne0\) or the literal origin is silent, then
+\(f_p=0\).
+
+To prove this, \(r=3\) or \(4\): \(d_2\ne0\) gives \(r\le4\),
+and the two clock marks of \(f\) give \(\deg R\le r-3\) and
+\(r\ge3\). Invariance of \(U\) makes every \(h\)-pool of \(d\)
+zero. In \(h\odot d\in L_4=hP_2+\mathbb K\sigma\), this kills
+the polynomial part; its local part also vanishes by the living
+peer. Thus row two is silent raw.
+
+If \(f_p\ne0\), the two tests \(\sigma f=\sigma(f^{\odot2})=0\)
+and the single living peer with \(f=0\) require at least three
+supported raws. With only one or two, either a nonzero value of
+\(f\) would be a singleton, forbidden by the three Vandermonde
+rows, or a common nonzero raw value would multiply the nonzero
+raw \(\sigma\)-sum in \(\sigma f\). There are also at least seven
+raw active offpole labels away from the roots of \(S\), by
+discarding the pole and at most three roots from the eleven
+nonzero pools. The literal origin is separate: it is silent
+if \(S(0)\ne0\), and otherwise its label is excluded from this
+count. Thus the twelve raws are exactly the literal origin,
+silent row two, seven solitary offpole active raws away from
+the roots of \(S\), and three \(\sigma\)-supported raws. There
+are at most ten offpole pools: seven such raw labels, at
+most three living \(h\)-root labels, and possibly the origin,
+but three living root labels force \(S(0)\ne0\) and silence at
+the origin. Hence the pole pool is nonzero. If there are only
+two living \(h\)-root labels, the origin must supply the tenth
+offpole pool and \(S(0)=0\).
+
+For \(r=3\), the rank-two \(U\) has a nonzero restriction to
+the three supported raws: the literal origin is anchored and
+clock invariance kills its seven solitary external active
+reads, leaving only row two and the supported raws.
+Here the restrictions of \(h,\sigma\) are independent,
+since proportionality would make \(f\) constant nonzero
+on those raws despite \(\sigma f=0\) and their nonzero
+\(\sigma\)-sum. The nonzero restriction of \(U\) kills
+\(\sigma\odot f\) as well by grade \(3+3+5=11\).
+Exactly the row-span calculation of §26 now gives zero
+pole pool: writing \(\sigma_i f_i=a h_i+e\sigma_i\) there,
+the two \(f\)-moments give \(eS(\theta)=a\nu\), and the
+raw and living \(h\)-sums have the same ratio
+\(-\nu/S(\theta)\) to their \(\sigma\)-sums. Contradiction.
+
+For \(r=4\), \(U=\mathbb Kd\) and \(f^{\odot2}\in N\cap F_6=V\)
+since it is pure and raw. Write \(f^{\odot2}=u_*+wQ(C)\),
+\(\deg Q\le4\). At the seven regular raw labels \(d=0\) and
+\(f=S(c)\ne0\), hence \(Q=RS\) there and identically.
+On \(\sigma\)-support, \(d=0\) and \(f_i^2=S(\theta)f_i\).
+Thus \(f_p\ne0\) gives \(f_p=S(\theta)\), and
+\(\sigma f=\sigma\mathbf1=0\) gives a raw supported peer
+\(q\) with \(f_q=0\), to cancel the living peer in the
+zero-value group. Both \(q,\ell\) have \(w=d=0\), since
+\(R(\theta)\ne0\) follows from \(f_p\ne0\).
+The genuine pure marker
+\[
+               F(c)-\lambda L(c)-e_{19}/(42b_{19})+\lambda\xi
+\]
+vanishes on all living sites by the pencil and terminal
+reads, hence lies in \(V\). At \(q\) its read is
+\(\lambda\xi_q\) and all \(V\)-reads are zero. Thus
+\(\xi_q=0\) if \(\lambda\ne0\); if the literal origin is
+silent, choose \(\xi=e_1\) to get the same assertion.
+Consequently \(q,\ell\) agree on the spill \(L(c)-\xi\),
+on \(V\), and on \(P_6(c)\). Their coordinate contrast
+belongs to \(W\) and is localized at \(\theta\), so is
+a multiple of \(\sigma\), impossible at \(p\notin\{q,\ell\}\).
+This proves the shared lemma.
+
+Whenever \(f_p=0\) and \(S(\theta)\ne0\), the \(h/\sigma\)
+ratios agree at \(p,\ell\). Thus
+\(e_\ell-(\sigma_\ell/\sigma_p)e_p\in E_6\).
+Also the whole pole vector of \(g=S(c)-f\) kills \(\sigma\)
+and \(h\); removing its living read and adding the
+corresponding multiple of \(e_p\) leaves an anchored
+raw clock-local vector in \(V\), hence in \(U\).
+Apart from the literal origin, all other raw misfits are
+silent axes in \(U\). These are actual column corrections,
+not assertions of pointwise exactness at either pole site.
+
+**Exclude \(\lambda\ne0\).** The all-four-active case is
+already excluded. The third living site is therefore quiet,
+and all three later nonterminal sites are active. Choose any
+\(f\in F_3\setminus U\). If their three later \(g\)-reads
+are zero, those clocks are all roots of the cubic \(S\).
+If there is no nonzero living pole read, the whole raw
+pole part of \(g\) kills \(W\) by \(\sigma g=0\) and
+\(h\odot g=-\nu\sigma\), and is either in \(U\) by
+locality or killed by \(C\) at a zero pole. If instead an
+earlier living pole has a nonzero read, the three later
+\(\sigma\)-silent \(h\)-active roots kill the polynomial
+part of \(h\odot d\in L_4\), and the earlier supported
+peer kills its local part. Also \(\sigma\odot d=0\) by
+constancy and that living peer. Then \(d\) is supported
+on nonorigin silent raw axes, so \(d\in U\), and the
+shared lemma gives \(f_p=0\). Its raw correction applies.
+
+In either branch \(CY^jg\), \(j=0,1\), has raw part in
+\(U+\mathbb K e_p\) after the literal origin is killed.
+All contributing nonterminal reads precede \(p\): the
+quiet third living site has four later living sites,
+so is at most physical row 15, while \(p\ge16\).
+Thus \(R_Qe_p=0\) for \(Q(0)=0\), since \(b_p=0\)
+and the terminal is killed. The quiet axis gives the
+first reverse primitive \(J[Xu](t)=0\) for \(u(X)=S(1-X)\)
+and the quiet reflected clock \(t\). Applying the degree-two
+\(R_{X(X-t)}\) to \(CY^jg\), \(j=0,1\), gives precisely
+the two weighted Vandermonde equations of the all-active
+argument on the three nonterminal contributors. Thus
+\(F(t)E(z)=F(z)E(t)\) for the next reverse contributor
+\(z\) and \(E=J[X(X-t)u]\). The reflected-pencil valuation
+proof above excludes these two identities. Therefore a
+nonzero living pole read must occur among the three sites
+after the quiet site. The other two are \(h\)-active
+\(\sigma\)-silent roots of \(S\).
+
+If \(f_p=0\), let \(a\) be the monic quadratic with roots
+the clocks of those two other sites. On the corrected
+living pole axis apply the polynomial row \(b\,a(C)\) with
+reverse mark \(X\). The grade cost \(2+1+1+6=10\) is paid.
+The actual row \(b\,a(C)YA\) vanishes at both tested
+coordinates: the later living rows are among the two roots
+of \(a\) and the terminal, while \(p\) is strictly after
+\(\ell\). The model at \(p\) is multiplied by \(b_p=0\).
+Thus \(J[Xa(1-X)](1-\theta)=0\).
+This is impossible in both quiet valuation cases. If
+\(\bar\lambda=1\), all three later reflections reduce to
+\(3\), and the primitive reduces to \(81/12\ne0\).
+If \(\bar\lambda=3\), one of the three is divergent.
+At a divergent receiver the highest primitive term
+dominates. Otherwise \(a(1-X)=(X-w)(X-s)\) with \(w\)
+divergent and \(s\) reducing to 3. The divergent \(w\)-term
+dominates because \(J[X(X-s)](1-\theta)\) reduces to
+\(-9/2\), a unit, and \(J[X^2(X-s)](1-\theta)\) is integral.
+
+We have proved \(f_p\ne0\) for any genuine noncore \(f\).
+If \(d\notin U\), take \(f=d\), contradicting \(d_p=0\)
+from constancy on \(\sigma\)-support and the living peer.
+Thus \(d\in U\), and the shared lemma gives the final
+contradiction.
+
+**Exclude the last \(\lambda=0\) placement.** By §27, the
+remaining order has first living clock \(x\), second living
+clock zero, \(\theta\ne0\) and \(S(0)\ne0\). The literal
+origin is therefore silent. The four later active sites
+are the living pole and three \(S\)-roots. Their reads
+force \(h\odot d=\sigma\odot d=0\) by the same quadratic
+polynomial-part test, so \(d\in U\). The shared lemma gives
+\(f_p=0\). Use the corrected living pole axis with the honest
+polynomial row \(b S(C)\) and reverse mark \(X\), now paid
+at grade \(3+1+1+6=11\). The later nonterminal contributors
+are killed by \(S\), the terminal by \(Y\), and \(p\) follows
+\(\ell\) and is raw. Therefore \(J[XS(1-X)](1-\theta)=0\).
+Normalize \(S\) to be monic. The resulting integrand has degree
+four, leading coefficient \(-1\), and coefficients integral above five; the
+nonterminal reflection \(1-\theta\) is a five-unit at the
+Lobatto clocks. Multiplying by five leaves its nonzero
+leading primitive residue. Contradiction.
+
+This excludes the seven-living-stage raw origin under the
+stated hypotheses, at all \(\lambda\), with ordered-field
+transfer by §14. In particular it also excludes its
+eight-living antecedent with a repeated zero clock after
+the exact same-clock fold. It says nothing further about
+eight distinct living stages or the unrestricted
+nineteen-stage problem.

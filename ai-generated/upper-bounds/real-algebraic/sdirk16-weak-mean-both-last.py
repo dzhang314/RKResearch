@@ -1,5 +1,5 @@
-"""Clock-only finite reduction, weak mean chart, both missing labels last."""
-from math import isqrt
+"""Exact weak-mean exclusion when both missing terminal labels come last."""
+from math import isqrt, prod
 from pathlib import Path
 from runpy import run_path
 
@@ -27,7 +27,7 @@ def remove(poly,roots,d):
         poly=out[::-1]
     return poly
 
-def both_end(a,b,T,P,side,probe=None):
+def both_end(a,b,T,P,side,probe=None,trial=None):
     """side=0 means y=1,z=s, side=1 y=s,z=1; side=2 uses y=probe,z=s."""
     assert not (T-P).contains0()
     D2=hull([a,b])
@@ -117,6 +117,8 @@ def both_end(a,b,T,P,side,probe=None):
         # The degree-four term before removing D(s) is a cross of parallel rows.
         assert all(all(c.contains0() for c in v[2:]) for v in V)
         V=[v[:2] for v in V]
+    if trial is not None:
+        V=[[v] for v in trial]
     _,ny,nz,gp,gt=lin_coeffs(V)
     def gamma(x, pp,tt):
         return add(scale(mul(gp,add(x,[-T])),pp/(P-T)),
@@ -143,7 +145,8 @@ def both_end(a,b,T,P,side,probe=None):
 
 
 
-seen=0
+seen=exceptional=0
+minimum=Ball.unit
 assert len(tab["terminal_old_fibers"])==12
 for label,a,b,T in tab["terminal_old_fibers"]:
     if T is a:
@@ -191,6 +194,55 @@ for label,a,b,T in tab["terminal_old_fibers"]:
         assert all(not (x-c).contains0() for x in (y,z) for c in (1,a,b))
         Q=both_end(a,b,T,P,2,y)[3]
         assert not (peval(Q[1],z)-peval(Q[0],z)).contains0()
+
+    def F_at(y,z,v):
+        f,g,_,_=both_end(a,b,T,P,2,y,trial=v)
+        return peval(f,z),peval(g,z)
+
+    for y,z in (((s-sq)/2,(s+sq)/2),((s+sq)/2,(s-sq)/2)):
+        Q=both_end(a,b,T,P,2,y)[3]
+        f0,f1,f2=(peval(v,z) for v in Q)
+        w=(f2-f1)/(f1-f0)
+        G=F_at(y,z,[w,-(one+w),one])
+        assert any(not e.contains0() for e in G),(seen,label,y,z,w)
+        exceptional+=1
+
+    def gate_pair(y):
+        c1=peval(C1,y)
+        if c1.contains0():return None
+        z=-peval(C0,y)/c1
+        if any((x-u).contains0() for x,us in ((y,(one,a,b)),(z,(one,a,b,y))) for u in us):return None
+        e=peval([p,-s,one],y)
+        if e.contains0():return None
+        r0=r[2]-(y+z)*r[1]+y*z*r[0]
+        r1=r[3]-(y+z)*r[2]+y*z*r[1]
+        fs=F_at(y,z,[r1,-(r0+r1),r0])
+        div=(z-y)*peval(hull([a,b]),y)**2*peval(hull([a,b]),z)
+        norm=c1**3/(div*e**2)
+        return [v*norm for v in fs]
+    assert not C1[2].contains0()
+    assert all(not (C0[2]+u*C1[2]).contains0() for u in (a,b))
+    samples=[]
+    for ui in (2,-2,3,-3,4,-4,5,-5,6,-6,7,-7,8,-8):
+        vals=gate_pair(Ball.fromval(ui))
+        if vals is None:continue
+        samples.append((ui,vals))
+        if len(samples)==5:break
+    assert len(samples)==5
+    def interp(j):
+        coef=[zero]*4
+        for x,val in samples[:4]:
+            nodes=[t for t,_ in samples[:4] if t!=x]
+            dd=prod(x-t for t in nodes)
+            hh=hull([Ball.fromval(t) for t in nodes])
+            for k,c in enumerate(hh):coef[k]+=val[j]*c/dd
+        return coef
+    f,g=interp(0),interp(1)
+    assert all((peval(F,Ball.fromval(samples[-1][0]))-s).contains0() for F,s in zip((f,g),samples[-1][1])), (seen,label)
+    result=syl(f,g,3)
+    assert not result.contains0(),(seen,label)
+    minimum=min(minimum,min(abs(result.lo),abs(result.hi)))
     seen+=1
-assert seen==12
-print("Both missing labels last: 24 first-two exclusions and 12 finite fresh-first fibers.")
+assert (seen,exceptional)==(12,24)
+assert minimum >= Ball.unit >> 235
+print("Both missing labels last: 24 first-two, 24 exceptional and 12 ordinary exclusions.")

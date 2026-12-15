@@ -1850,7 +1850,9 @@ both labels still occur among the six live sites. If both terminal
 labels are outside \(\{a,b\}\), no tableau in this chart is possible.
 If both belong to \(\{a,b\}\), there are at most **240 ordered live clock
 configurations**, and label \(1\) cannot occur in either of the first
-two positions. The mixed terminal case and the taps are not classified.
+two positions. The mixed and both-missing terminal cases are completely excluded
+in the final two arguments below; the intermediate finite count is
+useful in deriving those exclusions.
 
 Put \(D_2=(X-a)(X-b)\), \(N(F)=\mathcal M(D_2F)\). At any live label
 \(x_i\), set \(n_i=q_iB_6'(x_i)\ne0\) and \(m_i=1/n_i\). For \(c=a,b\),
@@ -2288,11 +2290,111 @@ this value in each of the 84 choices of terminal tuple and
 placement \((u,1),(u,v)\). It also retains the existing 42
 missing-second exclusions. Together they exclude every mixed
 terminal arrangement. With the both-nonmissing exclusion and
-the prior both-missing result, at most 240 ordered live clock
-configurations remain in the sparse \(g_2=g_3=0\),
+the prior both-missing reduction, only the final both-missing case
+is left in the sparse \(g_2=g_3=0\),
 \(ML\mathbf g,M\mathbf d\) independent weak-mean subcase.
 
 This is not a claim about the dependent or unrestricted
 sixteen-stage class, exact taps or tableaux, stage bounds, or
 Lean certification. The [exact replay](sdirk16-weak-mean-mixed.py) only refines existing isolated
 terminal boxes by sign brackets and uses directed dyadic arithmetic.
+
+### Exclusion of the final both-missing placements
+
+In the sparse weak-mean independent chart, retain a missing last \(T\)
+and missing penultimate \(P\), and the existing exclusion of label \(1\)
+in the first two positions. Thus the first two labels \(y,z\) are
+fresh, besides the labels \(1,w\) in positions three and four.
+Retain \(C_0(y)+z C_1(y)=0\) from \(\widehat V(1)=0\) and the exact
+checks that \(C_0,C_1\) are coprime; \(z=-C_0(y)/C_1(y)\).
+The guards \(C_1(y)\ne0\) and \(D_yD_z(z-y)\ne0\) hold at actual
+placements.
+
+**Keep the scalar row rather than the cross product.** Put
+\[
+ r_j=N(X^j(X-1)),\qquad
+ S_j=r_{j+2}-(y+z)r_{j+1}+yzr_j,\quad j=0,1.
+\]
+The scalar equation for the monic candidate
+\(V=(X-1)(X-w)\) is \(S_1-wS_0=0\).
+If \(S_0=0\) but \(S_1\ne0\), no candidate exists.
+If \(S_0\ne0\), use the unnormalized representative
+\(\widetilde V=(X-1)(S_0 X-S_1)=S_0V\).
+The row \(\mathcal Q\) from the corrected primitive on \((X-y)D_2\)
+satisfies
+\(\mathcal Q(\widetilde V)=S_0\mathcal Q(X(X-1))-S_1\mathcal Q(X-1)
+=\widehat V(1)\).
+This is the same cross determinant restricted to the basis \(X-1,X(X-1)\),
+whose coefficient-vector cross product is \((1,1,1)\). In particular
+both equations \(N((X-y)(X-z)\widetilde V)=0\) and
+\(\mathcal Q(\widetilde V)=0\) hold as identities on the rational
+curve \(z=-C_0/C_1\), independently of actual solutions.
+There is no need to divide by any component of \(\widehat V\).
+
+If \(S_0=S_1=0\), the two equations in \(s=y+z,p=yz\) have the
+already separated determinant \(r_0r_2-r_1^2\).
+Their only possible \(y,z\) are the two ordered distinct roots of
+\(e(X)=X^2-sX+p\). In both orders the previous replay already
+separates \(\mathcal Q(X-1)\). Solve
+\(w=\mathcal Q(X(X-1))/\mathcal Q(X-1)\) and evaluate (17) directly
+with \(V=(X-1)(X-w)\). One of the two gates \(K=1,X\) separates in
+each of the 24 exceptional placements.
+
+**Regular degrees.** In the first two independent variables \(y,z\),
+the coefficients of \(\widetilde V\) have bidegree at most \((1,1)\).
+For its factor-deleted \(n_y,n_z\) the bounds are \((1,2),(2,1)\).
+The two scales, linear in \(A_4=(X-y)(X-z)\widetilde V\), have
+bounds \((2,2)\); the affine corrections at \(y,z\) have bounds
+\((3,2),(2,3)\). Thus \(\mathcal B_K\), for \(K=1,X,D_2\),
+has bidegree at most \((4,4)\), and \(\mathcal G_1,\mathcal G_X\)
+at most \((7,6)\). The prior exact structural factor
+\(D_*=(z-y)D_y^2D_z\), of bidegree \((5,3)\), applies to any \(V\)
+and hence to \(\widetilde V\). For \(K=1,X\),
+\(C_1(y)^3(\mathcal G_K/D_*)(y,-C_0(y)/C_1(y))\) is a polynomial
+of degree at most eight.
+
+Both roots of \(e\) give \(\widetilde V=0\) on this curve:
+the exceptional \(z\) satisfies \(C_0+zC_1=0\), and \(C_1\)
+does not vanish there by coprimality. At these two roots \(D_*\ne0\)
+by the exact clock guards. Since \(\mathcal G_K\) is homogeneous
+quadratic in the coefficients of \(V\), the polynomial just
+displayed is divisible by \(e(y)^2\).
+
+Finally, the replay separates the quadratic coefficient of \(C_1\)
+and the two leading combinations \(C_{0,2}+aC_{1,2}\),
+\(C_{0,2}+bC_{1,2}\). At infinity \(z=-C_0/C_1\) therefore stays
+bounded away from \(a,b\). Now \(\widetilde V=O(y)\) coefficientwise,
+\(n_z=O(y^2)\), and \(n_y=O(1)\), by the exact scalar identity
+\(y n_y=N(X(X-z)\widetilde V)\). The correction scales are
+\(O(y^2)\), and their affine evaluations at \(y,z\) are
+\(O(y^3),O(y^2)\). It follows from its explicit row formula that
+\(\mathcal B_K=O(y^4)\) for \(K=1,X,XD_2\): the largest primitive
+at \(y\) is quartic and is multiplied by bounded \(n_y\).
+Also \(\mathcal B_{XD_2}=y\mathcal B_{D_2}\) on the curve by
+\(\mathcal Q(\widetilde V)=0\), so \(\mathcal B_{D_2}=O(y^3)\).
+Both terms of \(\mathcal G_1,\mathcal G_X\) are therefore
+\(O(y^6)\), while \(D_*\) grows as a nonzero constant times \(y^5\).
+It follows that the two normalized polynomials
+\[
+  \frac{C_1(y)^3}{e(y)^2}(\mathcal G_K/D_*)
+          (y,-C_0(y)/C_1(y)),\qquad K=1,X,
+\]
+have degree at most three, not four.
+
+In each of the 12 ordinary fibers, exact directed interpolation
+at four guarded integers gives both cubics; one additional guarded
+sample checks the reconstructed enclosure. All padded \(6\times 6\)
+Sylvester determinants separate by at least \(2^{-235}\) in replay
+normalization, so the two polynomials have no common finite root.
+Every divisor in constructing them is nonzero on an actual
+ordinary placement, including \(e(y)\) by the exceptional split.
+The existing 24 first-two exclusions, the 24 extraordinary
+values of \((y,z)\) checked directly above, and the 12 cubic
+Sylvesters prove the complete both-missing exit.
+
+Together with the both-nonmissing and mixed exits, this excludes
+the sparse \(Mg=0,\ g_2=g_3=0,\ MLg,Md\) independent six-live-site
+weak-mean chart. The exclusion retains all its ingress assumptions,
+including the sealed head and physical old-before-fresh chronology.
+It is not an unrestricted SDIRK10 stage bound or a Lean theorem.
+The [exact replay](sdirk16-weak-mean-both-last.py) uses the same terminal provider.

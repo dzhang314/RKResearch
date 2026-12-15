@@ -1,11 +1,13 @@
 # ERK12: all localized poles and omissions in the two-head living-origin chart
 
-**Result.** In the real ordinary order-twelve width-19 [earlier-localized aligned chart](README.md#4-a-neutral-peer-restriction-at-width-nineteen), the following [invariant-third](INVARIANT-THIRD.md) configuration is impossible. Seven distinct living stages include the literal origin and terminal one; the measured spaces satisfy
+**Result.** In the real ordinary order-twelve width-19 [earlier-localized aligned chart](README.md#4-a-neutral-peer-restriction-at-width-nineteen), the following [invariant-third](INVARIANT-THIRD.md) configuration is impossible. Seven distinct living stages include the literal origin and terminal one. Assume
 \[
- (f_3,f_4,f_5,f_6)=(2,4,5,7),\quad F_3\subset U,\quad
- F_4=U+\mathbb Rw,\quad F_5=U+wP_1(C),
+ F_3\subseteq U,\qquad F_5=U\oplus\operatorname{span}\{w,Cw\},
+ \qquad f_6=7,
 \]
-with \(U\) clock invariant of dimension three and \(F_6\) wholly raw. Use \(Y=I-C,\ bA=bY,\ h=2bYA-bY^2,\ hE_9=0\) and the genuine localized \(\sigma\in L_3\) at a nonunit clock \(\theta\). Its latest support \(p\in\{16,17\}\) is raw with \(h_p\ne0\). Retain the actual flags
+with \(U\) clock invariant of dimension three and \(F_6\) wholly raw.
+The [invariant two-head rank lemma](../../PROOF-CORE.md#the-invariant-two-head-application)
+gives \(f_3=2,\ F_4=U+\mathbb Rw,\ f_4=4\). Use \(Y=I-C,\ bA=bY,\ h=2bYA-bY^2,\ hE_9=0\) and the genuine localized \(\sigma\in L_3\) at a nonunit clock \(\theta\). Its latest support \(p\in\{16,17\}\) is raw with \(h_p\ne0\). Retain the actual flags
 \[
  L_j=\operatorname{Ann}(E_{11-j})=hP_{j-2}(C)+\mathbb R\sigma,\qquad 3\le j\le5 .
 \]

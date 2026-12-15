@@ -1476,3 +1476,8 @@ The [ordinary order-six counterexample](SDIRK16-NONSPARSE-LOW-ORDER-FIXTURE.md)
 shows that the lower ordinary order conditions do not force the reverse
 zero-mean hypothesis in the decoder-free architecture. It is not an
 order-ten tableau or an example satisfying the grouped reverse law.
+
+In the distinct nonzero-mean branch, the [endpoint reduction](SDIRK16-NONSPARSE-TERMINAL.md)
+isolates the second-old zero and rules out both endpoints being outside
+the distinguished pair. It leaves the one- and two-labelled endpoint cases
+and does not change the unrestricted real interval.

@@ -42,6 +42,10 @@ single-primitive tests span every paid primitive-word test at a fixed
 shift. It also identifies the limit of this argument: the same scalar
 conditions admit proper grade-five/grade-six contacts, without providing
 a numerical tableau.
+The [actual support staircase](research/DIRK-PROPER-MATCHED-GRADE-STAIRCASE.md)
+applies that calculation to the physical stage order. At successive proper
+matched sites of grades four through six, the forward grades increase and
+the reflected grades decrease, so at most two such sites can occur.
 
 ## 2. How many clock directions linear tests distinguish
 
@@ -149,6 +153,51 @@ and the
 At grade four it
 [eliminates the ERK12 two-head quartic-rank-three case](research/erk12-nineteen-minimal-sixth-r3-joint-block/README.md#9-two-low-forward-exits)
 without looking at the backward spaces at all.
+
+For the forward explicit case the debit is \(f_n-f_{n-1}\ge\lfloor n/2\rfloor\)
+when \(F_{n-1}\subseteq V\subseteq F_n\), \(CV\subseteq V\), and the order
+is at least \(n+1\). Indeed chronological projection \(\pi\) along \(V\)
+gives a strict comparison and sends scalar primitive errors of grade
+at most \(n\) into \(\pi(F_n+AV)\). This space has dimension at most
+\(f_n-f_{n-1}\) by the preceding relative image estimate.
+At least \(\lfloor n/2\rfloor\) distinct nonzero clocks have nonzero
+pooled weights: otherwise the quadrature of \(x\) times their squared
+nodal polynomial would vanish, although its integral is positive.
+Their clock indicators cannot lie in \(V\) because \(bV=0\).
+List the first \(\lfloor n/2\rfloor\) distinct nonzero labels with
+nonzero projected constant read as \(a_1,a_2,\ldots\), in stage order.
+At marker \(i\) use the primitive \(x^2\prod_{\ell<i}(x-a_\ell)^2\).
+It and its derivative vanish at all previous supported clock labels.
+Strictness therefore gives a primitive error first nonzero at marker
+\(i\). These errors give the required independent directions.
+
+### The invariant two-head application
+
+Suppose a real ERK method of order at least seven has \(F_3\subseteq U\),
+where \(U\) is clock-invariant of dimension three, and
+\[
+ F_5=U\oplus\operatorname{span}\{w,Cw\},\qquad \dim F_6\le7.
+\]
+Then the earlier ranks are forced: \(f_3=2\) and
+\(F_4=U\oplus\mathbb Rw\), hence \(f_4=4\).
+
+The quadratic pure is nonzero at the first nonzero clock.
+If \(f_3=1\), then \(F_2=F_3\) is invariant under \(C\),
+contradicting the grade-three debit. If \(C^2w\) were in \(F_5\),
+then \(F_5\) would be invariant, and the grade-six debit would force
+\(f_6-f_5\ge3\). Therefore \(C^2w\notin F_5\).
+Since \(CF_4\subseteq F_5\), this gives \(F_4\subseteq U+\mathbb Rw\).
+If \(f_3=3\), then \(F_3=U\), and the grade-four debit would force
+\(f_4\ge5\), impossible. Thus \(f_3=2\).
+If \(f_4\le3\), either \(F_3\) is invariant or
+\(F_3+CF_3\subseteq F_4\cap U\) forces \(F_4=U\).
+In both cases the grade-four debit forces \(f_4-f_3\ge2\).
+
+Only the two low-rank assumptions become redundant in the
+[living-origin](research/erk12-nineteen-aligned-earlier-localized-reconstruction/TWO-HEAD-LIVING-ORIGIN.md)
+and [eleven-anchored-raw](research/erk12-nineteen-aligned-earlier-localized-reconstruction/ELEVEN-ANCHORED-RAW.md)
+closures. Their alignment, localization and raw/living hypotheses
+do not follow from this lemma.
 
 ## The same primitive obstruction forward and backward
 

@@ -2,11 +2,13 @@
 
 **Scope.** Keep the real order-twelve width-19 earlier-localized aligned invariant-third chart, with \(BF_5=0\), \(U\) clock invariant,
 \[
-   F_3\subset U,\quad F_4=U+\mathbb Rw,\quad
-   F_5=U+wP_1(C),\quad V=U+wP_2(C),\qquad
-   (f_3,f_4,f_5,\dim V,f_6)=(2,4,5,6,7).
+   F_3\subseteq U,\quad F_5=U\oplus\operatorname{span}\{w,Cw\},
+   \qquad f_6=7 .
 \]
-Use the measured raw-head ledger and \(hE_9=0,\ \sigma E_8=0,\ \operatorname{Ann}(E_6)=hP_3(C)+\mathbb R\sigma\), with localized \(\sigma\) whose last support \(p\) is raw. Assume exactly eleven raw positions excluding the literal origin, and seven living sites outside the literal origin with pairwise distinct clocks. This includes eight distinct living stages and seven living stages with raw literal origin. There is no restriction on whether the pole or a later living clock is zero.
+The [invariant two-head rank lemma](../../PROOF-CORE.md#the-invariant-two-head-application)
+gives \(f_3=2,\ F_4=U+\mathbb Rw,\ f_4=4\), and
+\(\dim V=6\) for \(V=U+wP_2(C)\).
+Use the raw-head ledger and \(hE_9=0,\ \sigma E_8=0,\ \operatorname{Ann}(E_6)=hP_3(C)+\mathbb R\sigma\), with localized \(\sigma\) whose last support \(p\) is raw. Assume exactly eleven raw positions excluding the literal origin, and seven living sites outside the literal origin with pairwise distinct clocks. This includes eight distinct living stages and seven living stages with raw literal origin. There is no restriction on whether the pole or a later living clock is zero.
 
 **Goal.** The first living site after the origin is exact through grade five but cannot be exact through grade six. We show that the prefix forces precisely this extra order.
 

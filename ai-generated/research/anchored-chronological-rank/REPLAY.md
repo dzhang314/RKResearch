@@ -317,3 +317,20 @@ scalars. In the first-deficient allocation the joint clock/primitive
 kernel has dimension at most half the block rank.
 Both pins checked the source and [named audit](AuditAnchoredPencilEndpoint.lean).
 This verifies an input to the shifted-chain cofactor count, not that count.
+
+### A mixed-row sample budget for polynomial minors
+
+The [sampled minor lemma](../../lean/RKCert/ReviewedNative/Chronological/SampledMinor.lean)
+handles a rectangular polynomial matrix with affine selected rows and
+constant remaining rows. For each square subminor, a finite sample pays
+the whole matrix kernel dimension minus the number of omitted columns,
+or zero if that difference is negative. The leading matrix at infinity
+pays the same way, taking constant row coefficients unchanged. For a
+nonzero determinant, these charges together cannot exceed the number
+of selected affine rows. The product of the finite factors also divides
+the determinant, with no nonzero requirement.
+
+Both versions compiled this Mathlib-only source and the
+[named import audit](AuditSampledMinor.lean). This is the degree and
+divisibility engine for the proposed shifted-chain proof; the actual
+shifted-chain existence argument is not part of this certificate.

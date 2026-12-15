@@ -733,3 +733,12 @@ These tests are necessary conditions only. The remaining
 clock multiplicities, signed tap cancellations, and weight
 masks are open; none of the pooled moment equations is a
 classification of the surviving tableaux.
+
+### The ten-live-clock case
+
+With one zero output weight and a silent forward cubic,
+[the ten-live-clock argument](DIRK14-TEN-CLOCK-BB.md) rules out
+two of the three reflected placements when each live clock has
+multiplicity at most two. The remaining placement requires seven
+nonzero proper square masses and exact middle-column transport.
+It does not raise the unrestricted lower bound.

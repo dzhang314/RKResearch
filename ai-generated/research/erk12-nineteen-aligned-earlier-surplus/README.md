@@ -409,3 +409,116 @@ This is again forbidden by the quartic read.
 Thus this rational rank-two nonzero-\(Bd\) chart can have
 **only twelve or thirteen nonzero pools**. Neither remaining
 count is excluded here.
+
+## Thirteen pools require a raw slot and a nonzero exceptional pool
+
+Keep the same rank-two rational assumptions with \(Bd\ne0\).
+At thirteen pools there are twelve or thirteen living dirty slots
+and at least five living clean slots. If the exceptional label
+has zero pool or is absent, all thirteen pools are regular and
+there are thirteen distinct dirty slots. As above, the true
+quadratic fit is \(u\), with \(d_i=u(c_i)\) on living dirties.
+If the exceptional pool is nonzero, the paid read of
+\((u(c)-d)\odot f\), \(f\in F_5\), is \(u(c_*)Q_f(y_*)s_*=0\).
+In the all-living case this forces \(u(c_*)=0\) by injectivity
+of \(B\) on \(F_5\).
+
+We use the [same two clean reads and minor check](../erk12-nineteen-aligned-earlier-localized-reconstruction/README.md#9-the-two-dimensional-grade-three-head-is-impossible-when-the-raw-pole-is-dirty)
+when \(C^k(u(c)-d)\), \(k=1,2\), vanishes before the first
+nonzero effective clean clock \(x\) and has only the earlier
+clean \(x\)-tap before the second \(y\), both with exact
+grade-five reads. They give monic \(u(X)=X^2-6xX/5+3x^2/10\)
+and \(y=3x/4\). With six effective nodes including both
+endpoints, the clean hull times \(P_3\) gives the already
+checked weight \(X(1-X)\) minors. With five effective nodes
+including 1 but not 0, the weight is \(1-X\). Both are
+excluded by the one shared mod-13 receipt.
+
+**All living.** There are six or seven physical clean slots;
+the seventh is possible only if the exceptional pool is
+nonzero, in which case \(c_*\) is ineffective by \(u(c_*)=0\).
+There are at least five effective labels. Indeed four would
+exclude both endpoints by the clean tests, and neither
+endpoint can be a root of \(u\) by the signed \(H_4^2\psi\)
+test above. Cancellation would consume two slots at each
+endpoint, leaving at most three other slots.
+
+At five effective labels, every ineffective label must be
+a root of \(u\): otherwise it needs two physical slots for
+cancellation, and the seventh slot, if present, is already
+needed for \(c_*\). Thus \(uH_5\) supplies both endpoints
+and gives the same \(D_5/132\) fit as above. At least one of
+the first two distinct nonzero effective clean labels is
+\(\sigma\)-silent (only the exceptional label could be active).
+Choose its first physical receiver. Use \(X^2\) as the mark
+at the first such label, or \(X(X-x)\) at the second, with
+\(x\) the first distinct label. This clears any ineffective
+slot, the origin and all earlier clean reads (even repeated
+ones), while the dirty slots fit. The silent \(E_6\) axis
+pays the exact grade-five quartic veto.
+
+At six effective labels, if all six clean slots are effective,
+there cannot be active peers at an exceptional zero-pool
+label, since they would need a repeat. If there are seven
+clean slots, only \(c_*\) is ineffective since \(u(c_*)=0\).
+It cannot equal 1, because the \(\sigma\)-silent terminal
+would be a second ineffective clean slot. All effective
+receivers are therefore silent, the two marked inputs have
+the actual read pattern above, and their first two equations
+give \(u(0)\ne0\). This rules out an ineffective origin
+clock, so both endpoints are effective. The shared
+\(X(1-X)\) minor check excludes this last all-living case.
+
+**No nonzero exceptional pool.** The thirteen dirties then
+leave exactly one raw slot \(j\) and five living clean slots.
+As above the unique raw is \(\sigma\)-silent and all five
+clean slots are distinct and effective (four cannot include
+the terminal, cannot have \(u(1)=0\), and a terminal
+cancellation leaves too few slots). An active exceptional
+zero pool would need two clean peers, so all clean axes
+are silent. If the literal origin is raw, the marks kill it.
+A clean node at 0 gives the shared \(D_5\) quartic veto, and
+otherwise the first two effective reads give the same
+already checked \(1-X\) minor case.
+
+Now let the origin be living, so the five effective nodes
+include both endpoints and give the fixed \(D_5\) fit, with
+a genuinely quadratic \(u\). Write \(V=F_5+CF_5\) and let
+\(U\) be its [actual one-escape core of \(F_5\)](../erk12-nineteen-five-pure-localized-spill/README.md).
+If \(F_6\) vanishes at all living clean slots, their
+grade-six reads at the first nonzero clean clock \(t\)
+give the [same single-extra-raw relation](../erk12-nineteen-aligned-earlier-localized-reconstruction/README.md#9-the-two-dimensional-grade-three-head-is-impossible-when-the-raw-pole-is-dirty):
+the three true inputs \(C^k(u(c)-d)\), \(k=1,2,3\), have
+grade at most five and only the raw predecessor can contribute.
+Thus \(I_k=J[X^ku](t)=Kc_j^k\) and \(I_2^2=I_1 I_3\).
+After monic normalization, \(5I_1\equiv0,\ 5I_2\equiv
+t^5\ne0\) and \(5I_3\) is integral at 5, a contradiction.
+
+The invariant row space \(BU\subset W=\sigma P_4\) is zero:
+no nonzero row of \(W\) can localize to one of the at least
+thirteen active labels. Thus \(U=0\) or \(U=\mathbb R e_j\).
+If \(U=0\), the genuine pure \(e_j\in F_6\) is outside \(V\)
+because any single-clock member of \(V\) lies in \(U\).
+Then \(F_6=V+\mathbb R e_j\) vanishes at every clean living
+slot, giving the grade-six veto.
+
+If \(U=\mathbb R e_j\), the true \(dP_3(c)\) gives
+\(BF_5=\sigma aP_3\) and \(V=U+dP_4(c)\).
+If \(e_j\in F_4\), it clears the raw in the grade-four
+quartic input. Otherwise \(B\) is injective on \(F_4\) and
+\(BF_4\subset\sigma P_3\) by the true \(4+7\) test.
+For nonconstant \(a\) its intersection with \(\sigma aP_3\)
+is \(\sigma aP_2\), so \(F_4=dP_2(c)\); this also covers
+rank three for constant \(a\). The grade-four calibration
+and raw-clock integrality proof above applies verbatim.
+In the sole remaining case (\(a\) constant and \(f_4=4\)),
+choose true \(g\in F_4\) with \(Bg=B(c^3\odot d)\), possible
+since \(BF_4=\sigma P_3\). Then \(d\odot g\in F_6\) is outside
+\(V\): on the thirteen dirty clocks its reads are
+\(d_i u(c_i)c_i^3\), of multiplier degree five, not at most
+four. It vanishes at the living clean slots, so again the
+entire \(F_6\) does. The grade-six veto completes the case.
+
+Thus thirteen pools require a **nonzero exceptional pool**
+and **one or two actual raw stages**. This does not exclude
+those exceptional cases or the twelve-pool chart.

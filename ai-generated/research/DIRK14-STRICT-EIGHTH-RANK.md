@@ -837,3 +837,39 @@ common root. This excludes both monomial kernels.
 
 The six terminal moments and both Euclidean chains can be reproduced by
 `python3 -B dirk14-terminal-monomial-replay.py`. No Lean theorem is claimed.
+
+### The terminal axis excludes the pair 10,11
+
+Retain the preceding exactly-two-zero-diagonal hypotheses. If the
+zero diagonals are 10 and 11, their common clock \(y\) is nonzero.
+On rows 8:11, \(L=XB-BX-B^2\) has rank two: the first two pivots
+are nonzero and the lower-right two-by-two block vanishes by the
+equal clocks. Its image contains \(u,Xu,Bu\) by projection of the
+five-row image equality, so it equals \(\operatorname{span}(u,Xu)\).
+
+Choose a nonzero row \(\nu\) supported on 10 and 11 killing \(u\).
+Then \(\nu X=y\nu\), hence \(\nu L=0\) and \(\nu Bu=0\).
+By the clock advance, \(\nu p_{k+1}=y\nu p_k\) through \(k=6\).
+Since \(p_1,\ldots,p_6\) span, normalize to \(\nu p_k=y^k\).
+Thus \(s_k=\nu Bp_k=y^{k+1}/(k+1)\) for \(1\le k\le6\).
+The last value needed follows from the same paid advances:
+\[
+ 0=\nu Lp_6=y s_6-s_7-s_7/7,
+ \qquad s_7=y^8/8 .
+\]
+Indeed \(Xp_6\equiv p_7\) and \(Bp_6\equiv p_7/7\) modulo \(u\),
+which \(\nu B\) kills. This uses no advance of \(p_7\).
+
+Apply \(\nu\) and \(\nu B\) to the preceding terminal relation
+\(\sum_k g_k p_k\in\mathbb R u\), valid on every middle row
+independently of the monomial case. We obtain \(G(y)=JG(y)=0\).
+This is impossible. Up to scale \(G(x)=xL_7'(x)\) for the shifted
+Legendre polynomial \(L_7\), as follows from its orthogonality
+or the displayed coefficients. Integrating
+\((x(1-x)L_7')'=-56L_7\) from 0 to \(y\) gives
+\(\int_0^y L_7=0\) since \(G(y)=0\). Thus \(JG(y)=yL_7(y)\),
+forcing \(L_7(y)=L_7'(y)=0\), contrary to simplicity of its roots.
+
+The only placements still possible under these hypotheses are
+10,12 and 11,12. This is a written exclusion of one placement,
+not a width-20 exclusion.

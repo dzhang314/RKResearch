@@ -2,10 +2,10 @@
 from fractions import Fraction
 from hashlib import sha256
 import json
-from math import factorial, gcd, lcm
+from math import factorial, gcd, lcm, prod
 from pathlib import Path
 
-from augmented_span import _defect, _primitive, _rational_rows
+from augmented_span import _defect, _integer_rows, _primitive, _rational_rows
 
 
 def local_axes(p, d, matrix, clock):
@@ -60,6 +60,78 @@ def local_axes(p, d, matrix, clock):
         yield n+1, axes.copy()
 
 
+def minor(columns):
+    """Absolute determinant; clear row denominators, reuse integer elimination."""
+    n = len(columns)
+    ds = [lcm(*(x.denominator for x in v)) for v in columns]
+    rows = [[int(d*x) for x in v] for d, v in zip(ds, columns, strict=True)]
+    basis = _integer_rows(rows, n)
+    if len(basis) != n:
+        return 0
+    return Fraction(abs(prod(v[i] for i, v in enumerate(basis))), prod(ds))
+
+
+def structured_grades(a, p):
+    """Replay the clock interpolation certificate, not the earliest-grade search."""
+    c = list(map(sum, a))
+
+    def col(j):
+        return [row[j] if j < i else 0 for i, row in enumerate(a)]
+
+    def apply(v):
+        return [sum(x*v[j] for j, x in enumerate(row)) for row in a]
+
+    # Grades 3 and 7. Even the embedded output is defined over Z[1/30].
+    f = col(1)
+    af = apply(f)
+    if (any(960 % x.denominator for row in a[:8] for x in row) or
+            [120*x for x in a[7]] != [11, 0, 81, 81, 10, -64, 1] or
+            [6*x for x in c[1:7]] != [2, 4, 2, 6, 3, 6] or
+            any(9*(2*y-x*x) != -(i == 1)
+                for i, (x, y) in enumerate(zip(c, apply(c), strict=True))) or
+            [24*x for x in f[2:7]] != [16, 8, -216, 27, 1944] or
+            any(f[7:]) or any(af[7:]) or af[6]/f[6]-af[4]/f[4] != Fraction(-5, 81)):
+        raise ValueError("first defect, embedded output or clock separation")
+
+    # Grade 12. At clock 1 the first two columns alone cannot split 7 and 15 mod 31.
+    u, v = col(2), col(3)
+    w = [6*y-x**6 for x, y in zip(c, apply([x**5 for x in c]), strict=True)]
+    if (c[7] != 1 or c[15] != 1 or any(any(y[16:]) for y in (u, v, w)) or
+            any((21*a[15][j]-29*a[7][j]).numerator % 31 for j in range(2, 7))):
+        raise ValueError("support or characteristic-31 obstruction")
+    block = [[c[i]**k*y[i] for i in range(7, 16)] for k in range(5) for y in (u, v)]
+    block.append([c[i]**5*w[i] for i in range(7, 16)])
+    if gcd(*(minor(block[:8]+[y]).numerator for y in block[8:])) != 3**11:
+        raise ValueError("grade-12 minors")
+
+    # Grades 13 and 17. All coefficients and clock differences are units.
+    def tap(i):
+        row = a[i]
+        return (Fraction(16, 15)*row[8]-Fraction(75, 136)*(row[9]+row[10])
+                -2400*row[11]-Fraction(64, 315)*row[15])
+
+    g = col(17)
+    if (any(tap(i) != (i == 17) for i in range(16, len(a))) or
+            [15*x for x in c[18:22]] != [5, 10, 12, -5] or any(g[22:]) or
+            g[18:22] != list(map(Fraction, ("-64/729", "64/729", "-768/78125", "14080/729")))):
+        raise ValueError("stage 17 or its four recipients")
+
+    grades = {1: 3, **dict.fromkeys(range(2, 7), 7), **dict.fromkeys(range(7, 16), 12),
+              17: 13, **dict.fromkeys(range(18, 22), 17)}
+    if p == 20:
+        # Grade 19. The three contrasts have no support outside 22:27.
+        ratios = (Fraction(4692, 7), 476, Fraction(390625, 1701))
+        h = [[row[j]-r*row[21] for row in a[22:]] for j, r in enumerate(ratios, 18)]
+        block = [v[:5] for v in h]+[[c[22+i]*v[i] for i in range(5)] for v in h[:2]]
+        if (any(any(row[18:]) for row in a[19:22]) or any(any(v[5:]) for v in h) or
+                minor(block) != Fraction(3**6*5**8*7**4*11, 2**25)):
+            raise ValueError("grade-19 contrasts")
+        grades.update(dict.fromkeys(range(22, 27), 19))
+    if any(not c[i] or factorial(p) % c[i].numerator for i in grades):
+        raise ValueError("nonunit clock in structural certificate")
+    return grades
+
+
 def check(p, s, digest):
     stem = f"{p}-factorial-{s}"
     raw = (Path(__file__).parent / f"order-{stem}" / f"tableau-{stem}.json").read_bytes()
@@ -83,6 +155,7 @@ def check(p, s, digest):
                 y = [n*sum(x*v[j] for j, x in row) for row in matrix]
                 yield _primitive(y + [d*v[-1]])
 
+    grades = structured_grades(a, p)
     axes = dict(local_axes(p, d, matrix, clock))
     rows, ranks, exceptional = [[1]*(s+1)], [0], set()
     for n in range(1, p+1):
@@ -90,6 +163,9 @@ def check(p, s, digest):
             rows = _rational_rows(images(n-1, rows))
         if not rows or any(_defect(n, weights, d, v) for v in rows):
             raise ValueError(f"balance at grade {n}")
+        if n == 6 and any(z[0] or 81*(z[2]+z[3])+10*z[4]-64*z[5]+z[6] != 20*z[-1]
+                          for z in rows):
+            raise ValueError("grade-six obstruction")
         ranks.append(len(rows))
         if 2 <= n <= (p+1)//2:
             stages = {i for i in range(s)
@@ -99,6 +175,8 @@ def check(p, s, digest):
             # Earlier axes persist because the corresponding clocks are units.
             if not stages <= axes[min(2*n-1, max(axes))]:
                 raise ValueError(f"missing localized axis for grade {n}")
+            if any(grades.get(i, p+1) > 2*n-1 for i in stages):
+                raise ValueError(f"missed structural deadline at grade {n}")
             exceptional.update(stages)
     print(f"order {p}: ranks {ranks[1:]}")
     for top in (p-1, p):

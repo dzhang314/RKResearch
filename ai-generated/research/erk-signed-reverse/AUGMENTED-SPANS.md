@@ -286,6 +286,123 @@ the 57-stage matrix and by grade 11 for the 70-stage matrix, each by
 its own deadline \(2k-1\). Thus the only factors cancelled are units.
 Mapping these linear combinations to the target ring proves the claim.
 
+### Why the first six axes appear when they do
+
+For the common prefix on stages 0–6, the first possible grades are
+**3 for stage 1 and 7 for each of stages 2–6**. This holds over every
+nonzero commutative ring inverting 30. The same grades apply to the two
+full matrices over their respective coefficient rings and after base
+change to any nonzero ring inverting \(p!\). We do not claim that the
+suffixes are defined over \(\mathbb Z[1/30]\).
+
+Use (1) without the factor \(D^{n-1}\), using \(D=960\) for the prefix
+and the respective common denominators for the full matrices. These
+are unit rescalings. Suppress zero augmentations and put
+\[
+  \mathbf c\coloneqq A\mathbf1,\qquad C\coloneqq\operatorname{diag}(\mathbf c),
+  \qquad \mathbf f\coloneqq A\mathbf e_1 . \tag{8}
+\]
+On both full matrices,
+\[
+  2A\mathbf c-\mathbf c^{\odot 2}=-\mathbf e_1/9,\qquad c_1=1/3.
+\]
+Thus \(\mathbf e_1\) occurs at grade three, and not earlier since the
+first two grades each have one generator with augmentation one.
+As \(C\mathbf e_1=c_1\mathbf e_1\), it persists.
+
+Both \(\mathbf f\) and \(A\mathbf f\) vanish outside stages 2–6. There,
+in order, the clocks and entries of \(\mathbf f\) are
+\[
+  (2/3,1/3,1,1/2,1),\qquad (2/3,1/3,-9,9/8,81).
+\]
+The vector \(\mathbf f\) is available at each grade 4–7 by extending
+\(\mathbf e_1\) and cancelling the grade multiplier (3, 4, 5 or 6).
+
+In general, suppose the support of a vector has \(r\) distinct clocks
+with unit pairwise differences. If the vector is available in \(r\)
+consecutive grades, its restriction to each clock is available in the
+last grade: apply a Lagrange polynomial in \(C\), taking each term from
+its required grade. Here at grade seven
+we have \(\mathbf f,C\mathbf f,C^2\mathbf f,C^3\mathbf f\)
+and \(A\mathbf f\). The four distinct clocks have unit differences,
+so cubic interpolation suffices. All five entries of \(\mathbf f\)
+on its support are units. Only stages 4 and 6 share a clock; after
+eliminating the three singleton coordinates, \(A\mathbf f\)
+separates the remaining two because
+\[
+  (A\mathbf f)_6/f_6-(A\mathbf f)_4/f_4=-5/81
+\]
+is a unit. This proves membership without row reduction.
+
+Why not grade six? Row 7 is the embedded order-six output. Since
+\(z_0=0\) in every grade above one, its grade-six condition is
+\[
+  81z_2+81z_3+10z_4-64z_5+z_6=20z_* .
+\]
+The replay checks this equation on the grade-six word span. Its
+restriction to the prefix involves only denominators dividing powers
+of 30, so the identity on the original columns survives base change.
+All five coefficients on the left are units. This excludes each of the
+five axes at grade six, and hence at every earlier grade by persistence.
+
+### A certificate for the later axes
+
+Here we work with the full matrices and invert \(p!\). The following
+grades suffice for (7); they are not claimed to be the earliest ones.
+All clocks used for persistence are units. When an axis is available
+from grade \(j\), its image under \(A\) is available in every grade
+\(j+1,\ldots,p\): extend the axis at the preceding grade and cancel
+the grade multiplier. At any grade we may erase coordinates whose
+axes are already available **in that grade**.
+
+**Stages 7–15 by grade 12.** Use
+\[
+  \mathbf u\coloneqq A\mathbf e_2,\quad
+  \mathbf v\coloneqq A\mathbf e_3,\quad
+  \mathbf w\coloneqq 6A\mathbf c^{\odot5}-\mathbf c^{\odot6}. \tag{9}
+\]
+All three vanish from stage 16 on. The first two are available from
+grade 8; the third is a difference of two grade-seven columns. Why
+include it? At stages 7 and 15 the clock is one and
+\[
+  21a_{15,j}=29a_{7,j}\pmod {31}\qquad(2\le j\le6).
+\]
+Thus no number of clock powers applied just to these five columns of
+\(A\) can separate the two stages in characteristic 31.
+
+At grade 12 erase stages 1–6. On stages 7–15 take the eight columns
+\(C^j\mathbf u,C^j\mathbf v\) for \(0\le j\le3\), and append in turn
+\(C^4\mathbf u,C^4\mathbf v,C^5\mathbf w\). The three determinants
+have reduced numerators with gcd \(3^{11}\). Every denominator is a
+unit, so these determinants generate the unit ideal. The adjugate
+of each square matrix produces each axis times its determinant;
+Bézout's identity gives the axes themselves without dividing by 31.
+
+**Stages 17–21.** At grade 13, modulo the known axes 7–15,
+\[
+ A\left(\tfrac{16}{15}\mathbf e_8
+ -\tfrac{75}{136}(\mathbf e_9+\mathbf e_{10})
+ -2400\mathbf e_{11}-\tfrac{64}{315}\mathbf e_{15}\right)=\mathbf e_{17}.
+\]
+In particular, no stage-16 axis is used. The column \(A\mathbf e_{17}\)
+is supported on stages 18–21, with entries
+\((-64/729,64/729,-768/78125,14080/729)\) at clocks
+\((1/3,2/3,4/5,-1/3)\). All entries and pairwise clock differences
+are units. Interpolating over grades 14–17 gives all four axes.
+
+**Stages 22–26, only for order 20.** The combinations
+\[
+ (r_{18},r_{19},r_{20})\coloneqq(4692/7,476,390625/1701),\qquad
+ \mathbf y_j\coloneqq A(\mathbf e_j-r_j\mathbf e_{21})
+ \quad(18\le j\le20) \tag{10}
+\]
+vanish outside stages 22–26. Use the three columns at grade 19
+and the \(C\)-images of the first two from grade 18. The absolute
+determinant on these five stages is \(3^6 5^8 7^4 11/2^{25}\), a unit.
+
+The [replay](check_leaf_axes.py) checks the support identities and
+minors on the literal matrices and compares these grades with
+\(2k-1\) for every index in (6).
 
 ## Which coefficient rings preserve an order condition?
 

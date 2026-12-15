@@ -775,3 +775,101 @@ the preceding real root pairs: $2\times6$ regular and $6\times6$
 exceptional. The terminal determinants have absolute lower bounds
 $2^{-33}$ and $2^{-64}$ respectively. This is a written proof
 with exact arithmetic, not a Lean theorem.
+
+### The first live clock must be fresh
+
+Under exactly the same grouped sixteen-stage hypotheses, **none of
+the three old labels $1,a,b$ can be first in the live chronology**.
+The preceding arguments exclude $y=1$, both-old pairs and, in the
+exceptional case, $y=b$. It remains to consider $y=a,b$ with $z$
+outside the three old labels. No assumption on the order of the last
+four sites is needed.
+
+We reuse (12). A correctable polynomial $K$ with $K(y)=0$ gives the
+two known entries $w_y=-\mu_yK$, $w_z=-\mu_zK$ of the zero-model
+means as before. In place of (13), use
+$$
+                w_yR(z)-w_zR(y)=0.
+$$
+All uses of this row below include a check that $w_y\ne0$.
+
+**Regular case.** Let $x$ be the old label other than $1,y$, and
+$g_x$ the old entry there. Take
+$$
+ K(X)\coloneqq (X-y)\big(2g_x-x+(1-2g_x)X\big).
+$$
+On the old block it equals $2(1-x)(X-y)\mathbf g$ and is therefore
+correctable. To obtain a finite list of necessary pairs $(a,z)$ use
+the numerator of $\mu_y Q$ and the earlier three-row determinant
+on $(X-y)X^j$, $0\le j\le2$, divided by $z-y$. In the last row
+below remove the factor $4a^3-24a^2+39a-17$ from the first equation:
+its vanishing forces $g_3=(L\mathbf g)_3=0$. Each first equation
+is coprime to $2g_2$. Eliminate $a$ by a resultant and take the
+square-free part in $z$. The degrees and counts are
+$$
+\begin{array}{cc|rr|r}
+ b & y & \deg_a & \deg_z & \text{pairs retained}\\ \hline
+ 4-a & a & 3&6&9\\
+ 4-a & b & 3&6&9\\
+ 2a-1 & a & 5&15&15\\
+ 2a-1 & b & 3&9&9
+\end{array}
+$$
+Take all Cartesian products of real isolating intervals and discard
+a pair only if the divided determinant excludes zero there. At every
+remaining pair the terminal determinant $F(T)$ is nonzero at $1,x$.
+The last label must therefore be fresh. The preceding penultimate
+argument applies with $L_4$ the hull of $y,z,1,x$, removing $1$
+or $x$ when that label is penultimate. In all three cases the
+Sylvester determinant is nonzero.
+
+**Exceptional case.** Here $y=a=3+2(b-1)/\Delta$ by (9). Use the
+columns $\mathbf v_j$ from the separated chronology calculation,
+with $k=S_{21}$, and let $N_{ijl}$ denote the numerator of their
+minor on columns $i,j,l$. First suppose $a=0$. Then $N_{012}$ loses
+its $k$ term, and after removing $b^4 z(z-b)$ and a nonzero constant
+it is $z^2-(b+4)z+2b$. Take the resultant in $k$ of $N_{013}$ and
+$N_{014}$, then the resultant in $z$ with this quadratic. The result
+is coprime to $3b^2-10b+4$, the numerator of $a$, excluding this case.
+
+For $a\ne0$, the coefficient of $k$ in $N_{012}$ is proportional to
+$b^2(b-2)^4(b^2-5b+2)^4(3b^2-10b+4)^2$, nonzero by (9), the
+frame and $a\ne b$. For $l=3,4$ form the two resultants
+$$
+ \operatorname{Res}_k(N_{012},N_{01l}),\qquad
+ \operatorname{Res}_k(N_{012},N_{02l}).
+$$
+Each pair divided by its gcd consists of coprime polynomials **in
+$b$ alone**, so its gcd must vanish. Using both minors avoids a
+spurious quintic. The two gcds share, up to a constant, just
+$$
+ b^2(z-b)(b-2)^3(b^2-5b+2)^3\Delta^2\big((z-a)\Delta\big),
+$$
+which is nonzero. After removing it the equations are cubic and
+quadratic in $z$. Their resultant in $z$ is the product of
+$b^2(b-2)^4(b^2-5b+2)^4\Delta^3(3b^2-10b+4)^4$ and a degree-36
+polynomial with twelve real roots. The linear subresultant has
+leading coefficient coprime to that polynomial, so every remaining
+$b$ determines a single candidate $z$.
+
+Use the same exceptional construction as before with
+$H=(X-y)(X-b)$ in place of $(X-1)(X-b)$, so that
+$K(y)=K(b)=(JK)(b)=0$. Now
+$u_y=-\mu_y((X-b)(X-r))$ and $3d_3=-b^3+9b^2-18b+6$.
+Both are nonzero on the twelve intervals. Equation (14) becomes
+$w_b=0$, $w_y(z-b)u_z=w_z(y-b)u_y$. For $T\ne b$ the two
+determinants using respectively the new row and $R(b)=0$ again
+have nonzero Sylvester determinant. For $T=b$ the same interpolated
+combination of $\mathbf v_0$ (the old-null preimage) and
+$\mathbf d$ gives the row
+$$
+ d_3(z-b)\big(w_yR(z)-w_zR(y)\big)+w_z u_y(z-y)R(b)=0 .
+$$
+Its determinant with (12) is nonzero as well.
+
+Run `python3 -B sdirk16-old-first.py` with SymPy. The exact
+terminal determinants have absolute lower bounds $2^{-27}$ in
+the regular case and $2^{-75}$ in the exceptional case. This is
+a written argument with exact arithmetic, not Lean. All chronologies
+starting with a fresh label remain outside this exclusion; the
+unrestricted strict SDIRK10 bounds are unchanged.

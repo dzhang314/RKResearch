@@ -1394,3 +1394,85 @@ giving the fit root \(\lambda=2x/3\). The roots of \(D_4\)
 are integral 5-units and \(\bar\lambda=-\bar x\), impossible
 by the no-opposite-roots test in §12. The coprime quadratic
 and cubic fits are excluded by §§12 and 13 respectively.
+
+## 15. Five raws with zero origin read on the neutral room
+
+Keep §14, take \(r=3\) and five actual raw stages, and let
+\(N=E_6\cap\ker B\) be the neutral raw room. Suppose every
+\(v\in N\) has \(v_1=0\); this includes a living literal
+origin. The case of a nonzero origin read on \(N\) is not
+treated here.
+
+Eleven pools supply at least ten distinct living nonzero
+\(f\)-reads, and the clean floor supplies four living clean
+slots. These exhaust the fourteen living slots. All four
+clean clocks are distinct and effective: three would omit
+the terminal and need its forbidden endpoint factor or
+two physical cancellation slots there besides the three
+effective clocks. Thus the exceptional pool is nonzero
+and entirely raw, since a living active read there has
+\(f=\varphi=0\). At \(r=3\) the true grade-three head
+multiplier \(R\) is constant, so the exceptional clock
+comes from the affine multiplier \(P\) of \(h\) in \(Bw\).
+
+On the \(\sigma\)-support \(h\) is a nonzero multiple of
+\(\sigma\) by \(h\odot d=\mu\sigma\) and the fixed nonzero
+\(d_p\). Off that support, every raw active \(h\)-read
+is at the root of \(P\), since \(Bw=0\) there. Hence
+\(W|_{\rm raw}\) is spanned by two independent local rows:
+\(\sigma\) and the nonzero off-support \(h\)-part (even
+if their clocks coincide). Their joint kernel \(N\) is
+an actual rank-three invariant raw room. The zero anchor
+and ordinary moments make \(N\) genuine pure \(F_6\).
+The actual \(V=U+wP_3(C)\) meets \(N\) only in \(U\), by
+the ten distinct living nonzero head reads. Thus
+\(F_6=V+N\). Clock projection in the invariant spaces
+chooses \(v_0\in N\) supported at a single clock \(\theta\)
+with \(N=U+\mathbb Rv_0\).
+
+For a living origin the clean clocks are \(0,x,y,1\).
+For a raw origin, \(\sigma_1=0\) since \(d_1=0\ne d_p\).
+Then \(h_1=0\) would put \(e_1\) in \(N\), so \(h_1\ne0\);
+the adjusted fit gives \(\varphi(0)=f_1=0\) and the clean
+clocks are \(x,y,z,1\). In either case \(x,y\) are the
+first two nonzero clean stages in physical order; the
+terminal is last. Both endpoint factors occur in
+\(H_4\varphi\), so the clean hull times \(P_4\) gives
+monic \(H_4\varphi/[X(X-1)]=D_5/132\).
+
+Let \(g=\varphi(c)-f\), with \(\varphi\) and \(f\) scaled
+together to monic fit. Its raw part belongs to \(N\),
+since \(h\odot g=0\) and the entirely raw \(\sigma\)
+kills the original grade-three \(g\). Write that part
+as \(u_0+\delta v_0\), \(u_0\in U\). The actual
+\(C^jg-C^ju_0\), \(j=1,2\), are genuine grade-at-most-five
+inputs with unchanged models \(X^j\varphi\), because \(U\)
+is invariant in true \(F_5\). Their raw reads are
+\(\delta\theta^j v_0\).
+
+The actual \(F_6+CF_6=N+wP_4(C)\) has rank eight (three
+raw directions and the ten distinct living head reads)
+and vanishes on the clean slots, including the terminal.
+The [true terminal model](../erk12-nineteen-aligned-five-seven-terminal-alias-ranks/README.md#1-two-genuine-zero-numerical-profiles-at-every-new-grade)
+of \(T=e_{19}\in E_6\) is \(42b_{19}F\), \(F=XD_5\);
+its exact grade-six terminal read here gives \(42b_{19}=1\).
+Since \(AT=0\), the true scalar \(JF(c)\) is pure \(F_7\),
+and its actual \(JF(1)=1/42\) supplies the ninth direction
+by the paid \(f_7=9\). Thus \(Av_0\) is true grade-seven
+pure with clean trace proportional to \(JF\).
+
+The corrected marks advance with exact grade-six reads
+at \(x,y\). In \(I_2-xI_1\), \(I_j=J[X^j\varphi]\), the
+earlier nonzero clean tap at \(x\) cancels, and the
+remaining raw factor is the same
+\(\delta\theta(\theta-x)\) times the \(Av_0\)-read.
+Therefore
+\[
+ JF(x)\big(I_2(y)-xI_1(y)\big)
+ -JF(y)\big(I_2(x)-xI_1(x)\big)=0 .
+\]
+These are exactly the existing both-endpoints pair test
+and omitted-zero triple test of §11, respectively. Their
+unit products **24** and **49** in the
+[existing mod-113 replay](four_clean_mod113.py) exclude
+both origins under the stated zero-anchor condition.

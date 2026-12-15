@@ -244,3 +244,112 @@ is claimed.
 The [exact seventh adjoint space](NONLIVING-EXACT-L7.md) sharpens the
 second cut: in both active charts at least two new effective regular
 labels must occur before the second proper living stage.
+
+## Literal-pair deletion with a clipped fourth adjoint
+
+**Result.** In the real aligned width-19 ordinary ERK12 chart with
+one genuine third-grade literal opposite pair
+\(\sigma=e_p^\top-e_q^\top\), \(q<p\), \(p\) raw, a fourth-grade
+row can be clipped modulo the true third room before making
+the paid raw correction. This newly excludes physical row 16
+raw when \(p=17\) in both active nonliving missing-clock charts.
+It uses only the actual \(L_3,L_4\) rooms and alignment, not
+the newer grade-eight through eleven flag. No full chart or
+general coefficient-domain exclusion follows.
+
+### 1. A two-step deletion criterion
+
+Write \(r=A_p-A_q=\sigma A\), with the actual pair normalized
+as above. Suppose \(r_*\in L_4\), \(r-r_*\in L_3\), and a raw
+column \(\mathbf v\) have
+\[
+  \mathbf h^\top\mathbf v=0,\qquad
+  v_p-v_q=1,\qquad
+  \mathbf v r_* \text{ strictly lower triangular}.
+\]
+Then \(A'=A-\mathbf v r_*\) is strict and keeps the original
+clocks and alignment: \(r_*\mathbf1=0\) by its true grade and
+\(\mathbf b^\top\mathbf v=0\) by raw support.
+
+Since \(r_*E_7=0\), its altered stage profiles first occur in
+grade nine. The ordinary cost-at-most-two contexts on
+\(\mathbf v\) all vanish, just as for the audited late-raw merge:
+\[
+ \mathbf b^\top\mathbf v=\mathbf b^\top A\mathbf v=
+ \mathbf b^\top AC\mathbf v=\mathbf b^\top CA\mathbf v=
+ \mathbf b^\top A^2\mathbf v=0 .
+\]
+The unadvanced componentwise contexts vanish by raw support;
+the three nontrivial identities use alignment and
+\(\mathbf b^\top(I-C)A\mathbf v=\mathbf h^\top\mathbf v/2=0\).
+Thus \(A'\) remains an exact order-twelve tableau. In
+particular its stage profiles through grade eight remain
+identical to the original ones.
+
+Its row difference \(A'_p-A'_q=r-r_*\) kills the original
+\(E_8\), since it is true \(L_3\). Consequently \(p,q\)
+agree in the **modified** stage profiles through grade nine:
+the child inputs of all extensions through grade nine
+are unchanged through grade eight, and any root product
+uses only such extensions. This statement does not require
+the two modified matrix rows to be literally equal.
+
+Now redirect all taps from \(p\) to the earlier \(q\), by
+\[
+                A''=A'-(A'e_p)(e_p^\top-e_q^\top).
+\]
+This is strict and kills column \(p\), as well as
+preserving the clocks. The row \(e_p^\top-e_q^\top\)
+now kills the modified grade-nine profiles, so changes
+from this redirection first enter at grade eleven.
+There is no further contextual grade before the
+order-twelve cutoff: the only needed output is
+\(\mathbf b^\top A'e_p=\mathbf b^\top(I-C)e_p=0\),
+because \(p\) is raw. Thus \(A''\) still has full ordinary
+order twelve. Dropping its unused raw stage \(p\) gives
+a width-18 explicit tableau, excluded over the reals.
+This proves the criterion.
+
+### 2. Clip to the first available earlier raw
+
+In the active nonliving missing-clock chart the actual
+\(\sigma\) is a literal opposite pair, and \(r=hQ(C)+\lambda\sigma\),
+with \(Q\) genuinely quadratic. Suppose \(p=17\) and
+physical row 16 is raw. Choose a quadratic \(Q_*\) with
+the same leading coefficient as \(Q\) and roots \(c_{16}\)
+and \(c_{18}\), repeated if those labels agree. Put
+\[
+                  r_*=hQ_*(C)-h_p Q_*(c_p)\sigma .
+\]
+This row is zero at physical 16 (also when that is \(q\),
+since then \(c_{16}=c_p\)), at \(p\) by construction, at
+18 by the other root, and at the terminal because \(h_{19}=0\)
+and \(\sigma_{19}=0\). Thus it is supported strictly before 16.
+Moreover \(r_*\in L_4\) and \(r-r_*\in hP_1(C)+\mathbb R\sigma
+=L_3\), since their quadratic coefficients agree.
+
+If row 16 is not \(q\), it has \(h_{16}\ne0\): all three
+core representatives precede the first proper living row
+and the only later possible core mate is \(p\); every
+other raw here is the active omission or an active singleton
+regular class. Use
+\(\mathbf v=e_p-(h_p/h_{16})e_{16}\).
+If row 16 is \(q\), the pair is the two actual omitted raws
+at the active missing numerical pole, or the effective
+both-raw numerical-pole class in the off-pole missing case.
+It is not the balanced core pair, whose earlier member is
+already present before the first proper living receiver.
+In either case \(h_p+h_q\ne0\). Solve
+\(h_p v_p+h_q v_q=0,\ v_p-v_q=1\) on this raw pair
+(possible even if \(h_q=0\)).
+The correction is strict because both potential changed
+rows are at least 16 and \(r_*\) is supported earlier.
+The two-step criterion excludes row 16 raw.
+
+For \(p=16\) the original late-raw merge already makes
+row 17 living. Therefore the fourth proper living stage
+is physical 17 if \(p=16\), and physical 16 if \(p=17\).
+In either case **every usable raw class precedes that
+fourth proper living stage**, since the protected row
+\(p\) cannot itself be a first representative (it is a
+later paired member or a copied raw).

@@ -239,3 +239,187 @@ settle the entire chart. The finite-field products
 serve only to certify characteristic-zero nonvanishing;
 no finite-characteristic theorem or new Lean endpoint
 is asserted.
+
+## Exact higher adjoint flag and one nonzero pole coefficient
+
+**Scope.** Same published active nonliving missing off-pole or numerical-pole
+real width-19 ordinary ERK12 chart: aligned, wholly raw \(F_5,F_6\),
+\(F_3\subset U\), rank-two head, seven Lobatto living nodes with the
+literal origin, no localized sixth spill, and \(x_1\) the first proper
+living receiver at row eight. Use the audited exact \(L_7\), its
+literal living row \(Z\), and the actual raw indicator-class ledger.
+No change to the unrestricted real ERK12 range is asserted.
+
+Write the genuine adjoint recurrence
+\(L_{j+1}=L_j+L_jC+L_jA+\mathbb R R_{j+1}\);
+every true row vanishes at the terminal literal axis \(T=e_{19}\).
+At grades at most six there is genuine scalar uniqueness, and
+\(T\) has degree-six scalar model \(XD_5\). Therefore, whenever
+we compare \(E_i+\mathbb RT\) and its clock or advance at the
+low grades below, a degree-\(<6\) scalar polynomial cannot
+silently absorb a multiple of \(T\).
+
+### Grade eight, with an explicit extra advance
+
+The exact \(L_7=\operatorname{Ann}(E_4+\mathbb R T)\) gives
+\[
+ \ker(L_7+L_7 C)=U+P_3(c)+\mathbb R T .
+\]
+In fact, for \(v=f_4+q_4(c)+\alpha T\), if \(Cv\in E_4+\mathbb RT\)
+then scalar comparison makes \(q_4\) degree at most three and
+requires \(Cf_4\in F_4\). Since \(F_4=U+\mathbb Rw\) and
+\(Cw\notin F_4\), this means \(f_4\in U\). The converse holds.
+The displayed kernel has dimension eight, hence its adjoint
+has rank eleven and equals \(hP_6(C)+\mathbb R\sigma+R_6P_2(C)\).
+
+Adding \(L_7 A\) removes one more dimension precisely if
+\(AU\not\subset F_4\): advances of \(P_3(c)\) already lie
+in \(E_4\), \(AT=0\), and \(A U\subset F_5\) is wholly raw.
+Here \(AU\not\subset F_4\). Otherwise every core indicator's
+actual aggregate taps at the first two regular raws of
+clocks \(a,b\) would have the single ratio \(W=P(b)/P(a)\),
+because the \(U\)-part vanishes there. These rows precede
+all omitted and proper living sites. The genuine defects
+\(Ac^m-c^{m+1}/(m+1)\), for \(m=1,2\), are in \(F_3\subset U\)
+and so vanish there; for \(m=3\) their reads are proportional
+with ratio \(W\) by \(F_4=U+\mathbb Rw\). Cancelling the
+core aggregates in the two actual primitive equations gives
+\[
+ (b^{m+1}-W a^{m+1})/(m+1)=A_{b,a}a^m,\qquad m=1,2,3.
+\]
+With \(r=b/a\), the first two and first plus third respectively
+give \(W=r^2(3-2r)=r^2(2-r^2)\), impossible for distinct
+nonzero regular clocks. Therefore \(L_8\) attains the cap
+\[
+              L_8=\operatorname{Ann}(E_3+\mathbb RT),
+              \qquad \dim L_8=12 .
+\]
+One may take \(h C^5 A\) as its precise extra generator
+over \(L_7+L_7 C\): on \(u\in U\) it reads \(k\) times the
+\(Cw\)-coefficient of \(Au\), by the seven-node head moments
+and the nonzero first unvanishing moment in degree six.
+
+### Grades nine through eleven
+
+The same kernel recursion gives
+\[
+ \ker(L_8+L_8 C+L_8 A)
+ =P_2(c)+\mathbb RT
+   +\{f\in F_3:Cf\in F_3,\ Af\in F_3\}.
+\]
+In the converse direction every term obeys the two restrictions.
+For necessity use first \(C\) and scalar comparison to lower the
+polynomial degree, then \(A\), since \(A P_2(c)\subset E_3\)
+and \(AF_3\subset F_4\) is pure.
+
+The subspace in braces contains \(F_2=\mathbb Rd\), where
+\(d=Ac-c^{\odot2}/2\), and is exactly that line. Here is a
+short proof that all of \(F_3\) cannot be jointly invariant.
+Physical rows two and three are core representatives:
+\(d_2=-c_2^2/2\ne0\) by nonduplication, and a regular row
+three would have \(Ad_3=A_{32}d_2=0\) and \(d_3=0\),
+making it duplicate the origin. Reads of \(F_3\) on rows
+two and three are independent. When \(A_{32}\ne0\), use
+\(d,Ad\); otherwise use \(d,Cd\), as row three has a
+nonzero clock distinct from row two by nonduplication.
+Thus under the supposed \(A\)-invariance its action on
+\(F_3\) is determined by these reads; \(A^2F_3=0\).
+
+If the first regular raw precedes the third core representative,
+its only prior core taps are at rows two and three. Joint
+invariance, and the zero \(F_3\)-read at that regular, kills
+both taps; then its \(Ac\)-read is zero, incompatible with
+its exact quadratic read at nonzero clock. Otherwise row
+four is the third core representative. If \(A_{32}=0\),
+the invariant \(A\)-action on \(F_3\) is zero, forcing
+\(A_{42}=A_{43}=0\) by the independent first two reads.
+Now \(d_4=-c_4^2/2\); clock invariance forces any nonzero
+\(d_4\) to have one of the first two clocks, and row four
+duplicates an earlier row in every case.
+
+It remains \(A_{32}\ne0\). Since \(A^2d=0\),
+\(A_{43}=0\). If \(A_{42}=0\), then \(Ad_4=0\) and
+\(Cd-c_2d\) is proportional to \(Ad\), forcing \(c_4=c_2\)
+when \(d_4\ne0\); otherwise \(c_4=0\). Either duplicates
+an earlier row. Thus \(A_{42}\ne0\); since \(Ad\) is the
+line with second read zero, it is localized at \(c_3\),
+and \(c_4=c_3\). Nonduplication forces \(A_{42}\ne A_{32}\).
+If \(c_2\ne c_3\), the \(c_3\)-fibre in invariant \(F_3\)
+is one-dimensional. Comparing \(d_3/(Ad)_3\) and
+\(d_4/(Ad)_4\), using \(A_{43}=0\), forces \(c_3=0\).
+Then the localized \(c_2\)-pure is supported only on row
+two among earlier core representatives, so \(A F_3\)
+vanishing at the first regular forces \(Ac=0\) there.
+If \(c_2=c_3=c\ne0\), then
+\(d-(c/d_2)Ad\) has the same nonzero constant value
+\(-c^2/2\) on rows two, three, and four. Since their
+clocks are all \(c\), the same zero \(AF_3\) read forces
+\(Ac=0\) at the first regular. These are both impossible.
+A possible late core mate is later than these receivers;
+it never supplied an extra earlier tap in this proof.
+
+The kernel at grade nine is therefore \(E_2+\mathbb R T\),
+so \(L_9\) attains its terminal-zero cap, rank 14.
+At the next step the only possible surviving pure is
+\(d\in F_2\) with both \(Cd,Ad\in F_2\). The latter would
+vanish by its second read, forcing \(A_{32}=0\); clock
+invariance then either gives \(c_3=c_2\ne0\) or \(c_3=0\).
+With \(A_{32}=0\), either duplicates an earlier row.
+Thus \(L_{10}=\operatorname{Ann}(E_1+\mathbb R T)\),
+rank 16. One additional clock mark gives
+\(L_{11}=\operatorname{Ann}(E_0+\mathbb RT)\), rank 17.
+The true ranks from grades one through eleven are
+\[
+                         0,1,3,4,5,7,9,12,14,16,17.
+\]
+
+### A nonzero coefficient of the advance of the living-only row
+
+Normalize the exact supported row \(Z\in L_7\) by
+\(Z_s=\nu b_s(1-c_s)L_6(c_s)\) on the six nonterminal
+living coordinates, as in erk12-r2-exact-l7-and-tight-cut.md.
+Its true advance \(ZA\) annihilates \(U\), since \(AU\)
+is wholly raw, \(P_3(c)\), since it advances into \(E_4\),
+and \(T\). Therefore it already belongs to \(L_7+L_7 C\),
+not its extra \(A\)-advance line. Write the unique fit
+\[
+                    ZA=hS_6(C)+\lambda\sigma+R_6 r_2(C).
+\]
+The canonical missing-pole column \(\eta\) kills \(hP_6\)
+and \(\sigma\); the former is the ordinary seven-node
+partial fraction through degree six. On it \(R_6 r_2(C)\)
+reads \(r_2(\tau) R_6\eta\): the regular ratio polynomial
+\(D_4\) multiplied by \(r_2\) has degree at most six,
+and only the genuine omitted mismatch remains.
+
+The pure living trace of \(A\eta\) is a nonzero multiple
+of \(cL_6(c)\). Hence
+\[
+ r_2(\tau)=\frac{ZA\eta}{R_6\eta}
+ =\nu\frac{\sum b\,c(1-c)L_6(c)^2}{\sum b\,(1-c)^5 cL_6(c)}
+ =-105\nu .
+\]
+The numerator is \(5/264\): use \(b_sL_6(c_s)^2=1/42\)
+and \(\sum_s c_s(1-c_s)=35/44\) from the Lobatto hull.
+The denominator is \(-1/5544\) by the degree-six Legendre
+moment. This nonzero pole coefficient is a literal
+admissible advance restriction, not an extra claimed order.
+
+
+**The highest raw interpolant coefficient cancels identically.**
+In the notation of the exact seventh-row note,
+\(T_4-D_4=\chi H_{\rm new}\), with \(\chi\ne0\) the stated
+pole mismatch coefficient. Since \(w C^2\) is supported on
+the regular classes,
+\[
+ R_6 C^2 w = \sum_t \gamma_t D_4(t)t^2
+            = k\,\operatorname{lc}_{4}(D_4).
+\]
+The actual pure trace of \(AC^2w\), read at \(x_1\), also gives
+\(R_6 C^2w=-k\chi\). Hence \(T_4\) is always of degree at
+most three, without a hypothesis about which raw classes
+follow the second proper stage. Evaluating on \(U\) similarly
+shows that the sole extra-grade-eight coefficient of
+\(R_6 C A\), modulo \(L_7+L_7 C\) and relative to \(hC^5A\),
+is \(-\chi\). These are algebraic consequences of the same
+head moments and scalar support, not new numerical checks.

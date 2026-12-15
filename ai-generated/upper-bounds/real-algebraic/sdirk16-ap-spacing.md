@@ -1604,3 +1604,137 @@ finishing both orders.
 Run `python3 -B sdirk16-last-pair.py` for the exact computation.
 It reuses the third-site and regular certificates. This is a
 written proof with exact arithmetic, not a Lean theorem.
+
+### A formulation without prescribing a decoder
+
+Keep the fixed head, exact feed, redirects, weighted adjoint,
+protected isolation and six-site hypotheses of the grouped
+sixteen-stage design. On the nine unprotected coordinates assume
+that the three old rows have distinct clocks among the six live
+sites and precede all six fresh rows in the unit lower triangular
+primitive $L$. Assume literal clocks $\mathbf x=L\mathbf1$ agree
+within each site and every fresh share is nonzero.
+We need **no prescribed decoder or invertible old frame** if
+$$
+ M\mathbf g=ML\mathbf g=0 .
+$$
+Under these two mean identities the same design is impossible.
+If $g_1g_2g_3\ne0$ on the old rows, the first identity alone
+suffices. This is still a restricted design, not an unconditional
+sixteen-stage exclusion.
+
+Write $M=[M_o,N]$, with $N$ the invertible diagonal matrix of
+fresh shares. If $B$ is the fresh diagonal block of $L$, put
+$S\coloneqq NBN^{-1}$. Then $S$ is unit lower triangular and
+$ML-SM$ uses only the old coordinates. On
+$\mathbf1,\mathbf x,\mathbf g$ it agrees respectively with
+$(EJ-SE)$ applied to $1,X,0$, by the two mean identities.
+An invertible old frame therefore gives (3) and the preceding
+exclusion applies. Even without that frame we have the two rules
+used for the corrections: $ML-SM$ vanishes on old-null vectors,
+and on old constants $c$ it gives $c(EJ-SE)1$.
+
+If $M\mathbf g=0$ and $g_1g_2g_3\ne0$, then
+$\mathbf g,X\mathbf g,X^2\mathbf g$ span the old coordinates
+with zero means. Correcting $L\mathbf g,XL\mathbf g$ with these
+puts $ML\mathbf g,XML\mathbf g$ in $Z$, forcing $ML\mathbf g=0$.
+
+**Singular regular frame.** Singularity says that on the three
+old rows $\mathbf g=K(\mathbf x)$ for an affine $K$ with
+$K(1)=1/2$. In the regular case the zero-mean spanning argument
+after (6) gives $M\mathbf d=0$ using only the two mean identities.
+The old zero-model rank through length three is two: rank three
+is impossible by the arbitrary first-two-row argument, which
+uses only old-null transport. If $g_2=0$, then $g_3\ne0$ by
+affineness, and $\mathbf g,X\mathbf g,L\mathbf g$ have old rank
+three. Thus $g_2\ne0$, and $L\mathbf g$ lies on the old rows in
+the span of $\mathbf g,X\mathbf g$.
+
+On these rows $L\mathbf g=(JK)(\mathbf x)+K'\mathbf g$.
+The resulting quadratic identity holds at three distinct points,
+so $K$ divides $JK$. If $K$ is nonconstant with root $r$, then
+$(JK)(r)=-K'r^2/2$, forcing $r=0$. Hence $K=1/2$ or $K=X/2$.
+Matching $g_2$ gives $a=3$ or
+$a=2$ respectively. The old rank-two alternatives following
+(7) give $b=2a-1$: in either case $b=4-a$ is an old collision.
+Since $K(\mathbf x)-\mathbf g$ is old-null, we have $SEK=EJK$.
+
+For $f=XK$ and $f=B_3=(X-1)(X-a)(X-b)$, the vectors
+$\mathbf w(f)\coloneqq SEf-EJf$ lie in $Z$. Indeed $XK$
+has the correctable old values of $X\mathbf g$ and $B_3$ is
+old-null. After taking the primitive defect, the old block can
+be cleared by the length-four zero-mean spanning set. Write
+$k=S_{21}$. For $K=X/2$, if $y=0$ then $SEK=EJK$ gives $z=2$.
+But $\mathbf w(X^2)$ has first two values $0,4/3$, while
+$\mathbf w(B_3)$ has nonzero first value. The remaining
+possibilities, from $SEK=EJK$ and the determinant of the first
+two means of $\mathbf w(XK),\mathbf w(B_3)$, are
+$$
+\begin{array}{c|c|c|l}
+ K&y&k&\text{necessary equation after removing }z-y\\\hline
+ 1/2&1&z-1&z^3-15z^2+42z-10=0\\
+ X/2&2&z(z-2)/4&z^3-12z^2+34z-12=0.
+\end{array}
+$$
+All six roots are fresh. Use $f=X$ or $f=X^2$, respectively, a nonzero scalar
+multiple of $XK$, to append the row
+$w_y(f)R(z)-w_z(f)R(y)=0$ to (12).
+The regular last-two-site check used for the second live clock
+excludes all six cases, with the other two old labels fixed.
+
+**Singular exceptional frame.** Now $K(b)=(JK)(b)=0$ by the
+two exceptional equalities, since $L\mathbf g=(JK)(\mathbf x)+
+K'\mathbf g$ on the old rows. Thus $b=0$, $K=X/2$, $a=2$,
+$t=1$ and $d_3=2$. The old restrictions of $\mathbf g,L\mathbf g$
+are $X/2,(X^2+X)/4$; they clear any old values vanishing at $0$.
+Again $S(EX)=E(JX)$. For $j=2,3$ the primitive defects
+$\mathbf w(X^j)$ lie in $Z$: correct the old values before
+taking the primitive, whose defect then vanishes at old row
+three since $(JX^j)(0)=0$. Clear the first two old rows again.
+
+If $y=0$, then $z=2$. If $y=2$, then $k=z(z-2)/4$, and
+$\mathbf w(X^3)-3\mathbf w(X^2)$ vanishes at $y$ and therefore
+everywhere, since $w_y(X^2)=4/3$. Its value at $z$ is
+$-z(z-2)(z^2-6z+4)/4$.
+
+Put $U=M\mathbf d$. Both $XU$ and
+$$
+      SU+2(EJ-SE)1
+$$
+are in $Z$. For the first use $X\mathbf d$, and for the second
+correct $\mathbf d$ to the constant $2$ on the old block and
+apply $L$. Both have third old entry zero, so correct their
+other old entries as before.
+
+If either $y$ or $z$ is zero, that live row has no strict taps.
+Every vector in $Z$ vanishes there because $\mathbf w(X^2)$ does
+and is nonzero at $2$. Thus $U_0=2$, by the second vector above.
+The mean at $0$ now equals old row three on the five polynomial
+columns, $\mathbf g,L\mathbf g,\mathbf d$ and an old-null preimage
+of $\mathbf w(X^2)$. These form a basis by their models and old
+ranks, contradicting the nonzero fresh share.
+
+Otherwise $y=2$, $z=3\pm\sqrt5$, $k=z-1$. Because
+$w_z(X^2)/w_y(X^2)=-z/2$, every vector in $Z$ has second
+value equal to $-z/2$ times its first.
+On the two preceding vectors this gives
+$$
+ U_z=-U_y,\qquad U_y=-2z/(3z-4).
+$$
+If $T\ne0$, the interpolant for the corrected $X\mathbf d$
+is nonzero and satisfies (12), $R(0)=0$ and
+$R(z)+zR(2)/2=0$. The Sylvester determinant of the two
+terminal quadratics has absolute value greater than $2^{-38}$.
+If $T=0$, choose a nontrivial combination
+$\alpha\mathbf d+\beta X\mathbf d$ whose interpolant satisfies
+$R(0)=2\alpha$. The two vectors have independent first two
+means, so the interpolant is not zero. Append the resulting row
+$$
+ R(z)+zR(2)/2+(1-z/2)U_yR(0)/2=0
+$$
+to (12). This determinant has absolute value greater than
+$2^{-8}$, completing the exclusion.
+
+Run `python3 -B sdirk16-singular-frame.py` for the cubic and
+terminal checks. This argument does not assert that ordinary
+order ten alone implies the two mean identities.

@@ -1031,3 +1031,152 @@ was used.
 
 Run `python3 -B dirk14-sextic-descent-replay.py` with SymPy to check
 the scalar identities. This is a written proof, not a Lean certificate.
+
+### Three or more zeros: the Newton comparison
+
+In the normalized real terminal-one order-14 width-20 \(C(2)\)
+chart with \(b_{20}\ne0,c_{20}=1,t=19,(f_6,f_7)=(6,7)\), one or
+two ordinary zero weights, the last at 7, suppose **at least three
+diagonals vanish on 8:12**. Then \(p_1,\ldots,p_5\) are independent,
+and the sextic spanning the kernel through degree six is not a
+monomial.
+
+As before, a dependence among the first five would be monomial:
+if \(P(g)=0\) in anchored degree at most five, then both
+\(P(xg),P(Jg)\) lie on the line of \(u\), so a combination of
+\(xg,Jg\) lies in the one-dimensional kernel through degree six.
+Comparing lowest degrees and then exponents gives the claim.
+We exclude \(p_m=0\) for \(1\le m\le6\).
+
+For \(m\ge2\), the advances give \(Bp_{m-1},Xp_{m-1}\in\mathbb R u\).
+By the left-kernel property \(Bp_{m-1}=0\). In a singular leading
+block, any nonzero right kernel vector starts at its last zero
+diagonal: after eliminating nonzero diagonals the consecutive lower
+links are nonzero. Thus \((p_{m-1})_8=0\), since the last zero
+position \(l\) is at least 10. Hence \(Xp_{m-1}=0\), and uniqueness
+of the zero clock forces \(c_l=0\) and \(p_{m-1}\) supported only
+at \(l\). If \(m\ge3\), repeat the argument on the crop ending
+just before \(l\), which still has at least two zero diagonals.
+Since \(p_{m-1}\) vanishes there we get \((p_{m-2})_8=0\).
+Thus \(Xp_{m-2}=p_{m-1}\) on 8:12, impossible at \(l\).
+
+For \(m=1\), use all five rows. For \(m=2\), omit \(l\) for the
+spanning argument only. The \(N=6-m\) columns \(p_{m+1},\ldots,p_6\)
+span these \(N\) rows. As in the first terminal calculation,
+\(t_m\ne0\), the retained clocks are distinct and the retained
+entries of \(u\) are nonzero. For \(m=2\) the omitted clock is
+zero and unique, and \(u_l\ne0\) by the middle-kernel zero-clock
+property. Thus all five clocks are distinct and all entries of \(u\)
+are nonzero in either case. All subsequent operations on the
+triangular block use the **original rows**, not a matrix with \(l\)
+deleted.
+
+**Why the third diagonal must vanish.** Keep the preceding notation
+\(D=m+2\), \(T(z)=\sum_{j=0}^N(t_{m+j}/t_m)z^j\),
+\(H_n(x)=[z^n]T(z)/(1-xz)\), and put \(h_i=[z^i]T\).
+Thus \((p_{m+1+n})_i=t_m u_i H_n(c_i)\) on all five rows
+through \(n=N\). Conjugate \(B\) by the diagonal of \(u\):
+\(\widetilde B=\operatorname{diag}(u)^{-1}B\operatorname{diag}(u)\).
+The primitive advances say that on polynomials of degree at most
+\(N-1\) the linear map
+\[
+        F H_n=H_{n+1}/(n+D)+\text{a constant depending on }n
+\]
+intertwines evaluation at these five clocks with \(\widetilde B\).
+This just defines \(F\) on a monic basis, using the actual
+correction constants from the advances.
+
+Write \(x_i=c_{7+i}\). For \(j=2,3\), let
+\(U_j(x)=\prod_{i=1}^j(x-x_i)\).
+By triangularity \(FU_j\) vanishes on these \(j\) distinct clocks.
+Its leading term gives
+\[
+ FU_j=U_j(x)(x-\rho_j)/(j+D).
+\]
+Comparing the next two coefficients gives
+\[
+ \sum_{i=1}^j x_i+h_1=(j+D-1)\rho_j,\qquad
+ \sum_{i=1}^j x_i^2+2h_2-h_1^2=(j+D-1)\rho_j^2.
+\]
+Indeed, writing \(S=\sum_{i\le j}x_i\) and
+\(E=\sum_{i<k\le j}x_ix_k\), the first three coefficients
+of \(U_j\) in the descending \(H\)-basis are
+\(1,-S-h_1,E-h_2+(S+h_1)h_1\).
+The lowest power being compared after applying \(F\) is
+\(x^{j-1}\), so none of its unknown constants enter.
+Subtracting the identities for \(j=2\) from those for \(j=3\)
+gives
+\[
+ (D+1)\rho_2+x_3=(D+2)\rho_3,\qquad
+ (D+1)\rho_2^2+x_3^2=(D+2)\rho_3^2.
+\]
+Thus \(x_3=\rho_2\). Evaluating \(FU_2\) at \(x_3\) now gives
+\(a_{10,10}=0\) since \(U_2(x_3)\ne0\).
+
+We may therefore use the first-three-row calculation of the
+terminal proof, with \(a=c_8,b=c_9,y=c_{10}\). It gives
+\[
+ T(z)\equiv (1-az)(1-bz)(1-yz)^{-(m+3)}\pmod{z^N}.
+\]
+The terminal polynomial still has the \(N\) retained clocks as
+roots because precisely on these rows the first \(m\) columns
+vanish. If all first three clocks are retained, the same two
+Euclidean contradictions apply. Otherwise \(m=2,l=10\) and
+\(y=0\). Cancelling just the two factors at \(a,b\) now gives
+\[
+ G^*(z)\equiv(1-c_{11}z)(1-c_{12}z)\pmod{z^4},
+\]
+impossible since the cubic coefficient is \(-25/13\).
+The highest Newton input was \(H_3\), corresponding to
+\(p_{m+4}\) of index at most six. No grade-eight advance is used.
+
+Run `python3 -B dirk14-newton-comparison-replay.py` to reproduce the two
+coefficient comparisons and the variance identity.
+
+### Exclusion of the normalized last-zero-seven chart
+
+In fact there is **no** normalized real terminal-one order-14
+width-20 \(C(2)\) tableau with \(b_{20}\ne0,c_{20}=1,t=19\),
+\((f_6,f_7)=(6,7)\), one or two ordinary zero weights and the last
+at 7. Thus, within those one- or two-zero masks, the last zero
+weight occurs by row 6. This is not a general width-20 exclusion.
+
+**The last diagonal in 8:12 cannot be nonzero.** Work on 8:12,
+writing \(W=\operatorname{span}(u,Xu,Bu)\). The first five columns
+are a basis, so the paid commutator identity gives
+\(\operatorname{im}L\subseteq W\); equality is not needed.
+If \(a_{12,12}\ne0\) then \(L\mathbf e_{12}=-a_{12,12}^2\mathbf e_{12}\),
+so restricting \(W\) to 8:11 leaves at most two dimensions.
+These are exactly the span of the restricted \(u,Xu\), since
+they are independent already on 8:9. Consequently the columns of
+the restricted commutator indexed by 10 and 11 vanish: both vanish
+at 8,9 by triangularity. This forces \(a_{10,10}=a_{11,11}=0\);
+the nonzero link \(a_{11,10}\) and the zero commutator entry
+at \((11,10)\) give \(c_{10}=c_{11}\ne0\).
+The proof excluding the pair 10,11 now applies verbatim from the
+choice of \(\nu\) onward. Indeed the restricted image is contained
+in \(\operatorname{span}(u,Xu)\), as is the restricted \(Bu\);
+these are exactly the hypotheses used to give \(G(y)=JG(y)=0\).
+
+**Nor can that diagonal be zero.** The sextic and quintic steps of
+the polynomial descent use only the basis, the nonmonomial sextic
+and \(a_{12,12}=0\), not the number of zeros. They give
+\(c_{12}=1\). No other middle clock equals 1, since applying a
+nonzero row on the two copies killing \(u\) would force \(G(1)=0\)
+by the same argument as in the quintic step. The monomial quartic
+exception is likewise independent of the diagonal at row 11.
+If \(\delta=a_{11,11}\ne0\) the nonmonomial quartic contradiction
+also applies unchanged.
+
+Suppose finally \(\delta=0\). In the notation of that step,
+\(\tau=w\xi+v\delta\ne0\) implies \(\xi=c_{11}\ne0\), so
+\(\alpha\xi+\beta\delta=0\) gives \(\alpha=0\), with
+\(\beta=4\tau\ne0\). The same coefficient comparison is valid:
+each \(\ell_j=\beta\ne0\), and no division by \(\alpha\) was
+used before the polynomial identity. That identity now gives
+\[
+ (wj+v)\beta=\tau(j+d)\beta .
+\]
+Thus \(w=\tau\), forcing \(\xi=1\), the forbidden repetition.
+This exhausts the chart. The argument is written, not a Lean
+certificate.

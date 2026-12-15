@@ -1,4 +1,4 @@
-"""Exact elimination for the localized §17 cubic. Run with Python/SymPy and assertions."""
+"""Exact elimination for the shared moment equations in §§12, 13 and 17. Run with Python/SymPy and assertions."""
 from sympy import ZZ, ring, Poly, Symbol
 from sympy.polys.galoistools import gf_add, gf_mul, gf_neg, gf_rem, gf_gcdex, gf_pow_mod
 
@@ -18,12 +18,15 @@ def D(t):
 R, x, y = ring('x,y', ZZ)
 h = [27720//((i+2)*(i+3)) for i in range(10)]
 m = [x*y*a - (x+y)*b + c for a,b,c in zip(h,h[1:],h[2:])]
-cols = [m[i:i+4] for i in range(5)]
-d = det(*cols[:4])
-v = [det(*(cols[:i]+[cols[-1]]+cols[i+1:4])) for i in range(4)]
+def moment_data(n):
+    cols = [m[i:i+n] for i in range(n+1)]
+    d = det(*cols[:n])
+    v = [det(*(cols[:i]+[cols[-1]]+cols[i+1:n])) for i in range(n)]
+    def advance(r):   # r adj(27720 M_0) (27720 M_1)
+        return [d*a for a in r[1:]] + [dot(r,v)]
+    return d,v,advance
 
-def advance(r):   # d r M
-    return [d*a for a in r[1:]] + [dot(r,v)]
+d,v,advance = moment_data(4)
 
 def e(t,i):
     return (60//(i+3))*t**(i+2) - (60//(i+2))*x*t**(i+1)
@@ -57,6 +60,15 @@ def resultant(f,g):
         values = [b-a for a,b in zip(values,values[1:])]
     return Poly.from_list(coeff[::-1], X).primitive()[1]
 
+# Quadratic (§12): d=0; both 3-by-3 minors vanish.
+_,_,advance3 = moment_data(3)
+def quadratic(r):
+    return resultant(d,det(p[:3],q[:3],advance3(r[:3])))
+D4 = Poly(42*X**4-84*X**3+56*X**2-14*X+1, X)
+assert quadratic(p).gcd(quadratic(q)) == Poly(D(X),X)**4 * D4**3
+print("Quadratic excluded when D4(x) D5(x) is nonzero.",flush=True)
+
+# Cubic (§§13, 17).
 ab, ac = resultant(A,B),resultant(A,C)
 assert (ab.degree(), ac.degree()) == (468,678)
 E = Poly((X*D(X)).diff(X),X)
@@ -125,13 +137,24 @@ for poly in (E,G):
 print("Exceptional derivative branch excluded; linear relation for y.",flush=True)
 
 def substitute(f):
-    return sum(c*t for c,t in zip(value(f),ypow))
+    assert f.degree(y) < len(ypow)
+    return dot(value(f),ypow)
 ypow = [yy**i for i in range(12)]
 rows = [[substitute(a) for a in r] for r in [p,q,s]]
 cf = [(-1)**i * det(*(r[:i]+r[i+1:] for r in rows)) for i in range(4)]
 scale = cf[3].inverse()
 cf = [c*scale for c in cf]
 z = dot(list(map(substitute,v)),cf)*substitute(d).inverse()
+
+# Also exclude §13's affine ratio K/F, without a valuation split (eta != 0).
+def affine_row(r):
+    def I(k):
+        return sum(c*inv(i+k+1)*r**(i+k+1) for i,c in enumerate(cf))
+    return [r*D(r), r*r*D(r), I(3)-(xx+yy)*I(2)+xx*yy*I(1)]
+det(*map(affine_row,(xx,yy,z))).inverse()
+print("The affine ratio in §13 is impossible.",flush=True)
+
+# Reflected cubic (§17).
 C0,B0,A0 = -sum(cf),cf[1]+2*cf[2]+3,-cf[2]-3
 phi = [C0,B0,A0,K(1)]
 a = 1-z
@@ -159,4 +182,4 @@ for i in range(11):
     basis = [(v-i*w)*inv(i+1)%l for v,w in zip([0]+basis,basis+[0])]
     values = [b-a for a,b in zip(values,values[1:])]
 assert len(combine(H,[C0,3*B0,8*A0,K(20)])) == 1
-print("Unconditional forward determinant and derivative incompatible at all residual roots.")
+print("First forward determinant and derivative incompatible at all residual roots.")

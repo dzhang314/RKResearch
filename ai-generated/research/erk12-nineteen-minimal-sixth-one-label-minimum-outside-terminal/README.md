@@ -9,7 +9,8 @@ In particular a unit first eigenrow or one supported wholly
 before the terminal is impossible. This is independent of
 the forward head length, fourth rank, and the matrix advance
 \(\ell A\) being nonzero. The nonunit terminal-in-support case
-remains, and the real unrestricted interval is **19–21**.
+remains, but its first advance cannot vanish (§3). The real unrestricted
+interval is **19–20** by the [exact 20-stage witness](../erk12-f9-offmesh-interleaved-repeat-twelve/README.md).
 
 Use true grade rooted size minus one, \(Y=I-C\),
 \(W=\operatorname{Ann}(E_6)\), and the original \(b,A,C\).
@@ -115,6 +116,40 @@ For a survivor \(\ell_{19}\ne0\), strictness and \(b_{19}\ne0\)
 force \(Y_{19}\ne0\), so the residual clock is nonunit.
 There is no statement here about the true support rank at
 that nonunit terminal.
+
+## 3. The first advance cannot vanish
+
+Under the same hypotheses suppose \(\ell A=0\). Let \(B\) be the literal
+leading \(18\times18\) block and \(a=A_{19,1:18}\). Write \(b=(b_0,b_{19})\),
+\(\ell=(u,e)\) with \(e=-b_{19}Y_{19}\ne0\), and let \(Y_0\) retain
+the first eighteen reflected clocks. For \(q=b_0-(b_{19}/e)u\) and
+\(\beta=(bA)_{1:18}\), the zero advance gives \(uB+ea=0\), hence
+\[
+               qB=b_0B+b_{19}a=\beta=qY_0.
+\]
+The last equality uses \(uY_0=Y_{19}u\) and \((b_{19}/e)Y_{19}=-1\).
+
+Strictness preserves the retained rooted profiles on \(B\) and gives
+\((bA)_{19}=0\). On a tree of size at most eleven with scalar profile
+\(P\), one original outer unary extension pays the \(\beta\)-read as
+\(\int_0^1 JP=\int_0^1(1-X)P(X)\,dX\), with \(J\) primitive from zero.
+Thus the [weighted support floor](../../lower-bounds/paid-beta/08-ORDER-ELEVEN-THRESHOLD.md)
+with \(m=1,r=11\) and \(12!\ne0\) forces the last nonzero \(\beta\)
+position to be at least 17. This is weighted exactness, not ordinary
+order on \(B,q\).
+
+Strictness gives \(\beta_{18}=0\) and \(\beta_{17}=q_{18}B_{18,17}\ne0\).
+Then \(\beta=qY_0\) forces \(Y_{18}=0\); this unit clock lies outside
+the nonunit residual support, so \(\ell_{18}=0\) and \(b_{18}=q_{18}\ne0\).
+Also \((\ell A)_{18}=eA_{19,18}=0\), so the whole original column 18
+vanishes. Move original stage 18 to the end. No row reads it and its
+donors stay earlier, so strictness survives. The same permutation
+transports each original rooted profile and its pure relations, and
+each genuine backward seed and right \(A,Y\) operation. Thus the pure
+ranks, \(\dim L_5\), one-clock residual, and clock-noninvariance of
+\(L_2\) persist. The new terminal residual is \(\ell_{18}=0\), contradicting
+the theorem above. This written consequence leaves the nonzero-advance
+case open.
 
 [SupportedTerminalCosts.lean](SupportedTerminalCosts.lean)
 checks the root and finite-rank grade ledger on stock Lean.

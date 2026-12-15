@@ -1306,3 +1306,25 @@ leading blocks of \(X,B\). Here are the dependencies.
   for the last of these five diagonals, exactly as above.
 
 This contradiction removes the entire stated sixth-rank case.
+
+### A literal zero first row
+
+The same exclusion of \(f_6=6\) holds without assuming \(C(2)\) if the
+original first row is zero (equivalently \(a_{11}=0\)). This is a
+condition on the physical tableau, not a row added by padding.
+The normalization preserves the abscissae and lower triangularity,
+so the first row remains zero. The
+[original rank ingress](dirk14-width-twenty-original-terminal-rank-ingress/README.md#2-uniform-width-20-caps-and-terminal-alternatives)
+gives the strict advance \(f_7>f_6\) without \(C(2)\).
+The zero first row is what gives the direct scalar split and the
+zero constant of the terminal model in the proof above; no later
+step needs the quadratic stage condition.
+
+In fact in this literal-zero-first-row case \(f_6=5\) and \(C(2)\)
+follows. The direct seventh scalar split and \(e_7\le15\) give
+\(f_7\le7\); strict growth gives \(f_6\le6\), and the exclusion
+above rules out equality. The same rank ingress gives
+\(f_6\ge f_3+4\), with \(f_3\ge1\) and \(f_3\ge2\) if \(C(2)\)
+fails. These force \(f_6=5\) and \(C(2)\). The conclusion remains
+limited to real width 20, ordinary order fourteen, and
+\(b_{20}\ne0,c_{20}=1\). It is written, not Lean-verified.

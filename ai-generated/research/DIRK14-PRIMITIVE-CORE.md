@@ -674,3 +674,45 @@ ring first invert all nonzero integers (the localization is
 nonzero), then pass to a maximal residue field. The cleared
 equations and width survive. This does not assert the extra
 even-order stage in every positive characteristic.
+
+### Why simply dropping the last shifted advance is insufficient
+
+The same abstract argument cannot prove the grade-seven gain by
+shortening the shifted input bank by one. The
+[exact rational example](dirk-grade-seven-bank-counterexample.py)
+has lower triangular \(B\), **invertible diagonal** \(X\),
+nonzero \(u\), and a basis \(p_1,\ldots,p_6\) with an extra
+column \(p_7\), satisfying
+\[
+  Xp_k\equiv p_{k+1},\qquad Bp_k\equiv p_{k+1}/(k+1)
+       \pmod{\mathbb Q u}\qquad (1\le k\le6).
+\]
+Also \(Xq_0=p_1\) for a column \(q_0\). This rules out
+forcing a left annihilator of \(X\) with just those hypotheses.
+
+The example is constructed in triangular coordinates. Let \(M\)
+be lower bidiagonal with unit subdiagonal and diagonal
+\((-1,-2,0,0,-2,-1)\), \(w=e_1\), and
+\(v(t)=(I-tM)^{-1}w\). The rational triangular matrix \(Y\) in
+the replay satisfies
+\[
+ Yv(t+1)\equiv d_t v(t)\pmod{\mathbb Q w},\qquad
+ d_t=\frac{(t+1)(2t+1)(t+3)}{t(t+2)(2t+3)},\quad 2\le t\le6.
+\]
+Take \(X=Y^{-1},\ B=Y^{-1}M,\ u=Y^{-1}w\), and scale
+\(p_k=\rho_kv(k+1)\) with \(\rho_1=1\) and
+\(\rho_{k+1}=\rho_k/d_{k+1}\) through \(p_6\). Use
+\(p_7=Xp_6\). The clock relation is the displayed identity
+after applying \(Y^{-1}\), and the primitive relation follows
+from \(Mv(t)=(v(t)-w)/t\). The determinant of the first six
+columns is nonzero by exact arithmetic. The lower triangular
+change of basis in the replay diagonalizes \(Y\) and retains
+lower triangularity of \(B\). It also checks a seven-row
+unshifted lift with a zero first row.
+
+This is not an RK tableau or a counterexample to the true
+grade-seven double gain. It shows that a proof at grade seven
+needs more than the stated truncated advances, triangularity,
+and basis ranks. In particular the replay does not assert
+realization by causal projection of actual RK profiles or
+their forward–adjoint moment pairings.

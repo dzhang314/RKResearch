@@ -1,29 +1,30 @@
-# The one-distinct-raw affine ERK12 zero-debut branch is impossible
+# The normalized affine ERK12 zero-debut suffix is impossible
 
-This uses the true normalized suffix reduction in the invariant-third,
-zero-reflected-debut, affine-forward-head branch, with one nonunit raw
-clock \(t=c_{17}=c_{18}\) distinct from the retained suffix clocks.
-It excludes this branch at all donor splits and prefix poles, not
-unrestricted \(v=0\) or unrestricted width nineteen.
+Keep the actual normalized suffix hypotheses below in the invariant-third,
+zero-reflected-debut, affine-forward-head branch. The two omitted clocks
+may coincide with each other or with retained clocks. This excludes the
+stated suffix at all donor splits and prefix poles; the earlier one-distinct-raw
+result is the special case of one common nonunit omitted clock off the
+retained suffix clocks. Unrestricted \(v=0\) and width nineteen remain open.
 
 ## Actual hypotheses from the reduced chart
 
 The tableau is real strict aligned width nineteen of ordinary order
 twelve, \(f_4=4,\ (f_5,f_6)=(5,7)\), and \(\dim L_4=4\).
 The true \(W=\operatorname{Ann}(E_6)=L_5\) has rank five on
-12–19. Its maximal invariant part \(K=L_3\) is supported on \(t\),
-with independent pivots at 17,18. The first
-retained \(g\)-read is at row 14 (primal clock 1), so actual
-evaluation on coordinate 14 is nonzero on \(W/K\), since the
-clock-local reconstruction at raw \(t\ne1\) does not modify it.
+12–19, and its maximal clock-invariant part \(K=L_3\) has rank two.
+The normalized reverse ingress supplies the nonzero first retained
+\(g\)-read at row 14 (primal clock 1): \(r\mapsto(rS_R)_{14}\)
+is nonzero on \(W/K\), where \(S_R\) is the exact reconstruction
+from the retained rows \(R=(1,\ldots,16,19)\) defined below.
 
 Write \(\delta=1-a_*\), \(\zeta=(c-a_*)/\delta\). The retained
 rows 13–16,19 have shifted clocks \(0,1,\alpha,\beta,1\), respectively,
 with \(\alpha+\beta=1,\ \alpha\beta=1/5\).
 There is a living unit \(T=e_{19}\in E_6\), \(b_{19}=1/42\),
 with model of exact degree six. The actual \(Q=P+\lambda T\in E_5\)
-has model \(p\), where \(P\) is supported on 12,13,
-\(P_{12}\ne0,\ L_6P=0,\ bP\ne0,\ \lambda\ne0\).
+has model \(p\), where \(P\) is literally zero outside the
+physical rows 12,13, with \(P_{12}\ne0,\ L_6P=0,\ bP\ne0,\ \lambda\ne0\).
 The subinterval-versus-global Lobatto guard gives \(p(c_{15})\ne0\).
 
 Put \(G=AP/\delta\), beginning on row 13 with \(G_{13}\ne0\).
@@ -60,37 +61,47 @@ Write \(Q-p(c)=u_0+L(C)w\) with \(u_0\in U,\ L\in P_1\).
 
 ## Cubic silence and the prefix ranks without pinned taps
 
-Solve the two \(K\)-equations at their independent pivots 17,18.
-This reconstructs those reads causally from retained rows on clock
-\(t\), since both equations are supported there. The true \(G\in E_6\)
-and \(D\in E_8\) are copied by this reconstruction. They vanish
-through row 12; since no retained row at \(t\) occurs in 13–16,19,
-all earlier same-clock inputs are zero. Thus both raw physical
-reads of \(G,D\) vanish.
+The [aligned-spill suffix argument](erk12-nineteen-five-pure-localized-spill/README.md#5-a-physical-prefix-sees-every-pure-in-the-aligned-genuine-spill-case)
+gives rank two for \(K\) on 17–19. Its rows kill \(T=e_{19}\), so
+the two pivots are at 17,18. Thus restriction to \(R\) is an isomorphism
+on \(K^\perp\), with inverse \(S_R\). Clock invariance gives
+\(CS_R=S_R C_R\), and \(S_Re_{19,R}=e_{19}\).
 
-The four shifted moments of \(D\) vanish. Vandermonde on retained
-\(0,\alpha,\beta,1\) kills its separate pools there. At singleton
-\(\alpha,\beta\) the ordinary reads are nonzero, since their
-\(bG\) masses are \(5bP/12\); also \(D_{13}=0\). Thus \(D\) is
-supported on 14,19, and \(D_{14}\ne0\) since
-\(D\ne0,\ bD=0,\ b_{19}\ne0\). For any genuine \(u\in F_3\),
-the paired \(u\odot D\) is paid (grade \(3+8=11\)); the true
-terminal marker gives \(u_{19}=0\). Thus \((Bu)_{14}=0\) and its
-two clock marks remain in the same two-dimensional hyperplane of
-\(W/K\), where \(Bv=(b_i v_i)_i\). The
+The actual \(G\in E_6,D\in E_8\) lie in \(K^\perp\), so their shifted
+moments are the moments of \(G_R,D_R\) under \(bS_R\). The retained
+Lobatto masses at 15,16 give \((bS_R)_iG_i=5bP/12\) there, so
+both coefficients are nonzero. Since \(D_R\) is zero through 13,
+the four zero moments at \(0,\alpha,\beta,1\) leave \(D_R\) supported
+on 14,19. Now \(D_{14}\ne0\), since \(D=S_R D_R\ne0\), \(bD=0\),
+and \((bS_R)_{19}=b_{19}\ne0\).
+
+For genuine \(u\in F_3\), terminal pairing gives \(u_{19}=0\).
+Writing \(Bu=(b_i u_i)_i\), the original grade-eleven payment is
+\[
+  0=b(u\odot D)=(Bu)S_R D_R=D_{14}\bigl((Bu)S_R\bigr)_{14}.
+\]
+This uses the actual product, not a product of compressed columns.
+The two paid clock marks stay in the same projected hyperplane
+because \(CS_R=S_R C_R\). The
 [paid clock-growth lemma](RK-CLOCK-POOL-QUOTIENT-ERK12.md#paid-defect-growth-in-the-clock-pool-quotient)
-forces \(BF_3\subseteq K\). Also \(BU\subseteq K\) by invariance.
-At living row 15 both \(F_3,U\) vanish, whereas
-\(Q-p(c)=-p(c_{15})\ne0\); thus \(w_{15}\ne0\) and
-\(F_3\subset U\), and \(L\) is not identically zero.
+then gives \(BF_3\subseteq K\); also \(BU\subseteq K\) by invariance.
+
+The literal support of \(Q\) is in retained rows 12,13,19. Thus
+\[
+ \bigl(B(Q-p(c))S_R\bigr)_{15}=-p(c_{15})(bS_R)_{15}\ne0.
+\]
+If \(Bw\) were in \(K\), invariance and \(BU\subseteq K\) would give
+\(B(Q-p(c))\in K\) from its affine representation. Therefore
+\(Bw\notin K\), \(L\ne0\), and \(F_3\subset U\) since \(F_4=U+kw\)
+and \(BF_3\subseteq K\).
 
 The restriction rank of \(W\) gives full \(E_6\) rank eleven on
 the prefix 1–11; its suffix-supported kernel is
 \(\langle P,T,G\rangle\) by the independent first reads.
 The genuine \(\ell_6=bY^5A-bY^6/6\), \(Y=I-C\), annihilates
 \(E_5\). From \(AG=(C-a_*)G\) and the four normalized reflected
-Lobatto pools on \(G\), their first five moments are the usual
-ones and the sixth is \(1/12+5(\alpha^6+\beta^6)/12=43/300\).
+Lobatto pools of \(G_R\) under \(bS_R\), the moments through degree
+five are the usual ones and the sixth is \(1/12+5(\alpha^6+\beta^6)/12=43/300\).
 Hence \(\ell_6G=-bP\,\delta^6/1800\ne0\).
 Since \(\ell_6\) kills \(P,T\) and \(T\)'s model has degree six,
 the \(E_5\) prefix kernel is exactly \(kQ\); its rank is ten.
@@ -258,5 +269,5 @@ The [shared exact check](erk12-fixed-suffix-clock-pool/quartic_rank_three.py)
 gives product 36 modulo 43, so the multiplication determinant
 on the monic algebra is nonzero in characteristic zero. Hence
 \(K\) cannot vanish on the actual pair. This exhausts all
-passive, scalar and head pivot orders, removing both guarded
-assumptions for the stated single-distinct-raw affine inlet.
+passive, scalar and head pivot orders under the stated actual
+normalized suffix hypotheses, including omitted-clock aliases.

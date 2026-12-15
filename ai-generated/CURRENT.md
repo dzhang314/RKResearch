@@ -6,7 +6,7 @@
 
 ## December 15: stronger DIRK lower bounds
 
-The [shared-source rank theorem](research/DIRK-GRADE-SEVEN-SHARED-SOURCE.md#the-new-balanced-count) gives at least **21, 23, 26, 28, 31, 33** DIRK stages at orders 15–20 over every nonzero commutative unital ring. Time-dependent linear order conditions suffice. The real lower bounds at orders 17 and 19 rise from 25 and 30 to **26 and 31**; the bounds at orders 15, 16, 18, and 20 now hold uniformly without an ordering or characteristic-zero assumption. At order 256 the uniform word-only floor is **1,318**. The proof uses the same actual interpolation to relate two residuals, an extra constraint absent from the abstract matrix counterexample. This is a written proof with exact arithmetic, not an update to the unconditional Lean certificate.
+The [six–seven overlap theorem](research/DIRK-SIX-SEVEN-OVERLAP.md#count) gives uniform DIRK stage floors **15, 18, 20, 23, 25, 28, 30, 33, 35** at orders 12–20 over every nonzero commutative unital ring. Only time-dependent linear word conditions are needed. The new rank test shows why the extra direction at grade six cannot also pay the entire grade-seven surplus. The real lower bounds at orders 15–20 are therefore **23, 25, 28, 30, 33, 35**. At order 256 the uniform word-only floor is **1,320**. The proof is written and its scalar arithmetic has an exact replay; the unconditional Lean certificate has not been changed.
 
 The separate [grade-six word surplus](research/DIRK-SIXTH-SURPLUS.md) gives uniform DIRK lower bounds **15, 18, 19** at orders 12–14, including the previously unresolved characteristic-independent order-13 floor of 18. It counts only the ends that stop at grade six, so it is not added to the grade-seven surplus at higher orders.
 
@@ -243,12 +243,12 @@ In the corresponding canceled-origin chart, the [off-grid unheaded reverse-clock
 | 12 | 19–20 | **15** | 21–23 |
 | 13 | 21–23 | **18** | 25–26 |
 | 14 | 23–26 | 20–21 | 28–30 |
-| 15 | 26–31 | 21–24 | 32–34 |
-| 16 | 28–34 | 23–27 | 36–38 |
-| 17 | 31–38 | 26–30 | 41–43 |
-| 18 | 33–42 | 28–34 | 45–48 |
-| 19 | 36–46 | 31–38 | 50–54 |
-| 20 | 38–51 | 33–42 | 55–59 |
+| 15 | 26–31 | 23–24 | 32–34 |
+| 16 | 28–34 | 25–27 | 36–38 |
+| 17 | 31–38 | 28–30 | 41–43 |
+| 18 | 33–42 | 30–34 | 45–48 |
+| 19 | 36–46 | 33–38 | 50–54 |
+| 20 | 38–51 | 35–42 | 55–59 |
 
 The [exact 21-stage real ERK12 tableau](research/erk12-twenty-one-real/README.md) improves the separate 22-stage construction. The [native Lean theorem](research/erk12-twenty-one-native-ordinary/README.md) now certifies the unchanged strict tableau end to end: reviewed ordinary order twelve and failure of order thirteen, using the pinned Lean/Mathlib 4.36.0 build and only standard axioms. An independent exact replay also checks all 7,813 rooted conditions through order twelve and the next-order bush defect. The [complete width-18 exclusion](research/erk12-eighteen-last-minimum-complete/README.md) gives a real minimum in **19–21** and a lower bound of 19 over every ordered field. It is a written proof with exact replays and Lean-checked components, not an end-to-end Lean lower-bound theorem.
 

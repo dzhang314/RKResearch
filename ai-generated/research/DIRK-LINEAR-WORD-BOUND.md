@@ -10,6 +10,8 @@ The [later double-gain proof](DIRK14-PRIMITIVE-CORE.md#consequence-for-dirk-stag
 
 The [shared-source proof](DIRK-GRADE-SEVEN-SHARED-SOURCE.md#the-new-balanced-count) now also pays the second DIRK threshold at grade seven cumulatively. It does not claim that grade seven alone always gains two or that the earlier rooted surplus is additive.
 
+The [overlap exclusion](DIRK-SIX-SEVEN-OVERLAP.md#count) now permits the second DIRK threshold six cumulatively in the written count. It is not a new unconditional Lean certificate.
+
 ## Count the same residual layers from both ends
 
 At order 256, linear word conditions alone force **1312 DIRK stages**

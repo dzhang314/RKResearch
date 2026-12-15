@@ -17,13 +17,13 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 | 11 | 17 / 13 / 18 | 17 / 13 / 18 | 17 / 13 / 18 |
 | 12 | 18 / 15 / 21 | 18 / 15 / 21 | **19** / 15 / 21 |
 | 13 | 21 / 18 / 25 | 21 / 18 / 25 | 21 / 18 / 25 |
-| 14 | 23 / 19 / 28 | 23 / 19 / 28 | 23 / **20** / 28 |
-| 15 | 26 / 21 / 32 | 26 / 21 / 32 | 26 / 21 / 32 |
-| 16 | 28 / 23 / 36 | 28 / 23 / 36 | 28 / 23 / 36 |
-| 17 | 31 / 26 / 41 | 31 / 26 / 41 | 31 / 26 / 41 |
-| 18 | 33 / 28 / 45 | 33 / 28 / 45 | 33 / 28 / 45 |
-| 19 | 36 / 31 / 50 | 36 / 31 / 50 | 36 / 31 / 50 |
-| 20 | 38 / 33 / 55 | 38 / 33 / 55 | 38 / 33 / 55 |
+| 14 | 23 / 20 / 28 | 23 / 20 / 28 | 23 / 20 / 28 |
+| 15 | 26 / 23 / 32 | 26 / 23 / 32 | 26 / 23 / 32 |
+| 16 | 28 / 25 / 36 | 28 / 25 / 36 | 28 / 25 / 36 |
+| 17 | 31 / 28 / 41 | 31 / 28 / 41 | 31 / 28 / 41 |
+| 18 | 33 / 30 / 45 | 33 / 30 / 45 | 33 / 30 / 45 |
+| 19 | 36 / 33 / 50 | 36 / 33 / 50 | 36 / 33 / 50 |
+| 20 | 38 / 35 / 55 | 38 / 35 / 55 | 38 / 35 / 55 |
 
 Every real statement in the last column transfers by real-closed-field theory: for a fixed order and stage count the question is a finite rational-polynomial feasibility problem. The proof itself can still use properties of the reals. Neither real nor ordered feasibility implies an unordered characteristic-zero lower bound. The ring column uses uniform proofs and is not a claim that the stronger characteristic-zero bounds have counterexamples in positive characteristic.
 
@@ -46,12 +46,13 @@ Every real statement in the last column transfers by real-closed-field theory: f
 - [Paid order-12 ERK proof](paid-beta/05-PAID-ORDER-TWELVE.md): ranks, physical stage order and the exact exceptional-prime calculation give the characteristic-zero floor of 18 over every nonzero commutative unital ring.
 - [Rational DIRK order ten](../research/causal-profile-reduction/dirk-order10-rational-lower-twelve.md): at least 12 stages over the rationals and every commutative coefficient ring embedded in them. The real minimum is exactly 11, so neither of the two field columns changes. The full rational lower-bound proof includes mathematical steps that are not yet formalized in Lean.
 - [Unrestricted DIRK order thirteen](../research/dirk13-real-eighteen-lower/README.md): at least 18 stages over the reals and every ordered field, by exact signed chronology. The [all-tests audit](../research/dirk13-characteristic-zero-eighteen-lower/README.md) extends this to every characteristic-zero field and nonzero commutative ring of characteristic zero. The lower bound now also follows in arbitrary characteristic from the word-rank proof below.
+- [DIRK sixth and seventh gains are distinct](../research/DIRK-SIX-SEVEN-OVERLAP.md#count): the stronger word-only floors at orders 12–20 are 15, 18, 20, 23, 25, 28, 30, 33 and 36 over every nonzero commutative unital ring. The sixth and seventh gains are counted through one cumulative ledger; no older rooted surplus is charged again. This is a written proof with exact scalar checks.
 - [Grade-six DIRK surplus for linear word order](../research/DIRK-SIXTH-SURPLUS.md): over every nonzero commutative unital ring, orders 12–14 force at least 15, 18 and 19 stages using only time-dependent linear word conditions. The real minima and previous order-14 real floor are unchanged. These are written bounds with exact scalar checks.
 - [Cumulative DIRK rank gain](../research/DIRK-GRADE-SEVEN-SHARED-SOURCE.md#the-new-balanced-count): the written proof gives 21, 23, 26, 28, 31 and 33 stages at orders 15–20 over every nonzero commutative unital ring, using only time-dependent linear word conditions. The earlier grade-six surplus is not automatically additive.
 - [Earlier DIRK double-gain theorem](../research/DIRK14-PRIMITIVE-CORE.md#consequence-for-dirk-stage-counts): the shifted obstruction pays the later individual rank steps used in the cumulative theorem. The older unconditional Lean word certificate is unchanged.
 - [Characteristic-zero DIRK refinement](../research/DIRK14-PRIMITIVE-CORE.md#an-additional-stage-at-every-even-order-from-fourteen): the extra reflected dimension raises the lower bounds to 23, 28 and 33 at orders 16, 18 and 20 over characteristic-zero fields and nonzero commutative unital rings of characteristic zero. This is a written proof, not a new Lean certificate.
 - [Paid DIRK grade-six argument](paid-beta/DIRK-PAID-GRADE-SIX.md): raises the arbitrary-ring lower bound by one for every order from 12 onward, matching the characteristic-zero entries at 12 and 13.
-- [Order-fourteen DIRK over ordered fields](../research/dirk14-coefficient-domains/README.md): at least 20 stages by transfer of the real written proof. The lower bound over unordered characteristic-zero fields and arbitrary commutative rings remains 19.
+- [Order-fourteen DIRK over ordered fields](../research/dirk14-coefficient-domains/README.md): at least 20 stages by transfer of the real written proof. The separate word argument above now gives 20 uniformly over all coefficient domains.
 - [Paid DIRK order-fourteen proof](paid-beta/DIRK-PAID-ORDER-FOURTEEN.md): 19 stages over every nonzero commutative unital ring. The proof uses physical stage order and the two previously checked ERK norms.
 - [Paid DIRK proof at orders 18 and 19](paid-beta/DIRK-PAID-ORDERS-EIGHTEEN-NINETEEN.md): 25 and 27 stages over every nonzero commutative unital ring, matching the characteristic-zero floors.
 - [Paid DIRK order-twenty proof](paid-beta/DIRK-PAID-ORDER-TWENTY.md): 28 stages over every nonzero commutative unital ring. The proof combines the flat-band theorem with chronological separation on the first two off-support receivers.

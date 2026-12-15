@@ -935,10 +935,9 @@ The clean hull times \(P_3\) gives orthogonality for \(X(1-X)\);
 \[
                  P_*\ \propto\ (X-\theta)D_5-\eta D_4 .
 \]
-We exclude \(\eta=0\), and the cubic pencils with integral
-parameters or with \(v(\theta)<0\), \(v(\theta)\le v(\eta)\)
-at an extending 5-adic place. The remaining branch is
-\(v(\eta)<\min(0,v(\theta))\) at every such place.
+The three paid reads below exclude this cubic fit, including
+the two-divergent case \(v(\eta)<\min(0,v(\theta))\) at an
+extending 5-adic place.
 
 **Actual read.** Write \(G=F(c)-T/(42b_{19})\), \(F=XD_5\).
 For \(\eta\ne0\), \(F\ne0\) at \(x,y,z\) by coprimality
@@ -1126,3 +1125,272 @@ at \(x,y,z\) has valuations respectively at least
 \(x,y\) has valuation zero, and cannot take the last
 value at unit \(z\). This completes the single-root
 exclusion, not the two-divergent case.
+
+### Two divergent roots
+
+Keep the same three paid reads, and write the monic fit
+\(\varphi=X^3+\alpha X^2+\beta X+\gamma\).
+Take \(v(\eta)<\min(0,v(\theta))\).
+
+Write \(\lambda=1/\eta,\ \mu=\theta/\eta\). After scaling the pencil reduces
+to \(-\bar D_4\), of degree four with four distinct roots
+\[
+ q=(3\tau,\ 1+2\tau,\ 3+2\tau,\ 3+3\tau)
+ \quad\text{in }\mathbb F_5[\tau]/(\tau^2-\tau+1).
+\]
+Thus exactly two roots diverge and the four integral roots reduce distinctly
+to \(q\). The residue-degree count follows by writing each divergent factor as
+\((-\rho)(1-X/\rho)\) before reducing the monic integral factors. At integral
+roots \(F\) is a unit and \(F(t)\equiv t^5\). The useful exact identity at any
+pencil root \(t\) is
+\[
+ \frac{t^5}{F(t)}
+ =1+(1-t)(\lambda t-\mu)+5\frac{S(t)}{F(t)},\qquad
+ S=-18X^6+41X^5-32X^4+10X^3-X^2.                     \tag{3}
+\]
+It follows from \(D_4(t)=(\lambda t-\mu)D_5(t)\) and \(5S=X^5-F-X(1-X)D_4\).
+In reductions at the four unit roots put \(s_0(t)=\bar
+S(t)/t^5=2t+1-2/t-1/t^3\). Use ordinary divided differences \([u,v]f\) and
+\([u,v,w]f\), with the latter zero for affine \(f\) and 1 for \(f=X^2\).
+
+Here is the twelve-pair packet used below. For ordered distinct \(u,v\) in
+\(q\), let \(\psi=X^2+A X+B_0\) have the other two roots and put
+\[
+ A_x=J[X\psi](u),\quad B=u^5/A_x,\quad
+ u_3=A-u,\quad u_2=B_0-uA,\quad u_1=-uB_0 .
+\]
+Define
+\[
+ \begin{split}
+ U(t)&=\frac{u_3}{4t}+\frac{u_2}{3t^2}+\frac{u_1}{2t^3},\\
+ H(t)&=\frac{t}{6}+\frac{u_2-u_3^2}{4t}
+           +\frac{u_1-u_3u_2}{3t^2}-\frac{u_3u_1}{2t^3},\\
+ d&=[u,v](s_0+U),\qquad h=[u,v]H .
+ \end{split}
+\]
+The exact products of \(A_x,h,d,h/2-d+1/B\), respectively, across all twelve
+ordered pairs are \(4,2,2,2\), so all these entries are units. The optional
+`--cubic-p5` mode of [the existing clean-read replay](four_clean_mod113.py)
+checks this and the half-step packet below. These computations involve only
+the four residue roots, not a sampled parameter.
+
+**Exactly one divergent fit root.**
+
+If the fit were integral, \(x\) would be a unit (integral roots have the
+\(q\)-residues) or divergent; in either case the term \(x^5/5\) in \(I_1(x)\)
+dominates, impossible. Suppose therefore \(\varphi=(X-\rho)\psi\), \(\psi\)
+integral monic quadratic, and denote the second divergent root by \(\xi\). It
+is one of the three clean clocks. At any unit clean clock the fit \(\psi\)
+uses the other two \(q\)-roots; the twelve-pair primitive guard above applies.
+
+**Divergent \(y=\xi\).** Here \(x\) is a unit, so \(I_1(x)=J[X^2\psi](x)-\rho
+J[X\psi](x)\) forces \(v(\rho)=-1\): its first term has valuation \(-1\), and
+the second primitive is a unit. Consequently \(v(E(x)/F(x))=-2\). Set
+\(n=-v(y)>0\). At \(y\), the top term of \(E\) has valuation \(-6n\), the
+fifth term \(-5n-2\) (since \(\alpha-x\) has valuation \(-1\)), and all lower
+terms are higher than the smaller of those two. If \(n<2\), the ratio
+\(E(y)/F(y)\) has valuation \(n-2\ne-2\); if \(n\ge2\) its valuation is at
+least 0. This rules out \(y\).
+
+**Divergent \(z=\xi\).** Again \(v(\rho)=-1\) from \(I_1(x)\). Now \(x,y\) are
+distinct unit residues. Put \(n=-v(z)>0\). Comparing monic pencil coefficients
+gives \(v(\eta)=-(1+n)\): their degree-four coefficient is led by the pair
+\(\rho z\), hence
+\[
+        v(\rho z/\eta)=0,\qquad \overline{\rho z/\eta}=-1 .
+\]
+Also \(\theta+5/2\) is the sum of all roots, so if \(n<1\) then \(v(\mu)=n\).
+The divided difference of \(t^5/F\) at \(x,y\) has valuation \(n\) in (3) in
+that case, and the coefficient \((\alpha-x)/5\) of this term in \(E/F\) has
+valuation \(-2\). All other terms in its slope have valuation at least \(-1\),
+violating the second test. Thus \(n\ge1\).
+
+Let \(\ell=(\beta-(x+y)\alpha+xy)/(\alpha-x)\). Its residue is \(-2\) since
+\(x+y\) and the two unit fit roots exhaust \(q\) (sum 2). Subtracting \(\ell
+E/F\) does not change the slope of \(K/F\) at \(x,y\), by the second test, and
+cancels the degree-five primitive term exactly. After division by \(\rho\) the
+remaining slope reduces to \(-h\) in the packet with \(u=\bar x,v=\bar y\). To
+see the expression, put \(U_*(X)=X(X-x)\psi(X)\); its top coefficient below
+the leader is \(u_3\) modulo 5, and the integrand at reduction after
+cancellation is \(-(X-u_3)U_*(X)\). Its primitive divided by \(\bar F=t^5\) is
+\(-H(t)\). Thus the slope has valuation \(-1\), while \(K(x)/F(x)\) has
+valuation \(-2\) from its fifth term. For \(n>1\), \(K(z)/F(z)\) has valuation
+\(-n\) (the top \(z^7/7\) strictly dominates), incompatible with the affine
+extrapolation, of valuation \(-1-n\).
+
+It remains \(n=1\). Write \(B=\overline{5\rho}\) (equal to \(u^5/A_x\) by
+\(I_1(x)=0\)) and \(C_0=\overline{5 z}\ne0\). The sum and product comparisons
+give \(\overline{\mu/5}=-1/B-1/C_0\). Divide the actual zero slope of \(E/F\)
+at \(x,y\) by \(\rho\) and reduce, using (3): its fifth term and remaining
+regular terms give \(\overline{\mu/5}+d=0\) (the latter primitive is
+\(-J[U_*]\) with its fifth term removed, divided by \(\bar F\)). Hence
+\(1/C_0=d-1/B\). The slope of \(K/F\), multiplied by 5, reduces to \(-B h\),
+and \(25K(x)/F(x)\) to \(-\bar\ell B=2B\). At \(z\), \(K(z)/F(z)\) has
+valuation at least \(-1\) by its top three terms; hence the scaled affine
+equation reduces to \(2B-C_0B h=0\). This would give \(h/2=d-1/B\), excluded
+by the packet.
+
+**Divergent \(x=\xi\).** Let \(s=v(x)<0\). The leading terms of
+\(J[X^2\psi](x)\) and \(J[X\psi](x)\) in \(I_1(x)=0\) force \(v(\rho)=s-1\).
+Also \(v(E(x)/F(x))=-2\), since \(-\rho J[X^2\psi](x)\) dominates \(I_2(x)\)
+at valuation \(6s-2\). At unit \(y\), expand
+\[
+ E(y)=J[X^3\psi](y)-(x+\rho)J[X^2\psi](y)+x\rho J[X\psi](y).
+\]
+The last two valuations are \(s-2,2s-1\), and the first is at least \(-1\).
+Since \(F(y)\) is a unit and \(v(E(y)/F(y))=-2\), the two strictly lowest
+candidates must coincide. Hence \(s=-1,\ v(\rho)=-2\). At \(x\) the term
+\(x\rho J[X(X-y)\psi](x)\) leads \(K(x)\) at valuation \(-9\) from its fifth
+primitive term, so \(K(x)/F(x)\) has valuation \(-3\). At \(y\), the same term
+leads \(K(y)/F(y)\) at valuation \(-4\), with leading part
+\(x\rho\,(t^5/F(t))/5\).
+
+The slope of \(K/F\) from \(y\) to \(z\), divided by \(x\rho\), now reduces to
+\(\overline{\mu/5}+d\) from (3), with \(u=\bar y,v=\bar z\) in the twelve-pair
+packet: the remaining regular part after dividing by \(x\rho\) is
+\(J[X(X-y)\psi]/F\) with its fifth term removed, giving exactly \(U\). Before
+the reduction, \([y,z](t^5/F)\) has valuation at least 1 by (3). Thus terms
+with only one divergent factor vanish after this normalization even in the
+fifth term. The slope from \(x\) to \(y\), divided by \(x\rho\), reduces to
+\(-1/\overline{5x}\) by the leading fifth term at \(y\), since \(K(x)/F(x)\)
+has higher valuation. But \(v(\theta)=v(\rho)=-2\) and
+\(\overline{x\rho/\eta}=-1\) from the sum and product coefficients, so
+\(\overline{\mu/5}=-1/\overline{5x}\). The affine test would give \(d=0\),
+impossible.
+
+**Both divergent roots in the fit.**
+
+Write \(\varphi=(X-\rho)(X-\xi)(X-a)\), where \(x,y,z,a\) are now the four
+distinct unit residues. Write \(S_1=\rho+\xi,\ S_2=\rho\xi\). The primitive
+\(J[X(X-a)](x)\) is a unit: otherwise \(\bar a=-\bar x\), but \(\bar D_4\) has
+no opposite roots (\(\bar D_4(X)-\bar D_4(-X)=2X(X^2+1)\), and its value at
+\(X^2=-1\) is 2). Thus \(I_1(x)=0\) balances \(J[X^3(X-a)](x)\) of valuation
+\(-1\) with \(S_2J[X(X-a)](x)\); the \(S_1\) term has strictly higher
+valuation than the product term. This forces \(v(S_2)=-1\) and
+\[
+ B=\overline{5S_2}=-\bar x^5/J[X(X-\bar a)](\bar x),\qquad \overline{5\eta}=-B.
+\]
+The last relation is again the coefficient of degree four. Write
+\(u=\max(0,-v(S_1))\). Then \(v(\mu)=1-u\) when \(u>0\), because
+\(\theta+5/2\) is the sum of the roots, and \(v(\mu)\ge1\) otherwise. The
+principal fifth-term difference of \(E/F\) has valuation \(-2u\) when \(u>0\),
+by \((\alpha-x)/5\) times (3); all regular contributions have valuation at
+least \(-1\). Thus \(u>1/2\) is impossible. If \(u<1/2\), multiplying the
+exact second equality by 5 and reducing forces
+\[
+ [\bar x,\bar y]\left(\frac1{4t}-\frac{\bar a+\bar x}{3t^2}
+                           +\frac{\bar a\bar x}{2t^3}\right)=0.             \tag{4}
+\]
+Indeed the principal difference vanishes on reduction and the residue of the
+regular part is \(B\) times the displayed function.
+
+For the third test write
+\[
+ X(X-x)(X-y)(X-a)=X^4+d_3X^3+d_2X^2+d_1X,\qquad
+ \mathcal D=[x,y,z].
+\]
+All coefficients are integral; all pairwise clean differences are units. The
+\(t^5/5\) coefficient in \(K\) is \(S_2-S_1d_3+d_2\). In \(\mathcal D[5K/F]\)
+it acts, by (3), through
+\[
+ (5S_2-5S_1d_3+5d_2)\big(-1/(5\eta)+\mathcal D[S/F]\big).
+\]
+The other terms of \(\mathcal D[5K/F]\) reduce to \(B\mathcal D[H_0]\), where
+\(H_0(t)=\bar d_3/(4t)+\bar d_2/(3t^2)+\bar d_1/(2t^3)\). The resulting first
+residue condition is \(1+B\,\overline{\mathcal D}[s_0+H_0]=0\). Of the
+twenty-four assignments of the four \(q\)-residues to \((x,y,z,a)\), only four
+satisfy it:
+\[
+                 (1,0,2,3),\ (1,3,2,0),\ (3,1,0,2),\ (3,2,0,1)
+\]
+(indices start at zero in the list \(q\)). None satisfies (4). Hence
+\(u=1/2\), both divergent roots have valuation \(-1/2\), and their sum is
+uncancelled at that valuation.
+
+Now adjoin \(\pi^2=5\). Put \(J_0=\pi\theta,\ L_0=5\eta,\ U=\pi S_1,\
+V=5S_2\); \(J_0,L_0\) are units. In this paragraph a first-step expansion
+means equality modulo terms of valuation **strictly greater than \(1/2\)**,
+not an assumption of discreteness. Use unramified lifts \(t_0\) of the four
+residues via \(\tau^2-\tau+1=0\), in a henselization of the valued field if
+necessary. The simple root of \(\bar D_4\) ensures \(v(t-t_0)\ge1/2\), and
+from the pencil equation
+\[
+ t=t_0-\pi(\bar J_0/\bar L_0)\bar D_5(t_0)/\bar D_4'(t_0)+\text{higher}.
+\]
+Coefficients multiplying \(\pi\) may use any integral lift of their residue;
+in constant terms use the unramified lifts. Vieta gives \(U=J_0-2\pi\) and
+\(V=-L_0-2\pi J_0\) to this order (the four unit roots sum to 2 on reduction).
+Put \(A=x^3/3-a x^2/2\). The exact first test to this order is
+\[
+        0=5I_1(x)=x^5+V A+\pi J_0(-x^4/4+a x^3/3)+\text{higher}.
+\]
+Since \(A\) is a unit and all root shifts have valuation at least \(1/2\),
+this forces \(L_0\) to differ from its residue lift by valuation at least
+\(1/2\), and determines its first coefficient linearly in \(\bar J_0\). The
+chosen residue lifts' arithmetic errors are divisible by 5, so do not affect
+these coefficient equations.
+
+Use the affine criterion at this half-step:
+\[
+ \begin{aligned}
+ 0={}&(V-\pi J_0 d_3)\big(-1/L_0+\mathcal D[S/F]\big)\\
+ &+\mathcal D\left[
+ \frac{-\pi J_0 t^6/6+(-\pi J_0d_2+Vd_3)t^4/4+
+                  (-\pi J_0d_1+Vd_2)t^3/3+Vd_1t^2/2}{F(t)}
+                    \right]+\text{higher}.
+ \end{aligned}
+\]
+This is exactly the expansion of \(\mathcal D[5K/F]\) after the principal
+fifth term is reduced by (3), and the terms explicitly discarded have
+valuation \(>1/2\). All unit denominators stay units, including the clean
+divided differences. Substitute the root shifts and the first coefficient of
+\(L_0\) from \(5I_1(x)\); the resulting coefficient at \(\pi\) is homogeneous
+linear in the **nonzero** \(\bar J_0\). The checker evaluates with \(\bar
+J_0=1\) in the dual numbers over \(\mathbb F_{25}\). In the four assignments
+above the resulting coefficients are, respectively, \(3+2\tau,\ 3\tau,\
+3+2\tau,\ 3\tau\). None is zero, so the affine trace is impossible.
+
+This completes the coprime affine-multiplier cubic fit with two raws and
+twelve pools. It does not exclude other pool counts or other ERK12 charts.
+
+## 14. Eleven nonzero pools are necessary under §8
+
+Keep the **real aligned width-nineteen order-twelve** earlier
+localized chart, actual \((f_5,f_6)=(5,7)\), \(\dim L_3=3\),
+and the genuine sixth spill of §5. Assume the latest
+\(\sigma\)-support is raw at a clock different from 1 with
+\(d_p\ne0\), and keep \(BF_5\ne0\) and \(F_3\not\subset U\)
+as in §8. Then exactly **eleven nonzero original \(h\)-clock
+pools** are necessary. This does not assert existence at
+eleven or change the unrestricted real stage interval.
+
+The bounds in §§6 and 10 leave eleven or twelve pools, and
+§7 leaves \(r=3,4\). Section 12 rules out twelve for \(r=3\).
+For \(r=4\), the nonzero raw \(\sigma\) with zero total needs
+at least two raw slots, and on raw slots
+\(0=Bw=\alpha h+\tau\sigma\), \(\alpha\ne0\).
+Thus all raw \(h\)-pools vanish. Twelve pools require at least
+eleven distinct living nonzero \(f\)-reads and at least four
+living clean slots, so at most four raws. At four raws these
+inventories are exact; an exceptional nonzero pool is needed
+and supplies a living \(h\)-active read with \(f=\varphi=0\)
+by the adjusted relations. At most three clean clocks are then
+effective. Three cannot include 1 by the signed endpoint test.
+If \(\varphi(1)=0\), the signed \(H_3^2\varphi/(X-1)\) test
+is impossible; otherwise cancellation of the literal terminal
+requires two physical clean slots at 1, besides the three
+effective clocks. Four slots cannot supply them. Fewer than
+three effective clocks are excluded by the squared hull test.
+
+Thus \(r=4\) needs two or three raws. Section 11 excludes
+three, and excludes two when \(R\) is constant or divides
+\(\varphi\). For the remaining two-raw case, the five-node
+hull gives \(P_*=\varphi(X)(X-x)(X-y)(X-z)\) orthogonal to
+\(P_3\) for \(X(1-X)\). This rules out a constant fit.
+An affine fit would give \(P_*\propto D_4\), and at the first
+nonzero effective clean read the true \(C(\varphi(c)-f)\)
+clears and has exact grade-five advance. Hence \(I_1(x)=0\),
+giving the fit root \(\lambda=2x/3\). The roots of \(D_4\)
+are integral 5-units and \(\bar\lambda=-\bar x\), impossible
+by the no-opposite-roots test in §12. The coprime quadratic
+and cubic fits are excluded by §§12 and 13 respectively.

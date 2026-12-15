@@ -210,6 +210,51 @@ The two families have 40 and 268 distinct trees, 294 in union.
 Each tree has at most two nonleaf children at its root and at most
 one at every other vertex. The test is not claimed minimal.
 
+### A five-state test family
+
+The erasure theorem still holds if the tableau has order twelve only
+on the **output component** of the following test problems. Start
+at time zero with zero initial values. Use four upstream states
+with triangular affine-linear equations
+\(y_i'=a_{i0}(x)+\sum_{j<i}a_{ij}(x)y_j\), where the time polynomials
+have degree at most six. The output derivative is a time monomial
+of degree at most eleven times \(1\), one upstream state, or the
+product of two upstream states. The output does not feed back.
+
+For a tree \(\tau\) in the sufficient list, make one state for each
+distinct nonleaf subtree hanging from a nonroot vertex, and use the
+root as output.
+For each such subtree \(v\), and for \(v=\tau\), set
+\[
+       y_v'(x)=x^{\ell(v)}
+                 \prod_{\substack{w\text{ child of }v\\w\ne\bullet}}
+                         y_w(x),                         \tag{9}
+\]
+where \(\ell(v)\) is the number of leaf children, and repeated
+children are counted with multiplicity. The upstream equations
+are affine-linear because each nonroot vertex has at most one
+nonleaf child. In the second family of trees the two arms have at
+most two and three nonleaf vertices, respectively. If both maxima
+occur, \(t,w\) are both four-vertex chains. Their arms share the two
+innermost nonleaf subtrees, of sizes two and three, so only three
+upstream states are needed in that case. Otherwise at most four
+are needed. The first family has at most two. Only the root of
+\(w\) can acquire extra leaves upstream, at most three in addition
+to its original three, giving the bound six; the output bound
+eleven follows from the order cap.
+
+At the RK stage times \(h\mathbf c\), with \(\mathbf c=A\mathbf1\),
+induction on the subtree size gives the actual derivative vector
+\(h^{|v|-1}\boldsymbol{\Phi}_v(A)\) in (9): a nonleaf child
+contributes its stage value \(h^{|w|}A\boldsymbol{\Phi}_w(A)\),
+and a leaf contributes \(h\mathbf c\). Identical subtrees thus have
+identical numerical stage values and can use a shared state. The
+numerical output is exactly \(h^{|\tau|}\mathbf b^{\mathsf T}\!\boldsymbol{\Phi}_\tau(A)\).
+Formal integration of (9) gives \(h^{|\tau|}/\tau!\). A one-step
+output error divisible by \(h^{13}\) therefore gives the individual
+order equation, without mixing coefficients from different trees. All 294 equations follow over any characteristic-zero field.
+Five is a sufficient dimension, not a lower bound.
+
 ## Exact arithmetic and scope
 
 Run the existing §12–13 replay and the supplementary check:
@@ -225,6 +270,9 @@ of \(D_5\) modulo 113. The products in the order of (8), followed by
 differences, roots, and all integration denominators are units there.
 Thus the checks cover every characteristic-zero assignment: take a
 place above 113 in the splitting field, or use symmetry of each
-product over all distinct assignments. The sufficient list includes nonlinear trees, not just linear
-order conditions. It is a written proof with exact
-arithmetic, not a new unrestricted stage floor or a Lean certificate.
+product over all distinct assignments. The same replay checks state
+counts and the exact numerical step identity for all 294 test problems
+at a rational tableau. The sufficient list includes nonlinear trees,
+not just linear order conditions. This is a
+written proof with exact arithmetic, not a new unrestricted stage floor
+or a Lean certificate.

@@ -71,3 +71,65 @@ if __name__ == '__main__':
        for t in trees for u in trees for k in range(1,4) for j in range(5-k)}
     assert (len(a),len(b),len(a|b))==(40,268,294)
     print("Sufficient rooted-tree equations:",len(a|b))
+
+    # One state per distinct proper nonleaf subtree; independently run RK.
+    from collections import Counter
+    from fractions import Fraction
+    from functools import cache
+    from math import prod
+
+    @cache
+    def size(t):
+        return 1+sum(map(size,t))
+
+    @cache
+    def factorial(t):
+        return size(t)*prod(map(factorial,t))
+
+    @cache
+    def proper_nonleaves(t):
+        nonleaves=frozenset(w for w in t if w)
+        return nonleaves.union(*map(proper_nonleaves,nonleaves))
+
+    s=5
+    mat=[[Fraction(2+i+j,3+i*j) if j<i else Fraction(0)
+          for j in range(s)] for i in range(s)]
+    clocks=list(map(sum,mat))
+    weights=[Fraction(1,i+1) for i in range(s)]
+    h=Fraction(2,3)
+
+    @cache
+    def butcher(t):
+        return tuple(prod(sum(mat[i][j]*v[j] for j in range(i))
+                          for v in map(butcher,t)) for i in range(s))
+
+    counts=Counter()
+    out_degree=in_degree=0
+    for t in a|b:
+        upstream=sorted(proper_nonleaves(t),key=lambda v:(size(v),v))
+        counts[len(upstream)]+=1
+        out_degree=max(out_degree,t.count(()))
+        in_degree=max([in_degree]+[v.count(()) for v in upstream])
+        ids={v:k for k,v in enumerate(upstream)}
+        equations=[(v.count(()),[ids[w] for w in v if w])
+                   for v in upstream+[t]]
+        assert all(len(parents)<=1 for _,parents in equations[:-1])
+        assert len(equations[-1][1])<=2
+        slopes=[]
+        for i,c in enumerate(clocks):
+            stages=[h*sum(mat[i][j]*slopes[j][k] for j in range(i))
+                    for k in range(len(upstream))]
+            slopes.append([(h*c)**ell*prod(stages[k] for k in parents)
+                           for ell,parents in equations])
+        actual=h*sum(w*row[-1] for w,row in zip(weights,slopes))
+        assert actual==h**size(t)*sum(w*v for w,v in zip(weights,butcher(t)))
+        powers,coeffs=[],[]
+        for ell,parents in equations:
+            power=1+ell+sum(powers[k] for k in parents)
+            powers.append(power)
+            coeffs.append(prod((coeffs[k] for k in parents),start=Fraction(1))/power)
+        assert powers[-1]==size(t) and coeffs[-1]==Fraction(1,factorial(t))
+    assert counts=={0:12,1:53,2:117,3:94,4:18}
+    assert (in_degree,out_degree)==(6,11)
+    print("Feed-forward tests: 294 exact RK steps, at most four upstream states, "
+          "time degrees 6 and 11")

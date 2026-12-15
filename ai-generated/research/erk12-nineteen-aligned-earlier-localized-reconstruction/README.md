@@ -4048,3 +4048,64 @@ condition of §17; the same finite cubic replay excludes
 them. Thus eight distinct living stages with all four late
 nonterminal sites active are excluded. A quiet site among
 those four remains a separate condition.
+
+### Scalar guards for quiet receivers with eight distinct living clocks
+
+Suppose eight distinct clocks remain living. Both endpoints are
+living. In reflected coordinates, their six nonendpoint clocks
+are the roots of
+\[
+       H_6(X)\coloneqq\bigl((X-\tau)D_5(X)-\eta D_4(X)\bigr)/132.
+\]
+Indeed their hull times the two endpoint factors and \(P_3\)
+is paid by ordinary quadrature through degree eleven. Hence
+the degree-six hull is orthogonal to \(P_3\) for \(X(1-X)\),
+and \(XD_5,D_5,D_4\) span that room. The actual terminal marker
+and its living Vandermonde tests previously showed that
+\(D_5\) is nonzero at each nonendpoint clock.
+
+Call a living site quiet if \(h=\sigma=0\) there. Its literal
+axis belongs to \(E_6\). If its reflected clock is \(t\),
+the degree-four reverse primitive on that axis is the
+ordinary degree-four quadrature constraint at \([0,t]\)
+using strictly later living clocks. The terminal supplies
+one candidate clock zero. Thus the last two nonterminal
+living sites cannot be quiet (use the endpoint factor times
+the squared remaining hull). If the third-last is quiet,
+the other two later clocks must be
+\(t(6+\sqrt6)/10\) and \(t(6-\sqrt6)/10\), by the two moments
+of the nonzero-node hull against the weight \(X\) on \([0,1]\).
+
+Consequently for a quiet third-last site,
+\[
+ \det\bigl[D_5(\xi),D_4(\xi),\xi D_5(\xi)\bigr]
+          _{\xi\in\{t,\ t(6+\sqrt6)/10,\ t(6-\sqrt6)/10\}}=0.
+\]
+After a nonzero rational or quadratic-field scalar and \(t^3\)
+are removed, the [exact determinant and Sturm replay](
+eight_distinct_quiet.py) gives a degree-twelve polynomial with
+six real roots. Here \(t\ne0\). At any actual solution the first
+two columns have rank two: since \(D_5\ne0\), rank one would
+give the same value of \(D_4/D_5\) at all three distinct roots,
+and the pencil equation would then give the same \(\xi\).
+Thus each surviving \(t\) fixes \(\tau,\eta\) uniquely. This
+case has at most six candidate real pencils.
+
+More generally any quiet site \(t\) among the latest four
+nonterminal living sites gives the quartic primitive
+condition \(M(t;r,s,u)=0\) from the raw-origin pencil guard,
+where \(r,s,u\) are the later nonterminal reflected clocks,
+padded as necessary by other roots of \(H_6\) distinct from
+\(t\). The 60-factor symmetric product over all receiving
+roots and triples is a nonzero polynomial in \(\tau,\eta\)
+of total degree at most 60. On a generic line in the two
+parameters, five roots tend to simple roots of a linear
+combination of \(D_5,D_4\) and one diverges linearly, giving
+the same \(10\cdot3+30\cdot1\) degree bound. The generic
+simplicity follows already by taking the combination \(D_5\).
+At \((\tau,\eta)=(2,0)\) all six roots are five-units, and
+each factor reduces to \(2t^3\ne0\). Thus the pencil satisfies
+a proper algebraic condition even if the quiet site is
+fourth-last. These are necessary scalar guards, not
+constructions or an exclusion of eight distinct living
+stages with a quiet late site.

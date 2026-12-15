@@ -580,3 +580,41 @@ for i in range(1,4):
             assert all((a.numerator*a.denominator)%23 for a in (r,s,w))
 print("four-zero grade-six chart leaves only characteristic 23, low monomial degrees 1 and 3")
 ```
+
+### Ordinary rooted order: five zeros in every admissible characteristic
+
+For ordinary rooted order the lengthier word-only arithmetic is
+unnecessary. A forward right pivot of grade \(j\) and reflected left
+pivot of grade \(k\) cannot meet at \(r\) if \(2j+k\le13\).
+Indeed let \(G\) be the model of the right column \(\mathbf u\).
+Since \(G(0)=0\), the rooted column
+\[
+ \mathbf u\odot\mathbf u-2A\bigl(G'(C)\mathbf u\bigr)
+\]
+has zero model through grade \(2j\), by the identity
+\(G^2=2J(G'G)\). Pair against the grade-\(k\) left column.
+The primitive term vanishes on the support of the left column,
+whereas the square gives \(\lambda_r u_r^2\ne0\).
+
+If \(\mathbf u=\sum_t a_t\boldsymbol\Phi_t(A)\), expand its square as
+\(\sum_{t,w}a_ta_w\boldsymbol\Phi_{t\#w}(A)\) using the rooted sum.
+The two grades add, and the scalar models multiply. In the second
+term each \(AC^m\mathbf u\) has grade at most \(j+m+1\le2j\)
+and model \(J(x^mG)\). Thus both operations take place in the
+ordinary forward rooted space.
+
+In the both-grade-five case the forward grade-four pivot meets one
+of the reflected grade-five pivots, giving \((j,k)=(4,5)\).
+In the both-grade-six case, the forward grade-three pivot is strictly
+earlier than the reflected one by the disjoint-profile argument above.
+The reflected grade-six kernel ending at that forward pivot is
+constructed by backward triangular substitution and the swapped seam,
+so \((j,k)=(3,6)\) applies. This excludes the final four-zero chart for
+**ordinary rooted order over every field in which \(14!\ne0\)**.
+No pointwise product of reflected weight vectors is asserted.
+
+Over any nonzero commutative unital ring supporting such a tableau,
+at least five diagonal entries belong to each maximal ideal: reduce
+to its residue field, where \(14!\) remains a unit. In particular at
+least five diagonal entries are nonunits, though they need not be
+zero in the ring.

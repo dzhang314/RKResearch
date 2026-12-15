@@ -192,3 +192,71 @@ In particular at \(t=19\), \(\kappa=\dim\ker L=4\),
 \(\nu_6\le4\), gives \(r_6=12\), \(\nu_6=4\), \(f_6=5\), and
 \(\sigma=1\). Thus this case excludes \(f_4\ge3\). It leaves
 the \(f_4=2\) case open and is not an exclusion at width 20.
+
+## A live anchor constrains the ordinary weight mask
+
+Let \(S=\{i:b_i\ne0\}\) and \(d_j=\dim(F_j|_S)\) for the full,
+ordinary order-fourteen real tableau. A live read at clock zero
+or one that vanishes on \(F_7\) gives
+\[
+                         |S|\ge8+d_6+d_7.                         \tag{*}
+\]
+Indeed, \(\langle u,v\rangle_S=\sum_{i\in S}b_i u_iv_i\) is
+nondegenerate. The scalar polynomials through degree six have their
+full seven-dimensional positive Gram, by the moments through degree
+twelve, and are orthogonal to \(F_6|_S\). Thus \(\dim(E_6|_S)=7+d_6\).
+The actual shifted Legendre column \(L_7(c)|_S\) is orthogonal to
+those scalar polynomials by degree-thirteen quadrature, and to
+\(F_6|_S\) by the ordinary pure product of grades \(7,6\).
+The same paid product gives \(F_7|_S\subset (E_6|_S)^\perp\).
+Since \(L_7(0)=-1,\ L_7(1)=1\), the live anchor separates the
+Legendre column from the projected pure space. This gives at
+least \(d_7+1\) dimensions in the complement and proves (*).
+No positivity of the individual weights is needed.
+
+For a lower triangular \(C(2)\) tableau the literal first row
+is zero and all pure columns vanish there, so \(b_1\ne0\) supplies
+the anchor, even in the nonterminal chart. The seventh scalar split
+is direct: a pure scalar polynomial \(p\) of degree at most seven
+has \(p(0)=0\),
+and \(p=xq\) gives the paid test \(\int_0^1xq^2=0\). In
+particular \((e_6,e_7)=(13,15)\) means \((f_6,f_7)=(6,7)\)
+in this scope.
+
+In the width-20 terminal-one \(C(2)\) chart with \(b_{20}\ne0\),
+\(c_{20}=1\) and \(f_6=6\), the
+[cubic strict-growth argument](DIRK-LINEAR-WORD-BOUND.md#the-cubic-and-the-fourth-pure-space)
+and the anchored scalar split give \(e_7\ge15\). The
+[normalized terminal cap and mark](dirk14-width-twenty-terminal-one-cubic-normalization/README.md#2-the-minimal-cubic-obstruction-pays-one-more-terminal-rank)
+then give \(e_7=15,\ f_7=7,\ \mathbf e_{20}\in E_7\).
+Pairing grades \(6+7\) makes \(F_6\) terminal-zero. The
+[lower-unit two-detector cut](dirk14-width-twenty-nonterminal-live-ghost-rank-restrictions/README.md#1-the-two-detector-invariant-cuts-and-a-broader-two-direction-origin-restriction)
+uses the actual triangular projection and scalar moments, so
+the unit step forces \(F_6\) noninvariant and \(F_7=F_6+CF_6\).
+Thus \(F_7\) is terminal-zero and \(b_{20}\ne0\) supplies
+the anchor without a first-weight assumption or full \(E_{11}\).
+The low spaces and weights are unchanged by normalization.
+
+In these width-20 \((f_6,f_7)=(6,7)\) cases, let \(Z\) be
+the coordinate space of the \(z\) ordinary zero weights and put
+\(h_j=\dim(F_j\cap Z)\). Substitution in (*) gives \(h_6+h_7\ge z+1\).
+Thus \(z=0\) is impossible and at \(z=1\) the sole axis lies
+in \(F_6\). If \(z=2\), then \(h_7=2,\ h_6\ge1\). Were
+\(h_6=1\), then \(F_7=F_6+Z\) would be clock-invariant since
+\(CF_6\subset F_7\) and \(CZ\subset Z\). The upper-unit part
+of the same two-detector cut forbids this: projecting \(F_7\)
+kills the scalar discrepancy, and \(AF_6\subset F_7\) leaves
+at most one correction direction, against the two paid primitive
+reads. Both actual grade advances hold in either anchor scope.
+Thus for one or two zero weights every such axis is in \(F_6\).
+
+In the normalized terminal case with \(t=19\), a zero weight in
+these masks cannot be at row 1 (all pure reads there are zero)
+or row 18. Indeed \(A\mathbf e_{18}\in F_7\) would give no read
+at row 20, and \(b_{19}\ne0\) forces the only remaining retained
+outgoing tap to vanish by ordinary pure annihilation. Deleting that
+zero-weight row in the **normalized representative** would
+contradict the [real width-19 exclusion](dirk14-width-nineteen-original-complete-audit/README.md).
+Its diagonal need not be zero, nor are the original pre-correction
+taps asserted zero. This is a written rank restriction, not a
+native or unrestricted width-20 exclusion.

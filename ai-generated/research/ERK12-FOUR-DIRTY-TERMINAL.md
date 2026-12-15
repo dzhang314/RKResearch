@@ -4,8 +4,9 @@
 no real strict width-nineteen tableau of ordinary order twelve has
 \((f_4,f_5,f_6)=(3,5,7),\ \dim U=4\) and four numerical dirty labels.
 This holds at every reflected debut, with no condition on the \(Bw\) pools.
-The single-dirty case and other outer flags are separate; the unrestricted
-real interval remains **19–20**. This is a written proof with
+The [single-dirty supplement](#the-single-dirty-supplement) covers all zero
+pools and all nonzero debuts in that separate head. The unrestricted real
+interval remains **19–20**. This is a written proof with
 [exact scalar checks](erk12-fixed-suffix-clock-pool/four_dirty_terminal.py),
 not a Lean certificate.
 
@@ -270,3 +271,152 @@ Run `python3 -B erk12-fixed-suffix-clock-pool/four_dirty_terminal.py`
 from this research directory with SymPy. The earlier
 [nonzero-debut terminal-moment proof](https://github.com/dzhang314/RKResearch/blob/af18901660dd7501da0abdc3759f168f6ea0d08c/ai-generated/research/ERK12-FOUR-DIRTY-TERMINAL.md#one-fifth-fit-and-one-residual-moment-determinant)
 remains available with its corresponding replay.
+
+## The single-dirty supplement
+
+Keep the aligned invariant-third inlet, \((f_4,f_5,f_6)=(3,5,7)\),
+\(\dim U=4\), but now with one quadratic dirty clock \(\theta=c_2\).
+Write \(u=Ad\). We exclude every zero-\(Bw\)-pool case, regardless of
+aliases or debut, and also every case with \(u^2\in V\). The latter
+condition is automatic for a nonzero debut, or at zero debut with
+\(\bar b_{14}=0\): the shifted unit pool gives \(G_{19}=7bP/2\), so
+\(g_{19}\ne0\) by the [earlier terminal check](https://github.com/dzhang314/RKResearch/blob/af18901660dd7501da0abdc3759f168f6ea0d08c/ai-generated/research/ERK12-FOUR-DIRTY-TERMINAL.md#the-actual-sixth-trace-and-seven-early-clean-clocks).
+The true square vanishes at 19 since \(u_{19}=0\), as do all of \(V\),
+so \(F_6=V+\mathbb Rg\) forces \(u^2\in V\). This leaves only the
+nonzero-pool, zero-debut, active-\(\bar b_{14}\) case with \(u^2\notin V\)
+in this single-dirty head.
+
+### Low ranks and the square test
+
+The real width floor forbids identical padded rows. Thus \(\theta\ne0\)
+and \(d_2=-\theta^2/2\). If \(f_3=3\), then \(F_3=F_4\) is invariant
+by \(CF_3\subset F_4\), impossible by the invariant-intermediate debit
+at \(n=4\). Independence of \(d^2\) and \(d\) would make either
+\(F_3=\langle d,d^2\rangle\) or \(F_4=F_3+\mathbb R d^2\) invariant;
+therefore \(d=d_2\) on the dirty support. Row 3 cannot be dirty or
+clean at zero without duplicating 2 or 1; it has \(\sigma=c_3\ne0\)
+and \(u_3=-\theta\sigma^2/4\ne0\). This gives
+\[
+ F_3=\langle d,u\rangle,\qquad F_4=\mathbb R d+uP_1(C),\qquad
+ U=\mathbb R d+uP_2(C),\qquad BU\subset K.
+\]
+Indeed neither of the low rooms can be invariant by the same debit;
+\(F_4\subset U\) because otherwise \(F_4+U=F_5\) is invariant, so the
+rank-four spread \(F_4+CF_4\) is \(U\). Cubic silence and invariance
+of \(K\) give the last inclusion. The cyclic rank-three quotient
+\(U/\mathbb R d\) means \(u\) is supported at exactly three distinct
+clocks: at \(\theta\), any nonzero local \(u\) is independent of \(d\)
+by row 2. The true \(du\in F_5\) is clock-local, hence in the
+maximal invariant \(U\); its second read shows \(du\in\mathbb R u_\theta\).
+In particular if \(du\ne0\) there is no nonzero \(u\) on a d-clean row
+at \(\theta\). Here d-clean means \(d_i=0\); core-clean means \(d_i=u_i=0\).
+
+If \(u^2=u_0+L(C)w\in V\) with \(u_0\in U\) and \(\deg L\le1\), then
+at a fixed clock on the early d-clean rows its amplitudes satisfy one
+monic quadratic: \(w=-p_{\rm phys}(c)\) there, and the local \(U\)-read
+on those rows is proportional to \(u\). If any \(Bw\) pool is nonzero,
+its seven paid moments through degree six force at least eight such
+labels; on at least five off the three \(u\)-labels the equation
+forces \(L\) to vanish by weighted pooling (\(BU\subset K\)). Thus in
+that case \(u^2\in U\), and each d-clean clock has at most one nonzero
+\(u\)-amplitude. This uses numerical pools, not individual raw weights.
+
+### Zero pools give the square in the spread
+
+Use the [seven global masses](ERK12-ZERO-DEBUT-PIVOTS.md#the-zero-pool-cutoff)
+when all \(Bw\) pools are zero. A scalar failure at \(t\) means that a
+partial fibre admits a row killing \(U_t\) and reading the constant as
+one, equivalently no \(U_t\) input fits one on those rows. Each global
+node other than \(a_*,1\) has an early failure through row 11: an early
+fit would read its nonzero mass, since there is no nonzero late
+retained weight there, contradicting \(BU\subset K\).
+Each score also fails early. Otherwise the ordinary zero pool forces
+an early fit to hold at the unique late retained score. At a scored
+repeat also apply the matched localized projected \(\rho\) from the
+same cutoff proof. The difference of localized constant and fit is
+clock-locally copied from \(K^\perp\); \(\rho\) kills the fit by
+\(U\subset E_6\), and kills the localized constant by its one-clock
+support and zero sum. On the two late reads the ordinary/\(\rho\)
+determinant is \(-\bar b_i A_0g_{14}\ne0\), so the fit holds there too.
+Reconstruction would then put the whole constant at that clock in
+\(U_t\), making the retained ordinary score zero by \(BU\subset K\).
+
+These seven failures exhaust the eleven-row scalar budget since
+\(E_5|_{1:11}=P_5(c)+U\) has rank ten and \(U\) has rank four there.
+They give \(g\notin V\): otherwise \(Jp_{\rm phys}-\ell p_{\rm phys}\)
+would have seven roots for an affine \(\ell\), although it has degree
+at most six and is not identically zero (differentiate at the simple
+roots of \(p_{\rm phys}\)). Write \(u^2=u_0+L(C)w+\alpha g\). On the
+four other proper global failures \(p_{\rm phys}=0\) but
+\(Jp_{\rm phys}\ne0\). For this last guard, on the monic distinct-root
+rank-20 algebra the values of \(\int_0^t X R_a(X)\,dX\) at
+\(a=2,9,22,35,42\) mod 43, with \(t\ne a\) increasing, are
+\[
+ (33,35,35,42),\ (15,37,42,17),\ (6,27,24,18),\ (2,9,6,5),\ (31,2,30,1).
+\]
+Their product is 36 modulo 43. A nonzero \(\alpha\) would therefore
+force nonzero \(u\)-reads on four clocks, contrary to its three labels.
+Thus \(u^2\in V\) at zero pools as well, without requiring \(u^2\in U\).
+
+### The same first-two ratio and marker
+
+The [literal first-six equations](erk12-fixed-suffix-clock-pool/README.md#the-first-two-nonzero-core-clean-clocks)
+are valid with the low ranks just earned. Through the fifth calculation
+they need only \(du\in\mathbb R u_\theta\): dirty 4 duplicates row 2;
+dirty 5 with zero \(u\) also duplicates 2, and its nonzero-\(u\) equations
+force \(\theta=c_4=2\sigma\), contrary to the d-clean \(u_4\ne0\) at
+that same clock. Thus \(c_4=c_5=2\sigma\), \(d_4=d_5=0\),
+\(u_4=-4u_3\), \(u_5\ne u_4\), and \(Au=(\sigma I-C)u\). The sixth
+dirty veto still uses just \(du\) and those two distinct amplitudes:
+zero \(u_6\) duplicates 2, while nonzero \(u_6\) would force the same
+forbidden \(\theta=2\sigma\). At a d-clean row 6 with clock \(2\sigma\)
+the [affine incoming formula](erk12-nineteen-nonneutral-four-three-first-six/README.md#3-a-pure-fifth-grade-accessory-and-the-sixth-row-advance)
+would give an old amplitude (identical row) or a third d-clean
+amplitude (impossible by the early quadratic). Thus row 6 has
+\(R=c_6/\sigma\notin\{0,1,2\}\) and \(u_6/u_3=R^2(2-R)\ne0\), by
+those same equations. With d-clean nonzero \(u\) at all three labels
+\(\sigma,2\sigma,R\sigma\), a nonzero \(du\) would add a fourth label.
+So \(du=0\).
+
+The first nonzero scalar failure is at 5: the two d-clean amplitudes
+at \(2\sigma\) cannot fit one; through 4 the dirty read and the first
+\(u\)-reads are independently matchable, even at a coincident clock.
+The read at 6 is matchable at its new \(u\)-clock. The second failure
+is at 7: \(E_4\) on 1–6 is onto by the four scalar clocks and the
+\(d,u\) contrasts, so any old \((c,d,u)\) profile would repeat an
+incoming row by \(E_5|_{1:11}=P_5(c)+U\). A dirty read or origin repeats;
+at \(2\sigma\) there are already both allowed d-clean amplitudes. At
+an old \(u\)-clock with only one d-clean amplitude, a new one forces
+failure; a first d-clean read at the previously only-dirty clock
+fails too. At a new clock there is no core to match. These arguments
+do not set \(u_5\) or \(u_7\) to zero.
+
+In the variable \(X=c/\sigma\), the two true inputs
+\(P_i(X)-P_i(\theta/\sigma)d/d_2+P_i(1)(X-2)u/u_3\) vanish through 6,
+where \(P_1=X(X-2)(X-1)(X-R)\) and \(P_2=X(X-2)[R-(R-1)X]\).
+The primitive for \(A/\sigma\) is from zero in this variable and the
+corrections are pure. Apply the two localized scalar detector rows
+supported through 5 and 7 to the advances, both of which vanish
+through 7. Their true grade-five defects are in \(U+\mathbb Rw\).
+The same identities \(JP_2(2)=-4/3\) and
+\(JP_2(2)JP_1(X)-JP_1(2)JP_2(X)=4X^2(X-2)^2(R-X)/15\) give
+\(c_7=R\sigma\), and after scaling by \(x=c_5=2\sigma\),
+\(p(r)=r^3(6r^2-15r+10)p(1)\), \(r=R/2\), with both model values
+nonzero. At zero pools the seven failures have only the two scores
+off the fixed model zeros, so these two clocks are the scores. The
+[published norm 13](ERK12-ZERO-DEBUT-PIVOTS.md#the-zero-pool-cutoff)
+contradicts their ratio in both orientations.
+
+If the pools are nonzero and \(u^2\in V\), the square is in \(U\) as
+above. Thus 5 and 7 are actually core-clean (their d-clean amplitudes
+differ from a previous nonzero amplitude on the same clock). All
+four invariant phases are disjoint literal indicators. The corrected
+\(P_1\) vanishes also at 7 and its model in the scale \(x\) is precisely
+a nonzero multiple of \(X(X-1)(X-r)(X-1/2)\). The corrected \(P_2\)
+has nonzero read at 7 and gives a seventh independent \(E_4\) prefix
+read, so row 8 cannot repeat a phase. It is the third nonzero
+core-clean clock. The early rank-ten \(E_5\) restriction again gives
+at least six distinct core-clean clocks including origin. This is
+exactly the required ratio, third density, and clean trace ingress
+for the common four-read locator, fifth fit and seventh-suffix
+model veto above. No extra scalar bank or replay is used.

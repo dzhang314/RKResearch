@@ -4905,3 +4905,144 @@ times the current \(Z\) read and allows an
 off-axis clock to equal the axis clock.
 No new replay or ordinary adjoint order
 hypothesis is required.
+
+### 15.20. The two-cubic remainder in the paired early inventory is impossible
+
+Keep the inventory of §15.18 and \(R_a^+=0\). By
+§15.19 it remains to treat two early cubic labels.
+They are the two unmarked proper labels, already
+denoted \(u,v\), since each mark is an early
+singleton with nonzero output tap and zero cubic
+pool. We use only word conditions in the following
+actual forward crop.
+
+Normalize the four proper blocks before \(i_b\)
+by the same causal constant-block test. The
+first-live taps on both unmarked cubic axes are
+zero, by the respective actual cubic pools.
+Consequently the two moments \(A f,A C f\) at \(a\)
+for any \(f\in F_4^+\) isolate the two early marked
+fourth reads and make both zero. The first two
+proper rows, physical 2 and 3, cannot be fourth-clean
+(the shorter scalar hull at the current proper
+clock has nonzero pinned integral). Thus they are
+the two cubic axes, which orders \(u,v\). Physical
+row 4 cannot be an unmarked repeat: its fourth-clean
+row would see only the three distinct clocks \(0,u,v\).
+Both marks must first appear by row 5 by the
+source-support result of §15.17. Hence row 4 is
+the early mark \(m\), row 5 the other early mark
+\(n\), and rows 6 and 7 are passive repeats at \(s,t\),
+where \(\{s,t\}=\{u,v\}\). Each of these facts is
+about physical chronology, not numerical order.
+
+**The two intermediate fourth reads are zero.**
+On the actual crop, the fourth space has sites
+only on the two early axes and any fourth-active
+intermediates. Advancing by the clock through
+degree six fills all of those axes: the fourth
+crop starts with rank at least two, has support
+on at most four distinct clocks, and its
+successive clock spans must grow until the full
+clock hull is reached. If a span stopped before
+then, invariance under the diagonal clock would
+already separate every supported clock.
+
+At the early passive marks \(m,n\), let \(K=A_*Cd\)
+and \(D_5=A_*C^4\mathbf1-C^5\mathbf1/5\), both
+actual fifth pures in the normalized crop. The
+row at \(m\) is the degree-three scalar cardinal
+row on \(0,u,v,m\); its zero \(Ad\) fixes
+\(d_v=-a_{m,u}d_u/a_{m,v}\) with \(d_u=u^3/6\).
+Thus \(K_m\ne0\). If the two reads of \(K,D_5\)
+at \(m,n\) were dependent, the row at \(n\) on
+its five physical inputs \(0,u,v,m,n\) would
+satisfy four scalar equations through degree
+three, the zero \(Ad\) equation, and the scalar
+degree-four equation with defect
+\(D_{5,n}=K_nD_{5,m}/K_m\). Their six-by-six
+augmented determinant is a unit in all 360
+ordered \(u,v,m,n\) roles, product 67300.
+So the two early marked reads of \(K,D_5\) are
+independent.
+
+If both intermediates were fourth-active, the
+four distinguished axes in \(F_6^+\) would leave
+at most one passive dimension, already contradicted
+by these two fifth reads. If exactly one
+intermediate were fourth-active, the passive
+sixth dimension would be at most two. The two
+independent passive fifth reads would fill it,
+making it clock-invariant. But it contains
+\(V=\Delta^+(Q)\) with nonzero reads at the four
+distinct early passive clocks \(m,n,u,v\):
+before \(a\) they are \(-JQ\) after seed
+normalization. A two-dimensional invariant
+space of a diagonal clock cannot see four
+distinct labels. Thus both intermediate rows
+are fourth-clean. This does not assert that
+their actual retap coefficients are zero.
+
+**A three-dimensional sixth space and an exact
+two-minor test.** Now the only distinguished
+axes in the crop are the early \(u,v\), both
+already in \(F_4^+\); the passive sixth read has
+dimension at most three. Let \(W\) be the passive
+span of \(K,D_5\), of dimension two. It cannot
+be clock-invariant. In addition to the
+independent reads at \(m,n\), the first repeat
+\(s\) has a nonzero read of \(K\) or \(D_5\).
+Otherwise its scalar degree-four row would
+have the nonzero cardinal tap from \(t\) (the
+other axis clock, not yet repeated), while its
+zero \(Ad\) and \(A Cd\) would kill the individual
+taps to both axes, a contradiction. Thus \(W\)
+sees at least three distinct labels. Consequently
+\(W+CW\) has dimension three, is the entire
+passive sixth space, and contains \(V\).
+In particular, on the four early passive sites
+in order \(m,n,s,t\), the five columns
+\[
+                  [\,K,\ D_5,\ CK,\ CD_5,\ V\,]
+\]
+have rank at most three.
+
+The actual row at \(n\) is fixed from its scalar
+moments through degree three and the zero \(Ad\)
+read. The row at \(s\) is affine in \(q=D_{5,s}\):
+on the six physical inputs \(0,u,v,m,n,s\)
+use the five scalar equations through degree
+four, with \(q\) as the degree-four correction,
+and one zero \(Ad\) equation to split the
+same-clock inputs. Both scalar systems have
+checked nonzero solving determinants. Thus
+\(K_s,D_{5,s}\) are affine in \(q\). At \(a\),
+both active cubic taps are zero, so
+\(AK=AD_5=0\) use only the actual pooled
+cardinal weights \(\beta\) on the four clean
+early slots (the origin and the current live
+read contribute zero). Since \(\beta_t\ne0\),
+these determine \(K_t,D_{5,t}\) affinely in
+\(q\).
+
+Each four-by-four minor of the five-column
+matrix is therefore of degree at most two,
+because only rows \(s,t\) depend on \(q\).
+The minors dropping \(K\) and dropping \(D_5\)
+must share the actual finite \(q\). Their padded
+quadratic Sylvester determinant is nonzero
+in all 1440 roles: the 720 ordered proper
+\(u,v,m,n,a,b\), and either repeat order.
+The scalar-pivot products (first at \(n\) in 720
+roles, then at \(s\) and \(\beta_t\) in 1440 roles)
+are \(4954,14058,18521\);
+the final determinant product is 28368 at
+100279. The quadratic coefficients are recovered
+exactly from \(q=0,1,-1\), justified by the
+structural degree bound. A leading-degree
+drop cannot hide an actual finite common root,
+and the same split finite-free lift applies.
+
+This exhausts the stated paired initial inventory
+by §§15.18–15.20. Other early repeats, a marked
+origin, and the four-late case remain open.

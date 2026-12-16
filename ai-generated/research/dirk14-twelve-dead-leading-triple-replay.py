@@ -1173,3 +1173,96 @@ def forward_cubic_pool_guards():
     print("R=0 forward pool: arbitrary active chronology gates:",T,P)
 
 forward_cubic_pool_guards()
+
+# R=0, the remaining two-cubic forward zero-pool layout.
+def forward_two_cubic_guards():
+    def moments(xs,k):
+        return [[pow(x,j,p) for x in xs] for j in range(k)]
+
+    def integrals(x,k):
+        return [pow(x,j+1,p)*I(j+1)%p for j in range(k)]
+
+    def scalar_row(xs,x):
+        return [at(J(f),x) for f in card(xs)]
+
+    def nth_defect(row,xs,x,j):
+        return (dot(row,[pow(y,j,p) for y in xs])-pow(x,j+1,p)*I(j+1))%p
+
+    def early_m(u,v,m):
+        X=[0,u,v,m]
+        A=scalar_row(X,m)
+        du=pow(u,3,p)*I(6)%p
+        dv=-A[1]*du*I(A[2])%p
+        assert dv
+        d=[0,du,dv,0,0]
+        cd=[0,u*du%p,v*dv%p,0,0]
+        return d,cd,dot(A,cd),nth_defect(A,X,m,4)
+
+    first_count=0
+    first_product=1
+    for u,v,m,n in permutations(proper,4):
+        d,cd,Km,Dm=early_m(u,v,m)
+        lam=Dm*I(Km)%p
+        X=[0,u,v,m,n]
+        T=[r+[b] for r,b in zip(moments(X,4),integrals(n,4))]
+        T.append([*d,0])
+        T.append([(pow(x,4,p)-lam*c)%p for x,c in zip(X,cd)]
+                 +[pow(n,5,p)*I(5)%p])
+        z=det(T)
+        assert z,(u,v,m,n)
+        first_count+=1
+        first_product=first_product*z%p
+    assert (first_count,first_product)==(360,67300)
+    print("R=0 two forward cubes: early mark passive rank one:",first_count,first_product)
+
+    def quad(z0,z1,zm):
+        return [z0,(z1-zm)*I(2)%p,((z1+zm)*I(2)-z0)%p]
+
+    counts=0
+    pivots=[1,1,1]
+    result=1
+    for u,v,m,n,a,b in permutations(proper):
+        d,cd,Km,Dm=early_m(u,v,m)
+        X=[0,u,v,m,n]
+        MN=moments(X,4)+[d]
+        dn=det(MN)
+        assert dn,(u,v,m,n)
+        pivots[0]=pivots[0]*dn%p
+        rown=crossing_response(MN,integrals(n,4)+[0])
+        Kn=dot(rown,cd)
+        Dn=nth_defect(rown,X,n,4)
+        JQ=J(hull(X))
+        beta=dict(zip(X+[a],scalar_row(X+[a],a)))
+        for s,t in ((u,v),(v,u)):
+            S=[*X,s]
+            MS=moments(S,5)+[d+[0]]
+            ds=det(MS)
+            assert ds and beta[t],(u,v,m,n,a,b,s,t)
+            rs0=crossing_response(MS,integrals(s,5)+[0])
+            rs1=crossing_response(MS,[0,0,0,0,1,0])
+            ks0,ks1=dot(rs0,cd),dot(rs1,cd)
+            passive=[m,n,s,t]
+            V=[-at(JQ,x)%p for x in passive]
+
+            def minors(q):
+                Ks=(ks0+ks1*q)%p
+                Kt=-(beta[m]*Km+beta[n]*Kn+beta[s]*Ks)*I(beta[t])%p
+                Dt=-(beta[m]*Dm+beta[n]*Dn+beta[s]*q)*I(beta[t])%p
+                K=[Km,Kn,Ks,Kt]
+                D=[Dm,Dn,q,Dt]
+                bank=[[k,d,x*k,x*d,vv] for x,k,d,vv in zip(passive,K,D,V)]
+                return det([row[1:] for row in bank]),det([[row[0],*row[2:]] for row in bank])
+
+            f,g=[quad(*vals) for vals in zip(minors(0),minors(1),minors(-1))]
+            af,bf,cf=f
+            ag,bg,cg=g
+            qres=det([[af,bf,cf,0],[0,af,bf,cf],[ag,bg,cg,0],[0,ag,bg,cg]])
+            assert qres,(u,v,m,n,a,b,s)
+            counts+=1
+            result=result*qres%p
+            for i,z in enumerate((ds,beta[t]),1):
+                pivots[i]=pivots[i]*z%p
+    assert counts==1440 and pivots==[4954,14058,18521] and result==28368
+    print("R=0 two forward cubes: early passive rank two:",counts,pivots,result)
+
+forward_two_cubic_guards()

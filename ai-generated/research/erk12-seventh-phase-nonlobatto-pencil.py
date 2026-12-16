@@ -82,3 +82,51 @@ def repeated():
 
 critical()
 repeated()
+
+
+# Symmetric constant-multiplier paired pencil: measured fifth read.
+def symmetric_paired_fifth():
+    import sympy as s
+
+    t, u, v, w = s.symbols("t u v w")
+    A = t**3 + u*t**2 + v*t + w
+    B = -A.subs(t, -t)
+    Q = s.expand((t+1)*A)
+    T = (t+1)*(33*t**5-30*t**3+5*t)
+    qprime = s.diff(Q, t)
+
+    def read_poly(P):
+        r = s.Poly(s.rem(P,Q,t), t)
+        return s.Matrix([r.nth(j) for j in range(4)])
+
+    M = s.Matrix.hstack(*[read_poly(t**j*qprime) for j in range(4)])
+    target = read_poly(s.diff(T,t))
+    N = []
+    for j in range(4):
+        C = M.copy()
+        C[:,j] = target
+        N.append(C.det(method="domain-ge"))
+
+    # The two independent symmetric coefficient equations.
+    v0 = (u*u-21*w*w-s.Rational(10,11))/2
+    S = 1452*(v0*v0-2*u*w-s.Rational(5,33)-14*w*w)
+    S = s.Poly(s.expand(S),u,w,domain=s.ZZ).as_expr()
+    N = [s.rem(s.expand(Nj.subs(v,v0)),S,u) for Nj in N]
+
+    def primitive(P):
+        return s.Poly(P,u,w).clear_denoms()[1].primitive()[1].as_expr()
+
+    # An actual selected cubic has w!=0: the full even hull has simple roots.
+    N3 = primitive(s.Poly(N[3],u,w).exquo(s.Poly(w,u,w,domain=s.QQ)).as_expr())
+    J = s.Poly(sum(N[j]*t**j for j in range(3)),t,u,w).clear_denoms()[1].as_expr()
+    R = s.resultant(B.subs(v,v0),J,t)
+    R = primitive(s.rem(R,S,u))
+
+    common1 = s.Poly(s.resultant(S,N3,u),w).primitive()[1]
+    common2 = s.Poly(s.resultant(S,R,u),w).primitive()[1]
+    assert (common1.degree(),common2.degree()) == (16,68)
+    assert common1.gcd(common2).is_one
+    print("symmetric paired fifth gate: exact projection degrees 16, 68; gcd 1")
+
+
+symmetric_paired_fifth()

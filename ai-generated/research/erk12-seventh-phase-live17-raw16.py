@@ -161,3 +161,76 @@ kf=s.Poly(K.as_expr().subs(y,f),f,a)
 den=(qa*kf-qf*ka).exquo(fx-ax)
 num=(ax*qa*kf-fx*qf*ka).exquo(fx-ax)
 check_single("living11 indicator",num,den,ka*kf,[(28,20),(68,50)],(308,48,167,760))
+
+
+# Optional complementary good-place check, sharing K, G and m2,...,m6.
+def check_live16_both():
+    # S=a+rW with r=-C/(af A); h=1-ar.  Eliminate W from the
+    # two elementary-symmetric equations, not from any chronology.
+    b=af*A; rn=-C; hn=b-ax*rn
+    dn=-k3-ax*k4
+    q2=b*k4*hn
+    q1=b*b*(ax*dn-k2)-rn*rn*k0-b*rn*k1
+    q0=b*hn*k0
+    t3=-rn*k4; t2=b*dn; t1=rn*k0+b*k1; t0=ax*b*k0
+    ell=t3*(q1*q1-q2*q0)-t2*q1*q2+t1*q2*q2
+    em=t3*q1*q0-t2*q2*q0+t0*q2*q2
+
+    E=q2*em*em-q1*ell*em+q0*ell*ell
+    E0=E.exquo(q2**2*ax**2*fx**2*k4*A**2*k0).primitive()[1]
+    assert (E0.degree(a),E0.degree(f))==(36,30)
+    norm=s.Poly(s.resultant(G.as_expr(),E0.as_expr(),f),a)
+    assert norm.degree()==384 and min(i for (i,),_ in norm.terms())==108
+    R=norm.exquo(s.Poly(a**108,a)).primitive()[1]
+    assert R.degree()==276
+    possible=set(range(277))
+    for prime,want in [(19,[7,36,233]),(29,[17,259])]:
+        Rp=s.Poly(R,a,modulus=prime)
+        assert Rp.degree()==276
+        degrees=sorted(q.degree() for q,i in Rp.factor_list()[1] for _ in range(i))
+        assert degrees==want
+        sums={0}
+        for d in degrees:
+            sums|={j+d for j in sums}
+        possible&=sums
+    assert possible=={0,276}
+
+    p=79
+    A0,F0=34,51
+    Rp=s.Poly(R,a,modulus=p)
+    assert Rp.degree()==276 and Rp.eval(A0)%p==0 and Rp.diff().eval(A0)%p
+    Gp=s.Poly(G.as_expr().subs(a,A0),f,modulus=p)
+    Ep=s.Poly(E0.as_expr().subs(a,A0),f,modulus=p)
+    assert Gp.degree()==6 and Gp.LC()%p==30 and s.gcd(Gp,Ep)==s.Poly(f-F0,f,modulus=p)
+    Kp=s.Poly(K.as_expr().subs({a:A0,f:F0}),y,modulus=p)
+    xs=[7,8,49,68]
+    assert Kp.degree()==4 and Kp.LC()%p==40 and Kp.monic()==s.Poly(s.prod(y-x for x in xs),y,modulus=p)
+    assert len({A0,F0,*xs,0,1})==8
+
+    # Projective cofactor scalar, not algebraicity of the true head scale.
+    gram=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4)))
+    bank=gram.inv()*s.Matrix([m2,m3,m4,m5,m6])
+    P=s.Poly((1-y)*sum(c*y**i for i,c in enumerate(bank)),y,f,a).primitive()[1]
+    assert all(c.is_Integer for c in P.coeffs())
+    Pp=s.Poly(P.as_expr().subs({a:A0,f:F0}),y,modulus=p)
+    clock=[A0,*xs]
+    reads={x:int(Pp.eval(x))%p for x in clock}
+    assert [reads[x] for x in clock]==[64,71,2,58,39]
+    product=1
+    for x in clock:
+        for z in clock:
+            if x!=z:
+                X,Y=1-x,1-z
+                d=(reads[z]*X**5-reads[x]*Y**3*(6*Y**2-15*X*Y+10*X**2))%p
+                assert d
+                product=product*d%p
+    assert product==63
+    print("live16/live17 both 13/14 live:",R.degree(),p,A0,F0,xs,
+          "leading G,K and calibration product",Gp.LC()%p,Kp.LC()%p,product)
+
+
+if __name__ == '__main__':
+    import sys
+
+    if '--live16-both' in sys.argv:
+        check_live16_both()

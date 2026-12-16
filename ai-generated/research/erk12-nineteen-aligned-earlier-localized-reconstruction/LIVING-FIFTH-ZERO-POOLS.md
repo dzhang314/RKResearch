@@ -825,4 +825,86 @@ quadrature on those labels and the endpoints would force
 the extra ordinary pool to vanish, by comparison with
 canonical Lobatto. But paired nonzero weights and unequal
 heads with \(b_iw_i+b_jw_j=0\) forbid this. This living-origin,
-endpoint-free pencil remains open.
+endpoint-free pencil remains open in general.
+
+### A fifth-read exclusion for symmetric endpoint weights
+
+Keep the remaining chart just described. Suppose the first four
+post-origin retained clocks repeat the third, the literal endpoint
+weights are equal, and the first three distinct clocks take one
+member from each of the three numerical reflection pairs proved
+below. This subcase is impossible. The other endpoint weights
+and first-four arrangements are not excluded here.
+
+Write \(a_1,a_2,a_3\) for those first distinct physical clocks and
+\(Q_4=X\prod_{j=1}^3(X-a_j)\), \(G=JQ_4\), \(H=J(XQ_4)\).
+Both inputs \(Q_4(c),CQ_4(c)\) vanish through the fourth read.
+Their strict advances are zero through the actual fifth, so the
+true projected sixth pures \(G(c)-\mathcal BQ_4(c)\) and
+\(H(c)-\mathcal B C Q_4(c)\) read exactly \(G,H\) there. The inputs
+are grade at most five, and insertion errors in the pure \(U\)
+advance into \(F_6\). No seventh rank is needed.
+
+The exact sixth pure basis is \(w,Cw,\tau\): the head contrasts
+are independent and \(\tau\ne0\) is contrast-free. Write the two
+pures in that basis as \(wL_G(C)+C_G\tau,\ wL_H(C)+C_H\tau\),
+where \(L_G,L_H\) are affine. The unequal heads at the repeated
+\(a_3\) force \(L_G=A_G(X-a_3)\) and \(L_H=A_H(X-a_3)\).
+The two slopes cannot both vanish. Otherwise \(G,H\) would read
+as multiples of \(T\) on the first three clocks. \(G\) cannot
+vanish at all three, since \(G'=Q_4\) would make them and zero
+double roots of the degree-five \(G\). A nontrivial combination
+of \(G,H\) would then have the same four double roots, impossible
+in degree six. Hence the fifth is fresh: repeating either of the
+other two earlier clocks would force both slopes to vanish,
+and the pair at \(a_3\) is exhausted.
+
+Put \(C_*=A_H C_G-A_G C_H\) and \(E=A_HG-A_GH-C_*T\).
+Its first three reads and its constant term are zero; the actual
+fresh fifth also makes it zero. Thus \(E/Q_4\) is a quadratic or
+lower with the fifth clock as a root. \(E\ne0\): a polynomial
+identity would give \(C_*=0\) by the derivative at zero, then
+contradict the independence of \(G'=Q_4,H'=XQ_4\). Also
+\(C_*\ne0\), since otherwise \(E'\) would vanish at the four
+roots of \(Q_4\), again four double roots in degree at most six.
+At each such root the quotient reads \(-C_*T'(i)/Q_4'(i)\).
+The derivatives \(Q_4'(i)\) are products of differences of
+distinct clocks. Thus the true fifth condition is a common
+root of the remaining pencil and the quadratic interpolant of
+these derivative ratios, up to a nonzero scale.
+
+For equal actual weights \(b_1=b_{19}=b\), the terminal reads
+on the contrast-free line give \(\xi=-42b\tau\), since
+\(1-42b\ne0\). Hence in centered units \(t=2X-1\) the hull
+is proportional to \(L_6+\lambda tD_5\), with
+\(\lambda=42b/(1-42b)\). It is even with six simple roots;
+none is zero in centered units. The stated choice of first
+three means the selected monic cubic \(A=t^3+ut^2+vt+w_0\)
+has remaining cubic \(B=-A(-t)\), and \(w_0\ne0\).
+Comparing the two middle even coefficients of
+\[
+ AB=(t^3+vt)^2-(ut^2+w_0)^2
+\]
+with the centered pencil gives
+\(v=(u^2-21w_0^2-10/11)/2\) and
+\(v^2-2uw_0=5/33+14w_0^2\).
+
+In centered units put \(Q=(t+1)A\) and
+\(\widetilde T=(t+1)(33t^5-30t^3+5t)\).
+These are the physical \(Q_4,T\) after the affine substitution
+and multiplication by 16; the derivative ratio is unchanged.
+The paid quadratic \(J_2\) satisfies
+\(J_2Q'\equiv\widetilde T'\pmod Q\) after rescaling and
+\(\operatorname{Res}_t(B,J_2)=0\). Since \(Q\) is simple,
+multiplication by \(Q'\) modulo \(Q\) is invertible. Its cubic
+Cramer numerator must vanish, and the other three give the
+quadratic up to a common nonzero scale. The
+[same exact pencil replay](../erk12-seventh-phase-nonlobatto-pencil.py)
+substitutes \(v\), reduces by the second symmetric equation,
+and removes only \(w_0\ne0\) from the cubic condition.
+The latter condition and the fifth resultant, eliminated
+against the symmetric equation in \(u\), give exact primitive
+polynomials in \(w_0\) of degrees 16 and 68 with gcd one.
+No leading coefficient of the interpolant is divided, so
+linear and constant cases are included. There is no common
+finite root, even at an intermediate degree drop.

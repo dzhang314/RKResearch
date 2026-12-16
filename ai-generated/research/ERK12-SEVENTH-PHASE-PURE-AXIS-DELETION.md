@@ -784,5 +784,141 @@ modular reductions, so no common real zero survives.
 No specialized degree drop is thrown out.
 
 Thus in the measured repeat, stage 17 lives and physical
-16 must also live. The proof leaves that live-16 phase
-and the unrestricted ERK12 interval open.
+16 must also live. The following further cut concerns the remaining
+live-16 phase; the unrestricted ERK12 interval is unchanged.
+
+
+## In the guarded repeat at least one of 13 and 14 is raw
+
+Retain the measured all-six prefix and common actual tap.
+By the preceding cuts, 16 and 17 live. Suppose 13 and 14
+also live. Then the six proper living labels are exactly
+\(a,f,v_*,w_*,u,t\); the affine endpoint pencil and \(K_{af}\)
+are the same exact frame as above, with its quartic roots
+\(v_*,w_*,u,t\). Neither living 11/12 placement is assumed.
+For the arithmetic below abbreviate \(v_*,w_*\) to \(v,w\).
+Use the true common equations \(G=0\) and
+\(v+w=a+(I/F)vw\). Here \(F\ne0\) and
+\(1-aI/F=(a-v)(a-w)/(vw)\ne0\); the definite \(A_*\) is
+nonzero since \(a\ne0\). The calculations are in the existing
+[exact replay](erk12-seventh-phase-live17-raw16.py) with
+\(\texttt{--live16-both}\), leaving its default raw16 mode unchanged.
+
+Let \(W_*=vw,\ b_0=af A_*,\ r_n=-C_*,\ h_n=b_0-a r_n\).
+These are auxiliary scalars, not original weights. Thus
+\(r=I/F=r_n/b_0\), and \(b_0h_n\ne0\).
+Set \(c_j=(-1)^j k_{4-j}/k_4\), \(1\le j\le4\), and
+\(D_0=-k_3-ak_4\). The other pair sum is \(c_1-a-rW_*\)
+and other product \(c_4/W_*\). The second and third Vieta
+equations give a quadratic and a cubic in \(W_*\):
+\[
+ \begin{array}{lll}
+ q_2=b_0k_4h_n,&
+ q_1=b_0^2(aD_0-k_2)-r_n^2k_0-b_0r_nk_1,&
+ q_0=b_0h_nk_0,\\
+ t_3=-r_nk_4,&t_2=b_0D_0,&t_1=r_nk_0+b_0k_1,\quad
+ t_0=ab_0k_0 .
+ \end{array}
+\]
+Indeed the cubic before clearing is
+\(-rW_*^3+(c_1-a)W_*^2+(r c_4-c_3)W_*+a c_4=0\);
+subtract \(r\) times this cubic from the cleared second
+Vieta equation to get the displayed quadratic (first in
+rational coefficients, then clear denominators). Define
+\[
+ L=t_3(q_1^2-q_2q_0)-t_2q_1q_2+t_1q_2^2,\qquad
+ M=t_3q_1q_0-t_2q_2q_0+t_0q_2^2 .
+\]
+The nondivided cubic pseudo-remainder is \(LW_*+M=0\),
+so \(E=q_2M^2-q_1LM+q_0L^2=0\), with no division by \(L\).
+The replay divides \(E\) exactly by
+\(q_2^2 a^2 f^2 k_4 A_*^2 k_0\) before taking its primitive part
+\(E_0\); each removed factor is a true nonzero number.
+Write \(G_0=\operatorname{prim}(G/f)\) (integral before
+normalization). Thus \(G_0,E_0\) have an actual common
+finite \(f\)-root and their integer \(f\)-resultant vanishes.
+The replay computes its exact degree 384 and exact
+\(a\)-valuation 108; remove this factor since \(a\ne0\).
+The residual primitive polynomial \(R(a)\) has degree 276.
+
+### A good place checks the actual first-two calibration
+
+\(R\) is irreducible over the rationals by exact modular
+factor degrees: it retains degree at primes 19 and 29,
+with respective factor degrees \((7,36,233)\) and
+\((17,259)\), counting multiplicities. The two subset-sum
+sets intersect only in 0 and 276. A proper primitive
+rational factor would retain its degree at both primes,
+contradiction. The replay uses finite-field factorization,
+not numerical factorization.
+
+Modulo 79 the polynomial \(R\) retains its degree and
+has the simple root \(a=34\). Because \(R\) is irreducible,
+use the place of the actual \(a\)-field that sends \(a\)
+to the integral lift of 34 (Hensel at the simple root),
+and extend it to the field of \(f\) and the clock roots.
+This extension is legitimate: \(G_0(a,f)\) is nonzero in
+\(f\), its leading \(f\)-coefficient a unit at this place,
+so \(f\) is algebraic and integral there. Both \(G_0\)
+and the already exactly divided integer polynomial \(E_0\)
+reduce to polynomials whose monic gcd is \(f-51\).
+Thus \(f\) reduces to 51. The quartic \(K_{af}\) now has
+unit leading coefficient and splits simply at
+\(7,8,49,68\), so all four actual roots are integral and
+reduce distinctly to this list. The exact divisions
+forming \(E_0,R\) happened in characteristic zero, not
+in the residue field. The replay checks the leading
+coefficients and reductions explicitly (the leading residues of
+\(G_0\) in \(f\) and \(K_{af}\) in \(y\) are 30 and 40).
+
+The early labels are actual, not fitted endpoint nodes.
+For each of the six proper living labels \(y\), take its true
+\(E_6\) clock indicator and clear the four \(U\) pivots by its
+clock-local interpolant. Its living \(\beta\)-read is unchanged.
+The true \(U_A A\) test on this column is the nonzero
+\(\beta_i M(y)\), supported through 11. As in the
+[paid all-label cut](#six-required-prefix-labels-from-one-paid-moment),
+the cleared pivots and clock locality force a seeded retained
+read at that label. There are exactly six positions \(5,7,8,9,10,11\),
+so all six proper living labels occur there, with \(f\) sixth.
+
+It remains to use the actual first-two head ratio. The true \(r_0\)
+has zero reads on the first five retained seeded rows
+and nonzero coefficient of the fifth head: without that
+coefficient its original degree-five model would vanish
+on those five distinct proper labels and at the origin.
+In the chronological comparison a scalar polynomial
+reads as seed times that polynomial, and the \(U\) part
+projects to zero. Therefore at the first two retained
+labels \(y_A,y_B\) the calibrated head ratio is exactly
+\(P(y_B)/P(y_A)\), with both nonzero. The true four-core
+calibration (first retained physical 5,7) gives
+\(P(y_B)=\varrho^3(6\varrho^2-15\varrho+10)P(y_A)\) with
+\(\varrho=(1-y_B)/(1-y_A)\). The early labels are distinct among
+\(a,v,w,u,t\), since \(f\) is sixth in the actual seeded
+prefix. This uses only the common true comparison
+through grade six.
+
+Use the integer primitive scaling of the cofactor
+polynomial \(P(y)=(1-y)R_4(y)\), reconstructed by the Gram
+matrix \(1/((i+j+3)(i+j+4))\) from \(m_2,\ldots,m_6\).
+The real projective scale cancels before taking the
+residue, so no unknown tableau coefficient is claimed
+algebraic. Cross multiply the necessary calibration
+with \(X=1-y_A,\ Y=1-y_B\):
+\[
+        P(y_B)X^5-P(y_A)Y^3(6Y^2-15XY+10X^2)=0 .
+\]
+The integer cofactor polynomial reduces at
+\((a,f)=(34,51)\) to readings \(64,71,2,58,39\) on the
+ordered list \(34,7,8,49,68\).
+None of the twenty ordered distinct pairs has a zero
+cross-multiplied read; their product is 63 modulo 79. This
+contradicts the true first two head readings at the chosen place. All five labels
+also stay distinct from one; no illegal division occurs
+in the test.
+
+Thus in the measured live16/live17 repeat exactly one of
+13 and 14 must be raw: both raw are excluded by the paid
+Hermite support guard, and both living by this test. The
+one-raw phase and the unrestricted interval remain open.

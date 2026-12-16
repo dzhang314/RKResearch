@@ -665,3 +665,76 @@ if '--physical-nine-donor' in __import__('sys').argv[1:]:
     assert roles==180 and fixed==41083
     assert counts==[10800]*4 and leads==[45844,45844,45844,76165]
     print('two unchanged late donor clocks:',p,roles,fixed,counts,leads)
+
+
+# Additional optional branch; every historical line above is unchanged.
+if '--physical-nine-late-commutator' in __import__('sys').argv[1:]:
+    for p, roots, expected in (
+        (1237, [184,435,507,731,803,1054], [635,587,174,26]),
+        (100279, [26138,39768,49844,50436,60512,74142],
+         [91946,43716,71902,73157]),
+    ):
+        inv, hull, ev, card, J, _, _, _ = helpers(p, roots)
+        B = [0, *roots]
+        dp = {x: prod(x-z for z in roots if z != x) % p for x in roots}
+        cards = {x: card(B, x) for x in roots}
+
+        def add(f, g, sign=1):
+            s = [0] * max(len(f), len(g))
+            for i, z in enumerate(f): s[i] += z
+            for i, z in enumerate(g): s[i] += sign*z
+            return [z % p for z in s]
+
+        def mul(f, g):
+            s = [0] * (len(f)+len(g)-1)
+            for i, z in enumerate(f):
+                for j, w in enumerate(g): s[i+j] += z*w
+            return [z % p for z in s]
+
+        def rem2(f, h):
+            f = f + [0] * max(0, 2-len(f))
+            ilc = inv(h[2])
+            for i in range(len(f)-1, 1, -1):
+                t = f[i]*ilc % p
+                f[i-2] = (f[i-2]-t*h[0]) % p
+                f[i-1] = (f[i-1]-t*h[1]) % p
+            return f[:2]
+
+        counts, receipts = [0, 0], [1]*4
+        for a in roots:
+            D = [x for x in roots if x != a]
+            w = {x: J(cards[x],a) for x in roots}
+            assert all(w.values())
+            d = {x: inv(w[x]*dp[x]) for x in D}
+            # p_j carries two coefficient columns, for m_0 and m_1.
+            pol = [[[sum(cards[x][i]*(x-a)*pow(x,j+k,p)*d[x]
+                         for x in D) % p for i in range(7)]
+                    for k in range(2)] for j in range(2)]
+            F = [[v[6] for v in row] for row in pol]
+            assert F[1] == [sum((x-a)*pow(x,k,p)*d[x]*inv(dp[x])
+                                for x in D) % p for k in range(2)]
+            K = {x: [[J(v,x) for v in row] for row in pol] for x in D}
+            G = [[0], [0]]
+            for x in D:
+                factor = [1]
+                for z in D:
+                    if z != x: factor = mul(factor,[1,z])
+                for j in range(2):
+                    G[j] = add(G[j],mul(factor,[w[x]*z%p for z in K[x][j]]))
+            R = add(mul(F[1],G[0]),mul(F[0],G[1]),-1)
+            sigma_infty = F[1][1]
+            sigma_at = ev(R,-F[1][0]*inv(sigma_infty)%p)
+            assert sigma_infty and sigma_at, (p,a)
+            counts[0] += 1
+            receipts[0] = receipts[0]*sigma_infty % p
+            receipts[1] = receipts[1]*sigma_at % p
+            for y in D:
+                H = add(mul(F[1],K[y][0]),mul(F[0],K[y][1]),-1)
+                u,v = rem2(R,H)
+                norm = (u*u*H[2]-u*v*H[1]+v*v*H[0]) % p
+                assert H[2] and norm, (p,a,y,H)
+                counts[1] += 1
+                receipts[2] = receipts[2]*H[2] % p
+                receipts[3] = receipts[3]*norm % p
+        assert counts == [6,30] and receipts == expected, (p,counts,receipts)
+        print("six-proper nine late commutator", p, counts, receipts)

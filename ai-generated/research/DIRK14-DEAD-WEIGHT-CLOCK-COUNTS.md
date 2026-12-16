@@ -10155,7 +10155,8 @@ that local bank (§18.2), but do not extend: the true
 later sixth/seventh shapes and two silent receivers
 exclude it (§18.4). At physical nine the current clock needs an earlier
 copy and the actual adjoint defect has zero scalar pools (§18.5).
-Physical nine itself and unrestricted width twenty remain open.
+Its actual diagonal must be zero (§18.8). The zero-diagonal branch
+of physical nine and unrestricted width twenty remain open.
 
 ### 18.1. The actual current-clock repeat
 
@@ -11046,3 +11047,170 @@ The [shared replay](dirk14-six-proper-current-repeat-replay.py) mode
 `--physical-nine-donor` uses the same actual cyclic row solver and
 retains the prior checks. All proper-root, denominator and
 leading guards use the ordinary split finite-free lift.
+
+### 18.8. A late commutator excludes the nonzero diagonal
+
+**Scope.** This is the real ordinary order-14 DIRK at width twenty,
+with twelve zero output weights, live literal origin, and exactly
+the six proper Lobatto dead-clock labels, as in tracked §18. The
+first proper live row is physical nine at \(a\). Its actual
+diagonal is assumed **nonzero**. This excludes that branch only;
+it does not exclude physical nine with zero diagonal.
+
+Find a genuine fifth supported strictly after
+physical nine. Its commutator has grade seven and must vanish:
+the whole seventh pure space is already detected on the early
+prefix. The first actual cubic contrast after that prefix then
+gives a scalar quadratic test, independent of the placement of
+the next live row.
+
+**A late fifth and its sixth primitive.**
+
+Use the true forward \(A,C\), the scalar polynomial model on
+\(E_j\), and the pure \(F_j\), with \(Jp(X)=\int_0^X p(t)\,dt\).
+Let \(S\) be the six proper nodes, \(D=S\setminus\{a\}\),
+\(P(X)=\prod_{x\in S}(X-x)\), and \(B=\{0\}\cup S\).
+Let \(\omega_x(a)=JL_x^B(a)\), the pooled true scalar tap at
+physical nine. By the independently audited §18.5–6, the early
+\(a\)-fibre has two old nonzero unequal cubic reads and the
+zero cubic at its live row nine. Every \(x\in D\) occurs
+once in the strict prefix, with nonzero cubic
+\[
+ d_x=\frac{M(x)}{\omega_x(a)P'(x)}
+\]
+for the same affine \(M(X)=m_0+m_1X\), nonzero at every proper
+node. All uses of \(d^2\) below mean the true rooted square,
+with no change of coordinates.
+
+The five true sixth directions \(d\mathcal P_3(C),d^2\)
+are independent on the early prefix: compare the two divided
+nonzero \(a\)-reads in any relation to kill the square coefficient,
+then use the six distinct proper labels. Thus they form the
+whole true \(F_6\) by tightness.
+
+For \(j=0,1\), let \(q_j=(X-a)X^j\), and let \(p_j\) be the
+degree-at-most-six interpolant on \(B\) with zero reads at
+\(0,a\) and reads \(q_j(x)d_x\) at \(x\in D\). Put
+\[
+ F_j^*=[X^6]p_j,\qquad p=F_1^*p_0-F_0^*p_1,\qquad
+ q=F_1^*q_0-F_0^*q_1 .
+\]
+In particular \(F_1^*=\sum_{x\in D}(x-a)d_x/P'(x)\).
+The actual \(V=p(C)\mathbf 1-q(C)d\) is in \(E_5\):
+\(\deg p\le5,\ \deg q\le2\). It vanishes on **every** physical
+row through nine, including the entire \(a\)-fibre because
+\(p(a)=q(a)=0\).
+
+By causality \(AV\) also vanishes through nine. It is a genuine
+\(E_6\) column with scalar model \(Jp\). In the actual sixth
+basis write \(AV=(Jp)(C)\mathbf1+d\,r(C)+\eta d^2\)
+with \(r\in\mathcal P_3\). At row nine, \(d=0\) gives \(Jp(a)=0\).
+The two old nonzero unequal \(a\)-reads then give
+\(r(a)=\eta=0\) after division by their guarded cubes.
+On \(D\), \(r(x)=-Jp(x)/d_x\). The top divided difference of
+a cubic on the six proper nodes gives
+\[
+                \sum_{x\in D}\frac{Jp(x)}{d_x P'(x)}=0.       \tag{1}
+\]
+This is a true compensated sixth primitive, not a set of
+unpaid degree-seven scalar quadrature conditions.
+
+Define the homogeneous polynomials
+\[
+ G_j=\sum_{x\in D}\omega_x(a)Jp_j(x)
+                       \prod_{z\in D\setminus\{x\}}M(z),
+ \qquad R=F_1^*G_0-F_0^*G_1 .
+\]
+Then (1) says \(R(m_0,m_1)=0\). Each \(p_j\) is linear in
+\(m_0,m_1\), so \(G_j\) has degree five and \(R\) degree six.
+The small split-place check below shows \(R\) has no common
+projective root with \(F_1^*\) in any of the six \(a\)-roles.
+In particular, \(F_1^*\ne0\). The polynomial \(q\) is then nonzero
+at at least four of the five labels in \(D\). Their old cubes
+are nonzero, so \(V\) is nonzero at their live rows, where the
+actual cubic vanishes.
+
+**Grade-seven injection and the first later contrast.**
+
+The seven paid true directions \(d\mathcal P_4(C),d^2\mathcal
+P_1(C)\) are now independent already through row nine. Indeed
+a vanishing combination with coefficients \(u_4(X),v_1(X)\)
+first gives \(u_4(a)=v_1(a)=0\) at the two old \(a\)-cubes.
+Write \(v_1(X)=\mu(X-a)\). On \(D\) the divided reads are
+\(u_4(x)=-\mu(x-a)d_x\). Taking the top cofactor on the
+six proper labels gives \(\mu F_1^*=0\), so \(\mu=0\), and
+then \(u_4\) vanishes at all six labels. Tight \(f_7=7\)
+makes the early prefix injective on the whole true \(F_7\).
+
+The true lower triangular commutator
+\[
+                 L=CA-AC-A^2
+\]
+takes \(E_5\) into \(F_7\), by the two word advances and
+\([X,J]=J^2\) on scalar polynomials. Since \(V\) is zero
+through nine, the same is true of \(LV\), and the just-proved
+injectivity gives \(LV=0\) globally.
+
+There is a first actual row \(s>9\), before the terminal,
+with clock \(y\in D\) and \(d_s\ne d_y\). In fact the **next
+proper live** has such a clock, distinct from \(a\), with
+zero actual cubic and nonzero old cube. At every earlier
+physical row, either the old cube at its \(D\)-label still
+matches, or the clock is \(a\) or the literal zero. The latter
+two clocks have zero \(p,q\) reads; there are no other
+available clocks before \(s\). Thus \(V\) vanishes in the
+whole strict past of \(s\), including any later copies at
+\(a\). If \(V_s=0\), then \((AV)_s=0\) by causality. If
+\(V_s\ne0\), the diagonal of \(L\) is \(-A_{ss}^2\), so
+\(LV=0\) gives \(A_{ss}=0\) and again \((AV)_s=0\).
+No first-occurrence or nonzero tap assumption about \(s\) is
+made. Using the true sixth primitive above,
+\[
+       0=(AV)_s=Jp(y)\left(1-\frac{d_s}{d_y}\right),
+       \qquad H_y:=F_1^*Jp_0(y)-F_0^*Jp_1(y)=0 .
+\]
+The received \(H_y\) is homogeneous quadratic. The exact
+check finds no common projective root of \(R,H_y\) at any
+of the thirty actual \((a,y)\) roles. This is the contradiction.
+
+**Exact arithmetic and transfer.**
+
+Run the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+with `--physical-nine-late-commutator`. The new section reuses the
+tracked exterior split-node/cardinal helper; old modes are unchanged.
+Degrees and all denominators come from fixed proper Lobatto
+roots, \(P'(x)\), guarded scalar \(\omega_x(a)\), and integration
+through degree seven. For both split primes the six proper
+roots are distinct, unequal to \(0,1\), and the defining
+leading coefficient 429 is a unit. The coefficient ring
+in the monic ordered-root algebra therefore admits split
+reduction at either stated prime, with every relevant
+denominator a unit at every role.
+
+Use the chart \(M=1+mX\). First, \(F_1^*(0,1)\) is a
+unit, ruling out infinity for the zero of \(F_1^*\).
+Its affine root is integral at the split place, and the
+exact value of \(R\) there is a unit. Next the coefficient
+of \(m^2\) in \(H_y(1,m)\) is a unit, ruling out the
+infinite projective point for \(H_y\). Its monic quadratic
+quotient is finite free. For \(R\) reduced to \(u+v m\) in
+that quotient, whose original quadratic coefficients are
+\((h_0,h_1,h_2)\), its norm times the leading unit is
+\(u^2h_2-uvh_1+v^2h_0\). A unit residue for this quantity
+proves no actual common root; no degree of \(R\) needs to
+survive reduction, and no factor is removed. Equivalently
+this can be checked at any place over the split prime in
+the algebraic field of the chosen proper roots, since all
+ordered roles are checked. The products report
+\((F_1^*(0,1),R \text{ at }F_1^*=0,[m^2]H_y,
+\text{cleared norm})\):
+\[
+ \begin{array}{c|c|c}
+ p&\text{roles}&\text{products}\\ \hline
+ 1237&(6,30)&(635,587,174,26)\\
+ 100279&(6,30)&(91946,43716,71902,73157).
+ \end{array}
+\]
+This supersedes the lower bound on the second live position in
+§18.7 for the nonzero-diagonal branch. The zero-diagonal branch
+of physical nine and unrestricted width twenty remain open.

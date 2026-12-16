@@ -1589,6 +1589,91 @@ Already \(Ae_{19}=0\) despite the nonzero primitive of
 its sixth scalar model. The bound therefore does not
 exclude the remaining thirteen-pool inventory.
 
+### Proportional anchored-raw pole: transfer at thirteen pools
+
+There is a separate ledger with \(g=11,\delta=0\) and
+a nonzero raw \(\sigma\)-read proportional to the raw \(h\)-read
+at the pole. Its **global** raw debit is one. It does not
+have the global-slack cap twelve. In this ledger \(m\le13\),
+and equality transfers to the same sole-unit, living-17,
+nonzero-Legendre residual below.
+
+The raw \(W\)-rank is five: proportionality locally does
+not express a nonzero localized row by global cubic
+\(h\)-marks with at least five other raw active labels.
+Thus the anchored raw pure kernel is \(V\). The local
+rank allows at most seven raw active labels. The pole's
+head pool is zero by \(\sigma w=0\), leaving exactly
+six offpole effective head labels and the raw-active
+pole. Of the seven nonterminal nonanchored roles at
+least one is a living pole member. So at most six
+labels outside the raw active set can be supplied there,
+giving \(m\le13\). At equality exactly one nonanchor
+role is at the pole, and the other six are active at
+different labels outside the anchored active set.
+In particular the pole is proper: numerical zero
+would spend another role at literal origin. There
+is no nonterminal nonanchored coincidence.
+
+The Cauchy proof just above holds with its \(G\)
+the hull of the six **offpole head labels**, not all
+raw active labels. Realize the same \(I_0\) raw correction
+on those six sites: it automatically preserves the
+local \(\sigma\)-read. Since the genuine raw kernel
+is \(V\), wholly raw \(\tau\) would give \(m\le12\).
+At equality the true degree-six \(P=M_0-\lambda T_0\)
+and its simple roots give the same proper living
+pencil as above.
+
+Here the separate raw local kernel is \(U\).
+As for the other thirteen-pool case,
+\(h\odot F_3\in W\) and the zero pools of its true
+clock components give \(h\odot U\subset\mathbb R\sigma\).
+Offpole each raw active label therefore has one
+actual active site; any anchored \(h\)-silent axis
+is a coordinate of \(U\). At the pole the raw
+local \(U\) is the kernel of \(h\), so if \(k\)
+raw reads are active, its pointwise \(h\)-image
+has dimension \(k-1\le1\). When \(k=2\), their
+neutral contrast makes the earlier actual raw
+occurrence a chronological pivot. The other
+is the raw member of the physical 15/16 pair.
+The original calibrated pivots 2,3,4,6 therefore
+leave all nonterminal offpole labels after 6
+active and distinct, and \(j_6=12\).
+The shared [actual grade-five and suffix tests](#actual-chronology-and-common-paid-densities)
+give \(A_{12,11}=0\), the two supported densities
+and (6), \(J_2\) exactly. If 17 is a living unit,
+\(bP_3\) initially kills only the pooled 17/19
+read in the true \(F_7\) suffix test; the \(hP_1\)
+equations separate \(h_{17}\ne0\) from the pole,
+because \(h_{19}=0\). Thus the unit pair and the
+actual \(b,h\)-independent pole pair both vanish.
+No individual unit read was inferred from the
+ordinary pooled equation alone.
+
+The same [three raw17 projections](#one-quartic-three-exact-uses)
+apply without a change: raw 17 would give \(t=a/2\)
+and 13,14 living; any earlier living unit would
+force the Lobatto pencil, impossible at those two
+proper reflections modulo five. With sole unit the
+six proper labels are again \(a,t,v,w_*\) and two
+earlier living labels. Thus 17 lives. The same
+[p239 earlier-unit check](#preterminal-living-unit-239)
+applies with one fewer living stage at the pole and
+one fewer living stage in total. If 17 itself is unit
+and 16 raw, the true \(\beta Av_0\) ratios already
+exclude a sole read at 18; if 16 lives they give the
+same impossible \(t=a/2\). Therefore the actual
+preterminal-unit read would again be at most 10,
+giving \(P_5(0)=0\) and the same test. Finally, at
+sole unit a zero Legendre component would give five
+proper Lobatto roots plus an extra proper root whose
+ordinary pool must vanish. All proper living
+labels are singleton here, so this is impossible.
+These are transfers of the existing exact replays,
+not a cap of twelve for this proportional ledger.
+
 ## The sixth active label forces a seventh backward direction
 
 Keep the actual late-localized nonunit inlet and \(L_4,L_5\)

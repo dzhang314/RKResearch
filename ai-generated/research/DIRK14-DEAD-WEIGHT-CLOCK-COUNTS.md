@@ -3562,3 +3562,121 @@ Thus the fourth live cubic is nonzero as well.
 At each of the three copied labels the proper block
 identity with nonzero \(JQ(\lambda)\) now forces
 \((AQ(c))_{s_\lambda}\ne0\).
+
+### 15.11. No active copy precedes the fifth nonzero live row
+
+Keep the remaining \(i_a=9,\ R\ne0\) case of §15.10,
+with three active proper copies after the fourth nonzero
+live reflected row. Suppose the first copy precedes the
+fifth nonzero live. Its clock \(\mu\) is among \(u,v,w,x\).
+
+Every copy is later in reverse than its live mate and the
+proper labels are distinct. At each pair the actual \(F_5\)
+reads are proportional with the cubic ratio by cyclicity
+and the proper block identity. Subtract the earlier live
+coordinate times this ratio from the copy, conjugate the
+primitive by the same causal equal-clock shear, and
+transform the seed with it. The three shears commute,
+preserve lower triangularity and the clock, and make all
+copy seeds nonzero. After diagonal normalization they
+make all copy \(F_5\) reads zero. These identities remain
+true at the first copy in the actual transformed
+chronology, without a model for the reflected tableau.
+
+The first copy's earlier physical inputs are exactly the
+five distinct seeded clocks \(0,u,v,w,x\), and its own
+diagonal repeats \(\mu\). The exact scalar primitives
+through degree four fix the pools on these five labels as
+\(b_i^\mu=Jp_i(\mu)\), using their degree-four cardinal
+polynomials \(p_i\). Its reads of \(A_*d,A_*Y_*d\) both
+vanish, and their typed difference at \(\mu\) removes both
+same-clock coefficients. Hence the true row requires
+\[
+                    \sum_i (i-\mu)b_i^\mu d_i=0.          \tag{22}
+\]
+All other prefix equations remain those of §15.9.
+In particular \(d_u=u^3/6\), \(t=d_v,z=d_w\) are nonzero,
+and let \(D=d_x\). Write \(S_w,R_0(D),R_1(D)\) for the
+three residuals in that section. Before any relation on
+\(D\), \(R_0\) is quadratic and \(R_1\) affine in \(D\).
+
+**First copy at \(x\).** Equation (22) fixes \(z=A+Bt\);
+the pivot is \((w-x)b_w^x\ne0\) by the pinned length-three
+integral. Write the three polynomials in the new variable
+\(t\) as \(F=tS_w\),
+\[
+          tz\,R_1(D)=q_0-q_1D,\qquad
+          tz\,R_0(D)=p_0+p_1D+p_2D^2 .
+\]
+Here \(F,q_j,p_j\) have degree at most three: the
+same Laurent coefficient support as in §15.9 clears by
+\(tz\), then the substitution \(z=A+Bt\) preserves total
+degree. The exact checks show \(F,q_1\) cannot share a
+finite root, hence \(D=q_0/q_1\) at an actual \(t\).
+A second check excludes a common root of \(F\) and
+\(p_0q_1^2+p_1q_0q_1+p_2q_0^2\). The two padded Sylvester
+matrices have sizes six and twelve; a finite common root
+would kill every shifted row regardless of leading-degree
+drops. Their products over 720 roles are \(15876,17132\).
+
+**First copy at \(u,v\), or \(w\).** Now (22) determines
+\(D\) as an affine form in \(t,z\), using the nonzero
+\((x-\mu)b_x^\mu\) pivot. Its homogenization \(\overline D\)
+omits \(W,T,Z\) respectively, because the corresponding
+term at clock \(\mu\) is absent. Retain the mixed cubic
+\(tS_w\) and homogenize \(tzR_0(D),tzR_1(D)\) to
+quartics. Each quartic has the form
+\[
+ WTZ\,C_1 +\overline D\,M_3+\overline D^2 M_2,
+\]
+where \(C_1\) is linear, \(M_3\) a mixed cubic, \(M_2\) a
+mixed quadratic (absent for \(R_1\)). Indeed the
+\(D\)-independent row-tap terms are affine in \(1,t,z\)
+before multiplying by \(tz\). The terms linear in \(D\)
+have the Laurent support of §15.9, and its quadratic
+coefficient in \(R_0\) comes only from the diagonal
+slope in the span of \(1,t^{-1},z^{-1}\).
+Thus both quartics are mixed and have zero first
+derivatives at the vertex whose coordinate is omitted
+by \(\overline D\): the \(WTZ\) term has order at least
+two there, and a mixed cubic vanishes there as well.
+
+Multiply the cubic by all 15 degree-four monomials
+and the two quartics by all ten degree-three monomials
+each. In the 33-dimensional mixed degree-seven space
+(\(\binom92-3=33\)), their first derivatives in the
+two tangent coordinates at that vertex lie on the
+cubic's derivative line. Its first coordinate is a
+checked unit. Thus the target is the exact
+32-dimensional hyperplane specifying this derivative
+relation: dropping the *other* tangent monomial is an
+isomorphism, since its coefficient is fixed by the
+retained coordinate. This does not lose the monomial
+\(T^3Z^2W^2\), whose first derivatives there are zero.
+
+The resulting 32-by-35 projected map has full row
+rank on every split component. This gives actual
+surjectivity onto the hyperplane over the localized
+ordered-root algebra: its cokernel after the projection
+is finite over \(\mathbb Z_{(100279)}\) and zero modulo
+100279, so is zero. The hyperplane therefore contains
+the exhibited monomial in the image of the original
+products. An actual solution would make it vanish
+at \((t,z,1)\), impossible because \(t,z\ne0\).
+
+The shared replay uses only the four distinct prefix
+clocks from the seven nonzero pinned labels. For each
+of the four prospective first-copy roles there are
+\(6\cdot6\cdot5\cdot4=720\) ordered choices, since the
+copy clock is proper. The three projected minor
+products are \(33042,30452,34650\) at 100279, and
+the scalar/cardinal and tangent-pivot divisions are
+checked in the same split algebra. No numerical
+ordering of the clocks is used.
+
+Thus every remaining \(R\ne0,\ i_a=9\) tableau has the
+three active copies **after** the fifth nonzero live in
+reverse: physical rows \(12,13,14\) are the copies
+and \(15,\ldots,20\) are live. This is a localization
+of the outstanding three-late chart, not its exclusion.
+The \(R=0\) branch remains separate.

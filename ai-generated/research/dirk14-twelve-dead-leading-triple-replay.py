@@ -193,13 +193,88 @@ def early_univariate(f,A,B,C):
             out[start+k]=(out[start+k]+scale*b)%p
     return out
 
-def sylvester_cubics(f,g):
-    E=[[0]*6 for _ in range(6)]
-    for i in range(3):
-        E[i][i:i+4]=f
-        E[i+3][i:i+4]=g
+def sylvester(f,g):
+    d,e=len(f)-1,len(g)-1
+    E=[[0]*(d+e) for _ in range(d+e)]
+    for i in range(e):
+        E[i][i:i+d+1]=f
+    for i in range(d):
+        E[e+i][i:i+e+1]=g
     return det(E)
 
+def convolution(f,g):
+    out=[0]*(len(f)+len(g)-1)
+    for i,a in enumerate(f):
+        for j,b in enumerate(g):
+            out[i+j]=(out[i+j]+a*b)%p
+    return out
+
+def affine_z(f,A,B):
+    # Here the polynomial has already been cleared of Laurent powers.
+    powZ=([1],[A,B],[A*A%p,2*A*B%p,B*B%p])
+    out=[0]*4
+    for (i,j),v in f.coef.items():
+        assert i>=0 and 0<=j<=2 and i+j<=3
+        for k,b in enumerate(powZ[j]):
+            out[i+k]=(out[i+k]+v*b)%p
+    return out
+
+def rectangular_minor(E):
+    E=[row[:] for row in E]
+    n,m=len(E),len(E[0])
+    out=1
+    k=0
+    for j in range(m):
+        i=next((i for i in range(k,n) if E[i][j]),None)
+        if i is None:
+            continue
+        if i!=k:
+            E[i],E[k],out=E[k],E[i],-out
+        a=E[k][j]
+        out=out*a%p
+        ai=I(a)
+        for i in range(k+1,n):
+            b=E[i][j]*ai%p
+            if b:
+                for l in range(j+1,m):
+                    E[i][l]=(E[i][l]-b*E[k][l])%p
+        k+=1
+        if k==n:
+            return out
+    return 0
+
+def projected_first_copy(cubics,vertex):
+    # Project away one tangent coordinate at the vertex where D's
+    # homogenized linear form vanishes. The cubic determines that
+    # coordinate and both quartic gradients are zero there.
+    directions=[j for j in range(3) if j!=vertex]
+
+    def tangent(degree,direction):
+        a=[0]*3
+        a[vertex]=degree-1
+        a[direction]=1
+        return tuple(a[:2])
+
+    assert cubics[0].coef.get(tangent(3,directions[0]),0)
+    for f in cubics[1:]:
+        assert all(not f.coef.get(tangent(4,j),0) for j in directions)
+    removed=tangent(7,directions[1])
+    basis=[(i,j) for i in range(8) for j in range(8-i)
+           if (i,j) not in ((0,0),(7,0),(0,7),removed)]
+    inds={ij:i for i,ij in enumerate(basis)}
+    E=[[0]*35 for _ in basis]
+    k=0
+    for f,deg in zip(cubics,(3,4,4)):
+        assert all(0<=i<deg and 0<=j<deg and 0<i+j<=deg for i,j in f.coef)
+        for a in range(8-deg):
+            for b in range(8-deg-a):
+                for (i,j),v in f.coef.items():
+                    ij=(i+a,j+b)
+                    if ij!=removed:
+                        E[inds[ij]][k]=v
+                k+=1
+    assert len(basis)==32 and k==35
+    return rectangular_minor(E)
 
 def interp(values):
     m=len(values)
@@ -237,6 +312,9 @@ sole_counts=[0]*3
 sole_products=[1]*3
 inactive_roles=set()
 inactive_product=1
+first_copy_roles=set()
+first_copy_counts=[0]*5
+first_copy_products=[1]*5
 tv=Laurent(1,(1,0))
 zw=Laurent(1,(0,1))
 full_nodes=[0,1]+proper
@@ -262,6 +340,11 @@ def sole_record(i,z,role):
     assert z,(i,role)
     sole_counts[i]+=1
     sole_products[i]=sole_products[i]*z%p
+
+def first_copy_record(i,z,role):
+    assert z,(i,role)
+    first_copy_counts[i]+=1
+    first_copy_products[i]=first_copy_products[i]*z%p
 
 for h,R in permutations(proper,2):
     shared=[1]+[x for x in proper if x not in (h,R)]
@@ -381,7 +464,7 @@ for h,R in permutations(proper,2):
             assert A and B and C
             f,g=typed_early({0:Laurent(),u:Laurent(du),v:tv,w:zw},eta,False)
             U,V=[early_univariate(z,A,B,C) for z in (f,g)]
-            sole_record(2,sylvester_cubics(U,V),key)
+            sole_record(2,sylvester(U,V),key)
             tip=v**3*(v-2*u)*I(12)%p
             dv=-(eta-u)*tip*I((v-eta)*(u-2*v)*I(2))%p
             assert dv
@@ -402,6 +485,46 @@ for h,R in permutations(proper,2):
                 _,_,res=actual_prefix({0:0,u:du,v:dv,w:dw})
                 assert res,key
                 inactive_product=inactive_product*res%p
+
+        for x in following:
+            seeded=uvw+[x]
+            Cx=card(seeded)
+            for mu in (u,v,w,x):
+                first_role=(u,v,w,x,mu)
+                if mu==1 or first_role in first_copy_roles:
+                    continue
+                first_copy_roles.add(first_role)
+                a=[at(J(f),mu) for f in Cx]
+                cd={0:Laurent(),u:Laurent(pow(u,3,p)*I(6)),v:tv,w:zw}
+                cr,ct,fw=actual_prefix(cd)
+                fm=fourth_model(cd,cr,ct,x)
+                # First copy has zero d, Ad and AYd. Its scalar
+                # cardinal pools must solve the typed difference.
+                if mu!=x:
+                    slope=(x-mu)*a[-1]%p
+                    cubic=-dot(a,[(i-mu)*cd[i] for i in uvw])*I(slope)
+                    r0,r1=fourth_residuals(cd,x,cubic,fm)
+                    vertex={u:2,v:0,w:1}[mu]
+                    z=projected_first_copy((tv*fw,tv*zw*r0,tv*zw*r1),vertex)
+                    first_copy_record((u,v,w).index(mu),z,first_role)
+                else:
+                    den=a[3]*(w-x)%p
+                    A=-a[1]*(u-x)*pow(u,3,p)*I(6)*I(den)%p
+                    B=-a[2]*(v-x)*I(den)%p
+                    assert A and B
+                    f=affine_z(tv*fw,A,B)
+                    r00,r10=fourth_residuals(cd,x,0,fm)
+                    r01,r11=fourth_residuals(cd,x,1,fm)
+                    r0n,_=fourth_residuals(cd,x,-1,fm)
+                    q0=affine_z(tv*zw*r10,A,B)
+                    q1=affine_z(tv*zw*(r10-r11),A,B)
+                    p0,p1,p2=[affine_z(tv*zw*c,A,B) for c in
+                              (r00,(r01-r0n)*I(2),(r01+r0n)*I(2)-r00)]
+                    g=[sum(z)%p for z in zip(convolution(p0,convolution(q1,q1)),
+                                              convolution(p1,convolution(q0,q1)),
+                                              convolution(p2,convolution(q0,q0)))]
+                    first_copy_record(3,sylvester(f,q1),first_role)
+                    first_copy_record(4,sylvester(f,g),first_role)
 
         for matched,mu in enumerate((u,v,w)):
             role=(h,R,u,v,w,mu)
@@ -586,3 +709,5 @@ assert sole_counts==[2880,2880,2880] and sole_products==[81979,77485,71832]
 print("early-dead d_w pivot, before-third residual, after-third resultant:",sole_counts,sole_products)
 assert len(inactive_roles)==840 and inactive_product==90187
 print("zero fourth live cubic:",len(inactive_roles),inactive_product)
+assert first_copy_counts==[720]*5 and first_copy_products==[33042,30452,34650,15876,17132]
+print("first copy before fifth, projected maps and Sylvester:",first_copy_counts,first_copy_products)

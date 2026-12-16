@@ -2834,9 +2834,116 @@ two restores add \(3+17\) boxes. The same root divisions
 apply, and \(R_a(b)=0\) is excluded by the audited
 terminal-at-third guard. All 104 joint first-clock covers are
 empty, with no second-clock lift or clock-overlap filter.
-The two certified roles have actual third \(b\); the four
-roles whose actual third is \(1\) or \(a\) are not settled
-by these two covers.
+The same projection handles the remaining side-terminal order below.
+
+### The other side-terminal order: actual third \(1\)
+
+With \(T=a\), the remaining live order \(y,z,1,b,w,a\) is also
+impossible. The same two old terminals and all regular affine
+linked zero-mask fixed-head hypotheses remain; this finishes
+only the non-old-penultimate portion with the literal terminal
+\(a\). The endpoint models and the \(B_*\) reduction are exactly
+as in the preceding side case. Only the actual third receipt
+changes. Use \(i=1\) and the \(4He\) receipt scale, **without**
+the \(e\) division used at \(i=b\).
+
+Write \(\alpha=\mu(XK_n)(i)-y f_n(i)\), \(h_i=\mu f_n(i)\)
+and \(L_i=(4e-p_n)\alpha-p_n h_i\). With the two normalized
+receipts \((a_i,b_i)\) we have the exact cancellation
+\[
+                      h_i a_i-\alpha b_i=H R_a(i)L_i .
+\]
+Their old cap is eleven, since the constant-terminal-model
+cap is nine and \(R_a\) is quadratic in \(a\). The fixed
+terminal-\(a\) endpoint caps now give \(W,E,P_J,P_X\) old
+caps \(30,31,29,24\), at the same y-pads \(7,7,7,8\).
+Thus the receipt and outer determinant caps are 55 and 427.
+
+**The coincident centre at \(a=3\).** Put \(t=a-3\),
+\(c=1-2t/3\), \(I=(t,y-c)\), \(I'=(t^2,y-c)\).
+Unlike the two actual-third-\(b\) orders, the \(H\) centre
+here meets the forbidden first-clock collision \(y=i=1\).
+The exact polynomial checks give
+\[
+       C_n(c),\ b_i(c),\ L_i(c)\in (t^2),\qquad h_i(3)=4 .
+\]
+Hence \(b_i,L_i\in I'\). With \(r_0=-c_s/C_{n,1}\), the
+existing normalized receipt identity gives
+\(\alpha-r_0h_i\in(t)\) since \(H,f_n(i)\in(t)\).
+The displayed cancellation then makes
+\(a_i-r_0b_i\in t I'\). The two affine early rows on
+\((r_0,1)\) still have order one in \(I\), so their actual
+receipt comparisons are in \(I I'\) and \(W\in I^2(I')^2\).
+
+Here both \(Q_T\) and \(Q\) contain \(y-1\in I\). The
+endpoint quotient rewritten by \(c_s f_n+C_nK_n=2H Q\)
+therefore gives \(\phi,\widehat A,Z,B_*\in I'\).
+Consequently \(\widehat W,\widehat D\in (I')^2\).
+The same exact combination
+\[
+ \widehat D+C_{n,1}\widehat W
+ = C_n(y)\bigl\{2HD_*\bigl[(Q_{T,1}+y)\widehat A+Z\bigr]
+                         -\widehat A B_*\bigr\}
+\]
+belongs to \(I(I')^2\); in this display \(Q_{T,1}=[X]Q_T\).
+Combining with \(b_i\in I'\) and \(a_i-r_0b_i\in t I'\)
+gives \(E\in I(I')^3\).
+The shared mixed-depth local bound counts profiles
+\((1,1,2,2)\) and \((1,2,2,2)\), giving 22 at this
+centre. The same separate \(\widetilde U_R\) centre as
+before adds two. Thus the outer order at \(a=3\) is at
+least 24, six more than the \(H^{18}\) count there.
+For the receipt norm use \(a_i-r_0b_i\) instead of \(a_i\)
+and take out its factor \(t\) (twice in the determinant,
+because \(b_i\) has pad two). At the main centre both
+\((a_i-r_0b_i)/t\) and \(b_i\) have depth two; this yields
+a total of four, one more than \(H^3\) at this prime.
+No extra noncentral receipt contribution is needed for this
+last count.
+
+**The two other old factors.** At \(G_1=4a^2-7a+1=0\),
+the identity \(C_n(1)=(a-3)S_2G_1\) gives the exact centre
+\(y=1\). The \(G_b\) argument from above applies there
+with the literal \(i=1\): the receipts have order one and
+\(W,E\) orders two and three. This gives \(G_1\) in their
+norm and \(G_1^6\) in the outer determinant. At \(e=E_b=0\)
+the exact older interpolation numerator gives
+\[
+ (a-1)^2\widetilde B_R
+      =3D\,R(b)\,L_e,\qquad
+ (a-1)^2H p_n=3D\,J(XK_n)(b)\,L_e \pmod e,
+ \qquad L_e=f_n/(X-b)\pmod e .
+\]
+The quotient is exact in the residue ring since
+\(K_n(b)=0=f_n(b)\) there. Both receipt forms share this
+binary quadratic; their norm has \(e^2\). Only the
+universal graph square is used for its fourth power in the
+outer determinant.
+
+The generic receipt-norm check now gives precisely the factors
+\(H^3(a-3)G_1e^2R_a(1)^2K_{24}\), with the remaining
+components pairwise coprime apart from the specified \(a=3\)
+overlap. Hence the exact outer divisor is
+\[
+         H^{18}(a-3)^6G_1^6e^4R_a(1)^4K_{24}^2,
+\]
+leaving degree \(427-108-6-12-12-8-48=233\). The same
+constant-leading old divisions and universal graph quotient
+specialize this identity to the sealed head. The old root
+\(R_a(1)=0\) is ruled out by the actual-third guard; the old
+forbidden factors are not treated as physical fibres.
+
+Run the same companion with option `--terminal-a-third-one`.
+The degree-233 core has 87 boxes in 268 subdivisions, and
+the exact \(G_1,K_{24}\) restores add \(2+14\) boxes.
+At \(G_1\) the common receipt root is \(y=1\); at
+\(K_{24}\) it is obtained by the same guarded linear
+remainder. Both are ruled out for the physical first
+clock by distinctness or \(B_i\ne0\), respectively.
+Every one of the 103 joint first-clock covers is empty,
+without fitting a second clock. The three other
+non-old-penultimate zero-mask roles are not decided by
+these covers.
 
 ## Finite affine linked zero-mask clocks with an old penultimate
 

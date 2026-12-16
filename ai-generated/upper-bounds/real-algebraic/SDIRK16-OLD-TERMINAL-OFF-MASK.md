@@ -632,3 +632,230 @@ The side replay loads the same sealed head once, checks the
 common \(\Omega\) and \(\mu^2K\) identities, and checks the
 new cancellation (3). This is an exact directed replay of a
 written chart exclusion, not a Lean certificate.
+
+## Affine SDIRK10: an old terminal cannot have zero second strict coefficient
+
+**Direct scope.** Keep the real ordinary order-ten causal physical
+fixed-head six-site chart, \(M\mathbf g\ne0\), no pure
+mean-kernel generator through length three, and the preceding
+feed, protected isolation, weighted-adjoint, distinctness and
+nonzero-share hypotheses. Use the affine old family \(b=2a-1\).
+Suppose an old label \(T\in\{1,a,b\}\) is terminal and \(y,z\)
+are the two non-old initial live labels. The replay excludes zero
+strict coefficient from \(y\) to \(z\), with no restriction on
+the penultimate label: in the regular case it needs only that
+any old third live label is unmasked. The case \(K(b)=0\)
+does not need that additional proviso.
+
+The [published ingress](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md)
+supplies the two non-old starts when the terminal is old. The
+[at-most-one-mask argument](SDIRK16-COMPLEMENTARY-OLD-PAIR.md)
+and [off-endpoint mask exclusion](SDIRK16-OLD-TERMINAL-OFF-MASK.md)
+ensure that the third live row is unmasked in any remaining
+one-mask case, because it is neither endpoint. Thus under these
+same published assumptions the result also excludes zero second
+coefficient with a mask at \(T\) or at the penultimate label.
+It does not address nonzero second coefficients or an unrestricted
+stage-count bound.
+
+### Guards and common scalar recovery
+
+Use the affine-old-pair formulas for \(K,C,\gamma\), the old hull
+\(Q=(X-1)(X-a)(X-b)\), the primitive \(J\), and \(\mu=J-I\).
+In particular
+\[
+ JK+(C-1)K=\gamma Q,\qquad
+ D=a^3-7a^2+10a-2,\quad S_2=a^2-4a+2,\quad
+ H=4a^3-24a^2+39a-17,
+\]
+and the symbolic replay checks
+\[
+ \gamma=\frac{(a-3)(a-2)^2(a-1)^3}{3S_2D^2},\qquad
+ K(b)=-\frac{S_2 H}{2D}.
+\]
+The old-family guard is \(D\ne0\); also \(a\ne1\) and
+\(S_2\ne0\) since the old labels are distinct and \(g_2\ne0\).
+The latter is forced in the no-short-kernel case.
+The case \(\gamma=0\) is not sent through this replay:
+the published affine zero-primitive-scale corollary in
+`SDIRK16-MASKED-ONE-TWO-NEW-STARTS.md` already excludes it
+with two non-old starts and any old terminal, without a mask or
+penultimate restriction. At \(a=5/3\), the correction to
+\(K_0=-X^2/2+2X-1\) vanishes, \(b=4-a\), and the third
+old-row strict coefficient \(t\) satisfies
+\(K(b)=K_0(b)+(a-1)t\); hence \(t=0\).
+That intersection is the complementary case, covered by the
+existing complementary zero-tap and mask packets.
+The nonzero-scale affine replay below separates the required
+guards whenever it lifts a clock.
+
+Let \(w\) be the third non-old clock and \(D_x\) the six-clock
+cardinal numerator. As in the complementary proof, the real
+scalar moment relations give
+\[
+ U=D_w=\mathcal M(Q(X-y)(X-z))\ne0,\qquad
+ Uw=\mathcal M(XQ(X-y)(X-z)),\qquad
+ UD_y=\Omega(z),\quad UD_z=\Omega(y),
+\]
+where \(\Omega(x)=\mathcal M(XQ(X-x))^2-
+\mathcal M(Q(X-x))\mathcal M(X^2Q(X-x))\).
+The three nonzero old defect values are not needed for this
+scalar recovery. On the first two rows the zero strict coefficient
+gives
+\[
+ C(x)V_x=\gamma Q(x),\qquad u_x=-\mu K(x)/C(x),\qquad x=y,z.
+ \tag{1}
+\]
+In particular \(C(x)\ne0\) because \(Q(x)\ne0\) and
+\(\gamma\ne0\). The paid mean identities give \(u_x=\lambda/D_x\)
+with \(\lambda\ne0\) and \(D_x\ne0\) by the actual nonzero pooled
+masses and distinct live labels. Hence \(u_x\ne0\) and
+\(\mu K(x)\ne0\) at both early rows. Writing \(f=\mu K\),
+\(g=C\Omega\), we obtain
+\(f(y)g(z)-f(z)g(y)=0\). Its divided difference is the same
+quadratic in \(P=yz\) as in the complementary note.
+
+### Regular case \(H\ne0\): one terminal equation, then the third row
+
+Here all old defect values are nonzero. For a model \(R\), use
+\(F_R(i)=R(i)/K(i)\) at the old labels, \(U_R=(KF_R-R)/Q\), and
+\[
+ B_R=C U_R/\gamma-F_R .
+ \tag{2}
+\]
+On the first two non-old rows the same corrected-mean formula
+applies as in the complementary companion. In particular
+\(B_R(y)=B_R(z)\) for any input whose first two grouped means
+vanish.
+
+Let \(R_*=\mu^2K\), the model of the paid old-null input
+\((S_{\rm live}-I)^2\mathbf V\). Its length is at most four.
+Its first three grouped means vanish: the first two entries
+of \((S_{\rm live}-I)\mathbf V\) are zero, and \(S_{\rm live}-I\)
+is strictly lower triangular. The symbolic old interpolation
+gives
+\[
+ [X]B_{R_*}=\frac{(a+1)(3a-5)}{2H},\qquad
+ [X^2]B_{R_*}=-\frac{3a-5}{4H}.
+\]
+For \(a\ne5/3\), the equality at \(y,z\) forces
+\(S=y+z=2(a+1)\). Apply the same equality to the normalized
+terminal input with model \(R_T\). The single necessary row is
+\[
+ [X]B_{R_T}+2(a+1)[X^2]B_{R_T}=0 .
+ \tag{3}
+\]
+After multiplying by \((a-3)(a-2)^2(a-1)^3/D\), the coefficients
+of this linear functional on \(1,X,\ldots,X^4\) are the five
+polynomials
+\[
+ \begin{gathered}
+ (a-3)^2(a^2-6a+7),\quad
+ (a-3)(a-2)(a^2-5a+5),\quad
+ 2(a-3)(a-2)^2(a-1),\\
+ 6(a-2)^2(a-1)^2,\qquad 24(a-1)^4.
+ \end{gathered}
+ \tag{4}
+\]
+The symbolic replay verifies (2)–(4) directly over
+\(\mathbb Q(a)[X]\). Since \(R_T\) is quadratic in \(T\),
+the three terminal equations have degrees \(4,6,6\)
+for \(T=1,a,b\). There are \(2,4,4\) real cover boxes.
+After lifting the scalar product polynomial at each, there are
+\(4,6,8\) product cover boxes, with one negative discriminant in
+each terminal case.
+
+For a retained pair set
+\[
+ L(x)=B_{R_T}(y)R_*(x)-B_{R_*}(y)R_T(x),\qquad
+ N(x)=B_{R_T}(y)F_{R_*}(x)-B_{R_*}(y)F_{R_T}(x).
+\]
+Both early polynomial values can be computed as the corresponding
+constant coefficient minus \(P\) times the quadratic coefficient.
+At the third live row \(x\), both input means vanish; the corrected
+line comparison gives \(L(x)-u_x N(x)=0\).
+If \(x\) is old and unmasked, this reduces to \(L(x)=0\)
+by (2). If \(x=w\), use (1) to get the cleared equation
+\[
+ C(y)U^2L(w)+\mu K(y)\Omega(z)N(w)=0.
+ \tag{5}
+\]
+The replay checks the two nonterminal old possibilities and both
+orders for \(w\) on every retained pair. All \(12,20,28\) cuts
+separate by more than \(2^{-9}\). These tests deliberately do not
+require finding the penultimate label.
+
+### Exceptional case \(H=0\): remove the vanished-mean factor
+
+There are three real fibres of \(H\). Their other guards separate,
+including \(\gamma\ne0\), and \(K(b)=0\) precisely. The old-null
+pure mean line is now \(\mathbb R\,\mathbf u Q_2\), where
+\(Q_2=(X-1)(X-a)\). Indeed the old pure space has rank three
+on the old rows, so the mean-kernel generator has a nonzero
+entry at \(b\); otherwise all old pure vectors would vanish
+there. Old-nullness forces its coefficient to be zero, and
+the two nonzero old defect coordinates force the remaining
+quadratic numerator to vanish at \(1,a\).
+
+The common commutator is \(-V_x\) at \(x=y,z\) and is
+a fixed nonzero multiple of \(u_x Q_2(x)\).
+Since \(\mu K(b)=0\), put \(f_2=\mu K/(X-b)\), a quadratic.
+Using (1) in the commutator comparison gives
+\(f_2(y)=f_2(z)\). Its leading coefficient \(K_2/3\)
+is nonzero, so the sum \(S\) is minus its linear coefficient
+divided by its quadratic coefficient. Neither \(f_2(y)\)
+nor \(f_2(z)\) can vanish: both \(\mu K(x)\ne0\) by the
+actual normalization in (1), and neither early clock is \(b\).
+The two initial scalar equations therefore give the **linear**
+product condition
+\[
+ g_0+b(g_1+Sg_2+S^2g_3)-\bigl(g_2+(b+S)g_3\bigr)P=0,
+ \qquad g_j=[X^j](C\Omega).
+ \tag{6}
+\]
+This is the divided difference of \((y-b)g(z)-(z-b)g(y)\).
+Equivalently the original quadratic has the forbidden factor
+\(f_2(y)=f_2(z)=[X^0]f_2-P[X^2]f_2\); its root is not
+an admissible lift. The linear coefficient in (6) separates
+on all three fibres. One discriminant is negative, and the
+other two determine the unordered early pairs.
+
+For each remaining pair and each old \(T\), take the actual
+old-null linear combination of the paid \(R_*\) input and the
+normalized terminal input with model
+\[
+ \bar R=R_T(b)R_*-R_*(b)R_T .
+\]
+The same five model rows give \(R_T\) for the actual terminal
+unit mean; no value at \(b\) is set to zero or divided by, and
+no endpoint mask formula is used. The combined input has zero
+first and second mean entries, and \(\bar R(b)=0\) by construction.
+Let \(F\) be affine with \(F(i)=\bar R(i)/K(i)\) at \(1,a\).
+Subtracting the literal model and adding \(F\mathbf g\) gives
+a pure old-null vector: these operations cancel the old values
+at \(1,a\), and at \(b\) both \(\bar R(b)\) and \(K(b)\) vanish.
+Its mean lies on \(\mathbf u Q_2\). Comparing its common
+coefficient at \(y,z\), with (1), requires
+\[
+ \begin{aligned}
+ n_y d_z-n_z d_y&=0,\\
+ n_x&=\mu K(x)F(x)+C(x)\bar R(x),\qquad
+ d_x=\mu K(x)Q_2(x).
+ \end{aligned}
+ \tag{7}
+\]
+The replay separates all six cuts by more than \(16\).
+This is a separate two-row constraint, not a re-use of the
+removed scalar factor or a masked terminal normalization.
+
+### Replay and scope
+
+Run `sdirk16-nonsparse-affine-zero-tap-old-terminal.py` beside
+the canonical complementary zero-tap provider. It loads the
+same sealed head once and verifies the coefficient identities,
+all old labels \(T\), the three exceptional fibres, and the
+flagged nonzero divisors in directed arithmetic. This is a
+written scoped chart exclusion, not a Lean certificate.
+The published \(\gamma=0\) and complementary intersection
+arguments are used only to combine the scopes; this replay
+does not repeat them.

@@ -1196,3 +1196,134 @@ primitive to vanish. Five times the primitive reduces to
 \(t^5\ne0\) at that proper Lobatto clock, including when
 marked by \(X-a\). This closes the final case without a cubic
 fit, a degree-nine mask, or any new arithmetic.
+
+## The only mixed clean pole is a late opposite copy
+
+**Claim.** In the real aligned ordinary ERK12 width-19
+earlier-localized genuine \((f_5,f_6)=(5,7)\), invariant-third
+living-fifth chart of head length three, there is no tableau
+with \(\tau\notin V\), even if the genuine localized \(\sigma\)
+has living support. Keep the raw nonunit latest pole \(p\) and
+\(0\ne P\in\mathcal P_1\) of the weighted-head fit. This extends
+the published shared no-tableau consumer for an entirely raw
+localizer, not the unrestricted ERK12 width bound.
+
+Use the [rank-three fit and pool bound](LIVING-FIFTH-RANK-THREE-POOL-BOUND.md): in this
+terminal branch the true no-raw-spill \(F_6\cap\ker B=U\),
+the fit \(h\odot w=h\varphi+\nu\sigma\), global living
+\(w=0\) or \(\varphi\), and \(N\ge11\) are unconditional.
+Also \(U=F_3\), \(w,Cw\in F_4\), \(E_6=\mathcal P_6(c)+V+\mathbb R\tau\),
+and \(\eta=h-\rho\sigma\), \(Bw=P\eta\).
+For mixed support \(h\odot U=0\), since \(U\) is raw and
+\(h\odot U\in\mathbb R\sigma\).
+The \(\sigma\)-local row space of \(W=\operatorname{Ann}E_6\)
+is its one literal line, by the many ordinary labels.
+Most importantly use the **published physical pole placement**
+(reconstruction README §5): \(p=16\) or 17 and every later
+nonterminal row is \(h\)-active. Thus a later living row
+cannot be a nonzero mask site: it is \(\sigma\)-silent and
+the cubic fit would make its \(h\)-read zero. All nonterminal
+mask reads precede \(p\).
+
+### Ordinary raw gauge, or exactly one known copy
+
+A mask site means a nonzero physical read of
+\(\beta=b(\varphi(c)-w)\). If no supported living site is in
+the mask, their cubic fit gives \(\nu=0\). The raw discrepancy is \(\sigma\)-neutral by locality and the paid \(\sigma w=0\). Its nonzero-clock raw restrictions lie in \(U\), and if the literal origin lives, its entire raw restriction lies in \(U\). Any raw zero-clock remainder is killed by the \(C\)-marks.
+
+Suppose a \(\sigma\)-supported living mask site \(s\) occurs
+at pole clock \(\theta\); \(\varphi(\theta)\ne0,w_s=0\).
+If \(P(\theta)\ne0\), the weighted fit gives \(h_s=\rho\sigma_s\)
+and hence \(\nu=-\rho\varphi(\theta)\ne0\).
+Whenever \(\nu\ne0\), every supported coordinate is \(h\)-active;
+on the same clock their actual \(E_6\) profiles have rank at
+most two (the \(U\)-reads are zero). The local annihilator
+line bounds the support by three. The true
+\(\sigma(1,w,w^2)=0\) makes the head constant there, hence zero.
+Now their profiles have rank one, so the support has exactly
+two stages, the living \(s\) and raw \(p\), with opposite
+\(\sigma\)-reads and \(h=\rho\sigma\) on the pair.
+
+The alternative \(P(\theta)=0,\nu=0\) is impossible.
+All living \(\theta\) rows have identical actual \(E_6\)
+reads, so only \(s\) exists: a second contrast would not
+use \(p\) and could not be proportional to \(\sigma\).
+Also \(p\) is the sole \(h\)-active pole site: any other
+such site has the same head \(\varphi(\theta)\) and the same
+actual profile as \(p\), giving a raw contrast inconsistent
+with the mixed local row. If \(\theta=0\) then \(s\) must
+be the literal living origin (otherwise its profile agrees
+with the origin, and the contrast cannot use \(p\)).
+The remaining supported raws are therefore anchored and
+\(h\)-silent. Their \(\sigma\)-neutral combinations lie in
+the actual raw \(E_6\) kernel \(U\). The true
+\(\sigma(u\odot w)=0\) makes \(w\) constant on these
+supported raws. Group the moments of \(1,w,w^2\) by the
+living \(s\), the raw \(p\), and that constant raw group;
+the nonzero \(\sigma_s\) at head zero forces \(w_p=0\)
+(subtract the constant times the first moment from the
+second), contrary to \(w_p=\varphi(\theta)\ne0\).
+
+In the opposite pair, the sole raw residue after the
+usual gauge is \(\varphi(\theta)e_p\), since subtracting
+it kills the raw \(h\)- and \(\sigma\)-tests. The correct
+clean axis at \(s\) is the genuine \(e_s+e_p\in E_6\),
+with the same tested scalar moments as \(e_s\), because
+\(p\) is raw and later at the same clock. Every other mask
+axis is literal. The untransported \(p\)-read never affects
+the actual first/second/third marked forward observations:
+all their nonterminal receivers precede it. For reverse
+observations with a positive \(Y=I-C\) mark the raw
+correction to a test axis also does not affect the actual
+reverse read: all physical nonterminal mask sites precede
+\(p\), and the terminal is killed by \(Y\).
+The local \(\sigma A\)-term itself kills the corrected
+\(E_6\) axis by the true grades. A raw literal origin never
+has an additional untransported **nonzero-clock** discrepancy.
+
+### Reuse the same four- and five-site consumers
+
+The physical charged count in the published
+LIVING-FIFTH-ORDINARY-POOLS.md shared closure remains valid.
+Off the root \(\zeta\) of \(P\), \(P(a)H_a=\sum_{c_i=a}b_iw_i\)
+gives a living fit per nonzero pool, even at the pole.
+At \(\zeta\), if anchored-raw rank is one, anchored \(\eta=0\)
+since \(\eta_p=0,\sigma_p\ne0\). A nonzero root pool then
+costs a separate living \(\eta\)-active stage, or the
+scored raw literal origin. A living \(\eta\)-charge is
+nonmask: it has \(w=0\), and any supported mask pair has
+\(\eta=0\) there; off \(\sigma\) the actual fit gives
+\(\varphi=0\). Otherwise raw rank two costs a fourth
+anchored raw. Thus at most five physical mask slots,
+at most four with raw origin except the scored rank-one
+case. In that exception \(\varphi(0)=0\):
+off \(\sigma\) this follows from \(h_1\varphi(0)=0\);
+on \(\sigma\), the mixed living support at that zero
+root would otherwise give the prohibited three-site
+clean pole (raw origin, raw \(p\), and a living mask).
+All remaining sign and effective-label counts are identical.
+
+For four effective sites with both endpoint factors the
+existing canonical mod-five reverse veto uses the corrected
+axis if necessary. For the four-site raw-origin \(T-\lambda L_6\)
+pencil, correct the origin axis at numerical zero exactly as
+in the shared proof (rank-two raw restriction or origin
+\(\eta_1=0\)); the late copy does not affect either of the
+two forward reads. For five effective sites with both
+endpoints, the genuine marked forward profile tests and
+the last reverse test are still available, so the direct
+hull coprimality and exact §12/§13 callbacks are unchanged.
+No origin endpoint axis is required in this branch.
+
+For five effective sites with \(\varphi(0)=0\), saturation
+again forces \(P(X)=aX\), no anchored \(\eta\) and no
+nonliteral living clock zero. For the compensated
+\(R=b(\varphi/X)(C)-a h\), on living nonzero clocks
+\(c_i(R_i+a\rho\sigma_i)=b_i(\varphi(c_i)-w_i)\).
+On raws \(h=\rho\sigma+\eta\) and the only extra
+\(\eta\)-read could be the literal origin. Thus the same
+compensator is supported on the five mask sites modulo
+the origin row and the genuine \(\sigma\); its \(Y,Y^2\)
+reverse tests hold at the corrected axis as just proved.
+The same §17→§9 reflected degree-eight callback closes.
+No new exact replay, transport or worktree edit is used.

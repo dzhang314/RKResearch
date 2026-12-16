@@ -1196,12 +1196,256 @@ def support_one_dist_terminal_actual_second(K,rr,ss,ee):
 def support_one_distinguished_terminal_all_slots():
     support_one_dist_terminal_span(True)
     support_one_dist_terminal_span(False)
+
+def support_one_outside_terminal_forms():
+    P,s,r,e=ring("s,r,e",GF(p))
+    f=ResidueRows(P)
+    z,o=P.zero,P.one
+    R=f.rt(e)
+    A=f.ev(R,r)
+    B=(f.ev(R,s)-A).exquo(s-r)
+    V=[o*u+e*v for u,v in zip(*VB)]
+    Vs=f.ev(V,s)
+    Nr=f.ev(f.rt(r),r)*Vs-f.ev(f.rt(r),s)*f.ev(V,r)
+    a=(r-e)*Vs
+    P0=Nr.exquo(r-s)
+    K=[f.mu([z]*i+[o])for i in range(4)]
+    Y=[Nr*f.M(f.mul(f.hull(e),U))-a*f.ev(U,r)for U in K]
+    Z=[f.M(f.mul(f.hull(e,r),U))for U in K]
+    U=[f.ev(J,s)for J in K]
+    D=short_det([Y,Z,U,[s**i for i in range(4)]],z).exquo(s*s*(r-s))
+    F=[]
+    for j in range(2):
+        E=[P0*f.M(f.hull(s,e),i+j)-a*r**(i+j)for i in range(4)]
+        F.append(short_det([E,Y,Z,U],z).exquo(r-s))
+    assert [(H.degree(s),H.degree(r),H.degree(e))for H in (A,B,D,*F)]==[
+        (0,4,2),(3,3,2),(7,5,3),(11,10,5),(11,10,5)]
+    M4=[[mom[i+j]for j in range(4)]for i in range(4)]
+    inv=inv0(short_det(M4,0))
+    C=[[(-1)**(i+j)*inv*short_det([[M4[k][l]for l in range(4)if l!=i]
+                                 for k in range(4)if k!=j],0)%p for j in range(4)]for i in range(4)]
+    assert all(sum(M4[i][k]*C[k][j]for k in range(4))%p==(i==j)
+               for i in range(4)for j in range(4))
+    chi=sum((e**i*s**j*C[i][j]for i in range(4)for j in range(4)),z)
+    b=f.ev(R,e)
+    return P,A,B,[D,*F],R,b,b-chi.compose(s,e),chi,Vs,f.ev(V,e),Nr,a
+
+
+def support_one_outside_terminal_norms(A,B,rows):
+    Q,s,r=ring("s,r",GF(p))
+    X=symbols("a")
+    caps=(164,274,274)
+    outputs=[Poly(0,X,modulus=p)for H in rows]
+    N=Poly(1,X,modulus=p)
+    count=0
+    for t in range(p):
+        tp=[pow(t,j,p)for j in range(6)]
+        def at(F):
+            P={}
+            for (i,j,k),c in F.items():
+                P[i,j]=P.get((i,j),Q.domain.zero)+c*tp[k]
+            return Q.from_dict({u:v for u,v in P.items()if v})
+        B0=at(B)
+        if not B0 or B0.degree(s)<3:
+            continue
+        lc=int(B0[3,0])
+        A0=Poly.from_dict({(j,):int(c)for (i,j),c in at(A).items()},X,modulus=p)
+        assert A0.degree()==4 and int(A0.LC())%p==lc
+        scale=inv0(int(N.eval(t)))
+        for j,(F,m,n,cap)in enumerate(zip(rows,(7,11,11),(36,63,63),caps)):
+            if count>cap:
+                continue
+            D0=at(F)
+            value=0
+            if D0:
+                d=D0.degree(s)
+                assert d<=m
+                # Always use a nonswapping PRS order; convert to the prescribed
+                # Sylvester order before padding the dropped degree.
+                H=D0.resultant(B0)*(-1 if (3*d)%2 else 1)if d>3 else B0.resultant(D0)
+                H=H*pow(lc,m-d,p)
+                H0=Poly.from_dict({u:int(v)for u,v in H.items()},X,modulus=p)
+                assert H0.degree()<=n
+                if H0:
+                    # The swap sign is always +1 for the quartic.
+                    value=int(A0.resultant(H0))*pow(lc,n-H0.degree(),p)%p
+            outputs[j]+=N*((value-int(outputs[j].eval(t)))*scale%p)
+        N*=Poly(X-t,X,modulus=p)
+        count+=1
+        if count==max(caps)+1:
+            break
+    assert count==275
+    assert [(F.degree(),int(F.LC())%p)for F in outputs]==[(164,868),(274,853),(274,333)]
+    return outputs
+
+
+def support_one_outside_terminal_pair_rows(f,r,s,A,rows):
+    z,o=f.z,f.o
+    K=f.R.domain
+    n=len(A)-1
+    A=[v/A[-1]for v in A]
+    Ar=f.ev([o*v for v in A],r)
+    B=sum((sum((r**j*s**(i-1-j)for j in range(i)),z)*A[i]for i in range(1,n+1)),z)
+    idx=[(i,j)for i in range(n-1)for j in range(n)]
+    M=[]
+    for H in rows:
+        U=H.rem(B).rem(Ar)
+        for v in idx:
+            C=U.mul_monom(v).rem(B).rem(Ar)
+            M.append([C.get(t,K.zero)for t in idx])
+    return M,idx
+
+
+def support_one_outside_terminal_regular_point(K,rows,idx):
+    # D generates a codimension-one ideal. Its annihilator with value 1 on
+    # the constant monomial is the unique common point's evaluation vector.
+    n=len(idx)
+    M=[R+[K.zero]for R in rows]+[[K.one]+[K.zero]*(n-1)+[K.one]]
+    for i in range(n):
+        k=next(k for k in range(i,len(M))if M[k][i])
+        M[i],M[k]=M[k],M[i]
+        u=M[i][i].inverse()
+        M[i]=[v*u for v in M[i]]
+        for k in range(len(M)):
+            if k!=i and M[k][i]:
+                u=M[k][i]
+                M[k]=[v-u*w for v,w in zip(M[k],M[i])]
+    assert all(not R[-1]for R in M[n:])
+    return M[idx.index((0,1))][-1],M[idx.index((1,0))][-1]
+
+
+def support_one_outside_terminal_actual_cuts(K,rr,ss,ee,bb,aa):
+    P,w=ring("w",K)
+    f=ResidueRows(P)
+    z,o=P.zero,P.one
+    r,s,e,b,a=(o*u for u in (rr,ss,ee,bb,aa))
+    assert b and s and (r-s)*(e-r)*(e-s)
+    Q=f.hull(r,s)
+    W=f.hull(e,w)
+    QW=f.mul(Q,W)
+    A0,A1,A2=[f.M(QW,j)for j in range(3)]
+    f0,f1=s*(2*r-s)*inv0(12),(3*r-s)*inv0(6)
+    th=f0*(r*A0-A1)+f1*(A2-r*A1)
+    C=b*(f0*A0*A0-f1*A0*A1-(A1*A1-A0*A2)*inv0(2))
+    C+=(b*f.M(f.mul(f.hull(s),W))-(r-s)*(r-w)*a)*th
+    M=[f.mu([z]*i+[o])for i in range(4)]
+    H=[b*(f.M(f.hull(s,e),i+1)-w*f.M(f.hull(s,e),i))-a*(r-s)*(r-w)*r**i
+       for i in range(4)]
+    D=[b*f.M(f.mul(f.hull(e),V))-a*f.ev(V,r)for V in M]
+    E=short_det([H,D,[f.ev(V,s)for V in M],[s**i for i in range(4)]],z)
+    assert C.degree()==2 and E.degree()==1 and length_gcd(C,E,K)==0
+    def inv(U):
+        assert U and U.degree()==0
+        return U.LC.inverse()
+    y=s*(2*r-s)*inv(2*(3*r-s))
+    for H in (f.hull(s,s*inv0(3)),f.hull(z,s,s*inv0(2))):
+        rho=f.mu(H)
+        assert not f.ev(H,s) and not f.ev(rho,s)
+        d=b*f.M(f.mul(f.hull(e),rho))-a*f.ev(rho,r)
+        if d:
+            n=b*f.M(f.mul(f.hull(e),rho),1)-a*r*f.ev(rho,r)
+            v=n*inv(d)
+            break
+    else:
+        raise AssertionError("no actual fourth-clock pivot")
+    W=f.hull(r,s,e,y,v)
+    u=f.M(W,1)*inv(f.M(W))
+    assert (y-o)*(u-o)*(v-o)
+
+
+def support_one_outside_terminal_fibre(K,fields,tag):
+    _,_,_,rows,R,B,C,chi,Vs,Ve,Nr,a=fields
+    Q,s,r=ring("s,r",K)
+    f=ResidueRows(Q)
+    z,o=Q.zero,Q.one
+    ee=K.generator
+    ep=[ee**i for i in range(6)]
+    e=o*ee
+    def lift(U):
+        V={}
+        for (i,j,k),v in U.items():
+            V[i,j]=V.get((i,j),K.zero)+K.convert(int(v))*ep[k]
+        return Q.from_dict({u:v for u,v in V.items()if v})
+    def one(U,x):
+        if not U:
+            return []
+        return [U.get((i,0)if x==s else (0,i),K.zero)for i in range(U.degree(x)+1)]
+    A=trim([V.get((0,0),K.zero)for V in f.rt(e)])
+    assert len(A)==(4 if tag=="ell" else 5)
+    assert len(univ_gcd(A,[K.convert(i)*v for i,v in enumerate(A)if i]))==1
+    F=[lift(U)for U in rows]
+    if tag=="b":
+        assert not f.ev([o*x for x in A],e)
+        H=[A[-1]]
+        for v in A[-2:0:-1]:
+            H.insert(0,v+ee*H[0])
+        A=H
+    if tag=="c":
+        assert lift(Ve)
+        H=one(lift(chi),s)
+        assert len(H)==4 and H[-1] and f.ev([o*x for x in H],e)
+        assert len(univ_gcd(H,one(lift(Vs),s)))==1
+        J=[K.zero]+[K.convert(inv0(i+1))*v for i,v in enumerate(H)]
+        assert len(univ_gcd(H,J))==1
+        extra=e-o*(H[-1]/A[-1])
+        assert not f.ev([o*x for x in A],extra) and f.ev([o*x for x in H],extra)
+        for x,y in ((r,s),(s,r)):
+            assert len(univ_gcd(H,one(F[0].compose(x,extra),y)))==1
+            U=H
+            for V in F[1:]:
+                U=univ_gcd(U,one(V.compose(x,extra),y))
+            assert len(U)==1
+        return
+    M,idx=support_one_outside_terminal_pair_rows(f,r,s,A,F[:1])
+    if tag in ("ell","b"):
+        M2,idx2=support_one_outside_terminal_pair_rows(f,r,s,A,F[1:])
+        assert idx==idx2 and len(idx)==6 and rank(K,M)==rank(K,M2)==6
+        return
+    assert tag=="tail" and len(idx)==12 and rank(K,M)==11
+    rr,ss=support_one_outside_terminal_regular_point(K,M,idx)
+    def ev(U):
+        return U.compose(r,o*rr).compose(s,o*ss).get((0,0),K.zero)
+    assert not ev(F[0]) and not f.ev([o*v for v in A],o*rr) and not f.ev([o*v for v in A],o*ss)
+    support_one_outside_terminal_actual_cuts(K,rr,ss,ee,ev(lift(Nr)),ev(lift(a)))
+
+
+def support_one_outside_terminal_all_slots():
+    fields=support_one_outside_terminal_forms()
+    _,A,B,rows,R,b,c,chi,Vs,Ve,Nr,a=fields
+    norms=support_one_outside_terminal_norms(A,B,rows)
+    B0,C0,L=map(old_projection,(b,c,R[-1]))
+    assert (B0.degree(),C0.degree(),L.degree())==(6,6,2)
+    U=B0*C0*L
+    assert U.gcd(U.diff()).degree()==0
+    assert (B0*C0).gcd(old_projection(R[0])).degree()==0
+    assert C0.gcd(old_projection(Ve)).degree()==0
+    assert norms[1].gcd(norms[2]).monic()==(B0**6*C0**6*L**44).monic()
+    tail=norms[0].exquo(B0**3*C0**6*L**28)
+    assert tail.degree()==54 and tail.gcd(U).degree()==0
+    receipts=[]
+    for tag,Z in (("ell",L),("b",B0),("c",C0),("tail",tail)):
+        degrees=[]
+        for T,k in Z.factor_list()[1]:
+            assert k==1 and T.is_irreducible
+            K=Ext(T.monic())
+            support_one_outside_terminal_fibre(K,fields,tag)
+            degrees.append(T.degree())
+        receipts.append(degrees)
+    assert receipts==[[2],[1,2,3],[1,1,1,1,2],[23,31]]
+    print("Paid first-old kernel, outside terminal and distinguished penultimate:",
+          "164 with exact b^3 c^6 ell^28 deflation and residual fields 23/31;",
+          "274/274, gcd160=b^6 c^6 ell^44; four rank6 and five conductor restores;",
+          "two common-w gcd0 and two literal-one exclusions.",flush=True)
+
+
 if __name__=="__main__":
     assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",),
                                ("--ratio-free-one-outside-fourth",),("--support-one-terminal-one",),
                                ("--support-one-penultimate-one",),("--support-one-fourth-both-distinguished",),
-                               ("--ratio-free-both-all-slots",),("--support-one-both-endpoints-outside",),("--support-one-distinguished-terminal-all-slots",))
-    if "--support-one-distinguished-terminal-all-slots" in argv:
+                               ("--ratio-free-both-all-slots",),("--support-one-both-endpoints-outside",),("--support-one-distinguished-terminal-all-slots",),("--support-one-outside-terminal-all-slots",))
+    if "--support-one-outside-terminal-all-slots" in argv:
+        support_one_outside_terminal_all_slots()
+    elif "--support-one-distinguished-terminal-all-slots" in argv:
         support_one_distinguished_terminal_all_slots()
     elif "--support-one-both-endpoints-outside" in argv:
         support_one_both_endpoints_outside()

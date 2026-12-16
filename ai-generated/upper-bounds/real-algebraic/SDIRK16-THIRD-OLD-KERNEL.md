@@ -820,3 +820,89 @@ The exact second read on \(Q,XQ\) gives \(y=s(2r-s)/(2(3r-s))\). The quotient eq
 Thus every placement of \(s\) is impossible for distinguished terminal \(r\) and outside penultimate. The earlier literal \(\tau=1\) result supplies that endpoint separately. The opposite endpoint orientation, terminal outside and penultimate distinguished with \(T,\tau\ne1\), remains open, as do the zero-mean and other-head cases.
 
 Run the [shared endpoint-rank replay](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with `--support-one-distinguished-terminal-all-slots`. It uses the existing sealed-field provider and leaves all prior modes unchanged.
+
+## Paid support at the first old clock: outside terminal, distinguished penultimate
+
+**Result.** Keep the strict real ordinary-order-ten width-sixteen fixed-head causal three-port chart, including its actual feed, weighted adjoint, protected isolation, six distinct live groups off the protected hull, nonzero pooled masses and fresh shares, and \(M\mathbf g\ne0\). Suppose a generator of the mean kernel is paid through length three and supported at the literal first old clock \(1\). The terminal cannot be outside the two distinguished labels with the penultimate distinguished. The already proved literal terminal \(1\) case is separate. Below \(e=T\notin\{1,a,b\}\), \(r=\tau\) and \(s\) are the two distinguished labels, and the three earlier outside clocks include \(1\). The argument keeps their physical order. There is no hypothesis about either strict tap.
+
+### The shared actual read, in the other endpoint orientation
+
+Use the corrected cubic means \(F(K)\), \(\mu=J-I\), and signed observer of the preceding paid-kernel sections. Write \(\nu=\mathcal M-\sigma_r\operatorname{ev}_r-\sigma_s\operatorname{ev}_s\), \(M_e(K)=\mathcal M((X-e)K)\), and \(\nu_e(K)=\nu((X-e)K)\). Thus all outside rescaled row numerators before \(e\) have the factor \(X-e\).
+
+Here the actual penultimate model is \(P_r=R_r+\eta V_e\), with \(P_r(s)=0\), \(P_r(r)\ne0\), and \(\sigma_r=1/P_r(r)\). Put
+\[
+ v=V_e(s),\quad N=R_r(r)v-R_r(s)V_e(r),\quad a_0=(r-e)v,\quad
+ P_0=N/(r-s).
+\]
+The last expression is an exact polynomial divided difference. If \(v\ne0\), then \(N=vP_r(r)\), so the \(r\)-coefficient of the signed functional \(\nu_e\) is \(a_0/N\). If \(v=0\) physically, then \(R_r(s)=0\), \(N=a_0=0\), and all following homogeneous old determinants vanish. This exceptional model pivot is not discarded.
+
+Set \(Y=N M_e(\mu K)-a_0\mu_r(K)\) and \(Z=M_e((X-r)\mu K)\), viewed as rows on \(K=1,X,X^2,X^3\). The same actual chronological span and quotient as in the distinguished-terminal proof give the following necessities.
+
+* **Actual second or third \(s\):**
+\[
+ D=\det(Y,Z,\mu_s,\operatorname{ev}_s)/(s^2(r-s))=0 .
+\]
+Precisely the same two early comparisons give collinearity in the quotient by \(\mu_s,\operatorname{ev}_s\), regardless of which endpoint is terminal. The determinant is polynomial: \(\mu_s\) and \(\operatorname{ev}_s\) have wedge coefficients divisible by \(s^2\), and adding \(a_0\mu_s\) to \(Y\) gives \((r-s)[P_0M_e(\mu K)-a_0(\mu_r-\mu_s)/(r-s)]\). Here \(s\ne0\) physically: at second its value on \(Q\) is nonzero, and at third \(\mu_0=-\operatorname{ev}_0\) cannot be an earlier two-outside combination, by testing \(Q,XQ\).
+
+* **Actual fourth \(s\):**
+\[
+ F_j=\det\bigl(P_0M_e(X^j(X-s)K)-a_0r^jK(r),\,Y,\,Z,\,\mu_s\bigr)/(r-s)=0,\qquad j=0,1.
+\]
+The three earlier outside rows span the image of \(\nu_e(\mathcal P_2\cdot)\), the second and third comparisons put both primitive rows there, and the actual fourth adds \(\mu_s\) there. The same subtraction removes the \(r\)-part of the third row; the \(s\)-read cancels by the factor \(X-s\) in the first row and the final \(\mu_s\) row. Its cleared first row has already had its factor \(r-s\) removed in the displayed formula; the second exact removal uses the same addition to \(Y\) as above. The real \(r-s\ne0\), with no reversal of a live comparison.
+
+The three literal early orders are \((y,s,w,v_{\rm live},r,e)\), \((y,z,s,w,r,e)\), and \((y,z,w,s,r,e)\). In all cases the actual terminal model \(R_e\) vanishes at both \(r,s\). Use \(A=R_e(r)\) and the degree-three divided difference \(B=(R_e(s)-R_e(r))/(s-r)\).
+
+### One old projection and two exact factor profiles
+
+The degrees of \(N\) in \(s,r,e\) are bounded by \(4,6,1\), and of \(P_0\) by \(3,5,1\). Also \(a_0\) has bounds \(4,1,2\). The \((s,r,e)\) caps are
+\[
+ D:(7,5,3),\qquad F_j:(11,10,5).
+\]
+For \(D\), before removing \(r-s\) the \(s\)-cap after division by \(s^2\) is \(4+4=8\), using the primitive/evaluation wedge degree six. In \(r\) the \(N M_e(\mu K)\) term cancels the leading \(r\)-part of \(Z\) and has cap six; the remaining part has \(1+4+1=6\). For the fourth determinants before the last division, the first row has \(s,r\)-caps \(4,5\); the raw \(Y\) contribution cancels the leading \(r\)-part of \(Z\), while its \(r\)-read correction has cap five. This gives \(s,r\)-caps \(4+4+4=12,\ 5+6=11\). The exact division lowers both. The \(e\)-caps follow from the three raw row degrees \(2,1,0\) or \(2,2,1,0\).
+
+Take the padded \(s\)-resultant of \(B,D\), or of \(B,F_j\), then the padded \(r\)-resultant with \(A\). With \(s\)-pad \(m=7\) or \(11\) for the new determinant, the inner \(r,e\)-caps are \(36,23\) or \(63,37\). The outer caps are \(164,274\), respectively. Every true common finite pair makes these determinants zero even at a degree drop.
+
+Let \(\ell=[X^4]R_e\), \(b_e=R_e(e)\), and \(c_e=b_e-\chi(e)\), with \(\chi=K_3(e,X)\), the ordinary cubic moment reproducing kernel. At 1019 the norm leaders are \(868\) and \(853,333\) at their full caps, with squarefree disjoint \(b_e,c_e,\ell\) of degrees 6,6,2. The exact old factors are as follows.
+
+* **Quartic leader.** For generic \(e\), using the four roots of \(R_e\), the product formula for the nested norm is \(\ell^{n+4m}\) times the product of the new determinant over all twelve ordered distinct pairs, where \((n,m)=(36,7)\) or \((63,11)\). At a simple root of \(\ell\) the cubic coefficient is nonzero, so the reversed quartic has one simple zero at infinity and all other roots are finite. The escaping branch has at most a simple pole in \(e-e_0\). There are three ordered pairs with \(r\) escaping, three with \(s\) escaping, and no pair with both escaping. The largest possible total pole order is \(3(5+7)=36\) or \(3(10+11)=63\). This proves \(\ell^{28}\) or \(\ell^{44}\), respectively, without assuming uniform degrees on that fibre.
+
+* **Zero terminal own value.** At a simple root of \(b_e\), \(R_e\) has four simple roots, one equal to \(e\). The quartic leader and nonzero old clock coefficients used in the normalizations are units. On the branch \(r=e\) at the centre, the three choices of other root \(s\) are distinct. There \(N=0\), since \(R_r=R_e\) at the centre and \(R_e(e)=R_e(s)=0\); also \(a_0=0\). Thus \(Y\) has order at least one, and in the fourth determinants the first row has order at least one as well since \(P_0=N/(r-s)\). This gives \(b_e^3\) for the early projection and \(b_e^6\) for each fourth projection. The exact \(b_e=0\) fibre is restored below; a terminal outside the distinguished pair does not by itself earn \(b_e\ne0\).
+
+* **Reproducing-kernel value.** At a simple root of \(c_e\), the same three moments and nonzero \(V_e(e)\) as before give \(R_e=\chi[1+\beta(X-e)]\). Its four roots are simple, the three \(\chi\)-roots and a distinct extra linear root. The signed functional \(M^e=\mathcal M-b_e^{-1}\operatorname{ev}_e\) annihilates \(\chi\mathcal P_3\), so through degree six it is a three-node rule at the roots of \(\chi\). Together with the deleted \(e\)-weight this is a four-node rule for \(\mathcal M\). At each node \(r\) the reproducing kernel \(K_3(r,X)\) vanishes at the other nodes and its own value is the reciprocal quadrature weight; this follows by testing the four cubic cardinal polynomials in the reproducing identity.
+
+  Take each ordered distinct pair \(r,s\) of the three \(\chi\)-roots. The check separates \(V_e(s)\) from zero there. The synthetic \(P_r\) and \(K_3(r,X)\) reproduce the first three moments of \(r\) and vanish at \(s\); their difference is a multiple of \((X-e)\chi\) by the two-dimensional moment null space and the nonzero evaluation at \(s\). Thus \(P_r(r)=K_3(r,r)\). Since \(M_e=M^e((X-e)\cdot)\), the row \(Y/N\) subtracts exactly the primitive read at the node \(r\). The row \(Z\) also has no contribution at \(r\). These two rows and \(\mu_s\) are therefore dependent. In both determinant profiles the normalized determinant vanishes at each of the six simple ordered pairs, giving \(c_e^6\). The normalizing \(s\) and \(r-s\) factors are nonzero at the required finite centres.
+
+All factors in this proof are characteristic-zero polynomial factors. They come from simple formal branches and the padded products, not a factorization inferred solely from residues. The early quotient after exact deflation by \(b_e^3 c_e^6\ell^{28}\) has degree 54, with residue factors \(23,31\). The fourth projections have residue gcd of degree 160, precisely the monic \(b_e^6 c_e^6\ell^{44}\). The full unit leading coefficients put the monic actual gcd in the valuation ring with degree retained, so the displayed exact factors exhaust that gcd.
+
+### Every exact special fibre and both regular early chronologies
+
+At \(\ell=0\) exactly, \(R_e\) is cubic with unit leading coefficient. In the finite ordered-pair algebra of dimension six, the early row \(D\), or the two fourth rows \(F_j\) together, generate the unit ideal. At \(b_e=0\) exactly, the other three roots after dividing \(R_e\) by \(X-e\) are the only physically allowed \(r,s\). The quartic remains squarefree in the residue, so this removal of the exact \(e\) root cannot miss a colliding reduced but distinct physical root. The corresponding cubic pair algebra again has ideal rank six in each of the three \(b_e\) fields, for the early row and the fourth pair separately.
+
+At \(c_e=0\) exactly, both orientations of the extra linear root versus a \(\chi\)-root fail the finite gcd checks in each of the five conductor fields. Distinctness excludes both old clocks being the extra root. Hence \(\chi(r)=\chi(s)=0\). Now for \(\deg U\le2\), \(\nu_e(\chi U)=\mathcal M((X-e)\chi U)=0\), by reproduction at \(e\). Thus every earlier actual outside read of \(F(\chi)\) before \(s\) is zero in each chronology; the distinguished penultimate \(r\) is later. The actual distinguished row at \(s\) requires \(J\chi(s)=0\). The exact gcd of \(\chi,J\chi\) reduces to one on all five conductor fields, with the cubic leader a unit, so there is no such actual root.
+
+The regular quotient exists only for the early projection. Each degree-23 or degree-31 field has a full-leading quartic, so both old roots are integral at the extended place. The twelve-dimensional ordered-pair algebra by the monic quartic in \(r\) and the monic divided difference in \(s\) does not discard coincident reduced roots. The ideal generated by \(D\) has rank eleven. Its one-dimensional annihilator, normalized by its constant evaluation 1, gives the unique pair; direct substitution checks its old equations. The needed own numerator \(N\) and the reconstruction pivots checked below are units. In particular the actual \(v\ne0\) follows from \(N\ne0\) and the genuine penultimate relation, because \(v=0\) would force \(N=0\).
+
+* **Actual third \(s\).** Set \(W_2=(X-e)(X-w)\), \(A_i=\mathcal M(X^iQW_2)\), \(\Delta=A_1^2-A_0A_2\), \(f_0=s(2r-s)/12,\ f_1=(3r-s)/6\), and \(\Theta=f_0(rA_0-A_1)+f_1(A_2-rA_1)\). The same true third cancellation as in the distinguished-terminal proof gives
+\[
+ N(f_0 A_0^2-f_1 A_0A_1-\Delta/2)
+   +\Theta[N\mathcal M((X-s)W_2)-(r-s)(r-w)a_0]=0 .
+\]
+The first-two pure row and \(Y\) are collinear modulo \(\mu_s,\operatorname{ev}_s\); the determinant with first row \(N M_e((X-s)(X-w)K)-a_0(r-s)(r-w)K(r)\) and the latter three rows \(Y,\mu_s,\operatorname{ev}_s\) is an affine necessity. In both fields the quadratic attains its full cap (so the true \(w\) is integral) and has gcd one with the affine row. There is no root-choice or repeated-quadratic exception.
+
+* **Actual second \(s\).** The true second fixes \(y=s(2r-s)/(2(3r-s))\). The true third outside comparison recovers the fourth clock \(v_{\rm live}\) from the quotient condition \([G_1-v_{\rm live} G_0]=0\), using one of the same two cubic tests annihilating \(\mu_s,\operatorname{ev}_s\). Its scaled \(G_0\) test is a unit in each regular field. The live hull moment gives the third outside clock \(w\), with its actual cardinal numerator a unit. Both exact residue calculations reject \((y-1)(w-1)(v_{\rm live}-1)=0\), which is necessary because the literal support clock \(1\) is neither endpoint in this scope. No assumption on the reduction of an unknown live clock is made without the checked rational reconstruction.
+
+A distinguished first is excluded by its nonzero \(\mu\)-functional. Thus the four \(s\)-positions are exhausted. Together with the previously audited literal-one endpoint, both-distinguished, both-outside, and distinguished-terminal cases, this removes the last endpoint cell for a paid first-old support in this fixed-head nonzero-mean chart. The support-\(a\), support-\(b\) and no-paid-kernel results are separate inputs; there is no claim about zero mean, other heads, or the unrestricted real stage interval.
+
+Run the [shared endpoint-rank replay](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with `--support-one-outside-terminal-all-slots`. It uses the same sealed-field provider and leaves all earlier modes unchanged.
+
+## Completion of the fixed-head nonzero-mean chart
+
+**Theorem.** A real ordinary-order-ten strict SDIRK tableau cannot have width sixteen in the specified causal six-group chart with \(M\mathbf g\ne0\). Keep the fixed protected seven-row head, exact size-five feed and redirects, weighted adjoint, old-before-fresh identification, three distinct old labels and six distinct live groups off the protected hull, with nonzero pooled masses and fresh shares. This does not exclude the remaining zero-grouped-mean cases, other heads or chronologies, or width sixteen without these hypotheses. The unrestricted real strict SDIRK10 interval remains **15–17**.
+
+If the mean kernel on the length-three zero-model space is trivial, apply the [completed no-short-kernel chart](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#completion-of-the-fixed-head-nonzero-mean-chart-without-a-short-mean-kernel). Otherwise choose a nonzero paid length-three kernel vector \(\mathbf k\). The [support localization](#one-supported-old-group-and-its-two-distinguished-reads) makes the kernel on the length-four space one dimensional, and \(X\mathbf k\) belongs to it. Thus \(\mathbf k\) is supported at a single live clock. A non-old group has only its fresh row with nonzero share, which cannot support a nonzero zero-mean vector. The support is therefore \(1,a\) or \(b\).
+
+* At \(b\) the [complete third-old endpoint proof](#complete-endpoint-census-for-the-paid-third-old-kernel) applies: the other two old defects are nonzero by the supported-kernel old-rank argument, so its \(g_2\ne0\) guard is paid.
+* At \(a\) the two-distinguished, both-outside and [exactly-one-distinguished](#exactly-one-distinguished-endpoint-all-three-chronological-cases) endpoint results cover any literal old tap. In particular no assumption \(t=0\) is carried into this union.
+* At \(1\) the literal terminal-one and penultimate-one results, the [both-distinguished](#both-distinguished-endpoints-are-impossible-in-every-early-order) and both-outside cases, and the two opposite one-distinguished endpoint orientations exhaust the endpoints. The latter two sections cover every actual position of the remaining distinguished early label.
+
+The two main kernel alternatives concern the same physical chart. Their union does not impose a decoder.

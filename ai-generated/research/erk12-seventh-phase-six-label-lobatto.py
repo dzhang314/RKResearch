@@ -2461,3 +2461,193 @@ def proper_nonlocal_lobatto_both_raw():
 
 if '--proper-nonlocal-lobatto-both-raw' in args:
     proper_nonlocal_lobatto_both_raw()
+
+
+
+def proper_nonlocal_lobatto_mixed(reverse=False):
+    """Exact localized pole and E8 tests for mixed taps."""
+    import sympy as S
+    from sympy.polys.agca.extensions import FiniteExtension
+    from sympy.polys.rings import ring
+    from math import prod
+    X=S.symbols('X')
+    D=lambda x:132*x**5-330*x**4+300*x**3-120*x*x+20*x-1
+    U=lambda z:-450*z**4+780*z**3-440*z*z+88*z-5
+
+    def frame(p,z):
+        P=lambda q:S.Poly(q,X,modulus=p)
+        inv=lambda a:pow(int(a)%p,-1,p)
+        m=lambda a,b=1:int(a)*inv(b)%p
+        val=lambda q,a:int(q.eval(a))%p
+        J=lambda f:P(sum(int(c)*inv(i[0]+1)*X**(i[0]+1) for i,c in f.terms()))
+        h=inv(2)
+        d=-2*z*inv(U(z))%p
+        F=P(z*X*D(z*X)); jf=J(F); Fh=val(F,h)
+        B=P(X*X*(X-1)**2)
+        Q2=P(5*X**2-5*X+1)
+        M=F.rem(Q2); b=int(M.nth(1)); Fbar=val(M,h)
+        H6=P((X*(1-X))**3)-m(1,64*Fh)*F
+        Hb=P(X-1)*(P(m(1,125)-m(Fbar,64*Fh))*P(X-h)-m(b,1280*Fh))
+        Qstar=(500*Fbar-320*Fh)*P((X-h)**2)+25*b*P(X-h)+16*Fh
+        p2=P(X**3*(X-1)**2*(X-h))
+        j2=J(p2)
+        N=j2-m(val(j2,1),val(jf,1))*jf
+        N=N-m(val(N,h),Fh)*F
+        G=P(X-d)*Q2
+        L2=(N*(B*P(X-h)).invert(G)).rem(G)
+        G0=P(X*(X-1)**2*(X-h))*G
+        num=(N*Hb-m(1,500)*H6*P(X-1)*L2).exquo(G0)
+        den=(P(X-h)*F*Hb-m(1,500)*H6*P(X-1)*Qstar).exquo(G0)
+        assert num.degree()<=2 and den.LC() and den==den.LC()*P(X*(X-1))
+        A,B0,C= [m(num.nth(j), den.LC()) for j in (2,1,0)]
+        cand=H6.exquo(P(X*(X-1)*(X-h)))
+        assert cand.degree()==3 and cand.gcd(P(X-h)*F).degree()==0
+        V=(N*(P(X-h)*F).invert(cand)).rem(cand)
+        return P,F,H6,Hb,A,B0,C,V,cand,N,G0,Qstar,L2,h,d,Q2
+
+    def moments(p,z,K,l):
+        A0,a=ring('a',K)
+        c=lambda x:K.convert(int(x)%p)
+        inv=lambda a:pow(int(a)%p,-1,p)
+        h=inv(2)
+        s,e,g=(1-z)%p,(1-z*h)%p,c(1)-c(z)*l
+        Yw,Y=ring('Y',K)
+        wt=Y*(1-Y)*(Y-s)*(Y-e)*(Y-Yw(g))
+        I=[sum((v*c(inv(k[0]+j+1)) for k,v in wt.items()),K.zero) for j in range(7)]
+        va=[(6*A0(I[j+4])-15*a*A0(I[j+3])+10*a*a*A0(I[j+2]))*inv(30) for j in range(3)]
+        vb=[A0(I[j+3])-a*A0(I[j+2]) for j in range(3)]
+        vc=[A0(I[j+2])-a*A0(I[j+1]) for j in range(3)]
+        H=va[0]*(vb[1]*vc[2]-vb[2]*vc[1])-vb[0]*(va[1]*vc[2]-va[2]*vc[1])+vc[0]*(va[1]*vb[2]-va[2]*vb[1])
+        return A0,a,va,vb,vc,H
+
+    def egcd(A,a,f,g):
+        while g:
+            while f and f.degree()>=g.degree():
+                f-=A(f.LC/g.LC)*a**(f.degree()-g.degree())*g
+            f,g=g,f
+        return f
+
+    def distinct_tests(p,z):
+        _,_,_,_,A,B0,C,V,cand,*_=frame(p,z)
+        out=[]
+        for fac,mult in S.factor_list(cand)[1]:
+            assert mult==1 and fac.is_irreducible
+            K=FiniteExtension(fac.monic())
+            assert K.is_Field
+            l=K.generator
+            c=lambda x:K.convert(int(x)%p)
+            A0,a,va,vb,vc,H=moments(p,z,K,l)
+            Lv=K.zero
+            for i,k0 in V.terms():
+                Lv+=c(k0)*l**i[0]
+            A2=A0(c(A)-Lv); B2=A0(c(B0)+Lv); C2=A0(C)
+            gs=[]
+            for (i,j) in ((0,1),(0,2),(1,2)):
+                N0=va[i]*vb[j]-va[j]*vb[i]; D0=va[i]*vc[j]-va[j]*vc[i]
+                G=A2*(D0-N0)**2 + B2*z*D0*(D0-N0)+C2*z*z*D0**2
+                gs.append(G)
+            G0=H
+            for w in gs:
+                G0=egcd(A0,a,G0,w)
+            out.append((fac.degree(),H.degree(),G0.degree()))
+        return out
+
+    def reverse_frame(p,z):
+        P,F,H6,Hb,A,B0,C,V,cand,N,G0,Qstar,L2,h,d,Q2=frame(p,z)
+        m=lambda a,b=1:int(a)*pow(int(b)%p,-1,p)%p
+        R3=(P(X-1)*L2)*m(1,500)
+        S3=(P(X-1)*Qstar)*m(1,500)
+        G0=P(X*(X-1)**2*(X-h)*(X-d))*Q2
+        assert Hb.degree()==2 and Hb.exquo(P(X-1)).gcd(G0).degree()==0
+        rev=(P(X*(X-1))*(R3+m(1,6)*P(X)*Hb)-(A*P(X**2)+B0*P(X)+C)*S3).exquo(Hb)
+        assert rev.degree()==3 and rev.gcd(Hb*P(X*(X-1)*(X-h)*(X-d))*Q2).degree()==0
+        return rev,H6,Hb,d
+
+
+    def det4(cols,A0):
+        from itertools import permutations
+        ret=A0.zero
+        for perm in permutations(range(4)):
+            sgn=(-1)**sum(perm[i]>perm[j] for i in range(4) for j in range(i+1,4))
+            term=A0(sgn)
+            for j,i in enumerate(perm):term*=cols[j][i]
+            ret+=term
+        return ret
+
+    def check(p,z,delta):
+        rev,H6,Hb,d=reverse_frame(p,z)
+        iv=lambda u:pow(int(u)%p,-1,p)
+        h=iv(2); x,y=(1-delta)*h%p,(1+delta)*h%p
+        out=[]
+        for fac,mult in S.factor_list(rev)[1]:
+            assert mult==1 and fac.is_irreducible
+            K=FiniteExtension(fac.monic())
+            assert K.is_Field
+            l=K.generator
+            A,a,Va,Vb,Vc,H=moments(p,z,K,l)
+            Yy,Y=ring('Y',A)
+            ss=(1-z)%p
+            c=lambda x:K.convert(int(x)%p)
+            ret=lambda q:sum((c(k0)*l**i[0] for i,k0 in q.terms()),K.zero)
+            assert H.degree()==3
+            dd=Vb[0]*Vc[1]-Vb[1]*Vc[0]
+            bb=Va[0]*Vc[1]-Va[1]*Vc[0]
+            cc=Vb[0]*Va[1]-Vb[1]*Va[0]
+            # Actual tail polynomial after canceling R1's one raw root.
+            Ds=D(Y).exquo(Y-ss)
+            # Ma uses exact GF division
+            Ma=Y**2*(6*Y**2-15*a*Y+10*a*a)*iv(120)
+            B4=4*Yy(dd*Ds(a))*Ma-4*Yy(dd*Ma(a))*Ds-Yy(Ds(a))*Y*(Y-a)*(Yy(bb)*Y+Yy(cc))
+            # Build the real normalized early head polynomial from five raw reads.
+            wx,wy,w1,wd,wl = c(x),c(-y),c(5*delta),c(10*iv(delta)*d*d*(d-1)*(d-h)),ret(H6)*(c(10)*ret(Hb)/c(delta)).inverse()
+            pts=[c(x),c(y),c(1),c(d),l]
+            assert len(set(map(str,pts)))==5
+            T,u=ring('u',K)
+            Pint=T.zero
+            for i,t0 in enumerate(pts):
+                other=[v for j,v in enumerate(pts) if i!=j]
+                w=[wx,wy,w1,wd,wl][i]
+                Pint+=T(w/prod(t0-v for v in other))*prod(u-T(t1) for t1 in other)
+            assert Pint.degree()==4
+            Xs,Xv=ring('Xv',A)
+            PV=Xs.from_dict({i:A(c) for i,c in Pint.items()})
+            al=(1-a)*iv(z)
+            G5=prod(Xv-Xs(A(v)) for v in pts)
+            SG=Xv*(Xv-1)*(Xv-h)*(Xv-Xs(A(l)))*sum((Xs(c)*(1-z*Xv)**i[0] for i,c in B4.items()),Xs.zero)
+            G6=G5*(Xv-Xs(al))
+            def rem(v):
+                while v and v.degree()>=4:
+                    v-=Xs(v.LC*A(Pint.LC.inverse()))*Xv**(v.degree()-4)*PV
+                return [v.get((i,),A.zero) for i in range(4)]
+            cols=[rem(v) for v in (SG,G6,Xv*G6,Xv**2*G6)]
+            Ndet=det4(cols,A)
+            gd=egcd(A,a,H,dd)
+            gp=egcd(A,a,H,Ndet)
+            out.append((fac.degree(),H.degree(),gd.degree(),gp.degree()))
+        return out
+
+    if not reverse:
+        p=113
+        roots=[a for a in range(p) if D(a)%p==0]
+        assert roots==[7,21,57,93,107] and 132%p
+        checks=[(z,sorted(distinct_tests(p,z))) for z in roots]
+        assert checks==[(7,[(3,3,0)]),(21,[(1,3,0),(2,3,0)]),(57,[(1,3,0),(2,3,0)]),
+                        (93,[(1,3,0),(2,3,0)]),(107,[(3,3,0)])]
+        print("distinct mixed and distinct checkpoints: p113 five poles, eight factor fields, degree-three pole gcds one",checks)
+    else:
+        p=181
+        zs=[u for u in range(p) if D(u)%p==0]
+        ds=[u for u in range(p) if 5*u*u%p==1]
+        assert zs==[52,81,91,101,130] and len(ds)==2 and 132%p
+        patterns=[[1,2],[1,2],[1,1,1],[1,2],[1,2]]
+        for z,pattern in zip(zs,patterns):
+            for delta in ds:
+                assert sorted(check(p,z,delta))==[(d,3,0,0) for d in pattern]
+        print("reverse equal and distinct checkpoints: both head orders, all eleven factor fields, E8 determinant gcds one")
+
+
+if '--proper-nonlocal-lobatto-distinct-mixed' in args:
+    proper_nonlocal_lobatto_mixed()
+
+if '--proper-nonlocal-lobatto-reverse-equal' in args:
+    proper_nonlocal_lobatto_mixed(True)

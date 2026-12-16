@@ -7357,15 +7357,12 @@ In real ordinary width-twenty DIRK14 with twelve dead positions,
 take \(m=e=6\) and a **dead literal forward origin**. Write \(i_j\)
 for the physical \(j\)-th weighted stage. Then
 \[
-                  i_3\ge11,\qquad i_4\ge14,\qquad i_5\ge16 .
+                  i_3\ge11,\qquad i_4\ge15,\qquad i_5\ge16 .
 \]
 At \(i_3=11\) its actual diagonal is zero and both reflected
 sixth and seventh ranks on the four later dead positions are
-four. At \(i_4=14\) its actual diagonal is zero, global
-\(f_5^-=3\), and the reflected grade-five through grade-seven
-ranks on the two later dead positions are two. If moreover
-\(i_5=16\), its actual diagonal is zero. These are necessary
-conditions on this mask, not an exclusion.
+four. These are necessary conditions on this mask, not an
+exclusion.
 
 **Late support.** By §15.1 the eight weighted labels are distinct
 pinned Lobatto nodes and the forward \(F_6^+\) is dead-supported.
@@ -7458,7 +7455,7 @@ The calibrated \(\ell\) is an affine pencil. The exact
 quadratic-minor check gives a unit degree-two leader and
 coprime reductions in all roles, excluding this case.
 
-**Fourth and fifth weighted cutoffs.** Here \(m_0=3,\ n=16-i_4\).
+**Fourth weighted rank.** Here \(m_0=3,\ n=16-i_4\).
 The three seeded sixth lifts are independent, so \(q_6\le2\).
 If \(n\ge2\), some fifth has nonzero raw read: otherwise the
 first raw's degree-four scalar moments kill all its earlier
@@ -7481,35 +7478,83 @@ forces \(f_5^-=3,\ q_5=q_6=2\). In particular
 \(F_5^-\subset M_5^-\subset F_6^-\) gives raw rank two
 for \(M_5^-\). If \(n>2\), the equal positive late dimensions
 at grades seven and eight contradict invariance as above.
-Thus \(i_4\ge14\), with the asserted ranks and diagonal at
-equality.
+Thus \(i_4\ge14\). At \(i_4=14\) the actual diagonal is zero,
+global \(f_5^-=3\), and the reflected grade-five through
+grade-seven ranks on the two later dead positions are two.
+The [intermediate suffix bounds](https://github.com/dzhang314/RKResearch/blob/f41c28d47be6fc4b6904d798d4a9152b1d564149/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1536-six-shared-labels-and-a-dead-literal-origin-the-weighted-suffix)
+remain pinned.
 
-At \(i_4=14\) the two later raw coordinates are independent
-on \(F_5^-\); any later dead subset keeps this full rank.
-At the fifth weighted cutoff, let \(x,y\) be the two
-nonzero seeded clocks. The anchored \(H=X(X-x)(X-y)\)
-gives a true raw-zero fourth and its fifth clock advance,
-independent on \(x,y\) since \(JH(x)=x^3(2y-x)/12\) and
-the swapped value are nonzero on these pinned roles
-(two proper roots have common residue over five; for a
-unit the proper half is not a Lobatto root). Hence at most
-one dead site follows \(i_5\) by \(f_5^-=3\), so \(i_5\ge16\).
-At equality the two reads detect the entire raw-zero fifth
-and the same commutator gives the zero diagonal. For
-\(i_4>14\) the bound \(i_5\ge16\) is automatic.
+**The fourth boundary is impossible.** Suppose \(i_4=14\), with
+the rank-three true reverse fifth and its two independent raw
+reads just proved. The true fourth has rank two. Let \(U=\{u,v,x\}\)
+be the seeded nonzero clocks before this cut; \(u,v\) are the
+original physical 19 and 18. The two raws are the other two
+positions among 15, 16, 17.
 
-The [shared replay](dirk14-external-clock-replay.py) mode
-`--fully-shared-weighted-suffix` checks both anchored
-banks and both calibrations at \(100279\). The four-seed
-35 sets give the two minor-product groups
-\([32555,84426,51503,51196]\) and
-\([92455,100024,19699,7604]\); the 105 current roles give
-\([88886,88950,58754,11393]\), including all quadratic
-leaders used for the monic lift. The three-seed 35 sets
-give \([59025,10437]\) without/with unit, and the 140 current roles
-give \([25545,15420,45465,16695,14850]\).
-This is a fixed actual pinned-role check, not a sample
-of tableau coefficients.
+If the cubic is active at three or more distinct clocks, the
+fifth is \(d\mathcal P_2(Y)\) and the fourth \(d\mathcal P_1(Y)\).
+The two raw cubes are nonzero at distinct clocks \(\theta,\eta\).
+The true fifth \(\Delta H\), \(H=X\prod_U(X-i)\), is raw-zero
+and has nonzero seeded reads \(-JH(i)\): its marked input is
+zero strictly before the cut. Its quadratic multiplier has
+roots \(\theta,\eta\), both distinct from the seeded labels.
+Thus the three normalized seed cubes satisfy
+\(d_i\propto JH(i)/[(i-\theta)(i-\eta)]\), with \(d_u=u^3/6\).
+The actual \(u,v\) moments fix the affine ratios
+\(E=\Delta X^3/d,\ Z=Nd/d\), retaining their current diagonals.
+
+Take \(\theta\) to be the first actual raw. Before \(x\), only
+the two positive seeds \(u,v\) can contribute to its scalar reads.
+Its first positive moment is zero and the second is its cube;
+the actual third therefore forces \(E(\theta)=u+v\).
+After \(x\), the true \(x\)-row moments through power three
+determine its three seeded taps, including the diagonal.
+These fix \(Q=NYd/d\) by its three values on \(U\).
+At \(\theta\) the exact strict taps
+\(\alpha_i=N_{\theta i}g_i/d_\theta^{\rm phys}\) on \(U\)
+are the solve for positive moments \(0,1,E(\theta)\).
+The true \(N(Y-\theta)d\) masks the current diagonal and
+requires \(\sum_U(i-\theta)\alpha_i d_i-Q(\theta)+\theta Z(\theta)=0\).
+Both residuals are nonzero in every actual pinned role.
+
+With exactly two active clocks, \(d,Yd\) separate their true
+fourth components. Causal same-clock subtraction concentrates
+each on one actual coordinate axis, carrying the seed and
+preserving the true word spaces. The first two distinct nonzero
+**nonaxis** seeded labels \(x,y\) exist: the eight original
+distinct live labels supply them even after removing the two
+heads, and a newly seeded repeat may be a nonaxis label.
+The marks \(p=X(X-x)(X-y),Xp\) through the second such row
+can be matched on the two axes by their genuine fourth lifts;
+all other available marked inputs vanish. Advancing and
+subtracting the scalar discrepancies pays independent fifth
+reads \(Jp,J(Xp)\) at the two nonaxis positions (determinant
+\(-x^3y^3(y-x)^3/120\)). Along with the axes this contradicts
+fifth rank three.
+
+With one active clock, causally concentrate its cubic on the
+first seeded head \(u\) and write \(Z_0=Nd\).
+The true fourth is \(\langle d,Z_0\rangle\), detected at the
+head and the next seeded clock \(v\). If \(YZ_0\) adds rank,
+the fifth is \(\langle d,Z_0,YZ_0\rangle\) and the
+[actual typed transfer of §16.10](#the-typed-fifth-residual-covers-the-small-kernels)
+applies to the first three distinct nonaxis seeded labels
+with its existing reflected-unit coverage. Otherwise
+\((Y-v)Z_0\in\mathbb R d\), so \(Z_0\) vanishes off the axis
+away from \(v\). An earliest seeded nonaxis repeat at \(u\)
+before any new seeded clock \(z\) would be fourth-clean.
+Its zero \(Nd\) kills the head tap, so the true scalar
+hull \(X(X-v)(X-u)\) has zero input there and a nonzero
+integral. Without such a repeat the first \(z\) has the
+same contradiction with \(X(X-v)(X-z)\). The half-factor
+is nonzero for two proper pinned clocks by their common
+unit residue over five, and a proper half cannot pair with
+the reflected unit. Zero-seed sites add no marked input.
+
+This exhausts \(i_4=14\). The same replay adds the 2520
+ordered cyclic roles at \(100279\), with residual products
+\([64998,90247]\); the earlier suffix receipts and the
+typed bank are unchanged.
 
 ## 16. A live literal origin delays the first nonzero live to stage nine
 

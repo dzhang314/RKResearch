@@ -997,10 +997,53 @@ def check_fully_shared_weighted_suffix():
         print("fully shared weighted suffix:",p,m,n,products,nc,current)
 
 
+def check_fully_shared_fourth_boundary():
+    """Actual first-raw moments in the two clock-cyclic orders."""
+    p=100279
+    R=[1,26138,39768,49844,50436,60512,74142]
+    I,H,ev,L,J,det,_,_=helpers(p,R[1:])
+
+    def m(k,x):return x**(k+1)*I(k+1)%p
+    def row(S,M):return {x:sum(a*b for a,b in zip(L(S,x),M))*I(x)%p for x in S}
+    def delta(taps,x,k):
+        return (sum(a*y**k for y,a in taps.items())-m(k,x))%p
+
+    count=0;products=[1,1];unit=[0]*4
+    for u,v,x in permutations(R,3):
+        U=[u,v,x];H3=H([0,*U])
+        au={u:u*I(2)%p}
+        for theta,eta in permutations([z for z in R if z not in U],2):
+            a0={y:J(H3,y)*I((y-theta)*(y-eta))%p for y in U}
+            assert all(a0.values()),(U,theta,eta,a0)
+            scale=u**3*I(6*a0[u])
+            d={y:z*scale%p for y,z in a0.items()}
+            av=row([u,v],[m(1,v),m(2,v)+d[v]])
+            Eu=3*u*I(2)%p
+            Ev=delta(av,v,3)*I(d[v])%p
+            def E(y):return (Eu+(y-u)*(Ev-Eu)*I(v-u))%p
+            early=(E(theta)-u-v)%p
+            Zu=u*I(2)%p
+            Zv=sum(a*d[i] for i,a in av.items())*I(d[v])%p
+            def Z(y):return (Zu+(y-u)*(Zv-Zu)*I(v-u))%p
+            ax=row(U,[m(1,x),m(2,x)+d[x],m(3,x)+E(x)*d[x]])
+            Q={y:sum(a*i*d[i] for i,a in rr.items())*I(d[y])%p
+               for y,rr in ((u,au),(v,av),(x,ax))}
+            ar=row(U,[0,1,E(theta)])
+            late=(sum(a*(i-theta)*d[i] for i,a in ar.items())
+                  -sum(val*ev(L(U,y),theta) for y,val in Q.items())+theta*Z(theta))%p
+            assert early and late,(U,theta,eta)
+            products=[products[0]*early%p,products[1]*late%p]
+            count+=1
+            unit[0 if 1 in U else 1 if 1==theta else 2 if 1==eta else 3]+=1
+    assert (count,products,unit)==(2520,[64998,90247],[1080,360,360,720])
+    print("six-shared dead-origin fourth-weighted cyclic:",p,count,unit,products)
+
+
 if __name__=="__main__":
     import sys
     if sys.argv[1:]==["--fully-shared-weighted-suffix"]:
         check_fully_shared_weighted_suffix()
+        check_fully_shared_fourth_boundary()
         raise SystemExit(0)
     if sys.argv[1:]==["--exterior-reverse-rank"]:
         check_exterior_reverse_rank()

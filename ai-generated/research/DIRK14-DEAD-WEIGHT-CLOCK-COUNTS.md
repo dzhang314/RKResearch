@@ -3321,3 +3321,147 @@ labels would all be proper, and all three pairs
 would violate the fourth-live fit. Thus the third
 late dead follows the live unit strictly. No
 grade-six paired-block vanishing is assumed.
+
+### 15.9. The two-late equality is impossible
+
+Assume \(i_a=9,\ R\ne0\) in the same pinned mask with exactly
+two late dead stages. By §15.8 both follow the first four
+nonzero live reflected rows in reverse. Thus \(u,v,w,x\)
+are at physical \(19,18,17,16\), all before either dead
+copy. At least one of \(u,v,w\) is matched by the clean
+triple condition. The three cases below exhaust the two
+distinct proper dead labels. All prefix calculations refer
+to these actual live rows, diagonally normalized by their
+nonzero seeds; no ordinary rooted order is assumed for
+the normalized reflected crop.
+
+**Only one of the first four labels is matched.**
+Let \(\mu\in\{u,v,w\}\) be that label, and use normalized
+live cubic reads in \(q=T_d(\mu)/(\omega_\mu d_\mu)\).
+This is the split variable of §15.6 directly from the
+cubic cofactor; no shear of the other late copy is needed.
+With \(x\) unpaired, the four cubic reads have the same
+\(q\)-dependence as the previous prefix. Thus row \(w\)
+gives the same \(F(q)=0\), and the unit \(H_x\) in §15.7
+fixes the five actual taps of row \(x\).
+
+By \(F_5^-=K_5\), for each \(f=D_5,A_*Y_*d\) the
+individual live \(f/d\) is quadratic, including the active
+matched label \(\mu\). Interpolate it from the actual
+\(u,v,w\) reads and compare the predicted \(f_x\)
+with the reconstructed row \(x\). Both differences are
+units in the monic \(F\)-quotient. This excludes a late
+copy at the fifth live label when there are just two.
+
+**The fourth label and one of the first three are matched.**
+Again the first triple is governed by the same monic
+quadratic. Allow \(D=d_x\) to be arbitrary, even zero.
+Write \(E(\xi),Z(\xi)\) for the affine \(e/d,Ad/d\)
+ratios, and \(K(\xi)\) for the quadratic \(A_*Y_*d/d\)
+ratio, read at the initial anchors. On the distinct
+earlier nodes \(0,u,v,w\), write \(p_i\) for the cardinal
+basis, with \(i\) the input clock. Put
+\(P(X)=X(X-u)(X-v)(X-w)\). The quadratic
+\(L=(\Delta^-P)/d\) is determined from the true
+\(-JP(i)/d_i\) reads at \(u,v,w\).
+At \(x\) the only nonzero scalar marked input from \(P\)
+is its current diagonal. Therefore that diagonal and the
+four earlier taps are
+\[
+ \begin{split}
+ a(D)&=\frac{JP(x)+D L(x)}{P(x)},\\
+ \alpha_i(D)&=Jp_i(x)+D\big([X^2]p_i+[X^3]p_i\,E(x)\big)
+                                      -p_i(x)a(D).
+ \end{split}
+\]
+They are affine in \(D\). The actual \(Ad,A_*Y_*d\)
+conditions require
+\[
+ \begin{split}
+ R_0(D)&=\sum_i\alpha_i(D)d_i+a(D)D-Z(x)D=0,\\
+ R_1(D)&=\sum_i(i-x)\alpha_i(D)d_i-(K(x)-xZ(x))D=0.
+ \end{split}
+\]
+The second has no diagonal contribution. Its affine slope
+is a checked unit in the same quadratic quotient, fixing
+\(D\), and the resulting \(R_0(D)\) is a unit. No division
+by \(D\) or by an inactive live read was made.
+
+For each of these two cases the shared replay checks
+\(30\cdot60\cdot3\cdot2=10800\) roles in the same
+100279 split quotient. The two quadratic-fit residual
+products in the first case are \(41841,53176\), and
+the affine-pivot and remaining residual products in the
+second case are \(29337,62216\). The formal roles even
+allow a reflected unit match; the actual dead matches
+are proper.
+
+**Both matches are among the first three.**
+Let \(\rho\) be the unpaired initial label and
+\(\lambda_\xi=\omega_\xi P_{\mathcal S}'(\xi)\). Then
+\(D=d_x=(\lambda_\rho/\lambda_x)d_\rho\), since \(x\)
+is also unpaired. Set \(t=d_v,\ z=d_w\); both are
+nonzero by the pinned hull and cyclicity in §15.8, and
+\(d_u=u^3/6\). Construct the actual candidate row \(w\)
+from its four scalar primitives as above and let \(S_w\)
+be its \(Ad\) residual. Construct row \(x\) by the same
+\(a(D),\alpha_i(D)\) model and keep its two residuals
+\(R_0,R_1\). These are now three equations in \(t,z\).
+
+The common Laurent support after dividing the residuals
+by the respective nonzero cubic \(z,D,D\) is contained in
+\[
+               \operatorname{span}\{1,t,z,t^{-1},z^{-1},t/z,z/t\}.
+\]
+To see this without inferring degrees from reduction,
+the \(v\)-row taps are affine in \(t\), so \(e_v\) is affine
+and \((Ad)_v\) is at most quadratic. Thus \(E\) has just
+the terms \(1,t^{-1}\), and \(Z\) has \(1,t,t^{-1}\).
+The scalar \(w\)-row taps are in the span of \(1,z,z/t\).
+Multiplying them by the cubic inputs and dividing by \(z\)
+puts both \(S_w/z\) and the \(w\)-ratio for \(A_*Y_*d\)
+in the displayed support. Its \(u,v\) ratios and hence
+\(K(x)\) are in that support too. The \(L(x)\) terms
+are \(1,t^{-1},z^{-1}\); therefore each row-\(x\) tap is
+a constant plus \(D\) times a combination of those terms.
+Here \(D\) is a nonzero constant times one of \(1,t,z\).
+The earlier input ratios \(d_i/D\) and the normalized
+terms in \(R_0/D,R_1/D\) therefore stay in the same
+support, including the diagonal in \(R_0/D\).
+
+Multiply each by \(tz\) and homogenize to degree three
+in \(T,Z,W\), with \(t=T/W,\ z=Z/W\).
+The seven possible terms are
+\[
+       TZ W,\quad T^2Z,\quad TZ^2,\quad ZW^2,\quad
+                    TW^2,\quad T^2W,\quad Z^2W .
+\]
+They are all mixed: none is a pure power of one
+variable. Multiplication of each cubic by the six
+degree-two monomials gives 18 columns in the degree-five
+space spanned by the 18 mixed monomials
+(\(\binom72-3=18\)); a mixed monomial cannot become
+pure on multiplication. The shared replay checks that
+this square map is invertible in every split component.
+Hence its image over the characteristic-zero ordered-root
+algebra contains \(T^4W\). At an actual solution all
+columns vanish at \((t,z,1)\), while \(T^4W=t^4\ne0\).
+This contradicts the actual rows without any division by
+an auxiliary leading coefficient.
+
+For each position of \(\rho\) there are
+\(30\cdot(4\cdot3)\cdot3\cdot2=2160\) roles: the ordered
+proper matched labels, then the unpaired \(\rho,x\)
+from the remaining shared labels. The mixed-quintic
+determinant products are \(56738,56738,95074\) at
+100279. All only-scalar denominator guards are
+cardinal, cofactor or nonzero clock factors; the split
+unit lift is the same as above. The replay uses exact
+modular arithmetic for the square maps.
+
+This excludes the exact two-late \(R\ne0\) equality,
+not a smaller \(i_a\). Combining §§15.5–8 and the
+intermediate retap, any remaining \(i_a=9\) tableau
+in the pinned five-shared mask has exactly three late
+dead stages and \(i_b=11\). No unrestricted order-fourteen
+stage bound changes.

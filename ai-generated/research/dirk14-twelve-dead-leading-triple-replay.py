@@ -54,7 +54,61 @@ class Q2:
     def inverse(x):
         return Q2(x.a-x.f1*x.b,-x.b)*I(x.norm())
 
+
+class Laurent:
+    """A bivariate Laurent polynomial in the two initial cubic reads."""
+    __slots__=('coef',)
+
+    def __init__(self,a=0,ij=(0,0)):
+        if isinstance(a,dict):
+            self.coef={k:v%p for k,v in a.items() if v%p}
+        else:
+            self.coef={ij:a%p} if a%p else {}
+
+    def __add__(a,b):
+        if not isinstance(b,Laurent):
+            b=Laurent(b)
+        c=a.coef.copy()
+        for xy,v in b.coef.items():
+            c[xy]=(c.get(xy,0)+v)%p
+        return Laurent(c)
+
+    __radd__=__add__
+
+    def __neg__(a):
+        return Laurent({ij:-v for ij,v in a.coef.items()})
+
+    def __sub__(a,b):
+        return a+(-b)
+
+    def __rsub__(a,b):
+        return b+(-a)
+
+    def __mul__(a,b):
+        if not isinstance(b,Laurent):
+            return Laurent({ij:v*b for ij,v in a.coef.items()})
+        c={}
+        for (i,j),v in a.coef.items():
+            for (k,l),w in b.coef.items():
+                xy=(i+k,j+l)
+                c[xy]=(c.get(xy,0)+v*w)%p
+        return Laurent(c)
+
+    __rmul__=__mul__
+
+    def __mod__(a,prime):
+        assert prime==p
+        return a
+
+    def monomial_inverse(a):
+        assert len(a.coef)==1
+        (i,j),b=next(iter(a.coef.items()))
+        return Laurent(I(b),(-i,-j))
+
+
 def I(x):
+    if isinstance(x,Laurent):
+        return x.monomial_inverse()
     if isinstance(x,Q2):
         return x.inverse()
     x%=p
@@ -105,6 +159,25 @@ def det(A):
                 A[i][z]=(A[i][z]-k*A[j][z])%p
     return out
 
+
+mixed_cubic={(0,1),(0,2),(1,0),(1,1),(1,2),(2,0),(2,1)}
+quadratics=[(i,j) for i in range(3) for j in range(3-i)]
+mixed_quintic=[(i,j) for i in range(6) for j in range(6-i)
+               if (i,j) not in ((0,0),(5,0),(0,5))]
+mixed_index={ij:i for i,ij in enumerate(mixed_quintic)}
+assert len(mixed_quintic)==18
+
+def mixed_determinant(cubics):
+    # Homogenize in W, then multiply each mixed cubic by six quadratics.
+    E=[[0]*18 for _ in range(18)]
+    for k,f in enumerate(cubics):
+        assert set(f.coef)<=mixed_cubic
+        for l,(a,b) in enumerate(quadratics):
+            for (i,j),v in f.coef.items():
+                E[mixed_index[(i+a,j+b)]][6*k+l]=v
+    return det(E)
+
+
 def interp(values):
     m=len(values)
     cols=card(list(range(1,m+1)))
@@ -133,6 +206,12 @@ early_count=0
 early_product=1
 cyclic_counts=[0]*4
 cyclic_products=[1]*4
+match_counts=[0]*4
+match_products=[1]*4
+mixed_counts=[0]*3
+mixed_products=[1]*3
+tv=Laurent(1,(1,0))
+zw=Laurent(1,(0,1))
 full_nodes=[0,1]+proper
 weights={x:at(J(f),1) for x,f in zip(full_nodes,card(full_nodes))}
 assert all(weights.values())
@@ -146,6 +225,11 @@ def cyclic_record(i,z,role):
     assert z,(i,role)
     cyclic_counts[i]+=1
     cyclic_products[i]=cyclic_products[i]*z%p
+
+def match_record(i,z,role):
+    assert z,(i,role)
+    match_counts[i]+=1
+    match_products[i]=match_products[i]*z%p
 
 for h,R in permutations(proper,2):
     shared=[1]+[x for x in proper if x not in (h,R)]
@@ -212,10 +296,31 @@ for h,R in permutations(proper,2):
             fstar=(dot(row3,[0,du,dv,dw])-Zw)%p
             return [row1,row2,row3],target,fstar
 
-        JP=J(hull(uvw))
+        P=hull(uvw)
+        JP=J(P)
         marks={t:at(JP,t) for t in (u,v,w)}
         assert all(marks.values())
         lam={t:omega[t]*Hprime[t]%p for t in (u,v,w)}
+        def fourth_model(d,rows,target,x):
+            # Return the actual row-x data affine in the not-yet-set cubic D.
+            er,zr=target(x,ratio=True)
+            L=[at(f,x) for f in phi]
+            kr=dot(L,[grade5(row,uvw[:len(row)],d,t)[1]*I(d[t])
+                      for t,row in zip((u,v,w),rows)])
+            lr=dot(L,[-marks[t]*I(d[t]) for t in (u,v,w)])
+            H=I(at(P,x))
+            dia0,dia1=at(JP,x)*H,lr*H
+            a0=[at(J(f),x)-dia0*at(f,x) for f in Qw]
+            a1=[f[2]+f[3]*er-dia1*at(f,x) for f in Qw]
+            return zr,kr,dia0,dia1,a0,a1
+
+        def fourth_residuals(d,x,D,model):
+            zr,kr,dia0,dia1,a0,a1=model
+            earlier=[a+b*D for a,b in zip(a0,a1)]
+            r0=dot(earlier,[d[t] for t in uvw])+(dia0+dia1*D)*D-zr*D
+            r1=dot(earlier,[(t-x)*d[t] for t in uvw])-(kr-x*zr)*D
+            return r0,r1
+
         for matched,mu in enumerate((u,v,w)):
             role=(h,R,u,v,w,mu)
             mu_i=matched+1
@@ -309,6 +414,34 @@ for h,R in permutations(proper,2):
                 counts[matched]+=1
                 products[matched]=products[matched]*detmul%p
 
+                # If x is also matched, its cubic D may be zero.
+                model=fourth_model(d,rows,target,x)
+                zr,kr,_,_,a0,a1=model
+                typed=[(t-x)*d[t] for t in uvw]
+                rhs=dot(a0,typed)
+                slope=kr-x*zr-dot(a1,typed)
+                match_record(2,slope.norm(),role+(x,))
+                Dlive=rhs*I(slope)
+                r0,r1=fourth_residuals(d,x,Dlive,model)
+                assert (r1.a,r1.b)==(0,0)
+                match_record(3,r0.norm(),role+(x,))
+
+                # With both matches among u,v,w, reinterpret mu as
+                # the sole unpaired initial label rho. The current x
+                # is unpaired too; here t,z are the cubic reads v,w.
+                if all(t!=1 for t in (u,v,w) if t!=mu):
+                    rho=mu
+                    bd={0:Laurent(),u:Laurent(pow(u,3,p)*I(6)),v:tv,w:zw}
+                    chi=omega[rho]*Hprime[rho]*I(omega[x]*Hprime[x])%p
+                    bd[x]=chi*bd[rho]
+                    br,bt,fw=actual_prefix(bd)
+                    R0,R1=fourth_residuals(bd,x,bd[x],fourth_model(bd,br,bt,x))
+                    shift=tv*zw*I(bd[x])
+                    z=mixed_determinant((tv*fw,shift*R0,shift*R1))
+                    assert z,role+(x,)
+                    mixed_counts[matched]+=1
+                    mixed_products[matched]=mixed_products[matched]*z%p
+
                 # For copies at 14 or 15, physical row 16 is instead
                 # the unique live x. Solve its fifth actual input.
                 xx=uvw+[x]
@@ -322,6 +455,12 @@ for h,R in permutations(proper,2):
                 rowx=[b-diag*l for b,l in zip(B,Lx)]+[diag]
                 profiles={t:grade5(row,xx[:len(row)],d,t)
                           for t,row in zip((u,v,w,x),rows+[rowx])}
+                # Only mu matched among first four: globally cyclic F5
+                # makes the quadratic fit direct on all three actual reads.
+                for k in (0,1):
+                    model=dot([at(f,x) for f in phi],
+                              [profiles[t][k]*I(d[t]) for t in (u,v,w)])
+                    match_record(k,(profiles[x][k]-d[x]*model).norm(),role+(x,))
                 other=[t for t in (u,v,w,x) if t!=mu]
                 QU=card(other)
                 QX=card(xx)
@@ -357,3 +496,7 @@ print("early-pair hulls k=4:",early_count,early_product)
 assert cyclic_counts==[360,6480,6480,6480]
 assert cyclic_products==[11196,46017,35705,47277]
 print("two early, one-early pivot, before-third, after-third:",cyclic_counts,cyclic_products)
+assert match_counts==[10800]*4 and match_products==[41841,53176,29337,62216]
+print("one match; fourth-clock pivot and residual:",match_counts,match_products)
+assert mixed_counts==[2160,2160,2160] and mixed_products==[56738,56738,95074]
+print("two initial matches, mixed quintic:",mixed_counts,mixed_products)

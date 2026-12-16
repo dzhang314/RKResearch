@@ -2,7 +2,7 @@
 
 **Result.** In the real, ordinary order-10, width-16 fixed-head causal physical chart with nonzero mean defect and no length-three pure mean kernel, if the terminal live clock is one of the three old labels, both of the first two live clocks must be outside that set. This covers both old families and all allowed mask and penultimate types in the covered chronologies. It is a necessary condition on this chart, not an unrestricted exclusion of width 16.
 
-The [weighted mean argument](SDIRK16-NONZERO-MEAN-NO-EARLY-KERNEL.md) gives the two old families and makes the nonzero second component automatic. With a new first live clock and an old second, apply the [complementary proof](SDIRK16-COMPLEMENTARY-OLD-TERMINAL-EARLY-OLD.md) or the affine proof below. With an old first clock, the second clock is either old or new; the final two sections treat these separately. The [off-endpoint mask exclusion](SDIRK16-OLD-TERMINAL-OFF-MASK.md) is used where applicable. The case with both initial live clocks new and an old terminal remains open. The unrestricted real strict SDIRK10 bound is still **15–17 stages**.
+The [weighted mean argument](SDIRK16-NONZERO-MEAN-NO-EARLY-KERNEL.md) gives the two old families and makes the nonzero second component automatic. With a new first live clock and an old second, apply the [complementary proof](SDIRK16-COMPLEMENTARY-OLD-TERMINAL-EARLY-OLD.md) or the affine proof below. With an old first clock, the second clock is either old or new; the sections below treat these separately. The [off-endpoint mask exclusion](SDIRK16-OLD-TERMINAL-OFF-MASK.md) is used where applicable. The other old-terminal chronologies start with two non-old live clocks. The unrestricted real strict SDIRK10 bound is still **15–17 stages**.
 
 ## Affine old terminal with a non-old first and an old second
 
@@ -280,11 +280,11 @@ not Lean proofs.
 Keep the same real ordinary order-ten framed width-sixteen
 fixed-head chart with nonzero grouped defect mean and no pure
 mean-kernel generator through length three. Suppose the first
-two live clocks \(y,z\) are old. In either regular old family
-(all old \(K(i)\ne0\), \(\gamma\ne0\), and the standing
-denominator guards), this is impossible **without a hypothesis
-on the terminal or penultimate**. The argument does not use a
-mask condition at a later site.
+two live clocks \(y,z\) are old. With nonzero old defects and
+the standing old denominator guards, this is impossible
+**without a hypothesis on the terminal or penultimate** in
+either old family, including affine \(\gamma=0\). The argument
+does not use a mask condition at a later site.
 
 ### Use a primitive instead of the terminal model
 
@@ -306,11 +306,13 @@ Writing \(s_{zy}V_y=-C(z)V_z\) for the only second-row tap,
  Z_z=-[1+(z-y-2)C(z)]V_z .
 \]
 
-Apply one paid primitive to \(X\mathbf V\). The input is
-old-null and has length at most three, so its primitive is
-covered by the same length-four correction as an endpoint
-model; its actual mean is \(S(X\mathbf V)\) and its model is
-\(R=J(XK)\). Let \(F_R\) be the old interpolant of \(R/K\).
+Apply one paid primitive to \(X\mathbf V+E Q\). The literal
+old hull \(E Q\) reads zero on both first old sites, as does
+its primitive by causality. Thus the extra input leaves both
+first primitive reads equal to those of \(S(X\mathbf V)\),
+but it changes the model to \(R=J(XK+Q)\). This is an old-null
+length-three input and a paid length-four primitive. Let
+\(F_R\) be the old interpolant of \(R/K\).
 At \(x=y,z\) the corrected mean is the actual primitive mean
 minus \(F_R(x)V_x\). At \(y\) its coefficient on \(\mathbf Z\)
 is therefore \(\beta=F_R(y)-y\). At \(z\) its primitive mean
@@ -325,7 +327,7 @@ endpoint, or fitted strict coefficient.
 
 ### A dozen exact polynomial comparisons
 
-Write \(K=K_n/k_s\), \(C=C_n/c_s\), and \(R_n=J(XK_n)\).
+Write \(K=K_n/k_s\), \(C=C_n/c_s\), and \(R_n=J(XK_n+k_sQ)\).
 At either old row \(F_R(x)=R_n(x)/K_n(x)\). Clear the
 nonzero \(c_s K_n(y)K_n(z)\) in the preceding equation.
 The monic gcd of the resulting numerator with \(C_n(y)\)
@@ -334,30 +336,21 @@ is the same for either choice of the other old clock \(z\):
 | Old family | \(y=1\) | \(y=a\) | \(y=b\) |
 | --- | --- | --- | --- |
 | \(b=4-a\) | \(a^2-4a+2\) | \(1\) | \(1\) |
-| \(b=2a-1\) | \((a-3)S_2\) | \(a-2\) | \(D\) |
+| \(b=2a-1\) | \(S_2\) | \(1\) | \(D\) |
 
 Here \(S_2=a^2-4a+2\), \(D=a^3-7a^2+10a-2\).
 For the complementary case the nonconstant gcd is
 \(-2K(a)\), excluded by the old-defect guard.
-In the affine case \(D,S_2\) are nonzero and \(a=2,3\)
-would make \(\gamma=0\). No regular roots remain.
-The replay uses existing exact old polynomials, not the
-sealed interval head or a root cover for these comparisons.
-It does not exclude genuinely non-old terminals at affine
-\(\gamma=0\) or another unguarded ingress.
+In the affine case the only possible gcd factors are
+the forbidden denominators \(D,S_2\). No additional factor
+occurs at the zero primitive scale \(a=2,3\), so the same
+polynomial comparison now covers both of those cases. Its
+replay uses no sealed moments or numerical root cover.
 
-### Preserved exceptional cases
+### The missing-old-defect ingress
 
-For an old terminal, the earlier zero-scale test remains.
-At \(a=2,3\) with \(\gamma=0\), use its normalized model
-\(R_T\) and the same \(\mathbf Z\) ratios on the first two
-rows:
-\[
- F_{R_T}(z)-[1+(z-y-2)C(z)]F_{R_T}(y)=0.
-\]
-All four old-terminal cuts separate by more than \(32\).
 The [previous replay](https://github.com/dzhang314/RKResearch/blob/0e8d44e07b5b590c33c23c437aaf61674c3e2116/ai-generated/upper-bounds/real-algebraic/sdirk16-nonsparse-old-terminal-two-old-start.py)
-preserves the original regular old-terminal comparisons.
+preserves the earlier terminal-specific interval checks.
 
 In the affine case \(K(b)=0\), the previous first-row
 obstruction did not require the terminal to be old. An
@@ -371,10 +364,9 @@ its pure-kernel coefficient to vanish. The equation at
 all three exact cuts separate by more than \(1/32\).
 
 Run the existing `sdirk16-nonsparse-old-terminal-two-old-start.py`
-(with `--regular-only` for the symbolic comparisons alone).
-This retains the old-terminal ingress and extends only the
-regular two-old-start chronology, not the unrestricted
-real stage bound.
+(with `--symbolic-only` or the previous `--regular-only` for
+the exact polynomial comparisons). This is a two-old-start
+exclusion, not an unrestricted real stage bound.
 
 ## Old terminal with an old first and a non-old second
 
@@ -392,9 +384,9 @@ The prior two-old-start proof already excludes an old
 first label when \(g_b=0\). Otherwise all old \(g_i\ne0\).
 The first old row cannot be masked by the pure commutator
 line argument, so \(V_y\ne0\) and \(C(y)=0\).
-There are the same six complementary terminal choices,
-twenty affine with \(\gamma\ne0\), and four affine with
-\(\gamma=0\) as in that proof.
+The old first-clock factors give six complementary terminal
+choices, twenty affine with \(\gamma\ne0\), and four affine
+with \(\gamma=0\).
 
 ### Reduce the unknown second clock to a quadratic
 
@@ -671,3 +663,37 @@ with `--fresh-terminal`. Its original old-terminal replay
 remains the default and is unchanged. This is a written
 exact-arithmetic chart exclusion, not a Lean theorem or a
 new unrestricted real stage bound.
+
+## Consequence: the first live clock is always non-old
+
+Keep the real ordinary order-ten width-sixteen fixed-head causal
+chart, with the actual feed, protected isolation, weighted adjoint,
+distinctness and nonzero-share hypotheses, nonzero grouped defect
+mean and no pure mean kernel through length three. Under **these
+guards**, an old first live clock is impossible, with no further
+restriction on masks or either endpoint.
+
+The two old families follow from the initial paid identities:
+\(g_2\ne0\); the complementary case has \(K(b)=K(a)=g_2\);
+and the affine denominator \(D\) is nonzero on a distinct
+actual old frame. Always \(K(1)=1/2\) and \(K(a)\ne0\).
+The affine case \(K(b)=0\) already rules out an old first clock
+by the first-site proof above, independently of endpoints.
+Otherwise all three old defects are nonzero. The old-null rank
+allows at most one mask, independently of the endpoint labels.
+
+| Terminal \(T\), penultimate \(\tau\) | Old-first possibilities ruled out |
+| --- | --- |
+| \(T\) old, either \(\tau\) | The old-terminal ingress above, for either second-clock type and every allowed mask. |
+| \(T,\tau\) non-old | The [neither-endpoint-old exclusion](SDIRK16-NONZERO-MEAN-NO-EARLY-KERNEL.md) for both old families. |
+| \(T\) non-old, \(\tau\) old, second clock old | The terminal-independent two-old-start proof, including affine \(\gamma=0\), for every mask. |
+| \(T\) non-old, \(\tau\) old, second clock non-old | The biquadratic proof above for zero masks or a sole mask at \(\tau\); the [off-penultimate-mask proof](SDIRK16-OLD-TERMINAL-OFF-MASK.md#non-old-terminal-old-penultimate-mask-off-the-endpoints) for a mask at any other old site. |
+
+The affine \(\gamma=0\) cases use their genuine paid rows,
+and the \(K(b)=0\) ingress does not divide by the missing old
+defect. Thus there is no leftover old-first mask or endpoint
+case inside this chart. This argument does **not** exclude
+fresh-first chronologies; in particular it does not settle a
+non-old terminal with old penultimate, zero masks or sole
+penultimate mask, and non-old first live clock. The unrestricted
+real strict SDIRK10 bound remains **15–17 stages**.

@@ -108,6 +108,116 @@ beside the affine-old-pair and complementary providers.
 This is a written proof with exact directed arithmetic,
 not a Lean proof or an unrestricted stage bound.
 
+## Non-old terminal, old penultimate, mask off the endpoints
+
+**Result.** In the same real ordinary order-ten fixed-head physical
+chart with nonzero grouped defect mean and no pure mean kernel
+through length three, let the terminal \(T\) be non-old and the
+penultimate \(\tau\) old. A sole old mask \(c\ne\tau\) is
+impossible in both old families, regardless of the first two
+live clocks. Keep the shared feed, protected isolation, weighted
+adjoint and distinct nonzero-share hypotheses.
+
+| Terminal/penultimate | Mask inventory | Initial chronology | Coverage |
+| --- | --- | --- | --- |
+| \(T\) non-old, \(\tau\) old | Sole mask \(c\ne\tau\) | Any | This proof |
+| \(T\) non-old, \(\tau\) old | No mask or sole mask at \(\tau\) | Old first, non-old second | [Old-first biquadratic proof](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#non-old-terminal-after-an-old-first-and-a-non-old-second) |
+| \(T\) old | Sole mask off both endpoints | As above | Original proof earlier in this file |
+| Both endpoints non-old | Any allowed inventory | Any | [Earlier neither-endpoint-old theorem](SDIRK16-NONZERO-MEAN-NO-EARLY-KERNEL.md) |
+
+### The terminal zeros fix finitely many old frames
+
+At \(c\) both endpoint means vanish. The old-null equation at
+a mask, where its pure-kernel entry is nonzero, forces the
+pure-kernel coefficient of each normalized endpoint input to
+be zero. Since \(T\) is non-old, its model \(R_T\) vanishes
+at **both** unmasked old labels \(i,j\), by their old-null
+equations. This argument does not divide by either old
+defect; in particular it still applies at affine \(K(b)=0\).
+
+Use the two quadratics in \(T\), \(R_T(i)\) and the exact
+divided difference \((R_T(j)-R_T(i))/(j-i)\). Their padded
+Bézout matrix is
+\[
+ \begin{pmatrix}c_{10}&c_{20}\\c_{20}&c_{21}\end{pmatrix},
+\qquad c_{uv}=P_u Q_v-P_v Q_u ,
+\]
+where \(P,Q\) are those two quadratics in ascending coefficients.
+A common finite \(T\) makes it singular by the defining
+difference quotient, including when a degree drops.
+If one label is \(1\), each entry has old degree at most
+three. Otherwise, the old degree-four and degree-three
+leading terms of \(P,Q\) are both multiples of the same
+coefficient \([X^4]R_T\), so the wedge loses its degree-seven
+term and each matrix entry has old degree at most six.
+The old projection has degree at most six or twelve.
+The replay covers all old roots and lifts both quadratic
+conditions in \(T\). Every remaining affine box separates
+\(D,S_2,E_b\) and the old collisions, so the subsequent use
+of the nonzero old defects is valid. The mask argument
+above did not assume that separation.
+
+### Reconstruct the other two non-old clocks from the penultimate
+
+Let \(r\) be the unmasked old label other than \(\tau\).
+Write the actual normalized penultimate model as
+\(P_\tau=R_\tau+\eta V_T\), and \(v=V_T(r)\).
+Since \(P_\tau(r)=0\), its homogeneous model is
+\[
+ H_\tau=vP_\tau=vR_\tau-R_\tau(r)V_T .
+\]
+This relation does not divide by \(v\).
+For the monic quadratic \(P\) of the other two non-old
+clocks set \(B_6=Q(X-T)P\). The mask fixes
+\(\lambda=K(c)D_c\), where \(D_x=\mathcal M(B_6/(X-x))\).
+The kernel-free normalized penultimate mean at \(\tau\)
+gives
+\[
+ (K(\tau)D_\tau-K(c)D_c)H_\tau(\tau)
+       =vK(\tau)B_6'(\tau).
+\]
+Both this equation and \(\mathcal M(B_6)=0\) are linear in
+the two free coefficients of \(P\); solve them for each
+old/T frame and each possible \(\tau\). Every determinant
+separates.
+
+The fresh-terminal normalization alone would not give the
+second equation here. Indeed write \(R_T=Q_c A\), with
+\(Q_c=Q/(X-c)\); its old interpolant is \(A(c)Q_c/K(c)\).
+Using \(\mathcal M(X^jR_T)=T^j\) for \(j\le2\), the terminal
+normalization coefficients reduce to \(Q_c(T)\) times moments
+with weight \(X^jQ_c(X)\) of
+\[
+ A(T)(X-c)-A(c)(X-T)-(T-c)A(X).
+\]
+This quadratic vanishes at \(c,T\), so its factor \(X-c\)
+completes \(Q_c\) to \(Q\), giving just a multiple of the
+scalar precision row. The penultimate
+test above is genuinely independent on the exact boxes.
+
+### The actual first row excludes every lift
+
+A masked first old row is impossible by the old-null pure
+commutator line. On all unmasked old choices in the
+retained boxes \(C\) separates, so an old first row is
+impossible as well. If \(P\) has two real roots, either
+could be the first live clock \(y\). The paid first row
+requires \(D_y(JK-K)(y)+\lambda C(y)=0\).
+Evaluate this on both roots.
+
+| Old family | Mask \(c\) | Old/T frames | Negative quadratic discriminants | Strict first-row cuts, margin \(>\) |
+| --- | --- | ---: | ---: | --- |
+| Affine | \(1,a,b\), respectively | \(4,6,6\) | \(2,0,1\) | \(12,24,22;\ 2^{-12},2^{-13},2^{-8}\) |
+| Complementary | \(1,a,b\), respectively | \(8,6,6\) | \(4,0,0\) | \(24,24,24;\ 2^{-7},2^{-9},2^{-9}\) |
+
+Thus there are 36 projected old/T frames, 72 penultimate
+normalizations, and 130 strict first-row cuts. No candidate
+is dropped by a clock proximity test. Run the existing
+`sdirk16-nonsparse-old-terminal-off-mask.py` with
+`--fresh-terminal`; its original old-terminal default is
+unchanged. This is a written exact-arithmetic chart exclusion,
+not a general width-sixteen or Lean result.
+
 ## Old penultimate mask after two non-old first labels
 
 Keep the fixed-head real ordinary order-ten causal physical

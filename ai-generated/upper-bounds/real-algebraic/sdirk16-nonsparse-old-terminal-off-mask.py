@@ -1,9 +1,106 @@
 #!/usr/bin/env python3
-"""Old terminal and one mask off the final two live labels."""
+"""One mask off the final two live labels, with either terminal type."""
 from pathlib import Path
 from runpy import run_path
 
+from sys import argv
+
 assert __debug__
+
+def fresh_terminal_off_mask():
+    from math import isqrt
+    frame=run_path(str(Path(__file__).resolve().parent/
+                       "sdirk16-affine-linked-terminal-one-old-a-exclusion.py"))
+    u,_,Ball,_=frame["setup"](1536)
+    one,zero,peval,sep,margin,cover,tighten,hull,M,mu,add,mul,sub,scale=(
+        u[k]for k in ("one","zero","peval","sep","margin","cover","tighten",
+                      "hull","M","mu","add","mul","sub","scale"))
+    basis=[u[k]for k in ("R0","R1","R2")]
+    def roots(P,bits):
+        sep(P[-1])
+        return [tighten(P,x)or x for x in cover(P,bits)]
+    def power(f,j):
+        h=[one]
+        for _ in range(j):h=mul(h,f)
+        return h
+    def divided(R,y,z):
+        return add(*(scale(mul(power(y,r),power(z,j-1-r)),v)
+                     for j,v in enumerate(R[1:],1)for r in range(j)))
+    expected=(((4,2,12,12),(6,0,24,13),(6,1,22,8)),
+              ((8,4,24,7),(6,0,24,9),(6,0,24,9)))
+    for comp in (False,True):
+        clocks=([one],[zero,one],[4*one,-one] if comp else [-one,2*one])
+        for mask,(nold,nneg,ncut,k) in enumerate(expected[comp]):
+            i,j=[q for q in range(3)if q!=mask]
+            x,y=clocks[i],clocks[j]
+            first_T=[add(*(scale(power(x,j),v)for j,v in enumerate(R)))for R in basis]
+            diff_T=[divided(R,x,y)for R in basis]
+            # The degree-seven wedge coefficient is identically zero
+            # when both evaluations move: the leading terms share R_4(T).
+            cap=3 if mask else 6
+            def wedge(i,j):
+                w=sub(mul(first_T[i],diff_T[j]),mul(first_T[j],diff_T[i]))
+                assert all(c.contains0()for c in w[cap+1:])
+                return w[:cap+1]
+            c10,c20,c21=wedge(1,0),wedge(2,0),wedge(2,1)
+            F=sub(mul(c10,c21),mul(c20,c20));assert len(F)==2*cap+1
+            abox=roots(F,120);assert len(abox)==nold
+            lifts=neg=0;cuts=[]
+            for a in abox:
+                p,r=[[peval(f,a)for f in v]for v in (first_T,diff_T)]
+                if margin(p[-1])<margin(r[-1]):p,r=r,p
+                for T in roots(p,115):
+                    if not peval(r,T).contains0():continue
+                    lifts+=1
+                    old=[peval(c,a)for c in clocks]
+                    for l,x in enumerate(old):
+                        sep(T-x)
+                        for y in old[:l]:sep(x-y)
+                    if comp:
+                        K=[-one,2*one,-one/2];s=sep(peval(K,a))
+                        C=[(5*s+2)/(3*s),-(s+2)/(3*s)]
+                    else:
+                        # The endpoint projection used none of these
+                        # old defect divisors, even at K(b)=0.
+                        for v in (a-1,a**3-7*a*a+10*a-2,a*a-4*a+2,4*a**3-24*a*a+39*a-17):
+                            sep(v)
+                        K,C=u["ap"]["old_data"](a)
+                    for l in (i,j):sep(peval(C,old[l]))
+                    Q=hull(old);QT=mul(Q,[-T,one])
+                    QmT=hull([old[i],old[j],T])
+                    scalar=[M([zero]*l+QT)for l in range(3)]
+                    VT=u["VT"](T);km=sep(peval(K,old[mask]))
+                    for pen,rem in ((i,j),(j,i)):
+                        tau,x=old[pen],old[rem]
+                        v=peval(VT,x);kt=sep(peval(K,tau))
+                        R=u["RT"](tau)
+                        H=v*peval(R,tau)-peval(R,x)*peval(VT,tau)
+                        QpT=hull([T]+[old[l]for l in range(3)if l!=pen])
+                        row=[H*(kt*M([zero]*l+QpT)-km*M([zero]*l+QmT))
+                             -v*kt*peval(QpT,tau)*tau**l for l in range(3)]
+                        s0,s1,s2=scalar;r0,r1,r2=row
+                        det=sep(s0*r1-s1*r0)
+                        p0=(s1*r2-s2*r1)/det;p1=(s2*r0-s0*r2)/det
+                        disc=p1*p1-4*p0
+                        if disc.hi<0:neg+=1;continue
+                        assert disc.lo>0
+                        sq=Ball(isqrt(disc.lo*Ball.unit),isqrt(disc.hi*Ball.unit)+1)
+                        a0,a1=(-p1-sq)/2,(-p1+sq)/2
+                        lam=km*M(mul(QmT,[p0,p1,one]))
+                        f=mu(K)
+                        for y,z in ((a0,a1),(a1,a0)):
+                            cuts.append(margin(M(mul(QT,[-z,one]))*peval(f,y)+lam*peval(C,y)))
+            assert (lifts,neg,len(cuts))==(nold,nneg,ncut)
+            assert min(cuts)>Ball.unit//(1<<k)
+            print(("Affine","Complementary")[comp],"fresh terminal, mask",mask,
+                  "old/T lifts, negative discriminants, strict first rows:",
+                  lifts,neg,len(cuts),flush=True)
+
+
+if __name__=="__main__" and argv[1:]==["--fresh-terminal"]:
+    fresh_terminal_off_mask()
+    raise SystemExit
+
 base = Path(__file__).resolve().parent
 ap = run_path(str(base / "sdirk16-nonsparse-affine-old-pair.py"))
 p = ap["p"]

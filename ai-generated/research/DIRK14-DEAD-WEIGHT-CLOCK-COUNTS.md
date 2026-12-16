@@ -6155,3 +6155,135 @@ and \(R=0\), the first live row is by stage seven in a real
 width-twenty order-fourteen tableau. With \(R\ne0\) the prior
 stage-eight limit is unchanged. No other mask or unrestricted
 stage-count bound follows.
+
+### 15.26. A causal word fold restricts the noncyclic nonzero-pool tail
+
+**Rank-one folding.** For a lower-triangular order-\(p\) word
+tableau let \(z\) be a single-clock vector with zero sum that
+annihilates forward words through grade \(p-1-h\). At its latest
+physical support \(j\), normalize \(z_j=1\). Let \(D\) drop
+coordinate \(j\), and \(S\) fill it by \(z^{\mathsf T}x=0\),
+so \(DS=I,\ SD=I-e_j z^{\mathsf T}\). Define
+\(\eta^{\mathsf T}=z^{\mathsf T}AS\) on retained columns, and
+let \(\ell\) be its last nonzero physical column (use zero if
+none). Triangularity gives \(\ell<j\).
+
+If a vector \(v\) on that clock, supported in rows \(i\ge\ell\),
+annihilates reflected words through grade \(h-1\) and satisfies
+\(z^{\mathsf T}v=1\), set \(R_v=I-vz^{\mathsf T}\), \(P=DR_v\).
+The reduced tableau has
+\[
+   \widehat A=PAS=DAS-(Dv)\eta^{\mathsf T},
+   \qquad \widehat b^{\mathsf T}=b^{\mathsf T}S,\qquad
+   \widehat C=DCS .
+\]
+The correction is lower triangular by the definition of \(\ell\);
+the plain fold \(DAS\) only redistributes a column to earlier
+columns. Also \(SP=R_v,\ PS=I,\ R_v\mathbf1=\mathbf1\),
+and \(R_v\) commutes with \(C\). Thus \(\widehat C\) is the
+actual row-sum clock and \(S\widehat A=R_vAS\),
+\(S\widehat C=CS\). Lift a word output and expand occurrences
+of \(R_v A=A-vz^{\mathsf T}A\). In a marked term the rightmost
+mark pairs \(z\) with a genuine forward word, including the
+mark's own \(A\). If its grade is below \(p-h\), it dies.
+Otherwise the unmarked exterior of the leftmost mark has
+grade at most \(h-1\) in an output word of grade at most \(p-1\).
+That genuine reflected word kills \(v\). All marked terms
+vanish, so the fold preserves word order. No rooted product
+or diagonal condition is asserted for the fold.
+
+**Actual clock of the extra fifth direction.** Keep the real
+width-twenty order-fourteen, twelve-dead, pinned \(m=e=5\)
+dead-origin mask, now with \(i_a=8,\ R\ne0\) and noncyclic
+\(F_5^-\). Let \(d=d^-\), \(K_j=\operatorname{span}(d,Yd,\ldots,
+Y^{j-3}d)\), and \(T_f\) be the actual suffix pool of §15.6.
+All five \(T_d\) reads are nonzero. The quadratic ratio \(T_f/T_d\)
+gives \(F_5^-\cap K_6=K_5\); tightness gives
+\(F_5^-=K_5+\mathbb Rw,\ F_6^-=K_6+\mathbb Rw\).
+Write \(Yw=\tau w+P_3(Y)d\). If \(T_w/T_d=Q_2\), pooling
+gives \(P_3=(X-\tau)Q_2\) on five distinct labels, hence
+identically. Thus \(z=w-Q_2(Y)d\) has \(Yz=\tau z,\ T_z=0\).
+It cannot vanish on the reverse crop through \(i_b\):
+its line would be the \(F_6^-\) restriction kernel, invariant
+under both advances by causality, contradicting full
+\(E_{11}^+\). The same fullness rules out \(Nz\in\mathbb Rz\).
+
+The one forward clock \(\lambda=1-\tau\) belongs to the shared
+set by \(F_7^-\) localization. For a pure \(f\), the block
+of \(V^Tf\) at a shared clock \(x\), with \(V\) from §15.2, is
+\[
+ B_f(x)=JQ(x)f_{i(x)}
+        +\sum_{i>i_a,\ b_i=0,\ c_i=x}(AQ(c))_i f_i ,
+\]
+by the zero complete clock pool and the early \(AQ=0\).
+The five paid scalar shifts give \(B_d=0\) on every block,
+and \(B_z(\lambda)=0\) by one pairing. The five after-\(i_a\)
+dead rows cover four proper shared labels (§15.3), so there
+is one surplus clock. If a label has no later dead copy,
+\(T_z=0\) kills its single crop read by the nonzero live tap.
+At a proper label with just one later site and no active
+intermediate term, \(B,T\) on the live/dead pair are
+independent: \(B\ne0\) by \(JQ(x)\ne0\), \(B_d=0\) and
+\(T_d\ne0\). Thus \(\lambda\) must be the surplus. At
+surplus zero its one extra site is late and has \(AQ=0\)
+(otherwise \(B_z=0\) kills it). At proper surplus with one
+intermediate and one later site the intermediate \(AQ\)
+is nonzero, by the same independence test.
+
+**The rightmost leakage.** For word annihilators
+\(M_j=(E_{13-j}^+)^\perp\), tightness gives \(M_6=F_6^-\)
+and \(M_3=K_3\). Also \(M_5=F_5^-\): a plateau \(M_5=M_6\)
+would be a nonzero common invariant subspace annihilating
+every forward word. As \(YM_4\subset M_5\), the coefficient
+of \(Y^2d\) in \(M_4\subset K_5+\mathbb R z\) must vanish;
+hence \(K_4\subset M_4\subset K_4+\mathbb Rz\).
+Use \(h=4\) if \(z\in M_4\), otherwise \(h=5\).
+In either case \(M_{h-1}=F_{h-1}^-=K_{h-1}\).
+
+Apply the fold with \(j\) the latest support of \(z\) and
+\(I=\{i\ge\ell:c_i=\lambda\}\). On this clock \(v\) is
+orthogonal through reflected grade \(h-1\) whenever
+\(b^{\mathsf T}v=d^{\mathsf T}v=0\). The reduced tableau would
+have word order fourteen and 19 stages, forbidden by the
+[word-only real floor](DIRK-EARLY-GAINS.md#count): at \(q=7\)
+the [even count](DIRK-EVEN-TIGHT-BORDERS.md#both-borders-are-necessary)
+gives \(8+r_7+r_6=8+7+5=20\), with no mask or endpoint
+hypotheses on the reduced method. Therefore
+\[
+                 z|_I\in\operatorname{span}(b|_I,d|_I).
+\]
+In particular a latest dead support \(j\) must have \(d_j\ne0\).
+
+Write \(Nz=\alpha z+P_*(Y)d\), with \(\deg P_*\le3\)
+(\(\le2\) when \(h=4\)). Then for retained \(i\),
+\(\eta_i=P_*(1-c_i)d_i-z_iP_*(\tau)d_j\).
+The roots forced by causality are the labels of nonzero
+**actual \(d\)-reads at positions strictly after \(j\)**,
+not merely after \(\ell\). If the unique live site of
+\(\lambda\) is strictly before \(\ell\), the suffix rank
+relation implies \(\ell\) cannot itself have clock
+\(\lambda\): on the dead suffix \(z\) is proportional to
+\(d\) there, making that coefficient zero.
+
+At proper surplus, \(\ell\) must be strictly after the
+first post-\(i_a\) site of the block, counting the live site.
+Otherwise the relation \(z|_I=u b|_I+t d|_I\) holds on
+the entire block. As \(B_z=B_d=0\) and
+\(B_b=JQ(\lambda)b_{i(\lambda)}\ne0\), one gets \(u=0\);
+then \(T_z=0,\ T_d\ne0\) forces \(t=0\), impossible.
+With both proper copies late and the live site before both,
+\(\ell\) is strictly between the two copies: if it were no
+later than the first copy, those dead reads would be
+proportional to \(d\), and \(B_z=B_d=0\) forces the same
+ratio at the live site, again impossible by \(T\).
+Hence adjacent copies in that ordering are excluded.
+More generally neither of the two late dead copies can be
+cubic-clean at or after \(\ell\). Such a copy has \(z\)-read
+zero by the suffix rank relation; \(B,T\) on the remaining
+two sites would have a nonzero kernel vector from \(z\).
+Since \(B\ne0\), their \(B_d=0\) and the omitted \(d\)-read
+zero would then give \(T_d=0\), a contradiction.
+
+These are necessary placement conditions in the stated
+**noncyclic** nonzero-pool chart, not the exclusion of
+all \(i_a=8,\ R\ne0\) tableaux.

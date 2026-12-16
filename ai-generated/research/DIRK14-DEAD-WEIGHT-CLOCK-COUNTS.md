@@ -93,6 +93,18 @@ Causality then makes every specified polynomial input vanish
 through the claimed prefix. No claim is made about the first
 physical occurrence at a seed-dead row.
 
+**Paid primitive read rank.** For \(m\) distinct nonzero labels \(Q\) put
+\(H_Q=X\prod_{q\in Q}(X-q)\). For \(p\in H_Q\mathcal P_{k-m-2}\) the map
+\(p\mapsto((Jp)(q))_{q\in Q}\) has kernel
+\((H_Q^2\mathcal P_{k-2m-2})'\), with negative-degree spaces zero:
+\(Jp\) has double roots at \(0,Q\) precisely when these reads vanish.
+Its kernel dimension is \(\max(0,k-2m-1)\); thus it is injective through
+output polynomial degree \(k=2m+1\). On an actual leading cut, if
+\(\deg p\le k-1\) and a genuine \(f\in F_{k-1}\) matches \(p(C)g\) on
+the entire cut (including any last diagonal input), then \(Nf-\Delta p\)
+pays the primitive reads in \(F_k\), with the actual seed factors.
+The matching and nonzero selected seeds must be earned separately.
+
 **Sixth support at two nonzero labels is impossible.** Suppose
 all sixth pures were supported on zero and at most two nonzero
 labels. Let \(H\) be the monic hull of those nonzero labels and
@@ -9292,21 +9304,12 @@ four singleton coordinates \(B=S\setminus\{t\}\) their
 seeds are nonzero by the scalar guard. No componentwise
 product is used.
 
-**A shared fifth-rank floor.** The fifth restriction to
-all non-dirty coordinates has rank at least two.
-Take the first two distinct proper *seeded non-dirty*
-labels \(x,y\) and their first such actual coordinates.
-Through the second coordinate the marked inputs for
-\(p=X(X-x)(X-y)\) and \(Xp\) are zero off the dirty
-axes, including every available diagonal. On the two
-dirty axes each input matches a linear polynomial
-times \(d\). Thus \(Jp,J(Xp)\) on \(x,y\) are genuine
-fifth reads, by advancing a fourth axis profile and
-subtracting the corresponding scalar discrepancy. The
-determinant \(-x^3y^3(y-x)^3/120\) of these integral
-reads is nonzero. This handles repeated \(t\) and
-unseeded spares without interpreting a raw tap as a
-pooled coefficient.
+**A shared fifth-rank floor.** At the first two distinct seeded
+non-dirty proper reads \(x,y\), the inputs in
+\(X(X-x)(X-y)\mathcal P_1\) vanish through that cut except on the
+two true fourth axes. These match every exceptional mark, so §2's
+paid primitive rank gives two independent fifth reads, including
+when \(t\) repeats or a spare seed vanishes.
 
 **Independent raw \(t\)-pair.** Suppose the raw
 \(\beta,\mathfrak w\) rows on the two non-dirty \(t\)-slots
@@ -15088,7 +15091,7 @@ degrees. All historical flags and guards are retained.
 
 Let \(D=S\setminus\{a\}\), \(H=XP_S\). Use the genuine rows \(\beta,\mathfrak w\), proper pools \(\omega_x,\kappa/H'(x)\), and pure-zero origin and weighted current of §18.5. The zero cubic pools make every singleton in \(D\) cubic-zero and make \(\beta\) kill the two actual cubic blocks. The genuine \(\mathfrak w d,\mathfrak w C d\) separate those two blocks. At each pair the two rows are therefore proportional on the one-dimensional annihilator of its nonzero two-vector, with nonzero scalar \(\beta\) pool. Concentrate the cubic causally, carrying the seed and both rows, then normalize its one passive measurement seed by the nonzero pool. The strict crop now has two ignored dirty axes, paid by \(d,Cd\) at grade four, and one passive seeded proper site on each of the six proper labels. The passive site at \(a\) is the silent old copy, still of seed one. Write \(b_*,w_*\) for the two row taps there. All five other passive taps are \(\omega_x,\kappa/H'(x)\), respectively. No rooted square after similarity is needed.
 
-If \(b_*=w_*=0\), the two current-clock pools give \(\delta=\omega_a\) and \(\kappa=\delta^2 H'(a)\ne0\). Use the proportional case of §16.9: the five measured \(D\) reads have the original aligned Gram. The first two distinct seeded non-axis labels (one may be the unmeasured \(a\)) give rank two for the full passive fifth by the two genuine \(Jp,J(Xp)\) tests with \(p=X(X-x)(X-y)\). Both scalar inputs match the actual two dirty axes by a linear clock multiple of \(d\), and the two-integral determinant is nonzero. The measured fifth rank is at least one and at most one: filling the whole aligned two-dimensional shape gives four sixth measured directions after the clock shift, plus the two axes. Thus the unmeasured old \(a\)-site has a true fifth coordinate lift. The measured sixth is \(\langle\psi,X\psi\rangle\), since those two are independent by the two \(\beta\) moments and the three invisible genuine axes. The degree-five hull of the first four measured labels and zero fits the input on all three axes, including the off-grid old \(a\). The same checked rank-one Cramer cut of §16.7 applies, with no use of \(a\) as a measurement.
+If \(b_*=w_*=0\), the two current-clock pools give \(\delta=\omega_a\) and \(\kappa=\delta^2 H'(a)\ne0\). Use the proportional case of §16.9: the five measured \(D\) reads have the original aligned Gram. The two actual fourth axes give §16.9's rank-two passive fifth floor; either selected seeded label may be the unmeasured \(a\). The measured fifth rank is at least one and at most one: filling the whole aligned two-dimensional shape gives four sixth measured directions after the clock shift, plus the two axes. Thus the unmeasured old \(a\)-site has a true fifth coordinate lift. The measured sixth is \(\langle\psi,X\psi\rangle\), since those two are independent by the two \(\beta\) moments and the three invisible genuine axes. The degree-five hull of the first four measured labels and zero fits the input on all three axes, including the off-grid old \(a\). The same checked rank-one Cramer cut of §16.7 applies, with no use of \(a\) as a measurement.
 
 Suppose at least one old tap \(b_*,w_*\) is nonzero. A fifth zero on \(D\) has zero old \(a\)-read by the actual two row tests. The same first-two passive tests now give rank at least two on \(D\). Write \(U\) for this fifth trace. Its clock shift is in the sixth trace, of dimension at most three because the two true dirty axes are invisible. Also \(U\) is in the hyperplane with all-nonzero normal \(((x-a)\omega_x)_{x\in D}\) by the paid \(\beta(C-a)\) test. A nonzero clock-invariant subspace would contain a coordinate axis; hence \(\dim U=2,\ \dim(U+XU)=3\). Choose \(\psi,X\psi\) spanning \(U\) and lift \(\psi\) to a genuine fifth \(z\). The true sixth \(Cz\) and a fifth lift of \(X\psi\) differ on the prefix only by the two dirty axes: the sixth kernel on \(D\) has exactly that dimension. Thus \(z,Cz\) have genuine fifth prefix lifts and \(C^2z\) a sixth lift. On all six proper passive sites the true fifth/sixth images are exactly \(z\mathcal P_1,z\mathcal P_2\), respectively. Here \(z\) means the actual passive read, with a separate value \(z_a\).
 
@@ -15351,9 +15354,9 @@ its distinct-seeded cyclic bank uses the no-spare test of
 §18.42 without fixing a value for the old \(a\)-read.
 
 If this site is unseeded, \(\kappa=\delta^2H'(a)\ne0\).
-The first two distinct seeded nonaxis labels are in \(D\).
-The paid \(Jp,J(Xp)\), \(p=X(X-x)(X-y)\), give fifth
-rank at least two there by the §16.9 determinant. If
+The first two distinct seeded nonaxis labels are in \(D\);
+the actual two fourth axes match §16.9's hull pair, since the
+old \(a\)-mark vanishes. The fifth rank on \(D\) is at least two. If
 both raw \(a\)-taps are zero, the aligned fifth fills
 \(\langle B_2,B_3\rangle\); its shift gives four independent
 measured sixths besides the two axes, impossible.
@@ -15739,19 +15742,10 @@ There are \(s=4-k\) spares, five \(D\)-measurements, and just the
 six strict scalar nodes \(0,D\). The axes cost at most four and the
 passive fifth \(W\) has dimension at most \(s\).
 
-The lower-rank parts of §15.25 use only this local bank. With
-two real fourth axes and at most one passive fifth, fifth-clean
-measurements are impossible: at the first measurement both
-axis taps would vanish by their paid advances, and a hull of
-zero, its own clock and at most two spare clocks is too short.
-A nonzero fifth geometry line has zero passive fourth, since
-an invariant measured line is forbidden by \(\beta\).
-Thus the two actual axis tap columns and \(\Delta X^4\) are
-proportional passive fifth reads. On the first two distinct
-seeded nonaxis clocks, cancel the axis taps with a multiple
-of the first row (which has a nonzero tap by the short hull).
-The two \(Jp,J(Xp)\) tests of §16.9, using only the remaining
-physical clocks \(0,x,y\), contradict that proportionality.
+Two genuine fourth axes and passive fifth rank at most one are
+impossible by §16.9: through the first two distinct seeded passive
+reads the hull pair matches using just those axes, so the actual
+passive fifth has rank at least two.
 
 With one dirty axis and at most two passive fifths, the actual
 fourth has \(Z=Ad/d_2\) nonzero at the second original proper
@@ -15766,9 +15760,11 @@ separate actual dirty tap and pooled identical repeated
 donors are unchanged; no reflected condition is used.
 
 **Full rank and the cyclic passive bank.** If \(W\) fills
-dimension \(s\) but has zero geometry, all spares and dirty
-axes are true fifth inputs. The first two genuine compensated
-sixth hulls contradict measured sixth rank at most one.
+dimension \(s\) but has zero geometry, the spares and dirty axes
+are four actual hidden fifth inputs. They match the hull pair of
+§16.9 through the first two measured labels. Its polynomials still
+have degree at most four, so §2 gives measured sixth rank two,
+contradicting the rank cap \(5-4=1\).
 For nonzero geometry, a fifth eigenline is on spares only
 by \(\beta\); shear it to an actual fifth coordinate and
 compensate it together with the dirty axes. Both its
@@ -15955,18 +15951,14 @@ off-current rows truly sixth-clean. The six independent
 sevenths \(K_7+\mathbb Rz\) vanish there, leaving seventh trace
 rank at most one on those sites.
 
-Now use \(p\in X\prod_{\tau\in T}(X-\tau)\mathcal P_2\).
-Fitting these scalar inputs by a true sixth on the six other
-strict proper sites costs one independent linear condition:
-the sixth image there has rank five, and a mark supported on
-one singleton there cannot be fitted. Indeed its zero old
-\(a\)-read would kill the \(z\) coefficient, then the four other
-active clocks would kill the cubic multiplier of \(d\).
-Every fitted input agrees on the entire strict crop, including
-the three clean rows. Its compensated seventh advance reads
-\(Jp\) at them. This map is injective: zero reads would give
-four double roots of \(Jp\) at \(0,t,u,v\) in degree at most seven.
-The two-dimensional trace contradicts the cap one.
+In \(XP_T\mathcal P_2\), matching the six other strict proper
+marks by a true sixth costs at most one condition: the five
+active \(D\)-reads detect \(K_6\) and the old \(a\)-read detects
+\(z\), so the sixth image there has rank five. These fits also
+match the three clean rows and literal zero, giving a full strict
+fit on a space of dimension at least two. Section 2 with \(k=7\)
+gives the same rank at the three clean seventh reads, contradicting
+the cap one.
 
 No new arithmetic is needed. The [existing replay](dirk14-six-proper-current-repeat-replay.py)
 \(\texttt{--physical-ten-off-doubles}\) tests the sixty
@@ -16002,9 +15994,8 @@ seeded passive proper \(y\)); fifth cleanliness then puts
 all three heads earlier and \(y\) distinct from them.
 If the nonzero fifth line were a clock eigenline, the
 true \(\beta\) test confines it to old \(a\), giving a fourth
-invisible fifth axis. The first two \(D\)-hulls match
-all four fifth axis inputs and give two independent
-sixths there, impossible. Thus the passive fifth/sixth
+invisible fifth axis. With just the seeded \(0,D\) outside
+these axes, §18.34's four-axis hull obstruction applies. Thus the passive fifth/sixth
 are \(\mathbb R z,z\mathcal P_1\). In the strict passive
 matrix \(B\), compensating the three actual fifth axes
 gives \(BG(p)=G(Jp)\bmod z\mathcal P_1\) for
@@ -16294,20 +16285,16 @@ extra site \(s\) at \(\tau\ne a\) of seed \(\gamma\), with raw \(\beta_s=0\).
 The old \(a\)-taps are \(\omega_a-\delta,\ \kappa/H'(a)-\delta^2\).
 No transformed rooted square is needed.
 
-The passive fifth \(W\) has dimension at most two. In dimension at most
-one, apply the two-axis argument of §§15.25, 18.34: if all \(D=S\setminus\{a\}\)
-reads were fifth-clean, the first measured \(D\)-site ignores both
-advanced axes and has too short a degree-four scalar hull, even allowing
-old \(a\) and the spare. Otherwise the nonzero geometric fifth line
-cannot be a clock eigenline by \(\beta(C-a)\). Its passive fourth is zero;
-the two actual axis-tap columns and \(\Delta X^4\) are proportional. The
-first-two actual compensated hulls \(X(X-x)(X-y)\) and its clock multiple
-exclude this as in §18.34.
+The passive fifth \(W\) has dimension at most two. Section 16.9's
+actual first-two hull pair, compensated by these fourth axes,
+gives rank at least two on the passive sites. The seed at old \(a\)
+and any early carried spare seed are included when choosing those
+first two distinct labels.
 
 A clock eigenline in the two-dimensional \(W\) is confined to the spare or
 old \(a\) and ignored by both raw rows. Compensate this true fifth axis.
-Zero remaining \(D\)-geometry gives a fourth hidden fifth axis, contradicted
-by the two independent compensated sixth hulls. Otherwise, deleting the
+Zero remaining \(D\)-geometry gives a fourth hidden fifth axis,
+the exact four-axis hull obstruction of §18.34. Otherwise, deleting the
 spare gives exactly §18.37's rank-one bank (three genuine fifth axis
 inputs); deleting old \(a\) gives §18.33's rank-one bank with
 \(\delta=\omega_a,\ \kappa=\delta^2H'(a)\). In the latter transfer the scalar
@@ -16728,8 +16715,8 @@ six. The actual passive last column and the current diagonal are
 unchanged, and no scalar fit at the current is used. If two lines are
 removed, three hidden fifth lifts leave the rank-one fifth/sixth
 consumer of §§18.33–37, with either \(0,D\) or \(0,S\) and at most one
-nonaligned spare. A zero measured mode would be a fourth hidden
-fifth input, contradicted by the two actual compensated sixth hulls.
+nonaligned spare. A zero measured mode gives the fourth actual
+hidden fifth input, contradicted by §18.34's hull obstruction.
 A remaining aligned pair is forbidden as in §18.34: after correcting
 the hidden inputs, its contrast advance has zero scalar pools on the
 six nodes \(0,D\) and preserves the seed-zero contrast line. Full

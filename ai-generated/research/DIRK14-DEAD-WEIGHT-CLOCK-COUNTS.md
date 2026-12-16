@@ -16487,3 +16487,90 @@ This replaces separate last-\(a\) seed chronology and its legacy
 zero-diagonal test, but does not replace the last-\(\tau\) tests or old
 replay modes. The only unresolved §18.41 orientation has the later
 \(\tau\)-mate last with earlier nonzero seed and \(\kappa\delta\ne0\).
+
+### 18.43. The active-old-current chart at eleven cannot have exactly two varied fibres
+
+Keep the exact six-proper live-origin mask and first proper
+weighted row eleven, with \(M\ne0\) and an active old \(a\).
+Suppose the only varied fibres through the actual receiver
+are \(a,t\). We exclude this inventory for any \(\kappa,\delta\).
+The terminal is live at physical twenty; the strict crop contains
+literal origin and nine dead rows, on all six proper labels.
+
+The true fifth \(f=(C-a)(C-t)d\) and its sixth shift have
+scalar fits \(p_0,p_1\) through the actual current. The four
+other cubes are fixed by their pooled \(\omega\)-taps, so the
+five scalar sevenths \(f,Xf,X^2f,Jp_0,Jp_1\) use exactly the
+§18.26b determinant \(G(M)\). If independent, these columns
+and \(d,Cd\) would fill the seventh with reads affine in
+each fibre's cube. The rooted square would force two levels
+at each varied label, already giving a rank-nine sixth
+state plateau. Thus \(G=0\); its old guards exclude every
+proper root of \(M\) and give \(Jp_0(t)\ne0\).
+
+**Two levels on both fibres.** The state space of clock/cube
+pairs has rank nine. If all sixths read only these states and
+\(p_0\) has degree six, the actual fifth \(f\) adds the seventh
+scalar cardinal to \(E_5^+\), and \(d,Cd\) give the two
+contrasts. Thus the fifth and sixth coincide on the crop.
+If the top coefficient is zero, the §18.11 degree-five fit
+and its unchanged \(Jp_0(t),R(a)\) guards give the sixth/seventh
+plateau, without needing a nonzero adjoint cofactor.
+Otherwise a true sixth \(z\) breaks a state. Then \(dP_4,z,Jp_0\)
+give seven independent seventh reads: \(z\) breaks a state,
+and any scalar read of \(dP_4\) vanishes at the varied \(t\).
+The seventh lies in the nine state functions plus \(z\),
+already paid at six. The rank-ten plateau is proper on eleven
+physical sites.
+
+**A third level.** Now \(d^{\odot2}\notin dP_3\), and the true
+sixth is \(dP_3+\mathbb R d^{\odot2}\). The forward cube sees
+all six proper labels by the \(G\) guards. The live-origin
+localization of §18.13 gives \(f_5^-\le3\), and the
+receiver-free §18.17 minimum gives five or six reverse cubic
+labels using the original seeded clocks and true local tests.
+
+The actual mixed sixth cofactor is nonzero: otherwise
+\(F_6^-+YF_6^-\) fills the lifted six-dimensional sum of local
+dead \(d_x^\perp\)'s by whole-sixth noninvariance and zero total
+reverse pools. The true \(6+7\) pairing then forces the rooted
+square locally proportional to \(d_x\), contrary to two
+unequal nonzero cubes at a clock with a third level.
+Take a reverse sixth \(w\) with this cofactor. Its six mixed
+pools are a nonzero cofactor line, so \(w,Yw\) give independent
+forms on \(D_0=\bigoplus_x\mathbb R d_x\).
+
+With six opposite labels, the linear block tests require
+exactly two dead sites per label. The local reverse
+orthogonals are \(D_0\), cut by \(w,Yw\) to the true \(dP_3\).
+Thus the actual square has nonzero mixed-square pools and
+none can vanish by the same cofactor line. Every dead pair
+must have two unequal nonzero cubes. But nine strict dead
+sites covering all six labels then have three strict doubled
+labels, all varying. This is impossible.
+
+With five opposite labels, their five genuine seventh
+components give the seven-dimensional dead orthogonal of
+§18.17: five local lines and one two-dimensional block.
+Cut by \(w,Yw\) to earn a true single-clock sixth \(e_\theta\)
+on the latter block, not proportional to \(d_\theta\).
+In \(e_\theta=dQ_3+\nu d^{\odot2}\), \(\nu\ne0\).
+Two unequal nonzero cubes off \(\theta\) would force
+\(\nu=0\) by the two divided zero reads. Hence the third-level
+label is \(\theta\) and the other varied fibre has just
+\(0,h\). The six directions \(dP_4+\mathbb R e_\theta\)
+are independent. The true \(Jp_0\) adds a seventh direction:
+if \(t\) has a zero cube the other six vanish there; otherwise
+\(t=\theta\) has at least three distinct nonzero levels, where
+a quadratic without constant cannot read the same nonzero
+scalar at all three. The seventh is therefore quadratic at
+\(\theta\), affine at the other varied label, constant
+elsewhere. The grade-six cardinals, \(d,Cd,d^{\odot2}\)
+already fill that rank-ten space, another proper plateau.
+
+No new arithmetic is needed. The existing [runner](dirk14-six-proper-current-repeat-replay.py)
+retains §18.26b's \(G\)-leader/root guards \(81980,10444\),
+§18.26c's \(Jp_0(t)\) norm \(29332\), and §18.11's signed-fit
+guards \(739,987\). No stage-ten second-receiver or both-six
+final replay is transferred. Three or more varied fibres,
+\(M=0\), and unrestricted width are unaffected.

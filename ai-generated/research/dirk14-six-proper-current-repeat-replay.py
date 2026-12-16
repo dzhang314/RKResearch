@@ -2995,3 +2995,260 @@ if '--physical-ten-second-proper-fifteen' in __import__('sys').argv[1:]:
         print("reverse first raw, fifth-seed closure:",p,counts,products)
 
     check_physical_ten_second_proper_fifteen()
+
+
+if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
+    def check_physical_ten_both_six_closure():
+        from itertools import combinations
+
+        p=100931
+        S=[(1-x)%p for x in [19534,20887,49996,50936,80045,81398]]
+        shared=_dirk14_external_shared()
+        inv,hull,ev,card,J,det,*_=shared["helpers"](p,S)
+        res=shared["binary_resultant"]
+        actual_four,_,_=_shared_actual_four(p,S,inv,ev,card)
+
+        class B:
+            def __init__(self,a):
+                self.f={k:v%p for k,v in (a if isinstance(a,dict) else {(0,0,0):a}).items() if v%p}
+            def __add__(a,b):
+                b=b if isinstance(b,B) else B(b)
+                return B({x:a.f.get(x,0)+b.f.get(x,0) for x in a.f.keys()|b.f.keys()})
+            __radd__=__add__
+            def __neg__(a):return B({x:-v for x,v in a.f.items()})
+            def __sub__(a,b):return a+-b
+            def __rsub__(a,b):return b+-a
+            def __mul__(a,b):
+                if isinstance(b,int):return B({x:v*b for x,v in a.f.items()})
+                P={}
+                for x,v in a.f.items():
+                    for y,w in b.f.items():
+                        z=tuple(i+j for i,j in zip(x,y));P[z]=P.get(z,0)+v*w
+                return B(P)
+            __rmul__=__mul__
+            def __mod__(a,b):return a
+            def deg(a):return tuple(max((t[i] for t in a.f),default=-1) for i in range(3))
+            def H(a,j):return B({(u,v,0):b for (u,v,k),b in a.f.items() if k==j})
+            def eval_U(a,U,m):
+                R=[0]*(m+1)
+                for (i,j,k),v in a.f.items():
+                    assert not k
+                    R[j]=(R[j]+U[i]*v)%p
+                return R
+        U=B({(1,0,0):1});V=B({(0,1,0):1});H=B({(0,0,1):1})
+
+
+        def profile(r,s,w,x,y):
+            start,end=actual_four(r,s,w,(x,))
+            leading=start({r:1,s:U,w:V})
+            F=leading[-1]
+            R1,R2=end(leading,x,H)
+            Lin=R2-x*R1
+            A0,A1,A2=[R1.H(j) for j in range(3)]
+            K,L=Lin.H(0),Lin.H(1)
+            G=A2*K*K-A1*K*L+A0*L*L
+            assert all(i and j and not k for i,j,k in G.f)
+            G=B({(i-1,j-1,k):v for (i,j,k),v in G.f.items()})
+            return F,G,K,L
+
+
+        def trim(F):
+            while F and not F[-1]:
+                F.pop()
+            return F
+
+        def add(F,G):
+            T=[0]*max(len(F),len(G))
+            for i,x in enumerate(F):T[i]=x
+            for i,x in enumerate(G):T[i]=(T[i]+x)%p
+            return trim(T)
+        def neg(F):return [(-x)%p for x in F]
+        def mul(F,G):
+            if not F or not G:return []
+            T=[0]*(len(F)+len(G)-1)
+            for i,x in enumerate(F):
+                for j,y in enumerate(G):T[i+j]=(T[i+j]+x*y)%p
+            return trim(T)
+        def qr(F,G):
+            F=trim(F[:]);Q=[0]*max(0,len(F)-len(G)+1)
+            l=inv(G[-1])
+            while len(F)>=len(G):
+                i=len(F)-len(G);a=F[-1]*l%p
+                Q[i]=a;F=trim(F[:i]+[(x-a*y)%p for x,y in zip(F[i:],G)])
+            return trim(Q),F
+        def mi(F,P):
+            A,B=P[:],F[:];R,S=[],[1]
+            while B:
+                Q,T=qr(A,B);A,B=B,T
+                R,S=S,add(R,neg(mul(Q,S)))
+            assert len(A)==1
+            return qr([x*inv(A[0])%p for x in R],P)[1]
+        def ring(P):
+            def red(P0):return qr(P0,P)[1]
+            def times(x,y):return red(mul(x,y))
+            def pw(x,n):
+                u=[1]
+                for _ in range(n):u=times(u,x)
+                return u
+            def meval(B,U,V,H):
+                k=B.deg()
+                up=[pw(U,j) for j in range(k[0]+1)]
+                vp=[pw(V,j) for j in range(k[1]+1)]
+                hp=[pw(H,j) for j in range(k[2]+1)]
+                t=[]
+                for (i,j,k),v in B.f.items():
+                    t=add(t,times([v],times(up[i],times(vp[j],hp[k]))))
+                return t
+            return red,times,meval
+
+        def norm(P,F):
+            out=1
+            P,F=P[:],F[:]
+            while len(F)>1:
+                d,e=len(P)-1,len(F)-1
+                R=qr(P,F)[1]
+                if not R:
+                    return 0
+                out=out*pow(F[-1],d-len(R)+1,p)*(-1 if d*e%2 else 1)%p
+                P,F=F,R
+            return out*pow(F[0],len(P)-1,p)%p if F else 0
+
+
+        def record(A,B):
+            assert all(B)
+            return [x*y%p for x,y in zip(A,B)]
+
+
+        interp=[card(range(17),u) for u in range(17)]
+        def stage4(F,G):
+            def sample(u):
+                x=[pow(u,i,p) for i in range(6)]
+                return res(F.eval_U(x,2),G.eval_U(x,5),det)
+            values=[sample(u) for u in range(17)]
+            R=[sum(v*c[i] for v,c in zip(values,interp))%p for i in range(17)]
+            assert not any(R[:3]) and R[-1] and ev(R,23)==sample(23)
+            lf=lower(F,2)
+            assert len(lf)==2 and lf[0] and lf[1]
+            u0=-lf[0]*inv(lf[1])%p
+            f=[ev(lower(F,j),u0) for j in range(3)]
+            assert f[1] and not f[2]
+            v0=-f[0]*inv(f[1])%p
+            g0=ev(G.eval_U([pow(u0,i,p) for i in range(6)],5),v0)
+            P,rest=qr(R[3:],[-u0,1])
+            assert not rest and len(P)==13
+            return [v*inv(P[-1])%p for v in P],[F.f[0,1,0],F.f[2,1,0],
+                    R[-1],lf[0],lf[1],f[1],g0]
+
+
+        def lower(B,j):
+            L=[0]*(B.deg()[0]+1)
+            for (i,k,s),v in B.f.items():
+                assert not s
+                if k==j:L[i]=v
+            return trim(L)
+
+
+        fwd=[1-z for z in S]
+        PW={z:prod(z-q for q in fwd if q!=z)%p for z in fwd}
+        BW={z:J(card([0,*fwd,1],z),1) for z in fwd}
+        WW={(x,y):J(card([0,*fwd],y),x) for x in fwd for y in fwd}
+        clock=prod(PW.values())*prod(BW.values())*prod(WW.values())%p
+        assert clock
+        scalar_guards=[1]*7
+        profile_units=[1]*8
+        mask_units=[1,1];counts=[0,0]
+        for X in permutations(S,5):
+            r,s,w,x,y=X
+            aa,=set(S)-set(X)
+            a=1-aa
+            F,G,K,L=profile(*X)
+            P,gate=stage4(F,G)
+            scalar_guards=record(scalar_guards,gate)
+            red,times,evalq=ring(P)
+            u=[0,1]
+            v2=red(lower(F,2))
+            iv2=mi(v2,P)
+            F0,F1=[times(lower(F,j),iv2) for j in (0,1)]
+            # Pseudo-remainder of G over the finite profile algebra modulo monic F.
+            vr0,vr1=[],[]
+            for j in reversed(range(6)):
+                vr0,vr1=add(lower(G,j),neg(times(vr1,F0))),add(vr0,neg(times(vr1,F1)))
+            vq=times(neg(vr0),mi(vr1,P))
+            assert not evalq(F,u,vq,[])
+            lv=evalq(L,u,vq,[])
+            wq=times(neg(evalq(K,u,vq,[])),mi(lv,P))
+            h={r:[1],s:u,w:vq,x:wq}
+            ih={z:mi(h[z],P) for z in X[:4]}
+
+            JL={(i,j):J(card([0,*X],j),i) for i in X for j in X}
+            PQ={z:inv(prod(z-q for q in X if z!=q)) for z in X}
+            jv={}
+            for i in X:
+                v=[]
+                for j in X[:4]:
+                    v=add(v,times(h[j],[JL[i,j]*(j-y)*PQ[i]%p]))
+                jv[i]=v
+            ey=[]
+            for i in X[:4]:
+                ey=add(ey,times(jv[i],ih[i]))
+            h[y]=times(neg(jv[y]),mi(ey,P))
+            ih[y]=mi(h[y],P)
+            profile_units=record(profile_units,[norm(P,v) for v in
+                                             (v2,vr1,lv,ey,h[s],h[w],h[x],h[y])])
+
+            # Common scaling makes the late a inverse cube equal to one.
+            ca=[]
+            for z in X:
+                x0=1-z
+                s0=-PW[a]*WW[a,x0]*inv(PW[x0]*BW[x0])%p
+                ca=add(ca,times([s0],ih[z]))
+            ls={aa:([1],[])}
+            for z in X:
+                x0=1-z
+                l0=times(times(ca,h[z]),[BW[x0]*inv(WW[a,x0])%p])
+                ls[z]=(l0,times(l0,[(x0-a)%p]))
+
+            bank={}
+            for d in (2,3):
+                geometric=X[:d+2]
+                for tau in S:
+                    for j in X:
+                        v=[]
+                        for i in geometric:
+                            v=add(v,times(ih[i],[ev(card(geometric,i),tau)*JL[i,j]%p]))
+                        bank[d,tau,j]=times(h[j],v)
+            def masked(R,tau):
+                Q=hull(R);v=[]
+                for j in X:
+                    v=add(v,times(bank[len(R),tau,j],[ev(Q,j)]))
+                return v
+
+            first_pair={}
+            for R in combinations(S,2):
+                tau,sig=R
+                f,g=[masked(R,t) for t in R]
+                first_pair[R]=[add(times(f,a),neg(times(g,b))) for a,b in zip(ls[tau],ls[sig])]
+            for R in combinations(S,3):
+                j0,j1=[],[]
+                for t in R:
+                    w=times(masked(R,t),[inv(prod(t-z for z in R if t!=z))])
+                    a0,a1=ls[t]
+                    j0=add(j0,times(w,a0))
+                    j1=add(j1,times(w,a1))
+                for Q in combinations(R,2):
+                    k0,k1=first_pair[Q]
+                    unit=norm(P,add(times(k0,j1),neg(times(k1,j0))))
+                    assert unit,(X,R,Q)
+                    i=int(aa in R)
+                    counts[i]+=1
+                    mask_units[i]=mask_units[i]*unit%p
+
+        assert clock==57393 and counts==[21600,21600]
+        assert scalar_guards==[79110,79110,38942,79110,79110,26493,61753]
+        assert profile_units==[4609,20377,33433,39154,1,1,99990,65470]
+        assert mask_units==[27871,93447]
+        print("physical fifteen, monic profile split and scalar guards:",p,clock,720,scalar_guards)
+        print("physical fifteen, actual profile denominators:",p,720,profile_units)
+        print("physical fifteen, two actual raw masks:",p,counts,mask_units)
+
+    check_physical_ten_both_six_closure()

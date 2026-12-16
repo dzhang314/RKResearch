@@ -14461,3 +14461,129 @@ All degrees and exact factor removals precede reduction
 in the monic split ordered-root algebra of §13. The result
 is only the stated second-receiver chronology, not a
 width gain or a claim of existence.
+
+### 18.24. The remaining both-six physical-ten chart is impossible
+
+Keep the exact real width-20, ordinary order-14, twelve-dead
+six-proper live-origin mask. The first proper weighted row is
+physical ten, in the genuine three-contrast \(t^2u^2\) case of
+§§18.17–18.18: old \(a\) is active, both strict off-current
+pairs are unequal, \(\kappa M\ne0\), \(M(a)\ne0\), and no
+singleton is a root. Both actual cubics see all six proper
+clocks and the rooted square is independent. Each proper
+fibre has two dead rows with nonzero unequal normalized forward
+cubes and one weighted mate. Section 18.23 now forces the
+second proper receiver to physical fifteen. In reflection
+there are therefore the literal origin, five proper seeds,
+four consecutive proper raws at the late copies of \(a,B\),
+then weighted \(a\), where \(B=S\setminus\{a,t,u\}\). The remote
+unit seed is absent from these cuts. This remaining chart is
+impossible; other real DIRK14 masks are not treated.
+
+**Weighted trace and the dead sixth.**
+
+Use \(d=d_0\) for the forward cube (divided by the nonzero \(M(a)\)) and \(v\) for the actual reflected cube, with reflected primitive \(N\), clock \(Y=I-C\) and seed \(g_-\). Let \(\Pi_x,\chi_x\) be the product and sum, respectively, of the two dead cube values at proper clock \(x\). The known block identities are
+\[
+ \langle v,d\rangle_x=0,\quad
+ \langle v,d^2\rangle_x=v_{i(x)}\Pi_x=\rho/P_S'(x)\ne0 .
+\]
+The ordinary rooted product \(d^{\odot3}\) has grade nine. Its pairings with \(v,Yv\) vanish: expanding in \(C\), the primitive terms are \(b^{\mathsf T}(I-C)^2 A C^j d^{\odot3}\), \(j=0,1\), paid through actual order \(9+2+1+j+1\le14\). The other terms with \(b\) vanish pointwise since \(Bd=0\). Thus the local relation \(d^3=\chi_xd^2-\Pi_xd\) gives
+\[
+      \sum_{x\in S} x^j\chi_x/P_S'(x)=0,\quad j=0,1.
+\]
+On six distinct clocks these two independent cofactor rows kill exactly the evaluations of a cubic \(\chi\). Therefore the true forward sixth \(\zeta=d^2-\chi(C)d\) reads \(-\Pi_x\) at BOTH dead positions, and zero at all weighted sites.
+
+Every \(f\in F_6^-\) has zero scalar pools on all eight clocks (the grade-six/seventh seam with the eight scalar columns). The paid pairings with \(\zeta,C\zeta\) give \(\sum \Pi_x f_{i(x)}=\sum x\Pi_x f_{i(x)}=0\). Consequently \(f_{i(x)}/v_{i(x)}\) has a **proper-weighted** cubic profile. Take a genuine reflected sixth with nonzero mixed \(d\) cofactor, already ensured by §§18.17–18.18, and subtract the matching \(v\mathcal P_3(Y)\) at proper weighted sites. The result also vanishes at the singleton endpoints by its scalar pools. In each proper block its two dead coordinates have sum zero. This line is identified by the nonzero mixed \(d\) cofactor, and \(v\odot d\) occupies the same line with mixed cofactor \(\rho/P_S'(x)\). Hence, as actual physical spaces,
+\[
+ z=v\odot d\in F_6^-,\qquad
+ F_6^-=v\mathcal P_3+\mathbb R z,\qquad
+ F_7^-=v\mathcal P_4+z\mathcal P_1 .
+\]
+The powers are paid clock advances, and independence follows from the six nonzero weighted \(v\)-reads and distinct active blocks. This uses no ordinary reflected order.
+
+**A degree-twelve monic algebra for the first four seeded cubes.**
+
+Write the first five proper reflected seeded clocks in chronological order as \(r,s,w,x,y\). Let \(h_i\) be the actual seed-divided reflected cube normalized by its first value \(r^3/6\); all are nonzero. Set \(h_r=1,h_s=U,h_w=V,h_x=W\). There are no raws before these seeds. Use the shared actual-four word solver of §§18.13 and 18.23 with these cubes. Seed-divided taps solve the actual positive-power moments, with the current physical coefficient included; the literal zero contributes nothing to those powers. The true fourth/fifth models give
+\[
+           F(U,V)=0,\qquad
+           R_1=A_0+A_1 W+A_2 W^2=0,\qquad
+           R_2-xR_1=K+LW=0 .
+\]
+Here \(F\) is the third \(Nv\) comparison, and the fourth comparisons are the actual \(Nv,N(Yv)\) reads in their affine and quadratic banks. The quadratic term cancels in \(R_2-xR_1\) at the actual fourth diagonal. Eliminate \(W\) without dividing by \(L\):
+\[
+       G=A_2K^2-A_1KL+A_0L^2=0.
+\]
+The fourth tap vector constant in \(W\) is scaled by \({\rm pre}=h_rh_sh_w\), so \(A_0={\rm pre}\,\widehat A_0\) and \(K={\rm pre}\,\widehat K\). Remove this physically nonzero **exact** factor before projection:
+\[
+ G^\flat=A_2\,{\rm pre}\,\widehat K^2
+              +L(\widehat A_0 L-A_1\widehat K).
+\]
+The same moment ledger as §18.23 gives \(F\) homogeneous early degree three, coordinate \(U,V\) degrees at most two, no single-variable cube monomial; \(A_0,K\) have early degree four, \(A_1,L\) three and \(A_2\) two. The latter four-tap vector's linear part is a squarefree quadratic in the first three cubes. Therefore \(G^\flat\) has homogeneous early degree seven, coordinate \(U,V\) degrees at most five.
+
+**Exact finite and reciprocal orders.** At \(U=0\) use the simple \(V=0\) formal branch of \(F\). At infinity set \(U=1/\epsilon,\ V=z_0/\epsilon\), rescaling early cubes to \((\epsilon,1,z_0)\); again \(F\) has the simple \(z_0=0\) branch. The relevant derivative coefficients are \([V]F(0,V)\) and \([U^2V]F\), both guarded. In either branch one of \(r,s\), call it \(j\), supplies the dominant cube and the other two early cube coordinates are \(O(\epsilon)\). The third scaled tap vector is \(O(\epsilon)\) by its moments. On \(F=0\), \(Y_w-jZ_w h_w=O(\epsilon^2)\): here \(Z_w h_w\) is the scaled third \(Nv\) comparison, and the \(N(Yv)-jNv\) terms at the other two labels both have a small cube. Similarly \(Y_s-jZ_s=O(\epsilon)\), and the affine \(Z\) shape interpolated on the same three clocks as the quadratic \(Y\) shape gives \(Y_x-jZ_x h_w=O(\epsilon^2)\). The constant fourth tap vector is \({\rm pre}\) times a fixed scalar vector with \({\rm pre}=O(\epsilon^2)\); the linear part is \(O(\epsilon)\). It follows directly that
+\[
+ \widehat K-(j-x)\widehat A_0=O(\epsilon),\qquad
+ L-(j-x)A_1=O(\epsilon^2),\quad A_1,L,A_2=O(\epsilon).
+\]
+Thus \(G^\flat=O(\epsilon^3)\) **without dividing by a guessed local order of the lifted \(h_w\)**. At finite \(U=0\) this proves the exact \(U^3\) factor of the resultant. At infinity the Sylvester scaling exponent is \(3\cdot5+7\cdot2-2\cdot5=19\); the same order at least three gives degree at most sixteen.
+
+**Exact leading-\(V\) factor.** Let \(F_2(U)=[V^2]F\), affine with nonzero constant and leader. In the fourth solver's leading \(V^2\) terms,
+\[
+ K_2=(w-x)(A_0)_2,\qquad
+ L_2=(w-x)(A_1)_2-w\ell_w(x)F_2.
+\]
+Indeed the constant tap term by \(h_w\) dominates \(A_0,K\); in the linear fourth moment row the only extra \(V^2\) term in \(Y_x\) is the cardinal \(\ell_w(x)\) times the third \(N(Yv)\) leading term \(wF_2\). The coefficient \(V^6\) of \(G\) is \(L_2((A_0)_2L_2-(A_1)_2K_2)\), so at the root of \(F_2\) the leading coefficient of \(G^\flat\) in \(V\) vanishes too. The padded resultant therefore has this exact affine factor (common infinity). Any **finite** \(V\) at the root of \(F_2\) is instead fixed by the now-linear \(F\). Its linear coefficient and the resulting \(G^\flat\) value are checked nonzero, so that root is safely excluded, not silently removed.
+
+Divide \(\operatorname{Res}_V(F,G^\flat)\) by the exact \(U^3\) and the monic leading-\(V\) factor. The checked degree-sixteen leader gives a monic degree-twelve polynomial \(\mathcal P(U)\) containing all actual profiles. Work in its finite-free coefficient algebra. The leading coefficient of \(F\) is a unit there; reduce \(G^\flat\) modulo the monic quadratic \(F\) in \(V\). The remainder \(A+B V\) has checked unit \(B\), so \(V=-A/B\). Likewise the actual fourth comparison gives \(W=-K/L\) with \(L\) a unit. These checks concern the whole degree-twelve quotient, not only known real roots.
+
+**Recover the fifth seed, then remove the forward affine parameter.**
+
+For any \(Q\in\mathcal P_2\), let \(p_Q\) be the **degree-five** fit of seed-divided \(Q(Y)v\) through the five proper seeds and literal zero. The true sixth \(N(Q(Y)v)-\Delta^-p_Q\) has seed-divided reads \(Jp_Q\) on the five proper seeds. Its weighted ratio \(E_Q=Jp_Q/h\) there is therefore cubic. Choose \(Q(Y)=Y-y\). As \(Q(y)=0\), the five \(Jp_Q\)-reads depend only on the four already recovered cubes, and the cubic cofactor equation on the five seed clocks gives a linear equation for \(h_y\):
+\[
+ h_y\sum_{i\in\{r,s,w,x\}}\frac{(Jp_Q)(i)}{h_i P_{\rm seed}'(i)}
+                   +\frac{(Jp_Q)(y)}{P_{\rm seed}'(y)}=0 .
+\]
+Use the checked unit of its coefficient after clearing the four actual nonzero cubes. The inverse tests include \(U,V,W,h_y\); the literal first \(h_r=1\).
+
+Normalize the actual weighted \(v\)-reads to \(v_{i(x)}=b_x h_{1-x}\), where \(b_x\) is the actual nonzero Lobatto weight. Up to the nonzero cofactor \(\rho\), the five corresponding products are \(1/[P_S'(x)b_x h_{1-x}]\). Write \(D_x\) for the **late** dead normalized cube at \(x\in\{a\}\cup B\) and \(\ell_x=\rho/D_x\). By the actual old singleton taps at receiver \(a\),
+\[
+    \ell_x=\frac{b_x h_{1-x}}{W_{ax}}[1+m(x-a)]\quad(x\in B).
+\]
+At \(a\), the true \(A\zeta\) read is zero at this weighted row. Its old \(a\) tap is \(1/[P_S'(a)d_{\rm old,a}]\), by the normalized old \(a\) cubic pool, and its other actual dead inputs have values \(-\Pi_x\) and pools \(W_{ax}\). Therefore
+\[
+     D_a=-P_S'(a)\sum_{x\ne a}W_{ax}\Pi_x .
+\]
+In the read formulas scale all \(\ell\) by \(D_a/\rho\), making \(\ell_a=1\). This scale is nonzero at any actual candidate; no modular inversion of it is used. These four scaled inverse cubes are affine in the one unknown \(m\).
+
+Let \(\tau_1,\tau_2,\tau_3\) be the first three actual reflected raw clocks, and \(Q_j\) their first-\(j\) hull (\(j=2,3\)). For each use the genuine compensated \(N(Q_jv)-\Delta^-p_{Q_j}\). The degree-five fit through five seeds is legitimate for **both** probes; the compensated degrees are six and seven respectively. Its weighted ratio \(E_{Q_j}\) is degree at most three and four, respectively, with measured values \(Jp_{Q_j}/h\) on the seeds, as above. On the actual reverse crop through raw \(j\), the input \(Q_jv\) agrees with the scalar fit, because every previous raw and the current raw are masked. Thus the actual compensated read is zero at those raws. From the now-proved bases, this requires
+\[
+ \begin{split}
+    &(E_{Q_2}\ell)(\tau_1)=(E_{Q_2}\ell)(\tau_2),\\
+    &\sum_{i=1}^3 (E_{Q_3}\ell)(\tau_i)/
+                   P_{\{\tau_1,\tau_2,\tau_3\}}'(\tau_i)=0 .
+ \end{split}
+\]
+Here \(\ell(\tau)\) denotes the scaled inverse cube at its corresponding **forward** clock. The first has constant and the second affine surplus coefficient before multiplication by the inverse cube. These tests are actual raw-zero comparisons with no unearned statement of full reflected order, no erased physical diagonal and no later input. Each is linear in \(m\). Their two-by-two coefficient determinant is necessary, with no division by a coefficient of \(m\).
+
+**Exact replay and scope.** Run the same-stem checker with the tracked external-clock helper and tracked current-repeat replay (the same actual-four provider as §18.23). The known scalar degrees and divisions precede reduction. All modulo \(100931\) tests are over the single split ordered-root place of §13, with monic degree-twelve projection; each denominator and final determinant is certified a unit by its polynomial norm. Across all \(720\) leading seeded roles, zero-cube and lost-degree alternatives are guarded or excluded as above. For each leading order there are only the twenty first-three raw-label sets and the three first-two choices within them; the fourth raw and \(t,u\) need not be enumerated. The resulting two groups of \(21600\) comparisons (missing leading \(a\) outside or inside the first three) all have unit determinant. Exact output:
+```text
+physical fifteen, monic profile split and scalar guards: 100931 57393 720 [79110, 79110, 38942, 79110, 79110, 26493, 61753]
+physical fifteen, actual profile denominators: 100931 720 [4609, 20377, 33433, 39154, 1, 1, 99990, 65470]
+physical fifteen, two actual raw masks: 100931 [21600, 21600] [27871, 93447]
+```
+This closes the stipulated both-six physical-ten three-contrast independent-square branch, using the physical-fifteen necessity, and leaves other real DIRK14 masks untouched.**Exact replay.** Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+option \(\texttt{--physical-ten-both-six-closure}\). It shares
+the actual-four provider with §§18.13 and 18.23. At the split
+\(100931\), the shared clock product is \(57393\). The 720
+seeded orders give projection guards
+\([79110,79110,38942,79110,79110,26493,61753]\) and
+denominator norms \([4609,20377,33433,39154,1,1,99990,65470]\).
+For each leading order there are twenty first-three raw sets
+and the three choices of first pair inside each; the fourth
+raw and \(t,u\) are not enumerated. The two groups (first
+three excluding or including \(a\)) give \([21600,21600]\)
+norms and products \([27871,93447]\). The analytic degrees
+and exact factor removals precede reduction. All divisions
+and final two-mask determinants lift in the monic split
+ordered-root algebra of §13. This closes only the stated
+remaining both-six chart, not an unrestricted stage count.

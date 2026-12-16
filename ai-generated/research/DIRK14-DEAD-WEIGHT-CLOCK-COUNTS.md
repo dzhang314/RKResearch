@@ -12657,50 +12657,56 @@ falls under (i): the old raw \(a\)-tap of \(\mathfrak w\) is
 \(-\delta^2\) by its zero pool, and the paid
 \(\mathfrak w(C-t)(C-u)d=0\) isolates that old cube.
 
-**Paid state plateau.** On a leading crop with all seven labels
-\(0,S\) and literal seed \(\mathbf1\), suppose at most two clocks vary in \(d\), each with
-two levels, and some \((c,d)\) state repeats. If a true fifth
-matches a scalar fit of degree six with nonzero leader, the fit
-adds all scalar cardinals to the fifth: degrees zero through
-five are already paid. The columns \(d,Cd\) separate the state
-contrasts at the varying clocks. A state-constant sixth then
-coincides with the fifth on this proper subspace. Causal
-\(A,C\) keep all forward words there, contrary to full \(E_{11}^+\).
+**Paid state plateau.** On a leading crop, prescribe a degree in \(d_i\)
+at each fixed clock \(c_i\). If the actual \(E_g^+\) spans all these
+fibrewise polynomial reads and the actual \(F_{g+1}^+\) lies there,
+the \(E_g^+,E_{g+1}^+\) restrictions coincide: the scalar reads are
+already included. Causal \(A,C\) preserve this space, contradicting
+full \(E_{11}^+\) if it is proper. In particular, with seven clock
+labels and at most two varying clocks of two levels each, a true
+fifth scalar fit of degree six with nonzero leader pays the seven
+cardinals, and \(d,Cd\) pay the remaining state contrasts. A
+state-constant sixth then gives a plateau if a state repeats.
 
-**The old \(a\)-cube is zero.** Now \(M=\eta(X-a)\), \(\eta\ne0\),
-so each of the five labels \(D=S\setminus\{a\}\) has an active
-cube. At a fibre with a constant cube its value is
-\(\eta K(x)\), \(K(x)=(x-a)/(\omega_xP'(x))\).
-At least one of the two doubled pairs must be unequal; otherwise
-the genuine \(\beta(d\odot d)=0\) is the forbidden §18.1
-masked square. Let \(T\) be their set of unequal labels.
+**Silent current fibre, beyond the off-doubles inventory.** On the
+§18.1 crop through physical ten or eleven, suppose \(M\ne0\), every
+\(a\)-cube is zero, and at most two labels vary. Then \(M=\eta(X-a)\)
+with \(\eta\ne0\). At a constant \(x\in D=S\setminus\{a\}\) the common
+cube is \(\eta K(x)\), \(K(x)=(x-a)/[\omega_xP'(x)]\). If none varies,
+the true \(\beta(d\odot d)=0\) is the forbidden §18.1 masked square.
 
-For one such label use \(j=0\), and for two use \(j=0,1\).
-Set \(q_j=X^j\prod_{\tau\in T}(X-\tau)\); the degree-six fit
-\(p_j\) of \(q_j(C)d\) has zero at \(0,a,T\) and values
-\(q_j(x)\eta K(x)\) elsewhere. This matches the original ten
-physical rows, so the compensated seventh
-\(z_j=A(p_j(C)\mathbf1-q_j(C)d)-(Jp_j)(C)\mathbf1\)
-has scalar prefix reads \(-Jp_j(c_i)\).
-In a relation with \(d\mathcal P_4\), the unequal old
-\(d\)-reads at each \(\tau\) kill the quartic multiplier there
-and thus test the \(z_j\)-coefficients directly. The
-\(Jp_j(\tau)\) matrix is nonsingular (a scalar if \(|T|=1\)).
-With the five independent cubic multiples this gives
-\(5+|T|\) independent state-constant sevenths.
+For the varied set \(T\), take \(q_j=X^j\prod_{t\in T}(X-t)\),
+\(0\le j<|T|\), and the degree-six fit \(p_j\) of \(q_j(C)d\).
+The fit has zeros at \(0,a,T\) and matches all actual inputs, including
+the current diagonal. The compensated seventh
+\(z_j=A(p_j(C)\mathbf1-q_j(C)d)-(Jp_j)(C)\mathbf1\) reads \(-Jp_j\).
+In a relation with \(d\mathcal P_4\), each varying fibre first kills
+the quartic multiplier at its label, then tests the \(z_j\)
+coefficients by \(Jp_j(t)\). The unchanged one-/two-label matrix
+below is nonsingular. With the five active labels in \(D\), this
+gives \(5+|T|\) independent fibre-affine sevenths.
 
-If \(|T|=2\), the whole seventh now reads only the nine actual
-\((c_i,d_i)\) states. The sixth already spans those state functions
-by scalar cardinals and \(d\mathcal P_1\), so the causal crop
-plateaus, impossible by full \(E_{11}^+\). If \(|T|=1\), the
-sixth already spans the eight state functions. There is at most
-one seventh direction outside; if any sixth goes outside,
-the same rank-nine plateau results.
+For two varying clocks these fill \(F_7^+\). The true \(d\odot d\)
+must then be fibre-affine too, forcing two levels at each clock.
+The seven scalar cardinals and \(d,Cd\) already fill those rank-nine
+reads at six. For one varying clock \(t\) with at least three
+levels, \(d\odot d\) completes the seventh instead. The seven
+cardinals, \(d\), and \(d\odot d\) already fill its rank-nine space
+of reads quadratic at \(t\) and constant elsewhere, even with
+four levels at \(t\). Both give proper plateaus without needing
+a repeated state. With just two levels at \(t\), the sixth fills
+the rank-eight state space and the six independent state-constant
+sevenths leave at most one direction outside it. If the sixth also
+has that direction, the two restrictions coincide in rank nine.
+Otherwise the same scalar guard gives the nonzero leader of the
+true fifth fit of \((C-t)d\), so the paid state plateau applies.
 
-Otherwise the sixth is state-constant and \(T=\{t\}\).
-The old-\(a\) scalar guard of §18.6 gives the nonzero
-leader \(\eta\sum_D(x-t)K(x)/H'(x)\) of the true fifth
-fit of \((C-t)d\). The paid state plateau applies.
+This uses only the masked square of §18.1 and the 30/60 one-/two-label
+guards below, for all \(\kappa,\delta\). It does
+not cover an active old \(a\)-cube or three varying labels. Section
+[18.32](#1832-a-unique-physical-eleven-current-needs-zero-cubic-pools)
+separately uses the [§16.1 signed-mask replay](#161-nonzero-reflected-cubic-pools-force-equality)
+for the unique current; neither that proof nor the replay changes.
 
 **Both off-current contrasts with \(\kappa\ne0,\delta=0\).**
 Put \(q=(X-t)(X-u)\), \(B=S\setminus\{t,u\}\) (includes \(a\)).
@@ -14700,28 +14706,11 @@ labels varying. In the latter, §18.12 gives
 \(\delta=0,\ M(a)\ne0\), not in the former. Nothing here
 excludes \(M=0\) or changes the unrestricted bound.
 
-**No old \(a\)-cube.** Here \(M=\eta(X-a)\) with \(\eta\ne0\).
-Sections 18.11–18.12 exclude the sole-current and two-off-double
-inventories. In \(t^3\) or \(a^2t^2\), uniform \(t\) gives
-the forbidden §18.1 masked square. Otherwise apply §18.12's
-same fitted scalar seventh \(Jp\): fit \((C-t)d\) on \(0,S\),
-with zero at \(0,a,t\), and compensate by its true primitive.
-The fit matches every physical input through ten, and the
-old 30-role \(Jp(t)\) guard is nonzero. Together with
-\(d\mathcal P_4\) it gives six independent sevenths constant
-on the physical states \((c_i,d_i)\).
-
-If there are three \(t\)-levels, the rooted \(d^2\) supplies
-a seventh such direction: a quadratic vanishing at all three
-levels has zero constant coefficient, and \(Jp(t)\ne0\).
-Scalar cardinals with \(d,d^2\) already span all nine state
-functions in the sixth, so the causal sixth and seventh
-prefix spaces plateau. If there are two levels, the sixth
-already spans all eight state functions and there is room
-for at most one seventh outside them. Any non-state-constant
-sixth again causes a plateau. Otherwise the same old-\(a\)
-guard as in §18.12 gives a nonzero top coefficient for the
-true fifth fit of \((C-t)d\), and the paid state plateau applies.
+**No old \(a\)-cube.** Section 18.10 earns an earlier \(a\)-copy.
+Of the three excess proper reads through ten, that copy spends
+one, so at most two off-current labels can vary. The
+[§18.12 silent-current argument](#1812-two-off-current-doubles-at-physical-ten)
+therefore applies for either adjoint cofactor.
 
 **A strict contrast and a true sixth.** Assume now
 \(\kappa=0\); let \(\tau\) be the one varying clock, or

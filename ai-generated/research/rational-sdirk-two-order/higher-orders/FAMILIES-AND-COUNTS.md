@@ -295,3 +295,110 @@ coefficient is \(1/8\) as \(p\) grows through admissible orders and
 domains. The theorem does not cover all paid rings or all paid prime
 fields close to \(p\), and a fixed positive characteristic cannot
 support unbounded \(p\).
+
+## One extra clock improves the paid-field size cutoff
+
+**Theorem.** The above written diagonal-one construction has the same
+exact ordinary order and stage bound under the weaker hypothesis that
+the paid field is infinite or has size \(>5p\). The same holds for a
+nonzero commutative semilocal ring with \(p!\) a unit and such residue
+fields. In particular it covers every finite field of extension degree
+at least two over its prime field when \(p!\) is invertible:
+for \(p\ge3\) its size is at least \((p+1)^2>5p\), and the two small
+seeds above need no size condition. No claim is made for all paid prime
+fields or all paid rings.
+
+**Free the degree-\(t\) moment.** At a lift to order \(t\ge3\) take
+\(t+1\) distinct sites with unit differences. Prescribe the moments
+\(1/(j+1)\) for \(0\le j<t\), and a freely chosen \(\mu\) for \(j=t\).
+The resulting linear functional on polynomials of degree at most \(t\)
+applied to the cardinal polynomials gives the unique quadrature weights.
+Every weight is affine in \(\mu\), with unit slope
+\[
+                 \frac{1}{\prod_{k\ne i}(x_i-x_k)}.
+\]
+Thus, after the sites have been chosen, avoid at most \(t+1\) values
+of \(\mu\) to make every weight a unit in a field. In the terminal
+lift when \(p+1\) is a unit also avoid \(\mu=1/(p+1)\). The actual
+degree-\(p\) moment then misses the next bush. If \(p+1\) is not a unit,
+the cleared next tall-tree condition already rules out order \(p+1\).
+The choices of the \(\mu\)'s are independent between lifts. Over a
+semilocal ring choose them in each residue field after choosing the
+sites, and lift by the Chinese remainder theorem.
+
+There is no \(1/(t+1)\) in the order-\(t\) construction. In the
+[one-order Newton rule](../../newton-tail-order-raising/NEWTON-TAIL.md#2-reverse-newton-integration-on-the-new-stages),
+the reverse basis now has \(t+1\) covectors. The first \(t\) shift
+equations divide by \(j+1\le t\); the last equation is directly
+\(W_tS=0\). The full hull has degree \(t+1\) and is used only as a
+nodal zero, not in a divided primitive. The one-order adjoints use
+only \(j\le t-\lfloor t/2\rfloor-2\). The
+[reflected two-order rule](../TWO-ORDER-NEWTON-TAIL.md#exact-high-degree-action)
+uses only \(j<a=t-q-1\), where the monic representatives and the
+second leading cancellation have their original paid indices.
+For a prescribed early head, impose only those first \(a\) Newton
+row equations, solved on the same last \(a\) pinned pivots as before,
+not the unused equations at the end of the complete basis.
+The degree cap on the old feed and the largest-child induction
+are unchanged.
+
+Use the new unsampled basic slot before the suffix, after the
+protected copies and prescribed fresh rows. At \(t=2n+1\) for
+\(n\ge100\), the \(a=n-1\) fixed pivots leave \(n+3\) head rows:
+the same \(n\) designated slots and now three basic rows. At the
+\(n=99\) bootstrap, the exact \(q=a=99\) lift from old order \(197\)
+has \(101\) free head slots. The old Hilbert decoder through
+size \(99\) still pays the first two pure size-\(100\) samples,
+then the next two pure size-\(101\) samples for the base bank at
+\(n=100\). The \(70\) startup preparations, warmup and later reuse
+are unchanged. One extra unmerged row per lift adds only \(O(p)\)
+to the already proved count. For targets below \(199\) one can use
+only the one-order lifts after the two seeds; the fixed finite
+range is absorbed in the absolute \(O(p)\) constant.
+
+**Select the clocks with a coefficient bound.** Keep the fixed label
+schedule of the above proof. In the product of clock gates include the
+required variable-variable and variable-pin differences, each once,
+and the scheduled mixed determinants. No weight numerator or terminal
+hull gate is needed. Order the variables lexicographically with
+younger births first, breaking same-birth ties chronologically.
+The leading monomial selects the younger variable in each variable
+difference. For each mixed determinant on \(h\) labels with quotient
+dimension \(r+1\), the monomial \(\prod_i u_i^{r+1}\) reaches the separate
+degree cap at every sampled variable. Its coefficient is the signed
+size-\((r+1)\) Hilbert determinant and is a unit over each residue
+field. It is therefore its lexicographic leading monomial and has
+full total degree. The leading monomial of the product also has full
+total degree and nonzero coefficient.
+
+In any present or future lift, an older label that meets one born
+at step \(n\) must come from a marked cohort born at \(m<n\)
+with \(n\le m+L_m\). It cannot have expired already at \(n\).
+Since \(L_m\le L_n\), there are at most \(L_n\) such older cohorts
+with at most \(2L_n+6\) labels each. So earlier births charge at
+most \(n+6L_n\) to the exponent of this new variable. Same-birth
+pairs charge at most \(p+1\), and the fixed pins charge at most
+\(\lfloor p/2\rfloor\): all the literal diagonal-one pin sets are
+nested. Mixed banks use each label at most twice, with charge at
+most \(p\) each, including the distinct bootstrap preparation
+batches. Thus each exponent is bounded by
+\[
+ n+6L_n+(p+1)+\lfloor p/2\rfloor+2p
+ \ \le\ 4p+1+3\sqrt p\ <\ 5p\qquad (p\ge199).
+\]
+The initial one-order lifts and the final even lift have no
+repeated label from an earlier lift, no pins, and no mixed gates.
+For \(3\le p<199\), their exponent bound is just \(p\).
+
+For a polynomial with a nonzero coefficient at a full-total-degree
+monomial \(\prod_i u_i^{e_i}\), choosing \(e_i+1\) candidate values at
+coordinate \(i\) suffices for a nonzero grid evaluation. Indeed, apply
+in each variable the Lagrange coefficient functional at degree \(e_i\).
+It kills any smaller exponent, and every other monomial of total
+degree at most \(\sum_i e_i\) has a smaller exponent somewhere.
+A field of size \(>5p\) supplies all these grids. A semilocal ring
+again uses the residue-field choices and CRT, making all scheduled
+gate values units. The Newton solves, actual mixed samples, literal
+folds, and count are those of the preceding construction.
+This strengthens only the written coefficient-domain theorem, not
+the finite table or the scope of the native Lean results.

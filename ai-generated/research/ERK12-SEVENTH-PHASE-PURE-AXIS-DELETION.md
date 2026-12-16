@@ -3943,6 +3943,92 @@ zero, by the trace against literal origin even when origin is raw.
 Thus only a proper mixed 11/12 repeat remains in this uncharged \(m=12\) slice. No distinct-tap
 identity has been applied to that repeat.
 
+#### A sixth-grade mass at the mixed tap
+
+Keep the same proper uncharged mixed repeat and actual cutoff. The
+following argument forces both literal origin and 17 to live.
+No distinct-tap equation is used. Let \(f\) be the common
+reflected tap, \(v=Y_{13}\), and \(w_*=Y_{14}\).
+
+Write \(U_A=VA\), \(L(y)=y(y-a)^2/4\), \(M=\mathcal J L\), \(\mathcal J P=y^{-1}\int_0^y sP(s)\,ds\). The true paid row \(U_AA=\beta M+hR_3+c_*\sigma\) vanishes at 12. Since \(h_{12}\ne0\), \(R_3(f)=-\beta_{12}M(f)/h_{12}\). Hence
+\[
+ (U_AA)_{11}=M(f)\frac{\beta_{11}h_{12}-\beta_{12}h_{11}}{h_{12}}\ne0 .
+\]
+The raw member is \(h\)-active, the living member has nonzero \(\beta\)-read, and \(M(f)=f^2(6f^2-15af+10a^2)/120\ne0\) by the definite quadratic. Strictness makes the left side \(U_{A,12}A_{12,11}\); in particular \(Ar_0\) has nonzero read at 12.
+
+Let \(P_5(y)\) be the model of \(r_0\) in reflection and \(m_j=\int_0^1 y^jP_5(y)\,dy\). The supported actual [repeat densities](#detect-the-cutoff-before-decoding-the-taps) are \(H,yH,(y-f)M,\mathcal J H,\mathcal J G-Q(f)M\), where
+\[
+ H=(y-f)L,\quad B_*=(y-v)(y-w_*),\quad G=(y-a)(y-a/2)B_*,
+ \quad Q(f)=4\frac{(f-a/2)B_*(f)-60B_*(a)M(f)/(a^2 f)}{f(f-a)} .
+\]
+The initial four come from \(U_A(Y-f)\), its mark, \((U_AA)(Y-f)\), and \(U_A(Y-f)A\). The fifth comes from \((VB_*-Q(f)U_A)A\): the actual equality at 12 and zero reads after 12 make it supported through 10. These costs are at most six and pair against \(r_0\) using the true density against \(\beta=bY\). No vanishing of \(U_AA\) at 11 is assumed.
+
+The first four rows on \(m_2,\ldots,m_6\) have signed minors \(a^2/460800\) times
+\[
+\begin{split}
+ n_2&=-(a-2f)(a^2+2af-2f^2), & n_3&=-af(a^2-10af+6f^2),\\
+ n_4&=2a^2f^2(7a-4f), & n_5&=10a^3f^2(2a-f),\\
+ n_6&=5a^4f^2(5a-2f).
+\end{split}
+\]
+The candidates \(n_4,n_5\) cannot vanish together, and the moment vector is not zero by the true anchor \(P_5(1)=0\) and the definite Gram on \(P_5/(1-y)\). Rescale \(r_0\) so these moments equal \(n_2,\dots,n_6\). Set \(Z=(Y-f)r_0\in E_6\), which vanishes through 12. Its strict advance is nonzero by the actually paid read
+\[
+ \beta AZ=(m_3-fm_2)/2=f^2(5a^2-6af+2f^2)\ne0 .
+\]
+Thus \(Z,e_{19}\) are independent (\(Ae_{19}=0\)). Together with the first nonzero reads of \(r_0\) and \(Ar_0\) at 11 and 12, these form a basis of the true \(E_6\) suffix after 10: \(E_6\) has dimension 14 and the first ten reads have rank 10 by actual \(E_5\) injectivity through 11. This needs no comparison at grade seven.
+
+The local \(h\)-neutral column at the mixed tap belongs to \(E_6=\ker W\) as the tap is off the \(\sigma\)-clock. Normalize it to \(bq_f=1\) (its unique living read is nonzero). The suffix basis yields \(q_f=\alpha r_0+\gamma Yr_0+\delta Ar_0+\theta e_{19}\). Pair by \(bY^k\), \(1\le k\le5\):
+\[
+ f^k=\alpha m_k+\bigl(\gamma+\delta/(k+1)\bigr)m_{k+1}.
+\]
+The terminal read vanishes for \(k\ge1\); the genuine reflected scalar primitive is \(\int_y^1P_5(s)\,ds\). These are original paid ordinary moments. Also \(m_1=132m_6-330m_5+300m_4-120m_3+20m_2\) by \(\int yP_5D_5=0\): \(42D_5=L_6'\), the boundary term vanishes, and the derivative of \(yP_5\) has degree at most five. The \(k=2,3,4\) coefficient determinant is \(10a^6f^4(a-f)^2(5a^2-6af+2f^2)/3\ne0\). Substituting its exact solution into \(k=1\) and taking \(r=f/a\) gives the polynomial \(F(a,r)\) of bidegree \((5,6)\) in the paired replay. Its nonzero clearing factors are \(a,f,a-f\) and the displayed definite quadratic. This is one extra condition, independent of using the fifth repeat row.
+
+#### Two uses of the same mathematical cut
+
+**Raw 17.** If 17 is raw, the actual inlet gives \(t=a/2\) and 13/14 live. The zero-Legendre case \(b_0=1/42\) forces a canceled proper pool and hence the actual doubled living pole \(a\); this follows from the ordinary degree-seven \(X(1-X)D_5(X)\) test and the nonraw trace. Summing the two zero \(U_AA\)-reads there gives \(R_3(a)=0\), since their \(\beta,\sigma\) pools vanish and their \(h\)-pool is nonzero by the real inlet's \(b,h\) independence. The true four-label derivative, after canceling the affine raw-17 \(R_1\)-root, gives \(-4/a=1/(a-v)+1/(a-w_*)\). This is the same [mod-five obstruction](#completing-the-proper-head-charged-twelve-pool-case): \(t,v,w_*\) are proper \(D_5\)-roots reducing to 3, \(a=2t\) reduces to 1, and \(6a^2-5a(v+w_*)+4vw_*\) reduces to 2. Its derivation precedes any distinct tap assumption.
+
+In the nonzero-Legendre case the [actual proper quartic](#one-quartic-three-exact-uses) \(K(y)\) at the known proper roots \(a,a/2\) has other proper roots \(f,v,w_*,h_*\). Its leading coefficient is nonzero by the six-root frame, and \(D_5(a)D_5(a/2)\ne0\) by coprimality with \(L_6\). Let \(K_S(r)\) denote the normalized \(K(ar)\). The fifth repeat density on the same \(n_j\) gives, with \(S=v+w_*,T=vw_*\),
+\[
+ af(20a^2-29af+12f^2)(S-a)+T(a^3-22a^2f+30af^2-12f^3)=0.
+\]
+Equivalently, putting \(r=f/a\), \(A_0=12r^2-29r+20,\ B_0=1-22r+30r^2-12r^3\), the other two actual roots in units of \(a\) satisfy \(r A_0(v/a+w_*/a-1)+B_0vw_*/a^2=0\).
+Let \(C(g)=q_3g^3+q_2g^2+q_1g+q_0=K_S(g)/(g-r)\). For the omitted \(g=h_*/a\), Vieta and multiplication by \(-q_3g\) therefore give
+\[
+                  r A_0g(q_3g+q_2+q_3)+B_0q_0=0.
+\]
+Here \(q_3\ne0\), \(a\ne0\), and \(g\ne0\) by properness; there is no slope or invisible branch divided out.
+
+The exact primitive resultant of \(K_S,F\) in \(r\) is irreducible of degree 80 over \(\mathbb Q\), with unit leader modulo 17 (residue 7) and simple root \(a=6\). This chooses a prime over \((17,a-6)\) of the actual pole field: the pole is integral at 17 and is a conjugate of that irreducible polynomial, so any place on the selected field extends to the roots of the actual quartic. Its leader is a unit there, hence every normalized proper root is integral. The reduced gcd of \(K_S,F\) is \(r-13\); the residual cubic at this \(r\) is \(3g^3-8g^2+7g+7\), and the last displayed relation reduces to \(8g^2-2g-8=0\). They are coprime over \(\mathbb F_{17}\). Thus raw 17 is impossible.
+
+**Living 17 and raw origin.**
+
+If literal origin is raw, a living numerical-zero read is forbidden by the nonraw trace away from the proper pole, so \(b_0=0\). The true [raw-origin proper six-root pencil](#a-charged-proper-pole-at-twelve-pools-requires-living-origin) then gives the pole quintic by removing \(y=a\) from \(L_6(a)(y-1)D_5(y)-(a-1)D_5(a)L_6(y)\). Its leader is nonzero by the exact six-root frame. Neither source of this ordinary polynomial depends on head charge or distinct taps. In units of \(a\), its quintic \(J_S\) has \(r=f/a\) as a root; the same true \(F(a,r)=0\) and repeat pair equation still hold.
+
+The primitive exact resultant of \(J_S,F\) in \(r\) is irreducible of degree 70. At \(p=311\) its leader is 234 and \(a=18\) is a simple root. The quintic has unit leader there, the common root reduces to \(r=226\), and the four remaining quotient roots split distinctly as \(11,70,146,285\) in units of \(a\). Every actual proper candidate is integral at the extended place, by the unit leader. If both 13/14 live, they are two among these four roots, and the pair equation fails for all six unordered pairs. If one is raw, the two actual living tail clocks \(u,t\) and the other checkpoint \(w_*\) are three distinct choices among the four. The raw active checkpoint is the root of the genuine affine \(R_1\) with
+\[
+ R_1(t)=(t-a)/4,\qquad R_1(u)=-(2t-a)u(u-a)/(4t(a-2u)).
+\]
+The replay tests all 24 ordered triples after multiplying the normalized roots by \(a\); the calibration denominators and every slope are units before reducing the raw root. The pair equation fails in every role, even without demanding raw residue distinctness. Both checkpoints cannot be raw because their fresh active clocks would be distinct roots of that nonzero affine \(R_1\).
+
+**Zero Legendre coefficient.** In the remaining living-origin,
+living-17 case, \(b_0=1/42\) still forces the actual canceled
+proper pole, so \(R_3(a)=0\) by the same summed read. The two
+[previous canceled-pole cubics](#sole-living-unit-with-zero-legendre-component-283)
+follow from the four-label derivative; the affine \(R_1\) term
+cancels the raw checkpoint's reciprocal when present. Neither
+cubic uses distinct taps. The same place at 283 has simple
+Lobatto roots and cubic leaders \(-5,5\), both units. At every
+cubic factor \(a\) remains a unit, and the shared mass polynomial
+\(F(a,f/a)\) is nonzero: 106 both-live and 216 one-raw choices,
+the latter testing either remaining proper node as the tap.
+
+The [shared exact replay](erk12-thirteen-pool-lobatto-guards.py),
+mode `proper-uncharged-twelve-repeat`, checks the moment algebra,
+both proper norms and the 283 extension. The remaining proper
+uncharged \(m=12\) mixed repeat therefore has living literal
+origin, living 17, and nonzero Legendre coefficient. This says
+nothing about a numerical-zero pole or unrestricted width.
+
 ### A numerical-zero pole requires living 17
 
 Here \(a=1\). If 17 were raw, the genuine inlet quadratic

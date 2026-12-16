@@ -229,11 +229,12 @@ def p239_lobatto(test,role,repeated=False):
         print("p239: repeated both-raw quadratic gcd one in all 60/120 roles",flush=True)
 
 
-def zero_legendre():
+def zero_legendre(repeat_mass=False):
     from collections import Counter
     global modulus
     rt=roots(283,[69,106,142,178,215])
     counts=Counter()
+    repeat_reads=Counter()
     for u,t,w,l,g in itertools.permutations(rt):
         for mode in ("both","one"):
             if w>l and mode=="both":continue
@@ -250,6 +251,12 @@ def zero_legendre():
                 modulus=[int(k)%prime for k in factor.monic().all_coeffs()[::-1]]
                 a=E([0,1]); uu,tt,ww,ll,gg=map(E,(u,t,w,l,g))
                 counts[mode,factor.degree()]+=1
+                if repeat_mass:
+                    assert a
+                    for f in ([gg] if mode=="both" else [ll,gg]):
+                        assert repeat_mass_polynomial(a,f/a)
+                        repeat_reads[mode]+=1
+                    continue
                 assert a and a-1 and a-uu and a-tt and a-2*uu
                 first=R1(a,uu,tt)
                 v=ll if mode=="both" else -first[0]/first[1]
@@ -265,7 +272,11 @@ def zero_legendre():
                         assert pair(a,v,ww,p,q) or J2(a,p,q)
     assert [tuple(counts[m,d] for d in (1,2,3)) for m in ("both","one")]==[
         (54,30,22),(54,36,18)]
-    print("p283: canceled-pole zero Legendre, all 214 residue factors excluded",flush=True)
+    if repeat_mass:
+        assert repeat_reads=={"both":106,"one":216}
+        print("p283: canceled-pole mixed repeat, all 106+216 mass reads nonzero",flush=True)
+    else:
+        print("p283: canceled-pole zero Legendre, all 214 residue factors excluded",flush=True)
 
 
 def primitive(expr,*gens):
@@ -1394,6 +1405,133 @@ def proper_charged_twelve_living_origin(early_overlap=False):
         assert count==12
         print(p,a,d,want,"all 12 ordered pairs have rank three",flush=True)
 
+def repeat_mass_polynomial(a,r):
+    """The actual first marked mass constraint at a mixed 11/12 repeat."""
+    A0=12*r*r-29*r+20
+    return A0*(660*a**5*r**3*(2*r-5)-3300*a**4*r**3*(r-2)
+        +600*a**3*r**3*(4*r-7)-120*a*a*r*r*(6*r*r-10*r+1)
+        +20*a*r*(2*r-1)*(2*r*r-2*r-1))-2*(r-1)**2*(12*r**4-18*r**3+3*r+10)
+
+
+def proper_repeat_mass_places():
+    """One paid mass and one repeat bank, two proper good places."""
+    a,f,r,g,y=s.symbols("a f r g y")
+    D=D5
+    def L6(x):
+        return 924*x**6-2772*x**5+3150*x**4-1680*x**3+420*x*x-42*x+1
+
+    def J(P):
+        return sum(c*y**(j+1)/(j+2) for (j,),c in s.Poly(P,y).terms())
+
+    L=y*(y-a)**2/4
+    M=J(L)
+    H=(y-f)*L
+    rows=[H,y*H,(y-f)*M,J(H)]
+    A=s.Matrix([[s.Poly(P,y).nth(j) for j in range(1,6)] for P in rows])
+    m=dict(zip(range(2,7),[-(a-2*f)*(a*a+2*a*f-2*f*f),
+        -a*f*(a*a-10*a*f+6*f*f),2*a*a*f*f*(7*a-4*f),
+        10*a**3*f*f*(2*a-f),5*a**4*f*f*(5*a-2*f)]))
+    for i in range(5):
+        assert s.expand((-1)**i*A[:,[j for j in range(5) if j!=i]].det()
+                        -a*a*m[i+2]/460800)==0
+    N=5*a*a-6*a*f+2*f*f
+    B=20*a*a-29*a*f+12*f*f
+    assert s.expand(m[3]-f*m[2]-2*f*f*N)==0
+    m[1]=132*m[6]-330*m[5]+300*m[4]-120*m[3]+20*m[2]
+
+    C=s.Matrix([[m[k],m[k+1],m[k+1]/(k+1)] for k in (2,3,4)])
+    assert s.factor(C.det())==10*a**6*f**4*(a-f)**2*N/3
+    coeff=s.Matrix([-f*f*B/(20*a**3*(a-f)**2),
+        3*f*f*(7*a*a-10*a*f+4*f*f)/(20*a**4*(a-f)**2),
+        -3*f*f*N/(10*a**4*(a-f)**2)])
+    for k in (2,3,4,5):
+        assert s.cancel(coeff.dot(s.Matrix([m[k],m[k+1],m[k+1]/(k+1)]))-f**k)==0
+    k1=coeff.dot(s.Matrix([m[1],m[2],m[2]/2]))-f
+    A0=12*r*r-29*r+20
+    B0=1-22*r+30*r*r-12*r**3
+    F=repeat_mass_polynomial(a,r)
+    assert s.cancel(k1.subs(f,a*r)*20*(r-1)**2/(r*a)-F)==0
+    assert s.Poly(F,r,a).degree_list()==(6,5)
+
+    # Fifth true repeat density, checked separately from the first marked moment.
+    S,T=s.symbols("S T")
+    Bpair=y*y-S*y+T
+    Q=4*((f-a/2)*Bpair.subs(y,f)
+         -60*Bpair.subs(y,a)/a**2*s.cancel(M/y).subs(y,f))/(f*(f-a))
+    G=(y-a)*(y-a/2)*Bpair
+    test=sum(c*m[i+1] for (i,),c in s.Poly(J(G)-Q*M,y).terms())
+    assert s.cancel(test+a*a*(a*f*B*(S-a)+T*(a**3-22*a*a*f+30*a*f*f-12*f**3))/12)==0
+
+    # The existing proper raw-17 quartic, transformed by y = a*r.
+    t=a/2
+    assert s.Poly(L6(y),y).gcd(s.Poly(D(y),y)).is_one
+    N0=(a-t)*D(a)*D(t)*L6(y)-(L6(t)*D(a)*(a-y)+L6(a)*D(t)*(y-t))*D(y)
+    K=primitive(s.cancel(N0/(a*(y-a)*(y-t))),y,a)
+    KS=primitive(K.as_expr().subs(y,a*r),r,a)
+    assert KS.degree_list()==(4,12)
+    R=primitive(s.resultant(KS.as_expr(),F,r),a)
+    assert R.degree()==80 and R.factor_list()[1]==[(R,1)]
+
+    # The irreducible pole norm lets us select this actual good place.
+    p,aa=17,6
+    assert int(R.LC())%p==7
+    RR=s.Poly(R.as_expr(),a,modulus=p)
+    assert RR.eval(aa)==0 and RR.diff().eval(aa)!=0
+    assert all(j%p for j in (aa,aa-1,D(aa),D(aa//2)))
+    kk=s.Poly(KS.as_expr().subs(a,aa),r,modulus=p)
+    ff=s.Poly(F.subs(a,aa),r,modulus=p)
+    assert kk.degree()==4 and kk.gcd(ff)==s.Poly(r-13,r,modulus=p)
+    rr=13
+    C=kk.exquo(s.Poly(r-rr,r,modulus=p))
+    q3,q2,q0=C.nth(3),C.nth(2),C.nth(0)
+    W=s.Poly((r*A0*g*(q3*g+q2+q3)+B0*q0).subs(r,rr),g,modulus=p)
+    assert C.monic()==s.Poly(3*r**3-8*r**2+7*r+7,r,modulus=p).monic()
+    assert W.monic()==s.Poly(8*g*g-2*g-8,g,modulus=p).monic()
+    assert s.Poly(C.as_expr().subs(r,g),g,modulus=p).gcd(W).is_one
+    print("ERK12 proper mixed repeat/raw17: true grade-six suffix, degree80 irreducible, p17 (a,r)=(6,13), omitted-root gcd one",flush=True)
+
+    # Raw-origin/live-17 uses the same F and pair equation, with the tracked quintic.
+    J=pole_quintic(a,y)
+    JS=primitive(J.as_expr().subs(y,a*r),r,a)
+    assert JS.degree_list()==(5,10)
+    R=primitive(s.resultant(JS.as_expr(),F,r),a)
+    assert R.degree()==70 and R.factor_list()[1]==[(R,1)]
+    p,aa,rr=311,18,226
+    assert int(R.LC())%p==234 and ((aa-1)*D(aa))%p
+    RR=s.Poly(R.as_expr(),a,modulus=p)
+    assert RR.eval(aa)==0 and RR.diff().eval(aa)!=0
+    kk=s.Poly(JS.as_expr().subs(a,aa),r,modulus=p)
+    ff=s.Poly(F.subs(a,aa),r,modulus=p)
+    assert kk.degree()==5 and kk.gcd(ff)==s.Poly(r-rr,r,modulus=p)
+    Q=kk.exquo(s.Poly(r-rr,r,modulus=p))
+    q=[11,70,146,285]
+    assert Q.degree()==4 and len(set(q))==4 and all(not Q.eval(j) for j in q)
+    ff=aa*rr%p
+    roots=[aa*z%p for z in q]
+    assert len({aa,ff,*roots})==6 and all(j not in (0,1) for j in (aa,ff,*roots))
+    A,B=A0.subs(r,rr),B0.subs(r,rr)
+    def pair(v,w):
+        return (rr*A*(aa*(v+w)-aa*aa)+B*v*w)%p
+    def inv(c):
+        assert int(c)%p
+        return pow(int(c)%p,-1,p)
+    n=0
+    for v,w in itertools.combinations(roots,2):
+        assert pair(v,w)
+        n+=1
+    assert n==6
+    n=0
+    for u,t,w in itertools.permutations(roots,3):
+        rt=(t-aa)*inv(4)%p
+        ru=-(2*t-aa)*u*(u-aa)*inv(4*t*(aa-2*u))%p
+        slope=(rt-ru)*inv(t-u)%p
+        v=(u-ru*inv(slope))%p
+        assert pair(v,w)
+        n+=1
+    assert n==24
+    print("ERK12 proper mixed repeat/live17/raw-origin: degree70 irreducible, p311 (a,r)=(18,226), all 6+24 roles excluded",flush=True)
+
+
 import sys
 
 if sys.argv[1:]==["living-origin-double-raw"]:
@@ -1412,6 +1550,9 @@ elif sys.argv[1:]==["proper-charged-twelve-living-origin"]:
     proper_charged_twelve_living_origin()
 elif sys.argv[1:]==["proper-uncharged-twelve-distinct"]:
     proper_charged_twelve_living_origin(early_overlap=True)
+elif sys.argv[1:]==["proper-uncharged-twelve-repeat"]:
+    proper_repeat_mass_places()
+    zero_legendre(repeat_mass=True)
 else:
     earlier_unit()
     zero_legendre()

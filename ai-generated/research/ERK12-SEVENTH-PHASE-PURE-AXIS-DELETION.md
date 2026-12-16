@@ -3337,3 +3337,41 @@ Thus \(m\le10\) in the proper-pole global-slack ledger, contradicting
 its tracked eleven-pool floor. In particular both former \(m=12\)
 one-spare inventories \((g,r,\delta)=(11,6,0),(12,7,0)\) are
 excluded. This does not alter the unrestricted real stage interval.
+
+## The numerical-zero pole cannot carry the global-slack ledger
+
+**Scope.** Real strictly explicit width-19 ordinary ERK12; actual aligned late-localized rank-sixteen phase, \(Y=I-C,\ \beta=bY=bA,\ h=2\beta A-\beta Y,\ L_4=hP_2,\ W=hP_3+\mathbb R\sigma=\operatorname{Ann}E_6,\ \dim F_6=7\), wholly raw rank-one \(F_5\) with its invariant four-core, and the actual resonant 15/16 inlet. Let \(g\) count anchored raw sites (all raw sites except literal origin) and \(\varepsilon=1_{\{\sigma|_{\mathrm{anchored\ raw}}\ne0\}}\). Keep \(g=11+\varepsilon\). This proof excludes numerical-zero pole \(c=0\), i.e. reflected \(a=Y_{15}=Y_{16}=1\). Together with the proper-pole proof at 82d47a7f, these exhaust the pole clocks in this ledger only. In particular \(g=11,\varepsilon=1\) does not enter.
+
+**1. Actual raw pole read.** The six anchored raw head labels from the true fifth-space quotient give at least five active offpole labels. The raw restriction of \(W\) has rank \(4+\varepsilon\): the four marks of \(h\) are independent there, and any cubic representing a nonzero local \(\sigma\)-read would vanish at those five offpole labels. Thus the anchored raw kernel has dimension seven and lies in true \(F_6\) by its zero anchor and ordinary moments through degree five. It is all \(F_6\). The [tracked terminal pure](https://github.com/dzhang314/RKResearch/blob/82d47a7f42e1757e4f285af3fe5f8e9c6b126813/ai-generated/research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#global-slack-raw-rank-the-proper-pole-ledger-is-impossible) \(C D_5(C)\mathbf1-e_{19}/(42b_{19})\) is therefore wholly raw. Hence the living unit is solely physical 19, and all other living clocks are zero or proper \(D_5\)-roots. The ordinary quadrature has all seven effective Lobatto labels: if at most four proper labels are effective, \(X(1-X)\) times their squared hull has degree at most ten, vanishes at every effective label and integrates positively; if only zero is missing, \((1-X)D_5^2\) gives the same contradiction in degree eleven. This also shows the proper and zero choices exhaust the physical pole: its living member is not the terminal and cannot have \(c=1\).
+
+If \(g=12\), ordinary support of at least seven labels forces literal origin living and exactly seven living sites. At least one of 15/16 lives, so their numerical-zero repeat of the literal origin is impossible. Thus \(g=11,\varepsilon=0\). If literal origin is raw, there are seven living sites at seven different labels; if it lives, there are eight physical living sites and precisely the one permitted duplicate is spent by origin and a living member of 15/16. In either case exactly one of 15/16 lives. The other is anchored raw and \(h\)-active by the physical tail; its \(\beta\)- and \(\sigma\)-reads are zero. In particular we do not assert that \(\sigma\) has no read on a raw literal origin, and do not need to decide whether 15 or 16 lives. Reflection interchanges the numerical endpoint names, not the tableau order.
+
+**2. The genuine four-label derivative.** Use the [actual weighted inlet calibration](https://github.com/dzhang314/RKResearch/blob/82d47a7f42e1757e4f285af3fe5f8e9c6b126813/ai-generated/research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#one-extra-backward-cost-propagates-the-physical-inlet-beyond-five-labels). On the original coordinates let \(U_A=VA\). The genuine rows are
+\[
+ U_A=\beta\,y(y-a)^2/4+h(Y-a)R_1(Y),\qquad
+ U_AA=\beta\,M(Y)+hR_3(Y)+c_*\sigma,\qquad
+ M(y)=yQ_0(y),\quad Q_0(y)=y(6y^2-15ay+10a^2)/120.
+\]
+Here \(R_1\) is affine with \(R_1(a)\ne0\), and \(\deg R_3\le3\). These are absolute costs four and five, respectively. They vanish at the actual 15/16 raw member: \(U_A\) is zero on the physical tail and strictness gives the same for \(U_AA\). Evaluating the second row there gives \(R_3(a)=0\).
+
+Take \(u=Y_{17},t=Y_{18}\), and \(v,w\) the first two **new active numerical clocks in the reverse scan** after the initial three \(a,u,t\). These four are all distinct and offpole; no claim about their physical 13/14 placement is needed. There are enough active labels by the six head pools. The pinned [weighted cost-four chronology](https://github.com/dzhang314/RKResearch/blob/506de17a9e04f08a8de71b261048d97f28c8eecc/ai-generated/research/erk12-nineteen-aligned-fifth-localized-four-five/README.md#3-the-real-chronology-including-all-repeated-peers) gives \(U_A=0\) at both new measurements and on every strictly later read, including repeats: at the first new clock \(V\) vanishes strictly later; at the second, the already-paid \(VD=0\) with just the first new later \(V\)-label forces \(U_A=0\). Strictness gives \(U_AA=0\) at both. The same zeros at \(u,t\) follow from the tail. No first-six forward comparison, \(j_6\) placement, or extra \(VYD\) condition enters. The pinned weighted rows are used through the original 15/16 inlet, not a comparison after stage deletion.
+
+At these four active readings \(\sigma=0\). Eliminating \(\beta/h\) at nonzero \(y\ne a\) shows that each is a root of \(N(y)=(y-a)R_3(y)-4R_1(y)Q_0(y)\). At \(y=0\), if it occurs, \(\beta=0\) forces \(R_1(0)=R_3(0)=0\) so the same root follows. Since \(N(a)=-4R_1(a)Q_0(a)\ne0\) and \(\deg N\le4\), \(N\) is a nonzero multiple of their four-label hull. Differentiate at \(a\) and use \(R_3(a)=0\), \(Q_0'(a)/Q_0(a)=-2/a\), to obtain
+\[
+ \frac{R_1'(a)}{R_1(a)}-\frac{2}{a}
+   =\frac{1}{a-u}+\frac{1}{a-t}+\frac{1}{a-v}+\frac{1}{a-w}.
+\]
+
+**3. The endpoint contradiction.** Any raw among these four is a root of \(R_1\) by its zero \(\beta\)-read and nonzero \(h\)-read, so at most one is raw. If there is one, its simple affine factor cancels the corresponding reciprocal. At \(a=1\) the three remaining readings are living proper nodes in \(0<y<1\), so the resulting equality of \(-2\) to three positive reciprocals is impossible. This includes raw 17.
+
+If all four live, their clocks are proper Lobatto roots. The two true calibrated reads \(R_1(t)=(t-a)/4\) and \(R_1(u)=-(2t-a)u(u-a)/(4t(a-2u))\), with the inlet \(t(a-2u)\ne0\), give
+\[
+ \frac{R_1'(a)}{R_1(a)}=\frac1a+\frac{ut}{a(a-u)(a-t)}.
+\]
+With \(a=1\) and \(P=1-u,\ Q=1-t\), the derivative equality becomes
+\[
+ \frac{1-2(P+Q)}{PQ}=\frac1{1-v}+\frac1{1-w}.
+\]
+The right side is positive, so \(P+Q<1/2\). The polynomial \(D_5(X)=132X^5-330X^4+300X^3-120X^2+20X-1\) satisfies \(D_5(1-X)=-D_5(X)\), and at \(0,1/10,3/10\) has values \(-1,427/6250,-653/12500\). The two distinct proper roots below \(1/2\) lie in \((0,1/10),(1/10,3/10)\); their reflected roots and \(1/2\) exhaust its degree. Thus \(P,Q\) are exactly the two small roots, so the left side is \(>(1-2(1/10+3/10))/((1/10)(3/10))=20/3\). The remaining distances \(1-v,1-w\) are at least \(1/2\), giving right side at most four. This is the last contradiction.
+
+No coefficient sign, no physical reordering, no new modular proof, and no reuse of the proper-pole early rank or tap inventory is needed. The unrestricted stage interval is unchanged.

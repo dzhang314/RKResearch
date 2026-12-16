@@ -1,0 +1,10 @@
+module
+
+import RKCert.ReviewedNative.SDIRKSteadyCopyLift
+
+open RKResearch.Certified.SDIRKReusableCohorts
+
+#check @StageCohort.exists_paidReflectedCopyLift_withFreshFeed
+#check @StageCohort.exists_paidSteadyCopyLift
+#print axioms StageCohort.exists_paidReflectedCopyLift_withFreshFeed
+#print axioms StageCohort.exists_paidSteadyCopyLift

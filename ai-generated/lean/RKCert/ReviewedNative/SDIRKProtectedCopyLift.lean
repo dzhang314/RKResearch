@@ -37,12 +37,10 @@ def protectedCopyKeep :
   | .inr (.inl i) => .inr (.inl (.inr i))
   | .inr (.inr i) => .inr (.inr i)
 
-/-- The paid reflected lift accepts actual literal copies from a marked
-old cohort. Their input feed and full post-correction strict-row identity
-are consequences, neither additional low-action nor fold premises. The
-retained coordinate type has precisely the genuinely fresh head and the
-fixed pivots in addition to the old stage coordinates. -/
-theorem StageCohort.exists_paidReflectedCopyLift
+/-- The shared paid copy lift also keeps the prescribed fresh-to-old feed
+on each fresh row that does not tap the deleted copies. Its contribution
+from deleted columns is then exactly zero. -/
+theorem StageCohort.exists_paidReflectedCopyLift_withFreshFeed
     (C : StageCohort A x grade) (select : ρ → σ) (height : q+2 ≤ grade)
     (hold : HasOrder (p-2) A b) (width : q+a < p)
     (den : ∀ k, 0<k → k≤p → (k : K) ≠ 0)
@@ -73,6 +71,8 @@ theorem StageCohort.exists_paidReflectedCopyLift
       (∀ (i : η) (j : Fin a), M (Sum.inr (Sum.inl i)) (Sum.inr (Sum.inr j)) = 0) ∧
       (∀ (i j : Fin a), j < i → M (Sum.inr (Sum.inr i)) (Sum.inr (Sum.inr j)) = 0) ∧
       (∀ i, M i i = γ) ∧
+      (∀ i : η, (∀ k : ρ, E (Sum.inr i) (Sum.inl k) = 0) →
+        ∀ j : ι, M (Sum.inr (Sum.inl i)) (Sum.inl j) = Uf i j) ∧
       tail (clocks T) = c ∧ Respects T π keep ∧
       (∀ p', HasOrder p' T (Sum.elim 0 w) ↔ HasOrder p' M (foldedWeights π (Sum.elim 0 w))) ∧
       HasOrder p M (foldedWeights π (Sum.elim 0 w)) := by
@@ -168,7 +168,17 @@ theorem StageCohort.exists_paidReflectedCopyLift
       exact diag (Sum.inl (Sum.inr i))
     · rw [new]
       exact diag (Sum.inr i)
-  refine ⟨U,B,old,zero,?_,?_,?_,newDiag,clock,respects,fun k => hasOrder_iff_folded respects _ k,?_⟩
+  have freshFeed (i : η) (no : ∀ k : ρ, E (Sum.inr i) (Sum.inl k) = 0)
+      (j : ι) : M (Sum.inr (Sum.inl i)) (Sum.inl j) = Uf i j := by
+    have u (j : ι) : U (Sum.inl (Sum.inr i)) j = Uf i j := keepU (Sum.inr i) j
+    have dead (k : ρ) : B (Sum.inl (Sum.inr i)) (Sum.inl (Sum.inl k)) = 0 := by
+      rw [keepB, Matrix.add_apply,no,add_zero]
+      simp [Matrix.smul_apply]
+    unfold M foldedMatrix fiber
+    rw [Finset.sum_filter]
+    simp [Fintype.sum_sum_type,π,keep,T,tableau,protectedCopyQuotient,protectedCopyKeep,u,dead]
+  refine ⟨U,B,old,zero,?_,?_,?_,newDiag,freshFeed,clock,respects,
+    fun k => hasOrder_iff_folded respects _ k,?_⟩
   · intro i j
     exact (new (Sum.inr (Sum.inl i)) (Sum.inl j)).trans (keepB (Sum.inr i) (Sum.inr j))
   · intro i j
@@ -176,6 +186,50 @@ theorem StageCohort.exists_paidReflectedCopyLift
   · intro i j h
     exact (new (Sum.inr (Sum.inr i)) (Sum.inr j)).trans (reverseB i j h)
   exact (hasOrder_iff_folded respects _ _).mp order
+
+/-- The paid reflected lift accepts actual literal copies from a marked
+old cohort. Their input feed and full post-correction strict-row identity
+are consequences, neither additional low-action nor fold premises. The
+retained coordinate type has precisely the genuinely fresh head and the
+fixed pivots in addition to the old stage coordinates. -/
+theorem StageCohort.exists_paidReflectedCopyLift
+    (C : StageCohort A x grade) (select : ρ → σ) (height : q+2 ≤ grade)
+    (hold : HasOrder (p-2) A b) (width : q+a < p)
+    (den : ∀ k, 0<k → k≤p → (k : K) ≠ 0)
+    (split : p ≤ 2*(q+1)+2) (range : p ≤ (q+1)+a+1)
+    (D : Matrix (Fin (q+1)) ι K) (decode : IsDecoder A q D)
+    (γ : K) (paid : γ ≠ 0) (adiag : ∀ i, A i i = γ)
+    (w c : (ρ ⊕ η) ⊕ Fin a → K)
+    (knots : c ∘ Sum.inr = reflectedSite γ)
+    (nonzero : ∀ i, w (Sum.inr i) ≠ 0)
+    (quad : ∀ j : ℕ, j < p → read w c j 1 = 1 / ((j+1 : ℕ) : K))
+    (clockCopy : ∀ i, c (Sum.inl (Sum.inl i)) = x (select i))
+    (E : Matrix (ρ ⊕ η) (ρ ⊕ η) K) (ediag : ∀ i, E i i = 0)
+    (ecopy : ∀ i : ρ, ∀ j, E (Sum.inl i) j = 0) (Uf : Matrix η ι K)
+    (prescribed : ∀ (t : FiniteRootedTree), (t.order : ℕ) ≤ q+1 → ∀ i : η,
+      (Uf *ᵥ normalized A t) i +
+        ((γ • 1 + E) *ᵥ ((c ∘ Sum.inl)^((t.order : ℕ)-1))) (Sum.inr i) =
+      (1 / (t.order : K)) * c (Sum.inl (Sum.inr i))^(t.order : ℕ)) :
+    ∃ (U : Matrix ((ρ ⊕ η) ⊕ Fin a) ι K)
+      (B : Matrix ((ρ ⊕ η) ⊕ Fin a) ((ρ ⊕ η) ⊕ Fin a) K),
+      let T := tableau A U B
+      let π := protectedCopyQuotient (η:=η) (a:=a) (C.stage ∘ select)
+      let keep := protectedCopyKeep (ι:=ι) (ρ:=ρ) (η:=η) (a:=a)
+      let M := foldedMatrix π keep T
+      (∀ i j, M (Sum.inl i) (Sum.inl j) = A i j) ∧
+      (∀ i j, M (Sum.inl i) (Sum.inr j) = 0) ∧
+      (∀ (i j : η), M (Sum.inr (Sum.inl i)) (Sum.inr (Sum.inl j)) =
+        (γ • 1 + E) (Sum.inr i) (Sum.inr j)) ∧
+      (∀ (i : η) (j : Fin a), M (Sum.inr (Sum.inl i)) (Sum.inr (Sum.inr j)) = 0) ∧
+      (∀ (i j : Fin a), j < i → M (Sum.inr (Sum.inr i)) (Sum.inr (Sum.inr j)) = 0) ∧
+      (∀ i, M i i = γ) ∧
+      tail (clocks T) = c ∧ Respects T π keep ∧
+      (∀ p', HasOrder p' T (Sum.elim 0 w) ↔ HasOrder p' M (foldedWeights π (Sum.elim 0 w))) ∧
+      HasOrder p M (foldedWeights π (Sum.elim 0 w)) := by
+  obtain ⟨U,B,old,zero,fresh,noPivot,reverse,diag,_,clock,respects,orderIff,order⟩ :=
+    C.exists_paidReflectedCopyLift_withFreshFeed select height hold width den split range D decode
+      γ paid adiag w c knots nonzero quad clockCopy E ediag ecopy Uf prescribed
+  exact ⟨U,B,old,zero,fresh,noPivot,reverse,diag,clock,respects,orderIff,order⟩
 
 /-- Lay out retained rows chronologically, reversing only the internally
 reverse-indexed reflected pivots. No physical coordinate is introduced. -/

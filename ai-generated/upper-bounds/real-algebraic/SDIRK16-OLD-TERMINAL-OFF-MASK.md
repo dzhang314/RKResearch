@@ -2922,8 +2922,195 @@ The degree-233 core has 87 boxes in 268 subdivisions, all with
 empty joint first-clock covers. None of the three modes uses
 restores or fits a second clock. The [earlier shared replay](https://github.com/dzhang314/RKResearch/blob/91bce27de486b69c779219d6ed309218332bbaed/ai-generated/upper-bounds/real-algebraic/sdirk16-affine-linked-nonold-penultimate-finite.py)
 preserves the explicit receipt-factor and restore checks.
-The three other non-old-penultimate zero-mask roles are not
-decided by these covers.
+The other literal terminal-one order is treated below.
+
+### The other terminal-one order: actual third \(a\)
+
+The same projection excludes the remaining terminal-one live
+order \(y,z,a,b,w,1\), with the same real regular affine
+linked zero-mask fixed-head and actual chronological hypotheses.
+Keep the literal \(T=1\) endpoint model and take \(i=a\) for
+the actual third receipt, using scale \(4He\) without the
+\(e\) division at \(i=b\). The two terminal-one orders and
+the two terminal-\(a\) orders are now excluded in this chart;
+no other mask or unrestricted stage count is implied.
+
+The new eligible old factor is
+\(G_a=a^5-14a^4+60a^3-90a^2+45a-6\), with
+\(C_n(a)=-(a-2)G_a\). At \(G_a=0\) the literal centre is
+\(y=a\). The two receipts vanish there and \(Q_T\) contains
+\(y-a\). This is the same strict graph-gain case as at
+\(G_b,G_1\), including simultaneous receipt-norm zeros.
+No old parameter is discarded solely because \(G_a=0\).
+
+At \(a=2\) put \(t=a-2\), \(c=-C_{n,0}/q\),
+\(I=(t^2,y-c)\), and \(I'=(t^3,y-c)\), with \(q=C_{n,1}\)
+a unit. The literal old clock \(i=a\) meets this centre to
+order one by the displayed \(C_n(a)\) identity. Thus the
+factor \(y-a\) in \(Q_T,Q\) puts both \(HQ_T\) and \(HQ\)
+in \(I'\). Clearing powers of the unit \(q\), the exact
+centre substitutions give \(b_i(c),L_i(c)\in(t^3)\).
+The \(h_i\) values at \(1,2,3\) are \(5/6,4/3,4\).
+With \(r_0=-c_s/q\), the same receipt cancellation and
+\(\alpha-r_0h_i\in I\) now give
+\[
+       b_i\in I',\qquad a_i-r_0 b_i\in II',\qquad
+       W\in I^2(I')^2 .
+\]
+For the first implication on the shifted receipt use
+\(h_i(a_i-r_0b_i)=(\alpha-r_0h_i)b_i+HR(i)L_i\);
+for the last use that both early rows on \((r_0,1)\)
+belong to \(I\).
+
+The endpoint quotient and \(B_*\) formulas put
+\(\phi,\widehat A,Z,B_*\in I'\), and hence
+\(\widehat W,\widehat D\in(I')^2\).
+The combined endpoint formula gives
+\(\widehat D+q\widehat W\in I(I')^2\). With the same generic
+terminal-one unit for the \(U^2\) multiplier of \(W\), the
+shifted root comparison therefore pays \((2,3,3)\) against
+\(W\)'s \((2,2,3,3)\). Their mixed-depth gain is
+\(2(2+2+2)+2(2+3+3)=28\): four more powers at \(a=2\)
+than the ordinary \(H^{12}\) count. At the other two \(H\)
+poles use the ordinary calculation.
+
+The actual-third-\(a\) receipts have old cap thirteen.
+The old caps of \(W,E,P_J,P_X\) become \(32,34,30,27\),
+with the same y-pads \(7,7,7,8\). The padded outer cap is
+\(462\); the actual receipt norm has degree 65, verified by
+the degree-47 polynomial after division by \(H^3\). The
+graph quotient divided by \(H^{12}(a-2)^4G_a^4\) therefore
+has cap \(462-130-72-4-20=236\).
+
+Run the same companion with option `--terminal-one-third-a`.
+Its degree-236 projection gives 92 old boxes in 282
+subdivisions. All 92 joint first-clock covers are empty,
+with no restore, second-clock fit, or small-distance
+filter on a clock collision.
+
+## Both terminal-\(b\) orders with a non-old penultimate
+
+**Result.** Keep the same real ordinary order-ten, regular affine
+linked zero-mask fixed-head chart, with the same actual feed, protected
+isolation, share, adjoint and mean hypotheses. With literal \(T=b=2a-1\)
+and non-old penultimate \(w\), both orders \(y,z,1,a,w,b\) and
+\(y,z,a,1,w,b\) are impossible. Use \(R_b,\Delta_b\) throughout, not
+a permutation of the terminal-one or terminal-\(a\) model.
+
+### The terminal-\(b\) polynomial row
+
+The previous physical necessities \(W,E,P_J,P_X\) are unchanged:
+take the third receipt at the actual \(i=1\) or \(i=a\), in scale
+\(4He\), and use \(Q_T=(X-1)(X-a)\). In particular \(B_i\ne0\)
+uses the true third tap. Here \(K_n(b)=-S_2e\), so the common
+normalizer for \(\phi,\widehat A,Z\) is given by
+\[
+ \phi=\frac{-e C_n(y)\Omega(y)+3D f_n(y)\Omega(b)}{y-b},
+ \qquad
+ L=3D f_n(y)\Delta_b(Q_T\Omega),
+ \qquad
+ \widehat A=L-\phi(ym_0-m_1),\quad Z=b\widehat A+D_*\phi .
+\]
+It corresponds to multiplying the physical first-clock equation
+by \(2Dc_s/S_2\). Its scale is nonzero on the regular chart.
+
+The same \(B_*=C_n\Delta_b(K_n Q_T)-2H\Delta_b(Q)Q_T\)
+gives \(\widehat W,\widehat D\), and the required division
+\(\widehat D/(DS_2)\) is exact for this terminal too. To check \(D\),
+write \(q=C_{n,1}\), \(k_2=[X^2]K_n\), \(k=K_n(b)\).
+Modulo \(D\), \(C_n=q(X-b)\), \(K_n=k_2Q_T\), and \(qk_2=2H\).
+The unhatted endpoint numerator before the graph substitution
+reduces to
+\[
+ -kq^2\big[D_*+(z-b)(ym_0-m_1)\big].
+\]
+After homogenizing, this is zero by \(L=0\) and
+\(Z-b\widehat A=D_*\phi\). Modulo \(S_2\), instead \(C_n=q(X-1)\),
+\(K_n=k_2(X-a)(X-b)\) and \(qk_2=2H\), giving
+\(B_*=2HD_*(y-1)\). The two terms of \(\widehat D\) cancel
+directly. Both polynomial divisions are checked with independent
+moment and cardinal coefficients. The y-degree/old-cap pairs
+of \(\phi,\widehat A,Z,\widehat W,\widehat D,\widehat D/(DS_2)\)
+are \((2,11),(3,13),(3,13),(5,23),(4,28),(4,23)\), respectively.
+
+### The extra forbidden factor at \(e=E_b\)
+
+There is one new local factor in the graph quotient, independent of
+whether the actual third is \(1\) or \(a\). At any prime of \(e\)
+work over the generic moment field. Modulo \(e\), write
+\[
+ K_n=(X-b)\ell,\qquad
+ f_n=(X-b)P,\qquad c_sP=2H Q_T-C_n\ell .
+\]
+The quadratic \(P\) has unit leading coefficient \(k_2/3\) and
+unit discriminant. The replay checks these facts by exact gcds,
+including squarefreeness of \(e\) and the units \(D,S_2,H,h\).
+The exact old interpolation numerator \(I\) for \(R\) reduces to
+\(-D R(b)Q_T\); thus
+\[
+   \widetilde U_R\equiv-\frac{3D R(b)}{(a-1)^2}\ell,\qquad
+   \widetilde B_R\equiv \frac{3D R(b)}{(a-1)^2}P \pmod e .
+\]
+Also \(k_2p_n\equiv3hP\) and \(k_2u_n\equiv-3h\ell\).
+This verifies the same coefficientwise \(e\)-division in the
+lowered row before inserting either physical receipt. In particular
+the quadratic multipliers of \(W\) remain integral at \(e\).
+
+In the residue splitting field \(P\) has two distinct finite
+centres. At each, both receipts lie in
+\(I_c=(e,y-c)\) by the preceding reductions, so \(W\in I_c^2\).
+Modulo \(e\) the polynomials \(\phi,\widehat A,Z\) are all
+multiples of \(P\), as are both endpoint multipliers in \(E\)
+by their homogeneous formulas and the unit \(DS_2\).
+At a primitive \(W\)-root near either centre this gives
+\(v(E)\ge d_\alpha+\rho_{c,1}\) in the graph-gain notation.
+The two depth-\(1\) entries of \(W\) against one from \(E\)
+pay two powers per centre beyond the squared receipt norm.
+Hence \(e^4\) divides the graph quotient. Here \(e=0\) is
+physically forbidden by \(K(b)\ne0\); no proximity test or
+restore is used.
+
+### Degree and exact coverage
+
+The preceding \(H,G_1,G_a\) gain arguments still apply.
+The generic terminal-\(b\) weight has its own unit checks at
+\(a=1,2,3\); the \(a=3\) mixed-depth calculation applies when
+\(i=1\), and the \(a=2\) one when \(i=a\). The eligible \(G_i\)
+zeros remain covered by the strict quotient gain. The outer polynomial is
+\[
+ \frac{\operatorname{Res}_y(W,E)}
+  {\operatorname{Res}_y(a_i,b_i)^2 H^{12}G_i^4(a-a_*)^4 e^4},
+ \qquad
+ a_*=\begin{cases}3,&i=1,\\2,&i=a.\end{cases}
+\]
+All displayed powers are removed exactly. The same fixed pads
+are \(7,7,7,8\) for \(W,E,P_J,P_X\).
+
+| Actual third \(i\) | Old caps of \(W,E,P_J,P_X\) | Receipt norm degree (after \(H^3\)) | Outer degree | Subdivisions | Complete empty joint first-clock covers |
+| --- | --- | --- | ---: | ---: | ---: |
+| \(1\) | \(30,34,32,27\) | \(55\) (\(37\)) | 242 | 284 | 94 |
+| \(a\) | \(38,38,36,31\) | \(75\) (\(57\)) | 274 | 332 | 102 |
+
+The terminal model is quadratic in its terminal label, so substituting
+\(R_b\) adds at most two to the old cap of each formal receipt with
+independent model coefficients. Thus the receipt caps are 11 and 15.
+The early X and terminal rows then have old caps \(14,19\) or
+\(18,23\), respectively, and their minor uses the exact \(e\)
+division. The \(P_J,P_X\) caps also use the old cap 13 of
+\(\widehat A,Z\). The cap arithmetic is \(448-110-72-8-4-12=242\) and
+\(532-150-72-20-4-12=274\). Both leading coefficients
+separate, including the receipt-norm leading check after
+\(H^3\). All old divisors and \(R_b(i)\) separate on every
+remaining old box. There is no restore, second-clock fit,
+or clock-collision filter.
+
+Run the existing shared companion with
+`--terminal-b-third-one` or `--terminal-b-third-a`.
+Together with the four earlier literal orders this exhausts
+the **six non-old-penultimate orders under the stated regular
+affine linked zero-mask and old-terminal guards**. It is an
+exact-arithmetic chart exclusion, not a general width-sixteen
+result or a new unrestricted strict SDIRK bound.
 
 ## Finite affine linked zero-mask clocks with an old penultimate
 

@@ -859,7 +859,55 @@ def close_terminal_model_zero_third(u,linked_data,formal):
           counts,"old boxes,",lifts,"first-clock lifts, all 54 endpoint cuts >2^-34.")
 
 
-def nonold_penultimate_role_algebra(formal,side,third_one=False):
+def nonold_penultimate_terminal_b_algebra(formal):
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    A,a,m0,m1,m2,o0,o1,o2=ring("a,m0,m1,m2,o0,o1,o2",QQ)
+    P,X,G,D,S2,e,H,Gb,b,Q,Kn,Cn,J,_,p=formal["affine"](A,a,[A.zero]*7)
+    cs=3*D*S2
+    assert Kn.evaluate(X,b)==-S2*e
+    q=Cn[1,];kn2=Kn[2,]
+    QT=Q.exquo(X-G(b))
+    # The exact D-pole identity cancels only after the first-clock graph.
+    for v in (Cn-G(q)*(X-G(b)),Kn-G(kn2)*QT):
+        v.exquo(G(D))
+    (2*H-q*kn2).exquo(D)
+    # The S2 pole cancels directly; the centre 1 is a root of Q_T.
+    G(Kn.evaluate(X,b)).exquo(G(S2))
+    for v in (Cn-G(q)*(X-1),Kn-G(kn2)*(X-G(a))*(X-G(b))):
+        v.exquo(G(S2))
+    (2*H-q*kn2).exquo(S2)
+    d1=m1-b*m0;Ds=G(m2-b*m1)-G(d1)*X
+    f=J(Kn)-Kn
+    O=G(o0)+G(o1)*X+G(o2)*X*X
+    phi=(G(-e)*Cn*O+G(3*D*O.evaluate(X,b))*f).exquo(X-G(b))
+    L=G(3*D*(o0*m0+o1*m1+o2*m2))*f
+    A0=L-phi*(G(m0)*X-G(m1))
+    Z=G(b)*L+phi*(G(m2)-G(m1)*X)
+    assert Z==G(b)*A0+Ds*phi
+    Bstar=G(Kn[0,]*m0+Kn[1,]*m1+Kn[2,]*m2)*Cn-2*G(H*d1)*QT
+    Wh=2*G(H)*Ds*QT*A0+(Z-X*A0)*Bstar
+    Dh=2*G(H)*Ds*(Cn*((G(QT[1,])+X)*A0+Z)-G(q)*QT*A0)-(G(Cn[0,])*A0+G(q)*Z)*Bstar
+    Dscaled=Dh.exquo(G(D*S2))
+    def deg(f):
+        return f.degree(),max(v[0]+2*sum(v[1:4])+4*sum(v[4:])for c in f.values()for v in c)
+    assert [deg(v)for v in (phi,A0,Z,Wh,Dh,Dscaled)]==[(2,11),(3,13),(3,13),(5,23),(4,28),(4,23)]
+
+    h=3*a-5
+    R2=(f-G(f.evaluate(X,b))).exquo(X-G(b))
+    f.evaluate(X,b).exquo(e)
+    (G(kn2)*p-3*G(h)*R2).exquo(G(e))
+    ell=(Kn-G(Kn.evaluate(X,b))).exquo(X-G(b))
+    ux=G(p[0,])-6*G((a-1)*(2*a*a-10*a+11))*X
+    (G(kn2)*ux+3*G(h)*ell).exquo(G(e))
+    assert e.gcd(e.diff(a)*H*D*S2*h*kn2)==A.one
+    assert e.gcd(R2[1,]**2-4*R2[0,]*R2[2,])==A.one
+    for v in (phi,A0,Z,Wh,Dscaled):
+        for c in v.prem(R2).values():c.exquo(e)
+    print("E_b pole has two simple finite P centres; p_n and both endpoint multipliers vanish there.",flush=True)
+
+
+def nonold_penultimate_role_algebra(formal,side,third_one=False,third_a=False,terminal_b=False):
     from sympy import QQ, GF, Matrix, Rational
     from sympy.polys.rings import ring
     A,a,*r=ring("a,r0,r1,r2,r3,r4",QQ)
@@ -871,6 +919,7 @@ def nonold_penultimate_role_algebra(formal,side,third_one=False):
     ((q-cs)*Py+4*e*cs*q*q).exquo(H)
     (-cs*q*(p[1,]*q+h*m)+4*e*m*q*q+u0*q**3-(m+2*q)*Py).exquo(H)
     (-cs*h*q+u1*q*q+Py).exquo(H)
+    if terminal_b:nonold_penultimate_terminal_b_algebra(formal)
     R=sum(G(v)*X**j for j,v in enumerate(r))
     I=G(S2*e*R.evaluate(X,A.one))*Q.exquo(X-1)+G(2*e*R.evaluate(X,a))*Q.exquo(X-G(a))-G(D*R.evaluate(X,b))*Q.exquo(X-G(b))
     U=(Kn*I-2*G(D*(a-1)**2*S2*e)*R).exquo(Q)
@@ -880,11 +929,29 @@ def nonold_penultimate_role_algebra(formal,side,third_one=False):
     Cn.evaluate(X,b).exquo(Gb)
     F=J(Kn)-Kn;g=J(X*Kn)-X*Kn;f2=J(F)-F
     assert G(cs)*F+Cn*Kn==2*G(H)*Q
+    if terminal_b:
+        r2=(F-G(F.evaluate(X,b))).exquo(X-G(b))
+        for c in B.prem(r2).values():c.exquo(e)
     assert D.gcd(h)==A.one
     for f in (Cn-G(Cn[1,])*(X-1),Kn-G(Kn[2,])*(X-G(a))*(X-G(b))):
         f.exquo(G(S2))
-    if third_one:
-        assert side
+    if third_a:
+        assert not side and not third_one
+        i=a;Ra=R.evaluate(X,a)
+        hi=f2.evaluate(X,a);alpha=G(g.evaluate(X,a))-G(F.evaluate(X,a))*X
+        A_b=B*alpha-G(H*Ra)*p
+        B_b=G(hi)*B-G(H*Ra)*(4*G(e)-p)
+        Ga=a**5-14*a**4+60*a**3-90*a*a+45*a-6
+        assert Cn.evaluate(X,a)==-(a-2)*Ga
+        assert not A_b.evaluate(X,i).rem(Ga) and not B_b.evaluate(X,i).rem(Ga)
+        Li=(4*G(e)-p)*alpha-G(hi)*p
+        for v in (Li,B_b):
+            d=v.degree()
+            sum(c*m**j*q**(d-j) for (j,),c in v.items()).exquo((a-2)**3)
+        assert tuple(hi.evaluate(a,j)for j in (1,2,3))==(A(5)/6,A(4)/3,A(4))
+        assert Ga.gcd(H*D*S2*e*h)==A.one and Ga.gcd(Ga.diff(a))==A.one
+    elif third_one:
+        assert side or terminal_b
         i=A.one;Rb=R.evaluate(X,i)
         hi=f2.evaluate(X,i);alpha=G(g.evaluate(X,i))-G(F.evaluate(X,i))*X
         A_b=B*alpha-G(H*Rb)*p
@@ -905,20 +972,20 @@ def nonold_penultimate_role_algebra(formal,side,third_one=False):
         assert not A_b.evaluate(X,b).rem(Gb) and not B_b.evaluate(X,b).rem(Gb)
         assert Gb.gcd(H*D*S2*e*h)==A.one and Gb.gcd(Gb.diff(a))==A.one
     assert [f.degree()for f in (A_b,B_b)]==[3,2]
-    assert max(c.degree(a)for v in (A_b,B_b)for c in v.values())==(9 if third_one else 10)
+    assert max(c.degree(a)for v in (A_b,B_b)for c in v.values())==(13 if third_a else 9 if third_one else 10)
 
     # Nonidentity witness for the old pole units, not a real head sample.
     mo=(3,5,7,11,19,29,43)
     mat=Matrix([[mo[i+j]for j in range(5)]for i in range(3)]+[
                [Rational(mo[i+j+1],j+1)for j in range(5)]for i in range(2)])
     inv=mat.inv()
-    rr=(inv*Matrix([1,0,0,1,0]),inv*Matrix([0,1,0,0,1]),inv*Matrix([0,0,1,0,0])) if side else (inv*Matrix([1,1,1,1,1]),)
+    rr=(inv*Matrix([1,0,0,1,0]),inv*Matrix([0,1,0,0,1]),inv*Matrix([0,0,1,0,0])) if side or terminal_b else (inv*Matrix([1,1,1,1,1]),)
     prime=1000033
     K,y,t=ring("y,a",GF(prime))
     def resval(c):
         n,d=c.as_numer_denom()
         return int(n)*pow(int(d),-1,prime)
-    rc=[sum(K.domain(resval(v[i]))*t**j for j,v in enumerate(rr))for i in range(5)]
+    rc=[sum(K.domain(resval(v[i]))*(2*t-1 if terminal_b else t)**j for j,v in enumerate(rr))for i in range(5)]
     def to_mod(f):
         out=K.zero
         for (j,),p0 in f.items():
@@ -931,21 +998,24 @@ def nonold_penultimate_role_algebra(formal,side,third_one=False):
     # Weighted H gain uses the U^2 coefficient of W, not a tail root.
     dB=to_mod(G(B[1,]+2*(a+1)*B[2,]))
     units=tuple(int(dB.evaluate(t,K.domain(j))[0,]) for j in (1,2,3))
-    assert units==((502257,260066,29958) if side else (502257,79928,370260))
+    if terminal_b:
+        assert units==(502257,720102,231734)
+    else:
+        assert units==((502257,260066,29958) if side else (502257,79928,370260))
     Ab,Bb=map(to_mod,(A_b,B_b))
     assert Ab.degree(0)==3 and Bb.degree(0)==2
-    assert Ab.resultant(Bb).degree()==(55 if third_one else 60 if side else 50)
-    label="1" if third_one else "b"
+    assert Ab.resultant(Bb).degree()==((75 if terminal_b else 65) if third_a else 55 if third_one else 60 if side else 50)
+    label="a" if third_a else "1" if third_one else "b"
     print(f"Non-old penultimate/third {label}: weighted H identities and padded receipt norm degree checked.")
 
 
-def nonold_penultimate_role_rows(a,u,frame,side,third_one=False):
+def nonold_penultimate_role_rows(a,u,frame,side,third_one=False,third_a=False,terminal_b=False):
     one,zero,peval,sep,hull,add,mul,scale,sub,quo,M,mu,RT=(
       u[k]for k in ("one","zero","peval","sep","hull","add","mul","scale","sub","quo","M","mu","RT"))
     old=frame["old_polys"](a,u)
     b,D,S2,e,H,Gb,h,x1,xa,xb,_,Q,_,Kn,cs,Cn=old
-    T=a if side else one
-    QT=mul(x1 if side else xa,xb)
+    T=b if terminal_b else a if side else one
+    QT=mul(x1 if side or terminal_b else xa,xa if terminal_b else xb)
     R=RT(T)
     Br0,Ur0,Fs=frame["old_model"](a,u,R,old)
     Br=scale(Br0,one/sep(D*S2*(a-1)**2))
@@ -954,7 +1024,11 @@ def nonold_penultimate_role_rows(a,u,frame,side,third_one=False):
     px=[p0,-2*(a+1)*h,h]
     ux=[p0,-6*(a-1)*(2*a*a-10*a+11)]
     f=mu(Kn);g=mu([zero]+Kn);ff=mu(f)
-    if third_one:
+    if third_a:
+        rb=peval(R,a)
+        Ai=sub(mul(Br,[peval(g,a),-peval(f,a)]),scale(px,H*rb))
+        Bi=sub(scale(Br,peval(ff,a)),scale(sub([4*e],px),H*rb))
+    elif third_one:
         rb=peval(R,one)
         Ai=sub(mul(Br,[peval(g,one),-peval(f,one)]),scale(px,H*rb))
         Bi=sub(scale(Br,peval(ff,one)),scale(sub([4*e],px),H*rb))
@@ -978,8 +1052,8 @@ def nonold_penultimate_role_rows(a,u,frame,side,third_one=False):
     W=fit(W,7)
     qs=[M([zero]*i+Q)for i in range(4)]
     O=u["omega_polynomial"](qs,lambda x,y:x*y,lambda x,y:x-y)
-    # k_n(T),c_s have common factor D at T=1, D*S2 at T=a.
-    k_t,c_t=(-one,3*one) if side else (one,3*S2)
+    # k_n(T),c_s have common factors D, D*S2, S2 at T=1,a,b.
+    k_t,c_t=(-e,3*D) if terminal_b else (-one,3*one) if side else (one,3*S2)
     phi=quo(add(scale(mul(Cn,O),k_t),scale(f,c_t*peval(O,T))),[-T,one])
     delta=lambda v:M(mul([-T,one],mu(v)))
     mm0,mm1,mm2=[delta([zero]*j+QT)for j in range(3)]
@@ -1009,16 +1083,23 @@ def nonold_penultimate_role_res(f,g,u,pr,frame):
     mat=[[zero]*j+P[::-1]+[zero]*(k-j-1)for P,k in ((f,m),(g,n))for j in range(k)]
     return pr["numeric_det"](mat)
 
-def close_nonold_penultimate_role(side,third_one=False):
+def close_nonold_penultimate_role(side,third_one=False,third_a=False,terminal_b=False):
     from time import monotonic
     formal=run_path(str(base/"sdirk16-affine-linked-terminal-one-third-replay.py"))
-    nonold_penultimate_role_algebra(formal,side,third_one)
+    nonold_penultimate_role_algebra(formal,side,third_one,third_a,terminal_b)
     frame=run_path(str(base/"sdirk16-affine-linked-terminal-one-old-a-exclusion.py"))
     u,_,Ball,pr=frame["setup"](4608)
     one,zero,peval,sep=(u[k]for k in ("one","zero","peval","sep"))
     t0=monotonic()
-    label="a" if side else "1"
-    if third_one:
+    label="b" if terminal_b else "a" if side else "1"
+    if terminal_b:
+        assert not side and third_a!=third_one
+        deg,norm_deg,rcap,caps,count=((274,57,6,(38,38,36,31),102) if third_a
+                                     else (242,37,2,(30,34,32,27),94))
+    elif third_a:
+        assert not side and not third_one
+        deg,norm_deg,rcap,caps,count=236,47,4,(32,34,30,27),92
+    elif third_one:
         assert side
         deg,norm_deg,rcap,caps,count=233,37,2,(30,31,29,24),87
     else:
@@ -1026,13 +1107,17 @@ def close_nonold_penultimate_role(side,third_one=False):
                                     else (215,32,4,(26,31,27,24),81))
     a0=-10*one+one/512;step=one/16
     def value(a):
-        W,PE,Jp,Px,Ai,Bi,H=nonold_penultimate_role_rows(a,u,frame,side,third_one)
+        W,PE,Jp,Px,Ai,Bi,H=nonold_penultimate_role_rows(a,u,frame,side,third_one,third_a,terminal_b)
         kn=nonold_penultimate_role_res(Ai,Bi,u,pr,frame)/sep(H)**3
-        if third_one:
+        if third_a:
+            Ga=a**5-14*a**4+60*a**3-90*a*a+45*a-6
+            old_factor=Ga**4*(a-2)**4
+        elif third_one:
             old_factor=(4*a*a-7*a+1)**4*(a-3)**4
         else:
             Gb=2*a**3-14*a*a+23*a-9
             old_factor=Gb**4
+        if terminal_b:old_factor*=(4*a**3-24*a*a+39*a-17)**4
         v=nonold_penultimate_role_res(W,PE,u,pr,frame)/sep(H**18*old_factor*kn**2)
         return v,kn
     out=[]
@@ -1048,14 +1133,14 @@ def close_nonold_penultimate_role(side,third_one=False):
         fv,kv=value(a)
         assert (peval(F,a)-fv).contains0() and (peval(norm,a)-kv).contains0(),a
     nk=[a0+j*step for j in range(rcap+1)]
-    rb=frame["newton"]([peval(u["RT"](a if side else one),one if third_one else 2*a-one)
+    rb=frame["newton"]([peval(u["RT"](2*a-one if terminal_b else a if side else one),a if third_a else one if third_one else 2*a-one)
                          for a in nk],a0,step,u)
     print("WE core / receipt norm leads",deg,norm_deg,monotonic()-t0,flush=True)
     B=frame["exact_cover"](F,Ball,155)
     assert len(B)==count
     print("WE ordinary old cover",len(B),monotonic()-t0,flush=True)
     d0=-4*one+one/512;dh=one/4
-    samples=[nonold_penultimate_role_rows(d0+j*dh,u,frame,side,third_one)for j in range(max(caps)+1)]
+    samples=[nonold_penultimate_role_rows(d0+j*dh,u,frame,side,third_one,third_a,terminal_b)for j in range(max(caps)+1)]
     pad=(7,7,7,8)
     polys=[[frame["newton"]([v[k][j]for v in samples],d0,dh,u)
             for j in range(pad[k]+1)]for k in range(4)]
@@ -1074,15 +1159,19 @@ def close_nonold_penultimate_role(side,third_one=False):
         W,PE,Jp,Px=[local(P,a)for P in polys]
         roots=frame["joint_cover"](W,PE,Ball,required=(Jp,Px),depth=103)
         assert roots==[],(j,a,roots)
-    third="1" if third_one else "b"
+    third="a" if third_a else "1" if third_one else "b"
     print(f"Affine linked zero mask / non-old penultimate: terminal {label}, actual third {third} excluded.",
           count,"empty first-clock covers; no restore or second-clock lift.",flush=True)
 
 
 
 if __name__=="__main__":
-    if argv[1:] in (["--terminal-one-third-b"],["--terminal-a-third-b"],["--terminal-a-third-one"]):
-        close_nonold_penultimate_role(argv[1]!="--terminal-one-third-b",argv[1]=="--terminal-a-third-one")
+    if argv[1:] in (["--terminal-one-third-b"],["--terminal-a-third-b"],["--terminal-a-third-one"],
+                    ["--terminal-one-third-a"],["--terminal-b-third-one"],["--terminal-b-third-a"]):
+        close_nonold_penultimate_role(argv[1]in ("--terminal-a-third-b","--terminal-a-third-one"),
+                                     argv[1]in ("--terminal-a-third-one","--terminal-b-third-one"),
+                                     argv[1]in ("--terminal-one-third-a","--terminal-b-third-a"),
+                                     argv[1]in ("--terminal-b-third-one","--terminal-b-third-a"))
         raise SystemExit
     small_fibres=argv[1:]==["--small-fibres"]
     assert small_fibres or argv[1:] in ([],["--old-terminal-fibres"])

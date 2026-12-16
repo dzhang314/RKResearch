@@ -1843,3 +1843,143 @@ The [shared exact replay](erk12-thirteen-pool-raw17.py)
 checks the two genuine density determinants and all
 three placements. This leaves only **living 17** in
 the thirteen-effective-pool tight-ledger phase.
+
+## Thirteen effective pools with living 17: two Lobatto exits
+
+Keep the actual thirteen-effective-\(h\) tight-ledger phase
+and now 17 living. We exclude a preterminal living unit and
+the zero-\(L_6\)-component pencil with sole living unit.
+The result does not cover the nonzero-\(L_6\) pencil.
+
+### Common paid inputs without a raw17 assumption
+
+Use the [same original chronology and supported rows](#actual-chronology-and-common-paid-densities)
+of the preceding theorem, but not the raw17 deductions
+\(\mu=0,\ t=a/2\) or “both 13/14 live.” The genuine
+\(j_6=12\) cutoff, \(F_7\) suffix injection and actual
+\(r_0\in E_5\) still give \(A_{12,11}=0\) at the distinct
+labels \(x,z\), and \(U_AA\) supported through 10.
+The two actual supported rows give (6), \(p=xz\ne0\),
+and \(J_2(a,p,q)=0\) unchanged: \(VYD\) has the same
+two-tap identity at 11/12, and the common \(Q\)-read
+interpolates affinely at \(x,z\) because the actual
+\(U_AA\) is zero there. At most one of 13/14 is raw:
+each raw read there would be a root of the nonzero
+affine \(R_1\) in the exact \(U_A\) row. Its true
+calibrated values are
+\[
+ R_1(t)=(t-a)/4,\qquad
+ R_1(u)=-\frac{(2t-a)u(u-a)}{4t(a-2u)} .
+\]
+The denominators follow from the genuine inlet and
+\(t\ne0\). The genuine four offpole zero tests at
+\(u,t,v,w_*\) give, with \(J_4=(Y-u)(Y-t)(Y-v)(Y-w_*)\),
+\[
+        R_3(y)=4[R_1(y)Q_0(y)-c_0 J_4(y)]/(y-a),
+                  \qquad c_0=R_1(a)Q_0(a)/J_4(a).
+\]
+Any raw read among 11/12 or 13/14 is a root of \(R_3\)
+by the actual \(U_AA\) support and active \(h\) there.
+
+### Preterminal living unit: \(239\)
+
+An earlier living unit gives \(P(1)=0\) in the true
+forward-clock Cauchy trace polynomial. Thus
+\(\lambda=0,\ b_0=1/42\), and all five proper living
+labels are Lobatto. If 17 were that unit, the only
+possible \(\beta Av_0\)-reads would be 16 and 18
+(strict zero at 15, and zero \(\beta\) at 17 and 19).
+The true quadratic hull would give \(t=a/2\), impossible
+for the two proper reflected Lobatto roots \(a,t\)
+modulo five. The earlier unit cannot be 13/14 (the
+first two new weighted labels are nonunit), 11/12
+(\(xz\ne0\)), the proper pole, or 18. Thus it is at
+most 10. The actual \(r_0\) is zero there and equals
+its scalar model at this **living** read: \(P_5(0)=0\)
+in reflected units, before comparison. Together with
+the literal anchor \(P_5(1)=0\), the first four supported
+densities now give the Gram determinant condition
+\[
+             (1485a^3-2310a^2+1134a-189)p-7a+7q=0.      \tag{7}
+\]
+The exact replay computes it on \(P_5=y(1-y)P_3\).
+
+The five proper roots split simply modulo \(239\).
+If 13/14 both live, they and \(a,u,t\) occupy these
+five values; both 11/12 are raw by the physical
+living count. For all sixty assignments up to
+exchanging 13/14, \(R_3\) has unit cubic leader.
+Use its unused root \(X\): if its monic coefficients
+are \(1,b,c,d\), then \(q=-b-X,p=c+bX+X^2\)
+for the two raw taps. The exact gcd of that cubic
+with (6),(7) is one. If one of 13/14 is raw, its
+clock is the unique actual root of \(R_1\), whose
+slope is a unit in all 120 assignments. Divide
+\(R_3\) by that linear factor to recover the raw tap
+quadratic. Both 11/12 raw means its product/sum
+must satisfy (6),(7); in the mixed role the living
+tap is the remaining earlier proper label \(g\)
+and substitute \(p=gX,q=g+X\) for the raw root.
+All fail. Unit denominators and cubic leaders
+make these tests valid in residue extensions.
+
+### Sole living unit with zero Legendre component: \(283\)
+
+If the \(L_6\) component vanishes, the sixth proper
+label beyond the five Lobatto roots has zero pooled
+ordinary weight by the degree-seven indicator test.
+Only the proper pole \(a\) is doubled and can cancel.
+Pooling actual \(U_AA=0\) at the pole gives \(R_3(a)=0\),
+since both the ordinary and local \(\sigma\) totals
+vanish and the \(h\)-pool is effective. Logarithmic
+differentiation of its interpolated numerator at
+\(a\), using \(Q_0'(a)/Q_0(a)=-2/a\), gives
+\[
+ \frac{2(u+t)-3a}{(a-u)(a-t)}
+                      =\frac1{a-v}+\frac1{a-w_*}.
+\]
+With both 13/14 living this gives the cubic
+\((2(u+t)-3a)(a-v)(a-w_*)-(2a-v-w_*)(a-u)(a-t)=0\).
+If one is raw, name it \(v\) and use \(1/(a-v)=
+R'_1(a)/R_1(a)\) before clearing denominators:
+\(2/a+1/(a-u)+1/(a-t)+1/(a-w_*)=0\).
+That cubic and the preceding one have respective
+leaders \(5,-5\).
+
+The five proper roots split simply at \(283\). The
+unit cubic leader makes the actual \(a\) integral
+over the proper root field there. For 60 assignments
+in each case the replay tests all irreducible factors
+of these cubics, of residue degrees \(1,2,3\) with
+counts \(54,30,22\) and \(54,36,18\), respectively.
+All denominators and the \(R_3\) leader are units.
+Remove the actual pole root \(a\) from \(R_3\). If
+13/14 both live, at most one of 11/12 lives and
+its possible true label is the earlier proper
+\(g\). Test the quotient's two roots or the
+mixed \(p=gX,q=g+X\) as above, but now with
+(6) and \(J_2\). If one of 13/14 is raw, remove
+its actual \(R_1\)-root \(v\) as well. Both
+11/12 raw would then require four distinct
+roots of \(R_3\); just test both living labels
+or the unique remaining raw root and either
+of the two earlier living labels. Every case
+fails (6) or \(J_2\). Irreducible-factor fields
+and gcds check all extensions, not just
+prime-field roots.
+
+The [shared exact replay](erk12-thirteen-pool-lobatto-guards.py)
+verifies both finite calculations. Together with
+the raw17 exclusion, equality at thirteen effective
+\(h\)-pools now requires living 17, sole living
+unit, and a nonzero Legendre component. In that
+remaining case the proper pole cannot have zero
+ordinary pool. If literal origin lives, its
+cancellation would leave the effective Lobatto
+rule with \(b_0=1/42\); if literal origin is raw
+and no living zero (by the nonanchored label count),
+it would leave six effective labels including
+unit, impossible. Thus there are eight effective
+ordinary labels in the first orientation and seven,
+none zero, in the second. These latter cases
+remain open.

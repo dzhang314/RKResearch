@@ -3954,3 +3954,194 @@ and the retap coefficient \((AQ(c))_{10}\ne0\) by (21).
 Therefore its full actual reflected \(F_4^-\) read
 vanishes. These are necessary conditions, not a
 closure of the remaining no-spare chart.
+
+### 15.14. A shared crossing excludes the no- and one-spare tails
+
+Keep the pinned \(i_a=9,\ R=0\) equality with three late
+dead stages and unique intermediate retap row 10. We exclude
+both three and two distinct cubic-active shared labels,
+respectively the no- and one-spare cases. A label is
+cubic-active if some suffix cubic read in its block is
+nonzero, not if its forward \(AQ(c)\) tap is active.
+Exactly one cubic-active label, with two spares, remains open.
+
+**Causal normal form.** At each clock, keep the earliest
+nonzero cubic coordinate as its axis and shear all later
+cubic reads to zero at that clock. The axis output coefficient
+is zero by the cancelled actual \(R=0\) pool. Now take the
+last nonzero raw output coefficient at this clock and add
+the earlier output-bearing coordinates to its row with their
+output ratio. Under inverse transformation of the output
+row this consolidates the whole geometric output there.
+The shear is causal, does not use the cubic axis, and
+transforms the seed as well. Its resulting geometric seed
+is nonzero since the scalar pool is nonzero. Thus after
+scaling the geometric seeds to one, the three extra
+physical sites are the cubic axes and any spare, all of
+zero raw output, with arbitrary spare seed \(\gamma\).
+The axis and spare physical order is unchanged.
+The definitions \(\beta,H,U_\xi,\mathfrak w,\kappa\) of
+§§15.5 and 15.13 apply. The paid \(A_*C^j d\) probes
+for \(j=0,\ldots,k-1\), \(k=2,3\) active axes, kill
+\(\mathfrak w\) on all of them by Vandermonde.
+For one spare at \(\tau\) the scalar probes give
+\(\mathfrak w_\xi=\kappa/H'(\xi)
+-\gamma\mathfrak w_s\mathbf1_{\xi=\tau}\)
+on geometric slots, as before.
+
+**Actual forward-reflected crossing.** For each pure
+\(f\in F_4^-\) or \(F_5^-\), let \(f^\circ=f-P(Y)d^-\)
+in *original physical coordinates*, where the clock
+polynomial \(P\) has degree at most \(k-1\) and kills
+the transformed cubic-axis reads. Thus \(f^\circ\)
+is still paid at the same grade, and its transformed
+geometric and spare reads are those of \(f\).
+All forward pairings below are with the adjusted
+actual column \(f^\circ\), not the unadjusted \(f\).
+Write its transformed geometric read \(F_\xi\),
+and, for one spare, \(\delta=F_s-\gamma F_\tau\).
+
+At a forward shared clock \(\lambda\ne\lambda_*=c_{10}\)
+the raw block of \(V^Tf^\circ\) is the covector
+\(\ell_\lambda\) on the suffix sites with coefficients
+\((AQ(c))_j\). This is because the total reflected
+pure pool is zero and the earlier dead rows have
+\(AQ(c)=0\); on the live row \(AQ(c)=JQ(\lambda)\)
+since \(V\) is dead-supported. For \(d^-\) itself
+the five block errors vanish by the five actual
+pairings \(V^TC^j d^-\), \(0\le j\le4\), of grades
+at most \(6+3+4=13\). Hence in the transformed
+coordinates \(\ell_\lambda'\) has zero coefficient
+on the cube axis. Its action on the transformed
+seed is still \(JQ(\lambda)b_{i(\lambda)}\), since
+the raw suffix seed was nonzero only at the live
+site. Subtracting \(F_{1-\lambda}\) times that seed
+therefore gives the block formula
+\[
+ \ell_\lambda(f^\circ)=JQ(\lambda)b_{i(\lambda)}F_{1-\lambda}
+                    +\ell_s'\delta\,\mathbf1_{\lambda=1-\tau}.
+\]
+Omit the spare term in the no-spare case. This
+covector calculation holds for both live/dead
+orientations and does not identify any individual
+dead tap with its pool. It includes clock zero.
+The \(\lambda_*\) block can contain row 10 and is
+removed by the paid tests
+\(V^T(C-\lambda_*I)C^j f^\circ\), \(j=0,1\).
+
+Write \(\xi=1-\lambda\) and
+\(M_\xi=H'(\xi)b_{i(\lambda)}JQ(\lambda)(\lambda-\lambda_*)\).
+The two new tests and the old \(\beta,\beta C,\mathfrak w\)
+give the common five-by-five matrix, in the unknown
+reads \(F_\xi/H'(\xi)\), with transposed rows
+\[
+                   [U_\xi,\ \xi U_\xi,\ 1,\ M_\xi,\ \lambda M_\xi].
+\]
+Its determinant is a unit. With one spare the right
+side is the single \(\delta\) times the signed coefficient
+vector with entries \(0,0,-\mathfrak w_s/\kappa,
+-(\lambda_s-\lambda_*)\ell_s',
+-\lambda_s(\lambda_s-\lambda_*)\ell_s'\), where
+\(\lambda_s=1-\tau\). At \(\lambda_s=\lambda_*\), set
+the masked spare contribution to zero; no unmasked
+coefficient at that clock is needed. Thus with no spare all geometric
+\(F_5\) reads are zero, and with one spare the geometric
+and spare \(F_5\) reads together lie on one line.
+
+**No spare.** The first two cubes are 19 and 18 as
+in §15.13. If the first nonzero geometric \(w\)
+precedes the third axis, \(Ad=AYd=0\) forces both
+cube taps zero, and scalar powers one and two
+would require both \(w/2,w/3\) for its diagonal.
+If the third axis is earlier but seed-zero, the
+only seeded clocks through \(w\) are \(0,u,v,w\);
+the degree-four hull gives an exact primitive with
+zero input and nonzero pinned integral. If \(w=u,v\)
+use the degree-three hull instead. If the third
+axis is seeded, a repeated \(w\) is similarly
+impossible by the degree-four hull on zero and
+the three axis clocks. Otherwise the first geometry
+has five distinct seeded inputs. Cropped \(F_4\)
+cannot fill the three axes: every axis column
+would have zero geometric read from \(F_5\), giving
+the same diagonal contradiction at \(w\). Thus it
+is the cyclic plane. The true degree-four scalar
+cardinal row at \(w\) and its zero \(Ad,AYd\) reads
+fix the second/third cubics. Their actual third-axis
+\(Ad\) check is exactly the fourth-live zero-cubic
+test in §15.10 (840 roles, 90187), a contradiction.
+
+**One spare.** For \(f\in F_4^-\), the five old
+\(\mathfrak w,\mathfrak w C,\beta,\beta C,\beta C^2\)
+probes make \(F_\xi/H'(\xi)\) proportional to the
+single response \(G_\tau\) to the right side
+\((1,\tau,0,0,0)\). The forward mark
+\((C-\lambda_*I)(C-\lambda_s I)\) in the crossing
+also removes the spare term. Its scalar value on
+\(G_\tau\) is a checked unit; all geometric \(F_4\)
+reads therefore vanish.
+
+Call the spare measured if \(\mathfrak w_s\) or
+\((\lambda_s-\lambda_*)\ell'_s\) is nonzero.
+If unmeasured, the common five-by-five system
+kills every geometric \(F_5\) read. At the first
+geometric row, \(Ad=AYd=0\) kill the taps to any
+earlier cube axes (there are at most two).
+The only other seeded inputs are zero, a possible
+spare clock, and the current clock. Their degree
+at most three hull has nonzero pinned integral
+to the current clock, contradicting exactness.
+Thus the spare is measured. Since its geometric
+\(F_4\) reads are zero, the common system then
+forces its own \(F_4\) read to be zero as well.
+
+Physical 19 is the first cube. If 18 were not
+the other cube axis, it would be a clean geometric
+or spare row with nonzero seed (there is no earlier
+site at its distinct clock to alter its original
+nonzero live seed). Its \(X(X-v)\) primitive and
+zero \(Ad\) give the same contradiction as §15.13.
+The spare must now precede the second nonzero
+geometric row: otherwise the actual two-geometric
+\(F_5\) determinant of §15.13 contradicts the
+one-dimensional geometric restriction.
+If the spare seed were zero, its exact scalar
+moments through degree three would force all
+prior taps to vanish: there are only zero, the
+two seeded axes, and possibly the first
+geometric clock, distinct by the length-two
+hull test. With its own cubic and seed zero,
+it would have zero \(D_5,A_*Cd\) reads. Then
+their \(\delta=0\) would make their geometric
+reads zero too. But the first geo's exact scalar
+cardinal row (ignoring the seed-zero, cubic-zero
+spare if present) and zero \(Ad\) give
+\(A_*Cd=(u-v)a_{w,u}d_u\ne0\) there.
+Thus the spare seed is nonzero; normalize it to one.
+
+The first two nonaxis, nonzero-clock rows \(p,q\)
+are now seeded and \(F_4\)-clean; the first is distinct
+from \(u,v\) by the pinned length-two hull. Normalize the nonzero seeds of axes 19 and 18
+to one before applying the pinned cardinal calculation. If their clocks
+are distinct, the same two-geometric determinant
+calculation of §15.13 applies to these actual
+two rows, including the spare, contradicting
+the one-dimensional read space from the common
+system. If they have the same clock, one is the
+spare and one its geometric mate. Their scalar
+pools on \(0,u,v,p\) are identical, by the four
+primitive equations, and their \(A_*Cd\) reads
+are identical and nonzero (both current cubic
+inputs are zero). This gives \(\delta(A_*Cd)=0\),
+again contradicting its geometric nonzero read.
+
+The shared replay checks the no-spare matrix in
+150 roles, product 53679, and the extra Cartesian
+mask on \(G_\tau\) in 750 roles, product 33248,
+at 100279. In both checks all 30 ordered
+\(1-a,1-b\) and five row-10 labels are covered;
+the second also covers all five spare labels,
+including clock zero in forward coordinates.
+The usual split finite-free determinant use
+applies. No prior no-spare placement restriction
+or assumed ordinary adjoint order is needed.

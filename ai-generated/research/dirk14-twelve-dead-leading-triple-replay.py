@@ -927,3 +927,38 @@ for u,v,w in permutations(live_labels,3):
         zero_pool_product=zero_pool_product*z%p
 assert (zero_pool_count,zero_pool_product)==(1260,63891)
 print("R=0 two-geometric F5 reads:",zero_pool_count,zero_pool_product)
+
+# R=0 shared crossing, with no spare or one zero-output spare.
+def crossing_response(M,b):
+    z=I(det(M))
+    return [det([[*row[:i],v,*row[i+1:]] for row,v in zip(M,b)])*z%p
+            for i in range(len(M))]
+
+cross_counts=[0,0]
+cross_products=[1,1]
+for h,r in permutations(proper,2):
+    shared=[1]+[x for x in proper if x not in (h,r)]
+    nodes=[0,r]+shared
+    forward=[(1-x)%p for x in shared]
+    Q=hull(forward)
+    nodes_h={x:hull([t for t in nodes if t!=x]) for x in shared}
+    U={x:at(J(f),r) for x,f in nodes_h.items()}
+    cross=[at(nodes_h[x],x)*weights[l]*at(J(Q),l)%p
+           for x,l in zip(shared,forward)]
+    M=list(zip(*[[1,x,U[x],x*U[x],x*x*U[x]] for x in shared]))
+    G0=crossing_response(M,[1,0,0,0,0])
+    G1=crossing_response(M,[0,1,0,0,0])
+    for mark in forward:
+        a=[c*(l-mark)%p for c,l in zip(cross,forward)]
+        z=det([[U[x],x*U[x],1,d,l*d] for x,l,d in zip(shared,forward,a)])
+        assert z,(h,r,mark)
+        cross_counts[0]+=1
+        cross_products[0]=cross_products[0]*z%p
+        for tau in shared:
+            G=[u+tau*v for u,v in zip(G0,G1)]
+            z=dot(G,[d*(l-1+tau) for d,l in zip(a,forward)])
+            assert z,(h,r,mark,tau)
+            cross_counts[1]+=1
+            cross_products[1]=cross_products[1]*z%p
+assert cross_counts==[150,750] and cross_products==[53679,33248]
+print("R=0 no-/one-spare shared crossing:",cross_counts,cross_products)

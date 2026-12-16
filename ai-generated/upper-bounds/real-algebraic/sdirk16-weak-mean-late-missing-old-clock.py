@@ -420,11 +420,14 @@ def literal_second_one():
               "old degrees",degree,reduced.degree(),"strict third fields",wanted,flush=True)
 
 
-def literal_missing_fourth(H, RB, grid):
+def literal_missing_middle(H, RB, grid, *, fifth_one=False, fifth_third_one=False):
     assert __debug__
     p, m = H["p"], H["mom"]
     assert p == 1019 and RB[2][4]
-    R, T, c = ring("T c", GF(p))
+    if fifth_third_one:
+        R, s, T, c = ring("s T c", GF(p))
+    else:
+        R, T, c = ring("T c", GF(p))
     zero, one = R.zero, R.one
 
     def mu(a):
@@ -466,6 +469,177 @@ def literal_missing_fourth(H, RB, grid):
     assert r0.degree(T) == 2
     h = quo(rc)
     assert Lambda(mul([-c,one],h)) == -r0*Lambda([one])
+    if fifth_one or fifth_third_one:
+        def psi(a):
+            return M(mul(mul([-T,one],[-c,one]),a))
+
+        def J(a):
+            return [zero]+[v*pow(j+1,-1,p) for j,v in enumerate(a)]
+
+        D0 = [psi(mu(h)),Lambda(mu(h))]
+        assert D0[0] == M(mul([-T,one],J(J(h))))-r0*Lambda([one])
+        assert [a.degree(T) for a in D0] == [3,3]
+        B0 = [(r0.drop(s).resultant(a.drop(s)) if fifth_third_one else r0.resultant(a))
+              for a in D0]
+        assert [(a.degree(),int(a.LC)) for a in B0] == [(10,578),(10,578)]
+        assert B0[0].gcd(B0[1]).degree() == 0
+
+        if fifth_third_one:
+            def Phi(a):
+                return sum((v*factorial(i) for i,v in enumerate(a)),zero)
+
+            def Dj(a):
+                return [sum((v*(factorial(i)//factorial(j))
+                             for i,v in enumerate(a) if i>j),zero) for j in range(4)]
+
+            V = [a+b*T for a,b in zip(*H["VB"])]
+            Rdiv = [b+(c+T)*d for a,b,d in zip(*RB)]
+            fR,fV,fD = map(Phi,(rc,V,Rdiv))
+            A = Dj([fR*a-fD*b for a,b in zip(Rdiv,rc)])
+            B = Dj([fR*a-fV*b for a,b in zip(V,rc)])
+            assert max(a.degree(T) for a in A) == 1
+            assert max(b.degree(T) for b in B) == 3
+            K = [a+s*b for a,b in zip(A,B)]
+            d,n = psi(K),psi([zero]+K)
+            G = mul([-n,d],K)
+            assert not psi(G)
+            W = Lambda(G)
+            L = M(mu(G))-s*M(mul([-T,one],G))
+            assert (W.degree(s),L.degree(s)) == (2,3)
+            N = W.resultant(L)
+            assert N.degrees() == (28,9)
+            main_old = r0.drop(s).resultant(N)
+            zero_old = r0.drop(s).resultant(fR.drop(s))
+            assert (main_old.degree(),int(main_old.LC)) == (130,19)
+            assert (zero_old.degree(),int(zero_old.LC)) == (8,133)
+
+            var = symbols("cc")
+            def as_poly(a):
+                return Poly.from_dict({(i,):int(v) for (i,),v in a.items()},var,modulus=p)
+
+            def fields(a,expected):
+                ans = as_poly(a).factor_list()[1]
+                assert tuple((f.degree(),e) for f,e in ans) == expected
+                assert all(f.is_irreducible for f,e in ans)
+                return [f.monic() for f,e in ans]
+
+            ugcd = H["univ_gcd"]
+            def at_T(E,cc,a,pad):
+                ret = [E.zero]*(pad+1)
+                for (j,i),v in a.items():
+                    ret[j] += E.convert(int(v))*cc**i
+                return ret
+
+            def one_terminal(f,norm,pad):
+                E = Ext(f)
+                cc = E.generator
+                coeffs = at_T(E,cc,r0.drop(s),2)
+                assert coeffs[2]
+                lin = ugcd(coeffs,at_T(E,cc,norm,pad))
+                assert len(lin) == 2 and lin[1] == E.one
+                tt = -lin[0]
+
+                def val(a):
+                    return sum(v*tt**j for j,v in enumerate(at_T(E,cc,a.drop(s),3)))
+
+                return E,cc,tt,val
+
+            def pure_early(E,cc,hh,kk):
+                a,b = sum(hh),sum(kk)
+                assert a
+                q = [a*y-b*x for x,y in zip(hh,kk)]
+                assert q[-1] and not sum(q)
+                v,u = (q[1]+q[2]+q[3])/q[3],(q[2]+q[3])/q[3]
+                Y,y = ring("y",E)
+                hull = y*y+y*u+Y.one*v
+                z = -y-Y.one*u
+                terms = grid(E,cc,[E.one]*5,"P5")
+                Q = sum(((z**i*y**j)*a for i,row in enumerate(terms)
+                         for j,a in enumerate(row)),Y.zero).rem(hull)
+                assert len(ugcd([v,u,E.one],[Q.get((i,),E.zero) for i in range(2)])) == 1
+
+            small_fields = fields(zero_old,((1,1),(1,1),(2,1),(4,1)))
+            for f in small_fields:
+                E,cc,tt,val = one_terminal(f,fR.drop(s),2)
+                assert not val(fR) and val(fV)
+                # Alternate projective model frame when Phi(R_T)=0.
+                aa = [val(x) for x in Dj(rc)]
+                bb = [val(x) for x in Dj([fV*a-fD*b for a,b in zip(Rdiv,V)])]
+                rr = H["ResidueRows"](E)
+                rr.m = [E.convert(v) for v in m]
+                zz = E.zero
+
+                def ps(a):
+                    return rr.M(rr.mul(rr.hull(tt,cc),a))
+
+                def lm(a):
+                    return rr.M(rr.mul(rr.hull(tt),rr.mu(a)))
+
+                def pf(a):
+                    return sum((a[j]*factorial(j) for j in range(len(a))),zz)
+
+                d0,n0 = [ps(a) for a in (aa,bb)],[ps([zz]+a) for a in (aa,bb)]
+
+                def eq(other):
+                    r,t = [other(a) for a in (aa,bb)],[other([zz]+a) for a in (aa,bb)]
+                    return [x-y for x,y in zip(rr.mul(d0,t),rr.mul(n0,r))]
+
+                f0,f1 = map(eq,(pf,lm))
+                assert f0[2] or f1[2]
+                assert len(ugcd(f0,f1)) == 1
+                pure_early(E,cc,[val(a) for a in h],aa)
+
+            expected = ((1,1),(1,1),(1,4),(1,4),(2,4),(3,1),(3,1),
+                        (4,4),(6,1),(7,1),(8,1),(69,1))
+            regular,restored = [],[]
+            for f in fields(main_old,expected):
+                E,cc,tt,val = one_terminal(f,N,28)
+                if not val(fR):
+                    assert f in small_fields
+                    restored.append(f.degree())
+                    continue
+
+                def at_s(F,pad):
+                    a = [E.zero]*(pad+1)
+                    for (i,j,k),v in F.items():
+                        a[i] += E.convert(int(v))*tt**j*cc**k
+                    return a
+
+                ws,ls = at_s(W,2),at_s(L,3)
+                assert ws[2] or ls[3]
+                ks = ugcd(ws,ls)
+                assert len(ks) == 2 and ks[1] == E.one
+                ss = -ks[0]
+                pure_early(E,cc,[val(a) for a in h],
+                           [val(a)+ss*val(b) for a,b in zip(A,B)])
+                regular.append(f.degree())
+            assert regular == [1,1,3,3,6,7,8,69] and restored == [1,1,2,4]
+
+            print("Missing actual fifth, third one: exact old caps/leaders",
+                  "130/19, 8/133 (Phi restore).",flush=True)
+            print("Missing actual fifth, third one: regular fields",
+                  tuple(regular),"; restored",tuple(restored),"; all pure early cuts.",flush=True)
+            return
+
+        U = [[],[],[]]
+        for j in range(4):
+            b = [zero]*j+[one]
+            U[0].append(psi(mu(b)))
+            U[1].append(Lambda(mu(b)))
+            U[2].append(psi(mul([-one,one],b)))
+        k = cof(U)
+        col = [rc,mu(k),mul([-one,one],k)]
+        W = [det([[a[j] for j in ix] for a in col]) for ix in ((0,1,2),(0,2,3))]
+        assert [a.degree(T) for a in W] == [8,8]
+        B = [r0.resultant(a) for a in W]
+        assert [(a.degree(),int(a.LC)) for a in B] == [(40,942),(40,661)]
+        assert B[0].gcd(B[1]).degree() == 0
+        print("Missing actual fifth: proportional cubic old caps/leaders",
+              "10/578, 10/578; joint gcd degree 0.",flush=True)
+        print("Missing actual fifth, fourth one: old caps/leaders",
+              "40/942, 40/661; joint gcd degree 0.",flush=True)
+        return
+
     F = [[],[],[]]
     for j in range(4):
         b = [zero]*j+[one]
@@ -550,6 +724,10 @@ if __name__=="__main__":
     elif argv[1:]==["--literal-second-one"]:
         literal_second_one()
     elif argv[1:]==["--literal-missing-fourth"]:
-        literal_missing_fourth(H,RB,grid)
+        literal_missing_middle(H,RB,grid)
+    elif argv[1:]==["--literal-missing-fifth-fourth-one"]:
+        literal_missing_middle(H,RB,grid,fifth_one=True)
+    elif argv[1:]==["--literal-missing-fifth-third-one"]:
+        literal_missing_middle(H,RB,grid,fifth_third_one=True)
     else:
-        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one, --literal-missing-fourth")
+        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one, --literal-missing-fourth, --literal-missing-fifth-fourth-one, --literal-missing-fifth-third-one")

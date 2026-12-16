@@ -1004,6 +1004,116 @@ This is a short full old result for the fourth placement only, not an assertion 
 
 Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--literal-missing-fourth`. This gives the six exact old-cap and leading-residue checks, joint gcd one for the literal penultimate-one order, and all five ordered early cuts for literal third one. The three previous options retain their exact stdout.
 
+## Residual late missing-third chart: the actual fifth slot is impossible
+
+**Result.** Keep the same sealed strict ordinary-order-ten real width-sixteen zero-mean chart and the paid residual guards above, with the unique missing literal third old defect \(c=b\). Assume \(c\) is the actual fifth live clock, in the order \(y,z,w,v,c,T\). In particular \(T\ne c\). The earlier anchors exclude literal old \(1\) at \(y,z,T\), so it is either \(w\) or \(v\). A common paid cubic first removes one proportional branch uniformly for any actual fifth order. Two different finite projections then exclude \(v=1\) and \(w=1\). No result about the case \(T=c\) or an unrestricted bound follows.
+
+### Paid endpoint functionals and the cubic proportional branch
+
+Write \(J=\int_0^X,\ \mu=J-I\), and \(\mathcal M\) for the sealed scalar functional through degree six. Define
+\[
+ \Psi(F)=\mathcal M((X-T)(X-c)F),\qquad
+ \Lambda(F)=\mathcal M((X-T)\mu F),\qquad
+ H=(R_T(X)-R_T(c))/(X-c),\qquad Q_3=(X-y)(X-z)(X-w).
+\]
+The true terminal model satisfies \(R_T(c)=0\) since \(c\) is not terminal and \(1-\kappa_c\ne0\). Its actual response off the terminal is \(R_T(x)=-\lambda(x-c)\kappa_x\) for one nonzero \(\lambda\). A zero \(\lambda\) would make the nonzero \(R_T\) vanish on five distinct clocks. Thus at the first four clocks \(\kappa_x=\zeta H(x)\) with \(\zeta=-1/\lambda\ne0\).
+
+Let \(K\) be the unique cubic-or-lower with \(K(c)=1\) and \(K(x)=\kappa_x\) at the first three clocks. Then \(K=\zeta H+dQ_3\) for some scalar \(d\), and the true old-null cubic input \(F(K)=EK-\kappa K(c)\) vanishes on those first three grouped reads. Its strict primitive has actual grouped mean \((S-I)F(K)\), so it vanishes on the first **four** reads and is supported on \(c,T\). Its model is \(\mu K\) of length at most four. The paid ordinary mark \((X-T)(X-c)\) annihilates that support. The paid primitive mark \(X-T\) kills the only potential later strict tap, from \(c\) to \(T\). Thus, using the actual length-four five-row bank,
+\[
+                    \Psi(\mu K)=0,\qquad \Lambda(\mu K)=0. \tag{1}
+\]
+Both assertions concern the strict primitive of a paid input, not an additional primitive of unpaid grade.
+
+If \(d=0\), \(K\) is a nonzero multiple of \(H\). In (1) take \(H\) instead. \(\Psi(\mu H)\) and \(\Lambda(\mu H)\) have terminal pads three. Along the roots of \(R_T(c)=0\) as complex \(c\) grows, \(T\) stays bounded by the nonzero \([T^2 X^4]R_T(X)\); then \(H=O(1/c)\) coefficientwise by ascending exact division. The identity
+\[
+ \mu((X-c)H)=(X-c)\mu H-J^2H
+\]
+and \(\Lambda(R_T)=0\) give \(\Psi(\mu H)=\mathcal M((X-T)J^2H)\) on the terminal relation. The latter and \(\Lambda(\mu H)\) are both \(O(1/c)\). The two padded old resultants against \(R_T(c)\) have caps \(3\cdot4-2=10\), attained exactly with unit residue leaders \(578,578\) at the sealed place 1019. Their gcd is one there. Both polynomials are integral at the place and a unit full old leader retains every physical old root; thus \(d=0\) is impossible, irrespective of the middle order. This does not assume any nonzero tap or an extra endpoint row.
+
+### Literal fourth \(v=1\)
+
+For \(d\ne0\) the actual cubic transport gives \([(S-I)F(K)]_x=\mu_x K-\kappa_x h_K(x)\) with \(h_K\) affine and \(h_K(c)=\mu_c K\). At the first four sites the actual strict primitive just proved zero yields
+\[
+           \mu K-\zeta Hh_K=\omega(X-v)Q_3
+\]
+for a scalar \(\omega\), by four distinct roots and the degree-four cap. At \(c\), use \(1-\zeta H(c)=dQ_3(c)\) and \(Q_3(c)\ne0\). This gives \(\omega(c-v)=d\,\mu_c K\). Rewrite the identity with \(dQ_3=K-\zeta H\):
+\[
+ \mu K=(\omega/d)(X-v)K+\zeta H\bigl(h_K-(\omega/d)(X-v)\bigr).
+\]
+The final affine bracket vanishes at \(c\); hence
+\[
+                       \mu K\in \operatorname{span}(R_T,(X-v)K).
+                       \tag{2}
+\]
+No division by \(\omega,\mu_c K\), or an early response at \(w,v\) is made.
+
+For \(v=1\) the true scalar hull moment gives \(\Psi((X-1)Q_3)=0\), and the terminal ordinary moments give \(\Psi((X-1)H)=\mathcal M((X-T)(X-1)R_T)=0\). Therefore \(\Psi((X-1)K)=0\). Form the signed cofactor cubic \(K_*\) of the three functionals \(\Psi(\mu F),\Lambda(\mu F),\Psi((X-1)F)\) on the first four monomials. If this matrix has rank three then \(K_*\) scales the paid \(K\). Otherwise \(K_*=0\). In either case (2) makes the necessary rank of the three coefficient rows \([R_T,\mu K_*,(X-1)K_*]\) at most two. In particular the two minors on degree columns \((0,1,2)\) and \((0,2,3)\) vanish, with all cofactor-rank losses retained.
+
+The three functional rows have \(T\)-degree at most one each, and growth \(O(c),O(1),O(c)\) on the terminal roots with bounded \(T\). Thus \(K_*\) has \(T\)-degree at most three and coefficientwise growth \(O(c^2)\). Each selected minor has \(T\)-pad eight and growth \(O(c^4)\) along those two roots, including multiple roots. The padded \(T\)-resultants against the quadratic \(R_T(c)\) therefore have old cap \(8\cdot4+2\cdot4=40\). The exact residue projections at 1019 attain that cap with leading residues \(942,661\); their gcd is one. So every possible old root must reduce finitely but would have to annihilate two coprime residue polynomials. This proves the \(v=1\) exclusion without any finite \(T\)-root reconstruction or a division by a possibly zero specialized rank. In both branches all degree arguments bound padded characteristic-zero polynomials, and the exact residue calculations certify the full degree rather than presuming unchanged projection size.
+
+### Literal third one: the divided terminal model
+
+For \(w=1\), actual \(d\ne0\) gives
+\[
+ \Psi(K)=d\Psi(Q_3)
+        =d\,q_v(v-T)(v-c)Q_3(v)\ne0,\qquad
+ v=\Psi(XK)/\Psi(K).
+\]
+Here \(\Psi(H)=\Psi(XH)=0\) by the ordinary terminal moments, and the scalar quadrature on the six-clock hull gives the displayed weighted evaluations. The formula for \(v\) is used only in characteristic zero; no corresponding reduced divisor is required. Put \(G_K=(\Psi(K)X-\Psi(XK))K\). The same actual fourth identity (2), valid for any \(v\), gives
+\[
+                         \mu K\in\operatorname{span}(R_T,G_K). \tag{3}
+\]
+The scalar multiple connecting \(G_K\) to \((X-v)K\) is the true nonzero \(\Psi(K)\). The identities are homogeneous under rescaling \(K\).
+
+Let \(\Phi(X^j)=j!\), and let \({\cal D}F=F'+F''+F'''+F''''\) on quartic-or-lower polynomials; \(\mu{\cal D}F=F-\Phi(F)\). Thus \({\cal D}\) is the exact inverse of \(\mu:\mathcal P_3\to\ker(\Phi|_{\mathcal P_4})\). The primitive support pays \(\Psi(\mu K)=\Lambda(\mu K)=0\). Their common kernel in \(\mathcal P_4\) is
+\[
+ \operatorname{span}(R_T,\widetilde R,V_T),\qquad
+ \widetilde R=\frac{R_c-R_T}{c-T}
+             =R^{[1]}+(c+T)R^{[2]},
+\]
+where \(R^{[i]}=[T^i]R_T\) and \(V_T\) has earlier five moments \((0,0,0,1,T)\) including the two primitive rows. Indeed \(\Psi,\Lambda\) are independent in the sealed five-row basis, with unique coefficients on the ordinary quadratic mark and the primitive linear mark. The displayed models are killed by both and independent: their ordinary zeroth and first moments detect \(R_T,\widetilde R\), and the primitive zeroth then detects \(V_T\). This also proves independence in every legal residue, even if the reduced \(c,T\) coincide. The formula for \(\widetilde R\) is polynomial; only the actual \(c\ne T\) interpretation uses division.
+
+Write \(f=\Phi(R_T),g=\Phi(\widetilde R),h=\Phi(V_T)\). If \(f\ne0\) then the coefficient of \(\widetilde R\) in \(\mu K\) is nonzero. Otherwise \(\mathcal M((X-T)\mu K)=0\) and the actual supported strict primitive has zero weighted coefficient at \(c\), hence is purely terminal. Its unique model is a multiple of \(R_T\), impossible because \(\mu K\ne0\) and \(\Phi(\mu K)=0\). Rescale \(K\) projectively and put
+\[
+ A={\cal D}(f\widetilde R-gR_T),\quad B={\cal D}(fV_T-hR_T),
+ \qquad K_0=A+sB.
+\]
+The true \(K\) is proportional to this \(K_0\) for some finite actual \(s\). Define \(G=(\Psi(K_0)X-\Psi(XK_0))K_0\). Neither \(\mu K_0\) nor \(G\) is proportional to \(R_T\) in (3) since \(f\ne0\); the coefficient of \(G\) is nonzero. Therefore the actual necessities are
+\[
+ W=\Lambda(G)=0,\qquad
+ E=\mathcal M(\mu G)-s\mathcal M((X-T)G)=0 .
+\]
+For the second, the two rows \(\mathcal M(\mu\,\cdot)\), \(\mathcal M((X-T)\,\cdot)\) kill \(R_T\) and have values \((sf,f)\) on \(\mu K_0\). Taking the determinant against their \(G\) values and dividing the actual nonzero \(f\) gives the row. The polynomial identity \(\Psi(G)=0\) also holds before using any necessity.
+
+### Padded bounds that retain all finite old roots
+
+Take \(N(T,c)=\operatorname{Res}_{s,[2,3]}(W,E)\) and the old polynomial \(\operatorname{Res}_{T,[2,28]}(R_T(c),N)\). The \(s\)-pads follow directly from the formulas. For \(T\)-infinity with \(c\) fixed, \(A\) has \(T\)-degree at most one: the \(T^3\) and \(T^2\) terms cancel in \(f\widetilde R-gR_T\) by the divided terminal formula. \(B\) has \(T\)-degree at most three. Substitute \(s=u/T^2\); then \(K_0=O(T)\), \(G=O(T^3)\), \(W=O(T^4)\). Add \(W/T\) to \(E\) over the Laurent coefficient field, which preserves the padded determinant (the other polynomial has degree at most two):
+\[
+ E+W/T=T^{-1}\mathcal M(X\mu G)-s\mathcal M((X-T)G)=O(T^2).
+\]
+The substitution scales the resultant by \(T^{-12}\), giving \(\deg_T N\le3\cdot4+2\cdot2+12=28\).
+
+As complex \(c\) tends to infinity on the two \(T\)-roots of \(R_T(c)\), \(T\) is bounded by the nonzero sealed top coefficient \([T^2X^4]R_T\). Here \(A=O(c)\) and \(B=O(1)\). Set \(s=cu\); then \(K_0=O(c)\), \(G=O(c^3)\), and \(\Psi(G)=0\) implies \(\mathcal M((X-T)G)=\mathcal M(X(X-T)G)/c=O(c^2)\). Both projected rows are \(O(c^3)\) coefficientwise in \(u\). The substitution scales the inner determinant by \(c^6\), hence \(N=O(c^9)\) along those terminal roots. The old cap is \(28\cdot4+2\cdot9=130\), attained at the legal head place 1019 with leader 19. This also preserves degree-drop fibres: padded determinants retain every common finite root, and the full unit old leader makes *all actual old roots* integral. No symbolic giant eliminant or forbidden old factor removal is needed.
+
+### Complete projective residue restores and ordered pure cuts
+
+Also project the actual \(f=0\) branch by the padded norm of \(f(T)\) against \(R_T(c)\). Its old cap eight is attained with leader 133. Its simple factor degrees are \(1,1,2,4\). The degree-130 residue has precisely the four degree-\((1,1,2,4)\) restores (multiplicity four) and eight regular factors of degrees \(1,1,3,3,6,7,8,69\) (simple). Multiplicity does not affect completeness. All terminal quadratic leaders are units and all common terminal divisors are linear. Thus every \(T\) is integral and its residue is known. The \(f=0\) residue fields of the degree-130 norm are exactly among the small-degree fields, with the same unique \(T\), so the following restore is needed only once. In particular a nonzero true \(f\) is not discarded when its residue is zero.
+
+For a restore field, \(\bar h=\Phi(\bar V_T)\ne0\). The reduced \(K\)-plane has basis given by \({\cal D}\bar R_T\) and \({\cal D}(\bar h\,\overline{\widetilde R}-\bar g\,\bar V_T)\). Use projective coordinates: a place can be extended to the field of the actual coordinates, using a Gauss valuation on a transcendence basis if needed, then an algebraic extension. Normalize any nonzero \(K\) by a coefficient of minimal valuation. Its reduced \(\mu K\) is nonzero, since \(\mu\) still raises degree on cubics at 1019. If \(\overline{\mu K}\) is proportional to \(\bar R_T\), the reduced cubic is proportional to \({\cal D}\bar R_T\). If not, the rank relation (3) still specializes: \(\overline{G_K}\) is in the span of those two independent reduced columns. It is killed by \(\Phi,\Lambda\). The necessary homogeneous binary quadratics are explicitly
+\[
+ \Psi(K)\Phi(XK)-\Psi(XK)\Phi(K),\qquad
+ \Psi(K)\Lambda(XK)-\Psi(XK)\Lambda(K).
+\]
+On all four restore fields the two quadratics have no common finite root and not both leading coefficients vanish, so no projective infinity root survives either. This reasoning never divides by a reduced \(\Psi(K)\). The remaining proportional-to-\({\cal D}\bar R_T\) case is cut by the pure ordered test below.
+
+On all eight regular fields both model rows are evaluated at the recovered \(T\), with \(f\) a unit. At least one padded \(s\)-leader is a unit; the common divisor is monic linear. This makes the actual rescaled \(K_0\) integral with known residue. On these eight fields and on the four proportional restore fields, \(H(1)\) is a unit and the cubic coefficient of
+\[
+                         H(1)K-K(1)H
+\]
+is a unit in the selected normalization. Since \(w=1\) and \(K=\zeta H+dQ_3\) with \(d\ne0\), this is the true cubic hull projectively. Its monic normalization is integral. Divide by \(X-1\) to get the monic \(X^2+uX+v_0\), where the actual first two clocks satisfy \(z=-u-y\). Its gcd with \(P_5(c,y,-u-y)\) is one on all twelve fields. The cut excludes either order even under coalescent residue roots; it does not use a numerical square root or a clock symmetry.
+
+Run the [same shared replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--literal-missing-fifth-fourth-one` for the common proportional guard and literal fourth one, or `--literal-missing-fifth-third-one` for literal third one and its full projective restores. Both use the same sealed model and formal first-two projection. The four previous replay modes have exact stdout parity.
+
 ### Scope ledger for the causal six-group head
 
-The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth placements of the missing clock are excluded. The other fifth and terminal exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.
+The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth and fifth placements of the missing clock are excluded. The other terminal exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.

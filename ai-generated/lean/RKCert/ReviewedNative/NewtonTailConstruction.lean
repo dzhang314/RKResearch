@@ -16,7 +16,7 @@ variable {ι η K : Type*} [Field K] [CharZero K] [Fintype ι] [Fintype η]
     [DecidableEq η] {a p q : ℕ}
 
 omit [Fintype ι] [Fintype η] [DecidableEq η] [CharZero K] in
-private theorem reflectedSite_injective_of_paid_casts (γ : K) (paid : γ ≠ 0)
+theorem reflectedSite_injective_of_paid_casts (γ : K) (paid : γ ≠ 0)
     (range : a<p) (den : ∀ k, 0<k → k≤p → (k : K) ≠ 0) :
     Function.Injective (reflectedSite (a:=a) γ) := by
   intro i j eq

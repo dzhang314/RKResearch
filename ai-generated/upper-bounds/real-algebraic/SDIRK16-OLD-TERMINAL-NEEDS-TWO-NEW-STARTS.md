@@ -1504,3 +1504,208 @@ penultimate-1 source and the shared old-second-`b` source are
 and `b17cb94210c43233bd017046c4bad281d7acb0a4fab452a110283256875ecf9e`.
 The present shared replay reproduces both old-second-`b` covers,
 without retaining duplicate tracked programs.
+
+## Complementary linked non-old terminal with old penultimate 1
+
+**Result.** Keep the real ordinary order-ten width-sixteen
+fixed-head causal physical six-site chart, actual feed, protected
+isolation, weighted adjoint, distinctness and nonzero shares,
+nonzero grouped defect mean, and no pure mean kernel through
+length three. Let \(b=4-a\), \(t=0\), and assume zero masks.
+The first live clock \(y\), second \(z\), and terminal \(T\) are
+all non-old; the penultimate is \(1\), and the connecting
+strict coefficient \(S_{zy}\) is nonzero. This chart is
+impossible, in either order of the actual middle labels \(a,b\).
+The side penultimate and affine family are outside this proof.
+
+### A scalar terminal graph from the first two paid rows
+
+Set \(r=a(4-a)<4\), \(s=r/2-1\ne0\),
+\(K=-X^2/2+2X-1\), \(f=(J-I)K\),
+\(L=C_n=3sC=(5-X)s-2(X-1)\), and \(\gamma=1/(3s)\).
+Then \(Q=(X-1)(X^2-4X+r)=3sf+LK\).
+The first row gives \(C(y)V_y=\gamma Q(y)\ne0\) and
+\(L(y)u_y=-3sf(y)\). Write
+\(\Delta=z-y\), \(\nu=\Delta-2\), and
+\(\delta=S_{zy}V_y=\gamma Q(z)-C(z)V_z\ne0\).
+The commutator has \(Z_y=-V_y\) and \(Z_z=\nu\delta-V_z\).
+Use the earlier correction \(F_R(i)=R(i)/K(i)\) on the old labels,
+\(U_R=(KF_R-R)/Q\), \(B_R=CU_R/\gamma-F_R\).
+For the true terminal input, its first two mean values are
+zero. Its corrected line gives
+\[
+ \Delta V_z B_{R_T}[y,z]+\delta[U_{R_T}(z)/\gamma+\nu B_{R_T}(y)]=0 .
+\]
+This follows by replacing \(Q(z)\) in its corrected second
+entry \(Q(z)U_{R_T}(z)-V_zF_{R_T}(z)\) using the actual
+\(S\mathbf V\) relation. For the true primitive of \(X\mathbf V\),
+the corresponding first and second values are \(yV_y\) and
+\(zV_z+y\delta\). Replace the divided difference of \(B_{R_T}\)
+by that of \(p_X=X+B_{J(XK)}\), and the second bracket by
+\(y+U_{J(XK)}(z)/\gamma+\nu p_X(y)\).
+Here \(p_X=1/4\) and \(U_{J(XK)}(z)/\gamma=(1-3z)/4\)
+by the complementary old interpolation. Since \(\delta\ne0\),
+the paid bracket gives \(z=(3y-1)/2\).
+
+Put \(q_j=\mathcal M(X^jQ)\), and
+\[
+ D=q_2-(y+z)q_1+yzq_0,\quad
+ N=q_3-(y+z)q_2+yzq_1,\qquad T=N/D .
+\]
+Indeed \(D=D_T\ne0\) isolates the terminal in scalar precision.
+If \(d_x=q_2-xq_1,\ n_x=q_1-xq_0\), the cardinal identity is
+\(\Omega(x)=d_xD-n_xN\) at \(x=y,z\).
+Thus \(\Omega(y)=D_T D_z\ne0\) and
+\(u_z\Omega(y)=u_y\Omega(z)\). Define the two cleared
+early responses
+\[
+ V=L(y)\Omega(y)K(z)+3sf(y)\Omega(z),\qquad
+ W=\frac{L(y)f(z)\Omega(y)-L(z)f(y)\Omega(z)}{\Delta}.
+\]
+They are exactly \(L(y)\Omega(y)V_z\) and
+\(L(y)\Omega(y)\delta/\Delta\) at physical frames, so \(W\ne0\).
+
+For the actual terminal model scaled homogeneously by \(D^2\),
+\(R=D^2R_T\), put
+\(g=B_R[y,z]\), \(h=U_R(z)/\gamma+\nu B_R(y)\).
+The paid terminal graph row is \(G=gV+hW=0\).
+The paid endpoint row comes from the actual terminal and
+penultimate mean plane: its zero-corrected-line combination
+has model \(Q_1 A\), \(Q_1=X^2-4X+r\), \(A(1)=1\),
+and zero means at \(y,z\). The established
+[saturated endpoint interpolation](#two-endpoint-equations-with-only-biquadratic-degree)
+with \(n=L(y)K[y,1]-Q_1(y)\) and first cardinal
+\(L(y)u_y=-3sf(y)\) gives
+\[
+ \Delta_T\!\left(nQF^1+\tfrac12 L(y)Q_1
+           [F^1+(y-X)B]\right)=0 ,
+ \quad B=q_2-Tq_1+X(Tq_0-q_1),\quad
+ F^1=X(q_2-Tq_1)-(q_3-Tq_2)+B .
+\]
+Write \(E\) for its homogeneous numerator after \(T=N/D\)
+in pad two. This comparison does not assume the second tap
+zero or replace the second calibration by the first one.
+
+### Remove graph and literal old-first ghosts without missing a physical root
+
+The rows \(G,E\) lie in the third and second powers of
+the ideal \((D,N)\), with the correct binary \(y\)-pads.
+For the nontrivial multiplier check set
+\[
+ A=\frac{L(y)f(z)-L(z)f(y)}{z-y},\qquad
+ B_*=\frac{yL(y)f(z)-zL(z)f(y)}{z-y},
+ \quad M_*=f_3(L_1yz+L_0(y+z)).
+\]
+Here \(f_3=[X^3]f\), \(L=L_0+L_1X\) in this display only.
+Before simplification the \(D,-N\) coefficients of \(W\) are
+\(q_2 A-q_1 B_*,\ q_1 A-q_0 B_*\).
+Adding to this pair \(M_*(N,D)\) leaves \(W\) fixed.
+Since \(A-M_*(y+z)\) and \(B_*-M_*yz\) have degree at most
+two in \(y,z\) by exact expansion, both reduced coefficients
+of \(W\) have \(y\)-degree at most two. The coefficients of
+\(V\) in \(D,N\) have degree at most four. The multipliers
+\(g,h\) are quadratic in \(D,N\), with coefficient degrees
+at most one and three. Hence \(G\) belongs to the cubic
+ideal power with multiplier pad five, total pad eleven.
+Similarly \(E\) has multiplier pad two and total pad six.
+All \(q_j\) are affine in \(r\), so both outer old-degree
+caps are five, and \(\Phi=\operatorname{Res}_{11,6;y}(G,E)\)
+has old cap 85.
+
+The
+[universal binary graph-resultant rule](SDIRK16-OLD-TERMINAL-OFF-MASK.md#nested-graph-gain-retains-the-actual-first-clock-in-all-six-roles)
+pays \(\mathcal N^6\), where
+\(\mathcal N=\operatorname{Res}_{2,2;y}(D,N)\), old degree four.
+Here is the needed fibre retention, independent of whether
+\(\mathcal N\) vanishes elsewhere in the same old fibre.
+In the universal coefficient ring for \(D,N\) and the
+binary multipliers, translate the proposed common finite
+root \(y_*\) to zero and invert \(D(0)\). The equations
+\(G(0)=E(0)=0\) independently solve for the constant
+coefficients of the multipliers of \(D^3,D^2\).
+The resulting ring is a domain with the coefficients
+of \(D,N\) still independent, so their universal resultant
+is nonzero in that domain. The polynomial identity
+\(\Phi=\mathcal N^6(\Phi/\mathcal N^6)\) therefore forces
+the quotient to vanish in this domain. Every actual common
+\(y_*\) with \(D(y_*)\ne0\) specializes this conclusion,
+even when the old graph norm is zero. Thus the division
+does not remove an actual terminal frame.
+
+There is also a simple old factor
+\[
+ J_*=r^3+9r^2-72r+84 .
+\]
+At any root, \(y_*=(5s+2)/(s+2)\) satisfies
+\(Q_1(y_*)=0\) and \(L(y_*)=0\), so \(f(y_*)=0\) by
+\(Q=3sf+LK\). Here \(s+2\ne0,\ s\ne0\), and \(y_*\ne1\).
+Both \(V,W\), and thus \(G\), vanish at this literal
+old-first ghost. The two endpoint multipliers \(n,L(y_*)\)
+vanish as well. The replay separates the derivative resultant
+of \(J_*\) and its resultant with \(\mathcal N\), so the
+roots are simple and the graph norm is a unit there.
+Hence \(J_*\) divides the graph quotient. If a physical
+first clock shared such an old parameter it would be
+distinct from the old \(y_*\). Two distinct common
+finite roots of the padded rows force at least two
+independent Sylvester null vectors by evaluation, hence
+determinant valuation at least two at the old parameter.
+The retained quotient still vanishes there. No approximate
+coincidence is used to remove a candidate. The final
+projection has degree \(85-24-3=58\).
+
+### One chronological norm for both possible third labels
+
+Form the actual length-three input
+\(W(X-y)\mathbf V-V(S-I)\mathbf V\), with model
+\(F=W(X-y)K-Vf\). Its first two means vanish, since
+\(W\Delta V_z=V\delta\). At an old clock \(i\) its value
+is \(\chi_i F(i)\), with \(\chi_i=1-u_i/K(i)\ne0\).
+Put
+\(\mathscr R=B_R(y)(J-I)F-B_{JF}(y)R\).
+If \(i\) is the actual third label, the primitive matches
+the input there; the corrected comparison gives
+\(\mathscr R(i)=0\). At the actual fourth label \(j\)
+the primitive may gain exactly \(S_{ji}\chi_iF(i)\), so
+\[
+ \chi_j\mathscr R(j)=B_R(y)S_{ji}\chi_iF(i).
+\]
+In particular one must not impose both zero merely because
+both middle labels are old. An independent expanded
+four-row check uses the unscaled input
+\(F_0=\delta(X-y)K-\Delta V_z f\).
+If \(\Psi_i\) is the determinant of the first three
+physical reads of \(\mathbf V,X\mathbf V,EQ\), then
+\[
+ \Psi_i=V_i[(y-i)V_yQ(z)-(z-i)V_zQ(y)],\qquad
+ V_y(\mathbf v_{F_0})_i=-\gamma\Psi_i .
+\]
+Expanding the unit lower triangular four-row action
+verifies the two initial zeros, the prefix determinant,
+and the two chronological signs. Thus the genuine zero
+third input is precisely the prefix-rank loss, and only
+then the fourth equation automatically has zero extra gain.
+
+There is also a useful equivalent scaled input
+\(F_*=g(X-y)K+h f\). Indeed \(W F_*=g F\) from the
+paid terminal row, with \(W\ne0\) physically. No division
+by \(g\) is used, and if \(g=0\) the new necessary test
+simply vanishes. For either input, if its coefficients
+of \((X-y)K,f\) are \(u,v\), the complementary first
+corrected coefficient is \(B_{JF}(y)=(u+3v)/4\).
+Reduce \(\mathscr R\) modulo the quadratic \(Q_1\):
+if the remainder is \(c+dX\), the necessary third
+condition in either order is the single algebraic norm
+\(c^2+4cd+rd^2=0\). Both input scalings give such
+necessary norms. Each demands at least one possible
+third zero, not that both labels be third.
+
+The exact retained degree-58 cover has 30 old boxes, one
+strictly outside \(r<4\); the other boxes give 166 first
+boxes and 29 matched first boxes. At each match at least
+one of the two chronological norms separates by \(>2^{-37}\),
+ruling out either physical middle order. No collision filter,
+third tap fit or terminal-root pivot is needed. Replay
+`sdirk16-complementary-fresh-terminal-linked-penultimate-one.py`
+beside the tracked exact sealed providers. This is a written
+exact chart exclusion, not a Lean or unrestricted stage bound.

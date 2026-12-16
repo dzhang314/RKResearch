@@ -641,3 +641,92 @@ The actual \(b\ne0\), hence \(c(r)=0\) exactly. The extra linear old \(s\)-root 
 For this cubic \(\chi\), \(\nu(\chi B)=0\) for all cubic \(B\): the first subtracted read cancels reproduction at \(r\), and the second is zero at \(s\). All four actual earlier means of its old-null representative are zero by the signed formula. The actual penultimate row then gives \(\mu\chi(s)=0\), since its correction line vanishes at \(s\) and \(1-\rho_s\ne0\). But this is \(J\chi(s)=0\) on a root of \(\chi\); the two polynomials have gcd one on every conductor residue. This is the contradiction. No degree-five transport, reconstruction of a live clock, or integrality of the four outside clocks is needed.
 
 The [same endpoint-rank runner](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) checks the unit, leading and gcd data with \(\texttt{--ratio-free-both-all-slots}\). The earlier narrower modes are retained. For support at \(1\), the remaining endpoint cells have \(T,\tau\ne1\) and at least one endpoint outside the distinguished pair. Other heads and zero-grouped-mean cases are not covered. The unrestricted real strict SDIRK10 interval remains **15–17**.
+
+## A paid kernel at the first old clock: neither endpoint distinguished
+
+**Scope.** Keep the real ordinary-order-ten width-sixteen fixed-head causal chart, with exact feed and weighted adjoint, the protected isolation, six distinct live groups, nonzero pooled masses and fresh shares, and \(M\mathbf g\ne0\). Suppose its nonzero mean kernel is paid through length three and supported at the first old clock \(1\). Its two distinguished old reads are \(a,b\). The terminal \(T\) and penultimate \(\tau\) cannot both be outside \(\{a,b\}\). The prior literal \(T=1\) and \(\tau=1\) exclusions dispose of those endpoint cases; here both endpoints are outside \(\{1,a,b\}\). The exactly-one-distinguished case with \(T,\tau\ne1\) remains open. No conclusion about zero mean, other heads, or unrestricted width is implied.
+
+### One old fibre and three paid chronologies
+
+Use the old-null cubic transport and cardinal notation above, particularly the [two distinguished reads](#one-supported-old-group-and-its-two-distinguished-reads) and the [ratio-free both-outside comparisons](#both-endpoints-outside-the-distinguished-pair-with-no-defect-ratio-assumption). Put
+\[
+ Q=(X-r)(X-s),\qquad
+ A_j=\mathcal M(X^jQ(X-T)(X-\tau)),\qquad
+ d_j=\mathcal M((X-T)\mu(X^jQ)),\quad\mu=J-I .
+\]
+The names \(r,s\) are chronological roles for the two distinguished clocks, not a permutation of the physical old rows. The actual terminal model \(R_T\), of \(T\)-degree at most two and clock degree at most four, vanishes at both \(r,s\). The actual penultimate/terminal models make \(d=\kappa A\) on \(\mathcal P_2\), by the two-dimensional kernel of the two moment rows on that three-dimensional space. \(A\ne0\) because the cardinal numerator at an initial outside clock is nonzero. We use this proportionality homogeneously except in a fibre where an exact pivot earns \(\kappa\ne0\).
+
+For a cubic \(K\), the corrected representative has mean \(F(K)_x=K(x)-D_x^{-1}\sum_{j=r,s}\delta_j\ell_j(x)K(j)\), and one primitive gives the comparison modulo the line \(Q(X)M\mathbf g\). On a distinguished row this line vanishes and the nonzero scale \(1-\rho_j\) makes the actual strict read a comparison for \(\mu_j(K)=\mu K(j)\). In particular no distinguished clock can be first. Two adjacent distinguished rows in slots two and three are excluded by the established determinant \(r^2s^2(r-s)^3/24\) on \(Q,XQ\): a zero second clock contradicts \(\mu_r(Q)\ne0\), and a zero third clock would force \(-\operatorname{ev}_0\) to be a multiple of \(\operatorname{ev}_r\). Thus if the second is distinguished, it is followed by an outside clock and then the other distinguished clock. Because only two of the early four are outside and one of them is the literal \(1\), the three cases below exhaust the possibilities.
+
+At outside rows define \(\Psi_x(K)=D_xF(K)_x/Q(x)\). For \(K=(X-y)Q\) with actual first \(y\), the first read vanishes. Whenever the second read also vanishes, subtraction of the actual third and first primitive comparisons gives
+\[
+ D_v Q(y)\rho(v)-D_y Q(v)\rho(y)+
+ \sum_{j=r,s}\frac{\delta_j}{j-k}
+ [Q(v)(y-k)-Q(y)(v-k)]\rho(j)=0,\qquad
+ \rho=\mu K,\ k=\{r,s\}\setminus\{j\},
+ \tag{1}
+\]
+where \(v\) is the third outside clock. With \(v=z\) second, the same equality needs just the first read to vanish, so it is available even when \(z\) itself is not distinguished. One may scale \(K,\rho\) together. The line cancels because \(D_x(M\mathbf g)_x\) is constant; all actual \(D_x\) and outside \(Q(x)\) are nonzero.
+
+**First live clock \(1\), distinguished second \(s\).** From \(Q,XQ\), the second read requires \(1=s(2r-s)/(2(3r-s))\). Hence \(r=n/d\), \(n=s(s-2)\), \(d=2(s-3)\), with \(d\ne0\) (the equivalent equation would give \(n=0\) at \(s=3\)). Write \(R_T(X)=\sum c_j(T)X^j\). The following polynomials vanish:
+\[
+ U=R_T(s),\qquad
+ V=\sum_{j=1}^4 c_j(T)d^{4-j}\sum_{i=0}^{j-1} n^{j-1-i}(sd)^i-15s^2U .
+\]
+The sum is exactly \(d^4(R_T(r)-R_T(s))/(n-sd)\), using \(r\ne s\); its degree-six leading term is \(15 c_4(T)s^6\). Thus the \(T\)-pads \(2,2\) give old \(s\)-degree at most \(2(4+5)=18\). At the sealed modulus 1019 the cap is attained, with irreducible degrees \(7,11\), neither containing \(0,1,3,4\). In each field the two literal \(T\) polynomials have unit leading coefficient and linear gcd. Hence the actual \(T\) is integral and its residue is known. Put \(m_j=\mathcal M(X^jQ(X-T))\). The pivot \(m_0d_1-m_1d_0\) is a unit in each field and
+\[
+ \tau=(m_1d_1-m_2d_0)/(m_0d_1-m_1d_0).
+\]
+Now \(D_v=A_1-A_0\) is a unit and \(v=(A_2-A_1)/D_v\) by the actual hull moment; \(D_y=A_1-vA_0\). The two compensations follow from the actual second on \((X-y)(X-k)\):
+\(\delta_j=D_y\mu_s((X-y)(X-k))/\mu_sQ\).
+All the displayed model divisors, including \(r-s,\mu_sQ\), are units on the same two fields. The authentic third comparison (1) separates on both.
+
+**Distinguished second \(r\), literal third \(1\).** With \(Y=2(3s-r)\), \(y_n=r(2s-r)\), the actual first \(y=y_n/Y\) comes from \(Q,XQ\) (the factor \(r^2/12\) is nonzero). The hull moment forces \(F_0=Y(d_2-d_1)-y_n(d_1-d_0)=0\). Set \(d_y=d_1-d_0,\ d_v=Yd_1-y_nd_0,\ \rho=\mu((YX-y_n)Q)\), and use degree-two and degree-four homogeneous evaluations \(Q_y^h,\rho_y^h\) at \((y_n,Y)\). The true second again gives the two \(\delta_j\) using \(\mu_rQ\); the cubic has zero reads at \(y,r\). With \(f_1=\mu_rQ\), (1), multiplied by \(\kappa Y^4(r-s)f_1\), gives
+\[
+ (r-s)f_1[Yd_v Q_y^h\rho(1)-d_y Q(1)\rho_y^h]
+ +Yd_y[P(r,s)-P(s,r)]=0,
+\quad
+ P(j,k)=\mu_r((YX-y_n)(X-k))
+ [Q(1)(y_n-kY)Y-Q_y^h(1-k)]\,\rho(j).
+ \tag{2}
+\]
+This is a polynomial and also vanishes when \(d=0\); no reduced \(Y\) or compensation is inverted.
+
+**Both initial clocks outside.** Now \(r,s\) are actual third and fourth. Let \(H=(X-y)(X-z)=X^2-hX+p_0\). For \(j=r,s\) put \(f_{j0}=\mu_j(XQ), f_{j1}=\mu_jQ,\ L_j=\mu_j((X-r)H)\) and \(\Theta_j=f_{j0}(s A_0-A_1)+f_{j1}(A_2-s A_1)\). The actual third and fourth give \(L_j\Delta+\Theta_j\delta_s=0\), \(\Delta=A_1^2-A_0A_2=D_yD_z\). In the fourth relation the actual additional read at \(r\) vanishes on \(Q,XQ,(X-r)H\); its tap is not assumed zero. Eliminating \(\delta_s\), using \(A_2-h A_1+p_0 A_0=0\) and \(H(s)\ne0\), gives
+\[
+ \mu_r(X-r)\Theta_s-\mu_s(X-r)\Theta_r
+ -A_0(f_{r0}f_{s1}-f_{s0}f_{r1})=0.
+\]
+If \(r=0\), testing the actual third on \(Q,XQ\) forces both coefficients of the independent first two outside reads to be zero, contrary to \(\mu_0=-\operatorname{ev}_0\). The coefficient check expands this bracket exactly as \(r^2(r-s)/24\) times the following row with \(A\) in place of \(d\). Hence the homogeneous necessary row is
+\[
+ F_0=-rs(rs-2r-s^2+4s)d_0+(2r^2s-2r^2+rs^2-3s^3+12s^2)d_1-4(rs-r-s^2+3s)d_2 .
+ \tag{3}
+\]
+To reject the finite fibres, use the actual first–second comparison (1) with \(v=z\). Write \(Y=d_1-d_0,\ t=d_2-d_1\) and \((y_n,z_n)=(Y,t)\) or \((t,Y)\), the two chronological placements of the literal \(1\). If \(\kappa\ne0\), then \(Y/\kappa\) is the nonzero cardinal numerator of the *other* outside clock, and the hull moment gives \(y=y_n/Y,\ z=z_n/Y\). Set \(D_y^h=Yd_1-z_nd_0,\ D_z^h=Yd_1-y_nd_0\), \(\Delta_d=d_1^2-d_0d_2\), and \(\rho=\mu((YX-y_n)Q)\). For this step both calibrations use **the actual third** \(\mu_r\): write \(f_i=f_{ri}\),
+\[
+ \theta_j=f_0(jd_0-d_1)+f_1(d_2-jd_1),\quad
+ L'_j=\mu_r((X-k)(X-1)(YX-t)),\quad
+ E_j=Q_z^h(y_n-kY)-Q_y^h(z_n-kY)
+ \quad (\{j,k\}=\{r,s\}).
+\]
+At the two distinct Lagrange labels, the third gives \(\theta_j(\kappa\delta_j)=-\Delta_d L'_j/Y\). This is the same calibration as above, using \((X-k)H\) to isolate \(j\) and \(D_z=A_1-yA_0,D_y=A_1-zA_0\). Thus (1), multiplied by \(\kappa Y^7(r-s)\theta_r\theta_s\), implies
+\[
+ (r-s)\theta_r\theta_s[D_z^h Q_y^h\rho_z^h-D_y^h Q_z^h\rho_y^h]
+ -Y^3\Delta_d[\theta_sL'_r E_r\rho(r)-\theta_rL'_s E_s\rho(s)]=0. \tag{4}
+\]
+No \(\theta_j\) pivot is required. For \(\kappa=0\) every term in (4) is already zero. The equality therefore holds wherever it is used, even on a reduced or exact rank drop.
+
+### Exact old and residue cover
+
+Use the sealed head's simple place at 1019 and the shared scalar-model denominator \(274\), a unit. The genuine coefficients lie in its valuation ring. For the last two cases put \(B_T=(R_T(s)-R_T(r))/(s-r)\). In \(s\) take the padded resultant of \(B_T,F_0\). The pads are \(3,2\) in (2)'s case and \(3,4\) in (3)'s case. The inner \(r,T\) bounds are respectively \(15,7\) and \(21,11\): \(B_T\) has \(r,T\) bounds \(3,2\), and either old row has \(r,T\) bounds \(3,1\). In \(r\) take the padded resultant with \(R_T(r)\), giving final \(T\)-caps \(58,86\). A common finite point always makes the padded determinants zero. Interpolation at nonpole inputs with the missing degrees supplied by powers of the quartic leader gives the exact residue polynomials and attains those caps, with leading residues \(482,809\). Thus all actual \(T\) are integral at the extended place. The factor degree/multiplicity lists are
+\[
+ \begin{array}{c|l}
+ 58 & (1,1),(1,1),(2,8),(3,1),(4,1),(6,1),(27,1)\\
+ 86 & (1,1),(1,1),(2,16),(3,1),(4,1),(9,1),(36,1).
+ \end{array}
+\]
+At each quadratic quartic-leader pole the specialized \(R_T\) has degree three and nonzero cubic coefficient. Infinity is simple in the reversed quartic: if both clocks reduced to infinity, the divided difference at their distinct reciprocals would reduce to its nonzero derivative at zero. If only one clock reduces to infinity, the leading coefficient of \(F_0\) in that clock (pads \(3\) in \(r\), \(2\) or \(4\) in \(s\)) must vanish at its finite companion. Its gcd with the cubic is one in both orientations and in both cases.
+
+In the finite fibres the monic \(R_T(r)\) and monic divided difference in \(s\) give the exact quotient of dimension \(n(n-1)\), \(n=3\) or \(4\). This allows coincident reduced roots whenever the divided difference allows them. In both cubic fibres \(F_0\) alone generates the unit ideal (rank 6). On each quartic fibre it gives rank 11; adding (2) for literal third one, or adding (4) **separately for each initial orientation**, gives full rank 12. The matrices use all normal-basis monomial multiples, so these ranks exclude any point over an extension of the residue field. There is no integrality assumption on the outside live coordinates in these two cases.
+
+Run the [shared endpoint-rank replay](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with `--support-one-both-endpoints-outside`. It uses the same sealed-field provider, and the default and earlier modes are unchanged.

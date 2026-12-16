@@ -795,12 +795,236 @@ def ratio_free_both_all_slots():
           "old 146/140; disjoint degree-six diagonal and kernel factors exhaust gcd60;",
           "3 simple diagonal and 5 kernel fibres, extra root and penultimate integral cut.",flush=True)
 
+
+def support_one_outside_first_one():
+    # The support clock is first and a distinguished clock is second.
+    P,T,s=ring("T,s",GF(p))
+    f=ResidueRows(P)
+    R=f.rt(T)
+    n,d=s*(s-2),2*(s-3)
+    A=f.ev(R,s)
+    B=sum((R[j]*d**(4-j)*sum((n**(j-1-k)*(s*d)**k for k in range(j)),P.zero)
+           for j in range(1,5)),P.zero)-15*s*s*A
+    assert (A.degree(T),B.degree(T),A.degree(s),B.degree(s))==(2,2,4,5)
+    X=symbols("s")
+    projection=Poly.from_dict({t:int(c)for t,c in A.resultant(B).items()},X,modulus=p)
+    parts=projection.factor_list()[1]
+    assert projection.degree()==18 and [(g.degree(),k)for g,k in parts]==[(7,1),(11,1)]
+    assert all(projection.eval(x)for x in (0,1,3,4))
+    for g,k in parts:
+        assert g.is_irreducible
+        K=Ext(g.monic())
+        ss=K.generator
+        def tcoeff(F):
+            return [sum((ss**j*K.convert(int(c))for (k,j),c in F.items()if k==i),K.zero)
+                    for i in range(3)]
+        ac,bc=tcoeff(A),tcoeff(B)
+        assert ac[-1] and bc[-1]
+        H=univ_gcd(ac,bc)
+        assert len(H)==2
+        tt=-H[0]
+        rr=ss*(ss-K.convert(2))/(K.convert(2)*(ss-K.convert(3)))
+        P,E=ring("e",K)
+        z,o=P.zero,P.one
+        f=ResidueRows(P)
+        r,s,T=o*rr,o*ss,o*tt
+        Q=f.hull(r,s)
+        m=[f.M(f.mul(Q,f.hull(T)),j)for j in range(4)]
+        d=f.delta(Q,T)
+        def inv(F):
+            assert F and F.degree()==0
+            return F.LC.inverse()
+        tau=(m[1]*d[1]-m[2]*d[0])*inv(m[0]*d[1]-m[1]*d[0])
+        A0,A1,A2=[f.M(f.hull(r,s,T,tau),j)for j in range(3)]
+        Dw=A1-A0
+        w=(A2-A1)*inv(Dw)
+        Dy=A1-w*A0
+        rho=f.mu(f.hull(o,r,s))
+        Qy,Qw=f.ev(Q,o),f.ev(Q,w)
+        strict=Dw*Qy*f.ev(rho,w)-Dy*Qw*f.ev(rho,o)
+        u=inv(f.ev(f.mu(Q),s))
+        for j,k in ((r,s),(s,r)):
+            comp=Dy*f.ev(f.mu(f.hull(o,k)),s)*u*inv(j-k)
+            strict+=comp*(Qw*(o-k)-Qy*(w-k))*f.ev(rho,j)
+        assert strict
+    print("Paid first-old kernel, both endpoints outside, literal first one:",
+          "old degree 18; fibres 7,11; two literal third cuts.",flush=True)
+
+
+def support_one_outside_two_starts_row(r,s,d):
+    d0,d1,d2=d
+    return (-r*s*(r*s-2*r-s*s+4*s)*d0+(2*r*r*s-2*r*r+r*s*s-3*s**3+12*s*s)*d1
+            -4*(r*s-r-s*s+3*s)*d2)
+
+
+def support_one_outside_inner(g,T,s,r,two_starts):
+    Q=g.hull(r,s)
+    d=g.delta(Q,T)
+    if two_starts:
+        return support_one_outside_two_starts_row(r,s,d)
+    return 2*(3*s-r)*(d[2]-d[1])-r*(2*s-r)*(d[1]-d[0])
+
+
+def support_one_outside_projection(two_starts):
+    P,s,r=ring("s,r",GF(p))
+    f=ResidueRows(P)
+    X=symbols("T")
+    m,n,cap,lc0=(4,21,86,809)if two_starts else (2,15,58,482)
+    def sample(t):
+        T=P.one*t
+        A=f.rt(T)
+        a=[int(v.get((0,0),0))for v in A]
+        lc=a[-1]
+        if not lc:
+            return None
+        B=sum((sum((s**j*r**(i-1-j)for j in range(i)),P.zero)*A[i]
+               for i in range(1,5)),P.zero)
+        F=support_one_outside_inner(f,T,s,r,two_starts)
+        assert B.degree(s)==3 and B.degree(r)<=3 and F.degree(s)<=m and F.degree(r)<=3
+        if not F:
+            return 0
+        D=B.resultant(F)*pow(lc,m-F.degree(s),p)
+        C=Poly.from_dict({t:int(c)for t,c in D.items()},X,modulus=p)
+        assert C.degree()<=n
+        A0=Poly.from_list(a[::-1],X,modulus=p)
+        return int(A0.resultant(C))*pow(lc,n-C.degree(),p)%p if C else 0
+    A=Poly(0,X,modulus=p)
+    N=Poly(1,X,modulus=p)
+    count=0
+    for t in range(p):
+        v=sample(t)
+        if v is None:
+            continue
+        A+=N*((v-int(A.eval(t)))*inv0(int(N.eval(t)))%p)
+        N*=Poly(X-t,X,modulus=p)
+        count+=1
+        if count==cap+1:
+            break
+    assert count==cap+1 and A.degree()==cap and int(A.LC())%p==lc0
+    parts=A.factor_list()[1]
+    L=Poly.from_list([int(RB[j][4])for j in (2,1,0)],X,modulus=p)
+    assert L.gcd(A).degree()==2
+    expected=(((1,1),(1,1),(2,16),(3,1),(4,1),(9,1),(36,1))if two_starts
+              else ((1,1),(1,1),(2,8),(3,1),(4,1),(6,1),(27,1)))
+    assert tuple((g.degree(),k)for g,k in parts)==expected
+    assert all(g.is_irreducible for g,k in parts)
+    return parts
+
+
+def support_one_outside_fibre(K,T0,two_starts):
+    P,s,r=ring("s,r",K)
+    f=ResidueRows(P)
+    z,o=P.zero,P.one
+    T=o*T0
+    A=trim([v.get((0,0),K.zero)for v in f.rt(T)])
+    n=len(A)-1
+    assert n in (3,4)
+    Q=f.hull(r,s)
+    d=f.delta(Q,T)
+    F=support_one_outside_inner(f,T,s,r,two_starts)
+    lc=A[-1]
+    Ar=f.ev([o*(a/lc)for a in A],r)
+    Bs=sum((sum((s**j*r**(k-1-j)for j in range(k)),z)*(A[k]/lc)
+            for k in range(1,n+1)),z)
+    idx=[(i,j)for i in range(n-1)for j in range(n)]
+    def ideal(rows):
+        matrix=[]
+        for H in rows:
+            H=H.rem(Bs).rem(Ar)
+            for v in idx:
+                C=H.mul_monom(v).rem(Bs).rem(Ar)
+                matrix.append([C.get(t,K.zero)for t in idx])
+        return rank(K,matrix)
+    k=ideal([F])
+    if n==3:
+        def top(H,j,pad):
+            assert H and H.degree((s,r)[j])<=pad
+            return [H.get((pad,i)if j==0 else (i,pad),K.zero)
+                    for i in range(H.degree((r,s)[j])+1)]
+        Sr=univ_gcd(A,top(F,1,3))
+        Ss=univ_gcd(A,top(F,0,4 if two_starts else 2))
+        assert len(Sr)==len(Ss)==1 and k==6
+        return (3,k)
+    if two_starts:
+        Y,t=d[1]-d[0],d[2]-d[1]
+        D=d[1]*d[1]-d[0]*d[2]
+        f0,f1=f.ev(f.mu([z]+Q),r),f.ev(f.mu(Q),r)
+        Lh=f.mul(f.hull(o),[-t,Y])
+        def theta(j):
+            return f0*(j*d[0]-d[1])+f1*(d[2]-j*d[1])
+        th_r,th_s=theta(r),theta(s)
+        Lr,Ls=(f.ev(f.mu(f.mul(f.hull(j),Lh)),r)for j in (s,r))
+        tests=[]
+        for yn,zn in ((Y,t),(t,Y)):
+            Dy,Dz=Y*d[1]-zn*d[0],Y*d[1]-yn*d[0]
+            rho=f.mu(f.mul([-yn,Y],Q))
+            Qy,Qz=f.evh(Q,yn,Y,2),f.evh(Q,zn,Y,2)
+            hy,hz=f.evh(rho,yn,Y,4),f.evh(rho,zn,Y,4)
+            V=(Qz*(yn-s*Y)-Qy*(zn-s*Y))*f.ev(rho,r)
+            W=(Qz*(yn-r*Y)-Qy*(zn-r*Y))*f.ev(rho,s)
+            C=(r-s)*th_r*th_s*(Dz*Qy*hz-Dy*Qz*hy)-Y**3*D*(th_s*Lr*V-th_r*Ls*W)
+            tests.append(ideal([F,C]))
+        assert (k,*tests)==(11,12,12)
+        return (4,k,*tests)
+    Y,yn=2*(3*s-r),r*(2*s-r)
+    rho=f.mu(f.mul([-yn,Y],Q))
+    Q1,Qy=f.ev(Q,o),f.evh(Q,yn,Y,2)
+    hy,h1=f.evh(rho,yn,Y,4),f.ev(rho,o)
+    dy,dw=d[1]-d[0],Y*d[1]-yn*d[0]
+    f1=f.ev(f.mu(Q),r)
+    def part(j,q):
+        return (f.ev(f.mu(f.mul([-yn,Y],f.hull(q))),r)
+                *(Q1*(yn-q*Y)*Y-Qy*(1-q))*f.ev(rho,j))
+    C=(r-s)*f1*(Y*dw*Qy*h1-dy*Q1*hy)+Y*dy*(part(r,s)-part(s,r))
+    k2=ideal([F,C])
+    assert (k,k2)==(11,12)
+    return (4,k,k2)
+
+
+def support_one_outside_coefficient_check():
+    # Expand the true third/fourth row at their fixed, physical s.
+    from sympy.polys.domains import QQ
+    P,r,s,d0,d1,d2=ring("r,s,d0,d1,d2",QQ)
+    d=(d0,d1,d2)
+    def f0(j,k):
+        return j**3*(2*k-j)/12
+    def f1(j,k):
+        return j**2*(3*k-j)/6
+    def theta(j,k):
+        return f0(j,k)*(s*d0-d1)+f1(j,k)*(d2-s*d1)
+    nr,ns=-r*r/2,s*s/2-r*s-s+r
+    bracket=nr*theta(s,r)-ns*theta(r,s)-d0*(f0(r,s)*f1(s,r)-f0(s,r)*f1(r,s))
+    assert 24*bracket==r*r*(r-s)*support_one_outside_two_starts_row(r,s,d)
+
+
+def support_one_both_endpoints_outside():
+    support_one_outside_coefficient_check()
+    support_one_outside_first_one()
+    for early in (False,True):
+        counts=[]
+        for g,k in support_one_outside_projection(early):
+            K=Ext(g.monic())
+            counts.append(support_one_outside_fibre(K,K.generator,early))
+        expected=(4,11,12,12)if early else (4,11,12)
+        assert counts==[expected]*2+[(3,6)]+[expected]*4
+        if early:
+            print("Paid first-old kernel, both endpoints outside, two initial outside:",
+                  "old degree 86; six ranks 11/12/12 and one cubic rank6;",
+                  "both infinity gcds 0.",flush=True)
+        else:
+            print("Paid first-old kernel, both endpoints outside, literal third one:",
+                  "old degree 58; six ranks 11/12 and one cubic rank6;",
+                  "both infinity gcds 0.",flush=True)
+
+
 if __name__=="__main__":
     assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",),
                                ("--ratio-free-one-outside-fourth",),("--support-one-terminal-one",),
                                ("--support-one-penultimate-one",),("--support-one-fourth-both-distinguished",),
-                               ("--ratio-free-both-all-slots",))
-    if "--ratio-free-both-all-slots" in argv:
+                               ("--ratio-free-both-all-slots",),("--support-one-both-endpoints-outside",))
+    if "--support-one-both-endpoints-outside" in argv:
+        support_one_both_endpoints_outside()
+    elif "--ratio-free-both-all-slots" in argv:
         ratio_free_both_all_slots()
     elif "--support-one-fourth-both-distinguished" in argv:
         support_one_fourth_both_distinguished()

@@ -940,6 +940,70 @@ Every projected residue branch is thus excluded. These are finite projections wi
 
 Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--literal-second-one`. The matching/nonmatching old degree/retained-degree results are \(22/12\) and \(42/34\), with all five and six residue fields cut respectively. The default and `--terminal-c-penultimate-one` outputs are unchanged.
 
+## Residual late missing-third chart: the actual fourth slot is impossible
+
+**Result.** Keep the real strict ordinary-order-ten causal six-group width-sixteen sealed-head chart, with exact feed, protected ports, redirects, weighted adjoint, three distinct old rows before the fresh rows, and nonzero pooled masses and shares. Let the grouped defect mean vanish, with only the literal third old defect missing: \(M\mathbf g=0,\ g_2\ne0,\ g_3=0,\ c=b\). There is no residual frame with \(c\) in the **actual fourth live slot**. Use the inherited guards \(c,y\ne0,\ y,z\ne1,\ T\ne1,\ c^2-4c+2\ne0,\ \kappa_y\kappa_z\ne0\), the actual one-label transport and the paid first-two pure quintic. The necessary anchors and the zero second-response case were excluded above. Thus in the order \(y,z,w,c,\tau,T\), terminal \(T\ne c\), and literal old \(1\) is either \(w\) or \(\tau\). We do not exclude \(c\) fifth or terminal, other heads/chronologies, or unrestricted width sixteen. The projection does not divide by a strict tap, a terminal leading coefficient in an untested physical fibre, or the literal old-source pivot.
+
+### The two-dimensional endpoint subspace is paid
+
+Use \(J=\int_0^X,\ \mu=J-I\), the sealed scalar functional \(\mathcal M\) through degree six, and the actual grouped primitive \(S\). Let
+\[
+ Q_3=(X-y)(X-z)(X-w),\quad B_4=(X-c)Q_3,\quad
+ H=\frac{R_T(X)-R_T(c)}{X-c}.
+\]
+The known old-null terminal model \(R_T\) has its five moments \((1,T,T^2,1,T)\) with the last two taken after \(J\). At \(c\) the one-label correction vanishes and the actual \(1-\kappa_c\) is nonzero, so \(R_T(c)=0\). On the five off-terminal clocks its model and correction give \(R_T(x)=-\lambda (x-c)\kappa_x\) for a single \(\lambda\). If \(\lambda=0\), the nonzero quartic-or-lower \(R_T\) would vanish on all five, impossible since \(\mathcal M R_T=1\). In particular \(H(x)=-\lambda\kappa_x\) at \(y,z,w\), and \(H(y)\ne0\) by the actual first response. This proves \(U=\operatorname{span}(H,Q_3)\) is two-dimensional.
+
+Define the paid left functional on polynomials of degree at most four by
+\[
+ \Lambda(F)=\mathcal M((X-T)\mu F).
+\]
+It vanishes at \(R_T=(X-c)H\) by the terminal moment data. It also vanishes at \(B_4\). Indeed the literal length-four polynomial \(B_4\) is already zero at old \(c\). Clear its other two old values with the true zero-mean \(\mathbf g,X\mathbf g\), independent on old \(1,a\) since their clocks are distinct and both defects nonzero there. Its actual old-null mean is \(E B_4\), supported only at \(\tau,T\). The strict part of the actual \(S\) can only send this support to \(T\). The [true length-four paid left row](SDIRK16-FIVE-ROW-BANK-ROOTED-EQUIVALENCE.md#full-reverse-bank-and-its-paid-cone) with mark \(X-T\) therefore gives \(\mathcal M((X-T)J B_4)=\mathcal M((X-T)B_4)\). No unused tap or endpoint response is assumed zero. Thus
+\[
+                         \Lambda((X-c)U)=0. \tag{1}
+\]
+
+### The actual cubic read determines the cofactor test
+
+There is a unique cubic-or-lower \(K\) with \(K(c)=1\) and \(K(x)=\kappa_x\) at \(y,z,w\), since the four nodes are distinct. The preceding terminal relation gives \(K\in U\). Its true old-null representative \(F(K)=EK-\kappa K(c)\) vanishes on those first three live rows. The paid cubic primitive transport says
+\[
+ [(S-I)F(K)]_x=\mu K(x)-\kappa_x h_K(x),
+ \qquad h_K\ \text{affine},\quad h_K(c)=\mu K(c).
+\]
+The left side is zero in the first four rows by actual chronology. At \(c\) this gives \((1-\kappa_c)\mu K(c)=0\). Hence \(h_K(X)=\theta(X-c)\). At \(y,z,w\) use the specified values of \(K\), so \(\mu K-\theta(X-c)K\) vanishes at all four sites, including \(c\). It has degree at most four and is a multiple of \(B_4\), including a possible zero multiple. Consequently \(\mu K\in(X-c)U\).
+
+Form the \(3\times4\) matrix of the functionals
+\[
+ (\mu F)(c),\qquad \Lambda((X-c)F),\qquad \Lambda(\mu F)
+\]
+on \(1,X,X^2,X^3\). These are three actual vanishing rows on \(K\), by (1) and the fourth read. Let \(K_*\) be its signed cofactor polynomial and \(G_*=\mu K_* /(X-c)\). The quotient is a polynomial identity in the symbolic old and terminal clocks, since the first row annihilates the cofactors; neither a leading coefficient nor a specialized rank is inverted. If the row rank is three, \(K_*\) is proportional to the paid nonzero \(K\), and \(H,K_*,G_*\in U\). If the rank drops, \(K_*=G_*=0\), so the same four vanishing minors \(W_j\) of these three coefficient rows still hold.
+
+For the distinct physical branch \(\tau=1\), also use
+\[
+ S_1(F)=\mathcal M((X-T)(X-1)(X-c)F).
+\]
+It annihilates \(H\) by the ordinary moments of \(R_T\), and \(Q_3\) by the actual six-clock hull moment. Thus \(J_0=S_1(K_*)=0,\ J_1=S_1(G_*)=0\). This entails no assumption about \(w\), and still retains a zero cofactor.
+
+### Exact old caps and all ordered residue lifts
+
+From the formulas the \(T\)-pads of the four \(W_j\) and two \(J_j\) are \(6,6,6,6,3,3\). Take their padded \(T\)-resultants against \(R_T(c)\) at degree two. For the old caps, as complex \(c\) tends to infinity both \(T\)-roots of \(R_T(c)\) remain bounded, since the sealed \([T^2 X^4]R_T(X)\) is nonzero. Along either root \(H=R_T/(X-c)\) is coefficientwise \(O(c^{-1})\) by the ascending coefficient recurrence of this exact quotient. The cofactor input rows have coefficientwise bounds \(O(c^4),O(c),O(1)\), so \(K_*=O(c^5)\). The same ascending quotient recurrence gives \(G_*=O(c^4)\) from its exact division. This bounds each minor by \(O(c^8)\) and the two \(J_j\) by \(O(c^6),O(c^5)\). The padded leading-coefficient contributions give the old caps
+\[
+ 6\cdot4+2\cdot8=40\quad\text{(four times)},\qquad
+ 3\cdot4+2\cdot6=24,\quad 3\cdot4+2\cdot5=22 .
+\]
+The product arguments use complex roots with multiplicity and bound polynomials; they do not specialize away actual degree drops.
+
+At the legal sealed head place 1019, all six attain these caps with leaders \(597,49,972,789,695,94\). All integral coefficients come from the existing sealed \(R_T,\mathcal M\) and rational primitive divisions. In particular the degree-forty rows have unit leaders, so every actual \(c\) reduces finitely. The gcd of their four residues has degree 34. The two additional \(\tau=1\) rows make the gcd one, excluding that branch without any \(T\)- or rank-pivot assumption.
+
+For \(w=1\), the complete simple residue factor degrees of that degree-34 gcd are \(1,2,3,4,24\). On each field \(R_T(c)\) has unit quadratic lead, and its gcd with all four reduced \(W_j\) is monic linear. The actual terminal is integral and has the recovered residue. The residue \(H,K_*\) are independent in all five fields, paying both cofactor rank three and the two-dimensional span of the actual \(U\) before reconstructing a hull. In particular neither a zero cofactor nor an \(H\)-collinear cofactor can be an untested true lift. In \(U\) the actual cubic \(Q_3\) vanishes at 1, so it is proportional to
+\[
+                      H(1)K_*-K_*(1)H .
+\]
+The latter's cubic coefficient is a unit on every field, so it is nonzero, fixes the required line with \(Q_3(1)=0\), and makes the true monic \(Q_3\) integral. Divide by \(X-1\) to get the monic early quadratic \(X^2+u X+v\). Both actual early clocks are integral, and the ordered lift uses \(z=-u-y\) with no root choice or symmetry claim. Its gcd with the genuine first-two pure quintic \(P_5(c,y,-u-y)\) is one in every field. No physical frame remains. Multiple or coincident first-clock reductions would also have been retained by the monic gcd test.
+
+This is a short full old result for the fourth placement only, not an assertion about the other exceptional old-clock fibres.
+
+Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--literal-missing-fourth`. This gives the six exact old-cap and leading-residue checks, joint gcd one for the literal penultimate-one order, and all five ordered early cuts for literal third one. The three previous options retain their exact stdout.
+
 ### Scope ledger for the causal six-group head
 
-The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing and the literal second-clock-one slice are excluded. The other exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.
+The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth placements of the missing clock are excluded. The other fifth and terminal exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.

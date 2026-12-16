@@ -420,6 +420,128 @@ def literal_second_one():
               "old degrees",degree,reduced.degree(),"strict third fields",wanted,flush=True)
 
 
+def literal_missing_fourth(H, RB, grid):
+    assert __debug__
+    p, m = H["p"], H["mom"]
+    assert p == 1019 and RB[2][4]
+    R, T, c = ring("T c", GF(p))
+    zero, one = R.zero, R.one
+
+    def mu(a):
+        return [x-y for x,y in zip(
+            [zero]+[v*pow(j+1,-1,p) for j,v in enumerate(a)], a+[zero])]
+
+    def mul(a,b):
+        r = [zero]*(len(a)+len(b)-1)
+        for i,x in enumerate(a):
+            for j,y in enumerate(b):
+                r[i+j] += x*y
+        return r
+
+    def M(a):
+        return sum((a[j]*m[j] for j in range(len(a))), zero)
+
+    def ev(a,t):
+        return sum((v*t**i for i,v in enumerate(a)), zero)
+
+    def quo(a):
+        h = a[1:]
+        for j in range(len(h)-2,-1,-1):
+            h[j] += c*h[j+1]
+        return h
+
+    def det(A):
+        a,b,c = A
+        return (a[0]*(b[1]*c[2]-b[2]*c[1])-a[1]*(b[0]*c[2]-b[2]*c[0])
+                +a[2]*(b[0]*c[1]-b[1]*c[0]))
+
+    def cof(A):
+        return [(-1)**i*det([g[:i]+g[i+1:] for g in A]) for i in range(4)]
+
+    def Lambda(a):
+        return M(mul([-T,one],mu(a)))
+
+    rc = [ev(list(col),T) for col in zip(*RB)]
+    r0 = ev(rc,c)
+    assert r0.degree(T) == 2
+    h = quo(rc)
+    assert Lambda(mul([-c,one],h)) == -r0*Lambda([one])
+    F = [[],[],[]]
+    for j in range(4):
+        b = [zero]*j+[one]
+        F[0].append(ev(mu(b),c))
+        F[1].append(Lambda(mul([-c,one],b)))
+        F[2].append(Lambda(mu(b)))
+    k = cof(F)
+    assert not ev(mu(k),c)
+    g = quo(mu(k))
+    assert not Lambda(mul([-c,one],k)) and not Lambda(mul([-c,one],g))
+    W = cof([h,k,g])
+    J = [M(mul(mul([-T,one],[-one,one]),mul([-c,one],a))) for a in (k,g)]
+    assert J[0] and J[1]
+    assert [a.degree(T) for a in W+J] == [6,6,6,6,3,3]
+    A = [r0.resultant(a) for a in W+J]
+    receipts = [(a.degree(),int(a.LC)) for a in A]
+    assert receipts == [(40,597),(40,49),(40,972),(40,789),(24,695),(22,94)]
+    D = A[0]
+    for a in A[1:4]:
+        D = D.gcd(a)
+    assert D.degree() == 34 and D.gcd(A[4]).gcd(A[5]).degree() == 0
+
+    var = symbols("cc")
+    d = Poly.from_dict({(i,):int(a) for (i,),a in D.items()},var,modulus=p)
+    fields = d.factor_list()[1]
+    degs = tuple(f.degree() for f,e in fields)
+    assert degs == (1,2,3,4,24) and all(e == 1 and f.is_irreducible for f,e in fields)
+    ugcd = H["univ_gcd"]
+
+    for f,_ in fields:
+        E = Ext(f.monic())
+        cc = E.generator
+
+        def at_c(F):
+            a = [E.zero]*(F.degree(T)+1)
+            for (i,j),v in F.items():
+                a[i] += E.convert(int(v))*cc**j
+            return a
+
+        tpoly = at_c(r0)
+        assert len(tpoly) == 3 and tpoly[2]
+        for a in W:
+            tpoly = ugcd(tpoly,at_c(a))
+        assert len(tpoly) == 2 and tpoly[1] == E.one
+        tt = -tpoly[0]
+
+        def at(F):
+            return sum(v*tt**j for j,v in enumerate(at_c(F)))
+
+        hv,kv = [[at(a) for a in row] for row in (h,k)]
+        assert any(hv[i]*kv[j]-hv[j]*kv[i] for i in range(4) for j in range(i))
+        aa,bb = sum(hv),sum(kv)
+        q = [aa*y-bb*x for x,y in zip(hv,kv)]
+        assert q[-1]
+        q2 = [q[1]+q[2]+q[3],q[2]+q[3],q[3]]
+        assert not q[0]+q2[0]
+
+        S,y = ring("y",E)
+        v,u = [x/q2[2] for x in q2[:2]]
+        early = y*y+y*u+S.one*v
+        z = -y-S.one*u
+        values = grid(E,cc,[E.one]*5,"P5")
+        test = S.zero
+        for i,row in enumerate(values):
+            for j,b in enumerate(row):
+                test += (z**i*y**j)*b
+        test = test.rem(early)
+        coeffs = [test.get((i,),E.zero) for i in range(2)]
+        assert len(ugcd([v,u,E.one],coeffs)) == 1
+
+    print("Missing actual fourth: old pads/leaders",receipts,
+          "; old penultimate one joint gcd degree 0.",flush=True)
+    print("Missing actual fourth: third one fields",degs,
+          "; all ordered early pure cuts coprime.",flush=True)
+
+
 if __name__=="__main__":
     if not argv[1:]:
         finite_old()
@@ -427,5 +549,7 @@ if __name__=="__main__":
         terminal_c_penultimate_one()
     elif argv[1:]==["--literal-second-one"]:
         literal_second_one()
+    elif argv[1:]==["--literal-missing-fourth"]:
+        literal_missing_fourth(H,RB,grid)
     else:
-        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one")
+        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one, --literal-missing-fourth")

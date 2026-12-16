@@ -2035,3 +2035,117 @@ in each of the three local rings, checked with a free \(z\) and unit denominator
 Cover each retained old polynomial, then the better separated polynomial of the lifted \(E,G\) pair in \(y\), evaluating the other one on every box. The old, first and matched counts by \(\tau=1,a,b\) are respectively \(41,98,41;\ 37,87,37;\ 38,88,38\). Compute \(s=\Sigma/\Lambda,\ z=s-y,\ T=q_1/q_0\) with separated denominators on all retained boxes. From the actual endpoint value \(u=K_\tau G_\tau/E_\tau\), the homogeneous second responses are \(E_\tau K(z)-K_\tau G_\tau,\ E_\tau f(z)+C(z)K_\tau G_\tau\). Apply each of the same two actual linked rows to their appropriately scaled pair, without any fitted tap or division by \(E_\tau\) in the interval arithmetic.
 
 The balanced exact companion uses the original endpoint-coefficient verifier as default. Run `sdirk16-affine-linked-fresh-endpoint-coefficient.py --balanced` for this slice, or `--both` for both with one sealed provider. All 116 matched chronological boxes are cut by at least one of the two actual calibrated rows, with margin greater than \(2^{-12}\). The generic \(\ell\ne0\) slice remains open.
+
+## Finite ordered abscissae for regular linked affine fresh terminals
+
+**Result.** In the real ordinary order-ten width-sixteen fixed-head causal physical six-site chart, keep the actual feed, protected isolation, weighted adjoint, distinct nonzero masses and shares, nonzero grouped defect mean and no length-three pure mean kernel. Let the old labels be regular affine \(1,a,b=2a-1\), \(K(1)K(a)K(b)\gamma\ne0,\ 3a-5\ne0\), with zero masks, non-old first two clocks and terminal \(y,z,T\), old penultimate \(\tau\), and nonzero second strict coefficient. Then only finitely many ordered abscissa frames are possible: finitely many old parameters, at most sixteen first clocks for each old parameter and literal penultimate, at most two terminal choices for each of those first clocks, and a uniquely recovered second clock. It applies to the unbalanced branch left after the prior \(\ell=0\) result, but does not assert finiteness of taps or tableaux, an example, or an exclusion.
+
+### Use the actual scalar graph in \(y,T\)
+
+Write \(q_i=\mathcal M(X^iQ)\), \(Q=(X-1)(X-a)(X-b)\), \(b_0=q_2-Tq_1,\ \ell=Tq_0-q_1,\ c=q_3-Tq_2,\ B(X)=b_0+\ell X\), and put \(B_y=B(y)\), \(Z=c-yb_0\), \(A=Z-yB_y\). The scalar precision equation yields \(z=Z/B_y\) with \(B_y=D_z\ne0\), by isolation of the actual \(z\) site. Neither the quartic model nor the endpoint is allowed to change the literal \(T\). The three-site cardinal relation gives \(B(z)=\Omega(T)/B_y\) and \(u_z=-f(y)\Omega(T)/(C(y)B_y^2)\), using the true first-row calibration \(u_y=-f(y)/C(y)\). Here \(f=(J-I)K\), \(\Omega(T)=b_0^2+\ell c\) and \(C(y)\ne0\).
+
+Use the true response pair \(V_z=K(z)-u_z,\ \delta=f(z)+C(z)u_z=S_{zy}V_y\). Define
+\[
+ N=C(y)B_y^2 K(Z/B_y)+f(y)\Omega(T),\qquad
+ W=\frac{C(y)B_y^3 f(Z/B_y)-f(y)\Omega(T)(C_0B_y+C_1Z)}{A}.
+\]
+Both expressions are polynomial after homogenization and exact cancellation. Indeed \(\Omega(T)-B_y^2=\ell A\), and the second numerator is exactly
+\[
+ A\{C(y)B_y^2 f[y,Z/B_y]-f(y)(\ell C(y)B_y+C_1\Omega(T))\}.
+\]
+Thus \(N,W\) have bidegrees at most \((3,2),(2,2)\) in \((y,T)\); the second \(y\) bound also follows by dividing a degree-at-most-four numerator by the quadratic \(A\), in the polynomial coefficient field. At the actual clocks \(N=C(y)B_y^2 V_z,\ W=C(y)B_y^2\delta/(z-y)\). No numerical division by \(A\), \(B_y\) or a model-row pivot is needed to evaluate the projected polynomials.
+
+Let \(P=X+B_{J(XK)}\), \(B_R\) the normalized terminal correction for literal \(R=R_T\), and \(U_X,U_R^*\) the old quotients divided by \(\gamma\). Multiply the actual early rows \(r_X,r_R\) by \(B_y\); call them \((L_X^h,H_X^h)\) and \((L_R^h,H_R^h)\). For a quadratic \(F\) equal to \(P\) or \(B_R\), and the corresponding affine quotient \(U\), they have
+\[
+ L^h=B_y F_1+(yB_y+Z)F_2,\qquad
+ H^h=B_y(\iota y+U_0)+Z U_1+[Z-(y+2)B_y]F(y),
+\]
+where \(\iota=1\) for \(X\) and zero for \(R\). The actual first-two equations imply both
+\[
+ X_c=L_X^h N+H_X^h W=0,\qquad
+ G_c=L_X^h H_R^h-L_R^h H_X^h=0 .
+\]
+The latter is necessary because the physical response pair is nonzero. The calibrated \(X_c\) has bidegree at most \((6,3)\). For \(G_c\) the possibly higher-degree wedge collapses:
+\[
+ L_X^h B_R(y)-L_R^h P(y)
+ =L_X^h B_{R0}-L_R^h P_0-yZ(P_1B_{R2}-B_{R1}P_2).
+\]
+The cancellation uses \(y^2B_y-y(yB_y+Z)=-yZ\). Hence \(G_c\) has bidegree at most \((4,4)\), including the quadratic \(T\)-dependence of the literal normalized \(R_T\).
+
+### Two padded projections and an exact nonidentity witness
+
+Use the genuine saturated endpoint row with \(Q_\tau=Q/(X-\tau)\),
+\[
+ n_\tau=C(y)K[y,\tau]-\gamma Q_\tau(y),\quad
+ F^\tau=Xb_0-c+\tau B,\quad
+ E_\tau=\Delta_T\{n_\tau QF^\tau+K(\tau)C(y)Q_\tau[F^\tau+(y-X) B]\}.
+\]
+To recover this row from the preceding actual endpoint law, put \(P_2=(X-y)(X-z)\), \(G=\Delta_T(Q_\tau P_2)\) and \(M=\Delta_T(Q_\tau B)\), where \(\Delta_T(F)=\mathcal M((X-T)(J-I)F)\). The paid law is \(K(\tau)G+rJ_\tau=0\) with \(r=f(y)/(C(y)B_y)\) and \(J_\tau=B(\tau)G-P_2(\tau)M\). The scalar relation \(c=b_0(y+z)+\ell yz\) gives
+\[
+ (X-\tau)F^\tau=B(\tau)P_2-P_2(\tau)B,\qquad
+ F^\tau+(y-X)B=-\ell P_2+(\tau-z)B .
+\]
+Thus the two marks in \(E_\tau\) are \(J_\tau\) and \((J_\tau-B_yG)/(y-\tau)\). Multiplying the paid law by \(C(y)B_y\) and using \(f(y)+K(\tau)C(y)=-(y-\tau)n_\tau\) gives \(-(y-\tau)E_\tau=0\). The actual first clock is not \(\tau\), so this is a true cancellation. The equation has bidegree at most \((2,2)\) and uses no second first-row calibration.
+
+The two necessary \(T\)-projections are \(P(y)=\operatorname{Res}_{2,3;T}(E_\tau,X_c)\) and \(S(y)=\operatorname{Res}_{2,4;T}(E_\tau,G_c)\). Their \(y\)-degree caps are 18 and 16 respectively. At a physical frame both vanish at its actual first \(y\); hence the padded \(\Xi_\tau(a)=\operatorname{Res}_{18,16;y}(P,S)\) vanishes. This implication holds even if a specialized leading coefficient is zero or a specialized polynomial in either resultant is identically zero, since finite common evaluation still gives a Sylvester null vector. No factors of any resultant are divided.
+
+All these expressions have coefficients rational in \(a\), with the exact sealed moments and terminal model basis fixed, and only the already guarded old interpolation/scale denominators. The replay uses the **same actual sealed head**, not a rational surrogate, at the legitimate nonidentity probe \(a=0\) (a probe is not an assertion of a physical frame). For each literal \(\tau=1,a,b\), it evaluates the two inner resultants at enough exact rational first-clock samples, and interpolates their certified degree caps 18 and 16. Their leading coefficients separate. The outer padded \((18,16)\) determinant strictly separates in all three cases. Thus each rational \(\Xi_\tau(a)\) is not identically zero. Its nonzero numerator has finitely many real roots; the union of the three literal roles still has finitely many possible old parameters.
+
+### The y-projection cannot become vertical
+
+Let \(\mathscr S_\tau(a,y)\) be the padded \((2,4)\) terminal resultant of the endpoint and model-determinant rows \(E_\tau,G_c\). We check that this polynomial in \(y\) is nonzero on **each** regular old fibre, not just at an old-parameter sample. The only candidates for an identically-zero polynomial must make its \(y^{16}\) coefficient zero. By padded determinant homogeneity this coefficient is the terminal resultant of the \(y^2\) coefficient of \(E_\tau\) and the \(y^4\) coefficient of \(G_c\), retaining all degree-drop fibres. The following polynomial normalizations of those rows differ from the raw ones only by physically nonzero old scalars.
+
+Use the same affine normalized data as in the balanced chapter: \(K_n=2D_o K,\ C_n=3S_2D_o C,\ f_n=(J-I)K_n,\ e=E_b,\ H_0=(a-3)(a-2)^2(a-1)^3\), and \(\beta_\tau=D_o,D_o S_2,S_2\) for \(\tau=1,a,b\). The normalized \(E_2=[y^2]E_\tau^n\) is
+\[
+ n_2\left[(b_0+\tau\ell)\Delta_T(XQ)+(\tau b_0-c)\Delta_T(Q)\right]
+ + k_\tau^n[C_n]_1\left[\ell\Delta_T(Q)+(b_0+\tau\ell)\Delta_T(Q_\tau)\right],
+\]
+where \(k_\tau^n=K_n(\tau)/\beta_\tau\) and \(n_2=-3S_2 D_o[f_n]_3/\beta_\tau\). This follows by taking the first coefficient of \(C_n\) and the second coefficient of the normalized \(n_\tau\) in the saturated endpoint equation. The exact free-moment check gives degree at most two in \(T\) and old caps \(9,7,10\).
+
+Write \(P^n=4e p_X\) and \((\widetilde B_R,\widetilde U_R)=(2H_0e/D_o)(B_R,U_R/\gamma)\), the same normalization independently checked in the balanced proof. Write \(P_j^n,\widetilde B_j\) for their \(X^j\) coefficients. In the two direct rows already multiplied by \(B_y\), now with the indicated row scalings, the \(y^4\) coefficient of the determinant is
+\[
+ -\ell e\,D_4,\quad
+ D_4=\frac{
+   \ell(P_2^n\widetilde B_0-\widetilde B_2 P_0^n+4e\widetilde B_2)
+   +b_0(P_1^n\widetilde B_2-\widetilde B_1P_2^n)}{e}.
+\]
+Indeed the leading \(y\) term of \(B_y\) is \(\ell y\), that of \(Z\) is \(-b_0y\), and \([y^2](yB_y+Z)=\ell\). The preceding wedge cancellation leaves the displayed \(y^4\) term of its \(\nu^h\) multiple, plus the \(4e\,yB_y\) term in the actual \(X\) row. The free quartic model basis verifies exact division by \(e\) before specialization: this is the same old-\(b\) rank-one pole as the balanced determinant. It gives \(D_4\) of degree at most three in \(T\) and at most eight in \(a\), with the two \(q\)-dependent factors linear in \(T\).
+
+Thus if \(\mathscr S_\tau(a,\cdot)\) is identically zero, one of
+\[
+ \operatorname{Res}_{2,1;T}(E_2,\ell),\qquad
+ \operatorname{Res}_{2,3;T}(E_2,D_4)
+\]
+is zero, by padded multiplicativity. No terminal \(\ell\) zero or leading-degree drop is discarded. The exact degrees by old penultimate are \(13,11,14\) and \(43,37,46\), respectively, and the replay covers **all** real roots without finite deflation. The real-box counts are \(7,3,6\) and \(15,9,20\). At each of these sixty boxes, a direct evaluation of the same polynomial \(\mathscr S_\tau(a,y_0)\) at one of \(y_0=0,1,-1,2\) separates by \(>2^{-22}\). Such \(y_0\) are merely rational probes of a polynomial identity: no physical assumption about these trial clocks is made. All scale denominators in these evaluations separate. This contradiction proves \(\mathscr S_\tau(a,\cdot)\) nonzero in every regular old fibre. It has degree at most sixteen, so there are at most sixteen possible first clocks for each physical \(a,\tau\).
+
+### At most two terminals on a fixed first-clock fibre
+
+Let \(Q_\tau=Q/(X-\tau)\), \(A_j=\Delta_T(X^jQ_\tau)\) (\(j=0,1,2\)), \(b_0=q_2-Tq_1,\ \ell=Tq_0-q_1,\ c=q_3-Tq_2\). The published endpoint-coefficient proof already uses the three quadratic minors
+\[
+ M=\ell A_1+b_0 A_0,\qquad V=\ell A_2+c A_0,\qquad W=b_0 A_2-c A_1.
+\]
+Write \(B=b_0+\ell X,\ F^\tau=Xb_0-c+\tau B\), and \(n=C(y)K[y,\tau]-\gamma Q_\tau(y)\). The same saturated endpoint polynomial, without any specialization in \(T\), is exactly
+\[
+ E_\tau=n W+(\tau n-K(\tau)C(y))V+
+   [(\tau+y)K(\tau)C(y)-\tau^2 n]M .
+\]
+Indeed the three corresponding marks are
+\(\Delta_T(QF^\tau)=W+\tau V-\tau^2 M\),
+\(\Delta_T(Q_\tau(F^\tau-XB))=-V+\tau M\), and
+\(\Delta_T(Q_\tau B)=M\); expand \(Q=(X-\tau)Q_\tau\). This is an identity of the actual paid endpoint equation, not a new endpoint condition.
+
+If \(E_\tau(a,y,\cdot)\equiv0\), its displayed coefficient vector in the order \(M,V,W\) is a nonzero right kernel vector because \(K(\tau)C(y)\ne0\). Hence the determinant of the matrix with the \(T\)-coefficient vectors of \(M,V,W\) as columns vanishes. Its old degree is at most \(12,9,9\) by role, using the established caps \(4,3,3\) on each minor. The replay has separated leading coefficients in all roles and a full \(6,5,5\) real old-root cover.
+
+At every such box, one cross product of two \(T\)-coefficient rows separates from zero, so at any actual determinant-zero parameter the relation kernel has dimension one and is generated by that cross vector \((m,v,w)\). Form \(d=\tau w-v\) and \(Y=m+\tau v\). Any physical relation would have \(d\ne0\), \(Y=dy\), and \(d n(y)=K(\tau)C(y)w\), directly by comparison with the displayed coefficients. The cut is evaluated homogeneously:
+\[
+ (C_0d+C_1Y)[(K_1+\tau K_2)d+K_2Y]
+ -\gamma\prod_{i\ne\tau,\ i\text{ old}}(Y-i d)
+ -K(\tau)w(C_0d+C_1Y)=0 .
+\]
+In particular no computed kernel pivot \(d\) is inverted. All sixteen old boxes fail this actual calibration by more than \(2^{-21}\); there is no removal of a finite factor or an identification of near old labels. Thus at each physical \((a,y)\) the true terminal equation is a nonzero polynomial of degree at most two, including degree drops.
+
+### Scope of the finite conclusion and replay
+
+For each of the three literal old penultimate roles, the first proof confines the old parameter to a finite real set. The second proof applies even on a special old-parameter fibre of that first resultant, and the last proof applies even on a special first-clock fibre. Therefore there are at most \(16\cdot2=32\) ordered triples \((y,T,z)\) per admissible \(a,\tau\), since the scalar graph gives the unique real second \(z\). If recording the full live clock chronology, there are at most two orders of the other two old labels between \(z\) and \(\tau\), hence at most 64 such orders per \(a,\tau\). The statements concern abscissae only; taps, weights beyond their necessary normalization, existence, and global stage-count changes are not claimed. In particular we do not tabulate the roots of the outer old eliminant.
+
+Run `sdirk16-affine-linked-fresh-finite-clocks.py` beside the tracked sealed provider `sdirk16-affine-linked-terminal-one-old-a-exclusion.py`. One replay verifies the genuine \(a=0\) probe, the sixteen terminal-coefficient kernel cuts, and the sixty first-clock cover vetoes with one shared head. This is a mathematical and exact-arithmetic certificate, not a Lean theorem.

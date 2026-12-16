@@ -17,8 +17,8 @@ open scoped Matrix
 constructed, including its two actual donors for the following
 depth increase. All its labels avoid the whole nested future pin
 set from the moment they are born. -/
-theorem exists_paidMarked199_on_box {K : Type*} [Field K]
-    (P : ℕ) (scope : 199≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
+theorem exists_paidMarked199_on_box_three {K : Type*} [Field K]
+    (P : ℕ) (scope : 199≤P) (box : Finset K) (wide : 3*P<box.card) (paid : (P.factorial : K) ≠ 0) :
     ∃ (A : Matrix (Fin 10001) (Fin 10001) K) (b : Fin 10001 → K)
       (y : Fin 99 → K) (C : StageCohort A y 101),
       A.IsLowerTriangular ∧ (∀ i, A i i=1) ∧ HasOrder 199 A b ∧
@@ -110,6 +110,18 @@ theorem exists_paidMarked199_on_box {K : Type*} [Field K]
   refine ⟨A,b,y,C,l,d,h,xin.comp highLoc.injective,?_,nextGate,loc⟩
   intro i j eq
   exact (hx (highLoc i)).2 (Finset.mem_image.mpr ⟨j,Finset.mem_univ _,eq.symm⟩)
+
+/-- The previous box interface keeps its original size guard. -/
+theorem exists_paidMarked199_on_box {K : Type*} [Field K]
+    (P : ℕ) (scope : 199≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
+    ∃ (A : Matrix (Fin 10001) (Fin 10001) K) (b : Fin 10001 → K)
+      (y : Fin 99 → K) (C : StageCohort A y 101),
+      A.IsLowerTriangular ∧ (∀ i, A i i=1) ∧ HasOrder 199 A b ∧
+      Function.Injective y ∧
+      (∀ (i : Fin 99) (j : Fin (P/2)), y i ≠ reflectedSite 1 j) ∧
+      MvPolynomial.eval y (sampleGramGate ({0,1} : Finset (Fin 99)) 98) ≠ 0 ∧
+      ∀ i, C.stage i = protectedChronologicalEquiv 9801 101 99 (Sum.inr (Sum.inl (i.natAdd 2))) :=
+  exists_paidMarked199_on_box_three P scope box (by omega) paid
 
 /-- The original finite-field first birth is the full-field-box specialization. -/
 theorem exists_paidMarked199_on_field {K : Type*} [Field K] [Fintype K]

@@ -81,13 +81,13 @@ caller may take the whole finite field or a finite subset of
 an infinite field. The last inequality uses the formal
 inverse-index moment and yields the next bush only when that
 denominator is paid. -/
-theorem exists_paid_pinned_quadrature_with_gates_on_box {τ : Type*} [Fintype τ]
+theorem exists_paid_pinned_quadrature_with_gates_tight_on_box {τ : Type*} [Fintype τ]
     (u : κ → K) (distinct : Function.Injective u)
     (size : Fintype.card κ < Fintype.card σ)
     (paid : ((Fintype.card (κ ⊕ σ)).factorial : K) ≠ 0)
     (extra : τ → MvPolynomial σ K) (extraLive : ∀ i, extra i ≠ 0)
     (budget : ℕ) (charge : ∀ i, (∑ j : τ, (extra j).degreeOf i) ≤ budget)
-    (box : Finset K) (wide : 3*Fintype.card (κ ⊕ σ)+1+budget < box.card) :
+    (box : Finset K) (wide : 3*Fintype.card (κ ⊕ σ)+budget < box.card) :
     ∃ (x : σ → K) (w : κ ⊕ σ → K), (∀ i, x i ∈ box) ∧
       (∀ j, MvPolynomial.eval x (extra j) ≠ 0) ∧
       Function.Injective (Sum.elim u x) ∧ (∀ i, w i ≠ 0) ∧
@@ -101,14 +101,18 @@ theorem exists_paid_pinned_quadrature_with_gates_on_box {τ : Type*} [Fintype τ
   let forbidden : Finset (σ × K) := Finset.univ.product pins
   let Q : Option (κ ⊕ σ) → MvPolynomial σ K := paidPinnedGate u
   let G : Option (κ ⊕ σ) ⊕ τ → MvPolynomial σ K := Sum.elim Q extra
-  have pBound (i : σ) : (pairs.filter fun p => i=p.1 ∨ i=p.2).card ≤ 2*Fintype.card σ := by
-    let L := ({i} : Finset σ).product (Finset.univ : Finset σ)
-    let R := (Finset.univ : Finset σ).product ({i} : Finset σ)
+  have pBound (i : σ) :
+      (pairs.filter fun p => i=p.1 ∨ i=p.2).card ≤ 2*(Fintype.card σ-1) := by
+    let L := ({i} : Finset σ).product (Finset.univ.erase i)
+    let R := (Finset.univ.erase i).product ({i} : Finset σ)
     have part : pairs.filter (fun p => i=p.1 ∨ i=p.2) ⊆ L ∪ R := by
       intro p hp
+      have ne : p.1≠p.2 := (Finset.mem_filter.mp (Finset.mem_filter.mp hp).1).2
       rcases (Finset.mem_filter.mp hp).2 with e | e
-      · exact Finset.mem_union_left _ (by simp [L,e])
-      · exact Finset.mem_union_right _ (by simp [R,e])
+      · exact Finset.mem_union_left _ (Finset.mem_product.mpr
+          ⟨Finset.mem_singleton.mpr e.symm,Finset.mem_erase.mpr ⟨ne.symm.trans_eq e.symm,Finset.mem_univ _⟩⟩)
+      · exact Finset.mem_union_right _ (Finset.mem_product.mpr
+          ⟨Finset.mem_erase.mpr ⟨ne.trans_eq e.symm,Finset.mem_univ _⟩,Finset.mem_singleton.mpr e.symm⟩)
     calc
       _ ≤ (L ∪ R).card := Finset.card_le_card part
       _ ≤ L.card + R.card := Finset.card_union_le _ _
@@ -191,7 +195,43 @@ theorem exists_paid_pinned_quadrature_with_gates_on_box {τ : Type*} [Fintype τ
     have defect := nodal_next_monomial_ne I s c nonempty inj.injOn hull
     simpa only [quadRead, I, inverseIndexMass_X_pow, s, Finset.card_univ] using defect
 
+/-- The original scalar budget is a specialization of the exact
+ordered-pair count (which excludes diagonal pairs). -/
+theorem exists_paid_pinned_quadrature_with_gates_on_box {τ : Type*} [Fintype τ]
+    (u : κ → K) (distinct : Function.Injective u)
+    (size : Fintype.card κ < Fintype.card σ)
+    (paid : ((Fintype.card (κ ⊕ σ)).factorial : K) ≠ 0)
+    (extra : τ → MvPolynomial σ K) (extraLive : ∀ i, extra i ≠ 0)
+    (budget : ℕ) (charge : ∀ i, (∑ j : τ, (extra j).degreeOf i) ≤ budget)
+    (box : Finset K) (wide : 3*Fintype.card (κ ⊕ σ)+1+budget < box.card) :
+    ∃ (x : σ → K) (w : κ ⊕ σ → K), (∀ i, x i ∈ box) ∧
+      (∀ j, MvPolynomial.eval x (extra j) ≠ 0) ∧
+      Function.Injective (Sum.elim u x) ∧ (∀ i, w i ≠ 0) ∧
+      (∀ j < Fintype.card (κ ⊕ σ),
+        (∑ i : κ ⊕ σ, w i * (Sum.elim u x i)^j) = 1 / ((j+1 : ℕ) : K)) ∧
+      (∑ i : κ ⊕ σ, w i * (Sum.elim u x i)^(Fintype.card (κ ⊕ σ))) ≠
+        1 / (((Fintype.card (κ ⊕ σ))+1 : ℕ) : K) :=
+  exists_paid_pinned_quadrature_with_gates_tight_on_box u distinct size paid extra extraLive
+    budget charge box (by omega)
+
 /-- No extra gates are required for the standalone scalar rule. -/
+theorem exists_paid_pinned_quadrature_tight_on_box (u : κ → K) (distinct : Function.Injective u)
+    (size : Fintype.card κ < Fintype.card σ)
+    (paid : ((Fintype.card (κ ⊕ σ)).factorial : K) ≠ 0)
+    (box : Finset K) (wide : 3*Fintype.card (κ ⊕ σ) < box.card) :
+    ∃ (x : σ → K) (w : κ ⊕ σ → K), (∀ i, x i ∈ box) ∧
+      Function.Injective (Sum.elim u x) ∧ (∀ i, w i ≠ 0) ∧
+      (∀ j < Fintype.card (κ ⊕ σ),
+        (∑ i : κ ⊕ σ, w i * (Sum.elim u x i)^j) = 1 / ((j+1 : ℕ) : K)) ∧
+      (∑ i : κ ⊕ σ, w i * (Sum.elim u x i)^(Fintype.card (κ ⊕ σ))) ≠
+        1 / (((Fintype.card (κ ⊕ σ))+1 : ℕ) : K) := by
+  obtain ⟨x,w,hx,_,inj,hw,quad,witness⟩ :=
+    exists_paid_pinned_quadrature_with_gates_tight_on_box u distinct size paid
+      (fun j : Empty => j.elim) (fun j => j.elim) 0 (fun _ => by simp)
+      box (by simpa only [add_zero] using wide)
+  exact ⟨x,w,hx,inj,hw,quad,witness⟩
+
+/-- The original standalone scalar rule keeps its previous box guard. -/
 theorem exists_paid_pinned_quadrature_on_box (u : κ → K) (distinct : Function.Injective u)
     (size : Fintype.card κ < Fintype.card σ)
     (paid : ((Fintype.card (κ ⊕ σ)).factorial : K) ≠ 0)
@@ -201,11 +241,7 @@ theorem exists_paid_pinned_quadrature_on_box (u : κ → K) (distinct : Function
       (∀ j < Fintype.card (κ ⊕ σ),
         (∑ i : κ ⊕ σ, w i * (Sum.elim u x i)^j) = 1 / ((j+1 : ℕ) : K)) ∧
       (∑ i : κ ⊕ σ, w i * (Sum.elim u x i)^(Fintype.card (κ ⊕ σ))) ≠
-        1 / (((Fintype.card (κ ⊕ σ))+1 : ℕ) : K) := by
-  obtain ⟨x,w,hx,_,inj,hw,quad,witness⟩ :=
-    exists_paid_pinned_quadrature_with_gates_on_box u distinct size paid
-      (fun j : Empty => j.elim) (fun j => j.elim) 0 (fun _ => by simp)
-      box (by simpa only [add_zero] using wide)
-  exact ⟨x,w,hx,inj,hw,quad,witness⟩
+        1 / (((Fintype.card (κ ⊕ σ))+1 : ℕ) : K) :=
+  exists_paid_pinned_quadrature_tight_on_box u distinct size paid box (by omega)
 
 end RKResearch.Certified.PaidPinnedClockQuadrature

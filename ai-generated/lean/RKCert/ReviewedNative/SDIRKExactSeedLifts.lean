@@ -60,14 +60,14 @@ theorem not_hasOrder_succ_of_paidMomentDefect {ι K : Type*} [Fintype ι] [Field
 using a paid old Hilbert seed and the chosen-clock quadrature on a box.
 The p! guard suffices. The same statement supplies a donor-free odd
 bootstrap step and an even terminal lift from the preceding odd order. -/
-theorem exists_paidExactReflectedFromHilbert_on_box
+theorem exists_paidExactReflectedFromHilbert_tight_on_box
     {K : Type*} [Field K] {old p q a f : ℕ}
     {A : Matrix (Fin old) (Fin old) K} {b : Fin old → K}
     (hold : HasOrder (2*q+1) A b) (enough : p-2 ≤ 2*q+1) (within : 2*q+1 ≤ p)
     (width : q+a < p) (split : p ≤ 2*(q+1)+2) (range : p ≤ (q+1)+a+1)
     (size : f+a = p) (more : a<f) (paid : (p.factorial : K) ≠ 0)
     (γ : K) (diagPaid : γ ≠ 0) (oldLower : A.IsLowerTriangular) (oldDiag : ∀ i, A i i = γ)
-    (box : Finset K) (wide : 3*p+1 < box.card) :
+    (box : Finset K) (wide : 3*p < box.card) :
     ∃ (A' : Matrix (Fin (old+p)) (Fin (old+p)) K) (b' : Fin (old+p) → K),
       A'.IsLowerTriangular ∧ (∀ i, A' i i = γ) ∧ HasOrder p A' b' ∧ ¬HasOrder (p+1) A' b' := by
   have paidOld : ((2*q+1).factorial : K) ≠ 0 := by
@@ -84,9 +84,9 @@ theorem exists_paidExactReflectedFromHilbert_on_box
   have slots : Fintype.card (Fin a ⊕ Fin f) = p := by simp [Nat.add_comm a f,size]
   have finMore : Fintype.card (Fin a) < Fintype.card (Fin f) := by simpa using more
   have finPaid : ((Fintype.card (Fin a ⊕ Fin f)).factorial : K) ≠ 0 := by simpa only [slots] using paid
-  have finWide : 3*Fintype.card (Fin a ⊕ Fin f)+1 < box.card := by simpa only [slots] using wide
+  have finWide : 3*Fintype.card (Fin a ⊕ Fin f) < box.card := by simpa only [slots] using wide
   obtain ⟨x,w₀,_,_,w0,quad0,bad0⟩ :=
-    exists_paid_pinned_quadrature_on_box pin distinct finMore finPaid box finWide
+    exists_paid_pinned_quadrature_tight_on_box pin distinct finMore finPaid box finWide
   let c : Fin f ⊕ Fin a → K := Sum.elim x pin
   let w : Fin f ⊕ Fin a → K := w₀ ∘ Sum.swap
   have exchange (j : ℕ) : TwoOrderMomentTail.read w c j 1 =
@@ -132,6 +132,20 @@ theorem exists_paidExactReflectedFromHilbert_on_box
   rw [← size] at out ⊢
   exact out
 
+/-- The previous box interface keeps its original size guard. -/
+theorem exists_paidExactReflectedFromHilbert_on_box
+    {K : Type*} [Field K] {old p q a f : ℕ}
+    {A : Matrix (Fin old) (Fin old) K} {b : Fin old → K}
+    (hold : HasOrder (2*q+1) A b) (enough : p-2 ≤ 2*q+1) (within : 2*q+1 ≤ p)
+    (width : q+a < p) (split : p ≤ 2*(q+1)+2) (range : p ≤ (q+1)+a+1)
+    (size : f+a = p) (more : a<f) (paid : (p.factorial : K) ≠ 0)
+    (γ : K) (diagPaid : γ ≠ 0) (oldLower : A.IsLowerTriangular) (oldDiag : ∀ i, A i i = γ)
+    (box : Finset K) (wide : 3*p+1 < box.card) :
+    ∃ (A' : Matrix (Fin (old+p)) (Fin (old+p)) K) (b' : Fin (old+p) → K),
+      A'.IsLowerTriangular ∧ (∀ i, A' i i = γ) ∧ HasOrder p A' b' ∧ ¬HasOrder (p+1) A' b' :=
+  exists_paidExactReflectedFromHilbert_tight_on_box hold enough within width split range size more paid
+    γ diagPaid oldLower oldDiag box (by omega)
+
 /-- A one-row exact order-one common-diagonal-one seed, with no field
 size or extra denominator assumption. -/
 theorem exists_diagonalOneSeed {K : Type*} [Field K] :
@@ -164,8 +178,8 @@ theorem exists_diagonalOneSeed {K : Type*} [Field K] :
 /-- Donor-free odd bootstrap at the exact square width. The same field
 box can be reused on each lift since no earlier clock is prescribed.
 For example n=98 supplies actual exact order 197 at width 99². -/
-theorem exists_paidDiagonalOneOddBootstrap_on_box {K : Type*} [Field K]
-    (n : ℕ) (box : Finset K) (wide : 3*(2*n+1)+1 < box.card)
+theorem exists_paidDiagonalOneOddBootstrap_tight_on_box {K : Type*} [Field K]
+    (n : ℕ) (box : Finset K) (wide : 3*(2*n+1) < box.card)
     (paid : ((2*n+1).factorial : K) ≠ 0) :
     ∃ (A : Matrix (Fin ((n+1)^2)) (Fin ((n+1)^2)) K) (b : Fin ((n+1)^2) → K),
       A.IsLowerTriangular ∧ (∀ i, A i i = 1) ∧ HasOrder (2*n+1) A b ∧ ¬HasOrder (2*n+2) A b := by
@@ -178,7 +192,7 @@ theorem exists_paidDiagonalOneOddBootstrap_on_box {K : Type*} [Field K]
       apply paid
       rw [hj,Nat.cast_mul,dead,zero_mul]
     obtain ⟨A,b,lower,diag,hold,_⟩ := ih (by omega) paidOld
-    have lift := exists_paidExactReflectedFromHilbert_on_box
+    have lift := exists_paidExactReflectedFromHilbert_tight_on_box
       (p:=2*(n+1)+1) (q:=n) (a:=n+1) (f:=n+2)
       hold (by omega) (by omega) (by omega) (by omega) (by omega)
       (by omega) (by omega) paid 1 one_ne_zero lower diag box wide
@@ -186,20 +200,38 @@ theorem exists_paidDiagonalOneOddBootstrap_on_box {K : Type*} [Field K]
     rw [count] at lift
     simpa only [Nat.add_assoc] using lift
 
+/-- The previous box interface keeps its original size guard. -/
+theorem exists_paidDiagonalOneOddBootstrap_on_box {K : Type*} [Field K]
+    (n : ℕ) (box : Finset K) (wide : 3*(2*n+1)+1 < box.card)
+    (paid : ((2*n+1).factorial : K) ≠ 0) :
+    ∃ (A : Matrix (Fin ((n+1)^2)) (Fin ((n+1)^2)) K) (b : Fin ((n+1)^2) → K),
+      A.IsLowerTriangular ∧ (∀ i, A i i = 1) ∧ HasOrder (2*n+1) A b ∧ ¬HasOrder (2*n+2) A b :=
+  exists_paidDiagonalOneOddBootstrap_tight_on_box n box (by omega) paid
+
 /-- An exact even terminal lift from the preceding odd order. It uses
 the same reflected constructor and paid old Hilbert decoder, rather
 than a second one-order Newton implementation. -/
+theorem exists_paidEvenTerminalOfOdd_tight_on_box {K : Type*} [Field K] {old n : ℕ}
+    {A : Matrix (Fin old) (Fin old) K} {b : Fin old → K}
+    (positive : 0<n) (hold : HasOrder (2*n-1) A b) (paid : ((2*n).factorial : K) ≠ 0)
+    (γ : K) (diagPaid : γ ≠ 0) (lower : A.IsLowerTriangular) (diag : ∀ i, A i i = γ)
+    (box : Finset K) (wide : 3*(2*n) < box.card) :
+    ∃ (A' : Matrix (Fin (old+2*n)) (Fin (old+2*n)) K) (b' : Fin (old+2*n) → K),
+      A'.IsLowerTriangular ∧ (∀ i, A' i i = γ) ∧ HasOrder (2*n) A' b' ∧ ¬HasOrder (2*n+1) A' b' := by
+  have oldOrder : HasOrder (2*(n-1)+1) A b := by
+    rwa [show 2*(n-1)+1=2*n-1 by omega]
+  exact exists_paidExactReflectedFromHilbert_tight_on_box (p:=2*n) (q:=n-1) (a:=n-1) (f:=n+1)
+    oldOrder (by omega) (by omega) (by omega) (by omega) (by omega)
+    (by omega) (by omega) paid γ diagPaid lower diag box wide
+
+/-- The previous box interface keeps its original size guard. -/
 theorem exists_paidEvenTerminalOfOdd_on_box {K : Type*} [Field K] {old n : ℕ}
     {A : Matrix (Fin old) (Fin old) K} {b : Fin old → K}
     (positive : 0<n) (hold : HasOrder (2*n-1) A b) (paid : ((2*n).factorial : K) ≠ 0)
     (γ : K) (diagPaid : γ ≠ 0) (lower : A.IsLowerTriangular) (diag : ∀ i, A i i = γ)
     (box : Finset K) (wide : 3*(2*n)+1 < box.card) :
     ∃ (A' : Matrix (Fin (old+2*n)) (Fin (old+2*n)) K) (b' : Fin (old+2*n) → K),
-      A'.IsLowerTriangular ∧ (∀ i, A' i i = γ) ∧ HasOrder (2*n) A' b' ∧ ¬HasOrder (2*n+1) A' b' := by
-  have oldOrder : HasOrder (2*(n-1)+1) A b := by
-    rwa [show 2*(n-1)+1=2*n-1 by omega]
-  exact exists_paidExactReflectedFromHilbert_on_box (p:=2*n) (q:=n-1) (a:=n-1) (f:=n+1)
-    oldOrder (by omega) (by omega) (by omega) (by omega) (by omega)
-    (by omega) (by omega) paid γ diagPaid lower diag box wide
+      A'.IsLowerTriangular ∧ (∀ i, A' i i = γ) ∧ HasOrder (2*n) A' b' ∧ ¬HasOrder (2*n+1) A' b' :=
+  exists_paidEvenTerminalOfOdd_tight_on_box positive hold paid γ diagPaid lower diag box (by omega)
 
 end RKResearch.Certified.SDIRKReusableCohorts

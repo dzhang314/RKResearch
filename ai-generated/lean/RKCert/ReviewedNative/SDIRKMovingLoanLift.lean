@@ -44,9 +44,9 @@ cohorts determine actual distinct copy clocks and a paid cardinality.
 The birth chooses its own fresh clocks and quadrature, validates its
 new banks, and uses the correct protected steady or jump fold. Every
 surviving old physical row has its original clock and coordinate. -/
-theorem MovingState.exists_paidMovingSucc_on_box {K : Type*} [Field K]
+theorem MovingState.exists_paidMovingSucc_on_box_three {K : Type*} [Field K]
     {P m old : ℕ} (S : MovingState K P m old)
-    (scope : 2*(m+1)+1≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
+    (scope : 2*(m+1)+1≤P) (box : Finset K) (wide : 3*P<box.card) (paid : (P.factorial : K) ≠ 0) :
     Nonempty (MovingAppend S (movingIncrement m)) := by
   classical
   let n := m+1
@@ -140,20 +140,30 @@ theorem MovingState.exists_paidMovingSucc_on_box {K : Type*} [Field K]
         (Finset.mem_image.mpr ⟨i.castLE pinCap,Finset.mem_univ _,rfl⟩)
     · exact Finset.mem_union_right pins
         (Finset.mem_image.mpr ⟨choose i,Finset.mem_univ _,rfl⟩)
+  have separates (i : Fin (prep+high)) (U : Finset (Fin (movingMarks n))) :
+      i∈pre → i∉U.image markPlace := by
+    intro inPrep inMarks
+    obtain ⟨j,_,atPrep⟩ := Finset.mem_image.mp inPrep
+    obtain ⟨q,_,atMark⟩ := Finset.mem_image.mp inMarks
+    have eq := congrArg Fin.val (atPrep.trans atMark.symm)
+    change j.val = prep+(take q).val at eq
+    have := j.isLt
+    omega
   have clockPay (i : Fin (prep+high)) :
       (∑ t : Option Bool, if i∈bank t then rank t+1 else 0)+Fintype.card (Fin (prep+high))+
         blocked.card < box.card := by
-    have mix : (∑ t : Option Bool, if i∈bank t then rank t+1 else 0)≤3*(n+1) := by
-      calc
-        _ ≤ ∑ _t : Option Bool, (n+1) := by
-          apply Finset.sum_le_sum
-          intro t _
-          split
-          · rcases t with _ | (_|_) <;> simp [rank] <;> omega
-          · omega
-        _ = 3*(n+1) := by simp
+    have mix : (∑ t : Option Bool, if i∈bank t then rank t+1 else 0)≤2*n := by
+      rw [Fintype.sum_option,Fintype.sum_bool]
+      by_cases inPrep : i∈pre
+      · have noBase := separates i base inPrep
+        have noDeep := separates i deep inPrep
+        simp [bank,rank,inPrep,noBase,noDeep]
+        omega
+      · simp [bank,rank,inPrep]
+        split <;> split <;> omega
     simp only [Fintype.card_fin]
-    have : 2*n+1≤P := scope
+    have scope' : 2*n+1≤P := scope
+    have smallLive : 6*L+1≤n := by omega
     omega
   have weightPay : (2*n+1)+2 < box.card := by
     have : 2*n+1≤P := scope
@@ -266,6 +276,13 @@ theorem MovingState.exists_paidMovingSucc_on_box {K : Type*} [Field K]
   exact ⟨S.protectedAppend b lower diag ord keep born take highPlace loc
     (xinj.comp markPlace.injective) freshOld freshPins receipts⟩
 
+/-- The previous box interface keeps its original size guard. -/
+theorem MovingState.exists_paidMovingSucc_on_box {K : Type*} [Field K]
+    {P m old : ℕ} (S : MovingState K P m old)
+    (scope : 2*(m+1)+1≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
+    Nonempty (MovingAppend S (movingIncrement m)) :=
+  S.exists_paidMovingSucc_on_box_three scope box (by omega) paid
+
 /-- Width after the initial marked birth and j further actual moving
 steps, including every reflected pivot and every retained fresh row. -/
 def movingWidth : ℕ → ℕ
@@ -275,15 +292,21 @@ def movingWidth : ℕ → ℕ
 /-- Induct over the actual paid moving-depth construction. The scalar
 gates, old pure cohorts and loan choices are obtained in each step
 rather than assumed as part of the input. -/
-theorem exists_paidMovingState_on_box {K : Type*} [Field K] (P j : ℕ)
-    (scope : 2*(99+j)+1≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
+theorem exists_paidMovingState_on_box_three {K : Type*} [Field K] (P j : ℕ)
+    (scope : 2*(99+j)+1≤P) (box : Finset K) (wide : 3*P<box.card) (paid : (P.factorial : K) ≠ 0) :
     Nonempty (MovingState K P (99+j) (movingWidth j)) := by
   induction j with
-  | zero => exact exists_paidMovingState99_on_box P scope box wide paid
+  | zero => exact exists_paidMovingState99_on_box_three P scope box wide paid
   | succ j ih =>
     obtain ⟨S⟩ := ih (by omega)
-    obtain ⟨next⟩ := S.exists_paidMovingSucc_on_box scope box wide paid
+    obtain ⟨next⟩ := S.exists_paidMovingSucc_on_box_three scope box wide paid
     exact ⟨next.after⟩
+
+/-- The previous box interface keeps its original size guard. -/
+theorem exists_paidMovingState_on_box {K : Type*} [Field K] (P j : ℕ)
+    (scope : 2*(99+j)+1≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
+    Nonempty (MovingState K P (99+j) (movingWidth j)) :=
+  exists_paidMovingState_on_box_three P j scope box (by omega) paid
 
 /-- The original finite-field lift takes the whole field for its search box. -/
 theorem MovingState.exists_paidMovingSucc {K : Type*} [Field K] [Fintype K]

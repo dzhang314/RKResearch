@@ -1,0 +1,31 @@
+module
+
+import RKCert.ReviewedNative.SDIRKMovingInfinite
+
+open RKResearch.Certified.PaidPinnedClockQuadrature
+  RKResearch.Certified.SDIRKReusableCohorts
+
+#check @exists_paid_pinned_quadrature_with_gates_tight_on_box
+#check @exists_paid_pinned_quadrature_tight_on_box
+#check @exists_paidExactReflectedFromHilbert_tight_on_box
+#check @exists_paidDiagonalOneOddBootstrap_tight_on_box
+#check @exists_paidEvenTerminalOfOdd_tight_on_box
+#check @exists_paidMarked199_on_box_three
+#check @exists_paidMovingState99_on_box_three
+#check @MovingState.exists_paidMovingSucc_on_box_three
+#check @exists_paidMovingState_on_box_three
+#check @exists_paidExactMoving_on_box_three
+#check @exists_paidExactMoving_bounded_on_box_three
+#check @exists_paidExactMoving_bounded_on_field_three
+#print axioms exists_paid_pinned_quadrature_with_gates_tight_on_box
+#print axioms exists_paid_pinned_quadrature_tight_on_box
+#print axioms exists_paidExactReflectedFromHilbert_tight_on_box
+#print axioms exists_paidDiagonalOneOddBootstrap_tight_on_box
+#print axioms exists_paidEvenTerminalOfOdd_tight_on_box
+#print axioms exists_paidMarked199_on_box_three
+#print axioms exists_paidMovingState99_on_box_three
+#print axioms MovingState.exists_paidMovingSucc_on_box_three
+#print axioms exists_paidMovingState_on_box_three
+#print axioms exists_paidExactMoving_on_box_three
+#print axioms exists_paidExactMoving_bounded_on_box_three
+#print axioms exists_paidExactMoving_bounded_on_field_three

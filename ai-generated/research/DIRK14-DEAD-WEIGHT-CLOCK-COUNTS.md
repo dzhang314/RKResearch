@@ -1503,3 +1503,418 @@ specialized drop in degrees. This contradicts the
 certificate for its branch \(s\).
 
 Thus the dead-unit contact at \(r\) is impossible. Combined with §9, this proves that any tableau in the eleven-dead, at-most-three-label case has at least seven zero diagonals. It excludes neither seven or more zero diagonals nor the unrestricted width-twenty case.
+
+## 11. Ten dead weights at no more than two nonzero clocks
+
+Real ordinary DIRK14,
+width twenty. Assume exactly ten zero weights, at at most two
+nonzero numerical clock labels with clock zero also allowed.
+Then the literal origin is dead. The nonzero dead clocks are
+exactly two, and the grade-seven dead-supported space contains
+a nonpure Legendre direction. The following classifies the
+resulting live-clock budget; it is not an exclusion of the
+dead-origin case.
+
+The audited inputs are
+§§1–3, and the
+terminal axis model in DIRK-EVEN-TIGHT-BORDERS.md. Write \(Z\)
+for the full dead-axis space, \(B=\operatorname{diag}(b)\),
+\(h=\dim(F_6^+\cap Z)\), \(q=\operatorname{rank}(F_6^-|_Z)\).
+For the given mask \(h\le4\) and \(z\le h+q+2\), \(q\le h\).
+With \(z=10\) equality gives \(h=q=4\) and the image \(BF_6^+\)
+equals the full restriction kernel of \(F_7^-\) on \(Z\),
+of dimension one. Indeed the latter dimension is
+\(7-(z-h)=1\). The advance of \(BF_6^+\) by \(C\) lies in
+that same kernel, since \(BF_6^+\subset F_6^-\) and the
+dead-mask entries stay zero. Thus \(BF_6^+\) is a genuine
+clock-eigenline, not merely a rank-one trace; its sole clock
+\(\nu\) is also the actual live support clock of \(F_6^+\)
+because multiplication by the nonzero individual weights
+is invertible on the live coordinates. The sixth support
+test forces the two dead nonzero labels to occur and
+\(\nu\) to be a third nonzero label disjoint from them.
+Use \(v_\nu\) for a nonzero forward live sixth profile
+spanning that line on live sites. Its read at row twenty
+vanishes by the literal terminal and the order-six stage
+property.
+
+### Origin test and the exact Legendre escape
+
+The seam \(E_7^+=(F_6^-)^\perp\) gives
+\(\dim(E_7^+\cap Z)=z-q=6\).
+The scalar model of any \(u\) in this intersection is
+orthogonal to \(\mathcal P_6\) by the paid pairs with
+weighted scalar powers. Thus its model is a multiple of
+the shifted Legendre polynomial \(L_7\), normalized by
+\(L_7(1)=1\) and \(L_7(0)=-1\).
+If the origin is live, every such vector has zero read
+there, forcing its model zero. Then
+\(\dim(F_7^+\cap Z)=6\), and the live image of \(F_7^+\),
+of dimension one, must **equal** the live sixth image
+\(\mathbb R v_\nu\) because \(F_6^+\subset F_7^+\).
+In particular it has exactly the same single live support
+clock \(\nu\), not an arbitrary one-dimensional image.
+The entire \(F_7^+\) would then be supported on zero and
+the three nonzero labels (the two dead nonzero labels and
+\(\nu\)); the audited seventh support test excludes this.
+Hence the literal origin is dead. If the model line in
+\(E_7^+\cap Z\) vanished there as well, the same argument
+would apply. In the remaining case the image of the
+model map is exactly \(\mathbb R L_7\),
+\(\dim(F_7^+\cap Z)=5\), and the seventh live image has
+dimension two.
+
+In particular there is a genuine \(\zeta\in E_7^+\cap Z\)
+with model \(L_7\), nonzero literal origin read, unique
+modulo that rank-five pure supported space. The live
+restriction of \(\zeta-L_7(c)\in F_7^+\) is \(-L_7(c)\).
+These two directions are independent by the literal
+terminal read: \(L_7(c_{20})=1\) whereas \(v_{\nu,20}=0\).
+Thus
+\[
+               F_7^+|_{\rm live}
+                   =\operatorname{span}(v_\nu,L_7(c)|_{\rm live}).
+\]
+As an optional exact restriction on the reflected side,
+remove literal row 1 from \(Z\), calling the resulting
+coordinate set \(Z'\). Since forward pures vanish at the
+literal origin, \(F_7^+\cap Z'=F_7^+\cap Z\).
+Every vector in \(E_7^+\cap Z'\) is pure by the same
+Legendre-origin argument, hence the reflected sixth
+restriction still has rank \(9-5=4\). In contrast the
+reflected seventh restriction rank is \(9-4=5\) on \(Z'\)
+and \(10-4=6\) on \(Z\). Thus an additional reflected
+seventh kernel direction becomes visible at literal
+row 1, not at any other dead row.
+
+### Terminal inventory and signed slack
+
+Write \(\Phi(x)=56b_{20}xD(x)\) for the forward terminal
+model, \(D(1)=1\) the normalized Jacobi sextic of the
+tight borders. Put
+\[
+                  P(x)=\Phi(x)+(1-56b_{20})L_7(x).
+\]
+The pure \(e_{20}-\Phi(c)\) has live image in the displayed
+two-dimensional space. Its terminal read is
+\(1-56b_{20}\), while \(v_{\nu,20}=0\).
+Consequently
+\[
+                  (e_{20}-P(c))|_{\rm live}\in\mathbb R v_\nu,
+                  \qquad P(1)=1.
+\]
+All live **nonterminal** clocks outside \(\nu\) are roots
+of \(P\). There are at least seven nonunit aggregate
+quadrature labels with nonzero pooled weight: the square
+of the hull of at most six, times \(1-x\), would be
+degree at most thirteen and would contradict positive
+exact scalar integration. This uses only nonzero pools,
+not their signs. Ten live sites then allow precisely the
+following clock multiplicities:
+
+* If \(\nu\ne1\) and \(e_{20}-P(c)\) has nonzero live
+  restriction, its reads there are a nonzero constant
+  on all live occurrences of \(\nu\), and zero
+  elsewhere. The pure line's zeroth moment cancels
+  the total pool at \(\nu\). There must be at least
+  two live occurrences there, and seven nonunit nonzero
+  pools elsewhere plus the terminal already consume
+  eight sites. Thus \(\nu\) is a canceled live double
+  with \(P(\nu)\ne0\); the other eight live clocks are
+  distinct and only the terminal is at unit.
+* If \(\nu\ne1\) and \(e_{20}-P(c)\) has zero live
+  restriction, every nonterminal live label is among
+  the at most seven roots of \(P\). Hence all seven
+  are distinct nonunit pooled labels with nonzero
+  weights, and there is just one live unit stage.
+  The line at \(\nu\) now needs at least three live
+  sites: with two, its paid weighted mean and square
+  would force equal nonzero reads and cancel the
+  aggregate \(\nu\) weight. (The square has grade
+  twelve.) The budget leaves exactly a triple at
+  \(\nu\) and all other live labels single.
+* If \(\nu=1\), its terminal read is zero and its
+  mean needs at least two nonterminal live sites at
+  one. The same seven-nonunit-label budget leaves
+  exactly that unit triple and all other live
+  labels single. In this case \(e_{20}-P(c)\) reads
+  \(-1\) at both extra unit stages, so it is nonzero
+  on the live set and their two output weights
+  cancel. The pooled unit weight is the literal
+  terminal weight.
+
+In each case the seven distinct nonunit labels with
+nonzero pools are precisely the seven roots of \(P\).
+(Additional \(\nu\) in the first case is not a root and
+has zero pool.) This is the exact signed budget; it
+does not by itself contradict scalar quadrature. For
+example multiplying \(P\) by \((1-x)\) and any degree
+at most five polynomial gives a zero numerical and
+exact integral. Thus \(P\) is a monic up to scale
+two-band polynomial for the positive weight \(1-x\),
+orthogonal through degree five; no fixed seven-root
+inventory or individual sign assumption follows.
+
+
+### Earliest actual reads and the nonliteral dead origin
+
+Let \(r\) be the first physical stage whose clock is nonzero
+and outside the two nonzero dead labels \(\lambda,\mu\).
+Its clock must be \(\nu\), and a true sixth pure has a
+nonzero read there. Indeed, if all sixth pures vanished
+at \(r\), put \(Q=x(x-\lambda)(x-\mu)\) in the original
+clock variable. Every earlier stage is at one of
+\(0,\lambda,\mu\), since \(r\) is the first *actual*
+outside occurrence. This includes any earlier live or
+dead repeat of zero: \(Q\) has its literal factor \(x\).
+The grade-five commutator on \(Q(c)\) would kill the
+diagonal at \(r\). Apply the paid degree-five
+\(x(x-\lambda)^2(x-\mu)^2\) primitive at that row. Its
+numerical value would be zero, but its integral to the
+nonzero clock at \(r\) is nonzero: rescaling gives the
+sixth power of that clock times a positive integral of
+\(x\) times a square. Thus the sixth read is nonzero,
+and its unique possible live clock is \(\nu\). The row
+itself is live because its clock is outside the dead
+set. This is a statement about first physical occurrence,
+not a numerical ordering of \(\lambda,\mu,\nu\).
+
+Let \(s>r\) be the first physical row with a nonzero
+clock outside \(0,\lambda,\mu,\nu\). It exists because at
+least eight distinct live labels are needed by the
+nonunit quadrature count, and its row is itself live
+by the mask. At every earlier physical row the clock
+belongs to those four labels; all repeats of zero,
+whether at a live or dead site, are included. Every
+sixth pure vanishes at row \(s\), because its sole
+live support is \(\nu\).
+
+**The fifth pure space already has nonzero live image.**
+Otherwise at the first \(\nu\) row all fifth pures vanish.
+Scale clocks and primitive by \(\nu\ne0\); write \(x\)
+for the normalized clock and \(N=A/\nu\). The marks
+scale homogeneously, so all genuine grade inclusions
+are unchanged (this is not a claim of whole-tableau
+order at a new endpoint). Put
+\(Q=x(x-\lambda/\nu)(x-\mu/\nu)\). The grade-five
+commutator on \(Q\) forces the \(r\)-diagonal zero,
+and the genuine primitives of \(Q,xQ\) (grades four
+and five) have zero defect at \(r\). Therefore the
+normalized monic quadratic in \(Q\) is
+\(H_2=x^2-6x/5+3/10\): it is orthogonal to \(1,x\) for
+\(x\,dx\) on \([0,1]\), a positive Gram condition.
+Let \(R=(x-1)Q\). Before the row \(s\), \(R(x)\) is zero
+at **all** stages, because it vanishes at
+\(0,\lambda/\nu,\mu/\nu,1\); in particular any hidden
+repeat at zero or \(\nu\) makes no input. The commutator
+on \(R\) is paid at grade six and forces the \(s\)-diagonal
+zero. The paid primitive defects of \(R,xR\) also vanish
+there, so at \(t=c_s/\nu\ne0,1\) both exact integrals
+must vanish:
+\[
+ JR(t)=\frac{t^2(t-1)^2(4t-3)}{20},\qquad
+ J(xR)(t)=\frac{t^3(100t^3-264t^2+225t-60)}{600}.
+\]
+The first allows only \(3/4\), where the last cubic has
+value \(39/16\ne0\). Contradiction. This normalization
+and root argument permit negative real ratios as well.
+
+Let \(H=F_6^+\cap Z\), dim four, and choose \(v\in F_5^+\)
+with nonzero live image. Then \(F_6^+=H+\mathbb R v\).
+Also \(Cv-\nu v\in H\) because \(Cv\) is sixth pure and
+its live image is the \(\nu\)-eigenline. If \(H\) were
+clock invariant then \(F_6^+\) would be invariant,
+forbidden by the published invariant-enlargement guard
+replayed in the audited two/three-clock note. Hence
+\[
+                       H+CH=F_7^+\cap Z,\quad\dim=5.
+\]
+This space is not invariant either: otherwise adjoining
+\(v\) would give an invariant enlargement of \(F_6^+\)
+inside \(F_7^+\), using \(Cv-\nu v\in H\) again. Thus the
+spectral hull \(H_2=H+CH+C^2H\) has dimension six
+(the second increase is at most the first, one), and is
+invariant since \(C\) has only three numerical values on
+the full dead set. It must use all three of those labels:
+on two labels the hull would already close after one
+clock advance. In particular a dead clock-zero direction
+in \(H_2\) is nonzero. It cannot use literal row 1, on
+which all true forward pures vanish and all clock
+advances of them still vanish. This proves there is a
+**nonliteral dead clock-zero stage**. Its primitive
+diagonal is not asserted to be zero.
+
+The resulting global clock hull \(H_2+\mathbb R v\) has
+rank seven and sits in the actual forward eighth pure
+space. As one more rank consequence, the reflected
+fifth dead restriction has rank at most three. Indeed
+\(F_5^-\) kills the pure grade-eight space \(H_2\) by
+the paid \(8+5\) pairing and also kills the dead
+Legendre vector \(\zeta\) by the middle seam.
+The latter has a nonzero literal first read and \(H_2\)
+has zero there, so they give seven independent
+dead-supported columns, against the ten dead indices.
+If \(f_5^-=4\), the resulting reflected live-supported
+fifth direction is exactly the line \(B F_6^+\),
+by the rank-four sixth restriction and its
+one-dimensional kernel. None of these extensions
+requires a global diagonal count or an additional
+moment at order fifteen.
+
+## 12. The ten-dead case is not terminal-pinned Lobatto
+
+Keep exactly ten dead
+weights with at most two nonzero dead labels (zero allowed),
+in real ordinary order-fourteen DIRK at width twenty. The
+ten-dead Legendre and receiver note supplies the specific
+remaining mask: the literal origin is dead, the three dead
+labels are \(0,\lambda,\mu\) (nonzero \(\lambda,\mu\)), and
+\(F_6^+\) is live on a single line at one new nonzero
+clock \(\nu\), disjoint from those labels. The live seventh
+space is
+\(\operatorname{span}(v_\nu,L_7(c)|_{\rm live})\), where
+\(v_\nu\) is supported just at \(\nu\) and vanishes at
+the literal terminal. Its terminal profile gives
+\[
+ P(x)=56b_{20}xD(x)+(1-56b_{20})L_7(x),\quad
+ D=L_7'/56,\quad L_7(1)=1.
+\]
+All nonterminal live clocks outside \(\nu\) are roots of
+\(P\); all live clocks outside \(\nu\) occur only once.
+These are the prior exact signed-budget conclusions.
+
+**Result.** The ten-dead mask above requires
+\(b_{20}\ne1/56\). In particular every clock-zero
+stage is dead, the first physical \(\nu\) stage is the
+first live stage, and the first two distinct nonzero clocks
+outside \(\{0,\lambda,\mu,\nu\}\) occur at proper live
+zero-diagonal receivers. This does not exclude the general
+non-Lobatto ten-dead case.
+
+### Actual rows outside the enlarged hull
+
+Let \(a,b\) be the first two distinct nonzero clocks outside
+\(\{0,\lambda,\mu,\nu\}\) in forward chronology, with physical
+rows \(i<j\). At least eight distinct live clocks exist by
+the quadrature pool count, so at least four remain outside
+that four-label set. Rows \(i,j\) are live, and their clocks
+are proper. Indeed any live repeat of the unit in the
+ten-dead inventory is at \(\nu=1\) (then inside the
+excluded set), while otherwise the sole live unit clock is
+literal row 20, which cannot be either of the first two
+outside labels. Both marks are nonzero by their choice.
+
+At these receivers \(L_7(a),L_7(b)\ne0\): the clock is
+nonzero and \(P\) vanishes there, so a zero of \(L_7\)
+would also give a zero of \(D\), its normalized derivative.
+This is impossible because the shifted Legendre
+polynomial has simple roots. Thus a seventh pure with zero
+read at \(i\) has zero reads at **all** live sites outside
+\(\nu\); it need not be zero at live \(\nu\).
+
+Normalize \(x=c/a,N=A/a\), so \(x_i=1,\ x_j=t=b/a\ne0,1\),
+and let \(H\) be the monic cubic hull of the three scaled
+nonzero labels \(\lambda/a,\mu/a,\nu/a\). Put
+\(Q=xH,\ R=(x-1)Q,\ Jp(z)=\int_0^z p\).
+Both primitives and defects scale in the genuine word
+spaces; no claim of whole-tableau order at a new endpoint
+is involved. The input \(Q\) vanishes on the strict prefix
+before \(i\), and before \(j\) its only nonzero input
+can be at row \(i\): zero and all repeats of the three
+old labels are roots, the chronological first distinct
+label \(1\) has only the one physical row (no dead
+label there and live clocks outside \(\nu\) are single),
+and the next distinct nonzero outside label has not
+yet occurred. The input \(R\) vanishes strictly before
+\(j\), including row \(i\).
+
+The commutator on \(Q\) has grade six and zero read at
+\(i\), which forces \(N_{ii}=0\). The commutator on \(R\)
+has grade seven and zero read at \(i\) by causality.
+Thus it has zero read at \(j\) by the live image above,
+forcing \(N_{jj}=0\). This uses neither sign nor
+numerical order of \(a,b\).
+
+### Receiver ratio and the finite terminal exclusion
+
+Write \(t=b/a\). The two actual scalar primitive conditions
+on \(Q,xQ\) at \(i\) give \(JQ(1)=J(xQ)(1)=0\).
+Write \(H=H_1+\rho H_2\) for the exact same affine
+cubic family as in §7,
+where \(H_1=x^3-12x^2/7+6x/7-4/35\),
+\(H_2=x^2-6x/5+3/10\).
+At \(j\) the grade-six primitive of \(R\) gives \(JR(t)=0\).
+The seventh pure \(\Delta(xR)=N(xR)(x)-(J(xR))(x)\)
+has reads \(-J(xR)(1),-J(xR)(t)\) (both actual input
+prefixes and the row diagonals were just checked).
+Its first read is nonzero: otherwise \(J(xR)(1)=\rho/600\)
+forces \(\rho=0\), and its \(j\)-read also vanishes by
+the live comparison. The explicit \(H_1\) factors
+\[
+ JR_1(t)=t^2(t-1)^2(5t-2)(7t-6)/210,\qquad
+ J(xR_1)(t)=t^3(t-1)^2(30t^2-35t+8)/210
+\]
+do not have a common root outside 0 and 1. Thus \(\rho\ne0\).
+Exactly the paid primitive ratio and calculation in that
+eleven-dead note now give
+\[
+ \frac{L_7(b)}{L_7(a)}
+ =\frac{J(xR)(t)}{J(xR)(1)}
+ =-\frac{t^4P_4(t)}{(5t-2)(7t-6)},\qquad
+ P_4(t)=100t^4-460t^3+819t^2-672t+210.
+\]
+For clarity, \(JR(t)=0\) gives
+\(\rho=-(2/21)(5t-2)(7t-6)/(4t-3)\); at \(t=3/4\),
+\(JR_2=0\) and \(JR_1\ne0\), so this division is paid.
+The other two denominator factors are then nonzero since
+\(\rho\ne0\). The numerator identity is in the checked
+eleven-dead no-Lobatto replay.
+
+If \(b_{20}=1/56\), \(P=xD\) and proper \(a,b\) are
+distinct roots of the interior Jacobi sextic \(D\).
+Clearing the previous ratio gives
+\[
+ E(a,b)=a^6(5b-2a)(7b-6a)L_7(b)
+        +b^4 P_{4,h}(a,b)L_7(a)=0,\qquad
+ P_{4,h}(a,b)=a^4P_4(b/a).
+\]
+This is a polynomial relation even before any
+denominators are evaluated. The finite-free proof is the
+same as for the eleven-dead no-Lobatto test: \(D/429=d\)
+is monic over \(\mathbb Z_{(1237)}\), with six distinct
+roots \(184,435,507,731,803,1054\) modulo 1237. Adjoin
+\(a\) with \(d(a)=0\), then \(b\) with
+\((d(b)-d(a))/(b-a)=0\), the latter being a monic
+polynomial of degree five in \(b\). This is finite free
+of rank 30, and reduction is the product algebra over
+the ordered distinct six-root pairs. The new pure-Python
+replay verifies that the product of the thirty \(E\)
+residues is \(1053\ne0\). Hence multiplication by \(E\)
+is invertible after tensoring with the rationals; such
+a distinct real root pair cannot have \(E=0\).
+This excludes \(b_{20}=1/56\).
+
+### First live stage
+
+Now \(P(0)=-(1-56b_{20})\ne0\). Zero is outside \(\nu\),
+since \(\nu\ne0\), and any live origin there would have
+had to be a root of \(P\); hence all clock-zero stages
+are dead. Prior to the first actual \(\nu\) row, all
+clocks are zero or \(\lambda,\mu\) by the receiver note.
+If there were a live row before it at one of the latter
+nonzero labels, use \(Q_2=x(x-\lambda)(x-\mu)\) in the
+physical variable. Its input and that of \(xQ_2\) vanish
+on that entire prefix, including that row; their true
+primitive defects, of grades four and five, also must
+vanish at every live clock outside \(\nu\). Thus both
+integrals at that nonzero old clock would vanish. Scaling
+that clock to one and writing \(u\) for the other
+scaled dead label, the integrals of
+\(x(x-1)(x-u)\) and \(x^2(x-1)(x-u)\) to one are
+\((2u-1)/12\) and \((5u-3)/60\); they have no common
+root. This argument includes all old-label and zero
+repeats. Therefore no preceding row can be live and the
+first actual \(\nu\) row is the first live stage.
+
+The non-Lobatto ten-dead case remains open; no global
+stage lower bound has changed.

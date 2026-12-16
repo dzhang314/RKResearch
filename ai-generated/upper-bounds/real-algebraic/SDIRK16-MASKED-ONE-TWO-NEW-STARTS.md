@@ -689,3 +689,246 @@ Run the single sibling `sdirk16-nonsparse-masked-side-two-fresh.py`
 with assertions enabled. It reuses the shared terminal-1
 provider and the original sealed head. This is a written
 exact chart exclusion, not Lean certification.
+
+## Affine sole terminal mask: singular Hankel exclusion and regular old-penultimate finiteness
+
+Keep the fixed-head real ordinary order-ten causal physical six-site chart
+with nonzero quadratic-defect mean, no pure mean-kernel generator through
+length three, and its existing feed, separation, weighted-adjoint,
+distinctness and nonzero-share hypotheses. Use the affine old clocks
+\(1,a,b=2a-1\), with the three old defect values \(K(i)\ne0\) and the affine
+old-family guards. The only mask is the old terminal \(T\), and both first
+live labels \(y,z\) are non-old. Write \(w\) for the third non-old label,
+so the six distinct live labels are \(1,a,b,y,z,w\).
+
+1. If the matrix \(\mathsf H_T\) below is singular, this chart is impossible,
+   with either penultimate type. No second-coefficient hypothesis is needed
+   for this part.
+2. If \(\mathsf H_T\) is nonsingular, the penultimate is old, and the second
+   strict coefficient is nonzero, there are finitely many ordered clock
+   frames under the additional nonzero guards below. This part does **not**
+   exclude any regular fibre or prove that it is realizable. It makes no
+   finiteness claim for taps, a non-old penultimate, or unrestricted stage
+   counts.
+
+### Use the terminal mask before any second-row elimination
+
+Let \(Q\) be the cubic hull of the three old labels, let \(k=K(T)\), and
+write
+\[
+ Q_T\coloneqq Q/(X-T),\qquad
+ A_j\coloneqq\mathcal M(X^jQ_T),\qquad
+ \mathsf H_T\coloneqq (A_{i+j})_{i,j=0}^2.
+ \tag{1}
+\]
+The moment functional is that of the unchanged sealed three-port head.
+All pooled weights \(q_x\) are nonzero by the chart hypotheses, and the
+six actual clocks are distinct, so \(D_x=q_x B_6'(x)\ne0\) at every live
+clock, with \(B_6\) the full live hull. The genuine weighted identities give
+\(u_x=\lambda/D_x\) with \(\lambda\ne0\). In particular the sole terminal
+mask gives \(u_T=k\).
+
+Let \(P_*=R_\tau+\eta V_T\) be the normalized actual penultimate model;
+its mean is supported only at \(\tau\). It is zero at mask \(T\), which
+forces its pure mean-kernel coefficient to vanish by the old-row equation
+at that mask, whose kernel entry is nonzero. Consequently its exact mean
+is
+\[
+                \mathbf v_{P_*}=EP_*-u\,EF_{P_*},
+ \tag{2}
+\]
+where \(F_{P_*}\) interpolates \(P_*(i)/K(i)\) on the three old labels.
+In particular \(P_*\) and \(F_{P_*}\) vanish at any old label other than
+\(T,\tau\). This follows from (2) and the fact that those old labels are
+unmasked.
+
+When \(\tau\) is old, write \(d\) for the other old label and use the
+homogeneous model
+\[
+             P\coloneqq V_T(d)R_\tau-R_\tau(d)V_T
+                       = V_T(d)P_*.
+ \tag{3}
+\]
+The equality follows from \(P_*(d)=0\) without dividing by \(V_T(d)\).
+For this choice all identities for the normalized input hold after scaling.
+For non-old \(\tau=w\) retain \(P=P_*\).
+
+### Singular Hankel matrix: exact obstruction, not just finite clocks
+
+The moment rule applied to (1) is supported on the four sites
+\(\{T,y,z,w\}\) after the other two old factors are removed.
+Indeed these matrix entries have degree at most six, covered by scalar
+precision, and \(Q_T\) vanishes at precisely the omitted two old sites.
+For the three-row Vandermonde \(V\) on these four distinct sites,
+\(\mathsf H_T=V\operatorname{diag}(q_x Q_T(x))V^\mathsf T\).
+All four diagonal entries are nonzero, since all \(q_x\ne0\) and each
+site here lies off the two roots of \(Q_T\). The rank inequality
+\(\operatorname{rank}(\mathsf H_T)\ge3+3-4=2\) then shows that the singular
+case has a one-dimensional kernel.
+
+Represent a nonzero kernel vector by a polynomial \(p\) of degree at
+most two. The three moment rows say that \(q_x Q_T(x)p(x)\), on these four
+sites, is in the kernel of their Vandermonde. That kernel is spanned
+by the reciprocal derivatives of the four-site hull, by the leading
+coefficient of Lagrange interpolation. Its proportionality constant
+cannot be zero: otherwise \(p\) would vanish on all four sites. It follows
+that \(D_x p(x)\) is one common nonzero constant. Now \(u_T=k\) gives
+\[
+                   u_x=k\,p(x)/p(T),\qquad x=T,y,z,w.
+ \tag{4}
+\]
+No positivity of the four weights has been assumed.
+
+The polynomial \(p(T)P-kpF_P\) has degree at most four, since
+\(\deg P\le4\) and \(\deg p,\deg F_P\le2\).
+If the penultimate is non-old, (2) and (4) yield its roots \(T,y,z\);
+the other two old labels are roots of both \(P\) and \(F_P\).
+It therefore vanishes identically, but (4) then makes its actual
+penultimate mean zero at \(w\), a contradiction.
+
+If the penultimate is old, its roots are \(T,y,z,w,d\) instead.
+Consequently it must again vanish identically. The replay tests the
+homogeneous equality for each column of the adjugate of \(\mathsf H_T\)
+as \(p\). Zero columns cause no difficulty; the necessary equality holds
+for every column, without a numerical division by \(p(T)\).
+
+For \(T=1\) the Hankel determinant has degree at most six in \(a\);
+for \(T=a,b\) its naive bound is three. In the latter two cases the
+leading matrix is a nonzero scalar multiple of the Hankel matrix for
+\(X-1\), which is singular: the same sealed head's exact mesh equations
+give \(\mathcal M((X-1)(X-\rho)(X-\sigma)X^j)=0\) for \(0\le j\le2\)
+at its two other scaled mesh nodes. This is the previously established
+head identity in the complementary side-mask proof. Thus the two bounds
+drop to two, not by an interval-based leading-degree test. Their true
+leading coefficients and the center leading coefficient all separate.
+The signed Bernstein real covers give \(4+2+2\) boxes; in each one the
+two possible old penultimate choices fail the coefficient equality
+by more than \(5\). This excludes the singular case under the stated
+guards, not only a regular subdivision of those boxes.
+
+### Regular old penultimate: two quadratic equations in the second clock
+
+For this paragraph additionally require a nonzero primitive scale
+\(\gamma\), \(V_T(d)\ne0\), and
+\([X^2]B_P\ne0\), with \(P\) as in (3). Use the affine quadratic \(K\),
+affine \(C\), and \(f=(J-I)K\), so \(f+CK=\gamma Q\). For any model \(F\),
+set \(U_F=(KF_F-F)/Q\) and \(B_F=CU_F/\gamma-F_F\).
+The actual first row gives \(C(y)V_y=\gamma Q(y)\), hence
+\(C(y),V_y\ne0\), and \(u_y=-f(y)/C(y)\).
+Since (2) vanishes at \(y\), it gives \(B_P(y)=0\). This is quadratic
+in the first clock with its leading coefficient guarded.
+
+Put \(U=\mathcal M(Q(X-y)(X-z))=D_w\) and
+\(W=\mathcal M(XQ(X-y)(X-z))=Uw\).
+For \(m_j=A_{j+1}-z A_j\), set
+\[
+ \begin{aligned}
+ A&\coloneqq m_1^2-m_0m_2,\quad B\coloneqq m_1m_2-m_0m_3,\quad
+ G\coloneqq m_2^2-m_1m_3,\\
+ \Omega(z)&=G-TB+T^2A,\qquad N\coloneqq B-(T+y)A.
+ \end{aligned}
+ \tag{5}
+\]
+Thus \(UD_y=\Omega(z)\) and \(U(D_T-D_y)=(T-y)N\).
+Insert the actual mask scale \(\lambda=kD_T\) into the first
+calibration and divide the true non-old factor \(y-T\). This gives
+\[
+ \mathscr M(y,z)\coloneqq
+ [\gamma Q_T(y)-C(y)K[y,T]]\Omega(z)-kC(y)N=0,
+ \tag{6}
+\]
+where \(K[y,T]\) is the polynomial divided difference.
+This is quadratic in \(z\). It is not the zero polynomial at an
+eligible \(a,y\): the coefficient matrix of \(A,B,G\) as polynomials
+in \(z\) has determinant \(-\det(\mathsf H_T)^2\).
+Indeed \((-G,B,-A)^\mathsf T=\operatorname{adj}(\mathsf H_T)
+(1,z,z^2)^\mathsf T\) by taking the cross-product of the rows of
+\(\left[\begin{smallmatrix}-z&1&0\\0&-z&1\end{smallmatrix}\right]\mathsf H_T\).
+A zero coefficient of \(G\) in (6) would then leave the nonzero
+coefficient \(-kC(y)\) of \(B\). Thus after fixing \(a,y\) there are at
+most two \(z\)'s. The final non-old label is uniquely \(w=W/U\), with
+\(U=D_w\ne0\).
+
+The independent paid comparison is the genuine shared second-right
+quadratic, not another evaluation of \(P\). Write
+\(\delta=((S-I)\mathbf V)_z\), \(\nu=z-y-2\), and use the actual
+old-null commutator, with values \(-V_y\) and \(-V_z+\nu\delta\)
+at the first and second rows. At the second row, multiplying the
+first strict coefficient by \(V_y\) gives \(\delta\).
+For a zero-initial-mean model \(F\), compare its corrected pure mean
+at \(y,z\). The resulting row annihilates
+\(((z-y)V_z,\delta)\):
+\[
+ r_F\coloneqq\bigl(B_F[z,y],\,U_F(z)/\gamma+\nu B_F(y)\bigr).
+ \tag{7}
+\]
+Indeed the corrected value at a site is the actual mean plus
+\(B_F(x)V_x+(U_F(x)/\gamma)((S-I)\mathbf V)_x\).
+At \(y\) this fixes its multiple of the commutator. The actual
+primitive of \(X\mathbf V\) has model \(J(XK)\), mean \(yV_y\)
+at \(y\), and \(zV_z+y\delta\) at \(z\).
+Thus its row is
+\[
+ r_X\coloneqq \bigl(p_X[z,y],\,
+               y+U_{J(XK)}(z)/\gamma+\nu p_X(y)\bigr),
+ \qquad p_X=X+B_{J(XK)} .
+ \tag{8}
+\]
+Both rows in the determinant
+\(\mathscr R(y,z)=\det(r_X,r_{R_T})\) annihilate the same nonzero
+vector (its second component is nonzero in the linked chart).
+Each entry is at most affine in \(z\); \(\mathscr R\) is quadratic.
+No division by a row entry is used, so an identically zero
+\(r_X\) at an individual clock pair is not discarded.
+
+Two tempting extra rows are redundant. First, after (2), (6) and
+\(B_P(y)=0\), the predicted penultimate mean already vanishes at
+\(T,d,y\). Its first three moments at \(\{\tau,z,w\}\) are those of
+the scaled \(\tau\) unit: the correction \(uF_P\) has zero first
+three moments, by the reciprocal hull-derivative identities.
+The three-site Vandermonde forces the other two remaining means
+to vanish. In particular a second \(P\)-evaluation cannot replace
+\(\mathscr R\). Second, integration by parts gives
+\(J(XK)+(J-I)^2K=(X-2)JK+K\); its interpolant is
+\((X-2)(1-C)+1\), its quotient divided by \(\gamma\) is \(2-X\),
+and its model correction is \(1-X\). The row of \((S-I)^2\mathbf V\)
+therefore cancels (8) identically. It yields no affine linear
+clock relation.
+
+### Why the six regular projections are genuinely finite
+
+Fix the exact head constants and take their real coefficient field
+\(\mathbb K=\mathbb Q(\mathcal M(1),\ldots,\mathcal M(X^6))\).
+All model coefficients are over this field by the invertible
+five-row moment matrix. For each of the six ordered old roles
+\((T,\tau,d)\) take the padded quadratic/quadratic resultant in \(z\)
+of \(\mathscr M,\mathscr R\), and then the determinant of multiplication
+by this resultant in \(\mathbb K(a)[y]/(B_P(y))\), using the monic
+quadratic. This is one rational function of \(a\) for each role.
+The first determinant can use \(w_{20}^2-w_{21}w_{10}\), with
+\(w_{ij}=m_i r_j-m_j r_i\) for the two ascending coefficient arrays.
+At an actual common first clock \(y\), evaluation makes the
+multiplication operator non-surjective, so the rational function must
+vanish. The same necessity holds at a degree drop of either \(z\)
+polynomial, because their padded Sylvester matrix still has the
+common-root evaluation in its kernel.
+
+All rational-function denominators used in this construction are
+guarded: the genuine old-family denominators, the old clock differences
+and \(K(i)\) in interpolation, \(\gamma\), and the leading coefficient
+of \(B_P\) in forming the quotient. The \(V_T(d)\) guard ensures a
+nonzero penultimate model in (3); \(\det(\mathsf H_T)\ne0\) is the separate
+guard making (6) a genuine nonzero polynomial in each eligible second
+clock fibre. At the exact test parameter \(a=0\), all six rational functions
+separate from zero by more than \(2^{23}\), with these guards checked.
+The replay encloses exactly the designated sealed head, so the sampled
+nonzero values establish nonidentity over the stated field, not for a
+fitted approximation. Each nonzero rational function has finitely many
+eligible real zeros. There are at most two eligible \(y\)'s and at most
+two \(z\)'s for each, and \(w\) is fixed as above. This is a clock-only
+finiteness result.
+
+Run the sibling `sdirk16-affine-masked-terminal-hankel.py` beside
+the shared `sdirk16-nonsparse-linked-one-old-penultimate.py` provider.
+It reuses the same refined sealed-head contraction enclosure and
+directed real covers. No regular roots are enumerated by this replay.

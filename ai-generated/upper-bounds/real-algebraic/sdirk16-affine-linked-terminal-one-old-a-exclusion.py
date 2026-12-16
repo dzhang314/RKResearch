@@ -1,9 +1,32 @@
 #!/usr/bin/env python3
-"""Shared exact zero-mask affine exclusion: old terminal 1 and either old penultimate."""
+"""Shared exact affine zero-mask exclusions for old terminal/penultimate clocks."""
 from pathlib import Path
 from runpy import run_path
 from sys import argv
 from time import monotonic
+
+# Roles are (terminal index, remaining old index) in the literal (1,a,b).
+DEFAULT_ROLE=(0,2)
+# old caps W,N,k,endpoint,compatibility,old-third,w-third; graph quotient
+# degree before terminal/pole removal; outer quotient degree; Theta,K,J degrees.
+SHAPES={
+    (0,2):(34,39,17,16,6,37,64,40,307,4,0,0),
+    (0,1):(40,45,20,19,6,40,60,52,277,4,16,20),
+    (1,2):(40,45,20,17,8,42,63,51,307,6,15,20),
+    (1,0):(40,46,20,18,8,40,58,51,302,6,15,20),
+    (2,1):(46,51,23,20,8,45,66,63,337,6,18,23),
+    (2,0):(40,46,20,18,8,40,58,51,302,6,15,20),
+}
+OLD_BOX_COUNTS={
+    (0,2):(145,2,3,22), (0,1):(141,2,5,24,10),
+    (1,2):(137,4,3,21,10), (1,0):(114,4,2,19,8),
+    (2,1):(175,4,5,23,15), (2,0):(132,4,2,23,12),
+}
+
+def clocks(a,one,role):
+    T,d=role
+    v=(one,a,2*a-1)
+    return v[T],v[3-T-d],v[d]
 
 def setup(bits=8192):
     base=Path(__file__).resolve().parent
@@ -75,40 +98,44 @@ def old_model(a,u,R,old):
     BR=sub(mul(Cn,UR),scale(FR,2*H))
     return BR,UR,Fs
 
-def kernel_models(a,u,R,RP,V,terminal_a=False):
+def kernel_models(a,u,R,RP,V,role=DEFAULT_ROLE):
     one,peval,sep,scale,sub=(u[k]for k in ("one","peval","sep","scale","sub"))
     old=old_polys(a,u)
     b,D,S2,E,H,Gb=old[:6]
-    d=b if terminal_a else a
+    d=clocks(a,one,role)[2]
+    d_b=role[1]==2
     rs=peval(R,d)
     A=old_model(a,u,sub(scale(RP,rs),scale(R,peval(RP,d))),old)[0]
     B=old_model(a,u,sub(scale(V,rs),scale(R,peval(V,d))),old)[0]
-    r=one/sep(D*S2*(a-1)**2*(E if terminal_a else one))
-    if terminal_a:
+    r=one/sep(D*S2*(a-1)**2*(E if d_b else one))
+    if role[1]==0:
+        A=scale(A,one/sep(a-one))  # Actual divided terminal model difference.
+        den=H*(a-3)*(4*a*a-7*a+1)*E**2*rs**2
+    elif d_b:
         den=H*(a-1)**2*Gb*rs**2
     else:
         Ga=a**5-14*a**4+60*a**3-90*a*a+45*a-6
         den=H*(a-1)**2*(a-2)*Ga*E**2*rs**2
     return scale(A,r),scale(B,r),den
 
-def rows(a,u,R,receipts=False,include_BR=False,tau_b=False,terminal_a=False):
+def rows(a,u,R,receipts=False,include_BR=False,role=DEFAULT_ROLE):
     (one,z,peval,sep,add,mul,scale,sub,quo,M)=(
         u[k] for k in ("one","zero","peval","sep","add","mul","scale","sub","quo","M"))
     old=old_polys(a,u)
     b,D,S2,E,H,Gb,h,x1,xa,xb,Qb,Q,K0,Kn,cs,Cn=old
-    d=a if tau_b else b
+    T,_,d=clocks(a,one,role)
     xd=[-d,one]
-    P=mul(x1,xb) if tau_b else Qb
+    P=(mul(xa,xb),mul(x1,xb),Qb)[role[1]]
+    kn_frame=role[1]!=2
     J=lambda p:[z]+[v/(i+1)for i,v in enumerate(p)]
     mu=lambda p:sub(J(p),p)
     U0=lambda p:[z]+p
     sc=lambda c,f:scale(f,c)
     # G=(X-d)(L I+P U) is the homogeneous kernel of the two
     # paid endpoint rows and the exact zero first correction.
-    L=Kn if tau_b else K0
-    Gc=sc(2*H,xd) if tau_b else [-Gb*(a-4),-Gb]
+    L=Kn if kn_frame else K0
+    Gc=sc(2*H,xd) if kn_frame else [-Gb*(a-4),-Gb]
     LL=[M(p)for p in (mul(Q,L),U0(mul(Q,L)),mul(Q,P),U0(mul(Q,P)))]
-    T=a if terminal_a else one
     DD=[M(mul([-T,one],mu(p)))for p in (mul(xd,L),U0(mul(xd,L)),Q,U0(Q))]
     fr=[Gc,U0(Gc),Cn,U0(Cn)]
     def det3(l,v,g):
@@ -128,7 +155,7 @@ def rows(a,u,R,receipts=False,include_BR=False,tau_b=False,terminal_a=False):
     def sum_b(f,g):
         return [add(f[i]if i<len(f)else[z],g[i]if i<len(g)else[z])for i in range(max(len(f),len(g)))]
     BG=[sc(-one,v)for v in sum_b(bm(flat(Gc),I),bm(flat(Cn),U))]
-    TG=[sc(-cs,q)for q in U] if tau_b else [sc(-3*S2,add(sc(h,p),sc(D,q)))for p,q in zip(I,U)]
+    TG=[sc(-cs,q)for q in U] if kn_frame else [sc(-3*S2,add(sc(h,p),sc(D,q)))for p,q in zip(I,U)]
     BR,UR,Fs=old_model(a,u,R,old)
     p0=2*(a-2)*(a-1)*(2*a-3);p1=-2*(a+1)*h
     p=[p0,p1,h];ux0=p0;ux1=-6*(a-1)*(2*a*a-10*a+11)
@@ -143,7 +170,8 @@ def rows(a,u,R,receipts=False,include_BR=False,tau_b=False,terminal_a=False):
         assert all(x.contains0()for x in f[n+1:])
         return f[:n+1]+[z]*max(0,n+1-len(f))
     gs=(a-1)**2*S2**2*D*E
-    if tau_b:gs*=D
+    if kn_frame:gs*=D
+    if role[1]==0:gs*=S2
     k=[fit(sc((-1)**i/sep(gs),det([[cols[j][r]for j in range(4)if j!=i]for r in range(3)])),n)
        for i,n in enumerate((4,5,2,3))]
     k0,k1,k2,k3=k
@@ -156,7 +184,7 @@ def rows(a,u,R,receipts=False,include_BR=False,tau_b=False,terminal_a=False):
     C0,C1,C2=[sc(one/sep(D*S2*E*(a-1)**2),f)for f in (c0,c1,c2)]
     q=[M([z]*i+Q)for i in range(4)]
     O=[q[2]**2-q[1]*q[3],q[0]*q[3]-q[1]*q[2],q[1]**2-q[0]*q[2]]
-    s0=sc(one if tau_b else 2*D,mul(Cn,O)); s1=sc(cs,mu(Kn))
+    s0=sc(one if kn_frame else 2*D,mul(Cn,O)); s1=sc(cs,mu(Kn))
     GH=sum_b(bm(flat(L),I),bm(flat(P),U))
     HH=sum_b(bm([s0],GH),bm([s1],bm(flat(O),I)))
     c2,c1=HH[3],add(HH[2],U0(HH[3]))
@@ -164,8 +192,9 @@ def rows(a,u,R,receipts=False,include_BR=False,tau_b=False,terminal_a=False):
     sh=[2*one,one]
     p0=add(c0,mul(sh,c1),mul(mul(sh,sh),c2))
     p1=add(c1,sc(2*one,mul(sh,c2)))
-    if tau_b or terminal_a:p0,p1,c2=fit(p0,6),fit(p1,5),fit(c2,4)
-    P0,P1,P2=[sc(one/sep(D*S2),f)for f in (p0,p1,c2)]
+    if role!=DEFAULT_ROLE:p0,p1,c2=fit(p0,6),fit(p1,5),fit(c2,4)
+    Gscale=D*S2*(S2 if role[1]==0 else one)
+    P0,P1,P2=[sc(one/sep(Gscale),f)for f in (p0,p1,c2)]
     N=fit(add(mul(sub(mul(P2,C0),mul(C2,P0)),k2),
               mul(sub(mul(P2,C1),mul(C2,P1)),k3)),9)
     main=W,N,k,(C0,C1,C2),(P0,P1,P2),O,(BR[1]+2*(a+1)*BR[2])/sep(2*D*Fs),add(BG[1],sc(2*(a+1),BG[2]))
@@ -181,23 +210,23 @@ def rows(a,u,R,receipts=False,include_BR=False,tau_b=False,terminal_a=False):
     mb2=M(mul(P,t))
     cutb=sub(mul(k2,Ab),mul(k0,Bb))
     kd=peval(Kn,d)
-    if tau_b:
-        HH=[sc(one/sep(D*S2),v)for v in HH]
-        GH=[sc(one/sep(D*S2),v)for v in GH]
+    if kn_frame:
+        HH=[sc(one/sep(Gscale),v)for v in HH]
+        GH=[sc(one/sep(Gscale),v)for v in GH]
     hg=add(*(sc(d**j,v)for j,v in enumerate(HH)))
     mh=add(*(sc(M(U0N),v)for j,v in enumerate(HH)for U0N in ([z]*j+P,)))
     aa=q[0]*q[2]-q[1]**2
     bb=2*q[1]*q[2]*q[3]-q[0]*q[3]**2-q[2]**3
     dd=sub(sc(aa,add(*(sc(q[j+1],GH[j])for j in range(3)))),sc(bb,GH[3]))
     sumread=sub(mul(k2,mb1),sc(mb2,k0))
-    if tau_b:
-        # In this role c_s/K_n(a)=-3; no evaluation pivot is needed.
-        numer=sub(mh,sc(3*one,mul(f,dd)))
+    if kn_frame:
+        # c_s/K_n(a)=-3, c_s/K_n(1)=3 S2.
+        numer=add(mh,sc(3*S2 if role[1]==0 else -3*one,mul(f,dd)))
         cutw=sub(mul(mul(BR,hg),sumread),mul(numer,cutb))
     else:
         numer=add(sc(kd,mh),sc(2*D*cs,mul(f,dd)))
         cutw=sub(sc(kd,mul(mul(BR,hg),sumread)),mul(numer,cutb))
-        if terminal_a:cutw=sc(-one/sep(D*S2**2),cutw)
+        if role[0]==1:cutw=sc(-one/sep(D*S2**2),cutw)
     return (*main,cutb,cutw)
 
 def resultant(f,g,u):
@@ -388,12 +417,13 @@ def y_guard(a,u,data,CPA):
     # roots (degrees 5,6), as in the tracked fixed-a proof.
     return fit(Ju,14)
 
-def read_third(a,y,z,u,data,w_given=None,tau_b=False,terminal_a=False):
+def read_third(a,y,z,u,data,w_given=None,role=DEFAULT_ROLE):
     (one,zero,sep,margin,peval,add,sub,mul,scale,M,RT,mu)=(
       u[k] for k in ("one","zero","sep","margin","peval","add","sub","mul","scale","M","RT","mu"))
     b=2*a-1;old=(one,a,b)
     K,C,ga,Q,model,_=data(u,old)
-    R=RT(a if terminal_a else one);f=mu(K)
+    T,_,d_old=clocks(a,one,role)
+    R=RT(T);f=mu(K)
     UR,BR=model(R); FR=sub(mul(C,UR),BR)
     q=[M([zero]*i+Q)for i in range(4)]
     O=[q[2]**2-q[1]*q[3],q[0]*q[3]-q[1]*q[2],q[1]**2-q[0]*q[2]]
@@ -413,7 +443,6 @@ def read_third(a,y,z,u,data,w_given=None,tau_b=False,terminal_a=False):
     J=lambda p:[zero]+[v/(i+1)for i,v in enumerate(p)]
     _,BJ=model(J(F)); U1,B1=model(mu(F));FI=sub(mul(C,U1),B1)
     cf=peval(BJ,y);beta=peval(BR,y)
-    d_old=a if tau_b else b
     cb=beta*peval(mu(F),d_old)-cf*peval(R,d_old)
     if w_given is None:
         H=mul(mul(Q,[-y,one]),[-z,one])
@@ -426,28 +455,35 @@ def read_third(a,y,z,u,data,w_given=None,tau_b=False,terminal_a=False):
     return "third",0,margin(cb),margin(cw)
 
 
-def unused_old_terminal_poly(u,tau_b=False,terminal_a=False):
+def unused_old_terminal_poly(u,role=DEFAULT_ROLE):
     one,zero,RT,add,mul=(u[k]for k in ("one","zero","RT","add","mul"))
-    if tau_b:return RT(one)
-    R=[([r] if not terminal_a else list(v))for r,v in zip(RT(one),zip(u["R0"],u["R1"],u["R2"]))]
+    if role[1]==0:
+        r0,r1,r2=[sum(u[k]) for k in ("R0","R1","R2")]
+        return [r0-r1+r2,2*r1-4*r2,4*r2] if role[0]==2 else [r0,r1,r2]
+    if role[0]==2:
+        R=[[r0-r1+r2,2*r1-4*r2,4*r2]for r0,r1,r2 in zip(u["R0"],u["R1"],u["R2"])]
+        out=R[-1]
+        for v in R[-2::-1]:out=add([zero]+out,v)
+        return out
+    if role[1]==1:return RT(one)
+    R=[([r] if role[0]==0 else list(v))for r,v in zip(RT(one),zip(u["R0"],u["R1"],u["R2"]))]
     out=R[-1]
     for v in R[-2::-1]:out=add(mul(out,[-one,2*one]),v)
     return out
 
-def old_cover(tau_b=False,terminal_a=False):
+def old_cover(role=DEFAULT_ROLE):
     u,data,Ball,pr=setup(4608)
     one,zero,sep,peval,cover,tighten,margin=(u[k]for k in ("one","zero","sep","peval","cover","tighten","margin"))
     RT,VT=u["RT"],u["VT"]
-    R=RT(one)
-    extended=tau_b or terminal_a
-    cw,cn,ck,ng,no,thd=((40,45,20,51,307,6) if terminal_a else
-                         (40,45,20,52,277,4) if tau_b else (34,39,17,40,307,4))
+    cw,cn,ck,_,_,_,_,ng,no,thd,kg,jg=SHAPES[role]
+    extended=bool(jg)
+    d_one,d_a=(role[1]==0),(role[1]==1)
     # The exact old factors and caps are proved in the note; no
     # small coefficient or suspect clock is removed numerically.
     a0=-160*one/16+one/512;h=one/16
     times=monotonic(); v=[]
     e0=-4*one+one/512;eh=one/4
-    small=[rows(a,u,RT(a) if terminal_a else R,tau_b=tau_b,terminal_a=terminal_a)
+    small=[rows(a,u,RT(clocks(a,one,role)[0]),role=role)
             for a in (e0+j*eh for j in range(cn+1))]
     dec=[]
     for k,c in enumerate((8,10)):
@@ -463,7 +499,7 @@ def old_cover(tau_b=False,terminal_a=False):
     infinity=u['add'](kc[0][2],kc[1][3]) if extended else None
     if extended:sep(infinity[-1])
     def old(a):
-        Gd=(a**5-14*a**4+60*a**3-90*a*a+45*a-6 if tau_b else 2*a**3-14*a*a+23*a-9)
+        Gd=(4*a*a-7*a+1 if d_one else a**5-14*a**4+60*a**3-90*a*a+45*a-6 if d_a else 2*a**3-14*a*a+23*a-9)
         return (a-1)**3*(a-2)**2*(a-3),Gd,peval(theta,a)
     def graph_value(a):
         d,n=[[peval(p,a)for p in row]for row in kc]
@@ -471,28 +507,27 @@ def old_cover(tau_b=False,terminal_a=False):
         p=resultant(d,n,u)
         assert p is not None
         fac=H**5*(3*a-5)**2*Gb*th**2
-        if tau_b:fac*=a-2
+        if d_a or d_one:fac*=a-(3 if d_one else 2)
         return p/sep(fac)
     B40=newton([graph_value(a0+j*h)for j in range(ng+1)],a0,h,u)
     for a in (31*one/128,971*one/128,100*one):
         assert (peval(B40,a)-graph_value(a)).contains0()
-    Bp=unused_old_terminal_poly(u,tau_b=tau_b,terminal_a=terminal_a)
+    Bp=unused_old_terminal_poly(u,role)
     B32=u["quo"](u["quo"](B40,Bp),Bp)
     Gd=[-9*one,23*one,-14*one,2*one]
     if extended:
-        if tau_b:
+        if d_a or d_one:
             e=[-17*one,39*one,-24*one,4*one]
             B32=u["quo"](u["quo"](B32,e),e)
-            Gd=[-6*one,45*one,-90*one,60*one,-14*one,one]
-        assert len(B32)==(40 if terminal_a else 39)
+            Gd=([one,-7*one,4*one] if d_one else [-6*one,45*one,-90*one,60*one,-14*one,one])
+        assert len(B32)==len(B40)-2*(len(Bp)-1)-(6 if d_a or d_one else 0)
         def ker_value(a):
-            T=a if terminal_a else one
-            P=RT(one) if terminal_a else RT(2*a-1)
-            A,B,den=kernel_models(a,u,RT(T),P,VT(T),terminal_a=terminal_a)
+            T,tau,_=clocks(a,one,role)
+            A,B,den=kernel_models(a,u,RT(T),RT(tau),VT(T),role)
             q=resultant(A,B,u)
             assert q is not None
             return q/sep(den)
-        ker=newton([ker_value(a0+j*h)for j in range(16 if terminal_a else 17)],a0,h,u)
+        ker=newton([ker_value(a0+j*h)for j in range(kg+1)],a0,h,u)
         sep(ker[-1])
         for a in (one/16,27*one/16,83*one/32,101*one/32):
             assert (peval(ker,a)-ker_value(a)).contains0()
@@ -512,7 +547,7 @@ def old_cover(tau_b=False,terminal_a=False):
             p=pr["numeric_det"]([[v[0]for v in r]for r in ss])
         fac=H**27*(3*a-5)**2*Gb**6*th**2*peval(B40,a)**2
         if extended:fac*=peval(infinity,a)**2*peval(ker,a)**2
-        if tau_b:fac*=(a-2)**6*(4*a**3-24*a*a+39*a-17)**4
+        if d_a or d_one:fac*=(a-(3 if d_one else 2))**6*(4*a**3-24*a*a+39*a-17)**4
         return p/sep(fac)
     for i in range(no+1):
         v.append(value(a0+i*h))
@@ -537,25 +572,18 @@ def old_cover(tau_b=False,terminal_a=False):
     boxes=[(clip(a),mode)for a,_,mode in aa]
     polys=[[],*[list(map(clip,v))for v in restore]]
     seen=[sum(mode==j for _,mode in boxes)for j in range(len(restore)+1)]
-    if tau_b:
-        assert len(seen)==5 and seen[1:]==[2,5,24,10]
-        print('Core/restore box counts:',seen,flush=True)
-    elif terminal_a:
-        assert len(seen)==5 and seen[1:]==[4,3,21,10]
-        print('Core/restore box counts:',seen,flush=True)
-    else:assert seen==[145,2,3,22]
+    assert tuple(seen)==OLD_BOX_COUNTS[role],seen
+    print('Core/restore box counts:',seen,flush=True)
     return denbits,boxes,polys
 
-def lift_old(denbits,boxes,polys,tau_b=False,terminal_a=False):
+def lift_old(denbits,boxes,polys,role=DEFAULT_ROLE):
     u,data,Ball,pr=setup(1536)
     one,zero,sep,peval,cover,tighten,margin=(u[k]for k in ("one","zero","sep","peval","cover","tighten","margin"))
-    R=u["RT"](one)
     times=monotonic()
     e0=-4*one+one/512;eh=one/4
     RT=u["RT"]
-    da,db,dk,dp,dd,dw,dc=((40,45,20,17,42,63,8) if terminal_a else
-                          (40,45,20,19,40,60,6) if tau_b else (34,39,17,16,37,64,6))
-    more=[rows(a,u,RT(a) if terminal_a else R,True,tau_b=tau_b,terminal_a=terminal_a)
+    da,db,dk,dp,dc,dd,dw,*_=SHAPES[role]
+    more=[rows(a,u,RT(clocks(a,one,role)[0]),True,role=role)
           for a in (e0+j*eh for j in range(dw+1))]
     def tab(f,ny,na):
         return [newton([(v[j] if j<len(v)else zero) for v in (f(r)for r in more[:na+1])],e0,eh,u)
@@ -575,14 +603,14 @@ def lift_old(denbits,boxes,polys,tau_b=False,terminal_a=False):
     rb=lambda t:Ball(t[0]<<up,t[1]<<up)
     olds=[list(map(rb,p))for p in polys]
     aa=[(rb(t),olds[mode],mode)for t,mode in boxes]
-    Bp=unused_old_terminal_poly(u,tau_b=tau_b,terminal_a=terminal_a)
+    Bp=unused_old_terminal_poly(u,role)
     cnt=[0,0,0,0,0,0]
     nc=sum(mode==0 for _,_,mode in aa)
     bad=[];tail=[]; core=None
     for i,(a0,ap,mode) in enumerate(aa):
         if i==nc:
             core=cnt[:]
-            if tau_b or terminal_a:print("Core",nc,"old boxes; paid lift counts",core,"bad / tail",len(bad),len(tail),flush=True)
+            if role!=DEFAULT_ROLE:print("Core",nc,"old boxes; paid lift counts",core,"bad / tail",len(bad),len(tail),flush=True)
             else:
                 assert core==[13,0,0,26,26,0] and not bad and not tail,(core,bad,tail)
                 print("Core 145 old boxes: 13 joint bands and 26 strict early cuts.",flush=True)
@@ -594,7 +622,7 @@ def lift_old(denbits,boxes,polys,tau_b=False,terminal_a=False):
             bad.append((i,"old guard",a0))
             print("bad",bad[-1],flush=True)
             continue
-        W,N,k,Cpa,PP,Op,th,lam,cutb,cutw=rows(a,u,RT(a) if terminal_a else R,True,tau_b=tau_b,terminal_a=terminal_a)
+        W,N,k,Cpa,PP,Op,th,lam,cutb,cutw=rows(a,u,RT(clocks(a,one,role)[0]),True,role=role)
         W,N,*rest=map(lambda p:eval_a(p,a),raw_tables)
         k0,k1,d,n,*rest=rest
         Cpa=rest[:3];PP=rest[3:6];cutb,cutw=rest[6:]
@@ -608,7 +636,7 @@ def lift_old(denbits,boxes,polys,tau_b=False,terminal_a=False):
             W,N=quo(W,lam),quo(N,lam)
         elif mode==2:
             # Exact cofactor/recenter identities at Gb=0. Physical y≠b.
-            g=[-a if tau_b else -(2*a-1),one]
+            g=[-clocks(a,one,role)[2],one]
             W=quo(quo(W,g),g);N=quo(quo(quo(N,g),g),g)
         elif mode==3:
             if not margin(d[-1]):
@@ -629,7 +657,7 @@ def lift_old(denbits,boxes,polys,tau_b=False,terminal_a=False):
                 W=quo(W,g)
         elif mode==4:
             # Only the exactly vanishing first-clock infinity coefficients.
-            assert (tau_b or terminal_a) and W[-1].contains0() and N[-1].contains0()
+            assert role!=DEFAULT_ROLE and W[-1].contains0() and N[-1].contains0()
             W,N=W[:-1],N[:-1]
         pp,qq=(W,N)if margin(W[-1])else (N,W)
         yy=joint_cover(pp,qq,Ball,either=(cutb,cutw))
@@ -707,20 +735,37 @@ def lift_old(denbits,boxes,polys,tau_b=False,terminal_a=False):
                 if margin(peval(CC,vv))or margin(peval(EE,vv))or margin(zden*vv-znum):
                     cnt[4]+=1
                     continue
-                rc=read_third(a,y,z,u,data,w_given,tau_b=tau_b,terminal_a=terminal_a)
+                rc=read_third(a,y,z,u,data,w_given,role=role)
                 if rc[0]=="early":cnt[4]+=1
                 elif (cb0 or rc[2]) and (cw0 or rc[3]):cnt[5]+=1
                 else:tail.append((i,a,y,z,rc,bool(cb0),bool(cw0)))
                 print("lift",i,mode,a,y,z,rc[0],bool(rc[2]),bool(rc[3]),flush=True)
         if i%4==0:print("processed",i,mode,cnt,monotonic()-times,flush=True)
     assert core is not None and cnt[2]==0 and not bad and not tail,(cnt,bad,tail)
-    if terminal_a:
-        print("Affine zero-mask terminal a, penultimate 1: all joint and paid lifts cut.",cnt,flush=True)
-    elif tau_b:
-        print("Affine zero-mask terminal 1, penultimate b: all joint and paid lifts cut.",cnt,flush=True)
-    else:
-        print("Affine zero-mask terminal 1, penultimate a: 145+2+3+22 old boxes; all joint and paid lifts cut.",cnt,flush=True)
-def check_formal_residue(tau_b=False,terminal_a=False):
+    labels=("1","a","b")
+    T,d=role
+    print(f"Affine zero-mask terminal {labels[T]}, penultimate {labels[3-T-d]}: all joint and paid lifts cut.",cnt,flush=True)
+
+def check_formal_residue(role=DEFAULT_ROLE):
+    d_one,d_a=(role[1]==0),(role[1]==1)
+    if d_one or d_a:
+        from sympy import QQ
+        from sympy.polys.rings import ring
+        K,a=ring('a',QQ)
+        shared=run_path(str(Path(__file__).resolve().with_name('sdirk16-affine-linked-terminal-one-third-replay.py')))
+        A,X,G,D,S2,e,H,_,b,Q,Kn,Cn,J,_,_=shared['affine'](K,a,[K.zero]*7)
+        assert Kn[2,].gcd(e)==K.one and J(X*Kn).evaluate(X,b).gcd(e)==K.one
+        assert not (J(Kn)-Kn).evaluate(X,b).rem(e)
+        if d_one:
+            P=Q.exquo(X-1)
+            L=(Kn-G(Kn[2,])*P).exquo(G(S2))
+            assert L==-G(D)-G((3*a-5)*(a-3))*(X-G(a))
+            (2*G(H)*(X-1)-G(Kn[2,])*Cn).exquo(G(S2))
+            assert Kn.evaluate(X,K.one)==D and Cn[1,].evaluate(a,3)==-24
+            assert Cn.evaluate(X,K.one)==(a-3)*S2*(4*a*a-7*a+1)
+        else:
+            assert Cn[1,].evaluate(a,2)==-6
+            assert Cn.evaluate(X,a)==-(a-2)*(a**5-14*a**4+60*a**3-90*a*a+45*a-6)
     p=1000033
     from math import isqrt
     assert all(p%d for d in range(2,isqrt(p)+1))
@@ -781,7 +826,7 @@ def check_formal_residue(tau_b=False,terminal_a=False):
         if h is not None:return h
         n,m=len(f)-1,len(g)-1
         return det([[zero]*j+l[::-1]+[zero]*(k-j-1)for l,k in ((f,m),(g,n))for j in range(k)])
-    mm=list(map(M,[3,5,7,11,19,29,43]))
+    mm=list(map(M,[2,3,11,13,17,23,37] if d_one else [2,3,7,13,23,41,67] if role==(2,1) else [3,5,7,11,19,29,43]))
     def mean(f):return sum(mm[i]*v for i,v in enumerate(f))
     u=dict(one=one,zero=zero,sep=sep,margin=margin,peval=peval,add=add,scale=scale,sub=sub,mul=mul,quo=quo,M=mean)
     from itertools import product
@@ -795,7 +840,6 @@ def check_formal_residue(tau_b=False,terminal_a=False):
     V0=solve([zero,zero,zero,one,zero]);V1=solve([zero,zero,zero,zero,one])
     def VT(x):return [v0+x*v1 for v0,v1 in zip(V0,V1)]
     u.update(RT=RT,VT=VT,R0=R0,R1=R1,R2=R2)
-    R=RT(one)
     def trim(f):
         while len(f)>1 and not f[-1]:f.pop()
         return f
@@ -812,7 +856,7 @@ def check_formal_residue(tau_b=False,terminal_a=False):
     h1,h2,h3=[-one,one],[-2*one,one],[-3*one,one]
     H=mul(mul(mul(h1,h1),h1),mul(mul(h2,h2),h3))
     h=[-5*one,3*one]
-    gb=([-6*one,45*one,-90*one,60*one,-14*one,one] if tau_b else
+    gb=([one,-7*one,4*one] if d_one else [-6*one,45*one,-90*one,60*one,-14*one,one] if d_a else
         [-9*one,23*one,-14*one,2*one])
     E=[-17*one,39*one,-24*one,4*one]
     def mpow(v,k):
@@ -820,9 +864,9 @@ def check_formal_residue(tau_b=False,terminal_a=False):
         for i in range(k):r=mul(r,v)
         return r
     aa=M(-2000)
-    graph_cap,tail_k,tail_P,tail_N,tail_C,thd=((98,20,17,45,8,6) if terminal_a else
-        (98,20,19,45,6,4) if tau_b else (83,17,16,39,6,4))
-    pairs=[rows(a,u,RT(a) if terminal_a else R,include_BR=True,tau_b=tau_b,terminal_a=terminal_a)
+    _,tail_N,tail_k,tail_P,tail_C,_,_,ng,_,thd,kg,jg=SHAPES[role]
+    graph_cap=5*tail_k-2
+    pairs=[rows(a,u,RT(clocks(a,one,role)[0]),include_BR=True,role=role)
            for a in (aa+i for i in range(graph_cap+7))]
     theta=trim(newton([r[-3] for r in pairs[:thd+1]],aa,one,u))
     assert len(theta)==thd+1
@@ -831,51 +875,54 @@ def check_formal_residue(tau_b=False,terminal_a=False):
     assert len(B)==graph_cap+1
     assert all(peval(B,aa+i).x==sres(r[2][2],r[2][3],u).x for i,r in enumerate(pairs))
     B40=trim(quo(quo(quo(quo(B,mpow(H,5)),mpow(h,2)),gb),mpow(theta,2)))
-    Bp=unused_old_terminal_poly(u,tau_b=tau_b,terminal_a=terminal_a)
-    if tau_b:
-        B40=trim(quo(B40,h2))
+    Bp=unused_old_terminal_poly(u,role)
+    if d_a or d_one:
+        B40=trim(quo(B40,h3 if d_one else h2))
         B32=trim(quo(quo(B40,mpow(Bp,2)),mpow(E,2)))
-        assert len(B40)==53 and len(B32)==39
         assert len(gcd(B32,E))==1
         assert all(len(gcd(E,q))==1 for q in (H,h,gb,theta))
     else:
-        assert len(B40)==(52 if terminal_a else 41)
         B32=trim(quo(B40,mpow(Bp,2)))
-        assert len(B32)==(40 if terminal_a else 33)
-        if terminal_a:assert len(gcd(B32,E))==1
+        if role[0]!=0:assert len(gcd(B32,E))==1
+    assert len(B40)==ng+1 and len(B32)==len(B40)-2*(len(Bp)-1)-(6 if d_a or d_one else 0)
     assert all(len(gcd(B40,q))==1 for q in [H,h,gb,theta])
     assert len(gcd(B32,Bp))==1
     assert len(gcd(B32,[i*v for i,v in enumerate(B32)if i]))==1
-    expected=([451433,456688,582011,5595] if terminal_a else
-              [563111,324464,624070,151375] if tau_b else [798873,324464,916031,79252])
-    assert [f[-1].x for f in (B,theta,B40,B32)]==expected
+    leading={
+        (0,2):(798873,324464,916031,79252), (0,1):(563111,324464,624070,151375),
+        (1,2):(451433,456688,582011,5595), (1,0):(837576,535970,None,534045),
+        (2,1):(788057,91456,62104,297704), (2,0):(784716,143814,None,355516),
+    }[role]
+    assert all(c is None or p[-1].x==c for p,c in zip((B,theta,B40,B32),leading))
 
-    if tau_b or terminal_a:
+    if jg:
         g2=trim(newton([r[2][2][2]for r in pairs[:tail_k+1]],aa,one,u))
         n3=trim(newton([r[2][3][3]for r in pairs[:tail_k+1]],aa,one,u))
         infinity=add(g2,n3)
         print("J infinity degree, lead",len(infinity)-1,infinity[-1],flush=True)
-        assert len(infinity)==21 and infinity[-1].x==(864691 if terminal_a else 469994)
+        jlead,klead={(0,1):(469994,401884),(1,2):(864691,28748),
+                    (1,0):(817947,640305),(2,1):(47820,260204),
+                    (2,0):(543378,561154)}[role]
+        assert len(infinity)==jg+1 and infinity[-1].x==jlead
         assert all(len(gcd(infinity,q))==1 for q in (g2,H,h,theta,gb,E,B40))
         assert len(gcd(infinity,[i*v for i,v in enumerate(infinity) if i]))==1
         print("Reciprocal infinity divisor coprime to graph/old factors and g2, Delta",flush=True)
+        cap0,cap1=(8,9) if d_one else (12,13) if role==(2,1) else (12,10) if d_a else (9,10)
         kv=[]
-        cc=15 if terminal_a else 16
-        for i in range(39 if terminal_a else 45):
+        for i in range(2*(cap0+cap1)+1):
             a=aa+i
-            T=a if terminal_a else one
-            P=RT(one) if terminal_a else RT(2*a-one)
-            A,F,s=kernel_models(a,u,RT(T),P,VT(T),terminal_a=terminal_a)
+            T,tau,_=clocks(a,one,role)
+            A,F,s=kernel_models(a,u,RT(T),RT(tau),VT(T),role)
             kv.append((A,F,sep(s)))
-        ker=trim(newton([sres(A,F,u)/s for A,F,s in kv[:cc+1]],aa,one,u))
-        assert len(ker)==cc+1 and ker[-1].x==(28748 if terminal_a else 401884)
-        assert all(peval(ker,aa+i).x==(sres(A,F,u)/s).x for i,(A,F,s)in enumerate(kv))
+        ker=trim(newton([sres(A,F,u)/s for A,F,s in kv[:kg+1]],aa,one,u))
+        assert len(ker)==kg+1 and ker[-1].x==klead
+        assert all(peval(ker,aa+i).x==(sres(A,F,u)/s).x for i,(A,F,s) in enumerate(kv))
         assert len(gcd(ker,quo(B32,ker)))==1
         assert len(gcd(ker,[i*v for i,v in enumerate(ker) if i]))==1
-        for k,n in ((0,9),(1,10)) if terminal_a else ((0,12),(1,10)):
+        for k,n in ((0,cap0),(1,cap1)):
             lc=trim(newton([item[k][2]for item in kv[:n+1]],aa,one,u))
             assert len(gcd(ker,lc))==1
-        print("Kernel graph divisor: degree, lead, divisibility and finite residue roots checked",cc,flush=True)
+        print("Kernel graph divisor: degree, lead, divisibility and finite residue roots checked",kg,flush=True)
     def dy(f):return [i*v for i,v in enumerate(f) if i]
     def poly(f,cap):
         P=trim(newton([f(r)for r in pairs[:cap+1]],aa,one,u))
@@ -884,7 +931,7 @@ def check_formal_residue(tau_b=False,terminal_a=False):
     dscale=[-2*one,10*one,-7*one,one]
     s2=[2*one,-4*one,one]
     BR=[poly(lambda row:row[-1][k],18)for k in range(3)]
-    L2=poly(lambda row:row[-2][2],tail_P)
+    L2=poly(lambda row:row[-2][2],20 if d_one else tail_P)
     disc=sub(mul(BR[1],BR[1]),scale(mul(BR[2],BR[0]),4))
     assert len(gcd(theta,dy(theta)))==1 and len(gcd(theta,L2))==1
     assert len(gcd(Bp,dy(Bp)))==1
@@ -919,12 +966,11 @@ def check_formal_residue(tau_b=False,terminal_a=False):
         assert N[9] and N[5] and not any(N[:5])
         print('H tail units',t,[N[9],N[5],n[2],n[3],peval(L1,x+y)])
     t=M(5)/3
-    assert rows(t,u,RT(t) if terminal_a else R,tau_b=tau_b,terminal_a=terminal_a)[2][2][2]
+    assert rows(t,u,RT(clocks(t,one,role)[0]),role=role)[2][2][2]
     print('h=0: common R/G minor degree two')
 
 if __name__=="__main__":
-    assert argv[1:] in ([],["--penultimate-b"],["--side-a-penultimate-one"])
-    tau_b=argv[1:]==["--penultimate-b"]
-    terminal_a=argv[1:]==["--side-a-penultimate-one"]
-    check_formal_residue(tau_b,terminal_a)
-    lift_old(*old_cover(tau_b,terminal_a),tau_b=tau_b,terminal_a=terminal_a)
+    shared=run_path(str(Path(__file__).resolve().with_name('sdirk16-affine-linked-terminal-one-third-replay.py')))
+    role=shared['OLD_ROLES'][tuple(argv[1:])]
+    check_formal_residue(role)
+    lift_old(*old_cover(role),role=role)

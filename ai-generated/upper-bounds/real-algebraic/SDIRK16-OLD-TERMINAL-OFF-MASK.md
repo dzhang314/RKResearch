@@ -3095,3 +3095,221 @@ Restore all eligible \(\Theta_a,G_b,B_{39},J_\infty\) fibres by the exact same o
 The sealed degree-307 core cover uses 470 directed subdivision nodes, yielding 137 core old boxes. The four eligible restores give \(4+3+21+10\) old boxes in the stated order. On all 175 boxes the directed joint y cover of the two common equations and the union of the two licensed third comparisons is empty. There are no second-clock lifts, unresolved pivots, or unresolved tail boxes. The two physical third placements are covered without exchanging the actual terminal or penultimate.
 
 Run \(\texttt{sdirk16-affine-linked-terminal-one-third-replay.py --side-a-penultimate-one}\) and \(\texttt{sdirk16-affine-linked-terminal-one-old-a-exclusion.py --side-a-penultimate-one}\). The shared options use the same sealed head and contain no stored root boxes. No other side or non-old penultimate role or unrestricted stage count follows.
+
+## The remaining regular linked affine zero-mask roles with old penultimate
+
+Keep the real ordinary order-ten sealed width-sixteen, regular affine,
+linked zero-mask physical chart and the prior true feed, isolation,
+nonzero-share/adjoint, distinctness and defect hypotheses. Both starts
+\(y,z\) are non-old. Write \(T\) for the old terminal, \(\tau\) for its
+old penultimate, and \(d\) for the remaining old label. The three
+remaining choices below are impossible. In each row the middle order
+is either \((d,w)\) or \((w,d)\).
+
+| \(T\) | \(\tau\) | \(d\) | Replay option |
+| --- | --- | --- | --- |
+| \(a\) | \(b\) | \(1\) | \(\texttt{--side-a-penultimate-b}\) |
+| \(b\) | \(1\) | \(a\) | \(\texttt{--side-b-penultimate-one}\) |
+| \(b\) | \(a\) | \(1\) | \(\texttt{--side-b-penultimate-a}\) |
+
+### Literal terminal and actual early rank
+
+In every row use \(R=R_T\), \(P=Q/(X-d)\) and the actual
+\(\Delta_T(F)=\mathcal M((X-T)\mu F)\). The genuine endpoint combination
+\(G\) is supported on \(T,\tau\) with its pure correction removed, so its
+strict primitive change is supported at \(T\). The two paid moment
+rows have kernel \(\operatorname{span}(R_T,R_\tau,V_T)\); the complementary
+pivots are \(P(d)\) on \(R_d\) and \(1-T\) on \(V_1\). The existing
+\(\beta,R_T(d),\omega,P_2\) guards apply.
+
+If \(d\) is actually third, use the established adjacent swap to rule out a
+zero tap from \(z\). If \(w\) is third with zero \(z\)-tap, the two paid
+strict primitive reads are supported only on old labels; the old isolators
+in (8) apply with the terminal-unit term at \(i=T\). This argument does not
+use which old label is penultimate. The existing terminal-\(a\) replay
+gives 29 old boxes and 81 first-clock cuts \(>2^{-17}\). At \(T=b\) the
+unit term is at \(b\), not \(1\) or \(a\). The normalized \(1,b\) cubics
+still have old cap 16: the possible extra leading coefficient at \(b\)
+comes only from the model-independent unit term. Its exact \(E_b\)
+division holds since at that pole \(K_n(b)=f_n(b)=0\) and
+\(\mu((X-y)K_n)+\mu^2K_n=(X-y-2)f_n-K_n\).
+The same \(18,10,5\) centre factors leave degree 63 from the padded
+degree 96. The 37 old boxes give 111 first-clock cuts \(>2^{-18}\).
+No claim about the tap into a fourth \(w\) is needed.
+
+Rank loss now implies the two Cramer equations on
+\(\mu((X-y)K-r\mu K)\) with this \(P,\Delta_T\), since the actual
+third gain is nonzero. The linked response \(\delta\ne0\) permits
+\(r=(z-y)V_z/\delta\), including \(V_z=0\). The two old-pole units and
+the unchanged identity \(c_sf_n+C_nK_n=2HQ\) give the exact \(H^2\)
+factor in the affine cross-minor as above. For \(d=a\), the degree-eight
+Cramer denominator has no real zero; the reduced degree-20 cover
+has six actual \(R_b\) cardinal cuts \(>2^{-8}\). For \(d=1\), the
+degree-nine denominator has one pole box in each role. Its numerator
+separates by \(>1/8\) at \(T=a\) and \(>2^9\) at \(T=b\). The reduced
+degree-23 cover gives respectively 11 and nine actual cardinal cuts
+\(>2^{-6}\), always with the literal terminal interpolation.
+Thus the early pencil has rank three and \(g=k_2\ne0\) at a frame.
+
+### A shared polynomial frame, with the exact unused-1 normalization
+
+Use \(G=(X-d)(K_n I+PU)\); then \(F_G=2D(X-d)I\) and \(U_G=-U\).
+The correction row is \((2H(y-d),2Hy(y-d),C_n(y),yC_n(y))\).
+At \(D=0\) the frame kernel \(I=X-b,\ U=2(3a-5)(X-d)\)
+kills the two moment rows and correction; the endpoint numerator
+has the same \(D\) factor. For \(d=a\) the \(S_2=0\) frame kernel
+\(I=X-1,\ U=-K_n/(X-b)\) gives the usual \(S_2\) factor.
+Use the exact minor divisor \((a-1)^2D^2S_2^2E_b\), and endpoint
+divisor \(DS_2(X-y)\), in that row.
+
+When \(d=1\), \(P=(X-a)(X-b)\) and
+\(K_n=k_2^*P+S_2L_s\), \(k_2^*=[X^2]K_n\),
+\(L_s=-D-(3a-5)(a-3)(X-a)\), by the old values at \(a,b\).
+Also \(2H(X-1)-k_2^* C_n\) is divisible by \(S_2\), by reducing
+\(c_sf_n+C_nK_n=2HQ\) and cancelling monic \(P\).
+The coordinate change \((I,U)\mapsto (S_2I,U+k_2^*I)\) keeps
+both moment rows and the normalized correction polynomial.
+For signed cofactors it gives \(I=S_2I'\),
+\(U=S_2^2U'-k_2^*S_2 I'\), where \(I',U'\) are the new cofactor
+coordinates. Thus the original G row and endpoint numerator
+have \(S_2^2\) as a factor: also use \(c_s=3DS_2\) in the primitive
+and second endpoint terms. Relative to the usual frame remove
+one more \(S_2\) from each of the normalized minors and endpoint.
+This proof is independent of which of \(a,b\) is terminal.
+
+The old coefficient caps are as follows. The common y pads
+and the leading \(X\) b-column relation \(2n_\infty=(y-5)g_\infty\)
+are unchanged. The common leading binary factor of pad two gives
+the two-unit loss at old infinity in the last two columns.
+
+| Remaining old \(d\) | \(I,U\) caps | G row | Terminal row | normalized minors/endpoint/compatibility | graph/outer caps |
+| --- | --- | --- | --- | --- | --- |
+| \(a\) | \(13,15\) | 20 | 15 | \(23,20,8\) | \(113,769\) |
+| \(1\) | \(13,14\) | 19 | 15 | \(20,18,8\) | \(98,680\) |
+
+### Shared centres, kernel factors, and exact restoration
+
+Set \(G_d=G_a=-C_n(a)/(a-2)\) for \(d=a\), and
+\(G_d=G_1=4a^2-7a+1\) for \(d=1\), with
+\(C_n(1)=(a-3)S_2G_1\). At \(G_d=0\) centre at \(y=d\).
+The correction row and \(f_n(y)\) have first ideal order;
+the graph and outer orders are one and six. This family is
+eligible and only its exact \(y-d\) powers are removed in the lift.
+
+At \(E_b=0\) both shapes have \(P\) divisible by \(X-b\).
+Write \(P=(X-\ell)(X-b)\) and take
+\(I=X-\ell,\ U=-K_n/(X-b)\) in the residue. In the local
+quadratic ideal generated by \(E_b\) and \(\rho=f_n/(X-b)\bmod E_b\)
+this kills the moment and correction rows, and \(\widehat G\) vanishes.
+The leading coefficient of \(\rho\) and \(J(XK_n)(b)\) are units
+modulo \(E_b\). Subtract the proportional old-b pole part of the
+terminal model row against the X row, and divide by \(E_b\) before
+using the X/G pole proportionality in the normalized minors.
+Both graph minors and the endpoint coefficients then belong to that
+ideal. Thus \(W,N\) have order two by the exact \(\Delta W\)
+identity and their definitions. The monic quadratic factor lemma
+gives the graph power \(E_b^2\) and outer power \(E_b^8\).
+This old pole is forbidden, not restored.
+
+At a pole \(t=a-a_0\) of \(H\), centre at \(Y=y+C_{n,0}/C_{n,1}\)
+and set \({\cal I}_j=(t^j,Y)\). Write \(h=\operatorname{ord}_tH\).
+Set \(e=1\) when \(d=a,a_0=2\), or \(d=1,a_0=3\), and \(e=0\)
+otherwise. At the extra centre \(H(y-d)\) and \(f_n(y)\) gain one
+order, since \(y_*-d\in(t)\), \(Q(d)=0\), and
+\(c_sf_n+C_nK_n=2HQ\). The exact subtracted columns give
+\(g/H\in{\cal I}_{h+e}\), \(n\in{\cal I}_h{\cal I}_{h+e}\);
+\(C_j\in{\cal I}_h\), \(P_j\in{\cal I}_{h+e}^2\).
+No order is inferred for the two unshifted other minors.
+With the generic unit \(\Delta\), the exact \(\Delta W\) identity
+gives \(W\in{\cal I}_h^3{\cal I}_{h+e}^2\), and directly
+\(N\in{\cal I}_h^2{\cal I}_{h+e}^3\).
+For \({\cal I}_h^p{\cal I}_{h+e}^q\), the coefficient of \(Y^j\)
+has order at least \(h(p+q-j)_++e(q-j)_+\). Applying the same
+Sylvester height count to the two layers gives \(25h+6e\).
+The independently checked simple noncentral tail adds \(2h\)
+and its removed factor is a unit at the centre. In the graph,
+extract \(H^3\) by scaling \(g\); the first two columns of
+\((g/H,n)\) then cost at least \(2h+e\), from the constant
+orders \(h+e,2h+e\) and the \(n\) linear order \(h\).
+This gives graph \(5h+e\) and outer \(27h+6e\).
+
+Put \(\Theta_T=(H/D)B_{R_T}'(a+1)\).
+The already proved \(3a-5,\Theta_T\) quadratics and the terminal
+ratio \(R_T(d)\) use the same local graph argument. The graph
+residual \(B\) comes after dividing
+\[
+ H^5(a-a_*) (3a-5)^2\Theta_T^2G_d E_b^2R_T(d)^2,\qquad
+ a_*=2\ (d=a),\quad a_*=3\ (d=1).
+\]
+Use the graph square and the reciprocal \(J_\infty^2\) as in the
+preceding roles. The endpoint unshifted coefficients still have
+y-degree at most four. The reciprocal restore removes only the
+two exactly vanishing leading y coefficients.
+
+For the further kernel component use
+\(F_0=R_T(d)R_\tau-R_\tau(d)R_T\) and
+\(F_1=R_T(d)V_T-V_T(d)R_T\).
+When \(d=1\) first divide \(F_0\) by \(a-1\); the divided
+\(R\)-pair exterior has old coefficients \(1,a+b,ab\) up to
+orientation. The normalized correction quadratics have exact
+degree caps and norm factors below. The \(d=a\) first correction
+retains the explicit \(a-1\) factor; for \(d=1\) the improved
+\(a=3\) correction orders use \(F_i(1)=0\) in the old interpolants.
+
+| \(d\) | \(B,J_\infty\) degrees | correction caps | exact factor of their padded norm | residual \(K\) |
+| --- | --- | --- | --- | --- |
+| \(a\) | \(45,23\) | \(12,13\) | \(H(a-1)^2(a-2)G_a E_b^2R_T(a)^2\) | 18 |
+| \(1\) | \(41,20\) | \(8,9\) | \(H(a-3)G_1 E_b^2R_T(1)^2\) | 15 |
+
+Complement the two models by adjusted \(R_d,V_1\) columns, with
+paid pivots \(R_T(d)P(d), R_T(d)(1-T)\). The cofactor is linear
+in the two corrections; at their simple generic finite common
+root \(g,n\) have first order and \(W,N\) second order. Thus
+\(K\mid B\) and there is an additional \(K^2\) beyond the graph
+square. The exact modular banks verify these degree, generic
+unit, coprimality, finite-root and separate tail witnesses for
+each literal \(T,\tau,d\). The identities specialize by guarded
+leading factors to the sealed head; no genericity of its
+actual clocks or moments is assumed.
+
+The exact outer divisor is therefore
+\[
+ H^{27}(a-a_*)^6(3a-5)^2\Theta_T^2G_d^6 E_b^8
+ R_T(d)^4 B^2 J_\infty^2 K^2 .
+\]
+Restore only the four eligible families \(\Theta_T,G_d,B,J_\infty\)
+by the exact offset, old-clock, common-linear and reciprocal
+rules; \(K\) already lives inside \(B\).
+
+### Paid third alternatives and exact real covers
+
+Use the actual unused old label \(d\) in (9)–(10) and \(R_T\)
+throughout. With \(F_G=2D(X-d)I\), the scaled cubic uses
+\(c_s f_n/K_n(d)\) in the correction term: \(-3f_n\) at \(d=a\),
+or \(3S_2 f_n\) at \(d=1\). Give both the cubic and \(\widehat G\)
+the same further quotient, \(DS_2\) or \(DS_2^2\) respectively.
+The old caps of the two direct paid reads are \(45,66\) for \(d=a\)
+and \(38,58\) for \(d=1\); y caps are \(6,11\).
+An actual pair must satisfy the union of the two third comparisons,
+not their intersection.
+
+| \(T,\tau\) | reduced degree | Bernstein nodes | core old boxes | exact restores \(\Theta_T,G_d,B,J_\infty\) | total |
+| --- | --- | --- | --- | --- | --- |
+| \(a,b\) | 302 | 372 | 114 | \(4+2+19+8\) | 147 |
+| \(b,1\) | 337 | 544 | 175 | \(4+5+23+15\) | 222 |
+| \(b,a\) | 302 | 398 | 132 | \(4+2+23+12\) | 173 |
+
+Every joint directed first-clock cover on these old boxes is
+empty. There are no second-clock lifts, unresolved pivots or
+tails. Run both \(\texttt{sdirk16-affine-linked-terminal-one-third-replay.py}\)
+and \(\texttt{sdirk16-affine-linked-terminal-one-old-a-exclusion.py}\)
+with the matching option in the first table. All modes share
+the existing sealed head, projection and directed-cover routines;
+the three prior role computations remain unchanged.
+
+Together with the preceding cases, this excludes the stated
+**regular affine linked zero-mask chart when the terminal and
+penultimate are both old**. A non-old penultimate, other mask
+inventories, singular old families and unrestricted width are
+outside this conclusion. This is a written exact-arithmetic
+result, not a Lean certificate.

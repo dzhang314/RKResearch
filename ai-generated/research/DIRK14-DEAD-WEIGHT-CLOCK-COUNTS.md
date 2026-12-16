@@ -16205,13 +16205,13 @@ rank-one transfers, are unchanged.
 
 The actual passive fifth and sixth are \(z\mathcal P_1,z\mathcal P_2\),
 with true fifth lifts of \(z,Cz\), literal-origin read zero, and genuine
-fourth lifts of the removed coordinate inputs. The proper seeded measurements are distinct and from \(S\), with at
-most one passive extra at a repeated clock. Assume a nonzero typed
-contrast if that repeat occurs, and make its spare seed zero:
-if the earlier mate is seeded, subtract its row times the ratio of
-carried seeds from the later row. This causal similarity commutes with
-the clock and leaves the hidden fourth lifts in place. The zero-seed spare
-still has nonzero \(z\)-read. The no-repeat case of §18.27 needs no shear.
+fourth lifts for the removed coordinate inputs. There are at least
+four seeded passive proper labels from \(S\), and all other nonliteral
+passive clocks also belong to \(S\). Clear any later seed using the first
+seeded row of its clock. This causal similarity commutes with the clock
+and carries the actual word flags without changing the hidden fourth
+lifts. An active raw is a passive seed-zero site with nonzero \(z\).
+It need not have a seeded mate.
 
 Let \(R\) be the first four proper seeded passive clocks, \(T\) their
 first three, and \(K_U=XP_U\). At seeded sites use seed-divided reads.
@@ -16223,7 +16223,7 @@ on \(R\) as a sixth, including the last physical row of each crop. The
 fixed proper hull integrals are nonzero, so every \(z_x\) on \(R\) is
 nonzero. Write \(c_x=JK_T(x)/P_T'(x)\), \(b_x=JK_R(x)/P_R'(x)\).
 
-**No spare before the fourth read.** Fit the two actual fifths \(z,Cz\)
+**No active raw through the fourth read.** Fit the two actual fifths \(z,Cz\)
 on \(0,R\) by degree-four polynomials and compensate their hidden
 inputs. Their true sixth primitives give \(Jp_j\) on \(R\).
 Set \(r_x=1/z_x\). The first two hull tests give
@@ -16241,9 +16241,9 @@ homogeneous quartics
 The invertible homogeneous Sylvester excludes the nonzero reciprocal
 pair without excluding an affine chart or dropping any factor.
 
-**Spare before the fourth read.** The genuine \(JK_R\) sixth has zero
-at the physical spare, so its multiplier in \(z\mathcal P_2\) vanishes at
-\(\tau\). If \(\tau\in R\), its seeded read contradicts the fixed hull
+**One active raw clock through the fourth read.** The genuine \(JK_R\)
+sixth has zero at each earlier active raw, so its multiplier in
+\(z\mathcal P_2\) vanishes at their common clock \(\tau\). If \(\tau\in R\), its seeded read contradicts the fixed hull
 integral there. Otherwise \(h=(C-\tau)z\) is a true fifth nonzero on \(R\),
 and \(JK_R/h\) is affine. Put \(r_x=1/h_x\). This and the earlier
 \(JK_T/z\) affine fit give three fixed rows
@@ -16253,14 +16253,29 @@ and \(JK_R/h\) is affine. Put \(r_x=1/h_x\). This and the earlier
 \]
 Their signed maximal minors give a fixed projective reciprocal vector,
 with all coordinates nonzero. Fit the real \(h\) on \(0,R\) by an
-anchored degree-four polynomial \(P_h\). It matches the physical spare:
-both scalar and true fifth reads there are zero. Compensate the hidden
+anchored degree-four polynomial \(P_h\). It matches all early raws:
+any active one is masked and any inactive one already reads zero. Compensate the hidden
 fourth inputs, advance and subtract \(\Delta P_h\). Its genuine sixth
 has zero spare read, so \(JP_h/h\) must also be affine on \(R\). The fixed
 reciprocal profile fails that test.
 
+**Two or more active raw clocks before the fourth read.** Every distinct
+active raw clock forces a root of the genuine quadratic multiplier of
+\(JK_R\). Three distinct roots are impossible. With two, \(\tau,\rho\notin R\)
+by the fixed nonzero seeded integrals, and on \(R\)
+\[
+       z_x\ \propto\ \frac{JK_R(x)}{(x-\tau)(x-\rho)} .
+\]
+The actual \(JK_T\) fifth needs an affine multiplier, so the quadratic
+coefficient of \((X-\tau)(X-\rho)JK_T/JK_R\bmod P_T\) is zero.
+Reduce in the finite free monic \(P_T\)-quotient at a place above \(5\),
+not in a Vandermonde matrix. The proper clocks reduce to \(3\),
+\(5JK_T\equiv X^5\) and \(5JK_R\equiv-(\sum_R x)X^5\), a unit
+since \(\sum_R x\equiv2\) and \(X\) is invertible there. The
+quadratic coefficient reduces to \(-1/\sum_R x\ne0\), a contradiction.
+
 **Replay.** The [shared runner](dirk14-six-proper-current-repeat-replay.py)
-mode \(\texttt{--four-passive-reads}\) checks both configurations. For
+mode \(\texttt{--four-passive-reads}\) checks the no-raw and one-clock configurations. For
 \(1237,100279\), respectively, the late-spare case has 60 roles and
 products \([421,1077,288,651]\), \([46488,51856,86282,39043]\);
 the early-spare case has 120 roles and
@@ -17890,23 +17905,9 @@ taps, zero degree-five scalar pools separate \(0,D\), and the
 two true \(z,Cz\) tests separate the remaining at-most-two
 \(z\)-pools. The annihilator is invariant, hence zero.
 
-**Two fourth lifts.** Clear the repeated \(D\)-seed causally as in
-§18.42; the active raws at \(a,\tau\) now both have zero seed.
-Through the first four distinct proper seeded reads \(R\) and
-their first three \(T\), the real fourth inputs pay \(JK_R\)
-and \(JK_T\), where \(K_U=XP_U\), at grades six and five.
-With zero or one active raw through the fourth read, the two
-§18.42 tests already apply. If both are there, the quadratic
-multiplier of \(JK_R\) has roots \(a,\tau\) outside \(R\).
-Thus on \(R\), the seed-divided \(z\) is proportional to
-\(JK_R/[(X-a)(X-\tau)]\). The true \(JK_T\) would require
-the quadratic coefficient of
-\((X-a)(X-\tau)JK_T/JK_R\bmod P_T\) to vanish.
-In the monic \(P_T\)-quotient at \(5\), the proper clocks reduce
-to \(3\), \(5JK_T\equiv X^5\) and
-\(5JK_R\equiv-(\sum_R x)X^5\), a unit there. The quadratic
-coefficient reduces to \(-1/\sum_R x\ne0\). No Vandermonde
-division is reduced at \(5\).
+**Two fourth lifts.** Use the shared §18.42 test on the five seeded
+proper measurements and the actual extras, including the seedless
+old (a). It does not require a seeded mate at a raw clock.
 
 **A fifth-only extra.** The genuine fourth projects nontrivially
 after both hidden coordinates are removed: otherwise the distinct
@@ -17946,3 +17947,41 @@ supporting reads of \(p\) on \(D\), where \(K\) vanishes.
 Together with §18.53 this excludes exactly the one-active
 seedless old-current branch. No new replay or broader \(M=0\)
 claim is made.
+
+
+### 18.55. Zero cubic pools at eleven cannot have two active blocks
+
+Keep the exact six-proper, twelve-dead, live-literal-origin
+ordinary DIRK14 width-twenty mask. Suppose the first proper
+weighted row is physical eleven at the repeated clock \(a\),
+\(M=0\), and exactly two strict proper numerical blocks have
+nonzero cubic reads. This inventory is impossible, with no
+restriction on the old \(a\)-scalar pool or the number of old
+\(a\)-copies. No other number of active blocks is excluded here.
+
+Both raw rows ignore each active block: use the zero cubic
+pools for \(\beta\) and the true \(\mathfrak w d,\mathfrak w Cd\)
+tests for \(\mathfrak w\). Causally concentrate the two cubes on
+their first nonzero heads. Their real coordinate lifts from
+\(d,Cd\) cost at most four. Focus the remaining actual \(\beta\)
+taps on \(D=S\setminus\{a\}\); the nonzero \(\omega_x\) give five
+seeded measurements there. The current is unchanged. Among
+seven strict passive proper sites there are at most two
+extras, regardless of which old \(a\)-seeds survive.
+
+The first two seeded passive proper labels and the two true
+fourth lifts pay the hull pair of §16.9, so the passive fifth
+has rank exactly two. A clock eigenline in it vanishes at every
+\(D\)-measurement by \(\beta\). Concentrate and compensate that
+true fifth input. There is one remaining passive fifth: if
+invariant, it supplies a fourth hidden fifth and the §18.34
+hull obstruction; otherwise its independent clock advance
+gives the exact rank-one fifth/sixth test of §16.7a. The five
+seeded \(D\)-measurements survive both comparisons.
+
+Without an eigenline the one-dimensional clock exit gives the
+actual passive \(z\mathcal P_1,z\mathcal P_2\), with true fifth
+lifts after restoring the two paid fourth inputs. Its extra
+sites, including an unmeasured or seed-zero old \(a\), are exactly
+the proper raw roles of §18.42. That shared test excludes the
+bank, with no new arithmetic.

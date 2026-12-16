@@ -1501,6 +1501,72 @@ the proved factors/restores differ. The previous
 \(\texttt{--old-penultimate-early-one-a}\) mode and the default and
 other opt-in modes retain their original computations.
 
+### Regular sole mask at \(a\) with old penultimate \(1\)
+
+Keep the same regular real affine fixed-head sole-mask chart and the
+physical and model nonvanishing hypotheses above, now with
+\(T=a,\ \tau=1,\ d=b\). The two starts are non-old, and either \(b\)
+or the third non-old clock can be next. The first model in (3) is
+\(P=V_a(b)R_1-R_1(b)V_a\). It vanishes at \(b\), so the same exact
+\(E_b\) division gives the first polynomial \(F=\widetilde B_P/E_b\)
+and the necessary equation \(F(y)=0\).
+
+Use the same scaled early equations (31), with the four-site cofactors
+from \(Q_T=Q/(X-a)\) and the actual terminal row \(R_a\).
+Here \(K_n(a)=-DS_2\), so the mask numerator is especially simple:
+\[
+        \rho_a(X)\coloneqq
+        \frac{3f_n(X)-C_n(X)}{X-a},\qquad f_n=(J-I)K_n .
+                                                              \tag{36}
+\]
+Indeed, subtract \(2H_0 Q_T\) from \(C_n K_n[X,a]\) and use
+\(3S_2D f_n+C_nK_n=2H_0Q\); the difference divides by \(K_n(a)\)
+to give (36). Its numerator vanishes at \(a\) identically.
+Thus \(L=\rho_a(y)\Omega_T(z)+C_n(y)N(y,z)\) is \(6D\) times
+the actual scalar equation (6). The compatibility is the same
+\((8H_0 E_b/D)\det(r_X,r_{R_T})\) from (31), now with \(T=a\).
+These are true nonzero scales in this chart.
+
+The exact affine formulas give old-degree cap six for \(L\) and for
+each monomial terminal model's compatibility numerator, both of
+bidegree at most \((2,2)\) in \((y,z)\). The coefficients of \(R_a\)
+have old degree at most two, so the compatibility numerator with
+that model has old degree at most eight. Since \(V_a\) is affine in
+\(a\) and \(R_1\) is fixed, the coefficients of \(P\) have old
+degree at most five. The normalized monomial \(B\)-model has old
+degree at most six, and dividing by \(E_b\) gives cap eight for
+\(F\). Consequently the same inner determinant (32) has old cap 28
+and first-clock cap eight. The padded outer resultant has old cap
+\(2\cdot28+8\cdot8=120\), with separated degree-120 coefficient.
+
+The same exact constant evaluations give the two local factors.
+At \(Y=y+a-4\), \(C_n(4-a)=H_0\) and the normalized model bank
+give \(F\in(H_0,Y)\). All the coefficients in \(z\) of \(L\) and
+the compatibility lie in \((H_0,Y)\), since \(K_n(a)\) is a unit
+at the old poles. The local factor lemma gives \(H_0^4\).
+At \(Y=y-b\), \(P(b)=0,\ C_n(b)=-DG_b,\ Q_T(b)=0\) give
+\(F\in(G_b,Y)\) and \(L\in(G_b,Y)\) coefficientwise in \(z\).
+The two scalar rows of the inner determinant give its order two
+there, hence \(G_b^2\) in the outer resultant. Both local checks
+are exact before enclosing the head. Removing \(H_0^4G_b^2\)
+leaves degree 90.
+
+Restore all three real \(G_b=0\) parameters, using \(F/(y-b)\)
+only on those exact fibres. The reduced projection's remainder
+modulo \(G_b\) separates on each restored box. The full cover has
+54 ordinary and three restored old boxes. The 111 first-clock
+boxes give 19 inner cuts; the other 92 give 184 second-clock
+boxes. Each fails one of the actual two early equations evaluated
+on the cardinal pair (33), or their compatibility, by more than
+\(2^{-15}\). No division by \(V_z\) or choice of the actual third
+clock is needed. This excludes only the stated regular sole-mask
+role, in both middle orders.
+
+Run \(\texttt{sdirk16-affine-masked-terminal-hankel.py --old-penultimate-early-a-one}\).
+The new opt-in uses the same formal interpolation bank, certified
+head, outer projection and directed lifts. The two terminal-one
+opt-ins and other modes are unchanged.
+
 ### Regular non-old penultimate: project the penultimate clock first
 
 The nonsingular Hankel matrix also gives finiteness when the penultimate

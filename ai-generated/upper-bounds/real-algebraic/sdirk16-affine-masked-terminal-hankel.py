@@ -818,7 +818,7 @@ def exclude_side_mask_zero_third_tap(u):
     print("Affine side terminal sole mask / old penultimate: 92 old boxes, 184 first-clock cuts >2^-13; no second-clock lifts.")
 
 
-def old_penultimate_terminal_one_formal(shared, tau_b):
+def old_penultimate_terminal_one_formal(shared, tau_b, side_a=False):
     from sympy import QQ
     from sympy.polys.rings import ring
     A,a,*ms=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
@@ -827,6 +827,9 @@ def old_penultimate_terminal_one_formal(shared, tau_b):
     Fb=(a-1)**2*S2*e
     old=(A.one,a,b)
     T=A.one
+    if side_a:
+        T=a
+        Q1=Q.exquo(X-G(T))  # Use the terminal-a, rather than terminal-one, old quotient.
     cs=3*S2*D
     # Y is the real first clock, Z the real second clock.
     V,Y,Z=ring("Y,Z",A.to_domain()); U=V.ground_new
@@ -849,6 +852,9 @@ def old_penultimate_terminal_one_formal(shared, tau_b):
     Cx=ev(Cn,Y)
     k1=Kn[1,];k2=Kn[2,]
     rho=(Cn*(G(k1+k2*T)+G(k2)*X)-2*G(H)*Q1).exquo(G(Kn.evaluate(X,T)))
+    if side_a:
+        assert Kn.evaluate(X,T)==-D*S2 and D.gcd(H*Gb)==A.one and S2.gcd(H*Gb)==A.one
+        assert rho==(3*(J(Kn)-Kn)-Cn).exquo(X-G(T))
     mom=[M(X**j*Q1)for j in range(5)]
     q=[U(mom[j+1])-Z*U(mom[j])for j in range(4)]
     a0=q[1]*q[1]-q[0]*q[2]; b0=q[1]*q[2]-q[0]*q[3]; g0=q[2]*q[2]-q[1]*q[3]
@@ -889,6 +895,10 @@ def old_penultimate_terminal_one_formal(shared, tau_b):
         (B-G(b**j)*bases[0][0]).evaluate(X,b).exquo(Gb)
     assert g==A.one
     assert mask.degree(Y)<=2 and mask.degree(Z)<=2
+    if side_a:
+        assert max(c.degree(a)for c in mask.values())<=6
+        assert max(c.degree(a)for row in cr for c in row.values())<=6
+        assert max(c.degree(a)for B,_ in bases for c in B.values())<=6
 
     if tau_b:
         Ga=-Cn.evaluate(X,a).exquo(a-2)
@@ -919,21 +929,31 @@ def old_penultimate_terminal_one_formal(shared, tau_b):
         # The shared level count gives 2*(1*4) + 1*(1*2) = 10.
     return mask,cr,bases
 
-def exclude_old_penultimate_terminal_one(u, tau_b):
+def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False):
     Ball=u["Ball"]
     shared=run_path(str(base/"sdirk16-affine-linked-terminal-one-third-replay.py"))
     one,zero,RT,VT,R0,R1,R2,M,add,mul,scale,sub,quo,sep,margin,peval,cover,tighten,hull,mu,xxadd,xxmul,xxsc=(u[k] for k in (
         "one","zero","RT","VT","R0","R1","R2","M","add","mul","scale","sub","quo","sep","margin","peval","cover","tighten","hull","mu",
         "xap","xmul","xsc"))
     enc=shared["enclose_coefficients"](one,zero,[M([zero]*j+[one])for j in range(7)])
-    Mf,Rf,bases=old_penultimate_terminal_one_formal(shared, tau_b)
+    if side_a:
+        Mf,Rf,bases=old_penultimate_terminal_one_formal(shared, tau_b, side_a=True)
+    else:
+        Mf,Rf,bases=old_penultimate_terminal_one_formal(shared, tau_b)
     ec=[-17*one,39*one,-24*one,4*one]
     old_guards=shared["old_guards"]
     # Two outer coefficient levels: z index, then y index, each carrying an a-polynomial.
     Ms=[[enc(Mf.get((j,k),Mf.ring.domain.zero))for j in range(3)]for k in range(3)]
     R=RT(one); Vr=VT(one)
     const_enc=enc
-    Rs=[[add(*(scale(const_enc(p.get((j,k),p.ring.domain.zero)),r)for p,r in zip(Rf,R)))for j in range(3)]for k in range(3)]
+    if side_a:
+        r_terminal=list(zip(R0,R1,R2))
+        Rs=[[add(*(mul(const_enc(p.get((j,k),p.ring.domain.zero)),r)
+                   for p,r in zip(Rf,r_terminal)))for j in range(3)]for k in range(3)]
+        V0,V1=(VT.__globals__[q]for q in ("V0","V1"))
+        VP=[list(row)for row in zip(V0,V1)]
+    else:
+        Rs=[[add(*(scale(const_enc(p.get((j,k),p.ring.domain.zero)),r)for p,r in zip(Rf,R)))for j in range(3)]for k in range(3)]
     def epa(p,x):
         t=p[-1]
         for v in p[-2::-1]:t=add(mul(t,x),v)
@@ -944,14 +964,24 @@ def exclude_old_penultimate_terminal_one(u, tau_b):
     else:
         d_poly=[-one,2*one]
         RP=[list(row)for row in zip(R0,R1,R2)]
-    vb,pb=epa([[v]for v in Vr],d_poly),epa(RP,d_poly)
+    if side_a:
+        RP=[[r]for r in R]
+        vb,pb=epa(VP,d_poly),epa(RP,d_poly)
+    else:
+        vb,pb=epa([[v]for v in Vr],d_poly),epa(RP,d_poly)
     FP=[None]*3
     for j in range(3):
         rp=add(*(mul(p,const_enc(raw.get((j,),raw.ring.domain.zero)))for p,(raw,_)in zip(RP,bases)))
-        vp=add(*(scale(const_enc(raw.get((j,),raw.ring.domain.zero)),v)for v,(raw,_)in zip(Vr,bases)))
+        if side_a:
+            vp=add(*(mul(const_enc(raw.get((j,),raw.ring.domain.zero)),v)for v,(raw,_)in zip(VP,bases)))
+        else:
+            vp=add(*(scale(const_enc(raw.get((j,),raw.ring.domain.zero)),v)for v,(raw,_)in zip(Vr,bases)))
         c=sub(mul(vb,rp),mul(pb,vp))
         FP[j]=c if tau_b else quo(c,ec)
-    assert list(map(len,FP))==[13 if tau_b else 10]*3
+    if side_a:
+        assert list(map(len,FP))==[9]*3
+    else:
+        assert list(map(len,FP))==[13 if tau_b else 10]*3
     def cut_w(j,k):return xxadd(xxmul(Ms[j],Rs[k]),xxsc(xxmul(Ms[k],Rs[j]),[-one]))
     w20,w21,w10=cut_w(2,0),cut_w(2,1),cut_w(1,0)
     Jp=xxadd(xxmul(w20,w20),xxsc(xxmul(w21,w10),[-one]))
@@ -967,7 +997,10 @@ def exclude_old_penultimate_terminal_one(u, tau_b):
     result=add(*(mul(mul(Jp[i],Jp[i]),mul(powp(0,i),powp(2,n-i)))for i in range(n+1)),
                *(mul(mul(Jp[i],Jp[j]),mul(S[j-i],mul(powp(0,i),powp(2,n-j))))
                  for j in range(1,n+1) for i in range(j)))
-    assert len(result)==(157 if tau_b else 133)
+    if side_a:
+        assert len(result)==121
+    else:
+        assert len(result)==(157 if tau_b else 133)
     sep(result[-1])
     special_pol=([-6*one,45*one,-90*one,60*one,-14*one,one] if tau_b else
                  [-9*one,23*one,-14*one,2*one])
@@ -977,7 +1010,10 @@ def exclude_old_penultimate_terminal_one(u, tau_b):
             ends=[(max(l.lo,r.lo),min(l.hi,r.hi))for l,r in zip(fv,rv)]
             assert all(x<=y for x,y in ends)
             result=[Ball(x,y)for x,y in ends]
-    assert len(result)==(121 if tau_b else 103)
+    if side_a:
+        assert len(result)==91
+    else:
+        assert len(result)==(121 if tau_b else 103)
     sep(result[-1])
     for old in (1,2,3):sep(peval(result,old*one))
     def fast_tighten(poly,box):
@@ -1046,7 +1082,10 @@ def exclude_old_penultimate_terminal_one(u, tau_b):
         old=(one,a,2*a-one)
         K,C,gamma,Q,model,compat=linked_data(u,old)
         Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
-        Ur,Br=model(R)
+        if side_a:
+            Ur,Br=model(RT(a))
+        else:
+            Ur,Br=model(R)
         p=add([zero,one],Bx)
         f=mu(K)
         qs=[M([zero]*j+Q)for j in range(4)]
@@ -1079,7 +1118,10 @@ def exclude_old_penultimate_terminal_one(u, tau_b):
                     counts[4]+=1;cuts.append(x)
                 else:unresolved.append(("early",mid(a),mid(y),mid(z),[mid(v)for v in ns]))
     assert restored_y==len(special) and not unresolved,(restored_y,counts,unresolved)
-    if tau_b:
+    if side_a:
+        assert counts==[111,19,92,184,184] and min(cuts)>Ball.unit//32768,counts
+        print("Affine sole mask T=a, old penultimate 1: degree 90 (54+3 old), 111 first boxes; 19 inner cuts and 184 actual early cuts >2^-15.")
+    elif tau_b:
         assert counts==[137,28,109,206,206] and min(cuts)>Ball.unit//512,counts
         print("Affine sole mask T=1, old penultimate b: degree 120 (66+5 old), 137 first boxes; 28 inner cuts and 206 actual early cuts >2^-9.")
     else:
@@ -1095,6 +1137,9 @@ if __name__=="__main__":
         from sys import argv
         tau_b=argv[1:]==["--old-penultimate-early-one-b"]
         one_role=tau_b or argv[1:]==["--old-penultimate-early-one-a"]
+        side_a=argv[1:]==["--old-penultimate-early-a-one"]
+        if side_a:
+            one_role=True
         Ball.bits=2304 if one_role else 896
         Ball.unit=1<<Ball.bits
         p=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))
@@ -1106,7 +1151,10 @@ if __name__=="__main__":
         u["u"]["omega_guard"]()
         hankel_guard()
         if one_role:
-            exclude_old_penultimate_terminal_one(u,tau_b)
+            if side_a:
+                exclude_old_penultimate_terminal_one(u,tau_b,side_a=True)
+            else:
+                exclude_old_penultimate_terminal_one(u,tau_b)
         elif argv[1:]==["--old-penultimate-third-graph"]:
             exclude_side_mask_zero_third_tap(u)
             exclude_joint_linear_identity(u,linked_data,check_mask=True)

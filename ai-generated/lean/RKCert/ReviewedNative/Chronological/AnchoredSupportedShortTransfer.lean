@@ -140,7 +140,7 @@ private theorem physicalPrefix_rank_le_block_quotient
 
 /-- A proper-clock quadratic cap past a supported block bounds all
 literal earlier coordinates by one, even at zero clocks. -/
-private theorem physicalPrefix_head_degree_le_one
+theorem physicalPrefix_supported_head_degree_le_one
     {n p c : ℕ} {κ : Type*} [Fintype κ] [DecidableEq κ]
     (M : Matrix (Fin n) (Fin n) K) (tri : ∀ i j, i.val<j.val → M i j=0)
     (clk : Fin n → K) (W : Submodule K (Fin n → K)) (pc : p≤c) (p₀ : 0<p)
@@ -251,7 +251,7 @@ theorem ResidualBand.anchored_supported_short_transfer_rank_le_one
       (P.x i.val • U' (physicalIntervalInclusion a₀ i) j).intDegree≤1 := by
     rw [RatFunc.smul_eq_C_mul]
     have headB : (U' (physicalIntervalInclusion a₀ i) j).intDegree≤1 :=
-      physicalPrefix_head_degree_le_one M tri P.x P.W pc p₀ errPC supportC L
+      physicalPrefix_supported_head_degree_le_one M tri P.x P.W pc p₀ errPC supportC L
         (fun i => (U*A) i j) (pen j) (fun i hi => cap i hi j)
         (physicalPrefixInclusion bp (physicalIntervalInclusion a₀ i))
     exact rational_intDegree_mul_le_of_nonneg (by decide) (RatFunc.intDegree_C _).le headB

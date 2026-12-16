@@ -1,0 +1,8 @@
+module
+
+import RKCert.ReviewedNative.Chronological.AnchoredPostTerminalScalarDegree
+
+open RKResearch.Certified.Graded.Chronological
+
+#check @ResidualBand.anchored_post_terminal_no_deletion_scalar_degree
+#print axioms ResidualBand.anchored_post_terminal_no_deletion_scalar_degree

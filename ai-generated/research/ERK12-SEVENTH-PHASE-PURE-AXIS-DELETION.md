@@ -1400,3 +1400,91 @@ All cases reuse the exact replays at their linked consumers.
 Only actual grade-six comparison and the original paid
 higher-grade tests are used. The unrestricted real ERK12
 interval remains 19–20.
+
+## Eleven effective second-adjoint pools are necessary
+
+In the same actual late-localized wholly raw rank-one phase,
+the second-adjoint row must have at least **eleven nonzero
+numerical \(h\)-pools**, not just eleven active labels. Indeed
+its true moments through degree nine separate at most ten
+nonzero pools. It suffices to exclude the alternative that
+every total \(h\)-pool vanishes, without any prior active-label
+ceiling. In that alternative all numerical indicators are
+genuine \(E_6\) by the exact \(W\) and local zero sum of \(\sigma\).
+
+Write \(r\ge6\) for the active labels on the \(g\ge10\)
+anchored raw axes, and \(d\) for the distinct numerical
+labels on the other sites (the physical living sites,
+plus literal origin if raw). The separate local raw kernel
+has dimension \(g-r-\delta\ge4\), where \(\delta=1\) if
+the raw pole \(\sigma\)-read adds a rank beyond \(h\).
+If \(g=10\), the anchored rank-four marked \(h\)-bank
+exhausts the allowed raw \(W\)-rank, so \(\sigma|_{\rm raw}=0\)
+on the anchored axes: a cubic multiplier would have five
+offpole roots. Also \(r=6,\delta=0\) implies the same
+vanishing, since proportional nonzero raw pole reads
+would contradict \(\sigma w=0,\gamma_{\rm pole}\ne0\).
+
+Any active \(h\)-label lacking an anchored raw \(h\)-read
+requires two nonanchored sites to cancel its total. If the
+only nonanchored coincidence is a two-site pair and
+\(\sigma\) has no anchored raw read, it is the \(\sigma\)
+pole and cannot lack an anchored raw \(h\)-read: the full
+local \(h,\sigma\) rows would be proportional by their
+zero sums, against \(hv_0=0,\sigma v_0\ne0\). This includes
+coincidence with raw literal origin at numerical zero.
+
+In particular **\(d\ge8\) forces exactly six active
+\(h\)-labels**. If \(g=10\), its nine complementary sites
+have just the two-site coincidence needed by the nonzero
+\(\sigma\), so every \(h\)-label reads an anchored raw site
+and \(r\le6\). If \(g=11\), all eight complementary sites
+are distinct, hence all active \(h\)-labels read anchored
+raw sites. The nonzero \(\sigma\) reads an anchored raw at
+its pole and adds a rank: proportionality there would
+extend to the sole nonanchored read by the zero sums,
+contradicting the same inlet. Thus \(r\le6\) again.
+No larger \(g\) permits \(d\ge8\). This earns the actual
+six-label guard in particular before any paid all-label
+cut at eight effective ordinary labels, or seven with
+no effective zero.
+
+For a remaining zero-total-pool case with more than six
+active \(h\)-labels, \(d\le7\). At least six ordinary pools
+are effective; at six neither endpoint could be effective
+by the squared-hull endpoint tests above, adding two
+nonanchored labels and giving \(d\ge8\). Thus there are
+exactly seven effective ordinary pools, both endpoints
+included, and no canceled living label outside this
+Lobatto grid. The local raw bank is \(U\). For \(g=10\)
+this follows from \(r\ge6\); for \(g=12\) the seven
+nonanchored labels are distinct, so \(r\ge7,\delta=1\).
+For \(g=11\) only \(r=6,\delta=0\) could give a larger
+bank; then \(\sigma\) is zero on anchored raws and the
+sole two-site coincidence would force exactly six
+\(h\)-labels as above. Having seven effective ordinary
+pools also gives \(g\le12\).
+
+The actual terminal pure \(XD_5(c)-e_{19}/(42b_{19})\)
+has all off-unit components anchored raw and genuine
+\(E_6\), hence in \(U\). If terminal is the sole living
+unit site, ordinary quadrature gives \(b_{19}=1/42\)
+and the unit component is also in \(U\). Otherwise
+the marker is unit-only after comparison. The retained
+\(h\) keeps at least six nonzero head pools by the actual
+clockwise insertion and core correction. Therefore the
+same [three first-four tests](#three-tests-of-the-first-fourth-read)
+and split-181 replay exclude this zero or one-clock
+marker. No high-grade comparison is assumed.
+
+Consequently any remaining phase has \(m\ge11\) effective
+\(h\)-labels. The raw inequality \(r+\delta\le g-4\)
+also gives at least \(m-r\ge15-g+\delta\) effective
+\(h\)-labels whose reads are entirely nonanchored, with
+at most one supplied only by a raw literal origin rather
+than a living site. Conversely the literal terminal
+has \(h_{19}=0\), so at most \(18-g\) distinct labels
+have any nonanchored \(h\)-read: at least
+\(m-(18-g)\ge g-7\) effective \(h\)-labels are supplied
+solely by anchored raw reads. These are pooled support
+budgets, not bounds on signs or individual weights.

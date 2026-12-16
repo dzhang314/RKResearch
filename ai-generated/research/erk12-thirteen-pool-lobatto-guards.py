@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact good places for the two actual ERK12 Lobatto 13-pool phases."""
+"""Exact good places for the ERK12 thirteen-pool restrictions."""
 import itertools
 import sympy as s
 
@@ -231,6 +231,85 @@ def zero_legendre():
     print("p283: canceled-pole zero Legendre, all 214 residue factors excluded",flush=True)
 
 
+def raw_origin_raw16():
+    global prime,modulus
+    a,y,d=s.symbols("a y d")
+
+    def primitive(expr,*gens):
+        p=s.Poly(expr,*gens,domain=s.QQ).clear_denoms()[1].primitive()[1]
+        assert p
+        return -p if p.LC()<0 else p
+
+    def L6(x):
+        return 924*x**6-2772*x**5+3150*x**4-1680*x**3+420*x*x-42*x+1
+
+    def T(x):
+        return (x-1)*D5(x)
+
+    assert s.gcd(s.Poly(L6(y),y),s.Poly(T(y),y)).degree()==0
+    pencil=s.Poly(L6(a)*T(y)-T(a)*L6(y),y).exquo(s.Poly(y-a,y))
+    K=primitive(pencil.as_expr(),y,a)
+    assert K.degree(y)==5
+    G=primitive(s.Poly(K.as_expr(),y).LC(),a)
+    assert G.degree()==5
+    divisor=4*a*y*y-(3*a*a+6*d)*y+4*a*d
+    rem=s.Poly(s.prem(K.as_expr(),divisor,y),y)
+    coeff=[primitive(rem.nth(i),d,a).as_expr() for i in range(2)]
+    assert [(s.degree(f,d),s.degree(f,a)) for f in coeff]==[(4,12),(4,13)]
+    norm=primitive(s.resultant(*coeff,d),a)
+    assert norm.degree()==76
+    factor=norm.exquo(s.Poly(a**16,a)*G**4).primitive()[1]
+    assert factor.degree()==40 and factor.is_irreducible
+
+    prime=149; modulus=[0,1]; a0=15
+    f=s.Poly(factor.as_expr(),a,modulus=prime)
+    assert f.degree()==40 and f.eval(a0)%prime==0 and f.diff().eval(a0)%prime
+    k=s.Poly(K.as_expr().subs(a,a0),y,modulus=prime)
+    assert k.degree()==5
+    labels=[j for j in range(prime) if k.eval(j)%prime==0]
+    assert labels==[9,20,31,97,120] and not {0,1,a0}.intersection(labels)
+    pairs=[(u,t) for u,t in itertools.permutations(labels,2)
+           if (3*a0*a0-4*a0*(u+t)+6*u*t)%prime==0]
+    assert pairs==[(9,97),(97,9)]
+    a=E(a0)
+    for u0,t0 in pairs:
+        u,t=E(u0),E(t0)
+        left=[j for j in labels if j not in (u0,t0)]
+        first=R1(a,u,t)
+        for g0 in left:
+            g=E(g0); v,w=[E(j) for j in left if j!=g0]
+            Q=r3(a,u,t,v,w,first)
+            b,c=Q[2],Q[1]
+            def test(h):
+                return c+b*h+h*h,-b-h
+            C=degree_two(lambda h:pair(a,v,w,*test(h)))
+            # Here J2 has degree four in the unused cubic root h.
+            D=[]
+            for j in range(5):
+                term=[J2(a,*test(E(j)))]
+                for k in range(5):
+                    if k!=j:
+                        term=mul(term,[-E(k)/(j-k),E(1)/(j-k)])
+                D=add(D,term)
+            assert len(gcd(gcd(Q,C),D))==1
+            reject_mixed(Q,a,v,w,g,J2)
+        v=-first[0]/first[1]
+        assert v*(a-v)
+        for j in labels:
+            assert v-j
+        for w0 in left:
+            w=E(w0); f,g=[E(j) for j in left if j!=w0]
+            Q=exact(r3(a,u,t,v,w,first),[-v,E(1)])
+            p,q=Q[0],-Q[1]
+            assert pair(a,v,w,p,q) or J2(a,p,q)
+            reject_mixed(Q,a,v,w,f,J2)
+            reject_mixed(Q,a,v,w,g,J2)
+            p,q=f*g,f+g
+            assert pair(a,v,w,p,q) or J2(a,p,q)
+    print("p149: degree-forty pole, both raw-origin raw16 scenarios excluded",flush=True)
+
+
 earlier_unit()
 zero_legendre()
 p239_lobatto(J2,"global slack m=13")
+raw_origin_raw16()

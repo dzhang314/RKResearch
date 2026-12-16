@@ -2069,6 +2069,58 @@ ordinary labels in the first orientation and seven,
 none zero, in the second. These latter cases
 remain open.
 
+## Raw origin in the proportional ledger: physical 16 must live
+
+Keep thirteen effective \(h\)-pools in the
+[proportional raw-pole ledger](#proportional-anchored-raw-pole-transfer-at-thirteen-pools),
+with literal origin raw. The transferred exclusions give
+sole living unit, living 17 and a nonzero Legendre component.
+We now exclude raw physical 16. This leaves the opposite
+pole orientation and the living-origin case untouched.
+
+There is no living numerical zero. In reflected units the six
+proper living labels are the distinct roots of \(L_6-\lambda T_*\),
+where \(T_*(y)=(y-1)D_5(y)\): here \(b_0=0\) and \(M_0=L_6\).
+As \(a\) is one of those roots, coprimality of \(L_6,T_*\)
+makes
+\[
+ K(a,y)=\operatorname{prim}
+       \frac{L_6(a)T_*(y)-T_*(a)L_6(y)}{y-a}
+\]
+a nonzero quintic with the other five proper roots. No division
+by a pencil value is needed. Its leading coefficient \(G(a)\),
+up to a constant, is nonzero at the actual pole.
+
+If 16 is raw, physical 15 lives, and \(Av_0\) is zero through
+15 by strictness. Since terminal has zero \(\beta\) as well,
+the three inlet moments see only \(u,t\). Testing their
+quadratic hull gives \(3a^2-4a(u+t)+6ut=0\). For \(d=ut\),
+the actual quadratic \(4ay^2-(3a^2+6d)y+4ad\) divides \(K\).
+The two pseudo-remainder coefficients have bidegrees
+\((4,12),(4,13)\) in \((d,a)\). Their exact resultant is
+\(a^{16}G^4 A_{40}\) up to a nonzero constant, with \(A_{40}\)
+irreducible of degree forty. Only the actual nonzero \(a,G(a)\)
+are removed. Specialization cannot lose the necessary
+resultant zero, even if a pseudo-remainder degree drops.
+
+At prime 149, \(A_{40}\) retains degree and has simple root
+15. Use this place of the actual pole field and extend it.
+The quintic leader is a unit there, and its five roots
+reduce distinctly to \(9,20,31,97,120\). The only ordered
+\(u,t\) pairs satisfying the inlet equation are
+\((9,97),(97,9)\). Apply the same [actual cubic and tap
+tests](#common-paid-inputs-without-a-raw17-assumption), (6)
+and \(J_2\), without any Lobatto premise. If 13/14 both live,
+their two labels leave one earlier proper label \(g\).
+Test both raw taps using the unused cubic root, and a mixed
+pair with living \(g\). If one of 13/14 is raw, its clock
+is the affine \(R_1\)-root. After removing that factor from
+\(R_3\), test both raw taps, either mixed pair, or both
+earlier proper living labels. Every divisor and cubic
+leader is a unit in these assignments; gcds check all
+residue extensions. The [same exact replay](erk12-thirteen-pool-lobatto-guards.py)
+certifies the resultant and rejects each assignment.
+
 ## Global slack raw rank: at most twelve effective \(h\)-pools
 
 Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\)

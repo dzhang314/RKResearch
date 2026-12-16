@@ -1185,41 +1185,55 @@ def two_escape_proper_two_local_early():
 
 
 
-def two_escape_proper_two_local_final_host():
-    """True proper two-local final-host tail and proper mixed anchor checks."""
-    import sympy as S
+def _proper_lobatto_pool_ops():
+    """One split-place interpolation and moment decoder for the proper hosts."""
+    from sympy import Poly, symbols
 
-    X=S.symbols('X')
+    X=symbols("X")
     p=1277
-    poly=lambda f:S.Poly(f,X,modulus=p)
+    poly=lambda f:Poly(f,X,modulus=p)
     inv=lambda x:pow(int(x)%p,-1,p)
-    D=poly(132*X**5-330*X**4+300*X**3-120*X*X+20*X-1)
-    Dp=D.diff()
-    F0=poly(X)*D
-    roots=tuple(x for x in range(p) if D.eval(x)%p==0)
-    assert D.degree()==5 and roots==(340,561,639,717,938)
-    assert all(x not in (0,1) for x in roots)
+    D5=poly(D(X))
+    D5p=D5.diff()
+    roots=tuple(x for x in range(p) if D5.eval(x)%p==0)
+    assert D5.degree()==5 and roots==(340,561,639,717,938)
+    assert all(x not in (0,1) and D5p.eval(x)%p for x in roots)
 
     def interp(ns,fn):
         return sum((poly(prod(X-z for z in ns if z!=y))
                     * (int(fn(y))*inv(prod(y-z for z in ns if z!=y))%p)
                     for y in ns),poly(0))
 
-    def Q0(y,a):
-        return y*(6*y*y-15*a*y+10*a*a)*inv(120)%p
+    L=lambda y,a:y*(y-a)**2*inv(4)%p
+    Q0=lambda y,a:y*(6*y*y-15*a*y+10*a*a)*inv(120)%p
+    M=lambda y,a:y*Q0(y,a)%p
+    M1=lambda y,a:y**3*(2*y*y-6*a*y+5*a*a)*inv(240)%p
+    Phi=lambda y,a:4*Q0(y,a)*inv(y-a)%p
+    beta=lambda y:inv(42*y*(1-y)**2*D5p.eval(y)**2)
 
-    def M(y,a):
-        return y*Q0(y,a)%p
-
-    def M1(y,a):
-        return y**3*(2*y*y-6*a*y+5*a*a)*inv(240)%p
-
-    def beta(y):
-        return inv(42*y*(1-y)**2*Dp.eval(y)**2)
-
-    def calibration(a,u,t):
+    def q_of(a,u,t):
         q=a*inv(1+(1-a*inv(u))*(1-a*inv(t)))%p
         assert q not in (0,1,*roots)
+        return q
+
+    def moment(ys,R,a):
+        DQ=poly(prod(X-y for y in ys)).diff()
+        return sum(int(R.eval(x))*M1(x,a)*inv(M(x,a)*DQ.eval(x)) for x in ys)%p
+
+    def result(A,B,da,db):
+        assert A.degree()==da and B.degree()==db
+        return int(A.resultant(B))%p
+
+    return X,p,poly,inv,D5,D5p,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result
+
+
+def two_escape_proper_two_local_final_host():
+    """True proper two-local final-host tail and proper mixed anchor checks."""
+    (X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result
+     )=_proper_lobatto_pool_ops()
+
+    def calibration(a,u,t):
+        q=q_of(a,u,t)
         k=(t-a)*inv(4*(t-q))%p
         return q,k,(1-a*inv(2*t))%p
 
@@ -1233,10 +1247,6 @@ def two_escape_proper_two_local_final_host():
 
     def B_of(R,ys,a):
         return interp(ys,lambda y:R.eval(y)*M1(y,a)*inv(M(y,a)))
-
-    def result(A,B,da,db):
-        assert A.degree()==da and B.degree()==db
-        return int(A.resultant(B))%p
 
     res0,res1,eproper,z0,z1,dir0,dir1,dir2=[],[],[],[],[],[],[],[]
     for a,u,t,c,d in permutations(roots):
@@ -1296,6 +1306,202 @@ def two_escape_proper_two_local_final_host():
 if '--two-escape-proper-two-local' in _host_args:
     two_escape_proper_two_local_early()
     two_escape_proper_two_local_final_host()
+
+
+def two_escape_proper_two_local_late_zero():
+    """Physical 17 or 18 is the living numerical zero."""
+    (X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result
+     )=_proper_lobatto_pool_ops()
+
+    z0,z1,z2=[],[],[]
+    for a,l,c,d,w in permutations(roots):
+        q=q_of(a,1,l)
+        R=poly(X-q)
+        F0=interp([l,c,d,w],lambda y:Phi(y,a)*R.eval(y))
+        G0=interp(roots,lambda y:F0.eval(y)*M1(y,a)*inv(M(y,a)))
+        z0.append(result(F0,G0,3,4))
+        H2=interp([l,c,d],lambda y:Phi(y,a))
+        G1=interp([a,l,c,d],lambda y:H2.eval(y)*M1(y,a)*inv(M(y,a)))
+        z1.append(result(H2,G1,2,3))
+        z2.append(moment(roots,H2,a)*inv(132)%p)
+    zero=tuple(prod(z)%p for z in (z0,z1,z2))
+    assert all(len(z)==120 for z in (z0,z1,z2)) and zero==(854,865,253)
+    print("proper late numerical-zero zero cross p1277:",*zero)
+
+    two,one,both=[],[],[]
+    for a,l,v,y,z in permutations(roots):
+        q=q_of(a,1,l)
+        H0=interp([l,v],lambda x:Phi(x,a))
+        J=poly((X-l)*(X-v))
+        H=H0-J*(moment(roots,H0,a)*inv(moment(roots,J,a))%p)
+        A=lambda x:(x-q)*(Phi(x,a)-H.eval(x))%p
+        B=lambda x:(x-l)*Phi(x,a)%p
+        two.append((A(y)*B(z)-A(z)*B(y))%p)
+
+        # Now z is the missing early proper node and the two marks are mixed.
+        ys=[a,l,v,y]
+        K=poly(moment(ys,poly(1),a)*X-moment(ys,poly(X),a))
+        r0=Phi(l,a)*K.eval(v)
+        r1=Phi(v,a)*K.eval(l)
+        e=(r0*v-r1*l)*inv(r0-r1)%p
+        c0=K.eval(l)*(l-e)%p
+        one.append(((e-l)*Phi(l,a)*K.eval(y)*(y-e)*(y-q)
+            -c0*Phi(y,a)*((e-l)*(y-q)-(e-q)*(y-l)))%p)
+
+    for a,l,c,d,y in permutations(roots):
+        q=q_of(a,1,l)
+        K=poly((X-l)*(X-c)*(X-d))
+        J=interp([l,c,d],lambda x:Phi(x,a)*(x-q))
+        ze=lambda x:(K*J.eval(x)-J*K.eval(x)).exquo(poly(X-x))
+        L=sum((ze(x)*(M1(x,a)*inv(M(x,a)*Dp.eval(x))%p)
+               for x in roots),poly(0))
+        C=ze(y)*poly(X-l)-K*(Phi(y,a)*(l-q))
+        both.append(result(L,C,2,3))
+    nonzero=tuple(prod(z)%p for z in (two,one,both))
+    assert all(len(z)==120 for z in (two,one,both)) and nonzero==(484,1242,19)
+    print("proper late numerical-zero distinct cross p1277:",*nonzero)
+
+
+def two_escape_proper_two_local_distinct_zero():
+    """Distinct checkpoints with living numerical zero at 13 or 14."""
+    (X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result
+     )=_proper_lobatto_pool_ops()
+
+    def cardinal_den(xs,x):
+        return prod(x-z for z in xs if z!=x)
+
+    def card(xs,x,y):
+        return prod(y-z for z in xs if z!=x)*inv(cardinal_den(xs,x))%p
+
+    def hull_away(xs):
+        return poly(prod(x-X for x in xs))
+
+    counts = {name:[] for name in ("L/2R","L/LR","R/2L","R/LR","R/2R")}
+    for a,u,t in permutations(roots,3):
+        y,z = [x for x in roots if x not in (a,u,t)]
+        q = q_of(a,u,t)
+        R = lambda x:x-q
+        Q = poly((X-u)*(X-t))
+        B = lambda x:(x-1)*R(x)
+        phi = lambda x:Phi(x,a)
+        wt = lambda xs,x:M1(x,a)*inv(M(x,a)*cardinal_den(xs,x))%p
+
+        def moment_poly(xs,fun):
+            return sum((wt(xs,x)*fun(x) for x in xs),poly(0))
+
+        def interp_mul(xs,fun,yy):
+            return sum((fun(x)*card(xs,x,yy)*hull_away([z for z in xs if z!=x])
+                        for x in xs),poly(0))
+
+        def marked(poly_at_y,knots,y,factor_y=1):
+            return (poly((y-1)*(y-X)*factor_y)*Q*poly_at_y
+                    -phi(y)*(poly((y-1)*R(y))*Q
+                             -poly((X-1)*R(X)*Q.eval(y)))*hull_away(knots))
+
+        affine=interp([u,t],lambda v:phi(v)*inv(v-1)%p)
+        for f,w in ((y,z),(z,y)):
+            counts["L/2R"].append(moment([a,u,t,f],affine,a))
+
+            knots=[u,t,f]
+            K=lambda x:interp_mul(knots,lambda v:phi(v)*R(v),x)
+            num=moment_poly(roots,K)
+            mark=marked(K(w),knots,w).exquo(poly(X-w))
+            counts["L/LR"].append(result(num,mark,2,4))
+
+        J=interp([u,t],phi)
+        rho=-moment(roots,J,a)*inv(moment(roots,Q,a))%p
+        K=J+rho*Q
+        counts["R/2L"].append(
+            (y-1)*R(y)*(phi(y)-K.eval(y))*phi(z)*Q.eval(z)
+            -(z-1)*R(z)*(phi(z)-K.eval(z))*phi(y)*Q.eval(y))
+        for v in (y,z):
+            J_h=lambda x:interp_mul([u,t],phi,x)
+            A=moment_poly([a,u,t,v],J_h)
+            assert A.degree()==1
+            e=-A.nth(0)*inv(A.nth(1))%p
+            counts["R/LR"].append(int(marked(J_h(v),[u,t],v,R(v)).eval(e))%p)
+        counts["R/2R"].append(phi(u)*B(t)-phi(t)*B(u))
+
+    observed=tuple((len(vals),prod(vals)%p) for vals in counts.values())
+    assert observed==((120,809),(120,265),(60,209),(120,814),(60,84))
+    print("Proper two-local distinct zero checkpoint p1277:",observed)
+
+
+def two_escape_proper_two_local_repeated_zero():
+    """Living numerical zero 14 and its repeated raw 13."""
+    (X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result
+     )=_proper_lobatto_pool_ops()
+
+    s = 1
+    J = lambda y,a: ((y-s)*L(y,a)-M(y,a)) % p
+    J2 = lambda y,a: ((y-s)*M(y,a)-2*M1(y,a)) % p
+    F = Phi
+    psi = lambda y,a: (F(y,a)*inv((y-s)**2)-(y-a)*inv(y-s)) % p
+
+    out = [[], [], [], [], []]
+    for a,u,t,x,y in permutations(roots):
+        q = q_of(a,u,t)
+        assert (2*t-a) % p and (a-t) % p and (4*x-2*a) % p
+        # The actual slopes R1/(Y-q) and D2/Q are units after normalizing.
+        assert (t-a)*inv(4*(t-q)) % p
+        Q = poly((X-u)*(X-t))
+        B = poly((X-s)*(X-q))
+        H0 = lambda z: F(z,a)*(z-q)*inv(z-s) % p
+        H1 = lambda z: Q.eval(z)*((z-a)-F(z,a)*inv(z-s))*inv(z-s) % p
+
+        z0 = interp([u,t,x], H0)
+        z1 = interp([u,t,x], H1)
+        Hx = lambda eta: z0+eta*z1
+        delta = 2*a*(a-q)*inv(Q.eval(a)) % p
+        eta0 = delta*(x-s)*inv(4*x-2*a) % p
+        eta = (H0(y)-z0.eval(y))*inv(z1.eval(y)-H1(y)) % p
+
+        def ratio(z, eta, H, y_unmarked=False):
+            if z == a:
+                return -(a-s)*H.eval(a)*inv(M(a,a)) % p
+            if y_unmarked and z == y:
+                return (y-s)*(H.eval(y)-(y-a)*(y-q))*inv(J(y,a)) % p
+            return 4*(eta*Q.eval(z)*inv(z-s)-(z-q))*inv(z*(z-a)) % p
+
+        # Both living: either both marked, or only x=Y12 is marked.
+        for i, ee in enumerate((eta,eta0)):
+            H = Hx(ee)
+            out[i].append(sum(ratio(z,ee,H,i==1)*J2(z,a)
+                              *inv((z-s)*D.diff().eval(z))
+                              for z in roots) % p)
+
+        # Both raw, necessarily marked: proportional quadratics at u,t.
+        out[2].append((psi(u,a)-psi(t,a)) % p)
+
+        # Both marked and mixed: x is the living mark, in either tap order.
+        A = (psi(t,a)-psi(x,a))*B.eval(t)*(x-u)*inv(t-u) % p
+        C = (psi(u,a)-psi(x,a))*B.eval(u)*(x-t)*inv(u-t) % p
+        e = (A*u+C*t)*inv(A+C) % p
+        eta_e = B.eval(e)*inv(Q.eval(e)) % p
+        H = Hx(eta_e)
+        proper = [a,u,t,x]
+        W = poly(prod(X-z for z in proper))
+        out[3].append(sum(ratio(z,eta_e,H)*J2(z,a)
+                          *inv((z-s)*(z-e)*W.diff().eval(z))
+                          for z in proper) % p)
+
+        # Only x is marked and mixed: raw e is a common root of these
+        # two polynomials, with no reduction or finiteness assumed on e.
+        H = Hx(eta0)
+        G = interp(proper, lambda z: ratio(z,eta0,H)*J2(z,a)*inv(z-s))
+        E = H-poly((X-a)*(X-q))
+        out[4].append(result(E,G,2,3))
+
+    prods = tuple(prod(v) % p for v in out)
+    assert all(len(v) == 120 for v in out)
+    assert prods == (1062,224,331,995,704)
+    print("proper two-local repeated numerical zero 13/14 p1277:", *prods)
+
+
+if '--two-escape-proper-two-local-raw-zero' in _host_args:
+    two_escape_proper_two_local_late_zero()
+    two_escape_proper_two_local_distinct_zero()
+    two_escape_proper_two_local_repeated_zero()
 
 
 def two_escape_five_critical():

@@ -4355,3 +4355,65 @@ distinct cubic axes. Thus the first live row
 is by stage eight in this mask. This does not
 exclude any other number of shared labels or
 strengthen the unrestricted stage-count interval.
+
+### 15.16. Two distinct intermediate marks are necessary in a zero-pool three-late tail
+
+Keep the real width-twenty order-fourteen, twelve-dead,
+pinned \(m=e=5\) mask with dead literal origin. If \(R=0\)
+and exactly three dead rows follow \(i_b\), then the open
+interval \(i_a<j<i_b\) contains at least two distinct
+numerical clocks. In particular at \(i_a=8\), the
+three-late option requires \(c_9\ne c_{10}\).
+
+To see this, the six live rows after \(i_b\) and the three
+late dead rows give \(i_b=11\). The retap (21) ensures a
+nonempty intermediate interval; it tests the sum of the
+actual two-tap products, not the contribution of any
+specified physical row. Suppose every intermediate row
+has the same forward clock \(\lambda_*\) (possibly zero).
+As in §§15.1–2 all earlier dead sites have \(AQ(c)=0\),
+since \(Q\) vanishes on every shared label and no live
+input has yet occurred. The reflected pure pools on the
+five shared labels are zero. The raw shared block paired
+against \(V=\Delta^+(Q)\) is therefore
+\[
+ JQ(\lambda) f_{i(\lambda)}
+  +\sum_{\substack{j>i_a,\ b_j=0\\c_j=\lambda}}
+       (AQ(c))_j f_j ,
+\]
+with the adjusted actual column when the cubic axes are
+removed. For \(\lambda\ne\lambda_*\), **every** dead row
+in this sum lies in the suffix after \(i_b\); for
+\(\lambda=\lambda_*\) the scalar mark kills the **entire**
+block, including all intermediate rows and any suffix
+copy at the same clock. No individual tap is replaced by
+a pool. The five pairings on \(C^jd^-\) still isolate the
+cubic block errors before this masking. Thus the raw
+suffix covectors, their causal shears, the \(\beta,\mathfrak w\)
+probes, the marked \(F_4^-\) probes, and the common five-by-five
+\(F_5^-\) system of §§15.14–15.15 are unchanged. Their word
+costs and their exact replay refer to \(\lambda_*\) only
+as one of five numerical labels, not as a physical stage.
+
+The actual crop is still \(20,\ldots,11\), with the same
+seven geometric slots and three other physical slots.
+The first two nonzero-clock reflected seed rows are still
+19 and 18 by the [general leading seed-clock lemma](DIRK14-CLOCK-SEED-RANK-AND-ACTUAL-SHARED-TUPLES.md#1-a-general-leading-two-seed-clock-lemma). The
+no-, one-, and two-spare contradictions depend only on
+this crop and the quoted crossings. In particular the
+fourth-zero-cubic receipt used in the no-spare proof is
+the local five-input scalar/\(A_*d,A_*Cd\) calculation;
+that use does not import §15.10's \(R\ne0\) chronology.
+Nothing now requires that the single numerical mark
+come from just one physical row. This is the contradiction.
+
+For \(R=0,\ i_a=8\), precisely five dead stages remain
+after the first live row. The retap and §15.5 give only
+two possible splits: \((i_b,\text{later dead})=(10,4)\)
+with one intermediate, or \((11,3)\) with intermediates
+9 and 10. This argument restricts the latter to two
+distinct clocks. It does not exclude that two-mark split
+or the four-late split. The previously paid \(F_5^-\)
+crossing with two mark factors has only one moment at
+total grade thirteen; multiplying by another clock power
+would cost grade fourteen.

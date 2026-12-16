@@ -34,36 +34,42 @@ def grid(K,c,values,name):
         A[i][j]+=w*c**a*prod((b**k for b,k in zip(values,e)),start=K.one)
     return A
 
-def terminal_cut(K,c,y,z,T,d,ny,nz):
-    one=K.one
-    R=H["ResidueRows"](K)
-    R.m=[K.convert(m)for m in H["mom"]]
-    assert d*ny*nz
-    u=d*R.ev(R.mu([-c,one]),y)+ny*c*c*K.convert(pow(2,-1,p))
-    v=d*R.ev(R.mu([c,-(c+one),one]),y)-ny*c*c*(3-c)*K.convert(pow(6,-1,p))
-    L=(one-c)*v-u
-    N=(2-3*c)*v-c*u
-    assert L
-    a=N/L
+def homogeneous_terminal_cut(R,c,y,z,T,d,ny,nz,Rc,*,check=False,reduce=lambda x:x):
+    one=R.o
+    if check:
+        assert d*ny*nz
+    u=reduce(d*R.ev(R.mu([-c,one]),y)+ny*c*c*pow(2,-1,p))
+    v=reduce(d*R.ev(R.mu([c,-(c+one),one]),y)-ny*c*c*(3-c)*pow(6,-1,p))
+    L=reduce((one-c)*v-u)
+    N=reduce((2-3*c)*v-c*u)
     sites=[y,z,c,one]
-    known=sites+[a]
-    for j,x in enumerate(known):
-        assert all(x-r for r in known[:j])
-    B5=R.mul(R.hull(*sites),[-N,L])
-    lam,eta=R.M(B5),R.M([K.zero]+B5)
-    assert lam
-    last=eta/lam
-    assert all(last-x for x in known)
-    B6=R.mul(B5,[-eta,lam])
+    if check:
+        assert L
+        a=N/L
+        known=sites+[a]
+        for j,x in enumerate(known):
+            assert all(x-r for r in known[:j])
+    B5=[reduce(w)for w in R.mul(R.hull(*sites),[-N,L])]
+    lam,eta=reduce(R.M(B5)),reduce(R.M([R.z]+B5))
+    if check:
+        assert lam
+        last=eta/lam
+        assert all(last-x for x in known)
     if T!=c:
-        V=R.ev(B6,T)
+        V=R.ev(R.mul(B5,[-eta,lam]),T)
     else:
         Q=R.mul([-N,L],[-eta,lam])
-        dy,dz,dc=[R.M(R.mul(R.hull(*(sites[:i]+sites[i+1:])),Q))for i in range(3)]
-        Rc=R.ev(model(K,T),c)
+        dy,dz,dc=[reduce(R.M(R.mul(R.hull(*(sites[:i]+sites[i+1:])),Q)))for i in range(3)]
         Deriv=prod(c-x for x in (y,z,one))*(L*c-N)*(lam*c-eta)
         V=(d*(z-y)*dc-ny*(z-c)*dy-nz*(c-y)*dz)*Rc-d*(z-y)*Deriv
-    return V*(z-one)*(L*y-N)*(L*z-N)
+    return reduce(V*(z-one)*(L*y-N)*(L*z-N))
+
+
+def terminal_cut(K,c,y,z,T,d,ny,nz):
+    R=H["ResidueRows"](K)
+    R.m=[K.convert(m)for m in H["mom"]]
+    Rc=R.ev(model(K,T),c) if T==c else K.zero
+    return homogeneous_terminal_cut(R,c,y,z,T,d,ny,nz,Rc,check=True)
 
 
 def finite_old():
@@ -814,6 +820,87 @@ def terminal_c_zero_eta(H,RB,grid):
           "; reciprocal restore",tuple(infinity),"; all calibrated early cuts.",flush=True)
 
 
+def terminal_c_old_poles():
+    assert __debug__
+    O,c=ring("c",gf)
+    R=[sum(a*c**i for i,a in enumerate(row))for row in zip(*RB)]
+    V=[a+b*c for a,b in zip(*VB)]
+    old=[sum(a*c**i for i,a in enumerate(V)),
+         sum(a*factorial(i)for i,a in enumerate(R)),sum(R)]
+    assert [a.degree()for a in old]==[5,2,2]
+    var=symbols("c")
+    ugcd=H["univ_gcd"]
+    sigma=[]
+    for a,wanted in zip(old,((1,1,3),(1,1),(1,1))):
+        F=Poly.from_dict({(i,):int(a)for (i,),a in a.items()},var,modulus=p)
+        fields=F.factor_list()[1]
+        assert tuple(h.degree()for h,e in fields)==wanted
+        assert all(e==1 and h.is_irreducible for h,e in fields)
+        for h,_ in fields:
+            K=Ext(h.monic())
+            cc=K.generator
+            rr=model(K,cc)
+            rows={name:grid(K,cc,rr,name)for name in ("P5","Fm","p0","p1")}
+            rk=H["ResidueRows"](K)
+            rk.m=[K.convert(a)for a in H["mom"]]
+            Y,y=ring("y",K)
+            one,zero=Y.one,Y.zero
+            C=one*cc
+
+            pts=[K.convert(i)for i in range(1,16)if K.convert(i)!=cc][:13]
+            ys=[K.zero]*13
+            for i,x in enumerate(pts):
+                A=rk.hull(*(pts[:i]+pts[i+1:]))
+                P,F=[[rk.ev(row,x)for row in rows[n]]for n in ("P5","Fm")]
+                t=padded_z_resultant(K,P,F)/(x**4*(x-cc)**8*rk.ev(A,x))
+                ys=[a+t*b for a,b in zip(ys,A)]
+            assert ys[12]
+            ys=[a/ys[12]for a in ys]
+            Q=sum((y**i*a for i,a in enumerate(ys)),zero)
+
+            def reduce(a):
+                return a.rem(Q)
+
+            def co(a):
+                return [a.get((i,),K.zero)for i in range(a.degree()+1)] if a else []
+
+            def inv(a):
+                h,j=Q,reduce(a)
+                v,u=zero,one
+                while j:
+                    i=j.LC.inverse()
+                    j,u=j*i,u*i
+                    q,r=h.div(j)
+                    h,j=j,r
+                    v,u=u,v-q*u
+                assert h.degree()==0
+                return reduce(v*h.LC.inverse())
+
+            def coeffs(name):
+                return [sum((y**j*a for j,a in enumerate(row)),zero)for row in rows[name]]
+
+            P=coeffs("P5")
+            f0,f1,f2=coeffs("Fm")
+            while len(P)>2:
+                a=P[-1]
+                P=[reduce(f2*v)for v in P[:-1]]
+                P[-2]=reduce(P[-2]-a*f0)
+                P[-1]=reduce(P[-1]-a*f1)
+            assert len(ugcd(ys,co(P[1])))==1
+            z=reduce(-P[0]*inv(P[1]))
+            RY=H["ResidueRows"](Y)
+            RY.m=[one*K.convert(a)for a in H["mom"]]
+            p0,p1=[reduce(RY.ev(coeffs(name),z))for name in ("p0","p1")]
+            d,ny,nz=[reduce(a)for a in (C*C*p0*(y-C)**2,-y*y*p1*(y-C)**2,-p0*p1)]
+            J=homogeneous_terminal_cut(RY,C,y,z,C,d,ny,nz,one*rk.ev(rr,cc),
+                                       reduce=reduce)
+            assert len(ugcd(ys,co(J)))==1
+        sigma.append(wanted)
+
+    print("Terminal c old poles V_c(c), Phi(R_c), R_c(1): residue fields",
+          *sigma,"; all genuine terminal J cuts coprime.",flush=True)
+
+
 if __name__=="__main__":
     if not argv[1:]:
         finite_old()
@@ -829,5 +916,7 @@ if __name__=="__main__":
         literal_missing_middle(H,RB,grid,fifth_third_one=True)
     elif argv[1:]==["--terminal-c-zero-eta"]:
         terminal_c_zero_eta(H,RB,grid)
+    elif argv[1:]==["--terminal-c-old-poles"]:
+        terminal_c_old_poles()
     else:
-        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one, --literal-missing-fourth, --literal-missing-fifth-fourth-one, --literal-missing-fifth-third-one, --terminal-c-zero-eta")
+        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one, --literal-missing-fourth, --literal-missing-fifth-fourth-one, --literal-missing-fifth-third-one, --terminal-c-zero-eta, --terminal-c-old-poles")

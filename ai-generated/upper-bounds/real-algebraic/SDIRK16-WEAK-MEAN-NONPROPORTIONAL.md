@@ -1153,6 +1153,48 @@ Exact interpolation of this degree-at-most-12 projection certifies its unit top 
 
 Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--terminal-c-zero-eta`. The old pad and lead are 18/42, with finite \(r\) fields \(1,1,8\) and a reciprocal restore of degree two. The previous modes retain their exact outputs; this uses the same padded determinant as the matching-terminal/penultimate-one mode.
 
+## Residual terminal missing-third chart: three literal old scalar fibres
+
+**Result.** Keep the guarded real strict ordinary-order-ten causal six-group width-sixteen sealed-head chart, with the actual unique literal third old defect \(c=b\) missing, \(M\mathbf g=0\), and terminal \(T=c\). Use the established residual anchors and one-label transport. None of
+\[
+                    V_c(c)=0,\qquad \Phi(R_c)=0,\qquad R_c(1)=0
+\]
+is possible. Here \(\Phi(X^j)=j!\) and \(R_T,V_T\) are the published sealed five-moment models. This old-fibre result makes no assumption about the order of literal 1 after the first two, the penultimate clock, the affine terminal correction determinant, or whether that affine polynomial shares a root with \(R_c\). It is independent of both regular terminal placements and does not close arbitrary remaining common-factor terminal cases. In particular a nonconstant affine terminal correction whose root is literal 1 and also a root of \(R_c\) is excluded here.
+
+### A monic first-clock field and a second clock without a leading-degree assumption
+
+The literal old polynomials above have degrees at most \(5,2,2\), respectively, immediately from the coefficients of \(V_T,R_T\). At the legal sealed place 1019 they attain these degrees, giving unit old leaders. Their complete simple residue factor degrees are \((1,1,3),(1,1),(1,1)\). Thus every actual old parameter entering this proof has a finite reduction in one of seven fields, with no identification of a reduced and actual old abscissa.
+
+Use the previously paid pure \(P_5(c,y,z)\), matching \(F_{\rm m}(c,y,z)\), and universally saturated projection
+\[
+ Y(y)=\operatorname{Res}_{z,[5,2]}(P_5,F_{\rm m})/(y^4(y-c)^8).
+\]
+The exact monic-factor saturation is already proved, and \(\deg_y Y\le12\). On every field thirteen exact nodes give its whole coefficient vector, with a unit \(y^{12}\) coefficient. Hence the actual first \(y\) is integral. Pseudo-divide \(P_5\) by \(F_{\rm m}\) in \(z\), with padded degrees \(5,2\). If \(A\) is the quadratic coefficient of \(F_{\rm m}\), the polynomial identity is \(A^4P_5=S F_{\rm m}+B_1 z+B_0\). Its reduction is computed in the monic quotient by \(Y\). In every field \(B_1\) is coprime to \(Y\). Consequently the actual second \(z=-B_0/B_1\) is integral and this graph recovers its residue on **every** first-clock component. This does not invert the quadratic \(F_{\rm m}\) leader, nor does it presume squarefree first-clock factors or guess a second-root choice.
+
+### The existing cleared terminal row suffices
+
+Use the same Cramer and old-source polynomials \(d,n_y,n_z,L,N\) and scaled hulls as in the existing finite-old theorem:
+\[
+ B_5^*=(X-y)(X-z)(X-c)(X-1)(LX-N),\qquad
+ \lambda=\mathcal M(B_5^*),\quad \nu=\mathcal M(XB_5^*),\quad
+ B_6^*=B_5^*(\lambda X-\nu).
+\]
+The physical ratios are \(\kappa_j=n_j/d\) for \(j=y,z\) and \(a=N/L\), with the actual nonzero Cramer and source guards already paid. The true own-coordinate cut, multiplied without dividing its reconstructed scale, is
+\[
+ V=\bigl[d(z-y)D_c^*-n_y(z-c)D_y^*-n_z(c-y)D_z^*\bigr]R_c(c)
+            -d(z-y)(B_6^*)'(c),\qquad
+ D_j^*=\mathcal M(B_6^*/(X-j)).
+\]
+Here the quotients are by exact displayed linear factors; no resultant denominator is used. If the five proposed sites \(y,z,c,1,a\) are distinct, the scalar rule recovers the sixth from \(\nu/\lambda\) and the actual terminal read gives \(V=0\), by the same cardinal comparison as the earlier theorem. If there is old-label reuse, we do not assert that normalization is still valid. Instead the common necessary polynomial is
+\[
+                          J=(z-1)(Ly-N)(Lz-N)V=0.
+\]
+Those factors retain every possible relevant reuse regardless of whether or not it was already anchored away. This remains an actual polynomial necessity even when \(L\), \(d\), a scalar completion numerator, or a Cramer numerator has **zero reduction**.
+
+Evaluate this \(J\) only in the monic \(Y\)-quotient using the recovered graph. In all seven fields \(\gcd(J,Y)=1\), giving the contradiction. This is stronger than a list of successful nonzero-pivot lifts; in fact the two \(\Phi(R_c)\) fields include reduced roots where the old-source pivot is zero. No branch is lost at that reduction. These are bounded joint polynomial tests, not tests at selected real endpoints.
+
+Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--terminal-c-old-poles`. It uses the existing homogeneous terminal cut and the same head and first-two providers, and checks all seven residue fields. All previous modes retain their exact outputs.
+
 ### Scope ledger for the causal six-group head
 
-The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth and fifth placements of the missing clock are excluded. The terminal zero-η branch is also excluded. The other terminal exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.
+The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth and fifth placements of the missing clock are excluded. The terminal zero-η branch and the three named old fibres are also excluded. The other terminal exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.

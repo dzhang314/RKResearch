@@ -4099,3 +4099,143 @@ if '--physical-eleven-active-old-a-cyclic-two-level' in __import__('sys').argv[1
     check_active_old_a_scalar_support()
     check_both_six_dependent_square(active_eleven=True)
     check_physical_eleven_silent_current_cyclic(active_root=True)
+
+
+if '--physical-eleven-silent-old-a-two-active' in __import__('sys').argv[1:]:
+    from itertools import combinations
+
+    def check_physical_eleven_silent_two():
+        p = 100279
+        S = [26138,39768,49844,50436,60512,74142]
+        shared = _dirk14_external_shared()
+        I,H,ev,L,J,det,*_ = shared["helpers"](p,S)
+        add,_,scale,_ = shared["binary_ops"](p)
+        T=[0,*S]
+        HH=H(T)
+        def simplex(d,k):
+            if not k:return [()]
+            return [(i,*s) for i in range(d+1) for s in simplex(d-i,k-1)]
+        def cofactors(X,Y,R,size):
+            return [sum(Y[x]*I(prod(x-y for y in U if y!=x))*prod(X[y] for y in U if y!=x)
+                        for x in U)%p for U in combinations(R,size)]
+        def grid(d,k,degrees):
+            nodes=simplex(d,k)
+            shifts={b:[[prod(pow(x,i,p) for x,i in zip(X,m))%p for X in nodes]
+                      for m in simplex(d-b,k)] for b in degrees}
+            return nodes,shifts
+        def rank(forms,shifts,n):
+            basis={};u=1
+            for b,G in forms:
+                for m in shifts[b]:
+                    z=[x*y%p for x,y in zip(G,m)]
+                    for j in range(n):
+                        v=z[j]
+                        if not v:continue
+                        if j in basis:
+                            z[j:]=[(x-v*y)%p for x,y in zip(z[j:],basis[j])]
+                        else:
+                            basis[j]=scale(z[j:],I(v))
+                            u=u*v%p
+                            if len(basis)==n:return n,u
+                            break
+            return len(basis),u
+        def model(a,t,kind,l):
+            P=[[0]*(i+1)+[-t,1] for i in range(5)]
+            Q=H([x for x in T if x!=l]);Q0=H([x for x in T if x!=t])
+            W=J(L(T,t),a);q=ev(Q0,t)
+            assert W and q
+            if kind.startswith('zero-diagonal'):
+                rows=[[J(h,a) for h in P],
+                      [(J([0]+h,a)-(J(HH,a) if i==4 else 0))%p for i,h in enumerate(P)]]
+                if kind=='zero-diagonal-last-a':
+                    rows.append([(J(h,t)-(J(Q,t) if i==4 else 0))%p for i,h in enumerate(P)])
+            else:
+                rows=[[(J([0]+h,a)-a*J(h,a)-(J(HH,a) if i==4 else 0))%p
+                       for i,h in enumerate(P)]]
+                if kind=='singleton':
+                    rows.append([(J(h,t)-(J(Q,t) if i==4 else 0))%p for i,h in enumerate(P)])
+            r=len(rows)
+            for chosen in combinations(range(4),r):
+                A=[[R[j] for j in chosen] for R in rows]
+                d=det(A)
+                if d:break
+            else:raise AssertionError((kind,a,t,l,rows))
+            free=[i for i in range(4) if i not in chosen]
+            def data(args):
+                c=[0]*5;c[4]=1
+                for i,v in zip(free,args):c[i]=v
+                y=[-sum(R[k]*c[k] for k in (*free,4))%p for R in rows]
+                for k,j in enumerate(chosen):
+                    c[j]=det([[r0[i] if i!=k else v for i in range(r)] for r0,v in zip(A,y)])*I(d)%p
+                h=[0]*7;P0=[0,*c]
+                for f,v in zip(P,c):h=add(h,scale(f,v))
+                hc=add([0]+h,scale(HH,-1))
+                assert h[-1]==1 and not hc[-1]
+                hc=hc[:-1]
+                M=[[ev(h,x)*x**i for i in range(3)]+[J(h,x),J(hc,x)] for x in S]
+                E7=[det(M[:i]+M[i+1:]) for i in range(6)]
+                if kind in ('singleton','zero-diagonal-last-a'):
+                    F=add(Q,scale(h,-1));assert not F[-1] and not J(F,t)
+                    D=[x for x in S if x not in (l,t)]
+                    z={x:ev(F,x) for x in D};v={x:J(F,x) for x in D}
+                    return cofactors(z,v,D,3),E7
+                if kind=='earlier-unseeded':
+                    F=add(Q0,scale(h,-1));assert not F[-1]
+                    D=[x for x in S if x!=t];z={x:ev(F,x) for x in D};v={x:J(F,x) for x in D}
+                    ha=ev(h,a);ja=J(h,a)
+                    w=(ha*(J(F,t)-(a-t)*q)+q*ja-ja*ja*I(W))%p
+                    return E7,cofactors(z,v,D,3),[w]
+                if kind=='zero-diagonal-earlier-measurement':
+                    C=-J(P0,a)*I(q*W)%p
+                    f=add(P0,scale(Q0,C));F=add(f,scale(h,-C))
+                    assert not F[-1]
+                    z={x:ev(f,x) for x in S};v={x:J(F,x) for x in S}
+                    return E7,cofactors(z,v,S,4)
+                # Earlier spare, later measurement. Do not divide the affine coefficient u.
+                u=(J(Q0,t)-(a-t)*q-J(h,t))%p
+                v=((a-t)*ev(P0,t)-J(P0,t))%p
+                f=add(scale(P0,u),scale(Q0,v));F=add(f,scale(h,-v))
+                assert not F[-1]
+                D=[x for x in S if x!=t]
+                z={x:ev(f,x) for x in D}
+                g={x:(J(F,x)-(a-t)*z[x])*I(x-t)%p for x in D}
+                return E7,cofactors(z,g,D,3)
+            return d,data
+        def check(kind):
+            if kind=='singleton':
+                d,k,degrees=8,2,(3,5)
+                roles=permutations(S,3)
+            elif kind=='zero-diagonal-last-a':
+                d,k,degrees=7,1,(3,5)
+                roles=[(a,t,a) for a,t in permutations(S,2)]
+            elif kind=='earlier-unseeded':
+                d,k,degrees=8,3,(5,3,2)
+                roles=[(a,t,t) for a,t in permutations(S,2)]
+            elif kind=='zero-diagonal-earlier-measurement':
+                d,k,degrees=9,2,(5,5)
+                roles=[(a,t,t) for a,t in permutations(S,2)]
+            else:
+                d,k,degrees=8,2,(5,6)
+                roles=[(a,t,t) for a,t in permutations(S,2)]
+            nodes,shifts=grid(d,k,set(degrees));n=len(nodes)
+            pivot=unit=1
+            count=0
+            for a,t,l in roles:
+                f,datum=model(a,t,kind,l)
+                data=[datum(x) for x in nodes]
+                forms=[(b,F) for j,b in enumerate(degrees) for F in zip(*(r[j] for r in data))]
+                r0,u=rank(forms,shifts,n)
+                assert r0==n,(kind,a,t,l,r0,n)
+                pivot=pivot*f%p
+                unit=unit*u%p
+                count+=1
+            receipt=(count,n,pivot,unit)
+            print(kind,receipt,flush=True)
+            return receipt
+        assert [check(kind) for kind in (
+            'singleton','earlier-unseeded','zero-diagonal-earlier-measurement',
+            'zero-diagonal-earlier-spare','zero-diagonal-last-a'
+        )]==[(120,45,67535,91372),(30,165,44566,4370),
+             (30,55,90143,13272),(30,45,90143,63298),(30,8,92721,48087)]
+
+    check_physical_eleven_silent_two()

@@ -16290,3 +16290,155 @@ with products \(88561,16076,98331,98331,94393\).
 The same coefficient lifts apply. Noncyclic fifths, genuine
 third cubic levels, other variation inventories and other
 widths are not addressed.
+
+
+
+### 18.41. A silent old current at eleven with two active proper blocks
+
+Keep the exact width-twenty, six-proper, twelve-dead, live-literal-origin
+real ordinary DIRK14 mask. Let the first proper weighted row be physical
+eleven at \(a\), with \(M=0\), one strict old \(a\) whose cube is zero, and
+two strict cubic-active labels off \(a\). We leave only \(\kappa\delta\ne0\)
+with either old \(a\) last passively or the later mate of the passive repeat
+last and its earlier mate seeded. This is not a one-active or a multiple-old
+current result.
+
+**Actual passive bank.** Use §18.5's \(\beta,\mathfrak w\),
+\(H=XP_S\), current diagonal \(\delta\), and
+\(\omega_x=JL_x(a)\) on \(0,S\). The true \(\mathfrak w d,\mathfrak w Cd\)
+separate the two active blocks; both raw rows annihilate them. Causally
+concentrate the cubes and then the passive \(\beta\)-taps, carrying the seed
+and both rows. The two ignored dirty coordinates have true fourth lifts
+from \(d,Cd\). The strict passive block has one unit-seeded site at each
+proper clock (old \(a\) included regardless of its raw tap), and one
+extra site \(s\) at \(\tau\ne a\) of seed \(\gamma\), with raw \(\beta_s=0\).
+The old \(a\)-taps are \(\omega_a-\delta,\ \kappa/H'(a)-\delta^2\).
+No transformed rooted square is needed.
+
+The passive fifth \(W\) has dimension at most two. In dimension at most
+one, apply the two-axis argument of §§15.25, 18.34: if all \(D=S\setminus\{a\}\)
+reads were fifth-clean, the first measured \(D\)-site ignores both
+advanced axes and has too short a degree-four scalar hull, even allowing
+old \(a\) and the spare. Otherwise the nonzero geometric fifth line
+cannot be a clock eigenline by \(\beta(C-a)\). Its passive fourth is zero;
+the two actual axis-tap columns and \(\Delta X^4\) are proportional. The
+first-two actual compensated hulls \(X(X-x)(X-y)\) and its clock multiple
+exclude this as in §18.34.
+
+A clock eigenline in the two-dimensional \(W\) is confined to the spare or
+old \(a\) and ignored by both raw rows. Compensate this true fifth axis.
+Zero remaining \(D\)-geometry gives a fourth hidden fifth axis, contradicted
+by the two independent compensated sixth hulls. Otherwise, deleting the
+spare gives exactly §18.37's rank-one bank (three genuine fifth axis
+inputs); deleting old \(a\) gives §18.33's rank-one bank with
+\(\delta=\omega_a,\ \kappa=\delta^2H'(a)\). In the latter transfer the scalar
+seventh is the genuinely old-\(a\)-compensated \(\Phi\) of §18.35.
+
+Thus \(W=z\mathcal P_1\) and the passive sixth is \(z\mathcal P_2\) by the
+one-dimensional clock exit; both \(z,Cz\) have true fifth lifts after
+correcting the two dirty axes. The typed contrast \(z_s-\gamma z_\tau\)
+is nonzero. If it were zero, the physical pair contrast row kills the
+sixth. Its advance ignores the dirty axes and has scalar pools \(R/H'\)
+on \(0,S\) by the paid degree-five primitives. A degree-six scalar fit of
+either actual fifth \(z,Cz\) would force \(R=0\), making the contrast a
+seed-zero invariant row, contrary to full \(E_{11}^+\). Otherwise the fit
+\(p_z\) of \(z\) has degree at most four, since its clock advance still
+has a degree-five fit. Its compensated sixth gives the polynomial identity
+\(Jp_z=p_z q_2\) (degree at most six, seven actual scalar nodes). A nonzero
+anchored polynomial whose primitive is a polynomial multiple of itself
+is monomial, by degree, the order at zero and coefficient comparison.
+But \(\beta(C-a)z=0\) would then give
+\(\int_0^a(X-a)p_z(X)\,dX=0\), impossible.
+
+**Shared scalar sevenths.** Fit \(h=(C-\tau)z\) by \(p\) on \(0,S\),
+degree at most six, with \(p(0)=p(\tau)=0\). Its leading coefficient
+\(\alpha=[X^6]p\) is nonzero: otherwise its genuine compensated sixth reads
+\(Jp\), and the typed \(\tau\)-contrast forces the quadratic multiplier
+to vanish at \(\tau\). This would give \(Jp=pq_1\) identically and hence a
+monomial with a nonzero root. The true \(h,Ch,\mathfrak w h\) tests,
+restoring the actual current mark, give
+\[
+ Jp(a)=\delta p(a),\qquad J((X-a)p)(a)=\alpha JH(a),\qquad
+ \kappa\alpha=\delta^2p(a).
+\]
+For the middle identity use \(p_1=Xp-\alpha H\), the degree-six true
+strict fit of \(Ch\), and its current mark \(a p(a)\).
+The compensated advances of \(h,Ch\) give \(Jp,Jp_1\) as scalar sevenths
+strictly. After the two hidden axes and the nonaligned \(z\), the passive
+seventh has scalar dimension at most four. Thus all five-row minors of
+\([p,Xp,X^2p,Jp,Jp_1]\) on \(S\) vanish.
+
+If \(\kappa=0,\delta\ne0\), the two paid \(\mathfrak w z,\mathfrak w Cz\)
+tests separate the old \(a\)-tap and the \(\tau\)-contrast, giving
+\(z_a=\mathfrak w_s=0\). Old \(a\) is truly sixth-clean. Its raw row
+and \(\beta\) both integrate degree five and kill fifths; their difference
+has pools \(R/H'\). Its \(h\)-test gives \(R\alpha=0\) since \(p(a)=0\).
+The actual axis advances and the \(z\)-test remove the dirty and
+\(\tau\)-contrast taps. Only opposite actual \(a\)-taps remain, again a
+forbidden seed-zero invariant line. Also \(\delta=0\) implies \(\kappa=0\).
+
+**Last physical passive column.** Write \(B\) for the strict passive
+primitive and \(G(v)=v(C)g\). For \(\deg v\le5\), the compensated
+\(BG(v)-G(Jv)\) is in \(z\mathcal P_2\). The advance of a genuine fifth
+is there as well. Write \(Q_l=H/(X-l)\).
+
+* If the last passive site is a singleton \(l\), put \(U=\alpha Q_l-p\).
+  Its degree is at most five. The marked \(\alpha Q_l\) is supported
+  only at \(l\); the two earlier \(\tau\)-reads therefore force the
+  quadratic correction to vanish at \(\tau\). Thus \(JU(\tau)=0\) and
+  \(JU\in U\mathcal P_1\) on \(S\setminus\{l,\tau\}\). The cleared
+  triple cofactors and the shared five-row minors exclude \(l\ne a\).
+  For \(l=a,\delta=0\), add \(Jp(a)=0\); the same test excludes this case.
+* If the last site is the measured \(\tau\)-mate and the earlier spare
+  is unseeded, use \(U=\alpha Q_\tau-p\). The earlier spare has nonzero
+  \(z_s\); the zero earlier column kills the correction at \(\tau\).
+  Hence \(JU\in U\mathcal P_1\) on \(S\setminus\{\tau\}\) and the actual
+  diagonal is \(JU(\tau)/(\alpha Q_\tau(\tau))\).
+  The raw adjoint pool there is
+  \(\omega_\tau(A_{ll}+\delta-a+\tau)=\kappa/H'(\tau)\): the earlier
+  spare has seed zero, and only the current can add a later raw tap.
+  The paid moment identities then give, without dividing \(p(a)\),
+  \[
+   p(a)JU(\tau)+\alpha Q_\tau(\tau)
+        [Jp(a)-(a-\tau)p(a)]-[Jp(a)]^2/\omega_\tau=0.
+  \]
+  Add this quadratic and the ten cleared affine-fit triple cofactors to the common minors.
+* If the last site is a \(\tau\)-mate with earlier seed nonzero and
+  \(\delta=0\), then \(\kappa=0\) and the actual \(\mathfrak w\) row
+  vanishes by its \(z\)-test. Put \(P=p/(X-\tau)\) and fit
+  \(f=P+cQ_\tau\) to the normalized earlier \(\tau\)-read as well as
+  every other proper read. The actual \(G(f)-z\) has just the last
+  column, nonzero by the typed contrast. For \(U=\alpha f-cp\) the
+  earlier rows give \(JU=fq_2\) on \(S\), and the actual last row gives
+  \(q_2(\tau)=\alpha A_{ll}\) by subtracting the earlier typed equation,
+  not by dividing \(f(\tau)\).
+  If the earlier mate is measured, \(\beta z=0\) gives
+  \(c=-JP(a)/(\omega_\tau Q_\tau(\tau))\); use the cleared four-site
+  quadratic-fit cofactors of \(JU\).
+  If the earlier mate is the spare, the last measured column instead
+  has \(A_{ll}=a-\tau\). The same last row gives \(cE=\alpha V\), where
+  \[
+    E=\alpha[JQ_\tau(\tau)-(a-\tau)Q_\tau(\tau)]-Jp(\tau),\qquad
+    V=(a-\tau)P(\tau)-JP(\tau).
+  \]
+  Do not divide \(E\). With \(f_*=EP+\alpha VQ_\tau,\ U_*=f_*-Vp\),
+  the genuine condition on the other five labels is
+  \([JU_*-(a-\tau)f_*]/(X-\tau)\in f_*\mathcal P_1\).
+  Use its cleared triple cofactors and the common minors.
+
+**Exact replay.** The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-eleven-silent-old-a-two-active}\) uses homogeneous
+coefficient spans at \(100279\). It solves the fixed linear moment rows
+while retaining \(\alpha\) as a free homogeneous coordinate. Evaluating the
+chart \(\alpha=1\) on the integer simplex is an isomorphism for polynomials
+of total degree at most the checked cap: products of binomial polynomials
+give a triangular unit evaluation matrix. Full rank after the indicated
+monomial shifts thus gives full coefficient rank before reduction by §13,
+not merely a residue-field search. The receipts (roles, full rank, linear
+pivot product, rank product), in order for singleton off \(a\), earlier
+unseeded \(\tau\), zero-diagonal earlier measurement, zero-diagonal earlier
+spare and zero-diagonal last \(a\), are
+\[
+ (120,45,67535,91372),\ (30,165,44566,4370),\
+ (30,55,90143,13272),\ (30,45,90143,63298),\ (30,8,92721,48087).
+\]

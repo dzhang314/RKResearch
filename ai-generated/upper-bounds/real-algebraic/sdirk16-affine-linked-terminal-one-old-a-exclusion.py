@@ -17,10 +17,11 @@ SHAPES={
     (2,1):(46,51,23,20,8,45,66,63,337,6,18,23),
     (2,0):(40,46,20,18,8,40,58,51,302,6,15,20),
 }
+# Counts for the core cover, Theta restore, and reciprocal unit test.
 OLD_BOX_COUNTS={
-    (0,2):(123,2,3,22,9), (0,1):(141,2,5,24,10),
-    (1,2):(137,4,3,21,10), (1,0):(114,4,2,19,8),
-    (2,1):(175,4,5,23,15), (2,0):(132,4,2,23,12),
+    (0,2):(123,2,9), (0,1):(141,2,10),
+    (1,2):(137,4,10), (1,0):(114,4,8),
+    (2,1):(175,4,15), (2,0):(132,4,12),
 }
 
 def clocks(a,one,role):
@@ -406,7 +407,6 @@ def old_cover(role=DEFAULT_ROLE):
     one,zero,sep,peval,cover,tighten,margin=(u[k]for k in ("one","zero","sep","peval","cover","tighten","margin"))
     RT,VT=u["RT"],u["VT"]
     cw,cn,ck,_,_,_,_,ng,no,thd,kg,jg=SHAPES[role]
-    extended=bool(jg)
     d_one,d_a=(role[1]==0),(role[1]==1)
     # The exact old factors and caps are proved in the note; no
     # small coefficient or suspect clock is removed numerically.
@@ -426,8 +426,15 @@ def old_cover(role=DEFAULT_ROLE):
     for i,num in ((2,3),(3,4)):
         kc.append([newton([ss[2][i][j]for ss in small[:ck+1]],e0,eh,u)for j in range(num)])
     theta=newton([x[-2]for x in small[:thd+1]],e0,eh,u)
-    infinity=u['add'](kc[0][2],kc[1][3]) if extended else None
-    if extended:sep(infinity[-1])
+    infinity=u['add'](kc[0][2],kc[1][3])
+    assert len(infinity)==jg+1
+    sep(infinity[-1])
+    reciprocal=cover(infinity,85)
+    assert len(reciprocal)==OLD_BOX_COUNTS[role][2]
+    for a0_inf in reciprocal:
+        a=tighten(infinity,a0_inf) or a0_inf
+        assert margin(peval(kc[0][2],a)) and margin(peval(theta,a)),("reciprocal units",a)
+    print("reciprocal unit boxes",len(reciprocal),flush=True)
     def old(a):
         Gd=(4*a*a-7*a+1 if d_one else a**5-14*a**4+60*a**3-90*a*a+45*a-6 if d_a else 2*a**3-14*a*a+23*a-9)
         return (a-1)**3*(a-2)**2*(a-3),Gd,peval(theta,a)
@@ -442,29 +449,16 @@ def old_cover(role=DEFAULT_ROLE):
     B40=newton([graph_value(a0+j*h)for j in range(ng+1)],a0,h,u)
     for a in (31*one/128,971*one/128,100*one):
         assert (peval(B40,a)-graph_value(a)).contains0()
-    Bp=unused_old_terminal_poly(u,role)
-    B32=u["quo"](u["quo"](B40,Bp),Bp)
-    Gd=[-9*one,23*one,-14*one,2*one]
-    if extended:
-        if d_a or d_one:
-            e=[-17*one,39*one,-24*one,4*one]
-            B32=u["quo"](u["quo"](B32,e),e)
-            Gd=([one,-7*one,4*one] if d_one else [-6*one,45*one,-90*one,60*one,-14*one,one])
-        assert len(B32)==len(B40)-2*(len(Bp)-1)-(6 if d_a or d_one else 0)
-        def ker_value(a):
-            T,tau,_=clocks(a,one,role)
-            A,B,den=kernel_models(a,u,RT(T),RT(tau),VT(T),role)
-            q=resultant(A,B,u)
-            assert q is not None
-            return q/sep(den)
-        ker=newton([ker_value(a0+j*h)for j in range(kg+1)],a0,h,u)
-        sep(ker[-1])
-        for a in (one/16,27*one/16,83*one/32,101*one/32):
-            assert (peval(ker,a)-ker_value(a)).contains0()
-        u["quo"](B32,ker)  # Kernel factor needs no further restore.
-        restore=[theta,Gd,B32,infinity]
-    else:
-        restore=[theta,Gd,B32]
+    def ker_value(a):
+        T,tau,_=clocks(a,one,role)
+        A,B,den=kernel_models(a,u,RT(T),RT(tau),VT(T),role)
+        q=resultant(A,B,u)
+        assert q is not None
+        return q/sep(den)
+    ker=newton([ker_value(a0+j*h)for j in range(kg+1)],a0,h,u)
+    sep(ker[-1])
+    for a in (one/16,27*one/16,83*one/32,101*one/32):
+        assert (peval(ker,a)-ker_value(a)).contains0()
     print("component and graph polynomial interpolation",monotonic()-times,flush=True)
     def value(a):
         C0,C1=[[peval(p,a)for p in cc]for cc in dec]
@@ -476,7 +470,7 @@ def old_cover(role=DEFAULT_ROLE):
             ss=ap["sylvester"]([[v]for v in C0],[[v]for v in C1])
             p=pr["numeric_det"]([[v[0]for v in r]for r in ss])
         fac=H**27*(3*a-5)**2*Gb**6*th**2*peval(B40,a)**2
-        if extended:fac*=peval(infinity,a)**2*peval(ker,a)**2
+        fac*=peval(infinity,a)**2*peval(ker,a)**2
         if d_a or d_one:fac*=(a-(3 if d_one else 2))**6*(4*a**3-24*a*a+39*a-17)**4
         return p/sep(fac)
     for i in range(no+1):
@@ -490,21 +484,15 @@ def old_cover(role=DEFAULT_ROLE):
     aa=exact_cover(F,Ball,155)
 
     print("core old",len(aa),flush=True)
-    aa=[(a,F,0)for a in aa]
-    for mode,pp in enumerate(restore,1):
-        sep(pp[-1])
-        bb=cover(pp,85)
-        print("restore",mode,len(bb),flush=True)
-        aa.extend((a,pp,mode)for a in bb)
+    sep(theta[-1])
+    restore=cover(theta,85)
+    assert (len(aa),len(restore))==OLD_BOX_COUNTS[role][:2]
     denbits=280
     shift=Ball.bits-denbits
     clip=lambda x:(x.lo>>shift,-((-x.hi)>>shift))
-    boxes=[(clip(a),mode)for a,_,mode in aa]
-    polys=[[],*[list(map(clip,v))for v in restore]]
-    seen=[sum(mode==j for _,mode in boxes)for j in range(len(restore)+1)]
-    assert tuple(seen)==OLD_BOX_COUNTS[role],seen
-    print('Core/restore box counts:',seen,flush=True)
-    return denbits,boxes,polys
+    boxes=[(clip(a),0)for a in aa]+[(clip(a),1)for a in restore]
+    print("Core/Theta box counts:",(len(aa),len(restore)),flush=True)
+    return denbits,boxes,[[],list(map(clip,theta))]
 
 def check_joint_covers(denbits,boxes,polys,role=DEFAULT_ROLE):
     u,_,Ball,_=setup(1536)
@@ -512,14 +500,13 @@ def check_joint_covers(denbits,boxes,polys,role=DEFAULT_ROLE):
     times=monotonic()
     e0=-4*one+one/512;eh=one/4
     RT=u["RT"]
-    da,db,dk,_,_,dd,dw,*_=SHAPES[role]
+    da,db,_,_,_,dd,dw,*_=SHAPES[role]
     more=[rows(a,u,RT(clocks(a,one,role)[0]),True,role=role)
           for a in (e0+j*eh for j in range(dw+1))]
     def tab(f,ny,na):
         return [newton([(v[j] if j<len(v)else zero) for v in (f(r)for r in more[:na+1])],e0,eh,u)
                 for j in range(ny+1)]
     raw_tables=[tab(lambda row:row[0],7,da),tab(lambda row:row[1],9,db)]
-    raw_tables+=[tab(lambda row,i=i:row[2][i],n,dk)for i,n in ((2,2),(3,3))]
     raw_tables+=[tab(lambda row:row[-2],6,dd),tab(lambda row:row[-1],11,dw)]
     def tightval(P,x):
         m=(x.lo+x.hi)//2
@@ -538,35 +525,12 @@ def check_joint_covers(denbits,boxes,polys,role=DEFAULT_ROLE):
         a=(tighten(ap,a0)or a0) if mode else a0
         forbidden=(a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,a*a-4*a+2,4*a**3-24*a*a+39*a-17,peval(Bp,a))
         assert all(not x.contains0() for x in forbidden),(i,"old guard",a)
-        th,lam=rows(a,u,RT(clocks(a,one,role)[0]),role=role)[-2:]
-        W,N,d,n,cutb,cutw=(eval_a(table,a) for table in raw_tables)
-        quo=u["quo"]
+        W,N,cutb,cutw=(eval_a(table,a) for table in raw_tables)
         if mode==1:
-            # Exact identity at every zero of Theta via matching first
-            # two entries of a_0+2(a+1)a_1, no Delta division.
+            # Exact Theta endpoint offset: no division by Delta.
+            lam=rows(a,u,RT(clocks(a,one,role)[0]),role=role)[-1]
             assert margin(lam[-1]),(i,"restore divisor",mode,a)
-            W,N=quo(W,lam),quo(N,lam)
-        elif mode==2:
-            # Exact cofactor/recenter identities at Gb=0. Physical y≠b.
-            g=[-clocks(a,one,role)[2],one]
-            W=quo(quo(W,g),g);N=quo(quo(quo(N,g),g),g)
-        elif mode==3:
-            assert margin(d[-1]),(i,"restore divisor",mode,a)
-            r=n[:]
-            for j in (1,0):
-                c=r[2+j]/d[2]
-                for k in (1,0):
-                    r[j+k]-=c*d[k]
-            assert margin(r[1]),(i,"restore divisor",mode,a)
-            y0=-r[0]/r[1]
-            g=[-y0,one]
-            W=quo(W,g);N=quo(N,g)
-            if margin(th):
-                W=quo(W,g)
-        elif mode==4:
-            # Only the exactly vanishing first-clock infinity coefficients.
-            assert W[-1].contains0() and N[-1].contains0()
-            W,N=W[:-1],N[:-1]
+            W,N=u["quo"](W,lam),u["quo"](N,lam)
         # The two actual third orders are alternatives. A None return
         # would leave infinity unresolved, so require an empty cover.
         pp,qq=(W,N) if margin(W[-1]) else (N,W)

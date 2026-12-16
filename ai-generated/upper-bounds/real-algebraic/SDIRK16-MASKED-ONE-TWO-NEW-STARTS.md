@@ -932,3 +932,179 @@ Run the sibling `sdirk16-affine-masked-terminal-hankel.py` beside
 the shared `sdirk16-nonsparse-linked-one-old-penultimate.py` provider.
 It reuses the same refined sealed-head contraction enclosure and
 directed real covers. No regular roots are enumerated by this replay.
+
+## Affine sole terminal mask with zero third old defect
+
+**Result.** Retain the real ordinary order-ten fixed-head causal physical
+six-site chart, with nonzero quadratic-defect mean, nonzero second old
+defect, no pure mean-kernel generator through length three, and the established
+feed, protected isolation, weighted adjoint, distinctness and nonzero-share
+hypotheses. Use the affine old labels \(1,a,b=2a-1\), a sole mask at an old
+terminal \(T\), and two non-old initial labels \(y,z\). If \(K(b)=0\), this chart
+is impossible. All penultimate labels and both zero and nonzero second strict
+coefficients are included. This is not a conclusion about regular old defects
+or unrestricted stage counts.
+
+Use the existing affine \(K,C,\gamma\) and write
+\[
+ Q\coloneqq(X-1)(X-a)(X-b),\qquad Q_2\coloneqq(X-1)(X-a),\qquad
+ f\coloneqq(J-I)K .
+ \tag{1}
+\]
+Then \(f+CK=\gamma Q\), so \(f(b)=0\) and \(f_2=f/(X-b)\) is a polynomial.
+The affine old-family formula for \(K(b)\) shows that the old parameter must
+satisfy \(4a^3-24a^2+39a-17=0\). All three real covering boxes have the genuine
+old-family divisors and \(\gamma\ne0\). The \(b\) label cannot be a mask because
+every \(u_x=\lambda/D_x\) is nonzero, so \(T=1\) or \(a\). Write \(d\) for
+the other label among \(1,a\).
+
+### A common physical comparison at the second row
+
+The four-dimensional zero-model space consists of a quadratic multiple
+of the defect and one mean-kernel vector. Its old projection has rank three.
+Since the defect vanishes at \(b\), that mean-kernel vector has a nonzero
+old entry there. An old-null zero-model vector must therefore have zero
+kernel coefficient and a quadratic multiplier vanishing at \(1,a\).
+It follows that its mean lies on the line spanned by \(uQ_2\); nothing is
+divided by \(K(b)\).
+
+On the first row, \(V_y=\gamma Q(y)/C(y)\ne0\) and \(u_y=-f(y)/C(y)\).
+The actual paid commutator has first value \(Z_y=-V_y\), so its multiple
+of \(uQ_2\) is \(\gamma/f_2(y)\). This denominator is nonzero at an actual
+clock because \(u_y\ne0\) and \(y\ne b\). At the second row,
+\[
+ Z_z=-V_z+(z-y-2)\delta,\qquad
+ \delta=((S-I)\mathbf V)_z=f(z)+C(z)u_z .
+\]
+The first formula follows by applying the actual second row to
+\(\mathbf V,S\mathbf V\); it does not assume \(\delta\ne0\).
+Equating with the same pure line and using
+\(u_z=-f(y)\Omega(z)/(C(y)\Omega(y))\) gives the cleared necessary cut
+\[
+ \begin{split}
+ 0={}&f_2(y)\left[-qK(z)-e
+       +(z-y-2)(qf(z)-C(z)e)\right]
+       +\gamma e Q_2(z),\\
+ q&\coloneqq C(y)\Omega(y),\qquad
+ e\coloneqq f(y)\Omega(z).
+ \end{split}
+ \tag{2}
+\]
+Here \(\Omega\) is the known scalar cardinal polynomial
+\(U D_y=\Omega(z)\), \(U D_z=\Omega(y)\),
+\(U=\mathcal M(Q(X-y)(X-z))=D_w\), from the six-clock scalar rule.
+The cut introduces no interval division by the exceptional defect or
+by the strict tap.
+
+### First choose the penultimate model
+
+The normalized penultimate model is \(P_*=R_\tau+\eta V_T\).
+Its actual mean is zero at mask \(T\), which forces the coefficient of
+the zero-model kernel vector to vanish. Thus the old value at \(b\) of
+the model itself is zero: \(P_*(b)=0\). This deduction uses \(K(b)=0\),
+not a correction interpolated by division at that label.
+
+If \(\tau=b\), the other unmasked old label \(d\) has zero penultimate
+mean, so \(P_*(d)=0\) as well. Therefore
+\(V_T(d)R_b(b)-R_b(d)V_T(b)=0\) is necessary.
+
+If \(\tau\ne b\), the penultimate mean is zero also at \(b\), so the
+quadratic correction to the model vanishes at \(b\) in mean coordinates.
+In the representation \(EP_*-u EF_{P_*}\), this means \(F_{P_*}(b)=0\)
+because \(u_b\ne0\); at \(1,a\) use the ordinary interpolation
+\(F_{P_*}(i)=P_*(i)/K(i)\). All equations also apply to a homogeneous
+rescaling of \(P_*\). When \(\tau=d\), use
+\(P=V_T(b)R_d-R_d(b)V_T\), which is that rescaling by \(P_*(b)=0\).
+Then \(KF_P-P\) is divisible by \(Q\), and zero first mean gives
+\(B_P(y)=0\), where \(B_P=C(KF_P-P)/(\gamma Q)-F_P\).
+This is quadratic in \(y\). Given \(y\), the shared first-mask cut remains
+quadratic in \(z\):
+\[
+ [\gamma Q_T(y)-C(y)K[y,T]]\Omega(z)-K(T)C(y)N=0,
+ \quad Q_T\coloneqq Q/(X-T),\quad N\coloneqq U\mathcal M(XQ_T(X-z))-W\mathcal M(Q_T(X-z)).
+ \tag{3}
+\]
+Here \(W=Uw\) and \(U(D_T-D_y)=(T-y)N\). Equation (3) follows from
+the mask scale \(\lambda=K(T)D_T\) and \(u_y=-f(y)/C(y)\),
+after cancellation of the true non-old factor \(y-T\).
+
+### A reusable rank-one quartic when the penultimate is non-old
+
+Suppose \(\tau=w\) is non-old. The model and correction both vanish
+on the two old labels other than \(T\) (including \(b\) as above),
+so \(P_*=Q_T H\), and \(F_{P_*}=Q_T H(T)/K(T)\).
+If \(H(T)=0\), the first two non-old zero means give \(H(y)=H(z)=0\);
+then the degree-at-most-two \(H\) vanishes, contradicting the nonzero
+actual penultimate mean. Normalize \(H(T)=1\).
+The first row and the two exact old factors give \(u_y=K(T)H(y)\), hence
+\[
+ \rho(X)\coloneqq\frac{-f(X)/K(T)-C(X)}{X-T},\qquad
+ H(X)=1+(X-T)\bigl[\rho(y)/C(y)+h_2(X-y)\bigr].
+ \tag{4}
+\]
+The numerator vanishes at \(T\), so \(\rho\) is a quadratic polynomial.
+These normalization steps also work for nonzero \(K(b)\) in the same
+terminal-mask chart.
+
+Use the paid primitive row
+\(\Delta_T(F)=\mathcal M((X-T)(JF-F))\).
+It vanishes on \(R_\tau\) and \(V_T\), hence on \(Q_T H\).
+Let
+\[
+ \begin{aligned}
+ A_j&\coloneqq\mathcal M(X^jQ_T),\qquad q_j\coloneqq\mathcal M(X^jQ),\\
+ a_j&\coloneqq C(y)A_j+\rho(y)q_j,\qquad b_j\coloneqq q_{j+1}-yq_j,\\
+ D_*&\coloneqq \Delta_T(XQ)-y\Delta_T(Q),\\
+ E_*&\coloneqq C(y)\Delta_T(Q_T)+\rho(y)\Delta_T(Q),\\
+ L_j&\coloneqq D_* a_j-E_* b_j,\qquad j=0,1,2.
+ \end{aligned}
+ \tag{5}
+\]
+In fact each \(L_j\) is quadratic in \(y\): expand it as
+\[
+ C(y)[D_*A_j-\Delta_T(Q_T)b_j]
+       +\rho(y)[\Delta_T(XQ)q_j-\Delta_T(Q)q_{j+1}],
+\]
+where the cubic terms have canceled. Since the actual normalized penultimate
+mean is supported solely at \(w\), its three model moments in (4) satisfy
+\(a_j+C(y)h_2 b_j=\xi w^j\) for the same nonzero \(\xi\).
+Also \(C(y)D_* h_2+E_*=0\). Thus \(L_j=D_*\xi w^j\), and in particular
+\[
+                     L_0L_2-L_1^2=0 .
+ \tag{6}
+\]
+This is a direct quartic projection, with no extra factor from scalar
+completion. It does not discard any value by
+division in \(D_*\).
+
+If \(L_0=0\) on a physical frame, then \(L_1=0\) as well. On the six
+exceptional old-parameter/terminal boxes the replay covers every real root
+of \(L_0\) and separates \(L_1\) there, proving that no such frame was lost.
+Therefore recover \(w=L_1/L_0\). Scalar precision gives
+\[
+           z=\frac{L_0 b_2-L_1 b_1}{L_0 b_1-L_1 b_0},
+\]
+whose denominator is \(L_0 D_z\) on an actual frame, and is checked on
+each retained quartic box. These calculations use no strict-tap fit; the
+quartic follows from a rank-one moment identity and can be reused
+independently of the numerical exclusions below.
+
+### Exact coverage in the zero-old-defect chart
+
+The three exceptional old-parameter boxes and both possible terminals
+give six direct old-penultimate determinants (for \(\tau=b\)); these
+separate by more than \(3000\). For \(\tau=d\), the twelve first-clock
+lifts and then the 24 quadratic second-clock lifts are complete, with
+both discriminants checked in every required real quadratic.
+For \(\tau=w\), the six quartic real covers give four boxes each.
+The \(L_0,L_1\) common-root checks, the two clock-recovery denominators,
+and distinctness of \(w\) separate. All 24 old-penultimate and all 24
+non-old-penultimate lifts fail (2) by more than \(2^{-13}\).
+No update to a global stage bound or claim about regular affine fibres
+follows.
+
+Run `sdirk16-affine-masked-terminal-zero-old-defect.py` beside the shared
+`sdirk16-nonsparse-linked-one-old-penultimate.py` provider. It reuses the
+same exact refined sealed head, directed interval operations and full
+real Bernstein covers, with direct directed quadratic formulas where
+appropriate.

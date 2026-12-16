@@ -189,7 +189,7 @@ def check_physical_eight_final():
 check_physical_eight_final()
 
 # The physical-nine supplemental branch preserves the default bytes and checks.
-if '--physical-nine' in __import__('sys').argv[1:]:
+if any(mode in __import__('sys').argv[1:] for mode in ('--physical-nine','--physical-nine-zero')):
     from itertools import combinations
     N=run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
     p=1237
@@ -410,3 +410,174 @@ if '--physical-nine' in __import__('sys').argv[1:]:
       uniform_cyclic=uniform_cyclic*res%p;uniform_count+=1
     assert (uniform_count,uniform_cyclic)==(720,103)
     print('physical-nine uniform old cubic ingress:',uniform_count,uniform_cyclic)
+
+# Additional zero-adjoint checks reuse the physical-nine cyclic solver.
+if '--physical-nine-zero' in __import__('sys').argv[1:]:
+    helper=N['helpers']
+    inv0=inv
+    def inv(x):return x.inv() if hasattr(x,'inv') else inv0(x)
+
+    def last_Ad(p,S,u,v,w,model,C):
+        I,_,_,card,_,_,_,_=C
+        def row(U,m):return {x:sum(a*b for a,b in zip(card(U,x),m))*I(x)%p for x in U}
+        def mom(x,j):return x**(j+1)*I(j+1)%p
+        d={x:model[x]*u**3*I(6*model[u])%p for x in (u,v,w)}
+        vrow=row((u,v),[mom(v,1),mom(v,2)+d[v]])
+        E=(sum(x**3*y for x,y in vrow.items())-mom(v,3))*I(d[v])%p
+        Z=sum(y*d[x] for x,y in vrow.items())*I(d[v])%p
+        E=(3*u*I(2)+(w-u)*(E-3*u*I(2))*I(v-u))%p
+        Z=(u*I(2)+(w-u)*(Z-u*I(2))*I(v-u))%p
+        wrow=row((u,v,w),[mom(w,1),mom(w,2)+d[w],mom(w,3)+E*d[w]])
+        return (sum(y*d[x] for x,y in wrow.items())-Z*d[w])%p
+
+    C=helper(p,S)
+    metrics=[1]*3;counts=[0]*3
+    for a,t in permutations(S,2):
+        D=[x for x in S if x!=a]; T=[0,*S]
+        w={x:J(card(T,x),a) for x in D}
+        d={x:inv0(w[x]*prod(x-y for y in D if x!=y)) for x in D}
+        v=sum((x-t)*d[x]*inv0(x*PD[x]) for x in D)%p
+        assert v
+        metrics[2]=metrics[2]*v%p;counts[2]+=1
+        for omit in D:
+            L=[x for x in D if x!=omit];nodes=[0,a,*L]
+            v=sum(J(card(nodes,x),a)*(x-t)*d[x] for x in L)%p
+            j=int(omit==t)
+            assert v,(a,t,omit)
+            metrics[j]=metrics[j]*v%p;counts[j]+=1
+    assert counts==[120,30,30] and metrics==[748,438,404]
+    print('old-a sixth-clean split guards:',counts,metrics)
+
+    p1=100279;S1=[26138,39768,49844,50436,60512,74142]
+    C1=helper(p1,S1)
+    I1,_,ev1,card1,J1,_,_,_=C1
+    metric=[1,1];count=0
+    for a,t in permutations(S1,2):
+        D=[x for x in S1 if x!=a]; U=[x for x in D if x!=t]
+        w={x:J1(card1([0,*S1],x),a) for x in D}
+        z={x:I1(w[x]*prod(x-y for y in D if x!=y)) for x in U}
+        z[t]=sum(ev1(card1(U,x),t)*z[x] for x in U)%p1
+        assert all(z.values())
+        metric[1]=metric[1]*z[t]%p1
+        for u,v,w in permutations(D,3):
+            g=last_Ad(p1,S1,u,v,w,z,C1)
+            assert g
+            metric[0]=metric[0]*g%p1;count+=1
+    assert count==1800 and metric==[23120,55867]
+    print('old-a split cyclic ingress:',count,metric)
+
+    metric=[1]*4;count=[0]*4
+    for a in S:
+        D=[x for x in S if x!=a];T=[0,*S]
+        w={x:J(card(T,x),a) for x in S}
+        z={x:[inv0(w[x]*PD[x]),x*inv0(w[x]*PD[x])%p] for x in D}
+        for omit in D:
+            L=[x for x in D if x!=omit];T0=[0,a,*L]
+            M=[[sum(J(card(T0,x),a)*(x-a)*x**j*z[x][i] for x in L)%p for i in range(2)] for j in range(2)]
+            k=det(M)
+            assert k
+            metric[0]=metric[0]*k%p;count[0]+=1
+        A,B=[sum(z[x][j]*inv0(prod(x-y for y in D if x!=y)) for x in D)%p for j in range(2)]
+        assert B
+        metric[1]=metric[1]*B%p;count[1]+=1
+        model={x:(B*d[0]-A*d[1])%p for x,d in z.items()}
+        U=D[:4]
+        model[a]=sum(ev(card(U,x),a)*model[x] for x in U)%p
+        assert sum(ev(card(U,x),D[-1])*model[x] for x in U)%p==model[D[-1]]
+        prod_d=prod(model.values())%p
+        assert prod_d
+        metric[2]=metric[2]*prod_d%p;count[2]+=1
+        for u,v,w in permutations(S,3):
+            g=last_Ad(p,S,u,v,w,model,C)
+            assert g
+            metric[3]=metric[3]*g%p;count[3]+=1
+    assert count==[30,6,6,720] and metric==[147,635,637,1116]
+    print('old-a triple: sixth-clean and all-singletons-active checks:',count,metric)
+
+    products=[1,1];count=0
+    for a,y in permutations(S,2):
+        U=[x for x in S if x not in (a,y)]
+        omega={x:J(card([0,*S],x),a) for x in S}
+        model={x:(x-y)*inv0(omega[x]*PD[x])%p for x in U}
+        model[a]=sum(ev(card(U,x),a)*model[x] for x in U)%p
+        assert all(model.values())
+        products[1]=products[1]*model[a]%p
+        for u,v,w in permutations([x for x in S if x!=y],3):
+            g=last_Ad(p,S,u,v,w,model,C)
+            assert g
+            products[0]=products[0]*g%p;count+=1
+    assert count==1800 and products==[1093,1094]
+    print('old-a triple: one singleton root:',count,products)
+
+    counts=[0]*5;leads=[1]*5
+    for a in S:
+        W={x:J(card([0,*S],x),a) for x in S}
+        for y in S:
+            cube={x:[(x-y)*inv0(W[x]*PD[x])%p] if x!=y else [] for x in S if x!=a}
+            cube[a]=[0,1]
+            for u,v,w,x in permutations(S,4):
+                if y!=a and y in (u,v,w):continue
+                g=fs(cube,u,v,w,x)
+                deg=bound({i:max(0,len(v)-1) for i,v in cube.items()},u,v,w,x)
+                k=(u,v,w,x).index(a) if a in (u,v,w,x) else 4
+                lead=next(q[-1] for q,n in zip(g,deg) if len(q)==n+1)
+                assert gcd(gcd(g[0],g[1]),g[2])==[1]
+                counts[k]+=1;leads[k]=leads[k]*lead%p
+    assert counts==[1440,1440,1440,1080,2160] and leads==[749,749,749,1131,103]
+    print('old-a triple: both early cubes active and a proper root of M:',counts,leads)
+
+    class Fq:
+     disc=0
+     def __init__(self,a,b=0):self.a,self.b=a%p,b%p
+     def __bool__(self):return bool(self.a or self.b)
+     def n(self):return (self.a*self.a-self.disc*self.b*self.b)%p
+     def inv(self):
+      n=inv0(self.n())
+      return Fq(n*self.a,-n*self.b)
+     def __eq__(self,o):
+      o=o if isinstance(o,Fq) else Fq(o)
+      return self.a==o.a and self.b==o.b
+     def __add__(self,o):
+      o=o if isinstance(o,Fq) else Fq(o)
+      return Fq(self.a+o.a,self.b+o.b)
+     __radd__=__add__
+     def __neg__(self):return Fq(-self.a,-self.b)
+     def __sub__(self,o):return self+-o
+     def __rsub__(self,o):return o+-self
+     def __mul__(self,o):
+      o=o if isinstance(o,Fq) else Fq(o)
+      return Fq(self.a*o.a+self.disc*self.b*o.b,self.a*o.b+self.b*o.a)
+     __rmul__=__mul__
+     def __mod__(self,n):assert n==p;return self
+     def __repr__(self):return f"[{self.a},{self.b}]"
+
+
+    counts=[0]*3;lead_product=[1]*3;disc_guard=1
+    for a in S:
+        W={x:J(card([0,*S],x),a) for x in S}
+        h=[sum(x**i*inv0(W[x]*PD[x]**2) for x in S)%p for i in range(3)]
+        disc=(h[1]**2-h[0]*h[2])%p
+        assert disc and h[2]
+        disc_guard=disc_guard*h[2]*disc%p
+        rs=[x for x in range(p) if x*x%p==disc]
+        if rs:
+            roots=[(-h[1]+x)*inv0(h[2])%p for x in rs]
+        else:
+            assert pow(disc,(p-1)//2,p)==p-1
+            Fq.disc=disc
+            roots=[Fq(-h[1]*inv0(h[2]),z*inv0(h[2])) for z in (-1,1)]
+        assert len(roots)==2
+        for m in roots:
+            fixed={x:[(1+m*x)*inv0(W[x]*PD[x])%p] for x in S}
+            assert all(v[0] for v in fixed.values())
+            for u,v,w,x in permutations(S,4):
+                for i,t in enumerate((u,v,w)):
+                    model={**fixed,t:[0,1]}
+                    f=fs(model,u,v,w,x)
+                    degree=bound({t:len(v)-1 for t,v in model.items()},u,v,w,x)
+                    lead=next(q[-1] for q,k in zip(f,degree) if len(q)==k+1)
+                    assert gcd(gcd(f[0],f[1]),f[2])==[1]
+                    lead_product[i]=lead_product[i]*(lead.n() if isinstance(lead,Fq) else lead)%p
+                    counts[i]+=1
+    assert disc_guard==971 and counts==[4320,4320,4320] and lead_product==[746]*3
+    print('zero-diagonal one vanishing raw output tap:',disc_guard,counts,lead_product)

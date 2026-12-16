@@ -10379,3 +10379,256 @@ Run the [shared replay](dirk14-six-proper-current-repeat-replay.py) with
 is unchanged. All checks use §13's monic ordered-root finite-free lift,
 guarding 429, proper differences, integration denominators and every
 divided scalar unit.
+
+### 18.6. Physical nine after the zero adjoint pool
+
+**Scope.** Use the exact six-proper, real ordinary width-20 order-14 DIRK
+mask of tracked §18.5 and put its first proper live row at physical nine.
+With the same \(\beta,\mathfrak w,a,S,D,P,H,d,\omega\), we now have two
+necessary alternatives:
+* If the current diagonal \(\delta=0\), the two old doubled cubes
+  differ. Either the affine cofactor \(M\) is nonzero and both raw
+  \(\beta\)-taps on that pair are nonzero, or \(M=0\) and the sole
+  nonzero early cube is at that pair's ignored raw tap.
+* If \(\delta\ne0\), the two extras are both at the current clock \(a\),
+  their actual cubes are distinct and nonzero, and \(M\) is nonzero at
+  all six proper labels. The genuine global fifth and fourth flags are
+  \(d\mathcal P_2(C)\) and \(d\mathcal P_1(C)\), respectively.
+
+This neither excludes stage nine nor broadens the mask. All references to rooted \(d^2\)
+mean the true pre-shear rooted square, unless its transported column is
+specified.
+
+**A zero diagonal with nonzero cubic pools cannot have a zero tap.**
+
+Use \(\kappa=\delta=0\), so \(\mathfrak w=0\) and the old doubled clock
+\(t\) has unequal cubes by §18.5. First assume \(M\ne0\) and suppose one of
+its two \(\beta\)-taps vanishes. The other, on an actual reference site at \(t\), is
+\(\omega_t\); each other clock has a singleton reference site.
+The six reference cubes are \(M(x)/(\omega_xP'(x))\), and the true old
+square is exactly the \(\mathcal Q=0\) of §18.4. The 36 masked-square
+and nonsingular-Gram checks give six nonzero reference cubes and the
+true global sixth basis \(d\mathcal P_3+\mathbb R d^2\). The only step
+to recheck is noncyclicity at the first three distinct proper rows.
+
+If fifths are cyclic, unequal \(t\)-cubes allow a seeded fifth-clean
+site no later than the later copy, by causal same-clock subtraction
+(or the earlier site is already clean). Its short hull forbids a
+physical repeat before the first four distinct proper sites. If the
+zero-tap \(t\) does not occur before the fourth distinct clock, the
+original first-three residual against \(\mathcal Q\), with the
+720-role allowance of §18.5, is unchanged. Otherwise assign its
+scaled cube a free \(T\), put \(M=1+mX\), and solve the three true
+cyclic row equations of §18.5 on the first four distinct proper
+clocks. The same clearings use their first three nonzero cubes,
+including the actual diagonals, and do not divide by a fourth cube.
+
+At the split prime 1237 the coefficient of \(m^2\) in \(\mathcal Q\)
+and its half-discriminant are units (product 971). The chart \(M=1+mX\)
+therefore covers all actual solutions and \(m\) is integral at a place
+above 1237. Test in the prime field or its quadratic extension at
+both actual residue roots; \(\omega_xP'(x)\) and every selected model
+cube are units. The three cleared residuals have gcd one in all
+\([4320,4320,4320]\) roles (position of the unmeasured clock among the
+first three, leading products \([746,746,746]\)). The same formal
+degree bound as §18.5, with the variable cube numerator linear
+and the others constant, attains a unit leader in every role.
+Thus no valid common root is lost at infinity or in reduction.
+There is no factor removal. Now all of §18.4 after the first-three
+test applies to the six actual reference sites; the earlier ignored
+site, if any, is simply an actual contrast or silence for those
+same global arguments. This excludes a vanishing tap when \(M\ne0\).
+
+When \(M=0\), all singleton cubes vanish. The two paid
+\(\beta d,\beta d^2\) and nonzero scalar pool force exactly one
+nonzero old cube on the pair and its raw \(\beta\)-tap zero:
+two distinct nonzero cubes would kill both taps, while equal
+nonzero cubes would contradict the scalar pool. The leading
+cubic excludes both zero. This single-axis alternative is left
+open; in particular the preceding six-reference square argument
+does not apply to it.
+
+**Shared test at an old fifth-clean copy of the current clock.**
+
+For \(\delta\ne0\), §18.5 supplies an old seeded fifth-clean copy
+\(s\) at \(a\); normalize its seed to one if it was obtained by a
+causal shear. Put \(r=9\), \(\beta_s=e_s A\) in these coordinates.
+For all applications below the actual adjoint row is
+\(\mathfrak w=\delta^2(e_r-e_s)\) (row coordinates). If
+\(\beta_s=\widetilde\beta:=\beta-\delta(e_r-e_s)\), then
+\[
+ \beta_s A-\beta_s(aI-C)=
+ \mathfrak w-\delta(e_r-e_s)A=0 .
+\]
+Here \(e_i A\) means the true oriented row, and the two clock
+coordinates agree. If its diagonal is \(\omega_a\ne0\), this is
+impossible: its last column on the left reads \(\omega_a^2\).
+
+Suppose \(s\) really has sixth-clean scalar reads, and its actual
+donors, after ignoring any dirty axis which \(A_s d=0\) removes,
+have clocks \(0,a\) and a subset \(L\subset D\). There must be at least
+four proper donors \(L\), by the exact short hull through degree five.
+If \(|L|=4\), its actual scalar pools are the six-node cardinal
+integrals \(JL^{0,a,L}_x(a)\); if \(|L|=5\), they are
+\(\omega_x+\chi/H'(x)\). All statements concern numerical pools, not
+individual taps. In the following applications actual \(A_s\) kills an
+input with proper donor values \((x-t)G(x)\), where
+\(G(x)=1/(\omega_xP_D'(x))\). For four donors the sum using their
+six-node cardinals is nonzero: products \(748,438\) on 120/30 roles
+according as \(t\) is or is not available. For five, the base sum
+\(\sum_D (x-t)/P_D'=0\), and the coefficient of \(\chi\) is nonzero
+(product 404 on 30 roles). Hence its scalar pools are precisely
+\(\omega\). If the two coincident proper donors at \(t\) are both
+available with unequal cubes, \(A_s d=0\) then determines their
+individual taps by the same cubic balance as \(\beta d=0\).
+In an axis-only case both rows already ignore the dirty tap. This
+is the shared exact scalar obstruction; the proof below checks
+literal chronology, including any still-unavailable mate.
+
+**Split \(a,t\) double: \(\delta\ne0\) is impossible.**
+
+Now \(s\) is the single genuine old \(a\) row, \(d_s=0\),
+\(\mathfrak w=\delta^2(e_r-e_s)\) by §18.5, and \(M(a)=0\).
+If \(M\ne0\), write it as a nonzero multiple of \(X-a\);
+on the four singleton clocks the actual cubes are thus proportional
+to \(G\). The two \(t\)-cubes differ, since otherwise the true square
+would give the nonzero masked square on \(D\). If \(s\) were sixth-clean,
+\(A_s(C-t)d\) would supply the masked input for the shared scalar test.
+On all five available labels it gives scalar pools \(\omega\).
+If the second \(t\)-copy is after \(s\), its missing tap and
+\(A_s d=\beta d=0\) force the second raw \(\beta\)-tap zero (cubes
+unequal), and the remaining \(t\)-cube is proportional to \(G(t)\).
+The same five-clock square again fails. If both copies are before
+\(s\), the actual cubic balance fixes the two raw taps as above,
+so \(\beta_s=\widetilde\beta\), impossible.
+
+Thus \(s\) is not sixth-clean. The true \(d\mathcal P_3\) has rank four
+on the five active proper clocks. If the true \(d^2\) were independent,
+those five directions would fill \(F_6\), making the genuine silent
+\(s\) sixth-clean. Therefore \(d^2=q_3(C)d\) globally, and the unequal
+\(t\)-pair has one cube zero. All nonzero cubes satisfy the same cubic
+\(q_3\) at their clock; after the common scale, it interpolates \(G\)
+on four singleton clocks. The nonclean \(s\) detects the extra
+one-dimensional \(F_6/(d\mathcal P_3)\). Every \(f\in F_5\) and \(Cf\)
+has zero read there by fifth-cleanness, so both lie in \(d\mathcal P_3\).
+Comparison on five distinct active clocks gives \(F_5=d\mathcal P_2\)
+and \(F_4=d\mathcal P_1\). Neither the silent old \(a\) nor the silent
+\(t\)-copy can occur among the first three distinct proper reads:
+their actual short degree-at-most-four hulls would contradict their
+real fifth-cleanness. No repeat can precede those first three.
+Calibrate the scale by \(d_u=u^3/6\) and solve their actual first
+two/three positive moments as in §18.4. The \(Ad(w)\) residual is a
+nonzero constant for every one of 1800 roles at \(100279\) (product
+23120; active \(t\)-value guard 55867). This excludes \(M\ne0\).
+
+For \(M=0\) in the split case there is a single dirty true third axis
+at the first proper \(t\), with zero \(\beta,\mathfrak w\) taps, by the
+actual square and the nonzero scalar pool. The later \(t\)-row is its
+clean measurement. The same reasoning works whenever \(M=0\) in
+the triple case after dirty \(a\)-concentration: \(D\) then consists
+entirely of singleton measurements, the remaining off-measurement
+coordinates are the dirty head and the fifth-clean old \(s\), and both
+raw rows ignore the dirty head. In either case the fourth/fifth
+geometry belongs to \(G\mathcal P_1,G\mathcal P_2\) by the true
+\(\beta\) moments; a fifth with zero geometry is in \(\mathbb R d\)
+because \(s\) is fifth-clean. If fifth geometry has rank at most two,
+fourth geometry is a line: it is nonzero by the actual \(Ad\) at the
+second original proper row and the kernel \(d\), and a full
+\(G\mathcal P_1\) would shift to rank three. The resulting true
+\(\langle d,Ad\rangle,\langle d,Ad,CAd\rangle\) small prefixes are
+excluded by the existing 1260-role typed transfer of §16.10. Thus
+fifth geometry is \(G\mathcal P_2\). The true fifths and their clock
+advances have rank four on geometry, and with \(d\) they fill the
+strict sixth prefix. They all vanish at \(s\), so \(s\) is sixth-clean.
+
+Now \(A_s d=0\) removes the dirty physical tap, and an actual fifth
+lift of geometry \((X-t)G\) supplies the shared test (choose any
+\(t\in D\) in the triple; it is only a scalar mask here). Literal zero
+and \(s\) have zero pure reads. With five available geometric
+labels, the raw row \(\beta_s=\widetilde\beta\) follows from the
+matched scalar pools, with dirty tap zero. Hence this remaining split
+case is impossible as well.
+
+**Current triple: only two nonzero early cubes and no cofactor root remain.**
+
+For \(M=0\) the first actual proper cube occurs on the first old \(a\).
+Equal nonzero cubes are impossible by the same \(\mathfrak w\)-test used below. For distinct cubes, normalize the genuine fifth-clean combination
+of the two old \(a\)'s to a unit seed and keep the actual head. The
+combination uses coefficients \(\alpha,\gamma\) summing to one with
+\(\alpha d_1+\gamma d_2=0\). Its read on the **transported actual**
+rooted square is \(\alpha d_1^2+\gamma d_2^2=-d_1d_2\).
+The \(M=0\) argument above forces that site sixth-clean, so both
+old cubes cannot be nonzero. If only one is nonzero it is the first
+head and the clean \(s\) is the real other row (no shear is needed);
+the final shared scalar obstruction applies. Thus \(M=0\) is excluded.
+
+If two old \(a\)-cubes equal the same nonzero value, the genuine \(\mathfrak w d=0\) contradicts their raw \(\mathfrak w\)-sum \(-\delta^2\), independently of \(M\).
+Now let \(M\ne0\) and one of the two old cubes be zero. Then \(M(a)\ne0\)
+by the five-clock masked square (otherwise the raw tap at the sole
+nonzero \(a\)-cube is zero). The actual \(\mathfrak w d=0\) makes the
+real zero-cube \(a\)-site \(s\) fifth-clean. If it were sixth-clean,
+mask \(a\) in the two true \(A_s(C-a)C^j d\), \(j=0,1\).
+On four available proper singleton labels their actual six-node
+cardinals give an invertible two-by-two on \(M\) (30 roles, product
+147 at 1237). On five, with exact degree-five scalar moments, the
+base \(\omega\)-sums vanish and the original two-by-two current
+mask of §18.1 forces the scalar cofactor \(\chi=0\). The genuine
+\(A_s d\) then fixes the earlier active \(a\)-tap equal to \(\beta\)'s;
+if the active \(a\)-site were still later, \(M(a)\ne0\) would be
+impossible already. Hence \(\beta_s=\widetilde\beta\), and its
+adjoint defect is zero. Here its actual diagonal is
+\(\omega_a-\beta_j\), with \(j\) the earlier active \(a\)-site,
+not automatically \(\omega_a\). Thus zero adjoint defect forces
+\(\beta_j=\omega_a\). This exceptional case gives the standard six
+reference cubes and the exact binary square \(\mathcal Q=0\), because
+the other two \(a\)-cubes are zero. The 36 square/Gram and 720
+first-three checks of §18.4–5 apply: under a putative cyclic fifth
+the sole extra old silent \(a\)-row could not enter before the first
+three distinct proper labels by fifth-cleanness, so those real
+inputs are the six-reference calibration. The remainder of §18.4
+then excludes the tableau. Hence \(s\) cannot be sixth-clean.
+Exactly as in the split nonzero case, this forces \(d^2=q_3(C)d\)
+globally and the genuine fifth and fourth to be cyclic.
+
+If all five singleton cubes are nonzero, interpolation of their
+cofactor values by \(q_3\) gives one nonzero linear condition on
+\(M\) and fixes its projective direction; evaluate the interpolated
+cubic also at the active \(a\). If one singleton \(y\) is cubic-zero,
+\(M\) is proportional to \(X-y\), and interpolate \(q_3\) on the four
+other singletons only (no division at \(y\)). The first three actual
+proper labels are distinct and carry nonzero cubes by the same
+short hull including any earlier actual repeat. The true three-row
+\(Ad\) tests as above are nonzero on 720 roles in the former case
+(product 1116 at 1237, cofactor/active-product guards 635/637),
+and 1800 roles in the latter (product 1093, active \(a\)-guard 1094).
+Thus an old zero cube is impossible.
+
+When both old \(a\)-cubes are nonzero and unequal, the true seeded
+\(s\)-combination detects the actual rooted square by \(-d_1d_2\),
+so tight \(F_6\) is filled by \(d\mathcal P_3,d^2\), without treating
+the transported square as a coordinatewise square. That actual linear functional annihilates
+\(F_5\) and \(CF_5\) because it has a single clock.
+As above this gives the genuine global cyclic fourth/fifth, with at
+least five distinct active clocks. The original physical old
+\(a\)-repeat cannot occur before the fourth distinct proper label
+because the genuinely seeded fifth-clean \(s\) would be premature.
+If \(M(y)=0\) at any proper \(y\in S\), its direction is \(X-y\).
+Normalize the first \(a\)-cube as a free \(T\), with all singleton
+values fixed up to the shared scale. The case \(y=a\) is included;
+otherwise a zero singleton cannot be among the first three (its
+actual fifth-clean read is impossible there), but can be the
+fourth. Apply the exact published \(v,w,x\) residual solver with
+that one linear cube numerator and the remaining constant
+numerators. All three residuals have gcd one at 1237, with degrees
+and unit leading checked, in groups
+\([1440,1440,1440,1080,2160]\) / \([749,749,749,1131,103]\) according
+to where \(a\) lies among the first four (or absent). No denominator
+requires a fourth cube. This leaves only the no-root affine
+parameter and the old varying \(a\)-pair.
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py) mode
+`--physical-nine-zero` reuses the preceding polynomial row clears.
+All additional
+constant tests are at monic split proper-root places; reduction
+of the selected monic quotient justifies every gcd step. Nothing
+here claims a feasible tableau in the remaining alternatives.

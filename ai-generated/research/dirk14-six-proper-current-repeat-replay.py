@@ -1191,7 +1191,8 @@ if '--physical-ten-ignored-old-a' in __import__('sys').argv[1:]:
 # Shared physical-ten fourth comparison, preserving all earlier modes.
 if {'--physical-ten-fourth-cube','--six-shared-early-pair',
     '--physical-ten-early-away','--physical-ten-singleton-root-norm',
-    '--physical-ten-ignored-a-closure','--physical-ten-reflected-five'} & set(__import__('sys').argv[1:]):
+    '--physical-ten-ignored-a-closure','--physical-ten-reflected-five',
+    '--physical-ten-both-six-dependent-square'} & set(__import__('sys').argv[1:]):
     from itertools import combinations, permutations
     aux = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
     p = 100279
@@ -2214,3 +2215,99 @@ if '--six-shared-first-seven' in __import__('sys').argv[1:]:
         print("all-present first seven:",p,C,P,guard,leader)
 
     check_six_shared_first_seven()
+
+
+if '--physical-ten-both-six-dependent-square' in __import__('sys').argv[1:]:
+    def check_both_six_dependent_square():
+        resultant=aux["binary_resultant"]
+        fit_bank={n:[card(range(n),i) for i in range(n)] for n in (3,4,12)}
+        def fit(values):
+            return [sum(x*B[j] for x,B in zip(values,fit_bank[len(values)]))%p
+                    for j in range(len(values))]
+        def replace(M,i,b):
+            return [row[:i]+[x]+row[i+1:] for row,x in zip(M,b)]
+
+        roles0=0
+        simple=[1,1]
+        for r,s,w in permutations(S,3):
+            start,_=actual_four(r,s,w,())
+            for j,(hr,hs) in enumerate(((1,0),(0,1))):
+                Q=fit([start({r:hr,s:hs,w:i})[-1] for i in range(3)])
+                assert Q[0]==0 and Q[1], (r,s,w,j,Q)
+                simple[j]=simple[j]*Q[1]%p
+            roles0+=1
+
+        weight=1;model_roles=0;model_product=1
+        case_roles=[0]*4
+        case_prod=[[1]*3 for _ in range(4)]
+        Pprime={z:prod(z-v for v in S if z!=v)%p for z in S}
+        for a in S:
+            O={z:J(card([0,*S],z),a) for z in S}
+            assert all(O.values())
+            weight=weight*prod(O[z]*Pprime[z] for z in S)%p
+            for t,u in combinations([z for z in S if z!=a],2):
+                B=[z for z in S if z not in (a,t,u)]
+                marks=[a,*B]
+                W={z:inv(O[z]*Pprime[z]) for z in B}
+                C={z:card(marks,z) for z in marks}
+                h={x:[sum(ev(C[z],x)*W[z] for z in B)%p,
+                      sum(ev(C[z],x)*W[z]*(z-a) for z in B)%p,
+                      ev(C[a],x)] for x in S}
+                for r,s,w in permutations(S,3):
+                    if t not in (r,s,w) and u not in (r,s,w):
+                        continue
+                    A=[h[z] for z in (r,s,w)]
+                    d=det(A);assert d
+                    model_roles+=1
+                    model_product=model_product*d%p
+                    columns=[[det(replace(A,i,[int(k==j) for j in range(3)]))*inv(d)%p
+                              for i in range(3)] for k in range(3)]
+                    Xs=[x for x in S if x not in (r,s,w)]
+                    start,end=actual_four(r,s,w,Xs)
+                    bank=[[start({r:1,s:S0,w:V}) for V in range(4)] for S0 in range(12)]
+                    R0=[fit([A0[-1] for A0 in row[:3]]) for row in bank]
+                    assert all(ev(f0,3)==row[3][-1] for f0,row in zip(R0,bank))
+                    for x in Xs:
+                        H=[sum(g*v for g,v in zip(h[x],b))%p for b in columns]
+                        # Three exact zero coefficients: the other two early
+                        # labels and x are the three singleton labels B.
+                        zeros=[all(z in B for z in pair+(x,))
+                               for pair in ((s,w),(r,w),(r,s))]
+                        assert [v==0 for v in H]==zeros
+                        case=(1+zeros.index(True)) if any(zeros) else 0
+                        assert sum(zeros)<=1
+                        F=[[],[]]
+                        for s0,row in enumerate(bank):
+                            for f,values in zip(F,zip(*(end(A0,x,
+                                    (H[0]+H[1]*s0+H[2]*V)%p)
+                                    for V,A0 in enumerate(row)))):
+                                q=fit(values)
+                                if case==3:
+                                    assert q[-1]==0
+                                    q=q[:3]
+                                f.append(q)
+                        # Form the actual bounded W-Sylvesters, retaining zero
+                        # leading coefficients at individual sample values.
+                        Ds=9 if case in (2,3) else 10
+                        Div=2 if case==1 else 1
+                        Qs=[]
+                        for ff in F:
+                            res=fit([resultant(f0,f1,det) for f0,f1 in zip(R0,ff)])
+                            assert not any(res[:Div]+res[Ds+1:]) and res[Ds], (
+                                a,t,u,r,s,w,x,case,"degree",res)
+                            Qs.append(res[Div:Ds+1])
+                        unit=resultant(*Qs,det)
+                        assert unit,(a,t,u,r,s,w,x,case,"common")
+                        case_roles[case]+=1
+                        case_prod[case]=[v*z%p for v,z in zip(case_prod[case],
+                                                               (Qs[0][-1],Qs[1][-1],unit))]
+        assert (roles0,simple)==(120,[85674,85674])
+        assert (weight,model_roles,model_product)==(52439,5760,41236)
+        assert case_roles==[15120,720,720,720]
+        assert case_prod==[[94596,87544,96377],[50648,16826,79940],
+                           [20675,36665,79940],[18789,41036,17070]]
+        print("both-six dependent square, simple slopes:",p,roles0,simple)
+        print("both-six dependent square, scalar units:",p,weight,model_roles,model_product)
+        print("both-six dependent square, first-four Sylvesters:",p,case_roles,case_prod)
+
+    check_both_six_dependent_square()

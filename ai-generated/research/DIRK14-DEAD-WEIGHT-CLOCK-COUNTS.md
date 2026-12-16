@@ -13227,3 +13227,159 @@ norms have \([7200,7200,7200]\) roles and products
 \([83563,83563,83563]\). The pre-reduction degrees and
 unit norms lift as in §13. This removes exactly five
 reflected cubic labels in the stated case.
+
+### 18.18. The surviving rooted square is independent
+
+Keep the exact three-contrast physical-ten chart of §18.17.
+Both cubic flags detect all six proper labels: for the forward
+flag this is already true on the strict prefix. The dependent
+rooted-square branch is impossible; the independent branch remains.
+
+**The actual two-dimensional clock blocks.**
+
+Write \(d_x,v_x\) for the restrictions of the cubes to the
+physical dead fibre \(x\). The individual mixed pools
+\(\langle v_x,d_x\rangle=0\) by grade \(3+3+5\), and \(v_x\ne0\)
+because the reverse total pool is zero and there is a unique
+weighted mate. Since \(d_x\ne0\), each fibre has at least two
+dead rows, so all six are exactly doubled. In particular the
+four later dead rows are one at each of \(a\) and the three
+strict singletons \(B\).
+
+Put \(D_0=\bigoplus_x\mathbb R d_x\) (the local directions
+are algebraic, not separately asserted pure). The genuine
+\(F_5^+\) is entirely dead, and the grade \(5+3+5\) pairings
+give \(F_5^+\subset D_0\). The nonzero grade-six mixed
+cofactor of §18.17 is independent of the count of reverse
+cube labels: if it vanished, \(F_6^-+YF_6^-\) would saturate
+all the local \(d_x^\perp\), giving the silent-seventh
+contradiction there. Choose \(z\) with nonzero cofactor.
+The tests \(z,Yz\) on \(D_0\) are independent. Thus
+\(F_6^+\cap D_0=d\mathcal P_3(C)\) by the four actual
+powers. Clock advance of a true fifth into this intersection
+shows the global \(F_5^+=d\mathcal P_2(C)\), since a polynomial
+of degree at most four on the six active labels is uniquely
+determined. Likewise \(F_4^+=d\mathcal P_1(C)\).
+
+The rooted square \(d^{\odot2}\) is a true sixth. Its six
+mixed pools against \(v\) lie on the constant cofactor line
+by grade \(6+3+4\). If zero, this square lies in \(D_0\), hence
+equals \(dR(C)\) with \(\deg R\le3\). Suppose this holds.
+Normalize \(d_0=d/M(a)\) and rename the cubic multiplier
+accordingly. Write \(M(X)/M(a)=1+m(X-a)\),
+\(T=(d_0)_{\rm old\,a}\). Every nonzero normalized cube is
+the value of the unique cubic \(R\) with
+\[
+ R(a)=T,\qquad R(x)=\frac{1+m(x-a)}{\omega_xP'(x)}
+                    \quad(x\in B).
+\]
+The first four proper physical clocks \(r,s,w,x\) are
+distinct and active by the actual §§18.13/18.15 short-hull
+and first-clean fourth test. If the first three avoid
+\(t,u\), §18.14 already excludes. Otherwise their cubic
+values are actual \(R\)-values, including a leading copy
+at an off-current repeat.
+
+**One projective first-four cut.**
+
+Temporarily homogenize the model \(R\) in \((1,m,T)\).
+The three true leading cube values \((q_r,q_s,q_w)\)
+are independent linear coordinates on that coefficient
+space, by the checked \(3\)-by-\(3\) determinant. Thus the
+fourth value is a fixed linear form
+\(H=\ell_r q_r+\ell_s q_s+\ell_w q_w\). If the other two
+leading roles and \(x\) are the three singletons \(B\),
+the corresponding \(\ell\) is exactly zero: those three
+model forms are on the two-dimensional affine-\(M\) plane.
+The exact guards verify every other coefficient is nonzero,
+and no two of these typed zeros occur. These are numerical
+roles, not new physical placements.
+
+Keep the shared true \(F=R_0, G_j=R_j\ (j=1,2)\) of §18.13
+with the actual fourth \(H\). They are homogeneous of degrees
+\(3,4,4\) in the projective early cubes. Normalize \(q_r=1\)
+and call the next two coordinates \(U,V\); both are nonzero
+at actual candidates. \(F\) has \(V\)-degree at most two.
+Each \(G_j\) has \(V\)-degree at most three, or two if
+\(\ell_w=0\): at fixed \(q_r,q_s\), the scaled third taps
+and \(F_w^*\) are affine in \(q_w\), the scaled \(ACd\)
+comparison at the third is quadratic, and the fourth
+taps are affine in \(q_w\) after removing terms with
+\(H\), which multiply only affine-in-\(q_w\) factors.
+These degree bounds do not divide by a cube or diagonal.
+
+Put \(b_*=3\) (or \(2\) if \(\ell_w=0\)) and take the two
+padded \((2,b_*)\) resultants in \(V\), denoted \(D_j(U)\).
+Their degree is at most \(8+b_*\) before the following
+exact removals. Indeed at infinity, setting \(q_s=1\)
+and \(q_r=\epsilon\),
+\[
+  D_j(1/\epsilon)=\epsilon^{-8-b_*}
+          \operatorname{Res}_V(F(\epsilon,1,V),G_j(\epsilon,1,V)).
+\]
+Here the homogeneous degrees contribute \(3b_*+8\)
+and the change of the \(V\)-variable contributes \(2b_*\).
+
+There is a simple \(V=0\) root of \(F\) at each of
+\((q_r,q_s)=(1,0),(0,1)\); the two derivatives are checked
+independently of the cubic model. At each of these formal
+points \(G_j=0\) as well: with two leading cubes zero, the
+scaled third/fourth terms in §18.13 have their indicated
+zero factors. If the fourth form also vanishes at the
+point (respectively \(\ell_r=0,\ell_s=0\)), \(G_j\) lies
+in the square of the local two-variable ideal. In detail,
+the product \(q_rq_sq_w\) then has order two, and every
+other fourth scalar right-hand-side term includes \(H\)
+times a factor of positive local order; the same holds
+for the two subtraction terms. At either point the
+scaled third taps and \(F_w^*,Y_w^*\) have positive local
+order, so this statement includes the last scalar moment
+and the sixth \(ACd\) comparison. Factor the corresponding
+formal simple root of \(F\) in \(V\). Resultant multiplicativity
+then gives at least one order, or two when \(H\) vanishes,
+from evaluating \(G_j\) at this root. The zero-point factor
+is \(U\), or \(U^2\) if \(\ell_r=0\); the infinity order
+lowers the degree to ten, or to nine if \(\ell_s=0\) or
+\(\ell_w=0\). The formulas are over the actual clock
+field before modular reduction. Only nonzero physical
+\(U\) is removed.
+
+The two quotients have precisely the proved degrees and
+are coprime by the split-place checks. Hence no true
+first-four profile exists. This excludes \(d^{\odot2}\in
+d\mathcal P_3(C)\).
+
+**Exact replay.** In the [shared replay](dirk14-six-proper-current-repeat-replay.py),
+use \(\texttt{--physical-ten-both-six-dependent-square}\). At \(100279\), the 120 leading clock roles give
+simple-root derivative products \([85674,85674]\).
+The scalar \(\omega P'\) product is 52439 and the 5760
+leading model determinants give 41236. The four categories
+(no zero, \(\ell_r=0,\ell_s=0,\ell_w=0\)) give counts
+\([15120,720,720,720]\) and quotient leader/leader/resultant
+products
+\[
+ [[94596,87544,96377],[50648,16826,79940],
+   [20675,36665,79940],[18789,41036,17070]].
+\]
+All divisors in interpolation use only the guarded scalar
+weights, nonzero node differences and these model
+determinants; quotient degrees follow before reduction.
+The checked units therefore lift in the split ordered-root
+algebra of §13.
+
+**What remains.** The actual mixed-square cofactor is
+nonzero on every proper block. For its two dead cubes
+\(d_1,d_2\), the local linear product is zero, and the
+mixed-square pool is \(v_{\rm weighted}d_1d_2\), by the
+zero total reverse pool. Thus both dead cubes are nonzero
+and unequal, both reverse dead cubes are nonzero, and the
+unique proper weighted mate also has nonzero reverse
+cube. In particular the remaining chart has
+\[
+ F_6^+=d\mathcal P_3+\mathbb R d^{\odot2},\qquad
+ F_7^+=d\mathcal P_4+d^{\odot2}\mathcal P_1.
+\]
+The latter sum is independent modulo \(D_0\) by the
+nonzero mixed-square cofactor and its clock multiple.
+Neither this independent-square branch nor any other
+stage-ten inventory is excluded here.

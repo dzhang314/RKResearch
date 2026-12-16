@@ -3019,7 +3019,8 @@ if '--physical-ten-second-proper-fifteen' in __import__('sys').argv[1:]:
 if {'--physical-ten-both-six-closure',
     '--physical-eleven-reverse-five-fifteen',
     '--physical-eleven-four-varied-unequal',
-    '--physical-eleven-four-varied-uniform'} & set(__import__('sys').argv[1:]):
+    '--physical-eleven-four-varied-uniform',
+    '--physical-twelve-unique-global-active'} & set(__import__('sys').argv[1:]):
     def check_physical_fifteen_profiles(run_both,run_five):
         from itertools import combinations
 
@@ -3180,6 +3181,8 @@ if {'--physical-ten-both-six-closure',
         four_counts=[0]*3; four_norms=[1]*3
         run_uniform='--physical-eleven-four-varied-uniform' in __import__('sys').argv[1:]
         uniform_count=[0]; uniform_units=[1]*3
+        run_twelve='--physical-twelve-unique-global-active' in __import__('sys').argv[1:]
+        twelve_count=0; twelve_unit=1
 
         def reverse_five(X,a,P,h,ih,times,evalq,JL):
             sc=lambda value,poly:trim([(value*z)%p for z in poly])
@@ -3345,7 +3348,7 @@ if {'--physical-ten-both-six-closure',
                 reverse_five(X,a,P,h,ih,times,evalq,JL)
             if run_four:
                 reverse_four_varied(X,a,P,h,times,JL)
-            if not run_both:
+            if not (run_both or run_twelve):
                 continue
             PQ={z:inv(prod(z-q for q in X if z!=q)) for z in X}
             jv={}
@@ -3361,6 +3364,22 @@ if {'--physical-ten-both-six-closure',
             ih[y]=mi(h[y],P)
             profile_units=record(profile_units,[norm(P,v) for v in
                                              (v2,vr1,lv,ey,h[s],h[w],h[x],h[y])])
+
+            if run_twelve:
+                # Both actual raw reads are at the omitted seed-clock aa.
+                # Their pure sixth forces a root of the weighted cubic ratio there.
+                marked=[]
+                for i in X[:4]:
+                    row=[]
+                    for j in X:
+                        row=add(row,times(h[j],[JL[i,j]*(j-aa)%p]))
+                    marked=add(marked,times(times(row,ih[i]),[ev(card(X[:4],i),aa)]))
+                unit=norm(P,marked)
+                assert unit,X
+                twelve_count+=1
+                twelve_unit=twelve_unit*unit%p
+            if not run_both:
+                continue
 
             # Common scaling makes the late a inverse cube equal to one.
             ca=[]
@@ -3417,6 +3436,12 @@ if {'--physical-ten-both-six-closure',
             print("physical fifteen, monic profile split and scalar guards:",p,clock,720,scalar_guards)
             print("physical fifteen, actual profile denominators:",p,720,profile_units)
             print("physical fifteen, two actual raw masks:",p,counts,mask_units)
+
+        if run_twelve:
+            assert twelve_count==720 and twelve_unit==67527
+            assert profile_units==[4609,20377,33433,39154,1,1,99990,65470]
+            print("physical twelve unique current, inherited both-six profile:",p,twelve_count,scalar_guards,profile_units)
+            print("physical twelve unique current, same-clock pure sixth:",p,twelve_count,twelve_unit)
 
         if run_five:
             assert five_units==[4609,20377,33433,1,1,99990]

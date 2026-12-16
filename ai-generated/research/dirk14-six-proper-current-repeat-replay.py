@@ -5060,3 +5060,30 @@ if '--rank-one-three-passive-reads' in __import__('sys').argv[1:]:
         result = _dirk14_rank_one_three_reads(p,S,provider)
         assert result == (20,expect)
         print("rank-one three passive reads:",p,*result)
+
+
+if '--physical-eleven-seedless-a-last' in __import__('sys').argv[1:]:
+    def seedless_a_last():
+        from itertools import combinations
+        shared = _dirk14_external_shared()
+        for p, S, expected in (
+            (1237, [184,435,507,731,803,1054], [157,567]),
+            (100279, [26138,39768,49844,50436,60512,74142], [76850,34469]),
+        ):
+            inv, _, _, card, J, det, *_ = shared["helpers"](p,S)
+            n, guards, result = 0, 1, 1
+            for a in S:
+                D = [x for x in S if x != a]
+                den = {x:J(card([0,*S],x),a)*prod(x-y for y in S if y != x)%p for x in D}
+                assert all(den.values())
+                guards = guards*prod(den.values())%p
+                for t,r in combinations(D,2):
+                    A = [[sum(J(card([0,*D],x),v)*(x-t)*(x-r)*x**j*inv(den[x])
+                              for x in D)%p for j in (0,1)] for v in (t,r)]
+                    d = det(A)
+                    assert d, (p,a,t,r)
+                    result = result*d%p
+                    n += 1
+            assert (n,[guards,result]) == (60,expected)
+            print("physical eleven, seedless old a last:",p,n,[guards,result])
+    seedless_a_last()

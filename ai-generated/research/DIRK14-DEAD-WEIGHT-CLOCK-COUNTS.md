@@ -17766,3 +17766,51 @@ before \(s\) would be aligned, contrary to the two actual contrasts.
 The killed pools are therefore all actual earlier taps; its zero
 seed gives an impossible zero word row. This proves the after-four
 cut without a new replay.
+
+
+### 18.53. The saturated seedless bank has no last slot
+
+Keep exactly §18.52's actual carrier, with one seedless \(a\)-site and
+two nonaligned \(D\)-pairs. Restore the original \(D\)-seeds when
+reading their order. Neither pair can complete before the fifth
+distinct \(D\)-seed: take four proper \(D\)-labels containing the
+seeded clocks through that pair, and match their anchored hull by
+the genuine dirty third. The seedless \(a\) contributes no input.
+The compensated sixth reads the hull primitive there. Nonalignment
+in \(z\mathcal P_3\) would force that primitive to vanish at the
+paired clock, contrary to §18.42's fixed four-hull guard.
+
+If the last strict site is the second \(t\)-mate, let \(\rho\) be
+the other repeated clock. Fit the true fifth \((C-a)(C-\rho)z\)
+on \(0,D\) using the earlier \(t\)-seed and restoring the dirty
+input. It matches the entire strict cut **before** that last mate,
+including the ghost and both \(\rho\)-sites. The actual compensated
+sixth has zero read at the seedless \(a\) and equal seeded reads at
+the \(\rho\)-pair. Its cubic multiplier therefore has roots \(a,\rho\).
+For the degree-five fit \(p\) this gives \(Jp(\rho)=0\) and
+\(Jp\in p\mathcal P_1\) on \(D\setminus\{\rho\}\). The measured inputs
+are \((x-\rho)N(x)/(\omega_xP'_D(x))\) for \(x\ne t\), with \(p(t)\)
+free and \(p(0)=0\). These are exactly §18.34's existing \(m=2\)
+binary last-column equations and weights. Its guard excludes this
+cut without reconstructing the last diagonal.
+
+If the seedless \(a\) itself is last, use the true fifth
+\((C-t)(C-\rho)z\) and its fit on \(0,D\) before that site. The two
+actual earlier contrasts force \(Jp(t)=Jp(\rho)=0\). For \(j=0,1\),
+let \(p_j\) be the degree-five fit with \(p_j(0)=0\) and
+\[
+ p_j(x)=\frac{(x-t)(x-\rho)x^j}{\omega_xP'_S(x)},\qquad x\in D .
+\]
+Then the nonzero affine numerator \(N\) lies in the kernel of
+\((Jp_j(v))_{v=t,\rho;\,j=0,1}\). The
+[shared runner](dirk14-six-proper-current-repeat-replay.py)
+option `--physical-eleven-seedless-a-last` checks its 60 unordered
+pair/receiver roles at each split prime: denominator/determinant
+products \([157,567]\) at \(1237\) and \([76850,34469]\) at
+\(100279\). The units lift by §13. The older \(m=3\) bank would
+have a constant numerator over \(P'_D\); here the corresponding
+numerator is \(N(X)/(X-a)\), so that bank only covers \(N(a)=0\).
+
+This excludes the exact saturated seedless carrier of §18.52,
+not other fifth ranks, seeded old-current reads or unrestricted
+width twenty.

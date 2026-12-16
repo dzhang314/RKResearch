@@ -163,7 +163,30 @@ def earlier_unit():
     p239_lobatto(early,"earlier unit")
 
 
-def p239_lobatto(test,role):
+def repeated_lobatto_gram(a,v,w,f):
+    """Five actual early densities for a same-clock mixed 11/12 tap."""
+    def factor(x): return [-x,E(1)]
+    def J(P): return [E(0)]+[c/(i+2) for i,c in enumerate(P)]
+    B=mul(factor(v),factor(w))
+    L=scale(mul(factor(E(0)),mul(factor(a),factor(a))),E(1)/4)
+    M=J(L)
+    H=mul(factor(f),L)
+    G=mul(mul(factor(a),factor(a/2)),B)
+    chi=60*ev(B,a)/(a*a)
+    q=4*((f-a/2)*ev(B,f)-chi*ev(M[1:],f))/(f*(f-a))
+    rows=[H,mul(factor(E(0)),H),mul(factor(f),M),J(H),add(J(G),scale(M,-q))]
+    A=[[sum(c/((i+j+2)*(i+j+3)) for i,c in enumerate(D))
+        for j in range(5)] for D in rows]
+    for j in range(5):
+        k=next((k for k in range(j,5) if A[k][j]),None)
+        assert k is not None,"singular repeated-tap Gram matrix"
+        A[k],A[j]=A[j],A[k]
+        for r in range(j+1,5):
+            s=A[r][j]/A[j][j]
+            A[r]=[u-s*v for u,v in zip(A[r],A[j])]
+
+
+def p239_lobatto(test,role,repeated=False):
     rt=roots(239,[61,99,120,141,179])
     count=0
     for a,u,t,v,w in itertools.permutations(rt):
@@ -188,9 +211,13 @@ def p239_lobatto(test,role):
         p,q=Q[0],-Q[1]
         assert pair(a,v,w,p,q) or test(a,p,q)
         reject_mixed(Q,a,v,w,g,test)
+        if repeated:
+            repeated_lobatto_gram(a,v,w,g)
         count+=1
     assert count==120
     print(f"p239: {role}, 60 both-living plus 120 one-raw 13/14 assignments",flush=True)
+    if repeated:
+        print("p239: all 120 repeated mixed tap Gram determinants nonzero",flush=True)
 
 
 def zero_legendre():
@@ -1215,6 +1242,6 @@ elif sys.argv[1:]==["living-origin-both-live-double-raw"]:
 else:
     earlier_unit()
     zero_legendre()
-    p239_lobatto(J2,"global slack m=13")
+    p239_lobatto(J2,"global slack distinct taps",repeated=True)
     raw_origin_reciprocal()
     raw_origin_tap_consumers()

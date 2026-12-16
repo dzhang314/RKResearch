@@ -2451,6 +2451,51 @@ one degree-\((3,3)\) row now determines the second clock by
 This is one shared rational graph for all six guarded roles, not
 an exclusion of the ordinary graph.
 
+### The terminal model does not vanish at the actual old third
+
+Keep the same six regular orders. If \(R_T(i)=0\), the actual
+receipt (16) reduces to
+\[
+ (A_i,B_i)=\beta\,(g_i-yf_i,h_i),\qquad
+ \beta=B_{R_T}(y)\ne0,\qquad
+ g_i=\mu(XK)(i),\quad f_i=\mu K(i),\quad h_i=\mu^2K(i),
+\]
+where \(\mu=J-I\). This removes one common factor from the two
+paid rows, without changing the physical third label or setting
+the second response to zero. A physical frame would have
+\(h_i\ne0\) by its \(B_i\ne0\) receipt.
+
+Write \(x_0+x_1\nu\) for the actual \(X\) row and
+\(j_0+j_1\nu\) for the lowered row after using the pair
+\((g_i-yf_i,h_i)\). The \(x_j\) have degree at most two in \(y\);
+the \(j_j\) have degree at most one, since their first intercept
+coefficient is constant and \(\mathscr S\) is affine. Consequently
+\[
+ x_1j_0-x_0j_1=0
+\]
+is a cubic first-clock equation on the exact \(R_T(i)=0\) fibre.
+The second comparison is the same genuine endpoint equation:
+\(Aj_0-e_0j_1=0\), with \(e_0=(y+2-T)A-D_*\Phi\).
+Neither comparison inverts the first-clock slope or reconstructs
+the second clock.
+
+The sealed terminal model is quadratic in \(T\), with degree-four
+coefficient polynomials in its read variable. Substitute the
+literal \(T,i\) in both positions and cover the old-parameter
+roots of \(R_T(i)\) first. All old divisors and \(h_i\) separate.
+The cubic leading coefficient separates on every old box.
+
+| \(T,i\) | \(1,a\) | \(1,b\) | \(a,1\) | \(a,b\) | \(b,1\) | \(b,a\) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Old degree and complete real boxes | 4 | 4 | 2 | 6 | 2 | 6 |
+| Complete cubic first-clock boxes | 8 | 10 | 2 | 14 | 6 | 14 |
+
+All 54 boxes fail the direct endpoint comparison by more than
+\(2^{-34}\), with no small clock-overlap filter. Thus \(R_T(i)\ne0\)
+is available as an old-parameter guard for the actual ordinary
+projection in these same six roles. This does not cover their
+remaining regular fibres.
+
 Run `sdirk16-affine-linked-nonold-penultimate-finite.py --small-fibres`.
 This reuses one sealed head and the existing exact cover, centre
 coefficients and symbolic normalizations. The default and

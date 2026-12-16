@@ -798,6 +798,66 @@ def close_lowered_slope(u,linked_data,formal):
           counts,"old boxes, all 84 X/endpoint determinants >2^-29.")
 
 
+def close_terminal_model_zero_third(u,linked_data,formal):
+    Ball,one,zero,peval,sep,margin,hull,add,mul,scale,sub,quo,cover,tighten,M,mu,RT=(
+        u[k]for k in ("Ball","one","zero","peval","sep","margin","hull","add","mul",
+                       "scale","sub","quo","cover","tighten","M","mu","RT"))
+    R0,R1,R2=(u[k]for k in ("R0","R1","R2"))
+    OCs=([one],[zero,one],[-one,2*one])
+    X=[zero,one]
+    degrees,counts,lifts,cuts=[],[],[],[]
+    for ti in range(3):
+        Tvar=OCs[ti];Tvar2=mul(Tvar,Tvar)
+        Rvar=[add([r0],scale(Tvar,r1),scale(Tvar2,r2))for r0,r1,r2 in zip(R0,R1,R2)]
+        for ii in range(3):
+            if ti==ii:continue
+            P=Rvar[-1]
+            for row in Rvar[-2::-1]:P=add(mul(P,OCs[ii]),row)
+            sep(P[-1]);degrees.append(len(P)-1)
+            boxes=cover(P,105);counts.append(len(boxes));lifts.append(0)
+            for a0 in boxes:
+                a=tighten(P,a0)or a0
+                for v in formal["old_guards"](a)[:7]:sep(v)
+                old=(one,a,2*a-one);T=old[ti];i=old[ii]
+                K,C,_,Q,model,_=linked_data(u,old)
+                QT=hull(old[:ti]+old[ti+1:]);k=sep(peval(K,T))
+                f=mu(K);g=mu([zero]+K);h=mu(f)
+                yi=[peval(g,i),-peval(f,i)];hi=sep(peval(h,i))
+                Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
+                p=add(X,Bx);R=RT(T);Ur,Br=model(R)
+                assert peval(R,i).contains0()
+                B2,p2=Br[2],p[2]
+                l0=[p[1]+2*p2,2*p2]
+                t0=[Ux[0]+2*Ux[1],one+Ux[1]]
+                x0=add(mul(l0,yi),scale(t0,hi))
+                x1=add(scale(yi,p2),scale(add([Ux[1]],p),hi))
+                c0=p2*(Ur[0]+2*Ur[1])-B2*(Ux[0]+2*Ux[1])
+                c1=p2*Ur[1]-B2*(one+Ux[1])
+                s0=p2*(Ur[1]+Br[0])-B2*(Ux[1]+p[0])
+                s1=p2*Br[1]-B2*p[1]
+                j0=add(scale(yi,s1),scale([c0,c1],hi))
+                j1=scale([s0,s1],hi)
+                L=sub(mul(j0,x1),mul(j1,x0))
+                assert len(L)<=4
+                qs=[M([zero]*l+Q)for l in range(4)]
+                O=u["omega_polynomial"](qs,lambda x,z:x*z,lambda x,z:x-z)
+                Phi=quo(add(scale(mul(C,O),k),scale(f,peval(O,T))),[-T,one])
+                Delta=lambda v:M(mul([-T,one],mu(v)))
+                m0,m1,m2=[Delta([zero]*l+QT)for l in range(3)]
+                A=sub(scale(f,Delta(mul(QT,O))),mul(Phi,[-m1,m0]))
+                Ds=[m2-T*m1,T*m0-m1]
+                e0=sub(mul([2*one-T,one],A),mul(Ds,Phi))
+                E=sub(mul(A,j0),mul(e0,j1))
+                assert len(E)<=6
+                sep(L[-1])
+                for y0 in cover(L,105):
+                    y=tighten(L,y0)or y0;lifts[-1]+=1
+                    cuts.append(margin(peval(E,y)))
+    assert degrees==counts==[4,4,2,6,2,6] and lifts==[8,10,2,14,6,14]
+    assert len(cuts)==54 and min(cuts)>Ball.unit//(1<<34)
+    print("Affine linked zero mask / non-old penultimate: actual R_T(i) nonzero,",
+          counts,"old boxes,",lifts,"first-clock lifts, all 54 endpoint cuts >2^-34.")
+
 if __name__=="__main__":
     small_fibres=argv[1:]==["--small-fibres"]
     assert small_fibres or argv[1:] in ([],["--old-terminal-fibres"])
@@ -830,6 +890,7 @@ if __name__=="__main__":
             center_fibres(u,shared["linked_data"])
             close_prefix_rank(u,shared["linked_data"],formal)
             close_lowered_slope(u,shared["linked_data"],formal)
+            close_terminal_model_zero_third(u,shared["linked_data"],formal)
         elif old_fibres:
             first_coordinate_guard(faces)
         else:

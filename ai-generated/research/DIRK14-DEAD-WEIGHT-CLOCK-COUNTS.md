@@ -1063,3 +1063,443 @@ makes the top-mark test a contradiction.
 
 Thus in the eleven-dead case at least six diagonals vanish.
 This does not exclude six or more, or all width-twenty tableaux.
+
+## 9. Exact six zeros force a late unit clock
+
+Keep only the real ordinary
+DIRK14 width-twenty eleven-dead survivor with three dead numerical
+labels, nonzero pools of the live seventh line, and nine distinct
+live clocks. Use §§3–7 for the count, terminal inventory, two retaps and non-Lobatto conclusion. Let \(i<j\) be the two proper
+live zero-diagonal receivers (the first two distinct nonzero
+labels outside the dead hull).
+
+The following restrictions are new:
+1. \(j\) is always an actual anchored forward grade-five
+   commutator-kernel pivot, represented by a degree-five clock-polynomial column.
+2. No anchored forward grade-four kernel pivot can be at or
+   after \(j\).
+3. If exactly six primitive diagonals vanish, the four
+   interior zero-diagonal rows must have order \(k<i<j<r\)
+   with \(k\) an earlier forward grade-three pivot and
+   \(r\) a **dead unit-clock stage** that is the sole reverse
+   fifth pivot, also the reverse grade-three pivot.
+   Both \(k\) and \(r\) are real physical rows. This leaves the late-unit placement to be treated in §10.
+
+### 1. The one sixth direction first exposed inside the dead gap
+
+Work in the normalized variable \(x=c/c_i\) and primitive
+\(N=A/c_i\), so \(x_i=1,\ x_j=t\), with distinct nonzero
+\(t,1\). Let \(\Lambda\) denote the three scaled dead labels.
+The normalized clock \(1\) is the clock of \(i\), not the
+original unit. Use
+\[
+ H(x)=\prod_{\lambda\in\Lambda}(x-\lambda),\quad Q=xH,\quad
+ R=(x-1)Q,\quad Jp(y)=\int_0^y p,\quad
+ \Delta(p)=Np(x)-(Jp)(x).
+\]
+Let \(Z\) be the full dead-axis space and \(U\subset F_6^+\)
+its rank-four invariant core containing \(F_5^+\).
+The live seventh image generates a line \(w\), and its
+reads at both receivers are nonzero. All forward pures
+through grade six vanish on the live set.
+For a numerical label \(\lambda\), let \(P_\lambda\)
+denote its **full** spectral projection. Let
+\(\kappa_{i\lambda},\kappa_{j\lambda}\) be the native pools
+of the two normalized rows over that clock and put
+\(W=w_j/w_i\).
+
+The prior retap proof gives the following paid inputs:
+* \(JR(1)=JR(t)=0\). At every dead label
+  \(JR(\lambda)\ne0\): a zero there would be double, as
+  \(R(\lambda)=0\), giving a seventh root with the double
+  roots 0 and 1 and the root \(t\) of this nonzero degree-six
+  primitive. Also \(JQ(\lambda)\ne0\) by the real
+  \(H_1,H_2\) determinant.
+* At least two dead labels have
+  \(\kappa_{j\lambda}\ne W\kappa_{i\lambda}\), and along
+  each of those labels there is a strictly intervening row
+  with \(N_{\ell i}\ne0\), by the actual two-hop formula.
+* The input \(R(x)\) vanishes on every physical row
+  strictly before \(j\); \(Q(x)\) vanishes before \(i\)
+  and is zero on the prefix before \(j\) except at row
+  \(i\). Row \(i\) is the only physical occurrence of
+  its label because it is outside the dead labels and
+  all live labels are distinct.
+
+The restricted \(U\) is injective **before row \(i\)**.
+In fact \(\Delta(Q)\in F_5^+\subset U\), and the first
+row pool proof shows all three labels occur before \(i\).
+Since \(Q(x)\) vanishes on that prefix, the three
+\(P_\lambda\Delta(Q)\in U\) give the three independent
+clock indicators there, with nonzero coefficients
+\(-JQ(\lambda)\). The forward cubic \(d\in U\) gives a
+fourth independent direction: it is supported on one
+label \(\lambda_0\), with \(d_2\ne0\) before \(i\), and is
+not constant on the earlier occurrences of that label.
+If constant there, \( (N d)_i\) would be that same
+nonzero \(d_2\) times the nonzero isolated raw pool
+\(\kappa_{i\lambda_0}\). The pool is nonzero by testing
+the degree-five \(x\prod_{\mu\ne\lambda_0}(x-\mu)^2\)
+at the zero-diagonal row \(i\). But \(Nd\in F_4^+\)
+has zero live read. This proves the injectivity.
+
+The new sixth direction is given by
+\[
+ v_*=\Delta(R)-
+       \sum_{\lambda\in\Lambda}
+          \frac{JR(\lambda)}{JQ(\lambda)}
+                     P_\lambda\Delta(Q).
+\]
+Indeed \(\Delta(R)\in F_6^+\) and is **not** in \(U\).
+Otherwise each \(N P_\lambda \Delta(R)\) would be a
+seventh pure. Since \(\Delta(R)=-JR(x)\) before
+\(j\) and the block excludes both witnesses, their
+two live reads would give
+\(JR(\lambda)(\kappa_{j\lambda}-W\kappa_{i\lambda})=0\)
+at every dead label, contradiction. Thus
+\(F_6^+=U+\mathbb R v_*\). The vector \(v_*\) vanishes
+before \(i\); at an intermediate stage \(\ell\) on a
+dead label \(\lambda\) its true read is
+\[
+             (v_*)_\ell=-
+              Q(1)\frac{JR(\lambda)}{JQ(\lambda)}N_{\ell i}.
+\]
+This follows by taking \(\Delta(R)=-JR(\lambda)\)
+there and using the only earlier possible nonzero
+\(Q\)-input at \(i\). Thus \(v_*\) has nonzero
+intermediate reads on at least two different numerical
+labels. In particular the restrictions of \(v_*,Xv_*\)
+to that gap are independent, where \(X=\operatorname{diag}(x)\).
+
+Both \(v_*,Xv_*\) and \(U\) lie in \(F_7^+\cap Z\).
+They are independent: restriction before \(i\) first kills
+the \(U\) part, and restriction to the gap then kills
+the two remaining coefficients. The audited mask formula
+\(\dim(F_7^+\cap Z)=11-5=6\) therefore gives
+\[
+             F_7^+\cap Z=U\oplus\operatorname{span}(v_*,Xv_*).
+\]
+The restriction of this six-dimensional space to the prefix
+**strictly before \(j\)** is injective by the same
+independent reads.
+
+Now view \(R(x)\) as an actual numerical scalar column.
+Its onset is exactly row \(j\), because \(R(t)\ne0\).
+The clock–primitive commutator \({\cal L}=XN-NX-N^2\)
+takes it into \(F_7^+\) (input degree five). Its read
+at live row \(i\) is zero by its causal support, so its
+whole live image is zero because \(w_i\ne0\). Thus
+\({\cal L}R(x)\in F_7^+\cap Z\); it vanishes before \(j\)
+and the injectivity just proved forces it identically zero.
+This proves the grade-five pivot \(j\). The normalized
+commutator has the same kernel as the physical one, since
+their ratio is the nonzero scalar \(c_i^{-2}\).
+
+### 2. No forward grade-four pivot at or after the second receiver
+
+Suppose \(u=G(x)+f\in E_4^+\) is anchored and supported at
+or after \(j\), where \(\deg G\le4,\ G(0)=0,\ f\in F_4^+\).
+If \(G=0\), then \(f\in U\) vanishes before \(i\), hence
+\(u=0\). Otherwise \(G(1)=0\) because \(u_i=0\) and \(f\)
+is dead. On the whole prefix before \(j\), \(f=-G(x)\).
+Spectral projection \(P_\lambda f\in U\) followed by \(N\)
+gives a seventh pure and comparison at the two live
+receivers forces
+\[
+                  G(\lambda)
+                     (\kappa_{j\lambda}-W\kappa_{i\lambda})=0 .
+\]
+Here the \(j\) diagonal is zero and its own clock is not a
+dead label. There are two mismatches, hence \(G\) has the
+four distinct roots \(0,1,\lambda,\mu\) and is a nonzero
+multiple of \(x(x-1)(x-\lambda)(x-\mu)\).
+
+Both \(Nu\) and \(NXu\) have zero reads at \(i,j\) by the
+support of \(u\) and the zero diagonal at \(j\).
+The contribution of \(f\) or \(Xf\) to those reads is zero
+since \(Nf\in F_5^+\), \(NXf\in F_6^+\). The scalar
+primitive defects of \(G,xG\) are also in \(F_6^+\).
+Therefore \(JG,J(xG)\) each vanish at \(1,t\).
+The two moment equations at 1 force the normalized monic
+quadratic \((x-\lambda)(x-\mu)=x^2-x+1/5\) by the positive
+\(x(1-x)\) Gram on linears. The primitives, after omitting
+the nonzero scale of \(G\), are
+\[
+       \frac{x^2(x-1)^2(2x-1)}{10},\qquad
+       \frac{x^3(x-1)^2(5x-2)}{30}.
+\]
+They have no common root other than \(0,1\), contradiction.
+This rules out any nonzero anchored \(E_4^+\) column
+supported at or after \(j\), not just a kernel column.
+
+### 3. Exact six: position and clock of the last extra zero
+
+Work now in the original clock values and write \(P_d^\pm\)
+for the actual anchored right and left pivot sets, using
+DIRK-EVEN-TIGHT-BORDERS.md. The proved earlier-pivot
+condition gives at least one forward \(P_3^+\) member
+strictly before \(i\), and all such members are there.
+All **interior** clocks are nonzero: the dead labels
+omit zero, and the nine distinct live clocks give no
+extra live origin. Thus at any interior site the top
+shift separates the low **forward** exponents for
+\((3,5),(3,7),(4,5)\), since those low-side degrees
+are at most their budgets \(5,3,4\). No reflected
+nonzero-clock assumption is needed for these tests.
+The proper \(j\) match \((5,5)\) is forbidden by the
+published proper contact theorem. Disjointness of the
+supports of a nonpure grade-three column and an opposite
+grade-five column uses the published disjoint/localized
+five-input tests. This makes every reverse \(P_5^-\)
+member strictly later than **each** forward \(P_3^+\)
+member. The forward low model is nonpure as its known
+cubic does not lie in the commutator kernel.
+
+The reverse \(P_5^-\) is nonempty. It cannot be a
+singleton strictly before \(j\). Indeed a singleton
+forces \(f_5^-=3\), then a reverse anchored grade-three
+pivot at exactly that site by \(|P_3^-|\ge4-f_5^-\).
+It is nonpure: the reflected cubic's first nonzero
+seed-clock read has nonzero diagonal from the exact
+first two primitives, so the commutator does not
+annihilate that cubic. This reverse grade-three column
+would be disjoint from the nonpure forward scalar
+quintic beginning at \(j\), forbidden by the disjoint test.
+
+Suppose exactly six diagonals vanish, so there are four
+interior zero slots. If the fourth slot besides \(i,j\)
+and an earlier forward low pivot is before \(j\), then
+\(j\) is the latest interior zero slot. It is omitted
+from \(P_5^-\) by the proper (5,5) test. Consequently
+\(P_5^-\) has at least two sites among the three earlier
+slots, and they must follow every forward grade-three
+pivot. Thus \(P_3^+\) is the singleton earliest slot \(k\),
+and the reverse fifth set is the other two earlier slots.
+
+But \(P_4^+\) cannot be the singleton \(\{k\}\).
+Otherwise \(E_4^+\) has dimension seven, with
+unanchored kernel dimension two; its image is all of
+\(F_6^+\) (dimension five). The true earliest left
+pivot \(k\) is then visible in \(E_7^-=(F_6^+)^\perp\)
+and matches the forward grade-three pivot at \(k\).
+This is the forbidden forward-low \((3,7)\) contact,
+even if \(c_k=1\). The earliest left pivot follows from
+the strictly lower Schur complement on the ordered zero
+slots: after eliminating the nonzero diagonals, any
+back-substituted left entry reads only later zero
+slots, so the earliest zero slot itself is a true left
+last pivot. This is the same genuine-pivot calculation
+in §8 and holds for four slots as well.
+Therefore \(P_4^+\) has another member before \(j\),
+which must meet one of the two reverse fifth pivots,
+contradicting the forward-low \((4,5)\) test.
+
+It follows the fourth zero is **strictly after \(j\)**.
+Thus there is now exactly one interior zero slot \(k\)
+before \(i\), and the ordered four are \(k<i<j<r\).
+The same grade-three/grade-seven argument rules out a
+singleton \(P_4^+\), and Section 2 puts all its pivots
+before \(j\); therefore \(P_4^+=\{k,i\}\). Reverse
+\(P_5^-\) excludes \(k\) by (3,5), excludes \(i\) by
+(4,5), and excludes \(j\) by proper (5,5). It is
+therefore the singleton \(\{r\}\), also the reverse
+grade-three set. Its fifth commutator image is all
+of \(F_7^-\) (dimension \(9-2=7\) after anchor).
+The true latest right pivot \(r\) is then visible at
+forward grade six by the swapped seam, subtracting
+the remote terminal axis if needed. If \(r\) were
+proper, the reverse-low (3,6) top-shift test with
+\(1-c_r\ne0\) would exclude this match. It cannot be
+at clock zero, as all interior clocks are nonzero.
+Thus \(c_r=1\), and it is dead because the only
+live unit stage is the literal terminal.
+
+This last step leaves an actual endpoint contact in
+the reflected low clock zero, so the proper and
+unit-safe forward-low tests used earlier do not
+close this final placement.
+
+## 10. The remaining exact-six unit endpoint is impossible
+
+Suppose exactly six primitive diagonals vanish. The placement
+proof leaves interior zero slots \(k<i<j<r\). Rows \(i,j\)
+are the two proper live outside receivers at physical clocks
+\(a,b\) respectively; the late row \(r\) is dead at physical
+clock 1. The reverse anchored grade-three pivot is \(r\),
+and the true right pivot \(r\) is visible in forward grade six.
+Use actual supported columns with those pivots, not arbitrary
+profiles with matching scalar models. Their one-site product
+is nonzero, both scalar models are anchored at their own
+literal origins, and their unmarked scalar pairing is paid.
+In particular both models are nonzero.
+
+### 1. What the asymmetric low unit contact pays
+
+Use the **reflected** variable \(y=1-x\), in which the
+grade-three model \(H_-(y)=\sum_{h\in I}q_hy^h\) is low,
+\(I\subset\{1,2,3\}\), and pivot clock is zero. The high
+forward model is \(G(x)\), degree at most six and \(G(0)=0\).
+Define
+\[
+                         m_v=\int_0^1 y^vG(1-y)\,dy.
+\]
+The advance budget is \(13-3-6=4\). For every
+\(1\le n\le4,\ 0\le d\le n\) the fixed-shift read is zero:
+\[
+           \sum_{h\in I}
+                  \frac{q_h m_{h+n}}{(h+1)\cdots(h+d)}=0 .
+\]
+For \(d=0\) this is the \(n\)-th clock advance, zero at the
+**reflected** clock 0. For \(d\ge1\) a primitive in the
+word kills the supported corner since the shared diagonal
+is zero. In particular no nonzero-coordinate argument is
+being used on the reflected low side. For
+\(n\ge\max(1,|I|-1)\), the first \(|I|\) such reads separate
+all the occupied exponent variables by the same cleared
+Cauchy matrix as the fixed-shift bank.
+
+If \(I=\{1,2,3\}\), shifts 2–4 kill \(m_3,\ldots,m_7\),
+and the shift-one clock read then also kills \(m_2\).
+If \(I=\{1,3\}\), shifts 1–4 directly kill \(m_2,\ldots,m_7\).
+Writing \(G(x)=xK(x)\), \(\deg K\le5\), these six
+consecutive moments would give a positive weighted Gram
+contradiction for \(K\): in reflected variable they test
+\(K(1-y)\) against \(\mathcal P_5\) with
+\(y^2(1-y)\,dy\). Thus those support patterns are impossible.
+
+The remaining patterns are a monomial at \(s=1,2,3\), or an
+adjacent pair starting at \(s=1,2\). Shifts 1–4 kill at
+least \(m_{s+1},\ldots,m_{s+4}\). Equivalently \(K(x)\) is
+orthogonal to \(\mathcal P_3\) for
+\(x(1-x)^{s+1}\,dx\). Hence it lies in the two-dimensional
+span of Jacobi degrees four and five for this weight.
+Use the polynomials normalized at zero by
+\[
+ J_{s,n}(x)=
+  \sum_{h=0}^n(-1)^h\binom nh\frac{(n+s+3)_h}{(2)_h}\,x^h
+       \qquad(n=4,5);
+\]
+their relevant exact beta moments are verified in the
+replay. Positive Gram gives the two-dimensional span
+assertion also if \(K\) drops a degree. This treatment
+includes all three possible starts \(s=1,2,3\).
+
+Both actual rows \(i,j\) precede the high forward pivot
+\(r\). At them the high column has zero read, and its
+zero-model grade-six defect has zero read because both
+rows are live. Thus \(G(a)=G(b)=0\), and \(K(a)=K(b)=0\)
+since \(a,b\ne0\). A nonzero combination of the two
+Jacobi polynomials can have these zeros only if
+\[
+         J_{s,4}(a)J_{s,5}(b)-J_{s,4}(b)J_{s,5}(a)=0.    \tag{1}
+\]
+
+### 2. The two actual receiver equations with a dead unit
+
+Put \(\xi=1/a,\ t=b/a\), so \(t\ne0,1\), \(\xi\ne0\).
+Normalize the two receiver moments by \(a\) as in
+§7. To avoid confusing the
+low contact model with the dead hull, call the latter
+\(H_D=H_1+\rho H_2\), where
+\[
+ H_1=x^3-12x^2/7+6x/7-4/35,\qquad
+ H_2=x^2-6x/5+3/10 .
+\]
+Write
+\[
+ \begin{split}
+ D_t&=(5t-2)(7t-6),\\
+ P(t)&=100t^4-460t^3+819t^2-672t+210,\\
+ D(x)&=429x^6-1287x^5+1485x^4-825x^3+225x^2-27x+1.
+ \end{split}
+\]
+The native first two row ratios have already given
+\[
+        \rho=-\frac{2D_t}{21(4t-3)},\qquad
+        W:=w_j/w_i=-t^4P(t)/D_t .
+\]
+These equations were earned at actual proper live receiver
+rows, without ordering the real clocks. The guards
+\(4t-3\ne0,D_t\ne0\) follow from the paid row integrals
+in that note; \(t=0,1\) is excluded by first distinct
+nonzero witnesses.
+
+The dead clock of \(r\) is literally 1 in the original
+tableau, hence \(\xi\) is a root of \(H_D\). Clearing the
+displayed denominator gives \(U(\xi,t)=0\), where
+\[
+ U(\xi,t)=3(4t-3)(35\xi^3-60\xi^2+30\xi-4)
+                   -D_t(10\xi^2-12\xi+3).
+\]
+The tight terminal model is \(\Phi(x)=56b_{20}xD(x)\).
+Its axis discrepancy \(e_{20}-\Phi(c)\) is a seventh
+pure. Its terminal read is \(1-56b_{20}\ne0\) in the
+non-Lobatto branch, so its actual live image spans \(w\).
+Both proper live receivers are nonterminal and
+\(w_i,w_j\ne0\), hence
+\[
+                     W=\Phi(b)/\Phi(a)=tD(b)/D(a),
+                     \qquad D(a)D(b)\ne0 .
+\]
+No Lobatto-node or distinct-position permutation assumption
+is used here. Put
+\[
+       F(\xi,z)=\xi^6 D(z/\xi),\qquad
+       V(\xi,t)=D_t F(\xi,t)+t^3P(t)F(\xi,1).
+\]
+The terminal relation gives \(V(\xi,t)=0\).
+
+Finally take the polynomial \(M_s(\xi,t)\) obtained from
+(1) by writing \(a=1/\xi,b=t/\xi\) and multiplying by
+\(\xi^9\). Clear the rational constant denominators of
+the two Jacobi polynomials individually if desired.
+This leaves the same zero condition, so \(M_s=0\) for
+one of \(s=1,2,3\). Because the terms of degree nine
+in \(\xi\) cancel, \(M_s\) has \(\xi\)-degree at most
+eight and \(t\)-degree at most five.
+
+### 3. Exact arithmetic obstruction and specialization
+
+The attached pure-Python replay uses padded Sylvester
+determinants at enough integer samples to interpolate
+each exact resultant, with one extra sample verification.
+It uses fraction-free Bareiss integer determinants and
+rational finite-difference interpolation; there is no
+floating-point or third-party polynomial library dependency.
+The degrees are bounded through interpolation by
+\(6\cdot2+3\cdot8=36\) for \(\operatorname{Res}_\xi(U,V)\)
+and \(8\cdot2+3\cdot5=31\) for
+\(\operatorname{Res}_\xi(U,M_s)\).
+The padded sizes are fixed, including specializations
+where one coefficient vanishes.
+
+The computed first primitive resultant has degree 35
+and has **exact integral divisions** by \(t^3\) and
+\((t-1)^3\); quotient \(B(t)\) has degree 29, with
+\(B(0),B(1)\ne0\). An actual receiver ratio cannot be
+one of the removed roots 0 or 1, so it would satisfy
+\(B(t)=0\). The three primitive auxiliary resultants
+\(A_s(t)=\operatorname{Res}_\xi(U,M_s)\) have degree 27.
+Both degree 29 and degree 27 are preserved modulo 101,
+and the replay gives
+\[
+            \gcd(\overline B,\overline A_s)=1
+                      \quad(s=1,2,3)
+                 \qquad\text{over }\mathbb F_{101}[t].
+\]
+The preservation of the leading coefficients of the
+**primitive integral** polynomials makes this a
+characteristic-zero coprimality certificate: a common
+nonconstant primitive factor over the rationals would
+have leading coefficient a unit modulo 101 (it divides
+the preserved leading coefficients up to sign), and
+would remain a nonconstant common factor after
+reduction. None of these checks depends on discarding a
+factor merely because it appeared in a modular sample.
+If a real \((\xi,t)\) satisfied the three polynomial
+equations, the common \(\xi\)-root would give both
+resultants zero at \(t\), irrespective of any
+specialized drop in degrees. This contradicts the
+certificate for its branch \(s\).
+
+Thus the dead-unit contact at \(r\) is impossible. Combined with §9, this proves that any tableau in the eleven-dead, at-most-three-label case has at least seven zero diagonals. It excludes neither seven or more zero diagonals nor the unrestricted width-twenty case.

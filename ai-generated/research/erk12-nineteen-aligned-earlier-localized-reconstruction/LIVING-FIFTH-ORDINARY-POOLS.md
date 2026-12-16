@@ -1654,3 +1654,189 @@ paired calculation. This excludes both values of
 \(P(\theta)\) in the common-root branch, completing
 the mixed localizer. No new replay, rank model or
 worktree edit is needed.
+
+## Rank two, thirteen pools and a scored origin: contained terminal exit
+
+**Claim.** In the real ordinary ERK12 width-19 aligned
+earlier-localized genuine \((f_5,f_6)=(5,7)\) chart with
+invariant third, living fifth, head length two and
+a genuine localized \(\sigma\) whose latest support is raw, suppose \(N=13\), the literal origin
+is scored in the ordinary-pool sense, and the true terminal
+pure \(\tau=T(c)-e_{19}/(42b_{19})\) is contained in \(V\).
+This chart is impossible. It leaves the terminal-escape
+one-spare case unresolved, and makes no global stage claim.
+
+Use the published ordinary-pool rank debit and its
+without-score equality exit above.
+Thus \(U\) is invariant raw of dimension three,
+\(F_4=U+\mathbb Rw\), \(F_5=U+w\mathcal P_1(C)\),
+\(V=U+w\mathcal P_2(C)\), \(Bw=P(C)\eta\),
+\(\eta=h-\rho\sigma\), \(P(0)=0,\deg P\le2\),
+\(H_0\ne0\), and no anchored raw \(\eta\)-read at zero.
+At most one other root \(\gamma\) of \(P\) exists.
+There is precisely one slot in excess of the rank debit.
+The original protected first thirteen reads are onto
+for \(E_6\), and the latest raw pole is later.
+
+### Divided terminal mask and physical accounting
+
+Write \(\tau=u+wS(C)\) with \(u\in U,\ \deg S\le2\), \(T=XD_5\);
+the contained terminal read gives \(b_{19}=1/42\).
+For the pooled rational transforms \(F,G,J\) of \(h,hw,hw^2\),
+\[
+                              SG=TF,\qquad SJ=TG.
+\]
+Indeed \(h C^j u= h(C^ju)=0\) and
+\(h C^j(u\odot w)=h((C^ju)\odot w)=0\) for every \(j\):
+\(U\) is invariant in \(F_4\) and \(w\in F_4\).
+These are respectively the pooled discrepancies produced
+by the actual \(u\) in the contained marker; both rational
+differences decay. The orders at infinity of \(F,G,J\)
+are at least \(11,7,3\), by the genuine head grade four.
+Pooled \(\eta\)-moments agree with pooled \(h\)-moments by
+the local \(\sigma(1,w,w^2)=0\). At zero \(G\) has no pole:
+all living zero heads vanish, no anchored raw \(\eta\)
+read is present and the literal origin head is zero.
+Since \(F\) has a zero pole, \(S(0)\ne0\).
+
+Put \(R=\gcd(T,S)\), \(m=\deg R\), \(L=S/R,\Phi=T/R\).
+Then \(LG=\Phi F,\ L^2J=\Phi^2F\), and the numerator degree
+of \(F\) is at most \(13-15+2\deg S\).
+A root of \(L\) needs a double \(F\)-zero per multiplicity
+unless \(J\) has a hidden pole, when at most one order is
+saved. Off the nonzero root \(\gamma\) a hidden \(J\)-pole
+would require at least three active living heads, as the
+\(H,G\) residues vanish and there is no raw \(\eta\).
+Such a hidden group exceeds the one spare. Therefore
+\(m\ge1\): if \(S\) has degree one the numerator is constant;
+if it has degree two, a quadratic \(L\) would require at
+least three zero orders even allowing the one exceptional
+\(\gamma\)-pole.
+
+The divided mask \(b(\Phi(c)-wL(C))\) is supported at the
+\(R\)-roots and terminal, and is exact through \(5+m\)
+by degree eleven and \(bw\mathcal P_7=0\). Canonical
+Lobatto requires every proper \(R\)-root to be effective.
+Each such label takes the spare unless it is a charged
+living nonzero root of \(P\): away from that root the
+mandatory single active head fits by \(LG=\Phi F\).
+But a charged living root \(\gamma\in R\) would have
+\(H_\gamma\ne0,G_\gamma=0\) (all living heads zero and
+no raw \(\eta\)-read there), impossible since
+\(\Phi(\gamma)\ne0\). Thus \(m=1\) and its effective
+label \(c\) costs the spare physical living slot.
+In particular there is no anchored raw sixth spill or
+unused anchored raw root charge. This also excludes the
+alternative where the charged living root and a different
+head-zero site would be used for \(m=2\).
+
+### Exact four-read comparison
+
+Delete the true later raw pole and project past the three
+invariant raw \(U\)-pivots chronologically, as in the
+published ordinary-pool equality proof. The retained
+comparison has actual relations
+\[
+ B_{\rm cmp}(\epsilon Q(c))=\epsilon J_0[Q](c)+wL_Q(c),
+ \quad \deg Q\le4,\ \deg L_Q\le1,\qquad
+ B_{\rm cmp}w=wL_w(c).
+\]
+These are true primitive/profile transports, not RK order of
+the comparison. All living seeds are one. Any charged
+anchored raw root has a single retained physical read and
+nonzero retained \(\eta\)-weight. Its scalar seed
+\(\epsilon_\gamma\) is either zero or one: cutting \(U\)
+amounts to subtracting an actual \(u\in U\) from the seed
+one, and both \(u,u^2\) kill the same localized raw weight
+(by \(U\subset F_4,\ hE_9\), and the true \(\sigma\) tests).
+Thus that weight times \(\epsilon_\gamma\) and
+\(\epsilon_\gamma^2\) are both the original raw pool.
+The same true product shows that gauge changes of scalar
+head moments \(h(w),h(w^2)\) cancel on this raw clock.
+A zero seed can occur here only if \(c=\gamma\) and the
+spare living mask site shares that charged raw label;
+otherwise the mandatory recorded raw pool is nonzero.
+
+First take all seeds nonzero, hence one. If \(c\) has
+no charged read at all, the first four post-origin
+labels are distinct nonzero (there is no extra zero slot);
+the existing four-clock/Radau exclusion, including two
+consecutive head-zero rows, applies. Otherwise the sole
+duplicate is \(c\): a mandatory fitted living read at
+\(c\), or the charged raw read if \(c=\gamma\), plus the
+spare effective living mask stage. It has nonzero head
+contrast: off \(\gamma\) the mandatory fitted head is
+nonzero; at \(\gamma\) the two-head pool mean/square
+forces the mandatory normalized raw head to be
+\(\Phi(c)/L(c)\ne0\), and a living \(P\)-root head is zero.
+Here \(L(c)\ne0\) by the nonzero \(H_c\) residue, and the
+raw gauge moments are exact as just noted.
+The [exact paired chronology](MISSING-PROPER-CLOCK.md)
+and the previous forced-pair proof then give \(a,b,c,c\)
+with \(a+b=c,\ ab=c^2/5\).
+A head-zero third Radau followed by an earlier repeat is
+excluded by the same paired primitive; a repeat at that
+Radau label makes both two-primitive affine fits vanish
+there and is also impossible. Thus the first three
+are regular. This uses nonzero contrast, not a literal
+stage identity for the two repeated positions.
+
+Normalize time by \(c\), so \(A=a/c,B=b/c\),
+\(A+B=1,\ AB=1/5\). The actual Hermite formula (A)
+in [the proper-clock proof](MISSING-PROPER-CLOCK.md) gives heads proportional to
+\(p_*(A),p_*(B),1/5\) at the first three reads, where
+\(p_*(X)=X^2(X-1)(2X-1)\): at golden \(r=B/A\),
+\(w_c/w_a=5(r-1)\) and \(5(r-1)p_*(A)=1/5\).
+Their rational \(\Phi/L\) fit requires that the affine
+values of \((X D_5(cX)/(X-1))/w(X)\) at \(A,B,1\)
+interpolate. At \(A,B\) this is the contained comparison
+identity (also on a charged raw with unit seed); at the
+first \(1\) it follows from the nonzero-pool residue.
+Its explicit affine interpolation condition is
+\[
+   25\sum_{j=0}^5 (D_5)_j c^j(A^{j+2}+B^{j+2})=cD_5'(c).
+\]
+Use \(A^n+B^n=(A^{n-1}+B^{n-1})-(A^{n-2}+B^{n-2})/5\).
+The difference is \(-3/5\) times
+\(528c^5-220c^4-1000c^3+1000c^2-300c+25\).
+At the five simple \(D_5\) roots modulo 113
+\(7,21,57,93,107\) this polynomial has values
+\(20,89,31,89,20\), product \(9\ne0\).
+The characteristic-zero roots are integral and distinct
+there, so the affine condition is impossible.
+
+If the retained raw \(q\) at \(c=\gamma\) has seed zero,
+it must occur among the first four: otherwise those are
+distinct nonzero, excluded. If also \(w_q=0\), the first
+five scalar test degrees imply its comparison row is zero,
+by interpolation on the distinct nonzero-seeded preceding
+labels. Every genuine \(E_6\) advance then reads zero,
+and rooted products do too: scalar reads have seed zero,
+nonraw pure marks are in \(w\mathcal P_2\), and true anchored
+raw products belong to \(U\) since there is no raw spill.
+This contradicts protected onto (retained read
+functionals correct only earlier pivots).
+
+If \(\epsilon_q=0,\ w_q\ne0\), a true polynomial \(Q\)
+vanishing at all its previously seeded donors satisfies
+\(L_Q(c_q)=0\). Before/between the first two ordinary
+regular labels \(a,b\), use \(Q=X(X-a),X^2(X-a)\);
+immediately after them use
+\(Q=X(X-a)(X-b),X^2(X-a)(X-b)\).
+In each case the two affine head errors' values at \(a,b\)
+have nonzero cross product by the earlier two-primitive
+test, yet they must share their root at \(q\). If \(q\)
+is fourth after an exact third Radau row, use the same
+two Radau inputs from the published equality exit:
+the errors corrected by \(L_w\) have common root at \(q\),
+but the factor \(4X-3\) makes their values at
+\(a,b\) independent. Finally if \(q\) is fourth after
+three regular rows, the two genuine fourth-regular
+test polynomials make both affine errors vanish at
+its clock (scalar seed zero), hence the common-root
+determinant gives the golden third label as \(c_q\).
+This is the living third regular at \(c=\gamma\),
+impossible since \(P(\gamma)=0\) forces living head zero.
+All cases are excluded.
+
+**Mixed support.** Count \(\eta\)-active physical slots, not \(h\)-active slots. The two sets of clock pools agree for \(1,w,w^2\) by the actual local \(\sigma\) identities. The same-clock insertion at the latest raw support preserves the cited comparison profiles; the clock-local pairings against \(u,u^2,uw\) pass the exact raw seed and terminal model through the chronological \(U\)-projection. The residue excluding an effective mask at the charged living root uses pooled \(\eta\), not a raw-discrepancy gauge, so it does not require wholly raw support.

@@ -1327,7 +1327,7 @@ def wholly_raw_terminal(zero_only=False):
               "6 raw17; all unit guards, distinct and repeat tests pass",flush=True)
 
 
-def proper_charged_twelve_living_origin():
+def proper_charged_twelve_living_origin(early_overlap=False):
     """Small evaluations/ranks at the five already audited pole places."""
     global prime, modulus
     X=s.symbols("X")
@@ -1369,11 +1369,24 @@ def proper_charged_twelve_living_origin():
             return (C[0][0]*(C[1][1]*C[2][2]-C[1][2]*C[2][1])
                     -C[1][0]*(C[0][1]*C[2][2]-C[0][2]*C[2][1])
                     +C[2][0]*(C[0][1]*C[1][2]-C[0][2]*C[1][1]))
-        count=0
-        for A,B in itertools.permutations(zeros,2):
+        def head(A,B):
             r=B/A
             # A^5 F_r(X/A)/X.
-            F=[E(),30*r*A**3,(-60*r-20)*A**2,(30*r+45)*A,E(-24)]
+            return [E(),30*r*A**3,(-60*r-20)*A**2,(30*r+45)*A,E(-24)]
+        if early_overlap:
+            count=0
+            for A,B,S in itertools.permutations(zeros,3):
+                F=head(A,B)
+                for rho in [E()]+zeros:
+                    V=rem(mul([-rho,E(1)],F))
+                    assert det([[ev(J,i),ev(T,i),ev(V,i)] for i in (A,B,S)])
+                    count+=1
+            assert count==120
+            print(p,a,d,"all 120 early-overlap determinants nonzero",flush=True)
+            continue
+        count=0
+        for A,B in itertools.permutations(zeros,2):
+            F=head(A,B)
             V=rem(mul([E(a-1),E(1)],F))
             assert any(det([[J[i],T[i],V[i]] for i in I])
                        for I in itertools.combinations(range(4),3))
@@ -1397,6 +1410,8 @@ elif sys.argv[1:]==["wholly-raw-terminal"]:
     wholly_raw_terminal()
 elif sys.argv[1:]==["proper-charged-twelve-living-origin"]:
     proper_charged_twelve_living_origin()
+elif sys.argv[1:]==["proper-uncharged-twelve-distinct"]:
+    proper_charged_twelve_living_origin(early_overlap=True)
 else:
     earlier_unit()
     zero_legendre()

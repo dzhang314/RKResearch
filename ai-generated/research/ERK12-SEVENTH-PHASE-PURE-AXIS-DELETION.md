@@ -3846,6 +3846,103 @@ exclude all **proper head-charged** \(m=12\) in the stated
 phase. They do not exclude uncharged twelve-pool cases
 or a numerical-zero pole.
 
+### An uncharged proper pole at twelve pools requires a mixed repeat
+
+Keep the same actual terminal frame, with a **proper** pole and
+\(m=12\), but suppose that the pole is not in \(G\). We exclude
+distinct actual 11/12 taps. This does not treat a numerical-zero
+pole or exclude the remaining same-clock mixed tap.
+
+The only uncharged raw ledgers are \((g,\varepsilon)=(10,0)\)
+and the proportional \((11,1)\). In the first, every active
+anchored raw label is a head, so neither late pole member is raw
+and no earlier living read can echo their \(\sigma\)-pair. A
+quiet anchored raw at the pole is a literal core pivot. In the
+second, the late active raw pole member spends its sole local
+raw rank slot and no earlier living pole copy is possible by the
+nonraw trace. Therefore the early retained sites are offpole,
+pointwise \(U\)-silent and seeded one. Every retained anchored
+raw there is an active singleton with nonzero head; literal
+origin and living sites have zero head. The same four-bank
+calibration gives actual pivots 2,3,4,6 and \(F_5\) detection
+through 10: a clean 5/6 raw repeat would require a second
+retained raw slot at its clock.
+
+The [actual support cutoff](#detect-the-cutoff-before-decoding-the-taps)
+gives \(j_6=12\), the fresh \(V\)-reads at 13/14 and the true
+\(F_7\) suffix injection. The nonpure \(r_0\in E_5\) zero through
+10 has \(r_{0,11}\ne0,\ Dr_0=0\). If the taps differ, then
+\(A_{12,11}=0\) and \(Ar_0=0\) through 12. The sixth fresh
+\(x=Y_{12}\) is nonunit: \(x=0\) would give \(R_3(0)=0\) at its
+actual \(U_AA\) zero, hence \(u=0\) by the four-label interpolation,
+contrary to freshness. Equation (6) first excludes \(z=0,a,v,w_*\),
+and then the true \(J_2\) is paid. A quiet raw 11 deletes by the
+literal \(F_6\) axis and suffix injection. Each active raw tap
+is \(R_3\)-roots, different from the calibrated living \(u,t\)
+where \(R_3=-\beta M/h\ne0\), or from raw \(u\) by singleton.
+A living tap cannot duplicate either living tail clock by the
+nonraw trace.
+
+The [nonzero-Legendre and living-17 prerequisites](#completing-the-proper-head-charged-twelve-pool-case)
+above use the proper frame and the actual distinct cut just
+earned, not the pole's membership in \(G\). The same is true
+of the [raw-origin decoders](#a-charged-proper-pole-at-twelve-pools-requires-living-origin)
+after their cut: raw origin and the proper pole imply no living
+numerical zero by the trace, so \(b_0=0\). The six proper roots and
+the required true early \(P_5\)-zeros are unchanged, excluding
+raw origin. Take living origin henceforth.
+
+For the five early retained positions \(5,7,8,9,10\), the linear
+\(K\) can pay only one overlap of a head label with a proper
+living label or with literal zero. If no such pair completes
+through 10, these sites are distinct, nonzero and seeded, and
+the [seeded comparison](#one-pole-value-and-the-seeded-comparison)
+above uses just these local conditions and the true distinct
+tap and inventory tests. It does not need global disjointness.
+
+Otherwise there are exactly four distinct nonzero prefix
+labels, and the two overlapping reads have unequal head at a
+common clock \(\rho\) (including the possibility \(\rho=0\)).
+Both \(r_0\) reads are zero, so its head coefficient vanishes.
+Write \(r_0/m_3=p(C)\mathbf1+u_0\), \(u_0\in U\),
+\(p(X)=P_5(1-X)/m_3\). The four nonzero labels are exactly the
+roots of \(q=p/X\). The [true quartic input zero through 6](#a-rank-test-at-the-only-possible-invisible-read)
+has nonzero scalar primitive at 5. Its actual advance vanishes
+through 7; at these seed-one sites its \(F_5\) correction reads
+as a common multiple of the head. This rules out a repeat of 5
+or literal zero at 7, without assuming that the first two reads
+are already distinct. The actual Hermite comparison then rules
+out an unequal-head repeat at 8 and identifies the head, up to
+scale, with \(F_r(X/A)\) on the first three distinct nonzero
+labels \(A,B,S\), \(r=B/A\). No fourth-read identity is needed.
+
+In the genuine grade-six primitive \(Ar_0/m_3\), the pure
+correction is in \(U+\ell(C)w+\mathbb R\tau\) with affine
+\(\ell\). At the two overlapping sites the actual primitive
+vanishes, the scalar and \(\tau\) agree, \(U\) is zero, and the
+heads differ, so \(\ell(\rho)=0\). Evaluating at \(A,B,S\)
+and dividing their nonzero clocks shows that the three columns
+\[
+              J_0p/X,\qquad D_5,\qquad (X-\rho)F_r(X/A)/X
+\]
+have determinant zero on those three sites. The same five
+place selections above apply: the required earlier proper
+living root still gives its actual fifth zero even if a raw
+head shares its label. At every place \(q\) has four distinct
+nonzero roots and unit leader. The [same exact replay](erk12-thirteen-pool-lobatto-guards.py)
+with mode `proper-uncharged-twelve-distinct` finds the determinant
+nonzero on each ordered triple and for \(\rho\) either zero or
+any of the four roots (600 tests). Only the three algebraic
+columns are reduced, not the head or trace multipliers.
+
+Therefore the taps coincide. The sixth fresh label is offpole
+and nonunit as above. The nonraw trace excludes two living
+members there; quiet-axis deletion and active raw singleton
+exclude two raw members. Its living member cannot be numerical
+zero, by the trace against literal origin even when origin is raw.
+Thus only a proper mixed 11/12 repeat remains in this uncharged \(m=12\) slice. No distinct-tap
+identity has been applied to that repeat.
+
 ### A numerical-zero pole requires living 17
 
 Here \(a=1\). If 17 were raw, the genuine inlet quadratic

@@ -2234,7 +2234,7 @@ if any(x in args for x in ('--two-escape-five-first-living-zero',
 
 
 
-def proper_nonlocal_four_early_heads():
+def proper_nonlocal_four_early_heads(debut=False):
     """Exact rational primitive fits for the four-head veto."""
     from sympy import Poly, QQ, cancel, symbols
 
@@ -2275,11 +2275,42 @@ def proper_nonlocal_four_early_heads():
     scale = -r*r*(r+1)/(10*(r-2)*(2*r-1))
     assert p(f*lg-g*lf) == p(scale*X**2*phi*(X-t))
     assert cancel(lg.subs(X, 0)-r**3*(r+1)**2*(r*r-r+1)/(4*(r-2)*(2*r-1)*Delta**2))==0
+    if debut:
+        from sympy import invert, resultant
+        def check_expr(x):
+            return cancel(x)==0
+        p0=p(interpolant.subs(s,t)).as_expr()
+        A=5*r**3-6*r**2+4*r-1
+        B=r**3-14*r**2+8*r-1
+        U=r**3-4*r*r+6*r-5
+        V=r**3-8*r*r+14*r-1
+        assert check_expr(20*Delta*f.subs(X,1)-A)
+        assert check_expr(4*(2*r-1)*Delta**2*g.subs(X,1)+r*r*(r+1)*B)
+        assert check_expr(20*Delta*f.subs(X,r)+r**4*U)
+        assert check_expr(4*(2*r-1)*Delta**2*g.subs(X,r)-r**6*(r+1)*V)
+        assert (resultant(A,B,r),resultant(U,V,r))==(-128,128)
+        q=5*r*r-14*r+5
+        C=r*r-3*r+1
+        assert check_expr(p0.subs(X,t)-r**3*(r-2)*(r+1)**2*q/Delta**4)
+        assert check_expr(f.subs(X,t)-r**4*(r+1)**3*C*q/(20*Delta**5))
+        def atC(z):
+            a,b=cancel(z).as_numer_denom()
+            return Poly(a*invert(b,C,r),r).rem(Poly(C,r)).as_expr()
+        assert (atC(t),atC(pr),atC(p0.subs(X,t)))==(1+r,-r,5*r-5)
+        assert all(atC(5*(u/t)**2-5*u/t+1)==0 for u in (1,r))
+        assert atC(5+5*pr+p0.subs(X,t))==atC(5+5*r*pr+t*p0.subs(X,t))==0
+        assert all(atC((5*(1+r**j)+t**j)/(12*t**j)-QQ(1,j+1))==0 for j in range(1,6))
+        print("first living8: exact two endpoint vetoes, Lobatto moments and sixth-silent row")
+        return
     print("early heads: exact first-three fit, fourth determinant, and nonzero anchor")
 
 
 if '--proper-nonlocal-four-early-heads' in args:
     proper_nonlocal_four_early_heads()
+
+
+if '--proper-nonlocal-three-head-debut' in args:
+    proper_nonlocal_four_early_heads(debut=True)
 
 
 

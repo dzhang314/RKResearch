@@ -329,35 +329,13 @@ theorem ResidualBand.anchored_supported_short_zero_clock_preimage
     L (U*A) (rationalTransferGauge 1 G A) regU regG pen trans).2.2
   obtain ⟨j⟩ : Nonempty β := inferInstance
   let z := fun i => (U*A) i j
-  have headC := physicalPrefix_supported_head_degree_le_one M tri P.x P.W pc p₀ errPC supportC L z
-    (pen j) (fun i hi => cap i hi j)
-  let I := PhysicalPrefix (d+1) b
-  let Lb := (Module.finBasis K ((I → K) ⧸ prefixErrors P.W b)).equivFun
-  let zB := z ∘ physicalPrefixInclusion bc
-  obtain ⟨E,_,exactOn,_⟩ := exists_physicalPrefix_error_lift P.W bc errBC
-  have penB := (physicalPrefix_rational_block_equation M tri P.x P.W bc aB L Lb E exactOn z (pen j)).1
-  have peakB : zB (physicalPrefixInclusion ab (rows j))=1 := by
-    change (U*A) (physicalPrefixInclusion bc (physicalPrefixInclusion ab (rows j))) j=1
-    rw [show physicalPrefixInclusion bc (physicalPrefixInclusion ab (rows j))=
-      physicalPrefixInclusion ac (rows j) from Subtype.ext rfl]
+  have fixed : z (physicalPrefixInclusion ac (rows j))=1 := by
     have e := congrArg (fun V : Matrix β β (RatFunc K) => V j j) pivot
-    simpa only [Matrix.submatrix_apply,Function.Embedding.trans_apply,id_eq,Matrix.one_apply_eq] using e
-  obtain ⟨i,nz,pos⟩ :=
-    physicalPrefix_supported_block_clock_growth M tri P.x P.W ab a₀ Lb errAB supportB zB
-      penB 0 (fun i => Or.inr (regU i j))
-      ⟨rows j,by rw [peakB]; exact one_ne_zero,by rw [peakB,RatFunc.intDegree_one]⟩
-  let i' := physicalPrefixInclusion bp (physicalIntervalInclusion a₀ i)
-  have hit : (z (physicalPrefixInclusion pc i')).intDegree=1 := by
-    have upper := headC i'
-    change P.x i.val • z (physicalPrefixInclusion pc i')≠0 at nz
-    change 0<(P.x i.val • z (physicalPrefixInclusion pc i')).intDegree at pos
-    have xNZ : P.x i.val≠0 := fun hz => nz (by rw [hz,zero_smul])
-    have uNZ : z (physicalPrefixInclusion pc i')≠0 := fun hz => nz (by rw [hz,smul_zero])
-    have cNZ : RatFunc.C (P.x i.val)≠0 :=
-      fun eq => xNZ (RatFunc.C_injective (eq.trans (map_zero _).symm))
-    rw [RatFunc.smul_eq_C_mul,RatFunc.intDegree_mul cNZ uNZ,RatFunc.intDegree_C,zero_add] at pos
-    omega
+    simpa only [z,Matrix.submatrix_apply,Function.Embedding.trans_apply,id_eq,Matrix.one_apply_eq] using e
+  obtain ⟨headC,peakC,_⟩ := physicalPrefix_supported_two_interval_peak_degrees M tri P.x P.W ab bp pc
+    a₀ errAB errBC errPC supportB supportC L z (pen j) (fun i => regU i j)
+    ⟨rows j,by rw [fixed]; exact one_ne_zero,by rw [fixed,RatFunc.intDegree_one]⟩ (fun i hi => cap i hi j)
   exact physicalPrefix_short_zero_fiber_of_clock_cap M tri P.x P.W pc p₀ errPC supportC L z
-    square dim comm (pen j) headC ⟨i',hit⟩ (fun i hi => cap i hi j)
+    square dim comm (pen j) headC peakC (fun i hi => cap i hi j)
 
 end RKResearch.Certified.Graded.Chronological

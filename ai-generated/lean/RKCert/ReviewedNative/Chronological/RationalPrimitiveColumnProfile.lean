@@ -6,6 +6,7 @@ import RKCert.ReviewedNative.Chronological.RationalTerminalErrors
 import Mathlib.RingTheory.Ideal.Operations
 import Mathlib.RingTheory.PrincipalIdealDomain
 import Mathlib.Tactic.FieldSimp
+import Lean.Elab.Tactic.Omega
 
 public section
 
@@ -197,5 +198,51 @@ theorem rational_scalar_chain_final_polynomial_profile
   · have e := congrArg (Polynomial.taylorEquiv a) bezout
     simp only [map_sum,map_mul,map_one] at e
     exact e
+
+
+/-- A regular literal pivot compares normalized rational growth
+with the natural degrees of the same polynomial profile. A positive
+attained growth cap measures the exact degree gap above that pivot
+and gives the same gap at every regular coordinate. -/
+theorem rational_polynomial_profile_degree_gap
+    {K I : Type*} [Field K] (p : I → K[X]) (u : I → RatFunc K) (s : RatFunc K) (s₀ : s≠0)
+    (profile : ∀ i, u i=s*algebraMap K[X] (RatFunc K) (p i))
+    (b j : I) (e : ℕ) (e₀ : 0<e) (pivot : u b=1)
+    (peak : (u j).intDegree=(e:ℤ)) (cap : ∀ i, (u i).intDegree≤(e:ℤ)) :
+    (p j).natDegree=(p b).natDegree+e ∧ e≤(p j).natDegree ∧
+      (∀ i, (p i).natDegree≤(p j).natDegree) ∧
+      ∀ i, (u i).intDegree≤0 → (p i).natDegree+e≤(p j).natDegree := by
+  have bNZ : p b≠0 := by
+    intro zero
+    rw [profile,zero,map_zero,mul_zero] at pivot
+    exact zero_ne_one pivot
+  have jNZ : p j≠0 := by
+    intro zero
+    rw [profile,zero,map_zero,mul_zero,RatFunc.intDegree_zero] at peak
+    omega
+  have scaleDegree {i : I} (iNZ : p i≠0) : (u i).intDegree=s.intDegree+(p i).natDegree := by
+    rw [profile,RatFunc.intDegree_mul s₀ (RatFunc.algebraMap_ne_zero iNZ)]
+    exact congrArg (fun d : ℤ => s.intDegree+d) (RatFunc.intDegree_polynomial (p := p i))
+  have sDeg : s.intDegree= -((p b).natDegree:ℤ) := by
+    have d := scaleDegree bNZ
+    rw [pivot,RatFunc.intDegree_one] at d
+    omega
+  have d := scaleDegree jNZ
+  rw [peak,sDeg] at d
+  have jDeg : (p j).natDegree=(p b).natDegree+e := by omega
+  have ej : e≤(p j).natDegree := by omega
+  refine ⟨jDeg,ej,?_,?_⟩
+  · intro i
+    by_cases zero : p i=0
+    · rw [zero,natDegree_zero]
+      exact Nat.zero_le _
+    · have deg := cap i
+      rw [scaleDegree zero,sDeg] at deg
+      omega
+  · intro i bound
+    by_cases zero : p i=0
+    · simpa only [zero,natDegree_zero,zero_add] using ej
+    · rw [scaleDegree zero,sDeg] at bound
+      omega
 
 end RKResearch.Certified.Graded.Chronological

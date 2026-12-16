@@ -14,7 +14,9 @@ open Matrix Module
 
 variable {K : Type*} [Field K]
 
-private theorem clock_degree_live {u : RatFunc K} {a : K} {d : ℤ} (d₀ : 0≤d)
+/-- Positive growth of a literal clock read detects a proper clock
+and has exactly the growth of the corresponding coordinate. -/
+theorem rational_clock_growth_live {u : RatFunc K} {a : K} {d : ℤ} (d₀ : 0≤d)
     (growth : d<(a • u).intDegree) : a≠0 ∧ u≠0 ∧ d<u.intDegree := by
   have a₀ : a≠0 := by
     intro no
@@ -100,26 +102,26 @@ theorem physicalPrefix_supported_mixed_clock_contradiction
       obtain ⟨j,hj⟩ := physicalPrefix_full_block_clock_growth M tri clk W pc p₀ L detectPC supportC z
         col comm pen d d₀ bTop peak
       have h0 : 0≤d+1 := by omega
-      obtain ⟨xp,_,high⟩ := clock_degree_live h0 hj
+      obtain ⟨xp,_,high⟩ := rational_clock_growth_live h0 hj
       have ub := cap (f' j) xp
       rw [hq] at ds
       change d+1<(z (f' j)).intDegree at high
       omega
     · obtain ⟨j,_,hj⟩ := physicalPrefix_supported_block_clock_growth M tri clk W pc p₀ L detectPC supportC z
         pen d (fun i => Or.inr (bTop i)) peak
-      obtain ⟨xp,_,high⟩ := clock_degree_live d₀ hj
+      obtain ⟨xp,_,high⟩ := rational_clock_growth_live d₀ hj
       have ub := cap (f' j) xp
       change d<(z (f' j)).intDegree at high
       omega
   rcases full with ⟨col,comm⟩ | ⟨col,comm⟩
   · obtain ⟨j,hj⟩ := physicalPrefix_full_block_clock_growth M tri clk W ab a₀ Lb detectAB supportB bR
       col comm head 0 le_rfl base peak
-    have jx := clock_degree_live (by decide : (0:ℤ)≤0+1) hj
+    have jx := rational_clock_growth_live (by decide : (0:ℤ)≤0+1) hj
     exact advance 2 (by decide) (fun no => (by decide : (2:ℤ)≠1) no |>.elim)
       ⟨f j,jx.2.1,by have e := jx.2.2; change _<(bR (f j)).intDegree at e; omega⟩
   · obtain ⟨j,_,hj⟩ := physicalPrefix_supported_block_clock_growth M tri clk W ab a₀ Lb detectAB supportB bR
       head 0 (fun i => Or.inr (base i)) peak
-    have jx := clock_degree_live (by decide : (0:ℤ)≤0) hj
+    have jx := rational_clock_growth_live (by decide : (0:ℤ)≤0) hj
     exact advance 1 le_rfl (fun _ => ⟨col,comm⟩) ⟨f j,jx.2.1,by have e := jx.2.2; change _<(bR (f j)).intDegree at e; omega⟩
 
 end RKResearch.Certified.Graded.Chronological

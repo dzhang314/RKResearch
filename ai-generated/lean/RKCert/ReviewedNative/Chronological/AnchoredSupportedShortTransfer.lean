@@ -6,6 +6,7 @@ public import RKCert.ReviewedNative.Chronological.AnchoredTerminalClockCap
 public import RKCert.ReviewedNative.Chronological.AnchoredPrefixDetection
 public import RKCert.ReviewedNative.Chronological.AnchoredPrefixTransferGauge
 public import RKCert.ReviewedNative.Chronological.AnchoredPrefixTransferRank
+import RKCert.ReviewedNative.Chronological.AnchoredSupportedMixedGrowth
 import RKCert.ReviewedNative.Chronological.RationalBlockGrowth
 import Lean.Elab.Tactic.Omega
 
@@ -179,6 +180,64 @@ theorem physicalPrefix_supported_head_degree_le_one
     rw [RatFunc.smul_eq_C_mul]
     exact rational_intDegree_mul_le_of_nonneg (by decide) (RatFunc.intDegree_C _).le deg
   change q<(clk j.val • z (f j)).intDegree at hj
+  omega
+
+/-- Both actual supported intervals spend a degree under the
+proper-clock quadratic cap. The first peak is read through the
+second head, and the second peak is a proper terminal coordinate
+of the same column. -/
+theorem physicalPrefix_supported_two_interval_peak_degrees
+    {n a b p c : ℕ} {κ : Type*} [Fintype κ] [DecidableEq κ]
+    (M : Matrix (Fin n) (Fin n) K) (tri : ∀ i j, i.val<j.val → M i j=0)
+    (clk : Fin n → K) (W : Submodule K (Fin n → K)) (ab : a≤b) (bp : b≤p) (pc : p≤c)
+    (a₀ : 0<a)
+    (detectAB : Disjoint (prefixErrors W b) (physicalPrefixRestriction ab).ker)
+    (detectBC : Disjoint (prefixErrors W c) (physicalPrefixRestriction (bp.trans pc)).ker)
+    (detectPC : Disjoint (prefixErrors W c) (physicalPrefixRestriction pc).ker)
+    (supportB : ∀ w∈(prefixPrimitive M W b).ker, w ∘ physicalPrefixInclusion ab=0)
+    (supportC : ∀ w∈(prefixPrimitive M W c).ker, w ∘ physicalPrefixInclusion pc=0)
+    (L : ((PhysicalPrefix n c → K) ⧸ prefixErrors W c) ≃ₗ[K] (κ → K))
+    (z : PhysicalPrefix n c → RatFunc K) :
+    let D := (L.toLinearMap.comp (prefixPrimitive M W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock clk W c)).toMatrix'
+    let ac := ab.trans (bp.trans pc)
+    let v := z ∘ physicalPrefixInclusion pc
+    z∈rationalPencilKernel T D 0 →
+    (∀ i : PhysicalPrefix n a, (z (physicalPrefixInclusion ac i)).intDegree≤0) →
+    (∃ i : PhysicalPrefix n a, z (physicalPrefixInclusion ac i)≠0 ∧
+      (z (physicalPrefixInclusion ac i)).intDegree=0) →
+    (∀ i, clk i.val≠0 → (z i).intDegree≤2) →
+    (∀ i, (v i).intDegree≤1) ∧ (∃ i, (v i).intDegree=1) ∧
+      ∃ j : PhysicalInterval n p c, clk j.val≠0 ∧
+        (z (physicalIntervalInclusion (a₀.trans_le (ab.trans bp)) j)).intDegree=2 := by
+  classical
+  intro D T ac v pen regular peak cap
+  let bc := bp.trans pc
+  let aB := a₀.trans_le ab
+  let p₀ := aB.trans_le bp
+  let zB := z ∘ physicalPrefixInclusion (n := n) bc
+  let I := PhysicalPrefix n b
+  let Lb := (Module.finBasis K ((I → K) ⧸ prefixErrors W b)).equivFun
+  obtain ⟨E,_,exactOn,_⟩ := exists_physicalPrefix_error_lift W bc detectBC
+  have penB := (physicalPrefix_rational_block_equation M tri clk W bc aB L Lb E exactOn z pen).1
+  have capHead := physicalPrefix_supported_head_degree_le_one M tri clk W pc p₀ detectPC supportC L z pen cap
+  obtain ⟨j,_,grow⟩ :=
+    physicalPrefix_supported_block_clock_growth M tri clk W ab a₀ Lb detectAB supportB zB
+      penB 0 (fun i => Or.inr (regular i)) peak
+  obtain ⟨_,live,degree⟩ := rational_clock_growth_live (by decide : (0:ℤ)≤0) grow
+  let i := physicalPrefixInclusion bp (physicalIntervalInclusion a₀ j)
+  have live₁ : v i≠0 := live
+  have peak₁ : (v i).intDegree=1 := by
+    change 0<(v i).intDegree at degree
+    have upper : (v i).intDegree≤1 := capHead i
+    omega
+  refine ⟨capHead,⟨i,peak₁⟩,?_⟩
+  obtain ⟨k,_,grow⟩ :=
+    physicalPrefix_supported_block_clock_growth M tri clk W pc p₀ L detectPC supportC z
+      pen 1 (fun i => Or.inr (capHead i)) ⟨i,live₁,peak₁⟩
+  obtain ⟨proper,_,degree⟩ := rational_clock_growth_live (by decide : (0:ℤ)≤1) grow
+  have upper := cap (physicalIntervalInclusion p₀ k) proper
+  refine ⟨k,proper,?_⟩
   omega
 
 /-- An actual normalized transfer over two supported intervals has

@@ -3,6 +3,7 @@ module
 public import RKCert.ReviewedNative.Chronological.AnchoredGuardedPolynomialProfile
 public import RKCert.ReviewedNative.Chronological.PolynomialClockParameter
 import RKCert.ReviewedNative.Chronological.RationalTransferReflection
+import RKCert.ReviewedNative.Chronological.RationalPrimitiveColumnProfile
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega
 
@@ -108,19 +109,6 @@ theorem ResidualBand.first_deficient_guarded_scalar_degree
     intro z
     rw [profile,z,zero_mul] at identity
     exact zero_ne_one identity
-  have h₀ : r m₀≠0 := by
-    intro z
-    rw [profile,z,map_zero,mul_zero] at identity
-    exact zero_ne_one identity
-  let q₀ := (r m₀).natDegree
-  have degMul (k : I) (k₀ : r k≠0) : (U k j).intDegree=s.intDegree+(r k).natDegree := by
-    rw [profile,RatFunc.intDegree_mul s₀ (RatFunc.algebraMap_ne_zero k₀)]
-    exact congrArg (fun a : ℤ => s.intDegree+a) (intDeg (r k))
-  have degS : s.intDegree=-(q₀:ℤ) := by
-    have eq := degMul m₀ h₀
-    rw [identity,RatFunc.intDegree_one] at eq
-    change 0=s.intDegree+(q₀:ℤ) at eq
-    omega
   have lg : 2≤g := by omega
   have detect := P.first_deficient_terminal_errors_visible tri origin top lg near short
   obtain ⟨sh,pr,cap⟩ := physicalPrefix_errors_and_proper_clock_cap P.primitiveMatrix tri P.x P.W hc
@@ -146,32 +134,19 @@ theorem ResidualBand.first_deficient_guarded_scalar_degree
       rw [Pi.single_eq_of_ne eq,Pi.single_eq_of_ne eq,map_zero]
   rw [ad,Matrix.mulVecLin_apply,Matrix.mulVec_single_one] at dm
   change (U m j).intDegree=2 at dm
-  have m₀nz : r m≠0 := by
-    intro z
-    rw [profile,z,map_zero,mul_zero,RatFunc.intDegree_zero] at dm
-    omega
   let q := (r m).natDegree
-  have qEQ : q=q₀+2 := by
-    have eq := degMul m m₀nz
-    rw [degS,dm] at eq
-    change (2:ℤ)=-(q₀:ℤ)+(q:ℤ) at eq
+  have capAll (k : I) : (U k j).intDegree≤2 := by
+    by_cases xp : x k=0
+    · exact ((mem_regularRationalRows _).mp (rational_zeroClock_rows_regular x U M regM unit0 sh k xp) j).trans (by decide)
+    · exact cap k xp j
+  obtain ⟨_,q2,every,head'⟩ := rational_polynomial_profile_degree_gap r (fun k => U k j) s s₀
+    profile m₀ m 2 (by decide) identity dm capAll
+  have m₀nz : r m≠0 := by
+    intro zero
+    rw [zero,natDegree_zero] at q2
     omega
-  have q2 : 2≤q := by omega
-  have every (k : I) : (r k).natDegree≤q := by
-    by_cases z : r k=0
-    · simp [z]
-    have capAll : (U k j).intDegree≤2 := by
-      by_cases xp : x k=0
-      · exact ((mem_regularRationalRows _).mp (rational_zeroClock_rows_regular x U M regM unit0 sh k xp) j).trans (by decide)
-      · exact cap k xp j
-    rw [degMul k z,degS] at capAll
-    omega
-  have head (k : I) (kh : k.val.val < h) : (r k).natDegree+2≤q := by
-    by_cases z : r k=0
-    · simpa only [z,natDegree_zero,zero_add] using q2
-    have capHead : (U k j).intDegree≤0 := regU (⟨k.val,k.property.1,kh⟩ : J) j
-    rw [degMul k z,degS] at capHead
-    omega
+  have head (k : I) (kh : k.val.val < h) : (r k).natDegree+2≤q :=
+    head' k (regU (⟨k.val,k.property.1,kh⟩ : J) j)
   let error (k : I) : K[X] := C (x k)*(X*r k)+C (x k*ε)*r k-C μ*(X*taylor 1 (r k))
   let err := ρ ∘ error
   let a := (algebraMap K[X] (RatFunc K)) (X+C ε)

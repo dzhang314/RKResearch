@@ -107,3 +107,82 @@ and the same identities on all later rows, where \(U\) is zero. Hence
 Factor \(a_i-x\) in each column; the resulting polynomials in \(a_i\) are monic in degrees \(0,\ldots,j\). Vandermonde gives every \(q_i=0\), hence \(U_x=TA_x=0\). The old repeat guard propagates again until the next new clock.
 
 For \(j=1\) the required \(L_6=hP_4+\mathbb R\sigma\) follows from \(\dim L_6=6\) and the independent genuine marked rows. Thus six labels would give \(U=0\) everywhere. For \(j=2\) the given \(L_7\) shape similarly excludes seven labels. Both contradict the same positive genuine scalar sum of \(VA\) as in the older proof. We do not claim any additional cost survives an arbitrary copy-fold, or that the higher row-shape hypotheses are automatic.
+
+
+## Six active second-adjoint labels cannot support the seven-living late phase
+
+**Result.** In the true \(E_7\)-rank-sixteen, aligned late-localized case
+\[
+  L_4=hP_2(C),\quad W=L_5=hP_3(C)\oplus\mathbb R\sigma,\quad
+  F_5=U+\mathbb R w\text{ wholly raw},\quad CU\subset U,\ \dim U=4,
+\]
+there is no real width-19 order-12 tableau with \(f_6=7\), exactly six \(h\)-active numerical labels, and exactly seven living physical stages including the literal origin. \(\sigma\) is the actual nonunit clock-local fifth surplus. This uses the physical terminal inlet and only **grade-six** forward comparison rules. It does not transfer grade-seven ranks, and it does not cover an eight-living or raw-origin inventory.
+
+### The terminal pure is one-clock modulo the four-core
+
+Use the phase refund and physical last-four result: rows 15/16 are the resonant pair at the pole and the latest \(\sigma\)-support is 15 or 16; in the seven-living literal-origin case 16–18 are the last three proper living sites \(x_3,x_4,x_5\), respectively. All living clocks are distinct Lobatto and \(F_6\) is wholly raw by the six ordinary moments and anchor. Write \(x_1,x_2\) for the earlier proper living. \(h_{x_2}\ne0\): otherwise \(e_{x_2}\in E_6\) since \(x_2\) is off the pole and \(W\) would vanish there. The paid reflected degree-four primitive would then use only its four later living sites \(x_3,x_4,x_5,19\). Their normalized reflected hull has nonzero integral at a place over five (five times its primitive reduces to the monic contribution). Thus \(x_2,\ldots,x_5\) are four distinct \(h\)-active proper overlaps.
+
+There are at least six nonzero \(h\)-head pools \(a\mapsto \gamma_a=\sum_{c_i=a}h_iw_i\) by the wholly raw localization argument and the five paid moments on \(w,Cw\). Hence **all** six \(h\)-labels have raw head support. At the pole, \(\sigma\) has an actual nonzero raw read: there is only one living site at that clock and \(\sigma\mathbf1=0\). On those raw pole coordinates the \(h,\sigma\) restrictions are independent, since proportionality would give \(\gamma_{\rm pole}=0\) by \(\sigma w=0\) and \(w\) vanishing on living sites. The direct sum of the separate raw \(W\)-neutral kernels therefore has dimension \(12-(5+2)=5\), all in \(F_6\) by anchored separation. It contains \(U\) and supplies a genuine clock-local pure \(\eta\notin U\) at one label \(z_0\). No clock-local \(u+(A+BC)w\) of \(V=F_5+CF_5\) can be outside \(U\), by testing its other effective \(h\)-head pools. Thus \(F_6=V+\mathbb R\eta\).
+
+Use the actual terminal model \(XD_5(X)\) (the terminal weight is \(1/42\) here) and its pure \(\tau=XD_5(c)-e_{19}\). On every raw at a proper living clock, \(\tau=0\). Off \(z_0\), its decomposition in \(U+(A+BC)w+\mathbb R\eta\) has \(h\)-pool \((A+Ba)\gamma_a\). In particular that affine multiplier vanishes on at least three of \(x_2,\ldots,x_5\). Hence \(A=B=0\) and \(\tau\in U+\mathbb R\eta\).
+
+Remove the actual latest \(\sigma\) read and the usual four-core pivots. All required primitive lifts stop at grade six: \(\sigma E_6=0\) suffices. The projected \(E_6\) has annihilator \(\bar hP_3\), with all six head labels active, so it contains no nonzero clock-local row. The first three post-origin reads are thus seeded distinct nonzero by Hermite onset and detect the three-dimensional projected \(F_6\). The original early calibration is unchanged (the pole is later). The projected terminal pure is either zero or is supported at one of these three labels, necessarily a **nonzero read of \(T\)** there. Here \(z\) is the original first clock,
+\[
+  T(X)=XD_5(zX),\quad H=JF,\quad
+  F=-24X^5+(30r+45)X^4-(60r+20)X^3+30rX^2,\quad
+  F'=-60X(2X-1)(X-1)(X-r).
+\]
+Every seeded nonzero comparison label other than the one support label, if any, has physical clock a proper root of \(D_5\) as long as it precedes the terminal.
+
+### Three tests of the first fourth read
+
+Write \(1,r,s,d\) for the first four post-origin comparison clocks; use \(a,b,c,d_0\) for their original physical clocks.
+
+1. **\(d=s\).** The same three-label Hermite functional as in the calibrated repeated-third proof annihilates \(H,T\):
+   \[
+      \lambda R=\sum_{Q(i)=0}\frac{R'(i)}{Q'(i)^2}
+               =\sum_{Q(i)=0}\frac{Q''(i)R(i)}{Q'(i)^3},\qquad
+      Q=X(X-1)(X-r)(X-s).
+   \]
+   Only grade six is used: the repeat must have nonzero within-pair tap or there is a local sixth-profile relation; the primitive of \(\epsilon F-\omega\) vanishes through the fourth, and the terminal is later. Clearing \(\lambda H=0\) gives the polynomial
+   \[
+      E(a,b,c)=\sum_{\rm cyc}\Phi(a)(b-c)^2=0,\quad
+      \Phi(t)=-24t^3+(30b+45a)t^2-(60ab+20a^2)t+30a^2b.
+   \]
+   Only the evaluation arguments/differences cycle. If the terminal pure projects to zero, all three are proper roots, and this equation fails by the replay. Otherwise \(\lambda T=0\) forces \(Q''\) to vanish at the unique supported label. In physical clocks this is \(3u^2-2(v+w)u+vw=0\), where \(u\) is that label and \(v,w\) are the other two proper roots. The replay rules out this quadratic together with \(E=0\), for any choice of the unknown slot.
+
+2. **\(d\ne s,\ s\ne1/2\).** The grade-six gate gives zero first interchange and a seeded distinct fourth read. Its secant is
+   \[
+       b(6b^2-15ab+10a^2)(c-a)(d_0-a)
+                              +a^3(c-b)(d_0-b)=0 .
+   \]
+   If the terminal pure projects to zero, this fails on four proper roots. Otherwise the four-label functional \(\lambda\) annihilating values of \(R\in X^2P_4,\ R'(1)=R'(r)=0\) has nonzero coefficients at both \(s,d\): the test \(X^2(X-1)^2(X-r)^2\) forces them to vanish together, and independent values at \(1,r\) forbid that. Therefore the supporting label must be \(a\) or \(b\), since the nonzero \(T\)-read is annihilated. Call it \(u\); let \(v\) be the other first-two physical clock. The vanishing coefficient at \(u\) means the three remaining seed-divided reads of the Hermite family fail to detect it. Its degree-six null polynomial must be proportional to \(X^2(X-v)^2(X-c)(X-d_0)\). Its derivative at \(u\) gives
+   \[
+       2/u+2/(u-v)+1/(u-c)+1/(u-d_0)=0 .
+   \]
+   Clear denominators (all are nonzero). This is a cubic with leading coefficient six in \(u\). Neither unknown slot admits a common root with the secant at the three fixed proper roots, by the replay.
+
+3. **\(d\ne s,\ s=1/2\).** The two-to-one clock test on proper pairs rules out the zero marker and the support label \(r\). Thus the support is \(1\) or \(s\). The first-three reads of \(\omega,C\omega,\tau\) are independent: for support \(s\) use \(F(1)F(r)\ne0\), and for support \(1\) also \(F(1/2)=(30r-7)/16\ne0\) by the \(15b-7c\) guard on proper roots. The gate lift \(v=\epsilon F-\omega\) vanishes through the fourth since \(F'(s)=0\). All sixth pure reads are therefore seeded through the fourth in this basis, forcing a distinct nonzero seeded \(d\). The corresponding \(H\)-pure reads as \(\epsilon H\) through it, since \(Bv\) vanishes there. Its identity in this basis forces \(H=(\alpha+\beta X)F\) at the other three (proper) nodes, since the marker vanishes there. The two direct modular tests (unknown \(a=2c\) or unknown \(c=a/2\)) rule out these three-row determinants.
+
+All proper roots reduce distinctly modulo 181 because the Jacobi polynomial has five simple roots there and its leader is a unit. The unknown in each gcd test is algebraic and integral at an extended place by the displayed unit-leading quadratic/cubic. The critical unknown is just twice or half a tested proper root. Thus no implicit reduction of a possibly infinite clock occurs. All tests are exact and leave the more-than-six-label and non-seven-living cases open.
+
+## Raw literal origin extension of the six-label Lobatto exclusion
+
+The preceding six-label phase exclusion also works with a **raw literal origin and seven living stages whose clocks include a separate numerical zero**. Keep late-localized actual \(E_7=16\), six active \(h\)-labels, rank-one wholly raw \(F_5\), and the exact 15/16 physical inlet. The seven distinct living clocks are again the Lobatto grid. We only need to supply the same local-terminal-pure conclusion; the grade-six comparison and the p=181 prefix replay are unchanged.
+
+First, physical 16 is living. If it were raw, 15 would be living by the inlet, and 17 would be living too: otherwise \(\beta Av\) is supported only at 18 and its first two marked ratios \(2a/3,a^2/2\) cannot be powers of a single reflected clock. Taking the degree-two hull of the 17/18 clocks as the test on \(\beta Av\) gives
+\[
+                    3a^2-4a(u+t)+6ut=0,\qquad a=y_{15},\ u=y_{17},\ t=y_{18}.
+\]
+At a place above five, \(a,u,t\) are all proper reflections (residue 3) except at most one numerical-zero reflection (residue 1). The three possibilities (none, \(a=1\), or one of \(u,t=1\) in residue) give nonzero residues \(4,3,2\). Thus 16 is living.
+
+If 17 is living, 16–18 already give three active living nonterminal labels. If 17 is raw, the degree-two test eliminating \(a,t\) gives \(a=2t\), which on this grid requires \(a=1\) (numerical-zero living at 16) and \(t=1/2\). The four living stages before 15 are proper; the last two of them are \(h\)-active. Indeed they are offpole. A zero \(h\)-read would give a literal axis in \(E_6\), and their reflected degree-four quadrature hull over the later living sites has either degree four (nonzero monic residue after multiplication by five), or degree three with reduced normalized hull \(X(X-1)(X-2)\) of integral \(1/4\). This is the exact extension including the reflected numerical-zero donor. Thus in either case there are at least three \(h\)-active nonterminal living labels (including numerical zero when it is one of these).
+
+Let \(\kappa XD_5(X)\) be the original degree-six scalar of \(e_{19}\). The pure \(\kappa XD_5(c)-e_{19}\) vanishes on every living nonterminal, including numerical zero. Its ordinary zero moment forces \(\kappa=1\), so the terminal pure is wholly raw and anchored (its literal origin read is zero independently of its zero weight). There are eleven anchored raw positions and all six \(h\)-labels have effective head pools.
+
+* If \(\sigma\) has an anchored raw read, its raw restriction is independent of \(h\) at the pole by \(\sigma w=0\) and the nonzero pole head pool. The anchored raw \(E_6\) kernel has rank \(11-5=6\), hence is \(V\). Decompose the terminal pure in \(U+wP_1(C)\). Its \(h\)-pool vanishes at the at least three effective living nonterminal labels (all raw reads at each are zero). The affine head multiplier is zero, so the projected marker vanishes.
+* If \(\sigma\) has no anchored raw read, its only possible support is the physical origin and the living numerical-zero stage. The anchored raw \(E_6\) kernel has rank \(11-4=7\), and its separate local neutral spaces sum to dimension \(11-6=5\). Hence \(F_6=V+\mathbb R\eta\) with a clock-local spill \(\eta\notin U\), just as before. At the at least three effective nonterminal living labels except possibly the spill label, the same zero-pool test gives at least two roots of the affine head multiplier. Thus the terminal pure is in \(U+\mathbb R\eta\).
+
+The same grade-six local marker contradiction from the preceding six-label proof applies. This does not cover a raw literal origin with seven living nodes on the non-Lobatto one-parameter pencil (no living numerical zero).
+
+Run `python3 -B erk12-seventh-phase-six-label-lobatto.py` to reproduce the exact split-place checks.

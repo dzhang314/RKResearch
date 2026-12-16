@@ -4085,9 +4085,78 @@ the weight identity, Sturm counts, and this place.
 
 The surviving proper uncharged \(m=12\) mixed repeat
 therefore has **raw 11 / living 12**, with living literal
-origin, living 17, and nonzero Legendre coefficient. This
-orientation remains open.
+origin, living 17, and nonzero Legendre coefficient.
 
+#### A true first-five test for the remaining orientation
+
+Keep the proper uncharged orientation just obtained: 11 raw,
+12 living, literal origin and 17 living, and nonzero Legendre
+coefficient. At most one of the fresh 13/14 checkpoints is
+raw, by the actual affine \(R_1\).
+
+Use the [actual repeat mass](#a-sixth-grade-mass-at-the-mixed-tap), its normalized \(r_0\) and \(P_5\) moments, and its paid \(F(a,r)=0\), \(r=f/a\). Let \(p(X)=P_5(1-X)\), \(q=p/X\), \(T_0=XD_5\), and \(J_0 b(X)=\int_0^X b(s)\,ds\). All five early retained positions \(5,7,8,9,10\) are distinct nonzero seed-one reads with \(U\) pointwise zero: the single Cauchy overlap is already spent on 11/12, and the proper uncharged pole has no earlier retained read. A raw early head is nonzero; a living early head is zero. Because \(r_0\) vanishes there and its head multiplier cannot vanish at five distinct nonzero roots of a nonzero scalar polynomial of degree at most five with literal origin also zero, the head reads there are proportional to \(p\). In particular \(q(e)\ne0\) if the fifth retained \(e\) is raw.
+
+The pure discrepancy of the genuine \(Ar_0\) lies in \(F_6=U+wP_1+\mathbb R\tau\); take its sign so its living reads are \(\zeta T_0\) away from terminal. The actual normalized local mass is zero at the pole. The coefficient of \(Ar_0\) in its true suffix decomposition is
+\(-3f^2(5a^2-6af+2f^2)/(10a^4(a-f)^2)\ne0\). Solving there,
+and using that \(r_0\) has model read \(P_5(a)\) at a living pole member, gives
+\[
+ (Ar_0)_a=\lambda(a)P_5(a),\qquad
+ \lambda(a)=\frac{a^2(a-f)}{6(5a^2-6af+2f^2)}.
+\]
+Thus \(\zeta=[J_0p(1-a)-\lambda(a)P_5(a)]/T_0(1-a)\), with nonzero denominator by properness and nonzero Legendre. This is an actual pole read, not an assertion that \(Ar_0\) is a scalar on all living sites. Write \(S=(J_0p-\zeta T_0)/X\).
+
+Let \(G_5,G_4\) be the monic hulls of the five early retained clocks and their first four. The true zero \(Ar_0\) reads through 11 imply \(G_5\) is proportional to \(S-\ell q\) for an affine \(\ell\). This polynomial is nonzero: otherwise on all proper living sites \(Ar_0\) would be an affine clock multiplier of \(P_5\); pairing \(bY^k\), \(k=2,3,4\), would violate the already checked nonzero mass determinant on the columns \(m_k,m_{k+1},m_{k+1}/(k+1)\). The literal-origin profiles vanish by the true anchor and strictness, and the marks kill terminal. Thus \(S-\ell q\) has exactly those five roots and degree five.
+
+Lift \(X G_4\) in true \(E_5\), subtracting the unique \(U\)-correction at pivots \(2,3,4,6\). It changes none of the retained reads and is zero through physical 9. Its actual advance is zero through 10 and has a genuine sixth pure discrepancy, including the \(AU\) correction. Applying the same decomposition on the five early reads gives
+\[
+ \mathcal L G_4\in\mathcal E=\operatorname{span}(q,Xq,D_5,J_0p/X),
+ \qquad \mathcal L b=J_0(Xb)/X.
+\]
+Indeed those reads give membership modulo \(G_5\), and \(G_5\in\mathcal E\). These statements use only true grades five and six; there is no seventh-grade profile transfer.
+
+If the fifth clock \(e\) is raw, \(q(e)\ne0\) and \((X-e)G_4=G_5\), so
+\[
+ \mathcal L\left(\frac{S(X)q(e)-S(e)q(X)}{X-e}\right)\in\mathcal E .
+\]
+In fact the divided numerator is
+\(q(e)[(S-\ell q)/(X-e)+\ell' q]\), so the affine term
+is allowed by \(\mathcal L(q)\in\mathcal E\).
+The \(e^4\) coefficient is in \(\mathcal E\), since it is a multiple of \(\mathcal L(q)\). Thus two quotient covectors give cubics. If an earlier proper living \(g\) exists, put \(G=1-g\). Its true fifth zero and zero sixth advance give \(q(G)=S(G)=0\). For a raw fifth \(e\), divide the last polynomial by the actual nonzero \(e-G\); it is divisible as a polynomial in \(e\) before reduction, and the two quotient tests are now of degree at most two. If the fifth read is itself this living \(G\), do **not** divide by \(e-G\) or by \(q(e)\). Instead
+\[
+ \mathcal L(S/(X-G))\in \mathcal E+\mathbb R\mathcal L(q/(X-G)).
+\]
+This follows by dividing \(S-\ell q\) in \(X\) and using \(\mathcal L(Xq/(X-G))=\mathcal L(q)+G\mathcal L(q/(X-G))\).
+
+#### The two checkpoint inventories feed the same test
+
+The six proper living labels are roots of the actual reflected pencil \(\Pi=L_6+\text{affine}\cdot D_5\). The four after removing \(a,f\) have the true quartic \(K(y)=D_5(a)D_5(f)\Pi(y)/(20(y-a)(y-f))\), computed by interpolation at \(a,f\). Its leader, \(K(0)\), and \(K(a)\) are nonzero by the six distinct proper roots. The same true fifth repeat density gives
+\[
+ \Delta=\rho_v\rho_{w_*}=\frac{(r-1)^2}{r(12r^2-29r+20)},\qquad \rho_y=1-a/y .
+\]
+The guards here are \(r\ne0,1\), the real definite quadratic, and the nonzero proper/literal active checkpoint clocks. A raw checkpoint is nonzero by the genuine \(R_1\)-root formula.
+
+**Both checkpoints living.** The four remaining proper roots are \(u,t,v,w_*\). Set \(\sum_{i=0}^4 k_i z^i=(1-z)^4 K(a/(1-z))\), with \(k_4=K(0)\ne0\). Pairing its four \(\rho\)-roots into two pairs gives the complementary pair-sum resolvent in \(x=k_4\Delta+k_0/\Delta\):
+\[
+ x^3-k_2x^2+(k_3k_1-4k_0k_4)x+
+ 4k_2k_0k_4-k_3^2k_0-k_1^2 k_4=0 .
+\]
+This is the cubic with roots \(k_4(\rho_i\rho_j+\rho_k\rho_l)\) for the three unordered partitions. Clearing the nonzero numerator and denominator of \(\Delta\) gives the pair polynomial of \((r,a)\)-bidegree \((30,36)\). Its formal \(r\)-resultant with \(F\) has degree 276. Its full-degree modular factor partitions are \((7,36,233)\) at 19 and \((17,259)\) at 29; the possible sums intersect only at 0 and 276, proving rational irreducibility. At 23 its leader is a unit and \(a=8\) is a simple root. The two \(r\)-polynomials retain their degrees and have gcd \(r-15\), so \(r\) is integral there and reduces to 15. Every one of the five early retained sites is raw. The actual trace-rule \(\zeta\) has unit denominator; coefficient-space pivots give two first-five cubics \(4e^3+11e^2-10e+5\) and \(-10e^3-11e^2+10e-4\), coprime at 23. Their leaders are units and their exact degrees are at most three, so an actual \(e\) would be integral and give an impossible common residue.
+
+**Exactly one raw checkpoint.** The other three late proper roots are \(u,t,w_*\), with \(w_*\) the living checkpoint, and the fourth quartic root \(g\) is a true earlier living site through 10. The raw active checkpoint is the zero of the true affine \(R_1\), hence \(\rho_{\rm raw}=-\rho_u\rho_t\). Thus \(\rho_g=-K(a)/(K(0)\Delta)\). Put \(n=(r-1)^2K(0)\), \(d=n+r(12r^2-29r+20)K(a)\). The actual \(g=an/d\) is finite with \(nd\ne0\): \(n\ne0\) by the true simple proper hull, and \(d/n=1-\rho_g=a/g\ne0\). The paid conditions \(K(g)=0\) and \(P_5(g)=0\) now become two polynomial numerators. For the latter use \(P_5/(a^3(1-y))\), dividing only a nonzero true factor since \(g\) is proper. Neither polynomial requires comparing any \(\sigma\)-projected grade-seven profile.
+
+Their formal resultants with \(F\) have exact degrees 392 and 364. Their primitive integer gcd has degree 256 and is irreducible by its full-degree irreducible reduction at 31. At 53 this factor has unit leader and simple root \(a=3\); all three \(r\)-polynomials preserve their degrees and their common gcd is \(r-14\). The actual \(r\) therefore reduces to 14, and \(d\) is a unit giving \(g=38\). The same early test has integral trace data and a unit pivot minor. If \(e\) is the actual raw fifth read, the divided quotient quadratics are \(-16e^2-25e+7\), \(10e^2-25e-14\), coprime modulo 53 with both leaders units. If \(e\) is the earlier living \(G\), the alternative true coefficient-span determinant is 25 at the same place, impossible. Thus this inventory is also excluded.
+
+The same [targeted exact replay](erk12-thirteen-pool-lobatto-guards.py)
+uses the degree cap \(d_r(F)d_a(Q)+d_r(Q)d_a(F)\) for each
+formal resultant and exact integer interpolation with full
+specialized \(r\)-degrees at every sample. It checks exact
+gcd products and degree-preserving quotient coprimality.
+Thus there is no surviving proper uncharged \(m=12\) case
+in this actual phase. Together with the separate charged result,
+this excludes a proper pole at twelve pools in this phase.
+It leaves the numerical-zero pole
+outside the proof and does not change the unrestricted
+real ERK12 interval.
 
 ### A numerical-zero pole requires living 17
 

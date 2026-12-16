@@ -14692,6 +14692,148 @@ advances make this plateau permanent, contradicting
 full \(E_{11}^+\). This uses the existing §18.11
 guards only; no new replay is required.
 
+### 18.26a. The zero-adjoint receiver needs two varying strict labels
+
+Keep the six-proper live-origin width-twenty mask of §18,
+first proper weighted row at ten, and \(M\ne0\).
+A strict label is *varying* if its actual pre-ten cubic values
+differ, including a difference from zero. All old \(a\)-cubes
+cannot be zero, for either adjoint cofactor. If \(\kappa=0\),
+there must be two varying strict labels. After §18.11 excludes
+\(a^3\), the remaining strict inventories are \(a^2t^2\)
+with both labels varying or \(t^2u^2\) with both off-current
+labels varying. In the latter, §18.12 gives
+\(\delta=0,\ M(a)\ne0\), not in the former. Nothing here
+excludes \(M=0\) or changes the unrestricted bound.
+
+**No old \(a\)-cube.** Here \(M=\eta(X-a)\) with \(\eta\ne0\).
+Sections 18.11–18.12 exclude the sole-current and two-off-double
+inventories. In \(t^3\) or \(a^2t^2\), uniform \(t\) gives
+the forbidden §18.1 masked square. Otherwise apply §18.12's
+same fitted scalar seventh \(Jp\): fit \((C-t)d\) on \(0,S\),
+with zero at \(0,a,t\), and compensate by its true primitive.
+The fit matches every physical input through ten, and the
+old 30-role \(Jp(t)\) guard is nonzero. Together with
+\(d\mathcal P_4\) it gives six independent sevenths constant
+on the physical states \((c_i,d_i)\).
+
+If there are three \(t\)-levels, the rooted \(d^2\) supplies
+a seventh such direction: a quadratic vanishing at all three
+levels has zero constant coefficient, and \(Jp(t)\ne0\).
+Scalar cardinals with \(d,d^2\) already span all nine state
+functions in the sixth, so the causal sixth and seventh
+prefix spaces plateau. If there are two levels, the sixth
+already spans all eight state functions and there is room
+for at most one seventh outside them. Any non-state-constant
+sixth again causes a plateau. Otherwise take the nonzero row
+space \(W\) annihilating all eight state functions. For
+\(v\in W\), the actual \(\ell=vA\) kills \(E_5^+\), so its
+scalar pools are \(\rho/H'\). The identical §18.12 test
+\(\ell(C-t)d=0\) forces \(\rho=0\). Then \(\ell d=0\)
+separates the two \(t\)-level sums, so \(\ell\in W\).
+This works also when the redundant pair is at \(t\) or
+three equal states are at \(a\). Right \(A,C\) invariance
+and the zero seed pairing contradict full \(E_{11}^+\).
+
+**A strict contrast and a true sixth.** Assume now
+\(\kappa=0\); let \(\tau\) be the one varying clock, or
+choose \(\tau=a\) if none varies. On every old \(x\ne\tau\)
+the uniform cube is \(h_x=M(x)/[\omega_xP'(x)]\).
+If \(\tau\ne a\), the true \(\mathfrak w(C-\tau)d=0\)
+isolates \(-\delta^2(a-\tau)d_{\rm old,a}\) since the old
+\(a\)-cube is common and nonzero and the current is cubic-zero.
+Thus \(\delta=0\) before using the formula at \(a\).
+In the uniform case the same conclusion follows from
+\(\mathfrak w d=0\).
+
+Let \(q_j=(X-\tau)X^j\), \(j=0,1\), and let \(p_j\) be
+its cubic-mark fit on \(0,S\) using \(h_x\), zero at
+\(0,\tau\). Write \(F_j^*=[X^6]p_j\). These are the
+actual §18.8 or §18.9 coefficients as \(\tau=a\) or not.
+They cannot both vanish: that would give \(R=F_1^*=0\)
+in §18.8, or \(W_*=F_0^*=0\) in §18.9's silent cut,
+both guarded. The combination
+\[
+ p=F_1^*p_0-F_0^*p_1,\quad q=F_1^*q_0-F_0^*q_1,\quad
+ V=p(C)\mathbf1-q(C)d\in E_5^+
+\]
+vanishes strictly before ten. It matches current as well
+when \(\tau=a\); otherwise the zero actual diagonal makes
+\(AV\) vanish there despite a possible scalar mismatch.
+Thus \(AV=Jp(C)\mathbf1+f_6\) with \(f_6\in F_6^+\) is
+zero through ten, and \(Jp(a)=0\) also follows from the
+actual \(\beta\) rule on this fit.
+
+If there are at most two \(\tau\)-levels, the strict
+nine rows have at most eight states. If all sixths are
+state-constant strictly, take their strict state
+annihilator \(W\). For \(v\in W\), \(vA\) is still
+strictly supported, has scalar pools \(\rho/H'\), and
+the two paid \(q_j(C)d\) tests give \(\rho F_j^*=0\).
+The zero scalar pools and the \(d\)-test put \(vA\) back
+in \(W\), giving the same invariant contradiction.
+In particular an independent square supplies the whole
+state-constant sixth \(d\mathcal P_3+\mathbb R d^2\).
+In the uniform case independence is §18.4's nonsingular
+six-label square Gram, with all six cubes nonzero by its
+masked-square checks.
+
+**Removing the other sixth direction.** For \(\tau\ne a\),
+if \(AV=Jp+d r_3\) on the actual prefix with \(r_3(\tau)=0\)
+and \(r_3\) cubic, then \(r_3(a)=0\) by the active old
+\(a\). Provided \(Jp(\tau)=0\), §18.9's two cleared
+cofactors give \(U_0=U=W_*=0\), impossible. If a remaining
+\(M\)-value at \(y\) vanishes, the actual row equation gives
+\(Jp(y)=0\), and only its term survives after clearing;
+no cube at that root is divided.
+
+Three distinct strict levels can now occur only in \(t^3\).
+They give two unequal nonzero cubes and thus the actual
+\(d\mathcal P_3,d^2\) sixth basis. The quadratic identity
+for \(AV\) at three levels kills the square coefficient,
+\(Jp(t)\), and \(r_3(t)\); use the preceding cut.
+
+Otherwise the square is dependent, \(d^2=dQ_3(C)\), and
+the varying clock has just the levels \(0,h_\tau\ne0\).
+If \(F_5^+\subset d\mathcal P_3\) but is not \(d\mathcal P_2\),
+then \(F_6^+=d\mathcal P_4\) by advance on at least five
+active clocks, already state-constant. If a fifth \(z\)
+lies outside \(d\mathcal P_3\), it completes the sixth
+basis. Unless the sixth is state-constant, \(z\) distinguishes
+a strict equal-state pair. In \(AV=Jp+d r_3+\nu z\) that
+pair forces \(\nu=0\); the two \(\tau\)-levels then force
+\(Jp(\tau)=r_3(\tau)=0\). For \(\tau\ne a\) use the
+\(U_0,U\) cut. For \(\tau=a\), §18.8's cleared coefficient
+\(R\) vanishes. If all off-\(a\) cubes are active, dependence
+makes \(F_1^*=0\) by the cubic \(Q_3\); otherwise an actual
+old root \(y\) gives \(Jp(y)=0\), hence \(H_y=R=0\) by
+the same single-term rule. Both are guarded in §18.8.
+
+In the remaining \(F_5^+=d\mathcal P_2\) case, clock
+advance gives \(F_4^+=d\mathcal P_1\). The masked-square
+guard prevents \(M(\tau)=0\), since then the \(\tau\)
+square pool \(h_\tau M(\tau)/P'(\tau)\) is zero. The square
+test fixes \(h_\tau=-\sum_{x\ne\tau}\omega_x h_x^2/
+[M(\tau)/P'(\tau)]\). Either \(M\) has a root \(y\ne\tau\)
+and is proportional to \(X-y\), or the five active
+off-\(\tau\) cubes lie on \(Q_3\), giving the linear
+condition \(\sum_{x\ne\tau}(x-\tau)h_x/P'(x)=0\).
+These are the two fixed §18.9 dependent-square models,
+including \(\tau=a\). The first three distinct proper
+labels are active by the actual fifth-clean short hull.
+Any intervening repeat is also active and has the same
+cube as its mate by dependence. Thus the positive
+moments and actual \(Ad,\Delta X^3\) in the first-three
+test use the summed taps, including the current diagonal.
+The existing 4320/10800 \(F_0\) tests exclude both models.
+
+No new replay is required. The [same shared runner](dirk14-six-proper-current-repeat-replay.py)
+provides the old §18.12 gates via \(\texttt{--physical-ten-off-doubles}\),
+the §18.8 gates via \(\texttt{--physical-nine-late-commutator}\),
+and the §18.9 gates via \(\texttt{--physical-nine-closure}\).
+The equal-state and early distinct-label arguments use actual
+coordinates, not a folded tableau.
+
 ### 18.27. A silent old current cannot have two active off-current doubles
 
 **Scope.** Keep the width-twenty real ordinary DIRK14 six-proper, twelve-dead, live-literal-origin chart of §18. The first proper weighted row is \(a\) at physical ten; its only strict old \(a\)-copy is cubic-silent. The other two strict excesses are at distinct proper labels \(t,u\ne a\), and both true cubic blocks are active. Assume the actual cubic cofactor \(M\equiv0\). This exact inventory is impossible, for all \(\kappa\) and actual current diagonals \(\delta\). No single-active inventory, additional old \(a\)-copy, or unrestricted stage bound is claimed.

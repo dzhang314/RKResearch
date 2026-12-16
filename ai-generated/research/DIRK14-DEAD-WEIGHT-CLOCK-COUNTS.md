@@ -10290,8 +10290,9 @@ later sixth/seventh shapes and two silent receivers
 exclude it (§18.4). At physical nine the current clock needs an earlier
 copy and the actual adjoint defect has zero scalar pools (§18.5).
 The nonzero diagonal is impossible (§18.8), and the remaining
-zero-diagonal cases fail in §18.9. This does not resolve
-unrestricted width twenty.
+zero-diagonal cases fail in §18.9. If the first proper live row
+is physical ten, it needs an earlier copy of its clock (§18.10).
+This does not resolve unrestricted width twenty.
 
 ### 18.1. The actual current-clock repeat
 
@@ -11644,3 +11645,50 @@ row-ten test the leading product is 99612 and the four
 coprime groups are \([2400,2400,2400,7200]\) with
 last-constant products \([69481,69481,69481,73090]\).
 The monic proper-root split-place lift is as in §13.
+
+### 18.10. A physical-ten receiver also needs an earlier copy
+
+Keep the exact mask of §18. Suppose the first proper live row is
+physical ten, at \(a\), and \(a\) is unique **through that row**.
+It need not be unshared globally. In fact a dead copy of \(a\),
+required by the mask, would then occur later and cannot contribute
+to any of the following causal receiver tests.
+
+The actual \(\beta=e_{10}^{\mathsf T}A\) integrates degree-six scalar
+marks and kills genuine pures through grade six, since \(F_7^+\)
+is dead. All six proper cardinal weights \(\omega_x\) on \(0,S\)
+are nonzero. Thus the strict prefix is literal zero, the five
+proper labels \(\Lambda=S\setminus\{a\}\), and exactly three
+extra physical rows on those same labels, all with forward seed
+one. The actual current diagonal is \(\omega_a\); the adjoint
+row \(\mathfrak w=\beta A-\beta(aI-C)\) kills \(F_5^+\) and has
+scalar pools \(\kappa/H'(x)\), where \(H=X(X-a)P_\Lambda\)
+and \(\kappa=\omega_a^2H'(a)\ne0\) by the actual last column.
+Both literal and current pure reads vanish. The paid cubic
+moments give the five pools \(\Gamma/P_\Lambda'(x)\).
+
+If \(\Gamma\ne0\), temporarily use the first-seed normalization of
+§16.6. It carries both actual rows and genuine word flags, and
+leaves just three zero-seed raw extras. The weighted clock mask
+and the three-active grade-seven kernel of §16.1 then require
+at least three and exclude exactly three raw cubic-active labels,
+respectively. Only the actual pure-zero current and the strict
+prefix enter these tests; they use neither a global unshared
+clock nor the four-active check. Hence \(\Gamma=0\).
+
+Now use the **original** unit-seeded prefix. The first proper
+cube is nonzero and the first two proper stages are distinct by
+§16.5. A nonzero cubic at any one of the five labels requires a
+repeat there, since every singleton tap is nonzero and its pool
+is zero. There are thus one, two, or three active labels. The
+corresponding three-extra proofs of §§16.10, 16.9 and 16.7
+apply to this exact forward bank: the same five proper
+measurements, three actual extras, paid scalar/adjoint rows,
+genuine sixth rank bound five and pure-zero current. No new
+roles or arithmetic are needed; use the existing [Lobatto
+replay](dirk14-twelve-dead-four-label-lobatto-replay.py) and
+its unchanged [typed bank](dirk14-twelve-dead-leading-triple-replay.py).
+
+Therefore the first proper live row, **if it is physical ten**,
+repeats an earlier \(a\)-stage. This gives no restriction on its
+actual diagonal in that repeated-current case.

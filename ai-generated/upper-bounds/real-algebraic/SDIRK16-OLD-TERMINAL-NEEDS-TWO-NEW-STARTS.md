@@ -1249,7 +1249,7 @@ The [four other regular affine mixed roles](#no-old-second-a-or-b-with-a-regular
 use the separate shared side-second replay below. The linked
 two-non-old-start chronology with non-old terminal remains separate.
 
-Replay with `python3 -B sdirk16-affine-fresh-terminal-old-one-both-penultimates.py`
+Replay with `python3 -B sdirk16-affine-fresh-terminal-old-one-both-penultimates.py` (the compatibility entry point to the shared runner)
 beside the tracked sealed providers. This is a written exact-arithmetic
 result, not a Lean assertion or an unrestricted stage bound.
 
@@ -1496,6 +1496,11 @@ remaining linkage is separate. The unrestricted real strict
 SDIRK10 interval is unchanged.
 
 Replay with `python3 -B sdirk16-affine-fresh-terminal-side-second-all.py`.
+Use `--clock-one` for the two old-second-1 roles, or
+`--all-old-second` for all six roles. The two original invocations
+keep their sealed-head precisions and their output counts. Pin the
+[former old-second-1 source](https://github.com/dzhang314/RKResearch/blob/65faca3de06380034a0d9f038efda1fcec3c5574/ai-generated/upper-bounds/real-algebraic/sdirk16-affine-fresh-terminal-old-one-both-penultimates.py) and the
+[former side-second source](https://github.com/dzhang314/RKResearch/blob/65faca3de06380034a0d9f038efda1fcec3c5574/ai-generated/upper-bounds/real-algebraic/sdirk16-affine-fresh-terminal-side-second-all.py) for the historical exact checks.
 The exact written result is not a Lean assertion.
 
 The author replay hashes for the earlier standalone old-second-`b`,

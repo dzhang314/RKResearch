@@ -70,6 +70,64 @@ If \(\tau=u+Q(C)w\in V\), \(\deg Q\le d\), it is wholly raw. The living read giv
 \]
 The scalar has degree five and the head polynomial has degree at most \(d-1\). The original equality gives \((C-\alpha)z=0\), and its living read is \(F_0'(\alpha)\ne0\). Subtract a true \(U_\alpha\) element to leave its raw part a multiple of \(e_r\), even if the fibre has earlier raw sites. This nonzero column on literal 15/16 kills \(W\), in particular \(h\). Hence it is a multiple of \(v_0\), since \(h_{16}\ne0\). The original right \(W\)-pivot reads \(v_0\) nontrivially through 15, a contradiction.
 
+## Proper nonlocal terminal spill: five early raw heads require degree at least three
+
+Keep the [proper terminal-spill inlet](#a-proper-inlet-with-no-local-line-forces-a-sixth-terminal-spill), the true wholly raw length-two flag \(F_5=U+wP_1(C)\), \(\dim U=3\), and **no local \(L_6\) line at any clock**. Assume literal origin lives, there are nine physical living sites, and the first five nonorigin reads outside the \(U\)-axes are raw. Then the head polynomial \(P\) on the retained raw axes has degree at least three. No sixth raw read, clock symmetry or reverse quadratic is needed.
+
+**Recover the physical head polynomial.** The [relative fourth-rank argument](#the-length-two-three-core-is-detected-through-physical-9) giving \(F_4=U+\mathbb Rw\) only needs the true length-two flag, two distinct nonzero seeded clocks in its strict pivot quotient, and no duplicate padded rows. The living sites supply those clocks here, since a repeated preterminal living clock would give a local \(L_6\) contrast. For a clock piece \(u^x\in U\), the paid \(h\odot u^x\in L_6\) is local and hence zero. Thus \(h\odot U=0\) pointwise. At the proper mixed inlet, the one-dimensional raw quotient and the active raw read give \(h w^\alpha\ne0\). The six genuine moments \(h C^j w=0\), \(0\le j\le5\), at cost at most \(2+4+5=11\), give at least seven nonzero head pools. There are ten raw coordinates and three dimensions of \(U\); pointwise \(h\odot U=0\) permits at most seven active raw coordinates. Thus exactly seven survive, on seven distinct clocks, and \(U\) consists of the other three literal raw axes.
+
+On the seven retained clocks let \(G\) be their monic hull. The head pools are proportional to \(1/G'(x)\) by the six moments. The actual \(\sigma C^j w=0\), \(0\le j\le2\), imply that the ratios \(\sigma_i/h_i\) have a cubic interpolant: successively they remove degrees six, five and four of the degree-at-most-six interpolant by the leading-coefficient formula at the roots of \(G\). Subtract that cubic times \(h\) from \(\sigma\) to make it wholly raw-silent. Now \(L_6=W+WC=hP_4+\sigma P_1\) and the true \(h\odot w\in L_6\) give physical values \(w_i=P(c_i)\ne0\) on all seven retained raws, with \(\deg P\le4\). No projected order or scalar model for the terminal spill is used.
+
+**True primitive fits and scale.** Normalize the first raw clock \(c_*\ne0\) to 1, and divide the head by its nonzero first raw read. Use \(x= c/c_*\) as the numeric abscissa, now \(P(1)=1\). For a polynomial \(p(X)\) in the normalized variable the actual \(A\)-primitive scalar model is \(c_* (Jp)(X)\), \(Jp(X)=\int_0^X p\); dividing by \(c_*\) leaves the genuine pure flag unchanged. A clock-scale sign is immaterial. To earn the first three nonzero clocks before normalizing, use the first two distinct nonzero retained raw clocks \(x_1,x_2\) in \(J[X^{j+1}(X-x_1)(X-x_2)]\), \(j=0,1\), with the actual \(U\)-corrections. Strictness gives the seeded scalar reads through the third distinct nonzero raw clock, and the first two value rows have nonzero determinant \(x_1^3x_2^3(x_1-x_2)^3/120\) up to orientation. Thus the two genuine affine head coefficients are independent. A preceding raw zero would give both affine coefficients zero at 0 because its head is nonzero, impossible. Denote the first five normalized clocks by \(1,r,s,d,e\); put \(\Phi_k\) for the monic hull of the first \(k\).
+
+If \(P(0)=0\) and \(\deg P\le2\), use the actual fourth input \(P(C/c_*)\mathbf1-w+u\), \(u\in U\) to clear the literal quiet axes. It is zero before the first nonorigin living stage. Its true primitive defect lies in \(F_5\), so \(JP-P\ell\) vanishes at the five raw clocks for an affine \(\ell\). Degree at most three makes this an identity. The increased vanishing order at zero forces \(\ell\) to be a nonzero multiple of \(X\), then \(P\) to be a monomial. At the first living read \(z\ne0\), strictness and wholly raw \(F_5\) give \(JP(z)=0\), impossible. In what follows \(P(0)\ne0\).
+
+For \(q=\Phi_k\), \(k=3,4\), let \(p=q-q(0)P/P(0)\). The true fourth input \(p(C/c_*)\mathbf1+q(0)w/P(0)+u\) clears the literal origin and the first \(k\) raw heads, and the actual \(U\)-axes are cleared by \(u\in U\). Strict advance vanishes at the first \(k+1\) heads. Thus on these heads \(Jp/P\) is affine by the genuine \(F_5\)-defect. When \(\deg P\le2\) the leading term of \(Jp-P\ell\) gives exactly \(\Phi_{k+1}/(k+1)\).
+
+**Degree at most one.** The fifth fit gives \(4\Phi_4-(X-e)\Phi_4'=5(q(0)P/P(0)+(P\ell)')\). If \(\deg P\le1\), the right side has degree at most one. In \(Z=X-e\), \(\Phi_4=Z^4+bZ+c\) is strictly convex and cannot have four distinct real roots. At degree two this differentiation alone merely forces the centroid \(4e=1+r+s+d\); the quadratic correction can admit four distinct real roots.
+
+**Degree two.** At the first three raw heads take the derivatives of \(G_j=J[X^{j+1}(X-1)(X-r)]\), \(j=0,1\), clearing \(U\) by actual fourth corrections. Both true inputs vanish before the third read. Their genuine fifth residuals give affine fits of \(G_j/P\) at \(1,r,s\), including the third read. If \(H=2rs-3r-4s+5,\ K=5r^2-4rs-3r+2s\), the cross product of the two value rows \((G_j(1),G_j(r),G_j(s))\) is
+\[
+ \frac1{120}\bigl(-r^3s^2(r-s)^2 H,\ s^2(s-1)^2 K,\ -r^3(r-1)^3\bigr).
+\]
+It is proportional to \((1/(P(x)\Phi_3'(x)))_{x=1,r,s}\). Every entry is nonzero, so \(H,K\ne0\), and the quadratic is fixed by \(P(1)=1\) and
+\[
+ P(r)=-\frac{r^3(r-s)H}{(s-1)K},\qquad
+ P(s)=-\frac{s^2(r-s)H}{(r-1)^2}.
+\]
+No branch of a possibly vanishing early weight is divided out.
+
+Put \(m=rs\). The fourth \(q=\Phi_3\) test gives \(F+dL=0\) in \(\mathbb R[X]/P\), with
+\[
+  L=\operatorname{rem}_{P}\Phi_3,\qquad
+  F=\operatorname{rem}_{P}\left(4J\Phi_3-X\Phi_3+\frac{4m}{P(0)}JP\right).
+\]
+For the exact identity, write \(P=(A X^2+B X+C)/D\) with \(D=(r-1)^2(s-1)K\) and let \(F_i,L_i\) be the constant and linear coefficients. Then
+\[
+ F_0L_1-F_1L_0
+ =\frac{8r^4s^3(r-1)^4(s-1)^2(r-s)^2HK}{A^2C}
+       [s(r^2-4r+1)+r^2+r].
+\]
+Here \(A,C,D\ne0\) by true degree, the anchor case above, and the head guards. Thus \(\Delta=r^2-4r+1\ne0\) and \(s=-r(r+1)/\Delta\); if \(\Delta=0\), the same equation would give \(r=0,-1\), neither a root of \(\Delta\).
+
+With \(M=r^2-7r+1,\ N=r^2-r+1\), the leading coefficient of this substituted quadratic is \(-(r-1)^2MN/[(2r-1)\Delta^2]\), so \(M\ne0\). Distinct nonzero \(1,r,s\) give \(r\ne2,\tfrac12,-1\) from the displayed \(s\); \(N>0\) over the reals. Now
+\[
+ L_0=-\frac{3r^3(r-2)(r+1)(2r-1)\Delta}{(r-1)^2 M^2 N}\ne0,\qquad
+ d=-F_0/L_0=\frac{r(r+1)N}{(r-2)(2r-1)\Delta}.
+\]
+This uses one guarded rational pivot, with no exceptional Cramer chart left.
+
+The fifth \(q=\Phi_4\) test compared at degree four gives \(e=(1+r+s+d)/4\). Its adjusted input polynomial is \(X\Phi_3-d(\Phi_3+mP/P(0))\), so adding \(d\) times the fourth identity forces
+\[
+               60J[X\Phi_3]-12\Phi_5-15d\Phi_4
+\]
+to be divisible by \(P\). After the substitutions above, its constant remainder modulo \(P\) is exactly
+\[
+                  \frac{72r^4(r+1)^3}{(r-2)(2r-1)M^2}\ne0 ,
+\]
+a contradiction. The [shared exact replay](erk12-seventh-phase-six-label-lobatto.py) with `--proper-nonlocal-five-early-heads` checks the coefficient identities over \(\mathbb Q\) using SymPy. Higher head degrees and other early prefixes are not excluded.
+
+
 ## Two clock escapes: the terminal pure has a nonzero head if it belongs to the clock spread
 
 Return to the original four-core two-escape phase, **without** the five-label assumption. Suppose \(\tau\in U\). From \(Cw\notin F_5\) and \(CF_4\subset F_5\) we have \(F_4\subset U\); the genuine low invariant-intermediate gains give \(f_3=2,f_4=3\) as in the [original calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md). Here \(F_2\ne0\) since the second row would otherwise duplicate literal origin, a stall at grade three or four would make the preceding pure room invariant, and \(F_4=U\) would give an invariant room with only one next direction.

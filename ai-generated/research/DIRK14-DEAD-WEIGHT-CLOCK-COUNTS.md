@@ -2351,12 +2351,13 @@ of numerical dead labels, and \(e\) counts those shared with
 live labels other than the literal terminal's unit clock.
 The pooled restriction below applies at \(e=m\). The retap
 and tail obstruction apply at \(e=m=5\) with a dead literal
-origin. In that case the first live row is by stage eight,
-and by stage seven when the five reflected cubic pools
-vanish at the second live row (\(R=0\)).
-If \(R\ne0\), at least four dead rows follow the second live
-row; in particular \(i_a=8\) forces \(i_b=10\).
-No whole-mask or unrestricted stage-count exclusion follows.
+origin. This pinned mask is impossible (§§15.34–35):
+the first live row would have to be seven, and neither
+possible early repeat can occur there. When the five
+reflected cubic pools are nonzero, the chronology proof
+uses at least five dead rows after the second live, so
+\(i_b\le9\). Other twelve-dead masks and the unrestricted
+stage-count interval are not settled by this exclusion.
 
 ### 15.1. The actual pooled matrix
 
@@ -6430,10 +6431,10 @@ excluded here.
 with twelve dead output weights, pinned \(m=e=5\), dead literal
 origin and \(R\ne0\), there cannot be exactly three dead rows after
 the second live row \(i_b\). Combined with the weighted mask, at least
-four dead rows follow \(i_b\). In particular, in the still-open
-\(i_a=8,\ R\ne0\) case, \(i_b=10\), row 9 is the unique
-intermediate, and four are later. This neither excludes that
-four-late chart nor changes the unrestricted stage-count floor.
+four dead rows follow \(i_b\). At \(i_a=8,\ R\ne0\) this
+reduces to \(i_b=10\) with row 9 the unique intermediate.
+The present local proof only excludes three later dead rows;
+§15.34 resolves the four-late case.
 
 Use §15.27: the three later dead clocks would be distinct;
 every actual dead \(d^-\) read there is nonzero, and
@@ -6562,7 +6563,8 @@ here do not use the first-live physical index, a forward
 ordinary adjoint order. The added exact roles use the same
 split finite-free ordered-root lift and guarded divisions as
 the shared proof. This completes only the exactly-three-later
-nonzero-pool case; the four-late stage-eight case remains open.
+nonzero-pool case. The four-late stage-eight problem is handled
+separately in §15.34.
 
 ### 15.29. Local folding in the four-late nonzero-pool chart
 
@@ -7013,3 +7015,338 @@ Equation (24) for the two adjusted profiles gives
 \(N(w,v)=0\), again impossible. A zero or equal-pair
 forward cubic remains possible under this test; later
 repeat branches are not excluded in general.
+
+### 15.34. The grade-seven hull excludes four later nonzero-pool copies
+
+Keep the real width-twenty, twelve-dead, pinned \(m=e=5\)
+dead-origin mask. If \(R\ne0\), at least five dead rows
+follow the second live row, so \(i_b\le9\); the actual
+retap (21) then gives \(i_a\le7\). The conclusion for
+\(i_a\) holds for \(R=0\) as well by §§15.22–25. The
+argument concerns only this pinned mask and does not change
+the unrestricted DIRK14 stage interval.
+
+Use the actual reverse notation \(N=A^\mathsf T,\ Y=I-C,\ g=b\),
+\(d=d^-\), and \(K_j=\operatorname{span}(d,\ldots,Y^{j-3}d)\).
+The causal prefix **strictly before** the reflected receiver
+\(r=1-b\) has seeded labels \(0,S\), where \(S\) contains
+the unit and four proper Lobatto labels. Each label has
+one genuinely seeded site. All other sites in the prefix
+are dead at shared labels. Here an *active repeat* means
+a numerical label with a nonzero actual reverse cubic at
+some later dead site, not the forward \(AQ\)-activity
+convention of §15.3. There are at least three such labels:
+in the test of §15.27 a block with all dead cubics zero
+has \(d\) proportional to \(g\) and cannot correct the
+weighted moment. Write \(\omega_x\) for the actual scalar
+cardinal weights to \(r\) on \(0,r,S\) from §15.3. In the
+raw receiver row its seeded weighting, divided by the
+receiver seed, is exactly this scalar pool.
+
+Set \(P_S=\prod_{x\in S}(X-x)\), \(H=XP_S\),
+\(C_x=JH(x)\), \(Jp(x)=\int_0^x p\), and
+\(\Delta(p)=Np(Y)g-(Jp)(Y)g\). The true seventh pure
+\(\Phi=\Delta(H)\) reads \(-(JH)(Y)g\) throughout the
+prefix: \(H(Y)g\) is identically zero on its actual
+physical inputs including all diagonals. All \(C_x\ne0\)
+by the pinned length-five check of §13. The literal
+reflected origin is a zero read of each pure (see §13),
+and actual \(F_7^-\) localizes away from the unshared
+receiver \(r\), independently of cyclicity (§15.1).
+The [tight word borders](DIRK-EVEN-TIGHT-BORDERS.md)
+give \(f_6^-=5,\ f_7^-=7,\ M_6^-=F_6^-\) and full
+\(E_{11}^+\). The five nonzero cubic pools make \(K_7\)
+dimension five.
+
+**One-clock rank-four case.** If \(\dim M_5^-=4\), use
+the actual one-clock \(z\) at \(\tau\) from §15.27,
+with \(T_z=0\) and nonzero restriction to the prefix.
+Its advance \(Nz\in M_6^-=F_6^-\) is a true word pure
+even when \(z\notin F_5^-\). The pool identity separates
+\(z\) from \(K_7\). At an active repeat off \(\tau\), a
+combination of \(K_7,z\) with zero dead read has zero
+live read on that label; \(\Phi\) does not. Hence
+\(F_7^-=K_7+\mathbb Rz+\mathbb R\Phi\).
+
+Suppose there are exactly four later dead stages. If there
+are three active labels, let \(p\) be their cubic hull and
+\(v=p(Y)d\). Then \(v\) is zero at every later dead site,
+including any silent copy. If there are four active labels,
+they are distinct, and \(\tau\) has a unique dead copy
+\(s\) with \(z_s\ne0\): otherwise \(T_z=0\) and the
+nonzero live tap kill its whole prefix. Take \(p\) to
+mask the three active labels other than \(\tau\), and
+\(v=p(Y)d-[p(\tau)d_s/z_s]z\). This is again zero at all
+later dead sites. In both cases \(Nv\in F_7^-\).
+
+Let \(f\) have degree at most five and satisfy \(f(Y)g=v\)
+on the entire true prefix (interpolate the ratio of live
+read to seed, with \(f(0)=0\)). If \(a_0,a_1\) are the two
+unmasked labels, the actual pools of \(v\) are
+\(p(x)T_d(x)=g_{i_b}\omega_x f(x)\). The cubic cofactor
+after dividing by \(g_{i_b}\) is \(\Gamma/P_S'(x)\)
+with \(\Gamma\ne0\), by the four null moments. Thus
+\[
+ f(a_i)/\Gamma=1/[\omega_{a_i}(a_i-a_{1-i})]\quad(i=0,1),
+ \qquad f=0\ \hbox{at the other scalar nodes}.
+\]
+No individual repeated raw tap has been identified with
+its pool. The genuine \(Nv-\Delta(f)\in F_7^-\) reads
+\(Jf(Y)g\) on the prefix. Its dead reads force the
+\(K_7\) coefficient to vanish at both of any two masked
+active labels \(x,y\ne\tau\). The two live reads then give
+\[
+                           Jf(x)C_y-Jf(y)C_x=0.              \tag{26}
+\]
+The shared exact replay below excludes this cross-product
+for every two-unmasked role and every comparator pair
+among the other three labels. This excludes rank four
+including the hidden extra fifth, either duplicated or
+distinct, and whether or not one copy is silent.
+
+**Four distinct active labels.** This part does not assume
+cyclicity. Write \(U\subset S\) for the four active labels
+and \(\psi\) for the unpaired one. \(K_7\) is injective on
+the prefix, by the nonzero cubics on the four dead sites
+and the nonzero pool at the unpaired live. As above
+\(\Phi\) is independent of it on the prefix, so \(F_7^-\)
+has prefix rank at least six. Restrict \(F_6^-\) to the four
+later dead sites; \(K_6\) has rank four there. Take a
+nonzero \(\nu\) in its one-dimensional kernel. If \(\nu\)
+vanished on the whole prefix, \(Y\nu,N\nu\) would be in
+the same at-most-one-dimensional prefix kernel of \(F_7^-\),
+by causality. This common invariant line annihilates the
+forward seed (since \(\nu\) is pure), contradicting
+full \(E_{11}^+\). Thus \(\nu\) has a nonzero prefix.
+
+Interpolate \(f\) of degree at most five with \(f(Y)g=\nu\)
+through the prefix, \(f(0)=0\) at the pure origin.
+At the unshared receiver, \(\nu\) and \(N\nu\) vanish
+by the actual grade-seven localization, so its exact
+row gives \(\sum_{x\in S}\omega_x f(x)=0\), with
+zero current \(\nu\)-contribution. The \(F_7^-\) kernel
+on the four dead axes has dimension three. It contains
+\(\prod_{x\in U}(Y-x)d\), a nonzero column at the unpaired
+live and zero on all four paired live sites. Hence the
+kernel's projection to the four paired live sites has
+dimension at most two. Dividing each live read by its
+nonzero seed, this projection contains
+\[
+                             f,\ Xf,\ Jf,\ JH\quad\text{on }U
+\]
+from \(\nu,Y\nu,N\nu-\Delta(f),-\Phi\), respectively.
+
+If \(f|_U=0\), the balance also kills \(f(\psi)\), which
+is impossible. If \(f|_U\) is supported on just \(\rho\),
+the balance gives precisely the two-unmasked interpolant
+for \(\rho,\psi\) up to a nonzero factor. The two-dimensional
+projection forces \(Jf\) proportional to \(JH\) at the
+three zero reads of \(f|_U\), contradicting (26).
+Otherwise \(f,Xf\) are independent on \(U\). Thus
+\(C_x=q(x)f(x)\) there for \(q(X)=A_0+B_0X\), and \(Jf/f\)
+is affine. In particular every \(q(x),f(x)\) on \(U\) is
+nonzero. For the degree-five cardinal \(L_x\) on \(0,S\)
+put \(G_{yx}=J(L_x-(\omega_x/\omega_\psi)L_\psi)(y)\).
+The balance gives \(f=\sum_{x\in U}(C_x/q(x))
+(L_x-(\omega_x/\omega_\psi)L_\psi)\). The two leading
+divided differences for \(Jf/f\), with multipliers \(1,y\),
+give after clearing \(\prod_{x\in U}q(x)\) the quartics
+\[
+ {\cal F}_k(A_0,B_0)=
+ \sum_{x,y\in U}
+   \frac{y^k C_x G_{yx}}{P_U'(y) C_y}
+   (A_0+B_0y)\prod_{t\in U\setminus\{x\}}(A_0+B_0t)=0,
+ \quad k=0,1,\quad P_U=\prod_{x\in U}(X-x).
+\]
+The four shifts of each form in degree seven make an
+eight-by-eight determinant. A common projective root kills
+all rows by its nonzero monomial vector, including at
+\(A_0=0\) or \(B_0=0\).
+
+**Shared exact guard and chronology.** The
+[1237 replay](dirk14-twelve-dead-four-label-lobatto-replay.py)
+uses the already split proper roots of §13 and the 30
+ordered roles \(1-a,r\). For (26) there are \([540,360]\)
+comparisons in the two-unmasked proper/proper and
+proper/unit cases, with products \([797,528]\) and
+weight guard products \([1103,1098]\). For the eight-by-eight
+matrix the proper/unit unpaired counts are \([120,30]\)
+and products \([362,7]\). All required cardinal differences,
+\(JH\) values and weights are units in the split components;
+the integrals use denominators at most seven. The monic
+ordered-root algebra of §13 lifts each nonzero determinant
+or cross-product to every actual real role. No sampling,
+numeric clock ordering, or finite-root assumption is used.
+
+The ordinary nonzero-pool mask already requires four
+later dead stages by §§15.27–28. If there were exactly
+four, rank four is excluded above; rank three forces
+\(F_5^-=K_5\). A duplicate or silent copy then folds, with
+no first-live index assumption, to the three-distinct-active
+local crop of §§15.28–29. Precisely, at a doubled clock
+use \(d_s e_t-d_t e_s\) at its latest support, or at an
+isolated silent copy use \(e_s\); the scalar/cubic pools
+and the actual profiles through grade five are preserved.
+The weighted mask leaves the three retained distinct
+copies active. The four distinct active case was just
+excluded without cyclicity. Thus at least five dead rows
+follow the second live. The six later live rows and
+(21) now give the stated chronology.
+
+**The lower chronology.** All five shared labels must occur
+before the first live row by the actual missing-label hull
+of §15.2, so \(i_a\ge6\). If the omitted label is proper,
+the degree-five marked input
+\(X(X-a)\prod_{\xi\in\Lambda,\ \xi\ne\lambda}(X-\xi)\)
+(with \(\Lambda\) the four proper shared forward clocks)
+would vanish at every physical input through the current
+row; \(F_6^+\) is dead, so its actual integral to \(a\)
+would vanish. Five times that integral reduces at a place
+above 5 to its degree-four coefficient times \(a^5\),
+nonzero because the coefficient is minus a sum of four
+proper roots all reducing to 3. Literal zero is already
+present. If \(i_a=6\), the five predecessors are singleton
+shared labels and the current \(a\) is also a singleton.
+The first proper site is physical 2, with \(d^+_2=u^3/6\ne0\)
+by the exact second primitive and \(u=c_2\ne0\).
+Its scalar cardinal coefficient is nonzero by the
+proper-node guard of §15.31, so the first receiver's
+cubic cofactor is nonzero. Apply the same signed test of
+§15.31 with any proper \(\mu\) as an artificial mask
+\(L=X-\mu\); the paid \(\mathfrak w L(C)d^+=0\) has
+only singleton reads. Its Hankel determinant is nonzero
+by the same residue, excluding \(i_a=6\). Hence the only
+possible first-live physical row is **seven** in this
+pinned mask. This is not an existence assertion.
+
+### 15.35. The sole early repeat excludes the pinned twelve-dead family
+
+Keep exactly the pinned \(m=e=5\) dead-origin mask. By
+§15.34 the first live row is necessarily seven. Its six
+dead predecessors contain all five shared numerical
+labels by §15.2, so exactly one label repeats once,
+either a proper \(\mu\) or zero. The following argument
+excludes both and uses no later placement or \(R\) hypothesis.
+
+Write \(a\) for this first live clock and \(\Lambda\) for
+the four proper shared forward labels. Work in the true
+forward prefix through row seven with \(d=d^+\),
+\(e=AC^3\mathbf1-C^4\mathbf1/4\), output row \(\beta\),
+and the signed scalar row \(\mathfrak w\) of §15.31.
+All scalar seeds are one; \(F_6^+\) is dead, so the
+receiver integrates inputs through grade five. As in
+§§15.31,33 use \(P=\prod_{\lambda\in\Lambda}(X-\lambda)\),
+\(H=X(X-a)P\), the cardinal weights \(\omega_x\), and
+\(G(X)=5X^2-5aX+a^2\). The raw \(\mathfrak w\) clock
+pools are \(\kappa/H'(x)\). The current and proper weights
+are nonzero by the same degree-four numerator residue
+at 5; no weight at numerical zero is divided.
+
+Recall the exact receiver calculation of §15.33 in
+raw-pool form. For a fourth pure \(f\) with zero
+contributions from \(0,a\), suppose its actual proper
+\(\beta,\mathfrak w\) pools are represented by the same
+effective values \(f_x\), as \(\omega_x f_x\) and
+\(\kappa f_x/H'(x)\). Then \(f_x=\chi x(x-a)G(x)\).
+Indeed the two \(\beta\) moments make \(P'(x)\omega_xf_x\)
+affine, and the paid \(\mathfrak w f=0\) makes the
+interpolant of \(f_x/[x(x-a)]\) degree at most two.
+It is orthogonal to \(1,X\) for the sign-definite
+density \(t(t-a)\) by the weighted cardinal formula,
+so is proportional to \(G\). This needs actual pools,
+not equality of individual coefficients. The comparator
+\(N(x,y)\) of §15.33 never vanishes at distinct proper
+\(x,y\): its polynomial quotient by \(x-y\) reduces
+to \(a^5\ne0\) at the common proper residue above 5.
+
+**Proper repeat.** The \((X-\mu)\) Hankel test of §15.31
+works with two occurrences instead of three: the other
+three proper labels are singleton, and the mask removes
+all actual reads at \(\mu\). So the proper cubic pools
+vanish. The first nonzero proper site has cubic \(u^3/6\)
+by the actual second primitive and hence cannot be a
+singleton. Thus \(u=\mu\); all other \(d\)-reads on the
+prefix are zero. Both \(\beta d=\mathfrak w d=0\) are
+paid. Their row restrictions to the physical \(\mu\) pair
+annihilate the same nonzero two-vector and so are
+proportional, with ratio \(\kappa/[\omega_\mu H'(\mu)]\)
+by the scalar pools. Every fourth pure therefore meets
+the receiver calculation with \(f_\mu\) equal to its
+actual \(\beta\)-pool divided by \(\omega_\mu\) and the
+other values genuinely singleton.
+
+Let \(v,w\) be the second and third distinct proper
+labels. If the repeat precedes \(w\), the actual
+\(e-(\mu+v)d\) is constant at both \(\mu\) copies,
+with reads \(t^3(t-2t')/12\) at \(t=\mu,v\), where
+\(t'\) is the other label. This is the scalar marked hull
+\(X(X-\mu)(X-v)\) on the entire prefix of those rows.
+The receiver shape then gives \(N(\mu,v)=0\).
+Otherwise \(0,\mu,v,w\) are the true first four rows,
+\(d_v=d_w=0\), and their degree-two and degree-three
+cardinal row solves are exactly those of §15.33. The
+shape on \(e,Ad\) at the two singletons \(v,w\) gives
+\(a_{w\mu}e_v=a_{v\mu}e_w\), since the earlier
+\(d_\mu\ne0\). The actual row formulas give
+\(e_v w^3(2v-w)+e_w v^3(v-2w)=0\). By the shape
+for \(e\) and \(e_v\ne0\), this gives \(N(w,v)=0\).
+Both cases are impossible.
+
+**Repeated zero.** Its nonliteral \(d'_0\) cannot
+vanish: otherwise all proper labels are singleton,
+the first proper cubic \(u^3/6\) gives a nonzero
+proper cofactor, and the artificial proper mask of the
+exact-six cutoff works since the zero block adds no
+term to \(\mathfrak w(C-\mu)d\). Thus \(d'_0\ne0\);
+the repeat follows at least two distinct proper nodes,
+as \(Ac=0\) at zero would kill the only earlier nonzero
+clock tap if there were at most one.
+
+Apply the receiver calculation to \(Cd\in F_4^+\),
+which vanishes on both zero sites, to obtain
+\(d_x=\chi(x-a)G(x)\) for all four proper singletons,
+with \(\chi\ne0\) anchored by \(d_u=u^3/6\).
+For any \(f\in F_4^+\), subtract \((f'_0/d'_0)d\)
+and apply the calculation to the resulting clean
+zero block. Hence \(f_x/d_x\) is affine with intercept
+\(f'_0/d'_0\). Every \(d_x\ne0\) since \(G(x)\equiv a^2\)
+above 5 and all proper \(x\ne a\).
+
+Let \(u,v,w\) be the first three proper labels. If
+the zero copy precedes \(w\), exactly \(u,v\) precede
+it. The identity \(X^3=(u+v)X^2-uvX\) on its physical
+input labels \(0,u,v\) and \(Ac=0\) give
+\(e'_0/d'_0=u+v\). The actual first two \(e/d\) reads
+are \(3u/2\) and \(u+v+v^3(v-2u)/(12d_v)\).
+The affine intercept gives
+\[
+            (u-2v)/(2u)=v^2(v-2u)/(12d_v).
+\]
+Substitute \(d_v=(u^3/6)(v-a)G(v)/[(u-a)G(u)]\);
+this is \(N(u,v)=0\), impossible.
+
+Otherwise the true first four rows have the distinct
+input labels \(0,u,v,w\), with neither repeat yet
+available. The fixed \(d\)-shape and the first two
+actual \(e/d\) reads fix its affine model \(E\).
+Use the exact degree-two cardinals at \(v\), with
+\(d_v\) times their \(X^2\) coefficients, to read
+\(Ad(v)\). This and \(Ad(u)/d_u=u/2\) give the affine
+model \(Z=(Ad)/d\). The true row at \(w\) uses
+degree-three cardinal integrals plus \(d_w\) times
+their \(X^2\) coefficients and \(E(w)d_w\) times
+their \(X^3\) coefficients, including its actual
+diagonal. Its cubic input must read \(Z(w)d_w\).
+The shared [1237 replay](dirk14-twelve-dead-four-label-lobatto-replay.py)
+checks the residual divided by \(d_w\) in all 360
+distinct proper \(a,u,v,w\) roles (product 640).
+The nonzero shape factors \((x-a)G(x)\) for \(x=u,v,w\)
+give guard product 1012. All required node differences,
+actual cubic divisions, and integral denominators are
+guarded in the same split algebra of §13. Thus the
+required equality is impossible in every real role.
+
+No single early repeat survives. This excludes the real
+width-twenty twelve-dead mask with \(m=e=5\) and
+dead literal origin, not other twelve-dead distributions
+or the whole real DIRK14 width-twenty problem.

@@ -3680,3 +3680,170 @@ reverse: physical rows \(12,13,14\) are the copies
 and \(15,\ldots,20\) are live. This is a localization
 of the outstanding three-late chart, not its exclusion.
 The \(R=0\) branch remains separate.
+
+### 15.12. The nonzero-pool stage-nine equality is impossible
+
+In the pinned \(i_a=9,\ R\ne0\) case of §15.11, all
+five nonzero live reflected rows \(u,v,w,x,y\) precede
+the three dead copies. Only one of \(u,v,w,x\), say
+\(\rho\), is unpaired, as is \(y\). Normalize the actual
+six live prefix seeds (including zero) and put
+\(t=d_v,\ z=d_w,\ D=d_x\); the first live row gives
+\(d_u=u^3/6\). These cubics are nonzero, and with
+\(\lambda_\xi=\omega_\xi P_{\mathcal S}'(\xi)\) the
+unpaired cofactor gives \(d_y=(\lambda_\rho/\lambda_y)d_\rho\).
+We use the actual six-input row \(y\), not a new word grade.
+
+Keep \(S_w=(A_*d)_w-Z(w)z\) and the row \(x\) model of
+§15.9, with \(E,Z,K\) its affine, affine and quadratic
+ratios. Write \(R_0(D)=g_0+g_1D+g_2D^2\),
+\(R_1(D)=q_0-q_1D\). Also write \(J_5=D_5/d\) for the
+quadratic anchored at \(u,v,w\). Let \(\ell_i\) be the
+degree-four cardinal basis on the five earlier seeded
+clocks \(i\in\{0,u,v,w,x\}\). At the actual row \(y\) the
+earlier taps are \(B_i-a_{yy}\ell_i(y)\), where
+\[
+ B_i=J\ell_i(y)+d_y\big([X^2]\ell_i+[X^3]\ell_i E(y)
+                                      +[X^4]\ell_i J_5(y)\big).
+\]
+For \(m_i=(1,i)^T\) the two cubic-input equations say
+\[
+ a_{yy}\Big(d_y m_y-\sum_i\ell_i(y)d_i m_i\Big)
+       =d_y(Z(y),K(y))^T-\sum_i B_i d_i m_i .
+\]
+Let \(S_y(D)=\sum_j s_jD^j\) be the determinant of these
+two columns. For \(\rho\ne x\) both terms linear in \(D\)
+are parallel to \(m_x\), so \(n=\deg_D S_y\le1\);
+for \(\rho=x\) the bound is three. Pad to those fixed
+bounds. The actual prefix must satisfy the polynomial
+conditions
+\[
+ F=tS_w=0,\qquad
+ G=t^2z^2(g_0q_1^2+g_1q_0q_1+g_2q_0^2)=0,\qquad
+ H=t^iz^j\sum_{\ell=0}^n s_\ell q_0^\ell q_1^{n-\ell}=0 .
+\]
+The clears \((i,j)\) for \(\rho=u,v,w,x\) are respectively
+\((2,2),(1,2),(2,1),(3,3)\). These equations do not
+divide by \(q_1\): \(q_0=q_1D\) also implies them when
+both vanish.
+
+**Support.** Put \(\mathcal A=\langle1,t,z\rangle\),
+\(\mathcal B=\langle1,t^{-1},z^{-1}\rangle\), and
+\(\mathcal L=\mathcal A\mathcal B\), as in §15.9.
+In particular \(E,J_5,L\in\mathcal B\): the scalar row
+\(v\) is affine in \(t\), and the \(w\)-row taps have
+terms \(1,z,z/t\). Also \(Z,K\in\mathcal L\).
+Then \(g_0,q_0\in\mathcal A\), \(g_1,q_1\in\mathcal L\),
+and \(g_2\in\mathcal B\).
+Thus \(\deg_z G\le5,\ \deg G\le7\), and \(F=F_0+F_1z+F_2z^2\)
+with \(F_0=a t+b t^2,\ F_1=c+d t+e t^2,\ F_2=f+g t\).
+Here \(a,b,c,e,f,g\) are checked units.
+For \(\rho\ne x\), put \(M=d_y\in\mathcal A\), a single
+monomial times a scalar. The two y columns give
+\(s_0\in\mathcal A(\mathcal A+M\mathcal L)\) and
+\(s_1\in\mathcal A+M\mathcal L\).
+Thus the uncleared \(H\) lies in
+\(\mathcal A^2\mathcal L+M\mathcal A\mathcal L^2\),
+giving the tabulated clears and \(z\)-degree at most five.
+For \(\rho=x\) the four \(s_\ell\) lie in
+\(\mathcal A^2,\mathcal A\mathcal L,\mathcal L,\mathcal B\);
+the uncleared \(H\) lies in
+\(\mathcal A^2\mathcal L^3+\mathcal A^3\mathcal B\),
+giving \(z\)-degree at most eight. The checked reductions
+preserve the stated top \(z\)-degrees.
+
+**Exact boundary factors.** Put \(U=\operatorname{Res}_z(F,G)\)
+and \(V=\operatorname{Res}_z(F,H)\) in this paragraph.
+We need \(t^3F_2\mid U\) and \(\deg U\le16\).
+The common cancellation follows by subtracting the
+actual row-x models:
+\[
+ R_1-(m-x)R_0
+ =\sum_i(i-m)\alpha_i(D)d_i-(m-x)a(D)D
+                            -(K(x)-mZ(x))D.
+\]
+When the cubic at \(m\) dominates, its contribution
+cancels, bounding \(g_0q_1+g_1q_0\). The uncleared
+\(G\) is \(q_1(g_0q_1+g_1q_0)+g_2q_0^2\).
+
+At \(t=0\), the \(F\)-roots have a simple branch
+\(z\sim-at/c\), and one tending to \(-c/f\ne0\).
+On the small branch the \(v,w\) taps are bounded.
+The actual evaluations of \(A_*Y_*d-uA_*d\),
+divided by the cubics at \(u,v,w\), are bounded
+(the \(w\) read uses \(S_w=0\)); hence \(K(x)-uZ(x)\)
+is bounded. The x-tap constants are bounded and
+their \(D\)-slopes are \(O(1/t)\). The displayed
+difference gives \(q_0-(u-x)g_0=O(t)\) and
+\(-q_1-(u-x)g_1=O(1)\). As \(g_0,q_0=O(1)\) and
+\(g_1,q_1,g_2=O(1/t)\), the uncleared \(G\) is
+\(O(1/t)\). Its \(t^2z^2\) factor makes it
+\(O(t^3)\). The other branch and \(F_2^5\) have no
+pole at zero, proving \(t^3\mid U\).
+
+At \(t=\infty\), one simple \(F\)-branch has
+\(z\to-b/e\ne0\), with other root \(O(t)\).
+On the finite branch the \(w\) taps are bounded,
+and the \(v\) taps grow at most linearly in \(t\).
+The corresponding typed \(A_*Y_*d-vA_*d\) reads
+divided by the cubics are bounded, hence so is
+\(K(x)-vZ(x)\). The x-tap constants and slopes
+are bounded. Now \(q_0-(v-x)g_0\) and
+\(-q_1-(v-x)g_1\) are \(O(1)\), with
+\(g_0,g_1,q_0,q_1=O(t)\), \(g_2=O(1)\).
+The uncleared \(G\) is \(O(t^2)\). After clearing,
+the finite branch has degree bound four; the other
+has bound seven by total degree. Including \(F_2^5\)
+gives the resultant degree bound \(5+4+7=16\).
+
+At \(\tau=-f/g\ne0\), the coefficient \(F_2(t)/t\)
+is precisely the slope of the \(w\)-diagonal in
+\(z\), the only \(z^2\) term of \(S_w\).
+Thus at \(t=\tau\) that diagonal stays bounded
+as \(z\to\infty\). Other \(w\) taps are affine in
+\(z\), with fixed earlier cubics, so \(K(w)\) is
+bounded and \(K(x)-wZ(x)\) is bounded. The x-tap
+constants and slopes are bounded too. The same
+dominant-term cancellation gives uncleared \(G=O(z^2)\)
+and hence \(G=O(z^4)\). Both nominal top \(z\)
+degrees drop at \(\tau\), so the padded Sylvester
+determinant vanishes there. This proves \(F_2\mid U\).
+
+These are characteristic-zero calculations on every
+ordered-root component (the simple \(F\)-roots at
+zero and infinity give the indicated formal expansions).
+The localized finite free algebra injects into its
+characteristic-zero scalar extension; the exact
+vanishing coefficients and the divisibility by
+\(t^3\) and the linear \(F_2\) therefore hold in it.
+Here \(F_2(0)\) and its leading coefficient are
+units, so the exact division commutes with reduction.
+
+**Exact lift.** If \(t=\tau\), the checked \(F_1(\tau)\)
+is a unit fixing the finite \(z=-F_0/F_1\) there, at
+which \(G\) is nonzero. Otherwise an actual root
+must kill \(N=U/(t^3F_2)\) and \(V\).
+The shared replay checks degree 12 for \(N\) with
+unit leading coefficient, and the norm of \(V\) in
+its monic quotient. It computes \(z\)-resultants
+by exact quadratic pseudo-reduction and the rank-two
+norm, restoring the exact powers of the leading
+coefficient. The degree-12 norm is independent of
+any surviving top degree of \(V\).
+All tests are at 100279 in the same split algebra.
+There are 1440 roles per unpaired position \(\rho\)
+(30 ordered proper \(1-a,1-b\), three ordered proper
+matches, and two choices for the two unpaired clocks).
+The four role products for the \(N\) lead, quotient
+norm, finite pivot and finite residual are:
+\[
+\begin{array}{c|rrrr}
+u&32299&58818&85586&54690\\
+v&41731&94371&87843&86906\\
+w&78682&35692&31477&40260\\
+x&91677&9717&64133&65546
+\end{array}
+\]
+Thus a pinned \(i_a=9\) tableau in the fully five-shared
+dead-origin mask must have \(R=0\). Its exact three-late
+case remains open here, as do earlier first live rows.

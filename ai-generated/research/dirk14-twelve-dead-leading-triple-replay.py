@@ -276,6 +276,117 @@ def projected_first_copy(cubics,vertex):
     assert len(basis)==32 and k==35
     return rectangular_minor(E)
 
+def pad(v,n):
+    return list(v)+[Laurent()]*(n-len(v))
+
+def add(a,b):
+    n=max(len(a),len(b))
+    return [x+y for x,y in zip(pad(a,n),pad(b,n))]
+def neg(a):return [-x for x in a]
+def mul(a,b):
+    c=[Laurent() for _ in range(len(a)+len(b)-1)]
+    for i,aa in enumerate(a):
+        for j,bb in enumerate(b):
+            c[i+j]+=aa*bb
+    return c
+def smul(a,b):return [x*b for x in a]
+def psub(P,A,B,n):
+    # A=−constant and B=slope for D=A/B
+    s=Laurent()
+    aa=[Laurent(1)]; bb=[Laurent(1)]
+    for j in range(n):
+        aa.append(aa[-1]*A);bb.append(bb[-1]*B)
+    for j,p in enumerate(P):
+        s+=p*aa[j]*bb[n-j]
+    return s
+
+def trim(a):
+    i=len(a)
+    while i and not a[i-1]:
+        i-=1
+    return a[:i]
+
+def pmult(a,b):
+    c=[0]*(len(a)+len(b)-1)
+    for i,x in enumerate(a):
+        if x:
+            for j,y in enumerate(b):
+                c[i+j]=(c[i+j]+x*y)%p
+    return trim(c)
+
+def psubtr(a,b):
+    n=max(len(a),len(b))
+    a=a+[0]*(n-len(a))
+    for i,z in enumerate(b):
+        a[i]=(a[i]-z)%p
+    return trim(a)
+
+def ppow(a,j):
+    out=[1]
+    for _ in range(j):
+        out=pmult(out,a)
+    return out
+
+def pdiv(a,b):
+    assert b
+    a=list(a)
+    n=len(b)-1
+    q=[0]*max(0,len(a)-n)
+    inv=I(b[-1])
+    for i in range(len(a)-n-1,-1,-1):
+        f=a[n+i]*inv%p
+        q[i]=f
+        if f:
+            for j,c in enumerate(b):
+                a[i+j]=(a[i+j]-f*c)%p
+    return trim(q),trim(a)
+
+def resmod(f,g):
+    out=1
+    while len(g)>1:
+        m=len(f)-1
+        n=len(g)-1
+        _,r=pdiv(f,g)
+        if not r:
+            return 0
+        out=out*pow(g[-1],m-len(r)+1,p)%p
+        if (m*n)%2:
+            out=-out%p
+        f,g=g,r
+    return out*pow(g[0],len(f)-1,p)%p if g else 0
+
+def pz(f,i0,j0,m):
+    a=[[] for j in range(m+1)]
+    for (i,j),v in f.coef.items():
+        i+=i0
+        j+=j0
+        assert i>=0 and 0<=j<=m
+        if len(a[j])<=i:
+            a[j]+= [0]*(i+1-len(a[j]))
+        a[j][i]=v
+    assert a[-1]
+    return a
+
+def resultant_z_quadratic(F,G):
+    # Exact pseudo-reduction mod F needs m-1 powers of its z-leading
+    # coefficient. Take the rank-two norm and divide the same powers.
+    f0,f1,f2=F
+    m=len(G)-1
+    a=G[:]
+    for j in range(m,1,-1):
+        lead=a[j]
+        for i in range(j):
+            a[i]=pmult(a[i],f2)
+        a[j-2]=psubtr(a[j-2],pmult(lead,f0))
+        a[j-1]=psubtr(a[j-1],pmult(lead,f1))
+    r,s=a[:2]
+    norm=psubtr(psubtr(pmult(f2,pmult(r,r)),pmult(f1,pmult(r,s))),
+                [-x%p for x in pmult(f0,pmult(s,s))])
+    res,rem=pdiv(norm,ppow(f2,m-1))
+    assert not rem
+    return res
+
+
 def interp(values):
     m=len(values)
     cols=card(list(range(1,m+1)))
@@ -315,6 +426,8 @@ inactive_product=1
 first_copy_roles=set()
 first_copy_counts=[0]*5
 first_copy_products=[1]*5
+five_counts=[0]*4
+five_products=[[1]*4 for _ in range(4)]
 tv=Laurent(1,(1,0))
 zw=Laurent(1,(0,1))
 full_nodes=[0,1]+proper
@@ -485,6 +598,74 @@ for h,R in permutations(proper,2):
                 _,_,res=actual_prefix({0:0,u:du,v:dv,w:dw})
                 assert res,key
                 inactive_product=inactive_product*res%p
+
+        live_d={0:Laurent(),u:Laurent(pow(u,3,p)*I(6)),v:tv,w:zw}
+        live_rows,live_target,S_w=actual_prefix(live_d)
+        F=pz(tv*S_w,0,0,2)
+        f0,f1,f2=F
+        assert len(f0)==3 and not f0[0] and f0[1] and f0[2]
+        assert len(f1)==3 and f1[0] and f1[2]
+        assert len(f2)==2 and f2[0] and f2[1]
+        initial_ratios=[tuple(a*I(live_d[t]) for a in grade5(row,uvw[:len(row)],live_d,t))
+                        for t,row in zip((u,v,w),live_rows)]
+        for x,y in (tuple(following),tuple(reversed(following))):
+            zr,kr,dia0,dia1,a0,a1=fourth_model(live_d,live_rows,live_target,x)
+            typed=[(i-x)*live_d[i] for i in uvw]
+            q0=dot(a0,typed)
+            q1=kr-x*zr-dot(a1,typed)
+            g0=dot(a0,[live_d[i] for i in uvw])
+            g1=dot(a1,[live_d[i] for i in uvw])+dia0-zr
+            G=pz(psub([g0,g1,dia1],q0,q1,2),2,2,5)
+            U=resultant_z_quadratic(F,G)
+            N,rem=pdiv(U,[0,0,0]+f2)
+            assert not rem and len(N)==13 and N[0],(h,R,u,v,w,x)
+            Nu=[a*I(N[-1])%p for a in N]
+            t0=-f2[0]*I(f2[1])%p
+            pivot=at(f1,t0)
+            z0=-at(f0,t0)*I(pivot)%p
+            finite=at([at(j,t0) for j in G],z0)
+            assert finite,(h,R,u,v,w,x)
+
+            # The actual fifth live row has six physical inputs and no
+            # dead copy in its reverse prefix. Coefficients below are
+            # polynomials in D (the fourth live cubic).
+            X=uvw+[x]
+            polys=card(X)
+            dyE,dyZ=live_target(y,ratio=True)
+            Ly=[at(f,y) for f in phi]
+            dy5=dot(Ly,[a for a,b in initial_ratios])
+            dyK=dot(Ly,[b for a,b in initial_ratios])
+            D0=[Laurent(),Laurent(1)]
+            dl=[[live_d[t]] for t in uvw]+[D0]
+            for k,rho in enumerate((u,v,w,x)):
+                if any(t==1 for t in (u,v,w,x) if t!=rho):
+                    continue
+                ratio=omega[rho]*Hprime[rho]*I(omega[y]*Hprime[y])%p
+                dy=smul(D0,ratio) if rho==x else [ratio*live_d[rho]]
+                B=[add([Laurent(at(J(f),y))],smul(dy,f[2]+f[3]*dyE+f[4]*dy5))
+                   for f in polys]
+                Z0,Z1=[Laurent()],[Laurent()]
+                H0,H1=dy,smul(dy,y)
+                for t,f,b,di in zip(X,polys,B,dl):
+                    gd=mul(b,di)
+                    Z0=add(Z0,gd)
+                    Z1=add(Z1,smul(gd,t))
+                    gd=smul(di,at(f,y))
+                    H0=add(H0,neg(gd))
+                    H1=add(H1,neg(smul(gd,t)))
+                Yres=add(mul(H0,add(smul(dy,dyK),neg(Z1))),
+                         neg(mul(H1,add(smul(dy,dyZ),neg(Z0)))))
+                n=3 if rho==x else 1
+                assert all(not a.coef for a in Yres[n+1:])
+                Yres=pad(Yres[:n+1],n+1)
+                H=pz(psub(Yres,q0,q1,n),(2,1,2,3)[k],(2,2,1,3)[k],(5,5,5,8)[k])
+                V=resultant_z_quadratic(F,H)
+                _,Vr=pdiv(V,Nu)
+                value=resmod(Nu,Vr)
+                assert value,(h,R,u,v,w,x,y,rho)
+                five_counts[k]+=1
+                for j,val in enumerate((N[-1],value,pivot,finite)):
+                    five_products[k][j]=five_products[k][j]*val%p
 
         for x in following:
             seeded=uvw+[x]
@@ -711,3 +892,8 @@ assert len(inactive_roles)==840 and inactive_product==90187
 print("zero fourth live cubic:",len(inactive_roles),inactive_product)
 assert first_copy_counts==[720]*5 and first_copy_products==[33042,30452,34650,15876,17132]
 print("first copy before fifth, projected maps and Sylvester:",first_copy_counts,first_copy_products)
+assert five_counts==[1440]*4
+assert five_products==[[32299,58818,85586,54690],[41731,94371,87843,86906],
+                       [78682,35692,31477,40260],[91677,9717,64133,65546]]
+print("five-live resultant counts:",five_counts)
+print("leading, quotient norm, finite root pivot and residual:",five_products)

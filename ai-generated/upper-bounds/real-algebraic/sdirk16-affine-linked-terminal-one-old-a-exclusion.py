@@ -708,7 +708,7 @@ def check_formal_residue(role=DEFAULT_ROLE):
         for i in range(k):r=mul(r,v)
         return r
     aa=M(-2000)
-    _,tail_N,tail_k,tail_P,tail_C,_,_,ng,_,thd,kg,jg=SHAPES[role]
+    _,_,tail_k,tail_P,_,_,_,ng,_,thd,kg,jg=SHAPES[role]
     graph_cap=5*tail_k-2
     pairs=[rows(a,u,RT(clocks(a,one,role)[0]),include_BR=True,role=role)
            for a in (aa+i for i in range(graph_cap+7))]
@@ -786,32 +786,20 @@ def check_formal_residue(role=DEFAULT_ROLE):
     print('Generic graph, leading and restore divisors checked over',p,flush=True)
 
     assert all(len(gcd(theta,q))==1 for q in (H,h,gb))
-    def point_coeff(aa,fun,n_a,n_y):
-        return [peval(newton([fun(r)[j] if j<len(fun(r))else zero for r in pairs[:n_a+1]],M(-2000),one,u),aa)
-                for j in range(n_y+1)]
-    def at_f(f,y):
-        l=[f[-1]]
-        for x in f[-2::-1]:l=add(mul(l,[y,one]),[x])
-        return l
-    def centre(a):
-        D=a**3-7*a*a+10*a-2;S2=a*a-4*a+2;h=3*a-5
-        k1=4*D+2*h*(1+a);k2=-D-2*h;v=k2-3*D
-        c0=3*S2*D+3*S2*k1/2+S2*v+v
-        c1=S2*k2-v
-        return -c0/c1
+    # At an H pole the fourth minor has one noncentral residue root:
+    # n(y_*+Y) = Y²(n2+n3 Y), n2*n3 != 0.
+    # Its lifted n-root, not a root of the outer N, is the second centre.
+    coeffs=[poly(lambda row,j=j:row[2][3][j],tail_k)for j in range(4)]
     for t in map(M,(1,2,3)):
-        y=centre(t)
-        n=at_f(point_coeff(t,lambda r:r[2][3],tail_k,3),y)
-        N=at_f(point_coeff(t,lambda r:r[1],tail_N,9),y)
-        C1=point_coeff(t,lambda r:r[3][1],tail_C,2)
-        C2=point_coeff(t,lambda r:r[3][2],tail_C,1)
-        P1=point_coeff(t,lambda r:r[4][1],tail_P,5)
-        P2=point_coeff(t,lambda r:r[4][2],tail_P,4)
-        assert n[2] and n[3] and not any(n[:2])
-        x=-n[2]/n[3];L1=sub(mul(P2,C1),mul(C2,P1))
-        assert x and peval(L1,x+y) and peval(theta,t)
-        assert N[9] and N[5] and not any(N[:5])
-        print('H tail units',t,[N[9],N[5],n[2],n[3],peval(L1,x+y)])
+        c0,c1=old_polys(t,u)[-1]
+        y=-c0/sep(c1)
+        assert not (y-(4-t))
+        n=[peval(P,t)for P in coeffs]
+        _,n1,n2,n3=n
+        assert not peval(n,y) and not (n1+2*y*n2+3*y*y*n3)
+        n2+=3*y*n3
+        assert n2 and n3 and peval(theta,t)
+        print('H noncentral n-root units',t,[n2,n3])
     t=M(5)/3
     assert rows(t,u,RT(clocks(t,one,role)[0]),role=role)[2][2][2]
     print('h=0: common R/G minor degree two')

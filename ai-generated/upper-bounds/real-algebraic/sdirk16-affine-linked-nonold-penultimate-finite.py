@@ -859,7 +859,7 @@ def close_terminal_model_zero_third(u,linked_data,formal):
           counts,"old boxes,",lifts,"first-clock lifts, all 54 endpoint cuts >2^-34.")
 
 
-def terminal_one_third_b_algebra(formal):
+def nonold_third_b_algebra(formal,side):
     from sympy import QQ, GF, Matrix, Rational
     from sympy.polys.rings import ring
     A,a,*r=ring("a,r0,r1,r2,r3,r4",QQ)
@@ -895,41 +895,44 @@ def terminal_one_third_b_algebra(formal):
     mo=(3,5,7,11,19,29,43)
     mat=Matrix([[mo[i+j]for j in range(5)]for i in range(3)]+[
                [Rational(mo[i+j+1],j+1)for j in range(5)]for i in range(2)])
-    rc=mat.inv()*Matrix([1,1,1,1,1])
+    inv=mat.inv()
+    rr=(inv*Matrix([1,0,0,1,0]),inv*Matrix([0,1,0,0,1]),inv*Matrix([0,0,1,0,0])) if side else (inv*Matrix([1,1,1,1,1]),)
     prime=1000033
     K,y,t=ring("y,a",GF(prime))
     def resval(c):
         n,d=c.as_numer_denom()
         return int(n)*pow(int(d),-1,prime)
+    rc=[sum(K.domain(resval(v[i]))*t**j for j,v in enumerate(rr))for i in range(5)]
     def to_mod(f):
         out=K.zero
         for (j,),p0 in f.items():
             for (k,*es),c in p0.items():
-                u=K.domain(int(c.numerator)*pow(int(c.denominator),-1,prime))
+                u=K.from_dict({(j,k):K.domain(int(c.numerator)*pow(int(c.denominator),-1,prime))})
                 for v,w in zip(rc,es):
-                    if w:u*=K.domain(pow(resval(v),w,prime))
-                out+=K.from_dict({(j,k):u})
+                    if w:u*=v**w
+                out+=u
         return out
     Ab,Bb=map(to_mod,(A_b,B_b))
     norm=Ab.resultant(Bb);O=norm.ring;aa=O.gens[0]
     h0=(aa-1)**3*(aa-2)**2*(aa-3);gg=2*aa**3-14*aa*aa+23*aa-9
     rr=O.from_dict({(k,):v for (_,k),v in to_mod(G(Rb)).items()})
     k21=norm.exquo(h0**3*gg*rr**2)
-    assert norm.degree()==50 and k21.degree()==21 and int(k21.LC)==518826
+    assert (norm.degree(),k21.degree(),int(k21.LC))==((60,27,493266) if side else (50,21,518826))
     for z in (gg,rr,k21):
         assert z.gcd(z.diff(aa)).degree()==0
     factors=(h0,gg,rr,k21)
     assert all(f.gcd(g).degree()==0 for j,f in enumerate(factors)for g in factors[j+1:])
-    print("Terminal-one/third-b exact affine local identities and generic receipt norm factors checked.")
+    print("Non-old penultimate/third b: exact affine local identities and generic receipt norm factors checked.")
 
 
-def terminal_one_third_b_rows(a,u,frame):
+def nonold_third_b_rows(a,u,frame,side):
     one,zero,peval,sep,hull,add,mul,scale,sub,quo,M,mu,RT=(
       u[k]for k in ("one","zero","peval","sep","hull","add","mul","scale","sub","quo","M","mu","RT"))
     old=frame["old_polys"](a,u)
-    b,D,S2,e,H,Gb,h,_,xa,xb,_,Q,_,Kn,cs,Cn=old
-    QT=mul(xa,xb)
-    R=RT(one)
+    b,D,S2,e,H,Gb,h,x1,xa,xb,_,Q,_,Kn,cs,Cn=old
+    T=a if side else one
+    QT=mul(x1 if side else xa,xb)
+    R=RT(T)
     Br0,Ur0,Fs=frame["old_model"](a,u,R,old)
     Br=scale(Br0,one/sep(D*S2*(a-1)**2))
     Ur=scale(Ur0,3*one/sep((a-1)**2))
@@ -956,27 +959,30 @@ def terminal_one_third_b_rows(a,u,frame):
     W=fit(W,7)
     qs=[M([zero]*i+Q)for i in range(4)]
     O=u["omega_polynomial"](qs,lambda x,y:x*y,lambda x,y:x-y)
-    phi=quo(add(mul(Cn,O),scale(f,3*S2*peval(O,one))),[-one,one])
-    delta=lambda v:M(mul([-one,one],mu(v)))
+    # k_n(T),c_s have common factor D at T=1, D*S2 at T=a.
+    k_t,c_t=(-one,3*one) if side else (one,3*S2)
+    phi=quo(add(scale(mul(Cn,O),k_t),scale(f,c_t*peval(O,T))),[-T,one])
+    delta=lambda v:M(mul([-T,one],mu(v)))
     mm0,mm1,mm2=[delta([zero]*j+QT)for j in range(3)]
-    d1=mm1-mm0;Ds=[mm2-mm1,-d1]
-    A=fit(sub(scale(f,3*S2*delta(mul(QT,O))),mul(phi,[-mm1,mm0])),3)
-    Z=add(A,mul(Ds,phi))
-    ep0=sub(mul([one,one],A),mul(Ds,phi))
-    assert all(v.contains0()for v in sub(Z,sub(mul([2*one,one],A),ep0)))
+    d1=mm1-T*mm0;Ds=[mm2-T*mm1,-d1]
+    L=scale(f,c_t*delta(mul(QT,O)))
+    A=fit(sub(L,mul(phi,[-mm1,mm0])),3)
+    Z=fit(add(scale(L,T),mul(phi,[mm2,-mm1])),3)
+    assert all(v.contains0()for v in sub(Z,add(scale(A,T),mul(Ds,phi))))
+    ep0=sub(mul([2*one,one],A),Z)
     Jp=fit(sub(mul(j0,A),mul(j1,ep0)),7)
-    Ec=add(scale(Cn,D*mm0),scale(quo(sub(scale(f,-cs),scale(Cn,D)),[-one,one]),d1))
+    # D_* C_n K_{n,2}+E_n; this identity avoids the moving rho quotient.
+    Bstar=sub(scale(Cn,delta(mul(Kn,QT))),scale(QT,2*H*d1))
     hyaz=add(scale(A,Cn[0]),scale(Z,Cn[1]))
-    Wh=fit(add(scale(mul(mul(Ds,QT),A),2*H),mul(sub(Z,[zero]+A),
-                    add(scale(mul(Ds,Cn),Kn[2]),Ec))),5)
-    Dh=fit(sub(mul(Ds,sub(scale(sub(
-                  mul(Cn,add(mul([QT[1],one],A),Z)),scale(mul(QT,A),Cn[1])),2*H),
-                  scale(mul(Cn,hyaz),Kn[2]))),mul(hyaz,Ec)),4)
+    Wh=fit(add(scale(mul(mul(Ds,QT),A),2*H),mul(sub(Z,[zero]+A),Bstar)),5)
+    Dh=fit(sub(scale(mul(Ds,sub(
+                 mul(Cn,add(mul([QT[1],one],A),Z)),scale(mul(QT,A),Cn[1]))),2*H),
+                 mul(hyaz,Bstar)),4)
     PE=fit(sub(mul(Ai,scale(Dh,one/sep(D*S2))),scale(mul(Bi,Wh),3)),7)
     Px=fit(sub(mul(x0,A),mul(x1,ep0)),8)
     return W,PE,Jp,Px,Ai,Bi,H
 
-def terminal_one_third_b_res(f,g,u,pr,frame):
+def nonold_third_b_res(f,g,u,pr,frame):
     v=frame["resultant"](f,g,u)
     if v is not None:return v
     one,zero=u["one"],u["zero"]
@@ -984,48 +990,50 @@ def terminal_one_third_b_res(f,g,u,pr,frame):
     mat=[[zero]*j+P[::-1]+[zero]*(k-j-1)for P,k in ((f,m),(g,n))for j in range(k)]
     return pr["numeric_det"](mat)
 
-def close_terminal_one_third_b():
+def close_nonold_third_b(side):
     from time import monotonic
     formal=run_path(str(base/"sdirk16-affine-linked-terminal-one-third-replay.py"))
-    terminal_one_third_b_algebra(formal)
+    nonold_third_b_algebra(formal,side)
     frame=run_path(str(base/"sdirk16-affine-linked-terminal-one-old-a-exclusion.py"))
     u,_,Ball,pr=frame["setup"](4608)
     one,zero,peval,sep,margin=(u[k]for k in ("one","zero","peval","sep","margin"))
     t0=monotonic()
+    label="a" if side else "1"
+    deg,kg,rcap,caps,counts=((244,27,6,(32,32,30,25),(84,3,17)) if side
+                             else (215,21,4,(26,31,27,24),(81,3,11)))
     a0=-10*one+one/512;step=one/16
     def value(a):
-        W,PE,Jp,Px,Ai,Bi,H=terminal_one_third_b_rows(a,u,frame)
-        kn=terminal_one_third_b_res(Ai,Bi,u,pr,frame)/sep(H)**3
-        v=terminal_one_third_b_res(W,PE,u,pr,frame)/sep(H**18*kn**2)
+        W,PE,Jp,Px,Ai,Bi,H=nonold_third_b_rows(a,u,frame,side)
+        kn=nonold_third_b_res(Ai,Bi,u,pr,frame)/sep(H)**3
+        Gb=2*a**3-14*a*a+23*a-9
+        v=nonold_third_b_res(W,PE,u,pr,frame)/sep(H**18*Gb**4*kn**2)
         return v,kn
     out=[]
-    for j in range(228):
+    for j in range(deg+1):
         a=a0+j*step
         out.append(value(a))
         if not j%40:print("ordinary WE sample",j,monotonic()-t0,flush=True)
     F=frame["newton"]([v[0]for v in out],a0,step,u)
-    K=frame["newton"]([v[1]for v in out[:33]],a0,step,u)
+    K=frame["newton"]([v[1]for v in out[:kg+2*rcap+4]],a0,step,u)
     sep(F[-1]);sep(K[-1])
     for a in (91*one/128,899*one/512,8879*one/512,one/7):
         fv,kv=value(a)
         assert (peval(F,a)-fv).contains0() and (peval(K,a)-kv).contains0(),a
-    quo=u["quo"];mul=u["mul"];add=u["add"];scale=u["scale"]
+    quo=u["quo"]
     Gb=[-9*one,23*one,-14*one,2*one]
-    F=quo(quo(quo(quo(F,Gb),Gb),Gb),Gb)
-    R=u["RT"](one);rb=[R[-1]]
-    for c in R[-2::-1]:rb=add(mul(rb,[-one,2*one]),[c])
+    nk=[a0+j*step for j in range(rcap+1)]
+    rb=frame["newton"]([peval(u["RT"](a if side else one),2*a-one)for a in nk],a0,step,u)
     K0=quo(quo(quo(K,rb),rb),Gb)
-    assert len(F)==216 and len(K0)==22
+    assert len(F)==deg+1 and len(K0)==kg+1
     sep(F[-1]);sep(K0[-1])
     print("WE exact interpolation leads",len(F)-1,len(K0)-1,monotonic()-t0,flush=True)
     B=frame["exact_cover"](F,Ball,155)
     print("WE ordinary old cover",len(B),monotonic()-t0,flush=True)
     refresh=[B,u["cover"](Gb,111),u["cover"](K0,111)]
-    assert [len(p)for p in refresh]==[81,3,11]
+    assert tuple(map(len,refresh))==counts
     print("WE old boxes by mode",[len(p)for p in refresh],flush=True)
     d0=-4*one+one/512;dh=one/4
-    samples=[terminal_one_third_b_rows(d0+j*dh,u,frame)for j in range(32)]
-    caps=(26,31,27,24)
+    samples=[nonold_third_b_rows(d0+j*dh,u,frame,side)for j in range(max(caps)+1)]
     pad=(7,7,7,8)
     polys=[[frame["newton"]([v[k][j]for v in samples],d0,dh,u)
             for j in range(pad[k]+1)]for k in range(4)]
@@ -1053,7 +1061,7 @@ def close_terminal_one_third_b():
                 if mode==1:
                     y0=2*a-one
                 else:
-                    _,_,_,_,A1,B1,_=terminal_one_third_b_rows(a,u,frame)
+                    _,_,_,_,A1,B1,_=nonold_third_b_rows(a,u,frame,side)
                     if not margin(B1[-1]):
                         bad.append((a,mode,"Bi lead",None));continue
                     r=A1[:]
@@ -1069,15 +1077,15 @@ def close_terminal_one_third_b():
             if roots==[]:success[mode]+=1
             else:bad.append((a,mode,"first",roots))
     assert not bad,bad
-    assert success==[81,3,11]
-    print("Affine linked zero mask / non-old penultimate: terminal 1, actual third b excluded.",
+    assert tuple(success)==counts
+    print(f"Affine linked zero mask / non-old penultimate: terminal {label}, actual third b excluded.",
           success,"empty first-clock covers; no second-clock lifts.",flush=True)
 
 
 
 if __name__=="__main__":
-    if argv[1:]==["--terminal-one-third-b"]:
-        close_terminal_one_third_b()
+    if argv[1:] in (["--terminal-one-third-b"],["--terminal-a-third-b"]):
+        close_nonold_third_b(argv[1]=="--terminal-a-third-b")
         raise SystemExit
     small_fibres=argv[1:]==["--small-fibres"]
     assert small_fibres or argv[1:] in ([],["--old-terminal-fibres"])

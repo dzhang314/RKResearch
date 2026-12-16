@@ -2630,25 +2630,29 @@ homogeneous multiplier degrees. Hence the squared receipt norm
 \(\operatorname{Res}_y(a_b,b_b)^2\) divides the outer resultant
 before any specialization of moments.
 
-We use the following multiple-centre form of the local factor
-lemma. At one old prime \(t\), let the finite residue centres
-\(c_j\) be pairwise distinct. Suppose binary forms \(F,G\) of
-pads \(f,g\) belong locally to
-\((t^v,y-c_j)^{m_j}\), \((t^v,y-c_j)^{n_j}\), with
-\(f\ge\sum m_j\), \(g\ge\sum n_j\). Then their padded norm has
-old order at least \(v\sum m_j n_j\). To see this, split the
-binary forms over a valued algebraic closure into primitive
-linear factors with contents of valuations \(C,D\). Gauss
-content after \(y=c_j+t^vY\) gives
-\(C+\sum \rho_i\ge vm_j\) and \(D+\sum \sigma_k\ge vn_j\),
-where \(\rho,\sigma\) are the distances to that centre truncated
-at \(v\) in valuation units, zero outside its residue class.
-For factors in the same class their cross-root determinant has
-valuation at least \(\min(\rho_i,\sigma_k)\ge\rho_i\sigma_k/v\).
-Thus that class contributes at least
-\(v m_j n_j-n_j C-m_j D\). The classes are disjoint; restoring
-the content term \(gC+fD\) proves the claim. No leading pivot or
-simplicity of either padded polynomial is required.
+**Mixed-depth local resultant bound.** At a uniformizer \(t\),
+choose integral centres \(c_j\) with distinct finite residues.
+Let \(F,G\) have positive pads \(f,g\). At centre \(j\), suppose
+the forms belong to products of \((t^s,y-c_j)\) with depth
+lists \(S_j,T_j\), respectively (repetitions count). If
+\(\sum_j|S_j|\le f,\ \sum_j|T_j|\le g\), then
+\[
+ v_t\operatorname{Res}(F,G)\ \ge\ \sum_j\sum_{s\in S_j,\;r\in T_j}\min(s,r).
+\]
+Split the binary forms into primitive linear factors over a valued
+algebraic closure and write their content valuations as \(C,D\).
+Substitution at \(c_j\) with scale of valuation \(\ell\) gives
+\(C+\sum_i\min(\ell,\rho_i)\ge\sum_{s\in S_j}\min(\ell,s)\),
+where \(\rho_i=v_t(r_i-c_j)>0\) are root distances in that residue
+class; roots elsewhere, including infinity, contribute zero.
+Use the analogous bound for \(G\) with distances \(\sigma_k\).
+Within the class each cross-root determinant has valuation at
+least \(\min(\rho_i,\sigma_k)\). Sum the \(F\) bound at each
+\(\sigma_k\), then the \(G\) bound at each prescribed depth \(s\).
+The class contributes its stated sum less
+\((\#\{\sigma_k\})C+|S_j|D\). Distinct classes do not reuse roots,
+and the resultant content \(gC+fD\) pays both losses.
+Infinite distances use the limiting bound.
 
 At any factor \(t\) of \(H\), take \(v=\operatorname{ord}_tH\)
 and \(I=(t^v,C_n(y))\). The relevant old scalars \(c_s,q,e,h\)
@@ -2690,7 +2694,7 @@ At the separate finite centre of \(\widetilde U_R\) on \(H\),
 both receipt entries have order one, hence \(W,E\) have
 orders \((2,1)\). The nonzero slope and separation of this
 centre from \(C_n=0\) are exact generic polynomial tests.
-The multiple-centre rule now gives \(H^{18}\).
+The mixed-depth bound gives \(H^{18}\).
 The same rule on \((a_b-r_0b_b,b_b)\) pays
 \((2,1)\) and \((1,1)\) on the receipt norm itself, hence \(H^3\).
 
@@ -2745,9 +2749,94 @@ first clock. All other old scales separate throughout.
 The outward joint first-clock covers of the four paid
 polynomials are empty on every one of the \(81+3+11=95\)
 old boxes. There is no second-clock lift or old-clock
-proximity filter. The other five non-old-penultimate
-chronologies and the unrestricted real SDIRK10 width
-problem are not settled by this calculation.
+proximity filter. The side-terminal order below uses the same projection.
+
+### The literal side terminal \(a\)
+
+The same two-polynomial projection also excludes the regular
+linked zero-mask live order \(y,z,b,1,w,a\). The third is
+still literally \(b\); set \(T=a\), \(R=R_a\) and
+\(Q_T=(X-1)(X-b)\). There is no interchange of old labels.
+Keep the same receipt scale \(4H\), the same exact division by
+\(e\), and the same short and X row definitions.
+
+Use \(K_n(a)=-DS_2\), so the endpoint graph has common
+scale \(2Dc_s/(DS_2)\) instead of \(2c_s\) in the first
+terminal role. In this scale
+\[
+ \phi=\frac{-C_n(y)\Omega(y)+3f_n(y)\Omega(a)}{y-a},
+ \qquad
+ L=3 f_n(y)\Delta_a(Q_T\Omega),
+ \quad
+ \widehat A=L-\phi(y m_0-m_1),\quad
+ Z=aL+\phi(m_2-y m_1).
+\]
+The last expression is exactly \(a\widehat A+D_*\phi\).
+The numerator of \(\phi\) has old degree at most nine; the
+exact divisor \(y-a\) decreases that degree by one. Thus
+\(\phi\) has old cap eight, \(L\) cap nine, and both
+\(\widehat A,Z\) cap ten.
+
+For each terminal, the shared homogeneous endpoint expressions
+use just
+\[
+ B_* = D_* C_n(y) K_{n,2}+E_n
+     = C_n(y)\Delta_T(K_nQ_T)-2H\Delta_T(Q)Q_T(y),
+ \qquad E_n=c_s K_n(T)E_* .
+\]
+Indeed the exact quotient
+\((-c_sf_n-K_n(T)C_n)/(X-T)\) equals
+\(C_n (K_n-K_n(T))/(X-T)-2HQ_T\); insert the definitions
+of \(m_j,D_*\) to obtain \(B_*\).
+In particular \(\widehat W=2H D_*Q_T\widehat A+
+(Z-y\widehat A)B_*\), and \(\widehat D\) uses the
+same \(B_*\) in its final term
+\(-(C_{n,0}\widehat A+C_{n,1}Z)B_*\).
+This is the same endpoint pair as before, not a new
+constraint or an assumption about \(V_z\).
+
+In the side role both old divisions of \(D_n'\) already hold
+before graph substitution. At either old pole \(D=0\) or
+\(S_2=0\), \(C_n=q(X-x_0)\), \(qK_{n,2}=2H\), where
+\(x_0=b\) or \(1\), respectively. In both cases
+\(Q_T=(X-x_0)(X-u)\), \(K_n(T)=c_s=0\), and hence \(E_n=0\).
+The scaled endpoint bracket now reduces directly to
+\(Q_T[y,z]-(y-u)-(z-x_0)=0\).
+This proves the same \(D S_2\) quotient for \(E\).
+
+Here \(R_a\) is quadratic in \(a\), adding two to each receipt
+old cap and six to \(W\)'s old cap. The moments \(m_j\) have
+old cap two, \(\Delta_T(Q)\) and \(D_*\) cap three, \(Q_T\)
+cap one, so \(B_*\) has cap ten. The scaled endpoint caps are
+\(\widehat W:20,\widehat D:25\), yielding \(E:32\).
+The four old caps are \(32,32,30,25\); the y-pads remain
+\(7,7,7,8\).
+
+The same local \(H,G_b\) arguments apply. In the rewriting of
+\(\phi\) at \(H\), use
+\[
+ DS_2\phi=C_n(y)\!\left[
+      K_n(a)\Omega[y,a]-\Omega(a)K_n[y,a]\right]
+                   +2H Q_T(y)\Omega(a).
+\]
+The scale \(DS_2\) is a unit at \(H\) and \(G_b\).
+At \(G_b=0,y=b\), \(Q_T(b)=0\) and \(b-a\ne0\), as needed.
+The receipt norm now has degree \(60\), \(R_a(b)\) degree six,
+and the exact quotient after \(H^3G_bR_a(b)^2\) is \(K_{27}\).
+The same modular witness uses the literal quadratic family
+\(R_a\) and checks the generic factor coprimalities. The old
+divisor is \(H^{18}G_b^6R_a(b)^4K_{27}^2\), leaving
+\(7(32+32)-108-18-24-54=244\).
+
+Run the same companion with option `--terminal-a-third-b`.
+The 244-degree core has 84 boxes in 304 subdivisions; the
+two restores add \(3+17\) boxes. The same root divisions
+apply, and \(R_a(b)=0\) is excluded by the audited
+terminal-at-third guard. All 104 joint first-clock covers are
+empty, with no second-clock lift or clock-overlap filter.
+The two certified roles have actual third \(b\); the four
+roles whose actual third is \(1\) or \(a\) are not settled
+by these two covers.
 
 ## Finite affine linked zero-mask clocks with an old penultimate
 
@@ -3540,7 +3629,34 @@ Put \(\Delta=-2(3a-5)\Theta\), with \(\Theta=(H_0/D)B'_{R_1}(a+1)\). The first t
 \[
  \Delta W=C_0d^2+C_1dn+C_2n^2.
 \]
-Use the shared local factor lemma in the masked companion. At each \(H_0\)-pole \(t=a-a_0\), set \(h=v_t(H_0)\) and centre at \(-c_0/c_1\), where \(C_n=c_0+c_1X\). The affine-row identities give \(d,n\in(t^h,Y)^2\) there, \(d\) globally in \(t^h\) and \(C_i,P_i\) of orders respectively \(h,2h\) in that ideal. For the minors this follows by adding \(-c_s/C_{n,1}\) times the appropriate \(a\)-column combinations to \(b_0,b_1\): their \(X,R_1\) entries have order \(h\), and their \(G\) entries have order \(2h\) because the \(G\) cofactor row already has order \(h\). Thus \(W,N\in(t^h,Y)^5\) and give \(H_0^{25}\). At the additional simple noncentral root of \(N\bmod t\), \(L_1=P_2C_1-C_2P_1\) and \(\Delta\) are units. Its lift satisfies \(n\in(t^h)\) by \(N=0\), and hence \(W\in(t^{2h})\). Removing the unit-root factor retains the same ideal on the remaining degree-eight pad, giving \(H_0^{27}\). The graph determinant gets \(H_0^5\), since \(d/H_0\) has order one and \(n\) order two in the recentered ideal, and scaling back \(d\) contributes \(H_0^3\).
+For all six old roles let \(v=v_t(H_0)\) at \(t=a-a_0\), set
+\(c=-C_{n,0}/C_{n,1}\), \(I_s=(t^s,y-c)\), and write \(g=k_2\)
+(the \(d\) above). Set \(e=1\) for unused old label \(a\) at
+\(a_0=2\) or unused label \(1\) at \(a_0=3\); otherwise \(e=0\).
+The centred column subtractions below give
+\[
+   g/H_0\in I_{v+e},\quad n\in I_v I_{v+e},\quad
+   C_j\in I_v,\quad P_j\in I_{v+e}^2.
+\]
+The shifted columns have X/R entries in \(I_v\) and G entries in
+\(I_v I_{v+e}\); for \(g/H_0\) also use global \(H_0\)-divisibility
+of \(g\). The extra depth occurs when the unused old label \(d_0\)
+equals \(c\bmod t\): \(c(a_0)=4-a_0\) by the explicit \(C_n\).
+Then \(H_0(y-d_0), f_n(y)\in I_{v+1}\) by \(Q(d_0)=0\) and
+\(c_s f_n+C_n K_n=2H_0Q\). The endpoint combines these centred
+factors with the cofactor; the monic \(X-y\) quotient preserves
+the ideal. No order of the two other minors is used.
+
+With the unit \(\Delta\), \(W,N\) have profiles \(I_v^3I_{v+e}^2\)
+and \(I_v^2I_{v+e}^3\). The formal check is
+\(n(c+Y)\bmod t=Y^2(n_2+n_3Y)\), \(n_2n_3\ne0\). Lift its
+noncentral root to a root \(c'\) of \(n\) in the valued splitting
+field. Since \(g\in(t^v)\), the identities for \(W,N\) give
+orders \(2,1\) in \((t^v,y-c')\). The
+[mixed-depth bound](#three-exact-factors-using-one-local-counting-rule)
+gives \(25v+6e+2v\) in pads \(7,9\). For \((g/H_0,n)\) it gives
+\(2v+e\) at the main centre, and scaling back adds \(3v\) in pads
+\(2,3\). The graph and outer orders are \(5v+e,\ 27v+6e\).
 
 At \(G_b=0\) centre at \(y=b\); the correction cofactor row and \(f_n(y)\) have order one, giving orders \(2,3\) for \(W,N\), hence \(G_b^6\) in the outer determinant and \(G_b\) in the graph. At \(3a-5=0\) the shared \(R/G\) minor is quadratic, and at \(\Theta=0\) the common \(G\)-offset is quadratic; each gives a square factor in both projections. Thus the graph determinant has remaining factor \(B_{40}=R_1(b)^2 B_{32}\), up to a nonzero scalar. The exact formal modular receipt proves its degree, square-free \(B_{32}\), and needed generic coprimalities. At a \(B_{32}\) prime, the graph determinant has valuation one, so the binary \(d,n\) have a common linear factor modulo that prime. Translate its root (or reverse the binary chart at infinity). By the \(\Delta W\) identity, \(W,N\) have respective ideal orders \(2,1\), giving a square factor there. At each \(R_1(b)\) prime the common factor is quadratic \(B_{R_1}\): at either of its roots the normalized endpoint cofactor is proportional to \(R_1\) or zero. The same monic-factor lemma gives a fourth power. These are formal divisor identities; the guarded leading factors permit their specialization to the exact sealed head.
 
@@ -3564,7 +3680,7 @@ The small exact X-row checks for this recentering use \(p_n=p_0+p_1X+p_2X^2\), \
 \]
 are divisible by \(H_0\) by the explicit affine formulas. For the terminal and \(G\) rows use \(B=C_n U\bmod H_0\) in their respective regularized scales and the exact divided difference \(B[z,y]=c_1U(z)+C_n(y)[X]U\bmod H_0\). The first X identity also shows that the \(b_1\) column is a common linear combination of \(a_0,a_1\bmod H_0\), proving \(d\in(H_0)\) globally in \(y\). The cofactor scale remaining after removing the \((a-1)^2\) terminal-row factor is a unit at these three poles. Modulo \(G_b\), recentering at \(y=b\) gives \(C_n(y),c_c(y),f_n(y)\) and \(I,U\) first ideal order; hence \(W,N\) have orders \(2,3\) directly, with no generic leading clock coefficient invoked.
 
-At a simple generic \(B_{32}\) prime, the graph determinant's order one implies Sylvester nullity one in the residue field. This is exactly the degree of the binary common factor of the nonzero \(d,n\); translate that residue root, or reverse the binary coordinates if it is infinity. At an \(R(b)\) prime the actual residue polynomial \(B_R\) has degree two and the formal modular witnesses give both nonzero leading coefficient and nonzero discriminant at every such prime. The exact graph ranks and simple noncentral \(N\)-root witnesses are separately checked on the generic rational bank sample modulo \(1000033\); the identities then specialize by division in \(a\) by leading units, not by assuming a generic sealed clock.
+At a simple generic \(B_{32}\) prime, the graph determinant's order one implies Sylvester nullity one in the residue field. This is exactly the degree of the binary common factor of the nonzero \(d,n\); translate that residue root, or reverse the binary coordinates if it is infinity. At an \(R(b)\) prime the actual residue polynomial \(B_R\) has degree two and the formal modular witnesses give both nonzero leading coefficient and nonzero discriminant at every such prime. The exact graph ranks and noncentral \(n\)-root witnesses are checked on the generic rational bank sample modulo \(1000033\); the identities then specialize by division in \(a\) by leading units, not by assuming a generic sealed clock.
 
 ### Direct third comparisons and real covers
 
@@ -3633,14 +3749,10 @@ The unshifted leading y terms of the \(z^2,z\) compatibility coefficients are \(
 
 ### Changed old-pole factors and the real cover
 
-The H recentering argument, simple noncentral tail, \(3a-5\) and \(\Theta\) factors use the same columns as above. At \(G_a=-C_n(a)/(a-2)\) centre at \(y=a\): the correction row and \(f_n(y)\) have first ideal order, giving orders \(2,3\) for the outer equations and one for the graph minors. At \(a=2\) the H centre \(c=-C_{n,0}/C_{n,1}\) equals \(a\) modulo \(t=a-2\). Set \(Y=y-c,\ {\cal I}=(t^2,Y),\ {\cal I}'=(t^3,Y)\). The G cofactor lies in \({\cal I}'\) since \(H(y-a)\in{\cal I}'\), and \(f_n(y)\in{\cal I}'\) by \(HQ(y)\in{\cal I}'\). The old column subtractions give \(g/H\in{\cal I}'\),
-\(n\in{\cal I}{\cal I}'\), \(P_j\in({\cal I}')^2\), \(C_j\in{\cal I}\).
-For the graph divided by \(H^3\), its first two Sylvester columns
-force order five: the constant orders of \(g/H,n\) are at least 3,5,
-and the linear term of \(n\) has order at least 2. Since
-\(g,n\in{\cal I}{\cal I}'\) and \(\Delta\) is a unit at the pole,
-\(\Delta W=C_0g^2+C_1gn+C_2n^2\) gives \(W\in{\cal I}^3({\cal I}')^2\).
-The definitions of \(N,L_0,L_1\) give \(N\in{\cal I}^2({\cal I}')^3\). Counting weights in the same Sylvester transversals gives \(2\cdot5\cdot5+2\cdot3=56\) (the second term uses the two lowered row heights). The separate noncentral tail costs at least four more; its removed linear factor is a unit at the centre and preserves both product ideals.
+The shared H profiles add depth at \(a=2\) for unused \(a\).
+At \(G_a=-C_n(a)/(a-2)\) the correction and \(f_n(y)\) have
+first order at \(y=a\), giving one and six in the graph and outer norms.
+The \(3a-5,\Theta\) factors are unchanged.
 
 At \(E_b\) the common interpolation pole is at \(b\). The degree-two polynomial \(f_n(y)/(y-b)\) modulo \(E_b\) is monic after a unit factor. In its local ideal the G frame kernel \(I=X-1,\ U=-K_n/(X-b)\) kills the moments and correction, so the residual G row is proportional to the same interpolation pole and the endpoint coefficients also vanish. For the normalized minors first subtract the pole multiple of the X row from the R row and divide by \(E_b\); the X/G proportionality survives in this ideal. Thus the graph gains \(E_b^2\) and both outer rows are in the square of the ideal, giving \(E_b^8\). At \(R_1(a)=0\) the \(G\) cofactor becomes proportional to \(R_1\) modulo its quadratic \(B_{R_1}(y)\), giving \(R_1(a)^2\) in the graph.
 
@@ -3671,7 +3783,9 @@ Keep \(P=Q/(X-b)\) and replace the second moment mark by
 
 Use \(G=(X-b)(K_0I+PU)\) as in the terminal-one unused-\(b\) frame. Its cofactor changes in the \(\Delta_a\) row and not in the exact correction row. Its model interpolation and affine early terminal row now use \(R_a\) at all three old labels. The exact common minor divisor is \((a-1)^2DS_2^2E_b\) as in the unused-\(b\) frame: the \(S_2\) frame kernel kills the correction independently of the moment mark, and at \(E_b=0\) the X/R normalized rows still share the same old-b interpolation pole. The endpoint numerator uses the same \(X-y\) and \(DS_2\) divisions. With the increased old bound in the second moment row \(I,U\) have caps 10,9; the G row has cap14, and \(R_a\) raises the scaled terminal row cap to15. The normalized minors thus have cap20, the endpoint cap17, the compatibility cap8, and all y pads are unchanged. The same top X b-columns give the binary infinity loss of two, yielding old graph and outer caps 98 and 673.
 
-Put \(\Theta_a=(H/D)B_{R_a}'(a+1)\) (old degree six). At an H pole use the unchanged centred column subtractions. They give \(g/H\in{\cal I}\), \(n\in{\cal I}^2\), \(C_j\in{\cal I}\), \(P_j\in{\cal I}^2\). The exact \(\Delta W\) identity, with \(\Delta=-2(3a-5)\Theta_a\) a generic unit there, gives \(W\in{\cal I}^5\); \(N\) has the same order directly. The simple noncentral tail again contributes \(H^2\). There is no extra coincident-centre factor here: the unused \(b\) is distinct from \(4-a\) at the three H poles. The unchanged \(G_b\) centre, \(3a-5\) and \(\Theta_a\) quadratics give the other local factors. At \(R_a(b)=0\) the terminal model is in the moment/evaluation kernel and gives the common graph quadratic as before. Thus the graph quotient after
+Put \(\Theta_a=(H/D)B_{R_a}'(a+1)\) (old degree six). The shared H
+profiles have no extra depth for unused \(b\). The \(G_b,3a-5,\Theta_a\)
+factors and the common graph quadratic at \(R_a(b)=0\) are as above. Thus the graph quotient after
 \[
  H^5(3a-5)^2\Theta_a^2G_b R_a(b)^2
 \]
@@ -3806,27 +3920,7 @@ identity and their definitions. The monic quadratic factor lemma
 gives the graph power \(E_b^2\) and outer power \(E_b^8\).
 This old pole is forbidden, not restored.
 
-At a pole \(t=a-a_0\) of \(H\), centre at \(Y=y+C_{n,0}/C_{n,1}\)
-and set \({\cal I}_j=(t^j,Y)\). Write \(h=\operatorname{ord}_tH\).
-Set \(e=1\) when \(d=a,a_0=2\), or \(d=1,a_0=3\), and \(e=0\)
-otherwise. At the extra centre \(H(y-d)\) and \(f_n(y)\) gain one
-order, since \(y_*-d\in(t)\), \(Q(d)=0\), and
-\(c_sf_n+C_nK_n=2HQ\). The exact subtracted columns give
-\(g/H\in{\cal I}_{h+e}\), \(n\in{\cal I}_h{\cal I}_{h+e}\);
-\(C_j\in{\cal I}_h\), \(P_j\in{\cal I}_{h+e}^2\).
-No order is inferred for the two unshifted other minors.
-With the generic unit \(\Delta\), the exact \(\Delta W\) identity
-gives \(W\in{\cal I}_h^3{\cal I}_{h+e}^2\), and directly
-\(N\in{\cal I}_h^2{\cal I}_{h+e}^3\).
-For \({\cal I}_h^p{\cal I}_{h+e}^q\), the coefficient of \(Y^j\)
-has order at least \(h(p+q-j)_++e(q-j)_+\). Applying the same
-Sylvester height count to the two layers gives \(25h+6e\).
-The independently checked simple noncentral tail adds \(2h\)
-and its removed factor is a unit at the centre. In the graph,
-extract \(H^3\) by scaling \(g\); the first two columns of
-\((g/H,n)\) then cost at least \(2h+e\), from the constant
-orders \(h+e,2h+e\) and the \(n\) linear order \(h\).
-This gives graph \(5h+e\) and outer \(27h+6e\).
+Use the shared H profiles: extra depth at \(a=2\) for unused \(a\), or at \(a=3\) for unused \(1\).
 
 Put \(\Theta_T=(H/D)B_{R_T}'(a+1)\).
 The already proved \(3a-5,\Theta_T\) quadratics and the terminal

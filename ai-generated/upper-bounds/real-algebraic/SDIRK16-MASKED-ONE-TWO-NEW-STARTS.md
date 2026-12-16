@@ -690,7 +690,7 @@ with assertions enabled. It reuses the shared terminal-1
 provider and the original sealed head. This is a written
 exact chart exclusion, not Lean certification.
 
-## Affine sole terminal mask: singular Hankel exclusion and regular old-penultimate finiteness
+## Affine sole terminal mask: singular Hankel exclusion and regular clock finiteness
 
 Keep the fixed-head real ordinary order-ten causal physical six-site chart
 with nonzero quadratic-defect mean, no pure mean-kernel generator through
@@ -708,8 +708,11 @@ so the six distinct live labels are \(1,a,b,y,z,w\).
    strict coefficient is nonzero, there are finitely many ordered clock
    frames under the additional nonzero guards below. This part does **not**
    exclude any regular fibre or prove that it is realizable. It makes no
-   finiteness claim for taps, a non-old penultimate, or unrestricted stage
-   counts.
+   finiteness claim for taps or unrestricted stage counts.
+3. If \(\mathsf H_T\) is nonsingular and the penultimate is non-old, the
+   regular ordered clocks are finite under the affine entrance and
+   nonzero old-defect guards stated below, without the old-penultimate
+   leading-coefficient or second-tap guard. No regular fibre is excluded.
 
 ### Use the terminal mask before any second-row elimination
 
@@ -928,10 +931,143 @@ eligible real zeros. There are at most two eligible \(y\)'s and at most
 two \(z\)'s for each, and \(w\) is fixed as above. This is a clock-only
 finiteness result.
 
+### Regular non-old penultimate: project the penultimate clock first
+
+The nonsingular Hankel matrix also gives finiteness when the penultimate
+is the third non-old label \(w\). In this part require \(\gamma\ne0\)
+and all the old defect values nonzero, but no leading-coefficient guard
+on a lifted clock. Keep the true corrected-mean and moment hypotheses
+used above. The following uses (7)–(8), not another cut deduced from a
+vanishing model-row pivot.
+
+For the normalized penultimate model \(P_*\), equation (2) still holds.
+At the two unmasked old labels other than \(T\), its actual mean is
+zero, so \(Q_T\) divides \(P_*\). Write \(P_*=Q_T H_*\).
+The interpolant is \(Q_T H_*(T)/k\); thus the two first zero means give
+\(H_*(x)=u_x H_*(T)/k\) for \(x=y,z\), after cancelling the two exact
+old factors. If \(H_*(T)=0\), the three distinct roots \(T,y,z\) force
+the degree-at-most-two \(H_*\) to vanish, contradicting the actual
+nonzero penultimate mean. Normalize \(H(T)=1\). Define
+\[
+ \widehat H_w(X)\coloneqq
+ (1,X,X^2)\operatorname{adj}(\mathsf H_T)(1,w,w^2)^\mathsf T .
+ \tag{9}
+\]
+Indeed the first three model moments of \(Q_TH\) are a common
+nonzero scalar times \((1,w,w^2)\), by the actual one-site penultimate
+mean and its nonzero pooled weight. Thus
+\(H=\widehat H_w/\widehat H_w(T)\) and \(\widehat H_w(T)\ne0\).
+Inverting no lifted pivot, one obtains two necessary equations:
+\[
+ \begin{aligned}
+ \mathscr G(w)&\coloneqq\Delta_T(Q_T\widehat H_w)=0,
+   &\Delta_T(G)&\coloneqq\mathcal M((X-T)(J-I)G),\\
+ \mathscr Y(y,w)&\coloneqq
+ \frac{kC(y)\widehat H_w(y)+f(y)\widehat H_w(T)}{y-T}=0.
+ \end{aligned}
+ \tag{10}
+\]
+The first is the paid primitive difference: it vanishes on
+\(R_\tau+\eta V_T\), since the differences of the first two moments
+of \(JF\) and \(F\) are zero on \(R_\tau\) and are proportional to
+\((1,T)\) on \(V_T\). The second follows from \(u_y=kH(y)\)
+and the actual first calibration. Its numerator vanishes at \(y=T\)
+identically because \(kC(T)+f(T)=0\). The quotient in (10) is polynomial,
+not a division of a candidate interval. The first equation has degree
+at most two in \(w\), and the second has degree at most two in each
+of \(y,w\). Unlike the rank-one quartic in the zero-old-defect
+companion, this dual projection never divides by \(L_0\) or \(L_1\),
+so their common-zero fibres are not lost.
+
+With \(U=\mathcal M(Q(X-y)(X-w))\) and
+\(V=\mathcal M(XQ(X-y)(X-w))\), the remaining clock is \(z=V/U\):
+the scalar hull has zero moment, and \(U=D_z\ne0\) on an actual frame.
+Use the genuine compatibility \(\mathscr R_T=\det(r_X,r_{R_T})\)
+from (7)–(8). Both rows annihilate the vector
+\(((z-y)V_z,\delta)\), which is nonzero even if the strict second
+coefficient vanishes: \(C_zV_z+\delta=\gamma Q(z)\ne0\).
+Thus
+\[
+                    \mathscr P(y,w)\coloneqq U^2\mathscr R_T(y,V/U)=0
+ \tag{11}
+\]
+is a necessary polynomial equation. The coefficients of
+\(\mathscr R_T\) have \(y\)-degree at most four and its \(z\)-degree
+is at most two; \(U,V\) are bilinear in \(y,w\). Hence
+\(\mathscr P\) has degree at most six in \(y\) and two in \(w\).
+No claim is made that (11) alone removes a common-zero model pair.
+
+### Nonidentity does not require a physical sample or a leading-coefficient guard
+
+For each of the three terminal choices take the padded resultant
+of \(\mathscr Y,\mathscr P\) in \(y\), using degrees \(2,6\).
+It has degree at most 16 in \(w\). Take its padded resultant in
+\(w\) against \(\mathscr G\), using degrees \(16,2\).
+This gives a rational function of \(a\) over the same exact sealed
+coefficient field \(\mathbb K\). The only rational-function divisors
+are the affine entrance and model divisors already guarded
+(\(D\), \(K(a)\), the distinct old differences, \(K(i)\) and \(\gamma\));
+the adjugate, monic exact quotient in (10), polynomial homogenization
+and both padded determinants add none. In particular neither a
+leading coefficient of a specialized polynomial nor a terminal or
+penultimate pivot is divided out at an eligible \(a\).
+Any genuine finite \(y,w\) gives a common-root evaluation vector at
+each padded specialization, even at an actual degree drop.
+
+At exact \(a=0\) the replay checks that the leading coefficient of
+\(\mathscr G\) is nonzero and that the leading \(y\)-coefficient of
+\(\mathscr Y\) is a unit modulo \(\mathscr G\), by its nonzero quadratic
+norm. This permits using two quadratic multiplication determinants
+**only to evaluate at that sample**. The determinant of multiplication
+by (11) in the monic \(y\)-quadratic, then its norm in the monic
+\(w\)-quadratic, is the double padded resultant up to nonzero factors:
+these factors are powers of the sampled leading coefficients.
+All three iterated norms separate by more than \(2^{53}\) in the
+exact head box. Thus the rational functions are not identically
+zero and restrict eligible \(a\) to finite sets. The sample is not
+an admissibility test and no division permitted at the sample has
+been carried into a physical fibre.
+
+### Finite first and penultimate clocks even at lower degrees
+
+For a fixed eligible \(a\), the polynomial \(\mathscr G\) cannot be
+identically zero: the functional \(\Delta_T\) on \(Q_T\mathcal P_2\)
+is nonzero, and multiplication by the invertible adjugate in (9)
+does not annihilate its row. In fact the real covers of
+\(\Delta_T(Q)\), of degrees \(2,3,3\) for the three terminal choices,
+have \(2+3+3\) boxes, and \(\Delta_T(XQ)\) separates on each by more
+than \(1/4\). Thus at least one of these two evaluations is nonzero
+on every real eligible parameter. Both arguments \(Q,XQ\) belong
+to \(Q_T\mathcal P_2\). There are consequently at most two real
+\(w\)'s, allowing degree drops in \(\mathscr G\).
+
+For fixed eligible \(a,w\), suppose \(\mathscr Y\) were identically
+zero. Then \(f+kCH=0\) as a polynomial. A nonzero constant \(C\)
+is impossible here because \(\deg f=3\), from \(\gamma\ne0\);
+\(C\equiv0\) contradicts the actual first calibration. If \(C\) is
+affine nonconstant, \(f+CK=\gamma Q\) shows that its unique root
+is an old label \(i\). In that case the forced quadratic is
+\[
+                   kH=K-\gamma(Q/(X-i))/[X]C .
+\]
+At \(i=T\) this contradicts \(H(T)=1\), since \(Q_T(T)\ne0\).
+For \(i\ne T\) the replay covers the \(2+5+3\) old-root parameter
+boxes of \(C(1),C(a),C(b)\) after the already guarded affine factors
+are removed. The exact numerator factors are checked symbolically.
+At all twenty choices of \(i\ne T\) the necessary evaluation
+\(\Delta_T(Q_T[K-\gamma(Q/(X-i))/[X]C])\) separates by more than
+\(1/5\). Thus \(\mathscr Y\) is nonzero at every true eligible \(a,w\);
+whether quadratic, linear, or constant it has at most two real
+first clocks. Scalar precision then fixes \(z\) uniquely.
+This completes finite **ordered clocks** for nonsingular \(H_T\)
+and non-old penultimate, with no inference about taps or existence.
+
 Run the sibling `sdirk16-affine-masked-terminal-hankel.py` beside
 the shared `sdirk16-nonsparse-linked-one-old-penultimate.py` provider.
-It reuses the same refined sealed-head contraction enclosure and
-directed real covers. No regular roots are enumerated by this replay.
+A single refined sealed-head enclosure serves the singular branch
+and both regular projections. The replay covers only the low-degree
+degeneracy guards and evaluates the nonidentity samples; it does not
+enumerate or exclude the regular projected roots.
 
 ## Affine sole terminal mask with zero third old defect
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Finite regular old-penultimate projections and singular Hankel cuts."""
+"""Finite regular clock projections and singular Hankel cuts."""
 from itertools import permutations
 from pathlib import Path
 from runpy import run_path
@@ -16,86 +16,204 @@ def hankel_guard():
     H=S.Matrix(3,3,lambda i,j:A[i+j])
     assert S.expand(C.det()+H.det()**2)==0
 
-def sample(u):
-    (Ball,one,zero,peval,sep,margin,hull,RT,VT,add,mul,scale,sub,quo,mu,M)=(
-        u[k]for k in ("Ball","one","zero","peval","sep","margin","hull","RT","VT","add","mul","scale","sub","quo","mu","M"))
-    a0=zero
-    samples=[]
-    old=(one,a0,2*a0-1)
-    K,C=u["ap"]["old_data"](a0)
-    f=mu(K)
+def linked_data(u,old):
+    one,zero,RT,peval,sep,hull,add,mul,scale,sub,quo,xmul=(
+        u[k]for k in ("one","zero","RT","peval","sep","hull","add","mul","scale","sub","quo","xmul"))
+    K,C=u["ap"]["old_data"](old[1])
     gamma=sep(K[2]*(C[1]+one/3))
     Q=hull(old)
     def model(P):
         F=add(*(scale(q,peval(P,x)/(sep(peval(K,x))*sep(peval(q,x))))
-                  for i,x in enumerate(old) for q in [hull(old[:i]+old[i+1:])]))
+                  for i,x in enumerate(old) for q in (hull(old[:i]+old[i+1:]),)))
         U=quo(sub(mul(K,F),P),Q)
-        return F,sub(scale(mul(C,U),one/gamma),F)
-    Xmodel=[zero,zero]+[v/(j+2)for j,v in enumerate(K)]
-    FX,BX=model(Xmodel)
-    UX=quo(sub(mul(K,FX),Xmodel),Q)
-    PX=add([zero,one],BX)
+        return scale(U,one/gamma),sub(scale(mul(C,U),one/gamma),F)
+    Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
+    Px=add([zero,one],Bx)
+    Lx,Hx=[Px[1:],[Px[2]]],[sub([Ux[0],one],mul([2*one,one],Px)),add([Ux[1]],Px)]
+    def compatibility(T):
+        Ur,Br=model(RT(T))
+        Lr,Tr=[Br[1:],[Br[2]]],[sub([Ur[0]],mul([2*one,one],Br)),add([Ur[1]],Br)]
+        return [sub(L,R)for L,R in zip(xmul(Lx,Tr),xmul(Hx,Lr))]
+    return K,C,gamma,Q,model,compatibility
+
+def quotient_ring(u,coefficients):
+    one,zero,sep=(u[k]for k in ("one","zero","sep"))
+    c0,c1,c2=coefficients
+    r0,r1=-c0/sep(c2),-c1/sep(c2)
+    def const(a): return (a,zero)
+    O,I,W=const(zero),const(one),(zero,one)
+    def plus(a,b):return (a[0]+b[0],a[1]+b[1])
+    def neg(a):return (-a[0],-a[1])
+    def times(a,b):
+        h=a[1]*b[1]
+        return (a[0]*b[0]+h*r0,a[0]*b[1]+a[1]*b[0]+h*r1)
+    def norm(a):return a[0]*(a[0]+a[1]*r1)-a[1]*a[1]*r0
+    def inverse(a):
+        m=one/sep(norm(a))
+        return ((a[0]+a[1]*r1)*m,-a[1]*m)
+    def evaluate(p):
+        a=O
+        for v in p[::-1]:
+            a=plus(times(a,W),const(v))
+        return a
+    def padd(a,b):
+        return [plus(a[i]if i<len(a)else O,b[i]if i<len(b)else O)for i in range(max(len(a),len(b)))]
+    def pscale(a,b):return [times(v,b)for v in a]
+    def pmul(a,b):
+        out=[O]*(len(a)+len(b)-1)
+        for i,x in enumerate(a):
+            for j,y in enumerate(b):
+                out[i+j]=plus(out[i+j],times(x,y))
+        return out
+    return O,I,W,const,plus,neg,times,norm,inverse,evaluate,padd,pscale,pmul
+
+def sample_old(u):
+    (Ball,one,zero,peval,margin,hull,RT,VT,add,mul,scale,sub,M)=(
+      u[k]for k in ("Ball","one","zero","peval","margin","hull","RT","VT","add","mul","scale","sub","M"))
+    old=(one,zero,-one)
+    K,C,gamma,Q,model,compatibility=linked_data(u,old)
+    samples=[]
     for i,j,l in permutations(range(3)):
         T,tau,d=(old[k]for k in (i,j,l))
-        v=VT(T);r=RT(tau)
+        v,r=VT(T),RT(tau)
         vp=peval(v,d)
         P=sub(scale(r,vp),scale(v,peval(r,d)))
-        F,B=model(P)
+        _,B=model(P)
         k=peval(K,T)
-        Q2=hull(tuple(x for n,x in enumerate(old)if n!=i))
-        A0=[M([zero]*n+Q2) for n in range(5)]
-        HD=u["ap"]["det"]([[A0[j+k] for k in range(3)]for j in range(3)])
+        QT=hull(old[:i]+old[i+1:])
+        A0=[M([zero]*n+QT)for n in range(5)]
+        HD=u["ap"]["det"]([[A0[r+c]for c in range(3)]for r in range(3)])
         assert margin(vp)>8*Ball.unit and margin(B[2])>(1<<20)*Ball.unit
         assert margin(HD)>Ball.unit//256
-        R=RT(T)
-        FR,BR=model(R)
-        UR=quo(sub(mul(K,FR),R),Q)
-        r0,r1=-B[0]/sep(B[2]),-B[1]/sep(B[2])
-        def const(k):return (k,zero)
-        I,O=const(one),const(zero)
-        def plus(a,b):return (a[0]+b[0],a[1]+b[1])
-        def times(a,b):
-            h=a[1]*b[1]
-            return (a[0]*b[0]+h*r0,a[0]*b[1]+a[1]*b[0]+h*r1)
-        def neg(a):return (-a[0],-a[1])
-        Y=(zero,one)
-        def eval_y(p):
-            a=O
-            for v in p[::-1]:
-                a=plus(times(a,Y),const(v))
-            return a
-        def pscale(p,t):return [times(v,t)for v in p]
-        def padd(p,q):return [plus(p[i]if i<len(p)else O,q[i]if i<len(q)else O)for i in range(max(len(p),len(q)))]
+        O,I,Y,const,plus,neg,times,norm,inverse,eval_y,padd,pscale,pmul=quotient_ring(u,B)
         mm=[[A0[n+1],-A0[n]]for n in range(4)]
         covA=sub(mul(mm[1],mm[1]),mul(mm[0],mm[2]))
         covB=sub(mul(mm[1],mm[2]),mul(mm[0],mm[3]))
-        covC=sub(mul(mm[2],mm[2]),mul(mm[1],mm[3]))
-        Oz=add(covC,scale(covB,-T),scale(covA,T*T))
-        Cy=eval_y(C); fy=eval_y(f); Oy=eval_y(Oz)
+        covG=sub(mul(mm[2],mm[2]),mul(mm[1],mm[3]))
+        Oz=add(covG,scale(covB,-T),scale(covA,T*T))
+        Cy=eval_y(C)
         N=padd(list(map(const,covB)),pscale(list(map(const,covA)),(-T,-one)))
-        Lambda=plus(times(const(gamma),eval_y(Q2)),neg(times(Cy,eval_y([K[1]+K[2]*T,K[2]]))))
-        mask=padd(pscale(list(map(const,Oz)),Lambda),pscale(N,times(const(-k),Cy)))
-        L=[plus(const(BR[1]),times(Y,const(BR[2]))),const(BR[2])]
-        LX=[plus(const(PX[1]),times(Y,const(PX[2]))),const(PX[2])]
-        nu=[(-2*one,-one),I]
-        TR=padd(list(map(const,scale(UR,one/gamma))),pscale(nu,eval_y(BR)))
-        HX=padd(padd([Y],list(map(const,scale(UX,one/gamma)))),pscale(nu,eval_y(PX)))
-        def pmul(a,b):
-            d=[O]*(len(a)+len(b)-1)
-            for j,u0 in enumerate(a):
-                for k,v0 in enumerate(b):
-                    d[j+k]=plus(d[j+k],times(u0,v0))
-            return d
-        second=padd(pmul(LX,TR),pscale(pmul(HX,L),const(-one)))
-        assert (len(mask),len(second))==(3,3)
+        lam=plus(times(const(gamma),eval_y(QT)),neg(times(Cy,eval_y([K[1]+K[2]*T,K[2]]))))
+        mask=padd(pscale(list(map(const,Oz)),lam),pscale(N,times(const(-k),Cy)))
+        second=[eval_y(r)for r in compatibility(T)]
+        assert len(mask)==len(second)==3
         def wedge(j,k):
             return plus(times(mask[j],second[k]),neg(times(mask[k],second[j])))
         w20,w21,w10=wedge(2,0),wedge(2,1),wedge(1,0)
-        h0,h1=plus(times(w20,w20),neg(times(w21,w10)))
-        norm=h0*(h0+h1*r1)-h1*h1*r0
-        samples.append(norm)
+        samples.append(norm(plus(times(w20,w20),neg(times(w21,w10)))))
     assert len(samples)==6 and min(map(margin,samples))>(1<<23)*Ball.unit
     print("Affine sole terminal mask / old penultimate: six nonzero nested projections at a=0.")
+
+def sample_nonold(u):
+    (Ball,one,zero,peval,sep,margin,hull,add,scale,mu,M)=(
+        u[k]for k in ("Ball","one","zero","peval","sep","margin","hull","add","scale","mu","M"))
+    mul=u["mul"]
+    old=(one,zero,-one)
+    K,C,gamma,Q,model,compatibility=linked_data(u,old)
+    f=mu(K)
+    q=[M([zero]*j+Q)for j in range(4)]
+    norms=[]
+    for i,T in enumerate(old):
+        QT=hull(old[:i]+old[i+1:])
+        k=sep(peval(K,T))
+        A=[M([zero]*j+QT)for j in range(5)]
+        H=[[A[r+c]for c in range(3)]for r in range(3)]
+        assert margin(u["ap"]["det"](H))>Ball.unit//256
+        def cross(a,b):
+            return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
+        # Coefficients of adj(H)*(1,w,w^2), in the three powers of X.
+        h=list(zip(cross(H[1],H[2]),cross(H[2],H[0]),cross(H[0],H[1])))
+        def Delta(R):return M(mul([-T,one],mu(R)))
+        G=add(*(scale(v,Delta([zero]*j+QT))for j,v in enumerate(h)))
+        assert len(G)==3 and margin(G[2])>Ball.unit
+        O,I,W,const,plus,neg,times,norm,inverse,eval_w,padd,pscale,pmul=quotient_ring(u,G)
+        h=[eval_w(v)for v in h]
+        hT=O
+        for v in h[::-1]:hT=plus(times(hT,const(T)),v)
+        hraw=padd(pscale(pmul(list(map(const,C)),h),const(k)),pscale(list(map(const,f)),hT))
+        F=[O]*3
+        for j in range(2,-1,-1):
+            F[j]=hraw[j+1]
+            hraw[j]=plus(hraw[j],times(const(T),F[j]))
+        assert all(v.contains0()for v in hraw[0])
+        assert margin(norm(F[2]))>Ball.unit//16
+        monic=pscale(F,inverse(F[2]))
+        U=[(q[2],-q[1]),(-q[1],q[0])]
+        V=[(q[3],-q[2]),(-q[2],q[1])]
+        R=[list(map(const,r))for r in compatibility(T)]
+        P=padd(padd(pmul(R[0],pmul(U,U)),pmul(R[1],pmul(U,V))),pmul(R[2],pmul(V,V)))
+        assert len(P)<=7
+        for j in range(len(P)-1,1,-1):
+            for i1 in range(2):
+                P[j-2+i1]=plus(P[j-2+i1],neg(times(P[j],monic[i1])))
+        n0,n1=P[:2]
+        inner=plus(times(n0,plus(n0,neg(times(n1,monic[1])))),times(times(n1,n1),monic[0]))
+        norms.append(norm(inner))
+    assert len(norms)==3 and min(map(margin,norms))>(1<<53)*Ball.unit
+    print("Affine sole terminal mask / non-old penultimate: three nonzero nested projections at a=0.")
+
+def nonold_degeneracies(u):
+    (Ball,one,zero,peval,margin,cover,hull,add,mul,scale,sub,mu,tighten,xmul,M,sep)=(
+        u[k]for k in ("Ball","one","zero","peval","margin","cover","hull","add","mul","scale",
+                      "sub","mu","tighten","xmul","M","sep"))
+    ap=u["ap"]
+    A=[zero,one]
+    old=([one],A,[-one,2*one])
+    Q=[[one]]
+    for x in old:
+        Q=xmul(Q,[scale(x,-one),[one]])
+    def Delta_poly(P,T):
+        J=[[zero]]+[scale(v,one/(i+1))for i,v in enumerate(P)]
+        U=[sub(v,P[i]if i<len(P)else [zero])for i,v in enumerate(J)]
+        return ap["xm"](xmul([scale(T,-one),[one]],U))
+    checks=[]
+    for i,T in enumerate(old):
+        D0,D1=Delta_poly(Q,T),Delta_poly([[zero]]+Q,T)
+        assert len(D0)==len(D1)==(3,4,4)[i]
+        aa=cover(D0,95)
+        assert len(aa)==(2,3,3)[i]
+        for a in aa:
+            a=tighten(D0,a)
+            assert a is not None
+            checks.append(peval(D1,a))
+    assert len(checks)==8 and min(map(margin,checks))>Ball.unit//4
+
+    # All old zeros of C in the nonzero-scale affine family.
+    import sympy as S
+    a,x=S.symbols("a x")
+    D=a**3-7*a*a+10*a-2
+    S2=a*a-4*a+2
+    K=-x*x/2+2*x-1-(3*a-5)*(x-1)*(x-a)/D
+    U=S.Poly(K,x)
+    h=2*U.nth(2)/3-1
+    NC=S.cancel(3*S2*D*(1+U.nth(1)+h-h*(x-1)/S2+2*U.nth(2)*x/3))
+    cpols=((1,-7,4),(-6,45,-90,60,-14,1),(-9,23,-14,2))
+    for i,T in enumerate((1,a,2*a-1)):
+        factor=((a-3)*S2,2-a,-D)[i]
+        assert S.expand(NC.subs(x,T)-factor*sum(v*a**j for j,v in enumerate(cpols[i])))==0
+
+    checks=[]
+    for zi,cp in enumerate(cpols):
+        P=[v*one for v in cp]
+        aa=cover(P,100)
+        assert len(aa)==(2,5,3)[zi]
+        for ai in aa:
+            a=tighten(P,ai)
+            assert a is not None
+            old=(one,a,2*a-1)
+            K,C=ap["old_data"](a)
+            gamma=sep(K[2]*(C[1]+one/3))
+            assert peval(C,old[zi]).contains0()
+            Qi=hull(old[:zi]+old[zi+1:])
+            H=sub(K,scale(Qi,gamma/sep(C[1])))
+            for ti,T in enumerate(old):
+                if ti==zi:
+                    continue
+                QT=hull(old[:ti]+old[ti+1:])
+                checks.append(M(mul([-T,one],mu(mul(QT,H)))))
+    assert len(checks)==20 and 5*min(map(margin,checks))>Ball.unit
+    print("Non-old penultimate: 2+3+3 primitive-row boxes and 20 first-calibration degree-drop cuts.")
+
 def hankel_exceptional(u):
     (Ball,one,zero,peval,sep,margin,cover,hull,RT,VT,add,mul,scale,sub,M,
      tighten,xmul)=(u[k]for k in ("Ball","one","zero","peval","sep","margin","cover",
@@ -158,7 +276,9 @@ if __name__=="__main__":
         u=p["prepare"].__globals__
         u["u"]["omega_guard"]()
         hankel_guard()
-        sample(u)
+        sample_old(u)
         hankel_exceptional(u)
+        sample_nonold(u)
+        nonold_degeneracies(u)
     finally:
         Ball.bits,Ball.unit=saved

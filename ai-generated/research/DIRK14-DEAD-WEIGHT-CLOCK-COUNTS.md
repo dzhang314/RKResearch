@@ -3085,3 +3085,163 @@ copy clock although actual after-\(i_a\) dead clocks
 in this equality branch are proper. No other position
 of the sole late stage, or unpinned mask, is excluded
 by the row-16 argument.
+
+### 15.7. No sole late dead stage at the stage-nine equality
+
+Keep \(i_a=9,\ R\ne0\) in the same pinned mask, and suppose
+there is just one dead row \(s\) after \(i_b\).
+Then \(i_b=13\), and \(s\) is physical 14, 15, 16 or 17
+because 18–20 are live. Section 15.6 handles 16.
+
+For \(s=17\), let \(\mu\) be its reflected clock.
+The fourth-grade block argument in §15.6 gives
+\(\mu\notin\{u,v\}\) and zero reads of
+\(f=e^--(u+v)d^-\) at both the dead and live \(\mu\)-sites.
+Thus \(u,v\) are unpaired. Their normalized cubics are the
+clean \(d_u^0,d_v^0\), and their quartics \(e_u,e_v\) are
+fixed by their actual first two nonzero rows. Since
+\(T_d(\mu)\ne0\), the affine ratio \(T_f/T_d\) must vanish
+at \(\mu\). Its value there is
+\[
+ \frac{(v-\mu)e_u/d_u^0+(\mu-u)e_v/d_v^0}{v-u}-(u+v),
+\]
+nonzero by the split check below. No activity assumption is used.
+
+For \(s=14,15\), the first four nonzero live reflected rows
+are physical \(19,18,17,16\), at \(u,v,w,x\).
+The copy clock \(\mu\) is in \(u,v,w\) by the clean triple.
+The inactive-copy argument using \([q^2]F\) applies to this
+same first triple without change. In the active case the
+same causal shear and normalization give \(F(q)=0\) and the
+same cubic cofactor and affine quartic and \(A_*d\) ratios,
+including the targets \(e_x,z_x\) at the unpaired row \(x\).
+Let \(p_i\) be the cardinal polynomials on \(0,u,v,w\).
+Put
+\[
+ B_i=Jp_i(x)+[X^2]p_i\,d_x+[X^3]p_i\,e_x,\qquad
+ H_x=d_x-\sum_i p_i(x)d_i.
+\]
+Here and below \(i\) in a cardinal sum denotes its clock.
+Row \(x\) has exactly five inputs. Its four scalar primitives
+give earlier taps \(B_i-a_{xx}p_i(x)\), and the \(A_*d\)
+equation fixes \(a_{xx}=(z_x-\sum_i B_i d_i)/H_x\).
+The split check makes \(H_x\) a unit in the quadratic
+quotient, so the actual row is determined.
+
+For \(f=D_5,A_*Y_*d\), reconstruct the three ratios
+\(f_\xi/d_\xi\) at the unpaired labels among \(u,v,w,x\).
+Their interpolant \(P_f\) is the quadratic **pooled**
+ratio on all five shared clocks by the two paid grade-five
+probes of §15.6. Put \(y\) for the remaining shared clock.
+The next physical row 15 is of one of two types:
+- For \(s=15\), it is the copy, at \(\zeta=\mu\). It has
+  \(d_\zeta=e_\zeta=z_\zeta=0\) and the actual grade-five
+  target \(f_\zeta=q(d_\mu P_f(\mu)-f_\mu)/(1-q)\)
+  from its two output terms.
+- For \(s=14\), it is the unpaired live stage at
+  \(\zeta=y\), with the cofactor and affine targets and
+  \(f_\zeta=d_y P_f(y)\). The dead row 14 is not an input.
+
+In either case the earlier inputs are \(\mathcal B=(0,u,v,w,x)\)
+and there is one current diagonal \(a_{\rm curr}\).
+For the degree-four cardinal basis \(\ell_i\) on \(\mathcal B\)
+put
+\[
+ \begin{split}
+ B_i&=J\ell_i(\zeta)+[X^2]\ell_i\,d_\zeta+
+        [X^3]\ell_i\,e_\zeta+[X^4]\ell_i\,(D_5)_\zeta,\\
+ H_0&=d_\zeta-\sum_i\ell_i(\zeta)d_i,\qquad
+ H_1=\zeta d_\zeta-\sum_i\ell_i(\zeta)i d_i,\\
+ Z_0&=\sum_i B_i d_i,\qquad Z_1=\sum_i B_i i d_i .
+ \end{split}
+\]
+The five true scalar primitives force earlier coefficients
+\(B_i-a_{\rm curr}\ell_i(\zeta)\), even for the repeated
+clock. The two cubic-input conditions now require
+\[
+       H_0\big((A_*Y_*d)_\zeta-Z_1\big)-H_1(z_\zeta-Z_0)=0.
+\]
+This is one test on the actual row, without dividing by
+a row-15 pivot. Both versions of the residual are excluded.
+
+In the shared [replay](dirk14-twelve-dead-leading-triple-replay.py),
+the physical17 affine residual is checked in 1440 roles
+(\(30\cdot48\), \(\mu\) proper), product \(11669\).
+For the other two, reuse the same quadratic \(F\) and
+ordered-root algebra of §15.6. The norms of \(q,1-q\)
+in its monic quotient have products \(41223,34020\) in
+5400 roles each. With two choices for \(x\), the norms of
+\(H_x\) and the two row-15 residuals have products
+\(65448,6038,84513\) in 10,800 roles each. All these
+norms and the scalar divisions are units on the split
+components at 100279. The computations are in the
+finite free quotient; no auxiliary leading coefficient
+need survive reduction. Thus at \(i_a=9,\ R\ne0\) at
+least two late dead stages are necessary. This does
+not exclude an earlier \(i_a\).
+
+### 15.8. An early paired-block staircase
+
+Continue to assume \(i_a=9,\ R\ne0\) in the pinned mask,
+without fixing the number of late dead rows. For \(k=2,3,4\)
+let \(\mathcal U_k\) be the first \(k\) nonzero live reflected
+clocks in actual reverse order. Call a proper label in
+\(\mathcal U_k\) early-paired if its unique post-\(i_a\)
+dead copy occurs before the \((k+1)\)st nonzero live
+reflected row. There are at most \(k-2\) such pairs.
+
+Write \(W(X)=\prod_{\lambda\ {\rm proper\ shared}}(X-\lambda)\),
+so \(Q=XW\). For \(f\in F_{k+2}^-\), the same proper block
+quantities \(B_f(\lambda)=(AQ(c))_{s_\lambda} f_{s_\lambda}
++JQ(\lambda)f_{i(\lambda)}\) as in §15.6 annihilate powers
+through \(5-k\): pair \(V\in F_6^+\) and \(C^j f\),
+of total grade at most 13, and use the zero clock pools.
+Thus \(W'(\lambda)B_f(\lambda)\) has scalar degree at most
+\(k-3\) on the four proper labels (zero when \(k=2\)).
+
+Take \(P_k(X)=X\prod_{u\in\mathcal U_k}(X-u)\) and the pure
+\(f=NP_k(Y)g-(JP_k)(Y)g\). At an early-paired dead row,
+all past seeds have clocks among \(0,\mathcal U_k\) and
+its own seed is zero, so \(f_{s_\lambda}=0\).
+At its live match, the same marked inputs vanish through
+the diagonal, and \(f_{i(\lambda)}=-JP_k(1-\lambda)b_{i(\lambda)}\).
+Hence \(k-1\) early pairs would make the scalar values
+\[
+       -W'(\lambda)JQ(\lambda)JP_k(1-\lambda)b_{i(\lambda)}
+\]
+fit degree \(k-3\) there. The shared replay checks their
+degree-\((k-2)\) cardinal coefficient is nonzero.
+It obtains live weights by scalar cardinal integrals on
+the eight Lobatto nodes, and covers all unordered
+\(\mathcal U_k\) and marked proper subsets over the
+30 ordered \(1-a,1-b\). Counts are \(480,540,240\),
+with products \(52651,99519,84377\) at 100279.
+The same split ordered-root unit guard lifts the
+coefficients. No activity assumption enters.
+
+**At most one dead stage precedes the third nonzero live
+reflected row.** In the crop up to \(i_b\), each shared
+physical \(F_4^-\) block is a line by \(B_f=0\) and
+\(JQ(\lambda)\ne0\) if there is a late copy, or one live
+read otherwise. Its \(T_d\ne0\) makes the cubic output
+pool functional injective on that line. At each dead
+stage before the third nonzero live, the only earlier
+seed clocks are \(0,u,v\), and the same
+\(f=e^--(u+v)d^-\) as in §15.6 vanishes there and at
+its live match. Two such stages would be at different
+proper labels, making the affine \(T_f/T_d\) identically
+zero. Injectivity contradicts the nonzero \(u\)-read.
+
+**If there are three late dead stages, their third in reverse
+comes after the unique live reflected unit.** In this case
+\(i_b=11\) by the six later live rows. Otherwise
+let \(k\) count the nonzero live reflected reads before
+this third dead stage. Rows 19,18 are already live, so
+\(k\ne0,1\). The literal reflected zero is not counted,
+and the live reflected unit belongs to the five shared
+clocks and has not been seen. Thus \(2\le k\le4\) and
+all \(k\) seen labels are proper. The three dead labels
+are distinct proper clocks, at most \(4-k\) outside
+\(\mathcal U_k\); hence at least \(k-1\) are early-paired.
+This contradicts the staircase. Neither reflected endpoint
+is a post-\(i_a\) dead label, so the order is strict.

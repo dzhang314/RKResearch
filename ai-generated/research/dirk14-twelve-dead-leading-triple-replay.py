@@ -1,5 +1,5 @@
-"""Exact reflected leading-triple and fifth-row copy guards for DIRK14."""
-from itertools import permutations
+"""Exact reflected prefix, one-late copies, and early-pair guards for DIRK14."""
+from itertools import combinations, permutations
 from math import isqrt
 
 p=100279
@@ -9,9 +9,54 @@ assert all(p%k for k in range(2,isqrt(p)+1))
 
 inv=[0]*p
 inv[1]=1
-for j in range(2,p):inv[j]=-(p//j)*inv[p%j]%p
+for j in range(2,p):
+    inv[j]=-(p//j)*inv[p%j]%p
+
+class Q2:
+    """A residue a+bq in the current monic quadratic quotient."""
+    __slots__=('a','b')
+    f0=f1=0
+
+    def __init__(self,a=0,b=0):
+        self.a,self.b=a%p,b%p
+
+    def __add__(x,y):
+        if not isinstance(y,Q2):
+            return Q2(x.a+y,x.b)
+        return Q2(x.a+y.a,x.b+y.b)
+
+    __radd__=__add__
+
+    def __neg__(x):
+        return Q2(-x.a,-x.b)
+
+    def __sub__(x,y):
+        return x+(-y)
+
+    def __rsub__(x,y):
+        return y+(-x)
+
+    def __mul__(x,y):
+        if not isinstance(y,Q2):
+            return Q2(x.a*y,x.b*y)
+        k=x.b*y.b
+        return Q2(x.a*y.a-x.f0*k,x.a*y.b+x.b*y.a-x.f1*k)
+
+    __rmul__=__mul__
+
+    def __mod__(x,prime):
+        assert prime==p
+        return x
+
+    def norm(x):
+        return (x.a*x.a-x.f1*x.a*x.b+x.f0*x.b*x.b)%p
+
+    def inverse(x):
+        return Q2(x.a-x.f1*x.b,-x.b)*I(x.norm())
 
 def I(x):
+    if isinstance(x,Q2):
+        return x.inverse()
     x%=p
     assert x
     return inv[x]
@@ -25,17 +70,21 @@ def hull(xs):
 
 def at(f,x):
     out=0
-    for a in reversed(f):out=(out*x+a)%p
+    for a in reversed(f):
+        out=(out*x+a)%p
     return out
 
-def J(f):return [0]+[a*I(j+1)%p for j,a in enumerate(f)]
-def dot(a,b):return sum(x*y for x,y in zip(a,b))%p
+def J(f):
+    return [0]+[a*I(j+1)%p for j,a in enumerate(f)]
+
+def dot(a,b):
+    return sum(x*y for x,y in zip(a,b))%p
+
 def card(xs):
     polys=[]
     for x in xs:
         h=hull([y for y in xs if y!=x])
-        i=I(at(h,x))
-        polys.append([a*i%p for a in h])
+        polys.append([a*I(at(h,x))%p for a in h])
     return polys
 
 def det(A):
@@ -44,20 +93,33 @@ def det(A):
     out=1
     for j in range(n):
         i=next((i for i in range(j,n) if A[i][j]),None)
-        if i is None:return 0
-        if i!=j:A[i],A[j],out=A[j],A[i],-out
+        if i is None:
+            return 0
+        if i!=j:
+            A[i],A[j],out=A[j],A[i],-out
         v=A[j][j]
         out=out*v%p
         for i in range(j+1,n):
             k=A[i][j]*I(v)%p
-            for z in range(j,n):A[i][z]=(A[i][z]-k*A[j][z])%p
+            for z in range(j,n):
+                A[i][z]=(A[i][z]-k*A[j][z])%p
     return out
 
 def interp(values):
     m=len(values)
-    xs=list(range(1,m+1))
-    cols=card(xs)
+    cols=card(list(range(1,m+1)))
     return [sum(c[j]*b for c,b in zip(cols,values))%p for j in range(m)]
+
+def grade5(row,slots,d,x,read_d=None):
+    # read_d is needed only for a repeated physical slot in the prefix.
+    if read_d is None:
+        read_d=[d[t] for t in slots]
+    return ((dot(row,[t**4 for t in slots])-x**5*I(5))%p,
+            dot(row,[t*e for t,e in zip(slots,read_d)]))
+
+def scalar_row(cardinals,x,d,e,f=0):
+    return [(at(J(l),x)+l[2]*d+l[3]*e+(l[4]*f if len(l)>4 else 0))%p
+            for l in cardinals]
 
 assert len(set(proper)|{0,1})==8
 assert [429*x%p for x in hull(proper)]==[x%p for x in D]
@@ -65,6 +127,19 @@ counts=[0,0,0]
 products=[1,1,1]
 clean_count=0
 clean_product=1
+late_counts=[0]*6
+late_products=[1]*6
+early_counts=[0]*3
+early_products=[1]*3
+full_nodes=[0,1]+proper
+weights={x:at(J(f),1) for x,f in zip(full_nodes,card(full_nodes))}
+assert all(weights.values())
+
+def record(i,z,role):
+    assert z,(i,role)
+    late_counts[i]+=1
+    late_products[i]=late_products[i]*z%p
+
 for h,R in permutations(proper,2):
     shared=[1]+[x for x in proper if x not in (h,R)]
     support=[0,R]+shared
@@ -75,90 +150,169 @@ for h,R in permutations(proper,2):
         omega[x]=at(J(f),R)*I(at(f,x))%p
         Hprime[x]=at(hull([t for t in shared if t!=x]),x)
         assert omega[x] and Hprime[x]
+    # Forward and reflected scalar hulls for the early paired-block staircase.
+    proper_forward=[(1-x)%p for x in shared if x!=1]
+    Q=hull([0]+proper_forward)
+    scale={}
+    for x in shared:
+        if x!=1:
+            lam=(1-x)%p
+            W1=at(hull([z for z in proper_forward if z!=lam]),lam)
+            scale[x]=W1*at(J(Q),lam)*weights[lam]%p
+            assert scale[x]
+    for k in (2,3,4):
+        for seed_clocks in combinations(shared,k):
+            JP=J(hull([0]+list(seed_clocks)))
+            for marked in combinations([t for t in seed_clocks if t!=1],k-1):
+                z=sum(scale[t]*at(JP,t)*I(at(hull([s for s in marked if s!=t]),t))
+                      for t in marked)%p
+                assert z,(h,R,k,seed_clocks,marked)
+                early_counts[k-2]+=1
+                early_products[k-2]=early_products[k-2]*z%p
     for u,v,w in permutations(shared,3):
-        Qv=card([0,u,v]); JQv=[at(J(f),v) for f in Qv]
-        Qw=card([0,u,v,w]); JQw=[at(J(f),w) for f in Qw]
+        uv=[0,u,v]
+        uvw=[0,u,v,w]
+        Qv=card(uv)
+        Qw=card(uvw)
         phi=card([u,v,w])
         base=omega[u]*Hprime[u]*pow(u,3,p)*I(6)%p
         clean={x:base*I(omega[x]*Hprime[x])%p for x in shared}
         following=[t for t in shared if t not in (u,v,w)]
         assert len(following)==2
         for matched,mu in enumerate((u,v,w)):
-            for x in following:
-                slots=[0,u,v,w,mu,x]
+            role=(h,R,u,v,w,mu)
+            mu_i=matched+1
+            def leading(q):
+                d={0:0}
+                for t in shared:
+                    d[t]=clean[t]*(1 if t==mu else q)%p if mu==u \
+                         else clean[t]*(I(q) if t==mu else 1)%p
+                du,dv,dw=[d[t] for t in (u,v,w)]
+                row1=[u*I(2)%p]*2
+                row2=[(at(J(f),v)+dv*f[2])%p for f in Qv]
+                Eu=pow(u,4,p)*I(4)%p
+                Ev=(dot(row2,[t**3 for t in uv])-v**4*I(4))%p
+                Zu=dot(row1,[0,du])
+                Zv=dot(row2,[0,du,dv])
+                def target(y):
+                    a=(v-y)*I(du)*I(v-u)*d[y]
+                    b=(y-u)*I(dv)*I(v-u)*d[y]
+                    return (a*Eu+b*Ev)%p,(a*Zu+b*Zv)%p
+                Ew,Zw=target(w)
+                row3=scalar_row(Qw,w,dw,Ew)
+                fstar=(dot(row3,[0,du,dv,dw])-Zw)%p
+                return d,[row1,row2,row3],target,fstar
+
+            samples=[leading(q) for q in range(1,7)]
+            Fvalues=[row[-1]*pow(q,matched,p)%p for q,row in enumerate(samples,1)]
+            F=interp(Fvalues[:3])
+            assert [at(F,q) for q in (4,5,6)]==Fvalues[3:]
+            assert Fvalues[0]
+            if matched==0:
+                Vand=det([[pow(t,i,p) for t in uvw] for i in range(4)])
+                z=-Vand*Fvalues[0]%p
+                assert z
+                clean_count+=1
+                clean_product=clean_product*z%p
+                if w!=1:
+                    # The two leading live rows are clean at s=17.  At
+                    # the dead clock w the pure e-(u+v)d must pool to zero.
+                    d,_,target,_=samples[0]
+                    record(5,(target(w)[0]*I(d[w])-u-v)%p,role)
+
+            # For matched==2 the unit leading coefficient is additionally
+            # the inactive residual at t=1/q=0 with live w pure reads zero.
+            c=I(F[2])
+            Q2.f0,Q2.f1=F[0]*c%p,F[1]*c%p
+
+            # Keep the original physical-16 augmented determinants.
+            copy_slots=uvw+[mu]
+            grades=[]
+            for q,(d,rows,target,_) in enumerate(samples,1):
+                # Copy: zero cubic, quartic and Ad, but not grade five.
+                row4=[at(J(f),mu) for f in Qw]+[0]
+                early=-sum(row4[j]*d[t] for j,t in enumerate(uvw)
+                           if j!=mu_i)*I(d[mu])%p
+                row4[4]=(row4[mu_i]-early)%p
+                row4[mu_i]=early
+                before=[grade5(row,uvw[:len(row)],d,t) for t,row in zip((u,v,w),rows)]
+                copy=grade5(row4,copy_slots,d,mu,[d[t] for t in uvw]+[0])
+                ratios=[[(f[k]+((I(q)-1)*copy[k] if t==mu else 0))*I(d[t])%p
+                         for t,f in zip((u,v,w),before)] for k in (0,1)]
+                grades.append(ratios)
+
+            q=Q2(0,1)
+            record(0,q.norm(),role)
+            record(1,(1-q).norm(),role)
+            d,rows,target,fstar=leading(q)
+            assert (fstar.a,fstar.b)==(0,0)
+            for x,y in (tuple(following),tuple(reversed(following))):
+                slots=copy_slots+[x]
                 cp=[[pow(t,i,p) for t in slots] for i in range(5)]
                 L=[at(f,x) for f in phi]
-                Fvalues=[]
                 Gvalues=[]
-                for q in range(1,7):
-                    Delta={}
-                    for z in shared:
-                        Delta[z]=clean[z]*(1 if z==mu else q)%p if mu==u \
-                                  else clean[z]*(I(q) if z==mu else 1)%p
-                    du,dv,dw,dx=[Delta[y] for y in (u,v,w,x)]
-                    ds=[0,du,dv,dw,0,dx]
-                    row0=[0]*5
-                    row1=[u*I(2)%p,u*I(2)%p,0,0,0]
-                    row2=[(j+dv*f[2])%p for j,f in zip(JQv,Qv)]+[0,0]
-                    Eu=(dot(row1,cp[3][:5])-pow(u,4,p)*I(4))%p
-                    Ev=(dot(row2,cp[3][:5])-pow(v,4,p)*I(4))%p
-                    Zu,Zv=dot(row1,ds[:5]),dot(row2,ds[:5])
-                    def ratio_extend(y,Eu,Ev):
-                        return ((v-y)*Eu*I(du)+(y-u)*Ev*I(dv))*I(v-u)*Delta[y]%p
-                    Ew,Zw=ratio_extend(w,Eu,Ev),ratio_extend(w,Zu,Zv)
-                    row3=[(j+dw*f[2]+Ew*f[3])%p for j,f in zip(JQw,Qw)]+[0]
-                    first=(dot(row3,ds[:5])-Zw)%p
-                    fclear=first*pow(q,matched,p)%p
-                    if q==1:
-                        assert fclear
-                        if matched==0 and x==following[0]:
-                            # The split disappears at q=1.  Recover the clean
-                            # 5x5 augmented determinant by its 4x4 Schur pivot.
-                            Vand=det([row[:4] for row in cp[:4]])
-                            z=-Vand*fclear%p
-                            assert z
-                            clean_count+=1
-                            clean_product=clean_product*z%p
-                    Fvalues.append(fclear)
-                    # Actual duplicate physical row. Its entire F4 read is zero
-                    # after the causal shear, not just the cubic part.
-                    row4=[at(J(f),mu) for f in Qw]+[0]
-                    mu_i=matched+1
-                    early=-sum(row4[j]*ds[j] for j in range(4) if j!=mu_i)*I(Delta[mu])%p
-                    row4[4]=(row4[mu_i]-early)%p
-                    row4[mu_i]=early
-                    rows=[row0,row1,row2,row3,row4]
-                    K=[dot(row,[t*d%p for t,d in zip(slots[:5],ds[:5])]) for row in rows]
-                    E5=[(dot(row,cp[4][:5])-pow(slots[j],5,p)*I(5))%p
-                        for j,row in enumerate(rows)]
-                    def next_target(profile):
-                        ratios=[(profile[j]+((I(q)-1)*profile[4] if j==mu_i else 0))*I(Delta[y])%p
-                                for j,y in enumerate([u,v,w],1)]
-                        return dot(L,ratios)*dx%p
-                    Ex,Zx=ratio_extend(x,Eu,Ev),ratio_extend(x,Zu,Zv)
-                    rhs=[x,x*x*I(2),(x**3*I(3)+dx),
-                         x**4*I(4)+Ex,x**5*I(5)+next_target(E5),
-                         Zx,next_target(K)]
-                    rows=cp+[ds,[t*d%p for t,d in zip(slots,ds)]]
-                    g=det([y+[c] for y,c in zip(rows,rhs)])
-                    Gvalues.append(g*(1 if matched==0 else q*q)%p)
-                F=interp(Fvalues[:3])
+                for n,(dq,_,targetq,_) in enumerate(samples,1):
+                    dx=dq[x]
+                    ex,zx=targetq(x)
+                    ds=[dq[t] for t in uvw]+[0,dx]
+                    K,E5=[dot(L,rs)*dx%p for rs in reversed(grades[n-1])]
+                    rhs=[x,x*x*I(2),x**3*I(3)+dx,x**4*I(4)+ex,
+                         x**5*I(5)+E5,zx,K]
+                    test=cp+[ds,[t*dj%p for t,dj in zip(slots,ds)]]
+                    g=det([row+[b] for row,b in zip(test,rhs)])
+                    Gvalues.append(g*(1 if matched==0 else n*n)%p)
                 G=interp(Gvalues[:5])
-                assert [at(F,q) for q in (4,5,6)]==Fvalues[3:]
                 assert at(G,6)==Gvalues[5]
-                # For matched==2 this is also the inactive-copy read:
-                # evaluate F_*(1/t) at t=0 with the live w pure reads zero.
-                c=I(F[2]) # degree exactly 2, leading coefficient unit
-                f0,f1=F[0]*c%p,F[1]*c%p
                 for j in (4,3,2):
-                    G[j-1]=(G[j-1]-G[j]*f1)%p
-                    G[j-2]=(G[j-2]-G[j]*f0)%p
-                a,b=G[:2]
-                detmul=(a*a-a*b*f1+b*b*f0)%p
-                assert detmul,(h,R,u,v,w,mu,x)
+                    G[j-1]=(G[j-1]-G[j]*Q2.f1)%p
+                    G[j-2]=(G[j-2]-G[j]*Q2.f0)%p
+                detmul=Q2(*G[:2]).norm()
+                assert detmul,role+(x,)
                 counts[matched]+=1
                 products[matched]=products[matched]*detmul%p
+
+                # For copies at 14 or 15, physical row 16 is instead
+                # the unique live x. Solve its fifth actual input.
+                xx=uvw+[x]
+                ex,zx=target(x)
+                B=scalar_row(Qw,x,d[x],ex)
+                Lx=[at(f,x) for f in Qw]
+                known=[d[t] for t in uvw]
+                pivot=d[x]-dot(Lx,known)
+                record(2,pivot.norm(),role+(x,))
+                diag=(zx-dot(B,known))*I(pivot)
+                rowx=[b-diag*l for b,l in zip(B,Lx)]+[diag]
+                profiles={t:grade5(row,xx[:len(row)],d,t)
+                          for t,row in zip((u,v,w,x),rows+[rowx])}
+                other=[t for t in (u,v,w,x) if t!=mu]
+                QU=card(other)
+                QX=card(xx)
+                for i,z in enumerate((mu,y),3):
+                    result=[]
+                    Lz=[at(f,z) for f in QU]
+                    for k in (0,1):
+                        rho=dot(Lz,[profiles[t][k]*I(d[t]) for t in other])
+                        if z==mu:
+                            result.append(q*(d[mu]*rho-profiles[mu][k])*I(1-q))
+                        else:
+                            result.append(d[z]*rho)
+                    dz,ez,zz=(0,0,0) if z==mu else (d[z],*target(z))
+                    Bz=scalar_row(QX,z,dz,ez,result[0])
+                    Lz=[at(f,z) for f in QX]
+                    Cd=[t*d[t] for t in xx]
+                    H0=dz-dot(Lz,[d[t] for t in xx])
+                    H1=z*dz-dot(Lz,Cd)
+                    Z0=dot(Bz,[d[t] for t in xx])
+                    Z1=dot(Bz,Cd)
+                    residual=H0*(result[1]-Z1)-H1*(zz-Z0)
+                    record(i,residual.norm(),role+(x,))
+
 assert (clean_count,clean_product)==(1800,60978)
 print("clean actual three-row counts and product:",clean_count,clean_product)
 assert counts==[3600,3600,3600] and products==[95111,95111,95111]
-print("fifth-physical-row local quotient counts and products:", counts,products,products[0]*products[1]*products[2]%p)
+print("fifth-physical-row local quotient counts and products:",counts,products,products[0]*products[1]*products[2]%p)
+assert late_counts==[5400,5400,10800,10800,10800,1440]
+assert late_products==[41223,34020,65448,6038,84513,11669]
+print("q, 1-q, earlier-row pivot, positions 15/14, and position 17:",late_counts,late_products)
+assert early_counts==[480,540,240] and early_products==[52651,99519,84377]
+print("early-pair hulls k=2,3,4:",early_counts,early_products)

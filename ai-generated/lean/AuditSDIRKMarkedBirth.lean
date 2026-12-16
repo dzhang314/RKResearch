@@ -1,0 +1,12 @@
+module
+
+import RKCert.ReviewedNative.SDIRKMarkedBirth
+
+open RKResearch.Certified.PaidClockWeightSchedule RKResearch.Certified.SDIRKReusableCohorts
+
+#check @eval_sampleGramGate_image
+#check @exists_paid_birth_coefficients_on_boxes
+#check @exists_paidMarked199_on_field
+#print axioms eval_sampleGramGate_image
+#print axioms exists_paid_birth_coefficients_on_boxes
+#print axioms exists_paidMarked199_on_field

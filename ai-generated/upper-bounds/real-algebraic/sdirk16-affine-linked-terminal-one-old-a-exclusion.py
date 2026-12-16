@@ -75,18 +75,23 @@ def old_model(a,u,R,old):
     BR=sub(mul(Cn,UR),scale(FR,2*H))
     return BR,UR,Fs
 
-def kernel_models_b(a,u,R,RP,V):
+def kernel_models(a,u,R,RP,V,terminal_a=False):
     one,peval,sep,scale,sub=(u[k]for k in ("one","peval","sep","scale","sub"))
     old=old_polys(a,u)
-    b,D,S2,E,H=old[:5]
-    rs=peval(R,a)
-    A=old_model(a,u,sub(scale(RP,rs),scale(R,peval(RP,a))),old)[0]
-    B=old_model(a,u,sub(scale(V,rs),scale(R,peval(V,a))),old)[0]
-    r=one/sep(D*S2*(a-1)**2)
-    Ga=a**5-14*a**4+60*a**3-90*a*a+45*a-6
-    return scale(A,r),scale(B,r),H*(a-1)**2*(a-2)*Ga*E**2*rs**2
+    b,D,S2,E,H,Gb=old[:6]
+    d=b if terminal_a else a
+    rs=peval(R,d)
+    A=old_model(a,u,sub(scale(RP,rs),scale(R,peval(RP,d))),old)[0]
+    B=old_model(a,u,sub(scale(V,rs),scale(R,peval(V,d))),old)[0]
+    r=one/sep(D*S2*(a-1)**2*(E if terminal_a else one))
+    if terminal_a:
+        den=H*(a-1)**2*Gb*rs**2
+    else:
+        Ga=a**5-14*a**4+60*a**3-90*a*a+45*a-6
+        den=H*(a-1)**2*(a-2)*Ga*E**2*rs**2
+    return scale(A,r),scale(B,r),den
 
-def rows(a,u,R,receipts=False,include_BR=False,tau_b=False):
+def rows(a,u,R,receipts=False,include_BR=False,tau_b=False,terminal_a=False):
     (one,z,peval,sep,add,mul,scale,sub,quo,M)=(
         u[k] for k in ("one","zero","peval","sep","add","mul","scale","sub","quo","M"))
     old=old_polys(a,u)
@@ -103,7 +108,8 @@ def rows(a,u,R,receipts=False,include_BR=False,tau_b=False):
     L=Kn if tau_b else K0
     Gc=sc(2*H,xd) if tau_b else [-Gb*(a-4),-Gb]
     LL=[M(p)for p in (mul(Q,L),U0(mul(Q,L)),mul(Q,P),U0(mul(Q,P)))]
-    DD=[M(mul([-one,one],mu(p)))for p in (mul(xd,L),U0(mul(xd,L)),Q,U0(Q))]
+    T=a if terminal_a else one
+    DD=[M(mul([-T,one],mu(p)))for p in (mul(xd,L),U0(mul(xd,L)),Q,U0(Q))]
     fr=[Gc,U0(Gc),Cn,U0(Cn)]
     def det3(l,v,g):
         return add(sc(l[0]*v[1]-l[1]*v[0],g[2]),sc(l[1]*v[2]-l[2]*v[1],g[0]),sc(l[2]*v[0]-l[0]*v[2],g[1]))
@@ -158,7 +164,7 @@ def rows(a,u,R,receipts=False,include_BR=False,tau_b=False):
     sh=[2*one,one]
     p0=add(c0,mul(sh,c1),mul(mul(sh,sh),c2))
     p1=add(c1,sc(2*one,mul(sh,c2)))
-    if tau_b:p0,p1,c2=fit(p0,6),fit(p1,5),fit(c2,4)
+    if tau_b or terminal_a:p0,p1,c2=fit(p0,6),fit(p1,5),fit(c2,4)
     P0,P1,P2=[sc(one/sep(D*S2),f)for f in (p0,p1,c2)]
     N=fit(add(mul(sub(mul(P2,C0),mul(C2,P0)),k2),
               mul(sub(mul(P2,C1),mul(C2,P1)),k3)),9)
@@ -191,6 +197,7 @@ def rows(a,u,R,receipts=False,include_BR=False,tau_b=False):
     else:
         numer=add(sc(kd,mh),sc(2*D*cs,mul(f,dd)))
         cutw=sub(sc(kd,mul(mul(BR,hg),sumread)),mul(numer,cutb))
+        if terminal_a:cutw=sc(-one/sep(D*S2**2),cutw)
     return (*main,cutb,cutw)
 
 def resultant(f,g,u):
@@ -381,12 +388,12 @@ def y_guard(a,u,data,CPA):
     # roots (degrees 5,6), as in the tracked fixed-a proof.
     return fit(Ju,14)
 
-def read_third(a,y,z,u,data,w_given=None,tau_b=False):
+def read_third(a,y,z,u,data,w_given=None,tau_b=False,terminal_a=False):
     (one,zero,sep,margin,peval,add,sub,mul,scale,M,RT,mu)=(
       u[k] for k in ("one","zero","sep","margin","peval","add","sub","mul","scale","M","RT","mu"))
     b=2*a-1;old=(one,a,b)
     K,C,ga,Q,model,_=data(u,old)
-    R=RT(one);f=mu(K)
+    R=RT(a if terminal_a else one);f=mu(K)
     UR,BR=model(R); FR=sub(mul(C,UR),BR)
     q=[M([zero]*i+Q)for i in range(4)]
     O=[q[2]**2-q[1]*q[3],q[0]*q[3]-q[1]*q[2],q[1]**2-q[0]*q[2]]
@@ -419,17 +426,29 @@ def read_third(a,y,z,u,data,w_given=None,tau_b=False):
     return "third",0,margin(cb),margin(cw)
 
 
-def old_cover(tau_b=False):
+def unused_old_terminal_poly(u,tau_b=False,terminal_a=False):
+    one,zero,RT,add,mul=(u[k]for k in ("one","zero","RT","add","mul"))
+    if tau_b:return RT(one)
+    R=[([r] if not terminal_a else list(v))for r,v in zip(RT(one),zip(u["R0"],u["R1"],u["R2"]))]
+    out=R[-1]
+    for v in R[-2::-1]:out=add(mul(out,[-one,2*one]),v)
+    return out
+
+def old_cover(tau_b=False,terminal_a=False):
     u,data,Ball,pr=setup(4608)
     one,zero,sep,peval,cover,tighten,margin=(u[k]for k in ("one","zero","sep","peval","cover","tighten","margin"))
-    R=u["RT"](one)
-    cw,cn,ck,ng,no=(40,45,20,52,277) if tau_b else (34,39,17,40,307)
+    RT,VT=u["RT"],u["VT"]
+    R=RT(one)
+    extended=tau_b or terminal_a
+    cw,cn,ck,ng,no,thd=((40,45,20,51,307,6) if terminal_a else
+                         (40,45,20,52,277,4) if tau_b else (34,39,17,40,307,4))
     # The exact old factors and caps are proved in the note; no
     # small coefficient or suspect clock is removed numerically.
     a0=-160*one/16+one/512;h=one/16
     times=monotonic(); v=[]
     e0=-4*one+one/512;eh=one/4
-    small=[rows(e0+j*eh,u,R,tau_b=tau_b) for j in range(cn+1)]
+    small=[rows(a,u,RT(a) if terminal_a else R,tau_b=tau_b,terminal_a=terminal_a)
+            for a in (e0+j*eh for j in range(cn+1))]
     dec=[]
     for k,c in enumerate((8,10)):
         coeffs=[newton([ss[k][j]for ss in small],e0,eh,u)for j in range(c)]
@@ -440,9 +459,9 @@ def old_cover(tau_b=False):
     kc=[]
     for i,num in ((2,3),(3,4)):
         kc.append([newton([ss[2][i][j]for ss in small[:ck+1]],e0,eh,u)for j in range(num)])
-    theta=newton([x[-2]for x in small[:5]],e0,eh,u)
-    infinity=u['add'](kc[0][2],kc[1][3]) if tau_b else None
-    if tau_b:sep(infinity[-1])
+    theta=newton([x[-2]for x in small[:thd+1]],e0,eh,u)
+    infinity=u['add'](kc[0][2],kc[1][3]) if extended else None
+    if extended:sep(infinity[-1])
     def old(a):
         Gd=(a**5-14*a**4+60*a**3-90*a*a+45*a-6 if tau_b else 2*a**3-14*a*a+23*a-9)
         return (a-1)**3*(a-2)**2*(a-3),Gd,peval(theta,a)
@@ -457,31 +476,30 @@ def old_cover(tau_b=False):
     B40=newton([graph_value(a0+j*h)for j in range(ng+1)],a0,h,u)
     for a in (31*one/128,971*one/128,100*one):
         assert (peval(B40,a)-graph_value(a)).contains0()
-    if tau_b:
-        VT,RT=u["VT"],u["RT"]
-        V=VT(one)
+    Bp=unused_old_terminal_poly(u,tau_b=tau_b,terminal_a=terminal_a)
+    B32=u["quo"](u["quo"](B40,Bp),Bp)
+    Gd=[-9*one,23*one,-14*one,2*one]
+    if extended:
+        if tau_b:
+            e=[-17*one,39*one,-24*one,4*one]
+            B32=u["quo"](u["quo"](B32,e),e)
+            Gd=[-6*one,45*one,-90*one,60*one,-14*one,one]
+        assert len(B32)==(40 if terminal_a else 39)
         def ker_value(a):
-            A,B,den=kernel_models_b(a,u,R,RT(2*a-1),V)
+            T=a if terminal_a else one
+            P=RT(one) if terminal_a else RT(2*a-1)
+            A,B,den=kernel_models(a,u,RT(T),P,VT(T),terminal_a=terminal_a)
             q=resultant(A,B,u)
             assert q is not None
             return q/sep(den)
-        ker=newton([ker_value(a0+j*h)for j in range(17)],a0,h,u)
+        ker=newton([ker_value(a0+j*h)for j in range(16 if terminal_a else 17)],a0,h,u)
         sep(ker[-1])
         for a in (one/16,27*one/16,83*one/32,101*one/32):
             assert (peval(ker,a)-ker_value(a)).contains0()
-    if tau_b:
-        e=[-17*one,39*one,-24*one,4*one]
-        B32=B40
-        for p in (R,R,e,e):B32=u["quo"](B32,p)
-        assert len(B32)==39
-        u["quo"](B32,ker)  # Same sealed head: K16 is part of this restore.
-        restore=[theta,[-6*one,45*one,-90*one,60*one,-14*one,one],B32,infinity]
+        u["quo"](B32,ker)  # Kernel factor needs no further restore.
+        restore=[theta,Gd,B32,infinity]
     else:
-        Bp=R[-1:]
-        for v0 in R[-2::-1]:
-            Bp=u["add"](u["mul"](Bp,[-one,2*one]),[v0])
-        B32=u["quo"](u["quo"](B40,Bp),Bp)
-        restore=[theta,[-9*one,23*one,-14*one,2*one],B32]
+        restore=[theta,Gd,B32]
     print("component and graph polynomial interpolation",monotonic()-times,flush=True)
     def value(a):
         C0,C1=[[peval(p,a)for p in cc]for cc in dec]
@@ -493,7 +511,8 @@ def old_cover(tau_b=False):
             ss=ap["sylvester"]([[v]for v in C0],[[v]for v in C1])
             p=pr["numeric_det"]([[v[0]for v in r]for r in ss])
         fac=H**27*(3*a-5)**2*Gb**6*th**2*peval(B40,a)**2
-        if tau_b:fac*=(a-2)**6*(4*a**3-24*a*a+39*a-17)**4*peval(infinity,a)**2*peval(ker,a)**2
+        if extended:fac*=peval(infinity,a)**2*peval(ker,a)**2
+        if tau_b:fac*=(a-2)**6*(4*a**3-24*a*a+39*a-17)**4
         return p/sep(fac)
     for i in range(no+1):
         v.append(value(a0+i*h))
@@ -519,25 +538,31 @@ def old_cover(tau_b=False):
     polys=[[],*[list(map(clip,v))for v in restore]]
     seen=[sum(mode==j for _,mode in boxes)for j in range(len(restore)+1)]
     if tau_b:
-        assert len(seen)==5 and seen[1]==2 and seen[2]==5 and seen[4]==10
+        assert len(seen)==5 and seen[1:]==[2,5,24,10]
+        print('Core/restore box counts:',seen,flush=True)
+    elif terminal_a:
+        assert len(seen)==5 and seen[1:]==[4,3,21,10]
         print('Core/restore box counts:',seen,flush=True)
     else:assert seen==[145,2,3,22]
     return denbits,boxes,polys
 
-def lift_old(denbits,boxes,polys,tau_b=False):
+def lift_old(denbits,boxes,polys,tau_b=False,terminal_a=False):
     u,data,Ball,pr=setup(1536)
     one,zero,sep,peval,cover,tighten,margin=(u[k]for k in ("one","zero","sep","peval","cover","tighten","margin"))
     R=u["RT"](one)
     times=monotonic()
     e0=-4*one+one/512;eh=one/4
-    da,db,dk,dp,dd,dw=(40,45,20,19,40,60) if tau_b else (34,39,17,16,37,64)
-    more=[rows(e0+j*eh,u,R,True,tau_b=tau_b) for j in range(dw+1)]
+    RT=u["RT"]
+    da,db,dk,dp,dd,dw,dc=((40,45,20,17,42,63,8) if terminal_a else
+                          (40,45,20,19,40,60,6) if tau_b else (34,39,17,16,37,64,6))
+    more=[rows(a,u,RT(a) if terminal_a else R,True,tau_b=tau_b,terminal_a=terminal_a)
+          for a in (e0+j*eh for j in range(dw+1))]
     def tab(f,ny,na):
         return [newton([(v[j] if j<len(v)else zero) for v in (f(r)for r in more[:na+1])],e0,eh,u)
                 for j in range(ny+1)]
     raw_tables=[tab(lambda row:row[0],7,da),tab(lambda row:row[1],9,db)]
     raw_tables+=[tab(lambda row,i=i:row[2][i],n,dk)for i,n in enumerate((4,5,2,3))]
-    raw_tables+=[tab(lambda row,i=i,j=j:row[i][j],n,d)for i,d,ns in ((3,6,(2,2,1)),(4,dp,(6,5,4)))for j,n in enumerate(ns)]
+    raw_tables+=[tab(lambda row,i=i,j=j:row[i][j],n,d)for i,d,ns in ((3,dc,(2,2,1)),(4,dp,(6,5,4)))for j,n in enumerate(ns)]
     raw_tables+=[tab(lambda row:row[-2],6,dd),tab(lambda row:row[-1],11,dw)]
     def tightval(P,x):
         m=(x.lo+x.hi)//2
@@ -550,17 +575,14 @@ def lift_old(denbits,boxes,polys,tau_b=False):
     rb=lambda t:Ball(t[0]<<up,t[1]<<up)
     olds=[list(map(rb,p))for p in polys]
     aa=[(rb(t),olds[mode],mode)for t,mode in boxes]
-    Bp=R
-    if not tau_b:
-        Bp=R[-1:]
-        for v in R[-2::-1]:Bp=u["add"](u["mul"](Bp,[-one,2*one]),[v])
+    Bp=unused_old_terminal_poly(u,tau_b=tau_b,terminal_a=terminal_a)
     cnt=[0,0,0,0,0,0]
     nc=sum(mode==0 for _,_,mode in aa)
     bad=[];tail=[]; core=None
     for i,(a0,ap,mode) in enumerate(aa):
         if i==nc:
             core=cnt[:]
-            if tau_b:print("Core",nc,"old boxes; paid lift counts",core,"bad / tail",len(bad),len(tail),flush=True)
+            if tau_b or terminal_a:print("Core",nc,"old boxes; paid lift counts",core,"bad / tail",len(bad),len(tail),flush=True)
             else:
                 assert core==[13,0,0,26,26,0] and not bad and not tail,(core,bad,tail)
                 print("Core 145 old boxes: 13 joint bands and 26 strict early cuts.",flush=True)
@@ -572,7 +594,7 @@ def lift_old(denbits,boxes,polys,tau_b=False):
             bad.append((i,"old guard",a0))
             print("bad",bad[-1],flush=True)
             continue
-        W,N,k,Cpa,PP,Op,th,lam,cutb,cutw=rows(a,u,R,True,tau_b=tau_b)
+        W,N,k,Cpa,PP,Op,th,lam,cutb,cutw=rows(a,u,RT(a) if terminal_a else R,True,tau_b=tau_b,terminal_a=terminal_a)
         W,N,*rest=map(lambda p:eval_a(p,a),raw_tables)
         k0,k1,d,n,*rest=rest
         Cpa=rest[:3];PP=rest[3:6];cutb,cutw=rest[6:]
@@ -607,7 +629,7 @@ def lift_old(denbits,boxes,polys,tau_b=False):
                 W=quo(W,g)
         elif mode==4:
             # Only the exactly vanishing first-clock infinity coefficients.
-            assert tau_b and W[-1].contains0() and N[-1].contains0()
+            assert (tau_b or terminal_a) and W[-1].contains0() and N[-1].contains0()
             W,N=W[:-1],N[:-1]
         pp,qq=(W,N)if margin(W[-1])else (N,W)
         yy=joint_cover(pp,qq,Ball,either=(cutb,cutw))
@@ -685,18 +707,20 @@ def lift_old(denbits,boxes,polys,tau_b=False):
                 if margin(peval(CC,vv))or margin(peval(EE,vv))or margin(zden*vv-znum):
                     cnt[4]+=1
                     continue
-                rc=read_third(a,y,z,u,data,w_given,tau_b=tau_b)
+                rc=read_third(a,y,z,u,data,w_given,tau_b=tau_b,terminal_a=terminal_a)
                 if rc[0]=="early":cnt[4]+=1
                 elif (cb0 or rc[2]) and (cw0 or rc[3]):cnt[5]+=1
                 else:tail.append((i,a,y,z,rc,bool(cb0),bool(cw0)))
                 print("lift",i,mode,a,y,z,rc[0],bool(rc[2]),bool(rc[3]),flush=True)
         if i%4==0:print("processed",i,mode,cnt,monotonic()-times,flush=True)
     assert core is not None and cnt[2]==0 and not bad and not tail,(cnt,bad,tail)
-    if tau_b:
+    if terminal_a:
+        print("Affine zero-mask terminal a, penultimate 1: all joint and paid lifts cut.",cnt,flush=True)
+    elif tau_b:
         print("Affine zero-mask terminal 1, penultimate b: all joint and paid lifts cut.",cnt,flush=True)
     else:
         print("Affine zero-mask terminal 1, penultimate a: 145+2+3+22 old boxes; all joint and paid lifts cut.",cnt,flush=True)
-def check_formal_residue(tau_b=False):
+def check_formal_residue(tau_b=False,terminal_a=False):
     p=1000033
     from math import isqrt
     assert all(p%d for d in range(2,isqrt(p)+1))
@@ -763,7 +787,15 @@ def check_formal_residue(tau_b=False):
     from itertools import product
     mrows=[[mm[i+j] for j in range(5)] for i in range(3)]+[[mm[i+j+1]/(j+1)for j in range(5)]for i in range(2)]
     di=sep(det(mrows))
-    R=[det([[row[k]if k!=j else one for k in range(5)]for row in mrows])/di for j in range(5)]
+    def solve(rhs):
+        return [det([[v[k]if k!=j else rhs[i]for k in range(5)]for i,v in enumerate(mrows)])/di
+                for j in range(5)]
+    R0=solve([one,zero,zero,one,zero]);R1=solve([zero,one,zero,zero,one]);R2=solve([zero,zero,one,zero,zero])
+    def RT(x):return [r0+x*r1+x*x*r2 for r0,r1,r2 in zip(R0,R1,R2)]
+    V0=solve([zero,zero,zero,one,zero]);V1=solve([zero,zero,zero,zero,one])
+    def VT(x):return [v0+x*v1 for v0,v1 in zip(V0,V1)]
+    u.update(RT=RT,VT=VT,R0=R0,R1=R1,R2=R2)
+    R=RT(one)
     def trim(f):
         while len(f)>1 and not f[-1]:f.pop()
         return f
@@ -788,62 +820,62 @@ def check_formal_residue(tau_b=False):
         for i in range(k):r=mul(r,v)
         return r
     aa=M(-2000)
-    graph_cap,tail_k,tail_P,tail_N=(98,20,19,45) if tau_b else (83,17,16,39)
-    pairs=[rows(aa+i,u,R,include_BR=True,tau_b=tau_b) for i in range(graph_cap+7)]
-    theta=trim(newton([r[-3] for r in pairs[:5]],aa,one,u))
-    assert len(theta)==5
+    graph_cap,tail_k,tail_P,tail_N,tail_C,thd=((98,20,17,45,8,6) if terminal_a else
+        (98,20,19,45,6,4) if tau_b else (83,17,16,39,6,4))
+    pairs=[rows(a,u,RT(a) if terminal_a else R,include_BR=True,tau_b=tau_b,terminal_a=terminal_a)
+           for a in (aa+i for i in range(graph_cap+7))]
+    theta=trim(newton([r[-3] for r in pairs[:thd+1]],aa,one,u))
+    assert len(theta)==thd+1
     assert all(peval(theta,aa+i).x==r[-3].x for i,r in enumerate(pairs))
     B=trim(newton([sres(r[2][2],r[2][3],u)for r in pairs[:graph_cap+1]],aa,one,u))
     assert len(B)==graph_cap+1
     assert all(peval(B,aa+i).x==sres(r[2][2],r[2][3],u).x for i,r in enumerate(pairs))
     B40=trim(quo(quo(quo(quo(B,mpow(H,5)),mpow(h,2)),gb),mpow(theta,2)))
+    Bp=unused_old_terminal_poly(u,tau_b=tau_b,terminal_a=terminal_a)
     if tau_b:
         B40=trim(quo(B40,h2))
-        Bp=R
         B32=trim(quo(quo(B40,mpow(Bp,2)),mpow(E,2)))
         assert len(B40)==53 and len(B32)==39
         assert len(gcd(B32,E))==1
         assert all(len(gcd(E,q))==1 for q in (H,h,gb,theta))
     else:
-        assert len(B40)==41
-        Bp=R[-1:]
-        for c in R[-2::-1]:Bp=add(mul(Bp,[-one,2*one]),[c])
+        assert len(B40)==(52 if terminal_a else 41)
         B32=trim(quo(B40,mpow(Bp,2)))
-        assert len(B32)==33
+        assert len(B32)==(40 if terminal_a else 33)
+        if terminal_a:assert len(gcd(B32,E))==1
     assert all(len(gcd(B40,q))==1 for q in [H,h,gb,theta])
     assert len(gcd(B32,Bp))==1
     assert len(gcd(B32,[i*v for i,v in enumerate(B32)if i]))==1
-    expected=([563111,324464,624070,151375] if tau_b else [798873,324464,916031,79252])
+    expected=([451433,456688,582011,5595] if terminal_a else
+              [563111,324464,624070,151375] if tau_b else [798873,324464,916031,79252])
     assert [f[-1].x for f in (B,theta,B40,B32)]==expected
 
-    infinity=None
-    if tau_b:
+    if tau_b or terminal_a:
         g2=trim(newton([r[2][2][2]for r in pairs[:tail_k+1]],aa,one,u))
         n3=trim(newton([r[2][3][3]for r in pairs[:tail_k+1]],aa,one,u))
         infinity=add(g2,n3)
         print("J infinity degree, lead",len(infinity)-1,infinity[-1],flush=True)
-        assert len(infinity)==21
+        assert len(infinity)==21 and infinity[-1].x==(864691 if terminal_a else 469994)
         assert all(len(gcd(infinity,q))==1 for q in (g2,H,h,theta,gb,E,B40))
         assert len(gcd(infinity,[i*v for i,v in enumerate(infinity) if i]))==1
         print("Reciprocal infinity divisor coprime to graph/old factors and g2, Delta",flush=True)
-        def solve(rhs):
-            return [det([[v[k]if k!=j else rhs[i]for k in range(5)]for i,v in enumerate(mrows)])/di
-                    for j in range(5)]
-        V1=solve([zero,zero,zero,one,one])
         kv=[]
-        for i in range(45):
-            a=aa+i;b=2*a-1
-            A,F,s=kernel_models_b(a,u,R,solve([one,b,b*b,one,b]),V1)
-            kv.append((A,F,s,sep(s)))
-        K16=trim(newton([sres(A,F,u)/s for A,F,s,_ in kv[:17]],aa,one,u))
-        assert len(K16)==17 and K16[-1].x==401884
-        assert all(peval(K16,aa+i).x==(sres(A,F,u)/s).x for i,(A,F,s,_)in enumerate(kv))
-        assert len(gcd(K16,quo(B32,K16)))==1
-        assert len(gcd(K16,[i*v for i,v in enumerate(K16) if i]))==1
-        for k,n in ((0,12),(1,10)):
+        cc=15 if terminal_a else 16
+        for i in range(39 if terminal_a else 45):
+            a=aa+i
+            T=a if terminal_a else one
+            P=RT(one) if terminal_a else RT(2*a-one)
+            A,F,s=kernel_models(a,u,RT(T),P,VT(T),terminal_a=terminal_a)
+            kv.append((A,F,sep(s)))
+        ker=trim(newton([sres(A,F,u)/s for A,F,s in kv[:cc+1]],aa,one,u))
+        assert len(ker)==cc+1 and ker[-1].x==(28748 if terminal_a else 401884)
+        assert all(peval(ker,aa+i).x==(sres(A,F,u)/s).x for i,(A,F,s)in enumerate(kv))
+        assert len(gcd(ker,quo(B32,ker)))==1
+        assert len(gcd(ker,[i*v for i,v in enumerate(ker) if i]))==1
+        for k,n in ((0,9),(1,10)) if terminal_a else ((0,12),(1,10)):
             lc=trim(newton([item[k][2]for item in kv[:n+1]],aa,one,u))
-            assert len(gcd(K16,lc))==1
-        print("Kernel graph divisor K16: lead, divisibility, finite residue roots and coprimality checked",flush=True)
+            assert len(gcd(ker,lc))==1
+        print("Kernel graph divisor: degree, lead, divisibility and finite residue roots checked",cc,flush=True)
     def dy(f):return [i*v for i,v in enumerate(f) if i]
     def poly(f,cap):
         P=trim(newton([f(r)for r in pairs[:cap+1]],aa,one,u))
@@ -877,8 +909,8 @@ def check_formal_residue(tau_b=False):
         y=centre(t)
         n=at_f(point_coeff(t,lambda r:r[2][3],tail_k,3),y)
         N=at_f(point_coeff(t,lambda r:r[1],tail_N,9),y)
-        C1=point_coeff(t,lambda r:r[3][1],6,2)
-        C2=point_coeff(t,lambda r:r[3][2],6,1)
+        C1=point_coeff(t,lambda r:r[3][1],tail_C,2)
+        C2=point_coeff(t,lambda r:r[3][2],tail_C,1)
         P1=point_coeff(t,lambda r:r[4][1],tail_P,5)
         P2=point_coeff(t,lambda r:r[4][2],tail_P,4)
         assert n[2] and n[3] and not any(n[:2])
@@ -886,11 +918,13 @@ def check_formal_residue(tau_b=False):
         assert x and peval(L1,x+y) and peval(theta,t)
         assert N[9] and N[5] and not any(N[:5])
         print('H tail units',t,[N[9],N[5],n[2],n[3],peval(L1,x+y)])
-    assert rows(M(5)/3,u,R,tau_b=tau_b)[2][2][2]
+    t=M(5)/3
+    assert rows(t,u,RT(t) if terminal_a else R,tau_b=tau_b,terminal_a=terminal_a)[2][2][2]
     print('h=0: common R/G minor degree two')
 
 if __name__=="__main__":
-    assert argv[1:] in ([],["--penultimate-b"])
+    assert argv[1:] in ([],["--penultimate-b"],["--side-a-penultimate-one"])
     tau_b=argv[1:]==["--penultimate-b"]
-    check_formal_residue(tau_b)
-    lift_old(*old_cover(tau_b),tau_b=tau_b)
+    terminal_a=argv[1:]==["--side-a-penultimate-one"]
+    check_formal_residue(tau_b,terminal_a)
+    lift_old(*old_cover(tau_b,terminal_a),tau_b=tau_b,terminal_a=terminal_a)

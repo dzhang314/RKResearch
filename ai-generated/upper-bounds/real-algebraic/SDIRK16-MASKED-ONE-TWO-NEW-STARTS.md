@@ -1736,6 +1736,81 @@ Run \(\texttt{sdirk16-affine-masked-terminal-hankel.py --old-penultimate-early-b
 The opt-in uses the same formal row bank, sealed head, projection,
 and directed lifts; all earlier modes are unchanged.
 
+### Regular sole mask at \(b\) with old penultimate \(a\)
+
+Keep the same regular real affine fixed-head sole-mask hypotheses.
+Here \(T=b,\ \tau=a,\ d=1\), with two non-old starts \(y,z\).
+The only possible live orders are \(y,z,1,w,a,b\) and \(y,z,w,1,a,b\).
+In both, the actual old penultimate model is represented by
+\(P=V_b(1)R_a-R_a(1)V_b\). Use \(F=\widetilde B_P\) without an
+\(E_b\) quotient. Its old degree is at most nine: \(P\) has old degree
+at most three, and the normalized monomial bank has old cap six.
+
+Keep the terminal-\(b\) formula (38) for \(L\) and the compatibility
+\(R=(8H_0e/D)\det(r_X,r_{R_b})\), not the one using \(R_a\).
+The caps of \(L,R\) in the old parameter remain nine and eight,
+so the inner determinant (32) has old cap \(34\) and first-clock cap
+eight. The degree-\(140\) coefficient of the outer projection
+separates, attaining its cap \(2\cdot34+8\cdot9\).
+
+The \(E_b^4\) proof for the other \(T=b\) role applies to this
+unquotiented \(F\): modulo \(e=E_b\),
+\(B_n(P)\equiv DS_2P(b)\rho_b^*\) held for every monomial model,
+not from vanishing at any specified remaining old label. Thus
+the two scalar rows and \(F\) again give the same local ideal
+powers \(2,1\) for \(\mathscr E,F\) at the monic quadratic
+obtained from \(\rho_b^*\). This uses the actual (38) and its
+unit leading coefficient modulo \(e\).
+
+At \(G_1=0\) use \(Y=y-1\). We have
+\(C_n(1)=(a-3)S_2G_1\) and \(P(1)=I_n(1)=Q_T(1)=0\).
+Consequently \(F\in(G_1,Y)\) and all \(z\)-coefficients of
+\(L\) are in \((G_1,Y)\). The latter uses
+\(\rho_b^*=(C_nK_n[X,b]-2H_0Q_T)/(-S_2)\), whose denominator
+is a unit at \(G_1=0\). The local factor lemma with powers one
+and two gives \(G_1^2\).
+
+The common \(H_0^4\) argument still applies. At \(t=a-3\),
+\(C_{n,1}(3)=-24\), \(y_*-1\in(t)\), and
+\(y_*-(4-a)\in(t)\) for the exact zero \(y_*\) of \(C_n\).
+At \(y_*\), the constant evaluations of \(F,L\) have
+\(H_0 I_n(y_*),H_0Q_T(y_*)\) as respective factors,
+with unit denominators, and both gain the second \(t\) from their zero
+at \(1\). The compatibility keeps its first \(t\) from
+the common centre \(4-a\). The replay verifies all three
+memberships with the terminal-\(b\) coefficients after clearing
+only powers of the unit slope. With \(Y=y-y_*\) this gives
+\(F\in(t^2,Y)\) and \(\mathscr E\in(t^2,Y)^2(t,Y)^2\).
+The same two termwise Sylvester counts with weight one as in
+the preceding \(d=1\) role give \(t^6\).
+
+Divide only the verified factors
+\((a-1)^{12}(a-2)^8(a-3)^6G_1^2E_b^4\), leaving degree \(98\).
+The three linear poles are forbidden and the reduced values
+there separate. Its exact remainder modulo \(E_b\) separates
+on the three distinct real \(E_b\) boxes, which are not restored.
+In contrast, both exact \(G_1=0\) parameters are eligible for
+the real lift. The reduced linear remainder separates on them;
+restore those parameter fibres using \(F/(y-1)\) there alone.
+All ordinary boxes use the full \(F\), including any near
+an old clock.
+
+There are 54 ordinary and two restored old boxes, 110 first-clock
+boxes and 19 inner cuts. The other 91 first-clock boxes lift to
+178 second-clock boxes; every one fails at least one actual row
+on the nonzero cardinal pair (33) with the terminal \(R_b\), or
+its compatibility. Together the 197 cuts exceed \(2^{-14}\).
+No second-tap or \(V_z\ne0\) assumption is added, and none of the
+tests makes a choice between the two middle orders.
+
+Run `sdirk16-affine-masked-terminal-hankel.py --old-penultimate-early-b-a`.
+It reuses the same sealed head, formal bank and directed covers.
+The default and all five prior early-row modes are unchanged.
+The six roles now exhaust the old-penultimate part of this
+regular affine fixed-head sole-mask chart with an old terminal
+and two non-old starts. No unrestricted stage-count conclusion
+follows.
+
 ### Regular non-old penultimate: project the penultimate clock first
 
 The nonsingular Hankel matrix also gives finiteness when the penultimate
@@ -3000,8 +3075,11 @@ Together the six roles exhaust the regular affine fixed-head
 chart with a sole mask at an old terminal, two non-old starts
 and a non-old penultimate. The [old-terminal entrance theorem](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md)
 already requires those two non-old starts under these
-fixed-head assumptions. Other mask chronologies, singular old
-families, and unrestricted width are outside this conclusion.
+fixed-head assumptions. Together with the six old-penultimate roles
+above, this excludes either penultimate type in the regular affine
+fixed-head chart with a sole mask at an old terminal. Other mask
+chronologies, singular old families, and unrestricted width are
+outside this conclusion.
 
 ## Affine sole terminal mask with zero third old defect
 

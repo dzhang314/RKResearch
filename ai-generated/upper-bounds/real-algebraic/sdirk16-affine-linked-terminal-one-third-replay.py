@@ -89,11 +89,11 @@ def exact_cardinal_identity():
     assert o0*q0+o1*q1+o2*q2==o0*q1+o1*q2+o2*q3==0
 
 
-def rank_project(tau_b=False):
+def rank_project(tau_b=False,terminal_a=False):
     A,a,*co=ring("a,r0,r1,r2,r3,r4,m0,m1,m2,m3,m4,m5,m6",QQ)
     P,X,G,D,S2,E,H,Gb,b,Q,Kn,Cn,J,M,px=affine(A,a,co[5:])
     Qb=Q.exquo(X-G(b));mu=lambda p:J(p)-p
-    Delta=lambda p:M((X-1)*mu(p))
+    Delta=lambda p:M((X-G(a if terminal_a else A.one))*mu(p))
     f=mu(Kn);g=mu(f);mf=mu(X*Kn)
     Pmom=Q.exquo(X-G(a)) if tau_b else Qb
     M0,M1,MX=[M(Pmom*p)for p in (f,g,mf)]
@@ -103,7 +103,7 @@ def rank_project(tau_b=False):
     RR=M0*DX-MX*D0
     N,vs=saturate(G(NN)+G(YY)*X+G(RR)*X*X)
     n,y,r=(N[i,]for i in range(3))
-    assert vs==[0]*8 and [p.degree(a)for p in (n,y,r)]==[7,7,7]
+    assert vs==[0]*8 and [p.degree(a)for p in (n,y,r)]==[8 if terminal_a else 7]*3
     assert all(n.evaluate(a,t) and r.evaluate(a,t) for t in (1,2,3))
     R=sum(G(rr)*X**i for i,rr in enumerate(co[:5]))
     Fsn=(a-1)**2*S2*E;cs=3*S2*D
@@ -138,7 +138,7 @@ def rank_project(tau_b=False):
     B0=rows[0,];B1=[rows[j,]for j in range(1,4)];B2=[rows[j,]for j in range(4,8)]
     return B0,B1,B2,n,y,r
 
-def zero_wedges():
+def zero_wedges(terminal_a=False):
     A,a,*co=ring("a,r0,r1,r2,r3,r4,m0,m1,m2,m3,m4,m5,m6",QQ)
     P,X,G,D,S2,E,H,_,b,Q,Kn,Cn,J,mean,px=affine(A,a,co[5:])
     rs=co[:5]
@@ -163,12 +163,12 @@ def zero_wedges():
         m1=G(mean(Pi*al0))-G(mean(Pi*fn))*X
         m2=G(mean(Pi*E2))
         W=m1*Bg-m2*Ag
-        if i==0:
+        if i==(1 if terminal_a else 0):
             W-=G(rec_scale*Pi.evaluate(X,x))*(G(be)*px-(G(4*E)-px)*al)
         W,orders=saturate(W)
         degs=[W[j,].degree(a)for j in range(W.degree()+1)]
         assert orders==[2,0,0,0,1,1,int(i==2),0]
-        assert degs==[17 if i==1 else 14]*4
+        assert degs==([18,17,17,17] if terminal_a and i==1 else [17 if i==1 else 14]*4)
         result.append(W)
     return result
 
@@ -199,31 +199,48 @@ def exact_old_valuations(f,g):
         assert min(sum(V[i][p[i]]for i in range(3))for p in permutations(range(3)))==m
 
 
-def check_pencil_rank(u,data,Ball,tau_b=False):
+def terminal_polynomial_enclosure(u):
+    one,zero,scale,mul,add,M=(u[k]for k in ("one","zero","scale","mul","add","M"))
+    R0,R1,R2=(u[k]for k in ("R0","R1","R2"))
+    vals=[list(t)for t in zip(R0,R1,R2)]+[[M([zero]*i+[one])]for i in range(7)]
+    ppow=lambda x,k:([one] if k==0 else x if k==1 else mul(x,ppow(x,k-1)))
+    def enc(P):
+        out=[zero]
+        for (j,*es),c in P.items():
+            C=[one*int(c.numerator)/int(c.denominator)]
+            for v,e in zip(vals,es):
+                if e:C=mul(C,ppow(v,e))
+            out=add(out,[zero]*j+C)
+        return out
+    return enc
+
+def check_pencil_rank(u,data,Ball,tau_b=False,terminal_a=False):
     (one,zero,sep,peval,margin,add,mul,scale,sub,quo,cover,tighten,M,RT,VT,mu)=(
         u[k]for k in ("one","zero","sep","peval","margin","add","mul","scale","sub","quo","cover","tighten","M","RT","VT","mu"))
     R=RT(one)
-    enc=enclose_coefficients(one,zero,R+[M([zero]*j+[one])for j in range(7)])
-    b0,b1,b2,N,Y,R0=rank_project(tau_b=tau_b)
+    enc=terminal_polynomial_enclosure(u) if terminal_a else enclose_coefficients(one,zero,R+[M([zero]*j+[one])for j in range(7)])
+    b0,b1,b2,N,Y,R0=rank_project(tau_b=tau_b,terminal_a=terminal_a)
     b0=enc(b0);b1=list(map(enc,b1));b2=list(map(enc,b2));N=enc(N);Y=enc(Y);R0=enc(R0)
     sep(N[-1]); covers=cover(N,90)
-    assert len(covers)==1
-    a0=covers[0]
-    a=tighten(N,a0)or a0
-    assert max(margin(peval(v,a))for v in (Y,R0))>(Ball.unit//4 if tau_b else 256*Ball.unit)
+    if terminal_a:assert not covers
+    else:
+        assert len(covers)==1
+        a0=covers[0]
+        a=tighten(N,a0)or a0
+        assert max(margin(peval(v,a))for v in (Y,R0))>(Ball.unit//4 if tau_b else 256*Ball.unit)
     Np=([one],N,mul(N,N),mul(N,mul(N,N)))
     Yp=([one],Y,mul(Y,Y),mul(Y,mul(Y,Y)))
     pp=add(mul(b0,mul(N,mul(R0,R0))),
            *(mul(b1[j],mul(R0,mul(Yp[j],Np[2-j])))for j in range(3)),
            *(mul(b2[j],mul(Yp[j],Np[3-j]))for j in range(4)))
-    assert len(pp)==28
+    assert len(pp)==(33 if terminal_a else 28)
     sep(pp[-1])
     for old,n in ((1,6),(2,4),(3,2)):
         for _ in range(n):
             pp=quo(pp,[-old*one,one])
-    assert len(pp)==16
+    assert len(pp)==(21 if terminal_a else 16)
     aa=cover(pp,90)
-    assert len(aa)==7
+    assert len(aa)==(6 if terminal_a else 7)
     cuts=[]
     for a0 in aa:
         a=tighten(pp,a0)or a0
@@ -233,7 +250,7 @@ def check_pencil_rank(u,data,Ball,tau_b=False):
         old=(one,a,2*a-1)
         K,C,_,Q,model,_=data(u,old)
         f=mu(K)
-        Ur,Br=model(R)
+        Ur,Br=model(RT(a) if terminal_a else R)
         cR=r*(Br[1]+2*(y+1)*Br[2])+peval(Ur,y+2)
         sR=r*Br[2]+Ur[1]+peval(Br,y)
         z=y+2-cR/sep(sR)
@@ -244,19 +261,23 @@ def check_pencil_rank(u,data,Ball,tau_b=False):
         D=sy*peval(f,z)-fy*peval(C,z)*oz
         c=r*D-(z-y)*W
         cuts.append(margin(c))
-    assert len(cuts)==7 and min(cuts)>Ball.unit//4096
-    if tau_b:
+    if terminal_a:
+        assert len(cuts)==6 and min(cuts)>Ball.unit//8
+        print("Affine terminal a / penultimate 1: exact rank-three pencil; no Cramer poles, degree 20 / 6 scalar cuts >1/8.")
+    elif tau_b:
+        assert len(cuts)==7 and min(cuts)>Ball.unit//4096
         print("Affine terminal 1 / penultimate b: exact rank-three model pencil; singular Cramer 1 (>1/4), regular degree 15 / 7 scalar cuts (>2^-12).")
     else:
+        assert len(cuts)==7 and min(cuts)>Ball.unit//4096
         print("Affine terminal 1 / penultimate a: exact rank-three model pencil; singular Cramer 1 (>2^8), regular degree 15 / 7 scalar cuts (>2^-12).")
 
 
-def check_zero_tap(u,Ball):
+def check_zero_tap(u,Ball,terminal_a=False):
     (one,zero,peval,sep,margin,add,mul,scale,sub,quo,cover,tighten,M,RT)=(
         u[k] for k in ("one","zero","peval","sep","margin","add","mul","scale","sub","quo","cover","tighten","M","RT"))
     vals=RT(one)+[M([zero]*j+[one])for j in range(7)]
-    enc=enclose_coefficients(one,zero,vals)
-    W=zero_wedges()
+    enc=terminal_polynomial_enclosure(u) if terminal_a else enclose_coefficients(one,zero,vals)
+    W=zero_wedges(terminal_a)
     exact_old_valuations(W[0],W[2])
     polys=[[enc(f[i,])for i in range(4)]for f in W]
     f,g=polys[0],polys[2]
@@ -265,13 +286,13 @@ def check_zero_tap(u,Ball):
     prod=lambda x,y,z:mul(x,mul(y,z))
     fp=add(prod(U,R0,T),scale(prod(V,W0,S),2*one),scale(prod(U,S,S),-one),
            scale(prod(V,V,T),-one),scale(prod(W0,W0,R0),-one))
-    assert len(fp)==85
+    assert len(fp)==(97 if terminal_a else 85)
     sep(fp[-1])
     for a0,pow0 in ((1,18),(2,10),(3,5)):
         for _ in range(pow0):fp=quo(fp,[-a0*one,one])
-    assert len(fp)==52
+    assert len(fp)==(64 if terminal_a else 52)
     sep(fp[-1]); aa=cover(fp,90)
-    assert len(aa)==27
+    assert len(aa)==(29 if terminal_a else 27)
     counts=[0,0]
     cuts=[]
     for a0 in aa:
@@ -279,22 +300,34 @@ def check_zero_tap(u,Ball):
         for g0 in old_guards(a)[:7]:
             sep(g0)
         cs=[[peval(c,a)for c in fs]for fs in polys]
-        cc=cs[0]
-        sep(cc[-1])
-        for y0 in cover(cc,90):
-            y=tighten(cc,y0)or y0
-            g_b,g_a=(peval(cs[i],y)for i in (2,1))
-            if margin(g_b)>Ball.unit//(1<<17):
-                counts[0]+=1;cuts.append(margin(g_b))
-            else:
-                counts[1]+=1;cuts.append(margin(g_a))
-    assert counts==[44,27] and min(cuts)>Ball.unit//(1<<17)
-    print("Affine terminal 1, either old penultimate: degree 51 / 27 old boxes / 71 y lifts; old-b / old-a wedge cuts",counts,"> 2^-17.")
+        if terminal_a:
+            idx=next(i for i,p in enumerate(cs) if margin(p[-1]))
+            cc=cs[idx]
+            for y0 in cover(cc,90):
+                y=tighten(cc,y0)or y0
+                cuts.append(max(margin(peval(p,y))for i,p in enumerate(cs)if i!=idx))
+        else:
+            cc=cs[0]
+            sep(cc[-1])
+            for y0 in cover(cc,90):
+                y=tighten(cc,y0)or y0
+                g_b,g_a=(peval(cs[i],y)for i in (2,1))
+                if margin(g_b)>Ball.unit//(1<<17):
+                    counts[0]+=1;cuts.append(margin(g_b))
+                else:
+                    counts[1]+=1;cuts.append(margin(g_a))
+    if terminal_a:
+        assert len(cuts)==81 and min(cuts)>Ball.unit//(1<<17)
+        print("Affine terminal a: degree 63 / 29 old boxes / 81 first-clock zero-third cuts >2^-17.")
+    else:
+        assert counts==[44,27] and min(cuts)>Ball.unit//(1<<17)
+        print("Affine terminal 1, either old penultimate: degree 51 / 27 old boxes / 71 y lifts; old-b / old-a wedge cuts",counts,"> 2^-17.")
 
 
 
 def main():
-    assert argv[1:] in ([],["--graph"],["--graph-b"],["--zero-tap"])
+    assert argv[1:] in ([],["--graph"],["--graph-b"],["--zero-tap"],["--side-a-penultimate-one"])
+    terminal_a=argv[1:]==["--side-a-penultimate-one"]
     tau_b=argv[1:]==["--graph-b"]
     base=Path(__file__).resolve().parent
     run_path(str(base/"sdirk16-triple-port.py"))
@@ -306,12 +339,18 @@ def main():
         provider=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))
         provider["prepare"]()
         u=provider["prepare"].__globals__
-        if argv[1:]!=["--zero-tap"]:
+        if terminal_a:
             exact_cardinal_identity()
             linked_data=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))["linked_data"]
-            check_pencil_rank(u,linked_data,Ball,tau_b=tau_b)
-        if argv[1:] not in (["--graph"],["--graph-b"]):
-            check_zero_tap(u,Ball)
+            check_zero_tap(u,Ball,terminal_a=True)
+            check_pencil_rank(u,linked_data,Ball,terminal_a=True)
+        else:
+            if argv[1:]!=["--zero-tap"]:
+                exact_cardinal_identity()
+                linked_data=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))["linked_data"]
+                check_pencil_rank(u,linked_data,Ball,tau_b=tau_b)
+            if argv[1:] not in (["--graph"],["--graph-b"]):
+                check_zero_tap(u,Ball)
     finally:
         Ball.bits,Ball.unit=saved
 

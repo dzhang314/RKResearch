@@ -253,69 +253,6 @@ def pole_quintic(a,y):
     return K
 
 
-def raw_origin_raw16():
-    global prime,modulus
-    a,y,d=s.symbols("a y d")
-    K=pole_quintic(a,y)
-    G=primitive(s.Poly(K.as_expr(),y).LC(),a)
-    assert G.degree()==5
-    divisor=4*a*y*y-(3*a*a+6*d)*y+4*a*d
-    rem=s.Poly(s.prem(K.as_expr(),divisor,y),y)
-    coeff=[primitive(rem.nth(i),d,a).as_expr() for i in range(2)]
-    assert [(s.degree(f,d),s.degree(f,a)) for f in coeff]==[(4,12),(4,13)]
-    norm=primitive(s.resultant(*coeff,d),a)
-    assert norm.degree()==76
-    factor=norm.exquo(s.Poly(a**16,a)*G**4).primitive()[1]
-    assert factor.degree()==40 and factor.is_irreducible
-
-    prime=149; modulus=[0,1]; a0=15
-    f=s.Poly(factor.as_expr(),a,modulus=prime)
-    assert f.degree()==40 and f.eval(a0)%prime==0 and f.diff().eval(a0)%prime
-    k=s.Poly(K.as_expr().subs(a,a0),y,modulus=prime)
-    assert k.degree()==5
-    labels=[j for j in range(prime) if k.eval(j)%prime==0]
-    assert labels==[9,20,31,97,120] and not {0,1,a0}.intersection(labels)
-    pairs=[(u,t) for u,t in itertools.permutations(labels,2)
-           if (3*a0*a0-4*a0*(u+t)+6*u*t)%prime==0]
-    assert pairs==[(9,97),(97,9)]
-    a=E(a0)
-    for u0,t0 in pairs:
-        u,t=E(u0),E(t0)
-        left=[j for j in labels if j not in (u0,t0)]
-        first=R1(a,u,t)
-        for g0 in left:
-            g=E(g0); v,w=[E(j) for j in left if j!=g0]
-            Q=r3(a,u,t,v,w,first)
-            b,c=Q[2],Q[1]
-            def test(h):
-                return c+b*h+h*h,-b-h
-            C=degree_two(lambda h:pair(a,v,w,*test(h)))
-            # Here J2 has degree four in the unused cubic root h.
-            D=[]
-            for j in range(5):
-                term=[J2(a,*test(E(j)))]
-                for k in range(5):
-                    if k!=j:
-                        term=mul(term,[-E(k)/(j-k),E(1)/(j-k)])
-                D=add(D,term)
-            assert len(gcd(gcd(Q,C),D))==1
-            reject_mixed(Q,a,v,w,g,J2)
-        v=-first[0]/first[1]
-        assert v*(a-v)
-        for j in labels:
-            assert v-j
-        for w0 in left:
-            w=E(w0); f,g=[E(j) for j in left if j!=w0]
-            Q=exact(r3(a,u,t,v,w,first),[-v,E(1)])
-            p,q=Q[0],-Q[1]
-            assert pair(a,v,w,p,q) or J2(a,p,q)
-            reject_mixed(Q,a,v,w,f,J2)
-            reject_mixed(Q,a,v,w,g,J2)
-            p,q=f*g,f+g
-            assert pair(a,v,w,p,q) or J2(a,p,q)
-    print("p149: degree-forty pole, both raw-origin raw16 scenarios excluded",flush=True)
-
-
 def raw_origin_reciprocal():
     a,y=s.symbols("a y")
     K=pole_quintic(a,y)
@@ -379,8 +316,136 @@ def raw_origin_reciprocal():
     print("degree100 guarded; irreducible 56, p193 a=157, sole triple 37/47/51; P5 reads",vals,flush=True)
 
 
+def raw_origin_tap_consumers():
+    a,y,g=s.symbols("a y g")
+    K=pole_quintic(a,y)
+    K0=K.as_expr()
+    Kp=s.Poly(K0.subs(y,g),g,a)
+    ky=s.Poly(K0,y)
+    quot=s.Poly(s.div(K0,y-g,y)[0],y)
+    l=[s.Poly(sum(quot.nth(i)*a**i*(-1)**j*s.binomial(4-i,j)
+                  for i in range(5-j)),g,a) for j in range(5)]
+    l0,l1,l2,l3,L=l
+    aa,ff=s.Poly(a,g,a),s.Poly(g,g,a)
+    U=20*aa
+    k4=99*aa**4-165*aa**3+90*aa**2-18*aa+1
+    GUARDS=(s.Poly(a,a),s.Poly(a-1,a),primitive(T(a),a),
+            primitive(ky.LC(),a),primitive(ky.nth(0),a),primitive(K0.subs(y,a),a))
+
+
+    def strip(f,guards):
+        profile=[]
+        for guard in guards:
+            degree=0
+            while (h:=f.gcd(guard)).total_degree()>0:
+                f=f.exquo(h).primitive()[1]
+                degree+=h.total_degree()
+            profile.append(degree)
+        return f.primitive()[1],profile
+
+
+    def local_sole():
+        d=s.symbols("d")
+        # The two actual symmetric equations for a living tap ff and a raw peer.
+        c0,c1,c2=(10*aa-9*ff)*ff,(ff-aa)*((U-3)*ff-aa),-U*k4*ff*(ff-aa)
+        h0=(ff-aa)*ff*(-l3*ff+L*((U-8)*ff+4*aa))
+        h1=(ff-aa)**2*(L*(ff-aa)-ff*(l2-10*l0))-U*k4*L*ff**2*(ff-aa)
+        h2=(ff-aa)**3*(-l1-5*l0)
+        def make(c,b,a0):
+            return s.Poly(c.as_expr()*d*d+b.as_expr()*d+a0.as_expr(),d,g,a)
+        p,q=make(c0,c1,c2),make(h0,h1,h2)
+        r,_=strip(p.resultant(q),(aa,ff,ff-aa,L))
+        assert (r.degree(g),r.degree(a))==(14,26)
+        return r
+
+
+    def check(mode):
+        # Ordinary fifth-zero relation: D*Delta = N, with no division by D.
+        N=U*k4*L-5*l0-l1
+        D=(U-5)*L-l3
+        if mode=="raw":
+            v=((U-4)*L-l3)*N-U*k4*L*D
+            w=(4-U)*N*D+10*N*N+U*k4*D*D
+            F=v*w-N*N*((l2-10*l0)*D+4*L*N)
+            assert (F.degree(g),F.degree(a))==(16,35)
+            degree,remain=255,135
+            profile=[5,0,15,100,0,0]
+            p,a0,f0,labels,wanted=193,47,147,[37,51,143,147,157],85
+        elif mode=="mixed":
+            F=L*L*N**3+10*l0*L*N*N*D+(4-U)*l0*L*N*D*D+(l0*l0+U*l0*k4*L)*D**3
+            assert (F.degree(g),F.degree(a))==(20,40)
+            degree,remain=300,160
+            profile=[0,0,15,125,0,0]
+            p,a0,f0,labels,wanted=421,174,190,[190,366,379,406,410],28
+        else:
+            assert mode=="sole"
+            F=local_sole()
+            degree,remain=200,150
+            profile=[0,0,0,50,0,0]
+            p,a0,f0,labels,wanted=193,157,47,[37,47,51,143,147],171
+        resultant=Kp.resultant(F).primitive()[1]
+        assert resultant.degree()==degree
+        pole,removed=strip(resultant,GUARDS)
+        assert removed==profile and pole.degree()==remain and pole.is_irreducible
+        H=s.Poly(pole.as_expr(),a,modulus=p)
+        assert H.degree()==remain and H.eval(a0)%p==0 and H.diff().eval(a0)%p
+        roots=s.Poly(K0.subs(a,a0),y,modulus=p)
+        assert roots.degree()==5
+        assert [j for j in range(p) if roots.eval(j)%p==0]==labels
+        assert not {0,1,a0}.intersection(labels)
+        projection=s.Poly(F.as_expr().subs(a,a0),g,modulus=p)
+        assert [j for j in labels if projection.eval(j)%p==0]==[f0]
+        rho=lambda x:(1-a0*pow(x,-1,p))%p
+        other=[rho(j) for j in labels if j!=f0]
+        if mode!="sole":
+            dd=int(D.as_expr().subs({a:a0,g:f0}))%p
+            nn=int(N.as_expr().subs({a:a0,g:f0}))%p
+            assert dd and nn*pow(dd,-1,p)%p==wanted
+        else:
+            X=rho(f0)
+            E=[1,0,0,0,0]
+            for x in other:
+                for i in range(4,0,-1):E[i]=(E[i]+x*E[i-1])%p
+            _,e1,e2,e3,e4=E
+            c=int(k4.as_expr().subs(a,a0))%p
+            vals=[d for d in range(p)
+                  if ((1-10*X)*d*d+X*(X-4+20*a0)*d-20*a0*X*c)%p==0
+                  and ((10-pow(X,-1,p))*d**3+(e1-5*X)*d*d
+                       +X*(X-e2+10*e4)*d+X*X*(e3-5*e4))%p==0]
+            assert vals==[wanted]
+        r=3 if mode=="mixed" else 2
+        sign=-1 if r==3 else 1
+        assert all(sign*int(s.prod(v))%p!=wanted for v in itertools.combinations(other,r))
+        print(f"{mode}: {degree} -> irreducible {remain}, p{p}, a={a0}, f={f0}, Delta={wanted} excluded",flush=True)
+
+
+    def double_living():
+        z,d=s.symbols("z d")
+        Q=s.Poly(sum(ky.nth(i)*a**i*(1-z)**(5-i) for i in range(6)),z,d,a)
+        H=primitive(ky.nth(0)*d*d+K0.subs(y,a),d,a)
+        B=s.Poly(d*z*z-((4-20*a)*d+10*d*d+20*a*k4.as_expr())*z+d*d,z,d,a)
+        R=Q.prem(B)
+        ns=[]
+        for i,dd,degree in [(0,20,65),(1,25,85)]:
+            f=primitive(s.Poly(R.as_expr(),z).nth(i),d,a)
+            assert (f.degree(d),f.degree(a))==(8,dd)
+            f=primitive(f.prem(H).as_expr(),d,a)
+            assert (f.degree(d),f.degree(a))==(1,60)
+            u=f.resultant(H).primitive()[1]
+            v,_=strip(u,GUARDS)
+            assert u.degree()==125 and v.degree()==degree
+            ns.append(v)
+        assert ns[0].gcd(ns[1]).degree()==0
+        print("double living taps: 125/125 -> 65/85, gcd one",flush=True)
+
+
+    for mode in ("raw","mixed","sole","double"):
+        if mode=="double":double_living()
+        else:check(mode)
+
+
 earlier_unit()
 zero_legendre()
 p239_lobatto(J2,"global slack m=13")
-raw_origin_raw16()
 raw_origin_reciprocal()
+raw_origin_tap_consumers()

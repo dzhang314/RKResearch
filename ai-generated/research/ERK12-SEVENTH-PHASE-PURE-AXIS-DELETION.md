@@ -2066,60 +2066,199 @@ and no living zero (by the nonanchored label count),
 it would leave six effective labels including
 unit, impossible. Thus there are eight effective
 ordinary labels in the first orientation and seven,
-none zero, in the second. These latter cases
-remain open.
+none zero, in the second. The latter case is excluded
+by the shared argument below; living origin remains open.
 
-## Raw origin in the proportional ledger: physical 16 must live
+## Thirteen effective pools require a living literal origin
 
-Keep thirteen effective \(h\)-pools in the
-[proportional raw-pole ledger](#proportional-anchored-raw-pole-transfer-at-thirteen-pools),
-with literal origin raw. The transferred exclusions give
-sole living unit, living 17 and a nonzero Legendre component.
-We now exclude raw physical 16. This leaves the opposite
-pole orientation and the living-origin case untouched.
+**Scope.** Retain the tracked real width-19 ordinary order-12
+aligned late-localized rank-sixteen, wholly raw rank-one
+\(F_5\) phase with thirteen effective \(h\)-pools, in either
+the tight or proportional anchored-raw ledger. The prior
+exits give living 17, sole living unit, and a nonzero
+Legendre component. Then the literal origin must live.
+This does not exclude the living-origin phase or an
+unrestricted width-19 tableau.
 
-There is no living numerical zero. In reflected units the six
-proper living labels are the distinct roots of \(L_6-\lambda T_*\),
-where \(T_*(y)=(y-1)D_5(y)\): here \(b_0=0\) and \(M_0=L_6\).
-As \(a\) is one of those roots, coprimality of \(L_6,T_*\)
-makes
+Suppose literal origin is raw. There are six distinct
+proper living labels, none at either numerical endpoint,
+and the sole living unit. The [shared actual physical cut](#actual-chronology-and-common-paid-densities)
+gives distinct reflected \(x,z\) at 11/12, \(v,w\) at
+13/14, \(u,t\) at 17/18, and \(a=Y_{15}=Y_{16}\).
+Here \(a\) is proper, both 17/18 live, and \(u,t,v,w\)
+are nonzero and offpole. At most one of 13/14 is raw
+by the actual nonzero affine \(R_1\).
+Write \(\rho_y=1-a/y\), \(\Delta=\rho_v\rho_w\ne0\),
+and
+\[
+ k_4=99a^4-165a^3+90a^2-18a+1,\qquad
+ s_T=4-20a+10\Delta+20a k_4/\Delta .
+\]
+The already paid (6), \(J_2\) say the actual two taps
+have \(\rho\)-hull \(Q_T(Z)=Z^2-s_T Z+\Delta\):
+(6) fixes \(\rho_x\rho_z=\Delta\), and substitution
+in \(J_2\) gives the displayed sum. If a checkpoint \(v\)
+is raw, the actual \(R_1\)-root gives
+\(\rho_v=-\rho_u\rho_t\), hence
+\(\Delta=-\rho_u\rho_t\rho_w\).
+
+The reflected proper hull is \(L_6-\lambda T_*\),
+\(T_*(y)=(y-1)D_5(y)\). By coprimality \(T_*(a)\ne0\).
+The primitive cross-product
 \[
  K(a,y)=\operatorname{prim}
-       \frac{L_6(a)T_*(y)-T_*(a)L_6(y)}{y-a}
+       \left(\frac{L_6(a)T_*(y)-T_*(a)L_6(y)}{y-a}\right)
 \]
-a nonzero quintic with the other five proper roots. No division
-by a pencil value is needed. Its leading coefficient \(G(a)\),
-up to a constant, is nonzero at the actual pole.
+uses exact polynomial division by \(y-a\). At the actual
+pole it is a nonzero quintic with the other five proper
+roots, distinct and different from \(0,1,a\). Thus its
+leader, \(K(a,0)\), and \(K(a,a)\) are nonzero.
 
-If 16 is raw, physical 15 lives, and \(Av_0\) is zero through
-15 by strictness. Since terminal has zero \(\beta\) as well,
-the three inlet moments see only \(u,t\). Testing their
-quadratic hull gives \(3a^2-4a(u+t)+6ut=0\). For \(d=ut\),
-the actual quadratic \(4ay^2-(3a^2+6d)y+4ad\) divides \(K\).
-The two pseudo-remainder coefficients have bidegrees
-\((4,12),(4,13)\) in \((d,a)\). Their exact resultant is
-\(a^{16}G^4 A_{40}\) up to a nonzero constant, with \(A_{40}\)
-irreducible of degree forty. Only the actual nonzero \(a,G(a)\)
-are removed. Specialization cannot lose the necessary
-resultant zero, even if a pseudo-remainder degree drops.
+### One fifth-moment cut if an earlier proper label lives
 
-At prime 149, \(A_{40}\) retains degree and has simple root
-15. Use this place of the actual pole field and extend it.
-The quintic leader is a unit there, and its five roots
-reduce distinctly to \(9,20,31,97,120\). The only ordered
-\(u,t\) pairs satisfying the inlet equation are
-\((9,97),(97,9)\). Apply the same [actual cubic and tap
-tests](#common-paid-inputs-without-a-raw17-assumption), (6)
-and \(J_2\), without any Lobatto premise. If 13/14 both live,
-their two labels leave one earlier proper label \(g\).
-Test both raw taps using the unused cubic root, and a mixed
-pair with living \(g\). If one of 13/14 is raw, its clock
-is the affine \(R_1\)-root. After removing that factor from
-\(R_3\), test both raw taps, either mixed pair, or both
-earlier proper living labels. Every divisor and cubic
-leader is a unit in these assignments; gcds check all
-residue extensions. The [same exact replay](erk12-thirteen-pool-lobatto-guards.py)
-certifies the resultant and rejects each assignment.
+Let \(f\) be any proper living label physically at or before
+10. The actual \(r_0\in E_5\) vanishes there and the actual
+\(F_5\) is wholly raw, so its **fifth** scalar
+\(P_5=(1-y)R_4(y)\) satisfies \(P_5(f)=0\). For moments
+\(m_j=\int_0^1 y^jP_5(y)\,dy\), the common paid rows
+\(M,yM,\mathcal J(yL),(y^2-(x+z)y+xz)L\), with (6), give
+\[
+ (m_2,\ldots,m_6)
+     =m_3((1-\Delta)/(3a),\,1,\,2a,\,10a^2/3,\,5a^3),
+ \qquad m_3\ne0
+\]
+by the positive \(y^2(1-y)\) Gram. Also
+\(\int_0^1 yP_5D_5=0\) (integrate \(L_6'=42D_5\)
+by parts against the endpoint-zero \(y(1-y)R_4\)).
+Hence \(m_1/m_3=20(k_4-\Delta)/(3a)\).
+
+Let \(J\) be the hull of the four proper labels other
+than \(a,f\), put \(r=(y-a)J\), and let \(E_i\) be the
+elementary symmetrics of their four \(\rho\)-values.
+The ordinary order-12 test of \(yP_5r\) has degree 11
+and is zero at every living site: \(y,P_5\) cover the
+endpoints, \(r\) covers five proper sites, and \(P_5(f)=0\).
+From the displayed moments its integral times \(6a/m_3\)
+equals \((yr)''(a)-2\Delta r'(0)+40(k_4-\Delta)r(0)\).
+Dividing by \(2J(0)\ne0\) yields the shared relation
+\[
+                  (E_1+20a-5)\Delta+5E_4-E_3-20ak_4=0. \tag{A}
+\]
+Indeed \((yr)''(a)/(2J(0))=5E_4-E_3\),
+\(r'(0)/J(0)=5-E_1\), and \(r(0)/J(0)=-a\).
+No sixth scalar read is assumed. This identity alone just
+re-encodes the earned fifth zero; it is not an eliminant.
+
+### Physical tap conditions in the remaining inventories
+
+When both checkpoints 13/14 live, use \(E_i\) for the
+four normalized proper late clocks \(u,t,v,w\).
+For raw taps, the actual \(R_3\) formula, transformed by
+\(\rho\), gives zeros of the cubic
+\[
+ C(Z)=-Z^3+(E_1+10\Delta)Z^2+
+       (10E_4-E_2-5\Delta)Z+\Delta+E_3-5E_4.
+\]
+For example let \(m=\rho_u\rho_t\). The normalized
+\(R_1,Q_0,J_4\) factors in the actual interpolation give
+\(Z C(Z)=\Delta(m+Z)(1-5Z+10Z^2)
+-\prod_{j=u,t,v,w}(Z-\rho_j)\).
+This divides only the pole factor. Put
+\(R=E_1+10\Delta-s_T\). Dividing \(C\) by \(Q_T\)
+leaves coefficients \(s_T R+10E_4-E_2-4\Delta\) and
+\(\Delta(1-R)+E_3-5E_4\).
+
+* **Both checkpoints live, both taps raw.** Exactly one
+  proper \(f\) lives through 10. For its quartet as in
+  (A), the linear remainder of \(C\) must be zero.
+  Thus
+  \[
+  [(E_1-4+20a)\Delta-20ak_4][(4-20a)\Delta+10\Delta^2+20ak_4]
+       =\Delta^2(E_2+4\Delta-10E_4).
+  \]
+* **One raw checkpoint, one raw tap.** Exactly one
+  proper \(f\) lives through 10. Now the quartet in (A)
+  is \(u,t,w\) and the living tap. Its normalized value
+  is \(-E_4/\Delta\) since \(\Delta=-\rho_u\rho_t\rho_w\).
+  Testing this value in \(Q_T\) gives
+  \[
+   \Delta^3+10E_4\Delta^2+(4-20a)E_4\Delta+E_4^2+20aE_4 k_4=0.
+  \]
+* **Both checkpoints live, one raw tap.** The sole
+  earlier proper label \(f\) is the living tap, not
+  an earlier zero of \(P_5\). Set \(X=\rho_f\ne0\).
+  The raw tap is \(\Delta/X\). Testing \(X\) in
+  \(Q_T\) and \(\Delta/X\) in the displayed remainder
+  gives the two symmetric equations
+  \[
+  (1-10X)\Delta^2+X(X-4+20a)\Delta-20aXk_4=0,
+  \]
+  \[
+  (10-1/X)\Delta^3+(E_1-5X)\Delta^2+
+          X(X-E_2+10E_4)\Delta+X^2(E_3-5E_4)=0.
+  \]
+  The second uses \(s_T=X+\Delta/X\). It does not
+  claim any early fifth-zero read.
+
+Two living taps with both checkpoints living exceed the
+six proper labels. One raw checkpoint with both taps raw
+is excluded by the [reciprocal proof below](#raw-origin-double-raw-taps-both-13-and-14-must-live). For one raw checkpoint with both taps living,
+the six proper labels are \(a,u,t,w,x,z\), and the
+transformed quintic \((1-Z)^5K(a,a/(1-Z))\) must be
+divisible by \(Q_T\). Its root product gives
+\(K(a,0)\Delta^2+K(a,a)=0\). The two pseudo-remainders
+against \(\Delta Q_T\), then this quadratic in \(\Delta\),
+give resultants of degrees 125 and 125 in \(a\), reduced
+to 65 and 85 with gcd one by the same actual guards below.
+This is the separate audited double-living check.
+
+### Exact receipts for the three displayed consumers
+
+In each mode divide \(K(a,y)\) formally by \(y-f\), and
+transform the quotient by \((1-Z)^4J(a/(1-Z))\).
+Its leading coefficient is nonzero at actual \(f\),
+since all four proper labels differ from zero. This
+determines the symmetric \(E_i\). For the first two modes
+use (A) as a linear relation in \(\Delta\), multiplying
+the cubic by the cube of its coefficient before
+substitution. If that coefficient is zero, both sides
+vanish before projection, and the resulting homogeneous
+polynomial equation is still necessary; no branch is
+removed. In the third mode both displayed equations can
+be reduced to quadratics locally, and take their formal
+\(\Delta\)-resultant. Then take the \(f\)-resultant against
+\(K(a,f)\). All content/guard removals use only
+\(a,a-1,T_*(a),K(a,0),K(a,a),\operatorname{lc}_y K\),
+and locally \(f,f-a\) and the quartic leader. All
+are genuinely nonzero. No resultant assumes preserved
+specialized degree to infer a finite-root zero.
+
+The exact degrees, good places, sole retained \(f\) and
+required \(\Delta\)-values are:
+\[
+\begin{array}{c|cc|c|c|c|c}
+ &\deg\mathrm{Res}_f&\deg\mathrm{guarded}&p&a&f&\Delta\\ \hline
+ \text{two raw taps}&255&135&193&47&147&85\\
+ \text{mixed, raw checkpoint}&300&160&421&174&190&28\\
+ \text{mixed, living checkpoints}&200&150&193&157&47&171
+\end{array}
+\]
+The [shared exact replay](erk12-thirteen-pool-lobatto-guards.py)
+checks every projection. The three guarded pole polynomials are irreducible and
+each displayed residue is simple with preserved degree.
+The quintics have unit leaders and split into five
+distinct proper residues there, so the actual proper
+roots all reduce. In the first and third lines \(\Delta\)
+must be a pair product from the four other normalized
+proper roots, and in the middle it must be a negative
+triple product. None gives the displayed required value.
+This finite test concerns proper clocks only, with no
+integrality assumption on any raw tap. Together these
+exits exhaust raw literal origin in the two exact ledgers.
+
+The previously narrower raw-16 obstruction remains pinned
+at [dfd22c572](https://github.com/dzhang314/RKResearch/blob/dfd22c5723a81941443aa9687e260f060da7317c/ai-generated/research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#raw-origin-in-the-proportional-ledger-physical-16-must-live),
+including its [independent p149 replay](https://github.com/dzhang314/RKResearch/blob/dfd22c5723a81941443aa9687e260f060da7317c/ai-generated/research/erk12-thirteen-pool-lobatto-guards.py).
 
 ## Raw-origin double raw taps: both 13 and 14 must live
 
@@ -2159,7 +2298,7 @@ Since \(r(0)=autw\), this proves
 This short reciprocal identity uses neither \(J_2\) nor the raw
 origin, only the proper living inventory and the actual fifth reads.
 
-For raw origin, use the [same actual quintic](#raw-origin-in-the-proportional-ledger-physical-16-must-live)
+For raw origin, use the [same actual quintic](#thirteen-effective-pools-require-a-living-literal-origin)
 \(K(a,y)\). The roots of \(Q(a,R)=\operatorname{prim}[R^5
 K(a,a+1/R)]\) are the five reciprocals \(1/(y-a)\).
 Its primitive leader \(G\) is proportional to \(K(a,a)\ne0\)

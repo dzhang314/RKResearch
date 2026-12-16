@@ -59,11 +59,10 @@ private theorem supported_sample_set {K : Type*} [Field K] [DecidableEq K] {d t 
 
 set_option maxHeartbeats 3000000
 
-/-- The actual samples of any two fully supported, paid plateaus
-give an invertible moving transfer under the same width and live
-terminal guards. The literal earlier head is retained, including
-in the one-shift construction. -/
-theorem ResidualBand.anchored_supported_invertible_matrix_transfer
+/-- The paid supported transfer, with the same guard and a basis
+of the entire shifted-chain kernel whose literal final coordinates
+are the translated moving columns. -/
+theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis
     {K : Type*} [Field K] {d g a b p c : ℕ} (P : ResidualBand K d g)
     (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
     (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)
@@ -81,23 +80,30 @@ theorem ResidualBand.anchored_supported_invertible_matrix_transfer
     let Q := (L.toLinearMap.comp W.mkQ).toMatrix'
     let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
     let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
-    ∃ (r : ℕ) (U : Matrix I (Fin r) (RatFunc K)) (G : Matrix (Fin r) (Fin r) (RatFunc K)),
+    let H := (prefixPrimitive P.primitiveMatrix P.W c).ker ⊓ (prefixClock P.x P.W c).ker
+    let h := finrank K H
+    let t := g-h
+    ∃ J : (I → K) →ₗ[K] (Fin h → K), Function.Surjective J ∧ IsCompl J.ker H ∧
+      ∃ (r : ℕ) (U : Matrix I (Fin r) (RatFunc K)) (G : Matrix (Fin r) (Fin r) (RatFunc K)),
         0<r ∧ Function.Injective U.mulVecLin ∧ IsUnit G ∧
         Disjoint ((rationalRead D).ker ⊓ (rationalRead T).ker) (LinearMap.range U.mulVecLin) ∧
         (∀ j, (fun i => U i j) ∈ rationalPencilKernel T D 0) ∧
-        Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K)) * G =
-          T.map (algebraMap K (RatFunc K)) * U := by
+        (Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K)) * G =
+          T.map (algebraMap K (RatFunc K)) * U) ∧
+        ∃ V : Matrix (Fin (t+1) × I) (Fin r) (RatFunc K),
+          let A := shiftedChainPencil (t := t) (L.toLinearMap.comp W.mkQ)
+            (L.toLinearMap.comp (prefixClock P.x P.W c))
+            (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)) J
+          LinearMap.range V.mulVecLin = (A.map (algebraMap K[X] (RatFunc K))).mulVecLin.ker ∧
+          V.submatrix (fun i => (Fin.last t,i)) id = U.map (parameterShift (t:K)) := by
   classical
-  intro T₀ C₀ Y flat₁ flat₂ paid₁ paid₂ I W L Qm Dm Tm
+  intro T₀ C₀ Y flat₁ flat₂ paid₁ paid₂ I W L Qm Dm Tm H h t
   let bc := bp.trans pc
   let ac := ab.trans bc
   let p₀ := a₀.trans_le (ab.trans bp)
   let X : Module.End K (I → K) := LinearMap.mulLeft K (fun i => P.x i.val)
   let A := prefixClock P.x P.W c
   let B := prefixPrimitive P.primitiveMatrix P.W c
-  let H := B.ker ⊓ A.ker
-  let h := finrank K H
-  let t := g-h
   obtain ⟨_,dimC,sC⟩ := P.anchored_supported_block_kernel tri origin top p₀ pc last flat₂ paid₂
   change finrank K B.ker=g at dimC
   have sB := (P.anchored_supported_block_kernel tri origin top a₀ ab
@@ -223,9 +229,9 @@ theorem ResidualBand.anchored_supported_invertible_matrix_transfer
   have ker := shiftedChainPencil_rational_kernel_of_paid_samples Q T D G
     ontoQ ontoG S noZero budget sample zero infi
   have joint : Disjoint D.ker Q.ker := by rw [dKer,qKer]; exact vis
-  have guard : Disjoint (D.ker ⊓ T.ker : Submodule K (I → K)) G.ker := by
+  have guard : IsCompl G.ker (D.ker ⊓ T.ker : Submodule K (I → K)) := by
     rw [hEq]
-    exact split.disjoint.symm
+    exact split
   have lead : Disjoint (D.ker.map T) ((D.ker ⊓ T.ker : Submodule K (I → K)).map Q) := by
     have det : Disjoint B.ker Q.ker := by rw [qKer]; exact vis
     rw [dKer]
@@ -240,6 +246,41 @@ theorem ResidualBand.anchored_supported_invertible_matrix_transfer
       finrank K (D.ker ⊓ T.ker : Submodule K (I → K))+t := by
     rw [hEq,show finrank K H+t=g from ht]
     exact pencilDim
-  exact shiftedChainPencil_matrix_transfer_of_rational_kernel Q T D G joint guard lead cash ker
+  exact ⟨G,ontoG,split,
+    shiftedChainPencil_matrix_transfer_with_final_basis_of_rational_kernel Q T D G joint guard lead cash ker⟩
+
+/-- The actual samples of any two fully supported, paid plateaus
+give an invertible moving transfer under the same width and live
+terminal guards. The literal earlier head is retained, including
+in the one-shift construction. -/
+theorem ResidualBand.anchored_supported_invertible_matrix_transfer
+    {K : Type*} [Field K] {d g a b p c : ℕ} (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (a₀ : 0<a) (ab : a≤b) (bp : b≤p) (pc : p≤c) (last : c≤d+1)
+    (width : c-1+g*g≤d+2) (liveWidth : g<c-p) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C₀ ⊓ annih P.W
+    rowLevel T₀ Y 0 a=rowLevel T₀ Y 0 b → rowLevel T₀ Y 0 p=rowLevel T₀ Y 0 c →
+    g≤rowIngress T₀ 0 a b → g≤rowIngress T₀ 0 p c →
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let L := (Module.finBasis K ((I → K) ⧸ W)).equivFun
+    let Q := (L.toLinearMap.comp W.mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    ∃ (r : ℕ) (U : Matrix I (Fin r) (RatFunc K)) (G : Matrix (Fin r) (Fin r) (RatFunc K)),
+        0<r ∧ Function.Injective U.mulVecLin ∧ IsUnit G ∧
+        Disjoint ((rationalRead D).ker ⊓ (rationalRead T).ker) (LinearMap.range U.mulVecLin) ∧
+        (∀ j, (fun i => U i j) ∈ rationalPencilKernel T D 0) ∧
+        Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K)) * G =
+          T.map (algebraMap K (RatFunc K)) * U := by
+  intro T₀ C₀ Y flat₁ flat₂ paid₁ paid₂ I W L Q D T
+  obtain ⟨_,_,_,r,U,M,pos,inj,unit,apart,pencil,transfer,_⟩ :=
+    P.anchored_supported_matrix_transfer_with_final_basis anchor origin units top tri large
+      a₀ ab bp pc last width liveWidth flat₁ flat₂ paid₁ paid₂
+  exact ⟨r,U,M,pos,inj,unit,apart,pencil,transfer⟩
 
 end RKResearch.Certified.Graded.Chronological

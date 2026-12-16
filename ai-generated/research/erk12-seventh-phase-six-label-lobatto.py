@@ -49,7 +49,7 @@ for first_unknown,expected in ((True,3),(False,5)):
 print('PASS: both local-marker statuses and all first-four branches')
 
 
-def two_escape_numeric_living_host(proper_raw17=False):
+def two_escape_numeric_living_host(proper_raw17=False, *, length_two=False):
     """One crossed-selector replay for either actual living late host."""
     from itertools import combinations
     from sympy import cancel
@@ -184,6 +184,45 @@ def two_escape_numeric_living_host(proper_raw17=False):
             assert len(values)==12 and prod(values)%p==receipt
             print(f'mod{p} proper raw 17: 12 roles, product {receipt}')
 
+
+    if length_two:
+        # A raw midpoint checkpoint is allowed to share an earlier living fibre.
+        nonmid=[x for x in roots(p) if x!=mid]
+        two_marks,raw_and_live=[],[]
+        for s in nonmid:
+            u=(1-s)%p
+            B=data(s,u)
+            assert B(mid)%p==0
+            rem=[x for x in nonmid if x not in (s,u)]
+            for v,y in (rem,rem[::-1]):
+                two_marks.append(affine([u,v,s,y],u,B,p))
+            for y in rem:
+                raw_and_live.append(scalar(y,u,B,p))
+        ans=[(len(v),prod(v)%p) for v in (two_marks,raw_and_live)]
+        assert ans==[(8,95),(8,15)]
+        print("Living17 late host complementary midpoint p113:",ans)
+
+        p=239
+        rr=roots(p)
+        assert rr==[61,99,120,141,179]
+        mid=pow(2,-1,p)
+        nonmid=[x for x in rr if x!=mid]
+        both,one=[],[]
+        for s,u in permutations(nonmid,2):
+            B=data(s,u)
+            assert all(z%p for z in (B(1),B(s),B(u),q(s),s*(s-1)))
+            root=-B(0)*pow((B(1)-B(0))%p,-1,p)%p
+            assert (root in rr)==((s+u)%p==1) and (root not in rr or root==mid)
+            rem=[x for x in rr if x not in (s,u)]
+            def equal(c,d):
+                T=(s-c)*(s-d)
+                return (30*T*(s-1)**2*s*(s-1)
+                        -(2*s-c-d)*q(s)*s*(s-1)-2*(2*s-1)*T*q(s))%p
+            both.extend(equal(c,d) for c,d in combinations(rem,2) if root not in (c,d))
+            one.extend(equal(root,v) for v in rem if v!=root)
+        ans=[(len(v),prod(v)%p) for v in (both,one)]
+        assert ans==[(28,148),(32,195)]
+        print("Living17 late host equal raw pair p239:",ans)
 
 _host_args=__import__('sys').argv[1:]
 if '--two-escape-numeric-living-host' in _host_args or '--two-escape-numeric-proper-raw17' in _host_args:
@@ -535,7 +574,7 @@ if '--two-escape-numeric-two-local-length-two-raw17-living18' in _host_args:
     two_escape_numeric_two_local_length_two_raw17_living18()
 
 
-def two_escape_numeric_first_backward_new(*, repeated=False):
+def two_escape_numeric_first_backward_new(*, repeated=False, length_two=False):
     """Shared exact selector for the two physical 14/13 receiver orders."""
     p = 181
     inv = lambda x: pow(x % p, -1, p)
@@ -637,6 +676,11 @@ def two_escape_numeric_first_backward_new(*, repeated=False):
                     'uLM-true':(72,14),'uLM-zeroV':(48,60)}
         assert {key:(len(v),prod(v)%p) for key,v in out.items()} == expected
         print('first backward-new: repeated 14/13, mod181',expected)
+        if length_two:
+            eq=[((x-s)*(6*x*x-15*x+10)-x*(5-6*x+2*x*x))%p
+                for s,x in permutations(roots,2)]
+            assert len(eq)==20 and prod(eq)%p==168
+            print("Living17 backward-new equal offhost p181:",len(eq),prod(eq)%p)
         return
 
     def mixed(H,B,Q,s,y):
@@ -705,12 +749,34 @@ def two_escape_numeric_first_backward_new(*, repeated=False):
     assert {key:(len(v),prod(v)%p) for key,v in out.items()} == expected
     print('first backward-new: distinct 14/13, mod181',expected)
 
+    if length_two:
+        # The old disjoint clock inventory omitted this mixed raw checkpoint
+        # at the midpoint, which may have an earlier living carrier.
+        midraw=[]
+        for u in [x for x in roots if x!=mid]:
+            t=(1-u)%p
+            bt,bu=t*(1-2*u)*(t-1),-(2*t-1)*u*(u-1)
+            R=[-bt*u+bu*t,bt-bu]
+            assert R[1]%p and at(R,mid)==0
+            rem=[x for x in roots if x not in (u,t,mid)]
+            for s,y in (rem,rem[::-1]):
+                H=interp([t,u,mid],[phi(t)*at(R,t),phi(u)*at(R,u),0])
+                midraw.append(mixed(H,mul([-s,1],R),mul([-u,1],[-t,1]),s,y))
+        assert len(midraw)==8 and prod(midraw)%p==177
+        print("Living17 backward-new complementary midpoint p181:",len(midraw),prod(midraw)%p)
+
 
 if '--two-escape-numeric-first-backward-new-distinct' in _host_args:
     two_escape_numeric_first_backward_new()
 if '--two-escape-numeric-first-backward-new-repeat' in _host_args:
     two_escape_numeric_first_backward_new(repeated=True)
 
+
+
+if '--two-escape-numeric-two-local-length-two-living17' in _host_args:
+    two_escape_numeric_living_host(length_two=True)
+    two_escape_numeric_first_backward_new(length_two=True)
+    two_escape_numeric_first_backward_new(repeated=True,length_two=True)
 
 
 def two_escape_numeric_two_local_length_two_raw17_backward_new():

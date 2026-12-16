@@ -4,6 +4,10 @@
 
 **Shared proof tools.** The [Lean signed-cofactor lemmas](lean/RKCert/ReviewedNative/SignedCofactorMoments.lean) detect vanishing moments without dividing by clock differences. The [affine ERK test](research/erk-classical-four-to-five/SUFFIX-OBSTRUCTIONS.md#an-affine-test-for-three-added-rows-at-an-aliased-head) reduces three-row completion of a full-rank aliased head to signed three-node quadrature. The [last-zero kernel equivalence](lean/RKCert/ReviewedNative/Chronological/TriangularKernelSupport.lean) compiles on Lean 4.34.1 and 4.36.0; standalone kernel replay reached the memory limit. Separate exclusions cover [one real width-20 terminal-one \(C(2)\) DIRK14 rank tuple](research/DIRK-LINEAR-WORD-BOUND.md#excluding-the-second-18-stage-prefix-rank-tuple) and [the five-clock adjacent terminal double](research/erk6-homogeneous-adjacent-terminal-double/README.md) for six-stage scalar homogeneous ERK6 over characteristic-zero fields.
 
+## December 16: sharp leading stage count for strict SDIRK
+
+The [rational fixed-diagonal construction](research/rational-sdirk-two-order/higher-orders/FAMILIES-AND-COUNTS.md#a-rational-upper-matching-the-quadratic-leading-term) achieves exact ordinary order \(p\) with diagonal \(1/7\) and at most \(p^2/8+(3/8)p^{5/3}+O(p^{4/3})\) stages. Together with the [Lean-certified nonsingular lower bound](lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean), this fixes the leading constant at **1/8 over every characteristic-zero field**. The upper bound is a written construction; the \(3/8\) correction is upper-only. The finite table through order 20 and positive-characteristic claims are unchanged.
+
 ## December 15: stronger DIRK lower bounds
 
 The [three-primitive ERK12 proof](research/erk12-nineteen-aligned-earlier-localized-reconstruction/EIGHT-GROUP-LIVING-FIRST.md)

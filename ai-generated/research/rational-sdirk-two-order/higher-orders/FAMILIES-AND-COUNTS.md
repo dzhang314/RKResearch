@@ -60,3 +60,108 @@ The best exact rational counts from the branches above, for orders \(11,\ldots,2
                      28,\ 29,\ 37,\ 39,\ 48,\ 50,\ 60,\ 63,\ 74,\ 77 .
 \]
 The preceding spare-clock results gave \(29,31,38,40,49,52,61,65,75,79\) in the same range. The improvements come from making output receivers prepare one another, and in the odd branch from paying a scalar frontier rather than buying a whole old decoder at the first step. These are proofs of existence with deterministic rational coefficient recipes and, for the revised order-nine rule, an explicit hand modular check. The generic rational parameter choices need not be expanded into literal coefficient tables to establish the upper bounds. No such later table, Lean theorem replay, held endpoint, or positivity statement is asserted here.
+
+## A rational upper matching the quadratic leading term
+
+**Theorem.** For every \(p\ge1\), there is a rational strict SDIRK
+tableau with common diagonal \(1/7\), exact ordinary rooted-tree order
+\(p\), and stage count
+\[
+ s\le \frac{p^2}{8}+\frac38 p^{5/3}+O(p^{4/3}).
+\]
+The same tableau works over every characteristic-zero field. The
+[Lean-certified nonsingular word floor](../../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean)
+applies since ordinary order pays every word test. The larger parity
+census is \(\lfloor((p+1)^2+4)/8\rfloor\): for \(p=2m\) both sums
+are \(m(m+1)/2\); for \(p=2m+1\) the larger is
+\(\lceil(m+1)^2/2\rceil\). Thus the minimum divided by \(p^2\)
+tends to \(1/8\). The upper is a written construction, and its
+\(p^{5/3}\) term is one-sided.
+
+**The paid head.** At target \(p=2n+1\) the old order is \(P=2n-1\).
+For a decoder through size \(d\le P\), the old observations give
+moments through \(P-d\). Add \(2d-P-1\) distinct negative samples
+when this number is positive: factor their product from a kernel
+polynomial of degree at most \(d-1\) and pair the polynomial with
+the quotient. This is paid, since the quotient degree is at most
+\(P-d\), and the integral has a definite sign. If no samples are needed, pair the polynomial
+with itself. In particular, two old negative samples pure through
+\(n+1\) give \(q=n+1\).
+
+Use the [two-order tail](../TWO-ORDER-NEWTON-TAIL.md) with all
+\(a=p-q-1=n-1\) fixed ladder sites last, in reverse ladder order.
+The first \(n+1\) slots consist of \(n\) distinct negative sites and
+one solved site. The [protected-row lemma](HEAD-PREPARATION-AND-FRONTIER.md)
+lets us prescribe their strict rows in full, including their old
+feeds, as long as they give the low profile through \(q+1\).
+The Newton and old-feed corrections only change the last \(a\) rows.
+In the ordinary-order proof, a child of size \(m>q\) leaves other
+child sizes totaling \(j\le a-1\). The reflected discrepancy has
+degree at most \(j-1\) and vanishes at \(j=0\), so the old moment
+cost is at most \(m+j-1\le P\). The remaining terms are that child
+with extra root leaves, paid by induction on the largest child size.
+
+**Reusable rows.** Fix \(L\ge2\) for the finite chain. For
+\(k=2,\ldots,L+1\), prescribe \(2k\) fresh negative rows through size
+\(n+k\), using the preceding decoder. These actual rows give the
+decoder through \(d=n+k\). This reserves
+\(B=\sum_{k=2}^{L+1}2k=L^2+3L\) slots. Every other fresh negative
+row can be made pure through \(n+L+2\), tapping only the old rows
+and already paid fresh rows. The solved row needs only the base
+profile. At step \(n+j\) a row from step \(n\) can fill an early
+slot whenever \(1\le j\le L\), since that slot needs purity through
+\(n+j+2\). Prescribe a literal copy, with no new strict taps, and
+[fold its later taps and output weight](../REUSE-AND-COUNTS.md)
+onto the old physical row. The old equations, hence the local
+profile, survive every such fold.
+
+**Choosing the clocks.** The \(1/7\) ladder has at most three interior
+sites, so the [rational scalar gates](RATIONAL-GATES.md) apply with
+at least four negative variables. Label each fresh negative site once,
+keep the label when reusing a donor, and use distinct labels within
+each lift. Each gate is a nonzero polynomial in the joint list.
+A rational negative tuple can avoid their product, all coincidences
+between labels, and the finitely many fixed clocks. The solved site
+is never a sample or donor. With \(I(f)=\int_0^1 f(X)\,dX\), let \(H\)
+be the hull before the solved site \(z=I(XH)/I(H)\). Then the full
+hull \(F=(X-z)H\) has \(I(F)=0\) and \(I(XF)\ne0\). Thus the \(p-1\)
+sites integrate through degree \(p-1\) and fail degree \(p\), the bush
+of size \(p+1\). The folds preserve this witness.
+
+**Starting and counting.** Put \(n_0=2(L+1)(L+2)+12\) and \(m=n_0-1\).
+Begin with the two-stage order-two tableau of diagonal \(1/7\), lower
+entry \(5/7\) and weights \((1/2,1/2)\). Its next bush reads
+\(37/98\ne1/3\). Use the
+[one-order tail](../../newton-tail-order-raising/NEWTON-TAIL.md)
+through order \(2n_0-3\), using at most \(r\) exterior rational nodes
+at target \(r\ge3\). At target \(2m+1\), use \(q=m\), \(m\) fixed
+ladder sites, \(m-1\) fresh negative sites and one solved site.
+The first two negative early rows are pure through \(m+1\), giving
+a decoder through \(m+1\). At least two later negative early rows
+are then pure through \(m+2\). They supply the two old samples at
+step \(n_0\). The bootstrap costs \(O(n_0^2)\).
+
+At each deeper step mark \(H_n=\lceil n/(L+1)\rceil\) of its high
+fresh rows. Take no merges in the first \(L\) steps. Thereafter merge
+\(t_n=n-B-H_n\) rows from the last \(L\) marked cohorts. At
+\(n\ge n_0=2B+16\), \(H_n\le\lceil n/3\rceil\le n/2\), so
+\(B+H_n\le n\); also \(H_n\ge2\) and \(n+L+1\le2n-1\). The last \(L\) cohorts have at least
+\(Ln/(L+1)-L/2\) eligible rows, while \(t_n\le Ln/(L+1)-B\) and
+\(B\ge L/2\). Reuse does not consume these rows. Each steady
+increment costs \(2n-t_n=n+B+H_n\); the startup and warmup cost
+\(O(L^4)\) and \(O(L^3)\), respectively. Summing to \(N\) gives
+\[
+ s\le \frac{N(N+1)}2+NL^2+\frac{N^2}{2L}
+           +O(NL+N^2/L^2+L^4).
+\]
+Choosing \(L\) nearest to \((N/4)^{1/3}\) changes the two correction
+terms by \(O(N^{4/3})\). At the real minimizer they sum to
+\(3\cdot2^{-4/3}N^{5/3}\); substituting \(p=2N+1\) gives the
+coefficient \(3/8\).
+
+For even \(p\), the one-order tail from \(p-1\) adds at most \(p\)
+different negative rational sites. Their cardinal integrals are
+nonzero, and their monic degree-\(p\) hull has positive integral
+and zero quadrature readout, so the bush of size \(p+1\) fails.
+The finitely many small targets use the same one-order tails directly, with
+the one-row tableau \((1/7,1)\) at order one, where the size-two bush fails.

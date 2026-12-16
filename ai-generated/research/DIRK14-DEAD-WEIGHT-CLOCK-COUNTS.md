@@ -12725,3 +12725,125 @@ roles, each with derivative, leader and gcd-constant products
 proved removals lift in the ordered-root algebra as in §13.
 The first-three cases containing \(t\) or \(u\), zero pools
 and other strict multiplicities remain separate.
+
+### 18.15. The three-contrast cubic cofactor has no singleton root
+
+Keep the genuine \(t^2u^2\) three-contrast inventory of §18.13,
+with \(\kappa M\ne0\). Then \(M\) cannot vanish at a singleton
+\(y\in B=S\setminus\{a,t,u\}\), even when \(t\) or \(u\)
+occurs among the first three proper clocks.
+
+Suppose \(M(y)=0\), put \(E=B\setminus\{y\}\), \(W=\{t,u,y\}\),
+and normalize \(d_0=d/M(a)\), \(T=(d_0)_{\rm old\,a}\).
+Here \(M(a)\ne0\) and \(T\ne0\). The actual strict singleton
+cubes are \(h_z=(z-y)/[(a-y)\omega_zP'(z)]\).
+For \(Q=(X-t)(X-u)\) the scalar profiles of §18.14 apply
+independently of the leading order: \(f_z=(z-a)Q(z)h_z\)
+is supported on the two coordinates \(E\), and the strict fit
+\(p=p_B+TQ(a)L_a\), where \(p_B\) is supported on \(E\).
+Use the degree-six cardinal \(L_a\) on \(0,S\), and \(J\)
+of degree-six fits, with the actual current compensation
+of §18.14. On \(W\) the scalar seventh bank projects to
+\(c=(Jf)|_W\) and \(-T[u+TQ(a)JL_a]|_W\), where
+\(u=(Jp_B)|_W\). The tested determinant \([c,u,JL_a]\)
+on \(W\) is nonzero, so these are independent for every
+actual \(T\ne0\). Since \(f,Xf\) span \(E\), the scalar
+sevenths have rank four and the three contrasts give
+injective restriction of all \(F_7^+\) through ten.
+
+Up to a nonzero scalar the signed minor row is
+\(\ell=c\times(u+TQ(a)JL_a)\) on \(W\), zero on \(E\).
+The four rows \([\omega;\ell;\ell X;\ell J]\)
+kill the two true scalar sixth profiles, so have rank
+at most three. Since all \(c\)-components are nonzero,
+\(\ell\) cannot have support one; on support two
+\(\{j,k\}\subset W\) it is proportional to \((c_k,-c_j)\).
+Then \(\ell,\ell X\) are independent there and the
+tested cross determinant of \(\omega,\ell J\) on the
+complementary \(w\in W\) and one \(z\in E\) would give
+rank four. Thus all three components are nonzero.
+
+Let \(U_2\) interpolate the two actual \(d_0\)-cube sums on
+\(a,t,u\). The **rooted sixth**
+\(s=d_0\odot d_0-d_0U_2(C)\) is scalar through ten,
+zero at \(0,a,y\), and reads minus the two cube products
+at \(t,u\). Its true tests \(\ell s=\ell Xs=0\) now kill
+both products. The remaining two \(s\)-reads are
+proportional to \(f\) by \(\omega s=0\). This equality
+of actual sixths lifts from the prefix by injective
+\(F_7^+\), giving \(d_0\odot d_0=d_0R_3(C)\) globally.
+Here \(R_3(a)=T\), \(R_3(z)=h_z\) on \(E\), and every
+nonzero normalized cube equals \(R_3\) at its clock.
+
+The first four physical proper rows are distinct:
+an unequal repeat before the fourth distinct clock
+would read the same nonzero primitive from the
+degree-at-most-four actual hull of its available
+clocks on both copies. This contradicts \(d\mathcal P_2\)
+for that genuine fifth. The first three cubes are
+nonzero by the same short hull. A zero fourth would
+be genuinely fifth-clean. Its exact degree-four
+cardinal row and \(Ad=ACd=0\) imply the checked third
+row contradiction in §15.10 (840 roles, 90187).
+This transfers on the same actual cyclic ratios and
+local rows, as in §15.23. Thus all four are active
+and \(y\) is absent. Their true model is
+\[
+ R_3(X)=I_2(X)+V(X-a)\prod_{z\in E}(X-z),
+\]
+where \(I_2\) interpolates the three known values
+\(T,h_z\) and \(V\) is free.
+
+Take \(G(T)\) as the deletion minor of
+\([\omega;\ell;\ell X;\ell J]\) omitting one \(E\)
+coordinate. It is a paid cubic gate with unit leader.
+The signed minors are proportional to \(f\) formally
+as in §18.14, so either \(E\) deletion gives the same
+monic polynomial. The two \(E\)-choices for the
+cross test also give equivalent nonvanishing since
+\(\omega,\ell J\) annihilate the same nonzero \(f|_E\).
+In the true first-three and fourth comparisons use
+only \(R_0(T,V)=R_1(T,V)=0\). If the first three avoid
+\(t,u\) use §18.13 or §18.14. Otherwise let \(k=1,2\)
+count those clocks in the first three. The \(V\)-degree
+of \(R_0\) is at most \(k+1\): \(V\) affects only the two
+off-current cube numerators, each exponent is at most
+two, and the total degree is at most three. Its
+leading \(V\)-coefficient is affine in \(T\) for
+\(k=1\), constant for \(k=2\).
+
+Over the localized ordered-root algebra first make
+\(G\) monic. In its actual cubic quotient the leading
+\(V\)-coefficient of \(R_0\) is a unit, as checked by
+the affine root evaluation or nonzero constant. Make
+\(R_0\) monic there. The resulting algebra has rank
+\(3(k+1)=6\) or \(9\). Multiplication by the genuine
+fourth \(Ad\) residual \(R_1\) has unit determinant,
+so a simultaneous actual \(T,V\) cannot send \(R_1\)
+to zero. No separability of these two monic
+polynomials, or division by a fourth cube, is assumed.
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode `--physical-ten-singleton-root-norm` at \(100279\)
+checks 180 scalar roles, with the three \(c\)-components,
+\([c,u,JL_a]\), three two-support cross minors and
+cubic leader products
+\([4473,87669,97057,78391,78868,13955,66883,72620]\).
+The \([6480,3240]\) leading-three roles give unit
+\(R_0\)-leader products \([31256,95362]\); the two
+choices of fourth clock yield \([12960,6480]\) unit
+norms with products \([99117,740]\). The proved
+polynomial degrees precede reduction, and the checked
+units lift in the monic ordered-root algebra of §13.
+
+In this exact inventory \(f_5^-=4\) is therefore
+impossible: §18.13's saturation demands a globally
+silent label, which cannot be \(a,t,u\); the actual
+singleton cofactor puts its root on \(B\).
+If \(M(a)=0\), all the other five labels would be
+active as well as \(a\), already violating saturation.
+Otherwise §18.13/§18.14 cover the early-away
+rank-four alternatives and the present argument
+covers the cases with early \(t,u\). Other affine
+cofactors without a singleton root and other strict
+inventories are not closed here.

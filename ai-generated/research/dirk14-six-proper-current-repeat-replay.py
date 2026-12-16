@@ -1190,7 +1190,7 @@ if '--physical-ten-ignored-old-a' in __import__('sys').argv[1:]:
 
 # Shared physical-ten fourth comparison, preserving all earlier modes.
 if {'--physical-ten-fourth-cube','--six-shared-early-pair',
-    '--physical-ten-early-away'} & set(__import__('sys').argv[1:]):
+    '--physical-ten-early-away','--physical-ten-singleton-root-norm'} & set(__import__('sys').argv[1:]):
     from itertools import combinations, permutations
     aux = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
     p = 100279
@@ -1577,3 +1577,124 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair',
         assert cut_counts == [720,720,720]
         assert cut_products == [[65937,65937,23130,27019,80261]]*3
         print("six-proper physical-ten doubled fourth:",p,cut_counts,cut_products)
+
+    if '--physical-ten-singleton-root-norm' in __import__('sys').argv[1:]:
+        I,fit = inv,interp
+
+        def algebra(g,lead,L):
+            a,b,c = g[:3]
+            zero = (0,0,0)
+            def minus(u,v):
+                return tuple((x-y)%p for x,y in zip(u,v))
+            def shift(u):
+                x,y,z=u
+                return -a*z%p,(x-b*z)%p,(y-c*z)%p
+            def red(F):
+                u=zero
+                for w in reversed(F):
+                    x,y,z=shift(u)
+                    u=((x+w)%p,y,z)
+                return u
+            def mul(u,v):
+                x,y,z=u; r,s,t=v
+                return red((x*r,x*s+y*r,x*t+y*s+z*r,y*t+z*s,z*t))
+            h,k,_ = lead
+            if k:
+                root=-h*I(k)%p
+                j=-I(k*ev(g,root))%p
+                invlead = ((b+c*root+root*root)*j%p,(c+root)*j%p,j)
+            else:
+                invlead = (I(h),0,0)
+            assert mul(lead,invlead)==(1,0,0)
+            def vshift(U,Q):
+                u = U[-1]
+                return [minus(x,mul(u,y)) for x,y in zip([zero,*U[:-1]],Q)]
+            def reduce_v(F,Q):
+                R=[zero]*L
+                for a0 in reversed(F):
+                    R=vshift(R,Q)
+                    R[0]=tuple((x+y)%p for x,y in zip(R[0],a0))
+                return R
+            def norm(R,Q):
+                columns=[]
+                V=R
+                for j in range(L):
+                    U=V
+                    for i in range(3):
+                        columns.append([x for a0 in U for x in a0])
+                        U=[shift(a0) for a0 in U]
+                    V=vshift(V,Q)
+                return det(columns)
+            return red,mul,invlead,reduce_v,norm
+
+        guard_n=0; guard_p=[1]*8
+        lead_n=[0,0]; lead_p=[1,1]
+        case_n=[0,0]; norm_p=[1,1]
+        dp={z:prod(z-w for w in S if z!=w)%p for z in S}
+        for a in S:
+            D=[z for z in S if z!=a]
+            om={z:J(card([0,*S],z),a) for z in S}
+            J0={(z,w):J(card([0,*S],w),z) for z in D for w in S}
+            for t,u in combinations(D,2):
+                B=[z for z in D if z not in (t,u)]
+                q=lambda z:(z-t)*(z-u)%p
+                for y in B:
+                    E=[z for z in B if z!=y]; W=[t,u,y]; A=[a,*E]
+                    hp={z:(z-y)*I((a-y)*om[z]*dp[z])%p for z in E}
+                    JP={x:sum(J0[x,z]*q(z)*hp[z] for z in E)%p for x in W}
+                    JF={x:sum(J0[x,z]*(z-a)*q(z)*hp[z] for z in E)%p for x in W}
+                    vals=[*[JF[z] for z in W],det([[JF[x],JP[x],J0[x,a]] for x in W])]
+                    for j,k in combinations(W,2):
+                        w,=set(W)-{j,k}
+                        z=E[0]
+                        def lj(i):return (JF[k]*J0[j,i]-JF[j]*J0[k,i])%p
+                        vals.append((om[z]*lj(w)-om[w]*lj(z))%p)
+                    def gw(T):
+                        U={z:(JP[z]+T*q(a)*J0[z,a])%p for z in W}
+                        el={x:(JF[W[i-2]]*U[W[i-1]]-JF[W[i-1]]*U[W[i-2]])%p for i,x in enumerate(W)}
+                        return det([[om[z],el.get(z,0),z*el.get(z,0),
+                                     sum(el[x]*J0[x,z] for x in W)] for z in D if z!=E[0]])
+                    G=fit([gw(T) for T in range(4)])
+                    vals.append(G[-1])
+                    assert all(vals)
+                    guard_n+=1
+                    guard_p=[v*z%p for v,z in zip(guard_p,vals)]
+                    g=[v*I(G[-1])%p for v in G]
+                    CH={z:[sum(hp[x]*ev(card(A,x),z) for x in E)%p,
+                           ev(card(A,a),z),prod(z-x for x in A)%p] for z in [*A,t,u]}
+                    def model(T,V):return {z:(v+T*l+V*d)%p for z,(v,l,d) in CH.items()}
+                    grid=[[model(T,V) for V in range(5)] for T in range(5)]
+                    for r,s,w in permutations([*A,t,u],3):
+                        k=sum(x in (t,u) for x in (r,s,w))
+                        if not k:
+                            continue
+                        cand=tuple(z for z in CH if z not in (r,s,w))
+                        start,end=actual_four(r,s,w,cand)
+                        bank=[[start(h) for h in row] for row in grid]
+                        L=k+1
+                        f0=list(map(fit,zip(*(fit([v[-1] for v in row[:L+1]])
+                                               for row in bank[:4]))))
+                        lead=f0[-1]
+                        assert not any(lead[2:]) and (k==1 or lead[1]==0)
+                        c,d=lead[:2]
+                        v=ev(G,-c*I(d)) if d else c
+                        assert v
+                        lead_n[k-1]+=1
+                        lead_p[k-1]=lead_p[k-1]*v%p
+                        red,mul,invlead,reduce_v,norm=algebra(g,(c,d,0),L)
+                        Q=[mul(red(v),invlead) for v in f0[:-1]]
+                        for x in cand:
+                            vals=[fit([end(z,x,z[0][x])[0] for z in row]) for row in bank]
+                            F=[red(fit(v)) for v in zip(*vals)]
+                            nr=norm(reduce_v(F,Q),Q)
+                            assert nr,(a,t,u,y,r,s,w,x)
+                            case_n[k-1]+=1
+                            norm_p[k-1]=norm_p[k-1]*nr%p
+
+        assert (guard_n,guard_p)==(
+            180,[4473,87669,97057,78391,78868,13955,66883,72620])
+        assert (lead_n,lead_p)==([6480,3240],[31256,95362])
+        assert (case_n,norm_p)==([12960,6480],[99117,740])
+        print("six-proper physical-ten singleton root, scalar guards:",p,guard_n,guard_p)
+        print("six-proper physical-ten singleton root, monic leaders:",p,lead_n,lead_p)
+        print("six-proper physical-ten singleton root, fourth norms:",p,case_n,norm_p)

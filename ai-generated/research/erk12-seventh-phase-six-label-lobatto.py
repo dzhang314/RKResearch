@@ -2280,3 +2280,184 @@ def proper_nonlocal_four_early_heads():
 
 if '--proper-nonlocal-four-early-heads' in args:
     proper_nonlocal_four_early_heads()
+
+
+
+def proper_nonlocal_lobatto_both_raw():
+    """Exact paired suffix norm in the living-9 both-raw phase."""
+    from sympy import QQ,GF,CRootOf,Poly,symbols,prod,symmetrize
+    from sympy.polys.rings import ring
+    from itertools import combinations,permutations
+    from functools import reduce
+
+
+    def branch(mid):
+        zz=symbols('z')
+        root=QQ(1,2) if mid else CRootOf(66*zz**4-132*zz**3+84*zz**2-18*zz+1,0)
+        K=QQ if mid else QQ.algebraic_field(root)
+        z=K.convert(root)
+        h=K.convert(QQ(1,2))
+        As,a=ring("a",K)
+        Xs,X=ring("X",As)
+        Rs,r=ring("r",K)
+        D=lambda x:132*x**5-330*x**4+300*x**3-120*x*x+20*x-1
+        def int0(q):
+            return sum((c/(i[0]+1) for i,c in q.items()),As.zero)
+        def primitive(q):
+            return Rs.from_dict({(i[0]+1,):c/(i[0]+1) for i,c in q.items()})
+        def inv(q,m):
+            u,v,g=q.gcdex(m)
+            assert g==Rs.one
+            return u
+        F=z*r*D(z*r); JF=primitive(F)
+        Fh=F(h)
+        B=r**2*(r-1)**2
+        Q2=5*r*r-5*r+1
+        m=F.rem(Q2); b=m.get((1,),K.zero); Fbar=m(h)
+        U=-450*z**4+780*z**3-440*z*z+88*z-5
+        assert U and Fh and b
+        d=-2*z/U
+        assert d not in (K.zero,K.one,h) and Q2(d)
+        H6=(r*(1-r))**3-F/(64*Fh)
+        Qstar=(500*Fbar-320*Fh)*(r-h)**2+25*b*(r-h)+16*Fh
+        Hb=(r-1)*((K.convert(QQ(1,125))-Fbar/(64*Fh))*(r-h)-b/(1280*Fh))
+        hull=r*(r-1)*(r-h)*Q2
+        cut=B*Qstar-F
+        assert cut==hull*(U*r+2*z)
+        assert Hb.get((0,),K.zero) and Hb(h)
+        assert Hb.gcd(H6.exquo(r*(r-1)*(r-h))).degree()==0
+        cut2=H6-500*r**2*(r-1)*(r-h)*Hb
+        q6=cut2.exquo(hull*(r-d))
+        assert q6 and q6.degree()==0
+        p2=r**3*(r-1)**2*(r-h)
+        J2=primitive(p2)
+        N0=J2-J2(1)/JF(1)*JF
+        N=N0-N0(h)/Fh*F
+        G=Q2*(r-d)
+        L2=(N*inv(B*(r-h),G)).rem(G)
+        G0=r*(r-1)**2*(r-h)*G
+        den=((r-h)*F*Hb-H6*(r-1)*Qstar/500).exquo(G0)
+        cu=den.get((2,),K.zero)
+        assert den==cu*r*(r-1)
+        n=(N*Hb-H6*(r-1)*L2/500).exquo(G0)/cu
+        Lr,Mr=-n(0),n(1)
+        if mid: assert (Lr,Mr)==(QQ(32,175),-QQ(4,35))
+        # Actual paid orthogonality/cross matrix and its maximal minors.
+        s,e=1-z,1-z/2
+        weight=X*(1-X)*(X-Xs(As(s)))*(X-Xs(As(e)))
+        M=X**2*(6*X**2-15*a*X+10*a*a)/120
+        rows=[[int0(weight*X**j*b) for b in (4*X*M,4*M,-X*(X-a)**2,-X**2*(X-a)**2,-X**3*(X-a)**2)] for j in range(3)]
+        rows.append([As.zero,As.zero,As(Lr+Mr),As(Lr+Mr-z*Lr),As(Lr+Mr-2*z*Lr+z*z*Lr)])
+        perms=[(i,(-1)**sum(i[k]>i[l] for k in range(4) for l in range(k+1,4))) for i in permutations(range(4))]
+        vec=[]
+        for i in range(5):
+            cols=[j for j in range(5) if j!=i]
+            vec.append((-1)**i*sum((sg*prod(rows[j][cols[perm[j]]] for j in range(4)) for perm,sg in perms),As.zero))
+        g=reduce(lambda x,y:x.gcd(y),vec)
+        assert g.degree()==0
+        r1,r0,k0,k1,k2=vec
+        R1=r1*X+r0
+        Raw=k2*X**2+k1*X+k0
+        Ds=D(X).exquo(X-Xs(As(s)))
+        NH=4*Ds(a)*R1*M-4*R1*M(a)*Ds-Ds(a)*X*(X-a)**2*Raw
+        Q=NH.exquo(X-a)
+        content=reduce(lambda x,y:x.gcd(y),Q.coeffs())
+        Q=Xs.from_dict({i:v.exquo(content) for i,v in Q.items()})
+        q4=Q.get((4,),As.zero)
+        assert q4
+        Q0,Qa=Q.get((0,),As.zero),Q(a)
+        assert content.monic()==a*a and Q.degree()==4
+        # Universal polynomial six-pair separator without padded companion factors.
+        rr=symbols("r0:4"); A,B,C=symbols("A B C")
+        pser=prod(A+B*(v+w)+C*v*w for v,w in combinations(rr,2))
+        f,g,subs=symmetrize(pser,*rr,formal=True)
+        assert g==0
+        terms=Poly(f,A,B,C,*[x for x,y in subs]).terms()
+        assert len(terms)==71 and max(sum(idx[3:]) for idx,cf in terms)==3
+        def pair(g0,g1,g2,Q):
+            q0,q1,q2,q3,q4=(Q.get((j,),Q.ring.zero) for j in range(5))
+            P0=Q.ring.domain
+            def acc(defn,i):
+                out=P0.one
+                for f,j in zip(defn,i):
+                    out*=f**j
+                return out
+            return sum((int(c)*q4**(3-sum(i[3:]))*acc((g0,g1,g2,-q3,q2,-q1,q0),i) for i,c in terms),P0.zero)
+        Ha=pair(r0*a*a,-r0*a,2*r0+r1*a,Q)
+        assert Ha.degree()==72
+        rem=Ha.exquo(a**6*r0**3*(R1(a))**3)
+        assert rem.degree()==27
+        def mod_test(p,zp):
+            PR,A=ring("u",GF(p))
+            def modrat(c):
+                return int(c.numerator)*pow(int(c.denominator),-1,p)%p
+            def elem(c):
+                if mid:return modrat(c)
+                v=0
+                for a0 in c.to_list():v=(v*zp+modrat(a0))%p
+                return v
+            def cv(q):return PR.from_dict({i:elem(c) for i,c in q.items()})
+            H=cv(rem)
+            assert H.degree()==rem.degree()
+            H=H.monic()
+            def red(q):return q.rem(H)
+            def mul(a,b):return red(a*b)
+            def xinv(a):
+                b,c,g=a.gcdex(H)
+                assert g==PR.one
+                return b
+            for v in (q4,k2,Q0,Qa):
+                assert cv(v).gcd(H)==PR.one
+            def vec(q,N):
+                return [red(cv(q.get((j,),As.zero))) for j in range(N)]
+            def vadd(q,r):
+                return [u+v for u,v in zip(q+[PR.zero]*len(r),r+[PR.zero]*len(q))][:max(len(q),len(r))]
+            def vmul(a,b):
+                r=[PR.zero]*(len(a)+len(b)-1)
+                for i,x in enumerate(a):
+                    for j,y in enumerate(b):r[i+j]+=x*y
+                return list(map(red,r))
+            def vrem(a,b):
+                a=a.copy(); n=len(b)-1; w=xinv(b[-1])
+                for j in range(len(a)-1,n-1,-1):
+                    t=mul(a[j],w)
+                    for i in range(n):
+                        a[j-n+i]=red(a[j-n+i]-t*b[i])
+                return (a+[PR.zero]*n)[:n]
+            q=vec(Q,5)
+            L0=q[1:]
+            L1=L0.copy()
+            for j in range(2,-1,-1):L1[j]=red(L1[j]+A*L1[j+1])
+            T0=vrem(vmul(vmul(vec(R1,2),vec(Ds,5)),vmul(L0,L1)),q)
+            K0=vec(Raw,3); w=vrem(T0,K0)
+            V=[vrem([PR.zero]*j+vec(R1,2),K0) for j in [2,1,0]]
+            co=[red(u[0]*w[1]-u[1]*w[0]) for u in V]
+            r0,r1,r2=co
+            q0,q1,q2,q3,q4a=q
+            args=[r0,-r1,r2,-q3,q2,-q1,q0]
+            # cache all powers modulo H, with the exact degree range of the universal separator
+            powers=[]
+            for arg in args+[q4a]:
+                po=[PR.one]
+                for j in range(1,7):po.append(mul(po[-1],arg))
+                powers.append(po)
+            J0=PR.zero
+            for ex,c in terms:
+                v=PR(int(c))
+                for i,n in enumerate(ex):
+                    v=mul(v,powers[i][n])
+                v=mul(v,powers[7][3-sum(ex[3:])])
+                J0=red(J0+v)
+            return H.degree(),H.gcd(J0).degree()
+        p=113
+        roots=[i for i in range(p) if (132*i**5-330*i**4+300*i**3-120*i*i+20*i-1)%p==0]
+        assert roots==[7,21,57,93,107] and 132%p
+        return [(zp,mod_test(p,zp)) for zp in roots if (zp*2%p==1)==mid]
+
+    checks=sorted(branch(True)+branch(False))
+    assert checks==[(i,(27,0)) for i in (7,21,57,93,107)]
+    print("both raw 11/12: exact degree 27 retained at p113; all five pair-norm gcds are one",checks)
+
+
+if '--proper-nonlocal-lobatto-both-raw' in args:
+    proper_nonlocal_lobatto_both_raw()

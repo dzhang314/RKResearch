@@ -25,6 +25,12 @@ noncomputable def properQuadraticFirstJet (clk : ι → K) (U : Matrix ι β (Ra
 noncomputable def regularTransferFirstJet (G : Matrix β β (RatFunc K)) : Matrix β β K :=
   G.map infinityFirstJet
 
+omit [Fintype β] in
+/-- Entry formula for the first residue of the same transfer. -/
+@[simp] theorem regularTransferFirstJet_apply (G : Matrix β β (RatFunc K)) (i j : β) :
+    regularTransferFirstJet G i j=infinityFirstJet (G i j) := by
+  rw [regularTransferFirstJet,Matrix.map_apply]
+
 private theorem scaleReg {f : RatFunc K} (hf : f.intDegree≤2) :
     (quadraticGrowthScale K*f).intDegree≤0 :=
   rational_intDegree_mul_le_of_nonneg (by decide : 0≤(-2:ℤ)+2)

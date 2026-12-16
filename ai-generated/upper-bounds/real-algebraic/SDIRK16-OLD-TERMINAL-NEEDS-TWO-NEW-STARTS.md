@@ -2817,3 +2817,197 @@ Writing \(m=(9,7,10)_\tau,\ d_r=(2,3,3)_r\), and \(v_\tau=6+6[\tau=b]\), the ret
 The corresponding 476 genuine third checks on the 238 old boxes all separate by more than \(2^{-85}\), using outward Taylor recentering exactly as in the original direct projection. No omitted collision intervals or independent tableau hypotheses are introduced.
 
 Use the shared runner `sdirk16-affine-linked-fresh-direct-guards.py --other-old-B`, optionally followed by `0`–`2` to choose the evaluation label in order \(1,a,b\). There is no change to the original default, old-penultimate mode, linear-endpoint mode, or separate finite-clock runner.
+
+## Physical pair and mass coordinates for the remaining regular affine chart
+
+**Necessary reduction, not an exclusion.** Keep the real ordinary order-ten width-sixteen regular affine linked, zero-mask fixed-head fresh-terminal chart of the existing finite-abscissa theorem. In actual chronology \(y,z,i,d,\tau,T\), the three distinct old labels \(i,d,\tau\) are \(1,a,b=2a-1\), the first two and terminal labels are non-old, and the six live grouped masses are nonzero. The feed, weighting, protected isolation, true five-row bank, and old/model reductions are exactly the tracked hypotheses. Below are four necessary polynomials in the *unordered* early sum \(s=y+z\) and product \(p=yz\), with the actual first clock then oriented by the paid endpoint. Their total \((s,p)\) degrees are at most \(6,6,8,8\). No existence or converse about physical tableaux is inferred.
+
+### Terminal graph paid by the literal quadrature
+
+Let \(Q=(X-1)(X-a)(X-b)\), let \(P_r\) denote the protected cubic hull, and let \(\mathcal M(F)=\mathcal I_r(P_r F)\) in the reverse coordinates of the actual scalar quadrature. The literal scaled grouped weights at the six live sites are \(q_\xi\); by definition this is the pooled output weight multiplied by \(P_r(\xi)\). The protected sites have zero contribution to this functional. Scalar accuracy to degree nine implies
+\[
+ \sum_{\xi\ {\rm live}} q_\xi F(\xi)=\mathcal M(F)\quad(\deg F\le6)
+\]
+because \(\deg P_r=3\); repeated physical rows at a live label simply pool their weights. Write \(m_j=\mathcal M(X^jQ)\). For \(A(X)=Q(X)(X-y)(X-z)\) the only possibly nonzero live evaluation is at \(T\). Its degree is five, and \(XA\) has degree six. Consequently the following unit is the **actual** terminal cardinal mass:
+\[
+ \mathcal D=m_2-s m_1+p m_0=\mathcal M(A)
+           =q_TQ(T)(T-y)(T-z)\ne0,\qquad
+ \mathcal N=m_3-s m_2+p m_1=\mathcal M(XA)=T\mathcal D .
+\]
+No sign assumption is made on \(q_T\). Set \(T=\mathcal N/\mathcal D\) homogeneously. This is not a determinant pivot guessed from a projected box.
+
+Set \(B(X)=m_2-Tm_1+(Tm_0-m_1)X\) as in the earlier direct projection. The same cardinal argument on the two omitted early sites gives \(D_y=B(z),D_z=B(y)\), where \(D_\xi=q_\xi\prod_{\chi\ne\xi}(\xi-\chi)\). Define the quadratic
+\[
+ \Theta(X)=(m_2-Xm_1)^2-(m_1-Xm_0)(m_3-Xm_2).
+\]
+Writing \(A_y=m_2-ym_1,\ E_y=m_1-ym_0,\ F_y=m_3-ym_2\), one has \(\mathcal D=A_y-z E_y,\ \mathcal N=F_y-z A_y\), hence
+\[
+ \Theta(y)=\mathcal D B(y)=D_TD_z,\qquad
+ \Theta(z)=\mathcal D B(z)=D_TD_y .
+\]
+Both are nonzero physically. In particular, the usual transform denominator \(\Omega=B(y)B(z)\) is represented by the explicitly symmetric \(\Theta(y)\Theta(z)=\mathcal D^2\Omega\), with no assumption on the leading coefficient of \(\Theta\). If desired, every earlier old-label \(B(r)\) guard is a linear condition \((m_2-rm_1)\mathcal D-(m_1-rm_0)\mathcal N\ne0\) in these coordinates; the reduction below does not require those guards.
+
+### The early strict ratio without the endpoint
+
+Let \(K,C,f=(J-I)K,\gamma\) be the established regular affine head functions, with \(f+CK=\gamma Q\), \(V=EK-u\), and \(u_\xi=\lambda/D_\xi\). The true primitive is \(SV=E(JK)+(C-1)u\); thus \(((S-I)V)_x=f(x)+C(x)u_x\). At the causal first live row this is zero, and \(C(y)\ne0\) by the known first calibration with \(Q(y)\ne0,\gamma\ne0\). Therefore
+\[
+ u_y=-f(y)/C(y),\quad u_z=-f(y)\Theta(z)/(C(y)\Theta(y)).
+\]
+The actual second response \(V_z\) and strict difference \(\delta=f(z)+C(z)u_z\) have common denominator \(C(y)\Theta(y)\). Normalize them using \(K_n=2D_oK,\ f_n=2D_of,\ C_n=c_sC\), \(c_s=3S_2D_o\). Define
+\[
+ \mathscr V=C_n(y)\Theta(y)K_n(z)+c_s f_n(y)\Theta(z),\qquad
+ \mathscr D=\frac{C_n(y)\Theta(y)f_n(z)-C_n(z)\Theta(z)f_n(y)}{z-y}.
+\]
+Then \((\mathscr V,\mathscr D)=(2D_o c_s C(y)\Theta(y))(V_z,\delta/(z-y))\). The quotient defining \(\mathscr D\) is polynomial before evaluation. Do **not** interpret \(V_z\) as an independent model scalar; these formulas use the actual first calibration and literal cardinal masses.
+
+Reduce in the ring with \(Y^2-sY+p=0\), taking \(Y=y,\ z=s-Y\). Every \(y^j z^k\) with \(j\le3,k\le2\) reduces to affine-in-\(Y\) with coefficient degrees at most two in \((s,p)\): cancel common \(yz=p\), then use the quadratic for the remaining powers. Hence \(\mathscr V\) has this form. For \(\mathscr D\), the determinant of two cubics divided by \(z-y\) is symmetric with joint degree at most two in \((s,p)\): for \(0\le j<k\le3\),
+\[
+ \frac{y^j z^k-z^j y^k}{z-y}=p^j(1,\ s,\ s^2-p)_{k-j-1}.
+\]
+In particular \(\mathscr D\ne0\) on the linked physical branch.
+
+### Orientation by the true endpoint, and three affine paid comparisons
+
+Use the normalized \(E^n(X,T)=(C_n U_n-2H_0 J_\tau Q_\tau)/\beta_\tau\) from the tracked direct bank, where \(\beta_\tau=(D_o,D_oS_2,S_2)_\tau\), together with \(E_\tau,C,U_\tau,J_\tau\) and the paid identities
+\[
+ E_\tau(y)=0,\qquad J_\tau V_z=(z-\tau)U_\tau(z),\qquad
+ J_\tau\delta=-(z-\tau)(z-y)H,\quad H=[X]E_\tau+s[X^2]E_\tau .
+\]
+The identities use the actual chronological endpoint and second calibration. In particular \(H\ne0\) from actual \(\delta\ne0\) and the literal distinct clocks. Homogenize only the \(T\) argument of \(E^n\) to pad two at \((\mathcal N,\mathcal D)\); call the resulting coefficients \(\widehat e_0,\widehat e_1,\widehat e_2\). These are polynomials of degree at most two in \((s,p)\). Set
+\[
+ H_*=\widehat e_1+s\widehat e_2,\qquad
+ Y_*=\widehat e_2 p-\widehat e_0,\qquad
+ {\cal G}=Y_*^2+H_*(p\widehat e_1+s\widehat e_0).
+\]
+Since \(H_*=\mathcal D^2(2D_oc_s/\beta_\tau)H\), \(H_*\ne0\) physically. Reducing the endpoint modulo \(Y^2-sY+p\) gives the exact row \((-Y_*,H_*)\) on \((1,Y)\).
+Thus the unique admissible orientation is \(y=Y_*/H_*,z=s-y\); the pair is genuine exactly when \(Y_*^2-sH_*Y_*+pH_*^2={\cal G}=0\). This stays valid for a linear endpoint, a degenerate moment Hankel minor, and a balanced pair: it never divides by \(e_2,\ell,C'\), or by a head sample.
+
+Use the already paid early model rows \(L_FU_\tau(z)-H_FH=0\) and literal third \(A_1H+A_2 U_\tau(z)=0\). The signs are therefore
+\[
+    L_F\mathscr V+H_F\mathscr D=0,\qquad
+    A_1\mathscr D-A_2\mathscr V=0
+\]
+by the two displayed second-response identities. Both equations are homogeneous and still valid without dividing by \(V_z\) or a model read. For the early row take \((F,U_F,\iota)=(P,4e U_X,4e)\) or \((\widetilde B_{R^\#},\widetilde U_{R^\#},0)\), with \(P=4e p_X,\ e=4a^3-24a^2+39a-17\), \(R^\#=\mathcal D^2 R_T(\mathcal N/\mathcal D)\) in the quadratic terminal parameter, and \((\widetilde B_R,\widetilde U_R)=(2H_0e/D_o)(B_R,U_R)\). These simply scale the two actual model rows. Writing \(c_F=F_0-pF_2,\ L_F=F_1+sF_2\), the affine remainder of \(H_F=\iota y+U_F(z)+(z-y-2)F(y)\) is
+\[
+ (U_F)_0+s(U_F)_1+(s-2)c_F+2pL_F
+  +Y[\iota-(U_F)_1-2c_F-(s+2)L_F] .
+\]
+For the third use the already paid direct-bank \(A_1,A_2\), with \(R=R^\#\) for the same common scale and with the literal \(i\). Reduce the indicated products in the same pair quotient; the old labels are not permuted after orientation. Let \(X_{\rm pair},R_{\rm pair},I_{\rm pair}\) denote those three remainder pairs. Cross each with the endpoint pair \((-Y_*,H_*)\) to get the three polynomial equations \(\Pi_X=\Pi_R=\Pi_I=0\). No division by an early coefficient is made. On \(\mathcal D H_*\ne0\), these polynomials and \({\cal G}\) are equivalent to these four **scalar necessary tests** at the reconstructed oriented clocks, not to physical existence.
+
+### Exact degree ledger and remaining guards
+
+The endpoint pair has \((s,p)\)-degree at most three, with top row \(\widehat e_2^{[2]}(-p,s)\). The early \(X,R\) rows have caps four and six, with top homogeneous parts proportional to \((-p,s)\): the highest-degree part of the \(H_F\) row is \(s F_2^{[\deg F_2]}(p,-s)\) at the stated padded degrees. The third affine pair has cap six. Its possible top part from \(\mathscr D A_1\) is proportional to \((-p,s)\), because the sole degree-raising operation in \(A_1\) is the square reduction in \(\widetilde B_R(y)(g_1-yf(i))\), with \(y^2\mapsto(-p,s)\). Likewise the only degree-six part of \(\mathscr V A_2\) comes from the same square reduction (\(A_2\) has cap three). Thus the highest nominal degrees of the three determinants cancel without a division or generic-leading assumption. The resulting caps are
+\[
+\begin{array}{c|cc}
+ &\deg_{s,p}&\deg_a\\\hline
+ {\cal G}&6&2m+8\\
+ \Pi_X&6&m+19\\
+ \Pi_R&8&m+26\\
+ \Pi_I&8&m+29+4\deg_a i
+\end{array}
+\qquad m=(9,7,10)_\tau .
+\]
+For the old ledger, \(\mathcal D,\mathcal N\) have old cap two, \(\widehat e_j\) old cap \(m+4\), and \(\mathscr V,\mathscr D\) old cap twelve. The fixed early \(P,4e U_X\) coefficients have old cap three. The fixed-\(R\) old model scales have cap six for both \(\widetilde B_R\) and \(\widetilde U_R\). In the existing exact polynomial model, \(\widetilde U_R=3U_{\rm raw}/(a-1)^2\); all ten free-quartic coefficients divide exactly with old cap six. Substituting \(R^\#\) adds four. The affine third coefficients then have old cap \(13+4\deg_a i\). These are coefficient bounds before any numerical specialization. The universal top cancellation can also be verified with arbitrary quadratic coefficient polynomials along the generic ray \((s,p)\mapsto(ts,tp)\).
+
+The only new coordinate reversal denominators are \(\mathcal D,H_*\), both paid above. Reversing on their zero loci is not allowed. Even on \( \mathcal D H_*\ne0\), projection roots must satisfy all chart guards before any reconstruction claim: distinct real \(y,z,T\) off the old and protected labels; distinct regular old labels and their nonzero coefficient denominators; nonzero literal pooled masses and valid physical shares; \(C(y)\Theta(y)\Theta(z)\ne0\), the actual nonzero defect-mean scale, linked \(\mathscr D\ne0\), \(J_\tau\ne0\), unmasked old reads, and actual decoder and right-bank rank. When targeting the already reduced generic lane one must also retain its independently proved \(V_z\), endpoint, and other nonzero guards, not impose them in unrelated cases. No rank of the physical reconstruction, no existence of a tableau, and no unrestricted stage bound follows from this reduction alone.
+
+### The actual mass makes the common elimination small
+
+Write \(J_m=m_0m_2-m_1^2\). The previous pair-coordinate reduction did not invert it. If \(J_m\ne0\), invert the true two-by-two linear map \((s,p)\mapsto(\mathcal D,\mathcal N)\):
+\[
+ s=s_0+(m_1-m_0T)\mathcal D/J_m,\quad
+ p=p_0+(m_2-m_1T)\mathcal D/J_m,\quad
+ s_0=(m_0m_3-m_1m_2)/J_m,\quad
+ p_0=(m_1m_3-m_2^2)/J_m .
+\]
+The new variable is the literal already nonzero mass \(\mathcal D=D_T\), not an unconstrained normalization. There is an exact polynomial content reduction: the polynomial \(\Theta(X)-(m_2-m_1X)\mathcal D+(m_1-m_0X)\mathcal N\) equals \(-J_m(X^2-sX+p)\). Thus the linear expression gives \(\Theta\) at either root of the pair hull. It follows that the two early-response numerators \(\mathscr V,\mathscr D\) have coefficients in the ideal \((\mathcal D,\mathcal N)\). This is also true for the divided antisymmetric row \(\mathscr D\): replace \(\Theta\) by this linear expression **before** the divided difference, which is a polynomial in each of its two components. The homogeneous endpoint coefficients and \(R^\#\) lie in the square of the same ideal. Hence along \(\mathcal N=T\mathcal D\) the four equations have factors \(\mathcal D^4,\mathcal D^3,\mathcal D^5,\mathcal D^5\), respectively, removed exactly at the already-paid nonzero mass. The earlier total degree bound now gives degrees \(2,3,3,3\) in \(\mathcal D\) at fixed \((a,T)\). Equivalently feed the two numerators divided by their common mass into the existing early and third templates, using the fixed \(T\) endpoint and terminal model without their extra homogenizing powers.
+
+This also identifies the previously unresolved endpoint \(B\)-norm branch. Write \(P_0(X)=X^2-s_0X+p_0\). The divided mass projector is exactly the padded norm
+\[
+ G_T(d)=\operatorname{Res}_{2,2;X}\bigl(E^n(X,T),\,P_0(X)+d B(X)/J_m\bigr),
+ \qquad d=\mathcal D.
+\]
+The hull in its second argument is monic. Its \(d^2\) coefficient is \(e_2^n\operatorname{Res}_{2,1;X}(E^n,B)/J_m^2\), by the binary product formula or direct expansion. At fixed physically admissible \((a,T)\) this polynomial is not identically zero. A fixed common root of every pair hull would have to satisfy \(B(x)=P_0(x)=0\); if \(\ell\ne0\), evaluating at \(x=-b_0/\ell\) gives \(P_0(x)=\Omega/\ell^2\ne0\), and if \(\ell=0\), \(B\) is a nonzero constant by \(\Omega\ne0\). Infinity cannot be a fixed root of the monic hulls. The endpoint is nonzero. Thus in the already quadratic endpoint chart the \(B\)-norm-zero case is precisely a drop to a **linear** mass projector when there is a physical root. Its linear coefficient is nonzero on a physical frame (nonzero polynomial with a finite root and vanishing quadratic coefficient), so the mass has an exact linear reconstruction rather than a quadratic pivot. This characterizes the branch; it does not itself exclude it.
+
+The \(J_m=0\) moment-map rank loss is separate from the linear mass projector. The fixed-head quartic \(J_m\) has a separated leading coefficient and four complete real old boxes. At each, take the same published early and literal-third padded \(y\)-norms without any terminal factors removed. Each early terminal polynomial has separated degree sixteen. The four complete terminal cover rows, in order of the old boxes and \(\tau=1,a,b\), are \((10,12,10),(8,14,12),(10,8,14),(10,12,12)\). Each of the 132 terminal boxes is cut by the third norm in both literal middle chronologies, making 264 exact cuts, each by more than \(2^{-64}\). No near-collision is omitted. This excludes the actual moment-map rank loss for the stated guarded chart irrespective of the endpoint norm or director slope. Consequently the mass-coordinate change is valid on every remaining physical frame in that chart, with the other physical reversal guards above still needed at projected candidates.
+
+Run `python -B sdirk16-affine-linked-fresh-mass-rank.py` in this directory to replay the four-box guard with the same sealed head and the existing direct-row provider. No numerical boxes are stored.
+
+## The endpoint B-norm cannot vanish in the guarded affine linked fresh-terminal chart
+
+**Scoped exclusion.** In the existing guarded real ordinary order-ten width-sixteen regular affine linked fresh-terminal chart, take the actual chronological order \(y,z,i,d,\tau,T\), with \(i,d,\tau\) a literal permutation of \(1,a,b=2a-1\), zero masks, and the same sealed physical head, nonzero mean, rank, feed, protection and weighted-adjoint hypotheses. The first two and terminal sites are non-old. Then \(N_B=\operatorname{Res}_{2,1;y}(E^n,B)\ne0\) in **all six** literal roles. This does not decide the remaining \(N_B\ne0\) generic feasibility or the unrestricted 15–17 stage interval. The proof uses the already paid nonzero \(\ell\), actual linked response and quadratic endpoint guards, and the four-box exclusion above of the degenerate mass-moment minor \(J_m\). It needs neither the constant-director veto nor the other-old \(B\) veto.
+
+### Physical root and exact coefficient specialization
+
+Use the same direct bank as in the tracked \(B(\tau)=0\) proof. Set \(b_0=q_2-Tq_1,\ell=Tq_0-q_1,c=q_3-Tq_2,\Omega=b_0^2+\ell c\), \(B(y)=b_0+\ell y\), and \(J_m=q_0q_2-q_1^2\). Here \(\beta_\tau=(D_o,D_oS_2,S_2)_\tau\) and \(q_j=\mathcal M(X^jQ)\); \(J_m\) is the exact unit already established from the literal mass-coordinate proof. Mark the static moment minors \(M,V,W\) using \(A_j=\Delta_T(X^j Q_\tau)\), with \(Q_\tau=Q/(X-\tau)=(X-i)(X-d)\), and put \(\Phi=W+VX-MX^2,\ J_\tau=\Phi(\tau)\). Recall \(U_n=(J_\tau K_n-K_n(\tau)\Phi)/(X-\tau)=w_0+w_1X\) and \(E^n=(C_n U_n-2H_0J_\tau Q_\tau)/\beta_\tau=e_2X^2+e_1X+e_0\). In this note the \(e_j\) are those of the normalized endpoint.
+
+Suppose \(N_B=e_2 b_0^2-e_1 b_0\ell+e_0\ell^2=0\). The endpoint shares the finite root \(-b_0/\ell\) with \(B\). The actual root \(y\) cannot be that root because \(B(y)\ne0\). Thus its oriented projective coordinates are
+\[
+ (Y,\theta)=(e_2b_0-\ell e_1,\ \ell e_2),\qquad y=Y/\theta .
+\]
+These formulas use the already proved quadratic endpoint, with \(\ell e_2\ne0\) physically. In particular \(b_0Y=N_B-\ell^2 e_0\). Let \(X^\#(T)\) and \(I^\#(T)\) be the actual direct early-\(X\) and literal-third polynomials \(X_{\rm dir},I_{\rm dir}\) homogenized in \(y\) at \((Y,\theta)\) to pads four and three. They are necessary at the physical terminal because the same actual \(E^n\) and actual decoder are used, not a fictitious first calibration at the discarded endpoint root.
+
+Let \(m=(9,7,10)_\tau\) be the old cap of \(E^n\), and \(d_i=\deg_a i\). The \((a,T)\) caps for \(N_B,X^\#,I^\#\) are \((m+4,4),(4m+22,16),(3m+24+4d_i,14)\): \(X_{\rm dir}\) has old cap fourteen, \(I_{\rm dir}\) has old cap \(18+4d_i\), and \((Y,\theta)\) each have old cap \(m+2\) and terminal pad three. Thus the two old polynomials
+\[
+ {\cal R}_X=\operatorname{Res}_{4,16;T}(N_B,X^\#),\qquad
+ {\cal R}_I=\operatorname{Res}_{4,14;T}(N_B,I^\#)
+\]
+have respective caps \(32m+152,\ 26m+152+16d_i\). The terminal resultants are binary padded: specialized leading-degree drops do not change their definition.
+
+All coefficients are in the [exact degree-432 sealed-head field](SDIRK16-SEALED-HEAD-FIELD.md). Its complete simple scalar place mod 1019 has actual normalized model determinant 274, a unit. The head moments and model coefficients are integral at this place; the polynomial normalizations of \(E^n,\widetilde B_R,B_{\rm flat}\) use exact old monic divisions and rational units at that prime. In particular \(B_{\rm flat}=\beta_\tau\mathcal L_T(E^n)/c_s\) has the already proved denominator-free form. The remaining operations preserve integrality. Thus the polynomials can be verified in the scalar residue without assuming \(a,y,T\) are rational or that they pick any particular residue. In every role the outer caps separate in the residue. The modular gcd degrees are \(180,156,204\) by \(\tau=1,a,b\), for either literal third. Each is an **upper** bound on the genuine old gcd degree, since a monic common factor of the unit-leading integral polynomials is integral, and its degree survives reduction.
+
+### Three small graph polynomials
+
+Let \(L(T)=(\ell,-b_0,-c)=L_0+T L_1\), \(A(T)=(A_0,A_1,A_2)\), \(F(T)=\det(L_0,L_1,A(T))=F_0+T F_1\). The first-two-component minor of \(L_0,L_1\) is \(J_m\), and \(L\times A=(-W,-V,M)\). Define
+\[
+ \begin{split}
+ K_{\rm base}&=\operatorname{Res}_{1,2;T}(F,M)/J_m,\\
+ L_e&=\operatorname{Res}_{1,2;T}(\ell,e_2),\\
+ L_\tau&=\operatorname{Res}_{1,1;T}(B(\tau),c-\tau b_0),\\
+ K_\Omega&=\operatorname{Res}_{2,2;T}(\Omega,J_\tau)/L_\tau .
+ \end{split}
+\]
+All stated quotients are polynomial. Indeed at a root of the squarefree \(J_m\), \(q_0\) is a unit, \(g=q_1/q_0\) gives \(b_0=-g\ell\), and \(F\) is a scalar multiple of \(A_1-gA_0\) while \(M=\ell(A_1-gA_0)\). Even if a leading degree drops, these are binary pads one and two with the same common linear factor (or a zero row), so the numerator vanishes. At a root of the squarefree \(L_\tau\), the finite \(B(\tau)\)-root exists since its slope is a unit. There \(\ell\ne0\) by disjointness from \(J_m\), \(c-\tau b_0=0\) and \(\Omega=0\). With \(g=-b_0/\ell=\tau\),
+\(\Phi(g)=-M\Omega/\ell^2=0\), so \(J_\tau=0\). This proves the second exact division.
+
+Let \(u=\deg_a Q_\tau\), i.e. \(u=2,1,1\) by penultimate. The old caps of \(K_{\rm base},L_e,L_\tau,K_\Omega\) are \(6+3u,\ m+4,\ 4+2[\tau\ne1],\ 12\), all attained at the residue. For example \(F\) has old cap \(4+u\), \(M\) cap \(2+u\), so its raw resultant cap is \(10+3u\), less the quartic \(J_m\). The raw \((\Omega,J_\tau)\)-norm cap is \(16+2[\tau\ne1]\), less the corresponding \(L_\tau\). The prime-1019 checks certify that \(J_m,K_{\rm base},L_e,L_\tau,K_\Omega\) are squarefree, that the five factors \(H_0,J_m,K_{\rm base},L_e,K_\Omega\) are pairwise coprime, and the following center units. These are coefficient gcd checks in the residue; by monic reduction they prove the actual complex guard, not merely a separation on a projected real interval.
+
+* \(q_0\) is a unit on \(J_m\) and \(L_e\). At the moving \(\ell=0\) center of \(L_e\), the \(T\)-derivative of \(N_B\) is a unit. The two \(L_\tau\) units are the slope of \(B(\tau)\) and \(J_m\).
+* At a root of \(K_{\rm base}\), \([T:S]=[-F_0:F_1]\) is a **primitive projective center**, because \(F_0,F_1\) do not vanish together there. The two binary partial derivatives of \(N_B^h\) at this center do not vanish together. No claim that \(F_1\) alone is a unit is used: its modular gcd with \(K_{\rm base}\) really has degree one.
+* On \(K_\Omega\), the leading coefficient of \(\Omega(T)\) is a unit and \(L_\tau\) is a unit. The \(H_0\) roots, the chart's explicit old scales, and the graph factors have the coprimalities reported by the replay.
+
+### Exact old divisibility and physical-root retention
+
+Work locally in the old parameter at a complex root of the named factor; use the padded primitive factorization of the terminal forms, with primitive roots and their valuation contributions to the resultant. A finite or reciprocal simple center of \(N_B^h\) lifts by the unit local derivative, and evaluation at a reducing primitive root contributes its full local vanishing order. All other primitive factors have nonnegative valuation, regardless of terminal degree loss.
+
+**Forbidden old poles \(H_0^3\).** Put \(U_g^h=\ell w_0-b_0w_1,\ C_g^h=C_n(0)\ell-C_n'b_0\). At each old \(H_0\) root \(1,2,3\), the checks distinguish three simple finite roots of the cubic \(U_g^h\), none a root of \(C_g^h\); the cubic lead and its derivative resultant are units. Since \(\beta_\tau N_B=C_g^h U_g^h-2H_0J_\tau Q_\tau^h(-b_0,\ell)\), each of these centers lifts a primitive \(N_B\) root with \(U_g^h\in(H_0)\). At that root,
+\[
+ C_n(0)\theta+C_n'Y\equiv -(C_n')^2 U_g^h/\beta_\tau\pmod{H_0}.
+\]
+Thus \(Y=\omega\theta\bmod H_0\) with the same unit-slope ghost \(\omega=-C_n(0)/C_n'\) as in the published direct bank. Its earlier exact early-row and free-model third-row vanishings imply \(X^\#,I^\#\in(H_0)\) there. This is homogeneous in \((Y,\theta)\), even if \(\theta\) vanishes. Three such primitive roots prove \(H_0^3\) in each resultant. Those old parameters are forbidden.
+
+**Forbidden moment-map poles \(J_m^6\).** At a zero of \(J_m\) with \(q_0\) a unit, use the moving center \(\ell=0\) and the ideal \(\mathfrak a=(J_m,\ell)\). Then \(b_0\in\mathfrak a\) by \(q_0 b_0+q_1\ell=J_m\), so \(N_B\in\mathfrak a^2\). The coordinates \(Y,\theta\) lie in \(\mathfrak a\), while \(B^h(Y,\theta)\in\mathfrak a^2\), \(Z^h=c\theta-b_0Y\in\mathfrak a\), and \(U_h=w_0B^h+w_1Z^h\in\mathfrak a\). In the homogenized direct rows, the divided-difference component \(L^h\) has order at least two, \(H^h\) order at least four, and \(A_1^h,A_2^h\) orders at least three and two. Hence \(X^\#\in\mathfrak a^4,I^\#\in\mathfrak a^3\). At depth \(k=v(J_m)\), Gauss content of \(N_B^h\) around this center gives \(c_N+\sum_j\rho_j\ge2k\), with \(\rho_j\) the root distance valuation capped at \(k\) and zero off-center, including at infinity. The third resultant has valuation at least \(14c_N+3\sum\rho_j\ge6k\); the early is at least \(16c_N+4\sum\rho_j\ge8k\). The exact mass-coordinate guard already excludes these physical old fibers.
+
+**Projective all-minors ghost \(K_{\rm base}^4\).** At its primitive center \(F=0\), the first-two minor \(J_m\) makes \(A\) a regular combination of \(L_0,L_1\). There \(M\) vanishes to order at least \(k=v(K_{\rm base})\) by its homogeneous resultant definition. The two first coordinates of \(L\) cannot both be zero, so collinearity and the cross product give \(M,V,W\) all of order at least \(k\). This works also at the binary infinity center. Hence \(E^n,w_0,w_1,J_\tau\) vanish to that order. The checked binary derivative lifts a primitive \(N_B^h\) root at the same order in the appropriate chart. At that root the early row has degree five and the third degree four in the vanishing static-minor data (each \((Y,\theta)\) is linear and \(U_h\) quadratic). This pays at least \(5k,4k\) in the two old norms. The center cannot itself be physical: at a finite center all endpoint data are zero, and at infinity it is not a literal terminal. Any actual root at that old parameter has a different primitive terminal root and contributes strictly positive extra valuation to the third norm as well as the early. Thus no physical common root is erased by \(K_{\rm base}^4\).
+
+**Zero leading/linear-pair ghost \(L_e^6\).** The \(\ell=0\) center is finite by the \(q_0\) unit. There \(e_2\) vanishes to order at least \(k=v(L_e)\); \(b_0\) is a unit since \(J_m\) is. The checked derivative lifts a primitive \(N_B\) root with \(\ell,e_2\) both of order at least \(k\). At that root \(b_0Y=-\ell^2 e_0\) and \(\theta=\ell e_2\), so both homogeneous first-clock coordinates have order at least \(2k\). Their pads therefore give valuation at least \(8k,6k\) in the two old norms. A physical root has \(\ell\ne0\) and hence is a separate reducing primitive root, again giving strict surplus in the third norm. This proves safe division by \(L_e^6\), not a numerical removal of overlapping root boxes.
+
+**Terminal \(\Omega,J_\tau\) ghost \(K_\Omega\).** Every root of its squarefree old projection has a finite common root of \(\Omega,J_\tau\) because the \(\Omega\)-lead is a unit. There \(\ell\ne0\) by disjointness from \(J_m\), and \(B(\tau)\ne0\) by disjointness from \(L_\tau\). Thus at \(g=-b_0/\ell\ne\tau\), \(\Phi(g)=0,J_\tau=0\) give \(U_n(g)=0,E^n(g)=0\). In particular \(N_B=0\), and \(B_{\rm flat}=0\) by \(\ell\mathcal L_T(E^n)=e_2\Omega-N_B\). Also \(Z^h=gB^h\) at the center, so \(U_h=0\). Both homogeneous direct rows vanish there. This supplies one old factor. Any additional actual reducing terminal at that old parameter is distinct because actual \(\Omega\ne0\). The two finite common points give independent evaluation null vectors of each padded Sylvester matrix, so their determinants vanish to order at least two. Squarefreeness makes this the required strict surplus.
+
+**The additional forbidden \(e^{10}\) factor when \(\tau=b\).** Here \(e\) is squarefree and coprime to all other named factors. The published direct old normalization gives
+\[
+ E^n\equiv-\frac{c_s}{\beta_b}\frac{\kappa}{3h}\,J_b P \pmod e,\qquad
+ K_n(b)=-S_2e,\quad \kappa=[X^2]K_n,\quad P=4e\,p_X.
+\]
+At the \(e\)-roots the indicated scalar is a unit. The two \(T\)-quadratics \(J_b(T)\) and \(P^h(-b_0,\ell)\) have unit leading coefficients, simple roots, and no common root, all checked by exact lifted modular discriminant and resultant tests. Thus the four simple finite \(N_B\)-roots modulo this pole lift separately. At each of the two \(J_b\) roots, all \(U_n\) and \(E^n\) coefficients vanish to old order at least one, by \(K_n(b)=0\bmod e\) and the polynomial divided difference defining \(U_n\). The early homogeneous row has order at least five there and the third at least four. At the other two roots the ghost \(-b_0/\ell\) is a root of \(P\); \(\ell\ne0\) there since \(\ell=b_0=0\) would give \(J_m=0\). The reconstructed other \(y=Y/\theta\) is also a root of \(P\bmod e\), with \(\theta\) a unit at these centers. The already proved \(\tau=b\) coefficientwise \(P\)-divisibility of both direct rows modulo \(e\) supplies one more factor at each of these centers. Therefore the two old resultants have valuations at least \(5\cdot2+1\cdot2=12\) and \(4\cdot2+1\cdot2=10\), respectively. We only divide \(e^{10}\) from each; these are forbidden old poles. No extra \(e\)-factor is used in the other penultimate roles.
+
+The named old factors are pairwise coprime. Thus the shared product
+\[
+ H_0^3J_m^6 K_{\rm base}^4 L_e^6 K_\Omega
+ \begin{cases} e^{10},&\tau=b,\\1,&\tau=1,a\end{cases}
+\]
+divides both actual old norms. Its degree is \(180,156,204\) by penultimate. The scalar residue gcd has **exactly** those degrees and those monic shapes for both literal third assignments, so no additional common old multiplicity is possible over the head field. A physical frame would supply a common old root: outside these factors that is already impossible; on \(H_0,J_m,e\) it violates the chart; on a remaining graph it forces the strict surplus proved above. This excludes \(N_B=0\) in all six roles, without deciding the remaining unbalanced generic feasibility.
+
+### Replay
+
+Run `python -B sdirk16-affine-linked-fresh-NB-all-six.py` in this directory. The sibling [head-field verifier](sdirk16-sealed-head-field-check.py) establishes the complete scalar place and model unit. The shared replay reconstructs the bounded-degree projections, checks every center unit and projective derivative, and verifies the gcd shape in all six roles. Argument `0`, `1`, or `2` chooses the old penultimate in order (1,a,b) and still checks both literal third orders. The separate mass-rank replay above is used as a proved guard and is not rerun here. No old-parameter or terminal boxes are stored. This is a characteristic-zero exact certificate, not a characteristic-1019 RK stage bound.

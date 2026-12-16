@@ -18392,3 +18392,90 @@ three active \(D\)-doubles, §18.37. With \(m\ge2\), at least three
 requires \(m=2\), active \(a\) and two active \(D\)-doubles, §18.49.
 Earlier rows are already excluded in §18.31. Thus twelve is
 the bound on the first proper weighted row in this exact mask.
+
+
+### 18.57. The saturated seedless old current at twelve
+
+Keep the exact §18 mask, first proper weighted row at physical twelve,
+\(M=0\), one strict active block, at least two old \(a\)'s and no
+passive old-\(a\) seed after its cubic concentration. Exclude the
+saturated no-eigen passive \(z\mathcal P_2,z\mathcal P_3\) only.
+The other repeated-current inventories are separate.
+
+The dirty head is \(a\), with original unit seeds on \(D\).
+There are nine passive sites and five \(D\)-measurements. The actual
+seed/\(z\) annihilator of §18.52 advances with zero scalar pools,
+since only \(0,D\) are seeded after removing the dirty input.
+The three true \(z,Cz,C^2z\) tests kill its remaining pools if at
+most three clocks have a nonaligned pair or active seedless read.
+In that case there is a nonzero invariant annihilator. Therefore
+there are exactly three distinct nonaligned \(D\)-pairs and one
+active seedless \(a\)-site, the ghost.
+
+The paid \(\beta(C-a)C^jz\), \(j=0,1,2\), give the measured
+\(D\)-profile \(\widehat z_x=(n_0+n_1x)/(\omega_xP'_S(x))\).
+If the numerator were zero, \(z\mathcal P_3,d\) would give five
+hidden actual sixth coordinates; the three seeded hulls of §2
+give rank three against \(7-5=2\). Thus there are at least four
+supporting \(D\)-clocks and the ghost. Hence \(d,z\mathcal P_4\)
+are six actual sevenths, and the true compensated
+\(\Phi\) reading \(JK_D(C)g\), \(K_D=XP_D\), completes their basis:
+on a nonaligned \(D\)-pair its nonzero scalar read is independent.
+
+Restore the original \(D\)-seeds, then clear the later seed in each
+pair causally. A pair cannot complete before the fifth distinct
+\(D\)-seed: the degree-five hull of four labels containing its
+earlier seeded clocks marks only the dirty head; its genuine
+sixth forces a root at the raw clock but gives a nonzero earlier
+seeded read there. Denote the three completing \(D\)-mates in order
+by \(u,v,t\), and write \(I[f]\) for the degree-five fit of samples
+on \(D\), zero at literal zero, and \(\phi=JK_D\). The true early
+sample on a still uncompleted pair is free, not the focused
+\(\widehat z_x\). Every fit below compensates the genuine dirty
+input on the entire indicated cut.
+
+* **Ghost last.** Mask \(u,v,t\) in a genuine sixth and fit before
+  the ghost. The scalar seventh must satisfy \(Jp|_{\{u,v,t\}}\sim
+  \phi|_{\{u,v,t\}}\) by the three contrasts, a nonsingular test
+  on the two numerator coefficients and the \(\Phi\)-scale.
+* **Ghost between \(v,t\).** Through \(v\) before the ghost, fit the
+  true fifth masking \(u,v\) by \(f\), leaving the earlier
+  \(t\)-sample free. Its sixth gives \(Jf(u)=Jf(v)=0\).
+  Add the \(a\)-mask through the ghost before \(t\); the true sixth
+  fits \(p=I[(X-a)f]\). Its seventh requires
+  \(\phi(v)Jp(u)-\phi(u)Jp(v)=0\). The three linear rows are
+  nonsingular in the numerator and free sample.
+* **Ghost between \(u,v\).** Through \(u\) before the ghost fit the
+  two true fifths with \(u\)-mask by \(f,I[Xf]\); their primitives
+  vanish at \(u\). Through \(v\) before \(t\) the true
+  \(a,u,v\)-masked sixth fits \(p=I[(X-a)(X-v)f]\), giving the same
+  \(\phi\)-ratio equation at \(u,v\). These three linear rows
+  determine the projective profile with the earlier \(v,t\)
+  samples free before solving. Its seventh fails the affine
+  comparison of \(Jp-\lambda\phi\) against \(p\) on the three
+  unmasked \(D\)-reads: the ghost and two contrasts force the
+  three roots of the fourth-degree multiplier.
+* **Ghost before \(u\).** Fit the genuine \(a\)-masked fifth and
+  its clock mark through the five \(D\)-seeds before \(u\).
+  Their primitives must be quadratic times the five samples
+  \(f_x\), by the genuine ghost root. Through \(u\), the true fifth
+  further masked at \(u\) gives \(J I[(X-u)f](u)=0\). Through \(v\),
+  adding its mask gives the true sixth with
+  \(p=I[(X-u)(X-v)f]\) and the same \(\phi\)-ratio and affine pair
+  of conditions as above. The two linear rows have zero
+  \(f_u\)-column. In their projective plane the four-site
+  quadratic-fit determinants vanish to order two at the
+  \(f_u\)-only point (each term uses three distinct sample
+  factors); the affine comparison vanishes to order three by
+  its \(u\)-mask. Their degree-six shifts fill this exact
+  codimension-three target, hence force the two transverse
+  coordinates to vanish. The \(f_u\)-only profile is impossible
+  at the two singleton labels, at least one of which has
+  nonzero affine numerator.
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+option `--physical-twelve-saturated-seedless-old-current` checks
+\([60,180,360,120]\) roles, with main products
+\([68,873,207,793]\) at \(1237\) and \([4202,20285,33817,16029]\)
+at \(100279\), alongside all pivot/read guards and rank 25 of
+the early degree-six target. No old selector or receipt changes.

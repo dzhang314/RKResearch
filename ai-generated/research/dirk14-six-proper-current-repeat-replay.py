@@ -5150,3 +5150,136 @@ if '--physical-eleven-fifth-only-two-raws' in __import__('sys').argv[1:]:
     assert out == ([360, 360], [[86886, 62866], [72881, 62866]])
     assert guard == 22445
     print("one-active fifth-only, two early raw clocks:", p, guard, *out)
+
+
+def _seedless_twelve_checks(p, S):
+    from itertools import combinations, permutations
+
+    inv, hull, _, card, J, det, *_ = helpers(p, S)
+    ans = [[], [], [], []]
+    degree = 6
+    pts = [(x, y, 1) for x in range(degree+1) for y in range(degree+1-x)]
+    shifts = {k: [[x**i*y**j % p for x,y,_ in pts]
+                 for i in range(degree-k+1) for j in range(degree-k-i+1)]
+              for k in (3,4)}
+    quads = list(combinations(range(5),4))
+
+    def rank25(forms):
+        pivots, product = [], 1
+        for j,F in enumerate(forms):
+            for shift in shifts[3 if j == 10 else 4]:
+                V = [x*y % p for x,y in zip(F,shift)]
+                for k,W in pivots:
+                    if V[k]:
+                        r = V[k]
+                        V = [(x-r*y) % p for x,y in zip(V,W)]
+                i = next((i for i,x in enumerate(V) if x),None)
+                if i is not None:
+                    t = V[i]
+                    product = product*t % p
+                    it = inv(t)
+                    pivots.append((i,[x*it % p for x in V]))
+        assert len(pivots) == 25
+        return product
+
+    for a in S:
+        D = [x for x in S if x != a]
+        KD = hull([0,*D])
+        phi = [J(KD,x) for x in D]
+        assert all(phi)
+        L = [card([0,*D],x) for x in D]
+        M = [[J(f,x) for f in L] for x in D]
+        den = [J(card([0,*S],x),a)*prod(x-y for y in S if y!=x) % p for x in D]
+        assert all(den)
+        Pden = prod(den) % p
+
+        def j(f,x):
+            return sum(i*y for i,y in zip(M[x],f)) % p
+
+        def aff_cols(T,mask):
+            return [[mask(x)*x**k*inv(den[i]) % p if i not in T else 0
+                     for i,x in enumerate(D)] for k in (0,1)]
+
+        def times(f,m):
+            return [x*y % p for x,y in zip(f,m)]
+
+        for T in combinations(range(5),3):
+            A,B = aff_cols(T,lambda x:prod(x-D[i] for i in T))
+            d = det([[phi[x],j(A,x),j(B,x)] for x in T]) % p
+            assert d
+            ans[0].append((d,Pden,prod(phi[i] for i in T)))
+
+        for u,v in combinations(range(5),2):
+            for t in (i for i in range(5) if i not in (u,v)):
+                F = [*aff_cols((u,v,t),lambda x:(x-D[u])*(x-D[v])),
+                     [int(x==t) for x in range(5)]]
+                H = [times(f,[x-a for x in D]) for f in F]
+                d = det([[j(f,u) for f in F],[j(f,v) for f in F],
+                         [phi[v]*j(h,u)-phi[u]*j(h,v) for h in H]]) % p
+                assert d
+                ans[1].append((d,Pden,phi[u]*phi[v]))
+
+        for u,v,t in permutations(range(5),3):
+            F = [*aff_cols((v,t),lambda x:x-D[u]),
+                 [int(x==v) for x in range(5)],[int(x==t) for x in range(5)]]
+            H = [times(f,[(x-a)*(x-D[v]) for x in D]) for f in F]
+            R = [[j(f,u) for f in F],[j(times(f,D),u) for f in F],
+                 [(phi[v]*j(h,u)-phi[u]*j(h,v)) % p for h in H]]
+            cof = [(-1)**i*det([row[:i]+row[i+1:] for row in R]) % p
+                   for i in range(4)]
+            r = next((x for x in cof if x),0)
+            assert r
+            Q = [sum(c*h[i] for c,h in zip(cof,H)) % p for i in range(5)]
+            d = det([[Q[x],D[x]*Q[x] % p,(phi[u]*j(Q,x)-j(Q,u)*phi[x]) % p]
+                     for x in range(5) if x not in (u,v)]) % p
+            assert d
+            ans[2].append((d,r,Pden,phi[u]*phi[v]))
+
+        for u,v in permutations(range(5),2):
+            q1 = [(x-D[u]) % p for x in D]
+            q2 = [(x-D[u])*(x-D[v]) % p for x in D]
+            R = [[M[u][i]*q1[i] % p for i in range(5)],
+                 [(phi[v]*M[u][i]-phi[u]*M[v][i])*q2[i] % p for i in range(5)]]
+            assert all(row[u] == 0 for row in R)
+            E = next((E for E in combinations(range(5),2)
+                      if det([[row[i] for i in E] for row in R]) % p),None)
+            assert E
+            I = [i for i in range(5) if i not in E]
+            pivot = det([[row[x] for x in E] for row in R]) % p
+            B = [[int(j==i) for j in range(5)] for i in I]
+            for bidx,c in enumerate(I):
+                for k,e in enumerate(E):
+                    B[bidx][e] = det([[-row[c] if i==k else row[x]
+                                   for i,x in enumerate(E)] for row in R])*inv(pivot) % p
+                assert all(not sum(x*y for x,y in zip(row,B[bidx])) % p for row in R)
+                if c == u:
+                    assert B[bidx] == [int(i==u) for i in range(5)]
+            Q = [i for i in range(5) if i not in (u,v)]
+            forms = [[0]*len(pts) for _ in range(11)]
+            for n,xyz in enumerate(pts):
+                f = [sum(x*b[i] for x,b in zip(xyz,B)) % p for i in range(5)]
+                for k,m in enumerate((f,times(f,D))):
+                    for i,T in enumerate(quads):
+                        forms[5*k+i][n] = det([[f[x],f[x]*D[x] % p,
+                                              f[x]*D[x]**2 % p,j(m,x)]
+                                             for x in T]) % p
+                h = times(f,q2)
+                forms[10][n] = det([[h[x],D[x]*h[x] % p,
+                                      (phi[u]*j(h,x)-j(h,u)*phi[x]) % p]
+                                     for x in Q]) % p
+            ans[3].append((rank25(forms),pivot,phi[u]*phi[v]))
+
+    return [len(v) for v in ans],[[prod(row) % p for row in zip(*v)] for v in ans]
+
+
+if '--physical-twelve-saturated-seedless-old-current' in __import__('sys').argv[1:]:
+    for p,S,want in (
+        (1237,[184,435,507,731,803,1054],
+         [[68,900,878],[873,27,233],[207,613,729,1098],[793,928,1103]]),
+        (100279,[26138,39768,49844,50436,60512,74142],
+         [[4202,71980,14100],[20285,35149,57022],[33817,69351,14921,62188],
+          [16029,92874,44264]]),
+    ):
+        receipt = _seedless_twelve_checks(p,S)
+        assert receipt == ([60,180,360,120],want)
+        print("physical twelve, saturated seedless old current:",p,*receipt)

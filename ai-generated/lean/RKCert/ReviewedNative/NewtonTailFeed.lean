@@ -135,7 +135,7 @@ variable [CharZero K] [Fintype ι] [Fintype η]
 omit [CharZero K] in
 /-- A provisional old feed with the correct low action already is
 read correctly by the weighted adjoint on every paid old tree. -/
-private theorem low_read_agreement
+theorem weighted_feed_agrees_on_paid_columns
     (hold : HasOrder (p-2) A b) (width : q+a < p)
     (den : ∀ k, 0<k → k≤p → (k : K) ≠ 0)
     (quad : ∀ j : ℕ, j < p → read w c j 1 = 1 / ((j+1 : ℕ) : K))
@@ -238,7 +238,7 @@ theorem exists_corrected_feed_of_paid_casts
   let U := suffixCorrection L U₀ T
   refine ⟨U, suffixCorrection_keeps_head L U₀ T, ?_, ?_⟩
   · intro t ht
-    have agree := low_read_agreement hold width den quad hG gbound hbound full U₀ low t ht
+    have agree := weighted_feed_agrees_on_paid_columns hold width den quad hG gbound hbound full U₀ low t ht
     rw [suffixCorrection_keeps_column L U₀ T _ agree, low t ht]
   · have hH := suffixCorrection_reads L (momentRows_suffix_unit w c distinct nonzero) U₀ T
     exact ⟨⟨G, H, gbound, hbound, adjoint_rows_from_matrices G H hG hH,

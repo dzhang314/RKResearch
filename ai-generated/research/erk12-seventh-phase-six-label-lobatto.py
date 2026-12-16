@@ -49,7 +49,7 @@ for first_unknown,expected in ((True,3),(False,5)):
 print('PASS: both local-marker statuses and all first-four branches')
 
 
-def two_escape_numeric_living_host():
+def two_escape_numeric_living_host(proper_raw17=False):
     """One crossed-selector replay for either actual living late host."""
     from itertools import combinations
     from sympy import cancel
@@ -164,8 +164,30 @@ def two_escape_numeric_living_host():
         print(f'mod{p}: {n} roles, product {receipt}')
 
 
-if '--two-escape-numeric-living-host' in __import__('sys').argv[1:]:
-    two_escape_numeric_living_host()
+
+    if proper_raw17:
+        # Raw 17 at a proper clock s gives living 18 at r=1/2 and B=X-s.
+        # Reuse the p=113 quadratic and secant coefficient checks above.
+        r=mid
+        pr=[x for x in roots(p) if x != r]
+        both, at_host, off_host=[],[],[]
+        for s in pr:
+            B=lambda x: x-s
+            rem=[x for x in pr if x != s]
+            for y in rem:
+                c,d=[x for x in rem if x != y]
+                both.append(quadratic([r,c,d,s,y],r,B,p))
+                off_host.append(secant(y,r,c,d,B,p))
+            for c,d in combinations(rem,2):
+                at_host.append(secant(s,r,c,d,B,p))
+        for values,receipt in ((both,23),(at_host,5),(off_host,30)):
+            assert len(values)==12 and prod(values)%p==receipt
+            print(f'mod{p} proper raw 17: 12 roles, product {receipt}')
+
+
+_host_args=__import__('sys').argv[1:]
+if '--two-escape-numeric-living-host' in _host_args or '--two-escape-numeric-proper-raw17' in _host_args:
+    two_escape_numeric_living_host('--two-escape-numeric-proper-raw17' in _host_args)
 
 
 def two_escape_five_critical():
@@ -223,7 +245,7 @@ if '--two-escape-five-critical' in __import__('sys').argv[1:]:
     two_escape_five_critical()
 
 
-def two_escape_five_first_living_zero(living_origin=False):
+def two_escape_five_first_living_zero(living_origin=False,raw_before_zero=False):
     """One actual grade-five probe, with its early guards at the same place."""
     import sympy as S
     from itertools import product
@@ -365,7 +387,7 @@ def two_escape_five_first_living_zero(living_origin=False):
     assert len(rn)==len(dn)==100 and dr==300
     print("PASS p1277 first living zero: repeated fourth (100), distinct/new fifth (100), distinct/repeated fifth (300); resultant products",prod(rn)%p,prod(dn)%p)
 
-    if not living_origin:
+    if not (living_origin or raw_before_zero):
         return
 
     # Living fifth: the exact H(e) guard in the distinct case, and the
@@ -454,7 +476,67 @@ def two_escape_five_first_living_zero(living_origin=False):
         print(f"PASS p1277 physical-{landing}: {count} repeated fourth, {count} distinct/new fifth, {nr} distinct/repeated fifth; products",
               prod(repeated_res)%p,prod(distinct_res)%p)
 
+    if not raw_before_zero:
+        return
+
+    # Same probe, two living sites before the first possible advance.
+    L6=S.Poly(924*X**6-2772*X**5+3150*X**4-1680*X**3+420*X**2-42*X+1,X,modulus=p)
+    assert L6.eval(0)==1
+    for j in range(6):
+        L0=924*X**6-2772*X**5+3150*X**4-1680*X**3+420*X**2-42*X+1
+        assert S.integrate(X**j*L0,(X,0,1))==0
+    from itertools import combinations
+    rp=[]; dp=[]; dr=0
+    for t,u in product(roots,repeat=2):
+        if t==u:
+            continue
+        inv=pow(t,-1,p); U0=u*inv%p
+        B0=P(q.subs(X,U0),v); G0=P(g.subs(X,U0),v)
+        marker=specialize(closed,(t,))
+        for z,w in combinations(roots,2):
+            lz,lw=int(L6.eval(z)),int(L6.eval(w))
+            def eval_I(j,x):
+                return (x**(j+4)*pow(j+4,-1,p)-(t+u)*x**(j+3)*pow(j+3,-1,p)
+                        +t*u*x**(j+2)*pow(j+2,-1,p)) % p
+            I=[60*(lw*eval_I(j,z)-lz*eval_I(j,w))%p for j in range(3)]
+            N=P(I[2]-A*I[1]); D0=P(I[1]-A*I[0])
+            C=repeat_projection(t,N,D0); M=repeated_marker(t,P(A),N,D0)
+            assert C.degree()==7 and C.gcd(M).degree()==0
+            rp.append(int(C.resultant(M))%p)
+
+            Z0=z*inv%p; W0=w*inv%p
+            Ig=P(420*(lw*jg.subs(X,Z0)-lz*jg.subs(X,W0)),v)
+            Iq=P(420*(lw*jq.subs(X,Z0)-lz*jq.subs(X,W0)),v)
+            C=Ig*B0-Iq*G0
+            assert C.degree()==14 and C.gcd(marker).degree()==0
+            dp.append(int(C.resultant(marker))%p)
+            for equation,degree in [(v-U0,1),(Bn-U0*Bd,2),(Yn-U0*Yd,7)]:
+                E0=P(equation,v)
+                assert E0.degree()==degree and E0.gcd(Iq).gcd(marker).degree()==0
+                dr+=1
+    assert len(rp)==len(dp)==200 and dr==600
+    print("PASS p1277 two early proper lives: 200 repeated, 200 distinct/new, 600 distinct/repeated; products",
+          prod(rp)%p,prod(dp)%p)
+
+    # Exact affine-root guard at the checkpoints; one tail clock can be 1.
+    pr=113
+    rr=[i for i in range(pr) if D(i)%pr==0]
+    assert 132%pr and rr==[7,21,57,93,107]
+    proper=[]; end=[]
+    for pole in rr:
+        for late_u,late_t in permutations([x for x in rr+[1] if x!=pole],2):
+            for x in rr:
+                if x in (pole,late_u,late_t):
+                    continue
+                z=((x-pole)*late_u*late_t+x*(late_u-pole)*(late_t-pole))%pr
+                (end if 1 in (late_u,late_t) else proper).append(z)
+    assert len(proper)==len(end)==120 and prod(proper)%pr==4 and prod(end)%pr==2
+    print("PASS p113 affine root cannot be proper: 120/120, products 4/2")
+
 
 args=__import__('sys').argv[1:]
-if '--two-escape-five-first-living-zero' in args or '--two-escape-five-living-origin' in args:
-    two_escape_five_first_living_zero('--two-escape-five-living-origin' in args)
+if any(x in args for x in ('--two-escape-five-first-living-zero',
+                          '--two-escape-five-living-origin',
+                          '--two-escape-five-raw-before-zero')):
+    two_escape_five_first_living_zero('--two-escape-five-living-origin' in args,
+                                     '--two-escape-five-raw-before-zero' in args)

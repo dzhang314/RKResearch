@@ -10,7 +10,7 @@ DEFAULT_ROLE=(0,2)
 # old caps W,N,k,endpoint,compatibility,old-third,w-third; graph quotient
 # degree before terminal/pole removal; outer quotient degree; Theta,K,J degrees.
 SHAPES={
-    (0,2):(34,39,17,16,6,37,64,40,307,4,0,0),
+    (0,2):(34,39,17,16,6,37,64,40,247,4,13,17),
     (0,1):(40,45,20,19,6,40,60,52,277,4,16,20),
     (1,2):(40,45,20,17,8,42,63,51,307,6,15,20),
     (1,0):(40,46,20,18,8,40,58,51,302,6,15,20),
@@ -18,7 +18,7 @@ SHAPES={
     (2,0):(40,46,20,18,8,40,58,51,302,6,15,20),
 }
 OLD_BOX_COUNTS={
-    (0,2):(145,2,3,22), (0,1):(141,2,5,24,10),
+    (0,2):(123,2,3,22,9), (0,1):(141,2,5,24,10),
     (1,2):(137,4,3,21,10), (1,0):(114,4,2,19,8),
     (2,1):(175,4,5,23,15), (2,0):(132,4,2,23,12),
 }
@@ -385,76 +385,6 @@ def joint_cover(F,G,Ball,depth=82,required=(),either=()):
     return [Ball(x,y)for x,y in merged]
 
 
-def y_guard(a,u,data,CPA):
-    (one,zero,add,mul,scale,sub,peval,M,mu)=(u[k]for k in ("one","zero","add","mul","scale","sub","peval","M","mu"))
-    K,C,ga,Q,model,_=data(u,(one,a,2*a-1))
-    Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
-    p=add([zero,one],Bx)
-    f=mu(K)
-    q=[M([zero]*j+Q)for j in range(4)]
-    O=u["omega_polynomial"](q,lambda a,b:a*b,lambda a,b:a-b)
-    S=mul(C,O)
-    def fit(q,m):
-        assert all(c.contains0()for c in q[m+1:])
-        return q[:m+1]
-    # z is the array's outer variable and y its coefficient variable.
-    N=[add(scale(S,k),scale(f,o))for k,o in zip(K,O)]
-    T=[sub(scale(S,i),scale(f,j))for i,j in zip(f,S)]
-    D2=T[3];D1=add(T[2],[zero]+D2);D0=add(T[1],[zero]+D1)
-    Dd=[fit(c,2)for c in (D0,D1,D2)]
-    LX=[[p[1],p[2]],[p[2]]]
-    HX=[sub(add([zero,one],[Ux[0]]),mul([2*one,one],p)),add([Ux[1]],p)]
-    xadd,xmul,xscale=(u[k]for k in ("xap","xmul","xsc"))
-    Ex=xadd(xmul(LX,N),xmul(HX,Dd))
-    # Undo the translation nu=z-y-2; the resultant is unchanged by it.
-    cy=[2*one,one]
-    C0,C1,C2=CPA
-    Cr=[add(C0,scale(mul(cy,C1),-1),mul(mul(cy,cy),C2)),sub(C1,scale(mul(cy,C2),2)),C2]
-    Cr=[fit(q,2)for q in Cr]
-    Ju=u["ap"]["polynomial_det"](u["ap"]["sylvester"](Ex,Cr))
-    # The nonzero generic first-clock infinity terms give y^14:
-    # CC_2^3 (degree 3) times E_X at the bounded and moving
-    # roots (degrees 5,6), as in the tracked fixed-a proof.
-    return fit(Ju,14)
-
-def read_third(a,y,z,u,data,w_given=None,role=DEFAULT_ROLE):
-    (one,zero,sep,margin,peval,add,sub,mul,scale,M,RT,mu)=(
-      u[k] for k in ("one","zero","sep","margin","peval","add","sub","mul","scale","M","RT","mu"))
-    b=2*a-1;old=(one,a,b)
-    K,C,ga,Q,model,_=data(u,old)
-    T,_,d_old=clocks(a,one,role)
-    R=RT(T);f=mu(K)
-    UR,BR=model(R); FR=sub(mul(C,UR),BR)
-    q=[M([zero]*i+Q)for i in range(4)]
-    O=[q[2]**2-q[1]*q[3],q[0]*q[3]-q[1]*q[2],q[1]**2-q[0]*q[2]]
-    sy=peval(C,y)*peval(O,y); fy=peval(f,y);oz=peval(O,z)
-    N=sy*peval(K,z)+fy*oz;d=sy*peval(f,z)-fy*peval(C,z)*oz
-    D=(z-y)
-    vx=d;vz=D*N;nu=z-y-2
-    JX=[zero,zero]+[v/(i+2)for i,v in enumerate(K)]
-    Ux,Bx=model(JX);Px=add([zero,one],Bx)
-    lX=Px[1]+(y+z)*Px[2]
-    tX=y+peval(Ux,z)+nu*peval(Px,y)
-    lR=BR[1]+(y+z)*BR[2]
-    tR=peval(UR,z)+nu*peval(BR,y)
-    cX=lX*vz+tX*vx; cR=lR*vz+tR*vx
-    if margin(cX) or margin(cR):return "early",min(v for v in (margin(cX),margin(cR))if v),None,None
-    F=sub(scale(mul([-y,one],K),vx),scale(f,vz))
-    J=lambda p:[zero]+[v/(i+1)for i,v in enumerate(p)]
-    _,BJ=model(J(F)); U1,B1=model(mu(F));FI=sub(mul(C,U1),B1)
-    cf=peval(BJ,y);beta=peval(BR,y)
-    cb=beta*peval(mu(F),d_old)-cf*peval(R,d_old)
-    if w_given is None:
-        H=mul(mul(Q,[-y,one]),[-z,one])
-        dw=M(H)
-        if dw.contains0():return "w pole",0,margin(cb),None
-        w=M([zero]+H)/dw
-    else:w=w_given
-    ow=peval(O,w)
-    cw=beta*(sy*peval(mu(F),w)+fy*ow*peval(FI,w))-cf*(sy*peval(R,w)+fy*ow*peval(FR,w))
-    return "third",0,margin(cb),margin(cw)
-
-
 def unused_old_terminal_poly(u,role=DEFAULT_ROLE):
     one,zero,RT,add,mul=(u[k]for k in ("one","zero","RT","add","mul"))
     if role[1]==0:
@@ -576,21 +506,20 @@ def old_cover(role=DEFAULT_ROLE):
     print('Core/restore box counts:',seen,flush=True)
     return denbits,boxes,polys
 
-def lift_old(denbits,boxes,polys,role=DEFAULT_ROLE):
-    u,data,Ball,pr=setup(1536)
-    one,zero,sep,peval,cover,tighten,margin=(u[k]for k in ("one","zero","sep","peval","cover","tighten","margin"))
+def check_joint_covers(denbits,boxes,polys,role=DEFAULT_ROLE):
+    u,_,Ball,_=setup(1536)
+    one,zero,peval,tighten,margin=(u[k]for k in ("one","zero","peval","tighten","margin"))
     times=monotonic()
     e0=-4*one+one/512;eh=one/4
     RT=u["RT"]
-    da,db,dk,dp,dc,dd,dw,*_=SHAPES[role]
+    da,db,dk,_,_,dd,dw,*_=SHAPES[role]
     more=[rows(a,u,RT(clocks(a,one,role)[0]),True,role=role)
           for a in (e0+j*eh for j in range(dw+1))]
     def tab(f,ny,na):
         return [newton([(v[j] if j<len(v)else zero) for v in (f(r)for r in more[:na+1])],e0,eh,u)
                 for j in range(ny+1)]
     raw_tables=[tab(lambda row:row[0],7,da),tab(lambda row:row[1],9,db)]
-    raw_tables+=[tab(lambda row,i=i:row[2][i],n,dk)for i,n in enumerate((4,5,2,3))]
-    raw_tables+=[tab(lambda row,i=i,j=j:row[i][j],n,d)for i,d,ns in ((3,dc,(2,2,1)),(4,dp,(6,5,4)))for j,n in enumerate(ns)]
+    raw_tables+=[tab(lambda row,i=i:row[2][i],n,dk)for i,n in ((2,2),(3,3))]
     raw_tables+=[tab(lambda row:row[-2],6,dd),tab(lambda row:row[-1],11,dw)]
     def tightval(P,x):
         m=(x.lo+x.hi)//2
@@ -604,52 +533,31 @@ def lift_old(denbits,boxes,polys,role=DEFAULT_ROLE):
     olds=[list(map(rb,p))for p in polys]
     aa=[(rb(t),olds[mode],mode)for t,mode in boxes]
     Bp=unused_old_terminal_poly(u,role)
-    cnt=[0,0,0,0,0,0]
-    nc=sum(mode==0 for _,_,mode in aa)
-    bad=[];tail=[]; core=None
     for i,(a0,ap,mode) in enumerate(aa):
-        if i==nc:
-            core=cnt[:]
-            if role!=DEFAULT_ROLE:print("Core",nc,"old boxes; paid lift counts",core,"bad / tail",len(bad),len(tail),flush=True)
-            else:
-                assert core==[13,0,0,26,26,0] and not bad and not tail,(core,bad,tail)
-                print("Core 145 old boxes: 13 joint bands and 26 strict early cuts.",flush=True)
-        # The degree-307 bracket is already directed. For the degree
-        # ≤32 restores only, use a cheap further Newton intersection.
+        # The core bracket is already directed; sharpen the restore brackets.
         a=(tighten(ap,a0)or a0) if mode else a0
         forbidden=(a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,a*a-4*a+2,4*a**3-24*a*a+39*a-17,peval(Bp,a))
-        if any(x.contains0()for x in forbidden):
-            bad.append((i,"old guard",a0))
-            print("bad",bad[-1],flush=True)
-            continue
-        W,N,k,Cpa,PP,Op,th,lam,cutb,cutw=rows(a,u,RT(clocks(a,one,role)[0]),True,role=role)
-        W,N,*rest=map(lambda p:eval_a(p,a),raw_tables)
-        k0,k1,d,n,*rest=rest
-        Cpa=rest[:3];PP=rest[3:6];cutb,cutw=rest[6:]
+        assert all(not x.contains0() for x in forbidden),(i,"old guard",a)
+        th,lam=rows(a,u,RT(clocks(a,one,role)[0]),role=role)[-2:]
+        W,N,d,n,cutb,cutw=(eval_a(table,a) for table in raw_tables)
         quo=u["quo"]
         if mode==1:
             # Exact identity at every zero of Theta via matching first
             # two entries of a_0+2(a+1)a_1, no Delta division.
-            if not margin(lam[-1]):
-                bad.append((i,"Theta restore divisor lead",a))
-                continue
+            assert margin(lam[-1]),(i,"restore divisor",mode,a)
             W,N=quo(W,lam),quo(N,lam)
         elif mode==2:
             # Exact cofactor/recenter identities at Gb=0. Physical y≠b.
             g=[-clocks(a,one,role)[2],one]
             W=quo(quo(W,g),g);N=quo(quo(quo(N,g),g),g)
         elif mode==3:
-            if not margin(d[-1]):
-                bad.append((i,"B32 d leading",a))
-                continue
+            assert margin(d[-1]),(i,"restore divisor",mode,a)
             r=n[:]
             for j in (1,0):
                 c=r[2+j]/d[2]
                 for k in (1,0):
                     r[j+k]-=c*d[k]
-            if not margin(r[1]):
-                bad.append((i,"B32 subresultant lead",a))
-                continue
+            assert margin(r[1]),(i,"restore divisor",mode,a)
             y0=-r[0]/r[1]
             g=[-y0,one]
             W=quo(W,g);N=quo(N,g)
@@ -657,98 +565,22 @@ def lift_old(denbits,boxes,polys,role=DEFAULT_ROLE):
                 W=quo(W,g)
         elif mode==4:
             # Only the exactly vanishing first-clock infinity coefficients.
-            assert role!=DEFAULT_ROLE and W[-1].contains0() and N[-1].contains0()
+            assert W[-1].contains0() and N[-1].contains0()
             W,N=W[:-1],N[:-1]
-        pp,qq=(W,N)if margin(W[-1])else (N,W)
+        # The two actual third orders are alternatives. A None return
+        # would leave infinity unresolved, so require an empty cover.
+        pp,qq=(W,N) if margin(W[-1]) else (N,W)
         yy=joint_cover(pp,qq,Ball,either=(cutb,cutw))
-        if yy is None:
-            print("J14 infinity guard",i,mode,a,flush=True)
-            Jg=y_guard(a,u,data,Cpa)
-            if not margin(Jg[-1]):
-                bad.append((i,"y infinity fallback lead",a))
-                continue
-            yy=joint_cover(pp,qq,Ball,required=(Jg,),either=(cutb,cutw))
-            if yy is None:
-                bad.append((i,"y infinity joint with guard",a))
-                continue
-        for y0 in yy:
-            y=tighten(pp,y0)or y0
-            y=tighten(qq,y)or y
-            cnt[0]+=1
-            if margin(peval(pp,y))or margin(peval(qq,y)):
-                cnt[1]+=1
-                continue
-            cb0,cw0=margin(tightval(cutb,y)),margin(tightval(cutw,y))
-            if cb0 and cw0:
-                cnt[5]+=1
-                continue
-            zden=tightval(d,y);znum=tightval(n,y)
-            CC=[tightval(f,y)for f in Cpa]; EE=[tightval(f,y)for f in PP]
-            pair=None
-            if margin(EE[2]):
-                from math import isqrt
-                Dq=EE[1]*EE[1]-4*EE[0]*EE[2]
-                if Dq.hi<0:
-                    cnt[4]+=1
-                    continue
-                sq=Ball(isqrt(max(0,Dq.lo)*Ball.unit),isqrt(Dq.hi*Ball.unit)+1)
-                lo=(-EE[1]-sq)/(2*EE[2]);hi=(-EE[1]+sq)/(2*EE[2])
-                if max(lo.lo,hi.lo)>min(lo.hi,hi.hi):
-                    pair=[(lo,y+2+hi),(hi,y+2+lo)]
-                else:
-                    pair=[(Ball(min(lo.lo,hi.lo),max(lo.hi,hi.hi)),None)]
-            if margin(zden):
-                vv0=znum/zden
-                if pair is None: nus=[(vv0,None)]
-                else:
-                    nus=[]
-                    for vv,w_given in pair:
-                        l0,r0=max(vv0.lo,vv.lo),min(vv0.hi,vv.hi)
-                        if l0<=r0:nus.append((Ball(l0,r0),w_given))
-                    if not nus:cnt[4]+=1
-            elif pair is not None:
-                nus=pair
-            else:
-                # Never divide a box containing a zero cofactor.
-                L0,L1=[EE[2]*CC[h]-CC[2]*EE[h]for h in (0,1)]
-                if margin(L1):
-                    nus=[(-L0/L1,None)]
-                elif margin(CC[2])or margin(EE[2]):
-                    cf=CC if margin(CC[2]) else EE
-                    nus=[(tighten(cf,h)or h,None) for h in cover(cf,90)]
-                elif margin(L0):
-                    tau=-L1/L0
-                    if margin(peval(CC[::-1],tau))or margin(peval(EE[::-1],tau)):
-                        cnt[4]+=1
-                        continue
-                    if margin(tau):nus=[(one/tau,None)]
-                    else:nus=None
-                else:nus=None
-                if nus is None:
-                    print("quadratic exceptional",i,mode,a,y,CC,EE,flush=True)
-                    cnt[2]+=1
-                    continue
-                print("quadratic lift",i,mode,a,y,len(nus),flush=True)
-            for vv,w_given in nus:
-                z=y+2+vv
-                cnt[3]+=1
-                if margin(peval(CC,vv))or margin(peval(EE,vv))or margin(zden*vv-znum):
-                    cnt[4]+=1
-                    continue
-                rc=read_third(a,y,z,u,data,w_given,role=role)
-                if rc[0]=="early":cnt[4]+=1
-                elif (cb0 or rc[2]) and (cw0 or rc[3]):cnt[5]+=1
-                else:tail.append((i,a,y,z,rc,bool(cb0),bool(cw0)))
-                print("lift",i,mode,a,y,z,rc[0],bool(rc[2]),bool(rc[3]),flush=True)
-        if i%4==0:print("processed",i,mode,cnt,monotonic()-times,flush=True)
-    assert core is not None and cnt[2]==0 and not bad and not tail,(cnt,bad,tail)
+        assert yy==[],(i,mode,a,yy)
+        if i%20==0:print("processed",i,mode,monotonic()-times,flush=True)
     labels=("1","a","b")
     T,d=role
-    print(f"Affine zero-mask terminal {labels[T]}, penultimate {labels[3-T-d]}: all joint and paid lifts cut.",cnt,flush=True)
+    print(f"Affine zero-mask terminal {labels[T]}, penultimate {labels[3-T-d]}: all {len(aa)} joint first-clock covers empty.",flush=True)
+
 
 def check_formal_residue(role=DEFAULT_ROLE):
     d_one,d_a=(role[1]==0),(role[1]==1)
-    if d_one or d_a:
+    if d_one or d_a or role==DEFAULT_ROLE:
         from sympy import QQ
         from sympy.polys.rings import ring
         K,a=ring('a',QQ)
@@ -756,7 +588,19 @@ def check_formal_residue(role=DEFAULT_ROLE):
         A,X,G,D,S2,e,H,_,b,Q,Kn,Cn,J,_,_=shared['affine'](K,a,[K.zero]*7)
         assert Kn[2,].gcd(e)==K.one and J(X*Kn).evaluate(X,b).gcd(e)==K.one
         assert not (J(Kn)-Kn).evaluate(X,b).rem(e)
-        if d_one:
+        if role==DEFAULT_ROLE:
+            # For F_0,F_1 use the exterior basis of models vanishing at b.
+            # Each basis correction in scale 2H/D has old degree at most 7.
+            Fs=(a-1)**2*S2*e
+            for i in range(4):
+                for j in range(i+1,5):
+                    F=G(b**i)*X**j-G(b**j)*X**i
+                    IF=(G(S2*e*F.evaluate(X,K.one))*(X-G(a))*(X-G(b))
+                        +G(2*e*F.evaluate(X,a))*(X-1)*(X-G(b)))
+                    U=(Kn*IF-G(2*D*Fs)*F).exquo(Q)
+                    B=(Cn*U-2*G(H)*IF).exquo(G(D*Fs))
+                    assert B.degree(X)<=2 and all(c.degree(a)<=j+3 for c in B.values())
+        elif d_one:
             P=Q.exquo(X-1)
             L=(Kn-G(Kn[2,])*P).exquo(G(S2))
             assert L==-G(D)-G((3*a-5)*(a-3))*(X-G(a))
@@ -900,14 +744,14 @@ def check_formal_residue(role=DEFAULT_ROLE):
         n3=trim(newton([r[2][3][3]for r in pairs[:tail_k+1]],aa,one,u))
         infinity=add(g2,n3)
         print("J infinity degree, lead",len(infinity)-1,infinity[-1],flush=True)
-        jlead,klead={(0,1):(469994,401884),(1,2):(864691,28748),
+        jlead,klead={(0,2):(234997,200942),(0,1):(469994,401884),(1,2):(864691,28748),
                     (1,0):(817947,640305),(2,1):(47820,260204),
                     (2,0):(543378,561154)}[role]
         assert len(infinity)==jg+1 and infinity[-1].x==jlead
         assert all(len(gcd(infinity,q))==1 for q in (g2,H,h,theta,gb,E,B40))
         assert len(gcd(infinity,[i*v for i,v in enumerate(infinity) if i]))==1
         print("Reciprocal infinity divisor coprime to graph/old factors and g2, Delta",flush=True)
-        cap0,cap1=(8,9) if d_one else (12,13) if role==(2,1) else (12,10) if d_a else (9,10)
+        cap0,cap1=(9,7) if role==DEFAULT_ROLE else (8,9) if d_one else (12,13) if role==(2,1) else (12,10) if d_a else (9,10)
         kv=[]
         for i in range(2*(cap0+cap1)+1):
             a=aa+i
@@ -919,6 +763,9 @@ def check_formal_residue(role=DEFAULT_ROLE):
         assert all(peval(ker,aa+i).x==(sres(A,F,u)/s).x for i,(A,F,s) in enumerate(kv))
         assert len(gcd(ker,quo(B32,ker)))==1
         assert len(gcd(ker,[i*v for i,v in enumerate(ker) if i]))==1
+        if role==DEFAULT_ROLE:
+            D0=[-2*one,10*one,-7*one,one];S0=[2*one,-4*one,one]
+            assert all(len(gcd(ker,r))==1 for r in (D0,S0,E))
         for k,n in ((0,cap0),(1,cap1)):
             lc=trim(newton([item[k][2]for item in kv[:n+1]],aa,one,u))
             assert len(gcd(ker,lc))==1
@@ -973,4 +820,4 @@ if __name__=="__main__":
     shared=run_path(str(Path(__file__).resolve().with_name('sdirk16-affine-linked-terminal-one-third-replay.py')))
     role=shared['OLD_ROLES'][tuple(argv[1:])]
     check_formal_residue(role)
-    lift_old(*old_cover(role),role=role)
+    check_joint_covers(*old_cover(role),role=role)

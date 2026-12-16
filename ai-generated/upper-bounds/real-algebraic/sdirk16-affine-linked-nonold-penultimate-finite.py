@@ -705,6 +705,99 @@ def close_prefix_rank(u, linked_data, formal):
           counts,"old boxes, 38 actual old-third cuts >2^-9.")
 
 
+def slope_zero_polys(formal):
+    from math import factorial
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    A,a,*rs=ring("a,r0,r1,r2,r3,r4",QQ)
+    P,X,G,D,S2,e,H,_,b,Q,Kn,Cn,J,_,px=formal["affine"](A,a,[A.zero]*7)
+    old=(A.one,a,b)
+    h=3*a-5
+    mu=lambda p:J(p)-p
+    f=mu(Kn);g=mu(X*Kn);f2=mu(f)
+    def norm(R):
+        I=G(S2*e*R.evaluate(X,old[0]))*Q.exquo(X-1)
+        I+=G(2*e*R.evaluate(X,a))*Q.exquo(X-G(a))
+        I-=G(D*R.evaluate(X,b))*Q.exquo(X-G(b))
+        U=(Kn*I-2*G(D*(a-1)**2*S2*e)*R).exquo(Q)
+        return ((Cn*U-2*G(H)*I).exquo(G(D*S2*(a-1)**2)),3*U.exquo(G((a-1)**2)))
+    Bx,Ux=norm(J(X*Kn))
+    assert Bx==G(H)*(px-4*G(e)*X)
+    ux=(Ux.exquo(G(H)))
+    R=sum(G(c)*X**j for j,c in enumerate(rs))
+    B,U=norm(R)
+    B2=B[2,]
+    VR=(B[1,]+2*(a+1)*B2).exquo(2*e)
+    ell=sum(factorial(j)*r for j,r in enumerate(rs))
+    N=h*VR;Y=(4-a)*N-H*ell
+    assert h==px[2,]
+    assert ((G(h)*(G(U[1,])+B)-G(B2)*(G(ux[1,])+px)).exquo(G(2*e))
+            ==G(N)*(X+G(a-4))+G(H*ell))
+    T0=(G(h)*(U+2*G(U[1,]))-G(B2)*(ux+2*G(ux[1,])+4*G(e)*X)).exquo(G(2*e))
+    for ii,i in enumerate(old):
+        Ri=R.evaluate(X,i)
+        Ai=B*(G(g.evaluate(X,i))-G(f.evaluate(X,i))*X)-G(H*Ri)*px
+        Bi=G(f2.evaluate(X,i))*B-G(H*Ri)*(4*G(e)-px)
+        if ii==2:
+            Ai=Ai.exquo(G(e));Bi=Bi.exquo(G(e))
+        intercept=G(N)*Ai+T0*Bi
+        assert intercept.degree()<=3
+        F=sum(c*Y**j*N**(3-j)for (j,),c in intercept.items())
+        F,orders=formal["saturate"](F)
+        assert orders==[6,4,2,0,0,0,0,0]
+        assert F.degree(a)==(21,25,22)[ii]
+        assert max(ex[0]+2*sum(ex[1:])for ex in F)==(31,35,32)[ii]
+        yield ii,F
+
+
+def close_lowered_slope(u,linked_data,formal):
+    Ball,one,zero,peval,sep,margin,hull,add,mul,scale,quo,cover,tighten,M,mu,RT=(
+        u[k]for k in ("Ball","one","zero","peval","sep","margin","hull","add","mul",
+                       "scale","quo","cover","tighten","M","mu","RT"))
+    X=[zero,one]
+    polys=dict(slope_zero_polys(formal))
+    degrees,counts,cuts=[],[],[]
+    for ti in range(3):
+        enc=(formal["terminal_polynomial_enclosure"](u,terminal_b=ti==2) if ti else
+             formal["enclose_coefficients"](one,zero,RT(one)))
+        for ii in range(3):
+            if ti==ii:continue
+            P=enc(polys[ii])
+            sep(P[-1]);degrees.append(len(P)-1)
+            boxes=cover(P,95);counts.append(len(boxes))
+            for a0 in boxes:
+                a=tighten(P,a0)or a0
+                for h in formal["old_guards"](a)[:7]:sep(h)
+                old=(one,a,2*a-one);T=old[ti];i=old[ii]
+                K,C,_,Q,model,_=linked_data(u,old)
+                QT=hull(old[:ti]+old[ti+1:]);k=sep(peval(K,T))
+                f=mu(K);g=mu([zero]+K);h=mu(f)
+                Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
+                p=add(X,Bx);R=RT(T);Ur,Br=model(R)
+                B2,p2=Br[2],p[2]
+                c0=p2*(Ur[1]+Br[0])-B2*(Ux[1]+p[0])
+                c1=sep(p2*Br[1]-B2*p[1])
+                y=-c0/c1
+                # Actual X/endpoint affine determinant. No z lift.
+                beta=peval(Br,y);py=peval(p,y);Ri=peval(R,i)
+                Ai=beta*(peval(g,i)-y*peval(f,i))-Ri*py
+                Bi=beta*peval(h,i)-Ri*(one-py)
+                x0=(p[1]+2*(y+1)*p2)*Ai+(y+peval(Ux,y+2))*Bi
+                x1=p2*Ai+(Ux[1]+py)*Bi
+                q=[M([zero]*j+Q)for j in range(4)]
+                O=u["omega_polynomial"](q,lambda x,z:x*z,lambda x,z:x-z)
+                Phi=peval(quo(add(scale(mul(C,O),k),scale(f,peval(O,T))),[-T,one]),y)
+                Delta=lambda v:M(mul([-T,one],mu(v)))
+                m0,m1,m2=[Delta([zero]*j+QT)for j in range(3)]
+                A=peval(f,y)*Delta(mul(QT,O))-Phi*(y*m0-m1)
+                Ds=m2-T*m1-y*(m1-T*m0)
+                cuts.append(margin(x0*A-x1*((y+2-T)*A-Ds*Phi)))
+    assert degrees==[25,22,31,32,31,35] and counts==[13,12,15,14,13,17]
+    assert len(cuts)==84 and min(cuts)>Ball.unit//(1<<29)
+    print("Affine linked zero mask / non-old penultimate: lowered slope nonzero,",
+          counts,"old boxes, all 84 X/endpoint determinants >2^-29.")
+
+
 if __name__=="__main__":
     small_fibres=argv[1:]==["--small-fibres"]
     assert small_fibres or argv[1:] in ([],["--old-terminal-fibres"])
@@ -736,6 +829,7 @@ if __name__=="__main__":
             close_singular(u,shared)
             center_fibres(u,shared["linked_data"])
             close_prefix_rank(u,shared["linked_data"],formal)
+            close_lowered_slope(u,shared["linked_data"],formal)
         elif old_fibres:
             first_coordinate_guard(faces)
         else:

@@ -14751,3 +14751,47 @@ p & \mathrm{core} & \mathrm{shape,primitive} & \mathrm{binary\ leaders} & \mathr
 100279 & 65139 &(69288,70341)&(43212,43212,43212,8894,83384);(82858,82858,82858,59573,68519)&(23159,72718)
 \end{array}
 \]
+
+### 18.28. One active cube cannot have measured fifth rank three
+
+**Scope.** Keep the six-proper, live-literal-origin, twelve-dead real ordinary order-14 width-twenty chart of §18, with first proper receiver \(a\) at physical ten, exactly one strict old \(a\), that old cube silent, \(M\equiv0\), and exactly one active proper cubic label in the strict prefix. Assume the old \(a\) has nonzero actual raw \(\beta\)-tap (so is a passive measurement), and the fifth trace on the six distinct proper passive measurements has rank three. This slice is impossible for all \(\kappa,\delta\), with no placement condition on the spare. The fourth- or fifth-only hidden spare, smaller measured rank and unmeasured old \(a\) do not enter the proof.
+
+Let \(D=S\setminus\{a\}\) and \(H=XP_S\). The scalar and word bank of §18.5 is actual through the current row. The two raw rows \(\beta,\mathfrak w\) both kill the one active strict cubic block: use its zero \(\beta\)-pool and the paid \(\mathfrak w d=0\). Causally concentrate this cube on its earliest nonzero read as a true third axis; carry the seed and both rows. The seven strict proper sites off \(a\) have the five labels \(D\), and one is now the separated dirty axis. There are six remaining proper passive sites on \(D\), so one label \(\tau\) is doubled. Causally concentrate \(\beta\) at its latest nonzero raw tap there, leaving a spare of seed \(\gamma\), and normalize the six measurement seeds to one. The nonzero raw measurement weights are \(\omega_x\) for \(x\in D\) and the actual old \(a\)-tap at \(a\). The spare and the dirty axis are \(\beta\)-invisible; \(\mathfrak w\) ignores the dirty axis. The spare's contribution to \(\mathfrak w f\) beyond the clock pool is exactly \(\mathfrak w_s(f_s-\gamma f_\tau)\); the old \(a\) is treated by its actual raw tap, not by replacing it with the whole clock pool.
+
+Write \(W,V\) for the passive fifth and sixth images on the strict crop. The true third axis gives \(\dim W\le3,\dim V\le4\); the rank-three measurement hypothesis makes the fifth projection injective. No nonzero \(C\)-eigenvector belongs to \(W\): the true \(\beta\) test kills its single possible measurement read, and no invisible fifth is left. Since \(W+CW\subset V\), the former has dimension four. The conditions \(Cz,C^2z\in W\) cost at most one dimension each: first use the map \(W\to(W+CW)/W\), then the map from its kernel to its quotient in \(W\). A nonzero such \(z\) has independent first three shifts (a first dependence would yield an invariant subspace with an eigenvector). The next shift is independent for the same reason. Thus on the actual passive sites
+\[
+                  W=z\mathcal P_2(C),\qquad V=z\mathcal P_3(C).
+\]
+The first three shifts have genuine fifth prefix lifts and the fourth a sixth lift, including zero current and literal reads. The four paid \(\beta C^jz=0\), \(j\le3\), imply that on the six distinct proper measurements the weighted \(z\)-reads have numerator \(N\) affine over \(P_S'\). In particular
+\[
+               z_x=N(x)/[\omega_x P_S'(x)]\quad(x\in D).
+\]
+The numerator is nonzero by the genuine measured fifth injection.
+
+**Nonzero adjoint cofactor.** Suppose \(\kappa\ne0\). The typed contrast \(z_s-\gamma z_\tau\) is nonzero. Otherwise the two paid \(\mathfrak w(C-a)C^j z=0\), \(j=0,1\), contain only the five unchanged \(\mathfrak w\) pools \(\kappa/H'(x)\) on \(D\). They give exactly the nonsingular two-by-two signed mask of §18.1 against the affine \(N\); \(\kappa\ne0\) then forces \(N=0\).
+
+Now put \(q=(X-a)(X-\tau)\). The actual \(q(C)z\) has a fifth lift; correct its one dirty read using the true \(d\)-axis. On the entire crop through the weighted receiver it then equals a scalar fit \(p(C)g\) of degree at most six on \(0,S\): the mask kills both physical \(\tau\)-reads as well as both \(a\)-reads, even for a seed-zero spare. On \(S\setminus\{a,\tau\}\) the values are \(q(x)N(x)/[\omega_x P_S'(x)]\). Because \(\mathfrak w\) kills the paid fifth, its numerical moment rule gives \(\kappa[X^6]p=0\), so \(\deg p\le5\). This fixes the nonzero affine \(N\) by precisely the §18.11 signed mask for the role \(t=\tau\); its existing proper-root guard is \(Jp(\tau)\ne0\).
+
+Advance the corrected fifth and subtract the genuine \(\Delta p\). The resulting true sixth reads \(Jp(C)g\) on the whole crop, by the actual causal match, including physical current diagonals. On the passive sites it must be \(z R(C)\) with \(\deg R\le3\). At the two \(\tau\)-sites its reads are \(Jp(\tau),\gamma Jp(\tau)\). Their typed difference gives \((z_s-\gamma z_\tau)R(\tau)=0\). Thus \(R(\tau)=0\), and the unit-seeded measured read gives \(Jp(\tau)=0\), a contradiction. Only the existing signed mask and primitive guard of §§18.1 and 18.11 are used.
+
+
+**Zero adjoint cofactor: aligned contrast.** Suppose \(\kappa=0\). Write \(\delta=A_{10,10}\), \(w_a\) for the actual old \(a\)-tap of \(\mathfrak w\), and \(\Delta_z=z_s-\gamma z_\tau\). The \(a\) pool gives \(w_a=-\delta^2\); the two paid \(\mathfrak w z,\mathfrak w Cz\) give \(w_a z_a=0\) and \(\mathfrak w_s\Delta_z=0\), since \(a\ne\tau\). If \(\Delta_z=0\), the entire passive sixth is aligned on the two \(\tau\)-sites. Let \(\ell^{\mathsf T}=e_s^{\mathsf T}-\gamma e_\tau^{\mathsf T}\) on those actual sites, \(B\) the primitive restricted to strict passive rows and columns, and \(G(p)=p(C)g\) on the passive rows. Then
+\[
+ \ell^{\mathsf T}B G(p)=0\quad(\deg p\le5),
+ \qquad
+ \ell^{\mathsf T}B(zq)=0\quad(\deg q\le2).
+\]
+For the first, compensate the scalar input on the single true dirty axis. The actual primitive then reads \(G(Jp)\) plus a true sixth, both killed by \(\ell\). The second follows by advancing the genuine fifth after the same dirty-axis compensation. Thus the seeded clock pools of \(\ell^{\mathsf T}B\) on \(0,S\) are \(K/H'\). Since the aligned \(zq\) is scalar on every passive clock, the latter three equalities, masked by \(X-a,X(X-a)\), give the same §18.1 two-by-two signed contradiction against \(N\) if \(K\ne0\). Hence \(K=0\). All singleton taps of \(\ell^{\mathsf T}B\) are zero because their seeds are nonzero; on the sole doubled block the zero pool makes this row proportional to \(\ell\). Its actual primitive tap at the removed dirty axis is also zero, by \(\ell^{\mathsf T}A d=0\) from the true fourth. Causality gives no taps beyond the strict crop. Hence the extended nonzero \(\ell\) is invariant under actual right multiplication by \(A,C\) and kills the seed. This contradicts full \(E_{11}^+\), since the same-clock similarities carry that actual word space.
+
+**Zero adjoint cofactor: nonzero contrast.** Suppose \(\Delta_z\ne0\). Necessarily \(\mathfrak w_s=0\). For any \(q=(X-\tau)L\), \(\deg L\le1\), fit the scalar \(p\) on \(0,S\) to the measured \(qz\). The spare matches because the mask kills both \(\tau\) sites. If \(\deg p\le5\), the genuine fifth \(qz\), adjusted on its one dirty coordinate, advances to a true compensated sixth with scalar reads \(Jp(C)g\) on the whole **strict** crop. There is no need to match \(p(a)\) at the later weighted current: the old \(a\) is already a measured strict site. The nonzero typed contrast and sixth model \(z\mathcal P_3\) therefore require \(Jp(\tau)=0\).
+
+If \(\delta\ne0\), the above \(w_a z_a=0\) gives \(z_a=0\) and \(N\) is a nonzero multiple of \(X-a\). Choose \(L\) by the existing §18.11 signed mask at \(a,\tau\). Then \(p\) is exactly its signed degree-five fit up to a nonzero scale, with \(Jp(\tau)\ne0\), contradicting the previous paragraph.
+
+If \(\delta=0\), the old \(a\) has measurement weight \(\omega_a\), by the actual scalar pool. Thus \(z_x=N(x)/[\omega_xP_S'(x)]\) now holds on **all six** measured proper labels. For \(i=0,1\) let \(p_i\) be the degree-six fit corresponding to \(q_i=(X-\tau)X^i\), and put \(T=S\setminus\{\tau\}\). Define
+\[
+ \alpha_i=[X^6]p_i,\qquad
+ \lambda_i=Jp_i(\tau),\qquad
+ K_i=\sum_{x\in T} Jp_i(x)\,\omega_x(x-\tau)\!
+                               \prod_{y\in T\setminus\{x\}} N(y).
+\]
+Choose nonzero coefficients \((l_0,l_1)\) killing \(\alpha\). Their \(p\) is of degree at most five. As above \(\lambda\) kills the same coefficients. On the five \(T\)-measurements \(Jp(x)=z_xR(x)\) with \(\deg R\le3\). Substituting in the last form gives \(\prod_{x\in T}N(x)\sum_{x\in T}R(x)/P_T'(x)=0\), so \(K\) also kills the coefficients. This condition never divides a potentially vanishing \(N\)-value. The two necessary determinants \(\alpha_0\lambda_1-\alpha_1\lambda_0\) and \(\alpha_0 K_1-\alpha_1 K_0\) are homogeneous binary forms of degrees two and six in the two affine coefficients of \(N\). Their padded Sylvester is a unit in all 30 ordered \(a,\tau\) roles, with product \(103\) at \(1237\) and \(15072\) at \(100279\). The auxiliary top-map determinant products are \(327,34248\); the proof does not divide either top coefficient. Use the [shared replay](dirk14-six-proper-current-repeat-replay.py) option \(\texttt{--physical-ten-one-active-measured-rank-three}\), whose clock and polynomial providers are unchanged. The monic split ordered-root lift of §13 applies. No chronology relative to the last passive site is used.

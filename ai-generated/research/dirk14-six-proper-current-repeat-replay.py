@@ -3378,3 +3378,40 @@ if '--physical-ten-silent-old-a-two-active' in __import__('sys').argv[1:]:
         core,guards,counts,leads,n,gb,lead=check_silent_two_active(p,S)
         assert (guards,leads,gb,lead)==expected[p]
         print("silent old a, two active, passive hulls:",p,core,guards,counts,leads,n,gb,lead)
+
+
+if '--physical-ten-one-active-measured-rank-three' in __import__('sys').argv[1:]:
+    def check_one_active_measured_rank_three():
+        for p,S in ((1237,[184,435,507,731,803,1054]),
+                    (100279,[26138,39768,49844,50436,60512,74142])):
+            inv,_,_,card,J,det,res,pp,_,_,W,_=_physical_thirteen_clock_bank(p,S)
+            add,mul,sc,_=_dirk14_external_shared()['binary_ops'](p)
+            def summ(seq):
+                q=[]
+                for f in seq:q=add(q,f)
+                return q
+            def product(seq):
+                q=[1]
+                for f in seq:q=mul(q,f)
+                return q
+            def minor(v,w):
+                return add(mul(v[0],w[1]),sc(mul(v[1],w[0]),-1))
+            n=0;top=unit=1
+            for a,t in permutations(S,2):
+                T=[x for x in S if x!=t]
+                Jp=[{x:summ(sc([1,z],(z-t)*pow(z,i,p)*W[x,z]*inv(W[a,z]*pp[z]))
+                        for z in T) for x in S} for i in (0,1)]
+                A=[summ(sc([1,z],(z-t)*pow(z,i,p)*inv(W[a,z]*z*pp[z]**2))
+                        for z in T) for i in (0,1)]
+                K=[summ(mul(Jp[i][x],sc(product([1,z] for z in T if z!=x),W[a,x]*(x-t)))
+                        for x in T) for i in (0,1)]
+                E,F=minor(A,[Jp[0][t],Jp[1][t]]),minor(A,K)
+                assert (len(E),len(F))==(3,7)
+                u=res(E,F,det)
+                d=(A[0][0]*A[1][1]-A[0][1]*A[1][0])%p
+                assert u and d,(a,t)
+                top=top*d%p;unit=unit*u%p;n+=1
+            assert (n,top,unit)=={1237:(30,327,103),100279:(30,34248,15072)}[p]
+            print("one active, measured rank three, zero adjoint:",p,n,top,unit)
+
+    check_one_active_measured_rank_three()

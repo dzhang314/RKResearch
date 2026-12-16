@@ -1,6 +1,6 @@
 # Strict common nonzero diagonals over general coefficient rings
 
-**Status:** the conversions and the domain comparison below are written arguments. They reuse existing stage bounds; they are not new Lean certifications.
+**Status:** the prescribed nilpotent conversion and the upper-bound comparisons are written arguments. The [nonnilpotent and reduced-ring lower transfers](../../lean/RKCert/ReviewedNative/NonnilpotentACWordStageFloor.lean) are checked in Lean 4.34.1 and 4.36.0.
 
 Let \(R\) be a nonzero commutative unital ring and let \(p!\) be a unit. Write \(s_E,s_D,s_S\) for the minimum stages of order at least \(p\) for explicit, lower-triangular, and common **nonzero**-diagonal tableaux, respectively. The last class allows nonunit diagonals.
 
@@ -26,6 +26,8 @@ For a nonnilpotent common diagonal \(\gamma\), choose a prime ideal \(\mathfrak 
                 s\ \ge\ \left\lfloor\frac{(p+1)^2+4}{8}\right\rfloor .
 \]
 No residue field of \(R\) was assumed to retain \(\gamma\): a nonnilpotent nonunit can belong to every maximal ideal. In a reduced ring this argument applies to every admissible nonzero common diagonal, so the diagonal-one upper has the matching leading term for the full class.
+
+The Lean version instead localizes away from the common diagonal. Nonnilpotence makes the localization nontrivial, and the diagonal becomes a unit, so the known nonsingular word theorem applies. The same wrapper works for any diagonal entries that divide a shared nonnilpotent element.
 
 ## A simplifying-assumption obstruction over reduced rings
 

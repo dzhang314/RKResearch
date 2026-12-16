@@ -757,6 +757,145 @@ At each retained \(c,T\) use the genuine old-source rule with \((y,z,k)=(-c-3,3,
 
 Run the [shared anchored replay](sdirk16-weak-mean-one-missing-old-third-anchored.py) with `--zero-third-constant`. The degree and cuts are \(4/4/8\) and \(10/10/20\) (degree/boxes/cuts); existing default and `--zero-second-response` are unchanged.
 
+## Residual late missing-third chart: finite old clocks and one literal terminal exclusion
+
+**Two scoped results.** Keep the guarded fixed-head zero-mean chart with only the literal third old defect missing, \(c=b\). In the residual scope \(c\ne0,\ y\notin\{0,1\},\ T\ne1,\ c^2-4c+2\ne0,\ \kappa_y\kappa_z\ne0\), the later missing-group placements permit only finitely many \(c\); this first assertion does not enumerate or exclude their exceptional fibres. In the distinct subcase with the actual terminal at \(c\) and the actual penultimate label \(1\), no residual frame exists. Both results use the earlier one-label transport and the real ordinary-order-ten architecture, not an unrestricted stage argument.
+
+### The already paid early projections
+
+Use the established one-label transport, pure quintic \(P_5(z)\), and quadratic terminal rows \(F_{\rm m}\) when \(T=c\), \(F_{\rm n}\) when \(T\ne c\), of the fixed-missing provider. In the latter case \(R_T(c)=0\) and \(F_{\rm n}\) inserts the synthetic cubic quotient \(R_T(X)/(X-c)\); its coefficients are polynomial in \(c,T\), with no normalization by a leading quartic coefficient. The two quadratics are padded in \(z\), so degree drops in a physical fibre do not remove actual common finite roots.
+
+The shared actual first-clock projection is the polynomial
+\[
+Y(c,T,y)=\operatorname{Res}_{z,[5,2]}(P_5,F_\star)/(y^4(y-c)^8),\qquad
+\deg_y Y\le12.
+\]
+The tracked formal saturation is checked before any sealed or old specialization, by exact local polynomial division to orders two and four at \(y=0,c\); each \(F_\star\) has two generic roots. The local quadratic norm has twice the remainder order, with no simple-root requirement at either finite centre. As the removed divisors are monic in \(y\), the identity is coefficientwise and still holds after substituting \(T=c\) or reducing by \(R_T(c)=0\). To recall the degree bound, the generic highest \(y\)-parts (powers 3 and 4) have common \(z\)-quadratic \(z^2-(c+3)z+c\), with simple roots generically. The two \(F_\star\)-roots are bounded and approach those simple roots at rate \(O(1/y)\), making both \(P_5\)-evaluations \(O(y^2)\). The padded resultant has degree at most \(5\cdot4+2\cdot2=24\) before removing the displayed 12 powers. This bound is an identity in the generic polynomial coefficients, hence cannot increase at specialization. The physical factors \(y,y-c\) are nonzero, so \(Y=0\) is necessary.
+
+### A true terminal polynomial, including old reuse
+
+Write the two usual early Cramer polynomials as \(p_0,p_1\) (the same signs as in the fixed-missing provider). Use
+\[
+ d=c^2p_0(y-c)^2,\qquad n_y=-y^2p_1(y-c)^2,\qquad n_z=-p_0p_1 .
+\]
+The actual ratios are \(\kappa_j=n_j/d\) for \(j=y,z\); \(p_0,p_1\ne0\) by the actual nonzero \(\kappa_z\) and first-two Cramer equations. Recover \(a=N/L\) by the established actual old-source pivot, using
+\[
+\begin{split}
+u^\ast&=d\mu_y(X-c)+n_y c^2/2,\\
+v^\ast&=d\mu_y((X-c)(X-1))-n_y c^2(3-c)/6,\\
+L&=(1-c)v^\ast-u^\ast,\qquad N=(2-3c)v^\ast-cu^\ast .
+\end{split}
+\]
+Thus \(L\ne0\) in the residual scope. Introduce the scaled hulls
+\[
+ B_5^\ast=(X-y)(X-z)(X-c)(X-1)(L X-N),\quad
+ \lambda=\mathcal M(B_5^\ast),\quad \eta=\mathcal M(XB_5^\ast),\quad
+ B_6^\ast=B_5^\ast(\lambda X-\eta).
+\]
+When the five prescribed clocks are distinct, the true sixth is \(\eta/\lambda\) (the denominator is a nonzero mass numerator). Thus if \(T\ne c\) the actual terminal polynomial is \(V=B_6^\ast(T)=0\), which permits any of the six possible labels, old or non-old. If \(T=c\), use \(D_j^\ast=\mathcal M(B_6^\ast/(X-j))\) for \(j=y,z,c\), exact polynomial quotients, and the true normalized own-coordinate test
+\[
+ V=\left[d(z-y)D_c^\ast-n_y(z-c)D_y^\ast-n_z(c-y)D_z^\ast\right]R_c(c)
+       -d(z-y)(B_6^\ast)'(c)=0 .
+\]
+Its scale follows from \(D_j\kappa_j=\pi(j)\) affine and \(B_6^\ast=\lambda L B_6\) on the physical distinct-frame branch.
+
+Do **not** assume the actual first or second live clock avoids the other old label \(a\) (or second avoids \(1\)). Instead use the single polynomial relation
+\[
+ J=(z-1)(Ly-N)(Lz-N)V=0 .
+\]
+When these collision factors vanish the relation remains true; when they do not, the five known labels \(y,z,c,1,a\) are distinct by all other actual guards, so the proof of \(V=0\) applies. Thus the argument *must also check the collision factors at the sampled roots*, rather than dropping a physical reused-clock subcase.
+
+### Exact monic specialization and finite old set
+
+Use the tracked legal coefficient place \(1019\) of the established sealed head field \(K\), with the scalar moment-model determinant a unit. Localize the polynomial base in \(c\) at the corresponding maximal ideal \(c=2\) over this place. Explicitly one may take \(A=\mathcal O[c]_{(\mathfrak p,c-2)}\), where \(\mathcal O\) is the place's valuation ring in \(K\), with residue \(\mathbb F_{1019}\). All rational constants and model coefficients used in the defining equations are defined there. The following gives a finite free algebra over \(A\) **before** imposing the last two necessary equations.
+
+1. In the matching branch \(T=c\) use the base directly. In the nonmatching branch adjoin \(T\) by \(R_T(c)=0\), made monic using its \(T^2\) coefficient, which is a unit by the residue 852. Its two exact residue roots are \(895,328\).
+2. Adjoin \(y\) by \(Y\) made monic. Its degree is 12 and leading coefficients reduce to \(27,328,33\) respectively in the matching and two nonmatching residue components. Thus the leading coefficient is a unit even in the unsplit terminal algebra: a map of multiplication which is invertible modulo the maximal ideal of a local base is invertible on a finite free algebra.
+3. Adjoin \(z\) by \(P_5\) made monic. Its fifth-degree leading coefficient is coprime to the sampled degree-twelve \(Y\) in each component, so it is a unit in the new \(y\)-algebra by the same argument. There is no degree-drop escape at the generic point; reductions in these successive monic algebras include every relevant residue root.
+
+Quotient the resulting finite \(A\)-module further by \(F_\star=0,\ J=0\). The sample proof of its zero residue module is exhaustive: the three sampled \(Y\)'s have factor degrees \((1,2,3,6),(1,2,4,5),(1,1,4,6)\), all simple. Over each of these twelve literal residue fields the common \(z\) divisor is a single monic linear, and its exact \(J\) is nonzero. The replay evaluates the already-cleared \(V\) and every old-reuse factor, verifying the Cramer and source units, all reconstructed differences, and the scalar completion unit. No candidate with a zero reduction of a required guard is skipped; a zero would fail the certificate rather than justify a generic discard.
+
+By Nakayama the entire localized quotient module is zero. Extension to \(K(c)\) then gives the unit ideal in each branch. The monic normalizations only inverted units in the successive finite algebras (each inverse being represented by a polynomial in its adjoining variables), so this is also the unit ideal generated by the original necessary polynomial relations over \(K(c)\). Clear only denominators in the base parameter \(c\) from such an ideal relation. This yields a nonzero polynomial in \(K[c]\) that every actual residual solution must annihilate. Take the product for the two branches. This proves finiteness of the old-clock exceptional set without ever computing that polynomial, assuming any fraction root is integral without proof, or claiming its exceptional real fibres are empty.
+
+### Literal terminal \(c\), penultimate \(1\): two paid endpoint columns
+
+Use the shared factorial functional \(\Phi(X^j)=j!\) and \(D f=f'+f''+f'''+f''''\) on polynomials of degree at most four. Let \(s_0\ne0\) be the actual second strict tap and write \(k=\kappa_y\). Define
+\[
+\nu=\operatorname{ev}_z-\frac{\kappa_z(z-c)}{k(y-c)}\operatorname{ev}_y
+            +\frac{\kappa_z(z-y)}{y-c}\operatorname{ev}_c,\qquad
+\mathscr L=\nu/s_0=\eta\Phi+D(\cdot)(y)-kD(\cdot)(c),\quad \eta=\nu(1)/s_0 .
+\]
+The last equality follows from \(\mu Df=f-\Phi(f)\) and the actual second comparison on the cubic \(Df\). For \(Q=(X-y)(X-z)(X-c)\), put \(b_x=\mathscr L(Q/(X-x))\) at its three roots. Direct comparison of the three coefficients of \(\nu\) gives \(b_c=\kappa_z b_z=k b_y\). If a paid endpoint model \(G\) has zero first two grouped means, its actual old-null response \(F(G)+\lambda Z\) shows that \(b_xG(x)=b_c[G(c)-\lambda(x-c)]\) at \(x=c,y,z\), including \(x=c\) trivially. Hence \(\mathscr L(G)=0\) by interpolation of an affine polynomial on three distinct sites.
+
+Use the normalized terminal model \(R=R_c\). The normalized penultimate model is \(R_1+\beta V_c\), where \(V_c\) has zero first three ordinary moments and primitive moments \(1,c\) in the same sealed five-row bank. Indeed, the strict primitive of the actual penultimate unit is supported only at the terminal. The penultimate mean vanishes at \(c\), so \(R_1(c)+\beta V_c(c)=0\) by the nonzero \(1-\kappa_c\) read. Thus the polynomial
+\[
+P=V_c(c)R_1-R_1(c)V_c
+\]
+is the actual penultimate model scaled by \(V_c(c)\). This is a polynomial identity even if that scale vanishes; no division by it is made. Both \(\mathscr L(R)=0\) and \(\mathscr L(P)=0\) are paid.
+
+Put \(r=(DR)(c),\ t=(DP)(c),\ f=\Phi(R),\ g=\Phi(P)\) and use polynomial divided differences in \(y,c\):
+\[
+\Delta=f t-g r,\quad K=f(DP)[y,c]-g(DR)[y,c],\quad
+e=r(DP)[y,c]-t(DR)[y,c].
+\]
+The two endpoint rows give \((k-1)\Delta=(y-c)K\), \(\eta\Delta=(y-c)e\). If \(\Delta=0\), actual \(y\ne c\) immediately gives \(K=0\). Otherwise the scaled paid observation is
+\[
+\ell(F)=\frac{\Delta}{y-c}\mathscr L(F)=e\Phi(F)+\Delta(DF)[y,c]-K(DF)(c).
+\]
+Let \(Q_2=(X-y)(X-c)\), \(A_i=\ell(X^i Q_2)\) for \(i=0,1,2\), \(L=\Delta+K(X-c)\), and \(L_i=\ell(X^i L)\) for \(i=0,1\). Then the actual comparison pays
+\[
+H=A_0 A_2-A_1^2=0,\qquad E=A_0L_1-A_1 L_0=0.
+\]
+Indeed \(A_i=z^i A_0\) by support, \(A_0=(\Delta/(y-c))(z-y)(z-c)/s_0\ne0\), and \(\ell((X-z)L)=0\) is the cleared identity \(b_c=k b_y\). Explicitly
+\[
+L_0=e(\Delta+(1-c)K)-K^2,\qquad
+L_1=e(\Delta+(2-c)K)+\Delta K-(c+2)K^2 .
+\]
+
+### The explicit old polynomial and exact cap
+
+With the coefficients of \(R,P\) temporarily frozen as constants, put \(\omega=f(DP)(y)-g(DR)(y)=\Delta+(y-c)K\); here \(\omega\) is independent of \(c\) and \(\Delta\) independent of \(y\). The rewritten observation
+\[
+ \ell(F)=e\Phi(F)+\frac{\Delta(DF)(y)-\omega(DF)(c)}{y-c}
+\]
+shows that \(A_i\) have degrees at most 3 in each clock parameter, \(e,K\) at most 2 each, and \(\Delta\) of old degree at most 3. Also \(\Delta+(a-c)K=\omega+(a-y)K\) for constants \(a\), so \(L_i\) have degree at most 4 in each. At highest \(y\)-degree, let \(e_2,K_2\) be the \(y^2\) coefficients of \(e,K\). Then \(A_0,A_1\) have \(y^3\) coefficients \(a_0=(c-1)e_2+K_2\), \(a_1=(c-2)e_2+(c+2)K_2\); the \(y^4\) coefficients of \(L_0,L_1\) are exactly \(-K_2a_0,-K_2a_1\). Thus both \(H,E\) have \(y\)-degree at most 6.
+
+For the old cap, the exact identity
+\[
+ c^2 L+cK Q_2+K XQ_2=c^2\omega+K X^2(X-y)
+\]
+gives
+\[
+ c^2 E+K H
+ = A_0\,\ell(c^2\omega X+K X^3(X-y))-A_1\,\ell(c^2\omega+K X^2(X-y)).
+\]
+For an input of degree at most four independent of \(c\), \(\ell\) has old degree at most 2. The displayed right side therefore has old degree at most 7 with the models frozen. After restoring their coefficients, \(R\) has old coefficient degree at most 2, \(P\) at most 5. The observation and \(K,\Delta\) are bilinear in the two models. This makes \(H,E\) have old degrees at most 20 and 27, respectively; moreover the \(c^{27}\) coefficient of \(E\) is minus the product of the \(c^9\) coefficient of \(K\) and the \(c^{20}\) coefficient of \(H\). That leading \(K\)-coefficient, from a cubic divided difference at its highest old power, is independent of \(y\). After replacing \(c\) by \(1/u\) and scaling the two rows by \(u^{20},u^{27}\), eliminate the leading \(E\) by adding a constant multiple of \(H\) in each of its six Sylvester rows. All six become divisible by \(u\). Thus the padded old resultant \(\operatorname{Res}_{y,[6,6]}(H,E)\) has degree at most \(6(20+27)-6=276\), also at leading-degree specializations.
+
+It has the exact known factor \(\Delta^{12}\). At each prime of \(\Delta\), \(f=\Phi(R)\) and the \(y^2\) coefficient of \(K\) are units. This is certified by their coprimality with \(\Delta\) at the legal head residue, where \(\Delta\) keeps its full degree 10. Write \(I=(\Delta,K)\) in the corresponding prime localization; the identity \(f e-r K=-\Delta(DR)[y,c]\) gives \(A_i\in I,\ L_i\in I^2\), hence \(H\in I^2,E\in I^3\). Normalize \(K\) to a monic quadratic in \(y\). In **both input row blocks** replace the monomial multipliers by \(y^{j\bmod2} K^{\lfloor j/2\rfloor}\), and express the output coefficient columns in that same degree-truncated monic basis. These unitriangular changes preserve the determinant. Now the row heights are \(2+\lfloor j/2\rfloor\) and \(3+\lfloor j/2\rfloor\). The [common monic-factor lemma](SDIRK16-MASKED-ONE-TWO-NEW-STARTS.md#exact-local-factors-and-restored-old-fibres) for size two and powers \(2,3\) assigns 12 powers of \(\Delta\) in total. Equivalently the first \(2v\) columns at level \(v\) pay at least \(2[v-(v-2)_+-(v-3)_+]\), summed over \(1\le v\le5\); entries counted at several levels have exactly the required higher ideal power. Consequently the true \(\Delta\ne0\) old roots lie in
+\[
+ U(c)=\operatorname{Res}_{y,[6,6]}(H,E)/\Delta^{12},\qquad \deg U\le156 .
+\]
+No value with \(\Delta=0\) is discarded: that separate branch retains \(K=0\).
+
+### Full modular retention, including both degree drops
+
+Use the established sealed coefficient-field place at \(1019\) and the exact moment rows. The samples attain degree 10 for \(\Delta\), degree 276 (leading residue 246) for the raw old determinant, and the full degree 156 (leading 125) for \(U\). The exact division retains coefficients integral at this place by the unit leading coefficient of \(\Delta\). Thus **every** actual old root reduces finitely over this place: each old polynomial is made monic by its unit lead. The proof is algebraic over the head field; roots lift into an algebraic closure of the completed coefficient field, and at every subsequent lift at least one necessary polynomial is monic by a unit, admitting no hidden continuation at infinity.
+
+* **\(\Delta=0\).** Its complete residue degrees are \(1,2,7\). The nonzero \(K\) lead makes every required \(y\) integral. Use the actual shared \(Y_{12}(c,c,y)\) from \(P_5,F_{\rm m}\) with its universal \(y^4(y-c)^8\) saturation. Exact interpolation of this degree-at-most-twelve row in each of the three residue fields gives \(\gcd(K,Y_{12})=1\). No actual \(y\) survives this special pivot branch.
+* **Main old polynomial.** Its ten residue factors are simple of degrees \(1,3,4,6,9,19,20,28,29,37\). In the two degrees \(1,19\), both padded \(y\) leaders of \(H,E\) lose degree. The old pure \(Y_{12}\) instead has a unit \(y^{12}\) coefficient, so every actual \(y\) still reduces finitely, and \(\gcd(H,E)=1\) rules it out. The first-row lead check is exact: at \(1/y=0\), the two unscaled leading \(z\)-rows are \(B_\infty C_\infty\) and \(b B_\infty\) with \(b=4c^2[X^4]R_c\); let \(P_1,F_1\) be the next coefficients in \(1/y\). Then \( [y^{12}]Y_{12}=b^3\operatorname{Res}_z(B_\infty,bP_1-C_\infty F_1)\). This follows by evaluating the first jet on the two generic simple \(B_\infty\)-roots, and is a polynomial identity and hence valid on the residue specializations. The replay checks \(b\ne0\) and the gcd of the two \(z\)-polynomials is one.
+* **Second-clock pivot restores.** In degrees \(3,37\), both \(y\) leaders are units and the common \(y\) divisor is monic linear, but \(A_0=A_1=0\) in reduction. Restore the original \(P_5,F_{\rm m}\) at that \(y\). The \(P_5\) fifth-degree lead is a unit even though \(F_{\rm m}\) loses its quadratic lead; their exact common divisor is one, so no physical \(z\) can lift. No reduced division by \(A_0\) is made there.
+* **Literal terminal own cuts.** In the six degrees \(4,6,9,20,28,29\) the common \(y\) divisor is monic linear and the \(y\) leads are units. Then \(A_0\) is a unit and \(z=A_1/A_0\). The paid \(k=1+(y-c)K/\Delta\) and \(\kappa_z=\ell((X-y)(X-z))/A_0\) are reconstructed at these values. Recover the literal old \(a\) by the actual \(P_g\) pivot, complete from the distinct five labels \(y,z,c,1,a\) by scalar precision, and evaluate
+\[
+ (D_c-\pi(c))R_c(c)-B_6'(c),
+ \qquad
+ \pi(c)=\frac{\kappa_y D_y(z-c)+\kappa_z D_z(c-y)}{z-y}.
+\]
+Every needed source/clock/scalar divisor and difference is a unit on these residue lifts, and the actual terminal-own value is nonzero in each field. This excludes all six without a guess at the middle chronology.
+
+Thus every old algebraic residue is accounted for in this pairing, with no scanning of the real line and no inference from a single numerical \(c\). The proof is separate from the general finite-old theorem and draws no conclusion about those other exceptional fibres.
+
+Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with assertions enabled. Its default is the finite-old specialization (three first-clock norm families, twelve cleared cuts); `--terminal-c-penultimate-one` runs the explicit literal-chronology exclusion. Both reuse the existing sealed residue and symbolic fixed-missing providers. The anchored replay and its historical modes are unchanged. No other penultimate is eliminated by the literal check.
+
 ### Scope ledger for the causal six-group head
 
-The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual generic late placements, other physical charts, and the unrestricted stage question remain open.
+The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing is excluded, but the other exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.

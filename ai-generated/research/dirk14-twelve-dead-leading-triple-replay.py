@@ -897,3 +897,33 @@ assert five_products==[[32299,58818,85586,54690],[41731,94371,87843,86906],
                        [78682,35692,31477,40260],[91677,9717,64133,65546]]
 print("five-live resultant counts:",five_counts)
 print("leading, quotient norm, finite root pivot and residual:",five_products)
+
+# R=0, distinct cubic axes: a third axis after both geometries
+# would force two independent geometric F5 reads.
+zero_pool_count=0
+zero_pool_product=1
+live_labels=[1]+proper
+for u,v,w in permutations(live_labels,3):
+    nodes=[0,u,v,w]
+    pp=card(nodes)
+    aw=[at(J(f),w) for f in pp]
+    assert aw[1] and aw[2]
+    du=pow(u,3,p)*I(6)%p
+    dv=-aw[1]*du*I(aw[2])%p
+    d=[0,du,dv,0]
+    Cd=[t*a for t,a in zip(nodes,d)]
+    Kw=dot(aw,Cd)
+    Ew=(dot(aw,[t**4 for t in nodes])-w**5*I(5))%p
+    for x in (t for t in live_labels if t!=w):
+        L=[at(f,x) for f in pp]
+        B=[at(J(f),x) for f in pp]
+        diag=dot(B,d)*I(dot(L,d))%p
+        ax=[(b-diag*l)%p for b,l in zip(B,L)]
+        Kx=dot(ax,Cd)
+        Ex=(dot(ax,[t**4 for t in nodes])+diag*x**4-x**5*I(5))%p
+        z=(Kw*Ex-Kx*Ew)%p
+        assert z,(u,v,w,x)
+        zero_pool_count+=1
+        zero_pool_product=zero_pool_product*z%p
+assert (zero_pool_count,zero_pool_product)==(1260,63891)
+print("R=0 two-geometric F5 reads:",zero_pool_count,zero_pool_product)

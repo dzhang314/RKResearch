@@ -3847,3 +3847,110 @@ x&91677&9717&64133&65546
 Thus a pinned \(i_a=9\) tableau in the fully five-shared
 dead-origin mask must have \(R=0\). Its exact three-late
 case remains open here, as do earlier first live rows.
+
+### 15.13. Three distinct cubic axes in the zero-pool equality
+
+Assume the pinned \(i_a=9,\ R=0\) equality, now necessarily
+with three later dead rows, \(i_b=11\), and unique intermediate
+retap at row 10. Here require that the three later dead labels
+are distinct and that each paired label has a nonzero reflected
+cubic on at least one of its two suffix sites. This is a cubic
+condition, not forward activity \((AQ(c))_s\ne0\).
+The chart has no spare slot. Its third cubic axis can be
+only physical 17 or 16, and only 17 in the rank-three
+fourth-grade crop. Other \(R=0\) charts are not considered.
+
+**Geometric probes.** In each pair keep the earlier nonzero
+cubic at its physical site and clear the later one by the
+causal equal-clock shear of §15.5, transforming seed and
+primitive together. The retained cubic axis has zero
+raw output by \(R=0\); if just one cubic was nonzero its
+raw output was already zero. The other site is the geometric
+slot, with nonzero seed from its nonzero scalar output pool.
+Normalize the geometric seeds to one, allowing cube axes
+with seed zero. There are seven geometric slots \(0,r,\mathcal S\)
+and three distinct cubic axes. Use \(A_*,C,d,\beta\) and
+\(\mathfrak w=\beta^T A_*-(\beta\odot(r-c))^T\)
+as in §15.5. The three actual cubic words \(A_*C^jd\),
+\(j=0,1,2\), are paid through grade six and show
+\(\mathfrak w=0\) at the three axes. The scalar probes
+then give the same geometric \(\mathfrak w_\xi=\kappa/H'(\xi)\).
+The five geometric \(F_4\) probes of §15.5 make their reads
+zero, using the same nonzero five-node matrix and \(\kappa\).
+For \(F_5\) the three probes are \(\beta,\beta C,\mathfrak w\),
+also unchanged.
+
+The first axis is physical 19 by its first nonzero-stage
+cubic. If 18 were geometric, its exact scalar degree-two
+primitive on \(X(X-v)\) would force
+\(a_{18,19}u(u-v)=-v^3/6\ne0\), at the distinct
+reflected clocks \(u,v\). The only earlier nonzero
+cubic is at 19, contradicting the clean \(A_*d\) read at 18.
+So 18 is the second axis.
+
+**Global rank on the actual geometry.** By tight even word
+order \(f_6^-=5\), and strict growth gives \(f_5^-\le4\).
+The three global pures \(d^-,Yd^-,Y^2d^-\) are independent
+on the crop, with no geometric reads, since the cubic axes
+have distinct clocks. Thus the geometric restriction of
+the global \(F_5^-\) has rank at most one, not the dimension
+two allowed by the three local probes alone.
+
+If the first two nonzero geometric rows \(w,x\) preceded
+axis three, the initial inputs at \(w\) would be exactly
+\(0,u,v,w\). The pinned length-two hull forces \(w\ne u,v\).
+Its exact degree-three cardinal row and zero \(A_*d\) give
+\(d_v=-a_{w,u}d_u/a_{w,v}\), \(d_u=u^3/6\). At \(x\) use
+the same basis \(p_i\) on \(0,u,v,w\), so the earlier taps
+are \(Jp_i(x)-a_{xx}p_i(x)\). The zero cubic input read
+fixes the diagonal from \(\sum_i p_i(x)d_i\ne0\).
+The physical \(x\)-slot may repeat \(u\) or \(v\).
+These two reconstructed rows have a nonzero determinant of
+their \(A_*Cd,D_5\) reads. The shared replay checks its
+pivots and the determinant for \(7\cdot6\cdot5\cdot6=1260\)
+ordered \(u,v,w,x\) roles, product \(63891\) at 100279.
+It allows \(x=u,v\) as actual repeated clock roles, with
+the same split ordered-root lift. This contradicts the
+global geometric rank bound. Axis three therefore precedes
+the second geometric row, so it is physical 17 or 16.
+
+If cropped \(F_4\) is the full three-axis space, each
+axis column \(A_*e_j\) restricted to the geometry is
+a genuine global \(F_5^-\) read: take its pure preimage
+on the crop and use the actual causal advance. Thus the
+three columns on geometry have rank at most one.
+If the first geometric row preceded axis three, its nonzero
+taps to the first two axes and zero tap to axis three
+would force the entire third column zero on geometry.
+One can delete that input in the first three geometric
+rows and use the original seven-on-six two-axis preimage
+contradiction of §15.5 (same scalar and grade-five probes).
+Thus in rank three the third axis is physical 17.
+Otherwise cropped \(F_4\) is the cyclic plane. If axis
+three is physical 16, the first geometric row at 17 has
+\((A_*Cd)_w=(u-v)a_{w,u}d_u\ne0\).
+Together with the three independent pure cubic vectors
+this gives cropped \(F_5\) rank four. The global bound
+makes that restriction injective, so there is no hidden
+\(F_4^-\) direction outside the crop and the global
+\(F_4^-\) is cyclic as well.
+
+**Crossing back to physical row 10.** In original unsheared
+coordinates, pair \(V=\Delta^+(Q)\) with \(C^j f\),
+\(f\in F_4^-\), \(0\le j\le3\), of total grade at most 13.
+All five shared block errors
+\[
+   JQ(\lambda) f_{i(\lambda)}
+       +\sum_{\substack{j>i_a,\ b_j=0\\c_j=\lambda}}
+                           (AQ(c))_j f_j
+\]
+are on the cofactor line by the zero total pure pools.
+This includes the clock-zero block. At least one shared
+label has neither a late copy nor the intermediate
+row 10; its live read is the unchanged one-site geometric
+zero. Thus all five block errors vanish. If row 10
+has an unpaired label, its live mate is also geometric
+and the retap coefficient \((AQ(c))_{10}\ne0\) by (21).
+Therefore its full actual reflected \(F_4^-\) read
+vanishes. These are necessary conditions, not a
+closure of the remaining no-spare chart.

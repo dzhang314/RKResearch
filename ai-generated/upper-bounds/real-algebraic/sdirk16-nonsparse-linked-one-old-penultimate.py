@@ -58,7 +58,7 @@ def b_and_u(R):
     u1 = scale(add(r2,scale(r3,5),scale(r4,19),rs),-one/2)
     return bmodel(R),[u0,u1]
 
-def projectors():
+def linked_projectors(R,A,V,d):
     # Outer variable Y=y-1; inner variable A=a-2.
     a,b = [2*one,one], [2*one,-one]
     r = mul(a,b)
@@ -74,13 +74,10 @@ def projectors():
     Delta = truncate(xsc(numer[1:],[-2*one]),5)
     N = xap(xmul(xmul(hy,oy),Kz),xsc(xmul(fy,oz),scale(s,3)))
 
-    R = lift(RT(one))
-    A = [add([u],scale(a,v),scale(mul(a,a),w)) for u,v,w in zip(R0,R1,R2)]
-    V = lift(VT(one))
     def data(P):
         B,U = b_and_u(P)
         L = xap([B[1]],xmul(pyn(2,Fraction(5,2)),[B[2]]))
-        return xeval(B,y),L,xeval(U,z),ep(P,b)
+        return xeval(B,y),L,xeval(U,z),ep(P,d)
 
     By,L,Uz,Rb = data(R)
     Ay,LA,UA,Ab = data(A)
@@ -93,10 +90,18 @@ def projectors():
     nu = pyn(-2,Fraction(1,2))
     T = xap(xsc(Uz,[3*one]),xmul(nu,By))
     F0 = xap(xmul(N,L),xmul(Delta,T))
-    G0 = [quo(c,[one,one]) for c in minus(xsc(xmul(L,ug),[3*one]),xmul(lg,T))]
+    G0 = minus(xsc(xmul(L,ug),[3*one]),xmul(lg,T))
+    return F0,G0,ep(HC,b),T[0],bmodel(R)[2],(hy,oy,oz,fy,N,By,omega,eta,zeta)
+
+def projectors():
+    a,b = [2*one,one],[2*one,-one]
+    R = lift(RT(one))
+    A = [add([u],scale(a,v),scale(mul(a,a),w)) for u,v,w in zip(R0,R1,R2)]
+    F0,G0,Hb,_,_,cal = linked_projectors(R,A,lift(VT(one)),b)
+    G0 = [quo(c,[one,one]) for c in G0]
     assert len(F0)==8 and len(G0)==6
     assert max(map(len,F0))<=7 and max(map(len,G0))<=6
-    return F0,G0,ep(HC,b),(hy,oy,oz,fy,N,By,omega,eta,zeta)
+    return F0,G0,Hb,cal
 
 def numeric_det(A):
     A = [row[:] for row in A]
@@ -173,7 +178,7 @@ def linear_lift(F,G):
         return []
     return None
 
-def third_cuts(a,b,y,z,Q,hy,oy,oz,fy,N,BT):
+def third_cuts(a,b,y,z,Q,hy,oy,oz,fy,N,BT,*,terminal=None,other_old=None):
     Hq = mul(Q,hull([y,z]))
     U,W = M(Hq),M([zero]+Hq)
     s = (a*b-2)/2
@@ -181,9 +186,10 @@ def third_cuts(a,b,y,z,Q,hy,oy,oz,fy,N,BT):
     L = [-k*y-n*hy,k]
     f = add(mul(L,K),scale(Q,n))
     Jf = p["prior"]["JN"](f)
-    R = RT(one)
+    R = RT(one if terminal is None else terminal)
+    d = b if other_old is None else other_old
     BJ = peval([c[0] for c in bmodel(lift(Jf))],y)
-    cb = BT*(peval(Jf,b)-peval(L,b)*peval(K,b))-BJ*peval(R,b)
+    cb = BT*(peval(Jf,d)-peval(L,d)*peval(K,d))-BJ*peval(R,d)
     left = add(scale(mu(f),BT),scale(R,-BJ))
     right = add(scale(sub(scale(L,s),fsharp(Jf,a,b)),BT),scale(fsharp(R,a,b),BJ))
     def hom(F,n):

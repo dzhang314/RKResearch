@@ -1284,3 +1284,163 @@ analytic collision fibres, 46 retained lifts, six exact second-row
 quotient cuts and forty plus forty actual third-row cuts.
 This is a written scoped chart exclusion with an exact replay,
 not a Lean certificate.
+
+## Complementary linked side terminal and other side old penultimate
+
+**Result.** Keep the real ordinary order-ten causal fixed-head
+six-site chart with \(M\mathbf g\ne0\), no pure mean-kernel
+generator through length three, and the preceding feed,
+protected-isolation, weighted-adjoint, distinctness and
+nonzero-share hypotheses. In the complementary old family
+\(b=4-a,\ t=0\), assume no masks, two initial non-old labels
+\(y,z\), and a nonzero strict coefficient from the first
+to the second live row. It is impossible for a side old
+label to be terminal and the other side old label to be
+penultimate. This does not cover penultimate \(1\) or a
+non-old penultimate, the affine family, or an unrestricted
+stage-count bound.
+
+The fixed complementary formulas used below are symmetric
+in \(a,b\): \(K(a)=K(b)=s\), and the old hull, old
+interpolation, and first two live-row identities depend on
+their set, not their physical row order. Thus write terminal
+\(T=a\), penultimate \(\tau=b\), and unused old label \(d=1\).
+This relabels those scalar formulas, not the actual old rows.
+The linked relation is \(z=(3y-1)/2\); the third and fourth
+live labels are \(1,w\) in either order.
+
+### Use the same endpoint projector
+
+Use \(N,D,L_F,T_F\) of the terminal-one linked proof, and let
+\(R=R_a,\ V=V_a\). In the homogeneous endpoint construction
+replace the penultimate basis model by
+\[
+ A\coloneqq \frac{R_b-R_a}{b-a}=R^{[1]}+4R^{[2]},
+ \quad R_t=R^{[0]}+t R^{[1]}+t^2 R^{[2]}.
+\]
+This is permitted since \(a\ne b\). The alternating endpoint
+combination is linear in that basis model, and vanishes if it
+equals \(R_a\), so this replacement only rescales its necessary
+equations. With \(d=1\), the resulting model \(G\) has
+\(G(1)=B_G(y)=0\) and zero corrected mean. Its first two
+actual means vanish. The same two projector rows are
+\[
+ \mathcal F=N L_R+D T_R,\qquad
+ \mathcal G=3L_R U_G^\#(z)-L_G T_R.
+ \tag{1}
+\]
+In the inner variable \(a-2\), \(R_a,V_a,A\) have coefficient
+degrees at most \(2,1,0\). Evaluation at \(d=1\) adds no
+degree, so the coefficients of \(G\) have degree at most
+three. The same alternating divided difference as before
+gives \(Y=y-1\) degree at most two for \(L_G\).
+Consequently the bidegrees of \(\mathcal F,\mathcal G\)
+are bounded by \((8,7),(5,5)\) in \((a-2,Y)\), and their
+padded resultant degree is at most \(5\cdot8+7\cdot5=75\).
+The replay verifies the leading coefficient is nonzero.
+
+### Two exact factors and their complete fibres
+
+Put \(\delta=[X^2]B_R\) and \(T_0=T_R|_{Y=0}\).
+At \(Y=0\) both clocks are \(1\) and \(N=0\) since
+\(H_C(1)K(1)+3s(J-I)K(1)=0\).
+Also \(G(1)=B_G(1)=0\), which forces \(U_G^\#(1)=0\)
+from \(B_G(1)=4U_G^\#(1)-2G(1)\).
+Thus both rows in (1) have a common \(Y=0\) root on every
+\(T_0=0\) fibre. This proves the exact factor \(T_0\).
+It is a quadratic with two simple real roots, on which
+\(\delta\ne0\). The final saturated quotient separates
+on both fibres. A second finite common root would give
+two independent evaluation vectors in the padded Sylvester
+kernel and make the projection vanish to higher order.
+Thus only the forbidden \(y=z=1\) occurs on these fibres.
+
+To handle the drop in leading degree at \(\delta=0\),
+reverse the polynomials in \(Y\) using their padded
+degrees. With reciprocal coordinate \(\xi\), put hats
+on \(N,D,L_R,T_R,U_G^\#,L_G\) using padded degrees
+\(5,4,1,3,3,2\), respectively. The reversed rows are
+\[
+ \widehat{\mathcal F}
+   =\xi\,\widehat N\widehat L_R+\widehat D\widehat T_R,
+ \qquad
+ \widehat{\mathcal G}
+   =3\xi\,\widehat L_R\widehat U_G^\#-\widehat L_G\widehat T_R .
+ \tag{2}
+\]
+Both \(\widehat L_R(0)\) and \(\widehat T_R(0)\) are
+multiples of \(\delta\). At a root \(a_0\) of \(\delta\),
+\(\widehat T_R\) has a simple root at \(0\): its linear
+coefficient is \([X]B_R/2\), which separates.
+The analytic root \(\xi_T(a)\) through zero therefore satisfies
+\(\xi_T(a)=O(a-a_0)\). Also
+\(\widehat L_R(\xi_T(a))=O(a-a_0)\).
+By (2) both reversed rows evaluated at this root vanish
+to at least second order in \(a-a_0\).
+The reverse first row itself has a simple root at zero
+(the checked coefficient of \(Y^6\) in \(\mathcal F\)
+is nonzero). Its analytic root \(\xi_F(a)\) differs from
+\(\xi_T(a)\) by \(O((a-a_0)^2)\), by the nonzero derivative.
+Thus \(\widehat{\mathcal G}(\xi_F(a))\) also vanishes
+to at least second order.
+Factoring the first row by this monic analytic factor and
+using resultant multiplicativity proves an exact
+\(\delta^2\) factor, even at a padded-degree drop.
+Padded reversal changes the resultant only by a fixed sign.
+
+The replay verifies that \(\delta\) has two simple real roots,
+distinct from the \(T_0\) roots, and checks the stated
+derivatives. The final quotient separates on both reciprocal
+fibres. If another projective common root lay there, it
+would remain a common root after the analytic factor for
+\(\xi_F\) is removed. The remaining padded determinant
+would vanish too, giving at least third order, a contradiction.
+So these fibres have only the root at reciprocal zero,
+not a finite \(Y\). This also guards any extra finite root
+without assuming that a numerical leading-coefficient drop
+eliminates the fibre.
+
+After removing \(T_0\delta^2\), the degree-69 polynomial
+has 31 real cover boxes. The replay uses the same 896-bit
+enclosure of the sealed head, directed determinant evaluations
+and provable interpolation, full-real Bernstein cover,
+Taylor interval Newton intersections, and checked linear
+remainder lifting as the terminal-one linked proof.
+
+### Final rows
+
+The actual model \(G\) in (1) and its old interpolation
+\(F_G\) have the exact factor \(X-1\).
+At the actual second non-old label \(z\), the necessary
+zero-corrected comparison is therefore tested as
+\[
+ H_C(y)\Omega(y)\left(\frac{G}{X-1}\right)(z)
+   +3 f_0(y)\Omega(z)\left(\frac{s F_G}{X-1}\right)(z)=0,
+ \quad f_0=(J-I)K .
+ \tag{3}
+\]
+Here the division is polynomial, allowed by \(z\ne1\), and
+no interval is discarded just because it resembles a
+clock collision. Two lifts fail (3) by more than \(2^{20}\)
+in the replay normalization.
+
+For each remaining 29 lift, apply the same paid cubic input
+whose first two means vanish as in the terminal-one linked
+proof. If the third clock is the unmasked old \(1\), compare
+its actual primitive (which agrees there with its own mean)
+with the terminal using their corrected first-row values.
+If the third is \(w\), use the other comparison in
+homogeneous cardinal coordinates, without dividing by \(U\).
+The shared helper is parameterized only by terminal \(a\)
+and remaining old clock \(1\). All 29 old cuts separate
+by more than \(2^{-3}\), and all 29 non-old cuts by
+more than \(2^{-20}\). Thus neither third clock works.
+This uses no previously frozen linked singular-rank lemma
+as a premise.
+
+Run `sdirk16-nonsparse-linked-side-terminal-other-side-penultimate.py`
+beside the modularized terminal-one linked provider. The
+provider's terminal-one specialization keeps its original
+projectors and all prior acceptance counts. This is an exact
+directed replay of a scoped written exclusion, not a Lean
+certificate.

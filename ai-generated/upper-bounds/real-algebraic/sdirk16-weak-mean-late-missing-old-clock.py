@@ -429,7 +429,7 @@ def literal_second_one():
               "old degrees",degree,reduced.degree(),"strict third fields",wanted,flush=True)
 
 
-def literal_missing_middle(H, RB, grid, *, fifth_one=False, fifth_third_one=False):
+def literal_missing_middle(H, RB, grid, *, fifth_one=False, fifth_third_one=False, terminal_v_regular=False, terminal_w_regular=False):
     assert __debug__
     p, m = H["p"], H["mom"]
     assert p == 1019 and RB[2][4]
@@ -472,6 +472,138 @@ def literal_missing_middle(H, RB, grid, *, fifth_one=False, fifth_third_one=Fals
 
     def Lambda(a):
         return M(mul([-T,one],mu(a)))
+
+    if terminal_v_regular or terminal_w_regular:
+        def Phi(a):
+            return sum((v*factorial(i) for i,v in enumerate(a)),zero)
+
+        def Dj(a):
+            return [sum((v*(factorial(i)//factorial(j))
+                         for i,v in enumerate(a) if i>j),zero) for j in range(4)]
+
+        def lc(a):
+            return M(mul([-c,one],mu(a)))
+
+        R = [ev(list(col),c) for col in zip(*RB)]
+        S = [ev(list(col),T) for col in zip(*RB)]
+        V = [a+b*c for a,b in zip(*H["VB"])]
+        A,v,f = ev(R,c),ev(V,c),Phi(R)
+        sc = ev(S,c)
+        P = [v*a-sc*b for a,b in zip(S,V)]
+        g = Phi(P)
+        k = Dj([f*a-g*b for a,b in zip(P,R)])
+        if terminal_w_regular:
+            def psi(a):
+                return M(mul(mul([-c,one],[-T,one]),a))
+
+            def upsilon(a):
+                return v*M(mul([T,-one],mu(a)))+sc*M(mul([-c,one],a))
+
+            q,l,u = [[F(a) for a in (k,[zero]+k)] for F in (psi,lc,upsilon)]
+            def wedge(a,b):
+                return a[0]*b[1]-a[1]*b[0]
+
+            W = [wedge(q,l),wedge(q,u),wedge(l,u)]
+            assert [a.degrees() for a in W] == [(5,16),(6,20),(6,20)]
+            raw = [W[0].resultant(a) for a in W[1:]]
+            assert [(a.degree(),int(a.LC)) for a in raw] == [(196,913),(196,291)]
+            Kc = A.ring.drop(T)
+            Av,Vv,Fv = [a.drop(T) for a in (A,v,f)]
+            named = [Av,Vv,Fv]
+            assert [a.degree() for a in named] == [6,5,2]
+            assert all(a.gcd(a.diff(Kc.gens[0])).degree() == 0 for a in named)
+            assert all(a.gcd(b).degree() == 0 for i,a in enumerate(named) for b in named[:i])
+
+            def coef(a,j):
+                return Kc.from_dict({(i,):v for (k,i),v in a.items() if k==j})
+
+            def guard(a,b):
+                z,h,j = [coef(b,i) for i in range(3)]
+                return a.gcd(j).degree() == a.gcd(h*h-4*z*j).degree() == 0
+
+            assert guard(Vv,sc) and guard(Fv,g)
+            x0 = Av**6*Vv**12*Fv**8
+            q0,q1 = [a.exquo(x0) for a in raw]
+            assert [(a.degree(),int(a.LC)) for a in (q0,q1)] == [(84,1005),(84,596)]
+            proj = q0.gcd(q1)
+            assert proj.degree() == 56
+            var = symbols("cc")
+            pp = Poly.from_dict({(i,):int(a) for (i,),a in proj.items()},var,modulus=p)
+            fs = pp.factor_list()[1]
+            assert tuple((h.degree(),e) for h,e in fs) == ((11,1),(45,1))
+            assert all(h.is_irreducible for h,e in fs)
+            ugcd = H["univ_gcd"]
+            for h,_ in fs:
+                K = Ext(h.monic())
+                cc = K.generator
+
+                def at_c(a,pad):
+                    o = [K.zero]*(pad+1)
+                    for (i,j),v in a.items():
+                        o[i] += K.convert(int(v))*cc**j
+                    return o
+
+                g0,g1,g2 = [at_c(a,d) for a,d in zip(W,(5,6,6))]
+                assert g0[-1] or g1[-1] or g2[-1]
+                tau = ugcd(ugcd(g0,g1),g2)
+                assert len(tau) == 2 and tau[1] == K.one
+                tt = -tau[0]
+
+                def pe(a,x):
+                    return sum(v*x**j for j,v in enumerate(a))
+
+                rr,kk = [list(map(lambda a:pe(at_c(a,2),tt),row)) for row in (R,k)]
+                ac,kc,k1,r1 = pe(rr,cc),pe(kk,cc),sum(kk),sum(rr)
+                assert ac*kc*k1*r1
+                hc = (K.one-cc)*k1
+                b = r1*kc-ac*k1
+                D = [ac*hc-cc*b,b]
+                Krows = H["ResidueRows"](K)
+                Q = [x-y*hc*kc for x,y in zip(Krows.mul(D,kk),rr)]
+                for a in (cc,K.one):
+                    assert not pe(Q,a)
+                    Q = Q[1:]
+                    for j in range(len(Q)-2,-1,-1):
+                        Q[j] += a*Q[j+1]
+                assert Q[2]
+                v0,u0 = [a/Q[2] for a in Q[:2]]
+                P,y = ring("y",K)
+                b2 = y*y+y*u0+P.one*v0
+                z = -y-P.one*u0
+                rows = grid(K,cc,rr,"P5")
+                val = sum(((z**i*y**j)*a for i,row in enumerate(rows)
+                           for j,a in enumerate(row)),P.zero).rem(b2)
+                assert len(ugcd([v0,u0,K.one],[val.get((i,),K.zero) for i in range(2)])) == 1
+            print("Terminal c, literal third one regular: raw 196/913, 196/291;",
+                  "quotients 84/1005, 84/596; joint degree56.",flush=True)
+            print("Terminal c, literal third one regular: fields (11,45);",
+                  "both ordered pure early cuts.",flush=True)
+            return
+
+        C = mul([-one,one],k)
+        Q0 = M(mul(mul([-c,one],[-T,one]),C))
+        Q1 = lc(C)
+        W = det([[a[i] for i in (0,2,3)] for a in (R,mu(k),C)])
+        assert [a.degree(T) for a in (Q0,Q1,W)] == [3,2,4]
+        old = [Q1.resultant(a) for a in (Q0,W)]
+        assert [(a.degree(),int(a.LC)) for a in old] == [(40,222),(64,133)]
+
+        Kc = A.ring.drop(T)
+        V0,F0,A0 = [a.drop(T) for a in (v,f,A)]
+        assert [a.degree() for a in (V0,F0,A0)] == [5,2,6]
+        named = [V0,F0,A0]
+        assert all(a.gcd(a.diff(Kc.gens[0])).degree() == 0 for a in named)
+        assert all(a.gcd(b).degree() == 0 for i,a in enumerate(named) for b in named[:i])
+        def leading(a,j):
+            return Kc.from_dict({(i,):v for (k,i),v in a.items() if k==j})
+
+        assert V0.gcd(leading(sc,2)).degree() == F0.gcd(leading(g,2)).degree() == 0
+        B0,B1 = [a.exquo(V0**2*F0**2*A0) for a in old]
+        assert [(a.degree(),int(a.LC)) for a in (B0,B1)] == [(20,365),(44,159)]
+        assert B0.gcd(B1).degree() == 0
+        print("Terminal c, literal fourth one regular: raw old 40/222, 64/133;",
+              "exactly guarded quotients 20/365, 44/159; gcd degree 0.",flush=True)
+        return
 
     rc = [ev(list(col),T) for col in zip(*RB)]
     r0 = ev(rc,c)
@@ -918,5 +1050,9 @@ if __name__=="__main__":
         terminal_c_zero_eta(H,RB,grid)
     elif argv[1:]==["--terminal-c-old-poles"]:
         terminal_c_old_poles()
+    elif argv[1:]==["--terminal-c-fourth-one-regular"]:
+        literal_missing_middle(H,RB,grid,terminal_v_regular=True)
+    elif argv[1:]==["--terminal-c-third-one-regular"]:
+        literal_missing_middle(H,RB,grid,terminal_w_regular=True)
     else:
-        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one, --literal-missing-fourth, --literal-missing-fifth-fourth-one, --literal-missing-fifth-third-one, --terminal-c-zero-eta, --terminal-c-old-poles")
+        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one, --literal-missing-fourth, --literal-missing-fifth-fourth-one, --literal-missing-fifth-third-one, --terminal-c-zero-eta, --terminal-c-old-poles, --terminal-c-fourth-one-regular, --terminal-c-third-one-regular")

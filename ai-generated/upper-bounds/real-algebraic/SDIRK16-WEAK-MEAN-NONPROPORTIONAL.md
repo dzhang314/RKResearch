@@ -1195,6 +1195,88 @@ Evaluate this \(J\) only in the monic \(Y\)-quotient using the recovered graph. 
 
 Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--terminal-c-old-poles`. It uses the existing homogeneous terminal cut and the same head and first-two providers, and checks all seven residue fields. All previous modes retain their exact outputs.
 
+## Residual terminal missing-third chart: the regular nonzero-correction orders
+
+**Result.** In the same guarded real strict ordinary-order-ten width-sixteen causal six-group sealed head, keep \(M\mathbf g=0\), only the literal third old defect \(c=b\) missing, and actual terminal \(T=c\). Let \(y,z,w,v,\tau,c\) be the actual order. The earlier anchors exclude literal \(1\) at \(y,z,\tau\), so either \(w=1\) or \(v=1\). The two projections below exclude both orders when \(\eta\ne0\), \(V_c(c)\Phi(R_c)\ne0\), and the actual affine \(D\) is either nonconstant and coprime to \(R_c\), or constant with quartic \(R_c\). The quantities \(D,\eta\) are those from the terminal zero-correction proof above. The remaining affine common-factor chart is not classified here, and there is no unrestricted bound.
+
+### The true rank relation and actual cofactor model
+
+Write \(R=R_c\), \(\Phi(X^j)=j!\), \({\cal D}F=F'+F''+F'''+F''''\), \(\mu=J-I\) so that \(\mu{\cal D}F=F-\Phi(F)\) on \(\mathcal P_4\). As in the separate terminal analysis, the actual terminal read gives \(R(c)\ne0\) and the true off-terminal relation \(R(x)=D(x)\kappa_x\) for one affine polynomial \(D\) with \(D(c)=R(c)\). The unique cubic-or-lower \(K\) takes value one at \(c\) and equals \(\kappa\) on the first three clocks \(y,z,w\). For \(Q_3=(X-y)(X-z)(X-w)\), the four zeros give
+\[
+ D K-R=\eta(X-c)Q_3 .
+\]
+The actual strict primitive of \(F(K)\) vanishes at the first **four** clocks (the first three inputs vanish), and the paid primitive comparison is \([(S-I)F(K)]_x=\mu_x K-\kappa_x h_K(x)\) with \(h_K\) affine and \(h_K(c)=\mu_c K\). Multiplying the genuine first-four equalities by \(D(x)\), and using the extra equality at \(c\), yields a degree-at-most-five polynomial with five zeros:
+\[
+ D\mu K-Rh_K=\omega(X-c)(X-v)Q_3.
+\]
+The multiplication never divides by a response. Eliminate \(Q_3\) to get
+\[
+ D\bigl(\eta\mu K-\omega(X-v)K\bigr)
+       =R\bigl(\eta h_K-\omega(X-v)\bigr).
+\]
+If \(D\) is nonconstant and coprime to \(R\), it divides the affine bracket, so the quotient is constant. If \(D\) is constant and \(R\) has degree four, degree comparison again makes the quotient constant. Since \(\eta\ne0\), in either case
+\[
+                    \mu K\in\operatorname{span}(R,(X-v)K). \tag{1}
+\]
+Here \(\mu K\ne0\); \(\Phi(\mu K)=0\) and \(\Phi(R)\ne0\) show the coefficient of \((X-v)K\) in (1) is nonzero.
+
+Let \(\Psi(F)=\mathcal M((X-c)(X-\tau)F)\), \(\Lambda(F)=\mathcal M((X-c)\mu F)\) on \(\mathcal P_4\). They annihilate \(R\) by the true terminal moments and \(\mu K\) by the actual strict primitive's support on \(\tau,c\), using the paid ordinary and primitive rows. The only potential strict destination of that supported input is \(c\). Consequently they annihilate \((X-v)K\) by (1), valid for both physical orders below.
+
+The normalized penultimate model lies in \(R_\tau+\beta V_c\). It must vanish at \(c\) by its true group read and \(1-\kappa_c\ne0\). Thus for \(v_c=V_c(c)\ne0\) it equals \(P/v_c\) with
+\[
+ P=v_cR_\tau-R_\tau(c)V_c .
+\]
+The strict primitive model \(\mu K\) lies in \(\operatorname{span}(R,P)\), with a nonzero penultimate component since \(\Phi(R)\ne0\). The two endpoint models are independent by their ordinary normalized moments at distinct \(\tau,c\). Thus \(K\) scales the explicit polynomial
+\[
+   K_*={\cal D}\,[\,\Phi(R) P-\Phi(P)R\,].
+\]
+No scalar interpolation by an assumed weighted tap is used.
+
+### Literal fourth one: two small exact projections and named factors
+
+Let \(C=(X-1)K_*\), \(Q_0=\Psi(C)\), \(Q_1=\Lambda(C)\), and \(W\) the minor on coefficient columns \(0,2,3\) of the rows \(R,\mu K_*,C\). The true equations give all three zero. \(R,V_c\) have old coefficient degrees at most two and one, \(P\) at most five, \(K_*\) at most seven. The \(\tau\)-pads are \(3,2,4\) for \(Q_0,Q_1,W\), with old degree caps \(8,8,16\). Thus the padded \(\tau\)-resultants of \(Q_1\) against \(Q_0\), and against \(W\), have old caps \(40,64\), respectively.
+
+The common divisor \(A\,v_c^2 f^2\), with \(A=R(c)\), \(f=\Phi(R)\), is exact in characteristic zero. The three old factors have degrees \(6,5,2\), each squarefree and pairwise coprime by full-degree legal 1019 tests. At a prime of \(A\), set \(\tau=c\): then \(P=v_cR\), so \(K_*=0\) gives a common finite root of each determinant, paying one factor. At a prime of \(v_c\) the reduced \(K_*\) is a polynomial multiple of the quadratic \(R_\tau(c)\). All three necessary rows therefore have that common factor in \(\tau\). At a prime of \(f\) the reduced \(K_*\) equals \(-\Phi(P){\cal D}R\), giving the same property for the quadratic \(\Phi(P)\). Their quadratic leaders are units at the corresponding primes, certified by coprime legal residues with full-leading old \(v_c,f\). Hence in each of the last two cases the padded Sylvester row span has corank at least two, giving two powers of its old prime. These divisibilities depend neither on \(\tau\)'s physical label nor on a coincidence of residue clocks.
+
+In the actual scope \(A v_c f\ne0\), so removing this exact divisor retains every physical old root. The two raw caps are attained at 1019 with leaders \(222,133\); the quotients attain old degrees \(20,44\), with leaders \(365,159\). Their residue gcd is one, ruling out any shared actual root: their coefficients are integral by exact division by the unit-leading divisor, and either unit full leader forces a finite old reduction. No exceptional old residue field was dropped on the basis of overlap with a forbidden number.
+
+### Literal third one: the true rank pencil and ordered lift
+
+For \(\Gamma(F)=\mathcal M(\mu F)\) and \(B(F)=\mathcal M((X-c)F)\), define
+\[
+ \Psi(F)=\mathcal M((X-c)(X-\tau)F),\quad
+ L(F)=\mathcal M((X-c)\mu F),\quad
+ U(F)=v_c\mathcal M((\tau-X)\mu F)+s_c B(F).
+\]
+The first two annihilate \(R,P\) as the same actual endpoint support rows. For the last, \(U+v_c L=(\tau-c)v_c\Gamma+s_c B\). This kills \(R\) since \(\Gamma(R)=B(R)=0\), and kills \(P\) since \(\Gamma(P)=-s_c\), \(B(P)=(\tau-c)v_c\). Thus all three rows on the two columns \(K_*,XK_*\) annihilate \((-v,1)\). Denote their \(2\times2\) minors by \(W_0,W_1,W_2\) in order \(\Psi\wedge L,\Psi\wedge U,L\wedge U\). This rank test has no pivot in the actual unknown \(v\).
+
+### Exact old factors and retained old caps
+
+The bidegree caps in \((\tau,c)\) for the minors are respectively \((5,16),(6,20),(6,20)\). Indeed \(K_*\) has caps \((2,7)\), the \(\Psi\) and \(L\) entries have old cap eight and the \(U\) entries cap twelve. For the \(\tau\)-cap of \(W_1\), with \(B_i=B(X^iK_*)\), the potentially highest term of the wedge between \((B_1-\tau B_0,B_2-\tau B_1)\) and \(s_c(B_0,B_1)\) cancels exactly. The remaining \(v_c\)-part of the \(U\)-row has \(\tau\)-cap three. Therefore the padded resultant of \(W_0\) against either \(W_1\) or \(W_2\), in \(\tau\) at pads \(5,6\), has old cap \(6\cdot16+5\cdot20=196\).
+
+Each contains the exact old factor \(A^6 v_c^{12} f^8\). The old factors are pairwise coprime and simple of degrees \(6,5,2\), with full-degree and quadratic centre guards certified at the legal sealed place 1019. Here is the local calculation at their primes, using the [monic-factor resultant lemma](SDIRK16-MASKED-ONE-TWO-NEW-STARTS.md#exact-local-factors-and-restored-old-fibres): if polynomials belong to \((\pi,Q)^m,(\pi,Q)^n\) over the old prime and the local \(Q\) is monic of degree \(d\) (with sufficient padded degrees \(dm,dn\)), the resultant pays at least \(dmn\) powers of \(\pi\). The same estimate follows by summing at the simple local centres.
+
+* At an \(A\)-prime set \(I=(A,\tau-c)\). \(K_*\in I\), since \(K_*(\tau=c)=-A{\cal D}(fV_c-\Phi(V_c)R)\). Moreover \(s_c\in I\), so \(U+v_c L\) evaluated at the \(K_*\) columns belongs to \(I^2\) by the displayed formula. Thus \(W_0\in I^2\), \(W_1+v_c W_0,W_2\in I^3\). Adding the multiple of lower-degree \(W_0\) leaves its padded resultant with \(W_1\) unchanged. The one centre pays six.
+* At a \(v_c\)-prime, \(K_*\in I=(v_c,R_\tau(c))\) by the formula for \(P\). Both prefactors of \(U\) belong to \(I\), so \(W_0\in I^2,\ W_1,W_2\in I^3\). The common quadratic \(R_\tau(c)\) has unit lead and simple residue roots, paying twelve.
+* At an \(f\)-prime, \(K_*\in I=(f,\Phi(P))\). Every row is linear in this input, so all three minors belong to \(I^2\). The quadratic \(\Phi(P)\) has unit lead and simple residue roots, paying eight.
+
+These exact divisions take place before any arithmetic lift. No physical old \(A v_c f\) is zero in this scope. At 1019 the raw caps 196 attain leads \(913,291\); the quotients attain 84 with leads \(1005,596\). Thus all actual old roots reduce finitely and the joint degree-56 residue gcd is complete (two simple factors of degrees 11 and 45).
+
+### Ordered early read at the literal third clock
+
+In both fields a padded \(\tau\)-leader among the three true minors is a unit and the common divisor in \(\tau\) is linear. Hence the actual \(\tau\) is integral with the recovered residue. Write \(k_c=K_*(c)\), \(k_1=K_*(1)\); both and \(R(1),R(c)\) are units on those two lifts. In the actual chart \(D(1)K(1)=R(1)\) because \(w=1\), so \(D\) is recovered without dividing the polynomial:
+\[
+ D_*(X)=(1-c)A k_1+(X-c)(R(1)k_c-Ak_1)=(1-c)k_1D(X).
+\]
+Consequently
+\[
+ \frac{D_* K_*-(1-c)k_1 k_c R}{(X-c)(X-1)}
+                = (1-c)k_1 k_c\,\eta (X-y)(X-z)
+\]
+is exact. The quotient is formed monically, first at \(c\) then at 1; its quadratic leader is a unit on both fields. This makes the actual monic early hull \(X^2+bX+a\) integral. Its gcd with the true first-two pure \(P_5(c,y,-b-y)\) is one on both fields. Both chronological orders and any coincident reductions are kept by the monic gcd test. No tap, orientation guess, or residue collision filter is used.
+
+Run the [same shared replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--terminal-c-fourth-one-regular` or `--terminal-c-third-one-regular`. Both use the same sealed moment rows and cubic pencil; the previous eight modes keep exact stdout parity.
+
 ### Scope ledger for the causal six-group head
 
-The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth and fifth placements of the missing clock are excluded. The terminal zero-η branch and the three named old fibres are also excluded. The other terminal exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.
+The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth and fifth placements of the missing clock are excluded. The terminal zero-η branch, three named old fibres, and guarded regular nonzero-η orders are also excluded. The remaining affine common-factor chart is not classified. Other physical charts and the unrestricted stage question remain open.

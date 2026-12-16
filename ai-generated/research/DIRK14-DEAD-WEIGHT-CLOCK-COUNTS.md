@@ -3824,31 +3824,23 @@ vanishing coefficients and the divisibility by
 Here \(F_2(0)\) and its leading coefficient are
 units, so the exact division commutes with reduction.
 
-**Exact lift.** If \(t=\tau\), the checked \(F_1(\tau)\)
-is a unit fixing the finite \(z=-F_0/F_1\) there, at
-which \(G\) is nonzero. Otherwise an actual root
-must kill \(N=U/(t^3F_2)\) and \(V\).
-The shared replay checks degree 12 for \(N\) with
-unit leading coefficient, and the norm of \(V\) in
-its monic quotient. It computes \(z\)-resultants
-by exact quadratic pseudo-reduction and the rank-two
-norm, restoring the exact powers of the leading
-coefficient. The degree-12 norm is independent of
-any surviving top degree of \(V\).
-All tests are at 100279 in the same split algebra.
-There are 1440 roles per unpaired position \(\rho\)
-(30 ordered proper \(1-a,1-b\), three ordered proper
-matches, and two choices for the two unpaired clocks).
-The four role products for the \(N\) lead, quotient
-norm, finite pivot and finite residual are:
+#### Padded one-ghost quotient
+
+For two binary forms with fixed positive pads \(m,n\), the padded Sylvester matrix evaluates degree-\((m+n-1)\) forms in its rows. Any common projective point in a specialization gives an evaluation null, including at infinity. Two distinct common projective points give independent nulls: take the \((m+n-1)\)-st powers of linear forms vanishing at one point but not the other. Hence the resultant has order at least two at a parameter with both points, by rank defect two modulo the local uniformizer. This needs neither primitive specialization nor a nonzero leading coefficient. If a squarefree parameter factor represents one such ghost on each of its roots, dividing by that factor retains every distinct common point on the same fibres. Other removed factors must be units on those fibres.
+
+**Exact lift.** At \(F_2=0\), the common point at infinity and any actual finite \(z\) are distinct, so the lemma retains that parameter in \(N=U/(t^3F_2)\); \(t\) is nonzero there. Thus \(\operatorname{Res}_z(F,H)\) must vanish at a root of \(N\) even on the \(F_2=0\) fibre. The exact quotient norm excludes it without a separate finite pivot. In clients that already check \(F_2\) is a unit in the monic quotient, that unit alone also excludes a retained boundary root.
+
+The replay checks degree 12 for \(N\) with unit leading coefficient and the norm of \(V\) in its monic quotient. It computes the fixed padded \(z\)-resultants by exact quadratic pseudo-reduction and the rank-two norm, removing the extra leading-coefficient powers as a polynomial identity before specialization. The norm does not require a surviving top degree of \(V\). All tests are at 100279 in the same split algebra. The 1440 roles per unpaired position \(\rho\) (30 ordered proper \(1-a,1-b\), three ordered proper matches, and two unpaired-clock orders) give the following products:
 \[
-\begin{array}{c|rrrr}
-u&32299&58818&85586&54690\\
-v&41731&94371&87843&86906\\
-w&78682&35692&31477&40260\\
-x&91677&9717&64133&65546
+\begin{array}{c|rr}
+ \rho & \text{leading} & \text{quotient norm}\\
+ u&32299&58818\\
+ v&41731&94371\\
+ w&78682&35692\\
+ x&91677&9717
 \end{array}
 \]
+The [original replay](https://github.com/dzhang314/RKResearch/blob/be754c74ef50803ffce70e65f8e7346b55ab56ed/ai-generated/research/dirk14-twelve-dead-leading-triple-replay.py) preserves the additional finite-pivot and residual receipts, in default and `--six-shared-cyclic` modes. The latter still checks its independent \(F_2\)-unit product 52935; neither mode now requires those extra finite probes.
 Thus a pinned \(i_a=9\) tableau in the fully five-shared
 dead-origin mask must have \(R=0\). Its exact three-late
 case remains open here, as do earlier first live rows.
@@ -5776,10 +5768,9 @@ of \(\operatorname{Res}_z(F,G)\)
 and degree-12 quotient \(N\) are
 the ones in §15.12, depending only
 on the four-axis prefix. The
-checked finite \(F_2=0\) branch
-is already excluded there. An
-actual root must therefore kill
-\(N\) and \(\operatorname{Res}_z(F,H)\).
+[padded quotient](#padded-one-ghost-quotient)
+retains any finite actual profile even at \(F_2=0\).
+It must kill \(N\) and \(\operatorname{Res}_z(F,H)\).
 The shared replay checks the
 resultant norm in the monic
 \(N\)-quotient on the 1800 distinct
@@ -6540,17 +6531,17 @@ first four, in addition to \(y\). The true six-input row at
 \(y\), the clean relation between \(d_y\) and \(d_\rho\), and
 the existing cyclic scalar/advance models are now precisely
 §15.12. The same Laurent clearing, \(t^3 F_2\) divisibility,
-monic degree-12 quotient and finite \(F_2=0\) check apply.
+monic degree-12 quotient and [padded retention](#padded-one-ghost-quotient) apply.
 The old proper-match roles persist. With the reflected unit
 among the three matched labels, the added 2160 roles in
 each of the four \(\rho\)-positions give the products
 \[
  \begin{array}{c|rrrr}
- \rho&\text{leading}&\text{norm}&\text{pivot}&\text{finite}\\
- u&62188&20234&25154&96606\\
- v&46741&50809&91309&96546\\
- w&76607&7555&24946&17\\
- x&11352&59507&71037&32732
+ \rho&\text{leading}&\text{norm}\\
+ u&62188&20234\\
+ v&46741&50809\\
+ w&76607&7555\\
+ x&11352&59507
  \end{array}
 \]
 at 100279. All are units. These are new clock roles of the
@@ -9187,9 +9178,9 @@ axes and their cyclic ratios, the actual fifth
 cleanliness \(d_y=D_{5,y}=0\), and the actual
 \(Ad=A Cd=0\) at the six-input row \(y\). The
 two typed equations eliminate its actual diagonal;
-the fixed \(t^3F_2\) boundary factor, checked
-finite \(F_2=0\) branch, and resultant quotient
-are unchanged. There is no forward nonzero-pool
+the fixed \(t^3F_2\) boundary factor and resultant quotient
+are unchanged. The [padded retention](#padded-one-ghost-quotient)
+covers a finite actual profile on \(F_2=0\). There is no forward nonzero-pool
 assumption and no division by the geometric
 diagonal or \(q_1\). The old 1800 roles have
 a unit among the five chosen labels. Widen just
@@ -14532,7 +14523,7 @@ Thus \(G^\flat=O(\epsilon^3)\) **without dividing by a guessed local order of th
  K_2=(w-x)(A_0)_2,\qquad
  L_2=(w-x)(A_1)_2-w\ell_w(x)F_2.
 \]
-Indeed the constant tap term by \(h_w\) dominates \(A_0,K\); in the linear fourth moment row the only extra \(V^2\) term in \(Y_x\) is the cardinal \(\ell_w(x)\) times the third \(N(Yv)\) leading term \(wF_2\). The coefficient \(V^6\) of \(G\) is \(L_2((A_0)_2L_2-(A_1)_2K_2)\), so at the root of \(F_2\) the leading coefficient of \(G^\flat\) in \(V\) vanishes too. The padded resultant therefore has this exact affine factor (common infinity). Any **finite** \(V\) at the root of \(F_2\) is instead fixed by the now-linear \(F\). Its linear coefficient and the resulting \(G^\flat\) value are checked nonzero, so that root is safely excluded, not silently removed.
+Indeed the constant tap term by \(h_w\) dominates \(A_0,K\); in the linear fourth moment row the only extra \(V^2\) term in \(Y_x\) is the cardinal \(\ell_w(x)\) times the third \(N(Yv)\) leading term \(wF_2\). The coefficient \(V^6\) of \(G\) is \(L_2((A_0)_2L_2-(A_1)_2K_2)\), so at the root of \(F_2\) the leading coefficient of \(G^\flat\) in \(V\) vanishes too. The padded resultant therefore has this exact affine factor (common infinity). The [padded quotient](#padded-one-ghost-quotient) retains any **finite** common \(V\) at this old parameter: infinity is the known ghost, and \(U^3\) is a unit there by the checked nonzero constant of \(F_2\). The independently checked unit of \(F_2\) in the monic quotient below excludes that retained parameter.
 
 Divide \(\operatorname{Res}_V(F,G^\flat)\) by the exact \(U^3\) and the monic leading-\(V\) factor. The checked degree-sixteen leader gives a monic degree-twelve polynomial \(\mathcal P(U)\) containing all actual profiles. Work in its finite-free coefficient algebra. The leading coefficient of \(F\) is a unit there; reduce \(G^\flat\) modulo the monic quadratic \(F\) in \(V\). The remainder \(A+B V\) has checked unit \(B\), so \(V=-A/B\). Likewise the actual fourth comparison gives \(W=-K/L\) with \(L\) a unit. These checks concern the whole degree-twelve quotient, not only known real roots.
 
@@ -14570,13 +14561,13 @@ option \(\texttt{--physical-ten-both-six-closure}\). It shares
 the actual-four provider with §§18.13 and 18.23. At the split
 \(100931\), the shared clock product is \(57393\). The 720
 seeded orders give projection guards
-\([79110,79110,38942,79110,79110,26493,61753]\) and
+\([79110,79110,38942,79110,79110]\) and
 denominator norms \([4609,20377,33433,39154,1,1,99990,65470]\).
 For each leading order there are twenty first-three raw sets
 and the three choices of first pair inside each; the fourth
 raw and \(t,u\) are not enumerated. The two groups (first
 three excluding or including \(a\)) give \([21600,21600]\)
-norms and products \([27871,93447]\). The analytic degrees
+norms and products \([27871,93447]\). The [original replay](https://github.com/dzhang314/RKResearch/blob/be754c74ef50803ffce70e65f8e7346b55ab56ed/ai-generated/research/dirk14-six-proper-current-repeat-replay.py) with the same flag preserves its earlier separate finite-pivot and residual receipts. The analytic degrees
 and exact factor removals precede reduction. All divisions
 and final two-mask determinants lift in the monic split
 ordered-root algebra of §13. This closes only the stated

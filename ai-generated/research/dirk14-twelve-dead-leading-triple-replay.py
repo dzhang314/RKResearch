@@ -424,7 +424,7 @@ sole_products=[1]*3
 other_early_count,other_early_product=0,1
 sole_unit_counts,sole_unit_products=[0]*3,[1]*3
 mixed_unit_counts,mixed_unit_products=[0]*3,[1]*3
-five_unit_counts,five_unit_products=[0]*4,[[1]*4 for _ in range(4)]
+five_unit_counts,five_unit_products=[0]*4,[[1]*2 for _ in range(4)]
 inactive_roles=set()
 inactive_product=1
 first_copy_roles=set()
@@ -437,7 +437,7 @@ clean_fifth_product=1
 proper_clean_roles=set()
 proper_clean_product=1
 five_counts=[0]*4
-five_products=[[1]*4 for _ in range(4)]
+five_products=[[1]*2 for _ in range(4)]
 tv=Laurent(1,(1,0))
 zw=Laurent(1,(0,1))
 full_nodes=[0,1]+proper
@@ -449,7 +449,7 @@ def six_shared_cyclic_consumers():
  from math import prod
  from collections import Counter
  assert p==100279
- late_n=[0,0]; late_p=[1,1]; boundary=[1,1,1]
+ late_n=[0,0]; late_p=[1,1]; boundary=[1]
  paired_n=[[0]*4 for _ in range(2)]; paired_p=[[1]*4 for _ in range(2)]
  singleton_n=[0,0]; singleton_p=[1,1]; F2guard=1
  cnt=Counter(); products=[1,1]; goods=[1,1,1,1]
@@ -595,11 +595,7 @@ def six_shared_cyclic_consumers():
   Np,rem=pdiv(Ux,[0,0,0]+F2)
   assert not rem and len(Np)==13 and Np[0]
   Nu=[z*I(Np[-1])%p for z in Np]
-  tau=-F2[0]*I(F2[1])%p
-  pivot=at(F1,tau);zb=-at(F0,tau)*I(pivot)%p
-  residual=at([at(z,tau) for z in G],zb)
-  assert residual
-  boundary=[a*b%p for a,b in zip(boundary,[Np[-1],pivot,residual])]
+  boundary[0]=boundary[0]*Np[-1]%p
 
   n2=resmod(Nu,F2)
   assert n2,(u,v,w,x,F2)
@@ -739,7 +735,7 @@ def six_shared_cyclic_consumers():
      assert q,(u,v,w,x,y,r,a,b,eta)
      singleton_n[eta]+=1;singleton_p[eta]=singleton_p[eta]*q%p
  assert late_n==[720,360] and late_p==[45778,47467]
- assert boundary==[72686,91412,79781]
+ assert boundary==[72686]
  assert paired_n==[[720]*4]*2
  assert paired_p==[[9802,9802,77778,92845],[27073,27073,49107,9704]]
  assert singleton_n==[4320,4320] and singleton_p==[18175,78950]
@@ -972,11 +968,6 @@ for h,R in [*permutations(proper,2),*((1,R) for R in proper)]:
             N,rem=pdiv(U,[0,0,0]+f2)
             assert not rem and len(N)==13 and N[0],(h,R,u,v,w,x)
             Nu=[a*I(N[-1])%p for a in N]
-            t0=-f2[0]*I(f2[1])%p
-            pivot=at(f1,t0)
-            z0=-at(f0,t0)*I(pivot)%p
-            finite=at([at(j,t0) for j in G],z0)
-            assert finite,(h,R,u,v,w,x)
 
             # The actual fifth live row has six physical inputs and no
             # dead copy in its reverse prefix. Coefficients below are
@@ -1028,7 +1019,7 @@ for h,R in [*permutations(proper,2),*((1,R) for R in proper)]:
                 value=resmod(Nu,Vr)
                 assert value,(h,R,u,v,w,x,y,rho)
                 fc[k]+=1
-                for j,val in enumerate((N[-1],value,pivot,finite)):
+                for j,val in enumerate((N[-1],value)):
                     fp[k][j]=fp[k][j]*val%p
 
         if proper_only:
@@ -1266,16 +1257,14 @@ print("four late/no spare: first unpaired fifth geometry:",len(clean_fifth_roles
 assert len(proper_clean_roles)==720 and proper_clean_product==64359
 print("four active/no spare: all-proper fifth geometry:",len(proper_clean_roles),proper_clean_product)
 assert five_counts==[1440]*4
-assert five_products==[[32299,58818,85586,54690],[41731,94371,87843,86906],
-                       [78682,35692,31477,40260],[91677,9717,64133,65546]]
+assert five_products==[[32299,58818],[41731,94371],[78682,35692],[91677,9717]]
 print("five-live resultant counts:",five_counts)
-print("leading, quotient norm, finite root pivot and residual:",five_products)
+print("leading and quotient norm:",five_products)
 assert (other_early_count,other_early_product)==(540,4950)
 assert sole_unit_counts==[720]*3 and sole_unit_products==[60186,19670,52385]
 assert mixed_unit_counts==[1440]*3 and mixed_unit_products==[62976,62976,76969]
 assert five_unit_counts==[2160]*4
-assert five_unit_products==[[62188,20234,25154,96606],[46741,50809,91309,96546],
-                            [76607,7555,24946,17],[11352,59507,71037,32732]]
+assert five_unit_products==[[62188,20234],[46741,50809],[76607,7555],[11352,59507]]
 print("nonzero three late: two early, missing comparisons:",other_early_count,other_early_product)
 print("nonzero three late: one early unit:",sole_unit_counts,sole_unit_products)
 print("nonzero three late: matched unit at row x:",mixed_unit_counts,mixed_unit_products)

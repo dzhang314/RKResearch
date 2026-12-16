@@ -3130,14 +3130,10 @@ if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
             lf=lower(F,2)
             assert len(lf)==2 and lf[0] and lf[1]
             u0=-lf[0]*inv(lf[1])%p
-            f=[ev(lower(F,j),u0) for j in range(3)]
-            assert f[1] and not f[2]
-            v0=-f[0]*inv(f[1])%p
-            g0=ev(G.eval_U([pow(u0,i,p) for i in range(6)],5),v0)
             P,rest=qr(R[3:],[-u0,1])
             assert not rest and len(P)==13
             return [v*inv(P[-1])%p for v in P],[F.f[0,1,0],F.f[2,1,0],
-                    R[-1],lf[0],lf[1],f[1],g0]
+                    R[-1],lf[0],lf[1]]
 
 
         def lower(B,j):
@@ -3154,7 +3150,7 @@ if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
         WW={(x,y):J(card([0,*fwd],y),x) for x in fwd for y in fwd}
         clock=prod(PW.values())*prod(BW.values())*prod(WW.values())%p
         assert clock
-        scalar_guards=[1]*7
+        scalar_guards=[1]*5
         profile_units=[1]*8
         mask_units=[1,1];counts=[0,0]
         for X in permutations(S,5):
@@ -3244,7 +3240,7 @@ if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
                     mask_units[i]=mask_units[i]*unit%p
 
         assert clock==57393 and counts==[21600,21600]
-        assert scalar_guards==[79110,79110,38942,79110,79110,26493,61753]
+        assert scalar_guards==[79110,79110,38942,79110,79110]
         assert profile_units==[4609,20377,33433,39154,1,1,99990,65470]
         assert mask_units==[27871,93447]
         print("physical fifteen, monic profile split and scalar guards:",p,clock,720,scalar_guards)

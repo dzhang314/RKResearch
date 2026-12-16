@@ -2800,3 +2800,20 @@ For the degree ledger, \(w_0,w_1\) have old cap seven by their static three-mino
 All 158 old boxes are cut by the independent early norm using outward Taylor expansion at each box centre, with absolute separation \(>2^{-94}\) (this avoids avoidable cancellation inflation from interval Horner near old poles). Every old leading coefficient separates at the stated cap; no unresolved leading tail has been truncated. The restored and principal branches therefore give the complete \(e_2=0\) exclusion in this scope.
 
 Run `sdirk16-affine-linked-fresh-direct-guards.py --linear-endpoint` to check all six roles. Append `0`–`5` to split the listed roles or `--guards` to run the structural checks and 32 restores. These opt-in projective rows share the direct runner's sealed head, model-bank checks, and outward Taylor evaluation. Its existing default and all earlier modes are unchanged. No old or terminal boxes are stored.
+
+## B does not vanish at any old clock
+
+Keep the exact real width-sixteen guarded regular affine linked zero-mask fresh-terminal chart of the shared direct projection, with actual chronological order \(y,z,i,d,\tau,T\). For **every** old label \(r\in\{1,a,b\}\), \(B(r)\ne0\). The published \(r=\tau\) exclusion is unchanged. The new part treats \(r\ne\tau\) and is independent of the endpoint's \(B\)-norm and of the affine director's leading coefficient. It does not change the unrestricted 15–17 interval.
+
+For a putative \(B(r)=0\), set \(t_{0,r}=r q_1-q_2,\ t_{1,r}=r q_0-q_1\), so \(B(r)=t_{1,r}T-t_{0,r}\). The three exact affine-pair unit checks of the original \(B(\tau)=0\) proof are indexed by the **evaluation label** \(r\), not by the penultimate role. They give \(T=t_{0,r}/t_{1,r}\) on this slice without dropping a double-zero fibre. Keep the actual \(\tau\), the normalized endpoint \(E^n\) for that \(\tau\), and the genuine third \(I_{\rm dir}\) for the literal \(i\). The already proved \(H_0\) and, when actual \(\tau=b\), \(e^2\) divisions of both padded \(y\)-norms hold coefficientwise in \(T\), before any of these substitutions. Thus the exact same degree-sixteen homogeneous projection and pole division apply to this different linear terminal graph. No symmetry or clock interchange is used.
+
+Writing \(m=(9,7,10)_\tau,\ d_r=(2,3,3)_r\), and \(v_\tau=6+6[\tau=b]\), the retained early cap is \(4m+28+16d_r-v_\tau\), and the literal-third cap is \(3m+2(18+4\deg_a i)+16d_r-v_\tau\). The early row is independent of the third label, so one complete early old cover per \((r,\tau)\) serves both literal middle chronologies. All early leads separate at the caps:
+\[
+\begin{array}{c|r|r}
+(r,\tau)&\text{early degree}&\text{complete old boxes}\\\hline
+(1,a)&82&34\\(1,b)&88&42\\(a,1)&106&30\\(a,b)&104&42\\(b,1)&106&42\\(b,a)&98&48
+\end{array}
+\]
+The corresponding 476 genuine third checks on the 238 old boxes all separate by more than \(2^{-85}\), using outward Taylor recentering exactly as in the original direct projection. No omitted collision intervals or independent tableau hypotheses are introduced.
+
+Use the shared runner `sdirk16-affine-linked-fresh-direct-guards.py --other-old-B`, optionally followed by `0`–`2` to choose the evaluation label in order \(1,a,b\). There is no change to the original default, old-penultimate mode, linear-endpoint mode, or separate finite-clock runner.

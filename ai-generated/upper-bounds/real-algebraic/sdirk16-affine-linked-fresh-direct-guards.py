@@ -57,8 +57,8 @@ def direct(a,T,t,i):
     I=add(scale(A1,Bflat),mul(A2,Uh))
     assert list(map(len,(E,X,I)))==[3,5,4]
     return E,X,I
-def project(a,t,i,which):
-    old,qs,(t0,t1)=qdata(a,t)
+def project(a,t,i,which,site=None):
+    old,qs,(t0,t1)=qdata(a,t if site is None else site)
     T=t0/sep(t1)
     E,X,I=direct(a,T,t,i)
     H0=sep((a-3)*(a-2)**2*(a-1)**3)
@@ -293,6 +293,35 @@ def linear_main(args):
         else:
             print("linear endpoint tau/third",t,i,"restored / margin floor",rc,flush=True)
 
+
+OTHER_OLD_B_COVERS={(0,1):34,(0,2):42,(1,0):30,(1,2):42,(2,0):42,(2,1):48}
+
+def other_old_b(args):
+    assert args in ([],["0"],["1"],["2"])
+    direct_structural_guards()
+    affine_btau_guards()
+    for (site,t),n in OTHER_OLD_B_COVERS.items():
+        if args and site!=int(args[0]):
+            continue
+        m=(9,7,10)[t]
+        d=(2,3,3)[site]
+        removed=6+6*(t==2)
+        cap=4*m+28+16*d-removed
+        orders=[i for i in range(3)if i!=t]
+        E=itp(cap,lambda a:project(a,t,orders[0],0,site))
+        sep(E[-1])
+        old=root(E)
+        assert len(old)==n
+        cuts=[]
+        for i in orders:
+            ideg=3*m+2*(18+4*(i!=0))+16*d-removed
+            I=itp(ideg,lambda a:project(a,t,i,1,site))
+            cuts.append(min(margin(eval_center(I,a))for a in old))
+        assert min(cuts)>Ball.unit//(1<<85)
+        print("Other old B zero: site/tau",site,t,"early degree",cap,
+              "old cover",n,"literal-third margin floors",
+              tuple(x.bit_length()-1-Ball.bits for x in cuts),flush=True)
+
 def direct_main(args):
     assert args in ([],["--guards"],["--constant-C"],["--B-tau-zero"],
                         *([str(j)]for j in range(6)))
@@ -313,5 +342,7 @@ if __name__=="__main__":
     if argv[1:2]==["--linear-endpoint"]:
         direct_structural_guards()
         linear_main(argv[2:])
+    elif argv[1:2]==["--other-old-B"]:
+        other_old_b(argv[2:])
     else:
         direct_main(argv[1:])

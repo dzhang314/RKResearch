@@ -328,7 +328,8 @@ guards*, not conditions inferred merely from an endpoint fit.
 **Result.** If physical 17 is raw, then physical 15 is raw,
 16 lives, \(Y_{18}=a/2\), and \(d_1<a<2d_5,\ a\ne1\),
 where \(d_1<\cdots<d_5\) are the proper roots of \(D_5\).
-This leaves the interior of this guarded phase open.
+The final common tap below excludes its remaining interior under the
+one-living repeat ingress.
 
 ### The original support and the extra four-node moment
 
@@ -472,202 +473,143 @@ give \(t=1\), a second living numerical zero. The values
 \(D_5,L_6\) coprimality.
 
 
-## The guarded raw17 phase cannot have a living physical 11
+## One actual tap excludes both placements of the guarded raw-17 repeat
 
-Keep the preceding guarded eight-living, six-h-label phase
-with physical 17 raw. In addition use the actual all-six
-chronological cut: the invariant \(U\) pivots are 2,3,4,6
-and the first six post-origin retained reads 5,7,8,9,10,11
-are seeded at distinct proper clocks. In this subcase the
-living member of the physical 11/12 repeat **cannot be 11**.
-The complementary raw-11/living-12 case is treated next.
+Use the measured one-living 11/12 repeat of the preceding chart
+and the genuine \(V\) of its weighted cutoff (cost three, density
+\(\beta(y-a)(y-a/2)\), supported through physical 14), with
+\(U_A=VA\). Write \(u=Y_{17},t=Y_{18},v_*=Y_{13},w_*=Y_{14}\).
+The common tap below uses only the actual cutoff, the proper
+living/raw pole pair, and the reverse label census: the six
+labels \(a,u,t,v_*,w_*,f\) are distinct and \(t,\beta_{18}\ne0\).
+In particular it does not require \(u\) raw or \(t=a/2\) until
+the final raw-17 elimination.
 
-Suppose 11 lives. Subtract the invariant \(U\)-interpolant at
-the four pivots from the true \(E_6\) indicator at \(f\).
-The corrected indicator still reads one at living 11, and
-has no other nonzero read on the support of \(U_A A\)
-(through 11): the other retained early labels differ from
-\(f\) and the pivot reads were cleared. The true \(U_A A\)
-primitive on this grade-six input gives
-\((U_A A)_{11}=b_f f M(f)\), with \(M=\mathcal JL\)
-and \(L=y(y-a)^2/4\) as above. Here \(b_f\) is the unique
-living weight at \(f\). Since \(r_0\) starts at 11 and is
-scalar there (\(F_5\) is raw), the paid moment is
-\[
-                \int_0^1 y M(y)P(y)\,dy=b_f f M(f)P(f).
-\]
-The remaining sixth proper living label \(g\), besides
-\(a,t,f,v_*,w_*\), is strictly earlier than 11, so
-\(P(g)=0\). Ordinary quadrature therefore leaves only
-the sum over \(a,t,v_*,w_*\) on subtracting the \(f\)-term.
-To evaluate it, put \(Q_0=M/y\) and
-\[
- p(y)=\frac{Q_0(y)-Q_0(f)G_4(y)/G_4(f)}{y-f},
- \qquad G_4=(y-a)(y-t)(y-v_*)(y-w_*).
-\]
-This is the cubic interpolant of \(M/[y(y-f)]\) on those
-four clocks. The genuine Hermite test of \(Z\) gives
-\(F[2p(a)+ap'(a)]=0\). Using \(2Q_0(a)+aQ_0'(a)=0\)
-and \(t=a/2\) yields
-\[
- \frac{(a-v_*)(a-w_*)(a/2)}
-      {(f-t)(f-v_*)(f-w_*)}
- =\frac{a^3}{f(6f^2-15af+10a^2)}.
-\]
-All divisors are nonzero by distinctness and the definite
-quadratic. Combining with (1), let \(B=2a^2(f-a/2)f\)
-and \(D_*=F(6f^2-9af-a^2)+af(11a-6f)I_1\). The
-exact factor \(f-a\ne0\) cancels and gives
-\[
- v_*w_*=BF/D_*,\qquad v_*+w_*=a+BI_1/D_*.
-\]
-The undivided \(D_*v_*w_*=BF\ne0\) guards the denominator.
+### A placement-independent original tap
 
-For the exact two-polynomial check, interpolate \(L_6/D_5\)
-at \(a,t=a/2\) in the already established reflected endpoint
-pencil; \(D_5(a)D_5(t)\ne0\). Let
-\(K(y)=k_4y^4+\cdots+k_0\) be the primitive integer
-scaling of
+The cost-three residual is in \(hP_1(Y)\): \(L_3\subset L_4=hP_2\)
+and its \(Y\)-mark is in \(L_4\), ruling out a quadratic term
+at six active labels. The measured sixth distinct active read
+at physical 12 makes all five later labels, in particular
+\(u,t,v_*,w_*\), active for \(h\). At the raw stage of the
+pole \(a\), \(V\) and \(U_A\) vanish and the \(h\)-read is
+nonzero by the inlet. Therefore, for a
+constant \(\mu\) and affine \(R_1\),
+\[
+ V=[\beta(Y-a/2)+\mu h](Y-a),\qquad
+ U_A=\beta L+h(Y-a)R_1(Y).
+\]
+The polynomial \(D_2(y)=4(y-a/2)R_1(y)-\mu y(y-a)\)
+vanishes at \(u,t\) by the zeros of both rows there. At a
+raw read the two zeros instead give \(\mu=R_1(u)=0\).
+It is nonzero: if \(\mu\ne0\), test \(a/2\); otherwise
+\(R_1\ne0\) from \(U_A=0\) at 18 and \(\beta_{18}L(t)\ne0\).
+Thus \(D_2=\delta(y-u)(y-t)\) with \(\delta\ne0\), and
+\(2aR_1(a)=D_2(a)\ne0\).
+
+Put \(B(y)=(y-v_*)(y-w_*)\), \(J_4(y)=(y-u)(y-t)B(y)\),
+\(M=\mathcal J L,\ Q_0=M/y\), and
+\(c_0=R_1(a)Q_0(a)/J_4(a)\ne0\) (here \(Q_0(a)=a^3/120\)).
+The genuine \(U_A A=\beta M+hR_3+c_*\sigma\) is supported
+through 11: the correction is in \(\operatorname{Ann}E_6\)
+by the weighted primitive and \(hP_2 A E_6=0\).
+The \(\sigma\)-term is zero off the pole. At the four offpole zeros \(u,t,v_*,w_*\), a living read
+gives \(R_3=4R_1Q_0/(y-a)\) from \(U_A=U_A A=0\);
+at a raw read both \(R_1,R_3\) are zero. Interpolation gives
+\[
+ R_3(y)=4\,[R_1(y)Q_0(y)-c_0J_4(y)]/(y-a).
+\]
+This is a polynomial. Define
+\[
+ q(y)=\frac{4(y-a/2)B(y)-\delta Q_0(y)/c_0}{y(y-a)}.
+\]
+At any offpole nonzero clock the two coefficients of \(\beta,h\)
+give the identity of reads
+\[
+ V B(Y)-U_A q(Y)
+    =(U_A A)\frac{\delta(Y-a)}{4Yc_0} .
+\]
+Indeed the \(\beta\)-coefficient on the left is
+\(\delta(y-a)M/(4yc_0)\); the \(h\)-coefficient is
+\(\delta[R_1Q_0-c_0J_4]/(yc_0)\) by \(D_2 B=\delta J_4\).
+In particular it holds at physical 12, where the right side
+is zero, without dividing by either its \(h\) or \(\beta\) read.
+
+The true rows \(U_A\) and \(VB(Y)\) are supported through 12
+(the mark kills 13 and 14), so each sees only the physical
+12 read of \(Ar_0\), namely \(A_{12,11}r_{0,11}\).
+The paid tests cost \(4+6\) and \(5+6\). Put
+\(K_3^\#=(y-a/2)B(y)\) and \(G_4^\#=(y-a)K_3^\#\).
+Their scalar tests are
+\[
+ \int yP\mathcal JG_4^\#=q(f)\int yPM,\qquad
+ q(f)=\frac{f-a}{L(f)}\left[
+ K_3^\#(f)-K_3^\#(a)\frac{Q_0(f)}{Q_0(a)}\right].
+\]
+The second equality follows from \(\delta/(4c_0)=K_3^\#(a)/Q_0(a)\)
+by \(D_2(a)=2aR_1(a)\). Also \(V B(Y)Z=0\) by support,
+and its correction is in \(hP_3\), killing true \(Z\in E_6\).
+The same Hermite calculation as in (1), now with the
+artificial root \(a/2\), gives \(S_*=v_*+w_*=a+(I_1/F)W_*\)
+with \(W_*=v_*w_*\ne0\). No clock is assumed at that root.
+
+In the cofactor scale with common \(a^2\) removed, write \(I=I_1\).
+The replay gives \(\int yPM=a^4f(a-f)/12\). Expanding the
+difference of the two tap tests after multiplying out \(q(f)\)
+gives
+\[
+ \int yP\mathcal JG_4^\#+\tfrac{a^4}3
+   [K_3^\#(f)-K_3^\#(a)f(6f^2-15af+10a^2)/a^3]
+ =-\tfrac{a^2}{12}\{af A_*(S_*-a)+C_*W_*\},
+\]
+where \(A_*=-20a^2+29af-12f^2\) and
+\(C_*=-a^3+22a^2f-30af^2+12f^3\). Hence at either living
+placement the actual necessary equation is
+\[
+                      G=F C_*+af I A_*=0 .
+\]
+
+### Exact elimination when stage 17 is raw
+
+Now \(t=a/2\) is an actual clock by the preceding raw-17 cut.
+In the reflected endpoint pencil, interpolate \(L_6/D_5\)
+at \(a,t\), which are not \(D_5\)-roots. Let
+\(K=k_4y^4+\cdots+k_0\) be the primitive integer scaling of
 \[
  \frac{(a-t)D_5(a)D_5(t)L_6(y)
  -[L_6(t)D_5(a)(a-y)+L_6(a)D_5(t)(y-t)]D_5(y)}
- {a(y-a)(y-t)}.
+ {a(y-a)(y-t)} .
 \]
-The factors in the denominator divide identically, and
-\(K\) has the four distinct nonzero roots \(f,g,v_*,w_*\).
-In particular \(k_0k_4\ne0\). Drop the common \(a^2\)
-from the cofactor \(F,I_1\), which does not change the two
-ratios. Put \(W_n=BF,\ S_n=aD_*+BI_1\), and
-\(G_n=-(f k_4+k_3)D_*-k_4 S_n\). Vieta on
-\(K=k_4(y-f)(y-g)(y^2-(S_n/D_*)y+W_n/D_*)\)
-gives \(g=G_n/(k_4D_*)\) and
+It has roots \(f,g,v_*,w_*\), so \(k_4\ne0\). For
 \[
- \begin{split}
- G_1&=fG_nW_n-k_0D_*^2=0,\\
- G_2&=k_4W_nD_*+G_nS_n-(k_2+fk_3+f^2k_4)D_*^2=0.
- \end{split}
+ S_n=-(k_3+k_4f),\qquad T_n=k_2+k_3f+k_4f^2,\qquad
+ P_n=-(k_1+k_2f+k_3f^2+k_4f^3),
 \]
-The degrees in \(a,f\) are at most \((8,4)\) for \(K(f)\)
-and \((22,14),(24,14)\) for \(G_1,G_2\). Thus the two
-\(f\)-resultants have \(a\)-degree at most 200 and 208.
-
-Both resultants have the **exact** factor \(k_0^2k_4^2\).
-Indeed \(G_i\) each contain \(f^2\): \(F\) contains
-\(f^2\), \(B,D_*,S_n,G_n\) contain \(f\) and \(W_n\)
-contains \(f^3\). This gives \(k_0^2\) by multiplicativity.
-In \(G_i/f^2\) subtract multiples of \(f^8 K(f)\),
-\(f^7 K(f)\) to remove the leading two degrees. With
-\(d_j,w_j,s_j\) the \(f^j\) coefficients of \(D_*,W_n,S_n\),
-the two multipliers for \(G_1/f^2\) are
-\(-d_6w_6,-d_6w_5-d_5w_6-s_6w_6\); those for \(G_2/f^2\)
-are \(-d_6^2,-d_6(s_6+2d_5)\). The new integer
-polynomials have degree at most ten and equal values
-at the roots of \(K(f)\), giving \(k_4^2\) by the
-resultant formula at roots.
-
-The [exact modular replay](erk12-seventh-phase-raw17-living11.py)
-computes the two formal Sylvester resultants modulo 1009
-by interpolation, including specialized degree drops.
-It attains the degree bounds 200 and 208, with modular
-gcd precisely the monic form of \(k_0^2k_4^2\); both
-\(k_0,k_4\) retain their degrees. The reduced integer
-resultants therefore preserve their degrees modulo the
-prime and have coprime reductions. A nonconstant rational
-common factor would retain its degree there, which is
-impossible. Since the actual frame has \(k_0k_4\ne0\),
-\(K(f)=G_1=G_2=0\) would give a common zero of those
-reduced resultants. This closes just the specified
-living-11 branch.
-
-
-## The same guarded repeat cannot have a living physical 12
-
-Keep the guarded raw-17 phase and the actual one-living 11/12
-repeat, now with 11 raw and 12 living. In the preceding notation
-\(u=Y_{17}\) is distinct from \(a,t,v_*,w_*,f\) by the actual
-reverse label census. No further restriction on \(u\) is needed.
-
-Put \(K_3=(y-v_*)(y-w_*)(y-t)\), \(G_4=(y-a)K_3\).
-Both true rows \(U_A\) and \(\beta G_4(Y)\) are supported
-through 12, the latter because all later living reads are at
-its roots or at the terminal reflected zero. On \(Ar_0\in E_6\)
-both see only the same physical tap \(A_{12,11}r_{0,11}\).
-Reversing the scalar primitive integrals gives, at row costs
-four and five,
-\[
- \int yPM=(U_A)_{12} A_{12,11}r_{0,11},\qquad
- \int yP\mathcal JG_4=\beta_{12}G_4(f)A_{12,11}r_{0,11}.
-\]
-Neither requires a scalar read at raw 11.
-
-Write \(U_A=\beta L+hR_2\). Its zeros at raw 15 and raw 17,
-then \(h_{18}=-t\beta_{18}\), give
-\(R_2(y)=\kappa(y-a)(y-u)\),
-\(\kappa=(t-a)/(4(t-u))\ne0\). Its zero living reads at
-\(v_*,w_*,t\) give \(h/\beta=-y(y-a)/(4\kappa(y-u))\)
-there. The true \(U_A A=\beta M+hR_3+c_*\sigma\) is
-supported through 11; the correction follows from the
-weighted primitive on \(E_6\) and \(hP_2 A E_6=0\).
-Its raw 17 zero gives \(R_3(u)=0\).
-At its other three offpole zeros, interpolate the quotient
-by \(y-u\), putting \(Q_0=M/y\):
-\[
- R_3(y)=4\kappa(y-u)
- \frac{Q_0(y)-Q_0(a)K_3(y)/K_3(a)}{y-a}.
-\]
-Here \(K_3(a)\ne0\) and division by \(y-a\) is polynomial.
-The living 12 zero fixes \(h_{12}/\beta_{12}=-M(f)/R_3(f)\)
-with \(R_3(f)\ne0\) since \(M(f)\ne0\). Substitute in \(U_A\):
-\[
- \frac{\beta_{12}G_4(f)}{(U_A)_{12}}
-   =\frac{f-a}{L(f)}
-       \left[K_3(f)-K_3(a)\frac{Q_0(f)}{Q_0(a)}\right].
-\]
-All remaining clock divisors are nonzero. In the cofactor
-scale with common \(a^2\) removed, \(\int yPM=a^4f(a-f)/12\ne0\),
-so \((U_A)_{12}\ne0\) as well.
-
-Use \(S_*=v_*+w_*,W_*=v_*w_*\) and \(I=I_1\) in that scale.
-Equation (1) gives \(S_*=a+(I/F)W_*\). Taking the ratio of the
-two original tap tests and substituting \(Q_0(a)=a^3/120\)
-gives
-\[
- \int yP\mathcal JG_4+\tfrac{a^4}{3}
-       [K_3(f)-K_3(a)f(6f^2-15af+10a^2)/a^3]=0.
-\]
-The replay expands the left side as
-\(-a^2[af(-20a^2+29af-12f^2)(S_*-a)+
-(-a^3+22a^2f-30af^2+12f^3)W_*]/12\).
-Thus since \(W_*F\ne0\), the new equation is
-\[
- G=F(-a^3+22a^2f-30af^2+12f^3)+afI(-20a^2+29af-12f^2)=0.
-\]
-
-Reuse the endpoint quartic \(K\) above. Set
-\(S_n=-(k_3+k_4f),\ T_n=k_2+k_3f+k_4f^2,\
-P_n=-(k_1+k_2f+k_3f^2+k_4f^3)\).
-These are \(k_4(g+S_*),\ k_4(gS_*+W_*),\ k_4gW_*\)
-respectively. The same \(S_*=a+(I/F)W_*\) yields
+Vieta gives \(S_n=k_4(g+S_*),\ T_n=k_4(gS_*+W_*)\),
+\(P_n=k_4gW_*\ne0\). From \(S_*=a+(I/F)W_*\) one gets
 \[
  k_4Fg^2-(S_n-ak_4)Fg+IP_n=0,\qquad
  ak_4Fg^2+(IP_n-T_nF)g+FP_n=0.
 \]
-Put \(E=aI-F,\ D_n=a(S_n-ak_4)F+IP_n-T_nF\).
-Subtracting \(a\) times the first gives \(D_n g=EP_n\).
-Here \(P_n=k_4gW_*\ne0\) and
-\(E=-F(a-v_*)(a-w_*)/W_*\ne0\) by (1), so \(D_n\ne0\).
-Substituting and dividing \(P_n\) gives
+With \(E=aI-F,\ D_n=a(S_n-ak_4)F+IP_n-T_nF\),
+subtracting \(a\) times the first equation from the second
+gives \(D_n g=EP_n\). By (1),
+\(E=-F(a-v_*)(a-w_*)/W_*\ne0\), so \(D_n\ne0\).
+Substitute and divide \(P_n\) to obtain
 \[
- B_*=k_4FE^2P_n-(S_n-ak_4)F E D_n+I D_n^2=0.
+ B_*=k_4FE^2P_n-(S_n-ak_4)FE D_n+I D_n^2=0 .
 \]
-Consequently \(K(f),G/f,B_*\) vanish, with bidegrees at most
-\((8,4),(8,6),(31,18)\) in \(a,f\); \(G/f\) is integral and
-\(f\ne0\). The [same exact modular replay](erk12-seventh-phase-raw17-living11.py)
-checks the two formal Sylvester norms with \(K(f)\). Modulo
-1009 they attain the degree bounds 80 and 268 and have
+Then \(K(f),G/f,B_*\) vanish, with bidegrees at most
+\((8,4),(8,6),(31,18)\) in \(a,f\); \(G/f\) is integral
+and \(f\ne0\). The [exact modular replay](erk12-seventh-phase-raw17-living11.py)
+checks the formal Sylvester norms with \(K(f)\). Modulo
+1009 they attain their degree bounds 80 and 268 and have
 gcd 1. Since the first norm retains its degree, any common
 rational factor would retain its degree too, impossible.
 
-Together the two actual taps require stage 17 living in this
-guarded one-living 11/12 repeat. This does not exclude the
-remaining living-17 phase or alter the unrestricted interval.
+Thus stage 17 must live in this guarded one-living 11/12
+repeat. The tap is a necessary condition in the complementary
+phase, not an exclusion of it or a change to unrestricted ERK12.
+For the historical separate tap proofs and older exact checks,
+see the pinned revisions 236c53a104e48723dc978e2ed43d4fb7f408ef76
+and 88a9c7375187119895107af14806ea820323c94b.

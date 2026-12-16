@@ -6713,3 +6713,81 @@ active dead remain in the suffix, so at least \(7-h\)
 are strictly before \(\ell\), hence before \(s_0\).
 These are support restrictions in this rank-four distinct-unit
 case, with no all-lives-first assumption and no chart closure.
+
+### 15.31. A signed first-receiver mask excludes one proper triple
+
+Keep the pinned real width-twenty mask of §15 with \(i_a=8\).
+The two excess occurrences among the seven preceding dead
+rows cannot both be at a single proper shared clock \(\mu\) if
+either \(\mu\) is not the first nonzero forward clock or
+\(F_4^+=\operatorname{span}(d,Cd)\), with \(d=d^+\).
+There is no numerical order hypothesis or late-inventory
+hypothesis. Only the stated early proper-triple scope is used.
+
+**Signed mask identity.** In an actual crop with seed \(\mathbf1\), let
+\(\beta^{\mathsf T}\) be its last row at clock \(a\), with
+scalar pools \(\omega_\xi\) on the clock hull \(H\).
+The row \(\mathfrak w=\beta^{\mathsf T}A-
+(\beta\odot(a-c))^{\mathsf T}\) has clock sums
+\(\kappa/H'(\xi)\) when the paid scalar tests give
+\(\deg H-1\) zero moments. Here \(\kappa\) is set by the actual
+last column. If a paid mask \(L\) kills all repeats and leaves
+three proper singleton labels \(B\) from a nonzero cubic
+cofactor \(\Gamma/P'\), \(P=L P_B\), its remaining test is
+\[
+       \sum_{\xi\in B}\frac{1}{U_\xi P_B'(\xi)}=0,\qquad
+       U_\xi=\omega_\xi H'(\xi).
+\]
+The singleton weights must be nonzero. For
+\(H=X(X-a)L P_B\), put \(e_\xi=U_\xi/P_B'(\xi)\).
+They are the three-node interpolatory weights for the signed
+density \(t(t-a)L(t)\) on \([0,a]\). For the evaluation matrix
+\(V\) of \(1,X,X^2\) on \(B\), the inverse bottom-right entry
+of \(G=V^{\mathsf T}\operatorname{diag}(e)V\) is the
+displayed sum: the last row of \(V^{-1}\) is \(1/P_B'(\xi)\).
+The same entry is \((M_0M_2-M_1^2)/\det G\), where \(M_k\)
+are the signed moments, since interpolation is exact through
+degree two. This identity needs no sign assumption.
+
+**Actual first receiver.** Its six scalar labels are
+\(0,a\) and the four proper shared clocks, with hull
+\(H=X(X-a)P\), by §§15.1–2. All seeds are one. The true
+\(F_6^+\) is dead, so \(\beta\) integrates word inputs through
+grade five. The proper cubic pools annihilate powers zero
+through two (the origin and current cubic vanish), hence
+are \(\Gamma/P'(\xi)\). They are nonzero if the first
+nonzero clock \(u\) is unpaired, since \(d_u=u^3/6\) and its
+cardinal weight is nonzero. Under cyclic fourths, the
+grade-four discrepancy of \(X(X-u)(X-v)\) at the first two
+distinct nonzero clocks \(u,v\) instead gives nonzero
+\(d_u,d_v\) by its exact primitive and the guard below;
+at least one is unpaired.
+
+For this crop the five scalar \(\mathfrak w\)-tests through
+degree four are paid by \(\int_0^a Jp=\int_0^a(a-t)p\),
+and \(\kappa=\omega_a^2H'(a)\). The test
+\(\mathfrak w(C-\mu)d=0\) uses inputs through grade five
+and kills the entire proper triple. The origin and current
+reads of \(d\) are zero. At each proper singleton the
+contribution is
+\(\kappa\,\Gamma\,(\xi-\mu)/(H'(\xi)\omega_\xi P'(\xi))\),
+so the test reduces to the signed mask identity. For
+\(L=X-\mu\) and \(r=\mu/a\), its determinant is
+\[
+       M_0M_2-M_1^2
+       =\frac{a^{10}}{3600}(5r^2-5r+1).
+\]
+
+One residue proves every required nonvanishing. The proper
+clocks are roots of \(D(X)\equiv4(X-3)^6\bmod5\), with
+leading coefficient \(429\) a unit. At any place of the
+splitting field over 5 they are integral and reduce to 3.
+Thus \(u-2v,v-2u\) and \(5r^2-5r+1\) are nonzero. For
+any proper singleton or the current label \(a\), the
+cardinal numerator has the form \(J(X\prod_{i=1}^4(X-x_i))(a)\)
+with all \(x_i\) proper. In five times this integral only
+the denominator-five term survives modulo the place: its
+value is \(-(\sum_i x_i)a^5\ne0\). All actual hull derivatives
+are nonzero. This gives \(\kappa\ne0\) and nonzero singleton
+weights, and the signed test contradicts the determinant
+without a split replay.

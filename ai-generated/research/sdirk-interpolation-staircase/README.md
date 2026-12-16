@@ -55,6 +55,12 @@ field-size hypotheses of that construction. With $\gamma=1$ the
 construction also works over $\mathbb Z[1/p!]$, and base change
 preserves the cleared failure of the next bush.
 
+For diagonal $1$, the separate [written selective-pins construction](../rational-sdirk-two-order/selective-pins/README.md)
+reduces the bound to $3p^2/8+O(p)$ over paid rings and $p^2/4+O(p)$
+over paid fields or semilocal rings. These bounds have exact replays,
+not the Lean verification below; the construction does not support a
+prescribed nonunit diagonal.
+
 **Verification.** The [Lean construction](../../lean/RKCert/ReviewedNative/SDIRKInterpolationLayer.lean)
 proves `exists_exactOrder` over every nontrivial commutative ring with
 `p!` a unit. It constructs the cardinal coefficient tables, the

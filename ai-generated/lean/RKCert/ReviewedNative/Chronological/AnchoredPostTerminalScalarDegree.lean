@@ -16,10 +16,8 @@ open Matrix Module Polynomial Reverse
 
 set_option maxHeartbeats 1600000
 
-/-- The maximal proper terminal degree and the cleared monic shift
-are obtained on that same plane at preceding head rank g−1. Both
-no-deletion and late-pivot profiles use the same degree proof. -/
-theorem ResidualBand.anchored_post_terminal_low_head_rank_scalar_degree
+/-- At the paid unchanged terminal cut, all preceding allocations share the actual maximal degree and cleared scalar shift. -/
+theorem ResidualBand.anchored_post_terminal_scalar_degree
     {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
     (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
     (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
@@ -29,13 +27,11 @@ theorem ResidualBand.anchored_post_terminal_low_head_rank_scalar_degree
     let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let Y := C₀ ⊓ annih P.W
     let e := rowEnd T₀ Y
-    let a := e (g-2)+1
     let b := e (g-1)
     let h := g*g+3*g
     let c := g*g+5*g
     let hc : h≤c := by dsimp only [h,c]; omega
     rowIngress T₀ 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
-    finrank K (prefixErrors P.W a)=g-1 →
     let I := PhysicalPrefix (d+1) c
     let W := prefixErrors P.W c
     let D := prefixPrimitive P.primitiveMatrix P.W c
@@ -81,11 +77,11 @@ theorem ResidualBand.anchored_post_terminal_low_head_rank_scalar_degree
             RatFunc.C μ • rationalRead Q'.toMatrix' (parameterShiftVec I (1:K) (ρ ∘ p)) ∧
           ρ (X+C (q:K)) • rationalRowShift G f=(RatFunc.X*RatFunc.C μ) • f := by
   classical
-  intro T₀ C₀ Y e a b h c hc short cut rankA I W D T H hdim t L Q' D' T' τ
+  intro T₀ C₀ Y e b h c hc short cut I W D T H hdim t L Q' D' T' τ
   obtain ⟨J,ontoJ,split,r,U,G,rows,pos,full,unit,apart,pivot,regU,regG,pen,trans,chain,zero,sep,
       one,rankChain,p,f,_,_,_,_,_,_,μ,ε,_,_,fNZ,μNZ,outer,_,_,_,bezout,scalar⟩ :=
-    P.anchored_post_terminal_low_head_rank_primitive_polynomial_profile
-      anchor origin units endUnit top tri large width short cut rankA
+    P.anchored_post_terminal_primitive_polynomial_profile
+      anchor origin units endUnit top tri large width short cut
   let flag := P.anchored_rows (e := 0) tri origin top
   have cn : c≤d+1 := cut ▸ (rowEnd_le (T := T₀) (Y := Y) (g+1))
   have endRank := P.first_deficient_terminal_rank_of_cut tri origin top cut
@@ -172,6 +168,73 @@ theorem ResidualBand.anchored_post_terminal_low_head_rank_scalar_degree
     exact cleared
   · rw [← shiftEq]
     exact scalar
+
+/-- The maximal proper terminal degree and the cleared monic shift
+are obtained on that same plane at preceding head rank g−1. Both
+no-deletion and late-pivot profiles use the same degree proof. -/
+theorem ResidualBand.anchored_post_terminal_low_head_rank_scalar_degree
+    {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (width : d+2=2*g*g+5*g) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C₀ ⊓ annih P.W
+    let e := rowEnd T₀ Y
+    let a := e (g-2)+1
+    let b := e (g-1)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
+    finrank K (prefixErrors P.W a)=g-1 →
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H := D.ker ⊓ T.ker
+    let hdim := finrank K H
+    let t := g-hdim
+    let L := (Module.finBasis K ((I → K) ⧸ W)).equivFun
+    let Q' := L.toLinearMap.comp W.mkQ
+    let D' := L.toLinearMap.comp D
+    let T' := L.toLinearMap.comp T
+    let τ := algebraMap K (RatFunc K)
+    ∃ J : (I → K) →ₗ[K] (Fin hdim → K), Function.Surjective J ∧ IsCompl J.ker H ∧
+      ∃ (r : ℕ) (U : Matrix I (Fin r) (RatFunc K)) (G : Matrix (Fin r) (Fin r) (RatFunc K))
+        (rows : Fin r ↪ PhysicalPrefix (d+1) h),
+        0<r ∧ Function.Injective U.mulVecLin ∧ IsUnit G ∧
+        Disjoint ((rationalRead D'.toMatrix').ker ⊓ (rationalRead T'.toMatrix').ker)
+          (LinearMap.range U.mulVecLin) ∧
+        U.submatrix (rows.trans (physicalPrefixInclusion hc)) id=1 ∧
+        (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) ∧
+        (∀ i j, (G i j).intDegree≤0) ∧
+        (∀ j, (fun i => U i j)∈rationalPencilKernel T'.toMatrix' D'.toMatrix' 0) ∧
+        Q'.toMatrix'.map τ*U.map (parameterShift (1:K))*G=T'.toMatrix'.map τ*U ∧
+        (∃ V : Matrix (Fin (t+1) × I) (Fin r) (RatFunc K),
+          let A := shiftedChainPencil (t := t) Q' T' D' J
+          LinearMap.range V.mulVecLin=(A.map (algebraMap K[X] (RatFunc K))).mulVecLin.ker ∧
+          V.submatrix (fun i => (Fin.last t,i)) id=U.map (parameterShift (t:K))) ∧
+        (finrank K (prefixErrors P.W b)=g-1 → ∃ bc : b≤c,
+          U.submatrix (physicalPrefixInclusion bc) id=0) ∧
+        Disjoint (prefixPrimitive P.primitiveMatrix P.W h).ker (prefixErrors P.W h) ∧
+        r=1 ∧
+        (let A := shiftedChainPencil (t := t) Q' T' D' J
+         finrank (RatFunc K) (A.map (algebraMap K[X] (RatFunc K))).mulVecLin.ker=1) ∧
+        let ρ := algebraMap K[X] (RatFunc K)
+        ∃ (p : I → K[X]) (f : Fin r → RatFunc K) (j : I) (μ : K),
+          let q := (p j).natDegree
+          h≤j.val.val ∧ P.x j.val=μ ∧ μ≠0 ∧ f≠0 ∧ 2≤q ∧
+          U=vecMulVec (ρ ∘ p) f ∧
+          (∀ i, (p i).natDegree≤q) ∧ (∀ i, i.val.val<h → (p i).natDegree+2≤q) ∧
+          (∃ u : I → K[X], ∑ i, u i*p i=1) ∧
+          (ρ ∘ p)∈rationalPencilKernel T'.toMatrix' D'.toMatrix' 0 ∧
+          ρ (X+C (q:K)) • rationalRead D'.toMatrix' (ρ ∘ p)=
+            RatFunc.C μ • rationalRead Q'.toMatrix' (parameterShiftVec I (1:K) (ρ ∘ p)) ∧
+          ρ (X+C (q:K)) • rationalRowShift G f=(RatFunc.X*RatFunc.C μ) • f := by
+  intro T₀ C₀ Y e a b h c hc short cut _
+  exact P.anchored_post_terminal_scalar_degree anchor origin units endUnit top tri large width short cut
 
 /-- In the same shorter no-deletion plane, a proper terminal row
 attains maximal polynomial degree, two above the head. The cleared

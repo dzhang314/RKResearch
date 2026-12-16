@@ -119,10 +119,8 @@ private theorem ResidualBand.anchored_full_paid_joint_dead_bound
 
 set_option maxHeartbeats 1600000
 
-/-- Exclude the shorter first-deficient bank with unchanged terminal
-cut and preceding head error rank g−1. This includes no deletion
-and the literal late pivot, with the same scalar collision policy. -/
-theorem ResidualBand.anchored_post_terminal_low_head_rank_no_bank
+/-- A shorter first-deficient bank with unchanged terminal cut is impossible in every preceding allocation, under the explicit scalar sample collision policy. -/
+theorem ResidualBand.anchored_post_terminal_no_bank
     {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
     (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
     (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
@@ -132,17 +130,15 @@ theorem ResidualBand.anchored_post_terminal_low_head_rank_no_bank
     let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let Y := C₀ ⊓ annih P.W
     let e := rowEnd S Y
-    let a := e (g-2)+1
     let c := g*g+5*g
     rowIngress S 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
-    finrank K (prefixErrors P.W a)=g-1 →
     let I := PhysicalPrefix (d+1) c
     let D := prefixPrimitive P.primitiveMatrix P.W c
     let T := prefixClock P.x P.W c
     let H : Submodule K (I → K) := D.ker ⊓ T.ker
     ((∀ k : ℕ, 0<k → k≤2*d → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) → False := by
   classical
-  intro S C₀ Y e a c short cut rankA I D T H policy
+  intro S C₀ Y e c short cut I D T H policy
   let h := g*g+3*g
   let W := prefixErrors P.W c
   let t := g-finrank K H
@@ -153,8 +149,8 @@ theorem ResidualBand.anchored_post_terminal_low_head_rank_no_bank
   let τ := algebraMap K[X] (RatFunc K)
   obtain ⟨J,ontoJ,split,r,U,_,_,_,_,_,_,_,_,_,_,_,chain,_,_,_,rankChain,
     p,f,j,μ,_,_,μNZ,fNZ,q₂,outer,deg,head,⟨u,bezout⟩,pen,scalar,_⟩ :=
-    P.anchored_post_terminal_low_head_rank_scalar_degree anchor origin units endUnit top tri large
-      width short cut rankA
+    P.anchored_post_terminal_scalar_degree anchor origin units endUnit top tri large
+      width short cut
   let A := shiftedChainPencil (t := t) Q' T' D' J
   let E := (A.map τ).mulVecLin.ker
   obtain ⟨V,span,last⟩ := chain
@@ -186,6 +182,31 @@ theorem ResidualBand.anchored_post_terminal_low_head_rank_no_bank
   exact P.anchored_post_terminal_debit_no_bank_of_scalar_profile anchor origin units top tri
     large width J ontoJ L flat paid.ge half split policy p u j v μ μNZ q₂ deg head bezout pen scalar
     (LinearMap.mem_ker.mp vm) line profile
+
+/-- Exclude the shorter first-deficient bank with unchanged terminal
+cut and preceding head error rank g−1. This includes no deletion
+and the literal late pivot, with the same scalar collision policy. -/
+theorem ResidualBand.anchored_post_terminal_low_head_rank_no_bank
+    {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (width : d+2=2*g*g+5*g) :
+    let S := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C₀ ⊓ annih P.W
+    let e := rowEnd S Y
+    let a := e (g-2)+1
+    let c := g*g+5*g
+    rowIngress S 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
+    finrank K (prefixErrors P.W a)=g-1 →
+    let I := PhysicalPrefix (d+1) c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H : Submodule K (I → K) := D.ker ⊓ T.ker
+    ((∀ k : ℕ, 0<k → k≤2*d → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) → False := by
+  intro S C₀ Y e a c short cut _
+  exact P.anchored_post_terminal_no_bank anchor origin units endUnit top tri large width short cut
 
 /-- At the unchanged terminal cut, the shorter first-deficient bank
 with one not-yet-visible preceding error is impossible. The same

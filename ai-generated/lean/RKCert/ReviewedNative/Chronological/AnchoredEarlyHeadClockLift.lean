@@ -19,17 +19,16 @@ variable {K : Type*} [Field K]
 
 set_option maxHeartbeats 1100000
 
-/-- In the equal-error, full-visible preceding allocation, the
-first-jet-normalized terminal transfer supplies the head clock
-lift for its actual preceding invisible error. It also certifies
-that the deleted pivot's constant row is live. No lift or live
-residue is assumed separately. -/
-theorem ResidualBand.first_deficient_early_head_clock_lift_of_two
-    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [Nonempty β]
+/-- The early head clock lift needs only the actual restriction
+line and a nonzero constant clock-error residue on a right
+eigendirection of this same regular transfer. At the paid terminal
+cut it does not depend on the width or a second transfer. -/
+theorem ResidualBand.first_deficient_early_head_clock_lift_at_terminal_cut_of_witness
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β]
     {d g : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
+    (large : 2≤g)
     (a b : ℕ) (ab : a≤b)
     (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) a) :
     let T₀ := P.bandTransport.vecMulLinear
@@ -42,39 +41,29 @@ theorem ResidualBand.first_deficient_early_head_clock_lift_of_two
     let x := fun i : I => P.x i.val
     a=e (g-2)+1 →
     b=e (g-1) →
-    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
     finrank K (prefixErrors P.W a)=g →
     finrank K (prefixErrors P.W b)=g →
     w∈annih (rowGraph T₀ 0 b) →
     w p.val≠0 →
     ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
       (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
-    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
     let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
     let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
     (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
     (∀ i j, (G i j).intDegree≤0) →
     (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
-    Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K))*G=
-      T.map (algebraMap K (RatFunc K))*U →
-    (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
-    (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
-      ∑ k, P.primitiveMatrix i.val k.val • U k∈regularRationalRows K β) →
-    (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
-    let V₂ := properQuadraticLeading x U
-    let G₀ := regularTransferLeading G
-    let G₁ := regularTransferFirstJet G
-    Function.Injective V₂.mulVecLin →
-    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
-    (∀ (ξ : K) (z : β → K), G₀ *ᵥ z=ξ • z →
-      ∀ i, x i.val=ξ → (V₂ *ᵥ (G₁ *ᵥ z)) i=-(2*ξ)*(V₂ *ᵥ z) i) →
+    (∃ (ξ : K) (z : β → K), regularTransferLeading G *ᵥ z=ξ • z ∧
+      let eC : I → K := fun i =>
+        (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z
+      eC∈prefixErrors P.W c ∧ eC≠0) →
     (∃ wX∈P.W, ∀ i : PhysicalPrefix (d+1) a, P.x i.val*w i.val=wX i.val) ∧
     ∃ ac : a≤c, (fun j => infinityResidue (U (physicalPrefixInclusion ac p) j))≠0 := by
   classical
-  intro T₀ C₀ e h c hc I x ha hb short rankA rankB invis wp L U G Q D T regHead regG pen tr
-    shift prim cap V₂ G₀ G₁ inj law matching
-  have lg : 2≤g := by omega
-  have ehead := (P.first_deficient_block tri origin top lg near short).2.1
+  intro T₀ C₀ e h c hc I x ha hb short cut rankA rankB invis wp L U G D T regHead regG pen witness
+  have paid := P.first_deficient_terminal_rank_of_cut tri origin top cut
+  have raw := P.first_deficient_block_of_terminal_rank tri origin top large short paid
+  have ehead := raw.2.1
   change e g+1=h at ehead
   have bh : b≤h := by
     rw [hb,← ehead]
@@ -88,18 +77,16 @@ theorem ResidualBand.first_deficient_early_head_clock_lift_of_two
   let rb := physicalPrefixRestriction (K := K) (n := d+1) ab
   let wA : A → K := fun i => w i.val
   have wa0 : wA≠0 := fun eq => wp (congrFun eq p)
-  have headLine := P.first_deficient_preceding_primitive_head_line_of_two origin top tri large near a b ab w hw
-    ha hb short rankA rankB invis wa0
-  obtain ⟨ξ,z,_,eig,err,notZero⟩ :=
-    P.first_deficient_terminal_clock_error_witness_of_two origin top tri large near short L U G
-      regHead regG tr shift prim cap inj law matching
+  have headLine := P.first_deficient_preceding_primitive_head_line_at_terminal_cut origin top tri large a b ab w hw
+    ha hb short cut rankA rankB invis wa0
+  obtain ⟨ξ,z,eig,err,notZero⟩ := witness
   let E : I → β → K := fun i j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)
   let eC : I → K := fun i => E i ⬝ᵥ z
   obtain ⟨w0,hw0,err0⟩ := err
   change (fun i : I => w0 i.val)=eC at err0
   have errHead : (fun i : A => eC (iA i))≠0 := by
     intro zero
-    have rankW : finrank K P.W=g := (P.first_deficient_block tri origin top lg near short).1
+    have rankW : finrank K P.W=g := raw.1
     let RR : (Fin (d+1) → K) →ₗ[K] (A → K) :=
       LinearMap.funLeft K K (Subtype.val : PhysicalPrefix (d+1) a → Fin (d+1))
     let r := RR.domRestrict P.W
@@ -187,6 +174,67 @@ theorem ResidualBand.first_deficient_early_head_clock_lift_of_two
       rw [zero,zero_dotProduct]
     have scale : uA p=q*w p.val := (congrFun qeq p).symm
     exact (mul_ne_zero q0 wp) (scale.symm.trans unseen)
+
+/-- In the equal-error, full-visible preceding allocation, the
+first-jet-normalized terminal transfer supplies the head clock
+lift for its actual preceding invisible error. It also certifies
+that the deleted pivot's constant row is live. No lift or live
+residue is assumed separately. -/
+theorem ResidualBand.first_deficient_early_head_clock_lift_of_two
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [Nonempty β]
+    {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
+    (a b : ℕ) (ab : a≤b)
+    (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) a) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    finrank K (prefixErrors P.W a)=g →
+    finrank K (prefixErrors P.W b)=g →
+    w∈annih (rowGraph T₀ 0 b) →
+    w p.val≠0 →
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
+    Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K))*G=
+      T.map (algebraMap K (RatFunc K))*U →
+    (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
+    (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
+      ∑ k, P.primitiveMatrix i.val k.val • U k∈regularRationalRows K β) →
+    (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
+    let V₂ := properQuadraticLeading x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ (ξ : K) (z : β → K), G₀ *ᵥ z=ξ • z →
+      ∀ i, x i.val=ξ → (V₂ *ᵥ (G₁ *ᵥ z)) i=-(2*ξ)*(V₂ *ᵥ z) i) →
+    (∃ wX∈P.W, ∀ i : PhysicalPrefix (d+1) a, P.x i.val*w i.val=wX i.val) ∧
+    ∃ ac : a≤c, (fun j => infinityResidue (U (physicalPrefixInclusion ac p) j))≠0 := by
+  intro T₀ C₀ e h c hc I x ha hb short rankA rankB invis wp L U G Q D T regHead regG pen tr
+    shift prim cap V₂ G₀ G₁ inj law matching
+  have cut := (P.first_deficient_block tri origin top large near short).2.2.1
+  obtain ⟨ξ,z,_,eig,err,live⟩ :=
+    P.first_deficient_terminal_clock_error_witness_of_two origin top tri large near short L U G
+      regHead regG tr shift prim cap inj law matching
+  exact P.first_deficient_early_head_clock_lift_at_terminal_cut_of_witness origin top tri large
+    a b ab w hw p ha hb short cut rankA rankB invis wp L U G regHead regG pen
+    ⟨ξ,z,eig,err,live⟩
 
 theorem ResidualBand.first_deficient_early_head_clock_lift
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [Nonempty β]

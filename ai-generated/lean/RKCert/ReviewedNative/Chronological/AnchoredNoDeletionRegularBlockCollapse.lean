@@ -198,27 +198,9 @@ theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses_at_term
   classical
   intro T₀ C₀ e h c hc I x ha hb short cut rankB L U G Q D T τ regHead regG
     rationalUnit pen tr lower V₂ V₁ G₀ G₁ inj unit law jet
-  let flag := P.anchored_rows (e := 0) tri origin top
-  have cn : c≤d+1 := cut ▸ (rowEnd_le (T := T₀) (Y := C₀ ⊓ annih P.W) (g+1))
-  have inc : e (g+1)+0≤d+1 := by rw [Nat.add_zero,cut]; exact cn
-  have endPaid := flag.paid (e (g+1)) inc
-  change e (g+1)+0≤rowKappa T₀ C₀ 0 (e (g+1))+(g+1) at endPaid
-  have endRank : g*g+4*g≤rowKappa T₀ C₀ 0 (e (g+1))+1 := by
-    rw [Nat.add_zero,cut] at endPaid
-    rw [cut]
-    change g*g+5*g≤rowKappa T₀ C₀ 0 c+(g+1) at endPaid
-    omega
-  obtain ⟨_,pc,levelA,flat₂,qa,qb,ingress,_,_,_,_,entry₂,_,paid₂,_⟩ :=
-    flag.first_deficient_cuts_of_terminal_rank large endRank short
-  have hcut : e g+1=h := by
-    have count := (P.weak_plateau_detection tri origin top (Nat.succ_pos _) pc
-      (rowEnd_le _) flat₂ paid₂.ge le_rfl (pc.trans (rowEnd_le _))).2.1
-    change rowKappa T₀ C₀ 0 (e g+1)+g+1=e g+1 at count
-    change rowKappa T₀ C₀ 0 (e g+1)=g*g+2*g-1 at entry₂
-    rw [entry₂] at count
-    have pos : 0<g*g := Nat.mul_pos (by omega) (by omega)
-    dsimp only [h]
-    omega
+  have endRank := P.first_deficient_terminal_rank_of_cut tri origin top cut
+  have hcut : e g+1=h :=
+    (P.first_deficient_block_of_terminal_rank tri origin top large short endRank).2.1
   have bh : b≤h := by
     rw [hb,← hcut]
     exact (rowEnd_mono (T := T₀) (Y := C₀ ⊓ annih P.W) (Nat.sub_le g 1)).trans (Nat.le_succ _)
@@ -253,64 +235,20 @@ theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses_at_term
     exact rational_clock_no_two_lower_grades _ _ _ G regG (P.x i.val) (UB i) k rowCap
       ⟨j,nz,deg⟩ tiny guard inj unit law jet
   have a0 : 0<a := by rw [ha]; exact Nat.succ_pos _
-  have last : b≤d+1 := hb ▸ rowEnd_le _
-  obtain ⟨lowRank,monoRank,_,_,_,size⟩ :=
+  obtain ⟨lowRank,monoRank,_,_,_,_⟩ :=
     P.first_deficient_preceding_error_dimensions_at_terminal_cut origin top tri large short cut
   change g-1≤finrank K (prefixErrors P.W (e (g-2)+1)) at lowRank
   change finrank K (prefixErrors P.W (e (g-2)+1))≤finrank K (prefixErrors P.W (e (g-1))) at monoRank
-  change e (g-1)=(e (g-2)+1)+2*(g-1)+
-    (finrank K (prefixErrors P.W (e (g-1)))-finrank K (prefixErrors P.W (e (g-2)+1))) at size
   rw [← ha] at lowRank
   rw [← ha,← hb,rankB] at monoRank
   have rankA : finrank K (prefixErrors P.W a)=g-1 := le_antisymm monoRank lowRank
   have equal := rankA.trans rankB.symm
-  rw [← ha,← hb,equal,Nat.sub_self,add_zero] at size
-  have ge : g-2+1=g-1 := by omega
-  have present : e (g-2)<e (g-2+1) := by
-    rw [ge,← hb]
-    change e (g-2)+1≤b
-    rwa [← ha]
-  obtain ⟨_,levelB,_,_,_,_,_⟩ := flag.weak_block present
-  change rowLevel T₀ (C₀ ⊓ annih P.W) 0 (e (g-2)+1)=g-1 at levelA
-  change rowLevel T₀ (C₀ ⊓ annih P.W) 0 (e (g-2+1))=g-2+1 at levelB
-  rw [← ha] at levelA
-  rw [ge,← hb] at levelB
-  have flat := levelA.trans levelB.symm
-  change rowKappa T₀ C₀ 0 (e (g-2)+1)=(g-1)*(g-1) at qa
-  change rowKappa T₀ C₀ 0 (e (g-1))=g*g-1 at qb
-  change rowIngress T₀ 0 (e (g-2)+1) (e (g-1))=g-1 at ingress
-  rw [← ha] at qa
-  rw [← hb] at qb
-  rw [← ha,← hb] at ingress
-  have sq : (g-1)*(g-1)+2*(g-1)+1=g*g := by
-    calc
-      _ = ((g-1)+1)*((g-1)+1) := by ring
-      _ = _ := by rw [Nat.sub_add_cancel (by omega : 1≤g)]
-  have dense : rowKappa T₀ C₀ 0 b=rowKappa T₀ C₀ 0 a+2*(g-1) := by
-    rw [qa,qb,← sq,Nat.add_sub_cancel]
-  let J := PhysicalInterval (d+1) a b
-  let B' : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
-  let y := fun i : J => P.x i.val
-  have topDim : finrank K (⊤ : Submodule K (J → K))=2*(g-1) := by
-    have card : Fintype.card J=b-a := physical_block_card ab last
-    rw [finrank_top,finrank_fintype_fun_eq_card,card,size,Nat.add_sub_cancel_left]
-  obtain ⟨_,img,kernel,dim,comm⟩ := AnchoredRows.full_block_in_carrier P.x T₀ P.primitiveMatrix
-    flag tri a0 ab last flat dense ingress.le ⊤ le_top le_top topDim
-  rw [Submodule.map_top] at img
-  rw [top_inf_eq] at kernel
-  have commute (v : J → K) : B'.vecMulLinear (y*v)=y*B'.vecMulLinear v :=
-    sub_eq_zero.mp (LinearMap.mem_ker.mp (comm (show v∈(⊤ : Submodule K (J → K)) from Submodule.mem_top)))
-  obtain ⟨full,dimBlock,commuteCol⟩ := full_block_columns B' y
-    ⟨kernel.trans img.symm,kernel ▸ dim,commute⟩
-  let R := physicalPrefixRestriction (K := K) (n := d+1) ab
-  let DB := prefixPrimitive P.primitiveMatrix P.W b
-  have dimDB : finrank K DB.ker=g-1 :=
-    (P.anchored_prefix_primitive_duality origin top tri (a0.trans_le ab) last).2.1.trans rankB
-  have low := physicalPrefix_block_kernel_finrank_le_supported P.primitiveMatrix tri P.W ab a0
-  have dimSupp : finrank K DB.ker≤finrank K (DB.ker ⊓ R.ker : Submodule K (B → K)) :=
-    dimDB ▸ (dimBlock ▸ low)
-  have eqSupp : DB.ker ⊓ R.ker=DB.ker := Submodule.eq_of_le_of_finrank_le inf_le_left dimSupp
-  have support : DB.ker≤R.ker := eqSupp ▸ inf_le_right
+  obtain ⟨full,_,commuteCol⟩ :=
+    P.first_deficient_preceding_full_of_equal_errors_at_terminal_cut origin top tri large
+      a b ha hb short cut equal
+  have support :=
+    P.first_deficient_preceding_supported_kernel_without_deletion_at_terminal_cut origin top tri large
+      a b ab ha hb short cut rankA rankB
   exact ⟨bc,regular_supported_preceding_block_zero P.primitiveMatrix tri P.x P.W ab a0
     equal support UB G rationalUnit regG regUB guard full commuteCol step.1 step.2⟩
 

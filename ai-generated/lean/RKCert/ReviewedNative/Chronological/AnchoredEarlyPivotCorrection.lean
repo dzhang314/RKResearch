@@ -11,15 +11,12 @@ namespace RKResearch.Certified.Graded.Chronological
 
 open Module Matrix Reverse
 
-/-- In the equal-error preceding interval, a clock lift of the
-invisible error's head read leaves a correction supported after that
-head. The literal preceding-block primitive kills that correction.
-The head clock lift is explicit, not inferred from the local flag. -/
-theorem ResidualBand.first_deficient_early_pivot_correction_kernel_of_two
+/-- The genuine lifted early clock error has supported primitive-kernel correction at the paid terminal cut. -/
+theorem ResidualBand.first_deficient_early_pivot_correction_kernel_at_terminal_cut
     {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 2≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ)
+    (large : 2≤g) (a b : ℕ)
     (w wX : Fin (d+1) → K) (hw : w∈P.W) (hwX : wX∈P.W) :
     let T := P.bandTransport.vecMulLinear
     let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
@@ -27,7 +24,7 @@ theorem ResidualBand.first_deficient_early_pivot_correction_kernel_of_two
     let e := rowEnd T Y
     a=e (g-2)+1 →
     b=e (g-1) →
-    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    rowIngress T 0 (e (g-1)+1) (e g) < g → e (g+1)=g*g+5*g →
     finrank K (prefixErrors P.W a)=finrank K (prefixErrors P.W b) →
     w∈annih (rowGraph T 0 b) →
     (∀ i : PhysicalPrefix (d+1) a, P.x i.val*w i.val=wX i.val) →
@@ -37,14 +34,14 @@ theorem ResidualBand.first_deficient_early_pivot_correction_kernel_of_two
     (∀ i, i.val<a → δ i=0) ∧
       (fun j : J => δ j.val)∈B.mulVecLin.ker := by
   classical
-  intro T C Y e ha hb short equal invisible clockLift J δ B
+  intro T C Y e ha hb short cut equal invisible clockLift J δ B
   let ρ : (Fin (d+1) → K) →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
   let A := rowPrefix K (d+1) a
   let L := rowGraph T 0 b
   let V := (L ⊔ A).map ρ
   let h := P.anchored_rows (e := 0) tri origin top
   obtain ⟨ab,flat,_,image,_,_⟩ :=
-    P.first_deficient_preceding_row_image_of_equal_errors_of_two origin top tri large near a b ha hb short equal
+    P.first_deficient_preceding_row_image_of_equal_errors_at_terminal_cut origin top tri large a b ha hb short cut equal
   have head (i : Fin (d+1)) (hi : i.val<a) : δ i=0 := by
     change P.x i*w i-wX i=0
     by_cases z : i=0
@@ -93,6 +90,35 @@ theorem ResidualBand.first_deficient_early_pivot_correction_kernel_of_two
   have z := readBlock _ hrow
   rwa [row_apply,Matrix.vecMulLinear_apply,← Matrix.dotProduct_mulVec,
     ← Matrix.mulVecLin_apply,single_dotProduct,one_mul] at z
+
+/-- In the equal-error preceding interval, a clock lift of the
+invisible error's head read leaves a correction supported after that
+head. The literal preceding-block primitive kills that correction.
+The head clock lift is explicit, not inferred from the local flag. -/
+theorem ResidualBand.first_deficient_early_pivot_correction_kernel_of_two
+    {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ)
+    (w wX : Fin (d+1) → K) (hw : w∈P.W) (hwX : wX∈P.W) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    finrank K (prefixErrors P.W a)=finrank K (prefixErrors P.W b) →
+    w∈annih (rowGraph T 0 b) →
+    (∀ i : PhysicalPrefix (d+1) a, P.x i.val*w i.val=wX i.val) →
+    let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
+    let δ : Fin (d+1) → K := P.x*w-wX
+    let B : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    (∀ i, i.val<a → δ i=0) ∧
+      (fun j : J => δ j.val)∈B.mulVecLin.ker := by
+  intro T C Y e ha hb short
+  have cut := (P.first_deficient_block tri origin top large near short).2.2.1
+  exact P.first_deficient_early_pivot_correction_kernel_at_terminal_cut origin top tri large a b w wX hw hwX ha hb short cut
 
 theorem ResidualBand.first_deficient_early_pivot_correction_kernel
     {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)

@@ -14916,6 +14916,186 @@ by membership of \(a,t\). The monic \(G\)-quotient lifts the
 check without an actual leading-degree assumption on \(R_0\).
 Only the cyclic \(R_0\) consumer is new; prior flags are unchanged.
 
+### 18.26c. The remaining zero-adjoint, nonzero-cubic cases
+
+Keep the exact six-proper live-origin width-twenty mask of §18
+and first proper weighted row \(a\) at ten. Assume
+\(\kappa=0,\ M\ne0\). Sections 18.26a–b leave only both-varying
+\(a^2t^2\) with two active old \(a\)-cubes, and both-varying
+\(t^2u^2\). They are impossible as follows. Together with
+§18.26, this forces \(M=0\) at physical ten in this mask.
+It does not dispose of \(M=0\) or change the unrestricted bound.
+
+**Two active old \(a\)-cubes and a silent \(t\)-mate.**
+The five scalar sevenths of §18.26b again force the quintic
+\(G(M)=0\): \(d,Cd,d^2\) have three independent physical
+contrasts (three levels at \(a\), two at \(t\)), leaving scalar
+rank at most four. Its same guards exclude all proper roots.
+Also \(Jp_0(t)\) is a unit in its quotient. Write \(h_x\)
+for the nonzero cube at each off-\(a\) clock, using the
+active \(t\)-mate at \(t\). If
+\(\sum_{x\ne a}(x-a)h_x/P'(x)\ne0\), the actual
+\(d\mathcal P_4+d^2\mathcal P_1\) gives seven independent
+sevenths: two divided nonzero \(a\)-reads force the linear
+square coefficient to vanish at \(a\), and the displayed
+cofactor kills its remaining slope. This would make silent
+\(t\) seventh-clean despite its true \(Jp_0(t)\ne0\).
+Thus the five off-\(a\) values interpolate to a cubic \(Q\);
+\(e=d^2-dQ(C)\) is a sixth with prefix support only at \(a\).
+There its two divided nonzero reads differ.
+
+The actual sixth is \(d\mathcal P_3+\mathbb R e\).
+If the fifth is not cyclic, it cannot be \(d\mathcal P_3\),
+whose advance would put \(d\mathcal P_4\) in this sixth.
+In a fifth \(dR_3+\nu e\) with \(\nu\ne0\), comparison of
+its clock advance on the \(a\)-pair forces the next
+\(e\)-coefficient to be \(a\nu\). Then the six active clock
+reads force \(\deg R_3\le2\), so \(e\) is fifth. Its
+actual \(\mathfrak w\)-read is
+\(\delta^2 d_{a,1}d_{a,2}\): the old \(a\)-taps sum to
+\(-\delta^2\) and kill their cubic pool. Thus \(\delta=0\).
+Use the actual old-\(a\) \(\beta\)-mean correction by \(e\)
+as in §18.26b and the same top-zero \(V\). In
+\(AV=Jp+d r_3+\nu e\), current gives \(Jp(a)=0\), the
+two divided \(a\)-reads kill \(r_3(a),\nu\), and the
+two \(t\)-levels kill \(W_*=Jp(t),r_3(t)\). This gives
+the same impossible \(W_*=U_0=U=0\).
+
+In the cyclic case, the first four distinct proper sites
+are active and no repeat precedes the fourth, by the
+actual cyclic short-hull/first-clean tests of §18.15.
+The cubic \(Q\) interpolates the four singleton values
+and so fixes the active \(t\)-cube. The first-three
+orders omitting \(a\) use exactly §18.26b's fixed model
+for \(R_0\). Otherwise let the leading \(a\)-cube be
+free. In the actual comparison \(R_0,R_1\) with fixed
+fourth, both degrees in the free cube are at most two,
+with total degrees three and four. Their padded
+resultant has slope degree at most \(2\cdot3+2\cdot4-4=10\),
+because each determinant term uses index sum four in the
+free-cube coefficients. Its norm in the monic \(G\)-quotient
+is a unit in all 5400 roles. This completes the silent
+\(t\)-mate case.
+
+**Two off-current doubles: a singleton root.** Here
+\(\delta=0,\ M(a)\ne0\) by §18.12. If \(M(y)=0\) at
+\(y\in B=S\setminus\{a,t,u\}\), the initial scalar rank
+argument of §18.15 is already paid: three physical
+contrasts, the actual \(f=(C-a)(C-t)(C-u)d_0\), and the
+strict compensated \(Jp\) with zero diagonal. It gives
+a two-dimensional scalar sixth space, full seventh
+prefix rank and \(\ell\) supported on \(W=\{t,u,y\}\)
+with all three entries nonzero. The same rooted-square
+subtraction there gives the global dependent square.
+
+To recover cyclicity with zero adjoint, subtract a
+\(d\mathcal P_2\) contrast correction from any extra
+fifth to obtain a scalar prefix \(z\). If nonzero, \(z,Xz\)
+are independent by \(\beta z=0\) and the nonzero weights,
+hence span the scalar sixth space. So \(f=(\alpha+\gamma X)z\).
+As \(f|_W=0\), \(z|_W\) has at most one nonzero read;
+\(\ell z=0\) forces none. On the other two labels the
+\(\beta,\beta C\) moments then force \(z=0\).
+Thus the actual fifth/fourth are \(d\mathcal P_2,d\mathcal P_1\).
+The exact remaining singleton-root checks of §18.15
+now apply, including the early-away roles of §§18.13–18.14.
+The old adjoint row is not needed for their paid profile.
+
+**Shared reflected-rank transfer.** Now \(d\) is active on
+all six labels, both in the root-free off-doubles and in
+the remaining \(a^2t^2\) with both pairs nonzero. The
+live-origin endpoint saturation of §18.13 forces
+\(f_5^-\le3\). The receiver-free minimum in §18.17, which
+uses just this budget, the actual proper seeds and the
+same short-hull guards, gives five or six reflected
+cubic labels.
+
+The nonzero grade-six mixed cofactor of §18.17 is
+available whenever \(d\) sees all six: otherwise the
+clock images of \(F_6^-+YF_6^-\) saturate the six-dimensional
+dead \(d_x^\perp\) sum in the true seventh, by zero total
+pools and whole-sixth noninvariance. The same real
+three-silent seventh contradiction follows. Take an
+actual sixth \(z\) with nonzero mixed cofactor.
+For exactly five reflected labels, the five paid
+\(v\mathcal P_4(Y)\) block components have true nonzero
+dead restrictions. Their orthogonal on the dead mask
+has dimension seven, one block summand of dimension two
+and five lines containing the six \(d_x\) directions.
+The independent \(z,Yz\) tests cut this to \(F_6^+\).
+Thus there is a genuine single-clock sixth \(e_\theta\)
+as in §18.17. For \(a^2t^2\) with both pairs nonzero,
+\(F_6^+=d\mathcal P_3+\mathbb R d^2\); the square component
+of \(e_\theta\) cannot vanish, but the two distinct
+nonzero divided reads at whichever of \(a,t\) is not
+\(\theta\) force it to vanish. This excludes five.
+
+For \(t^2u^2\), the actual visibility and location argument
+of §18.17 applies to \(e_\theta\): an invisible \(e_\theta\)
+and its independent primitive would leave only
+\(d\mathcal P_4\) on the crop, contrary to the guarded
+two-read \(Jf(t),Jf(u)\); actual nonzero singleton taps
+and the old \(a\)-tap force \(\theta=t\) or \(u\).
+Write \(\theta=t\) after relabeling. The same true scalar
+sixth \(H\) as there has reads
+\[
+ H_x=(x-a)(x-u)\frac{1+m(x-a)}{\omega_xP'(x)} .
+\]
+Its first shift is genuinely sixth by the single-clock
+construction, and \((X-t)H=f\) has the independent paid
+cubic mark. The scalar-seventh cap gives the usual
+\(G=\det[H,XH,X^2H,JH,J(XH)]=0\).
+The actual old cube \(d_{0,a}=1/[\omega_aP'(a)]\)
+is now fixed by the zero diagonal. In the degree-six
+strict fit \(p\) of \((C-t)(C-u)d_0\) use this value at
+\(a\); the possible current mismatch is killed by
+\(\delta=0\), so \(Jp\) is a genuine scalar seventh.
+Consequently \(K=\det[H,XH,X^2H,JH,Jp]=0\) also.
+The two affine-built degree-five determinants have
+unit resultant, excluding exactly five labels.
+
+With six reflected cubic labels the same linear block
+tests give exactly two dead rows per label. The paid
+forward fifth is locally along \(d_x\), and the actual
+\(z,Yz\) tests give
+\(F_6^+\cap\bigoplus_x\mathbb R d_x=d\mathcal P_3\).
+Both the fifth and its clock advance belong to this
+intersection, so the actual fourth/fifth are cyclic,
+without \(\mathfrak w\). The reflected fourth/fifth
+are cyclic by \(f_5^-\le3\) and the actual \(v\) powers.
+For the off-doubles, the zero mixed-square branch now
+has the precise dependent model of §18.18. Its
+early-away §§18.13–18.14 use the true cyclic profile
+and unchanged actual prefix fits; the other orders
+use the same §18.18 first-four check. In the fully
+active \(a^2t^2\) case the two unequal nonzero \(a\)-cubes
+already make the mixed-square cofactor nonzero.
+
+The nonzero mixed square makes all the proper actual
+seeded and raw reflected cubes nonzero. Sections
+18.23–18.24 now give the five-seed/four-raw cut and
+the same reflected banks, including the two actual
+raw mask equations. In the off-doubles the raw labels
+are the usual \(a,B\). In \(a^2t^2\) both \(a,t\)
+copies are old, so the four raws are the distinct
+singleton donors in \(B=S\setminus\{a,t\}\).
+Their inverse-cube reads use the same actual
+\(\omega_{ax}\) formula off \(a\). The §18.24
+no-\(a\) mode multiplies them by the computed \(c_a\);
+here it is just a common scale in homogeneous equations.
+There is no presumed late \(a\)-copy. The existing
+no-\(a\) mask unit (\(21600/27871\)) excludes them.
+
+**Exact replay.** The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+flag \(\texttt{--physical-ten-zero-adjoint-nonzero-cubic}\)
+adds only the two new consumers at \(100279\).
+The \(Jp_0(t)\) norm product is \(29332\) on 30 roles,
+and the three first-four groups give \([1800,1800,1800]\)
+and \([41096,41096,41096]\). The exactly-five reflected
+cut gives \(120/[87987,75815]\) (leader and resultant).
+The monic ordered-root lift uses the proved padded
+degrees. All historical flags and guards are retained.
+
 ### 18.27. A silent old current cannot have two active off-current doubles
 
 **Scope.** Keep the width-twenty real ordinary DIRK14 six-proper, twelve-dead, live-literal-origin chart of §18. The first proper weighted row is \(a\) at physical ten; its only strict old \(a\)-copy is cubic-silent. The other two strict excesses are at distinct proper labels \(t,u\ne a\), and both true cubic blocks are active. Assume the actual cubic cofactor \(M\equiv0\). This exact inventory is impossible, for all \(\kappa\) and actual current diagonals \(\delta\). No single-active inventory, additional old \(a\)-copy, or unrestricted stage bound is claimed.

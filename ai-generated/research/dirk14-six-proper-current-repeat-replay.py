@@ -3298,6 +3298,96 @@ if '--physical-ten-zero-adjoint-a-split-one-zero' in __import__('sys').argv[1:]:
     check_zero_adjoint_a_split_one_zero()
 
 
+if '--physical-ten-zero-adjoint-nonzero-cubic' in __import__('sys').argv[1:]:
+    def check_zero_adjoint_nonzero_cubic():
+        p,S=100279,[26138,39768,49844,50436,60512,74142]
+        I,_,E,L,_,det,res,P,_,_,W,_=_physical_thirteen_clock_bank(p,S)
+        resf=lambda F,G:res(F,G,det)
+        fit=_physical_thirteen_interpolator(p,L)
+        actual_four,_,_=_shared_actual_four(p,S,I,E,L)
+
+        def scalar_bank(D,h):
+            primitive=lambda x,k:sum(W[x,z]*pow(z,k,p)*h[z] for z in D)%p
+            return [[h[x],x*h[x],x*x*h[x],primitive(x,0)] for x in D],primitive
+
+        jnorm=1
+        counts=[0]*3
+        units=[1]*3
+        for a,t in permutations(S,2):
+            B=[x for x in S if x not in (a,t)]
+            D=[x for x in S if x!=a]
+            den={x:I(W[a,x]*P[x]) for x in B}
+            def values(m):
+                return {x:(1+m*(x-a))*den[x]%p for x in B}
+            def gate(m):
+                v=values(m)
+                h={x:(x-a)*(x-t)*v.get(x,0)%p for x in D}
+                A,J=scalar_bank(D,h)
+                return det([r+[J(x,1)] for r,x in zip(A,D)]),J(t,0)
+            G=fit([gate(m)[0] for m in range(6)])
+            assert G[-1] and E(G,17)==gate(17)[0]
+            j0=gate(0)[1]
+            unit=resf(G,[j0,(gate(1)[1]-j0)%p])
+            assert unit
+            jnorm=jnorm*unit%p
+            K={z:E(L(B,z),t) for z in B}
+            def model(m):
+                v=values(m)
+                return {**v,t:sum(v[z]*K[z] for z in B)%p}
+            models=[model(m) for m in range(11)]
+            extra=model(17)
+            for U in permutations(S,3):
+                if a not in U:
+                    continue
+                k=U.index(a)
+                for x in S:
+                    if x in U:
+                        continue
+                    start,end=actual_four(*U,(x,))
+                    def first4(v):
+                        f,g=[],[]
+                        for cube in range(3):
+                            h={**v,a:cube}
+                            state=start(h)
+                            f.append(state[-1])
+                            g.append(end(state,x,h[x])[0])
+                        return resf(fit(f),fit(g))
+                    R=fit([first4(v) for v in models])
+                    assert E(R,17)==first4(extra)
+                    unit=resf(G,R)
+                    assert unit,(a,t,U,x)
+                    counts[k]+=1
+                    units[k]=units[k]*unit%p
+        assert (jnorm,counts,units)==(29332,[1800,1800,1800],[41096,41096,41096])
+        print("zero-adjoint two active old a, silent t mate:",p,jnorm,counts,units)
+
+        count=0
+        gprod=kprod=1
+        for a,t,u in permutations(S,3):
+            B=[x for x in S if x not in (a,t,u)]
+            D=[x for x in S if x!=a]
+            T=I(W[a,a]*P[a])
+            q=lambda x:(x-t)*(x-u)%p
+            def masks(m):
+                h={x:(x-a)*(x-u)*(1+m*(x-a))*I(W[a,x]*P[x])%p for x in D}
+                A,J=scalar_bank(D,h)
+                b={**{x:q(x)*(1+m*(x-a))*I(W[a,x]*P[x])%p for x in B},a:q(a)*T}
+                jp=[sum(W[x,z]*b[z] for z in b)%p for x in D]
+                return (det([r+[J(x,1)] for r,x in zip(A,D)]),
+                        det([r+[j] for r,j in zip(A,jp)]))
+            G,K=map(fit,zip(*(masks(m) for m in range(6))))
+            assert G[-1] and (E(G,17),E(K,17))==masks(17)
+            unit=resf(G,K)
+            assert unit,(a,t,u)
+            count+=1
+            gprod=gprod*G[-1]%p
+            kprod=kprod*unit%p
+        assert (count,gprod,kprod)==(120,87987,75815)
+        print("zero-adjoint two off-current contrasts, five reflected labels:",p,count,gprod,kprod)
+
+    check_zero_adjoint_nonzero_cubic()
+
+
 if '--physical-ten-silent-old-a-two-active' in __import__('sys').argv[1:]:
     def check_silent_two_active(p,S):
         I,H,E,L,J,_,_,Pp,_,_,W,_=_physical_thirteen_clock_bank(p,S)

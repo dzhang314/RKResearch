@@ -4593,3 +4593,205 @@ at least four distinct numerical clocks: the shorter marked hull
 would have a nonzero pinned integral. No two-mark
 chart is declared closed without these additional
 replacements.
+
+### 15.18. With both unmarked proper repeats, the forward cubic pools are zero
+
+Keep \(R=0,\ i_a=8,\ i_b=11\) in the pinned five-shared
+mask. Assume both intermediate marks are proper, that
+the origin and the two marks each occur once strictly
+before \(i_a\), and that each of the other two proper
+shared labels occurs twice there. No ordering of the
+four proper shared labels, their repeats, or the two
+marks is assumed. Define the **forward**, actual
+first-live cubic pools by
+\[
+ R_a^+(\lambda)=
+   \sum_{\substack{j<i_a\\c_j=\lambda}} a_{i_a j}d_j^+,
+       \qquad d^+=AC^2\mathbf1-C^3\mathbf1/3 .
+\]
+Then \(R_a^+=0\). This is distinct from the already
+assumed reflected \(R=0\) at the second receiver.
+
+**Actual axes and the cropped flags.** The constant
+test of §15.17 also applies at a marked target if
+\(W\in F_4^+\) is constant throughout its dead block
+strictly before \(i_b\), including the intermediate
+site. Subtracting that constant times the complete
+reflected pool eliminates every pre-suffix term.
+The extra 600 marked coordinate completions are units
+(product 41044); no different probe or word cost is
+needed.
+
+Suppose \(R_a^+\ne0\). The origin is an early singleton
+with zero cubic. The three zero moments \(A C^jd^+\)
+at \(a\), \(0\le j\le2\), make all four proper pools
+nonzero: a vector of at most three distinct supported
+labels would be killed by their Vandermonde matrix.
+In particular each proper label has an actual early
+cubic. Its block has two dead sites before \(i_b\)
+(two early copies at an unmarked label, the early and
+intermediate sites at a mark). The constant test makes
+the fourth-pure restriction to this pair a line, not
+the constant line. Keep the earliest nonzero cubic
+and clear the later fourth reads by a causal same-clock
+shear. If the earlier cubic is zero, that row is
+already fourth-clean by the rank-one condition.
+Transform the primitive and seed simultaneously.
+All clean sites are seeded: a newly cleaned one has
+seed one minus the fourth-read ratio, nonzero since
+the line is not constant. Scale these seeds to one.
+The active axes keep their seeds. Use the actual
+conjugated operators throughout the local calculation.
+
+In the actual forward crop through \(i_b\), the
+four powers \(d,Cd,C^2d,C^3d\) occupy precisely the
+four active axes in \(F_6^+\). Hence the passive
+restriction has dimension at most one. It contains
+the restriction of \(V=\Delta^+(Q)\), with nonzero
+reads at the two distinct **early passive** repeated
+proper labels: before \(a\) the input \(Q\) vanishes
+and these transformed reads are \(-JQ\) times the
+nonzero seeds. The pinned length-four integrals are
+nonzero. If an \(F_5^+\) pure had a nonzero passive
+read, its clock advance would have to lie on this
+same line, impossible for a line with both clocks.
+So \(F_5^+\) has zero passive read. Its crop cannot
+fill all four axes: causality and \(A F_5^+(a)=0\)
+would kill their individual taps at \(a\), including
+the nonzero singleton mark taps. Those are the
+actual cardinal taps of the first live row, since
+all available six labels are distinct after pooling
+and its scalar primitives are exact through degree
+five. Thus the fifth crop is exactly
+\(\operatorname{span}(d,Cd,C^2d)\); similarly the fourth
+crop is \(\operatorname{span}(d,Cd)\), since any third
+axis direction in the fourth crop would force
+\(C^3d\) into the fifth crop by clock advance.
+
+**Chronology up to the first repeat.** A passive
+early row is now scalar-exact through degree four.
+It cannot precede introduction of all five shared
+labels: the hull on its available clocks would
+have degree at most four, zero marked input, and
+nonzero pinned integral. Thus slots 1 through 5
+have distinct clocks, and the two repeats are
+physical rows 6 and 7. If the first occurrence of
+a repeated label is passive, it must be physical
+5. Call it \(v\), and denote the other repeated
+label by \(u\) and the two marks by \(m,n\).
+At \(a\), the actual moments on \(C^j d\) give
+\[
+ d_n=-\frac{\beta_m d_m(m-u)(m-v)}
+                 {\beta_n(n-u)(n-v)},                         \tag{23}
+\]
+where \(\beta\) is its scalar degree-five cardinal
+row on \(0,m,n,u,v,a\). Only the singleton \(m,n\)
+coefficients survive \(A(C-uI)(C-vI)d=0\), so
+this does not replace any repeated-clock tap by
+a pool. At the putative passive \(v\) there are
+no prior copies, and \(A(C-uI)d=0\) gives
+\[
+              \gamma_m^v(m-u)d_m+\gamma_n^v(n-u)d_n=0,
+\]
+where \(\gamma^v\) is the degree-four cardinal row
+on \(0,m,n,u,v\) to \(v\). This residual is homogeneous
+in the nonzero \(d_m\), so the 720-role check uses
+the nonzero test value \(m^3/6\) (product 89642),
+regardless of when \(m\) occurs. Thus all four
+proper first occurrences, in physical order
+\(x_1,x_2,x_3,x_4\), are active.
+
+**One scalar in every active order.** Let \(s\) be
+the first repeated label and \(t\) the other repeated
+label. The first repeat is passive, with actual
+pooled row \(\gamma^s\) of degree four on the five
+shared labels. Its \(A(C-sI)d=0\) read cancels both
+\(s\) columns; the other labels still have just one
+physical input each. From this and (23),
+\[
+ d_n=k d_m,\qquad
+ d_t=\ell d_m,\qquad
+ \ell=-\frac{\gamma_m^s(m-s)+k\gamma_n^s(n-s)}
+                   {\gamma_t^s(t-s)} .
+\]
+The fixed \(k,\ell\) and solving denominators are
+nonzero. With \(d_{x_1}=x_1^3/6\), choose an actual
+nonzero scalar \(q\): if \(s=x_1\), use \(q=d_m\);
+otherwise \(d_m\) is fixed and use \(q=d_s\).
+Consequently every axis cubic is a nonzero constant
+or a fixed nonzero multiple of \(q\).
+
+At \(x_1\) the actual scalar degree-one row on
+\(0,x_1\) fixes its ratios \(E/d=(3/2)x_1\),
+\(Ad/d=x_1/2\), \(D_5/d=(9/5)x_1^2\), with
+\(E=D_4\). At \(x_2\) the scalar moments through
+degree two with correction \(d_{x_2}\) fix the
+actual row. The fourth flag makes \(E/d,Ad/d\)
+affine in clock on the axes; interpolate the
+two affine functions \(L_E,L_A\) from \(x_1,x_2\).
+At \(x_3\) the scalar moments through degree three
+on its actual four physical inputs fix the row,
+using corrections \(d_{x_3},L_E(x_3)d_{x_3}\)
+in degrees two and three. Let \(F(q)\) be its
+actual \(Ad-L_A(x_3)d_{x_3}\) residual.
+
+The fifth flag makes \(D_5/d\) quadratic in clock
+on the axes. Interpolate that value \(P(x_4)\)
+from the first three actual rows. At \(x_4\) the
+scalar moments through degree four on its actual
+five inputs fix the row, using corrections
+\(d_{x_4},L_E(x_4)d_{x_4},P(x_4)d_{x_4}\)
+in degrees two, three and four. Let \(G(q)\) be
+its actual \(Ad-L_A(x_4)d_{x_4}\) residual.
+In both residuals the current input is the actual
+current cubic, multiplied by the actual diagonal;
+neither current input is held at zero.
+
+For clarity the exact Laurent degree bounds are
+as follows. In the second column, 1 means constant
+in \(q\), not cubic value one.
+
+| \(s\) | \((d_{x_2},d_{x_3},d_{x_4})\) types | ranges for \(F,G\) | multipliers |
+|---|---|---|---|
+| \(x_1\) | \(q,q,q\) | \([0,2],[0,2]\) | \(1,1\) |
+| \(x_2\) | \(q,1,1\) | \([-1,1],[-1,1]\) | \(q,q\) |
+| \(x_3\) | \(1,q,1\) | \([0,2],[-1,1]\) | \(1,q\) |
+| \(x_4\) | \(1,1,q\) | \(F\) constant | \(1\) |
+
+Indeed rows are affine in the prescribed scalar
+moment corrections by cardinal inversion.
+\(L_E\) and \(P\) involve only exponents \(0,-1\):
+at the third row, its next scalar defect divided
+by its cubic is a constant over that cubic plus
+a constant and a multiple of \(L_E\). The affine
+\(L_A\) involves exponents \(-1,0,1\) if
+\(d_{x_2}\) varies (its second diagonal multiplies
+its actual current cubic), and is constant otherwise.
+Multiplying the row coefficients by the cubic
+monomials gives exactly the bounds in the table.
+Both residuals must vanish. In the first three
+cases clear only the displayed nonzero \(q\)
+factors and use the padded four-by-four Sylvester
+determinant of the resulting quadratics. An actual
+finite common root kills every shifted row even
+if one leading coefficient drops. The last case
+uses the constant third-row residual alone.
+
+The shared replay checks \(\gamma_t^s(t-s)\),
+\(\beta_n(n-u)(n-v)\), and all cardinal and
+normalization divisions, and checks \(k,\ell\ne0\).
+For the chronological \(6!\) assignments
+\(x_1,x_2,x_3,x_4,a,b\), there are \(\binom42\)
+choices of the ordered-in-chronology mark pair and
+two choices of first repeat. The four Laurent cases
+have 2160 roles each, with products
+\(78185,77520,54052,22153\) at 100279.
+The usual ordered-root finite-free lift applies.
+Thus nonzero \(R_a^+\) is impossible for this
+inventory. In particular when the two marks are
+the first two proper rows, \(R_a^+\) cannot be zero
+because the first proper cubic and its singleton
+tap at \(a\) are both nonzero. That earlier layout
+is subsumed. The \(R_a^+=0\) inventory, other
+repeat inventories, and the four-late case are not
+excluded here.

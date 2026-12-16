@@ -938,8 +938,8 @@ cross_counts=[0,0]
 cross_products=[1,1]
 pair_mask_counts=[0,0]
 pair_mask_products=[1,1,1]
-distinct_mark_counts=[0,0,0]
-distinct_mark_products=[1,1,1]
+distinct_mark_counts=[0,0,0,0]
+distinct_mark_products=[1,1,1,1]
 for h,r in permutations(proper,2):
     shared=[1]+[x for x in proper if x not in (h,r)]
     nodes=[0,r]+shared
@@ -991,16 +991,17 @@ for h,r in permutations(proper,2):
             assert z,(h,r,m,n,tau)
             distinct_mark_counts[0]+=1
             distinct_mark_products[0]=distinct_mark_products[0]*z%p
+        top=[[U[x],x*U[x],1,d] for x,d in zip(shared,two)]
+        def fifth_row(row):
+            return det([a+[b] for a,b in zip(top,row)])
         for q in forward:
-            if q in (m,n):
-                continue
-            top=[[U[x],x*U[x],1,d] for x,d in zip(shared,two)]
-            def fifth_row(row):
-                return det([a+[b] for a,b in zip(top,row)])
             z=fifth_row([int(l==q) for l in forward])
             assert z,(h,r,m,n,q)
-            distinct_mark_counts[1]+=1
-            distinct_mark_products[1]=distinct_mark_products[1]*z%p
+            kind=3 if q in (m,n) else 1
+            distinct_mark_counts[kind]+=1
+            distinct_mark_products[kind]=distinct_mark_products[kind]*z%p
+            if q in (m,n):
+                continue
             lift=[b*(l-m)*(l-n)*(l-q)%p for b,l in zip(mass,forward)]
             for gamma in forward:
                 z=fifth_row([b*at(Jgamma[gamma],l)%p for b,l in zip(lift,forward)])
@@ -1013,7 +1014,8 @@ print("R=0 no-/one-spare shared crossing:",cross_counts,cross_products)
 assert pair_mask_counts==[600,900] and pair_mask_products==[63322,62512,45562]
 print("R=0 two-spare marked F4 masks:",pair_mask_counts,pair_mask_products)
 
-assert distinct_mark_counts==[1500,900,4500] and distinct_mark_products==[27500,21986,59409]
+assert distinct_mark_counts==[1500,900,4500,600]
+assert distinct_mark_products==[27500,21986,59409,41044]
 print("R=0 two-mark replacement-row gates:",distinct_mark_counts,distinct_mark_products)
 
 # R=0 two spares: the first three off-axis seeded F5 reads.
@@ -1070,3 +1072,104 @@ assert typed_counts==[42,252,210,210,840] and typed_products==[96613,3062,51044,
 assert typed_last_det==53973 and typed_last==[5373,5373,5305]
 print("R=0 two-spare typed three rows:",typed_counts,typed_products,typed_last_det,
       typed_last,typed_last[0]*typed_last[1]*typed_last[2]%p)
+
+
+# R=0, forward first-live cubic pools in the paired unmarked inventory.
+def forward_cubic_pool_guards():
+    first_passive_count=0
+    first_passive_product=1
+    for m,n,u,v,a,b in permutations(proper):
+        B=[at(J(q),a) for q in card([0,m,n,u,v,a])]
+        dm=pow(m,3,p)*I(6)%p  # nonzero test value, not a chronology assumption
+        dn=-B[1]*dm*(m-u)*(m-v)*I(B[2]*(n-u)*(n-v))%p
+        Gv=[at(J(q),v) for q in card([0,m,n,u,v])]
+        residual=(Gv[1]*(m-u)*dm+Gv[2]*(n-u)*dn)%p
+        assert residual,(m,n,u,v,a,b)
+        first_passive_count+=1
+        first_passive_product=first_passive_product*residual%p
+    assert (first_passive_count,first_passive_product)==(720,89642)
+    print("R=0 forward pool: first occurrence passive:",first_passive_count,first_passive_product)
+
+    # Local Laurent arithmetic on the structurally cleared q powers.
+    def polys(xs):
+        return card(xs)
+    def cf(f,j):return f[j] if j<len(f) else 0
+    def reg(*terms):
+        a={}
+        for s,t in terms:a[s]=(a.get(s,0)+t)%p
+        return {s:t for s,t in a.items() if t}
+    def kn(a):return {0:a%p} if a%p else {}
+    def add(*a):return reg(*(item for d in a for item in d.items()))
+    def sc(a,c,j=0):return reg(*((k+j,c*v) for k,v in a.items()))
+    def mul(a,b):return reg(*((i+j,v*w) for i,v in a.items() for j,w in b.items()))
+    def pdot(row,b):return add(*(mul(a,k) for a,k in zip(row,b)))
+    def pown(row,ns,j):return add(*(sc(a,pow(z,j,p)) for a,z in zip(row,ns)))
+    def de(row,ns,x,j):return add(pown(row,ns,j),kn(-pow(x,j+1,p)*I(j+1)))
+    def divmon(a,d):
+        ((j,c),)=d.items()
+        return sc(a,I(c),-j)
+    def interp(vs,qs,y):return add(*(sc(v,at(q,y)) for v,q in zip(vs,qs)))
+    def row_at(cs,x,D):
+        q=polys(cs)
+        return [add(kn(at(J(w),x)),*(sc(v,cf(w,j)) for j,v in D)) for w in q]
+    def syl(S,T):
+        a,b,c=S; d,e,f=T
+        return det([[a,b,c,0],[0,a,b,c],[d,e,f,0],[0,d,e,f]])
+    def clear(f,shift):
+        assert all(0<=k+shift<=2 for k in f),f
+        return [f.get(j-shift,0) for j in range(3)]
+    T=[0]*4; P=[1]*4
+    for x1,x2,x3,x4,a,b in permutations(proper):
+        X=[x1,x2,x3,x4]
+        paa=card([0]+X+[a])
+        G=card([0]+X)
+        ba={x:at(J(f),a) for x,f in zip([0]+X+[a],paa)}
+        for m,n in combinations(X,2):
+            U=[x for x in X if x not in (m,n)]
+            u,v=U
+            k=-ba[m]*(m-u)*(m-v)*I(ba[n]*(n-u)*(n-v))%p
+            assert k,(X,a,m,n)
+            for s,t in (U,U[::-1]):
+                gamma={x:at(J(f),s) for x,f in zip([0]+X,G)}
+                ell=-(gamma[m]*(m-s)+k*gamma[n]*(n-s))*I(gamma[t]*(t-s))%p
+                assert ell,(X,a,b,m,n,s,t)
+                base={m:1,n:k,t:ell}
+                if x1==s:
+                    d={x:reg((1,c)) for x,c in base.items()}
+                    d[s]=kn(pow(x1,3,p)*I(6))
+                    sh3=0;sh4=0;kind=0
+                else:
+                    norm=pow(x1,3,p)*I(6*base[x1])%p
+                    d={x:kn(c*norm) for x,c in base.items()}
+                    d[s]=reg((1,1))
+                    kind=X.index(s)
+                    sh3=1 if kind==1 else 0
+                    sh4=1 if kind in (1,2) else 0
+                d[0]={}
+                X2=[0,x1,x2]
+                r2=row_at(X2,x2,((2,d[x2]),))
+                LE=[kn(3*x1*I(2)),divmon(de(r2,X2,x2,3),d[x2])]
+                LA=[kn(x1*I(2)),divmon(pdot(r2,[d[x] for x in X2]),d[x2])]
+                L=card([x1,x2])
+                le3,le4=[interp(LE,L,x) for x in (x3,x4)]
+                la3,la4=[interp(LA,L,x) for x in (x3,x4)]
+                X3=[0,x1,x2,x3]
+                r3=row_at(X3,x3,((2,d[x3]),(3,mul(le3,d[x3]))))
+                f=add(pdot(r3,[d[x] for x in X3]),sc(mul(la3,d[x3]),-1))
+                if kind==3:
+                    assert all(k==0 for k in f),f
+                    vfy=f.get(0,0)
+                else:
+                    Q5=[kn(9*x1*x1*I(5)),divmon(de(r2,X2,x2,4),d[x2]),
+                        divmon(de(r3,X3,x3,4),d[x3])]
+                    Lv=interp(Q5,card([x1,x2,x3]),x4)
+                    r4=row_at([0]+X,x4,((2,d[x4]),(3,mul(le4,d[x4])),(4,mul(Lv,d[x4]))))
+                    g=add(pdot(r4,[d[x] for x in [0]+X]),sc(mul(la4,d[x4]),-1))
+                    ff,gg=clear(f,sh3),clear(g,sh4)
+                    vfy=syl(ff,gg)
+                T[kind]+=1;P[kind]=P[kind]*vfy%p
+                assert vfy,(X,a,b,m,n,s,t,kind)
+    assert T==[2160]*4 and P==[78185,77520,54052,22153]
+    print("R=0 forward pool: arbitrary active chronology gates:",T,P)
+
+forward_cubic_pool_guards()

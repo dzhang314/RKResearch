@@ -233,11 +233,10 @@ in \(S\). Lift the patched coordinates arbitrarily to \(R\).
 The gate product then is a unit in \(R\) by the definition of
 \(J(R)\). No idempotent has to lift.
 
-This does not give the sharper \(O(p^{3/2})\) remainder over
+This does not extend the stated subleading coefficient over
 \(\mathbb Z[1/p!]\) or arbitrary characteristic-zero rings. The
-[separated-head construction](../universal-separated-head/README.md)
-separately achieves the same sharp leading constant over every paid
-ring, with remainder \(O(p^{5/3})\).
+[separated-head construction](../universal-separated-head/README.md#improved-remainder-one-lift-ahead-probes)
+separately gives \(p^2/8+\sqrt2\,p^{3/2}+O(p)\) stages over every paid ring.
 
 The [literal order-four selective ladder](../selective-pins/README.md#local-versus-global-units-at-order-four)
 gives a small example in which all residue choices exist but no

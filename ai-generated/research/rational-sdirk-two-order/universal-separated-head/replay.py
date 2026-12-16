@@ -2,7 +2,7 @@
 """Exact proof sanity: actual separated-head SDIRK constructions over Z[1/p!]."""
 from fractions import Fraction as F
 from functools import lru_cache
-from math import gcd, lcm, prod
+from math import gcd, isqrt, lcm, prod
 from sys import argv
 
 def dot(a, b):
@@ -158,17 +158,16 @@ class Method:
         return [dot(col,[F(x**(j+1),j+1)-x**j for j in range(len(D))])
                 for col in zip(*D)]
 
-    def buy(self,P,d,D):
+    def bank_spec(self,P,d):
         r = P-d
-        H = hilbert(r+1,d)
         h = d-r-1
-        assert len(D) == d-1 and r >= 0 and h > 0
+        H = hilbert(r+1,d)
+        assert r >= 0 and h > 0
         u = samples(H,d)
         C = H+[ev(x,d) for x in u]
         d1 = det(C)
         assert d1
         bad = bad_primes(d1.numerator,self.p)
-        self.nonunit += bool(bad)
         v, mod = ([0]*h,1) if bad else (u[:],1)
         for e in bad:
             v = [crt(x,mod,y,e) for x,y in zip(v,samples(H,d,e))]
@@ -179,16 +178,31 @@ class Method:
         assert paid(g,self.p)
         c1,c2 = F(s*d1.denominator,g),F(t*d2.denominator,g)
         assert c1*d1+c2*d2 == 1
+        return (P,d,u+v,C,E,d1,d2,c1,c2,bool(bad))
+
+    def append_banks(self,spec,D):
+        _,d,clocks,*_ = spec
+        assert len(D) == d-1
         m = len(self.A)
         bsave = self.b[:]
-        for x in u+v:
+        for x in clocks:
             f = self.feed(x,D)
             self.push(f+[0]*(len(self.A)-len(f))+[1],x,d)
             self.b.append(F(0))
-        self.probes += 2*h
-        assert self.b == bsave+[0]*(2*h)
-        data = self.moment_rows(r+1)
-        basis = [[int(i == j) for j in range(len(self.A))] for i in range(m,m+2*h)]
+        self.probes += len(clocks)
+        self.nonunit += spec[-1]
+        assert self.b == bsave+[0]*len(clocks)
+        return spec, tuple(range(m,len(self.A)))
+
+    def bank_decoder(self,banks):
+        spec, indices = banks
+        P,d,clocks,C,E,d1,d2,c1,c2,_ = spec
+        h = len(clocks)//2
+        assert len(indices) == len(clocks) == 2*h
+        assert all(self.pure[i] >= d and self.b[i] == 0 and self.c[i] == x
+                   for x,i in zip(clocks,indices))
+        data = self.moment_rows(P-d+1)
+        basis = [[int(i == j) for j in range(len(self.A))] for i in indices]
         A1,A2 = adj(C),adj(E)
         assert linear_rows(A1,C) == [[int(i==j)*d1 for j in range(d)] for i in range(d)]
         assert linear_rows(A2,E) == [[int(i==j)*d2 for j in range(d)] for i in range(d)]
@@ -197,6 +211,9 @@ class Method:
         D = [[c1*x+c2*y for x,y in zip(a,b)] for a,b in zip(Z1,Z2)]
         self.check_paid(D)
         return D
+
+    def buy(self,P,d,D):
+        return self.bank_decoder(self.append_banks(self.bank_spec(P,d),D))
 
     def lift(self,t,D,deep,old_heads):
         q,a = len(D), t-len(D)-1
@@ -277,23 +294,39 @@ class Method:
         assert [dot(self.b,[x**j for x in self.c]) for j in (0,t)] == [1,0]
         return indices[:t+1]
 
-    def build(self):
+    def build(self, future=False, depth=None):
         N = self.p//2
-        L = cube_root_floor(self.p)
+        L = depth if depth is not None else (
+            max(1,isqrt(self.p//8)) if future else cube_root_floor(self.p))
+        assert L >= 1
+        self.depth = L
+        pending = None
+        self.future_roles = []
         n0 = L+2
         for n in range(1 if self.eps else 2,N+1):
             t = 2*n+self.eps
             d0 = n-1+self.eps
-            D = self.base_decoder(d0)
             if n < n0:
+                D = self.base_decoder(d0)
                 self.lift(t,D,D,[None]*(t+1))
                 continue
-            start = len(self.A)
-            for k in range(1,L+2):
-                D = self.buy(t-2,d0+k,D)
-                if k == 1:
-                    base = D
-            assert len(self.A)-start == 2*(L+1)*(L+1+self.eps)
+            if future and n > n0:
+                assert pending[0][:2] == (t-2,d0+L+1)
+                D = self.bank_decoder(pending)
+                base = D[:d0+1]
+                self.future_roles.append((n,len(pending[1])))
+                pending = None
+            else:
+                D = self.base_decoder(d0)
+                start = len(self.A)
+                for k in range(1,L+2):
+                    D = self.buy(t-2,d0+k,D)
+                    if k == 1:
+                        base = D
+                assert len(self.A)-start == 2*(L+1)*(L+1+self.eps)
+            if future and n < N:
+                pending = self.append_banks(self.bank_spec(t,len(D)+1),D)
+                assert len(pending[1]) == 4*L+2+2*self.eps
             refs, births = [], []
             for x in range(t+1):
                 if x not in self.reps or (x-n)%L == 0:
@@ -310,6 +343,9 @@ class Method:
             for x in births:
                 self.reps[x] = index[x],n
             self.main_roles.append((n,len(births),len(refs)-len(births)))
+            if pending is not None:
+                assert all(self.b[i] == 0 for i in pending[1])
+        assert pending is None
         return self
 
 def trees(p):
@@ -367,17 +403,21 @@ def verify(M,mod=None):
         assert gcd(modf(defect,mod),mod) == 1
     return len(W),tests
 
-def receipt(p):
+def receipt(p,future=False):
     assert p >= 1
-    M = Method(p).build()
+    M = Method(p).build(future=future,depth=2 if future else None)
     rr = verify(M)
     print("p",p,"width",len(M.A),"ordinary/local",rr,"probes/nonunit-first",M.probes,M.nonunit,
           "copies/refreshes",M.copies,M.refreshes,"main",M.main_roles,flush=True)
+    if future:
+        print("future depth/literal consumed banks",M.depth,M.future_roles,flush=True)
     if p == 10:
         mod = 11**2
         print("base-change",p,mod,verify(M,mod),"zero head weights mod 11",
               sum(modf(w,11)==0 for w in M.last_head_weights),flush=True)
 
 if __name__ == "__main__":
-    for p in map(int,argv[1:] or [1,2,8,9,10,11,12,13]):
-        receipt(p)
+    future = "--future-probes" in argv
+    args = [x for x in argv[1:] if x != "--future-probes"]
+    for p in map(int,args or ([8,9,10,11,12,13] if future else [1,2,8,9,10,11,12,13])):
+        receipt(p,future)

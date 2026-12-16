@@ -4,7 +4,7 @@
 \[
                         p^2/8+O(p^{5/3}).
 \]
-The same tableau base-changes to every nonzero commutative unital ring with \(p!\) a unit. Its cleared next bush defect is a unit. For the minimum restricted to unit diagonals, the [Lean-certified nonsingular word floor](../../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean) gives the matching leading constant \(1/8\) over each such ring. This is not the sharper field remainder and is not a Lean claim.
+The same tableau base-changes to every nonzero commutative unital ring with \(p!\) a unit. Its cleared next bush defect is a unit. For the minimum restricted to unit diagonals, the [Lean-certified nonsingular word floor](../../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean) gives the matching leading constant \(1/8\) over each such ring. The [one-lift-ahead refinement below](#improved-remainder-one-lift-ahead-probes) lowers the remainder to \(\sqrt2\,p^{3/2}+O(p)\) on this same domain, still a written construction.
 
 The change is to separate scalar quadrature from the chronological weighted pivots. Prescribe each late pivot's weight to be \(1\), and solve the residual scalar moments on a large unrelated head. Nearly all its apparent width is paid by literal virtual copies. The two mixed sample banks are genuinely new old-prefix stages with zero old output, not extra weighted quadrature sites.
 
@@ -80,3 +80,44 @@ Run the standalone [Python replay](replay.py) with no arguments (orders \(1,2,8,
 | 13 | 134 | 20,299 | 29,007 | 11 |
 
 The order-ten tableau also passes the independent recurrence after actual reduction modulo \(121\), with two final head weights zero modulo \(11\). This is an exact test of the unit next-bush witness even when \(p+1\) is nonunit. The replay uses deliberately simple finite schedules; these widths are not small-order upper records.
+
+## Improved remainder: one-lift-ahead probes
+
+**Written all-ring refinement.** The separated-head construction improves to exact ordinary strict SDIRK order \(p\), diagonal \(1\), over \(\mathbb Z[1/p!]\) and every nonzero commutative unital ring with \(p!\) a unit, with
+\[
+                    s\le p^2/8+\sqrt2\,p^{3/2}+O(p).
+\]
+This is a one-sided upper correction. It does not supersede the tighter field coefficient and is not a Lean theorem.
+
+**Literal next data.** Keep the separated-head quadrature, physical pin solves, high-child induction, and residue-class refresh unchanged. Write \(p=2N+\epsilon,\ t_n=2n+\epsilon,\ P_n=t_n-2\). Fix a positive integer \(L\), enter the main range at \(n_0=L+2\), and put \(q_n=n+\epsilon\), \(D_n=q_n+L\). The first main lift buys the highest paid decoder through \(D_{n_0}\) by the original \(L+1\) double-bank preparations. This is the only time the telescoping list of intermediate depths is needed. The first \(q_{n_0}\) coefficient-form rows of the highest decoder already give a genuine decoder of size \(q_{n_0}\): lower-degree input models have zero higher coefficients.
+
+Immediately **before** applying the weighted lift at step \(n<N\), the old prefix already carries its true highest decoder of depth \(D_n\). Choose both sample-clock tuples for the next moment/evaluation coefficient matrix of parameters
+\[
+                   P_{n+1}=t_n,\qquad D_{n+1}=D_n+1 .
+\]
+The tuples and their Bézout identity depend only on \(p,P_{n+1},D_{n+1}\), never on the as-yet-unbuilt output vector or on its local accuracy. Append the true two banks on the old prefix using the size-\(D_n\) primitive feed. They have local purity through \(D_n+1=D_{n+1}\). Their old output weights are zero; the subsequent weighted lift keeps them zero in its *new* output as well: only head and pin rows have output weights, folded copies transfer weights only to assigned head representatives, and no probe is ever such a representative, even if clock-equal. The stage equations of these future probes are now old equations and never subsequently change. All index reads are to those exact physical rows.
+
+After finishing and folding the current lift, the old method for \(n+1\) has ordinary order \(P_{n+1}\). Its moment rows therefore use the actual newly constructed and folded weights, not the old weights used to construct the probes. Its sample rows are the literal two banks just prepared. The same adjugate/Bézout decoder directly gives degree cap \(D_{n+1}-1\) from this data, with no intermediate-depth assumption. Retain its first \(q_{n+1}\) coefficient rows for the two-order lift and use all rows for the fresh high heads and the following probes. Additional old probes, if appended before the lift, only pad these decoder rows by zeros. Since \(n\ge L+2\), each requested top depth is at most the ordinary order paying its moments. This is the entire chronological modification; no previously weighted row, virtual copy, or future donor is used as a sample before its true local grade.
+
+**Fixed-depth count.** The future banks have \(h=2D_{n+1}-P_{n+1}-1=2L+\epsilon+1\) samples each. Thus the extra probe count is
+\[
+      2(L+1)(L+1+\epsilon) + (N-n_0)(4L+2+2\epsilon),
+\]
+if \(N\ge n_0\), with no bank built after the last lift. Apart from the first main head, fresh quadrature births are still at most \(2+\lceil(t_n-1)/L\rceil\) each; all other head sites are folded into old representatives. With the \(n-1\) pins per main lift and \(O(L^2)\) bootstrap, the bound is
+\[
+          s\le p^2/8+\frac{p^2}{4L}+2pL+O(L^2+p).
+\]
+Set \(L=\max(1,\lfloor\sqrt{p/8}\rfloor)\) to get the displayed coefficient. The rounded depth changes this bound only by \(O(p)\); the finitely many targets with no main lift use the prior all-fresh initialization. The next bush is still the same cleared unit \(-1\) (or the unit seed defect at \(p=1,2\)). Every coefficient continues to belong to \(A_p\), and the universal quantifier is by base change, not a uniform choice over infinitely many residue fields.
+
+**Replay.** The shared runner adds the mode \(\texttt{--future-probes}\), taking depth \(2\) at the sanity orders so actual folding and a nontrivial future bank both occur. The complete default mode has exactly its former stdout. The new mode gives:
+
+| Order | Width | Ordinary conditions | Pure-read checks | Folded copies | Consumed future probe counts |
+|---:|---:|---:|---:|---:|---|
+| 8 | 49 | 200 | 1,358 | 0 | none |
+| 9 | 62 | 486 | 3,625 | 0 | none |
+| 10 | 69 | 1,205 | 3,556 | 5 | 10 |
+| 11 | 85 | 3,047 | 9,767 | 5 | 12 |
+| 12 | 92 | 7,813 | 9,869 | 10 | 10, 10 |
+| 13 | 110 | 20,299 | 26,239 | 11 | 12, 12 |
+
+The order-ten case again checks the actual base change modulo 121, now with 3,556 local reads, and uses two final head weights that are zero modulo 11. The mathematical count uses the separately stated square-root depth, not the sanity depth.

@@ -104,21 +104,27 @@ def both_fresh(a,T,tau,s):
             cuts.append(last_cut(a,y,z,th1,lambda_,Dy,Dz))
     return cuts
 
-def one_fresh_third(a,T,tau,r,s,e,Rr):
-    G=hull([one,a,e])
-    m0,m1,m2=moments_with_free_factor(G)
+def one_outside_third_model(a,r,s,e,Rr):
+    m0,m1,m2=moments_with_free_factor(hull([one,a,e]))
     F0,F1,Th1,Tha,L1,La=rows(a,s,m0,m1,m2)
-    l0,l1,l2=[add(scale(Th1,g2(a)*x),scale(Tha,-y/2))for x,y in zip(La,L1)]
-    d=det2(m0,m1,l0,l1)
-    hn=det2(m0,m2,l0,l2)
-    pn=det2(m1,m2,l1,l2)
-
     gamma=moments_with_free_factor(hull([s,e]))
     gfac=(r-s)*(r-e)/Rr
     gamma=[add(v,scale([r,-one],-gfac*r**i))for i,v in enumerate(gamma)]
     Lr,Theta=(L1,Th1) if r is one else (La,Tha)
-    P=add(scale(mul(m0,m0),F0),scale(mul(m0,m1),-F1),
-          mul(Theta,gamma[0]),scale(det2(m1,m0,m2,m1),Lr[0]))
+    Delta=det2(m1,m0,m2,m1)
+    core=(scale(mul(m0,m0),F0),scale(mul(m0,m1),-F1))
+    P=add(*core,mul(Theta,gamma[0]),scale(Delta,Lr[0]))
+    return (m0,m1,m2),(Th1,Tha,L1,La),gamma,Delta,core,P
+
+def one_fresh_third(a,T,tau,r,s,e,Rr):
+    moment,rows0,gamma,_,_,P=one_outside_third_model(a,r,s,e,Rr)
+    m0,m1,m2=moment
+    Th1,Tha,L1,La=rows0
+    l0,l1,l2=[add(scale(Th1,g2(a)*x),scale(Tha,-y/2))for x,y in zip(La,L1)]
+    d=det2(m0,m1,l0,l1)
+    hn=det2(m0,m2,l0,l2)
+    pn=det2(m1,m2,l1,l2)
+    Theta=Th1 if r is one else Tha
     assert len(d)==len(P)==3
     singular=[max(margin(peval(hn,w)),margin(peval(pn,w)))for w in cover(d,100)]
     assert all(x>0 for x in singular)
@@ -172,7 +178,77 @@ def ratio_free_both_outside():
           "12 third-read cuts; strict bounds 2^-11, 2^-13, 2^-4.",flush=True)
 
 
-if __name__=="__main__" and argv[1:]==["--ratio-free-outside"]:
+def ratio_free_one_outside_early():
+    cases=list(onefresh_cases(endpoint_fibers()))
+    assert len(cases)==24
+    second_pivots=[]; nonreal=[]; second_cuts=[]; third_pivots=[]; third_cuts=[]
+    for d,T,tau,r,s,e,Pr in cases:
+        Q=hull([one,d])
+        # Distinguished second s: the actual endpoint r pays the other hull equation.
+        f1=sep(peval(mu(Q),s))
+        y=peval(mu([zero]+Q),s)/f1
+        dr=peval(mu(hull([y,s])),s)/f1
+        W=hull([one,d,e])
+        A0,A1,A2=[M([zero]*j+hull([one,d,e,y]))for j in range(3)]
+        C=[M([zero]*j+hull([s,e,y]))-r**j*(r-s)*(r-e)*(r-y)/Pr
+           -dr*M([zero]*j+W)for j in range(3)]
+        den=sep(A0*C[1]-A1*C[0])
+        second_pivots.append(margin(den))
+        h=(A0*C[2]-A2*C[0])/den
+        pi=(A1*C[2]-A2*C[1])/den
+        pair=roots(h,pi)
+        if not pair:
+            nonreal.append(margin(sep(h*h-4*pi)))
+        else:
+            for w,v in (pair,pair[::-1]):
+                clocks=(one,d,e,y,w,v)
+                for j,x in enumerate(clocks):
+                    for z in clocks[:j]:
+                        sep(x-z)
+                Dy=sep(M(hull([one,d,e,w,v])))
+                Dw=sep(M(hull([one,d,e,y,v])))
+                deltas=tuple(Dy*peval(mu(hull([y,j0])),s)/f1 for j0 in (d,one))
+                second_cuts.append(margin(last_cut(d,y,w,None,None,Dy,Dw,scales=deltas)))
+        # Distinguished third s: cancel H(j) for each j, then use the actual
+        # endpoint equation for r and recover the free compensation at s.
+        moment,rows0,gamma,Delta,core,P=one_outside_third_model(d,r,s,e,Pr)
+        Th1,Thd,L1,Ld=rows0
+        Ths,Ls=(Thd,Ld) if r is one else (Th1,L1)
+        assert len(P)==3
+        for w in cover(P,114):
+            A0,A1,A2=(peval(x,w)for x in moment)
+            Wr,Ws=hull([s,e,w]),hull([r,e,w])
+            Nr0=peval(gamma[0],w)
+            Nr1=M([zero]+Wr)-r*peval(Wr,r)/Pr
+            theta=sep(peval(Ths,w))
+            third_pivots.append(margin(theta))
+            Ns0=-peval(add(*core,scale(Delta,Ls[0])),w)/theta
+            Ns1=M([zero]+Ws)-s*(M(Ws)-Ns0)
+            def part(K):
+                B=mu(K)
+                return (peval(B,r)*Nr0-peval(B,s)*Ns0)/(r-s)
+            S,P0=r+s,r*s
+            f=part([one])
+            g=part([zero,one])+A0/2
+            c=part(Q)+A1/3-(one+S/6)*A0
+            C0=part([zero]+Q)+A2/4-(one+S/12)*A1+(P0/4-S*S/12)*A0
+            u1,v1=(Nr1-Ns1)/(r-s),(Nr0-Ns0)/(r-s)
+            ux,vx=(r*Nr1-s*Ns1)/(r-s),(r*Nr0-s*Ns0)/(r-s)
+            D,V,Z=A1*A1-A0*A2,c*A1-C0*A0,c*A2-C0*A1
+            third_cuts.append(max(margin(f*D-u1*V+v1*Z),margin(g*D-ux*V+vx*Z)))
+    assert tuple(map(len,(second_pivots,nonreal,second_cuts,third_pivots,third_cuts)))==(24,2,44,44,44)
+    floors=tuple(min(a)for a in (second_pivots,second_cuts,third_pivots,third_cuts))
+    assert all(x>1<<(Ball.bits+k)for x,k in zip(floors,(-16,-8,-10,-26)))
+    assert min(nonreal)>1<<(Ball.bits+6)
+    print("Paid second-old kernel, one endpoint distinguished, labelled second/third:",
+          "24 Cramer (2^-16), 2 discriminants below -2^6, 44 third cuts (2^-8);",
+          "44 quadratic projected clocks, 44 Theta guards (2^-10) and 44 cubic cuts (2^-26); strict bounds.",
+          flush=True)
+
+
+if __name__=="__main__" and argv[1:]==["--ratio-free-one-outside-early"]:
+    ratio_free_one_outside_early()
+elif __name__=="__main__" and argv[1:]==["--ratio-free-outside"]:
     ratio_free_both_outside()
 elif __name__=="__main__":
     fibers=endpoint_fibers()

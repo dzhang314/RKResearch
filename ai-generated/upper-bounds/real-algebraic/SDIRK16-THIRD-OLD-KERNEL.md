@@ -285,7 +285,7 @@ At \(t=0\) the two distinguished values are exactly those in the [complete paid 
 
 The earlier distinguished-first/second and both-outside cuts use only the two-label transport for \(Q=(X-1)(X-d)\), those two defect values, and the same sealed moments and literal endpoint models. Their endpoint-fibre routines do not substitute the roots of the second-old-zero equation. The two endpoint-rank certificates then use the same scale equality \(g_r\delta_r=g_s\delta_s\) and the same old denominator checks; the outside clock that supports the generator is allowed in any outside slot, including an endpoint. The \(24+24\) earlier cuts and the degree-six rank \(25/24\) certificates can therefore be reused without changing or rerunning a polynomial model. Their endpoint census excludes this second-supported, zero-old-tap subcase.
 
-Apart from the separately closed \(g_2=0\) branch, the remaining paid short supports in this nonzero-mean head are support at \(1\), and support at \(a\) with nonzero literal \(L_{b,a}\). The zero-mean classifications and other physical charts are untouched. The unrestricted real interval remains **15–17**.
+Apart from the separately closed \(g_2=0\) branch, the remaining paid short supports in this nonzero-mean head are support at \(1\), and support at \(a\) with nonzero literal \(L_{b,a}\). The remaining second-old placements are resolved below. The zero-mean classifications and other physical charts are untouched. The unrestricted real interval remains **15–17**.
 
 ## Two ratio-free endpoint exclusions for a paid second-old kernel
 
@@ -380,4 +380,59 @@ On \(K=(X-y)Q\) both earlier actual reads \(F(K)_y,F(K)_r\) vanish. The rescaled
 
 Run [the existing early-row replay](sdirk16-nonsparse-third-old-kernel.py) with \(\texttt{--ratio-free-outside}\). It checks twelve each of the distinct-clock/Cramer hypotheses, two-row determinants and actual third cuts on the same six enclosed endpoint pairs. The strict lower bounds for \(|A_1-sA_0|\), \(|A_0E_1-A_1E_0|\), and the cleared third difference are \(2^{-11},2^{-13},2^{-4}\). In the distinguished-second lifts the code also separates \(\mu_r(Q),D_w,D_y\) and all clock differences. The historical default is unchanged. First distinguished is impossible, so these two early cases exhaust the both-outside endpoint cell.
 
-For a paid kernel at \(a\) with nonzero literal \(L_{b,a}\), exactly one distinguished endpoint is the remaining endpoint cell. A paid kernel at \(1\) and the zero-grouped-mean branches are not covered by these two exclusions.
+## Exactly one distinguished endpoint: all three chronological cases
+
+Keep the same fixed-head nonzero-mean real ordinary-order-ten strict SDIRK width-16 chart and a length-three mean-kernel generator at the literal second old \(a\). Write \(r\) for the distinguished endpoint, \(e\) for the outside endpoint, \(s\) for the other distinguished label, and \(Q=(X-r)(X-s)\). Thus \(\{r,s\}=\{1,b\}\), and the outside clocks may include the supported \(a\). The first clock cannot be distinguished by the preceding first-row argument. We exclude \(s\) at positions two, three and four. The known normalized model \(P_r\) of the distinguished endpoint gives \(\delta_r=D_r-B'_6(r)/P_r(r)\); the old moment equations fixing \(r,s,e\) are precisely the previous one-outside endpoint equations, with the free distinguished parameter named \(b\). Neither this model nor the paid cubic transport uses a prescribed defect ratio.
+
+**Distinguished second.** The preceding second-row argument forces the first \(y=\mu_s(XQ)/\mu_s(Q)\) and \(\delta_j=D_y\mu_s((X-y)(X-\bar j))/\mu_s(Q)\) for \(j=r,s\), where \(\bar j\) denotes the other distinguished label. Let \(H=(X-w)(X-v)\) be the hull of the actual third and fourth clocks. Its two coefficients are determined by the linear equations
+\[
+\begin{aligned}
+ &\mathcal M(Q(X-y)(X-e)H)=0,\\
+ &\mathcal M((X-s)(X-y)(X-e)H)
+ -\frac{(r-s)(r-y)(r-e)H(r)}{P_r(r)}
+ -\frac{\mu_s((X-y)(X-s))}{\mu_s(Q)}\mathcal M(Q(X-e)H)=0 .
+\end{aligned}
+\]
+The second equates the two *actual* formulas for \(\delta_r\). All 24 endpoint boxes have a separated Cramer determinant. There are two certified negative discriminants; both root orders in each of the other 22 produce 44 lifts with all clocks distinct and genuine read divisors separated. For \(K=(X-y)Q\) both earlier reads are zero, so the actual third row requires \(\Psi_w(\mu K)-\Psi_y(\mu K)=0\) as in the preceding both-outside exclusion. All 44 cleared differences separate.
+
+**Distinguished third.** Now \(y,z\) are outside and \(w\) is the outside fourth clock. Put \(W_2=(X-e)(X-w)\), \(H=(X-y)(X-z)=X^2-hX+p\), \(A_i=\mathcal M(X^iQW_2)\), and \(\Delta=A_1^2-A_0A_2\). Use the paid third-row equation \(\Theta_j\delta_j+L_j\Delta=0\) for each \(j=r,s\), with \(f_0=\mu_s(XQ),f_1=\mu_s(Q)\),
+\(\Theta_j=f_0(jA_0-A_1)+f_1(A_2-jA_1)\), and \(L_j=\mu_s((X-\bar j)H)\).
+Let \(\zeta_j=(D_j-\delta_j)/H(j)\) and \(\gamma_j=\mathcal M((X-\bar j)W_2)-\zeta_j\). If \(v=h-j\), then \(H=(X-j)(X-v)+H(j)\). In particular
+\[
+ \delta_j=A_1-vA_0+H(j)\gamma_j,\quad
+ L_j=f_0-vf_1+H(j)\mu_s(X-\bar j),\quad
+ \Theta_j=-(f_0-vf_1)(A_1-jA_0)-f_1A_0H(j).
+\]
+The scalar moment equation gives
+\(\Delta=(A_1-vA_0)(A_1-jA_0)+A_0^2H(j)\). Cancelling \(H(j)\ne0\) in the paid third equation therefore gives
+\[
+ f_0A_0^2-f_1A_0A_1+\Theta_j\gamma_j
+       +\mu_s(X-\bar j)\Delta=0 .
+\]
+For \(j=r\) we have \(\zeta_r=(r-s)W_2(r)/P_r(r)\); this is the same necessary quadratic in \(w\) as in the earlier one-outside proof. Its 24 complete covers yield 44 boxes. For \(j=s\), \(\Theta_s\) is separated on every box, so this second use of the cancellation *determines* \(\gamma_s\) and hence \(\zeta_s\), with no relation between \(\delta_r\) and \(\delta_s\) assumed. The shared divided-difference observer uses \(M_{j0}=\gamma_j\), \(M_{j1}=\mathcal M(X(X-\bar j)W_2)-j\zeta_j\). Its two cubics \(F_1,F_X\) still must vanish, regardless of \(c,V\). At least one is separated on every box; no numerical \(y,z\) lift is needed in this branch.
+
+The [same early-row runner](sdirk16-nonsparse-third-old-kernel.py) with \(\texttt{--ratio-free-one-outside-early}\) checks these two cases. For the labelled second the 24 Cramer pivots have absolute lower bound \(2^{-16}\), the two negative discriminants are below \(-2^6\), and the 44 chronological cuts have absolute lower bound \(2^{-8}\). For the labelled third the 44 missing-label pivots and 44 maximum-of-two cubic cuts have respective lower bounds \(2^{-10},2^{-26}\). These inequalities are strict.
+
+**Distinguished fourth.** All of \(y,z,w\) are outside, with \(w\) the actual third clock. Use homogeneous coordinates \(W_2=(X-e)(w_0+w_1X)\), \(t_s=(D_s-\delta_s)/H(s)\), \(H=(X-y)(X-z)\); physically \(w_1=1,\ w_0=-w\). Use \(A_i,f,g,c,C_0,\Delta,V,Z\) and \(u_K,v_K\) as in the same paid cubic observer, with the free distinguished read \(t_s\) instead of a model value at \(s\). The four linear forms \(c,C_0,f,g\) have rank three in every old fibre. Since \(c=0\) would force \(C_0=f=g=0\), this proves \(c\ne0\) physically and hence \(V=cD_z\ne0,\ Z=zV\).
+
+For the four cubic inputs \((1,X,Q,XQ)\), define
+\[
+ U=(u_1,u_X,A_1,A_2),\qquad W=(v_1,v_X,A_0,A_1).
+\]
+The first two rescaled rows are \(U-zW,\ U-yW\). For the last component this uses \(yD_y=A_2-zA_1,\ zD_z=A_2-yA_1\), directly from the scalar moment relation. The span is therefore just \(\langle U,W\rangle\).
+
+Use the same divided-difference observer on the pair \((w,y)\), but with complementary hull and free read
+\[
+ W^\star=(s w_1+w_0)(X-e)(VX-Z),
+ \qquad
+ t_s^\star=(sV-Z)t_s .
+\]
+Indeed at the actual clocks the hull is \(V(s-w)(X-e)(X-z)\), and the unscaled free read for this pair is \((D_s-\delta_s)/((s-y)(s-w))\). Scaling it by \(V(s-w)\) gives exactly \(t_s^\star\); this normalization neither assumes a model at the nonendpoint \(s\) nor divides by \(t_s\). Thus the new \(\Xi^\star\) is the true \((w,y)\) difference times \(V(s-w)\ne0\), for any degree-at-most-four input.
+
+The actual third transport puts \(\Xi^\star\circ\mu\) in \(\langle U,W\rangle\). Take its two three-column determinants on \((Q,XQ,K)\), \(K=1,X\). The actual fourth puts \(\mu_s\) in the span of the first three rescaled rows: the correction line is zero at \(s\) and \(1-\rho_s\ne0\). Therefore the determinant of rows \(U,W,\Xi^\star,\mu_s\) on \((1,X,Q,XQ)\) also vanishes. Replacing the third read by \(\Xi^\star\) only subtracts the first read and multiplies by a nonzero constant. All three determinants have degree five. Each lies in \(\mathfrak B=(\Delta,V,Z)\) because its new observer row is a linear combination of \(V,Z\) with polynomial coefficients. Together with the two original cubics these are the entire rank test.
+
+At \([0:0:1]\) in \((w_0,w_1,t_s)\), \(A_i=0,\ U=sW\), and \(\Xi^\star\) vanishes. Thus the three new determinants have zero constant and first jet, by subtracting \(sW\) from \(U\). The two cubic jets are on the \(Z-sV\) line as before. The same old fibres and legal denominators as in the preceding one-outside rank proof give independent first jets of \(V,Z\). In particular the jet map on \(\mathfrak B_6\) is onto, and the two height-free syzygies give \(\dim\mathfrak B_6\le25\) on the actual fibre. The preimage of the jet line has dimension at most 24 and contains \(\Delta w_1^4\). The \(29\times28\) homogeneous matrix of the two cubics and three quintics has rank 24 on all eleven residue fields; their paid span is therefore the whole preimage and forces \(\Delta w_1^4=0\). This contradicts \(\Delta=D_yD_z\ne0,\ w_1=1\).
+
+The [same endpoint-rank runner](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with \(\texttt{--ratio-free-one-outside-fourth}\) verifies the rank-three and jet guards and the rank-24 tests. It uses the same modulus-1019 sealed simple place and old monic-fibre lifts, with factor degrees \((8),(2,2),(1,2,1,2),(1,2,1,2)\) by endpoint orientation. All coefficients are integral there with the actual model denominators units, so the nonzero minors lift; no unknown live-clock coordinate is assumed integral.
+
+This finishes exactly one distinguished endpoint in either order. Together with the two preceding ratio-free exclusions, it rules out a paid length-three mean-kernel generator at the literal second old \(a\), **regardless of the literal old tap**, in this fixed-head nonzero-mean chart. It neither covers a kernel at \(1\) nor changes the zero-mean or other-head cases. The unrestricted real strict SDIRK10 stage interval remains **15–17**.

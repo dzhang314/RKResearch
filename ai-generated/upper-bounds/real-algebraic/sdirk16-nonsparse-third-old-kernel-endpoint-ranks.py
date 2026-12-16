@@ -57,8 +57,9 @@ def rank(K,m):
         if u==len(S):break
     return u
 
-def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False):
+def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False,ratio_free_fourth=False):
     assert not ratio_free or (e is None and not outside_terminal)
+    assert not ratio_free_fourth or (e is not None and not ratio_free)
     R,w0,w1,w2=ring("w0,w1,w2",K)
     one=K.one
     r,s=(ares,one)if role else (one,ares)
@@ -151,6 +152,27 @@ def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False):
         h0,h1=third([R.zero,-Z,V]),third([Z,-V,R.zero])
         norms=[w2*m*m-w1*m*n+w0*n*n for m,n in zip(h0,h1)]
         return R,((F,3),(G,3),*((N,15)for N in norms)),(D,V,Z),(C0,f,g)
+    if ratio_free_fourth:
+        # The first two scaled reads span the rows U,W below. In the
+        # (y,third) observer the fourth is the distinguished s, and the
+        # other outside clock e is the outside endpoint, not a free root.
+        WW=pmul([R.one*(-e),R.one],[-Z,V])
+        WW=[a*(w1*s+w0)for a in WW]
+        Aw=[M([R.zero]*j+pmul(Q,WW))for j in range(3)]
+        Mr=jmom(0,r,dr,pmul([R.one*(-s),R.one],WW))
+        Ms=M(pmul([R.one*(-r),R.one],WW))-(V*s-Z)*w2
+        B=([R.one],[R.zero,R.one],Q,[R.zero]+Q)
+        fw,gw,cw,Cw=[Xi(mu(H),Aw,Mr,Ms)for H in B]
+        Vw,Zw=cw*A1-Cw*A0,cw*A2-Cw*A1
+        U,Wrow=[u1,ux,A1,A2],[v1,vx,A0,A1]
+        raw=[Xi(H,Aw,Mr,Ms)for H in B]
+        read_s=[ve(mu(H),s)for H in B]
+        mat=[U,Wrow,raw,read_s]
+        G4=sum(((-1)**sum(j[i]>j[k]for i in range(4)for k in range(i+1,4))
+                *prod(mat[i][j[i]]for i in range(4))for j in permutations(range(4))),R.zero)
+        rows=((F,3),(G,3),(fw*D-u1*Vw+v1*Zw,5),(gw*D-ux*Vw+vx*Zw,5),(G4,5))
+        return R,rows,(D,V,Z),(c,C0,f,g)
+
     def gp(x):
         return 2*x-one-x*x*K.convert(inv0(2))
     gr,gs=gp(r),gp(s)
@@ -287,34 +309,51 @@ def one_outside_with_distinguished_penultimate():
             for role in (0,1):
                 yield K,aa,K.convert(ee),role,True,B.degree()
 
-def one_outside():
+def first_jet_check(K,F,D,V,Z,s):
+    # At [0:0:1] after dehomogenizing the free distinguished read to 1.
+    a,b=(V.get((1,0,1),K.zero),V.get((0,1,1),K.zero))
+    c,d=(Z.get((1,0,1),K.zero),Z.get((0,1,1),K.zero))
+    assert not V.get((0,0,2),K.zero) and not Z.get((0,0,2),K.zero)
+    assert a*d-b*c
+    j0,j1=c-s*a,d-s*b
+    assert not any(D.get(idx,K.zero)for idx in ((0,0,2),(1,0,1),(0,1,1)))
+    for P,h in F:
+        assert P and {sum(t)for t in P.monoms()}=={h} and not P.get((0,0,h),K.zero)
+        u,v=P.get((1,0,h-1),K.zero),P.get((0,1,h-1),K.zero)
+        assert u*j1==v*j0
+        if h==5:
+            assert not u and not v
+
+def one_outside(*,ratio_free_fourth=False):
     counts={}
     old_fibres=(*one_outside_with_distinguished_terminal(),*one_outside_with_distinguished_penultimate())
     for K,aa,ee,role,out,n in old_fibres:
-        R,F,(D,V,Z)=forms(K,aa,role,ee,out)
-        r,s=(aa,K.one)if role else (K.one,aa)
-        # First jets at [0:0:1] after dehomogenizing w2=1.
-        a,b=(V.get((1,0,1),K.zero),V.get((0,1,1),K.zero))
-        c,d=(Z.get((1,0,1),K.zero),Z.get((0,1,1),K.zero))
-        assert not V.get((0,0,2),K.zero) and not Z.get((0,0,2),K.zero)
-        assert a*d-b*c
-        j0,j1=c-s*a,d-s*b
-        assert not any(D.get(idx,K.zero)for idx in ((0,0,2),(1,0,1),(0,1,1)))
-        for P,h in F:
-            assert P and {sum(t)for t in P.monoms()}=={h} and not P.get((0,0,h),K.zero)
-            assert P.get((1,0,h-1),K.zero)*j1==P.get((0,1,h-1),K.zero)*j0
+        data=forms(K,aa,role,ee,out,ratio_free_fourth=ratio_free_fourth)
+        R,F,(D,V,Z)=data[:3]
+        s=K.one if role else aa
+        first_jet_check(K,F,D,V,Z,s)
+        if ratio_free_fourth:
+            assert rank(K,mixed_matrix([(H,1)for H in data[3]],1,R))==3
         mat=mixed_matrix(F,6,R)
-        assert (len(mat),len(mat[0]))==(26,28) and rank(K,mat)==24
+        assert (len(mat),len(mat[0]))==((29,28)if ratio_free_fourth else (26,28))
+        assert rank(K,mat)==24
         counts.setdefault((out,role),[]).append(n)
     assert counts=={(False,0):[8],(False,1):[2,2],(True,0):[1,2,1,2],(True,1):[1,2,1,2]}
-    print("Paid third-old kernel, one distinguished endpoint: factor degrees",
-          counts,"first jets independent, degree-six rank24 on all 11 fibres.",flush=True)
+    if ratio_free_fourth:
+        print("Paid second-old kernel, one distinguished endpoint, labelled fourth: factor degrees",
+              counts,"c-guard rank3, independent first jets and degree-six rank24 on all 11 fibres.",flush=True)
+    else:
+        print("Paid third-old kernel, one distinguished endpoint: factor degrees",
+              counts,"first jets independent, degree-six rank24 on all 11 fibres.",flush=True)
 
 
 if __name__=="__main__":
-    assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",))
+    assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",),
+                               ("--ratio-free-one-outside-fourth",))
     if "--ratio-free-both" in argv:
         both_distinguished_ratio_free()
+    elif "--ratio-free-one-outside-fourth" in argv:
+        one_outside(ratio_free_fourth=True)
     else:
         if "--one-outside" not in argv:
             both_distinguished()

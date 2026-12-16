@@ -1567,6 +1567,81 @@ The new opt-in uses the same formal interpolation bank, certified
 head, outer projection and directed lifts. The two terminal-one
 opt-ins and other modes are unchanged.
 
+### Regular sole mask at \(a\) with old penultimate \(b\)
+
+Keep the preceding regular real affine fixed-head hypothesis with
+\(T=a,\ \tau=b,\ d=1\). The two starts are non-old; the actual
+third is either \(1\) or the remaining non-old clock.
+The first model is \(P=V_a(1)R_b-R_b(1)V_a\).
+Use \(F=\widetilde B_P\), with no division by \(E_b\) in this
+first polynomial. Its old-degree bound is nine: \(V_a\) is
+affine and \(R_b\) is quadratic in the old parameter, and the
+normalized monomial \(B\)-model has old cap six.
+The side-\(a\) polynomials \(L,R\) are unchanged, including the
+mask identity (36). Therefore the padded outer projection
+has old degree at most \(2\cdot28+8\cdot9=128\);
+its degree-128 coefficient separates.
+
+#### The restored factor and the extra order at \(a=3\)
+
+The remaining old label is now \(1\), so use
+\[
+                       G_1\coloneqq 4a^2-7a+1 .
+                                                              \tag{37}
+\]
+In fact \(C_n(1)=(a-3)S_2G_1\), and \(P(1)=0\) gives
+\(I_n(1)=0\). At \(Y=y-1\), the normalized first polynomial
+belongs to \((G_1,Y)\). Since \(Q_T(1)=0\), all \(z\)-coefficients
+of the scalar \(L\) belong to \((G_1,Y)\) as well. The two scalar
+rows give \(\mathscr E\in(G_1,Y)^2\) and hence \(G_1^2\)
+in the outer projection by the local factor lemma.
+All these evaluations precede enclosure of the head, and
+\(G_1\) is coprime to the old guards.
+
+The common \(H_0^4\) factor still applies, but at \(t=a-3\)
+recenter at \(y_*\) from (35). Here the slope of \(C_n\) is
+\(-24\) at \(a=3\); both \(y_*-1\) and \(y_*-(4-a)\) are
+multiples of \(t\). The terms containing \(C_n(y_*)\) vanish.
+The other terms in the constant evaluations of \(F,L\) contain
+\(H_0 I_n(y_*)\) and \(H_0 Q_T(y_*)\), respectively.
+Both gain an extra \(t\), since \(I_n(1)=Q_T(1)=0\).
+The constant \(z\)-coefficients of \(R\) still contain \(t\)
+by the centre shift. With \(Y=y-y_*\),
+\[
+     F\in(t^2,Y), \qquad \mathscr E\in(t^2,Y)^2(t,Y)^2 .
+\]
+The coefficient powers of the second ideal start \(6,4,2,1\).
+As in the termwise height count following (35), the bounds add
+the \((1,4)\) and \((1,2)\) Sylvester counts, now both with weight
+one. Their sum is six, so \((a-3)^6\) divides the outer
+projection. The exact cleared substitutions check these
+memberships without dividing by a first-clock leading coefficient.
+
+The removals are exactly the proved
+\((a-1)^{12}(a-2)^8(a-3)^6G_1^2\), leaving degree 98.
+The three old poles are forbidden and the reduced values there
+separate. \(G_1\) has two distinct real roots by the sign changes
+in \((0,1)\) and \((1,2)\); restore both.
+The reduced projection's linear remainder modulo \(G_1\) separates
+on those two boxes. Use \(F/(y-1)\) only on these exact \(G_1=0\)
+fibres, where an actual first clock is still non-old.
+
+#### The actual early equations exclude both middle orders
+
+The full real cover has 52 ordinary and two restored old boxes.
+Of 106 first-clock boxes, 29 fail the inner determinant;
+the other 77 give 154 second-clock boxes. Every such box fails
+one of the two actual early equations on (33), now with terminal
+model \(R_a\), or their compatibility. All 183 cuts exceed
+\(2^{-15}\). No choice of the actual third clock and no division
+by \(V_z\) enters these tests. This excludes both middle orders
+in precisely the stated regular sole-mask \(T=a,\tau=b\) role.
+
+Run \(\texttt{sdirk16-affine-masked-terminal-hankel.py --old-penultimate-early-a-b}\).
+It shares the terminal-\(a\) mask and primitive rows, the sealed
+head, and the same factor, cover and lift procedure. The previous
+three opt-ins and the default and other modes are unchanged.
+
 ### Regular non-old penultimate: project the penultimate clock first
 
 The nonsingular Hankel matrix also gives finiteness when the penultimate

@@ -1918,3 +1918,203 @@ first actual \(\nu\) row is the first live stage.
 
 The non-Lobatto ten-dead case remains open; no global
 stage lower bound has changed.
+
+## 13. A spectral restriction excludes the pinned twelve-dead four-label case
+
+The spectral read lemma
+below is independent of placement and can be reused for other
+mask counts. Its new application: a real ordinary DIRK14
+tableau of width twenty cannot have twelve dead stages at
+exactly four numerical labels with the terminal-pinned
+Lobatto inventory. In particular this excludes the **live
+literal origin** four-label case, or whenever all forward
+seventh pures are dead. A dead literal origin with the
+nonpure escape and a non-Lobatto terminal weight remains
+open, as do masks with five or more labels. No unrestricted
+absolute zero-weight cap smaller than twelve is claimed.
+
+### 1. Krylov and dual detection lemmas
+
+Write \(Y=I-C\) for the reflected clock, \(N=A^{\mathsf T}\)
+for the primitive with physical order reversed, \(g=b\) for
+the seed, and \(F_d^-\) for the actual reflected pure space.
+It has \(YF_d^-\subseteq F_{d+1}^-\).
+Let \(Z\) denote the set of dead coordinates, \(\Lambda\)
+their numerical **reflected** clock labels, and \(\pi_Z\)
+their coordinate restriction. The restriction commutes
+with the diagonal clock on its coordinate set.
+
+If \(\pi_Z\) is injective on \(F_j^-\), then for any
+\(u\in F_d^-\) with \(d\le j\) it is injective on the full
+Krylov span \(u,Yu,\ldots,Y^{j-d}u\). If \(m\) is the
+number of nonzero clock blocks of \(u\) and \(m_Z\) the
+number of those blocks with a nonzero actual read on
+\(Z\), this gives the exact rank equality
+\[
+                   \min(m,j-d+1)=\min(m_Z,j-d+1).
+\]
+Indeed the independent block vectors reduce both rank
+computations to the ordinary Vandermonde rank on their
+distinct clock labels. More generally the difference of
+the two ranks is at most \(\dim\ker(\pi_Z|_{F_j^-})\);
+the injective statement applies to a whole multivector
+span \(\sum_{h=0}^{j-d}Y^h F_d^-\) as well. In particular,
+if \(d+|\Lambda|\le j\), the full dead-label hull
+\(Q_\Lambda(Y)\) annihilates \(F_d^-\): it gives a paid
+\(F_j^-\) column vanishing on the mask. These assertions
+are only for pure spaces: the weighted polynomial
+seed columns already vanish on dead coordinates, so one
+cannot transfer injectivity to \(E_j^-\).
+
+One can exceed that restriction grade using paid dual
+scalar powers, **without asserting injectivity at the
+higher grade**. Let \(m_\Lambda=|\Lambda|\) and
+\(u\in F_d^-\). The column \(Q_\Lambda(Y)u\) is a genuine
+pure of grade at most \(d+m_\Lambda\) and is supported
+only on live rows outside \(\Lambda\). It also has zero
+read at the literal terminal stage: in the reflected
+orientation that is the literal origin, \(y_{20}=0\)
+and the first primitive row is zero, so every reflected
+zero-model column has zero first read. In the paid range \(d+m_\Lambda\le13\), if the remaining
+candidate live sites have distinct numerical clocks
+and at most \(14-d-m_\Lambda\) of them survive, the
+column must be zero. Indeed a grade-\((d+m_\Lambda)\)
+reflected pure has paid unweighted clock moments of
+powers 0 through \(13-d-m_\Lambda\), and the resulting
+Vandermonde on those sites has full column rank.
+When there are repeated live sites, this test kills
+only the pools and is not independent coordinate
+injectivity. Nor does it detect a missing block once
+the number of candidate live labels exceeds its
+actual degree budget without more information.
+
+### 2. Actual injectivity and actual Lobatto inventory
+
+Now suppose \(z=12\). The audited identity
+\(\operatorname{rank}(F_7^-|_Z)=z-h\) and
+\(z\le2h+2,\ h\le5\) give \(h=5\) and reflected
+grade-seven injectivity. Restriction to **each** earlier
+pure space is therefore injective, in particular
+\(F_6^-\) has rank five on the dead mask. This does
+not give injection on \(F_8^-\) or above.
+If the literal origin is live, then
+\(\dim(E_7^+\cap Z)=z-5=7\) by the middle seam, and
+any dead-supported grade-seven model is orthogonal
+to \(\mathcal P_6\) and vanishes at the literal origin.
+Test the model \(x P(x)\) against \(P\) to see it
+is pure. Thus \(F_7^+\subset Z\) in that case.
+
+The terminal axis model is \(\Phi(x)=56b_{20} xD(x)\),
+with \(D(1)=1\) the degree-six Jacobi polynomial at the
+tight seam. If \(F_7^+\subset Z\), independently of whether
+the literal origin is live, its pure difference
+\(e_{20}-\Phi(c)\) vanishes on live rows; its terminal read
+then gives \(b_{20}=1/56\). Conversely, even if \(F_7^+\)
+is not all dead, a pinned \(b_{20}=1/56\) still makes this
+difference vanish on live rows. Indeed the dead-supported
+space \(E_7^+\cap Z\) has dimension seven; its model is at
+most a line, since the only polynomial of degree at most
+seven orthogonal to \(\mathcal P_6\) is a multiple of
+shifted \(L_7\). If that model line does not vanish, the
+live seventh image is one-dimensional and contains
+\(L_7(c)|_{\rm live}\), by subtracting the model polynomial
+from a dead-supported column. The live image has nonzero
+terminal read, while the axis difference has zero terminal
+read at the pinned weight. Thus in each pinned case all
+nonterminal live clocks are
+roots of \(xD(x)\). There are at least seven distinct
+nonunit labels with nonzero scalar pools by the exact
+degree-thirteen test \((1-x)\) times the squared hull
+of at most six such labels. There are exactly eight
+live positions including the literal terminal, so all
+these seven nonunit sites are live, distinct, and exactly
+the seven roots of \(xD(x)\); the unit clock is unique
+among live positions. The signed individual weights are
+fixed as their degree-seven cardinal integrals, since
+all eight live numerical clocks are distinct and the
+scalar quadrature is exact through degree thirteen.
+They are positive: at an interior node use \(x(1-x)\)
+times the squared hull of the other five interior nodes;
+at 0 or 1 use respectively \((1-x)D(x)^2\) or \(xD(x)^2\).
+These polynomials have degrees at most thirteen and
+isolate the indicated node with strictly positive integral.
+Reflection yields the same
+eight Lobatto labels, since \(D(1-y)=D(y)\). The seven
+nonzero live labels in reflected coordinates are the
+six interior roots and 1. They need not occur in
+numerical order. In particular one of those labels may
+be original clock zero at a nonliteral live row if the
+literal origin is dead; the arithmetic below includes it.
+
+### 3. Four dead labels force five shared live labels
+
+Suppose exactly four dead numerical labels, so
+\(Q_\Lambda\) has degree four. The spectral mask lemma
+with \(d=3,j=7\) forces \(F_3^-\) to be supported on
+\(\Lambda\). Let \(u_1\) be the first nonzero reflected live clock in physical order. If \(u_1\notin\Lambda\), both primitive discrepancies on \(y\) and \(y^2\) vanish at its row. The earlier marked seed inputs are zero, so the first identity gives \(N_{ii}=u_1/2\); the second discrepancy is then \(g_i u_1^3/6\ne0\). Thus \(u_1\in\Lambda\).
+This initial fact does not assume the backward
+cubic has an ordinary weighted square identity.
+
+Inductively assume the first \(k\) nonzero live
+reflected labels are shared with the dead set, for
+\(1\le k\le4\). For any \(u\in F_{3+k}^-\),
+\(Q_\Lambda(Y)u\) is a genuine \((7+k)\)-pure.
+Its surviving live support excludes the literal
+terminal and the \(k\) known shared live labels.
+There are at most \(7-k\) surviving live rows, all
+with distinct clocks. The \(7-k\) paid scalar powers
+(degrees 0 through \(6-k\)) force it to vanish by
+the dual detection lemma. Thus \(F_{3+k}^-\) is
+supported on \(\Lambda\).
+
+If the next live nonzero label \(u_{k+1}\) were outside
+\(\Lambda\), the first \(3+k\) scalar primitive
+discrepancies vanish at its actual row. Apply them
+to the degree-\((k+2)\) polynomial
+\[
+                 p(y)=y\prod_{h=1}^{k+1}(y-u_h).
+\]
+Indeed its current and earlier seed-marked inputs
+are all zero: at the earlier nonzero seed clocks
+listed in the product, at the reflected origin by
+the factor \(y\), and at every intervening dead
+physical row because \(g=b\) is zero there,
+regardless of its clock. The genuine primitive
+would give \((Jp)(u_{k+1})g_{k+1}=0\), and the seed
+at this live row is nonzero. The finite guard below
+excludes that integral zero. Hence \(u_{k+1}\in\Lambda\).
+After \(k=4\) this forces five distinct shared
+labels in the four-label dead hull, contradiction.
+
+### 4. Exact finite guard on the Lobatto tuples
+
+Use \(D(y)=429y^6-1287y^5+1485y^4-825y^3+225y^2-27y+1\).
+Over \(\mathbb Z_{(1237)}\) the polynomial
+\((y-1)D(y)/429\) is monic. Its seven roots modulo
+1237 are the six distinct roots
+\(184,435,507,731,803,1054\) and 1. Adjoin successively
+an ordered tuple of distinct roots by dividing the
+remaining monic polynomial by the already adjoined
+linear factors at each step. The resulting algebra
+is finite free and reduces to the product of fields
+over all distinct ordered residue tuples. The integral
+\(\int_0^{u_{k+1}}y\prod_{h=1}^{k+1}(y-u_h)\,dy\)
+is an element of this algebra (antiderivative
+denominators divide integers at most seven). It is
+symmetric in the first \(k\) labels. The [exact replay](dirk14-twelve-dead-four-label-lobatto-replay.py)
+checks all choices of the last label and the unordered
+preceding set: for tuple sizes 2,3,4,5 there are
+42,105,140,105 cases, with products of residues
+1192,787,994,395, respectively, all nonzero mod 1237.
+Every ordered residue value is therefore nonzero.
+Multiplication by the integral has nonzero determinant
+after base change to \(\mathbb Q\), making it a unit;
+no real ordered tuple of distinct corresponding
+Lobatto roots can give zero.
+
+The induction uses the exact restriction injection
+only at grade seven for the initial cubic. Its later
+steps use precisely the dual pairing budgets through
+grades eight, nine, ten, and eleven, respectively.
+It does not assume injectivity at those grades or
+assume numerical monotonicity of the physical clocks.

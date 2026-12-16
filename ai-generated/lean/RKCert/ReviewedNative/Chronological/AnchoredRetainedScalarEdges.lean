@@ -58,19 +58,44 @@ private theorem paid_cast_injective {K : Type*} [Field K] {m : ℕ}
   exact le_antisymm (le_of_not_gt fun h => bad j i h hi eq0.symm)
     (le_of_not_gt fun h => bad i j h hj eq0)
 
+/-- The first two offsets of one forbidden point can affect at
+most two starts. All later offsets are handled by the actual pencil. -/
+private theorem card_two_forbidden_offsets (S : Finset ℕ) (forbidden : ℕ → Prop)
+    [DecidablePred forbidden] (uniq : ∀ i j, forbidden i → forbidden j → i=j) :
+    (S.filter fun s => forbidden (s+1) ∨ forbidden (s+2)).card≤2 := by
+  let Early := S.filter fun s => forbidden (s+1) ∨ forbidden (s+2)
+  change Early.card≤2
+  by_cases live : Early.Nonempty
+  · obtain ⟨s,hs⟩ := live
+    obtain ⟨n,hn⟩ : ∃ n, forbidden n := by
+      rcases (Finset.mem_filter.mp hs).2 with f | f
+      · exact ⟨s+1,f⟩
+      · exact ⟨s+2,f⟩
+    have sub : Early⊆({n-1,n-2} : Finset ℕ) := by
+      intro a ha
+      rcases (Finset.mem_filter.mp ha).2 with f | f
+      · have eq := uniq (a+1) n f hn
+        exact Finset.mem_insert.mpr (Or.inl (by omega))
+      · have eq := uniq (a+2) n f hn
+        exact Finset.mem_insert.mpr (Or.inr (Finset.mem_singleton.mpr (by omega)))
+    exact (Finset.card_le_card sub).trans (by
+      simpa only [Finset.card_singleton] using Finset.card_insert_le (n-1) ({n-2} : Finset ℕ))
+  · simp [Finset.not_nonempty_iff_eq_empty.mp live]
+
 set_option maxHeartbeats 2800000
 
 /-- The actual guarded first-deficient polynomial profile gives
 at least `degree+3` distinct retained edges with literal genuine
 states on both ends and a preceding value through the detecting
 head. Both coefficients and ratios are paid. Only the global
-suffix continuation and count remain downstream. -/
-theorem ResidualBand.first_deficient_retained_scalar_edges
+suffix continuation and count remain downstream. Later collisions
+are already in the bad-start budget, so at most two additional
+starts are removed. -/
+theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
     {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
     (P : ResidualBand K d g) (anchor : P.x 0=0)
     (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
     (endUnit : ((d+1:ℕ):K)≠0)
-    (sampleUnits : ∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0)
     (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
     (large : 3≤g) (near : 2*g*g+5*g≤d+1)
     (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
@@ -85,6 +110,7 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
     let T := prefixClock P.x P.W c
     let H := D.ker ⊓ T.ker
     rowIngress T₀ 0 (e (g-1)+1) (e g)<g → IsCompl G.ker H →
+    ((∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
     let h := g*g+3*g
     let m := 2*g*g+5*g-1
     let raw (j : ℕ) : I → K := if hj : j≤d then fun k => P.powerColumn ⟨j,by omega⟩ k.val else 0
@@ -98,7 +124,7 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
         raw j=v • eval (j+1) ∧ raw (j+1)=w • eval (j+2) ∧
         ∀ k : I, k.val.val < h → raw (j-1) k=u*eval j k := by
   classical
-  intro T₀ C₀ e c I D T H short split h m raw
+  intro T₀ C₀ e c I D T H short split policy h m raw
   let W := prefixErrors P.W c
   let t := g-finrank K H
   let Q' := L.toLinearMap.comp W.mkQ
@@ -127,7 +153,10 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
   let null (a : K) := finrank K (A.map (evalRingHom a)).mulVecLin.ker
   let S := Finset.Icc 1 (m-t)
   let Bad := S.filter fun s => 2≤null (cast s)
-  let Good := S\Bad
+  let Good₀ := S\Bad
+  let forbidden (n : ℕ) := n∈Finset.Icc 2 m ∧ ((n+q:ℕ):K)=0
+  let Early := Good₀.filter fun s => forbidden (s+1) ∨ forbidden (s+2)
+  let Good := Good₀\Early
   let R := Good.biUnion fun s => Finset.Icc (s+1) (s+t-1)
   let bad := Bad.image cast
   have badS : Bad⊆S := Finset.filter_subset _ _
@@ -137,7 +166,7 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
   have bOff : 0∉bad := by
     intro zero
     obtain ⟨s,hs,eq⟩ := Finset.mem_image.mp zero
-    exact sampleUnits _ (by omega) (by have b := (sBound s (badS hs)).2.2; omega) eq
+    exact units _ (by omega) ((sBound s (badS hs)).2.2.trans mD) eq
   have bHigh : ∀ a∈bad, 2≤null a := by
     intro a ha
     obtain ⟨s,hs,rfl⟩ := Finset.mem_image.mp ha
@@ -145,9 +174,9 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
   have bCard : bad.card=Bad.card := by
     apply Finset.card_image_of_injOn
     intro i hi j hj eq
-    exact paid_cast_injective (K := K) (m := m) (fun k kp kb => sampleUnits k kp (by omega))
+    exact paid_cast_injective (K := K) (m := m) (fun k kp kb => units k kp (kb.trans mD))
       (sBound i (badS hi)).2.2 (sBound j (badS hj)).2.2 eq
-  have gCard : Good.card=(m-t)-bad.card := by
+  have gCard : Good₀.card=(m-t)-bad.card := by
     change (S\Bad).card=_
     rw [Finset.card_sdiff_of_subset badS,bCard,show S.card=m-t by simp [S]]
   have q₂' : 2≤q := q₂
@@ -156,26 +185,97 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
   change q+bad.card+5≤m ∧ q+bad.card+2*g+(finrank K H)*(g-1)≤2*g*g+5*g at bud
   rw [← mPlus] at bud
   have qM : q≤m := by omega
-  have live : Good.Nonempty := Finset.card_pos.mp (by rw [gCard]; omega)
-  have edgeCount : q+3≤R.card := by
-    have c := retain_intervals_card Good live t t₂
-    change Good.card+(t-2)≤R.card at c
-    rw [gCard] at c
+  have uniq (i j : ℕ) (hi : forbidden i) (hj : forbidden j) : i=j := by
+    obtain ⟨hi,iz⟩ := hi
+    obtain ⟨hj,jz⟩ := hj
+    obtain ⟨hi₂,him⟩ := Finset.mem_Icc.mp hi
+    obtain ⟨hj₂,hjm⟩ := Finset.mem_Icc.mp hj
+    rw [Nat.cast_add] at iz jz
+    have ij : (i:K)=(j:K) := add_right_cancel (iz.trans jz.symm)
+    have i₁ : 1 ≤ i := by omega
+    have j₁ : 1 ≤ j := by omega
+    have cast_eq : ((i-1+1:ℕ):K)=((j-1+1:ℕ):K) := by
+      rw [Nat.sub_add_cancel i₁,Nat.sub_add_cancel j₁]
+      exact ij
+    have pair : i-1=j-1 :=
+      paid_cast_injective (K := K) (m := m) (fun k kp kb => units k kp (kb.trans mD))
+        (show i-1+1≤m by omega) (show j-1+1≤m by omega) cast_eq
     omega
+  have earlyS : Early⊆Good₀ := Finset.filter_subset _ _
+  have earlyCard : Early.card≤2 := card_two_forbidden_offsets Good₀ forbidden uniq
+  have loss : Good₀.card≤Good.card+2 := by
+    change Good₀.card≤(Good₀\Early).card+2
+    rw [Finset.card_sdiff_of_subset earlyS]
+    have cap := Finset.card_le_card earlyS
+    omega
+  have live : Good.Nonempty := Finset.card_pos.mp (by rw [gCard] at loss; omega)
+  have edgeCount : q+3≤R.card := by
+    have count := retain_intervals_card Good live t t₂
+    change Good.card+(t-2)≤R.card at count
+    rcases policy with every | slack
+    · have empty : Early=∅ := by
+        apply Finset.not_nonempty_iff_eq_empty.mp
+        rintro ⟨s,hs⟩
+        rcases (Finset.mem_filter.mp hs).2 with f | f
+        · have bound := Finset.mem_Icc.mp f.1
+          exact every (s+1+q) (by omega) (by omega) f.2
+        · have bound := Finset.mem_Icc.mp f.1
+          exact every (s+2+q) (by omega) (by omega) f.2
+      have eq : Good=Good₀ := by simp [Good,empty]
+      rw [eq,gCard] at count
+      omega
+    · have credit : 8≤2*g+(finrank K H)*(g-1) := by
+        rcases slack with large | alive
+        · omega
+        · have pos := Nat.mul_le_mul (show 1≤finrank K H by omega) (show 2≤g-1 by omega)
+          omega
+      rw [gCard] at loss
+      omega
+  have shifted (s n : ℕ) : cast s+(n:K)=((s+1+n:ℕ):K) := by
+    simp only [cast,Nat.cast_add]
+  have safe (s : ℕ) (hs : s∈Good) (n : ℕ) (hn : n∈Finset.Icc (s+1) (s+t)) :
+      ((n+q:ℕ):K)≠0 := by
+    intro z
+    have hg₀ := (Finset.mem_sdiff.mp hs).1
+    have hsS := (Finset.mem_sdiff.mp hg₀).1
+    have sr := sBound s hsS
+    have nb := Finset.mem_Icc.mp hn
+    have f : forbidden n := ⟨Finset.mem_Icc.mpr ⟨by omega,by omega⟩,z⟩
+    by_cases small : n=s+1 ∨ n=s+2
+    · apply (Finset.mem_sdiff.mp hs).2
+      refine Finset.mem_filter.mpr ⟨hg₀,?_⟩
+      rcases small with eq | eq
+      · exact Or.inl (eq ▸ f)
+      · exact Or.inr (eq ▸ f)
+    let i : Fin t := ⟨n-(s+1),by omega⟩
+    have ni : s+1+i.val=n := by dsimp only [i]; omega
+    have late : 2 ≤ i.val := by
+      change 2 ≤ n-(s+1)
+      omega
+    have ordinary (j : Fin t) : cast s+(j.val:K)≠0 := by
+      rw [shifted]
+      exact units _ (by omega) (by have := j.isLt; omega)
+    have col : cast s+(i.val:K)+(q:K)=0 := by
+      rw [shifted,ni,← Nat.cast_add]
+      exact z
+    have high : 2≤null (cast s) := P.first_deficient_late_collision_bad anchor origin units top tri lg near G L
+      sr.1 t₂ (sr.2.1.trans mD) short split r q μ μ₀ bezout pen scalar ordinary i late col
+    exact (Finset.mem_sdiff.mp hg₀).2 (Finset.mem_filter.mpr ⟨hsS,high⟩)
   let eval (a : ℕ) : I → K := fun k => (r k).eval (a:K)
   let ratio (a : ℕ) : K := μ*(a:K)/((a+q:ℕ):K)
-  have ratioNZ (a : ℕ) (p : 0<a) (b : a≤m) : ratio a≠0 := by
-    exact div_ne_zero (mul_ne_zero μ₀ (sampleUnits a p (by omega))) (sampleUnits (a+q) (by omega) (by omega))
+  have ratioNZ (a : ℕ) (p : 0<a) (b : a≤m) (den : ((a+q:ℕ):K)≠0) : ratio a≠0 :=
+    div_ne_zero (mul_ne_zero μ₀ (units a p (b.trans mD))) den
   refine ⟨r,q,μ,R,μ₀,q₂',edgeCount,every,head,?_⟩
   intro ev rr j hj
   obtain ⟨s,hs,inside⟩ := Finset.mem_biUnion.mp hj
-  have sob := sBound s (Finset.mem_sdiff.mp hs).1
+  have hg₀ := (Finset.mem_sdiff.mp hs).1
+  have sob := sBound s (Finset.mem_sdiff.mp hg₀).1
   have bnd := Finset.mem_Icc.mp inside
   have jBounds : 2≤j ∧ j<m := by omega
   have sD : s+t≤d := sob.2.1.trans mD
   have simple : null (cast s)=1 := by
-    have upper : ¬2≤null (cast s) := fun e => (Finset.mem_sdiff.mp hs).2
-      (Finset.mem_filter.mpr ⟨(Finset.mem_sdiff.mp hs).1,e⟩)
+    have upper : ¬2≤null (cast s) := fun e => (Finset.mem_sdiff.mp hg₀).2
+      (Finset.mem_filter.mpr ⟨(Finset.mem_sdiff.mp hg₀).1,e⟩)
     have low := P.first_deficient_sample_nullity anchor origin units top tri lg near G L.toLinearMap
       sob.1 t₂ sD short split.sup_eq_top
     change 1≤null (cast s) at low
@@ -184,8 +284,8 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
     have val := i.isLt
     have a₀ : 0<s+1+i.val := by omega
     have am : s+1+i.val≤m := by omega
-    have l := sampleUnits (s+1+i.val) a₀ (by omega)
-    have r := sampleUnits (s+1+i.val+q) (by omega) (by omega)
+    have l := units (s+1+i.val) a₀ (am.trans mD)
+    have r := safe s hs (s+1+i.val) (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)
     exact ⟨by simpa only [cast,Nat.cast_add,Nat.cast_one] using l,
       by simpa only [cast,Nat.cast_add,Nat.cast_one] using r⟩
   obtain ⟨w,wNZ,later,first,step⟩ := P.first_deficient_scalar_sample_alignment anchor origin units top
@@ -206,9 +306,12 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
     simp only [Nat.cast_add,Nat.cast_one]
     rw [add_right_comm (s:K) 1 (a.val:K)]
   refine ⟨jBounds.1,jBounds.2,w k.castSucc,w i.castSucc,w i.succ,
-    wNZ _,wNZ _,wNZ _,ratioNZ j (by omega) (by omega),ratioNZ (j+1) (by omega) (by omega),?_,?_,?_,?_,?_⟩
+    wNZ _,wNZ _,wNZ _,ratioNZ j (by omega) (by omega)
+      (safe s hs j (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)),
+    ratioNZ (j+1) (by omega) (by omega)
+      (safe s hs (j+1) (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)),?_,?_,?_,?_,?_⟩
   · have e := step k
-    rw [kt,norm,back,Nat.sub_add_cancel (by omega : 1≤j)] at e
+    rw [kt,norm,back,Nat.sub_add_cancel (show 1 ≤ j by omega)] at e
     exact e
   · have e := step i
     rwa [norm,now] at e
@@ -245,7 +348,7 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
   · intro z zh
     have pre : j-1≤d := by omega
     have ea : cast s+(k.val:K)=(j:K) := by
-      rw [← Nat.sub_add_cancel (by omega : 1≤j),← back]
+      rw [← Nat.sub_add_cancel (show 1 ≤ j by omega),← back]
       simp only [cast,Nat.cast_add,Nat.cast_one]
       rw [add_right_comm (s:K) 1 (k.val:K)]
     by_cases k0 : k.castSucc=0
@@ -270,5 +373,46 @@ theorem ResidualBand.first_deficient_retained_scalar_edges
       have finEq : (⟨s+k.val,by have := k.isLt; omega⟩ : Fin (d+1))=
         ⟨j-1,by omega⟩ := Fin.ext back
       rwa [finEq,ea] at l
+
+
+/-- The original doubled-range guard gives
+at least `degree+3` distinct retained edges with literal genuine
+states on both ends and a preceding value through the detecting
+head. Both coefficients and ratios are paid. Only the global
+suffix continuation and count remain downstream. -/
+theorem ResidualBand.first_deficient_retained_scalar_edges
+    {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
+    (P : ResidualBand K d g) (anchor : P.x 0=0)
+    (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
+    (endUnit : ((d+1:ℕ):K)≠0)
+    (sampleUnits : ∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
+    (ontoG : Function.Surjective G)
+    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) ≃ₗ[K] (κ → K)) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let c := g*g+5*g
+    let I := PhysicalPrefix (d+1) c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H := D.ker ⊓ T.ker
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g → IsCompl G.ker H →
+    let h := g*g+3*g
+    let m := 2*g*g+5*g-1
+    let raw (j : ℕ) : I → K := if hj : j≤d then fun k => P.powerColumn ⟨j,by omega⟩ k.val else 0
+    ∃ (r : I → K[X]) (q : ℕ) (μ : K) (R : Finset ℕ),
+      μ≠0 ∧ 2≤q ∧ q+3≤R.card ∧
+      (∀ k, (r k).natDegree≤q) ∧ (∀ k, k.val.val < h → (r k).natDegree+2≤q) ∧
+      let eval (a : ℕ) : I → K := fun k => (r k).eval (a:K)
+      let ratio (a : ℕ) : K := μ*(a:K)/((a+q:ℕ):K)
+      ∀ j∈R, 2≤j ∧ j<m ∧ ∃ u v w : K, u≠0 ∧ v≠0 ∧ w≠0 ∧
+        ratio j≠0 ∧ ratio (j+1)≠0 ∧ v=ratio j*u ∧ w=ratio (j+1)*v ∧
+        raw j=v • eval (j+1) ∧ raw (j+1)=w • eval (j+2) ∧
+        ∀ k : I, k.val.val < h → raw (j-1) k=u*eval j k := by
+  intro T₀ C₀ e c I D T H short split
+  exact P.first_deficient_retained_scalar_edges_of_collision_guard anchor origin units endUnit top tri large near G ontoG L short split (Or.inl sampleUnits)
 
 end RKResearch.Certified.Graded.Chronological

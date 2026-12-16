@@ -47,6 +47,36 @@ theorem ResidualBand.anchored_prefix_primitive_local (P : ResidualBand K d g)
   rw [off,add_zero] at sum
   exact sum.symm
 
+/-- Three consecutive positive powers cannot all vanish through
+the detecting head, even when their reads omit the virtual origin. -/
+theorem ResidualBand.power_no_three_physical_prefix (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0) {b c : ℕ} (bc : b≤c)
+    (visible : ∀ w∈P.W, (∀ i : Fin (d+1), i.val<b → w i=0) → w=0)
+    {s : ℕ} (start : 0<s) (bound : s+2≤d) :
+    (∀ j : Fin 3, ∀ i : PhysicalPrefix (d+1) c, i.val.val<b →
+      P.powerColumn ⟨s+j.val,by have := j.isLt; omega⟩ i.val=0) → False := by
+  intro vanished
+  obtain ⟨_,pos,_,_⟩ := P.power_relations anchor origin units top
+  have all (i : Fin (d+1)) (hi : i.val < b) :
+      P.powerColumn ⟨s,by omega⟩ i=0 ∧ P.powerColumn ⟨s+1,by omega⟩ i=0 ∧
+      P.powerColumn ⟨s+2,by omega⟩ i=0 := by
+    have read (j : Fin 3) : P.powerColumn ⟨s+j.val,by have := j.isLt; omega⟩ i=0 := by
+      by_cases zero : i=0
+      · subst i
+        apply pos
+        intro eq
+        have z := congrArg Fin.val eq
+        change s+j.val=0 at z
+        omega
+      · have live : 0 < i.val := by
+          by_contra! nonpos
+          exact zero (Fin.ext (le_antisymm nonpos (Nat.zero_le _)))
+        exact vanished j ⟨i,live,hi.trans_le bc⟩ hi
+    exact ⟨read 0,read ⟨1,by decide⟩,read ⟨2,by decide⟩⟩
+  exact P.power_no_three anchor origin units top tri b visible (j := s) bound all
+
 /-- Consecutive genuine inputs give a nonzero guarded sample.
 The returned tuple retains every literal later power and changes
 only the initial power by the stated joint-kernel vector. -/
@@ -122,21 +152,9 @@ theorem ResidualBand.actual_chain_sample_with_later_reads (P : ResidualBand K d 
         change r k = 0 at p
         rw [show r k = raw k by simp [r,h]] at p
         exact congrFun p i
-    apply P.power_no_three anchor origin units top tri b visible (j := s) (by omega)
-    intro a ha
-    have on (k : Fin (t+1)) : P.powerColumn (j k) a=0 := by
-      by_cases q : a=0
-      · rw [q]
-        apply pos
-        intro eq
-        have z := congrArg Fin.val eq
-        dsimp [j] at z
-        omega
-      · have nz : 0 < a.val := by
-          by_contra! h
-          exact q (Fin.ext (le_antisymm h (Nat.zero_le _)))
-        exact short k ⟨a,nz,ha.trans_le bc⟩ ha
-    exact ⟨on 0,on ⟨1,by omega⟩,on ⟨2,by omega⟩⟩
+    apply P.power_no_three_physical_prefix anchor origin units top tri bc visible start (by omega)
+    intro j i hi
+    exact short ⟨j.val,by have := j.isLt; omega⟩ i hi
   · intro i
     rw [(same i).1,(same i).2,localP]
   · funext i

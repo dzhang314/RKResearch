@@ -66,16 +66,15 @@ private theorem polynomial_value_span_card {I J : Type*} [Fintype I] [Fintype J]
 
 set_option maxHeartbeats 3500000
 
-/-- Under the written paid unit range, the first-deficient short
-entrance cannot occur at `g≥3`: its retained actual columns would
+/-- Under the extended unit fallback or the guarded late-collision
+budget, the first-deficient short entrance cannot occur at `g≥3`: its retained actual columns would
 fit in the coefficient span of a single degree-`q` polynomial
 profile through the entire physical suffix. -/
-theorem ResidualBand.first_deficient_scalar_exit
+theorem ResidualBand.first_deficient_scalar_exit_of_collision_guard
     {κ η : Type*} [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η]
     (P : ResidualBand K d g) (anchor : P.x 0=0)
     (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
     (endUnit : ((d+1:ℕ):K)≠0)
-    (sampleUnits : ∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0)
     (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
     (large : 3≤g) (near : 2*g*g+5*g≤d+1)
     (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
@@ -88,14 +87,16 @@ theorem ResidualBand.first_deficient_scalar_exit
     let D := prefixPrimitive P.primitiveMatrix P.W c
     let T := prefixClock P.x P.W c
     let H := D.ker ⊓ T.ker
+    ((∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
     IsCompl G.ker H → g≤rowIngress T₀ 0 (e (g-1)+1) (e g) := by
   classical
-  intro T₀ C₀ e c D T H split
+  intro T₀ C₀ e c D T H guard split
   by_contra! short
-  obtain ⟨p,q,μ,R,μ₀,q₂,size,deg,head,edge⟩ := P.first_deficient_retained_scalar_edges anchor origin units
-    endUnit sampleUnits top tri large near G ontoG L short split
+  obtain ⟨p,q,μ,R,μ₀,q₂,size,deg,head,edge⟩ := P.first_deficient_retained_scalar_edges_of_collision_guard anchor origin units
+    endUnit top tri large near G ontoG L short split guard
   let h := g*g+3*g
   let m := 2*g*g+5*g-1
+  have mD : m≤d := by dsimp only [m]; omega
   let I := PhysicalPrefix (d+1) (d+1)
   let F := PhysicalPrefix (d+1) c
   let J := PhysicalPrefix (d+1) h
@@ -139,7 +140,7 @@ theorem ResidualBand.first_deficient_scalar_exit
     have e0 : (i:K)=(j:K) := add_right_cancel (by
       simpa only [cast,Nat.cast_add,Nat.cast_one] using e : (i:K)+1=(j:K)+1)
     have imposs (a b : ℕ) (lt : a<b) (bd : b<m) (eq : (a:K)=(b:K)) : False := by
-      apply sampleUnits (b-a) (by omega) (by omega)
+      apply units (b-a) (by omega) (by omega)
       rw [Nat.cast_sub lt.le,eq,sub_self]
     exact le_antisymm (le_of_not_gt fun h => imposs j i h ide e0.symm)
       (le_of_not_gt fun h => imposs i j h jde e0)
@@ -150,6 +151,11 @@ theorem ResidualBand.first_deficient_scalar_exit
   choose j0 jMem jCast using find
   let Raw (j : ℕ) : I → K := if hj : j≤d then fun k => P.powerColumn ⟨j,by omega⟩ k.val else 0
   let Ratio (j : ℕ) : K := μ*(j:K)/((j+q:ℕ):K)
+  have denom {j : ℕ} (nonzero : Ratio j≠0) : ((j+q:ℕ):K)≠0 := by
+    intro zero
+    apply nonzero
+    change μ*(j:K)/((j+q:ℕ):K)=0
+    rw [zero,div_zero]
   have pack (a : K) (ha : a∈S) : ∃ b u v : K, b≠0 ∧ u≠0 ∧ v≠0 ∧
       Ratio (j0 a ha)≠0 ∧ Ratio (j0 a ha+1)≠0 ∧
       u=Ratio (j0 a ha)*b ∧ v=Ratio (j0 a ha+1)*u ∧
@@ -210,24 +216,17 @@ theorem ResidualBand.first_deficient_scalar_exit
     apply eq_sub_iff_add_eq.mpr
     simpa only [cast,Nat.cast_add,Nat.cast_one] using jCast a ha
   have stageData (a : K) (ha : a∈S) : 2≤j0 a ha ∧ j0 a ha<m := inBand _ (jMem a ha)
-  have qM : q<m := by
-    have sizeI : R.card≤(Finset.Icc 2 (m-1)).card := Finset.card_le_card (by
-      intro j hj
-      have e := inBand j hj
-      exact Finset.mem_Icc.mpr ⟨e.1,by omega⟩)
-    rw [Nat.card_Icc] at sizeI
-    omega
   have unitPaid (a : K) (ha : a∈S) : a≠0 ∧ a+(q:K)≠0 ∧ a-1≠0 := by
     let k := j0 a ha
     have kb := stageData a ha
     rw [← jCast a ha]
-    refine ⟨sampleUnits _ (by omega) (by omega),?_,?_⟩
+    refine ⟨units _ (by omega) (by omega),?_,?_⟩
     · change ((k+1:ℕ):K)+(q:K)≠0
       rw [← Nat.cast_add]
-      exact sampleUnits _ (by omega) (by omega)
+      exact denom (r1 a ha)
     · change ((k+1:ℕ):K)-1≠0
       rw [Nat.cast_add,Nat.cast_one,add_sub_cancel_right]
-      exact sampleUnits _ (by omega) (by omega)
+      exact units _ (by omega) (by omega)
   obtain ⟨_,originPow,clockPow,primitivePow⟩ := P.power_relations anchor origin units top
   let res : (Fin (d+1) → K) →ₗ[K] (I → K) := LinearMap.funLeft K K Subtype.val
   have rawEq {k : ℕ} (hk : k≤d) : Raw k=res (P.powerColumn ⟨k,by omega⟩) := dite_eq_left hk
@@ -266,7 +265,7 @@ theorem ResidualBand.first_deficient_scalar_exit
     have dnow : a+(q:K)≠0 := (unitPaid a ha).2.1
     have dprev : a-1+(q:K)≠0 := by
       rw [← qprev]
-      exact sampleUnits _ (by omega) (by omega)
+      exact denom (r0 a ha)
     rw [show U a=(u a ha)⁻¹ • Raw k from dite_eq_left ha,
       show V a=(v a ha)⁻¹ • Raw (k+1) from dite_eq_left ha,
       show Z a=(b a ha)⁻¹ • Raw (k-1) from dite_eq_left ha]
@@ -351,6 +350,69 @@ theorem ResidualBand.first_deficient_scalar_exit
   rw [Fintype.card_coe] at span
   omega
 
+/-- Under the written paid unit range, the first-deficient short
+entrance cannot occur at `g≥3`: its retained actual columns would
+fit in the coefficient span of a single degree-`q` polynomial
+profile through the entire physical suffix. -/
+theorem ResidualBand.first_deficient_scalar_exit
+    {κ η : Type*} [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η]
+    (P : ResidualBand K d g) (anchor : P.x 0=0)
+    (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
+    (endUnit : ((d+1:ℕ):K)≠0)
+    (sampleUnits : ∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
+    (ontoG : Function.Surjective G)
+    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) ≃ₗ[K] (κ → K)) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let c := g*g+5*g
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H := D.ker ⊓ T.ker
+    IsCompl G.ker H → g≤rowIngress T₀ 0 (e (g-1)+1) (e g) := by
+  intro T₀ C₀ e c D T H split
+  exact P.first_deficient_scalar_exit_of_collision_guard anchor origin units endUnit top tri large near G ontoG L
+    (Or.inl sampleUnits) split
+
+/-- The first-deficient short entrance is impossible under the paid
+unit guards, without a chosen guard or coordinates in the statement. -/
+theorem ResidualBand.first_deficient_no_short_ingress_of_collision_guard
+    (P : ResidualBand K d g) (anchor : P.x 0=0)
+    (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
+    (endUnit : ((d+1:ℕ):K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let c := g*g+5*g
+    let H := (prefixPrimitive P.primitiveMatrix P.W c).ker ⊓ (prefixClock P.x P.W c).ker
+    ((∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
+    g≤rowIngress T₀ 0 (e (g-1)+1) (e g) := by
+  classical
+  intro T₀ C₀ e c H guard
+  let I := PhysicalPrefix (d+1) c
+  let W := prefixErrors P.W c
+  let D := prefixPrimitive P.primitiveMatrix P.W c
+  let T := prefixClock P.x P.W c
+  let L := (Module.finBasis K ((I → K) ⧸ W)).equivFun
+  obtain ⟨V,hv⟩ := H.exists_isCompl
+  let chart := (Module.finBasis K H).equivFun
+  let G := chart.toLinearMap.comp (H.projectionOnto V hv)
+  have ontoG : Function.Surjective G := chart.surjective.comp (Submodule.projectionOnto_surjective hv)
+  have kerG : G.ker=V := by
+    change (chart.toLinearMap.comp (H.projectionOnto V hv)).ker=V
+    rw [LinearMap.ker_comp_of_ker_eq_bot _ (LinearMap.ker_eq_bot.mpr chart.injective),
+      Submodule.ker_projectionOnto]
+  apply P.first_deficient_scalar_exit_of_collision_guard anchor origin units endUnit top tri large near G ontoG L guard
+  change IsCompl G.ker H
+  rw [kerG]
+  exact hv.symm
+
+
 /-- The first-deficient short entrance is impossible under the paid
 unit guards, without a chosen guard or coordinates in the statement. -/
 theorem ResidualBand.first_deficient_no_short_ingress
@@ -364,26 +426,7 @@ theorem ResidualBand.first_deficient_no_short_ingress
     let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let e := rowEnd T₀ (C₀ ⊓ annih P.W)
     g≤rowIngress T₀ 0 (e (g-1)+1) (e g) := by
-  classical
   intro T₀ C₀ e
-  let c := g*g+5*g
-  let I := PhysicalPrefix (d+1) c
-  let W := prefixErrors P.W c
-  let D := prefixPrimitive P.primitiveMatrix P.W c
-  let T := prefixClock P.x P.W c
-  let H := D.ker ⊓ T.ker
-  let L := (Module.finBasis K ((I → K) ⧸ W)).equivFun
-  obtain ⟨V,hv⟩ := H.exists_isCompl
-  let chart := (Module.finBasis K H).equivFun
-  let G := chart.toLinearMap.comp (H.projectionOnto V hv)
-  have ontoG : Function.Surjective G := chart.surjective.comp (Submodule.projectionOnto_surjective hv)
-  have kerG : G.ker=V := by
-    change (chart.toLinearMap.comp (H.projectionOnto V hv)).ker=V
-    rw [LinearMap.ker_comp_of_ker_eq_bot _ (LinearMap.ker_eq_bot.mpr chart.injective),
-      Submodule.ker_projectionOnto]
-  apply P.first_deficient_scalar_exit anchor origin units endUnit sampleUnits top tri large near G ontoG L
-  change IsCompl G.ker H
-  rw [kerG]
-  exact hv.symm
+  exact P.first_deficient_no_short_ingress_of_collision_guard anchor origin units endUnit top tri large near (Or.inl sampleUnits)
 
 end RKResearch.Certified.Graded.Chronological

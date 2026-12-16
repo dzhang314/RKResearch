@@ -2,6 +2,8 @@ module
 
 public import RKCert.ReviewedNative.Chronological.RationalPencilDegree
 public import RKCert.ReviewedNative.Chronological.ShiftedChainPencil
+import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+import Mathlib.Order.Interval.Finset.Nat
 import Mathlib.Tactic.FieldSimp
 import Lean.Elab.Tactic.Omega
 
@@ -12,6 +14,7 @@ public section
 namespace RKResearch.Certified.Graded.Chronological
 
 open Matrix Polynomial
+open scoped BigOperators
 
 variable {K I κ : Type*} [Field K] [Fintype I]
 
@@ -84,6 +87,33 @@ theorem scalar_polynomial_profile_sample
     change (a+ε)*(D *ᵥ v a) i=μ*(Q *ᵥ v (a+1)) i
     simpa only [eval_mul,eval_add,eval_X,eval_C,eval_polynomial_read,rr] using ev
 
+private theorem scalar_polynomial_profile_linear [DecidableEq I]
+    (Q T D : (I → K) →ₗ[K] (κ → K)) (r : I → K[X]) (μ ε : K) :
+    let ρ := algebraMap K[X] (RatFunc K)
+    let u := ρ ∘ r
+    u∈rationalPencilKernel T.toMatrix' D.toMatrix' 0 →
+    ρ (X+C ε) • rationalRead D.toMatrix' u=
+      RatFunc.C μ • rationalRead Q.toMatrix' (parameterShiftVec I (1:K) u) →
+    ∀ s : K, let ev (b : K) : I → K := fun j => (r j).eval b
+    T (ev s)=s • D (ev s) ∧ (s+ε) • D (ev s)=μ • Q (ev (s+1)) := by
+  intro ρ u pen scalar s ev
+  have ⟨pr,tr⟩ := scalar_polynomial_profile_sample Q.toMatrix' T.toMatrix' D.toMatrix' r μ ε pen scalar s
+  change T.toMatrix' *ᵥ ev s=s • (D.toMatrix' *ᵥ ev s) at pr
+  change (s+ε) • (D.toMatrix' *ᵥ ev s)=μ • (Q.toMatrix' *ᵥ ev (s+1)) at tr
+  rw [LinearMap.toMatrix'_mulVec,LinearMap.toMatrix'_mulVec] at pr
+  rw [LinearMap.toMatrix'_mulVec,LinearMap.toMatrix'_mulVec] at tr
+  exact ⟨pr,tr⟩
+
+private theorem scalar_profile_eval_ne_zero (r : I → K[X])
+    (bezout : ∃ p : I → K[X], ∑ j, p j*r j=1) (s : K) :
+    (fun j => (r j).eval s)≠0 := by
+  intro zero
+  obtain ⟨b,e⟩ := bezout
+  have z (j : I) : (evalRingHom s) (r j)=0 := congrFun zero j
+  have e' := congrArg (evalRingHom s) e
+  simp only [map_sum,map_mul,z,mul_zero,Finset.sum_const_zero,map_one] at e'
+  exact zero_ne_one e'
+
 private def scalarFrameWeight (μ ε a : K) : ℕ → K
   | 0 => 1
   | j+1 => (μ*(a+(j:K))/(a+(j:K)+ε))*scalarFrameWeight μ ε a j
@@ -114,22 +144,10 @@ theorem scalar_polynomial_guarded_sample
       ∀ i : Fin t, w i.succ=(μ*(a+(i.val:K))/(a+(i.val:K)+ε))*w i.castSucc := by
   classical
   intro ρ u H A pen scalar cover ev
-  have model := scalar_polynomial_profile_sample Q.toMatrix' T.toMatrix' D.toMatrix' r μ ε pen scalar
   have eqs (s : K) : T (ev s)=s • D (ev s) ∧
-      (s+ε) • D (ev s)=μ • Q (ev (s+1)) := by
-    have ⟨pr,tr⟩ := model s
-    change T.toMatrix' *ᵥ ev s=s • (D.toMatrix' *ᵥ ev s) at pr
-    change (s+ε) • (D.toMatrix' *ᵥ ev s)=μ • (Q.toMatrix' *ᵥ ev (s+1)) at tr
-    rw [LinearMap.toMatrix'_mulVec,LinearMap.toMatrix'_mulVec] at pr
-    rw [LinearMap.toMatrix'_mulVec,LinearMap.toMatrix'_mulVec] at tr
-    exact ⟨pr,tr⟩
-  have evNZ (s : K) : ev s≠0 := by
-    intro zero
-    obtain ⟨b,e⟩ := bezout
-    have z (k : I) : (evalRingHom s) (r k)=0 := congrFun zero k
-    have e' := congrArg (evalRingHom s) e
-    simp only [map_sum,map_mul,z,mul_zero,Finset.sum_const_zero,map_one] at e'
-    exact zero_ne_one e'
+      (s+ε) • D (ev s)=μ • Q (ev (s+1)) :=
+    scalar_polynomial_profile_linear Q T D r μ ε pen scalar s
+  have evNZ (s : K) : ev s≠0 := scalar_profile_eval_ne_zero r bezout s
   let v₀ (i : Fin (t+1)) := scalarFrameWeight μ ε a i.val • ev (a+(i.val:K))
   let w (i : Fin (t+1)) := scalarFrameWeight μ ε a i.val
   have wSelf (i : Fin t) : w i.succ=(μ*(a+(i.val:K))/(a+(i.val:K)+ε))*w i.castSucc := rfl
@@ -194,5 +212,78 @@ theorem scalar_polynomial_guarded_sample
   refine ⟨V,w,z,zh,nz,mem,rfl,?_,?_,late,wSelf⟩
   · rw [v0,eq,raw0]
   · exact fun i => wNZ i.val (Nat.le_of_lt_succ i.isLt)
+
+/-- At a denominator collision, backward normalization gives a
+nonzero kernel sample without dividing by the colliding value.
+All states at or before the collision vanish, so the initial
+state satisfies any linear guard. -/
+theorem scalar_polynomial_collision_sample
+    {η : Type*} [DecidableEq I] {t : ℕ}
+    (Q T D : (I → K) →ₗ[K] (κ → K)) (G : (I → K) →ₗ[K] (η → K))
+    (r : I → K[X]) (μ ε a : K) (μ₀ : μ≠0)
+    (paid : ∀ i : Fin t, a+(i.val:K)≠0)
+    (k : Fin t) (collision : a+(k.val:K)+ε=0)
+    (bezout : ∃ p : I → K[X], ∑ j, p j*r j=1) :
+    let ρ := algebraMap K[X] (RatFunc K)
+    let u := ρ ∘ r
+    let A := shiftedChainPencil (t := t) Q T D G
+    u∈rationalPencilKernel T.toMatrix' D.toMatrix' 0 →
+    ρ (X+C ε) • rationalRead D.toMatrix' u=
+      RatFunc.C μ • rationalRead Q.toMatrix' (parameterShiftVec I (1:K) u) →
+    ∃ v : Fin (t+1) → I → K, v≠0 ∧
+      (fun j : Fin (t+1) × I => v j.1 j.2)∈(A.map (evalRingHom a)).mulVecLin.ker ∧
+      ∀ i : Fin (t+1), i.val≤k.val → v i=0 := by
+  classical
+  intro ρ u A pen scalar
+  let ev (s : K) : I → K := fun j => (r j).eval s
+  have eqs (s : K) : T (ev s)=s • D (ev s) ∧
+      (s+ε) • D (ev s)=μ • Q (ev (s+1)) :=
+    scalar_polynomial_profile_linear Q T D r μ ε pen scalar s
+  let fac (n : ℕ) := (a+(n:K)+ε)/(μ*(a+(n:K)))
+  let w (i : Fin (t+1)) := ∏ n∈Finset.Ico i.val t, fac n
+  let v (i : Fin (t+1)) := w i • ev (a+(i.val:K))
+  have back (i : Fin t) : w i.castSucc=w i.succ*fac i.val := by
+    change (∏ n∈Finset.Ico i.val t, fac n)=(∏ n∈Finset.Ico i.val.succ t, fac n)*fac i.val
+    rw [Nat.Ico_succ_left_eq_erase_Ico]
+    exact (Finset.prod_erase_mul _ fac (Finset.mem_Ico.mpr ⟨le_rfl,i.isLt⟩)).symm
+  have fac0 : fac k.val=0 := by simp [fac,collision]
+  have early (i : Fin (t+1)) (le : i.val≤k.val) : v i=0 := by
+    have vanish : w i=0 := Finset.prod_eq_zero (Finset.mem_Ico.mpr ⟨le,k.isLt⟩) fac0
+    change w i • ev (a+(i.val:K))=0
+    rw [vanish,zero_smul]
+  have nz : v≠0 := by
+    intro all
+    have h := congrFun all (Fin.last t)
+    change w (Fin.last t) • ev (a+(t:K))=0 at h
+    have wt : w (Fin.last t)=1 := by simp [w]
+    rw [wt,one_smul] at h
+    exact scalar_profile_eval_ne_zero r bezout _ h
+  have primitive (i : Fin (t+1)) : T (v i)=(a+(i.val:K)) • D (v i) := by
+    change T (w i • ev (a+(i.val:K)))=(a+(i.val:K)) • D (w i • ev (a+(i.val:K)))
+    rw [map_smul,map_smul,(eqs _).1,smul_comm]
+  have edge (i : Fin t) : Q (v i.succ)=T (v i.castSucc) := by
+    let s := a+(i.val:K)
+    have den : μ*s≠0 := mul_ne_zero μ₀ (paid i)
+    have step : fac i.val • T (ev s)=Q (ev (s+1)) := by
+      rw [(eqs s).1]
+      funext j
+      change ((s+ε)/(μ*s))*(s*D (ev s) j)=Q (ev (s+1)) j
+      have eq := congrFun ((eqs s).2) j
+      change (s+ε)*D (ev s) j=μ*Q (ev (s+1)) j at eq
+      apply mul_left_cancel₀ den
+      calc
+        _ = s*((s+ε)*D (ev s) j) := by field_simp [den]
+        _ = s*(μ*Q (ev (s+1)) j) := by rw [eq]
+        _ = _ := by ring
+    have idx : a+((i.succ.val:ℕ):K)=s+1 := by
+      change a+((i.val+1:ℕ):K)=s+1
+      rw [Nat.cast_add,Nat.cast_one,← add_assoc]
+    change Q (w i.succ • ev (a+((i.succ.val:ℕ):K)))=T (w i.castSucc • ev s)
+    rw [idx,back i,map_smul,map_smul,← smul_smul,step]
+  refine ⟨v,nz,(shiftedChainPencil_sample_iff (t := t) Q T D G a v).mpr ⟨primitive,?_,?_⟩,early⟩
+  · funext i j
+    change (Q (v i.succ)-T (v i.castSucc)) j=0
+    rw [edge i,sub_self,Pi.zero_apply]
+  · rw [early 0 (Nat.zero_le _),map_zero]
 
 end RKResearch.Certified.Graded.Chronological

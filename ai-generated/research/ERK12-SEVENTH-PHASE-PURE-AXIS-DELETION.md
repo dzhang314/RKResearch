@@ -186,3 +186,54 @@ Let \(\kappa XD_5(X)\) be the original degree-six scalar of \(e_{19}\). The pure
 The same grade-six local marker contradiction from the preceding six-label proof applies. This does not cover a raw literal origin with seven living nodes on the non-Lobatto one-parameter pencil (no living numerical zero).
 
 Run `python3 -B erk12-seventh-phase-six-label-lobatto.py` to reproduce the exact split-place checks.
+
+## Six distinct seeded clocks in the raw-origin prefix
+
+Keep the original real, strictly explicit, ordinary order-twelve, width-nineteen tableau with aligned \(\beta=b(I-C)=bA\), \(h=2\beta A-\beta(I-C)\), true \(E_7\) rank sixteen and \(L_4=h\mathcal P_2(C)=\operatorname{Ann}E_7\). Keep \(W=h\mathcal P_3(C)+\mathbb R\sigma=\operatorname{Ann}E_6\), the late nonunit localizer of the exact physical inlet, and the wholly raw rank-one fifth space \(F_5=U+\mathbb Rw\) with invariant four-dimensional \(U\). Assume exactly six active \(h\)-labels, seven distinct living sites including the literal terminal, and no living numerical zero. We show that the first six retained nonorigin comparison positions have nonzero seeds and distinct nonzero clocks. Only true grade-six reconstruction is needed.
+
+### The actual clock indicators and terminal pencil
+
+Write \(I_a=\mathbf1_{\{c_i=a\}}\). **Every \(I_a\) already belongs to actual \(E_6\)**: the six distinct active \(h\)-pools separately vanish by \(h C^j\mathbf1=0,\ 0\le j\le5\) and Vandermonde. The genuine local \(\sigma\) also kills every \(I_a\), since \(\sigma\mathbf1=0\). Thus \(W I_a=0\), using the exact sixth annihilator rather than only a fourth backward rank. Off the six active clocks the \(h\)-pool is zero for the same stated reason (no nonzero entries). The literal \(e_{19}\) has the true sixth model \(42b_{19}T_0\), \(T_0=XD_5\), by the ordinary unit-terminal lemma.
+
+As in the original proof, the anchored raw \(W\)-kernel is exactly \(V=U+wP_1(C)\). In detail there are 11 anchored raw axes. Wholly raw head localization gives six nonzero \(h\)-head pools \(\gamma_a=\sum_{c_i=a}h_iw_i\) on all six active labels. The \(\sigma\) row must touch an anchored raw axis: it is supported at its nonzero single pole, at most one living stage is there, and \(\sigma\mathbf1=0\). (The nonzero pole follows from the physical inlet and the absence of a living numerical zero.) On the raw pole its read is independent of \(h\): proportionality would give \(\sigma w\ne0\) since \(\gamma_{\rm pole}\ne0\). The four \(h\)-marks are independent on the raw axes and none of their combination equals \(\sigma\), by the five effective offpole labels. Thus the anchored raw kernel has dimension six, contains \(V\), and is pure by anchored ordinary separation. **Any local member of \(V\) belongs to \(U\)**: the separate \(h\)-pools of invariant \(U\) vanish (its clock restrictions remain in \(U\) and kill \(h\)); the remaining pool at \(a\) is \((\alpha+\beta a)\gamma_a\). Locality forces this affine multiplier to vanish at at least five distinct labels. This proves the local claim without any disjointness of anchored raw supports or coordinate-axis assumption on \(U\).
+
+Take the literal origin-class indicator \(\xi=I_0\), without a gauge. It is raw and in \(E_6\); it has anchor 1 and six zero ordinary moments, so its scalar model is the shifted \(L_6\) with \(L_6(0)=L_6(1)=1\). Let \(\kappa=1/(42b_{19})\) and \(\tau=T_0(c)-\kappa e_{19}\in F_6\). The six ordinary moments on the seven distinct living positions show that the living trace of \(\tau\) is \(\mu L_6(c)\), \(\mu=1-\kappa\), by evaluating their common one-dimensional trace kernel at the terminal. Thus all six nonterminal living labels are roots of \(N=T_0-\mu L_6\). They are distinct and nonzero, so \(\mu\ne0,1/7\); also \(\kappa\ne0\), and \(T_0,L_6\) are coprime as before.
+
+Now put \(u=N(c)+\mu I_0-\kappa e_{19}\). All its living reads vanish; its literal origin read is zero since \(N(0)=-\mu\). Its separate numerical clock components are actual \(E_6\) by the indicator property and the terminal axis. **Each component is therefore anchored raw in \(V\), and then in \(U\)** by the preceding local argument, including the component at one where the terminal read was explicitly removed. Hence \(u\in U\) and
+\[
+                    \pi N(c)=\kappa e_{\mathrm{term}}-\mu\pi I_0.
+\]
+The chronological invariant-core and latest-\(\sigma\) maps respect clocks. Consequently every seeded nonzero comparison label before terminal is a root of \(N\).
+
+### Six required prefix labels from one paid moment
+
+Let \(j_6\) be the row where the sixth distinct active \(h\)-label is first reached in a backward scan of actual physical rows. Counting at and after \(j_6\), the silent physical terminal and the 15/16 repeated label cost two slots: hence \(j_6\le12\). Use the exact physical inlet’s actual comparison rows \(V,\ U_A=VA\). Their calibrated reverse proof gives \(U_A=0\) on every row strictly after \(j_6\): the scan starts with three labels \(a,u,t\), calibrates the first two new labels with zero advances, and extends zero through the intervening repeats until the third new label. The same-clock contrast basis change, when used, is only on physical 15/16, so this support statement also holds on the original coordinates. Strictness gives \(\operatorname{supp}(U_A A)\subset\{i:i<j_6\}\).
+
+For any nonterminal living label \(\alpha\) let \(I_\alpha=\mathbf1_{\{c=\alpha\}}\), an actual \(E_6\) indicator by the six zero \(h\)-pools and the local zero-sum \(\sigma\). Subtract its chronological \(U\)-interpolant: \(z_\alpha=I_\alpha-u_\alpha\) with \(u_\alpha\in U\) matching its reads at the four local core pivots. The maps are clockwise, so \(u_\alpha,z_\alpha\) are local at the same label. \(U\) is **wholly raw**; therefore this changes no living read, and \(\beta z_\alpha=b_{\ell(\alpha)}(1-\alpha)\ne0\): the living label is unique and nonunit. \(\alpha\ne0\), so \(z_\alpha\) is anchored. It is actual \(E_6\), not merely the lift of a scalar mass.
+
+Use \(U_A=\beta J_V(Y)+hP_2(Y)\), where \(J_V(Y)=Y(Y-a)^2/4\). For \(y=1-\alpha\ne0\), the genuine degree-three marked \(\beta\)-primitive on \(E_6\) and \(hP_2 A\subset W\) give
+\[
+ U_A A z_\alpha
+   =(\beta z_\alpha)\frac1y\int_0^y YJ_V(Y)\,dY
+   =(\beta z_\alpha)\frac{y^2(6y^2-15ay+10a^2)}{120}\ne0.
+\]
+The formula is valid for either orientation of the signed interval: the polynomial is written after division by the original nonzero \(y\). Its quadratic factor has positive leader and discriminant \(-15a^2<0\). There is no assumed sign of \(b_{\ell(\alpha)}\). Since \(U_AA\) is supported strictly before \(j_6\), \(z_\alpha\) must have at least one nonzero read there. It is already zero at each core pivot. On the surviving coordinates its reads are exactly the seed times \(\mathbf1_{\{c=\alpha\}}\), since chronological interpolation respects clocks. Consequently all six distinct nonterminal living labels must have a seeded occurrence before \(j_6\).
+
+By grade-six Hermite onset and the original calibration bridge, the four core pivots are physical \(2,3,4,6\) and the first two retained positions are \(5,7\). The actual late \(\sigma\)-removal at 15 or 16 does not change these ranks or any retained read before \(j_6\). Since six nonorigin retained positions already exist there, certainly \(j_6>7\); the physical origin and all four core pivots must be subtracted from the \(j_6-1\) positions before that row. There are at most \(j_6-6\le6\) retained nonorigin reads. Therefore \(j_6=12\) and they are exactly the six distinct seeded root labels at physical \(5,7,8,9,10,11\). The literal origin remains a separate zero read.
+
+### The critical third clock
+
+The first six retained labels are now distinct and seeded, and the exact late removal leaves the original first two calibrated reads unchanged. Divide clocks and \(B\) by \(z\ne0\), the first retained nonzero physical clock, and scale the head to obtain
+\[
+ F=-24X^5+(30r+45)X^4-(60r+20)X^3+30rX^2,\qquad
+ F'=-60X(2X-1)(X-1)(X-r),\qquad H=JF .
+\]
+The two gate identities are \(v=\epsilon F-\omega=B\epsilon F'\) and \(Cv=B(C\epsilon F'+v)\). The **true** terminal pure gives seeded \(T(X)=XD_5(zX)\) before the terminal, up to a nonzero scalar; it is not the pencil polynomial with its origin refund. In particular the fourth comparison row is still before the terminal. Recast the pencil in normalized coordinates as
+\[
+                 P(X)=T(X)L(z)-T(1)L(zX), \tag{2}
+\]
+whose six roots are exactly the six proper living clocks divided by \(z\). The first retained nonzero seed is one of them, so eliminating \(\mu\) here is valid; \(L(z)T(1)\ne0\) by coprimality and \(\mu\ne0\).
+
+**Critical \(s=1/2\).** Equation (2) at \(s\) implies \(\mathcal C(z)=0\), where \(T_0(z)L(z/2)-T_0(z/2)L(z)=-z\mathcal C(z)/16\) with irreducible degree-ten \(\mathcal C\). At the simple split place \(p=277,\bar z=119\), all six original roots reduce distinctly to \(95,105,119,152,198,209\), all nonzero. The normalized reading determinant of \(F,XF,H\) at \(1,r,s\) is nonzero for every one of the four possible \(r\)'s. Since \(v=0\) through the fourth by \(F'(s)=0\), the three corresponding sixth pures have exactly these seeded polynomial values through the fourth (use \(Bv=0\) there for \(H\)). They span the entire projected sixth pure space by the first-three determinant. The all-six test already proves the fourth is distinct, nonzero and seeded. But the true terminal pure adds \(T\) to these readings and the four-by-four determinant at \(1,r,s,d\) is nonzero for each choice of \(r,d\), a contradiction.
+
+The [exact replay](erk12-seventh-phase-nonlobatto-pencil.py) gives products 202 and 214 modulo 277. Since the anchor polynomial is irreducible in characteristic zero, each possible anchor admits the same simple place after identification with the abstract number field. The degree-six pencil has unit leading coefficient and splits into six distinct roots at that place, so its characteristic-zero roots have distinct reductions. The replay also retains a separate repeated-fourth check; the all-six support test makes that check unnecessary here. This rules out the critical third clock, not the noncritical distinct prefix. No grade-seven reconstruction or ordinary order of the comparison is asserted.

@@ -1,0 +1,84 @@
+
+# ERK12 sixth-grade terminal-pencil checks, critical and repeated third.
+# Exact SymPy over QQ/ZZ; no floating point or search over tableau entries.
+from sympy import Poly, symbols, QQ, ZZ
+from sympy.polys.rings import ring
+
+def critical():
+    X = symbols("X")
+    tc = (0, -1, 20, -120, 300, -330, 132)
+    lc = (1, -42, 420, -1680, 3150, -2772, 924)
+    T, L = (Poly(sum(c*X**i for i,c in enumerate(a)), X, domain=QQ)
+            for a in (tc,lc))
+    C = (-16*(T*L.compose(Poly(X/2,X))-T.compose(Poly(X/2,X))*L)).exquo(Poly(X,X))
+    assert tuple(reversed(C.all_coeffs())) == (
+        8,-240,3360,-24660,104865,-274239,452865,-471240,297990,-103950,15246)
+    assert C.is_irreducible and T.gcd(L).degree()==0
+    p,z,s=277,119,pow(2,-1,277)
+    assert 0==int(C.eval(z))%p and int(C.diff().eval(z))%p
+    def at(cs,x):
+        a=0
+        for c in cs[::-1]:a=(a*x+c)%p
+        return a
+    def F(r,x):return at((0,0,30*r,-60*r-20,30*r+45,-24),x)
+    def H(r,x):return at((0,0,0,10*r,-15*r-5,6*r+9,-4),x)
+    def det(rows):
+        if len(rows)==1:return rows[0][0]
+        return sum((-1)**j*u*det([a[:j]+a[j+1:] for a in rows[1:]])
+                  for j,u in enumerate(rows[0]) if u)%p
+    tz,lz=at(tc,z),at(lc,z)
+    P=tuple((a*lz-b*tz)%p for a,b in zip(tc,lc))
+    assert tz*lz%p and P[-1]
+    rt=[x for x in range(p) if at(P,x)==0]
+    assert rt==[95,105,119,152,198,209]
+    xs=[a*pow(z,-1,p)%p for a in rt]
+    assert 1 in xs and s in xs
+    v=w=n=m=1
+    for r in xs:
+        if r in (1,s):continue
+        def row(x):return [F(r,x),x*F(r,x)%p,H(r,x),at(tc,x*z)]
+        rows=[row(x) for x in (1,r,s)]
+        v=v*det([u[:3] for u in rows])%p; n+=1
+        for d in xs:
+            if d in (1,r,s):continue
+            w=w*det(rows+[row(d)])%p; m+=1
+    assert (n-1,m-1,v,w)==(4,12,202,214)
+    print("critical: degree 10 irreducible, split p=277, rank products 202 and 214",flush=True)
+
+def repeated():
+    R,r,s,z=ring('r,s,z',QQ);o=R.one
+    H=[0,0,0,10*r,-15*r-5,6*r+9,-4*o]
+    T=[0,-o,20*z,-120*z**2,300*z**3,-330*z**4,132*z**5]
+    L=[v*z**i for i,v in enumerate((1,-42,420,-1680,3150,-2772,924))]
+    N=[a*sum(L)-b*sum(T) for a,b in zip(T,L)]
+    R1=sum(a*r**i for i,a in enumerate(N)).exquo(r-1)
+    S1=sum(a*s**i for i,a in enumerate(N)).exquo(s-1)
+    def lam(f):
+     return sum(i*v*(r**(i-1)*s**2*(s-1)**2+(s-r)**2*r**2*s**2+s**(i-1)*r**2*(r-1)**2)
+                for i,v in enumerate(f) if i)+f[1]*(s-r)**2*(s-1)**2*(r-1)**2
+    E=lam(H).exquo(2*r**2*s**2)
+    M=lam(T)
+    def sat(f,extra=()):
+        gs=f.ring.gens
+        factors=[t for g in gs for t in (g,g-1)]
+        factors.extend(extra)
+        for t in factors:
+            while f and not f.rem(t): f=f.exquo(t)
+        return f.primitive()[1]
+    D,S,Z,U=ring('s,z,r',ZZ)
+    def integer(f):return f.clear_denoms()[1].set_ring(D)
+    e,m,n,rn=[sat(integer(f),[S-U]) for f in (E,M,S1,R1)]
+    T0=integer(sum(T)).drop(S)
+    L0=integer(sum(L)).drop(S)
+    # Eliminate s in two independent ways, then force the common r-root of the pencil.
+    t=sat(e.resultant(m),[T0,L0])
+    u=sat(e.resultant(n),[T0,L0])
+    v=sat(rn.drop(S),[T0,L0])
+    g=sat(t.resultant(v))
+    g=g.gcd(sat(u.resultant(v))).primitive()[1]
+
+    assert g.degree()==0 and g in (1,-1)
+    print("repeated: saturated characteristic-zero gcd 1",flush=True)
+
+critical()
+repeated()

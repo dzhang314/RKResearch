@@ -17964,6 +17964,104 @@ receiver in this exact mask must have an earlier copy of its clock.
 No repeated-current configuration is excluded by this union.
 There is no new replay.
 
+
+<a id="physical-twelve-repeated-both-six"></a>
+
+### Physical twelve: six cubic labels in both orientations
+
+Keep the exact §18 six-proper live-origin mask and suppose both actual
+cubics see all six proper labels.
+
+**Uniform nonzero cubes, at any position.** The true cyclic reverse
+fourth/fifth of §18.13 give nonzero cubes at physical nineteen and
+eighteen. Their clocks \(u,y\) are distinct proper reflected clocks:
+the actual eight weighted labels include both literal endpoints.
+The first cube is its seed times \(u^3/6\). If the second cube
+vanished, its actual normalized degree-two scalar tap into nineteen
+would be \(-y^3/[6u(u-y)]\) by the cardinal on \(0,u,y\).
+Its true \(Nv\) would not vanish, contrary to cyclic fourths.
+
+All dead fibres double by the local linear tests. With at most one
+nonzero forward cube value per fibre, each of those two detected
+weighted clocks has one silent dead forward site: equality of two
+active cubes would force weighted reverse zero by the total pool.
+The forward sixth is \(d\mathcal P_3+\mathbb R w\) with
+\(w\notin D_0=\bigoplus_z\mathbb R d_z\), since otherwise its clock
+advance fills invariant \(D_0\), forbidden by §3. The five true
+\(v\mathcal P_4\) tests put its local \(w,v\) pairings on the nonzero
+constant cofactor (zero would put \(w\) in \(D_0\)). In particular
+\(w\) is nonzero at both earned silent sites. For a true fifth and its
+clock advance the \(w\)-coefficients \(\alpha,\gamma\) satisfy
+\(\alpha x_1=\gamma=\alpha x_2\) there, so both vanish. The six
+active labels force the remaining fifth multiplier to have degree
+at most two; the fourth is cyclic as well. The rooted square in
+\(D_0\) now gives \(d^2=dh(C)\), \(\deg h\le3\).
+The position-free §18.50a cyclic scalar consumer excludes this
+uniform profile, with no first-receiver premise or new replay.
+
+**Unequal nonzero cubes at twelve.** Suppose some dead fibre has two
+unequal nonzero forward cubes. If \(a\) has no strict copy, both late
+raws are at \(a\) and the preceding same-clock pure-sixth check
+applies. For a repeated \(a\) we use a separate distinct-raw test,
+without a premise on \(M,\kappa\) or the actual diagonal \(\delta\).
+
+The preceding two-raw ingress and both-six unequal bank apply without
+uniqueness of \(a\). Every dead fibre doubles, with unequal nonzero
+forward cubes and both reverse raws active. All six labels occur
+strictly before \(a\) by the proper cardinal taps and its old copy.
+Thus the two actual late raws (physical fourteen then thirteen) have
+distinct reflected clocks \(\tau,\sigma\). The true seventh is
+\(v\mathcal P_4+(v\odot d)\mathcal P_1\) by §§18.24/45. Its five
+weighted predecessor reads detect the cyclic five directions,
+since \(v\odot d\) has weighted zero; those two raw reads then detect
+the other two directions, since the raw products are nonzero.
+
+Write \(r=1-a,\ Q=(Y-\tau)(Y-\sigma)\), and let \(h_i\) be the
+normalized seed-divided cube on the actual five proper seeds. The
+degree-five fit \(p\) of \(Qh\) there and zero at literal zero makes
+\(e=Q(Y)v/c-p(Y)g_-\) vanish through both raws, with \(c\) the
+nonzero normalizing cube. The true sixth
+\(U=Ne+(Jp)(Y)g_-\) has weighted ratio \(P_3\), the cubic interpolating
+\((Jp)(i)/h_i\) at the first four proper seeds.
+
+* If \(\delta\ne0\), the actual commutator
+  \((YN-NY-N^2)e\) is a seventh, zero through both raws and hence
+  identically zero. Its current read \(-\delta^2e_a\) forces \(e_a=0\).
+  For \(r\in\{\tau,\sigma\}\) this gives \(p(r)=0\).
+  Otherwise \(Q(r)h_r=p(r)\) and \(h_rP_3(r)=Jp(r)\), giving
+  \(Q(r)Jp(r)-p(r)P_3(r)=0\) without a division at \(r\).
+* If \(\delta=0\), actual causality gives \(h_rP_3(r)=Jp(r)\)
+  without making \(e_a=0\). The true \(\beta_a\zeta=0\) for the
+  preceding sixth \(\zeta=d^2-d\chi(C)\) uses equal dead reads
+  \(-\Pi_z\) on each pair and the full old tap sum at \(a\).
+  The paid mixed-square cofactor gives
+  \(K h_r=-\omega_a/(b_a P'_S(a))\), with
+  \(K=\sum_{z\ne a}\omega_z/(b_z P'_S(z)h_{1-z})\).
+  Thus \(K\,Jp(r)+\omega_a P_3(r)/(b_aP'_S(a))=0\).
+  Here \(b_z\) denotes the weight at the unique weighted \(z\).
+
+Use §18.50's exact monomial deflation of the §18.24 profile, with
+the same degree-six quotient. At a removed parameter the actual
+weighted fifth recovery gives the same monomial \(H\) as the first
+four: \(J((X-y_5)H)/H\) is quadratic and so satisfies its checked
+unique fifth comparison. The real fourth/fifth identities on these five anchored reads give
+\(Nu=Yu/(m+1),\ N(Yu)=Y^2u/(m+2)\) globally for
+\(u=H(Y)g_--v\), as in §18.50a. It is nonzero on the active raws,
+so its first nonzero actual diagonal would have to give both
+\(Y/(m+1)\) and \(Y/(m+2)\). No removed parameter is feasible.
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-twelve-repeated-both-six-unequal}\)
+uses the preceding leading-four and true weighted-fifth bank.
+At 100931 the inherited guards are \([79110,79110,38942,79110,79110]\)
+and \([4609,20377,33433,39154,1,1,99990,65470]\).
+For nonzero diagonal with \(r\) masked/unmasked, then zero diagonal
+with \(r\) masked/unmasked, the exact counts and norm products are
+\([3600,7200,3600,7200]\) and \([17216,70690,80096,71384]\).
+With the preceding same-clock case and the uniform argument, this
+excludes six cubic labels in both orientations at physical twelve.
+Five or fewer labels in either orientation are not covered here.
+
 ### 18.52. A saturated seedless old current is fourth-clean and late
 
 Keep the exact twelve-dead, six-proper, live-literal-origin width-twenty

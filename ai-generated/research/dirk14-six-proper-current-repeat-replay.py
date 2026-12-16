@@ -3020,7 +3020,8 @@ if {'--physical-ten-both-six-closure',
     '--physical-eleven-reverse-five-fifteen',
     '--physical-eleven-four-varied-unequal',
     '--physical-eleven-four-varied-uniform',
-    '--physical-twelve-unique-global-active'} & set(__import__('sys').argv[1:]):
+    '--physical-twelve-unique-global-active',
+    '--physical-twelve-repeated-both-six-unequal'} & set(__import__('sys').argv[1:]):
     def check_physical_fifteen_profiles(run_both,run_five):
         from itertools import combinations
 
@@ -3183,6 +3184,50 @@ if {'--physical-ten-both-six-closure',
         uniform_count=[0]; uniform_units=[1]*3
         run_twelve='--physical-twelve-unique-global-active' in __import__('sys').argv[1:]
         twelve_count=0; twelve_unit=1
+        run_repeat_twelve='--physical-twelve-repeated-both-six-unequal' in __import__('sys').argv[1:]
+        repeat_counts=[0]*4; repeat_units=[1]*4
+
+        def remove_monomial_profiles(P,X,h):
+            r,s=X[:2]
+            roots=[pow(s*inv(r)%p,m,p) for m in (1,2,3)]
+            distinct=prod(roots)*prod(roots[j]-roots[i]
+                           for j in range(3) for i in range(j))%p
+            assert distinct
+            for m,z in enumerate(roots,1):
+                assert all(ev(g,z)==pow(i*inv(r)%p,m,p) for i,g in h.items())
+                for _ in range(m):
+                    P,rem=qr(P,[-z,1])
+                    assert not rem,(X,roots)
+            assert len(P)==7 and P[-1]==1
+            return P,roots,distinct
+
+        def repeated_twelve(X,a,P,h,ih,times,JL):
+            aa=1-a
+            P6,_,_=remove_monomial_profiles(P,X,h)
+            ML={j:card([0,*X],j) for j in X}
+            LL={i:ev(card(X[:4],i),aa) for i in X[:4]}
+            KA=[]
+            for j in X:
+                z=1-j
+                KA=add(KA,times(ih[j],[WW[a,z]*inv(BW[z]*PW[z])%p]))
+            ct=WW[a,a]*inv(BW[a]*PW[a])%p
+            sumq=lambda rows:__import__('functools').reduce(add,rows,[])
+            scale=lambda h,n:times(h,[n%p])
+            for R in combinations(S,2):
+                Q=hull(R)
+                m={j:scale(h[j],ev(Q,j)) for j in X}
+                jp=sumq(scale(m[j],J(ML[j],aa)) for j in X)
+                pp=sumq(scale(m[j],ev(ML[j],aa)) for j in X)
+                cj=sumq(scale(times(ih[i],sumq(scale(m[j],JL[i,j])
+                             for j in X)),LL[i]) for i in X[:4])
+                case=int(aa not in R)
+                nz=add(scale(jp,ev(Q,aa)),neg(times(pp,cj))) if case else pp
+                zz=add(times(KA,jp),scale(cj,ct))
+                for k,v in ((case,nz),(case+2,zz)):
+                    u=norm(P6,qr(v,P6)[1])
+                    assert u,(X,R,k)
+                    repeat_counts[k]+=1
+                    repeat_units[k]=repeat_units[k]*u%p
 
         def reverse_five(X,a,P,h,ih,times,evalq,JL):
             sc=lambda value,poly:trim([(value*z)%p for z in poly])
@@ -3240,18 +3285,8 @@ if {'--physical-ten-both-six-closure',
                 h5=sumq(sc(ev(card(X[:4],i),y),h[i]) for i in X[:4])
                 assert not add(qcols[1][0],sc(y,h5))
                 mark=add(bcols[1][0],times(h5,bcols[1][1]))
-                roots=[pow(s*inv(r)%p,m,p) for m in (1,2,3)]
+                Q,roots,distinct=remove_monomial_profiles(P,X,h)
                 leads=prod(ev(v2,z) for z in roots)%p
-                distinct=prod(roots)*prod(roots[j]-roots[i]
-                           for j in range(3) for i in range(j))%p
-                Q=P
-                for m,z in enumerate(roots,1):
-                    assert ev(h[w],z)==pow(w*inv(r)%p,m,p)
-                    assert ev(h[x],z)==pow(x*inv(r)%p,m,p)
-                    for _ in range(m):
-                        Q,rem=qr(Q,[-z,1])
-                        assert not rem,(X,roots)
-                assert len(Q)==7 and Q[-1]==1
                 uniform_units[:]=record(uniform_units,[leads,distinct,norm(Q,qr(mark,Q)[1])])
                 uniform_count[0]+=1
             if not run_five:
@@ -3348,7 +3383,7 @@ if {'--physical-ten-both-six-closure',
                 reverse_five(X,a,P,h,ih,times,evalq,JL)
             if run_four:
                 reverse_four_varied(X,a,P,h,times,JL)
-            if not (run_both or run_twelve):
+            if not (run_both or run_twelve or run_repeat_twelve):
                 continue
             PQ={z:inv(prod(z-q for q in X if z!=q)) for z in X}
             jv={}
@@ -3364,6 +3399,9 @@ if {'--physical-ten-both-six-closure',
             ih[y]=mi(h[y],P)
             profile_units=record(profile_units,[norm(P,v) for v in
                                              (v2,vr1,lv,ey,h[s],h[w],h[x],h[y])])
+
+            if run_repeat_twelve:
+                repeated_twelve(X,a,P,h,ih,times,JL)
 
             if run_twelve:
                 # Both actual raw reads are at the omitted seed-clock aa.
@@ -3436,6 +3474,13 @@ if {'--physical-ten-both-six-closure',
             print("physical fifteen, monic profile split and scalar guards:",p,clock,720,scalar_guards)
             print("physical fifteen, actual profile denominators:",p,720,profile_units)
             print("physical fifteen, two actual raw masks:",p,counts,mask_units)
+
+        if run_repeat_twelve:
+            assert profile_units==[4609,20377,33433,39154,1,1,99990,65470]
+            assert repeat_counts==[3600,7200,3600,7200]
+            assert repeat_units==[17216,70690,80096,71384]
+            print("physical twelve distinct two raws, inherited both-six guards:",p,720,scalar_guards,profile_units)
+            print("physical twelve distinct two raws, separate nonzero/zero diagonals:",p,repeat_counts,repeat_units)
 
         if run_twelve:
             assert twelve_count==720 and twelve_unit==67527

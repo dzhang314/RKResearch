@@ -234,36 +234,41 @@ private theorem regular_kept_partition_block_zero
   · exact congrArg (fun M : Matrix A β (RatFunc K) => M k j) hz
   · exact congrArg (fun M : Matrix J β (RatFunc K) => M k j) vz
 
-/-- In the actual late-pivot allocation u=g−1, v=g, the original
-preceding state is a multiple of its selected invisible error.
-This uses the literal kept block and the same G, with an explicit
-signed-grade prohibition instead of a total width premise. It does
-not assert nonvanishing of the line coefficient at the late pivot. -/
-theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_at_terminal_cut
+/-- The late-deletion signed collapse only uses the actual kept
+block and relative cuts. It keeps the supplied transfer unchanged. -/
+theorem ResidualBand.late_pivot_regular_block_collapses_of_kept
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
-    {d g : ℕ} (P : ResidualBand K d g)
+    {d g a b h c bound : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 2≤g)
-    (grade : ∀ k : ℤ, -(↑(2*g*g+5*g-2) : ℤ)≤k → k≤0 → (k:K)-2≠0)
-    (a b : ℕ) (ab : a≤b)
+    (large : 2≤g) (a0 : 0<a) (ab : a≤b) (bh : b≤h) (hc : h≤c) (bl : b≤d+1)
+    (grade : ∀ k : ℤ, -(↑bound : ℤ)≤k → k≤0 → (k:K)-2≠0)
     (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) b) :
     let T₀ := P.bandTransport.vecMulLinear
-    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
-    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
-    let h := g*g+3*g
-    let c := g*g+5*g
-    let hc : h≤c := by dsimp only [h,c]; omega
     let I := PhysicalPrefix (d+1) c
     let x := fun i : I => P.x i.val
-    a=e (g-2)+1 →
-    b=e (g-1) →
-    rowIngress T₀ 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
     finrank K (prefixErrors P.W a)=g-1 →
     finrank K (prefixErrors P.W b)=g →
     w∈annih (rowGraph T₀ 0 b) →
     (∀ i : PhysicalPrefix (d+1) a, w i.val=0) →
     w p.val≠0 →
+    (let I := PhysicalPrefix (d+1) b
+    let J := PhysicalInterval (d+1) a b
+    let f := physicalIntervalInclusion (n := d+1) (c := b) a0
+    let wB : I → K := fun i => w i.val
+    let wJ : J → K := wB ∘ f
+    let π := deleteAlong wB p
+    let B : Matrix I I K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    let L : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    ∃ pJ : J, f pJ=p ∧
+      let q := physicalLateBlock a0 pJ
+      let Bq := ((deleteAlong wB (f pJ)).comp B.mulVecLin).comp (insertWithout (f pJ))
+      let L' := ((deleteAlong wJ pJ).comp L.mulVecLin).comp (insertWithout pJ)
+      let X' := LinearMap.mulLeft K (fun j : {i : J // i≠pJ} => P.x j.val.val)
+      (((LinearMap.funLeft K K q).comp Bq).comp (extendColumn q)=L') ∧
+      L'.ker=LinearMap.range L' ∧ finrank K L'.ker=g-1 ∧
+      (∀ z, L' (X' z)=X' (L' z)) ∧
+      π (fun i : I => P.x i.val*w i.val)=0) →
     ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
       (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
     let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
@@ -276,7 +281,7 @@ theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_at_termi
     (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
     Q.map τ * U.map (parameterShift (1:K))*G=T.map τ*U →
     (∀ (u : I → K) (j : β), ((τ ∘ u) ᵥ* U) j≠0 →
-      -(↑(2*g*g+5*g-2) : ℤ)≤(((τ ∘ u) ᵥ* U) j).intDegree) →
+      -(↑bound : ℤ)≤(((τ ∘ u) ᵥ* U) j).intDegree) →
     let V₂ := properQuadraticLeading x U
     let V₁ := properQuadraticFirstJet x U
     let G₀ := regularTransferLeading G
@@ -292,17 +297,9 @@ theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_at_termi
       let l : β → RatFunc K := fun j => τ ((w p.val)⁻¹)*UB p j
       UB=vecMulVec (τ ∘ u) l := by
   classical
-  intro T₀ C₀ e h c hc I x ha hb short cut rankA rankB invis before hp L U G Q D T τ regHead regG
+  intro T₀ I x rankA rankB invis before hp kept L U G Q D T τ regHead regG
     rationalUnit pen trans lower V₂ V₁ G₀ G₁ inj unit law jet
-  have paidRank := P.first_deficient_terminal_rank_of_cut tri origin top cut
-  have bh : b≤h := by
-    have ehead := (P.first_deficient_block_of_terminal_rank tri origin top large short paidRank).2.1
-    change e g+1=h at ehead
-    rw [hb,← ehead]
-    exact (rowEnd_mono (T := T₀) (Y := C₀ ⊓ annih P.W) (Nat.sub_le g 1)).trans (Nat.le_succ _)
-  have a0 : 0<a := by rw [ha]; exact Nat.succ_pos _
   have b0 : 0<b := a0.trans_le ab
-  have bl : b≤d+1 := hb ▸ rowEnd_le _
   let bc := bh.trans hc
   let B := PhysicalPrefix (d+1) b
   let A := PhysicalPrefix (d+1) a
@@ -322,12 +319,7 @@ theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_at_termi
   have stepA := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W (ab.trans bc) LA L
     U G penCol trans
   have regB (i : B) (j : β) : (UB i j).intDegree≤0 := regHead (physicalPrefixInclusion bh i) j
-  have more : finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) := by
-    rw [rankA,rankB]
-    omega
-  obtain ⟨pJ,fp,_,full,_,comm,zeroClk⟩ :=
-    P.first_deficient_late_pivot_kept_block_at_terminal_cut origin top tri large a b ab a0 w hw p
-      ha hb short cut more invis before hp
+  obtain ⟨pJ,fp,projected,full,dim,comm,zeroClk⟩ := kept
   subst p
   let B' := {i : B // i≠f pJ}
   let J' := {i : J // i≠pJ}
@@ -347,8 +339,8 @@ theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_at_termi
   let x' : B' → K := fun i => P.x i.val.val
   let R := LinearMap.funLeft K K h'
   have ⟨support,mapW,detect⟩ :=
-    P.first_deficient_late_pivot_kernel_supported_at_terminal_cut origin top tri large a b ab a0 w hw pJ
-      ha hb short cut rankA rankB invis before hp
+    P.late_pivot_kernel_supported_of_kept_block origin top tri large ab a0 bl w hw pJ
+      rankA rankB invis before hp projected dim
   have ⟨hd,bd⟩ := physicalLate_projected_primitive_parts ab a0 pJ P.primitiveMatrix tri u before
   obtain ⟨C,pp,tt⟩ := P.anchored_prefix_projected_transfer_of_invisible origin top tri b0 bl w hw
     (f pJ) invis LB (1:K) (RatFunc.X : RatFunc K) UB G stepB.1 stepB.2 hp
@@ -431,6 +423,82 @@ theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_at_termi
     change UB i j=τ (u i)*(τ ((u (f pJ))⁻¹)*UB (f pJ) j)
     rw [← mul_assoc,← map_mul,← div_eq_mul_inv]
     exact sub_eq_zero.mp zero
+
+/-- In the actual late-pivot allocation u=g−1, v=g, the original
+preceding state is a multiple of its selected invisible error.
+This uses the literal kept block and the same G, with an explicit
+signed-grade prohibition instead of a total width premise. It does
+not assert nonvanishing of the line coefficient at the late pivot. -/
+theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_at_terminal_cut
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
+    {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g)
+    (grade : ∀ k : ℤ, -(↑(2*g*g+5*g-2) : ℤ)≤k → k≤0 → (k:K)-2≠0)
+    (a b : ℕ) (ab : a≤b)
+    (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) b) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
+    finrank K (prefixErrors P.W a)=g-1 →
+    finrank K (prefixErrors P.W b)=g →
+    w∈annih (rowGraph T₀ 0 b) →
+    (∀ i : PhysicalPrefix (d+1) a, w i.val=0) →
+    w p.val≠0 →
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    let τ := algebraMap K (RatFunc K)
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    IsUnit G →
+    (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
+    Q.map τ * U.map (parameterShift (1:K))*G=T.map τ*U →
+    (∀ (u : I → K) (j : β), ((τ ∘ u) ᵥ* U) j≠0 →
+      -(↑(2*g*g+5*g-2) : ℤ)≤(((τ ∘ u) ᵥ* U) j).intDegree) →
+    let V₂ := properQuadraticLeading x U
+    let V₁ := properQuadraticFirstJet x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    IsUnit G₀ →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ i j, ((V₁+(2:K) • V₂)*G₀+V₂*G₁) i j=x i.val*V₁ i j) →
+    ∃ bc : b≤c,
+      let B := PhysicalPrefix (d+1) b
+      let u : B → K := fun i => w i.val
+      let UB := U.submatrix (physicalPrefixInclusion bc) id
+      let l : β → RatFunc K := fun j => τ ((w p.val)⁻¹)*UB p j
+      UB=vecMulVec (τ ∘ u) l := by
+  classical
+  intro T₀ C₀ e h c hc I x ha hb short cut rankA rankB invis before hp L U G Q D T τ regHead regG
+    rationalUnit pen trans lower V₂ V₁ G₀ G₁ inj unit law jet
+  have paidRank := P.first_deficient_terminal_rank_of_cut tri origin top cut
+  have bh : b≤h := by
+    have ehead := (P.first_deficient_block_of_terminal_rank tri origin top large short paidRank).2.1
+    change e g+1=h at ehead
+    rw [hb,← ehead]
+    exact (rowEnd_mono (T := T₀) (Y := C₀ ⊓ annih P.W) (Nat.sub_le g 1)).trans (Nat.le_succ _)
+  have a0 : 0<a := by rw [ha]; exact Nat.succ_pos _
+  have bl : b≤d+1 := hb ▸ rowEnd_le _
+  have more : finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) := by
+    rw [rankA,rankB]
+    omega
+  exact P.late_pivot_regular_block_collapses_of_kept origin top tri large a0 ab bh hc bl grade w hw p
+    rankA rankB invis before hp
+    (P.first_deficient_late_pivot_kept_block_at_terminal_cut origin top tri large a b ab a0 w hw p
+      ha hb short cut more invis before hp) L U G regHead regG rationalUnit pen trans lower inj unit law jet
 
 /-- In the actual late-pivot allocation u=g−1, v=g, the original
 preceding state is a multiple of its selected invisible error.

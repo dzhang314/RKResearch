@@ -53,6 +53,33 @@ theorem anchored_error_read_nullity
   change rowLevel T Y 0 c + finrank K (W ⊓ annih L : Submodule K (Fin n → K)) = finrank K W
   omega
 
+/-- A paid flat preceding cut has the same one-dimensional
+invisible error line on both ends, independent of the final cut. -/
+theorem ResidualBand.preceding_invisible_line_of_paid_prefixes
+    {K : Type*} [Field K] {d g a b : ℕ} (P : ResidualBand K d g)
+    (g₀ : 0<g) (ab : a≤b) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    rowGraph T 0 b≤C →
+    rowLevel T Y 0 a=g-1 → rowLevel T Y 0 a=rowLevel T Y 0 b →
+    finrank K P.W=g →
+    let Z := fun j => P.W ⊓ annih (rowGraph T 0 j)
+    Z a=Z b ∧ finrank K (Z b)=1 := by
+  intro T C Y cover la flat gdim Z
+  have inc : rowGraph T 0 a≤rowGraph T 0 b := rowGraph_mono ab
+  have da := anchored_error_read_nullity T C P.W (inc.trans cover)
+  have db := anchored_error_read_nullity T C P.W cover
+  change rowLevel T Y 0 a+finrank K (Z a)=finrank K P.W at da
+  change rowLevel T Y 0 b+finrank K (Z b)=finrank K P.W at db
+  rw [la,gdim] at da
+  rw [← flat,la,gdim] at db
+  have gEq : g-1+1=g := Nat.sub_add_cancel g₀
+  have dA : finrank K (Z a)=1 := Nat.add_left_cancel (da.trans gEq.symm)
+  have dB : finrank K (Z b)=1 := Nat.add_left_cancel (db.trans gEq.symm)
+  exact ⟨(Submodule.eq_of_le_of_finrank_le (inf_le_inf_left P.W (annih_antitone inc))
+    (dA.trans_le dB.ge)).symm,dB⟩
+
 /-- The actual preceding plateau has one and the same primitive
 error line at its start and its end. -/
 theorem ResidualBand.first_deficient_preceding_invisible_line_at_terminal_cut
@@ -80,25 +107,12 @@ theorem ResidualBand.first_deficient_preceding_invisible_line_at_terminal_cut
   have present : e (g-2)<e (g-2+1) := by
     rw [show g-2+1=g-1 by omega]
     exact ab
-  have inc : rowGraph T 0 a≤rowGraph T 0 b := rowGraph_mono ab
-  have coverA := inc.trans cover
   have ⟨la,lb,_,_,_,_,_⟩ := h.weak_block present
   change rowLevel T Y 0 a=g-2+1 at la
   change rowLevel T Y 0 (e (g-2+1))=g-2+1 at lb
   rw [show g-2+1=g-1 by omega] at la lb
   have gdim := (P.first_deficient_block_of_terminal_rank tri origin top large short endRank).1
-  have da := anchored_error_read_nullity T C P.W coverA
-  have db := anchored_error_read_nullity T C P.W cover
-  change rowLevel T Y 0 a+finrank K (Z a)=finrank K P.W at da
-  change rowLevel T Y 0 b+finrank K (Z b)=finrank K P.W at db
-  rw [la,gdim] at da
-  rw [lb,gdim] at db
-  have gEq : g-1+1=g := Nat.sub_add_cancel (by omega)
-  have dA : finrank K (Z a)=1 := Nat.add_left_cancel (da.trans gEq.symm)
-  have dB : finrank K (Z b)=1 := Nat.add_left_cancel (db.trans gEq.symm)
-  have line : Z a=Z b := (Submodule.eq_of_le_of_finrank_le
-    (inf_le_inf_left P.W (annih_antitone inc)) (dA.trans_le dB.ge)).symm
-  exact ⟨line,dB⟩
+  exact P.preceding_invisible_line_of_paid_prefixes (by omega) ab cover la (la.trans lb.symm) gdim
 
 /-- The actual preceding plateau has one and the same primitive
 error line at its start and its end. -/
@@ -138,6 +152,60 @@ theorem ResidualBand.first_deficient_preceding_invisible_line
     Z a=Z b ∧ finrank K (Z b)=1 := by
   exact P.first_deficient_preceding_invisible_line_of_two origin top tri (by omega : 2≤g) near
 
+/-- The invisible line is supported in the preceding block
+when exactly one more error becomes visible between its cuts. -/
+theorem ResidualBand.preceding_supported_invisible_of_paid_ranks
+    {K : Type*} [Field K] {d g a b : ℕ}
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0)
+    (g₀ : 0<g) (rankW : finrank K P.W=g)
+    (rankA : finrank K (prefixErrors P.W a)=g-1)
+    (rankB : finrank K (prefixErrors P.W b)=g) :
+    let T := P.bandTransport.vecMulLinear
+    (P.W ⊓ annih (rowGraph T 0 a)=P.W ⊓ annih (rowGraph T 0 b)) →
+    let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
+    ∃ w∈P.W, w∈annih (rowGraph T 0 b) ∧ (∀ i, i.val<a → w i=0) ∧
+      (fun i : J => w i.val) ≠ 0 := by
+  classical
+  intro T same J
+  let ρ (c : ℕ) := LinearMap.funLeft K K (Subtype.val : PhysicalPrefix (d+1) c → Fin (d+1))
+  let D (c : ℕ) := (ρ c).domRestrict P.W
+  have rk (c : ℕ) : finrank K (prefixErrors P.W c)+finrank K (D c).ker=g := by
+    have h := (D c).finrank_range_add_finrank_ker
+    rw [LinearMap.range_domRestrict,rankW] at h
+    exact h
+  have aKer : finrank K (D a).ker=1 := by have h := rk a; omega
+  have bKer : (D b).ker=⊥ := Submodule.finrank_eq_zero.mp (by have h := rk b; omega)
+  obtain ⟨u,hu,nonzero⟩ := Submodule.exists_mem_ne_zero_of_ne_bot
+    (Submodule.one_le_finrank_iff.mp (aKer.ge))
+  let w : Fin (d+1) → K := u
+  have wW : w∈P.W := u.property
+  have zeroA : ρ a w=0 := LinearMap.mem_ker.mp hu
+  have head (i : Fin (d+1)) (hi : i.val<a) : w i=0 := by
+    by_cases z : i.val=0
+    · rw [show i=0 from Fin.ext z]
+      exact origin w wW
+    · exact congrFun zeroA ⟨i,Nat.pos_of_ne_zero z,hi⟩
+  have invisibleA : w∈annih (rowGraph T 0 a) := by
+    apply mem_annih.mpr
+    intro l hl
+    have read := prefix_pairing_omit_origin l w hl.1
+      (fun i z => by rw [show i=0 from Fin.ext z]; exact origin w wW)
+    change row l w = row (fun i : PhysicalPrefix (d+1) a => l i.val) (ρ a w) at read
+    rw [zeroA,map_zero] at read
+    rw [row_apply,dotProduct_comm,← row_apply,read]
+  have invisibleB : w∈(P.W ⊓ annih (rowGraph T 0 b) : Submodule K (Fin (d+1) → K)) :=
+    same.le ⟨wW,invisibleA⟩
+  refine ⟨w,wW,invisibleB.2,head,fun zero => nonzero ?_⟩
+  have mem : u∈(D b).ker := by
+    apply LinearMap.mem_ker.mpr
+    funext i
+    change w i.val=0
+    by_cases h : i.val.val<a
+    · exact head i.val h
+    · exact congrFun zero ⟨i.val,le_of_not_gt h,i.property.2⟩
+  rw [bKer] at mem
+  exact (Submodule.mem_bot _).mp mem
+
 /-- If the later physical prefix sees one more error than the
 earlier prefix, the common invisible line has a generator whose
 earlier coordinates vanish and whose block restriction is nonzero. -/
@@ -170,48 +238,11 @@ theorem ResidualBand.first_deficient_preceding_supported_invisible_at_terminal_c
   rw [← hb] at high
   have rankA : finrank K (prefixErrors P.W a)=g-1 := by omega
   have rankB : finrank K (prefixErrors P.W b)=g := by omega
-  let ρ (c : ℕ) := LinearMap.funLeft K K (Subtype.val : PhysicalPrefix (d+1) c → Fin (d+1))
-  let D (c : ℕ) := (ρ c).domRestrict P.W
-  have rk (c : ℕ) : finrank K (prefixErrors P.W c)+finrank K (D c).ker=g := by
-    have h := (D c).finrank_range_add_finrank_ker
-    rw [LinearMap.range_domRestrict,rankW] at h
-    exact h
-  have aKer : finrank K (D a).ker=1 := by have h := rk a; omega
-  have bKer : (D b).ker=⊥ := Submodule.finrank_eq_zero.mp (by have h := rk b; omega)
-  obtain ⟨u,hu,nonzero⟩ := Submodule.exists_mem_ne_zero_of_ne_bot
-    (Submodule.one_le_finrank_iff.mp (aKer.ge))
-  let w : Fin (d+1) → K := u
-  have wW : w∈P.W := u.property
-  have zeroA : ρ a w=0 := LinearMap.mem_ker.mp hu
-  have head (i : Fin (d+1)) (hi : i.val<a) : w i=0 := by
-    by_cases z : i.val=0
-    · rw [show i=0 from Fin.ext z]
-      exact origin w wW
-    · exact congrFun zeroA ⟨i,Nat.pos_of_ne_zero z,hi⟩
-  have invisibleA : w∈annih (rowGraph T 0 a) := by
-    apply mem_annih.mpr
-    intro l hl
-    have read := prefix_pairing_omit_origin l w hl.1
-      (fun i z => by rw [show i=0 from Fin.ext z]; exact origin w wW)
-    change row l w = row (fun i : PhysicalPrefix (d+1) a => l i.val) (ρ a w) at read
-    rw [zeroA,map_zero] at read
-    rw [row_apply,dotProduct_comm,← row_apply,read]
   have same := (P.first_deficient_preceding_invisible_line_at_terminal_cut origin top tri large short cut).1
   change P.W ⊓ annih (rowGraph T 0 (e (g-2)+1))=
     P.W ⊓ annih (rowGraph T 0 (e (g-1))) at same
   rw [← ha,← hb] at same
-  have invisibleB : w∈(P.W ⊓ annih (rowGraph T 0 b) : Submodule K (Fin (d+1) → K)) :=
-    same.le ⟨wW,invisibleA⟩
-  refine ⟨w,wW,invisibleB.2,head,fun zero => nonzero ?_⟩
-  have mem : u∈(D b).ker := by
-    apply LinearMap.mem_ker.mpr
-    funext i
-    change w i.val=0
-    by_cases h : i.val.val<a
-    · exact head i.val h
-    · exact congrFun zero ⟨i.val,le_of_not_gt h,i.property.2⟩
-  rw [bKer] at mem
-  exact (Submodule.mem_bot _).mp mem
+  exact P.preceding_supported_invisible_of_paid_ranks origin (by omega) rankW rankA rankB same
 
 /-- If the later physical prefix sees one more error than the
 earlier prefix, the common invisible line has a generator whose

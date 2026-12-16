@@ -11,23 +11,15 @@ namespace RKResearch.Certified.Graded.Chronological
 
 open Matrix Module Reverse
 
-/-- After deletion of the actual late pivot, the whole primitive
-kernel is supported on the kept block and the retained errors
-are detected by the unchanged earlier head. This uses the same
-selected literal late pivot in both the block and the prefix. -/
-theorem ResidualBand.first_deficient_late_pivot_kernel_supported_at_terminal_cut
-    {K : Type*} [Field K] {d g : ℕ}
+/-- Given the literal full kept primitive block, the projected
+kernel and retained errors use the unchanged earlier head. -/
+theorem ResidualBand.late_pivot_kernel_supported_of_kept_block
+    {K : Type*} [Field K] {d g a b : ℕ}
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 2≤g)
-    (a b : ℕ) (ab : a≤b) (a0 : 0<a)
+    (large : 2≤g) (ab : a≤b) (a0 : 0<a) (bl : b≤d+1)
     (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalInterval (d+1) a b) :
     let T := P.bandTransport.vecMulLinear
-    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
-    let e := rowEnd T (C ⊓ annih P.W)
-    a=e (g-2)+1 →
-    b=e (g-1) →
-    rowIngress T 0 (e (g-1)+1) (e g)<g → e (g+1)=g*g+5*g →
     finrank K (prefixErrors P.W a)=g-1 →
     finrank K (prefixErrors P.W b)=g →
     w∈annih (rowGraph T 0 b) →
@@ -44,29 +36,20 @@ theorem ResidualBand.first_deficient_late_pivot_kernel_supported_at_terminal_cut
     let B' := (π.comp B.mulVecLin).comp ι
     let D' := W'.mkQ.comp B'
     let R := LinearMap.funLeft K K (physicalLateHead ab a0 p)
+    let J := PhysicalInterval (d+1) a b
+    let F := physicalLateBlock a0 p
+    let L : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    let L' := ((deleteAlong (u ∘ f) p).comp L.mulVecLin).comp (insertWithout p)
+    ((LinearMap.funLeft K K F).comp B').comp (extendColumn F)=L' →
+    finrank K L'.ker=g-1 →
     D'.ker≤R.ker ∧ W'.map R=prefixErrors P.W a ∧ Disjoint W' R.ker := by
   classical
-  intro T C e ha hb short cut rankA rankB invis head hp I f u π ι W W' B B' D' R
-  have bl : b≤d+1 := hb ▸ rowEnd_le _
-  let J := PhysicalInterval (d+1) a b
+  intro T rankA rankB invis head hp I f u π ι W W' B B' D' R J F L L' block dimL
   let I' := {i : I // i≠f p}
   let J' := {i : J // i≠p}
   let h := physicalPrefixInclusion (n := d+1) ab
   let H := physicalLateHead ab a0 p
-  let F := physicalLateBlock a0 p
   let E := extendColumn (K := K) F
-  let L : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
-  let L' := ((deleteAlong (u ∘ f) p).comp L.mulVecLin).comp (insertWithout p)
-  have more : finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) := by
-    rw [rankA,rankB]
-    omega
-  obtain ⟨q,qp,block,_,dimL,_,_⟩ :=
-    P.first_deficient_late_pivot_kept_block_at_terminal_cut origin top tri large a b ab a0 w hw (f p)
-      ha hb short cut more invis head hp
-  have same : q=p := f.injective qp
-  subst q
-  change ((LinearMap.funLeft K K F).comp B').comp E=L' at block
-  change finrank K L'.ker=g-1 at dimL
   have dimK := (P.anchored_projected_primitive_kernel origin top tri (a0.trans_le ab) bl w hw (f p)
     invis hp).2
   change finrank K D'.ker+1=finrank K W at dimK
@@ -160,6 +143,55 @@ theorem ResidualBand.first_deficient_late_pivot_kernel_supported_at_terminal_cut
   have v0 : (⟨v,hv⟩ : W')∈(R.domRestrict W').ker := LinearMap.mem_ker.mpr (LinearMap.mem_ker.mp hr)
   rw [Submodule.finrank_eq_zero.mp r0] at v0
   exact congrArg Subtype.val ((Submodule.mem_bot _).mp v0)
+
+/-- After deletion of the actual late pivot, the whole primitive
+kernel is supported on the kept block and the retained errors
+are detected by the unchanged earlier head. This uses the same
+selected literal late pivot in both the block and the prefix. -/
+theorem ResidualBand.first_deficient_late_pivot_kernel_supported_at_terminal_cut
+    {K : Type*} [Field K] {d g : ℕ}
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g)
+    (a b : ℕ) (ab : a≤b) (a0 : 0<a)
+    (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalInterval (d+1) a b) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T (C ⊓ annih P.W)
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T 0 (e (g-1)+1) (e g)<g → e (g+1)=g*g+5*g →
+    finrank K (prefixErrors P.W a)=g-1 →
+    finrank K (prefixErrors P.W b)=g →
+    w∈annih (rowGraph T 0 b) →
+    (∀ i : PhysicalPrefix (d+1) a, w i.val=0) →
+    w p.val≠0 →
+    let I := PhysicalPrefix (d+1) b
+    let f := physicalIntervalInclusion (n := d+1) (c := b) a0
+    let u : I → K := fun i => w i.val
+    let π := deleteAlong u (f p)
+    let ι := insertWithout (K := K) (f p)
+    let W := prefixErrors P.W b
+    let W' := W.map π
+    let B : Matrix I I K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    let B' := (π.comp B.mulVecLin).comp ι
+    let D' := W'.mkQ.comp B'
+    let R := LinearMap.funLeft K K (physicalLateHead ab a0 p)
+    D'.ker≤R.ker ∧ W'.map R=prefixErrors P.W a ∧ Disjoint W' R.ker := by
+  classical
+  intro T C e ha hb short cut rankA rankB invis head hp
+  let f := physicalIntervalInclusion (n := d+1) (c := b) a0
+  have bl : b≤d+1 := hb ▸ rowEnd_le _
+  have more : finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) := by
+    rw [rankA,rankB]
+    omega
+  obtain ⟨q,qp,block,_,dimL,_,_⟩ :=
+    P.first_deficient_late_pivot_kept_block_at_terminal_cut origin top tri large a b ab a0 w hw (f p)
+      ha hb short cut more invis head hp
+  have same : q=p := f.injective qp
+  subst q
+  exact P.late_pivot_kernel_supported_of_kept_block origin top tri large ab a0 bl w hw p
+    rankA rankB invis head hp block dimL
 
 /-- After deletion of the actual late pivot, the whole primitive
 kernel is supported on the kept block and the retained errors

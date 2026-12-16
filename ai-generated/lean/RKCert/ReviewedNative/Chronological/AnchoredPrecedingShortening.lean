@@ -65,6 +65,74 @@ private theorem transport_source (P : ResidualBand K d g) (j : ℕ)
   rw [pull _ hr.2]
   exact hr.2
 
+/-- The paid preceding interval with one extra visible error
+shortens to the same full structure using only local cut data. -/
+theorem ResidualBand.preceding_shortening_rows_of_paid_width
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (start : 0<a) (ab : a≤b) (last : b≤d+1) (w : Fin (d+1) → K) :
+    let T := P.bandTransport.vecMulLinear
+    let R := annih P.primitiveSpace
+    let C := R.map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    rowLevel T Y 0 a=rowLevel T Y 0 b →
+    b=a+2*(g-1)+1 →
+    rowKappa T C 0 b=rowKappa T C 0 a+2*(g-1) →
+    rowIngress T 0 a b≤g-1 → rowGraph T 0 b≤C →
+    w∈P.W → w∈annih (rowGraph T 0 b) → (∀ i, i.val<a → w i=0) →
+    let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
+    let ρ : (Fin (d+1) → K) →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
+    let y : J → K := fun j => P.x j.val
+    let M : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    let D := M.vecMulLinear
+    let X := LinearMap.mulLeft K y
+    let H := annih (K ∙ ρ w)
+    ρ w≠0 →
+      H ≤ H.comap X ∧ H.map D = H ⊓ D.ker ∧
+      finrank K (H ⊓ D.ker : Submodule K (J → K)) = g-1 ∧
+      finrank K H = 2*(g-1) ∧ H ≤ (D.comp X-X.comp D).ker := by
+  classical
+  intro T R C Y flat width' dense quota cover wW invisible head J ρ y M D X H nonzero
+  let h := P.anchored_rows (e := 0) tri origin top
+  have hDim := finrank_annih (K ∙ ρ w)
+  change finrank K (K ∙ ρ w)+finrank K H=Fintype.card J at hDim
+  have card : Fintype.card J=b-a := physical_block_card ab last
+  rw [finrank_span_singleton nonzero,card,width',Nat.add_assoc,Nat.add_sub_cancel_left] at hDim
+  have exactDim : finrank K H=2*(g-1) := by omega
+  have put (v : Fin (d+1) → K) (hv : v∈rowPrefix K (d+1) b) (zero : row v w=0) :
+      ρ v∈H := by
+    apply mem_annih.mpr
+    intro z hz
+    obtain ⟨s,rfl⟩ := Submodule.mem_span_singleton.mp hz
+    have val : row v w=row (ρ v) (ρ w) := interval_pair v w hv head
+    rw [map_smul,← val,zero,smul_zero]
+  have left : (rowPrefix K (d+1) a).map ρ ≤ H := by
+    rintro _ ⟨p,hp,rfl⟩
+    have zero : ρ p=0 := funext fun j =>
+      mem_rowPrefix.mp hp j.val (not_lt.mpr j.property.1)
+    rw [zero]
+    exact H.zero_mem
+  have graph : (rowGraph T 0 b).map ρ ≤ H := by
+    rintro _ ⟨l,hl,rfl⟩
+    apply put l hl.1
+    rw [row_apply,dotProduct_comm,← row_apply]
+    exact mem_annih.mp invisible l hl
+  have source := transport_source P b origin top tri cover
+  have transport : ((rowGraph T 0 b).map T).map ρ ≤ H := by
+    rintro _ ⟨_,⟨l,hl,rfl⟩,rfl⟩
+    have hlT : T l∈rowPrefix K (d+1) b := hl.2
+    exact put _ hlT (mem_annih.mp (source ⟨l,hl,rfl⟩) w (Submodule.mem_sup_left wW))
+  have layers : (rowGraph T 0 b ⊔ rowPrefix K (d+1) a).map ρ ≤ H := by
+    rw [Submodule.map_sup]
+    exact sup_le graph left
+  have scope : (rowPrefix K (d+1) a ⊔ (rowGraph T 0 b).map T).map ρ ≤ H := by
+    rw [Submodule.map_sup]
+    exact sup_le left transport
+  have paid := AnchoredRows.full_block_in_carrier P.x T P.primitiveMatrix h tri
+    start ab last flat dense quota H layers scope exactDim
+  obtain ⟨stable,img,kernel,size,comm⟩ := paid
+  exact ⟨stable,img.trans kernel.symm,kernel ▸ size,exactDim,comm⟩
+
 /-- In the one-extra-row allocation, the actual preceding block
 restricts to full commuting square-zero arrows on the annihilator
 of the error supported in that block. Invariance of the carrier is
@@ -138,44 +206,8 @@ theorem ResidualBand.first_deficient_preceding_shortening_rows_at_terminal_cut
       _ = _ := by rw [Nat.sub_add_cancel (by omega : 1≤g)]
   have dense : rowKappa T C 0 b=rowKappa T C 0 a+2*(g-1) := by
     rw [qa,qb,← square,Nat.add_sub_cancel]
-  have hDim := finrank_annih (K ∙ ρ w)
-  change finrank K (K ∙ ρ w)+finrank K H=Fintype.card J at hDim
-  have card : Fintype.card J=b-a := physical_block_card ab last
-  rw [finrank_span_singleton nonzero,card,width',Nat.add_assoc,Nat.add_sub_cancel_left] at hDim
-  have exactDim : finrank K H=2*(g-1) := by omega
-  have put (v : Fin (d+1) → K) (hv : v∈rowPrefix K (d+1) b) (zero : row v w=0) :
-      ρ v∈H := by
-    apply mem_annih.mpr
-    intro z hz
-    obtain ⟨s,rfl⟩ := Submodule.mem_span_singleton.mp hz
-    have val : row v w=row (ρ v) (ρ w) := interval_pair v w hv head
-    rw [map_smul,← val,zero,smul_zero]
-  have left : (rowPrefix K (d+1) a).map ρ ≤ H := by
-    rintro _ ⟨p,hp,rfl⟩
-    have zero : ρ p=0 := funext fun j =>
-      mem_rowPrefix.mp hp j.val (not_lt.mpr j.property.1)
-    rw [zero]
-    exact H.zero_mem
-  have graph : (rowGraph T 0 b).map ρ ≤ H := by
-    rintro _ ⟨l,hl,rfl⟩
-    apply put l hl.1
-    rw [row_apply,dotProduct_comm,← row_apply]
-    exact mem_annih.mp invisible l hl
-  have source := transport_source P b origin top tri cover
-  have transport : ((rowGraph T 0 b).map T).map ρ ≤ H := by
-    rintro _ ⟨_,⟨l,hl,rfl⟩,rfl⟩
-    have hlT : T l∈rowPrefix K (d+1) b := hl.2
-    exact put _ hlT (mem_annih.mp (source ⟨l,hl,rfl⟩) w (Submodule.mem_sup_left wW))
-  have layers : (rowGraph T 0 b ⊔ rowPrefix K (d+1) a).map ρ ≤ H := by
-    rw [Submodule.map_sup]
-    exact sup_le graph left
-  have scope : (rowPrefix K (d+1) a ⊔ (rowGraph T 0 b).map T).map ρ ≤ H := by
-    rw [Submodule.map_sup]
-    exact sup_le left transport
-  have paid := AnchoredRows.full_block_in_carrier P.x T P.primitiveMatrix h tri
-    start ab last flat dense ingress.le H layers scope exactDim
-  obtain ⟨stable,img,kernel,size,comm⟩ := paid
-  exact ⟨stable,img.trans kernel.symm,kernel ▸ size,exactDim,comm⟩
+  exact P.preceding_shortening_rows_of_paid_width origin top tri start ab last w
+    flat width' dense ingress.le cover wW invisible head nonzero
 
 /-- In the one-extra-row allocation, the actual preceding block
 restricts to full commuting square-zero arrows on the annihilator

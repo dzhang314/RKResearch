@@ -1351,3 +1351,114 @@ extensions of the chosen places, not just sampled parameter tests.
 
 **Hence the fifth label is fresh if the first four are distinct
 in this paired chart.** The fourth-repeat chart is not addressed.
+
+### The sixth distinct label is read by post-origin row eight
+
+Keep the same paired chart and four distinct initial labels
+\(1,r,s,d\), with the now necessarily fresh fifth \(e\).
+There cannot be three consecutive repeats after those five.
+The proof also forces the actual two retaps across two repeats.
+
+**Any three of the first four detect \(F_6\).** The paid
+Hermite representatives have double zeros prescribed at
+zero and derivatives zero at \(1,r\). A triple containing
+both first labels detects by the root count. For the other
+triples write \(q=(X-s)(X-d)\), \(Q_5=X(X-1)(X-r)q\).
+The scalar first-four reads agree with the representative
+itself. Interpolate their values using \(X^2 L_i(X)/i^2\)
+for the four cardinals \(L_i\); the only free term is a
+multiple of \(XQ_5\), killed by \(P'(r)-kP'(1)\) by the
+actual secant. The coefficients of the possibly omitted
+values at \(1,r\) in this functional are respectively
+\[
+ k\Big(\frac2{r-1}-2-\frac{q'(1)}{q(1)}\Big),\qquad
+ \frac2r+\frac2{r-1}+\frac{q'(r)}{q(r)}.
+\]
+A zero coefficient forces \(Bu=A\) (\(u=sd/r\)) with
+\((A,B)=(Q+6-3r,rQ-2r+5)\) or
+\(((6r-3)Q+r,(5r-2)Q+1)\). Each pair is coprime. Substitute
+these into the paid terminal equation above and the two
+remainders of the normalized actual pencil quartic by
+\(WBq\). The [same replay](../erk12-seventh-phase-nonlobatto-pencil.py)
+checks guarded projection degrees \(112,119\) and \(135,145\),
+with primitive gcd one in both cases. It removes only the
+nonzero factors of \(a,r,r-1,2r-1,Q,W,A,B,rA\); \(A,B\ne0\)
+follow from \(u\ne0\) and coprimality. Thus the two coefficients
+are nonzero, earning the two missing triplets.
+
+**Actual higher reads.** The grade-three localizer kills
+original \(E_8\), so reconstruction through grade eight
+differs only by \(U\), with \(CU\subset U,\ AU\subset F_6\).
+Thus the comparison commutator \(\mathcal D=CB-BC-B^2\)
+sends the projected actual \(E_j\) into \(F_{j+2}\) for
+\(j=5,6\). No projected ordinary order is used.
+The original \(L_4,L_3\) rank bounds \(4,3\), literal anchor,
+and \(bP_4,bP_3\) moments give projected pure caps \(5,7\)
+at grades seven and eight. The moment ranks follow on scalar
+evaluations from the positive \(X\,dX\) Gram and separate
+constant anchor. The caps are attained by \(wP_2+\tau P_1\)
+and \(wP_3+\tau P_2\) respectively: the three/four head
+contrasts and two/three nonzero terminal marks are independent.
+
+Suppose rows six and seven repeat \(f,g\), necessarily
+distinct. Vanishing through six in \(F_7\) forces both
+multipliers to have factor \(X-f\) by the unlike pair.
+Divide into \(F_6\), and use any of the other three
+first-four labels, so the first six detect \(F_7\).
+For \(F_8\), vanishing through seven gives factors
+\((X-f)(X-g)\). If \(f=e\), the remaining three first-four
+labels detect. Otherwise \(B_{6,5}\ne0\): if zero, the
+published first-two/later-repeat test applies to the
+same original four reads and actual sixth (the omitted
+fifth has zero tap and \(H,T\) read literally there).
+Then \((\mathcal Dv)_6=(f-e)B_{6,5}v_5\ne0\), with earlier
+five reads zero. Its multipliers on the first five give
+\(A_2(x)+B_1(x)(\tau/w)(x)=0\), \(B_1\ne0\).
+If a triple there failed \(F_6\) detection, its \(\tau/w\)
+would lie on an affine \(L\). The quadratic \(A_2+B_1L\)
+would be identically zero, making at least four reads
+collinear (only one possible zero of \(B_1\)), contrary
+to detection by each first-four triple. Thus the remaining
+triple detects in this case too, and first seven detect \(F_8\).
+
+**The missing pair.** Use
+\(z=Q_5(C)\mathbf1-Q_5(e)v/v_5\in E_5\).
+Its first five reads are zero and every subsequent repeat
+has nonzero \(z\)-read by unlike heads. Thus \(\mathcal Dz=0\)
+by first-six detection, forcing \(B_{7,6}=0\). Put
+\(z_1=(C-f)z\in E_6\); it starts at seven, so
+\(\mathcal Dz_1=0\) by first-seven detection.
+If row eight also repeats, strictness in those two
+commutators gives \(B_{8,7}=B_{8,6}=0\), so \(Bz,Bz_1\)
+both vanish through eight.
+
+The eight numerical indicators lift to \(E_6\) by zero
+\(h\)-pools and local zero-sum \(\sigma\). The projected
+\(E_6,E_7\) rank caps \(10,11\) therefore leave only two
+and three contrast directions, attained by the head marks.
+A contrast is the nonzero paired head difference times an
+affine or quadratic multiplier, respectively. Thus
+\(Bz\) (already through seven) and \(Bz_1\) through eight
+are constant on pairs. They can read only the missing
+proper pair \(y\) and literal terminal. Write
+\(Bz=\eta I_y+\chi e_{\rm term}\). Here \(\eta\ne0\):
+the true model \(J[Q_5-Q_5(e)F/v_5]\) is nonzero and has
+zero derivative at zero, unlike a nonzero terminal model.
+Now \(\mathcal Dz=0\) gives
+\[
+                  \eta BI_y=(C-f)Bz-Bz_1.
+\]
+It is constant on pairs and supported only on \(y\) and
+terminal. Strictness kills the first read at \(y\), hence
+both. But in physical reflected units \(Y=I-C_{\rm phys}\),
+the genuine \(bYA=(bY^2+h)/2\) on the actual inserted
+\(I_y\) gives \(bYBI_y=B_y y^2/(2a)\ne0\) for the normalized
+\(B\). The pooled weight \(B_y\ne0\): opposite \(k\)-reads
+with \(bw\) proportional to \(k\) would otherwise give equal
+heads. Terminal has zero \(bY\), a contradiction.
+
+Hence after two repeats row eight is the missing clock.
+It retaps **both** repeated rows: \((Bz)_8=\eta\ne0\), while
+\(\mathcal Dz=0\) gives the linear combination with
+coefficients \(c_8-f,c_8-g\) equal to zero. Neither
+associated tap can vanish. No fourth-repeat case is covered.

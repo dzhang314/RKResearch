@@ -1323,21 +1323,23 @@ is made. This excludes exactly the six mesh-penultimate choices under
 the regular, sole-terminal-mask hypotheses. Other regular fibres and
 the unrestricted stage bound are not decided.
 
-### A nonzero paid third row and a rational second-clock projection
+### A nonzero paid old-third row and a rational second-clock projection
 
-Continue the regular affine sole-terminal-mask chart. Take \(i\) to be
-the actual third live clock and suppose it is old, hence unmasked.
-This always holds for the non-old penultimate cases here. Keep the two
-non-old first clocks, and set aside \(a=5/3\) for the complementary
-chart. The following argument works for either value, zero or nonzero,
-of the second strict coefficient.
+Keep the regular affine fixed-head chart with old terminal \(T\),
+two non-old first live clocks, and \(a\ne5/3\). Assume the actual
+third clock \(i\) is old and unmasked, and \(B_{R_T}(y)\ne0\).
+The argument applies to any mask inventory or penultimate type
+under these guards, and to either value of the second strict tap.
+The later sole-terminal-mask applications have narrower hypotheses.
 
 Write \(f=(J-I)K\), \(\Delta=z-y\), \(\delta=((S-I)\mathbf V)_z\),
 \(R=R_T\), \(B=B_{R_T}(y)\), and \(p=p_X(y)\) from (8).
-The actual normalized terminal correction has value \(1/q_T\ne0\)
-at the mask: \(u_T=K(T)\) cancels the evaluated model and interpolant
-there. The correction is on the line of \(\mathbf Z\), with \(Z_y=-V_y\)
-and \(V_y\ne0\), so \(B\ne0\).
+For a sole terminal mask, \(B\ne0\) is automatic: the actual
+terminal correction at \(T\) is \(1/q_T\ne0\) and the common
+pure line has \(Z_y=-V_y\ne0\). With no mask it follows instead
+from the [opposite two old evaluations](SDIRK16-OLD-TERMINAL-OFF-MASK.md#the-terminal-corrected-coefficient-cannot-vanish):
+the terminal correction cannot vanish at both unmasked nonterminal
+old labels. That test is independent of the penultimate placement.
 
 Consider the two actual old-null length-three inputs
 \((X-y)\mathbf V\) and \((S-I)\mathbf V\), with models \((X-y)K\)
@@ -1400,8 +1402,8 @@ permutes the means, fresh shares and weights accordingly. All paid
 moments are unchanged; the nonzero grouped defect mean and absence
 of a length-three pure mean kernel are invariant. The old family,
 protective isolation and exact feed are unchanged. The mask depends
-only on the values attached to each label, so the sole terminal
-mask remains at \(T\), and neither endpoint changes position.
+only on the values attached to each label, so the inventory is
+unchanged and neither endpoint changes position.
 The permuted chart now has a non-old first live clock \(y\) and an
 old second live clock \(i\), contrary to the affine first-non-old,
 second-old case of the [two-new-starts theorem](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#affine-old-terminal-with-a-non-old-first-and-an-old-second).
@@ -1493,32 +1495,25 @@ Their degrees for \(T=1,a,b\) are
 numerical deletion of an a-root: all cancellations are
 by the guarded old scales and \(mV_R\).
 The signed Bernstein covers are \(0+6,\ 2+10,\ 2+10\) boxes;
-\(mV_R\) separates on every box. Reconstruct \(y\) and use the
-genuine first-mask polynomial (6). Its leading coefficient
-separates and its discriminant has positive lower bound on
-every box. Lift both second clocks by the directed quadratic
-formula, irrespective of whether they would be physical.
-
-Finally, the slope
-\((p_2,U_{X,1}+p(y))\) is on the line of the actual paid \(r_i\),
-so it annihilates the actual pair \(((z-y)V_z,\delta)\).
-Use the scalar cardinal polynomials
+\(mV_R\) separates on every box. Reconstruct \(y\) as above.
+If the two affine equations were identities, the slope
+\((p_2,U_{X,1}+p(y))\) would annihilate the actual pair.
+By the receipt (16) this requires the direct value
 \[
- N_0=C_y\Omega(y)K(z)+f(y)\Omega(z),\qquad
- D_0=\frac{C_y\Omega(y)f(z)-f(y)C_z\Omega(z)}{z-y}.
+     p_2 A_i+(U_{X,1}+p(y)) B_i=0 .
 \]
-Their pair is the actual pair times \(C_y\Omega(y)/(z-y)\).
-The quotient for \(D_0\) is exact as a polynomial, so its
-evaluation uses no interval division by \(z-y\).
-The necessary slope equation
-\(p_2N_0+(U_{X,1}+p(y))D_0=0\) separates by more than
-\(2^{-15}\) on all \(12+24+24=60\) second-clock boxes.
-No calculation here divides by \(z-z_0\).
-This excludes the joint identity, so an actual eligible
-frame always determines \(z\) by at least one nonzero
-linear equation from (17). It does not exclude the
-remaining regular frames or claim any unrestricted
-stage bound.
+It separates by more than \(2^{-4}\) on all 60 tests
+(two possible old \(i\ne T\) for each \(a,y\)). No second-clock
+lift, mask calibration, or division by a formal \(z-z_0\) is used.
+Thus the second clock is a rational graph at every eligible
+actual frame: at least one fitted slope in (17) is nonzero.
+Equivalently, if the two equations in \(\nu=z-y-2\) have
+coefficients \((c_X,s_X),(c_R,s_R)\), then
+\[
+    \nu=-(s_X c_X+s_R c_R)/(s_X^2+s_R^2).
+\]
+This does not exclude the remaining regular frames or claim
+any unrestricted stage bound.
 
 ### The remaining regular side-terminal, third-1 role is empty
 

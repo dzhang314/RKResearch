@@ -407,9 +407,8 @@ def joint_linear_core():
     return v,H,m,qc
 
 def exclude_joint_linear_identity(u,linked_data):
-    (Ball,one,zero,peval,sep,margin,add,mul,scale,sub,cover,tighten,M,hull,mu) = (
-        u[k] for k in ("Ball","one","zero","peval","sep","margin","add","mul","scale","sub",
-                       "cover","tighten","M","hull","mu"))
+    (Ball,one,zero,peval,sep,margin,add,mul,scale,cover,tighten,mu) = (
+        u[k] for k in ("Ball","one","zero","peval","sep","margin","add","mul","scale","cover","tighten","mu"))
     v,h,m,qc=joint_linear_core()
     def enc(p):
         return [one*int(c.numerator)/int(c.denominator)
@@ -436,43 +435,25 @@ def exclude_joint_linear_identity(u,linked_data):
                     sep(g)
                 y=4-a+peval(H_ell,a)/sep(peval(Dp,a)*peval(V,a))
                 old=(one,a,2*a-one)
-                T0=old[ti]
-                K,C,gamma,Q,model,_=linked_data(u,old)
-                k=sep(peval(K,T0))
-                QT=hull(old[:ti]+old[ti+1:])
-                Cy=peval(C,y)
-                A=[M([zero]*j+QT)for j in range(5)]
-                s=[[A[j+1],-A[j]]for j in range(4)]
-                aa=sub(mul(s[1],s[1]),mul(s[0],s[2]))
-                bb=sub(mul(s[1],s[2]),mul(s[0],s[3]))
-                gg=sub(mul(s[2],s[2]),mul(s[1],s[3]))
-                Om=add(gg,scale(bb,-T0),scale(aa,T0*T0))
-                N=sub(bb,scale(aa,T0+y))
-                lam=gamma*peval(QT,y)-Cy*(K[1]+K[2]*(y+T0))
-                c0,c1,c2=sub(scale(Om,lam),scale(N,k*Cy))
-                sep(c2)
-                disc=c1*c1-4*c0*c2
-                assert disc.lo>0
-                sq=Ball(isqrt(disc.lo*Ball.unit),isqrt(disc.hi*Ball.unit)+1)
-                zs=((-c1+sq)/(2*c2),(-c1-sq)/(2*c2))
-                sep(zs[0]-zs[1])
-                Ux,Bx=model([zero,zero]+[v0/(j+2)for j,v0 in enumerate(K)])
+                K,_,_,_,model,_=linked_data(u,old)
+                JX=[zero,zero]+[v0/(j+2)for j,v0 in enumerate(K)]
+                Ux,Bx=model(JX)
                 p=add([zero,one],Bx)
-                slope=Ux[1]+peval(p,y)
-                q=[M([zero]*j+Q)for j in range(4)]
-                O=u["omega_polynomial"](q,lambda a,b:a*b,lambda a,b:a-b)
+                Rt=u["RT"](old[ti])
+                _,Br=model(Rt)
+                py,by=peval(p,y),peval(Br,y)
                 f=mu(K)
-                sy,fy=Cy*peval(O,y),peval(f,y)
-                N0=add(scale(K,sy),scale(O,fy))
-                w0,w1,w2,w3=sub(scale(f,sy),scale(mul(C,O),fy))
-                D0=[w1+y*(w2+y*w3),w2+y*w3,w3]
-                assert (w0+y*D0[0]).contains0()
-                paid=add(scale(N0,p[2]),scale(D0,slope))
-                terminal_cuts.extend(peval(paid,z)for z in zs)
+                star=mu(f)
+                for ii,i in enumerate(old):
+                    if ii!=ti:
+                        Ri=peval(Rt,i)
+                        Ai=by*(peval(JX,i)-i*peval(K,i)-y*peval(f,i))-Ri*py
+                        Bi=by*peval(star,i)-Ri*(one-py)
+                        terminal_cuts.append(p[2]*Ai+(Ux[1]+py)*Bi)
         assert len(terminal_cuts)==(12,24,24)[ti]
         cuts.extend(terminal_cuts)
-    assert len(cuts)==60 and min(map(margin,cuts))>Ball.unit//(1<<15)
-    print("Affine sole terminal mask / non-old penultimate: no joint linear-z identity (0+6, 2+10, 2+10 a boxes; all 60 slope cuts >2^-15).")
+    assert len(cuts)==60 and min(map(margin,cuts))>Ball.unit//16
+    print("Affine old terminal / unmasked old third: no joint linear-z identity (0+6, 2+10, 2+10 a boxes; all 60 direct receipt cuts >2^-4).")
 
 def primitive_pivot_polys():
     from sympy import QQ

@@ -15536,3 +15536,99 @@ new scalar donors.
 
 Five-measurement geometry forces \(\delta=\omega_a\ne0\), so this
 exhausts the remaining ranks and physical-ten inventories.
+
+
+### 18.32. A unique physical-eleven current needs zero cubic pools
+
+Keep the exact six-proper live-origin width-twenty mask of
+§18. If the first proper weighted row is through physical
+eleven and its clock \(a\) has no strict earlier copy, then
+\(M=0\). Section 18.31 already forces that row to be eleven.
+This leaves either a strict current-clock copy or zero cubic
+pools at that position, not an unrestricted stage claim.
+
+**Actual contrast space.** Use the true \(\beta,\mathfrak w,d\)
+of §18.5. The unique \(a\) has \(\delta=\omega_a\ne0\), hence
+\(\kappa=\delta^2(XP_S)'(a)\ne0\). Suppose \(M\ne0\).
+The current cube is zero, so \(M=\eta(X-a)\), and the cubic
+pools strictly at the five labels \(D=S\setminus\{a\}\) are
+\(\eta/P_D'(x)\). All five labels are active. A label is
+*varied* if its actual strict cube values differ. If at most
+two vary, use their hull \(Q\) in the genuine fifth
+\(\mathfrak w Q(C)d=0\). On each unmasked label its common
+cube is \(\eta/[\omega_xP_D'(x)]\), including equal copies.
+The actual sum is the signed quadratic mask of §16.1
+with the same \(\omega_x\) on \(0,a,D\), impossible for
+\(\eta\kappa\ne0\). There are only four excess strict
+copies (nine old proper rows), so three or four labels vary.
+
+Let \(R\) record all strict difference reads within each
+clock, using one reference per clock and both differences
+in a triple. Its zero reads are genuine scalar prefix
+profiles. For \(K_7=d\mathcal P_4\), the whole difference
+vector at a clock is the polynomial value times that of
+\(d\). Thus \(K_7\) has strict rank five and its difference
+rank is the number of varied labels, as for \(K_6=d\mathcal
+P_3\). The genuine \(\Phi=\Delta^+(XP_D)\) has strict
+scalar profile \(-J(XP_D)\), nonzero at each proper label
+by the old guard. It is independent of \(K_7\) on the
+crop, so strict \(F_7^+\) rank is at least six. If a
+nonzero sixth were invisible strictly, it and both
+advances would lie in the same at-most-one-dimensional
+invisible seventh kernel. This common \(A,C\) eigenline
+is \(b\)-orthogonal, contrary to full \(E_{11}^-\).
+The true sixth restriction is therefore injective.
+
+A scalar strict sixth \(h\) has a degree-five fit \(p_h\)
+on \(0,D\), with \(p_h(0)=0\). The paid \(\beta h=0\)
+is the scalar balance \(\sum_D\omega_xh(x)=0\), since
+the current pure read is zero. The actual
+\(Ah-\Delta^+p_h\) pays \(Jh\) as a scalar seventh on
+the strict crop. No current input is presumed matched.
+
+**Four varied labels.** They are four doubles and a
+singleton \(y\). The scalar-sixth kernel is one-dimensional
+by the four contrasts. The scalar seventh has rank at
+most three, and contains the nonzero \(y\)-only strict
+profile \(\prod_{x\in D\setminus\{y\}}(C-x)d\).
+Consequently its projection to the four varied labels
+has rank at most two, and contains \(h,Xh,Jh,J(XP_D)\)
+for the nonzero balanced sixth \(h\). This is exactly the
+four-label projection test of §15.34 with the all-proper
+roles of §16.1, not a claim about seed-zero old inputs.
+
+**Three varied labels.** Write \(U\) for these and
+\(a_0,a_1\) for the other two. The genuine sixth
+\(\prod_{x\in U}(C-x)d/\eta\) has scalar profile \(f_0\),
+zero on \(U\) and \(1/[\omega_{a_i}(a_i-a_{1-i})]\)
+on \(a_i\) by the actual pools. Thus \(Jf_0\) is a
+genuine compensated seventh; \(f_0,Xf_0\) give the two
+unpaired scalar columns. If the true sixth difference
+rank exceeds three, choose one sixth independent of
+\(R K_7\) on the difference rows. With \(K_7,\Phi\)
+it fills the seventh, so its coefficient in any scalar
+seventh is zero. The remaining polynomial multiplier of
+\(d\) vanishes at each varied label (the full difference
+vector there is nonzero, even in a triple). Then
+\(Jf_0/J(XP_D)\) must be constant on \(U\), excluded by
+the old cross-products.
+
+Otherwise the scalar-sixth kernel has dimension two
+and contains a read nonzero on \(U\): balance allows
+only one unpaired-only direction. The scalar seventh
+has rank at most four, and its two unpaired columns
+make the projection to \(U\) at most two-dimensional.
+It contains \(J(XP_D),Jf_0,h,Xh,Jh\) with the same
+actual balance. This is precisely the three-active
+kernel comparison of §16.1, including its adjustment
+by \(f_0\) at an unpaired label. Equal unvaried copies
+give the same label profiles and neither difference
+in a varied triple is discarded.
+
+No new replay is needed. The
+[existing all-proper replay](dirk14-twelve-dead-four-label-lobatto-replay.py)
+from §§15.34 and 16.1 checks the mask products
+\([1197,404,968]\), the \(180/1158\) cross and \(60/552\)
+three-label tests, and the \(30/302\) four-label test.
+All compensated integrals here use actual forward
+word grades and the same fixed scalar coefficients.

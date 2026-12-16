@@ -3411,3 +3411,94 @@ if '--physical-ten-one-active-measured-rank-three' in __import__('sys').argv[1:]
             print("one active, measured rank three, zero adjoint:",p,n,top,unit)
 
     check_one_active_measured_rank_three()
+
+
+if '--physical-ten-one-active-measured-lower-rank' in __import__('sys').argv[1:]:
+    def check_one_active_lower_measured(p,S):
+        from itertools import combinations
+        inv,_,_,_,_,_,_,pp,_,_,W,_=_physical_thirteen_clock_bank(p,S)
+        core=prod(W.values())*prod(pp.values())%p
+        assert core
+
+        def scale(F,s):return {m:v*s%p for m,v in F.items()}
+        def summ(seq):
+            T={}
+            for F in seq:
+                for m,v in F.items():T[m]=(T.get(m,0)+v)%p
+            return T
+        def prodpol(seq):
+            T=None
+            for F in seq:
+                if T is None:
+                    T=F
+                    continue
+                Q={}
+                for u,c in T.items():
+                    for v,d in F.items():
+                        m=tuple(i+j for i,j in zip(u,v))
+                        Q[m]=(Q.get(m,0)+c*d)%p
+                T=Q
+            return T
+        def mons(d,k):
+            if k==1:return [(d,)]
+            return [(i,*m) for i in range(d+1) for m in mons(d-i,k-1)]
+        def lin(a):return dict(zip(reversed(mons(1,len(a))),a))
+        def cofactors(F,z,R):
+            return [summ(scale(prodpol([F[x],*[z[y] for y in T if y!=x]]),
+                              inv(prod(x-y for y in T if y!=x))) for x in T)
+                    for T in combinations(R,4)]
+        def full_rank(forms,d,k):
+            M=mons(d,k); k0={x:i for i,x in enumerate(M)}
+            base={}; w=1
+            for F in forms:
+                for m in mons(d-4,k):
+                    U=[0]*len(M)
+                    for t,v in F.items():
+                        U[k0[tuple(i+j for i,j in zip(m,t))]]=v
+                    for j,c in enumerate(U):
+                        if not c:continue
+                        if j in base:
+                            U=[(x-c*y)%p for x,y in zip(U,base[j])]
+                        else:
+                            base[j]=[x*inv(c)%p for x in U]
+                            w=w*c%p
+                            break
+            return w if len(base)==len(M) else 0
+
+        piv=binary=ternary=1
+        counts=[0,0,0]
+        for a in S:
+            D=[x for x in S if x!=a]
+            e=[sum((x-a)*x**i*inv(W[a,x]*x*pp[x]**2) for x in D)%p for i in range(3)]
+            assert e[0]
+            piv=piv*e[0]%p
+            z={x:scale(lin([(x-e[1]*inv(e[0]))%p,(x*x-e[2]*inv(e[0]))%p]),
+                       inv(W[a,x]*pp[x])) for x in D}
+            vals={x:summ(scale(z[y],(y-a)*W[x,y]) for y in D) for x in D}
+            u=full_rank(cofactors(vals,z,D),7,2)
+            assert u,a
+            binary=binary*u%p;counts[0]+=1
+
+            z={x:scale(lin([1,x,x*x]),inv(W[a,x]*pp[x])) for x in S}
+            alpha=[summ(scale(z[x],pow(x,i,p)*inv(x*pp[x])) for x in S) for i in (0,1)]
+            jv=[{x:summ(scale(z[y],pow(y,i,p)*W[x,y]) for y in S)
+                 for x in S} for i in (0,1)]
+            tests=[cofactors(v,z,S) for v in jv]
+            for last in S:
+                g=inv(last*pp[last])
+                column={x:{(0,0,0):(W[x,last]-(a-last)*int(x==last))%p} for x in S}
+                C=cofactors(column,z,S)
+                forms=[summ([prodpol([v,r]),scale(q,-g)])
+                       for v,rows in zip(alpha,tests) for r,q in zip(C,rows)]
+                d=6 if a==last else 5
+                u=full_rank(forms,d,3)
+                assert u,(a,last)
+                ternary=ternary*u%p;counts[1+int(a==last)]+=1
+        assert counts==[6,30,6]
+        return core,piv,counts,binary,ternary
+
+    for p,S in ((1237,[184,435,507,731,803,1054]),(100279,[26138,39768,49844,50436,60512,74142])):
+        result=check_one_active_lower_measured(p,S)
+        assert result=={1237:(258,1197,[6,30,6],1077,742),
+                        100279:(65139,69288,[6,30,6],3362,80872)}[p]
+        print("one active, measured hidden fifth:",p,*result)

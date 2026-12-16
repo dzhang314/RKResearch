@@ -17,12 +17,14 @@ section Prefix
 variable {σ I J Z K : Type*} [Fintype I] [Fintype J] [Fintype Z] [Field K]
     {x : σ → K} {grade : ℕ}
 
-private theorem StageCohort.exists_on_closedPrefix
+/-- Relabel the genuine preserved prefix inside a larger tableau, while
+keeping the exact physical position, clock and local rooted grade. -/
+def StageCohort.on_closedPrefix
     {P : Matrix I I K} {M : Matrix J J K} (C : StageCohort P x grade)
     (e : I ⊕ Z ≃ J)
     (same : ∀ i j, M (e (Sum.inl i)) (e (Sum.inl j)) = P i j)
     (closed : ∀ i j, M (e (Sum.inl i)) (e (Sum.inr j)) = 0) :
-    ∃ C' : StageCohort M x grade, ∀ i, C'.stage i = e (Sum.inl (C.stage i)) := by
+    StageCohort M x grade := by
   let U : Matrix Z I K := fun i j => M (e (Sum.inr i)) (e (Sum.inl j))
   let B : Matrix Z Z K := fun i j => M (e (Sum.inr i)) (e (Sum.inr j))
   have reassemble : shifted e (tableau P U B) = M := by
@@ -37,10 +39,9 @@ private theorem StageCohort.exists_on_closedPrefix
     · rfl
     · rfl
   let C₀ := C.append U B
-  change ∃ C' : StageCohort M x grade, ∀ i, C'.stage i = e (C₀.stage i)
   have clk : clocks (shifted e (tableau P U B)) = clocks (tableau P U B) ∘ e.symm :=
     action_shifted e (tableau P U B) 1
-  refine ⟨⟨C₀.stage.trans e.toEmbedding,?_,?_⟩,fun _ => rfl⟩
+  refine ⟨C₀.stage.trans e.toEmbedding,?_,?_⟩
   · intro i
     rw [← reassemble]
     change clocks (shifted e (tableau P U B)) (e (C₀.stage i)) = x i
@@ -169,7 +170,8 @@ theorem StageCohort.exists_paidReflectedHeadLift
     rcases i with (i | i)
     · exact oldZero i (Sum.inr j)
     · exact noPivot i j
-  obtain ⟨C',location⟩ := born.exists_on_closedPrefix e₁ same no
+  let C' := born.on_closedPrefix e₁ same no
+  have location (i : τ) : C'.stage i = e₁ (Sum.inl (born.stage i)) := rfl
   let eTail : Fin fresh ⊕ Fin a ≃ Fin (fresh+a) :=
     (Equiv.sumCongr (Equiv.refl _) Fin.revPerm).trans finSumFinEquiv
   have eOld (i : Fin old) : e (Sum.inl i) = i.castAdd (fresh+a) := rfl

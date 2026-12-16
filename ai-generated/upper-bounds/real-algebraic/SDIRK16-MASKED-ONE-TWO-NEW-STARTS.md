@@ -2151,6 +2151,75 @@ Run the shared companion
 This adds one role, with no change to the four previous modes,
 their sealed provider, or the historical zero-response replay.
 
+### Sole mask at \(b\) with actual third clock \(a\)
+
+Keep exactly the preceding real ordinary order-ten fixed-head
+hypotheses and regular affine scales. The mask remains solely at
+\(T=b\), the starts \(y,z\) and the penultimate \(w\) are non-old,
+and now the actual third clock is \(a\) (the fourth is \(1\)).
+This chronology is also impossible. The proof allows either value
+of the second strict coefficient, and does not assume \(V_z\ne0\).
+
+Keep the same \(T=b\) quartic, the scaled coordinates and the
+\(E_b^8\) argument above. In the paid comparison (16) use \(i=a\),
+so the quintic is the appropriate scaling of
+\(B_a\overline W-A_a\overline D\); no clocks are relabeled in the
+old model. No factor other than \((a-1)^2D^2S_2^2\) is removed
+from its individual coefficients. Their old degrees are at most
+\(27\) for each monomial terminal model and at most \(29\)
+after inserting the quadratic-in-\(a\) model \(R_b\).
+The quartic old degree bound remains \(20\). The single padded
+\((4,5)\) projection has degree at most \(216\), and its degree
+\(216\) coefficient separates.
+
+Use the same translates, quartic valuations, and Sylvester
+transversal argument as for actual third clock \(1\). The exact
+new quintic valuations, uniform in all five monomial terminal
+models, are as follows; the \(20h\) term from changing variables
+is already subtracted in the final column.
+
+| Factor | Quintic valuations | Resultant valuation at least |
+| --- | --- | ---: |
+| \(a-1\) | \(9,9,9,9,12,15\) | 18 |
+| \(a-2\) | \(8,7,6,6,8,10\) | 16 |
+| \(a-3\) | \(4,3,3,3,4,5\) | 8 |
+| \(G_1\) | \(1,1,2,3,4,5\) | 2 |
+| \(G_a\) | \(2,2,2,3,4,5\) | 4 |
+
+The same lattice argument applies to this third receipt,
+so remove \(E_b^8\) as well. All six removed factors are
+pairwise coprime, as checked in the polynomial ring before
+enclosing the moments. Their degrees count as
+\(42+2\cdot2+4\cdot5+8\cdot3=90\), so the resulting degree
+is \(126\).
+As above, each of the two \(C(1)=0\) and five \(C(a)=0\)
+parameter boxes is restored. Only on the corresponding exact fibre
+use \(F/(y-\ell)^2\), for \(\ell=1,a\). Every ordinary box
+uses the full quartic. At the three forbidden \(E_b\)-roots,
+the exact degree-at-most-two remainder of the reduced
+projection separates by more than \(2^{-11}\); all ordinary
+boxes are disjoint from those root enclosures by more than
+\(2^{-12}\). Thus no near collision is counted as an exact pole.
+
+The complete cover gives 59 ordinary old-parameter boxes, none
+overlapping either restored \(C\)-factor enclosure. Including the
+four and ten first-clock boxes from the two restored families,
+there are 231 first-clock boxes. The paid quintic separates on
+169 by more than \(2^{-21}\). Of the other 62, the support
+graph (11b) determines 57 candidate second clocks and the affine
+first-model/third equation determines five, always with a
+separated divisor. Each fails an actual early cardinal or paid
+third comparison by more than \(2^{-3}\). No pole, degree drop,
+or reconstructed graph box is left undecided.
+
+Run `sdirk16-affine-mask-side-role-replay.py --terminal-b-third-a`.
+Together the six roles exhaust the regular affine fixed-head
+chart with a sole mask at an old terminal, two non-old starts
+and a non-old penultimate. The [old-terminal entrance theorem](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md)
+already requires those two non-old starts under these
+fixed-head assumptions. Other mask chronologies, singular old
+families, and unrestricted width are outside this conclusion.
+
 ## Affine sole terminal mask with zero third old defect
 
 **Result.** Retain the real ordinary order-ten fixed-head causal physical

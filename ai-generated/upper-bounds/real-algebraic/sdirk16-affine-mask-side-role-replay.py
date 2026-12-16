@@ -119,7 +119,7 @@ def symbolic(i_old,t_old=1):
     Fs,sg=sat([F],4)
     Gs,sh=sat(ps,5)
     assert sg==[0,0,0,0,0,0,0] and sh==[2,0,0,0,2,2,int(i_old==2)]
-    fdeg,gdeg=((18,27-3*(i_old==2)),(14,20+(i_old==2)),(20,23))[t_old]
+    fdeg,gdeg=((18,27-3*(i_old==2)),(14,20+(i_old==2)),(20,23+4*(i_old==1)))[t_old]
     assert all(p.degree(a)==fdeg for p in Fs[0])
     assert all(p.degree(a)==gdeg for g in Gs for p in g)
     return Fs[0],Gs
@@ -157,11 +157,16 @@ def prove_saturation(F,G,i_old,t_old=1):
     if i_old==2:gs.append((Gb,2*a-1,R.one,1,low,unit,4))
     if t_old==2:
         Ga=u**5-14*u**4+60*u**3-90*u*u+45*u-6
+        p2=[8,7,6,6,8,10] if i_old==1 else [7,6,6,6,8,10]
+        same=[1,1,2,3,4,5]
         gs=[gs[0],
-          (u-2,-cn0,cn1,2,[6,5,4,6,8],[7,6,6,6,8,10],14),
-          gs[2],gs[3],(Ga,a,R.one,1,low,[1,1,2,3,4,5],2)]
+          (u-2,-cn0,cn1,2,[6,5,4,6,8],p2,16 if i_old==1 else 14),
+          (u-3,-cn0,cn1,1,[4,3,2,3,4],[4,3,3,3,4,5] if i_old==1 else [5,4,3,3,4,5],8 if i_old==1 else 10),
+          (4*u*u-7*u+1,R.one,R.one,1,low,same if i_old==1 else unit,2 if i_old==1 else 4),
+          (Ga,a,R.one,1,low,unit if i_old==1 else same,4 if i_old==1 else 2)]
         e=4*u**3-24*u*u+39*u-17
-        assert all(e.gcd(g)==A.one for g,*_ in gs)
+        old_factors=[g for g,*_ in gs]+[e]
+        assert all(g.gcd(h)==A.one for j,g in enumerate(old_factors) for h in old_factors[:j])
     if not t_old:
         Ga=u**5-14*u**4+60*u**3-90*u*u+45*u-6
 
@@ -217,7 +222,7 @@ def audit(u,linked_data,i_old,t_old=1):
     else:
         rr=[[v]for v in u["RT"](one)]
     P=[add(*(mul(r,enc(g[j]))for r,g in zip(rr,G)))for j in range(6)]
-    fdeg,pdeg=((18,27-3*(i_old==2)),(14,22+(i_old==2)),(20,25))[t_old]
+    fdeg,pdeg=((18,27-3*(i_old==2)),(14,22+(i_old==2)),(20,25+4*(i_old==1)))[t_old]
     assert list(map(len,F))==[fdeg+1]*5 and list(map(len,P))==[pdeg+1]*6
     ap=u["ap"]
     res=ap["polynomial_det"](ap["sylvester"](F,P))
@@ -243,7 +248,8 @@ def audit(u,linked_data,i_old,t_old=1):
                 ends=[(max(x.lo,y.lo),min(x.hi,y.hi))for x,y in zip(forward,reverse)]
                 assert all(l<=r for l,r in ends)
                 res=[Ball(l,r)for l,r in ends]
-    assert len(res)==(133-6*(i_old==2),111-2*(i_old==2),117)[t_old]
+    assert len(res)==1+5*fdeg+4*pdeg-sum((len(cut)-1)*n for cut,n in factors)
+    assert len(res)==(133-6*(i_old==2),111-2*(i_old==2),117+10*(i_old==1))[t_old]
     sep(res[-1])
     aa=cover(res,75 if t_old==1 else 90)
     if t_old==2:
@@ -262,7 +268,7 @@ def audit(u,linked_data,i_old,t_old=1):
         print("Coprime E_b remainder on all 3 roots; strict dyadic lower exponents",
               min(res_margins).bit_length()-Ball.bits-2, "and disjoint-box gap",gap.bit_length()-Ball.bits-2,flush=True)
     cc=[cover(g,95)for g,_ in c_factors]
-    new_role=(t_old,i_old) in ((0,2),(2,0))
+    new_role=(t_old,i_old) in ((0,2),(2,0),(2,1))
     if new_role:
         assert list(map(len,cc))==([5,3] if not t_old else [2,5])
         print("Old-parameter covers for terminal/third indices",t_old,i_old,":",len(aa), *map(len,cc),flush=True)
@@ -377,7 +383,7 @@ def audit(u,linked_data,i_old,t_old=1):
     if new_role:
         assert not bad and nums[0]==nums[1]+nums[2] and nums[2]==nums[3],(nums,graphs,special_y,bad)
         if t_old==2:
-            print("Affine sole mask T=b / third 1 / non-old penultimate:",len(aa),"+2+5 old boxes;",
+            print(f"Affine sole mask T=b / third {'a' if i_old==1 else '1'} / non-old penultimate:",len(aa),"+2+5 old boxes;",
                   nums[0],"y lifts;",nums[1],"polynomial cuts and",nums[3],"graph cuts.")
             print("Support and first-row graphs used:",graphs,"; first-clock boxes by C(1), C(a) fibres:",special_y)
         else:
@@ -410,7 +416,7 @@ def audit(u,linked_data,i_old,t_old=1):
 if __name__=="__main__":
     modes={(): ((0,1),), ("--third-b",): ((2,1),), ("--both",): ((0,1),(2,1)),
            ("--terminal-one-third-a",): ((1,0),), ("--terminal-one-third-b",): ((2,0),),
-           ("--terminal-b-third-one",): ((0,2),)}
+           ("--terminal-b-third-one",): ((0,2),), ("--terminal-b-third-a",): ((1,2),)}
     assert tuple(argv[1:]) in modes
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball

@@ -52,12 +52,14 @@ private theorem rowFlag_plateau_restrict_fiber
     (t : K) :
     let H := (LinearMap.mulLeft K y - t • LinearMap.id : G →ₗ[K] G).ker
     ((L ⊓ P).map T ⊔ Q).map ρ ≤ D.ker ∧
-      ((L ⊔ P).map ρ ⊓ H : Submodule K G) ≤ H.map D ⊓ D.ker := by
+      ((L ⊔ P).map ρ ⊓ H : Submodule K G) ≤
+      (H ⊓ (Q ⊔ L.map T).map ρ).map D ⊓ D.ker := by
   classical
   dsimp only
   let H := (LinearMap.mulLeft K y - t • LinearMap.id : G →ₗ[K] G).ker
   change ((L ⊓ P).map T ⊔ Q).map ρ ≤ D.ker ∧
-    ((L ⊔ P).map ρ ⊓ H : Submodule K G) ≤ H.map D ⊓ D.ker
+    ((L ⊔ P).map ρ ⊓ H : Submodule K G) ≤
+      (H ⊓ (Q ⊔ L.map T).map ρ).map D ⊓ D.ker
   let S := L ⊓ P
   let V := S.map T ⊔ Q
   let U := L ⊔ P
@@ -157,7 +159,7 @@ private theorem rowFlag_plateau_restrict_fiber
     funext j
     simp only [Pi.mul_apply,Pi.smul_apply,smul_eq_mul,mask]
     split_ifs with eq <;> simp [eq]
-  refine ⟨ρ (blockMask x t μ),maskH,?_⟩
+  refine ⟨ρ (blockMask x t μ),⟨maskH,⟨_,kept,rfl⟩⟩,?_⟩
   have killAway := zero _ (kills _ away)
   rw [map_sub,map_sub,sub_eq_zero] at killAway
   rw [←factor _ kept,←killAway]
@@ -197,12 +199,11 @@ private theorem clock_fiber_finrank {J : Type*} [Fintype J] (x : J → K) (t : K
   change finrank K H = _
   exact (LinearEquiv.ofBijective ρ ⟨inj,onto⟩).finrank_eq.trans (finrank_fintype_fun_eq_card _)
 
-/-- On a flat prefix interval a triangular primitive restricts
-canonically to its physical block. The transported earlier rows are
-killed by that block. In each clock fiber the new rows lie in both
-the kernel and the same-fiber image, so their rank is at most half
-the clock's physical multiplicity in the interval. -/
-theorem rowFlag_plateau_interval_fiber
+/-- The same-clock preimages on a flat interval can be taken in
+the restricted transported source (the earlier prefix plus the
+transport of the full covered graph). This scope is kept even when
+the primitive does not preserve the whole clock fiber. -/
+theorem rowFlag_plateau_interval_fiber_scoped
     (x : E) (T : E →ₗ[K] E) (M : Matrix (Fin n) (Fin n) K) (lo hi e : ℕ) (inside : lo ≤ hi)
     (lower : ∀ i j, i.val < j.val+e → M i j=0)
     (Y : Submodule K E)
@@ -219,7 +220,7 @@ theorem rowFlag_plateau_interval_fiber
     let L := rowPrefix K n (hi-e) ⊓ (rowPrefix K n hi).comap T
     let U := ((L ⊔ rowPrefix K n (lo-e)).map ρ ⊓ H : Submodule K (J → K))
     let V := ((L ⊓ rowPrefix K n (lo-e)).map T ⊔ rowPrefix K n lo).map ρ
-    V ≤ D.ker ∧ U ≤ H.map D ⊓ D.ker ∧
+    V ≤ D.ker ∧ U ≤ (H ⊓ (rowPrefix K n lo ⊔ L.map T).map ρ).map D ⊓ D.ker ∧
       2*finrank K U ≤ Fintype.card {j : J // y j=t} := by
   classical
   let J := {i : Fin n // lo ≤ i.val ∧ i.val < hi}
@@ -232,7 +233,7 @@ theorem rowFlag_plateau_interval_fiber
   let Q := rowPrefix K n lo
   let U := ((L ⊔ P).map ρ ⊓ H : Submodule K (J → K))
   let V := ((L ⊓ P).map T ⊔ Q).map ρ
-  change V ≤ D.ker ∧ U ≤ H.map D ⊓ D.ker ∧
+  change V ≤ D.ker ∧ U ≤ (H ⊓ (rowPrefix K n lo ⊔ L.map T).map ρ).map D ⊓ D.ker ∧
     2*finrank K U ≤ Fintype.card {j : J // y j=t}
   have stable (j : ℕ) (v : E) (hv : v ∈ rowPrefix K n j) : x*v ∈ rowPrefix K n j :=
     mem_rowPrefix.mpr fun i h => by rw [Pi.mul_apply,mem_rowPrefix.mp hv i h,mul_zero]
@@ -269,7 +270,7 @@ theorem rowFlag_plateau_interval_fiber
       (fun i => v i*M i j.val)
     rw [off,add_zero] at eq
     exact eq.symm
-  have geometry : V ≤ D.ker ∧ U ≤ H.map D ⊓ D.ker :=
+  have geometry : V ≤ D.ker ∧ U ≤ (H ⊓ (rowPrefix K n lo ⊔ L.map T).map ρ).map D ⊓ D.ker :=
     rowFlag_plateau_restrict_fiber x y T M.vecMulLinear D ρ P Q L Y
       (rowPrefix_mono (Nat.sub_le _ _)) (stable (lo-e)) (stable lo)
       (inf_le_inf (rowPrefix_mono (Nat.sub_le_sub_right inside e))
@@ -277,7 +278,36 @@ theorem rowFlag_plateau_interval_fiber
       (fun _ _ _ => rfl) t
   refine ⟨geometry.1,geometry.2,?_⟩
   have bound := two_finrank_le_of_kernel_and_fiber_image D U H inf_le_right
-    (geometry.2.trans inf_le_right) (geometry.2.trans inf_le_left)
+    (geometry.2.trans inf_le_right)
+    ((geometry.2.trans inf_le_left).trans (Submodule.map_mono inf_le_left))
   exact bound.trans_eq (clock_fiber_finrank y t)
+
+/-- On a flat prefix interval a triangular primitive restricts
+canonically to its physical block. The transported earlier rows are
+killed by that block. In each clock fiber the new rows lie in both
+the kernel and the same-fiber image, so their rank is at most half
+the clock's physical multiplicity in the interval. -/
+theorem rowFlag_plateau_interval_fiber
+    (x : E) (T : E →ₗ[K] E) (M : Matrix (Fin n) (Fin n) K) (lo hi e : ℕ) (inside : lo ≤ hi)
+    (lower : ∀ i j, i.val < j.val+e → M i j=0)
+    (Y : Submodule K E)
+    (flat : rowPrefix K n (hi-e) ⊓ (rowPrefix K n hi).comap T ≤
+      rowPrefix K n (lo-e) ⊓ (rowPrefix K n lo).comap T ⊔ Y)
+    (clock : ∀ v∈Y, T (x*v)=x*T v-v)
+    (recover : ∀ v∈Y, M.vecMulLinear (T v)=v)
+    (t : K) :
+    let J := {i : Fin n // lo ≤ i.val ∧ i.val < hi}
+    let ρ : E →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
+    let y : J → K := fun j => x j.val
+    let D := (M.submatrix (Subtype.val : J → Fin n) (Subtype.val : J → Fin n)).vecMulLinear
+    let H := (LinearMap.mulLeft K y-t • LinearMap.id : (J → K) →ₗ[K] (J → K)).ker
+    let L := rowPrefix K n (hi-e) ⊓ (rowPrefix K n hi).comap T
+    let U := ((L ⊔ rowPrefix K n (lo-e)).map ρ ⊓ H : Submodule K (J → K))
+    let V := ((L ⊓ rowPrefix K n (lo-e)).map T ⊔ rowPrefix K n lo).map ρ
+    V ≤ D.ker ∧ U ≤ H.map D ⊓ D.ker ∧
+      2*finrank K U ≤ Fintype.card {j : J // y j=t} := by
+  obtain ⟨zero, reach, size⟩ :=
+    rowFlag_plateau_interval_fiber_scoped x T M lo hi e inside lower Y flat clock recover t
+  exact ⟨zero, reach.trans (inf_le_inf_right _ (Submodule.map_mono inf_le_left)), size⟩
 
 end RKResearch.Certified.Graded.Chronological

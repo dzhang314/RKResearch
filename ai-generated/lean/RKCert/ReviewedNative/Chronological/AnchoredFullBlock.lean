@@ -2,6 +2,7 @@ module
 
 public import RKCert.ReviewedNative.Chronological.AnchoredDetection
 public import RKCert.ReviewedNative.Chronological.ClockPlateauFiber
+public import RKCert.ReviewedNative.Chronological.ScopedClockSaturation
 import RKCert.ReviewedNative.ClockBlockDetection
 import Mathlib.Tactic.ClearExcept
 import Lean.Elab.Tactic.Omega
@@ -23,41 +24,8 @@ variable {K : Type*} [Field K] {n g d : ℕ}
 
 local notation "E" => Fin n → K
 
-private theorem saturated_fibers {F : Type*} [AddCommGroup F] [Module K F] [FiniteDimensional K F]
-    (X D : F →ₗ[K] F) (U : Submodule K F) (half : 2*finrank K U = finrank K F)
-    (span : ∀ A : Submodule K F, (∀ t : K, U ⊓ (X - t • LinearMap.id).ker ≤ A) → U ≤ A)
-    (fiber : ∀ t : K, let H := (X - t • LinearMap.id).ker
-      U ⊓ H ≤ H.map D ⊓ D.ker) :
-    D.ker = U ∧ LinearMap.range D = U ∧ ∀ v, D (X v) = X (D v) := by
-  let A := (D.comp X - X.comp D).ker
-  have into : U ≤ A.map D ⊓ (A ⊓ D.ker) := by
-    apply span
-    intro t v hv
-    have vx : X v = t • v := sub_eq_zero.mp (LinearMap.mem_ker.mp hv.2)
-    obtain ⟨⟨w,hw,rfl⟩,kill⟩ := fiber t hv
-    have wx : X w = t • w := sub_eq_zero.mp (LinearMap.mem_ker.mp hw)
-    have eq : D (D w) = 0 := LinearMap.mem_ker.mp kill
-    refine ⟨⟨w,LinearMap.mem_ker.mpr ?_,rfl⟩,LinearMap.mem_ker.mpr ?_,kill⟩
-    · change D (X w) - X (D w) = 0
-      rw [wx,map_smul,vx,sub_self]
-    · change D (X (D w)) - X (D (D w)) = 0
-      rw [vx,map_smul,eq,smul_zero,map_zero,sub_self]
-  have cost := finrank_sup_map_add_inf_comap A (⊥ : Submodule K F) D
-  rw [sup_bot_eq,finrank_bot,add_zero] at cost
-  change finrank K (A.map D) + finrank K (A ⊓ D.ker : Submodule K F) = finrank K A at cost
-  have left := Submodule.finrank_mono (into.trans inf_le_left)
-  have right := Submodule.finrank_mono (into.trans inf_le_right)
-  have cap := Submodule.finrank_le A
-  have top : A = ⊤ := Submodule.eq_of_le_of_finrank_le le_top (by rw [finrank_top]; omega)
-  have img := Submodule.eq_of_le_of_finrank_le (into.trans inf_le_left) (by omega)
-  have ker := Submodule.eq_of_le_of_finrank_le (into.trans inf_le_right) (by omega)
-  rw [top,top_inf_eq] at ker
-  rw [top,Submodule.map_top] at img
-  refine ⟨ker.symm,img.symm,fun v => ?_⟩
-  have hv : v ∈ (D.comp X - X.comp D).ker := top.ge Submodule.mem_top
-  exact sub_eq_zero.mp (LinearMap.mem_ker.mp hv)
-
-private theorem interval_card {a c : ℕ} (ac : a ≤ c) (endCut : c ≤ n) :
+/-- The actual physical indices of an interval account for exactly its width. -/
+theorem physical_block_card {a c : ℕ} (ac : a ≤ c) (endCut : c ≤ n) :
     Fintype.card {i : Fin n // a ≤ i.val ∧ i.val < c} = c-a := by
   let e : {i : Fin n // a ≤ i.val ∧ i.val < c} ≃ Fin (c-a) :=
     { toFun := fun i => ⟨i.val.val-a, by have := i.property; omega⟩
@@ -96,27 +64,31 @@ private theorem interval_rank {a c : ℕ} (ac : a ≤ c) (L : Submodule K E)
   dsimp only [V,P] at count size
   omega
 
-/-- On a weak plateau whose full width is twice its ingress
-quota, the literal primitive has image equal to its kernel, of
-dimension equal to that quota, and commutes with the clock.
-The local quota need not equal the global error budget g. -/
-theorem AnchoredRows.full_block_of_quota (x : E) (T : E →ₗ[K] E) (M : Matrix (Fin n) (Fin n) K)
+/-- If a carrier of twice the local rank contains the new rows and
+the actual transported-source scope, the interval saturates that
+carrier. The carrier need not initially be known to be clock-stable
+or primitive-stable. -/
+theorem AnchoredRows.full_block_in_carrier (x : E) (T : E →ₗ[K] E) (M : Matrix (Fin n) (Fin n) K)
     {R C Y : Submodule K E} (h : AnchoredRows g 0 x T M.vecMulLinear R C Y)
     (lower : ∀ i j, i.val < j.val → M i j = 0)
     {a c k : ℕ} (start : 0 < a) (ac : a ≤ c) (endCut : c ≤ n)
     (flat : rowLevel T Y 0 a = rowLevel T Y 0 c)
-    (wide : c = a + 2*k) (dense : rowKappa T C 0 c = rowKappa T C 0 a + 2*k)
+    (dense : rowKappa T C 0 c = rowKappa T C 0 a + 2*k)
     (quota : rowIngress T 0 a c ≤ k) :
     let J := {i : Fin n // a ≤ i.val ∧ i.val < c}
     let y : J → K := fun j => x j.val
     let D := (M.submatrix (Subtype.val : J → Fin n) (Subtype.val : J → Fin n)).vecMulLinear
-    D.ker = LinearMap.range D ∧ finrank K D.ker = k ∧ ∀ v, D (y*v) = y*D v := by
-  intro J y D
-  let ρ : E →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
+    let ρ : E →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
+    let X := LinearMap.mulLeft K y
+    let U := (rowGraph T 0 c ⊔ rowPrefix K n a).map ρ
+    let S := (rowPrefix K n a ⊔ (rowGraph T 0 c).map T).map ρ
+    ∀ W : Submodule K (J → K), U ≤ W → S ≤ W → finrank K W = 2*k →
+      W ≤ W.comap X ∧ W.map D = U ∧ W ⊓ D.ker = U ∧
+      finrank K U = k ∧ W ≤ (D.comp X - X.comp D).ker := by
+  intro J y D ρ X U S W uW sW dimW
   let L := rowGraph T 0 c
   let P := rowPrefix K n a
   let V := L ⊔ P
-  let U := V.map ρ
   obtain ⟨inc,gain,split,_,_⟩ := h.plateau start ac endCut flat
   have size : finrank K U = k := by
     have rank : finrank K U = finrank K L - finrank K (L ⊓ P : Submodule K E) :=
@@ -141,13 +113,10 @@ theorem AnchoredRows.full_block_of_quota (x : E) (T : E →ₗ[K] E) (M : Matrix
     rw [mul_add,mul_add]
     exact V.add_mem (V.add_mem (Submodule.mem_sup_right (stable a _ hw.1))
       (Submodule.mem_sup_left step)) (Submodule.mem_sup_right (stable a _ hp))
-  have half : 2*finrank K U = finrank K (J → K) := by
-    have card : Fintype.card J = c-a := interval_card ac endCut
-    rw [size, finrank_fintype_fun_eq_card, card, wide, Nat.add_sub_cancel_left]
-  let X := LinearMap.mulLeft K y
-  have result : D.ker = U ∧ LinearMap.range D = U ∧ ∀ v, D (X v) = X (D v) := by
-    refine saturated_fibers X D U half ?_ ?_
-    · intro A covers
+  have half : 2*finrank K U = finrank K W := by rw [size,dimW]
+  obtain ⟨stableW,img,kernel,comm⟩ := scoped_clock_saturation X D U W uW half
+    (by
+      intro A covers
       rintro _ ⟨v,hv,rfl⟩
       have sum : assembleBlocks x (fun _ => v) = v := by ext i; simp
       rw [← sum,assembleBlocks,map_sum]
@@ -157,10 +126,39 @@ theorem AnchoredRows.full_block_of_quota (x : E) (T : E →ₗ[K] E) (M : Matrix
       funext j
       change x j.val * blockMask x t v j.val - t * blockMask x t v j.val = 0
       by_cases eq : x j.val = t <;> simp [blockMask,eq]
-    · intro t
-      exact (rowFlag_plateau_interval_fiber x T M a c 0 ac lower Y inc h.clock
+    )
+    (by
+      intro t
+      have fiber := (rowFlag_plateau_interval_fiber_scoped x T M a c 0 ac lower Y inc h.clock
         (fun v hv => h.recover v (h.yc hv)) t).2.1
-  exact ⟨result.1.trans result.2.1.symm, result.1 ▸ size, result.2.2⟩
+      exact fiber.trans (inf_le_inf_right _ (Submodule.map_mono (inf_le_inf_left _ sW))))
+  exact ⟨stableW,img,kernel,size,comm⟩
+
+/-- On a weak plateau whose full width is twice its ingress
+quota, the literal primitive has image equal to its kernel, of
+dimension equal to that quota, and commutes with the clock.
+The local quota need not equal the global error budget g. -/
+theorem AnchoredRows.full_block_of_quota (x : E) (T : E →ₗ[K] E) (M : Matrix (Fin n) (Fin n) K)
+    {R C Y : Submodule K E} (h : AnchoredRows g 0 x T M.vecMulLinear R C Y)
+    (lower : ∀ i j, i.val < j.val → M i j = 0)
+    {a c k : ℕ} (start : 0 < a) (ac : a ≤ c) (endCut : c ≤ n)
+    (flat : rowLevel T Y 0 a = rowLevel T Y 0 c)
+    (wide : c = a + 2*k) (dense : rowKappa T C 0 c = rowKappa T C 0 a + 2*k)
+    (quota : rowIngress T 0 a c ≤ k) :
+    let J := {i : Fin n // a ≤ i.val ∧ i.val < c}
+    let y : J → K := fun j => x j.val
+    let D := (M.submatrix (Subtype.val : J → Fin n) (Subtype.val : J → Fin n)).vecMulLinear
+    D.ker = LinearMap.range D ∧ finrank K D.ker = k ∧ ∀ v, D (y*v) = y*D v := by
+  intro J y D
+  have half : finrank K (⊤ : Submodule K (J → K)) = 2*k := by
+    have card : Fintype.card J = c-a := physical_block_card ac endCut
+    rw [finrank_top,finrank_fintype_fun_eq_card,card,wide,Nat.add_sub_cancel_left]
+  obtain ⟨_,img,kernel,size,comm⟩ :=
+    AnchoredRows.full_block_in_carrier x T M h lower start ac endCut flat dense quota ⊤ le_top le_top half
+  rw [Submodule.map_top] at img
+  rw [top_inf_eq] at kernel
+  refine ⟨kernel.trans img.symm,kernel ▸ size,fun v => ?_⟩
+  exact sub_eq_zero.mp (LinearMap.mem_ker.mp (comm (show v∈(⊤ : Submodule K (J → K)) from Submodule.mem_top)))
 
 /-- On a weak plateau whose growth fills all 2g positions, the literal
 primitive block has kernel equal to its image, of dimension g, and

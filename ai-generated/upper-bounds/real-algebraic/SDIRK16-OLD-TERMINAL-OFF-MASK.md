@@ -261,3 +261,209 @@ affine family the ordinary nonzero-scale terminal mask
 and zero-mask cases remain outside this proof.
 No Lean certificate or global stage-bound improvement
 is asserted.
+
+## Complementary SDIRK10: no masks, terminal 1, and zero second strict coefficient
+
+**Result.** Keep the real ordinary order-ten fixed-head causal physical
+six-site chart, a nonzero grouped mean \(M\mathbf g\), no pure mean-kernel
+generator through length three, and the feed, isolation, protected
+adjoint and nondegeneracy hypotheses of the complementary old-terminal
+companions. In the complementary family \(b=4-a,\ t=0\), there is
+no zero-mask tableau with terminal live clock \(1\), two initial
+non-old live labels \(y,z\), and zero strict coefficient from \(y\)
+to \(z\). The result allows either type of penultimate label. It does
+not address the linked nonzero second coefficient or any unrestricted
+stage-count bound.
+
+The proof first derives the same two-clock conditions and paid third-row
+condition for either penultimate label. We then use whichever condition
+is stronger in each chronology to recover the product \(yz\).
+
+### Shared endpoint and scalar conditions
+
+Use \(Q=(X-1)(X-a)(X-b)\), \(s=(ab-2)/2\ne0\),
+\(K=-X^2/2+2X-1\), \(H_C=3sC=(5-X)s-2(X-1)\), and
+\(\mu=J-I\), where \(J\) integrates from zero. The old defect
+values are \(K(1)=1/2\), \(K(a)=K(b)=s\). For a quartic model
+\(R\), the old interpolation \(F_R\) has values \(R(i)/K(i)\).
+Set \(U_R=(KF_R-R)/Q\). The shared corrected mean of an input
+with model \(R\) and grouped mean \(\mathbf v\) is
+\[
+ \mathbf W_R=\mathbf v-E R+\mathbf u\,E F_R,\qquad
+ B_R=H_C U_R-F_R .
+ \tag{1}
+\]
+Here \(E\) evaluates on the six live clocks and \(\mathbf u=M\mathbf g\).
+The corrected mean lies on the one-dimensional old-null pure-mean line.
+Since the second strict coefficient is zero, the first two coordinates
+of the common commutator are \(-V_y,-V_z\), where
+\(H_C(x)V_x=Q(x)\ne0\) at \(x=y,z\). If \(\mathbf v\) vanishes
+at these rows, its corrected entry there is \(V_x B_R(x)\).
+Thus \(B_R(y)=B_R(z)\) for any input supported after them.
+
+In the complementary family \(B_R\) is quadratic, and its coefficients
+are independent of \(a\) for a fixed \(R\). Specifically, for
+\(r_j=[X^j]R\), \(r_\Sigma=R(1)\), put
+\(u_0=-(r_1+r_2-r_3-9r_4-3r_\Sigma)/2\) and
+\(u_1=-(r_2+5r_3+19r_4+r_\Sigma)/2\).
+Expanding \(sF_R=\operatorname{rem}_Q R+R(1)(X-a)(X-b)\)
+gives \(sU_R=u_0+u_1X\) and the three coefficients of \(B_R\):
+\[
+ 5u_0-2(r_3+5r_4+r_\Sigma),\quad
+ 5u_1-u_0+2r_3+8r_4,\quad -u_1+2r_4 .
+\]
+For the terminal model \(R_1\), write these coefficients
+\(B_0,B_1,B_2\). The replay separates \(B_2\), so
+\[
+ S\coloneqq y+z=-B_1/B_2,\qquad
+ P\coloneqq yz,\qquad
+ \mathcal L(R)\coloneqq [X]B_R+S[X^2]B_R .
+ \tag{2}
+\]
+At the penultimate label \(\tau\), the five paid moment rows give
+the model \(R_\tau+\eta V_1\) of the normalized mean
+\(\mathbf e_\tau/q_\tau\). The same row equality gives
+\(\mathcal L(R_\tau+\eta V_1)=0\); the replay separates
+\(\omega=\mathcal L(V_1)\). Thus \(\bar R_\tau
+=\omega R_\tau-\mathcal L(R_\tau)V_1\) has mean
+\(\omega\mathbf e_\tau/q_\tau\). In particular, for
+\[
+ G_\tau\coloneqq B_{R_1}(y)\bar R_\tau-B_{\bar R_\tau}(y)R_1 ,
+ \tag{3}
+\]
+the corrected mean vanishes at \(y\), hence everywhere by (1)
+and \(V_y\ne0\). Its actual grouped mean equals
+\(EG_\tau-\mathbf u\,EF_{G_\tau}\). At any old clock other
+than \(1,\tau\) that mean is zero. Since the clock is unmasked,
+\(G_\tau\) vanishes there. On either of the first two clocks,
+\(B_R(x)=[X^0]B_R-P[X^2]B_R\) when \(\mathcal L(R)=0\).
+Consequently the model in (3) is affine in \(P\).
+
+Let \(\mathcal M\) be the sealed scalar moment functional,
+and \(D_x=\mathcal M(B_6/(X-x))\) the cardinal numerator
+of live clock \(x\) for the full six-clock hull \(B_6\).
+The third non-old clock \(w\) is fixed by scalar precision:
+\[
+ U\coloneqq D_w=\mathcal M(Q(X-y)(X-z))\ne0,\qquad
+ Uw=\mathcal M(XQ(X-y)(X-z)).
+\]
+With
+\[
+ \Omega(x)\coloneqq
+ \mathcal M(XQ(X-x))^2-
+ \mathcal M(Q(X-x))\mathcal M(X^2Q(X-x)),
+ \tag{4}
+\]
+one has \(UD_y=\Omega(z)\) and \(UD_z=\Omega(y)\).
+The replay checks the ascending coefficients of (4) symbolically
+against the direct expression. For \(m_j=\mathcal M(X^jQ)\) they are
+\(m_2^2-m_1m_3,\ m_0m_3-m_1m_2,\ m_1^2-m_0m_2\).
+
+The weighted mean identities give \(u_x=\lambda/D_x\).
+The zero strict coefficient gives
+\(u_x=-3s\,\mu K(x)/H_C(x)\) at \(x=y,z\).
+Eliminating \(\lambda\) yields
+\(f(y)g(z)-f(z)g(y)=0\), where \(f=\mu K\) and \(g=H_C\Omega\).
+After division by \(y-z\ne0\) this is \(E_0+P E_1+P^2 E_2=0\), with
+\[
+ \begin{aligned}
+ E_0&=[1,0]+S[2,0]+S^2[3,0],\\
+ E_1&=-[3,0]+[2,1]+S[3,1],\\
+ E_2&=[3,2],\qquad [i,j]=[X^i]f[X^j]g-[X^j]f[X^i]g .
+ \end{aligned}
+ \tag{5}
+\]
+Each coefficient has degree at most six in \(a\).
+
+### The shared paid third-row condition
+
+Let \(S_{\rm live}\) denote the normalized causal grouped operator
+with diagonal one. The input \((S_{\rm live}-I)^2\mathbf V\) has
+length at most four, starting from \(\mathbf V\) of length at most
+two. Both primitives are paid. Its mean vanishes in the first
+three live rows: the first two entries of
+\((S_{\rm live}-I)\mathbf V\) are zero by the zero second
+strict coefficient, and \(S_{\rm live}-I\) is strictly lower triangular.
+
+This input has model \(R_*=\mu^2K=-X^4/24+2X^3/3-3X^2+4X-1\).
+The replay checks \(sU_{R_*}=(7-X)/12\) and \(B_{R_*}=3/4\)
+from the common old interpolation. Its corrected mean and the
+terminal corrected mean have corresponding first entries
+\(V_y (3/4)\) and \(V_y B_{R_1}(y)\).
+At the third clock \(x\), both actual input means are zero.
+Put \(B_T=B_0-PB_2\) and
+\[
+ L(x)\coloneqq B_T R_*(x)-\tfrac34 R_1(x),\qquad
+ F_*(x)\coloneqq B_T\,sF_{R_*}(x)-\tfrac34 sF_{R_1}(x).
+\]
+Comparing corrected means gives \(L(x)-(u_x/s)F_*(x)=0\).
+If \(x\) is old, the nonmask condition and old interpolation reduce
+this to \(L(x)=0\). If \(x=w\), use \(D_w=U\) and
+\(\lambda=-3s\,\mu K(y)D_y/H_C(y)\) to obtain
+\[
+ H_C(y)U^2 L(w)+3\,\mu K(y)\Omega(z)F_*(w)=0 .
+ \tag{6}
+\]
+
+### Old penultimate label
+
+By symmetry of the complementary formulas in \(a,b\), take
+\(\tau=a\), so the middle two live clocks are \(b,w\) in some
+order. By (3), \(G_a(b)=0\). Write \(G_a=G_0+P G_1\).
+The polynomials \(G_0(b),G_1(b)\) have degree at most six in \(a\)
+and both vanish at \(a=1\): there \(\bar R_a=\omega R_1\) and
+both coefficients of (3) vanish. Let \(g_0,g_1\) be their exact
+quotients by \(a-1\). Then \(g_0+P g_1=0\). The five real
+cover boxes of \(g_1\) all separate \(g_0\). Otherwise substitute
+\(P=-g_0/g_1\) into (5); the degree-sixteen polynomial is
+\(E_0g_1^2-E_1g_0g_1+E_2g_0^2\).
+
+The factor \(H_C(b)=-a^3/2+3a^2/2+3a-7\) has three distinct
+real roots by sign changes on \((-3,-2),(1,2),(3,4)\).
+At any of these roots put \(P_b=b(S-b)\).
+One has \(f(b)=-H_C(b)/3=0\) and \(g(b)=0\), so \(P_b\)
+satisfies (5) by using the two clocks \(b,S-b\); the replay
+separates \(2b-S\). Moreover, at this product (3) evaluated at
+\(b\) is
+\(H_C(b)(U_{R_1}(b)\bar R_a(b)-U_{\bar R_a}(b)R_1(b))=0\),
+because \(F_R(b)=R(b)/s\) and those terms cancel.
+The replay separates \(a-1\) and \(g_1\) at all three roots,
+so \(P=P_b\) is the only product there; one initial label
+would be old. This proves exact divisibility of the projection
+by \(H_C(b)\), and forbids the full three fibres.
+
+The degree-thirteen quotient has eleven cover boxes.
+Two give negative discriminant \(S^2-4P\). In each of the
+other nine, the candidate \(b\) as third clock fails \(L(b)=0\),
+and the candidate \(w\) fails (6) for both orders of \(y,z\).
+All 27 cuts separate by more than \(2^{-4}\) in these normalizations.
+
+### Non-old penultimate label
+
+Now \(\tau=w\), and the middle two live clocks are \(a,b\).
+By the same symmetry, let \(a\) be third. The shared condition
+\(L(a)=0\) gives \(P=g_0/g_1\), where
+\(g_0=B_0R_*-\tfrac34 R_1\) and \(g_1=B_2R_*\), evaluated at \(a\).
+The four real cover boxes of \(g_1\) are inconsistent by
+\(g_0\ne0\). Substituting into (5) gives degree at most
+\(6+2\cdot4=14\). The replay separates its leading coefficient
+and covers fourteen real boxes.
+
+Two boxes give negative discriminant. In the other twelve,
+recover the unordered pair \(y,z\) and the scalar penultimate
+clock \(w\), then use (3). Both \(G_w(a)\) and \(G_w(b)\)
+would have to vanish; one separates by more than \(2^8\) on
+every box. This final test is symmetric in the early pair, so
+checks both orders at once. It does not divide by any difference
+between an early and an old clock. No near-collision interval
+is discarded.
+
+### Replay
+
+Run `sdirk16-nonsparse-zero-mask-one-zero-tap.py` beside
+`sdirk16-nonsparse-masked-one-two-fresh.py`. The combined
+source loads the sealed head once and uses the same scalar
+and cubic-defect calibration in the two branches. These
+are exact directed enclosures and a written chart exclusion,
+not a Lean certificate. This combined version replaces the
+earlier independently scoped zero-tap notes for integration.

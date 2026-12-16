@@ -28,6 +28,37 @@ private theorem isCoprime_eval_other_ne_zero
 
 set_option maxHeartbeats 2500000
 
+omit [Fintype κ] in
+/-- Clear a scalar translated transfer in polynomial coordinates,
+without evaluating its rational multiplier at a pole. -/
+theorem rational_scalar_transfer_polynomial_clear
+    (Q T : Matrix κ I K) (r : I → K[X]) (m : RatFunc K) :
+    let τ := algebraMap K[X] (RatFunc K)
+    let u := τ ∘ r
+    let rp (i : I) := (r i).comp (X+1)
+    m • rationalRead Q (parameterShiftVec I (1:K) u)=rationalRead T u →
+    m.denom • (T.map C *ᵥ r)=m.num • (Q.map C *ᵥ rp) := by
+  intro τ u rp transfer
+  let a := m.denom
+  let b := m.num
+  let w := parameterShiftVec I (1:K) u
+  have aNZ : τ a≠0 := RatFunc.algebraMap_ne_zero m.denom_ne_zero
+  have translate : w=τ ∘ rp := by
+    funext j
+    rw [show w j=parameterShift (1:K) (u j) from parameterShiftVec_apply _ _ _]
+    change parameterShift (1:K) (algebraMap K[X] (RatFunc K) (r j))=
+      algebraMap K[X] (RatFunc K) ((r j).comp (X+1))
+    rw [parameterShift_polynomial,map_one]
+  funext j
+  apply (FaithfulSMul.algebraMap_injective K[X] (RatFunc K))
+  change τ (a*(T.map C *ᵥ r) j)=τ (b*(Q.map C *ᵥ rp) j)
+  rw [map_mul,map_mul,← polynomial_read_to_rational,← polynomial_read_to_rational,← translate]
+  have e := congrFun transfer j
+  change m*rationalRead Q w j=rationalRead T u j at e
+  rw [← RatFunc.num_div_denom m] at e
+  change τ b/τ a*rationalRead Q w j=rationalRead T u j at e
+  rw [← e,← mul_assoc,← mul_div_assoc,mul_comm (τ a) (τ b),mul_div_cancel_right₀ _ aNZ]
+
 /-- The physical zero-target predecessor and exact zero-image
 conditions force a scalar numerator dividing X. The degree of the
 numerator is paid by the actual primitive polynomial profile, so a
@@ -83,12 +114,6 @@ theorem rational_scalar_numerator_dvd_X_of_zero_image [IsAlgClosed K]
     have q0 : rationalRead Q w=0 := (smul_eq_zero_iff_right mNZ).mp (transfer.trans zero)
     exact wlive (Submodule.disjoint_def.mp (rationalPencil_disjoint_read Q T D 1 visible)
       w wPen (LinearMap.mem_ker.mpr q0))
-  have translate : w=τ ∘ rp := by
-    funext j
-    rw [show w j=parameterShift (1:K) (u j) from parameterShiftVec_apply _ _ _]
-    change parameterShift (1:K) (algebraMap K[X] (RatFunc K) (r j))=
-      algebraMap K[X] (RatFunc K) ((r j).comp (X+1))
-    rw [parameterShift_polynomial,map_one]
   have primitivePoly : (T.map C *ᵥ r)=(X : K[X]) • (D.map C *ᵥ r) := by
     funext j
     have e := congrFun ((mem_rationalPencilKernel T D 0 u).mp pencil) j
@@ -96,16 +121,8 @@ theorem rational_scalar_numerator_dvd_X_of_zero_image [IsAlgClosed K]
     change rationalRead T (τ ∘ r) j=RatFunc.X*rationalRead D (τ ∘ r) j at e
     rw [polynomial_read_to_rational,polynomial_read_to_rational,← RatFunc.algebraMap_X,← map_mul] at e
     exact (FaithfulSMul.algebraMap_injective K[X] (RatFunc K)) e
-  have transferPoly : a • (T.map C *ᵥ r)=b • (Q.map C *ᵥ rp) := by
-    funext j
-    apply (FaithfulSMul.algebraMap_injective K[X] (RatFunc K))
-    change τ (a*(T.map C *ᵥ r) j)=τ (b*(Q.map C *ᵥ rp) j)
-    rw [map_mul,map_mul,← polynomial_read_to_rational,← polynomial_read_to_rational,← translate]
-    have e := congrFun transfer j
-    change m*rationalRead Q w j=rationalRead T u j at e
-    rw [← RatFunc.num_div_denom m] at e
-    change τ b/τ a*rationalRead Q w j=rationalRead T u j at e
-    rw [← e,← mul_assoc,← mul_div_assoc,mul_comm (τ a) (τ b),mul_div_cancel_right₀ _ aNZ]
+  have transferPoly : a • (T.map C *ᵥ r)=b • (Q.map C *ᵥ rp) :=
+    rational_scalar_transfer_polynomial_clear Q T r m transfer
   have degB : b.natDegree≤q := by
     have existsLive : ∃ i, (T.map C *ᵥ r) i≠0 := by
       by_contra! no

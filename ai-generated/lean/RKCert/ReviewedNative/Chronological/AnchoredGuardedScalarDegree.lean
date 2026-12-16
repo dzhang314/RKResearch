@@ -4,6 +4,7 @@ public import RKCert.ReviewedNative.Chronological.AnchoredGuardedPolynomialProfi
 public import RKCert.ReviewedNative.Chronological.PolynomialClockParameter
 import RKCert.ReviewedNative.Chronological.RationalTransferReflection
 import RKCert.ReviewedNative.Chronological.RationalPrimitiveColumnProfile
+import RKCert.ReviewedNative.Chronological.ScalarPencilProfileSample
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega
 
@@ -77,7 +78,6 @@ theorem ResidualBand.first_deficient_guarded_scalar_degree
     P.first_deficient_guarded_polynomial_profile anchor origin units endUnit top tri large near
       G ontoG L short split
   let u := ρ ∘ r
-  have intDeg (p : K[X]) : (ρ p).intDegree=(p.natDegree:ℤ) := RatFunc.intDegree_polynomial
   obtain ⟨b,bezout⟩ := polynomial_profile_bezout_of_affine_pair r p i a₀ a₁ b₀ b₁ rp ri independent
   obtain ⟨n,U,M,rows,pos,_,_,_,pivot,regU,regM,pen,tr,⟨basis,rng,proj⟩,_⟩ :=
     P.first_deficient_regular_transfer_with_terminal_degree_and_final_basis anchor origin units top
@@ -182,21 +182,23 @@ theorem ResidualBand.first_deficient_guarded_scalar_degree
       · exact (natDegree_C_mul_le _ _).trans (Nat.le_succ _)
     · refine (natDegree_C_mul_le _ _).trans ((natDegree_mul_le (p := X) (q := taylor 1 (r k))).trans ?_)
       rw [natDegree_X,natDegree_taylor,Nat.add_comm]
-  obtain ⟨Lift,_,exactOn,_⟩ := exists_physicalPrefix_error_lift P.W hc detect
-  have rebuilt := physicalPrefix_rational_error_reconstruct P.W hc L Lift exactOn err eqErr
-  change rationalRead Lift.toMatrix' (rationalRead (physicalPrefixRestriction hc).toMatrix' err)=err at rebuilt
-  rw [physicalPrefixRestriction_rationalRead hc] at rebuilt
-  have charge (k : J) : ((err ∘ jH) k).intDegree≤((q-1:ℕ):ℤ) := by
-    change (ρ (error (jH k))).intDegree≤_
-    rw [intDeg]
+  have qRead : Q.mulVecLin=Q' := LinearMap.ext fun v => LinearMap.toMatrix'_mulVec _ v
+  have qKer : Q.mulVecLin.ker=W := by
+    rw [qRead,show Q'=L.toLinearMap.comp W.mkQ from rfl,
+      LinearMap.ker_comp_of_ker_eq_bot _ (LinearMap.ker_eq_bot.mpr L.injective),Submodule.ker_mkQ]
+  have sees (v : I → K) (hv : v∈Q.mulVecLin.ker) (z : ∀ k, v (jH k)=0) : v=0 := by
+    have vw : v∈W := qKer ▸ hv
+    exact Submodule.disjoint_def.mp detect _ vw (LinearMap.mem_ker.mpr (funext z))
+  have polyNull : (Q.map C).mulVecLin error=0 := by
+    funext j
+    apply FaithfulSMul.algebraMap_injective K[X] (RatFunc K)
+    change ρ ((Q.map C *ᵥ error) j)=ρ 0
+    rw [← polynomial_read_to_rational,show ρ ∘ error=err from rfl,eqErr,map_zero,Pi.zero_apply]
+  have capCharge (k : J) : (error (jH k)).natDegree≤q-1 := by
     have e := errDeg (jH k)
     have b := head (jH k) k.property.2
     omega
-  have allCharge := rationalRead_intDegree_le Lift.toMatrix' (err ∘ jH) (by omega : 0≤((q-1:ℕ):ℤ)) charge
-  rw [rebuilt] at allCharge
-  have atM := allCharge m
-  change (ρ (error m)).intDegree≤_ at atM
-  rw [intDeg] at atM
+  have atM := polynomial_read_kernel_degree_cap Q jH sees error polyNull (q-1) capCharge m
   have below : (error m).natDegree<q := by omega
   obtain ⟨clk,εeq⟩ := polynomial_clock_shift_of_two_lost_coeffs (r m) (by omega : 0<q) (x m) μ ε μ₀ below
   refine ⟨r,m,μ,μ₀,clk,mh,q2,every,head,⟨b,bezout⟩,penr,?_,final,rank,?_⟩

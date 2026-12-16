@@ -1,6 +1,10 @@
 module
 
 public import Mathlib.Algebra.Polynomial.Taylor
+public import Mathlib.LinearAlgebra.Matrix.ToLin
+import Mathlib.Algebra.Polynomial.Degree.SmallDegree
+import Mathlib.Algebra.Polynomial.BigOperators
+import Mathlib.Algebra.Polynomial.Div
 import Mathlib.Algebra.Polynomial.EraseLead
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega
@@ -79,5 +83,124 @@ theorem polynomial_clock_shift_of_two_lost_coeffs
           μ*(p.coeff (n-1)+(n:K)*p.leadingCoeff) := by ring
       _ = 0 := second
   exact ⟨same,sub_eq_zero.mp ((mul_eq_zero.mp e0).resolve_right (mul_ne_zero μ₀ lc))⟩
+
+/-- A polynomial error in a constant kernel cannot have a
+coefficient hidden from its detecting physical head. This bounds
+the entire polynomial error without a rational-lift calculation. -/
+theorem polynomial_read_kernel_degree_cap
+    {I J κ : Type*} [Fintype I] (Q : Matrix κ I K) (head : J → I)
+    (visible : ∀ v∈Q.mulVecLin.ker, (∀ i, v (head i)=0) → v=0)
+    (p : I → K[X]) (zero : (Q.map C).mulVecLin p=0) (m : ℕ)
+    (cap : ∀ i, (p (head i)).natDegree≤m) :
+    ∀ j, (p j).natDegree≤m := by
+  classical
+  intro j
+  apply natDegree_le_iff_coeff_eq_zero.mpr
+  intro n hn
+  let v := fun i => (p i).coeff n
+  have ker : v∈Q.mulVecLin.ker := by
+    apply LinearMap.mem_ker.mpr
+    funext k
+    have e := congrArg (fun y : κ → K[X] => (y k).coeff n) zero
+    change (∑ i, C (Q k i)*p i).coeff n=0 at e
+    change (∑ i, Q k i*(p i).coeff n)=0
+    simpa only [finsetSum_coeff,coeff_C_mul] using e
+  exact congrFun (visible v ker (fun i => coeff_eq_zero_of_natDegree_lt ((cap i).trans_lt hn))) j
+
+/-- A cleared clock relation whose nonzero numerator divides X and
+whose denominator is monic has the exact scalar parameter forced by
+an attained positive proper degree. A constant numerator is
+excluded by the two lost coefficients and the paid degree cast. -/
+theorem polynomial_clock_parameter_of_numerator_dvd_X
+    (p a b : K[X]) (y : K) (proper : y≠0)
+    (aMonic : a.Monic) (bNZ : b≠0) (divides : b∣(X : K[X]))
+    (large : 2≤p.natDegree) (degreeNZ : (p.natDegree:K)≠0) :
+    let e := a*C y*p-b*taylor 1 p
+    e.natDegree+2≤max a.natDegree b.natDegree+p.natDegree →
+    a=X+C (p.natDegree:K) ∧ b=C y*X := by
+  intro e cap
+  let n := p.natDegree
+  have aNZ : a≠0 := aMonic.ne_zero
+  have pNZ : p≠0 := by intro z; rw [z,natDegree_zero] at large; omega
+  have tNZ : taylor 1 p≠0 := by
+    intro zero
+    have d := natDegree_taylor p (1:K)
+    rw [zero,natDegree_zero] at d
+    omega
+  have leftDegree : (a*C y*p).natDegree=a.natDegree+n := by
+    rw [natDegree_mul (mul_ne_zero aNZ (C_ne_zero.mpr proper)) pNZ,
+      natDegree_mul aNZ (C_ne_zero.mpr proper),natDegree_C,add_zero]
+  have rightDegree : (b*taylor 1 p).natDegree=b.natDegree+n := by
+    rw [natDegree_mul bNZ tNZ,natDegree_taylor]
+  have equal : a.natDegree=b.natDegree := by
+    by_contra neq
+    rcases lt_or_gt_of_ne neq with lt|gt
+    · have dist : (a*C y*p).natDegree < (b*taylor 1 p).natDegree := by
+        rw [leftDegree,rightDegree]
+        exact Nat.add_lt_add_right lt n
+      have eDeg : e.natDegree=b.natDegree+n :=
+        (natDegree_sub_eq_right_of_natDegree_lt dist).trans rightDegree
+      rw [eDeg,max_eq_right lt.le] at cap
+      omega
+    · have dist : (b*taylor 1 p).natDegree < (a*C y*p).natDegree := by
+        rw [leftDegree,rightDegree]
+        exact Nat.add_lt_add_right gt n
+      have eDeg : e.natDegree=a.natDegree+n :=
+        (natDegree_sub_eq_left_of_natDegree_lt dist).trans leftDegree
+      rw [eDeg,max_eq_left gt.le] at cap
+      omega
+  have bSmall : b.natDegree≤1 := (natDegree_le_of_dvd divides X_ne_zero).trans_eq natDegree_X
+  have bOne : b.natDegree=1 := by
+    by_contra notOne
+    have bZero : b.natDegree=0 := by omega
+    have aZero : a.natDegree=0 := equal.trans bZero
+    have aOne : a=1 := (aMonic.natDegree_eq_zero).mp aZero
+    let μ := b.coeff 0
+    have bConst : b=C μ := eq_C_of_natDegree_eq_zero bZero
+    have muNZ : μ≠0 := fun zero => bNZ (bConst.trans (by rw [zero,map_zero]))
+    have eSmall : e.natDegree+2≤n := by rw [aZero,bZero,max_self,zero_add] at cap; exact cap
+    have exactError : C y*(X*p)+C (y*(0:K))*p-C μ*(X*taylor 1 p)=X*e := by
+      simp only [e,aOne,bConst,one_mul,mul_zero,map_zero,zero_mul,add_zero]
+      ring
+    have less : (C y*(X*p)+C (y*(0:K))*p-C μ*(X*taylor 1 p)).natDegree<n := by
+      rw [exactError]
+      have eq := natDegree_mul_le (p := (X : K[X])) (q := e)
+      rw [natDegree_X] at eq
+      omega
+    exact degreeNZ ((polynomial_clock_shift_of_two_lost_coeffs p (by omega : 0<n) y μ 0 muNZ less).2.symm)
+  have aOne : a.natDegree=1 := equal.trans bOne
+  let ε := a.coeff 0
+  let μ := b.coeff 1
+  have aForm : a=X+C ε := aMonic.eq_X_add_C aOne
+  have μNZ : μ≠0 := by
+    change b.coeff 1≠0
+    rw [← bOne,coeff_natDegree]
+    exact leadingCoeff_ne_zero.mpr bNZ
+  obtain ⟨w,hw⟩ := divides
+  have wNZ : w≠0 := by
+    intro z
+    rw [z,mul_zero] at hw
+    exact X_ne_zero hw
+  have wDeg : w.natDegree=0 := by
+    have h := natDegree_mul bNZ wNZ
+    rw [← hw,natDegree_X,bOne] at h
+    omega
+  have wForm : w=C (w.coeff 0) := eq_C_of_natDegree_eq_zero wDeg
+  have wConst : w.coeff 0≠0 := fun zero => wNZ (wForm.trans (by rw [zero,map_zero]))
+  have bConst : b.coeff 0=0 := by
+    have v := congrArg (fun p : K[X] => p.eval 0) hw
+    rw [eval_X,eval_mul,wForm,eval_C] at v
+    rw [coeff_zero_eq_eval_zero]
+    exact (mul_eq_zero.mp v.symm).resolve_right wConst
+  have bForm : b=C μ*X := by simpa only [bConst,map_zero,add_zero] using eq_X_add_C_of_natDegree_le_one bSmall
+  have exactError : C y*(X*p)+C (y*ε)*p-C μ*(X*taylor 1 p)=e := by
+    simp only [e,aForm,bForm,map_mul]
+    ring
+  have less : (C y*(X*p)+C (y*ε)*p-C μ*(X*taylor 1 p)).natDegree<n := by
+    rw [exactError]
+    rw [aOne,bOne,max_self] at cap
+    omega
+  obtain ⟨hy,he⟩ := polynomial_clock_shift_of_two_lost_coeffs p (by omega : 0<n) y μ ε μNZ less
+  exact ⟨aForm.trans (by rw [he]),bForm.trans (by rw [hy])⟩
 
 end RKResearch.Certified.Graded.Chronological

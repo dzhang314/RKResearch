@@ -1,9 +1,142 @@
 #!/usr/bin/env python3
-"""Side old terminals in the complementary true-zero-mask, zero-tap chart."""
+"""Complementary zero second tap with a side old or a non-old terminal."""
 from pathlib import Path
 from runpy import run_path
 
+from sys import argv
+
 assert __debug__
+
+def fresh_terminal_symbolics():
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    A,r,*rs=ring("r,r0,r1,r2,r3,r4",QQ);P,X=ring("X",A.to_domain());G=P.ground_new
+    s=r/2-1;K=-X*X/2+2*X-1;Qt=X*X-4*X+G(r);Q=(X-1)*Qt
+    C=G(5*s+2)-G(s+2)*X
+    R=sum(G(v)*X**i for i,v in enumerate(rs))
+    def B(R):
+        f=(R*(1+Qt)).rem(Q)
+        return C*(K*f-G(s)*R).exquo(Q)-f
+    n=-4*rs[0]-QQ(7,2)*rs[1]-6*rs[2]-15*rs[3]-48*rs[4]
+    d=rs[0]/2+rs[1]/2+rs[2]+3*rs[3]+12*rs[4]
+    assert B(R)[1,]==s*n and B(R)[2,]==s*d
+    assert 4*(B(-X**4/8+2*X**3/3-X*X/2)+G(s)*X)==G(s)
+    # At tau=1 the endpoint's r=2 shape lies in the cubic's exact kernel.
+    P,X,b,c,l=ring("X,b,c,l",QQ)
+    A=b*X-c;B=b+l*X
+    assert l*X*A-b*(X*B-A)+c*B==0
+    # At a side tau, factor its K(tau) and lower the old cap before sampling.
+    P,X,Y,a=ring("X,Y,a",QQ);d=4-a;s=a*d/2-1
+    K=lambda x:-x*x/2+2*x-1
+    Kd=(4-Y-a)/2;Qt=(Y-1)*(Y-d);Cn=2*(1-Y)+s*(5-Y)
+    assert Cn*Kd-Qt==s*(5-Y)*Kd
+    assert K(a)+Kd*(X-a)==K(Y)+(X-Y)*Kd
+
+
+def fresh_terminal_zero_tap():
+    from math import isqrt
+    fresh_terminal_symbolics()
+    frame=run_path(str(Path(__file__).resolve().parent/
+                       "sdirk16-affine-linked-terminal-one-old-a-exclusion.py"))
+    u,_,Ball,pr=frame["setup"](2048)
+    one,zero,peval,sep,margin,add,mul,sub,scale,M,mu,quo,cover,tighten=(
+        u[k]for k in ("one","zero","peval","sep","margin","add","mul","sub",
+                      "scale","M","mu","quo","cover","tighten"))
+    K=[-one,2*one,-one/2]
+    RR=[u[k]for k in ("R0","R1","R2")]
+    B1=[sum(c*v for c,v in zip((-4*one,-7*one/2,-6*one,-15*one,-48*one),r))for r in RR]
+    B2=[sum(c*v for c,v in zip((one/2,one/2,one,3*one,12*one),r))for r in RR]
+    def Delta(P):
+        f=mu(P);return [M([zero]+f),-M(f)]
+    def dt(Q,v):
+        return add(Delta(mul(Q,v[0])),[zero]+Delta(mul(Q,v[1])))
+    def roots(P,bits):
+        sep(P[-1])
+        return [tighten(P,a)or a for a in cover(P,bits)]
+    def sq(x):
+        assert x.lo>0
+        return Ball(isqrt(x.lo*Ball.unit),isqrt(x.hi*Ball.unit)+1)
+    def rows(a,side):
+        if side:
+            r=a*(4-a);tau=a;Qt=mul([-one,one],[a-4,one])
+        else:
+            r=a;tau=one;Qt=[r,-4*one,one]
+        Q=mul([-tau,one],Qt);s=r/2-1;C=[5*s+2,-s-2]
+        q=[M([zero]*j+Q)for j in range(4)]
+        B=([q[2],-q[1]],[-q[1],q[0]])
+        Ft=([tau*q[2]-q[3],q[2]-tau*q[1]],[q[2]-tau*q[1],tau*q[0]-q[1]])
+        A=dt(Q,Ft);J0=dt(Qt,[sub(f,[zero]+b)for f,b in zip(Ft,B)]);J1=dt(Qt,B)
+        ell=[-q[1],q[0]];b=[q[2],-q[1]];c=[q[3],-q[2]]
+        if side:
+            n=mul([5*one,-one],[2*one-a/2,-one/2])
+        else:
+            n=sub(mul(C,[3*one/2,-one/2]),Qt);C=scale(C,one/2)
+        e0=add(scale(A,n[0]),scale(J0,C[0]))
+        e1=add(scale(A,n[1]),scale(J0,C[1]),scale(J1,C[0]))
+        e2=add(scale(A,n[2]),scale(J1,C[1]))
+        if side:Xi=sub(mul(ell,e0),add(mul(b,e1),mul(c,e2)))
+        else:
+            # Twice Xi divided by the forbidden s=(r-2)/2.
+            Xi=add(mul(add(scale(ell,11),scale(b,8),scale(c,-one)),A),
+                   mul(add(scale(ell,5),b),J0),mul(add(scale(b,-5),c),J1))
+        Pi=sub(mul(B2,e1),mul(B1,e2))
+        return Xi,Pi,e0,e1,e2,q
+    def value(a,side):
+        X,Y,*_=rows(a,side);assert len(X)==4 and len(Y)==5
+        r=frame["resultant"](X,Y,u)
+        if r is not None:return r
+        M=[[zero]*i+v[::-1]+[zero]*(k-i-1)for v,k in ((X,4),(Y,3))for i in range(k)]
+        return pr["numeric_det"](M)
+    def br(r,F):
+        Qt=[r,-4*one,one];Q=mul([-one,one],Qt);s=r/2-1
+        C=[5*s+2,-s-2];f=mul(F,add([one],Qt))
+        for i in range(len(f)-4,-1,-1):
+            for j in range(3):f[i+j]-=f[i+3]*Q[j]
+        f=f[:3]
+        return sub(mul(C,quo(sub(mul(K,f),scale(F,s)),Q)),f)
+    for side in (False,True):
+        deg,nold,nneg,ncuts,k=(36,20,3,68,6)if side else (21,13,0,52,2)
+        a0=-4*one+one/512;h0=one/4
+        F=frame["newton"]([value(a0+j*h0,side)for j in range(deg+1)],a0,h0,u)
+        for a in (one/7,91*one/128,899*one/512):
+            assert (peval(F,a)-value(a,side)).contains0()
+        olds=roots(F,117);assert len(olds)==nold
+        lifted=neg=0;cuts=[]
+        for a in olds:
+            if side:
+                r=a*(4-a);xs=(one,4*one-a)
+                for v in (a-1,a-2,a-3,r-2):sep(v)
+            else:
+                r=a;w=sq(4-r);xs=(2*one-w,2*one+w)
+                sep(r-2);sep(r-3)
+            X,Y,e0,e1,e2,q=rows(a,side)
+            if margin(X[-1])<margin(Y[-1]):X,Y=Y,X
+            for T in roots(X,110):
+                if not peval(Y,T).contains0():continue
+                lifted+=1
+                A,E2=peval(B2,T),peval(e2,T)
+                if margin(A)>margin(E2):s=-peval(B1,T)/sep(A)
+                else:s=-peval(e1,T)/sep(E2)
+                ell=T*q[0]-q[1];g=q[3]-T*q[2]-s*(q[2]-T*q[1])
+                p=g/sep(ell)if margin(ell)>margin(E2)else peval(e0,T)/sep(E2)
+                disc=s*s-4*p
+                if disc.hi<0:neg+=1;continue
+                w=sq(disc);R=u["RT"](T);f=mu(mu(K))
+                BR,BF=br(r,R),br(r,f)
+                for y in ((s-w)/2,(s+w)/2):
+                    for x in xs:
+                        cuts.append(margin(peval(BR,y)*peval(f,x)-peval(BF,y)*peval(R,x)))
+        assert (lifted,neg,len(cuts))==(nold,nneg,ncuts)
+        assert min(cuts)>Ball.unit//(1<<k)
+        print("Complementary fresh terminal / zero tap / old penultimate",
+              "side"if side else "one",": degree",deg,",",nold,"lifts,",
+              nneg,"negative,",ncuts,"strict old-third cuts.",flush=True)
+
+
+if __name__=="__main__" and argv[1:]==["--fresh-terminal"]:
+    fresh_terminal_zero_tap()
+    raise SystemExit
+
 base = Path(__file__).resolve().parent
 main = run_path(str(base / "sdirk16-nonsparse-zero-mask-one-zero-tap.py"))
 p, ap = main["p"], main["ap"]

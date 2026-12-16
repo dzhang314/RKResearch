@@ -258,7 +258,7 @@ def regular():
         print("Regular affine terminal", ("1","a","b")[idx],":",
               len(case),"old boxes,",np,"product boxes, 1 negative,",len(cuts),"third-live cuts.")
 
-def zero_third_old():
+def zero_third_old(*,fresh_terminal=False):
     case=cover(pol(*HCO),120)
     assert len(case)==3
     negative=0
@@ -279,9 +279,9 @@ def zero_third_old():
             negative+=1
             continue
         Y,Z=pair
-        complete(old,Q,Y,Z)
+        _,other=complete(old,Q,Y,Z)
         Pstar=mu(mu(K))
-        for T in old:
+        for T in (other,) if fresh_terminal else old:
             R=RT(T)
             Rbar=add(scale(Pstar,peval(R,b)),scale(R,-peval(Pstar,b)))
             F=add(scale([-b1,one],peval(Rbar,one)/(sep(1-b1)*sep(peval(K,one)))),
@@ -292,6 +292,11 @@ def zero_third_old():
             nY,dY=row(Y)
             nZ,dZ=row(Z)
             cuts.append(nY*dZ-nZ*dY)
+    if fresh_terminal:
+        assert negative==1 and len(cuts)==2
+        assert min(map(margin,cuts))>Ball.unit//2
+        print("Vanishing third old defect, fresh terminal: 3 old fibers, 1 negative, 2 two-row cuts >1/2.")
+        return
     assert negative==1 and len(cuts)==6
     assert min(map(margin,cuts))>16*Ball.unit
     print("Vanishing third old defect: 3 old fibers, 1 negative and 6 independent two-row cuts.")
@@ -299,5 +304,8 @@ def zero_third_old():
 if __name__=="__main__":
     u["omega_guard"]()
     formal()
-    regular()
-    zero_third_old()
+    if argv[1:]==["--fresh-terminal-zero-third"]:
+        zero_third_old(fresh_terminal=True)
+    else:
+        regular()
+        zero_third_old()

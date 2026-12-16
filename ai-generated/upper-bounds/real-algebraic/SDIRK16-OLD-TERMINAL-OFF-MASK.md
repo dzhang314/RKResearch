@@ -1120,6 +1120,150 @@ unchanged. The complementary \(p_X\) is constant, so the
 argument fixing \(s\) does not apply there. These are scoped
 chart exclusions, not an unrestricted stage bound.
 
+## Complete the fresh-terminal zero-tap chart
+
+Keep the same real ordinary order-ten, fixed-head, nonzero-mean
+chart without a length-three pure mean kernel. The first two
+live clocks \(y,z\) and the terminal \(T\) are non-old, so the
+penultimate \(\tau\) and both possible third clocks are old.
+We exclude a zero connecting tap in the complementary family
+and in the affine missing-third-defect case. The established
+feed, isolation, adjoint, distinctness and nonzero-share
+hypotheses remain in force.
+
+### A paired endpoint equation in the complementary family
+
+Put \(r=a(4-a)\), \(s_0=r/2-1\), and
+\(K=-X^2/2+2X-1\). The old nonzero second defect gives
+\(s_0\ne0\). In this family \(C_n=3s_0 C=2(1-X)+s_0(5-X)\),
+and \(3s_0(J-I)K+C_nK=Q\).
+Write \(s=y+z,\ p=yz\). Let \(m_j=\mathcal M(X^jQ)\) as before and
+put \(b_T=m_2-Tm_1,\ c_T=m_3-Tm_2,\ \ell=Tm_0-m_1\).
+Scalar precision gives \(\ell p=c_T-sb_T\).
+
+The two zero-tap rows have the calibration
+\(C(x)V_x=\gamma Q(x)\) for \(x=y,z\), and their commutator
+values are \(-V_x\). As in the affine argument, the normalized
+terminal line gives \(B_{R_T}(y)=B_{R_T}(z)\), or
+\(B_1(T)+sB_2(T)=0\), where \(B_i(T)=[X^i]B_{R_T}\).
+In the complementary family these two quadratics in \(T\)
+are **independent of \(r\)**. To verify this normalization,
+\(K(1+Q_1)\equiv s_0\bmod Q\) with \(Q_1=Q/(X-1)\);
+hence \(s_0F_R\) is the remainder of \(R(1+Q_1)\) modulo
+\(Q\). The exact computation of \(s_0 B_R\) then gives the
+two \(r\)-independent coefficients after the common \(s_0\)
+factor. It also gives \(p_X=1/4\); that primitive alone
+cannot fix \(s\) as it did for the regular affine family.
+
+Use the reduced endpoint expression from the
+[fresh-terminal biquadratic proof](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#two-endpoint-equations-with-only-biquadratic-degree).
+The true endpoint mean plane has a nonzero zero-corrected-line
+combination, yielding the same \(Q_\tau A\) with \(A(\tau)=1\).
+The two old labels other than \(\tau\) must be unmasked for
+this step. At each \(Y=y,z\) substitute the zero-tap
+calibration, clearing \(C(Y)\), and use the other non-old
+nonterminal label in the scalar cardinal formula. With
+\(F^\tau=L_0+\tau B\), \(L_0=b_T X-c_T\), \(B=b_T+\ell X\),
+the resulting equation at **both** roots is \(E(Y,T)=0\), where
+\[
+ E(Y,T)=(C_n(Y)K[Y,\tau]-Q_\tau(Y))\Delta_T(QF^\tau)
+ +K(\tau)C_n(Y)\Delta_T(Q_\tau[F^\tau+(Y-X)B]).
+\]
+It is quadratic in \(Y\). If \(e_j=[Y^j]E\), distinctness
+therefore gives \(e_1+s e_2=e_0-p e_2=0\). Combining with
+the two scalar relations gives necessary terminal polynomials
+\[
+ \Xi(T)=\ell e_0-b_T e_1-c_T e_2,\qquad
+ \Pi(T)=B_2 e_1-B_1 e_2.
+\]
+Their pads in \(T\) are three and four. This elimination
+does not invert \(e_2,B_2\) or \(\ell\).
+
+### Exact degree caps for both old penultimate types
+
+For \(\tau=1\), set \(Q_\tau=X^2-4X+r\). The first
+multiplier in \(E\) is \(1+s_0(Y^2-8Y+11)/2\), and the
+second is \(1-Y+s_0(5-Y)/2\). The part independent of the
+explicit \(s_0\) factors is
+\(\Delta_T(Q_\tau(X-Y)(L_0+YB))\).
+It contributes zero to \(\Xi\) by the exact identity
+\(\ell X L_0-b_T(XB-L_0)+c_TB=0\).
+Use \(\Xi/s_0\), which has old cap three in \(r\);
+\(\Pi\) has the same cap. Their padded outer degree is
+\(4\cdot3+3\cdot3=21\).
+
+For a side penultimate, name its actual label \(\tau=a\);
+interchanging the two root labels leaves \(K,C,Q\), the
+old interpolants and these equations fixed. No physical
+old stages are swapped. Here
+\[
+ C_n(Y)K[Y,\tau]-Q_\tau(Y)=s_0(5-Y)K[Y,\tau],
+ \qquad K(\tau)=s_0 .
+\]
+Use the exactly divided \(E/s_0\). Let
+\(A_Y=(5-Y)K(Y)+2(1-Y)\). The expression inside its
+paid \(\Delta_T\) can be written
+\[
+ Q_\tau\{A_Y F^\tau+
+       (X-Y)[(5-Y)K[Y,\tau](L_0+YB)-A_Y B]\}.
+\]
+This follows from \(K(\tau)+K[Y,\tau](X-\tau)=K(Y)+(X-Y)K[Y,\tau]\);
+it proves old cap four in \(a\) for the endpoint coefficients.
+Then \(\Xi,\Pi\) have old caps six and four, respectively,
+and the outer degree is \(4\cdot6+3\cdot4=36\).
+Both exact leading coefficients separate.
+
+### Actual third-site cuts and the missing old defect
+
+The exact covers lift both terminal equations and recover
+\(s,p\) using a separated member of each alternative pair of
+linear rows. The third-read comparison is the same as above:
+the actual \((S-I)^2\mathbf V\) vanishes at the third clock
+because the zero connecting tap annihilates the first two
+inputs to its final strict multiplication. Compare its
+model \((J-I)^2K\) with the actual normalized terminal
+model at the first site and each possible unmasked old
+third site.
+
+| Old penultimate | Outer degree | Old/T/product lifts | Negative discriminants | Strict third cuts |
+| --- | ---: | ---: | ---: | ---: |
+| \(1\) | 21 | 13 | 0 | \(52>2^{-2}\) |
+| Side | 36 | 20 | 3 | \(68>2^{-6}\) |
+
+The last column gives the number of comparisons and the
+strict lower bound on their absolute margins. Run
+`sdirk16-nonsparse-zero-mask-side-zero-tap.py` with
+`--fresh-terminal`; its historical old-terminal mode is
+unchanged.
+
+For affine \(K(b)=0\), the earlier exceptional first-pair
+projection (6) did not use the terminal. It gives three
+old boxes, one negative discriminant. Both surviving
+early clocks are non-old and the scalar completion in
+that same replay returns the third non-old clock. Here
+that clock is the **actual \(T\)**, not an assumed old
+terminal. Substitute its normalized model in the unchanged
+mixed-model subtraction \(\bar R=R_T(b)R_*-R_*(b)R_T\) and
+two-row comparison (7). Both cuts separate by \(>1/2\).
+This proof does not need division by the vanishing
+old defect or an assumption on the third live row.
+Run `sdirk16-nonsparse-affine-zero-tap-old-terminal.py`
+with `--fresh-terminal-zero-third`; both prior modes are
+unchanged.
+
+For the regular third-site comparison, no mask or a sole
+mask at \(\tau\) leaves both possible old third sites
+unmasked. Any other sole old mask is already ruled out
+by the [fresh-terminal off-endpoint mask proof](#non-old-terminal-old-penultimate-mask-off-the-endpoints),
+and the paid rank permits at most one. Together with the
+affine regular and zero-scale arguments, this covers the
+two-non-old-start, non-old-terminal zero-tap chart. The
+affine \(a=5/3\) intersection is the complementary
+\(t=0\) family itself. This is an exact-arithmetic
+exclusion under the stated fixed-head hypotheses, not
+an unrestricted real stage bound or a claim about another
+physical chart.
+
 ## Linked complementary terminal 1 and an old penultimate: two singular guards
 
 **Scope.** Keep the real ordinary order-ten causal fixed-head six-site

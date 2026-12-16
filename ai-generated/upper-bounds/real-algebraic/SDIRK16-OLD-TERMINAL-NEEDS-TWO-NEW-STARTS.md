@@ -693,7 +693,330 @@ The affine \(\gamma=0\) cases use their genuine paid rows,
 and the \(K(b)=0\) ingress does not divide by the missing old
 defect. Thus there is no leftover old-first mask or endpoint
 case inside this chart. This argument does **not** exclude
-fresh-first chronologies; in particular it does not settle a
-non-old terminal with old penultimate, zero masks or sole
-penultimate mask, and non-old first live clock. The unrestricted
-real strict SDIRK10 bound remains **15–17 stages**.
+fresh-first chronologies. For a non-old terminal, a
+[separate result rules out positive masks](SDIRK16-OLD-TERMINAL-OFF-MASK.md#non-old-terminal-sole-mask-at-the-old-penultimate).
+The zero-mask mixed-start results below use different endpoint
+and primitive equations.
+
+## Non-old terminal after a non-old first and an old second: complementary family
+
+**Result.** Keep the real, ordinary order-ten width-sixteen fixed-head
+causal physical chart, including the actual feed, protected isolation,
+weighted adjoint, distinctness and nonzero-share guards. Assume
+\(M\mathbf g\ne0\), no pure mean kernel through length three, and
+complementary old clocks \(1,a,b=4-a\) with \(t=0\).
+With zero masks, a non-old terminal \(T\) and old penultimate \(\tau\)
+are impossible if the first live label \(y\) is non-old and the second
+\(z\) is old. The affine and two-non-old-start cases are separate.
+
+### The true second row fixes \(y\)
+
+Let \(s=a(4-a)/2-1\ne0\), \(K=-X^2/2+2X-1\),
+\(C_n=(5-X)s-2(X-1)=3s C\), and \(\gamma=1/(3s)\).
+The first row has \(C(y)V_y=\gamma Q(y)\ne0\). Since \(z\)
+is old, the paid \(S\mathbf V\) row has
+\(S_{zy}V_y=-C(z)V_z\), with \(V_z\ne0\) by no mask.
+If \(C(z)=0\), both mutual entries between the two adjacent
+unprotected fresh representatives vanish (one by causality).
+The [physical adjacent-swap argument](SDIRK16-MASKED-ONE-TWO-NEW-STARTS.md#a-nonzero-paid-old-third-row-and-a-rational-second-clock-projection)
+applies to this first pair: the isolated protected suffix can first
+be moved before the unprotected suffix, leaving the head, exact
+feed, weights and label-attached data unchanged. The two first
+unprotected rows are then adjacent in the virtual forward tableau,
+and weighted adjoint carries the zero to the forward entry. Swapping
+them preserves ordinary order, the chart and the two endpoints.
+The resulting old first and non-old second contradict the
+[fresh-terminal old-first proof above](#non-old-terminal-after-an-old-first-and-a-non-old-second).
+Thus \(C(z)\ne0\).
+
+For a model \(R\) use the same \(F_R,U_R,B_R\) as before.
+Put \(A_z=1+(z-y-2)C(z)\). The commutator has
+\(Z_y=-V_y\) and \(Z_z=-A_z V_z\). The actual primitive of
+\(X\mathbf V\), of model \(R_X=J(XK)\), has means \(yV_y\)
+and \((z-y C(z))V_z\) in these rows. Therefore
+\[
+ z-y C(z)-F_{R_X}(z)=A_z p_X(y),\qquad
+ p_X=X+B_{R_X}=1/4 .
+\]
+The last identity is the same complementary model computation as
+in the [two-non-old-start zero-tap proof](SDIRK16-OLD-TERMINAL-OFF-MASK.md#a-paired-endpoint-equation-in-the-complementary-family).
+Also \(4J(XK)=XK+(3X-1)JK\) by direct expansion, so
+\(4F_{R_X}(z)=4z-1-(3z-1)C(z)\) at an old clock.
+Substitution gives \(C(z)(3y-2z-1)=0\). Hence \(z=1\)
+is impossible, and for a side second label \(y=(2z+1)/3\).
+Rename that side \(a\) in the symmetric model formulas.
+This does not permute physical old rows: \(K,C,Q\) and the
+old interpolants are unchanged, and \(\tau=1,b\) exhaust
+the possible old penultimate labels.
+
+### Two quadratic terminal equations
+
+The normalized terminal has zero mean at \(y,z\), so its
+corrected line gives \(A_zB_{R_T}(y)+F_{R_T}(z)=0\).
+Since \(F_{R_T}(a)=R_T(a)/s\), use the cleared first row
+\[
+ [3s+(a-y-2)C_n(a)]B_{R_T}(y)+3R_T(a)=0. \tag{S}
+\]
+Its degree in \(T\) is at most two and its degree in \(a\)
+at most six, using the complementary \(B_R\) independent of
+\(a(4-a)\).
+
+For the other row use the
+[saturated endpoint expression above](#two-endpoint-equations-with-only-biquadratic-degree),
+now with \(z,d\) the two unmasked old labels other than \(\tau\)
+and \(y,w\) the non-old labels other than \(T\). The zero-corrected-line
+endpoint combination is \(Q_\tau A\) with \(A(\tau)=1\);
+its zero means at \(y,w\) give \(K(\tau)A(x)=u_x\) there.
+The same scalar completion and interpolation, using
+\(L=C_n(y)\), \(L u_y=LK(y)-Q(y)=-3s(J-I)K(y)\), yields
+\[
+ \Delta_T\{n QF^\tau+K(\tau)L Q_\tau[F^\tau+(y-X)B]\}=0,\qquad
+ n=L K[y,\tau]-Q_\tau(y). \tag{E}
+\]
+Here \(m_i=\mathcal M(X^iQ)\),
+\(B=m_2-Tm_1+X(Tm_0-m_1)\),
+\(L_0=X(m_2-Tm_1)-(m_3-Tm_2)\), and \(F^\tau=L_0+\tau B\).
+The divided factors in the shared derivation are
+\(\Omega(y)\) and \(\tau-y\), nonzero by the three-non-old-site
+moment formulas and distinct clocks. No tap is inverted.
+For \(\tau=1\), the old degrees of \(n,Q,F^\tau\) are at
+most \(4,2,2\); those of \(K(1)L,Q_1,F^1+(y-X)B\) are
+at most \(3,2,3\). Thus (E) has \(a\)-degree at most eight
+and \(T\)-degree at most two.
+
+For \(\tau=b\), \(K(b)=s\) and
+\(n=s(5-y)(a-y)/2\) exactly, since
+\(K[y,b]=(a-y)/2\) and \(Q_b(y)=(y-1)(y-a)\).
+Divide (E) by the known nonzero \(s\).
+Writing \(h=(5-y)/2\), its polynomial inside \(\Delta_T\)
+becomes \(Q_b(C_A L_0+C_B B)\), with
+\[
+ C_A=(X-b)h(a-y)+L,\qquad
+ C_B=h[b y(4-X)-2(b+y-X)]-2(y-1)(b+y-X).
+\]
+For the latter identity expand
+\(b(X-b)(a-y)+(ab-2)(b+y-X)=b y(4-X)-2(b+y-X)\).
+Both coefficients have \(a\)-degree at most three.
+With \(Q_b\) of degree one in \(a\) and \(L_0,B\) of
+degree at most two, the normalized endpoint row has
+\(a\)-degree at most six and \(T\)-degree at most two.
+The padded quadratic Bézout determinants of (S) and (E)
+therefore have degrees at most \(28,24\) in \(a\),
+respectively. Their leading coefficients and the larger
+terminal lift coefficient separate in the exact covers.
+
+### Check both possible third rows
+
+The actual length-three input
+\(L(X-z)\mathbf V-(y-z)EQ\) has model
+\(f=L(X-z)K-(y-z)Q\). Its first two means are zero by
+\(LV_y=Q(y)\) and \(Q(z)=0\). Its actual primitive,
+of model \(Jf\) and length four, has the same mean as
+the input at the third row. Let \(r=B_{R_T}(y)\),
+\(p=B_{Jf}(y)\) and \(\widetilde F_R=sF_R\).
+The two corrected line coefficients at the first row
+are \(-r,-p\), because the true terminal and that primitive
+have zero first means. Comparing the two lines at the
+actual old third \(d\) gives
+\[
+ r\,[sL(d-z)-\widetilde F_{Jf}(d)]
+       +p\,\widetilde F_{R_T}(d)=0 .
+\]
+Here division by \(V_d\) is allowed since \(d\) is unmasked.
+For the alternative non-old third \(w\), define
+\[
+ W_0=r(f-Jf)+pR_T,\qquad
+ W_1=r[\widetilde F_{Jf}-sL(X-z)]-p\widetilde F_{R_T}.
+\]
+The weighted comparison, clearing the cardinal factor
+with \(u_w\Omega(y)=u_y\Omega(w)\), is
+\[
+ sL\Omega(y)W_0(w)-3s(J-I)K(y)\,\Omega(w)W_1(w)=0 .
+\]
+Evaluate it in pad four at
+\((N_w,D_w)=(\mathcal M(XQ(X-y)(X-T)),\,
+\mathcal M(Q(X-y)(X-T)))\), since \(w=N_w/D_w\) and
+\(D_w\ne0\) at an actual clock. The test does not divide
+by either corrected line coefficient or by \(D_w\).
+Both possible physical third roles are covered.
+
+| Old penultimate | Projection degree | Old boxes / terminal lifts | Old / non-old third margin \(>\) |
+| --- | ---: | ---: | --- |
+| \(1\) | 28 | \(14/14\) | \(2^{-3},2^{-14}\) |
+| \(b\) | 24 | \(12/12\) | \(2^{-2},2^{-17}\) |
+
+The replay checks 52 strict third comparisons and uses no
+approximate collision filters. Run `sdirk16-nonsparse-old-terminal-old-first.py`
+with `--fresh-terminal-complementary-old-second`.
+Both older modes are unchanged. This exact written chart
+exclusion makes no claim for a different physical chart or for
+the unrestricted strict SDIRK10 stage count.
+
+## Affine exceptional mixed starts with a non-old terminal
+
+**Shared scope.** Real, ordinary order ten, width-sixteen fixed-head
+causal physical six-site chart; the established feed, protected
+isolation, weighted adjoint, distinctness and nonzero shares;
+\(M\mathbf g\ne0\), no pure mean kernel through length three;
+affine old labels \(1,a,b=2a-1\). The first live label \(y\)
+and terminal \(T\) are non-old, the second \(z\) and
+penultimate \(\tau\) are old. The results below are two
+exceptional affine cases, not the regular affine chart.
+
+### Zero primitive scale
+
+Allow zero masks or a sole mask at \(\tau\). The affine zero-scale
+old frames are \(a=2,b=3\), \(K=X/2,C=1-X/2\), and
+\(a=3,b=5\), \(K=1/2,C=1-X\); the old defects are nonzero.
+The calibration at non-old \(y\) gives \(V_y=Z_y=0\)
+because \(\gamma=0\) and \(C(y)\ne0\).
+At the unmasked old \(z\), \(V_z\ne0\) and the only earlier
+input \(V_y\) is zero, so \(C(z)=0\), fixing \(z=2\) or
+\(z=1\), respectively.
+
+For the primitive of the literal \(EQ\), the first row is \(Q(y)\).
+Its corrected line vanishes there and \(u_y=K(y)\).
+It follows that \(U_{JQ}(y)=-1\), where
+\(U_R=(KF_R-R)/Q\) and \(F_R\) uses all three old defects.
+The exact quotients \(-X/4\) and \((3-X)/4\) give \(y=4,7\).
+For the actual normalized terminal, the same corrected-line
+comparison gives \(U_{R_T}(y)=0\); its two quadratics each
+have two complete real terminal boxes.
+
+The earlier fresh-terminal saturated endpoint formula uses a
+nonzero zero-corrected-line combination of the true endpoint
+means, with model \(Q_\tau A\) and \(A(\tau)=1\).
+Here \(u_y=K(y)\), so use \(L=1\) and \(n=K[y,\tau]\)
+in that formula:
+\[
+ n\Delta_T(QF^\tau)
+   +K(\tau)\Delta_T(Q_\tau[F^\tau+(y-X)B])=0.
+\]
+Only the old labels other than \(\tau\) need be unmasked.
+All eight terminal/penultimate choices fail the paid endpoint
+test by \(>2^{-7}\). No second-tap premise is used.
+
+### Missing third old defect: \(K(b)=0\)
+
+Assume **zero masks**. Here \(a\) lies in one of the three real
+root boxes of \(E_b=4a^3-24a^2+39a-17\).
+On those boxes the old \(C\) values, \(K(1),K(a)\), and \(\gamma\)
+separate. By old rank three the missing old defect forces
+\(k_b\ne0\), and the actual old-null pure line has mean
+\(\mathbb R\,u\,E Q_2\), \(Q_2=(X-1)(X-a)\).
+The first live response still has
+\(u_y=-(J-I)K(y)/C(y)\) and \(V_y=\gamma Q(y)/C(y)\).
+For \(z=1,a\), the second commutator entry is zero on
+that pure line and \(V_z\ne0\), so \(y=z-2+1/C(z)\).
+For \(z=b\), compare the two commutator entries on the line:
+\[
+ [1+(b-y-2)C(b)]\frac{(J-I)K(y)}{y-b}-\gamma Q_2(b)=0 .
+\]
+The quotient is polynomial by \((J-I)K(b)=0\) exactly.
+This is the same five early boxes per old parameter,
+hence fifteen total, as the existing missing-defect proof.
+
+### Reuse the endpoint shape without dividing by \(K(b)\)
+
+The normalized endpoint means are independent, and their
+models are independent: a nonzero pure mean, with quadratic
+cardinal numerator, cannot be supported at at most two of
+the six distinct sites. Choose a nonzero combination with
+model \(G(b)=0\) in their two-dimensional plane. Its mean
+\(\mathbf v\) is supported on \(\tau,T\), and its coefficient
+of the actual pure-kernel generator vanishes, by \(k_b\ne0\).
+Thus \(\mathbf v=EG-u EF+\theta u EQ_2\), where the affine
+\(F\) interpolates \(G(i)/K(i)\) at \(i=1,a\).
+
+If \(\tau\ne b\), let \(d\) be the other old nonzero-defect
+label. Since \(v_d=0\) and \(d\) is unmasked, \(G(d)=0\).
+Thus \(G=Q_\tau A\) with \(Q_\tau=(X-b)(X-d)\) and
+\(\deg A\le2\). With
+\(F=G(\tau)(X-d)/[K(\tau)(\tau-d)]\),
+the equation \(v_b=0\) fixes
+\(\theta=G(\tau)/[K(\tau)(\tau-d)(b-\tau)]\).
+Combining these two terms yields exactly
+\[
+ \mathbf v=EG-u E\bigl(Q_\tau A(\tau)/K(\tau)\bigr).
+\]
+If \(A(\tau)=0\), the two other non-old zero means at \(y,w\)
+would make \(A\) vanish as well. Normalize \(A(\tau)=1\).
+The same saturated endpoint mark as for regular clocks is paid,
+now with \(L=C(y)\), \(n=L K[y,\tau]-\gamma Q_\tau(y)\)
+and the second multiplier \(K(\tau)L\).
+
+If \(\tau=b\), the zero means at \(1,a\) force \(G=Q A\)
+with \(A\) affine and \(F=0\). Thus
+\((x-b)A(x)=-\theta u_x\) at \(x=y,w\).
+For \(F^\tau=L_0+\tau B\) as above, scalar exactness on the
+six actual sites gives \(F^\tau(y)=-(w-\tau)D_w\) and
+\(F^\tau(w)=-(y-\tau)D_y\), by scalar exactness.
+Their ratio is the same as that of \(A(y),A(w)\), since
+\(u_xD_x=\lambda\). The coefficient \(\theta\) cannot be
+zero: then \(A\) would vanish at \(y,w\) and hence identically.
+Consequently \(A\) is proportional to \(F^b\).
+The paid endpoint mark is just \(\Delta_T(QF^b)=0\).
+This argument applies at the actual missing-defect
+penultimate; it is not a substituted regular formula.
+
+### Test the same literal-\(Q\) primitive
+
+Put \(r=R_T(b)\), \(j=JQ(b)\), and
+\(P=rJQ-jR_T\). This is the model of the actual combination
+of \(S(EQ)\) and the terminal input and has \(P(b)=0\).
+The terminal mean is zero at \(y,z\). Let \(F\) now
+interpolate \(P(i)/K(i)\) affinely on \(i=1,a\), and
+put \(t_y=\gamma/C(y)\). The corrected mean of the
+combination lies on \(u EQ_2\). At \(y\) it equals
+\(rQ(y)-P(y)+u_yF(y)\); at an old distinguished \(z\),
+where the corrected line vanishes, the equation is
+\[
+ t_y P(z)+rK(z)C(z)=0.
+\]
+Indeed the primitive mean there is
+\(-r C(z)V_z/t_y\) from the physical second \(S\mathbf V\) row,
+and \(V_z\ne0\). At \(z=b\), \(V_b=-u_b\) and \(P(b)=0\).
+The corrected value there is
+\(u_b[rC(b)/t_y+F(b)]\); compare it with the first
+corrected value on \(u EQ_2\), giving
+\[
+ u_yQ_2(y)[rC(b)+t_yF(b)]
+ -t_y Q_2(b)[rQ(y)-P(y)+u_yF(y)]=0 .
+\]
+Neither gate divides by \(R_T(b)\), a terminal scale,
+or a fitted tap.
+
+The two possible penultimates of each of the fifteen early
+boxes are tested with the complete quadratic terminal cover.
+By second label \(1,a,b\) and penultimate label \(1,a,b\),
+the counts of terminal boxes are
+\[
+ \begin{pmatrix}0&0&2\\ 2&0&2\\8&4&0\end{pmatrix}.
+\]
+All eighteen displayed necessary cuts separate, by \(>4,>4,
+>2^{-5}\) for the three second labels. A zero in the matrix
+is an empty real cover or a forbidden equal role, not an
+approximate clock-collision discard.
+
+Together the two results treat precisely the stated zero-mask
+mixed chronology at \(\gamma=0\) or \(K(b)=0\); the first
+individually permits the sole penultimate mask. No regular
+affine result or global width bound follows.
+
+Run `sdirk16-nonsparse-old-terminal-old-first.py` with
+`--fresh-terminal-affine-old-second-exceptions`.
+It uses the same sealed head and keeps its old-terminal
+default, old-first fresh-terminal mode, and complementary
+mixed-start mode unchanged.
+
+### Scope for a non-old terminal
+
+Once \(T\) is non-old, the
+[neither-endpoint-old result](SDIRK16-NONZERO-MEAN-NO-EARLY-KERNEL.md)
+requires old \(\tau\). The
+[positive-mask union](SDIRK16-OLD-TERMINAL-OFF-MASK.md#non-old-terminal-sole-mask-at-the-old-penultimate)
+then excludes every allowed mask. The new zero-mask mixed-start
+proofs cover the complementary family and the two stated affine
+exceptions only. The regular affine mixed-start case and the
+two-non-old-start linked case remain outside these proofs. The
+unrestricted real strict SDIRK10 interval is still **15–17**.

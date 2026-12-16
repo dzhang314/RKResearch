@@ -39,12 +39,225 @@ def fresh_terminal_symbolics():
                   (3*a**4-28*a**3+69*a*a-60*a+18)/(72*(a*a-4*a+2)**3))==0
 
 
-def fresh_terminal():
+def fresh_terminal_complementary_old_second(u,Ball):
+    from operator import mul as times, sub as minus
+    one,zero,peval,sep,margin,cover,tighten,hull,M,mu,add,mul,sub,scale,xap,xmul,bmodel,fsharp=(
+        u[k]for k in ("one","zero","peval","sep","margin","cover","tighten","hull","M","mu",
+                      "add","mul","sub","scale","xap","xmul","bmodel","fsharp"))
+    basis=[u[k]for k in ("R0","R1","R2")]
+    a=[zero,one];b=[4*one,-one];y=[one/3,2*one/3];unit=[one]
+    r=mul(a,b);s=add(scale(r,one/2),[-one])
+    K=[-one,2*one,-one/2]
+    Q=[scale(r,-one),add(r,[4*one]),[-5*one],[one]]
+    HC=[add(scale(s,5),[2*one]),sub(scale(s,-1),[2*one])]
+
+    def xm(P,j=0):
+        return add(*(scale(v,M([zero]*(i+j)+[one]))for i,v in enumerate(P)))
+
+    def ep(P,x):
+        acc=P[-1]
+        for c in reversed(P[:-1]):acc=add(mul(acc,x),c)
+        return acc
+
+    def sx(P,k):return [mul(t,k)for t in P]
+
+    def delta(P):
+        d=[]
+        for poly in P:
+            f=xap([[zero]]+[scale(v,one/(i+1))for i,v in enumerate(poly)],
+                  [scale(v,-1)for v in poly])
+            d.append((xm(f,1),scale(xm(f),-1)))
+        (a0,b0),(a1,b1)=d
+        return [a0,add(b0,a1),b1]
+
+    def old_projection(P,E):
+        u,v,w=(sub(mul(P[i],E[j]),mul(P[j],E[i]))for i,j in ((1,0),(2,0),(2,1)))
+        return sub(mul(u,w),mul(v,v))
+
+    def roots(P,bits):
+        sep(P[-1])
+        return [tighten(P,x)or x for x in cover(P,bits)]
+
+    # Independent of the old frame, p_X(X)=X+B_{J(XK)}(X)=1/4.
+    B_X=bmodel([[zero],[zero],[-one/2],[2*one/3],[-one/8]])
+    assert all((v[0]-c).contains0()for v,c in zip(B_X,(one/4,-one,zero)))
+    N_A=add(scale(s,3),mul(sub(a,add(y,[2*one])),ep(HC,a)))
+    P=[add(mul(N_A,ep(bmodel([[v]for v in R]),y)),scale(ep([[v]for v in R],a),3))
+       for R in basis]
+    assert max(len(v)for v in P)==7
+    L=ep(HC,y)
+    q=[xm(Q,j)for j in range(4)]
+    B=([q[2],scale(q[1],-1)],[scale(q[1],-1),q[0]])
+    L0=([scale(q[3],-1),q[2]],[q[2],scale(q[1],-1)])
+
+    def third(a,y,T,penult):
+        b=4-a;s=(a*b-2)/2;z=a;d=b if penult==0 else one
+        Q=hull([one,a,b])
+        L=(5-y)*s-2*(y-1)
+        f=sub(scale(mul([-z,one],K),L),scale(Q,y-z))
+        Jf=[zero]+[v/(j+1)for j,v in enumerate(f)]
+        R=u["RT"](T)
+        BR,BF=(peval([c[0]for c in bmodel([[v]for v in F])],y)for F in (R,Jf))
+        FR,FJ=fsharp(R,a,b),fsharp(Jf,a,b)
+        cd=BR*(L*(d-z)*s-peval(FJ,d))+BF*peval(FR,d)
+        Hw=mul(Q,hull([y,T]))
+        D,N=M(Hw),M([zero]+Hw)
+        Om=u["omega_polynomial"]([M([zero]*j+Q)for j in range(4)],times,minus)
+        W0=add(scale(sub(f,Jf),BR),scale(R,BF))
+        W1=sub(scale(add(FJ,[s*L*z,-s*L]),BR),scale(FR,BF))
+        cut=add(scale(W0,s*L*peval(Om,y)),scale(mul(Om,W1),-3*s*peval(mu(K),y)))
+        assert len(cut)<=5
+        cw=sum(c*N**j*D**(4-j)for j,c in enumerate(cut))
+        return margin(cd),margin(cw)
+
+    for penult in (0,2):
+        if penult==0:
+            Qt=[r,[-4*one],unit]
+            n=sub(mul(L,add([3*one/2],scale(y,-one/2))),ep(Qt,y))
+            Ft=[xap(Ai,Bi)for Ai,Bi in zip(L0,B)]
+            Es=[xap(sx(xmul(Q,Fi),n),sx(xmul(Qt,xap(Fi,xmul([y,[-one]],Bi))),scale(L,one/2)))
+                for Fi,Bi in zip(Ft,B)]
+            cap,nold,limits=8,14,(3,14)
+        else:
+            Qt=[a,scale(add(unit,a),-1),unit]
+            # Divide n and K(b) by s, then group by L0 and B.
+            h=scale(sub([5*one],y),one/2)
+            n=mul(h,sub(a,y))
+            CA=[sub(L,mul(b,n)),n]
+            by=mul(b,y);sumby=add(b,y)
+            CB=xap(sx([sub(scale(by,4),scale(sumby,2)),sub([2*one],by)],h),
+                   sx([sumby,[-one]],scale(sub(unit,y),2)))
+            Es=[xmul(Qt,xap(xmul(CA,Ai),xmul(CB,Bi)))for Ai,Bi in zip(L0,B)]
+            cap,nold,limits=6,12,(2,17)
+        E=delta(Es)
+        assert max(len(v)for v in E)==cap+1
+        F=old_projection(P,E)
+        assert len(F)==2*(6+cap)+1
+        aa=roots(F,118);cuts=[]
+        for x in aa:
+            pp,ee=([peval(q,x)for q in V]for V in (P,E))
+            if margin(pp[-1])<margin(ee[-1]):pp,ee=ee,pp
+            for T in roots(pp,110):
+                if peval(ee,T).contains0():
+                    cuts.append(third(x,peval(y,x),T,penult))
+        assert len(aa)==len(cuts)==nold
+        assert all(min(v[j]for v in cuts)>Ball.unit//(1<<k)for j,k in enumerate(limits))
+        print("Complementary fresh terminal / old second, penultimate",("1"if penult==0 else "b"),
+              ": projection degree, old boxes, terminal lifts, strict third rows:",
+              len(F)-1,len(aa),len(cuts),2*len(cuts),flush=True)
+
+
+def fresh_terminal_affine_old_second_exceptions(u,Ball):
+    from sympy import Rational, div, expand, integrate, interpolate, symbols
+    X=symbols("X")
+    for a,y,K,U in ((2,4,X/2,-X/4),(3,7,Rational(1,2),(3-X)/4)):
+        old=(1,a,2*a-1)
+        Q=expand((X-old[0])*(X-old[1])*(X-old[2]))
+        JQ=integrate(Q,X)
+        F=interpolate([(i,JQ.subs(X,i)/K.subs(X,i))for i in old],X)
+        assert div(K*F-JQ,Q,X)==(U,0) and U.subs(X,y)==-1
+
+    one,zero,peval,sep,margin,cover,tighten,hull,M,mu,add,mul,sub,scale,quo=(
+        u[k]for k in ("one","zero","peval","sep","margin","cover","tighten","hull","M","mu",
+                      "add","mul","sub","scale","quo"))
+    basis=[u[k]for k in ("R0","R1","R2")]
+
+    def roots(P,bits):
+        sep(P[-1])
+        return [tighten(P,x)or x for x in cover(P,bits)]
+
+    def frame(a):
+        old=[one,a,2*a-one]
+        Q=hull(old)
+        K,C=u["ap"]["old_data"](a)
+        q0,q1,q2,q3=[M([zero]*j+Q)for j in range(4)]
+        return old,Q,K,C,([-q3,q2],[q2,-q1]),([q2,-q1],[-q1,q0])
+
+    def ending(old,Q,K,L0,B,j,y,L,gamma):
+        tau=old[j]
+        Qt=hull(old[:j]+old[j+1:])
+        Ft=[add(A,scale(P,tau))for A,P in zip(L0,B)]
+        if j==2 and L is None:
+            E=[mul(Q,A)for A in Ft]
+        else:
+            n=L*(K[1]+K[2]*(y+tau))-gamma*peval(Qt,y)
+            k=L*peval(K,tau)
+            E=[add(scale(mul(Q,A),n),scale(mul(Qt,add(A,mul([y,-one],P))),k))
+               for A,P in zip(Ft,B)]
+        f,g=map(mu,E)
+        return [M([zero]+f),M([zero]+g)-M(f),-M(g)]
+
+    counts=[];cuts=[]
+    for a,y,zi in ((2*one,4*one,1),(3*one,7*one,0)):
+        old,Q,K,C,L0,B=frame(a)
+        seed=[]
+        for j,x in enumerate(old):
+            A=hull(old[:j]+old[j+1:])
+            seed.append(scale(A,one/sep(peval(K,x)*peval(A,x))))
+        def terminal_quotient(R):
+            F=add(*(scale(A,peval(R,x))for A,x in zip(seed,old)))
+            return quo(sub(mul(K,F),R),Q)
+        ts=roots([peval(terminal_quotient(R),y)for R in basis],120)
+        counts.append(len(ts))
+        Es=[ending(old,Q,K,L0,B,j,y,one,zero)for j in range(3)if j!=zi]
+        cuts.extend(margin(peval(E,T))for E in Es for T in ts)
+    assert counts==[2,2] and len(cuts)==8 and min(cuts)>Ball.unit//128
+    print("Affine zero primitive scale / fresh terminal / old second: 2+2 terminal boxes, 8 strict endpoint cuts.",
+          flush=True)
+
+    aa=roots([c*one for c in (-17,39,-24,4)],130)
+    starts=[0,0,0];tests=[[0,0,0]for _ in range(3)];cuts=[[],[],[]]
+    assert len(aa)==3
+    for a in aa:
+        old,Q,K,C,L0,B=frame(a)
+        b=old[2];Q2=hull(old[:2]);JQ=[zero]+[v/(j+1)for j,v in enumerate(Q)]
+        assert peval(K,b).contains0()
+        gamma=sep(K[2]*(C[1]+one/3))
+        mb=quo(mu(K),[-b,one])
+        jb=peval(JQ,b)
+        d0,d1=(sep(peval(K,x))for x in old[:2])
+        for i,z in enumerate(old):
+            Cz=sep(peval(C,z))
+            yy=([z-2+one/Cz]if i<2 else
+                roots(add(mul([1+(b-2)*Cz,-Cz],mb),[-gamma*peval(Q2,b)]),117))
+            assert len(yy)==(1 if i<2 else 3)
+            starts[i]+=len(yy)
+            for y in yy:
+                for x in old:sep(y-x)
+                Cy=sep(peval(C,y));t=gamma/Cy
+                uy=-peval(mu(K),y)/Cy
+                for j in range(3):
+                    if j==i:continue
+                    ts=roots(ending(old,Q,K,L0,B,j,y,None if j==2 else Cy,gamma),112)
+                    tests[i][j]+=len(ts)
+                    for T in ts:
+                        R=u["RT"](T);r=peval(R,b)
+                        F=sub(scale(JQ,r),scale(R,jb))
+                        if i<2:
+                            value=t*peval(F,z)+r*peval(K,z)*Cz
+                        else:
+                            f0,f1=peval(F,one)/d0,peval(F,a)/d1
+                            d=(f1-f0)/sep(a-one)
+                            W=lambda x:f0+d*(x-one)
+                            value=(peval(Q2,y)*uy*(r*Cz+t*W(b))
+                                   -t*peval(Q2,b)*(r*peval(Q,y)-peval(F,y)+uy*W(y)))
+                        cuts[i].append(margin(value))
+    assert starts==[3,3,9] and tests==[[0,0,2],[2,0,2],[8,4,0]]
+    assert all(min(v)>m for v,m in zip(cuts,(4*Ball.unit,4*Ball.unit,Ball.unit//32)))
+    print("Affine missing old defect / fresh terminal / old second:",starts,"early boxes,",
+          tests,"terminal boxes, all 18 second-row cuts strict.",flush=True)
+
+
+def fresh_terminal(*,old_second=None):
     from itertools import permutations
     fresh_terminal_symbolics()
     base=Path(__file__).resolve().parent
     provider=run_path(str(base/"sdirk16-affine-linked-terminal-one-old-a-exclusion.py"))
     u,_,Ball,_=provider["setup"](1536)
+    if old_second=="complementary":
+        return fresh_terminal_complementary_old_second(u,Ball)
+    if old_second=="affine-exceptions":
+        return fresh_terminal_affine_old_second_exceptions(u,Ball)
     one,zero,peval,sep,margin,hull,add,mul,scale,sub,quo,M,mu,cover,tighten=(
         u[k]for k in ("one","zero","peval","sep","margin","hull","add","mul",
                       "scale","sub","quo","M","mu","cover","tighten"))
@@ -173,9 +386,13 @@ def fresh_terminal():
               len(ordinary),"+",len(base_cuts),"both third rows cut.",flush=True)
 
 
-if __name__=="__main__" and argv[1:]==["--fresh-terminal"]:
-    fresh_terminal()
-    raise SystemExit
+if __name__=="__main__" and len(argv)==2:
+    mode={"--fresh-terminal":None,
+          "--fresh-terminal-complementary-old-second":"complementary",
+          "--fresh-terminal-affine-old-second-exceptions":"affine-exceptions"}
+    if argv[1] in mode:
+        fresh_terminal(old_second=mode[argv[1]])
+        raise SystemExit
 
 ap=run_path(str(Path(__file__).resolve().parent/"sdirk16-nonsparse-affine-old-pair.py"))
 p=ap["p"]

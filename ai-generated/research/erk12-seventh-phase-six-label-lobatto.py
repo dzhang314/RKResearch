@@ -925,6 +925,188 @@ def two_escape_proper_sole_local_repeat():
 if '--two-escape-proper-sole-local-repeat' in _host_args:
     two_escape_proper_sole_local_repeat()
 
+
+def two_escape_proper_sole_local_distinct():
+    """Exact tail recovery and the double-anchor root pair in the measured proper phase."""
+    from itertools import permutations,combinations
+    from math import prod
+    p = None
+    RR = None
+    G2 = None
+
+    def setup(pr, roots):
+     nonlocal p,RR,G2
+     p=pr
+     RR=tuple(x for x in range(p) if (132*x**5-330*x**4+300*x**3-120*x*x+20*x-1)%p==0)
+     assert 132%p and RR==roots and all(x not in (0,1) for x in RR)
+     G2=add(mul([1,-1],deriv(D)),[-z for z in D])
+    iv=lambda x:pow(x%p,-1,p)
+    Dp=lambda x:660*x**4-1320*x**3+900*x*x-240*x+20
+    Bdens=lambda x,a:x*x*(5*a*a-6*a*x+2*x*x)
+    def mul(a,b):
+     c=[0]*(len(a)+len(b)-1)
+     for i,u in enumerate(a):
+      for j,v in enumerate(b):c[i+j]=(c[i+j]+u*v)%p
+     return c
+    def add(a,b):return [((a[i] if i<len(a) else 0)+(b[i] if i<len(b) else 0))%p for i in range(max(len(a),len(b)))]
+    def deriv(a):return [a[i]*i%p for i in range(1,len(a))]
+    def ev(a,x):return sum(v*pow(x,i,p)for i,v in enumerate(a))%p
+    def poly(roots):
+     c=[1]
+     for x in roots:c=mul(c,[-x,1])
+     return c
+    def interp(xs,f):
+     R=[0]*len(xs)
+     for z in xs:
+      G=poly([x for x in xs if x!=z])
+      k=f(z)*iv(ev(G,z))%p
+      R=add(R,[k*u for u in G])
+     return R
+    def div(a,r):
+     z=a[1:]
+     for i in range(len(z)-1,0,-1):z[i-1]=(z[i-1]+r*z[i])%p
+     assert (a[0]+r*z[0])%p==0
+     return z
+    D=[-1,20,-120,300,-330,132]
+    def pol(a,marks,params=False):
+     J=poly([x for x in RR if x!=a])
+     if len(marks)==1:
+      A,B=1,marks[0]-1
+     else:
+      v,w=marks
+      n=(v+w-a)*iv(v*w)%p
+      H=132*a*ev(J,a)%p
+      t=a*n-1
+      A,B=t-H,H-t*(1-a)
+     P1=deriv(deriv(mul([1,-3,3,-1],J)))
+     P2=add(deriv(deriv(mul([1,-2,1],J))),[2*ev(J,1)*z for z in G2])
+     P=add([A*z for z in P1],[B*z for z in P2])
+     return (P,J,A,B) if params else P
+
+    def val_at(xs, fun, x):
+     return ev(interp(xs,fun),x)
+
+    def tail_checks():
+     setup(1277,(340,561,639,717,938))
+     prod_early=prod((g+1-2*a)%p for a,g in permutations(RR,2))%p
+     assert prod_early
+     out1,out2=[],[]
+     for a,u,t,v,y in permutations(RR):
+      P=pol(a,(y,))
+      m2,m3=[sum(z*iv(i+1+j)for i,z in enumerate(P))%p for j in (2,3)]
+      e=(y-a)*m3*iv(3*y*m2-m3)%p
+      q=a*iv(1+(1-a*iv(u))*(1-a*iv(t)))%p
+      assert e not in (0,1,q,*RR) and q not in (0,1,*RR)
+      q0=lambda x:x*(6*x*x-15*a*x+10*a*a)%p
+      def eq(L):
+       H=val_at([u,t,v],lambda x:L(x)*q0(x)*iv((x-a)*(x-e)),y)
+       chi=L(e)*(e-q)*iv((e-u)*(e-t))%p
+       return ((y-a)*(y-q)*(y-e)*H-q0(y)*(L(y)*(y-q)-chi*(y-u)*(y-t)))%p
+      co,ca=eq(lambda x:1),eq(lambda x:x-a)
+      b=eq(lambda x:x)*iv(co)%p
+      assert b not in RR
+      out1.append((co,ca,*advanced(P,a,b,poly([q,e]))))
+     for a,u,t,v,w in permutations(RR):
+      P,J,A,B=pol(a,(v,w),params=True)
+      n=(v+w-a)*iv(v*w)%p
+      q=a*iv(1+(1-a*iv(u))*(1-a*iv(t)))%p
+      C=add([-a*A,(2-a)*A],[iv(1-a)*B*z for z in [a*a-a,2-3*a,1]])
+      cq,c0=ev(C,q),C[0]
+      denominator=((1-q*n)*cq-c0*ev(J,q)*iv(J[0]))%p
+      r=-q*(q-a)*cq*iv(denominator)%p
+      T=[r,-(a+n*r),1]
+      Z=add(mul(T,C),[-r*c0*z*iv(J[0])for z in J])
+      assert c0*cq%p and ev(Z,0)==ev(Z,q)==ev(Z,a)==0
+      b=(-Z[3]*iv(Z[4])-a-q)%p
+      za=ev(deriv(Z),a)
+      out2.append((Z[4]%p,za,*advanced(P,a,b,T)))
+     products=lambda rows: tuple(prod(xs)%p for xs in zip(*rows))
+     assert len(out1)==len(out2)==120
+     a1,a2=products(out1),products(out2)
+     assert (prod_early,a1,a2)==(614,(93,281,949,594,640),(594,339,1139,612,1117))
+     print("proper distinct tail p1277:",prod_early, len(out1),a1,len(out2),a2)
+
+    def advanced(P,a,b,T):
+     Y=lambda x:Bdens(x,a)*ev(P,x)*iv((1-x)**2*Dp(x))%p
+     C=interp(RR[:4],Y)
+     assert ev(C,RR[4])==Y(RR[4])
+     vals=lambda z:ev(T,z)*ev(C,z)%p
+     return vals(b),vals(1),prod(vals(g) for g in RR)%p
+
+    from functools import lru_cache
+    from sympy import Poly, symbols
+
+    def reflected(P):
+     out=[0]
+     for x in P[::-1]:
+      out=add(mul(out,[1,-1]),[x])
+     while len(out)>1 and not out[-1]:
+      out.pop()
+     return out
+
+    def head_checks():
+     setup(1277,(340,561,639,717,938))
+     t=symbols("t")
+     pp=lambda a:Poly(sum(x*t**i for i,x in enumerate(a)),t,modulus=p)
+     out=[]
+     for k in (1,2):
+      vals=[]
+      for a in RR:
+       for marks in combinations([x for x in RR if x!=a],k):
+        P=pol(a,marks)
+        P0=reflected(P)
+        assert not P0[0] and P0[1]%p
+        value=lambda x:Bdens(x,a)*ev(P,x)*iv((1-x)**2*Dp(x))%p
+        B3=interp(RR[:4],value)
+        assert ev(B3,RR[4])==value(RR[4]) and B3[-1]
+        mod=pp(B3).monic()
+        zero,one,xi=pp([0]),pp([1]),pp([1,-1])
+        def M(x,y):return (x*y).rem(mod)
+        def E(cs):
+         ans=zero
+         for c in cs[::-1]:
+          ans=M(ans,xi)+pp([c])
+         return ans
+        px=E(P0)
+        den=M(xi,px)
+        assert den.gcd(mod).degree()==0
+        nu=pp([iv(P0[1])])
+        F0=[0]+D
+        mu=M(-E(F0)-M(nu,px),den.invert(mod))
+        num=[pp([x])for x in F0]
+        for i,z in enumerate(P0):
+         num[i]=num[i]+M(pp([z]),nu)
+         num[i+1]=num[i+1]+M(pp([z]),mu)
+        q=num[1:]
+        for i in range(len(q)-1,0,-1):
+         q[i-1]=q[i-1]+M(xi,q[i])
+        assert num[0]+M(xi,q[0])==zero and q[:2]==[zero,zero]
+        f=[M(pp([j]),q[j])for j in range(2,6)]
+        g=[M(pp([2**i]),v)for i,v in enumerate(f)]
+        matrix=[[zero]*i+cs[::-1]+[zero]*(2-i) for cs in (f,g) for i in range(3)]
+        @lru_cache(None)
+        def det(mask):
+         if not mask:
+          return one
+         row=6-mask.bit_count()
+         kept=[j for j in range(6) if mask>>j&1]
+         return sum((M(matrix[row][j],det(mask^(1<<j)))*(-1)**i
+                        for i,j in enumerate(kept)),zero).rem(mod)
+        U=det(63)
+        assert U.gcd(mod).degree()==0
+        vals.append(int(mod.resultant(U))%p)
+      out.extend((len(vals),prod(vals)%p))
+     assert out==[20,694,30,525]
+     print("proper distinct double-anchor p1277:",*out)
+
+
+    tail_checks()
+    head_checks()
+
+
+if '--two-escape-proper-sole-local-distinct' in _host_args:
+    two_escape_proper_sole_local_distinct()
+
 def two_escape_five_critical():
     """Extra first-five checks for the exact-five two-escape proper pole."""
     from sympy import Rational, cancel, expand, factor, rem, resultant

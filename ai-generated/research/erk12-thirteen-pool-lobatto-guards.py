@@ -1338,72 +1338,88 @@ def wholly_raw_terminal(zero_only=False):
               "6 raw17; all unit guards, distinct and repeat tests pass",flush=True)
 
 
+def calibrated_early_rank(Q,p,pattern,*,marker=None,overlaps=None,extra_markers=()):
+    """One split-quartic core for the actual early head/repeated-label tests."""
+    global prime, modulus
+    assert s.isprime(p) and Q.get_modulus()==p
+    assert Q.degree()==4 and Q.eval(0)%p and Q.gcd(Q.diff()).is_one
+    fs=Q.factor_list()[1]
+    assert tuple(f.degree() for f,k in fs)==pattern
+    prime=p
+    ext=[f.monic() for f,k in fs if f.degree()>1]
+    assert len(ext)<=1
+    modulus=[0,1] if not ext else [int(c)%p for c in ext[0].all_coeffs()[::-1]]
+    zeros=[]
+    for f,k in fs:
+        assert k==1
+        if f.degree()==1:
+            zeros.append(-E(int(f.nth(0)))/E(int(f.nth(1))))
+        else:
+            z=E([0,1])
+            for _ in range(f.degree()):
+                zeros.append(z)
+                z=z**p
+    assert len(zeros)==len({z.v for z in zeros})==4 and all(zeros)
+    q=[E(int(Q.nth(i))) for i in range(5)]
+    assert all(not ev(q,z) for z in zeros)
+    def rem(t):
+        r=div(t,q)[1]
+        return r+[E()]*(4-len(r))
+    J=rem([E()]+[u/(i+2) for i,u in enumerate(q)])
+    D=rem([E(c) for c in (-1,20,-120,300,-330,132)])
+    def det(C):
+        return (C[0][0]*(C[1][1]*C[2][2]-C[1][2]*C[2][1])
+                -C[1][0]*(C[0][1]*C[2][2]-C[0][2]*C[2][1])
+                +C[2][0]*(C[0][1]*C[1][2]-C[0][2]*C[1][1]))
+    def head(A,B):
+        r=B/A
+        # A^5 F_r(X/A)/X.
+        return [E(),30*r*A**3,(-60*r-20)*A**2,(30*r+45)*A,E(-24)]
+    if overlaps is not None:
+        rhos=[E()]+zeros if overlaps=="all" else [E(r) for r in overlaps]
+        assert all(not r or not ev(q,r) for r in rhos)
+        # Invisible pole markers need not be roots of the fifth model.
+        rhos += [E(r) for r in extra_markers]
+        receipts=[]
+        for rho in rhos:
+            count=0
+            prod=E(1)
+            for A,B,S in itertools.permutations(zeros,3):
+                V=rem(mul([-rho,E(1)],head(A,B)))
+                k=det([[ev(J,i),ev(D,i),ev(V,i)] for i in (A,B,S)])
+                assert k
+                count+=1
+                prod*=k
+            receipts.append((count,prod.v))
+        return receipts
+    assert marker is not None and not extra_markers
+    count=0
+    for A,B in itertools.permutations(zeros,2):
+        V=rem(mul([E(-marker),E(1)],head(A,B)))
+        assert any(det([[J[i],D[i],V[i]] for i in I])
+                   for I in itertools.combinations(range(4),3))
+        count+=1
+    return count
+
+
 def proper_charged_twelve_living_origin(early_overlap=False):
     """Small evaluations/ranks at the five already audited pole places."""
-    global prime, modulus
     X=s.symbols("X")
     H=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4))).inv()
     cases=[(43,10,15,30,(1,1,2)),(631,327,602,7,(1,1,2)),
            (53,36,26,39,(1,3)),(41,16,23,29,(1,1,2)),(23,4,20,7,(4,))]
     for p,a,d,want,pattern in cases:
-        assert s.isprime(p)
         R=H*s.Matrix([s.Rational(1-d,3*a),1,2*a,s.Rational(10,3)*a*a,5*a**3])
         def red(w):return int(w.p)*pow(int(w.q),-1,p)%p
         Q=s.Poly(sum(red(v)*(1-X)**i for i,v in enumerate(R)),X,modulus=p)
-        assert Q.degree()==4 and Q.eval(0)%p and Q.gcd(Q.diff()).is_one
         assert (1-a)*Q.eval(1-a)%p==want!=0
-        fs=Q.factor_list()[1]
-        assert tuple(f.degree() for f,k in fs)==pattern
-        prime=p
-        ext=[f.monic() for f,k in fs if f.degree()>1]
-        assert len(ext)<=1
-        modulus=[0,1] if not ext else [int(c)%p for c in ext[0].all_coeffs()[::-1]]
-        zeros=[]
-        for f,k in fs:
-            assert k==1
-            if f.degree()==1:
-                zeros.append(-E(int(f.nth(0)))/E(int(f.nth(1))))
-            else:
-                z=E([0,1])
-                for _ in range(f.degree()):
-                    zeros.append(z)
-                    z=z**p
-        assert len(zeros)==len({z.v for z in zeros})==4 and all(zeros)
-        q=[E(int(Q.nth(i))) for i in range(5)]
-        assert all(not ev(q,z) for z in zeros)
-        def rem(t):
-            r=div(t,q)[1]
-            return r+[E()]*(4-len(r))
-        J=rem([E()]+[u/(i+2) for i,u in enumerate(q)])
-        T=rem([E(c) for c in (-1,20,-120,300,-330,132)])
-        def det(C):
-            return (C[0][0]*(C[1][1]*C[2][2]-C[1][2]*C[2][1])
-                    -C[1][0]*(C[0][1]*C[2][2]-C[0][2]*C[2][1])
-                    +C[2][0]*(C[0][1]*C[1][2]-C[0][2]*C[1][1]))
-        def head(A,B):
-            r=B/A
-            # A^5 F_r(X/A)/X.
-            return [E(),30*r*A**3,(-60*r-20)*A**2,(30*r+45)*A,E(-24)]
         if early_overlap:
-            count=0
-            for A,B,S in itertools.permutations(zeros,3):
-                F=head(A,B)
-                for rho in [E()]+zeros:
-                    V=rem(mul([-rho,E(1)],F))
-                    assert det([[ev(J,i),ev(T,i),ev(V,i)] for i in (A,B,S)])
-                    count+=1
-            assert count==120
+            assert sum(n for n,_ in calibrated_early_rank(Q,p,pattern,overlaps="all"))==120
             print(p,a,d,"all 120 early-overlap determinants nonzero",flush=True)
-            continue
-        count=0
-        for A,B in itertools.permutations(zeros,2):
-            F=head(A,B)
-            V=rem(mul([E(a-1),E(1)],F))
-            assert any(det([[J[i],T[i],V[i]] for i in I])
-                       for I in itertools.combinations(range(4),3))
-            count+=1
-        assert count==12
-        print(p,a,d,want,"all 12 ordered pairs have rank three",flush=True)
+        else:
+            assert calibrated_early_rank(Q,p,pattern,marker=1-a)==12
+            print(p,a,d,want,"all 12 ordered pairs have rank three",flush=True)
+
 
 def repeat_mass_polynomial(a,r):
     """The actual first marked mass constraint at a mixed 11/12 repeat."""
@@ -1769,7 +1785,23 @@ def proper_repeat_final(a,f,r,y,F0,K,IM):
     print("one raw checkpoint: norms 364/392, gcd256 irreducible p31, p53 (3,14,38), actual fifth quadratics and living determinant pass",flush=True)
 
 
-def numerical_zero_twelve_taps():
+def proper_eleven_pool_exceptions():
+    """One true overlap/invisible head test at each sealed proper repeat place."""
+    x=s.symbols("x")
+    IM=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4))).inv()
+    for p,a,r,want in [(23,8,15,-2),(53,3,14,3)]:
+        f=a*r%p
+        inv=lambda c:pow(int(c)%p,-1,p)
+        mv=[-(a-2*f)*(a*a+2*a*f-2*f*f),-a*f*(a*a-10*a*f+6*f*f),
+            2*a*a*f*f*(7*a-4*f),10*a**3*f*f*(2*a-f),5*a**4*f*f*(5*a-2*f)]
+        q=s.Poly(sum(int(c.p)*inv(c.q)*(1-x)**i for i,c in enumerate(IM*s.Matrix(mv))),x,modulus=p)
+        assert q.eval(1-a)==want!=0
+        receipt=calibrated_early_rank(q,p,(1,3),overlaps="all",extra_markers=(1-a,))
+        assert [n for n,_ in receipt]==[24]*6
+        print(p,a,f,want,"144 actual-first-three determinant residues",flush=True)
+
+
+def numerical_zero_twelve_taps(also_eleven=False):
     """Actual normalized quartic and common early test at the zero pole."""
     z,d,mu,r,g,x,e=s.symbols("z d mu r g x e")
     L0=lambda z:z**6+36*z**5+225*z**4+400*z**3+225*z*z+36*z+1
@@ -1829,24 +1861,33 @@ def numerical_zero_twelve_taps():
     G=N[0].gcd(N[1]).gcd(N[2]).exquo(s.Poly(d**12,d))
     G=G.clear_denoms(convert=True)[1].primitive()[1]
     assert G.degree()==12 and [(q.degree(),k) for q,k in G.factor_list()[1]]==[(12,1)]
-    p,dd,mm=23,5,1
-    select(G,p,dd,10)
-    rows=[s.Poly(v.as_expr().subs(d,dd),mu,modulus=p) for v in Q]
-    assert max(v.degree() for v in rows)==3
-    G=rows[0]
-    for v in rows[1:]: G=G.gcd(v)
-    assert G==s.Poly(mu-mm,mu,modulus=p)
-    Kb=red(K.subs({d:dd,mu:mm}),z,p)
-    lv,dv,zv=[red(P,z,p).rem(Kb) for P in (L0(z),D0(z),z*D0(z))]
-    A=s.Matrix([[dv.nth(i),zv.nth(i)] for i in (0,1)])
-    c=-A.adjugate()*s.Matrix([lv.nth(i) for i in (0,1)])*pow(int(A.det())%p,-1,p)
-    l0,l1=[int(x)%p for x in c]
-    assert (l0,l1)==(15,9)
-    K2=red(L0(z)+(l0+l1*z)*D0(z),z,p).exquo(Kb)
-    H2=red(s.cancel((1-x)**2*K2.as_expr().subs(z,-x/(1-x))),x,p)
+    def raw_place(p,dd,mm,lead,affine):
+        select(G,p,dd,lead)
+        rows=[s.Poly(v.as_expr().subs(d,dd),mu,modulus=p) for v in Q]
+        assert max(v.degree() for v in rows)==3
+        root=rows[0]
+        for v in rows[1:]: root=root.gcd(v)
+        assert root==s.Poly(mu-mm,mu,modulus=p)
+        Kb=red(K.subs({d:dd,mu:mm}),z,p)
+        lv,dv,zv=[red(P,z,p).rem(Kb) for P in (L0(z),D0(z),z*D0(z))]
+        A=s.Matrix([[dv.nth(i),zv.nth(i)] for i in (0,1)])
+        c=-A.adjugate()*s.Matrix([lv.nth(i) for i in (0,1)])*pow(int(A.det())%p,-1,p)
+        l0,l1=[int(x)%p for x in c]
+        assert (l0,l1)==affine
+        K2=red(L0(z)+(l0+l1*z)*D0(z),z,p).exquo(Kb)
+        return red(s.cancel((1-x)**2*K2.as_expr().subs(z,-x/(1-x))),x,p)
+    p,dd=23,5
+    H2=raw_place(p,dd,1,10,(15,9))
     assert H2==red(11*x*x+5*x-6,x,p) and all(not H2.eval(j) for j in (11,22))
     assert early(p,dd,(11,22),11)==[e-9,10*e-10,9,1]
     print("numerical-zero both raw: degree12 p23, raw-fifth linear gcd and both living-fifth minors",flush=True)
+    if also_eleven:
+        H2=raw_place(61,27,2,13,(23,47))
+        assert H2==red(29*x*x+5*x+14,x,61) and all(not H2.eval(j) for j in (52,53))
+        q=red(sum(P4[j].subs(d,27)*(1-x)**j for j in range(5)),x,61)
+        assert [j for j in range(61) if not q.eval(j)]==[18,50,52,53]
+        assert calibrated_early_rank(q,61,(1,1,1,1),overlaps=(52,53))==[(24,(24,)),(24,(28,))]
+        print("numerical-zero eleven pools, both raw: p61 two early-overlap groups of 24",flush=True)
 
     # Mixed taps, and one raw checkpoint.
     T=primitive(d*r*r+d*d-(10*d*d-16*d+140)*r,r,d)
@@ -1880,6 +1921,20 @@ def numerical_zero_twelve_taps():
     fwd=-gg*pow(1-gg,-1,p)%p
     assert fwd==2 and early(p,dd,(fwd,),11)==[-4*e*e+5*e-2,-e*e-5*e-4,5]
     print("numerical-zero mixed, both live checkpoints: degree44 p13, both actual fifth tests",flush=True)
+    if also_eleven:
+        q=red(sum(P4[j].subs(d,dd)*(1-x)**j for j in range(5)),x,p)
+        assert q==red((x-2)*(x**3+6*x*x-x+5),x,p)
+        assert calibrated_early_rank(q,p,(1,3),overlaps=(fwd,))==[(24,(5,0,0))]
+        Q=s.Poly(-repeat_mass_polynomial(1,r)/2,r)
+        assert Q==s.Poly(1332*r**6-4312*r**5+5578*r**4-3675*r**3+1494*r*r-217*r+10,r)
+        sturm=[s.Poly(f,r) for f in s.sturm(Q.as_expr(),r)]
+        ds=[f.degree() for f in sturm]
+        plus=[s.sign(f.LC()) for f in sturm]
+        minus=[(-1)**k*a for k,a in zip(ds,plus)]
+        assert ds==list(range(6,-1,-1)) and all(plus)
+        assert plus==[1,1,1,-1,1,1,-1] and minus==[1,-1,1,1,1,-1,-1]
+        assert sum(a!=b for a,b in zip(plus,plus[1:]))==sum(a!=b for a,b in zip(minus,minus[1:]))==3
+        print("numerical-zero eleven pools: p13 mixed early-overlap 24; repeat Sturm 3/3",flush=True)
 
 
 import sys
@@ -1905,6 +1960,13 @@ elif sys.argv[1:]==["proper-uncharged-twelve-repeat"]:
     zero_legendre(repeat_mass=True)
 elif sys.argv[1:]==["numerical-zero-twelve-taps"]:
     numerical_zero_twelve_taps()
+elif sys.argv[1:]==["numerical-zero-eleven-pools"]:
+    numerical_zero_twelve_taps(also_eleven=True)
+elif sys.argv[1:]==["proper-eleven-pools"]:
+    proper_eleven_pool_exceptions()
+elif sys.argv[1:]==["eleven-effective-pools"]:
+    proper_eleven_pool_exceptions()
+    numerical_zero_twelve_taps(also_eleven=True)
 else:
     earlier_unit()
     zero_legendre()

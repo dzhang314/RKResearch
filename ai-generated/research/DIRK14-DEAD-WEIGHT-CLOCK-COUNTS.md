@@ -17494,31 +17494,8 @@ weighted read is the negative of that. This gives the old
 cancellation at \(\theta\). The unchanged §18.44 norm excludes
 these ordinary \(L_1,L_2\) profiles.
 
-**One global omission \(y\).** There are five active clock
-lines \(D_0\); the sixth cannot be all of \(D_0\) by the
-invariant guard. Thus the rooted square in \(D_0\) is already
-in \(d\mathcal P_3\), giving the scalar cyclic test if the
-forward fifth is cyclic (the fourth follows by advancement).
-Otherwise take a true fifth \(f\notin D_0\), since a degree-three
-multiplier within \(D_0\) cannot advance within the sixth
-intersection \(d\mathcal P_3\). Then \(V=F_6^+=d\mathcal P_3+
-\mathbb R f\), \((C-\theta)f\in d\mathcal P_3\) for some scalar
-\(\theta\), and \(V+CV=d\mathcal P_4+\mathbb R f\) has dimension
-six. The four distinct proper strict silent sites are \(T\)
-and \(y\); take the first three with zero \(f\)-read. By the
-six known seventh directions their genuine seventh trace has
-rank at most one.
-
-On the cut through the last selected row, use the degree-six
-hull family \(X\prod_{j\ {\rm selected}}(X-c_j)\mathcal P_2\).
-At the possible sole earlier exceptional silent site use a
-multiple of the actual \(f\) to match its input. Matching all
-remaining active sites by \(d\mathcal P_3\) costs at most one
-linear condition (at most five distinct active clocks, each
-with its actual nonzero cube). This matches every physical
-input. Its compensated seventh gives at least two independent
-primitive traces at the selected three by the double-root
-injection, contradiction.
+**One global omission \(y\).** Apply §18.50a's position-free
+uniform five-label exclusion.
 
 The [shared runner](dirk14-six-proper-current-repeat-replay.py)
 mode \(\texttt{--physical-eleven-four-varied-uniform}\) reuses
@@ -17528,6 +17505,54 @@ marked columns. At 100931 all 720 roles give products
 monomial roots and degree-six quotient norm. All old modes
 are unchanged. The analytic factor orders above precede the
 §13 split lift; no real chart is inferred from a modular gcd.
+
+### 18.50a. Five global cubic labels force the cyclic fifth
+
+Keep the exact six-proper live-origin mask of §18 and suppose the
+forward cubic \(d\) has exactly five global numerical labels. Put
+\(D_0=\bigoplus_x\mathbb R d_x\) on those five labels. By §3 the true
+sixth cannot equal this clock-invariant space, so
+\(F_6^+\cap D_0=d\mathcal P_3\). A fifth in \(D_0\) and its clock
+advance are both in \(d\mathcal P_3\), hence its multiplier has
+degree at most two on the five active labels.
+
+If a true fifth \(f\notin D_0\) exists, then
+\(F_6^+=d\mathcal P_3+\mathbb R f\) and
+\((C-\theta)f=dq_3(C)\). Use §18.47's actual proper zero-total reverse
+space \(W\) whose dead reads kill the five \(d_x\). Its dimension is
+seven, it is clock-invariant, and it contains \(F_6^-\) by the five
+genuine mixed moments. All forward fifths are dead, so a fifth
+annihilates \(W\) precisely when it lies in \(D_0\). Off \(\theta\)
+the clock equation makes every block of \(f\) proportional to
+\(d_x\). Thus \(f|_W\) is a nonzero **one-clock functional**, though
+its original vector need not be clock-local. Its kernel in \(W\)
+is invariant of dimension six. The actual \(5+6\) and \(5+7\)
+pairings put \(F_6^-+YF_6^-\) in this kernel. Section 3 forces
+equality and forbids this invariant enlargement. Therefore
+\(F_5^+=d\mathcal P_2,\ F_4^+=d\mathcal P_1\).
+
+If every fibre has at most one nonzero cube value, the original
+square lies in \(D_0\), so \(d^2=d h(C)\) with \(\deg h\le3\).
+The first five proper rows are distinct and active. Before them
+a first silent new clock fails the §18.50 seeded first-clean tests;
+a silent repeat can be sheared to the first active seedless tied raw
+of §18.23. An equal active repeat instead gives a fifth-clean
+zero-seed row. Its genuine moments through degree four kill all
+earlier taps, since there are at most four prior distinct proper
+seeds and literal zero, and its own diagonal multiplies zero seed.
+This contradicts the full word rank. These are causal changes of
+the actual word flag, not new rooted assertions.
+
+Section 18.50's scalar cyclic test now applies at the first five
+actual proper rows, using the same 720-role monomial-deflated norm.
+The only removed parameters have \(h\) a nonzero multiple of
+\(X^m\), \(m=1,2,3\). At the first proper silent row, the true
+fourth/fifth reads of the discrepancies vanish, and the inputs
+\(h(C)\mathbf1-d\) and its clock mark vanish strictly earlier.
+The actual diagonal would have to be both \(x/(m+1)\) and
+\(x/(m+2)\). Thus the uniform global-five slice is impossible,
+without a receiver-position, repetition, \(M\), or \(\kappa\)
+assumption in this exact mask.
 
 ### 18.51. The physical-eleven cubic cofactor must vanish
 
@@ -17798,47 +17823,8 @@ from \(x,a\). Its cube is zero and its actual \(Nv\)-read is nonzero
 by the degree-two cardinal tap into physical 19. Both changes
 preserve those original early reads. This is a contradiction.
 
-**Uniform nonzero values.** Put \(D_0=\bigoplus_{x\in D}\mathbb R d_x\).
-The invariant guard of §3 gives \(F_6^+\ne D_0\), so
-\(F_6^+\cap D_0=d\mathcal P_3\). In particular the original square
-is \(d h(C)\) for a cubic-or-lower \(h\), since it belongs to \(D_0\)
-by uniformity.
-
-There is no genuine one-clock fifth \(e\notin D_0\). Such an \(e\)
-is dead and a nonzero functional on \(W\); its six-dimensional
-kernel there is clock-invariant. The true \(5+6\) and \(5+7\) pairings
-put \(F_6^-+YF_6^-\) in that kernel, hence equal to it by §3,
-contrary to the same invariant-enlargement guard.
-
-A true fifth in \(D_0\) and its clock shift lie in \(d\mathcal P_3\),
-so its multiplier has degree at most two on the five active labels.
-If the fifth is noncyclic, take its actual \(f\notin D_0\) and
-\((C-\theta)f=dq_3(C)\). Outside \(S\) this would put \(f\) in
-\(D_0\); at \(\theta\in D\) an active cube forces \(q_3(\theta)=0\).
-Subtracting \(d[q_3/(X-\theta)](C)\), a true fifth, would then give
-the forbidden single-clock line. Thus \(\theta=a\). Its only
-input through the actual receiver is the pure-zero current,
-and the literal origin is pure-zero. On \(D\) the actual
-\(\beta\)-cubic pools are \(\eta/P_D'\) for \(M=\eta(X-a)\).
-Consequently the paid \(\beta f=0\) gives
-\[
- 0=\eta\sum_{x\in D}\frac{q_3(x)}{(x-a)P_D'(x)}
-   =-\eta\,q_3(a)/P_S'(a).
-\]
-The same true fifth subtraction gives a forbidden one-clock
-fifth at \(a\). Thus the actual fourth and fifth are cyclic.
-
-Apply the scalar \(h\) test of §18.50. Its first-five chronology
-uses the same first-silent (seeded or tied seedless) guards as
-above. If an equal active repeat came first, subtracting its earlier
-mate instead gives a fifth-clean zero-seed row. Its five true scalar
-moments kill every earlier tap, since the preceding seeds are
-distinct and there are at most five of them including zero.
-This would be a zero word row, so the first five proper sites
-are distinct and active. The same 720-role monomial-deflated
-norm and actual first-silent diagonal contradiction now exclude
-the cyclic case. This reuse does not require an old active
-receiver copy or a new replay.
+**Uniform nonzero values.** Section 18.50a excludes the uniform
+five-label case, without using any current-clock copy or pool.
 
 Together these omissions and the globally active case exclude a
 unique-through-twelve \(a\) with \(M\ne0\) in this exact mask only.

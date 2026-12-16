@@ -1255,6 +1255,99 @@ gcds are \(1,a+23,1\); at \(e=52,\ a=-23\) the integral
 pencil read \(N\) has residue 23, impossible. This covers every
 extension of the chosen place, not just one assignment.
 
-With a distinct fourth, a repeat at either of the first two
-labels or a fresh fifth remains open. The fourth-repeat
-branch likewise is not disposed of by this fifth test.
+#### A repeat of either first label is also impossible
+
+In the same distinct-first-four comparison, now name those labels
+\(1,r,s,d\) and the fifth \(e\). Set \(H=JF\),
+\(q=(X-s)(X-d)\), \(Q_5=X(X-1)(X-r)q\), \(\mu=-1/Q_5'(1)\).
+The secant \(kq(1)+r^2q(r)=0\) gives a true Hermite representative
+\(P_H=H+\mu XQ_5\) of \(H-Bv=(JF-BF)+Bw\). The representative
+of the genuine terminal pure is \(P_T=T+L_TQ_5\) with \(L_T\)
+affine: the first four reads agree, and both models vanish at
+zero. Its zero derivative there gives \(L_T(0)=1/Q_5'(0)\).
+
+For either representative \(P\), interpolate \(P'/F'\) affinely
+at \(s,d\), writing the interpolant as \(I_P\); both denominators
+are nonzero by the half-clock theorem. At the fifth the actual two
+\(F'\)-taps at \(s,d\) have sums \(v_5,ev_5\) respectively without and
+with the clock mark, by the same paid commuting identities. Therefore
+\((BP')_5=v_5 I_P(e)\). Since \(v\) vanishes through four,
+the fifth reads of the two pures really are \(H(e),T(e)\):
+\[
+ \mu eQ_5(e)=v_5 I_{P_H}(e),\qquad
+ L_T(e)Q_5(e)=v_5 I_{P_T}(e).
+\]
+For a fresh fifth these earn \(v_5 I_{P_H}(e)\ne0\) and the
+degree-at-most-two condition \(\mu e I_{P_T}(e)-L_T(e)I_{P_H}(e)=0\)
+on the remaining pencil, not a further exclusion.
+
+For a repeat \(e=1\) or \(r\), unlike heads give \(v_5\ne0\).
+Thus both affine interpolants vanish at \(e\). Put \(u=sd/r\)
+and \(W=Q+1\); the paid secant gives
+\[
+ q=X^2-[(rQ+1)u+Q+r]X/W+ru,\qquad
+ \mu=W/[(r-1)^2(u-1)].
+\]
+Here \(u\ne0,1\) by distinct nonzero labels (at \(u=1\), the
+roots would be \(1,r\)). Let \(G\) be the determinant of the
+two remainders of \(P_H'\) and \((X-e)F'\) modulo \(q\);
+\(I_{P_H}(e)=0\) makes it zero. From
+\(L_T(0)=1/(r^2u)\), the two first derivative equations for
+\(P_T\), and \(rQ_5'(r)=kQ_5'(1)\), the true terminal equation is
+\[
+ P=uW[T'(r)-kT'(1)]+Q(r-1)^3(u-1)=0.
+\]
+
+The equal-read kernel of the repeated pair is two-dimensional
+in the true sixth pure space by the unlike heads. It contains
+\(H-Bv,(C-e)w\), independently because \(H(e)\ne0\)
+(\(H(1)=r,\ H(r)=r^4(2r^2-6r+5)\)) and the latter is zero
+at \(e\) but nonzero at the other first label \(f\).
+The terminal pure is in this same kernel. Thus
+\[
+ (f-e)F(f)[TH(e)-HT(e)]
+       -[T(f)H(e)-H(f)T(e)](X-e)F
+\]
+vanishes at \(s,d\). Divide by its exact factor \(X(X-1)(X-r)\);
+the two coefficients \(M_0,M_1\) of the remainder modulo \(q\)
+must vanish. These are genuine pure-read equations, not additional
+scalar order assumed for the comparison.
+
+The [same exact replay](../erk12-seventh-phase-nonlobatto-pencil.py)
+takes primitive numerators and strips only factors of
+\(a,r,r-1,u,u-1,Q,W,2r-1\) from the displayed polynomials.
+Project \(M_j\) against \(P\) in \(a\), then against \(G\) in
+\(u\), again removing only factors from that list. They are
+all genuinely nonzero, including \(Q,W>0\) and \(2r-1\ne0\)
+by the half-clock exclusion. Specialized degree loss does not
+invalidate the necessary formal resultant equations.
+For \(e=1\) the degrees are \(99,129\), with irreducible gcd
+\(\Phi_{69}\); for \(e=r\), they are \(114,144\), with gcd
+\((2r^2-6r+5)^5\Phi_{74}\), \(\Phi_{74}\) irreducible. The
+quadratic has discriminant \(-4\), hence no real root.
+
+For each irreducible factor use the same prime 29, retaining
+its full degree. Its simple root supplies a Hensel place of
+every candidate \(r\), just as in the later-repeat test.
+The \(u\)-quadratic leader and all three degree-five \(a\)-leaders
+are units in the following residues:
+\[
+\begin{array}{c|r|r|r|c|c}
+ e&r&\operatorname{lc}G&u&
+ (\operatorname{lc}P,\operatorname{lc}M_0,\operatorname{lc}M_1)&
+ \text{monic gcd in }a\\ \hline
+ 1&10&3&6&(8,8,12)&1\\
+ 1&10&3&26&(25,3,26)&a+1\\
+ r&16&27&5&(9,20,10)&a-5\\
+ r&16&27&8&(26,12,23)&1
+\end{array}
+\]
+Thus both \(u,a\) are integral there. The actual homogeneous
+pencil interpolated at \(a,ar\) is divisible by the monic \(q\).
+For the two candidate residues \((r,u,a)=(10,26,-1),(16,5,5)\)
+its constant and linear remainder coefficients are respectively
+\((2,24),(20,8)\) modulo 29. Neither pair vanishes. This exhausts
+extensions of the chosen places, not just sampled parameter tests.
+
+**Hence the fifth label is fresh if the first four are distinct
+in this paired chart.** The fourth-repeat chart is not addressed.

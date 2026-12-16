@@ -532,3 +532,118 @@ def paired_repeat_fifth():
 
 
 paired_repeat_fifth()
+
+# Actual fifth repeats one of the first two after four distinct labels.
+def paired_repeat_first_two():
+    import sympy as s
+
+    X,a,r,u=s.symbols("X a r u")
+    Q=6*r*r-15*r+10
+    W=Q+1
+    S=((r*Q+1)*u+Q+r)/W
+    q=X*X-S*X+r*u
+    F=-24*X**5+(30*r+45)*X**4-(60*r+20)*X**3+30*r*X*X
+    H=s.integrate(F,X)
+    def D5(x):
+        return 132*x**5-330*x**4+300*x**3-120*x*x+20*x-1
+    def L6(x):
+        return 924*x**6-2772*x**5+3150*x**4-1680*x**3+420*x*x-42*x+1
+    T=X*D5(a*X)
+    Q5=X*(X-1)*(X-r)*q
+    mu=W/((r-1)**2*(u-1))
+
+    def prim(f,*gens):
+        p=s.Poly(s.cancel(f).as_numer_denom()[0],*gens,domain=s.QQ)
+        return p.clear_denoms(convert=True)[1].primitive()[1]
+    def strip(f,guards,*gens):
+        f=prim(f,*gens)
+        for guard in guards:
+            g=prim(guard,*gens)
+            while f and f.rem(g).is_zero:
+                f=f.exquo(g)
+        return f.primitive()[1]
+    def remainder(f):
+        # Horner reduction modulo the true monic X^2-SX+ru.
+        p=s.Poly(f,X)
+        c,l=s.S.Zero,s.S.Zero
+        for i in range(p.degree(),-1,-1):
+            c,l=s.cancel(p.nth(i)-r*u*l),s.cancel(c+S*l)
+        return c,l
+
+    R,aa,rr,uu=ring("a,r,u",s.ZZ)
+    K,Uu,Rr=ring("u,r",s.ZZ)
+    guards=[r,r-1,u,u-1,Q,W,2*r-1]
+    def sat(f,gs):
+        for g in gs:
+            while f and not f.rem(g):
+                f=f.exquo(g)
+        return f.primitive()[1]
+
+    Tp=s.diff(T,X)
+    nu=Tp.subs(X,r)-r**3*Q*Tp.subs(X,1)
+    P=strip(u*W*nu+Q*(r-1)**3*(u-1),guards[:-1]+[a],a,r,u)
+    assert tuple(P.degree(x) for x in (a,r,u))==(5,6,1)
+    hp=remainder(s.diff(H+mu*X*Q5,X))
+    rho=2*r*r-6*r+5
+    assert s.discriminant(rho,r)==-4
+
+    prime=29
+    def residue(poly,var,values):
+        return s.Poly(poly.as_expr().subs(values),var,modulus=prime)
+
+    cases=(
+        (s.S.One,r,6,((65,15),(80,15)),(99,129),69,10,3,
+         ((6,(8,8,12),None,()),(26,(25,3,26),-1,(2,24)))),
+        (r,s.S.One,5,((70,15),(85,15)),(114,144),74,16,27,
+         ((5,(9,20,10),5,(20,8)),(8,(26,12,23),None,()))),
+    )
+    for e,f,gr,adegrees,rdegrees,dphi,r0,glead,records in cases:
+        fx=remainder((X-e)*s.diff(F,X))
+        G=strip(hp[0]*fx[1]-hp[1]*fx[0],guards,r,u)
+        assert (G.degree(r),G.degree(u))==(gr,2)
+        he,hf=H.subs(X,e),H.subs(X,f)
+        te,tf=T.subs(X,e),T.subs(X,f)
+        C=X*(X-1)*(X-r)
+        Sf=(f-e)*F.subs(X,f)*(T*he-H*te)-(tf*he-hf*te)*(X-e)*F
+        MM=[strip(h,guards+[a],a,r,u) for h in remainder(s.cancel(Sf/C))]
+        assert all(h.degree(a)==5 and h.degree(u)==2 for h in MM)
+        proj=[]
+        for M,degrees in zip(MM,adegrees):
+            A=R.from_expr(P.as_expr()).resultant(R.from_expr(M.as_expr()))
+            assert (A.degree(0),A.degree(1))==degrees
+            A=sat(A.set_ring(K),[K.from_expr(g) for g in guards])
+            U=K.from_expr(G.as_expr()).resultant(A)
+            proj.append(strip(U.as_expr(),[r,r-1,2*r-1,Q,W],r))
+        assert tuple(f0.degree() for f0 in proj)==rdegrees
+        phi=proj[0].gcd(proj[1]).primitive()[1]
+        if e==r:
+            assert phi.degree()==84
+            phi=phi.exquo(s.Poly(rho**5,r))
+        assert phi.degree()==dphi and phi.is_irreducible
+        fp=residue(phi,r,{})
+        assert fp.degree()==dphi and fp.eval(r0)%prime==0 and fp.diff().eval(r0)%prime
+        gp=residue(G,u,{r:r0})
+        assert gp.degree()==2 and gp.LC()%prime==glead
+        assert [j for j in range(prime) if gp.eval(j)%prime==0]==[row[0] for row in records]
+        for u0,lcs,a0,expected in records:
+            pols=[residue(f0,a,{r:r0,u:u0}) for f0 in [P]+MM]
+            assert all(poly.degree()==5 for poly in pols)
+            assert tuple(int(poly.LC())%prime for poly in pols)==lcs
+            gcd=pols[0].gcd(pols[1]).gcd(pols[2]).monic()
+            assert gcd==s.Poly(1 if a0 is None else a-a0,a,modulus=prime)
+            if a0 is not None:
+                w0=int(W.subs(r,r0))%prime
+                assert w0
+                q0=s.Poly(X*X-int(s.cancel(S.subs({r:r0,u:u0})*W.subs(r,r0)))*pow(w0,-1,prime)*X+r0*u0,
+                          X,modulus=prime)
+                da,db=D5(a0)%prime,D5(a0*r0)%prime
+                la,lb=L6(a0)%prime,L6(a0*r0)%prime
+                N=(1-r0)*da*db*L6(a0*X)-(lb*da*(1-X)+la*db*(X-r0))*D5(a0*X)
+                rem=s.Poly(N,X,modulus=prime).rem(q0)
+                assert tuple(int(rem.nth(i))%prime for i in (0,1))==expected
+                assert any(expected)
+        print(f"repeat {e}: projection {rdegrees}, irreducible {dphi}, p29 r={r0}, all places excluded",
+              flush=True)
+
+
+paired_repeat_first_two()

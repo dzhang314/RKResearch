@@ -174,8 +174,9 @@ def p239_lobatto(test,role):
         def check(h):
             return c+b*h+h*h,-b-h
         C=degree_two(lambda h:pair(a,v,w,*check(h)))
-        D=degree_two(lambda h:test(a,*check(h)))
-        assert len(gcd(gcd(A,C),D))==1
+        # The paid pair equation (6) already excludes both-live checkpoints.
+        # In this substitution J2 would be quartic, not quadratic.
+        assert len(gcd(A,C))==1
         count+=1
     assert count==60
     count=0

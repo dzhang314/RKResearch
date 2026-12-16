@@ -1997,7 +1997,7 @@ exchanging 13/14, \(R_3\) has unit cubic leader.
 Use its unused root \(X\): if its monic coefficients
 are \(1,b,c,d\), then \(q=-b-X,p=c+bX+X^2\)
 for the two raw taps. The exact gcd of that cubic
-with (6),(7) is one. If one of 13/14 is raw, its
+with the quadratic (6) alone is one. If one of 13/14 is raw, its
 clock is the unique actual root of \(R_1\), whose
 slope is a unit in all 120 assignments. Divide
 \(R_3\) by that linear factor to recover the raw tap
@@ -3101,8 +3101,97 @@ integer coefficients.
 
 This is complementary to the preceding
 [one-raw census](#living-origin-and-two-living-taps-no-one-raw-checkpoint-case)
-: here both checkpoints live. The mixed tap inventory with both
-checkpoints living is not treated.
+: here both checkpoints live. The remaining mixed tap inventory is
+excluded below.
+
+## Living origin: one raw tap with two living checkpoints
+
+**Result.** In the real width-19, ordinary order-12, aligned late-localized phase \(\dim E_7=16\) with wholly raw rank-one \(F_5=U+\mathbb Rw\), thirteen effective \(h\)-pools and either the tight or proportional anchored-raw ledger, suppose the literal origin and physical 17 live, 19 is the sole living unit, and the Legendre component is nonzero. If 13 and 14 both live, the mixed placement with one of 11 and 12 raw and the other living is impossible.
+
+### Actual normalized cuts
+
+Use the existing common paid inputs and normalized tap quadratic of the tracked seventh-phase manuscript. Reflect the clock by \(y=1-c\). Its proper living labels here are \(a\) (the 15/16 pole), \(u,t\) (17/18), \(v,w\) (13/14), and \(f\), the single living 11/12 tap. There is no earlier proper living label. The earlier retained \(5,7,8,9,10\) are thus five distinct seeded nonzero raw reads, outside \(U\) pointwise. The other 11/12 tap is raw at \(j\); no order between \(f,j\) is presumed.
+
+Put \(d=\Delta=\rho_v\rho_w\ne0\), \(r=\rho_f\), where \(\rho_y=1-a/y\), and let \(E_i\) be the elementary symmetrics of the four \(\rho\)-labels at \(u,t,v,w\). Every proper clock differs from \(0,1\); the six listed proper labels are distinct. Both taps, including the raw one, are distinct, nonzero and off the pole in the actual chronology. Hence \(a f r\ne0\), and \(\rho_j=d/r\). The true normalized \(Q_T\) gives \(r+d/r=4-20a+20ak_4/d+10d\), with \(k_4=99a^4-165a^3+90a^2-18a+1\). The true \(R_3\)-cubic at \(d/r\), adding \(d/r\) times the cleared first equation, gives
+\[
+\begin{aligned}
+ (1-10r)d^2+r(r-4+20a)d-20ar k_4&=0,\\
+ (E_1-4r-4+20a)d^2+[r(r-E_2+10E_4)-20ak_4]d
+                   +r^2(E_3-5E_4)&=0.
+\end{aligned}
+\]
+This is the same raw-tap normalization as the tracked raw-origin physical tap formula; the origin assumption is not used in the cubic. The actual split of the late quartet into pair products \(d,E_4/d\) also gives
+\[
+ (E_4-d^2)^2(dE_2-E_4-d^2)
+                  -d^2(E_3-dE_1)(E_1E_4-dE_3)=0
+\]
+by expanding the pair sums. This does not divide by \(E_4/d-d\).
+
+The six proper labels are actual roots of \(L_6(y)+\ell(y)D_5(y)\) for affine \(\ell\). As in the tracked mixed proof, use its two known distinct roots \(a,f\) to recover the same four-root polynomial
+\[
+ J(a,f;y)=\operatorname{prim}
+ \frac{(f-a)D_5(a)D_5(f)L_6(y)-
+ [(f-y)L_6(a)D_5(f)+(y-a)L_6(f)D_5(a)]D_5(y)}
+ {(f-a)(y-a)(y-f)}.
+\]
+Coprimality gives \(D_5(a)D_5(f)\ne0\) in characteristic zero. Write
+\((1-Z)^4J(a,f;a/(1-Z))=h_0 Z^4-e_1Z^3+e_2Z^2-e_3Z+e_4\).
+The scalar leader \(h_0=J(a,f;0)\) is nonzero because the four proper clocks are nonzero; hence \(E_i=e_i/h_0\).
+Multiply the first two equations by \(f^2,f^2h_0\), respectively, and the last by \(h_0^3\), calling the results \(A,B,P\). These are polynomial equalities in the actual \(a,f,d\). No claim that \(P_5(f)=0\) is used.
+
+### Exact projective exclusions
+
+Write \(A_2=f(10a-9f)\). If \(A_2=0\), \(f=10a/9\) and the actual linear equation is \((200a-39)d=200ak_4\). At \(200a=39\), \(k_4\ne0\), so this misses no finite solution. The exact substituted numerators of \(B,P\) have guarded degrees 19 and 54 and gcd one. Only \(a,a-1,10a-9,D_5(a),D_5(10a/9),200a-39,k_4\) are removed: the last would give \(d=0\) in this branch.
+
+Keep \(A_2\ne0\). Take \(ld+m=\operatorname{prim}(\operatorname{prem}_d(B,A)/f)\) and \(H=\operatorname{prim}(\operatorname{prem}_d(P,A))\). Both exact pseudo-remainders are linear in \(d\); they vanish at a true root. If \(l=0\) then \(m=0\). Their \(f\)-resultant, up to constant, is
+\[
+ a^{15}D_5(a)^4 k_4(a)^2 H_8(a)U_9(a)S_{86}(a),
+\]
+where subscripts indicate degrees; \(U_9,S_{86},k_4\) are irreducible. The factor \(H_8\) is proportional to
+\[
+ D_5(a)^2 \left((L_6(a)+D_5(a))/(aD_5(a))\right)'.
+\]
+For real \(a\ne0\) off the \(D_5\)-roots this is nonzero: the rational function has a constant polynomial part, no pole at zero, and residues \(-(1-x)\) at its simple proper roots \(x\in(0,1)\), by the shifted Legendre equation. Its derivative is strictly positive.
+
+For the three remaining factors use the exact good places \((p,a,f)=(23,9,9),(23,8,14),(31,7,6)\) respectively. At each the pole factor is degree-preserving, at least one of the \(f\)-polynomials \(l,m\) retains full degree, and their monic gcd is the indicated linear root. This forces \(f\) to reduce as shown; the original \(A,P\) modulo that place have \(d\)-degrees \((2,6),(1,6),(2,6)\) and gcd one. In particular the middle drop is harmless: \(P\) retains its degree and forces \(d\) integral. This is an exclusion of the exact \(l=m=0\) case, not a removed residue divisor.
+
+For \(l\ne0\), form the primitive \(f\)-polynomials
+\[
+ M=\operatorname{prim}\frac{\operatorname{Res}_d(A,ld+m)}
+ {(f-a)(10a-9f)},\qquad
+ N=\operatorname{prim}\frac{\operatorname{Res}_d(ld+m,H)}{10a-9f}.
+\]
+Their \((a,f)\)-bidegrees are \((24,14),(41,28)\), and the only removed factors are genuine nonzero factors at this stage. Thus \(\mathcal N=\operatorname{Res}_f(M,N)\), with degree cap \(28\cdot24+14\cdot41=1246\), vanishes at an actual pole. This is a formal resultant: a specialized degree drop cannot discard a finite common root. The exact identity, up to nonzero rational constant, is
+\[
+ \mathcal N=a^{119}(B_4k_4)^3 Q_8^5 T_{19}^4 D_5^{32}S_{86}^2 H_8\ R_{594}.
+\]
+Here \(B_4=99a^4-231a^3+189a^2-63a+7\), \(Q_8\) is the primitive residual of \(M(a,0)/(a^6B_4)\), and \(T_{19}\) the primitive residual of the common \(M,N\) restriction to \(f=10a/9\) after stripping \(a^6\). The exact integer replay verifies this identity without a degree inference from modular samples: at each of the \(1247\) consecutive integers starting at one it verifies both \(f\)-leaders, computes the exact integer resultant and divides by the nonzero guard value. Exact Newton differences of these values vanish above degree \(594\) and the Newton coefficients after the factorial divisions are integers. The guard degree is \(599\); multiplying back gives a polynomial of degree \(1193\) agreeing at all \(1247\) points. The original resultant's degree cap therefore makes this an identity. At \(1289\) and \(1291\), the quotient retains its full degree and the exact Frobenius factor degrees are respectively \((1,3,7,17,19,547)\) and \((34,42,236,282)\). The possible sums of factor degrees intersect only in \(0,594\), so \(R_{594}\) is irreducible.
+
+One cannot merely discard a pole factor because its apparent common \(f\)-root is forbidden. The nonzero \(B_4,k_4,Q_8,T_{19},S_{86}\) are irreducible. At their respective simple-residue choices \((p,a)=(13,8),(23,9),(13,12),(13,5),(43,33)\), the two \(f\)-polynomials retain their degrees and have a *linear* gcd. Over the corresponding characteristic-zero pole field, they already have one common root: respectively \(f=0,a,0,10a/9\), and a finite exact common \(f\)-root of \(l,m\). In the last case the two leaders of \(l,m\) do not vanish over the pole field, and neither \(f=0,a,10a/9\) is such a root by exact substitution. Hence it survives the factors removed from \(M,N\). The monic exact gcd has integral coefficients at the place, since a polynomial with unit leader vanishes on its roots, and its degree cannot exceed the residue gcd degree. Thus the indicated exact forbidden root is the only common \(f\)-root, including for \(S_{86}\) where it would give \(l=m=0\). This proves \(R_{594}(a)=0\).
+
+At \(p=23,\ a=4\) the guard product is a unit, and the exact Newton quotient has a simple root. Both \(M,N\) retain their \(f\)-degrees and their gcd is \(f-10\). Independently \(M_f=11\) and \(M_fN_a-M_aN_f=9\), which also witnesses simplicity through the unique common \(M\)-root. Irreducibility selects a place of the actual pole. The full \(f\)-degree makes \(f\) integral and forces residue \(10\), and \(l=21\) is a unit: \(d=-m/l\) has residue \(20\). Here \(a,f,f-a,D_5(a),D_5(f)\) and the actual \(A_2\) stay units, so there is no hidden slope at infinity. This choice need not render the raw tap or its earlier clock values integral.
+
+### Shared actual early test
+
+Use the already tracked actual early rank test for five initial raw reads, as in the one-raw-checkpoint two-living-tap branch, now fixing the true grade-six \(\tau\)-coefficient at the *single* actual living tap using \(G=1-f\). In forward \(X\), set \(p=P_5(1-X)/m_3\), \(q=p/X\), \(T_0=XD_5\), \(J_0v=\int_0^Xv\). Its normalized moments from the same actual four paid densities are \(((1-d)/(3a),1,2a,10a^2/3,5a^3)\) for \(m_2,\ldots,m_6\), with \(m_3\ne0\). Since \(Ar_0=0\) through 12, the real grade-six living trace makes
+\(\zeta=J_0p(G)/T_0(G)\). Set \(R=(J_0p-\zeta T_0)/X\). The grade-six anchored-raw kernel \(U+wP_1\), and the zero early reads of \(r_0\), again give \(R-\ell q\) zero at the five initial raw labels for affine \(\ell\).
+
+It is not identically zero without needing a second living tap. Otherwise the genuine \(Ar_0\) on living sites, away from terminal, is \((\alpha+\gamma Y)P_5\) for constants \(\alpha,\gamma\). The actual \(bY^k\) moments for \(k=2,3,4\) (terminal killed) give \(m_{k+1}/(k+1)=\alpha m_k+\gamma m_{k+1}\). The last two force \((\alpha,\gamma)=(-a/2,1/2)\); the first then forces \(d=0\). Thus \(R-\ell q\) is a nonzero multiple of the actual five-raw hull \(G_5\).
+
+Use the actual four-raw hull \(G_4\) of 5,7,8,9 directly. From the genuine polynomial column \((XG_4)(c)\) subtract its unique \(U\)-correction that clears the pivots 2,3,4,6. The correction changes none of the retained reads: the literal origin lives, and the early raw reads are active offpole so \(U\) is pointwise zero there. The corrected column is zero through physical 9, so its strict advance is zero through 10. Its discrepancy from \((J_0(XG_4))(c)\) is an actual \(F_6\) column, since \(AU\subset F_6\). On 5,7,8,9,10 this gives \(J_0(XG_4)/X\) equal to an affine multiple of \(q\) plus a multiple of \(D_5\), modulo \(G_5\), by the same true grade-six trace and raw kernel. Because \(G_5\in\mathcal E=\operatorname{span}(q,Xq,D_5,J_0p/X)\), we have \(\mathcal L(G_4)\in\mathcal E\) for \(\mathcal L(s)=J_0(Xs)/X\). The direct lift needs no Hermite or derivative guard. If \(e\) is the fifth label then \(q(e)\ne0\), \((X-e)G_4=G_5\), and hence
+\[
+ \mathcal L\left(\frac{R(X)q(e)-R(e)q(X)}{X-e}\right)\in\mathcal E.
+\]
+This is a polynomial test with two covectors: the coefficient of \(e^4\) is proportional to \(\mathcal L(q)\in\mathcal E\), so both have degree at most three. At \(23\) the actual \(\zeta\)-denominator \(T_0(G)\) is a unit, and the span has rank four. Solve for both covectors using a unit pivot minor, so they are integral and reduce to the tested covectors. The two reduced cubics are
+\[
+ -e^3-e^2+9e-1,\qquad -11e^3+2e^2+10e-1 \pmod{23}.
+\]
+Both retain their degree and their gcd is one. Thus the actual \(e\) would be algebraic and integral at an extension of the chosen place with an impossible common residue. No grade-seven projected read or uncorrected \(Ar_0\) scalar identification was used.
+
+**Exact census with the preceding proofs.** In this same living-origin, living-17, sole-living-unit, nonzero-Legendre, tight or proportional thirteen-effective-pool residual, the common nonzero affine \(R_1\) forbids both raw checkpoints among 13/14; their two distinct active clocks would be its roots. The tracked one-raw census forbids exactly one. Both must therefore live. In this last case two living taps would require seven distinct proper living labels \(a,u,t,v,w,x,z\) whereas the living-origin inventory has only six. The tracked both-raw tap proof and this mixed proof finish the scoped residual. This is not a stage-count change or an exclusion outside the stated ingress.
+
+Run the [exact mixed-tap replay](erk12-thirteen-pool-living-origin-both-live-mixed.py)
+with Python, SymPy, and NumPy. No Lean certificate is claimed.
 
 ## Global slack raw rank: at most twelve effective \(h\)-pools
 
@@ -3204,7 +3293,9 @@ both-raw or mixed tap placements. The same
 [p239 Lobatto replay](erk12-thirteen-pool-lobatto-guards.py)
 applies, now with the genuine (6) and \(J_2\),
 **not** the earlier-unit \(P_5(0)=0\) test.
-All 60 both-living and 120 one-raw 13/14
-assignments fail the same guarded cubic or
-quadratic root tests. This excludes \(m=13\)
-in the global slack ledger only.
+For the 60 both-living 13/14 assignments the quadratic (6)
+alone is coprime to the actual omitted-root cubic. The
+120 one-raw assignments use (6) with \(J_2\); in their mixed
+tap case the product and sum are affine functions of the
+raw tap, so the \(J_2\) test really is quadratic. This
+excludes \(m=13\) in the global slack ledger only.

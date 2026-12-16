@@ -74,7 +74,7 @@ The [aligned ERK12 exclusion](research/erk12-nineteen-aligned-earlier-localized-
 
 **DIRK14:** At 20 stages, the fully shared twelve-zero-weight family with a literal forward origin is excluded both when the origin is [unweighted](research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1535-the-sole-early-repeat-excludes-the-pinned-twelve-dead-family) and when it is [weighted](research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1610-the-final-one-active-case). The weighted proof uses the orientation with three extra sites and exhausts its three possible active-abscissa counts. Other families remain open; the unrestricted real interval is **20–21**.
 
-**ERK12:** In the [guarded tight and proportional thirteen-pool cases](research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md), the raw literal origin is excluded. With a living literal origin, exactly one raw checkpoint among stages 13 and 14 is impossible for any of the three tap patterns at stages 11 and 12. The other living-origin checkpoint patterns remain open; the unrestricted real interval is **19–20**.
+**ERK12:** The [mixed-tap proof and prior checkpoint exclusions](research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#living-origin-one-raw-tap-with-two-living-checkpoints) close the guarded aligned tight/proportional thirteen-pool family with a living origin, living stage 17, sole living unit at stage 19, and nonzero Legendre component. The separate raw-origin exclusion is unchanged. Other aligned or nonaligned cases remain open; the unrestricted real interval is **19–20**.
 
 ## December 14: shared rank bounds and fixed-prefix order raising
 

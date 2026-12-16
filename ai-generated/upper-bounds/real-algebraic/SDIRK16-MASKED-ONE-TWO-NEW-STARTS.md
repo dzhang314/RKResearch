@@ -9,8 +9,7 @@ companions. Use the complementary old family
 the first two live labels \(y,z\) and the penultimate
 \(\tau\) are non-old. This chart is impossible. Other
 masked terminals, old penultimate slots, and zero masks
-are not included. The last paragraph below gives a
-separate affine zero-scale exclusion.
+are not included in this first part. The affine zero-scale exclusion is separate, and the final section handles the old penultimate for the same masked terminal.
 
 ## First two rows: a reusable exact split
 
@@ -234,3 +233,139 @@ a mask or any penultimate placement.
 Run the sibling `sdirk16-nonsparse-masked-one-two-fresh.py`
 with assertions enabled. These are exact real chart
 exclusions, not Lean proofs or a global stage bound.
+
+
+## Masked terminal 1 and an old penultimate label
+
+This companion retains the same real fixed-head order-ten
+complementary chart and no-paid-length-three-kernel
+hypotheses. The terminal is the single masked old label
+\(1\); the first two live labels \(y,z\) are non-old.
+Here the penultimate \(\tau\) is old. It is impossible.
+The preceding companion treated non-old \(\tau\), so
+together these exhaust the penultimate slots for this
+particular masked terminal. No conclusion is asserted
+for other terminal masks or zero masks here.
+
+### The scaled penultimate model
+
+Rename \(\tau=a\), \(b=4-a\). This relabels the two
+non-1 old values only after the complementary physical
+relations have been derived; the formulas below are
+symmetric in those two old labels. The penultimate
+normalized input has no pure kernel coefficient because
+it has zero mean at the mask \(1\). Therefore its model
+\(R_a+\eta V_1\) vanishes at unmasked \(b\), where its
+mean is also zero. The replay covers the four real roots
+of \(V_1(b)\) and separates \(R_a(b)\) on each, excluding
+those otherwise singular frames. Away from them, use
+the scaled penultimate model
+\[
+ P=V_1(b)R_a-R_a(b)V_1.
+\]
+Its corrected pure mean \(\mathbf W_P\) is identically
+zero, since with zero pure kernel coefficient the
+old-null correction is a quadratic multiple of
+\(\mathbf g\) vanishing on all three nonzero old defects.
+At the first live label it follows that \(B_P(y)=0\).
+If the second strict tap is zero, the second row has
+the first-row calibration as well and \(B_P(z)=0\).
+The shared complementary identities show that \(B_P\)
+is quadratic with coefficients linear in those of \(P\)
+and no separate dependence on \(r=a(4-a)\).
+
+### Scalar completion without the last non-old clock
+
+Use \(v=X-1,\ Y=y-1,\ Z=z-1\), and let \(w\) be the
+third non-old label, with shifted coordinate \(W\).
+Here \(Q_2=(X-a)(X-b)\), \(Q=vQ_2\),
+\(K=-X^2/2+2X-1\), \(s=(r-2)/2\), and
+\(H_C(v)=4s-(s+2)v\).
+Put \(\mu^\#(v)=3s(J-I)K(v+1)=vQ_2(v+1)-H_C(v)K(v+1)\).
+Let \(m_i=\mathcal M(v^iQ_2)\) and
+\[
+ L=m_2-(Y+Z)m_1+YZm_0,\quad
+ U=m_3-(Y+Z)m_2+YZm_1,\quad
+ W^h=m_4-(Y+Z)m_3+YZm_2.
+\]
+Scalar precision is \(WU=W^h\).
+The old-hull cardinal formulas imply \(U=D_w\ne0\),
+and if
+\[
+ \Omega(t)=\mathcal M(vQ(v-t))^2
+       -\mathcal M(Q(v-t))\,\mathcal M(v^2Q(v-t)),
+ \qquad D^h=U^2-W^h L,
+\]
+then \(UD_y=\Omega(Z),\ UD_z=\Omega(Y),\
+UD_1=D^h\). The last equality holds because
+\(\mathcal M(vQ_2(v-Y)(v-Z))=U\). Since \(1\) is
+masked, \(\lambda=D_1/2\). Thus the first live
+calibration \(u_y=-\mu^\#(Y)/H_C(Y)\) gives
+\[
+ 2\Omega(Z)\mu^\#(Y)+H_C(Y)D^h=0. \tag{1}
+\]
+The second mean, when needed, is
+\(u_z=D^h/(2\Omega(Y))\).
+These are scalar and first-row conditions only.
+
+### The two shared second-row branches
+
+If the second strict tap is zero, the preceding companion
+shows that \(B_{R_1}(y)=B_{R_1}(z)\) and therefore
+\(Y+Z=-\beta_1/\beta_2\), using the shifted coefficients
+of \(B_{R_1}\). The quadratic \(B_P\) has two distinct
+roots \(Y,Z\), unless it vanishes identically.
+Either way its linear and quadratic coefficients satisfy
+\(B_{P,1}-(\beta_1/\beta_2)B_{P,2}=0\).
+The replay covers the four old-parameter boxes, separates
+the quadratic coefficient on each box, and lifts both
+orders of its two roots. All eight ordered values fail
+(1) with margin greater than \(1/64\).
+
+Otherwise use the linked branch \(Z=3Y/2\).
+The scalar row (1) is a polynomial of degree at most
+five in \(Y\) and degree at most six in \(a\).
+It vanishes identically at \(Y=0\): then
+\(D^h=\Omega(0)\), \(\mu^\#(0)=-2s\),
+and \(H_C(0)=4s\). This corresponds to the
+forbidden first label \(y=1\). Divide the exact factor
+\(Y\) and take the padded resultant with the
+quadratic \(B_P(y)\). Its degree is 36 in \(a\).
+
+The cubic \(-a^3+3a^2+6a-14\) divides the
+resultant. Its real roots have \(C(b)=0\),
+so \(Y=b-1\) is an exact common root:
+\(P(b)=0\) gives \(F_P(b)=0\), and
+\(Q(b)=0\) forces \(\mu^\#(b-1)=0\).
+This colliding first label is forbidden. The replay
+separates the derivative of the cubic and the reduced
+resultant on all three root boxes. Thus the original
+determinant has a simple zero at each such parameter;
+a second different common root would give two independent
+evaluation vectors in the Sylvester kernel and a zero
+determinant derivative. The exact division discards no
+other finite first label.
+
+The reduced resultant has 27 real parameter boxes and
+27 surviving live lifts. They all fail the terminal's
+actual second-row identity, not a repeated penultimate
+moment. In the shared notation let
+\(h=3s\), \(\bar F=sF_{R_1}\), \(\bar U=sU_{R_1}\),
+\(b_T=H_C(Y)\bar U(y)-\bar F(y)\) and
+\(A^h=h+(z-y-2)H_C(Z)\). The cleared cut is
+\[
+ [h\bar F(z)+b_T A^h]\,[2\Omega(Y)K(z)-D^h]
+ -2\Omega(Y)Q(z)\,[h\bar U(z)+b_T(z-y-2)]=0.
+\]
+It follows from proportionality of the corrected
+terminal mean to the commutator line at the second
+row, with scalar-completed \(u_z\).
+All 27 cuts separate by more than 64. No penultimate
+normalization at an unknown clock or strict tap
+reconstruction is used.
+
+Run `sdirk16-nonsparse-masked-one-old-penultimate.py`
+with assertions enabled. It shares the previous companion's
+shifted moments, terminal provider, and symbolic sign
+guards. This is an exact directed chart exclusion,
+not a Lean certificate or a new global stage bound.

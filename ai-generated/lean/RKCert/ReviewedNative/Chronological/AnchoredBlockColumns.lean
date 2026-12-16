@@ -9,26 +9,26 @@ namespace RKResearch.Certified.Graded.Chronological
 
 open Module Matrix Reverse
 
-/-- Full row arrows and commutation give the corresponding column
-properties for the same physical block. -/
-theorem full_block_columns {K J : Type*} [Field K] [Fintype J] (M : Matrix J J K)
+/-- A square-zero commuting row block gives square-zero commuting
+columns even when the image is strictly smaller than the kernel. -/
+theorem block_columns_of_row_square_zero {K J : Type*} [Field K] [Fintype J] (M : Matrix J J K)
     (y : J → K) {g : ℕ}
-    (rows : M.vecMulLinear.ker = LinearMap.range M.vecMulLinear ∧
+    (rows : LinearMap.range M.vecMulLinear ≤ M.vecMulLinear.ker ∧
       finrank K M.vecMulLinear.ker = g ∧ ∀ v, M.vecMulLinear (y*v) = y * M.vecMulLinear v) :
-    M.mulVecLin.ker = LinearMap.range M.mulVecLin ∧ finrank K M.mulVecLin.ker = g ∧
+    LinearMap.range M.mulVecLin ≤ M.mulVecLin.ker ∧ finrank K M.mulVecLin.ker = g ∧
       ∀ v, M.mulVecLin (y*v) = y * M.mulVecLin v := by
   classical
-  obtain ⟨full,size,comm⟩ := rows
-  have rank : finrank K (LinearMap.range M.mulVecLin) = g := by
+  obtain ⟨square,size,comm⟩ := rows
+  have rank : finrank K (LinearMap.range M.vecMulLinear) = finrank K (LinearMap.range M.mulVecLin) := by
     have eq := Matrix.rank_transpose M
-    rw [Matrix.rank, Matrix.rank, Matrix.mulVecLin_transpose, ← full, size] at eq
-    exact eq.symm
+    rw [Matrix.rank,Matrix.rank,Matrix.mulVecLin_transpose] at eq
+    exact eq
   have cap := M.vecMulLinear.finrank_range_add_finrank_ker
-  rw [← full,size] at cap
+  rw [rank,size] at cap
   have nul := M.mulVecLin.finrank_range_add_finrank_ker
-  have dim : finrank K M.mulVecLin.ker = g := by omega
+  have dim : finrank K M.mulVecLin.ker = g := Nat.add_left_cancel (nul.trans cap.symm)
   have zero (v) : M.vecMulLinear (M.vecMulLinear v) = 0 :=
-    LinearMap.mem_ker.mp (full.ge (LinearMap.mem_range_self _ v))
+    LinearMap.mem_ker.mp (square (LinearMap.mem_range_self _ v))
   have pair (v w : J → K) : dotProduct (M.vecMulLinear v) w = dotProduct v (M.mulVecLin w) :=
     (Matrix.dotProduct_mulVec v M w).symm
   have swap (v w : J → K) : dotProduct (y*v) w = dotProduct v (y*w) := by
@@ -36,7 +36,7 @@ theorem full_block_columns {K J : Type*} [Field K] [Fintype J] (M : Matrix J J K
     intro i _
     simp only [Pi.mul_apply]
     ac_rfl
-  refine ⟨Eq.symm (Submodule.eq_of_le_of_finrank_le ?_ (by omega)),dim,?_⟩
+  refine ⟨?_,dim,?_⟩
   · rintro _ ⟨w,rfl⟩
     apply LinearMap.mem_ker.mpr
     funext i
@@ -48,6 +48,22 @@ theorem full_block_columns {K J : Type*} [Field K] [Fintype J] (M : Matrix J J K
     have s := pair (y * Pi.single i 1) v
     rw [comm,swap,pair,swap,single_dotProduct,one_mul,single_dotProduct,one_mul] at s
     exact s
+
+/-- Full row arrows and commutation give the corresponding column
+properties for the same physical block. -/
+theorem full_block_columns {K J : Type*} [Field K] [Fintype J] (M : Matrix J J K)
+    (y : J → K) {g : ℕ}
+    (rows : M.vecMulLinear.ker = LinearMap.range M.vecMulLinear ∧
+      finrank K M.vecMulLinear.ker = g ∧ ∀ v, M.vecMulLinear (y*v) = y * M.vecMulLinear v) :
+    M.mulVecLin.ker = LinearMap.range M.mulVecLin ∧ finrank K M.mulVecLin.ker = g ∧
+      ∀ v, M.mulVecLin (y*v) = y * M.mulVecLin v := by
+  obtain ⟨full,size,comm⟩ := rows
+  obtain ⟨incl,dim,clock⟩ := block_columns_of_row_square_zero M y ⟨full.ge,size,comm⟩
+  have rank : finrank K (LinearMap.range M.mulVecLin)=g := by
+    have eq := Matrix.rank_transpose M
+    rw [Matrix.rank,Matrix.rank,Matrix.mulVecLin_transpose,← full,size] at eq
+    exact eq.symm
+  exact ⟨(Submodule.eq_of_le_of_finrank_le incl (by rw [rank,dim])).symm,dim,clock⟩
 
 /-- Column form on the actual final central block. The clock and
 physical indices are unchanged. -/

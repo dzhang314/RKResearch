@@ -18,7 +18,9 @@ open Module Matrix Reverse
 
 variable {K : Type*} [Field K] {n d g a c : ℕ}
 
-private theorem ingress_restriction_finrank (T : (Fin n → K) →ₗ[K] (Fin n → K))
+/-- Restricting the transported earlier graph to its physical interval
+counts exactly the literal incoming directions. -/
+theorem physicalInterval_ingress_restriction_finrank (T : (Fin n → K) →ₗ[K] (Fin n → K))
     (ac : a≤c) :
     let J := PhysicalInterval n a c
     let ρ : (Fin n → K) →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
@@ -125,7 +127,7 @@ theorem ResidualBand.anchored_supported_block_kernel (P : ResidualBand K d g)
   have sub : V ≤ B.vecMulLinear.ker := by
     simp only [Nat.sub_zero] at fiber
     exact fiber
-  have vr : finrank K V=rowIngress T 0 a c := ingress_restriction_finrank T ac
+  have vr : finrank K V=rowIngress T 0 a c := physicalInterval_ingress_restriction_finrank T ac
   have rankR := Submodule.finrank_mono sub
   rw [vr] at rankR
   have eq := Matrix.rank_transpose B

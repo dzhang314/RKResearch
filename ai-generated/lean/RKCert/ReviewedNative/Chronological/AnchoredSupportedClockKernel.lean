@@ -5,6 +5,7 @@ public import RKCert.ReviewedNative.Chronological.AnchoredPrefixDetection
 public import RKCert.ReviewedNative.Chronological.AnchoredPencilEndpoint
 public import RKCert.ReviewedNative.Chronological.AnchoredClockNoPredecessor
 import RKCert.ReviewedNative.ClockBlockDetection
+import RKCert.ReviewedNative.Chronological.AnchoredBlockColumns
 import Lean.Elab.Tactic.Omega
 
 public section
@@ -67,11 +68,39 @@ private theorem constant_clock_orthogonal {K J : Type*} [Field K] [Fintype J]
 
 set_option maxHeartbeats 2200000
 
-/-- The supported primitive kernel is invariant under the actual
-diagonal clock. If the interval is wider than the error budget,
-its common dead space is strictly smaller. A short primitive
-need not commute with the clock. -/
-theorem ResidualBand.anchored_supported_terminal_clock_kernel
+private theorem commute_of_range_fiber_lifts {K F : Type*} [Field K] [AddCommGroup F] [Module K F]
+    (X D : F →ₗ[K] F) (stable : ∀ v∈D.ker, X v∈D.ker)
+    (span : ∀ A : Submodule K F,
+      (∀ t : K, LinearMap.range D ⊓ (X-t • LinearMap.id).ker ≤ A) → LinearMap.range D ≤ A)
+    (lifts : ∀ t : K, LinearMap.range D ⊓ (X-t • LinearMap.id).ker ≤
+      ((X-t • LinearMap.id).ker).map D) :
+    ∀ v, D (X v)=X (D v) := by
+  let C := (D.comp X-X.comp D).ker
+  have kC : D.ker≤C := by
+    intro v hv
+    apply LinearMap.mem_ker.mpr
+    change D (X v)-X (D v)=0
+    rw [LinearMap.mem_ker.mp (stable v hv),LinearMap.mem_ker.mp hv,map_zero,sub_self]
+  have into : LinearMap.range D≤C.map D := by
+    apply span
+    intro t v hv
+    obtain ⟨w,hw,rfl⟩ := lifts t hv
+    have wx : X w=t • w := sub_eq_zero.mp (LinearMap.mem_ker.mp hw)
+    have dx : X (D w)=t • D w := sub_eq_zero.mp (LinearMap.mem_ker.mp hv.2)
+    refine ⟨w,LinearMap.mem_ker.mpr ?_,rfl⟩
+    change D (X w)-X (D w)=0
+    rw [wx,dx,map_smul,sub_self]
+  intro v
+  obtain ⟨w,hw,e⟩ := into (LinearMap.mem_range_self D v)
+  have dz : v-w∈D.ker := LinearMap.mem_ker.mpr (by rw [map_sub,e,sub_self])
+  have vC : v∈C := by simpa only [sub_add_cancel] using C.add_mem (kC dz) hw
+  exact sub_eq_zero.mp (LinearMap.mem_ker.mp vC)
+
+set_option maxHeartbeats 2400000
+
+/-- A fully paid supported interval has the previous terminal clock
+kernel and the actual square-zero commuting block geometry. -/
+theorem ResidualBand.anchored_supported_terminal_clock_geometry
     {K : Type*} [Field K] {d g a c : ℕ} (P : ResidualBand K d g)
     (tri : ∀ i j, i.val < j.val → P.B i j=0) (origin : ∀ w∈P.W, w 0=0)
     (top : P.TopPaid) (anchor : P.x 0=0)
@@ -84,20 +113,23 @@ theorem ResidualBand.anchored_supported_terminal_clock_kernel
     let D := prefixPrimitive P.primitiveMatrix P.W c
     let A := prefixClock P.x P.W c
     let x := fun i : I => P.x i.val
+    let J := PhysicalInterval (d+1) a c
+    let B := P.primitiveMatrix.submatrix (Subtype.val : J → Fin (d+1)) Subtype.val
+    let y := fun j : J => P.x j.val
     rowLevel T Y 0 a=rowLevel T Y 0 c → g≤rowIngress T 0 a c →
     (∀ u∈D.ker, x*u∈D.ker) ∧
-    (g<c-a → finrank K (D.ker ⊓ A.ker : Submodule K (I → K))<g) := by
+    (g<c-a → finrank K (D.ker ⊓ A.ker : Submodule K (I → K))<g) ∧
+    LinearMap.range B.vecMulLinear≤B.vecMulLinear.ker ∧
+    (∀ v, B.vecMulLinear (y*v)=y*B.vecMulLinear v) ∧ finrank K B.vecMulLinear.ker=g := by
   classical
-  intro T C Y I D A x flat paid
+  intro T C Y I D A x J B y flat paid
   let L := rowGraph T 0 c
   let Pₐ := rowPrefix K (d+1) a
-  let J := PhysicalInterval (d+1) a c
   let ρ : (Fin (d+1) → K) →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
   let f := physicalIntervalInclusion (n := d+1) (c := c) a₀
   let E := extendColumn (K := K) f
   let M := P.primitiveMatrix
-  let B : Matrix J J K := M.submatrix Subtype.val Subtype.val
-  let y : J → K := fun j => P.x j.val
+  let X := LinearMap.mulLeft K y
   let U := L.map ρ
   let W := prefixErrors P.W c
   let h := P.anchored_rows (e := 0) tri origin top
@@ -151,29 +183,39 @@ theorem ResidualBand.anchored_supported_terminal_clock_kernel
     (by simpa only [Nat.add_zero] using tri') Y
     (by simpa only [Nat.sub_zero,rowGraph,Nat.add_zero] using flatL) h.clock
     (fun v hv => h.recover v (h.yc hv)) t).2.1
-  have masks : MaskInvariant P.x (L ⊔ Pₐ) := clock_mask_invariant closed
-  have into : U≤LinearMap.range B.vecMulLinear := by
+  have fiberU (t : K) :
+      let H := (X-t • LinearMap.id).ker
+      U ⊓ H ≤ H.map B.vecMulLinear ⊓ B.vecMulLinear.ker := by
+    intro H
+    have f := fiber t
+    simp only [Nat.sub_zero] at f
+    change ((L ⊔ Pₐ).map ρ ⊓ H : Submodule K (J → K)) ≤ _ at f
+    rw [supρ] at f
+    exact f.trans (inf_le_inf_right _ (Submodule.map_mono inf_le_left))
+  have cover (W : Submodule K (J → K))
+      (all : ∀ t : K, U ⊓ (X-t • LinearMap.id).ker ≤ W) : U≤W := by
     rintro _ ⟨v,hv,rfl⟩
+    have masks := clock_mask_invariant closed
     have split : assembleBlocks P.x (fun _ => v)=v := by ext i; simp
     rw [← split,assembleBlocks,map_sum]
-    apply Submodule.sum_mem
+    apply W.sum_mem
     intro t _
-    let H := (LinearMap.mulLeft K y-t • LinearMap.id : (J → K) →ₗ[K] (J → K)).ker
-    have atFiber : ρ (blockMask P.x t v)∈H := by
-      apply LinearMap.mem_ker.mpr
-      funext j
+    apply all t
+    refine ⟨?_,LinearMap.mem_ker.mpr ?_⟩
+    · rw [← supρ]
+      exact ⟨_,masks t v (Submodule.mem_sup_left hv),rfl⟩
+    · funext j
       change y j*blockMask P.x t v j.val-t*blockMask P.x t v j.val=0
       by_cases eq : y j=t
-      · have eq' : P.x j.val=t := eq
-        simp [blockMask,eq,eq']
-      · have eq' : P.x j.val≠t := eq
-        simp [blockMask,eq']
-    have e := fiber t
-    simp only [Nat.sub_zero] at e
-    change ((L ⊔ Pₐ).map ρ ⊓ H : Submodule K (J → K)) ≤ _ at e
-    have z := e ⟨⟨_,masks t v (Submodule.mem_sup_left hv),rfl⟩,atFiber⟩
-    obtain ⟨w,_,eq⟩ := z.1
-    exact ⟨w,eq⟩
+      · have e : P.x j.val=t := eq
+        simp [blockMask,eq,e]
+      · have e : P.x j.val≠t := eq
+        simp [blockMask,e]
+  have into : U≤LinearMap.range B.vecMulLinear := by
+    apply cover
+    intro t v hv
+    obtain ⟨w,_,e⟩ := (fiberU t hv).1
+    exact ⟨w,e⟩
   have rankRow := Matrix.rank_transpose B
   rw [Matrix.rank,Matrix.rank,Matrix.mulVecLin_transpose] at rankRow
   have card := physical_block_card ac last
@@ -190,8 +232,11 @@ theorem ResidualBand.anchored_supported_terminal_clock_kernel
       (finrank K L-finrank K (L ⊓ Pₐ : Submodule K (Fin (d+1) → K))) at gain
     rw [u] at gain
     omega
+  have rankRowExact : finrank K (LinearMap.range B.vecMulLinear)=c-a-g := by
+    change finrank K (LinearMap.range B.vecMulLinear)+g=c-a at rankB
+    rw [← rankB,Nat.add_sub_cancel]
   have eqU : U=LinearMap.range B.vecMulLinear :=
-    Submodule.eq_of_le_of_finrank_le into (by rw [rkU]; omega)
+    Submodule.eq_of_le_of_finrank_le into (rankRowExact.trans_le rkU.ge)
   have blockStable (v : J → K) (hv : v∈B.mulVecLin.ker) : y*v∈B.mulVecLin.ker := by
     have e := row_image_dual_to_column_kernel B
     rw [← eqU] at e
@@ -204,7 +249,56 @@ theorem ResidualBand.anchored_supported_terminal_clock_kernel
     obtain ⟨u,hu,rfl⟩ := hv
     rw [diagonalClock_extendColumn]
     exact Submodule.mem_map_of_mem (blockStable u hu)
-  refine ⟨stable,?_⟩
+  have blockSquareZero : LinearMap.range B.vecMulLinear≤B.vecMulLinear.ker := by
+    rw [← eqU]
+    exact cover _ (fun t => (fiberU t).trans inf_le_right)
+  let V := ((L ⊓ Pₐ : Submodule K (Fin (d+1) → K)).map T ⊔ Pₐ).map ρ
+  have intoKer : V≤B.vecMulLinear.ker := by
+    have f := (rowFlag_plateau_interval_fiber_scoped P.x T M a c 0 ac
+      (by simpa only [Nat.add_zero] using tri') Y
+      (by simpa only [Nat.sub_zero,rowGraph,Nat.add_zero] using flatL) h.clock
+      (fun v hv => h.recover v (h.yc hv)) (0:K)).1
+    simpa only [V,L,Pₐ,ρ,rowGraph,Nat.sub_zero,Nat.add_zero] using f
+  have rowNull : finrank K B.vecMulLinear.ker=g := by
+    have q := B.vecMulLinear.finrank_range_add_finrank_ker
+    have r := B.mulVecLin.finrank_range_add_finrank_ker
+    rw [dimCol,← rankRow] at r
+    exact Nat.add_left_cancel (q.trans r.symm)
+  have dimV : finrank K V=g := (physicalInterval_ingress_restriction_finrank T ac).trans u
+  have exactV : V=B.vecMulLinear.ker :=
+    Submodule.eq_of_le_of_finrank_le intoKer (rowNull.trans_le dimV.ge)
+  have stableV : ∀ v∈V, y*v∈V := by
+    rintro _ ⟨w,hw,rfl⟩
+    obtain ⟨tl,htl,pa,hpa,rfl⟩ := Submodule.mem_sup.mp hw
+    obtain ⟨l,hl,rfl⟩ := htl
+    obtain ⟨v,hv,z,hz,rfl⟩ := Submodule.mem_sup.mp (flatL hl.1)
+    have zl : z∈L := (L.add_mem_iff_right (rowGraph_mono ac hv)).mp hl.1
+    have zp : z∈Pₐ := (Pₐ.add_mem_iff_right hv.1).mp hl.2
+    have xzl : P.x*z∈L := by
+      refine ⟨support _ _ zl.1,?_⟩
+      change T (P.x*z)∈rowPrefix K (d+1) c
+      rw [h.clock _ hz]
+      exact (rowPrefix K (d+1) c).sub_mem (support c _ zl.2) zl.1
+    refine ⟨T (P.x*z),Submodule.mem_sup_left ⟨_,⟨xzl,support a _ zp⟩,rfl⟩,?_⟩
+    funext j
+    change T (P.x*z) j.val=y j*(T (v+z) j.val+pa j.val)
+    have outside : ¬j.val.val<a := Nat.not_lt.mpr j.property.1
+    have vzero : T v j.val=0 :=
+      mem_rowPrefix.mp hv.2 j.val (by simpa only [Nat.add_zero] using outside)
+    have zzero := mem_rowPrefix.mp zp j.val outside
+    have pzero := mem_rowPrefix.mp hpa j.val outside
+    rw [h.clock _ hz,map_add,Pi.sub_apply,Pi.mul_apply,Pi.add_apply,vzero,zzero,pzero,
+      zero_add,add_zero,sub_zero]
+  have blockComm : ∀ v, B.vecMulLinear (y*v)=y*B.vecMulLinear v := by
+    have kerClock : ∀ v∈B.vecMulLinear.ker, X v∈B.vecMulLinear.ker := by
+      rw [← exactV]
+      exact stableV
+    apply commute_of_range_fiber_lifts X B.vecMulLinear kerClock
+    · rw [← eqU]
+      exact cover
+    · rw [← eqU]
+      exact fun t => (fiberU t).trans inf_le_left
+  refine ⟨stable,?_,blockSquareZero,blockComm,rowNull⟩
   intro wide
   have det := (P.weak_plateau_detection tri origin top a₀ ac last flat paid le_rfl
     (ac.trans last)).2.2
@@ -277,5 +371,69 @@ theorem ResidualBand.anchored_supported_terminal_clock_kernel
   have vz := vu.symm.trans (LinearMap.mem_ker.mp uk)
   have bad : (1:K)=0 := by simpa only [v,Pi.single_eq_same,Pi.zero_apply] using congrFun vz j
   exact one_ne_zero bad
+
+/-- The supported primitive kernel is invariant under the actual
+diagonal clock. If the interval is wider than the error budget,
+its common dead space is strictly smaller. The old interface
+is retained from the fully supported block geometry. -/
+theorem ResidualBand.anchored_supported_terminal_clock_kernel
+    {K : Type*} [Field K] {d g a c : ℕ} (P : ResidualBand K d g)
+    (tri : ∀ i j, i.val < j.val → P.B i j=0) (origin : ∀ w∈P.W, w 0=0)
+    (top : P.TopPaid) (anchor : P.x 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
+    (a₀ : 0<a) (ac : a≤c) (last : c≤d+1) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let I := PhysicalPrefix (d+1) c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let A := prefixClock P.x P.W c
+    let x := fun i : I => P.x i.val
+    rowLevel T Y 0 a=rowLevel T Y 0 c → g≤rowIngress T 0 a c →
+    (∀ u∈D.ker, x*u∈D.ker) ∧
+    (g<c-a → finrank K (D.ker ⊓ A.ker : Submodule K (I → K))<g) := by
+  intro T C Y I D A x flat paid
+  obtain ⟨stable,rank,_,_,_⟩ := P.anchored_supported_terminal_clock_geometry tri origin top
+    anchor units a₀ ac last flat paid
+  exact ⟨stable,rank⟩
+
+/-- The actual fully supported short interval has a square-zero
+commuting primitive and a one-dimensional column quotient. -/
+theorem ResidualBand.anchored_supported_short_column_quotient
+    {K : Type*} [Field K] {d g a c : ℕ} (P : ResidualBand K d g)
+    (tri : ∀ i j, i.val < j.val → P.B i j=0) (origin : ∀ w∈P.W, w 0=0)
+    (top : P.TopPaid) (anchor : P.x 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
+    (a₀ : 0<a) (ac : a≤c) (last : c≤d+1) (g₀ : 0<g) (width : c-a=2*g-1) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let J := PhysicalInterval (d+1) a c
+    let B := P.primitiveMatrix.submatrix (Subtype.val : J → Fin (d+1)) Subtype.val
+    let y := fun j : J => P.x j.val
+    let U := LinearMap.range B.mulVecLin
+    let V := B.mulVecLin.ker
+    rowLevel T Y 0 a=rowLevel T Y 0 c → g≤rowIngress T 0 a c →
+    U≤V ∧ finrank K V=g ∧ finrank K U=g-1 ∧
+      finrank K (V ⧸ U.comap V.subtype)=1 ∧
+      ∀ v, B.mulVecLin (y*v)=y*B.mulVecLin v := by
+  classical
+  intro T C Y J B y U V flat paid
+  obtain ⟨_,_,inc,comm,dim⟩ :=
+    P.anchored_supported_terminal_clock_geometry tri origin top anchor units a₀ ac last flat paid
+  obtain ⟨uv,vDim,clock⟩ := block_columns_of_row_square_zero B y ⟨inc,dim,comm⟩
+  have count := B.mulVecLin.finrank_range_add_finrank_ker
+  rw [vDim,finrank_fintype_fun_eq_card,physical_block_card ac last,width] at count
+  have uDim : finrank K U=g-1 := by change finrank K (LinearMap.range B.mulVecLin)=_; omega
+  have subDim : finrank K (U.comap V.subtype)=g-1 := by
+    have e := (V.equivSubtypeMap (U.comap V.subtype)).finrank_eq
+    rw [Submodule.map_comap_subtype,inf_eq_right.mpr uv,uDim] at e
+    exact e
+  have q := (U.comap V.subtype).finrank_quotient_add_finrank
+  rw [subDim] at q
+  change finrank K (V ⧸ U.comap V.subtype)+(g-1)=finrank K V at q
+  have q' := q.trans (show finrank K V=g from vDim)
+  have qDim := Nat.add_right_cancel (q'.trans (show g=1+(g-1) by omega))
+  exact ⟨uv,vDim,uDim,qDim,clock⟩
 
 end RKResearch.Certified.Graded.Chronological

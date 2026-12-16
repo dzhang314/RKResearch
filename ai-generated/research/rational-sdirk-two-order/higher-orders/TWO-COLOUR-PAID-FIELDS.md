@@ -3,7 +3,7 @@
 Over every field and every nonzero commutative semilocal ring in
 which \(p!\) is a unit, there is a strict SDIRK tableau of diagonal
 \(1\), exact ordinary rooted-tree order \(p\), and at most
-\(p^2/8+O(p^{5/3})\) stages. The coefficient \(1/8\) is the sharp
+\(p^2/8+O(p^{3/2})\) stages. The coefficient \(1/8\) is the sharp
 leading term by the word lower bound. This is a written construction,
 not a Lean extension or the \(p^{3/2}/3\) correction in the original
 schedule. There is no extra field-size condition, even for prime
@@ -72,3 +72,65 @@ The old gate-product obstruction relies on many sampled **copies**,
 which are absent in the new schedule. The [integer sanity runner](replay-two-colour-paid-fields-count.py)
 checks 26,425 reserve, no-reentry and collision-budget instances.
 It does not compute tableaux or replace the symbolic proof.
+
+## Tapered depth improves the remainder
+
+The fixed-depth construction above is a simpler alternative with
+\(O(p^{5/3})\) remainder. To get \(O(p^{3/2})\), keep the same two
+classes of marks but reduce the preparation depth near the last
+odd lift. The local gate budget then fits in every paid residue
+field.
+
+### Actual varying depth and no-reentry
+
+For \(p\ge5400\), put \(n_0=1600\), \(n_*=1609\), \(N=\lfloor(p-1600)/2\rfloor\), and at \(n_0\le n\le N\) set
+\[
+ M_n=\min(n,p-2n),\qquad L_n=\left\lfloor\sqrt{M_n/16}\right\rfloor,\qquad
+ C_n=\left\lceil n/(L_n-2)\right\rceil,\quad H_n=2L_n+4 .
+\]
+Always \(L_n\ge10\), with \(L_n=10\) during the warmup \(n<n_*\). The function \(M_n\) is 2-Lipschitz, so \(|m-n|\le L_n\) implies \(L_n-1\le L_m\le L_n+1\): use \(16L_n^2\le M_n<16(L_n+1)^2\) and change it by at most \(2L_n\). In particular consecutive depths differ by at most one, so \(n-L_n+1\) is nondecreasing. At \(n_*=1609\) it equals \(1600\); all steady reserve cohorts therefore exist.
+
+Use the same protected head and extra-clock quadrature as in the fixed-depth proof. The base bank needs two real samples through \(n+1\). The deep bank needs \(2L_n+2\) through \(n+L_n+1\). The two classes remain disjoint: \(C_n\) copy-only and \(H_n\) sample-only marks, all actually pure through \(n+L_n+2\). If depth is unchanged or decreases, the old marks of birth \(n-1\) pay the base and deep banks disjointly. On an increase, the same old marks pay the base and the intermediate \(2L_n\) samples through \(n+L_n\); \(P_n=2(L_n+1)\) fresh preparatory rows then pay the deeper bank. In every other step put \(P_n=0\) for the copy budget. The distinct bootstrap sample pairs are unchanged at \(n_0-1\); at \(n_0\) the one-time 130 preparations plus \(C_{n_0}+H_{n_0}=224\) fit with no copies. All mixed banks use one birth each, sample labels at most once; never a copy.
+
+In the steady range copy the newest \(t_n=n-C_n-H_n-P_n\) labels among the last \(L_n-1\) copy cohorts. Their capacity is at least \(n-L_n+1\): for each of those earlier births \(m\), \(L_m\le L_n+1\), hence \(C_m\ge(n-L_n+1)/(L_n-1)\). Also \(t_n>0\) since \(C_n\le n/8+1\), \(H_n+P_n\le4L_n+6\), and \(n\ge16L_n^2\). Eligibility is literal because \(n-m\le L_n-1\le L_m\). Copies occupy the first head slots and fold without introducing taps. As before the selected indices are \([g_n-t_n,g_n)\), where \(g_n=\sum_{m=n_0}^{n-1}C_m\). Its left endpoint is nondecreasing:
+\[
+ t_{n+1}-t_n\le C_n+3+P_n-C_{n+1}\le C_n.
+\]
+Here \(H_n-H_{n+1}\le2\), and \(C_{n+1}\ge16L_{n+1}\ge16(L_n-1)>3+P_n\). Thus the only possible active ages after birth are a single interval, with upper endpoint at most the birth depth \(L_n\) past that birth. If a warmup label is ever copied, it is already present at \(n_*\).
+
+### Local pins replace the global \(N\) charge
+
+Use the copy-first full-degree monomial and the same single gate product as in the fixed-depth proof. For a steady copy-only birth \(n\), all its older copy neighbours already meet it at birth, so its total birth charge with non-copy neighbours is at most \(t_n+C_n-1+H_n+P_n+3=n+2\). A later visit meets at most \(4(L_n+1)+9=4L_n+13\) non-copy births. There are at most \(L_n\) later visits. The nested fixed-pin sets it ever meets have union of size at most \(n+L_n\), not \(N\). The resulting exponent is at most
+\[
+                   2n+4L_n^2+14L_n+2\le2n+6L_n^2\le p .
+\]
+At a steady non-copy birth \(n\), the pins cost at most \(n-1\), same-birth non-copy pairs at most \(4L_n+8\), and a single mixed sample at most \(n\). Indeed it is sampled either in a fresh bank with old order \(2n-1\) or immediately next with old order \(2n+1\), and either bank is nonempty only at the corresponding paid depth. Thus this exponent is at most \(2n+4L_n+7\le p\).
+
+The numerical warmup caps are absolute. A warmup copy label pays at most \(1610\) pairs at birth, \(1609\) older copy neighbours at the first steady lift, \(1618\) nested pins and \(10\cdot53\) later non-copy neighbours, for \(5367\) total. A warmup non-copy label pays at most \(3n+1\le4825\); a bootstrap one at most 4798. Initial and optional even one-order lifts have no mixed samples, reuse or pins and keep their target-sized exponent cap. Therefore every exponent is at most \(p\), and every paid residue field has size at least \(p+1\) if finite.
+
+Use the full-degree coefficient grid and CRT as before. The exact written seed finishes at \(r=2N+1\) for odd \(p\), or \(r=2N+2\) via the original final even one-order lift for even \(p\). Since \(r\le p-1598\), the independent weight/top-moment choice forbids at most \(r+2<p+1\) values. The same-parity gap is 1598 or 1600; the proved selective two-order lift then reaches \(p\) in at most 800 steps and fails the terminal next bush. The finite earlier range uses that same lift from the order-one/two seeds.
+
+### Width
+
+Each steady lift uses \(n+C_n+H_n+P_n+2\) new physical rows.
+Let \(\varepsilon=1\) if \(p\) is even and \(0\) otherwise, and
+\(k=(p-r)/2\). The exact scheduled width (counting stages without
+any further deletions) is
+\[
+ \begin{aligned}
+ s={}&2n_0^2-n_0-3+9(2n_0+10)\\
+    &+\sum_{n=n_*}^{N}(n+C_n+H_n+P_n+2)
+     +\varepsilon(2N+3)+k(r+k+2).
+ \end{aligned}
+\]
+The first line counts the one-order prefix, bootstrap and warmup;
+the last term sums the \(k\) selective lifts. Those end steps cost
+\(O(p)\). Since \(L_n-2\ge\sqrt{M_n}/8\),
+\[
+ \sum_{n=n_*}^{N} C_n
+ \le \sum_{n=n_*}^{N}\left(1+\frac{8n}{\sqrt{M_n}}\right)
+ \le O(p^{3/2})
+\]
+by bounding \(1/\sqrt{M_n}\) by \(1/\sqrt n+1/\sqrt{p-2n}\) and summing \(j^{-1/2}\). The sum of \(H_n+P_n+2\) is also \(O(p^{3/2})\) since \(L_n\le\sqrt p/4\). Finally \(\sum_{n\le N} n\le p^2/8+O(p)\). All constants are absolute.
+
+The [integer sanity](replay-two-colour-tapered-count.py) only checks the displayed integer schedule and collision bounds (120,020 indices). The operator, decoder, fold and next-bush arguments are the original written ones and the independently audited selective lift, not a newly formalized tableau replay.

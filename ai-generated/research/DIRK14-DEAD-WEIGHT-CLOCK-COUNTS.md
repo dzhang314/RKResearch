@@ -15322,3 +15322,217 @@ Use the [shared replay](dirk14-six-proper-current-repeat-replay.py) option \(\te
               [33,1114,786,542],\qquad[21935,10233,79569,30036].
 \]
 Only clock-field units and known profile coefficients are reduced; all older typed, signed and Cramer guards are unchanged. Together with §§18.28–18.29, which cover a nonzero old \(a\)-tap, this excludes the one-active inventory with exactly one silent strict old \(a\) in the stated zero-pool mask. Multiple strict \(a\)-copies are not covered.
+
+
+### 18.31. The first proper weighted row is at least eleven
+
+**Scope.** In the real ordinary width-twenty DIRK14
+six-proper, twelve-dead, live-literal-origin chart of §18,
+physical ten is impossible for the first proper weighted row.
+This is not a tableau existence statement or an unrestricted stage bound.
+
+**Census.** Section 18.9 rules out all earlier positions and
+§18.10 rules out a current clock \(a\) with no strict old copy.
+Sections 18.26 and 18.26a–c rule out \(M\ne0\). If \(M=0\) and
+there is just one old \(a\), §18.25 covers its active cube.
+If it is silent, the leading proper cube \(d_2=c_2^3/6\ne0\)
+still gives at least one active block. The two strict excesses
+off \(a\) allow at most two active blocks; two require the two
+off-current doubles of §18.27, and one is §§18.28–30, split
+by the actual old \(a\)-tap and measured fifth rank. Thus only
+zero \(M\) with strict \(a^3\) or \(a^2t^2\) remains.
+
+**Actual carriers.** Keep the §18.5 bank, \(P=P_S,\ H=XP\)
+and \(D=S\setminus\{a\}\). At most two numerical blocks are
+cubic-active. Both rows kill each by the zero \(\beta\)-pools
+and the true \(\mathfrak w d,\mathfrak w Cd\). Causally
+concentrate the cubes, carrying the seed and both rows.
+The dirty axes are ignored by both rows, with grade three
+for one, and two real fourth lifts via \(d,Cd\) for two.
+At each \(D\)-label focus \(\beta\) on its latest nonzero
+passive tap and normalize its nonzero seed by \(\omega_x\).
+At a pair of passive \(a\)-sites focus \(\beta\) if nonzero,
+otherwise \(\mathfrak w\). This leaves either one passive
+\(a\) and one spare at \(\tau\in D\) (one active block at
+\(a\)), two passive \(a\)'s (one active block, put \(\tau=a\)),
+or one passive \(a\) and no other spare (two active blocks).
+The strict original first two proper seeds remain genuine.
+On the passive \(a\)-block the actual seeded pools are
+\[
+             B_a=\omega_a-\delta,\qquad
+             W_a=\kappa/H'(a)-\delta^2.
+\]
+A nonzero raw \(\beta\)-tap at \(a\) is a sixth measured
+coordinate, even if its carried seed is zero; normalize
+it only if seeded. With no such tap the measurements are
+the five \(D\)-sites. If every passive \(a\)-seed is zero,
+then \(\delta=\omega_a\) and \(\kappa=\delta^2H'(a)\ne0\).
+The current stays untouched, and no rooted square is
+asserted for a changed seed.
+
+**Two genuine fourth axes and a single passive \(a\).**
+This also treats a genuinely fourth hidden spare below.
+If the passive \(a\)-site is seeded, use §18.27 after
+normalization: its two axis lifts are only used to match
+actual inputs and for the sixth dimension budget. Its
+fully aligned Cramer branch includes that possible
+off-measurement seed. In the other branches its \(a\)-tap
+is the actual raw weight, equaling \(\omega_a\) when
+\(\kappa=\delta=0\), and the binary branches leave its
+individual read free.
+
+If this site is unseeded, \(\kappa=\delta^2H'(a)\ne0\).
+The first two distinct seeded nonaxis labels are in \(D\).
+The paid \(Jp,J(Xp)\), \(p=X(X-x)(X-y)\), give fifth
+rank at least two there by the §16.9 determinant. If
+both raw \(a\)-taps are zero, the aligned fifth fills
+\(\langle B_2,B_3\rangle\); its shift gives four independent
+measured sixths besides the two axes, impossible.
+Otherwise projection to \(D\) is injective on the passive
+fifth by the two row tests. The hyperplane with normal
+\(((x-a)\omega_x)_{x\in D}\), the sixth budget three on \(D\)
+and the true-shift lifts of §18.27 give measured fifth/sixth
+\(z\mathcal P_1,z\mathcal P_2\). If the raw \(\beta\)-tap
+at \(a\) is nonzero, the three paid \(\beta\)-moments
+and the \(\mathfrak w(C-a)z\) test give the binary
+\(D\)-profile of §18.27's first chart. If it is zero
+the moments give that section's second binary profile.
+
+Let \(T\subset U\subset D\) be the first three and four
+proper measurement clocks. With \(K_R=XP_R\), the inputs
+of both \(K_T,K_U\) through the last selected site match
+the two fourth axes: even an earlier \(a\)-site has zero
+scalar seed. Thus \(JK_T,JK_U\) are genuine fifth/sixth
+reads and impose the two cleared highest cofactors
+\[
+       \sum_{x\in R}\frac{JK_R(x)}{P_R'(x)}
+                     \prod_{y\in R\setminus\{x\}}z_y=0
+          \qquad (R=T,U).
+\]
+Their padded binary degrees are two and three. The
+[shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode `--physical-ten-seed-zero-old-a-two-hulls` checks
+their padded Sylvester on \(6\binom54\binom43=120\) nested
+roles per profile. The clock, shape-pivot and two products
+are \(731,1197,[536,1211]\) at \(1237\), and
+\(3034,69288,[59496,1770]\) at \(100279\). Thus no
+projective point survives, by the same ordered-root lift;
+no candidate read is divided.
+
+**One axis, rank-three fifth geometry.**
+The true \(z,Cz,C^2z\) fifth lifts of §§18.28/30 and
+their sixth shift apply: with six raw reads the \(\beta\)
+normal has no invariant line, and with five the fifth
+fills \(G\mathcal P_2\), \(G_x=1/(\omega_xP_D'(x))\).
+The \(D\)-profile is \(N/(\omega_x P'(x))\) with nonzero
+affine \(N\) in six geometry, or \(G\) in five.
+
+For \(\tau\ne a\) use §18.28 or §18.30, respectively.
+With \(\kappa\ne0\) their compensated mask \( (X-a)(X-\tau)\)
+erases all old \(a\)-reads, and neither the signed
+\(\tau\)-contrast test nor \(T_1-\tau T_0\) uses an
+\(a\)-seed. With \(\kappa=0\) the sole passive \(a\)-seed
+is nonzero by the two pools, as required in the old
+proofs. For \(\tau=a,\kappa\ne0\), the true fifth mask
+\((C-a)C^jz\) erases both old \(a\)'s; it gives the
+signed §18.1 pair (\(j=0,1\)) in six geometry or
+\(\kappa T_0=0\) (\(j=0\)) in five.
+
+For \(\tau=a,\kappa=0\), the passive \(a\)-seed vector
+is nonzero. If the \(z\)-pair is proportional to this
+seed, let \(\ell\) be the same-clock row annihilating it.
+It kills the full strict sixth. The true degree-five
+scalar primitives calibrate the pools of \(\ell A\)
+to \(L/H'\), and its true tests on the masked fifths
+\((C-a)C^jz\) give the same signed pair or \(LT_0=0\).
+Hence all singleton taps vanish, the actual dirty
+tap vanishes by \(\ell Ad=0\), and the \(a\)-pool
+makes \(\ell A\) a multiple of \(\ell\).
+If the \(z\)-pair is not proportional, use its earlier
+zero read with nonzero seed, or clear the later read
+by causal subtraction; the resulting nonzero seed
+normalizes to one. The site is genuinely sixth-clean.
+Subtract its row \(\beta^c\) from the current \(\beta\).
+The identical paid masked fifths make the numerical
+pools of \(\beta-\beta^c\) zero. The dirty tap vanishes
+by the true \(Ad\), and the other nonclean \(a\)-tap by
+the true \(z\)-read. Singleton and literal taps agree.
+Causality and the zero \(a\)-pool now give
+\(\beta-\beta^c=\delta(e_{\rm current}-e_c)^{\mathsf T}\).
+Either same-clock seed annihilator is invariant under
+\(A,C\), contrary to full \(E_{11}^+\).
+
+**One axis, lower rank.**
+The true first-two distinct seeded nonaxis fourth hull
+in §18.29 has two nonzero readings. At least one is
+measured unless there are two unmeasured spares at
+distinct clocks. In that exception zero fourth geometry
+would put the two readings on those seeded spares, and
+\(\mathfrak w,\mathfrak w C\) kill both spare taps.
+The aligned §18.30/§16.10 proof applies (their distinct
+nonzero spare seeds have just been earned). Otherwise
+the fourth and fifth measured ranks are one and two
+by the nonzero \(\beta\) normal and clock growth.
+
+If just the dirty axis lies in the fifth measurement
+kernel, the actual \((d,Z),(d,Z,CZ)\) flags
+\(Z=Ad/d_2\) give the typed 1260 test of §16.10.
+All first distinct labels there are chosen by genuine
+seed; the first two original head reads and actual
+earlier repeated columns are retained. With two
+unmeasured raw \(\mathfrak w\)-taps at distinct clocks
+this is the only possible kernel: an extra invisible
+fifth and its shift would consume two more invisible
+sixth dimensions, leaving fewer than three measured.
+For two spares at the same \(a\), the focus leaves
+at most one nonzero raw \(\mathfrak w\)-tap; if there
+is none the aligned Gram contradicts the nonzero
+fourth geometry. In the remaining cases an extra
+hidden lift is the sole raw-ignored spare. If fourth,
+use the two-axis argument above, or §16.9's independent
+\(\tau\)-pair when removing the only passive \(a\)
+leaves exactly \(0,D\) and the raw-sighted \(\tau\)-spare.
+
+For a fifth-only hidden lift, the genuine fourth
+generator \(z\) and its first two shifts fill the
+measured sixth, with both axis inputs compensated
+by their paid lifts. The following existing tests
+then apply to the actual matching, not hypothetical
+new scalar donors.
+* Six raw measurements and \(\kappa\ne0\): §18.29's
+  \((C-a)z\) probe includes the current and kills
+  every \(a\)-input, even a seed-zero raw measurement.
+  Its true fifth adjoint test pays the degree-five
+  fit and the binary test on \(D\).
+* Six measurements and \(\kappa=\delta=0\): \(a\) has
+  seeded tap \(\omega_a\), and \(\mathfrak w=0\)
+  since both hidden taps are zero. The true last
+  measured column \(l\) thus has diagonal \(a-l\);
+  all later raw \(\beta\)-taps, including the current,
+  are zero. The §18.29 last-column test compensates
+  the hidden fifth site regardless of its clock.
+* Five measurements and the only passive \(a\) is the
+  hidden fifth: the actual \(0,D\) carrier has only
+  the raw-sighted \(\tau\)-pair after compensation.
+  The diagonal remains \(\omega_a\) and \(W_a=0\).
+  This is the §18.30 reuse of §16.10's last-column
+  test, with the removed \(a\)-seed not used as a donor.
+* Five measurements, passive \(a\) remains, \(\kappa\ne0\):
+  the genuine \((C-a)z\) fit, including the current,
+  has projective \(D\)-numerator \(T_0X-T_1\) by
+  \(\mathfrak w(C-a)z=0\). Its top coefficient is
+  zero by the same paid fifth mask. This is the
+  fixed quartic test of §18.30.
+* In either geometry with \(a\) remaining and
+  \(\kappa=0,\delta\ne0\), the sole nonzero strict
+  \(\mathfrak w\)-tap has \(a\)-pool \(-\delta^2\);
+  the seed is nonzero. Its actual \(z\)-read is
+  zero, hence the site is sixth-clean. The affine
+  \(D\)-numerator and true advances of \(d,e_s,z,Cz\)
+  of grades \(4,6,5,6\) give §18.29's clean-old-\(a\)
+  comparison. Both rows ignore the hidden fifth
+  even if it shares \(a\); no grade-seven clean
+  read is used.
+
+Five-measurement geometry forces \(\delta=\omega_a\ne0\), so this
+exhausts the remaining ranks and physical-ten inventories.

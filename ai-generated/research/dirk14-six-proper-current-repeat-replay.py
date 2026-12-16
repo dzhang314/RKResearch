@@ -3673,3 +3673,56 @@ if '--physical-ten-one-active-unmeasured-old-a' in __import__('sys').argv[1:]:
             print("one active, unmeasured old a:",p,counts,goods)
 
     check_one_active_unmeasured_old_a()
+
+
+if '--physical-ten-seed-zero-old-a-two-hulls' in __import__('sys').argv[1:]:
+    from itertools import combinations
+
+    def check_two_hulls(p, S):
+        I,H,_,_,J,det,res,Pp,_,_,W,core=_physical_thirteen_clock_bank(p,S)
+        add,mul,scale,_=_dirk14_external_shared()["binary_ops"](p)
+        def dp(R,x):
+            return prod(x-y for y in R if y!=x)%p
+        def cofactor(R,ell):
+            T=H([0,*R])
+            f=[0]*len(R)
+            for x in R:
+                q=[1]
+                for y in R:
+                    if y!=x:
+                        q=mul(q,ell[y])
+                f=add(f,scale(q,J(T,x)*I(dp(R,x))))
+            assert len(f)==len(R)
+            return f
+
+        counts=[0,0]
+        products=[1,1]
+        shape=1
+        for a in S:
+            D=[x for x in S if x!=a]
+            e=[sum((x-a)*x**j*I(W[a,x]*x*Pp[x]**2) for x in D)%p
+               for j in range(3)]
+            assert e[0]
+            shape=shape*e[0]%p
+            ell=[
+                {x:scale([x-e[1]*I(e[0]),x*x-e[2]*I(e[0])],
+                         I(W[a,x]*Pp[x])) for x in D},
+                {x:scale([1,x],I(W[a,x]*dp(D,x))) for x in D},
+            ]
+            for U in combinations(D,4):
+                for T in combinations(U,3):
+                    for typ in (0,1):
+                        v=res(cofactor(T,ell[typ]),cofactor(U,ell[typ]),det)
+                        assert v,(p,typ,a,T,U)
+                        products[typ]=products[typ]*v%p
+                        counts[typ]+=1
+        assert counts==[120,120]
+        assert (core,shape,products)=={
+            1237:(731,1197,[536,1211]),
+            100279:(3034,69288,[59496,1770]),
+        }[p]
+        print("seed-zero old a, two actual hulls:",p,core,shape,counts,products)
+
+    for p,S in ((1237,[184,435,507,731,803,1054]),
+                (100279,[26138,39768,49844,50436,60512,74142])):
+        check_two_hulls(p,S)

@@ -55,7 +55,15 @@ field-size hypotheses of that construction. With $\gamma=1$ the
 construction also works over $\mathbb Z[1/p!]$, and base change
 preserves the cleared failure of the next bush.
 
-**Verification.** The proof above is not yet formalized in Lean.
+**Verification.** The [Lean construction](../../lean/RKCert/ReviewedNative/SDIRKInterpolationLayer.lean)
+proves `exists_exactOrder` over every nontrivial commutative ring with
+`p!` a unit. It constructs the cardinal coefficient tables, the
+literal chronological layers, and the output weights, and proves both
+the exact stage count and failure of the next order. The
+[Lean audit](../../lean/AuditSDIRKInterpolationStaircase.lean) also
+instantiates the theorem over `ZMod 25` with nonunit diagonal $5$
+and over `ZMod 2` at order one.
+
 `python3 replay.py` independently evaluates ordinary, unnormalized
 Butcher weight vectors in 184 exact modular tableaux through order
 nine, including nonunit nonzero diagonals in composite rings. It

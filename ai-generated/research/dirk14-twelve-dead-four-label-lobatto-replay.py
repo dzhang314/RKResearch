@@ -383,3 +383,102 @@ def one_active_spare_last_column():
 
 
 one_active_spare_last_column()
+
+# Passive last-column masks for one active cubic, one endpoint and two proper extras.
+def one_active_endpoint_passive():
+    from itertools import combinations, permutations
+
+    assert p == 1237 and len(roots) == 6
+    def sc(f,a):
+        return [a*c % p for c in f]
+    def add(f,g):
+        return [((f[i] if i<len(f) else 0)+(g[i] if i<len(g) else 0))%p
+                for i in range(max(len(f),len(g)))]
+    def arg(L,x):
+        return prod(x-y for y in L if y!=x) % p
+    def dd(L,values):
+        return sum(values(x)*inv(arg(L,x)) for x in L) % p
+    def interp(L,values):
+        q=[]
+        for x,C in card(L).items():
+            q=add(q,sc(C,values(x)))
+        return q
+    def Q(r,x):
+        return [(5*x*x-5*r*x+r*r)%p,(14*x**3-21*r*x*x+9*r*r*x-r**3)%p]
+    def fresult(f,g):
+        a,b=len(f)-1,len(g)-1
+        return det([[0]*i+f+[0]*(b-1-i) for i in range(b)]
+                  +[[0]*i+g+[0]*(a-1-i) for i in range(a)])
+    def binary(U,L,R):
+        f=[0]*(len(U)-1+len(L(U[0])))
+        for x in U:
+            g=sc(L(x),inv(arg(U,x)))
+            for y in U:
+                if y!=x:g=conv(g,R(y))
+            f=add(f,g)
+        return f
+
+    aligned=[1,1,1]
+    aligned_n=[0,0,0]
+    cyclic=[1,1,1,1,1,1]
+    cyclic_n=0
+    for r in roots:
+        S=[x for x in roots if x!=r]
+        T=[0]+S
+        c0=card([r]+T)
+        omega={x:ev(J(c0[x]),r) for x in S}
+        assert all(omega.values())
+        for eta in (0,1):
+            W=lambda x:sc(Q(r,x),x*(x-r)*inv(x-eta))
+            V=[J(interp(T,lambda x:W(x)[j] if x else 0)) for j in (0,1)]
+            F=lambda x:[ev(v,x) for v in V]
+            gates=[binary(U,F,W) for U in list(combinations(S,4))[:2]]
+            z=fresult(*gates)
+            assert z,(r,eta)
+            aligned_n[eta+1]+=1
+            aligned[eta+1]=aligned[eta+1]*z%p
+        for t in S:
+            B=[x for x in S if x!=t]
+            K=J(hull([0]+B))
+            L=lambda x:[ev(K,x)*inv(x*(x-r)) % p]
+            gates=[binary(U,L,lambda x:Q(r,x)) for U in list(combinations(B,3))[:2]]
+            z=fresult(*gates)
+            assert z,(r,t)
+            aligned_n[0]+=1
+            aligned[0]=aligned[0]*z%p
+
+            U={x:omega[x]*arg([r]+T,x) %p for x in S}
+            c=[sum(x**k*inv(U[x]*arg(B,x)) for x in B)%p for k in (0,1)]
+            M=lambda x:(c[0]*x-c[1])%p
+            theta={x:M(x)*inv(omega[x]*arg(S,x))%p for x in S}
+            assert all(c) and all(M(x) for x in [0,1]+S)
+            V0=J(interp(T,lambda x:theta[x] if x in B else 0))
+            Jt=J(card(T)[t])
+            zero=dd(B[:3],lambda x:ev(K,x)*inv((x-t)*theta[x]))
+            a=dd(B,lambda x:ev(Jt,x)*inv(theta[x]))
+            b=-dd(B,lambda x:ev(V0,x)*inv(theta[x]))*inv(a)%p
+            jp=add(V0,sc(Jt,b))
+            q=interp(B[:3],lambda x:ev(jp,x)*inv(theta[x]))
+            seed=(ev(jp,t)-b*ev(q,t))%p
+            rr=[]
+            eguard=dd(T,lambda x:theta.get(x,0))
+            for eta in (0,1):
+                psi={x:theta[x]*inv(x-eta)%p for x in S}
+                l0=dd(T,lambda x:psi.get(x,0))
+                l1=dd(T,lambda x:x*psi.get(x,0))
+                R=lambda x:(l1-l0*x)%p
+                assert R(eta)==eguard
+                V=interp(T,lambda x:R(x)*psi.get(x,0))
+                assert V[-1]==0
+                Jp=J(conv([-t,1],V[:-1]))
+                rr.append(dd(S,lambda x:ev(Jp,x)*inv(psi[x])))
+            vals=[zero,a,seed,rr[0],eguard,rr[1]]
+            assert all(vals),(r,t,vals)
+            cyclic_n+=1
+            cyclic=[x*y%p for x,y in zip(cyclic,vals)]
+    assert aligned_n==[30,6,6] and aligned==[731,1184,168]
+    assert cyclic_n==30 and cyclic==[221,225,344,977,31,528]
+    print("passive last-column aligned:",aligned_n,aligned)
+    print("passive last-column rank three:",cyclic_n,cyclic)
+
+one_active_endpoint_passive()

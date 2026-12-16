@@ -321,3 +321,183 @@ print("reverse unit/proper cofactor guards:",pool_prod,value_prod)
 print("before-fourth seeded proper guards:",early_count,early_prod)
 for k,(n,a) in zip(rtags,actual):
  print("reverse cyclic word probes:",k,n,a)
+
+# Append after forward94f1d318 and reverse f36b0978 replays.
+# Same split prime 100279 and ordered root provider; no old tests altered.
+assert p==100279 and roots==[26138,39768,49844,50436,60512,74142]
+def ghost_probe(a,d,T):
+ return sum(c*d[y]*prod(y-h for h in T) for y,c in a.items())
+def data(r,t,s):
+ S=[x for x in roots if x!=r]
+ T=[0,r,*S];B=[x for x in S if x!=t]
+ omega={x:intat(card(T,x),r) for x in T}
+ U={x:omega[x]*prod(x-y for y in T if y!=x)%p for x in S}
+ C=[sum(ip(U[x]*prod(x-y for y in B if y!=x))*pow(x,j,p) for x in B)%p
+    for j in (0,1)]
+ return {x:E((C[0]*x-C[1])*ip(omega[x]*prod(x-y for y in [s,*S] if y!=x))) for x in S}
+
+def algebra(dd,t,s,S):
+ u,v,w,x,y=S
+ if t==u:
+  d={k:z*b for k,b in dd.items()};d[u]=E(u**3*ip(6))
+ else:
+  d={k:b*(E(u**3*ip(6))/dd[u]) for k,b in dd.items()};d[t]=z
+ taps={}
+ def m1(k):return intp(k,1)
+ def m2(k):return intp(k,2)+d[k]
+ taps[u]=alpha((u,),u,[m1(u)])
+ taps[v]=alpha((u,v),v,[m1(v),m2(v)])
+ def scalar(k,j):
+  return d_int((),taps[k],j,k)/d[k]
+ UV=(u,v);UVW=(u,v,w);UVWX=(u,v,w,x)
+ def a(k):return interp(UV,[scalar(b,3) for b in UV],k)
+ def m3(k):return intp(k,3)+a(k)*d[k]
+ taps[w]=alpha(UVW,w,[m1(w),m2(w),m3(w)])
+ def b(k):return interp(UVW,[scalar(h,4) for h in UVW],k)
+ def m4(k):return intp(k,4)+b(k)*d[k]
+ taps[x]=alpha(UVWX,x,[m1(x),m2(x),m3(x),m4(x)])
+ f=ghost_probe(taps[x],d,[s])-interp(UVW,[ghost_probe(taps[h],d,[s])/d[h] for h in UVW],x)*d[x]
+ if t==y:return f,None
+ def c(k):return interp(UVWX,[scalar(h,5) for h in UVWX],k)
+ taps[y]=alpha(S,y,[m1(y),m2(y),m3(y),m4(y),intp(y,5)+c(y)*d[y]])
+ g=ghost_probe(taps[y],d,[s,t])-interp(UVWX,[ghost_probe(taps[h],d,[s,t])/d[h] for h in UVWX],y)*d[y]
+ return f,g
+
+def early_t(dd,s,t,u,v,w):
+ d={k:b*(E(u**3*ip(6))/dd[u]) for k,b in dd.items()}
+ uv=(u,v);uvw=(u,v,w)
+ a=alpha((u,),u,[intp(u,1)])
+ b=alpha(uv,v,[intp(v,1),intp(v,2)+d[v]])
+ A=lambda k:interp(uv,[d_int((),a,3,u)/d[u],d_int((),b,3,v)/d[v]],k)
+ c=alpha(uvw,w,[intp(w,1),intp(w,2)+d[w],intp(w,3)+A(w)*d[w]])
+ Q=lambda k:interp(uvw,[d_int((),q,4,h)/d[h] for h,q in zip(uvw,(a,b,c))],k)
+ c=alpha(uvw,t,[0,E(1),A(t)])
+ return d_int((),c,4,0)-Q(t)
+
+two_ghost_checks=defaultdict(lambda:[1,1,1])
+two_ghost_counts=defaultdict(int)
+early_count,early_prod=0,1
+for eta in (0,1):
+ for r,t in permutations(roots,2):
+  S=[x for x in roots if x!=r]
+  d=data(r,t,eta)
+  for U in permutations(S):
+   k=U.index(t)
+   f,g=algebra(d,t,eta,U)
+   limits=((0,2),(-1,1),(-1,1),(0,2),(0,0))[k]
+   tag=(eta,k)
+   a=test([f,g if g is not None else E(0),E(0)],*limits)
+   two_ghost_counts[tag]+=1
+   two_ghost_checks[tag]=[b*c%p for b,c in zip(two_ghost_checks[tag],a)]
+  if eta==1:
+   for u,v,w in permutations([y for y in S if y!=t],3):
+    f=early_t(d,eta,t,u,v,w)
+    assert f.ext()==(0,0),(r,t,u,v,w,f.a)
+    early_count+=1
+    early_prod=early_prod*f.a[0]%p
+ktags=sorted(two_ghost_counts)
+receipts=[(two_ghost_counts[k],two_ghost_checks[k]) for k in ktags]
+print("two ghosts, early unseeded t fifth:",early_count,early_prod)
+for k,(n,a) in zip(ktags,receipts):
+ print("two ghosts, proper cyclic sixths:",k,n,a)
+assert (early_count,early_prod)==(720,28246)
+assert ktags==[(a,k) for a in (0,1) for k in range(5)]
+assert all(n==720 for n,_ in receipts)
+assert receipts==[
+ (720,[67126,83205,38759]),(720,[71485,35853,97786]),
+ (720,[71485,35853,97786]),(720,[23190,27251,97786]),(720,[80843,1,1]),
+ (720,[26573,83205,41402]),(720,[71485,69600,70121]),
+ (720,[71485,69600,70121]),(720,[23190,33359,70121]),(720,[17384,1,1])
+]
+
+# Append after the mixed-nine and reverse-two exact sources.
+assert p==100279
+scalar_sum_prod=1
+scalar_sum_count=0
+for r,t in permutations(roots,2):
+ B,_,_,M=reverse_data(r,t)
+ S=[x for x in roots if x!=r]
+ T=[0,*S,r]
+ T0=[0,*S]
+ value=0
+ for x in B:
+  w=intat(card(T,x),r)
+  den=w*prod(x-y for y in B if y!=x)
+  value=(value+M[x]*ip(den)*intat(card(T0,x),t))%p
+ assert value,(r,t)
+ scalar_sum_count+=1
+ scalar_sum_prod=scalar_sum_prod*value%p
+assert (scalar_sum_count,scalar_sum_prod)==(30,76652)
+print("same-clock eigen scalar fifth:",scalar_sum_count,scalar_sum_prod)
+
+# Binary receiver gate; reuse the reflected split-100279 arithmetic above.
+def masked_endpoint_gate():
+    from itertools import combinations
+    def P(f, g):
+        R = [0]*(len(f)+len(g)-1)
+        for i,a in enumerate(f):
+            for j,b in enumerate(g):
+                R[i+j] = (R[i+j]+a*b) % p
+        return R
+
+    def determinant(M):
+        M = [r[:] for r in M]
+        q = 1
+        for i in range(len(M)):
+            j = next((k for k in range(i, len(M)) if M[k][i]), None)
+            if j is None:
+                return 0
+            if j != i:
+                M[i], M[j] = M[j], M[i]
+                q = -q
+            v = M[i][i]
+            q = q*v % p
+            for j in range(i+1, len(M)):
+                u = M[j][i]*ip(v) % p
+                for k in range(i, len(M)):
+                    M[j][k] = (M[j][k]-u*M[i][k]) % p
+        return q % p
+
+    def binary_resultant(f, g):
+        assert len(f) == 3 and len(g) == 4
+        return determinant([[0]*i+f+[0]*(2-i) for i in range(3)]
+                         + [[0]*i+g+[0]*(1-i) for i in range(2)])
+
+    def gate(r, eta, U):
+        K = hull([0,*U])
+        G, guard = [0]*len(U), 1
+        for x in U:
+            v = intat(K, x)
+            assert v, (r, U, x)
+            guard = guard*v % p
+            other = [y for y in U if y != x]
+            den = x*(x-r)*prod(x-y for y in other)
+            term = [(x-eta)*v*ip(den) % p]
+            for y in other:
+                q2 = 5*y*y-5*r*y+r*r
+                q3 = 14*y**3-21*r*y*y+9*r*r*y-r**3
+                term = P(term, [q2, q3])
+            G = [(g+h) % p for g,h in zip(G, term)]
+        return G, guard
+
+    assert p==100279 and roots==[26138,39768,49844,50436,60512,74142]
+    got = []
+    for eta in (0, 1):
+        n, out, guard = 0, 1, 1
+        for r in roots:
+            S = [x for x in roots if x != r]
+            for U4 in combinations(S, 4):
+                G4, h4 = gate(r, eta, U4)
+                guard = guard*h4 % p
+                for U3 in combinations(U4, 3):
+                    G3, h3 = gate(r, eta, U3)
+                    d = binary_resultant(G3, G4)
+                    assert d, (r, eta, U3, U4)
+                    guard = guard*h3 % p
+                    out = out*d % p
+                    n += 1
+        got.append((n, out, guard))
+    assert got == [(120, 19643, 39370), (120, 64691, 39370)], got
+    print("masked proper measurements, endpoint 0/1:", got)
+
+masked_endpoint_gate()

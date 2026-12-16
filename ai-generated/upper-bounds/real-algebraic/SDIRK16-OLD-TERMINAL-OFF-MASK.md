@@ -2626,22 +2626,28 @@ Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py --zero-second
 ## A shared third-row projection for affine terminal \(1\)
 
 **Result and scope.** Keep the regular real ordinary order-ten sealed affine
-zero-mask chart and its actual physical hypotheses above. The old labels are
+chart and its actual physical hypotheses above. The old labels are
 \(1,a,b=2a-1\), with terminal \(1\), and the first two live labels \(y,z\)
 are non-old. If the third label \(w\) is also non-old, its strict tap
 \(S_{wz}\) is nonzero, with either \(a\) or \(b\) penultimate and regardless
-of the second tap. In the linked chart with penultimate \(a\), both middle
+of the second tap, both with no masks and with a sole terminal mask.
+In the linked **zero-mask** chart with penultimate \(a\), both middle
 orders \((b,w)\) and \((w,b)\) therefore admit an exact rational second-clock
 projection from the same three affine comparisons. Nonzero-tap frames
 are not excluded, and no unrestricted stage bound follows.
 
 Use \(Q=(X-1)(X-a)(X-b)\), \(f=(J-I)K=\mu K\),
-\(f+CK=\gamma Q\), \(R=R_1\), and \(\beta=B_R(y)\ne0\) by the
-opposite two old evaluations. For a model \(F\) write
+\(f+CK=\gamma Q\), and \(R=R_1\). For a model \(F\) write
 \(\mathcal E(F)=EF-\mathbf u\,EF_F\), with the same old interpolant
 \(F_F\), quotient \(U_F\), and \(B_F=CU_F/\gamma-F_F\).
-The true pure line is normalized by
-\(Z=(\mathcal E(R)-e_T/q_T)/\beta,\ Z_y=-V_y\ne0\).
+The opposite two old evaluations give \(\beta=B_R(y)\ne0\)
+when there are no masks. With only \(T\) masked, \(u_T=K(T)\),
+so \(\mathcal E(R)_T=0\) and the corrected terminal mean
+\(e_T/q_T-\mathcal E(R)\) has nonzero entry \(1/q_T\) there.
+It lies on the true pure line, whose generator has
+\(Z_y=-V_y\ne0\). Its first read \(V_y B_R(y)\) then proves
+\(\beta\ne0\) in this case as well. Thus in both cases
+\(Z=(\mathcal E(R)-e_T/q_T)/\beta\).
 
 ### One paid read at either third clock
 
@@ -2681,7 +2687,11 @@ Wedging with \((A_i,B_i)\), and using the exact cancellation of
  W_i=m_{i1}B_i-m_{i2}A_i
  -{\bf1}_{i=1}P_1(1)\{p\,\mu F_2(1)-(1-p)\mu F_1(1)\}=0. \tag{8}
 \]
-These paid masks do not depend on the order of \(a,b\) or on \(\delta\).
+The old moment isolators do not depend on the order of \(a,b\)
+or on \(\delta\). In deriving the terminal wedge there is no
+division by \(1-u_T/K(T)\), so a sole mask at \(T\) only makes
+the literal old term there zero, leaving the terminal-unit
+contribution and the same three equations (8).
 
 Use the existing \(K_n=2DK,\ C_n=3S_2DC,\ F_s=(a-1)^2S_2E_b\)
 and correction numerator \(B_n=2HF_s B_R\). The \((A_i,B_i)\)
@@ -2716,7 +2726,8 @@ No \(C\)-zero family is removed, and no second or third clock is lifted.
 
 ### The same graph for either middle order when the penultimate is \(a\)
 
-Now require a linked second tap and penultimate \(a\); use the earlier
+For the remainder of this section return to **zero masks**.
+Require a linked second tap and penultimate \(a\); use the earlier
 \(\omega\ne0,\ P_2\not\equiv0,\ V_z\ne0\) results in their stated
 scope. Put \(P=Q/(X-b)\). The paid \(qP\) row on each \(H_j\)
 gives \(q_wP(w)H_j(w)=\mathcal M(P\mu F_j)-q_bP(b)H_j(b)\),
@@ -2781,54 +2792,132 @@ use \(z=-\sum_j s_jc_j/\sum_j s_j^2\).
 The other comparisons and the endpoint and cardinal identities
 are retained; graph substitution removes no common factor.
 
-If all slopes were zero, all three comparisons would be
-identically zero. The \(G\) comparison would give
-\[
- U_G(X)(X-y+rC(X))=r\gamma F_G(X),\qquad
- (X-b)h=\frac{s}{r\gamma}\,U_G(X)\,[F-\sigma\Omega F_F](X),
- \quad F=F_1-r f .
-\]
-The four distinct roots on the left and degrees at most one
-and three on the right force the cubic factor, already zero at
-\(y,z\), to have exactly one more root at \(b\) or \(w\);
-\(U_G\) has the other. In the first case \(U_G(b)\ne0\)
-forces \((b-y)+rC_b=0\), i.e. the old \(b\) rank loss.
-In the second \(U_G(b)=0\) and \(\mathcal E(F)_w=0\);
-the latter is equivalently \(\mathcal M(QF)=0\), by the
-nonzero weight \(q_wQ(w)\) and the first two zero means.
-These tests never require lifting \(w\).
+### Early-only rank-three pencil
 
-In either case the \(X\) slope gives \(r=-(u_1+p_X(y))/p_2\),
-where \(u_1=[X]U_{J(XK)}/\gamma,\ p_2=[X^2]p_X\ne0\).
-At the *formal* \(t_0=2(a+1)-y\) the published factorization of
-\(2E_b H_X\) gives \(y=4-a\) or
+There is a stronger graph in this same linked no-mask scope that
+does not use a fitted third slope. Write \(u=U_{J(XK)}/\gamma\),
+\(T_R=U_R/\gamma\) in the following coefficient lists.
+With \(t=y+z,\ \nu=z-y-2\), write the three early constraints as
 \[
- q(y)=(5-3a)y^2+(12a^2-26a+10)y-8a^3+12a^2+11a-15=0 .
+                      r(a_0+t a_1)+b_0+\nu b_1=0 .
 \]
-For the old rank loss, use the cleared row
-\(-G_b(4E_bu_1+p_n(y))+3S_2(3a-5)(y-b)\), which is
-\(-3S_2(3a-5)((b-y)+rC_b)\).
-At \(y=4-a\) it is \(-2H\); modulo \(q\) subtract \(G_bq\)
-with \(G_b=2a^3-14a^2+23a-9\) to obtain an affine row. For the other rank loss, \(U_G(b)=0\) allows
-the actual nonzero model to be written
-\((X-b)K_n(I_0+I_1X)+h_0Q(X-b)\).
-The two paid \(\mathcal M(PG)=\Delta_1(G)=0\) rows and
-\(B_G(y)=0\) have determinant affine in \(y\) after removing
-the exact first-row factor \(y-b\). Its old coefficients have
-degree at most nine after the common \(D S_2\).
-Substitute \(y=4-a\), or in either rank case pair the affine row
-\(e_0+e_1y\) with \(q\) by the padded
-\(q_2e_0^2-q_1e_0e_1+q_0e_1^2\).
-The guarded deflations are \(3a-5\) in the degree-12 old-rank
-projection and \(H\) in the degree-4 non-old linear-centre
-projection. The non-old quadratic-centre projection has
-degree 21 with no deflation. The exact covers give
-\(8+2+9\) first-clock lifts, with every needed affine lift
-slope and old divisor separated. All fail
-\(rL_R(y,t_0)+T_R(y,t_0)=0\) by \(>1\). Thus at least
-one comparison slope gives a genuine graph, without
-identifying the actual \(z\) with \(t_0\).
+Subscripts denote polynomial coefficients. The first entries of \(a_0,a_1\) are \(p_1,p_2\), their second entries \(B_{R,1},B_{R,2}\), and their third entries \(B_{G,1},B_{G,2}\); \(b_0=(y+u(y+2),\,T_R(y+2),\,U_G(y+2)/\gamma)\), \(b_1=(u_1+p(y),\,[X]T_R+\beta,\,[X]U_G/\gamma)\). This is only the actual terminal/primitive row system, with the exact zero \(B_G(y)=0\).
+
+#### Rank loss gives two small moment equations
+
+Suppose the \(3\times4\) pencil has a nonzero left null vector \((\alpha,\xi,\zeta)\). Let \(T_0=\alpha p(y)+\xi\beta\). Its first-component identity says \(\alpha p(X)+\xi B_R(X)+\zeta B_G(X)=T_0\). For \(L=\alpha J(XK)+\xi R+\zeta G\) the second-component identity gives \(U_L/\gamma=-\alpha y-(X-y-2)T_0\). Therefore \(F_L=\alpha X+CU_L/\gamma-T_0\), so \(L=KF_L-QU_L\), together with \(f+CK=\gamma Q\), gives
+\[
+             \xi R+\zeta G=\mu\bigl((T_0-\alpha)F_1+T_0 f\bigr).
+ \tag{A}
+\]
+Here \(\mu(XK)+\mu^2K=(X-2)f-K\). The two input coefficients cannot both
+vanish: then \(\alpha=0\), \(\xi=0\) by \(\beta\ne0\), and the remaining
+identically zero \(G\) row would force \(U_G=B_G=F_G=G=0\).
+The actual \(H=(S-I)\mathcal E((T_0-\alpha)F_1+T_0 f)\) is supported on
+\(a,1\). In fact its model is (A), and its pure correction coefficient
+is \(-[(T_0-\alpha)p(y)+T_0(1-p(y))]=-\xi\beta\), which cancels the
+\(\xi R\) correction exactly.
+
+In particular the read at the actual third site vanishes. Its nonzero
+strict gain from the second site multiplies the second input mean, as
+the first input mean is zero. Thus the input is a nonzero multiple
+of \(F=F_1-rf\), and by (A)
+\(\mathcal M(P\mu F)=\Delta_1(\mu F)=0\).
+These identities use the genuine two endpoint models, not an additional
+moment on a comparison tableau. Express them as a Cramer system
+\[
+ \begin{pmatrix}m_K&m_f\\d_K&d_f\end{pmatrix}
+ \binom{y}{r}=\binom{m_X}{d_X},\qquad
+ m_g=\mathcal M(P\mu g),\quad d_g=\Delta_1(\mu g),
+ \quad g=K_n,f_n,XK_n ,
+\]
+where \(K_n=2DK,\ f_n=\mu K_n\). The determinant \(N\) and the two
+Cramer numerators \(Y_0,R_0\) have degree seven in \(a\).
+The exact real cover of \(N=0\) has one box; at it one of the
+two necessary Cramer numerators separates by more than \(2^8\).
+No singular Cramer fibre is divided out.
+
+#### Exact Cramer and cardinal cuts
+
+For \(N\ne0\) set \(y=Y_0/N,\ r=R_0/N\).
+The true \(X,R\) comparisons in \(\nu\) require their affine cross-minor
+to vanish. Write the two pairs as \(r(\ell_X,p_2)+(h_X,k_X)\) and
+\(r(\ell_R,B_{R,2})+(h_R,k_R)\).
+The three coefficients of that minor in \(r\), from quadratic to
+constant, have \(y\)-degrees \(0,2,3\) (the potential cubic in the
+mixed coefficient is \(2p_2 B_{R,2}-2B_{R,2}p_2\)).
+Use the existing row scales \(4E_b,2HF_s\).
+Their common exact coefficient divisor is
+\((a-1)^2DS_2E_b\), and the resulting old degrees are at most six.
+Cramer's homogenization by \(N^3\) therefore gives degree at most 27.
+
+Here the next deflation \(H^2\) is exact without a large formal product.
+Work at an old pole \(a=1,2,3\) over the formal moment field.
+The determinants \(N,R_0\), \(c_s=3S_2D\), and \(C_{n,1}\)
+are units in the local ring, checked symbolically as nonzero there.
+Since \(c_s f_n+C_nK_n=2H Q\), the two moment equations applied to
+\(K_n(X-y)-r f_n\) give
+\[
+ (c_s+rC_{n,1})\binom{m_X}{d_X}
+ +(rC_{n,0}-c_s y)\binom{m_K}{d_K}
+      =2Hr\binom{\mathcal M(P\mu Q)}{\Delta_1(\mu Q)}.
+\]
+Their determinant is \(-R_0\); hence the two coefficients on the left,
+and \(C_n(y)\), are multiples of \(H\).
+For the scaled \(X\) comparison one checks directly that both
+affine coefficients at \(y=-C_{n,0}/C_{n,1}\),
+\(r=-c_s/C_{n,1}\) vanish to order \(H\), after clearing the
+unit powers of \(C_{n,1}\). For the \(R\) comparison use
+\(B_n=C_nU_n-2H F_n\), with the exact interpolation numerator
+\(F_n=F_sF_R\) and \(U_n=(K_nF_n-2DF_sR)/Q\).
+Both \(F_n,U_n\) have an exact \((a-1)^2\) factor.
+Equivalently the old interpolant remains regular at \(a=1\) since
+\(K_n\) is invertible in the local monic quotient \(Q\) there.
+After dividing this row by \((a-1)^2\), its two affine coefficients
+are multiples of \(H\): \(B_n(y)\) is, and in
+\(c_sU_n(z)+r B_n[y,z]\) use
+\(B_n[y,z]=C_{n,1}U_n(z)+C_n(y)U_{n,1}-2H F_n[y,z]\).
+The remaining row divisor \(DS_2E_b\) is a unit at the poles.
+This proves \(H^2\) in the normalized minor, with no division by a
+proper physical pole or removal of any \(C\)-zero family.
+
+The degree-27 coefficient separates. Removing the exact forbidden
+\(H^2\) gives the complete degree-15 cover of seven boxes.
+All old-family and Cramer divisors separate. In every box the actual
+\(R\)-row slope separates, so \(\nu\) is obtained from that row,
+not by a guessed clock pairing. The actual cardinal pair \((N_0,D_0)\)
+from the old-penultimate proof requires \(rD_0=N_0\).
+All seven fail even in the undivided form
+\(r[C_y\Omega(y) f(z)-f(y)C_z\Omega(z)]-(z-y)N_0=0\),
+by \(>2^{-12}\). No non-old repeated clock is removed by proximity.
+
+With rank three, the signed maximal minors of the four columns
+\([a_0,a_1,b_0,b_1]\) are a common nonzero multiple of
+\((r,rt,1,\nu)\); the third minor is nonzero at an actual frame.
+Thus \(\nu\) is the ratio of the fourth and third minors independently
+of which clock is physically third. This is an early-only graph,
+not evidence that any projected point has a tableau.
+
+#### Polynomial normalization of the endpoint row
+
+The actual nonzero homogeneous endpoint model \(G\) is supported in \(\mathcal E(G)\) only on \(a,1\) with no remaining pure correction. The functional \(\Delta_1(F)=\mathcal M((X-1)\mu F)\) and \(\mathcal M(PF)\) both vanish on \(R_1,R_a,V_1\) by their paid model data. These two rows are independent on the degree-four model space: in the invertible five-row moment bank they have independent coefficients at the \(XJ\) and \(X^2\) reads. Their kernel is exactly \(\operatorname{span}(R_1,R_a,V_1)\) since \(a\ne1\) makes those three models independent. Intersect with \(F(b)=0\); this leaves dimension two because \(R_1(b)\ne0\). Intersect with \(B_F(y)=0\), leaving the actual one-dimensional \(G\)-line: indeed \(R(b)V_1-V_1(b)R\) lies in the two-dimensional kernel and has \(B(y)=-\omega\ne0\).
+
+For rational cofactor computation one may therefore write
+\(G=(X-b)(K_0 I+P U)\), \(K_0=-X^2/2+2X-1\), \(I,U\) affine.
+The coefficient frame is invertible since \(P\) and \(K_0\) are coprime:
+\(K_0(1)=1/2,\ K_0(a)=-S_2/2\) are nonzero. Thus the cofactor of the
+two independent moment rows and \(B_G(y)=0\) in this frame is nonzero on every
+actual frame and scales the same \(G\), including at a \(C\)-zero old
+fibre. No formal cofactor of lower rank is substituted for an actual model.
+
+If all three fitted third-comparison slopes vanished, every \(\nu\)
+would give a distinct null ray \((r,r(\nu+2y+2),1,\nu)\) with the
+same \(r\ne0\), contradicting rank three. This replaces the old
+19-box slope argument in the same no-mask scope, not the receipts
+or the zero-tap proof.
 
 Run `sdirk16-affine-linked-terminal-one-third-replay.py` beside the
 tracked sealed linked provider. The default shares one head load
-between both tests; `--zero-tap` and `--graph` select them.
+between both checks. `--zero-tap` is unchanged and `--graph` now
+replays the stronger rank test; revision `b0c87ba40` retains the
+original 19-box slope replay.

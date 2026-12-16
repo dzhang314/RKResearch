@@ -706,7 +706,7 @@ so the six distinct live labels are \(1,a,b,y,z,w\).
    for this part.
 2. If \(\mathsf H_T\) is nonsingular, the penultimate is old, and the second
    strict coefficient is nonzero, there are finitely many ordered clock
-   frames under the additional nonzero guards below. This part does **not**
+   frames under the two model guards verified below. This part does **not**
    exclude any regular fibre or prove that it is realizable. It makes no
    finiteness claim for taps or unrestricted stage counts.
 3. If \(\mathsf H_T\) is nonsingular and the penultimate is non-old, the
@@ -930,6 +930,309 @@ fitted approximation. Each nonzero rational function has finitely many
 eligible real zeros. There are at most two eligible \(y\)'s and at most
 two \(z\)'s for each, and \(w\) is fixed as above. This is a clock-only
 finiteness result.
+
+### The old-penultimate model guards are automatic
+
+Keep the regular real affine sole-terminal-mask chart of the
+preceding old-penultimate argument. In particular the terminal
+\(T\) and its unmasked penultimate \(\tau\) are distinct old
+labels, the two initial labels are non-old, and retain the
+physical and old-family guards above. Write \(d\) for the
+remaining old label. Then \(V_T(d)\ne0\) and
+\([X^2]B_P\ne0\) for the homogeneous model \(P\) in (3).
+Thus no separate condition on either model coefficient is
+needed in the preceding finite-clock result. The already
+excluded singular Hankel and zero second-tap cases are not
+reintroduced; no regular nonzero-coefficient frame is excluded
+by this supplement.
+
+For the first coefficient, if \(V_T(d)=0\), the actual
+penultimate model \(R_\tau+\eta V_T\) still vanishes at \(d\)
+by (2), so \(R_\tau(d)=0\). Both are polynomials in the old
+parameter. In the ordered roles
+\((T,\tau)=(1,a),(1,b),(a,1),(a,b),(b,1),(b,a)\), the complete
+real covers of \(V_T(d)\) give \(4,4,5,1,5,1\) boxes.
+The opposite evaluation \(R_\tau(d)\) separates by more than
+\(2^{-6}\) in every box. No old-model denominator is used to
+exclude these possibilities.
+
+For the other coefficient, keep the old numerators
+\(K_n=2DK,\ C_n=3S_2DC,\ F_s=(a-1)^2S_2E_b\) and
+\(H_0=(a-3)(a-2)^2(a-1)^3\) from the shared interpolation.
+The coefficient of \(X^2\) in \(I_n=F_sF_P\) is
+\(S_2E_bP(1)+2E_bP(a)-DP(b)\).
+With \(U_n=(K_n I_n-2DF_sP)/Q\) the model numerator is
+\(C_nU_n-2H_0 I_n=2H_0F_sB_P\). Its leading coefficient uses only
+\([X]U_n=[X^2]K_n[X^2]I_n-2DF_s[X^4]P\).
+The degree-three coefficient of
+\(3S_2D(J-I)K_n+C_nK_n=2H_0Q\) gives the exact scale
+\[
+ \frac{H_0E_b}{D}[X^2]B_P
+       =\sum_{j=0}^4 v_j(a)[X^j]P,\qquad
+ 2(a-1)^2 v_j
+       =-[X^2]K_n(S_2E_b+2E_ba^j-Db^j)
+        -2(a-1)^2E_b[X]C_n\,{\bf1}_{j=4}.                  \tag{21}
+\]
+The \(v_j\) are integer polynomials of degree six. Modulo
+\(E_b\) they are \(v_0 b^j\): the displayed expression gives
+this after cancelling the unit \(2(a-1)^2\).
+So when \(d=b\), the right-hand side of (21) divides
+exactly by \(E_b\), since \(P(b)=0\). This guard factor,
+already excluded in the regular family, is not an exceptional
+clock root to be restored. No other factor is removed.
+
+The resulting six leading-coefficient polynomials have
+degrees \(9,12,8,9,11,9\), with signed real covers of
+\(5,8,4,5,7,5\) boxes. All required old denominators separate.
+At these exact parameters \(B_P(y)=0\) is affine since
+\([X^2]B_P=0\), and \([X]B_P\) separates by more than \(2^5\),
+so the only possible first clock is \(-B_P(0)/[X]B_P\).
+Use the same scalar mask quadratic (6) to lift the second
+clock. In an actual frame it also vanishes at the remaining
+non-old label \(w\), since the scalar calculation of (5)–(6)
+is unchanged by interchanging \(z,w\). In particular a genuine
+quadratic with two distinct real roots is needed. The replay
+separates its leading coefficient and discriminant on each
+lift; two discriminants are negative. Its exact directed
+quadratic formulas give \(10,14,8,10,12,10\) real second-clock
+lifts. Every one fails the same genuine paid compatibility
+\(\det(r_X,r_{R_T})=0\) by more than \(1/2\).
+There is no extra primitive condition and no new nested norm.
+
+Run `sdirk16-affine-masked-terminal-hankel.py --old-penultimate-guards`
+beside the shared sealed provider. The default replay is unchanged;
+both modes share the numerical scalar quadratic. The common
+old-parameter and finite-fibre projection above is therefore
+valid throughout this regular sole-terminal-mask old-penultimate
+chart. This is finiteness of clocks only, not finiteness of taps,
+an exclusion of regular frames, or an unrestricted stage bound.
+
+### The old penultimate gives a nonzero common clock cubic
+
+Continue the same regular affine chart with the sole mask at an
+old terminal \(T\), an old unmasked penultimate \(\tau\), and the
+remaining old label \(d\). The polynomial \(P\) is the actual
+homogeneous penultimate model (3). We first show \(P(T)\ne0\).
+This ensures that a single model identity recovers the hull of
+the three non-old clocks \(y,z,w\), whichever of \(d,w\) is third.
+
+#### The terminal evaluation cannot vanish
+
+The necessary old-parameter equation for a zero terminal evaluation is
+\[
+ \frac{P(T)}{T-d}
+   =\sum_{0\le k<j\le4}
+       \bigl([X^k]V_T[X^j]R_\tau-[X^k]R_\tau[X^j]V_T\bigr)
+       (Td)^k\sum_{\ell=0}^{j-k-1}T^{j-k-1-\ell}d^\ell=0.       \tag{22}
+\]
+The division is the exact alternating monomial identity, not a
+leading-degree trim. The denominator \(T-d\) is nonzero in an
+actual frame. In the ordered roles \( (1,a),(1,b),(a,1),(a,b),(b,1),(b,a)\),
+the cleared degrees are \(5,5,7,6,7,6\), with
+\(3+3+5+4+5+4\) ordinary old boxes; all regular old scales separate.
+The same quadratic \(B_P(y)=0\) gives 44 first-clock boxes
+(two negative discriminants), and the same (6) gives 84 second-clock
+boxes (two further negative discriminants). The leading coefficients
+and all discriminants separate before using directed quadratic
+formulas. Every lift fails the existing paid compatibility
+\(\det(r_X,r_{R_T})=0\) by more than \(2^{-4}\).
+Thus \(P(T)\ne0\) on the original regular chart. Run
+`sdirk16-affine-masked-terminal-hankel.py --old-penultimate-cubic-pivot`
+beside the same sealed provider. This uses the same lift loop as
+the model-guard replay; it is not a new nested projection.
+
+#### A Hankel identity gives the genuine cubic
+
+Let \(h(X)\coloneqq(X-y)(X-z)(X-w)\) be the actual non-old hull,
+let \(D_\Pi\coloneqq D_yD_zD_w\), and use the quadratic
+\(\Omega_Q\) from the three non-old \(Q\)-moments:
+\[
+ q_j\coloneqq\mathcal M(QX^j),\qquad
+ \Omega_Q(x)\coloneqq(q_2-xq_1)^2-(q_1-xq_0)(q_3-xq_2),
+ \qquad \sigma\coloneqq\lambda/D_\Pi .
+\]
+Here \(\Omega_Q(x)=D_vD_s\) at each non-old \(x\), with
+\(\{v,s\}=\{y,z,w\}\setminus\{x\}\).
+This is the three-site cardinal polynomial, not the different
+four-site cofactor expression \(\Omega(z)\) in (5).
+
+For the four-site Hankel matrix \(\mathsf H_T\) of (1),
+Cauchy–Binet gives the useful identity
+\[
+              h(T)\det\mathsf H_T=D_\Pi-D_T\Omega_Q(T).          \tag{23}
+\]
+Indeed, write \(\nu_x=q_xQ(x)\) on the non-old sites, where
+\(q_x\) denotes the pooled weight, and write
+\(\omega_T=q_TQ_T(T)\). The all-non-old minor is \(D_\Pi/h(T)\):
+each of its three weights is \(\nu_x/(x-T)\), and the
+three derivative products of \(h\) have the negative of the
+squared Vandermonde sign. The other three signed-weight minors
+sum to
+\(\omega_T\sum_{i<j}\nu_i\nu_j(i-T)(j-T)(i-j)^2
+=-\omega_T\Omega_Q(T)\).
+Finally \(\omega_T h(T)=D_T\). No sign condition on the weights
+is used.
+
+Both \(P\) and its old interpolant \(F_P\) vanish at \(d\).
+Put
+\[
+ A\coloneqq P/(X-d),\quad L\coloneqq F_P/(X-d),\quad
+ \mathfrak h(X)\coloneqq C(y)\Omega_Q(y)A(X)+f(y)\Omega_Q(X)L(X).
+                                                               \tag{24}
+\]
+The true first calibration gives
+\(\sigma=-f(y)/(C(y)\Omega_Q(y))\).
+By (2), at every non-old site \(x\) the actual zero
+penultimate mean gives \(A(x)=u_x L(x)=\sigma\Omega_Q(x)L(x)\).
+Hence \(\mathfrak h\) vanishes at all three and has degree at
+most three. At \(T\), \(L(T)=A(T)/k\) and \(\lambda=kD_T\), so
+(23) gives
+\[
+ \mathfrak h(T)=\frac{C(y)\Omega_Q(y) A(T)\det\mathsf H_T}{D_\Pi}\,h(T)
+     \ne0,\qquad
+ \lambda[X^3]\mathfrak h=-f(y)A(T)\det\mathsf H_T.                \tag{25}
+\]
+Every factor asserted nonzero is actual: the clocks are
+distinct, the shares are nonzero, the first calibration separates
+\(C(y)\), (22) excludes \(A(T)=0\), and the singular Hankel
+case is excluded above. Thus \(\mathfrak h\) is a nonzero
+multiple of the exact hull. The remaining pair obeys the
+quadratic obtained by exact division by \(X-y\). Equivalently
+use \(C(y)\Omega_Q(y)A[X,y]+f(y)(\Omega_Q L)[X,y]\), where
+brackets denote polynomial divided differences. It depends only
+on \(a,y\), and the formula does not divide by a near collision.
+
+#### An actual third-row comparison at the non-old clock
+
+This hull also eliminates the missing non-old clock from an
+actual third-row comparison. Use the two old-null inputs of
+(16), with \(F_1=(X-y)K,\ F_2=f\), and let
+\(H_j=(S-I)\mathcal E(F_j)\).
+Each \(H_j\) has model \(\mu F_j\) through length four and zero
+first two means. With \(P_d=Q/(X-d)\), the paid row \(qP_d\)
+leaves just the two possible contributions from \(d,w\).
+Write \(\beta=B_{R_T}(y)\ne0\), which follows from the actual
+nonzero corrected terminal entry at the mask. Define
+\[
+ \Xi_d\coloneqq
+ \frac{\mathcal M(P_d\mathfrak h)+
+              f(y)A(T)\det\mathsf H_T/K(d)}{\mathfrak h(d)},\qquad
+ m_j\coloneqq\mathcal M(P_d\mu F_j).
+                                                               \tag{26}
+\]
+The denominator is nonzero because \(\mathfrak h\) has exactly
+the three non-old roots. In fact
+\(\Xi_d=(D_d-\lambda/K(d))/h(d)
+=q_d P_d(d)(1-u_d/K(d))\) by (25).
+The corrected primitive at old \(d\) gives
+\(\beta(H_1(d),H_2(d))=(1-u_d/K(d))(A_d,B_d)\) with the
+same receipts as (16), regardless of the middle order.
+Therefore, when the actual third clock is \(w\), the two paid rows give
+\[
+ \beta(m_1,m_2)-\Xi_d(A_d,B_d)
+   =\beta q_wP_d(w)S_{wz}\,((z-y)V_z,\delta).
+                                                               \tag{27}
+\]
+The left side depends only on \(a,y\). The comparison needs
+neither the zero-mask endpoint pivot nor division by \(V_z\)
+or by \(S_{wz}\). When that last tap is zero the vector is
+zero; when nonzero it supplies the actual direction in the two
+shared early rows. No general exclusion of the nonzero-tap
+regular frames is asserted.
+
+### The third-row tap is nonzero and the second clock is a rational graph
+
+Keep the same regular real affine sole-terminal-mask chart with
+old unmasked penultimate. If the third live clock is the remaining
+old label \(d\), the earlier adjacent-pair argument for (16)
+already proves \(S_{dz}\ne0\). If it is the other non-old label
+\(w\), the terminal-one wedge extends to the sole terminal mask
+as in the [shared terminal-one proof](SDIRK16-OLD-TERMINAL-OFF-MASK.md#a-non-old-third-clock-cannot-have-zero-tap).
+Here we cover the four remaining side terminal roles. This also
+gives a rational second clock under each of the six ordered
+old roles and either middle order. It does not exclude regular
+frames with a nonzero tap.
+
+#### A pair of paid terminal equations excludes a zero tap
+
+Suppose \(S_{wz}=0\). For the actual inputs of (16), \(H_j\)
+of length at most four is then supported only on the three old
+labels. Hence the paid moment
+\(\mathcal M(Q_T\mu F_j)\) equals \(q_T Q_T(T) H_j(T)\).
+With \(T\) masked the literal term
+\(\mathcal E(\mu F_j)_T\) is zero. Moreover
+\(Z_T=-1/(\beta q_T)\). Since the corrections to the two
+primitives are \(-p_X(y)Z\) and \(-(1-p_X(y))Z\), one gets the
+two direct terminal equalities
+\[
+ \beta \mathcal M(Q_T\mu F_1)=Q_T(T)p_X(y),\qquad
+ \beta \mathcal M(Q_T\mu F_2)=Q_T(T)(1-p_X(y)).                 \tag{28}
+\]
+These use only the existing paid moments and the actual mask.
+There is no division by a primitive response.
+
+For each monomial terminal model, the three coefficients of
+\(B_n=C_nU_n-2H_0 I_n\) divide exactly by
+\(D S_2(a-1)^2\). Define the normalized model
+\(\widetilde B_R\coloneqq B_n/(D S_2(a-1)^2)=2H_0E_bB_R/D\).
+Each monomial coefficient has old degree at most six.
+With \(p_n=4E_bp_X\) and \(F_j^n=2DF_j\), the two equations (28)
+become
+\[
+ Z_1\coloneqq\widetilde B_R(y)\mathcal M(Q_T\mu F_1^n)
+                        -H_0Q_T(T)p_n(y)=0,\qquad
+ Z_2\coloneqq\widetilde B_R(y)\mathcal M(Q_T\mu F_2^n)
+                        -H_0Q_T(T)(4E_b-p_n(y))=0.             \tag{29}
+\]
+Here \(Z_1,Z_2\) have respective \(y\)-degrees at most three and
+two and old degree at most twelve. There is one padded
+quadratic/quadratic projection of \(\widetilde B_P(y)\) and
+\(Z_2\) for each role. When \(d=b\), every coefficient of
+\(\widetilde B_P\) contains \(E_b\): modulo this guard
+\(\widetilde B_{X^j}=b^j\widetilde B_1\) coefficientwise and \(P(b)=0\).
+Divide that exact factor before forming the projection.
+
+For both polynomials the constant term at \(y=4-a\) is
+divisible by \(H_0\), verified in the formal coefficient ring.
+In the translated padded Sylvester determinant the last column
+is made of such constant terms, giving the exact factor
+\(H_0=(a-1)^3(a-2)^2(a-3)\). The translation has determinant
+one; none of these old poles is allowed in the regular chart.
+Thus in the order \((T,\tau)=(a,1),(a,b),(b,1),(b,a)\)
+the raw projection degrees are \(40,42,46,42\) and the reduced
+degrees are \(34,36,40,36\), with the leading degrees separated.
+The full real covers have \(22+22+28+20\) old boxes and
+\(44+44+56+40\) first-clock boxes. Every first-clock lift fails
+\(Z_2=0\) or \(Z_1=0\) by more than \(2^{-13}\).
+There are no second-clock lifts or new model banks.
+
+#### Both middle orders now have the same rational projection
+
+At an old third clock use the actual nonzero receipt pair
+\((A_d,B_d)\) of (16); at a non-old third clock use the
+left side of (27). The established nonzero tap makes either
+pair a nonzero multiple of the actual \(((z-y)V_z,\delta)\).
+Both affine early rows \(r_X,r_{R_T}\) annihilate that pair.
+Write the comparisons in \(\nu=z-y-2\) as \(c_X+s_X\nu\)
+and \(c_R+s_R\nu\). If both slopes were zero, both comparisons
+would vanish identically. The algebraic argument (18)–(20)
+up to the shared fitted \((T,a,y)\) boxes needs only a nonzero
+fixed annihilated direction, not an old third clock.
+On its \(0+6,\ 2+10,\ 2+10\) boxes, both actual old penultimate
+choices now fail \(B_P(y)=0\): all 60 evaluations separate
+by more than \(1/4\).
+It follows that \(s_X^2+s_R^2>0\) at a genuine frame, so
+\[
+       z=y+2-\frac{s_Xc_X+s_Rc_R}{s_X^2+s_R^2}.                \tag{30}
+\]
+This recovers \(z\) rationally from \(a,y\) in each middle
+order, with \(w\) fixed by scalar precision. The argument does
+not solve the remaining regular \(a,y\) equations or assert
+realization of a projected frame.
+
+Run `sdirk16-affine-masked-terminal-hankel.py --old-penultimate-third-graph`
+for the four side zero-tap projections and the shared slope
+boxes. The terminal-one zero-tap replay is unchanged.
 
 ### Regular non-old penultimate: project the penultimate clock first
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Affine zero-mask terminal 1: shared third comparators and zero-tap guard."""
+"""Affine zero-mask terminal 1: third-tap and shared early pencil rank guards."""
 from pathlib import Path
 from runpy import run_path
 from sys import argv
@@ -89,36 +89,53 @@ def exact_cardinal_identity():
     assert o0*q0+o1*q1+o2*q2==o0*q1+o1*q2+o2*q3==0
 
 
-def graph_projectors():
-    A,a,*ms=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
-    P,X,G,D,S2,E,H,Gb,b,Q,Kn,Cn,J,M,px=affine(A,a,ms)
-    LL=Q.exquo(X-G(b)); xb=X-G(b)
-    D1=lambda f:M((X-1)*(J(f)-f))
-    basis=xb*Kn,X*xb*Kn,xb*Q
-    L=list(map(lambda f:M(LL*f),basis))
-    V=list(map(D1,basis))
-    cc=[L[1]*V[2]-L[2]*V[1],L[2]*V[0]-L[0]*V[2],L[0]*V[1]-L[1]*V[0]]
-    l0=2*H*cc[0]+Cn[0,]*cc[2];l1=2*H*cc[1]+Cn[1,]*cc[2]
-    b0,o0=saturate(l0); b1,o1=saturate(l1)
-    assert o0==o1==[0,0,0,0,1,1,0,0] and b0.degree(a)==b1.degree(a)==9
-    l0,l1=b0,b1
-    sl,o=saturate(l0+(4-a)*l1)
-    q0=-8*a**3+12*a*a+11*a-15
-    q1=12*a*a-26*a+10
-    sr,or0=saturate((5-3*a)*l0*l0-q1*l0*l1+q0*l1*l1)
-    assert sl.degree(a)==4 and o==[3,2,1,0,0,0,0,0]
-    assert sr.degree(a)==21 and or0==[0]*8
-
+def rank_project():
+    A,a,*co=ring("a,r0,r1,r2,r3,r4,m0,m1,m2,m3,m4,m5,m6",QQ)
+    P,X,G,D,S2,E,H,Gb,b,Q,Kn,Cn,J,M,px=affine(A,a,co[5:])
+    Qb=Q.exquo(X-G(b));mu=lambda p:J(p)-p
+    Delta=lambda p:M((X-1)*mu(p))
+    f=mu(Kn);g=mu(f);mf=mu(X*Kn)
+    M0,M1,MX=[M(Qb*p)for p in (f,g,mf)]
+    D0,D1,DX=map(Delta,(f,g,mf))
+    NN=M0*D1-M1*D0
+    YY=MX*D1-M1*DX
+    RR=M0*DX-MX*D0
+    N,vs=saturate(G(NN)+G(YY)*X+G(RR)*X*X)
+    n,y,r=(N[i,]for i in range(3))
+    assert vs==[0]*8 and [p.degree(a)for p in (n,y,r)]==[7,7,7]
+    assert all(n.evaluate(a,t) and r.evaluate(a,t) for t in (1,2,3))
+    R=sum(G(rr)*X**i for i,rr in enumerate(co[:5]))
+    Fsn=(a-1)**2*S2*E;cs=3*S2*D
+    Fn=G(S2*E*R.evaluate(X,A.one))*Q.exquo(X-1)+G(2*E*R.evaluate(X,a))*Q.exquo(X-G(a))-G(D*R.evaluate(X,b))*Qb
+    Un=(Kn*Fn-G(2*D*Fsn)*R).exquo(Q)
+    Fn.exquo(G((a-1)**2))
+    Un.exquo(G((a-1)**2))
+    Bn=Cn*Un-2*G(H)*Fn
+    p2,b2=px[2,],Bn[2,]
+    lx=G(px[1,])+2*G(p2)*(X+1);lr=G(Bn[1,])+2*G(b2)*(X+1)
     ux1=-6*(a-1)*(2*a*a-10*a+11)
-    qq=G(5-3*a)*X*X+G(q1)*X+G(q0)
-    r=-G(Gb)*(px+G(ux1))+G(3*S2*(3*a-5))*(X-G(b))
-    assert Cn.evaluate(X,b)==-D*Gb and r.evaluate(X,4-a)==-2*H
-    r=r-G(Gb)*qq
-    assert r.degree()==1
-    pp,os0=saturate((5-3*a)*r[0,]**2-q1*r[0,]*r[1,]+q0*r[1,]**2)
-    assert pp.degree(a)==12 and os0==[0,0,0,1,0,0,0,0]
-    return ((pp,r[0,],r[1,]),(sl,l0,l1),(sr,l0,l1))
-
+    hx=G(px[0,]+2*ux1)+G(4*E+ux1)*X
+    hr=G(cs)*(Un+2*G(Un[1,]))
+    kx=G(ux1)+px;kr=G(cs*Un[1,])+Bn
+    ll=lx*G(b2)-lr*G(p2)
+    lh=lx*kr+G(b2)*hx-lr*kx-G(p2)*hr
+    hh=hx*kr-hr*kx
+    assert [p.degree()for p in (ll,lh,hh)]==[0,2,3]
+    # At the old poles, the two moment rows make C_n(y) and
+    # c_s+r C_n,1 multiples of H. Certify the exact X-row
+    # substitution at the corresponding rational formal centre.
+    q=Cn[1,];m=-Cn[0,];R0=-cs
+    assert H.gcd(q*cs)==A.one
+    Py=px[0,]*q*q+px[1,]*m*q+px[2,]*m*m
+    (R0*q*(px[1,]*q+p2*m)+4*E*m*q*q+px[0,]*q**3-(m+2*q)*Py).exquo(H)
+    (R0*p2*q+ux1*q*q+Py).exquo(H)
+    # First remove only shared guarded affine old factors.
+    rows=ll+lh*X+hh*X**4
+    rows,vs0=saturate(rows)
+    assert vs0==[2,0,0,0,1,1,1,0]
+    assert [[rows[j,].degree(a)for j in sl]for sl in ((0,),range(1,4),range(4,8))]==[[5],[6,6,5],[6,6,6,6]]
+    B0=rows[0,];B1=[rows[j,]for j in range(1,4)];B2=[rows[j,]for j in range(4,8)]
+    return B0,B1,B2,n,y,r
 
 def zero_wedges():
     A,a,*co=ring("a,r0,r1,r2,r3,r4,m0,m1,m2,m3,m4,m5,m6",QQ)
@@ -181,35 +198,54 @@ def exact_old_valuations(f,g):
         assert min(sum(V[i][p[i]]for i in range(3))for p in permutations(range(3)))==m
 
 
-def check_graph(u,linked_data,Ball):
-    (one,zero,peval,sep,margin,add,cover,tighten,M,RT)=(
-        u[k]for k in ("one","zero","peval","sep","margin","add","cover","tighten","M","RT"))
-    vals=[M([zero]*j+[one])for j in range(7)]
-    enc=enclose_coefficients(one,zero,vals)
+def check_pencil_rank(u,data,Ball):
+    (one,zero,sep,peval,margin,add,mul,scale,sub,quo,cover,tighten,M,RT,VT,mu)=(
+        u[k]for k in ("one","zero","sep","peval","margin","add","mul","scale","sub","quo","cover","tighten","M","RT","VT","mu"))
     R=RT(one)
-    total=[]
-    for k,p in enumerate(graph_projectors()):
-        ap,r0,r1=map(enc,p)
-        sep(ap[-1]); bb=cover(ap,87)
-        assert len(bb)==(8,2,9)[k]
-        for bb0 in bb:
-            a=tighten(ap,bb0)or bb0
-            for d in old_guards(a)[:7]:
-                sep(d)
-            b=2*a-1
-            y=4-a if k==1 else -peval(r0,a)/sep(peval(r1,a))
-            z0=2*(a+1)-y
-            K,C,_,Q,model,_=linked_data(u,(one,a,b))
-            UR,BR=model(R)
-            JX=[zero,zero]+[v/(i+2)for i,v in enumerate(K)]
-            UX,BX=model(JX); PX=add([zero,one],BX)
-            rho=-(UX[1]+peval(PX,y))/sep(PX[2])
-            LR=BR[1]+2*(a+1)*BR[2]
-            TR=peval(UR,z0)+(z0-y-2)*peval(BR,y)
-            cR=rho*LR+TR
-            total.append(margin(cR))
-    assert len(total)==19 and min(total)>Ball.unit
-    print("Affine T=1 / old a: 8+2+9 joint graph-slope guards >1.")
+    enc=enclose_coefficients(one,zero,R+[M([zero]*j+[one])for j in range(7)])
+    b0,b1,b2,N,Y,R0=rank_project()
+    b0=enc(b0);b1=list(map(enc,b1));b2=list(map(enc,b2));N=enc(N);Y=enc(Y);R0=enc(R0)
+    sep(N[-1]); covers=cover(N,90)
+    assert len(covers)==1
+    a0=covers[0]
+    a=tighten(N,a0)or a0
+    assert max(margin(peval(v,a))for v in (Y,R0))>256*Ball.unit
+    Np=([one],N,mul(N,N),mul(N,mul(N,N)))
+    Yp=([one],Y,mul(Y,Y),mul(Y,mul(Y,Y)))
+    pp=add(mul(b0,mul(N,mul(R0,R0))),
+           *(mul(b1[j],mul(R0,mul(Yp[j],Np[2-j])))for j in range(3)),
+           *(mul(b2[j],mul(Yp[j],Np[3-j]))for j in range(4)))
+    assert len(pp)==28
+    sep(pp[-1])
+    for old,n in ((1,6),(2,4),(3,2)):
+        for _ in range(n):
+            pp=quo(pp,[-old*one,one])
+    assert len(pp)==16
+    aa=cover(pp,90)
+    assert len(aa)==7
+    cuts=[]
+    for a0 in aa:
+        a=tighten(pp,a0)or a0
+        for d in old_guards(a)[:7]:sep(d)
+        nd=sep(peval(N,a))
+        y,r=peval(Y,a)/nd,peval(R0,a)/nd
+        old=(one,a,2*a-1)
+        K,C,_,Q,model,_=data(u,old)
+        f=mu(K)
+        Ur,Br=model(R)
+        cR=r*(Br[1]+2*(y+1)*Br[2])+peval(Ur,y+2)
+        sR=r*Br[2]+Ur[1]+peval(Br,y)
+        z=y+2-cR/sep(sR)
+        q=[M([zero]*j+Q)for j in range(4)]
+        O=[q[2]**2-q[1]*q[3],q[0]*q[3]-q[1]*q[2],q[1]**2-q[0]*q[2]]
+        sy=peval(C,y)*peval(O,y); fy=peval(f,y);oz=peval(O,z)
+        W=sy*peval(K,z)+fy*oz
+        D=sy*peval(f,z)-fy*peval(C,z)*oz
+        c=r*D-(z-y)*W
+        cuts.append(margin(c))
+    assert len(cuts)==7 and min(cuts)>Ball.unit//4096
+    print("Affine terminal 1 / penultimate a: exact rank-three model pencil; singular Cramer 1 (>2^8), regular degree 15 / 7 scalar cuts (>2^-12).")
+
 
 def check_zero_tap(u,Ball):
     (one,zero,peval,sep,margin,add,mul,scale,sub,quo,cover,tighten,M,RT)=(
@@ -268,7 +304,7 @@ def main():
         if argv[1:]!=["--zero-tap"]:
             exact_cardinal_identity()
             linked_data=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))["linked_data"]
-            check_graph(u,linked_data,Ball)
+            check_pencil_rank(u,linked_data,Ball)
         if argv[1:]!=["--graph"]:
             check_zero_tap(u,Ball)
     finally:

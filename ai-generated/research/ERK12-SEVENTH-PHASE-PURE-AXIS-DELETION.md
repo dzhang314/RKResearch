@@ -2319,6 +2319,136 @@ The [shared exact replay](erk12-thirteen-pool-lobatto-guards.py)
 instead gives \(P_5/m_3\) residues \(54,28\) by the same Gram.
 All reductions concern proper clocks only, not the raw taps.
 
+## Living origin and two raw taps: both 13 and 14 must live
+
+Keep thirteen effective pools in the same tight or proportional
+ledger, now with living literal origin, sole living unit, living
+17 and nonzero Legendre component. If 11 and 12 are both raw,
+then **13 and 14 both live**. This is independent of the pole
+orientation. No other living-origin inventory is excluded.
+
+### Three late roots and the actual slope at infinity
+
+Suppose \(v\), one of 13/14, is raw, and \(w\) lives. Use
+the already paid normalized taps \(Q_T\), \(\rho_j=1-a/j\),
+\(\Delta=\rho_v\rho_w\ne0\) and \(k_4\) as above. Put
+\(m=\rho_u\rho_t\) and let \(e_i\) be the three symmetrics
+of \(\rho_u,\rho_t,\rho_w\). The actual \(R_1\)-root
+has \(\rho_v=-m\), so \(e_3=-\Delta\). The same actual
+\(R_3\) normalization yields
+\[
+ \frac{\Delta(m+Z)(1-5Z+10Z^2)
+       -\prod_{j=u,t,v,w}(Z-\rho_j)}{Z}
+ =-(Z+m)\bigl[Z^2-(e_1+10\Delta)Z+e_2+5\Delta\bigr].
+\]
+The other two raw roots are exactly the two taps. Comparing
+with \(Q_T\) puts the actual late triple in
+\[
+ J(Z)=\Delta Z^3-[(4-20a)\Delta+20ak_4]Z^2
+                                  -4\Delta^2 Z+\Delta^2 .
+\]
+
+The actual proper hull is \(L_6+\ell D_5\), with \(\ell\)
+affine by the nonzero Legendre term. At the proper pole
+\(D_5(a)\ne0\) by coprimality. Removing \(a\) and writing
+\(\eta\) for the affine slope gives the other-root polynomial
+\[
+ K_\eta(y)=\frac{D_5(a)L_6(y)-L_6(a)D_5(y)}{y-a}
+                   +\eta D_5(a)D_5(y).
+\]
+Thus \(J\) divides \(Q(Z)=(1-Z)^5 K_\eta(a/(1-Z))\).
+Its formal pseudo-remainder gives three coefficients
+\(v_i+\eta w_i\). Removing only factors of \(a,\Delta,D_5(a)\)
+from their pairwise minors gives bidegrees
+\((4,18),(6,23),(6,22)\) in \((\Delta,a)\). The three
+formal pole resultants, stripping only \(a,D_5(a)\), have
+degrees 121, 121, 153. Their common factor is
+\(B_4 k_4^3 A_{78}\) up to content, where
+\(B_4=99a^4-231a^3+189a^2-63a+7\) and \(A_{78}\)
+is irreducible. Over the two quartic fields \(B_4,k_4\),
+the minor gcds are \(1,\Delta\), respectively.
+
+At the simple place \(a=10\bmod43\), one minor retains
+degree in \(\Delta\), and their gcd reduces to \(\Delta-15\).
+The residue vectors have \(w=0,\ v\ne0\). Some exact \(w_i\)
+must therefore be nonzero; the actual slope is algebraic
+but *nonintegral* at this place. Scale \(Q\) by \(\eta^{-1}\).
+Its residue is the transformed \(D_5\) up to a unit,
+with unit quintic leader and nonzero value at \(Z=1\).
+The five proper reflected roots reduce simply to
+\(2,9,22,35,42\), of which \(J\) retains \(9,22,42\).
+Thus the two earlier actual living **forward** labels
+reduce to \(42,9\). This uses projective infinity, not
+a finite residue for \(\eta\).
+
+### The actual early fifth reads exclude that residue
+
+The common chronology leaves the first five seeded
+nonzero positions \(5,7,8,9,10\). The tight core is
+silent; in the proportional core any active raw contrast
+is on the pole, not on these retained reads. The late
+\(\sigma\) deletion is later. The actual supported \(r_0\)
+vanishes through these positions, and \(F_5\) is wholly
+raw. Put \(P(X)=P_5(1-X)/m_3\) from its true fifth model;
+the common four earned moments and the \(y^2(1-y)\) Gram
+give
+\[
+ P\bmod43=3X^5-4X^4+3X^3+20X^2+10X.
+\]
+The normalization \(m_3\ne0\) holds by the same positive
+Gram. In characteristic zero \(P(0)=P(f)=0\) for either
+earlier proper living \(f\). The zero prefix identifies
+\(P\) with a nonzero multiple of the actual head through
+the five retained reads. By the
+[four-core calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md)
+the first two, with forward clocks \(A,B\), are raw, and
+the [actual Hermite gate](ERK12-FOUR-CORE-HERMITE-GATE.md)
+gives \(P(X)=P(A)F_r(X/A)\) at the first four reads, where
+\(r=B/A\) and
+\[
+ F_r(X)=-24X^5+(30r+45)X^4-(60r+20)X^3+30rX^2.
+\]
+In particular one of the two proper living \(f\)'s is
+third or fourth. Choose it, so \(F_r(f/A)=0\) and
+\[
+ N_B=f(24f^2-45fA+20A^2),\quad D_B=30(f-A)^2,\quad
+ B=N_B/D_B,\quad K_B=6N_B^2-15AN_BD_B+10A^2D_B^2.
+\]
+For \(P_h(n,d)=d^5P(n/d)\), the first-two ratio
+requires \(G=A^5P_h(N_B,D_B)-P(A)N_B^3 K_B=0\).
+The four pairwise coprime factors \(A,N_B,N_B-A D_B,J_f\),
+\(J_f=10A^2-15fA+6f^2\), divide \(G\) exactly:
+use \(P(0)=P(f)=0\), the identity at \(B=A\), and
+\(N_B-fD_B=-fJ_f\). All four are nonzero at the true
+clocks. They have unit leaders here, and \(G\) has
+preserved degree 17, leaving a degree-nine integral
+quotient of unit leader. This makes \(A\) integral;
+no reduced distinctness of the raw clocks is assumed.
+
+If the third is noncritical, the paid secant gives the
+other third/fourth clock \(C=N_C/D_C\), with
+\[
+ D_C=N_B K_B(f-A)+A^3(fD_B-N_B)D_B^2,\quad
+ N_C=A N_B K_B(f-A)+A^3(fD_B-N_B)N_BD_B .
+\]
+If its actual denominator were zero, the true secant
+after dividing its constant term by \(A^3D_B^3\)
+would force \((f-B)(B-A)=0\). If the critical third
+is raw, take instead \((N_C,D_C)=(A,2)\) and \(f\)
+fourth. In both branches use the actual
+\(P(C)=P(A)F_r(C/A)\) cleared by \(A^5D_BD_C^5\);
+nothing is divided at a residue clock. For \(f=42,9\)
+this polynomial is coprime modulo 43 to the degree-nine
+head quotient. Finally, if the critical third is living,
+take it as \(f\). Then \(A=2f,\ B=7A/30\) from
+\(F_r(1/2)=(30r-7)/16\); the true ratio has nonzero
+residues 17 and 33. This exhausts the slice.
+
+Run the [shared exact replay](erk12-thirteen-pool-lobatto-guards.py)
+with argument `living-origin-double-raw` for these checks.
+The usual invocation retains the previous raw-origin
+and Lobatto regression modes.
+
 ## Global slack raw rank: at most twelve effective \(h\)-pools
 
 Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\)

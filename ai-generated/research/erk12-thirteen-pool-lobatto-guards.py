@@ -444,8 +444,132 @@ def raw_origin_tap_consumers():
         else:check(mode)
 
 
-earlier_unit()
-zero_legendre()
-p239_lobatto(J2,"global slack m=13")
-raw_origin_reciprocal()
-raw_origin_tap_consumers()
+def living_origin_double_raw():
+    from sympy.polys.rings import ring
+
+    Sx=s.symbols("a d Z N")
+    aS,dS,zS,nS=Sx
+    def primitive(expr,*gens):
+        p=s.Poly(expr,*gens,domain=s.QQ).clear_denoms()[1].primitive()[1]
+        return p if p.LC()>0 else -p
+
+    D=D5
+
+    def L(x):
+        return 924*x**6-2772*x**5+3150*x**4-1680*x**3+420*x*x-42*x+1
+
+    def k4(x):
+        return 99*x**4-165*x**3+90*x*x-18*x+1
+
+    assert s.Poly(D(aS),aS).gcd(s.Poly(L(aS),aS)).degree()==0
+    R,Z,a,d,N=ring("Z,a,d,N",s.ZZ)
+    def trans(P,nn):
+        return sum(int(s.Poly(P(aS),aS).nth(i))*a**i*(1-Z)**(nn-i) for i in range(nn+1))
+    DZ=trans(D,5)
+    Q=(D(a)*trans(L,6)-L(a)*(1-Z)*DZ).exquo(a*Z)+N*D(a)*DZ
+    J=d*Z**3-((4-20*a)*d+20*a*k4(a))*Z**2-4*d*d*Z+d*d
+    rem=Q.prem(J)
+    def coeff(i,j):
+        return R.from_dict({(0,ka,kd,0):v for (kz,ka,kd,kn),v in rem.items() if (kz,kn)==(i,j)})
+    v=[coeff(j,0) for j in range(3)]
+    w=[coeff(j,1) for j in range(3)]
+    S,dd,aa=ring("d,a",s.ZZ)
+    minor=[]
+    for i,j in itertools.combinations(range(3),2):
+        r=v[i]*w[j]-v[j]*w[i]
+        for q in (a,d,D(a)):
+            while not r.rem(q): r=r.exquo(q)
+        minor.append(S.from_dict({(kd,ka):x for (_,ka,kd,_),x in r.primitive()[1].items()}))
+    assert [(r.degree(0),r.degree(1)) for r in minor]==[(4,18),(6,23),(6,22)]
+    norms=[]
+    for (i,j),degrees in zip(itertools.combinations(range(3),2),[(124,121),(124,121),(162,153)]):
+        r=primitive(minor[i].resultant(minor[j]).as_expr(),aS)
+        orig=r.degree()
+        for f in [s.Poly(aS,aS),s.Poly(D(aS),aS)]:
+            while (h:=r.gcd(f)).degree()>0:r=r.exquo(h).primitive()[1]
+        assert (orig,r.degree())==degrees
+        norms.append(r)
+    common=norms[0].gcd(norms[1]).gcd(norms[2]).primitive()[1]
+    Fk=[s.Poly(99*aS**4-231*aS**3+189*aS*aS-63*aS+7,aS),s.Poly(k4(aS),aS)]
+    assert common.degree()==94 and all(f.is_irreducible for f in Fk)
+    A78=common.exquo(Fk[0]*Fk[1]**3).primitive()[1]
+    assert A78.degree()==78 and A78.is_irreducible
+    for f,degree in zip(Fk,[0,1]):
+        K=s.QQ.algebraic_field(s.CRootOf(f.as_expr(),0))
+        g=None
+        for r in minor:
+            r=s.Poly(r.as_expr(),dS)
+            cr={i:K.new(s.Poly(r.nth(i),aS).rem(f).all_coeffs()) for i in range(r.degree()+1)}
+            ff=s.Poly.from_dict({(i,):x for i,x in cr.items()},dS,domain=K)
+            g=ff if g is None else g.gcd(ff)
+        assert g.monic().as_expr()==dS**degree
+
+    p=43;a0=10;d0=15
+    def poly(expr,var): return s.Poly(expr,var,modulus=p)
+    a43=poly(A78.as_expr(),aS)
+    assert a43.degree()==78 and not a43.eval(a0)%p and a43.diff().eval(a0)%p and D(a0)%p
+    mm=[poly(r.as_expr().subs(aS,a0),dS) for r in minor]
+    assert any(q.degree()==r.degree(0) for q,r in zip(mm,minor))
+    assert mm[0].gcd(mm[1]).gcd(mm[2]).monic()==poly(dS-d0,dS)
+    vv,ww=[[int(f.as_expr().subs({aS:a0,dS:d0}))%p for f in ss] for ss in [v,w]]
+    assert any(vv) and not any(ww)
+    inf=poly(DZ.as_expr().subs(aS,a0),zS)
+    assert inf.degree()==5 and inf.eval(1)%p
+    Y=s.symbols("Y")
+    yf=[j for j in range(p) if D(j)%p==0]
+    assert yf==[2,9,22,35,42]
+    late=poly(J.as_expr().subs({aS:a0,dS:d0}),zS)
+    assert late.degree()==3
+    inlet=[j for j in yf if not late.eval((1-a0*pow(j,-1,p))%p)%p]
+    assert inlet==[9,22,42]
+    early=[(1-j)%p for j in yf if j not in inlet]
+    assert early==[42,9]
+    print("degree94 -> irreduc78; quartic-field gcds 1 and Delta; p43 a10, Delta15, slope infinity",flush=True)
+
+    H=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4)))
+    m=H.inv()*s.Matrix([s.Rational(1-d0,3*a0),1,2*a0,s.Rational(10,3)*a0*a0,5*a0**3])
+    def red(x): return int(x.p)*pow(int(x.q),-1,p)%p
+    X=s.symbols("X")
+    P=poly(X*sum(red(q)*(1-X)**i for i,q in enumerate(m)),X)
+    assert P.as_expr()==3*X**5-4*X**4+3*X**3+20*X**2+10*X
+    A=s.symbols("A")
+    AA=poly(A,A)
+    PA=poly(P.as_expr().subs(X,A),A)
+    def ph(n,d):
+        return sum((int(P.nth(i))*n**i*d**(5-i) for i in range(6)),poly(0,A))
+    for f0,critical in zip(early,[17,33]):
+        assert f0 and not P.eval(f0)%p
+        Bn=poly(f0*(24*f0*f0-45*f0*A+20*A*A),A)
+        Bd=poly(30*(A-f0)**2,A)
+        K=6*Bn**2-15*AA*Bn*Bd+10*AA**2*Bd**2
+        head=AA**5*ph(Bn,Bd)-PA*Bn**3*K
+        assert head.degree()==17
+        for q in [AA,Bn,Bn-AA*Bd,poly(10*A*A-15*f0*A+6*f0*f0,A)]:
+            head=head.exquo(q)
+        assert head.degree()==9
+        den=Bn*K*(f0-AA)+AA**3*(f0*Bd-Bn)*Bd**2
+        num=Bn*K*(f0-AA)*AA+AA**3*(f0*Bd-Bn)*Bn*Bd
+        def read(n,d):
+            q=(-24*n**5*Bd+(30*Bn+45*AA*Bd)*n**4*d
+               -(60*Bn*AA+20*AA**2*Bd)*n**3*d**2+30*Bn*AA**2*n*n*d**3)
+            return AA**5*ph(n,d)*Bd-PA*q
+        r1,r2=read(num,den),read(AA,poly(2,A))
+        assert (r1.degree(),r2.degree())==(57,12)
+        assert head.gcd(r1).degree()==head.gcd(r2).degree()==0
+        A0=2*f0%p
+        r0=7*pow(30,-1,p)%p
+        B0=A0*r0%p
+        assert (P.eval(B0)-P.eval(A0)*r0**3*(6*r0*r0-15*r0+10))%p==critical!=0
+        print(f"earlier living f={f0}: degree9 head gcd one in both branches; critical-living residual {critical}",flush=True)
+
+
+import sys
+
+if sys.argv[1:]==["living-origin-double-raw"]:
+    living_origin_double_raw()
+else:
+    earlier_unit()
+    zero_legendre()
+    p239_lobatto(J2,"global slack m=13")
+    raw_origin_reciprocal()
+    raw_origin_tap_consumers()

@@ -1189,7 +1189,7 @@ if '--physical-ten-ignored-old-a' in __import__('sys').argv[1:]:
 
 
 # Shared physical-ten fourth comparison, preserving all earlier modes.
-if '--physical-ten-fourth-cube' in __import__('sys').argv[1:]:
+if {'--physical-ten-fourth-cube','--six-shared-early-pair'} & set(__import__('sys').argv[1:]):
     from itertools import combinations, permutations
     aux = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
     p = 100279
@@ -1230,7 +1230,7 @@ if '--physical-ten-fourth-cube' in __import__('sys').argv[1:]:
     def row(U,A):
         return {x:sum(v*z for v,z in zip(b,A)) % p for x,b in weights[U].items()}
 
-    def leading_four(r,s,w,xs,model,deg,zero_clock=None):
+    def leading_four(r,s,w,xs,model,deg,zero_clock=None,fixed_profile=False):
         c = r**3*inv(6) % p
         aff = {x:[ev(card([r,s],z),x) for z in (r,s)] for x in (w,*xs)}
         quad = {x:[ev(card([r,s,w],z),x) for z in (r,s,w)] for x in xs}
@@ -1252,7 +1252,7 @@ if '--physical-ten-fourth-cube' in __import__('sys').argv[1:]:
             Yw = sum(x*U[x]*h[x] for x in U) % p
             return h,Hr,Hs,Hw,Es,Fs,Zs,Ys,Fw,Yw,R0
         bank = [start(T) for T in range(5)]
-        R0 = interp([z[-1] for z in bank[:deg+1]])
+        R0 = interp([z[-1] for z in bank[:deg+1]]) if deg else [bank[0][-1]]
         assert R0[-1] and ev(R0,4) == bank[4][-1]
         results = []
         for x in xs:
@@ -1270,8 +1270,9 @@ if '--physical-ten-fourth-cube' in __import__('sys').argv[1:]:
                 h = {**h,x:H}
                 return ((sum(M[z]*h[z] for z in M)-Zx*Hw*H) % p,
                         (sum(z*M[z]*h[z] for z in M)-Yx*H) % p)
-            if x == zero_clock:
-                R1,R2 = map(interp,zip(*(end(T,0) for T in range(5))))
+            if x == zero_clock or fixed_profile:
+                R1,R2 = map(interp,zip(*(end(T,bank[T][0][x] if fixed_profile else 0)
+                                           for T in range(5))))
                 unit = gcd(gcd(R0,R1),R2)
             else:
                 coeffs = []
@@ -1334,3 +1335,62 @@ if '--physical-ten-fourth-cube' in __import__('sys').argv[1:]:
     assert rank_four_counts == [1080]*3
     assert rank_four_products == [[6868]*3,[8201]*3,[7092]*3]
     print("six-proper physical-ten singleton-root rank-four:",p,rank_four_counts,rank_four_products)
+
+    if '--six-shared-early-pair' in __import__('sys').argv[1:]:
+        # Six shared, dead literal origin: early pair of weighted stages.
+        mask_n, mask_p = [0,0], [1,1]
+        const_n, const_p = [0,0], [1,1]
+        zero_n, zero_p = 0, 1
+        cyc_n, cyc_ld, cyc_p = [0]*3, [1]*3, [1]*3
+        for a,b in permutations(S,2):
+            T = [x for x in S if x != b]
+            U = [x for x in T if x != a]
+            omega = {x:J(card([0,*T],x),a) for x in T}
+            W = {x:inv(omega[x]*prod(x-y for y in T if y!=x)) for x in T}
+            marks = {x:inv(x*(x-a)*omega[x]*
+                          prod((x-y)**2 for y in U if y!=x)) for x in U}
+            L0 = sum(marks.values()) % p
+            L1 = sum(x*q for x,q in marks.items()) % p
+            for y in T:
+                v = (y*L0-L1) % p
+                assert v, (a,b,y)
+                k = int(y == a)
+                mask_n[k] += 1
+                mask_p[k] = mask_p[k]*v % p
+                h = {x:(x-y)*W[x] % p for x in T}
+                for r,s,w in permutations([x for x in T if x != y],3):
+                    v, _ = leading_four(r,s,w,(),lambda _:h,0)
+                    const_n[k] += 1
+                    const_p[k] = const_p[k]*v % p
+                if y == a:
+                    for r,s in permutations(U,2):
+                        B = row((r,s,a),[moment(a,j) for j in (1,2,3)])
+                        v = (B[r]*h[r]+B[s]*h[s]) % p
+                        assert v, (a,b,r,s)
+                        zero_n += 1
+                        zero_p = zero_p*v % p
+
+            g = {x:(x*L0-L1)*W[x] % p for x in T}
+            def check(i, lead, units):
+                cyc_n[i] += 1
+                cyc_ld[i] = cyc_ld[i]*lead % p
+                cyc_p[i] = cyc_p[i]*prod(units) % p
+            for r,s,w in permutations(T,3):
+                xs = tuple(x for x in T if x not in (r,s,w))
+                if a not in (r,s,w):
+                    check(0,*leading_four(r,s,w,(),lambda _:g,0))
+                else:
+                    check(1,*leading_four(r,s,w,xs,lambda z:{**g,a:z},2,
+                                         fixed_profile=True))
+                check(2,*leading_four(r,s,w,xs,
+                                     lambda z:{x:W[x]*(1+z*(x-a))%p for x in T},
+                                     3,fixed_profile=True))
+        assert (mask_n,mask_p) == ([120,30],[55091,49063])
+        assert (const_n,const_p) == ([2880,720],[779,41160])
+        assert (zero_n,zero_p) == (360,33489)
+        assert (cyc_n,cyc_ld,cyc_p) == (
+            [720,1080,1800],[53871,24218,95482],[1,44562,51925])
+        print("six-shared early pair, masked affine row:",p,mask_n,mask_p)
+        print("six-shared early pair, fixed cubic profile:",p,const_n,const_p)
+        print("six-shared early pair, F4-clean old a:",p,zero_n,zero_p)
+        print("six-shared early pair, cyclic rows:",p,cyc_n,cyc_ld,cyc_p)

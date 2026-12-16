@@ -7837,6 +7837,161 @@ All scalar guards use the same split ordered-root lift
 as §§15.27 and 15.34. Thus at least five dead rows and
 six weighted rows follow \(i_b\), proving \(i_b\le9\).
 
+### 15.39. The first two weighted rows are eight and nine in this case
+
+Keep exactly the hypotheses of §15.38. Then
+\((i_a,i_b)=(8,9)\), and a dead \(a\)-copy precedes \(i_a\).
+This is a necessary condition, not existence or a statement about
+another placement of the unshared clock.
+
+**The actual sixth bank.** With \(d=\Delta^+X^2\), \(u=\Delta^-X^2\)
+and \(Z_x\) the dead fibre, the map
+\(z\in F_6^-\mapsto B_x(z)=\sum_{Z_x}z_i d_i\) has five zero
+clock moments (cost \(6+3+4\)), so its image is in the six-label
+cofactor line. If it were zero, the numerical block images of
+\(F_6^-\) would inject by their zero total pools into
+\(\bigoplus_x(d|_{Z_x})^\perp\), of dimension six. Their
+clock-invariant sum contains \(F_6^-+YF_6^-\) of rank at least
+six. This would saturate those actual local hyperplanes at
+grade seven, leaving every forward sixth proportional to \(d\)
+on each dead fibre. The rooted square and the impossible
+silent seventh of §15.37 give the same contradiction there.
+Choose \(z\) with \(B_x(z)\ne0\) at all six labels.
+
+The five numerical components of \(u\) are individually genuine
+sevenths by \(u\mathcal P_4(Y)\), and each has nonzero dead
+restriction by the zero total pool. Put
+\(V=\bigoplus_x(u|_{Z_x})^\perp\) on the dead coordinates.
+It has dimension seven. The true sixth lies in
+\(V\cap z^\perp\cap(Yz)^\perp\), and equality follows because the
+two forms give independent values \(B_x(z),(1-x)B_x(z)\) on the
+local \(d\)-components. Exactly one local summand of \(V\) at a
+clock \(\theta\) has dimension two; its line in \(z^\perp\) gives
+a genuine sixth \(e\) on that clock. Therefore
+\(F_6^+=d\mathcal P_3(C)+\mathbb R e\), with independence from
+the five other active labels. Comparing a fifth and its clock
+advance at those five labels gives \(F_5^+\subset
+d\mathcal P_2+\mathbb R e\). At rank three the fourth and fifth
+are \(d\mathcal P_1,d\mathcal P_2\); at rank four \(e\) is an
+actual fifth and the fourth lies in \(d\mathcal P_1+\mathbb R e\).
+
+**The missing local seven-row case.** All four other shared
+proper labels \(U\) must precede the first weighted row by the
+degree-five missing-label hull of §15.34; \(b\) is unavailable.
+Thus \(i_a\ge6\). The singleton at six, and the seven-row case
+with a repeat off the current clock, are exactly the local
+signed masks of §§15.34–35: the actual receiver is sixth-clean,
+all seeds are one, and the strict physical inputs are literal
+zero and the same pinned proper donors. No later old-mask
+hypothesis is needed. It remains to exclude \(i_a=7\) with
+one old \(a\)-copy.
+
+Now the strict prefix is literal zero and five distinct proper
+dead rows on \(T=U\cup\{a\}\). Let \(\omega_x\) be the scalar
+degree-five cardinal weights on \(0,T\) to \(a\),
+\(\delta\) the actual current diagonal and \(\beta\) its row.
+Write \(P_U,P_T\) for monic hulls and \(H=XP_T\).
+The row \(\mathfrak w=\beta A-\beta(a-C)\) has scalar pools
+\(\kappa/H'(x)\), by moments through degree four, and current
+read \(\delta^2\). Its tests on \(d,Cd\) are paid using inputs
+through grade five under \(\beta\). The three actual
+\(\beta C^j d=0\) moments give the proper cubic pools
+\(M(x)/P_T'(x)\), \(M\) affine. At \(x\in U\) this is
+\(\omega_xd_x\), at \(a\) it is \((\omega_a-\delta)d_{\rm old\,a}\).
+The first four strict proper rows cannot be sixth-clean by
+their true short hull; at most one is at \(\theta\), so some
+singleton in \(U\) has nonzero cubic and \(M\ne0\).
+
+The marked \(\mathfrak w(C-a)d\) test masks both \(a\) sites.
+For \(l_j=\sum_{x\in U}x^j/[H'(x)\omega_xP_U'(x)]\) it says
+\(\kappa(l_0m_0+l_1m_1)=0\), \(M=m_0+m_1X\).
+All \(yl_0-l_1\) for \(y\in T\) are nonzero by the split
+check. Thus a root in \(T\) forces \(\kappa=0\), whereas
+\(\kappa\ne0\) fixes \(M\) proportional to \(l_0X-l_1\).
+For \(\kappa=0\) the actual \(\mathfrak w\)-row is zero off
+the old/current \(a\)-pair, where it is \((-\delta^2,\delta^2)\).
+So \(\delta^2d_{\rm old\,a}=0\), and the five strict cubes
+now have the full profile \(M(x)/[\omega_xP_T'(x)]\):
+when \(\delta=0\) this is the raw old tap, and otherwise
+the old cube and \(M(a)\) are both zero.
+
+**Rank four.** As \(\beta e=0\), any strict detection of
+\(e\) requires \(\theta=a\) and the old raw \(a\)-tap zero,
+so \(M(a)=0\). If \(e\) is invisible instead, the first four
+strict proper cubes are nonzero. If the fifth were also
+nonzero, \(Ae\in F_6^+\) would vanish at all five old proper
+rows by causality, forcing its cubic multiplier zero on
+four labels off \(\theta\). The invariant line \(\mathbb R e\)
+contradicts full opposite \(E_{11}^-\). Thus the last proper
+cube is zero, giving a root \(y\in T\) of \(M\) in this case
+too. It follows that \(\kappa=0\) and the cubes have the
+fixed normalized profile \((x-y)/[\omega_xP_T'(x)]\).
+
+With \(e\) invisible the first three affine fourth ratios
+\(\Delta X^3/d,Ad/d\) have no eigenread. With \(e\) visible
+one has \(\delta=\omega_a\ne0\); then \(\mathfrak w e\ne0\)
+at the old \(a\), forbidding \(e\in F_4^+\), since
+\(\beta A e=0\) would be paid at grade five. The old \(a\)
+is genuinely fourth-clean. It cannot be first proper
+(\(d_r=r^3/6\)), or second (its first-proper tap
+\(a^3/[6r(a-r)]\) makes \(Ad\ne0\)). If third, the actual
+positive moments through three on the first two proper
+donors and \(a\) force \(Ad\ne0\) on this fixed profile
+(360 roles, product 33489). If later, its first three
+proper rows are uninterrupted and active, as in the
+invisible case. The fixed-profile third-row \(Ad\) test of
+the shared §18.13 solver excludes those first three.
+
+**Rank three.** Here the first three proper cubes are
+nonzero by true fifth detection. When \(\kappa=0\) and
+\(M(a)=0\) the same fixed-profile third test applies
+(including \(\delta\ne0\), which forces that root).
+For \(\kappa\ne0\), the off-current cubes are fixed up to
+scale by \(l_0X-l_1\), and the old \(a\)-cube is free.
+The leading actual third comparison is constant if \(a\)
+is absent and quadratic if present, with the fourth cube
+fixed at either remaining off-current label in the
+quadratic case. Finally if \(\kappa=\delta=0\) and
+\(M(a)\ne0\), normalize \(M/M(a)=1+q(X-a)\). The leading
+comparison is cubic, and both fourth candidates have this
+same prescribed profile, without any division by their
+possibly zero cubes.
+
+Use the shared [first-four replay](dirk14-six-proper-current-repeat-replay.py)
+with `--six-shared-early-pair`. These are the actual moment
+solves of §18.13, including their current taps. The leading
+third residual is homogeneous cubic in the cube numerators,
+with degree at most two if only one varies: the third taps
+are square-free bilinear before multiplying by another
+cube. The two fourth residuals are degree at most four in
+the normalized line parameter, with the **fixed actual**
+fourth cube used in both, not its free-cube elimination.
+At \(100279\) the marked factors have counts \([120,30]\)
+and products \([55091,49063]\); the fixed third-row tests
+\([2880,720]/[779,41160]\), both split by whether the
+cofactor root is \(a\). The cyclic tests have leading
+counts \([720,1080,1800]\) and products \([53871,24218,95482]\);
+the quadratic and cubic cases give gcd-unit products
+\(44562,51925\) over both fourth choices. The split lift
+checks all actually divided weights and the leading units.
+Thus a common parameter would be integral and reduce to a
+common root; the cleared gcds exclude it without any
+division by a sampled cube.
+
+**Adjacency and the older \(a\)-copy.** The bound \(i_b\le9\)
+now gives \((8,9)\). If no old \(a\) were available, use
+\(Q=P/[(X-a)(X-b)]\) of (21) and \(v=\Delta^+Q\).
+Before \(a\) the actual marked input is zero, so
+\(v=-JQ\) there, and at \(a,b\) it vanishes by sixth
+cleanness. For \(T_0\) fitting \(JQ\) on the five other
+nonterminal labels and zero at \(a,b\), one has
+\(v=-T_0(C)\mathbf1\) on the whole prefix through the
+adjacent \(b\). The true seventh \(Av+\Delta^+T_0\) reads
+\(-JT_0\) at both receivers on the \(L\)-line. This
+contradicts the same (21) nonzero guard (30 roles, product
+40 at \(1237\)). Only the literal absence of an old
+\(a\)-input is used, not a globally unshared \(a\).
+
 ## 16. A live literal origin delays the first nonzero live to stage nine
 
 Fix the real width-twenty order-fourteen, twelve-dead

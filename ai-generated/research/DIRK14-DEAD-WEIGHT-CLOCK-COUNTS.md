@@ -9776,8 +9776,9 @@ both diagonals zero, and an ordinary local order-seven
 tableau with \(D(1),D(2)\). Exact real examples realize
 that local bank (§18.2), but do not extend: the true
 later sixth/seventh shapes and two silent receivers
-exclude it (§18.4). No physical-nine result or new
-unrestricted stage bound is asserted.
+exclude it (§18.4). At physical nine the current clock needs an earlier
+copy and the actual adjoint defect has zero scalar pools (§18.5).
+Physical nine itself and unrestricted width twenty remain open.
 
 ### 18.1. The actual current-clock repeat
 
@@ -10103,3 +10104,99 @@ and its
 This excludes only physical eight in this six-proper chart,
 not physical nine or unrestricted DIRK14. The isolated local
 witness of §18.2 remains valid.
+
+### 18.5. A physical-nine receiver has zero adjoint pool
+
+Under the exact six-proper mask above, let the first proper live row be
+physical nine. Its clock \(a\) has an earlier copy and its true adjoint
+defect has zero scalar pools. With zero actual diagonal the whole defect
+row vanishes and the old doubled fibre has unequal cubic reads. These
+are necessary conditions, not a physical-nine exclusion.
+
+Let \(S\) be the six proper roots and \(D=S\setminus\{a\}\), \(P=P_S\), \(H=XP\). Write \(Jp(x)=\int_0^x p\), \(d=\Delta X^2=A C^2\mathbf1-C^3\mathbf1/3\), and
+\[
+ \beta=e_9^{\mathsf T}A,\qquad
+ \mathfrak w=\beta A-\beta(aI-C),\qquad
+ \omega_x=JL_x(a)
+\]
+with degree-six cardinals on \(0,S\). All proper \(\omega_x\) are nonzero. Write the seeded scalar pools of \(\mathfrak w\) as \(\kappa/H'(x)\). At the actual current coordinate \(\mathfrak w_9=\delta^2\), which is not automatically the entire \(a\)-pool. The live literal origin forces the genuine forward \(F_7\) to be dead, so the receiver pays actual scalar degrees \(0{:}6\), true word pures through six, and the genuine rooted grade-six \(d^2\). The actual \(\mathfrak w\) annihilates \(F_5\). Tight global \(f_6=5\) bounds every genuine prefix image. The first two original proper rows are physical two and three, at distinct clocks, with the first cubic \(c_2^3/6\ne0\).
+
+**Unique current.**
+
+Every proper label occurs through the receiver by its nonzero scalar pool. If \(a\) is unique, its diagonal is \(\omega_a\), so \(\kappa=\omega_a^2H'(a)\ne0\). Before it the literal zero and five proper clocks \(D\) have exactly two extra physical copies. The signed two-label mask and the [historical physical-nine proofs](https://github.com/dzhang314/RKResearch/blob/15a63fef1ad4c140f261b94ae91cd4ae31a80d6e/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#162-two-doubled-clocks-with-nonzero-cubic-reads) apply verbatim: seeded clocks, local grades, both genuine rows, proper ordered-root roles, the cubic square before any shear, and the leading two distinct proper seeds are identical. The proof of those three inventories does not use reflected nonzero pools, nor does it need the clock \(a\) to be unshared globally. Thus physical nine with unique current is impossible.
+
+The only other distributions are a triple at \(a\), or a double at \(a\) and a double at some \(t\in D\). All literal/current pure reads vanish. The four true \(\beta C^j d=0\), \(j\le3\), give cubic pools \(M(x)/P'(x)\) at the six proper clocks, with \(M\) affine. With \(\kappa\ne0\), the current triple gives \(M=0\) by the two \(\mathfrak w(C-a)C^j d=0\), \(j=0,1\), on the five singleton labels. This is precisely the two-by-two current-repeat determinant already checked in §18.1, using no taps in the tripled fibre.
+
+**Nonzero adjoint pool, zero cubic pools.**
+
+In the split double case the actual \(\mathfrak w d,\mathfrak w Cd\) separate the two repeated fibres. If \(M=0\), both raw rows annihilate each active fibre's true cubic vector. The old \(a\)-coordinate, if cubic-active, is therefore ignored by both rows since the current cubic is zero. An active \(t\)-pair has proportional rows because both kill its nonzero two-vector and its \(\beta\)-pool is nonzero. If \(t\) is the sole active clock, the genuine rooted \(\beta d^2=0\) before any shear makes exactly the first \(t\) cube nonzero; two distinct nonzero cubes would force both \(\beta\)-taps zero, and equal nonzero cubes would contradict the nonzero pool \(\omega_t\). The first proper row is then that head and the clean \(t\)-copy is the measurement. If both clocks are active, causally concentrate \(t\)'s cubic and carry its nonzero measurement seed, as in historical §16.2.
+
+If \(a\) is active and \(t\)'s two rows are proportional (including both-active), the actual aligned fourth Gram of §16.2 is available on \(D\), with both raw \(a\) reads ignored (the actual live current read is zero). The second distinct proper row must then be the \(t\)-head, with nonzero fourth read by the true length-two hull. If \(t\) is cubic-silent, its fourth trace is a line in the common kernel of both nonzero proportional rows. The causal fourth shear there gives one true fourth axis at the \(t\)-head after subtracting the \(a\)-cube. If \(t\) is cubic-active the axes come directly from \(d,Cd\). In either case the two true axes at \(a,t\) cost at most grade four and are ignored by both raw rows. The first three clean proper measurements use the actual hull of zero and their three distinct clocks, matching the two head inputs by these axes. The shared 60-role fifth determinant of §16.2 excludes them.
+
+If \(a\) is active and \(t\) cubic-silent with independent raw rows, use historical §16.4, explicitly substituting the dirty head \(u=a\). Masking \(t\) ignores the two raw \(t\)-reads and the head is already ignored by both rows. The same fourth trace \(V_t=x(x-a)G_t\), fifth-rank cap and true fifth prefix \(\operatorname{span}(d,e,Ce)\) follow, with \(e=\Delta X^3\). The nonzero \(t\)-pair determinant gives precisely the invisible kernel \(\mathbb R d\). If \(v=t\) and its mate is before \(w\), its two equal fourth reads give the same prohibited aligned fourth as in the provider. There is no earlier clean copy at \(u\) (the actual current at that clock is the receiver), so the provider's other chronology is the only one left: the real degree-three row at \(w\) forces \(t\in\{v,w\}\), and the first fourth distinct clock \(y\) uses the provider's late-copy equation. Its actual scalar labels are \(0,a,v,w,y\); its unique \(a\)-tap is the true head tap \(\rho e_y\). The same denominator-cleared equation with \(u=a\) passes all 720 ordered roles, residual/trace products \(597,640\) at 1237. No formula in this chronology divides by \(u-a\) or uses a measurement at \(u\).
+
+The remaining two cases (the current triple and the split double with sole activity at \(t\)) have a common proof. In the strict prefix there are five unit-seeded proper measurements on \(D\), one dirty third axis, and one off-measurement spare at \(a\). The dirty axis is at \(a\) in the triple, or at the first \(t\) in the split. Clear the other cubic, if necessary, by an actual causal same-clock shear at the triple \(a\); the spare seed can be arbitrary, including zero. In both cases the dirty axis is genuinely third, the old \(a\)-spare is erased by \(C-a\), and on \(D\) the measured rows remain \(\omega_x,\kappa/H'(x)\). A masked fourth thus has geometry
+\[
+ z_x=x(AQ_2(x)+BQ_3(x)),\qquad
+ Q_2=5X^2-5aX+a^2,\quad Q_3=14X^3-21aX^2+9a^2X-a^3 .
+\]
+Indeed \(\mathfrak w(C-a)\) removes the top coefficient of \(z/x\), and \(\beta(C-a),\beta C(C-a)\) give its two orthogonalities for the genuine signed density \(s(s-a)\,ds\) to \(a\). The true real degree-four weighted quadrature comes from the degree-six scalar bank. Each nonzero fourth geometry direction has at least three supports, by those two \(\beta\) tests with all coefficients nonzero.
+
+The fifth geometry \(W\) has dimension at most two. Otherwise it lies in the hyperplane with all-nonzero normal \(((x-a)\omega_x)_{x\in D}\). The genuine sixth has the invisible cubic direction, hence geometric rank at most four. A nonzero invariant subspace of distinct-coordinate multiplication by \(X\) contains a coordinate axis, forbidden by this hyperplane. Consequently \(\dim W=3,\dim(W+XW)=4\), and the sixth invisible kernel is precisely \(\mathbb R d\). The one-growth staircase gives nonzero \(\psi\) with \(\psi,X\psi,X^2\psi\in W\): each successive domain condition costs at most one dimension, and their dependence would make an invariant subspace. Lift these reads by actual fifths. The two clock-advance differences lie in the sixth invisible kernel, and that kernel is a clock eigenline on the prefix. Thus all three shifts of a single lift have true fifth-prefix lifts. Apply \(\mathfrak w\) to the first two \((C-a)\) differences of neighboring true fifth lifts, and \(\beta(C-a)\) to all three shifts. They make the interpolant of \(\psi/x\) degree at most two and orthogonal to degrees \(0,1,2\) for \(s(s-a)\,ds\), contradicting the definite integral of its square. These are true fifth shifts, not payment of an arbitrary higher-grade test.
+
+Therefore fourth geometry is at most a line: if it were the displayed two-dimensional shape, its shifts through fifth would contain four independent columns from \(Q_2,Q_3,XQ_2,XQ_3\) on five distinct labels. It is nonzero: if all fourth measurements were clean, at the first one the true \(Ad=0\) kills the one dirty tap; the remaining possible seeded labels are only \(0,a,\) current, whose degree-three hull gives a nonzero actual short integral. Thus for a true fourth geometry generator \(z\), fifth geometry is exactly \(\langle z,Cz\rangle\).
+
+If the fifth invisible kernel is just \(d\), the actual fourth/fifth prefixes are \(\langle d,Z\rangle,\langle d,Z,CZ\rangle\), \(Z=Ad/d_u\). At the actual second proper \(v\), \(Z\ne0\) by the true degree-two cardinal, so it is not proportional to \(d\); this remains true if \(v\) is the off-measurement spare. All hypotheses of the typed 1260-role transfer at the end of §16.10 now hold: the first two physical proper seeds are genuine and distinct, the only dirty input is \(u\), actual repeated nonaxis seeds include possible \(u=a\), and a zero-seed spare contributes neither scalar input nor an erased dirty tap. The typed argument requires only these two small actual pure flags and the real distinct seeded short clocks, not the former inventory.
+
+If the fifth invisible kernel is two-dimensional, the two actual hidden axes both have fifth lifts. Sixth geometry is exactly \(z\mathcal P_2\), by tight \(f_6=5\) and at least three supports. Put \(q=X(AQ_2+BQ_3)\). Lift the scalar marks \(q(C)g\), \(Cq(C)g\) on the **strict** prefix by their fifth geometry lifts and compensate both hidden coordinates using those genuine fifth axes. Literal zero matches automatically; no equality with the receiver's current marked input is needed. Their true primitive corrections provide \(Jq,J(Xq)\) in sixth geometry. On any four measured clocks \(B_0\subset D\), the corresponding determinants with \(z,Xz,X^2z\) must vanish. In homogeneous \((A,B)\) these are the two quartics
+\[
+ \sum_{x\in B_0}\frac{J(X^j q)(x)}{P'_{B_0}(x)}
+                    \prod_{y\in B_0\setminus\{x\}}q(y),\qquad j=0,1 .
+\]
+These determinant equations do not divide by any \(q(x)\). Their homogeneous Sylvester determinants are nonzero in all 30 roles (product 1007 at 1237).
+
+**Nonzero adjoint and cubic pools.**
+
+Only the split double remains. Write \(B_0=S\setminus\{a,t\}\), \(U_x=\omega_xH'(x)\). The paid \(\mathfrak w(C-a)(C-t)d=0\) gives
+\[
+ L_0M_0+L_1M_1=0,\qquad L_j=\sum_{x\in B_0}\frac{x^j}{U_xP'_{B_0}(x)} .
+\]
+Fix \(M=L_1-L_0 X\) and a nonzero physical scale \(\eta\). The true \(\mathfrak w C^j d\) moments \(j\le2\) give pools \(\kappa\eta R_2/P'\), where \(R_2\) has degree at most two and interpolates \(M(x)/U_x\) on \(B_0\). The 30-role products for \(L_0\), all \(M(x)\), the lead of \(R_2\), and \(\operatorname{Res}(M,R_2)\) are \([404,712,915,615]\), all nonzero. In particular the true \(\mathfrak w C^3d\ne0\), so \(C^3d\) has no fifth prefix lift. Also the actual \(t\)-cubes differ: equality would align the two pools on \(d\) at \(t\); then the two tests masking just \(a\) would give the nonzero two-by-two determinant of §18.1 against \(M\).
+
+If an additional fifth prefix \(z\) exists outside \(d\mathcal P_2\), it lies outside \(d\mathcal P_3\), since \(C^3d\) has no fifth lift. Thus \(F_6\) on the prefix is spanned by \(d\mathcal P_3,z\), and \((C-\nu)z=q_3(C)d\). The true \(\beta\) and \(\mathfrak w\) pools of \(z\) have numerators of degrees at most three and four, respectively. Multiplying by \(X-\nu\) gives the polynomial identities with right sides \(\eta M q_3,\kappa\eta R_2 q_3\) (both sides have degree at most five and agree on all six labels). The coprimality forces \(q_3(\nu)=0\). Subtract the resulting quadratic multiple of \(d\) to obtain a nonzero actual fifth eigenvector. Only \(t\) can support it: the literal/current coordinates are pure-zero, each singleton has nonzero \(\beta\), and the single old \(a\)-coordinate has nonzero \(\beta\) because \(M(a)\ne0\). Both raw rows then kill this eigenvector on the two \(t\)-coordinates, hence align there, again restoring the impossible two-by-two mask. The actual fifth is therefore \(d\mathcal P_2\) on the prefix, and fourth is \(d\mathcal P_1\) by clock advancement on six active labels.
+
+Put \(D_x=M(x)/(\omega_xP'(x))\) on \(B_0\); the true singleton cubes are \(\eta D_x\). The quadratic mask above means that \(D_x/x\) interpolates by a quadratic \(q_2\) on those four labels. For \(p=X(X-a)(X-t)q_2\) we have the true fifth input \(\eta p(C)\mathbf1=(C-a)(C-t)d\) on all nine coordinates, including origin/current and both repeated blocks. Consequently \(Jp(C)\mathbf1\) is a true sixth prefix by advancing and subtracting \(\Delta p\). In particular \(Jp(a)=0\). The exact \(j_t=Jp(t)\ne0\) makes this scalar column independent of \(d\mathcal P_3\) on the actual unequal pair. The genuine **rooted** square \(d^2\in F_6\) now gives, after dividing by the common scale squared,
+\[
+ (d_i/\eta)^2=q_3(c_i)(d_i/\eta)+\theta Jp(c_i)
+\]
+for a possibly different cubic \(q_3\). Interpolate \(Q,R\) of degree at most three on \(B_0\) from \(D_x,Jp(x)/D_x\); then \(q_3=Q-\theta R\). The old \(a\)-cube divided by \(\eta\) is \(Q(a)-\theta R(a)\) (its cube is nonzero and \(Jp(a)=0\)). The two distinct \(t\)-cubes divided by \(\eta\) are roots of \(T^2-(Q(t)-\theta R(t))T-\theta j_t\). For the first such cube \(T\),
+\[
+ D_0(T)=R(t)T-j_t\ne0,\qquad
+ \theta=\frac{Q(t)T-T^2}{D_0(T)} .
+\]
+The no-zero denominator follows from \(j_t\ne0\) and \(Q(t)R(t)-j_t\ne0\). The exact products of \(j_t,R(t),R(a),Q(t)R(t)-j_t\) are \([739,905,987,1116]\). Thus one may take unscaled cube numerators
+\[
+ h_a=Q(a)D_0-R(a)(Q(t)T-T^2),\quad
+ h_t=TD_0,\quad h_x=D_xD_0\quad(x\in B_0).
+\]
+Their degrees are respectively \(2,2,1\), with exact leading guards. No raw moment tap was divided at either repeated label.
+
+The first four distinct proper sites in the strict prefix have no earlier physical repeat before the fourth. In fact the only possible such repeat is the second \(t\), and unequal cubes give a seeded fifth-clean site of clock \(t\) no later than that copy: take the earlier one if its cube is already zero, or use a causal same-clock shear of the later row. The carried seed is nonzero because the two original cubes are unequal. If the second copy preceded the fourth distinct clock, that clean site would have at most three distinct proper clocks and literal zero available, contradicting the nonzero integral of its degree-at-most-four short hull. The same hull excludes cubic zero at any of the first three distinct proper sites even without any shear. The primitive equations below are on the original rows.
+
+Call the first four distinct proper labels \(u,v,w,x\). Their actual cubic values are \((u^3/6)h_i/h_u\). Compute the \(v\)-row taps on \(u,v\) from true moments of degrees one and two, and calibrate the affine ratios \(\Delta X^3/d,Ad/d\) at \(u,v\). The \(w\)-row uses moments one through three with this affine fourth, yielding the first real \(Ad\) residual. Calibrate the quadratic ratios \(\Delta X^4/d,ACd/d\) at \(u,v,w\). The \(x\)-row uses moments one through four with those actual ratios; its \(Ad,ACd\) residuals are the other two equations. Every current diagonal is included and \(d_x\) is never divided.
+
+The replay clears the rows \(v,w,x\) by \(h_u,h_uh_v,h_uh_vh_w\), respectively, before the stipulated cubic factors in each residual. This gives a homogeneous degree-three first residual in the four \(h\)'s and degree-four last two. In the explicit formula graph (see the replay), the three residuals are divisible by \(D_0\) if \(a\in\{u,v,w\}\), by \(D_0^2\) if \(a=x\), and by \(D_0^3\) otherwise, **over the original coefficient field**: assign weight zero to \(h_a\), one to other \(h\)'s, and propagate minimum weight under addition and sum under multiplication. The individual lower bounds are respectively \((1,2,2),(3,2,2),(3,4,4)\). This uses no modular factor removal. After these divisions the three polynomials have gcd one at 1237 in all \([5400,1800,3600]\) ordered roles. To justify the lift even at infinity, the replay first guards that some raw residual attains the degree bound from the degrees \(2,2,1\) and the displayed formula graph (max at sums, sum at products). As \(D_0\) has unit leading coefficient, that quotient can therefore be made monic over the local ordered-root coefficient ring. Any characteristic-zero common solution would be integral over that ring, contradicting the coprime reduction (equivalently use the finite-free quotient of the selected monic polynomial). The leading-product/selector receipts after division are \([[307,1137],[75,64],[774,385]]\). This excludes the last \(\kappa\ne0\) case.
+
+**Zero adjoint pool.**
+
+Suppose \(\kappa=\delta=0\). Before the receiver there are six proper labels and exactly one old doubled clock. If the two old cubic reads on it agree, every old proper cubic is \(M(x)/(\omega_xP'(x))\). The true square is the binary form \(\mathcal Q=\sum_S M(x)^2/(\omega_xP'(x)^2)=0\), and \(M\ne0\) by the leading row. The exact 36 square restrictions imply no old clock is cubic-silent, and the nonsingular square matrix makes \(d^2\) independent of the four old \(d\mathcal P_3\) columns. These give the same genuine global sixth basis as §18.4. The noncyclic-fifth test there transfers by pooling the identical old cubes at any earlier repeated clock; allow \(a\) in the first three distinct labels. All 720 actual ratio tests have product 103 at 1237, with the same positive-degree moment solves and current diagonals. The rest of §18.4 now applies to these six old reference cubes, including its unchanged variation masks and compensated primitive argument at the actual later silence rows.
+
+Thus the old doubled fibre needs unequal cubes if \(\delta=0\). Zero scalar \(\mathfrak w\)-pools and \(\mathfrak w_9=0\) now leave only the two old opposite raw coefficients on that doubled fibre; \(\mathfrak w d=0\) forces them both zero.
+
+If \(\delta\ne0\), no closure is asserted. In the split double, zero pools give \(\mathfrak w_{\text{old }a}=-\delta^2\). The actual \(\mathfrak w(C-a)d=0\) isolates the \(t\)-block, so \(\mathfrak w d=0\) makes \(d_{\text{old }a}=0\); in particular \(M(a)=0\). If the \(t\)-raw row is nonzero, its opposite taps force equal cubics there and the true square reduces to the nonzero five-clock masked square of §18.1 unless \(M=0\), which would make the entire cubic zero. Hence it is zero and the old \(a\) is true fifth-clean. In the triple, the two old \(a\)-coefficients of \(\mathfrak w\) sum to \(-\delta^2\ne0\) and their combination kills all true fifths. Either the earlier \(a\) is already fifth-clean, or carrying that combination to the later \(a\)-coordinate yields a genuinely seeded fifth-clean site there. These are necessary local constraints, not fold claims.
+
+Run the [shared replay](dirk14-six-proper-current-repeat-replay.py) with
+`--physical-nine` for these supplemental checks; its historical default
+is unchanged. All checks use §13's monic ordered-root finite-free lift,
+guarding 429, proper differences, integration denominators and every
+divided scalar unit.

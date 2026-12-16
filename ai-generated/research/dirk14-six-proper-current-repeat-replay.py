@@ -187,3 +187,226 @@ def check_physical_eight_final():
 
 
 check_physical_eight_final()
+
+# The physical-nine supplemental branch preserves the default bytes and checks.
+if '--physical-nine' in __import__('sys').argv[1:]:
+    from itertools import combinations
+    N=run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+    p=1237
+    S=[184,435,507,731,803,1054]
+    inv,hull,ev,card,J,det,_,_=N['helpers'](p,S)
+    PD={x:prod(x-y for y in S if y!=x)%p for x in S}
+
+    def trim(F):
+     while F and not F[-1]:F.pop()
+     return F
+    def add(F,G):
+     return trim([((F[i] if i<len(F) else 0)+(G[i] if i<len(G) else 0))%p for i in range(max(len(F),len(G)))])
+    def sm(F,a):return trim([x*a%p for x in F])
+    def sub(F,G):return add(F,sm(G,-1))
+    def adds(*F):
+     a=[]
+     for x in F:a=add(a,x)
+     return a
+    def mul(F,G):
+     if not F or not G:return []
+     H=[0]*(len(F)+len(G)-1)
+     for i,x in enumerate(F):
+      for j,y in enumerate(G):H[i+j]=(H[i+j]+x*y)%p
+     return trim(H)
+    def rem(F,G):
+     F=F[:];a=inv(G[-1]);D=[0]*max(0,(len(F)-len(G)+1))
+     while len(F)>=len(G):
+      j=len(F)-len(G);u=F[-1]*a%p;D[j]=u
+      F=trim([x-u*(G[i-j] if j<=i<j+len(G) else 0) for i,x in enumerate(F)])
+      F=trim([x%p for x in F])
+     return D,F
+    def gcd(F,G):
+     while G:F,G=G,rem(F,G)[1]
+     return sm(F,inv(F[-1])) if F else []
+    def data(a,t):
+     B=[x for x in S if x not in (a,t)]
+     W={x:J(card([0,*S],x),a) for x in S}
+     assert all(W.values())
+     U={x:W[x]*x*PD[x]%p for x in S}
+     L=[sum(x**j*inv(U[x]*prod(x-y for y in B if y!=x)) for x in B)%p for j in range(2)]
+     M=[L[1],-L[0]]
+     Rw=[sum(card(B,x)[j]*ev(M,x)*inv(U[x]) for x in B)%p for j in range(4)]
+     assert not Rw[3]
+     cofactor=[L[0],prod(ev(M,x) for x in S)%p,Rw[2],
+               (Rw[0]*M[1]**2-Rw[1]*M[0]*M[1]+Rw[2]*M[0]**2)%p]
+     assert all(cofactor)
+     D={x:ev(M,x)*inv(W[x]*PD[x])%p for x in B}
+     q=[sum(card(B,x)[j]*D[x]*inv(x) for x in B)%p for j in range(4)]
+     assert not q[3]
+     P=mul(hull((0,a,t)),q[:3])
+     assert not J(P,a) and not J([0]+P,a)
+     jt=J(P,t)
+     Q={y:sum(ev(card(B,x),y)*D[x] for x in B)%p for y in (a,t)}
+     R={y:sum(ev(card(B,x),y)*J(P,x)*inv(D[x]) for x in B)%p for y in (a,t)}
+     t_pivot=(Q[t]*R[t]-jt)%p
+     assert jt and t_pivot
+     Den=[(-jt)%p,R[t]]
+     Bn=sub(sm(Den,Q[a]),sm([0,Q[t],-1],R[a]))
+     h={x:sm(Den,D[x]) for x in B}
+     h[a],h[t]=Bn,[0,*Den]
+     return h,Den,cofactor,[jt,R[t],Bn[2],t_pivot]
+    def mom(x,j):return x**(j+1)*inv(j+1)%p
+    def weights(U,m):
+     return {x:sm(adds(*[sm(s,d) for s,d in zip(m,card(U,x))]),inv(x)) for x in U}
+    def muladd(tap,h,typ):
+     return adds(*[sm(mul(a,h[x]),x**typ) for x,a in tap.items()])
+    def scalar(tap,scale,y,typ):
+     return sub(adds(*[sm(a,x**typ) for x,a in tap.items()]),sm(scale,mom(y,typ)))
+    def aff(u,v,x,A,B):
+     return adds(sm(A,ev(card((u,v),u),x)),sm(B,ev(card((u,v),v),x)))
+    def quad(u,v,w,x,A,B,C):
+     return adds(*[sm(a,ev(card((u,v,w),t),x)) for a,t in zip((A,B,C),(u,v,w))])
+    def fs(h,u,v,w,x):
+     Hu,Hv,Hw,Hx=(h[y] for y in (u,v,w,x))
+     c=mom(u,2)*inv(2)%p # u**3/6
+     HvHu=mul(Hu,Hv);HvHw=mul(Hv,Hw);Pre=mul(HvHu,Hw)
+     tap_v=weights((u,v),(sm(Hu,mom(v,1)),adds(sm(Hu,mom(v,2)),sm(Hv,c))))
+     E_v=sm(scalar(tap_v,Hu,v,3),inv(c))
+     F_v=sm(scalar(tap_v,Hu,v,4),inv(c))
+     Z_v=muladd(tap_v,h,0);Y_v=muladd(tap_v,h,1)
+     E_u=3*u*inv(2)%p;F_u=9*u*u*inv(5)%p;Z_u=u*inv(2)%p;Y_u=u*u*inv(2)%p
+     # F_u = ((u/2)u^4-u^5/5)/(u^3/6) = 9u²/5
+     E_w=aff(u,v,w,sm(Hv,E_u),E_v)
+     Z_w=aff(u,v,w,sm(HvHu,Z_u),Z_v)
+     tap_w=weights((u,v,w),(sm(HvHu,mom(w,1)),adds(sm(HvHu,mom(w,2)),sm(mul(Hv,Hw),c)),
+            adds(sm(HvHu,mom(w,3)),sm(mul(E_w,Hw),c))))
+     F0=sub(muladd(tap_w,h,0),mul(Z_w,Hw))
+     F_w=sm(scalar(tap_w,HvHu,w,4),inv(c))
+     Y_w=muladd(tap_w,h,1)
+     E_x=aff(u,v,x,sm(Hv,E_u),E_v)
+     Z_x=aff(u,v,x,sm(HvHu,Z_u),Z_v)
+     F_x=quad(u,v,w,x,sm(HvHw,F_u),mul(F_v,Hw),F_w)
+     Y_x=quad(u,v,w,x,sm(Pre,Y_u),mul(Y_v,Hw),Y_w)
+     tap_x=weights((u,v,w,x),(sm(Pre,mom(x,1)),adds(sm(Pre,mom(x,2)),sm(mul(HvHw,Hx),c)),
+            adds(sm(Pre,mom(x,3)),sm(mul(mul(E_x,Hw),Hx),c)),adds(sm(Pre,mom(x,4)),sm(mul(F_x,Hx),c))))
+     F1=sub(muladd(tap_x,h,0),mul(mul(Z_x,Hw),Hx))
+     F2=sub(muladd(tap_x,h,1),mul(Y_x,Hx))
+     return F0,F1,F2
+
+    def bound(D,u,v,w,x):
+     H,V,W,X=(D[j] for j in (u,v,w,x))
+     tap_v=max(H,V)
+     Ev=Fv=tap_v
+     Zv=tap_v+max(H,V)
+     Ew=max(V,Ev)
+     Zw=max(H+V,Zv)
+     tap_w=max(H+V,V+W,Ew+W)
+     F0=max(tap_w+max(H,V,W),Zw+W)
+     Fw=max(tap_w,H+V)
+     Yw=tap_w+max(H,V,W)
+     Fx=max(V+W,Fv+W,Fw)
+     Yx=max(H+V+W,Zv+W,Yw)
+     tap_x=max(H+V+W,V+W+X,Ew+W+X,Fx+X)
+     F1=max(tap_x+max(H,V,W,X),Zw+W+X)
+     F2=max(tap_x+max(H,V,W,X),Yx+X)
+     return F0,F1,F2
+
+    def accumulate(F,G):
+     return [x*(y%p)%p for x,y in zip(F,G)]
+
+    primitive=[1]*4
+    cofactor=[1]*4
+    counts=[0]*3
+    cyclic=[[1,1] for _ in counts]
+    for a,t in permutations(S,2):
+     h,D,bases,guard=data(a,t)
+     assert len(D)==2 and all(guard)
+     cofactor=accumulate(cofactor,bases)
+     primitive=accumulate(primitive,guard)
+     for u,v,w,x in permutations(S,4):
+      F=fs(h,u,v,w,x)
+      upper=bound({j:len(h[j])-1 for j in h},u,v,w,x)
+      v0=next(i for i,(q,k) in enumerate(zip(F,upper)) if len(q)==k+1)
+      k=1 if a in (u,v,w) else 2 if a==x else 3
+      factor=[1]
+      for _ in range(k):factor=mul(factor,D)
+      Q=[]
+      for q in F:
+       quotient,remainder=rem(q,factor)
+       assert not remainder,(p,a,t,u,v,w,x)
+       Q.append(quotient)
+      assert gcd(gcd(Q[0],Q[1]),Q[2])==[1],(p,a,t,u,v,w,x)
+      counts[k-1]+=1
+      cyclic[k-1]=accumulate(cyclic[k-1],[Q[v0][-1],int(v0+1)])
+    assert counts==[5400,1800,3600]
+    assert cyclic==[[307,1137],[75,64],[774,385]]
+    assert cofactor==[404,712,915,615]
+    assert primitive==[739,905,987,1116]
+    print('physical-nine cyclic roles:',p,counts,cyclic)
+    print('affine cubic cofactor checks:',p,cofactor,'primitive and cleared denominators:',primitive)
+
+
+    # Two hidden genuine fifth coordinates, at a or at the dirty head.
+    # On the five proper measurements z has shape X(A Q2+B Q3).
+    rank_test=1;rank_count=0
+    for a in S:
+     D=[x for x in S if x!=a]
+     Q=[[0,a*a,-5*a,5],[0,-a**3,9*a*a,-21*a,14]]
+     for B in combinations(D,4):
+      F=[]
+      for j in range(2):
+       poly=[0]*5
+       for x in B:
+        value=[J([0]*j+q,x) for q in Q]
+        for y in B:
+         if x!=y:value=mul(value,[ev(q,y) for q in Q])
+        weight=inv(prod(x-y for y in B if y!=x))
+        poly=[(z+weight*t)%p for z,t in zip(poly,value+[0]*(5-len(value)))]
+       F.append(poly)
+      res=N["binary_resultant"](*F,det)
+      assert res,(a,B)
+      rank_count+=1;rank_test=rank_test*res%p
+    assert (rank_count,rank_test)==(30,1007)
+    print('physical-nine off-current fifth axes:',rank_count,rank_test)
+
+    # Same exact historical stage-nine late-copy residual, with dirty head u=a.
+    _,_,_,_,_,_,trace,short_ratio=N['helpers'](p,S)
+    unpaired=0;residual=[1,1]
+    for a,v,w,y in permutations(S,4):
+     H=hull((0,a,v,w))
+     e_v=v**3*(v-2*a)*inv(12)%p
+     e_w=-e_v*w**3*(2*v-w)*inv(v**3*(v-2*w))%p
+     f_v=short_ratio(v,a)
+     f_w=(a+v+w-J(H,w)*inv(e_w))%p
+     f_y=(f_v+(y-v)*(f_w-f_v)*inv(w-v))%p
+     rho=2*inv(a*(v-a)*(v-2*a))%p
+     for t,s,e_s in ((v,w,e_w),(w,v,e_v)):
+      V=trace(a,t);L=hull((0,v,w,y));Vs=V(s)
+      z=(J(L,y)*Vs+(f_y-v-w-y-rho*ev(L,a))*e_s*V(y))%p
+      assert z and Vs,(a,v,w,y,t)
+      unpaired+=1;residual=accumulate(residual,[z,Vs])
+    assert unpaired==720 and residual==[597,640]
+    print('physical-nine inactive independent double:',unpaired,residual)
+
+    # Same physical-eight cyclic/square criterion with a allowed in the first
+    # three distinct seeded proper labels. Scalar repeats pool exactly here.
+    uniform_cyclic=1;uniform_count=0
+    for a in S:
+     W={x:J(card([0,*S],x),a) for x in S}
+     z={x:[inv(W[x]*PD[x]),x*inv(W[x]*PD[x])%p] for x in S}
+     h=[sum(x**i*inv(W[x]*PD[x]**2) for x in S)%p for i in range(3)]
+     square=[h[0],2*h[1]%p,h[2]]
+     for u,v,w in permutations(S,3):
+      Hu,Hv,Hw=(z[x] for x in (u,v,w))
+      c=u**3*inv(6)%p
+      R=mul(Hu,Hv)
+      taps=weights((u,v),(sm(Hu,mom(v,1)),add(sm(Hu,mom(v,2)),sm(Hv,c))))
+      E_v=sm(scalar(taps,Hu,v,3),inv(c))
+      Z_v=muladd(taps,z,0)
+      E_w=aff(u,v,w,sm(Hv,3*u*inv(2)),E_v)
+      Z_w=aff(u,v,w,sm(R,u*inv(2)),Z_v)
+      taps=weights((u,v,w),(sm(R,mom(w,1)),adds(sm(R,mom(w,2)),sm(mul(Hv,Hw),c)),
+                    adds(sm(R,mom(w,3)),sm(mul(E_w,Hw),c))))
+      f=sub(muladd(taps,z,0),mul(Z_w,Hw))
+      g=sm(f,c)
+      res=N["binary_resultant"](square,g+[0]*(4-len(g)),det)
+      assert res,(a,u,v,w)
+      uniform_cyclic=uniform_cyclic*res%p;uniform_count+=1
+    assert (uniform_count,uniform_cyclic)==(720,103)
+    print('physical-nine uniform old cubic ingress:',uniform_count,uniform_cyclic)

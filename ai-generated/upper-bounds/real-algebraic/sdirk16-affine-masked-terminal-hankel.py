@@ -818,7 +818,7 @@ def exclude_side_mask_zero_third_tap(u):
     print("Affine side terminal sole mask / old penultimate: 92 old boxes, 184 first-clock cuts >2^-13; no second-clock lifts.")
 
 
-def old_penultimate_one_a_formal(shared):
+def old_penultimate_terminal_one_formal(shared, tau_b):
     from sympy import QQ
     from sympy.polys.rings import ring
     A,a,*ms=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
@@ -889,16 +889,44 @@ def old_penultimate_one_a_formal(shared):
         (B-G(b**j)*bases[0][0]).evaluate(X,b).exquo(Gb)
     assert g==A.one
     assert mask.degree(Y)<=2 and mask.degree(Z)<=2
+
+    if tau_b:
+        Ga=-Cn.evaluate(X,a).exquo(a-2)
+        assert Ga==a**5-14*a**4+60*a**3-90*a**2+45*a-6
+        assert Ga.gcd(D*S2*e*H*(3*a-5))==A.one
+        for c in at_y(mask,a): c.exquo(Ga)
+        F=[B-G(a**j)*bases[0][0]for j,(B,_)in enumerate(bases)if j]
+        g=Ga
+        for Bj in F:
+            Bj.evaluate(X,a).exquo(Ga)
+            Bj.evaluate(X,4-a).exquo(H)
+            g=g.gcd(Bj[2,])
+        assert g==A.one and all(any(v[2,].evaluate(a,i)for v in F)for i in (1,2,3))
+        # At a=2 recenter y at the exact zero of C_n; clear only
+        # powers of its slope, a unit there.
+        den,num=Cn[1,],-Cn[0,];t2=a-2
+        assert den.evaluate(a,2)==-6 and (num-a*den).evaluate(a,2)==0
+        assert num-(4-a)*den==-H
+        def at_ratio(pol,k):
+            return sum((c*num**j*den**(2-j)for (j,i),c in pol.items()if i==k),A.zero)
+        for Bj in F:
+            sum((c*num**j*den**(2-j)for(j,),c in Bj.items()),A.zero).exquo(t2**3)
+        for k in range(3):
+            at_ratio(mask,k).exquo(t2**3)
+            for row in cr:at_ratio(row,k).exquo(t2**2)
+        # Coefficient valuations for the outer Sylvester calculation:
+        # F: 3(1-j)_+; inner resultant: 2(4-j)_+ + (2-j)_+.
+        # The shared level count gives 2*(1*4) + 1*(1*2) = 10.
     return mask,cr,bases
 
-def exclude_old_penultimate_one_a(u):
+def exclude_old_penultimate_terminal_one(u, tau_b):
     Ball=u["Ball"]
     shared=run_path(str(base/"sdirk16-affine-linked-terminal-one-third-replay.py"))
     one,zero,RT,VT,R0,R1,R2,M,add,mul,scale,sub,quo,sep,margin,peval,cover,tighten,hull,mu,xxadd,xxmul,xxsc=(u[k] for k in (
         "one","zero","RT","VT","R0","R1","R2","M","add","mul","scale","sub","quo","sep","margin","peval","cover","tighten","hull","mu",
         "xap","xmul","xsc"))
     enc=shared["enclose_coefficients"](one,zero,[M([zero]*j+[one])for j in range(7)])
-    Mf,Rf,bases=old_penultimate_one_a_formal(shared)
+    Mf,Rf,bases=old_penultimate_terminal_one_formal(shared, tau_b)
     ec=[-17*one,39*one,-24*one,4*one]
     old_guards=shared["old_guards"]
     # Two outer coefficient levels: z index, then y index, each carrying an a-polynomial.
@@ -910,14 +938,20 @@ def exclude_old_penultimate_one_a(u):
         t=p[-1]
         for v in p[-2::-1]:t=add(mul(t,x),v)
         return t
-    B=[-one,2*one];RP=[list(row)for row in zip(R0,R1,R2)]
-    vb,pb=epa([[v]for v in Vr],B),epa(RP,B)
+    if tau_b:
+        d_poly=[zero,one]
+        RP=[[r0-r1+r2,2*r1-4*r2,4*r2]for r0,r1,r2 in zip(R0,R1,R2)]
+    else:
+        d_poly=[-one,2*one]
+        RP=[list(row)for row in zip(R0,R1,R2)]
+    vb,pb=epa([[v]for v in Vr],d_poly),epa(RP,d_poly)
     FP=[None]*3
     for j in range(3):
         rp=add(*(mul(p,const_enc(raw.get((j,),raw.ring.domain.zero)))for p,(raw,_)in zip(RP,bases)))
         vp=add(*(scale(const_enc(raw.get((j,),raw.ring.domain.zero)),v)for v,(raw,_)in zip(Vr,bases)))
-        FP[j]=quo(sub(mul(vb,rp),mul(pb,vp)),ec)
-    assert list(map(len,FP))==[10]*3
+        c=sub(mul(vb,rp),mul(pb,vp))
+        FP[j]=c if tau_b else quo(c,ec)
+    assert list(map(len,FP))==[13 if tau_b else 10]*3
     def cut_w(j,k):return xxadd(xxmul(Ms[j],Rs[k]),xxsc(xxmul(Ms[k],Rs[j]),[-one]))
     w20,w21,w10=cut_w(2,0),cut_w(2,1),cut_w(1,0)
     Jp=xxadd(xxmul(w20,w20),xxsc(xxmul(w21,w10),[-one]))
@@ -933,16 +967,17 @@ def exclude_old_penultimate_one_a(u):
     result=add(*(mul(mul(Jp[i],Jp[i]),mul(powp(0,i),powp(2,n-i)))for i in range(n+1)),
                *(mul(mul(Jp[i],Jp[j]),mul(S[j-i],mul(powp(0,i),powp(2,n-j))))
                  for j in range(1,n+1) for i in range(j)))
-    assert len(result)==133
+    assert len(result)==(157 if tau_b else 133)
     sep(result[-1])
-    gb=[-9*one,23*one,-14*one,2*one]
-    for d,mul0 in (([-one,one],12),([-2*one,one],8),([-3*one,one],4),(gb,2)):
+    special_pol=([-6*one,45*one,-90*one,60*one,-14*one,one] if tau_b else
+                 [-9*one,23*one,-14*one,2*one])
+    for d,mul0 in (([-one,one],12),([-2*one,one],10 if tau_b else 8),([-3*one,one],4),(special_pol,2)):
         for _ in range(mul0):
             fv,rv=quo(result,d),quo(result[::-1],d[::-1])[::-1]
             ends=[(max(l.lo,r.lo),min(l.hi,r.hi))for l,r in zip(fv,rv)]
             assert all(x<=y for x,y in ends)
             result=[Ball(x,y)for x,y in ends]
-    assert len(result)==103
+    assert len(result)==(121 if tau_b else 103)
     sep(result[-1])
     for old in (1,2,3):sep(peval(result,old*one))
     def fast_tighten(poly,box):
@@ -978,19 +1013,20 @@ def exclude_old_penultimate_one_a(u):
     straddle=quadratic_cover([Ball(-Ball.unit//4,Ball.unit//4),zero,one])
     assert len(straddle)==1 and straddle[0].lo<=-Ball.unit//2 and straddle[0].hi>=Ball.unit//2
     arange=cover(result,64)
-    special=[fast_tighten(gb,x)or x for x in cover(gb,85)]
+    special=[fast_tighten(special_pol,x)or x for x in cover(special_pol,85)]
     # Reduce modulo the exactly known special factor to avoid evaluating
     # a high-degree polynomial across the uncontracted algebraic root.
     rem=result[:]
-    for j in range(len(rem)-1,2,-1):
-        c=rem[j]/gb[-1]
-        for k in range(3):rem[j-3+k]-=c*gb[k]
-    assert len(arange)==54 and len(special)==3
-    for x in special:sep(peval(rem[:3],x))
+    n0=len(special_pol)-1
+    for j in range(len(rem)-1,n0-1,-1):
+        c=rem[j]/special_pol[-1]
+        for k in range(n0):rem[j-n0+k]-=c*special_pol[k]
+    assert (len(arange),len(special))==((66,5)if tau_b else (54,3))
+    for x in special:sep(peval(rem[:n0],x))
     unresolved=[]; counts=[0]*5; cuts=[]; restored_y=0
     def mid(x):return (x.lo+x.hi)/(2*Ball.unit)
     for a0,specialized in ([(x,False)for x in arange]+[(x,True)for x in special]):
-        a=fast_tighten(gb if specialized else result,a0)or a0
+        a=fast_tighten(special_pol if specialized else result,a0)or a0
         guards=old_guards(a)[:7]
         if any(g.contains0()for g in guards):
             unresolved.append(("a guard",mid(a),[i for i,g in enumerate(guards)if g.contains0()]))
@@ -999,9 +1035,9 @@ def exclude_old_penultimate_one_a(u):
         if not margin(F[-1]):
             unresolved.append(("F lead",mid(a),[mid(g)for g in F]));continue
         if specialized:
-            b=2*a-one
-            assert peval(F,b).contains0()
-            F=quo(F,[-b,one])
+            d=a if tau_b else 2*a-one
+            assert peval(F,d).contains0()
+            F=quo(F,[-d,one])
             assert len(F)==2
         ya=quadratic_cover(F);counts[0]+=len(ya)
         if specialized:
@@ -1042,9 +1078,13 @@ def exclude_old_penultimate_one_a(u):
                 if x:
                     counts[4]+=1;cuts.append(x)
                 else:unresolved.append(("early",mid(a),mid(y),mid(z),[mid(v)for v in ns]))
-    assert restored_y==3 and counts==[111,20,91,176,176] and not unresolved,(restored_y,counts,unresolved)
-    assert min(cuts)>Ball.unit//1024
-    print("Affine sole mask T=1, old penultimate a: degree 102 (54+3 old), 111 first boxes; 20 inner cuts and 176 actual early cuts >2^-10.")
+    assert restored_y==len(special) and not unresolved,(restored_y,counts,unresolved)
+    if tau_b:
+        assert counts==[137,28,109,206,206] and min(cuts)>Ball.unit//512,counts
+        print("Affine sole mask T=1, old penultimate b: degree 120 (66+5 old), 137 first boxes; 28 inner cuts and 206 actual early cuts >2^-9.")
+    else:
+        assert counts==[111,20,91,176,176] and min(cuts)>Ball.unit//1024,counts
+        print("Affine sole mask T=1, old penultimate a: degree 102 (54+3 old), 111 first boxes; 20 inner cuts and 176 actual early cuts >2^-10.")
 
 
 if __name__=="__main__":
@@ -1053,19 +1093,20 @@ if __name__=="__main__":
     saved=Ball.bits,Ball.unit
     try:
         from sys import argv
-        one_a=argv[1:]==["--old-penultimate-early-one-a"]
-        Ball.bits=2304 if one_a else 896
+        tau_b=argv[1:]==["--old-penultimate-early-one-b"]
+        one_role=tau_b or argv[1:]==["--old-penultimate-early-one-a"]
+        Ball.bits=2304 if one_role else 896
         Ball.unit=1<<Ball.bits
         p=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))
-        if one_a:
+        if one_role:
             p["prepare"](radius_bits=1700,rounds=24)
         else:
             p["prepare"]()
         u=p["prepare"].__globals__
         u["u"]["omega_guard"]()
         hankel_guard()
-        if one_a:
-            exclude_old_penultimate_one_a(u)
+        if one_role:
+            exclude_old_penultimate_terminal_one(u,tau_b)
         elif argv[1:]==["--old-penultimate-third-graph"]:
             exclude_side_mask_zero_third_tap(u)
             exclude_joint_linear_identity(u,linked_data,check_mask=True)

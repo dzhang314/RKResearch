@@ -1415,6 +1415,92 @@ linear lifts. There is no standalone head data or saved numerical
 root list. Other replay modes retain their original precision
 and checks.
 
+### The other regular terminal-one sole-mask role, with penultimate \(b\)
+
+Keep the same physical, real affine and model nonvanishing hypotheses
+as in the preceding terminal-one proof, now with \(\tau=b,\ d=a\).
+Use \(P=V_1(a)R_b-R_b(a)V_1\) from (3). The early polynomials \(L,R\)
+from (31) and their inner determinant (32) are unchanged. The first
+clock instead satisfies \(F=\widetilde B_P=0\), without division by
+\(E_b\). Its old degree is at most 12 rather than nine. Thus the same
+padded outer computation has degree at most 156, and the degree-156
+coefficient separates.
+
+#### The extra double factor at \(a=2\)
+
+The preceding local factor lemma still gives \(H_0^4\).
+It also gives a square from the restored \(C(a)=0\) family. Write
+\[
+             G_a\coloneqq a^5-14a^4+60a^3-90a^2+45a-6 .
+                                                              \tag{34}
+\]
+The identity \(C_n(a)=-(a-2)G_a\), together with \(P(a)=0\) and
+\(Q_1(a)=0\), gives \(F\in(G_a,y-a)\) and every \(z\)-coefficient
+of \(L\) in \((G_a,y-a)\). Indeed \(I_n(a)=0\) in the normalized
+interpolation. The two scalar rows give
+\(\mathscr E\in(G_a,y-a)^2\); apply the lemma with \(m=1,n=2\)
+to obtain \(G_a^2\). No condition on \(R\) at \(y=a\) is used.
+
+At \(t=a-2\) we can improve the eighth power supplied by \(H_0^4\).
+In the local coefficient ring centre the first clock at the exact
+zero of \(C_n\); put
+\[
+       y_*\coloneqq -[X^0]C_n/[X]C_n,\qquad Y\coloneqq y-y_* .
+                                                              \tag{35}
+\]
+The slope is \(-6\) at \(a=2\), hence a unit in this ring.
+By \(C_n(4-a)=H_0\), the new centre differs from \(4-a\) by a
+multiple of \(t^2\). Also \(y_*=a\bmod t\).
+Since \(I_n(a)=Q_1(a)=0\), the constant terms at \(Y=0\) of \(F\)
+and of every \(z\)-coefficient of \(L\) gain one factor of \(t\):
+their terms with \(C_n(y_*)\) vanish, and the remaining terms
+contain \(H_0 I_n(y_*)\) or \(H_0 Q_1(y_*)\). Consequently
+\(F\in(t^3,Y)\) and the two scalar rows are in \((t^3,Y)\).
+The two compatibility rows remain in \((t^2,Y)\) by the old
+centre shift. Thus
+\[
+                  \mathscr E\in(t^3,Y)^2(t^2,Y)^2 .
+\]
+Its coefficient orders in ascending \(Y\) start with \(10,7,4,2\),
+and the first polynomial has constant coefficient of order at
+least three. Entry by entry, these bounds are the sum of the
+local Sylvester lemma's \((m,n)=(1,4)\) bounds with weight two
+and its \((m,n)=(1,2)\) bounds with weight one. Each determinant
+term pays both counts, giving \(t^{2\cdot4+2}=t^{10}\).
+No leading coefficient of a first-clock polynomial is inverted.
+The replay checks these constant evaluations after clearing only
+powers of the slope in (35).
+
+The exact removals are therefore
+\((a-1)^{12}(a-2)^{10}(a-3)^4G_a^2\), leaving degree 120.
+The three linear poles are forbidden; \(G_a=0\) is not.
+The sign changes in
+\((0,1/2),(1/2,1),(1,2),(4,5),(7,8)\) give all five real roots
+of \(G_a\), and the polynomial is coprime to the old guards.
+The reduced projection's degree-at-most-four remainder modulo
+\(G_a\) separates on them. Restore each exact fibre using
+\(F/(y-a)\), since an actual first clock is non-old. No
+near-collision box is removed by this division.
+
+#### The same directed lifts cut this role
+
+The full real cover has 66 ordinary and five restored old boxes.
+There are 137 first-clock boxes. The inner determinant cuts 28,
+and the other 109 give 206 second-clock boxes by the same outward
+quadratic lift. Each fails an actual cardinal comparison in (33)
+or the early compatibility. All cuts exceed \(2^{-9}\).
+This excludes \(T=1,\tau=b\) in either middle order, with no
+assumption on \(V_z\) or on a non-old third-row gain. Together
+with the preceding section it excludes both old penultimate
+choices in this same regular sole-mask terminal-one chart only.
+
+Run \(\texttt{sdirk16-affine-masked-terminal-hankel.py --old-penultimate-early-one-b}\).
+The two terminal-one modes share the same formal row bank, deep sealed
+head, outer projection and directed lift; only the first model and
+the proved factors/restores differ. The previous
+\(\texttt{--old-penultimate-early-one-a}\) mode and the default and
+other opt-in modes retain their original computations.
+
 ### Regular non-old penultimate: project the penultimate clock first
 
 The nonsingular Hankel matrix also gives finiteness when the penultimate

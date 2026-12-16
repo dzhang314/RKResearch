@@ -3011,3 +3011,100 @@ divides both actual old norms. Its degree is \(180,156,204\) by penultimate. The
 ### Replay
 
 Run `python -B sdirk16-affine-linked-fresh-NB-all-six.py` in this directory. The sibling [head-field verifier](sdirk16-sealed-head-field-check.py) establishes the complete scalar place and model unit. The shared replay reconstructs the bounded-degree projections, checks every center unit and projective derivative, and verifies the gcd shape in all six roles. Argument `0`, `1`, or `2` chooses the old penultimate in order (1,a,b) and still checks both literal third orders. The separate mass-rank replay above is used as a proved guard and is not rerun here. No old-parameter or terminal boxes are stored. This is a characteristic-zero exact certificate, not a characteristic-1019 RK stage bound.
+
+## Exact exclusion of the regular affine linked zero-mask fresh-terminal chart
+
+**Scope.** In the same width-sixteen regular affine linked zero-mask fixed-head chart, there is no actual chronology \(y,z,i,d,\tau,T\) with fresh \(y,z,T\) and \((i,d,\tau)\) a permutation of the literal old labels \((1,a,b)\), \(b=2a-1\). The proof uses the paid quadratic endpoint and the literal direct rows, not a different head, endpoint assignment, or clock order. It does not assume \(N_B\ne0\), a nonzero response or remainder slope, or distinct roots of the endpoint. It therefore includes repeated endpoints in all six roles. Other masks, head or ingress types, and the unrestricted stage count are separate.
+
+### Same-root projections
+
+Keep \(E=E^n=e_2Y^2+e_1Y+e_0\) and the actual early and third rows of the direct bank. Use \(Q_\tau=Q/(Y-\tau)\) and \(\beta_\tau=D_o,D_oS_2,S_2\) at \(\tau=1,a,b\), respectively. The third always uses the actual \(i\) in both primitive evaluations and in \(R_T(i)\), with the terminal model taken at the fresh \(T\). For \(F=P\) or \(\widetilde B_R\), write
+\[
+ L_F^h=F_1B+F_2(YB+Z),\qquad
+ H_F^h=\iota YB+\widetilde U_F^h(Z,B)+(Z-(Y+2)B)F(Y),
+\]
+where the pairs \((\iota,\widetilde U_F)\) are \((4e,4eU_X)\) and \((0,\widetilde U_R)\). The actual early comparisons are \(X=L_X^hU_h-B_{\rm flat}H_X^h=0\) and the same equation for \(R\). Therefore \(C_\times=L_X^hH_R^h-H_X^hL_R^h=0\), since the paid \(B_{\rm flat}\ne0\). No \(L_F^h\) pivot is required. Keep the true \(I=I_{\rm dir}\) at the actual \(i\).
+
+If \(i=b\), divide \(I,C_\times\) by \(e\) coefficientwise before projecting. To see these exact divisions, let \(\kappa=[X^2]K_n\). Modulo the squarefree \(e\), the previous old reduction gives \(K_n=\kappa(X-b)(X-b/3)\), \(f_n=\kappa(X-b)P/(3h)\). From the raw old interpolation \(-D_oR_T(b)Q_b\), its quotient \(-D_oR_T(b)K_n/(X-b)\), and \(C_nK_n+c_s f_n=2H_0Q\), the normalized \(R\) model pair is
+\[
+ (\widetilde B_R,\widetilde U_R)=\rho(P,-3h(X-b/3)),\qquad
+ \rho=\frac{D_o\kappa R_T(b)}{(a-1)^2h}.
+\]
+It is proportional to the normalized \(X\) pair because \(4e=0\) and \(P_0=hb\). Thus \(C_\times\) vanishes identically modulo \(e\). At \(i=b\) the literal primitive readings are \(f_n(b)=0,\ g_1=\mu(XK_n)(b)=-\kappa b^4/36,\ g_2=\mu f_n(b)=-g_1\): integrate \(XK_n\), and use \(JK_n(b)=0\) in \(J^2K_n(b)=bJK_n(b)-J(XK_n)(b)\). Exact reduction gives
+\[
+             D_o\kappa^2b^4+36(a-1)^2hH_0\equiv0\pmod e .
+\]
+Hence \(\rho g_1=H_0R_T(b)\), \(\rho g_2=-H_0R_T(b)\), making both \(A_j\) identically zero modulo \(e\). This proves the \(I/e\) division. None of these divisions uses a unit \(R_T(b)\).
+
+For \(F,G\) of \(Y\)-pad at most four put
+\[
+ \mathcal W(F,G)=\det\nolimits_{1,Y,\dots,Y^4}(E,YE,Y^2E,F,G).
+\]
+The projected rows are \(N_X=\operatorname{Res}_{2,4;Y}(E,X)/D_{\rm old}\), \(N_I=\operatorname{Res}_{2,3;Y}(E,I)/D_{\rm old}\), \(W_{XI}=\mathcal W(X,I)/D_{\rm old}\), \(W_{XC}=\mathcal W(X,C_\times)/D_{\rm old}\), using the stated normalized rows if \(i=b\). Here \(D_{\rm old}=H_0\) except at \(\tau=b\), where \(D_{\rm old}=H_0e^2\); the extra division is proved below. Each is necessary at the same actual \(T\): the same physical \(Y=y\) nulls its rows. The earlier moving \(C_n\)-ghost \(\omega=-C_n(0)/C_n'\) kills \(E,X,I\bmod H_0\), and the two exact relations \(L_F^h-C'H_F^h=0\bmod H_0\) there also kill \(C_\times\). For the \(R\) relation use the removable old interpolation and \(\widetilde B_R=C\widetilde U_R-(2H_0e/D_o)F_R\), first with free second argument then homogenize. These divisions hold before terminal substitution; \(e\) is coprime to \(H_0\).
+
+The fixed \((Y,T)\) pads of \(E,X,I,C_\times\) are \((2,2),(4,4),(3,5),(4,4)\). For the last, the apparent extra term \(Z-(Y+2)B\) multiplies \(B(F_1G-G_1F)+(YB+Z)(F_2G-G_2F)\), which has degree at most two in \(Y\) since its potential cubic terms cancel. The old caps are \(m,14,18+4\deg_a i,13\), with \(m=9,7,10\) for \(\tau=1,a,b\); subtract three from the \(I,C_\times\) caps only at \(i=b\). The \(T\)-pads of the four projected rows above are \(16,16,15,14\), respectively. Their three padded outer resultants are
+\[
+ \mathcal R_1=\operatorname{Res}_T(N_X,W_{XC}),\quad
+ \mathcal R_2=\operatorname{Res}_T(N_X,W_{XI}),\quad
+ \mathcal R_3=\operatorname{Res}_T(N_X,N_I).
+\]
+
+### Exact old factors and retention of an extra physical terminal
+
+Use the two old graphs \(K_{\rm base},K_\Omega\) and \(L_\tau,J_m\) from the preceding section. Add
+\[
+                    K_f=\operatorname{Res}_{2,3;T}(\Omega,f_n^h(-b_0,\ell))/J_m^3
+\]
+with \(f_n\) padded to three. At each \(J_m\)-root the checked \(q_0\)-unit gives \(q_0b_0+q_1\ell=J_m\); in the local ideal \((t,\ell)\), \(\Omega\) has order at least one and the homogeneous cubic \(f_n^h(-b_0,\ell)\) at least three. This proves the exact division. The small graph caps are \(\deg K_{\rm base}=12,9,9\), \(\deg L_\tau=4,6,6\) for \(\tau=1,a,b\); \(\deg K_\Omega=12,\ \deg K_f=18\) in every case. The exact checks give the declared degrees, squarefreeness, and coprimalities.
+
+We use the padded local resultant bound: if the two forms lie in local powers \(r_j,s_j\) of \((t,T-T_j)\) at distinct residue centres (using reciprocal coordinate at infinity), their resultant has order at least \(\sum r_js_j\), provided the pads are at least \(\sum r_j,\sum s_j\). Indeed primitive binary linear factors at a centre with distances truncated at 1 contribute pairwise at least the product of the two distances. The sum of the truncated distances plus the content valuation is at least the local ideal order by Gauss valuation. The resultant content pays the two resulting losses by the pad inequalities. Distinct centres use disjoint pairs. In particular a further distinct common point adds one to the bound.
+
+At the projective \(K_{\rm base}\)-centre all static minors vanish as before. So \(E,X,I\) have local order at least one, and the orders of \((N_X,N_I,W_{XI},W_{XC})\) are at least \((6,5,5,4)\) by the homogeneous determinant row counts. The outer orders are at least \((24,30,30)\). An actual finite terminal is a different centre because its \(e_2\) is nonzero; it adds a strict surplus above common order \(24\).
+
+Both \(\Omega\)-graph terminals are finite since the leading \(\Omega_2=-J_m\) is a unit. Use \(g=-b_0/\ell\) there, with \(\ell\ne0,\ g\ne\tau\) by the same \(J_m,L_\tau\) guards as above. Here \(Z=gB\), \(\Phi(g)=0\), and the exact static identity gives
+\[
+  (g-\tau)U_n(g)=K_n(g)J_\tau,\qquad
+  \beta_\tau(g-\tau)E(g)=-c_s f_n(g)J_\tau .
+\]
+At \(K_\Omega\) use \(J_\tau=0\), and at \(K_f\) use \(f_n(g)=0\); either makes \(E(g)=0\) and \(B_{\rm flat}=0\) at the terminal centre. The latter follows from \(\ell\mathcal L_T(E)=e_2\Omega-\operatorname{Res}(E,B)\). At the simple moving \(E\)-root reducing to \(g\), \(B,Z\) vanish to order at least one, so \(X,C_\times\) have order at least two and \(I\) at least one. At \(K_f\) the \(e_2,E'(g)\) units give two finite simple \(E\)-roots; the other root need not pay anything. Thus \(N_X,N_I,W_{XI},W_{XC}\) have orders at least \(2,1,1,2\). At \(K_\Omega\), \(E=C_nU_n/\beta_\tau\) at the centre and \(e_2,C_n(g)\) are units, so its two roots are also finite and distinct. At the other moving root \(X,I\) each have order at least one since \(U_h=0=B_{\rm flat}\) in its residue. Hence the four orders are at least \(3,2,2,2\). The wedge estimates use alternating evaluations in the two roots, with unit conversion from the remainder determinant. \(H_0,e\) are units in these local estimates. The common old orders are at least \(2,6\) on \(K_f,K_\Omega\), respectively. The physical \(\Omega\ne0\) makes its terminal different from either ghost, so an extra physical common root raises these bounds strictly in all the outer determinants.
+
+### The forbidden old e fibres
+
+For \(\tau\ne b,\ i\ne b\) there is a common \(e^4\) factor. Over each \(e\)-root the exact guards give four distinct finite \(T\)-roots of \(\operatorname{Res}_{2,2;Y}(P,E)\). At each choose a finite common \(y\) (\(h\ne0\)); \(C_n(y),K_n(\tau),B(y),Z-yB(y)\) are units. Since \(P(y)=0\), \(f_n(y)=0\); the identity
+\[
+ (y-\tau)\beta_\tau E(y)=-c_sJ_\tau f_n(y)-K_n(\tau)C_n(y)\Phi(y)
+\]
+gives \(\Phi(y)=0\). Thus \(z=Z/B\) gives \(\Phi(X)=-M(X-y)(X-z)\). Put \(\eta=M(\tau-y)\). The polynomial divided difference yields \(U_n(z)=\eta K_n(z)\) without dividing by \(z-\tau\); hence \(E(z)=-\eta c_s f_n(z)/\beta_\tau\). Now \(B_{\rm flat}=(\beta_\tau/c_s)B(y)E[y,z]\), \(L_X^h=B(y)P[y,z]\) and \(H_X^h=-3h B(y)(z-b/3)\). The exact \(f_n,K_n\) formulas above make
+\[
+ (z-y)X=B(y)^2\{P(z)U_n(z)+3h(z-b/3)(\beta_\tau/c_s)E(z)\}=0 .
+\]
+Thus \(X=0\); also \(I=0\) from \(P(y)=0,\ \widetilde B_R=\rho P,\ e=0\), and \(C_\times=0\) by the earlier proportional models. All four terminal projections vanish at each of those four distinct points, supplying four independent nulls in each outer determinant. This earns \(e^4\) for \(\tau\ne b,\ i\ne b\). It is not used after the \(i=b\) divisions, and needs no physical restoration since \(e\ne0\) in the regular chart.
+
+For \(\tau=b\) use instead the exact old normalization \(K_n(b)=-S_2e\), which gives, modulo \(e\),
+\[
+ U_n=J_b\kappa(Y-b/3),\qquad
+ E=-\frac{c_sJ_b\kappa}{3hS_2}P,\qquad
+ B_{\rm flat}=-\frac{J_b\kappa}{3h}\mathcal L_T(P),\qquad
+ U_h=J_b\kappa(Z-(b/3)B).
+\]
+Then \(L_X^h\equiv\mathcal L_T(P)\) and \(H_X^h\equiv-3h(Z-(b/3)B)\bmod P\), so \(P\mid X\). The already proved old-model congruence gives \(P\mid I\) at either literal third, and \(C_\times\equiv0\bmod e\). Modulo each root of the squarefree \(e\), all rows of each padded first-clock determinant are thus multiples of the quadratic \(P\), whose leading coefficient is a unit. This is reduced rank loss at least two over the old residue field with \(T\) still variable, proving coefficientwise divisibility by \(e^2\) in all four inner rows.
+
+Over each \(e\)-root the leading and discriminant tests give two distinct simple finite \(J_b(T)\)-centres. There the raw \(E,X,I\) lie in the local ideal \((t,T-\eta)\); the raw \(C_\times\) does also since it is already in \((e)\). The four raw inner orders are at least \((6,5,5,5)\). The exact \(e^2\)-division lowers total local order by at most two, and \(H_0\) is a unit. The normalized orders \((4,3,3,3)\) at both distinct centres give common outer order \(2\cdot4\cdot3=24\) by the two-centre estimate with the fixed pads. Thus \(e^{24}\) is the forbidden old factor for either literal third at penultimate \(b\), not the \(e^4\) from the other penultimates. No physical terminal at any \(e\)-root must be restored.
+
+### Exact capped certificate
+
+Run [the common paired-row replay](sdirk16-affine-linked-fresh-exact-gcd.py) with \(\texttt{python -B}\). The default is \((\tau,i)=(1,a)\). Use \(\texttt{--third-b}\) for \((1,b)\), \(\texttt{--penultimate-a}\) with or without \(\texttt{--third-b}\) for \((a,b)\) or \((a,1)\), and \(\texttt{--penultimate-b}\) with or without \(\texttt{--third-a}\) for \((b,a)\) or \((b,1)\). Flag \(\texttt{--guards}\) omits the outer interpolation. The same complete simple \(1019\) place of the tracked sealed head and model determinant \(274\) is used in all six. The named small graph and \(e\) tests are exact field polynomial coprimalities, with terminal infinity checked; a characteristic-zero bad point would have integral old coordinate and reducing primitive projective terminal coordinates. They certify the stated centre units, not good reduction of an unknown physical frame. All old polynomial divisions have unit-leading divisors at this place. The modular outer determinants are computed from their coefficient caps by exact interpolation (using a quadratic extension only to cross the characteristic), not by a root grid. The last always has its full old cap and unit leading coefficient.
+
+\[
+\begin{array}{c|r|r|r|r}
+(\tau,i) & \text{outer caps} & \text{residue degrees} & \text{residue leaders} & \text{gcd degree}\\ \hline
+(1,a)&1580,1782,1968&1568,1772,1968&662,625,1&408\\
+(1,b)&1532,1734,1872&1520,1724,1872&413,686,345&396\\
+(a,1)&1372,1502,1616&1360,1492,1616&403,676,372&336\\
+(a,b)&1324,1518,1648&1312,1508,1648&333,454,893&324\\
+(b,1)&1504,1640,1760&1492,1630,1760&570,635,29&396\\
+(b,a)&1504,1704,1888&1492,1694,1888&570,791,747&396
+\end{array}
+\]
+
+The exact modular gcd is the monic form of \(K_{\rm base}^{24}K_\Omega^6K_f^2\) times the earned \(e\) factor (power \(24\) at \(\tau=b\), power \(4\) if \(\tau,i\ne b\), and no factor if \(i=b\)). The three quotients have unit gcd. The same factor was earned above in characteristic zero. Conversely a monic common old factor of the actual three determinants divides the full-cap unit-leading last determinant, so is integral and retains its degree on reduction. This proves equality of the characteristic-zero gcd with the stated analytic factor. An actual old coordinate must be one of its roots, but \(e\) is forbidden and each graph root would owe the extra strict common multiplicity just proved. Thus all six literal roles are excluded. No conclusion depends on a bare modular saturation or on a chosen affine remainder.

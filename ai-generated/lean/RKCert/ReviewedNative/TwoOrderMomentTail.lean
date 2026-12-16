@@ -28,12 +28,14 @@ def tableau (A : Matrix ι ι K) (U : Matrix η ι K) (B : Matrix η η K) :
 def head (x : ι ⊕ η → K) : ι → K := x ∘ Sum.inl
 def tail (x : ι ⊕ η → K) : η → K := x ∘ Sum.inr
 
+set_option linter.unusedSectionVars false in
 theorem head_action (A : Matrix ι ι K) (U : Matrix η ι K) (B : Matrix η η K)
     (x : ι ⊕ η → K) :
     head (tableau A U B *ᵥ x) = A *ᵥ head x := by
   funext i
   simp [head, tableau, Matrix.mulVec, dotProduct, Fintype.sum_sum_type]
 
+set_option linter.unusedSectionVars false in
 theorem tail_action (A : Matrix ι ι K) (U : Matrix η ι K) (B : Matrix η η K)
     (x : ι ⊕ η → K) :
     tail (tableau A U B *ᵥ x) = U *ᵥ head x + B *ᵥ tail x := by
@@ -56,6 +58,7 @@ def row {α : Type*} (b c : α → K) (j : ℕ) : α → K := b * c^j
 def read {α : Type*} [Fintype α] (b c : α → K) (j : ℕ) (x : α → K) : K :=
   row b c j ⬝ᵥ x
 
+set_option linter.unusedSectionVars false in
 theorem read_eq_moment {α : Type*} [Fintype α] (b c x : α → K) (j : ℕ) :
     read b c j x = b ⬝ᵥ (x*c^j) := by
   unfold read row dotProduct
@@ -64,6 +67,7 @@ theorem read_eq_moment {α : Type*} [Fintype α] (b c x : α → K) (j : ℕ) :
   simp only [Pi.mul_apply]
   ac_rfl
 
+set_option linter.unusedSectionVars false in
 theorem read_times_power {α : Type*} [Fintype α] (b c x : α → K) (j k : ℕ) :
     read b c j (x*c^k) = read b c (j+k) x := by
   unfold read row dotProduct
@@ -124,15 +128,33 @@ structure Adjoints (q : ℕ) (A : Matrix ι ι K) (b : ι → K)
       ∑ k : Fin (q+1), H j k * (1 / ((m+k.val : ℕ) : K))) =
       1 / ((m+j.val+1 : ℕ) : K)
 
-theorem tail_moments {q : ℕ} {A : Matrix ι ι K} {b : ι → K}
+/-- Weighted adjoint rows with the target order, local decoder cap,
+and number of paid row equations kept independent. -/
+structure GradedAdjoints (p q a : ℕ) (A : Matrix ι ι K) (b : ι → K)
+    (U : Matrix η ι K) (B : Matrix η η K) (w c : η → K) where
+  G : Matrix (Fin a) (Fin (a+1)) K
+  H : Matrix (Fin a) (Fin (a+1)) K
+  gbound : ∀ j k, j.val+1 < k.val → G j k = 0
+  hbound : ∀ j k, j.val ≤ k.val → H j k = 0
+  rows : ∀ (j : Fin a) (y : ι → K) (z : η → K),
+    read w c j.val (U *ᵥ y + B *ᵥ z) =
+      (∑ k : Fin (a+1), G j k * read w c k.val z) +
+      (∑ k : Fin (a+1), H j k * read b (clocks A) k.val y)
+  scalar : ∀ (j : Fin a) (m : ℕ), q < m → m+j.val+1 ≤ p →
+    (m : K) * (∑ k : Fin (a+1), G j k * (1 / ((m+k.val : ℕ) : K)) +
+      ∑ k : Fin (a+1), H j k * (1 / ((m+k.val : ℕ) : K))) =
+      1 / ((m+j.val+1 : ℕ) : K)
+
+theorem tail_moments_of_ranges {p q a : ℕ} {A : Matrix ι ι K} {b : ι → K}
     {U : Matrix η ι K} {B : Matrix η η K} {w c : η → K}
-    (hold : HasOrder (2*q-1) A b)
-    (hquad : ∀ j : ℕ, j < 2*q+1 → read w c j 1 = 1 / ((j+1 : ℕ) : K))
+    (split : p ≤ 2*q+2) (range : p ≤ q+a+1)
+    (hold : HasOrder (p-2) A b)
+    (hquad : ∀ j : ℕ, j < p → read w c j 1 = 1 / ((j+1 : ℕ) : K))
     (hfeed : ∀ t : FiniteRootedTree, (t.order : ℕ) ≤ q →
       U *ᵥ normalized A t + B *ᵥ (c^((t.order : ℕ)-1)) =
       ((1 / (t.order : K)) : K) • c^(t.order : ℕ))
-    (F : Adjoints q A b U B w c) :
-    ∀ (t : FiniteRootedTree) (j : ℕ), (t.order : ℕ)+j ≤ 2*q+1 →
+    (F : GradedAdjoints p q a A b U B w c) :
+    ∀ (t : FiniteRootedTree) (j : ℕ), (t.order : ℕ)+j ≤ p →
       read w c j (tail (normalized (tableau A U B) t)) =
         1 / ((((t.order : ℕ)+j : ℕ) : K)) := by
   intro t
@@ -158,7 +180,7 @@ theorem tail_moments {q : ℕ} {A : Matrix ι ι K} {b : ι → K}
       congr 2
       omega
     · have ht : (t.order : ℕ) ≤ q+1 := by omega
-      let r : Fin q := ⟨j+((t.order : ℕ)-1), by omega⟩
+      let r : Fin a := ⟨j+((t.order : ℕ)-1), by omega⟩
       have hsplit : (u.order : ℕ)+r.val+1 = ((t ◂ u).order : ℕ)+j := by
         dsimp [r]; omega
       rw [low_pure hfeed t ht]
@@ -170,16 +192,16 @@ theorem tail_moments {q : ℕ} {A : Matrix ι ι K} {b : ι → K}
         rw [read_times_power]
         simp only [r, read, dotProduct_smul, smul_eq_mul]
       rw [hstep, F.rows]
-      have hg : (∑ k : Fin (q+1), F.G r k * read w c k.val
+      have hg : (∑ k : Fin (a+1), F.G r k * read w c k.val
             (tail (normalized (tableau A U B) u))) =
-          ∑ k : Fin (q+1), F.G r k * (1 / (((u.order : ℕ)+k.val : ℕ) : K)) := by
+          ∑ k : Fin (a+1), F.G r k * (1 / (((u.order : ℕ)+k.val : ℕ) : K)) := by
         apply Finset.sum_congr rfl
         intro k _
         by_cases hk : r.val+1 < k.val
         · rw [F.gbound r k hk, zero_mul, zero_mul]
         · rw [ihU k.val (by omega)]
-      have hh : (∑ k : Fin (q+1), F.H r k * read b (clocks A) k.val (normalized A u)) =
-          ∑ k : Fin (q+1), F.H r k * (1 / (((u.order : ℕ)+k.val : ℕ) : K)) := by
+      have hh : (∑ k : Fin (a+1), F.H r k * read b (clocks A) k.val (normalized A u)) =
+          ∑ k : Fin (a+1), F.H r k * (1 / (((u.order : ℕ)+k.val : ℕ) : K)) := by
         apply Finset.sum_congr rfl
         intro k _
         by_cases hk : r.val ≤ k.val
@@ -189,6 +211,20 @@ theorem tail_moments {q : ℕ} {A : Matrix ι ι K} {b : ι → K}
       have hscalar := F.scalar r (u.order : ℕ) (by omega) (by omega)
       rw [hsplit] at hscalar
       exact hscalar
+
+theorem tail_moments {q : ℕ} {A : Matrix ι ι K} {b : ι → K}
+    {U : Matrix η ι K} {B : Matrix η η K} {w c : η → K}
+    (hold : HasOrder (2*q-1) A b)
+    (hquad : ∀ j : ℕ, j < 2*q+1 → read w c j 1 = 1 / ((j+1 : ℕ) : K))
+    (hfeed : ∀ t : FiniteRootedTree, (t.order : ℕ) ≤ q →
+      U *ᵥ normalized A t + B *ᵥ (c^((t.order : ℕ)-1)) =
+      ((1 / (t.order : K)) : K) • c^(t.order : ℕ))
+    (F : Adjoints q A b U B w c) :
+    ∀ (t : FiniteRootedTree) (j : ℕ), (t.order : ℕ)+j ≤ 2*q+1 →
+      read w c j (tail (normalized (tableau A U B) t)) =
+        1 / ((((t.order : ℕ)+j : ℕ) : K)) := by
+  exact tail_moments_of_ranges (by omega) (by omega) hold hquad hfeed
+    ⟨F.G,F.H,F.gbound,F.hbound,F.rows,F.scalar⟩
 
 /-- The ordinary rooted-tree order result on the actual fixed old/new blocks. -/
 theorem tail_hasOrder {q : ℕ} {A : Matrix ι ι K} {b : ι → K}
@@ -203,6 +239,24 @@ theorem tail_hasOrder {q : ℕ} {A : Matrix ι ι K} {b : ι → K}
   apply normalized_output_eq_order
   intro t ht
   have hw := tail_moments hold hquad hfeed F t 0 (by omega)
+  simp only [read, row, pow_zero, mul_one, Nat.add_zero] at hw
+  simpa [dotProduct, Fintype.sum_sum_type, tail] using hw
+
+/-- Actual ordinary order for a tail whose protected input cap can
+be larger than the cap inferred from the oldest paid moments. -/
+theorem tail_hasOrder_of_ranges {p q a : ℕ} {A : Matrix ι ι K} {b : ι → K}
+    {U : Matrix η ι K} {B : Matrix η η K} {w c : η → K}
+    (split : p ≤ 2*q+2) (range : p ≤ q+a+1)
+    (hold : HasOrder (p-2) A b)
+    (hquad : ∀ j : ℕ, j < p → read w c j 1 = 1 / ((j+1 : ℕ) : K))
+    (hfeed : ∀ t : FiniteRootedTree, (t.order : ℕ) ≤ q →
+      U *ᵥ normalized A t + B *ᵥ (c^((t.order : ℕ)-1)) =
+      ((1 / (t.order : K)) : K) • c^(t.order : ℕ))
+    (F : GradedAdjoints p q a A b U B w c) :
+    HasOrder p (tableau A U B) (Sum.elim 0 w) := by
+  apply normalized_output_eq_order
+  intro t ht
+  have hw := tail_moments_of_ranges split range hold hquad hfeed F t 0 (by omega)
   simp only [read, row, pow_zero, mul_one, Nat.add_zero] at hw
   simpa [dotProduct, Fintype.sum_sum_type, tail] using hw
 

@@ -2622,3 +2622,213 @@ The complete signed Bernstein cover has **29 old boxes**, and every old-family d
 fails by \(>2^{-13}\). This last polynomial is the \(V_z\) numerator of the actual cardinal identities, not a divided test at a near collision. All cases within the stated response-zero scope fail.
 
 Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py --zero-second-response` beside the same tracked provider. The default and `--singular` commands remain unchanged.
+
+## A shared third-row projection for affine terminal \(1\)
+
+**Result and scope.** Keep the regular real ordinary order-ten sealed affine
+zero-mask chart and its actual physical hypotheses above. The old labels are
+\(1,a,b=2a-1\), with terminal \(1\), and the first two live labels \(y,z\)
+are non-old. If the third label \(w\) is also non-old, its strict tap
+\(S_{wz}\) is nonzero, with either \(a\) or \(b\) penultimate and regardless
+of the second tap. In the linked chart with penultimate \(a\), both middle
+orders \((b,w)\) and \((w,b)\) therefore admit an exact rational second-clock
+projection from the same three affine comparisons. Nonzero-tap frames
+are not excluded, and no unrestricted stage bound follows.
+
+Use \(Q=(X-1)(X-a)(X-b)\), \(f=(J-I)K=\mu K\),
+\(f+CK=\gamma Q\), \(R=R_1\), and \(\beta=B_R(y)\ne0\) by the
+opposite two old evaluations. For a model \(F\) write
+\(\mathcal E(F)=EF-\mathbf u\,EF_F\), with the same old interpolant
+\(F_F\), quotient \(U_F\), and \(B_F=CU_F/\gamma-F_F\).
+The true pure line is normalized by
+\(Z=(\mathcal E(R)-e_T/q_T)/\beta,\ Z_y=-V_y\ne0\).
+
+### One paid read at either third clock
+
+Take \(F_1=(X-y)K,\ F_2=f\). Their actual means are
+\((X-y)\mathbf V\) and \((S-I)\mathbf V\), individually zero at the
+first clock. In the second identity there is **no additional pure
+coefficient**: \(F_{JK}=1-C\), and the first calibration gives
+\(\mathcal E(JK)_y=V_y+f(y)+C_yu_y=V_y=(S\mathbf V)_y\).
+The correction lies on \(Z\) and has zero first read. Their
+second means are \(v=(z-y)V_z\) and \(\delta=((S-I)\mathbf V)_z\).
+For \(H_j=(S-I)\mathcal E(F_j)\) the first two reads vanish by strict
+causality; the primitive corrections are \(-p Z,-(1-p)Z\), where
+\(p=p_X(y)\). These follow from \(B_{J((X-y)K)}(y)=p\) and
+\(B_{Jf}(y)=1-p\). At either nonterminal old clock \(i\) put
+\[
+   (A_i,B_i)=(\beta\mu F_1(i)-pR(i),\
+                     \beta\mu F_2(i)-(1-p)R(i)).
+\]
+Its two \(H_j\)-reads are \((1-u_i/K(i))(A_i,B_i)/\beta\), even
+if \(i\) is fourth rather than third. At a third old clock they are
+also \(S_{iz}(v,\delta)\); the
+[published adjacent swap](SDIRK16-MASKED-ONE-TWO-NEW-STARTS.md#a-nonzero-paid-old-third-row-and-a-rational-second-clock-projection)
+rules out \(S_{iz}=0\) because it would put that old clock second.
+
+### A non-old third clock cannot have zero tap
+
+If \(S_{wz}=0\), both actual \(H_j\) vanish on all three non-old clocks.
+Their correct models \(\mu F_j\) occur at word length at most four.
+Using the first three paid rows with \(P_i=Q/(X-i)\) gives
+\(m_{ij}=\mathcal M(P_i\mu F_j)=q_iP_i(i)H_j(i)\) for each old
+\(i\). Define \((A_1,B_1)\) by the same formula as above.
+The terminal \(e_T/q_T\) term in \(Z\) gives the additional
+\(P_1(1)(p,1-p)\) in \(\beta(m_{11},m_{12})\).
+Wedging with \((A_i,B_i)\), and using the exact cancellation of
+\(\beta\) in \(pB_1-(1-p)A_1\), gives three necessary cubics in \(y\):
+\[
+ W_i=m_{i1}B_i-m_{i2}A_i
+ -{\bf1}_{i=1}P_1(1)\{p\,\mu F_2(1)-(1-p)\mu F_1(1)\}=0. \tag{8}
+\]
+These paid masks do not depend on the order of \(a,b\) or on \(\delta\).
+
+Use the existing \(K_n=2DK,\ C_n=3S_2DC,\ F_s=(a-1)^2S_2E_b\)
+and correction numerator \(B_n=2HF_s B_R\). The \((A_i,B_i)\)
+numerators have scale \(4DHF_s\) and the \(m_{ij}\) numerators
+scale \(2D\). With \(p_n=4E_bp_X\), the terminal term in the
+scaled (8) is therefore \(DH(a-1)^2S_2P_1(1)\) times
+\(p_n\mu^2K_n(1)-(4E_b-p_n)\mu((X-y)K_n)(1)\).
+The replay removes the exact common coefficient factor
+\((a-1)^2DS_2\), with one extra \(E_b\) at \(i=b\).
+The resulting coefficient degrees in \(a\) are at most \(14,17,14\)
+at \(i=1,a,b\).
+
+For the two cubics \(u=W_1,v=W_b\) in this normalization put
+\(c_{ij}=u_i v_j-u_jv_i\) (ascending coefficients). Their padded
+Bézout matrix has symmetric upper triangle
+\(c_{10},c_{20},c_{30},c_{30}+c_{21},c_{31},c_{32}\).
+A common finite \(y\) gives kernel \((1,y,y^2)\), even at degree
+drops, by the coefficient identity for
+\((u(X)v(Y)-v(X)u(Y))/(X-Y)\).
+The determinant has degree at most \(84\) in \(a\).
+Translate \(y=Y+4-a\), which is unipotent on that basis.
+Exact formal Taylor jets at \(a=1,2,3\) give lower valuations of
+the six entries \((10,7,7,4,4,4),(6,4,4,2,2,2),(3,2,2,1,1,1)\).
+The minimum sums along determinant transversals are \(18,10,5\).
+Thus only the forbidden factors
+\((a-1)^{18}(a-2)^{10}(a-3)^5\) are removed from the determinant.
+The leading coefficient separates, leaving degree \(51\).
+The complete cover has 27 old boxes. The terminal cubic lead
+separates on all of them, giving 71 first-clock boxes. The \(b\) and
+\(a\) cubics cut 44 and 27 respectively by \(>2^{-17}\).
+No \(C\)-zero family is removed, and no second or third clock is lifted.
+
+### The same graph for either middle order when the penultimate is \(a\)
+
+Now require a linked second tap and penultimate \(a\); use the earlier
+\(\omega\ne0,\ P_2\not\equiv0,\ V_z\ne0\) results in their stated
+scope. Put \(P=Q/(X-b)\). The paid \(qP\) row on each \(H_j\)
+gives \(q_wP(w)H_j(w)=\mathcal M(P\mu F_j)-q_bP(b)H_j(b)\),
+whether \(w\) is third or fourth. A comparator at \(w\) is therefore
+\[
+ (A_w,B_w)=\beta P_2(b)(\mathcal M(P\mu F_1),\mathcal M(P\mu F_2))
+              -\Xi(A_b,B_b),\qquad
+ \Xi/P_2(b)=q_bP(b)(1-u_b/K_b).
+ \tag{9}
+\]
+If \(w\) is third this pair equals
+\(\beta P_2(b)q_wP(w)S_{wz}(v,\delta)\), so is nonzero by (8).
+No division by \(\Xi\) is made.
+
+Here is a second-clock-free formula for \(\Xi\). Use the actual
+homogeneous endpoint model \(G\), \(G=(X-b)\widehat G\),
+\(F_G=(X-b)I\), \(s=C_y\Omega(y)\ne0,\ \sigma=-f(y)/s\).
+The cubic \(h=s\widehat G+f(y)\Omega I=(X-y)P_2\) has leading
+coefficient \(\ell\ne0\) and the three distinct roots \(y,z,w\).
+For a cubic \(J_0=\sum h_jX^j\) define the linear form
+\[
+ \mathscr D(J_0)=(q_0q_2-q_1^2)(h_0q_1+h_1q_2+h_2q_3)
+ -(2q_1q_2q_3-q_0q_3^2-q_2^3)h_3,
+ \qquad q_j=\mathcal M(QX^j).
+\]
+The true three-site \(\mathcal M(Q\,\cdot)\) rule gives
+\(\mathscr D(h)=\ell D_yD_zD_w\): expand its three-by-three
+Hankel determinant (with minus sign) using the next moment
+fixed by the cubic recurrence, not a new paid moment.
+Also \(\mathscr D(\Omega I)=0\) by coefficients.
+Since \(D_b=\mathcal M(Ph)/\ell\) and
+\(\lambda\ell=\sigma\mathscr D(h)=-f(y)\mathscr D(\widehat G)\),
+equation (9) uses the exact quotient
+\[
+              \Xi=\frac{\mathcal M(Ph)+(f(y)/K_b)\mathscr D(\widehat G)}{b-y}.
+ \tag{10}
+\]
+For completeness let
+\(L_J(t)=\mathcal M(Q(J(X)-J(t))/(X-t))\) and
+\(J_1(t)=\Omega_2(q_0t+q_1)+\Omega_1q_0\).
+Coefficient comparison gives
+\(\Omega(t)L_J(t)=\mathscr D(J)+J_1(t)J(t)\) if
+\(\mathcal M(QJ)=0\), and \(L_{\Omega I}=J_1I\).
+At \(y=b\) the numerator of (10) is
+\(L_h(b)-C_b\mathscr D(\widehat G)
+ =J_1(b)(C_b\widehat G(b)+f_bI(b))=0\) by
+\(C\widehat G+fI=-\gamma P B_G\) and \(B_G(y)=0\).
+This division requires no \(C_b\) or \(\Omega(b)\) pivot;
+both \(\Xi,P_2(b)\) have \(y\)-degree at most four, and \(P_2(b)\)
+is nonzero at the distinct physical clocks.
+
+Use \((A,B)=(A_b,B_b)\) or \((A_w,B_w)\) at the actual third clock,
+so \(B\ne0\) and \(r=A/B=v/\delta\ne0\). For test clock \(t\) the
+published affine rows \(r_X=(L_X,H_X)\), \(r_R=(L_R,T_R)\)
+and \(r_G=(B_G[y,t],U_G(t)/\gamma)\) each pair to zero with
+\((A,B)\) at \(t=z\). The last equality is the zero mean of
+the actual endpoint combination:
+\(v B_G[y,z]+\delta U_G(z)/\gamma=-\mathcal E(G)_z=0\).
+If coefficients of these three scalar affine comparisons are
+\((c_j,s_j)\), choose any separated slope or, over the reals,
+use \(z=-\sum_j s_jc_j/\sum_j s_j^2\).
+The other comparisons and the endpoint and cardinal identities
+are retained; graph substitution removes no common factor.
+
+If all slopes were zero, all three comparisons would be
+identically zero. The \(G\) comparison would give
+\[
+ U_G(X)(X-y+rC(X))=r\gamma F_G(X),\qquad
+ (X-b)h=\frac{s}{r\gamma}\,U_G(X)\,[F-\sigma\Omega F_F](X),
+ \quad F=F_1-r f .
+\]
+The four distinct roots on the left and degrees at most one
+and three on the right force the cubic factor, already zero at
+\(y,z\), to have exactly one more root at \(b\) or \(w\);
+\(U_G\) has the other. In the first case \(U_G(b)\ne0\)
+forces \((b-y)+rC_b=0\), i.e. the old \(b\) rank loss.
+In the second \(U_G(b)=0\) and \(\mathcal E(F)_w=0\);
+the latter is equivalently \(\mathcal M(QF)=0\), by the
+nonzero weight \(q_wQ(w)\) and the first two zero means.
+These tests never require lifting \(w\).
+
+In either case the \(X\) slope gives \(r=-(u_1+p_X(y))/p_2\),
+where \(u_1=[X]U_{J(XK)}/\gamma,\ p_2=[X^2]p_X\ne0\).
+At the *formal* \(t_0=2(a+1)-y\) the published factorization of
+\(2E_b H_X\) gives \(y=4-a\) or
+\[
+ q(y)=(5-3a)y^2+(12a^2-26a+10)y-8a^3+12a^2+11a-15=0 .
+\]
+For the old rank loss, use the cleared row
+\(-G_b(4E_bu_1+p_n(y))+3S_2(3a-5)(y-b)\), which is
+\(-3S_2(3a-5)((b-y)+rC_b)\).
+At \(y=4-a\) it is \(-2H\); modulo \(q\) subtract \(G_bq\)
+with \(G_b=2a^3-14a^2+23a-9\) to obtain an affine row. For the other rank loss, \(U_G(b)=0\) allows
+the actual nonzero model to be written
+\((X-b)K_n(I_0+I_1X)+h_0Q(X-b)\).
+The two paid \(\mathcal M(PG)=\Delta_1(G)=0\) rows and
+\(B_G(y)=0\) have determinant affine in \(y\) after removing
+the exact first-row factor \(y-b\). Its old coefficients have
+degree at most nine after the common \(D S_2\).
+Substitute \(y=4-a\), or in either rank case pair the affine row
+\(e_0+e_1y\) with \(q\) by the padded
+\(q_2e_0^2-q_1e_0e_1+q_0e_1^2\).
+The guarded deflations are \(3a-5\) in the degree-12 old-rank
+projection and \(H\) in the degree-4 non-old linear-centre
+projection. The non-old quadratic-centre projection has
+degree 21 with no deflation. The exact covers give
+\(8+2+9\) first-clock lifts, with every needed affine lift
+slope and old divisor separated. All fail
+\(rL_R(y,t_0)+T_R(y,t_0)=0\) by \(>1\). Thus at least
+one comparison slope gives a genuine graph, without
+identifying the actual \(z\) with \(t_0\).
+
+Run `sdirk16-affine-linked-terminal-one-third-replay.py` beside the
+tracked sealed linked provider. The default shares one head load
+between both tests; `--zero-tap` and `--graph` select them.

@@ -1616,3 +1616,184 @@ At a root of \(r^3+9r^2-72r+84\), take \(Y=4s/(s+2)\); the existing exact comple
 The remaining full-real cover has 29 \(r\) boxes. One is entirely \(r>4\), impossible since \(r=4-(a-2)^2\). On each of the other 28 boxes the exact linear-remainder lift, or a full-real cover fallback, encloses every \(Y\). Thirteen lifts separate (*). On each of the other fifteen, take the same actual paid cubic input vanishing at the first two live rows as in the terminal-one old-penultimate proof. At the third site its grouped primitive must agree with its own mean. The same unmasked old interpolation cut applies at either \(a\) or \(b\) (each with nonzero old defect); both cuts separate on all fifteen lifts. No actual rank reconstruction of a putative survivor is needed.
 
 Run `sdirk16-nonsparse-linked-one-nonold-penultimate.py` beside the canonical terminal-one linked provider. It keeps the latter's same-root sealed head, terminal projector, exact interpolation/cover/lift, and parameterized paid third-row cuts. The new projector adds only the displayed two-old-factor cancellation and penultimate \(\Delta_1\) test. This is a written scoped chart exclusion with directed arithmetic, not a Lean certificate or a new unrestricted stage bound.
+
+## Complementary linked side terminal with a non-old penultimate
+
+**Result.** In the real ordinary order-ten causal fixed-head six-site chart,
+assume a nonzero quadratic-defect mean, no pure mean-kernel generator through
+length three, and the established feed, protected-isolation, weighted-adjoint,
+distinctness and nonzero-share hypotheses. Let \(b=4-a,\ t=0\), use zero masks,
+and suppose the first two live clocks are non-old with a nonzero strict
+coefficient from the first to the second live row. A side old terminal
+and a non-old penultimate are impossible. This is separate from affine old
+clocks and from the unrestricted width-sixteen problem.
+
+By symmetry of the complementary scalar formulas, call the terminal \(a\)
+without permuting the actual old rows. The initial clocks satisfy
+\(z=(3y-1)/2\). The third clock is \(1\) or \(b\); the penultimate
+\(w\) is the third non-old clock. Use the shared complementary notation
+\[
+ Q_2\coloneqq (X-1)(X-b),\qquad Q=(X-a)Q_2,\qquad
+ s=(ab-2)/2,\quad h=3s,\quad H_C(X)=(5-X)s-2(X-1).
+ \tag{1}
+\]
+In particular \(s\ne0\). We use the unchanged \(K=-X^2/2+2X-1\),
+\(f_0=(J-I)K\), and terminal model \(R=R_a\). Let \(H_y=H_C(y)\),
+\(H_z=H_C(z)\), \(Y=y-1\). Keep \(N,D,L_R,T_R,\Omega\) from the
+earlier terminal linked projector, so
+\(\mathcal F=N L_R+D T_R=0\) is still necessary.
+
+### First normalize an endpoint combination
+
+As before, for a model \(F\), \(F_F\) is the old interpolant and
+\(\mathbf W_F=\mathbf v_F-EF+\mathbf u\, E F_F\) is its corrected mean,
+on one common one-dimensional pure line. An input with first actual mean
+zero has first corrected entry \(V_y B_F(y)\), where \(V_y\ne0\).
+If \(B_R(y)=0\) take \(G=R\). Otherwise use the actual normalized
+penultimate \(P=R_w+\eta V_a\) and take
+\(G=B_R(y)P-B_P(y)R\). In either case \(\mathbf W_G=0\) everywhere
+and its actual mean is nonzero and supported in \(\{a,w\}\):
+in the first case use the terminal, and in the second use the nonzero
+penultimate component. This argument does not require \(B_R(y)\ne0\).
+
+The two unmasked old labels \(1,b\) now give \(G(1)=G(b)=0\).
+Thus \(G=Q_2H\) with \(\deg H\le2\) and
+\(F_G=Q_2 H(a)/s\), using \(K(a)=s\).
+The first two non-old means vanish and \(Q_2(y)Q_2(z)\ne0\);
+therefore \(H(y)=H(a)u_y/s\), \(H(z)=H(a)u_z/s\).
+If \(H(a)=0\), the three distinct roots \(a,y,z\) force \(G=0\);
+then the corrected mean equation would force its actual mean to vanish.
+Normalize \(H(a)=1\).
+
+The five model rows give
+\(\Delta_a(R_t)=0\) and \(\Delta_a(V_a)=0\), where
+\[
+ \Delta_a(F)\coloneqq\mathcal M((X-a)(JF-F)).
+ \tag{2}
+\]
+Indeed the first two moments of \(JR_t\) and \(R_t\) agree, and the
+corresponding two differences for \(V_a\) are proportional to
+\((1,a)\). Thus \(\Delta_a(Q_2H)=0\). This uses the established paid
+terminal and penultimate rows, not a separate higher-word assumption.
+
+### A small polynomial for the penultimate
+
+The actual first calibration is \(u_y=-h f_0(y)/H_y\). The polynomial
+identity
+\(-3 f_0(X)-H_C(X)=(X-a)(X-b)(X-5)/2\) gives
+\[
+ \rho(X)\coloneqq (X-b)(X-5)/2,\qquad
+ H(X)=1+(X-a)\bigl[\rho(y)/H_y+h_2(X-y)\bigr].
+ \tag{3}
+\]
+This fixes its value at both \(a\) and \(y\); \(h_2\) is the remaining
+quadratic coefficient. Set
+\[
+ \begin{aligned}
+ D_*&\coloneqq\Delta_a((X-y)Q),\\
+ E_0&\coloneqq H_y\Delta_a(Q_2)+\rho(y)\Delta_a(Q),\\
+ E_*&\coloneqq(5-y)\Delta_a(KQ_2)-2(y-1)\Delta_a(Q_2)
+          =E_0-\tfrac{5-y}{2}D_*.
+ \end{aligned}
+ \tag{4}
+\]
+The last equality uses \(K=s-(X-a)(X-b)/2\).
+The condition \(\Delta_a(Q_2H)=0\) is \(H_yD_*h_2+E_0=0\).
+
+The actual second terminal row is \(C_R V_z=Q(z)T_R\), with
+\(C_R=H_zT_R-3s(z-y)L_R\).
+Also \(V_z=K(z)-sH(z)\). Factoring its exact \(z-a\) gives
+\[
+ \frac{H_yV_z}{z-a}=\psi-s(z-y)H_yh_2,\qquad
+ \psi\coloneqq-\tfrac12 H_y(z-b)-s\rho(y)
+             =(y-1)(z-b)-\tfrac{5-y}{2}s(z-y).
+ \tag{5}
+\]
+Multiply the terminal equation by \(H_yD_*\), cancel the legitimate
+factor \(z-a\), and substitute \(H_yD_*h_2=-E_0\).
+The resulting left-hand side is
+\[
+ C_R\bigl[D_*\psi+s(z-y)E_0\bigr]-D_*H_y(z-1)(z-b)T_R.
+\]
+By (4) and (5) this is \(s(z-y)\Pi\), where
+\[
+ \begin{aligned}
+ \Pi&\coloneqq E_* C_R
+       -(z-b)D_*\bigl[4T_R+3(y-1)L_R\bigr]\\
+    &=T_R A_2-3L_R B_3,\\
+ A_2&\coloneqq H_zE_*-4(z-b)D_*,\qquad
+ B_3\coloneqq (y-1)(z-b)D_*+s(z-y)E_*.
+ \end{aligned}
+ \tag{6}
+\]
+So \(\Pi=0\); no division by \(D_*\) or a rank pivot has occurred.
+For the algebra note \(H_z(y-1)-H_y(z-1)=-4s(z-y)\).
+
+The bidegrees of \(D_*,E_*\) in \((a-2,Y)\) are at most \((3,1),(2,1)\):
+\(Q_2\) adds only one side degree, and \(\Delta_a\) only one.
+Thus \(A_2,B_3\) have bounds \((4,2),(4,3)\). Since \(T_R,L_R\)
+have bounds \((2,3),(2,1)\), \(\Pi\) has bound \((6,5)\).
+The unchanged \(\mathcal F\) has bound \((8,7)\).
+The padded resultant in \(Y\) has degree at most \(5\cdot8+7\cdot6=82\)
+in \(a-2\); its leading coefficient separates.
+
+### Cover finite and reciprocal specializations
+
+At each simple root of \(H_C(b)\), put \(y=b\). Then \(H_y=f_0(y)=0\),
+so \(N,D\) vanish. We have \(\rho(y)=E_0=\psi=0\); the identity
+preceding (6) forces \(\Pi=0\) since \(s(z-y)\ne0\) on these fibres.
+The three simple real roots of this cubic are certified by the same
+sign intervals as in the companion \(a\) terminal, \(1\) penultimate proof.
+
+At each simple root of \(T_0=T_R|_{Y=0}\), put \(y=z=1\).
+Then \(N=0\), \(B_3=0\), and both projectors vanish.
+In both of these finite cases the final quotient separates, and the
+factors are mutually disjoint. A further finite common root would give
+two independent evaluation vectors in the padded Sylvester kernel,
+so the resultant would vanish to higher order. Thus these five values
+only yield the indicated forbidden old first rows.
+
+Finally put \(\delta=[X^2]B_R\). Reverse the two projectors in \(Y\)
+with degrees \(7,5\), as in the two side-old penultimate proofs.
+Here the reversed second projector is
+\(\widehat T_R\widehat A_2-3\xi\widehat L_R\widehat B_3\),
+where the padded degrees of \(A_2,B_3\) are two and three.
+The preceding reciprocal-root proof still applies: evaluating each
+reversed row at the analytic root branch of \(\widehat T_R\) gives
+second-order vanishing, since \(\xi\) and \(\widehat L_R\) both
+vanish there to first order. The replay checks the same derivative
+and nonzero-quotient guards. Thus \(\delta^2\) is an exact factor
+and these two fibres have no finite candidates. Directed division by \(\delta\)
+is carried out from the low-degree end to keep widths small.
+
+### Finish the 35 ordinary lifts using paid comparisons
+
+The saturated degree-73 polynomial has a full-real cover of 35 boxes,
+with one directed \(Y\) enclosure for each. Use the shared paid cubic
+input whose first two actual means vanish. Its third-row primitive must
+agree there with its actual mean. The unmasked old third comparisons
+at both \(1\) and \(b\) separate on 27 lifts by more than \(1/32\).
+
+The apparent second-label collision on the other eight boxes cannot be
+discarded just because it looks like \(z=b\). Instead, on
+\(\mathcal F=0\), the shared identity
+\(H_zN+3s(z-y)D=H_y\Omega(y)Q(z)\) gives
+\(NC_R=H_y\Omega(y)Q(z)T_R\).
+Multiply (6) by \(N\) and divide the **exact polynomial factor** \(z-b\),
+legitimate for an actual non-old second clock. The necessary quotient is
+\[
+ E_* H_y\Omega(y)(z-a)(z-1)T_R-
+          N D_*\bigl[4T_R+3(y-1)L_R\bigr]=0.
+ \tag{7}
+\]
+Every one of the eight boxes separates (7) by more than \(12\).
+No model-pivot nondegeneracy is assumed, and (7) is not obtained by
+dividing an interval by the small clock difference.
+
+Run the adjacent companion source
+`sdirk16-nonsparse-linked-side-terminal-nonold-penultimate.py`
+beside the shared `sdirk16-nonsparse-linked-one-old-penultimate.py`
+provider. It uses the same refined sealed head, directed determinant
+interpolation, complete signed Bernstein cover and linear-remainder
+lifts. The result is a scoped written proof with exact arithmetic replay,
+not a Lean certificate or a stage-count bound outside these hypotheses.

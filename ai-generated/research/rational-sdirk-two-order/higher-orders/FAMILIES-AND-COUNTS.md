@@ -448,6 +448,6 @@ certificate. This does not rule out assignments by another argument,
 a different schedule, or tableaux over those fields.
 
 A [separate two-colour schedule and selective completion](TWO-COLOUR-PAID-FIELDS.md)
-uses the same decoder to obtain a written \(p^2/8+O(p^{3/2})\)
-bound for all paid fields and semilocal rings, without an extra
-size condition. It changes the subleading count, not this proof.
+gives a written \(p^2/8+\sqrt{2/3}\,p^{3/2}+O(p\log p)\) bound
+for all paid fields and semilocal rings, without an extra size
+condition. This is a different schedule from the one above.

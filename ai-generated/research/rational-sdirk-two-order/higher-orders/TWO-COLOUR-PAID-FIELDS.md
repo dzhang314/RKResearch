@@ -3,7 +3,7 @@
 Over every field and every nonzero commutative semilocal ring in
 which \(p!\) is a unit, there is a strict SDIRK tableau of diagonal
 \(1\), exact ordinary rooted-tree order \(p\), and at most
-\(p^2/8+O(p^{3/2})\) stages. The coefficient \(1/8\) is the sharp
+\(p^2/8+\sqrt{2/3}\,p^{3/2}+O(p\log p)\) stages. The coefficient \(1/8\) is the sharp
 leading term by the word lower bound. This is a written construction,
 not a Lean extension or the \(p^{3/2}/3\) correction in the original
 schedule. There is no extra field-size condition, even for prime
@@ -134,3 +134,50 @@ the last term sums the \(k\) selective lifts. Those end steps cost
 by bounding \(1/\sqrt{M_n}\) by \(1/\sqrt n+1/\sqrt{p-2n}\) and summing \(j^{-1/2}\). The sum of \(H_n+P_n+2\) is also \(O(p^{3/2})\) since \(L_n\le\sqrt p/4\). Finally \(\sum_{n\le N} n\le p^2/8+O(p)\). All constants are absolute.
 
 The [integer sanity](replay-two-colour-tapered-count.py) only checks the displayed integer schedule and collision bounds (120,020 indices). The operator, decoder, fold and next-bush arguments are the original written ones and the independently audited selective lift, not a newly formalized tableau replay.
+
+## Unimodal taper: an explicit second coefficient
+
+A copy's future preparation load counts depth increases, not all
+its visits. Using that distinction strengthens the previous
+\(O(p^{3/2})\) result without changing the solved rows or requiring
+a larger residue field.
+
+For \(p\ge1600\) set \(n_0=392,\ n_*=401,\ N=\lfloor(p-392)/2\rfloor\), and retain the exact layout but use
+\[
+ M_n=\min(n,p-2n),\quad L_n=\lfloor\sqrt{M_n/2}\rfloor-4,\quad
+ C_n=\lceil n/(L_n-2)\rceil,\quad H_n=2L_n+4.
+\]
+Again \(L_n\ge10\), with \(L_n=10\) through warmup. At \(n_0\) the 130 preparations and \(C_{n_0}+H_{n_0}=49+24\) marks fit. The depth is unimodal, and \(|m-n|\le L_n\) yields \(L_n-1\le L_m\le L_n+1\) from the 2-Lipschitz bound on \(M\): change \(2(L_n+4)^2\le M_n<2(L_n+5)^2\) in either direction by at most \(2L_n\). The same reserves, eligibility, and pairwise disjoint actual base/intermediate/deep banks follow. Reserve indices exist since \(n-L_n+1\) is nondecreasing and starts at 392 at \(n_*\). Positivity of \(t_n=n-C_n-H_n-P_n\) follows as before from \(C_n\le n/8+1\) and \(n\ge2(L_n+4)^2\). The newest-copy interval has nondecreasing lower endpoint: \(P_n\le2(L_n+1)\), while \(C_{n+1}\ge2(L_{n+1}+4)^2/(L_{n+1}-2)\ge2L_{n+1}+20>3+P_n\).
+
+During any future lifetime of a copy born at \(n\), the depth can increase at most once: the upward portion is nondecreasing from \(L_n\) and cannot exceed \(L_n+1\), and the downward portion has no increases at all. Thus total future preparation births are at most \(2(L_n+2)\), not one charge at every visit. The steady copy's exponent is at most
+\[
+ (n+2)+(n+L_n)+L_n(2L_n+9)+2(L_n+2)
+ =2n+2L_n^2+12L_n+6\le 2n+M_n\le p.
+\]
+The non-copy exponent stays at most \(2n+4L_n+7\). Warmup copy cap \(402+401+410+10\cdot29+24=1527\), warmup non-copy cap 1201, and bootstrap non-copy cap 1174 are below \(p\). The seed order is \(r=2N+1\) for odd \(p\) and \(2N+2\) for even \(p\); its ordinary top moment has fewer than \(p+1\) exclusions. The same-parity gap is 392 or 390 and costs at most 196 selective lifts. For smaller \(p\) use the old selective fallback, an absolute finite range.
+
+### Exact width and asymptotic coefficient
+
+The exact scheduled stage count for \(p\ge1600\), without additional
+pruning, is
+\[
+ s=314079+\sum_{n=401}^{N}(n+C_n+H_n+P_n+2)+196p-38024.
+\]
+The fixed first term counts the order-two seed, one-order prefix,
+bootstrap and warmup. The last term counts the optional even
+one-order lift and the selective completion: \(k(r+k+2)\) with
+\(k=(p-r)/2\), plus \(2N+3\) in even parity. In the steady sum use
+\(P_n=2(L_n+1)\) on a depth increase and zero otherwise.
+
+The sum of \(P_n\) is \(O(p)\), since the increasing half has each new depth once and \(L_n=O(\sqrt p)\). Also
+\[
+ C_n=\sqrt2\,n/\sqrt{M_n}+O(n/M_n+1),\qquad H_n=\sqrt{2M_n}+O(1).
+\]
+The first remainder sums to \(O(p\log p)\). Split at \(n=p/3\); on the latter interval substitute \(u=p-2n\), summed in one parity. The elementary integral estimates (the missing end interval has fixed length) give
+\[
+ \sum n/\sqrt{M_n}=\frac{2}{3\sqrt3}p^{3/2}+O(p),\qquad
+ \sum\sqrt{M_n}=\frac{1}{3\sqrt3}p^{3/2}+O(\sqrt p).
+\]
+Taking both \(\sqrt2\) factors yields \(\sqrt{2/3}\,p^{3/2}\). The fixed prefix and \(O(p)\) final lifts, and \(\sum n=p^2/8+O(p)\), give the stated bound.
+
+The [integer sanity replay](replay-two-colour-unimodal-count.py) checks 124,329 integer schedule indices; it neither tests tableaux nor replaces the existing proof of the paid solves.

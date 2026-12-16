@@ -3017,7 +3017,8 @@ if '--physical-ten-second-proper-fifteen' in __import__('sys').argv[1:]:
 
 
 if {'--physical-ten-both-six-closure',
-    '--physical-eleven-reverse-five-fifteen'} & set(__import__('sys').argv[1:]):
+    '--physical-eleven-reverse-five-fifteen',
+    '--physical-eleven-four-varied-unequal'} & set(__import__('sys').argv[1:]):
     def check_physical_fifteen_profiles(run_both,run_five):
         from itertools import combinations
 
@@ -3174,6 +3175,8 @@ if {'--physical-ten-both-six-closure',
         profile_units=[1]*8
         mask_units=[1,1];counts=[0,0]
         five_counts=[0]*3; five_norms=[1]*3; five_units=[1]*6
+        run_four='--physical-eleven-four-varied-unequal' in __import__('sys').argv[1:]
+        four_counts=[0]*3; four_norms=[1]*3
 
         def reverse_five(X,a,P,h,ih,times,evalq,JL):
             sc=lambda value,poly:trim([(value*z)%p for z in poly])
@@ -3258,6 +3261,37 @@ if {'--physical-ten-both-six-closure',
                     five_counts[case]+=1
                     five_norms[case]=five_norms[case]*rr%p
 
+        def reverse_four_varied(X,a,P,h,times,JL):
+            y=X[-1]
+            Xf=[1-i for i in X]
+            der=lambda T,z:prod(z-q for q in T if q!=z)%p
+
+            def affine(row):
+                constant,linear=[],0
+                for z,f in row.items():
+                    if z==1-y:linear=f%p
+                    else:constant=add(constant,times([f%p],h[1-z]))
+                return constant,linear
+
+            for pair in combinations(Xf,2):
+                l,m=pair
+                U0=[z for z in Xf if z not in pair]
+                jp=lambda z:sum(WW[z,b]*inv(WW[a,b]*der(pair,b)) for b in pair)%p
+                Q=hull(pair)
+                for theta in U0:
+                    t,u0=[z for z in U0 if z!=theta]
+                    a0,a1=affine({t:BW[t]*jp(t)*der(Xf,t),
+                                  u0:-BW[u0]*jp(u0)*der(Xf,u0)})
+                    k0,k1=[BW[b]*(b-theta)*inv(WW[a,b])%p for b in pair]
+                    b0,b1=affine({z:ev(Q,z)*(k0*JL[1-l,1-z]-k1*JL[1-m,1-z])
+                                  for z in U0})
+                    case=0 if (1-y in pair) else 1 if 1-y==theta else 2
+                    unit=(norm(P,add(times(a0,[b1]),neg(times(b0,[a1])))) if case
+                          else norm(P,a0) or norm(P,b0))
+                    assert unit,(X,pair,theta,case)
+                    four_counts[case]+=1
+                    four_norms[case]=four_norms[case]*unit%p
+
         for X in permutations(S,5):
             r,s,w,x,y=X
             aa,=set(S)-set(X)
@@ -3282,9 +3316,12 @@ if {'--physical-ten-both-six-closure',
             ih={z:mi(h[z],P) for z in X[:4]}
 
             JL={(i,j):J(card([0,*X],j),i) for i in X for j in X}
-            if run_five:
+            if run_five or run_four:
                 five_units=record(five_units,[norm(P,z) for z in (v2,vr1,lv,h[s],h[w],h[x])])
+            if run_five:
                 reverse_five(X,a,P,h,ih,times,evalq,JL)
+            if run_four:
+                reverse_four_varied(X,a,P,h,times,JL)
             if not run_both:
                 continue
             PQ={z:inv(prod(z-q for q in X if z!=q)) for z in X}
@@ -3364,6 +3401,70 @@ if {'--physical-ten-both-six-closure',
             print("physical eleven reverse-five at fifteen, inherited prefix guards:",p,720,scalar_guards,five_units)
             print("physical eleven reverse-five at fifteen, actual mixed two-raw norm:",p,five_counts,five_norms)
 
+        if run_four:
+            assert five_units==[4609,20377,33433,1,1,99990]
+            assert four_counts==[8640,4320,8640] and four_norms==[90884,85488,55317]
+            print("four varied masked continuation, inherited first-four guards:",p,720,scalar_guards,five_units)
+            print("four varied masked continuation, two paid rows:",p,four_counts,four_norms)
+
+    def check_pure_cyclic_raw_masks():
+        from itertools import combinations
+
+        shared=_dirk14_external_shared()
+        for p,S,want_two,want_one in (
+            (1237,[184,435,507,731,803,1054],[746,796],[532,532]),
+            (100279,[26138,39768,49844,50436,60512,74142],[40121,86921],[78608,95753]),
+        ):
+            inv,_,_,card,J,det,*_=shared["helpers"](p,S)
+            add,mul,sc,_=shared["binary_ops"](p)
+            two=[1,1]; one=[1,1]
+            counts=[0,0]
+            for a in S:
+                D=[x for x in S if x!=a]
+                W={(x,y):J(card([0,*D],y),x) for x in D for y in D}
+                def dp(I,x):
+                    return prod(x-y for y in I if y!=x)
+                for pair in combinations(D,2):
+                    I=[x for x in D if x not in pair]
+                    A=[[W[t,u] for u in I] for t in pair]
+                    h=[(-1)**i*det([r[:i]+r[i+1:] for r in A])%p for i in range(3)]
+                    assert all(h)
+                    f=[sum(W[x,y]*h[j] for j,y in enumerate(I))%p for x in I]
+                    v=sum(f[i]*prod(h[j] for j in range(3) if j!=i)*
+                          inv(dp(I,x)) for i,x in enumerate(I))%p
+                    assert v
+                    two=[two[0]*prod(h)%p,two[1]*v%p]
+                    counts[0]+=1
+                for r in D:
+                    I=[x for x in D if x!=r]
+                    s,t,x,y=I
+                    vp=prod(W[r,i] for i in I)%p
+                    assert vp
+                    zx=sc([y-s,y-t],inv(x-y))
+                    zy=add([-1,-1],sc(zx,-1))
+                    u={i:sc(z,inv(W[r,i])) for i,z in zip(I,([1,0],[0,1],zx,zy))}
+                    G=[]
+                    for j in (0,1):
+                        q=[0]*5
+                        for i in I:
+                            f=[0,0]
+                            for l in I:
+                                f=add(f,sc(u[l],W[i,l]*l**j))
+                            f=sc(f,inv(dp(I,i)))
+                            for l in I:
+                                if l!=i:f=mul(f,u[l])
+                            q=add(q,f)
+                        G.append(q)
+                    unit=shared["binary_resultant"](*G,det)
+                    assert unit
+                    one=[one[0]*vp%p,one[1]*unit%p]
+                    counts[1]+=1
+            assert counts==[60,30] and (two,one)==(want_two,want_one)
+            print("purely cyclic sixth two-active mask:",p,counts[0],two)
+            print("four varied one-active raw window:",p,counts[1],one)
+
+    if '--physical-eleven-four-varied-unequal' in __import__('sys').argv[1:]:
+        check_pure_cyclic_raw_masks()
     check_physical_fifteen_profiles(
         '--physical-ten-both-six-closure' in __import__('sys').argv[1:],
         '--physical-eleven-reverse-five-fifteen' in __import__('sys').argv[1:])

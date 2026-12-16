@@ -16972,3 +16972,213 @@ Together with §§18.44–45 this excludes the exact genuine-third-level
 three-varied slice stated above, irrespective of strict/global cubic
 support. Four varied fibres, two-level cases, zero cofactor, other
 masks and the unrestricted width are not addressed.
+
+### 18.48. Four varied fibres with unequal nonzero cubes
+
+Keep the exact six-proper live-origin width-twenty mask, first proper
+weighted row \(a\) at physical eleven, an active old \(a\), and \(M\ne0\).
+Assume exactly four fibres vary through \(a\) and there are two unequal
+nonzero forward cubes on some dead fibre anywhere. We exclude this
+chart, for any \(\kappa,\delta\). All six proper clocks occur strictly
+by the old \(a\) and the nonzero off-current \(\omega\)-taps. The three
+strict repetitions are precisely the three varied off-\(a\) pairs;
+\(a\) and the two other labels \(B\) are strict singletons. If a strict
+cube label \(y\) is missing, it is in \(B\) and \(M(y)=0\), so it is
+unique.
+
+**A global omission.** The global part of §18.47 uses only the five
+global forward cube labels and a nonzero local-square form \(\lambda\)
+on the reflected proper dead annihilator. Here the unequal nonzero
+pair gives \(\lambda\ne0\). The same invariant-rank test makes its
+support size at least three and gives \(f_5^-=4\) by the site count
+and the receiver-free minimum. Then the same exact fifth kernel and
+the seven forward directions \(d\mathcal P_4,d^2,Cd^2\) make first
+\(y\) seventh-clean and equal to its weighted mate at grade eight.
+An active strict singleton \(x\notin\{a,y\}\) exists by the census
+and the unique root of \(M\). It precedes first \(y\) and is the sole
+\(x\)-input at both first \(y\) and \(a\); the unchanged §18.47
+singleton retap excludes it. No third level through \(a\) is needed.
+
+**Six global forward cube labels.** Sections 18.13, 18.17 and 18.43
+give five or six reflected cubic labels, true cyclic fourth and
+fifth, and a true reverse sixth \(w\) with mixed pools
+\(\langle w,d_x\rangle=\rho/P'_S(x)\), \(\rho\ne0\). The mixed-sixth
+proof uses the unequal nonzero pair, not a third level through \(a\).
+
+There are three raws among the five proper seeds in the reverse
+crop before reflected weighted \(a\). Before the fifth proper seed,
+take the first raw which is silent or repeats an earlier raw clock.
+All earlier raws are active on distinct clocks, at most two. For a
+repeat, subtract the earlier same-clock raw at the true cubic ratio
+by a causal shear of the reflected word flag. Both seeds are zero
+and earlier rows are unchanged; no rooted product is transported.
+The now fifth-clean raw has zero degree-zero through four scalar
+moments, killing its earlier seeded taps (at most four proper and
+literal zero), and zero \(Nv,N(Yv)\) reads, killing the earlier raw
+taps. Its zero seed then gives a zero \(E_{11}^-\) row. This also
+excludes an originally silent raw without any shear.
+
+Return to the original coordinates. The first raw before five
+proper seeds would be active. The seeded first-clean checks of
+§18.44 and the §18.23 raw tests apply with zero, one, three or four
+proper predecessors. After two, the affine-ratio test forbids a
+distinct second raw before the third seed; a repeat or silence was
+just excluded. The anchored hull earns the third seed's activity,
+so the same after-two gate applies. Thus \(b=15\), all five proper
+seeds are active before the raws at 12–14, and the remote unit
+seed is absent. If exactly five opposite labels are active, the
+omitted label is \(a\).
+
+With six opposite labels §18.45 forces two unequal nonzero cubes
+on each dead fibre. A missing strict \(y\) is impossible. Otherwise
+the three actual late labels are \(a,B\); the paid square and
+cubic banks of §§18.24/45 give the old including-\(a\) masks
+(21600/93447). If \(M(a)\ne0\) use the ordinary late-\(a\)
+normalization. If \(M(a)=0\), its nonzero old cube forces zero old
+tap, and the genuine \(\beta_a\zeta=0\) gives
+\(\sum_{x\ne a}\omega_{ax}\Pi_x=0\) for the two-dead-cube products
+\(\Pi_x\). This sets the formal common cofactor \(c_a\) of the
+same quotient to zero. Both mask rows have every slope entry
+divisible by \(c_a\) (the \(a\)-slope is identically zero), so the
+same nonzero determinant excludes it without an inverse late-\(a\)
+cube.
+
+**Five opposite labels and a shared pure mask.** Use the true
+\(\theta\)-supported sixth \(e_\theta=d^2-dR_3(C)\) from §§18.43–44;
+only \(\theta\) can carry unequal nonzero cubes. All dead fibres
+are doubles with \(\theta=a\), or \(a\) is a singleton and
+\(\theta\ne a\) a selected triple. An ordinary late selected
+double with nonzero old cube is reverse-active by local linear
+pairing and nonzero weighted detection. For a selected triple,
+the local \(d,d^2\) pairings are paid by the five reverse clock
+powers. The true rooted \(d^3\), of grade nine, pairs with \(v\)
+at grade twelve (the primitive term is rooted order thirteen).
+Off \(\theta\) this vanishes by the local \(d\)-pairing, so no
+higher-degree localization is used. The three powers kill the sums
+of \(v\) on nonzero cube levels. Nonzero weighted detection forces
+the triple to be \(0,h_1,h_2\), with unequal nonzero \(h_1,h_2\);
+only its forward-zero dead coordinate is reverse-active.
+
+Write \(D^-\) for the actual five proper seed clocks, \(h_i\) for
+their seed-divided reverse cubes, and \(L_i\) for the degree-five
+cardinal on \(0,D^-\). If the true sixth
+\(U_Q=N(Q(Y)v)-\Delta^-p_Q\), with \(p_Q\) fitting \(Qv/g_-\) on
+those seeds and literal zero, has zero mixed \(d_x\) pool on any
+clock, its \(w\)-coefficient is zero. Suppose \(Q\) masks the actual
+active raws through the cut, so \(U_Q\) reads \(Jp_Q(Y)g_-\)
+and vanishes on the raws there. Its cyclic multiplier then has a
+root at every masked active clock, and \(Jp_Q\) vanishes at the
+corresponding proper seeds.
+
+* With two distinct active masks, use their quadratic hull, and
+  \(u_i=Q(i)h_i\) on the other three seeds. The two vanishing
+  primitive rows determine their projective ratios by signed
+  minors. The condition that \(Jp_Q(i)/u_i\) be affine gives the
+  failed cleared three-point test. The 60-role minor and residual
+  products are [746,796] at 1237 and [40121,86921] at 100279.
+* With a sole active clock \(r\), use both \(Q_j=(X-r)X^j\),
+  \(j=0,1\), and \(u_i=(i-r)h_i\) on \(I=D^-\setminus\{r\}\).
+  The two vanishing primitive reads impose
+  \(\sum V_i u_i=\sum iV_i u_i=0\), \(V_i=JL_i(r)\ne0\).
+  On this homogeneous plane the quadratic condition on
+  \(Jp_j(i)/u_i\) is the binary quartic
+  \[
+   \sum_{i\in I}\frac{\sum_{\ell\in I}JL_\ell(i)\ell^j u_\ell}{P'_I(i)}
+                       \prod_{\ell\in I\setminus\{i\}}u_\ell=0 .
+  \]
+  The padded Sylvester tests both projective charts, with no
+  division by an actual \(u_i\) or inferred nonzero leading term.
+  Over the 30 ordered omitted/active roles the \(V_i\) and
+  resultant products are [532,532] at 1237 and [78608,95753] at
+  100279.
+
+**The strictly missing but late-active \(y\).** It cannot be the
+omitted singleton or omitted double: it activates late and an
+omitted double would have to be the unequal-nonzero \(\theta\).
+If \(y\ne\theta\), it is a selected double whose late forward cube
+is nonzero and whose late reverse cube is zero by local linear
+pairing. With all doubles the remaining ordinary selected raw is
+active, besides silent omitted \(a\). With a selected triple on a
+strict pair there is again an ordinary active raw. With a selected
+triple at an originally strict singleton \(\theta\ne y\), its old
+cube is nonzero and its unique forward-zero site is late, giving
+one active late \(\theta\). If \(y=\theta\), both late \(y\)-cubes
+are unequal and nonzero (its strict singleton is zero), so both
+late reverse reads vanish by the local linear and square tests;
+the other, ordinary, selected double is active. Thus the active
+raw clocks number one or two, and if two, they are distinct.
+
+Use the corresponding masks above through **all three actual
+raws**: every raw input \(Qv\) is zero, without assuming any
+diagonal or discarding any preceding silent row. All of \(d_y\) is
+on those silent late sites, so the mixed \(d_y\) pool of \(U_Q\)
+vanishes. The one- or two-active test therefore excludes this chart.
+
+**All six strict cube labels.** If a raw is truly sixth-clean,
+its six scalar moments kill all preceding seeded taps; \(Nv,N(Yv)\)
+kill the other at most two earlier active raws if distinct and no
+silent raw precedes it. Its entire word row would be zero. In the
+omitted double if \(e_a\) has zero old read it is a literal late
+axis and makes that raw sixth-clean. Similarly on a selected
+strict \(0,h\) pair the old \(h\)-read of \(e_\theta\) cannot
+vanish, else the literal late axis is sixth-clean. In either case a
+true reverse sixth with zero late read pairs with this \(e\) to
+kill the old active read and hence its mixed cube pool.
+
+For the omitted double, mask the two ordinary active raws; late
+\(a\) itself is silent. For the selected strict \(0,h\) pair, mask
+the two ordinary raws if late \(\theta\) is silent, or mask it and
+the other early raw if it is active among the first two. The
+two-active pure mask excludes each possibility. Thus on the
+selected strict \(0,h\) pair, late \(\theta\) is active and last
+in reverse (physical twelve). Its diagonal is nonzero; otherwise
+mask both ordinary raws and the actual diagonal zero gives
+zero compensated read through the late \(\theta\) too, allowing
+the same pure mask.
+
+For this last placement write \(t,u\) for the two other strict
+varied clocks. The true sixth \((C-a)(C-t)(C-u)d+\nu e_\theta\)
+fits a scalar \(p\) through eleven by cancelling its old \(h\)-read.
+As \(\beta_a e_\theta=0\), this earns \(M(\theta)=0\); normalize
+\(M=X-\theta\), giving \(p(z)=1/[\omega_{az}P'_B(z)]\) on \(B\)
+and zero elsewhere. The true compensated seventh gives §18.44's
+\(L_1\) on the wholly strict \(t,u\). The first two reverse raws
+are the two \(B\), with zero late forward cubes and actual old
+singleton taps, so the same \(L_2\) uses \(M(z)=z-\theta\).
+No late-\(\theta\) tap is reconstructed. In the monic §18.24
+quotient through the fourth seed these rows are constant in the
+free fifth cube \(H\) if its clock is in \(B\), otherwise affine.
+The unit of one constant, or of their two-by-two determinant,
+has products [90884,85488,55317] on [8640,4320,8640] roles at
+100931, in the order fifth at \(B,\theta,\{t,u\}\).
+
+If both strict \(\theta\)-cubes are nonzero, write \(s,\Pi\) for
+their sum and product and \(L=B\cup\{\theta\}\) for the three late
+labels. The actual old \(\beta_a\) sum is \(\omega_{a\theta}\), and
+\(\beta_a e_\theta=0\) gives
+\((s-R_3(\theta))M(\theta)/P'_S(\theta)=\Pi\omega_{a\theta}\ne0\).
+Adjust the same true sixth by \(e_\theta\) to cancel its nonzero
+contrast. The actual \(\beta_a\) sum fixes the common old read, so
+the scalar fit is \(p(z)=M(z)/[\omega_{az}P'_L(z)]\) on \(L\), zero
+elsewhere. This gives the ordinary \(L_1\). The true
+\(w\cdot e_\theta=0\) and the same \(\beta_a\) identity give the old
+**aggregate** \(w_1+w_2=\rho\omega_{a\theta}/M(\theta)\), so the
+actual first-two raw mask gives the ordinary \(L_2\) on whatever
+two late labels it masks. The unchanged §18.44 norm covers these
+profiles and every projective \(M\).
+
+Finally, if a selected triple is on an originally strict singleton,
+its old tap \(\omega_{a\theta}\ne0\) and \(\beta_a e_\theta=0\)
+give zero old \(e_\theta\)-read. The forward-zero late site also
+has zero \(e_\theta\)-read, so \(e_\theta\) is the literal other
+late axis and makes that raw sixth-clean. The two other raws are
+active at distinct clocks, contradiction.
+
+The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+flag \(\texttt{--physical-eleven-four-varied-unequal}\) adds the
+30/60 pure masks and the one new constant/affine comparison, using
+the same monic rank-twelve provider and §13 split lift as §§18.24/44.
+Its historical flags and receipts are unchanged. No uniformly
+nonzero-level, zero-cofactor, other-mask or unrestricted conclusion
+follows.
+The [unchanged prior replay](https://github.com/dzhang314/RKResearch/blob/97bc942e4c3c2a7f08b43293bc947a5bc255bba0/ai-generated/research/dirk14-six-proper-current-repeat-replay.py) pins the pre-extension source.

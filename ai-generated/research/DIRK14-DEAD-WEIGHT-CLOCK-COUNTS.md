@@ -7837,43 +7837,64 @@ All scalar guards use the same split ordered-root lift
 as §§15.27 and 15.34. Thus at least five dead rows and
 six weighted rows follow \(i_b\), proving \(i_b\le9\).
 
-### 15.39. The first two weighted rows are eight and nine in this case
+<a id="1539-the-first-two-weighted-rows-are-eight-and-nine-in-this-case"></a>
 
-Keep exactly the hypotheses of §15.38. Then
-\((i_a,i_b)=(8,9)\), and a dead \(a\)-copy precedes \(i_a\).
-This is a necessary condition, not existence or a statement about
-another placement of the unshared clock.
+### 15.39. A live seventh and the earliest weighted pair
 
-**The actual sixth bank.** With \(d=\Delta^+X^2\), \(u=\Delta^-X^2\)
-and \(Z_x\) the dead fibre, the map
-\(z\in F_6^-\mapsto B_x(z)=\sum_{Z_x}z_i d_i\) has five zero
-clock moments (cost \(6+3+4\)), so its image is in the six-label
-cofactor line. If it were zero, the numerical block images of
-\(F_6^-\) would inject by their zero total pools into
-\(\bigoplus_x(d|_{Z_x})^\perp\), of dimension six. Their
-clock-invariant sum contains \(F_6^-+YF_6^-\) of rank at least
-six. This would saturate those actual local hyperplanes at
-grade seven, leaving every forward sixth proportional to \(d\)
-on each dead fibre. The rooted square and the impossible
-silent seventh of §15.37 give the same contradiction there.
-Choose \(z\) with \(B_x(z)\ne0\) at all six labels.
+Keep the fully shared \(m=e=6\), dead-literal-origin mask.
+If the forward cubic \(d=\Delta^+X^2\) is active on all six dead
+labels and \(F_7^+\) has a live read, then
+\(F_6^+=d\mathcal P_3(C)+\mathbb R e\) with a genuine sixth
+\(e\) on one clock \(\theta\). No reflected-cubic or fifth-rank
+hypothesis is needed.
 
-The five numerical components of \(u\) are individually genuine
-sevenths by \(u\mathcal P_4(Y)\), and each has nonzero dead
-restriction by the zero total pool. Put
-\(V=\bigoplus_x(u|_{Z_x})^\perp\) on the dead coordinates.
-It has dimension seven. The true sixth lies in
-\(V\cap z^\perp\cap(Yz)^\perp\), and equality follows because the
-two forms give independent values \(B_x(z),(1-x)B_x(z)\) on the
-local \(d\)-components. Exactly one local summand of \(V\) at a
-clock \(\theta\) has dimension two; its line in \(z^\perp\) gives
-a genuine sixth \(e\) on that clock. Therefore
-\(F_6^+=d\mathcal P_3(C)+\mathbb R e\), with independence from
-the five other active labels. Comparing a fifth and its clock
-advance at those five labels gives \(F_5^+\subset
-d\mathcal P_2+\mathbb R e\). At rank three the fourth and fifth
-are \(d\mathcal P_1,d\mathcal P_2\); at rank four \(e\) is an
-actual fifth and the fourth lies in \(d\mathcal P_1+\mathbb R e\).
+**The actual sixth bank.** On the physical dead mask let \(D_0\)
+be the span of the six local \(d_x=d|_{Z_x}\), extended by zero.
+This is algebraic and clock-invariant; the individual \(d_x\)
+are not asserted to be pures. The mixed pools
+\(B_x(v)=\langle v,d_x\rangle\) have four zero moments for
+\(v\in F_7^-\) (cost \(7+3+3\)), so their image is in the
+affine cofactor plane. On \(F_6^-\) five moments give the
+constant cofactor line. This image is nonzero by the
+saturation argument of §15.37 starting with \(F_6^-\)
+itself: otherwise its numerical images inject by the zero
+total pools into the six dead \(d_x^\perp\) hyperplanes,
+whose dimension-six sum is filled by the true
+\(F_6^-+YF_6^-\). The same forward-sixth and silent-seventh
+contradiction follows.
+
+Choose \(z\in F_6^-\) of nonzero constant cofactor. Its values
+\(B_x(z)\ne0\) and \(B_x(Yz)=(1-x)B_x(z)\) span the affine
+plane; hence \(W=\ker B|_{F_7^-}\) has rank five. By the exact
+rank-seven dead restriction of §1 its dead image is injective.
+Let \(V\) be the annihilator of that image on the dead positions,
+of dimension seven and containing \(D_0\). Actual pairings and
+the independent forms on \(D_0\) give
+\[
+ F_6^+=V\cap z^\perp\cap(Yz)^\perp,\qquad
+ F_6^+\cap D_0=d\mathcal P_3(C).
+\]
+An excess sixth and its clock advance cannot have independent
+images modulo \(D_0\): with \(d\mathcal P_4(C)\) they would
+fill all seven seventh directions on the dead mask. Its quotient
+line is therefore a clock eigenline. Subtract its off-\(\theta\)
+\(d_x\)-components in \(V\) and adjust along \(d_\theta\) to
+kill the \(z\)-pairing; single-clock support then kills the
+\(Yz\)-pairing. This puts the nonzero \(e\) in the actual sixth.
+Comparing a fifth and its clock advance on the five other
+active labels gives \(F_5^+\subset d\mathcal P_2+\mathbb R e\).
+At rank three the fourth and fifth are \(d\mathcal P_1,
+d\mathcal P_2\); at rank four \(e\) is an actual fifth and
+the fourth lies in \(d\mathcal P_1+\mathbb R e\).
+
+For the chronological application let the first weighted clock
+\(a\) be proper and the unique unshared proper clock \(b\)
+second, still with all six forward cubic labels. In (20) the
+unique future \(b\)-column gives \(M_{ab}=0\); the pinned
+length-five integral makes \(\eta\ne0\), so the genuine
+\(\Delta^+P_\Lambda\) reads nonzero at \(a\). This earns the
+live-seventh premise without any reflected-cubic condition.
+The local tests below give \(i_a\ge8\).
 
 **The missing local seven-row case.** All four other shared
 proper labels \(U\) must precede the first weighted row by the
@@ -7978,8 +7999,8 @@ Thus a common parameter would be integral and reduce to a
 common root; the cleared gcds exclude it without any
 division by a sampled cube.
 
-**Adjacency and the older \(a\)-copy.** The bound \(i_b\le9\)
-now gives \((8,9)\). If no old \(a\) were available, use
+**Adjacency and the older \(a\)-copy.** If \(i_b\le9\),
+the pair must be \((8,9)\). If no old \(a\) were available, use
 \(Q=P/[(X-a)(X-b)]\) of (21) and \(v=\Delta^+Q\).
 Before \(a\) the actual marked input is zero, so
 \(v=-JQ\) there, and at \(a,b\) it vanishes by sixth
@@ -7992,13 +8013,16 @@ contradicts the same (21) nonzero guard (30 roles, product
 40 at \(1237\)). Only the literal absence of an old
 \(a\)-input is used, not a globally unshared \(a\).
 
-### 15.40. The proper-first five-cubic-label subcase is empty
+<a id="1540-the-proper-first-five-cubic-label-subcase-is-empty"></a>
 
-Under exactly §15.38's full-six forward, five-label reflected
-cubic and proper-first/unshared-second hypotheses, the actual
-\((8,9)\) pair of §15.39 is impossible. This does not exclude
-the zero-first or unshared-first placements or change the
-unrestricted real DIRK14 bound.
+### 15.40. The unshared second weighted row is at least ten
+
+In §15.39's full-six forward proper-first/unshared-second
+chart, the actual \((8,9)\) pair is impossible, so \(i_b\ge10\)
+without a reflected-cubic assumption. The five-reflected-label
+subcase is empty by the opposite bound of §15.38. This does
+not exclude zero-first or unshared-first placements or change
+the unrestricted real DIRK14 bound.
 
 The seven strict dead inputs at \(a\) contain the six dead
 labels \(0,T\), where \(T\) comprises the five shared proper
@@ -8055,7 +8079,7 @@ these rows without changing \(z^{\mathsf T}v\). The
 19-stage word-order obstruction.
 
 The true \(q=\Delta^+P_\Lambda\) has nonzero live read at
-\(a\) by §15.38. Thus \(F_7^+=d\mathcal P_4+\mathbb R e+
+\(a\) by the actual first-row (20) test of §15.39. Thus \(F_7^+=d\mathcal P_4+\mathbb R e+
 \mathbb R q\): the first six directions are dead and
 independent, using the five active labels off \(\theta\).
 If \(e\) had no strict read, \((Ae)_a=0\) would kill its

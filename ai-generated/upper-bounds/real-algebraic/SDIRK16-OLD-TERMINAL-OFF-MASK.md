@@ -1086,3 +1086,201 @@ Run `sdirk16-nonsparse-linked-one-old-penultimate-singular.py`
 beside the shared complementary zero-tap provider. These
 are exact directed replays of the two singular guards, not
 a classification of the nonsingular linked tableaux or a Lean proof.
+
+## Linked complementary terminal 1 and an old penultimate: the zero-mask case
+
+**Result.** Retain the real ordinary order-ten causal physical
+fixed-head six-site chart, \(M\mathbf g\ne0\), no pure mean-kernel
+generator through length three, and its feed, protected isolation,
+weighted-adjoint, distinctness and nonzero-share hypotheses.
+Use the complementary old family \(b=4-a,\ t=0\), no masks, old
+terminal \(T=1\) and old penultimate label. If the first two live
+labels \(y,z\) are non-old and their strict coefficient is nonzero,
+this chart is impossible. The companion zero-coefficient proof
+therefore finishes this terminal and penultimate type. Neither case
+addresses a non-old penultimate, another terminal label, an affine
+old family, or an unrestricted stage-count bound.
+
+The complementary split forces \(z=(3y-1)/2\).
+By symmetry of the scalar formulas take the penultimate label to
+be \(a\). The other two live labels in positions three and four
+are then \(b,w\) in either order, with \(w\) the third non-old clock.
+We will project the first two rows and use one divided endpoint
+condition or the third-row primitive on each remaining pair.
+
+### A homogeneous endpoint comparison
+
+Write \(r=a(4-a)\), \(s=(r-2)/2\), \(h=3s\),
+\(K=-X^2/2+2X-1\), \(Q=(X-1)(X-a)(X-b)\) and
+\(H_C=(5-X)s-2(X-1)\). Let \(R=R_1\) be the normalized
+terminal model, and \(V_1\) the model correction used in the
+five paid rows for the penultimate \(R_a+\eta V_1\).
+For a model \(F\), use the known old interpolation
+\(F_F(i)=F(i)/K(i)\), \(U_F=(K F_F-F)/Q\),
+\(U_F^\#=sU_F\), and \(B_F=H_C U_F-F_F\).
+A model with actual mean \(\mathbf v\) has corrected mean
+\(\mathbf W_F=\mathbf v-EF+\mathbf u\,E F_F\) on the
+one-dimensional old-null pure line. If \(v_y=0\), its first
+entry is \(V_yB_F(y)\), with \(V_y\ne0\).
+
+For a model \(F\) write
+\(\mathcal A(F)=B_R(y)F(b)-B_F(y)R(b)\).
+The combination of terminal and penultimate inputs that gives
+zero first corrected entry also has zero mean at \(b\).
+Since \(b\) is unmasked, this implies
+\(\mathcal A(R_a)+\eta\mathcal A(V_1)=0\).
+Put \(\omega=\mathcal A(V_1)\) and \(n=\mathcal A(R_a)\).
+The homogeneous combination
+\[
+ G=\omega R_a-nV_1+
+      \bigl[B_{V_1}(y)R_a(b)-B_{R_a}(y)V_1(b)\bigr]R
+ \tag{1}
+\]
+is an actual combination of the two endpoint models, because
+\(\omega(R_a+\eta V_1)=\omega R_a-nV_1\). No division
+by \(\omega\) occurs. Direct cancellation gives
+\(G(b)=B_G(y)=0\), so \(\mathbf W_G=0\) everywhere.
+In particular \(G(z)-u_z F_G(z)=0\) at the second live row.
+This also permits a useful exact division: both polynomials
+\(G\) and \(F_G\) vanish at \(b\), whereas the actual second
+label \(z\) is non-old and therefore \(z\ne b\).
+
+### Project the first two rows
+
+Use \(f_0=(J-I)K\) and the same \(\Omega\) as the complementary
+zero-coefficient companion. Scalar precision fixes \(w\) by
+\(U=\mathcal M(Q(X-y)(X-z))=D_w\ne0\),
+\(Uw=\mathcal M(XQ(X-y)(X-z))\) and
+\(UD_y=\Omega(z),\ UD_z=\Omega(y)\).
+The actual first calibration fixes
+\(u_y=-h f_0(y)/H_C(y)\). Set \(H_y=H_C(y)\),
+\(\nu=z-y-2\), and
+\[
+ \begin{aligned}
+ N&=H_y\Omega(y)K(z)+h f_0(y)\Omega(z),\\
+ D&=\frac{f_0(y)H_C(z)\Omega(z)-f_0(z)H_y\Omega(y)}{y-z},\\
+ L_F&=[X]B_F+(y+z)[X^2]B_F,\qquad
+ T_F=3U_F^\#(z)+\nu B_F(y).
+ \end{aligned}
+ \tag{2}
+\]
+Here \(N=H_y\Omega(y)V_z\) and
+\(H_C(z)N-H_y\Omega(y)Q(z)=h(y-z)D\).
+Thus \(N,D\) cannot both vanish, since the actual
+\(H_y,\Omega(y),Q(z)\) are nonzero.
+
+For every endpoint-supported model the second-row corrected line,
+with \(Z_z=-[1+\nu C(z)]V_z+\nu Q(z)/h\), gives
+\(N L_F+D T_F=0\). Apply this to \(R\) and \(G\).
+Since \(B_G(y)=0\), their elimination gives the necessary pair
+\[
+ N L_R+D T_R=0,\qquad
+ L_R\bigl(3U_G^\#(z)\bigr)-L_G T_R=0 .
+ \tag{3}
+\]
+Use \(Y=y-1\) and inner parameter \(A=a-2\). The first polynomial
+has degrees at most \((6,7)\) in \((A,Y)\): \(N\) has \(Y\)-degree
+at most five, and the highest total-degree-six term cancels in the
+antisymmetric numerator of \(D\), so its \(Y\)-degree is at most four.
+The coefficients of \(G\) have \(A\)-degree at most six and
+\(Y\)-degree at most two. As a polynomial in a separate clock \(X\)
+and \(y\), \(B_G(X)\) is the alternating determinant of the
+two \(B\)-evaluation rows and the fixed evaluation row at \(b\).
+Its quotient by \(X-y\) is in the span of \(1,X+y,Xy\).
+Consequently \(L_G\) has \(Y\)-degree at most two, whereas
+\(U_G^\#(z)\) has degree at most three. The second polynomial in
+(3) has \(Y\)-degree at most five and is identically zero at \(a=1\),
+where \(R_a=R\). Dividing that row by \(a-1\) gives degree bounds
+\((5,5)\). Thus the padded Sylvester determinant has \(A\)-degree
+at most \(5\cdot6+7\cdot5=65\).
+
+At each of the three simple real roots of \(H_C(b)\), \(y=b\)
+is a common root of (3): \(H_y=f_0(y)=0\) at that specialization,
+and \(B_F(b)=-F(b)/s\) makes (1) zero. The check separates
+\(s,a-1,y-z\) there. This proves the cubic factor in the projection.
+The degree-62 quotient is nonzero at all three factors' roots.
+A second finite common root would give two independent evaluation
+vectors in the padded Sylvester kernel, forcing the determinant
+to have zero derivative and contradicting this simple-factor check.
+The full three fibres are therefore forbidden old-first collisions.
+
+### Last cuts on the directed lifts
+
+The remaining real cover has 46 old-clock boxes, each with one
+directed second-coordinate lift. At a true pair the second-row
+identity of \(G\) proved above can be divided by \(z-b\) before
+any evaluation. In the replay it is tested in the cleared form
+\[
+ H_y\Omega(y)\left(\frac{G}{X-b}\right)(z)
+   +3 f_0(y)\Omega(z)\left(\frac{s F_G}{X-b}\right)(z)=0 .
+ \tag{4}
+\]
+The divisions are exact polynomial divisions, not small
+denominator tests. This rejects six lifts by more than \(2^{18}\).
+No claim about the location or multiplicity of their exact roots
+is needed.
+
+For the other lifts use a paid cubic input whose mean vanishes
+at both initial rows. Put
+\[
+ k=H_y\bigl(N-\Omega(y)Q(z)\bigr),\qquad
+ n'=(z-y)N,\qquad \ell(X)=k(X-y)-n'H_y,\qquad
+ F_*=\ell K+n'Q .
+\]
+The corresponding actual old-null input is
+\(k(X-y)\mathbf V+n'(EQ-H_y\mathbf V)\), with mean
+\(EF_*-\mathbf u\,E\ell\). Its first two entries vanish
+by (2), even if a coefficient vanishes. Its length is at
+most three, so one primitive is paid. If \(x\) is third,
+the primitive agrees there with the input, and the
+corrected mean can again be compared to the terminal
+using the first entry. Write \(B_*=B_{JF_*}(y)\)
+and \(B_T=B_R(y)\). If \(x=b\), unmasked old interpolation
+reduces the comparison to
+\[
+ B_T\bigl(JF_*(b)-\ell(b)K(b)\bigr)-B_* R(b)=0 .
+ \tag{5}
+\]
+If \(x=w\), set
+\(L=B_T(J-I)F_*-B_*R\) and
+\(P=B_T(s\ell-sF_{JF_*})+B_*sF_R\).
+Since \(u_w=-h f_0(y)\Omega(z)/(H_y U^2)\),
+the necessary cleared comparison is
+\[
+ sH_y\,\operatorname{Hom}_4(L;Uw,U)
+   -h f_0(y)\Omega(z)\operatorname{Hom}_2(P;Uw,U)=0 ,
+ \tag{6}
+\]
+where \(\operatorname{Hom}_d(F;W,U)=U^dF(W/U)\).
+This form needs no division by the recovered clock.
+All forty cuts of (5) and all forty of (6) separate,
+respectively by more than \(2\) and \(2^{-8}\).
+Thus neither third site is possible. The proof does not rely
+on the separately established regularity of the penultimate
+pivot or the fourth-row prefix.
+
+### Exact coverage
+
+Run `sdirk16-nonsparse-linked-one-old-penultimate.py` adjacent
+to the canonical complementary zero-coefficient provider and
+the existing affine-generic completion provider. The latter's
+same-root refinement verifies a radius \(2^{-650}\) box
+inside the archived sealed head using 896-bit directed
+arithmetic. The five sealed model rows are solved again
+in that same box, so no lower-precision model coefficients
+are substituted into the refined projection.
+
+The projection calculation evaluates 66 directed determinants
+at distinct rational points and uses Newton interpolation
+at the proved degree bound 65. No coefficients above the
+proved bidegrees are used. Full-real signed Bernstein coverage
+produces the old-clock boxes. Taylor interval Newton intersections
+preserve every root while shrinking those boxes. At each box a
+directed polynomial division chain in \(Y\) gives the common
+linear root enclosure, with a full-real cover of one equation as
+fallback when a pivot cannot be certified. Only separation of a
+necessary equation discards a lift. The cut counts are three
+analytic collision fibres, 46 retained lifts, six exact second-row
+quotient cuts and forty plus forty actual third-row cuts.
+This is a written scoped chart exclusion with an exact replay,
+not a Lean certificate.

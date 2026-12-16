@@ -27,21 +27,19 @@ section Row
 
 variable {ι η R : Type*} [Fintype ι] [Fintype η] [CommSemiring R]
 
-/-- A new row with one diagonal tap and taps to earlier pure rows is pure
-through grade `d` if its scalar row integrates the smaller powers.
-The moments are cleared, so this induction uses no inverses. -/
-theorem pureAt_of_row_moments {A : Matrix ι ι R} {i : ι} {d : ℕ} (hd : 1 < d)
-    (earlier : η → ι) (tap : η → R) (γ x : R)
-    (row : ∀ v : ι → R, (A *ᵥ v) i = γ * v i + ∑ j, tap j * v (earlier j))
-    (prev : ∀ j, PureAt A (earlier j) (d - 1))
-    (moment : ∀ m : ℕ, 0 < m → m < d →
-      (m : R) * (γ * x ^ (m - 1) +
-        ∑ j, tap j * clocks A (earlier j) ^ (m - 1)) = x ^ m) :
+/-- One local induction for a cleared row action. The incoming
+read may come from individually pure predecessors or from a linear
+decoder on their actual normalized columns. -/
+theorem pureAt_of_cleared_action {A : Matrix ι ι R} {i : ι} {d : ℕ} (hd : 1 < d)
+    (x : R)
+    (action : ∀ t : FiniteRootedTree, (t.order : ℕ) < d →
+      normalized A t i = x ^ ((t.order : ℕ) - 1) →
+      ((t.order : ℕ) : R) * (A *ᵥ normalized A t) i = x ^ (t.order : ℕ)) :
     clocks A i = x ∧ PureAt A i d := by
   have hc : clocks A i = x := by
-    calc
-      clocks A i = γ + ∑ j, tap j := by simpa [clocks] using row (1 : ι → R)
-      _ = x := by simpa using moment 1 (by omega) hd
+    have h := action leaf (by simpa only [order, PNat.one_coe] using hd)
+      (by simp [normalized_leaf, order])
+    simpa [clocks, normalized_leaf, order] using h
   refine ⟨hc, ?_⟩
   intro t
   rw [hc]
@@ -55,19 +53,33 @@ theorem pureAt_of_row_moments {A : Matrix ι ι R} {i : ι} {d : ℕ} (hd : 1 < 
       simpa only [order, PNat.add_coe] using htu
     have htpos := t.order.pos
     have hupos := u.order.pos
-    have hut : (u.order : ℕ) < d := by omega
-    have hv (j : η) :
-        normalized A u (earlier j) = clocks A (earlier j) ^ ((u.order : ℕ) - 1) :=
-      prev j u (by omega)
     rw [normalized_join]
     change normalized A t i * (((u.order : ℕ) : R) * (A *ᵥ normalized A u) i) =
       x ^ (((t ◂ u).order : ℕ) - 1)
-    rw [iht (by omega), row, ihu (by omega)]
-    simp_rw [hv]
-    rw [moment (u.order : ℕ) hupos hut, ← pow_add]
+    rw [iht (by omega), action u (by omega) (ihu (by omega)), ← pow_add]
     congr 1
     simp only [order, PNat.add_coe]
     omega
+
+/-- A new row with one diagonal tap and taps to earlier pure rows is pure
+through grade `d` if its scalar row integrates the smaller powers.
+The moments are cleared, so this induction uses no inverses. -/
+theorem pureAt_of_row_moments {A : Matrix ι ι R} {i : ι} {d : ℕ} (hd : 1 < d)
+    (earlier : η → ι) (tap : η → R) (γ x : R)
+    (row : ∀ v : ι → R, (A *ᵥ v) i = γ * v i + ∑ j, tap j * v (earlier j))
+    (prev : ∀ j, PureAt A (earlier j) (d - 1))
+    (moment : ∀ m : ℕ, 0 < m → m < d →
+      (m : R) * (γ * x ^ (m - 1) +
+        ∑ j, tap j * clocks A (earlier j) ^ (m - 1)) = x ^ m) :
+    clocks A i = x ∧ PureAt A i d := by
+  apply pureAt_of_cleared_action hd x
+  intro t ht own
+  rw [row, own]
+  have reads (j : η) :
+      normalized A t (earlier j) = clocks A (earlier j) ^ ((t.order : ℕ) - 1) :=
+    prev j t (by omega)
+  simp_rw [reads]
+  exact moment (t.order : ℕ) t.order.pos ht
 
 end Row
 
@@ -294,6 +306,16 @@ private theorem appendRows_old_pure {A : Matrix (Fin s) (Fin s) R}
   rw [appendRows_old_clock]
   exact (congrFun (appendRows_old_normalized A U γ t) i).trans (h t ht)
 
+/-- A chronological append preserves the lower triangle and the old
+common diagonal. No structural hypothesis on the new old-stage feed
+is needed. -/
+theorem appendRows_chronological (A : Matrix (Fin s) (Fin s) R)
+    (U : Matrix (Fin n) (Fin s) R) (γ : R)
+    (lower : A.IsLowerTriangular) (diag : ∀ i, A i i = γ) :
+    (appendRows A U γ).IsLowerTriangular ∧ ∀ i, appendRows A U γ i i = γ :=
+  ⟨fun i j h => appendRows_lower A U γ (fun _ _ h => lower h) i j h,
+    appendRows_diagonal A U γ diag⟩
+
 /-- Put a row of taps on the selected earlier stages. They need not be all
 old stages, and the remaining old stages have zero taps. -/
 def onStages {d : ℕ} (stage : Fin d → Fin s) (v : Fin d → R) (k : Fin s) : R :=
@@ -358,6 +380,47 @@ theorem append_pure_layer (A : Matrix (Fin s) (Fin s) R) (stage : Fin d → Fin 
       primitiveRead paid hd (x i) ⟨k, by omega⟩ from
       cardinalRead_moment v _ separated ⟨k, by omega⟩]
     exact mul_primitiveRead paid hd (x i) ⟨k, by omega⟩
+
+/-- Apply the old coefficient decoder to the cleared primitive read
+minus the common diagonal read, independently at each new clock. -/
+noncomputable def decodedProbeFeed {q : ℕ} (paid : IsUnit (p.factorial : R)) (width : q+1≤p)
+    (D : Matrix (Fin (q+1)) (Fin s) R) (x : Fin n → R) (γ : R) :
+    Matrix (Fin n) (Fin s) R :=
+  Matrix.of (fun i k => primitiveRead paid width (x i) k - γ * x i ^ k.val) * D
+
+/-- Turn a decoder of the actual old columns into physical stages one
+grade purer. No individual old stage or pair of requested clocks is
+assumed pure or separated. Each new stage depends only on the old
+block and its own diagonal. -/
+theorem appendRows_pure_of_decoder {q : ℕ}
+    (paid : IsUnit (p.factorial : R)) (width : q+1≤p)
+    (A : Matrix (Fin s) (Fin s) R) (D : Matrix (Fin (q+1)) (Fin s) R)
+    (decode : ∀ (t : FiniteRootedTree) (ht : (t.order : ℕ)≤q+1),
+      D *ᵥ normalized A t = Pi.single ⟨(t.order : ℕ)-1, by have := t.order.pos; omega⟩ 1)
+    (x : Fin n → R) (γ : R) :
+    let B := appendRows A (decodedProbeFeed paid width D x γ) γ
+    ∀ i, clocks B (Fin.natAdd s i) = x i ∧ PureAt B (Fin.natAdd s i) (q+2) := by
+  dsimp only
+  let U := decodedProbeFeed paid width D x γ
+  intro i
+  apply pureAt_of_cleared_action (by omega) (x i)
+  intro t ht own
+  have hlow : (t.order : ℕ)≤q+1 := by omega
+  let k : Fin (q+1) := ⟨(t.order : ℕ)-1, by have := t.order.pos; omega⟩
+  have read : (U *ᵥ normalized A t) i = primitiveRead paid width (x i) k - γ * x i ^ k.val := by
+    change ((Matrix.of _ * D) *ᵥ normalized A t) i = _
+    rw [← Matrix.mulVec_mulVec, decode t hlow, Matrix.mulVec_single_one]
+    rfl
+  rw [appendRows_new_action]
+  change ((t.order : ℕ) : R) *
+      (γ * normalized (appendRows A U γ) t (Fin.natAdd s i) +
+        (U *ᵥ fun j => normalized (appendRows A U γ) t (Fin.castAdd n j)) i) = _
+  rw [own, appendRows_old_normalized, read]
+  change ((t.order : ℕ) : R) *
+      (γ * x i ^ k.val + (primitiveRead paid width (x i) k - γ * x i ^ k.val)) = _
+  rw [add_comm (γ * x i ^ k.val), sub_add_cancel]
+  have km : k.val+1=(t.order : ℕ) := by dsimp [k]; have := t.order.pos; omega
+  simpa only [km] using mul_primitiveRead paid width (x i) k
 
 end Layer
 

@@ -1,4 +1,4 @@
-# Complementary SDIRK10: masked terminal 1 and two non-old first labels
+# Complementary SDIRK10: a sole terminal mask and two non-old first labels
 
 **Scope.** Keep the real ordinary order-ten fixed-head causal
 physical six-site chart, nonzero \(M\mathbf g\), no pure
@@ -9,7 +9,7 @@ companions. Use the complementary old family
 the first two live labels \(y,z\) and the penultimate
 \(\tau\) are non-old. This chart is impossible. Other
 masked terminals, old penultimate slots, and zero masks
-are not included in this first part. The affine zero-scale exclusion is separate, and the final section handles the old penultimate for the same masked terminal.
+are not included in this first part. The affine zero-scale exclusion is separate, and the later sections cover the old penultimate at terminal one and then the side-terminal mask.
 
 ## First two rows: a reusable exact split
 
@@ -369,3 +369,323 @@ with assertions enabled. It shares the previous companion's
 shifted moments, terminal provider, and symbolic sign
 guards. This is an exact directed chart exclusion,
 not a Lean certificate or a new global stage bound.
+
+## Side-terminal mask after two non-old first labels
+
+**Scope.** Keep the real ordinary order-ten fixed-head causal
+physical six-site chart with nonzero \(M\mathbf g\), no
+paid length-three pure mean kernel, and the existing exact
+feed, isolation, adjoint, and nondegeneracy assumptions.
+Use the complementary family \(b=4-a,t=0\). The first
+two live labels \(y,z\) are non-old. The old terminal is
+the sole mask, and is outside label \(1\). This companion
+excludes either penultimate type. It makes no claim about
+zero masks, affine old families, or a global width-16 bound.
+
+By symmetry of the already derived complementary identities,
+call the terminal \(a\) and the other side label \(b\).
+Set \(r=ab\), \(s=(r-2)/2=g_a=g_b\), \(K=-X^2/2+2X-1\),
+\(Q_T=(X-1)(X-b)\), \(Q=(X-a)Q_T\), \(h=3s\), and
+\(H_C=h C\). The signs are the complementary ones:
+\(\gamma=1/h\) and \(h\mu K+H_C K=Q\).
+The symbolic guards reuse the terminal-1 proof of these
+identities and of the paid second-row split:
+either \(z=(3y-1)/2\), or the second strict tap is zero.
+
+For a fixed quartic model \(R\), write \(F_R\) for the
+old interpolation of \(R(i)/g_i\) and \(U_R=(KF_R-R)/Q\).
+The complementary identity \(B_R(X)=H_C(X)U_R(X)-F_R(X)\)
+is quadratic and linear in \(R\), with no separate
+dependence on \(r\). In the no-second-tap branch both
+early rows have the first-row calibration, so the
+terminal corrected line gives \(B_{R_a}(y)=B_{R_a}(z)\).
+Writing \(\beta_1,\beta_2\) for the two coefficients
+of \(X,X^2\) in \(B_{R_a}\), this is
+\(\beta_1+\beta_2(y+z)=0\).
+
+### Scalar completion and a short first-mask cut
+
+Let \(w\) be the third non-old label, and write
+\[
+ U=\mathcal M(Q(X-y)(X-z)),\qquad
+ W=\mathcal M(XQ(X-y)(X-z)).
+\]
+Scalar precision gives \(wU=W\), with \(U=D_w\ne0\).
+For \(m_j=\mathcal M(X^j Q_T(X-z))\), set
+\[
+ \mathcal A=m_1^2-m_0m_2,\qquad
+ \mathcal B=m_1m_2-m_0m_3,\qquad
+ \mathcal C=m_2^2-m_1m_3.
+\]
+Then
+\[
+ N=U m_1-W m_0=\mathcal B-(a+y)\mathcal A,\quad
+ \Omega(z)=UD_y=\mathcal C-a\mathcal B+a^2\mathcal A,\quad
+ UD_a-\Omega(z)=(a-y)N.
+\]
+The same scalar completion gives \(UD_z=\Omega(y)\).
+Because \(a\) is masked, \(\lambda=sD_a\).
+The first calibration is \(u_y=-h\mu K(y)/H_C(y)\).
+Clearing yields \(sH_C(y)UD_a+h\mu K(y)\Omega(z)=0\).
+Now \(y-a\ne0,\ s\ne0\) and
+\(Q_T(y)-H_C(y)K[y,a]=s(5-y)(y-b)/2\), with
+\(K[y,a]\) the ordinary divided difference. Divide the
+exact factors to obtain the first necessary mask cut
+\[
+ M_a(y,z)=\frac{(5-y)(y-b)}2\,\Omega(z)-H_C(y) N=0. \tag{1}
+\]
+This applies without knowing whether \(w\) is the
+penultimate or an earlier label.
+
+Substitution of the covariance expressions for \(N,\Omega\)
+gives the coefficients of \((\mathcal C,\mathcal B,\mathcal A)\)
+in (1), respectively,
+\[
+ \frac{(5-y)(y+a-4)}2,\quad
+ 2(y-1)-\frac{(5-y)(ay-2)}2,\quad
+ (5-y)(2ay-a-y)-2(y-1)(a+y).
+\]
+Thus at \(z=(3y-1)/2\) the bidegree of (1) is at most
+\((3,4)\) in \((a,y)\), not the larger degree of the
+uncancelled expression. This is a polynomial identity
+independent of the head moments, checked symbolically.
+
+Both linked branches ultimately test the paid terminal
+second row. In that row, with \(A_z=1+(z-y-2)C(z)\),
+\[
+ [F_{R_a}(z)+B_{R_a}(y)A_z]V_z
+     -Q(z)[U_{R_a}(z)+B_{R_a}(y)\gamma(z-y-2)]=0. \tag{2}
+\]
+Use \(u_z=u_y\Omega(z)/\Omega(y)\), \(V_z=K(z)-u_z\),
+to clear all remaining denominators in this cut. The
+first two physical labels are distinct and non-old; all
+pivots used in deriving (1) and (2) are either nonzero
+by this physical ingress or cleared before evaluation.
+
+### Old penultimate: two finite linked projections
+
+Let \(\tau\) be \(1\) or \(b\), and \(d\) the other among
+these two old labels. The penultimate input has no
+pure mean-kernel coefficient because its mean at mask
+\(a\) is zero. Hence its model vanishes at unmasked
+\(d\). The necessary model up to a nonzero scale is
+\[
+ P=V_a(d) R_\tau-R_\tau(d)V_a .
+\]
+All five and one real zeros of \(V_a(d)\) in the two
+orientations are inconsistent with \(R_\tau(d)=0\).
+For this scaled model the corrected pure mean is
+identically zero; in particular \(B_P(y)=0\).
+
+In the zero-tap branch \(B_P(z)=0\) too. The two
+quadratics \(B_P,B_{R_a}\) must then agree on the
+sum of their roots: use the denominator-free
+coefficient determinant in their linear and quadratic
+coefficients. Cover its five and three old-parameter
+boxes. One negative discriminant cannot give two
+distinct real early labels; the other seven boxes
+give 8+6 ordered versions of (1), all separated by
+more than \(1/64\).
+
+For linked \(z\), use the padded resultant of \(B_P(y)\)
+and (1), of degree 26 for \(\tau=1\) and degree 18 for
+\(\tau=b\). In the first orientation the cubic
+\(-a^3+3a^2+6a-14\) is an exact factor: at each root
+\(C(b)=0\), and the forbidden first label \(y=b\)
+annuls both rows (\(P(b)=0\)). The reduced determinant
+and the cubic derivative separate on all three roots,
+so these are simple original determinant zeros. A
+second distinct common finite root would give two
+independent evaluation vectors in the Sylvester
+kernel and make the determinant derivative vanish.
+No admissible root at those parameters is discarded.
+The 23+16 surviving lifts all fail the cleared (2),
+with margins greater than \(2\).
+
+### Non-old penultimate: zero-tap branch
+
+The normalized penultimate model is \(Q_T H\) up to
+scale: its pure mean-kernel coefficient is zero and it
+vanishes at both unmasked old labels. Normalize \(H(a)=1\).
+This is possible because if \(H(a)=0\), the model
+vanishes at all old labels, its pure correction vanishes
+as well, and its quartic literal evaluation cannot be a
+one-site nonzero mean. The old value at the mask
+calibrates \(u_x=s H(x)\) at both early labels.
+In particular the quotient
+\[
+ F(X)=\{3\mu K(X)+H_C(X)H(X)\}/(X-a)
+\]
+is polynomial and \(F(y)=F(z)=0\) in the zero-tap branch.
+The same sum equation \(\beta_2 F_1-\beta_1 F_2=0\)
+holds even if \(F=0\). The replay covers the two real
+zeros of \(\beta_2\), and the nonzero \(\beta_1\) on
+each already makes a zero tap impossible.
+
+For the remaining linear equations write \(H=h_0+h_1X+h_2X^2\),
+\(H_C=C_0+C_1X\), and
+\(\Delta_a(G)=\mathcal M((X-a)(J-I)G)\).
+Put \(d_0=\Delta_a(Q_T)\), \(e_0=\Delta_a(XQ_T)\),
+\(e_1=\Delta_a(X^2Q_T)\). The three equations are
+\[
+ H(a)=1,\qquad d_0 h_0+e_0 h_1+e_1h_2=0,\qquad
+ g_0+g_1 h_1+(a g_1+g_2')h_2=0,
+\]
+where
+\(g_0=((9-a)\beta_2+\beta_1)/2,\ g_1=C_1\beta_2,\
+g_2'=C_0\beta_2-C_1\beta_1\).
+The second equation is the paid penultimate primitive row.
+Let
+\[
+ L_3=g_1+a g_0=(5a/2-1)\beta_2+a\beta_1/2,\qquad
+ G_3=aL_3+g_2'=(9a-3)\beta_2+(2a+1)\beta_1 .
+\]
+Then the Cramer numerator \(H^h\) has coefficients
+\[
+ e_0G_3-e_1L_3,\quad e_1g_0-d_0G_3,\quad d_0L_3-e_0g_0.
+\]
+All have degree at most five. The denominator \(H^h(a)\)
+has degree at most seven. Its three real zeros are
+inconsistent with the required linear normalization.
+For regular parameters use \(m_j=\mathcal M(X^jQ_TH^h)\),
+\(j=0,1,2\). Penultimate precision gives the degree-12
+variance polynomial \(m_0m_2-m_1^2=0\) and
+\(\tau=m_1/m_0\). Its eight real boxes fail
+\(\mathcal M(Q(m_0X-m_1)F^h)=0\), with \(F^h\) the
+scaled first calibration polynomial. This necessary
+scalar equality follows because \(F^h\) is a multiple
+of the two-root early hull, including if it vanishes.
+The eight scalar margins exceed \(1/16\).
+
+### Non-old penultimate: linked branch
+
+For linked \(z\), use (1) and the condition
+\[
+ V_a(b)R_\tau(1)-V_a(1)R_\tau(b)=0 .
+\]
+Insert \(\tau=W/U\), and clear \(U^2\) using the fixed
+quadratic \(R_\tau\) in the terminal coordinate.
+The resulting polynomial in \(a,y\) has the exact
+factor \(b-1\); divide it, since \(b\ne1\).
+Call the reduced row \(E\), of bidegree at most \((8,4)\).
+The naive padded quartic-quartic degree ceiling is thus
+44 in \(a\). The following head identity accounts
+for exactly the necessary leading-degree trim and
+the two admissible-looking singular projections.
+
+**The protected head supplies two exact nodes.**
+The sealed scalar mesh contains the original reflected
+clocks \(G,R,S\) and the protected hull. In the scaled
+coordinate put \(\rho=R/G,\sigma=S/G\),
+\(P_1=X-1\), \(H_0=(X-\rho)(X-\sigma)\).
+The three sealed mesh equations give exactly
+\[
+ \mathcal M(P_1 H_0 X^j)=0\quad(0\le j\le2).
+\]
+Their degree-three successor separates by \(1/32\).
+The two normalized nodes are distinct, and come from
+the same sealed head used throughout the replay.
+
+**At reciprocal \(a=\infty\).** After multiplying
+the two rows by \(a^{-3}\) and \(a^{-8}\), their
+leading polynomials have two distinct common
+\(y\)-roots, from \(z=\rho\) and \(z=\sigma\).
+For the mask row, the leading \(m_j\)'s are
+\(\mathcal M(P_1(X-z)X^j)\); the preceding mesh
+identities make these geometric for \(j=0,\ldots,3\)
+when \(z\) is one mesh root, killing all three
+covariance combinations. For the penultimate row,
+the limiting \(Q\) is \(-P_1\); if \(z=\rho\),
+scalar completion forces \(\tau=\sigma\), or its
+leading \(U,W\) both vanish (which already kills the
+cleared leading row). In the former case a nonzero
+\(P_1(X-\rho)L_1\), with \(L_1\) affine, can be
+chosen with \(\mathcal M((J-I)(P_1(X-\rho)L_1))=0\):
+one homogeneous row on two coefficients. Its first
+three moments are proportional to evaluation at
+\(\sigma\) by the mesh identities. The five model
+rows therefore express it as a linear combination
+of \(R_\sigma\) and the \(T\)-coefficient of \(V_T\).
+It vanishes at \(1\) and has zero quartic coefficient,
+which is exactly the leading penultimate determinant
+at infinity. The other root is symmetric.
+Two distinct finite evaluation vectors in the
+reciprocal Sylvester kernel make its determinant
+and first derivative zero at reciprocal zero.
+Thus the degree ceiling is 42 in \(a\).
+The replay also checks these leading-row identities
+at the two exact node enclosures before that trim.
+
+**At \(b=\rho\) or \(b=\sigma\).** Suppose \(b=\rho\);
+the other case is symmetric. Then \(Q_T=P_1(X-\rho)\),
+so the normalized penultimate first moment forces
+\(\tau=\sigma\): \(\mathcal M((X-\sigma)Q_TH)=0\)
+for every quadratic \(H\).
+The full scalar hull would be \(P_1H_0\) times a monic
+cubic. Its integral cannot vanish because the first
+three moments of \(P_1H_0\) vanish and its degree-three
+moment separates. These two parameters are therefore
+excluded independently of the projection.
+
+Each can be removed twice from the resultant. Indeed,
+at \(b=\rho\) the \(Q_T\)-moments through degree three
+are geometric at \(\sigma\). In the mask row
+\(\mathcal A=0,\ \mathcal C=\sigma\mathcal B\);
+\(\mathcal B\) is proportional to \(\sigma-z\).
+Thus this row has degree at most three in \(y\) and
+vanishes at \(z=\sigma\).
+The functional \(R\mapsto\mathcal M((X-\sigma)R)\)
+vanishes on \(Q_T\mathcal P_2\) and on \(V_a\);
+on \(R_\tau\) it gives \(\tau-\sigma\). If both old
+evaluations of \(V_a\) vanish, the penultimate
+determinant is zero identically. Otherwise this
+functional is proportional to the penultimate
+evaluation determinant, using its annihilation of
+\(V_a\) and the two independent old evaluation
+coordinates. The cleared row is therefore either
+zero or proportional to \(U(W-\sigma U)\).
+Here \(W-\sigma U\) is constant in \(y\), and \(U\)
+has a factor \(\sigma-z\), by the same geometric
+moments. This row has degree at most two. Hence the
+two padded rows share both a finite root and the
+root at infinity, giving Sylvester nullity at least
+two and the asserted double factors. The argument
+does not divide by \(V_a(1)\) or \(V_a(b)\).
+
+The resulting degree-38 polynomial has 24 live lifts.
+On each, use either (2) or the following rank
+condition without any scalar-completion division.
+Before clearing \(w\), the first-mask calibration and
+second terminal corrected-line equation are both
+linear equations in \(w\):
+\[
+ sH_C(y)D_a+h\mu K(y)D_y=0,\qquad
+ [F_{R_a}(z)+B_{R_a}(y)A_z](K(z)D_z-s D_a)
+    -Q(z)[U_{R_a}(z)+B_{R_a}(y)\gamma(z-y-2)]D_z=0 .
+\]
+Their two-by-two coefficient determinant must
+vanish. Each \(D_i\) here is directly
+\(\mathcal M\) of the known five-node hull with
+the factor \(X-w\) retained, so both coefficient
+rows are literal and no unknown division or tap
+fit has occurred. In particular the eight lifts
+where scalar completion itself is degenerate are
+excluded by these rank cuts, not dropped.
+The other sixteen fail (2). Their margins exceed
+\(2^{12}\) and \(128\), respectively.
+
+### Exact replay index
+
+* Old \(\tau=1,b\): 5+1 leading-model guards;
+  8+6 zero-tap scalar cuts; 23+16 linked terminal cuts.
+* Non-old \(\tau\), zero tap: 2 sum-direction guards,
+  3 singular linear systems, 8 variance-root scalar cuts.
+* Non-old \(\tau\), linked: degree 44 structural pad,
+  reciprocal trim to degree 42, two double finite
+  factors, degree 38; 16 terminal and 8 rank cuts
+  on all 24 lifted boxes.
+
+Run the single sibling `sdirk16-nonsparse-masked-side-two-fresh.py`
+with assertions enabled. It reuses the shared terminal-1
+provider and the original sealed head. This is a written
+exact chart exclusion, not Lean certification.

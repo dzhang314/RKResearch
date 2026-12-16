@@ -39,14 +39,14 @@ theorem movingIncrement_early {m : ℕ} (started : 99≤m) (early : m+1<113) :
   omega
 
 set_option maxHeartbeats 1500000 in
-/-- One fully realized borrowed moving-depth step. The active old
+/-- One fully realized borrowed moving-depth step within a finite search box. The active old
 cohorts determine actual distinct copy clocks and a paid cardinality.
 The birth chooses its own fresh clocks and quadrature, validates its
 new banks, and uses the correct protected steady or jump fold. Every
 surviving old physical row has its original clock and coordinate. -/
-theorem MovingState.exists_paidMovingSucc {K : Type*} [Field K] [Fintype K]
+theorem MovingState.exists_paidMovingSucc_on_box {K : Type*} [Field K]
     {P m old : ℕ} (S : MovingState K P m old)
-    (scope : 2*(m+1)+1≤P) (wide : 5*P<Fintype.card K) (paid : (P.factorial : K) ≠ 0) :
+    (scope : 2*(m+1)+1≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
     Nonempty (MovingAppend S (movingIncrement m)) := by
   classical
   let n := m+1
@@ -142,7 +142,7 @@ theorem MovingState.exists_paidMovingSucc {K : Type*} [Field K] [Fintype K]
         (Finset.mem_image.mpr ⟨choose i,Finset.mem_univ _,rfl⟩)
   have clockPay (i : Fin (prep+high)) :
       (∑ t : Option Bool, if i∈bank t then rank t+1 else 0)+Fintype.card (Fin (prep+high))+
-        blocked.card < (Finset.univ : Finset K).card := by
+        blocked.card < box.card := by
     have mix : (∑ t : Option Bool, if i∈bank t then rank t+1 else 0)≤3*(n+1) := by
       calc
         _ ≤ ∑ _t : Option Bool, (n+1) := by
@@ -152,17 +152,16 @@ theorem MovingState.exists_paidMovingSucc {K : Type*} [Field K] [Fintype K]
           · rcases t with _ | (_|_) <;> simp [rank] <;> omega
           · omega
         _ = 3*(n+1) := by simp
-    simp only [Fintype.card_fin,Finset.card_univ]
+    simp only [Fintype.card_fin]
     have : 2*n+1≤P := scope
     omega
-  have weightPay : (2*n+1)+2 < (Finset.univ : Finset K).card := by
-    rw [Finset.card_univ]
+  have weightPay : (2*n+1)+2 < box.card := by
     have : 2*n+1≤P := scope
     omega
   obtain ⟨x,avoid,gates,sites,w,nonzero,quad,_⟩ :=
     exists_paid_birth_coefficients_on_boxes (p:=2*n+1) bank rank bankPaid paid
       fixed fixedDistinct blocked fixedMem (by simp; omega)
-      (fun _ => Finset.univ) Finset.univ clockPay weightPay
+      (fun _ => box) box clockPay weightPay
   have xinj : Function.Injective x := fun i j h => Sum.inr.inj
     (sites (show Sum.elim fixed x (Sum.inr i) = Sum.elim fixed x (Sum.inr j) from h))
   let e : ((Fin q ⊕ Fin (prep+high)) ⊕ Fin (n-1)) ≃
@@ -276,14 +275,27 @@ def movingWidth : ℕ → ℕ
 /-- Induct over the actual paid moving-depth construction. The scalar
 gates, old pure cohorts and loan choices are obtained in each step
 rather than assumed as part of the input. -/
-theorem exists_paidMovingState {K : Type*} [Field K] [Fintype K] (P j : ℕ)
-    (scope : 2*(99+j)+1≤P) (wide : 5*P<Fintype.card K) (paid : (P.factorial : K) ≠ 0) :
+theorem exists_paidMovingState_on_box {K : Type*} [Field K] (P j : ℕ)
+    (scope : 2*(99+j)+1≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
     Nonempty (MovingState K P (99+j) (movingWidth j)) := by
   induction j with
-  | zero => exact exists_paidMovingState99 P scope wide paid
+  | zero => exact exists_paidMovingState99_on_box P scope box wide paid
   | succ j ih =>
     obtain ⟨S⟩ := ih (by omega)
-    obtain ⟨next⟩ := S.exists_paidMovingSucc scope wide paid
+    obtain ⟨next⟩ := S.exists_paidMovingSucc_on_box scope box wide paid
     exact ⟨next.after⟩
+
+/-- The original finite-field lift takes the whole field for its search box. -/
+theorem MovingState.exists_paidMovingSucc {K : Type*} [Field K] [Fintype K]
+    {P m old : ℕ} (S : MovingState K P m old)
+    (scope : 2*(m+1)+1≤P) (wide : 5*P<Fintype.card K) (paid : (P.factorial : K) ≠ 0) :
+    Nonempty (MovingAppend S (movingIncrement m)) :=
+  S.exists_paidMovingSucc_on_box scope Finset.univ (by simpa only [Finset.card_univ] using wide) paid
+
+/-- The original finite-field induction uses the whole field for its search box. -/
+theorem exists_paidMovingState {K : Type*} [Field K] [Fintype K] (P j : ℕ)
+    (scope : 2*(99+j)+1≤P) (wide : 5*P<Fintype.card K) (paid : (P.factorial : K) ≠ 0) :
+    Nonempty (MovingState K P (99+j) (movingWidth j)) :=
+  exists_paidMovingState_on_box P j scope Finset.univ (by simpa only [Finset.card_univ] using wide) paid
 
 end RKResearch.Certified.SDIRKReusableCohorts

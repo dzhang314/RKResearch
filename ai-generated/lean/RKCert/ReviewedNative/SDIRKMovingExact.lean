@@ -19,27 +19,25 @@ def movingExactWidth (p : ℕ) : ℕ :=
   else if p%2=0 then (p/2)^2+p else (p/2+1)^2
 
 /-- A genuine strict diagonal-one SDIRK tableau of exact ordinary
-order p over a paid finite field, at the stated concrete width.
+order p using a paid finite search box, at the stated concrete width.
 The two terminal parities use the same earlier odd moving state.
 The failed order-(p+1) condition is the next bush, certified by
 the existing exact Hilbert-only terminal theorem. -/
-theorem exists_paidExactMoving_on_field {K : Type*} [Field K] [Fintype K]
-    (p : ℕ) (positive : 0<p) (wide : 5*p<Fintype.card K) (paid : (p.factorial : K) ≠ 0) :
+theorem exists_paidExactMoving_on_box {K : Type*} [Field K]
+    (p : ℕ) (positive : 0<p) (pool : Finset K) (wide : 5*p<pool.card) (paid : (p.factorial : K) ≠ 0) :
     ∃ (A : Matrix (Fin (movingExactWidth p)) (Fin (movingExactWidth p)) K)
       (b : Fin (movingExactWidth p) → K),
       A.IsLowerTriangular ∧ (∀ i, A i i=1) ∧ HasOrder p A b ∧ ¬HasOrder (p+1) A b := by
   classical
   let n := p/2
-  let pool : Finset K := Finset.univ
   let Result (s q : ℕ) := ∃ (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K),
     A.IsLowerTriangular ∧ (∀ i, A i i=1) ∧ HasOrder q A b ∧ ¬HasOrder (q+1) A b
-  have poolWide : 3*p+1<pool.card := by
-    simp only [pool,Finset.card_univ]
-    omega
+  have poolWide : 3*p+1<pool.card := by omega
   by_cases moving : 200≤p
   · have enough : 100≤n := by dsimp [n]; omega
     have oldIndex : 99+(n-100)=n-1 := by omega
-    obtain ⟨S⟩ := exists_paidMovingState (K:=K) p (n-100) (by rw [oldIndex]; dsimp [n]; omega) wide paid
+    obtain ⟨S⟩ := exists_paidMovingState_on_box (K:=K) p (n-100) (by rw [oldIndex]; dsimp [n]; omega)
+      pool wide paid
     have order : HasOrder (2*(n-1)+1) S.A S.b := by
       rw [← oldIndex]
       exact S.order
@@ -87,5 +85,13 @@ theorem exists_paidExactMoving_on_field {K : Type*} [Field K] [Fintype K]
       rw [ite_eq_right even]
       simpa only [op,show 2*n+2=p+1 by omega] using
         exists_paidDiagonalOneOddBootstrap_on_box n pool wideOdd paidOdd
+
+/-- The original finite-field exact construction uses the full-field box. -/
+theorem exists_paidExactMoving_on_field {K : Type*} [Field K] [Fintype K]
+    (p : ℕ) (positive : 0<p) (wide : 5*p<Fintype.card K) (paid : (p.factorial : K) ≠ 0) :
+    ∃ (A : Matrix (Fin (movingExactWidth p)) (Fin (movingExactWidth p)) K)
+      (b : Fin (movingExactWidth p) → K),
+      A.IsLowerTriangular ∧ (∀ i, A i i=1) ∧ HasOrder p A b ∧ ¬HasOrder (p+1) A b :=
+  exists_paidExactMoving_on_box p positive Finset.univ (by simpa only [Finset.card_univ] using wide) paid
 
 end RKResearch.Certified.SDIRKReusableCohorts

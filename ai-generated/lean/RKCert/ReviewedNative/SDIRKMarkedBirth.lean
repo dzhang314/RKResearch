@@ -13,12 +13,12 @@ namespace RKResearch.Certified.SDIRKReusableCohorts
 open NewtonTail ParametricNodalMoments PaidClockWeightSchedule TwoOrderMomentTail
 open scoped Matrix
 
-/-- In the paid finite-field domain the first marked cohort can be
+/-- In a sufficiently large finite search box the first marked cohort can be
 constructed, including its two actual donors for the following
 depth increase. All its labels avoid the whole nested future pin
 set from the moment they are born. -/
-theorem exists_paidMarked199_on_field {K : Type*} [Field K] [Fintype K]
-    (P : ℕ) (scope : 199≤P) (wide : 5*P<Fintype.card K) (paid : (P.factorial : K) ≠ 0) :
+theorem exists_paidMarked199_on_box {K : Type*} [Field K]
+    (P : ℕ) (scope : 199≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
     ∃ (A : Matrix (Fin 10001) (Fin 10001) K) (b : Fin 10001 → K)
       (y : Fin 99 → K) (C : StageCohort A y 101),
       A.IsLowerTriangular ∧ (∀ i, A i i=1) ∧ HasOrder 199 A b ∧
@@ -58,7 +58,7 @@ theorem exists_paidMarked199_on_field {K : Type*} [Field K] [Fintype K]
     cases t <;> simp [bank,rank,two₀,two₁] <;> omega
   have clockPay (i : Fin 101) :
       (∑ t : Bool, if i∈bank t then rank t+1 else 0) +
-        Fintype.card (Fin 101)+forbidden.card < (Finset.univ : Finset K).card := by
+        Fintype.card (Fin 101)+forbidden.card < box.card := by
     have mix : (∑ t : Bool, if i∈bank t then rank t+1 else 0) ≤ 200 := by
       calc
         _ ≤ ∑ _t : Bool, 100 := by
@@ -66,14 +66,12 @@ theorem exists_paidMarked199_on_field {K : Type*} [Field K] [Fintype K]
           intro t _
           cases t <;> simp [rank] <;> split <;> decide
         _ = 200 := by simp
-    simp only [Finset.card_univ,Fintype.card_fin]
+    simp only [Fintype.card_fin]
     omega
-  have weightPay : 199+2 < (Finset.univ : Finset K).card := by
-    rw [Finset.card_univ]
-    omega
+  have weightPay : 199+2 < box.card := by omega
   obtain ⟨x,hx,bankLive,sites,w,wLive,quad,_⟩ :=
     exists_paid_birth_coefficients_on_boxes (p:=199) bank rank banks paid pin pinDistinct
-      forbidden included (by simp) (fun _ => Finset.univ) Finset.univ clockPay weightPay
+      forbidden included (by simp) (fun _ => box) box clockPay weightPay
   let e : ((Empty ⊕ Fin 101) ⊕ Fin 99) ≃ Fin 99 ⊕ Fin 101 :=
     (Equiv.sumCongr (Equiv.emptySum Empty (Fin 101)) (Equiv.refl (Fin 99))).trans
       (Equiv.sumComm (Fin 101) (Fin 99))
@@ -105,12 +103,24 @@ theorem exists_paidMarked199_on_field {K : Type*} [Field K] [Fintype K]
     apply paid
     rw [hj,Nat.cast_mul,dead,zero_mul]
   obtain ⟨A₀,b₀,L,D,H,_⟩ := exists_paidDiagonalOneOddBootstrap_on_box 98
-    (Finset.univ : Finset K) (by rw [Finset.card_univ]; omega) (payment 197 (by omega))
+    box (by omega) (payment 197 (by omega))
   obtain ⟨A,b,C,l,d,h,_,_,loc⟩ :=
     exists_paidFirstMarkedHeadLift (n:=99) (high:=99) (by decide) H (payment 199 scope)
       1 one_ne_zero L D w' c rfl (fun i => wLive (Sum.inl i)) clock prepDistinct prepGate
   refine ⟨A,b,y,C,l,d,h,xin.comp highLoc.injective,?_,nextGate,loc⟩
   intro i j eq
   exact (hx (highLoc i)).2 (Finset.mem_image.mpr ⟨j,Finset.mem_univ _,eq.symm⟩)
+
+/-- The original finite-field first birth is the full-field-box specialization. -/
+theorem exists_paidMarked199_on_field {K : Type*} [Field K] [Fintype K]
+    (P : ℕ) (scope : 199≤P) (wide : 5*P<Fintype.card K) (paid : (P.factorial : K) ≠ 0) :
+    ∃ (A : Matrix (Fin 10001) (Fin 10001) K) (b : Fin 10001 → K)
+      (y : Fin 99 → K) (C : StageCohort A y 101),
+      A.IsLowerTriangular ∧ (∀ i, A i i=1) ∧ HasOrder 199 A b ∧
+      Function.Injective y ∧
+      (∀ (i : Fin 99) (j : Fin (P/2)), y i ≠ reflectedSite 1 j) ∧
+      MvPolynomial.eval y (sampleGramGate ({0,1} : Finset (Fin 99)) 98) ≠ 0 ∧
+      ∀ i, C.stage i = protectedChronologicalEquiv 9801 101 99 (Sum.inr (Sum.inl (i.natAdd 2))) :=
+  exists_paidMarked199_on_box P scope Finset.univ (by simpa only [Finset.card_univ] using wide) paid
 
 end RKResearch.Certified.SDIRKReusableCohorts

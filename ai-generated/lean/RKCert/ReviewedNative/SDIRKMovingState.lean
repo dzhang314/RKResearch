@@ -58,10 +58,10 @@ structure MovingState (K : Type*) [Field K] (P m width : ℕ) where
 /-- The same fully paid order-199 construction enters the inductive
 state with literal chronological positions and both (identical) next
 banks at depth zero. -/
-theorem exists_paidMovingState99 {K : Type*} [Field K] [Fintype K]
-    (P : ℕ) (scope : 199≤P) (wide : 5*P<Fintype.card K) (paid : (P.factorial : K) ≠ 0) :
+theorem exists_paidMovingState99_on_box {K : Type*} [Field K]
+    (P : ℕ) (scope : 199≤P) (box : Finset K) (wide : 5*P<box.card) (paid : (P.factorial : K) ≠ 0) :
     Nonempty (MovingState K P 99 10001) := by
-  obtain ⟨A,b,y,C,lower,diag,ord,inj,pins,gate,_⟩ := exists_paidMarked199_on_field P scope wide paid
+  obtain ⟨A,b,y,C,lower,diag,ord,inj,pins,gate,_⟩ := exists_paidMarked199_on_box P scope box wide paid
   let born : PlacedCohort A (Fin (movingMarks 99)) (movingGrade 99) := ⟨y,C⟩
   let placed : PlacedHistory A 99 100 movingMarks movingGrade := PlacedHistory.singleton born
   refine ⟨⟨A,b,lower,diag,ord,le_rfl,placed,?_,?_,?_,?_⟩⟩
@@ -77,5 +77,11 @@ theorem exists_paidMovingState99 {K : Type*} [Field K] [Fintype K]
     exact pins
   · let pair : Finset (Fin 99) := {0,1}
     exact ⟨⟨pair,by decide,gate⟩,⟨pair,by decide,gate⟩⟩
+
+/-- The original finite-field state uses all elements as its search box. -/
+theorem exists_paidMovingState99 {K : Type*} [Field K] [Fintype K]
+    (P : ℕ) (scope : 199≤P) (wide : 5*P<Fintype.card K) (paid : (P.factorial : K) ≠ 0) :
+    Nonempty (MovingState K P 99 10001) :=
+  exists_paidMovingState99_on_box P scope Finset.univ (by simpa only [Finset.card_univ] using wide) paid
 
 end RKResearch.Certified.SDIRKReusableCohorts

@@ -1,0 +1,22 @@
+module
+
+import RKCert.ReviewedNative.SDIRKMovingInfinite
+
+open RKResearch.Certified.SDIRKReusableCohorts
+
+#check @exists_paidMarked199_on_box
+#check @exists_paidMovingState99_on_box
+#check @MovingState.exists_paidMovingSucc_on_box
+#check @exists_paidMovingState_on_box
+#check @exists_paidExactMoving_on_box
+#check @exists_paidExactMoving_bounded_on_box
+#check @exists_paidExactMoving_bounded_on_infinite_field
+#check @exists_exactMoving_bounded_charZero
+#print axioms exists_paidMarked199_on_box
+#print axioms exists_paidMovingState99_on_box
+#print axioms MovingState.exists_paidMovingSucc_on_box
+#print axioms exists_paidMovingState_on_box
+#print axioms exists_paidExactMoving_on_box
+#print axioms exists_paidExactMoving_bounded_on_box
+#print axioms exists_paidExactMoving_bounded_on_infinite_field
+#print axioms exists_exactMoving_bounded_charZero

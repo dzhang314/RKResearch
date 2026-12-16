@@ -19,11 +19,19 @@ variable {K : Type*} [Field K] {s d k e : ℕ}
 local notation "F" => Stages K s
 local notation "G" => Stages K (s+1)
 
+/-- A rank test on the actual isolated-origin residual band, with
+the physical primitive, paid last test and origin values intact. -/
+@[expose] def ResidualBandRankRule (K : Type*) [Field K] (d k e : ℕ) : Prop :=
+  ∀ {g : ℕ} (P : ResidualBand K d g),
+    (∀ i j, i.val < j.val+e → P.B i j=0) →
+    (∀ w∈P.W, w 0=0) →
+    (∀ j, P.h 0 j=if j=0 then 1 else 0) → P.TopPaid → k≤g
+
 /-- The two orientations differ only by the order of the physical rows.
 The extra leading coordinate reads the constant term and is zero on both
 defect spaces. At strict width seven the seven-jet test can replace the
 top seed. -/
-theorem virtual_origin_jump (ord : Fin s ≃ Fin s)
+theorem virtual_origin_jump_of_band_rule (ord : Fin s ≃ Fin s)
     (U V : Submodule K F) (inc : U ≤ V) (T : F →ₗ[K] F) (gap : e ≤ 1)
     (tri : ∀ i (v : F), (∀ j, (ord j).val + e ≤ (ord i).val → v j = 0) → T v i = 0)
     (x : F) (E : Fin (d+1) → F)
@@ -33,7 +41,7 @@ theorem virtual_origin_jump (ord : Fin s ≃ Fin s)
     (prim : ∀ i : Fin d, E i.succ - T (E i.castSucc) ∈ V)
     (last : ((d+1 : ℕ) : K) • T (E (Fin.last d)) - x * E (Fin.last d) ∈ V ∨
       e = 1 ∧ d = 6 ∧ k = 2 ∧ ∀ n : ℕ, 1 ≤ n → n ≤ 7 → (n : K) ≠ 0)
-    (width : 2*k*(k-e) + k + e ≤ d+1) : finrank K U + k ≤ finrank K V := by
+    (rule : ResidualBandRankRule K d k e) : finrank K U + k ≤ finrank K V := by
   let lift : F →ₗ[K] G := LinearMap.vecCons 0 (LinearMap.funLeft K K ord.symm)
   let π : G →ₗ[K] F := LinearMap.funLeft K K (fun i => (ord i).succ)
   let S := lift.comp (T.comp π)
@@ -97,8 +105,23 @@ theorem virtual_origin_jump (ord : Fin s ≃ Fin s)
   · have top : ((d+1 : ℕ) : K) • S (H (Fin.last d)) - lift x * H (Fin.last d) ∈ V.map lift := by
       apply restore (by simp [S, lift])
       simpa only [S, map_sub, map_smul, LinearMap.comp_apply, basis, proj, diag] using seed
-    exact telescope_causal_rank_jump _ _ inc' S weak _ H separate t c clk pr (vanish V)
-      (by simp [first]) top (by by_cases h : e = 0; exact Or.inl h; exact Or.inr ⟨by omega, strict (by omega)⟩) width
+    obtain ⟨P,lower,strictBlock,anchorData,pay⟩ :=
+      causal_residualBand_exists _ _ inc' S weak (lift x) H separate t c clk pr
+    have causal (i j : Fin (d+1)) (ij : i.val<j.val+e) : P.B i j=0 := by
+      by_cases ez : e=0
+      · apply lower i j
+        change i.val<j.val
+        simpa only [ez,Nat.add_zero] using ij
+      · have e₁ : e=1 := Nat.le_antisymm gap (Nat.pos_of_ne_zero ez)
+        have ord : i.val<j.val+1 := e₁ ▸ ij
+        exact strictBlock (strict e₁) i j (Nat.le_of_lt_succ ord)
+    obtain ⟨values,hidden⟩ := anchorData (vanish U) (by simp [first])
+    have gain := rule P causal (hidden (vanish V)) (fun j => (values j).trans (first j)) (pay top)
+    have actual := Nat.add_le_add_right gain (finrank K (U.map lift))
+    rw [Nat.sub_add_cancel (Submodule.finrank_mono inc')] at actual
+    calc
+      finrank K (U.map lift)+k = k+finrank K (U.map lift) := Nat.add_comm _ _
+      _ ≤ finrank K (V.map lift) := actual
   · obtain ⟨P⟩ := compressedBand_exists _ _ inc' (vanish U) S (strict he) _ H first separate t c clk pr
     by_contra h
     have small : finrank K P.W ≤ 1 := P.rank.trans (by omega)
@@ -107,11 +130,29 @@ theorem virtual_origin_jump (ord : Fin s ≃ Fin s)
     obtain ⟨J⟩ := Q.exists_raw
     exact J.impossible units
 
+/-- The two orientations differ only by the order of the physical rows.
+The extra leading coordinate reads the constant term and is zero on both
+defect spaces. At strict width seven the seven-jet test can replace the
+top seed. -/
+theorem virtual_origin_jump (ord : Fin s ≃ Fin s)
+    (U V : Submodule K F) (inc : U ≤ V) (T : F →ₗ[K] F) (gap : e ≤ 1)
+    (tri : ∀ i (v : F), (∀ j, (ord j).val + e ≤ (ord i).val → v j = 0) → T v i = 0)
+    (x : F) (E : Fin (d+1) → F)
+    (sep : ∀ a : Fin (d+1) → K, a 0 = 0 → Fintype.linearCombination K E a ∈ U → a = 0)
+    (closedT : U ≤ V.comap T) (closedC : U ≤ V.comap (LinearMap.mulLeft K x))
+    (clock : ∀ i : Fin d, ((i.val+1 : ℕ) : K) • E i.succ = x * E i.castSucc)
+    (prim : ∀ i : Fin d, E i.succ - T (E i.castSucc) ∈ V)
+    (last : ((d+1 : ℕ) : K) • T (E (Fin.last d)) - x * E (Fin.last d) ∈ V ∨
+      e = 1 ∧ d = 6 ∧ k = 2 ∧ ∀ n : ℕ, 1 ≤ n → n ≤ 7 → (n : K) ≠ 0)
+    (width : 2*k*(k-e) + k + e ≤ d+1) : finrank K U + k ≤ finrank K V := by
+  exact virtual_origin_jump_of_band_rule ord U V inc T gap tri x E sep closedT closedC clock prim last
+    (fun P causal origin _ top => P.rank_of_telescope_width gap width causal origin top)
+
 variable {p : ℕ}
 
 /-- The same monomial moment test applies in both directions. Rescale
 the columns only after choosing the physical witnesses. -/
-theorem paid_moment_jump (ord : Fin s ≃ Fin s)
+theorem paid_moment_jump_of_band_rule (ord : Fin s ≃ Fin s)
     (U V : Submodule K F) (inc : U ≤ V) (T : F →ₗ[K] F) (gap : e ≤ 1)
     (tri : ∀ i (v : F), (∀ j, (ord j).val + e ≤ (ord i).val → v j = 0) → T v i = 0)
     (x : F) (h : ℕ → F) (clock : ∀ n, h (n+1) = x * h n)
@@ -123,7 +164,7 @@ theorem paid_moment_jump (ord : Fin s ≃ Fin s)
     (zeros : ∀ i < d, U ≤ (w i).ker)
     (seed : ∀ n < d, ((n+1 : ℕ) : K) • T (h n) - h (n+1) ∈ V)
     (last : ((d+1 : ℕ) : K) • T (h d) - h (d+1) ∈ V ∨ e = 1 ∧ d = 6 ∧ k = 2)
-    (width : 2*k*(k-e) + k + e ≤ d+1) : finrank K U + k ≤ finrank K V := by
+    (rule : ResidualBandRankRule K d k e) : finrank K U + k ≤ finrank K V := by
   let u (n : ℕ) := (n.factorial : K)⁻¹
   let E (i : Fin (d+1)) := u i.val • h i.val
   have nz (n : ℕ) (hn : n ≤ d) : u n ≠ 0 := by
@@ -137,7 +178,7 @@ theorem paid_moment_jump (ord : Fin s ≃ Fin s)
     unfold u
     rw [Nat.factorial_succ, Nat.cast_mul, mul_inv, ← mul_assoc,
       mul_inv_cancel₀ (units _ (by omega) (by omega)), one_mul]
-  refine virtual_origin_jump ord U V inc T gap tri x E ?_ closedT closedC ?_ ?_ ?_ width
+  refine virtual_origin_jump_of_band_rule ord U V inc T gap tri x E ?_ closedT closedC ?_ ?_ ?_ rule
   · intro a az ha
     change (∑ i, a i • E i) ∈ U at ha
     have check (i : Fin d) :
@@ -170,5 +211,24 @@ theorem paid_moment_jump (ord : Fin s ≃ Fin s)
       change ((d+1 : ℕ) : K) • T (u d • h d) - x * (u d • h d) ∈ V
       rwa [map_smul, mul_smul_comm]
     · exact Or.inr ⟨he, hd, hk, fun n hn h7 => units _ hn (by omega)⟩
+
+/-- The same monomial moment test applies in both directions. Rescale
+the columns only after choosing the physical witnesses. -/
+theorem paid_moment_jump (ord : Fin s ≃ Fin s)
+    (U V : Submodule K F) (inc : U ≤ V) (T : F →ₗ[K] F) (gap : e ≤ 1)
+    (tri : ∀ i (v : F), (∀ j, (ord j).val + e ≤ (ord i).val → v j = 0) → T v i = 0)
+    (x : F) (h : ℕ → F) (clock : ∀ n, h (n+1) = x * h n)
+    (closedT : U ≤ V.comap T) (closedC : U ≤ V.comap (LinearMap.mulLeft K x))
+    (w : ℕ → F →ₗ[K] K)
+    (units : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0)
+    (square : 2*d ≤ p) (edge : d+1 ≤ p)
+    (cells : ∀ i < d, ∀ n ≤ d, ((i+n+1 : ℕ) : K) * w i (h n) = 1)
+    (zeros : ∀ i < d, U ≤ (w i).ker)
+    (seed : ∀ n < d, ((n+1 : ℕ) : K) • T (h n) - h (n+1) ∈ V)
+    (last : ((d+1 : ℕ) : K) • T (h d) - h (d+1) ∈ V ∨ e = 1 ∧ d = 6 ∧ k = 2)
+    (width : 2*k*(k-e) + k + e ≤ d+1) : finrank K U + k ≤ finrank K V := by
+  exact paid_moment_jump_of_band_rule ord U V inc T gap tri x h clock closedT closedC w units square
+    edge cells zeros seed last
+    (fun P causal origin _ top => P.rank_of_telescope_width gap width causal origin top)
 
 end RKResearch.Certified.Graded.Chronological

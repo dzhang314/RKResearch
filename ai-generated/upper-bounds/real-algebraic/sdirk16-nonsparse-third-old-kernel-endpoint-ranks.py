@@ -629,33 +629,42 @@ def support_one_penultimate_one():
     penultimate_one_outside()
 
 
+def short_det(rows,z):
+    n=len(rows)
+    return sum(((-1)**sum(q[i]>q[j]for i in range(n)for j in range(i+1,n))
+                *prod(rows[i][q[i]]for i in range(n))for q in permutations(range(n))),z)
+
+def old_projection(F):
+    return Poly.from_dict({(q[-1],):int(c)for q,c in F.items()},a,modulus=p)
+
+def both_endpoint_old_polynomials(f,r,s):
+    rt,rs=f.rt(r),f.rt(s)
+    A=f.ev(rt,s)
+    Pr=f.ev(rt,r)
+    Vr=[f.o*a+r*b for a,b in zip(*VB)]
+    v=f.ev(Vr,r)
+    rsr=f.ev(rs,r)
+    p1=(f.ev(rs,s)*v-rsr*f.ev(Vr,s)).exquo(s-r)
+    alc=old_projection({(j,):c for (i,j),c in A.items()if i==4})
+    V0=old_projection(v)
+    assert A.degree(s)==4 and rsr.degree(s)==2 and V0.degree()==5
+    # If V_r(r)=0 the actual penultimate model forces R_s(r)=0.
+    assert V0.gcd(alc).degree()==V0.gcd(old_projection(A.resultant(rsr))).degree()==0
+    return A,Pr,v,p1,alc,rt,Vr
+
+def old_fibre_eval(F,K,r0,s):
+    return [sum((r0**j*K.convert(int(c))for (i,j),c in F.items()if i==n),K.zero)
+            for n in range(F.degree(s)+1)]
+
 def support_one_fourth_both_distinguished():
     P,s,r=ring("s,r",GF(p))
     f=ResidueRows(P)
     z,e=P.zero,P.one
-    rt,rs=f.rt(r),f.rt(s)
-    A=f.ev(rt,s)
-    Pr=f.ev(rt,r)
-    Vr=[e*a+r*b for a,b in zip(*VB)]
-    v=f.ev(Vr,r)
-    rsr=f.ev(rs,r)
-    p1=(f.ev(rs,s)*v-rsr*f.ev(Vr,s)).exquo(s-r)
+    A,Pr,v,p1,alc,rt,Vr=both_endpoint_old_polynomials(f,r,s)
     def sdiff(H):
         return (f.ev(H,s)-f.ev(H,r)).exquo(s-r)
     DR,DV=sdiff(rt),sdiff(Vr)
     shift=(p1-v*DR+A*DV).exquo(s-r)
-    def det(rows,z0):
-        n=len(rows)
-        return sum(((-1)**sum(q[i]>q[j]for i in range(n)for j in range(i+1,n))
-                    *prod(rows[i][q[i]]for i in range(n))for q in permutations(range(n))),z0)
-    def old(F):
-        return Poly.from_dict({(q[-1],):int(c)for q,c in F.items()},a,modulus=p)
-    alc=old({(j,):c for (i,j),c in A.items()if i==4})
-    V0=old(v)
-    assert A.degree(s)==4 and rsr.degree(s)==2 and V0.degree()==5
-    # If V_r(r)=0 the actual penultimate model forces R_s(r)=0.
-    assert V0.gcd(alc).degree()==V0.gcd(old(A.resultant(rsr))).degree()==0
-
     Qr,Qs,Q0=f.hull(e,r),f.hull(e,s),f.hull(e,r,s)
     kr,ks=(s-e)*v,(r-s)*(r-e)
     Br,Bs,C0,Dr,Ds=[],[],[],[],[]
@@ -666,9 +675,9 @@ def support_one_fourth_both_distinguished():
         C0.append(f.M(Q0,i))
         Dr.append(p1*f.M(f.mul(Qr,mu))-kr*f.ev(mu,s))
         Ds.append(Pr*f.M(f.mul(Qs,mu))-ks*f.ev(mu,r))
-    Hr,Hs=[det([Br,Bs,C0,U],z)for U in (Dr,Ds)]
+    Hr,Hs=[short_det([Br,Bs,C0,U],z)for U in (Dr,Ds)]
     assert [(B.degree(r),B.degree(s))for B in (A,Hr,Hs)]==[(2,4),(16,11),(17,7)]
-    Fr,Fs=old(A.resultant(Hr)),old(A.resultant(Hs))
+    Fr,Fs=old_projection(A.resultant(Hr)),old_projection(A.resultant(Hs))
     g=Fr.gcd(Fs)
     parts=g.factor_list()[1]
     assert (Fr.degree(),Fs.degree(),g.degree())==(86,82,30)
@@ -701,11 +710,11 @@ def support_one_fourth_both_distinguished():
         E=[seq[i+2]*inv0(i+1)-seq[i+1]for i in range(4)]
         gg=S0
         for H in (D,E):
-            gg=univ_gcd(gg,coeff_row(red(det([U,V,W0,H],zz)),K))
+            gg=univ_gcd(gg,coeff_row(red(short_det([U,V,W0,H],zz)),K))
         before=len(gg)-1
         for i in range(4):
             I=[j for j in range(4)if j!=i]
-            pA,pB,pC=[red(det([[x[j]for j in I]for x in (H,D,E)],zz))for H in (U,V,W0)]
+            pA,pB,pC=[red(short_det([[x[j]for j in I]for x in (H,D,E)],zz))for H in (U,V,W0)]
             gg=univ_gcd(gg,coeff_row(red(pB*pB-pA*pC),K))
         assert len(gg)==1
         receipts.append((n,before))
@@ -714,11 +723,86 @@ def support_one_fourth_both_distinguished():
           "old padded degrees 86/82, gcd30; separate V=0 coprime;",
           "3 normalized diagonal and 5 Pluecker fibres, all excluded.",flush=True)
 
+
+def ratio_free_both_all_slots():
+    P,s,r=ring("s,r",GF(p))
+    f=ResidueRows(P)
+    z,e=P.zero,P.one
+    A,Pr,v,p1,alc,_,_=both_endpoint_old_polynomials(f,r,s)
+    Q,Qr,Qs=f.hull(r,s),f.hull(r),f.hull(s)
+    Dr,Ds,Dq=[],[],[]
+    Ur0,Ur1,Us0,Us1,K0,K1=[],[],[],[],[],[]
+    for i in range(4):
+        H=f.mu([z]*i+[e])
+        Dr.append(p1*f.M(f.mul(Qr,H))-v*f.ev(H,s))
+        Ds.append(Pr*f.M(f.mul(Qs,H))-(r-s)*f.ev(H,r))
+        Dq.append(f.M(f.mul(Q,H)))
+        for j,B1,B2,C in ((i,Ur0,Us0,K0),(i+1,Ur1,Us1,K1)):
+            B1.append(p1*f.M(Qr,j)-v*s**j)
+            B2.append(Pr*f.M(Qs,j)-(r-s)*r**j)
+            C.append(f.M(Q,j))
+    Ur0,Ur1,Us0,Us1,K0,K1=[short_det([Dr,Ds,Dq,X],z)for X in (Ur0,Ur1,Us0,Us1,K0,K1)]
+    Fr,Fs=K1*Ur0-K0*Ur1,K1*Us0-K0*Us1
+    assert [(B.degree(r),B.degree(s))for B in (A,Fr,Fs)]==[(2,4),(28,17),(28,14)]
+    Xr,Xs=old_projection(A.resultant(Fr)),old_projection(A.resultant(Fs))
+    assert (Xr.degree(),Xs.degree())==(146,140)
+
+    # Exact reduction of the raw degree-three reproducing kernel.
+    M4=[[mom[i+j]for j in range(4)]for i in range(4)]
+    den4=inv0(short_det(M4,0))
+    inv4=[[(-1)**(i+j)*den4*short_det([[M4[k][l]for l in range(4)if l!=i]
+                                       for k in range(4)if k!=j],0)%p
+           for j in range(4)]for i in range(4)]
+    assert all(sum(M4[i][k]*inv4[k][j]for k in range(4))%p==(i==j)
+               for i in range(4)for j in range(4))
+    chi=sum((r**i*s**j*inv4[i][j]for i in range(4)for j in range(4)),z)
+    C0=Pr-sum((r**(i+j)*inv4[i][j]for i in range(4)for j in range(4)),z)
+    B,C=old_projection(Pr),old_projection(C0)
+    assert B.degree()==C.degree()==6 and B.gcd(C).degree()==0
+    assert B.gcd(B.diff()).degree()==C.gcd(C.diff()).degree()==0
+    assert Xr.gcd(Xs).monic()==(B**4*C**6).monic()
+    assert (B*C).gcd(alc*old_projection(v)).degree()==0
+
+    def ev(H,x,K):
+        return sum((x**j*v for j,v in enumerate(H)),K.zero)
+    diagonal,pairs=[],[]
+    for F,k in B.factor_list()[1]:
+        assert k==1 and F.is_irreducible
+        K=Ext(F.monic())
+        r0=K.generator
+        A0=old_fibre_eval(A,K,r0,s)
+        assert not ev(A0,r0,K)
+        assert ev([K.convert(i)*v for i,v in enumerate(A0)if i],r0,K)
+        diagonal.append(F.degree())
+    for F,k in C.factor_list()[1]:
+        assert k==1 and F.is_irreducible
+        K=Ext(F.monic())
+        r0=K.generator
+        A0=old_fibre_eval(A,K,r0,s)
+        H=old_fibre_eval(chi,K,r0,s)
+        assert A0[-1] and H[-1] and ev(H,r0,K)
+        D=[K.convert(i)*v for i,v in enumerate(H)if i]
+        J=[K.zero]+[v*K.convert(inv0(i+1))for i,v in enumerate(H)]
+        assert len(univ_gcd(H,D))==len(univ_gcd(H,J))==1
+        assert len(univ_gcd(H,old_fibre_eval(p1,K,r0,s)))==1
+        beta=A0[-1]/H[-1]
+        extra=r0-beta.inverse()
+        assert not ev(A0,extra,K) and ev(H,extra,K)
+        assert any(ev(old_fibre_eval(F0,K,r0,s),extra,K)for F0 in (Fr,Fs))
+        pairs.append(F.degree())
+    assert diagonal==[1,2,3] and pairs==[1,1,1,1,2]
+    print("Paid short kernel, both distinguished endpoints, all early orders:",
+          "old 146/140; disjoint degree-six diagonal and kernel factors exhaust gcd60;",
+          "3 simple diagonal and 5 kernel fibres, extra root and penultimate integral cut.",flush=True)
+
 if __name__=="__main__":
     assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",),
                                ("--ratio-free-one-outside-fourth",),("--support-one-terminal-one",),
-                               ("--support-one-penultimate-one",),("--support-one-fourth-both-distinguished",))
-    if "--support-one-fourth-both-distinguished" in argv:
+                               ("--support-one-penultimate-one",),("--support-one-fourth-both-distinguished",),
+                               ("--ratio-free-both-all-slots",))
+    if "--ratio-free-both-all-slots" in argv:
+        ratio_free_both_all_slots()
+    elif "--support-one-fourth-both-distinguished" in argv:
         support_one_fourth_both_distinguished()
     elif "--support-one-penultimate-one" in argv:
         support_one_penultimate_one()

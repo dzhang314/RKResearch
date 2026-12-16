@@ -573,3 +573,71 @@ The last numerator equals \(v\) times the difference of the two spatial divided 
 All displayed differences on the right are polynomial. Build the same \(A,B,C,D,E\) from these scaled moments and use their two determinants on \(A,B,C,D\) and \(A,B,C,E\), then the componentwise wedge equations above. This does not invert the residue of \(r-s\). In each of the three linear diagonal fibres a normalized determinant cuts the root; in each of the five cubics the joint gcd after the wedge equations is one. All necessary scaled equations therefore fail to have a common residue. This contradicts any actual frame, including one reducing to the diagonal.
 
 The [existing endpoint-rank runner](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) checks this with \(\texttt{--support-one-fourth-both-distinguished}\). The previous modes use the same signed observer and retain their scopes. The unrestricted real strict SDIRK10 interval remains **15–17**.
+
+## Both distinguished endpoints are impossible in every early order
+
+**Result.** Keep the real ordinary-order-ten strict SDIRK width-16 fixed-head causal chart with \(M\mathbf g\ne0\), nonzero pooled masses and fresh shares, and a paid length-three mean-kernel generator on a single old group as in the localization theorem. The two distinguished labels cannot be the terminal and penultimate. This does not use a distinguished label equal to numerical one, an old defect ratio, or a specified early position for the supported group. In particular, it closes the both-distinguished endpoint cell for a kernel at the literal first old clock, in all early orders.
+
+### The paid three-row flag
+
+Let \(r=T,\ s=\tau\), and write \(y,z,w,t\) for the four earlier live clocks in their true order. They are all outside the distinguished pair. The signed observer now uses the fixed functional
+\[
+ \nu(F)=\mathcal M(F)-F(r)/P_r(r)-F(s)/P_s(s).
+\]
+For \(i=0,\ldots,3\) put \(R_j=(\nu(X^{i+j}))_i\) and \(G_j=(\nu(X^j\mu X^i))_i\), with \(j\le3\) for \(R_j\) and \(j\le2\) for \(G_j\). The physical rescaled row at an outside clock \(x\) has entries \(\nu(X^i\prod_{a\in\{y,z,w,t\}\setminus\{x\}}(X-a))\); this is the signed observer identity and the exact scalar live-hull moment. The first three rows therefore span \(\langle R_{j+1}-tR_j:0\le j\le2\rangle\), since the three cubic numerator polynomials have \(X-t\) in common and their quadratic parts are a Lagrange basis on \(y,z,w\).
+
+Compare the second, third and fourth actual primitive rows with the first. Their differences of rescaled \(\mu\)-reads belong to the span of the preceding input rows, hence to this first-three span. The respective signed observers have complementary hulls \((X-w)(X-t),(X-z)(X-t),(X-z)(X-w)\). These three quadratics are a basis, since \(z,w,t\) are distinct. Thus \(G_0,G_1,G_2\) all lie in that span. No full-rank hypothesis on the Hankel matrix or any strict tap is used.
+
+### Old projection
+
+Put \(A=R_r(s)=0,\ b=R_r(r),\ v=V_r(r)\), and
+\[
+ p'=\frac{R_s(s)v-R_s(r)V_r(s)}{s-r}.
+\]
+As in the fourth-live proof, a separate exact old gcd excludes \(v=0\): a true normalized penultimate would then force \(R_s(r)=0\) as well as \(A=0\). On the ordinary branch \(P_r=R_r,\ P_s=R_s-R_s(r)V_r/v\), with \(b,p'\ne0\) by the actual own-read conditions.
+
+Take three fixed determinant rows
+\[
+ \begin{aligned}
+ D_r(i)&=p'\mathcal M((X-r)\mu X^i)-v\mu_s(X^i),\\
+ D_s(i)&=b\mathcal M((X-s)\mu X^i)-(r-s)\mu_r(X^i),\\
+ D_Q(i)&=\mathcal M(Q\mu X^i),\qquad Q=(X-r)(X-s).
+ \end{aligned}
+\]
+These are scaled combinations of the \(G_j\). For \(j=0,1\), let \(K_j,U^r_j,U^s_j\) be the determinants with those three rows followed respectively by
+\[
+ \mathcal M(QX^{i+j}),\qquad
+ p'\mathcal M((X-r)X^{i+j})-v s^{i+j},\qquad
+ b\mathcal M((X-s)X^{i+j})-(r-s)r^{i+j}.
+\]
+The paid flag gives \(K_1=tK_0,\ U_1^r=tU_0^r,\ U_1^s=tU_0^s\), as each row difference is a scaled image of \((X-t)\mathcal P_2\). Consequently
+\[
+ F_r=K_1U_0^r-K_0U_1^r=0,\qquad F_s=K_1U_0^s-K_0U_1^s=0
+\]
+are necessary without a pivot at \(K_0\).
+
+The degree caps of the shared three determinant rows are \((5,5),(6,1),(1,1)\) in \((r,s)\); their determinant contribution is at most \((11,6)\), because the leading \(r\)-part of \(D_Q\) is proportional to that of \(D_s\), and the leading \(s\)-part to that of \(D_r\). Thus the row replacements give \(K_j\) caps \((12,7)\), \(U_j^r\) caps \((16,11)\), and \(U_j^s\) caps \((17,7)\). There is one additional cancellation in each product: with \(B_j\) the determinant using last row \(\mathcal M((X-r)X^{i+j})\) and \(W\) using last row \(s^i\), we have \(K_j=B_{j+1}-s B_j,\ U_j^r=p'B_j-vs^j W\), hence
+\[
+ F_r=p'(B_0B_2-B_1^2)+v(sK_0-K_1)W .
+\]
+Here \(B_j,W\) have \(s\)-caps six and nine. This lowers \(F_r\)'s \(s\)-cap to 17. The other orientation, with \(b\) and \((r-s)r^j\) in place of \(p'\) and \(v s^j\), similarly lowers \(F_s\)'s \(r\)-cap to 28. Thus the padded \(s\)-resultants of \((A,F_r)\) and \((A,F_s)\) have \(r\)-caps \(4\cdot28+2\cdot17=146\) and \(4\cdot28+2\cdot14=140\). Both caps are attained at the legal sealed place 1019. The exact residual gcd is the monic form of \(b^4 c^6\), where \(c\) is the following reproducing-kernel polynomial.
+
+### Identify the whole gcd by exact local factors
+
+Let \(K_3(u,X)\) be the reproducing kernel on \(\mathcal P_3\), so \(\mathcal M(K_3(u,X)F(X))=F(u)\) for \(\deg F\le3\). The ordinary \(4\times4\) moment matrix is a unit there. Set \(\chi=K_3(r,X)\) and \(c=b-\chi(r)\). At the sealed place \(b,c\) have full degree six, are squarefree and coprime. The numerical gcd identity is used only after the following exact divisibilities in characteristic zero.
+
+* At a root \(r_0\) of \(b\) the old equation \(A(r_0,s)=0\) has a simple branch \(s=r_0\), and its \(s\)-leader is a unit. Along that branch write \(d_R=(R_r(s)-R_r(r))/(s-r)\), so \(b=(r-s)d_R\). The row \(D_s\) is divisible by \(r-s\). At the centre the normalized row \(D_s/(r-s)\) is proportional to \(D_r\), since \(p'=v d_R\) there. Each \(K_j,U^r_j,U^s_j\) therefore vanishes to order at least two in \(r-r_0\), and each \(F_j\) to order at least four. The two old resultants have the exact factor \(b^4\).
+
+* At a root \(r_0\) of \(c\), \(R_r-\chi\) is orthogonal to \(\mathcal P_2\) and vanishes at \(r\). The null space of those three moments on \(\mathcal P_4\) has dimension two. Evaluation at \(r\) is nonzero on it, as witnessed by \(V_r\) with its checked own read. The polynomials in the null space vanishing at \(r\) therefore form the line of \(L=(X-r)\chi\): its orthogonality follows from reproduction through degree three. In particular \(R_r=\chi[1+\beta(X-r)]\). There are three simple \(\chi\)-branches in \(A=0\), separated from the extra linear branch, with all needed leaders and model reads units.
+
+  On any of these three branches at the centre, \(K_3(s,X)\) and the synthetic \(P_s\) reproduce the first three moments of \(s\) and vanish at \(r\). Their difference is a multiple of \(L\); hence \(P_s(s)=K_3(s,s)\). Also \((X-s)K_3(s,X)\) is a nonzero multiple of \(L\) by the same null-space argument. The four distinct roots of \(L\) give a quadrature for \(\mathcal M\) exact through degree six: divide a polynomial by \(L\), whose quotient has degree at most two, then interpolate the cubic remainder. The Lagrange read polynomials at \(r,s\) are their reproducing kernels divided by their own reads, so the weights there are \(1/b,1/P_s(s)\). The signed \(\nu\) consequently has just the two remaining nodes through degree six. Thus the \(G_j\) have rank at most two, and each \(K_j,U^r_j,U^s_j\) vanishes at each centre. Both \(F_r,F_s\) vanish to order at least two along each of the three simple \(s\)-branches. This gives the exact factor \(c^6\) in both old resultants.
+
+For these multiplicity arguments, each simple \(s\)-root lifts as a formal power series in \(r-r_0\); the \(s\)-leading coefficient of \(A\) is a unit and all other factors in the root-product formula contribute nonnegative order. Full \(r\)-leading units ensure the actual monic gcd cannot have degree larger than its reduction: its roots, hence its coefficients, are integral and its degree survives reduction. Thus the exact product \(b^4c^6\) exhausts the gcd. The degree and unit checks for every old branch used above are in the replay.
+
+### A final actual penultimate read
+
+The actual \(b\ne0\), hence \(c(r)=0\) exactly. The extra linear old \(s\)-root is rejected by the two old determinant tests in every residue factor of \(c\); its leader is a unit and its reduction is distinct from the three \(\chi\)-roots. Thus \(\chi(s)=0\) exactly.
+
+For this cubic \(\chi\), \(\nu(\chi B)=0\) for all cubic \(B\): the first subtracted read cancels reproduction at \(r\), and the second is zero at \(s\). All four actual earlier means of its old-null representative are zero by the signed formula. The actual penultimate row then gives \(\mu\chi(s)=0\), since its correction line vanishes at \(s\) and \(1-\rho_s\ne0\). But this is \(J\chi(s)=0\) on a root of \(\chi\); the two polynomials have gcd one on every conductor residue. This is the contradiction. No degree-five transport, reconstruction of a live clock, or integrality of the four outside clocks is needed.
+
+The [same endpoint-rank runner](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) checks the unit, leading and gcd data with \(\texttt{--ratio-free-both-all-slots}\). The earlier narrower modes are retained. For support at \(1\), the remaining endpoint cells have \(T,\tau\ne1\) and at least one endpoint outside the distinguished pair. Other heads and zero-grouped-mean cases are not covered. The unrestricted real strict SDIRK10 interval remains **15–17**.

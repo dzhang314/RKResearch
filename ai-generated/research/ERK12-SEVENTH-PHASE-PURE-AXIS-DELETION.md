@@ -72,7 +72,7 @@ These are the existing [exact split-place tests](erk12-seventh-phase-six-label-l
 
 ## Numerical-zero two-local phase: neither living 18 nor living 17 is the second host
 
-**Scope.** Keep the two-escape phase, wholly raw \(F_5=U+\mathbb Rw\) with its calibrated invariant four-core detected through physical 6, \(n_h\ge6\), two actual local \(L_6\)-lines, and the numerical-zero 15/16 inlet. Apply the [actual signed concentration](#exactly-five-active-labels-the-first-living-zero-cannot-follow-a-raw-literal-origin) to the seven nonzero Lobatto pools; it preserves order, the flags and the local clock spaces. Physical 18 is living proper. Physical 16 is the sole living zero: otherwise the inlet's three measured \(\beta Y^jAv\) moments are supported on at most 17 and 18. One score fails their variance test, and two proper scores satisfy the impossible \(3-4(Y_{17}+Y_{18})+6Y_{17}Y_{18}=0\bmod5\), where proper roots reduce to 3. Physical 15 is raw and \(h\)-active by the original pivot refund. We exclude the reflected clock \(s\) of **either physical 18 or a living physical 17** as the other host. The next section treats proper raw 17 separately. Nonproper raw 17 and the two backward-new hosts are not covered.
+**Scope.** Keep the two-escape phase, wholly raw \(F_5=U+\mathbb Rw\) with its calibrated invariant four-core detected through physical 6, \(n_h\ge6\), two actual local \(L_6\)-lines, and the numerical-zero 15/16 inlet. Apply the [actual signed concentration](#exactly-five-active-labels-the-first-living-zero-cannot-follow-a-raw-literal-origin) to the seven nonzero Lobatto pools; it preserves order, the flags and the local clock spaces. Physical 18 is living proper. Physical 16 is the sole living zero: otherwise the inlet's three measured \(\beta Y^jAv\) moments are supported on at most 17 and 18. One score fails their variance test, and two proper scores satisfy the impossible \(3-4(Y_{17}+Y_{18})+6Y_{17}Y_{18}=0\bmod5\), where proper roots reduce to 3. Physical 15 is raw and \(h\)-active by the original pivot refund. We exclude the reflected clock \(s\) of **either physical 18 or a living physical 17** as the other host. The next two sections treat proper and nonproper raw 17. The two backward-new hosts are not covered.
 
 ### The true cutoff and two crossed reads
 
@@ -141,7 +141,63 @@ The selector's center is \(s\), anchor \(r=1/2\), and \(B=X-s\), absorbing the n
 
 Two raw offhost sites would force \(R_1(r)=0\), impossible. If both crossed sites live, one must be the \(s\)-site by the five proper living slots; write \(y\) for the other. Use the existing quadratic \(H=R_3/(X-1)\) test with measured \((r,c,d,s,y)\), last two marked. If one crossed site is raw offhost \(e\), the other is living at \(x=s\) or at another proper \(x=y\). In both cases use the existing two-row secant test at \(c,d\), interpolating \(\phi\) through \(r,x\), with actual affine \(B=X-s\) in place of the formerly calibrated \(B\). Neither raw clock nor any unknown coefficient is divided at a residue place. At the old \(113\) split place these are three sets of **12** roles: choose the proper nonmidpoint \(s\); then choose the ordered living \(y\) from the other three for the both-living and the \(x=y\) cases, or choose the unordered \(c,d\) from the other three for \(x=s\). Their unchanged matrix code gives respectively the exact nonzero products \(23,5,30\bmod113\).
 
-Run the same [shared replay](erk12-seventh-phase-six-label-lobatto.py) with `--two-escape-numeric-proper-raw17`; the original living-host mode is unchanged. This exhausts the proper raw-17 midpoint branch, not nonproper raw 17 or the two other backward host locations.
+Run the same [shared replay](erk12-seventh-phase-six-label-lobatto.py) with `--two-escape-numeric-proper-raw17`; the original living-host mode is unchanged. This exhausts the proper raw-17 midpoint branch. The next section treats nonproper raw 17; the two backward-new host locations remain open.
+
+## Nonproper raw 17: the reconstructed head hull vetoes the last physical late host
+
+**Scope.** In the same guarded concentrated numerical-zero two-local phase, let physical 17 be raw at the second host \(u=Y_{17}\), not a proper Lobatto node. Allow \(u=0\) (the reflected terminal clock). We exclude this branch using the actual first two head reads, without assuming a comparison-stage permutation.
+
+### Actual tail frames
+
+The same three paid inlet moments give \(t=Y_{18}=1/2\) and \(V=\beta(Y-1)(Y-t)\), even if \(u=0\). The weighted calibration above now gives \(R=k_0(X-u)\), \(R(t)=-1/8\). The scalar class at \(u\) is nonzero modulo \(U+\mathbb RT\) by \(h\odot U=0\) and \(h_{17}\ne0\); saturation of the eleven effective pools therefore gives \(H_u\ne0\). On the raw \(u\)-fibre (omitting \(T\) if \(u=0\)), the one local line and one scalar class give \(U_u=\ker h_u\cap\ker r_u\). At most two coordinates are individually \(h\)-active, since \(h\odot U=0\). An earlier raw \(u\)-peer at a zero \(U_AA\)-read would, if \(h\)-silent, also have \(r_{u,i}=0\), a forbidden late literal \(U\)-axis. With two active coordinates, both functionals are supported on those two, and the two zero \(U_AA\)-reads at \(u\) force equal \(r_u/h\) ratios, impossible since \(r_u\mathbf1=0,\ H_u\ne0\) and \(r_u\ne0\).
+
+Thus 14 is a fresh active \(c\), giving \(VD=0\) by the four active clocks as above. At 13 this gives \(U_{A,13}=0\) (no offhost repeat); its zero \(U_AA\)-read also excludes another \(u\). So 13 is fresh \(d\). Both live, since a raw offhost zero \(U_A\)-read would give a second affine \(R\)-root; \(V_{14},V_{13}\ne0\) and \(A_{14,13}=0\). If \(\rho=r_{u,17}=0\), the four unmarked \(N\)-roots \(u,t,c,d\) would give, after canceling the \(R\)-root \(u\), positive proper reciprocals summing to \(-2\). Hence \(\rho\ne0\). The same sole sixth prefix line is \(Z=r_u-\rho h B_u^*(Y)/h_{17}\), cardinal at \(u\) against \(1,t,c,d\). At 11/12 its reads are nonzero: use the new offhost cardinal, \(r_u\) at a silent \(u\)-peer, or \(-\rho H_u/h_{17}\) at a second active \(u\)-site. The two paid rows again give \(VYD=\kappa Z,\ (VA)D=0\).
+
+Write \(P=120Q_0=X(6X^2-15X+10)\), \(\phi=P/(X-1)^2\), \(N=(X-1)R_3-4RQ_0\). When \(\kappa\ne0\), the actual cross read at 12 has \(U_{A,12}\ne0\), so cannot be a raw \(u\)-peer. The distinct 11/12 clocks and \((VA)D=0\) give \(A_{12,11}=0\), and the next cross read rules out a raw \(u\)-peer at 11 as well. Both \(U_AA\)-reads are zero, and the other three proper sites \(t,c,d\) are unmarked with \(N=0\). At a crossed living \(y\) the actual mark is \(N(y)=-4\chi(y-t)Q_0(y)\); a crossed raw offhost \(e\) gives \(R_3(e)=0,\ \chi=R(e)/(e-t)\). Two such raw sites would force \(R(t)=0\).
+
+* **Two marked proper sites \(y,z\).** Let \(I\) be quadratic interpolation at \(t,c,d\), \(B=I((X-t)\phi)\), \(A_0=I(\phi)\). Since \(30R_3/(X-1)=I(\phi R)\), each \(v=y,z\) gives
+  \[
+    [B(v)-\phi(v)(v-t)]k_0+\phi(v)(v-t)\chi=[A_0(v)-\phi(v)]/8 .
+  \]
+  Solve this unit system and recover \(u=t+1/(8k_0)\).
+* **One marked proper \(y\), one raw \(e\).** With \(L_{ty}\) the affine interpolant of \(\phi\) at \(t,y\), the same secant as above gives \(30R_3/[(X-1)(X-e)]=R(t)L_{ty}/(t-e)\). The actual \(v=c,d\) rows give
+  \[
+     \phi(v)/(u-t)-L_{ty}(v)/(e-t)=[\phi(v)-L_{ty}(v)]/(v-t).
+  \]
+  Solve for the two reciprocals; \(\chi/k_0=(e-u)/(e-t)\). The fifth proper node is unmeasured here.
+* **\(\kappa=0\).** The zero \(U_A,U_AA\) at 12 exclude both a raw \(u\)-peer and a second raw offhost root, so 12 is a fourth proper \(N\)-root. Let \(g\ne t\) be the omitted proper node and \(E(X)=\prod_{q\ne g}(X-q)/(1-q)\) over the four other proper nodes. The logarithmic derivative gives \(1/(1-u)-2=20-1/(1-g)\), so \(u=(20-21g)/(21-22g)\). Then \(N=-4R(1)Q_0(1)E\) and
+  \[
+     P_{\rm raw}=\frac{(X-u)P-(1-u)E}{(X-1)^2}
+  \]
+  is an exact quadratic quotient by the same derivative. Since \(U_A\) stops at 11, \(U_AA\) vanishes there. If 11 lives it is \(g\); otherwise it is raw offhost \(e\) (no further numerical-zero raw slot), with \(R_3(e)=0\) and \(P_{\rm raw}(e)=0\).
+
+### The genuine head pair and its foreign-clock hull
+
+The eleven nonzero \(h\)-pools exhaust the scalar classes: numerical zero at \(Y=1\), all five proper living sites, and five foreign labels including \(u\). Each proper site is the only active coordinate of its offhost fibre. Write the monic reflected foreign hull \((X-u)P_4(X)\); the paid moments \(hC^j\mathbf1=0\) for \(0\le j\le9\) give, by the one-dimensional Vandermonde kernel,
+\[
+ H_y=\frac{\Lambda}{(y-1)(y-u)P_4(y)\Pi_5'(y)},\qquad
+ \Pi_5=D_5/132,\quad \Lambda\ne0
+\]
+at every proper \(y\). With \(\mathcal L_6\) the shifted Legendre polynomial, \(y(1-y)\Pi_5'(y)=-\mathcal L_6(y)/132\) there by its differential equation. The ordinary Lobatto weight is \(b_y=1/(42\mathcal L_6(y)^2)\): for \(K=X(X-1)D_5\), the degree-six Lagrange formula gives \(\int_0^1(K(X)-K(y))/(X-y)\,dX/K'(y)\), and the claimed value follows by exact remainder modulo \(D_5(y)\).
+
+Here \(H_y=h_y\). The actual \(U_A/h\)-read gives \(H_y=\beta_y y(y-1)/(4[\delta\chi(y-t)-R(y)])\), \(\beta_y=b_y y\), with \(\delta=1\) for a mark and 0 otherwise. Substitution gives the values of \(P_4\) up to a nonzero common scale:
+\[
+       S_y=\frac{\mathcal L_6(y)}{y(1-y)}
+                   \left[1-\frac{\delta\chi(y-t)}{k_0(y-u)}\right].
+\]
+Interpolate these five values in the two-living case, or four such values and \(P_4(e)=0\) in the mixed case; \(e\ne u\) is foreign by the offhost scalar class. With \(\kappa=0\), use unmarked \(S_q\) at the four nodes \(q\ne g\). Living 11 gives \(H_gR_3(g)=-\beta_gM(g)\), hence the remaining value \(S_g=\mathcal L_6(g)[1-(1-u)E(g)/(P(g)(g-u))]/[g(1-g)]\). For raw 11 instead use \(E_0(e)L_3(X)-L_3(e)E_0(X)\), with \(E_0=\prod_{q\ne g}(X-q)\) and \(L_3(q)=S_q\) the cubic interpolant. This gives the four values up to the unit \(E_0(e)\ne0\) and the required foreign root \(e\), keeping the whole quadratic \(P_{\rm raw}(e)=0\).
+
+For the genuine first-two calibration, use the same chronological \(U\)-quotient \(\pi,B,\epsilon,\omega\) as in the nonzero-head proof. No clock-local row can annihilate \(\pi E_6\), since the clock-respecting pullback would be nonzero and local in \(W\). The seven scalar classes \(P_6\) inject modulo \(U\), so choose the first three **distinct seeded nonzero** clocks \(a,b,c_*\). On all reads through the third, the true Hermite residuals \(\mathcal T(P')\), \(\deg P\le6,\ X^2\mid P,\ P'(a)=P'(b)=0\), read as \(\epsilon P\) by strictness: each earlier nonzero seed is at \(0,a,b\). Their three values are independent by the Hermite root multiplicities \(2+2+2+1>6\), so these are a basis of \(\pi F_6\). A zero seed, zero-clock repeat or repeat of a visible label in that prefix would give a forbidden local annihilator, using that every projected scalar column also has seeded scalar reads. Thus \(a,b\) are the first two actual retained reads after origin. Here \(F_4\subset U\) by \(CF_4\subset F_5,\ Cw\notin F_5\); the same invariant lag gives \(f_3=2,f_4=3\) and literal duplicate rows are forbidden by the width-18 floor. The [actual calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md) gives head ratios \(1,k\) with \(k=(b/a)^3(6(b/a)^2-15b/a+10)\ne0\). The marker \(Q_1=qC,\ q\ne0\), then gives \(\omega/\epsilon=D_5(C)/q\) at those reads, both foreign.
+
+It follows that the monic forward hull \(F\) proportional to \((1-X-u)P_4(1-X)\) vanishes at the distinct \(a,b\), and the actual head equation is \(a^5D_5(b)-b^3(6b^2-15ab+10a^2)D_5(a)=0\). In the [same runner](erk12-seventh-phase-six-label-lobatto.py), `--two-escape-numeric-nonproper-raw17` checks the six two-living, twelve mixed, four zero-\(\kappa\) living-11 and four zero-\(\kappa\) raw-11 roles, with the five distinct proper reductions \(7,21,57,93,107\bmod113\). Solving, interpolation and leading coefficients are units in each role. In the raw-11 case the leading coefficient of \(P_{\rm raw}\) is a unit, and that of the hull is inverted by its nonzero norm in \(A=\mathbb F_{113}[e]/(P_{\rm raw})\); otherwise \(A=\mathbb F_{113}\). Thus all recovered coordinates are integral at an extension of the same split place.
+
+In \(A[X]/(F)\) take the padded degree-\((4,4)\) resultant in \(Z\) of the exact polynomial quotients
+\[
+ \frac{F(Z)-F(X)}{Z-X},\qquad
+ \frac{X^5D_5(Z)-Z^3(6Z^2-15XZ+10X^2)D_5(X)}{Z-X}.
+\]
+The physical distinct pair must kill both before reduction, so reductions that coincide are not discarded. The multiplication determinants of this resultant have respective nonzero products \(95,65,72,44\bmod113\), forbidding the pair in every role, including the full quadratic coefficient algebra. This excludes raw 17 at nonproper \(u\), completing the physical 17/18 exclusions **only in this guarded numerical-zero two-local phase**. The first and second backward-new host options remain open.
+
 
 ## Exactly five active labels: the critical third clock is impossible
 

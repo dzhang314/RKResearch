@@ -190,6 +190,216 @@ if '--two-escape-numeric-living-host' in _host_args or '--two-escape-numeric-pro
     two_escape_numeric_living_host('--two-escape-numeric-proper-raw17' in _host_args)
 
 
+def two_escape_numeric_nonproper_raw17():
+    """Head-hull checks for a nonproper raw second host at physical 17."""
+    from itertools import combinations
+    from math import prod
+    from functools import lru_cache
+
+    def gd(mat,p):
+     m=[list(row) for row in mat];d=1;n=len(m)
+     for j in range(n):
+      i=next((i for i in range(j,n) if m[i][j]%p),None)
+      if i is None:return 0
+      if i!=j:d=-d;m[i],m[j]=m[j],m[i]
+      z=m[j][j]%p;d=d*z%p
+      inv=pow(z,-1,p)
+      for i in range(j+1,n):
+       q=m[i][j]*inv%p
+       for k in range(j+1,n):m[i][k]=(m[i][k]-q*m[j][k])%p
+     return d%p
+
+    class Alg:
+     def __init__(self,base,h):
+      self.b=base;self.n=len(h)-1
+      inv=base.inv(h[-1]);self.f=[base.mul(x,inv) for x in h[:-1]]
+      self.z=(base.z,)*self.n;self.one=(base.one,)+(base.z,)*(self.n-1)
+     def fromint(self,i):return (self.b.fromint(i),)+(self.b.z,)*(self.n-1)
+     def embed(self,u):return (u,)+(self.b.z,)*(self.n-1)
+     def add(self,a,b):return tuple(self.b.add(x,y)for x,y in zip(a,b))
+     def neg(self,a):return tuple(self.b.neg(x)for x in a)
+     def sub(self,a,b):return self.add(a,self.neg(b))
+     def mul(self,a,b):
+      n=self.n; k=self.b; w=[k.z]*(2*n-1)
+      for i in range(n):
+       if a[i]!=k.z:
+        for j in range(n):
+         if b[j]!=k.z:w[i+j]=k.add(w[i+j],k.mul(a[i],b[j]))
+      for i in range(2*n-2,n-1,-1):
+       if w[i]!=k.z:
+        for j in range(n):w[i-n+j]=k.add(w[i-n+j], k.neg(k.mul(w[i],self.f[j])))
+      return tuple(w[:n])
+     def power(self,a,n):
+      w=self.one
+      for j in range(n):w=self.mul(w,a)
+      return w
+     def gen(self):
+      if self.n==1:return (self.b.neg(self.f[0]),)
+      return (self.b.z,self.b.one)+(self.b.z,)*(self.n-2)
+     def flat(self,a):return [x for y in a for x in self.b.flat(y)]
+     def flatbasis(self):
+      for i in range(self.n):
+       for a in self.b.flatbasis():yield (self.b.z,)*i+(a,)+(self.b.z,)*(self.n-i-1)
+     def determinant(self,a,p):
+      return gd(list(zip(*(self.flat(self.mul(a,b)) for b in self.flatbasis()))),p)
+     def inv(self,a): # applied only in the quadratic coefficient algebra
+      assert self.n==2
+      b,c=a;k=self.b
+      conjugate=(k.add(b,k.neg(k.mul(c,self.f[1]))),k.neg(c))
+      norm=self.mul(a,conjugate);assert norm[1]==k.z
+      s=k.inv(norm[0])
+      return tuple(k.mul(z,s)for z in conjugate)
+
+    class Fp:
+     z=0;one=1
+     def __init__(self,p):self.p=p
+     def fromint(self,i):return i%self.p
+     def add(self,a,b):return (a+b)%self.p
+     def neg(self,a):return (-a)%self.p
+     def mul(self,a,b):return a*b%self.p
+     def inv(self,a):return pow(a,-1,self.p)
+     def flat(self,a):return [a]
+     def flatbasis(self):yield 1
+
+    def htest(f,A,p):
+     # f is the reflected foreign-clock polynomial over A. Pass to forward.
+     from math import comb
+     L=len(f)
+     F=[A.z]*L
+     for j in range(L):
+      for k in range(j+1):
+       F[k]=A.add(F[k],A.mul(A.fromint(comb(j,k)*(-1)**k),f[j]))
+     U=Alg(A,F); x=U.gen()
+     fp=[U.embed(z) for z in U.f]+[U.one]
+     xp=[U.power(x,i)for i in range(6)]
+     # Forward same-clock pair hull in z: (F(z)-F(x))/(z-x).
+     B=[U.z]*5
+     for j in range(1,6):
+      for k in range(j):
+       B[j-1-k]=U.add(B[j-1-k],U.mul(fp[j],xp[k]))
+     # First-two actual ratio, divide by the exact nonzero z-x.
+     D=(-1,20,-120,300,-330,132)
+     G=[U.mul(U.fromint(v),xp[5]) for v in D]
+     D_x=U.z
+     for v,P in zip(D,xp):D_x=U.add(D_x,U.mul(U.fromint(v),P))
+     for i,v in ((3,U.mul(U.fromint(10),xp[2])),(4,U.mul(U.fromint(-15),x)),(5,U.fromint(6))):
+      G[i]=U.sub(G[i],U.mul(v,D_x))
+     g=[U.z]*5
+     g[4]=G[5]
+     for j in range(4,0,-1):g[j-1]=U.add(G[j],U.mul(x,g[j]))
+     assert U.add(G[0],U.mul(x,g[0]))==U.z
+     rows=[[U.z]*i+v[::-1]+[U.z]*(3-i)for v in (B,g)for i in range(4)]
+     @lru_cache(None)
+     def sdet(mask):
+      if not mask:return U.one
+      row=8-mask.bit_count();val=U.z;k=0
+      for j in range(8):
+       if mask>>j&1:
+        if rows[row][j]!=U.z:
+         w=U.mul(rows[row][j],sdet(mask^(1<<j)))
+         val=U.add(val,w if k%2==0 else U.neg(w))
+        k+=1
+      return val
+     return U.determinant(sdet(255),p)
+
+    def main(p):
+     D=lambda x:(132*x**5-330*x**4+300*x**3-120*x*x+20*x-1)%p
+     L6=lambda x:(924*x**6-2772*x**5+3150*x**4-1680*x**3+420*x*x-42*x+1)%p
+     P=lambda x:x*(6*x*x-15*x+10)%p
+     inv=lambda a:pow(a%p,-1,p)
+     phi=lambda a:P(a)*inv((a-1)**2)%p
+     t=inv(2); roots=[a for a in range(p)if D(a)==0];rr=[a for a in roots if a!=t]
+     assert 132%p and roots==[7,21,57,93,107]
+     A=Fp(p)
+     def plus(a,b):return [(x+y)%p for x,y in zip(a+[0]*max(0,len(b)-len(a)),b+[0]*max(0,len(a)-len(b)))]
+     def scale(a,b):return [x*b%p for x in a]
+     def mul(a,b):
+      r=[0]*(len(a)+len(b)-1)
+      for i,x in enumerate(a):
+       for j,y in enumerate(b):r[i+j]=(r[i+j]+x*y)%p
+      return r
+     def at(a,x):
+      z=0
+      for v in reversed(a):z=(z*x+v)%p
+      return z
+     def poly(t):return prodP([[-x,1]for x in t])
+     def prodP(qs):
+      r=[1]
+      for q in qs:r=mul(r,q)
+      return r
+     def itp(xs,ys):
+      c=[0]*len(xs)
+      for i,x in enumerate(xs):
+       q=poly(xs[:i]+xs[i+1:])
+       c=plus(c,scale(q,ys[i]*inv(at(q,x))))
+      return c
+     def sol(m,b):
+      (a,c),(d,e)=m
+      z=inv(a*e-c*d)
+      return (e*b[0]-c*b[1])*z%p,(a*b[1]-d*b[0])*z%p
+     def base(x):return L6(x)*inv(x*(1-x))%p
+     out=[[],[],[],[]]
+     def run(which,fn):
+      out[which].append(fn())
+     for c,d in combinations(rr,2):
+      rest=[v for v in rr if v not in (c,d)]
+      def both():
+       a=itp([t,c,d],[phi(x)for x in (t,c,d)])
+       b=itp([t,c,d],[phi(x)*(x-t)%p for x in (t,c,d)])
+       k,chi=sol([[at(b,x)-phi(x)*(x-t),phi(x)*(x-t)]for x in rest],
+                 [(at(a,x)-phi(x))*inv(8)%p for x in rest])
+       u=(t+inv(8*k))%p
+       vals=[base(x)*(1-(chi*inv(k)*(x-t)*inv(x-u) if x in rest else 0))%p for x in roots]
+       return htest(mul([-u,1],itp(roots,vals)),A,p)
+      run(0,both)
+      for y in rest:
+       def mix():
+        L=itp([t,y],[phi(t),phi(y)])
+        i,j=sol([[phi(v),-at(L,v)]for v in (c,d)],[(phi(v)-at(L,v))*inv(v-t)%p for v in (c,d)])
+        u=(t+inv(i))%p;e=(t+inv(j))%p
+        ys=[base(x)for x in (t,c,d)]+[base(y)*(1-(e-u)*(y-t)*inv((e-t)*(y-u)))%p,0]
+        return htest(mul([-u,1],itp([t,c,d,y,e],ys)),A,p)
+       run(1,mix)
+     for g in rr:
+      def kz(living):
+       es=[q for q in roots if q!=g]
+       u=(20-21*g)*inv(21-22*g)%p
+       E=poly(es); En=scale(E,inv(at(E,1)))
+       if living:
+        gs=base(g)*(1-(1-u)*at(En,g)*inv(P(g)*(g-u)))%p
+        return htest(mul([-u,1],itp(es+[g],[base(q)for q in es]+[gs])),A,p)
+       N=plus(mul([-u,1],[0,10,-15,6]),scale(En,-(1-u)))
+       # divide twice by X-1, exact at every regular literal placement
+       for j in range(2):
+        Q=[0]*(len(N)-1);Q[-1]=N[-1]
+        for i in range(len(Q)-1,0,-1):Q[i-1]=(N[i]+Q[i])%p
+        assert (N[0]+Q[0])%p==0
+        N=Q
+       B=Alg(A,N); e=B.gen()
+       L3=itp(es,[base(x)for x in es])
+       def subst(pp):
+        a=B.z
+        for q in reversed(pp):a=B.add(B.mul(a,e),B.fromint(q))
+        return a
+       le,ee=subst(L3),subst(E)
+       f=[B.sub(B.mul(ee,B.fromint(a)),B.mul(le,B.fromint(b)))for a,b in zip(L3+[0],E)]
+       fs=[B.z]*6
+       for j,c in enumerate(f):
+        fs[j]=B.sub(fs[j], B.mul(B.fromint(u),c))
+        fs[j+1]=B.add(fs[j+1],c)
+       return htest(fs,B,p)
+      for i in [2,3]:run(i,lambda: kz(i==2))
+     receipt=[(len(r),prod(r)%p)for r in out]
+     assert receipt==[(6,95),(12,65),(4,72),(4,44)]
+     print('mod113 head-quotient unit products, nonproper raw17:',receipt)
+
+    main(113)
+
+
+if '--two-escape-numeric-nonproper-raw17' in _host_args:
+    two_escape_numeric_nonproper_raw17()
+
+
 def two_escape_five_critical():
     """Extra first-five checks for the exact-five two-escape proper pole."""
     from sympy import Rational, cancel, expand, factor, rem, resultant

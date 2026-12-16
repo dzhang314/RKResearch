@@ -7558,92 +7558,131 @@ typed bank are unchanged.
 
 ### 15.37. A complementary reflected cubic excludes six forward cubic labels
 
-In the fully shared \(m=e=6\) mask with dead literal forward origin,
-suppose four distinct **proper** weighted labels have nonzero
-reflected cubics at their weighted sites, and a **nonliteral dead
-site** at one of the other two shared labels has nonzero reflected
-cubic. Then the forward cubic is active at at most five dead
-numerical labels. The two complementary labels are zero and one
-proper label.
+In the fully shared \(m=e=6\), dead-literal-origin mask, choose
+\(k=3,4\), or \(5\). Suppose true \(F_k^-\) detects five dead
+numerical labels: count a proper label if there is a nonzero
+read anywhere at that clock, and count numerical forward
+zero only if a **nonliteral dead zero** is read nonzero.
+For each \(j=3,\ldots,k-1\) require a distinct selected proper
+label with a nonzero **weighted** read of \(F_j^-\). Then the
+forward cubic is active on at most five dead labels. In
+particular the cubic case includes four proper weighted
+cubics and an actual nonliteral complementary cubic tap.
 
-**Fibrewise square.** Write \(Z_\lambda\) for the physical dead
-fibre, \(d=\Delta^+X^2\), and \(u=\Delta^-X^2\) in original
-coordinates. The twelve-dead count of §1 puts the entire true
-\(F_6^+\), including the genuine rooted square \(d^2\), on the
-dead mask. Pair \(d\) with the degree-five clock cardinal times
-\(u\) to get \(\sum_{Z_\lambda}u_jd_j=0\) on each of the six
-fibres. The square pools \(\sum_{Z_\lambda}u_jd_j^2\) have
-five zero moments (cost \(3+6+4=13\)). A nonzero cofactor
-vector has all six entries nonzero. The first identity would
-then require two physical nonzero forward cubes in every dead
-fibre, impossible because literal stage one is dead and has
-zero cube. Thus the square pools vanish separately as well.
-This square argument uses six dead labels and the dead literal
-origin, not full sharing.
+**Actual mixed pools.** Write \(d=\Delta^+X^2\) and \(Z_x\) for
+the physical dead fibre at \(x\). The twelve-dead count of §1
+puts all true \(F_6^+\), including the rooted square \(d^2\),
+on the dead mask. For any \(g\in F_j^-\), \(j\le5\), the
+linear pools \(\sum_{Z_x}g_i d_i\) vanish separately by a
+degree-five cardinal (cost \(j+3+5\le13\)). In particular,
+for the reflected cubic \(u\), the square pools also vanish
+in *any* twelve-dead, six-label mask with dead literal
+origin: five zero moments give a cofactor line, and a
+nonzero entry in every fibre would require two nonzero
+physical forward cubes per fibre by the linear test.
+This exceeds the budget because the literal cube is zero.
 
-**Eleven sites and the spare.** Suppose instead that \(d\) is
-active at all six labels. Each selected proper fibre has a
-nonzero dead sum of \(u\) by §15.1 and therefore needs at least
-two dead sites. Numerical zero needs literal origin and a
-nonzero cube; the complementary proper label needs a site.
-This uses eleven. Two unequal nonzero cubes in a fibre use the
-spare wherever they occur: the two mixed moments would force
-both reflected cubes zero in a selected two-site fibre; at
-zero the literal origin is an additional site; and the
-complementary proper fibre would need a second site. If such
-variation occurs, (1) the complementary proper fibre is a
-dirty singleton or the unequal pair, and (2) the nonliteral
-zero sites consist of one dirty site or the unequal pair.
-The two moments kill all complementary nonliteral reflected
-reads, contrary to hypothesis. Hence the nonzero cubes agree
-within every fibre.
+Suppose \(d\) is active on all six labels. Choose a single
+\(f\in F_k^-\) realizing the five detections, avoiding the
+finitely many zero-read hyperplanes. At a proper detected
+label some dead read is nonzero by the zero total pool
+(§15.1). The linear test then requires at least two dead
+sites there. At zero the literal origin plus an active
+site costs two, and a detected nonliteral dead zero costs
+three: otherwise the single active site's \(f\)-read is
+zero. Thus the census is exact. If the five proper labels
+are detected, each fibre is doubled and the unselected
+zero is literal origin plus an active site. If four
+proper labels and zero are detected, the four proper
+fibres are doubled, zero is tripled, and the unselected
+proper label is an active singleton. In both cases the
+unselected fibre has zero pools against \(d^2\) and every
+\(v\in F_6^+\), for any reverse \(g\in F_j^-\), \(j\le k\):
+the linear test kills the active site's \(g\)-read, and
+the literal origin contributes zero to both products.
 
-The complementary tap now uses the spare. If it is proper,
-that fibre has two dead sites and zero is literal origin plus
-one active site. If it is at zero, zero has literal origin plus
-two other sites, and the complementary proper fibre is an
-active singleton. Each of the four selected proper fibres
-has two sites; its nonzero dead sum forces exactly one active
-cube, and \(u\) is nonzero at the other site only. For the two
-eligible sites in the enlarged complement there is either one
-active and one zero cube, with the assumed nonzero \(u\) at
-the zero cube, or two equal active cubes, with opposite
-nonzero \(u\)-reads. No nonzero sum is needed in this last pair.
+At grade \(j\) the pools of \(g_i d_i^2\) and \(g_i v_i\)
+have \(8-j\) zero moments by \(j+6+7-j=13\). At \(j=3\)
+the unselected zero pool suffices. Inductively, suppose
+the pools vanish at grade \(j<k\). At its selected
+weighted anchor, the associated \(g\) has nonzero dead
+sum. On the doubled fibre two unequal nonzero cubes
+would force both \(g\)-reads zero by the two local
+moments; two equal nonzero cubes would force zero sum.
+Hence there is one active cube and one zero cube, with
+\(g\ne0\) only at the latter, where all sixth reads now
+vanish. At every later grade the linear test still kills
+any \(g\)-read at the active site. Thus each of the \(j-3\)
+earlier anchors gives an additional zero pool at grade
+\(j\), leaving at most \(8-j\) unknowns. Vandermonde
+separates both pooled vectors.
 
-**Actual sixths and silent seventh reads.** For \(v\in F_6^+\),
-the six pools \(\sum_{Z_\lambda}u_jv_j\) again have five zero
-moments. If the tap is proper, the zero pool is zero because
-\(v_1=0\) and \(u\) vanishes at its active mate. If the tap
-is at numerical zero, its complementary proper singleton
-is active and has \(u=0\). Thus all six pools vanish. This
-kills every nonliteral zero-cube read of \(v\) on the dead
-mask, and forces equal \(v\)-reads on the equal active pair
-when present. The actual sixth space is therefore detected
-by six **numerical active values**, has rank five there, and
-vanishes on every cubic-zero site. Its sum with its clock
-advance has dimension at least six (otherwise clock
-invariance would include all six independent powers of \(d\)).
-This true seventh bank still vanishes at cubic-zero sites,
-so the full seventh space has silent read rank at most one.
+Apply this at grade \(k\) to the chosen \(f\). On each
+selected proper double (or on the two nonliteral sites
+of a selected zero fibre), one eligible site is active
+and at least one has \(f\ne0\). A zero-cube site then has
+\(f\ne0\) and every \(v\in F_6^+\) reads zero there.
+Otherwise the two active cubes agree and the opposite
+nonzero \(f\)-reads force equal sixth reads. Together
+with the unselected fibre, this detects \(F_6^+\) by
+six numerical active values, constant on active copies
+and zero on all silent sites.
 
-Take the earliest three distinct proper labels \(x_i\) with
-an actual cubic-zero site, cutting at the third such site.
-They exist by the proper weighted sites. There is no earlier
-unit, and any other silent clock through the cut is zero.
-For \(p\) in the three-dimensional space
-\(X\prod_i(X-x_i)\mathcal P_2\), matching the six active
-values by an actual sixth \(v\) costs at most one condition.
-Then \(v=p(C)\mathbf1\) through the full physical cut,
-since both are zero at silent sites and agree at every
-active copy. The genuine seventh \(Av-\Delta^+p\) reads
-\(Jp(x_i)\) there, including the actual diagonals. This
-integral map is injective: if all three reads vanish, the
-fixed degree-four factor has strict constant sign on each
-of the successive intervals with endpoints \(0,x_1,x_2,x_3\)
-in numerical order, so a nonzero quadratic multiplier
-would need an interior root in each interval. Thus there
-are at least two independent silent seventh reads, a
-contradiction. The argument is arithmetic-free.
+**Silent seventh reads.** The genuine \(F_6^++CF_6^+\)
+has rank at least six: otherwise it is clock-invariant
+and contains six independent powers of \(d\). The full
+seventh has rank at most one on the cubic-zero sites.
+Through the earliest three distinct proper numerical
+labels \(x_i\) at which such sites occur, take
+\(p\in X\prod_i(X-x_i)\mathcal P_2\). This cut exists by
+the proper weighted rows; no unit precedes it, and any
+other silent label through it is zero. Matching the six
+active values by an actual sixth \(v\) costs one condition
+at most. This gives \(v=p(C)\mathbf1\) on the *whole
+physical prefix*, so the true seventh \(Av-\Delta p\)
+reads \(Jp(x_i)\), including actual diagonal inputs. The
+integral map is injective: simultaneous zeros at the
+three labels would make the quadratic multiplier have
+an interior root in each of the three sign intervals
+between the ordered points \(0,x_1,x_2,x_3\). Thus these
+sevenths have at least two independent silent reads,
+a contradiction.
+
+**An actual one-raw consumer.** In §15.36 suppose \(i_4=15\)
+and \(f_5^-=4\), the four newest nonterminal weighted
+clocks are proper, and the sole later dead clock differs
+from all four. Then the test just proved applies with
+\(k=5\). The [clock quotient in the sixth-surplus proof](DIRK-SIXTH-SURPLUS.md#remove-the-invariant-part)
+gives \(F_6^-=F_5^-+YF_5^-\): its noninvariance test
+uses only the actual single gain and the inherited scalar
+moments, not the other gains of that reductio. The
+quotient primitive correction is the image of \(NF_5^-\)
+in sixth grade, and the scalar moments descend unchanged.
+If one of the first four nonzero seeded rows were
+fifth-clean it would thus be sixth-clean. Mark \(H=X\)
+times the hull of its earlier nonzero seeded labels.
+The strict input is zero, \(\deg H\le4\), and the true
+commutator of grade at most six would force current
+diagonal zero. The actual \(\Delta^-H\) would then read
+\(-JH\) times the seed at that row, which is nonzero.
+Indeed at a proper endpoint \(a\) all proper roots
+scaled by \(a\) reduce to \(1\) above \(5\); for a hull
+with \(n\le2\) factors the normalized integral has unit
+residue \((-1)^n/[(n+1)(n+2)]\), and when \(n=3\) its
+leading term uniquely has denominator \(5\).
+
+The sole late raw is fifth-detected as well: invisibility
+would make its degree-zero through four scalar reads zero
+on at most four strict seeded labels, killing all taps
+as there is no earlier raw. Its zero seed would then
+contradict full reverse \(E_{11}^-\). Finally the first
+proper seed has nonzero true cubic \(u_1^3g_{u_1}/6\), and
+the next proper seed is read by the true fourth mark
+\(X(X-u_1)(X-u_2)\), which vanishes on the entire marked
+prefix and has unit integral by the same two-factor
+guard. These are the two required weighted anchors.
+The conclusion here is only at most five forward active
+cubic labels in the stated one-raw branch.
 
 ## 16. A live literal origin delays the first nonzero live to stage nine
 
@@ -10291,8 +10330,9 @@ exclude it (§18.4). At physical nine the current clock needs an earlier
 copy and the actual adjoint defect has zero scalar pools (§18.5).
 The nonzero diagonal is impossible (§18.8), and the remaining
 zero-diagonal cases fail in §18.9. If the first proper live row
-is physical ten, it needs an earlier copy of its clock (§18.10).
-This does not resolve unrestricted width twenty.
+is physical ten, it needs an earlier copy of its clock (§18.10);
+§18.11 excludes three specified nonzero-pool cases, not the whole
+physical-ten inventory. This does not resolve unrestricted width twenty.
 
 ### 18.1. The actual current-clock repeat
 
@@ -11692,3 +11732,116 @@ its unchanged [typed bank](dirk14-twelve-dead-leading-triple-replay.py).
 Therefore the first proper live row, **if it is physical ten**,
 repeats an earlier \(a\)-stage. This gives no restriction on its
 actual diagonal in that repeated-current case.
+
+### 18.11. Repeated physical ten: the compensated first-prefix test
+
+Keep §18.10 but now suppose the actual live row ten repeats \(a\).
+The eight dead rows before it contain all six proper clocks. Their
+strict multiplicities, besides single copies, are \(a^3,t^3,a^2t^2\)
+or \(t^2u^2\), with \(t,u\ne a\) distinct when both occur. We exclude
+\(a^3\) if \(M\ne0\), and \(t^3,a^2t^2\) if \(\kappa M\ne0\).
+Here \(M/P'\) is the actual \(\beta\)-cubic cofactor and \(\kappa/H'\)
+the actual scalar \(\mathfrak w\)-cofactor of §18.5, with \(P=P_S\),
+\(H=XP\). These are physical clock pools; the current adjoint read
+\(A_{10,10}^2\) need not be the whole \(a\)-pool.
+
+In both arguments, match \(q(C)d\) on **all ten actual rows** by a
+scalar polynomial \(p\). Then \(V=p(C)\mathbf1-q(C)d\) and \(AV\)
+are zero through ten, so the genuine pure \(z=AV-(Jp)(C)\mathbf1\)
+has early reads \(-Jp(c_i)\). Its grade is at most one more than
+\(\max(\deg p,3+\deg q)\). In particular \(Jp(a)=0\) for each
+probe below, by the actual live seventh cleanliness. We use
+the original physical coordinates and the true rooted \(d\odot d\).
+
+**Only the current clock repeats, \(M\ne0\).** The singleton
+\(x\in D=S\setminus\{a\}\) has \(d_x=M(x)/(\omega_x P'(x))\).
+Some old \(a\)-cube is nonzero: otherwise \(M(a)=0\), and the
+actual square test \(\beta(d\odot d)=0\) is the forbidden
+masked square of §18.1 on \(D\). With \(q_j=(X-a)X^j\),
+\(j=0,1\), use the degree-six interpolants \(p_j\) of §18.8,
+zero at \(0,a\) and equal to \(q_j(x)d_x\) on \(D\). The
+resulting two \(z_j\) are genuine sevenths with the scalar
+prefix reads above.
+
+The five columns \(d\mathcal P_4(C)\) are independent on the
+prefix, since \(M\) gives at least five active clocks. If
+\(z_j=dQ_4(C)\) there, the active \(a\)-cube gives \(Q_4(a)=0\).
+The top cofactor on \(S\) gives \(G_j(M)=0\), for the component
+quintic \(G_j\) of §18.8. If \(M\) has a root \(y\in D\), the
+physical zero cube there gives \(Jp_j(y)=0\) instead; the
+division-free \(G_j\) then vanishes because only its \(y\)-term
+can survive. The two component quintics have no common
+projective root. Thus six independent sevenths have prefix
+reads affine in the physical \(d_i\) on the \(a\)-fibre.
+
+On that fibre the affine read space, unrestricted on the six
+singleton rows, has dimension eight and is already supplied
+by the seven scalar cardinals plus \(d\) in \(E_6^+\). If
+there are at least three \(a\)-cube values, \(d\odot d\) supplies
+the remaining seventh direction outside the affine space.
+Both \(E_6^+\) and \(E_7^+\) then restrict to the same
+nine-dimensional space of quadratic reads at \(a\). With
+only two values, if a true sixth has a nonaffine read, its
+addition likewise fills the remaining direction and both
+restrictions have rank nine and coincide. Either equality
+makes that deficient causal crop invariant under \(A,C\),
+contrary to full \(E_{11}^+\).
+
+Otherwise the sixth reads are all affine at \(a\). The nonzero
+physical row space \(W\), supported on \(a\) and killing
+\(\mathbf1,d\), annihilates \(E_6^+\). For \(v\in W\), the true
+\(\ell=vA\) thus kills \(E_5^+\), and its scalar pools are
+\(\rho/H'\), by causality and the six scalar tests. Its
+\(\ell(C-a)C^j d=0\), \(j=0,1\), give the same nonsingular
+two-by-two mask of §18.1 against \(\rho M\). Hence \(\rho=0\).
+All singleton taps of \(\ell\) vanish, and it still kills
+\(\mathbf1,d\). Thus \(W\) is invariant under actual right
+multiplication by \(A,C\) and kills all forward words,
+again impossible.
+
+**One other repeat, \(\kappa M\ne0\).** In either \(t^3\) or
+\(a^2t^2\), put \(B=S\setminus\{a,t\}\) and
+\(q=(X-a)(X-t)\). The scalar degree-six fit \(p\) is zero at
+\(0,a,t\), and has \(p(x)=q(x)d_x\) at the four singletons
+\(B\). The actual fifth test \(\mathfrak w q(C)d=0\) makes
+\([X^6]p=0\). This is precisely the signed mask of §18.5:
+it fixes \(M\) up to scale with no proper root and gives the
+existing guards \(Jp(t),R(a)\ne0\), where \(R\in\mathcal P_3\)
+interpolates \(Jp(x)/d_x\) on \(B\). The old \(t\)-cubes
+cannot all agree, for otherwise the two tests masking only
+\(a\) restore the nonsingular §18.1 system against \(M\).
+
+Now the common probe \(z\) is a true sixth. In a prefix relation
+\(dQ_4(C)+(\alpha+\gamma C)z=0\), two different \(t\)-reads
+give \(Q_4(t)=0\), then \(\alpha+\gamma t=0\) by \(Jp(t)\ne0\).
+An active old \(a\)-cube gives \(Q_4(a)=0\) since \(Jp(a)=0\).
+The degree-four top cofactor at the six labels therefore
+gives
+\[
+ 0=\gamma\sum_{x\in B}\frac{(x-t)Jp(x)}{d_xP'(x)}
+   =-\gamma R(a)/P_B(a).
+\]
+So \(d\mathcal P_4,z,Cz\) already fill the true seventh.
+At each early clock every pure seventh read is affine in the
+physical cube; the genuine rooted square permits at most
+two distinct cube values there. The two repeated clocks
+\(a,t\) both have exactly two. There are then nine distinct
+early \((c_i,d_i)\) states, with a repeated state in the
+physical triple. Scalar degree-six cardinals plus \(d\)
+times an affine polynomial already give every function of
+these states in \(E_6^+\). The whole \(E_7^+\) still reads
+only these states, contradicting full \(E_{11}^+\) by the
+same causal rank-nine plateau.
+
+Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+with \(\texttt{--physical-ten-repeated-current}\). The sole-\(a\)
+six-role check reuses the literal \(G_0,G_1\) of the late-commutator
+mode. Their degree-five leaders and Sylvester determinant have
+products \([153,663,346]\) and \([12409,34177,19711]\) at
+1237 and 100279, respectively. The leaders rule out infinity;
+the split-place lift is as in §13. The one-other-repeat proof
+uses only the unchanged §18.1/§18.5 guards (in particular the
+existing \(Jp(t),R(a)\) products \(739,987\)), with no new roles.
+
+The sole-\(a\) zero cubic cofactor, the one-other-repeat zero-pool
+branches, and the \(t^2u^2\) inventory are not excluded here.

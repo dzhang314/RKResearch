@@ -668,13 +668,17 @@ if '--physical-nine-donor' in __import__('sys').argv[1:]:
 
 
 # Additional optional branch; every historical line above is unchanged.
-if '--physical-nine-late-commutator' in __import__('sys').argv[1:]:
+physical_ten_repeat = '--physical-ten-repeated-current' in __import__('sys').argv[1:]
+if '--physical-nine-late-commutator' in __import__('sys').argv[1:] or physical_ten_repeat:
+    if physical_ten_repeat:
+        repeat_resultant = run_path(str(Path(__file__).with_name(
+            'dirk14-external-clock-replay.py')))['binary_resultant']
     for p, roots, expected in (
         (1237, [184,435,507,731,803,1054], [635,587,174,26]),
         (100279, [26138,39768,49844,50436,60512,74142],
          [91946,43716,71902,73157]),
     ):
-        inv, hull, ev, card, J, _, _, _ = helpers(p, roots)
+        inv, hull, ev, card, J, det, _, _ = helpers(p, roots)
         B = [0, *roots]
         dp = {x: prod(x-z for z in roots if z != x) % p for x in roots}
         cards = {x: card(B, x) for x in roots}
@@ -701,6 +705,7 @@ if '--physical-nine-late-commutator' in __import__('sys').argv[1:]:
             return f[:2]
 
         counts, receipts = [0, 0], [1]*4
+        repeat_products = [1]*3
         for a in roots:
             D = [x for x in roots if x != a]
             w = {x: J(cards[x],a) for x in roots}
@@ -721,6 +726,11 @@ if '--physical-nine-late-commutator' in __import__('sys').argv[1:]:
                     if z != x: factor = mul(factor,[1,z])
                 for j in range(2):
                     G[j] = add(G[j],mul(factor,[w[x]*z%p for z in K[x][j]]))
+            if physical_ten_repeat:
+                assert all(len(g) == 6 and g[-1] for g in G)
+                values = [G[0][-1], G[1][-1], repeat_resultant(*G, det)]
+                assert all(values), (p, a, values)
+                repeat_products = [u*v % p for u,v in zip(repeat_products, values)]
             R = add(mul(F[1],G[0]),mul(F[0],G[1]),-1)
             sigma_infty = F[1][1]
             sigma_at = ev(R,-F[1][0]*inv(sigma_infty)%p)
@@ -738,6 +748,12 @@ if '--physical-nine-late-commutator' in __import__('sys').argv[1:]:
                 receipts[3] = receipts[3]*norm % p
         assert counts == [6,30] and receipts == expected, (p,counts,receipts)
         print("six-proper nine late commutator", p, counts, receipts)
+        if physical_ten_repeat:
+            assert repeat_products == {
+                1237: [153,663,346], 100279: [12409,34177,19711],
+            }[p]
+            print("six-proper physical-ten sole-a seventh probes:",
+                  p, counts[0], repeat_products)
 
 
 # One optional mode, sharing the exterior finite-field helpers.

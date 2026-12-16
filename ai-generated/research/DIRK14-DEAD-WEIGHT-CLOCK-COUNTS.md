@@ -12950,3 +12950,163 @@ products \([29121,66494,26926],[26532,57108,74557],
 [70854,62859,87667]\). All quotient units lift in the
 monic ordered-root algebra by §13. The old ignored-\(a\)
 replay remains unchanged.
+
+### 18.17. Six reflected cubic clocks are necessary
+
+Keep the three-contrast physical-ten \(t^2u^2\) case of §18.13:
+the old \(a\)-cube is active, both off-current pairs have unequal
+actual cubes, and \(\kappa M\ne0\). By §§18.15–18.16,
+\(M(a)\ne0\) and \(M\) has no root at the three other strict
+singletons \(B=S\setminus\{a,t,u\}\). The actual reflected
+cubic \(v=\Delta^-X^2\) must be active on **all six** proper
+labels. This is a restriction on this exact chart, not its
+exclusion or an unrestricted stage bound.
+
+**At least five clocks.** The rank-four cut of §18.15 gives
+\(f_5^-\le3\). The zero-, one- and two-cubic-label arguments
+of §15.41 use only the true rank-three fifth budget and the
+pinned seeded labels: zero fails at the first nonzero
+seeded clock; one fails by the typed §16.10 comparison;
+two genuine fourth axes fit the first two seeded nondirty
+hulls and give four independent fifths. No old receiver
+hypothesis is used in these local arguments.
+
+For three or four cubic labels, causally concentrate each
+cube to its first nonzero read at that clock. This invertible
+same-clock shear carries the seed, primitive and full opposite
+word flag. It preserves the earliest nonzero seed on each
+clock: if that seed follows the cubic head, the head seed
+is zero. Original physical 19 and 18 are nonzero seeds on
+distinct reflected proper clocks, which are also different
+from the literal reflected origin. Their seeds are unchanged.
+
+The true fourth and fifth are \(v\mathcal P_1(Y)\) and
+\(v\mathcal P_2(Y)\), by the genuine powers and no plateau.
+For the first nonzero seeded nondirty clock, its fifth
+cleanliness needs at least three preceding distinct seeded
+dirty axes, by the actual degree-four short hull. Exactly
+three preceding axes fail the §15.10 first-clean check.
+If four precede it, at most the third or fourth can have
+zero seed, since 19 and 18 cannot be prematurely clean.
+The §15.23 four-axis checks apply: every other interspersed
+site before the first seeded clean read has zero seed, zero
+cube and zero actual fourth/fifth reads. It supplies no
+marked input. The possible seed-zero dirty axis is retained,
+and its actual tap is canceled only in the typed
+\(N(Y-\xi)v\) test. The existing proper/unit repeat and
+distinct roles include these inventories. This transports
+only the word flag; now return to original coordinates.
+
+**Five clocks give a true single-clock sixth.** By the
+§18.13 endpoint hull, all reverse sevenths have zero total
+pool at each proper block and no endpoint read. For \(z\in
+F_6^-\) the six dead pools \(\langle z,d_x\rangle\), with
+\(d_x\) the forward cube on the dead fibre \(x\), lie on
+the constant cofactor line by the five tests of cost
+\(6+3+4\). They cannot vanish identically on \(F_6^-\).
+Otherwise its clock-block images inject into the local
+dead \(d_x^\perp\) by the zero total pools. These spaces
+have total dimension six, and contain \(F_6^-+YF_6^-\)
+of dimension at least six. Thus they are all paid in
+\(F_7^-\), making each forward sixth locally a multiple of
+\(d_x\). The rooted square forces all nonzero cubes to
+agree on their clock. The §15.37 three-silent seventh
+compensation applies: the first three distinct proper
+silent clocks exist by the weighted proper rows, no unit
+precedes their cut, and the degree-six hull gives at
+least two independent silent seventh reads. There is room
+for at most one, since the forward sixth and its clock
+advance already span at least six with zero silent reads.
+
+Take \(z\) with nonzero cofactor. With exactly five
+reverse cubic labels, \(v\mathcal P_4(Y)\) pays their five
+individual clock components. They have nonzero dead
+restrictions by zero total pools and unique weighted mates.
+Their common orthogonal on the dead coordinates is a
+direct sum of dimension seven containing all six \(d_x\)'s.
+The further true tests \(z,Yz\) are independent on these
+six lines. Exactly one block summand has dimension two;
+its surviving line gives an actual sixth \(e_\theta\) at
+that clock. Therefore
+\[
+                  F_6^+=d\mathcal P_3(C)+\mathbb R e_\theta .
+\]
+
+Use the strict fit \(p\), scalar prefix \(f\), and
+\(Q=(X-t)(X-u)\) of §18.14, with \(d_0=d/M(a)\) and
+\(T=(d_0)_{\rm old\,a}\). If \(e_\theta\) were invisible
+through ten, \(Ae_\theta\) would also be invisible by
+causality and independent of it by full \(E_{11}^-\).
+The whole seventh prefix would then equal the five
+directions \(d\mathcal P_4\), whose scalar profiles vanish
+on \(t,u\) by the physical contrasts. But the genuine
+scalar seventh \(Jf\) cannot vanish at both: the two
+reads have a nonsingular coefficient matrix in the
+affine \(M\). Thus \(e_\theta\) is visible. The actual
+\(\beta e_\theta=0\), the singleton taps and nonzero raw
+old-\(a\) tap force \(\theta=t\) or \(u\).
+
+Let \(\psi\) be the other off-current repeat. The actual
+difference of \(e_\theta\)'s two early reads is nonzero,
+else their common read would be killed by \(\beta\) and
+\(\omega_\theta\ne0\). Normalize its contrast by the
+\(d_0\)-contrast and subtract the genuine quadratic
+multiple \(d_0(C-a)(C-\psi)/[(\theta-a)(\theta-\psi)]\).
+Up to one common scale this is a true scalar sixth
+through ten, zero at \(0,a\), with reads
+\[
+ H_x=(x-a)(x-\psi)\frac{1+m(x-a)}{\omega_x P'(x)},
+ \qquad M(X)/M(a)=1+m(X-a).
+\]
+At \(\theta\) the formula follows from the actual
+\(\beta\)-balance and the degree-three top cofactor in
+the \(M\)-pools. The independently paid sixth
+\((C-a)Q(C)d_0\) has prefix reads \(f=(X-\theta)H\).
+Thus \(H,XH\) are sixth profiles and
+\(H,XH,X^2H,JH,J(XH)\) are true scalar sevenths (using
+degree-six fits for the two compensated primitives).
+
+**One finite-free cut.** The last five columns have
+zero determinant on \(D=S\setminus\{a\}\), since the
+seventh also has three independent physical contrasts.
+This gives a quintic \(G(m)\) with unit leader. In its
+monic quotient \(JH(\psi)\) is a unit, so
+\(K=[H,XH,X^2H,JH]\) has rank four, the first three
+columns being independent already on \(B\).
+Its signed minor row \(\ell\) kills the actual
+\(T(\delta-J)p\) of §18.14. Using
+\(p=p_B+TQ(a)L_a\), this is quadratic in \(T\) with
+leader \(-Q(a)\ell\,JL_a\), a unit modulo \(G\).
+Normalize both equations to give a rank-ten algebra.
+
+The true rooted square is in
+\(d_0\mathcal P_3+\mathbb R e_\theta\).
+Outside \(\theta\) each active cube is the value of the
+cubic interpolating \(T\) and the three singleton values.
+The first four proper clocks are distinct and active by
+§18.15. If neither off-current label is in the leading
+three, §18.14 already excludes it. If \(\theta\) is
+absent there, the actual leading \(R_0\) of §18.13 is
+a unit in the rank-ten algebra. Otherwise the free
+leading cube \(V\) at \(\theta\) makes \(R_0\) quadratic:
+its degree bound and affine leader in \(m,T\) follow from
+the same degree-three, individual-exponent-two formula.
+This leader is a unit. After monic normalization the
+rank-twenty quotient makes the true fourth \(Ad\)
+residual \(R_1\) a unit, a contradiction.
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+option \(\texttt{--physical-ten-reflected-five}\) checks
+the strict visible-axis determinant in 60 roles (product
+88659 at 100279). Its 120 scalar-bank roles give the
+quintic leader/constant, \(JH(\psi)\) norm,
+quadratic leader/constant norms and two normalized
+off-current \(M\)-value norms
+\([87987,49515,94583,772,23895,23693,40115]\).
+The 4320 fixed leading roles have \(R_0\) norm product
+89834. The new quadratic leaders have \([2400,2400,2400]\)
+roles and products \([69957,69957,69957]\); the fourth
+norms have \([7200,7200,7200]\) roles and products
+\([83563,83563,83563]\). The pre-reduction degrees and
+unit norms lift as in §13. This removes exactly five
+reflected cubic labels in the stated case.

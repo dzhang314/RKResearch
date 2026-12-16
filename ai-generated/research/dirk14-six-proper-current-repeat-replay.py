@@ -1191,7 +1191,7 @@ if '--physical-ten-ignored-old-a' in __import__('sys').argv[1:]:
 # Shared physical-ten fourth comparison, preserving all earlier modes.
 if {'--physical-ten-fourth-cube','--six-shared-early-pair',
     '--physical-ten-early-away','--physical-ten-singleton-root-norm',
-    '--physical-ten-ignored-a-closure'} & set(__import__('sys').argv[1:]):
+    '--physical-ten-ignored-a-closure','--physical-ten-reflected-five'} & set(__import__('sys').argv[1:]):
     from itertools import combinations, permutations
     aux = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
     p = 100279
@@ -1904,3 +1904,200 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair',
             print("six-proper ignored a, two early cubes:",p,two_count,two_products)
 
         check_ignored_a_closure()
+
+    if '--physical-ten-reflected-five' in __import__('sys').argv[1:]:
+        def check_reflected_five():
+            I=inv
+            cache={n:[card(list(range(n)),x) for x in range(n)] for n in (3,4,5,6)}
+            def fit(V):
+                return [sum(y*q[j] for y,q in zip(V,cache[len(V)]))%p for j in range(len(V))]
+
+            def base_ring(G):
+                G=[z*I(G[-1])%p for z in G];N=len(G)-1
+                zero=tuple([0]*N)
+                def add(a,b,sgn=1):return tuple((x+sgn*y)%p for x,y in zip(a,b))
+                def sc(a,s):return tuple(s*x%p for x in a)
+                def shift(a):return tuple(((a[j-1] if j else 0)-a[-1]*G[j])%p for j in range(N))
+                def red(F):
+                    C=list(F)+[0]*max(0,N-len(F))
+                    for j in range(len(C)-1,N-1,-1):
+                        w=C[j]%p
+                        if w:
+                            for k in range(N):C[j-N+k]-=w*G[k]
+                    return tuple(x%p for x in C[:N])
+                def mul(A,B):
+                    C=[0]*(2*N-1)
+                    for j,a in enumerate(A):
+                        if a:
+                            for k,b in enumerate(B):C[j+k]+=a*b
+                    return red(C)
+                def matrix(a):
+                    L=[]
+                    for _ in range(N):
+                        L.append(a);a=shift(a)
+                    return list(zip(*L))
+                def norm(a): return det(matrix(a))
+                def inverse(a):
+                    m=matrix(a);d=det(m)
+                    if not d:return None
+                    return tuple(det([list(row[:j])+[int(i==0)]+list(row[j+1:]) for i,row in enumerate(m)])*I(d)%p
+                                 for j in range(N))
+                return zero,add,sc,red,mul,norm,inverse
+            def quadratic_ring(g,c0,c1):
+                z,add0,sc0,red0,mul0,norm0,inv0=g
+                zz=(z,z);one=(red0([1]),z)
+                def add(A,B,sgn=1):return add0(A[0],B[0],sgn),add0(A[1],B[1],sgn)
+                def scale(A,s):return sc0(A[0],s),sc0(A[1],s)
+                def mul(A,B):
+                    P=mul0(A[1],B[1])
+                    return (add0(mul0(A[0],B[0]),mul0(c0,P),-1),
+                            add0(add0(mul0(A[0],B[1]),mul0(A[1],B[0])),mul0(c1,P),-1))
+                def shift(A):return sc0(mul0(c0,A[1]),-1),add0(A[0],mul0(c1,A[1]),-1)
+                def reduce(F):
+                    u=zz
+                    for v in reversed(F):
+                        u=add(shift(u),(v,z))
+                    return u
+                def trace_norm(A):
+                    b0,b1=A
+                    return add0(add0(mul0(b0,b0),mul0(c1,mul0(b0,b1)),-1),mul0(c0,mul0(b1,b1)))
+                def norm(A):return norm0(trace_norm(A))
+                def inverse(A):
+                    N=inv0(trace_norm(A))
+                    if N is None:return None
+                    b0,b1=A
+                    return mul0(N,add0(b0,mul0(c1,b1),-1)),sc0(mul0(N,b1),-1)
+                return zz,one,add,scale,mul,reduce,norm,inverse
+
+            def central(a,t,u):
+                D=[z for z in S if z!=a]; T=[0,*S]
+                B=[z for z in D if z not in (t,u)]
+                Om={z:J(card(T,z),a) for z in S}
+                DP={z:prod(z-y for y in S if y!=z)%p for z in S}
+                L={(x,z):J(card(T,z),x) for x in D for z in S}
+                b={z:(z-a)*(z-u)*I(Om[z]*DP[z])%p if z!=u else 0 for z in D}
+                q=lambda z:(z-t)*(z-u)%p
+                def gate(m):
+                    H={z:b[z]*(1+m*(z-a))%p for z in D}
+                    K=[[H[x],x*H[x],x*x*H[x],sum(L[x,z]*H[z] for z in D)] for x in D]
+                    F=[sum(L[x,z]*z*H[z] for z in D) for x in D]
+                    G=det([r+[f] for r,f in zip(K,F)])
+                    E={z:(-1)**i*det(K[:i]+K[i+1:])%p for i,z in enumerate(D)}
+                    p0={z:q(z)*(1+m*(z-a))*I(Om[z]*DP[z])%p for z in B}
+                    U0=-sum(E[z]*p0[z] for z in B)*I(DP[a])%p
+                    U1=sum(E[x]*(Om[a]*p0.get(x,0)-sum(L[x,z]*p0[z] for z in B)) for x in D)%p
+                    U2=-q(a)*sum(E[z]*L[z,a] for z in D)%p
+                    return G,U0,U1,U2,K[D.index(u)][3]
+                vals=list(map(fit,zip(*(gate(i) for i in range(6)))))
+                G,U0,U1,U2,Jhu=vals
+                assert G[-1] and G[0] and U2[-1]==0
+                ring=base_ring(G)
+                _,_,_,red,mul,norm,inv0=ring
+                units=[G[-1],G[0],*[norm(red(v)) for v in (Jhu,U2,U0,[1,t-a],[1,u-a])]]
+                assert all(units)
+                li=inv0(red(U2)); assert li is not None
+                c0=mul(li,red(U0));c1=mul(li,red(U1))
+                A=quadratic_ring(ring,c0,c1)
+                coeff1={z:I(Om[z]*DP[z]) for z in B}
+                cc={z:card([a,*B],z) for z in [a,*B]}
+                def model(m,T,V=0):
+                    H={z:(1+m*(z-a))*coeff1[z]%p for z in B}
+                    H[a]=T; H[u]=sum(ev(cc[z],u)*H[z] for z in cc)%p; H[t]=V
+                    return H
+                return A,ring,model,c0,c1,units
+
+
+            count_j=0; prod_j=1
+            for a in S:
+                D=[z for z in S if z!=a]
+                w={z:J(card([0,*S],z),a) for z in S}
+                dP={z:prod(z-x for x in S if x!=z)%p for z in S}
+                for t,u in permutations(D,2):
+                    if D.index(t)>D.index(u):continue
+                    B=[z for z in D if z not in (t,u)]
+                    F={z:(z-a)*(z-t)*(z-u)*I(w[z]*dP[z])%p for z in B}
+                    Jc={(x,z):J(card([0,*S],z),x) for x in (t,u) for z in B}
+                    g=det([[sum(F[z]*Jc[x,z] for z in B),sum(z*F[z]*Jc[x,z] for z in B)]
+                           for x in (t,u)])
+                    assert g
+                    count_j+=1;prod_j=prod_j*g%p
+            counts=[0]*3; pairs=[0]*3
+            products=[1]*3; norms=[1]*3; count0=0; norm0p=1
+            guard_count=0; guard_products=[1]*7
+            for a in S:
+                D=[z for z in S if z!=a]
+                for t,u in permutations(D,2):
+                    AR,M,h,c0,c1,units=central(a,t,u)
+                    guard_count+=1
+                    guard_products=[x*y%p for x,y in zip(guard_products,units)]
+                    zz,one,add,scale,mul,red,norm,invA=AR
+                    zero,add0,sc0,red0,mul0,norm0,inv0=M
+                    class El:
+                        __slots__=('v',)
+                        def __init__(self,v):
+                            self.v=v if isinstance(v,tuple) else scale(one,v)
+                        def __add__(self,b):
+                            return El(add(self.v,b.v if isinstance(b,El) else scale(one,b)))
+                        __radd__=__add__
+                        def __sub__(self,b):
+                            return El(add(self.v,b.v if isinstance(b,El) else scale(one,b),-1))
+                        def __rsub__(self,b):
+                            return El(add(scale(one,b),self.v,-1))
+                        def __mul__(self,b):
+                            return El(mul(self.v,b.v) if isinstance(b,El) else scale(self.v,b))
+                        __rmul__=__mul__
+                        def __mod__(self,n):
+                            assert n==p
+                            return self
+                    em=El((red0([0,1]),zero)); et=El((zero,red0([1])))
+                    eg0=h(0,0); egm=h(1,0); egt=h(0,1)
+                    def model(V):
+                        return {z:eg0[z]+(egm[z]-eg0[z])*em+(egt[z]-eg0[z])*et
+                                if z!=t else V for z in S}
+                    hs=[model(V) for V in range(3)]
+                    half=I(2)
+                    def quad(vals):
+                        f0,f1,f2=vals
+                        q=(f2-2*f1+f0)*half
+                        return f0,f1-q-f0,q
+                    for r,s,w in permutations(S,3):
+                        if t not in (r,s,w):
+                            if u in (r,s,w):
+                                start,_=actual_four(r,s,w,())
+                                d0=norm(start(hs[0])[-1].v)
+                                assert d0,(a,t,u,r,s,w)
+                                count0+=1;norm0p=norm0p*d0%p
+                            continue
+                        cand=tuple(z for z in S if z not in (r,s,w))
+                        start,end=actual_four(r,s,w,cand)
+                        bank=[start(H) for H in hs]
+                        F0=quad([z[-1] for z in bank])
+                        li=invA(F0[2].v)
+                        k=(r,s,w).index(t)
+                        assert li is not None,(a,t,u,r,s,w)
+                        L=norm(F0[2].v)
+                        counts[k]+=1;products[k]=products[k]*L%p
+                        P0=F0[0]*El(li);P1=F0[1]*El(li)
+                        def residue(A0):
+                            b0,b1,b2=quad(A0)
+                            return b0-b2*P0,b1-b2*P1
+                        def qnorm(r):
+                            A0,A1=r
+                            return norm((A0*A0-P1*A0*A1+P0*A1*A1).v)
+                        for x in cand:
+                            F1,F2=zip(*(end(v,x,H[x]) for v,H in zip(bank,hs)))
+                            n=qnorm(residue(F1))
+                            assert n,(a,t,u,r,s,w,x)
+                            pairs[k]+=1;norms[k]=norms[k]*n%p
+            assert (count_j,prod_j)==(60,88659)
+            assert (guard_count,guard_products)==(120,[87987,49515,94583,772,23895,23693,40115])
+            assert (count0,norm0p)==(4320,89834)
+            assert (counts,products)==([2400]*3,[69957]*3)
+            assert (pairs,norms)==([7200]*3,[83563]*3)
+            print("six-proper reflected five, strict visible axis:",p,count_j,prod_j)
+            print("six-proper reflected five, quintic and quadratic units:",p,guard_count,guard_products)
+            print("six-proper reflected five, no early extra cube:",p,count0,norm0p)
+            print("six-proper reflected five, leading free cube units:",p,counts,products)
+            print("six-proper reflected five, actual fourth residual norms:",p,pairs,norms)
+
+        check_reflected_five()

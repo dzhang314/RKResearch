@@ -4479,3 +4479,406 @@ if '--four-passive-reads' in __import__('sys').argv[1:]:
         assert result == list(zip([60,120],want))
         for name, data in zip(("late spare", "early spare"), result):
             print("four passive reads,", name + ":", p, *data)
+
+
+def _one_active_simplex_rank(p, inv, degree, degrees, wanted):
+    pts = [(i,j,1) for i in range(degree+1) for j in range(degree+1-i)]
+    shifts = {
+        h: [[x**i * y**j % p for x,y,_ in pts]
+            for i in range(degree+1-h) for j in range(degree+1-h-i)]
+        for h in degrees
+    }
+
+    def rank(forms):
+        pivots, factor = [], 1
+        for f,h in forms:
+            for monomial in shifts[h]:
+                v = [x*y % p for x,y in zip(f,monomial)]
+                for j,b in pivots:
+                    q = v[j]
+                    if q:
+                        v = [(x-q*y) % p for x,y in zip(v,b)]
+                j = next((i for i,x in enumerate(v) if x),None)
+                if j is not None:
+                    z = v[j]
+                    factor = factor*z % p
+                    iz = inv(z)
+                    pivots.append((j,[x*iz % p for x in v]))
+        assert len(pivots) == wanted
+        return factor
+
+    return pts, rank
+
+
+def _one_active_fifth_refunds(p, S, field, binary, syl):
+    from itertools import combinations
+
+    inv, hull, _, card, J, det, *_ = field
+    add, mul, scale, _ = binary
+
+    def weight(V,x):
+        return inv(prod(x-y for y in V if y != x) % p)
+
+    def rank(forms):
+        basis,product = [],1
+        for f,h in forms:
+            for m in shifts[h]:
+                v = [a*b % p for a,b in zip(f,m)]
+                for j,q in basis:
+                    if v[j]:
+                        v = [(x-v[j]*y) % p for x,y in zip(v,q)]
+                k = next((i for i,x in enumerate(v) if x),None)
+                if k is not None:
+                    z = v[k]
+                    basis.append((k,scale(v,inv(z))))
+                    product = product*z % p
+        assert len(basis) == 33
+        return product
+
+    pts, rank = _one_active_simplex_rank(p, inv, 7, (3, 4), 33)
+    late, middle, early = [], [], []
+    for R in combinations(S,4):
+        W = {x: weight(R,x) for x in R}
+        K = hull([0,*R])
+        b = {x: J(K,x)*W[x] % p for x in R}
+        assert all(b.values())
+        JL = {(x,y): J(card([0,*R],y),x) for x in R for y in R}
+
+        def equations(r, kind):
+            F = [[0]*5 for _ in (0,1)]
+            for y in R:
+                rest = [1]
+                for z in R:
+                    if z != y:
+                        rest = mul(rest,r[z])
+                for j in (0,1):
+                    t = [0,0]
+                    for x in R:
+                        v = x**j if kind == "affine" else y**j
+                        t = add(t,scale(r[x],v*JL[x,y]*W[x]))
+                    F[j] = add(F[j],mul(rest,t))
+            return F
+
+        u,v,w,x = R
+        M = [[b[w],b[x]],[w*b[w],x*b[x]]]
+        d = det(M)
+        r = {u:[1,0],v:[0,1]}
+        for j,y in enumerate((w,x)):
+            r[y] = [det([[A[k] if k != j else -rhs for k in range(2)]
+                         for A,rhs in zip(M,(b[t],t*b[t]))])*inv(d) % p for t in (u,v)]
+        q = syl(*equations(r,"affine"),det)
+        assert q
+        late.append((prod(b.values()),d,q))
+
+        for u,v in combinations(R,2):
+            w,x = [y for y in R if y not in (u,v)]
+            Q = hull([0,u,v])
+            a,c = J(Q,u),J(Q,v)
+            h = a*inv(c) % p
+            r = {u:[1,0],v:[h,0],w:[0,1],x:scale([b[u]+h*b[v],b[w]],-inv(b[x]))}
+            F = equations(r,"quadratic")
+            assert all(f[4]==0 for f in F)  # exact common factor r_u, already nonzero
+            q = syl(F[0][:4],F[1][:4],det)
+            assert q
+            middle.append((prod(b.values()),a*c,q))
+
+        if p != 100279:
+            continue
+        for last in R:
+            T = [i for i in R if i != last]
+            r = {i:[a[j] for a in pts] for j,i in enumerate(T)}
+            r[last] = [-sum(b[i]*v for i,v in zip(T,a))*inv(b[last]) % p for a in pts]
+            WT = {i:weight(T,i) for i in T}
+            F = [[0]*len(pts) for _ in (0,1)]
+            for j in R:
+                rest = [prod(r[k][n] for k in R if k != j) % p for n in range(len(pts))]
+                for i in R:
+                    t = JL[i,j]*W[i] % p
+                    for h in (0,1):
+                        F[h] = [(u+w*v*t*j**h) % p
+                                for u,w,v in zip(F[h],r[i],rest)]
+            for x in T:
+                for t in (j for j in S if j not in T):
+                    Q = hull([0,x,t])
+                    a,b0 = J(Q,x),J(Q,t)
+                    assert a and b0
+                    chi = b0*inv(a) % p
+                    L0 = {y:card([0,*T,t],y) for y in [*T,t]}
+                    C = [0]*len(pts)
+                    for j in T:
+                        rest = [prod(r[k][n] for k in T if k != j) % p
+                                for n in range(len(pts))]
+                        for i in T:
+                            t0 = (J(L0[j],i)+(chi*J(L0[t],i) if j==x else 0))*WT[i] % p
+                            C = [(u+w*v*t0) % p for u,w,v in zip(C,r[i],rest)]
+                    early.append((rank([(C,3),(F[0],4),(F[1],4)]),a*b0,prod(b.values())))
+
+    return [(len(rows),[prod(v)%p for v in zip(*rows)]) for rows in (late,middle,early)]
+
+
+def _one_active_chronology(p, S, field, binary):
+    from itertools import combinations
+
+    inv, hull, ev, _, J, det, *_ = field
+    add, mul, scale, _ = binary
+
+    def antiderivative(f):
+        return [0] + [v*inv(i+1) % p for i,v in enumerate(f)]
+
+    def kernel(B, rows):
+        for selected in combinations(range(len(B)),2):
+            M = [[z[k] for k in selected] for z in rows]
+            pivot = det(M)
+            if pivot:
+                break
+        else:
+            raise AssertionError(rows)
+        profiles = []
+        for k in (j for j in range(len(B)) if j not in selected):
+            c = [0]*len(B)
+            c[k] = 1
+            for i,j in enumerate(selected):
+                c[j] = det([[m[x] if x != i else -z[k] for x in range(2)]
+                            for m,z in zip(M,rows)]) * inv(pivot) % p
+            f = [0]*6
+            for b,v in zip(B,c):
+                f = add(f,scale(b,v))
+            assert all(not sum(x*y for x,y in zip(row,c)) % p for row in rows)
+            profiles.append(f)
+        return pivot, profiles
+
+    def affine(E, profiles):
+        F = {x: [ev(f,x) for f in profiles] for x in E}
+        G = {x: [J(f,x) for f in profiles] for x in E}
+        out = []
+        for T in combinations(E,3):
+            z = [0]*(3*len(profiles)-2)
+            for x in T:
+                u = [inv(prod(x-y for y in T if y != x) % p)]
+                for f in [G[x],*(F[y] for y in T if y != x)]:
+                    u = mul(u,f)
+                z = add(z,u)
+            out.append(z)
+        return out
+
+    both, one, last = [], [], []
+    for l in S:
+        R = [x for x in S if x != l]
+        K = hull([0,*R])
+        h = ev(K,l)
+        for t,g in combinations(R,2):
+            q = hull([0,t,g])
+            B = [[0]*i+q for i in range(3)]
+            pivot,P = kernel(B, [[J(f,t) for f in B], [J(f,g) for f in B]])
+            u = affine([x for x in R if x not in (t,g)], P)[0][0]
+            assert u, (p,R,t,g)
+            both.append((pivot,u))
+        for t in R:
+            for a in (x for x in R if x != t):
+                q = hull([0,t])
+                B = [[0]*i+q for i in range(4)]
+                m = (l-a)*J(K,a)*inv(h) % p
+                pivot,P = kernel(B, [[J(f,t) for f in B],
+                    [(J([0]+f,a)-a*J(f,a)-m*ev(f,l)) % p for f in B]])
+                F = affine([x for x in R if x != t],P)
+                V = [f+[0] for f in F] + [[0]+f for f in F]
+                for choice in combinations(range(len(V)),5):
+                    u = det([V[i] for i in choice])
+                    if u:
+                        break
+                else:
+                    raise AssertionError((p,R,t,a,F))
+                one.append((pivot,u))
+    for a,s in permutations(S,2):
+        q = hull([0,a,s])
+        B = [[0]*i+q for i in range(3)]
+        pivot,P = kernel(B, [[J(f,a) for f in B],
+                            [J(antiderivative(f),a) for f in B]])
+        u = next((v[0] for v in affine([x for x in S if x not in (a,s)],P)
+                  if v[0]), 0)
+        assert u, (p,a,s)
+        last.append((pivot,u))
+    return [(len(x),[prod(v)%p for v in zip(*x)]) for x in (both,one,last)]
+
+
+def _one_active_saturated_pools(p, S, field, binary):
+    from itertools import combinations
+
+    inv, hull, ev, card, J, det, *_ = field
+    add, mul, scale, _ = binary
+    T = [0,*S]
+    H = hull(T)
+    L = {x: card(T,x) for x in S}
+    Pprime = {x: prod(x-y for y in S if y != x) % p for x in S}
+    pts, rank_ternary = _one_active_simplex_rank(p, inv, 8, (2,6), 43)
+
+    def divide(f, t):
+        g = [0]*(len(f)-1)
+        for j in range(len(g)-1,-1,-1):
+            g[j] = (f[j+1] + (t*g[j+1] if j+1 < len(g) else 0)) % p
+        assert not (f[0]+t*g[0]) % p
+        return g
+
+    def dot(f, x):
+        return sum(a*b for a,b in zip(f,x)) % p
+
+    def rank_binary(forms, degree):
+        pivots, factor = {}, 1
+        for f,n in forms:
+            assert len(f) == n+1
+            for t in range(degree-n+1):
+                v = [0]*t + f + [0]*(degree-n-t)
+                for j in range(degree+1):
+                    q = v[j]
+                    if q:
+                        if j in pivots:
+                            v[j:] = [(a-q*b) % p for a,b in zip(v[j:],pivots[j])]
+                        else:
+                            pivots[j] = scale(v[j:],inv(q))
+                            factor = factor*q % p
+                            break
+        assert len(pivots) == degree+1
+        return factor
+
+    def rank_rows(R, size):
+        return [[(x, inv(prod(x-y for y in U if y != x) % p),
+                  [y for y in U if y != x]) for x in U]
+                for U in combinations(R,size)]
+
+    zero, count, units = [[] for _ in range(5)], 0, [1,1,1]
+    for a in S:
+        w = {x: J(L[x],a) for x in S}
+        G = {x: inv(w[x]*Pprime[x]) for x in S}
+        D = [x for x in S if x != a]
+        for tau,rho in permutations(D,2):
+            Q = hull([x for x in T if x != tau])
+            Qv = {x: ev(Q,x) for x in S}
+            JQ = {x: J(Q,x) for x in S}
+            R = [x for x in S if x not in (tau,rho)]
+            cofs4 = rank_rows([x for x in S if x != rho],4)
+
+            def profile(Z):
+                bp = [[sum(G[x]*(x-tau)*(x-rho)*x**j*L[x][k] for x in Z) % p
+                       for k in range(7)] for j in (0,1)]
+                if len(Z) != len(S):
+                    bp.append(L[a])
+                ap = [f[-1] for f in bp]
+                over = [divide(f,tau) for f in bp]
+                jp = {x: [J(f,x) for f in bp] for x in S}
+                jover = {x: [J(f,x) for f in over] for x in S}
+                overval = {x: [ev(f,x) for f in over] for x in S}
+                k = {x: [(u*JQ[x]-v) % p for u,v in zip(ap,jp[x])] for x in S}
+                return bp, ap, jp, jover, overval, k, k[rho], jover[rho]
+
+            def primitive(val, ap, e, b, Pv, JPover, K, add0, mul0, scale0):
+                ac = mul0(val(ap),b)
+                F = {x: add0(mul0(e,Pv[x]),scale0(ac,-Qv[x])) for x in S}
+                JU = {x: add0(mul0(e,val(JPover[x])),scale0(mul0(b,val(K[x])),-1))
+                      for x in S}
+                return F, JU
+
+            def four_cofactors(E, Ft, pp, ju, add0, mul0, scale0, empty):
+                forms = []
+                for cof in cofs4:
+                    f = empty
+                    for x,wgt,rest in cof:
+                        t = scale0(ju[x],wgt)
+                        for y in rest:
+                            if y != tau:
+                                t = mul0(t,pp[y])
+                        f = add0(f,mul0(t,Ft if tau in rest else E))
+                    forms.append(f)
+                return forms
+
+            bp, ap, JP, JPover, Pv, K, E, B = profile(S)
+            if tau < rho:
+                for l in (x for x in S if x not in (tau,rho)):
+                    Ql = hull([x for x in T if x != l])
+                    zero[0].append(det([[(u*J(Ql,x)-v) % p for u,v in zip(ap,JP[x])]
+                                        for x in (tau,rho)]))
+            zero[1].append(det([[(u*(JQ[x]-(a-tau)*Qv[tau]*int(x==tau))-v) % p
+                                  for u,v in zip(ap,JP[x])] for x in (rho,tau)]))
+            zero[2].append(det([E,B]))
+            F, JU = primitive(lambda x:x, ap,E,B,Pv,JPover,K,add,mul,scale)
+            assert JU[rho] == [0,0,0]
+            Y = {x: scale(add(JU[x],scale(F[x],-(a-tau))),inv(x-tau)) for x in R}
+            forms = []
+            for cof in rank_rows(R,3):
+                f = [0]*5
+                for x,wgt,rest in cof:
+                    t = scale(Y[x],wgt)
+                    for y in rest:
+                        t = mul(t,Pv[y])
+                    f = add(f,t)
+                forms.append((f,4))
+            zero[3].append(rank_binary(forms,6))
+            forms = [(f,6) for f in four_cofactors(E,F[tau],Pv,JU,add,mul,scale,[0]*7)]
+            beta = add(mul(E,JPover[a]),scale(mul(ap,B),-JQ[a]))
+            zero[4].append(rank_binary(forms+[(beta,2)],8))
+
+            bp, ap, JP, JPover, Pv, K, E, B = profile(D)
+            bp1 = [[((f[i-1] if i else 0)-f[-1]*H[i]) % p for i in range(7)]
+                   for f in bp]
+            JP1 = {x: [J(f,x) for f in bp1] for x in (tau,rho)}
+            M = [(tau-rho)*G[tau], (tau-rho)*G[tau]*tau, 0]
+            LT = [-sum((x-a)*(x-rho)*G[x]*x**j*inv(x*Pprime[x]) for x in D) *
+                  inv((tau-a)*(tau-rho)) % p for j in (0,1)] + [0]
+
+            def projected_seventh(x):
+                return (dot(JP[tau],x)*dot(JP1[rho],x)-dot(JP[rho],x)*dot(JP1[tau],x)) % p
+
+            e = [(E[(i+1)%3]*B[(i+2)%3]-E[(i+2)%3]*B[(i+1)%3]) % p
+                 for i in range(3)]
+            cross = projected_seventh(e)
+            derivative = (projected_seventh([1,0,1])-projected_seventh([1,0,0])
+                          -projected_seventh([0,0,1])) % p
+            assert cross and derivative and not projected_seventh([0,0,1])
+            rows = [[] for _ in range(7)]
+            plus, times = lambda u,v:(u+v)%p, lambda u,v:u*v%p
+            for x in pts:
+                val = lambda f:dot(f,x)
+                alpha, z, ja = val(ap), x[2], val(JP[a])
+                E0, B0 = val(E), val(B)
+                P0 = {y: val(Pv[y]) for y in S}
+                F, JU = primitive(val,ap,E0,B0,P0,JPover,K,plus,times,times)
+                assert not JU[rho]
+                rows[0].append(projected_seventh(x))
+                forms = four_cofactors(E0,F[tau],P0,JU,plus,times,times,0)
+                for out,f in zip(rows[1:6],forms):
+                    out.append(f)
+                Ft, ja2 = F[tau], ja*ja % p
+                diff = (Ft-E0*val(M)) % p
+                bracket = (ja2*inv(Qv[tau])*Ft -
+                           w[tau]*(alpha*z*JU[tau]+alpha*(ja-(a-tau)*z)*Ft)) % p
+                raw = (bracket*diff - ja2*(tau-rho)*val(LT)*E0*Ft) % p
+                rows[6].append(raw)
+            r = rank_ternary([(f,2 if i == 0 else 6) for i,f in enumerate(rows)])
+            units = [u*v % p for u,v in zip(units,(r,cross,derivative))]
+            count += 1
+
+    return ([len(z) for z in zero], [prod(z)%p for z in zero]), (count,43,units)
+
+
+if '--physical-eleven-one-active' in __import__('sys').argv[1:]:
+    shared = _dirk14_external_shared()
+    for p,S,refunds,chronology in (
+        (1237,[184,435,507,731,803,1054],
+         [(15,[838,769,1124]),(90,[144,867,290]),(0,[])],
+         [[1090,1220],[1096,337],[1003,606]]),
+        (100279,[26138,39768,49844,50436,60512,74142],
+         [(15,[71720,511,5022]),(90,[91481,84201,17156]),(540,[39925,92682,50134])],
+         [[39478,1186],[51946,90823],[34239,81471]]),
+    ):
+        field, binary = shared["helpers"](p,S), shared["binary_ops"](p)
+        got = _one_active_fifth_refunds(p,S,field,binary,shared["binary_resultant"])
+        assert got == refunds
+        print("one-active hidden fifth refunds:",p,*got)
+        got = _one_active_chronology(p,S,field,binary)
+        assert got == list(zip([60,120,30],chronology))
+        print("saturated two-spare chronology:",p,got)
+        if p == 100279:
+            zero, nonzero = _one_active_saturated_pools(p,S,field,binary)
+            assert zero == ([240,120,120,120,120],[40206,85072,15799,87926,33826])
+            print("saturated one-active zero adjoint pools:",p,*zero)
+            assert nonzero == (120,43,[74009,8613,1521])
+            print("saturated one-active last measured nonzero adjoint:",p,*nonzero)

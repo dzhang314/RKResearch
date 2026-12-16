@@ -1840,3 +1840,453 @@ impossible since \(P(\gamma)=0\) forces living head zero.
 All cases are excluded.
 
 **Mixed support.** Count \(\eta\)-active physical slots, not \(h\)-active slots. The two sets of clock pools agree for \(1,w,w^2\) by the actual local \(\sigma\) identities. The same-clock insertion at the latest raw support preserves the cited comparison profiles; the clock-local pairings against \(u,u^2,uw\) pass the exact raw seed and terminal model through the chronological \(U\)-projection. The residue excluding an effective mask at the charged living root uses pooled \(\eta\), not a raw-discrepancy gauge, so it does not require wholly raw support.
+
+## Rank-two scored thirteen-pool terminal-escape closure
+
+**Claim.** There is no real ordinary order-12 strict width-19
+aligned earlier-localized tableau in the genuine
+\((f_5,f_6)=(5,7)\), invariant-third, rank-two, living-fifth
+one-escape chart with **thirteen ordinary \(h\)-pools**, a
+scored literal origin and true \(\tau\notin V\).
+Use the published rank debit, protected prefix and genuine
+raw latest pole; both wholly raw and mixed localizer support
+are allowed. The contained-terminal theorem is separate.
+This does not exclude rank-two with twelve pools or change
+the unrestricted real ERK12 stage bound.
+
+Write \(T=XD_5,\ \tau=T(c)-e_{19}/(42b_{19})\),
+\(V=U+w\mathcal P_2(C)\), \(Bw=P(C)\eta\),
+\(\eta=h-\rho\sigma\), \(U\subset F_4=U+\mathbb Rw\),
+\(\dim U=3\). Scoring means \(P(0)=0,\eta_1\ne0,H_0\ne0\)
+and no anchored raw \(\eta\)-read at zero. There is at most
+one other root \(\gamma\) of \(P\), and one physical spare
+over the published rank debit. Work in the genuine strict
+chronological comparison (delete the late pole; project
+along \(U\)). Its scalar primitive and head-advance formulas
+are exact at their grades, not an order assertion for a
+smaller tableau. Use the first-four localization and affine tests from the preceding scored rank-two analysis; the exact primitive formulas needed here are given below.
+
+### No raw sixth spill: grade-seven dependence closes the commutator
+
+The first four post-origin reads are the golden repeat
+\(a,b,c,c\), \(a+b=c,\ ab=c^2/5\), with two distinct
+repeat heads. Indeed distinct labels and an early
+numerical zero are excluded by the actual
+four-regular/Radau affine tests. A same-head repeat gives
+the same projected row by interpolation on earlier donors,
+and then identical genuine \(E_6\) reads (the projected
+rooted raw products are in \(U\)); protected onto excludes
+it. A retained zero-seed raw earlier than the fifth read
+is excluded by the same affine-root tests: head zero
+would give a zero comparison row/read; nonzero head
+before the fourth makes two independent affine errors
+share a root, while at the fourth the common-root
+determinant identifies its clock with the preceding
+regular living third at the nonzero root of \(P\),
+impossible. Thus when the raw seed matters it is nonzero
+and the standard diagonal comparison normalizes it to one.
+
+Now normalize clock and matrix by the physical repeated
+\(c\); the repeat is at 1. In this paragraph \(T(X)=X D_5(cX)\);
+all profiles are scaled compatibly. Put
+\[
+ K=X^2-X+1/5,\quad J=X^2(X-1)^2,\quad
+ p_*=X^2(X-1)(2X-1),\quad v=(C-I)(p_*(C)-w).
+\]
+Use head scale \(w=p_*\) on \(a,b\), and denote the fifth,
+sixth, seventh post-origin labels \(d,f,g\), respectively.
+The true quartic primitive \(J(2X-1)/10\) gives
+\(w_d=p_*(d)\). The three genuine grade-five inputs
+\[
+ D_i=(JX^i)'(C)+10(C-I)w\,\alpha_i,\qquad
+ (\alpha_0,\alpha_1,\alpha_2)=(1,1/2,1/5)
+\]
+vanish through the repeat. Their actual grade-six errors
+are \(wQ_i+\lambda_i\tau\), with \(Q_i\) quadratic.
+The two unequal repeat heads give \(Q_i(1)=0\) and
+\(T(1)\lambda_i=0\). If \(T(1)\ne0\), then
+\(\lambda=0\), and the fifth read either has zero head at
+\(1/2\), where \(J\ne0\), or supplies the fourth nonzero-head
+label. In the latter case \(Q_1-XQ_0,\ Q_2-XQ_1\) have
+four roots whereas the true scalar input \(D_1-D_0/2\)
+forces \(Q_1-Q_0/2=(X-1)/2\); contradiction. Hence the
+physical \(c\) is a proper Lobatto root, and \(T\) has
+simple roots at 0 and 1 in the normalized variable.
+
+Let \(M_i\) interpolate \(X^i/(2X-1)\) affinely at \(a,b\)
+and \(M_T\) interpolate \(T/[p_*(X)(X-1)]\) there.
+Write \(B_*\) for the comparison matrix and
+\(\Gamma=(-20,-10,-5)\). Indeed
+\(X^i-(2X-1)M_i=\Gamma_i K\).
+The true sixth profiles give, off the literal terminal,
+\[
+ B_*D_i=\Gamma_i JK+M_i v
+  -\lambda_i\big[T-p_*(X)(X-1)M_T+M_Tv\big].
+\]
+At \(d\) the three left sides and \(v\) vanish, and
+\(J(d)K(d)\ne0\); therefore \(\lambda_i=\Gamma_i/\beta\)
+for one **nonzero** \(\beta\). This is a verified nonzero
+real denominator, not a generic specialization. Define
+\[
+ W=T-p_*(X)(X-1)M_T-\beta JK .
+\]
+Put \(q=D_1-D_0/2=(J(X-1/2))'\).
+The two combinations eliminating \(\lambda\) are genuine
+also at the terminal. They give \(B_*q=v/2\) and the
+actual \(B_*(Cq+B_*q)=C B_*q\): for the latter use
+\(D_2-D_0/4=(C+\frac12I)q+B_*q\) and
+\(B_*(D_2-D_0/4)=(C+\frac12I)B_*q\).
+At \(f\) the true commutator implies
+\((f-d)q(d)(B_*)_{f,d}=0\); hence this tap is zero,
+\(w_f=p_*(f)\), and all three \(D_i\)-advances still vanish.
+Thus \(W\) has the six distinct roots \(0,a,b,1,d,f\).
+It is nonzero by \(W'(0)=T'(0)\ne0\) and has degree at
+most six.
+
+Now use **one exact grade-seven dimension debit**.
+The four independent rows \(h\mathcal P_2(C)+\mathbb R\sigma\)
+kill \(E_7\) by the true \(hE_9,\sigma E_8\) tests;
+they are independent by the many ordinary \(h\)-labels
+and the genuine accessory. Deleting \(p\) is injective
+on \(E_7\), since \(\sigma_p\ne0,\sigma E_7=0\).
+Quotienting the three \(U\)-directions gives dimension
+at most twelve. It contains seven-degree scalar
+polynomials (eight directions), \(w\mathcal P_3(C)\)
+(four), and the literal terminal axis. Hence there is a
+nontrivial relation
+\[
+ R_7(c)=w S_3(c)+\delta e_{19}.
+\]
+Neither \(R_7\) nor \(S_3\) can vanish identically (many
+nonzero living heads at distinct nonterminal clocks).
+The origin and the unequal-head repeated read give
+\(R_7(0)=0,\ R_7(c)=S_3(c)=0\) in physical units.
+Test the relation with \(b(1-X)Q\), \(Q\in\mathcal P_3\),
+using the physical clock: terminal killed, \(bw\mathcal P_7=0\)
+from the true weighted fit, ordinary degree at most eleven.
+Thus \(R_7/X\) is in \(\operatorname{span}(D_4,D_5,XD_5)\)
+by the Jacobi orthogonality. As \(c\) is a \(D_5\) root
+and \(D_4\) is coprime, \(R_7\) has zero \(D_4\) component.
+Return to normalized units:
+\(R_7=R_1 T\), \(S_3=(X-1)L\), with \(R_1\) a nonzero affine
+and \(L\) of degree at most two.
+
+At \(a,b,d,f\) the actual \(w=p_*\), so
+\[
+ U_7=R_1 T-p_*(X)(X-1)L
+\]
+has roots \(0,a,b,1,d,f\). It is of degree at most seven;
+therefore \(U_7=B_1 W\) for affine \(B_1\), including the
+zero possibility. **Modulo \(J=X^2(X-1)^2\)**,
+\(U_7\equiv R_1T\) and \(W\equiv T\). Since \(T\) has simple
+roots at 0 and 1, \(X(X-1)\mid R_1-B_1\), forcing
+\(B_1=R_1\). Consequently
+\[
+ (2X-1)L=R_1((2X-1)M_T+\beta K).
+\]
+Since \(K(1/2)=-1/20\) and \(\beta\ne0\), the nonzero
+\(R_1\) is a nonzero multiple of \(2X-1\).
+Rescale \(L\) by the same scalar and write
+\(L_*=(2X-1)M_T+\beta K\). The actual dependence thus gives
+\(L_*v=-(2X-1)W\) on every nonterminal read.
+
+Finally \(D_1-D_2=-3v\); subtract their genuine advances,
+using \(\kappa=\lambda_1-\lambda_2=-5/\beta\), to obtain
+\(3B_*v=\kappa W+(\kappa M_T-(2X-1))v\) off terminal.
+Multiplying by \(2X-1\) and substituting the dependence gives
+\[
+                  3(2C-I)B_*v=C(C-I)v ,
+\]
+since \(5K-(2X-1)^2=X(X-1)\).
+At the seventh new nonzero label \(g\ne1\), \(B_*v\)
+is zero by strictness because \(v\) vanishes through the
+sixth read. Hence \(v_g=0\). Thus \(B_*q_g=0\), while the
+first true commutator gives the additional row equation
+\[
+ (g-d)q(d)(B_*)_{g,d}+(g-f)q(f)(B_*)_{g,f}=0 .
+\]
+These two equations force both taps zero because
+\(q(d)q(f)(d-f)\ne0\); all earlier \(q\)-inputs and previous
+\(B_*q\)-reads vanish. All three \(D\)-advances are then
+zero at \(g\), so the displayed sixth profile gives
+\(W(g)=0\), impossible after six distinct roots. This
+closes the no-spill branch entirely.
+
+### Genuine anchored raw sixth spill: the same commutator, shorter exit
+
+The actual anchored raw kernel of \(W\) is clock invariant
+(the restricted \(\sigma,\eta\) rows are localized), and
+its quotient over \(U\) is a line. Choose its true raw
+sixth pure \(g_*\) supported at the quotient clock \(\chi\).
+The terminal pure can be written
+\(\tau=u+wS(C)+g_*\), \(u\in U,\ \deg S\le2\)
+(absorb the nonzero coefficient into \(g_*\)).
+Its terminal read gives \(b_{19}=1/42\).
+For the pooled rational \(F,G,J_h\) of \(h,hw,hw^2\),
+\[
+ SG=TF,\qquad SJ_h-TG=\frac{\Delta}{z-\chi}.
+\]
+These are actual residues: all marks of \(u,uw\) are
+killed using invariant \(U\subset F_4\), and the first
+\(g_*\) term vanishes by localization and \(h g_*=0\).
+In the second, the \(\rho\sigma\) part of \(h g_* w\)
+also vanishes: multiply the actual contained-marker
+read \(g_*=\tau-u-wS\) by the local \(\sigma w\)
+and use \(\sigma(w,w^2,uw)=0\). Thus a nonzero defect
+needs \(\chi=\gamma\), the nonzero anchored root of
+\(P\). The literal origin is anchored out of \(g_*\).
+
+Indeed \(\Delta=0\) is impossible. The raw spill spends
+the one spare in the pool debit, so any anchored raw
+\(\eta\)-root is charged and all other mandatory labels
+have only the charged sites. Also \(S(0)\ne0\) from the
+zero score pole and absence of a zero \(G\)-residue.
+With both exact rational identities, divide by
+\(R_0=\gcd(T,S)\). Every proper \(R_0\)-root must be
+effective for the paid divided Lobatto mask through
+\(5+\deg R_0\), as in the contained-terminal proof.
+A mandatory sole active fits at a nonroot label,
+a charged raw root has no living read, and a charged
+living root with \(H_\gamma\ne0,G_\gamma=0\) cannot be an
+\(R_0\)-root. Thus \(R_0=1\). Every root of \(S\) then
+has no \(J_h\)-pole: no living fit is possible there
+from \(wS=T\), and a charged anchored root there
+would violate \(SG=TF\) at its nonzero \(H\)-pole.
+So the numerator of \(F\) needs \(2\deg S\) zeros,
+exceeding its \(13-15+2\deg S\) bound.
+This proves \(\Delta\ne0\).
+
+Hence there is a charged anchored nonzero root
+\(\gamma=\chi\), \(H_\gamma\ne0\), no nonliteral living
+\(\gamma\) read, and eleven distinct generic living
+head sites. After the actual pole cut and invariant
+\(U\)-comparison the two retained anchored raw rows are both at \(\gamma\): all
+at \(\gamma\): all other anchored raw fibres are
+fully in \(U\). Write their seed/head pairs
+\((\epsilon_i,w_i)\) and retained \(\eta\)-weights \(k_i\).
+Testing actual \(1,w\) and their gauge products on
+this fibre gives
+\[
+ \sum k_i\epsilon_i=\sum k_i\epsilon_i^2=H_\gamma,\qquad
+ \sum k_i w_i=\sum k_i\epsilon_i w_i=G_\gamma,\qquad
+ \sum k_i w_i^2=J_{h,\gamma}.
+\]
+This uses the true localized \(U,U^2,wU\) products
+with \(U,w\subset E_4\), not assumed smaller-tableau
+order. The projected spill is \(g_i=T(\gamma)\epsilon_i-
+S(\gamma)w_i\), with \(\sum k_i g_i=0\).
+Its nonzero read implies the two columns \(\epsilon,w\)
+are independent, since \(k\epsilon=H_\gamma\ne0\).
+If a \(k_i\) vanished, \(kg=0\) would also give
+\(\sum k_i w_i g_i=0\); but this is the nonzero
+defect up to sign, by \(T(\gamma)G_\gamma-
+S(\gamma)J_{h,\gamma}\).
+Consequently both \(k_i\ne0\), and the two neutral
+equations for \(k_i(\epsilon_i-1)\) now force
+\(\epsilon_i=1\) individually. The heads are distinct.
+
+Thus the same true first-four repeat proof gives
+\(a,b,\gamma,\gamma\) golden, with \(d,f\) the next
+distinct living regular reads. Normalize \(\gamma\) to 1.
+The \(D_i\) calculation above now has true pure error
+\(wQ_i+\lambda_i g_*\) instead of \(wQ_i+\lambda_i\tau\).
+At the repeat \(g_i=T(\gamma)-S(\gamma)w_i\).
+If \(T(\gamma)\ne0\), \(w,g_*\) are independent there,
+so \(Q_i(1)=\lambda_i=0\); the same fifth-read
+contradiction as above applies. If \(T(\gamma)=0\),
+\(S(\gamma)\ne0\) since \(g_*\ne0\).
+At \(a,b\) write
+\(Q_i=(X-1)M_i+\kappa_i K\); the repeat ties
+\(\lambda_i\) to \(\kappa_i\) by one common linear
+factor. At \(d\), \(w_d=p_*(d)\ne0\) and zero
+advance give \(\kappa_i=\Gamma_i J(d)/p_*(d)\).
+The combinations \(D_1-D_0/2\) and \(D_2-D_0/4\)
+therefore eliminate both \(\kappa\) and \(\lambda\).
+The exact same actual commutator follows;
+at \(f\) the \(d\)-tap vanishes, \(w_f=p_*(f)\ne0\),
+and the three \(D_i\)-advances are zero. Re-evaluating
+the same \(\kappa_i\) at \(f\) forces
+\[
+                \frac{J(d)}{p_*(d)}
+                  =\frac{J(f)}{p_*(f)}.
+\]
+This is equality of the injective Möbius ratio
+\((X-1)/(2X-1)\) at distinct \(d,f\), contradiction.
+This closes the true raw spill as well as the no-spill case.
+
+## Rank-two scored twelve pools: contained terminal and two genuine masks
+
+**Claim.** The real ordinary ERK12 width-19 aligned
+earlier-localized genuine \((f_5,f_6)=(5,7)\), invariant-third
+living-fifth rank-two chart with \(N=12\), a scored literal
+origin, and actual \(\tau\in V\) is impossible. Mixed or wholly
+raw support of the genuine localizer is allowed, latest pole
+raw as before. The escaping-terminal case and unscored \(N=12\)
+are not covered. No global bound follows here.
+
+Use the established weighted fit \(Bw=P(C)\eta\),
+\(\eta=h-\rho\sigma\), \(V=U+w\mathcal P_2(C)\),
+\(U\subset F_4=U+\mathbb Rw\), \(\tau=T(c)-e_{19}/(42b_{19})\).
+Scoring gives \(H_0\ne0,\ P(0)=0\), no anchored raw
+\(\eta\)-read at zero; there is at most one other root \(\gamma\).
+The ordinary pool debit leaves exactly two physical spare slots,
+with one extra charge for a genuine anchored raw sixth spill,
+and one for an unused anchored raw root. Use the actual
+protected prefix and comparison from the scored-thirteen
+terminal-contained proof; no part of its \(N=13\) contradiction
+is used below.
+
+### The two masks follow from the same paid rational identity
+
+Write \(\tau=u+wS(C)\), \(u\in U,\ S\in\mathcal P_2\).
+For the pooled rational \(F,G,J\) of \(h,hw,hw^2\), the
+same actual \(SG=TF,\ SJ=TG\) hold: products of any
+clock restriction of \(u\), and that restriction times \(w\),
+kill \(h\) by \(U\)-invariance and the genuine fourth grades.
+Pooled \(\eta\)-moments are identical by \(\sigma(1,w,w^2)=0\)
+and locality. The orders at infinity are at least \(11,7,3\).
+Moreover \(G\) has no zero pole (all living zero heads are
+zero and no anchored raw \(\eta\)-read there), while \(F\)
+does. Thus \(S(0)\ne0\).
+
+Set \(R=\gcd(T,S)\), \(L=S/R,\ \Phi=T/R\).
+From \(LG=\Phi F,\ L^2J=\Phi^2F\), the numerator bound is
+\(12-15+2\deg S\). Hence \(\deg S=2\) and the numerator
+has degree at most one. If \(L\) is nonconstant, it has a
+single simple root \(\alpha\), and requires a simple pole of
+\(J\) there: otherwise a double-zero of \(F\) is impossible;
+a multiple root would require three zero orders even with
+a simple pole. At this root \(F\) vanishes, so \(H_\alpha=0\)
+and \(G_\alpha=0\).
+
+Off the nonzero root \(\gamma\), such a \(J\)-pole needs
+three actual active living heads (zero total/mean square
+only possibly fails with at least three), more than the
+two spare slots. At \(\gamma\) all living heads are zero.
+With no raw spill only one anchored raw comparison read
+can contribute. Its actual raw \(G,J\) are \(k w_q,k w_q^2\)
+after the true \(U\) gauge (use the genuine \(wU,U^2\)
+products localized to that fibre), so \(G_\gamma=0\) implies
+\(J_\gamma=0\). With a raw spill, a hidden \(J\)-pole at
+\(\gamma\) requires an independent anchored raw \(\eta\)-read
+at that zero-total pool: the spill and unused raw root
+consume both spares. But then \(L\) linear, \(R\) linear;
+its proper root is required to be effective by the divided
+mask, which is impossible without a spare. Such a root
+cannot be furnished by a single generic fitted pool;
+an extra charged living nonzero root of \(P\) would have
+\(G=0,H\ne0\) at that root, impossible by \(LG=\Phi F\).
+Thus \(L\) is constant and \(R\) has two distinct proper
+Lobatto roots.
+
+The quadratic divisor mask is now the true quartic
+ordinary mask \(b(\Phi-Lw)\), paid through seven.
+Canonical Lobatto requires both proper roots of \(R\)
+and the terminal to be effective. Each proper root needs
+one physical spare: with a nonzero ordinary pool, its
+mandatory single head would fit by the two moment relations;
+with a charged living root, the same \(G=0,H\ne0\) veto
+applies. Thus both spares are clean living slots at the two
+proper labels, and there is no raw sixth spill or unused
+raw root charge. At a root off \(\gamma\), this spare has
+head zero: at most two active living heads in a nonzero
+pool must both fit \(Lw=\Phi\), and a zero pool with one
+site cannot be active. At \(\gamma\) its head zero is
+automatic. With no other spare, each proper label has
+one such physical mask read; other mandatory rows
+have zero ordinary mask.
+
+### First-four lemma with two nominal head-zero positions
+
+The true pole insertion is chronological (the deleted pole
+is later than its retained predictors), transports \(E_8\),
+and has \(h_*\) equal to the actual retained \(\eta\).
+The subsequent chronological \(U\)-projection discards
+only raw coordinates; the physical living seeds remain one.
+Consequently weighted scalar quadrature/mask values on
+living sites are **unchanged**, even with mixed \(\sigma\).
+The grade-five output error in the comparison is \(wL(C)\)
+with \(L\) affine, since \(AU\subset F_5\); its use below
+does not require any masked living stage to have a literal
+\(E_6\) axis.
+
+On a first-four prefix with **distinct nonzero clocks and
+unit seeds**, all surviving true degree-four primitive and
+head-advance relations are exactly those in the published
+four-regular count. An exact head-zero stage needs two
+different preceding nonzero seeded donors, by the
+signed square test on its \([0,t]\) primitive, so at most
+the third and fourth reads can be head zero, even if
+the width inventory allowed more. With three regular
+reads the fourth-regular factor excludes a distinct
+fourth, also if its head is zero (the two affine
+identities are still equalities and need no division
+at that site). If the third is exact head-zero Radau,
+normalize its clock to 1. The two paid primitives on
+the first two distinct read labels exclude a distinct
+fourth regular head by the published ratio test.
+If the fourth also has head zero, the same
+\(Q_1=X(X-1)(X-1/2)\) is proportional to the head on
+all preceding donors, so its true advance at that read
+is zero; its exact primitive is \(t^2(t-1)^2/4\ne0\).
+Thus four distinct nonzero seeded reads are impossible.
+When applying this lemma before a zero-seeded raw \(q\),
+no earlier repeated clock can consume two of the first
+three slots: a differing-head repeat needs two previous
+nonzero donor labels by the paid pair test, while a
+same-head repeat gives identical comparison rows by
+interpolation and identical \(E_6\) profiles under
+no spill, violating protected onto.
+
+### One actual forward quartic read
+
+In the genuine chronological comparison, write its scalar
+seed \(\epsilon\) and strict matrix \(B_*\). The true
+grade-four input \(\delta=\epsilon\Phi(c)-Lw\) has actual
+advance \(\epsilon J_0[\Phi](c)+wL_*(c)\), \(L_*\) affine.
+Its only possible raw read is at the retained charged root
+\(\gamma\), if present. If \(\gamma\) is not common, the
+contained actual scalar equation yields \(\delta_\gamma=0\)
+by \(S(\gamma)\ne0\) after comparing. If \(\gamma\) is
+common and its seed is one, the actual signed two-head
+mean/square test gives \(\delta_\gamma=0\): that pool has
+at most the one charged raw and its one clean living
+mask read. As in the scored-thirteen proof, an actual
+root seed with nonzero retained weight has
+\(\epsilon_\gamma^2=\epsilon_\gamma\) by the localized
+products of the true gauge in \(U\).
+
+The only extra case is a common charged raw \(q\) with
+\(\epsilon_q=0\), necessarily \(w_q\ne0\) by
+\(L G_\gamma=\Phi(\gamma) H_\gamma\ne0\).
+It cannot be among the first four post-origin comparison
+reads: the actual zero-seed common affine-root tests
+before/between the first two regulars, immediately after
+them, and after a third exact Radau are exactly as in the
+scored-thirteen proof. After three regular reads the
+fourth common-root determinant would identify its clock
+with the golden third regular living label; its numerical
+clock \(\gamma\) is a root of \(P\), impossible for that
+living head. A repeat before the fourth is itself
+impossible by the two-donor paired primitive test for an
+unlike head, or by same-head comparison-row equality and
+protected onto (no anchored raw spill).
+Nothing in these tests assumes only one effective common
+clock; the other added physical site is merely an exact
+head-zero receiver, which cannot precede two regulars.
+
+Since \(q\) follows the first four, those reads cannot
+all have distinct nonzero labels (ordinary four-read/Radau
+exclusion, including two exact head-zero receivers).
+A repeat must therefore use one of the clean mask sites.
+In particular the first proper clean mask lies before
+\(q\). In every case the genuine strict advance at the
+first proper clean site \(t\) has no preceding supported
+input (terminal is later; any sole raw residue also later).
+As \(w_t=0,\epsilon_t=1\), the true grade-five identity
+there gives \(J_0[\Phi](t)=0\). After normalizing the
+quartic monic, all its roots are integral above five,
+being zero or proper \(D_5\)-roots. Five times this
+primitive reduces to the nonzero residue \(t^5\).
+This contradiction uses neither a fitted cubic nor a
+separate two-spare placement catalogue. No repo edits.

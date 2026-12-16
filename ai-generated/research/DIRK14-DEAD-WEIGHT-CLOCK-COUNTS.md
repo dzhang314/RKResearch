@@ -17182,3 +17182,140 @@ Its historical flags and receipts are unchanged. No uniformly
 nonzero-level, zero-cofactor, other-mask or unrestricted conclusion
 follows.
 The [unchanged prior replay](https://github.com/dzhang314/RKResearch/blob/97bc942e4c3c2a7f08b43293bc947a5bc255bba0/ai-generated/research/dirk14-six-proper-current-repeat-replay.py) pins the pre-extension source.
+
+
+### 18.49. At eleven, passive excess cannot all be at the current clock
+
+In the exact real ordinary width-twenty DIRK14 chart of §18 (six proper
+labels, twelve dead weights, live literal origin), let the first proper
+weighted row be physical eleven at \(a\), with \(M=0\) and \(m\) strict
+old \(a\)-sites, \(2\le m\le4\). Suppose every other strict proper fibre
+is a singleton or a cubic-active double. Then this inventory is
+impossible. No cubic-silent off-current double, proper triple, other
+mask or unrestricted bound is covered.
+
+**Actual carrier.** Use §18.5's actual \(\beta,\mathfrak w,d\), with
+\(D=S\setminus\{a\}\), \(H=XP_S\), and \(\omega_x=JL_x(a)\) for the
+scalar cardinals on \(0,S\). There are \(4-m\) doubles on \(D\); all \(D\)-singletons
+are cubic-silent by the zero cubic pools and nonzero scalar taps.
+There are \(1\le k\le3\) active blocks, since \(d_2\ne0\). The zero
+\(\beta\)-pools and the genuine tests \(\mathfrak w C^j d=0\),
+\(0\le j<k\), make both raw rows ignore each block's cube. Causally
+concentrate each at its first nonzero read, carrying the seed and
+conjugating the word flags, not rooted products. The \(k\) actual
+coordinate lifts from \(d\mathcal P_{k-1}(C)\) cost at most \(k+2\).
+The one passive site on each \(D\)-fibre has nonzero seed since its
+scalar pool is \(\omega_x\ne0\) and the dirty tap is zero. Normalize
+these seeds. The remaining strict passive carrier is \(0,D\) and
+\(4-k\) physical \(a\)-sites with arbitrary seeds. The current and
+its diagonal are untouched.
+
+**Which banks survive the rank tests?** The fifth trace \(W_D\) on
+\(D\) contains no clock eigenline by the paid \(\beta(C-a)\) test.
+For one dirty axis the first two distinct seeded nonaxis proper
+labels \(x,y\) include a \(D\)-label. The actual cubic hull
+\(X(X-x)(X-y)\) through that cut needs only the true third lift;
+its fourth primitive is nonzero at both labels by §18.29's
+short-hull guard. Its \(D\)-read and advance give \(\dim W_D\ge2\).
+For two dirty axes, §16.9's two-read floor gives passive fifth rank
+at least two; at least one of the two distinct seeded proper
+reads is on \(D\), giving \(\dim W_D\ge1\).
+
+Any further invisible fifth, after subtracting the dirty coordinates,
+is supported at \(a\). Concentrate it there as a true fifth coordinate
+lift and remove it only by actual compensation. For \(k=1\) and
+\(\dim W_D=2\) without such a lift, the fourth trace on \(D\) is a line
+(otherwise it fills the fifth and is invariant). The true fourth
+\(Ad\) detects the distinct second original proper seed by its
+degree-two cardinal. The strict flags are \((d,Ad),(d,Ad,CAd)\),
+so the actual typed 1260 test of §§15.25, 16.10 and 18.34 applies:
+normalize the remaining nonzero seeds, use the first three distinct
+seeded nonaxis labels, and pool repeated donors. It does not require
+a bound on the number of passive \(a\)-copies.
+
+For \(k=3\) a zero fifth trace on \(D\) cannot have an \(a\)-only fifth:
+four hidden fifth lifts would pay the two-hull sixth rank of two
+against the cap of one, as in §18.34. If the whole passive fifth
+is zero, the fourth cannot fill all three dirty axes, since three
+fourth lifts would pay §16.9's fifth rank on the passive sites.
+Thus the strict fourth/fifth are \(d\mathcal P_1,d\mathcal P_2\).
+At the first seeded passive proper row the actual degree-four
+short hull forces three distinct earlier seeded dirty heads,
+all off that row's clock. The first-clean gate of §§18.33, 18.37
+(840 roles, product 90187) excludes this bank.
+
+In every other row of the census let \(r=\dim W_D\). The hidden
+fifth coordinates have number \(4-r\): for \(k=1,r=2\) there is
+the extra lift already described; for \(k=2,r=1\) it is forced
+by the passive fifth rank floor. For \(r=3,2,1\) there remain,
+respectively, \(3,2,1\) passive \(a\)-sites. As \(W_D+CW_D\)
+grows and the sixth rank is at most five, its dimension is \(r+1\),
+with precisely the hidden axes as the sixth kernel on \(D\).
+The one-exit staircase of §18.28 therefore gives the actual passive
+fifth/sixth banks \(z\mathcal P_{r-1}(C),z\mathcal P_r(C)\);
+the first \(r\) shifts have true fifth lifts after the hidden
+corrections. The \(r=1\) case is §16.7a: the five \(D\)-seeds are
+available, and the remaining \(a\) is either seeded or an allowed
+seed-zero raw site.
+
+**A common row comparison for ranks three and two.** If \(\ell\)
+is supported on clock \(a\) and kills the seed and true sixth reads
+there, \(\ell A\) kills fifths and its seeded scalar pools are
+\(K/H'(x)\) on \(0,S\). Indeed \(\ell A p(C)g=0\) for
+\(\deg p\le5\) by the true discrepancies and \(\ell g=0\).
+Its hidden-coordinate taps vanish by the genuine sixth advances
+of the hidden fifth lifts. All comparisons below are within the
+same causal cut, possibly including the true sixth-clean current.
+For \(r=3,2\), the \(r\) masked \(\beta(C-a)C^jz\) moments give
+\[
+ z_x=\frac{N(x)}{\omega_xP_S'(x)}\quad(x\in D),\qquad
+ 0\ne N\in\mathcal P_{4-r}.
+\]
+
+For \(r=3\), the three passive \(a\)-sites have a nonzero joint
+left annihilator \(L\) of seed and \(z\). Every \(\ell\in L\)
+kills the sixth. Its advance tested on the true fifths
+\((C-a)C^jz\), \(j=0,1\), gives
+\[
+ K\sum_{x\in D}\frac{x^j N(x)}
+                    {\omega_x P_D'(x)H'(x)}=0 .
+\]
+The signed affine pair of §18.1 forces \(K=0\).
+Thus \(\ell A\) is zero off the passive \(a\)-sites and still kills
+seed and \(z\) there. This nonzero \(A,C\)-invariant seed annihilator
+contradicts full \(E_{11}^+\).
+
+For \(r=2\), first suppose seed and \(z\) on the two passive
+\(a\)-sites have joint rank at most one. Use the same nonzero
+annihilator \(L\). If both seeds vanish, the \(a\)-pool forces \(K=0\).
+Otherwise fit \(z,Cz\) on \(0,S\) by polynomials \(p,p_1\) of
+degree at most six, correcting the hidden coordinates by their
+actual lifts on the strict cut. If \(K\ne0\), the true fifth tests
+against \(\ell A\) kill both top coefficients, so \(p_1=Xp\),
+\(\deg p\le4\). The genuine compensated sixth \(Jp\) then satisfies
+\(Jp=pq_2\) on every scalar node with \(\deg q_2\le2\), hence
+identically. This makes the anchored nonzero \(p\) a monomial
+(compare the lowest and highest powers). But the matched
+\(\beta(C-a)z\) test integrates \((X-a)p\) from \(0\) to \(a\)
+and cannot vanish. Its current read is zero, and hidden taps
+are zero. Thus \(K=0\) and \(L\) is invariant as before.
+
+Otherwise causally clear the later \(z\)-read using the earlier
+one if necessary. The resulting old \(a\)-site \(c\) with zero
+\(z\)-read is genuinely sixth-clean and has nonzero seed by
+nonalignment; normalize it. Use \(\ell=(e_{11}-e_c)^{\mathsf T}\).
+The true fifth \((C-a)z\) fits \(p_a\) of degree at most six on
+\(0,S\), with \(p_a(0)=p_a(a)=0\) and \(p_a(x)=(x-a)z_x\) on
+\(D\). Match the whole cut through the current, restoring any
+hidden input off \(a\) by its actual fifth lift, not by the mask.
+If \(K\ne0\) the top coefficient is zero, and the genuine
+compensated sixth puts \(Jp_a|_D\) in \(z\mathcal P_2\).
+These are exactly §18.29's binary \(D\)-only top condition and
+five cleared four-site cofactors, with the same \(\omega_x\).
+That check excludes every nonzero quadratic numerator \(N\)
+(six roles; pivot/rank products \(1197,344\) at \(1237\) and
+\(69288,97884\) at \(100279\)). It needs neither the ternary
+last-column branch nor \(K=\kappa\). Hence \(K=0\).
+The true \(z\)-test kills the remaining nonclean passive \(a\)-tap,
+so \(\ell A\) is proportional to \(\ell\) by its zero seeded pool.
+This again contradicts full \(E_{11}^+\). No new replay is needed.

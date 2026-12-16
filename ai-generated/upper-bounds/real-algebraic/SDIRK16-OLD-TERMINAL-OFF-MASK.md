@@ -2139,3 +2139,186 @@ both paid-row substitutions against the original scalar calibration,
 then records the nonidentity samples and the 48/58 fixed-fibre boxes
 separately. It does
 not isolate the roots of the high-degree finite-a determinant.
+
+## An affine zero-mask old-penultimate projection with finitely many old parameters
+
+**Result, not a clock-frame exclusion.** Keep the real ordinary order-ten
+width-sixteen fixed-head causal six-site chart, true feed, protected isolation,
+weighted adjoint and nonzero-share/distinctness hypotheses, nonzero grouped
+quadratic defect, and no length-three paid pure mean kernel. Use the affine
+old labels \(1,a,b=2a-1\), no masks, old terminal \(T\), old penultimate
+\(\tau\ne T\), and two non-old starts \(y,z\) with nonzero second strict tap.
+Keep \(\gamma K(1)K(a)K(b)\ne0\) and set aside the complementary intersection
+\(a=5/3\). Every such frame has \(B_{R_T}(y)\ne0\). A single shared polynomial
+projection for the six ordered roles \(T,\tau,d\) (the remaining old label
+is \(d\)) restricts \(a\) to finite sets, including the vanishing penultimate
+coefficient case. This does not assert finite ordered clocks for every
+specialized \(a\), a root cover of the surviving projected \(a\)'s, or any
+regular chart exclusion.
+
+Use the actual affine \(K,C,\gamma\) and the five-row old-null model bank
+in the tracked affine-old-pair and old-terminal notes. As in the common
+rank guard, with \(Q=(X-1)(X-a)(X-b)\) and \(f=(J-I)K\),
+\(f+CK=\gamma Q\). For formal \(F\in\mathcal P_4\), let \(F_F\) interpolate
+\(F(i)/K(i)\) at the old labels; use
+\(U_F=(K F_F-F)/Q,\ B_F=CU_F/\gamma-F_F\). For a genuine paid input
+with actual grouped mean \(\mathbf v_F\), its corrected mean
+\(\mathbf W_F=\mathbf v_F-EF+\mathbf u\,E F_F\) lies on the same true pure
+line. At a zero first-row mean its first corrected entry is \(V_yB_F(y)\),
+with \(V_y=\gamma Q(y)/C_y\ne0\). The generator \(\mathbf Z\) has first
+read \(-V_y\), so a zero first corrected entry kills the whole line.
+
+### The terminal corrected coefficient cannot vanish
+
+For the actual normalized terminal input \(R=R_T\) the first read and
+both nonterminal old means are zero. If \(B_R(y)=0\), the corrected
+mean is identically zero. At each of the two old labels \(i\ne T\)
+its value is \(-(1-u_i/K(i))R_T(i)\); this forces \(R_T(i)=0\)
+because \(i\) is unmasked. Both evaluations are required; this is
+not a claim that a single old value cannot vanish.
+
+At \(T=1\) cover the polynomial \(R_{T=1}(a)\); at \(T=a,b\) cover
+\(R_T(1)\). These have degrees \(4,2,2\) because the model \(R_T\)
+is quadratic in its parameter \(T\) and quartic in its clock.
+The cover has \(4+2+2\) real boxes and every other unmasked old
+evaluation, respectively \(R_{T=1}(b),R_a(b),R_b(a)\), separates by
+more than \(13\) in the same sealed bank. No physical \(a\)-lift,
+old interpolation denominator, or penultimate choice is needed
+for these univariate checks.
+
+### A homogeneous endpoint comparison gives one quadratic in \(z\)
+
+The actual normalized penultimate model is \(P=R_\tau+\eta V_T\)
+with actual mean supported on \(\tau\). At the unmasked old
+label \(d\), both endpoint means are zero. Comparing their actual
+pure line first at \(y\), then at \(d\), gives the necessary condition
+\[
+  A(P)=0,\qquad A(F)=B_R(y)F(d)-B_F(y)R(d).
+\]
+Indeed \(\mathbf W_F(d)=-(1-u_d/K(d))F(d)\) for the two actual
+inputs, and \(1-u_d/K(d)\ne0\). Define
+\[
+ \omega=A(V_T),\quad n=A(R_\tau),\quad
+ \zeta=B_{V_T}(y)R_\tau(d)-B_{R_\tau}(y)V_T(d),
+ \qquad G=\omega R_\tau-nV_T+\zeta R .
+\]
+The two alternating cancellations \(G(d)=B_G(y)=0\) are exact.
+At a physical frame \(n+\eta\omega=0\). If \(\omega\ne0\) then
+\(G=\omega P+\zeta R\) is a genuine nonzero endpoint combination,
+with nonzero penultimate mean; its full corrected line is zero.
+No converse about a projected root or an arbitrary formal \(G\)
+is used. Write \(\widehat G=G/(X-d)\),
+\(\widehat F=F_G/(X-d)\). The divisions are exact; the latter uses
+nonzero \(K(d)\). They have degrees at most three and one.
+
+The exact scalar cardinal identities apply at **all three**
+non-old clocks, \(y,z,w\), where \(w\) is the third non-old
+clock, not necessarily the third physical live row. To check
+the dependence on \(w\), let \(q_j=\mathcal M(X^jQ)\) and
+\[
+ \Omega(t)=(q_2-tq_1)^2-(q_1-tq_0)(q_3-tq_2).
+\]
+After removing the three old factors, the degree-three moment
+functional \(\mathcal M(Qp)\) is supported on the three non-old
+clocks, with weights \(q_x Q(x)\). For any one of them \(t\),
+the moments of \(X-t\) times this rule use only the other two
+clocks \(v,s\). Expanding the two-by-two determinant gives
+\(\Omega(t)=D_vD_s\), where \(D_x=q_xB_6'(x)\) for the true
+six-clock hull \(B_6\). All these factors are nonzero. Since
+\(u_x=\lambda/D_x\), this proves
+\(u_x\Omega(y)=u_y\Omega(x)\) for \(x=y,z,w\) with no chronology
+restriction on their locations. The actual first calibration is
+\(u_y=-f(y)/C_y\). Since each of these three labels has zero mean
+on the actual endpoint combination, the polynomial
+\[
+ P_3(X)=C_y\Omega(y)\widehat G(X)+f(y)\Omega(X)\widehat F(X)
+\]
+vanishes at all of them. It is a multiple of their monic
+cubic hull, possibly zero; we do not divide by its leading
+coefficient. Consistently,
+\(\mathcal M(Q\widehat G)=0\) by the first three paid moments
+supported on \(T,\tau\), while \(\mathcal M(Q\Omega L)=0\) for
+every affine \(L\) by the same two-by-two moment identity.
+
+Independently of physical admissibility, \(P_3(y)=0\) identically
+in the formal \(y\). In fact multiply by \(y-d\) and use
+\[
+ C_y G(y)+f(y)F_G(y)=-\gamma Q(y)B_G(y)=0.
+\]
+Thus the **exact polynomial** \(P_2(X)=P_3(X)/(X-y)\) has
+\(z\)-degree at most two when evaluated at \(X=z\).
+Its \(y\)-degree is at most four: \(G,F_G\) have \(y\)-degree
+at most two, \(C_y\Omega(y),f(y)\) at most three, and division
+by \(X-y\) lowers the \(y\)-degree by one in the polynomial
+ring in that variable. The actual \(z,w\) are both roots of
+\(P_2\). This equation pays no additional output moment and
+makes no assumption about which physical row is the third.
+
+### A single finite-parameter projection for all six roles
+
+In the regular \(\omega\ne0\) branch, use \(P_2(z)=0\) with
+the two genuine early equations
+\[
+ \begin{aligned}
+ F(y,z)&=L_R N_0+T_R D_0=0,\\
+ C_{\mathrm{rel}}(y,z)&=L_X T_R-H_XL_R=0,\\
+ N_0&=C_y\Omega(y)K(z)+f(y)\Omega(z),\\
+ D_0&=\frac{C_y\Omega(y)f(z)-f(y)C_z\Omega(z)}{z-y}.
+ \end{aligned}
+\]
+The exact \(D_0\) quotient has degree at most two in each dynamical
+clock. Both real row constraints are those of the published
+rank guard; the paired vector \((N_0,D_0)\) is proportional
+to the actual \(((z-y)V_z,d)\). In particular \(F\) has bidegrees
+at most \((5,3)\) in \((y,z)\). The compatibility
+\(C_{\mathrm{rel}}\) has the smaller bidegrees \((2,2)\)
+as a polynomial. In fact write \(p=p_0+p_1y+p_2y^2\) for
+\(X+B_{J(XK)}\), \(B_R=b_0+b_1y+b_2y^2\), so
+\(L_X=p_1+p_2(y+z),\ L_R=b_1+b_2(y+z)\).
+The only seemingly high part is \((z-y-2)(L_X B_R-L_R p)\).
+Its inner factor is
+\[
+   p_1b_0-b_1p_0+(p_2b_0-b_2p_0)(y+z)+(p_2b_1-b_2p_1)yz .
+\]
+The remaining terms are visibly within those bidegrees.
+This supplies an exact degree bound, not an interval trim.
+
+Take the two padded \(z\)-resultants
+\(\operatorname{Res}_{2,3}(P_2,F)\) and
+\(\operatorname{Res}_{2,2}(P_2,C_{\mathrm{rel}})\).
+Their \(y\)-degrees are at most \(3\cdot4+2\cdot5=22\)
+and \(2\cdot4+2\cdot2=12\). Their padded resultant in \(y\)
+of degrees \((22,12)\) is one rational function in \(a\)
+over the exact sealed moment field for each of the six roles.
+All divisors are guarded old-family/model divisors.
+A genuine first and second clock gives an evaluation kernel
+at each step; no physical leading degree is inverted.
+The exact sample \(a=0\) separates all six outer determinants
+by more than \(2^{2900}\). Thus they are nonzero functions
+and their eligible zeros in \(a\) are finite.
+
+If \(\omega=0\), the actual \(n+\eta\omega=0\) forces \(n=0\);
+do not use the homogeneous \(G\) as a nonzero input in this case.
+The two quadratics \((\omega,n)\) in \(y\) have a necessary
+padded \((2,2)\) resultant. All six such rational functions
+separate at \(a=0\) by more than \(2^{63}\) in the exact
+sealed head. This is a second finite old-parameter locus,
+including any rank-degenerate specialization. No proof here
+excludes \(\omega=n=0\) at a physical \(a,y\).
+
+On either locus a specialized first-clock resultant can vanish
+identically, and in the ordinary branch the quadratic \(P_2\)
+can also be zero. Even at zero \(P_2\) the two actual second
+model rows still hold. These fixed-parameter cases are kept,
+not removed merely because a sample polynomial has full
+degree. One cannot conclude finite ordered clock frames
+until their additional physical guards are checked.
+
+Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py`
+beside the tracked `sdirk16-nonsparse-linked-one-old-penultimate.py`.
+The replay uses one refined sealed head; the same six-role loop
+builds both resultant types. Exact identities check the alternating
+model and the bidegree drop, and monic division checks remainders.
+The real covers are for the small terminal \(B_R\) guard only;
+the large determinants are nonidentity checks at a single
+exact parameter, not a real candidate sweep.

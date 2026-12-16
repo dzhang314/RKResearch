@@ -26,11 +26,10 @@ private theorem physical_prefix_card {n c : ℕ} (hc : c ≤ n) :
   exact (Fintype.card_congr f).trans (Fintype.card_fin _)
 
 /-- Normalize the actual first-deficient terminal transfer through
-the literal earlier pivots. Each nonzero constant row combination
-has growth at least minus the paid denominator degree m−1. The
-entire guarded final-state projection is used to lift this basis;
-no arbitrary moving subspace is substituted for the full kernel. -/
-theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree
+its literal paid earlier pivots. In addition to the paid denominator
+degree, retain the basis of the entire guarded chain kernel and the
+exact literal projection of that basis onto the same shifted U. -/
+theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree_and_final_basis
     {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
     (P : ResidualBand K d g) (anchor : P.x 0 = 0)
     (origin : ∀ w∈P.W, w 0 = 0)
@@ -56,6 +55,9 @@ theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree
       let C := (L.toLinearMap.comp T).toMatrix'
       let b := g*g+3*g
       let hbc : b ≤ c := by dsimp [b,c]; omega
+      let t := g-finrank K H
+      let A := shiftedChainPencil (t := t) (L.toLinearMap.comp W.mkQ)
+        (L.toLinearMap.comp T) (L.toLinearMap.comp D) G
       ∃ (r : ℕ) (U : Matrix I (Fin r) (RatFunc K)) (M : Matrix (Fin r) (Fin r) (RatFunc K))
         (rows : Fin r ↪ PhysicalPrefix (d+1) b),
         0 < r ∧ Function.Injective U.mulVecLin ∧ IsUnit M ∧
@@ -66,11 +68,13 @@ theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree
         (∀ j, (fun i => U i j) ∈ rationalPencilKernel C B 0) ∧
         ((Q.map (algebraMap K (RatFunc K))) * (U.map (parameterShift (1:K))) * M =
           (C.map (algebraMap K (RatFunc K))) * U) ∧
+        (∃ chain : Matrix (Fin (t+1) × I) (Fin r) (RatFunc K),
+          LinearMap.range chain.mulVecLin = (A.map (algebraMap (Polynomial K) (RatFunc K))).mulVecLin.ker ∧
+          chain.submatrix (fun i => (Fin.last t,i)) id = U.map (parameterShift (t:K))) ∧
         ∀ (u : I → K) (j : Fin r), ((algebraMap K (RatFunc K) ∘ u) ᵥ* U) j ≠ 0 →
           -(↑(2*g*g+5*g-2) : ℤ) ≤ (((algebraMap K (RatFunc K) ∘ u) ᵥ* U) j).intDegree := by
   classical
-  intro T₀ C₀ e c I W D T H short split Q B C b hbc
-  let t := g - finrank K H
+  intro T₀ C₀ e c I W D T H short split Q B C b hbc t A
   let X := L.toLinearMap.comp W.mkQ
   let Y := L.toLinearMap.comp T
   let Z := L.toLinearMap.comp D
@@ -113,7 +117,7 @@ theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree
     dsimp only [c]
     rw [Nat.mul_assoc]
     omega
-  refine ⟨_,V,M',rows,pos,fullV,unitM,apartV,pivot,regU,regM,newPencil,newTransfer,?_⟩
+  refine ⟨_,V,M',rows,pos,fullV,unitM,apartV,pivot,regU,regM,newPencil,newTransfer,⟨chain,chainRange,proj⟩,?_⟩
   intro u j ne
   let τ := algebraMap K (RatFunc K)
   let σ := (parameterShift (t:K)).toRingHom
@@ -131,5 +135,54 @@ theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree
     (rows.trans (physicalPrefixInclusion hbc)) ident chainRange rankD
     (Nat.sub_le g (finrank K H)) (by simpa only [Fintype.card_fin] using pos) u j neShift
   rwa [cardI,align,parameterShift_intDegree] at bound
+
+/-- Normalize the actual first-deficient terminal transfer through
+the literal earlier pivots. Each nonzero constant row combination
+has growth at least minus the paid denominator degree m−1. The
+entire guarded final-state projection is used to lift this basis;
+no arbitrary moving subspace is substituted for the full kernel. -/
+theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree
+    {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
+    (P : ResidualBand K d g) (anchor : P.x 0 = 0)
+    (origin : ∀ w∈P.W, w 0 = 0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K) ≠ 0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val < j.val → P.B i j = 0)
+    (large : 3≤g) (near : 2*g*g+5*g ≤ d+1)
+    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
+    (ontoG : Function.Surjective G)
+    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) ≃ₗ[K] (κ → K)) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (Reverse.annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ Reverse.annih P.W)
+    let c := g*g+5*g
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H := D.ker ⊓ T.ker
+    rowIngress T₀ 0 (e (g-1)+1) (e g) < g →
+      IsCompl G.ker H →
+      let Q := (L.toLinearMap.comp W.mkQ).toMatrix'
+      let B := (L.toLinearMap.comp D).toMatrix'
+      let C := (L.toLinearMap.comp T).toMatrix'
+      let b := g*g+3*g
+      let hbc : b ≤ c := by dsimp [b,c]; omega
+      ∃ (r : ℕ) (U : Matrix I (Fin r) (RatFunc K)) (M : Matrix (Fin r) (Fin r) (RatFunc K))
+        (rows : Fin r ↪ PhysicalPrefix (d+1) b),
+        0 < r ∧ Function.Injective U.mulVecLin ∧ IsUnit M ∧
+        Disjoint ((rationalRead B).ker ⊓ (rationalRead C).ker) (LinearMap.range U.mulVecLin) ∧
+        U.submatrix (rows.trans (physicalPrefixInclusion hbc)) id = 1 ∧
+        (∀ i : PhysicalPrefix (d+1) b, ∀ j, (U ((physicalPrefixInclusion hbc) i) j).intDegree ≤ 0) ∧
+        (∀ i j, (M i j).intDegree ≤ 0) ∧
+        (∀ j, (fun i => U i j) ∈ rationalPencilKernel C B 0) ∧
+        ((Q.map (algebraMap K (RatFunc K))) * (U.map (parameterShift (1:K))) * M =
+          (C.map (algebraMap K (RatFunc K))) * U) ∧
+        ∀ (u : I → K) (j : Fin r), ((algebraMap K (RatFunc K) ∘ u) ᵥ* U) j ≠ 0 →
+          -(↑(2*g*g+5*g-2) : ℤ) ≤ (((algebraMap K (RatFunc K) ∘ u) ᵥ* U) j).intDegree := by
+  intro T₀ C₀ e c I W D T H short split Q B C b hbc
+  obtain ⟨r,U,M,rows,pos,full,unit,apart,piv,regU,regM,pen,tr,_,bound⟩ :=
+    P.first_deficient_regular_transfer_with_terminal_degree_and_final_basis anchor origin units top
+      tri large near G ontoG L short split
+  exact ⟨r,U,M,rows,pos,full,unit,apart,piv,regU,regM,pen,tr,bound⟩
 
 end RKResearch.Certified.Graded.Chronological

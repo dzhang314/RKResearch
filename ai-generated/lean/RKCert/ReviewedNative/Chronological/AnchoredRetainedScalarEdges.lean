@@ -87,12 +87,12 @@ set_option maxHeartbeats 2800000
 /-- Pay the retained edges of one actual primitive scalar profile
 using its whole-kernel cofactor charges. Only its detected head,
 the guarded dead support, and the exact scalar relations enter. -/
-theorem ResidualBand.anchored_retained_scalar_edges_of_profile
+theorem ResidualBand.anchored_retained_scalar_edges_of_sample_budget
     {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
     (P : ResidualBand K d g) (anchor : P.x 0=0)
     (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
     (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (large : 3≤g) {m : ℕ} (mD : m≤d) (mg : g+1≤m)
     {h c : ℕ} (hc : h≤c)
     (visible : ∀ w∈P.W, (∀ i : Fin (d+1), i.val<h → w i=0) → w=0)
     (G : (PhysicalPrefix (d+1) c → K) →ₗ[K] (η → K))
@@ -104,14 +104,13 @@ theorem ResidualBand.anchored_retained_scalar_edges_of_profile
     let H := D.ker ⊓ T.ker
     IsCompl G.ker H → (∀ z∈H, ∀ i : I, i.val.val<h → z i=0) →
     2*finrank K H≤g →
-    ((∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
+    ((∀ k : ℕ, 0<k → k≤2*m → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
     let t := g-finrank K H
     let Q' := L.toLinearMap.comp W.mkQ
     let D' := L.toLinearMap.comp D
     let T' := L.toLinearMap.comp T
     let A := shiftedChainPencil (t := t) Q' T' D' G
     let ρ := algebraMap K[X] (RatFunc K)
-    let m := 2*g*g+5*g-1
     ∀ (r : I → K[X]) (q : ℕ) (μ : K), μ≠0 → 2≤q →
       (∃ v : I → K[X], ∑ i, v i*r i=1) →
       (ρ ∘ r)∈rationalPencilKernel T'.toMatrix' D'.toMatrix' 0 →
@@ -129,14 +128,7 @@ theorem ResidualBand.anchored_retained_scalar_edges_of_profile
         raw j=v • eval (j+1) ∧ raw (j+1)=w • eval (j+2) ∧
         ∀ k : I, k.val.val < h → raw (j-1) k=u*eval j k := by
   classical
-  intro I W D T H split support half policy t Q' D' T' A ρ m r q μ μ₀ q₂ bezout pen scalar budget raw
-  have mD : m≤d := by dsimp only [m]; omega
-  have mg : g+1≤m := by
-    have mul : g≤g*g := by
-      simpa only [Nat.one_mul] using Nat.mul_le_mul_right g (by omega : 1≤g)
-    dsimp only [m]
-    rw [Nat.mul_assoc]
-    omega
+  intro I W D T H split support half policy t Q' D' T' A ρ r q μ μ₀ q₂ bezout pen scalar budget raw
   have tl : t≤g := Nat.sub_le _ _
   have mtl : t<m := tl.trans_lt (Nat.lt_of_succ_le mg)
   have t₂ : 2≤t := by dsimp only [t]; omega
@@ -361,6 +353,58 @@ theorem ResidualBand.anchored_retained_scalar_edges_of_profile
         ⟨j-1,by omega⟩ := Fin.ext back
       rwa [finEq,ea] at l
 
+
+/-- The historical exact first-deficient sample range is a specialization
+of the retained-edge argument with an explicit sample cutoff. -/
+theorem ResidualBand.anchored_retained_scalar_edges_of_profile
+    {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
+    (P : ResidualBand K d g) (anchor : P.x 0=0)
+    (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    {h c : ℕ} (hc : h≤c)
+    (visible : ∀ w∈P.W, (∀ i : Fin (d+1), i.val<h → w i=0) → w=0)
+    (G : (PhysicalPrefix (d+1) c → K) →ₗ[K] (η → K))
+    (L : ((PhysicalPrefix (d+1) c → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K)) :
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H := D.ker ⊓ T.ker
+    IsCompl G.ker H → (∀ z∈H, ∀ i : I, i.val.val<h → z i=0) →
+    2*finrank K H≤g →
+    ((∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
+    let t := g-finrank K H
+    let Q' := L.toLinearMap.comp W.mkQ
+    let D' := L.toLinearMap.comp D
+    let T' := L.toLinearMap.comp T
+    let A := shiftedChainPencil (t := t) Q' T' D' G
+    let ρ := algebraMap K[X] (RatFunc K)
+    let m := 2*g*g+5*g-1
+    ∀ (r : I → K[X]) (q : ℕ) (μ : K), μ≠0 → 2≤q →
+      (∃ v : I → K[X], ∑ i, v i*r i=1) →
+      (ρ ∘ r)∈rationalPencilKernel T'.toMatrix' D'.toMatrix' 0 →
+      ρ (X+C (q:K)) • rationalRead D'.toMatrix' (ρ ∘ r)=
+        RatFunc.C μ • rationalRead Q'.toMatrix' (parameterShiftVec I (1:K) (ρ ∘ r)) →
+      (∀ bad : Finset K, 0∉bad →
+        (∀ a∈bad, 2≤finrank K (A.map (evalRingHom a)).mulVecLin.ker) →
+        q+bad.card+5≤m ∧ q+bad.card+2*g+(finrank K H)*(g-1)≤m+1) →
+    let raw (j : ℕ) : I → K := if hj : j≤d then fun k => P.powerColumn ⟨j,by omega⟩ k.val else 0
+    ∃ R : Finset ℕ, q+3≤R.card ∧
+      let eval (a : ℕ) : I → K := fun k => (r k).eval (a:K)
+      let ratio (a : ℕ) : K := μ*(a:K)/((a+q:ℕ):K)
+      ∀ j∈R, 2≤j ∧ j<m ∧ ∃ u v w : K, u≠0 ∧ v≠0 ∧ w≠0 ∧
+        ratio j≠0 ∧ ratio (j+1)≠0 ∧ v=ratio j*u ∧ w=ratio (j+1)*v ∧
+        raw j=v • eval (j+1) ∧ raw (j+1)=w • eval (j+2) ∧
+        ∀ k : I, k.val.val < h → raw (j-1) k=u*eval j k := by
+  have mD : 2*g*g+5*g-1≤d := by omega
+  have mg : g+1≤2*g*g+5*g-1 := by
+    have mul : g≤g*g := by
+      simpa only [Nat.one_mul] using Nat.mul_le_mul_right g (by omega : 1≤g)
+    rw [Nat.mul_assoc]
+    omega
+  exact P.anchored_retained_scalar_edges_of_sample_budget anchor origin units top tri
+    large mD mg hc visible G L
 
 /-- The actual guarded first-deficient polynomial profile gives
 at least `degree+3` distinct retained edges with literal genuine

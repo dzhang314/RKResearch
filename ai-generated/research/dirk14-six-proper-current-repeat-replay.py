@@ -1190,7 +1190,8 @@ if '--physical-ten-ignored-old-a' in __import__('sys').argv[1:]:
 
 # Shared physical-ten fourth comparison, preserving all earlier modes.
 if {'--physical-ten-fourth-cube','--six-shared-early-pair',
-    '--physical-ten-early-away','--physical-ten-singleton-root-norm'} & set(__import__('sys').argv[1:]):
+    '--physical-ten-early-away','--physical-ten-singleton-root-norm',
+    '--physical-ten-ignored-a-closure'} & set(__import__('sys').argv[1:]):
     from itertools import combinations, permutations
     aux = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
     p = 100279
@@ -1698,3 +1699,208 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair',
         print("six-proper physical-ten singleton root, scalar guards:",p,guard_n,guard_p)
         print("six-proper physical-ten singleton root, monic leaders:",p,lead_n,lead_p)
         print("six-proper physical-ten singleton root, fourth norms:",p,case_n,norm_p)
+
+    if '--physical-ten-ignored-a-closure' in __import__('sys').argv[1:]:
+        def check_ignored_a_closure():
+            I,fit = inv,interp
+
+            def r_ops(g):
+                a,b,c=g[:3]
+                def add(U,V,sgn=1):
+                    return tuple((x+sgn*y)%p for x,y in zip(U,V))
+                def scale(U,s):
+                    return tuple(x*s%p for x in U)
+                def shift(u):
+                    x,y,z=u
+                    return -a*z%p,(x-b*z)%p,(y-c*z)%p
+                def red(F):
+                    u=zero
+                    for w in reversed(F):
+                        x,y,z=shift(u)
+                        u=((x+w)%p,y,z)
+                    return u
+                def mul(u,v):
+                    x,y,z=u; r,s,t=v
+                    return red((x*r,x*s+y*r,x*t+y*s+z*r,y*t+z*s,z*t))
+                def invA(v):
+                    P=list(zip(v,shift(v),shift(shift(v))))
+                    d=det(P)
+                    if not d:return None
+                    U=[1,0,0]
+                    return tuple(det([list(row[:j])+[u]+list(row[j+1:])
+                                      for row,u in zip(P,U)])*I(d)%p for j in range(3))
+                def trim(U):
+                    while U and U[-1]==zero:U.pop()
+                    return U
+                def pa(U,V,sgn=1):
+                    return trim([add(U[i] if i<len(U) else zero,
+                                     V[i] if i<len(V) else zero,sgn)
+                                 for i in range(max(len(U),len(V)))])
+                def ps(U,v):
+                    return trim([mul(u,v) for u in U])
+                def pm(U,V):
+                    if not U or not V:return []
+                    R=[zero]*(len(U)+len(V)-1)
+                    for j,u in enumerate(U):
+                        for k,v in enumerate(V):
+                            R[j+k]=add(R[j+k],mul(u,v))
+                    return trim(R)
+                def mod(F,Q):
+                    R=list(F);L=len(Q)
+                    while len(R)>L:
+                        c=R[-1];k=len(R)-1-L
+                        for j,q in enumerate(Q):
+                            R[k+j]=add(R[k+j],mul(c,q),-1)
+                        R.pop();trim(R)
+                    return R
+                def norm(F,Q):
+                    L=len(Q)
+                    V=mod(F,Q);cols=[]
+                    for j in range(L):
+                        U=V
+                        for i in range(3):
+                            cols.append([c for a0 in U+[zero]*(L-len(U)) for c in a0])
+                            U=[shift(a0) for a0 in U]
+                        V=mod([zero]+V,Q)
+                    return det(cols)
+                return add,scale,shift,red,mul,invA,trim,pa,ps,pm,mod,norm
+
+            dpf={z:prod(z-x for x in S if z!=x)%p for z in S}
+            zero=(0,0,0)
+            guard_count=0; guard_products=[1,1]
+            fixed_count=[0,0,0]; fixed_products=[[1,1] for _ in range(3)]
+            one_count=[0,0,0]; one_products=[[1,1] for _ in range(3)]
+            two_count=[0,0,0]; two_products=[[1,1,1] for _ in range(3)]
+            def record(count,products,k,*vals):
+                assert all(vals)
+                count[k]+=1
+                products[k]=[u*v%p for u,v in zip(products[k],vals)]
+
+            for a in S:
+                D=[z for z in S if z!=a]
+                om={z:J(card([0,*S],z),a) for z in S}
+                LC={(x,z):J(card([0,*S],z),x) for x in D for z in S}
+                for t,u in combinations(D,2):
+                    B=[z for z in D if z not in (t,u)]
+                    q=lambda z:(z-t)*(z-u)%p
+                    h={z:(z-a)*I(om[z]*dpf[z])%p for z in B}
+                    p0={z:q(z)*h[z] if z in B else 0 for z in D}
+                    F={z:(z-a)*p0[z]%p for z in D}
+                    JF={x:sum(LC[x,z]*F[z] for z in D)%p for x in D}
+                    def gate(T):
+                        pp={**p0,a:q(a)*T}
+                        U={x:(om[a]*p0[x]-sum(LC[x,z]*pp[z] for z in S))%p for x in D}
+                        K=[[F[x],x*F[x],JF[x],U[x]] for x in D]
+                        el={z:(-1)**i*det(K[:i]+K[i+1:])%p for i,z in enumerate(D)}
+                        return det([[om[z],el[z],z*el[z],sum(el[x]*LC[x,z] for x in D)]
+                                    for z in D if z!=B[0]])
+                    G=fit([gate(T) for T in range(4)])
+                    assert G[0] and G[-1]
+                    guard_count+=1
+                    guard_products=[d*b%p for d,b in zip(guard_products,[G[0],G[-1]])]
+                    g=[v*I(G[-1])%p for v in G]
+                    add,sca,shift,red,mul,invA,trim,pa,ps,pm,mod,norm=r_ops(g)
+                    norm_a=lambda A:det([A,shift(A),shift(shift(A))])
+                    for e,x1 in ((t,u),(u,t)):
+                        # Exactly one off-current clock in the first four; old a absent.
+                        for x in B:
+                            for r,s,w in permutations([e]+[z for z in B if z!=x]):
+                                start,end=actual_four(r,s,w,(x,))
+                                def sample_fixed(V):
+                                    v=start({**h,e:V})
+                                    return v[-1],*end(v,x,h[x])
+                                F0,F1,F2=map(fit,zip(*(sample_fixed(V) for V in range(3))))
+                                d=gcd(gcd(F0,F1),F2)
+                                assert len(d)==1
+                                record(fixed_count,fixed_products,(r,s,w).index(e),F0[2],d[0])
+
+                        # One free early cube; either two B and old a or last x1 free.
+                        grid=[[{**h,a:T,e:V} for V in range(5)] for T in range(5)]
+                        cases=[]
+                        for b,c in combinations(B,2):
+                            U=[a,e,b,c]
+                            for r,s,w in permutations(U,3):
+                                if e in (r,s,w):
+                                    x,=set(U)-{r,s,w}
+                                    cases.append((r,s,w,x,int(x==a)))
+                        for b,c in combinations([a,*B],2):
+                            cases.extend((*T,x1,2) for T in permutations([e,b,c]))
+                        for r,s,w,x,k in cases:
+                            start,end=actual_four(r,s,w,(x,))
+                            bank=[[start(v) for v in row] for row in grid]
+                            f0=list(map(fit,zip(*(fit([v[-1] for v in row[:3]]) for row in bank[:4]))))
+                            cc,dd,*hi=f0[-1]
+                            assert not any(hi)
+                            leader=red(f0[-1]); il=invA(leader)
+                            assert il is not None
+                            Q=[mul(red(v),il) for v in f0[:-1]]
+                            def field_fit(tbl):
+                                return mod([red(fit(v)) for v in zip(*(fit(row) for row in tbl))],Q)
+                            if k<2:
+                                residual=field_fit([[end(v,x,v[0][x])[0] for v in row] for row in bank])
+                            else:
+                                def cofs(z):
+                                    (A0,V0),(U1,V1),(U2,V2)=[end(z,x,W) for W in range(3)]
+                                    A2=(U2-2*U1+A0)*I(2)%p
+                                    A1=(U1-A0-A2)%p
+                                    K=(V0-x*A0)%p
+                                    L=(V1-x*U1-K)%p
+                                    assert (V2-x*U2-K-2*L)%p==0
+                                    return A2,A1,A0,K,L
+                                F0=[[cofs(v) for v in row] for row in bank]
+                                A2,A1,A0,K,L=[field_fit([[z[i] for z in row] for row in F0])
+                                               for i in range(5)]
+                                residual=pa(pa(pm(A2,pm(K,K)),pm(A1,pm(L,K)),-1),pm(A0,pm(L,L)))
+                            record(one_count,one_products,k,norm_a(leader),norm(residual,Q))
+
+                    # Both off-current clocks occur in the first three; W denotes u's cube.
+                    for v in [a,*B]:
+                        for r,s,w in permutations([t,u,v]):
+                            for x in [z for z in [a,*B] if z!=v]:
+                                k=0 if a==v else (1 if a==x else 2)
+                                start,end=actual_four(r,s,w,(x,))
+                                def rows(T,V,W):
+                                    H={**h,a:T,t:V,u:W}
+                                    A0=start(H)
+                                    return [A0[-1],*end(A0,x,H[x])]
+                                vals=[[[rows(T,V,W) for W in range(3)]
+                                       for V in range(3)] for T in range(3)]
+                                Fs=[]
+                                for i in range(3):
+                                    coeffs=[list(map(fit,zip(*(fit([v[i] for v in row]) for row in vals[T]))))
+                                            for T in range(3)]
+                                    Fs.append([[tuple(fit([v[j][l] for v in coeffs]))
+                                                for l in range(3)] for j in range(3)])
+                                cv=[P[1][2] for P in Fs]
+                                cw=[P[2][1] for P in Fs]
+                                assert all(P[2][2]==zero for P in Fs)
+                                lam=[add(mul(cv[j],cw[l]),mul(cv[l],cw[j]),-1)
+                                     for j,l in ((1,2),(2,0),(0,1))]
+                                Qw=[[] for _ in range(3)]
+                                for P,s0 in zip(Fs,lam):
+                                    Qw=[pa(v,ps(w,s0)) for v,w in zip(Qw,P)]
+                                assert all(len(v)<=3-i for i,v in enumerate(Qw)) and Qw[2]
+                                iq=invA(Qw[2][0])
+                                assert iq is not None
+                                Q0,Q1=[ps(P,iq) for P in Qw[:2]]
+                                A=[pa(U[0],pm(Q0,U[2]),-1) for U in Fs[:2]]
+                                C=[pa(U[1],pm(Q1,U[2]),-1) for U in Fs[:2]]
+                                H=pa(pm(A[0],C[1]),pm(A[1],C[0]),-1)
+                                assert len(H)==6 and H[0]==zero
+                                ih=invA(H[-1])
+                                assert ih is not None
+                                QV=ps(H[1:-1],ih); QV=QV+[zero]*(4-len(QV))
+                                AA,BB=A[0],C[0]
+                                N=pa(pa(pm(pm(BB,BB),Q0),pm(pm(AA,BB),Q1),-1),pm(AA,AA))
+                                assert not N or N[0]==zero
+                                record(two_count,two_products,k,norm_a(Qw[2][0]),norm_a(H[-1]),norm(N[1:],QV))
+
+            assert (guard_count,guard_products)==(60,[71998,45693])
+            assert (fixed_count,fixed_products)==([720]*3,[[40801,92282],[40801,92282],[40801,38096]])
+            assert (one_count,one_products)==([4320,2160,4320],[[44569,73942],[22266,63641],[34432,20848]])
+            assert (two_count,two_products)==([1080,1080,2160],[[29121,66494,26926],[26532,57108,74557],[70854,62859,87667]])
+            print("six-proper ignored a, fixed fourth:",p,fixed_count,fixed_products)
+            print("six-proper ignored a, one early cube:",p,one_count,one_products)
+            print("six-proper ignored a, two early cubes:",p,two_count,two_products)
+
+        check_ignored_a_closure()

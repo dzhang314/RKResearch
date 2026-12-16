@@ -12847,3 +12847,106 @@ rank-four alternatives and the present argument
 covers the cases with early \(t,u\). Other affine
 cofactors without a singleton root and other strict
 inventories are not closed here.
+
+### 18.16. The old \(a\)-tap is nonzero in the three-contrast chart
+
+Keep the genuine three-contrast \(t^2u^2\) inventory of §18.13:
+old \(a\) active, both off-current pairs unequal, and \(\kappa M\ne0\).
+If its raw old-\(a\) tap is zero, then \(M(a)=0\). Write
+\(M=\eta(X-a)\), \(d_0=d/\eta\), \(T=(d_0)_{\rm old\,a}\ne0\).
+The true current diagonal is \(\delta=\omega_a\).
+The three singleton numerators are
+\(h_z=(z-a)/[\omega_zP'(z)]\) on \(B=S\setminus\{a,t,u\}\).
+We exclude this case, not \(M\equiv0\) or \(\kappa=0\).
+
+The strict first four physical proper clocks are distinct by
+the short-hull argument of §18.15: before the fourth distinct
+clock the same nonzero fifth discrepancy on an unequal
+off-current repeat contradicts the true cyclic fifth.
+The first three are cubic-active. If neither \(t,u\) appears
+in those three, the \(M(a)=0\) line of §18.13 applies.
+
+The true scalar seventh bank of §18.14 works with this
+constant diagonal and no independent square:
+\([f,Xf,Jf,(\delta-J)p]\), for the strict \(p\)-fit of
+\(Q(C)d_0\), \(Q=(X-t)(X-u)\), and the scalar \(f\)-fit
+of \((C-a)Q(C)d_0\). The true compensated fourth column
+has zero current mismatch. Its signed minor row
+\(\ell\) makes \([\omega;\ell;\ell X;\ell J]\) rank at
+most three by the same genuine scalar sixth argument.
+Take its minor \(G(T)\) omitting a fixed \(B\)-coordinate.
+This is the old ignored-\(a\) cubic, up to sign:
+if \(p_1\) fits \(XQ(C)d_0\), then \(f=p_1-ap\)
+as degree-six fits, so
+\((\delta-J)p_1-a(\delta-J)p=\delta f-Jf\).
+The existing guard proves the constant and cubic leader
+units, with products \(71998,45693\) at 100279.
+In all following quotients \(G(T)\) is monic.
+
+**Exactly one early off-current cube.** If there is only
+one off-current clock among the four and old \(a\) is
+absent, the four are that clock and all of \(B\).
+Its free cube \(V\) is among the first three; fix the
+actual fourth to its singleton value. The true
+\(R_0,R_1,R_2\) in §18.13 have degree at most two in \(V\);
+a guarded quadratic leader and gcd one exclude them.
+
+Otherwise the other early clocks are either old \(a\)
+and two singletons, or the fourth is the other
+off-current clock. The true \(R_0\) for the only
+early free cube \(V\) is quadratic, with leading
+coefficient affine in \(T\). Its multiplication norm
+is a unit in the cubic \(T\)-quotient. Make \(R_0\)
+monic there, giving a rank-six quotient. When the
+fourth is the old \(a\) or a singleton it is fixed
+and the true \(R_1\) is a unit. When the fourth is
+the other off-current clock, its cube is free and
+the same division-free fourth residual
+\(A_2K^2-A_1LK+A_0L^2\) is a unit. No division by
+\(L\) is needed.
+
+**Both early off-current cubes.** Let \(V,W\) be the two
+true (nonzero) \(t,u\) cubes among the first three. The
+fourth and the remaining leading cube are fixed by
+\(B\) or \(T\). In \(V,W\) the cleared \(R_0,R_1,R_2\)
+have total degree at most three: their taps are
+square-free in the marked numerators, the fourth
+cube is fixed in these two variables, and the
+remaining model terms contain at most three early
+factors. The separate exponents are at most two.
+Hence \(V^2W,VW^2\) are their only cubic monomials.
+The signed minors of their two coefficient rows
+give a genuine quadratic combination. Its \(W^2\)
+coefficient is a unit in the \(T\)-quotient, so write
+the normalized equation \(W^2+Q_1(V)W+Q_0(V)=0\).
+Reduce \(R_i\) to \(A_i(V)+W B_i(V)\) modulo this
+quadratic; the degrees of \(A_i,B_i\) are at most
+three and two. The two necessary residuals
+\[
+  A_0B_1-A_1B_0,\qquad A_0^2-Q_1 A_0B_0+Q_0B_0^2
+\]
+vanish, also when \(B_0=0\). Both are exactly
+divisible by \(V\): at \(V=W=0\) two leading
+numerators vanish, all three cleared residuals
+vanish, hence \(Q_0(0)=A_i(0)=0\). This is an
+identity before the residue calculation and \(V\)
+is nonzero at an actual point. The first quotient
+is quartic with unit leader in the cubic \(T\)
+algebra. Normalize it there; multiplication by
+the second quotient is a unit in the rank-twelve
+algebra. Thus the true read is impossible.
+
+Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+option `--physical-ten-ignored-a-closure`. At split 100279
+the fixed-fourth cases have \([720,720,720]\) roles with
+leader/gcd products \([40801,92282],[40801,92282],
+[40801,38096]\). The rank-six checks give
+\([4320,2160,4320]\) roles (fixed singleton, fixed old
+\(a\), free fourth) and unit leader/residual products
+\([44569,73942],[22266,63641],[34432,20848]\).
+The rank-twelve counts are \([1080,1080,2160]\) (old \(a\)
+among first three, fourth, later), with three unit
+products \([29121,66494,26926],[26532,57108,74557],
+[70854,62859,87667]\). All quotient units lift in the
+monic ordered-root algebra by §13. The old ignored-\(a\)
+replay remains unchanged.

@@ -753,7 +753,7 @@ raw localized \(\sigma\) at its genuine nonunit pole. Write
 \(\tau=T(c)-e_{19}/(42b_{19})\).
 There is no tableau if \(P\) is constant, or if \(P\) is
 affine nonconstant and \(\tau\notin V\).
-No conclusion is claimed for affine \(P\) and \(\tau\in V\).
+The affine case with a contained terminal marker is handled below.
 Both raw and living origins are covered. This does not close
 the unrestricted real ERK12 interval.
 
@@ -917,3 +917,282 @@ for the first two reflected clocks. The degree-eight hull
 then gives §9's scalar two-minor contradiction for
 \(X(1-X)dX\), epsilon one of \(\texttt{two_weights_mod13.py}\).
 The current published replay passed both epsilon cases.
+
+## A contained terminal marker at the affine, entirely raw localizer
+
+**Claim.** In the real strict ordinary order-12 width-19 aligned
+earlier-localized genuine one-escape \((f_5,f_6)=(5,7)\) chart,
+assume \(U=F_3\), head length \(3\), \(BF_5\ne0\), an entirely
+raw genuine nonunit-pole \(\sigma\), nonconstant affine \(P\),
+and \(\tau=T(c)-e_{19}/(42b_{19})\in V\), \(T=XD_5\).
+This chart is impossible. Together with the preceding shared
+closure, the entirely raw localizer at rank three is excluded.
+This is not an unrestricted width-19 claim.
+
+Use the preceding weighted head facts
+\(Bw=P(C)\eta,\ \eta=h-\rho\sigma,\ \eta_p=0,\ \sigma_p\ne0\),
+\(V=U+w\mathcal P_3(C)\), \(w,Cw\in F_4\),
+\(W=\operatorname{Ann}E_6=h\mathcal P_3(C)+\mathbb R\sigma\),
+and \(N\ge11\) ordinary \(h\)-pools. The actual bank
+\(D=E_5+CE_5=\mathcal P_6(c)+V\) has codimension one in \(E_6\).
+The paid \(h\odot w\) kills \(D\); \(h\odot U\subset\mathbb R\sigma\)
+by its true product test and ten distinct active living labels.
+On raws \(\eta\) is supported at the root \(\zeta\) of \(P\);
+write \(\theta\) for the pole clock. The contained terminal
+read gives \(b_{19}=1/42\) and \(\tau=u+wS(C)\), \(u\in U\),
+\(0\ne S\in\mathcal P_3\).
+
+### A local raw line and the canonical mask
+
+A true anchored raw sixth spill would give a raw \(u_*\in F_6\)
+supplementing \(V\); the anchored raw \(E_6\) kernel \(K\) would
+then have an invariant line \(K/U\). The raw restriction of \(W\)
+is clock-local, so take the supplement supported at the quotient
+clock \(\chi\). The same argument covers a raw literal origin
+if it has a raw \(v_0\in E_6\) with origin read one: its scalar
+model is \(L_6\), so \(L_6(c)-v_0\) has terminal read one and
+supplements \(V\). It rules out an anchored raw spill in this
+case, and \(K/U\) for the **full** raw \(E_6\) kernel is the
+clock-zero line. Use \(u_*=v_0\) localized to zero.
+
+If \((h\odot w)u_*=0\), it pays the ordinary cubic fit
+\(h\odot w=h\varphi+\nu\sigma\).
+Otherwise \(\chi\) must be \(\theta\) or \(\zeta\). A local raw
+rank-one part proportional to \(\sigma\) cannot give the
+nonzero pairing: on \(k\) local raw coordinates, \(U_\chi\)
+has dimension \(k-2\) and is constant on the supported raws.
+If an omitted literal raw origin lies on that support the
+constant is zero, giving the same bound including the origin:
+\(|\operatorname{supp}\sigma|\le3\). If the origin is included
+and is \(h,\sigma\)-silent, its literal axis already pairs to
+zero. In the other proportional cases, the true
+\(\sigma(1,w,w^2)=0\) forces \(w\) constant on the support,
+which kills the pairing. Hence \(\chi=\zeta\) and the local raw
+rank \(r_0\) is one if \(\zeta\ne\theta\), two otherwise.
+
+On the local raw coordinates \(T(\zeta)=u_i+w_i S(\zeta)\).
+If \(S(\zeta)\ne0\), \(h u_*=0\) and
+\(h\odot u\in\mathbb R\sigma\) kill the pairing.
+If \(S(\zeta)=0\) but \(T(\zeta)\ne0\), the same marked
+\(u\) forces \(h\) proportional to \(\sigma\) there, also
+impossible. Thus \(S(\zeta)=T(\zeta)=0\).
+The divided ordinary mask with model \(T/(X-\zeta)\) and
+head multiplier \(S/(X-\zeta)\) is supported at living
+\(\zeta,1\) and paid through six. Canonical Lobatto weights
+force a living \(\zeta\) slot. On it and the \(k\) chosen
+local raws the bank reads \(1,w,U\). Since
+\(\dim U_\zeta=k-r_0-1\), its local annihilator has dimension
+at least \(r_0\), whereas the local part of \(W\) has
+dimension \(r_0-1\) (only \(\mathbb R\sigma\) can localize
+from the many ordinary labels). Thus a local
+\(\lambda\notin W\) earns
+\(h\odot w=h\varphi+\nu\sigma+\mu\lambda\).
+In addition, if a **scored** literal origin has any other
+living zero-clock stage, their contrast is such a
+\(\lambda\) at \(\zeta=0\): both \(w\)-reads and \(U\)-reads
+are zero, and \(W\)'s local row is raw.
+
+In either fit, every living \(w\)-read is \(\varphi\) or
+zero (at the exceptional label \(P=0\) forces zero).
+Ten distinct fitted labels give \(T=\varphi S\); hence
+\(\varphi\) is a cubic divisor of \(T\). The degree-eight
+signed mask is the canonical four-nonzero-label Lobatto
+mask, since every nonliteral clean label is a \(T\)-root.
+For an ordinary fit the last nonterminal reflected read is a
+literal \(E_6\) axis, and the existing mod-five reverse
+veto applies. For a local exception multiply the discrepancy
+by \(C-\zeta I\). The raw restriction kills \(W\): the
+exception is killed and the remaining weighted product is
+proportional to the local \(\sigma\). After the following
+origin accounting it is anchored; its class in \(K/U\)
+is zero by localization, so gauge it away by \(U\).
+The gauge is genuine at grade four.
+
+For a putative anchored raw spill the raw rank is two, hence
+five anchored raws. Ten fitted living and four mask slots
+force a living origin and exactly the four distinct mask
+slots, with both endpoints effective. If \(\zeta\ne0\) the
+marked quartic has three physical sites \(0,t,1\);
+the [paired mod-113 veto](#exclude-thirteen-and-fourteen-pools)
+uses these actual canonical weights and applies to
+\(\Phi\propto D_5/(X-t)\). If \(\zeta=0\) (also for the
+raw corrected origin/same-zero contrast), the mark
+leaves no literal origin support. At the first proper
+remaining mask read the genuine grade-five advance is
+zero, impossible: five times the primitive of the monic
+quartic reduces to \(t^5\ne0\) at a proper Lobatto root.
+This proves no anchored raw spill and eliminates every raw
+origin with its correcting vector, as well as any scored
+origin with a nonliteral living zero. No new arithmetic
+is used here.
+
+### Contained endpoint pair and the one virtual raw head
+
+The anchored raw count is now three or four (rank one or two
+on \(\sigma,\eta\)). A raw literal origin is correctable
+unless \(\eta_1\ne0\) and no anchored \(\eta\)-read exists:
+at zero use the pole to neutralize a \(\sigma_1\)-read, and
+when necessary the independent anchored \(\eta\)-row at
+\(\zeta=0\). Thus all unscored origins left to consider are
+living. If \(h_1=0\), use the literal origin \(v_0=e_1\in E_6\).
+If its origin marker escapes \(V\), its axis earns the
+ordinary fit. If it is contained, the two genuine endpoint
+markers give \(S=XL\) and origin multiplier \((1-X)L\) for
+\(L\in\mathcal P_2\), by comparing ten living fits. Their sum
+gives \(D_5-wL=u'\in U\) on every nonliteral coordinate,
+**including the raws**. The \(h\) and \(hw\) products cancel
+over the pole, giving the same ordinary rational identities
+\(LG=D_5F,\ L^2J=D_5^2F\) as in
+[the former contained count](#in-the-contained-case-two-endpoint-axes-give-one-rational-head).
+
+When there are four anchored raws, replace their pooled
+\((h,hw,hw^2)\) at \(\zeta\) by one virtual weighted head with
+nonzero weight; all other raw pools cancel. For different pole
+and root clocks, \(U\) is constant on the at-least-two
+\(\sigma\)-reads and zero at \(\eta\)-active raws, hence only
+one active raw at \(\zeta\). For a common clock, an
+\(h\)-silent \(\sigma\)-site forces \(U\) \(h\)-silent, and
+two active raws would make \(U\) span the two silent axes,
+impossible; thus only one active raw in this case. Otherwise
+there are two or three \(h\)-active raws. With two, the heads
+on \(\sigma\) are equal and the total nonzero by independence
+of \(h,\sigma\). With three, the active projection of \(U\)
+is the line with reads \(\sigma_i/h_i\), so
+\(\sum\sigma_i^2/h_i=0\). A two-site \(\sigma\)-pair therefore
+has opposite \(h\)-weights and equal heads and cancels;
+a three-site support has constant head and \(h\)-total
+nonzero (a zero total would make the sum-zero plane for
+\(\operatorname{diag}(1/h_i)\) have radical \(\mathbb Rh\);
+its nondegenerate line quotient would force
+\(\sigma\parallel h\)). This proves the virtual assertion.
+
+The extra fourth raw exactly pays for that virtual site; the
+former count's fourteen active-site budget therefore holds,
+with all masks physical. Here is its only needed adaptation.
+For \(N=13,14\) no hidden group is possible and the double-zero
+test, two-read mean/square fit, and signed endpoint or paired
+test are unchanged. For \(N=12\), a root of the reduced
+denominator outside \(D_5\) cannot carry a living head or a
+lone hidden virtual; at a repeated root on \(D_5\), any hidden
+pair has zero \(H,G,J\). Thus the same double-zero test applies.
+For \(N=11,12\) the denominator divides \(D_5\). A hidden
+group or a misfit costs at least two spares. A hidden group
+off \(\zeta\) has equal nonzero heads and its ordinary pool
+cancels; at \(\zeta\) it can supply only that one anomalous
+mask label. Thus at twelve pools two proper mask labels
+cannot be supplied; at eleven either all supports are true
+clean axes, or mark away the sole anomaly and use the existing
+paired veto. Raw gauges in the paired cases are paid:
+\(\sigma\) kills the discrepancy and the virtual raw head is
+either fitted at its nonzero pool or has been marked away.
+No virtual head is used as a stage or pivot.
+
+### Scored origin with a correcting vector
+
+A scored living origin has \(P(X)=aX\). If the anchored
+\(\eta\)-row is nonzero, correct it at raw clock zero to
+\(v_0\in E_6\), keeping its sole living entry \(e_1\).
+Assume no other living numerical zero, already excluded.
+If \(S(0)\ne0\), the contained pure makes \(h\odot w\)
+kill \(v_0\), and its origin marker has to escape
+(otherwise the preceding denominator comparison gives \(S=XL\)).
+So it pays the fit. If \(S(0)=0\), \(L=S/X\), the actual
+model \(D_5-wL\in E_5\) gauges off all nonzero raws by
+\(U\) and is supported on the literal endpoints and raw
+zero. Its mean gives \(b_1=b_{19}=1/42\).
+Adding \(v_0-e_{19}\) yields an anchored raw sixth pure,
+so \(v_0-e_{19}\in E_5\) and \((h\odot w)v_0=0\).
+Again a marker escape pays the fit.
+
+If the corrected pair is contained, its summed identity is
+\(D_5(c)-wL(C)=u'+e_{19}-v_0\). The extra \(v_0\) still has
+zero pooled \(h,hw\) on its sole clock, so the rational
+identities remain exact. At raw zero, \(h\odot w\) kills
+\(U_0=\ker(h,\sigma)\); its \(h\)-coefficient on this raw
+fibre is the virtual head and is zero by evaluation on
+\(v_0\) (whose raw \(h\)-read is \(-h_1\ne0\)).
+Thus \(G_0=J_0=0\) and \(H_0=0\) by \(LG=D_5F\).
+This is a forced hidden pair: the literal origin and the
+virtual raw atom. Off zero at most thirteen living active
+sites remain. If \(N=13\), all offzero pools are single and
+fitted by the reduced rational relation; the degree-seven
+mask is endpoints-only, impossible by its signed test.
+If \(N=11,12\), the same denominator bound gives \(L\mid D_5\).
+At most \(13-N\le2\) offzero spares cannot feed a hidden
+or anomalous group and still supply the two proper canonical
+labels. Thus the \(C\)-marked cubic mask gauges on the raws
+and gives the first proper forward quartic veto, as above.
+
+### The last scored-origin inventory: a divided mask and no fitted cubic
+
+Only \(\eta_1\ne0\), no anchored \(\eta\)-read, and no other
+living zero remain (either literal origin status). There are
+three anchored raws; \(H_0=\eta_1\ne0\) but \(G,J\) lack a
+zero pole. Do not assume a cubic fit. From
+\(T(c)-S(C)w=u+e_{19}\) and \(h\odot u\in\mathbb R\sigma\),
+the deviations of the residues of \(S G-T F\) and
+\(S J-T G\) are multiples of the local \(\sigma\) and
+\(\sigma\odot w\), respectively. Both differences decay at
+infinity, so
+\[
+                        SG=TF,\qquad SJ=TG.
+\]
+In particular \(S(0)\ne0\), by cancelling \(X\) in the first
+if it vanished and using the nonzero \(F\)-pole at zero.
+Set \(R=\gcd(T,S)\), \(m=\deg R,\ d=\deg S\), \(L=S/R\) and
+\(\Phi=T/R\). The \(R\)-roots are proper simple Lobatto nodes.
+The identities give \(LG=\Phi F,\ L^2J=\Phi^2F\) and
+\(\deg\operatorname{num} F\le N-17+2d\).
+A root of \(L\) of multiplicity \(e\) needs order at least
+\(2e-1\) zero of \(F\) and no \(G\)-pole; it needs \(2e\)
+unless \(J\) has a pole. Such a \(J\)-pole costs a hidden
+group of at least three active stages at a root of \(R\):
+its \(H,G\) vanish, and a living zero of \(S\) must be a
+zero of \(T\).
+
+The divided mask \(b(\Phi(c)-wL(C))\) is supported at
+the \(R\)-roots and literal terminal, and is paid through
+\(5+m\) by degree eleven and \(bw\mathcal P_8=0\).
+Each \(R\)-root must be effective by canonical Lobatto.
+There are at most fourteen offzero living sites outside
+literal terminal and \(N-1\) nonzero offzero pools, hence
+\(15-N\) spares. Each \(R\)-root costs one: with nonzero
+pool and at most two actives the mean and square tests
+force \(Lw=\Phi\), so any mask comes from a separate
+clean slot. An active anomaly needs at least two spares,
+and a hidden \(J\)-pole three. A hidden pair with zero \(H,G\)
+has equal nonzero heads and cancels its ordinary mask
+(\(P\ne0\) off zero).
+
+* \(N=15,14,13\): no hidden \(J\)-pole, so
+  \(2(d-m)\le N-17+2d\). Thus \(m\ge1\) at fifteen and
+  \(m\ge2\) at fourteen/thirteen. Fifteen and fourteen
+  exceed their budgets, and at thirteen precisely two
+  labels are clean.
+* \(N=12\): \(d=3\) and numerator degree at most one.
+  If \(L\) has a root it is simple and needs a hidden
+  triple at one of the two \(R\)-roots; the other root
+  gives a fourth spare, impossible. Thus \(m=3\), all clean.
+* \(N=11\): the numerator is constant, so \(L\) is constant
+  and \(m=3\). Each of these three effective labels spends
+  one of four spares. An effective hidden group of size
+  two cancels its ordinary mask, so there is at most one
+  anomalous active mask label, costing the extra spare.
+
+Gauge the raw part of \(\Phi-wL\) off by \(U\): its literal
+origin read is zero, \(\sigma\) kills the raw discrepancy by
+locality and \(\sigma w=0\), and the remaining raw \(h\)-row
+is proportional to \(\sigma\). For \(m=2\) this profile is
+true grade four since \(\deg L\le1\). For \(m=3\) apply
+\(C\), or \(C-aI\) for the sole anomaly at \(a\);
+\(L\) is constant so the marked profile is again grade four.
+The resulting quartic is monic after scaling, and all its
+roots are integral above five: those of \(T/R\) are zero
+or proper Lobatto, and the new factor is zero or a proper
+Lobatto root \(a\). The first surviving proper mask read is
+clean, has no previous supported donor and has zero
+\(F_5\)-read. Hence the actual advance forces its quartic
+primitive to vanish. Five times the primitive reduces to
+\(t^5\ne0\) at that proper Lobatto clock, including when
+marked by \(X-a\). This closes the final case without a cubic
+fit, a degree-nine mask, or any new arithmetic.

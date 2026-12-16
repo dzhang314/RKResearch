@@ -1062,6 +1062,76 @@ first clocks. Scalar precision then fixes \(z\) uniquely.
 This completes finite **ordered clocks** for nonsingular \(H_T\)
 and non-old penultimate, with no inference about taps or existence.
 
+### The primitive normalization cannot drop rank
+
+**Scope.** In the regular affine sole-terminal-mask chart above, take the
+penultimate clock \(w\) to be non-old and the first two clocks \(y,z\) to
+be non-old. Keep the regular affine entrance with
+\(\gamma K(1)K(a)K(b)\ne0\), the distinct old clocks \(1,a,b=2a-1\),
+and the nonsingular \(\mathsf H_T\) branch. The complementary intersection
+\(a=5/3\) is separate. Then
+\[
+           D_*\coloneqq\Delta_T(XQ)-y\Delta_T(Q)\ne0 .
+\]
+This removes only the vanishing primitive normalization in this chart.
+It excludes no frame with \(D_*\ne0\) and gives no unrestricted stage bound.
+
+Normalize the actual penultimate factor as \(H(T)=1\), as in (9).
+Its first zero mean and the actual first calibration give
+\[
+ \rho(X)\coloneqq\frac{-f(X)/k-C(X)}{X-T}
+     =\frac{C(X)K[X,T]-\gamma Q_T(X)}{k},\qquad
+ H(X)=1+(X-T)\bigl[\rho(y)/C(y)+\theta(X-y)\bigr].
+\]
+The second expression for \(\rho\) follows from \(f+CK=\gamma Q\)
+and proves that this is an exact polynomial quotient. The existing
+paid relation \(\Delta_T(Q_TH)=0\) reads
+\(C(y)D_*\theta+E_*=0\), where, writing
+\(d_0=\Delta_T(Q_T),d_1=\Delta_T(Q),d_2=\Delta_T(XQ)\),
+\[
+                         E_*\coloneqq C(y)d_0+\rho(y)d_1 .
+\]
+If \(D_*=0\), the existing \(2+3+3\) common-zero guard on
+\((d_1,d_2)\) gives \(d_1\ne0\), so \(y=d_2/d_1\) and \(E_*=0\).
+In particular no lifted \(d_1=0\) fibre is assumed away.
+
+Use the affine formulas with \(D=a^3-7a^2+10a-2\),
+\(S_2=a^2-4a+2\), \(h_0=(a-3)(a-2)^2(a-1)^3\);
+put \(K_n=2DK,\ C_n=3S_2D C,\ k_n=K_n(T)\),
+and \(\rho_n=k_n(3S_2D)\rho\).
+These are polynomials in the clock and old parameter. In particular
+\(\rho_n=C_n K_n[X,T]-2h_0Q_T\) because
+\((2D)(3S_2D)\gamma=2h_0\). Write \(c_0,c_1\) and
+\(\rho_0,\rho_1,\rho_2\) for the coefficients of \(C_n,\rho_n\).
+At \(y=d_2/d_1\) the polynomial
+\[
+ \mathcal E_T\coloneqq
+ k_n d_0(c_0d_1+c_1d_2)
+       +\rho_0d_1^2+\rho_1d_1d_2+\rho_2d_2^2
+\]
+is exactly \(k_n(3S_2D)d_1 E_*\). The companion carries out this
+construction over the rational polynomial ring in \(a\) and the
+seven formal moments. It divides \(\mathcal E_T\) exactly by
+\(D,\ D S_2,\ S_2\) for \(T=1,a,b\), respectively. Those factors are
+already nonzero in the genuine affine entrance, and no other
+factor, leading coefficient or specialized root is divided out.
+The resulting degrees in \(a\) are \(9,8,11\).
+
+The signed Bernstein covers have \(7+6+5\) real parameter boxes in
+the verified sealed head enclosure. On every box the replay separates
+the old-family divisors and \(d_1\), reconstructs \(y=d_2/d_1\),
+and checks \(C(y)\ne0\) and the nonzero Hankel determinant.
+All true second clocks satisfy the already paid first-mask
+polynomial (6). At each lifted first clock its quadratic leading
+coefficient is separated and its discriminant has positive lower
+bound. Both roots are enclosed by the directed quadratic formula
+and separated from each other and the old and first clocks. No
+degree-drop or real root is omitted. The genuine second-row
+compatibility \(\det(r_X,r_{R_T})\) separates from zero by more
+than \(1/4\) on all 36 boxes. This contradicts (7)–(8) and
+finishes the \(D_*=0\) branch without the penultimate mesh or the
+third-row projection.
+
 ### A paid third-row cut from the normalized penultimate model
 
 Continue the regular sole-terminal-mask chart with non-old penultimate \(w\).
@@ -1348,9 +1418,10 @@ exclude any of the remaining regular clock frames.
 Run the sibling `sdirk16-affine-masked-terminal-hankel.py` beside
 `sdirk16-nonsparse-linked-one-old-penultimate.py`.
 The replay shares one refined sealed-head enclosure across the singular
-case, the two regular finiteness projections, the six mesh-fibre exclusions, and the rational-second-clock
-nonidentity checks. No regular roots outside the specified mesh fibres are
-enumerated here.
+case, the two regular finiteness projections, the vanishing primitive normalization,
+the six mesh-fibre exclusions, and the rational-second-clock nonidentity checks.
+No regular roots outside the specified vanishing-normalization or mesh fibres
+are enumerated here.
 
 ## Affine sole terminal mask with zero third old defect
 

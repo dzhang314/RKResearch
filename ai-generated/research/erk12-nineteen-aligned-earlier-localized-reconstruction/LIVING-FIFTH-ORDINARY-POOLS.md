@@ -3162,3 +3162,373 @@ Both prime checks can be replayed without symbolic software:
                 -(inv(12)-ev(I,c))*((6*c+1)*t+ev(E,c)+c*ev(diff(E),c)))%p
     assert [Z(c) for c in roots] == [
         -7*inv(1936)*v%p for v in [20,71,1,10,62]]
+
+## Rank-two eleven pools: the escaping and two-proper exits
+
+Keep the real ordinary order-12 width-19 aligned earlier-
+localized invariant-third two-head living-fifth chart,
+\((f_5,f_6)=(5,7)\), \(F_3\subseteq U,\ BF_5\ne0\), and
+protected first thirteen physical reads. Keep the genuine
+\(\sigma\in L_3\) (hence \(\sigma E_8=0\)) at its raw nonunit
+latest support \(p\), \(h_p\sigma_p\ne0\), as in the original
+weighted-head chart. For \(N=11\), an escaping
+terminal is impossible without raw spill (either scoring);
+it is also impossible with raw spill if unscored. For an
+unscored contained terminal, no-spill cases and the two-proper
+mask case are impossible. The unscored contained true-spill
+case with a zero common root and one proper common root, the
+remaining scored cases, and the unrestricted ERK12 interval
+are not settled here.
+
+The genuine comparison leaves thirteen nonendpoint reads.
+Each nonzero pool except a scored \(H_0\) needs a distinct
+one at its own clock: in particular an unscored \(H_0\ne0\)
+with no retained nonendpoint zero would have no active
+anchored raw zero, forcing scoring. Thus there are at
+most three spares scored and two unscored. An unused
+active anchored raw root spends one; a genuine raw spill
+spends one in addition. This is the same actual rank
+census as in the [unscored twelve-pool exit](#rank-two-unscored-twelve-pools-the-one-spare-exit).
+
+### Terminal escape without a raw spill
+
+The true chronological comparison has
+\(E_6=\epsilon\mathcal P_6+w\mathcal P_2+\mathbb R e_{19}\).
+In the no-spill case the same scalar-silent first-four gate applies (at least
+eight nonsilent generic living labels, so the first two
+are still protected). Same-clock proportional reads and
+zero seed/head are detected by the displayed true \(E_6\).
+A nonzero-clock silent raw at an active \(P\)-root is sole
+there, so a preceding regular living head at its clock
+is impossible. The true gate forces the golden unlike repeat.
+The shared quartic primitive \(B_*q=v/2\) gives a fresh
+unit-seeded fifth \(d\), and the exact \(D_i\) formulas
+give \(D_5(c)=0\) at the physical repeat \(c\) and the
+\(q\)-commutator. If the sixth label differs from \(d\),
+it is also fresh, nonzero and unit seeded: its \(d\)-tap
+vanishes and \(v=0\), rejecting old proportional reads,
+numerical zero and zero seed.
+
+**Fresh sixth.** Use the genuine six-root calculation of
+the [scored no-spill proof](#rank-two-scored-thirteen-pool-terminal-escape-closure).
+At seventh \(B_*v=0\) by strictness. Its actual
+\(3(2C-I)B_*v=C(C-I)v\) makes \(v=0\) at any nonzero
+label other than the golden repeat. An old such label
+would give a proportional \(E_6\) read; the golden label
+cannot have a third independent read. A fresh zero seed
+would give a zero \(E_6\) read. At a fresh nonzero seeded
+label, the same two \(q\) equations make both taps vanish
+and yield a seventh root of \(W\). If the seventh numerical
+label is zero, its head is nonzero by the literal-origin
+guard, and the [actual zero-seventh consumer](#no-spill-the-actual-seventh-numerical-zero)
+applies. Its measured \(E_7\) bank still grows from eleven:
+an invariant clock hull would have a seed direction at
+each of the eleven nonzero pool labels, and at the golden
+repeat the localized seed and head are independent on its
+two unlike reads. This adds one even if that label was
+already counted (two if not). The true rank cap twelve
+and the origin-tap proof are otherwise unchanged.
+
+**Repeated sixth.** The same genuine \(D_i\) equation at
+the repeated \(d\) read yields \(T(d)=\beta J(d)d(d-1)/5
+\ne0\) in repeat units, as in the
+[scored twelve-pool proof](#scored-n12-terminal-escape-without-a-raw-sixth-spill).
+Its grade-seven dependence lifts to
+\(M(C)\mathbf1=w S_3(C)+\alpha e_{19}+u,\ u\in U\),
+with \(M=R_1T,\ S_3\) of degree at most three. The unlike
+pair forces \(S_3(d)=0,\ R_1(d)T(d)=0\), so \(R_1\)
+is proportional to \(X-d\); the other repeat also gives
+\(S_3(1)=0\). All roots of \(M\) are simple because
+\(T(d)\ne0\).
+
+Work in physical units for the true simple-pole transforms
+\(F,G,J_h\) of \(h,hw,hw^2\). The genuine localized lift
+gives \(S_3G=MF\) and **only**
+\(S_3J_h-MG=k_0\), an arbitrary constant: the first
+difference decays, but the second is only bounded. This
+uses \(U\) and its true head product, not any grade-ten
+\(h\) moment. From \(S_3^2J_h-M^2F=k_0 S_3\) the order of
+\(F\) is at least \(\min(17-2s,14-s)\), \(s=\deg S_3\).
+Eleven poles force \(s=3\) and a nonzero constant
+numerator. A distinct root of \(S_3\) not shared by \(M\)
+would give an \(F\)-zero even with a simple \(J_h\)-pole.
+If \(S_3\) doubles a simple \(M\)-root, \(S_3G=MF\) then
+forces \(H=0,\ G\ne0\) there.
+
+A double root can only be one of the two repeated labels.
+That pair has no pool and costs **two** spare sites, while
+the other pair costs at least one. Thus this is impossible
+unscored and exhausts all three spares scored. If \(S_3\)
+has three distinct roots, the two repeats already exhaust
+the unscored budget. For a scored origin the third root
+is neither zero (simple \(M\), \(H_0\ne0,G_0=0\)) nor
+the affine root \(d\) already counted. It is a distinct
+proper \(D_5\)-root \(x\), and costs the third spare:
+\(S_3\mid M\) in this simple case, so the actual mask
+\(b(M/S_3-w)\) is supported on the roots and literal
+terminal. Test with \((1-X)[S_3/(X-x)][D_5/(X-x)]\);
+the integral is \(R_1(x)\int X(1-X)[D_5/(X-x)]^2\ne0\),
+since the affine remainder term is Jacobi-orthogonal.
+A sole charged living stage would already fit by residues,
+and a sole raw cannot supply the ordinary mask. This is
+a different label from both nonterminal repeats.
+
+In all remaining cases the **whole retained nonterminal
+\(d\)-fibre** is exactly the two indicated reads, even
+if its numerical clock is the unit. The existing
+[localization and exact unit exit](#the-second-repeat-is-physically-at-unit)
+now applies unchanged: the true pure localized at \(d\)
+and literal terminal is excluded by the paid \(b,bC,bw\)
+tests away from the unit (or by the anchored raw kernel
+when one read is raw); at the unit the pinned five-label
+mod-113 calculation uses only the proper \(D_5\)-root and
+the first unit-seeded \(d\)-read. This closes the scoped
+no-spill escape without setting \(k_0=0\).
+
+### Unscored terminal escape with true raw spill
+
+There are two spares, one of which the spill spends.
+Use original \(\tau=u+wS+g,\ T=XD_5,\deg S\le2\),
+and the exact degree-six transforms of the
+[scored raw-spill proof](#scored-twelve-pools-the-genuine-raw-spill-terminal-escape-exit):
+\(SG=TF,\ SJ_h-TG=\Delta/(z-\gamma)\) for nonzero
+defect, zero otherwise. The actual correction lies on
+one anchored raw clock \(\alpha\), the active root
+\(\gamma\) when the defect is nonzero. This uses the
+genuine mixed-\(\sigma\) cancellation of that proof.
+
+**Constant numerator and remaining shapes.** From
+\(S^2J_h-T^2F=\Delta S/(z-\gamma)\) the order of \(F\)
+is at least \(\min(15-2s,13-s)\), \(s=\deg S\).
+Its eleven poles force \(s=2\) and a constant nonzero
+numerator. The effective proper root debit for the
+degree-six divided mask in the
+[unscored twelve-pool proof](#the-actual-degree-six-marker-and-the-two-spill-cases)
+still holds. If \(\Delta=0\), a residual \(S/\gcd(T,S)\)
+root would force an \(F\)-zero even at a simple \(J_h\)-pole.
+So \(S\mid T\); two proper roots would cost two additional
+spares, hence \(S\propto X(X-c)\) with one proper \(c\).
+The spill clock is neither common root, since the actual
+nonterminal read \(T\epsilon-Sw\) there is nonzero.
+
+If \(\Delta\ne0\), an unshared \(S\)-root must be simple
+at \(\gamma\) with \(H_\gamma=0\) (otherwise the displayed
+equation forces an \(F\)-zero). A shared \(\gamma\) is
+impossible from the same actual spill read. A double
+\(S\)-root at a simple \(T\)-root requires \(H=0,G\ne0\)
+by the first residue equation. If proper, it needs at
+least two sites in addition to the spill: a sole living
+site with \(H=0\) has \(G=0\), and a sole raw cannot give
+the effective ordinary mask. The remaining shapes are
+\(X(X-\gamma)\) with unused \(\gamma\), \(X^2\) with unused
+active raw zero, or \(X(X-c)\) with proper \(c\), up to
+nonzero factors. In the double-zero shape, \(H_0=0,G_0\ne0\)
+would take two additional living zero sites off \(P=0\)
+(\(\eta_1=0\)); at \(P(0)=0\) living heads vanish, so an
+unused anchored raw zero spends the second spare.
+Consequently \(\gamma\ne0\) in these shapes.
+
+When \(\Delta\ne0\), both retained weights at \(\gamma\)
+are nonzero by \(kg=0,k(wg)\ne0\). The \(\epsilon,w\)
+columns are independent (charged: \(k\epsilon=H_\gamma\ne0\);
+unused: \(S(\gamma)=0,\ g=T(\gamma)\epsilon\) and
+\(k(\epsilon w)\ne0=k\epsilon^2\)). The localized gauge
+tests make both seeds one. When \(\Delta=0\), there is
+only **one** compared \(g\)-slot and its retained weight
+is zero. Indeed at an active spill label, both nonzero
+weights and independent \(\epsilon,w\) would imply both
+seeds one, unlike heads, and \(kg=k(wg)=0\) would give
+\(g=0\). Dependence also gives \(g=0\) since the sole
+spare at \(c\) precludes an unused active spill root,
+so \(H_\alpha\ne0\) there. With one weight zero, the
+other \(g\)-read vanishes. At an inactive spill label
+the raw rank already gives just one retained spill read.
+A nonzero seed on this uncharged raw is normalized by
+similarity, not by the signed gauge test.
+
+**Which label repeats.** The actual escape-case \(E_6\)
+model verifies the common scalar-silent first-four gate
+(with at least eight nonsilent generic living labels).
+In the zero-defect case an uncharged, zero-seeded fourth
+with nonzero head need not be at a \(P\)-root. Its same
+common-root determinant still forces its own clock to
+be the golden third: this is an unlike seed/head repeat
+at \(\alpha\), with first regular \(g=0\). Other early
+zero-seeded raws satisfy the usual sole-active-root guard.
+Only \(\alpha\) and a proper common \(c\), if any, can
+be nonzero repeats by the census.
+
+If the golden repeat is at \(\alpha\) and \(T(\alpha)\ne0\),
+the actual repeat reads of \(w,g\) are independent
+(two unit-seeded unlike raws in the nonzero-defect case,
+or mandatory \(g=0,w\ne0\) and the uncharged spill in the
+zero-defect case). This includes the silent-fourth
+exception because its third is regular. The genuine
+\(D_i\) zero reads then force all its quadratic-repeat
+and spill coefficients zero, which fails at the genuine
+fresh fifth just as in the scored raw proof. If
+\(T(\alpha)=0\), both repeat members are nonsilent and
+\(g=-S(\alpha)w\) there; the genuine raw-repeat Möbius
+test fails with a fresh sixth. If sixth repeats fifth
+at the only other possible label, its \(3Bv\) equation
+instead has nonzero coefficient \(d(d-1)/(2d-1)\) on
+\(v_f\), the same scored raw-repeat veto. The fifth
+test already rejects \(p_*(d)=0\). This excludes
+the two shapes without a proper common \(c\) as well.
+
+Thus the golden repeat is \(c\) with both reads \(g=0\).
+The same actual three-\(D_i\) calculation as in the
+scored raw proof rules out a \(g\)-read at \(a,b\):
+its affine \(M_g\) would make the nonzero-at-half
+quadratic vanish at the other regular and the two
+fresh fifth/sixth \(g=0\) labels. Fifth/sixth cannot
+repeat that early spill label with \(v=0\), and
+cannot repeat each other in that chronology. With
+\(M_g=0\), fifth must be the spill raw \(d=\alpha\)
+and sixth must repeat it, since any fresh \(g=v=0\)
+read fails the actual \(\Gamma JK\) profile. Both
+seeds are unit; the second can be a living ordinary
+carrier when its \(g\)-read is zero. Only the first
+is required to be raw.
+
+**One paid transport, without dividing by a head factor.**
+Use repeat units \(c=1\) and the scored \(q,v,J,K,p_*\).
+The actual prefix gives \(Bq=v/2,\ B(Cq+Bq)=CBq\)
+and \(3Bv=5\epsilon JK-(2C-I)v+\kappa g\),
+\(\kappa=-5J(d)K(d)/g_d\). Let \(L=S/(X-1)\).
+At sixth \(v_f\ne0,\ Bv_f=0\), and
+\(g_f-g_d=L(d)v_f\); thus \(\kappa L(d)=2d-1\).
+For \(a_0=g_d/(2q(d))\ne0\) this gives
+\(T(d)=g_d d(d-1)/(5K(d))\ne0\).
+
+The genuine \(Bg\) is pure of grade seven, in the
+measured bank (clock-invariant growth by the unlike
+seed/head fibre as above). As in the scored proof the
+ordinary Jacobi test and the two zero reads on the
+proper golden repeat give
+\(Bg=\epsilon R_1T+w(X-1)M_2+\delta e_{19}\).
+The two earlier \(g=0\) regulars give
+\(R_1L+M_2=\mu K\). At fifth \(Bg=0\), and at sixth its
+read is \(B_{fd}g_d\), \(B_{fd}q(d)=v_f/2\). Thus
+\(M_2(d)=-a_0\) and \(\mu=-5a_0/[d(d-1)]\ne0\);
+in particular \(L(d)=2(2d-1)\mu/5\). No division by
+\(L(d)\) or \(2d-1\) has been made.
+
+At the next read \(t\) both repeat/spare charges are
+spent; it is fresh relative to the nonzero prefix
+labels, but may be numerical zero. The actual \(q\)
+commutator gives \(Bv=(t-d)v_t\) there, so
+\(5\epsilon_tJK=(5t-3d-1)v_t\). Here \(v_t\ne0\):
+if \(t,\epsilon_t\ne0\) this follows from \(JK\ne0\);
+at zero the actual origin guard gives \(v_t=w_t\ne0\);
+with zero seed, \(v_t=0\) would give a zero read.
+The two actual taps give \(Bg=[a_0+L(d)(t-d)]v_t\).
+The measured model at \(g=0\) gives instead
+\(\mu[(2t-1)(5t-3d-1)/5-K(t)]v_t\).
+The model minus the actual read, multiplied by
+\(5/(\mu v_t)\), is \(5(t-d)^2\), impossible. This closes the unscored
+true-spill chart without an assumed numerical-zero guard
+outside the actual \(E_6\) model. Other scored/contained
+eleven-pool branches remain separate.
+
+### Unscored contained terminal: no spill or two proper roots
+
+For \(\tau=u+wS\), the genuine decaying degree-six identities
+are \(SG=TF,\ SJ_h=TG\). Eleven poles force degree-two
+\(S\) and a constant nonzero \(F\)-numerator; a residual
+\(S/\gcd(T,S)\) root would demand an \(F\)-zero even
+with a simple \(J_h\)-pole. So \(S\mid T\). Two proper
+roots spend both spares, thus there is no raw spill or
+unused active raw root in that shape. We now use no spill;
+for \(S\) with zero and one proper root this is an extra
+hypothesis, not a consequence of the mask count.
+
+Use the true affine scalar and head advances. The first
+nonsilent read \(a\) is regular by \(Q=X\). Before the
+second nonsilent read, two **distinct head-bearing silent
+fibres** are impossible: \(Q=X(X-a)^2\) has zero input
+at every prior silent donor and at \(a\); both silent
+receivers require its affine error to vanish at their
+clocks, although its signed primitive at \(a\ne0\) is
+nonzero. So there is at most one such fibre. An unlike
+repeat at the second nonsilent label fails the same paired
+primitive. An equal-head repeat gives equal strict row
+actions on \(\epsilon\mathcal P_4,w\), and by scalar
+interpolation on the prior seeded clocks also on
+\(\epsilon\mathcal P_5\). The pooled head-tap difference
+can survive only at that one silent head-bearing fibre,
+so agreement on \(w\) gives agreement on \(Cw\). This is
+equality on the true \(E_5=\epsilon\mathcal P_5+w\mathcal P_1\),
+not full comparison-row equality. The \(AU\) insertion is
+in \(w\mathcal P_1\) and agrees; genuine products through
+grade six agree as scalar/head marks or anchored raw pures
+in \(U\). Thus actual protected \(E_6\) would duplicate.
+The two initial nonsilent labels are distinct regulars.
+
+The two usual common affine-root tests now exclude
+nonzero-head silence before/between/immediately after those
+first two regulars. A first head-zero silent there would
+give a zero or origin-proportional \(E_6\) read by scalar
+interpolation on its nonsilent predecessors and the true
+\(E_5\) advance/product test just given. At an early later
+same-head repeat, with silent predecessors cleared, scalar
+interpolation on literal origin and the prior distinct
+nonsilent donors alone fixes the comparison row; unlike
+early repeats fail the paired primitive. The fourth silent
+case after an exact third Radau uses the two Radau affine
+errors, while after three regulars numerical zero uses
+\(L_b(0)\ne0\). A nonzero-clock zero-seeded raw is sole
+at its \(P\)-root and cannot have a preceding nonsilent
+regular there if the common-root determinant identifies
+that clock. These are the same local signed primitive
+tests as in the unscored twelve-pool gate. A fourth
+head-zero silent is again rejected by \(E_5\) interpolation.
+This gives the golden unlike repeat at a proper mask root
+(any unit-seeded pair off mask would have the same head).
+
+For two proper roots, put \(\Phi=T/R,\ L=S/R\)
+constant. The two signed pooled head moments force every
+active unit-seeded head in a two-read pool to fit.
+So the first regular repeat read fits and its unlike
+partner is a clean living head-zero mask read. The first
+two regulars also fit (a zero-seeded active raw at their
+label would leave only a living head-zero there).
+Literal origin has \(\Phi(0)=0\). The exact quartic
+\(\epsilon\Phi-Lw\) therefore has zero earlier inputs at
+that clean repeat, giving \(\int_0^c\Phi=0\), contrary
+to the [paid quartic veto](#one-actual-forward-quartic-read).
+
+For the zero-plus-proper shape \(S\propto X(X-c)\), the
+golden proper repeat must be \(c\). Its first two unit-
+seeded regulars are off the mask and fit the same
+constant \(L\) for \(\Phi=D_5/(X-c)\), even for a
+retained raw by the actual contained marker. The known
+golden head ratio is the same as in the unscored
+twelve-pool proof; consequently the remainders of
+\(D_5(cX)\) and \((X-1)p_*(X)\) modulo \(X^2-X+1/5\)
+must be proportional. The identical exact determinant
+there has residues \(32,53,28,44,17\) at the split
+prime 113, impossible. This last argument excludes
+the no-spill subcase only; it does not assume that
+a genuine contained raw spill would share its
+early \(E_6\) duplicate-read guard.
+
+**Scoped census consequence.** The ten actual tests
+\(hC^j\mathbf1=0\) for \(0\le j\le9\) imply that either
+all ordinary \(h\)-pools vanish or \(N\ge11\); vanishing
+pools does not mean \(h=0\). The
+[rank-two zero-pool exit](LIVING-FIFTH-ZERO-POOLS.md#exclusion-of-the-rank-two-living-fifth-all-zero-ordinary-pool-case)
+uses these same alignment, invariant-third, living-fifth,
+raw nonunit pole and \((f_5,f_6)=(5,7)\) hypotheses,
+without a scored or terminal-status premise, and excludes
+\(N=0\). The ordinary debit gives \(N\le13\), with
+\(N=13\) necessarily scored. The tracked thirteen- and
+twelve-pool exits then leave exactly \(N=11\) in any
+surviving tableau of this chart. In particular, terminal
+escape without a raw spill, and unscored terminal escape
+with or without spill, are excluded in the **whole stated
+chart**. An unscored survivor would need a contained
+terminal with a genuine raw spill and the zero-plus-proper
+mask. Scored contained-terminal and scored escaping true-
+spill cases at eleven pools remain open here. No claim is
+made about the unrestricted real ERK12 interval.

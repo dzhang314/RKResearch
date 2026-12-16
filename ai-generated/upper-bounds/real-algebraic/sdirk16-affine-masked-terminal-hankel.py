@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Finite regular clocks, singular Hankel cuts and exact mesh-fibre exclusions."""
 from itertools import permutations
+from math import isqrt
 from pathlib import Path
 from runpy import run_path
 
@@ -383,6 +384,102 @@ def third_row_base_locus_sample(u):
     assert min(map(margin,residuals))>Ball.unit//16
     print("Affine rational-second-clock exceptional locus: three nonidentity checks at a=0.")
 
+def primitive_pivot_polys():
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    R, a, *moments = ring("a,m0,m1,m2,m3,m4,m5,m6", QQ)
+    P, X = ring("X", R.to_domain())
+    G = P.ground_new
+    D = a**3-7*a*a+10*a-2
+    S2 = a*a-4*a+2
+    H = (a-3)*(a-2)**2*(a-1)**3
+    cs = 3*S2*D
+    kn = D*(-X**2+4*X-2)-2*G(3*a-5)*(X-1)*(X-G(a))
+    n1, n2 = kn[1,], kn[2,]
+    h = n2-3*D
+    c0, c1 = cs+3*S2*n1/2+S2*h+h, S2*n2-h
+    cn = G(c0)+G(c1)*X
+    b = 2*a-1
+    Q = (X-1)*(X-G(a))*(X-G(b))
+    J = lambda p: P.from_dict({(j+1,): c/(j+1) for (j,), c in p.items()})
+    M = lambda p: sum(c*moments[j] for (j,), c in p.items())
+    assert G(cs)*(J(kn)-kn)+cn*kn == 2*G(H)*Q
+    out = []
+    for T, guard, degree in zip((R.one,a,b), (D,D*S2,S2), (9,8,11)):
+        QT = Q.exquo(X-G(T))
+        delta = lambda p: M((X-G(T))*(J(p)-p))
+        d0,d1,d2 = delta(QT),delta(Q),delta(X*Q)
+        kt = kn.evaluate(X,T)
+        rho = cn*(G(n1+n2*T)+G(n2)*X)-2*G(H)*QT
+        assert -G(cs)*(J(kn)-kn)-G(kt)*cn == (X-G(T))*rho
+        F = kt*d0*(c0*d1+c1*d2)+sum(c*d2**j*d1**(2-j) for (j,),c in rho.items())
+        F = F.exquo(guard)
+        assert F.degree(a) == degree
+        out.append(F)
+    return out
+
+def exclude_singular_primitive(u, linked_data):
+    Ball,one,zero,peval,sep,margin,hull,add,mul,scale,sub,cover,tighten,M,mu = (
+        u[k] for k in ("Ball","one","zero","peval","sep","margin","hull","add","mul",
+                       "scale","sub","cover","tighten","M","mu"))
+    powers = [[one,m,m*m] for m in (M([zero]*j+[one]) for j in range(7))]
+    def enclose(poly):
+        out = [zero]*(poly.degree(poly.ring.gens[0])+1)
+        for (j,*exps), c in poly.items():
+            w = int(c.numerator)*one/int(c.denominator)
+            for i,e in enumerate(exps):
+                w *= powers[i][e]
+            out[j] += w
+        return out
+    cuts = []
+    for ti,(F,count) in enumerate(zip(primitive_pivot_polys(),(7,6,5))):
+        P = enclose(F)
+        sep(P[-1])
+        boxes = cover(P,95)
+        assert len(boxes) == count
+        for ai in boxes:
+            a = tighten(P,ai)
+            assert a is not None
+            for x in (a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,a*a-4*a+2):
+                sep(x)
+            old = (one,a,2*a-one)
+            T = old[ti]
+            QT = hull(old[:ti]+old[ti+1:])
+            K,C,gamma,Q,_,compatibility = linked_data(u,old)
+            k = sep(peval(K,T))
+            delta = lambda p: M(mul([-T,one],mu(p)))
+            d0,d1,d2 = delta(QT),sep(delta(Q)),delta([zero]+Q)
+            y = d2/d1
+            for x in old:
+                sep(y-x)
+            Cy = sep(peval(C,y))
+            lam = gamma*peval(QT,y)-Cy*(K[1]+K[2]*(y+T))
+            assert (Cy*d0-lam*d1/k).contains0()
+            A = [M([zero]*j+QT) for j in range(5)]
+            sep(u["ap"]["det"]([[A[r+c] for c in range(3)] for r in range(3)]))
+            m = [[A[j+1],-A[j]] for j in range(4)]
+            ma = sub(mul(m[1],m[1]),mul(m[0],m[2]))
+            mb = sub(mul(m[1],m[2]),mul(m[0],m[3]))
+            mg = sub(mul(m[2],m[2]),mul(m[1],m[3]))
+            Om = add(mg,scale(mb,-T),scale(ma,T*T))
+            N = sub(mb,scale(ma,T+y))
+            c0,c1,c2 = sub(scale(Om,lam),scale(N,k*Cy))
+            sep(c2)
+            disc = c1*c1-4*c0*c2
+            assert disc.lo > 0
+            sq = Ball(isqrt(disc.lo*Ball.unit),isqrt(disc.hi*Ball.unit)+1)
+            zplus,zminus = (-c1+sq)/(2*c2),(-c1-sq)/(2*c2)
+            sep(zplus-zminus)
+            row = [peval(r,y) for r in compatibility(T)]
+            assert len(row) == 3
+            for z in (zplus,zminus):
+                for x in (*old,y):
+                    sep(z-x)
+                assert peval([c0,c1,c2],z).contains0()
+                cuts.append(peval(row,z))
+    assert len(cuts) == 36 and 4*min(map(margin,cuts)) > Ball.unit
+    print("Affine sole terminal mask / non-old penultimate: D*=0 has 7+6+5 old-parameter boxes and 36 early-row cuts >1/4.")
+
 if __name__=="__main__":
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
@@ -401,5 +498,6 @@ if __name__=="__main__":
         nonold_degeneracies(u)
         mesh_fibres(u)
         third_row_base_locus_sample(u)
+        exclude_singular_primitive(u, linked_data)
     finally:
         Ball.bits,Ball.unit=saved

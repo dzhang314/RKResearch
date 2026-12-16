@@ -10,6 +10,8 @@ The [all-ring separated-head construction](research/rational-sdirk-two-order/uni
 
 The [rational fixed-diagonal construction](research/rational-sdirk-two-order/higher-orders/FAMILIES-AND-COUNTS.md#a-rational-upper-matching-the-quadratic-leading-term) still gives the tighter remainder \(p^2/8+(1/3)p^{3/2}+O(p)\) with diagonal \(1/7\) over characteristic-zero fields. The [diagonal-one paid-field schedules](research/rational-sdirk-two-order/higher-orders/TWO-COLOUR-PAID-FIELDS.md) give \(p^2/8+O(p^{3/2})\) over every paid field and the stated ring classes, with an explicit subleading coefficient there. The all-ring result does not assert that sharper coefficient. The finite table through order 20 is unchanged.
 
+For strict SDIRK with a **nonzero but not necessarily unit** common diagonal, the domain matters. Every nonnilpotent diagonal survives in a fraction field of a prime quotient, so the same \(1/8\) leading constant holds in the unrestricted nonzero-diagonal class over every reduced paid ring. In a nonreduced paid ring the [nilpotent block conversion](research/moenius-nonreduced-sdirk/README.md) gives a different scale: strict SDIRK has \(\Theta(p^{3/2})\) stages by using a nonzero square-zero element. The conversion more generally preserves every rooted output at any prescribed nilpotent diagonal. These bounds are uniform whenever \(p!\) is a unit, not an assertion of unbounded admissible orders in fixed positive characteristic.
+
 ## December 15: stronger DIRK lower bounds
 
 The [three-primitive ERK12 proof](research/erk12-nineteen-aligned-earlier-localized-reconstruction/EIGHT-GROUP-LIVING-FIRST.md)

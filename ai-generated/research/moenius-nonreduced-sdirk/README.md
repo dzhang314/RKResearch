@@ -1,49 +1,31 @@
-# Strict common nonzero diagonal over nonreduced rings
+# Strict common nonzero diagonals over general coefficient rings
 
-**Status:** written proof; not yet Lean-formalized.
+**Status:** the conversions and the domain comparison below are written arguments. They reuse existing stage bounds; they are not new Lean certifications.
 
-Let R be a nonzero commutative unital ring with a nonzero nilpotent,
-and let p! be invertible. Write s_E, s_D, s_S for the minimum stages
-of order at least p with explicit, lower-triangular, and common
-nonzero-diagonal tableaux, respectively. The diagonal in the third
-class is not required to be a unit. Then
-```
-s_D(R,p) <= s_S(R,p) <= 2 s_E(R,p).
-```
-Combining the [localized upper](../moenius-localized-upper/README.md)
-and [triangular lower](../moenius-asymptotic-lower-refinement/README.md)
-bounds gives uniform Theta(p^(3/2)) growth for this SDIRK class,
-where p ranges over admissible orders. The finite upper coefficient is
-10/3 and the asymptotic upper coefficient is 8/3. The lower asymptotic
-coefficient remains sqrt(2)/6. This does not establish an upper
-asymptotic bound for SDIRK over fields or with unit diagonal.
+Let \(R\) be a nonzero commutative unital ring and let \(p!\) be a unit. Write \(s_E,s_D,s_S\) for the minimum stages of order at least \(p\) for explicit, lower-triangular, and common **nonzero**-diagonal tableaux, respectively. The last class allows nonunit diagonals.
 
-## Proof by exact conversion
+- **Nonreduced rings.** A nonzero square-zero diagonal gives \(s_D(R,p)\le s_S(R,p)\le 2s_E(R,p)\), as in the [original proof](https://github.com/dzhang314/RKResearch/blob/16c356ba5d243399f738d41735ac705f7e63fd4e/ai-generated/research/moenius-nonreduced-sdirk/README.md#proof-by-exact-conversion). Thus this full SDIRK class has uniform \(\Theta(p^{3/2})\) growth. The [localized explicit upper](../moenius-localized-upper/README.md) and [finite upper](../moenius-finite-upper-refinement/README.md) give its asymptotic upper coefficient \(8/3\) and finite upper coefficient \(10/3\). The [current triangular lower](../DIRK-LINEAR-WORD-BOUND.md#asymptotic-and-all-order-coefficients) gives the uniform \(s\ge(3646/498^{3/2})p^{3/2}\) and, for \(p\ge2304\), \(s>p^{3/2}/3-p/4\). These strengthen the [historical lower coefficient](../moenius-asymptotic-lower-refinement/README.md) \(\sqrt2/6\).
+- **Reduced rings.** Every nonzero common diagonal is nonnilpotent. The [nonsingular word floor](../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean) after the field reduction below, and the [diagonal-one all-ring construction](../rational-sdirk-two-order/universal-separated-head/README.md), give the sharp leading constant \(1/8\) for the full SDIRK class. In general the same \(1/8\) applies when the common diagonal is *required* to be nonnilpotent but may otherwise be chosen, even if \(R\) is nonreduced. The upper does not prescribe an arbitrary nonnilpotent diagonal.
 
-Choose a nonzero square-zero element gamma. For instance, if u has
-least vanishing power k>=2, take gamma=u^(k-1).
+These comparisons are uniform over admissible \((R,p)\). They do not imply that a fixed positive-characteristic ring supports arbitrarily large \(p\).
 
-Replace each source ERK stage i by two stages (i,1),(i,2), ordered
-lexicographically. Both have diagonal gamma, and both have the original
-coefficients a_ih on completed earlier stages (h,2). In addition,
-stage (i,2) has coefficient -gamma on (i,1).
-For stage (i,1) with i>1 put -gamma on (1,1); the first stage
-(1,1) has only diagonal gamma. Give (i,2) output weight b_i and
-(i,1) output weight zero.
+## Exact conversion for a prescribed nilpotent diagonal
 
-Induct on i, assuming all completed earlier stages have exact source
-tree weights. For every rooted tree, stage (i,1) agrees with source
-stage i modulo (gamma), by induction on tree size. For a child u
-of a rooted tree, the input to the child factor in stage (i,2)
-differs from the source by
-```
-gamma (Phi_u(i,2) - Phi_u(i,1)).
-```
-By the smaller-tree induction on (i,2), the first weight equals the
-source; the second differs by an element of (gamma). Thus the displayed
-difference vanishes, and taking the product over children gives exact
-agreement. The leaf weight is 1. This proves equality of every
-elementary weight, not merely those through order p.
+Let \(\gamma^r=0\), with \(r\ge1\). Given any \(s\)-stage explicit tableau \((A,b)\) over \(R\), the following \(rs\)-stage lower-triangular tableau has common diagonal \(\gamma\) and exactly the same output elementary weights at **every** rooted tree. If \(\gamma\ne0\), this is a strict SDIRK tableau; all exact-order defects of the explicit source are preserved. No paid denominators are needed for the conversion.
+
+Replace stage \(i\) by the consecutive block \((i,1),\ldots,(i,r)\). Every row in this block reads \(a_{ij}\) from the last copy \((j,r)\) of each earlier block \(j<i\). Inside its own block it has diagonal \(\gamma\) and, for \(k>1\), the one predecessor tap \(-\gamma\) into \((i,k-1)\). Give only the last copy \((i,r)\) the output weight \(b_i\).
+
+For each rooted tree \(t\), copy \(k\) has stage elementary weight equal to its explicit model modulo the ideal \((\gamma^k)\). The leaf is immediate. For a child \(u\) of \(t\), the induction hypothesis gives exact earlier-block inputs because their last copies have paid the ideal \((\gamma^r)=0\). At \(k=1\) the internal child read is a multiple of \(\gamma\). At \(k>1\) it is the difference of the two consecutive same-block child weights times \(\gamma\); the difference lies in \((\gamma^{k-1})\), since both child weights agree with the same source value modulo that ideal. Thus each child factor is correct modulo \((\gamma^k)\), and so is their product. This proves the simultaneous assertion at all stages by induction on tree size. The last copy is exact, proving the weighted claim.
+
+Taking any nonzero nilpotent's last nonzero power gives a prescribed nonzero square-zero element for the nonreduced-ring upper. More generally the same argument gives the bound \(r s_E(R,p)\) at an already prescribed nilpotent diagonal of exponent \(r\).
+
+## A nonnilpotent diagonal retains the nonsingular floor
+
+For a nonnilpotent common diagonal \(\gamma\), choose a prime ideal \(\mathfrak p\) disjoint from \(1,\gamma,\gamma^2,\ldots\), and take the fraction field of \(R/\mathfrak p\). The coefficient map preserves the lower-triangular shape and every cleared ordinary condition, and sends \(\gamma\) to a nonzero element of the field. Ordinary order supplies the word-order tests there. The field nonsingular floor gives
+\[
+                s\ \ge\ \left\lfloor\frac{(p+1)^2+4}{8}\right\rfloor .
+\]
+No residue field of \(R\) was assumed to retain \(\gamma\): a nonnilpotent nonunit can belong to every maximal ideal. In a reduced ring this argument applies to every admissible nonzero common diagonal, so the diagonal-one upper has the matching leading term for the full class.
 
 ## A simplifying-assumption obstruction over reduced rings
 

@@ -123,8 +123,8 @@ private theorem mul_reflected_succ {ρ : Type*}
 
 /-- On the actual reflected ladder, both leading degrees cancel
 before changing basis. This includes the constant row j=0. -/
-private theorem reflected_newton_front [CharZero K] (γ : K)
-    (j : Fin a) (k : Fin (a+1)) (touch : j.val ≤ k.val) :
+private theorem reflected_newton_front (γ : K)
+    (paid : ∀ k, 0<k → k≤a → (k : K) ≠ 0) (j : Fin a) (k : Fin (a+1)) (touch : j.val ≤ k.val) :
     (show Matrix (Fin a) (Fin (a+1)) K from
       reverseFrame (reflectedSite (a:=a) γ) * reflectedTarget (K:=K) a -
         newtonAdjoint γ (reflectedSite γ)) j k = 0 := by
@@ -167,8 +167,8 @@ private theorem reflected_newton_front [CharZero K] (γ : K)
           -(((j.val+1 : ℕ) : K)*(1-((j.val+1 : ℕ) : K)*γ)) := by
         simpa only [Nat.add_sub_cancel] using reverseNodal_second (a:=a) γ (j.val+1) j.isLt (by omega)
       rw [eq, leq, htop, show x=reflectedSite γ from rfl, hc0, hc1]
-      have h0 : (j.val : K) ≠ 0 := Nat.cast_ne_zero.mpr (by omega)
-      have h1 : ((j.val+1 : ℕ) : K) ≠ 0 := Nat.cast_ne_zero.mpr (by omega)
+      have h0 : (j.val : K) ≠ 0 := paid _ (by omega) j.isLt.le
+      have h1 : ((j.val+1 : ℕ) : K) ≠ 0 := paid _ (by omega) j.isLt
       field_simp [h0,h1]
       simp only [Nat.cast_add, Nat.cast_one]
       ring
@@ -235,8 +235,8 @@ private theorem newtonAdjoint_reads (γ : K) (w c : η ⊕ Fin a → K) :
 power-basis banks expected by the ordinary rooted-order theorem.
 The second bank has the strict lower-degree cap because the
 reflected physical ladder cancels both leading degrees. -/
-theorem exists_reflected_power_adjoints [CharZero K] [Fintype η] [DecidableEq η]
-    (γ : K) (w c : η ⊕ Fin a → K)
+theorem exists_reflected_power_adjoints_of_paid_casts [Fintype η] [DecidableEq η]
+    (γ : K) (paid : ∀ k, 0<k → k≤a → (k : K) ≠ 0) (w c : η ⊕ Fin a → K)
     (knots : c ∘ Sum.inr = reflectedSite γ)
     (S : Matrix (η ⊕ Fin a) (η ⊕ Fin a) K)
     (solve : reverseRows w c * S = reverseStrictTarget w c) :
@@ -279,9 +279,21 @@ theorem exists_reflected_power_adjoints [CharZero K] [Fintype η] [DecidableEq �
     · have z : ((N*R-Q) : Matrix (Fin a) (Fin (a+1)) K) l k = 0 := by
         dsimp only [N, R, Q, x]
         rw [knots]
-        exact reflected_newton_front γ l k (by omega)
+        exact reflected_newton_front γ paid l k (by omega)
       exact mul_eq_zero.mpr (Or.inr z)
   · change G+(R-G)=R
     abel
+
+theorem exists_reflected_power_adjoints [CharZero K] [Fintype η] [DecidableEq η]
+    (γ : K) (w c : η ⊕ Fin a → K)
+    (knots : c ∘ Sum.inr = reflectedSite γ)
+    (S : Matrix (η ⊕ Fin a) (η ⊕ Fin a) K)
+    (solve : reverseRows w c * S = reverseStrictTarget w c) :
+    ∃ G H : Matrix (Fin a) (Fin (a+1)) K,
+      momentRows a w c * (γ • 1 + S) = G * momentRows (a+1) w c ∧
+      (∀ j k, j.val+1 < k.val → G j k = 0) ∧
+      (∀ j k, j.val ≤ k.val → H j k = 0) ∧ G+H = reflectedTarget a :=
+  exists_reflected_power_adjoints_of_paid_casts γ (fun _ positive _ => Nat.cast_ne_zero.mpr positive.ne')
+    w c knots S solve
 
 end RKResearch.Certified.NewtonTail

@@ -624,6 +624,10 @@ zero in the ring.
 
 ## The output weight mask at width twenty
 
+The [sparse-output cubic verifier](DIRK14-SPARSE-OUTPUT-CUBIC-VERIFIER.md)
+uses this same word seam to reduce full order verification when at
+least eight output weights vanish.
+
 Assume full rooted order fourteen and the two exact middle seams.
 Let \(B\coloneqq\operatorname{diag}(\mathbf b)\) and \(D\coloneqq\ker B\),
 and write \(z\coloneqq\dim D\), \(d\coloneqq\dim(D\cap F_6^+)\).

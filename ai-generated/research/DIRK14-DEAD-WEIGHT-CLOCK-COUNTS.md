@@ -9481,3 +9481,206 @@ Outside their union and the two initial exception
 sets, all late inventories have been excluded.
 No fresh replay or numerical interval assumption on
 \(\xi\) is needed.
+
+
+## 18. Six shared proper labels without a dead zero
+
+In real ordinary width-twenty DIRK14, assume twelve dead weights,
+a live literal origin, and exactly six dead numerical labels,
+all six proper Lobatto clocks. Neither endpoint has a dead copy.
+This is not the [six-shared chart with a dead zero](DIRK14-SIX-SHARED-THREE-EXTRAS.md)
+or a chart with an exterior label. The first proper live row
+is at least eight. At physical eight, its only possible
+repeat is a copy of its own clock \(a\) at physical seven.
+Both diagonals at seven and eight are then zero, and the
+first seven rows with actual output \(\beta=e_8^{\mathsf T}A\)
+form an ordinary order-seven tableau of span \(a\) with
+\(D(1),D(2)\). The local conditions admit exact real examples;
+the actual width-twenty case also has the global slack of §18.3.
+Neither this chart nor unrestricted width twenty is excluded.
+
+### 18.1. The actual current-clock repeat
+
+The live scalar rule is pinned. Put \(S\) for its six
+proper labels, \(D=S\setminus\{a\}\), \(P=P_S\),
+\(P_D=\prod_D(X-x)\), and \(H=XP\). Since the live
+row at \(a\) has true \(F_7^+\) zero there, its actual pooled
+scalar taps on \(T=\{0\}\cup S\) are
+\(\omega_x=JL_x(a)\) for the degree-six cardinals. All proper
+weights are nonzero, so all six proper labels occur through
+\(a\). Thus \(i_a\ge7\), and through physical eight there
+can be only one repeat. The true
+\(\mathfrak w=\beta A-\beta(aI-C)\) has scalar pools
+\(\kappa/H'(x)\) by six moments and kills pures through five.
+When the current \(a\) is unique, its diagonal is the
+nonzero \(\omega_a\) and \(\kappa=\omega_a^2 H'(a)\).
+At physical seven the singleton cubic cofactor and
+unmasked definite \(x(x-a)\) Gram of §17.2 exclude it.
+At eight a repeat \(\tau\in D\) is also impossible by
+the same §17.2 masked determinant
+\((5(\tau/a)^2-5\tau/a+1)/3600\) (all proper ratios reduce
+to 1 over \(5\)) and the zero-cubic-pool aligned fourth
+argument. No exterior-clock assumption is used in those
+local tests.
+
+Suppose instead \(a\) occurs at an earlier \(j<8\).
+The actual diagonal \(\delta=A_{88}\) satisfies
+\(\beta_j+\delta=\omega_a\), and
+\(\mathfrak w_8=\delta^2\), not necessarily the whole pool.
+The literal and current cubic reads vanish; the
+four true \(\beta C^k d\) moments of \(d=\Delta X^2\)
+give pools \(M(x)/P'(x)\) on \(S\), with \(M=A_0+A_1X\).
+
+* If \(\kappa\ne0\), the true \(\mathfrak w(C-a)C^j d\)
+  for \(j=0,1\) give
+  \(\sum_D x^j M(x)/[\omega_x H'(x)P_D'(x)]=0\).
+  The two-by-two determinant is nonzero in all six actual
+  receiver roles. Then \(M=0\), and the first proper
+  cube is the only axis, at the earlier \(a\).
+  Its raw \(\beta,\mathfrak w\) taps are both zero.
+  The full aligned fourth Gram on \(D\) of §17.2 kills
+  all singleton fourth reads. At the first other
+  proper \(v\) (physical three), \(Ad=0\) kills
+  the sole nonzero-clock predecessor tap, forcing
+  \(d_v=v^3/6\ne0\), impossible.
+* If \(\kappa=0,\delta\ne0\), the only raw
+  \(\mathfrak w\) reads are at the paired \(a\), with
+  earlier read \(-\delta^2\). The earlier cube must
+  vanish, so \(M(a)=0\). The actual rooted square
+  \(\beta d^2=0\) would now give
+  \(\sum_D1/(\omega_xP_D'(x)^2)=0\), excluded by the
+  six exact square guards.
+
+Hence \(\delta=\kappa=0\), and the actual row
+\(\mathfrak w\) is zero. The true forward seventh
+cleanliness and zero current diagonal give local ordinary
+order seven on the first seven rows with output \(\beta\),
+and \(\mathfrak w=0\) gives its \(D(1)\).
+The last nonzero local weight at a clock \(c_i\ne a\)
+would have reverse quadratic read
+\((a-c_i)^2\beta_i/2\ne0\) by the actual last diagonal.
+More generally a nonzero reverse quadratic anywhere
+pairs against local \(E_4^+\), giving \(\dim E_4^+\le6\).
+But \(d,Cd\) are independent (the affine cubic cofactor
+has at most one root). The five scalar dimensions
+intersect the fourth pures in at most the line
+\[
+                p_*(x)=x(35x^3-60ax^2+30a^2x-4a^3)
+\]
+by the literal origin and the three actual scalar
+moments. The rank cap would force
+\(p_*\in\operatorname{span}(d,Cd)=F_4\).
+Thus the quadratic interpolating
+\(R(x)=\omega_xP'(x)p_*(x)\) on \(S\) must be an affine
+multiple of \(M\); its degree bound follows from those
+same cofactor moments. The resulting homogeneous
+equation \(R_2A_0^2-R_1A_0A_1+R_0A_1^2=0\) has
+nonzero resultant with the actual square
+\(\sum_S M(x)^2/[\omega_xP'(x)^2]=0\) in every role.
+Therefore the actual local reverse quadratic is zero.
+The last local row is at \(a\) with diagonal zero
+by \(D(1),D(2)\) and the nonzero proper weights.
+Also \(M(a)\ne0\) by the exact masked square, so the
+same-clock cubic contrast at rows seven and eight is nonzero.
+
+### 18.2. An exact isolated order-seven construction
+
+This construction satisfies the local residual only;
+it does not give a width-twenty tableau. Let \(a\)
+be the second-largest proper node. Order the local clocks
+as zero, the other five proper nodes in increasing
+order, then \(a\), and use output \(\beta_x=\omega_x\).
+The square form in \(A_0,A_1\) has determinant strictly
+between \(-211000000000\) and \(-210000000000\) by rational
+root intervals. Choose a real null line that does not
+vanish at \(u=c_2\), and scale \(M\) so
+\(d_u=M(u)/[\omega_uP'(u)]=u^3/6\). Set \(d(0)=0\)
+and use the same cofactor on every proper node.
+This is an exact prescription in the ordered real roots
+and one quadratic root.
+
+With first row zero and last diagonal zero, solve
+\(A\mathbf1=c,\ Ac=c^2/2,\ Ac^2=c^3/3+d\)
+rowwise on the first three available columns (on row
+two the anchored \(d_u\) makes the third equality hold).
+Now correct the last two rows on the first six columns
+so \(\beta A=\beta(a-C)\) and
+\(\beta CA=\beta(a^2-C^2)/2\). The two residual rows
+kill \(1,c,c^2\) by quadrature and the \(d\)-moments,
+and vanish in column seven. Distinct last clocks
+and nonzero weights give a two-by-two solve that
+preserves the three forward row moments.
+
+A rank-one move on rows \(4,6,7\), columns \(1{:}4\),
+sets \(\beta C^2 A c^3=a^7/28\). Choose its column to
+kill \(\beta,\beta C\) and have \(\beta C^2\) read one;
+choose its row to kill \(1,c,c^2\) and have \(c^3\)
+read one. These are 3-node and 4-node cofactors.
+This is the only remaining single-\(A\) moment
+\(\beta C^j A c^k\), \(j+k\le5\): use \(D(2)\) when
+\(j\le1\), and \(C(2)\) and the paid \(d\)-moments
+when \(k\le2\). Another rank-one move, on the last
+three rows and first five columns, sets
+\(\beta C^2 A d=0\). Use the same weighted-column
+conditions and the 5-node row cofactor killing
+\(1,c,c^2,c^3\). Its read on \(d\) is nonzero:
+\(\sum_{x\in U}M(x)/[\omega_xP'(x)xP_U'(x)]\)
+for the four proper clocks \(U\) in its support
+has no common projective root with \(\beta d^2=0\)
+by the 30-role guard. Both moves preserve
+triangularity and the last zero diagonal.
+
+For ordinary order seven, expand each rooted stage profile
+around its scalar polynomial. With exact \(C(2)\)
+every pure insertion has grade at least three.
+Two insertions can only give \(d^2\) at grade six.
+For a single insertion, shift each outer
+\(A\) preceded by at most one \(C\) through the
+two \(D(2)\) rows. If an \(A\) remains, the grade
+limit leaves only \(\beta C^2 A d\); otherwise
+the corresponding one-\(A\) moment kills the insertion.
+Together with \(\beta d^2=0\), this proves every rooted
+condition through seven. The scalar hull \(XP_S\) has
+nonzero integral to \(a\), since \(J(XP_S)(a)=-J^2Q(a)\)
+for \(Q=X P_D\), checked below. Thus the order is exactly
+seven. Appending its output as the eighth zero-diagonal
+row gives full leading \(E_6\) rank eight (seven scalar
+powers and the cubic contrast). The construction only shows
+that the current local bank is not itself an obstruction.
+
+### 18.3. A real global two-row cut
+
+Use the actual \(P_0=1{:}19\) and
+[the strict eighth-grade rank notation](DIRK14-STRICT-EIGHTH-RANK.md).
+Then \(Z=M_5\oplus w\mathcal P_4(C)\oplus\mathbb R e_1
+\subset\operatorname{Ann}F_8^{P_0}\).
+The actual \(e_8,\beta\) annihilate
+\(L=CA-AC-A^2\): \(e_8^{\mathsf T}L=0\) by local
+\(D(1)\), and \(\beta L=0\) by both local adjoint
+identities, which extend by support and triangularity.
+
+They are independent modulo \(Z\). The true seventh
+\(\Delta Q\), \(Q=X P_D\), has strict-prefix read
+\(-JQ(C)\mathbf1\), since its sole old marked input
+is at the last explicit row. Hence
+\(\beta\Delta Q=-\sum_S\omega_xJQ(x)=-8J^2Q(a)/7\ne0\),
+using the scalar rule after subtracting \((X-a)Q/7\).
+Both \(Z\) and the live \(e_8\) kill this pure.
+Also \(X\) times the degree-five monic Jacobi polynomial
+for \(x(1-x)\,dx\) is killed by \(Z\) and has nonzero
+\(e_8\) read. Thus the actual
+\(\operatorname{Ann}(LE_6^{P_0})/Z\) has rank at least two:
+\[
+                         r_8-r_6+\nu_6\ge8 .
+\]
+This is a necessary global restriction, not a contradiction.
+
+The [shared-helper exact replay](dirk14-six-proper-current-repeat-replay.py)
+checks counts \([6,6,6,6,6,6,30]\) with products
+\([33,104,397,570,1028,939,244]\) at \(1237\) and
+\([21935,65546,98588,71068,38212,10991,56018]\) at \(100279\)
+in proof order: cardinal, masked cubic determinant,
+masked square, Jacobi factor/square resultant,
+global Jacobi read, \(J^2Q(a)\), and local final cofactor.
+These use the existing monic ordered-root split-place
+lift; rational intervals only certify the local sign.

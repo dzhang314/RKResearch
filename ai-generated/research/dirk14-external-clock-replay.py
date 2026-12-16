@@ -379,11 +379,7 @@ def check_reverse_unit(p,R):
 
 
 
-def check_mixed_final(p,R):
-    """Declared homogeneous gates for the actual two late raw orders."""
-    assert p==100279
-    I,hull,ev,card,J,det,_,_=helpers(p,R)
-
+def binary_ops(p):
     def add(F,G):
         H=[0]*max(len(F),len(G))
         for i,a in enumerate(F): H[i]+=a
@@ -404,6 +400,16 @@ def check_mixed_final(p,R):
             v=add(mul(M[1][j],M[2][k]),sc(mul(M[1][k],M[2][j]),-1))
             d=add(d,mul(M[0][i],v))
         return d
+
+    return add,mul,sc,det3
+
+
+def check_mixed_final(p,R,extra=None):
+    """Declared homogeneous gates for the actual two late raw orders."""
+    assert p==100279
+    I,hull,ev,card,J,det,_,_=helpers(p,R)
+
+    add,mul,sc,det3=binary_ops(p)
 
     results=[1,1,1]
     cases=0
@@ -427,6 +433,8 @@ def check_mixed_final(p,R):
             common=det3([[f[x],sc(f[x],x),
                           add(sc(Jf[x],G[t]),sc(Jf[t],-G[x]))] for x in U])
             assert len(common)==4
+            if extra is not None:
+                extra(r,omit,S,T,G,W,PD,JP,t,U,f,common)
 
             noncyc=sc(binary_linprod(U,p),total)
             late_proper_first=[0,0]
@@ -463,8 +471,203 @@ def check_mixed_final(p,R):
     print("exterior unit mixed final gates:",p,cases,results)
 
 
+def check_exterior_two_receiver():
+    """Pinned proper roles; remove the exterior by homogeneous elimination."""
+    p=100279
+    proper=[26138,39768,49844,50436,60512,74142]
+    I,hull,ev,card,J,det,_,_=helpers(p,proper)
+    add2,mul,sc,_=binary_ops(p)
+    def add(*polys):
+        result=[]
+        for seq in polys:result=add2(result,seq)
+        return result
+    linprod=lambda roots:binary_linprod(roots,p)
+    resultant=lambda a,b:binary_resultant(a,b,det)
+    inv=ip=I
+    scale=sc
+    prime=p
+    def power_moment(k,x):return pow(x,k+1,p)*I(k+1)%p
+    def taps(labels,rhs):
+        return {x:sum(a*b for a,b in zip(card(labels,x),rhs))*I(x)%p for x in labels}
+
+    def pi(k,x):return power_moment(k,x)
+    def solve(P,rhs):return {x:sum(a*b for a,b in zip(card(P,x),rhs))*I(x) for x in P}
+    def ny(row,dd):return sum(a*x*dd[x] for x,a in row.items())
+
+    F=[]
+    def trim(a):
+     a=[i%p for i in a]
+     while a and a[-1]==0:a.pop()
+     return a
+    def padd(a,b):
+     return trim([(a[i] if i<len(a) else 0)+(b[i] if i<len(b) else 0) for i in range(max(len(a),len(b)))])
+    def pmul(a,b):
+     q=[0]*(len(a)+len(b)-1)
+     for i,x in enumerate(a):
+      for j,y in enumerate(b):q[i+j]+=x*y
+     return trim(q)
+    def divrem(a,b):
+     a=trim(a);q=[0]*max(0,len(a)-len(b)+1);i=ip(b[-1])
+     while len(a)>=len(b):
+      k=len(a)-len(b);v=a[-1]*i%p;q[k]=v
+      for j,c in enumerate(b):a[j+k]-=v*c
+      a=trim(a)
+     return trim(q),a
+    def prem(a):
+     return divrem(a,F)[1]
+    class BadUnit(Exception): pass
+    class E:
+     def __init__(self,x):
+      if isinstance(x,E):self.a=x.a
+      elif isinstance(x,list):self.a=prem(x)
+      else:self.a=trim([x])
+     def __add__(self,b):return E(padd(self.a,E(b).a))
+     __radd__=__add__
+     def __neg__(self):return E([-x for x in self.a])
+     def __sub__(self,b):return self+-E(b)
+     def __rsub__(self,b):return E(b)+-self
+     def __mul__(self,b):return E(pmul(self.a,E(b).a))
+     __rmul__=__mul__
+     def inv(self):
+      a,b=F,self.a;m,n=[],[1]
+      while b:
+       q,r=divrem(a,b);a,b=b,r;m,n=n,padd(m,[-x for x in pmul(q,n)])
+      if len(a)!=1:raise BadUnit(a)
+      return E([x*ip(a[0]) for x in m])
+     def __truediv__(self,b):return self*E(b).inv()
+     def __rtruediv__(self,b):return E(b)*self.inv()
+
+    def sole_cubic(S,V,u,v,w):
+        """The actual third proper Nd residual, cleared by (v-h)(w-h)^2."""
+        values = {x:ev(V,x) for x in S}
+        d_u = u**3*inv(6)%prime
+        def cleared(h):
+            d = {x:d_u*values[x]*inv(values[u])*(u-h)*inv(x-h)%prime for x in S}
+            row_v = taps((u,v),[power_moment(1,v),power_moment(2,v)+d[v]])
+            e_v = (sum(a*x**3 for x,a in row_v.items())-power_moment(3,v))*inv(d[v])
+            z_v = sum(a*d[x] for x,a in row_v.items())*inv(d[v])
+            e_w = (3*u*inv(2)+(e_v-3*u*inv(2))*(w-u)*inv(v-u))%prime
+            z_w = (u*inv(2)+(z_v-u*inv(2))*(w-u)*inv(v-u))%prime
+            row_w = taps((u,v,w),[power_moment(1,w),power_moment(2,w)+d[w],
+                                 power_moment(3,w)+e_w*d[w]])
+            return (sum(a*d[x] for x,a in row_w.items())-z_w*d[w])*(v-h)*(w-h)**2%prime
+        samples = (0,1,2,3)
+        result = add(*(scale(card(samples,h),cleared(h)) for h in samples))
+        assert result[3] and ev(result,4)==cleared(4)
+        return result
+
+    live=[0,*proper,1]
+    gP={x:J(card(live,x),1)*prod(x-y for y in live if x!=y)%p for x in proper}
+    assert all(gP.values())
+
+    def two_receiver(r,s,S):
+        T=[0,*S]
+        ratio=gP[r]*s*I(gP[s]*r)%p
+        Lr,Ls=[card([*T,r,s],y) for y in (r,s)]
+        d0r,d0s=J(Lr,s),J(Ls,s)
+        d1r,d1s=J(Lr,r),J(Ls,r)
+        def bridge(f):
+            fr,fs=ev(f,r),ev(f,s)
+            A=(J(f,s)-d0r*fr-d0s*fs)%p
+            B=(J(f,r)-d1r*fr-d1s*fs)%p
+            return [(s*A-r*ratio*B)%p,(-A+ratio*B)%p]
+        return bridge
+
+    counts=[0]*8
+    receipt=[1]*8
+    def record(i,value):
+        assert value%p,(i,value)
+        receipt[i]=receipt[i]*value%p
+        counts[i]+=1
+
+    def mixed(r,s,S,T,G,W,PD,JP,t,U,f,common):
+        nonlocal F
+
+        for u,v in permutations(U,2):
+            h0=2*u**3*W[u]*PD(u)*(v-u*I(2))%p
+            h1=v**3*(v-2*u)*W[v]*PD(v)%p
+            record(0,resultant(common,add(sc([1,v],h0),sc([1,u],h1))))
+        for u,v,w in permutations(S,3):
+            if t not in (u,v):continue
+            L=(u,v,w)
+            prodT=lambda y:prod(y-z for z in L if y!=z)
+            K=hull([0,*L])
+            q=-v**3*(v-2*u)*I(2*u**3*(v-u*I(2)))%p
+            a=(J(K,u)*I(prodT(u))+J(K,v)*I(q*prodT(v)))%p
+            b=J(K,w)*I(prodT(w))%p
+            k=v if t==u else u
+            c=b*I(W[k]*PD(k)*(q if t==u else 1))%p
+            a=a*I(W[w]*PD(w))%p
+            record(1,resultant(common,add(sc([1,w],a),sc([1,k],c))))
+        K=hull([0,*U])
+        g=[0,0,0]
+        for x in U:
+            g=add(g,sc(linprod([y for y in U if y!=x]),W[x]*(x-t)*J(K,x)))
+        record(2,resultant(common,g))
+        F=common[::-1];Z=E([0,1])
+        record(3,common[0])
+        for u,v,w in permutations(S,3):
+            if t not in (u,v,w):continue
+            L=(u,v,w)
+            K=hull([0,*L])
+            Jt={x:J(K,x)*ip(prod(x-y for y in L if y!=x))%p for x in L}
+            dbar={x:(Z+x)*ip(W[x]*PD(x)) for x in L if x!=t}
+            dbar[t]=-Jt[t]/sum(Jt[x]/h for x,h in dbar.items())
+            du=u**3*ip(6)%p
+            d0={x:du*dbar[x]/dbar[u]*u*ip(x) for x in L}
+            a_u={u:E(u*ip(2))}
+            a_v=solve((u,v),[E(pi(1,v)),pi(2,v)+d0[v]])
+            Ev=(sum(a*x**3 for x,a in a_v.items())-pi(3,v))/d0[v]
+            Ef=lambda x:3*u*ip(2)+(x-u)*(Ev-3*u*ip(2))*ip(v-u)
+            a_w=solve(L,[E(pi(1,w)),pi(2,w)+d0[w],pi(3,w)+Ef(w)*d0[w]])
+            a_0=solve(L,[E(0),E(1),Ef(0)])
+            ground=ny(a_0,d0)-sum(ev(card(L,x),0)*ny(a,d0)/d0[x]
+                                  for x,a in zip(L,(a_u,a_v,a_w)))
+            ground.inv()  # denominator-free norm must be a unit
+            # determinant of multiplication in the cubic quotient
+            cols=[(ground*E([0]*i+[1])).a+[0]*3 for i in range(3)]
+            norm=det([[col[i] for col in cols] for i in range(3)])
+            assert norm
+            record(4,norm)
+
+        bridge=two_receiver(r,s,S)
+        f0=[add(*(sc(card(T,x),f[x][k]) for x in U)) for k in range(2)]
+        D=[[0,0] for _ in range(3)]
+        for x in U:
+            other=[y for y in U if y!=x]
+            hp=mul([other[0],-1],[other[1],-1])
+            for j,v in enumerate(hp):
+                D[j]=add(D[j],sc(f[x],v*JP[t][x]))
+        for y in S:
+            l0,l1=map(list,zip(*(bridge(mul(poly,[-y,1])) for poly in f0)))
+            E3=add(mul(D[0],mul(l1,l1)),sc(mul(D[1],mul(l0,l1)),-1))
+            E3=add(E3,mul(D[2],mul(l0,l0)))
+            assert len(common)==len(E3)==4
+            record(7,resultant(common,E3))
+
+    check_mixed_final(p,proper,extra=mixed)
+    for r,s in permutations(proper,2):
+        S=[x for x in proper if x not in (r,s)]
+        bridge=two_receiver(r,s,S)
+        V=[0,-r**3,6*r*r,-10*r,5]
+        values={x:ev(V,x) for x in S}
+        assert all(values.values())
+        gates=[bridge(mul(V,hull(pair))) for pair in combinations(S,2)]
+        for u,v in permutations(S,2):
+            record(5,v-u*I(2)+v**3*(v-2*u)*values[u]*I(2*u**3*values[v]))
+        for u,v,w,x in permutations(S):
+            cubic=sole_cubic(S,V,u,v,w)
+            for l0,l1 in gates:
+                record(6,sum(c*(-l0)**i*l1**(3-i) for i,c in enumerate(cubic)))
+    assert counts==[720,1440,120,120,2160,360,4320,480]
+    assert receipt==[92741,78021,486,38723,6579,10876,28792,68155]
+    print("exterior early and two-receiver masks:",p,counts,receipt,flush=True)
+
 if __name__=="__main__":
     import sys
+    if sys.argv[1:]==["--exterior-two-receiver"]:
+        check_exterior_two_receiver()
+        raise SystemExit(0)
     if sys.argv[1:]==["--reverse-unit"]:
         for p,R in ((1237,[184,435,507,731,803,1054]),
                     (100279,[26138,39768,49844,50436,60512,74142])):

@@ -8699,11 +8699,14 @@ with the seven nonterminal live labels, as in the
 In the chart \(m=5,e=4\) **without a dead numerical zero**,
 write \(\lambda\) for the sole exterior dead label. The first
 proper live row is at least physical nine for all \(\lambda\),
-and at least eleven outside a finite algebraic set of
-\(\lambda\) not containing \(1\). A dead numerical unit is
-not the literal live terminal; its specialization is excluded
-in §§17.4–6. The finite exceptions are not asserted infeasible,
-and this is not a new unrestricted stage bound.
+but §17.7 excludes every placement with first proper live
+at least eleven and second proper live at least thirteen.
+Thus the remaining finite candidates have first index nine
+or ten, or adjacent proper receivers at eleven and twelve.
+A dead numerical unit is not the literal live terminal;
+its specialization is excluded in §§17.4–6. The finite
+candidates are not asserted feasible, and this is not a new
+unrestricted stage bound.
 
 ### 17.1. Actual exterior columns and physical availability
 
@@ -9406,81 +9409,179 @@ stage interval.
 
 ### 17.7. Only finitely many exterior clocks can survive
 
-The same real width-twenty \(m=5,e=4\) clock chart, with twelve
-dead output weights, a live literal origin and no dead
-numerical zero, admits at most finitely many algebraic
-values of \(\lambda\). This is not a classification or
-exclusion of those candidates, which do not include \(1\).
-The live Lobatto labels remain fixed; \(\lambda\) is not a
-quadrature parameter.
+In the same chart, **\(i_a\ge11,\ i_b\ge13\) is impossible
+for every exterior \(\lambda\)**, where \(i_a,i_b\) are the
+first two proper live indices. Thus a candidate must have
+\(i_a=9,10\) or \((i_a,i_b)=(11,12)\). The finite
+first-eleven and adjacency guards in §§17.3–4 still apply;
+they do not classify or exclude those exceptional values.
+The previous [finite-only proof](https://github.com/dzhang314/RKResearch/blob/13934c2cdc67230fb8db3996f8fe558f10069df4/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#177-only-finitely-many-exterior-clocks-can-survive)
+remains pinned.
 
-Discard the finite first-eleven exceptions of §17.3 and
-the at most fifteen adjacency candidates of §17.4. Then
-\(i_b\ge13\), with at most two late dead rows. In the
-reflected crop every late exterior row has zero seed at
-\(\xi=1-\lambda\), even when it shares numerical zero
-with the literal origin. The six seeded scalar cardinals,
-both true local rank caps and their paid \(\beta,\mathfrak w\)
-tests are therefore unchanged. No late exterior uses the
-same proper-suffix exclusion of §17.5. For every remaining
-case use the same four proper measured labels \(S\).
+**Which local cases are unchanged.** Keep \(r,s,S,\xi,H\)
+from §17.4. The six seeded cardinals in the strict reverse
+crop do not depend on \(\xi\): a late exterior has seed zero,
+even at the literal origin's clock. No late exterior uses
+§17.5 directly. If there is one with all proper raw cubes
+zero, \((Y-\xi)d\) gives the same four independent raw-zero
+sixths from \(V_r\); two extras would leave an impossible
+sixth-clean zero-seed row. A silent exterior and active
+proper copy give the same masked \(Jf(t)\) obstruction for
+nonzero pools. At zero pools the passive eigenline, if
+present, is the spare axis; in the rank-three no-eigenline
+case the raw-zero sixth space is \((Y-\xi)z\mathcal P_2\), with the same two moments from
+the true fifths \((Y-\xi)z,Y(Y-\xi)z\). The typed 1260
+test has no new seeded role. Both active with all pools
+zero still give the two true fourth axes. It remains to
+consider just one active exterior, or the mixed active
+two-raw nonzero-pool case.
 
-If no proper raw cube is active, at least one exterior
-cube is active by the unmasked definite cubic trace.
-Use \((Y-\xi)d\) in the four-direction sixth test of §17.5;
-it has the same scalar shape \(V_r\) and is raw-zero.
-Thus two extras still force an impossible sixth-clean
-zero-seed row. A silent exterior with an active proper
-copy has the same proper cubic pool and the same \(Jf(t)\)
-test when the pool is nonzero. Its remaining zero-pool
-passive-rank transfer also survives: a possible fifth
-eigenline is the spare axis, and in the rank-three
-no-eigenline case the raw-zero sixth image is
-\((Y-\xi)z\mathcal P_2\). The genuine fifths
-\((Y-\xi)z,Y(Y-\xi)z\) give the same two proper moments;
-correcting the scalar interpolant by the true dirty axis
-pays \(Jf\) and the unchanged binary test. An unseeded
-exterior does not add a seeded role to the typed 1260
-guard. Both active with all pools zero still gives the
-two genuine fourth axes.
+**One mask paid at both receivers.** Let \(L_r,L_s\) be the
+degree-six scalar cardinals on \(0,S,r,s\). Their marked
+inputs are the actual two seeded receiver indicators
+through \(s\), including the current coordinates; dead
+repeats contribute nothing. If a genuine sixth \(z\)
+equals \(f(Y)g\) through \(s\) except at \(r,s\), where
+\(z=0\), take \(\deg f\le6\) and put
+\[
+ f_*=f-f(r)L_r-f(s)L_s .
+\]
+Then \(z=f_*(Y)g\) through \(s\), so the true seventh
+\(Nz-\Delta f_*\) reads \((Jf_*)(Y)g\) through that
+prefix, including both actual diagonals. Its paid ratio
+from §17.4 is the single linear exterior test
+\[
+       (s-\xi)Jf_*(s)-R(r-\xi)Jf_*(r)=0,
+                          \qquad R=\rho_0s/r .                  \tag{26}
+\]
+No dead tap is treated as a scalar cardinal. This uses
+actual sixth support and the seventh pool, not an
+eighth-pure retap.
 
-For one active exterior only, the proper cube profile
-is proportional to \(V_r(x)/(x-\xi)\). Its raw \(\beta\)-tap
-guard is the sum of these proper weighted values. Using
-\(\beta(Y-\xi)\) for the raw-zero fourth equation gives
-the same two independent geometry rows by the definite
-Gram, so fourths are cyclic. The early raw still has
-moments \(0,d_j\) because its seed is zero, and must
-satisfy \(E(\xi)=u+v\). The other order uses the same
-actual third-proper \(Nd\) residual. These rational
-guards specialize to the nonzero sole-unit tests.
+**One late exterior.** On the strict \(r\)-prefix
+\((Y-\xi)d=D V_r(Y)g,\ D\ne0\). Fourths are cyclic:
+when the raw \(\beta\)-tap is nonzero, use \(\beta(Y-\xi)\)
+and the raw-eliminated \(\mathfrak w\) row. Dependence
+would make \(\mathfrak w_x/\omega_x\) affine on \(S\),
+contrary to the definite \(X(X-r)\) square. When the raw
+\(\beta\)-tap is zero, use \(\beta,\beta Y\) on the proper
+sites instead. The raw \(\mathfrak w\)-tap cannot also be
+zero, because then the aligned fourth has rank at most
+one, contrary to \(d,Yd\). Thus either raw tap solves the
+extra coordinate, and fourths are \(d\mathcal P_1(Y)\).
 
-With two active raws and nonzero pools, \(Y(Y-t)d\) in
-§17.6 becomes \((Y-\xi)(Y-t)d\), with the same scalar
-profile \(f_0\): the pure-zero literal origin is separate
-and the exterior raw has zero seed. The pool hull is
-\((X-\xi)P_S\), so the two binary cyclicity forms are
-unchanged. The early and late first-four ghost tests
-replace \(h=0\) by \(h=\xi\) in their degree-bounded
-padded residuals; their denominators require only
-differences from the proper seeded labels. In the
-proper-first case the linear guard uses
-\(f(x)=f_0(x)/(x-\xi)\) on the other proper labels.
-In the exterior-first case use \(w_x=(x-\xi)d_x\);
-the same actual final diagonal gives \(J\phi(t)=\delta w_t\).
-The proper cubic pool and \(\mathfrak w(Y-\xi)d\) give
-the identical quadratic and sextic as before.
+Name the four seeded clocks in physical order \(u,v,w,x\).
+Leading visibility puts \(u,v\) before the raw.
+At seeded \(i\),
+\(d_i=(u^3/6)V_r(i)(u-\xi)/(V_r(u)(i-\xi))\) in the
+unit-seed comparison. Write \(E=\Delta X^3/d,\ Z=Nd/d\);
+\(E(u)=3u/2,\ Z(u)=u/2\) and
+\(E(v)=u+v+v^3(v-2u)/(12d_v)\). A raw before \(w\) needs
+\(E(\xi)=u+v\) by its two positive moments \(0,d_j\).
+But the difference is \((\xi-v)/(v-u)\) times the nonzero
+\(v-u/2+v^3(v-2u)V_r(u)/(2u^3V_r(v))\).
+At \(w\) the actual taps \(a_i\) are its moments one, two,
+three on \(u,v,w\), including its diagonal. Its \(Nd\) read
+requires the cubic
+\[
+ (v-\xi)(w-\xi)^2\left(\sum_i a_i d_i-Z(w)d_w\right)=0 .
+\]
+The stated factors clear it to degree at most three:
+\(E(w)d_w\) is a fixed linear combination of \(d_w,d_w/d_v\),
+so the \(w\)-tap numerators are affine over \(w-\xi\);
+\(Z(v)\) is a fixed combination of \(1,d_v,1/d_v\).
+Take \(Q\) the quadratic hull of proper intermediate
+labels, padded to two distinct labels of \(S\). The true
+\((Y-\xi)Q(Y)d/D\) matches \(f=QV_r\) as in (26).
+Its linear equation and the actual cubic are incompatible
+in all 4320 ordered roles.
 
-For each of the finitely many fixed proper tuples,
-the few varying denominators and determinant guards
-are rational functions of \(\xi\), defined and nonzero
-at \(\xi=0\) by the existing split-role replays (the
-padded ghost formulas have their proved degree bounds).
-Their zeros and poles are finite algebraic sets.
-Outside their union and the two initial exception
-sets, all late inventories have been excluded.
-No fresh replay or numerical interval assumption on
-\(\xi\) is needed.
+**The mixed nonzero pools enter after the four seeds.**
+The actual cyclicity forms and first-proper-raw tests of
+§17.6 still apply. If a raw precedes the fourth seed, the
+first such raw is the exterior. Two raws before the third
+would give \(E=u+v\) at two distinct clocks, contrary to
+\(E(u)=3u/2\). Keep \(t,U,M=A+BX,\mathcal C\) from
+there, and write \(D_i=(i-\xi)d_i\) at proper seeds.
+If exterior comes before the third proper, the true
+\(E(\xi)=u+v\) yields the fixed ratio
+\(D_v/D_u=-v^3(v-2u)/(2u^3(v-u/2))\).
+When neither is paired this is linear in \(M\)
+since \(D_i=M(i)/(\omega_iP_S'(i))\) at unpaired \(i\).
+Whenever exterior comes before the fourth proper,
+put \(L=\{u,v,w\}\), \(K=X\prod_{i\in L}(X-i)\).
+The true cyclic \(\Delta K/d\) is zero at the raw and
+equals \(-JK(i)/d_i\) at the seeds. Interpolating at
+\(\xi\) and cancelling the proper clock differences
+gives \(\sum_{i\in L} JK(i)/(P_L'(i)D_i)=0\).
+For paired \(t=u,v\) before the third use also the fixed
+ratio; the result is again linear in \(M\).
+If \(t\notin L\) between third and fourth, it gives a
+cleared quadratic in \(M\). All these forms are coprime
+to \(\mathcal C\).
+
+For the remaining between-third/fourth case \(t\in L\),
+the hull equation determines its \(D_t\) from the two
+unpaired values, with nonzero denominator. Hold \(M\)
+fixed and use dummy exterior \(h\); then
+\(d_i(h)=c_i(u-h)/(i-h)\), with fixed \(c_i\) from
+\(d_u=u^3/6\). In the earlier seed rows of \(L\), the
+ratios \(Q_i(h)=(i-h)\sum_j a_{ij}(h)c_j/c_i\) of the
+genuine fifth \(N(Y-h)d\) are affine in the dummy:
+the tap numerators are affine over \(i-h\), by the same
+moment solve as above. At the first raw, its actual
+positive taps divided by \(d_{\rm raw}\) are the solve
+\(\alpha(h)\) for moments \(0,1,E_h(h)\), affine in \(h\).
+The raw diagonal is masked. The fifth residual
+\[
+ (u-h)\sum_i\alpha_i(h)c_i-\sum_i L_i^{\,L}(h)Q_i(h)
+\]
+has degree at most three and vanishes formally at \(u,v,w\).
+At \(u\) both terms vanish. At \(v\) or \(w\) the cleared
+current seed numerator becomes \((u-h)\) times the
+derivative of the seed taps with respect to its cubic,
+having moments \(0,1,E_h(h)\); at \(v\) the third moment
+is \(u+v\) and the missing \(w\)-tap is zero. Thus an
+actual exterior would force the residual at dummy \(h=0\)
+to vanish. Every such residue is a unit in the monic
+\(\mathcal C(A,1)\) quotient, as are its denominators.
+This leaves both raws after all four seeds.
+
+**Two late mixed raws.** Exterior-first uses the identical
+last-tap sextic in §17.6 after replacing \(xd_x\) by
+\((x-\xi)d_x\); the current raw proper term is
+\((t-\xi)N_{jj}d_j\), so nothing divides by a zero seeded
+cube. For proper-first the true fifth
+\((Y-\xi)(Y-t)d\) has scalar profile \(f_0\) of §17.6.
+Multiply it by \(Q=Y-y\), choosing \(y\in S\) to erase the
+one possible intermediate proper label not already
+masked. Then \(f=Qf_0\) in (26), yielding \(l_0+l_1\xi=0\).
+The proper-first primitive requires
+\[
+ D(\xi)=\sum_{x\in U}JL_x^{\,0,S}(t)f_0(x)
+                 \prod_{y\in U\setminus\{x\}}(y-\xi)=0.
+\]
+Its cleared cubic \(D_0l_1^2-D_1l_0l_1+D_2l_0^2=0\)
+is necessary even when \(l_1=0\), and is coprime to
+\(\mathcal C\) in all 480 roles.
+
+The [shared exact replay](dirk14-external-clock-replay.py)
+mode `--exterior-two-receiver` uses one split-root bank
+at \(100279\), with no sampling of the actual exterior.
+Early mixed counts/products are
+\([720,1440,120,120,2160]/[92741,78021,486,38723,6579]\);
+the one-early bracket, sole mask and mixed mask give
+\([360,4320,480]/[10876,28792,68155]\).
+The affine and homogeneous checks lift to every actual
+proper tuple by the monic split-root argument of §13.
+
+Finally the number of later dead stages after \(b\) is
+\(15-i_b\). For \(i_a\ge11\), \(i_b=14\) leaves at most
+two intermediate physical rows and \(i_b=13\) at most
+one, exactly the masks used above. At \(i_b=15\) there
+are no later dead rows and §17.5 applies without the
+exterior. These counts do not exclude the still earlier
+or adjacent placements.
 
 
 ## 18. Six shared proper labels without a dead zero

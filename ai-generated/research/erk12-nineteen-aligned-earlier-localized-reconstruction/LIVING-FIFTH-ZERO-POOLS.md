@@ -1,6 +1,6 @@
 # Clock pools for a nonzero living fifth profile
 
-In the real ordinary order-12, width-19, aligned earlier-localized case with a raw nonunit pole, suppose \(F_3\subseteq U\), \((f_5,f_6)=(5,7)\), and the fifth pure space has a living read. The weighted-head fit below makes \(U\) raw, then gives a shared clock-fibre rank argument. When all ordinary \(h\)-clock pools vanish, head length three runs out of active sites. Head length two reduces to seven opposite-weight clock pairs; the forced early repeat and the paid sixth conditions then contradict the quadrature rule. These exclude only the stated zero-pool cases for head lengths two and three. The unrestricted lower bound is unchanged.
+In the real ordinary order-12, width-19, aligned earlier-localized case with a raw nonunit pole, suppose \(F_3\subseteq U\), \((f_5,f_6)=(5,7)\), and the fifth pure space has a living read. The weighted-head fit below makes \(U\) raw, then gives a shared clock-fibre rank argument. When all ordinary \(h\)-clock pools vanish, head length three runs out of active sites. Head length two reduces to seven opposite-weight clock pairs; the forced early repeat and the paid sixth conditions then contradict the quadrature rule. At head length one, a constant multiplier and zero pools force a living literal origin and exclude active numerical endpoints. These are scoped zero-pool results. The unrestricted lower bound is unchanged.
 
 ## Living fifth pure space with invariant third: raw count and an ordinary-pool exclusion
 
@@ -695,3 +695,134 @@ assert prod(5*a*a-5*a*c+c*c
 
 No fit to unknown tableau parameters or numerical search.
 No repository edits.
+
+## Rank-one zero pools: the six-pair and endpoint exits
+
+**Scope.** Keep the actual earlier-localized raw-pole chart
+and the nonzero living fifth profile above. Take \(r=1\) and
+a nonzero **constant** weighted multiplier \(P_0\), so
+\(Bw=P_0 k\), \(k=h-(h_p/\sigma_p)\sigma\). If every ordinary
+\(h\)-pool is zero, the literal origin must live and neither
+numerical endpoint can be an active \(k\)-label. The argument
+does not handle a nonconstant multiplier or nonzero pools.
+
+The grade-six debit gives \(F_4\subset U\) since \(Cw\notin F_5\);
+the lower debits give \(f_3=2,f_4=3,\dim U=4\), as in
+[the four-core rank calculation](RANK-ONE-LOCALIZED-RAW-FIFTH.md#original-ranks-terminal-and-raw-census).
+The head-pool argument above gives at least six nonzero
+\(\gamma_a=\sum_{c_i=a}k_iw_i\), since replacing \(h\) by
+\(k\) leaves those pools unchanged. Both literal endpoint
+heads vanish. Thus \(k\) vanishes there and on every raw
+site, while its ordinary pools all vanish. Each head label
+requires nonzero \(k\)-reads at two living stages other than the
+literal endpoints. The anchored raw \(W\)-rank is one, so the
+four raw core dimensions require
+at least five anchored raws. These five, twelve living
+head reads, and the two literal endpoints exhaust nineteen.
+There are exactly six pairs of opposite nonzero \(k\)-reads
+at distinct labels, with nonzero unequal heads at each pair.
+
+### One true contrast-free sixth line
+
+Delete the actual latest \(\sigma\)-read, then the four
+chronological \(U\)-pivots at their clocks. All five deletions
+are anchored raw. The resulting strict comparison
+\(\mathcal B=\pi A S\) has the two literal endpoints and the
+twelve living head reads, all with seed one. On actual
+\(E_6\), the insertion error is in \(U\), and the retained
+annihilator is exactly \(k\mathcal P_3(C)\).
+The six pair contrasts on \(\pi E_6\) have rank two by the
+four Vandermonde equations. On \(\pi F_6\) the rank is also
+two, attained by \(w,Cw\). Its dimension is three, so its
+contrast-free pure line is one-dimensional.
+
+Both retained literal axes belong to \(\pi E_6\) as \(k\)
+vanishes there. Their true lifts differ from the physical
+axes only on raw sites. With \(T=XD_5\), \(D_5=L'_6/42\),
+and \(L_6(0)=L_6(1)=1\), the terminal model is \(42b_{19}T\).
+The literal-origin model is
+\[
+ M_0=(1-42b_1)L_6-42b_1(1-X)D_5.
+\]
+Indeed \((X-1)L'_6\) has six ordinary moments \(\delta_{j0}\)
+by integration by parts, and \(L_6\) fixes the genuine
+anchor. This is \(L_6\) when the literal origin is raw.
+Thus the same contrast-free pure line contains
+\[
+  \tau=T(c)-e_{19}/(42b_{19}),\qquad \xi=M_0(c)-e_1.
+\]
+If zero is an active label, \(\xi\) reads one there and
+\(\tau\) zero, so \(\tau=0\). The active labels are then
+zero and the five proper \(D_5\) roots. If one is active,
+\(\xi\) has identical reads at that pair and at the literal
+terminal, whereas \(\tau\) does not. Hence \(\xi=0\),
+\(b_1=1/42\), and the active labels are one and the five
+proper \(D_5\) roots. Here \(\tau\ne0\), supported before
+terminal only at the active numerical unit label.
+
+### Reuse the actual first-four tests
+
+The [Hermite gate](../ERK12-FOUR-CORE-HERMITE-GATE.md)
+is paid in this comparison: \(\mathcal B w\in\pi F_6\),
+and \(JQ(c)-\mathcal B Q(c)\in\pi F_6\) for \(\deg Q\le5\),
+since \(AU\subset F_6\). For \(\deg Q\le4\) the image
+lies in \(\mathbb R w+\pi AU\), of dimension at most two
+by \(AF_4\subset F_5\) and \(\dim U/F_4=1\).
+The three sixth-rank Hermite detection reads at the first three
+distinct nonzero labels show that any earlier same-clock
+or zero repeat would give a clock-local sixth annihilator.
+No such row occurs in \(k\mathcal P_3\) on six active
+labels. Thus the first three retained post-origin reads
+are distinct and nonzero. The late pole removal does not
+change the first two original reads, so
+[the four-core calibration](FOUR-CORE-CALIBRATION.md)
+gives the same actual Hermite \(F\).
+
+At the fourth read, if its clock differs from the third,
+the true commuting identity gives \(F-w=0\) there.
+This rules out zero (an active head is nonzero) or a
+repeat of either first clock (pair heads are unequal).
+When \(F'\) vanishes at the third, it also rules out
+repeating that clock. In the noncritical repeated-third
+case the within-pair tap is nonzero, by the unequal heads
+and \(\mathcal B F'=F-w\). The standard three-label
+functional then kills \(JF\) and \(T\): their fourth
+read is the repeated scalar value, because
+\(\mathcal B(F-w)=0\) through that read, and the terminal
+axis is later. Representing these reads by the true
+sixth Hermite primitive family forces derivative zero
+at the repeated third as well. This is exactly the
+[three-test grade-six consumer](../ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#three-tests-of-the-first-fourth-read);
+its [existing split-place check](../erk12-seventh-phase-six-label-lobatto.py)
+handles both the zero terminal marker and the single
+active-label marker above. No reduced ordinary order
+or late-localized raw-fifth hypotheses are imported.
+
+If the literal origin is raw and neither endpoint active,
+\(\xi=L_6(c)-e_1\), so the same line and the terminal read
+give \(\tau=\mu\xi\), \(\mu=1-1/(42b_{19})\ne0\).
+The six active labels are the roots of \(T-\mu L_6\).
+This is precisely the [single-parameter non-Lobatto pencil](../ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#noncritical-distinct-fourth-in-the-six-label-non-lobatto-pencil).
+Its first-four distinct noncritical test, its critical
+test, and its archived repeated-third test now apply,
+without the original argument's all-six chronological
+cut. The [distinct replay](../erk12-seventh-phase-nonlobatto-distinct.py)
+has gcd \(r^{55}\), and the [critical/repeat replay](../erk12-seventh-phase-nonlobatto-pencil.py)
+gives the split-277 rank products and repeated primitive
+gcd one. In the repeated check the removed factors are
+only \(r,s,z\), their differences from one, \(s-r\), and
+the nonzero \(T(1),L_6(z)\) in normalized clocks; in
+particular the first physical pair clock \(z\) is not one.
+The true terminal read is still \(T\), not the pencil.
+This excludes the raw literal origin.
+
+In the remaining case the two nonzero pures \(\xi,\tau\)
+give the two-parameter pencil \(L_6+\ell(X)D_5\), with
+\(\ell\) affine. The coefficient of \(L_6\) cannot vanish:
+otherwise the six active labels would be the five proper
+Lobatto roots and one extra proper label. Degree-eleven
+quadrature on those labels and the endpoints would force
+the extra ordinary pool to vanish, by comparison with
+canonical Lobatto. But paired nonzero weights and unequal
+heads with \(b_iw_i+b_jw_j=0\) forbid this. This living-origin,
+endpoint-free pencil remains open.

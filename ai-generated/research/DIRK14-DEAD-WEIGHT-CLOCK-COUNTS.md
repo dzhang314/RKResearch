@@ -17848,3 +17848,101 @@ numerator is \(N(X)/(X-a)\), so that bank only covers \(N(a)=0\).
 This excludes the exact saturated seedless carrier of §18.52,
 not other fifth ranks, seeded old-current reads or unrestricted
 width twenty.
+
+
+### 18.54. The one-active seedless old-current chart is impossible
+
+Use §18.52's exact first-proper-eleven mask, with \(M=0\), just one
+active strict cubic block, and all remaining old \(a\)-seeds zero
+after the actual cubic concentration. The saturated no-eigenline
+case is §18.53; we treat the lower and extra-axis cases. A seeded
+passive old \(a\) is not covered.
+
+**Remove real eigenlines.** The sole dirty head is at \(a\), with
+its original old seed proportional to its cube. Thus
+\(\delta=\omega_a,\ \kappa=\delta^2H'(a)\). The five focused
+\(D\)-seeds are nonzero. If there is no passive fourth eigenline
+and the passive fifth has rank at most two, the fourth is a line
+(a two-dimensional fourth would be invariant). The actual \(Ad\)
+at the distinct second proper seed is nonzero, giving the strict
+flags \((d,Ad),(d,Ad,CAd)\) of the typed 1260 test.
+
+Otherwise remove a genuine fourth eigenline, or a fifth-only
+eigenline from the saturated fifth. Its \(D\)-measurements vanish
+by \(\beta\), so it is a real extra coordinate lift, ignored by
+both raw rows. With the original dirty third, this leaves a
+rank-two passive fifth (for two fourth lifts use the §16.9 floor).
+Any further fifth eigenline can again be made a coordinate
+after correcting the already paid hidden marks. Three hidden
+fifth axes give the rank-one §16.7a veto or the four-hidden-axis
+hull obstruction. Thus the surviving passive fifth/sixth are
+\(z\mathcal P_1,z\mathcal P_2\) by the one clock exit, giving
+actual sixth injectivity on this crop. Write \(e\) for the extra
+paid axis.
+
+If no passive \(a\) survives, the strict \(0,D\) bank, with the
+actual current constants above and two compensated hidden inputs,
+is the full-rank \(m=2\) bank of §§18.34, 18.46. Otherwise the
+fibrewise seed/\(z\) annihilator argument of §18.52 gives exactly
+one remaining \(a\)-ghost with nonzero \(z\), and one nonaligned
+\(D\)-pair at \(\tau\). Indeed the advances ignore both hidden
+taps, zero degree-five scalar pools separate \(0,D\), and the
+two true \(z,Cz\) tests separate the remaining at-most-two
+\(z\)-pools. The annihilator is invariant, hence zero.
+
+**Two fourth lifts.** Clear the repeated \(D\)-seed causally as in
+§18.42; the active raws at \(a,\tau\) now both have zero seed.
+Through the first four distinct proper seeded reads \(R\) and
+their first three \(T\), the real fourth inputs pay \(JK_R\)
+and \(JK_T\), where \(K_U=XP_U\), at grades six and five.
+With zero or one active raw through the fourth read, the two
+§18.42 tests already apply. If both are there, the quadratic
+multiplier of \(JK_R\) has roots \(a,\tau\) outside \(R\).
+Thus on \(R\), the seed-divided \(z\) is proportional to
+\(JK_R/[(X-a)(X-\tau)]\). The true \(JK_T\) would require
+the quadratic coefficient of
+\((X-a)(X-\tau)JK_T/JK_R\bmod P_T\) to vanish.
+In the monic \(P_T\)-quotient at \(5\), the proper clocks reduce
+to \(3\), \(5JK_T\equiv X^5\) and
+\(5JK_R\equiv-(\sum_R x)X^5\), a unit there. The quadratic
+coefficient reduces to \(-1/\sum_R x\ne0\). No Vandermonde
+division is reduced at \(5\).
+
+**A fifth-only extra.** The genuine fourth projects nontrivially
+after both hidden coordinates are removed: otherwise the distinct
+second proper \(Ad\)-read would give a fourth lift of \(e\).
+Its passive multiplier is constant since its advance stays in
+\(z\mathcal P_1\). Thus some true fourth \(Z\) has passive profile
+\(z\), with its hidden inputs left actual. The two
+\(\beta(C-a)C^jz\) moments give
+\(z_x=N(x)/(\omega_xP'_S(x))\) on measured \(D\), for a nonzero
+quadratic-or-lower numerator (a zero numerator would make the
+fifth invariant on at most two extra clocks). At least three
+\(D\)-clocks and the ghost support \(z\).
+
+Match \(K=XP_D\) strictly by the two hidden inputs. Its true
+compensated seventh \(\Phi\) reads \(JK\), whose nonzero
+\(\tau\)-cardinal and real pair contrast give the seventh basis
+\(d,e,z\mathcal P_3,\Phi\), as in §18.52. If four or more
+\(D\)-labels have a nonzero **actual passive physical** \(z\)-read,
+form the genuine rooted seventh \(d_{\rm orig}\odot Z_{\rm orig}\)
+before the shear. Off \(a\) its strict reads vanish, and at the
+ghost its read is \(d_2 Z_s\ne0\). The real \(\tau\)-pair kills
+its \(\Phi\)-coefficient; its cubic multiplier must vanish on
+four actual supporting clocks. Thus only the two hidden axes
+could remain, with zero ghost read, a contradiction.
+
+If exactly three \(D\)-labels support \(z\), the two missing ones
+are singletons \(y_1,y_2\): nonalignment makes some physical
+\(\tau\)-read nonzero even if the focused measurement there is
+zero. The true sixth \((C-a)(C-\tau)Z\) fits scalar \(p\) of degree
+at most six through the actual current after restoring both hidden
+inputs. Its genuine \(Jp\) seventh, compared with the displayed
+basis, gives \(J(p-\lambda K)=0\) at \(0,\tau,y_1,y_2\), by the
+pair contrast and two zero singleton reads. The derivative vanishes
+there too, hence \(p=\lambda K\). This contradicts the unmasked
+supporting reads of \(p\) on \(D\), where \(K\) vanishes.
+
+Together with §18.53 this excludes exactly the one-active
+seedless old-current branch. No new replay or broader \(M=0\)
+claim is made.

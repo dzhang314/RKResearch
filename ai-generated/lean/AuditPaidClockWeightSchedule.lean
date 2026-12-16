@@ -1,0 +1,22 @@
+module
+
+import RKCert.ReviewedNative.PaidClockWeightSchedule
+
+open RKResearch.Certified.AffineClockQuadrature
+  RKResearch.Certified.SampleClockGateSelection
+  RKResearch.Certified.ParametricNodalMoments
+  RKResearch.Certified.PaidClockWeightSchedule
+
+#check @exists_affine_quadrature_on_box
+#check @exists_inverseIndex_affine_quadrature_on_box
+#check @exists_clock_choices_by_younger_charge
+#check @degree_paid_sampleGramGate
+#check @exists_paidGram_clocks_by_younger_charge
+#check @exists_paid_clock_weight_schedule
+
+#print axioms exists_affine_quadrature_on_box
+#print axioms exists_inverseIndex_affine_quadrature_on_box
+#print axioms exists_clock_choices_by_younger_charge
+#print axioms degree_paid_sampleGramGate
+#print axioms exists_paidGram_clocks_by_younger_charge
+#print axioms exists_paid_clock_weight_schedule

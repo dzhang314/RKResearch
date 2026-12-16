@@ -446,3 +446,8 @@ absent monomial. For \(|K|\le3N-10L-5\) no other variable order or
 full-total-degree monomial of this product can give a coefficient-grid
 certificate. This does not rule out assignments by another argument,
 a different schedule, or tableaux over those fields.
+
+A [separate fixed-depth schedule and selective completion](TWO-COLOUR-PAID-FIELDS.md)
+uses the same decoder to obtain a written \(p^2/8+O(p^{5/3})\)
+bound for all paid fields and semilocal rings, without an extra
+size condition. It changes the subleading count, not this proof.

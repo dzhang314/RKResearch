@@ -2121,6 +2121,65 @@ leader is a unit in these assignments; gcds check all
 residue extensions. The [same exact replay](erk12-thirteen-pool-lobatto-guards.py)
 certifies the resultant and rejects each assignment.
 
+## Raw-origin double raw taps: both 13 and 14 must live
+
+Keep thirteen effective \(h\)-pools in either the tight or
+proportional residual, with raw literal origin. If 11 and 12
+are both raw, then **13 and 14 both live**. This is independent
+of the 15/16 orientation. No grade-six living read is identified
+with its scalar model.
+
+Suppose one of 13/14 is raw, call its clock \(v\), and name the
+living clock \(w\). The six proper living labels are
+\(a,u,t,w,f,g\); \(f,g\) are physically at or before 10.
+The shared calibrated \(r_0\in E_5\) vanishes there and
+\(F_5\) is wholly raw, so its actual scalar
+\(P_5=(1-y)R_4(y)\) vanishes at the two living reads.
+Put \(P=(y-u)(y-t)(y-w)\) and \(r=(y-a)P\).
+The ordinary degree-eleven test of \(y^2P_5r\) is zero:
+\(r\) kills four proper sites, \(P_5\) the other two,
+and the factors \(y^2,1-y\) kill the two numerical endpoints.
+
+For \(m_j=\int y^jP_5\), the four common paid densities
+\(M,yM,\mathcal J(yL),(y^2-qy+p)L\), with (6), give
+\[
+ (m_2,\ldots,m_6)=m_3
+ \left(\frac{1-\Delta}{3a},1,2a,\frac{10a^2}{3},5a^3\right),
+ \qquad \Delta=(1-a/v)(1-a/w).
+\]
+The positive \(y^2(1-y)\) Gram gives \(m_3\ne0\).
+The actual \(R_1\)-root at \(v\) gives
+\(\Delta=P(a)/(utw)\), from the two calibrated affine reads.
+Consequently the same integral, by the displayed moments, is
+\(m_3[(y^2r)''(a)-2\Delta r(0)]/(6a)\).
+Since \(r(0)=autw\), this proves
+\[
+                     \sum_{j=u,t,w}\frac1{j-a}=\frac1a.
+\]
+This short reciprocal identity uses neither \(J_2\) nor the raw
+origin, only the proper living inventory and the actual fifth reads.
+
+For raw origin, use the [same actual quintic](#raw-origin-in-the-proportional-ledger-physical-16-must-live)
+\(K(a,y)\). The roots of \(Q(a,R)=\operatorname{prim}[R^5
+K(a,a+1/R)]\) are the five reciprocals \(1/(y-a)\).
+Its primitive leader \(G\) is proportional to \(K(a,a)\ne0\)
+by simplicity of the actual pole root. The additive third
+exterior action of the leading-coefficient-scaled companion of
+\(Q\) measures all ten triple sums. Its determinant at the
+required sum, clearing by the actual nonzero \(a\), has degree
+100 and factors as \((2a-1)^4G^4A_{56}\) up to a constant.
+Here \(2a-1\ne0\) by \(T_*(1/2)=0\) and coprimality of
+the pencil, and \(A_{56}\) is irreducible.
+
+Choose the simple place \(a=157\bmod193\). The quintic leader
+is a unit and its roots reduce distinctly to \(37,47,51,143,147\),
+none \(a,0,1\). The only reciprocal triple is the unordered
+\(37,47,51\), so all role permutations give the same \(\Delta\).
+The other two labels \(143,147\) must have zero fifth reads.
+The [shared exact replay](erk12-thirteen-pool-lobatto-guards.py)
+instead gives \(P_5/m_3\) residues \(54,28\) by the same Gram.
+All reductions concern proper clocks only, not the raw taps.
+
 ## Global slack raw rank: at most twelve effective \(h\)-pools
 
 Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\)

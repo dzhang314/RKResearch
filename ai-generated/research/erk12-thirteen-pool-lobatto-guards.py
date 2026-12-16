@@ -231,25 +231,32 @@ def zero_legendre():
     print("p283: canceled-pole zero Legendre, all 214 residue factors excluded",flush=True)
 
 
-def raw_origin_raw16():
-    global prime,modulus
-    a,y,d=s.symbols("a y d")
+def primitive(expr,*gens):
+    p=s.Poly(expr,*gens,domain=s.QQ).clear_denoms()[1].primitive()[1]
+    assert p
+    return -p if p.LC()<0 else p
 
-    def primitive(expr,*gens):
-        p=s.Poly(expr,*gens,domain=s.QQ).clear_denoms()[1].primitive()[1]
-        assert p
-        return -p if p.LC()<0 else p
+
+def T(x):
+    return (x-1)*D5(x)
+
+
+def pole_quintic(a,y):
 
     def L6(x):
         return 924*x**6-2772*x**5+3150*x**4-1680*x**3+420*x*x-42*x+1
-
-    def T(x):
-        return (x-1)*D5(x)
 
     assert s.gcd(s.Poly(L6(y),y),s.Poly(T(y),y)).degree()==0
     pencil=s.Poly(L6(a)*T(y)-T(a)*L6(y),y).exquo(s.Poly(y-a,y))
     K=primitive(pencil.as_expr(),y,a)
     assert K.degree(y)==5
+    return K
+
+
+def raw_origin_raw16():
+    global prime,modulus
+    a,y,d=s.symbols("a y d")
+    K=pole_quintic(a,y)
     G=primitive(s.Poly(K.as_expr(),y).LC(),a)
     assert G.degree()==5
     divisor=4*a*y*y-(3*a*a+6*d)*y+4*a*d
@@ -309,7 +316,71 @@ def raw_origin_raw16():
     print("p149: degree-forty pole, both raw-origin raw16 scenarios excluded",flush=True)
 
 
+def raw_origin_reciprocal():
+    a,y=s.symbols("a y")
+    K=pole_quintic(a,y)
+    from sympy.polys.matrices import DomainMatrix
+    from sympy.polys.domains import ZZ
+    r=s.symbols('r')
+    Q=primitive(s.expand(r**5*K.as_expr().subs(y,a+1/r)),r,a)
+    LQ=s.Poly(Q.as_expr(),r).LC()
+    X=ZZ.poly_ring(a)
+    M=[[X.zero for j in range(5)] for i in range(5)]
+    for j in range(4):M[j+1][j]=X.from_sympy(LQ)
+    for j in range(5):M[j][4]=X.from_sympy(-s.Poly(Q.as_expr(),r).nth(j))
+    inds=list(itertools.combinations(range(5),3))
+    N=[[X.zero for j in inds] for i in inds]
+    for col,I in enumerate(inds):
+        for j,i in enumerate(I):
+            for k in range(5):
+                J=I[:j]+(k,)+I[j+1:]
+                if len(set(J))!=3:continue
+                sign=(-1)**sum(J[m]>J[n] for m,n in itertools.combinations(range(3),2))
+                row=inds.index(tuple(sorted(J)))
+                N[row][col]+=sign*M[k][i]
+    aa=X.gens[0]
+    lead=X.from_sympy(LQ)
+    for i in range(10):
+        for j in range(10):N[i][j]=aa*N[i][j]-(lead if i==j else X.zero)
+    dm=DomainMatrix(N,(10,10),X)
+    norm=primitive(X.to_sympy(dm.det()),a)
+
+    assert norm.degree()==100
+    G=primitive(LQ,a)
+    assert G.degree()==10
+    assert primitive(K.as_expr().subs(y,a),a)==G
+    assert T(s.Rational(1,2))==0
+    A56=norm.exquo(s.Poly(2*a-1,a)**4*G**4).primitive()[1]
+    assert A56.degree()==56 and A56.is_irreducible
+
+    P=193; a0=157
+    special=s.Poly(A56.as_expr(),a,modulus=P)
+    assert special.degree()==56 and special.eval(a0)%P==0 and special.diff().eval(a0)%P
+    k=s.Poly(K.as_expr().subs(a,a0),y,modulus=P)
+    assert k.degree()==5
+    labels=[j for j in range(P) if k.eval(j)%P==0]
+    assert labels==[37,47,51,143,147] and not {0,1,a0}.intersection(labels)
+    candidates=[T0 for T0 in itertools.combinations(labels,3)
+                if (sum(pow(y0-a0,-1,P) for y0 in T0)-pow(a0,-1,P))%P==0]
+    assert candidates==[(37,47,51)]
+    u,t,w=candidates[0]
+    delta0=(a0-u)*(a0-t)*(a0-w)*pow(u*t*w,-1,P)%P
+    v0=s.Matrix([s.Rational(1-delta0,3*a0),1,2*a0,
+                 s.Rational(10,3)*a0*a0,5*a0**3])
+    H=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4)))
+    assert int(H.det().q)%P and int(H.det().p)%P
+    rv=H.inv()*v0
+    def reduce(x):
+        x=s.Rational(x)
+        assert int(x.q)%P
+        return int(x.p)*pow(int(x.q),-1,P)%P
+    vals=[reduce((1-g0)*sum(rv[i]*g0**i for i in range(5))) for g0 in (143,147)]
+    assert any(vals)
+    print("degree100 guarded; irreducible 56, p193 a=157, sole triple 37/47/51; P5 reads",vals,flush=True)
+
+
 earlier_unit()
 zero_legendre()
 p239_lobatto(J2,"global slack m=13")
 raw_origin_raw16()
+raw_origin_reciprocal()

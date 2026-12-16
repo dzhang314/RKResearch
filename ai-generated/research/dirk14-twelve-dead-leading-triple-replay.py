@@ -178,6 +178,29 @@ def mixed_determinant(cubics):
     return det(E)
 
 
+
+def early_univariate(f,A,B,C):
+    # t(At+B)*f(t,Ct/(At+B)), on the seven Laurent monomials.
+    powers=([1],[B,A],[B*B%p,2*A*B%p,A*A%p])
+    out=[0]*4
+    for (i,j),v in f.coef.items():
+        start=1+i+j
+        assert start>=0 and 0<=1-j<=2
+        coeff=powers[1-j]
+        assert start+len(coeff)<=4
+        scale=v*pow(C,j,p)%p
+        for k,b in enumerate(coeff):
+            out[start+k]=(out[start+k]+scale*b)%p
+    return out
+
+def sylvester_cubics(f,g):
+    E=[[0]*6 for _ in range(6)]
+    for i in range(3):
+        E[i][i:i+4]=f
+        E[i+3][i:i+4]=g
+    return det(E)
+
+
 def interp(values):
     m=len(values)
     cols=card(list(range(1,m+1)))
@@ -210,6 +233,10 @@ match_counts=[0]*4
 match_products=[1]*4
 mixed_counts=[0]*3
 mixed_products=[1]*3
+sole_counts=[0]*3
+sole_products=[1]*3
+inactive_roles=set()
+inactive_product=1
 tv=Laurent(1,(1,0))
 zw=Laurent(1,(0,1))
 full_nodes=[0,1]+proper
@@ -230,6 +257,11 @@ def match_record(i,z,role):
     assert z,(i,role)
     match_counts[i]+=1
     match_products[i]=match_products[i]*z%p
+
+def sole_record(i,z,role):
+    assert z,(i,role)
+    sole_counts[i]+=1
+    sole_products[i]=sole_products[i]*z%p
 
 for h,R in permutations(proper,2):
     shared=[1]+[x for x in proper if x not in (h,R)]
@@ -320,6 +352,56 @@ for h,R in permutations(proper,2):
             r0=dot(earlier,[d[t] for t in uvw])+(dia0+dia1*D)*D-zr*D
             r1=dot(earlier,[(t-x)*d[t] for t in uvw])-(kr-x*zr)*D
             return r0,r1
+
+        def typed_early(d,eta,before):
+            rows,target,fw=actual_prefix(d)
+            kr=[grade5(row,uvw[:len(row)],d,t)[1]*I(d[t])
+                for t,row in zip((u,v,w),rows)]
+            E,Z=target(eta,ratio=True)
+            if before:
+                # Scalar w row ignores the preceding zero seed; the
+                # extra physical cubic tap fixes Ad by adding -fw.
+                kr[-1]-=eta*fw*I(d[w])
+                nodes=uv
+                taps=[f[2] for f in Qv]
+            else:
+                nodes=uvw
+                taps=[f[2]+f[3]*E for f in Qw]
+            residual=dot([at(f,eta) for f in phi],kr)-eta*Z
+            residual-=dot(taps,[(t-eta)*d[t] for t in nodes])
+            return fw*I(d[w]),residual
+
+        for eta in [t for t in following if t!=1]:
+            key=(h,R,u,v,w,eta)
+            L0,L1,_=card([u,v,eta])
+            du=pow(u,3,p)*I(6)%p
+            A=-at(L0,w)*marks[u]*I(du)%p
+            B=-at(L1,w)*marks[v]%p
+            C=-marks[w]%p
+            assert A and B and C
+            f,g=typed_early({0:Laurent(),u:Laurent(du),v:tv,w:zw},eta,False)
+            U,V=[early_univariate(z,A,B,C) for z in (f,g)]
+            sole_record(2,sylvester_cubics(U,V),key)
+            tip=v**3*(v-2*u)*I(12)%p
+            dv=-(eta-u)*tip*I((v-eta)*(u-2*v)*I(2))%p
+            assert dv
+            Lw=(A+B*I(dv))%p
+            sole_record(0,Lw,key)
+            dw=C*I(Lw)%p
+            sole_record(1,typed_early({0:0,u:du,v:dv,w:dw},eta,True)[1],key)
+
+        for x in following:
+            key=(u,v,w,x)
+            if key not in inactive_roles:
+                inactive_roles.add(key)
+                a=[at(J(f),x) for f in card(uvw+[x])]
+                assert all(a[1:4])
+                du=pow(u,3,p)*I(6)%p
+                dv=(w-u)*a[1]*du*I((v-w)*a[2])%p
+                dw=(u-v)*a[1]*du*I((v-w)*a[3])%p
+                _,_,res=actual_prefix({0:0,u:du,v:dv,w:dw})
+                assert res,key
+                inactive_product=inactive_product*res%p
 
         for matched,mu in enumerate((u,v,w)):
             role=(h,R,u,v,w,mu)
@@ -500,3 +582,7 @@ assert match_counts==[10800]*4 and match_products==[41841,53176,29337,62216]
 print("one match; fourth-clock pivot and residual:",match_counts,match_products)
 assert mixed_counts==[2160,2160,2160] and mixed_products==[56738,56738,95074]
 print("two initial matches, mixed quintic:",mixed_counts,mixed_products)
+assert sole_counts==[2880,2880,2880] and sole_products==[81979,77485,71832]
+print("early-dead d_w pivot, before-third residual, after-third resultant:",sole_counts,sole_products)
+assert len(inactive_roles)==840 and inactive_product==90187
+print("zero fourth live cubic:",len(inactive_roles),inactive_product)

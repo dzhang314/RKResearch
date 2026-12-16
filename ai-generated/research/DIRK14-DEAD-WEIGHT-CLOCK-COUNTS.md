@@ -3465,3 +3465,100 @@ intermediate retap, any remaining \(i_a=9\) tableau
 in the pinned five-shared mask has exactly three late
 dead stages and \(i_b=11\). No unrestricted order-fourteen
 stage bound changes.
+
+### 15.10. The remaining nonzero-cubic tail has three active copies
+
+Assume the same \(i_a=9,\ R\ne0\). By §§15.8–9 there are
+three late dead stages, and at most one precedes the fourth
+nonzero live reflected row. We show none precedes it and
+the three corresponding proper labels are active. This
+does not exclude the resulting three-late chart or cover
+the \(R=0\) branch.
+
+**Typed preimage at a prospective early dead row.**
+Its proper clock \(\eta\) is outside \(U=\{u,v,w\}\),
+by §15.8. It is either physical 17 before the third live
+or physical 16 after it. Normalize the actual live seeds
+to one and its actual nonzero cubic to one, by a diagonal
+similarity; its seed remains zero. Use \(E,Z,K\) for the
+affine \(e/d,A_*d/d\) ratios and quadratic \(A_*Y_*d/d\)
+ratio given by cyclicity. They denote polynomials, not
+divisions at sites with zero cubic. Put
+\(P(X)=X(X-u)(X-v)(X-w)\) and \(L=(\Delta^-P)/d\).
+Then \(L(\eta)=0\), \(L(i)=-JP(i)/d_i\) for \(i\in U\).
+
+The earlier seeded nodes are \(0,u,v\) or \(0,u,v,w\),
+respectively. Their actual taps \(\alpha_i\) are fixed
+by scalar moments \(0,0,1\) or \(0,0,1,E(\eta)\):
+with the corresponding cardinal basis \(p_i\), they are
+\([X^2]p_i\) or \([X^2]p_i+E(\eta)[X^3]p_i\).
+No other dead input is earlier in this row. Cancel its
+current diagonal by the same two typed inputs as in §15.9:
+\[
+                K(\eta)-\eta Z(\eta)
+                      = \sum_i \alpha_i(i-\eta)d_i .
+\]
+
+If the dead row is 17, the earlier clocks \(0,u,v\)
+give \(E(\eta)=u+v\). The actual two anchors have
+\(E(u)-(u+v)=(u-2v)/2\) and
+\(E(v)-(u+v)=v^3(v-2u)/(12d_v)\), so this fixes \(d_v\).
+The ratios defining \(L\) at \(u,v,\eta\) now fix
+\(d_w=-JP(w)/L(w)\); the checked divisor is nonzero.
+At the actual \(w\)-row, its four seeded taps are fixed by
+scalar powers through three. The extra early dead tap
+is minus the \(Ad\) residual of these four taps, since
+the early stage's cubic is one. Its contribution to
+\(A_*Y_*d\) is thus \(-\eta\) times that residual.
+This computes \(K(w)\) with its actual fifth input.
+The checked typed identity at the early dead row fails.
+
+If the dead row is 16, \(w\) has its four live inputs.
+Write \(t=d_v,\ z=d_w\). The anchored \(L\) gives
+\(L(w)=A+B/t\), hence \(z=Ct/(At+B)\) with \(C=-JP(w)\).
+Here \(t,At+B\) are nonzero at any actual solution.
+The \(w\) normalized \(Ad\) residual and the typed
+dead-row residual both lie in the Laurent span of
+§15.9: the true \(w\)-row and \(K\) have the same
+shape, and these seed-zero taps are in the span of
+\(1,t^{-1}\). Substitute for \(z\) and multiply by
+\(t(At+B)\); a monomial \(t^i z^j\) becomes
+\(C^jt^{1+i+j}(At+B)^{1-j}\), so both polynomial
+degrees are at most three. Their padded six-by-six
+Sylvester determinant is nonzero in every split
+component. An actual finite common root would kill
+all six shifted rows by evaluation, impossible without
+any auxiliary leading-coefficient assumption.
+
+The shared replay checks 2880 roles for each factor:
+30 ordered proper \(1-a,1-b\) and \(u,v,w\) ordered
+with two possible proper \(\eta\notin U\) if \(U\)
+contains the unit (36 triples) or one if not (24).
+Products are \(81979,77485,71832\) for the before-third
+\(L(w)\) divisor, before-third typed residual, and
+after-third determinant. All use the same split prime,
+scalar denominator and finite-free lift as above.
+
+**All copies are active.** With all four initial nonzero
+live rows contiguous in reverse, the first-four tests in
+§15.9 depend only on their matching within the crop, not
+on whether the fifth label has another copy. Exactly one
+or two matched initial labels are impossible, so all three
+late dead copies match labels among those four and the
+fifth live is unpaired. The first three live cubics are
+nonzero by §15.8. If the fourth live cubic were zero,
+\(F_5^-=K_5\) makes all its pure reads through grade five
+zero. On its five actual distinct inputs \(0,u,v,w,x\),
+the scalar taps are then the degree-four cardinal
+integrals to \(x\). The two equations \(A_*d=A_*Y_*d=0\)
+determine \(d_v,d_w\) from \(d_u=u^3/6\): their
+coefficient pivot is the product of the \(v,w\) taps
+and \(w-v\), nonzero by the pinned length-three
+integrals. Reconstruct \(w\) from its four scalar
+primitives and compare its \(Ad\) read. The residual
+is nonzero in all \(7\cdot6\cdot5\cdot4=840\) ordered
+Lobatto roles (product \(90187\) at 100279).
+Thus the fourth live cubic is nonzero as well.
+At each of the three copied labels the proper block
+identity with nonzero \(JQ(\lambda)\) now forces
+\((AQ(c))_{s_\lambda}\ne0\).

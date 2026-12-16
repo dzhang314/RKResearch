@@ -14,32 +14,27 @@ open FiniteRootedTree TwoDonorDense TwoOrderMomentTail NewtonTail
   CausalStageMerge ParametricNodalMoments
 open scoped Matrix
 
-/-- A genuine depth-increase preparation constructs a later high
-cohort on its actual old-plus-prepared prefix. Flattening this prefix
-creates the prescribed chronological fresh block, with no extra
-degrees of freedom, no virtual samples, and no added rows. -/
-theorem StageCohort.exists_paidJumpFreshHead
-    {σ K : Type*} [Field K] [DecidableEq σ]
-    {old prep high n k grade : ℕ} {A : Matrix (Fin old) (Fin old) K} {b : Fin old → K}
-    {x : σ → K} (C : StageCohort A x grade) (positive : 0<k)
-    (next : k+1 < n) (height : n+k ≤ grade)
-    (hold : HasOrder (2*n-1) A b) (paid : ((2*n-1).factorial : K) ≠ 0)
-    (S : Finset σ) (count : S.card = 2*k) (distinct : Set.InjOn x (S : Set σ))
-    (gate : MvPolynomial.eval x (sampleGramGate S (n-k-1)) ≠ 0)
-    (γ : K) (y₀ : Fin prep → K) (T : Finset (Fin prep)) (freshCount : T.card = 2*(k+1))
-    (freshDistinct : Set.InjOn y₀ (T : Set (Fin prep)))
-    (freshGate : MvPolynomial.eval y₀ (sampleGramGate T (n-(k+1)-1)) ≠ 0)
-    (y₁ : Fin high → K) :
+/-- Common chronological realization of a prepared prefix and its
+later decoded receivers. This uses their genuine rooted values and
+actual decoder, independent of where the prepared bank came from. -/
+theorem exists_paidFreshHead_of_preparedDecoder
+    {K : Type*} [Field K] {old prep high q : ℕ}
+    {A : Matrix (Fin old) (Fin old) K}
+    (γ : K) (y₀ : Fin prep → K) (y₁ : Fin high → K)
+    (U₀ : Matrix (Fin prep) (Fin old) K)
+    (hprep : ∀ i, clocks (tableau A U₀ (γ • 1)) (Sum.inr i) = y₀ i ∧
+      PureAt (tableau A U₀ (γ • 1)) (Sum.inr i) (q+1))
+    (E : Matrix (Fin (q+1)) (Fin old ⊕ Fin prep) K)
+    (decode : IsDecoder (tableau A U₀ (γ • 1)) q E)
+    (den : ∀ m, 0<m → m≤q+1 → (m : K) ≠ 0) :
     ∃ (U : Matrix (Fin (prep+high)) (Fin old) K)
       (B : Matrix (Fin (prep+high)) (Fin (prep+high)) K)
-      (C' : StageCohort (tableau A U B) y₁ (n+k+2)),
+      (C' : StageCohort (tableau A U B) y₁ (q+2)),
       B.IsLowerTriangular ∧ (∀ i, B i i = γ) ∧
       (∀ i, clocks (tableau A U B) (Sum.inr i) =
           Sum.elim y₀ y₁ (finSumFinEquiv.symm i) ∧
-        PureAt (tableau A U B) (Sum.inr i) (n+2)) ∧
+        PureAt (tableau A U B) (Sum.inr i) (q+1)) ∧
       ∀ i, C'.stage i = Sum.inr (i.natAdd prep) := by
-  obtain ⟨U₀,hprep,E,decode,_⟩ := C.exists_paidJumpPreparation next height hold paid
-    S count distinct gate γ y₀ T freshCount freshDistinct freshGate
   let B₀ : Matrix (Fin prep) (Fin prep) K := γ • 1
   let P := tableau A U₀ B₀
   let B₁ : Matrix (Fin high) (Fin high) K := γ • 1
@@ -91,15 +86,14 @@ theorem StageCohort.exists_paidJumpFreshHead
     · rw [eHigh,eHigh]
       change B₁ i j = Bf (finSumFinEquiv (Sum.inr i)) (finSumFinEquiv (Sum.inr j))
       exact (Bread (Sum.inr i) (Sum.inr j)).symm
-  let before : StageCohort P y₀ (n+k+1) :=
+  let before : StageCohort P y₀ (q+1) :=
     ⟨⟨Sum.inr,Sum.inr_injective⟩,fun i => (hprep i).1,fun i => (hprep i).2⟩
   let prepared := before.append U₁ B₁
-  let made := StageCohort.of_paidDecodedAppend decode B₁ y₁
-    (fun m pos hm => natCast_ne_zero_of_paid_factorial paid pos (by omega))
+  let made := StageCohort.of_paidDecodedAppend decode B₁ y₁ den
   have clockAll : clocks (shifted e Q) = clocks Q ∘ e.symm := action_shifted e Q 1
   have h0 (i : Fin prep) :
       clocks (tableau A Uf Bf) (Sum.inr (i.castAdd high)) = y₀ i ∧
-      PureAt (tableau A Uf Bf) (Sum.inr (i.castAdd high)) (n+2) := by
+      PureAt (tableau A Uf Bf) (Sum.inr (i.castAdd high)) (q+1) := by
     rw [← same]
     have spot : e.symm (Sum.inr (i.castAdd high)) = prepared.stage i := by
       rw [← finSumFinEquiv_apply_left,← ePrep,Equiv.symm_apply_apply]
@@ -110,7 +104,7 @@ theorem StageCohort.exists_paidJumpFreshHead
         exact fun t ht => prepared.pureAt i t (by omega))⟩
   have h1 (i : Fin high) :
       clocks (tableau A Uf Bf) (Sum.inr (i.natAdd prep)) = y₁ i ∧
-      PureAt (tableau A Uf Bf) (Sum.inr (i.natAdd prep)) (n+k+2) := by
+      PureAt (tableau A Uf Bf) (Sum.inr (i.natAdd prep)) (q+2) := by
     rw [← same]
     have spot : e.symm (Sum.inr (i.natAdd prep)) = made.stage i := by
       rw [← finSumFinEquiv_apply_right,← eHigh,Equiv.symm_apply_apply]
@@ -118,8 +112,8 @@ theorem StageCohort.exists_paidJumpFreshHead
     exact ⟨by rw [clockAll, Function.comp_apply, spot, made.clock_eq],
       (pure_shifted_iff Q e _ _).mpr (by
         rw [spot]
-        exact fun t ht => made.pureAt i t (by omega))⟩
-  let C' : StageCohort (tableau A Uf Bf) y₁ (n+k+2) :=
+        exact made.pureAt i)⟩
+  let C' : StageCohort (tableau A Uf Bf) y₁ (q+2) :=
     ⟨⟨fun i => Sum.inr (i.natAdd prep), by
       intro i j h
       apply Fin.ext
@@ -145,6 +139,44 @@ theorem StageCohort.exists_paidJumpFreshHead
     rcases i with (i | i)
     · exact h0 i
     · exact ⟨(h1 i).1,fun t ht => (h1 i).2 t (by omega)⟩
+
+/-- A genuine depth-increase preparation constructs a later high
+cohort on its actual old-plus-prepared prefix. Flattening this prefix
+creates the prescribed chronological fresh block, with no extra
+degrees of freedom, no virtual samples, and no added rows. -/
+theorem StageCohort.exists_paidJumpFreshHead
+    {σ K : Type*} [Field K] [DecidableEq σ]
+    {old prep high n k grade : ℕ} {A : Matrix (Fin old) (Fin old) K} {b : Fin old → K}
+    {x : σ → K} (C : StageCohort A x grade) (positive : 0<k)
+    (next : k+1 < n) (height : n+k ≤ grade)
+    (hold : HasOrder (2*n-1) A b) (paid : ((2*n-1).factorial : K) ≠ 0)
+    (S : Finset σ) (count : S.card = 2*k) (distinct : Set.InjOn x (S : Set σ))
+    (gate : MvPolynomial.eval x (sampleGramGate S (n-k-1)) ≠ 0)
+    (γ : K) (y₀ : Fin prep → K) (T : Finset (Fin prep)) (freshCount : T.card = 2*(k+1))
+    (freshDistinct : Set.InjOn y₀ (T : Set (Fin prep)))
+    (freshGate : MvPolynomial.eval y₀ (sampleGramGate T (n-(k+1)-1)) ≠ 0)
+    (y₁ : Fin high → K) :
+    ∃ (U : Matrix (Fin (prep+high)) (Fin old) K)
+      (B : Matrix (Fin (prep+high)) (Fin (prep+high)) K)
+      (C' : StageCohort (tableau A U B) y₁ (n+k+2)),
+      B.IsLowerTriangular ∧ (∀ i, B i i = γ) ∧
+      (∀ i, clocks (tableau A U B) (Sum.inr i) =
+          Sum.elim y₀ y₁ (finSumFinEquiv.symm i) ∧
+        PureAt (tableau A U B) (Sum.inr i) (n+2)) ∧
+      ∀ i, C'.stage i = Sum.inr (i.natAdd prep) := by
+  obtain ⟨U₀,hprep,E,decode,_⟩ := C.exists_paidJumpPreparation next height hold paid
+    S count distinct gate γ y₀ T freshCount freshDistinct freshGate
+  let q := n+(k+1)-1
+  have prepRead (i : Fin prep) : clocks (tableau A U₀ (γ • 1)) (Sum.inr i) = y₀ i ∧
+      PureAt (tableau A U₀ (γ • 1)) (Sum.inr i) (q+1) :=
+    ⟨(hprep i).1,fun t ht => (hprep i).2 t (by dsimp [q] at ht; omega)⟩
+  obtain ⟨U,B,born,lower,diag,low,loc⟩ :=
+    exists_paidFreshHead_of_preparedDecoder (q:=q) γ y₀ y₁ U₀ prepRead E decode
+      (fun m pos hm => natCast_ne_zero_of_paid_factorial paid pos (by dsimp [q] at hm; omega))
+  let C' : StageCohort (tableau A U B) y₁ (n+k+2) :=
+    ⟨born.stage,born.clock_eq,fun i t ht => born.pureAt i t (by dsimp [q]; omega)⟩
+  exact ⟨U,B,C',lower,diag,
+    fun i => ⟨(low i).1,fun t ht => (low i).2 t (by dsimp [q]; omega)⟩,loc⟩
 
 /-- A full depth-increase two-order step. The previous high cohort
 supplies the base and previous-depth banks; the new actual prep block

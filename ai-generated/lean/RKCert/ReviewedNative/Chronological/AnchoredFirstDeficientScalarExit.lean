@@ -66,37 +66,29 @@ private theorem polynomial_value_span_card {I J : Type*} [Fintype I] [Fintype J]
 
 set_option maxHeartbeats 3500000
 
-/-- Under the extended unit fallback or the guarded late-collision
-budget, the first-deficient short entrance cannot occur at `g≥3`: its retained actual columns would
-fit in the coefficient span of a single degree-`q` polynomial
-profile through the entire physical suffix. -/
-theorem ResidualBand.first_deficient_scalar_exit_of_collision_guard
-    {κ η : Type*} [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η]
+/-- Once the paid actual edges are retained with a detecting
+predecessor head, the shared physical suffix fills in the remaining
+rows and contradicts independence of the genuine paid columns. -/
+theorem ResidualBand.retained_scalar_suffix_contradiction
     (P : ResidualBand K d g) (anchor : P.x 0=0)
     (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
-    (endUnit : ((d+1:ℕ):K)≠0)
     (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
-    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
-    (ontoG : Function.Surjective G)
-    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) ≃ₗ[K] (κ → K)) :
-    let T₀ := P.bandTransport.vecMulLinear
-    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
-    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
-    let c := g*g+5*g
-    let D := prefixPrimitive P.primitiveMatrix P.W c
-    let T := prefixClock P.x P.W c
-    let H := D.ker ⊓ T.ker
-    ((∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
-    IsCompl G.ker H → g≤rowIngress T₀ 0 (e (g-1)+1) (e g) := by
+    {h c m q : ℕ} (h₀ : 0<h) (hc : h≤c) (cn : c≤d+1) (mD : m≤d)
+    (see : ∀ w∈P.W, (∀ i : Fin (d+1), i.val<h → w i=0) → w=0)
+    (p : PhysicalPrefix (d+1) c → K[X]) (μ : K) (R : Finset ℕ)
+    (μ₀ : μ≠0) (q₂ : 2≤q) (size : q+3≤R.card)
+    (deg : ∀ k, (p k).natDegree≤q)
+    (head : ∀ k, k.val.val<h → (p k).natDegree+2≤q)
+    (edge :
+      let F := PhysicalPrefix (d+1) c
+      let raw (j : ℕ) : F → K := if hj : j≤d then fun k => P.powerColumn ⟨j,by omega⟩ k.val else 0
+      let eval (a : ℕ) : F → K := fun k => (p k).eval (a:K)
+      let ratio (a : ℕ) : K := μ*(a:K)/((a+q:ℕ):K)
+      ∀ j∈R, 2≤j ∧ j<m ∧ ∃ u v w : K, u≠0 ∧ v≠0 ∧ w≠0 ∧
+        ratio j≠0 ∧ ratio (j+1)≠0 ∧ v=ratio j*u ∧ w=ratio (j+1)*v ∧
+        raw j=v • eval (j+1) ∧ raw (j+1)=w • eval (j+2) ∧
+        ∀ k : F, k.val.val<h → raw (j-1) k=u*eval j k) : False := by
   classical
-  intro T₀ C₀ e c D T H guard split
-  by_contra! short
-  obtain ⟨p,q,μ,R,μ₀,q₂,size,deg,head,edge⟩ := P.first_deficient_retained_scalar_edges_of_collision_guard anchor origin units
-    endUnit top tri large near G ontoG L short split guard
-  let h := g*g+3*g
-  let m := 2*g*g+5*g-1
-  have mD : m≤d := by dsimp only [m]; omega
   let I := PhysicalPrefix (d+1) (d+1)
   let F := PhysicalPrefix (d+1) c
   let J := PhysicalPrefix (d+1) h
@@ -105,25 +97,13 @@ theorem ResidualBand.first_deficient_scalar_exit_of_collision_guard
   let x : I → K := fun k => P.x k.val
   let cast (j : ℕ) := ((j+1:ℕ):K)
   let S := R.image cast
-  have lg : 2≤g := by omega
-  have hc : h≤c := by dsimp only [h,c]; omega
-  have cn : c≤d+1 := by
-    dsimp only [c]
-    have eq : g*g≤2*g*g := Nat.mul_le_mul_right g (by omega)
-    omega
-  have h₀ : 0<h := by
-    dsimp only [h]
-    have a : 0<g*g := Nat.mul_pos (by omega) (by omega)
-    omega
-  have md : m≤d := by dsimp only [m]; omega
   let j := physicalPrefixInclusion (n := d+1) cn
   let hf := physicalPrefixInclusion (n := d+1) hc
   let f := physicalPrefixInclusion (n := d+1) (hc.trans cn)
-  have geo := P.first_deficient_sample_geometry origin top tri lg near short
   have visible : Disjoint W (physicalPrefixRestriction (hc.trans cn)).ker := by
     apply Submodule.disjoint_def.mpr
     rintro z ⟨w,hw,rfl⟩ wz
-    have hw0 : w=0 := geo.1 w hw (fun k hk => by
+    have hw0 : w=0 := see w hw (fun k hk => by
       by_cases zk : k=0
       · exact zk ▸ origin w hw
       · have k₀ : 0<k.val := Nat.pos_of_ne_zero (fun z => zk (Fin.ext (by simpa only [Fin.val_zero] using z)))
@@ -349,6 +329,51 @@ theorem ResidualBand.first_deficient_scalar_exit_of_collision_guard
         rw [show rAll k=r kI from dite_eq_left k₀,x,←mul_assoc,mul_inv_cancel₀ (u0 _ _),one_mul])
   rw [Fintype.card_coe] at span
   omega
+
+/-- Under the extended unit fallback or the guarded late-collision
+budget, the first-deficient short entrance cannot occur at `g≥3`: its retained actual columns would
+fit in the coefficient span of a single degree-`q` polynomial
+profile through the entire physical suffix. -/
+theorem ResidualBand.first_deficient_scalar_exit_of_collision_guard
+    {κ η : Type*} [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η]
+    (P : ResidualBand K d g) (anchor : P.x 0=0)
+    (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
+    (endUnit : ((d+1:ℕ):K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
+    (ontoG : Function.Surjective G)
+    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) ≃ₗ[K] (κ → K)) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let c := g*g+5*g
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H := D.ker ⊓ T.ker
+    ((∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
+    IsCompl G.ker H → g≤rowIngress T₀ 0 (e (g-1)+1) (e g) := by
+  classical
+  intro T₀ C₀ e c D T H guard split
+  by_contra! short
+  obtain ⟨p,q,μ,R,μ₀,q₂,size,deg,head,edge⟩ := P.first_deficient_retained_scalar_edges_of_collision_guard anchor origin units
+    endUnit top tri large near G ontoG L short split guard
+  let h := g*g+3*g
+  let m := 2*g*g+5*g-1
+  have mD : m≤d := by dsimp only [m]; omega
+  have lg : 2≤g := by omega
+  have hc : h≤c := by dsimp only [h,c]; omega
+  have cn : c≤d+1 := by
+    dsimp only [c]
+    have eq : g*g≤2*g*g := Nat.mul_le_mul_right g (by omega)
+    omega
+  have h₀ : 0<h := by
+    dsimp only [h]
+    have a : 0<g*g := Nat.mul_pos (by omega) (by omega)
+    omega
+  have see := (P.first_deficient_sample_geometry origin top tri lg near short).1
+  exact P.retained_scalar_suffix_contradiction anchor origin units top tri h₀ hc cn mD see
+    p μ R μ₀ q₂ size deg head edge
 
 /-- Under the written paid unit range, the first-deficient short
 entrance cannot occur at `g≥3`: its retained actual columns would

@@ -84,39 +84,44 @@ private theorem card_two_forbidden_offsets (S : Finset ℕ) (forbidden : ℕ →
 
 set_option maxHeartbeats 2800000
 
-/-- The actual guarded first-deficient polynomial profile gives
-at least `degree+3` distinct retained edges with literal genuine
-states on both ends and a preceding value through the detecting
-head. Both coefficients and ratios are paid. Only the global
-suffix continuation and count remain downstream. Later collisions
-are already in the bad-start budget, so at most two additional
-starts are removed. -/
-theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
+/-- Pay the retained edges of one actual primitive scalar profile
+using its whole-kernel cofactor charges. Only its detected head,
+the guarded dead support, and the exact scalar relations enter. -/
+theorem ResidualBand.anchored_retained_scalar_edges_of_profile
     {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
     (P : ResidualBand K d g) (anchor : P.x 0=0)
     (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
-    (endUnit : ((d+1:ℕ):K)≠0)
     (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
     (large : 3≤g) (near : 2*g*g+5*g≤d+1)
-    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
-    (ontoG : Function.Surjective G)
-    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) ≃ₗ[K] (κ → K)) :
-    let T₀ := P.bandTransport.vecMulLinear
-    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
-    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
-    let c := g*g+5*g
+    {h c : ℕ} (hc : h≤c)
+    (visible : ∀ w∈P.W, (∀ i : Fin (d+1), i.val<h → w i=0) → w=0)
+    (G : (PhysicalPrefix (d+1) c → K) →ₗ[K] (η → K))
+    (L : ((PhysicalPrefix (d+1) c → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K)) :
     let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
     let D := prefixPrimitive P.primitiveMatrix P.W c
     let T := prefixClock P.x P.W c
     let H := D.ker ⊓ T.ker
-    rowIngress T₀ 0 (e (g-1)+1) (e g)<g → IsCompl G.ker H →
+    IsCompl G.ker H → (∀ z∈H, ∀ i : I, i.val.val<h → z i=0) →
+    2*finrank K H≤g →
     ((∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
-    let h := g*g+3*g
+    let t := g-finrank K H
+    let Q' := L.toLinearMap.comp W.mkQ
+    let D' := L.toLinearMap.comp D
+    let T' := L.toLinearMap.comp T
+    let A := shiftedChainPencil (t := t) Q' T' D' G
+    let ρ := algebraMap K[X] (RatFunc K)
     let m := 2*g*g+5*g-1
+    ∀ (r : I → K[X]) (q : ℕ) (μ : K), μ≠0 → 2≤q →
+      (∃ v : I → K[X], ∑ i, v i*r i=1) →
+      (ρ ∘ r)∈rationalPencilKernel T'.toMatrix' D'.toMatrix' 0 →
+      ρ (X+C (q:K)) • rationalRead D'.toMatrix' (ρ ∘ r)=
+        RatFunc.C μ • rationalRead Q'.toMatrix' (parameterShiftVec I (1:K) (ρ ∘ r)) →
+      (∀ bad : Finset K, 0∉bad →
+        (∀ a∈bad, 2≤finrank K (A.map (evalRingHom a)).mulVecLin.ker) →
+        q+bad.card+5≤m ∧ q+bad.card+2*g+(finrank K H)*(g-1)≤m+1) →
     let raw (j : ℕ) : I → K := if hj : j≤d then fun k => P.powerColumn ⟨j,by omega⟩ k.val else 0
-    ∃ (r : I → K[X]) (q : ℕ) (μ : K) (R : Finset ℕ),
-      μ≠0 ∧ 2≤q ∧ q+3≤R.card ∧
-      (∀ k, (r k).natDegree≤q) ∧ (∀ k, k.val.val < h → (r k).natDegree+2≤q) ∧
+    ∃ R : Finset ℕ, q+3≤R.card ∧
       let eval (a : ℕ) : I → K := fun k => (r k).eval (a:K)
       let ratio (a : ℕ) : K := μ*(a:K)/((a+q:ℕ):K)
       ∀ j∈R, 2≤j ∧ j<m ∧ ∃ u v w : K, u≠0 ∧ v≠0 ∧ w≠0 ∧
@@ -124,15 +129,7 @@ theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
         raw j=v • eval (j+1) ∧ raw (j+1)=w • eval (j+2) ∧
         ∀ k : I, k.val.val < h → raw (j-1) k=u*eval j k := by
   classical
-  intro T₀ C₀ e c I D T H short split policy h m raw
-  let W := prefixErrors P.W c
-  let t := g-finrank K H
-  let Q' := L.toLinearMap.comp W.mkQ
-  let D' := L.toLinearMap.comp D
-  let T' := L.toLinearMap.comp T
-  let A := shiftedChainPencil (t := t) Q' T' D' G
-  let ρ := algebraMap K[X] (RatFunc K)
-  have lg : 2≤g := by omega
+  intro I W D T H split support half policy t Q' D' T' A ρ m r q μ μ₀ q₂ bezout pen scalar budget raw
   have mD : m≤d := by dsimp only [m]; omega
   have mg : g+1≤m := by
     have mul : g≤g*g := by
@@ -142,13 +139,7 @@ theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
     omega
   have tl : t≤g := Nat.sub_le _ _
   have mtl : t<m := tl.trans_lt (Nat.lt_of_succ_le mg)
-  have hf : 2*finrank K H≤g := (P.first_deficient_pencil_endpoint anchor tri origin top
-    (fun j => units (j.val+1) (by omega) (by omega)) lg near short).2
   have t₂ : 2≤t := by dsimp only [t]; omega
-  obtain ⟨r,p,μ,μ₀,clock,terminal,q₂,every,head,bezout,pen,scalar,_,rank,budget⟩ :=
-    P.first_deficient_guarded_scalar_degree anchor origin units endUnit top tri large near
-      G ontoG L short split
-  let q := (r p).natDegree
   let cast (s : ℕ) := ((s+1:ℕ):K)
   let null (a : K) := finrank K (A.map (evalRingHom a)).mulVecLin.ker
   let S := Finset.Icc 1 (m-t)
@@ -179,11 +170,7 @@ theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
   have gCard : Good₀.card=(m-t)-bad.card := by
     change (S\Bad).card=_
     rw [Finset.card_sdiff_of_subset badS,bCard,show S.card=m-t by simp [S]]
-  have q₂' : 2≤q := q₂
   have bud := budget bad bOff bHigh
-  have mPlus : m+1=2*g*g+5*g := by dsimp only [m]; omega
-  change q+bad.card+5≤m ∧ q+bad.card+2*g+(finrank K H)*(g-1)≤2*g*g+5*g at bud
-  rw [← mPlus] at bud
   have qM : q≤m := by omega
   have uniq (i j : ℕ) (hi : forbidden i) (hj : forbidden j) : i=j := by
     obtain ⟨hi,iz⟩ := hi
@@ -258,14 +245,14 @@ theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
     have col : cast s+(i.val:K)+(q:K)=0 := by
       rw [shifted,ni,← Nat.cast_add]
       exact z
-    have high : 2≤null (cast s) := P.first_deficient_late_collision_bad anchor origin units top tri lg near G L
-      sr.1 t₂ (sr.2.1.trans mD) short split r q μ μ₀ bezout pen scalar ordinary i late col
+    have high : 2≤null (cast s) := P.anchored_scalar_late_collision_bad anchor origin units top tri hc visible G L
+      sr.1 t₂ (sr.2.1.trans mD) split support r q μ μ₀ bezout pen scalar ordinary i late col
     exact (Finset.mem_sdiff.mp hg₀).2 (Finset.mem_filter.mpr ⟨hsS,high⟩)
   let eval (a : ℕ) : I → K := fun k => (r k).eval (a:K)
   let ratio (a : ℕ) : K := μ*(a:K)/((a+q:ℕ):K)
   have ratioNZ (a : ℕ) (p : 0<a) (b : a≤m) (den : ((a+q:ℕ):K)≠0) : ratio a≠0 :=
     div_ne_zero (mul_ne_zero μ₀ (units a p (b.trans mD))) den
-  refine ⟨r,q,μ,R,μ₀,q₂',edgeCount,every,head,?_⟩
+  refine ⟨R,edgeCount,?_⟩
   intro ev rr j hj
   obtain ⟨s,hs,inside⟩ := Finset.mem_biUnion.mp hj
   have hg₀ := (Finset.mem_sdiff.mp hs).1
@@ -276,8 +263,8 @@ theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
   have simple : null (cast s)=1 := by
     have upper : ¬2≤null (cast s) := fun e => (Finset.mem_sdiff.mp hg₀).2
       (Finset.mem_filter.mpr ⟨(Finset.mem_sdiff.mp hg₀).1,e⟩)
-    have low := P.first_deficient_sample_nullity anchor origin units top tri lg near G L.toLinearMap
-      sob.1 t₂ sD short split.sup_eq_top
+    have low := P.actual_chain_sample_nullity anchor origin units top tri hc visible G L.toLinearMap
+      sob.1 t₂ sD split.sup_eq_top support
     change 1≤null (cast s) at low
     omega
   have paid (i : Fin t) : cast s+(i.val:K)≠0 ∧ cast s+(i.val:K)+(q:K)≠0 := by
@@ -288,8 +275,8 @@ theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
     have r := safe s hs (s+1+i.val) (Finset.mem_Icc.mpr ⟨by omega,by omega⟩)
     exact ⟨by simpa only [cast,Nat.cast_add,Nat.cast_one] using l,
       by simpa only [cast,Nat.cast_add,Nat.cast_one] using r⟩
-  obtain ⟨w,wNZ,later,first,step⟩ := P.first_deficient_scalar_sample_alignment anchor origin units top
-    tri lg near G L sob.1 t₂ sD short split r q μ μ₀ bezout pen scalar simple paid
+  obtain ⟨w,wNZ,later,first,step⟩ := P.anchored_scalar_sample_alignment anchor origin units top
+    tri hc visible G L sob.1 t₂ sD split support r q μ μ₀ bezout pen scalar simple paid
   let i : Fin t := ⟨j-s,by omega⟩
   let k : Fin t := ⟨j-s-1,by omega⟩
   have now : s+i.val=j := by dsimp only [i]; omega
@@ -374,6 +361,68 @@ theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
         ⟨j-1,by omega⟩ := Fin.ext back
       rwa [finEq,ea] at l
 
+
+/-- The actual guarded first-deficient polynomial profile gives
+at least `degree+3` distinct retained edges with literal genuine
+states on both ends and a preceding value through the detecting
+head. Both coefficients and ratios are paid. Only the global
+suffix continuation and count remain downstream. Later collisions
+are already in the bad-start budget, so at most two additional
+starts are removed. -/
+theorem ResidualBand.first_deficient_retained_scalar_edges_of_collision_guard
+    {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
+    (P : ResidualBand K d g) (anchor : P.x 0=0)
+    (origin : ∀ w∈P.W, w 0=0) (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0)
+    (endUnit : ((d+1:ℕ):K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
+    (ontoG : Function.Surjective G)
+    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) ≃ₗ[K] (κ → K)) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let c := g*g+5*g
+    let I := PhysicalPrefix (d+1) c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H := D.ker ⊓ T.ker
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g → IsCompl G.ker H →
+    ((∀ k : ℕ, 0<k → k≤2*(2*g*g+5*g-1) → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) →
+    let h := g*g+3*g
+    let m := 2*g*g+5*g-1
+    let raw (j : ℕ) : I → K := if hj : j≤d then fun k => P.powerColumn ⟨j,by omega⟩ k.val else 0
+    ∃ (r : I → K[X]) (q : ℕ) (μ : K) (R : Finset ℕ),
+      μ≠0 ∧ 2≤q ∧ q+3≤R.card ∧
+      (∀ k, (r k).natDegree≤q) ∧ (∀ k, k.val.val < h → (r k).natDegree+2≤q) ∧
+      let eval (a : ℕ) : I → K := fun k => (r k).eval (a:K)
+      let ratio (a : ℕ) : K := μ*(a:K)/((a+q:ℕ):K)
+      ∀ j∈R, 2≤j ∧ j<m ∧ ∃ u v w : K, u≠0 ∧ v≠0 ∧ w≠0 ∧
+        ratio j≠0 ∧ ratio (j+1)≠0 ∧ v=ratio j*u ∧ w=ratio (j+1)*v ∧
+        raw j=v • eval (j+1) ∧ raw (j+1)=w • eval (j+2) ∧
+        ∀ k : I, k.val.val < h → raw (j-1) k=u*eval j k := by
+  classical
+  intro T₀ C₀ e c I D T H short split policy h m raw
+  have lg : 2≤g := by omega
+  have hc : h≤c := by dsimp only [h,c]; omega
+  obtain ⟨visible,support⟩ := P.first_deficient_sample_geometry origin top tri lg near short
+  have half : 2*finrank K H≤g := (P.first_deficient_pencil_endpoint anchor tri origin top
+    (fun j => units (j.val+1) (by omega) (by omega)) lg near short).2
+  obtain ⟨r,p,μ,μ₀,clock,terminal,q₂,every,head,bezout,pen,scalar,_,rank,budget⟩ :=
+    P.first_deficient_guarded_scalar_degree anchor origin units endUnit top tri large near
+      G ontoG L short split
+  let q := (r p).natDegree
+  have charge (bad : Finset K) (off : 0∉bad) (high : ∀ a∈bad,
+      2≤finrank K ((shiftedChainPencil (t := g-finrank K H)
+        (L.toLinearMap.comp (prefixErrors P.W c).mkQ) (L.toLinearMap.comp T)
+        (L.toLinearMap.comp D) G).map (evalRingHom a)).mulVecLin.ker) :
+      q+bad.card+5≤m ∧ q+bad.card+2*g+(finrank K H)*(g-1)≤m+1 := by
+    obtain ⟨lo,hi⟩ := budget bad off high
+    have mPlus : m+1=2*g*g+5*g := by dsimp only [m]; omega
+    exact ⟨lo,hi.trans_eq mPlus.symm⟩
+  obtain ⟨R,count,edges⟩ := P.anchored_retained_scalar_edges_of_profile anchor origin units top tri
+    large near hc visible G L split support half policy r q μ μ₀ q₂ bezout pen scalar charge
+  exact ⟨r,q,μ,R,μ₀,q₂,count,every,head,edges⟩
 
 /-- The original doubled-range guard gives
 at least `degree+3` distinct retained edges with literal genuine

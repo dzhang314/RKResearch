@@ -17,8 +17,19 @@ open RKResearch.Certified.Graded.Chronological
 
 #check dirk_third_gain18_rule_alg_closed
 #print axioms dirk_third_gain18_rule_alg_closed
+#check dirk_two_sided_stages_of_third_gain18_rule
+#print axioms dirk_two_sided_stages_of_third_gain18_rule
+#check dirk_two_sided_stages_with_native_two_slack
+#print axioms dirk_two_sided_stages_with_native_two_slack
+
 #check dirk_two_slack_word_charge_order256
 #check dirk_word_order256_stages_of_two_slack_high
 #check dirk_word_order256_stages_of_third_gain18_rule
 #check dirk_word_order256_stages_of_two_slack
 #print axioms dirk_word_order256_stages_of_two_slack
+
+-- Including every layer up to the central cut adds no unpaid charge.
+set_option maxRecDepth 4096 in
+set_option maxHeartbeats 1200000 in
+example : dirkTwoSlackWordCharge 7 128 = dirkTwoSlackWordCharge 128 128 ∧
+    dirkTwoSlackWordCharge 7 127 = dirkTwoSlackWordCharge 128 127 := by decide

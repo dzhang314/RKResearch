@@ -92,6 +92,20 @@ theorem dirk_word_order256_stages_of_two_slack_high
   change 129+dirkTwoSlackHighWordCharge 7 128+dirkTwoSlackHighWordCharge 7 127≤s at h
   rwa [dirk_two_slack_high_word_charge_order256.2.2] at h
 
+/-- The general two-slack ledger over nonzero commutative rings. The
+supported large-gain allocations are already closed; only the
+grade-eighteen rule is supplied, over algebraically closed fields. -/
+theorem dirk_two_sided_stages_of_third_gain18_rule
+    {R : Type u} [CommRing R] [Nontrivial R] {s p : ℕ}
+    {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
+    (ha : A.IsLowerTriangular) (ho : HasACWordOrder p A b) (hp : 12 ≤ p) (m : ℕ)
+    (third : ∀ (K : Type u) [Field K] [IsAlgClosed K], DirkThirdGain18Rule K) :
+    (p+1)/2+1+dirkTwoSlackWordCharge m (p/2)+dirkTwoSlackWordCharge m ((p-1)/2) ≤ s := by
+  refine dirk_word_stage_bound_of_alg_closed ha ho ?_
+  intro K _ _ B c tri hoK
+  exact dirk_two_sided_stages_field_of_two_slack_rules tri hoK hp m (third K)
+    (dirk_two_slack_last_exits_alg_closed K)
+
 /-- Only the independent grade-eighteen third-rank gain remains
 as a condition for the 1,350 stage word bound. It is sufficient to
 prove that rule over algebraically closed fields. -/
@@ -100,10 +114,7 @@ theorem dirk_word_order256_stages_of_third_gain18_rule
     {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
     (ha : A.IsLowerTriangular) (ho : HasACWordOrder 256 A b)
     (third : ∀ (K : Type u) [Field K] [IsAlgClosed K], DirkThirdGain18Rule K) : 1350≤s := by
-  refine dirk_word_stage_bound_of_alg_closed ha ho ?_
-  intro K _ _ B c tri hoK
-  have h := dirk_two_sided_stages_field_of_two_slack_rules tri hoK (by decide) 7 (third K)
-    (dirk_two_slack_last_exits_alg_closed K)
+  have h := dirk_two_sided_stages_of_third_gain18_rule ha ho (by decide) 7 third
   change 129+dirkTwoSlackWordCharge 7 128+dirkTwoSlackWordCharge 7 127≤s at h
   rwa [dirk_two_slack_word_charge_order256.2.2] at h
 

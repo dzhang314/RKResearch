@@ -13723,3 +13723,208 @@ sum, and the two other \(q\)-read product. All divisions
 and split-place lifts are of these checked clock-field
 coefficients, with no assumption on real roots of any
 additional candidate polynomial.
+
+### 18.20. The second proper receiver is at least thirteen
+
+Keep the genuine both-six, independent-square three-contrast
+physical-ten chart of §§18.17–18.19, with \(M(a)\ne0\) and
+no singleton root. The second proper weighted row is at least
+thirteen in this exact chart. No other inventory is excluded.
+
+Suppose weighted \(b\) is physical twelve. Its sole
+intermediate \(s=11\) is a later raw copy at some
+\(\theta\in B\) with \(A_{12,s}\ne0\) by §18.19. Put
+\(Z=\{t,u,\theta\}\). For notation call \(b\in Z\)
+unmasked and \(b\in B\setminus\{\theta\}\) masked.
+Both are treated below.
+
+**A nonzero current mismatch pays the global commutator.**
+
+Normalize \(d_0=d/M(a)\). Through physical eleven there
+are four genuine pair contrasts, at \(a,t,u,\theta\).
+The pair at \(a\) has its active old cube and the current
+weighted zero cube; the three other pairs are the two
+nonzero unequal dead cubes on their clocks. Interpolate
+these four cube sums by a cubic \(R_3\). Then
+\(z=d_0^{\odot2}-d_0R_3(C)\) is a true sixth with scalar
+reads through eleven. Let \(p\) be the degree-six fit
+on \(0,S\). We have \(p(0)=p(a)=0\) and
+\[
+                p(x)=-d_{0,x_1}d_{0,x_2}\ne0
+                                \quad(x\in Z).
+\]
+At the actual weighted row twelve, \(z_{12}=0\);
+the only possible scalar mismatch there is \(p(b)\).
+
+**The mismatch cannot vanish.** In the unmasked case this
+holds already by the three nonzero products. Otherwise
+suppose \(p(b)=0\). Then \(z\) fits \(p(C)\mathbf1\)
+through twelve, so \(p,Xp,Jp\) are genuine scalar
+sevenths on that crop, the last by \(Az-\Delta^+p\).
+There are five paired clocks with genuine differences
+through twelve (the four above and old/current \(b\)).
+The true \(d_0\mathcal P_4\) realizes five independent
+physical contrasts, so at most two scalar seventh
+directions exist. The first two \(p,Xp\) are independent
+by the three nonzero \(p\)-reads on \(Z\); hence \(Jp\)
+lies in their plane. Moreover \(Jp(a)=Jp(b)=0\) at the
+actual weighted sites. On the four coordinates
+\(S\setminus\{a,b\}\), the two known primitive rows
+therefore give a two-dimensional kernel by the checked
+two-column pivot. The two specified three-by-three
+minors of \([p,Xp,Jp]\) are homogeneous binary cubics
+in its free coordinates. Their padded Sylvester is a
+unit over the split place, excluding every nonzero
+\(p\). Thus \(p(b)\ne0\) also in the masked case.
+
+**Strict reverse injectivity.** Through eleven the
+contrast map on the actual \(F_6^+\) has rank four:
+\(d_0\mathcal P_3\) independently sees the four pair
+differences, and there are just four. The scalar
+restriction kernel is exactly \(\mathbb R z\), since
+\(F_6^+\) has dimension five and \(z\) has the nonzero
+\(Z\)-reads above. At twelve \(p(b)\ne0\) makes this
+last direction nonscalar as well. Thus \(F_6^+\) has
+rank five on the prefix through twelve and intersects
+the scalar subspace trivially there. The seven clock
+polynomials through degree six are independent on
+these seven actual labels, so \(E_6^+\) has full
+**physical rank twelve** on this prefix. Any reflected
+seventh zero on the strict reverse prefix before
+\(r=1-b\) is supported in forward rows at most twelve;
+it annihilates \(E_6^+\) by the true seam and is
+therefore zero. This proves injectivity without an
+assumed reverse-cubic read at a particular weighted slot.
+
+Now the strict reverse prefix before \(r\) has literal
+seeded zero, the four nonzero seeded proper labels
+other than reflected \(a,b\), and three actual seed-zero
+raws. Let \(H\) be \(Y\) times the hull of those four
+seeded proper labels and \(g_-\) the reflected seed.
+The entire \(H(Y)g_-\) input vanishes on the strict
+prefix, so the genuine grade-seven commutator
+\[
+                     (YN-NY-N^2)H(Y)g_-
+\]
+is zero there and, by injectivity, globally. The current
+read is \(-\delta_b^2 H(r)g_{-,r}\), with nonzero \(H(r)\)
+and seed. Thus the actual \(A_{12,12}=\delta_b=0\).
+
+We also need the intermediate diagonal. In forward
+coordinates use \(L=CA-AC-A^2\) and the cubic-grid scalar
+\(g=J(XP_S)\). The only nonzero proper seeded inputs
+of \(H\) are at \(a,b\); their coefficients in \(g_-\)
+are in ratio \(1/g(a):-1/g(b)\). Indeed the monic
+reflected hull omitting only \(x\) has value
+\(-(1-x)P_S'(x)\) at \(1-x\); multiplying by its
+pinned weight gives \(1/[\operatorname{lc}(L_7')^2g(x)]\)
+by the Legendre differential identity. Deleting the
+other marked clock divides these values by \(b-a,a-b\).
+Literal forward zero may contribute a seed but its
+row in \(L\) is zero. Thus the global zero commutator
+gives \(L_{12,\bullet}/g(b)=L_{10,\bullet}/g(a)\).
+Its column eleven says
+\((b-\theta-\delta_s-\delta_b)A_{12,11}=0\).
+The actual tap is nonzero, so **\(\delta_s=b-\theta\)**.
+Both diagonal conclusions precede their use below.
+
+**Two affine multiplier tests on the same plane.**
+
+Let \(c,d'\) be the labels of \(B\setminus\{\theta\}\).
+Their later dead copies are still future at twelve.
+If the weighted mate is future too, the old singleton
+is the only source of its scalar pool. If its weighted
+mate is the current \(b\), that actual coefficient is
+\(\delta_b=0\), so the old singleton is still the only
+source. Thus the cubic grid at these two labels gives
+\[
+ K_x[1+m(x-a)]={\rm constant}\quad(x=c,d'),\qquad
+ K_x=\frac{\omega_{bx}/g(b)-\omega_{ax}/g(a)}{\omega_{ax}},
+ \quad M(X)/M(a)=1+m(X-a).
+\]
+The checked leader fixes \(m\) uniformly. This uses
+neither a future-column tap nor a nonzero current
+diagonal of a masked receiver.
+
+Since \(\delta_b=0\), \(Az-\Delta^+p\) reads the scalar
+\(Jp\) through twelve even though \(p(b)\ne0\). Its sole
+input mismatch at twelve contributes zero. Also the
+genuine \( (C-b)z\) reads \((X-b)p\) there.
+Consequently \(Jp(a)=Jp(b)=0\) and the actual normalized
+row difference \(\lambda\) of §18.19 annihilates
+\((C-b)z\) through twelve. The five proper \(p\)-reads
+away from \(a\) lie in the kernel of three known rows
+with columns
+\[
+ \bigl(\omega_{ax},\omega_{bx},
+   (x-b)\{\omega_{bx}/g(b)-\omega_{ax}/g(a)\}\bigr)^{\mathsf T}.
+\]
+The minor on \(t,u,\theta\) is a checked unit (also
+for masked \(b\)), leaving a projective line with
+the two free reads at \(c,d'\).
+
+Write \(P_Z=\prod_{x\in Z}(X-x)\). The true
+independent-square seventh bank is
+\(d_0\mathcal P_4+d_0^{\odot2}\mathcal P_1\). For the
+seventh that reads \(Jp\), equal reads at both actual
+dead sites of \(x\in Z\) make its affine square
+multiplier \(Jp(x)/p(x)\), since \(p(x)\) is minus
+their cube product. Therefore
+\[
+              \sum_{x\in Z}\frac{Jp(x)}{P_Z'(x)}
+                      \prod_{y\in Z\setminus\{x\}}p(y)=0.
+\]
+This is a homogeneous binary cubic. In the unmasked
+case the known \(Jp(b)=0\), with \(p(b)\ne0\), gives
+instead the binary quadratic
+\((x-b)p(x)Jp(y)-(y-b)p(y)Jp(x)=0\) on the other two
+labels \(x,y\in Z\setminus\{b\}\). The cubic is retained
+in the masked case.
+
+For the second true multiplier, take the sixth
+\(f_a=(C-a)(C-t)(C-u)d_0\), scalar through ten, and
+its degree-six scalar fit \(p_a\) through that row.
+Then \(Af_a-\Delta^+p_a\) is a genuine seventh.
+At both actual sites of \(t,u\) it reads \(Jp_a\),
+as it does at the old \(\theta\)-site. At stage eleven
+its only correction is the actual current term
+\[
+  \delta_s(\theta-a)(\theta-t)(\theta-u)
+             (d_{0,s}-d_{0,\mathrm{old}\,\theta}).
+\]
+Subtract the two read-per-cube ratios at \(\theta\);
+the cubes are nonzero and unequal. The square
+multiplier at \(\theta\) is
+\([Jp_a(\theta)-\delta_s p_a(\theta)]/p(\theta)\).
+Thus, with \(J^\sharp_x=Jp_a(x)-
+\delta_s p_a(\theta)\mathbf1_{x=\theta}\), the
+second homogeneous binary equation is the quadratic
+\[
+              \sum_{x\in Z}\frac{J^\sharp_x}{P_Z'(x)}
+                       \prod_{y\in Z\setminus\{x\}}p(y)=0 .
+\]
+Both read comparisons use actual current diagonals.
+
+**Exact replay.** Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+option \(\texttt{--physical-twelve-cubic-grid-closure}\). For the vanishing
+current scalar test at \(100279\), all 30 ordered
+\(a,b\) roles and all six choices of the two pivot
+columns (180 checks) have pivot and padded cubic
+Sylvester products \([80182,95794]\). The second
+projective check has shared scalar-unit product 50968.
+In \([360,180,360]\) roles, respectively \(b=t,u\),
+\(b=\theta\), and masked \(b\), the products (leader
+for \(m\), fixed three-column pivot, padded resultant,
+normalized \(M\)-guards, marked primitive guards) are
+\[
+ [[62088,88634,97472,24260,91754],
+   [74065,18516,67281,97824,85178],
+   [28414,82704,88520,54739,74580]] .
+\]
+All homogeneous degrees follow before reduction,
+and all divisions and Sylvester units lift in the
+monic split ordered-root algebra of §13. Padded
+homogeneous tests include infinity. Both the masked
+and unmasked physical-twelve inventories are
+excluded, with no conclusion about physical thirteen
+or other stage-ten charts.

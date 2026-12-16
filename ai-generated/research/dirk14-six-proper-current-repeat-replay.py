@@ -2367,3 +2367,123 @@ if '--physical-ten-cubic-grid-retap' in __import__('sys').argv[1:]:
         print("both-six cubic grid retap:",p,core,counts,products)
 
     check_cubic_grid_retap()
+
+
+if '--physical-twelve-cubic-grid-closure' in __import__('sys').argv[1:]:
+    def check_physical_twelve_cubic_grid_closure():
+        import contextlib
+        import io
+        from itertools import combinations, permutations
+
+        shared = globals().get('aux')
+        if shared is None:
+            with contextlib.redirect_stdout(io.StringIO()):
+                shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+        p=100279
+        S=[26138,39768,49844,50436,60512,74142]
+        inv,hull,ev,card,J,det,*_=shared['helpers'](p,S)
+        res=shared['binary_resultant']
+        Pprime={x:prod(x-z for z in S if x!=z)%p for x in S}
+        g={x:J(hull([0,*S]),x) for x in S}
+        W={(x,z):J(card([0,*S],z),x) for x in S for z in S}
+        core=prod(Pprime.values())*prod(g.values())*prod(W.values())%p
+        assert core
+
+        def replace(A,j,B):
+            return [row[:j]+[x]+row[j+1:] for row,x in zip(A,B)]
+
+        fits={n:[card(range(n),i) for i in range(n)] for n in (3,4)}
+        def coefficients(values):
+            return [sum(x*P[j] for x,P in zip(values,fits[len(values)]))%p
+                    for j in range(len(values))]
+
+        # If the physical-twelve fit has p(b)=0, all p,Xp,Jp are
+        # genuine scalar sevenths on the entire 12-row crop.
+        vanishing_count=0
+        vanishing_products=[1,1]
+        for a,b in permutations(S,2):
+            X=[x for x in S if x not in (a,b)]
+            for j,k in combinations(X,2):
+                c,d=[x for x in X if x not in (j,k)]
+                A=[[W[a,j],W[a,k]],[W[b,j],W[b,k]]]
+                pivot=det(A)
+                assert pivot
+
+                def minors(U,V):
+                    q={c:U,d:V}
+                    rhs=[-U*W[x,c]-V*W[x,d] for x in (a,b)]
+                    q.update({x:det(replace(A,i,rhs))*inv(pivot)%p
+                              for i,x in enumerate((j,k))})
+                    bank=[[q[x],x*q[x],sum(W[x,y]*q[y] for y in X)]
+                          for x in (j,k,c,d)]
+                    return det(bank[1:]),det(bank[:1]+bank[2:])
+
+                forms=list(map(coefficients,zip(*(minors(1,V) for V in range(4)))))
+                assert [f[-1] for f in forms]==list(minors(0,1))
+                unit=res(*forms,det)
+                assert unit,(a,b,j,k)
+                vanishing_count+=1
+                vanishing_products=[x*y%p for x,y in zip(vanishing_products,(pivot,unit))]
+
+        counts=[0,0,0]
+        products=[[1]*5 for _ in range(3)]
+        for a in S:
+            D=[x for x in S if x!=a]
+            for t,u in combinations(D,2):
+                B=[x for x in D if x not in (t,u)]
+                for theta in B:
+                    c,d=[x for x in B if x!=theta]
+                    Z=[t,u,theta]
+                    PZ={z:inv(prod(z-x for x in Z if x!=z)) for z in Z}
+                    for b in (t,u,theta,c,d):
+                        kind=(2 if b in (c,d) else int(b==theta))
+                        E={x:(W[b,x]*inv(g[b])-W[a,x]*inv(g[a]))%p for x in S}
+                        K={x:E[x]*inv(W[a,x])%p for x in (c,d)}
+                        leader=(K[c]*(c-a)-K[d]*(d-a))%p
+                        assert leader
+                        m=(K[d]-K[c])*inv(leader)%p
+                        M={x:(1+m*(x-a))%p for x in B}
+                        assert all(M.values())
+                        v={x:(x-a)*(x-t)*(x-u)*M[x]*inv(W[a,x]*Pprime[x])%p
+                           if x in B else 0 for x in S}
+                        jv={z:(sum(W[z,x]*v[x] for x in S)-
+                               (b-theta)*v[theta]*int(z==theta))*PZ[z]%p for z in Z}
+                        rows={x:[W[a,x],W[b,x],E[x]*(x-b)] for x in D}
+                        A=list(map(list,zip(*(rows[x] for x in Z))))
+                        pivot=det(A)
+                        assert pivot
+                        others=[x for x in Z if x!=b]
+
+                        def tests(U,V):
+                            q={c:U,d:V}
+                            rhs=[-U*x-V*y for x,y in zip(rows[c],rows[d])]
+                            q.update({x:det(replace(A,i,rhs))*inv(pivot)%p
+                                      for i,x in enumerate(Z)})
+                            R=sum(jv[z]*prod(q[x] for x in Z if x!=z) for z in Z)%p
+                            if kind==2:
+                                H=sum(PZ[x]*sum(W[x,j]*q[j] for j in D)*
+                                      prod(q[z] for z in Z if z!=x) for x in Z)%p
+                            else:
+                                x,y=others
+                                H=((x-b)*q[x]*sum(W[y,j]*q[j] for j in D)-
+                                   (y-b)*q[y]*sum(W[x,j]*q[j] for j in D))%p
+                            return R,H
+
+                        samples=list(zip(*(tests(1,V) for V in range(4 if kind==2 else 3))))
+                        forms=[coefficients(samples[0][:3]),coefficients(samples[1])]
+                        assert [f[-1] for f in forms]==list(tests(0,1))
+                        unit=res(*forms,det)
+                        assert unit,(a,t,u,theta,b)
+                        counts[kind]+=1
+                        units=[leader,pivot,unit,prod(M.values())%p,prod(jv.values())%p]
+                        products[kind]=[x*y%p for x,y in zip(products[kind],units)]
+
+        assert vanishing_count==180 and vanishing_products==[80182,95794]
+        assert core==50968 and counts==[360,180,360]
+        assert products==[[62088,88634,97472,24260,91754],
+                          [74065,18516,67281,97824,85178],
+                          [28414,82704,88520,54739,74580]]
+        print("physical twelve, vanishing current scalar:",p,vanishing_count,vanishing_products)
+        print("physical twelve, scalar kernel:",p,core,counts,products)
+
+    check_physical_twelve_cubic_grid_closure()

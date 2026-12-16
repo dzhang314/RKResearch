@@ -67,7 +67,7 @@ The preceding spare-clock results gave \(29,31,38,40,49,52,61,65,75,79\) in the 
 tableau with common diagonal \(1/7\), exact ordinary rooted-tree order
 \(p\), and stage count
 \[
- s\le \frac{p^2}{8}+\frac38 p^{5/3}+O(p^{4/3}).
+ s\le \frac{p^2}{8}+\frac13 p^{3/2}+O(p).
 \]
 The same tableau works over every characteristic-zero field. The
 [Lean-certified nonsingular word floor](../../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean)
@@ -75,8 +75,9 @@ applies since ordinary order pays every word test. The larger parity
 census is \(\lfloor((p+1)^2+4)/8\rfloor\): for \(p=2m\) both sums
 are \(m(m+1)/2\); for \(p=2m+1\) the larger is
 \(\lceil(m+1)^2/2\rceil\). Thus the minimum divided by \(p^2\)
-tends to \(1/8\). The upper is a written construction, and its
-\(p^{5/3}\) term is one-sided.
+tends to \(1/8\). The upper is a written construction and its improved remainder is
+one-sided. The [earlier bound](https://github.com/dzhang314/RKResearch/blob/1705546bcea3d17725e1f10c3954ccd82fe37672/ai-generated/research/rational-sdirk-two-order/higher-orders/FAMILIES-AND-COUNTS.md#a-rational-upper-matching-the-quadratic-leading-term)
+remains pinned at \(p^2/8+(3/8)p^{5/3}+O(p^{4/3})\).
 
 **The paid head.** At target \(p=2n+1\) the old order is \(P=2n-1\).
 For a decoder through size \(d\le P\), the old observations give
@@ -101,19 +102,35 @@ degree at most \(j-1\) and vanishes at \(j=0\), so the old moment
 cost is at most \(m+j-1\le P\). The remaining terms are that child
 with extra root leaves, paid by induction on the largest child size.
 
-**Reusable rows.** Fix \(L\ge2\) for the finite chain. For
-\(k=2,\ldots,L+1\), prescribe \(2k\) fresh negative rows through size
-\(n+k\), using the preceding decoder. These actual rows give the
-decoder through \(d=n+k\). This reserves
-\(B=\sum_{k=2}^{L+1}2k=L^2+3L\) slots. Every other fresh negative
-row can be made pure through \(n+L+2\), tapping only the old rows
-and already paid fresh rows. The solved row needs only the base
-profile. At step \(n+j\) a row from step \(n\) can fill an early
-slot whenever \(1\le j\le L\), since that slot needs purity through
-\(n+j+2\). Prescribe a literal copy, with no new strict taps, and
-[fold its later taps and output weight](../REUSE-AND-COUNTS.md)
-onto the old physical row. The old equations, hence the local
-profile, survive every such fold.
+**Borrowed depth and reusable rows.** At step \(n\) put
+\(L_n=\lfloor\sqrt{n/2}\rfloor\) and \(H_n=2L_n+6\).
+Mark \(H_n\) newly protected negative rows pure through
+size \(n+L_n+2\). The old moments need \(2k\) actual negative
+samples pure through \(n+k\) for the decoder of that size.
+If \(L=L_n\) is unchanged, the immediately preceding high
+cohort supplies \(2(L+1)\) genuine old samples through
+\(n+L+1\). This decoder prepares the fresh high rows
+without intermediate preparation.
+
+When \(L\) increases by one, the preceding high cohort
+supplies \(2L\) samples through \(n+L\). Make
+\(P_n=2(L+1)\) fresh negative rows pure through \(n+L+1\)
+from that decoder. These actual rows pay the decoder
+through \(n+L+1\), after which the remaining fresh rows
+are high. Otherwise put \(P_n=0\). Both cases already
+have two old samples for the base \(q=n+1\), and the
+solved row needs only that base profile.
+
+For copying into step \(n\), the purity certificate of a
+high row born at \(m\) pays the required size \(n+2\) if
+\(n-m\le L_m\). Place virtual copies first, without extra
+early taps, followed by any preparation and then the
+fresh high rows.
+[Fold each copy's later taps and output weight](../REUSE-AND-COUNTS.md)
+onto its physical original. Decoder evaluations use only
+the original old coordinates and already assigned fresh
+rows, not the virtual copies. The old equations and their
+certified local purity survive every fold.
 
 **Choosing the clocks.** The \(1/7\) ladder has at most three interior
 sites, so the [rational scalar gates](RATIONAL-GATES.md) apply with
@@ -128,7 +145,7 @@ hull \(F=(X-z)H\) has \(I(F)=0\) and \(I(XF)\ne0\). Thus the \(p-1\)
 sites integrate through degree \(p-1\) and fail degree \(p\), the bush
 of size \(p+1\). The folds preserve this witness.
 
-**Starting and counting.** Put \(n_0=2(L+1)(L+2)+12\) and \(m=n_0-1\).
+**Starting and counting.** Put \(n_0=100\) and \(m=n_0-1\).
 Begin with the two-stage order-two tableau of diagonal \(1/7\), lower
 entry \(5/7\) and weights \((1/2,1/2)\). Its next bush reads
 \(37/98\ne1/3\). Use the
@@ -139,29 +156,37 @@ ladder sites, \(m-1\) fresh negative sites and one solved site.
 The first two negative early rows are pure through \(m+1\), giving
 a decoder through \(m+1\). At least two later negative early rows
 are then pure through \(m+2\). They supply the two old samples at
-step \(n_0\). The bootstrap costs \(O(n_0^2)\).
+step \(n_0\).
 
-At each deeper step mark \(H_n=\lceil n/(L+1)\rceil\) of its high
-fresh rows. Take no merges in the first \(L\) steps. Thereafter merge
-\(t_n=n-B-H_n\) rows from the last \(L\) marked cohorts. At
-\(n\ge n_0=2B+16\), \(H_n\le\lceil n/3\rceil\le n/2\), so
-\(B+H_n\le n\); also \(H_n\ge2\) and \(n+L+1\le2n-1\). The last \(L\) cohorts have at least
-\(Ln/(L+1)-L/2\) eligible rows, while \(t_n\le Ln/(L+1)-B\) and
-\(B\ge L/2\). Reuse does not consume these rows. Each steady
-increment costs \(2n-t_n=n+B+H_n\); the startup and warmup cost
-\(O(L^4)\) and \(O(L^3)\), respectively. Summing to \(N\) gives
+At \(n_0\), use the one-time full preparation at \(L=7\):
+\(2k\) fresh samples pure through \(n_0+k\) for
+\(k=2,\ldots,L+1\), in chronological order. The
+\(L^2+3L=70\) preparations leave 30 high slots, enough
+to mark \(H_{n_0}=20\). Use no merges through step 107;
+the bootstrap and warmup are fixed costs.
+
+For \(n\ge108\), take \(t_n=n-H_n-P_n\) distinct copies
+from the last \(L-1\) marked cohorts, \(L=L_n\). They
+exist and have \(L_m\ge L-1\), since
+\(m\ge n-(L-1)\ge2(L-1)^2\). They supply at least
+\((L-1)(2L+4)=2L^2+2L-4\) eligible labels. On the
+other hand \(n\le2(L+1)^2-1\) gives
+\(0\le t_n\le n-H_n\le2L^2+2L-5\).
+Reuse does not consume a marked row.
+
+The steady increment is \(2n-t_n=n+H_n+P_n\).
+Here \(H_n=\sqrt{2n}+O(1)\), and upgrades occur
+only at \(n=2L^2\), with total \(\sum_{n\le N}P_n=O(N)\).
+Summing to \(N\) gives
 \[
- s\le \frac{N(N+1)}2+NL^2+\frac{N^2}{2L}
-           +O(NL+N^2/L^2+L^4).
+ s\le \frac{N(N+1)}2+\frac{2\sqrt2}{3}N^{3/2}+O(N)
+   =\frac{p^2}{8}+\frac13p^{3/2}+O(p),\qquad p=2N+1 .
 \]
-Choosing \(L\) nearest to \((N/4)^{1/3}\) changes the two correction
-terms by \(O(N^{4/3})\). At the real minimizer they sum to
-\(3\cdot2^{-4/3}N^{5/3}\); substituting \(p=2N+1\) gives the
-coefficient \(3/8\).
 
 For even \(p\), the one-order tail from \(p-1\) adds at most \(p\)
-different negative rational sites. Their cardinal integrals are
-nonzero, and their monic degree-\(p\) hull has positive integral
-and zero quadrature readout, so the bush of size \(p+1\) fails.
-The finitely many small targets use the same one-order tails directly, with
-the one-row tableau \((1/7,1)\) at order one, where the size-two bush fails.
+distinct negative rational sites. The old odd next bush is
+now paid. The new monic degree-\(p\) hull has positive integral
+and zero quadrature readout, giving the new unpaid bush of
+size \(p+1\). For the small targets, use the one-row tableau
+\((1/7,1)\) at order one, the two-stage seed above at order two,
+and the one-order tails thereafter.

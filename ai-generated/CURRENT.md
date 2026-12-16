@@ -6,7 +6,7 @@
 
 ## December 16: sharp leading stage count for strict SDIRK
 
-The [rational fixed-diagonal construction](research/rational-sdirk-two-order/higher-orders/FAMILIES-AND-COUNTS.md#a-rational-upper-matching-the-quadratic-leading-term) achieves exact ordinary order \(p\) with diagonal \(1/7\) and at most \(p^2/8+(3/8)p^{5/3}+O(p^{4/3})\) stages. Together with the [Lean-certified nonsingular lower bound](lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean), this fixes the leading constant at **1/8 over every characteristic-zero field**. The upper bound is a written construction; the \(3/8\) correction is upper-only. The finite table through order 20 and positive-characteristic claims are unchanged.
+The [rational fixed-diagonal construction](research/rational-sdirk-two-order/higher-orders/FAMILIES-AND-COUNTS.md#a-rational-upper-matching-the-quadratic-leading-term) achieves exact ordinary order \(p\) with diagonal \(1/7\) and at most \(p^2/8+(1/3)p^{3/2}+O(p)\) stages. Borrowing old pure samples for intermediate decoders improves the [earlier \(p^{5/3}\) upper remainder](https://github.com/dzhang314/RKResearch/blob/1705546bcea3d17725e1f10c3954ccd82fe37672/ai-generated/research/rational-sdirk-two-order/higher-orders/FAMILIES-AND-COUNTS.md#a-rational-upper-matching-the-quadratic-leading-term). Together with the [Lean-certified nonsingular lower bound](lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean), this fixes the leading constant at **1/8 over every characteristic-zero field**. The improved remainder is one-sided and the upper is a written construction. The finite table through order 20 and positive-characteristic claims are unchanged.
 
 ## December 15: stronger DIRK lower bounds
 

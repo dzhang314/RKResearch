@@ -859,3 +859,230 @@ written scoped chart exclusion, not a Lean certificate.
 The published \(\gamma=0\) and complementary intersection
 arguments are used only to combine the scopes; this replay
 does not repeat them.
+
+## Linked complementary terminal 1 and an old penultimate: two singular guards
+
+**Scope.** Keep the real ordinary order-ten causal fixed-head six-site
+chart with \(M\mathbf g\ne0\), no pure mean-kernel generator through
+length three, no masks, and the preceding feed, protected isolation,
+weighted-adjoint, distinctness and nonzero-share hypotheses. Use
+\(b=4-a,\ t=0\), old terminal \(T=1\) and old penultimate label.
+The first two live labels \(y,z\) are non-old and their strict
+coefficient is nonzero, so the paid complementary split gives
+\(z=(3y-1)/2\). By symmetry of the complementary scalar formulas
+write the penultimate label as \(a\). Then the third and fourth
+labels are \(b,w\), where \(w\) is the other non-old label. This
+note excludes a singular penultimate-model pivot and a singular
+first-three right-prefix matrix in this chronology. It does not
+exclude the nonsingular linked cases or prove a stage-count bound.
+
+### Shared second-row equation
+
+Write \(r=a(4-a)\), \(s=(r-2)/2\), \(h=3s\),
+\(K=-X^2/2+2X-1\), \(Q=(X-1)(X-a)(X-b)\),
+and \(H_C(X)=(5-X)s-2(X-1)\).
+The old interpolation and quotient for a model \(F\) are
+\(F_F(i)=F(i)/K(i)\) and \(U_F=(KF_F-F)/Q\); put \(U_F^\#=sU_F\)
+and \(B_F=H_CU_F-F_F\). To distinguish model and interpolation,
+below \(R\) is the normalized terminal model at \(1\) and \(V_1\)
+is the corresponding affine-in-terminal correction basis model of
+the five paid moment rows. Write \(f_0=(J-I)K\),
+\(H_y=H_C(y)\), \(\nu=z-y-2\), and let \(\Omega\) be the
+scalar quadratic in the zero-tap companion. Define
+\[
+ \begin{aligned}
+ N&=H_y\Omega(y)K(z)+h\,f_0(y)\Omega(z),\\
+ \Delta&=\frac{f_0(y)H_C(z)\Omega(z)-f_0(z)H_y\Omega(y)}{y-z},\\
+ \mathcal L&=[X]B_R+(y+z)[X^2]B_R,\qquad
+ \mathcal T=3U_R^\#(z)+\nu B_R(y).
+ \end{aligned}
+ \tag{1}
+\]
+The quotient in \(\Delta\) is polynomial. At a genuine tableau
+\(H_y\ne0\), \(D_x\ne0\) on every live clock, and
+\(\Omega(y)=D_zD_w\ne0\). The first calibration and scalar
+cardinal formulas give \(N=H_y\Omega(y)V_z\).
+Using \(h f_0+H_C K=Q\) gives
+\(H_C(z)N-H_y\Omega(y)Q(z)=h(y-z)\Delta\);
+in particular \(N,\Delta\) do not both vanish.
+
+At the second live site the terminal corrected mean is
+\(Q(z)U_R(z)-V_z F_R(z)\).
+Its first entry is \(V_y B_R(y)\). Using
+\(Z_z=-[1+\nu C(z)]V_z+\nu Q(z)/h\) for the common commutator
+therefore gives
+\[
+ V_z\bigl(F_R(z)+[1+\nu C(z)]B_R(y)\bigr)
+ =Q(z)\bigl(U_R(z)+\nu B_R(y)/h\bigr).
+\]
+By (1) this is \(N\mathcal L+\Delta\mathcal T=0\).
+The replay evaluates its multiple by \(y-z\) without dividing
+any scalar recovery factors.
+
+### The penultimate pivot cannot vanish
+
+Define
+\(\mathcal A(F)=B_R(y)F(b)-B_F(y)R(b)\).
+The normalized penultimate model is \(R_a+\eta V_1\).
+The corrected combination with the terminal has zero corrected
+mean at \(y\), hence everywhere, and its actual mean at \(b\)
+vanishes. Since \(b\) is unmasked,
+\(\mathcal A(R_a)+\eta\mathcal A(V_1)=0\).
+Put \(\omega=\mathcal A(V_1)\).
+
+If \(R(b)=0\), the replay separates \(R(a)\) and \(V_1(b)\)
+on all four real boxes. The first-row terminal coefficient
+\(B_R(y)\) cannot vanish: otherwise the terminal corrected
+mean would vanish everywhere, forcing both \(R(a)=0\)
+and \(R(b)=0\) at the unmasked old nonterminal sites.
+Thus \(R(b)=0\) implies
+\(\omega=B_R(y)V_1(b)\ne0\).
+
+It remains to take \(R(b)\ne0\).
+If \(\omega=0\), then \(\mathcal A(R_a)=0\).
+Replace \(R_a\) by \((R_a-R)/(a-1)\), which is affine
+in \(a\) as a quartic model. The two equations are quadratic
+in \(y\); their padded Sylvester degree is 18 in \(a\).
+The factor \(R(b)^2\) is exact: each shifted row pair consists
+of multiples of the same shifted \(B_R\) plus multiples of
+\(R(b)\). In the determinant any term with fewer than two
+\(R(b)\) contributions has a dependent row pair.
+After this division the degree is ten.
+
+At a root of \(H_C(b)\), the value \(y=b\) is a common
+solution since \(B_F(b)=-F(b)/s\) for every model \(F\).
+The three roots of \(H_C(b)=-a^3/2+3a^2/2+3a-7\) are
+simple, and the replay separates \(R(b)\) there.
+The further exact quotient by this cubic has degree seven
+and is nonzero on all three cubic fibres. Thus the common
+root \(y=b\) is the only finite common root in each such
+fibre: two distinct finite roots would give two independent
+evaluation vectors in the padded Sylvester kernel, forcing
+the determinant and its derivative to vanish. All these
+fibres are forbidden by the non-old start.
+The remaining seven lifts fail the actual terminal second-row
+equation by more than \(2^7\). Hence \(\omega\ne0\).
+
+### The right-prefix rank cannot drop
+
+The three paid old-null inputs of length at most three are
+\(\mathbf V,X\mathbf V,EQ\), with independent models \(K,XK,Q\).
+Their first two mean rows are independent because \(V_y\ne0\),
+\(y\ne z\), and \(Q(z)\ne0\) (including when \(V_z=0\)).
+The unique direction killed by both rows has model and mean
+\[
+ \begin{aligned}
+ \kappa&=(s+2)N-h\Delta,\qquad
+ \ell(X)=\kappa(X-y)-NH_y,\\
+ F&=\ell K+NQ,\qquad
+ \mathbf w=EF-\mathbf u\,E\ell .
+ \end{aligned}
+ \tag{2}
+\]
+Indeed \((z-y)\kappa=H_yN-H_y\Omega(y)Q(z)\), which
+gives \(\mathbf w_z=0\), and its first mean is zero by
+\(H_yV_y=Q(y)\).
+A singular third-row prefix means exactly \(\mathbf w_{x_3}=0\).
+Then its paid primitive agrees with the input at both the
+third and fourth rows, independently of any other strict entries.
+
+The symbolic replay verifies
+\(B_{JK}=-1\), \(B_{J(XK)}=1/4-X\), and
+\(B_{JQ}+H_C=r-5/2\). Thus
+\(B_{JF}(y)=\kappa/4+N(r-5/2)\).
+At an unmasked old \(b\) where \(S_{\rm live}\mathbf w=\mathbf w\),
+comparison of the corrected primitive with the terminal gives
+\[
+ B_R(y)\bigl[J F(b)-\ell(b)K(b)\bigr]
+       -\bigl[\kappa/4+N(r-5/2)\bigr]R(b)=0.
+ \tag{3}
+\]
+Here \(S_{\rm live}\mathbf w_b=\mathbf w_b=\ell(b)V_b\),
+and the nonzero factor \(1-u_b/K(b)\) cancels. At a non-old
+fourth clock the replay instead uses the actual undivided
+corrected-mean comparison, clearing its cardinal denominator.
+
+### Third clock \(b\)
+
+Since \(V_b\ne0\), singularity gives
+\(\ell(b)=-H_C(b)N-h(b-y)\Delta=0\).
+Together with the terminal row this requires
+\(h(b-y)\mathcal L-H_C(b)\mathcal T=0\).
+Also \(N\ne0\) since \(b\ne y\), so after scaling (2) let
+\(F=H_y(X-b)K+(b-y)Q\). Equation (3) for this model supplies
+the second cubic.
+
+The degree-30 padded projection has an exact
+\(H_C(b)^2\) factor. To see the second power, express its
+two cubics as
+\(h(b-y)\mathcal L-H_C(b)\mathcal T\) and
+\[
+ H_y P_R(y)+(b-y)Q_R(y),\qquad
+ \begin{cases}
+ P_R(y)=B_R(y)\bigl[J(XK)(b)-bJK(b)\bigr]-R(b)/4,\\
+ Q_R(y)=B_R(y)JQ(b)-(r-5/2)R(b).
+ \end{cases}
+\]
+At a root of \(H_C(b)\), \(B_F(b)=-F(b)/s\), and the
+three symbolic identities above give \(P_R(b)=Q_R(b)=0\).
+Also \(H_y=H_C(b)+(s+2)(b-y)\).
+The first cubic has a simple \(y=b\) root there,
+since \(h\mathcal L\ne0\) by the checked guard. Its lifted
+root has \(y-b=O(a-a_0)\) near each such real \(a_0\).
+On it the second cubic vanishes to order at least two.
+Factor the first cubic by the monic analytic root and use
+resultant multiplicativity; this proves the second power
+even though its padded leading coefficient can vanish at
+\(a_0\). The quotient is nonzero on each of the three
+fibres. If another finite common root existed there, it would
+force the resultant of the remaining analytic factor to
+vanish as well, giving order at least three. Thus precisely
+the forbidden \(y=b\) can occur on each removed fibre.
+
+The remaining degree-24 projection has ten real lifts.
+Four fail the terminal second-row equation by more than
+\(2^{10}\); the other six fail the genuinely paid fourth
+row at \(w\) by more than \(2^{16}\).
+
+### Third clock \(w\)
+
+In this case singularity is exactly
+\(\mathcal M(QF)=0\). Indeed scalar precision applies to
+\(QF\) of degree at most six, and the weighted pairing with
+\(Q\mathbf u\,E\ell\) vanishes by the degree-four cardinal
+identity. Only the remaining non-old mean contributes,
+with nonzero factor \(q_w Q(w)\).
+
+Set
+\(m_j=\mathcal M(X^jQK)\) for \(j=0,1\),
+\(m_2^\#=\mathcal M(Q^2)\),
+\(v=m_1-y m_0\), and
+\(A=(s+2)m_1+m_2^\#-(5s+2)m_0\).
+Then singularity requires \(A N-hv\Delta=0\).
+Eliminate \(N,\Delta\) with the terminal row to get
+\(hv\mathcal L+A\mathcal T=0\).
+For (3) at fourth clock \(b\), take
+\((\kappa,N)=(H_y m_0-m_2^\#,v)\).
+This is a homogeneous normalization using \(\mathcal M(QF)=0\);
+if it is zero, the normalized equation is still necessary
+and its fibre is handled separately. The resulting
+fourth-row equation is cubic in \(y\), since
+\(y\kappa+H_yN=H_y m_1-y m_2^\#\) is affine.
+
+Both cubics are exactly divisible by \(s\). At \(s=0\)
+one has \(Q=H_C K\), \(A=0\), and
+\(\kappa=2N\), so the normalized \(F\) vanishes identically,
+as does the first cubic. The quotient cubics give degree 24.
+The remaining factor \(A/s\) is quadratic with two
+distinct real roots. On these fibres \(m_0\ne0\), and
+\(y=m_1/m_0\) gives the common root through the zero
+normalization. The degree-22 quotient separates at both
+roots, proving as above that neither fibre has any other
+finite common root. At each, the actual terminal row fails
+by more than \(2^{13}\). All fourteen other lifts fail the
+same terminal row by more than \(2^8\).
+
+Run `sdirk16-nonsparse-linked-one-old-penultimate-singular.py`
+beside the shared complementary zero-tap provider. These
+are exact directed replays of the two singular guards, not
+a classification of the nonsingular linked tableaux or a Lean proof.

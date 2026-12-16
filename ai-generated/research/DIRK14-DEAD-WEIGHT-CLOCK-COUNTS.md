@@ -1928,9 +1928,9 @@ tableau of width twenty cannot have twelve dead stages at
 exactly four numerical labels with the terminal-pinned
 Lobatto inventory. In particular this excludes the **live
 literal origin** four-label case, or whenever all forward
-seventh pures are dead. A dead literal origin with the
-nonpure escape and a non-Lobatto terminal weight remains
-open, as do masks with five or more labels. No unrestricted
+seventh pures are dead. Section 14 treats the dead literal origin with a nonpure
+escape and a non-Lobatto terminal weight. Masks with five
+or more labels remain open here. No unrestricted
 absolute zero-weight cap smaller than twelve is claimed.
 
 ### 1. Krylov and dual detection lemmas
@@ -2118,3 +2118,227 @@ steps use precisely the dual pairing budgets through
 grades eight, nine, ten, and eleven, respectively.
 It does not assume injectivity at those grades or
 assume numerical monotonicity of the physical clocks.
+
+## 14. The non-Lobatto twelve-dead four-label branch is impossible
+
+In a real ordinary
+DIRK14 tableau of width twenty, twelve dead stages cannot
+be concentrated on exactly four numerical clocks. Section 13 excludes the terminal-pinned Lobatto subcase. This section treats its dead-origin, nonpure escape
+with \(b_{20}\ne1/56\). Together with the older bound for
+at most three labels the conclusion covers at most four
+dead labels. Masks on five or more dead labels are not
+excluded.
+
+The extra ingredient, beyond the exact first two clean
+receiver ratios, is an actual *shared nonzero nonterminal
+clock*: the reflected cubic's first marked live row must
+read a clock also present among the dead rows. Its cubic
+hull membership and its live terminal-profile membership
+give one additional scalar compatibility test.
+
+### 1. The actual live and dead inventories
+
+Write \(Z\) for the full twelve-axis dead space, and use the
+audited tight middle mask identity. It gives
+\(\dim(F_6^+\cap Z)=5\), and the restriction of \(F_7^-\)
+to \(Z\) is injective (rank \(12-5=7\)), hence the restriction
+of \(F_6^-\) still has rank five. Therefore
+\(\dim(E_7^+\cap Z)=7\) by the middle seam.
+Every such column has scalar model orthogonal to
+\(\mathcal P_6\) by weighted scalar pairings, so that
+model is a multiple of the shifted Legendre \(L_7\),
+normalized by \(L_7(1)=1,\ L_7(0)=-1\).
+If the entire dead-supported space were pure, then
+the forward seventh space would be completely dead and
+the pinned-case conclusion would apply. Thus the model
+line is nonzero, the literal origin is dead (its read on
+a nonpure \(L_7\)-model column is nonzero), and the live
+image of \(F_7^+\) is the line \(L_7(c)\) restricted to
+the live coordinates, by subtracting the polynomial
+model of a dead-supported column. All sixth pures are dead.
+
+Use the literal terminal model
+\(\Phi(x)=56b_{20}xD(x)\), \(D=L_7'/56\), from the
+tight borders. Then \(e_{20}-\Phi(c)\) is a seventh
+pure with live image
+\((1-56b_{20})L_7(c)\), by its terminal read. Thus
+each nonterminal live clock is a root of
+\[
+               \Pi(x)=56b_{20}xD(x)+(1-56b_{20})L_7(x).
+\]
+There are at least seven distinct nonunit quadrature
+labels with nonzero pools: otherwise \(1-x\) times the
+squared hull of at most six such labels would violate
+the degree-thirteen scalar moment test. There are
+only eight live stages including the terminal, so
+all eight live clocks are distinct and the terminal
+is the unique live clock one. No live clock is zero
+because \(\Pi(0)=-(1-56b_{20})\ne0\). Also \(L_7\)
+does not vanish at any live stage: at a nonterminal
+live root of \(\Pi\) this would force \(D\) to vanish
+there too, contradicting the simple Legendre roots;
+at the terminal \(L_7(1)=1\).
+The exact four dead labels are consequently zero and
+three nonzero labels, denoted by \(\Lambda\).
+
+### 2. Two proper live receivers give two equations
+
+Let \(a,b\) be the first two distinct nonzero labels
+outside \(\Lambda\) in physical forward chronology,
+with physical rows \(i<j\). They are live and proper:
+there are at least five nonzero live labels outside
+the three-label hull, and the sole live unit row
+is the terminal. Normalize \(x=c/a,\ N=A/a\) and
+\(t=b/a\ne0,1\); this scales the model discrepancies,
+not the overall endpoint of the method. Let \(H\)
+be the monic cubic hull of \(\Lambda/a\), \(Q=xH\),
+\(R=(x-1)Q\), and \(Jp(z)=\int_0^z p(x)\,dx\).
+Before row \(i\), \(Q(x)\) vanishes (the other
+possible preceding clock is zero, included by its
+factor \(x\)). Strictly before row \(j\) its sole
+nonzero entry is at \(i\); the live clock \(a\) has
+just one physical occurrence (outside the dead hull
+and live distinctness), and zero-clock repeats cause
+no input. The input \(R(x)\) is zero through the
+strict prefix before \(j\).
+
+The commutator on \(Q\) is sixth pure, so its read
+at \(i\) is zero and the diagonal there is zero.
+The commutator on \(R\) is seventh pure and zero by
+causality at \(i\). Since the live seventh line is
+\(L_7(c)\) with nonzero read at \(i\), it also vanishes
+at \(j\), forcing that diagonal zero. Thus the fourth-
+and fifth-degree inputs \(Q,xQ\) give
+\(JQ(1)=J(xQ)(1)=0\). The sixth-grade primitive
+of \(R\) gives \(JR(t)=0\).
+The seventh pure for \(xR\) (degree-six input) reads
+\(-J(xR)(1),-J(xR)(t)\) at the two stages, so their
+ratio is
+\[
+       W=\frac{L_7(b)}{L_7(a)}
+        =-\frac{t^4P_4(t)}{D_t},\quad
+ P_4(t)=100t^4-460t^3+819t^2-672t+210,\quad
+ D_t=(5t-2)(7t-6).
+\]
+For detail, the first two moments force
+\(H=H_1+\rho H_2\) with
+\(H_1=x^3-12x^2/7+6x/7-4/35\) and
+\(H_2=x^2-6x/5+3/10\).
+The primitive \(JR(t)=0\) gives
+\(\rho=-2D_t/(21(4t-3))\) as in the earlier actual
+two-receiver notes: \(4t-3=0\) is already impossible
+in the moment equation. If \(\rho=0\), the seventh
+read \(J(xR)(1)=\rho/600\) is zero and hence
+\(J(xR)(t)=0\) too. The two \(H_1\) primitive factors
+\((5t-2)(7t-6)\) and \(30t^2-35t+8\) have no common
+root outside 0 and 1. Thus \(\rho\ne0,D_t\ne0\), and
+direct integration gives the displayed ratio.
+There is no inequality between the numerical clocks
+\(a,b\) assumed by these equations.
+
+As both \(a,b\) are roots of \(\Pi\), and
+\(L_7(a)L_7(b)D(a)D(b)\ne0\), the same ratio also equals
+\(bD(b)/(aD(a))\). Put \(\xi=1/a\) and write
+\[
+ F(\xi,z)=\xi^6 D(z/\xi),\qquad G(\xi,z)=\xi^7 L_7(z/\xi).
+\]
+Thus \(U(\xi,t)=V(\xi,t)=0\) where the two polynomials are
+\[
+ U=D_tG(\xi,t)+t^4P_4(t)G(\xi,1),\qquad
+ V=D_tF(\xi,t)+t^3P_4(t)F(\xi,1).
+\]
+
+### 3. The shared clock supplies a third equation
+
+Multiplying any vector in \(F_3^-\) by the four-label dead
+hull in the reflected clock gives a true \(F_7^-\) pure
+whose dead restriction vanishes. Exact grade-seven
+injectivity makes the product zero, so all \(F_3^-\)
+profiles are supported on the dead clock labels. At the first nonzero marked live clock in reverse chronology, if the clock were outside the dead hull, both marked primitive discrepancies on \(y\) and \(y^2\) would vanish. All earlier marked seed inputs are zero, so the first discrepancy forces the diagonal to be half this nonzero reflected clock. The second discrepancy is then the seed times the clock cube divided by six, which is nonzero. In original coordinates this stage therefore gives a shared clock \(\theta\) in the dead hull and the live nonterminal set. It differs from 1 because its
+reflected clock is nonzero, from 0 because there is no
+live zero, and from the clocks \(a,b\) because both
+are outside the dead hull.
+
+Put \(u=\theta/a\), so \(u\ne0,1,t\). The condition
+\(H(u)=0\), cleared of its already nonzero denominator,
+is \(H_t(u)=0\) for
+\[
+ H_t(u)=3(4t-3)(35u^3-60u^2+30u-4)
+                  -D_t(10u^2-12u+3).
+\]
+Also \(\Pi(\theta)=\Pi(a)=0\) gives \(S(\xi,u)=0\), where
+\[
+                S(\xi,z)=zF(\xi,z)G(\xi,1)-F(\xi,1)G(\xi,z).
+\]
+This is divisible as an integral polynomial by \(\xi\)
+(the constant in \(\xi\) cancels) and by \(z-1\)
+(the evaluation at 1 cancels); the latter remains
+an exact division after removing \(\xi\).
+Write \(S_0(\xi,z)=S(\xi,z)/(\xi(z-1))\).
+The equations \(U=V=0\) also give \(S(\xi,t)=0\)
+directly, and hence \(S_0(\xi,t)=0\) since \(\xi\ne0\)
+and \(t\ne1\). Use the ordinary polynomial divided
+difference
+\[
+             T(\xi,t,z)=
+                   \frac{S_0(\xi,z)-S_0(\xi,t)}{z-t}.
+\]
+At the shared actual clock \(u\ne t\), it is zero.
+Thus \(M(\xi,t)=\operatorname{Res}_{z}(H_t(z),T(\xi,t,z))=0\),
+and consequently the ratio \(t\) must be a common
+root of
+\[
+      A(t)=\operatorname{Res}_{\xi}(U,V),\qquad
+      B(t)=\operatorname{Res}_{\xi}(V,M).
+\]
+Padded Sylvester resultants still vanish at all these
+specializations, including any specialization with a
+leading-degree drop, since there is a common finite
+root at each required eliminating step.
+
+### 4. Exact and modular finite certificate
+
+The [standalone Python replay](dirk14-twelve-dead-four-label-generic-replay.py) uses fraction-free
+integer Bareiss determinants and exact Newton
+interpolation to compute the principal resultant \(A\).
+Its interpolation degree bound is \(6\cdot9+7\cdot8=110\).
+The primitive integral polynomial has degree 104 and
+admits exact integral removal of \(t^{21}(t-1)^{13}\).
+The quotient \(A_0\) has degree 70 and nonzero reads at
+0 and 1. No factor chosen from a modular degeneration
+is discarded. The actual \(t\) differs from 0 and 1,
+so it must be a zero of this quotient.
+
+For the modular check of \(B\), work in the single
+prime field \(\mathbb F_{449}\). The degree bounds for
+\(T\) in \((\xi,t,z)\) are \((12,5,5)\).
+The degree bounds for \(M\) are \((36,25)\) in
+\((\xi,t)\), since \(H_t\) has degrees \((2,3)\) in
+\((t,z)\). Hence \(B(t)\) has degree at most
+\(36\cdot8+6\cdot25=438<449\). Exact interpolation
+of all padded modular Sylvester samples at 439
+distinct ratios therefore computes the whole
+modular resultant, with no omitted infinite-root
+or degree-drop specializations. An extra independent
+sample is checked. The modular result is
+\[
+       \deg(\overline{A_0})=70,\qquad
+       \deg(\overline B)=390,\qquad
+       \gcd(\overline{A_0},\overline B)=1 .
+\]
+The leading coefficient of \(A_0\) is preserved
+modulo 449. Thus a nonconstant primitive rational
+common factor (after Gauss) would have a leading
+coefficient dividing that unit and would remain a
+nonconstant common factor modulo 449. This contradiction
+does not require knowing the exact degree of \(B\);
+the interpolation degree bound and its nonzero
+modular reduction suffice. In particular neither
+a hidden \(t=0,1\) factor nor a lost leading term
+can account for the gcd test.
+
+This excludes the non-Lobatto exact-four case. It
+uses the exact initial reflected restriction injection
+at grade seven and the two actual outside receivers,
+not an asserted generic grade-eight injection or any
+assumption on five or more dead labels.

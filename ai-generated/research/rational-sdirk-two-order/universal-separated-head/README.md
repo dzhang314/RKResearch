@@ -212,3 +212,32 @@ test `--block-reuse --block-cap=2 14 15` exercises both parities,
 both a folded interior lift and a block refresh, and base change
 modulo 289. The cap is for the finite replay, not the asymptotic
 estimate. This sharper upper bound is not a Lean certificate.
+
+### Prescribed unit diagonals
+
+**Written corollary.** For every positive \(p\), every nonzero commutative unital ring \(R\) with \(p!\) a unit, and every prescribed \(\gamma\in R^\times\), there is a lower triangular, common-diagonal-\(\gamma\) tableau of exact ordinary order \(p\). The written retained-decoder bound remains
+\[
+  s\le p^2/8+(\sqrt2/3)p^{3/2}+O(p).
+\]
+The construction has literal output moment \(b^{\mathsf T}c^p=0\), so its cleared next bush defect is \(-1\). This is a written corollary of the retained-decoder construction above, not a generalization of the [Lean diagonal-one theorem](https://github.com/dzhang314/RKResearch/blob/313df162047fcba7d4ce3bdef92af79f70d1464f/ai-generated/lean/RKCert/ReviewedNative/SDIRKPaidRingLeading.lean).
+
+**Transfer of the actual lift.** Work over \(A_p[g,g^{-1}]\), \(A_p=\mathbb Z[1/p!]\), then specialize \(g\) to \(\gamma\) by the paid integer map. Keep the same integer head \(0,\ldots,t\) and the same old probes. Put the single late pin block in reverse index order with
+\(\eta_k=1-(2k-1)g\), \(1\le k\le a=t-q-1\), and physical pin weights one. A pin difference is a unit \(2(i-j)g\); the head-only Vandermonde is unchanged. No difference between a head, a pin, a probe, or an old row is inverted. Solve the same triangular strict pin equations \(L_{P_j}S=-L_{P_{j+1}}/(j+1)\), \(P_j=\prod_{k\le j}(X-\eta_k)\), where \(L_f=(w_i f(c_i))_i\). The physical new block is now \(B=gI+S\). Its adjoint is
+\[
+ G(P_j)=gP_j-P_{j+1}/(j+1),\qquad
+ h_j=J^*(X^j)-G(X^j),\qquad J^*f(X)=\int_X^1 f .
+\]
+The pin sums \(s_j=j(1-jg)\) give \(s_j/j-g-s_{j+1}/(j+1)=0\) for \(j\ge1\); hence the top two coefficients cancel, and \(\deg h_j\le j-1\). At \(j=0\), \(g+\eta_1=1\) gives \(h_0=0\). All divisions are by the same paid integers or the unit pin and head determinants. The pin-only correction of the old feed, low-child purity, and actual high-child induction therefore use exactly the previous degree inequalities.
+
+A fresh head or old probe uses its own diagonal \(g\) and old strict feed \(E_x(J-g\,\mathrm{id})D\). Probes retain zero old output during preparation; sample-bank selectors and their left inverses already lie in \(A_p\) and still work after scalar extension, since the old ordinary order pays the same monomial moments. A virtual head copies only its donor's strict row and uses its own diagonal \(g\); the same rooted recurrence proves equality on every tree, and the same causal fold preserves the weighted reads and degree-\(t\) zero moment. Head and pin counts, retained decoder, block depth, and expiry data all stay unchanged.
+
+**Both initial parities.** Start with one row of diagonal \(g\) and give that row weight zero. For odd parity append a row at clock \(0\), with weight one. For even parity append three rows at clocks \(0,1,2\), with weights \(1/4,1,-1/4\). Each appended row has strict tap \(x-g\) to the original row, its own diagonal \(g\), and nothing else. These are respectively exact orders one and two; their next clock moments are both zero. The order-two case only needs \(2\) invertible. This adds at most two seed rows to the earlier count. All later orders still increase by two and the \(t\)-th moment target is literally zero (no inverse of \(t+1\)). Thus the nonzero cleared next bush survives every allowed specialization.
+
+**Nonunit obstruction to these adjoints only.** Suppose \(2\) is a unit in \(R\), and a finite lower triangular new block \(B\) of common diagonal \(\gamma\) is required to satisfy, for its weights \(w\), clocks \(c\), and some scalar \(h\),
+\[
+  L_1 B=L_{1-X},\qquad
+  L_X B=L_{(1-X^2)/2-h},\qquad L_1\mathbf1=1,\quad L_X\mathbf1=1/2.
+\]
+These are exactly \(j=0,1\) of the strong adjoint with \(h_0=0\), \(h_1=h\), when both degrees are used. If \(\gamma\) were a nonunit, reduce at a maximal ideal containing \(\gamma\), making the diagonal zero. The latest nonzero output weight has clock \(1\) by the first row identity; the second at that same coordinate gives \(h=0\) in this residue. If any nonzero output lies off clock \(1\), take its latest position. All later nonzero weights are at clock \(1\), so the two **left** reads there coincide by strictness and the zero diagonal. The difference on the right is \(-w_i(c_i-1)^2/2\), which cannot vanish. Thus every nonzero residue output is at clock \(1\), making the two prescribed scalar moments equal instead of \(1\) and \(1/2\). This contradiction needs no pin geometry or nonzero weight in the original ring. It does not forbid a different construction or an ordinary SDIRK tableau with a nonunit prescribed diagonal. It does not apply to a lift that has no \(j=1\) adjoint.
+
+**Bounded sanity (not the proof).** The read-only overlay switches only the actual diagonal operations, pin abscissae, and parity seeds in the pinned replay. Exact rational orders \(1,2,3,4,12,13\) passed. At \(\gamma=2\), orders \(12,13\) had respectively 61 and 70 physical rows, 11 and 12 real folds, and passed the full independent rooted recurrence again modulo \(13^2\) and \(17^2\). No tracked runner changes.

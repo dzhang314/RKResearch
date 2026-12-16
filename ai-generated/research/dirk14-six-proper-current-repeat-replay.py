@@ -3550,3 +3550,36 @@ if '--physical-ten-one-active-measured-lower-rank' in __import__('sys').argv[1:]
         assert result=={1237:(258,1197,[6,30,6],1077,742),
                         100279:(65139,69288,[6,30,6],3362,80872)}[p]
         print("one active, measured hidden fifth:",p,*result)
+
+
+if '--physical-ten-one-active-unmeasured-old-a' in __import__('sys').argv[1:]:
+    def check_one_active_unmeasured_old_a():
+        from itertools import combinations
+        for p,S in ((1237,[184,435,507,731,803,1054]),
+                    (100279,[26138,39768,49844,50436,60512,74142])):
+            inv,_,_,_,_,_,_,_,_,_,W,_=_physical_thirteen_clock_bank(p,S)
+            goods=[prod(W.values())%p,1,1,1]
+            counts=[0,0,0]
+            for a in S:
+                D=[x for x in S if x!=a]
+                dP={x:prod(x-y for y in D if x!=y)%p for x in D}
+                g={x:inv(W[a,x]*dP[x]) for x in D}
+                T0,T1=[sum(x**j*g[x]*inv(x*dP[x]) for x in D)%p for j in (0,1)]
+                assert T0
+                goods[1]=goods[1]*T0%p;counts[0]+=1
+                z={x:(T0*x-T1)*g[x]%p for x in D}
+                for t in D:
+                    r=(T1-t*T0)%p
+                    assert r
+                    goods[2]=goods[2]*r%p;counts[1]+=1
+                Jp={x:sum((y-a)*z[y]*W[x,y] for y in D)%p for x in D}
+                for U in combinations(D,4):
+                    r=sum(Jp[x]*prod(z[y] for y in U if x!=y)
+                          *inv(prod(x-y for y in U if x!=y)) for x in U)%p
+                    assert r
+                    goods[3]=goods[3]*r%p;counts[2]+=1
+            assert all(goods) and counts==[6,30,30]
+            assert goods=={1237:[33,1114,786,542],100279:[21935,10233,79569,30036]}[p]
+            print("one active, unmeasured old a:",p,counts,goods)
+
+    check_one_active_unmeasured_old_a()

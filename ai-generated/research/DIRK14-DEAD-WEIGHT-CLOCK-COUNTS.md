@@ -15085,3 +15085,59 @@ Both split primes check six binary roles and \(30+6\) ternary roles. The exact r
  (65139,69288,[6,30,6],3362,80872)
 \]
 at \(1237,100279\), respectively. Existing typed and two-axis providers are reused without new checks for the cases not having a fifth-only spare. Together with §18.28, this excludes the measured old-\(a\) branch with one active cubic in the stated zero-pool mask. An unmeasured old \(a\) is not covered.
+
+### 18.30. The unmeasured silent old current in the one-active case
+
+**Scope.** Keep the exact six-proper, live-literal-origin, twelve-dead, real ordinary order-14 width-twenty mask of §18. First proper receiver \(a\) is physical ten, \(M=0\), there is one strictly old \(a\)-site, it is cubic-silent, and there is exactly one active strict cubic label. Its actual old \(a\)-tap of \(\beta\) is zero. This excludes the unmeasured-old-\(a\) slice at all \(\kappa\), without touching inventories with multiple strict old \(a\)-copies.
+
+**The actual two spares.**
+
+Use the §18.5 bank with \(D=S\setminus\{a\}\), \(P=P_S\), \(H=XP\), actual receiver diagonal \(\delta\). Each singleton in \(D\) is cubic-silent by its zero cubic pool and nonzero scalar tap. Both raw rows kill the sole active block, by its zero pool and the paid \(\mathfrak w d=0\). Causally concentrate its cubic to one genuine third axis, carrying both rows, seed, and word spaces. Among the strict proper sites that remain on \(D\), exactly one clock \(\tau\) has a passive repeat. Concentrate \(\beta\) to one seeded measurement there and normalize the five \(D\)-measurement seeds. There are two passive spares, the old \(a\) and an extra \(\tau\)-site of carried seed \(\gamma\). Both are raw \(\beta\)-zero, and the dirty axis is ignored by both raw rows. The current receiver remains last and pure-zero. The two actual \(a\)-clock pools give
+\[
+ \delta=\omega_a\ne0,\qquad w_a:=\mathfrak w_{\mathrm{old}\,a}
+                           =\kappa/H'(a)-\delta^2.
+\]
+Write \(w_s=\mathfrak w_s\) for the spare-\(\tau\) tap. Neither spare is counted as a measurement.
+
+Set \(g_x=1/[\omega_x P_D'(x)]\) on \(D\), and use the two clock sums
+\[
+ T_i(a)=\sum_{x\in D}\frac{x^i}{\omega_x x P_D'(x)^2},\qquad i=0,1 .
+\]
+The exact checks below give \(T_0\ne0\) and \(T_1-\tau T_0\ne0\) in every proper role.
+
+**Rank-three geometry cannot survive.**
+
+The measured fifth lies in \(g\mathcal P_2\) by its two \(\beta\) moments. If it has rank three, the measured sixth contains its four shifts \(g\mathcal P_3\). Tight \(f_6=5\) then makes the measured sixth kernel precisely the true dirty axis. Lift \(g\) to a real fifth \(z\). Comparing its clock shift to a fifth of geometry \(Xg\) leaves only the dirty axis; repeat for the second shift. Thus \(z,Cz,C^2z\) have true fifth prefix lifts with zero current as usual, and \(C^3z\) has a sixth lift. The actual passive fifth/sixth are \(z\mathcal P_2,z\mathcal P_3\).
+
+If \(\kappa\ne0\), the genuine \(\mathfrak w(C-a)(C-\tau)z=0\) now erases both passive spares and gives \(\kappa(T_1-\tau T_0)=0\), impossible. If \(\kappa=0\), then \(w_a=-\delta^2\ne0\). The two genuinely paid \(\mathfrak w z,\mathfrak w Cz\) separate the two spare terms, so \(z_a=0\). If \(z_s-\gamma z_\tau\ne0\), take \(q=(X-\tau)L\) with \(L\) the signed affine mask of §18.11 for the role \((a,\tau)\). The true fifth \(q(C)z\), adjusted on its dirty coordinate, matches the scalar fit \(p\) on the entire strict crop including both spare sites. Its proper readings on \(D\) are \((x-a)(x-\tau)L(x)/[\omega_xP'(x)]\); at \(a\) the fit is zero. The same signed guard makes \(p\) degree at most five with \(Jp(\tau)\ne0\). But the corrected true sixth reads scalar \(Jp\) at the paired \(\tau\) sites; its \(z\mathcal P_3\) form and the nonzero contrast force \(Jp(\tau)=0\).
+
+If instead the \(\tau\) contrast is zero, let \(\ell^{\mathsf T}=e_s^{\mathsf T}-\gamma e_\tau^{\mathsf T}\) on the actual passive pair; let \(B\) be the strict passive primitive. The whole sixth is aligned there, and \(\ell\) kills scalar marks. Compensating the single dirty input proves \(\ell B G(p)=0\) for all \(\deg p\le5\), and \(\ell B(zq)=0\) for all \(\deg q\le2\), via real scalar advances and real fifth lifts. Thus the seeded numerical pools of \(\ell B\) are \(K/H'\) on \(0,S\). Testing the scalar-aligned \((C-a)z\) uses \(z_a=0\) and gives \(K T_0=0\). Hence the actual row has no singleton taps, and at \(\tau\) it is proportional to \(\ell\). The true \(Ad\)-test also gives zero actual dirty tap. Triangularity and clock support therefore give a nonzero \(A,C\)-invariant row that kills the seed, impossible by full \(E_{11}^+\). This handles both rank-three possibilities without a last-row assumption.
+
+**The lower-rank carriers.**
+
+If \(w_a=w_s=0\), then \(\kappa=\delta^2 H'(a)\ne0\). Use §16.10's fully aligned branch on \(D\), with the two seeded-spare possibilities at the proper clocks \(a,\tau\). Fourth geometry is zero by the aligned Gram; the true first-two distinct seeded non-axis \(J\)-hull therefore puts both readings on the two spares. Its fourth-axis lifts, signed fifth/Cramer cuts, or short first-clean primitive use those actual spare seeds and their distinct proper clocks. None needs a measurement at \(a\).
+
+Otherwise fourth geometry is nonzero. If zero, the exact same first-two true fourth hull has nonzero reads on both distinct spares, and the paid \(\mathfrak w,\mathfrak w C\) tests would kill both raw spare taps. Since fifth rank is at most two, fourth geometry is a line and fifth geometry has rank two: the first clock shift of any nonzero fourth geometry cannot be an eigenline in the nonzero-weight \(\beta\) hyperplane. Sixth geometry has rank at least three.
+
+* With both raw spare \(\mathfrak w\)-taps nonzero, their distinct clocks make the invisible fourth kernel just \(d\). A fifth with zero measurement reads beyond \(d\) would have nonzero reads on both spares; its shift and \(d\) give three invisible sixth directions, against the three measured sixth directions. Thus the genuine strict fourth/fifth are \(d,Z\) and \(d,Z,CZ\); the typed 1260-role transfer of §16.10 applies to the actual first three distinct seeded non-axis labels, possibly including old \(a\).
+* If \(w_a=0,w_s\ne0\), then \(\kappa\ne0\). The single active-spare branch of §16.10 applies after the rank cap already earned. Its measured contrast is at the unchanged proper measured clock \(\tau\). The other spare is the raw-ignored old \(a\): if an actual fourth lift of it exists, remove it and the dirty axis for the independent \(\tau\) test of §16.9; if it has no fifth lift, use the same typed 1260. In the fifth-only case, its actual compensated removal leaves exactly \(0,D\) with the \(\tau\) mate and spare in the strict passive block, the precise carrier of the existing last-column argument. The actual current diagonal remains \(\omega_a\); an old-\(a\) dirty/passive input already removed never becomes a measurement at \(a\).
+* If \(w_a\ne0,w_s=0\), a zero-geometry fourth or fifth has only the dirty and spare-\(\tau\) coordinates. A true fourth spare lift and the dirty coordinate reduce to the already checked two-axis passive carrier of §18.27, now with old \(a\) as the sole remaining extra proper passive read, not a second \(\tau\)-spare. With no fifth spare lift, the typed 1260 again applies. It remains the genuine fifth-only spare-\(\tau\) lift, detailed next.
+
+With \(w_a\ne0,w_s=0\) and a fifth-only spare axis, take the genuine fourth measured generator \(z\). The fifth/sixth geometry are exactly \(z\mathcal P_1,z\mathcal P_2\) (two independent invisible sixth axes and the three independent clock reads). The three paid \(\beta C^j z\), \(j\le2\), give \(z_x=g_x N(x)\) on \(D\), \(N\) affine and nonzero.
+
+If \(\kappa\ne0\), \(\mathfrak w(C-a)z=0\) fixes projective \(N=T_0 X-T_1\). The true fifth \((C-a)z\), adjusted by the genuine dirty and fifth spare axes, matches the scalar fit \(p\) through the current, with \(p(a)=0\). Its degree-six leading coefficient vanishes by its actual \(\mathfrak w\)-test, so the compensated advance gives \(Jp\) in the measured sixth on all \(D\). This requires the highest quadratic cofactor to vanish on each four-set \(U\subset D\):
+\[
+        \sum_{x\in U}\frac{Jp(x)}{P_U'(x)}
+                      \prod_{y\in U\setminus\{x\}}z_y=0.
+\]
+The exact unit in every one of these thirty roles contradicts it, without dividing any candidate reading.
+
+If \(\kappa=0\), then \(w_a=-\delta^2\), so the true fourth \(z\) has \(z_a=0\). All true sixths are clean at old \(a\) by the two axes and their three measured \(z\)-shifts. Its actual row integrates degree five and kills both dirty and spare taps by their actual primitive grades four and six. As in the measured fifth-only proof, subtract it from \(\beta\): scalar pools are \(\rho/H'\), and the two paid reads on \(z,Cz\) give the original §18.1 signed two-by-two tests against \(N\) on \(D\). Thus \(\rho=0\); actual taps coincide at every other clock and the two \(a\)-taps differ by \(\delta(e_{\rm current}-e_{\rm old})^{\mathsf T}\). The zero-sum same-clock row is then \(A,C\)-invariant, contrary to full \(E_{11}^+\).
+
+**Shared replay.**
+
+Use the [shared replay](dirk14-six-proper-current-repeat-replay.py) option \(\texttt{--physical-ten-one-active-unmeasured-old-a}\), which reuses the tracked clock provider. At \(1237,100279\), respectively, the existing cardinal products and the \(6,30,30\) products for \(T_0\), \(T_1-\tau T_0\), and the cleared \(Jp\) cofactors are
+\[
+              [33,1114,786,542],\qquad[21935,10233,79569,30036].
+\]
+Only clock-field units and known profile coefficients are reduced; all older typed, signed and Cramer guards are unchanged. Together with §§18.28–18.29, which cover a nonzero old \(a\)-tap, this excludes the one-active inventory with exactly one silent strict old \(a\) in the stated zero-pool mask. Multiple strict \(a\)-copies are not covered.

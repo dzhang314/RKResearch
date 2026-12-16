@@ -75,7 +75,7 @@ def block(p, Z, a, b, m):
             m*(d+2-Z), unpaired(a+2*m, q, Z), unpaired(b+2*m, v, Z))
 
 
-def grid(p, Z, solo=None):
+def grid(p, Z, solo=None, gain=k):
     """Best monotone interleaving with pair charge Z and optional solo charge."""
     if solo is None:
         solo = Z
@@ -85,9 +85,9 @@ def grid(p, Z, solo=None):
         for j in range(b, v+1):
             choices = [0]
             if i < q:
-                choices.append(k(i+1)+D[i+1][j])
+                choices.append(gain(i+1)+D[i+1][j])
             if j > b:
-                choices.append(k(j)+D[i][j-1])
+                choices.append(gain(j)+D[i][j-1])
             if i+2 <= q:
                 choices.append(i+1-solo+D[i+2][j])
             if j-2 >= b:
@@ -149,7 +149,22 @@ def local_squares():
     assert losses(p, solo) == 4257
 
 
+def two_slack_local_squares():
+    """Replay the same grid with the native single-grade thresholds through 128."""
+    def gain(j):
+        assert 0 <= j <= 128
+        return sum(d <= j for d in (3, 8, 18, 33, 52, 75, 102))
+
+    for pair, solo, expected in ((78, 78, 3816), (42, 39, 5757)):
+        actual = grid(256, pair, solo, gain=gain)
+        assert actual == expected, (pair, solo, actual, expected)
+        print("two-slack local squares grid", 256, pair, solo, actual)
+
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--two-slack-local-squares"]:
+        two_slack_local_squares()
+        raise SystemExit
     if sys.argv[1:] == ["--local-squares"]:
         local_squares()
         raise SystemExit

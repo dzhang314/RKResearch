@@ -236,6 +236,58 @@ requirement to put all the sources in one run. In particular, given
 39 members: the successor of the largest source belongs to the
 union but is not itself one of the chosen sources.
 
+**Effective links between zero diagonals.** The same rank charges can be
+earned without physical adjacency. Let \(i<j\) be consecutive in the list
+of zero-diagonal positions, let \(I=(i,j)\) be the intervening interval,
+and let \(D=K[I,I]\). Define the effective link by
+\[
+             K_{ji}-K[j,I]D^{-1}K[I,i].
+\]
+The correction is zero if \(I\) is empty. The diagonal of \(D\) is
+nonzero, so this expression only needs a triangular solve. If \(L\)
+counts the nonzero effective links and \(T\) counts pairs of consecutive
+nonzero effective links, then
+\[
+                z\le Z-L,\qquad z_{\square}\le Z-T+2 .
+\]
+
+To prove both bounds with the same change of basis, clear each entry
+joining a zero and a nonzero diagonal by conjugating with
+\(I+xE_{rc}\), in increasing order of \(r-c\). The entry changes by
+\(x(K_{rr}-K_{cc})\); all other changes have larger gap. The resulting
+zero-diagonal block is strictly lower triangular, and the remaining
+block is invertible. This similarity restricts to every contiguous
+principal interval because interval restriction preserves products
+of lower triangular matrices. On \([i,j]\) the transformed first
+zero basis vector has entries \((1,w,*)\), the last is \(e_j\),
+and \(Dw+K[I,i]=0\). The transformed link is therefore the displayed
+effective link. In the filtered zero block its first subdiagonal
+gives one ordered pivot per link; its square gives one second-
+subdiagonal pivot per two-link source. At most two such sources cross
+one cut. Add the invertible block ranks on each side to get the claim.
+
+Thus \(Z\le78,L\ge39,T\ge38\) also gives the 5,752-stage bound at
+order 256. The existing rank-conditional grid proof is Lean-checked;
+the effective-link transfer is a written argument. Over a nonzero
+commutative unital ring, it suffices to have at most 78 nonunit
+tableau diagonals, literal zeros at the named link endpoints, and
+unit intervening tableau diagonals and effective links. The same
+test then holds in a maximal residue field.
+
+**Refined conditional order-256 counts.** The single-grade rank steps
+underlying the [two-slack ledger](../lean/RKCert/ReviewedNative/Chronological/DIRKWordTwoSlackLedger.lean)
+give gain thresholds 3, 8, 18, 33, 52, 75 and 102 through grade 128.
+Here the forward gain is taken at the destination and the reverse
+gain at the source: the reverse Lean index is one less than the
+physical grade. The joint scheduled grade-six credit is not a
+single-grade step. Use the native local rank theorems after the
+same algebraic-closure extension, which preserves ranks. Replaying
+the same grid with these single-grade gains gives **3,816 stages**
+from \(Z\le78\) alone and **5,757 stages** with the additional caps
+\((z,z_{\square})=(39,42)\) above. The [replay](replay_complementary_zero_count.py)
+option `--two-slack-local-squares` checks the integers; these stronger
+conditional counts are not yet end-to-end Lean theorems.
+
 **How many zero diagonal sites are necessary?** Take \(H=\lfloor(p-2)/3\rfloor\ge4\), \(D=(2H+2-Z)_+\) and \(d=\min(D,\lfloor H/2\rfloor-2)\). Set \(a=\lfloor d/2\rfloor,\ b=\lfloor(d+4)/8\rfloor\). When \(d=0\) use only the ordinary bound. Otherwise pair these starts:
 \[
  \begin{array}{ll}

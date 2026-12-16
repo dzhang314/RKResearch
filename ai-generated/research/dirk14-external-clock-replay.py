@@ -871,8 +871,49 @@ def check_exterior_early_adjacent():
     print("early adjacent exterior roles:",p,counts,products,flush=True)
     print("early adjacent exterior banks:",[v9[k] for k in k9],[v10[k] for k in k10],tc,tp,gc,gp,flush=True)
 
+def check_exterior_reverse_rank():
+    """Actual paid raw-zero seventh lifts and the strict sixth rank cut."""
+    p=100279
+    R=[26138,39768,49844,50436,60512,74142]
+    I,hull,ev,card,J,det,_,_=helpers(p,R)
+    add,mul,sc,_=binary_ops(p)
+    def primitive(f):return [0]+[x*I(1+i)%p for i,x in enumerate(f)]
+    leak=1
+    products=[1]*4
+    count=0
+    for r,s in permutations(R,2):
+        S=[i for i in R if i not in (r,s)]
+        T=[0,*S]
+        H=hull(T);q=primitive(H);psi=primitive(mul(H,[-r,1]))
+        assert J(q,r)
+        cardinals=[card(T,i) for i in S]
+        Q=[ev(q,i) for i in S]
+        omega=J(card([*T,r],r),r)
+        def advance(f):
+            c=(J(f,r)-omega*ev(f,r))%p
+            return [(J(q,r)*J(f,x)+c*ev(psi,x))%p for x in S]
+        fq=[0]
+        for f,v in zip(cardinals,Q): fq=add(fq,sc(f,v))
+        W=[[a,x*a,b] for x,a,b in zip(S,Q,advance(fq))]
+        minors=[det(W[:j]+W[j+1:]) for j in range(4)]
+        assert all(minors)
+        leak=leak*prod(minors)%p
+        ell=[(-1)**j*m%p for j,m in enumerate(minors)]
+        def row(v):return sum(a*b for a,b in zip(ell,v))%p
+        A=[ell,[a*x%p for a,x in zip(ell,S)],[row(advance(f)) for f in cardinals]]
+        checks=[det([[row[j] for j in L] for row in A]) for L in combinations(range(4),3)]
+        assert all(checks)
+        products=[a*b%p for a,b in zip(products,checks)]
+        count+=1
+    assert (count,leak,products)==(30,2183,[20560,59973,12061,48126])
+    print("exterior reverse raw-rank:",p,count,leak,products)
+
+
 if __name__=="__main__":
     import sys
+    if sys.argv[1:]==["--exterior-reverse-rank"]:
+        check_exterior_reverse_rank()
+        raise SystemExit(0)
     if sys.argv[1:]==["--exterior-two-receiver"]:
         check_exterior_two_receiver()
         check_exterior_adjacent()

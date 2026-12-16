@@ -9818,6 +9818,129 @@ Thus the remaining placements are \((9,11),(9,12),(10,12)\),
 among the finite first-eleven exceptions. No existence
 or exclusion of the remaining placements is asserted.
 
+### 17.8. The remaining reverse cubic pools are zero
+
+For each remaining placement \((i_a,i_b)=(9,11),(9,12),(10,12)\)
+in this exact chart, the actual reverse cubic pools are zero.
+The common cut is a rank bound on the true global seventh space,
+not a zero-pool exclusion.
+
+**The paid raw rank.** Use the actual reverse setup \(r,s,S,\xi,Y,N,g\) of §17.4:
+the strict \(r\)-prefix has four proper **seeded** labels \(S\),
+the literal origin of clock zero, and \(15-i_b\) genuinely seed-zero
+raw sites. The receiver is sixth-clean, and its actual degree-five
+cardinal taps on \(\{0\}\cup S\cup\{r\}\) are \(\omega_x\);
+in particular \(\omega_r=N_{rr}\). On the **global** true spaces,
+§1 gives \(\dim F_6^-=5,\dim F_7^-=7\).
+
+Put \(H=X\prod_{x\in S}(X-x)\), \(q=JH\), \(I=Jq\).
+The true sixth \(\Phi=\Delta H\) reads \(-q(Y)g\) strictly
+before \(r\). The true seventh \(\Psi=\Delta((X-r)H)\)
+reads \(-J((X-r)H)(Y)g\) strictly before \(r\), and
+\(\Psi_r/g_r=I(r)\ne0\) by §17.4. Let
+\(\mathcal K=F_7^-\cap\ker(\operatorname{read}_r)\);
+it has dimension six and contains the **whole** \(F_6^-\),
+including any later support. A strict seeded read is normalized
+by its actual nonzero seed.
+
+Suppose \(v\in F_6^-\) has zero reads on the raw sites before
+\(r\). Its normalized four proper reads have an anchored
+interpolant \(f\) on \(\{0\}\cup S\), of degree at most four.
+The true \(v\) vanishes at the literal reverse origin, so
+\(v=f(Y)g\) on the entire strict prefix, with no assumed
+equality at \(r\). Thus \(Nv-\Delta f\) is a genuine seventh
+with strict profile \(Jf(Y)g\). Its actual normalized \(r\)-read
+is \(c=Jf(r)-\omega_r f(r)\): the true \(v_r=0\) removes exactly
+the current diagonal term. Consequently \(I(r)(Nv-\Delta f)-c\Psi\)
+is in \(\mathcal K\), raw-zero, with normalized proper reads
+\[
+       T_r f=I(r)Jf+[Jf(r)-\omega_r f(r)]J((X-r)H).
+\]
+This construction also pays the \(Xf\) reads from the actual \(Yv\)
+in \(\mathcal K\). No arbitrary scalar vector has been lifted.
+
+Apply the construction to the genuine sixth \(-\Phi\),
+whose anchored interpolant is the interpolant of \(q|_S\)
+and whose normalized proper reads are denoted simply by \(q\).
+The image on \(S\) of the raw-zero kernel \(\mathcal K_0\)
+contains \(W=\langle q,Xq,T_r q\rangle\). An exact split-root
+check below shows \(\dim W=3\), and
+\[
+            f,Xf,T_rf\in W\quad\Longrightarrow\quad
+                    f\in\mathbb R q                         \tag{*}
+\]
+as a vector of four proper reads (apply \(T_r\) to the anchored
+interpolant). Suppose the image of \(\mathcal K_0\) on \(S\)
+were only \(W\). Write \(a_0\) for the raw restriction rank of
+\(\mathcal K\); then the kernel of the map \(\mathcal K_0\to W\)
+has dimension \(6-a_0-3=3-a_0\). By (*), the raw-zero part
+of the genuine **global** \(F_6^-\) has dimension at most
+\(4-a_0\), and its raw image has dimension at most \(a_0\).
+This contradicts \(\dim F_6^-=5\). Thus the proper seeded image of
+\(\mathcal K_0\) has rank four, and \(a_0\le2\). In particular,
+the \(a_0=3\) alternative cannot hide any vector beyond the crop:
+its raw-zero kernel would be exactly the three genuine lifts
+for \(W\), hence injective on the four seeds.
+
+For the exact check, the signed \(3\times3\) minors of the four
+rows \([q(x),xq(x),T_rq(x)]\) form an annihilator \(\ell\).
+Their nonzero product over the 120 roles is 2183 (without
+cofactor signs, whose total product is one). The three rows
+\(\ell,\ell X,\ell T_r\) on the four anchored coordinates have
+rank three: the four ordered minor products over the 30 roles
+are \([20560,59973,12061,48126]\) at \(100279\). Since \(q\)
+satisfies their three equations and is nonzero, this proves (*).
+The [same exterior replay](dirk14-external-clock-replay.py) mode
+`--exterior-reverse-rank` checks these 30 ordered proper roles.
+Use the monic split-root lift of §13: no sampled exterior value or
+reduction of \(\xi\) is needed.
+
+
+**From rank to zero pools.** Let \(d=\Delta X^2\). There cannot
+be three distinct raw clocks
+with actual nonzero cubic, since the genuine \(d,Yd,Y^2d\)
+would have rank three on the raw sites in \(\mathcal K\).
+Suppose now that the \(\beta\)-weighted cubic pools are not
+all zero. The three paid \(\beta Y^j d,\ j\le2\), force at
+least four distinct nonzero cubic clock pools.
+
+If a proper raw is active, \(d\mathcal P_3(Y)\) has rank four
+already before \(r\) by those nonzero clock pools. \(\Phi\)
+is independent of it by that active raw and its seeded mate:
+the raw kills the cyclic coefficient there, but the seed reads
+\(-q(x)\ne0\) by the same proper-clock guard of §17.5.
+These fill the true global sixth. Thus every cubic-zero raw is
+actually sixth-clean.
+
+If no proper raw is active, an exterior raw must be active:
+otherwise the aligned fourth trace of §17.5, using the genuine
+\(\mathfrak w d,\mathfrak w Yd\) and \(\beta d,\beta Yd\), would kill
+the entire proper cubic profile. The true fourth \((Y-\xi)d\)
+is now raw-zero with nonzero proper profile proportional to
+\(V_r\) by the same aligned trace. Its clock shifts and actual
+corrected primitive pay four independent raw-zero sixth reads
+\(V_r,XV_r,X^2V_r,JV_r\) by the §17.5 scalar check (its proof
+uses only \(0,S,r\)). The raw image of the true sixth is at
+most the line of the raw cubic, so again each cubic-zero raw
+is actually sixth-clean.
+
+At each raw clock keep the earliest nonzero cube and clear
+later cubes by causal same-clock subtraction of that row.
+The full word similarity commutes with \(Y\), preserves zero
+seeds in the two raw positions and the numerical pools, and
+transports the genuine sixth and full \(E_{11}^-\); no rooted
+square is imposed after transport. With at most two distinct
+active raw clocks among three or four physical raws, some raw
+is now sixth-clean. At the earliest clean raw its true scalar
+moments through five kill all taps to prior seeded types
+(there are at most five, all distinct). Its true \(Nd,NYd,NY^2d\)
+then kill its prior raw taps, on distinct active clocks with
+nonzero cubes. The actual diagonal contributes to neither
+test. A zero seed and zero strict row contradict full
+\(E_{11}^-\). Thus the reverse receiver cubes must have zero
+numerical pools. No zero-pool configuration is asserted feasible
+or excluded here.
+
 
 ## 18. Six shared proper labels without a dead zero
 

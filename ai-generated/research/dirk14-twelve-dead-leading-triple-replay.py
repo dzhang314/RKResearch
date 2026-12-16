@@ -1,4 +1,4 @@
-"""Exact reflected prefix, one-late copies, and early-pair guards for DIRK14."""
+"""Exact reflected prefix, one-late copies, and early-dead guards for DIRK14."""
 from itertools import combinations, permutations
 from math import isqrt
 
@@ -129,8 +129,10 @@ clean_count=0
 clean_product=1
 late_counts=[0]*6
 late_products=[1]*6
-early_counts=[0]*3
-early_products=[1]*3
+early_count=0
+early_product=1
+cyclic_counts=[0]*4
+cyclic_products=[1]*4
 full_nodes=[0,1]+proper
 weights={x:at(J(f),1) for x,f in zip(full_nodes,card(full_nodes))}
 assert all(weights.values())
@@ -139,6 +141,11 @@ def record(i,z,role):
     assert z,(i,role)
     late_counts[i]+=1
     late_products[i]=late_products[i]*z%p
+
+def cyclic_record(i,z,role):
+    assert z,(i,role)
+    cyclic_counts[i]+=1
+    cyclic_products[i]=cyclic_products[i]*z%p
 
 for h,R in permutations(proper,2):
     shared=[1]+[x for x in proper if x not in (h,R)]
@@ -160,15 +167,20 @@ for h,R in permutations(proper,2):
             W1=at(hull([z for z in proper_forward if z!=lam]),lam)
             scale[x]=W1*at(J(Q),lam)*weights[lam]%p
             assert scale[x]
-    for k in (2,3,4):
-        for seed_clocks in combinations(shared,k):
-            JP=J(hull([0]+list(seed_clocks)))
-            for marked in combinations([t for t in seed_clocks if t!=1],k-1):
-                z=sum(scale[t]*at(JP,t)*I(at(hull([s for s in marked if s!=t]),t))
-                      for t in marked)%p
-                assert z,(h,R,k,seed_clocks,marked)
-                early_counts[k-2]+=1
-                early_products[k-2]=early_products[k-2]*z%p
+    for seed_clocks in combinations(shared,4):
+        JP=J(hull([0]+list(seed_clocks)))
+        for marked in combinations([t for t in seed_clocks if t!=1],3):
+            z=sum(scale[t]*at(JP,t)*I(at(hull([s for s in marked if s!=t]),t))
+                  for t in marked)%p
+            assert z,(h,R,seed_clocks,marked)
+            early_count+=1
+            early_product=early_product*z%p
+    for l,m in combinations([t for t in shared if t!=1],2):
+        U=(1,l,m)
+        JP=J(hull([0]+list(U)))
+        G={t:omega[t]*at(hull([z for z in U if z!=t]),t)*at(JP,t)%p for t in U}
+        for t in (l,m):
+            cyclic_record(0,(G[1]-G[t])%p,(h,R,l,m,t))
     for u,v,w in permutations(shared,3):
         uv=[0,u,v]
         uvw=[0,u,v,w]
@@ -179,29 +191,55 @@ for h,R in permutations(proper,2):
         clean={x:base*I(omega[x]*Hprime[x])%p for x in shared}
         following=[t for t in shared if t not in (u,v,w)]
         assert len(following)==2
+
+        def actual_prefix(d):
+            du,dv,dw=[d[t] for t in (u,v,w)]
+            row1=[u*I(2)%p]*2
+            row2=[(at(J(f),v)+dv*f[2])%p for f in Qv]
+            Eu=pow(u,4,p)*I(4)%p
+            Ev=(dot(row2,[t**3 for t in uv])-v**4*I(4))%p
+            Zu=dot(row1,[0,du])
+            Zv=dot(row2,[0,du,dv])
+
+            def target(y,ratio=False):
+                k=1 if ratio else d[y]
+                a=(v-y)*I(du)*I(v-u)*k
+                b=(y-u)*I(dv)*I(v-u)*k
+                return (a*Eu+b*Ev)%p,(a*Zu+b*Zv)%p
+
+            Ew,Zw=target(w)
+            row3=scalar_row(Qw,w,dw,Ew)
+            fstar=(dot(row3,[0,du,dv,dw])-Zw)%p
+            return [row1,row2,row3],target,fstar
+
+        JP=J(hull(uvw))
+        marks={t:at(JP,t) for t in (u,v,w)}
+        assert all(marks.values())
+        lam={t:omega[t]*Hprime[t]%p for t in (u,v,w)}
         for matched,mu in enumerate((u,v,w)):
             role=(h,R,u,v,w,mu)
             mu_i=matched+1
+            if mu!=1:
+                for eta in (t for t in following if t!=1):
+                    anchors=[t for t in (u,v,w) if t!=mu]+[eta]
+                    G=dot([at(f,mu) for f in card(anchors)],
+                          [-marks[t]*lam[t] if t!=eta else 0 for t in anchors])
+                    key=role+(eta,)
+                    cyclic_record(1,G,key)
+                    scaled={t:I(lam[t]) if t!=mu else -marks[t]*I(G)%p for t in (u,v,w)}
+                    gamma=u**3*I(6)*I(scaled[u])%p
+                    d={t:gamma*scaled[t]%p for t in (u,v,w)}
+                    d[0]=0
+                    _,target,fstar=actual_prefix(d)
+                    cyclic_record(2,(target(eta,ratio=True)[0]-u-v)%p,key)
+                    cyclic_record(3,fstar,key)
+
             def leading(q):
                 d={0:0}
                 for t in shared:
                     d[t]=clean[t]*(1 if t==mu else q)%p if mu==u \
                          else clean[t]*(I(q) if t==mu else 1)%p
-                du,dv,dw=[d[t] for t in (u,v,w)]
-                row1=[u*I(2)%p]*2
-                row2=[(at(J(f),v)+dv*f[2])%p for f in Qv]
-                Eu=pow(u,4,p)*I(4)%p
-                Ev=(dot(row2,[t**3 for t in uv])-v**4*I(4))%p
-                Zu=dot(row1,[0,du])
-                Zv=dot(row2,[0,du,dv])
-                def target(y):
-                    a=(v-y)*I(du)*I(v-u)*d[y]
-                    b=(y-u)*I(dv)*I(v-u)*d[y]
-                    return (a*Eu+b*Ev)%p,(a*Zu+b*Zv)%p
-                Ew,Zw=target(w)
-                row3=scalar_row(Qw,w,dw,Ew)
-                fstar=(dot(row3,[0,du,dv,dw])-Zw)%p
-                return d,[row1,row2,row3],target,fstar
+                return d,*actual_prefix(d)
 
             samples=[leading(q) for q in range(1,7)]
             Fvalues=[row[-1]*pow(q,matched,p)%p for q,row in enumerate(samples,1)]
@@ -314,5 +352,8 @@ print("fifth-physical-row local quotient counts and products:",counts,products,p
 assert late_counts==[5400,5400,10800,10800,10800,1440]
 assert late_products==[41223,34020,65448,6038,84513,11669]
 print("q, 1-q, earlier-row pivot, positions 15/14, and position 17:",late_counts,late_products)
-assert early_counts==[480,540,240] and early_products==[52651,99519,84377]
-print("early-pair hulls k=2,3,4:",early_counts,early_products)
+assert (early_count,early_product)==(240,84377)
+print("early-pair hulls k=4:",early_count,early_product)
+assert cyclic_counts==[360,6480,6480,6480]
+assert cyclic_products==[11196,46017,35705,47277]
+print("two early, one-early pivot, before-third, after-third:",cyclic_counts,cyclic_products)

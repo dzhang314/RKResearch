@@ -3180,68 +3180,144 @@ need survive reduction. Thus at \(i_a=9,\ R\ne0\) at
 least two late dead stages are necessary. This does
 not exclude an earlier \(i_a\).
 
-### 15.8. An early paired-block staircase
+### 15.8. Fifth-grade cyclicity and early dead rows
 
-Continue to assume \(i_a=9,\ R\ne0\) in the pinned mask,
-without fixing the number of late dead rows. For \(k=2,3,4\)
-let \(\mathcal U_k\) be the first \(k\) nonzero live reflected
-clocks in actual reverse order. Call a proper label in
-\(\mathcal U_k\) early-paired if its unique post-\(i_a\)
-dead copy occurs before the \((k+1)\)st nonzero live
-reflected row. There are at most \(k-2\) such pairs.
+Keep the pinned mask with \(i_a=9,\ R\ne0\).
+There are at most three late dead stages: the four post-\(i_a\)
+proper dead labels are distinct and the first retap needs an
+intermediate row. In fact \(F_5^-=\operatorname{span}\{d,Yd,Y^2d\}\),
+where \(d=d^-\). This gives at most one late dead stage before the
+fourth nonzero live reflected row, and none in the two-late case.
+The [prior grade-two and grade-three replay](https://github.com/dzhang314/RKResearch/blob/5c5938d46343c5eec74f8f13bc3ee7509597bf50/ai-generated/research/dirk14-twelve-dead-leading-triple-replay.py) remains pinned; the current replay retains the grade-four check.
 
-Write \(W(X)=\prod_{\lambda\ {\rm proper\ shared}}(X-\lambda)\),
-so \(Q=XW\). For \(f\in F_{k+2}^-\), the same proper block
-quantities \(B_f(\lambda)=(AQ(c))_{s_\lambda} f_{s_\lambda}
-+JQ(\lambda)f_{i(\lambda)}\) as in §15.6 annihilate powers
-through \(5-k\): pair \(V\in F_6^+\) and \(C^j f\),
-of total grade at most 13, and use the zero clock pools.
-Thus \(W'(\lambda)B_f(\lambda)\) has scalar degree at most
-\(k-3\) on the four proper labels (zero when \(k=2\)).
+**Cyclicity.** Put \(K_j=\operatorname{span}\{Y^\ell d:0\le\ell\le j-3\}\).
+The actual pooled \(T_d\) is nonzero at all five shared labels
+by \(R\ne0\), including any dead terms, so \(K_6\subset F_6^-\)
+has dimension four and injective restriction to the physical
+reverse crop through \(i_b\). For \(f\in F_5^-\), the ratio \(T_f/T_d\)
+is quadratic by the two word probes of §15.6. For a vector in
+\(K_6\) that ratio is its cubic-model polynomial evaluated at
+the five distinct labels. Hence \(F_5^-\cap K_6=K_5\).
 
-Take \(P_k(X)=X\prod_{u\in\mathcal U_k}(X-u)\) and the pure
-\(f=NP_k(Y)g-(JP_k)(Y)g\). At an early-paired dead row,
-all past seeds have clocks among \(0,\mathcal U_k\) and
-its own seed is zero, so \(f_{s_\lambda}=0\).
-At its live match, the same marked inputs vanish through
-the diagonal, and \(f_{i(\lambda)}=-JP_k(1-\lambda)b_{i(\lambda)}\).
-Hence \(k-1\) early pairs would make the scalar values
+If \(f_5^-=3\) this proves the claim. Otherwise \(f_6^-=5\)
+by the tight even word theorem, and the only possible extra
+case is \(f_5^-=4\) with \(F_6^-=K_6+\mathbb Rw\), \(w\in F_5^-\).
+Write \(Yw=\tau w+P_3(Y)d\) in that space. At each clock except
+\(\tau\) the full physical \(w\)-block is proportional to \(d\).
+For a proper forward label write
 \[
-       -W'(\lambda)JQ(\lambda)JP_k(1-\lambda)b_{i(\lambda)}
+ B_f(\lambda)=(AQ(c))_{s_\lambda} f_{s_\lambda}
+                     +JQ(\lambda) f_{i(\lambda)}.
 \]
-fit degree \(k-3\) there. The shared replay checks their
-degree-\((k-2)\) cardinal coefficient is nonzero.
-It obtains live weights by scalar cardinal integrals on
-the eight Lobatto nodes, and covers all unordered
-\(\mathcal U_k\) and marked proper subsets over the
-30 ordered \(1-a,1-b\). Counts are \(480,540,240\),
-with products \(52651,99519,84377\) at 100279.
-The same split ordered-root unit guard lifts the
-coefficients. No activity assumption enters.
+The grade-four proper block identity gives \(B_d=0\).
+Thus \(B_w\) can be nonzero at only one proper label.
+But \(\sum_\lambda B_w(\lambda)=V^T w=0\) by the paid
+\(6+5\) grades and the same clock-pool calculation.
+Consequently \(B_w=0\) at all proper labels.
 
-**At most one dead stage precedes the third nonzero live
-reflected row.** In the crop up to \(i_b\), each shared
-physical \(F_4^-\) block is a line by \(B_f=0\) and
-\(JQ(\lambda)\ne0\) if there is a late copy, or one live
-read otherwise. Its \(T_d\ne0\) makes the cubic output
-pool functional injective on that line. At each dead
-stage before the third nonzero live, the only earlier
-seed clocks are \(0,u,v\), and the same
-\(f=e^--(u+v)d^-\) as in §15.6 vanishes there and at
-its live match. Two such stages would be at different
-proper labels, making the affine \(T_f/T_d\) identically
-zero. Injectivity contradicts the nonzero \(u\)-read.
+On the crop, a paired \(w\)-block now lies on the same
+physical line as \(d\), since \(JQ(\lambda)\ne0\); an
+unpaired block is a single live read. The functional
+\(T_d\ne0\) on each line makes the output pool injective
+there. Therefore the quadratic ratio \(T_w/T_d\) represents
+the entire crop read by a vector of \(K_5\). Subtract it
+so the extra \(w\) vanishes on the crop. The restriction
+kernel on \(F_6^-\) is then exactly \(\mathbb Rw\).
+Both \(Yw,Nw\) remain in \(F_6^-\) and vanish on the crop
+because it is an actual causal initial segment in reverse
+and the clock is diagonal. Thus \(w^{\mathsf T}\) in forward
+coordinates is a simultaneous left eigenvector of \(A,C\)
+with zero sum. It annihilates every forward word on
+\(\mathbf1\), contradicting the full \(E_{11}^+\) in
+[the tight even word theorem](DIRK-EVEN-TIGHT-BORDERS.md#the-opposite-high-grade-spans-are-full-even-for-words),
+applicable at real width \(20=8+7+5\) and order fourteen.
+This proves \(F_5^-=K_5\), and \(F_4^-=K_4\) follows by
+the affine ratio probe inside \(K_5\).
 
-**If there are three late dead stages, their third in reverse
-comes after the unique live reflected unit.** In this case
-\(i_b=11\) by the six later live rows. Otherwise
-let \(k\) count the nonzero live reflected reads before
-this third dead stage. Rows 19,18 are already live, so
-\(k\ne0,1\). The literal reflected zero is not counted,
-and the live reflected unit belongs to the five shared
-clocks and has not been seen. Thus \(2\le k\le4\) and
-all \(k\) seen labels are proper. The three dead labels
-are distinct proper clocks, at most \(4-k\) outside
-\(\mathcal U_k\); hence at least \(k-1\) are early-paired.
-This contradicts the staircase. Neither reflected endpoint
-is a post-\(i_a\) dead label, so the order is strict.
+**Early clocks.** Let \(U=\{u,v,w\}\) be the first three
+nonzero live reflected clocks and \(P(X)=X\prod_{t\in U}(X-t)\).
+The word pure \(\Delta^-(P)=NP(Y)g-(JP)(Y)g=L(Y)d\) has
+\(\deg L\le2\). Its normalized live read at \(t\in U\) is
+\(-JP(t)\ne0\) by the pinned length-three tuple guard,
+so all three live cubics are nonzero. At any later proper
+dead copy the cubic is nonzero as well: otherwise
+\(B_d=0\) would make the live mate zero and contradict its
+nonzero \(T_d\). In particular a late match in \(U\) is active.
+At a dead row before the fourth live, all its earlier
+seed clocks are in \(\{0\}\cup U\), and its own seed is zero.
+Thus \(L\) vanishes at its clock, which cannot belong to
+\(U\). There is nevertheless a suffix copy at some \(U\)
+clock, hence after the fourth live. For row 17 live this
+uses the clean triple. For row 17 dead it uses the
+§15.7 affine obstruction whenever \(u,v\) are unpaired;
+copies at other clocks do not change those two anchors
+or the zero block at the dead row's clock.
+
+If at least two dead rows precede the fourth live, there
+are exactly two since one match in \(U\) occurs later.
+Their two proper labels \(\eta,\theta\) are outside \(U\),
+so the reflected unit belongs to \(U\). The unit and
+one proper label in \(U\) are unpaired. Since
+\(L(t)\) is proportional to \((t-\eta)(t-\theta)\),
+at each of those unpaired labels compare
+\(-JP(t)=L(t)\Gamma/(\omega_tP_{\mathcal S}'(t))\).
+Canceling \(t-\eta,t-\theta\) makes
+\(\omega_tP_U'(t)JP(t)\), \(P_U=\prod_{u\in U}(X-u)\),
+equal on the two labels. The exact check excludes this.
+
+If there is one early dead stage at proper \(\eta\notin U\)
+and only one initial matched label \(\mu\), put
+\(\lambda_t=\omega_tP_{\mathcal S}'(t)\). The quadratic
+\(G=\Gamma L\) is fixed by \(G(\eta)=0\) and
+\(G(t)=-JP(t)\lambda_t\) on \(U\setminus\{\mu\}\).
+Thus the three normalized cubics divided by \(\Gamma\)
+are \(1/\lambda_t\) at the two unpaired labels and
+\(-JP(\mu)/G(\mu)\) at \(\mu\). The \(u^3/6\)
+anchor fixes \(\Gamma\). The check below makes \(G(\mu)\)
+a unit; no division is made by a potentially inactive
+live cubic at \(\eta\). The actual \(u,v\) rows now fix both
+affine ratios \(e/d,z/d\). If the early stage is 17
+(before the third live), its zero seed on earlier clocks
+\(0,u,v\) forces \(e/d=u+v\) there, against the predicted
+value at \(\eta\). If it is 16 (after the third live),
+row \(w\) has exactly the four actual inputs \(0,u,v,w\),
+and the scalar primitive reconstruction disagrees with
+the predicted \(Ad\) read. These exhaust one early stage
+since rows 19,18 are live. Thus in the two-late case both
+dead stages follow the fourth live. With three late,
+an early stage is unique and forces both other dead
+stages to match proper labels in \(U\).
+
+The common [replay](dirk14-twelve-dead-leading-triple-replay.py)
+checks the two-early comparison in \(30\binom42\cdot2=360\)
+roles, product \(11196\). For the one-early test there
+are 30 ordered proper \(1-a,1-b\), and 36 ordered \(u,v,w\)
+with unit (two choices each for proper \(\mu,\eta\))
+or 24 without (three choices for \(\mu\) and one for
+\(\eta\)). Each of the 6480-role products for \(G(\mu)\)
+and the before-/after-third residuals is nonzero:
+\(46017,35705,47277\) at 100279. The scalar/cardinal
+denominators and these factors are units on the split
+ordered-root components as before.
+
+**Fourth-live boundary.** Grade six
+still has an extra direction. For the first four nonzero
+live clocks \(U_4\), take the grade-six word pure
+\(\Delta^-(X\prod_{t\in U_4}(X-t))\). The proper block
+errors have the two paid moments \(V^TC^jf=0\),
+\(j=0,1\), so \(W' B_f\), where \(W=Q/X\), fits degree
+one on the four proper labels. Any proper label in \(U_4\)
+whose dead copy precedes the fifth live has zero dead
+read and the exact live read \(-JP_4(t)b_{i(1-t)}\).
+Three such copies violate the degree-one fit by the
+same \(k=4\) exact guard: 240 roles, product \(84377\).
+Here the true eight live weights are scalar cardinal
+integrals on the Lobatto set. Therefore if the third
+late dead preceded the live reflected unit, that unit
+would be the fifth live: at least four nonzero live
+rows are already seen by the early-dead bound, and
+the reflected zero is not counted. The four seen
+labels would all be proper, and all three pairs
+would violate the fourth-live fit. Thus the third
+late dead follows the live unit strictly. No
+grade-six paired-block vanishing is assumed.

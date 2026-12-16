@@ -2351,7 +2351,7 @@ of numerical dead labels, and \(e\) counts those shared with
 live labels other than the literal terminal's unit clock.
 The pooled restriction below applies at \(e=m\). The retap
 and tail obstruction apply at \(e=m=5\) with a dead literal
-origin. In that case the first live row occurs by stage nine.
+origin. In that case the first live row occurs by stage eight.
 No whole-mask or unrestricted stage-count exclusion follows.
 
 ### 15.1. The actual pooled matrix
@@ -3963,7 +3963,7 @@ both three and two distinct cubic-active shared labels,
 respectively the no- and one-spare cases. A label is
 cubic-active if some suffix cubic read in its block is
 nonzero, not if its forward \(AQ(c)\) tap is active.
-Exactly one cubic-active label, with two spares, remains open.
+Section 15.15 treats the remaining one-active-label case with two spares.
 
 **Causal normal form.** At each clock, keep the earliest
 nonzero cubic coordinate as its axis and shear all later
@@ -4145,3 +4145,213 @@ including clock zero in forward coordinates.
 The usual split finite-free determinant use
 applies. No prior no-spare placement restriction
 or assumed ordinary adjoint order is needed.
+
+### 15.15. The sole cubic axis excludes the two-spare tail
+
+Keep the same pinned \(m=e=5\) dead-origin mask and
+\(i_a=9,\ R=0\), so there are exactly three late dead
+rows and just one intervening row, physical row 10.
+There is always a cubic axis at physical 19. It
+remains to treat exactly one active cubic label:
+the causal normalization of §15.14 then leaves two
+zero-output spares. We show that their apparent
+two-dimensional freedom forces a locally incompatible
+affine grade-five model.
+
+**The two-spare crossing.** Use the geometric slots,
+weights and actual covectors of §15.14, now with spare
+labels \(\tau_1,\tau_2\), seeds \(\gamma_s\), and
+\(\delta_s(f)=F_s-\gamma_s F_{\tau_s}\). The single paid \(A_*d\) test suffices to kill
+\(\mathfrak w\) on the axis. The formulas of §15.14
+then hold with the sum of the two spare terms; in
+particular the same five-by-five \(F_5\) system determines
+all off-axis reads from the two \(\delta_s\). As there,
+each crossing is with the adjusted **actual**
+\(f^\circ\) obtained by subtracting its axis multiple
+of \(d^-\) before pairing. On the crop put
+\(Z=A_*e_1\), \(E=D_4\), with \(e_1\) the sole axis,
+normalized to seed one. Causality identifies \(Z\)
+with the crop of the actual grade-four \(Nd^-/d_1\)
+in the transformed coordinates. In the crop
+\(D_{j+1}=A_* C^jg_*-C^{j+1}g_*/(j+1)\), with
+\(D_1=D_2=0\). The geometric \(F_4\) read \(F_\xi/H'(\xi)\) is
+\[
+             -\sum_{s=1}^2
+                    \frac{\mathfrak w_s}{\kappa}\delta_s(f)G_{\tau_s}(\xi).
+\]
+Here \(G_\tau\) is the old response to \((1,\tau,0,0,0)\).
+Write \(\lambda_s=1-\tau_s\) and use the forward mark
+\(\lambda_*=c_{10}\). For a clock polynomial \(P\)
+annihilating both spare labels and the mark, the
+crossing \(V^TP(C)f^\circ=0\) tests the geometric
+read against the row with entries
+\[
+         H'(\xi)b_{i(\lambda)}JQ(\lambda)P(\lambda),
+                    \qquad \lambda=1-\xi .
+\]
+Its word cost is \(6+4+\deg P\le13\).
+
+If the two spare clocks agree, the old one-label
+test of §15.14 on \(G_{\tau_1}\) kills the geometric
+\(F_4\) read. If they differ and the mark equals one
+of them in forward coordinates, use
+\((C-\lambda_1 I)(C-\lambda_2 I)\) and its product
+with \(C\); their two-by-two response is invertible.
+Otherwise the degree-three mask with all three
+factors has nonzero response on **each** \(G_{\tau_s}\).
+In this last case the geometric \(F_4\) image is
+contained in one line; if nonzero, its two coefficients
+on the independent \(G_{\tau_s}\) are both nonzero.
+
+**The zero geometric image is impossible.** At the
+first nonorigin geometric row the zero \(Z\) read
+kills the sole axis tap. The exact scalar primitives
+through degree three there require at least two
+different earlier seeded spare clocks, also different
+from that row's clock: otherwise the hull on zero,
+the current clock and at most one more clock has
+degree at most three and nonzero pinned integral.
+Thus both spares must be seeded at the actual reflected
+slots 2 and 3 (physical 18 and 17), with distinct clocks.
+Each has some nonzero \(F_4\) read. Indeed, if its
+\(Z\) read is zero, the only other seeded input clocks
+are zero, the current clock and at most the preceding
+spare's clock; the same hull forces its \(E\) read
+nonzero. The two equations \(\mathfrak w f=\mathfrak w C f=0\)
+with zero geometric image isolate the distinct spare
+clocks, so both \(\mathfrak w_s=0\). Similarly the two
+marked crossings of §15.14 force both masked
+\((\lambda_s-\lambda_*)\ell_s'=0\). Use \(Z\) or \(E\)
+at the particular spare; the nonzero test need not
+be the same pure at both. Now the common \(F_5\)
+system gives zero geometric \(F_5\) image. The
+first nonorigin geometry would integrate exactly
+through degree four with only zero, the two spare
+clocks and its current clock as marked inputs, since
+its axis tap is zero. The pinned hull contradiction
+also holds at this degree.
+
+Hence the spare clocks are distinct and not the
+mark. Both \(\mathfrak w_s\) are nonzero, since a
+nonzero geometric \(F_4\) read has two nonzero
+coefficients. The formula for \(G_{\tau_s}\) is now
+injective on the pair \((\delta_1,\delta_2)\), with
+image on the one line. Consequently the entire
+off-axis \(F_4\) read has rank one. Physical 18,
+of clock \(v\ne u\) where \(u\) is the axis clock,
+has a nonzero seed: it is live and no earlier row
+has that clock, so the same-clock similarities did
+not change its seed before scaling. With seed one
+there, the exact degree-two primitive of \(X(X-v)\)
+gives \(Z_v=-v^3/(6u(u-v))\ne0\).
+The actual cubic hull on \(0,u,v\) gives
+\[
+      E=\alpha Z\quad\hbox{off the axis},\qquad
+                    \alpha=u(u-v)(2u-v)/2\ne0 .
+\]
+Now both \(\delta_s(Z)\ne0\). The typed spare pairs
+of the two members \(Z,CZ\) of \(F_5^-\) are independent:
+the latter multiplies each component by \(\tau_s\).
+The common \(F_5\) system therefore makes every
+off-axis \(F_5\) read an affine-in-clock multiple of
+\(Z\). In particular this holds for both \(D_5\)
+and \(A_*Z\). No assumed ordinary adjoint order
+or grade-six model rank is used.
+
+**The first three off-axis rows are actual seeded
+inputs.** They are physical 18, 17 and 16, in that
+reflected order. All three clocks are nonzero:
+the unique reflected zero is physical 20, since
+there is no dead original unit and all live clocks
+are distinct. Normalize each nonzero seed to one.
+Write their clocks \(v,w,x\). If the second row
+has zero seed it is a spare; the scalar moments
+through degree two then force its taps on the
+three earlier seeded slots \(0,u,v\) to vanish.
+This gives \(\delta_s(Z)=Z_s=0\), impossible.
+If \(w=v\), the same three moments uniquely fix
+the pools on \(0,u,v\), identically at both rows.
+Their individual taps on axis \(u\) are equal
+as \(u\ne v\); one row is the other one's spare.
+Their \(Z\) reads are equal and again \(\delta_s(Z)=0\).
+Thus \(w\ne v\), though \(w=u\) is allowed.
+
+If the third row has zero seed, it is a spare with
+\(Z_x=\delta_s(Z)\ne0\). Among the predecessor
+slots \(0,u,v,w\), if there are at most three
+distinct clocks the first three scalar equations
+kill all pools and \(E_x=0\), contradicting
+\(E_x=\alpha Z_x\). Otherwise their four marked
+moments are \(0,0,0,\alpha Z_x\). For
+\(P_4=X(X-u)(X-v)(X-w)\) the axis tap is
+\(\alpha Z_x/P'_4(u)\) by interpolation of the
+degree-three coefficient, while it is \(Z_x\)
+by definition. This would give \(w=v/2\),
+contrary to the pinned integral of \(X(X-v)(X-w)\)
+at \(v\). Thus the third seed is also nonzero.
+
+**Typed scalar solve and one actual fifth read.**
+The row at \(v\) is the scalar degree-two cardinal
+row on its three actual inputs \(0,u,v\). The row at
+\(w\) is fixed by the degree-zero through degree-three
+scalar equations on the four physical inputs \(0,u,v,w\),
+subtracting \(\alpha\) in the axis column of the cubic
+equation to enforce \(E_w=\alpha Z_w\). The four-by-four
+matrix is a checked unit also for \(w=u\), when the
+axis and the equal-clock nonaxis column must remain
+separate. If \(x=v\) or \(w\), pool its current column
+with its earlier **nonaxis** mate. Its first four
+scalar equations give the same typed row as that mate
+on these four types (pad the row at \(v\) by zero).
+The axis tap is equal, including when a nonaxis mate has
+axis clock \(u\); one member of the pair is a spare and
+the other geometry. This contradicts \(\delta_s(Z)\ne0\).
+
+Otherwise interpolate affine functions \(L,T\) from the
+actual \(D_5/Z\) and \(A_*Z/Z\) at \(v,w\); both denominators
+are nonzero. At \(x\) use the five scalar equations on
+the actual five physical inputs \(0,u,v,w,x\), subtracting
+\(\alpha\) and \(L(x)\) in the axis column of degrees
+three and four, respectively. This system has a unique
+solution \(\rho\) by the split check, including if \(x=u\).
+The remaining paid equation is
+\[
+               \rho\cdot(0,u/2,Z_v,Z_w,Z_x)-T(x)Z_x=0,
+                                      \qquad Z_x=\rho_1 .
+\]
+The \(Z_x\) in the final component multiplies the
+**current diagonal** \(\rho_4\) (index inputs from zero).
+The replay checks the actual residual after solving the
+five scalar equations; it is not a linear augmentation
+with the current read omitted. This residual is a unit
+for all 1260 roles, a contradiction.
+
+The [shared replay](dirk14-twelve-dead-leading-triple-replay.py)
+uses 100279. The mask tests have \(30\binom52\cdot2=600\)
+coincident-mark roles (determinant product 63322) and
+\(30\binom52\cdot3=900\) outside-mark roles (separate
+response products 62512 and 45562). The three-row residual covers
+\(7\cdot6\cdot6\cdot5=1260\) ordered assignments in the
+seven nonzero pinned labels (reflected unit included);
+210 each have \(w=u\) or \(x=u\), the other 840 have
+four distinct labels. It tests every solving denominator;
+the degree-four scalar determinant and final residual
+products are 53973 and 27711. Over the localized integers the
+monic full ordered-root algebra of \(D/429\) is finite
+free; at this prime its reduction splits on all ordered
+proper-root tuples. Endpoints and intended equalities
+are fixed in each choice of roles, not roots identified
+by reduction. Every denominator and residual here
+is thus a unit, by its multiplication determinant on
+the corresponding algebra, and survives specialization
+at any ordered real tuple.
+
+Together §§15.12, 15.14 and this two-spare proof
+exclude every \(i_a=9\) equality in the pinned
+\(m=e=5\) dead-origin mask: \(R\ne0\) was already
+excluded, and for \(R=0\) §15.5 and the mandatory
+retap force three late rows, with one, two or three
+distinct cubic axes. Thus the first live row
+is by stage eight in this mask. This does not
+exclude any other number of shared labels or
+strengthen the unrestricted stage-count interval.

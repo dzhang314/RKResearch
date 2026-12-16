@@ -936,6 +936,8 @@ def crossing_response(M,b):
 
 cross_counts=[0,0]
 cross_products=[1,1]
+pair_mask_counts=[0,0]
+pair_mask_products=[1,1,1]
 for h,r in permutations(proper,2):
     shared=[1]+[x for x in proper if x not in (h,r)]
     nodes=[0,r]+shared
@@ -960,5 +962,80 @@ for h,r in permutations(proper,2):
             assert z,(h,r,mark,tau)
             cross_counts[1]+=1
             cross_products[1]=cross_products[1]*z%p
+        for tau1,tau2 in combinations(shared,2):
+            z1,z2=1-tau1,1-tau2
+            paired=[d*(l-z1)*(l-z2)%p for d,l in zip(cross,forward)]
+            Gs=([u+t*v for u,v in zip(G0,G1)] for t in (tau1,tau2))
+            if mark in (z1%p,z2%p):
+                k=det([[dot(G,paired),dot(G,[l*d for l,d in zip(forward,paired)])]
+                       for G in Gs])
+                assert k,(h,r,mark,tau1,tau2)
+                pair_mask_counts[0]+=1
+                pair_mask_products[0]=pair_mask_products[0]*k%p
+            else:
+                row=[d*(l-mark) for d,l in zip(paired,forward)]
+                pair_mask_counts[1]+=1
+                for i,G in enumerate(Gs,1):
+                    k=dot(G,row)
+                    assert k,(h,r,mark,tau1,tau2,i)
+                    pair_mask_products[i]=pair_mask_products[i]*k%p
 assert cross_counts==[150,750] and cross_products==[53679,33248]
 print("R=0 no-/one-spare shared crossing:",cross_counts,cross_products)
+
+assert pair_mask_counts==[600,900] and pair_mask_products==[63322,62512,45562]
+print("R=0 two-spare marked F4 masks:",pair_mask_counts,pair_mask_products)
+
+# R=0 two spares: the first three off-axis seeded F5 reads.
+def typed_scalar(x,slots,corrections):
+    M=[[pow(q,j,p) for q in slots] for j in range(len(slots))]
+    for j,k in corrections:
+        M[j][1]=(M[j][1]-k)%p
+    z=det(M)
+    assert z,(slots,corrections)
+    return crossing_response(M,[pow(x,j+1,p)*I(j+1)%p for j in range(len(slots))]),z
+
+def fifth_defect(row,slots,x):
+    return (dot(row,[pow(q,4,p) for q in slots])-pow(x,5,p)*I(5))%p
+
+typed_counts=[0,0,0,0,0]
+typed_products=[1,1,1,1] # Z_v, alpha, det through w, Z_w
+typed_last_det=1
+typed_last=[1,1,1] # w=u, x=u, all four clocks distinct
+for u,v in permutations(live_labels,2):
+    V=[0,u,v]
+    av,_=typed_scalar(v,V,())
+    Zv=av[1]
+    E=(dot(av,[pow(q,3,p) for q in V])-pow(v,4,p)*I(4))%p
+    alpha=E*I(Zv)%p
+    assert alpha==(u*(u-v)*(2*u-v)*I(2))%p and alpha
+    typed_counts[0]+=1
+    typed_products[0]=typed_products[0]*Zv%p
+    typed_products[1]=typed_products[1]*alpha%p
+    Dv=fifth_defect(av,V,v)*I(Zv)%p
+    Zaxis=u*I(2)%p
+    Tv=dot(av,[0,Zaxis,Zv])*I(Zv)%p
+    for w in (q for q in live_labels if q!=v):
+        W=[*V,w]
+        aw,detw=typed_scalar(w,W,((3,alpha),))
+        Zw=aw[1]
+        Dw=fifth_defect(aw,W,w)*I(Zw)%p
+        Tw=dot(aw,[0,Zaxis,Zv,Zw])*I(Zw)%p
+        typed_counts[1]+=1
+        typed_products[2]=typed_products[2]*detw%p
+        typed_products[3]=typed_products[3]*Zw%p
+        for x in (q for q in live_labels if q not in (v,w)):
+            b=(x-v)*I(w-v)%p
+            L=((1-b)*Dv+b*Dw)%p
+            T=((1-b)*Tv+b*Tw)%p
+            ax,detx=typed_scalar(x,[*W,x],((3,alpha),(4,L)))
+            Zx=ax[1]
+            gap=(dot(ax,[0,Zaxis,Zv,Zw,Zx])-T*Zx)%p
+            assert gap,(u,v,w,x)
+            kind=0 if w==u else 1 if x==u else 2
+            typed_counts[2+kind]+=1
+            typed_last_det=typed_last_det*detx%p
+            typed_last[kind]=typed_last[kind]*gap%p
+assert typed_counts==[42,252,210,210,840] and typed_products==[96613,3062,51044,83458]
+assert typed_last_det==53973 and typed_last==[5373,5373,5305]
+print("R=0 two-spare typed three rows:",typed_counts,typed_products,typed_last_det,
+      typed_last,typed_last[0]*typed_last[1]*typed_last[2]%p)

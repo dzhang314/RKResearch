@@ -19,6 +19,12 @@ variable {K ι β : Type*} [Field K] [Fintype β]
 noncomputable def quadraticGrowthScale (K : Type*) [Field K] : RatFunc K :=
   (RatFunc.X : RatFunc K)⁻¹ * (RatFunc.X : RatFunc K)⁻¹
 
+/-- The quadratic normalization is literally the inverse-square
+parameter, also for the first translated coefficient. -/
+theorem quadraticGrowthScale_eq (K : Type*) [Field K] :
+    quadraticGrowthScale K=(RatFunc.X : RatFunc K)⁻¹*(RatFunc.X : RatFunc K)⁻¹ := by
+  rw [quadraticGrowthScale]
+
 theorem quadraticGrowthScale_ne_zero : quadraticGrowthScale K ≠ 0 :=
   mul_ne_zero (inv_ne_zero RatFunc.X_ne_zero) (inv_ne_zero RatFunc.X_ne_zero)
 

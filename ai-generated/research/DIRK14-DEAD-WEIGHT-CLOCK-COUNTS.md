@@ -2351,7 +2351,7 @@ of numerical dead labels, and \(e\) counts those shared with
 live labels other than the literal terminal's unit clock.
 The pooled restriction below applies at \(e=m\). The retap
 and tail obstruction apply at \(e=m=5\) with a dead literal
-origin. In that case the first live row occurs by stage ten.
+origin. In that case the first live row occurs by stage nine.
 No whole-mask or unrestricted stage-count exclusion follows.
 
 ### 15.1. The actual pooled matrix
@@ -2606,5 +2606,285 @@ after \(i_a\). Thus \(i_a\le10\), since \(R\ne0\)
 already gives \(i_a\le9\). At equality \(i_a=10\),
 necessarily \(i_b=12\), there is one intervening
 dead row and precisely two later dead rows, at
-least one at clock \(c_{19}\). This residual and
-the other five-label cases are not excluded here.
+least one at clock \(c_{19}\). Section 15.5 excludes
+this equality residual; the other five-label cases remain open.
+
+### 15.5. The zero five-label vector needs at least three later dead rows
+
+Suppose the pinned five-shared dead-origin mask has \(R=0\)
+and exactly two later dead rows. Six later live rows give
+\(i_b=12\), without any assumption on the numerical index
+of the first live row. Crop the actual reverse word system to
+original rows \(20,\ldots,12\), numbered \(0,\ldots,8\).
+Its last read exactly integrates word inputs of grade at most
+six from 0 to \(r=1-b\), by the word \(F_7^-\) vanishing at the
+unshared row \(i_b\). Let \(h=1-a\). The zero five-label vector
+\(R\) cancels the cubic products separately at each clock.
+The [leading-seed rank argument](DIRK14-CLOCK-SEED-RANK-AND-ACTUAL-SHARED-TUPLES.md#1-a-general-leading-two-seed-clock-lemma)
+makes physical rows 20, 19 and 18 live with distinct clocks.
+One late dead cubically nonzero slot pairs with row 19
+(local slot 1) at reflected clock \(u\); local slot 2
+has reflected clock \(v\). Call the second late clock
+\(\mu\), which may equal \(u\).
+
+For **different** late clocks, whenever a clock has two
+nonzero cubic reads, subtract from the **later reflected**
+coordinate the earlier times their
+cubic-read ratio. The same-clock shear \(S\) is causal;
+replace \(N,g\) by \(SNS^{-1},Sg\). The earlier coordinate
+then carries the cubic and has zero output coefficient by
+the cancelled product; its physical slot is unchanged. If
+the earlier member is dead it stays seed-zero, but the
+later live member keeps its seed. If the other late cubic
+is nonzero and its live counterpart's read is zero, its own
+output coefficient is already zero and no second shear is
+needed there. For **equal** late clocks, shear both later
+cubic reads using row 19. Its raw output becomes zero,
+and the two later raw coefficients \(L_s,L_t\) and seeds
+\(g'_s,g'_t\) satisfy \(L_sg'_s+L_tg'_t=n_{8,1}g_1\ne0\).
+For \(s<t\) in reverse and \(L_t\ne0\), replace slot
+\(t\) by \(t+(L_s/L_t)s\) with the corresponding
+similarity. This moves the output to \(t\), with nonzero
+seed there. If \(L_t=0\), retain \(s\) as active. The
+spare has zero raw output but may have a nonzero seed.
+Scale the seven geometric output-slot seeds and
+nonzero cubic-axis seeds to one by diagonal similarity;
+leave a spare seed arbitrary. Write
+\(A_*,C,g_*\) for the resulting word system and \(\beta^T\)
+for its actual last row. There are seven seeded geometric
+quadrature slots with distinct labels, at \(\mathcal X=\{0,r\}\cup\mathcal S\) where
+\(\mathcal S\) consists of the five shared reflected labels.
+On those slots
+\[
+ H(X)=\prod_{\xi\in\mathcal X}(X-\xi),\qquad
+ U_\xi=\int_0^r H(x)/(x-\xi)\,dx,\qquad
+ \beta_\xi=U_\xi/H'(\xi).
+\]
+Cubic axes have zero raw output. A spare, when present,
+is at local slot \(t\) with clock \(\mu\), seed \(\gamma\),
+and raw output coefficient
+\(\theta\); it has either \(\gamma=0\) (distinct clocks with
+a zero late cubic) or \(\theta=0\) (equal-clock consolidation).
+
+Use \(\mathfrak w=\beta^TA_*-(\beta\odot(r-c))^T\).
+It vanishes on the cubic axes by the exact word tests on
+\(A_*d,A_*Cd\) (the two axes, if present, have distinct
+clocks). Testing \(p(C)g_*\), \(\deg p\le5\), shows that
+on geometric slots \(\mathfrak w_\xi=\kappa/H'(\xi)-
+\gamma\mathfrak w_t\,\mathbf1_{\xi=\mu}\) with
+\(\kappa=\beta_r^2 H'(r)\) by the actual last column.
+When there is no spare the extra term is absent.
+For every local \(F_4\) word pure \(f\), the five paid
+probes are \(\beta^TC^j f=0\) for \(j=0,1,2\) and
+\(\mathfrak w f=\mathfrak w C f=0\). The latter uses
+the grade-six input \(A_*C f\), with no penultimate
+assumption. The origin and last pure reads vanish.
+On the five shared slots the coefficient matrix on
+\(f_\xi/H'(\xi)\) has rows
+\[
+                  M_\xi=[1,\xi,U_\xi,\xi U_\xi,\xi^2U_\xi].
+\]
+Both \(\kappa\) and \(\det M\) are nonzero by the
+preceding 30-pair guard. If there is a spare, its two
+actual terms in the five equations are proportional
+to \(\theta f_t\) and
+\(\mathfrak w_t(f_t-\gamma f_{\mu,\mathrm{active}})/\kappa\).
+These account for the raw output and the seed separately.
+
+**For distinct clocks with nonzero second late cubic**,
+there is no
+spare, so all word \(F_4\) pures vanish at shared output
+slots. If physical row 18 is not a cubic axis, its exact
+degree-two primitive on \(X(X-v)\), \(v=c_2\) in the
+crop, gives \(a_{2,1}u(u-v)=-v^3/6\ne0\).
+The other axis is later, so this contradicts \(A_*d=0\)
+there. Otherwise both axes are at original 19 and 18,
+before their late copies in reverse, and all transformed
+seeds are one. With their clocks \(u,v\), the first
+shared output clock \(w\) must be different from both:
+the now exact degree-three primitive of
+\(X(X-u)(X-v)\) would otherwise have zero input and
+nonzero pinned length-two integral. At \(w\) the
+degree-three cardinal weights on \(0,u,v,w\) and
+\(A_*d=0\) fix \(d_2=-a_{w,1}d_1/a_{w,2}\).
+Here \(d_1=u^3/6\), and the denominator is a nonzero
+pinned two-label cardinal tap. At the next shared
+row \(x\) its four scalar primitive equations and
+\(A_*d=0\) fix the row on five physical inputs.
+The true grade-five pures \(A_*Cd,D_5\) satisfy the
+three paid probes \(\beta^T,\beta^TC,\mathfrak w\);
+their reads at \(w,x\) determine their other three
+shared reads. At the third shared row \(y\), the four
+scalar primitives, the \(A_*d\) read, and these two
+grade-five reads give seven equations on six actual
+inputs. The augmented determinant never vanishes
+in the exact check below. This excludes the two
+nonzero late cubic reads regardless of pair ordering.
+
+**For a distinct-clock zero-cubic spare**, its live counterpart also
+has zero cubic by \(R=0\). With the single primary
+shear put \(Z=A_*e_1\), where \(e_1\) is the local
+slot-1 axis, and \(E=D_4\). The only spare term in
+the five probe equations is a scalar multiple of its
+physical read. Consequently two \(F_4\) pures with
+the same spare read have the same shared reads.
+Since \(Z_v=-v^3/(6u(u-v))\ne0\), necessarily \(Z_t\ne0\).
+Set \(\alpha=E_v/Z_v=u(u-v)(2u-v)/2\ne0\), from the
+degree-three hull on the first three nodes. Then
+\(E-\alpha Z\) is supported only on axis 1.
+At the spare, the marked moments of degrees zero
+through two vanish, but the cubic marked moment is
+\(\alpha Z_t\ne0\). At least four predecessor clock
+pools are therefore needed. If the only predecessors
+are \(0,u,v,w\) with no earlier copy of \(u\), compare
+the cubic moment with \(X(X-v)(X-w)\). It forces
+\(\alpha=u(u-v)(u-w)\), or \(w=v/2\), impossible by
+the pinned length-two test. Hence \(t\) is local
+slot 5, 6 or 7, and the first two shared output
+slots are \(v,w\) at actual slots 2 and 3 (the case
+\(w=u\) is allowed).
+
+Put \(F=\mathfrak w_t/\kappa\); let \(G_\mu=M^{-T}(0,0,1,\mu,\mu^2)^T\). Explicitly
+keeping the two spare contributions gives
+\[
+      Z_\xi/H'(\xi)
+          =-Z_t\big[F\,\mathbf1_{\xi=\mu}
+                        +(\theta-FU_\mu)G_\mu(\xi)\big].
+\]
+The typed primitive at the first four physical slots
+gives also \(Z_w=w^3(2v-w)/(12u(u-v)(v/2-w))\), from
+\(X(X-v)(X-w)\), including \(w=u\). The exact split
+check with these two reads excludes \(\mu\notin\{v,w\}\).
+For either remaining label it determines both
+\(\theta Z_t\ne0\) and \(\mathfrak w_t Z_t\) and
+every shared \(Z\)-read: if \(\nu\) is the other of
+\(v,w\), solve
+\[
+ Z_\xi/H'(\xi)=L_0G_\mu(\xi)+K_0\mathbf1_{\xi=\mu}
+\]
+at \(\nu,\mu\). The required \(G_\mu(\nu)\ne0\)
+and \(-L_0-U_\mu K_0\ne0\) are in the same check.
+
+Diagonally rescale the spare to \(Z_t=1\) (it stays
+seed-zero). Then
+\(\beta_t=-L_0-U_\mu K_0,\ \mathfrak w_t=-\kappa K_0\)
+and all shared \(Z\)-reads are known.
+
+**For equal clocks**, the spare shares \(u\), with
+seed \(\gamma\) and zero output. Put
+\(\delta f=f_t-\gamma f_{u,\mathrm{active}}\) and
+\(G_u=M^{-T}(1,u,0,0,0)^T\). The five probes now give
+\[
+       f_\xi/H'(\xi)=-(\mathfrak w_t/\kappa)\delta f\,G_u(\xi).
+\]
+Again \(Z_v\ne0\) forces nonzero typed read \(\delta Z\)
+and \(E-\alpha Z\) is supported on axis 1, with the
+same \(\alpha=E_v/Z_v\). If physical slot 3 were an
+active slot at \(w\) (including the later copy of \(u\)),
+the same typed primitive through the first four
+seeded inputs gives
+\(Z_w=w^3(2v-w)/(12u(u-v)(v/2-w))\).
+The resulting \(G_u\)-ratio at \(v,w\) is excluded
+by the 2400 split checks below. Thus the spare is
+actual slot 3.
+
+Normalize \(\delta Z=1\) by a diagonal similarity at
+that slot, keeping its seed arbitrary. All shared
+\(Z_\xi/H'(\xi)\) are fixed as \(L_0G_u(\xi)\) with
+\(L_0=(Z_v/H'(v))/G_u(v)\), and
+\(\mathfrak w_t=-\kappa L_0\). The input
+\(X(X-u)(X-v)\) has zero marked read through slot 3,
+of clock \(u\). Thus
+\[
+        Z_t=\gamma Z_\star,\qquad
+        Z_\star=-J(X(X-u)(X-v))(u)/\alpha,\qquad
+        \gamma=(Z_\star-Z_{u,\mathrm{active}})^{-1}.
+\]
+The seed is genuinely nonzero; the replay checks
+the denominator. Slot 4 cannot have clock \(u\):
+the same hull would give \(Z_{u,\mathrm{active}}=Z_\star\),
+contradicting the typed difference. Thus in this
+case \(\beta_t=0\) and the fixed active probe is
+\(\mathfrak w_\xi=\kappa/H'(\xi)-
+\gamma\mathfrak w_t\,\mathbf1_{\xi=u}\).
+
+**Common physical affine test for both spares.**
+In either reconstruction, \(Z=A_*e_1\), the actual
+last row \(\beta^T\), and the actual functional
+\(B=\beta^TA_*=\mathfrak w+\beta^T(rI-C)\) are fixed.
+At every row other
+than axis 1 the scalar marked primitives through degree
+three have their exact model plus the already known
+\(\alpha Z\) correction at degree three.
+Rows 0–3 are fixed by their scalar primitives and
+column one (including division by the known nonzero
+seed at an equal-clock spare in slot 3). On rows 4–7
+use the four distinct seeded anchor columns \(0,2,3,4\)
+to meet those four marked moments after the column-one
+input and columns five and later are specified. Row 8
+equals \(\beta^T\). In the
+remaining lower triangular six entries the actual
+\(B_j\) tests for columns \(j=5,6,7\) solve row seven
+by
+\[
+ a_{7j}=(B_j-\beta_8\beta_j-\beta_5a_{5j}-\beta_6a_{6j})/\beta_7 .
+\]
+Thus exactly three coordinates suffice for this affine
+superset of possible rows: \(a_{55},a_{65},a_{66}\).
+Neither \(\beta_7\) nor the spare's raw output is
+silently replaced by a seeded moment weight.
+
+For \(D_5=A_* C^4 g_*-C^5g_*/5\) the four paid
+word tests
+\[
+             \beta^T C A_*Z,\quad B A_*Z,\quad
+             \beta^T C D_5,\quad B D_5
+\]
+are affine in these three coordinates, since both
+\(Z\) and \(B\) are fixed. Their augmented determinant
+is nonzero for every remaining staged assignment by
+the exact split certificate. This contradicts the
+actual word output in each case. Thus \(R=0\)
+requires at least three later dead rows: zero or one
+were excluded in §15.3–4. Its mandatory intermediate
+then forces \(i_a\le9\); when \(R\ne0\) this bound
+already holds by §15.3. No other five-label mask or
+unpinned case is excluded.
+
+**Exact guards.** The [combined replay](dirk14-twelve-dead-two-late-replay.py)
+uses the split prime 1237 for the two nonzero cubic
+axes and the spare clock/tap restriction. The former
+checks 1800 first taps, 7200 second-row and probe
+determinants, and 21600 augmented row determinants,
+with products \(120,177,1128,967\) (combined \(1227\)).
+The distinct-clock spare checks 5400 excluded labels
+and 4200 surviving labels, products \(852,306\).
+For equal clocks, the first active-slot restriction
+checks 2400 marked choices, product \(201\).
+The affine tests use the split prime 100279, roots
+\(26138,39768,49844,50436,60512,74142\), checking
+all required denominators. For distinct clocks there
+are \(75600\) augmented determinants, product \(94795\).
+Their count is
+\(30\cdot20(1+3\cdot2)\cdot 3!\cdot3\): the ordered
+proper \((h,r)\), the ordered distinct \(u,v\),
+the case \(w=u\) (one allowed \(\mu\)) or three
+other \(w\) (two allowed \(\mu\)), the remaining
+shared-output order, and the spare slot 5,6,7.
+Each of the last three slots contributes 25,200.
+For equal clocks \(30\cdot20=600\) choices determine
+\(\gamma\), product \(22950\). The first post-spare
+active clock is one of three labels different from
+\(u,v\); the last three can occur in \(3!\) orders.
+Thus there are 10,800 exact augmented determinants,
+product \(50140\). Over each split prime the full ordered-root
+algebra
+of \(D/429\) is finite free and splits on all
+distinct interior-root tuples. Each fixed marked
+role assignment is covered; every cardinal and
+solving denominator used at that prime is a unit
+on its residue components. The checked determinant
+products therefore lift by the same multiplication
+norm argument as in §15.4; results at the two primes
+concern their separate exact guards and are not
+identifying root labels across primes.

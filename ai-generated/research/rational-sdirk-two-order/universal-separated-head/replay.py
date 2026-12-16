@@ -103,6 +103,26 @@ def samples(H,d,p=None):
     assert len(out) == d-len(H) and len(basis) == d
     return out
 
+def pivot_columns(M,mod=None):
+    A = [[modf(x,mod) for x in row] if mod else list(map(F,row)) for row in M]
+    pivots = []
+    for j in range(len(A[0])):
+        i = len(pivots)
+        k = next((k for k in range(i,len(A)) if A[k][j]),None)
+        if k is None:
+            continue
+        A[i],A[k] = A[k],A[i]
+        u = pow(A[i][j],-1,mod) if mod else 1/A[i][j]
+        for k in range(i+1,len(A)):
+            v = A[k][j]*u
+            if v:
+                A[k] = [(x-v*y)%mod if mod else x-v*y for x,y in zip(A[k],A[i])]
+        pivots.append(j)
+        if len(pivots) == len(A):
+            break
+    return pivots
+
+
 def crt(v,q,w,m):
     return v + q*((w-v)*pow(q,-1,m)%m)
 
@@ -178,7 +198,50 @@ class Method:
         assert paid(g,self.p)
         c1,c2 = F(s*d1.denominator,g),F(t*d2.denominator,g)
         assert c1*d1+c2*d2 == 1
-        return (P,d,u+v,C,E,d1,d2,c1,c2,bool(bad))
+        bank = ((tuple(range(h)),C,d1,c1),
+                (tuple(range(h,2*h)),E,d2,c2))
+        return (P,d,u+v,bank,bool(bad))
+
+    def repair_spec(self,P,d):
+        H = hilbert(P-d+1,d)
+        h = d-len(H)
+        assert h > 0
+        clocks, rows = [], H[:]
+        for k in range(h+1):
+            cols = pivot_columns(rows)
+            assert len(rows) == len(cols)
+            minor = det([[row[j] for j in cols] for row in rows])
+            bad = [p for p in bad_primes(minor.numerator,self.p)
+                   if len(pivot_columns(rows,p)) < len(rows)]
+            assert all(len(pivot_columns(rows,p)) == len(rows)-1 for p in bad)
+            def grows(x, p=None):
+                return len(pivot_columns(rows+[ev(x,d)],p)) > len(pivot_columns(rows,p))
+            def admissible(x):
+                return all(grows(x,p) for p in bad) and (k == h or grows(x))
+            x = next((x for x in range(d) if admissible(x)),None)
+            if x is None:
+                x, mod = 0,1
+                for p in bad:
+                    y = next(y for y in range(d) if grows(y,p))
+                    x = crt(x,mod,y,p)
+                    mod *= p
+                x = next(x+j*mod for j in range(d) if admissible(x+j*mod))
+            assert admissible(x)
+            clocks.append(x)
+            if k < h:
+                rows.append(ev(x,d))
+        choices = [tuple(j for j in range(h+1) if i!=j) for i in range(h+1)]
+        mats = [H+[ev(clocks[j],d) for j in ids] for ids in choices]
+        deltas = [det(M) for M in mats]
+        g, w = 0,[]
+        for x in deltas:
+            g,a,b = egcd(g,x.numerator)
+            w = [a*y for y in w]+[b]
+        assert paid(g,self.p)
+        coefficients = [F(a*x.denominator,g) for a,x in zip(w,deltas)]
+        assert dot(coefficients,deltas)==1
+        return (P,d,clocks,list(zip(choices,mats,deltas,coefficients)),
+                bool(bad_primes(deltas[-1].numerator,self.p)))
 
     def append_banks(self,spec,D):
         _,d,clocks,*_ = spec
@@ -196,24 +259,26 @@ class Method:
 
     def bank_decoder(self,banks):
         spec, indices = banks
-        P,d,clocks,C,E,d1,d2,c1,c2,_ = spec
-        h = len(clocks)//2
-        assert len(indices) == len(clocks) == 2*h
+        P,d,clocks,choices,_ = spec
+        assert len(indices) == len(clocks)
         assert all(self.pure[i] >= d and self.b[i] == 0 and self.c[i] == x
                    for x,i in zip(clocks,indices))
         data = self.moment_rows(P-d+1)
         basis = [[int(i == j) for j in range(len(self.A))] for i in indices]
-        A1,A2 = adj(C),adj(E)
-        assert linear_rows(A1,C) == [[int(i==j)*d1 for j in range(d)] for i in range(d)]
-        assert linear_rows(A2,E) == [[int(i==j)*d2 for j in range(d)] for i in range(d)]
-        Z1 = linear_rows(A1,data+basis[:h])
-        Z2 = linear_rows(A2,data+basis[h:])
-        D = [[c1*x+c2*y for x,y in zip(a,b)] for a,b in zip(Z1,Z2)]
+        D = [[F(0)]*len(self.A) for _ in range(d)]
+        for sample_rows,M,delta,c in choices:
+            if not c:
+                continue
+            R = adj(M)
+            assert linear_rows(R,M) == [[int(i==j)*delta for j in range(d)] for i in range(d)]
+            for a,b in zip(D,linear_rows(R,data+[basis[i] for i in sample_rows])):
+                for i,x in enumerate(b):
+                    a[i] += c*x
         self.check_paid(D)
         return D
 
-    def buy(self,P,d,D):
-        return self.bank_decoder(self.append_banks(self.bank_spec(P,d),D))
+    def buy(self,P,d,D,spec):
+        return self.bank_decoder(self.append_banks(spec(P,d),D))
 
     def lift(self,t,D,deep,old_heads):
         q,a = len(D), t-len(D)-1
@@ -294,11 +359,14 @@ class Method:
         assert [dot(self.b,[x**j for x in self.c]) for j in (0,t)] == [1,0]
         return indices[:t+1]
 
-    def build(self, future=False, depth=None):
+    def build(self, future=False, depth=None, repair=False):
         N = self.p//2
         L = depth if depth is not None else (
             max(1,isqrt(self.p//8)) if future else cube_root_floor(self.p))
-        assert L >= 1
+        if repair and depth is None:
+            L = max(1,isqrt(self.p)//2)
+        assert L >= 1 and (future or not repair)
+        plan = self.repair_spec if repair else self.bank_spec
         self.depth = L
         pending = None
         self.future_roles = []
@@ -320,13 +388,14 @@ class Method:
                 D = self.base_decoder(d0)
                 start = len(self.A)
                 for k in range(1,L+2):
-                    D = self.buy(t-2,d0+k,D)
+                    D = self.buy(t-2,d0+k,D,plan)
                     if k == 1:
                         base = D
-                assert len(self.A)-start == 2*(L+1)*(L+1+self.eps)
+                expected = ((L+1)*(L+2+self.eps) if repair else 2*(L+1)*(L+1+self.eps))
+                assert len(self.A)-start == expected
             if future and n < N:
-                pending = self.append_banks(self.bank_spec(t,len(D)+1),D)
-                assert len(pending[1]) == 4*L+2+2*self.eps
+                pending = self.append_banks(plan(t,len(D)+1),D)
+                assert len(pending[1]) == (2*L+2+self.eps if repair else 4*L+2+2*self.eps)
             refs, births = [], []
             for x in range(t+1):
                 if x not in self.reps or (x-n)%L == 0:
@@ -403,9 +472,9 @@ def verify(M,mod=None):
         assert gcd(modf(defect,mod),mod) == 1
     return len(W),tests
 
-def receipt(p,future=False):
+def receipt(p,future=False,repair=False):
     assert p >= 1
-    M = Method(p).build(future=future,depth=2 if future else None)
+    M = Method(p).build(future=future,depth=2 if future else None,repair=repair)
     rr = verify(M)
     print("p",p,"width",len(M.A),"ordinary/local",rr,"probes/nonunit-first",M.probes,M.nonunit,
           "copies/refreshes",M.copies,M.refreshes,"main",M.main_roles,flush=True)
@@ -417,7 +486,8 @@ def receipt(p,future=False):
               sum(modf(w,11)==0 for w in M.last_head_weights),flush=True)
 
 if __name__ == "__main__":
-    future = "--future-probes" in argv
-    args = [x for x in argv[1:] if x != "--future-probes"]
+    repair = "--rank-repair" in argv
+    future = "--future-probes" in argv or repair
+    args = [x for x in argv[1:] if x not in ("--future-probes","--rank-repair")]
     for p in map(int,args or ([8,9,10,11,12,13] if future else [1,2,8,9,10,11,12,13])):
-        receipt(p,future)
+        receipt(p,future,repair)

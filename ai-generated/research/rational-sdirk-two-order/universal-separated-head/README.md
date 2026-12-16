@@ -4,7 +4,7 @@
 \[
                         p^2/8+O(p^{5/3}).
 \]
-The same tableau base-changes to every nonzero commutative unital ring with \(p!\) a unit. Its cleared next bush defect is a unit. For the minimum restricted to unit diagonals, the [Lean-certified nonsingular word floor](../../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean) gives the matching leading constant \(1/8\) over each such ring. The [one-lift-ahead refinement below](#improved-remainder-one-lift-ahead-probes) lowers the remainder to \(\sqrt2\,p^{3/2}+O(p)\) on this same domain, still a written construction.
+The same tableau base-changes to every nonzero commutative unital ring with \(p!\) a unit. Its cleared next bush defect is a unit. For the minimum restricted to unit diagonals, the [Lean-certified nonsingular word floor](../../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean) gives the matching leading constant \(1/8\) over each such ring. The [one-lift-ahead refinement below](#improved-remainder-one-lift-ahead-probes) lowers this to \(O(p^{3/2})\) on the same domain; the [single-surplus decoder](#one-spare-evaluation-gives-a-global-paid-decoder) gives an explicit coefficient \(1\). All upper bounds here are written constructions.
 
 The change is to separate scalar quadrature from the chronological weighted pivots. Prescribe each late pivot's weight to be \(1\), and solve the residual scalar moments on a large unrelated head. Nearly all its apparent width is paid by literal virtual copies. The two mixed sample banks are genuinely new old-prefix stages with zero old output, not extra weighted quadrature sites.
 
@@ -121,3 +121,33 @@ Set \(L=\max(1,\lfloor\sqrt{p/8}\rfloor)\) to get the displayed coefficient. The
 | 13 | 110 | 20,299 | 26,239 | 11 | 12, 12 |
 
 The order-ten case again checks the actual base change modulo 121, now with 3,556 local reads, and uses two final head weights that are zero modulo 11. The mathematical count uses the separately stated square-root depth, not the sanity depth.
+
+## One spare evaluation gives a global paid decoder
+
+**Rank extension over the paid integers.** Let \(A_p=\mathbb Z[1/p!]\) and \(1\le d\le p\). Let \(M_0\) be an \(m\times d\) coefficient matrix over \(A_p\) with \(m<d\), full row rank over \(\mathbb Q\) and over every residue field of \(A_p\). There exist \(d-m+1\) integer clock evaluations on \(\mathcal P_{d-1}\) which make the augmented matrix admit an \(A_p\)-linear left inverse. Thus a square deficit of \(h=d-m\) scalar reads costs only \(h+1\) true evaluations, not two banks of \(h\) each. The new clocks need not be separated from any other clocks.
+
+For \(0\le k\le h\), maintain the following with \(k\) appended evaluation rows: full row rank \(m+k\) over \(\mathbb Q\), and rank at least \(m+k-1\) modulo every prime \(q>p\). The base holds by hypothesis. At each step choose a nonzero maximal minor over \(\mathbb Q\); its numerator has only finitely many prime divisors, so the actually deficient primes form a finite set. At each such \(q\), the evaluations at \(0,\ldots,d-1\) span the \(d\)-dimensional row space by the unit grid Vandermonde. Since the current rank is \(m+k-1<d\), an evaluation outside the current row span exists. Choose a residue clock giving such an evaluation at each deficient prime and combine the choices by CRT. If \(k<h\), also choose a lift of that CRT clock giving an independent evaluation over \(\mathbb Q\): any \(d\) different integers in its residue class give a Vandermonde basis, and the old rational span has dimension \(m+k<d\). At a deficient prime the new rank goes up by one; elsewhere even no growth would leave a deficit of at most one. This proves the induction.
+
+At \(k=h\) the square matrix has rank \(d\) over \(\mathbb Q\) and loses at most one rank at any residue. Apply the same finite-prime CRT choice once more, now with no rational rank growth required. The resulting matrix has rank \(d\) everywhere. For each residue the \(m\) initial rows are still independent, so some \(d\)-row minor containing them all is nonzero at that residue. The determinants of these minors generate the unit ideal of \(A_p\). Choose a Bézout combination of their determinants equal to \(1\), and sum their adjugate coefficient solves, composed with their respective selections of the data. This is an actual left inverse, with no individual determinant divided by. The statement needs no residual-field chosen global unit.
+
+Without the extra evaluation this fails for general moment rows: in \(A_2=\mathbb Z[1/2]\), the row \((31,3)\) is unimodular, but its completion by \((1,x)\) has determinant \(31x-3\). This cannot be a unit even if \(x\in A_2\), since units reduce modulo \(31\) to \(\{\pm 2^j\}\), not containing \(-3\). This example does not assert an obstruction for the particular Hilbert moments of the SDIRK construction.
+
+### Apply it to the all-ring separated-head schedule
+
+**Written bound.** The exact ordinary order-\(p\), diagonal-one SDIRK construction over \(A_p\), and by base change over every nonzero commutative unital ring with \(p!\) a unit, now uses
+\[
+                           p^2/8+p^{3/2}+O(p)
+\]
+stages. The upper correction is one-sided; only the leading term is sharp. The narrower field correction and earlier simpler constructions are unchanged.
+
+For an old order \(P\) and a decoder size \(d\le P\), start with the \(m=r+1=P-d+1\) genuine old moment rows on \(\mathcal P_{d-1}\). If \(m\ge d\), use the ordinary paid dense decoder as before. Otherwise their first square size-\(m\) minor is the Hilbert determinant with largest denominator \(2m-1\le P\). It is a unit in \(A_p\). The rank-extension lemma therefore pays the \(h=d-m=2d-P-1\) evaluation deficit with \(h+1\) genuine probes. They all use the **same** already earned size-\((d-1)\) decoder to build their actual pure rows through size \(d\); the CRT selection is on rows of the coefficient matrix, not a chronological bootstrap using yet-unearned sample data. These physical rows are appended in the old prefix with output weight zero, exactly as in the previous proof.
+
+Use the same one-lift-ahead interface. With \(t_n=2n+\epsilon\), \(q_n=n+\epsilon\), \(D_n=q_n+L\), entry \(n_0=L+2\), the first main lift buys successive true depths \(d_0+1,\ldots,d_0+L+1\) as before, now using \(h+1=2k+\epsilon\) probes at depth \(d_0+k\). This costs \((L+1)(L+2+\epsilon)=O(L^2)\) created probes. Before the current weighted lift at \(n<N\), prepare the next actual \(h+1=2L+\epsilon+2\) zero-output probes from the already highest decoder through \(D_n\). Their true purity \(D_n+1=D_{n+1}\) pays the new top decoder, whose old moments must be taken after the current ordinary lift and folds. None of their physical rows is a weighted head representative. They remain zero in the current old and new outputs, and no rank condition depends on their clock separation or on a head/pin weight. The head, physical unit pins, exact ordinary induction and next bush are all unchanged.
+
+The paid pins cost \(p^2/8+O(p)\). The head count after folding is still at most \(p^2/(4L)+O(p+L^2)\), and the new probe count is at most \(pL+O(p+L^2)\), including entry. Therefore
+\[
+                       s\le p^2/8+\frac{p^2}{4L}+pL+O(p+L^2).
+\]
+Take \(L=\max(1,\lfloor\sqrt p/2\rfloor)\). The main correction is at most \(p^{3/2}+O(p)\); the entry remains \(O(p)\). All coefficients and the unit cleared next bush base-change as before. This is a replacement of a scalar rank gate only, not an assumption on unit weights, higher trees, or future clock lifetimes.
+
+The [shared replay](replay.py) mode \(\texttt{--rank-repair}\) implements this rank extension and both chronological uses. Both original modes retain byte-identical output. At orders \(8,\ldots,13\) the widths are \(43,53,59,71,78,91\). The order-ten check includes 1,205 ordinary and 3,034 local identities, a genuine nonunit square bank before repair, a carried six-probe bank, and the actual base change modulo \(121\). The order-eleven check includes 3,047 ordinary and 8,214 local identities and a carried seven-probe bank. These are sanity widths, not small-order records.

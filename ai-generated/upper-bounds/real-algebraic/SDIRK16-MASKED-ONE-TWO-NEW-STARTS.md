@@ -1415,6 +1415,127 @@ This gives a uniform nonzero third row and a rational second-clock
 projection with an explicitly finite exceptional set. It does not
 exclude any of the remaining regular clock frames.
 
+### The second clock has nonzero defect in the side-terminal, third-1 chronology
+
+**Scope.** Keep the regular affine sole-terminal-mask case, with two
+non-old initial clocks \(y,z\) and non-old penultimate \(w\).
+In this result the terminal is \(T=a\) and the actual third live
+clock is \(i=1\); the fourth is the other old label \(b=2a-1\).
+The regular old-family, model, distinctness and nonzero-share
+guards remain in force, and \(a=5/3\) belongs to the separate
+complementary case. Then the actual grouped defect at \(z\),
+\(V_z=K(z)-u_z\), is nonzero. This excludes only the zero-defect
+branch in this chronology, not general regular affine clock
+frames or any unrestricted stage count.
+
+Normalize the penultimate model \(Q_TH\) as in (9), with \(H(T)=1\)
+and \(k=K(T)\). Its zero first two means give \(u_x=kH(x)\) at
+\(x=y,z\). If \(V_z=0\), the quadratic \(K-kH\) has the two
+distinct zeros \(T,z\), and its value at \(y\) is
+\(\gamma Q(y)/C_y\ne0\). Thus
+\[
+ K(X)-kH(X)=\kappa (X-T)(X-z),\qquad
+ \kappa C_y(y-z)=\gamma Q_T(y),\qquad \kappa\ne0.
+\]
+Write \(d_1=\Delta_T(Q)\), \(d_2=\Delta_T(XQ)\), and
+\(E_K=\Delta_T(Q_T K)\). The paid \(\Delta_T(Q_TH)=0\)
+gives \(\kappa(d_2-zd_1)=E_K\) with the indicated positive sign.
+The three moments of \(Q_TH\) are proportional to
+\((1,w,w^2)\). It follows that the three polynomials
+\[
+ E_j(z)\coloneqq(d_2-zd_1)\mathcal M(X^jQ_TK)
+                  -E_K(q_{j+1}-zq_j),
+ \qquad q_j\coloneqq \mathcal M(X^jQ),
+\]
+satisfy \(E_0E_2-E_1^2=0\). They are affine in \(z\): in fact they
+are the three moments of \(Q_TH\) times \(k(d_2-zd_1)\).
+This necessary quadratic keeps \(d_2-zd_1=0\) and does not divide
+by that expression or a penultimate moment.
+
+Here \(\delta=\gamma Q(z)\ne0\). The paid model rows give
+\(H_X=T_R=0\); the actual third receipt (16) gives \(A_i=0\).
+Put \(\alpha_i(y)=((J-I)(XK))(i)-y f(i)\), and abbreviate
+\(u_R^*(z)=U_R(z)/\gamma,\ \xi(z)=U_{J(XK)}(z)/\gamma\)
+within this comparison. Combining the three zero equations gives
+the bi-affine equation
+\[
+  \alpha_i(y)u_R^*(z)-R_T(i)[y+\xi(z)]=0.
+\]
+Indeed it is exactly \(\alpha_i T_R-R_T(i)H_X-\nu A_i\):
+the two \(\nu=z-y-2\) terms cancel. This uses the actual third
+input, not an extra assumed model identity or a nonzero second
+model pivot.
+
+The companion builds these equations on the affine old family before
+enclosing coefficients. For its purely polynomial normalization,
+write \(K_n=2DK,\ c_s=3S_2D,\ C_n=c_s C\),
+\(H_0=(a-3)(a-2)^2(a-1)^3\), and
+\(F_s=(a-1)^2 S_2 E_b\).
+For a model \(R\), if \(F_R\) is its old interpolant, its numerator is
+\[
+ F_s F_R=S_2E_b R(1)Q_1+2E_b R(a)Q_a-DR(b)Q_b,\qquad
+ Q_x\coloneqq Q/(X-x).
+\]
+This follows directly from the three old values of \(K\).
+The exact monic quotient \(U_n=(K_n F_sF_R-2DF_sR)/Q\)
+gives \(u_R^*=c_s U_n/(2H_0 F_s)\).
+Use \(\xi_n=2E_b\xi\) and
+\(\alpha_n=((J-I)(XK_n))(1)-y((J-I)K_n)(1)\).
+The bi-affine row, multiplied by \(4DH_0F_s\), is precisely
+\[
+ \alpha_n c_s U_n(z)
+ -2DH_0(a-1)^2S_2R(1)(2E_b y+\xi_n(z)).
+\]
+Thus the symbolic construction can use five monomial \(R\)'s and
+apply the terminal \(R_a\) only after enclosing coefficients.
+
+Set \(z=1+D Z\), an invertible change at every eligible \(a\).
+The quadratic built with \(K_n\) then divides exactly by \(D^2\).
+For the bi-affine row, the coefficient of each monomial in \(y\)
+divides exactly by \((a-1)^2 D S_2\), and the recentered row divides
+by a further \(D\). The companion checks these divisions polynomially,
+before using any sealed-head intervals. For example at \(D=0\),
+\(Q_TK_n\) is a scalar times \((X-1)Q\), so each recentered moment
+numerator vanishes at \(Z=0,z=1\) modulo \(D\). The proof discards
+no real root by thinning a box around a specialized guard.
+
+Write the resulting bi-affine row as \(e_0(Z)+e_1(Z)y\).
+On a true solution take the polynomial
+\(e_1^3(4E_b H_X)(-e_0/e_1,1+DZ)\), interpreted by expanding in
+the four powers of \(y\). Its degree in \(Z\) is at most four,
+and it vanishes even if both \(e_0,e_1\) vanish; no division
+by \(e_1\) is made. The recentered moment row has degree at
+most two in \(Z\). Their padded \((2,4)\) Sylvester determinant
+is therefore a necessary univariate polynomial in \(a\).
+The coefficients of the quadratic in ascending \(Z\) powers
+have \(a\)-degrees at most \(8+3j\), and those of the quartic at
+most \(27+3j\). Each resultant term takes four from the quadratic
+and two from the quartic, with the selected \(Z\)-indices summing
+to \(8\), so the \(a\)-degree is at most \(110\).
+The replay separates its leading coefficient at degree \(110\)
+and covers all 58 real parameter boxes. No degree is removed by
+checking only an interval around zero.
+
+Every old-family divisor separates on these boxes. In each,
+the original rank-one quadratic in \(z\) has separated leading
+coefficient and positive discriminant, giving both its real
+roots by directed quadratic formula. At each of the 116 lifts
+use the entire real cover of the true cubic \(H_X(y,z)\)
+in \(y\), whose leading coefficient is separated. There are
+312 first-clock boxes in all. On each, at least one of
+\(A_i,\ T_R\), the scalar cardinal numerator for \(V_z\),
+or \(E_K C_y(y-z)-\gamma Q_T(y)(d_2-zd_1)\) separates by more
+than \(2^{-30}\). All are zero on the proposed branch, giving
+the contradiction. If refinement is inconclusive the original
+cover interval is kept; the proof does not require a projected
+root to be simple or a specialised resultant to have full degree.
+
+Run [the dedicated companion](sdirk16-affine-mask-side-second-defect.py)
+beside the published Hankel and linked terminal providers. It loads one
+shared sealed head and imports the existing old-family model evaluation.
+Its arithmetic is a full real cover for this one orientation,
+not a sample nonidentity test or a claim about another old terminal.
+
 Run the sibling `sdirk16-affine-masked-terminal-hankel.py` beside
 `sdirk16-nonsparse-linked-one-old-penultimate.py`.
 The replay shares one refined sealed-head enclosure across the singular

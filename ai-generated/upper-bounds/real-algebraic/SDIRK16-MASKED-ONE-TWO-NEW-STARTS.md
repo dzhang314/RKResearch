@@ -1132,6 +1132,63 @@ than \(1/4\) on all 36 boxes. This contradicts (7)–(8) and
 finishes the \(D_*=0\) branch without the penultimate mesh or the
 third-row projection.
 
+### The penultimate mean determines the second clock
+
+Continue the same affine sole-terminal-mask, non-old-penultimate
+chart, with \(H(T)=1\), \(k=K(T)\), \(C(y)\ne0\), and the now
+established \(D_*\ne0\). The second clock is a rational function
+of \(a,y,T\), without using the third row, the second strict tap,
+or the value of the penultimate clock.
+
+Use the quadratic \(\Omega\) from the **full** old hull \(Q\), not
+the terminal-dependent \(\Omega_T\) in (6). If \(q_j=\mathcal M(X^jQ)\),
+then \(\Omega(x)=(q_2-xq_1)^2-(q_1-xq_0)(q_3-xq_2)\).
+At any one of the three true non-old clocks \(x\), multiplication
+by \(X-x\) after the old hull leaves the other two clocks \(v,s\).
+The two-node determinant gives \(\Omega(x)=D_vD_s\) for the
+nonzero scalar cardinal numerators \(D_\bullet\). Consequently
+\(u_x\Omega(y)=u_y\Omega(x)\) holds at all three of \(y,z,w\),
+including the actual penultimate clock, irrespective of chronology.
+
+Using the first calibration \(C(y)u_y=-f(y)\), the polynomial
+\[
+ \mathcal C_y(X)\coloneqq
+       k C(y)\Omega(y) H(X)+f(y)\Omega(X)
+\]
+has value \(C(y)\Omega(y)[kH(x)-u_x]\) at each of those clocks.
+The actual penultimate mean is zero at \(y,z\) and nonzero at
+\(w\); its value there is a common nonzero rescaling of
+\(Q_T(x)[H(x)-u_x/k]\). Thus \(\mathcal C_y\) has the distinct
+roots \(y,z\) and does not vanish at \(w\). Since its degree is
+at most two, it is exactly \(\beta(X-y)(X-z)\), where \(\beta\ne0\).
+This support argument is what rules out an identically zero
+second-clock calibration, not a numerical degree test.
+
+The coefficient of \(X^2\) in \(H\) is \(\theta\). The paid
+relation \(C(y)D_*\theta+E_*=0\) therefore gives
+\[
+ \mathscr A(y)\coloneqq f(y)D_*[X^2]\Omega-k\Omega(y)E_*
+       =D_*\beta\ne0,\qquad
+ \varphi(y)\coloneqq
+     \frac{k C(y)\Omega(y)+f(y)\Omega(T)}{y-T}.
+ \tag{11a}
+\]
+The quotient in \(\varphi\) is polynomial by \(f(T)+kC(T)=0\).
+Evaluating the factored \(\mathcal C_y\) at \(T\), and using the
+true \(y-T\ne0\), gives
+\[
+                 z=T+\frac{D_*\varphi(y)}{\mathscr A(y)} .
+ \tag{11b}
+\]
+Here \(\varphi(y)\ne0\) as well because \(z\ne T\).
+The degree in \(y\) of \(\varphi\) is at most two. In \(\mathscr A\)
+the fourth-degree terms cancel: \([y^2]\rho=-[X^3]f/k\)
+and \(D_*=d_2-yd_1\). Thus both the numerator
+\(T\mathscr A+D_*\varphi\) and the denominator in (11b) have
+degree at most three in \(y\). There is no additional leading
+coefficient or exceptional scalar fibre to check. This is a
+rational reconstruction of actual frames, not an exclusion.
+
 ### A paid third-row cut from the normalized penultimate model
 
 Continue the regular sole-terminal-mask chart with non-old penultimate \(w\).

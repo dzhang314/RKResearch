@@ -192,3 +192,61 @@ same=scale(same,pow(int(same[-1]),-1,p))
 assert gcd==same and len(gcd)==33
 assert len(ks[0])==len(ks[4])==9 and int(ks[0][-1])%p and int(ks[4][-1])%p
 print("exact norm degree bounds attained: 200,208; modular gcd exactly k0^2 k4^2")
+
+# Complementary living-12 case, reusing the preceding exact frame and data.
+S2, W2 = s.symbols("S2 W2")
+m = [None, m1, m2, m3, m4, m5, m6]
+M = x**2*(6*x*x-15*a*x+10*a*a)/120
+assert s.expand(sum(c*m[i+1] for (i,), c in s.Poly(M, x).terms())
+                - a**4*f*(a-f)/12) == 0
+K3 = (x-t)*(x*x-S2*x+W2)
+H4 = (x-a)*K3
+J4 = sum(c*m[i+2]/(i+2) for (i,), c in s.Poly(H4, x).terms())
+A = -20*a*a+29*a*f-12*f*f
+C = -a**3+22*a*a*f-30*a*f*f+12*f**3
+assert s.expand(J4 + a**4*(K3.subs(x, f)-K3.subs(x, a)
+                *f*(6*f*f-15*a*f+10*a*a)/a**3)/3
+                + a*a*(a*f*A*(S2-a)+C*W2)/12) == 0
+G = s.Poly(s.cancel((F*C+a*f*I*A)/f), f, a)
+assert G.degree(a) == 8 and G.degree(f) == 6
+assert all(c.is_Integer for c in G.coeffs())
+
+
+def columns(P):
+    return [[int(P.coeff_monomial(f**i*a**j)) % p
+             for j in range(P.degree(a)+1)] for i in range(P.degree(f)+1)]
+
+
+Fp, Ip = s.Poly(F, f, a), s.Poly(I, f, a)
+assert (Fp.degree(a), Fp.degree(f), Ip.degree(a), Ip.degree(f)) == (2, 4, 5, 4)
+fc, ic, gc = map(columns, (Fp, Ip, G))
+
+
+def sample_living12(a0, n):
+    kk = [ev(c, a0) for c in ks]
+    if n == 6:
+        return sylvester(tr(kk), tr([ev(c, a0) for c in gc]), 4, 6)
+    _, k1, k2, k3, k4 = kk
+    ff, ii = [ev(c, a0) for c in fc], [ev(c, a0) for c in ic]
+    ee = plus(scale(ii, a0), scale(ff, -1))
+    sn = [(-k3-a0*k4) % p, (-k4) % p]  # S_n - a k_4
+    tn, pn = [k2,k3,k4], scale([k1,k2,k3,k4], -1)
+    dn = plus(plus(scale(mul(sn, ff), a0), mul(ii, pn)), scale(mul(tn, ff), -1))
+    bb = plus(plus(scale(mul(mul(ff, ee), mul(ee, pn)), k4),
+                   scale(mul(mul(sn, ff), mul(ee, dn)), -1)),
+              mul(ii, mul(dn, dn)))
+    assert len(bb) <= 19
+    return sylvester(tr(kk), bb, 4, 18)
+
+
+# B_* has deg_a <= max(30,30,31), deg_f <= max(15,16,18).
+bounds = (4*8+6*8, 4*31+18*8)
+R, T = [interpolate([sample_living12(z, n) for z in range(d+1)])
+        for n,d in zip((6,18),bounds)]
+assert (len(R)-1,len(T)-1) == bounds
+for n,d,norm_poly in zip((6,18), bounds, (R,T)):
+    for z in (d+1,d+6,p-1):
+        assert ev(norm_poly,z) == sample_living12(z,n)
+while T: R,T = T,rem(R,T)
+assert len(R) == 1
+print("guarded raw17 / living12:", bounds, "mod 1009 gcd 1")

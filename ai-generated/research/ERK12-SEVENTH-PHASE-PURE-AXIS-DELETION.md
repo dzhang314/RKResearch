@@ -480,7 +480,7 @@ chronological cut: the invariant \(U\) pivots are 2,3,4,6
 and the first six post-origin retained reads 5,7,8,9,10,11
 are seeded at distinct proper clocks. In this subcase the
 living member of the physical 11/12 repeat **cannot be 11**.
-The complementary raw-11/living-12 case is not excluded.
+The complementary raw-11/living-12 case is treated next.
 
 Suppose 11 lives. Subtract the invariant \(U\)-interpolant at
 the four pivots from the true \(E_6\) indicator at \(f\).
@@ -578,3 +578,96 @@ impossible. Since the actual frame has \(k_0k_4\ne0\),
 \(K(f)=G_1=G_2=0\) would give a common zero of those
 reduced resultants. This closes just the specified
 living-11 branch.
+
+
+## The same guarded repeat cannot have a living physical 12
+
+Keep the guarded raw-17 phase and the actual one-living 11/12
+repeat, now with 11 raw and 12 living. In the preceding notation
+\(u=Y_{17}\) is distinct from \(a,t,v_*,w_*,f\) by the actual
+reverse label census. No further restriction on \(u\) is needed.
+
+Put \(K_3=(y-v_*)(y-w_*)(y-t)\), \(G_4=(y-a)K_3\).
+Both true rows \(U_A\) and \(\beta G_4(Y)\) are supported
+through 12, the latter because all later living reads are at
+its roots or at the terminal reflected zero. On \(Ar_0\in E_6\)
+both see only the same physical tap \(A_{12,11}r_{0,11}\).
+Reversing the scalar primitive integrals gives, at row costs
+four and five,
+\[
+ \int yPM=(U_A)_{12} A_{12,11}r_{0,11},\qquad
+ \int yP\mathcal JG_4=\beta_{12}G_4(f)A_{12,11}r_{0,11}.
+\]
+Neither requires a scalar read at raw 11.
+
+Write \(U_A=\beta L+hR_2\). Its zeros at raw 15 and raw 17,
+then \(h_{18}=-t\beta_{18}\), give
+\(R_2(y)=\kappa(y-a)(y-u)\),
+\(\kappa=(t-a)/(4(t-u))\ne0\). Its zero living reads at
+\(v_*,w_*,t\) give \(h/\beta=-y(y-a)/(4\kappa(y-u))\)
+there. The true \(U_A A=\beta M+hR_3+c_*\sigma\) is
+supported through 11; the correction follows from the
+weighted primitive on \(E_6\) and \(hP_2 A E_6=0\).
+Its raw 17 zero gives \(R_3(u)=0\).
+At its other three offpole zeros, interpolate the quotient
+by \(y-u\), putting \(Q_0=M/y\):
+\[
+ R_3(y)=4\kappa(y-u)
+ \frac{Q_0(y)-Q_0(a)K_3(y)/K_3(a)}{y-a}.
+\]
+Here \(K_3(a)\ne0\) and division by \(y-a\) is polynomial.
+The living 12 zero fixes \(h_{12}/\beta_{12}=-M(f)/R_3(f)\)
+with \(R_3(f)\ne0\) since \(M(f)\ne0\). Substitute in \(U_A\):
+\[
+ \frac{\beta_{12}G_4(f)}{(U_A)_{12}}
+   =\frac{f-a}{L(f)}
+       \left[K_3(f)-K_3(a)\frac{Q_0(f)}{Q_0(a)}\right].
+\]
+All remaining clock divisors are nonzero. In the cofactor
+scale with common \(a^2\) removed, \(\int yPM=a^4f(a-f)/12\ne0\),
+so \((U_A)_{12}\ne0\) as well.
+
+Use \(S_*=v_*+w_*,W_*=v_*w_*\) and \(I=I_1\) in that scale.
+Equation (1) gives \(S_*=a+(I/F)W_*\). Taking the ratio of the
+two original tap tests and substituting \(Q_0(a)=a^3/120\)
+gives
+\[
+ \int yP\mathcal JG_4+\tfrac{a^4}{3}
+       [K_3(f)-K_3(a)f(6f^2-15af+10a^2)/a^3]=0.
+\]
+The replay expands the left side as
+\(-a^2[af(-20a^2+29af-12f^2)(S_*-a)+
+(-a^3+22a^2f-30af^2+12f^3)W_*]/12\).
+Thus since \(W_*F\ne0\), the new equation is
+\[
+ G=F(-a^3+22a^2f-30af^2+12f^3)+afI(-20a^2+29af-12f^2)=0.
+\]
+
+Reuse the endpoint quartic \(K\) above. Set
+\(S_n=-(k_3+k_4f),\ T_n=k_2+k_3f+k_4f^2,\
+P_n=-(k_1+k_2f+k_3f^2+k_4f^3)\).
+These are \(k_4(g+S_*),\ k_4(gS_*+W_*),\ k_4gW_*\)
+respectively. The same \(S_*=a+(I/F)W_*\) yields
+\[
+ k_4Fg^2-(S_n-ak_4)Fg+IP_n=0,\qquad
+ ak_4Fg^2+(IP_n-T_nF)g+FP_n=0.
+\]
+Put \(E=aI-F,\ D_n=a(S_n-ak_4)F+IP_n-T_nF\).
+Subtracting \(a\) times the first gives \(D_n g=EP_n\).
+Here \(P_n=k_4gW_*\ne0\) and
+\(E=-F(a-v_*)(a-w_*)/W_*\ne0\) by (1), so \(D_n\ne0\).
+Substituting and dividing \(P_n\) gives
+\[
+ B_*=k_4FE^2P_n-(S_n-ak_4)F E D_n+I D_n^2=0.
+\]
+Consequently \(K(f),G/f,B_*\) vanish, with bidegrees at most
+\((8,4),(8,6),(31,18)\) in \(a,f\); \(G/f\) is integral and
+\(f\ne0\). The [same exact modular replay](erk12-seventh-phase-raw17-living11.py)
+checks the two formal Sylvester norms with \(K(f)\). Modulo
+1009 they attain the degree bounds 80 and 268 and have
+gcd 1. Since the first norm retains its degree, any common
+rational factor would retain its degree too, impossible.
+
+Together the two actual taps require stage 17 living in this
+guarded one-living 11/12 repeat. This does not exclude the
+remaining living-17 phase or alter the unrestricted interval.

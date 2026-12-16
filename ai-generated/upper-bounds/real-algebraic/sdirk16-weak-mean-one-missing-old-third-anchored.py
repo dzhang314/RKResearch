@@ -441,11 +441,57 @@ def second_zero_response():
               "degree/boxes/cuts", n,len(boxes),len(cuts),"floor",floor,flush=True)
 
 
+
+def third_constant_zero():
+    # Actual B=0 forces P=X/c, z=3, y=-c-3, and w in {2,4}.
+    def E(c):
+        return [R[0]-3*c*(c+3)*R[3]for R in model]
+    def F(c):
+        return [R[1]+c*R[2]+(c*c+3*c+9)*R[3]+c*c*c*R[4]for R in model]
+    def norm(c):
+        e,f=E(c),F(c)
+        return det([e+[zero],[zero]+e,f+[zero],[zero]+f])
+    for missing,n,floor in ((True,4,2),(False,10,1)):
+        G=interp((lambda c:peval(E(c),c))if missing else norm,
+                 [one*j/2 for j in range(-n//2,n//2+1)])
+        cs=cover(G,90)
+        assert len(cs)==n
+        cuts=[]
+        for c in cs:
+            y,z=-c-3,3*one
+            for h in (c,c-one,y,y-one,c*c-4*c+2):
+                sep(h)
+            sep(peval([j*G[j]for j in range(1,n+1)],c))
+            ts=[c]if missing else roots(E(c))
+            if not missing:
+                assert len(ts)==2
+                sep(ts[1]-ts[0])
+            for t in ts:
+                if not missing and not peval(F(c),t).contains0():
+                    continue
+                if not missing:
+                    sep(t-c)
+                sep(t-one)
+                a=old_a(c,y,y/c)
+                for w in (2*one,4*one):
+                    nodes=[y,z,w,c,one,a]
+                    for j,x in enumerate(nodes):
+                        for v in nodes[:j]:
+                            sep(x-v)
+                    cuts.append(lower(M(hull(nodes))))
+        assert len(cuts)==2*n and min(cuts)>pow2(floor)
+        print("Zero paid third constant:", "T=c" if missing else "T!=c",
+              "degree/boxes/cuts",n,len(cs),len(cuts),"floor",floor,flush=True)
+
+
 if __name__=="__main__":
     assert __debug__
     from sys import argv
     if argv[1:]==["--zero-second-response"]:
         second_zero_response()
+        raise SystemExit
+    if argv[1:]==["--zero-third-constant"]:
+        third_constant_zero()
         raise SystemExit
     cuts=[missing_third(),*missing_zero(),*first_zero(),*terminal_one(),first_one_zero_response()]
     first_one_regular()

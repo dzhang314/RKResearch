@@ -1714,3 +1714,73 @@ third tap fit or terminal-root pivot is needed. Replay
 `sdirk16-complementary-fresh-terminal-linked-penultimate-one.py`
 beside the tracked exact sealed providers. This is a written
 exact chart exclusion, not a Lean or unrestricted stage bound.
+
+## Complementary linked non-old terminal with a side-old penultimate
+
+**Result.** Keep the real ordinary order-ten, width-sixteen fixed-head causal physical six-site chart, the actual feed and protected isolation, weighted adjoint, six distinct live sites of nonzero share, nonzero grouped defect mean, and no pure mean kernel through length three. Let the complementary old family be \(1,a,b=4-a\), with zero masks. Suppose the first two live clocks \(y,z\) and terminal \(T\) are non-old, the penultimate \(\tau\) is one of the side-old labels, and \(S_{zy}\ne0\). This chart is impossible, for either side choice of \(\tau\) and either order of the other two old labels between \(z\) and \(\tau\). Neither an affine conclusion nor an unrestricted real stage bound is asserted.
+
+### Literal relabeling and the paid endpoint
+
+Only after the physical complementary identities have been derived, let \(a=\tau\) be a scalar name for the actual side-old penultimate and \(b=4-a\) its other side label. This is not a permutation of the old or live rows. Indeed \(r=ab,\ s=r/2-1,\ K=-X^2/2+2X-1,\ f=(J-I)K,\ L(X)=(5-X)s-2(X-1)\), and \(Q=(X-1)(X^2-4X+r)\) are unchanged under interchange of the names of the two sides. So are \(F_R,U_R\): their interpolation input is the unordered pairs \((i,R(i)/K(i))\), and \(U_R=(KF_R-R)/Q\). The terminal model still uses the literal actual \(T\). The common paid first-two equations keep exactly their previous chronological reads, and the endpoint factor \(Q_\tau=Q/(X-\tau)\) uses the real penultimate value. The middle comparisons remain at the physical third and fourth labels, in that order; they are not interchanged by this change of scalar parameter. Their unordered possible third labels are \(1,b\).
+
+Use the preceding [linked penultimate-1 proof](#complementary-linked-non-old-terminal-with-old-penultimate-1) for the actual grade-four \(S(X\mathbf V)\) equation forcing \(z=(3y-1)/2\) and for \(D,N,V,W,R=D^2R_T\) and \(G=gV+hW=0\). The same \(D\ne0\) isolates the literal \(T\), and \(W\ne0\) since the real connecting strict coefficient is nonzero. The replay rechecks that the complementary \(B_R\) and \(sU_R\) do not depend on \(r\). The same first-two equations and cleared model are used below, with a different endpoint mark.
+
+For the other necessary row, the zero-corrected-line combination of the two actual endpoint inputs has model \(Q_\tau A\), \(\deg A\le2\), with \(A(\tau)=1\). Both middle old labels are unmasked and off the endpoints, forcing the two old factors. If \(A(\tau)=0\), the old interpolant vanishes, so at the non-old zero-mean sites \(y,z\) the model itself also vanishes. This gives three distinct zeros of \(A\) and contradicts a nonzero combination of the endpoint means. The common saturated endpoint identity, applied with first \(y\) and the other off-endpoint non-old \(z\), is
+\[
+ \Delta_T\{nQF^\tau+K(\tau)L(y)Q_\tau[F^\tau+(y-X)B]\}=0,\qquad
+ n=L(y)K[y,\tau]-Q_\tau(y),
+\]
+where
+\[
+ \Delta_T(P)=\mathcal M((X-T)(J-I)P),\quad
+ B=q_2-Tq_1+X(Tq_0-q_1),\quad
+ L_0=X(q_2-Tq_1)-(q_3-Tq_2),\quad F^\tau=L_0+\tau B .
+\]
+This is the paid endpoint mark, not the first-row calibration at \(z\). The only canceled site factors in the common identity are \(\tau-y\) and \(\Omega(y)\), nonzero at the actual distinct sites.
+
+For a side penultimate \(K(\tau)=s\ne0\), and \(n=s(5-y)K[y,\tau]\). Divide by \(s\), a true old-defect guard. With \(h_y=(5-y)/2\) the expression inside the mark is exactly
+\[
+ Q_\tau(C_A L_0+C_B B),\qquad
+ C_A=h_y[X(4-\tau-y)+\tau y-2]-2(y-1),\quad
+ C_B=h_y[\tau y(4-X)-2(\tau+y-X)]-2(y-1)(\tau+y-X).
+\]
+Indeed first use \(C_A=(X-\tau)h_y(4-\tau-y)+L(y)\) and \(C_B=\tau(X-\tau)h_y(4-\tau-y)+L(y)(\tau+y-X)\), then \(2s=\tau(4-\tau)-2\). Both multipliers have old degree at most one and \(y\)-degree at most two. The normalized mark has prehomogeneous \(a,y,T\)-caps \(4,2,2\). Its homogeneous pad-two numerator \(E\) at \(T=N/D\) has old cap eight, binary \(y\)-pad six, and belongs to the square of the binary graph ideal \((D,N)\).
+
+### Exact projection without omitting a physical first clock
+
+The lowered response coefficients and graph syzygy from the linked penultimate-1 proof give \(G\) binary \(y\)-pad eleven and membership in the cube of \((D,N)\). Its old cap is five in \(r\), ten in \(a\): \(V,W\) have old cap six and the homogeneous terminal model contributes at most four. Thus the padded resultant \(\Phi=\operatorname{Res}_{11,6;y}(G,E)\) has old cap \(6\cdot 10+11\cdot 8=148\). The binary graph factor is \(\mathcal N^6\) for \(\mathcal N=\operatorname{Res}_{2,2;y}(D,N)\), old cap eight. The same universal \(D(0)\)-localized coefficient argument as in the linked penultimate-1 proof retains every genuine common \(y\) with \(D(y)\ne0\) after graph deflation, even if another first clock in the same old fibre makes \(\mathcal N=0\).
+
+There is a simple extra old factor \(J_b=a^3-3a^2-6a+14=-2L(b)\). At any root, the literal old candidate \(y=b\) has \(L(y)=Q_\tau(y)=0\), hence \(f(y)=0\) from \(Q=3sf+LK\). Here \(b\ne1\) and \(s\ne0\): otherwise \(L(b)=0\) forces \(b=1,a=3,s=1/2\). Also \(a,b\) are distinct at every root of \(J_b\). Thus \(z-y=(y-1)/2\ne0\), \(V=W=0\), and both endpoint multipliers in the original bracket vanish. This exact common root gives \(J_b\mid\Phi\). The replay checks \(J_b\) squarefree and coprime to the graph norm, so it also divides the graph quotient. If an actual non-old \(y\) were a common root in the same old fibre, it would differ from the old \(b\). Two finite evaluation nulls of the padded Sylvester system are independent and force determinant valuation at least two. The genuine old fibre is still retained after removing the simple factor. No approximate old-clock coincidence is used.
+
+The retained old projection \(\Phi/(\mathcal N^6 J_b)\) therefore has degree \(148-48-3=97\). Its leading coefficient, the graph leading coefficient before division, and every lifted first-polynomial leading coefficient separate.
+
+### Compare the literal third read in either order
+
+Use both actual length-three inputs \(F=W(X-y)K-Vf\) and \(F_*=g(X-y)K+hf\) and their grade-four primitives from the preceding proof. Their mean difference \(W\mathbf v_{F_*}-g\mathbf v_F=G(S-I)\mathbf V\) is zero, so both have zero first and second reads. For each input the same residual \(\mathscr R=B_R(y)(J-I)F_\bullet-B_{JF_\bullet}(y)R\) must vanish at the actual chronological third \(i\); at the actual fourth \(j\) the identity is \(\chi_j\mathscr R(j)=B_R(y)S_{ji}\chi_iF_\bullet(i)\), with \(\chi_x=1-u_x/K(x)\ne0\) at an unmasked old label. Both identities apply at the unchanged literal labels.
+
+Reduce each \(\mathscr R\) modulo \(Q_\tau=(X-1)(X-b)\): for remainder \(c+dX\), its norm is \((c+d)(c+bd)=c^2+(1+b)cd+bd^2\). A physical frame makes both input norms zero because the actual third lies among \(1,b\). At a lifted box either norm may exclude the frame; a nonzero norm excludes both orders, rather than requiring both old-label residuals to vanish.
+
+The exact same-byte replay has 47 real old boxes, 242 first-clock boxes, and 47 matches of \(E=G=0\) not already separated by evaluating \(G\). At every match one of the two chronological norms separates by more than \(2^{-40}\). All old boxes are included, without a collision filter or terminal-root computation. Run `sdirk16-complementary-fresh-terminal-linked-penultimate-side.py` beside the tracked sealed provider `sdirk16-affine-linked-terminal-one-old-a-exclusion.py`. This is a written exact fixed-head exclusion, not a Lean proof or an unrestricted sixteen-stage exclusion.
+
+## Completion of the complementary fixed-head chart
+
+Keep the real ordinary order-ten width-sixteen fixed-head causal physical six-site chart with actual feed and protected isolation, weighted adjoint, distinct clocks and nonzero masses and shares, \(M\mathbf g\ne0\), and no pure mean kernel through length three. The old labels are \(1,a,b=4-a\) and the third old strict tap of the complementary branch is \(t=0\). The preceding result completes the exclusion of this specified complementary chart. This is not a classification of all sixteen-stage tableaux.
+
+The prior [two-new-start consequence](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#consequence-both-initial-live-labels-are-non-old) gives non-old initial \(y,z\) with no tap, endpoint or mask assumption. There are exactly three old and three non-old labels among the six live sites. All old defects are nonzero: \(K(1)=1/2\), \(K(a)=K(b)=s\ne0\), and \(\gamma=1/(3s)\) is nonzero. Thus neither an affine primitive-scale exception nor an affine missing third defect is permitted by this complementary entrance. The paid old-null rank argument is independent of endpoints: if two old labels were masked, (1) of the [complementary old-pair proof](SDIRK16-COMPLEMENTARY-OLD-PAIR.md#paid-spaces-and-endpoint-projection) would force their two mean entries on all old-null inputs onto one line, contradicting surjectivity supplied by the nine paid physical columns and nonzero shares. Only zero masks or one old mask need checking.
+
+In the following table, **Off-mask** denotes `SDIRK16-OLD-TERMINAL-OFF-MASK.md`; **Two starts** denotes `SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md`; **Terminal mask** denotes `SDIRK16-MASKED-ONE-TWO-NEW-STARTS.md`. The listed headings determine the exact prior physical scopes. The scalar symmetry of the two side labels is only a relabeling after the complementary identities, not reordering any physical stage.
+
+| Actual \(T,\tau\) | Inventory and connecting \(S_{zy}\) | Closing result |
+| --- | --- | --- |
+| \(T\) old, either type of \(\tau\) | Sole old mask at \(T\), any tap | Terminal mask: first part and “Masked terminal 1 and an old penultimate label” for \(T=1\); “Side-terminal mask after two non-old first labels” for side \(T\), either \(\tau\) type. |
+| \(T,\tau\) old | Sole old mask at \(\tau\), any tap | Off-mask, “Old penultimate mask after two non-old first labels.” |
+| \(T\) old, either type of \(\tau\) | Sole old mask at neither endpoint, any tap | Off-mask, opening “Old terminal, with the single mask off both endpoints.” |
+| \(T\) old, either type of \(\tau\) | No masks, zero tap | Off-mask, “Complementary SDIRK10: no masks, terminal 1, and zero second strict coefficient” and “Complementary side old terminals with no mask and zero second strict coefficient.” Both permit either \(\tau\) type. |
+| \(T=1\), either type of \(\tau\) | No masks, nonzero tap | Off-mask, “Linked complementary terminal 1 and an old penultimate: the zero-mask case” and “Linked complementary terminal 1 with a non-old penultimate.” |
+| \(T\) side old, either type of \(\tau\) | No masks, nonzero tap | Off-mask, “Complementary linked side terminal with either old penultimate” and “Complementary linked side terminal with a non-old penultimate.” |
+| \(T,\tau\) both non-old | Any permitted mask inventory, any tap | `SDIRK16-NONZERO-MEAN-NO-EARLY-KERNEL.md`; complementary coverage permits all masks. |
+| \(T\) non-old, \(\tau\) old | Sole old mask at or off \(\tau\), any tap | Off-mask, “Non-old terminal, old penultimate, mask off the endpoints” and “Non-old terminal, sole mask at the old penultimate.” |
+| \(T\) non-old, \(\tau\) old | No masks, zero tap | Off-mask, “Complete the fresh-terminal zero-tap chart,” complementary cases \(1\) and side \(\tau\). |
+| \(T\) non-old, \(\tau\) old | No masks, nonzero tap | Two starts, the two linked non-old-terminal sections immediately above, covering \(\tau=1\) and either side. |
+
+Any exceptional zero strict connecting coefficient is retained in the zero-tap rows, not divided away. Degenerate \(G\) or \(E\) coefficients, zero terminal corrections and incidental near-collisions are not a new physical chart: the linked new-terminal proofs use the true \(D_T\ne0\) and the full retained real covers. The union excludes \(t=0,\ b=4-a\) in this nonzero-mean, no-length-three-kernel fixed-head chart. It says nothing about the separate affine branch, a paid early mean kernel, zero defect mean, or other physical width-sixteen charts. The unrestricted real strict SDIRK10 interval remains **15–17**.

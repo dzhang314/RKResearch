@@ -456,10 +456,146 @@ def guard_old_C_zeros():
     print("C(i)=0: old / same-penultimate / other-penultimate terminal boxes",summary,flush=True)
     print("All 164 terminal boxes separate the second projection (>2^-86).",flush=True)
 
+
+def x_reflect_seed():
+    from sympy import Poly, symbols, cancel, expand, integrate, interpolate
+    a,Y,X=symbols('a Y X')
+    old=(1,a,2*a-1)
+    D=a**3-7*a*a+10*a-2
+    S=a*a-4*a+2
+    H=(a-3)*(a-2)**2*(a-1)**3
+    Q=(X-1)*(X-a)*(X-old[2])
+    Kn=Poly(D*(-2+4*X-X*X)-2*(3*a-5)*(X-1)*(X-a),X)
+    h0=Kn.nth(2)-3*D
+    C0=3*S*D+3*S*Kn.nth(1)/2+S*h0+h0
+    C1=S*Kn.nth(2)-h0
+    C=C0+C1*(a+1+Y)
+    e=4*a**3-24*a*a+39*a-17
+    h=3*a-5
+    pc=4*a**3-18*a*a+26*a-12
+    K=Kn.as_expr()/(2*D)
+    R=integrate(X*K,X)
+    F=interpolate([(i,cancel(R.subs(X,i)/K.subs(X,i)))for i in old],X)
+    U=cancel((K*F-R)/Q/(H/(3*S*D**2)))
+    PX=cancel(X+(C0+C1*X)*U/(3*S*D)-F)
+    assert cancel(4*e*U-(pc-3*(e+h)*X))==0
+    assert cancel(4*e*PX-(h*(X*X-2*(a+1)*X)+pc))==0
+
+    HC=[(a-2)*a*(a-1)*(2*a-3),(a-2)*(13*a*a-39*a+30),-h,-h]
+    y,z=a+1+Y,a+1-Y
+    assert expand(4*e*y+pc-3*(e+h)*z+(z-y-2)*(pc-h*y*z)-2*sum(c*Y**i for i,c in enumerate(HC)))==0
+    n=-C0-(a+1)*C1
+    assert Poly(sum(c*n**j*C1**(3-j)for j,c in enumerate(HC)),a).rem(Poly(H,a)).is_zero
+    assert all(all(F.subs(a,i)!=0 for F in (C1,D,S))for i in (1,2,3))
+    assert Poly(C,a,Y).total_degree()==6
+    Ku=Kn.nth(1)+Kn.nth(2)*(a+1+Y)
+    def enc(P):
+        return [(vv,int(c.p)*one/int(c.q))for vv,c in P.terms()]
+    ans=[]
+    for j,tau in enumerate(old):
+        Qt=Poly(Q,X).exquo(Poly(X-tau,X)).as_expr()
+        beta=(D,D*S,S)[j]
+        Qy=Qt.subs(X,a+1+Y)
+        np=Poly(cancel((C*(Ku+tau*Kn.nth(2))-2*H*Qy)/beta),Y,a,domain='QQ')
+        kt=Poly(cancel(Kn.as_expr().subs(X,tau)/beta),a,domain='QQ')
+        assert np.total_degree()==(7,5,8)[j] and kt.total_degree()==(0,0,3)[j]
+        if j:
+            def top(P):
+                d=P.total_degree()
+                return sum(c*Y**iy*a**ia for (iy,ia),c in P.terms() if iy+ia==d)
+            lead_tau=j*a
+            assert expand(lead_tau**2*top(np)-top(Poly(kt.as_expr(),Y,a))*top(Poly(C,Y,a))*(a+Y+lead_tau))==0
+        ans.append((enc(np),enc(kt)))
+    return enc(Poly(C0,a,domain='QQ')),enc(Poly(C1,a,domain='QQ')),ans
+
+def x_reflect_rows(a,j,seeds):
+    old=[one,a,2*a-one];tau=old[j]
+    Qt=hull([old[i]for i in range(3)if i!=j]);Q=mul(Qt,[-tau,one])
+    q0,q1,q2,q3=[M([zero]*i+Q)for i in range(4)]
+    h=3*a-5;s=2*(a+1)
+    HX=[(a-2)*a*(a-1)*(2*a-3),(a-2)*(13*a*a-39*a+30),-h,-h]
+    C0,C1,b=seeds
+    cs=[sum(c*a**k for (k,),c in P) for P in (C0,C1)]
+    ny,kt=b[j];k0=sum(c*a**k for (k,),c in kt)
+    ns=[sum(c*a**k for (iy,k),c in ny if iy==d)for d in range(3)]
+    def eval_T(Y):
+        p=(a+1)**2-Y**2
+        return q3-s*q2+p*q1,q2-s*q1+p*q0
+    def eval_E(Y):
+        N,D=eval_T(Y)
+        b0=D*q2-N*q1;ell=N*q0-D*q1;c=D*q3-N*q2
+        B=[b0,ell]; F=add([-c,b0],scale(B,tau))
+        y=a+1+Y
+        CY=cs[0]+cs[1]*y
+        P=add(scale(mul(Q,F),peval(ns,Y)),scale(mul(Qt,add(F,mul([y,-one],B))),k0*CY))
+        return M(mul([-N,D],mu(P)))
+    E=itp(6,eval_E)
+    return HX,E,eval_T
+
+def x_reflect_third(a,Y,T,j):
+    old=[one,a,2*a-one];Q=hull(old)
+    y,z=a+1+Y,a+1-Y
+    k,c=u['ap']['old_data'](a)
+    gamma=sep(k[2]*(c[1]+one/3));f=mu(k)
+    q0,q1,q2,q3=[M([zero]*i+Q)for i in range(4)]
+    B=[q2-T*q1,T*q0-q1]
+    C=peval(c,y)*peval(B,y);uy=-peval(f,y)
+    vz=C*peval(k,z)-uy*peval(B,z)
+    delta=C*peval(f,z)+uy*peval(c,z)*peval(B,z)
+    pre=[]
+    for i,xi in enumerate(old):
+        P=hull([old[b]for b in range(3)if b!=i])
+        pre.append(scale(P,one/sep(peval(k,xi)*peval(P,xi))))
+    def mod(R):
+        F=add(*(scale(P,peval(R,xi))for P,xi in zip(pre,old)))
+        U=scale(quo(sub(mul(k,F),R),Q),one/gamma)
+        return sub(mul(c,U),F),U
+    R=u['RT'](T)
+    Br,_=mod(R)
+    V=(z-y)*vz
+    F=sub(scale(mul([-y,one],k),delta),scale(f,V))
+    W=mu(F)
+    Bw,_=mod(W)
+    third=[peval(Br,y)*peval(W,i)-peval(Bw,y)*peval(R,i)for b,i in enumerate(old)if b!=j]
+    return third
+
+
+def guard_reflected_X_zero():
+    seeds=x_reflect_seed()
+    old_poles=hull([one,one,one,2*one,2*one,3*one])
+    counts=[]
+    for j,cap in enumerate((63,57,66)):
+        def outer(a):
+            H,E,_=x_reflect_rows(a,j,seeds)
+            return syl(H,E)
+        P=itp(cap,outer)
+        sep(P[-1])
+        P=quo(P,old_poles)
+        assert len(P)==cap-5 and all(margin(peval(P,i))for i in (1,2,3))
+        roots=root(P)
+        visits=matches=0
+        for a in roots:
+            H,E,T=x_reflect_rows(a,j,seeds)
+            Ys=root(H)
+            visits+=len(Ys)
+            for Y in Ys:
+                if margin(peval(E,Y)):
+                    continue
+                matches+=1
+                nt,dt=T(Y)
+                cuts=x_reflect_third(a,Y,nt/sep(dt),j)
+                assert len(cuts)==2 and min(map(margin,cuts))>Ball.unit//(1<<19)
+        counts.append((len(roots),visits,matches))
+    print("Reflected zero X row: old/center/joint boxes",counts,flush=True)
+    assert counts==[(29,87,29),(19,57,19),(30,90,30)]
+    print("All 156 literal old third comparisons separate (>2^-19).",flush=True)
+
 if __name__=="__main__":
     from sys import argv
-    assert argv[1:] in ([],["--singular-prefix"],["--c-zero-fibres"])
-    if argv[1:]==["--c-zero-fibres"]:
+    assert argv[1:] in ([],["--singular-prefix"],["--c-zero-fibres"],["--zero-X-row"])
+    if argv[1:]==["--zero-X-row"]:
+        guard_reflected_X_zero()
+    elif argv[1:]==["--c-zero-fibres"]:
         guard_old_C_zeros()
     elif argv[1:]:
         guard_singular_prefix()

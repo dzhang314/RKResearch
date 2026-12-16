@@ -2278,3 +2278,64 @@ Cover all real \(T\) roots of \(P\). The counts by \(i=1,a,b\) are respectively 
 At a physical \((a,T,\tau)\), the established endpoint coefficient \(J_\tau=\Delta_T(QF^\tau)\) is nonzero and independent of \(y\). In the direct endpoint identity, \(-(y-\tau)E_\tau=K(\tau) C(y)B_y\,\Delta_T(Q_\tau P_2)+f(y)J_\tau\). The product \(B_y\,\Delta_T(Q_\tau P_2)\) is polynomial in \(y\) of degree at most two after the true scalar graph \(z=Z/B_y\). If \(E_\tau(a,\cdot,T)\) were identically zero and \(C\) nonconstant, then \(C\) would divide \(f\) and hence \(\gamma Q\), contrary to the just-proved old zero exclusion. If \(C\) is constant, the cubic term \(f_3=K_2/3\) is nonzero: \([X^2]K_n=-(a-2)^2(a-3)\) by the regular affine formulas, and the right-hand correction through \(B_y\) has degree at most two. Thus the directed endpoint row is also nonzero on every physical \((a,T,\tau)\) fibre, with at most two first clocks on each. This guards the alternative projection order only; it does not settle the remaining regular nonzero-\(C\) feasibility problem.
 
 Run `sdirk16-affine-linked-fresh-finite-clocks.py --c-zero-fibres` beside the same sealed head provider. This test needs neither the earlier singular-prefix exclusion nor a separate numerical head. It is exact interval arithmetic with no stored root boxes, not a Lean theorem.
+
+## The zero X-model row is impossible at a regular linked affine fresh terminal
+
+**Result.** Keep the real order-ten width-sixteen fixed-head causal physical six-site chart and the literal regular affine linked fresh-terminal scope of the finite-abscissa theorem: zero masks; non-old \(y,z,T\); old labels \(1,a,b=2a-1\) with \(K(1)K(a)K(b)\gamma\ne0\) and \(h=3a-5\ne0\); a literal old penultimate \(\tau\); and nonzero second strict tap. Then \(y+z\ne2(a+1)\), so in particular the coefficient \(L_X\) of the paid early X-model row cannot vanish. This is one reflected feasibility exclusion, not a decision for the remaining full-rank chart or a stage-count change.
+
+### One cubic pays the exact reflected director
+
+Write \(e=4a^3-24a^2+39a-17\), \(p_0=4a^3-18a^2+26a-12\). From the actual affine old model of \(J(XK)\),
+\[
+ 4e\,p_X(X)=h(X^2-2(a+1)X)+p_0,\qquad
+ 4e\,U_X(X)=p_0-3(e+h)X ,
+\]
+where \(U_X=U_{J(XK)}/\gamma\). Thus \(L_X=p_X[y,z]=h(y+z-2(a+1))/(4e)\). If \(y+z=2(a+1)\), the genuine early X-row \(L_X(z-y)V_z+H_X\delta=0\) forces \(H_X=0\), since the actual linked response \(\delta\ne0\). Put \(y=a+1+Y,\ z=a+1-Y\). The explicit \(H_X=y+U_X(z)+(z-y-2)p_X(y)\) gives exactly \(2eH_X=\mathcal H(Y)\), where
+\[
+ \mathcal H(Y)=\{(a-2)(13a^2-39a+30)-hY^2\}(Y+1)
+                +2(a-2)(a^3-9a^2+21a-15).
+\]
+This equation needs no division by an affine first-clock slope; it includes all of the double-zero coefficient fibres. Its cubic leading coefficient \(-h\) is nonzero physically.
+
+Let \(s=2(a+1),\ p=(a+1)^2-Y^2\) and \(q_j=\mathcal M(X^jQ)\). The actual six-clock precision gives
+\[
+ N=q_3-sq_2+pq_1,\qquad D_T=q_2-sq_1+pq_0,\qquad T=N/D_T .
+\]
+Here \(D_T=\mathcal M(Q(X-y)(X-z))\ne0\) is the actual terminal cardinal numerator. Define \(b_h=D_Tq_2-Nq_1,\ \ell_h=Nq_0-D_Tq_1,\ c_h=D_Tq_3-Nq_2\), \(B_h=b_h+\ell_h X\), \(F_h=Xb_h-c_h+\tau B_h\), and \(\Delta_h(A)=\mathcal M((D_T X-N)(J-I)A)\). These are homogeneous evaluations of the true scalar graph, without requiring an interval division for the endpoint polynomial.
+
+Use the existing normalized \(D_o,S_2,H_0,K_n=2D_o K,C_n=3S_2D_o C\), and \(\beta_\tau=D_o,D_oS_2,S_2\) for \(\tau=1,a,b\). With \(Q_\tau=Q/(X-\tau)\), set
+\[
+ k_n=K_n(\tau)/\beta_\tau,\qquad
+ n_n=\{C_n(y)K_n[y,\tau]-2H_0 Q_\tau(y)\}/\beta_\tau .
+\]
+These are exact polynomial quotients. The actual endpoint equation in the reflected director is
+\[
+ E=\Delta_h\{n_n QF_h+k_n C_n(y)Q_\tau[F_h+(y-X)B_h]\}=0 .
+\]
+It equals the previous paid \(E_\tau\) times \(6S_2D_o^2D_T^2/\beta_\tau\); all scales are nonzero in the chart.
+
+### Exact small projection and the sole old deflation
+
+Give \(a,Y\) weight one and the model variable \(X\) weight zero. The weights of \(Q,D_T,N\) are at most \(2,4,4\). The weights of \(b_h,c_h\) are at most six, and \(\ell_h\) has weight at most five, as its \(p\)-term cancels:
+\(\ell_h=q_0q_3-q_1q_2-s(q_0q_2-q_1^2)\).
+The weight of \(C_n(y)\) is six; those of \(n_n,k_n\) are \(7/5/8\) and \(0/0/3\) by role. The direct caps on \(E\) are \(19,18,21\). At either side penultimate, the highest part of \(F_h\) is \(\tau b_h\), that of \(F_h+(y-X)B_h\) is \((y+\tau)b_h\), and \(Q=-\tau Q_\tau\) in the highest weight. Write a superscript \({\rm top}\) for the highest homogeneous part. Then \((\tau^{\rm top})^2 n_n^{\rm top} = k_n^{\rm top} C_n(y)^{\rm top}(y^{\rm top}+\tau^{\rm top})\), because those parts read the same leading \(K_{n,2}\). Thus the two highest side terms cancel before applying \(\Delta_h\). The exact weight caps are \(19,17,20\). The checker verifies this top identity before using sealed moments.
+
+The \(Y\)-degree caps of \(\mathcal H,E\) are \(3,6\), and \(\mathcal H\) has weight at most four. The padded resultant in \(Y\) therefore has old caps \(6\cdot4+3(19,17,20)-18=(63,57,66)\): after substituting \(Y=aY'\), the padded resultant acquires \(a^{3\cdot6}\). All three exact leading coefficients separate in the actual sealed head.
+
+There is one uniform forbidden-old deflation, by \(H_0=(a-1)^3(a-2)^2(a-3)\). At each of these three local parameters, \(C_{n,1}\), \(D_o\), and \(S_2\) are units. Set the moving ghost \(Y_c=-C_n(a+1)/C_{n,1}\). Exact substitution proves \(C_{n,1}^3\mathcal H(Y_c)\) divisible by \(H_0\). At this same ghost \(C_n(y)=0\), so \(n_n=-2H_0 Q_\tau(y)/\beta_\tau\), and the homogeneous endpoint also lies in \((H_0)\) in each local ring. Evaluating the padded Sylvester rows at the finite ghost gives a common null vector with a unit coordinate over that local ring modulo the appropriate power. This proves all the claimed factors without a leading-coefficient hypothesis there. Their roots are physically forbidden by regularity. The remaining degrees are \(57,51,60\). The replay verifies nonzero remainders at the three exact forbidden old values and covers all remaining real roots; there is no near-abscissa filter or further deflation.
+
+### Both genuine chronological third reads cut every retained lift
+
+Cover the cubic in \(Y\) over each old box, keep every lift on which the actual homogeneous endpoint can vanish, and recover the genuine \(T\) only with separated \(D_T\). For the following true paid test let \(B=b_0+\ell X\) be the unscaled scalar graph. Write \(V_z^h=C(y)B(y)K(z)+f(y)B(z)\) and \(\delta^h=C(y)B(y)f(z)-f(y)C(z)B(z)\), with \(f=(J-I)K\). These are the actual two responses multiplied by \(C(y)B(y)\). Set
+\[
+ F=\delta^h(X-y)K-(z-y)V_z^h f,\qquad A=(J-I)F .
+\]
+The model \(F\) is an actual old-null input through length three; its mean vanishes at \(y,z\) by construction. In fact \(\mathcal E(f)\) has first two reads \(0,\delta\) from the genuine calibration. Its strict primitive defect has model \(A\) and vanishes at the first three positions, whatever the actual third old label \(i\ne\tau\).
+
+The common decoder kernel is the line of \(\mathcal E(R_T)-e_T/q_T\), with literal fresh terminal model \(R_T\). For any degree-at-most-four model \(P\), \(\mathcal E(P)_y=-V_y B_P(y)\), with \(V_y\ne0\). At an unmasked old \(i\), \(\mathcal E(P)_i=(1-u_i/K(i))P(i)\) with nonzero multiplier. Applying these two true zero reads to the primitive defect proves the no-pivot third comparison
+\[
+ B_{R_T}(y)A(i)-B_A(y)R_T(i)=0 .
+\]
+No \(R_T(i)\), model coefficient, second response, or tap is divided. The same lift is checked against both literal possibilities for the third; no old order is inferred by symmetry.
+
+The shared exact replay covers the old, center, and joint-box counts \((29,87,29),(19,57,19),(30,90,30)\) respectively. On the \(29+19+30\) matched boxes all \(156\) possible literal third comparisons separate by more than \(2^{-19}\). No tableau is constructed. Run the same finite-abscissa checker with `--zero-X-row`; the other options and default keep the same exact provider and computations.

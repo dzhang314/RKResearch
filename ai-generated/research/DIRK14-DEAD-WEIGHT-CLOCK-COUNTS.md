@@ -8062,3 +8062,335 @@ both possibilities. Thus the first proper live row is at least
 stage ten. There are at most four later dead rows, and the actual
 reflected cubic pool is zero by §16.1. This is a necessary
 condition, not a full exclusion of the live-origin chart.
+
+### 16.5. At least three dead stages follow when the reflected pool vanishes
+
+**Scope.** Real width-20 ordinary order-14 DIRK, exactly twelve dead
+output weights, fully shared \(m=e=5\), **live literal forward origin**,
+and zero actual reflected cubic vector \(R\) at its first proper live
+row \(k\). Then at least three dead rows follow \(k\), so \(k\le11\).
+Together with the independently excluded physical-nine first
+receiver and the genuine \(\ge9\) bound, the remaining physical
+possibilities in this family are \(k=10,11\). This is a necessary
+chronology, not exclusion of these placements or of the whole mask.
+
+The actual scalar receiver bank is §16.1: \(r=1-c_k\) is unshared
+proper, \(S\) is the other five proper reflected labels, the
+genuine \(F_7^-\) vanishes at \(r\), and the strictly earlier
+reverse prefix has seeded labels \(0,S\), once each.
+It contains whichever seed-zero later dead copies are at issue.
+The scalar receiver's weights \(\omega_x\) on \(0,r,S\) are the
+genuine cardinal integrals to \(r\), nonzero at all proper
+labels by §16. The pure reads vanish at the literal reflected
+origin and the actual current \(r\). The receiver integrates
+true word inputs through grade six. No ordinary rooted square
+of a reflected column is assumed or used in this proof.
+
+**Physical seed visibility.** Write \(N=A^\mathsf T\) in reverse,
+\(Y=I-C,\ g=b\). Literal physical 20 is seeded. If physical 19
+were dead, its one predecessor tap vanishes by the exact
+\(Ng=Yg\) and its zero seed. Then all actual reflected word
+reads vanish there by induction (a diagonal cannot create a
+seed), contradicting full \(E_{11}^-\) of the tight borders.
+Thus physical 19 is live, with proper reflected clock \(u\).
+If physical 18 were dead, exact \(Ng=Yg\) and \(NYg=Y^2 g/2\)
+kill both its preceding live taps by the distinct clocks
+\(0,u\), giving the same contradiction. So physical 18 is live,
+with a distinct proper \(v\). At \(u\) the exact second
+primitive gives \(d_u/g_u=u^3/6\ne0\) for \(d=d^-\).
+This visibility argument uses only actual linear words.
+
+As \(R=0\), at each shared label the receiver's raw cubic
+pool is zero. Thus \(u\) must have a later dead copy, where
+at least one actual cubic is nonzero; any shared singleton
+live label has cubic zero. With at most two physical later
+dead rows, the only possibilities are a sole copy at \(u\),
+two distinct copies one at \(u\), or two copies both at \(u\).
+All earlier-seed and current-diagonal tap statements below
+refer to the actual reverse prefix, not to a reconstructed
+ordinary adjoint tableau.
+
+**Shared receiver tests.** Normalize every actual nonzero live seed
+to one by a diagonal similarity. Leave zero seeds as zero until
+any stated causal clock-preserving shear. For the normalized
+actual output row \(\beta\) and physical clocks form
+\(\mathfrak w=\beta^{\mathsf T}N-(\beta\odot(r-c))^{\mathsf T}\)
+within this crop, with \(\beta\) the actual normalized receiver
+row and each nonzero geometric seed normalized to one.
+The scalar numerical pools are
+\[
+ \omega_x=\sum_{j:\,Y_j=x}\beta_j g_j,\qquad
+ W_x=\sum_{j:\,Y_j=x}\mathfrak w_j g_j
+     =\kappa/H'(x),\qquad H=X(X-r)\prod_S(X-x).
+\]
+In particular the sums include the actual transformed seeds;
+an unseeded spare contributes zero to scalar pooling even
+when its raw coefficient is nonzero. These identities follow
+from the true scalar moments \(\mathfrak w p(Y)g=0\) through
+degree five and the actual normalized current column
+\(\kappa=\beta_r^2H'(r)\). For the genuine cubic profile
+the paid identities instead read \(\mathfrak w Y^jd=0\)
+for \(j\le2\), using its actual reads. All these tests are
+paid at the receiver through grade six.
+Whenever the raw \(\beta,\mathfrak w\) pools of a pure \(f\)
+share effective proper readings \(f_x\), respectively
+\(\omega_x f_x,\kappa f_x/H'(x)\), its fourth profile is zero:
+\(\mathfrak w f,\mathfrak w Yf\) put
+\(q_x=f_x/[x(x-r)]\) in degree at most two, while \(\beta
+Y^j f\), \(j\le2\), make \(q\) orthogonal to itself for
+the sign-definite density \(t(t-r)\) on \([0,r]\) using
+the degree-four weighted cardinal formula.
+For aligned fifth profiles the same tests with one fewer
+power give the common scalar model
+\[
+        f_x\in x(x-r)\operatorname{span}(Q_2(x),Q_3(x))
+\]
+on \(S\), where \(Q_2=5X^2-5rX+r^2\) and
+\(Q_3=14X^3-21rX^2+9r^2X-r^3\). These are precisely the
+two standard signed Gram consequences of §§16,16.2 with
+\(a\) replaced by \(r\). They do not assume that word
+products are ordinary rooted products after shearing.
+
+**The sole copy and aligned distinct copies.** If there is only
+one later dead, its u-cubic is nonzero, and \(R=0\) and
+\(\mathfrak w d=0\) make both raw rows proportional on
+the u-pair. Apply the shared fourth test to \(e=\Delta^-(X^3)\):
+the actual \(v\) singleton has a nonzero \(e_v=v^3(v-2u)/12\),
+from its actual short scalar hull and \(d_v=0\). This contradicts
+the vanishing effective fourth.
+
+For two distinct copies, call the second label \(t\); if its
+dead cubic is nonzero then the two first \(\mathfrak w Y^j d=0\)
+tests separate both physical pairs, making \(\beta,\mathfrak w\)
+proportional on each. The same aligned case also covers
+a silent \(t\)-pair whenever its two raw rows are proportional.
+Every effective fourth then vanishes, so \(v\) must be \(t\)
+(otherwise it is the contradictory singleton), with nonzero
+actual fourth at its live head; \(u\) has the nonzero cubic
+head. On each pair the actual nonzero \(\beta\) row makes
+its fourth trace rank one. Both dead copies follow the
+live heads in reverse (original 19/18 are live). The raw
+dead tap is nonzero since the head's nonzero fourth read
+must cancel; perform a causal clock-preserving row shear
+on the dead copy to move the whole scalar pool there.
+Its carried seed is nonzero by the proper pooled weight,
+so normalize it to one. The raw \(\beta,\mathfrak w\) taps
+at both heads vanish and each copy is genuinely fourth-clean.
+All other shared singleton measurements are also clean.
+All these operations preserve the actual word profiles
+and their grade costs.
+
+There are two dirty physical heads. If both pairs are active,
+\(d,Yd\) span the two head axes. If the second is silent,
+\(d\) and the fourth \(e-(e_u/d_u)d\) do so. For the first
+three clean proper measurement sites with distinct labels
+\(U\), the scalar \(p_U(Y)g\), \(p_U=X\prod_U(X-x)\), is
+supported only at those heads through the selected actual
+prefix, including its current diagonals. Hence its
+primitive on \(U\) is represented by a true fifth
+(advance the head axes just given). Since \(\Delta^-(p_U)\)
+is also fifth, \(Jp_U\) on those measured sites is a true
+fifth profile. The two-dimensional fifth shape above
+makes the determinant with columns
+\(x(x-r)Q_2(x),x(x-r)Q_3(x),Jp_U(x)\) vanish on \(U\).
+This contradicts the already audited 60/product154
+split-1237 roles of the first-three clean measurement
+test, with \(r\) any proper root. No new roles or chronology
+ordering are introduced.
+
+**Two distinct copies, independent silent pair.** The u-pair
+is active and aligned; shear its later copy \(u'\) to clear
+its cubic and transfer its true nonzero scalar seed there,
+then normalize. The cubic is now \(D=u^3/6\) at the first
+\(u\) only, and \(\beta,\mathfrak w\) have zero taps at that
+head. The other dead \(t\)-copy is still seed-zero and
+cubic-zero. With the two raw rows independent on the
+\(t\)-pair, the one-active §16.4 fourth trace and fifth-rank
+mask apply on \(B=S\setminus\{t\}\) (the unit-seeded
+\(u'\) measurement and three singletons). Their hypotheses
+use only actual \(\beta,\mathfrak w\) tests through input
+grade six and \(f_6^-=5\): the highest-degree mask
+calls the same quadratic signed obstruction at endpoint
+\(r\), and the prefix kernel line of \(d\) is an actual
+clock eigenline. Thus on \(B\) the fourth shape is
+\(x(x-r)G_t(x)\) for the \((x-t)\)-weighted quadratic,
+and the actual fifth prefix reads lie in
+\(\operatorname{span}(d,e,Ye)\). The raw \(t\)-pair matrix
+is used for the kernel exactly as in §16.4; no fourth or
+fifth output tap is identified with a raw tap at either
+of its two rows.
+
+For clarity, the requisite chronology agrees with the
+actual-cardinal endpoint tests of §16.4. The first two
+nonzero seeded lives \(u,v\) are actual physical 19/18,
+before either dead. The \(t\)-dead \(e\)-read is nonzero:
+otherwise \(e\) would be aligned at \(t\) and full fourth
+Gram would kill \(e_v\ne0\). If that dead preceded the
+third proper seeded live \(w\), the input relation
+\(X^3=(u+v)X^2-uvX\) on available seeded labels through
+that row would give \(e_t=(u+v)d_t=0\), impossible.
+Thus no \(t\)-dead intervenes before \(w\).
+
+If the cleaned \(u'\) precedes \(w\), its true scalar
+labels are still \(0,u,v\), with unit seed and zero
+cubic, giving the same \(e_{u'}=u^3(u-2v)/12\) and
+\(h/e\) at \(u'\) as in §16.4. The fourth comparator
+forces \(v=t\); the true hull at \(w\) is excluded by
+the same 360-role residual 744/488 with the names
+interchanged. Otherwise the first four scalar rows
+are the four distinct \(0,u,v,w\) with normalized seeds
+one. As in §16.4 the genuine \(Nd=k e+\lambda d\)
+fixes the unique head tap to be \(\rho e_j\), and the
+true degree-three row at \(w\) forces \(t\in\{v,w\}\)
+and fixes \(e_w\) and the affine \(h/e\) ratios.
+If \(u'\) precedes the fourth proper seeded live \(y\),
+the exact degree-four hull at \(u'\) kills all marked
+inputs. If \(y\) precedes \(u'\), the scalar polynomial
+\(X(X-v)(X-w)(X-y)\) has only the true \(u\)-head as a
+nonzero marked input: the \(t\)-dead is seed-zero, and
+also has a masked clock even if earlier than \(y\).
+These are exactly the two audited 720/1440 residuals
+with products 597/153 and guards 640/153, evaluated at
+\(r\) in place of \(a\) (already all distinct proper
+roles). Thus extra reflected chronology introduces
+neither a physical coefficient identification nor a
+new grade or exact phase.
+
+**Two copies at the same clock.** Both are at \(u\).
+On the other four proper singleton labels the paid
+\(\mathfrak w(Y-u)f\) and weighted \(\beta\) moments
+give the same fourth trace \(x(x-r)G_u(x)\) as in
+§16.3, with the same nonzero mod-5 guard (all roles
+are proper). If both copies precede the third proper
+seeded live \(w\), the true \(e-(u+v)d\) has its
+scalar-model aligned pure reads on the full \(u\)
+triple: the two dead reads are zero by their zero
+seed and zero marked input, while the head's pure
+read is its scalar integral discrepancy. The full
+fourth Gram contradicts its nonzero singleton \(v\)-read.
+If both follow \(w\), the actual first four rows are
+\(0,u,v,w\), with \(d_v=d_w=0\). The shared fourth
+shape for \(e,Nd\) contradicts their true degree-two
+and degree-three scalar row comparator of §16.3.
+
+If just one copy precedes \(w\), it is the first
+reflected dead, after actual \(0,u,v\), and its cubic
+cannot be zero. Otherwise exact \(Ng,NYg,NY^2g\)
+there annihilate all three preceding seeded taps,
+by their distinct labels and the zero seed/cubic
+at the dead diagonal. As in the separate visibility
+argument, this would make its whole reflected word
+row zero. The raw \(\beta,\mathfrak w\) on the
+\(u\)-triple are independent (proportionality gives
+the impossible full fourth Gram at \(v\)), with
+common kernel line \(d\). The exact §16.3 fifth-rank
+mask now applies on the four singleton sites:
+if the fifth trace filled its three-dimensional
+weighted hyperplane, the sixth trace would fill
+four coordinates and have kernel \(\mathbb R d\);
+its clock eigenline would let the barycentric fifth
+profile's next two shifts lift to true fifths. The
+paid \(\mathfrak w(Y-u)(Y-\nu)\) test would then
+be the impossible quadratic signed masking test
+on three singletons from §16, with endpoint \(r\).
+Thus the whole actual fifth prefix is
+\(\operatorname{span}(d,e,Ye)\).
+
+Write the true \(h=\Delta^-(X^4)=\phi(Y)e+n d\) there,
+with \(\phi\) affine. At the early dead copy \(s\),
+the available seeded labels \(0,u,v\) and its
+zero seed give \(e_s=(u+v)d_s\) and
+\(h_s=(u^2+uv+v^2)d_s\). Division by its now-proved
+nonzero \(d_s\) gives exactly the first relation
+between \(n,\phi(u)\) used in §16.3 (where it was
+obtained from a difference of two seeded reads).
+The actual normalized head has
+\(h_u=3u^5/10,e_u=u^4/4,d_u=u^3/6\).
+The actual first \(v\) and the true zero marked
+hull at \(w\) give the same remaining \(\phi\)
+and \(e_w/e_v\) equations. Therefore the already
+audited 360 proper-coordinate residual 744/488
+applies here without any \(\beta d^2\) on a reflected
+profile. This completes the double-copy case.
+
+The guards are precisely the existing proper-node split
+1237 checks in §§16–16.4: 60/154, 360/744/488, and
+[720,1440]/[597,153]/[640,153]. They do not depend on
+which other proper roots are unmarked or on an interval
+ordering of the reflected label tuple. Each transfer used
+the real strict-prefix clock inventory and actual grade
+cost separately. Thus zero, one and two later physical
+dead stages are impossible, giving the stated chronology.
+
+### 16.6. The forward cubic pools vanish in both remaining placements
+
+**Scope.** Real width-twenty ordinary order-fourteen DIRK
+with twelve dead output weights, fully shared \(m=e=5\),
+and live literal forward origin. At the first proper live
+physical stage \(k\), if \(k\le11\), the **actual forward**
+cubic pools are zero. This includes early inventories with
+three or four repeated labels, which the two-label signed
+mask alone does not erase. It does not assume a value of the
+reflected pools.
+
+By §16 the current clock \(a\) is the unique unshared proper
+live label. Its strict physical prefix uses precisely the
+six numerical labels \(0,\Lambda\), where \(\Lambda\) is the
+set of the other five proper Lobatto roots; only the literal
+origin is live. The actual receiver is word-exact through
+grade six, and all forward \(F_7^+\) pures vanish at the
+current live site by §13.2. The literal origin has no pure
+read. The tight borders give true \(f_6^+=5,f_7^+=7\) and
+full opposite \(E_{11}^-\).
+
+To put the forward crop into the actual §16.1 form, for
+each repeated proper label subtract its first physical
+coordinate from every later same-clock coordinate strictly
+before \(k\). This is an invertible lower triangular map
+\(S\) commuting with \(C\), and it changes neither the
+literal origin nor the current coordinate. Apply the
+full numerical word change of basis
+\(N'=SAS^{-1},\,g'=S\mathbf1\), with unchanged \(C\); the
+output covector is \(b^{\mathsf T}S^{-1}\). Word profiles
+and pures are transformed by \(S\); the opposite ones
+are transformed by \(S^{-\mathsf T}\), since its operator
+is the transpose, its clock is \(I-C\), and its seed is
+\(S^{-\mathsf T}b\). Thus all required full and cropped
+word ranks and causal advances are the true transported
+ones. There is no assertion that the transformed method
+is ordinary rooted-order with the new seed. In fact the
+output \(b\) is unchanged here because every altered row
+is dead.
+
+The new strict prefix has exactly one nonzero seed at
+each label \(0,\Lambda\), and \(k-7\) seed-zero sites on
+\(\Lambda\). The actual \(a\)-row is \(\beta'=\beta S^{-1}\)
+and its seed is still one, so its true scalar cardinal
+weights and its cubic pools are unchanged. Explicitly,
+for a clock-block projection \(P_x\),
+\(\beta'P_x(Sd)=\beta P_x d\) since \(S\) commutes with
+\(P_x\). The current seventh pure remains zero.
+
+Now use the word argument of §16.1 in this orientation,
+with \(r=a\), \(S_{\rm labels}=\Lambda\), and the same
+seven scalar nodes. All numerical guards are unchanged:
+the weighted masks force at least three active seed-zero
+labels on nonzero pools, the three-active grade-seven
+kernel handles any number of extra sites, and if there
+are four such sites with four active labels the
+four-active quartic kernel applies. These arguments only
+need the causal seeded crop, its actual output through
+grade six, vanishing \(F_7\) at that output, and the
+tight sixth/seventh/full-opposite word ranks just
+transported. The parameter convention \(h=1\) simply
+means the omitted eighth Lobatto label is the literal
+unit, not a further assumption on orientation. Thus
+nonzero forward pools require at least five seed-zero
+extras, contrary to \(k-7\le4\). No new arithmetic is
+needed.
+
+Combined with the two orientation-specific cuts, this
+puts any remaining live-literal-origin pinned tableau
+at \(k=10\) or \(11\), with **both** actual forward and
+reflected cubic pools zero. This is a necessary
+restriction, not closure of those configurations.

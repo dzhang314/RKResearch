@@ -13510,3 +13510,178 @@ The latter sum is independent modulo \(D_0\) by the
 nonzero mixed-square cofactor and its clock multiple.
 Neither this independent-square branch nor any other
 stage-ten inventory is excluded here.
+
+### 18.19. The second proper receiver needs an actual retap
+
+Keep the genuine both-six three-contrast physical-ten chart
+of §§18.17–18.18, with \(M(a)\ne0\) and no root on the
+singletons \(B=S\setminus\{a,t,u\}\). Write \(i(y)\) for the
+unique weighted row at clock \(y\) and \(b\) for the second
+proper weighted clock. In particular \(i(b)\ne11\).
+
+More generally, the actual row at \(i(b)\) must tap a later
+\(B\)-copy, or tap the later \(a\)-copy which itself taps an
+earlier later \(B\)-copy. Thus \(i(b)\ge12\), and at \(i(b)=12\)
+the sole intermediate stage is a \(B\)-copy with a nonzero
+tap from the second receiver. No other placement or stage
+bound is asserted. This uses both cubic flags, not the
+independent-square restriction.
+
+**The live cubic grid.**
+
+The elementary argument works whenever the live-origin
+six-proper geometry and seams hold, the true reflected fifth
+is \(v\mathcal P_2(Y)\), and each actual dead cubic component
+\(d_x\) is orthogonal to \(v\). They hold here by §§18.15–18.18.
+On the doubled late fibres \(a,B\), the old forward cube is nonzero; the later
+reverse cube must be nonzero by local orthogonality and
+the nonzero dead restriction.
+
+Put \(P=\prod_{x\in S}(X-x)\) and \(g=J(XP)\). The clock input
+\(XP(C)\mathbf1\) is on the literal terminal alone, and its
+column of \(A\) is zero by the tight border. Thus \(g(C)\mathbf1\)
+is a true eighth up to sign. Over the proper nodes and the
+terminal, \(g(y)\ne0\): if \(L\) is the shifted seventh Legendre
+polynomial, \(P=L'/\operatorname{lc}(L')\) and
+\((x(1-x)L')'=-56L\); hence \(g(y)=yL(y)/\operatorname{lc}(L')\)
+there. At the literal origin \(g(0)=0\). Every true eighth
+similarly has zero origin read and six zero weighted scalar
+moments, so its weighted image is on the line of \(g\). Only
+the eight actual weighted labels, with their nonzero weights,
+are used in this rank statement.
+
+For each weighted receiver \(y\), the six actual cubic inputs
+\((A d_x)_{i(y)}\) have four zero moments in \(x\) by the genuine
+\(d,Cd,C^2d,C^3d\) inputs and seventh cleanliness. Thus they are
+\((A_y+B_y x)/P'(x)\); \(B_y=(AC^4d)_{i(y)}\), a true eighth,
+equals \(\mu g(y)\). For each \(x\), the five moments in the
+weighted variable \(y\) of \((A d_x)_{i(y)}\) vanish too:
+\(A^{\mathsf T}C^j b\) has the reverse scalar model plus a true
+fifth (or lower) for \(0\le j\le4\). The former is zero at
+all dead sites, and the latter is locally along \(v\), hence
+orthogonal to \(d_x\). The literal origin read is zero.
+On the seven nonzero seeded labels these five moments have
+kernel \(\langle g,yg\rangle\). Consequently \(A_y\) has
+this form and, with actual constants independent of the labels,
+\[
+             (A d_x)_{i(y)}
+               = \frac{g(y)(\alpha+\gamma y+\mu x)}{P'(x)} .
+\]
+This is a law for the correctly summed **cubic** input, not an
+identification of the two physical scalar taps. It applies
+also to \(d_0=d/M(a)\) by rescaling its constants.
+
+**The projected actual receiver difference.**
+
+Suppose neither direct nor two-step \(B\)-tap in the statement
+is present. All true forward sevenths vanish at the weighted
+rows of this live-origin mask. In particular the actual pooled
+scalar row at a proper \(y\) is
+\(\omega_{yx}=J L_x(y)\) with \(L_x\) the degree-six cardinal
+on \(0,S\). Let
+\[
+ \lambda=\frac{e_{i(b)}^{\mathsf T}A}{g(b)}
+              -\frac{e_{i(a)}^{\mathsf T}A}{g(a)},\qquad
+ E_x=\frac{\omega_{bx}}{g(b)}-\frac{\omega_{ax}}{g(a)},\quad
+ K_x=E_x/\omega_{ax}.
+\]
+The cubic grid gives \(\lambda d_{0,x}=D/P'(x)\) for one
+constant \(D\), because its \(x\)-coefficient cancels.
+For \(x\in B\) other than \(b\), the weighted mate is still
+future and the later raw tap is zero by assumption. The old
+singleton is the only input, so
+\[
+               K_x[1+m(x-a)]=D,\qquad
+               M(X)/M(a)=1+m(X-a).
+\]
+If \(b=t\) or \(u\) this applies to all three \(B\) labels;
+the three-row determinant \([K_x,(x-a)K_x,1]\) is a checked
+unit (the replay uses the common rescale \(g(a)\)). If \(b\in
+B\), the two other \(B\) labels fix \(m,D\); their linear
+leader and \(D\) are checked units. No actual old or late
+tap is replaced by a pool at \(a\) or \(b\).
+
+In the latter case each term in \(\lambda F_7^+\) is a
+normalized true eighth weighted read, so the difference is
+zero by the live line. Subtract each numerical clock pool
+of \(\lambda\) at its unique weighted mate; the subtracted
+row also kills \(F_7^+\), and the result kills all scalar
+columns by construction. The true seam gives a reflected
+sixth. Divide it by \(D\), calling the column \(q\);
+on the dead coordinates its mixed cofactor against \(d_0\)
+is \(1/P'\). Denote its actual weighted proper reads by
+\(q_x\). At every \(x\in B\) the late raw read is zero, and
+the old cube and zero total pool give \(q_x=-\omega_{ax}/
+[1+m(x-a)]\). The weighted mates of \(t,u\) are future,
+so \(q_t=-E_t/D,\ q_u=-E_u/D\). The true \(q_a\) is kept
+unknown and is never divided.
+
+At the four later raws the restriction of \(v\mathcal P_3(Y)\)
+is onto, by distinct labels and nonzero actual reverse cubes.
+If \(s\), the late \(a\)-copy, has a nonzero \(q\)-read, clear
+that single raw by the genuine degree-six multiple of \(v\)
+that is cardinal at \(s\) and vanishes at the three \(B\)
+clocks. This gives a raw-zero sixth \(q_0\); if there was no
+raw read take \(q_0=q\). Its mixed cofactor is unchanged,
+and \(q_0\) agrees with \(q\) at the weighted \(B\) sites.
+The raw-zero true seventh is exactly the span of
+\(q_0,Yq_0,vP_{\rm raw}(Y)\), where \(P_{\rm raw}\) is the
+degree-four reflected hull of the four actual late raws.
+Indeed its dimension is three (seventh rank seven minus four
+raw reads), the two mixed cofactors are independent, and
+the last column is a nonzero pure in their cofactor kernel.
+Its weighted \(B\) traces are therefore affine times \(q_x\).
+
+Let \(f\) be the degree-six fit of the **seed-normalized**
+weighted \(q\)-reads through the actual reflected current
+row \(i(a)\). The literal reflected origin has zero pure
+read and is included. The match \(q=f(Y)b\) on that physical
+crop can fail only at \(s\): all four dead seeds are zero
+and the other three raw reads are zero. Thus the true
+seventh \(Nq-\Delta^-f\), \(N=A^{\mathsf T}\), has on
+the crop the reads of \(Jf(Y)b\) plus the genuine single
+column \(N e_s q_s\), if present. If it is present, \(s\)
+is strictly before \(i(b)\) in forward order. Hence the
+column contributes no weighted \(B\)-read (all their
+weighted sites are at or after \(i(b)\)). It contributes
+no raw \(B\)-read by the stated absence of an actual
+two-step tap. Any remaining diagonal read at \(s\) is
+cleared by the same genuine cardinal, without changing the
+weighted \(B\) trace. We have earned the affine condition
+on the actual \(Jf\) reads, without assuming a zero
+diagonal or omitting the current fit.
+
+**A three-read contradiction without dividing by \(q_a\).**
+
+On proper labels the weighted reflected cardinal matrix
+is exactly \(\mathsf J_{xz}=\omega_{zx}\): take the reverse
+degree-six cardinal for \(z\) on the literal origin and
+the six proper seeded labels. The actual reflected seventh
+has zero total clock pool. The only possible further seed
+is at literal forward zero and its forward row of \(A\)
+is zero. Therefore
+\(b_x J L_{1-z}^{-}(1-x)=b_z\omega_{zx}\), as asserted
+after seed normalization. No rooted reflected product
+or ordinary reflected order is assumed.
+
+The true \(Jf\) affine condition on \(B\) is
+\[
+ 0=\sum_{x\in B}
+      \frac{\sum_{z\in S}\omega_{zx}q_z}{q_x P_B'(x)} .
+\]
+The \(q_a\) term cancels **over the actual clock field**:
+\(\omega_{ax}/q_x=-[1+m(x-a)]\) is affine. The remaining
+sum is a checked unit in every ordered numerical role.
+It is independent of the unknown actual diagonal at either
+receiver.
+
+**Exact replay.** Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+option \(\texttt{--physical-ten-cubic-grid-retap}\). The core \(g,\omega\) unit product is
+16869 at \(100279\). For \(b=t,u\) the 120 products give
+77163. For \(b\in B\) there are 180 roles and products
+\([74065,23791,24242,17199,92261,65352,56350]\):
+linear leader, \(D\), three \(M\)-reads, the remaining
+sum, and the two other \(q\)-read product. All divisions
+and split-place lifts are of these checked clock-field
+coefficients, with no assumption on real roots of any
+additional candidate polynomial.

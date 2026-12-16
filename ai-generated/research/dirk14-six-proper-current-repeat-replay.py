@@ -2311,3 +2311,59 @@ if '--physical-ten-both-six-dependent-square' in __import__('sys').argv[1:]:
         print("both-six dependent square, first-four Sylvesters:",p,case_roles,case_prod)
 
     check_both_six_dependent_square()
+
+
+if '--physical-ten-cubic-grid-retap' in __import__('sys').argv[1:]:
+    def check_cubic_grid_retap():
+        import contextlib
+        import io
+        from itertools import combinations
+
+        shared = globals().get('aux')
+        if shared is None:
+            with contextlib.redirect_stdout(io.StringIO()):
+                shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+        p = 100279
+        S = [26138,39768,49844,50436,60512,74142]
+        inv,hull,ev,card,J,det,*_ = shared["helpers"](p,S)
+        Q = hull([0,*S])
+        g = {x:J(Q,x) for x in S}
+        w = {(x,z):J(card([0,*S],z),x) for x in S for z in S}
+        core = prod(g.values())*prod(w.values())%p
+        assert core
+        counts=[0,0]
+        products=[[1],[1]*7]
+        def rec(k,values):
+            assert all(v%p for v in values)
+            counts[k]+=1
+            products[k]=[u*v%p for u,v in zip(products[k],values)]
+        for a in S:
+            for t,u in combinations([x for x in S if x!=a],2):
+                B=[x for x in S if x not in (a,t,u)]
+                C={x:inv(prod(x-z for z in B if z!=x)) for x in B}
+                for b in (t,u):
+                    K={x:(g[a]*w[b,x]*inv(g[b]*w[a,x])-1)%p for x in B}
+                    rec(0,[det([[K[x],(x-a)*K[x],1] for x in B])])
+                for b in B:
+                    c,d=[x for x in B if x!=b]
+                    E={x:(w[b,x]*inv(g[b])-w[a,x]*inv(g[a]))%p for x in S}
+                    K={x:E[x]*inv(w[a,x])%p for x in (c,d)}
+                    a1=(K[c]*(c-a)-K[d]*(d-a))%p
+                    assert a1
+                    m=(K[d]-K[c])*inv(a1)%p
+                    M={x:(1+m*(x-a))%p for x in B}
+                    scale=K[c]*M[c]%p
+                    assert scale and all(M.values())
+                    q={x:-w[a,x]*inv(M[x])%p for x in B}
+                    q[t]=-E[t]*inv(scale)%p
+                    q[u]=-E[u]*inv(scale)%p
+                    # The omitted old-a/current source column gives
+                    # w[a,x]/q[x]=-M(x), affine, so its cofactor is zero.
+                    r=sum(C[x]*inv(q[x])*sum(w[z,x]*q[z] for z in q)
+                          for x in B)%p
+                    rec(1,[a1,scale,*[M[x] for x in B],r,q[t]*q[u]])
+        assert counts==[120,180]
+        assert products==[[77163],[74065,23791,24242,17199,92261,65352,56350]]
+        print("both-six cubic grid retap:",p,core,counts,products)
+
+    check_cubic_grid_retap()

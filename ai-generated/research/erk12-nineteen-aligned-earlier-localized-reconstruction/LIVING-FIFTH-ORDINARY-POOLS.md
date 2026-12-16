@@ -641,3 +641,279 @@ noncore third-space hypotheses once those inputs are
 supplied. All are obtained here from the actual
 low-grade reads. Hence the raw-origin inventory is
 impossible. No new arithmetic or repository edits.
+
+## The two endpoint markers cannot both be contained
+
+**Scope.** The real strict ordinary order-12 width-19 earlier-localized
+rank-three invariant-third living-fifth chart with constant
+nonzero \(P\), entirely raw \(\sigma\), and literal origin living.
+Use the proved \(N=11\), three anchored raws and no raw sixth spill.
+Then the two actual endpoint markers cannot both lie in
+\(V=U+w\mathcal P_3(C)\). This is the final step justifying the
+global cubic fit and the five distinct clean sites in the harder
+living-origin case. It does not assert a degree-nine clean rule.
+
+Suppose both were contained. Use the actual scalar-model identities
+and rational-transform argument in the preceding constant-multiplier count.
+Then \(w_i L(c_i)=D_5(c_i)\) at every nonliteral living site,
+for a nonzero polynomial \(L\) of degree at most two. If \(F,G,J\)
+are the simple-pole functions of the pooled \(h,h w,h w^2\) reads,
+then \(LG=D_5F,\ L^2J=D_5^2F\), and their orders at infinity
+are at least \(11,8,5\). Thus \(N=11\) forces \(\deg L=2\)
+and the numerator of \(F\) constant. If \(M=L/\gcd(L,D_5)\)
+had a root, the reduced identity \(M^2J=(D_5/\gcd)^2F\)
+would require \(F\) to vanish there (even a simple pole of
+\(J\) cannot accommodate the double denominator).
+But the nonzero constant numerator has no root. Consequently
+\(L\mid D_5\) and \(\varphi=D_5/L\) is cubic, with simple proper
+roots and with nonzero endpoint values. The pooled relations are
+\(G_a=\varphi(a)H_a,\ J_a=\varphi(a)^2 H_a\).
+
+Use the actual mask \(b(\varphi(c)-w)\), exact through degree eight
+for \(\varphi(X)dX\) by \(bw\mathcal P_9=0\).
+It is supported only at the literal endpoints and the two roots
+\(a,b\) of \(L\): at any other nonliteral living site \(wL=D_5\)
+gives \(w=\varphi\) (even if \(w=0\) there).
+Its four pooled weights coincide with the nonzero canonical Lobatto
+mask weights by Vandermonde, because \(\varphi\) vanishes at the
+three other proper Lobatto roots.
+
+There are at most fourteen active living \(h\)-sites (the three
+raw stages and two literal endpoints excluded), leaving at most
+three spare beyond the eleven nonzero ordinary pools.
+A hidden \(H_a=0\) label with active living \(h\) uses two or three
+spares. Its \(1,w,w^2\) moments all vanish, forcing equal head
+reads there (otherwise Vandermonde or a singleton value is
+impossible). As \(b_iw_i=P h_i\), its ordinary and mask pools are
+zero. At other nonzero labels at most two active sites are now
+possible, and the first-head mean and square test force every
+such head to equal \(\varphi\). Then fewer than four physical
+clean slots remain to supply the four effective mask labels,
+impossible. Thus there is no hidden active pool.
+
+At a nonzero ordinary pool, at most two active sites likewise
+force \(w=\varphi\). A misfit therefore uses at least three
+active sites at one of the two roots of \(L\), say \(a\).
+It consumes at least two spare positions; the other proper
+effective mask label \(b\) must be supplied by a clean slot
+(no other misfit can occur). Hence exactly three clean
+physical slots \(0,b,1\) remain, with exactly three active
+sites in the anomalous pool. If there is no misfit anywhere,
+all mask sites are clean and exact reverse axes (\(h=\sigma=0\)).
+The last physical nonterminal mask-axis test with weight
+\(1-X\) then gives the familiar impossible
+\(\int_s^1(1-X)\varphi(X)\,dX=0\) at a proper Lobatto root
+(mod five after multiplying by five).
+
+It remains the single anomalous pool \(a\). Kill it in the
+actual profile by putting
+\[
+ \Phi=(X-a)\varphi,\qquad
+ d=\Phi(c)-(C-aI)w-u,\qquad u\in U .
+\]
+Here \(u\) erases the raw part: the raw discrepancy kills
+\(\sigma\) by locality and the genuine \(w,Cw\) tests, and
+hence lies in the completely accounted raw kernel \(U\).
+Thus \(d\) is a genuine grade-four profile of model \(\Phi\)
+and has physical support just at \(0,b,1\), where it equals
+\(\Phi\). The mask \(b d\) corresponds exactly to the
+three-node canonical Lobatto mask at \(0,b,1\) for the
+degree-four density \(\Phi\propto D_5/(X-b)\);
+ordinary degree eleven and the paid \(bw\)-moments make it
+exact through degree seven. In particular the three ordinary
+weights at these unique slots equal their Lobatto weights.
+
+Forward grade-five exactness at clean \(b\) gives
+\(A_{b,1}\Phi(0)=\int_0^b\Phi\), since only literal origin
+can contribute. With \(v=(I-C)d\in E_5\), the true reverse
+identity
+\[
+        (b\odot d)(I-C)Av=b\Psi(C)v,\qquad
+               \Psi(x)=\int_x^1(1-X)\Phi(X)\,dX
+\]
+is paid through degree eleven: scalar multiplier degree five
+on \(AE_5\), and \(P_5\)-head insertion error on \(AE_5\).
+It gives
+\[
+ b_b\Phi(b)(1-b)\left[\int_0^b\Phi-\Psi(b)\right]
+                     - b_0\Phi(0)\Psi(0)=0 .
+\]
+This is exactly the five-label contradiction already replayed
+in the constant-\(P\) pool-count note: the mod-113 values
+\([98,75,38,75,98]\) have product \(46\ne0\).
+
+## Shared closure for a wholly raw localizer and a fitted third head
+
+**Result.** Take the real strict ordinary ERK12 width-19 aligned
+earlier-localized genuine one-escape \((f_5,f_6)=(5,7)\) chart,
+with \(F_3=U\), head length three, living fifth and entirely
+raw localized \(\sigma\) at its genuine nonunit pole. Write
+\(Bw=P(h-\rho\sigma)\), \(0\ne P\in\mathcal P_1\),
+\(V=U+w\mathcal P_3(C)\), \(T=XD_5\), and put
+\(\tau=T(c)-e_{19}/(42b_{19})\).
+There is no tableau if \(P\) is constant, or if \(P\) is
+affine nonconstant and \(\tau\notin V\).
+No conclusion is claimed for affine \(P\) and \(\tau\in V\).
+Both raw and living origins are covered. This does not close
+the unrestricted real ERK12 interval.
+
+### Ingress: which step needs the terminal escape?
+
+The weighted-head and no-raw-spill results give \(N\ge11\)
+ordinary \(h\)-pools, \(F_6\cap\ker B=U\) and \(w,Cw\in F_4\).
+See the [rank-three fit and pool bounds](LIVING-FIFTH-RANK-THREE-POOL-BOUND.md).
+For nonconstant \(P\), \(\tau\notin V\) is used here: it pays the
+no-raw-spill result and lets the literal terminal axis supplement
+\(E_5+CE_5=\mathcal P_6(c)+V\), which pays the cubic fit
+\(h\odot w=h\varphi(C)+\nu\sigma\), \(\deg\varphi\le3\).
+With constant \(P\), no raw spill is unconditional. The cubic fit
+is available unconditionally by the raw/living-origin alternative
+and, if both endpoint markers are contained, the both-contained veto:
+see the preceding eleven-pool calculation and contained-marker veto.
+The exact \(N=11\) in the constant case is needed only in that
+earlier contained-marker analysis, not by the consumer below.
+After ingress the common five-site argument derives its own
+terminal escape. In the four-site raw-origin argument the
+origin pure supplies the grade-six trace whether or not
+\(\tau\) is contained.
+
+Let \(\eta=h-\rho\sigma\). On raws \(\eta\) is zero for constant
+\(P\), otherwise supported at the single root \(\zeta\) of \(P\).
+The actual annihilator \(W\) has anchored-raw rank one or two,
+according as the anchored \(\eta\)-row vanishes or not:
+\(\eta_p=0,\sigma_p\ne0\). The anchored raw count is therefore
+three or four. Off \(\zeta\), each nonzero ordinary \(h\)-pool
+supplies a distinct living nonzero \(w=\varphi\) fit. A pool
+at \(\zeta\) costs either a fourth anchored raw or a separate
+living \(h\)-active coordinate with \(w=\varphi=0\), unless
+the literal origin is raw and \(\eta_1\ne0\). The literal terminal has \(h_{19}=0\), so it cannot supply that pool. Thus there are
+at most five physical nonzero mask reads, at most four with
+a raw origin except the rank-one scored origin
+(\(\eta_1\ne0\) and no anchored \(\eta\)-read).
+In this exception \(\zeta=0,\varphi(0)=0\). If \(\sigma_1=0\),
+the fit at the \(h\)-active origin gives this directly.
+Otherwise \(h\odot U\subset\mathbb R\sigma\) by true \(3+6\)
+and the many living fits, and its zero origin read forces
+\(U\) silent on the supported anchored raws. Two dimensions
+on three anchored raws make \(\sigma\) the pair \(1,p\).
+Then \(\sigma w=0\) gives \(w_p=w_1=0\); the fit on the two
+reads gives \(\eta_1\varphi(0)=0\).
+
+At a mask read \(w=h=\sigma=0\) and the literal axis is in
+\(E_6\). The signed mask \(\beta=b(\varphi(c)-w)\) is exact
+for \(\varphi\,dX\) through degree eight (both multiplier degrees
+pay \(bw\mathcal P_8=0\)). No ninth mask moment is used.
+The raw restriction of \(\varphi(c)-w\) annihilates \(\sigma\),
+and its componentwise product by \(h\) is \(-\nu\sigma\) there.
+Thus all its nonzero-clock raw discrepancy, and the entire raw
+discrepancy with a living origin, belongs to the anchored raw
+\(E_6\) kernel \(U\). Gauge it away; any residual zero-clock
+raw discrepancy is killed by \(C\). Write \(d\) for this
+gauged true grade-four profile.
+
+### The common signed inventory and the raw-origin callback
+
+The square-hull test excludes at most two effective clocks.
+With three, neither endpoint may be effective (use the
+one-sided endpoint factor), nor may \(\varphi\) vanish at
+one (test \(H_3^2\varphi/X\) or its reflection).
+The ineffective terminal would use two additional physical
+mask slots to cancel, as would a living origin. A raw origin
+has room for those two only in the scored rank-one case,
+where \(\varphi(0)=0\) was already proved. Thus \(m=4\) or 5.
+
+If \(m=4\), a living endpoint with nonzero \(\varphi\)-read
+cannot be omitted, since cancellation takes two extra slots.
+Whenever its hull times \(\varphi\) has both endpoint factors,
+the degree-eight tests force proportionality to \(X(X-1)D_5\).
+The paid reverse row of the mask times \(1-C\) gives
+\(\int_t^1(1-X)\varphi(X)dX=0\) at its last supported
+physical site, by its literal \(E_6\) axis. This is impossible:
+for monic cubic \(\varphi\), five times the integral reduces
+to \(t^5-1\ne0\) at zero or a proper \(D_5\) root.
+Otherwise the origin is raw, the cap is four (the scored
+rank-one exception has \(\varphi(0)=0\)), and the clean
+clocks are \(x,y,z,1\), \(xyz\ne0\). A true axis correction
+\(v_0\in E_6\) supported on raw numerical zero has origin read
+one: if \(\eta_1=0\), neutralize \(\sigma_1\) with the same-clock
+pole; if \(\eta_1\ne0\), anchored rank two at the required zero
+fibre supplies the \(\eta\)-neutralization as well. In the latter
+case \(\zeta=0\): when the pole clock is not zero only the
+\(\eta\)-row is present at zero. The terminal is effective,
+since it cannot waste a physical slot. The actual
+\(G=L_6(c)-v_0\) spans \(F_6/V\), by its terminal read one.
+The degree-eight hull then gives the first \(T-\lambda L_6\)
+pencil, and \(Cd,C^2d\) supply its exact two reads as in the preceding raw-origin proof.
+This is the existing published §11 scalar callback.
+
+### Five sites: choose the callback by whether \(\varphi(0)=0\)
+
+Five uses every possible mask slot, so \(\varphi(1)\ne0\).
+If \(\varphi(0)\ne0\), the origin is living (the only raw
+five inventory is the scored rank-one case). Write the
+effective clocks \(0,x,y,z,1\) in physical order. The
+degree-eight hull gives \(W_*=\varphi(X)(X-x)(X-y)(X-z)\)
+in \(\operatorname{span}(D_4,D_5,XD_5)\). There is no need
+for a separate endpoint-weight pencil. If any proper clean
+clock is a \(D_5\) root, \(W_*\) has zero \(D_4\) coefficient
+by coprimality. All three are \(D_5\) roots: the mask gives
+\(\sum\ell_i T(i)=\sum\ell_i i T(i)=0\) on \(i=x,y,z\) with
+\(\ell_i=\beta_i(1-i)\ne0\), by Jacobi orthogonality.
+If one term vanishes, the other two columns are independent.
+Now the first actual \(Cd\) observation gives
+\(I_1(x)=\int_0^x X\varphi=0\), and the last reverse row gives
+\(\int_z^1(1-X)\varphi=0\). For quadratic \(\varphi\), \(W_*=D_5\)
+up to scale and \(I_1(x)\equiv3\bmod5\) after making \(\varphi\)
+monic. For cubic \(\varphi=(X-q)\psi\) with monic \(\psi\)
+the other two \(D_5\) factors, both \(x\) and \(1-z\) reduce to
+3 and \(\psi,\psi(1-X)\equiv(X-3)^2\). The first primitive
+sets \(5q\equiv1\), because \(\int_0^x X\psi\equiv3\),
+\(5\int_0^x X^2\psi\equiv3\); the reflected last gives
+\(5(1-q)\equiv1\). Thus \(T(x)T(y)T(z)\ne0\), and this
+itself proves \(\tau\notin V\) at the consumer. An affine
+\(\varphi\) gives \(W_*=D_4\); \(I_1(x)=0\) makes the fit
+root \(2x/3\equiv-x\bmod5\), impossible for two \(D_4\) roots
+by the §14 affine argument. A constant is ruled out by degree.
+
+Write \(a_1=x,a_2=y,a_3=z\), ordered physically, and let the genuinely grade-four column \(d=\varphi(c)-w-u\), \(u\in U\), be supported on the five clean sites. Write \(J_0f(t)=\int_0^t f\). For \(k=1,2,3\), define
+\[
+ P_k(X)=X\prod_{j<k}(X-a_j),\qquad
+ Q_k(X)=(1-X)\prod_{j>k}(X-a_j),\qquad
+ v_k=P_k(C)d,\qquad H_k=J_0(P_k\varphi).
+\]
+The head marks are paid: a positive-degree-\(m\) mark of \(w\) lies in \(F_{m+3}\) for \(m=1,2,3\), because \(Cw\in F_4\), and all clock marks of \(U\) stay raw pure. Thus \(v_k\in E_{k+3}\), model \(P_k\varphi\); \(Q_k(C)w\in F_{7-k}\). The true forward scalar pairing of \(Q_k\varphi\) with \(Av_k\in E_{k+4}\) costs \((7-k)+(k+4)=11\); the head product is pure to exactly the same budget, and the \(u\)-term is weight-null. Therefore
+\[
+ (b\odot d)Q_k(C)Av_k=\int_0^1 Q_k(X)\varphi(X) H_k(X)\,dX .
+\]
+The left vanishes: strictness and the earlier factors give \((Av_k)_{a_i}=0\) for \(i\le k\), the later factors kill the other interior sites, the origin's row is zero, and the terminal factor is zero. The right is the degree-eight mask on \(Q_k H_k\), including no contribution at \(0,1\) because \(H_k(0)=0\) and \(Q_k(1)=0\). Thus
+\[
+ \sum_{i\le k}\ell_i \prod_{j>k}(a_i-a_j)\,H_k(a_i)=0.
+\]
+For \(k=1\) this is \(I_1(x)=0\). For \(k=2\) the nonzero row on \(x,y\) also annihilates \(T\), by the two degree-eight mask moments already verified above. It gives \(T(x)[I_2(y)-xI_1(y)]-T(y)[I_2(x)-xI_1(x)]=0\). For \(k=3\) the row annihilates both \(T,XT\); these are independent on the three distinct nonzero \(T\)-reads, so \(\det[T,XT,H_3]_{x,y,z}=0\). This supplies exactly the scalar hypotheses of the published reconstruction §§12–13, with no borrowed tableau hypotheses and no rank-seven argument or extra axis replay. The five-site hull already pays \(W_*\perp\mathcal P_3\) for \(X(1-X)dX\).
+
+For quadratic \(\varphi\), \(W_*\) has nonzero \(D_5\) coefficient, so \(D_4(x)\ne0\) and §12's quadratic scalar callback excludes it. For cubic \(\varphi\), use §13's noncommon-factor scalar callback and the [corrected exact replay](rk17_cubic_elimination.py). Neither case borrows the original tableau hypotheses of those sections. The single marked pairing removes the need for a separate seventh-rank or clean-axis determinant test.
+
+If instead \(\varphi(0)=0\), the equality census forces
+\(P(X)=aX\), no anchored \(\eta\)-read and no other living
+zero-clock stage. A raw origin is the scored rank-one case;
+a living origin must itself be the sole \(h\)-active
+\(\zeta\)-charge. (Constant \(P\) is impossible here.)
+Put \(\varphi=X\psi\), \(R=b\psi(C)-a h\), \(Y=I-C\).
+Outside physical origin and a multiple of \(\sigma\),
+\(R\) is supported on the five mask sites: for living
+nonzero \(c_i\), \(c_iR_i=b_i(\varphi(c_i)-w_i)\),
+and the raw \(h\)-row is proportional to \(\sigma\) away
+from the literal origin. For \(k=1,2\) the actual row
+\(RY^kA\) on their \(E_6\) axes has scalar reverse model
+\(J_0[X^k\psi(1-X)]\) in reflected clocks, using
+\(hE_9=0\), \(\sigma A E_6=0\), and the order-twelve scalar
+primitive. The extra physical origin row contributes zero
+by strictness; the terminal is cleared by \(Y\).
+At the first and second proper reflected reads the exact
+once- and twice-marked conditions are precisely §17,
+**The fit vanishes at the origin**. They force
+\(q(X)=\psi(1-X)\propto X^2-6xX/5+3x^2/10\) and \(y=3x/4\)
+for the first two reflected clocks. The degree-eight hull
+then gives §9's scalar two-minor contradiction for
+\(X(1-X)dX\), epsilon one of \(\texttt{two_weights_mod13.py}\).
+The current published replay passed both epsilon cases.

@@ -1,0 +1,16 @@
+module
+
+import RKCert.ReviewedNative.ClockBirthStep
+
+open RKResearch.Certified.PaidClockWeightSchedule
+
+#check @eval_sampleGramGate_image
+#check @eval_sampleGramGate_congr_on
+#check @exists_paid_birth_clocks_on_boxes
+#check @exists_paid_chosen_birth_weights_on_box
+#check @exists_paid_birth_coefficients_on_boxes
+#print axioms eval_sampleGramGate_image
+#print axioms eval_sampleGramGate_congr_on
+#print axioms exists_paid_birth_clocks_on_boxes
+#print axioms exists_paid_chosen_birth_weights_on_box
+#print axioms exists_paid_birth_coefficients_on_boxes

@@ -1,20 +1,36 @@
-# Three-extra-stage restrictions for the six-shared DIRK14 family
+# The six-shared DIRK14 chart with a dead numerical zero
 
-**Result.** Continue the [six-shared chronology](DIRK14-SIX-SHARED-ZERO-CLOCK.md)
-for ordinary real order-14 DIRK at width 20, twelve zero output weights,
-a weighted literal origin, and a dead numerical zero. Choose the
-forward crop at first proper index ten and the reflected crop at
-index eleven, so the chosen crop has three extra sites. The case of
-two endpoint extras and one proper repeat is impossible. With one
-endpoint extra and two proper extras, zero cubic pools are impossible.
-Nonzero pools also rule out a proper triple and any noncyclic fifth
-space with two distinct proper doubles. Within the one-endpoint distribution the cyclic nonzero split case
-remains open. No claim is made here for other distributions or for
-unrestricted width twenty.
+**Result.** There is no real ordinary order-14 DIRK tableau of width
+20 with exactly twelve zero output weights, exactly six numerical
+dead-stage labels all shared with a weighted nonterminal stage
+(\(m=e=6\)), a weighted literal forward origin (\(c_1=0,b_1\ne0\)),
+and an unweighted stage at numerical zero. The hypothesis is on
+weights and clocks, not on zero diagonals. The six-proper-label
+mask, dead literal origin, partly shared masks and unrestricted
+real DIRK14 remain separate.
 
-The separate ingredients below share the same receiver and the same
-exact arithmetic. Run the [six-shared replay](dirk14-six-shared-zero-clock-replay.py)
-and the [split-1237 replay](dirk14-twelve-dead-four-label-lobatto-replay.py).
+The [actual chronology](DIRK14-SIX-SHARED-ZERO-CLOCK.md) gives
+\(10\le k\le11\) for the first proper live stage. Take the forward
+receiver when \(k=10\) and the reflected receiver when \(k=11\).
+The chosen strict prefix has the literal zero and five proper seeded
+labels, with three extra sites. In forward an endpoint extra has
+clock zero; in reflection it has clock one and zero seed.
+
+| Endpoint extras | Exhaustion of the chosen crop |
+| --- | --- |
+| 0 | The actual proper-only receiver bank of [§16.4](DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#164-the-orientation-with-at-most-three-extra-sites) excludes both pool alternatives. |
+| 3 | The [aligned-proper signed mask](DIRK14-SIX-SHARED-ZERO-CLOCK.md#1-one-extra-clock-no-misaligned-proper-fibre) kills every cubic pool, contrary to the first proper singleton's nonzero cubic and scalar tap. |
+| 2 | [One proper double](#two-endpoint-extras-and-a-proper-double) is excluded in both pool alternatives. |
+| 1 | [Zero pools](#the-binary-check-with-two-active-axes), [nonzero proper triples and noncyclic doubles](#nonzero-pools-the-proper-triple-and-noncyclic-proper-doubles), and the [cyclic split](#nonzero-pools-the-cyclic-split) are all excluded. |
+
+The earlier [chronology at 4081d1](https://github.com/dzhang314/RKResearch/blob/4081d1d9e8fc65862a0c5c881cb14848be7df9f6/ai-generated/research/DIRK14-SIX-SHARED-ZERO-CLOCK.md)
+and [three-extra proof at fcb8dd](https://github.com/dzhang314/RKResearch/blob/fcb8ddeb83cae255abcf6adfc8b175170c760884/ai-generated/research/DIRK14-SIX-SHARED-THREE-EXTRAS.md)
+pin the intermediate stages of the proof. Run the
+[six-shared replay](dirk14-six-shared-zero-clock-replay.py),
+the [split-1237 replay](dirk14-twelve-dead-four-label-lobatto-replay.py),
+and `python3 dirk14-twelve-dead-leading-triple-replay.py --six-shared-cyclic`
+from this directory. The optional final runner reuses the leading-triple
+helpers and leaves its historical default checks unchanged.
 
 ## The binary check with two active axes
 
@@ -901,5 +917,218 @@ probe chronologies and exact roles
 are the same ones already verified
 in [the forward proof](DIRK14-SIX-SHARED-ZERO-CLOCK.md) or [the reflected proof](DIRK14-SIX-SHARED-ZERO-CLOCK.md#reflected-bound-at-least-three-later-dead-stages). They
 exclude the cyclic proper triple.
-No other cyclic-split conclusion
-is implied.
+The cyclic split is treated below.
+
+## Nonzero pools: the cyclic split
+
+Use the true bank of the preceding section with one endpoint extra
+and two different proper doubles. The remaining possibility has
+\(F_5|_{\rm pre}=K_5=\langle d,Yd,Y^2d\rangle\), \(d=\Delta X^2\),
+and nonzero pools \(M/[(X-\eta)P]'\) on \(\{\eta\}\cup S\).
+At least five pools are nonzero, so the four Krylov directions
+through \(Y^3d\) are independent. Thus \(YF_4\subset F_5\) gives
+\(F_4|_{\rm pre}=dP_1(Y)\). Use the actual affine ratios
+\(E=D_4/d,\ Z=Nd/d\) and quadratic
+\(J_5=D_5/d,\ K=NYd/d\), where \(D_j=\Delta X^{j-1}\).
+These are true column identities, including at unseeded sites.
+
+### The first four actual proper reads
+
+Zero the forward endpoint seed by subtracting the literal origin;
+in reflection the endpoint extra is already unseeded. At a proper
+double clear the later cubic by causal subtraction when the earlier
+one is nonzero; carry the seed and primitive and normalize surviving
+seeds. The first two original proper sites \(u,v\) remain seeded and
+distinct. A clean seeded proper site has scalar exactness through
+degree four, so the short hull forbids one before the fourth
+distinct seeded proper label. An extra with zero seed and cubic is
+inert in the scalar and cubic probes below.
+
+Write \(w,x\) for the third and fourth distinct seeded proper
+labels. If a nonzero-cubic unseeded row of clock \(h\) intervenes
+before \(w\), the available positive inputs \(u,v\) give
+\(E(h)=u+v,\ J_5(h)=u^2+uv+v^2\) from the actual scalar powers.
+There cannot be two distinct such clocks, since
+\(E(u)=3u/2\ne u+v\). If a seeded \(w\) has the same clock as an
+earlier active ghost, its clean read is already impossible there.
+Otherwise, the leading actual \(v\)-row has
+\(E(v)=u+v+v^3(v-2u)/(12d_v)\), so the slope
+\((v-u/2)/(h-u)\) fixes \(d_v\). The normalized \(N(Y-h)d\)
+at \(h\) uses its two positive taps from scalar moments \((0,1)\),
+with \(h\)'s diagonal killed. Interpolate its ratio and \(J_5\)
+from \(u,v,h\). The actual positive \(w\)-taps have moments
+\((w^2/2,w^3/3+d_w,w^4/4+E(w)d_w)\). Their two fifth tests are
+linear and quadratic in \(d_w\) and have no common root.
+
+If the first active unseeded \(h\) lies between \(w,x\), use
+\(P_3=X(X-u)(X-v)(X-w)\). The true quadratic
+\(R=J_5-(u+v+w)E+uv+uw+vw\) reads \(-JP_3(i)/d_i\) at
+\(i=u,v,w\), and zero at \(h\) by the actual marked hull.
+Thus \(W=d_w^{-1}\) is affine in \(V=d_v^{-1}\), with unit
+proper primitive and interpolation pivots. The undivided actual
+\(Nd(w)-Z(w)d_w\) residual and the normalized \(N(Y-h)d(h)\)
+ratio against its quadratic interpolation from \(u,v,w\)
+give padded cubics after multiplying by \(VW^2,VW\), respectively.
+Indeed the \(v\)-taps are affine in \(1,V^{-1}\), the \(w\)-taps
+are in \(1,W^{-1},VW^{-1}\), and the normalized \(h\)-taps
+from moments \((0,1,E(h))\) are affine in \(1,V\).
+The actual \(h\)-diagonal is killed again. Their determinant
+is nonzero. The shared split-100279 replay checks
+\([120,360,120]\) roles (zero / proper / unit) for each test,
+products \([99022,46939,99022]\) and \([42480,92741,92017]\);
+its cubic coefficients use four modular samples and a fifth check
+with the stated degree bounds.
+
+Thus through \(x\) there are no effective extra inputs. If \(d_x=0\),
+its actual degree-four cardinals on \(0,u,v,w,x\) and
+\(Nd=NYd=0\) fix the two intermediate cubics. The all-proper
+roles of the [840-role first-clean test](DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1510-the-remaining-nonzero-cubic-tail-has-three-active-copies)
+exclude its actual \(Nd(w)\) residual. All four cubics are
+therefore nonzero.
+
+### One projected prefix and the fifth proper label
+
+Reuse the exact universal \(F,G,N\) projection of
+[§15.12](DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1512-the-nonzero-pool-stage-nine-equality-is-impossible).
+Write \(t=d_v,z=d_w,D=d_x\). The actual \(Nd(w)\) residual gives
+\(F=tS_w\). At \(x\) its five scalar cardinals use the true
+discrepancies \(D,E(x)D,J_5(x)D\), and its fifth cubic equations
+are \(R_0(D)=g_0+g_1D+g_2D^2=0,\ R_1(D)=q_0-q_1D=0\).
+Here \(R_1\) is the \(N(Y-x)d\) test: it kills the actual current
+diagonal, which remains in \(R_0\). Thus
+\(G=t^2z^2(g_0q_1^2+g_1q_0q_1+g_2q_0^2)=0\).
+The exact same characteristic-zero boundary factors \(t^3 F_2\)
+in \(\operatorname{Res}_z(F,G)\) give the monic degree-twelve
+\(N(t)\); \(t=0,F_2(t)=0\) are excluded by the old nonzero-read
+and finite-fibre checks. This projection contains no cofactor
+or later placement assumption. For any additional necessary
+polynomial \(H\), take the norm of the \(z\)-resultant modulo
+\(N\). The checked \(F_2\)-unit allows trimming modular top
+zeros: padding would add only a unit power of \(F_2\).
+First-four leading, finite-pivot and finite-residual products
+are \([72686,91412,79781]\), with \(F_2\) guard 52935.
+
+* **Next effective site before the fifth proper label \(y\).**
+  A clean seeded repeat is excluded by the existing
+  [first-copy test](DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1511-no-active-copy-precedes-the-fifth-nonzero-live-row):
+  degree-four scalar cardinals and \(N(Y-\mu)d=0\) at the
+  clean repeated clock \(\mu\) give its equation (22).
+  If the site is instead an active unseeded \(h\), divide
+  its positive scalar moments by its nonzero cubic to get
+  \((0,1,E(h),J_5(h))\), fixing four positive taps \(a_i(h)\).
+  The actual \(N(Y-h)d/d\) read gives \(k_0+k_1D=0\), where
+  \(k_0=\sum_{u,v,w}(i-h)a_i(h)d_i-K(h)+hZ(h)\) and
+  \(k_1=(x-h)a_x(h)\). Its own diagonal is killed.
+  Project \(H=t^2z^2(k_0q_1+k_1q_0)\), of \(z\)-degree
+  at most four by the old \(\mathcal B,\mathcal L\) supports.
+  All proper \(h\) and reflected unit \(h=1\) norms are units
+  (720/45778 and 360/47467). For forward \(h=0\) this
+  separate norm is inconclusive; keep the actual equation.
+* **Paired \(y\), irrespective of extra chronology.**
+  Three first-four proper labels form a singleton set \(B\).
+  Put \(\lambda_i=(i-\eta)\omega_i P'(i)\).
+  Their actual weighted cubics are \(M(i)=\lambda_i d_i\);
+  the affine divided difference gives
+  \(\sum_{i\in B}\lambda_i d_i/P_B'(i)=c_0+c_1D=0\).
+  If \(x\in B\), project \(tz(c_0q_1+c_1q_0)\);
+  otherwise project \(c_0\). The 720 roles per earlier
+  paired position give products
+  \([9802,9802,77778,92845]\) for \(\eta=0\) and
+  \([27073,27073,49107,9704]\) for \(\eta=1\).
+* **Singleton \(y\) before every effective extra.**
+  With the two earlier singletons \(a,b\), the true
+  affine pools give \(d_y=\alpha d_a+\gamma d_b\),
+  \(\alpha=(b-y)\lambda_a/[(b-a)\lambda_y]\),
+  \(\gamma=(y-a)\lambda_b/[(b-a)\lambda_y]\).
+  Let \(\ell_i\) be the degree-four cardinals on the five
+  earlier seeded clocks. The earlier \(y\)-taps are
+  \(B_i-a_{yy}\ell_i(y)\), with
+  \(B_i=J\ell_i(y)+d_y L_i\) and
+  \(L_i=[X^2]\ell_i+[X^3]\ell_i E(y)+[X^4]\ell_i J_5(y)\).
+  Scale the actual cubic reads by \(q_1\), writing \(T_i=q_1d_i\)
+  except \(T_x=q_0\). Thus \(T_y=\alpha T_a+\gamma T_b\).
+  The true two cubic-input equations \(Nd,NYd\) require
+  proportional columns
+  \[
+  T_y m_y-\sum_i\ell_i(y)T_i m_i,\qquad
+  q_1T_y(Z(y),K(y))^{\mathsf T}
+       -\sum_i\big(q_1J\ell_i(y)+T_y L_i\big)T_i m_i,\quad
+  m_i=(1,i)^{\mathsf T}.
+  \]
+  The determinant after multiplying by \(t^4z^4\) is a
+  polynomial with \(z\)-degree at most ten: the columns lie
+  in \(\mathcal A^2\mathcal B,\mathcal A^4\mathcal B^3\).
+  Its projected norms are units, 4320 each endpoint,
+  products 18175,78950. Neither a true \(d_y\) nor \(q_1\)
+  is assumed nonzero in this division-free calculation.
+
+These are the same exact \(F,G,N\) data with three further
+consumers, not independent scalar tableaux. All residue
+units lift in the ordered Lobatto algebra. They close the
+reflected cyclic split and leave only the forward active
+zero strictly after \(x\) and before singleton \(y\).
+
+### The last forward zero: one actual sixth direction
+
+At the remaining zero extra \(s\), \(d_s\ne0\). Use true sixth
+columns \(U=\Delta X^5,\ V=NY^2d\). Let \(\widehat U,\widehat V\)
+interpolate the ratios \(U_i/d_i,V_i/d_i\) on \(u,v,w,x\) by
+cubics. The residuals \(U_*=U-\widehat U(Y)d\),
+\(V_*=V-\widehat V(Y)d\) are in the one-dimensional actual
+sixth kernel on those four rows, since \(K_6\) gives four
+independent reads and \(f_6=5\). Any two of their physical
+reads must therefore be proportional.
+
+At \(s\), divide by its true \(d_s\): the positive taps
+\(a_i^s\) now have moments \((0,1,E(0),J_5(0))\). They give
+\(B=(U_*)_s/d_s=\sum_i a_i^s i^5-\widehat U(0)\),
+\(C=(V_*)_s/d_s=\sum_i a_i^s i^2d_i-\widehat V(0)\).
+Keep also the above true late-zero equation
+\(H_0=t^2z^2(k_0q_1+k_1q_0)=0\). In this forward crop every
+later proper copy already has its cubic cleared; if its transformed
+seed is zero it is inert. The next effective row is thus either a
+seeded clean repeat or the singleton \(y\).
+
+If the next effective site is a clean proper repeat \(\mu\),
+its degree-four scalar pools on \(0,u,v,w,x\) are
+\(b_i^\mu\). Put \(P_4=X\prod_{u,v,w,x}(X-i)\). Its residuals
+are \(U_*=-JP_4(\mu)\) and
+\[
+ V_*=(NY(Y-\mu)d)_\mu=\sum_i i(i-\mu)b_i^\mu d_i.
+\]
+The zero hull proves the first; true \(NYd(\mu)=0\) permits
+the second. Both the actual zero ghost and the two raw
+\(\mu\)-taps are killed by these marks. Thus the real
+sixth determinant \(B V_*-C U_*\) must vanish.
+
+Otherwise \(y\) is next. Keep the same true \(B_i\) and
+\(b_i(\theta)=B_i-\theta\ell_i(y)\), \(\theta=a_{yy}\),
+from the singleton formula. Its actual \(NYd,U,V\) do not
+receive the zero ghost, without assuming its raw tap is
+zero. In particular the following are affine in \(\theta\):
+\[
+\begin{aligned}
+ L(\theta)&=\sum_i b_i(\theta)i d_i+\theta y d_y-K(y)d_y,\\
+ U_y(\theta)&=\sum_i b_i(\theta)i^5+\theta y^5-y^6/6,\\
+ V_y(\theta)&=\sum_i b_i(\theta)i^2 d_i+\theta y^2 d_y .
+\end{aligned}
+\]
+The true fifth imposes \(L=0\); the true sixth kernel
+imposes \(B(V_y-\widehat V(y)d_y)-C(U_y-\widehat U(y)d_y)=0\).
+Eliminate the same actual diagonal by the two affine
+coefficient vectors, without dividing either slope.
+
+For the exact tests use the **same** monic \(N\) and the
+quadratic \(F\) with its guarded leading unit, a rank-24
+finite free algebra over the ordered-root localization.
+Impose the actual relations \(G,H_0\) to form a finite
+quotient. The split ideal has rank 19; the quotient
+unit tests for \(t,z,q_1,D=q_0/q_1\) have norm products
+\([18654,18654,1756,18654]\), legitimizing these last ratio
+divisions. Multiplication by the respective sixth
+determinants is invertible in the split quotient in
+all 1440 clean and 4320 singleton roles (products
+21777 and 9633). Nakayama on the finite cokernel
+lifts surjectivity; the quotient need not be free.
+An actual solution would evaluate one of these units
+to zero. This closes the last entry of the scope table.

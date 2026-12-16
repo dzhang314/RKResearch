@@ -444,6 +444,321 @@ full_nodes=[0,1]+proper
 weights={x:at(J(f),1) for x,f in zip(full_nodes,card(full_nodes))}
 assert all(weights.values())
 
+# Optional six-shared cyclic closure; the historic default remains unchanged.
+def six_shared_cyclic_consumers():
+ from math import prod
+ from collections import Counter
+ assert p==100279
+ late_n=[0,0]; late_p=[1,1]; boundary=[1,1,1]
+ paired_n=[[0]*4 for _ in range(2)]; paired_p=[[1]*4 for _ in range(2)]
+ singleton_n=[0,0]; singleton_p=[1,1]; F2guard=1
+ cnt=Counter(); products=[1,1]; goods=[1,1,1,1]
+ class ResidualAlgebra:
+  def __init__(self,Nu,F,G,H):
+   self.Nu=Nu
+   F0,F1,F2=F
+   a=-F2[0]*I(F2[1])%p
+   G0,Rem=pdiv(Nu,[(-a)%p,1])
+   self.f2i=[v*I(-F2[1]*at(Nu,a))%p for v in G0]
+   self.u=psubtr([],self.pm(F0,self.f2i))
+   self.v=psubtr([],self.pm(F1,self.f2i))
+   self.ideal={}
+   for value in (self.redz(G),self.redz(H)):
+    for col in self.columns(value):
+     for k in range(len(col)):
+      c=col[k]
+      if not c:continue
+      if k not in self.ideal:
+       self.ideal[k]=[z*I(c)%p for z in col]
+       break
+      col=[(a-c*b)%p for a,b in zip(col,self.ideal[k])]
+   self.free=[j for j in range(24) if j not in self.ideal]
+   self.ib=sorted(self.ideal)
+   self.n=len(self.free)
+   self.base=[tuple(int(k==j) for k in range(self.n)) for j in range(self.n)]
+   self.products=[[self.down(self.times(self.up(a),self.up(b))) for b in self.base]
+                  for a in self.base]
+  def pm(self,a,b):return pdiv(pmult(a,b),self.Nu)[1]
+  def plus(self,a,b):return psubtr(a,[-c for c in b])
+  def z(self,a):return self.pm(a[1],self.u),self.plus(a[0],self.pm(a[1],self.v))
+  def redz(self,a):
+   R=[],[]
+   for c in a[::-1]:
+    R=self.z(R)
+    R=self.plus(R[0],pdiv(c,self.Nu)[1]),R[1]
+   return R
+  def times(self,a,b):
+   bd=self.pm(a[1],b[1])
+   return (self.plus(self.pm(a[0],b[0]),self.pm(bd,self.u)),
+           self.plus(self.plus(self.pm(a[1],b[0]),self.pm(a[0],b[1])),self.pm(bd,self.v)))
+  def columns(self,a):
+   for w in (a,self.z(a)):
+    for _ in range(12):
+     x,y=w
+     yield x+[0]*(12-len(x))+y+[0]*(12-len(y))
+     w=(pdiv([0]+x,self.Nu)[1],pdiv([0]+y,self.Nu)[1])
+  def down(self,w):
+   x,y=w; col=x+[0]*(12-len(x))+y+[0]*(12-len(y))
+   for k in self.ib:
+    if col[k]:
+     c=col[k]
+     col=[(a-c*b)%p for a,b in zip(col,self.ideal[k])]
+   return tuple(col[k] for k in self.free)
+  def up(self,a):
+   col=[0]*24
+   for k,v in zip(self.free,a):col[k]=v
+   return col[:12],col[12:]
+  def mul(self,a,b):
+   out=[0]*self.n
+   for k,x in enumerate(a):
+    if x:
+     for i,y in enumerate(b):
+      if y:
+       c=x*y
+       for j,z in enumerate(self.products[k][i]):out[j]+=c*z
+   return tuple(z%p for z in out)
+  def solve(self,v,do_inverse=False):
+   n=self.n
+   al=[self.mul(v,b) for b in self.base]
+   M=list(map(list,zip(*al)))
+   if do_inverse:
+    one=self.down(([1],[]))
+    for row,z in zip(M,one):row.append(z)
+   degree=n+do_inverse
+   out=1
+   for k in range(n):
+    i=next((i for i in range(k,n) if M[i][k]),None)
+    if i is None:return 0,None
+    if i!=k:M[i],M[k],out=M[k],M[i],-out
+    v=M[k][k]
+    out=out*v%p
+    R=[c*I(v)%p for c in M[k]]
+    M[k]=R
+    for i in range(n) if do_inverse else range(k+1,n):
+     if i!=k:
+      c=M[i][k]
+      if c:M[i]=[(a-c*b)%p for a,b in zip(M[i],R)]
+   return out%p,tuple(row[-1] for row in M) if do_inverse else None
+
+ class Rq:
+  def __init__(self,x):
+   self.a=x if isinstance(x,tuple) else alg.down(([x%p],[]))
+  def __add__(self,other):
+   b=other if isinstance(other,Rq) else Rq(other)
+   return Rq(tuple((x+y)%p for x,y in zip(self.a,b.a)))
+  __radd__=__add__
+  def __neg__(self):return Rq(tuple(-x%p for x in self.a))
+  def __sub__(self,b):return self+-Rq(b) if isinstance(b,int) else self+-b
+  def __rsub__(self,a):return -self+a
+  def __mul__(self,other):
+   if isinstance(other,int):return Rq(tuple(x*other%p for x in self.a))
+   return Rq(alg.mul(self.a,other.a))
+  __rmul__=__mul__
+  def inverse(self):
+   n,s=alg.solve(self.a,True)
+   assert n
+   return Rq(s)
+  def norm(self):return alg.solve(self.a)[0]
+
+ for u,v,w,x in permutations(proper,4):
+  uv=[0,u,v]; uvw=[0,u,v,w]; uvwx=[0,u,v,w,x]
+  U,V,W=card(uv),card(uvw),card(uvwx)
+  C2,C3=card([u,v]),card([u,v,w])
+  sv,tw=Laurent(1,(1,0)),Laurent(1,(0,1))
+  d={0:Laurent(),u:Laurent(u**3*I(6)),v:sv,w:tw}
+  a=[u*I(2)%p]*2
+  b=[(at(J(l),v)+l[2]*sv)%p for l in U]
+  def N(row,slots,j=0):return dot(row,[y**j*d[y] for y in slots])
+  def D(row,slots,t,j):return (dot(row,[y**j for y in slots])-pow(t,j+1,p)*I(j+1))%p
+  rE=[D(a,[0,u],u,3)*I(d[u]),D(b,uv,v,3)*I(sv)]
+  rZ=[N(a,[0,u])*I(d[u]),N(b,uv)*I(sv)]
+  E=lambda y:dot([at(l,y) for l in C2],rE)
+  Z=lambda y:dot([at(l,y) for l in C2],rZ)
+  c=scalar_row(V,w,tw,E(w)*tw)
+  rA=[D(R,L,y,4)*I(d[y]) for R,L,y in [(a,[0,u],u),(b,uv,v),(c,uvw,w)]]
+  rK=[N(R,L,1)*I(d[y]) for R,L,y in [(a,[0,u],u),(b,uv,v),(c,uvw,w)]]
+  A=lambda y:dot([at(l,y) for l in C3],rA)
+  Ky=lambda y:dot([at(l,y) for l in C3],rK)
+  F=pz(sv*(N(c,uvw)-Z(w)*tw),0,0,2)
+  F0,F1,F2=F
+  assert len(F0)==3 and not F0[0] and F0[1] and F0[2]
+  assert len(F1)==3 and F1[0] and F1[2]
+  assert len(F2)==2 and all(F2)
+  a0=[at(J(l),x) for l in W]
+  a1=[l[2]+l[3]*E(x)+l[4]*A(x) for l in W]
+  q0=dot(a0,[(y-x)*d[y] for y in uvw])
+  q1=Ky(x)-x*Z(x)-dot(a1,[(y-x)*d[y] for y in uvw])
+  g0=dot(a0,[d[y] for y in uvw])
+  g1=dot(a1,[d[y] for y in uvw])+a0[-1]-Z(x)
+  G=pz(psub([g0,g1,a1[-1]],q0,q1,2),2,2,5)
+  Ux=resultant_z_quadratic(F,G)
+  Np,rem=pdiv(Ux,[0,0,0]+F2)
+  assert not rem and len(Np)==13 and Np[0]
+  Nu=[z*I(Np[-1])%p for z in Np]
+  tau=-F2[0]*I(F2[1])%p
+  pivot=at(F1,tau);zb=-at(F0,tau)*I(pivot)%p
+  residual=at([at(z,tau) for z in G],zb)
+  assert residual
+  boundary=[a*b%p for a,b in zip(boundary,[Np[-1],pivot,residual])]
+
+  n2=resmod(Nu,F2)
+  assert n2,(u,v,w,x,F2)
+  F2guard=F2guard*n2%p
+  def project(a,clear,degree):
+   H=[[] for _ in range(degree+1)]
+   for (i,j),val in a.coef.items():
+    i+=clear;j+=clear
+    assert i>=0 and 0<=j<len(H),(u,v,w,x,i,j)
+    H[j]+=[0]*max(0,i+1-len(H[j]))
+    H[j][i]=val
+   while H and not H[-1]:H.pop()
+   assert len(H)>=2
+   V=resultant_z_quadratic(F,H)
+   _,V=pdiv(V,Nu)
+   return resmod(Nu,V)
+
+  # The active forward-zero consumer in the same first-four algebra.
+  h=0
+  aa=[l[2]+l[3]*E(h)+l[4]*A(h) for l in W]
+  k0=dot(aa,[(y-h)*d[y] for y in uvw])-Ky(h)+h*Z(h)
+  k1=(x-h)*aa[-1]
+  H=pz(k0*q1+k1*q0,2,2,4)
+  alg=ResidualAlgebra(Nu,F,G,H)
+  assert alg.n==5,(u,v,w,x,alg.n)
+  S=Rq(alg.down(([0,1],[]))); T=Rq(alg.down(([],[1])))
+  si,ti=S.inverse(),T.inverse()
+  powers={}
+  def power(z,i):
+   u,v=(S,si) if z==0 else (T,ti)
+   out=Rq(1)
+   for _ in range(abs(i)):out=out*(u if i>=0 else v)
+   return out
+  def value(L):
+   if not isinstance(L,Laurent):return Rq(L)
+   ans=Rq(0)
+   for (i,j),c in L.coef.items():
+    key=i,j
+    if key not in powers:powers[key]=power(0,i)*power(1,j)
+    ans+=c*powers[key]
+   return ans
+  q=value(q1)
+  Dq=value(q0)*q.inverse()
+  rd={0:Rq(0),u:value(d[u]),v:S,w:T,x:Dq}
+  rinv={u:rd[u].inverse(),v:si,w:ti,x:Dq.inverse()}
+  for i,e in enumerate((S,T,q,Dq)):
+   goods[i]=goods[i]*e.norm()%p
+  def dotq(a,b):return sum(x*y for x,y in zip(a,b))
+  Xrow=[value(a)+value(b)*Dq for a,b in zip(a0,a1)]
+  earlier_rows=[list(map(value,R)) for R in (a,b,c)]+[Xrow]
+  xs=[u,v,w,x]
+  Ufit=[]; Vfit=[]
+  for i,row in zip(xs,earlier_rows):
+   X=uvwx[:len(row)]
+   Ufit.append((dotq(row,[j**5%p for j in X])-pow(i,6,p)*I(6))*rinv[i])
+   Vfit.append(dotq(row,[j*j%p*rd[j] for j in X])*rinv[i])
+  aa=list(map(value,aa))
+  CW=card(xs)
+  lh=[at(f,0) for f in CW]
+  Bh=dotq(aa,[j**5%p for j in uvwx])-dotq(lh,Ufit)
+  Ch=dotq(aa,[j*j%p*rd[j] for j in uvwx])-dotq(lh,Vfit)
+  fl=hull(uvwx)
+  for mu in xs:
+   wmu=[at(J(l),mu) for l in W]
+   Umu=-at(J(fl),mu)
+   Vmu=dotq(wmu,[j*(j-mu)%p*rd[j] for j in uvwx])
+   q=(Bh*Vmu-Ch*Umu).norm()
+   assert q,("clean",u,v,w,x,mu)
+   products[0]=products[0]*q%p
+   cnt["clean"]+=1
+
+  for y,r in permutations([i for i in proper if i not in xs]):
+   S0=[i for i in proper if i!=r]
+   C=card([0]+S0+[r])
+   weights={i:at(J(f),r) for i,f in zip([0]+S0+[r],C)}
+   def lam(i):
+    return weights[i]*i*prod(i-j for j in S0 if j!=i)%p
+   L=[at(f,y) for f in W]
+   LM=[at(f,y) for f in CW]
+   zy=value(Z(y));ky=value(Ky(y))
+   ey=value(E(y));ay=value(A(y))
+   Uminus=dotq(LM,Ufit); Vminus=dotq(LM,Vfit)
+   for alpha,beta in combinations(xs,2):
+    dy=((beta-y)*lam(alpha)*rd[alpha]+(y-alpha)*lam(beta)*rd[beta])*I((beta-alpha)*lam(y))
+    By=[Rq(at(J(f),y))+dy*(f[2]+f[3]*ey+f[4]*ay) for f in W]
+    ny0=dotq(By,[j*rd[j] for j in uvwx])-ky*dy
+    ny1=y*dy-dotq(L,[j*rd[j] for j in uvwx])
+    U0=dotq(By,[j**5%p for j in uvwx])-pow(y,6,p)*I(6)-Uminus*dy
+    U1=Rq(pow(y,5,p)-dot(L,[j**5%p for j in uvwx]))
+    V0=dotq(By,[j*j%p*rd[j] for j in uvwx])-Vminus*dy
+    V1=y*y%p*dy-dotq(L,[j*j%p*rd[j] for j in uvwx])
+    k0=Bh*V0-Ch*U0;k1=Bh*V1-Ch*U1
+    q=(ny1*k0-ny0*k1).norm()
+    assert q,("y",u,v,w,x,y,r,alpha,beta)
+    products[1]=products[1]*q%p
+    cnt["y"]+=1
+
+  # Late and fifth-row tests reuse that projection.
+  for h in [*[y for y in proper if y not in (u,v,w,x)],1]:
+   tag=int(h==1)
+   aa=[l[2]+l[3]*E(h)+l[4]*A(h) for l in W]
+   k0=dot(aa,[(y-h)*d[y] for y in uvw])-Ky(h)+h*Z(h)
+   k1=(x-h)*aa[-1]
+   q=project(k0*q1+k1*q0,2,4)
+   assert q,(u,v,w,x,h)
+   late_n[tag]+=1;late_p[tag]=late_p[tag]*q%p
+
+  X=uvw+[x]
+  C=card(X)
+  for y,r in permutations([j for j in proper if j not in (u,v,w,x)]):
+   S=[j for j in proper if j!=r]
+   T=[0,r]+S
+   cardio={j:f for j,f in zip(T,card(T))}
+   def lam(j,eta):
+    a=at(J(cardio[j]),r)*prod(j-i for i in S if i!=j)*(j-eta)%p
+    assert a,(r,j,eta)
+    return a
+   for eta in (0,1):
+    for k,t0 in enumerate([u,v,w,x]):
+     S0=[h for h in (u,v,w,x) if h!=t0]
+     c={h:lam(h,eta)*I(prod(h-i for i in S0 if i!=h))%p for h in S0}
+     c0=sum(c[h]*d[h] for h in (u,v,w) if h in c)
+     c1=c.get(x,0)
+     q=project(c0*q1+c1*q0,1,3) if c1 else project(c0,0,1)
+     assert q,(u,v,w,x,r,t0,eta)
+     paired_n[eta][k]+=1;paired_p[eta][k]=paired_p[eta][k]*q%p
+
+    cd=[q1*d[j] for j in uvw]+[q0]
+    for a,b in combinations([u,v,w,x],2):
+     ia,ib=X.index(a),X.index(b)
+     dy=((b-y)*I(b-a)*lam(a,eta)*cd[ia]+(y-a)*I(b-a)*lam(b,eta)*cd[ib])*I(lam(y,eta))
+     B=[q1*at(J(l),y)+dy*(l[2]+l[3]*E(y)+l[4]*A(y)) for l in C]
+     L=[at(l,y) for l in C]
+     c0,c1=dy-dot(L,cd),y*dy-dot(L,[j*e for j,e in zip(X,cd)])
+     a0,a1=q1*dy*Z(y)-dot(B,cd),q1*dy*Ky(y)-dot(B,[j*e for j,e in zip(X,cd)])
+     q=project(c0*a1-c1*a0,4,10)
+     assert q,(u,v,w,x,y,r,a,b,eta)
+     singleton_n[eta]+=1;singleton_p[eta]=singleton_p[eta]*q%p
+ assert late_n==[720,360] and late_p==[45778,47467]
+ assert boundary==[72686,91412,79781]
+ assert paired_n==[[720]*4]*2
+ assert paired_p==[[9802,9802,77778,92845],[27073,27073,49107,9704]]
+ assert singleton_n==[4320,4320] and singleton_p==[18175,78950]
+ print("cyclic common first-four projected guards:",boundary,F2guard)
+ print("late active ghost: proper / reflected unit",late_n,late_p)
+ print("fifth paired: three earlier singleton cofactor slope",paired_n,paired_p)
+ print("fifth singleton: true two-column scalar diagonal",singleton_n,singleton_p)
+
+
+ assert cnt=={"clean":1440,"y":4320} and products==[21777,9633]
+ assert goods==[18654,18654,1756,18654]
+ print("forward zero then first effect:",dict(cnt),products,goods)
+
+if __name__=="__main__":
+ import sys
+ if "--six-shared-cyclic" in sys.argv[1:]:
+    six_shared_cyclic_consumers()
+    raise SystemExit(0)
+
 def record(i,z,role):
     assert z,(i,role)
     late_counts[i]+=1

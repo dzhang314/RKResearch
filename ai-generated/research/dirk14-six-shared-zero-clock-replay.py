@@ -501,3 +501,88 @@ def masked_endpoint_gate():
     print("masked proper measurements, endpoint 0/1:", got)
 
 masked_endpoint_gate()
+
+# Actual cyclic first-four ingress, appended after the shared p100279 helpers.
+def cyclic_early_ghosts():
+ assert p==100279 and len(roots)==6
+ def polval(a):
+  assert not a.a or a.ext()==(0,0)
+  return a.a.get(0,0)
+ def dd_poly(T,values):
+  return [sum(values[k]*card(T,x)[i] for k,x in enumerate(T))%p for i in range(len(T))]
+ def determinant(M):
+  M=[r[:] for r in M]; out=1
+  for j in range(len(M)):
+   i=next((i for i in range(j,len(M)) if M[i][j]),None)
+   if i is None:return 0
+   if i!=j: M[i],M[j],out=M[j],M[i],-out
+   pivot=M[j][j];out=out*pivot%p
+   for i in range(j+1,len(M)):
+    q=M[i][j]*ip(pivot)%p
+    M[i]=[(a-q*b)%p for a,b in zip(M[i],M[j])]
+  return out
+
+ products=[[1]*3 for _ in range(2)]
+ counts=[0]*3
+ for u,v,w in permutations(roots,3):
+  UV=(u,v); T=(u,v,w)
+  du=u**3*ip(6)%p
+  U=alpha((u,),u,[intp(u,1)])
+  K=hull([0,*T])
+  for h in [0,*[x for x in roots if x not in T],1]:
+   role=0 if h==0 else 2 if h==1 else 1
+   def nh(a,d):
+    return sum(a[x]*d[x]*(x-h) for x in a)
+   # h after v and before w: the first two actual scalar rows fix dv.
+   slope=(v-u*ip(2))*ip(h-u)%p
+   dv=v**3*(v-2*u)*ip(12*(v-h)*slope)%p
+   assert du and dv
+   V=alpha(UV,v,[intp(v,1),intp(v,2)+dv])
+   H=alpha(UV,h,[0,1])
+   f2=interp((u,v,h),[d_int((),U,4,u)/du,d_int((),V,4,v)/dv,
+                         d_int((),H,4,0)],w)
+   d={u:du,v:dv}
+   g2=interp((u,v,h),[E(nh(U,d))/du,E(nh(V,d))/dv,nh(H,d)],w)
+   def before(d3):
+    d[w]=d3
+    W=alpha(T,w,[intp(w,1),intp(w,2)+d3,
+                  intp(w,3)+(3*u*ip(2)+slope*(w-u))*d3])
+    return polval(d_int((),W,4,w)-f2*d3),polval(E(nh(W,d))-g2*d3)
+   f0,g0=before(0); f1,g1=before(1); fm,gm=before(-1)
+   f1=(f1-f0)%p
+   assert fm==(f0-f1)%p
+   linear=(g1-gm)*ip(2)%p
+   square=((g1+gm)*ip(2)-g0)%p
+   a=(f1*f1*g0-f0*f1*linear+f0*f0*square)%p
+   assert a,(u,v,w,h)
+
+   # h after w: R(h)=0 gives dw^(-1) affine in dv^(-1).
+   Cu,Cv,Cw=[intat(K,x)*ev(card(T,x),h)%p for x in T]
+   assert Cu and Cv and Cw
+   c=-Cu*ip(du*Cw)%p; b=-Cv*ip(Cw)%p
+   def after(i):
+    j=(c+b*i)%p
+    d={u:du,v:ip(i),w:ip(j)}
+    V=alpha(UV,v,[intp(v,1),intp(v,2)+d[v]])
+    A=lambda x:interp(UV,[E(3*u*ip(2)),d_int((),V,3,v)*i],x)
+    W=alpha(T,w,[intp(w,1),intp(w,2)+d[w],intp(w,3)+A(w)*d[w]])
+    H=alpha(T,h,[0,1,A(h)])
+    f=E(n_int(W,d,0))-interp(UV,[E(n_int(U,d,0))*ip(du),E(n_int(V,d,0))*i],w)*d[w]
+    g=nh(H,d)-interp(T,[E(nh(U,d))*ip(du),E(nh(V,d))*i,nh(W,d)*j],h)
+    return polval(f*i*j*j),polval(g*i*j)
+   sample=[i for i in range(1,8) if (c+b*i)%p][:5]
+   assert len(sample)==5
+   s=[after(k) for k in sample]
+   F=dd_poly(sample[:4],[a[0] for a in s[:4]])
+   G=dd_poly(sample[:4],[a[1] for a in s[:4]])
+   assert (ev(F,sample[4]),ev(G,sample[4]))==s[4]
+   q=determinant([[0]*k+f+[0]*(2-k) for f in (F,G) for k in range(3)])
+   assert q,(u,v,w,h)
+   products[0][role]=products[0][role]*a%p
+   products[1][role]=products[1][role]*q%p
+   counts[role]+=1
+ assert counts==[120,360,120]
+ assert products==[[99022,46939,99022],[42480,92741,92017]]
+ print("cyclic first-four ingress, endpoint 0 / proper / endpoint 1:",counts,products)
+
+cyclic_early_ghosts()

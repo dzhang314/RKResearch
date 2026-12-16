@@ -7,9 +7,9 @@ label**. Then its first proper live row is at least physical ten,
 and at most physical eleven; a proper dead site follows that row. Below
 we prove the lower bound in the forward crop and the upper bound in
 the reflected crop using the same receiver argument and exact replay.
-This does not cover the
-six proper dead-label mask (without a dead zero), dead literal
-origin, partially shared masks, or all of this chart.
+The [three-extra continuation](DIRK14-SIX-SHARED-THREE-EXTRAS.md)
+uses these bounds to close the stated chart. This chronology does not
+cover six proper dead labels, a dead literal origin or partially shared masks.
 
 Use [the dead-weight analysis](DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md), §§13, 15.1 and 16. Literal live origin
 pins the eight distinct Lobatto live clocks and makes every

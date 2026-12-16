@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One mask off the final two live labels, with either terminal type."""
+"""Old masks with either terminal type; optional fresh terminal partitions."""
 from pathlib import Path
 from runpy import run_path
 
@@ -7,7 +7,7 @@ from sys import argv
 
 assert __debug__
 
-def fresh_terminal_off_mask():
+def fresh_terminal_off_mask(*,at_penultimate=False):
     from math import isqrt
     frame=run_path(str(Path(__file__).resolve().parent/
                        "sdirk16-affine-linked-terminal-one-old-a-exclusion.py"))
@@ -26,8 +26,38 @@ def fresh_terminal_off_mask():
     def divided(R,y,z):
         return add(*(scale(mul(power(y,r),power(z,j-1-r)),v)
                      for j,v in enumerate(R[1:],1)for r in range(j)))
+    def masked_penultimate(old,T,mask,K,C,Q,QT):
+        c=old[mask];kc=sep(peval(K,c))
+        gamma=sep(K[2]*(C[1]+one/3))
+        def model(R):
+            F=add(*(scale(Qx,peval(R,x)/sep(peval(K,x)*peval(Qx,x)))
+                    for j,x in enumerate(old)
+                    for Qx in (hull(old[:j]+old[j+1:]),)))
+            U=u["quo"](sub(mul(K,F),R),Q)
+            return F,U,sub(scale(mul(C,U),one/gamma),F)
+        _,_,B=model(u["RT"](T))
+        RX=[zero,zero]+[v/(j+2)for j,v in enumerate(K)]
+        FX,_,BX=model(RX)
+        ys=roots(B,112);out=[]
+        for y in ys:
+            QTy=mul(QT,[-y,one]);D=sep(M(QTy))
+            w=M([zero]+QTy)/D
+            sites=old+[T,y,w]
+            for i,x in enumerate(sites):
+                for z in sites[:i]:sep(x-z)
+            def mass(j):
+                return M(hull(sites[:j]+sites[j+1:]))
+            lam=kc*mass(mask)
+            px=y+peval(BX,y)
+            for j in [l for l in range(3)if l!=mask]+[5]:
+                z=sites[j];Dz=mass(j);V=Dz*peval(K,z)-lam
+                delta=gamma*Dz*peval(Q,z)-peval(C,z)*V
+                out.append(margin(z*V+y*delta-Dz*peval(RX,z)+lam*peval(FX,z)
+                                  +px*((z-y-2)*delta-V)))
+        return len(ys),out
     expected=(((4,2,12,12),(6,0,24,13),(6,1,22,8)),
               ((8,4,24,7),(6,0,24,9),(6,0,24,9)))
+    expected_pen=(((6,2),(12,19),(12,4)),((16,7),(12,11),(12,11)))
     for comp in (False,True):
         clocks=([one],[zero,one],[4*one,-one] if comp else [-one,2*one])
         for mask,(nold,nneg,ncut,k) in enumerate(expected[comp]):
@@ -45,7 +75,7 @@ def fresh_terminal_off_mask():
             c10,c20,c21=wedge(1,0),wedge(2,0),wedge(2,1)
             F=sub(mul(c10,c21),mul(c20,c20));assert len(F)==2*cap+1
             abox=roots(F,120);assert len(abox)==nold
-            lifts=neg=0;cuts=[]
+            lifts=neg=early=0;cuts=[]
             for a in abox:
                 p,r=[[peval(f,a)for f in v]for v in (first_T,diff_T)]
                 if margin(p[-1])<margin(r[-1]):p,r=r,p
@@ -67,6 +97,10 @@ def fresh_terminal_off_mask():
                         K,C=u["ap"]["old_data"](a)
                     for l in (i,j):sep(peval(C,old[l]))
                     Q=hull(old);QT=mul(Q,[-T,one])
+                    if at_penultimate:
+                        n,v=masked_penultimate(old,T,mask,K,C,Q,QT)
+                        early+=n;cuts.extend(v)
+                        continue
                     QmT=hull([old[i],old[j],T])
                     scalar=[M([zero]*l+QT)for l in range(3)]
                     VT=u["VT"](T);km=sep(peval(K,old[mask]))
@@ -90,6 +124,13 @@ def fresh_terminal_off_mask():
                         f=mu(K)
                         for y,z in ((a0,a1),(a1,a0)):
                             cuts.append(margin(M(mul(QT,[-z,one]))*peval(f,y)+lam*peval(C,y)))
+            if at_penultimate:
+                n,k0=expected_pen[comp][mask]
+                assert (lifts,early,len(cuts))==(nold,n,3*n)
+                assert min(cuts)>Ball.unit//(1<<k0)
+                print(("Affine","Complementary")[comp],"fresh terminal / penultimate mask",mask,
+                      ": old/T lifts, first-clock lifts and strict second rows:",lifts,early,len(cuts),flush=True)
+                continue
             assert (lifts,neg,len(cuts))==(nold,nneg,ncut)
             assert min(cuts)>Ball.unit//(1<<k)
             print(("Affine","Complementary")[comp],"fresh terminal, mask",mask,
@@ -97,8 +138,8 @@ def fresh_terminal_off_mask():
                   lifts,neg,len(cuts),flush=True)
 
 
-if __name__=="__main__" and argv[1:]==["--fresh-terminal"]:
-    fresh_terminal_off_mask()
+if __name__=="__main__" and argv[1:] in (["--fresh-terminal"],["--fresh-terminal-penultimate-mask"]):
+    fresh_terminal_off_mask(at_penultimate=argv[1]=="--fresh-terminal-penultimate-mask")
     raise SystemExit
 
 base = Path(__file__).resolve().parent

@@ -218,6 +218,110 @@ is dropped by a clock proximity test. Run the existing
 unchanged. This is a written exact-arithmetic chart exclusion,
 not a general width-sixteen or Lean result.
 
+## Non-old terminal, sole mask at the old penultimate
+
+**Result.** Keep the same real ordinary order-ten fixed-head causal
+physical six-site chart, with \(M\mathbf g\ne0\), no pure mean kernel
+through length three, and the shared feed, isolation, share and
+weighted-adjoint hypotheses. If the terminal \(T\) is non-old and
+the penultimate \(\tau\) is old, the sole mask cannot be \(\tau\).
+This holds for both old families and every initial chronology,
+without assuming that the second strict coefficient vanishes.
+
+### Keep the terminal projection; use a different second-row test
+
+The normalized terminal mean vanishes at the mask \(\tau\).
+The old-null equation (1) of the complementary companion, with
+\(\rho_\tau=1\) and \(k_\tau\ne0\), forces its pure-kernel
+coefficient to be zero. Its two unmasked old means also vanish,
+so \(R_T(i)=R_T(j)=0\) at the two old labels other than \(\tau\).
+These are exactly the same \(6/12\)-degree old-parameter projection
+and quadratic \(T\) lifts as above, using \(\tau\) as the mask index.
+The argument does not assume nonzero \(K(i)\) or nonzero scale.
+On every retained box the old and terminal labels are distinct,
+the affine \(D,S_2,E_b\) and the needed old defect values
+separate, and
+\[
+ JK+(C-1)K=\gamma Q,\qquad \gamma=[X^2]K\,([X]C+1/3)
+\]
+has separated \(\gamma\). Thus singular affine parameters and zero
+scale cannot lie in a retained box. The first live clock \(y\)
+cannot be the penultimate itself. An unmasked old first clock
+would have \(V_y\ne0\) and \(C(y)=0\); both unmasked old
+\(C\)-values separate. Hence \(y\) is non-old.
+
+For a model \(R\), let \(F_R\) interpolate \(R(i)/K(i)\)
+on the three old labels, and put
+\[
+ U_R=(KF_R-R)/Q,\qquad B_R=CU_R/\gamma-F_R .
+\]
+For an actual old-null input with mean \(\mathbf v\), its corrected
+mean \(\mathbf W_R=\mathbf v-ER+u\,EF_R\) lies on the pure line
+spanned by \(\mathbf Z=(XS-SX-S^2)\mathbf V\), where
+\(\mathbf V=EK-u\). The terminal's zero pure-kernel coefficient
+makes \(\mathbf W_{R_T}=0\): only a quadratic multiple of
+\(\mathbf g\) remains after correction, and its three old
+values vanish. At the first row \(C(y)V_y=\gamma Q(y)\ne0\).
+Since the terminal mean is zero there, evaluation of its
+correction gives \(0=W_{R_T,y}/V_y=B_{R_T}(y)\). Use the full
+real cover of this quadratic; its leading coefficient separates
+on every retained old/\(T\) box.
+
+The third non-old label \(w\) is determined from \(y,T\) by
+\[
+ w=\frac{\mathcal M(XQ(X-T)(X-y))}{\mathcal M(Q(X-T)(X-y))}.
+\]
+Indeed scalar exactness gives \(\mathcal M(B_6)=0\), and the
+denominator is \(D_w\), nonzero in the chart and separated
+in the replay. The six labels are now enclosed, with all
+pairwise differences separated. Write
+\(D_x=\mathcal M(B_6/(X-x))\) and
+\(\lambda=K(\tau)D_\tau\) by the mask condition. The actual
+second live label \(z\) is one of the two unmasked old labels
+or \(w\); \(T,\tau\) are last and \(y\) is first.
+
+Use the actual length-four primitive \(S(X\mathbf V)\), whose
+model is \(R_X=J(XK)\). At \(y\) its corrected value is
+\((y+B_{R_X}(y))V_y\). Thus the corrected mean is
+\(-p_X(y)\mathbf Z\), where \(p_X(y)=y+B_{R_X}(y)\) and
+\(Z_y=-V_y\ne0\). At the actual second row, the only
+possible earlier strict tap contributes
+\(\delta=S_{zy}V_y=\gamma Q(z)-C(z)V_z\), by the paid
+\(S\mathbf V\) row. The mean of the primitive there is
+\(zV_z+y\delta\), and \(Z_z=(z-y-2)\delta-V_z\).
+Multiplying the corrected comparison by \(D_z\) gives
+\[
+ zV^h+y\delta^h-D_zR_X(z)+\lambda F_{R_X}(z)
+ +p_X(y)\bigl((z-y-2)\delta^h-V^h\bigr)=0,\qquad
+ V^h=D_zK(z)-\lambda,\quad
+ \delta^h=\gamma D_zQ(z)-C(z)V^h .
+\]
+This is a necessary relation for the physical second row.
+It needs no division by a tap, second response, or model
+value at \(z\).
+
+| Old family | Mask \(\tau\) | Old/\(T\) boxes | First-clock boxes | Second-row cuts | Margin \(>\) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Affine | \(1,a,b\), respectively | \(4,6,6\) | \(6,12,12\) | \(18,36,36\) | \(2^{-2},2^{-19},2^{-4}\) |
+| Complementary | \(1,a,b\), respectively | \(8,6,6\) | \(16,12,12\) | \(48,36,36\) | \(2^{-7},2^{-11},2^{-11}\) |
+
+All 210 second-row cuts separate over the 70 first-clock boxes.
+The replay uses directed real interval covers, without a clock
+proximity filter or a premise on the tap. Run the existing
+`sdirk16-nonsparse-old-terminal-off-mask.py` with
+`--fresh-terminal-penultimate-mask`. Its old default and
+its off-\(\tau\) mode are unchanged.
+
+**Scope of the union.** With \(T\) non-old, the
+[neither-endpoint-old theorem](SDIRK16-NONZERO-MEAN-NO-EARLY-KERNEL.md)
+already excludes a non-old \(\tau\). For old \(\tau\), the
+preceding and present arguments exclude a sole mask off or
+at \(\tau\), respectively. The shared mean rank permits at
+most one mask. Thus no positive mask inventory survives a
+non-old terminal in this fixed-head chart. This conclusion
+does not exclude the zero-mask chart with an old penultimate
+or improve the unrestricted width bound.
+
 ## Old penultimate mask after two non-old first labels
 
 Keep the fixed-head real ordinary order-ten causal physical

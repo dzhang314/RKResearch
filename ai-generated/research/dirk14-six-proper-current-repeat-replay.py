@@ -1049,3 +1049,58 @@ if '--physical-nine-closure' in __import__('sys').argv[1:]:
             assert (sig_lead,dep_units,dep_count,dep_prod)==(
                 39386,[72149,24632],[4320,10800],[37736,7661])
             print("dependent square fixed profiles",p,sig_lead,dep_units,dep_count,dep_prod)
+
+
+# Optional physical-ten off-doubles gates, using the unchanged exterior helper.
+if '--physical-ten-off-doubles' in __import__('sys').argv[1:]:
+    from itertools import combinations
+    shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+    for p, S, old_a_expected, delta_expected in (
+        (1237, [184,435,507,731,803,1054], [333,404,1013], [405,968,1060]),
+        (100279, [26138,39768,49844,50436,60512,74142],
+         [73153,8017,88659], [100201,5671,76729]),
+    ):
+        inv, _, ev, card, J, det, _, _ = shared['helpers'](p,S)
+        one, two, zero_diag = [], [], []
+        for a in S:
+            D = [x for x in S if x != a]
+            L = {x: card([0,*S],x) for x in S}
+            w = {x: J(L[x],a) for x in S}
+            dp = {x: prod(x-y for y in S if y != x) % p for x in S}
+            assert all(w.values()) and all(dp.values())
+            def fit(mask, d, j=0):
+                return [sum(prod(x-t for t in mask)*x**j*d[x]*L[x][k]
+                            for x in d) % p for k in range(7)]
+            K = {x: (x-a)*inv(w[x]*dp[x]) % p for x in D}
+            for t in D:
+                jt = J(fit((t,),K),t)
+                rho = sum((x-t)*K[x]*inv(x*dp[x]) for x in D) % p
+                assert jt and rho, (p,a,t)
+                one.append((jt,rho))
+            for t,u in combinations(D,2):
+                pol = [fit((t,u),K,j) for j in range(2)]
+                E = det([[J(v,x) for v in pol] for x in (t,u)])
+                assert E, (p,a,t,u)
+                two.append(E)
+                B = [x for x in S if x not in (t,u)]
+                g = {x: inv(x*w[x]*dp[x]*prod(x-y for y in B if y != x)) for x in B}
+                L0,L1 = [sum(x**j*g[x] for x in B) % p for j in range(2)]
+                M = lambda x: (L1-L0*x) % p
+                assert L0 and M(a)
+                d = {x: M(x)*inv(w[x]*dp[x]) % p for x in B}
+                P = fit((t,u),d)
+                assert not P[-1]
+                P = P[:-1]
+                JP = [0]+[z*inv(k+1) % p for k,z in enumerate(P)]
+                assert not J(P,a)
+                f = lambda x: (x-a)*ev(P,x) % p
+                E = det([[f(x),x*f(x),ev(JP,x),x*ev(JP,x),J(JP,x)] for x in D])
+                assert E, (p,a,t,u)
+                zero_diag.append((L0,M(a),E))
+        counts = [len(one),len(two)]
+        products = [prod(x[j] for x in one) % p for j in range(2)] + [prod(two) % p]
+        zero_products = [prod(x[j] for x in zero_diag) % p for j in range(3)]
+        assert counts == [30,60] and products == old_a_expected
+        assert len(zero_diag) == 60 and zero_products == delta_expected
+        print("six-proper physical-ten silent old-a off-doubles:", p, counts, products)
+        print("six-proper physical-ten off-doubles zero-diagonal:", p, len(zero_diag), zero_products)

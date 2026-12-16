@@ -11906,4 +11906,102 @@ uses only the unchanged §18.1/§18.5 guards (in particular the
 existing \(Jp(t),R(a)\) products \(739,987\)), with no new roles.
 
 The sole-\(a\) zero cubic cofactor, the one-other-repeat zero-pool
-branches, and the \(t^2u^2\) inventory are not excluded here.
+branches, and the \(t^2u^2\) inventory are not treated by this test.
+
+### 18.12. Two off-current doubles at physical ten
+
+Keep §18.11 with strict multiplicities \(t^2u^2\) and \(M\ne0\).
+There is one old \(a\)-row and the live current \(a\)-row.
+We exclude (i) a zero old \(a\)-cube, and (ii) \(\kappa\ne0\)
+with both off-current pairs unequal and actual current diagonal
+\(\delta=A_{10,10}=0\). In particular \(\kappa=0,\delta\ne0\)
+falls under (i): the old raw \(a\)-tap of \(\mathfrak w\) is
+\(-\delta^2\) by its zero pool, and the paid
+\(\mathfrak w(C-t)(C-u)d=0\) isolates that old cube.
+
+**The old \(a\)-cube is zero.** Now \(M=\eta(X-a)\), \(\eta\ne0\),
+so each of the five labels \(D=S\setminus\{a\}\) has an active
+cube. At a fibre with a constant cube its value is
+\(\eta K(x)\), \(K(x)=(x-a)/(\omega_xP'(x))\).
+At least one of the two doubled pairs must be unequal; otherwise
+the genuine \(\beta(d\odot d)=0\) is the forbidden §18.1
+masked square. Let \(T\) be their set of unequal labels.
+
+For one such label use \(j=0\), and for two use \(j=0,1\).
+Set \(q_j=X^j\prod_{\tau\in T}(X-\tau)\); the degree-six fit
+\(p_j\) of \(q_j(C)d\) has zero at \(0,a,T\) and values
+\(q_j(x)\eta K(x)\) elsewhere. This matches the original ten
+physical rows, so the compensated seventh
+\(z_j=A(p_j(C)\mathbf1-q_j(C)d)-(Jp_j)(C)\mathbf1\)
+has scalar prefix reads \(-Jp_j(c_i)\).
+In a relation with \(d\mathcal P_4\), the unequal old
+\(d\)-reads at each \(\tau\) kill the quartic multiplier there
+and thus test the \(z_j\)-coefficients directly. The
+\(Jp_j(\tau)\) matrix is nonsingular (a scalar if \(|T|=1\)).
+With the five independent cubic multiples this gives
+\(5+|T|\) independent state-constant sevenths.
+
+If \(|T|=2\), the whole seventh now reads only the nine actual
+\((c_i,d_i)\) states. The sixth already spans those state functions
+by scalar cardinals and \(d\mathcal P_1\), so the causal crop
+plateaus, impossible by full \(E_{11}^+\). If \(|T|=1\), the
+sixth already spans the eight state functions. There is at most
+one seventh direction outside; if any sixth goes outside,
+the same rank-nine plateau results.
+
+Otherwise write \(T=\{t\}\). The two-dimensional row space \(W\)
+of zero-sum taps on the two equal pairs \(a,u\) annihilates
+the whole sixth crop. For \(v\in W\), the actual \(\ell=vA\)
+kills \(E_5^+\), so its scalar pools are \(\rho/H'\).
+The true \(\ell(C-t)d=0\) is
+\(\rho\eta\sum_{x\in D}(x-t)K(x)/H'(x)=0\); the old-\(a\)
+scalar guard of §18.6 gives \(\rho=0\). Then \(\ell d=0\)
+kills both raw \(t\)-taps (all other paired contributions are
+equal-cube). Thus \(\ell\in W\), which is also invariant under
+\(C\). The physical rows in \(W\) kill the seed and hence all
+forward words, again impossible.
+
+**Both off-current contrasts with \(\kappa\ne0,\delta=0\).**
+Put \(q=(X-t)(X-u)\), \(B=S\setminus\{t,u\}\) (includes \(a\)).
+At \(\delta=0\) all four strict singleton cubes are
+\(d_x=M(x)/(\omega_xP'(x))\). Fit \(p\in\mathcal P_6\) to
+\(q(C)d\) on the **strict** prefix; \(p\) has value \(q(x)d_x\)
+on \(B\), zero at \(0,t,u\). The potentially nonzero current
+mismatch \(p(a)\) is invisible to \(\mathfrak w_{10}=\delta^2=0\).
+The genuine \(\mathfrak w q(C)d=0\) makes \([X^6]p=0\):
+\(M\) is a nonzero multiple of \(L_1-L_0X\) with
+\[
+ L_j=\sum_{x\in B}x^j/[\omega_x H'(x)P_B'(x)] .
+\]
+Here the exact \(L_0,M(a)\) guards earn an active old \(a\)-cube,
+so there are three actual contrasts.
+
+The true \(V=p(C)\mathbf1-q(C)d\in E_5^+\) is zero strictly
+before ten and its advance has current read \(\delta V_{10}=0\).
+The actual \(z=AV-(Jp)(C)\mathbf1\in F_6^+\) then pays all
+five scalar-prefix sevenths
+\[
+\begin{array}{c|ccccc}
+\text{column}&(C-a)q(C)d&C(C-a)q(C)d&z&Cz&Az+\Delta^+(Jp)\\
+\text{read}&(X-a)p&X(X-a)p&-Jp&-XJp&-J^2p .
+\end{array}
+\]
+In the first two the clock mask removes the current mismatch.
+For the last use \(\deg Jp\le6\) and actual zero prefix of
+\(z+(Jp)(C)\mathbf1\). These five reads are independent on
+\(D\) by the exact determinant. Yet \(d\mathcal P_2\) already
+gives three independent physical contrasts in the seventh,
+so its scalar-prefix part has rank at most four. This is the
+contradiction.
+
+Use the unchanged shared helper with the new
+[off-doubles replay mode](dirk14-six-proper-current-repeat-replay.py)
+\(\texttt{--physical-ten-off-doubles}\). The first argument's
+30/60 roles have products \([333,404,1013]\) at 1237 and
+\([73153,8017,88659]\) at 100279 (one primitive, scalar guard,
+and two-primitive determinant). The second argument's sixty
+roles give \(L_0,M(a)\), and the five-read determinant products
+\([405,968,1060]\), \([100201,5671,76729]\).
+All are on the usual monic split-place lift of §13.
+The genuinely three-contrast \(\delta\ne0\) case, all \(M=0\)
+cases, and any other unlisted branch remain open here.

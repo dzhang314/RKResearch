@@ -966,3 +966,164 @@ This is infeasible in the original equations: \(D=0\)
 but \(N=8/33\ne0\). Thus both fresh fifth options fail.
 
 Together the two reflection-pair selections exhaust the equal-endpoint-weight repeated-third case. The distinct-fourth and unequal-endpoint-weight cases remain open.
+
+### Symmetric weights with a distinct fourth
+
+Keep the same equal-weight paired comparison, and write \(a,b,c,d\)
+for the first four distinct seeded physical clocks, normalized as
+\(1,r,s,\delta\) by \(a\ne0\). The critical case \(s=1/2\) is impossible.
+The noncritical case is also impossible: first exclude first-clock
+mirrors and two complete reflection pairs, then the remaining
+one-pair arrangements below.
+
+The centered pencil may be written
+\[
+ (231+66\ell)t^6+(-315-60\ell)t^4+(105+10\ell)t^2-5 .
+\]
+Its monic middle coefficients are \(-10/11+21C_0\) and
+\(5/33-14C_0\), where \(C_0\) is the constant term. All proper
+active labels avoid \(D_5\) roots (since \(L_6,D_5\) are coprime)
+and the centered zero. Use the true preterminal model
+\(T(X)=XD_5(aX)\), not the endpoint pencil.
+
+**Noncritical.** Put \(Q=6r^2-15r+10>0,\ k=r^3Q\),
+\(\Sigma=s+\delta,\Pi=s\delta,\nu=T'(r)-kT'(1)\).
+The actual first interchange secant and the
+[true terminal functional](../ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#noncritical-distinct-fourth-in-the-six-label-non-lobatto-pencil)
+give
+\[
+ k(\Pi-\Sigma+1)+r^2(\Pi-r\Sigma+r^2)=0,\qquad
+ r^2\Pi\nu+k(r-1)^2(\Pi-\Sigma+1)=0 .
+\]
+Thus with \(v=\nu/(r-1)\) and \(D_0=(Q+1)v+Q(r-1)^2\),
+\[
+ D_0\Pi=rQ(r-1)^2\ne0,\qquad
+ D_0\Sigma=(Q+r)v+(1+r)Q(r-1)^2 .
+\]
+There are three short one-variable tests.
+
+* If \(a,b\) and \(c,d\) are mirrors, \(a=1/(1+r)\),
+  \(\Sigma=1+r\); the secant reduces to \(rQ+1=0\) because the
+  two distinct pairs have different products. The terminal equation
+  gives \(\Pi=-r(r-1)^2/(\nu-(r-1)^2)\), with nonzero denominator.
+  The square \(1-4a^2\Pi\) must satisfy the centered pencil cubic
+  in \(t^2\) with \(\ell=-L_6(a)/((2a-1)D_5(a))\).
+  The two exact numerators have degrees 3 and 32, gcd one.
+* If \(a,b\) mirror but \(c,d\) do not, put
+  \(\sigma=2a\Sigma-2,\ \pi=4a^2\Pi-2a\Sigma+1,\ x_0=(2a-1)^2\).
+  The complete centered hull is
+  \((t^2-x_0)(t^4+(2\pi-\sigma^2)t^2+\pi^2)\).
+  Matching its middle coefficients gives two rational equations
+  in \(r\), using only the nonzero scales \(D_0,1+r\).
+  Their exact numerator degrees are 26,26, gcd one.
+* If \(a,b\) do not mirror in two complete pairs, the other clocks
+  are \(1-a,1-b\). Cancel \(1-a-b\ne0\) from the secant to obtain
+  \(a=(rQ+1)/(2r(Q+1))\). Clear the terminal equation and equality
+  of \(\ell\) at \(a,b\) using the homogeneous scales
+  \(W=2r(Q+1), U=rQ+1, U_2=rU\). Their exact numerators of degrees
+  29,42 have gcd \(r^6(r-1)\) up to scalar, impossible.
+
+**Critical.** Physically \(c=a/2\). The true Hermite defect
+\(v_0=F(c)-w\) vanishes through the fourth since \(F'\) is zero
+at the three predecessor labels and at zero. Thus \(F,XF,JF,T\)
+are the readings of four true sixth pures there (for \(JF\)
+subtract \(\mathcal Bv_0\), which is zero through the fourth).
+Their four-read determinant is zero.
+
+If \(a,c\) are from different pairs, equality of the centered
+pencil parameter gives the numerator
+\[
+ L_6(a)(a-1)D_5(a/2)-L_6(a/2)(2a-1)D_5(a)=0 .
+\]
+It has degree ten; the factors \(a,3a-2\) are forbidden here.
+If the other reads are the two fixed mates \(1-a,1-a/2\),
+either determinant numerator of degree 17 has only the forbidden
+gcd \(3a-2\) with this condition. Otherwise at least one read
+comes from the pair still unassigned. With \(p_0=(2a-1)^2\) and
+\(p_1=(a-1)^2\) its actual centered root \(t\) satisfies
+\[
+             (1-21p_0p_1)t^2=10/11-p_0-p_1 .
+\]
+This is the original symmetric coefficient equation, with no
+division by its leading coefficient. The four ordered assignments
+of one fixed mate and one remaining read, and the assignment of
+both remaining mates, give five \(t\)-resultants of the determinant
+and this quadratic, of degrees 56,56,66,66,76 in \(a\). Each has
+exact gcd one with the guarded degree-eight condition.
+
+If \(a,c\) themselves mirror, \(a=2/3,c=1/3\) fixes the
+pencil. The remaining \(b,d\) are distinct roots of its quartic
+after removing that pair. Dividing the determinant numerator
+by the true nonzero \(d-b\), the \(d\)-resultant against that
+quartic has degree 32 in \(b\) and gcd one with the quartic.
+The [shared exact pencil replay](../erk12-seventh-phase-nonlobatto-pencil.py)
+checks these small univariate gcds and the guarded projections.
+No specialized leading-coefficient loss or ordering of numerical
+clocks is used.
+
+**Last noncritical arrangement.** The first two physical labels
+\(a,b=ar\) do not mirror, and exactly one complete reflection
+pair occurs among the four. Use \(V(X)=(XD_5(X))'\), so
+\(\nu=V(ar)-kV(a)\). The secant gives the following two forms,
+naming the last two clocks in either order in these symmetric
+equations, not permuting physical stages.
+
+* If the last two are mirrors, set \(W=rQ+1\) and
+  \(P=ar[(Q+1)-a(Q+r)]\). Their product is \(P/W\).
+  A zero \(W\) would make the secant give
+  \(\Sigma=1+r\), hence \(a+b=1\), impossible.
+  Put \(D=W,\ Z=W-4P\) and the cleared terminal equation
+  \(E=r^2P\nu+k(r-1)^2(P-aW+a^2W)=0\).
+* Otherwise let \(O=1-a\) or \(1-ar\) be the later mate.
+  Set \(W=rQ(O-a)+(O-ar)\), \(P=a[rQ(O-a)+r(O-ar)]\).
+  The other later clock is \(P/W\). A zero \(W\) would
+  force \(P=0\) in the secant, whereas then
+  \(P=a(r-1)(O-ar)\ne0\).
+  Put \(D=W^2,\ Z=(2P-W)^2\) and
+  \(E=r^2OP\nu+k(r-1)^2(O-a)(P-aW)=0\).
+
+In either form the three centered pair squares are
+\(p=(2a-1)^2,\ q=(2ar-1)^2,\ Z/D\). Comparing the two
+middle even coefficients gives
+\[
+ \begin{split}
+ (p+q-10/11)D+(1-21pq)Z&=0,\\
+ (pq-5/33)D+(p+q-14pq)Z&=0 .
+ \end{split}
+\]
+The same replay removes only factors of the true nonzero
+\(a,r,r-1,a-1,ar-1,2a-1,2ar-1,a(1+r)-1,W\).
+The three pairwise \(a\)-resultant gcds in \(r\) (last pair,
+mate of first, mate of second) are, up to scalar,
+\[
+ r^{10}(3r^2-7r+5)^2(rQ+1),\quad
+ r^{14}(r-1)^4Q^2(12r^2-29r+21)^2,\quad
+ r^{20}(r-1)^4Q^2(6r^3-9r^2-3r+10)^2 .
+\]
+Their formal projection degrees are at most 132. The
+nonzero guards and three negative quadratic discriminants
+leave only the final cubic. It retains degree and has
+no root modulo 29, so is irreducible. Reducing the three
+**original** equations in its cubic number field gives
+\(a\)-degrees \(7,6,6\) and gcd one. Thus even the exceptional
+projected root cannot supply a finite \(a\). No leading
+degree drop is discarded.
+
+Together with the repeated-third exits, all equal-endpoint-weight
+possibilities in this rank-one constant-multiplier zero-pool
+paired comparison are excluded. This also excludes a pair of
+distinct active labels \(X,1-X\). In the centered variable
+\(t=2X-1\), the equations at \(t,-t\) make the constant
+coefficient of the affine multiplier \(\ell\) vanish:
+\(L_6\) is even, \(D_5\) is odd, and \(D_5\) is nonzero
+at either label. Writing \(\xi=\eta\tau\), the actual
+endpoint models give
+\[
+ \ell(X)=\frac{-42b_1(1-X)-\eta X}{1-42b_1}.
+\]
+The vanishing centered constant coefficient gives
+\(\eta=-42b_1\); the literal terminal read
+\(\eta(1-1/(42b_{19}))=1-42b_1\) then gives \(b_1=b_{19}\).
+Thus this comparison can only remain with unequal endpoint
+weights and no distinct reflected pair. The unrestricted
+width-19 problem remains open.

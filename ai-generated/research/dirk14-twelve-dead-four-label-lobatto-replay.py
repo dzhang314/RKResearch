@@ -237,3 +237,86 @@ print("living-origin DIRK14 reflected repeat masks:",mask_count,mask_prod)
 print("living-origin DIRK14 three-active cross/kernel:",
       cross_count,cross_prod,three_count,three_prod)
 print("living-origin DIRK14 four-active kernel:",four_count,four_prod)
+
+# Two active doubles: first three clean proper measurements.
+# Run after the shared 1237 Lobatto helpers (roots,hull,J,ev,det).
+count, product = 0, 1
+for a in roots:
+    for U in combinations([x for x in roots if x != a],3):
+        JP = J(hull([0,*U]))
+        M = [[x*(x-a)*(5*x*x-5*a*x+a*a),
+              x*(x-a)*(14*x**3-21*a*x*x+9*a*a*x-a**3),
+              ev(JP,x)] for x in U]
+        value = det(M)
+        assert value, (a,U)
+        count += 1
+        product = product*value % p
+assert (count,product) == (60,154)
+print("live-origin stage-nine two active doubles:",count,product)
+
+# Living-origin stage nine: one tripled early clock.
+# Append after the tracked split-1237 Lobatto replay.
+def stage9_trace(a,t):
+    m = [ev(J([0]*j+hull((0,a,t))),a) for j in range(4)]
+    G = [m[1]*m[3]-m[2]**2,
+         m[2]*m[1]-m[0]*m[3],
+         m[0]*m[2]-m[1]**2]
+    return lambda x:x*(x-a)*ev(G,x)%p
+
+def stage9_phi2(x,y):
+    return 2*(4*x*x-5*x*y-5*y*y)*inv(5*(x-2*y))%p
+
+trip_count, trip_res, trip_guard = 0, 1, 1
+for a,u,v,w in permutations(roots,4):
+    trace = stage9_trace(a,u)
+    uu,vv = stage9_phi2(u,v),stage9_phi2(v,u)
+    ww = (uu+(w-u)*(vv-uu)*inv(v-u))%p
+    e_v = v**3*(v-2*u)*inv(12)%p
+    Vv,Vw = trace(v),trace(w)
+    assert Vv and e_v
+    res = ((ww-u-v-w)*e_v*Vw+
+           ev(J(hull((0,u,v,w))),w)*Vv)%p
+    assert res,(a,u,v,w)
+    trip_count += 1
+    trip_res = trip_res*res%p
+    trip_guard = trip_guard*Vv%p
+assert (trip_count,trip_res,trip_guard) == (360,744,488)
+print("living-origin DIRK14 stage-nine triple:",trip_count,trip_res,trip_guard)
+
+# Living-origin stage nine: one-active proper doubles.
+# Reuse the triple's measured primitive helpers.
+pair_count, pair_prod, pair_guard = [0,0],[1,1],[1,1]
+for a,u,v,w in permutations(roots,4):
+    P = hull((0,u,v,w))
+    S = u+v+w
+    e_v = v**3*(v-2*u)*inv(12)%p
+    e_w = -e_v*w**3*(2*v-w)*inv(v**3*(v-2*w))%p
+    assert e_v and e_w
+    fu = stage9_phi2(v,u)
+    fw = (S-ev(J(P),w)*inv(e_w))%p
+    rho = 2*inv(u*(v-u)*(v-2*u))%p
+    def phi(x):
+        return (fu+(x-v)*(fw-fu)*inv(w-v))%p
+    for t,s,es in ((v,w,e_w),(w,v,e_v)):
+        V = stage9_trace(a,t)
+        Vs = V(s)
+        assert Vs
+        delta = ((phi(u)-S)*es*V(u)+ev(J(P),u)*Vs)%p
+        assert delta,(a,u,v,w,t)
+        pair_count[0] += 1
+        pair_prod[0] = pair_prod[0]*delta%p
+        pair_guard[0] = pair_guard[0]*Vs%p
+        for y in roots:
+            if y in (a,u,v,w):
+                continue
+            Q = hull((0,v,w,y))
+            delta = (ev(J(Q),y)*Vs+
+                     (phi(y)-v-w-y-rho*ev(Q,u))*es*V(y))%p
+            assert delta,(a,u,v,w,t,y)
+            pair_count[1] += 1
+            pair_prod[1] = pair_prod[1]*delta%p
+            pair_guard[1] = pair_guard[1]*Vs%p
+assert pair_count == [720,1440] and pair_prod == [597,153]
+assert pair_guard == [640,153]
+print("living-origin DIRK14 stage-nine one-active doubles:",
+      pair_count,pair_prod,pair_guard)

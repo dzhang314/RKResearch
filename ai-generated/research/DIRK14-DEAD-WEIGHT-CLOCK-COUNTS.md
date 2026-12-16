@@ -7559,3 +7559,506 @@ and the shown nonzero cardinal and primitive
 denominators. Thus at least five dead rows follow
 the second live. There are six live rows after it,
 so it is no later than physical nine, as claimed.
+
+### 16.2. Two doubled clocks with nonzero cubic reads
+
+**Exact scope.** Use the fully shared live-origin chart of §16,
+and suppose the first proper live row is physical nine. Its seven intervening dead predecessors cover the five
+shared proper labels \(\Lambda\); suppose their two excess sites
+make two distinct doubled labels, and each of those two pairs has
+a **nonzero actual forward cubic read**. This subcase is impossible.
+The case of just one cubic-active double, the proper triple,
+and all other masks are outside this result.
+
+Write \(a\) for the first proper live clock and \(\beta^{\mathsf T}\)
+for its actual forward row on the physical prefix including its
+diagonal. Use \(d=d^+\), \(P=\prod_{x\in\Lambda}(X-x)\),
+\(H=X(X-a)P\), and \(\omega_x\) for the true degree-six scalar
+cardinal weights to \(a\) on \(0,a,\Lambda\). These weights are
+nonzero at the proper/current nodes by the shared §16 guard.
+The actual ordinary tableau has \(F_7^+\) dead (literal live
+origin), so the receiver integrates actual **word** inputs
+through grade six. Set
+\(\mathfrak w=\beta^{\mathsf T}A_*-(\beta\odot(a-c))^{\mathsf T}\)
+in the actual causal prefix. Its numerical coefficient pool is
+\(\kappa/H'(x)\), where the actual last column gives
+\(\kappa=\beta_a^2H'(a)\ne0\).
+
+**Fourth reads can be cleared causally.** The same quadratic
+signed mask of §16, now including both doubled labels, forces
+the forward cubic cofactor at \(a\) to be zero. In detail,
+the four true \(\beta C^j d\) tests give five proper cubic pools
+\(\Gamma/P'(x)\). The true test \(\mathfrak w L(C)d=0\) for
+the hull \(L\) of the two doubled labels costs six input grades;
+if \(\Gamma\ne0\) it gives exactly the nonzero signed Hankel
+obstruction at the three remaining singleton labels of §16.
+Thus \(d\) is zero at all singleton proper sites; its
+origin/current reads also vanish.
+
+The two true \(\mathfrak w d,\mathfrak w C d\) tests separate
+the two doubled blocks, because their two nonzero numerical
+labels are distinct. Both \(\beta,\mathfrak w\) on each physical
+pair now annihilate its actual nonzero cubic two-vector. The
+row restrictions are therefore proportional, with factor
+\(\kappa/[\omega_xH'(x)]\) by the scalar pools. Consequently
+for any genuine forward \(f\in F_4^+\), its raw proper output
+pools admit the same effective values \(f_x\) in both rows,
+namely \(\omega_x f_x,\kappa f_x/H'(x)\).
+The paid \(\mathfrak w f,\mathfrak w Cf\) tests force the
+interpolant \(q(x)=f_x/[x(x-a)]\) on \(\Lambda\) to have
+degree at most two. The weights \(H'(x)\omega_x/P'(x)\)
+integrate degree at most four for density \(t(t-a)\) to \(a\).
+The three \(\beta C^j f\) tests, \(j=0,1,2\), give its
+orthogonality to every degree-at-most-two polynomial.
+Take the test polynomial \(q\); the definite sign in
+\(0<t<a\) makes \(q=0\). Thus all effective fourths vanish.
+In each physical pair the raw \(\beta\) row is nonzero
+(\(\omega_x\ne0\)), so its fourth read vectors are multiples
+of its cubic two-vector. All singleton fourth reads vanish.
+
+The first distinct proper \(u\) is a doubled head, with
+\(d_u=u^3/6\ne0\) by the true second primitive. The second
+distinct proper \(v\) is the other doubled head and has
+nonzero cubic: the actual fourth discrepancy of
+\(X(X-u)(X-v)\) has nonzero read at that first \(v\), by the
+true zero marked input and pinned length-two guard.
+This is impossible at a singleton or at a zero cubic
+coordinate of a fourth-proportional pair. No assumption
+about an intervening copy of \(u\) enters this argument.
+
+For each pair subtract the earlier head times the ratio
+of the later to the earlier cubic from the later physical
+coordinate, conjugate the actual primitive, and carry its
+seed. This lower triangular similarity commutes with the
+clock. It clears every \(F_4^+\) read at the later copy.
+Its new seed is nonzero: the ratio cannot be one since
+equal nonzero cubics would give \(\omega_x d_x\ne0\) at
+that pair. Normalize each new seed to one by a diagonal
+similarity. The head seeds and actual origin/current
+are unchanged. In this transformed actual word crop
+\(d\) is supported just on the two heads \(u,v\).
+The transformed \(\beta,\mathfrak w\) have zero raw head
+coefficient, because each annihilates that pair's cubic
+even after the similarity. Their geometric coefficients
+are now exactly \(\omega_x,\kappa/H'(x)\) at the clean
+later copies or the clean singleton proper sites.
+All transformations carry \(A_*,g,\beta,\mathfrak w\)
+consistently, so ordinary componentwise products are
+not assumed to commute with a shear.
+
+**A shared fifth model.** Call the five proper clean
+sites (two later copies and three singletons) the
+measurement sites. For an actual \(F_5^+\) column, let
+\(f_x\) be its read at that site's now unit seed.
+The raw head coefficients are zero, so the true
+\(\beta f,\beta Cf,\mathfrak w f\) tests depend precisely
+on these reads; all three tests cost at most six input
+grades at \(\beta\). They give
+\[
+                      f_x\in x(x-a)\operatorname{span}(Q_2(x),Q_3(x))
+                 \quad\text{as a vector on }\Lambda,
+\]
+where \(Q_2(X)=5X^2-5aX+a^2\) and
+\(Q_3(X)=14X^3-21aX^2+9a^2X-a^3\). Indeed \(\mathfrak w f=0\)
+kills the leading interpolation coefficient of
+\(f_x/[x(x-a)]\), giving degree at most three.
+The other two tests impose orthogonality to \(1,X\)
+for density \(t(t-a)\) by the true cardinal weights,
+which integrate the relevant products through degree four.
+This has a two-dimensional solution space by
+definiteness and the two displayed independent
+orthogonal polynomials (check the integrals after scaling
+\(t=ax\)). The assertion holds for any genuine fifth
+column, whether or not its reads at the heads vanish.
+
+Take the first three of the five measurement sites
+in physical chronology, with distinct proper labels
+\(U\). Put \(p_U(X)=X\prod_{x\in U}(X-x)\).
+All physical inputs up to the last selected site
+have seeded clocks among \(0,U\), except possibly
+the two dirty heads at \(u,v\). Thus on this whole
+causal prefix \(p_U(C)g=(\alpha+\gamma C)d\):
+match the two genuine nonzero head cubics and all
+other entries are zero. This also holds at every
+selected current diagonal. At the three selected
+sites \(Ad=0\) by fourth cleanness, while
+\(\Delta^+(p_U)=\Delta^+(X^4)\) there because \(p_U\)
+is monic and all lower scalar discrepancies vanish.
+Consequently \(Jp_U\) on \(U\) is the restriction
+of the genuine fifth \(\gamma A C d-\Delta^+(X^4)\).
+It must lie in the two-dimensional measurement shape
+just obtained. This argument covers any ordering of
+the two copies and three singletons without a
+case enumeration of their physical rows.
+
+The exact split-1237 check rules this out: the \(3\times3\)
+matrix with rows
+\[
+ [\,x(x-a)Q_2(x),\ x(x-a)Q_3(x),\ Jp_U(x)\,],
+ \qquad x\in U,
+\]
+has nonzero determinant on all six proper choices of
+\(a\) and ten unordered triples of the remaining five
+roots. Its 60 nonzero factors give product 154.
+Only the polynomial integration denominators through
+five enter this check. The monic ordered-root lift of
+§13 applies; ordering the chosen triple only changes
+determinant sign. No division by an actual raw head
+tap or an uncontrolled modular coincidence is used.
+
+### 16.3. One tripled early clock
+
+**Scope.** Real width-twenty ordinary order fourteen, twelve zero
+output weights, \(m=e=5\) fully shared dead labels, and live literal
+forward origin. Suppose the first proper live row is physical
+nine. We exclude the
+inventory in which its seven dead predecessors cover the five
+proper shared labels with one label tripled, the others singleton.
+The proof does not use the later crop. Doubled pairs are separate.
+
+Use the actual receiver notation of §16: \(a,\beta,\mathfrak w\),
+the proper labels \(\Lambda\), \(P=\prod_{\Lambda}(X-x)\),
+\(H=X(X-a)P\), and nonzero pooled scalar taps \(\omega_x\).
+At that row every word input through grade six is paid. The same
+is true for an ordinary rooted grade-six profile: the tight-border
+word and rooted pure spaces agree through grades six and seven
+(DIRK-EVEN-TIGHT-BORDERS, “Terminal output for ordinary rooted
+order”), and \(F_7^+\) is dead in this live-literal-origin chart
+(§13.2). In particular \(\beta d^2=0\) is genuine for
+\(d=\Delta^+(X^2)\) because the componentwise rooted square lies
+in \(F_6^+\). This square is used only before any projection.
+We write \(e=\Delta^+(X^3)\).
+
+Mask the tripled label and one other proper label with the
+quadratic signed Gram test of §16. It forces the actual forward
+cubic pools at \(a\) to be zero: all unmasked proper labels are
+singletons. Hence \(d\) on the prefix is zero outside the triple,
+whose label must be the first proper clock \(u\), since its
+first actual cubic is \(d_u=u^3/6\ne0\). Put
+\(B=\Lambda\setminus\{u\}\); write \(v,w\) for the first and
+second distinct labels in \(B\) in physical chronology.
+
+**Fourth trace with at most one unaligned fibre.** For every
+actual \(f\in F_4^+\), its reads at \(x\in B\) are proportional
+as a vector to \(V(x)=x(x-a)G(x)\), where \(G\) is a nonzero
+quadratic orthogonal to \(1,X\) for \(t(t-a)(t-u)\,dt\) on
+\([0,a]\). Indeed, \(\mathfrak w(C-u)f=0\) is paid at input
+grade six and removes the entire \(u\)-fibre. Thus the
+interpolant of \(q_x=f_x/[x(x-a)]\) on \(B\) has degree at
+most two, since \((x-u)/P'(x)=1/P_B'(x)\).
+The tests \(\beta(C-u)f,\beta C(C-u)f\) give the two stated
+orthogonalities using the degree-four quadrature for
+\(t(t-a)\) in §16. No individual triple tap is used here.
+
+The quadratic and all \(V(x)\) on \(B\) are nonzero.
+To see the precise guard, scale \(t=az\). The four moments
+\(5\int_0^1 z^{1+j}(z-1)(z-u/a)\,dz\), \(0\le j\le3\),
+reduce modulo a place at 5 to \(0,1,-2,1\); all proper
+clock ratios reduce to one by §16. Taking the cross-product
+of the two rows of these scaled moments gives the quadratic
+coefficients with residues \(2,3,4\) in ascending order.
+In particular its value at each proper \(x/a\) is \(4\)
+modulo that place. This proves rank two of the moment rows
+and the necessary nonzero reads, without dividing by a
+colliding clock difference.
+
+If both extra \(u\)-copies precede \(w\), then
+\(f=\Delta^+(X(X-u)(X-v))=e-(u+v)d\) has the same read on
+all three actual \(u\)'s, since its marked input is zero
+through them. Hence its raw \(\beta,\mathfrak w\) pools
+are aligned on every proper label. The full five-label
+fourth signed Gram of §16 kills every effective read,
+contradicting \(f_v=v^3(v-2u)/12\ne0\) by the actual
+zero marked input and the §13 length-two guard.
+
+If both copies follow \(w\), the first proper rows are
+\(u,v,w\) with no extra physical donor before them, and
+\(d_v=d_w=0\). Scalar cardinal row evaluation gives
+\[
+ e_v=v^3(v-2u)/12,\quad
+ A_{vu}=-\frac{v^3}{6u(u-v)},\quad
+ A_{wu}=\frac{w^3(2v-w)/12+e_w}{u(u-v)(u-w)}.
+\]
+The shared fourth trace for \(e,Ad\) gives
+\(A_{wu}e_v=A_{vu}e_w\) (their only available cubic is
+\(d_u\)); clearing yields
+\(w^3(2v-w)e_v+v^3(v-2w)e_w=0\).
+Substitute \(e_x\propto V(x)\), with nonzero scale from
+\(e_v\). This is the comparator of §15.33 with \(G\) in
+place of its quadratic: for
+\[
+ K(x,y)=x^2(x-2y)(y-a)G(y)-y^2(y-2x)(x-a)G(x)
+\]
+the exact quotient by \(x-y\) reduces at \(x=y=a\) to
+\(a^3G(a)\), a unit with the normalization above. Again
+no division by a colliding residue is needed.
+
+**One copy before \(w\).** If its cubic equals the first
+\(D=u^3/6\), the third cubic \(D'\) cannot equal \(D\)
+because \(\beta d=0\) and \(\omega_u\ne0\). If \(D'\ne0\)
+then \(\beta d=\beta d^2=0\) imply that the aggregate tap
+on the first two and the tap on the third are both zero,
+again impossible. Thus \(D'=0\) and the first two taps
+sum to zero, in each of \(\beta,\mathfrak w\), using also
+\(\mathfrak w d=0\). The first two \(e\)-reads agree:
+\(e-(u+v)d\) is constant there by its zero marked input.
+The full five-label fourth Gram applied to \(e\) now
+gives \(e_v=0\), contrary to the same length-two guard.
+If the copy came before \(v\) its cubic would equal \(D\)
+by \(Ac=c^2/2\) on the only available nonzero clock \(u\).
+The remaining initial physical order is therefore
+\(0,u,v,u,w\), with two different actual \(u\)-cubics.
+Moreover \(\beta,\mathfrak w\) are independent on the
+\(u\)-triple: proportionality would give aligned pools
+for every fourth, and the same Gram would kill the
+nonzero \(e_v\). Their common triple kernel is the
+actual line spanned by \(d\).
+
+**Fifth-rank mask.** The \(F_5^+\) traces on \(B\) are in
+\[
+ {\cal W}=\{f:\sum_{x\in B}(x-u)\omega_x f_x=0\}
+\]
+by the paid \(\beta(C-u)f\) test. If they filled this
+three-dimensional hyperplane, the \(F_6^+\) trace on \(B\)
+would be four-dimensional: it contains \({\cal W}+X{\cal W}\),
+and \({\cal W}\) is not diagonal-invariant since its defining
+row is nonzero on each of four distinct clocks. The tight
+\(f_6^+=5\) then makes the kernel of this trace on the actual
+prefix precisely \(\mathbb R d\), a clock eigenline there.
+
+Choose a true \(F_5^+\) read with singleton profile
+\(h_x=1/[\omega_x P'(x)]\). It and its next two clock shifts
+have singleton profiles in \({\cal W}\) by the four-node
+barycentric identities through degree two. First \(Ch\)
+is a true sixth read; replace it on the prefix by a fifth
+read with the same singleton profile, and its difference
+lies in \(\mathbb R d\). Advance this fifth lift to grade
+six and repeat, using the clock eigenline, so \(C^2h\)
+also has a genuine fifth lift on the prefix. Therefore
+\(\mathfrak w(C-u)(C-\nu)h=0\) is paid, for any
+\(\nu\in B\). This erases the whole triple and the chosen
+singleton and is exactly the excluded three-singleton
+quadratic mask of §16. Thus the fifth trace on \(B\) has
+rank at most two. It is spanned by the actual \(e,Ce\)
+reads, which are independent by the fourth trace above.
+A fifth column with zero singleton reads is supported at
+\(u\) on the prefix, and the true \(\beta,\mathfrak w\)
+tests put it in their common line \(\mathbb R d\).
+Consequently the whole actual fifth prefix is
+\(\operatorname{span}(d,e,Ce)\).
+
+In particular \(h=\Delta^+(X^4)=\phi(C)e+n d\) on the
+prefix, with \(\phi\) affine. On the available clock set
+\(0,u,v\), the input identity
+\[
+ X^4=(u^2+uv+v^2)X^2-uv(u+v)X
+\]
+holds. At the two early \(u\)'s, the differences of \(h\)
+and \(e\) are \(u^2+uv+v^2\) and \(u+v\) times their
+nonzero \(d\) difference. Eliminating \(n\) from the first
+read \(h_u=3u^5/10,\ e_u=u^4/4,\ d_u=u^3/6\) gives
+\[
+ \phi(u)=\frac{2(4u^2-5uv-5v^2)}{5(u-2v)},\qquad
+ \phi(v)=\frac{2(4v^2-5uv-5u^2)}{5(v-2u)}.
+\]
+The latter uses the actual first \(v\), with \(d_v=0\)
+and the same input identity. Both length-two denominators
+are guarded. At \(w\), the true marked input for
+\(p=X(X-u)(X-v)(X-w)\) is zero through that row, including
+the repeated earlier \(u\) and the current diagonal.
+As \(d_w=0\), this gives
+\[
+       (\phi(w)-u-v-w)e_w=-Jp(w),\qquad
+       e_w=e_v\,V(w)/V(v).
+\]
+The appended exact split-1237 check is only this final
+residual after multiplication by \(V(v)\), with \(G\)
+from the cross-moments on \([0,a]\) rather than the
+equivalent scaled normalization. It checks 360 ordered
+distinct proper \(a,u,v,w\) roles, residual product 744
+and \(V(v)\) guard product 488. The shared monic ordered
+Lobatto-root algebra of §13 lifts nonvanishing. All
+divisions are by fixed integer denominators or guarded
+proper differences and length-two factors. This finishes
+the single-tripled-fibre inventory.
+### 16.4. One doubled clock with nonzero cubic reads
+
+**Exact scope.** Use the real ordinary order-fourteen width-twenty,
+twelve-dead \(m=e=5\) chart with live literal forward origin.
+Suppose the first proper live is physical nine. This excludes
+the last early
+inventory: two distinct doubled proper labels, just one of
+which has a nonzero early forward cubic. It uses only the
+first receiver and the shared signed/quadrature replays;
+no hypothesis on reflected pools is needed.
+
+With \(a,\beta,\mathfrak w,\Lambda,P,H,\omega\) as in §16,
+the same signed quadratic mask erases both doubled labels
+and gives zero actual forward cubic pools. Write \(d,e,h\)
+for the genuine discrepancies of \(X^2,X^3,X^4\).
+The first proper \(u\) is the active doubled label since
+its physical cubic \(D=u^3/6\) is nonzero. Write \(u'\)
+for its later physical copy and \(t\) for the inactive
+doubled label. The true receiver pays \(\beta d=\beta d^2=0\)
+(the rooted grade-six square by the tight rooted border and
+§13.2), and \(\mathfrak w d=0\). All other cubic reads
+are zero, so \(d_{u'}=0\): equal nonzero cubics would
+violate \(\omega_u\ne0\), and two distinct nonzero cubics
+would force both raw \(\beta\) taps zero. Thus both rows
+\(\beta,\mathfrak w\) ignore the first \(u\) head. On the
+four proper measurement sites \(B=\Lambda\setminus\{t\}\)
+use \(u'\) for \(u\), actual singletons elsewhere.
+
+**Proportional inactive taps.** If \(\beta,\mathfrak w\)
+are proportional on the physical \(t\)-pair, the full
+five-label fourth Gram of §16 makes all effective fourths
+zero, as in the both-active proof. In particular \(u'\)
+and all singleton proper sites are fourth-clean. The
+second distinct proper row must be the \(t\)-head:
+the true fourth discrepancy of the hull of zero and the
+first two proper clocks has its pinned nonzero read there.
+The \(t\)-pair fourth trace is one-dimensional (in the
+kernel of its nonzero raw \(\beta\) row), and the \(t\)-head
+has nonzero \(e\)-read since its cubic is zero. Do the
+same causal clock-preserving shear as in the both-active
+proof on its later \(t\)-copy, with nonzero carried seed
+because equal nonzero head/copy fourths contradict
+\(\omega_t\ne0\). Both raw \(t\)-head taps become zero;
+normalize the carried seed. No rooted product is used
+after this transformation. There is a genuine fourth
+\(z=e-(e_{\text{first }u}/D)d\) supported just at the
+\(t\)-head, while \(d\) is supported just at the \(u\)-head.
+For the first three clean measurements the degree-four
+hull input \(p_U(C)g\) is therefore a combination
+\(\alpha d+\gamma z\) through the selected rows,
+including their actual current diagonals. The same fifth
+identity \(Jp_U=\gamma Az-h\) on \(U\) (the \(Ad\)-read
+is zero) gives the same two-polynomial measurement gate
+and the already checked 60 determinants. This case requires
+no additional replay.
+
+**Independent inactive taps.** Here we use the same fourth
+trace and fifth-rank mask as for the triple, replacing the
+single exceptional fibre \(u\) there by \(t\) and taking
+the four measurements \(B\) defined above. The actual first
+\(u\)-head is ignored by both raw rows, and the clock
+mask \(X-t\) kills both \(t\)-sites. Thus:
+* Genuine fourth measurements have the common one-dimensional
+  shape \(V_t(x)=x(x-a)G_t(x)\); \(G_t\) is the same cross-moment
+  quadratic for \(s(s-a)(s-t)\,ds\) to \(a\) and is nonzero
+  at each of the measured clocks by the same mod-5 guard.
+* The fifth measurement rank is at most two: if rank three
+  filled the weighted hyperplane from \(\beta(C-t)f=0\),
+  the sixth measurement rank would be four, with prefix
+  measurement kernel \(\mathbb R d\) by \(f_6^+=5\).
+  The barycentric profile \(1/[\omega_x P'(x)]\) and its
+  next two shifts lift to true fifths exactly as in the
+  triple proof because the kernel is a clock eigenline.
+  Then \(\mathfrak w(C-t)(C-\nu)\) on that lift for
+  \(\nu\in B\) is the impossible old signed quadratic mask.
+* A fourth or fifth with zero measurements is in the line
+  \(\mathbb R d\): the actual \(\beta,\mathfrak w\) tests
+  isolate its two \(t\)-reads, and their raw two-row
+  matrix there is invertible. At the second distinct
+  proper clock \(v\), the true \(e_v=v^3(v-2u)/12\ne0\).
+  The copy \(u'\) could not already have occurred, since
+  with only nonzero clock \(u\), \(Ac=c^2/2\) would give
+  its cubic \(D\) rather than zero. Thus \(v\) really has
+  only \(0,u,v\) available. This also proves that \(e\)
+  has nonzero measurement trace even if \(v=t\).
+
+It follows that the genuine actual prefix relations are
+\(Ad=k e+\lambda d\) and \(h=\phi(C)e+n d\), with
+\(\phi\) affine, since the independent measurement
+traces of \(e,Ce\) span the fifth reads. At every
+physical proper row other than the first \(u\),
+\[
+        A_{j,\text{first }u}=\rho e_j,\qquad
+        \rho=\frac{k}{D}=\frac{2}{u(v-u)(v-2u)}.
+\]
+The last equality follows from the true second-row
+cardinal \(X(X-v)/(u(u-v))\) at \(v\) with \(d_v=0\).
+At \(v\) the exact input identity on \(0,u,v\) gives
+\[
+ \phi(v)=T(v,u),\qquad
+ T(x,y)=\frac{2(4x^2-5xy-5y^2)}{5(x-2y)}.
+\]
+The same identity applies at any fourth-zero-cubic
+read on this short label set. All length-two factors
+are guarded by §13.
+
+Let \(w\) be the third distinct proper clock. If \(v=t\)
+and its repeat precedes \(w\), both \(t\) rows have the
+same nonzero \(e_t=t^3(t-2u)/12\) (their marked input on
+\(0,u,t\) is zero and their cubics vanish). Then \(e\)
+has aligned raw pairs in both rows, and the full five-node
+fourth Gram would force its nonzero \(t\)-read to vanish.
+In particular such a repeat cannot intervene.
+
+If \(u'\) precedes \(w\), its actual \(e\)-read is
+\(u^3(u-2v)/12\). Unless \(v=t\) this and \(e_v\) are
+both in the one-dimensional measured shape and contradict
+the exact mod-5 fourth comparator of the triple proof,
+now with \(G_t\). Thus \(v=t\). The actual short-prefix
+\(h\)-reads give \(\phi(u)=T(u,v)\) at \(u'\).
+At \(w\), \(p=X(X-u)(X-v)(X-w)\) has actual zero input
+through its row, so
+\((\phi(w)-u-v-w)e_w=-Jp(w)\).
+With \(e_w=e_{u'}V_t(w)/V_t(u)\) this is exactly the
+triple's 360-role residual with the names \(u,v\)
+interchanged. No new guard is needed.
+
+Otherwise \(w\) precedes \(u'\). Its actual scalar donor
+labels are \(0,u,v,w\) and \(u\) has its unique earlier
+head. Applying its degree-three scalar cardinal for \(u\)
+and the true \(A_{w,u}=\rho e_w\) gives, as in the triple
+fourth comparator,
+\[
+ e_w=-\frac{e_v w^3(2v-w)}{v^3(v-2w)}\ne0 .
+\]
+If both \(v,w\) were measured, the relation would be
+the already excluded fourth comparator for \(G_t\).
+Hence \(t\) is one of \(v,w\); let \(s\) be the other,
+measured one. On every actual measurement
+\(e_x=e_sV_t(x)/V_t(s)\). The same marked hull \(p\)
+at \(w\) now fixes the affine \(\phi\) by
+\(\phi(w)=u+v+w-Jp(w)/e_w\) and the known \(\phi(v)\).
+
+Let \(y\) be the fourth distinct proper clock
+(necessarily singleton). If \(u'\) comes before \(y\),
+\(p\) vanishes through its actual \(u'\)-row; with
+\(d_{u'}=0\) the required read is
+\[
+         (\phi(u)-u-v-w)e_{u'}+Jp(u)=0.
+\]
+If \(y\) comes before \(u'\), all its actual scalar
+donors have clocks \(0,u,v,w,y\); a second site at \(t\)
+does not change the hull, and there is just one site
+at \(u\) there. Take \(Q=X(X-v)(X-w)(X-y)\). Its actual
+primitive read is \(Q(u)A_{y,\text{first }u}\).
+Using \([X^3]Q=-(v+w+y)\), \(h_y=\phi(y)e_y\), and
+\(d_y=0\) gives the other required read
+\[
+        JQ(y)+(\phi(y)-v-w-y-\rho Q(u))e_y=0 .
+\]
+The short shared split-1237 replay checks both residuals
+after multiplication by \(V_t(s)\). The 720 early-copy
+and 1440 later-copy roles give products 597 and 153;
+the \(V_t(s)\) guards have products 640 and 153. All
+chosen labels are distinct proper, \(t\in\{v,w\}\),
+and \(y\) ranges over the two remaining proper choices
+after \(a,u,v,w\). The other divisions use only the
+nonzero length-two factors, guarded \(e_w\), and
+nonzero clock differences. The monic ordered-root lift
+of §13 applies. This closes the independent inactive
+pair and the last early inventory at physical nine.
+
+**Conclusion.** At a putative stage-nine receiver, §16 gives five
+proper shared clocks among seven dead predecessor stages. A single
+tripled clock is impossible by §16.3. Otherwise there are two
+doubled clocks, at least one with a nonzero cubic read (the first
+proper stage has cubic discrepancy (u^3/6)). §§16.2 and 16.4 cover
+both possibilities. Thus the first proper live row is at least
+stage ten. There are at most four later dead rows, and the actual
+reflected cubic pool is zero by §16.1. This is a necessary
+condition, not a full exclusion of the live-origin chart.

@@ -267,9 +267,13 @@ subdiagonal pivot per two-link source. At most two such sources cross
 one cut. Add the invertible block ranks on each side to get the claim.
 
 Thus \(Z\le78,L\ge39,T\ge38\) also gives the 5,752-stage bound at
-order 256. The existing rank-conditional grid proof is Lean-checked;
-the effective-link transfer is a written argument. Over a nonzero
-commutative unital ring, it suffices to have at most 78 nonunit
+linear word order 256. The field proof, including the effective-link transfer,
+is checked end to end in [the Lean audit](../lean/audit/complementary-word/AuditACWordComplementaryPath.lean)
+on Lean 4.34.1 and 4.36.0. The formal transfer uses the corrected
+Schur square \(SW^{-1}S\), where \(S\) is the Schur
+complement and \(W\) is its invertible weight. This proof does not
+formalize the stronger 5,757 below. Over a nonzero commutative
+unital ring, the written residue-field argument applies with at most 78 nonunit
 tableau diagonals, literal zeros at the named link endpoints, and
 unit intervening tableau diagonals and effective links. The same
 test then holds in a maximal residue field.

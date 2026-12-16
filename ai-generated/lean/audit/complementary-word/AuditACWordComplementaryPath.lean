@@ -2,6 +2,7 @@ module
 
 import RKCert.ReviewedNative.NonsingularACWordStageFloor
 import RKCert.ReviewedNative.Chronological.ComplementaryPath
+import RKCert.ReviewedNative.ComplementarySchurActual
 
 open RKResearch.Certified.Graded Chronological
 
@@ -135,3 +136,21 @@ private theorem order256_z78_selected_links {K : Type*} [Field K] {s : ℕ}
 
 #check @order256_z78_selected_links
 #print axioms order256_z78_selected_links
+
+/-- Effective links in the filtered zero order supply the same
+rank-conditional 5,752 path, including when the zero sites are
+separated by implicit stages. -/
+private theorem order256_z78_effective_links {K : Type*} [Field K] {s : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (ho : HasACWordOrder 256 A b) (ha : A.IsLowerTriangular) :
+    let M := Matrix.diagonal (nodes A)*A-A*Matrix.diagonal (nodes A)-A*A
+    ∀ {n : ℕ} (e : Fin n ≃o SchurZero M) (links pairs : Finset (Fin n)),
+    (∀ i ∈ links, ∃ j : Fin n, j.val=i.val+1 ∧ effectiveZeroSchurLink M (e i) (e j)≠0) →
+    (∀ i ∈ pairs, i∈links ∧ ∃ j∈links, j.val=i.val+1) →
+    (zeroDiagonalSites A Finset.univ).card≤78 → 39≤links.card → 38≤pairs.card → 5752≤s := by
+  intro M n e links pairs first second cap edges chains
+  obtain ⟨square,solo⟩ := volterra_effective_zero_links_39_42 A ha e links pairs first second cap edges chains
+  exact order256_square42_kernel39 ho ha square solo
+
+#check @order256_z78_effective_links
+#print axioms order256_z78_effective_links

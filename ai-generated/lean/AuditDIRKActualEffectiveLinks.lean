@@ -1,0 +1,33 @@
+module
+
+import RKCert.ReviewedNative.ComplementarySchur
+import RKCert.ReviewedNative.ComplementarySchurActual
+
+open RKResearch.Certified.Graded
+
+#check block_schur_kernel_projection_equivs
+#print axioms block_schur_kernel_projection_equivs
+#check ordered_rectangular_mul_toBlock_of_interval
+#print axioms ordered_rectangular_mul_toBlock_of_interval
+#check schur_weighted_square_first_two_bands
+#print axioms schur_weighted_square_first_two_bands
+#check filtered_schur_factors_toBlock_of_interval
+#print axioms filtered_schur_factors_toBlock_of_interval
+#check filtered_schur_pair_rank_on_side
+#print axioms filtered_schur_pair_rank_on_side
+#check block_schur_link_nullity_budgets
+#print axioms block_schur_link_nullity_budgets
+#check lower_triangular_filtered_link_nullity_budgets
+#print axioms lower_triangular_filtered_link_nullity_budgets
+#check lower_triangular_filtered_schur_cut_nullities
+#print axioms lower_triangular_filtered_schur_cut_nullities
+#check filteredZeroSchur_apply_eq_gap_link
+#print axioms filteredZeroSchur_apply_eq_gap_link
+#check lower_triangular_filtered_link_square_cut_budgets
+#print axioms lower_triangular_filtered_link_square_cut_budgets
+#check volterra_effective_zero_link_budgets
+#print axioms volterra_effective_zero_link_budgets
+#check volterra_effective_zero_links_39_42
+#print axioms volterra_effective_zero_links_39_42
+#check volterra_selected_link_budgets
+#print axioms volterra_selected_link_budgets

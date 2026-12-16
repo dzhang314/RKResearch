@@ -4,6 +4,8 @@ public import RKCert.ReviewedNative.NonsingularDIRKStageFloor
 public import RKCert.ReviewedNative.RowAnnihilator
 public import Mathlib.LinearAlgebra.Matrix.Rank
 import RKCert.ReviewedNative.Chronological.AugmentedCut
+import RKCert.ReviewedNative.ComplementarySchurBands
+import RKCert.ReviewedNative.ComplementarySchur
 import Mathlib.Data.Nat.Find
 import Mathlib.Order.Interval.Finset.Fin
 import Lean.Elab.Tactic.Omega
@@ -497,5 +499,121 @@ theorem volterra_linked_run_budgets
   obtain ⟨loss, paid⟩ := square t ht
   have size := count 2
   omega
+
+
+/-- A physical side keeps a two-link pivot when its selected
+source and its second successor both lie on that side. The minor
+uses the original filtered order, with no renumbering of the cut. -/
+theorem filtered_schur_pair_rank_on_side
+    {n : ℕ} (L W : Matrix (Fin n) (Fin n) K)
+    (strict : ∀ i j, i≤j → L i j=0)
+    (lower : W.IsLowerTriangular) (unit : ∀ i, W i i=1)
+    (E U : Finset (Fin n))
+    (links : ∀ i ∈ E, ∃ j : Fin n, j.val=i.val+1 ∧ L j i≠0)
+    (pairs : ∀ i ∈ U, i∈E ∧ ∃ j∈E, j.val=i.val+1)
+    (side : Fin n → Prop) [DecidablePred side]
+    (stay : ∀ i ∈ U, ∀ j : Fin n, j.val=i.val+2 → side i → side j) :
+    (U.filter side).card≤((L*W*L).toBlock side side).rank := by
+  classical
+  have edge (i : Fin n) (hi : i∈E) (j : Fin n) (adj : j.val=i.val+1) : L j i≠0 := by
+    obtain ⟨k,eq,nz⟩ := links i hi
+    exact Fin.ext (eq.trans adj.symm) ▸ nz
+  obtain ⟨sqZero,sqTap⟩ := schur_weighted_square_first_two_bands L W strict lower unit
+  have rank := rank_add_shifted_pivots (L*W*L)
+    (fun {i j} lt => sqZero i j (by have ij : i.val<j.val := lt; omega))
+    ∅ U (d := 2) ?room (Finset.disjoint_empty_left _) (by simp) ?band ?tap side stay
+  · simpa only [Finset.filter_empty,Finset.card_empty,zero_add] using rank
+  · intro i hi
+    obtain ⟨_,j,hj,ji⟩ := pairs i hi
+    obtain ⟨k,kj,_⟩ := links j hj
+    have room := k.isLt
+    omega
+  · intro i _ j k eq lo _
+    have lt : i.val<j.val := lo
+    exact sqZero k j (by omega)
+  · intro i hi k ki
+    obtain ⟨ei,j,ej,ji⟩ := pairs i hi
+    have kj : k.val=j.val+1 := by omega
+    rw [sqTap k j i kj ji]
+    exact mul_ne_zero (edge j ej k kj) (edge i ei j ji)
+
+/-- In the filtered zero order, the same ordered minors charge
+one shift for the Schur complement and two for its corrected
+square. The inverse elimination weight is unit lower triangular.
+No order conditions or link counts are inferred here. -/
+theorem filtered_schur_link_nullity_budgets
+    {n : ℕ} (L W : Matrix (Fin n) (Fin n) K)
+    (strict : ∀ i j, i≤j → L i j=0)
+    (lower : W.IsLowerTriangular) (unit : ∀ i, W i i=1)
+    (E T : Finset (Fin n))
+    (links : ∀ i ∈ E, ∃ j : Fin n, j.val=i.val+1 ∧ L j i≠0)
+    (pairs : ∀ i ∈ T, i∈E ∧ ∃ j∈E, j.val=i.val+1) :
+    finrank K L.mulVecLin.ker≤n-E.card ∧
+      finrank K (L*W*L).mulVecLin.ker≤n-T.card := by
+  classical
+  have cap (M : Matrix (Fin n) (Fin n) K) (tri : M.IsLowerTriangular)
+      (U : Finset (Fin n)) (d : ℕ) (room : ∀ i ∈ U, i.val+d<n)
+      (band : ∀ i ∈ U, ∀ j k : Fin n, k.val=i.val+d → i<j → j≤k → M k j=0)
+      (tap : ∀ i ∈ U, ∀ j : Fin n, j.val=i.val+d → M j i≠0) :
+      finrank K M.mulVecLin.ker≤n-U.card := by
+    have p := rank_add_shifted_pivots M tri ∅ U (d := d) room
+      (Finset.disjoint_empty_left _) (by simp) band tap (fun _ => True) (fun _ _ _ _ _ => trivial)
+    simp only [Finset.filter_empty,Finset.card_empty,zero_add,Finset.filter_true] at p
+    have r : U.card≤M.rank :=
+      p.trans (Matrix.rank_submatrix_le M Subtype.val Subtype.val)
+    have k := M.mulVecLin.finrank_range_add_finrank_ker
+    change M.rank+finrank K M.mulVecLin.ker=finrank K (Fin n → K) at k
+    rw [Module.finrank_fin_fun] at k
+    omega
+  have edge (i : Fin n) (hi : i∈E) (j : Fin n) (adj : j.val=i.val+1) : L j i≠0 := by
+    obtain ⟨k,eq,nz⟩ := links i hi
+    exact Fin.ext (eq.trans adj.symm) ▸ nz
+  have firstRoom (i : Fin n) (hi : i∈E) : i.val+1<n := by
+    obtain ⟨j,eq,_⟩ := links i hi
+    exact eq ▸ j.isLt
+  constructor
+  · refine cap L (fun {i j} lt => strict i j lt.le) E 1 firstRoom ?_ edge
+    intro i _ j k eq lo hi
+    have lt : i.val<j.val := lo
+    exact strict _ _ (show k.val≤j.val by omega)
+  · have p := filtered_schur_pair_rank_on_side L W strict lower unit E T links pairs
+      (fun _ => True) (fun _ _ _ _ _ => trivial)
+    simp only [Finset.filter_true] at p
+    have r : T.card≤(L*W*L).rank :=
+      p.trans (Matrix.rank_submatrix_le (L*W*L) Subtype.val Subtype.val)
+    have k := (L*W*L).mulVecLin.finrank_range_add_finrank_ker
+    change (L*W*L).rank+finrank K (L*W*L).mulVecLin.ker=finrank K (Fin n → K) at k
+    rw [Module.finrank_fin_fun] at k
+    omega
+
+/-- Compatible Schur data for one literal block pay both retained
+link budgets for the original operator. This is equally applicable
+to a whole kernel or either original cut; constructing the weighted
+Schur data for a concrete cut is a separate obligation. -/
+theorem block_schur_link_nullity_budgets
+    {U : Type*} [AddCommGroup U] [Module K U] {n : ℕ}
+    (T₀ : (U × (Fin n → K)) →ₗ[K] (U × (Fin n → K))) (D : U ≃ₗ[K] U)
+    (F : (Fin n → K) →ₗ[K] U) (E : U →ₗ[K] (Fin n → K))
+    (B : (Fin n → K) →ₗ[K] (Fin n → K))
+    (blocks : ∀ u v, T₀ (u,v)=(D u+F v,E u+B v))
+    (W : (Fin n → K) ≃ₗ[K] (Fin n → K)) (weight : ∀ v, W v=v+E (D.symm (D.symm (F v))))
+    (L Q : Matrix (Fin n) (Fin n) K)
+    (schur : L.mulVecLin=B-E.comp (D.symm.toLinearMap.comp F))
+    (inverseWeight : Q.mulVecLin=W.symm.toLinearMap)
+    (strict : ∀ i j, i≤j → L i j=0) (lower : Q.IsLowerTriangular) (unit : ∀ i, Q i i=1)
+    (links pairs : Finset (Fin n))
+    (first : ∀ i ∈ links, ∃ j : Fin n, j.val=i.val+1 ∧ L j i≠0)
+    (second : ∀ i ∈ pairs, i∈links ∧ ∃ j∈links, j.val=i.val+1) :
+    finrank K T₀.ker≤n-links.card ∧ finrank K (T₀.comp T₀).ker≤n-pairs.card := by
+  obtain ⟨⟨e,_⟩,⟨e₂,_⟩⟩ := block_schur_kernel_projection_equivs T₀ D F E B blocks W weight
+  have d₁ := e.finrank_eq
+  have d₂ := e₂.finrank_eq
+  have mul : (L*Q*L).mulVecLin=L.mulVecLin.comp (Q.mulVecLin.comp L.mulVecLin) := by
+    rw [Matrix.mulVecLin_mul,Matrix.mulVecLin_mul,LinearMap.comp_assoc]
+  rw [← schur] at d₁
+  rw [← schur,← inverseWeight,← mul] at d₂
+  obtain ⟨l,r⟩ := filtered_schur_link_nullity_budgets L Q strict lower unit links pairs first second
+  exact ⟨d₁.trans_le l,d₂.trans_le r⟩
+
 
 end RKResearch.Certified.Graded

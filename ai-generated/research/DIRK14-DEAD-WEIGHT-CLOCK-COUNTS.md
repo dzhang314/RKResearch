@@ -15866,3 +15866,52 @@ products are \([532,483,286]\) at \(1237\) and
 minors by §13 excludes these nonzero \(N\)'s before
 any candidate read is divided. This completes the
 unique-current census, not the repeated-current chart.
+
+
+### 18.35. A sole old current copy at eleven cannot be active with zero cubic pools
+
+Keep the exact real ordinary width-twenty six-proper,
+twelve-dead, live-literal-origin mask of §18. Suppose the
+first proper weighted row is physical eleven, at \(a\),
+with \(M=0\) and exactly one strict old \(a\)-site, at which
+the cubic is nonzero. This slice is impossible; silent
+or multiple strict old \(a\)'s are not covered.
+
+The old \(a\)-tap of \(\beta\) is zero by its actual
+cubic pool, so the unchanged current diagonal is
+\(\delta=\omega_a\). There are three extras off \(a\),
+giving \(1\le k\le4\) active labels including \(a\).
+For \(k\le3\) the genuine \(\mathfrak w C^jd\) tests
+separate them, so \(\mathfrak w\) also ignores the old
+\(a\) and \(\kappa=\delta^2H'(a)\). Causally concentrate
+the dirty axes and focus the passive taps. All original
+first seeds and the current are retained. The old \(a\)
+is one of \(k\) genuinely paid axes of grade at most
+\(k+2\); the strict passive carrier is exactly \(0,D\)
+with five proper measurements and \(4-k\) spares.
+
+Thus the one- and two-active tests of §18.34 apply with
+the actual old \(a\)-marked inputs compensated. Its
+invariant rows kill the old tap by the paid dirty-axis
+advance **before** calibrating the pools on \(0,D\).
+For \(k=3\), the §18.33 rank-zero, pair and last-column
+arguments use the same carrier. In its seventh argument
+\(Q=XP_D\) is no longer a zero input on the strict crop.
+Match its only nonzero marked read, at old \(a\), by
+the actual fifth axis lift \(v\). Then \(Av-\Delta Q\)
+is a true seventh with strict scalar reads \(JQ(C)g\),
+without matching the later current. The other scalar
+seventh likewise matches its old \(a\)-input by the
+paid axis. All the rank-34 tests remain unchanged.
+
+For \(k=4\), there are three active \(D\)-pairs and two
+\(D\)-singletons. Use only the raw \(\beta\) concentration:
+the three pairs and the old \(a\) give four distinct
+seed-one dirty heads with zero raw \(\beta\)-taps, and
+five proper measurements. No fourth \(\mathfrak w\)
+test is used. The local forward §16.8 proof then has
+its exact sixth rank, first-clean and copy/unpaired
+roles (840/90187, proper 720-role copies, 720/64359).
+Those roles test the actual local proper tuples without
+an omitted-receiver parameter, so they include \(a\)
+as a dirty head. No new arithmetic is needed.

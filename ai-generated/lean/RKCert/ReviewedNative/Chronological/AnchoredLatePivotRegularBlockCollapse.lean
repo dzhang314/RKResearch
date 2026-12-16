@@ -236,6 +236,204 @@ private theorem regular_kept_partition_block_zero
 
 /-- In the actual late-pivot allocation u=g−1, v=g, the original
 preceding state is a multiple of its selected invisible error.
+This uses the literal kept block and the same G, with an explicit
+signed-grade prohibition instead of a total width premise. It does
+not assert nonvanishing of the line coefficient at the late pivot. -/
+theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_at_terminal_cut
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
+    {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g)
+    (grade : ∀ k : ℤ, -(↑(2*g*g+5*g-2) : ℤ)≤k → k≤0 → (k:K)-2≠0)
+    (a b : ℕ) (ab : a≤b)
+    (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) b) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
+    finrank K (prefixErrors P.W a)=g-1 →
+    finrank K (prefixErrors P.W b)=g →
+    w∈annih (rowGraph T₀ 0 b) →
+    (∀ i : PhysicalPrefix (d+1) a, w i.val=0) →
+    w p.val≠0 →
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    let τ := algebraMap K (RatFunc K)
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    IsUnit G →
+    (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
+    Q.map τ * U.map (parameterShift (1:K))*G=T.map τ*U →
+    (∀ (u : I → K) (j : β), ((τ ∘ u) ᵥ* U) j≠0 →
+      -(↑(2*g*g+5*g-2) : ℤ)≤(((τ ∘ u) ᵥ* U) j).intDegree) →
+    let V₂ := properQuadraticLeading x U
+    let V₁ := properQuadraticFirstJet x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    IsUnit G₀ →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ i j, ((V₁+(2:K) • V₂)*G₀+V₂*G₁) i j=x i.val*V₁ i j) →
+    ∃ bc : b≤c,
+      let B := PhysicalPrefix (d+1) b
+      let u : B → K := fun i => w i.val
+      let UB := U.submatrix (physicalPrefixInclusion bc) id
+      let l : β → RatFunc K := fun j => τ ((w p.val)⁻¹)*UB p j
+      UB=vecMulVec (τ ∘ u) l := by
+  classical
+  intro T₀ C₀ e h c hc I x ha hb short cut rankA rankB invis before hp L U G Q D T τ regHead regG
+    rationalUnit pen trans lower V₂ V₁ G₀ G₁ inj unit law jet
+  have paidRank := P.first_deficient_terminal_rank_of_cut tri origin top cut
+  have bh : b≤h := by
+    have ehead := (P.first_deficient_block_of_terminal_rank tri origin top large short paidRank).2.1
+    change e g+1=h at ehead
+    rw [hb,← ehead]
+    exact (rowEnd_mono (T := T₀) (Y := C₀ ⊓ annih P.W) (Nat.sub_le g 1)).trans (Nat.le_succ _)
+  have a0 : 0<a := by rw [ha]; exact Nat.succ_pos _
+  have b0 : 0<b := a0.trans_le ab
+  have bl : b≤d+1 := hb ▸ rowEnd_le _
+  let bc := bh.trans hc
+  let B := PhysicalPrefix (d+1) b
+  let A := PhysicalPrefix (d+1) a
+  let J := PhysicalInterval (d+1) a b
+  let iB := physicalPrefixInclusion (n := d+1) bc
+  let iA := physicalPrefixInclusion (n := d+1) (ab.trans bc)
+  let f := physicalIntervalInclusion (n := d+1) (c := b) a0
+  let u : B → K := fun i => w i.val
+  let UB := U.submatrix iB id
+  let UA := U.submatrix iA id
+  let LB := (Module.finBasis K ((B → K) ⧸ prefixErrors P.W b)).equivFun
+  let LA := (Module.finBasis K ((A → K) ⧸ prefixErrors P.W a)).equivFun
+  have penCol : T.map τ*U=(RatFunc.X : RatFunc K) • (D.map τ*U) := by
+    simpa only [map_zero,add_zero] using (rationalPencil_columns_iff_matrix T D 0 U).mp pen
+  have stepB := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W bc LB L
+    U G penCol trans
+  have stepA := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W (ab.trans bc) LA L
+    U G penCol trans
+  have regB (i : B) (j : β) : (UB i j).intDegree≤0 := regHead (physicalPrefixInclusion bh i) j
+  have more : finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) := by
+    rw [rankA,rankB]
+    omega
+  obtain ⟨pJ,fp,_,full,_,comm,zeroClk⟩ :=
+    P.first_deficient_late_pivot_kept_block_at_terminal_cut origin top tri large a b ab a0 w hw p
+      ha hb short cut more invis before hp
+  subst p
+  let B' := {i : B // i≠f pJ}
+  let J' := {i : J // i≠pJ}
+  let h' := physicalLateHead ab a0 pJ
+  let f' := physicalLateBlock a0 pJ
+  let e' := physicalLateSplit ab a0 pJ
+  let π := deleteAlong u (f pJ)
+  let ι := insertWithout (K := K) (f pJ)
+  let W := prefixErrors P.W b
+  let W' := W.map π
+  let M : Matrix B B K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+  let M' := (π.comp M.mulVecLin).comp ι
+  let M₁ : Matrix A A K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+  let M₀ := ((LinearMap.funLeft K K f').comp M').comp (extendColumn h')
+  let N : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+  let N' := ((deleteAlong (u ∘ f) pJ).comp N.mulVecLin).comp (insertWithout pJ)
+  let x' : B' → K := fun i => P.x i.val.val
+  let R := LinearMap.funLeft K K h'
+  have ⟨support,mapW,detect⟩ :=
+    P.first_deficient_late_pivot_kernel_supported_at_terminal_cut origin top tri large a b ab a0 w hw pJ
+      ha hb short cut rankA rankB invis before hp
+  have ⟨hd,bd⟩ := physicalLate_projected_primitive_parts ab a0 pJ P.primitiveMatrix tri u before
+  obtain ⟨C,pp,tt⟩ := P.anchored_prefix_projected_transfer_of_invisible origin top tri b0 bl w hw
+    (f pJ) invis LB (1:K) (RatFunc.X : RatFunc K) UB G stepB.1 stepB.2 hp
+  let Z := π.toMatrix'.map τ*UB
+  let Q' := (C.toLinearMap.comp W'.mkQ).toMatrix'
+  let D' := (C.toLinearMap.comp (W'.mkQ.comp M')).toMatrix'
+  let T' := (C.toLinearMap.comp (W'.mkQ.comp (LinearMap.mulLeft K x'))).toMatrix'
+  let rP := (u (f pJ))⁻¹ • (LinearMap.proj (f pJ) : (B → K) →ₗ[K] K)
+  let δ := W'.mkQ (π (fun i : B => P.x i.val*w i.val))
+  let C' := (C.toLinearMap.comp (rP.smulRight δ)).toMatrix'
+  have d0 : δ=0 := by
+    change W'.mkQ (π (fun i : B => P.x i.val*w i.val))=0
+    rw [zeroClk,map_zero]
+  have C0 : C'=0 := by
+    have eq : rP.smulRight δ=0 := by
+      apply LinearMap.ext
+      intro v
+      change rP v • δ=0
+      rw [d0,smul_zero]
+    change (C.toLinearMap.comp (rP.smulRight δ)).toMatrix'=0
+    rw [eq,LinearMap.comp_zero,map_zero]
+  have pz : T'.map τ*Z=(RatFunc.X : RatFunc K) • (D'.map τ*Z) := by
+    change T'.map τ*Z+C'.map τ*UB=(RatFunc.X : RatFunc K) • (D'.map τ*Z) at pp
+    simpa only [C0,Matrix.map_zero _ (map_zero _),Matrix.zero_mul,add_zero] using pp
+  have tz : Q'.map τ*Z.map (parameterShift (1:K))*G=T'.map τ*Z := by
+    change Q'.map τ*Z.map (parameterShift (1:K))*G=T'.map τ*Z+C'.map τ*UB at tt
+    simpa only [C0,Matrix.map_zero _ (map_zero _),Matrix.zero_mul,add_zero] using tt
+  have rowZ (i : B') (j : β) : Z i j=UB i.val j-τ (u i.val/u (f pJ))*UB (f pJ) j :=
+    deleteAlong_map_mul_apply u (f pJ) τ UB i j
+  have regZ (i : B') (j : β) : (Z i j).intDegree≤0 := by
+    rw [rowZ,sub_eq_add_neg]
+    apply rational_intDegree_add_le_of_nonneg le_rfl (regB i.val j)
+    rw [RatFunc.intDegree_neg]
+    change ((algebraMap K (RatFunc K)) (u i.val/u (f pJ))*UB (f pJ) j).intDegree≤0
+    rw [RatFunc.algebraMap_eq_C]
+    exact rational_intDegree_mul_le_of_nonneg le_rfl (RatFunc.intDegree_C _).le (regB (f pJ) j)
+  have headSame : Z.submatrix h' id=UA := by
+    ext i j
+    change Z (h' i) j=UA i j
+    rw [rowZ]
+    change UA i j-τ (w i.val/u (f pJ))*UB (f pJ) j=UA i j
+    rw [before,zero_div,map_zero,zero_mul,sub_zero]
+  have headPen (j : β) : (fun i => Z (h' i) j)∈rationalPencilKernel
+      ((LA.toLinearMap.comp (prefixClock P.x P.W a)).toMatrix')
+      ((LA.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W a)).toMatrix') 0 := by
+    have exc (i : A) : Z (h' i) j=UA i j :=
+      congrArg (fun M : Matrix A β (RatFunc K) => M i j) headSame
+    rw [show (fun i => Z (h' i) j)=(fun i => UA i j) from funext exc]
+    apply (rationalPencil_columns_iff_matrix _ _ 0 UA).mpr _ j
+    simpa only [map_zero,add_zero] using stepA.1
+  have guard (i : B') (k : ℤ) (nonpos : k≤0) (rowCap : ∀ j, Z i j=0 ∨ (Z i j).intDegree≤k)
+      (peak : ∃ j, Z i j≠0 ∧ (Z i j).intDegree=k)
+      (tiny : ∀ j, rationalGrowthBelow
+        (rationalRowShift G (Z i) j-RatFunc.C (x' i)*Z i j) (k-1)) : False := by
+    obtain ⟨j,nz,deg⟩ := peak
+    let coeff : I → K := Pi.single (iB i.val) 1-(u i.val*(u (f pJ))⁻¹) • Pi.single (iB (f pJ)) 1
+    have rowEq : (τ ∘ coeff) ᵥ* U=Z i := by
+      rw [pivot_subtracted_row_is_constant_read U iB u (f pJ) i.val]
+      funext j
+      have eq := rowZ i j
+      change UB i.val j-τ (u i.val)*(τ ((u (f pJ))⁻¹)*UB (f pJ) j)=Z i j
+      rw [eq,div_eq_mul_inv,map_mul,mul_assoc]
+    have low := lower coeff j (by rwa [rowEq])
+    rw [rowEq,deg] at low
+    have factor := grade k low nonpos
+    exact rational_clock_no_two_lower_grades _ _ _ G regG (x' i) (Z i) k rowCap
+      ⟨j,nz,deg⟩ tiny factor inj unit law jet
+  have zz := regular_kept_partition_block_zero e' x' M' M₁.mulVecLin M₀ N' W'
+    (prefixErrors P.W a) C LA Z G rationalUnit regG regZ guard hd bd mapW detect support full comm
+    pz tz headPen
+  refine ⟨bc,?_⟩
+  ext i j
+  by_cases hit : i=f pJ
+  · subst i
+    change UB (f pJ) j=τ (u (f pJ))*(τ ((u (f pJ))⁻¹)*UB (f pJ) j)
+    rw [← mul_assoc,← map_mul,mul_inv_cancel₀ hp,map_one,one_mul]
+  · let k : B' := ⟨i,hit⟩
+    have zero : Z k j=0 := congrArg (fun M : Matrix B' β (RatFunc K) => M k j) zz
+    rw [rowZ] at zero
+    change UB i j=τ (u i)*(τ ((u (f pJ))⁻¹)*UB (f pJ) j)
+    rw [← mul_assoc,← map_mul,← div_eq_mul_inv]
+    exact sub_eq_zero.mp zero
+
+/-- In the actual late-pivot allocation u=g−1, v=g, the original
+preceding state is a multiple of its selected invisible error.
 This uses the literal kept block and the same G, with the explicit
 extra endpoint unit of the terminal degree prohibition. It does
 not assert nonvanishing of the line coefficient at the late pivot. -/
@@ -291,151 +489,18 @@ theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_of_two
       let UB := U.submatrix (physicalPrefixInclusion bc) id
       let l : β → RatFunc K := fun j => τ ((w p.val)⁻¹)*UB p j
       UB=vecMulVec (τ ∘ u) l := by
-  classical
-  intro T₀ C₀ e h c hc I x ha hb short rankA rankB invis before hp L U G Q D T τ regHead regG
-    rationalUnit pen trans lower V₂ V₁ G₀ G₁ inj unit law jet
-  have bh : b≤h := by
-    have ehead := (P.first_deficient_block tri origin top (by omega : 2≤g) near short).2.1
-    change e g+1=h at ehead
-    rw [hb,← ehead]
-    exact (rowEnd_mono (T := T₀) (Y := C₀ ⊓ annih P.W) (Nat.sub_le g 1)).trans (Nat.le_succ _)
-  have a0 : 0<a := by rw [ha]; exact Nat.succ_pos _
-  have b0 : 0<b := a0.trans_le ab
-  have bl : b≤d+1 := hb ▸ rowEnd_le _
-  let bc := bh.trans hc
-  let B := PhysicalPrefix (d+1) b
-  let A := PhysicalPrefix (d+1) a
-  let J := PhysicalInterval (d+1) a b
-  let iB := physicalPrefixInclusion (n := d+1) bc
-  let iA := physicalPrefixInclusion (n := d+1) (ab.trans bc)
-  let f := physicalIntervalInclusion (n := d+1) (c := b) a0
-  let u : B → K := fun i => w i.val
-  let UB := U.submatrix iB id
-  let UA := U.submatrix iA id
-  let LB := (Module.finBasis K ((B → K) ⧸ prefixErrors P.W b)).equivFun
-  let LA := (Module.finBasis K ((A → K) ⧸ prefixErrors P.W a)).equivFun
-  have penCol : T.map τ*U=(RatFunc.X : RatFunc K) • (D.map τ*U) := by
-    simpa only [map_zero,add_zero] using (rationalPencil_columns_iff_matrix T D 0 U).mp pen
-  have stepB := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W bc LB L
-    U G penCol trans
-  have stepA := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W (ab.trans bc) LA L
-    U G penCol trans
-  have regB (i : B) (j : β) : (UB i j).intDegree≤0 := regHead (physicalPrefixInclusion bh i) j
-  have more : finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) := by
-    rw [rankA,rankB]
-    omega
-  obtain ⟨pJ,fp,_,full,_,comm,zeroClk⟩ :=
-    P.first_deficient_late_pivot_kept_block_of_two origin top tri large near a b ab a0 w hw p
-      ha hb short more invis before hp
-  subst p
-  let B' := {i : B // i≠f pJ}
-  let J' := {i : J // i≠pJ}
-  let h' := physicalLateHead ab a0 pJ
-  let f' := physicalLateBlock a0 pJ
-  let e' := physicalLateSplit ab a0 pJ
-  let π := deleteAlong u (f pJ)
-  let ι := insertWithout (K := K) (f pJ)
-  let W := prefixErrors P.W b
-  let W' := W.map π
-  let M : Matrix B B K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
-  let M' := (π.comp M.mulVecLin).comp ι
-  let M₁ : Matrix A A K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
-  let M₀ := ((LinearMap.funLeft K K f').comp M').comp (extendColumn h')
-  let N : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
-  let N' := ((deleteAlong (u ∘ f) pJ).comp N.mulVecLin).comp (insertWithout pJ)
-  let x' : B' → K := fun i => P.x i.val.val
-  let R := LinearMap.funLeft K K h'
-  have ⟨support,mapW,detect⟩ :=
-    P.first_deficient_late_pivot_kernel_supported_of_two origin top tri large near a b ab a0 w hw pJ
-      ha hb short rankA rankB invis before hp
-  have ⟨hd,bd⟩ := physicalLate_projected_primitive_parts ab a0 pJ P.primitiveMatrix tri u before
-  obtain ⟨C,pp,tt⟩ := P.anchored_prefix_projected_transfer_of_invisible origin top tri b0 bl w hw
-    (f pJ) invis LB (1:K) (RatFunc.X : RatFunc K) UB G stepB.1 stepB.2 hp
-  let Z := π.toMatrix'.map τ*UB
-  let Q' := (C.toLinearMap.comp W'.mkQ).toMatrix'
-  let D' := (C.toLinearMap.comp (W'.mkQ.comp M')).toMatrix'
-  let T' := (C.toLinearMap.comp (W'.mkQ.comp (LinearMap.mulLeft K x'))).toMatrix'
-  let rP := (u (f pJ))⁻¹ • (LinearMap.proj (f pJ) : (B → K) →ₗ[K] K)
-  let δ := W'.mkQ (π (fun i : B => P.x i.val*w i.val))
-  let C' := (C.toLinearMap.comp (rP.smulRight δ)).toMatrix'
-  have d0 : δ=0 := by
-    change W'.mkQ (π (fun i : B => P.x i.val*w i.val))=0
-    rw [zeroClk,map_zero]
-  have C0 : C'=0 := by
-    have eq : rP.smulRight δ=0 := by
-      apply LinearMap.ext
-      intro v
-      change rP v • δ=0
-      rw [d0,smul_zero]
-    change (C.toLinearMap.comp (rP.smulRight δ)).toMatrix'=0
-    rw [eq,LinearMap.comp_zero,map_zero]
-  have pz : T'.map τ*Z=(RatFunc.X : RatFunc K) • (D'.map τ*Z) := by
-    change T'.map τ*Z+C'.map τ*UB=(RatFunc.X : RatFunc K) • (D'.map τ*Z) at pp
-    simpa only [C0,Matrix.map_zero _ (map_zero _),Matrix.zero_mul,add_zero] using pp
-  have tz : Q'.map τ*Z.map (parameterShift (1:K))*G=T'.map τ*Z := by
-    change Q'.map τ*Z.map (parameterShift (1:K))*G=T'.map τ*Z+C'.map τ*UB at tt
-    simpa only [C0,Matrix.map_zero _ (map_zero _),Matrix.zero_mul,add_zero] using tt
-  have rowZ (i : B') (j : β) : Z i j=UB i.val j-τ (u i.val/u (f pJ))*UB (f pJ) j :=
-    deleteAlong_map_mul_apply u (f pJ) τ UB i j
-  have regZ (i : B') (j : β) : (Z i j).intDegree≤0 := by
-    rw [rowZ,sub_eq_add_neg]
-    apply rational_intDegree_add_le_of_nonneg le_rfl (regB i.val j)
-    rw [RatFunc.intDegree_neg]
-    change ((algebraMap K (RatFunc K)) (u i.val/u (f pJ))*UB (f pJ) j).intDegree≤0
-    rw [RatFunc.algebraMap_eq_C]
-    exact rational_intDegree_mul_le_of_nonneg le_rfl (RatFunc.intDegree_C _).le (regB (f pJ) j)
-  have headSame : Z.submatrix h' id=UA := by
-    ext i j
-    change Z (h' i) j=UA i j
-    rw [rowZ]
-    change UA i j-τ (w i.val/u (f pJ))*UB (f pJ) j=UA i j
-    rw [before,zero_div,map_zero,zero_mul,sub_zero]
-  have headPen (j : β) : (fun i => Z (h' i) j)∈rationalPencilKernel
-      ((LA.toLinearMap.comp (prefixClock P.x P.W a)).toMatrix')
-      ((LA.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W a)).toMatrix') 0 := by
-    have exc (i : A) : Z (h' i) j=UA i j :=
-      congrArg (fun M : Matrix A β (RatFunc K) => M i j) headSame
-    rw [show (fun i => Z (h' i) j)=(fun i => UA i j) from funext exc]
-    apply (rationalPencil_columns_iff_matrix _ _ 0 UA).mpr _ j
-    simpa only [map_zero,add_zero] using stepA.1
+  intro T₀ C₀ e h c hc I x ha hb short
+  have cut := (P.first_deficient_block tri origin top large near short).2.2.1
   have nd : d+1=2*g*g+5*g :=
-    ((P.anchored_rows (e := 0) tri origin top).first_deficient (by omega : 2≤g) near short).1
+    ((P.anchored_rows (e := 0) tri origin top).first_deficient large near short).1
   have posD : 0<d := by
     have prod : 0<g*g := Nat.mul_pos (by omega) (by omega)
     omega
   have pred : 2*g*g+5*g-2=d-1 := by omega
-  have guard (i : B') (k : ℤ) (nonpos : k≤0) (rowCap : ∀ j, Z i j=0 ∨ (Z i j).intDegree≤k)
-      (peak : ∃ j, Z i j≠0 ∧ (Z i j).intDegree=k)
-      (tiny : ∀ j, rationalGrowthBelow
-        (rationalRowShift G (Z i) j-RatFunc.C (x' i)*Z i j) (k-1)) : False := by
-    obtain ⟨j,nz,deg⟩ := peak
-    let coeff : I → K := Pi.single (iB i.val) 1-(u i.val*(u (f pJ))⁻¹) • Pi.single (iB (f pJ)) 1
-    have rowEq : (τ ∘ coeff) ᵥ* U=Z i := by
-      rw [pivot_subtracted_row_is_constant_read U iB u (f pJ) i.val]
-      funext j
-      have eq := rowZ i j
-      change UB i.val j-τ (u i.val)*(τ ((u (f pJ))⁻¹)*UB (f pJ) j)=Z i j
-      rw [eq,div_eq_mul_inv,map_mul,mul_assoc]
-    have low := lower coeff j (by rwa [rowEq])
-    rw [rowEq,deg,pred] at low
-    have factor := degree_two_guard posD units endUnit low nonpos
-    exact rational_clock_no_two_lower_grades _ _ _ G regG (x' i) (Z i) k rowCap
-      ⟨j,nz,deg⟩ tiny factor inj unit law jet
-  have zz := regular_kept_partition_block_zero e' x' M' M₁.mulVecLin M₀ N' W'
-    (prefixErrors P.W a) C LA Z G rationalUnit regG regZ guard hd bd mapW detect support full comm
-    pz tz headPen
-  refine ⟨bc,?_⟩
-  ext i j
-  by_cases hit : i=f pJ
-  · subst i
-    change UB (f pJ) j=τ (u (f pJ))*(τ ((u (f pJ))⁻¹)*UB (f pJ) j)
-    rw [← mul_assoc,← map_mul,mul_inv_cancel₀ hp,map_one,one_mul]
-  · let k : B' := ⟨i,hit⟩
-    have zero : Z k j=0 := congrArg (fun M : Matrix B' β (RatFunc K) => M k j) zz
-    rw [rowZ] at zero
-    change UB i j=τ (u i)*(τ ((u (f pJ))⁻¹)*UB (f pJ) j)
-    rw [← mul_assoc,← map_mul,← div_eq_mul_inv]
-    exact sub_eq_zero.mp zero
+  have grade (k : ℤ) (lo : -(↑(2*g*g+5*g-2) : ℤ)≤k) (hi : k≤0) : (k:K)-2≠0 := by
+    rw [pred] at lo
+    exact degree_two_guard posD units endUnit lo hi
+  exact P.first_deficient_late_pivot_regular_block_collapses_at_terminal_cut origin top tri large grade a b ab w hw p ha hb short cut
 
 theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]

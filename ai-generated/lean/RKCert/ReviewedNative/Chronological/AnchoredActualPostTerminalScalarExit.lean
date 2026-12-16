@@ -119,6 +119,74 @@ private theorem ResidualBand.anchored_full_paid_joint_dead_bound
 
 set_option maxHeartbeats 1600000
 
+/-- Exclude the shorter first-deficient bank with unchanged terminal
+cut and preceding head error rank g−1. This includes no deletion
+and the literal late pivot, with the same scalar collision policy. -/
+theorem ResidualBand.anchored_post_terminal_low_head_rank_no_bank
+    {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (width : d+2=2*g*g+5*g) :
+    let S := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C₀ ⊓ annih P.W
+    let e := rowEnd S Y
+    let a := e (g-2)+1
+    let c := g*g+5*g
+    rowIngress S 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
+    finrank K (prefixErrors P.W a)=g-1 →
+    let I := PhysicalPrefix (d+1) c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H : Submodule K (I → K) := D.ker ⊓ T.ker
+    ((∀ k : ℕ, 0<k → k≤2*d → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) → False := by
+  classical
+  intro S C₀ Y e a c short cut rankA I D T H policy
+  let h := g*g+3*g
+  let W := prefixErrors P.W c
+  let t := g-finrank K H
+  let L := (Module.finBasis K ((I → K) ⧸ W)).equivFun
+  let Q' := L.toLinearMap.comp W.mkQ
+  let D' := L.toLinearMap.comp D
+  let T' := L.toLinearMap.comp T
+  let τ := algebraMap K[X] (RatFunc K)
+  obtain ⟨J,ontoJ,split,r,U,_,_,_,_,_,_,_,_,_,_,_,chain,_,_,_,rankChain,
+    p,f,j,μ,_,_,μNZ,fNZ,q₂,outer,deg,head,⟨u,bezout⟩,pen,scalar,_⟩ :=
+    P.anchored_post_terminal_low_head_rank_scalar_degree anchor origin units endUnit top tri large
+      width short cut rankA
+  let A := shiftedChainPencil (t := t) Q' T' D' J
+  let E := (A.map τ).mulVecLin.ker
+  obtain ⟨V,span,last⟩ := chain
+  have pivotNZ : p j≠0 := by
+    intro z
+    change 2≤(p j).natDegree at q₂
+    rw [z,natDegree_zero] at q₂
+    omega
+  have final : V.submatrix (fun i : I => (Fin.last t,i)) id=
+      (vecMulVec (τ ∘ p) f).map (parameterShift (t:K)) := by
+    rw [last,outer]
+  obtain ⟨v,vm,line,profile⟩ := normalized_shifted_outer_kernel_line E rankChain V span
+    (fun i : I => (Fin.last t,i)) p f fNZ (t:K) j pivotNZ final
+  let F := P.anchored_rows (e := 0) tri origin top
+  have cn : c≤d+1 := cut ▸ (rowEnd_le (T := S) (Y := Y) (g+1))
+  have endRank := P.first_deficient_terminal_rank_of_cut tri origin top cut
+  obtain ⟨_,_,_,flat,_,_,_,_,_,_,_,_,_,paid,_⟩ :=
+    F.first_deficient_cuts_of_terminal_rank (by omega) endRank short
+  have hn : 0<h := by dsimp only [h]; omega
+  have hc : h≤c := by dsimp only [h,c]; omega
+  have start : e g+1=h :=
+    (P.first_deficient_block_of_terminal_rank tri origin top (by omega : 2≤g) short endRank).2.1
+  change rowLevel S Y 0 (e g+1)=rowLevel S Y 0 (e (g+1)) at flat
+  change rowIngress S 0 (e g+1) (e (g+1))=g at paid
+  rw [start,cut] at flat paid
+  have wide : c=h+2*g := by dsimp only [h,c]; omega
+  have half : 2*finrank K H≤g :=
+    P.anchored_full_paid_joint_dead_bound anchor origin units top tri hn hc cn wide flat paid.ge
+  exact P.anchored_post_terminal_debit_no_bank_of_scalar_profile anchor origin units top tri
+    large width J ontoJ L flat paid.ge half split policy p u j v μ μNZ q₂ deg head bezout pen scalar
+    (LinearMap.mem_ker.mp vm) line profile
+
 /-- At the unchanged terminal cut, the shorter first-deficient bank
 with one not-yet-visible preceding error is impossible. The same
 normalized plane supplies the cofactor's whole-chain generator,
@@ -143,61 +211,8 @@ theorem ResidualBand.anchored_post_terminal_no_deletion_no_bank
     let T := prefixClock P.x P.W c
     let H : Submodule K (I → K) := D.ker ⊓ T.ker
     ((∀ k : ℕ, 0<k → k≤2*d → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) → False := by
-  classical
   intro S C₀ Y e b c short cut rankB I D T H policy
-  let h := g*g+3*g
-  let W := prefixErrors P.W c
-  let t := g-finrank K H
-  let L := (Module.finBasis K ((I → K) ⧸ W)).equivFun
-  let Q' := L.toLinearMap.comp W.mkQ
-  let D' := L.toLinearMap.comp D
-  let T' := L.toLinearMap.comp T
-  let τ := algebraMap K[X] (RatFunc K)
-  obtain ⟨J,ontoJ,split,r,U,_,_,_,_,_,_,_,_,_,_,_,chain,_,_,_,rankChain,
-    p,f,j,μ,_,_,μNZ,fNZ,q₂,outer,deg,head,⟨u,bezout⟩,pen,scalar,_⟩ :=
-    P.anchored_post_terminal_no_deletion_scalar_degree anchor origin units endUnit top tri large
-      width short cut rankB
-  let A := shiftedChainPencil (t := t) Q' T' D' J
-  let E := (A.map τ).mulVecLin.ker
-  obtain ⟨V,span,last⟩ := chain
-  have pivotNZ : p j≠0 := by
-    intro z
-    change 2≤(p j).natDegree at q₂
-    rw [z,natDegree_zero] at q₂
-    omega
-  have final : V.submatrix (fun i : I => (Fin.last t,i)) id=
-      (vecMulVec (τ ∘ p) f).map (parameterShift (t:K)) := by
-    rw [last,outer]
-  obtain ⟨v,vm,line,profile⟩ := normalized_shifted_outer_kernel_line E rankChain V span
-    (fun i : I => (Fin.last t,i)) p f fNZ (t:K) j pivotNZ final
-  let F := P.anchored_rows (e := 0) tri origin top
-  have cn : c≤d+1 := cut ▸ (rowEnd_le (T := S) (Y := Y) (g+1))
-  have paidCut := F.paid (e (g+1)) (by simpa only [Nat.add_zero,cut] using cn)
-  change e (g+1)+0≤rowKappa S C₀ 0 (e (g+1))+(g+1) at paidCut
-  have endRank : g*g+4*g≤rowKappa S C₀ 0 (e (g+1))+1 := by
-    have k : e (g+1)=g*g+5*g := cut
-    omega
-  obtain ⟨_,pc,_,flat,_,_,_,_,_,_,_,entry,_,paid,_⟩ :=
-    F.first_deficient_cuts_of_terminal_rank (by omega) endRank short
-  have hn : 0<h := by dsimp only [h]; omega
-  have hc : h≤c := by dsimp only [h,c]; omega
-  have start : e g+1=h := by
-    have count := (P.weak_plateau_detection tri origin top (Nat.succ_pos _) pc
-      (rowEnd_le _) flat paid.ge le_rfl (pc.trans (rowEnd_le _))).2.1
-    change rowKappa S C₀ 0 (e g+1)+g+1=e g+1 at count
-    change rowKappa S C₀ 0 (e g+1)=g*g+2*g-1 at entry
-    rw [entry] at count
-    have prod : 0<g*g := Nat.mul_pos (by omega) (by omega)
-    dsimp only [h]
-    omega
-  change rowLevel S Y 0 (e g+1)=rowLevel S Y 0 (e (g+1)) at flat
-  change rowIngress S 0 (e g+1) (e (g+1))=g at paid
-  rw [start,cut] at flat paid
-  have wide : c=h+2*g := by dsimp only [h,c]; omega
-  have half : 2*finrank K H≤g :=
-    P.anchored_full_paid_joint_dead_bound anchor origin units top tri hn hc cn wide flat paid.ge
-  exact P.anchored_post_terminal_debit_no_bank_of_scalar_profile anchor origin units top tri
-    large width J ontoJ L flat paid.ge half split policy p u j v μ μNZ q₂ deg head bezout pen scalar
-    (LinearMap.mem_ker.mp vm) line profile
+  have rankA := P.anchored_post_terminal_head_rank_if_no_deletion origin top tri (by omega) short cut rankB
+  exact P.anchored_post_terminal_low_head_rank_no_bank anchor origin units endUnit top tri large width short cut rankA policy
 
 end RKResearch.Certified.Graded.Chronological

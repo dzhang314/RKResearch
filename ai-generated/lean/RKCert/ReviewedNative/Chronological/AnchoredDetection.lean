@@ -129,6 +129,61 @@ theorem ResidualBand.weak_plateau_detection (P : ResidualBand K d g)
   have v := all (Pi.single j 1) Submodule.mem_top
   rwa [row_apply, single_dotProduct, one_mul] at v
 
+/-- An unchanged physical terminal cut pays the rank needed by the
+local first-deficient geometry, regardless of the later width. -/
+theorem ResidualBand.first_deficient_terminal_rank_of_cut (P : ResidualBand K d g)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T (C ⊓ annih P.W)
+    e (g+1)=g*g+5*g → g*g+4*g≤rowKappa T C 0 (e (g+1))+1 := by
+  intro T C e cut
+  let h := P.anchored_rows (e := 0) tri origin top
+  have inside : e (g+1)+0≤d+1 := by
+    simpa only [Nat.add_zero] using (rowEnd_le (T := T) (Y := C ⊓ annih P.W) (g+1))
+  have paid := h.paid _ inside
+  change e (g+1)+0≤rowKappa T C 0 (e (g+1))+(g+1) at paid
+  omega
+
+/-- The fully paid local terminal rank fixes the physical central
+block and detects every error without assuming a total width. -/
+theorem ResidualBand.first_deficient_block_of_terminal_rank (P : ResidualBand K d g)
+    (tri : ∀ i j, i.val < j.val → P.B i j = 0)
+    (origin : ∀ w ∈ P.W, w 0 = 0) (top : P.TopPaid)
+    (large : 2 ≤ g) :
+    let T := P.bandTransport.vecMulLinear
+    let R := annih P.primitiveSpace
+    let C := R.map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    g*g+4*g≤rowKappa T C 0 (e (g+1))+1 →
+      finrank K P.W = g ∧ e g+1 = g*g+3*g ∧ e (g+1) = g*g+5*g ∧
+      e (g+1) = e g+1+2*g ∧
+      rowGraph T 0 (e (g+1)) ≤ rowGraph T 0 (e g+1) ⊔ Y ∧
+      ∀ w ∈ P.W, (∀ v ∈ rowPrefix K (d+1) (e g+1) ⊓ R,
+        row v (P.primitiveMatrix.mulVecLin w) = 0) → w = 0 := by
+  intro T R C Y e short endRank
+  have h := P.anchored_rows (e := 0) tri origin top
+  obtain ⟨_,ac,_,flat,_,_,_,_,_,_,_,entry,last,paid,_⟩ :=
+    h.first_deficient_cuts_of_terminal_rank large endRank short
+  have endCut : e (g+1) ≤ d+1 := rowEnd_le _
+  have start : 0 < e g+1 := Nat.succ_pos _
+  have detect {i : ℕ} (hi : e g+1 ≤ i) (hn : i ≤ d+1) :=
+    P.weak_plateau_detection tri origin top start ac endCut flat paid.ge hi hn
+  obtain ⟨rank,left,read⟩ := detect le_rfl (ac.trans endCut)
+  have right := (detect ac endCut).2.1
+  change rowKappa T C 0 (e g+1) = _ at entry
+  change rowKappa T C 0 (e (g+1)) = _ at last
+  change rowKappa T C 0 (e g+1) + g + 1 = e g+1 at left
+  change rowKappa T C 0 (e (g+1)) + g + 1 = e (g+1) at right
+  rw [entry] at left
+  rw [last] at right
+  have inc := (h.plateau start ac endCut flat).1
+  refine ⟨rank,?_,?_,?_,inc,read⟩
+  all_goals clear * - left right large; omega
+
 /-- In the first-deficient allocation the last central interval has
 length 2g and all errors are already detected at its start. Cuts count
 the virtual row, so the two physical prefix lengths are one less. -/
@@ -148,26 +203,10 @@ theorem ResidualBand.first_deficient_block (P : ResidualBand K d g)
       ∀ w ∈ P.W, (∀ v ∈ rowPrefix K (d+1) (e g+1) ⊓ R,
         row v (P.primitiveMatrix.mulVecLin w) = 0) → w = 0 := by
   intro T R C Y e short
-  have h := P.anchored_rows (e := 0) tri origin top
-  obtain ⟨_,_,_,_,_,_,_,_,entry,last,paid,_⟩ := h.first_deficient large near short
-  have ac : e g+1 ≤ e (g+1) := (h.weak_two_slack (by omega : g < 2*g) near).1
-  have endCut : e (g+1) ≤ d+1 := rowEnd_le _
-  obtain ⟨startLevel,endLevel,_⟩ := h.weak_block ac
-  have flat : rowLevel T Y 0 (e g+1) = rowLevel T Y 0 (e (g+1)) :=
-    startLevel.trans endLevel.symm
-  have start : 0 < e g+1 := Nat.succ_pos _
-  have detect {i : ℕ} (hi : e g+1 ≤ i) (hn : i ≤ d+1) :=
-    P.weak_plateau_detection tri origin top start ac endCut flat paid.ge hi hn
-  obtain ⟨rank,left,read⟩ := detect le_rfl (ac.trans endCut)
-  have right := (detect ac endCut).2.1
-  change rowKappa T C 0 (e g+1) = _ at entry
-  change rowKappa T C 0 (e (g+1)) = _ at last
-  change rowKappa T C 0 (e g+1) + g + 1 = e g+1 at left
-  change rowKappa T C 0 (e (g+1)) + g + 1 = e (g+1) at right
-  rw [entry] at left
-  rw [last] at right
-  have inc := (h.plateau start ac endCut flat).1
-  refine ⟨rank,?_,?_,?_,inc,read⟩
-  all_goals clear * - left right large; omega
+  let h := P.anchored_rows (e := 0) tri origin top
+  obtain ⟨_,_,_,_,_,_,_,_,_,last,_,_⟩ := h.first_deficient large near short
+  change rowKappa T C 0 (e (g+1))=g*g+4*g-1 at last
+  have endRank : g*g+4*g≤rowKappa T C 0 (e (g+1))+1 := by omega
+  exact P.first_deficient_block_of_terminal_rank tri origin top large short endRank
 
 end RKResearch.Certified.Graded.Chronological

@@ -55,6 +55,53 @@ theorem anchored_error_read_nullity
 
 /-- The actual preceding plateau has one and the same primitive
 error line at its start and its end. -/
+theorem ResidualBand.first_deficient_preceding_invisible_line_at_terminal_cut
+    {K : Type*} [Field K] {d g : ℕ}
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) :
+    let T := P.bandTransport.vecMulLinear
+    let R := annih P.primitiveSpace
+    let C := R.map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    let a := e (g-2)+1
+    let b := e (g-1)
+    let Z := fun j => P.W ⊓ annih (rowGraph T 0 j)
+    rowIngress T 0 (e (g-1)+1) (e g) < g → e (g+1)=g*g+5*g →
+    Z a=Z b ∧ finrank K (Z b)=1 := by
+  classical
+  intro T R C Y e a b Z short cut
+  let h := P.anchored_rows (e := 0) tri origin top
+  have endRank := P.first_deficient_terminal_rank_of_cut tri origin top cut
+  obtain ⟨ab,_,_,_,_,_,_,cover,_,_,_,_,_,_,_⟩ :=
+    h.first_deficient_cuts_of_terminal_rank large endRank short
+  change rowGraph T 0 b≤C at cover
+  have present : e (g-2)<e (g-2+1) := by
+    rw [show g-2+1=g-1 by omega]
+    exact ab
+  have inc : rowGraph T 0 a≤rowGraph T 0 b := rowGraph_mono ab
+  have coverA := inc.trans cover
+  have ⟨la,lb,_,_,_,_,_⟩ := h.weak_block present
+  change rowLevel T Y 0 a=g-2+1 at la
+  change rowLevel T Y 0 (e (g-2+1))=g-2+1 at lb
+  rw [show g-2+1=g-1 by omega] at la lb
+  have gdim := (P.first_deficient_block_of_terminal_rank tri origin top large short endRank).1
+  have da := anchored_error_read_nullity T C P.W coverA
+  have db := anchored_error_read_nullity T C P.W cover
+  change rowLevel T Y 0 a+finrank K (Z a)=finrank K P.W at da
+  change rowLevel T Y 0 b+finrank K (Z b)=finrank K P.W at db
+  rw [la,gdim] at da
+  rw [lb,gdim] at db
+  have gEq : g-1+1=g := Nat.sub_add_cancel (by omega)
+  have dA : finrank K (Z a)=1 := Nat.add_left_cancel (da.trans gEq.symm)
+  have dB : finrank K (Z b)=1 := Nat.add_left_cancel (db.trans gEq.symm)
+  have line : Z a=Z b := (Submodule.eq_of_le_of_finrank_le
+    (inf_le_inf_left P.W (annih_antitone inc)) (dA.trans_le dB.ge)).symm
+  exact ⟨line,dB⟩
+
+/-- The actual preceding plateau has one and the same primitive
+error line at its start and its end. -/
 theorem ResidualBand.first_deficient_preceding_invisible_line_of_two
     {K : Type*} [Field K] {d g : ℕ}
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
@@ -70,35 +117,9 @@ theorem ResidualBand.first_deficient_preceding_invisible_line_of_two
     let Z := fun j => P.W ⊓ annih (rowGraph T 0 j)
     rowIngress T 0 (e (g-1)+1) (e g) < g →
     Z a=Z b ∧ finrank K (Z b)=1 := by
-  classical
   intro T R C Y e a b Z short
-  let h := P.anchored_rows (e := 0) tri origin top
-  obtain ⟨_,_,_,_,cover,_,_,_,_,_,_,_⟩ := h.first_deficient (by omega : 2≤g) near short
-  change rowGraph T 0 b≤C at cover
-  have present : e (g-2)<e (g-2+1) := (h.weak_two_slack (by omega : g-2<2*g) near).1
-  have ab : a≤b := by
-    change e (g-2)+1≤e (g-1)
-    rw [← show g-2+1=g-1 by omega]
-    exact present
-  have inc : rowGraph T 0 a≤rowGraph T 0 b := rowGraph_mono ab
-  have coverA := inc.trans cover
-  have ⟨la,lb,_,_,_,_,_⟩ := h.weak_block present
-  change rowLevel T Y 0 a=g-2+1 at la
-  change rowLevel T Y 0 (e (g-2+1))=g-2+1 at lb
-  rw [show g-2+1=g-1 by omega] at la lb
-  have gdim := (P.first_deficient_block tri origin top (by omega : 2≤g) near short).1
-  have da := anchored_error_read_nullity T C P.W coverA
-  have db := anchored_error_read_nullity T C P.W cover
-  change rowLevel T Y 0 a+finrank K (Z a)=finrank K P.W at da
-  change rowLevel T Y 0 b+finrank K (Z b)=finrank K P.W at db
-  rw [la,gdim] at da
-  rw [lb,gdim] at db
-  have gEq : g-1+1=g := Nat.sub_add_cancel (by omega)
-  have dA : finrank K (Z a)=1 := Nat.add_left_cancel (da.trans gEq.symm)
-  have dB : finrank K (Z b)=1 := Nat.add_left_cancel (db.trans gEq.symm)
-  have line : Z a=Z b := (Submodule.eq_of_le_of_finrank_le
-    (inf_le_inf_left P.W (annih_antitone inc)) (dA.trans_le dB.ge)).symm
-  exact ⟨line,dB⟩
+  have cut := (P.first_deficient_block tri origin top large near short).2.2.1
+  exact P.first_deficient_preceding_invisible_line_at_terminal_cut origin top tri large short cut
 
 theorem ResidualBand.first_deficient_preceding_invisible_line
     {K : Type*} [Field K] {d g : ℕ}
@@ -120,28 +141,29 @@ theorem ResidualBand.first_deficient_preceding_invisible_line
 /-- If the later physical prefix sees one more error than the
 earlier prefix, the common invisible line has a generator whose
 earlier coordinates vanish and whose block restriction is nonzero. -/
-theorem ResidualBand.first_deficient_preceding_supported_invisible_of_two
+theorem ResidualBand.first_deficient_preceding_supported_invisible_at_terminal_cut
     {K : Type*} [Field K] {d g : ℕ}
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 2≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) :
+    (large : 2≤g) (a b : ℕ) :
     let T := P.bandTransport.vecMulLinear
     let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let Y := C ⊓ annih P.W
     let e := rowEnd T Y
     a=e (g-2)+1 →
     b=e (g-1) →
-    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    rowIngress T 0 (e (g-1)+1) (e g) < g → e (g+1)=g*g+5*g →
     finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) →
     let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
     ∃ w∈P.W, w∈annih (rowGraph T 0 b) ∧ (∀ i, i.val<a → w i=0) ∧
       (fun i : J => w i.val) ≠ 0 := by
   classical
-  intro T C Y e ha hb short skew J
+  intro T C Y e ha hb short cut skew J
+  have paid := P.first_deficient_terminal_rank_of_cut tri origin top cut
   have rankW : finrank K P.W=g :=
-    (P.first_deficient_block tri origin top (by omega : 2≤g) near short).1
+    (P.first_deficient_block_of_terminal_rank tri origin top large short paid).1
   obtain ⟨low,_,high,_,_,_⟩ :=
-    P.first_deficient_preceding_error_dimensions_of_two origin top tri large near short
+    P.first_deficient_preceding_error_dimensions_at_terminal_cut origin top tri large short cut
   change g-1≤finrank K (prefixErrors P.W (e (g-2)+1)) at low
   change finrank K (prefixErrors P.W (e (g-1)))≤g at high
   rw [← ha] at low
@@ -174,7 +196,7 @@ theorem ResidualBand.first_deficient_preceding_supported_invisible_of_two
     change row l w = row (fun i : PhysicalPrefix (d+1) a => l i.val) (ρ a w) at read
     rw [zeroA,map_zero] at read
     rw [row_apply,dotProduct_comm,← row_apply,read]
-  have same := (P.first_deficient_preceding_invisible_line_of_two origin top tri large near short).1
+  have same := (P.first_deficient_preceding_invisible_line_at_terminal_cut origin top tri large short cut).1
   change P.W ⊓ annih (rowGraph T 0 (e (g-2)+1))=
     P.W ⊓ annih (rowGraph T 0 (e (g-1))) at same
   rw [← ha,← hb] at same
@@ -190,6 +212,30 @@ theorem ResidualBand.first_deficient_preceding_supported_invisible_of_two
     · exact congrFun zero ⟨i.val,le_of_not_gt h,i.property.2⟩
   rw [bKer] at mem
   exact (Submodule.mem_bot _).mp mem
+
+/-- If the later physical prefix sees one more error than the
+earlier prefix, the common invisible line has a generator whose
+earlier coordinates vanish and whose block restriction is nonzero. -/
+theorem ResidualBand.first_deficient_preceding_supported_invisible_of_two
+    {K : Type*} [Field K] {d g : ℕ}
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) →
+    let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
+    ∃ w∈P.W, w∈annih (rowGraph T 0 b) ∧ (∀ i, i.val<a → w i=0) ∧
+      (fun i : J => w i.val) ≠ 0 := by
+  intro T C Y e ha hb short
+  have cut := (P.first_deficient_block tri origin top large near short).2.2.1
+  exact P.first_deficient_preceding_supported_invisible_at_terminal_cut origin top tri large a b
+    ha hb short cut
 
 theorem ResidualBand.first_deficient_preceding_supported_invisible
     {K : Type*} [Field K] {d g : ℕ}

@@ -18191,15 +18191,17 @@ seedless old-current branch. No new replay or broader \(M=0\)
 claim is made.
 
 
-### 18.55. Zero cubic pools at eleven cannot have two active blocks
+<a id="1855-zero-cubic-pools-at-eleven-cannot-have-two-active-blocks"></a>
+
+### 18.55. Zero cubic pools cannot have two active blocks
 
 Keep the exact six-proper, twelve-dead, live-literal-origin
 ordinary DIRK14 width-twenty mask. Suppose the first proper
-weighted row is physical eleven at the repeated clock \(a\),
-\(M=0\), and exactly two strict proper numerical blocks have
-nonzero cubic reads. This inventory is impossible, with no
-restriction on the old \(a\)-scalar pool or the number of old
-\(a\)-copies. No other number of active blocks is excluded here.
+weighted row is at \(a\), \(M=0\), and exactly two strict proper
+numerical blocks have nonzero cubic reads. This is impossible,
+with no restriction on the receiver position, the old \(a\)-scalar
+pool, or the number of old \(a\)-copies. This includes the previous
+repeated-eleven case; no other active count is excluded here.
 
 Both raw rows ignore each active block: use the zero cubic
 pools for \(\beta\) and the true \(\mathfrak w d,\mathfrak w Cd\)
@@ -18207,16 +18209,15 @@ tests for \(\mathfrak w\). Causally concentrate the two cubes on
 their first nonzero heads. Their real coordinate lifts from
 \(d,Cd\) cost at most four. Focus the remaining actual \(\beta\)
 taps on \(D=S\setminus\{a\}\); the nonzero \(\omega_x\) give five
-seeded measurements there. The current is unchanged. Among
-seven strict passive proper sites there are at most two
-extras, regardless of which old \(a\)-seeds survive.
+seeded measurements there. The current is unchanged, regardless
+of which old \(a\)-seeds survive.
 
 The first two seeded passive proper labels and the two true
 fourth lifts pay the hull pair of §16.9, so the passive fifth
 has rank exactly two. A clock eigenline in it vanishes at every
-\(D\)-measurement by \(\beta\). Concentrate and compensate that
-true fifth input. There is one remaining passive fifth: if
-invariant, it supplies a fourth hidden fifth and the §18.34
+\(D\)-measurement by the true \(\beta(C-a)\) test. Concentrate it
+causally and compensate its true fifth lift. If the remaining fifth
+is invariant, it supplies a fourth hidden fifth and the §18.34
 hull obstruction; otherwise its independent clock advance
 gives the exact rank-one fifth/sixth test of §16.7a. The five
 seeded \(D\)-measurements survive both comparisons.
@@ -18226,7 +18227,8 @@ actual passive \(z\mathcal P_1,z\mathcal P_2\), with true fifth
 lifts after restoring the two paid fourth inputs. Its extra
 sites, including an unmeasured or seed-zero old \(a\), are exactly
 the proper raw roles of §18.42. That shared test excludes the
-bank, with no new arithmetic.
+bank: its compensated cuts use the first four seeded proper
+labels, with no bound on later extras. No new arithmetic.
 
 
 ### 18.55a. Three zero-pool blocks, and four at physical twelve

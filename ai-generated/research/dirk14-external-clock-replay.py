@@ -1039,8 +1039,32 @@ def check_fully_shared_fourth_boundary():
     print("six-shared dead-origin fourth-weighted cyclic:",p,count,unit,products)
 
 
+def check_six_shared_zero_first_ninth():
+    p=100279
+    S=[26138,39768,49844,50436,60512,74142]
+    inv,hull,_,_,J,_,_,_=helpers(p,S)
+    counts=[0]*4
+    powers=[1]*4
+    primitive_product=1
+    for b in S:
+        U=[x for x in S if x!=b]
+        P=hull([0,*U])
+        q={x:J(P,x) for x in U}
+        assert all(q.values())
+        primitive_product=primitive_product*prod(q.values())%p
+        for k in range(4):
+            v=sum(q[x]*inv(x**(k+1)*prod(x-y for y in U if y!=x)) for x in U)%p
+            assert v,(b,k)
+            counts[k]+=1
+            powers[k]=powers[k]*v%p
+    assert primitive_product==41952 and counts==[6]*4 and powers==[99504,64358,60104,26385]
+    print("zero-first ninth monomial cut:",p,primitive_product,counts,powers)
+
 if __name__=="__main__":
     import sys
+    if sys.argv[1:]==["--six-shared-zero-first-ninth"]:
+        check_six_shared_zero_first_ninth()
+        raise SystemExit(0)
     if sys.argv[1:]==["--fully-shared-weighted-suffix"]:
         check_fully_shared_weighted_suffix()
         check_fully_shared_fourth_boundary()

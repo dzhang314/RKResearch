@@ -89,13 +89,14 @@ def exact_cardinal_identity():
     assert o0*q0+o1*q1+o2*q2==o0*q1+o1*q2+o2*q3==0
 
 
-def rank_project():
+def rank_project(tau_b=False):
     A,a,*co=ring("a,r0,r1,r2,r3,r4,m0,m1,m2,m3,m4,m5,m6",QQ)
     P,X,G,D,S2,E,H,Gb,b,Q,Kn,Cn,J,M,px=affine(A,a,co[5:])
     Qb=Q.exquo(X-G(b));mu=lambda p:J(p)-p
     Delta=lambda p:M((X-1)*mu(p))
     f=mu(Kn);g=mu(f);mf=mu(X*Kn)
-    M0,M1,MX=[M(Qb*p)for p in (f,g,mf)]
+    Pmom=Q.exquo(X-G(a)) if tau_b else Qb
+    M0,M1,MX=[M(Pmom*p)for p in (f,g,mf)]
     D0,D1,DX=map(Delta,(f,g,mf))
     NN=M0*D1-M1*D0
     YY=MX*D1-M1*DX
@@ -198,18 +199,18 @@ def exact_old_valuations(f,g):
         assert min(sum(V[i][p[i]]for i in range(3))for p in permutations(range(3)))==m
 
 
-def check_pencil_rank(u,data,Ball):
+def check_pencil_rank(u,data,Ball,tau_b=False):
     (one,zero,sep,peval,margin,add,mul,scale,sub,quo,cover,tighten,M,RT,VT,mu)=(
         u[k]for k in ("one","zero","sep","peval","margin","add","mul","scale","sub","quo","cover","tighten","M","RT","VT","mu"))
     R=RT(one)
     enc=enclose_coefficients(one,zero,R+[M([zero]*j+[one])for j in range(7)])
-    b0,b1,b2,N,Y,R0=rank_project()
+    b0,b1,b2,N,Y,R0=rank_project(tau_b=tau_b)
     b0=enc(b0);b1=list(map(enc,b1));b2=list(map(enc,b2));N=enc(N);Y=enc(Y);R0=enc(R0)
     sep(N[-1]); covers=cover(N,90)
     assert len(covers)==1
     a0=covers[0]
     a=tighten(N,a0)or a0
-    assert max(margin(peval(v,a))for v in (Y,R0))>256*Ball.unit
+    assert max(margin(peval(v,a))for v in (Y,R0))>(Ball.unit//4 if tau_b else 256*Ball.unit)
     Np=([one],N,mul(N,N),mul(N,mul(N,N)))
     Yp=([one],Y,mul(Y,Y),mul(Y,mul(Y,Y)))
     pp=add(mul(b0,mul(N,mul(R0,R0))),
@@ -244,7 +245,10 @@ def check_pencil_rank(u,data,Ball):
         c=r*D-(z-y)*W
         cuts.append(margin(c))
     assert len(cuts)==7 and min(cuts)>Ball.unit//4096
-    print("Affine terminal 1 / penultimate a: exact rank-three model pencil; singular Cramer 1 (>2^8), regular degree 15 / 7 scalar cuts (>2^-12).")
+    if tau_b:
+        print("Affine terminal 1 / penultimate b: exact rank-three model pencil; singular Cramer 1 (>1/4), regular degree 15 / 7 scalar cuts (>2^-12).")
+    else:
+        print("Affine terminal 1 / penultimate a: exact rank-three model pencil; singular Cramer 1 (>2^8), regular degree 15 / 7 scalar cuts (>2^-12).")
 
 
 def check_zero_tap(u,Ball):
@@ -290,7 +294,8 @@ def check_zero_tap(u,Ball):
 
 
 def main():
-    assert argv[1:] in ([],["--graph"],["--zero-tap"])
+    assert argv[1:] in ([],["--graph"],["--graph-b"],["--zero-tap"])
+    tau_b=argv[1:]==["--graph-b"]
     base=Path(__file__).resolve().parent
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
@@ -304,8 +309,8 @@ def main():
         if argv[1:]!=["--zero-tap"]:
             exact_cardinal_identity()
             linked_data=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))["linked_data"]
-            check_pencil_rank(u,linked_data,Ball)
-        if argv[1:]!=["--graph"]:
+            check_pencil_rank(u,linked_data,Ball,tau_b=tau_b)
+        if argv[1:] not in (["--graph"],["--graph-b"]):
             check_zero_tap(u,Ball)
     finally:
         Ball.bits,Ball.unit=saved

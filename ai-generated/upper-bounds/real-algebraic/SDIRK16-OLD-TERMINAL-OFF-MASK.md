@@ -2633,9 +2633,8 @@ are non-old. If the third label \(w\) is also non-old, its strict tap
 of the second tap, both with no masks and with a sole terminal mask.
 In the linked **zero-mask** chart with penultimate \(a\), both middle
 orders \((b,w)\) and \((w,b)\) therefore admit an exact rational second-clock
-projection from the same three affine comparisons. The graph itself is
-only necessary; the last section excludes the regular linked zero-mask
-role with penultimate \(a\). No unrestricted stage bound follows.
+projection from the same three affine comparisons. The graph itself is only necessary; the two role closures below cover
+the regular linked zero-mask terminal-one chart with an old penultimate. No unrestricted stage bound follows.
 
 Use \(Q=(X-1)(X-a)(X-b)\), \(f=(J-I)K=\mu K\),
 \(f+CK=\gamma Q\), and \(R=R_1\). For a model \(F\) write
@@ -2997,3 +2996,67 @@ or standalone head data, and checks the formal residue witnesses
 before the real covers. This is a written exact-arithmetic result for
 the stated role only, not a Lean certificate or an unrestricted
 width-16 statement.
+
+## Regular linked affine zero-mask terminal \(1\), penultimate \(b\)
+
+Keep the preceding regular real, sealed, affine, linked zero-mask physical hypotheses. Now the old penultimate is \(b=2a-1\), the unused old clock is \(d_0=a\), and either \(a\) or the last non-old clock \(w\) can occur third. Both orders are impossible. This completes the **terminal-one, old-penultimate** part of that chart, not the side-terminal, sole-mask or unrestricted width-sixteen problem.
+
+### The other endpoint normalization
+
+Keep \(K_n,C_n,c_s,f_n,H\) and the X/R rows. Set \(P=Q/(X-a)\). The actual polynomial model \(G\) is cut out by \(G(a)=0\), the two paid moments \(\mathcal M(PG)=\Delta_1(G)=0\), and \(B_G(y)=0\). The moment kernel is \(\operatorname{span}(R_1,R_b,V_1)\); \(R_1(a)\ne0\) cuts it to two dimensions and the earlier \(\omega\ne0\) makes \(B_F(y)\) nonzero there. Use the coefficient frame
+\[
+  G=(X-a)(K_n I+P U),\qquad F_G=2D(X-a)I,\qquad U_G=-U
+\]
+with affine \(I,U\). It is invertible at the actual old scales by evaluation at \(1,b\). The scaled correction row on \(I_0,I_1,U_0,U_1\) is \((2H(y-a),2Hy(y-a),C_n(y),yC_n(y))\). In particular
+\[
+   HB_G/D=-2H(X-a)I-C_nU,\qquad HU_G/(D\gamma)=-c_sU .
+\]
+Do not change the old-clock interpolation in \(R_1\).
+
+The rank argument above uses the actual nonzero linked \(\delta\); it does not need \(r=(z-y)V_z/\delta\ne0\). Both possible physical third gains are nonzero by the adjacent swap and the shared three-old cubic, so (A) still gives the two actual moments of \(F_1-rf\) for this \(P\). The same \(H^2\) division in the Cramer cut gives the degree-15 projection. The single singular Cramer box has a nonzero numerator \(>1/4\), and all seven regular lifts fail the true scalar cardinal row by \(>2^{-12}\). Thus \(g=k_2\ne0\) in the actual normalized minor ray \((r,r(y+z),1,\nu)\); write \(n=k_3\).
+
+Normalize the four pencil minors by \((a-1)^2D^2S_2^2E_b\). In addition to the common terminal and X/R factors used above, the whole G row vanishes modulo \(D\) and \(S_2\). Indeed the two frame kernels are respectively \(I=X-b,\ U=2(3a-5)(X-a)\) and \(I=X-1,\ U=-2D\ell(X-a)\) with \(K_n=2D\ell(X-a)(X-b)\) modulo \(S_2\). By \(C_n=-H(X-b)/(3a-5)\) modulo \(D\) and \(C_n\ell=H(X-1)/D\) modulo \(S_2\), each kills the correction form as well as the moment rows. The cofactor is proportional to that vector, including the zero cofactor. The endpoint quadratic now uses the exact \(X-y\) and \(DS_2\) quotients of
+\[
+ {\cal H}(X)=C_n(y)\Omega(y)(K_n I+PU)+c_sf_n(y)\Omega(X)I .
+\]
+These are the same actual non-old roots \(z,w\); the \(DS_2\) cancellation follows from the frame kernels and the explicit \(c_s\). Its old cap is 19, the four minor caps are 20, and the compatibility cap is still 6. In fact the two moment rows have bounds \((5,5,3,3)\) and \((4,4,2,2)\); the correction row has bounds \((7,7,5,5)\), so \(I,U\) have caps 12,14. The third scaled row has cap 19, yielding minor cap \(3+13+19-15=20\). The previous y pads of the signed minors and of the endpoint and compatibility remain valid by the alternating correction. The same leading X b-columns give the binary old-infinity loss of two, hence graph and outer caps 98 and 673.
+
+### Two common resultant facts
+
+For homogeneous binary forms \(D_0,N_0\) of positive pads and \(F,G\) of positive pads, if \(F\in(D_0,N_0)^m,\ G\in(D_0,N_0)^n\), then their padded resultant has the universal factor \(\operatorname{Res}(D_0,N_0)^{mn}\). To see this, give every homogeneous coefficient an independent integral variable, invert the leading coefficient of \(D_0\), and split \(D_0=d_p\prod_j(X-\rho_j)\) in independent roots. Each distinct monic linear prime \(N_0(\rho_j)\) gives by the local factor lemma an \(mn\)-th power in the padded determinant at \(X=\rho_j\). Their product is the graph resultant up to a power of the inverted unit. The quotient is symmetric, so descends by elementary symmetric polynomials. The inverted leading coefficient cannot leave a denominator: the universal graph resultant is not divisible by it (take the binary pair \(S^p,X^q\)). Gauss divisibility therefore gives an integral polynomial identity and allows every specialization, including degrees dropping at infinity. If one pad is too small to contain a term in its ideal power, that whole form is zero and the other positive pad already makes the determinant zero. This identity does not by itself restore a graph-zero physical fibre.
+
+For our \(W,N\), set \(\Delta=-2(3a-5)\Theta\) as above; exact identities are
+\[
+ \Delta W=C_0g^2+C_1gn+C_2n^2,\qquad
+ gN=P_2\Delta W-C_2(P_0g^2+P_1gn+P_2n^2).
+\]
+The first gives the graph square after excluding factors sharing \(\Delta\). The second also gives a **reciprocal old factor** \(J_\infty^2\), where \(J_\infty=[y^2]g+[y^3]n\). To prove it, use \(t=1/y\) and reciprocal forms in their stated pads. The graph second clock is represented by \(Z=(1+2t)\bar g+\bar n\in(J_\infty,t)\). Before changing to \(\nu\), each coefficient \(T_j\) of the endpoint in \(z\) has y-degree at most four. Thus the reciprocal endpoint graph numerator is
+\[
+ V=\bar T_2Z^2+t\bar T_1Z\bar g+t^2\bar T_0\bar g^2\in(J_\infty,t)^2.
+\]
+The unshifted leading y terms of the \(z^2,z\) compatibility coefficients are \(A_2y,-A_2y^2\), so \(\bar C_1(0)=\bar C_2(0)\) after shifting to \(\nu\). Hence \(\bar W\in(J_\infty,t)\) when \(\Delta\) is a unit modulo \(J_\infty\). With \(c=\bar P_2(0)\Delta/\bar g(0)\), the second identity gives \(\bar g(\bar N-c\bar W)\in(J_\infty,t)^2\). The constant \(\bar g(0)\) is a unit modulo \(J_\infty\), so \(\bar g\) is a unit in this truncated quotient. Subtracting \(c\bar W\) preserves the padded determinant; the local factor lemma proves the square. This argument also shows that precisely the leading affine y coefficients of both W and N may be removed on that exact old fibre, without removing a finite y.
+
+### Changed old-pole factors and the real cover
+
+The H recentering argument, simple noncentral tail, \(3a-5\) and \(\Theta\) factors use the same columns as above. At \(G_a=-C_n(a)/(a-2)\) centre at \(y=a\): the correction row and \(f_n(y)\) have first ideal order, giving orders \(2,3\) for the outer equations and one for the graph minors. At \(a=2\) the H centre \(c=-C_{n,0}/C_{n,1}\) equals \(a\) modulo \(t=a-2\). Set \(Y=y-c,\ {\cal I}=(t^2,Y),\ {\cal I}'=(t^3,Y)\). The G cofactor lies in \({\cal I}'\) since \(H(y-a)\in{\cal I}'\), and \(f_n(y)\in{\cal I}'\) by \(HQ(y)\in{\cal I}'\). The old column subtractions give \(g/H\in{\cal I}'\),
+\(n\in{\cal I}{\cal I}'\), \(P_j\in({\cal I}')^2\), \(C_j\in{\cal I}\).
+For the graph divided by \(H^3\), its first two Sylvester columns
+force order five: the constant orders of \(g/H,n\) are at least 3,5,
+and the linear term of \(n\) has order at least 2. Since
+\(g,n\in{\cal I}{\cal I}'\) and \(\Delta\) is a unit at the pole,
+\(\Delta W=C_0g^2+C_1gn+C_2n^2\) gives \(W\in{\cal I}^3({\cal I}')^2\).
+The definitions of \(N,L_0,L_1\) give \(N\in{\cal I}^2({\cal I}')^3\). Counting weights in the same Sylvester transversals gives \(2\cdot5\cdot5+2\cdot3=56\) (the second term uses the two lowered row heights). The separate noncentral tail costs at least four more; its removed linear factor is a unit at the centre and preserves both product ideals.
+
+At \(E_b\) the common interpolation pole is at \(b\). The degree-two polynomial \(f_n(y)/(y-b)\) modulo \(E_b\) is monic after a unit factor. In its local ideal the G frame kernel \(I=X-1,\ U=-K_n/(X-b)\) kills the moments and correction, so the residual G row is proportional to the same interpolation pole and the endpoint coefficients also vanish. For the normalized minors first subtract the pole multiple of the X row from the R row and divide by \(E_b\); the X/G proportionality survives in this ideal. Thus the graph gains \(E_b^2\) and both outer rows are in the square of the ideal, giving \(E_b^8\). At \(R_1(a)=0\) the \(G\) cofactor becomes proportional to \(R_1\) modulo its quadratic \(B_{R_1}(y)\), giving \(R_1(a)^2\) in the graph.
+
+Consequently the graph quotient by \(H^5(a-2)(3a-5)^2\Theta^2G_a E_b^2R_1(a)^2\) has degree 38. The outer divisor is
+\[
+ H^{27}(a-2)^6(3a-5)^2\Theta^2G_a^6 E_b^8 R_1(a)^4 B_{38}^2 J_\infty^2 ,
+\]
+before one last graph factor. For this factor use the two vanishing-at-\(a\) models \(F_0=R(a)R_b-R_b(a)R\) and \(F_1=R(a)V_1-V_1(a)R\). The normalized quadratics \(A=(2HE_b/D)B_{F_0}, B=(2HE_b/D)B_{F_1}\) have old caps 12,10 and their norm has cap 44. Its exact old divisor is \(H(a-1)^2(a-2)G_aE_b^2R(a)^2\): the same H and \(G_a\) centres apply; at \(a=1\) the first model has its own \(a-1\) factor, at \(a=2\) the centre differs from \(a\) by \(O(a-2)\) and both interpolants vanish at \(a\), and the two old quadratic pole reductions give the squares. Call the quotient \(K_{16}\). Locally at each of its generic simple primes, the two model corrections have one common finite y root. The G cofactor is linear in \(A,B\) there: complement \(F_0,F_1\) in the \(a\)-vanishing frame by \(R(a)R_a-R_a(a)R\) and \(R(a)V_b-V_b(a)R\), whose two paid moment pivots are the units \(R(a)P(a)\) and \(R(a)(b-1)\). This gives local orders one for \(g,n\) and two for both \(W,N\). Consequently \(K_{16}\mid B_{38}\), and the outer determinant gains another \(K_{16}^2\) beyond the graph square. The complete deflation leaves degree **277**. The generic modular check verifies the tail/leading units and separation of the old factors used together in these exact divisions, including \(J_\infty\) of degree 20 coprime to \([y^2]g,\Delta\) and the selected other divisors. These polynomial divisions then specialize using their guarded leading coefficients; they are not a genericity assumption on physical frames.
+
+Restore \(\Theta,G_a,B_{38},J_\infty\); there is no separate \(K_{16}\) restore, since it divides \(B_{38}\). The first three use the same conditional offset, old-clock and common graph-factor removals as above, now with \(y-a\) on the \(G_a\) fibre. The last removes only the two exact reciprocal coefficients. The third comparisons are the shared paid old-site and non-old alternatives with old site \(a\), \(P=Q/(X-a)\). After scaling the endpoint cubic by \(1/(DS_2)\) in \({\cal H}\), the w bracket in (10) uses \(\mathcal M(P{\cal H}/(DS_2))-3 f_n\mathscr D(\widehat G)/(DS_2)\), since \(c_s/K_n(a)=-3\). Their degree bounds are 40 and 60 in a, 6 and 11 in y. Keep the union of the two possible third reads and the actual early quadratic/compatibility/cardinal checks, including when \(V_z=0\).
+
+The exact sealed degree-277 cover used 490 outward Bernstein subdivision nodes, giving 141 core old boxes and \(2+5+24+10\) restored boxes in the stated order. On all 182 old boxes, the joint directed cover of \(W=N=0\) and the union of the two paid third comparisons is empty. There is no remaining first-clock band, second-clock lift, or failed pivot. This is a written exact-arithmetic exclusion for the stated role, not a Lean certificate or an unrestricted width-sixteen statement.
+
+Run \(\texttt{sdirk16-affine-linked-terminal-one-third-replay.py --graph-b}\) for the small rank guard, then \(\texttt{sdirk16-affine-linked-terminal-one-old-a-exclusion.py --penultimate-b}\) for the shared old-frame cover. Both commands use the same tracked sealed head and providers; no root boxes are stored.

@@ -154,7 +154,7 @@ def check_cyclic_eight():
           [prods[i] for i in range(4)])
 
 
-def check_unit_nine(p,roots):
+def check_unit_nine(p,roots,roles=None):
     ip,hull,ev,card,intat,det,trace,ph=helpers(p,roots)
     bad={}; stats={}; counts={}
     def add(k,val,*args):
@@ -162,8 +162,11 @@ def check_unit_nine(p,roots):
      stats[k]=stats.get(k,1)*val%p
      counts[k]=counts.get(k,0)+1
      if not val:bad.setdefault(k,[]).append(args)
-    for a,b in permutations(roots,2):
-     S=[1]+[x for x in roots if x not in (a,b)]
+    if roles is None:
+     roles0=((a,b,[1]+[x for x in roots if x not in (a,b)]) for a,b in permutations(roots,2))
+    else:
+     roles0=roles
+    for a,b,S in roles0:
      for x in [a]+S:
       add("card",intat(card([0,a,*S],x),a),a,b,x)
      for U in combinations(S,3):
@@ -196,6 +199,9 @@ def check_unit_nine(p,roots):
         if y in (u,v,w):continue
         K=hull((0,v,w,y))
         add("pairB",intat(K,y)*Vs+(phi(y)-v-w-y-rho*ev(K,u))*es*V(y),a,b,u,v,w,t,y)
+    if roles is not None:
+     assert not bad,(p,bad)
+     return counts,stats
     expected={
        1237:[1025,686,370,853,791,996,1179],
        100279:[32685,28636,15580,54750,996,89505,56273]
@@ -207,18 +213,21 @@ def check_unit_nine(p,roots):
     print("external unit physical nine:",p,[counts[k] for k in keys],expected)
 
 
-def check_unit_ten(p,roots):
+def check_unit_ten(p,roots,roles=None):
     ip,hull,ev,card,intat,det,trace,_=helpers(p,roots)
     bad={};stats={};counts={};seenR=set();seenY=set()
     def add(k,v,*role):
 
-        if (p==100279) != (k=="kernelV"):return
+        if roles is None and (p==100279) != (k=="kernelV"):return
         v%=p; counts[k]=counts.get(k,0)+1;stats[k]=stats.get(k,1)*v%p
         assert v,(p,k,role)
     def dval(U,x):
         return prod(x-y for y in U if y!=x)%p
-    for r,b in permutations(roots,2):
-        S=[1]+[x for x in roots if x not in (r,b)]
+    if roles is None:
+        roles0=((r,b,[1]+[x for x in roots if x not in (r,b)]) for r,b in permutations(roots,2))
+    else:
+        roles0=roles
+    for r,b,S in roles0:
         T=[0,*S];full=[*T,r]
         omega={x:intat(card(full,x),r) for x in [r,*S]}
         H=hull(T); C={x:intat(H,x) for x in S}
@@ -280,6 +289,8 @@ def check_unit_ten(p,roots):
             if yk not in seenY:
                 seenY.add(yk)
                 add("zeroF5new",a[0]*b1[1]-a[1]*b1[0],*yk)
+    if roles is not None:
+        return counts,stats
     if p==1237:
         keys=["kernelC","CramerDen","CramerCross","lastZ","lastPivot","lastP","raw1","raw2","zeroF5repeat","zeroF5new"]
         assert [counts[k] for k in keys]==[900,150,150,150,150,150,3600,3600,2520,1800]
@@ -756,11 +767,116 @@ def check_exterior_adjacent():
     assert products==[72177,72177,30162,16990,74087,29427,37191,37236,69836,4954,28964]
     print("exterior adjacent rank and taps:",p,counts,products,flush=True)
 
+def early_typed_provider(p,inv,ev,card,det):
+    """Run the existing typed current-column loops on a supplied measured set."""
+    import ast
+    path=Path(__file__).with_name("dirk14-twelve-dead-leading-triple-replay.py")
+    source=path.read_text()
+    tree=ast.parse(source)
+    cross=next(node for node in tree.body if isinstance(node,ast.FunctionDef)
+               and node.name=="crossing_response")
+    crossing=compile(ast.Module(body=[cross],type_ignores=[]),str(path),"exec")
+    typed=compile(source[source.index("def typed_scalar"):source.index("assert typed_counts==")],
+                  str(path),"exec")
+    geom=source[source.index("zero_pool_count=0"):source.index("assert (zero_pool_count,zero_pool_product)")]
+    assert geom.count("live_labels=[1]+proper\n")==1
+    geom=compile(geom.replace("live_labels=[1]+proper\n",""),str(path),"exec")
+    def check(S):
+        ctx={"p":p,"I":inv,"det":det,"at":ev,
+             "dot":lambda a,b:sum(x*y for x,y in zip(a,b))%p,
+             "J":lambda f:[0]+[a*inv(i+1)%p for i,a in enumerate(f)],
+             "card":lambda nodes:[card(nodes,x) for x in nodes],
+             "permutations":permutations,"live_labels":S}
+        exec(crossing,ctx)
+        exec(typed,ctx)
+        exec(geom,ctx)
+        return (ctx["typed_counts"],
+                [*ctx["typed_products"],ctx["typed_last_det"],*ctx["typed_last"]],
+                ctx["zero_pool_count"],ctx["zero_pool_product"])
+    return check
+
+
+def check_exterior_early_adjacent():
+    """Insert the actual adjacent retap in the published early receiver banks."""
+    p=100279
+    R=[26138,39768,49844,50436,60512,74142]
+    inv,hull,ev,card,J,det,_,_=helpers(p,R)
+    assert {(1-x)%p for x in R}==set(R)
+    counts={}
+    products={}
+    def record(k,value,role):
+        value %= p
+        assert value,(k,role)
+        counts[k]=counts.get(k,0)+1
+        products[k]=products.get(k,1)*value%p
+    def prim(f):return [0]+[a*inv(i+1)%p for i,a in enumerate(f)]
+    live=[0,*R,1]
+    G={x:J(card(live,x),1)*prod(x-y for y in live if x!=y)%p for x in R}
+    assert all(G.values())
+    roles=[]
+    typed=early_typed_provider(p,inv,ev,card,det)
+    tc=[0]*5
+    tp=[1]*8
+    gc,gp=0,1
+    for r,s in permutations(R,2):
+        a,b=(1-s)%p,(1-r)%p
+        H=hull([0,*[x for x in R if x not in (r,s)]])
+        q,I=prim(H),prim(prim(H))
+        def diagonal(x):return ev(q,x)*inv(ev(H,x))%p
+        K=(diagonal(s)-diagonal(r))*inv(s-r)%p
+        def F(x):return ((1+K)*ev(I,x)-ev(q,x)*diagonal(x))%p
+        rho=G[r]*inv(G[s])%p
+        Fr,Fs=F(r),F(s)
+        den=(r*Fs-rho*s*Fr)%p
+        record("retap leader",den,(r,s))
+        xi=r*s*(Fs-rho*Fr)*inv(den)%p
+        record("retap disjoint",prod(xi-x for x in live),(r,s))
+        S=[(1-xi)%p]+[x for x in R if x not in (a,b)]
+        roles.append((a,b,S))
+        T=[*S,a]
+        for t,u in combinations(S,2):
+            w=hull([0,a,t,u])
+            m=[J([0]*j+w,a) for j in range(3)]
+            record("signed Gram",m[0]*m[2]-m[1]**2,(a,b,t,u))
+        for x,y in permutations(T,2):
+            record("half factor",x-2*y,(a,b,x,y))
+        for x in T:
+            for k in range(5):
+                for U in combinations([y for y in T if y!=x],k):
+                    nodes=[0,x,*U]
+                    record("short hull",J(hull(nodes),x),(a,b,x,U))
+                    for y in nodes:
+                        record("short cardinal",J(card(nodes,y),x),(a,b,x,U,y))
+        n,norms,m,g=typed(S)
+        tc=[x+y for x,y in zip(tc,n)]
+        tp=[x*y%p for x,y in zip(tp,norms)]
+        gc+=m
+        gp=gp*g%p
+
+    c9,v9=check_unit_nine(p,R,roles=roles)
+    k9=["card","aligned3","V","comparator","triple","pairA","pairB"]
+    assert [c9[k] for k in k9]==[180,300,600,900,1800,3600,7200]
+    assert [v9[k] for k in k9]==[88321,87662,63706,55493,60031,94817,50581]
+    c10,v10=check_unit_ten(p,R,roles=roles)
+    k10=["kernelC","kernelV","CramerDen","CramerCross","lastZ","lastPivot",
+         "lastP","raw1","raw2","zeroF5repeat","zeroF5new"]
+    assert [c10[k] for k in k10]==[900,300,150,150,150,150,150,3600,3600,5400,1800]
+    assert [v10[k] for k in k10]==[46956,30101,91228,69167,2725,9551,17065,58982,76915,19299,84758]
+    k=["retap leader","retap disjoint","signed Gram","half factor","short hull","short cardinal"]
+    assert [counts[x] for x in k]==[30,30,300,900,5580,24660]
+    assert [products[x] for x in k]==[83548,37458,93427,6463,39050,100190]
+    assert tc==[600,2400,1800,1800,3600]
+    assert tp==[24473,96243,40603,57688,42673,91590,91590,88913]
+    assert (gc,gp)==(7200,51849)
+    print("early adjacent exterior roles:",p,counts,products,flush=True)
+    print("early adjacent exterior banks:",[v9[k] for k in k9],[v10[k] for k in k10],tc,tp,gc,gp,flush=True)
+
 if __name__=="__main__":
     import sys
     if sys.argv[1:]==["--exterior-two-receiver"]:
         check_exterior_two_receiver()
         check_exterior_adjacent()
+        check_exterior_early_adjacent()
         raise SystemExit(0)
     if sys.argv[1:]==["--reverse-unit"]:
         for p,R in ((1237,[184,435,507,731,803,1054]),

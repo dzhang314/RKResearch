@@ -8698,7 +8698,8 @@ with the seven nonterminal live labels, as in the
 [shared-clock chronology](DIRK14-GENERIC-SHARED-CLOCK-CHRONOLOGY.md#2-chronology-forced-by-shared-labels).
 In the chart \(m=5,e=4\) **without a dead numerical zero**,
 write \(\lambda\) for the sole exterior dead label. The first
-proper live row can only be physical nine or ten, by §§17.2 and 17.7.
+proper live row can only be physical nine or ten, and the second
+proper live row cannot be consecutive, by §§17.2 and 17.7.
 Thus all remaining exterior clocks are among the finite
 first-eleven exceptions of §17.3.
 A dead numerical unit is not the literal live terminal;
@@ -9411,8 +9412,9 @@ In the same chart, **\(i_a\ge11\) is impossible for every
 exterior \(\lambda\)**, where \(i_a,i_b\) are the first two
 proper live indices. First exclude \(i_a\ge11,\ i_b\ge13\);
 then handle the adjacent \(11,12\) case. Thus any candidate
-must have \(i_a=9,10\). The finite first-eleven guard of §17.3
-still applies; this does not classify or exclude those values.
+must have \(i_a=9,10\). The final transfer also excludes all
+consecutive proper receivers. The finite first-eleven guard
+of §17.3 still applies; it does not classify those values.
 The previous [finite-only proof](https://github.com/dzhang314/RKResearch/blob/13934c2cdc67230fb8db3996f8fe558f10069df4/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#177-only-finitely-many-exterior-clocks-can-survive)
 remains pinned.
 
@@ -9714,8 +9716,51 @@ affine, fifth-rank, and repeat/weight products
 \(30162,16990,74087,29427,37191,37236\) at \(100279\).
 The final two-label checks give \(1440,720,720\) roles
 with products \(69836,4954,28964\).
-This excludes the adjacent \(11,12\) case without
-taking any position on the remaining early placements.
+This excludes the adjacent \(11,12\) case.
+
+#### Earlier consecutive receivers are also impossible
+
+For \(i_a=9,10\) and \(i_b=i_a+1\), the actual retap in §17.4
+fixes the only possible exterior before any arithmetic:
+\[
+ \xi=\frac{rs(F(s)-\rho_0F(r))}{rF(s)-\rho_0sF(r)}.
+\]
+Insert this exact value into the published forward
+variable-exterior transfer of §17.3, with \(a=1-s,b=1-r\).
+Its actual measured labels remain \(0,a,S\), where
+\(S\) consists of four proper shared labels and
+\(\lambda=1-\xi\). The exterior is a genuine measured
+scalar donor, not an extra seed-zero position. All five
+dead labels precede \(a\) by §17.1; the current seventh
+is zero and the old forward receiver's degree-six
+payment, including its original-gauge rooted square,
+is unchanged.
+
+At the split prime \(100279\), all 30 substituted retap
+leaders and grid differences are nonzero. The 300 signed
+two-mask determinants, 900 half factors, 5580 short hulls
+and 24660 corresponding cardinal taps have nonzero
+products \(93427,6463,39050,100190\). Thus physical nine
+has zero cubic pools, and its original double/triple
+branches use their same seven guards. At ten, nonzero
+pools first require three distinct active labels; both
+kernel tests (cross coefficients and balanced residual)
+are paid in the same substituted fields. The remaining
+zero-pool branches use the same Cramer, actual last
+column, and typed comparisons, including the original
+current diagonal and any seeded same-clock copy.
+
+The same replay mode checks the full old stage-nine and
+stage-ten banks with the substituted measurement set, and
+the earlier typed and two-geometric loops without changing
+their row formulas. For example their final typed products
+are \(91590,91590,88913\), the two-geometric \(7200/51849\).
+The guarded rational expressions after substitution use
+only the ordered proper labels; the §13 split-root lift
+checks all their actual roles. There is no sampled
+exterior parameter or numerical interval assumption.
+This excludes the two early adjacent placements; the
+nonadjacent \(i_a=9,10\) cases remain open here.
 
 
 ## 18. Six shared proper labels without a dead zero

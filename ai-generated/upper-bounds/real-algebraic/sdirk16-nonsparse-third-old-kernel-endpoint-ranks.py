@@ -57,12 +57,12 @@ def rank(K,m):
         if u==len(S):break
     return u
 
-def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False,ratio_free_fourth=False):
+def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False,ratio_free_fourth=False,nodes=None):
     assert not ratio_free or (e is None and not outside_terminal)
     assert not ratio_free_fourth or (e is not None and not ratio_free)
     R,w0,w1,w2=ring("w0,w1,w2",K)
     one=K.one
-    r,s=(ares,one)if role else (one,ares)
+    r,s=((ares,one)if role else (one,ares)) if nodes is None else nodes
     def ev(P,r):
         z=K.zero
         for u in P[::-1]:z=z*r+u
@@ -324,19 +324,22 @@ def first_jet_check(K,F,D,V,Z,s):
         if h==5:
             assert not u and not v
 
+def one_outside_rank(K,data,s,ratio_free_fourth):
+    R,F,(D,V,Z)=data[:3]
+    first_jet_check(K,F,D,V,Z,s)
+    if ratio_free_fourth:
+        assert rank(K,mixed_matrix([(H,1)for H in data[3]],1,R))==3
+    mat=mixed_matrix(F,6,R)
+    assert (len(mat),len(mat[0]))==((29,28)if ratio_free_fourth else (26,28))
+    assert rank(K,mat)==24
+
 def one_outside(*,ratio_free_fourth=False):
     counts={}
     old_fibres=(*one_outside_with_distinguished_terminal(),*one_outside_with_distinguished_penultimate())
     for K,aa,ee,role,out,n in old_fibres:
         data=forms(K,aa,role,ee,out,ratio_free_fourth=ratio_free_fourth)
-        R,F,(D,V,Z)=data[:3]
         s=K.one if role else aa
-        first_jet_check(K,F,D,V,Z,s)
-        if ratio_free_fourth:
-            assert rank(K,mixed_matrix([(H,1)for H in data[3]],1,R))==3
-        mat=mixed_matrix(F,6,R)
-        assert (len(mat),len(mat[0]))==((29,28)if ratio_free_fourth else (26,28))
-        assert rank(K,mat)==24
+        one_outside_rank(K,data,s,ratio_free_fourth)
         counts.setdefault((out,role),[]).append(n)
     assert counts=={(False,0):[8],(False,1):[2,2],(True,0):[1,2,1,2],(True,1):[1,2,1,2]}
     if ratio_free_fourth:
@@ -347,10 +350,31 @@ def one_outside(*,ratio_free_fourth=False):
               counts,"first jets independent, degree-six rank24 on all 11 fibres.",flush=True)
 
 
+def support_one_terminal_one():
+    # Actual R_1(r)=R_1(s)=0. Its reduction is irreducible quartic;
+    # once r is named, the three other roots are its Frobenius mates.
+    F=oa_poly[0]
+    fields,shape=both_distinguished_fibres(0,F)
+    assert shape==(4,) and len(fields)==1
+    K=fields[0]
+    r=K.generator
+    roots=[r**(p**j)for j in range(4)]
+    A=[K.convert(int(v))for v in reversed(F.all_coeffs())]
+    assert all(not sum((v*x**j for j,v in enumerate(A)),K.zero)for x in roots)
+    assert all(x!=u for i,x in enumerate(roots)for u in roots[:i])
+    for s in roots[1:]:
+        data=forms(K,r,0,K.one,True,nodes=(r,s),ratio_free_fourth=True)
+        one_outside_rank(K,data,s,True)
+    print("Paid first-old kernel, terminal 1, one distinguished penultimate, labelled fourth:",
+          "quartic Frobenius offsets 1,2,3; c rank3, first jet rank2, degree-six rank24.",flush=True)
+
+
 if __name__=="__main__":
     assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",),
-                               ("--ratio-free-one-outside-fourth",))
-    if "--ratio-free-both" in argv:
+                               ("--ratio-free-one-outside-fourth",),("--support-one-terminal-one",))
+    if "--support-one-terminal-one" in argv:
+        support_one_terminal_one()
+    elif "--ratio-free-both" in argv:
         both_distinguished_ratio_free()
     elif "--ratio-free-one-outside-fourth" in argv:
         one_outside(ratio_free_fourth=True)

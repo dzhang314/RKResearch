@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Early-row cuts for a paid mean kernel on the third old SDIRK10 clock."""
+from itertools import combinations
 from math import isqrt
 from pathlib import Path
 from runpy import run_path
@@ -11,6 +12,8 @@ p=run_path(str(base/"sdirk16-nonsparse-one-fresh.py"))
 Ball,one,zero,add,scale,mul,peval,hull,M,JN,mu,sep,cover,margin,endpoint_fibers,onefresh_cases,defrow=[
  p[k]for k in ("Ball","one","zero","add","scale","mul","peval","hull","M","JN","mu",
                 "sep","cover","margin","endpoint_fibers","onefresh_cases","defrow")]
+
+P_RT,P_VT=p["RT"],p["VT"]
 
 def xp(a):
     return [-a,one]
@@ -24,15 +27,18 @@ def moments_with_free_factor(F):
 def det2(a,b,c,d):
     return add(mul(a,d),scale(mul(b,c),-1))
 
-def fresh_penultimate(a,T):
-    H=hull([one,a,T])
+def outside_penultimate(first,second,T):
+    H=hull([first,second,T])
     m=[M([zero]*i+H)for i in range(4)]
-    d=defrow(hull([one,a]),T)
+    d=defrow(hull([first,second]),T)
     for i,j in ((0,1),(0,2),(1,2)):
         denom=m[i]*d[j]-m[j]*d[i]
         if not denom.contains0():
             return (m[i+1]*d[j]-m[j+1]*d[i])/denom
     raise AssertionError("fresh terminal normalization")
+
+def fresh_penultimate(a,T):
+    return outside_penultimate(one,a,T)
 
 def second_labelled(a,r):
     Q=hull([one,a])
@@ -45,14 +51,17 @@ def second_labelled(a,r):
     _,c1,ca=cs
     return c1*(y-one)/(2*(a-one))-ca*g2(a)*(y-a)/(one-a)
 
-def rows(a,s,m0,m1,m2):
+def pair_rows(first,second,site,m0,m1,m2):
     # Theta_j and L_j on the dimension-two scalar hull.
-    Q=hull([one,a])
-    F0,F1=peval(mu([zero]+Q),s),peval(mu(Q),s)
+    Q=hull([first,second])
+    F0,F1=peval(mu([zero]+Q),site),peval(mu(Q),site)
     def theta(j):
         return add(scale(m0,F0*j),scale(m1,-F0-F1*j),scale(m2,F1))
-    L1,La=[[peval(mu([zero]*j+xp(o)),s)for j in range(3)]for o in (a,one)]
-    return F0,F1,theta(one),theta(a),L1,La
+    L1,L2=[[peval(mu([zero]*j+xp(o)),site)for j in range(3)]for o in (second,first)]
+    return F0,F1,theta(first),theta(second),L1,L2
+
+def rows(a,s,m0,m1,m2):
+    return pair_rows(one,a,s,m0,m1,m2)
 
 def roots(h,v):
     disc=h*h-4*v
@@ -61,19 +70,22 @@ def roots(h,v):
     d=Ball(isqrt(disc.lo*Ball.unit),isqrt(disc.hi*Ball.unit)+1)
     return (h-d)/2,(h+d)/2
 
-def last_cut(a,y,z,theta,lambda_,Dy,Dz,*,scales=None):
-    clock_hull=hull([one,a])
-    K=hull([one,a,y])
+def pair_cut(first,second,y,z,Dy,Dz,scales):
+    clock_hull=hull([first,second])
+    K=hull([first,second,y])
     JK=JN(K)
     Qy,Qz=peval(clock_hull,y),peval(clock_hull,z)
     E0=-Dy*Qz*peval(mu(K),y)+Dz*Qy*peval(mu(K),z)
-    l1=lambda x:(x-a)/(one-a)
-    la=lambda x:(x-one)/(a-one)
-    E1=(Qz*l1(y)-Qy*l1(z))*peval(JK,one)
-    Ea=(Qz*la(y)-Qy*la(z))*peval(JK,a)
+    l1=lambda x:(x-second)/(first-second)
+    l2=lambda x:(x-first)/(second-first)
+    E1=(Qz*l1(y)-Qy*l1(z))*peval(JK,first)
+    E2=(Qz*l2(y)-Qy*l2(z))*peval(JK,second)
+    return E0+E1*scales[0]+E2*scales[1]
+
+def last_cut(a,y,z,theta,lambda_,Dy,Dz,*,scales=None):
     if scales is None:
         scales=2*lambda_,lambda_/sep(g2(a))
-    return E0+E1*scales[0]+Ea*scales[1]
+    return pair_cut(one,a,y,z,Dy,Dz,scales)
 
 def cards(a,y,z,other):
     clocks=[one,a,y,z]+other
@@ -104,20 +116,20 @@ def both_fresh(a,T,tau,s):
             cuts.append(last_cut(a,y,z,th1,lambda_,Dy,Dz))
     return cuts
 
-def one_outside_third_model(a,r,s,e,Rr):
-    m0,m1,m2=moments_with_free_factor(hull([one,a,e]))
-    F0,F1,Th1,Tha,L1,La=rows(a,s,m0,m1,m2)
+def one_outside_third_pair_model(first,second,r,s,e,Rr):
+    m0,m1,m2=moments_with_free_factor(hull([first,second,e]))
+    F0,F1,Th1,Tha,L1,La=pair_rows(first,second,s,m0,m1,m2)
     gamma=moments_with_free_factor(hull([s,e]))
     gfac=(r-s)*(r-e)/Rr
     gamma=[add(v,scale([r,-one],-gfac*r**i))for i,v in enumerate(gamma)]
-    Lr,Theta=(L1,Th1) if r is one else (La,Tha)
+    Lr,Theta=(L1,Th1) if r is first else (La,Tha)
     Delta=det2(m1,m0,m2,m1)
     core=(scale(mul(m0,m0),F0),scale(mul(m0,m1),-F1))
     P=add(*core,mul(Theta,gamma[0]),scale(Delta,Lr[0]))
     return (m0,m1,m2),(Th1,Tha,L1,La),gamma,Delta,core,P
 
 def one_fresh_third(a,T,tau,r,s,e,Rr):
-    moment,rows0,gamma,_,_,P=one_outside_third_model(a,r,s,e,Rr)
+    moment,rows0,gamma,_,_,P=one_outside_third_pair_model(one,a,r,s,e,Rr)
     m0,m1,m2=moment
     Th1,Tha,L1,La=rows0
     l0,l1,l2=[add(scale(Th1,g2(a)*x),scale(Tha,-y/2))for x,y in zip(La,L1)]
@@ -142,20 +154,16 @@ def one_fresh_third(a,T,tau,r,s,e,Rr):
             cuts.append(last_cut(a,y,z,Theta,lambda_,Dy,Dz))
     return len(proj),cuts,singular
 
-def ratio_free_both_outside():
-    # d is the other distinguished clock, literally b for support at a.
+def both_outside_pair_cases(pairs):
     guards=[]; cuts=[]
-    _,fresh=endpoint_fibers()
-    assert len(fresh)==6
-    for d,T in fresh:
-        tau=fresh_penultimate(d,T)
-        Q=hull([one,d])
-        W=hull([one,d,T,tau])
+    for first,second,T,tau in pairs:
+        Q=hull([first,second])
+        W=hull([first,second,T,tau])
         A0,A1,A2=[M([zero]*j+W)for j in range(3)]
-        for r,s,j in ((one,d,1),(d,one,0)):
+        for r,s,j in ((first,second,1),(second,first,0)):
             # Both initial sites outside: s is fourth, r third.
-            _,_,*xr=rows(d,r,[A0],[A1],[A2])
-            _,_,*xs=rows(d,s,[A0],[A1],[A2])
+            _,_,*xr=pair_rows(first,second,r,[A0],[A1],[A2])
+            _,_,*xs=pair_rows(first,second,s,[A0],[A1],[A2])
             theta_r,theta_s=xr[j][0],xs[j][0]
             E0,E1,_=[u*theta_s-v*theta_r for u,v in zip(xr[j+2],xs[j+2])]
             guards.append(tuple(margin(sep(b))for b in (A1-s*A0,A0*E1-A1*E0)))
@@ -165,12 +173,18 @@ def ratio_free_both_outside():
             Dw=sep(A1-y*A0)
             w=(A2-y*A1)/Dw
             Dy=sep(A1-w*A0)
-            clocks=(one,d,T,tau,y,w)
+            clocks=(first,second,T,tau,y,w)
             for i,x in enumerate(clocks):
                 for e in clocks[:i]:
                     sep(x-e)
-            deltas=tuple(Dy*peval(mu(hull([y,j0])),r)/f1 for j0 in (d,one))
-            cuts.append(margin(last_cut(d,y,w,None,None,Dy,Dw,scales=deltas)))
+            deltas=tuple(Dy*peval(mu(hull([y,j0])),r)/f1 for j0 in (second,first))
+            cuts.append(margin(pair_cut(first,second,y,w,Dy,Dw,deltas)))
+    return guards,cuts
+
+def ratio_free_both_outside():
+    _,fresh=endpoint_fibers()
+    assert len(fresh)==6
+    guards,cuts=both_outside_pair_cases((one,d,T,fresh_penultimate(d,T))for d,T in fresh)
     assert len(guards)==len(cuts)==12
     floors=(min(a for a,b in guards),min(b for a,b in guards),min(cuts))
     assert all(x>1<<(Ball.bits+k) for x,k in zip(floors,(-11,-13,-4)))
@@ -178,18 +192,16 @@ def ratio_free_both_outside():
           "12 third-read cuts; strict bounds 2^-11, 2^-13, 2^-4.",flush=True)
 
 
-def ratio_free_one_outside_early():
-    cases=list(onefresh_cases(endpoint_fibers()))
-    assert len(cases)==24
+def one_outside_early_pair_cases(cases):
     second_pivots=[]; nonreal=[]; second_cuts=[]; third_pivots=[]; third_cuts=[]
-    for d,T,tau,r,s,e,Pr in cases:
-        Q=hull([one,d])
+    for first,second,r,s,e,Pr in cases:
+        Q=hull([first,second])
         # Distinguished second s: the actual endpoint r pays the other hull equation.
         f1=sep(peval(mu(Q),s))
         y=peval(mu([zero]+Q),s)/f1
         dr=peval(mu(hull([y,s])),s)/f1
-        W=hull([one,d,e])
-        A0,A1,A2=[M([zero]*j+hull([one,d,e,y]))for j in range(3)]
+        W=hull([first,second,e])
+        A0,A1,A2=[M([zero]*j+hull([first,second,e,y]))for j in range(3)]
         C=[M([zero]*j+hull([s,e,y]))-r**j*(r-s)*(r-e)*(r-y)/Pr
            -dr*M([zero]*j+W)for j in range(3)]
         den=sep(A0*C[1]-A1*C[0])
@@ -201,19 +213,19 @@ def ratio_free_one_outside_early():
             nonreal.append(margin(sep(h*h-4*pi)))
         else:
             for w,v in (pair,pair[::-1]):
-                clocks=(one,d,e,y,w,v)
+                clocks=(first,second,e,y,w,v)
                 for j,x in enumerate(clocks):
                     for z in clocks[:j]:
                         sep(x-z)
-                Dy=sep(M(hull([one,d,e,w,v])))
-                Dw=sep(M(hull([one,d,e,y,v])))
-                deltas=tuple(Dy*peval(mu(hull([y,j0])),s)/f1 for j0 in (d,one))
-                second_cuts.append(margin(last_cut(d,y,w,None,None,Dy,Dw,scales=deltas)))
+                Dy=sep(M(hull([first,second,e,w,v])))
+                Dw=sep(M(hull([first,second,e,y,v])))
+                deltas=tuple(Dy*peval(mu(hull([y,j0])),s)/f1 for j0 in (second,first))
+                second_cuts.append(margin(pair_cut(first,second,y,w,Dy,Dw,deltas)))
         # Distinguished third s: cancel H(j) for each j, then use the actual
         # endpoint equation for r and recover the free compensation at s.
-        moment,rows0,gamma,Delta,core,P=one_outside_third_model(d,r,s,e,Pr)
+        moment,rows0,gamma,Delta,core,P=one_outside_third_pair_model(first,second,r,s,e,Pr)
         Th1,Thd,L1,Ld=rows0
-        Ths,Ls=(Thd,Ld) if r is one else (Th1,L1)
+        Ths,Ls=(Thd,Ld) if r is first else (Th1,L1)
         assert len(P)==3
         for w in cover(P,114):
             A0,A1,A2=(peval(x,w)for x in moment)
@@ -236,7 +248,14 @@ def ratio_free_one_outside_early():
             ux,vx=(r*Nr1-s*Ns1)/(r-s),(r*Nr0-s*Ns0)/(r-s)
             D,V,Z=A1*A1-A0*A2,c*A1-C0*A0,c*A2-C0*A1
             third_cuts.append(max(margin(f*D-u1*V+v1*Z),margin(g*D-ux*V+vx*Z)))
-    assert tuple(map(len,(second_pivots,nonreal,second_cuts,third_pivots,third_cuts)))==(24,2,44,44,44)
+    return second_pivots,nonreal,second_cuts,third_pivots,third_cuts
+
+def ratio_free_one_outside_early():
+    cases=[(one,d,r,s,e,Pr)for d,T,tau,r,s,e,Pr in onefresh_cases(endpoint_fibers())]
+    assert len(cases)==24
+    data=one_outside_early_pair_cases(cases)
+    second_pivots,nonreal,second_cuts,third_pivots,third_cuts=data
+    assert tuple(map(len,data))==(24,2,44,44,44)
     floors=tuple(min(a)for a in (second_pivots,second_cuts,third_pivots,third_cuts))
     assert all(x>1<<(Ball.bits+k)for x,k in zip(floors,(-16,-8,-10,-26)))
     assert min(nonreal)>1<<(Ball.bits+6)
@@ -246,7 +265,43 @@ def ratio_free_one_outside_early():
           flush=True)
 
 
-if __name__=="__main__" and argv[1:]==["--ratio-free-one-outside-early"]:
+def support_one_terminal_one():
+    RT,VT=P_RT,P_VT
+    F=RT(one)
+    assert len(F)==5
+    nodes=cover(F,144)
+    assert len(nodes)==4
+    for j,r in enumerate(nodes):
+        sep(r-one)
+        sep(peval([k*F[k]for k in range(1,len(F))],r))
+        for s in nodes[:j]:
+            sep(r-s)
+    pairs=list(combinations(nodes,2))
+    guards,cuts=both_outside_pair_cases((r,s,one,outside_penultimate(r,s,one))for r,s in pairs)
+    assert len(guards)==len(cuts)==12
+    bounds=(min(a for a,b in guards),min(b for a,b in guards),min(cuts))
+    assert all(x>1<<(Ball.bits+k)for x,k in zip(bounds,(-7,-15,-8)))
+    cases=[]
+    for first,second in pairs:
+        V=VT(one)
+        for r,s in ((first,second),(second,first)):
+            R=RT(r)
+            Pr=sep(peval(add(R,scale(V,-peval(R,s)/sep(peval(V,s)))),r))
+            cases.append((first,second,r,s,one,Pr))
+    data=one_outside_early_pair_cases(cases)
+    assert tuple(map(len,data))==(12,0,24,24,24)
+    parts=(data[0],*data[2:])
+    assert all(min(x)>1<<(Ball.bits+k)for x,k in zip(parts,(-22,-5,-9,-28)))
+    print("Paid first-old kernel, terminal 1, outside penultimate:",
+          "12 Cramer pairs and 12 third cuts (strict 2^-7, 2^-15, 2^-8).",flush=True)
+    print("Paid first-old kernel, terminal 1, distinguished penultimate:",
+          "12 Cramer, 24 actual third cuts, 24 Theta guards and 24 cubic cuts",
+          "(strict 2^-22, 2^-5, 2^-9, 2^-28).",flush=True)
+
+
+if __name__=="__main__" and argv[1:]==["--support-one-terminal-one"]:
+    support_one_terminal_one()
+elif __name__=="__main__" and argv[1:]==["--ratio-free-one-outside-early"]:
     ratio_free_one_outside_early()
 elif __name__=="__main__" and argv[1:]==["--ratio-free-outside"]:
     ratio_free_both_outside()

@@ -4177,3 +4177,180 @@ value. Its pooled ordinary weight would therefore be zero,
 requiring a proper repeated living clock away from the zero
 \(\sigma\)-pole. This contradicts the nonraw trace. No
 effective-pool count or tap determinant is needed for this exit.
+
+#### The numerical-zero pole is impossible at twelve pools
+
+Keep the same actual phase with numerical-zero pole \(a=1\) in
+reflection and \(m=12\). In the [remaining raw ledgers](#the-terminal-scalar-hull-and-its-overlap-polynomial)
+the nonraw trace forces \((g,\varepsilon)=(10,0)\): a living
+pole member repeats literal origin, even when origin is raw.
+The true \(\sigma\) is then the contrast joining origin and
+the one living 15/16 zero; the other late pole member is raw,
+\(h\)-active, and has \(\beta=\sigma=0\).
+
+The true product \(h\odot F_3\subset W\) has zero clock pools by
+the invariant \(U\). The twelve effective pools kill its cubic
+multiplier, and its living pole read kills its \(\sigma\)
+multiplier. Thus \(h\odot U=0\) by the true invariant hull,
+so the four quiet anchored raw axes are literal \(U\)-pivots
+and the six active raw labels are heads. In particular the
+raw zero spends the unique linear \(K\) overlap. The proper
+living and head labels are disjoint and the five early
+retained labels are distinct, nonzero, seed one, with \(U\)
+pointwise zero. The [same actual cutoff](#detect-the-cutoff-before-decoding-the-taps)
+earns \(j_6=12\), the true \(F_7\) suffix, and distinct tap
+equations (6), \(J_2\), with \(r_0\) zero through 10 and
+\(Ar_0\) zero through 12. The raw late pole earns \(R_3(1)=0\)
+directly. Physical 17 lives by the preceding result. Its
+degree-seven canceled-pool argument also excludes the zero
+Legendre coefficient itself, so the six proper living roots
+are those of \(L_6+\ell D_5\) with affine \(\ell\).
+Both 13/14 cannot be raw since their fresh clocks would be
+distinct zeros of the nonzero affine \(R_1\). A possible raw
+checkpoint is nonunit since \(D_2(0)=-2aR_1(0)=\delta ut\ne0\).
+
+Write \(p=xz,q=x+z\) for the taps, \(\rho_y=1-1/y\), and
+\(d=\rho_v\rho_{w_*}\) for the genuine checkpoints. At \(a=1\)
+the paid equations give
+\[
+ q=1+(1-d)p,\qquad p=-d/(9d^2-17d+140),\qquad d\ne0 .
+\]
+
+**The two hypothetical living taps are the outer roots.**
+
+Order the two numerical tap values as \(x<z\), without physically reordering the tableau. The paid equations give
+\[
+             (x-1)(z-1)=-d^2/(9d^2-17d+140).
+\]
+The definite denominator and \(d\ne0\) show \(x<1<z\). The two exact positive quadratics
+\[
+ (9d^2-17d+140)-50|d|>0,\qquad
+ 3(9d^2-17d+140)-25d^2>0
+\]
+give \(|x|<1/50\) (as \(z>1\)); when \(x<0\), they also give \(z<28/25\) since \(1-x>1\).
+
+Write the five simple roots of \(D_5\) in order as \(d_1,\ldots,d_5\). They satisfy \(d_1\in(1/25,1/10)\), \(d_2\in(1/8,3/10)\) and \(d_3=1/2\), with symmetric upper roots, by the signs of \(D_5\) at the four displayed rational endpoints. The proper polynomial \(\Pi\) alternates sign at them because \(\Pi(d_i)=L_6(d_i)=-d_i(1-d_i)D_5'(d_i)\). Thus it has a root in each of the four consecutive gaps. As \(x<d_1,\ z>1\), these four are exactly its other proper living roots and all are interior.
+
+If one checkpoint is raw, the genuine derivative with \(R_3(1)=0\) cancels the reciprocal of its affine \(R_1\)-root and gives \(-2=1/(1-u)+1/(1-t)+1/(1-w_*)\), impossible since all three living labels are interior. Therefore both checkpoints live, so \(d>0\) and in particular \(x<0\). Now the strict upper bound \(z<28/25\) follows from the second quadratic above.
+
+**A real endpoint bound contradicts the derivative.**
+
+On each exterior interval put \(J(y)=-L_6(y)/D_5(y)\). Its derivative is strictly below \(-7\): its polynomial part has slope \(-7\), and at each \(d_i\) the residue is \(d_i(1-d_i)>0\) by the displayed Legendre identity. Over the rectangle \(x\in[-1/50,0]\), \(z\in[1,28/25]\), the secant slope is greater than \(-7\): \(J\) is decreasing on each exterior interval, \(J(-1/50)=7898253631/5665832900<3/2\), \(J(28/25)=-3836904121/1396023775>-11/4\), and \(z-x\ge1\). For any \(0<y<1\), each partial derivative of that secant line's value at \(y\) with respect to its endpoints is negative: it is a positive multiple of the difference between the corresponding \(J'\) and the secant slope. The actual affine \(\ell\) interpolates \(J\) at the two living taps, so
+\[
+ \ell(y)\ge 1+\frac{J(28/25)-1}{28/25}y > 1-\frac{375}{112}y.
+\]
+At \(y=2/3\) and \(7/8\) the lower bound exceeds \(J(y)\), respectively \(-47/21\) and \(-18401/8808\). Because these points lie in the upper two \(D_5\)-gaps and \(D_5\) has the respective signs \(+,-\), the two upper interior roots of \(\Pi\) are strictly below \(2/3,7/8\).
+
+Finally use the true four-label logarithmic derivative at \(a=1\),
+\[
+ R'_1(1)/R_1(1)-2=\sum_{y\in\{u,t,v,w_*\}}\frac1{1-y},
+ \qquad R'_1(1)/R_1(1)=1+\frac{ut}{(1-u)(1-t)}.
+\]
+For \(s_y=(1-y)/y>0\) this is
+\[
+ 1=s_u+s_t+s_us_t(5+1/s_v+1/s_{w_*}).
+\]
+It forces \(s_u+s_t<1\), so \(u,t\) are the upper two interior roots. Their two bounds give \(s_u,s_t\) (in some order) strictly above \(1/2,1/7\). The right side is then \(>1/2+1/7+5/14=1\), contradiction.
+
+**At least one raw tap: a common normalized quartic.** Write
+\(j\) for a raw tap and \(\mu=\rho_u\rho_t\). The exact
+\(R_3(1)=0\) and its active raw \(j\)-root give
+\((y-1)R_3=-4c_0J_4(0)(y-1)^2 B(y)\), where \(B(0)=1\),
+\(\deg B\le2\), and \(J_4\) is the actual late four-label hull.
+The constant comes from the true identity
+\((y-1)R_3=4(R_1Q_0-c_0J_4)\) at zero. The two living \(u,t\)
+calibrate \(R_1(y)/R_1(1)=((1+\mu)y-1)/\mu\), and
+\(J_4(1)/J_4(0)=\mu d\). In normalized \(z=\rho_y\) the true
+late quartic is therefore
+\[
+  K_4(z)=d(\mu+z)(1-5z+10z^2)+z^2(z-\rho_j)(z-\xi).
+\]
+Indeed \((1-z)^2B(1/(1-z))\) is monic by \(B(0)=1\), with
+roots \(\rho_j,\xi\). This also allows \(\xi=1\); there is no
+division by \(1-\xi\). All other divisions are by actual
+nonzero clock factors or the guarded inlet constant. The
+ordinary six-proper-root polynomial in \(z\) lies in
+\(L_0+\operatorname{span}(D_0,zD_0)\), where
+\(L_0=(1-z)^6L_6(1/(1-z))\), \(D_0=(1-z)^5D_5(1/(1-z))\).
+
+**Shared actual first-five test.** The true four distinct-cut
+densities give \(m_2,\ldots,m_6=((1-d)/3,1,2,10/3,5)\)
+after \(m_3=1\): their indicated minor for the other four
+moments is \(d/[460800(9d^2-17d+140)]\ne0\). Thus the anchored
+fifth model is determined. Put \(b=P_5(1-X),q_4=b/X\),
+\(J=J_0b/X\). At an earlier proper living label the true
+\(Ar_0\) vanishes, so its true sixth trace fixes
+\(\zeta=J/D_5\) there; both \(S=J-\zeta D_5\) and \(q_4\)
+vanish at every such label. As in the
+[true first-five lift](#a-true-first-five-test-for-the-remaining-orientation),
+the early hull is proportional to \(S-\ell_1q_4\) for
+affine \(\ell_1\). It is nonzero by the exact ordinary
+\(bY^k\), \(k=2,3,4\), determinant \(d/9\): the literal-origin
+and late living numerical-zero profiles vanish by the actual
+anchor, strictness and trace, and the marks kill terminal.
+The corrected true \(XG_4\) probe gives
+\(\mathcal L G_4\in\mathcal E=\operatorname{span}(q_4,Xq_4,D_5,J)\).
+For a raw fifth \(e\), use the same divided numerator
+\[
+        \mathcal L\left(\frac{S(X)q_4(e)-S(e)q_4(X)}{X-e}\right)\in\mathcal E.
+\]
+Divide by the product of \(e-G\) over the one or two earlier
+living forward clocks \(G\): the factors divide the
+polynomial and are nonzero at the actual raw fifth. For a
+living fifth \(e=G\) use instead
+\(\mathcal L(S/(X-G))\in\mathcal E+\mathbb R\mathcal L(q_4/(X-G))\).
+These are the same true sixth-grade quotient tests, with no
+seventh-grade comparison.
+
+**Two raw taps.** The three distinct true \(R_3\)-roots are
+\(1,x,z\) in reflection, so both checkpoints live and
+\(\xi\) is the other normalized raw tap. The quartic has
+coefficients \(1,16-140/d,d(10\mu-4),d(1-5\mu),d\mu\) in
+descending powers. It divides the actual proper pencil,
+so the three remainders of \(L_0,D_0,zD_0\) have rank at most
+two. The maximal minors give three degree-30 projection
+norms with common factor \(d^{12}\) times an irreducible
+degree-12 polynomial. At a simple unit place \(p=23\),
+\(d=5\), a full cubic leader and a linear gcd give \(\mu=1\).
+A unit pivot fixes the ordinary affine pencil, leaving an
+earlier forward quadratic with unit leader and distinct
+roots \(11,22\) in residue. The true trace coefficient
+reduces to 11. The raw fifth gives coprime linear tests,
+and the two alternative living fifth determinants are
+\(9,1\), both nonzero.
+
+**Mixed taps.** Let \(r=\rho_f\) at the living tap. The paid
+quadratic is \(T=dr^2+d^2-(10d^2-16d+140)r=0\), so
+\(\rho_j=10d-16+140/d-r\). With one raw checkpoint, its
+true \(R_1\)-root is \(-\mu\) and its \(R_3\)-root gives
+\(\xi=-\mu\). Hence the proper living labels give the divisor
+\[
+              (z-r)[z^3+(16+r-140/d)z^2-5dz+d]
+\]
+of the ordinary pencil. The same three-remainder minors
+with \(T\) give resultants of degrees \(20,20,21,21\) and
+gcd \(d^5\), impossible.
+
+With both checkpoints living, the four-proper quartic is
+the pencil after removing \(r\) and the earlier proper
+living \(g\) in normalized coordinates. Its exact coefficient
+condition is \(k_1+5k_0=d k_4\) for the unscaled quartic.
+The earlier true \(P_5\)-zero at \(g\) supplies the second
+equation. Their \(g\)-resultant with the paid tap quadratic
+gives an irreducible \(d\)-norm of degree 44. The simple
+unit place \(p=13,\ d=12\) has full-degree leaders and
+linear gcds giving \(r=8,g=2\) in residue. The earlier forward
+clock is 2 at that place and the true trace coefficient is
+11. The raw fifth yields coprime quadratics with unit
+leaders, while the earlier living fifth determinant is 5.
+No raw clock or unknown \(\xi\) had to be reduced.
+
+The [shared exact replay](erk12-thirteen-pool-lobatto-guards.py),
+mode `numerical-zero-twelve-taps`, checks the paid model
+arithmetic, projections, full good-place degrees, and both
+first-five tests. The direct two-living sign argument needs
+no projection. Thus there is no numerical-zero pole at
+\(m=12\) in this exact aligned rank-sixteen phase; together
+with the proper-pole result this completes the \(m=12\)
+count in this phase only. In particular \(m=11\), other
+charts, and unrestricted ERK12 are not settled here.

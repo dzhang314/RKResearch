@@ -1602,6 +1602,39 @@ def proper_repeat_living_eleven(a,f,r,y,m,F,coeff,L6,A0):
     return K,M4
 
 
+def literal_early_test(p,q,zeta,earlier=()):
+    """Two true fifth-read branches, with any earlier living clocks divided out."""
+    x=q.gens[0]
+    e=s.symbols("e")
+    mod=lambda P:s.Poly(P,x,modulus=p)
+    def L0(Q):
+        return mod(sum(int(Q.nth(i))*pow(i+2,-1,p)*x**(i+1)
+                       for i in range(Q.degree()+1))) if not Q.is_zero else mod(0)
+    D=mod(D5(x))
+    J=L0(q)
+    S=J-D.mul_ground(zeta)
+    assert q.degree()==4
+    vec=lambda Q:s.Matrix([int(Q.nth(i)) for i in range(6)])
+    bank=s.Matrix.hstack(*(vec(i) for i in (q,q*mod(x),D,J)))
+    piv=next(I for I in itertools.combinations(range(6),4) if int(bank[list(I),:].det())%p)
+    living=[]
+    W=s.Poly(s.cancel((S.as_expr()*q.as_expr().subs(x,e)-S.as_expr().subs(x,e)*q.as_expr())/(x-e)),
+             e,x,modulus=p)
+    for g in earlier:
+        assert q.eval(g)==S.eval(g)==0
+        b=mod(x-g)
+        check=bank.row_join(vec(L0(q.exquo(b)))).row_join(vec(L0(S.exquo(b))))
+        living.append(int(check.det())%p)
+        assert living[-1]
+        W=W.exquo(s.Poly(e-g,e,x,modulus=p))
+    ws=[vec(L0(mod(s.Poly(W.as_expr(),e).nth(j)))) for j in range(W.degree(e)+1)]
+    cols=[[*piv,j] for j in range(6) if j not in piv]
+    tests=[s.Poly(sum(bank[I,:].row_join(v[I,:]).det()*e**j for j,v in enumerate(ws)),e,modulus=p)
+           for I in cols]
+    assert all(P.degree()==3-len(earlier) for P in tests) and tests[0].gcd(tests[1]).is_one
+    return [P.as_expr() for P in tests]+living
+
+
 def proper_repeat_final(a,f,r,y,F0,K,IM):
     """Shared literal first-five rank test in both proper checkpoint inventories."""
     from sympy.polys.euclidtools import dup_prs_resultant
@@ -1657,53 +1690,22 @@ def proper_repeat_final(a,f,r,y,F0,K,IM):
         assert D(aa)%p and D(aa*rr)%p
 
 
-    # A finite early-five test; returns observed rank and polynomial obstruction.
     def early_test(p,aa,rr,g=None):
-     from itertools import combinations
-     x,e=s.symbols("x e")
-     f=aa*rr%p
-     def inv(t):
-      if not t%p:raise ZeroDivisionError
-      return pow(int(t)%p,-1,p)
-     def qmod(z):return s.Poly(z,x,modulus=p)
-     def ev(q,z):return int(q.eval(z))%p
-     def L0(q):return qmod(sum(int(c)*inv(i+2)*x**(i+1) for i,c in enumerate(q.all_coeffs()[::-1])))
-     N=5*aa*aa-6*aa*f+2*f*f
-     La=aa*aa*(aa-f)*inv(6*N)%p
-     mv=[-(aa-2*f)*(aa*aa+2*aa*f-2*f*f),-aa*f*(aa*aa-10*aa*f+6*f*f),
-         2*aa*aa*f*f*(7*aa-4*f),10*aa**3*f*f*(2*aa-f),5*aa**4*f*f*(5*aa-2*f)]
-     M=IM*s.Matrix(mv)
-     Q=qmod(sum(int(c.p)*inv(int(c.q))*(1-x)**i for i,c in enumerate(M)))
-     Dp=qmod(D(x))
-     LQ=L0(Q)
-     z=(ev(LQ,1-aa)-La*ev(Q,1-aa))*inv(ev(Dp,1-aa))%p
-     J=LQ-Dp.mul_ground(z)
-     XQ=qmod(x)*Q
-     assert Q.degree()==4
-     vec=lambda q:[int(q.nth(i)) for i in range(6)]
-     cols=[Q,XQ,Dp,LQ]
-     B=s.Matrix.hstack(*(s.Matrix(vec(q)) for q in cols))
-     rows=next((I for I in combinations(range(6),4) if B[list(I),:].det()%p),None)
-     assert rows is not None
-     others=[I for j in range(6) if j not in rows for I in [list(rows)+[j]]]
-     def obs(test,col):
-      return B[list(col),:].row_join(s.Matrix([int(test.nth(j)) for j in col])).det()%p
-     if g is not None:
-      G=1-g
-      assert ev(Q,G)==ev(J,G)==0
-      plane=B.row_join(s.Matrix(vec(L0(Q.exquo(qmod(x-G))))))
-      actual=plane.row_join(s.Matrix(vec(L0(J.exquo(qmod(x-G)))))).det()%p
-      assert actual
-     else:G=None
-     num=J.as_expr()*Q.as_expr().subs(x,e)-J.as_expr().subs(x,e)*Q.as_expr()
-     W=s.Poly(s.cancel(num/(x-e)),e,x,modulus=p)
-     if G is not None:W=W.exquo(s.Poly(e-G,e,x,modulus=p))
-     eps=[s.Poly(W.as_expr(),e).nth(i) for i in range(W.degree(e)+1)]
-     obs2=[s.Poly(sum(obs(L0(qmod(term)),col)*e**i for i,term in enumerate(eps)),e,modulus=p) for col in others]
-     assert all(q.degree()==(2 if G is not None else 3) for q in obs2)
-     assert obs2[0].gcd(obs2[1]).is_one
-     return [q.as_expr() for q in obs2]+([actual] if G is not None else [])
-
+        x=s.symbols("x")
+        ff=aa*rr%p
+        def inv(t):
+            assert int(t)%p
+            return pow(int(t)%p,-1,p)
+        NN=5*aa*aa-6*aa*ff+2*ff*ff
+        La=aa*aa*(aa-ff)*inv(6*NN)%p
+        mv=[-(aa-2*ff)*(aa*aa+2*aa*ff-2*ff*ff),-aa*ff*(aa*aa-10*aa*ff+6*ff*ff),
+            2*aa*aa*ff*ff*(7*aa-4*ff),10*aa**3*ff*ff*(2*aa-ff),5*aa**4*ff*ff*(5*aa-2*ff)]
+        M=IM*s.Matrix(mv)
+        q=s.Poly(sum(int(c.p)*inv(c.q)*(1-x)**i for i,c in enumerate(M)),x,modulus=p)
+        jq=s.Poly(sum(int(q.nth(i))*inv(i+2)*x**(i+1) for i in range(q.degree()+1)),x,modulus=p)
+        za=1-aa
+        zeta=(int(jq.eval(za))-La*int(q.eval(za)))*inv(D(za))%p
+        return literal_early_test(p,q,zeta,() if g is None else (1-g,))
 
     # Both checkpoints living: the three complementary pair partitions.
     nu=(r-1)**2; de=r*A0
@@ -1767,6 +1769,119 @@ def proper_repeat_final(a,f,r,y,F0,K,IM):
     print("one raw checkpoint: norms 364/392, gcd256 irreducible p31, p53 (3,14,38), actual fifth quadratics and living determinant pass",flush=True)
 
 
+def numerical_zero_twelve_taps():
+    """Actual normalized quartic and common early test at the zero pole."""
+    z,d,mu,r,g,x,e=s.symbols("z d mu r g x e")
+    L0=lambda z:z**6+36*z**5+225*z**4+400*z**3+225*z*z+36*z+1
+    D0=lambda z:z**5+15*z**4+50*z**3+50*z*z+15*z+1
+
+    def minors(K,t):
+        B=s.Poly(K,z,domain=s.QQ.frac_field(d,t))
+        cols=[s.Poly(P,z,domain=B.domain).rem(B) for P in (L0(z),D0(z),z*D0(z))]
+        M=s.Matrix([[Q.nth(j) for Q in cols] for j in range(4)])
+        out=[]
+        for I in itertools.combinations(range(4),3):
+            num,den=s.fraction(s.cancel(M[list(I),:].det()))
+            assert s.Poly(den,d).length()==1
+            out.append(primitive(num,t,d))
+        return out
+
+    IM=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4))).inv()
+    moments=[(1-d)/3,1,2,s.Rational(10,3),5]
+    P4=IM*s.Matrix(moments)
+    L=x*(x-1)**2/4
+    def advance(P):
+        return sum(c*x**(j+1)/(j+2) for (j,),c in s.Poly(P,x).terms())
+    M=advance(L)
+    p0=-d/(9*d*d-17*d+140); q0=1+(1-d)*p0
+    A=s.Matrix([[s.Poly(P,x).nth(j) for j in range(1,6)]
+              for P in (M,x*M,advance(x*L),(x*x-q0*x+p0)*L)])
+    assert all(not s.cancel(c) for c in A*s.Matrix(moments))
+    assert s.cancel(A[:,[0,2,3,4]].det()-d/(460800*(9*d*d-17*d+140)))==0
+    m=dict(zip(range(2,7),map(s.sympify,moments)))
+    C=s.Matrix([[m[k],m[k+1],m[k+1]/(k+1)] for k in (2,3,4)])
+    assert s.expand(C.det()-d/9)==0
+
+    def select(R,p,dd,lead):
+        assert s.isprime(p) and int(R.LC())%p==lead and dd%p
+        Q=s.Poly(R.as_expr(),d,modulus=p)
+        assert Q.eval(dd)==0 and Q.diff().eval(dd)!=0
+
+    def red(P,X,p):
+        return s.Poly(sum(int(c.p)*pow(int(c.q),-1,p)*X**j
+                       for (j,),c in s.Poly(P,X).terms()),X,modulus=p)
+
+    def early(p,dd,earlier,zeta_want):
+        q=red(sum(P4[j].subs(d,dd)*(1-x)**j for j in range(5)),x,p)
+        D=red(D5(x),x,p)
+        J=red(sum(int(q.nth(i))*pow(i+2,-1,p)*x**(i+1) for i in range(5)),x,p)
+        at=earlier[0]
+        zeta=int(J.eval(at))*pow(int(D.eval(at))%p,-1,p)%p
+        assert zeta==zeta_want
+        return literal_early_test(p,q,zeta,earlier)
+
+    # The two raw taps give the three literal R3 roots.
+    K=z**4+(16-140/d)*z**3+d*(10*mu-4)*z*z+d*(1-5*mu)*z+d*mu
+    Q=minors(K,mu)
+    assert [v.degree_list() for v in Q]==[(3,4),(3,6),(3,6),(3,6)]
+    N=[primitive(s.resultant(Q[0].as_expr(),v.as_expr(),mu),d) for v in Q[1:]]
+    assert [v.degree() for v in N]==[30,30,30]
+    G=N[0].gcd(N[1]).gcd(N[2]).exquo(s.Poly(d**12,d))
+    G=G.clear_denoms(convert=True)[1].primitive()[1]
+    assert G.degree()==12 and [(q.degree(),k) for q,k in G.factor_list()[1]]==[(12,1)]
+    p,dd,mm=23,5,1
+    select(G,p,dd,10)
+    rows=[s.Poly(v.as_expr().subs(d,dd),mu,modulus=p) for v in Q]
+    assert max(v.degree() for v in rows)==3
+    G=rows[0]
+    for v in rows[1:]: G=G.gcd(v)
+    assert G==s.Poly(mu-mm,mu,modulus=p)
+    Kb=red(K.subs({d:dd,mu:mm}),z,p)
+    lv,dv,zv=[red(P,z,p).rem(Kb) for P in (L0(z),D0(z),z*D0(z))]
+    A=s.Matrix([[dv.nth(i),zv.nth(i)] for i in (0,1)])
+    c=-A.adjugate()*s.Matrix([lv.nth(i) for i in (0,1)])*pow(int(A.det())%p,-1,p)
+    l0,l1=[int(x)%p for x in c]
+    assert (l0,l1)==(15,9)
+    K2=red(L0(z)+(l0+l1*z)*D0(z),z,p).exquo(Kb)
+    H2=red(s.cancel((1-x)**2*K2.as_expr().subs(z,-x/(1-x))),x,p)
+    assert H2==red(11*x*x+5*x-6,x,p) and all(not H2.eval(j) for j in (11,22))
+    assert early(p,dd,(11,22),11)==[e-9,10*e-10,9,1]
+    print("numerical-zero both raw: degree12 p23, raw-fifth linear gcd and both living-fifth minors",flush=True)
+
+    # Mixed taps, and one raw checkpoint.
+    T=primitive(d*r*r+d*d-(10*d*d-16*d+140)*r,r,d)
+    K=(z-r)*(z**3+(16+r-140/d)*z*z-5*d*z+d)
+    Q=minors(K,r)
+    N=[primitive(s.resultant(v.as_expr(),T.as_expr(),r),d) for v in Q]
+    assert [v.degree() for v in N]==[20,20,21,21]
+    G=N[0]
+    for v in N[1:]:G=G.gcd(v)
+    assert G.monic()==s.Poly(d**5,d,domain=s.QQ)
+    print("numerical-zero mixed, one raw checkpoint: resultant gcd d^5",flush=True)
+
+    # Mixed taps, and both checkpoints living; remove the two known proper roots.
+    N=(g-r)*D0(r)*D0(g)*L0(z)-(L0(r)*D0(g)*(g-z)+L0(g)*D0(r)*(z-r))*D0(z)
+    K=s.Poly(s.cancel(N/((g-r)*(z-r)*(z-g))),z)
+    E=primitive(K.nth(1)+5*K.nth(0)-d*K.nth(4),g,r,d)
+    Q=primitive(sum(P4[j]*(1-g)**(4-j) for j in range(5)),g,r,d)
+    assert E.degree_list()==(4,4,1) and Q.degree_list()==(4,0,1)
+    A=primitive(s.resultant(E.as_expr(),Q.as_expr(),g),r,d)
+    assert A.degree_list()==(16,8)
+    R=primitive(s.resultant(A.as_expr(),T.as_expr(),r),d)
+    assert R.degree()==44 and [(q.degree(),j) for q,j in R.factor_list()[1]]==[(44,1)]
+    p,dd,rr,gg=13,12,8,2
+    select(R,p,dd,3)
+    AA=s.Poly(A.as_expr().subs(d,dd),r,modulus=p)
+    TT=s.Poly(T.as_expr().subs(d,dd),r,modulus=p)
+    assert TT.degree()==2 and AA.gcd(TT)==s.Poly(r-rr,r,modulus=p)
+    QQ=s.Poly(Q.as_expr().subs(d,dd),g,modulus=p)
+    EE=s.Poly(E.as_expr().subs({d:dd,r:rr}),g,modulus=p)
+    assert QQ.degree()==4 and EE.gcd(QQ)==s.Poly(g-gg,g,modulus=p)
+    fwd=-gg*pow(1-gg,-1,p)%p
+    assert fwd==2 and early(p,dd,(fwd,),11)==[-4*e*e+5*e-2,-e*e-5*e-4,5]
+    print("numerical-zero mixed, both live checkpoints: degree44 p13, both actual fifth tests",flush=True)
+
+
 import sys
 
 if sys.argv[1:]==["living-origin-double-raw"]:
@@ -1788,6 +1903,8 @@ elif sys.argv[1:]==["proper-uncharged-twelve-distinct"]:
 elif sys.argv[1:]==["proper-uncharged-twelve-repeat"]:
     proper_repeat_mass_places()
     zero_legendre(repeat_mass=True)
+elif sys.argv[1:]==["numerical-zero-twelve-taps"]:
+    numerical_zero_twelve_taps()
 else:
     earlier_unit()
     zero_legendre()

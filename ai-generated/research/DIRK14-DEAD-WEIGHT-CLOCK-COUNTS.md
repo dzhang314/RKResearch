@@ -17688,15 +17688,28 @@ separate zero-pool exclusions. No unrestricted bound or
 existence assertion follows.
 
 
-### Physical twelve: a unique, globally active current clock
+<a id="physical-twelve-a-unique-globally-active-current-clock"></a>
 
-**Exact scope.** Real ordinary order-fourteen width-twenty DIRK, twelve dead weights at the six proper Lobatto labels, live literal origin, first proper weighted row \(a\) at physical twelve, no earlier occurrence of its clock, \(M\ne0\), and a genuine nonzero forward cube on the clock \(a\) later. We exclude this exact slice, not a globally omitted \(a\), not a repeated-through-twelve current, and not all first proper weighted rows at twelve.
+### Physical twelve: a unique current needs zero cubic pools
 
-Use the actual \(\beta,\mathfrak w,d\) of §18.5. The ten strict dead sites are on the five proper clocks \(D=S\setminus\{a\}\), all present by their nonzero scalar taps. The current cube is zero and \(a\) has no strict site, so \(M(a)=0\), the sole root of nonzero affine \(M\). The other five clocks have active strict cubes. The globally active late \(a\) makes six global forward cubic labels. Thus §§18.13/17 give genuine cyclic reverse fourth/fifth, five or six reverse cubic labels, and a sixth \(w\) with nonzero local mixed \(d\)-cofactor \(\rho/P'_S(x)\). This latter assertion uses the six global labels and real three-silent compensation if the cofactor vanished, not a rooted-square hypothesis.
+In the exact twelve-dead, six-proper, live-literal-origin real
+ordinary DIRK14 mask of §18, suppose the first proper weighted row
+is physical twelve at \(a\), with no earlier occurrence of its
+clock. We show \(M=0\) at this receiver.
+
+Suppose \(M\ne0\), using the actual \(\beta,\mathfrak w,d\) of §18.5.
+The ten strict dead sites are on \(D=S\setminus\{a\}\), all five
+labels present by their nonzero scalar taps. The current cube is
+zero and \(a\) has no strict site, so \(M=\eta(X-a)\), \(\eta\ne0\).
+The other five clocks have active strict cubes.
+
+#### Globally active current
+
+The globally active late \(a\) makes six global forward cubic labels. Thus §§18.13/17 give genuine cyclic reverse fourth/fifth, five or six reverse cubic labels, and a sixth \(w\) with nonzero local mixed \(d\)-cofactor \(\rho/P'_S(x)\). This latter assertion uses the six global labels and real three-silent compensation if the cofactor vanished, not a rooted-square hypothesis.
 
 There are exactly **two** reverse raws in the reflected window between literal terminal and the weighted \(a\). The silent-or-repeat ingress of §18.48 applies, with fewer raw slots. Before a fifth proper seed any first silent or repeated raw is impossible by its actual fifth-clean word proof (at most one earlier raw here, and the same-clock shear is used only on zero seeds). The §18.23 first-raw gates then force \(b=15\), and the two raws are exactly physical 13–14 with five active proper seeded predecessors and the literal reflected zero. No remote unit seed is in this cut. In the five-opposite case the omitted label is therefore \(a\).
 
-#### Five opposite labels
+##### Five opposite labels
 
 Their true \(v\mathcal P_4\) individual block reads require two dead sites per selected label, since the nonzero forward cube and the local linear mixed pairing would otherwise force zero reverse detection. The twelve-site census is either all doubles, with an omitted double at \(a\), or a singleton at \(a\) and one selected triple. In **both** cases \(F_6^-=v\mathcal P_3+\mathbb Rw\) and \(F_7^-=v\mathcal P_4+\mathbb Rw+\mathbb RYw\): the latter's five cyclic directions are independent, and the two additional cofactor profiles are independent since \(d\) sees all six proper labels. These are actual paid advances.
 
@@ -17704,7 +17717,7 @@ Their true \(v\mathcal P_4\) individual block reads require two dead sites per s
 * **Omitted singleton and an active other raw.** All of \(d_a\) is supported on the sole late \(a\), whose \(v\)-read is zero. Mask the other actual raw by \(Q_j=(Y-\nu)Y^j\), \(j=0,1\), for its clock \(\nu\). The degree-five fits of the seed-divided masked \(v\) agree throughout the window, including both actual zero raw inputs. The genuine compensated sixths are zero at \(a\), so their mixed \(d_a\) pools kill their \(w\)-coefficients. The already verified §18.48 one-active gate then excludes this case, with no new roles.
 * **Omitted singleton and both raws silent.** At the first raw the zero scalar moments of degrees zero through four leave a cofactor on the six distinct earlier seeded sites (five proper and literal zero). Its coefficient is nonzero, otherwise full word rank fails at this seedless row. Its actual \(Nv,N(Yv)\) reads vanish, so the seed-divided \(v\)-profile on those six labels is an anchored polynomial \(h\) of degree at most three: the two extra cofactor tests remove the fifth and fourth coefficients, and \(h(0)=0\). On the five leading proper seeds \(Nv-N[h(Y)g_-]=0\) by actual matching. Cyclic fourths therefore make \(Jh+hL_1=0\) on those five nodes for an affine \(L_1\). This is a polynomial identity in degree at most four, so anchored nonzero \(h\) is a monomial (order at zero makes \(L_1\) proportional to \(X\), then compare coefficients). Now the actual inputs \(h(Y)g_--v,\ Yh(Y)g_--Yv\) vanish strictly before the weighted \(a\): the two interposed raws are both silent. At that genuine weighted site the two current inputs are nonzero, since it is omitted (\(v=0\)) but its seed is nonzero. The primitive reads there are \(Jh(Y)g_-\) and \(J(Xh)(Y)g_-\) respectively, since the required cyclic fourth/fifth discrepancies and \(Nv,N(Yv)\) are zero at this clock. Thus its one actual diagonal would equal both \((1-a)/(m+1)\) and \((1-a)/(m+2)\) for the monomial degree \(m\), impossible.
 
-#### Six opposite labels
+##### Six opposite labels
 
 Every dead fibre is doubled by the two nonzero local \(d,v\) tests and the twelve-site count. Thus **both late raws are at \(a\)** (none at \(a\) was strict). On each of the five other clocks both dead sites are strict.
 
@@ -17719,7 +17732,118 @@ with \(\Pi_x\) their product and \(i(x)\) the weighted stage. A zero mixed-squar
 
 Let \(\tau=1-a\), distinct from the five proper seeded clocks \(I\). Mask both actual raws by the single factor \(Q(Y)=Y-\tau\). The genuine sixth \(U_Q=N(Qv)-\Delta^-p_Q\), with its degree-five scalar fit on \(0,I\), has zero read at both actual raws. Their two physical \(v\)-reads are nonzero and their \(d\)-values unequal; the two zero ratios at the same clock force the \(v\odot d\) coefficient zero and its cubic multiplier zero at \(\tau\). Its actual values on the weighted seeds are \(Jp_Q(i)/h_i\), where \(h\) is the already recovered seed-divided normalized \(v\). Evaluating their cubic interpolation from the first four at \(\tau\) is thus a necessary zero. The [shared replay](dirk14-six-proper-current-repeat-replay.py) mode \(\texttt{--physical-twelve-unique-global-active}\) reuses the accepted first-four and both-six weighted-fifth code verbatim and adds just this one evaluation. At the same split 100931 every one of the 720 monic degree-twelve quotient norms is nonzero, product **67527**. The inherited degree, pivot and denominator receipts are unchanged. The §13 split lift excludes the actual zero.
 
-This covers both reverse ranks in the globally active-\(a\) slice. Forward global omission at \(a\), including two proper receivers at the same \(a\) in any attempt to use the old singleton retap, is expressly not claimed.
+#### Globally omitted current
+
+Now \(d_a=0\) globally and the cubic has exactly five active labels \(D\).
+Use §18.47's proper zero-total block space \(W\): no endpoints, and the
+dead reads annihilate every \(d_x\). It has dimension seven and contains
+the true \(F_6^-\) by the five actual mixed moments. It is
+clock-invariant.
+
+**Unequal nonzero cubes.** The original rooted square gives a nonzero
+form \(\lambda=\langle d^2,\cdot\rangle\) on \(W\). Section 18.47 gives
+\[
+ F_6^-+YF_6^-=\ker_W\lambda,\qquad
+ F_6^-=\ker_W(\lambda,\lambda Y),
+\]
+with at least three nonzero clock components of \(\lambda\). Thus
+\(F_7^+=d\mathcal P_4+d^2\mathcal P_1\): an affine square coefficient
+in a dependence would have to vanish at every unequal-nonzero fibre.
+
+On the strict crop \(\Phi=\Delta(XP_D)\) reads \(-J(XP_D)\), nonzero
+at each \(D\). Its genuine seventh expression is quadratic in the
+physical cube at each clock. Thus no strict cube is zero and at most
+two distinct strict values occur on a fibre. Every strict difference
+read of \(d^2,Cd^2\) is consequently proportional, blockwise, to that
+of \(d\). If three or four labels vary, the actual sixth and seventh
+difference ranks equal that count even with five extras: \(d\mathcal
+P_3\) already sees those contrasts. The §18.32 scalar-sixth projection
+proof applies without assuming a physical singleton at an unvaried
+label. Its \(d\mathcal P_4,\Phi\) strict rank, sixth injectivity, true
+balance and compensated primitives are unchanged. The unique current has
+\(\delta=\omega_a,\ \kappa=\delta^2(XP_S)'(a)\ne0\), so the signed
+quadratic mask covers at most two varied labels. Hence the ten
+strict dead sites are five unequal nonzero doubles.
+
+The paid linear and rooted-square tests of §18.47 against
+\(v\mathcal P_4\) kill the reverse cubic on any such double without
+a third dead site (including its weighted read, by total zero).
+The original nonzero reverse cube at physical 19 therefore uses
+one late dead slot at its clock \(x\in D\). The other slot is at
+\(a\), since \(a\) is a dead label in this exact mask. The reverse
+cubic is supported on at most \(x,a\). The receiver-free minimum
+of §18.17 now gives \(f_5^-=4\), and its true shifts give
+\(F_5^-=\ker_W(\lambda,\lambda Y,\lambda Y^2)\).
+In particular the original zero-total \(a\)-pair line is a true
+fifth. Add the raw \(a\)-read to its later weighted mate in the
+reflected order: all genuine sevenths have zero total on this
+pair, so the weighted current is now seventh-clean, with its
+seed unchanged. The pair line becomes the actual raw fifth axis.
+Concentrate the \(x\)-part of \(v\) at physical 19 (grade at most
+four by one clock mask). Both causal same-clock operations carry
+the full word data, not separate rooted products.
+
+The two actual axes have zero raw taps in both receiver rows
+\(\beta^-,\mathfrak w^-\) by their grades and the seventh-clean
+current. The cardinal pool at \(x\) forces the other \(x\)-site's
+carried seed to be nonzero. The current diagonal is its nonzero
+cardinal weight, so the adjoint cofactor is nonzero as well. The
+five passive proper measurements therefore have the aligned
+fourth Gram of §§16–16.7: the two adjoint tests put an anchored
+fourth profile in \(X(X-r)\mathcal P_2\), \(r=1-a\), and the three
+scalar tests integrate it against every quadratic with the
+definite signed weight \(X(X-r)\) on \([0,r]\). All passive fourth
+reads vanish. Yet physical 18 is a passive seeded label distinct
+from \(x,a\). Its cube is zero and its actual \(Nv\)-read is nonzero
+by the degree-two cardinal tap into physical 19. Both changes
+preserve those original early reads. This is a contradiction.
+
+**Uniform nonzero values.** Put \(D_0=\bigoplus_{x\in D}\mathbb R d_x\).
+The invariant guard of §3 gives \(F_6^+\ne D_0\), so
+\(F_6^+\cap D_0=d\mathcal P_3\). In particular the original square
+is \(d h(C)\) for a cubic-or-lower \(h\), since it belongs to \(D_0\)
+by uniformity.
+
+There is no genuine one-clock fifth \(e\notin D_0\). Such an \(e\)
+is dead and a nonzero functional on \(W\); its six-dimensional
+kernel there is clock-invariant. The true \(5+6\) and \(5+7\) pairings
+put \(F_6^-+YF_6^-\) in that kernel, hence equal to it by §3,
+contrary to the same invariant-enlargement guard.
+
+A true fifth in \(D_0\) and its clock shift lie in \(d\mathcal P_3\),
+so its multiplier has degree at most two on the five active labels.
+If the fifth is noncyclic, take its actual \(f\notin D_0\) and
+\((C-\theta)f=dq_3(C)\). Outside \(S\) this would put \(f\) in
+\(D_0\); at \(\theta\in D\) an active cube forces \(q_3(\theta)=0\).
+Subtracting \(d[q_3/(X-\theta)](C)\), a true fifth, would then give
+the forbidden single-clock line. Thus \(\theta=a\). Its only
+input through the actual receiver is the pure-zero current,
+and the literal origin is pure-zero. On \(D\) the actual
+\(\beta\)-cubic pools are \(\eta/P_D'\) for \(M=\eta(X-a)\).
+Consequently the paid \(\beta f=0\) gives
+\[
+ 0=\eta\sum_{x\in D}\frac{q_3(x)}{(x-a)P_D'(x)}
+   =-\eta\,q_3(a)/P_S'(a).
+\]
+The same true fifth subtraction gives a forbidden one-clock
+fifth at \(a\). Thus the actual fourth and fifth are cyclic.
+
+Apply the scalar \(h\) test of §18.50. Its first-five chronology
+uses the same first-silent (seeded or tied seedless) guards as
+above. If an equal active repeat came first, subtracting its earlier
+mate instead gives a fifth-clean zero-seed row. Its five true scalar
+moments kill every earlier tap, since the preceding seeds are
+distinct and there are at most five of them including zero.
+This would be a zero word row, so the first five proper sites
+are distinct and active. The same 720-role monomial-deflated
+norm and actual first-silent diagonal contradiction now exclude
+the cyclic case. This reuse does not require an old active
+receiver copy or a new replay.
+
+Together these omissions and the globally active case exclude a
+unique-through-twelve \(a\) with \(M\ne0\) in this exact mask only.
+Repeated-current or zero-pool configurations at physical twelve
+are not excluded here.
 
 
 ### 18.52. A saturated seedless old current is fourth-clean and late

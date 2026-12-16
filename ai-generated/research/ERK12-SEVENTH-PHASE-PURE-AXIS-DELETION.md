@@ -72,7 +72,7 @@ These are the existing [exact split-place tests](erk12-seventh-phase-six-label-l
 
 ## Numerical-zero two-local phase: neither living 18 nor living 17 is the second host
 
-**Scope.** Keep the two-escape phase, wholly raw \(F_5=U+\mathbb Rw\) with its calibrated invariant four-core detected through physical 6, \(n_h\ge6\), two actual local \(L_6\)-lines, and the numerical-zero 15/16 inlet. Apply the [actual signed concentration](#exactly-five-active-labels-the-first-living-zero-cannot-follow-a-raw-literal-origin) to the seven nonzero Lobatto pools; it preserves order, the flags and the local clock spaces. Physical 18 is living proper. Physical 16 is the sole living zero: otherwise the inlet's three measured \(\beta Y^jAv\) moments are supported on at most 17 and 18. One score fails their variance test, and two proper scores satisfy the impossible \(3-4(Y_{17}+Y_{18})+6Y_{17}Y_{18}=0\bmod5\), where proper roots reduce to 3. Physical 15 is raw and \(h\)-active by the original pivot refund. We exclude the reflected clock \(s\) of **either physical 18 or a living physical 17** as the other host. The next two sections treat proper and nonproper raw 17. The two backward-new hosts are not covered.
+**Scope.** Keep the two-escape phase, wholly raw \(F_5=U+\mathbb Rw\) with its calibrated invariant four-core detected through physical 6, \(n_h\ge6\), two actual local \(L_6\)-lines, and the numerical-zero 15/16 inlet. Apply the [actual signed concentration](#exactly-five-active-labels-the-first-living-zero-cannot-follow-a-raw-literal-origin) to the seven nonzero Lobatto pools; it preserves order, the flags and the local clock spaces. Physical 18 is living proper. Physical 16 is the sole living zero: otherwise the inlet's three measured \(\beta Y^jAv\) moments are supported on at most 17 and 18. One score fails their variance test, and two proper scores satisfy the impossible \(3-4(Y_{17}+Y_{18})+6Y_{17}Y_{18}=0\bmod5\), where proper roots reduce to 3. Physical 15 is raw and \(h\)-active by the original pivot refund. We exclude the reflected clock \(s\) of **either physical 18 or a living physical 17** as the other host. The next two sections treat proper and nonproper raw 17. The later sections treat both backward-new hosts.
 
 ### The true cutoff and two crossed reads
 
@@ -196,12 +196,12 @@ In \(A[X]/(F)\) take the padded degree-\((4,4)\) resultant in \(Z\) of the exact
  \frac{F(Z)-F(X)}{Z-X},\qquad
  \frac{X^5D_5(Z)-Z^3(6Z^2-15XZ+10X^2)D_5(X)}{Z-X}.
 \]
-The physical distinct pair must kill both before reduction, so reductions that coincide are not discarded. The multiplication determinants of this resultant have respective nonzero products \(95,65,72,44\bmod113\), forbidding the pair in every role, including the full quadratic coefficient algebra. This excludes raw 17 at nonproper \(u\), completing the physical 17/18 exclusions **only in this guarded numerical-zero two-local phase**. The next section narrows the first backward-new host; the second remains open.
+The physical distinct pair must kill both before reduction, so reductions that coincide are not discarded. The multiplication determinants of this resultant have respective nonzero products \(95,65,72,44\bmod113\), forbidding the pair in every role, including the full quadratic coefficient algebra. This excludes raw 17 at nonproper \(u\), completing the physical 17/18 exclusions **only in this guarded numerical-zero two-local phase**. The following sections treat the two backward-new hosts.
 
 
 ## First backward-new numerical-zero host: rows 14/13 cannot be distinct
 
-**Scope.** Keep the guarded concentrated numerical-zero two-local phase above, with the second host now the first new active reflected clock after \(1,Y_{17},Y_{18}\) in actual backward order. It is physical 14 as verified below. We exclude distinct physical 14/13 clocks, whether 17 lives or is raw. The actual repeat \(Y_{13}=Y_{14}\) and the second-backward-new host remain open.
+**Scope.** Keep the guarded concentrated numerical-zero two-local phase above, with the second host now the first new active reflected clock after \(1,Y_{17},Y_{18}\) in actual backward order. It is physical 14 as verified below. We exclude distinct physical 14/13 clocks, whether 17 lives or is raw. The repeat is treated next; the second-backward-new host is treated separately below.
 
 ### Earn the actual crossed reads
 
@@ -275,6 +275,110 @@ In the mixed case \(L_{td}(e)=0,\ \chi/k_0=(e-s)/(e-t)\), hence the second linea
 | Raw | both living | both living, mixed | 12 / 95, 24 / 87 |
 
 All tests are on coefficient rows, with only known proper differences and the verified \(R_n\) leader inverted. In particular a true raw \(e\) may be nonintegral and no residue for it is chosen: a nonzero padded resultant or constant/linear determinant contradicts the characteristic-zero kernel before any putative reduction of \(e\). Only the distinct 14/13 first-backward-new branch is excluded; the repeated boundary has a different \(L_6\) prefix line.
+
+## First backward-new numerical-zero host: the repeated rows 14/13
+
+**Scope.** Keep the same guarded concentrated numerical-zero two-local phase and first backward-new host \(s=Y_{14}\), with the true cut and four-unmarked-root veto above, but suppose \(Y_{13}=s\). This uses a genuine extra degree-six row and excludes the repeat for either status of 17.
+
+### The true repeated cut and its grade-six extra row
+
+As before \(h_{14},V_{14}\ne0\), \(VD=0\), and \(U_AA\) vanishes at 13 and 14 by strictness. These two same-clock sites must be mixed. If both were raw at a proper host, the active raw 14 would consume the one raw slot outside \(U\); an additional raw axis silent under \(h,r_s\) is a literal \(U\)-axis. If both were raw at a nonproper host, a silent second site is likewise a literal \(U\)-axis by \(U_AA=0\); two active sites would have the same \(r_s/h\) ratio by their two zero \(U_AA\)-reads, contrary to \(r_s\mathbf1_s=0,\ H_s\ne0\). Two living sites are unavailable after concentration. Thus \(s\) is proper, the raw member is active, \(r_s\) is supported just on this pair with opposite nonzero coefficients, and no further \(s\)-site after 6 survives the core. If 14 lives, its zero \(U_A\)-read forces \(R(s)\ne0\), so raw 13 has \(U_{A,13}\ne0\). If 14 is raw, \(R(s)=0\), so living 13 has the same nonzero \(U_{A,13}=\beta_{13}L(s)\). Physical 12 and 11 give new active offhost labels \(x,y\), distinct from all \(1,u,t,s\) and from each other by the true offhost census.
+
+On the physical suffix 13–18, the four distinct active \(h\)-clocks \(1,u,t,s\) and the two independent \(a,s\) contrasts give rank six for \(L_6\): at \(a\), raw15 is active and \(r_a\) reads 16 but not 15; at \(s\), the mixed pair gives an independent contrast since \(H_s\ne0\). The unique paid sixth prefix line through 12 is \(h(Y-1)(Y-u)(Y-t)(Y-s)\). The same \(4+7=11\) pairing puts \(VYD,U_AD\) in \(L_6\) through 12: \(D_{14,13}=0\) since the two clocks agree, and \(U_A\) stops at 13. At 12 the former is \(s(VD)_{12}=0\), because all contributing \(V\)-sites above 12 have clock \(s\). Therefore
+\[
+ V_sD=0,\qquad V_s=V(Y-s),\qquad U_AD=\eta h(Y-1)(Y-u)(Y-t)(Y-s).
+\]
+At the actual cut \(x=Y_{12}\), \(VD=0\) gives \(U_AA=(x-s)U_A\), and \((U_AD)_{12}=(x-s)(U_AA)_{12}\). At \(y=Y_{11}\), the genuine \(V_sD\)-read gives \((x-s)V_{12}(y-x)A_{12,11}=0\). Hence \(V_{12}A_{12,11}=0\) whether the source is raw or living. It follows both that \(V_s A\) stops at 10 and that \(U_AA=(y-s)U_A\) at 11, using \(VD=0\) and \(VY A=sVA\) there. If \(V_{12}\ne0\), the actual tap \(A_{12,11}=0\) is earned, and then \((U_AD)_{11}=(y-s)(U_AA)_{11}\) as well. This last mark need not follow when \(V_{12}=0\).
+
+In fact \(\eta\ne0\). If zero, then \(U_A=U_AA=0\) at 12, so \(U_{A,13}\ne0\) forces \(A_{13,12}=0\). At 11, \(U_AD=0\) now forces \(A_{13,11}=0\), since \(Y_{11}\ne s\) and the only other later \(U_A\)-read is zero. Thus \(U_AA=0\) at 11 too, so \(U_A=0\) by the true \(U_AA=(y-s)U_A\) just proved. This would give the forbidden four unmarked roots \(t,u,x,y\).
+
+For a polynomial \(P\), use the weighted primitive \(\mathcal J P(y)=y^{-1}\int_0^y vP(v)\,dv\). Write
+\[
+ M=\mathcal J L=yQ_0,\quad M_1=\mathcal J M,\quad
+ J=(Y-s)L-M,\qquad J_2=(Y-s)M-2 M_1.
+\]
+These are exactly the first and second weighted primitives of \((Y-s)(Y-1)(Y-\tfrac12)\): \(\mathcal J(YP)=Y\mathcal J P-\mathcal J^2P\) by integration by parts. The new row is the **actual** \(V_s A^2\), of absolute cost six. Its correction from \(\beta J_2(Y)\) annihilates \(E_5+\mathbb RT\): pair cost \(6+5=11\), use the two true primitives of the scalar model (ordinary order), and the \(\mu h(Y-1)(Y-s)A^2\) correction kills \(E_5\) since \(A^2E_5\subset E_7\) and the two marks land in \(E_9\) killed by \(h\); both rows kill \(T\). Thus
+\[
+                 V_s A^2=\beta J_2(Y)+hG(Y)+\lambda_a r_a+\lambda_s r_s,\qquad \deg G\le4 .
+\]
+Since \(V_s A\) stops at 10, this row is zero from 10 onward. The raw15 read gives \(G(1)=0\), so \(K=G/(X-1)\) is cubic at most. At the complete \(s\)-pool both actual mixed reads of \(V_s A^2\) and \(U_AA\) vanish; other \(s\)-sites are literal raw \(U\)-axes, silent under every term in these weighted rows. The local contrast cancels in the pool. At each offhost \(z=u,t,x,y\) use its literal zero \(V_s A^2\)-read. In particular at each raw such read \(K(z)=0\). This is an additional genuine cost-six calculation, not a bound on \(L_7\) or an assertion that the first advance alone adds a constraint.
+
+### Scalar rules and known pivots
+
+Use \(\phi=120Q_0/(X-1)^2,\ H=30R_3/(X-1),\ Q=(X-u)(X-t),\ B=(X-s)R\). At \(t,u\) we have \(H=\phi R\), and at the pooled \(s\) the zero \(U_AA\) gives \(H_sR_3(s)=-\beta_s M(s)\). Thus
+\[
+ K(s)=J_2(s)H(s)/(30M(s)).
+\]
+Here \(H_s=h_s\mathbf1_s\) is the physical pool, distinct from the polynomial \(H\). At a marked site \(z\) (always \(x\), and \(y\) when \(A_{12,11}=0\)), the true identities give \(U_A/h=\eta (z-1)Q(z)/(z-s)\) and \(U_AA=(z-s)U_A\). A marked raw \(e\) gives \(B(e)=\eta Q(e),\ H(e)=30\eta Q(e)\). At a marked living \(z\), elimination gives
+\[
+ H(z)=\phi(z)R(z)+\eta Q(z)\left[30-\phi(z)/(z-s)\right],\qquad
+ K(z)=\frac{4J_2(z)}{z(z-1)^2}\left[R(z)-\eta Q(z)/(z-s)\right].
+\]
+The latter value also holds at the living unmarked \(u,t\), where \(Q=0\). If \(V_{12}=0\) and we do not know the second tap, the **actual** \(U_AA=(y-s)U_A\) instead gives
+\[
+                K(y)J(y)=(B(y)-H(y)/30)J_2(y)
+\]
+at living \(y\), or \(K(y)=0,\ H(y)=30B(y)\) at raw \(y\). At \(x\), the true \(D_2=\Delta Q\) relation gives
+\[
+          x V_x/h_x=Q(x)\,[4(x-\tfrac12)\eta/(x-s)-\Delta],\qquad
+          \Delta=2R(1)/[(1-u)(1-t)] .
+\]
+In particular if 17 lives, \(\mu\ne0\) and a raw 12 has \(V_{12}=\mu h_{12}(x-1)\ne0\). In the branch \(V_{12}=0\), 12 is therefore proper, \(x\ne1/2\), and \(\eta=\Delta(x-s)/(4(x-\tfrac12))\). If 17 is raw, \(\mu=0\), \(t=1/2\), and \(V_{12}=0\) holds exactly when 12 is raw.
+
+### Living 17: the three inventories
+
+Scale \(R,H,K,\eta\) by the common tail-calibration factor \(4t(1-2u)(t-u)\), using the same \(R_n\) as in the distinct proof. Real \(u,t\) are distinct proper nonmidpoints.
+
+* **Two raw crossed reads.** The tap is zero by \(V_{12}\ne0\), and \(H-30\eta Q\) and \(B-\eta Q\) are nonzero quadratics sharing the two distinct raw roots (test \(t\)). Their proportionality at \(t,u\) gives \(\phi(u)(t-s)-\phi(t)(u-s)=0\), since \(R(t),R(u)\ne0\). The exact role product is nonzero.
+* **Two living crossed reads.** If the tap is zero, the four quadratic values \(H(u),H(t),H(x),H(y)\) solve for \(\eta\) by their degree-two interpolation test. The coefficient of \(\eta\) is a verified unit at the chosen place in every role. If \(V_{12}=0\), instead use its displayed formula for \(\eta\), the three values at \(t,u,x\) for \(H\), and the true \(J(y)\)-equation for \(K(y)\) (whose \(J(y)\) is a verified unit). In both alternatives the five values \(K(t),K(u),K(x),K(y),K(s)\) contradict cubic interpolation.
+* **Mixed \(e\) raw, \(z\) living.** When the tap is zero, put \(H_*=H-30\eta Q,\ B_*=B-\eta Q\); both vanish at \(e\). Divide \(X-e\) in their affine quotients and compare at \(t,u,z\), using \(g(v)=\phi(v)/(v-s)\). The actual \(e\ne z,t,u\) yields
+  \[
+   A_0(u-e)+C_0(t-e)=0,\quad
+   A_0=(g(t)-g(z))B(t)(z-u)/(t-u),\quad
+   C_0=(g(u)-g(z))B(u)(z-t)/(u-t).
+  \]
+  The leader \(A_0+C_0\) and the reconstructed \(Q(e)\) are units at the split place. Thus recover \(e\), \(\eta=B(e)/Q(e)\), and \(H_*\) by interpolation on \(t,u,e\). The five cubic values \(K(t),K(u),K(z),K(s),K(e)=0\) are impossible by a matrix determinant (no division by \(e-s,e-z\) at a residue place). When \(V_{12}=0\), \(x\) lives and \(y=e\) is raw. Reconstruct \(\eta,H,K\) from \(x,t,u,s\) as above; \(H(e)-30B(e)=K(e)=0\) is excluded by the padded \((2,3)\) resultant. Neither degree is assumed attained nor any raw residue chosen in this last branch.
+
+### Raw 17: cancel the genuine affine root
+
+Here \(R=k_0(X-u)\), \(t=1/2\), \(u\) is raw nonproper, and \(H=R L_1\) with \(L_1\) affine and \(L_1(t)=\phi(t)\). Also \(K(u)=0\) by the new actual row, so \(\widehat K=K/R\) is quadratic at most. These are exact polynomial divisions from actual raw reads, including \(u=0\). Let \(r=\eta/k_0\).
+
+* If both 12 and 11 are raw, \(U_AA=(z-s)U_A\) at both gives \(H(z)=30B(z)\). This equation also holds at \(u\). Thus the degree-two polynomials \(H\) and \(30B\) agree identically; their value at \(t\) gives \(s=t-\phi(t)/30=7/30\). This is not a proper root (the proper labels are integral at five).
+* If both live, \(V_{12}\ne0\) earns the zero tap. The two equations
+  \[
+     L_1(z)=\phi(z)+r(z-t)[30-\phi(z)/(z-s)]
+  \]
+  and \(L_1(t)=\phi(t)\) solve for \(r,L_1\) by a unit-leading affine interpolation test. At each \(z=t,x,y\),
+  \(\widehat K(z)=4[1-r(z-t)/(z-s)]J_2(z)/(z(z-1)^2)\), with the mark term zero at \(t\); at \(s\) the pooled value is \(J_2(s)L_1(s)/(30M(s))\). The four values contradict quadratic interpolation.
+* If 12 lives and 11 is raw \(e\), the same zero tap gives \(r=(e-s)/(e-t)\) and \(L_1(e)=30(e-s)\). Substituting the affine interpolant of \(L_1(t),L_1(e)\) into the true living \(x\)-equation and canceling \(e-x\ne0\) gives \(\phi(t)(x-s)=\phi(x)(t-s)\), excluded directly.
+* If 12 is raw \(e\) and 11 lives at \(y\), allow a nonzero \(A_{12,11}\). At raw 12, the true \(H(e)=30B(e)\) gives the affine \(Z_1=(X-s)-L_1/30\) a root \(e\), and \(Z_1(t)=7/30-s\ne0\). The new \(K(e)=0\) makes \(A_1=\widehat K/Z_1\) genuinely affine. At \(s\) its pooled value gives \(A_1(s)J(s)=J_2(s)\), because \(J(s)=-M(s)\). At \(t\) the unmarked ratio gives the same equation since \(J(t)=L(t)Z_1(t)\). At \(y\) use the actual \(U_AA=(y-s)U_A\) equation, which gives \(\widehat K(y)J(y)=Z_1(y)J_2(y)\). The sole root of \(Z_1\) is the raw \(e\), so \(Z_1(s),Z_1(t),Z_1(y)\ne0\). The resulting three equations for affine \(A_1\) are inconsistent; multiply by the \(J\)-factors in the coefficient test, thereby not assuming their invertibility at a mark.
+
+### Exact scope of the arithmetic
+
+At 181 the same five proper roots split distinctly as \(52,81,91,101,130\), midpoint \(91\). Use all ordered roles with \(u,t\) distinct nonmidpoints if 17 lives and with \(t=91\) otherwise. In the \(V_{12}=0\) living-17 branch exclude \(x=91\) for the real \(\Delta\)-reason above. There is no omission based on a raw or proper site's residue other than these unit-leading label identifications. The [shared exact replay](erk12-seventh-phase-six-label-lobatto.py), `--two-escape-numeric-first-backward-new-repeat`, checks the needed interpolation leaders and inverted factors before giving the following nonzero products:
+
+| 17 | 11/12 inventory (mixed order described by 12 first) | count / product mod 181 |
+|---|---|---:|
+| Raw | both living | 24 / 42 |
+| Raw | living/raw | 12 / 24 |
+| Raw | raw/living | 12 / 12 |
+| Living | both raw | 36 / 33 |
+| Living | both living, actual tap zero or \(V_{12}=0\) | 72 / 177, 48 / 147 |
+| Living | mixed, actual tap zero or \(V_{12}=0\) | 72 / 14, 48 / 60 |
+
+The raw17 both-raw case used only the exact nonproper number \(7/30\). These cases exhaust the actual repeated 13 boundary in this first-backward-new chart (tap zero is proved whenever \(V_{12}\ne0\)). Together with the independent distinct-13 proof, this excludes the first backward-new second host in the guarded concentrated numerical-zero two-local phase. The second backward-new host is treated separately below.
+
+## Exhaustion of the guarded numerical-zero two-local inlet
+
+The preceding sections eliminate the hosts \(u=Y_{17},t=Y_{18}\), and \(Y_{14}\). To finish the host inventory, suppose the second local host \(s\) is none of those three. This does not presume that \(s\) is individually \(h\)-active. The original eleven-pool ledger and \(h\odot U=0\) only use the two local lines and the actual extra head feature at numerical zero, not the location of \(s\). A raw silent \(s\)-read after 6 with \(U_AA=0\) must have \(r_{s,i}=0\) by the true accessory coefficient. Its literal anchored raw axis kills \(W\), belongs to true \(E_6\) and is pure by scalar separation. As its clock mark is pure too, the pure clock preimage puts it in \(F_5\), then \(U\) by locality, contrary to the detected \(U\)-prefix. A silent living \(s\)-read cannot have \(U_A=0\) since \(\beta L\ne0\) at a proper clock.
+
+At physical14 the strict zero \(U_A,U_AA\)-reads give a fresh active offhost \(d=Y_{14}\). The \(D_2\)-identity gives \(V_{14}\ne0\); the paid \(VD\) loses the accessory by the true inlet and vanishes at the four active labels \(1,u,t,d\), so \(VD=0\). At 13 the offhost \(d\) and the older tail labels cannot recur by the fibre ledger. The actual \(VD_{13}\)-read then forces \(A_{14,13}=0\), so \(U_A,U_AA=0\) at 13 and the silent tests make it fresh active. Unless its clock is \(s\), the four true zero reads at \(u,t,d,Y_{13}\) are all offhost and give the forbidden unmarked quadruple. Thus **\(s=Y_{13}\)** is the second backward-new clock. No farther or silent host needs a separate arithmetic check.
+
+For this actual order \(d=Y_{14},s=Y_{13}\), the distinct receiver calculation applies without physically exchanging any rows. A zero \(\rho=r_{s,13}\) would again give the unmarked quadruple \(u,t,d,s\). Otherwise the true sixth line through 12 is \(Z=r_s-\rho h B_s^*(Y)/h_{13}\), with the same cardinal at \(s\) against \(1,u,t,d\), and \(VYD=\kappa Z,\ U_AD=0\) by the same support bounds. The actual weighted taps at 12 are \(P=V_{14}A_{14,12}\) at \(d\), \(Q=V_{13}A_{13,12}\) at \(s\). Then \(VD=0\) gives \((x-d)P+(x-s)Q=0\) and hence \((VYD)_{12}=(x-s)(x-d)U_{A,12}\). If \(\kappa=0\), a fresh offhost 12 is an impossible fourth unmarked root with \(u,t,d\); a repeat \(x=s\) must instead be the true mixed peer from its zero \(U_AA\)-read. That gives \(U_{A,12}\ne0\), kills **\(A_{14,12}\)** by \(VD=0\), and earns **\(A_{13,12}\ne0\)**. The mixed fibre has no further late site, so \(U_AD=0\) gives \(A_{12,11}=0\); the same two-tap read at 11 forces the forbidden fourth unmarked root there. Thus \(\kappa\ne0\); the two actual offhost crossings and \(A_{12,11}=0\) follow as before. Their model is exactly the receiver mark \((X-u)(X-t)/(X-s)\). The nine existing degree-padded checks distinguish the **host** \(s\) from the **other receiver** \(d\), not their physical order, and rule out this final distinct case. In particular no new scan or use of the repeated-first case is needed for the second-backward-new exit itself.
+
+Consequently this guarded concentrated numerical-zero **two-local** inlet is impossible. Other numerical-zero phases and the unrestricted ERK12 stage interval are not covered.
+
+**Remaining numerical-zero possibility.** Keep the same calibrated, wholly raw \(F_5\) two-escape hypotheses and the true numerical-zero 15/16 inlet, without prescribing the number of local lines. A living member \(j\) of that pair gives the nonzero local row \(e_j^*-e_1^*\in L_6\): the two scalar reads agree at zero, the true fifth pure reads vanish there, and both coordinates miss \(T\). This is the only possible nonliteral living zero, since two would give independent local rows at one clock. The [sixth-bank lemma](#two-clock-escapes-the-exact-sixth-bank-and-its-local-fibres) forces \(\tau\in V\) wholly raw, so the [same-clock concentration](#exactly-five-active-labels-the-first-living-zero-cannot-follow-a-raw-literal-origin) is available and leaves the living zero in the pair. The [exact-five ledger](#exactly-five-active-second-adjoint-labels-a-tight-raw-head-count) already rules out five active labels here; at six or more, the sixth-bank bound gives at most two local lines. The exclusion just proved therefore reduces any surviving inlet in this chart to **exactly one** local line, at numerical zero. It does not exclude the one-local case.
 
 ## Exactly five active labels: the critical third clock is impossible
 

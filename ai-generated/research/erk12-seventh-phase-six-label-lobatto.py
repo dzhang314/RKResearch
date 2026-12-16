@@ -400,8 +400,8 @@ if '--two-escape-numeric-nonproper-raw17' in _host_args:
     two_escape_numeric_nonproper_raw17()
 
 
-def two_escape_numeric_first_backward_new_distinct():
-    """Exact receiver-host selector for distinct physical 14 and 13."""
+def two_escape_numeric_first_backward_new(*, repeated=False):
+    """Shared exact selector for the two physical 14/13 receiver orders."""
     p = 181
     inv = lambda x: pow(x % p, -1, p)
     D = lambda x: 132*x**5-330*x**4+300*x**3-120*x*x+20*x-1
@@ -472,6 +472,100 @@ def two_escape_numeric_first_backward_new_distinct():
                     M[k][j] = (M[k][j]-b*M[i][j])%p
         return d%p
 
+    if repeated:
+        def res(A,B):
+            m,n = len(A)-1,len(B)-1
+            return det([[0]*i+q[::-1]+[0]*(k-i-1)
+                        for q,k in ((A,n),(B,m)) for i in range(k)])
+
+        def coeff(xs,ys):
+            return sum(y*inv(prod(x-z for z in xs if z!=x)) for x,y in zip(xs,ys))%p
+
+        L = lambda x: x*(x-1)**2*inv(4)%p
+        M = lambda x: x*P(x)*inv(120)%p
+        M1 = lambda x: x**3*(2*x*x-6*x+5)*inv(240)%p
+        J = lambda x,s: ((x-s)*L(x)-M(x))%p
+        J2 = lambda x,s: ((x-s)*M(x)-2*M1(x))%p
+
+        out = {}
+        def pay(key,v):
+            out.setdefault(key,[]).append(v%p)
+
+        nonmid = [x for x in roots if x!=mid]
+        # Raw 17, both crossed living. R cancels everywhere, including the pole pool.
+        t = mid
+        for s,x,y in permutations(nonmid,3):
+            T = [t,x,y]
+            scale0 = lambda z: (z-t)*(30-phi(z)*inv(z-s))%p
+            eta = -coeff(T,[phi(z) for z in T])*inv(coeff(T,[scale0(z) for z in T]))%p
+            Ls = at(interp([t,x],[phi(t),phi(x)+eta*scale0(x)]),s)
+            val = lambda z: 4*(1-eta*(z-t)*inv(z-s))*J2(z,s)*inv(z*(z-1)**2)%p
+            pay('uR2L',coeff([t,x,y,s],[val(t),val(x),val(y),J2(s,s)*Ls*inv(30*M(s))]))
+        for s,y in permutations(nonmid,2):
+            # Raw 17, 12 living: the distinct raw 11 forces this constant determinant.
+            pay('uR-LR',P(y)*(t-1)**2*(t-s)-P(t)*(y-1)**2*(y-s))
+            # Raw 17, 12 raw: K/Z affine at t,s,y, without dividing J(z).
+            xs = [t,s,y]
+            pay('uR-RL',coeff(xs,[J2(x,s)*prod(J(z,s) for z in xs if z!=x) for x in xs]))
+
+        for t,u in permutations(nonmid,2):
+            bt,bu = t*(1-2*u)*(t-1),-(2*t-1)*u*(u-1)
+            R = [(-bt*u+bu*t)%p,(bt-bu)%p]
+            assert at(R,1) and at(R,u) and at(R,t)
+            Q = mul([-u,1],[-t,1])
+            delta = 2*at(R,1)*inv((1-u)*(1-t))%p
+            left = [x for x in roots if x not in (t,u)]
+            for s in left:
+                pay('uL2R',P(u)*(t-1)**2*(t-s)-P(t)*(u-1)**2*(u-s))
+            for s,x,y in permutations(left):
+                mode = lambda z: at(Q,z)*(30-phi(z)*inv(z-s))%p
+                T = [t,u,x,y]
+                c0 = coeff(T,[phi(z)*at(R,z) for z in T])
+                c1 = coeff(T,[mode(z) for z in T])
+                for branch in ('true','zeroV'):
+                    if branch=='true':
+                        eta = -c0*inv(c1)%p
+                    else:
+                        if x==mid:
+                            continue
+                        eta = delta*(x-s)*inv(4*(x-mid))%p
+                    H = interp([t,u,x],[phi(t)*at(R,t),phi(u)*at(R,u),phi(x)*at(R,x)+eta*mode(x)])
+                    val = lambda z: 4*(at(R,z)-eta*at(Q,z)*inv(z-s))*J2(z,s)*inv(z*(z-1)**2)%p
+                    vy = val(y) if branch=='true' else ((y-s)*at(R,y)-at(H,y)*inv(30))*J2(y,s)*inv(J(y,s))%p
+                    pay('uL2L-'+branch,coeff([t,u,x,y,s],[val(t),val(u),val(x),vy,J2(s,s)*at(H,s)*inv(30*M(s))]))
+
+            for s,y in permutations(left,2):
+                B = mul([-s,1],R)
+                g = lambda z: phi(z)*inv(z-s)%p
+                A = (g(t)-g(y))*at(B,t)*(y-u)*inv(t-u)%p
+                C = (g(u)-g(y))*at(B,u)*(y-t)*inv(u-t)%p
+                e = (A*u+C*t)*inv(A+C)%p
+                # The arithmetic unit check for the actual raw clock's reconstructed fibre.
+                eta = at(B,e)*inv(at(Q,e))%p
+                H = add(interp([t,u,e],[phi(t)*at(R,t),phi(u)*at(R,u),0]),scale(Q,30*eta))
+                val = lambda z: 4*(at(R,z)-eta*at(Q,z)*inv(z-s))*J2(z,s)*inv(z*(z-1)**2)%p
+                yr = [val(t),val(u),val(y),J2(s,s)*at(H,s)*inv(30*M(s)),0]
+                pay('uLM-true',det([[1,z,z*z,z**3,w] for z,w in zip([t,u,y,s,e],yr)]))
+
+            for s,x in permutations(left,2):
+                if x==mid:
+                    continue
+                B = mul([-s,1],R)
+                eta = delta*(x-s)*inv(4*(x-mid))%p
+                H = interp([t,u,x],[phi(t)*at(R,t),phi(u)*at(R,u),
+                                    phi(x)*at(R,x)+eta*at(Q,x)*(30-phi(x)*inv(x-s))])
+                val = lambda z: 4*(at(R,z)-eta*at(Q,z)*inv(z-s))*J2(z,s)*inv(z*(z-1)**2)%p
+                K = interp([t,u,x,s],[val(t),val(u),val(x),J2(s,s)*at(H,s)*inv(30*M(s))])
+                assert len(H)==3 and len(B)==3 and len(K)==4
+                pay('uLM-zeroV',res(add(H,scale(B,-30)),K))
+
+        expected = {'uR2L':(24,42),'uR-LR':(12,24),'uR-RL':(12,12),
+                    'uL2R':(36,33),'uL2L-true':(72,177),'uL2L-zeroV':(48,147),
+                    'uLM-true':(72,14),'uLM-zeroV':(48,60)}
+        assert {key:(len(v),prod(v)%p) for key,v in out.items()} == expected
+        print('first backward-new: repeated 14/13, mod181',expected)
+        return
+
     def mixed(H,B,Q,s,y):
         # Add (y-s)H(e)Q(e), then divide the actual distinct e-y.
         By,Qy,Hy = at(B,y),at(Q,y),at(H,y)
@@ -540,7 +634,9 @@ def two_escape_numeric_first_backward_new_distinct():
 
 
 if '--two-escape-numeric-first-backward-new-distinct' in _host_args:
-    two_escape_numeric_first_backward_new_distinct()
+    two_escape_numeric_first_backward_new()
+if '--two-escape-numeric-first-backward-new-repeat' in _host_args:
+    two_escape_numeric_first_backward_new(repeated=True)
 
 
 def two_escape_five_critical():

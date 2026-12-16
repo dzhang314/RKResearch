@@ -8698,10 +8698,10 @@ with the seven nonterminal live labels, as in the
 [shared-clock chronology](DIRK14-GENERIC-SHARED-CLOCK-CHRONOLOGY.md#2-chronology-forced-by-shared-labels).
 In the chart \(m=5,e=4\) **without a dead numerical zero**,
 write \(\lambda\) for the sole exterior dead label. The first
-proper live row can only be physical nine or ten, and the second
-proper live row cannot be consecutive, by §§17.2 and 17.7.
-Thus all remaining exterior clocks are among the finite
-first-eleven exceptions of §17.3.
+proper live row can only be physical nine or ten and the second
+at most twelve without being consecutive (§§17.2, 17.7).
+Thus the remaining placements are (9,11), (9,12), (10,12), among
+the finite first-eleven exceptions of §17.3.
 A dead numerical unit is not the literal live terminal;
 its specialization is excluded in §§17.4–6. The finite
 candidates are not asserted feasible, and this is not a new
@@ -9760,7 +9760,63 @@ only the ordered proper labels; the §13 split-root lift
 checks all their actual roles. There is no sampled
 exterior parameter or numerical interval assumption.
 This excludes the two early adjacent placements; the
-nonadjacent \(i_a=9,10\) cases remain open here.
+nonadjacent \(i_a=9,10\) cases are narrowed further below.
+
+#### The second proper receiver is at most twelve
+
+The earlier count \(15-i_b\) also holds when \(i_a=9,10\).
+For \(i_b=14\) or \(13\), the preceding **strict-\(r\)**
+cuts apply unchanged: these use the unshared reverse
+receiver, actual seeded \(0,S\), and one or two later
+dead rows, not the number of intervening rows before
+\(s\). The no-late case at \(i_b=15\) is already excluded.
+Only the one exterior at \(i_b=14\) or the mixed
+active proper-first case at \(i_b=13\) can survive those
+local cuts. Use their already paid polynomial constraints,
+before comparing the two receivers:
+
+* In the sole exterior case, the true third proper
+  \(Nd\) residual above is the degree-three polynomial
+  \(P_3(\xi)\).
+* In the mixed case, the homogeneous resultant of the
+  binary cubic \(\mathcal C(A,B)\) and proper-first
+  \(D(\xi;A,B)\) is necessary at the actual \(\xi\).
+  The latter is linear in \(A,B\) with coefficients of
+  \(\xi\)-degree at most two, so the resultant has degree
+  at most six. Use the three linear-form rows in its
+  Sylvester matrix; no division by an actual \(M\) or
+  assumption on its residue is used.
+
+Now use the same forward variable-exterior bank of §17.3
+at \(i_a=9,10\), with \(\lambda=1-\xi\) still a **measured**
+forward label. For each ordered proper role, the selected
+fully split prime has integral coefficients and unit
+leader for the late parameter polynomial. Thus any actual
+\(\xi\) is integral at an extension of the proper-root
+place, and its residue belongs to an irreducible factor.
+Check the forward guard denominators and values in every
+such factor field, not just on prime-field roots. This
+pays the original stage-nine/ten exclusions at the
+actual exterior. The two receiver orders and word
+orientations are kept separate.
+
+The [exact intersection replay](dirk14-exterior-clock-intersection-replay.py)
+takes the shared exterior runner path and a final
+argument `sole` or `mixed`. It reuses the existing
+late cubic, mixed profile, early guard and typed-row
+arithmetic. The 720 sole cubics at \(5000321\) give 244
+distinct pair-local residue factors; the 120 mixed sextics
+at \(5001299\) give 336. All measured/cardinal, signed
+Gram, half-factor, short hull and short-cardinal guards
+survive. The stage-nine/ten/typed/two-geometric counts
+are \(118584,191540,82960,58560\) and
+\(163296,263760,114240,80640\), respectively.
+All actual proper tuples are covered by the §13 split lift;
+no ordering or interval premise on the exterior is added.
+
+Thus the remaining placements are \((9,11),(9,12),(10,12)\),
+among the finite first-eleven exceptions. No existence
+or exclusion of the remaining placements is asserted.
 
 
 ## 18. Six shared proper labels without a dead zero

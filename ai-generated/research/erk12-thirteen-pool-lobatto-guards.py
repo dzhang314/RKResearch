@@ -1238,6 +1238,77 @@ def living_origin_both_live_double_raw():
     assert (p5.eval(B0)-p5.eval(A0)*r0**3*(6*r0*r0-15*r0+10))%p==30
     print("mod 41: early Hermite degree 9, gcds 1/1, critical-living residual 30",flush=True)
 
+def numerical_zero_anchored_surplus():
+    """Exact tap decoder at reflected pole a=1, with an anchored raw sigma read."""
+    rt = roots(283, [69, 106, 142, 178, 215])
+    a, half = E(1), E(1)/2
+    proper = [x for x in rt if x != half.v[0]]
+    assert len(proper) == 4
+
+    def factor(x):
+        return [-x, E(1)]
+
+    def check(v, w, p, q):
+        assert pair(a, v, w, p, q) or J2(a, p, q)
+
+    def one_of_the_taps_lives(Q, v, w, *eligible):
+        for f in eligible:
+            reject_mixed(Q, a, v, w, f, J2)
+            # Supports either physical orientation of the live/raw repeat.
+            repeated_lobatto_gram(a, v, w, f)
+
+    # Living 17 and two living checkpoints: the two distinct raw taps
+    # leave one unused root of the actual cubic. Equation (6) is quadratic
+    # in that unused root; never interpolate J2 with three samples.
+    both = 0
+    for u0, t0 in itertools.permutations(proper, 2):
+        for v0, w0 in itertools.combinations([x for x in rt if x not in (u0, t0)], 2):
+            f0, = [x for x in rt if x not in (u0, t0, v0, w0)]
+            u, t, v, w, f = map(E, (u0, t0, v0, w0, f0))
+            A = r3(a, u, t, v, w, R1(a, u, t))
+            b, c = A[2], A[1]
+            C = degree_two(lambda h: pair(a, v, w, c+b*h+h*h, -b-h))
+            assert len(gcd(A, C)) == 1
+            one_of_the_taps_lives(A, v, w, f)
+            both += 1
+
+    # Living 17 and one raw checkpoint: its true R1 factor leaves the
+    # only possible raw tap quadratic. Two proper labels are left over.
+    single = 0
+    for u0, t0 in itertools.permutations(proper, 2):
+        for w0 in [x for x in rt if x not in (u0, t0)]:
+            f0, g0 = [x for x in rt if x not in (u0, t0, w0)]
+            u, t, w, f, g = map(E, (u0, t0, w0, f0, g0))
+            R = R1(a, u, t)
+            v = -R[0]/R[1]
+            A = exact(r3(a, u, t, v, w, R), factor(v))
+            assert len(A) == 3
+            check(v, w, A[0], -A[1])
+            check(v, w, f*g, f+g)
+            one_of_the_taps_lives(A, v, w, f, g)
+            single += 1
+
+    # Raw 17: t=a/2; the remaining actual raw quadratic is independent
+    # of the unknown u. Neither raw tap can share that active raw clock.
+    raw = 0
+    Q0 = [E(), E(1)/12, -E(1)/8, E(1)/20]
+    for v0, w0 in itertools.combinations(proper, 2):
+        f0, g0 = [x for x in proper if x not in (v0, w0)]
+        v, w, f, g = map(E, (v0, w0, f0, g0))
+        B = mul(factor(v), factor(w))
+        k = ev(Q0, a)/((a-half)*ev(B, a))
+        A = exact(add(Q0, scale(mul(factor(half), B), -k)), factor(a))
+        assert len(A) == 3
+        A = scale(A, 1/A[-1])
+        check(v, w, A[0], -A[1])
+        check(v, w, f*g, f+g)
+        one_of_the_taps_lives(A, v, w, f, g)
+        raw += 1
+
+    assert (both, single, raw) == (36, 36, 6)
+    print("p283 numerical-zero anchored surplus: 36 both-live checkpoints, "
+          "36 one-raw, 6 raw17; all actual distinct and mixed-repeat roles excluded", flush=True)
+
 import sys
 
 if sys.argv[1:]==["living-origin-double-raw"]:
@@ -1248,6 +1319,8 @@ elif sys.argv[1:]==["living-origin-double-living"]:
     living_origin_double_living()
 elif sys.argv[1:]==["living-origin-both-live-double-raw"]:
     living_origin_both_live_double_raw()
+elif sys.argv[1:]==["numerical-zero-anchored-surplus"]:
+    numerical_zero_anchored_surplus()
 else:
     earlier_unit()
     zero_legendre()

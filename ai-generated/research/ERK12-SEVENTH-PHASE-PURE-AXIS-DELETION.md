@@ -1489,6 +1489,56 @@ have any nonanchored \(h\)-read: at least
 solely by anchored raw reads. These are pooled support
 budgets, not bounds on signs or individual weights.
 
+## Anchored raw rank and the physical living trace
+
+This is an actual rank lemma over any field with \(12!\) invertible,
+conditional on the true grade-six models and moments, \(\dim F_6=7\),
+\(W=hP_3(C)+\mathbb R\sigma=\operatorname{Ann}E_6\), and at least six
+distinct active anchored raw \(h\)-labels. The geometric consumers
+below remain real. Let \(\mathcal R\) be the coordinate space of the
+\(g\) anchored raw positions, excluding literal origin even if raw.
+Write \(\varepsilon=1_{\{\sigma|_{\mathcal R}\ne0\}}\).
+
+A column in \(E_6\cap\mathcal R\) has scalar model \(P=XQ\), \(\deg Q\le5\),
+by its literal anchor. The six true ordinary moments say
+\(\int_0^1X^{i+1}Q(X)\,dX=0\), \(0\le i\le5\).
+The coefficient matrix \((1/(i+j+2))_{0\le i,j\le5}\) is Cauchy:
+its determinant has only nonzero differences \(1,\ldots,5\) in the
+numerator and sums \(2,\ldots,12\) in the denominator, so \(P=0\).
+Thus it is a pure. The four \(h\)-marks are independent on
+\(\mathcal R\), and a cubic cannot represent a nonzero raw
+\(\sigma\)-restriction since it would vanish at at least five offpole
+active raw labels. Hence
+\[
+ V_{\rm raw}=F_6\cap\mathcal R=E_6\cap\mathcal R,\qquad
+ \dim V_{\rm raw}=g-4-\varepsilon,\qquad
+ s:=\dim(F_6/V_{\rm raw})=11+\varepsilon-g.
+\]
+This is the dimension of the actual physical living trace; literal
+origin always has zero pure read. In particular the matched ledger
+\(g=11+\varepsilon\) has all \(F_6\) raw.
+
+### Literal same-clock comparisons in the trace
+
+Suppose the genuine terminal pure \(\tau=T_0(c)-\kappa e_{19}\) is not
+raw and \(\varepsilon=1\). At a clock with \(k\) nonanchored preterminal
+sites, their \(k-1\) independent read differences kill scalar
+polynomials, \(V_{\rm raw}\), and \(\tau\). Any combination that also
+kills \(F_6\) lies in \(W\) and is clock-local. Its cubic \(h\)-multiplier
+vanishes at at least four active labels outside that clock and the
+\(\sigma\)-clock. The combination is therefore a multiple of \(\sigma\),
+which has a nonzero anchored raw read whereas the differences do not.
+Consequently these differences inject into the dual of the living
+trace and annihilate the nonzero trace of \(\tau\); thus \(k\le s\).
+
+In particular, at \(s=1,\varepsilon=1\) a same-clock pair there forces
+\(\tau\) raw, including a separate living zero compared to literal
+origin even when origin is raw. Neither an anchored raw constituent
+nor a pair involving terminal 19 qualifies. This only makes
+\(\tau\) raw, not all of \(F_6\). At \(\varepsilon=0\) the same
+argument for a pair and nonraw \(\tau\) at \(s=1\) would instead
+pin \(\sigma\) to the literal contrast.
+
 ## Tight anchored-raw ledger: thirteen effective \(h\)-pools at most
 
 Keep the same actual phase and suppose \(g=10+\delta\), with
@@ -3204,10 +3254,9 @@ this ledger **at a proper pole**; the \(g=11,\delta=0,\varepsilon=1\)
 ledger, a numerical-zero pole, and other alignment phases are not
 included.
 
-The anchored raw \(W\)-rank is \(4+\varepsilon\) by at least five
-offpole active raw labels. Its true \(E_6\) kernel has dimension
-seven, is pure by its anchor and ordinary moments, and is all \(F_6\).
-Thus the true terminal pure is wholly raw. The terminal is the sole
+The [anchored raw rank lemma](#anchored-raw-rank-and-the-physical-living-trace)
+makes the physical living trace zero here, so the true terminal pure
+is wholly raw. The terminal is the sole
 living unit and the ordinary rule is exactly the seven effective
 Lobatto labels, by the endpoint square test. The earlier
 [off-root cap](https://github.com/dzhang314/RKResearch/blob/ba4bd95dd/ai-generated/research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#global-slack-raw-rank-at-most-twelve-effective-h-pools)
@@ -3342,7 +3391,7 @@ excluded. This does not alter the unrestricted real stage interval.
 
 **Scope.** Real strictly explicit width-19 ordinary ERK12; actual aligned late-localized rank-sixteen phase, \(Y=I-C,\ \beta=bY=bA,\ h=2\beta A-\beta Y,\ L_4=hP_2,\ W=hP_3+\mathbb R\sigma=\operatorname{Ann}E_6,\ \dim F_6=7\), wholly raw rank-one \(F_5\) with its invariant four-core, and the actual resonant 15/16 inlet. Let \(g\) count anchored raw sites (all raw sites except literal origin) and \(\varepsilon=1_{\{\sigma|_{\mathrm{anchored\ raw}}\ne0\}}\). Keep \(g=11+\varepsilon\). This proof excludes numerical-zero pole \(c=0\), i.e. reflected \(a=Y_{15}=Y_{16}=1\). Together with the proper-pole proof at 82d47a7f, these exhaust the pole clocks in this ledger only. In particular \(g=11,\varepsilon=1\) does not enter.
 
-**1. Actual raw pole read.** The six anchored raw head labels from the true fifth-space quotient give at least five active offpole labels. The raw restriction of \(W\) has rank \(4+\varepsilon\): the four marks of \(h\) are independent there, and any cubic representing a nonzero local \(\sigma\)-read would vanish at those five offpole labels. Thus the anchored raw kernel has dimension seven and lies in true \(F_6\) by its zero anchor and ordinary moments through degree five. It is all \(F_6\). The [tracked terminal pure](https://github.com/dzhang314/RKResearch/blob/82d47a7f42e1757e4f285af3fe5f8e9c6b126813/ai-generated/research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#global-slack-raw-rank-the-proper-pole-ledger-is-impossible) \(C D_5(C)\mathbf1-e_{19}/(42b_{19})\) is therefore wholly raw. Hence the living unit is solely physical 19, and all other living clocks are zero or proper \(D_5\)-roots. The ordinary quadrature has all seven effective Lobatto labels: if at most four proper labels are effective, \(X(1-X)\) times their squared hull has degree at most ten, vanishes at every effective label and integrates positively; if only zero is missing, \((1-X)D_5^2\) gives the same contradiction in degree eleven. This also shows the proper and zero choices exhaust the physical pole: its living member is not the terminal and cannot have \(c=1\).
+**1. Actual raw pole read.** The [anchored raw rank lemma](#anchored-raw-rank-and-the-physical-living-trace) makes all \(F_6\) raw in the matched ledger. The [tracked terminal pure](https://github.com/dzhang314/RKResearch/blob/82d47a7f42e1757e4f285af3fe5f8e9c6b126813/ai-generated/research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#global-slack-raw-rank-the-proper-pole-ledger-is-impossible) \(C D_5(C)\mathbf1-e_{19}/(42b_{19})\) is therefore wholly raw. Hence the living unit is solely physical 19, and all other living clocks are zero or proper \(D_5\)-roots. The ordinary quadrature has all seven effective Lobatto labels: if at most four proper labels are effective, \(X(1-X)\) times their squared hull has degree at most ten, vanishes at every effective label and integrates positively; if only zero is missing, \((1-X)D_5^2\) gives the same contradiction in degree eleven. This also shows the proper and zero choices exhaust the physical pole: its living member is not the terminal and cannot have \(c=1\).
 
 If \(g=12\), ordinary support of at least seven labels forces literal origin living and exactly seven living sites. At least one of 15/16 lives, so their numerical-zero repeat of the literal origin is impossible. Thus \(g=11,\varepsilon=0\). If literal origin is raw, there are seven living sites at seven different labels; if it lives, there are eight physical living sites and precisely the one permitted duplicate is spent by origin and a living member of 15/16. In either case exactly one of 15/16 lives. The other is anchored raw and \(h\)-active by the physical tail; its \(\beta\)- and \(\sigma\)-reads are zero. In particular we do not assert that \(\sigma\) has no read on a raw literal origin, and do not need to decide whether 15 or 16 lives. Reflection interchanges the numerical endpoint names, not the tableau order.
 
@@ -3375,3 +3424,90 @@ With \(a=1\) and \(P=1-u,\ Q=1-t\), the derivative equality becomes
 The right side is positive, so \(P+Q<1/2\). The polynomial \(D_5(X)=132X^5-330X^4+300X^3-120X^2+20X-1\) satisfies \(D_5(1-X)=-D_5(X)\), and at \(0,1/10,3/10\) has values \(-1,427/6250,-653/12500\). The two distinct proper roots below \(1/2\) lie in \((0,1/10),(1/10,3/10)\); their reflected roots and \(1/2\) exhaust its degree. Thus \(P,Q\) are exactly the two small roots, so the left side is \(>(1-2(1/10+3/10))/((1/10)(3/10))=20/3\). The remaining distances \(1-v,1-w\) are at least \(1/2\), giving right side at most four. This is the last contradiction.
 
 No coefficient sign, no physical reordering, no new modular proof, and no reuse of the proper-pole early rank or tap inventory is needed. The unrestricted stage interval is unchanged.
+
+## Numerical-zero pole with one anchored surplus
+
+Keep the same actual real rank-sixteen phase, now \(g=11\) and
+\(\varepsilon=1\). This excludes numerical-zero pole \(a=Y_{15}=Y_{16}=1\)
+for either local \(\delta=0\) or \(\delta=1\). It does not exclude
+proper poles in these ledgers.
+
+The actual pole has a living member, so the [same-clock trace
+comparison](#literal-same-clock-comparisons-in-the-trace) with literal
+origin forces \(\tau\) wholly raw at \(s=1\). As in the preceding
+endpoint argument, the living unit is solely 19 and the ordinary rule
+has all seven Lobatto labels. There is exactly one living member of
+15/16: with raw origin the seven lives are distinct; with living origin
+the separate late zero spends the only duplicate. Thus the other
+pole member is anchored raw and \(h\)-active, and all five proper
+living labels are singleton.
+
+The separate raw local bank has dimension \(g-r-\delta\ge4\). For
+\(\delta=1\) the six effective head pools force \(r=6\); for \(\delta=0\)
+the nonzero proportional raw \(\sigma\)-read kills the pole head
+pool by \(\sigma w=0\), so \(r=7\), with six head labels offpole and
+the raw-active pole. In either case the local bank is \(U\). Offpole
+its active raw reads are singleton and quiet raw axes are pivots, by
+the paid \(h\odot F_3\) product and invariant hull. The raw local pole
+rank is \(1+\delta\); its active late raw member is retained since
+no later anchored raw peer is there. Thus at most one earlier raw
+pole position is retained. The [four-bank calibration](https://github.com/dzhang314/RKResearch/blob/0011163af/ai-generated/research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#the-four-dimensional-local-bank-would-give-early-detection)
+therefore detects \(F_5\) through 10: a repeated clean 6 would give two
+retained raw heads at one clock, forbidden by these local ranks.
+
+The [actual five-density cutoff](#detect-the-cutoff-before-decoding-the-taps)
+now gives \(j_6=12\), the two fresh active nonunit \(V\)-reads
+\(v=Y_{13},w_*=Y_{14}\), and \(A_{14,13}=0\). True \(F_7\) suffix
+injectivity through 11 uses \(U_A,V,VY\) to clear 12–14, \(bP_3\)
+on the at most four distinct late living labels, and \(hP_1\)
+on the raw pole member and possibly raw 17 at their distinct clocks.
+As in the same cutoff argument, \(r_0\in E_5\) zero through 10
+has \(r_{0,11}\ne0\) and \(Dr_0=0\).
+
+For \(u=Y_{17},t=Y_{18}\) we have the same actual cubic
+\(R_3=4[R_1Q_0-c_0(y-u)(y-t)B_*]/(y-a)\),
+\(B_*=(y-v)(y-w_*)\), from the four calibrated offpole zeros.
+With living 17, \(u,t\) are proper and both differ from \(1/2\):
+\(a-2u\ne0\) by the inlet, and if \(t=a/2\) the calibrated
+\(\beta_{17}/h_{17}\) would be zero. Then \(R_3(0)\ne0\).
+With raw 17 the actual \(V\)-read there gives \(\mu=0\) in
+\(V=(Y-a)[\beta(Y-a/2)+\mu h]\); hence \(t=1/2\) and 13/14
+both live. The true \(R_1\) has its simple root at \(u\), and
+\[
+ R_3(y)=4\,R'_1\,(y-u)C_2(y),\qquad
+ C_2(y)=\frac{Q_0(y)-k(y-t)B_*(y)}{y-a},\qquad
+ k=\frac{Q_0(a)}{(a-t)B_*(a)} .
+\]
+Here \(R'_1\) is the constant affine slope. Thus \(C_2(0)\ne0\)
+and \(R_3(0)=0\) only if \(u=0\). In either case the sixth fresh
+\(x=Y_{12}\) is nonunit: a zero \(x\) would force \(R_3(0)=0\)
+by the actual \(U_AA\)-read, and \(x\ne u\).
+
+At distinct taps \(x,z=Y_{11}\), \(Dr_0=0\) gives \(A_{12,11}=0\),
+so the [same paid (6) and \(J_2\) cuts](#actual-chronology-and-common-paid-densities)
+apply. Equation (6) first excludes \(z=0,a,v,w_*\), without
+assuming those guards. A quiet raw offpole 11 would be a literal
+\(F_6\) axis with zero strict advance by suffix injection, hence
+deletable. Any raw tap is an actual \(R_3\)-root; if 17 is raw,
+the offpole active raw singleton excludes that tap at \(u\), so the
+root lies in \(C_2\) regardless of the field of \(u\). In the
+repeated case neither offpole active raws nor living proper
+sites can repeat among themselves. Use the same mixed-repeat
+five-density Gram, which does not assume \(A_{12,11}=0\) or that
+the raw 11 of a repeat is an \(R_3\)-root.
+
+The five proper roots split simply at 283. For living 17 and both
+checkpoints living, the one remaining proper label can supply one
+living tap; for two distinct raw taps test (6) against the cubic
+using its omitted root. For one raw checkpoint, use the true
+\(R_1\)-root and divide the cubic by its linear factor; two proper
+living choices remain. More than one raw checkpoint is impossible
+by \(R_1\). For raw 17 test \(C_2\) and the two remaining proper
+labels. The [shared replay](erk12-thirteen-pool-lobatto-guards.py)
+with mode `numerical-zero-anchored-surplus` checks the \(36,36,6\)
+roles including the mixed-repeat determinants. All denominators in
+the affine fits, the cubic and \(C_2\) are units where used; the
+replay tests the leaders before monic division. Thus any distinct
+finite raw roots or omitted cubic root are integral and all
+residue collisions are allowed by the Vieta and gcd checks.
+There is no reduction of the unknown raw-17 clock.

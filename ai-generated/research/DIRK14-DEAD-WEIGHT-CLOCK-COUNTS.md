@@ -15993,3 +15993,86 @@ No new arithmetic is needed. The [existing replay](dirk14-six-proper-current-rep
 two-primitive determinants used above (products \(1013\) at
 \(1237\) and \(88659\) at \(100279\)). Other multiplicities,
 \(M=0\), and the unrestricted width are unaffected.
+
+
+### 18.37. A sole silent old current at eleven cannot have three active doubles
+
+**Scope.** Keep the exact six-proper live-origin ordinary
+DIRK14 width-twenty mask of §18, with first proper
+weighted row at eleven, \(M=0\), just one strict old
+\(a\)-site, and its cube silent. This excludes exactly
+three active old labels, independently of the actual
+diagonal and the raw tap at old \(a\). The lower-active
+and multiple-old-\(a\) cases are separate.
+
+There are three excess strict sites on \(D=S\setminus\{a\}\),
+so all three active blocks are doubles. The two actual rows
+ignore the three concentrated axes by the zero cubic pools
+and the paid \(\mathfrak w C^j d\) tests, \(j\le2\).
+Causally focus the passive \(\beta\)-taps in \(D\), carrying
+the seeds. The three dirty axes have real fifth prefix lifts
+via \(d,Cd,C^2d\). All six distinct proper **passive** sites
+are now unit-seeded, including the old \(a\) whether its
+raw \(\beta\)-tap vanishes or not.
+
+Passively the fifth has rank at most one. Rank zero gives
+the usual first-clean §15.10 gate: the fourth cannot fill
+all three axes (use the marked \(X(X-y)\) at the first
+seeded passive proper \(y\)); fifth cleanliness then puts
+all three heads earlier and \(y\) distinct from them.
+If the nonzero fifth line were a clock eigenline, the
+true \(\beta\) test confines it to old \(a\), giving a fourth
+invisible fifth axis. The first two \(D\)-hulls match
+all four fifth axis inputs and give two independent
+sixths there, impossible. Thus the passive fifth/sixth
+are \(\mathbb R z,z\mathcal P_1\). In the strict passive
+matrix \(B\), compensating the three actual fifth axes
+gives \(BG(p)=G(Jp)\bmod z\mathcal P_1\) for
+\(\deg p\le5\), with \(G(p)=p(C)g\).
+
+**Actual first four passive reads.** Let \(L_i\) be the
+cardinals on \(0,S\), \(\alpha_i=[X^6]L_i\), and
+\(F_{ef}=\alpha_fL_e-\alpha_eL_f\).
+If the passive \(e,f\) columns are both later than a read,
+their zero earlier column entries force \(JF_{ef}\)
+there into \(z\mathcal P_1\). For the first-three set \(P\)
+use a basis of the last-three mark plane. The cross \(\ell\)
+of its two integral triples has all components nonzero.
+Thus \(z\) and \(Xz\) span that plane, and the normalized
+first three reads are \(z_i=1/(\ell_i P'_P(i))\).
+Use the same test with the last two columns through the
+fourth site \(x\). The fixed affine quotient \(JF_{ef}/z\)
+on \(P\) has nonzero value at \(x\), so it fixes \(z_x\).
+The genuine \(\beta(C-a)z=0\) is then
+\(\sum_{i\in S}\omega_i(i-a)z_i=0\). This erases the
+actual old \(a\) and current, and solves one of the
+last two reads with a nonzero proper weight. The
+resulting affine parameter has slope supported on
+\(b=1\) clock if \(a\) is in the last two and \(b=2\)
+otherwise. No old-\(a\) raw weight is divided.
+
+**Two genuine scalar sevenths.** On \(0,S\) fit the
+actual strict profiles \(z,Cz\) by \(p_z,p_{Cz}\) of
+degree at most six, with the three real axis inputs
+corrected. Advancing those true fifth/sixth inputs
+and subtracting their discrepancies pays \(Jp_z,Jp_{Cz}\)
+on the strict passive sites, without a match at the
+later current. Thus the passive seventh contains
+\(z,Xz,X^2z,Jp_z,Jp_{Cz}\), but with the three
+invisible axes its passive dimension is at most four.
+The five-row minors must vanish. The slope matrices
+have rank at most \(2b\): the three first columns
+use the \(b\) supported clocks, and the two integral
+slopes are the fixed \(J\)-map of the first two.
+The degree cap \(2b\) therefore holds over the original field.
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode `--physical-eleven-silent-old-a-three-active` at
+\(100279\) checks the 20 first-three crosses and
+60 fourth values, products \([97262,34629]\).
+The minor gcd is one in all \([120,240]\) roles,
+with unit leaders at the true caps \(2,4\), products
+\([59737,26865]\). The five evaluations interpolate
+the bounded minors without removing any factor.
+The cap leaders give the monic split-place lift of
+§13, ruling out every actual finite parameter.

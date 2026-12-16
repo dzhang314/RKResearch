@@ -3863,3 +3863,77 @@ if '--physical-eleven-unique-low-active' in __import__('sys').argv[1:]:
         print("physical eleven, cyclic passive last columns:",p,[n2,n3],[g,p2,p3])
     for p,S in ((1237,[184,435,507,731,803,1054]),(100279,[26138,39768,49844,50436,60512,74142])):
         check_physical_eleven_unique_low(p,S)
+
+
+if '--physical-eleven-silent-old-a-three-active' in __import__('sys').argv[1:]:
+    from itertools import combinations
+
+    def check_physical_eleven_silent_three(p,S):
+        I,_,_,card,J,det,*_=_dirk14_external_shared()["helpers"](p,S)
+        T=[0,*S]
+        L={x:card(T,x) for x in S}
+        a={x:L[x][-1] for x in S}
+        JL={(x,y):J(L[y],x) for x in S for y in S}
+        def V(x,e,f):return (a[f]*JL[x,e]-a[e]*JL[x,f])%p
+        def trim(F):
+            while F and not F[-1]:F.pop()
+            return F
+        def gcd(F,G):
+            F,G=trim(F[:]),trim(G[:])
+            while G:
+                u=I(G[-1]);F=F[:]
+                while len(F)>=len(G):
+                    j=len(F)-len(G);c=F[-1]*u%p
+                    F=trim(F[:j]+[(x-c*y)%p for x,y in zip(F[j:],G)])
+                F,G=G,F
+            return [(c*I(F[-1]))%p for c in F] if F else []
+        interpolate=_physical_thirteen_interpolator(p,card)
+        def fit(v):return trim(interpolate(v))
+        bg=qg=1
+        lead=[1,1]
+        cnt=[0,0]
+        for P in combinations(S,3):
+            U=[x for x in S if x not in P]
+            e,f,g=U
+            v,w=[V(x,e,f) for x in P],[V(x,e,g) for x in P]
+            co=[(v[(i+1)%3]*w[(i+2)%3]-v[(i+2)%3]*w[(i+1)%3])%p for i in range(3)]
+            assert all(co),(P,co)
+            bg=bg*prod(co)%p
+            z0={x:I(c*prod(x-y for y in P if x!=y)) for x,c in zip(P,co)}
+            for x in U:
+                e,f=[y for y in U if y!=x]
+                u,v,w=P
+                c0=V(u,e,f)*I(z0[u])%p
+                c1=V(v,e,f)*I(z0[v])%p
+                q=lambda y:(c0+(y-u)*(c1-c0)*I(v-u))%p
+                assert V(w,e,f)==z0[w]*q(w)%p
+                assert q(x),(P,x)
+                qg=qg*q(x)%p
+                Z={**z0,x:V(x,e,f)*I(q(x))%p}
+                for r in S:
+                    l,t=(f,e) if e!=r else (e,f)
+                    B={i:(i-r)*JL[r,i]%p for i in S}
+                    assert B[t]
+                    a0=-sum(B[i]*u for i,u in Z.items())*I(B[t])%p
+                    a1=-B[l]*I(B[t])%p
+                    vals=[[] for _ in range(6)]
+                    for k in range(5):
+                        z=Z.copy();z[l]=k;z[t]=(a0+a1*k)%p
+                        zJ={i:sum(z[j]*JL[i,j] for j in S)%p for i in S}
+                        zCJ={i:sum(j*z[j]*JL[i,j] for j in S)%p for i in S}
+                        M=[[z[i],i*z[i],i*i*z[i],zJ[i],zCJ[i]] for i in S]
+                        for j in range(6):
+                            vals[j].append(det(M[:j]+M[j+1:]))
+                    fs=[fit(v) for v in vals]
+                    G=[]
+                    for f0 in fs:G=gcd(G,f0)
+                    s=1+int(r not in (l,t))
+                    assert all(len(F)<=2*s+1 for F in fs)
+                    dd=next((F[-1] for F in fs if len(F)==2*s+1),0)
+                    assert len(G)==1 and dd,(P,x,r,G,dd,s)
+                    lead[s-1]=lead[s-1]*dd%p
+                    cnt[s-1]+=1
+        assert (cnt,bg,qg,lead)==([120,240],97262,34629,[59737,26865])
+        print("physical eleven, sole silent old a, three active:",p,cnt,[bg,qg],lead)
+
+    check_physical_eleven_silent_three(100279,[26138,39768,49844,50436,60512,74142])

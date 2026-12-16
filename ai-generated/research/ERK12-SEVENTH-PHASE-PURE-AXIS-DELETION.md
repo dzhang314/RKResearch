@@ -470,3 +470,111 @@ are already forbidden by properness, and \(a=2\) would
 give \(t=1\), a second living numerical zero. The values
 \(a=d_1,\,2d_5\) are forbidden by the pencil and
 \(D_5,L_6\) coprimality.
+
+
+## The guarded raw17 phase cannot have a living physical 11
+
+Keep the preceding guarded eight-living, six-h-label phase
+with physical 17 raw. In addition use the actual all-six
+chronological cut: the invariant \(U\) pivots are 2,3,4,6
+and the first six post-origin retained reads 5,7,8,9,10,11
+are seeded at distinct proper clocks. In this subcase the
+living member of the physical 11/12 repeat **cannot be 11**.
+The complementary raw-11/living-12 case is not excluded.
+
+Suppose 11 lives. Subtract the invariant \(U\)-interpolant at
+the four pivots from the true \(E_6\) indicator at \(f\).
+The corrected indicator still reads one at living 11, and
+has no other nonzero read on the support of \(U_A A\)
+(through 11): the other retained early labels differ from
+\(f\) and the pivot reads were cleared. The true \(U_A A\)
+primitive on this grade-six input gives
+\((U_A A)_{11}=b_f f M(f)\), with \(M=\mathcal JL\)
+and \(L=y(y-a)^2/4\) as above. Here \(b_f\) is the unique
+living weight at \(f\). Since \(r_0\) starts at 11 and is
+scalar there (\(F_5\) is raw), the paid moment is
+\[
+                \int_0^1 y M(y)P(y)\,dy=b_f f M(f)P(f).
+\]
+The remaining sixth proper living label \(g\), besides
+\(a,t,f,v_*,w_*\), is strictly earlier than 11, so
+\(P(g)=0\). Ordinary quadrature therefore leaves only
+the sum over \(a,t,v_*,w_*\) on subtracting the \(f\)-term.
+To evaluate it, put \(Q_0=M/y\) and
+\[
+ p(y)=\frac{Q_0(y)-Q_0(f)G_4(y)/G_4(f)}{y-f},
+ \qquad G_4=(y-a)(y-t)(y-v_*)(y-w_*).
+\]
+This is the cubic interpolant of \(M/[y(y-f)]\) on those
+four clocks. The genuine Hermite test of \(Z\) gives
+\(F[2p(a)+ap'(a)]=0\). Using \(2Q_0(a)+aQ_0'(a)=0\)
+and \(t=a/2\) yields
+\[
+ \frac{(a-v_*)(a-w_*)(a/2)}
+      {(f-t)(f-v_*)(f-w_*)}
+ =\frac{a^3}{f(6f^2-15af+10a^2)}.
+\]
+All divisors are nonzero by distinctness and the definite
+quadratic. Combining with (1), let \(B=2a^2(f-a/2)f\)
+and \(D_*=F(6f^2-9af-a^2)+af(11a-6f)I_1\). The
+exact factor \(f-a\ne0\) cancels and gives
+\[
+ v_*w_*=BF/D_*,\qquad v_*+w_*=a+BI_1/D_*.
+\]
+The undivided \(D_*v_*w_*=BF\ne0\) guards the denominator.
+
+For the exact two-polynomial check, interpolate \(L_6/D_5\)
+at \(a,t=a/2\) in the already established reflected endpoint
+pencil; \(D_5(a)D_5(t)\ne0\). Let
+\(K(y)=k_4y^4+\cdots+k_0\) be the primitive integer
+scaling of
+\[
+ \frac{(a-t)D_5(a)D_5(t)L_6(y)
+ -[L_6(t)D_5(a)(a-y)+L_6(a)D_5(t)(y-t)]D_5(y)}
+ {a(y-a)(y-t)}.
+\]
+The factors in the denominator divide identically, and
+\(K\) has the four distinct nonzero roots \(f,g,v_*,w_*\).
+In particular \(k_0k_4\ne0\). Drop the common \(a^2\)
+from the cofactor \(F,I_1\), which does not change the two
+ratios. Put \(W_n=BF,\ S_n=aD_*+BI_1\), and
+\(G_n=-(f k_4+k_3)D_*-k_4 S_n\). Vieta on
+\(K=k_4(y-f)(y-g)(y^2-(S_n/D_*)y+W_n/D_*)\)
+gives \(g=G_n/(k_4D_*)\) and
+\[
+ \begin{split}
+ G_1&=fG_nW_n-k_0D_*^2=0,\\
+ G_2&=k_4W_nD_*+G_nS_n-(k_2+fk_3+f^2k_4)D_*^2=0.
+ \end{split}
+\]
+The degrees in \(a,f\) are at most \((8,4)\) for \(K(f)\)
+and \((22,14),(24,14)\) for \(G_1,G_2\). Thus the two
+\(f\)-resultants have \(a\)-degree at most 200 and 208.
+
+Both resultants have the **exact** factor \(k_0^2k_4^2\).
+Indeed \(G_i\) each contain \(f^2\): \(F\) contains
+\(f^2\), \(B,D_*,S_n,G_n\) contain \(f\) and \(W_n\)
+contains \(f^3\). This gives \(k_0^2\) by multiplicativity.
+In \(G_i/f^2\) subtract multiples of \(f^8 K(f)\),
+\(f^7 K(f)\) to remove the leading two degrees. With
+\(d_j,w_j,s_j\) the \(f^j\) coefficients of \(D_*,W_n,S_n\),
+the two multipliers for \(G_1/f^2\) are
+\(-d_6w_6,-d_6w_5-d_5w_6-s_6w_6\); those for \(G_2/f^2\)
+are \(-d_6^2,-d_6(s_6+2d_5)\). The new integer
+polynomials have degree at most ten and equal values
+at the roots of \(K(f)\), giving \(k_4^2\) by the
+resultant formula at roots.
+
+The [exact modular replay](erk12-seventh-phase-raw17-living11.py)
+computes the two formal Sylvester resultants modulo 1009
+by interpolation, including specialized degree drops.
+It attains the degree bounds 200 and 208, with modular
+gcd precisely the monic form of \(k_0^2k_4^2\); both
+\(k_0,k_4\) retain their degrees. The reduced integer
+resultants therefore preserve their degrees modulo the
+prime and have coprime reductions. A nonconstant rational
+common factor would retain its degree there, which is
+impossible. Since the actual frame has \(k_0k_4\ne0\),
+\(K(f)=G_1=G_2=0\) would give a common zero of those
+reduced resultants. This closes just the specified
+living-11 branch.

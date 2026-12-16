@@ -12,6 +12,45 @@ namespace RKResearch.Certified.Graded.Chronological
 
 open Matrix Module Reverse
 
+/-- A full preceding block and its invisible head line detect
+the kernel of the primitive coupling on the kept head. -/
+theorem early_pivot_zero_coupling_detect_of_head_line
+    {K : Type*} [Field K] {n a b : ℕ}
+    (M : Matrix (Fin n) (Fin n) K) (tri : ∀ i j, i.val<j.val → M i j=0)
+    (W : Submodule K (Fin n → K)) (ab : a≤b) (a0 : 0<a)
+    (p : PhysicalPrefix n a) (wA : PhysicalPrefix n a → K) (live : wA p≠0) :
+    let I := PhysicalPrefix (n) a
+    let J := PhysicalInterval (n) a b
+    let L : Matrix J J K := M.submatrix Subtype.val Subtype.val
+    let A₀ : Matrix J I K := M.submatrix Subtype.val Subtype.val
+    let A₁ : Matrix I I K := M.submatrix Subtype.val Subtype.val
+    let R := physicalPrefixRestriction (K := K) (n := n) ab
+    (prefixPrimitive M W b).ker.map R=K ∙ wA →
+    L.mulVecLin.ker=LinearMap.range L.mulVecLin →
+    ∀ E : (I → K) →ₗ[K] (PhysicalPrefix (n) b → K),
+    (∀ v, E v∈prefixErrors W b) →
+    (∀ v∈prefixErrors W a, physicalPrefixRestriction ab (E v)=v) →
+    let F := E.toMatrix'.submatrix (physicalIntervalInclusion a0) id
+    let coupling := A₀-F*A₁
+    let D := prefixPrimitive M W a
+    let read := (LinearMap.proj p : (I → K) →ₗ[K] K)
+    Disjoint (D.ker ⊓ read.ker) (L*coupling).mulVecLin.ker := by
+  intro I J L A₀ A₁ R eq full E into sec F coupling D read
+  apply Submodule.disjoint_def.mpr
+  rintro u ⟨du,pu⟩ cu
+  have lifted : ∃ v∈(prefixPrimitive M W b).ker,
+      physicalPrefixRestriction ab v=u :=
+    physicalPrefix_coupled_kernel_has_lift M tri W ab a0 E into sec full u du cu
+  obtain ⟨v,hv,rfl⟩ := lifted
+  have h : R v∈K ∙ wA := eq ▸ (Submodule.mem_map_of_mem hv :
+    R v∈(prefixPrimitive M W b).ker.map R)
+  obtain ⟨z,zu⟩ := Submodule.mem_span_singleton.mp h
+  have atP := LinearMap.mem_ker.mp pu
+  change (R v) p=0 at atP
+  rw [← zu,Pi.smul_apply,smul_eq_mul] at atP
+  have zero : z=0 := (mul_eq_zero.mp atP).resolve_right live
+  rw [← zu,zero,zero_smul]
+
 /-- The kept early head has no unobserved primitive coupling on the actual paid equal-error block. -/
 theorem ResidualBand.first_deficient_early_pivot_zero_coupling_detect_at_terminal_cut
     {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
@@ -50,21 +89,8 @@ theorem ResidualBand.first_deficient_early_pivot_zero_coupling_detect_at_termina
     ha hb short cut rankA rankB invis nw
   obtain ⟨full,_,_⟩ := P.first_deficient_preceding_full_of_equal_errors_at_terminal_cut origin top tri large a b
     ha hb short cut (rankA.trans rankB.symm)
-  apply Submodule.disjoint_def.mpr
-  rintro u ⟨du,pu⟩ cu
-  have lifted : ∃ v∈(prefixPrimitive P.primitiveMatrix P.W b).ker,
-      physicalPrefixRestriction ab v=u :=
-    physicalPrefix_coupled_kernel_has_lift P.primitiveMatrix tri P.W ab a0 E into sec full u du cu
-  obtain ⟨v,hv,rfl⟩ := lifted
-  let r := physicalPrefixRestriction (K := K) (n := d+1) ab
-  have h : r v∈K ∙ wA := eq ▸ (Submodule.mem_map_of_mem hv :
-    r v∈(prefixPrimitive P.primitiveMatrix P.W b).ker.map r)
-  obtain ⟨z,zu⟩ := Submodule.mem_span_singleton.mp h
-  have atP := LinearMap.mem_ker.mp pu
-  change (r v) p=0 at atP
-  rw [← zu,Pi.smul_apply,smul_eq_mul] at atP
-  have zero : z=0 := (mul_eq_zero.mp atP).resolve_right live
-  rw [← zu,zero,zero_smul]
+  exact early_pivot_zero_coupling_detect_of_head_line P.primitiveMatrix tri P.W ab a0 p wA live
+    eq full E into sec
 
 /-- In the full-visible preceding allocation, the exact primitive
 coupling detects the original head primitive kernel modulo the

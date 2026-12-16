@@ -78,6 +78,51 @@ theorem physicalPrefix_block_kernel_finrank_le_supported
   rw [← d]
   exact Submodule.finrank_mono incl
 
+/-- A full preceding block at full visible error rank leaves
+exactly the invisible line on the earlier primitive head. -/
+theorem ResidualBand.preceding_primitive_head_line_of_full_block
+    {d g a b : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (a0 : 0<a) (ab : a≤b) (last : b≤d+1)
+    (w : Fin (d+1) → K) (hw : w∈P.W) :
+    let T := P.bandTransport.vecMulLinear
+    finrank K (prefixErrors P.W b)=g → w∈annih (rowGraph T 0 b) →
+    let J := PhysicalInterval (d+1) a b
+    let M : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    finrank K M.mulVecLin.ker=g-1 →
+    let A := PhysicalPrefix (d+1) a
+    let wA : A → K := fun i => w i.val
+    wA≠0 →
+    let R := physicalPrefixRestriction (K := K) (n := d+1) ab
+    let D := prefixPrimitive P.primitiveMatrix P.W b
+    D.ker.map R=K ∙ wA := by
+  classical
+  intro T rankB invisible J M dimBlock A wA live R D
+  let I := PhysicalPrefix (d+1) b
+  let K₀ := D.ker
+  have low : g-1≤finrank K (K₀ ⊓ R.ker : Submodule K (I → K)) :=
+    dimBlock ▸ physicalPrefix_block_kernel_finrank_le_supported
+      P.primitiveMatrix tri P.W ab a0
+  have dim := (R.domRestrict K₀).finrank_range_add_finrank_ker
+  rw [LinearMap.range_domRestrict,LinearMap.ker_domRestrict,
+    (K₀.equivSubtypeMap (R.ker.comap K₀.subtype)).finrank_eq,Submodule.map_comap_subtype] at dim
+  have dk : finrank K K₀=g :=
+    (P.anchored_prefix_primitive_duality origin top tri (a0.trans_le ab) last).2.1.trans rankB
+  rw [dk] at dim
+  have sum : finrank K (K₀.map R)+(g-1)≤g :=
+    (Nat.add_le_add_left low _).trans_eq dim
+  have bound : finrank K (K₀.map R)+(g-1)≤1+(g-1) := by
+    rw [Nat.add_comm 1 (g-1),Nat.sub_add_cancel (by omega : 1≤g)]
+    exact sum
+  have cap : finrank K (K₀.map R)≤1 := Nat.le_of_add_le_add_right bound
+  have wD : (fun i : I => w i.val)∈K₀ :=
+    P.anchored_prefix_primitive_of_invisible origin top tri (a0.trans_le ab) last w hw invisible
+  have contain : K ∙ wA≤K₀.map R := by
+    apply (Submodule.span_singleton_le_iff_mem _ _).mpr
+    exact ⟨_,wD,rfl⟩
+  exact (Submodule.eq_of_le_of_finrank_le contain (cap.trans (finrank_span_singleton live).ge)).symm
+
 /-- The actual full-error kernel restricts to the selected invisible line at the paid terminal cut. -/
 theorem ResidualBand.first_deficient_preceding_primitive_head_line_at_terminal_cut
     {d g : ℕ} (P : ResidualBand K d g)
@@ -110,27 +155,8 @@ theorem ResidualBand.first_deficient_preceding_primitive_head_line_at_terminal_c
   obtain ⟨_,dimBlock,_⟩ :=
     P.first_deficient_preceding_full_of_equal_errors_at_terminal_cut origin top tri large a b ha hb short cut
       (rankA.trans rankB.symm)
-  have low : g-1≤finrank K (K₀ ⊓ R.ker : Submodule K (I → K)) :=
-    dimBlock ▸ physicalPrefix_block_kernel_finrank_le_supported
-      P.primitiveMatrix tri P.W ab a0
-  have dim := (R.domRestrict K₀).finrank_range_add_finrank_ker
-  rw [LinearMap.range_domRestrict,LinearMap.ker_domRestrict,
-    (K₀.equivSubtypeMap (R.ker.comap K₀.subtype)).finrank_eq,Submodule.map_comap_subtype] at dim
-  have dk : finrank K K₀=g :=
-    (P.anchored_prefix_primitive_duality origin top tri (a0.trans_le ab) last).2.1.trans rankB
-  rw [dk] at dim
-  have sum : finrank K (K₀.map R)+(g-1)≤g :=
-    (Nat.add_le_add_left low _).trans_eq dim
-  have bound : finrank K (K₀.map R)+(g-1)≤1+(g-1) := by
-    rw [Nat.add_comm 1 (g-1),Nat.sub_add_cancel (by omega : 1≤g)]
-    exact sum
-  have cap : finrank K (K₀.map R)≤1 := Nat.le_of_add_le_add_right bound
-  have wD : (fun i : I => w i.val)∈K₀ :=
-    P.anchored_prefix_primitive_of_invisible origin top tri (a0.trans_le ab) last w hw invisible
-  have contain : K ∙ wA≤K₀.map R := by
-    apply (Submodule.span_singleton_le_iff_mem _ _).mpr
-    exact ⟨_,wD,rfl⟩
-  exact (Submodule.eq_of_le_of_finrank_le contain (cap.trans (finrank_span_singleton live).ge)).symm
+  exact P.preceding_primitive_head_line_of_full_block origin top tri large a0 ab last w hw
+    rankB invisible dimBlock live
 
 /-- In the equal-error full-rank allocation, the whole preceding
 prefix primitive kernel has exactly the invisible error line left

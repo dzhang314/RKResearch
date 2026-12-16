@@ -13,6 +13,39 @@ namespace RKResearch.Certified.Graded.Chronological
 
 open Module Matrix Reverse
 
+/-- A literal fully paid preceding interval identifies the row
+image, kernel and clock without a specified terminal end. -/
+theorem ResidualBand.preceding_row_image_of_paid_width
+    {K : Type*} [Field K] {d g a b : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (start : 0<a) (ad : a≤b) (endCut : b≤d+1) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    rowLevel T Y 0 a=rowLevel T Y 0 b → b=a+2*(g-1) →
+    rowKappa T C 0 b=rowKappa T C 0 a+2*(g-1) → rowIngress T 0 a b≤g-1 →
+    let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
+    let y : J → K := fun i => P.x i.val
+    let B : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    let ρ : (Fin (d+1) → K) →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
+    let U := (rowGraph T 0 b ⊔ rowPrefix K (d+1) a).map ρ
+    a≤b ∧ rowGraph T 0 b ≤ rowGraph T 0 a ⊔ Y ∧
+      B.vecMulLinear.ker=U ∧ LinearMap.range B.vecMulLinear=U ∧ finrank K U=g-1 ∧
+      ∀ v, B.vecMulLinear (y*v)=y*B.vecMulLinear v := by
+  classical
+  intro T C Y flat size dense quota J y B ρ U
+  let h := P.anchored_rows (e := 0) tri origin top
+  have topDim : finrank K (⊤ : Submodule K (J → K))=2*(g-1) := by
+    have card : Fintype.card J=b-a := physical_block_card ad endCut
+    rw [finrank_top,finrank_fintype_fun_eq_card,card,size,Nat.add_sub_cancel_left]
+  obtain ⟨_,img,kernel,dim,comm⟩ := AnchoredRows.full_block_in_carrier P.x T P.primitiveMatrix
+    h tri start ad endCut flat dense quota ⊤ le_top le_top topDim
+  rw [Submodule.map_top] at img
+  rw [top_inf_eq] at kernel
+  refine ⟨ad,(h.plateau start ad endCut flat).1,kernel,img,dim,fun v => ?_⟩
+  exact sub_eq_zero.mp (LinearMap.mem_ker.mp (comm (show v∈(⊤ : Submodule K (J → K)) from Submodule.mem_top)))
+
 /-- Equal visible-error ranks give the full preceding row geometry at the actual paid terminal cut. -/
 theorem ResidualBand.first_deficient_preceding_row_image_of_equal_errors_at_terminal_cut
     {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
@@ -72,15 +105,7 @@ theorem ResidualBand.first_deficient_preceding_row_image_of_equal_errors_at_term
       _ = _ := by rw [Nat.sub_add_cancel (by omega : 1≤g)]
   have dense : rowKappa T C 0 b=rowKappa T C 0 a+2*(g-1) := by
     rw [qa,qb,← sq,Nat.add_sub_cancel]
-  have topDim : finrank K (⊤ : Submodule K (J → K))=2*(g-1) := by
-    have card : Fintype.card J=b-a := physical_block_card ad endCut
-    rw [finrank_top,finrank_fintype_fun_eq_card,card,size,Nat.add_sub_cancel_left]
-  obtain ⟨_,img,kernel,dim,comm⟩ := AnchoredRows.full_block_in_carrier P.x T P.primitiveMatrix
-    h tri start ad endCut flat dense ingress.le ⊤ le_top le_top topDim
-  rw [Submodule.map_top] at img
-  rw [top_inf_eq] at kernel
-  refine ⟨ad,(h.plateau start ad endCut flat).1,kernel,img,dim,fun v => ?_⟩
-  exact sub_eq_zero.mp (LinearMap.mem_ker.mp (comm (show v∈(⊤ : Submodule K (J → K)) from Submodule.mem_top)))
+  exact P.preceding_row_image_of_paid_width origin top tri start ad endCut flat size dense ingress.le
 
 /-- In the equal-error preceding block the physical primitive row
 image is the exact projected plateau graph plus the earlier prefix.

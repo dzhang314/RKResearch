@@ -11,37 +11,32 @@ namespace RKResearch.Certified.Graded.Chronological
 
 open Module Matrix Reverse
 
-/-- The genuine lifted early clock error has supported primitive-kernel correction at the paid terminal cut. -/
-theorem ResidualBand.first_deficient_early_pivot_correction_kernel_at_terminal_cut
-    {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
+/-- The early clock correction lies in the literal preceding
+kernel whenever that block has its paid plateau row image. -/
+theorem ResidualBand.early_pivot_correction_kernel_of_row_image
+    {K : Type*} [Field K] {d g a b : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
-    (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 2≤g) (a b : ℕ)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0) (ab : a≤b)
     (w wX : Fin (d+1) → K) (hw : w∈P.W) (hwX : wX∈P.W) :
     let T := P.bandTransport.vecMulLinear
     let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let Y := C ⊓ annih P.W
-    let e := rowEnd T Y
-    a=e (g-2)+1 →
-    b=e (g-1) →
-    rowIngress T 0 (e (g-1)+1) (e g) < g → e (g+1)=g*g+5*g →
-    finrank K (prefixErrors P.W a)=finrank K (prefixErrors P.W b) →
+    rowGraph T 0 b≤rowGraph T 0 a ⊔ Y →
     w∈annih (rowGraph T 0 b) →
     (∀ i : PhysicalPrefix (d+1) a, P.x i.val*w i.val=wX i.val) →
     let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
     let δ : Fin (d+1) → K := P.x*w-wX
     let B : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    let ρ : (Fin (d+1) → K) →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
+    LinearMap.range B.vecMulLinear=(rowGraph T 0 b ⊔ rowPrefix K (d+1) a).map ρ →
     (∀ i, i.val<a → δ i=0) ∧
       (fun j : J => δ j.val)∈B.mulVecLin.ker := by
   classical
-  intro T C Y e ha hb short cut equal invisible clockLift J δ B
-  let ρ : (Fin (d+1) → K) →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
+  intro T C Y flat invisible clockLift J δ B ρ image
   let A := rowPrefix K (d+1) a
   let L := rowGraph T 0 b
   let V := (L ⊔ A).map ρ
   let h := P.anchored_rows (e := 0) tri origin top
-  obtain ⟨ab,flat,_,image,_,_⟩ :=
-    P.first_deficient_preceding_row_image_of_equal_errors_at_terminal_cut origin top tri large a b ha hb short cut equal
   have head (i : Fin (d+1)) (hi : i.val<a) : δ i=0 := by
     change P.x i*w i-wX i=0
     by_cases z : i=0
@@ -90,6 +85,34 @@ theorem ResidualBand.first_deficient_early_pivot_correction_kernel_at_terminal_c
   have z := readBlock _ hrow
   rwa [row_apply,Matrix.vecMulLinear_apply,← Matrix.dotProduct_mulVec,
     ← Matrix.mulVecLin_apply,single_dotProduct,one_mul] at z
+
+/-- The genuine lifted early clock error has supported primitive-kernel correction at the paid terminal cut. -/
+theorem ResidualBand.first_deficient_early_pivot_correction_kernel_at_terminal_cut
+    {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (a b : ℕ)
+    (w wX : Fin (d+1) → K) (hw : w∈P.W) (hwX : wX∈P.W) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T 0 (e (g-1)+1) (e g) < g → e (g+1)=g*g+5*g →
+    finrank K (prefixErrors P.W a)=finrank K (prefixErrors P.W b) →
+    w∈annih (rowGraph T 0 b) →
+    (∀ i : PhysicalPrefix (d+1) a, P.x i.val*w i.val=wX i.val) →
+    let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
+    let δ : Fin (d+1) → K := P.x*w-wX
+    let B : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    (∀ i, i.val<a → δ i=0) ∧
+      (fun j : J => δ j.val)∈B.mulVecLin.ker := by
+  intro T C Y e ha hb short cut equal invisible clockLift
+  obtain ⟨ab,flat,_,image,_,_⟩ :=
+    P.first_deficient_preceding_row_image_of_equal_errors_at_terminal_cut origin top tri large a b ha hb short cut equal
+  exact P.early_pivot_correction_kernel_of_row_image origin top tri ab w wX hw hwX flat
+    invisible clockLift image
 
 /-- In the equal-error preceding interval, a clock lift of the
 invisible error's head read leaves a correction supported after that

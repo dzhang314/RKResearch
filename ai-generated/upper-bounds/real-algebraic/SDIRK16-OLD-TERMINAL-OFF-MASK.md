@@ -1797,3 +1797,84 @@ provider. It uses the same refined sealed head, directed determinant
 interpolation, complete signed Bernstein cover and linear-remainder
 lifts. The result is a scoped written proof with exact arithmetic replay,
 not a Lean certificate or a stage-count bound outside these hypotheses.
+
+## The affine linked terminal rows cannot vanish together
+
+Keep the real order-ten fixed-head six-site chart with nonzero defect
+mean, no length-three pure mean kernel, and the usual physical
+distinctness, feed and adjoint hypotheses. Here \(b=2a-1\), \(T\) is
+old, the first live labels \(y,z\) are non-old with a nonzero second
+strict coefficient, and the three old defect values and \(\gamma\)
+are nonzero. Set aside \(a=5/3\), the complementary intersection.
+This is a rank guard for the zero-mask analysis, not a clock-frame
+exclusion. The proof does not use the mask inventory or penultimate
+placement.
+
+Use the [affine \(K,C,\gamma\)](SDIRK16-AFFINE-OLD-PAIR.md) and the
+same five-row model \(R=R_T\) as above. For a model \(F\), let
+\(F_F(i)=F(i)/K(i)\) at the three old clocks, interpolated quadratically.
+Put \(U_F=(K F_F-F)/Q\), \(B_F=CU_F/\gamma-F_F\),
+\(\nu=z-y-2\), and write \(B_F[y,z]\) for the polynomial divided
+difference. Let \(d=((S-I)\mathbf V)_z\). The actual first calibration
+gives \(V_y=\gamma Q(y)/C_y\ne0\), so \(d\ne0\) by the nonzero actual
+tap. The actual corrected line has first two commutator reads
+\(-V_y,-V_z+\nu d\). For a model whose input means vanish at both
+rows, its first correction is \(V_y B_F(y)\), and its second is
+\(Q(z)U_F(z)-V_z F_F(z)\). Using \(C_zV_z+d=\gamma Q(z)\) gives
+\[
+ (L_F,T_F)=\bigl(B_F[y,z],\,U_F(z)/\gamma+\nu B_F(y)\bigr),
+ \qquad (z-y)L_F V_z+ T_F d=0 .
+\]
+The terminal supplies this row for \(F=R_T\).
+The paid primitive of \(X\mathbf V\), with \(J_x=J(XK)\), has
+means \(yV_y,zV_z+yd\). Its row on the same pair
+\(((z-y)V_z,d)\) is
+\[
+ (L_X,H_X)=\bigl(p[y,z],\,y+U_{J_x}(z)/\gamma+\nu p(y)\bigr),
+ \qquad p=X+B_{J_x}.
+\]
+If \(L_R=L_X=0\), the true nonzero \(d\) forces \(T_R=H_X=0\).
+
+To rule that out write \(D=a^3-7a^2+10a-2\), \(S_2=a^2-4a+2\),
+\(E_b=4a^3-24a^2+39a-17\), \(H=(a-3)(a-2)^2(a-1)^3\).
+The affine entrance gives \(D\ne0\), \(K(a)=-S_2/2\),
+\(K(b)=-S_2E_b/(2D)\) and \(\gamma=H/(3S_2D^2)\), so all
+\(D,S_2,E_b,H\) are nonzero. Exact old interpolation gives
+\[
+ L_X=(3a-5)(y+z-2(a+1))/(4E_b).
+\]
+Set \(z=2(a+1)-y\). Then \(L_R=B_R'(a+1)\), and the checked
+monomial basis formula is
+\[
+ (H/D)B'_R(a+1)=\sum_{j=0}^4[X^j]R_T\,v_j(a),
+\]
+with
+\[
+ \begin{split}
+ v_0&=(a-3)^2(a^2-6a+7),\qquad
+ v_1=(a-3)(a-2)(a^2-5a+5),\\
+ v_2&=2(a-3)(a-2)^2(a-1),\qquad
+ v_3=6(a-2)^2(a-1)^2,\quad v_4=24(a-1)^4.
+ \end{split}
+\]
+The three polynomials at \(T=1,a,b\) have degree \(4,6,6\)
+and complete real covers with \(2,4,4\) boxes. In these same
+fibres the checked identity
+\[
+ 2E_b H_X=(a+y-4)
+ [(5-3a)y^2+(12a^2-26a+10)y-8a^3+12a^2+11a-15]
+\]
+gives one linear and two quadratic lifts each. All discriminants
+and old divisors separate; all thirty lifted \(T_R\) values have
+absolute lower bound greater than \(5/4\). Thus at least one
+first component is nonzero. The single shared row
+\[
+ (L_X^2+L_R^2,\ L_XH_X+L_RT_R)
+\]
+is available with positive first component, without dividing by
+an individual model row or reconstructing the strict tap.
+
+Run `sdirk16-affine-linked-no-common-row-zero.py` adjacent to the
+tracked `sdirk16-nonsparse-linked-one-old-penultimate.py`. The script
+checks the basis identities in the rational function field and
+uses the same refined sealed head and exact directed real covers.

@@ -64,3 +64,68 @@ and in the other case it is the explicit injection. Finally scalar precision pay
 For the sealed three-port head take \(m=5\). The degree-four return and literal twin rows satisfy exactly the preceding hypotheses, and the three-port hull plus the paid reverse bank supply (*) when \(d\ge4,\ d+r\le9\), as proved above. No new source or moment proof is required.
 
 The necessity of the five rows also appears in [the fixed-head rank obstruction](sdirk16-ap-spacing.md#a-rank-obstruction-before-the-grouped-reverse-equations). Sufficiency uses neither a prescribed reverse decoder nor a mean-kernel hypothesis. It is not a word/rooted equivalence for general SDIRK methods. At order eleven the size count no longer forbids two imperfect children.
+
+## Conditional reconstruction in the affine zero-mask old-penultimate chart
+
+The bank also gives a constructive test for the regular order-ten chart with old labels \(1,a,b=2a-1\), no masks, and live reverse order \(y,z,b,w,a,1\). This section is conditional on an exact scalar frame; it does not supply one. The same linear construction works with \(b,w\) exchanged if the actual third comparison and the first-three rank are supplied for that order.
+
+### Required scalar data
+
+Use the sealed head and the [affine old-penultimate models](SDIRK16-OLD-TERMINAL-OFF-MASK.md#finite-affine-linked-zero-mask-clocks-with-an-old-penultimate). The six live clocks must be distinct and separate from the protected hull. Let \(\mathcal M=\mathcal I_r(P_r\,\cdot)\), with \(P_r\) in the normalization used for these models. A common nonzero rescaling of the hull and all five rows is immaterial. For the six-clock hull \(B_6\), require \(\mathcal M(B_6)=0\) and define
+\[
+ D_i=\mathcal M(B_6/(X-i)),\qquad q_i=D_i/B_6'(i),\qquad
+ u_i=\lambda/D_i,\qquad\lambda=-f(y)D_y/C_y,\qquad f=(J-I)K .
+\]
+Keep \(q_i\ne0\), \(C_y\lambda\ne0\), the regular old-family guards, \(u_i\ne K(i)\) at the three old labels, and \(\delta=\gamma Q(z)-C_zV_z\ne0\), where \(\mathbf V=EK-\mathbf u\) and \(Q=(X-1)(X-a)(X-b)\). The physical live weight at a distinct clock \(i\), before splitting repeated copies, is \(b_i=q_i/P_r(i)\). The three protected weights integrate the degree-two cardinal remainder after division by \(P_r\). Thus the weights have scalar precision nine since the six \(q_i\) integrate \(\mathcal M\) through degree six. Also \(q^\mathsf TX^j\mathbf u=0\) for \(j\le4\).
+
+Require the actual two early rows \(r_X,r_R\) to annihilate \(((z-y)V_z,\delta)\), the terminal normalizing coefficient \(B_R(y)\ne0\), and the endpoint conditions \(\omega\ne0,\ P_2(z)=0\). Here \(R=R_1\) and \(G=\omega R_a-nV_1+\zeta R\) are the existing normalized terminal model and homogeneous endpoint combination. Require rank three on the first three live rows of \((\mathbf V,X\mathbf V,EQ)\), and the actual third condition specified below. These are exact checks, not rank or residual tests on a rounded candidate.
+
+### Model and grouped primitive
+
+For each polynomial \(F\) write \(F_F\) for its old interpolant, through \(F_F(i)=F(i)/K(i)\), and put
+\[
+ {\cal E}(F)=EF-\mathbf u\, EF_F,\qquad
+ Z=({\cal E}(R)-e_6/q_T)/B_R(y),\qquad T=1 .
+\]
+Stage coordinates \(e_j\) use the stated live chronology. Decode a group vector by
+\[
+                         v={\cal E}(F)+\xi Z,\qquad \Phi(v)=F .
+\]
+The old nonmask reads detect all three old evaluations of \(F\). After they vanish, \(F\) is \(Q\) times an affine polynomial and the non-old reads detect that polynomial. Hence \({\cal E}\) injects on \(\mathcal P_4\).
+
+Use the explicit decoder guard \(N_0(1)\ne0\) from the first-clock cardinal formula. If \(e_6/q_T\) were in the image of \({\cal E}\), its model would be \(Q_1 H\), \(Q_1=Q/(X-1)\), and \(H(x)=H(1)u_x/K(1)\) at the three non-old clocks. There \(u_x=\sigma\Omega(x)\) with \(\sigma=-f(y)/(C_y\Omega(y))\). Equality of the two quadratics would force \(K(1)=\sigma\Omega(1)\), contrary to the guard. Thus \(Z\) lies outside the image and the decoder is invertible. Conversely if \(N_0(1)=0\), the model \(\sigma Q_1\Omega\) has old interpolant \(Q_1\), so its mean is \(Q_1(\sigma\Omega-\mathbf u)\), a nonzero multiple of \(e_6\) by no mask. The endpoint identity just below then puts \(e_5\) in the image as well, forcing \(N_0(a)=0\). The [published old-ratio arithmetic](SDIRK16-OLD-TERMINAL-OFF-MASK.md#two-exceptional-old-penultimate-fibres-are-impossible) rules out those simultaneous zeros using only the ratio, first calibration and early rows. Retaining the explicit \(N_0(1)\) check costs nothing in a reconstruction.
+
+The endpoint cubic \(P_3=(X-y)P_2\) vanishes at \(y,z\). Its paid moment \(\mathcal M(QP_3)=0\) forces the remaining zero at the scalar \(w\), including when the cubic vanishes identically. Consequently \({\cal E}(G)\) is supported at the two endpoints, and its first two moments give
+\[
+ {\cal E}(G)=\omega e_5/q_a+\zeta e_6/q_T,\quad
+ \Phi(e_6/q_T)=R,\quad \Phi(e_5/q_a)=R_a+\eta V_1,\quad \eta=-n/\omega .
+\]
+Here \(V_1\) is the five-row model with data \((0,0,0,1,1)\), not the group response \(\mathbf V\). We have \(q^\mathsf TX^j Z=0\) for \(j\le2\), and \(Z_y=-V_y\ne0\).
+
+For \(F\in\operatorname{span}(K,XK,Q)\), prescribe the right action of the unit-diagonal lower triangular group primitive \(S\):
+\[
+ S{\cal E}(F)= W_F,\qquad
+ W_F={\cal E}(JF)+\frac{{\cal E}(F)_y-{\cal E}(JF)_y}{Z_y}Z .
+\]
+Its first two rows, with \(S_{zy}=\delta/V_y\), realize these requirements. For \(K\) this is the calibration. The terminal comparison gives \(Z_z=-V_z+(z-y-2)\delta\), since \({\cal E}(R)_z-B_R(y)(-V_z+(z-y-2)\delta)\) is minus the paid terminal row. Then the \(XK\) requirement is exactly \(r_X\). To check \(Q\), first note \({\cal E}(f)=(S-I)\mathbf V\) on these two rows, and \((S-I)^2\mathbf V\) vanishes there. The corresponding comparison for \((J-I)^2K\) is \(-r_X\): \(B_f=0\), and the formal identity \(J(XK)+(J-I)^2K=K+(X-2)JK\) gives
+\(B_{(J-I)^2K}=1-p_X,\ U_{J(XK)}+U_{(J-I)^2K}=\gamma(2-X)\).
+This verifies the right requirement for \(f\), hence for \(Q\) by \(\gamma Q=f+CK\).
+
+The two initial mean rows have rank two. If \((L,B)\ne(0,0)\) annihilates \(((z-y)V_z,\delta)\), their unique null input has model \(F=(X-y)LK+Bf\). The actual third condition is \(W_F(b)={\cal E}(F)(b)\): both earlier input means vanish. This is precisely the paid third cut, not another scalar quadrature identity. It is the compatibility for the two strict taps in the actual third row.
+
+### Remaining rows and physical lift
+
+Prescribe the left rows \(q^\mathsf TS=\ell_0,\ q^\mathsf TXS=\ell_1\), where \(\ell_j(v)=\mathcal M(X^jJ\Phi(v))\). Column six is automatic from \(R\). Column five is fixed by \(S_{65}=\eta q_a/q_T\) and the model \(R_a+\eta V_1\). The two strict entries below column four solve its two left conditions, with determinant \(q_aq_T(1-a)\ne0\). In each of rows four through six, the right requirements now fix the first three taps using the invertible first-three input block. There is no further left condition: the discrepancies vanish on \(e_4,e_5,e_6\) by construction, and on the three right inputs by the moments of \(W_F\); together these are a basis.
+
+Keep the three old reverse rows and split each repeated old weight in halves. Assign the old defect \(K(i)\) and the later copy's defect \(2u_i-K(i)\); at a singleton use \(u_i\). If \(N\) is the diagonal matrix of fresh shares, set the physical fresh-fresh block of \(L\) to \(N^{-1}SN\). The actual group mean of an old-null input then conjugates its primitive to \(S\). Solve the old-donor taps in each fresh row by requiring
+\[
+ L\mathbf1=X\mathbf1,\qquad LX\mathbf1=X^2\mathbf1/2+\mathbf g,\qquad
+ L\mathbf g=(1+(X-1)/(2K(a)))\mathbf g .
+\]
+The old frame \((1,i,K(i))\) is invertible and all these taps are causal.
+
+Extend the decoder to physical vectors by subtracting their unique old fit in \(\operatorname{span}(\mathbf1,X\mathbf1,\mathbf g)\), decoding the residual's group mean, and adding the literal affine part of that fit. The old-null representative \(EF-\mathbf g EF_F\) then has model \(F\). Also the physical \(\mathbf g\,p(X)\) has model zero for every quadratic \(p\): if its old fit is \(l(X)+c\mathbf g\), then \(F_{-l}=c-p\), so the decoded residual is \(-l\). Hence all literal polynomials through degree four have their correct model.
+
+The actual word space through length three lies in \(\operatorname{span}(1,X,X^2,X^3,\mathbf g,X\mathbf g)\); the \(LX^2\) read follows from the recovered primitive of \(K-\mathbf g\) and \(K_2\ne0\). Its old-null part is spanned by the representatives of \(K,XK,Q\) (the literal part of any old-null member differs from an affine multiple of \(K\) by a multiple of \(Q\)). The right action checks their primitives; the old fit basis uses the three imposed physical reads. Clock marks give the correct models from the literal and defect checks above. Thus every actual word through length four has its correct model. The first three paid moment rows follow from the decoder; the two left rows hold on old-null inputs by the grouped completion and on the old fit basis by its actual prescribed primitives.
+
+Take the weighted forward adjoint, the explicitly isolated protected suffix rows, and the sealed feed and twin redirects from the preceding theorem. The constructed physical strict SDIRK tableau satisfies the full five-row bank and scalar precision nine. **All ordinary rooted conditions through order ten** then follow from the preceding equivalence, with no extra rooted test at those orders. This is not a claim about order eleven, absolute/A/L/SSP stability, numerical accuracy, or storage rounding. No known scalar frame passing the actual third cut has been instantiated here.

@@ -1,0 +1,235 @@
+module
+
+public import RKCert.ReviewedNative.Chronological.AnchoredTerminalClockFirstJet
+public import RKCert.ReviewedNative.Chronological.RationalLinearClockErrorResidue
+import Mathlib.Tactic.Ring
+import Lean.Elab.Tactic.Omega
+
+public section
+
+/-! # The actual terminal clock error detects every leading eigendirection -/
+
+namespace RKResearch.Certified.Graded.Chronological
+
+open Matrix Reverse
+
+set_option maxHeartbeats 800000
+
+variable {K : Type*} [Field K]
+
+private theorem clock_commuting_entry {J : Type*} [Fintype J]
+    (B : Matrix J J K) (x : J → K)
+    (comm : ∀ v, B.mulVecLin (x*v)=x*B.mulVecLin v)
+    (i j : J) (off : x j≠x i) : B i j=0 := by
+  classical
+  have eq := congrFun (comm (Pi.single j 1)) i
+  change (∑ k, B i k*(x k*((Pi.single j (1:K) : J → K) k)))=
+    x i*∑ k, B i k*((Pi.single j (1:K) : J → K) k) at eq
+  have lhs : (∑ k, B i k*(x k*((Pi.single j (1:K) : J → K) k)))=B i j*x j := by
+    rw [Finset.sum_eq_single j]
+    · rw [Pi.single_eq_same,mul_one]
+    · intro k _ hk
+      rw [Pi.single_eq_of_ne hk, mul_zero,mul_zero]
+    · simp
+  rw [lhs] at eq
+  have rhs : (∑ k, B i k*((Pi.single j (1:K) : J → K) k))=B i j := by
+    change B i ⬝ᵥ (Pi.single j (1:K) : J → K)=B i j
+    exact dotProduct_single_one _ _
+  rw [rhs] at eq
+  have zero : B i j*(x j-x i)=0 := by
+    rw [mul_sub,eq,mul_comm (B i j) (x i),sub_self]
+  exact (mul_eq_zero.mp zero).resolve_right (sub_ne_zero.mpr off)
+
+private theorem residue_smul {f : RatFunc K} (hf : f.intDegree≤0) (a : K) :
+    infinityResidue (a • f)=a*infinityResidue f := by
+  rw [RatFunc.smul_eq_C_mul,infinityResidue_mul (RatFunc.intDegree_C _).le hf,infinityResidue_const]
+
+/-- On an actual full terminal block, the regular clock error has a
+nonzero constant residue on every nonzero right eigenvector of the
+same normalized transfer. A detecting row is on that eigenvector's
+own clock and inside the terminal block. This reads only the first
+jet, with no extra integer-unit or characteristic assumption. -/
+theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen
+    {β : Type*} [Fintype β] {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let b := g*g+3*g
+    let c := g*g+5*g
+    let bc : b≤c := by dsimp only [b,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    ∀ (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    (∀ i : PhysicalPrefix (d+1) b, ∀ j, (U (physicalPrefixInclusion bc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
+    (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
+      ∑ k, P.primitiveMatrix i.val k.val • U k∈regularRationalRows K β) →
+    (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
+    let V₂ := properQuadraticLeading x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ (ξ : K) (z : β → K), G₀ *ᵥ z=ξ • z →
+      ∀ i, x i.val=ξ → (V₂ *ᵥ (G₁ *ᵥ z)) i=-(2*ξ)*(V₂ *ᵥ z) i) →
+    ∀ (ξ : K) (z : β → K), z≠0 → G₀ *ᵥ z=ξ • z →
+      ∃ i : I, b ≤ i.val.val ∧ x i=ξ ∧
+        (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z≠0 := by
+  classical
+  intro T₀ C₀ e b c bc I x short U G regHead regG shift prim cap V₂ G₀ G₁ inj law matching ξ z nz eig
+  let s : RatFunc K := (RatFunc.X : RatFunc K)⁻¹
+  let W := regularRationalRows K β
+  have ds : s.intDegree=-1 := by
+    change ((RatFunc.X : RatFunc K)⁻¹).intDegree=-1
+    rw [RatFunc.intDegree_inv,RatFunc.intDegree_X]
+  have small : rationalGrowthBelow s 0 := Or.inr (by rw [ds]; decide)
+  obtain ⟨i,iz⟩ : ∃ i : {i : I // x i≠0}, (V₂ *ᵥ z) i≠0 := by
+    by_contra! all
+    exact nz (inj ((funext all).trans (map_zero V₂.mulVecLin).symm))
+  have clock : x i.val=ξ := by
+    have q : (V₂ *ᵥ (G₀ *ᵥ z)) i=x i.val*(V₂ *ᵥ z) i := by
+      rw [Matrix.mulVec_mulVec]
+      change (∑ j, (V₂*G₀) i j*z j)=_
+      rw [show x i.val*(V₂ *ᵥ z) i=∑ j, x i.val*(V₂ i j*z j) from Finset.mul_sum ..]
+      exact Finset.sum_congr rfl (fun j _ => by rw [law,mul_assoc])
+    rw [eig,Matrix.mulVec_smul,Pi.smul_apply,smul_eq_mul] at q
+    exact (mul_right_cancel₀ iz q).symm
+  have ξ0 : ξ≠0 := clock ▸ i.property
+  have block : b ≤ i.val.val.val := by
+    by_contra! hb
+    let k : PhysicalPrefix (d+1) b := ⟨i.val.val,i.val.property.1,hb⟩
+    have hz (j : β) : V₂ i j=0 := by
+      change properQuadraticLeading x U i j=0
+      rw [properQuadraticLeading_apply]
+      apply infinityResidue_eq_zero_of_below
+      have q : (U i.val j).intDegree≤0 := regHead k j
+      have sm : rationalGrowthBelow (quadraticGrowthScale K) 0 :=
+        Or.inr (by rw [quadraticGrowthScale_intDegree]; decide)
+      simpa only [add_zero] using sm.mul q
+    exact iz (by simp only [Matrix.mulVec,dotProduct,hz,zero_mul,Finset.sum_const_zero])
+  obtain ⟨_,_,comm⟩ := P.first_deficient_columns tri origin top (by omega) near short
+  let J := PhysicalInterval (d+1) b c
+  let B : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+  change ∀ v, B.mulVecLin ((fun p : J => P.x p.val)*v)=
+    (fun p : J => P.x p.val)*B.mulVecLin v at comm
+  let a : I → K := fun k => if b≤k.val.val then P.primitiveMatrix i.val.val k.val else 0
+  have vanish (k : I) (off : x k≠ξ) : a k=0 := by
+    by_cases hk : b≤k.val.val
+    · change (if b≤k.val.val then P.primitiveMatrix i.val.val k.val else 0)=0
+      rw [ite_eq_left hk]
+      exact clock_commuting_entry B _ comm ⟨i.val.val,block,i.val.property.2⟩
+        ⟨k.val,hk,k.property.2⟩ (by change x k ≠ x i.val; rw [clock]; exact off)
+    · exact ite_eq_right hk
+  let F : β → RatFunc K := ∑ k : I, a k • U k
+  let Head : β → RatFunc K := ∑ k : I, (P.primitiveMatrix i.val.val k.val-a k) • U k
+  have head : Head∈W := by
+    apply W.sum_mem
+    intro k _
+    by_cases hk : b≤k.val.val
+    · change (P.primitiveMatrix i.val.val k.val-
+        (if b≤k.val.val then P.primitiveMatrix i.val.val k.val else 0)) • U k∈W
+      rw [ite_eq_left hk,sub_self,zero_smul]
+      exact W.zero_mem
+    · let l : PhysicalPrefix (d+1) b := ⟨k.val,k.property.1,Nat.lt_of_not_ge hk⟩
+      exact W.smul_mem _ ((mem_regularRationalRows _).mpr (regHead l))
+  have add : Head+F=∑ k : I, P.primitiveMatrix i.val.val k.val • U k := by
+    change (∑ k : I, (P.primitiveMatrix i.val.val k.val-a k) • U k)+
+      (∑ k : I, a k • U k)=_
+    rw [← Finset.sum_add_distrib]
+    exact Finset.sum_congr rfl (fun k _ => by rw [← add_smul,sub_add_cancel])
+  have primF : s • (ξ • U i.val)-F∈W := by
+    have eq : s • (ξ • U i.val)-F=
+        (s • (x i.val • U i.val)-∑ k : I, P.primitiveMatrix i.val.val k.val • U k)+Head := by
+      rw [← add,clock]
+      abel
+    rw [eq]
+    exact W.add_mem (prim i.val) head
+  let R := s • (ξ • U i.val)-F
+  have eqF (j : β) : F j=s*(RatFunc.C ξ*U i.val j)-R j := by
+    change F j=s*(RatFunc.C ξ*U i.val j)-(s • (ξ • U i.val)-F) j
+    rw [Pi.sub_apply,Pi.smul_apply,Pi.smul_apply,RatFunc.smul_eq_C_mul,smul_eq_mul]
+    exact (sub_sub_cancel _ _).symm
+  have degR (j : β) : (R j).intDegree≤0 := (mem_regularRationalRows _).mp primF j
+  have capF (j : β) : (F j).intDegree≤1 := by
+    rw [eqF,sub_eq_add_neg]
+    refine rational_intDegree_add_le_of_nonneg (by decide : 0≤(1:ℤ))
+      (rational_intDegree_mul_le_of_nonneg (by decide : 0≤(-1:ℤ)+2) ds.le
+        (rational_intDegree_mul_le_of_nonneg (by decide : 0≤(0:ℤ)+2)
+          (RatFunc.intDegree_C _).le (cap i.val i.property j))) ?_
+    rw [RatFunc.intDegree_neg]
+    exact (degR j).trans (by decide)
+  have Flead (j : β) : infinityResidue (s*F j)=ξ*V₂ i j := by
+    have scale : (quadraticGrowthScale K*U i.val j).intDegree≤0 :=
+      rational_intDegree_mul_le_of_nonneg (by decide : 0≤(-2:ℤ)+2)
+        quadraticGrowthScale_intDegree.le (cap i.val i.property j)
+    change infinityResidue (s*F j)=ξ*properQuadraticLeading x U i j
+    rw [properQuadraticLeading_apply,← infinityResidue_const ξ,
+      ← infinityResidue_mul (RatFunc.intDegree_C _).le scale]
+    refine infinityResidue_eq_of_below_sub
+      (rational_intDegree_mul_le_of_nonneg (by decide : 0≤(-1:ℤ)+1) ds.le (capF j))
+      (rational_intDegree_mul_le_of_nonneg le_rfl (RatFunc.intDegree_C _).le scale) ?_
+    have eq : s*F j-RatFunc.C ξ*(quadraticGrowthScale K*U i.val j)=-(s*R j) := by
+      rw [eqF,quadraticGrowthScale_eq]
+      change s*(s*(RatFunc.C ξ*U i.val j)-R j)-RatFunc.C ξ*((s*s)*U i.val j)=-(s*R j)
+      ring
+    rw [eq]
+    exact (by simpa only [add_zero] using (small.mul (degR j)).neg)
+  let E (k : I) := rationalRowShift G (U k)-x k • U k
+  have equiv : rationalRowShift G F-ξ • F=∑ k : I, a k • E k := by
+    change rationalRowShift G (∑ k : I, a k • U k)-ξ • (∑ k : I, a k • U k)=_
+    rw [map_sum,Finset.smul_sum,← Finset.sum_sub_distrib]
+    refine Finset.sum_congr rfl (fun k _ => ?_)
+    rw [map_smul]
+    by_cases h : x k=ξ
+    · rw [show E k=rationalRowShift G (U k)-x k • U k from rfl,h,smul_sub,
+        smul_comm ξ (a k)]
+    · simp only [vanish k h,zero_smul,smul_zero,sub_zero]
+  have regE : rationalRowShift G F-ξ • F∈W := by
+    rw [equiv]
+    exact W.sum_mem (fun k _ => W.smul_mem _ (shift k))
+  have A := rational_clock_linear_error_residue G regG F ξ capF
+    (fun j => by simpa only [Pi.sub_apply,Pi.smul_apply,RatFunc.smul_eq_C_mul]
+      using (mem_regularRationalRows _).mp regE j)
+  let l : β → K := fun j => infinityResidue (s*F j)
+  let v : β → K := fun j => infinityFirstJet (s*F j)
+  let u : β → K := fun j => infinityResidue ((rationalRowShift G F-ξ • F) j)
+  have eqU : u=(v+l) ᵥ* G₀+l ᵥ* G₁-ξ • v := by
+    funext j
+    change infinityResidue ((rationalRowShift G F-ξ • F) j)=((v+l) ᵥ* G₀+l ᵥ* G₁-ξ • v) j
+    rw [Pi.sub_apply,Pi.smul_apply,RatFunc.smul_eq_C_mul]
+    exact A j
+  have scalarLead : l=ξ • V₂ i := funext Flead
+  have paired : u ⬝ᵥ z= -(ξ*ξ)*(V₂ *ᵥ z) i := by
+    rw [eqU,sub_dotProduct,add_dotProduct,← Matrix.dotProduct_mulVec,← Matrix.dotProduct_mulVec]
+    rw [eig,dotProduct_smul,add_dotProduct,smul_dotProduct,smul_eq_mul,smul_eq_mul,scalarLead,
+      smul_dotProduct,smul_dotProduct,smul_eq_mul,smul_eq_mul]
+    change ξ*(v ⬝ᵥ z+ξ*(V₂ *ᵥ z) i)+ξ*(V₂ *ᵥ (G₁ *ᵥ z)) i-ξ*(v ⬝ᵥ z)=_
+    rw [matching ξ z eig i clock]
+    ring
+  by_contra! no
+  have uj (j : β) : u j=∑ k : I, a k*infinityResidue (E k j) := by
+    change infinityResidue ((rationalRowShift G F-ξ • F) j)=_
+    rw [equiv,Finset.sum_apply,(infinityResidue_sum Finset.univ
+      (fun k : I => (a k • E k) j)
+      (fun k _ => (mem_regularRationalRows _).mp (W.smul_mem _ (shift k)) j)).2]
+    exact Finset.sum_congr rfl (fun k _ => residue_smul ((mem_regularRationalRows _).mp (shift k) j) (a k))
+  have ueq : u=∑ k : I, a k • (fun j => infinityResidue (E k j)) := by
+    funext j
+    simpa only [Finset.sum_apply,Pi.smul_apply,smul_eq_mul] using uj j
+  have done : u ⬝ᵥ z=0 := by
+    rw [ueq,sum_dotProduct]
+    refine Finset.sum_eq_zero (fun k _ => ?_)
+    rw [smul_dotProduct,smul_eq_mul]
+    by_cases bk : b≤k.val.val
+    · by_cases xk : x k=ξ
+      · rw [show (fun j => infinityResidue (E k j)) ⬝ᵥ z=0 from no k bk xk,mul_zero]
+      · rw [vanish k xk,zero_mul]
+    · rw [show a k=0 from ite_eq_right bk,zero_mul]
+  exact (mul_ne_zero (neg_ne_zero.mpr (mul_ne_zero ξ0 ξ0)) iz) (paired.symm.trans done)
+
+end RKResearch.Certified.Graded.Chronological

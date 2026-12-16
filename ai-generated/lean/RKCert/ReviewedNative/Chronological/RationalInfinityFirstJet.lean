@@ -19,6 +19,12 @@ completing the rational function field. -/
 noncomputable def infinityFirstJet (f : RatFunc K) : K :=
   infinityResidue ((RatFunc.X : RatFunc K)*(f-RatFunc.C (infinityResidue f)))
 
+/-- The first jet is the residue of the normalized difference from its constant term. -/
+theorem infinityFirstJet_entry (f : RatFunc K) :
+    infinityFirstJet f = infinityResidue ((RatFunc.X : RatFunc K) *
+      (f - RatFunc.C (infinityResidue f))) := by
+  rw [infinityFirstJet]
+
 private theorem growthBelow_le {f : RatFunc K} {d : ℤ} (nonneg : 0≤d)
     (h : rationalGrowthBelow f d) : f.intDegree≤d := by
   rcases h with f0 | h

@@ -42,34 +42,32 @@ private theorem scale_signed_shift (f : RatFunc K) (d : ℤ) :
   rw [power,map_mul,map_zpow₀,zpow_neg (σ X),zpow_neg X]
   field_simp [zpow_ne_zero d snz,zpow_ne_zero d Xnz]
 
-/-- If a nonzero clock row of signed growth d has discrepancy
-strictly below d−1, its normalized leading and first subleading
-rows obey the two homogeneous transfer equations. This statement
-does not need a cast guard; that is used only to contradict it. -/
-theorem rational_clock_row_two_jets (G : Matrix β β (RatFunc K))
-    (regG : ∀ i j, (G i j).intDegree≤0) (f : β → RatFunc K)
-    (ξ : K) (d : ℤ)
-    (cap : ∀ i, f i=0 ∨ (f i).intDegree≤d)
-    (peak : ∃ i, f i≠0 ∧ (f i).intDegree=d)
-    (lowError : ∀ i, rationalGrowthBelow (rationalRowShift G f i-RatFunc.C ξ*f i) (d-1)) :
+private theorem clock_scale_regular {f : RatFunc K} {d : ℤ}
+    (cap : f=0 ∨ f.intDegree≤d) : (((RatFunc.X : RatFunc K)^(-d))*f).intDegree≤0 := by
+  rcases cap with z | h
+  · rw [z,mul_zero,RatFunc.intDegree_zero]
+  by_cases z : f=0
+  · rw [z,mul_zero,RatFunc.intDegree_zero]
+  · rw [RatFunc.intDegree_mul (zpow_ne_zero _ RatFunc.X_ne_zero) z,parameter_zpow_degree]
+    omega
+
+/-- The regular, normalized shifted clock row has exact first and
+second reads through the original transfer's leading two residues. -/
+theorem rational_clock_shift_scaled_values (G : Matrix β β (RatFunc K))
+    (regG : ∀ i j, (G i j).intDegree≤0) (f : β → RatFunc K) (d : ℤ)
+    (cap : ∀ i, f i=0 ∨ (f i).intDegree≤d) :
     let s := (RatFunc.X : RatFunc K)^(-d)
     let l : β → K := fun i => infinityResidue (s*f i)
     let v : β → K := fun i => infinityFirstJet (s*f i)
     let G₀ := regularTransferLeading G
     let G₁ := regularTransferFirstJet G
-    l≠0 ∧ l ᵥ* G₀=ξ • l ∧ (v+(d:K) • l) ᵥ* G₀+l ᵥ* G₁=ξ • v := by
+    ∀ j, (s*rationalRowShift G f j).intDegree≤0 ∧
+      infinityResidue (s*rationalRowShift G f j)=(l ᵥ* G₀) j ∧
+      infinityFirstJet (s*rationalRowShift G f j)=((v+(d:K) • l) ᵥ* G₀+l ᵥ* G₁) j := by
   classical
   intro s l v G₀ G₁
   let σ := parameterShift (1:K)
-  have snz : s≠0 := zpow_ne_zero _ RatFunc.X_ne_zero
-  have ds : s.intDegree = -d := parameter_zpow_degree (-d)
-  have fReg (i : β) : (s*f i).intDegree≤0 := by
-    rcases cap i with h | h
-    · rw [h,mul_zero,RatFunc.intDegree_zero]
-    by_cases z : f i=0
-    · rw [z,mul_zero,RatFunc.intDegree_zero]
-    · rw [RatFunc.intDegree_mul snz z,ds]
-      omega
+  have fReg (i : β) : (s*f i).intDegree≤0 := clock_scale_regular (cap i)
   have data (i : β) :
       (s*σ (f i)).intDegree≤0 ∧ infinityResidue (s*σ (f i))=l i ∧
       infinityFirstJet (s*σ (f i))=v i+(d:K)*l i := by
@@ -82,12 +80,6 @@ theorem rational_clock_row_two_jets (G : Matrix β β (RatFunc K))
       scale_signed_shift (f i) d
     rw [transported,mul_one] at h
     exact h
-  have l0 : l≠0 := by
-    intro lz
-    obtain ⟨i,fi0,fi⟩ := peak
-    have deg : (s*f i).intDegree=0 := by
-      rw [RatFunc.intDegree_mul snz fi0,ds,fi,neg_add_cancel]
-    exact infinityResidue_ne_zero_of_degree_zero (mul_ne_zero snz fi0) deg (congrFun lz i)
   let term (j i : β) := (s*σ (f i))*G i j
   have sumEq (j : β) : s*rationalRowShift G f j=∑ i, term j i := by
     change s*(∑ i, σ (f i)*G i j)=_
@@ -116,12 +108,46 @@ theorem rational_clock_row_two_jets (G : Matrix β β (RatFunc K))
         (v i+(d:K)*l i)*G₀ i j+l i*infinityFirstJet (G i j)
       have m0 : G₀ i j=infinityResidue (G i j) := regularTransferLeading_apply G i j
       rw [infinityFirstJet_mul (data i).1 (regG i j),(data i).2.1,(data i).2.2,m0]
+  intro j
+  refine ⟨?_,(values j).1,(values j).2⟩
+  rw [sumEq j]
+  exact (infinityResidue_sum Finset.univ (term j) (fun i _ => regTerm j i)).1
+
+/-- If a nonzero clock row of signed growth d has discrepancy
+strictly below d−1, its normalized leading and first subleading
+rows obey the two homogeneous transfer equations. This statement
+does not need a cast guard; that is used only to contradict it. -/
+theorem rational_clock_row_two_jets (G : Matrix β β (RatFunc K))
+    (regG : ∀ i j, (G i j).intDegree≤0) (f : β → RatFunc K)
+    (ξ : K) (d : ℤ)
+    (cap : ∀ i, f i=0 ∨ (f i).intDegree≤d)
+    (peak : ∃ i, f i≠0 ∧ (f i).intDegree=d)
+    (lowError : ∀ i, rationalGrowthBelow (rationalRowShift G f i-RatFunc.C ξ*f i) (d-1)) :
+    let s := (RatFunc.X : RatFunc K)^(-d)
+    let l : β → K := fun i => infinityResidue (s*f i)
+    let v : β → K := fun i => infinityFirstJet (s*f i)
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    l≠0 ∧ l ᵥ* G₀=ξ • l ∧ (v+(d:K) • l) ᵥ* G₀+l ᵥ* G₁=ξ • v := by
+  classical
+  intro s l v G₀ G₁
+  have snz : s≠0 := zpow_ne_zero _ RatFunc.X_ne_zero
+  have ds : s.intDegree = -d := parameter_zpow_degree (-d)
+  have fReg (i : β) : (s*f i).intDegree≤0 := clock_scale_regular (cap i)
+  have values (j : β) : (s*rationalRowShift G f j).intDegree≤0 ∧
+      infinityResidue (s*rationalRowShift G f j)=(l ᵥ* G₀) j ∧
+      infinityFirstJet (s*rationalRowShift G f j)=((v+(d:K) • l) ᵥ* G₀+l ᵥ* G₁) j :=
+    rational_clock_shift_scaled_values G regG f d cap j
+  have l0 : l≠0 := by
+    intro lz
+    obtain ⟨i,fi0,fi⟩ := peak
+    have deg : (s*f i).intDegree=0 := by
+      rw [RatFunc.intDegree_mul snz fi0,ds,fi,neg_add_cancel]
+    exact infinityResidue_ne_zero_of_degree_zero (mul_ne_zero snz fi0) deg (congrFun lz i)
   have eq (j : β) :
       infinityResidue (s*rationalRowShift G f j)=ξ*l j ∧
       infinityFirstJet (s*rationalRowShift G f j)=ξ*v j := by
-    have regL : (s*rationalRowShift G f j).intDegree≤0 := by
-      rw [sumEq j]
-      exact (infinityResidue_sum Finset.univ (term j) (fun i _ => regTerm j i)).1
+    have regL := (values j).1
     have regR : (RatFunc.C ξ*(s*f j)).intDegree≤0 :=
       rational_intDegree_mul_le_of_nonneg le_rfl (RatFunc.intDegree_C _).le (fReg j)
     have aux := (lowError j).mul ds.le
@@ -142,7 +168,7 @@ theorem rational_clock_row_two_jets (G : Matrix β β (RatFunc K))
       infinityResidue_const,zero_mul,zero_add] at c1
     exact ⟨c0,c1⟩
   refine ⟨l0,funext fun j => ?_,funext fun j => ?_⟩
-  · exact (values j).1.symm.trans (eq j).1
-  · exact (values j).2.symm.trans (eq j).2
+  · exact (values j).2.1.symm.trans (eq j).1
+  · exact (values j).2.2.symm.trans (eq j).2
 
 end RKResearch.Certified.Graded.Chronological

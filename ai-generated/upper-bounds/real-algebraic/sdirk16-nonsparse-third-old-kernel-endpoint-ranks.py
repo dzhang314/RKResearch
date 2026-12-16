@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact degree-six paired hull-rank certificates for a paid third-old mean kernel."""
+"""Exact paired hull ranks for paid short mean kernels in the fixed-head chart."""
 assert __debug__
 from pathlib import Path
 from runpy import run_path
@@ -57,7 +57,8 @@ def rank(K,m):
         if u==len(S):break
     return u
 
-def forms(K,ares,role,e=None,outside_terminal=False):
+def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False):
+    assert not ratio_free or (e is None and not outside_terminal)
     R,w0,w1,w2=ring("w0,w1,w2",K)
     one=K.one
     r,s=(ares,one)if role else (one,ares)
@@ -87,10 +88,7 @@ def forms(K,ares,role,e=None,outside_terminal=False):
         ds=K.one
     dr=ev(Pr,r)
     assert r-s
-    def gp(x):
-        return 2*x-one-x*x*K.convert(inv0(2))
-    gr,gs=gp(r),gp(s)
-    assert dr and ds and gr and gs
+    assert dr and ds
     # In the one-outside frame w2 is the free distinguished-s read,
     # and the middle hull is (X-e)(w0+w1 X).
     W=[w0,w1,w2] if e is None else [-w0*e,w0-w1*e,w1]
@@ -120,40 +118,63 @@ def forms(K,ares,role,e=None,outside_terminal=False):
     v1=Nr[0]*ir+Ns[0]*iss
     ux=Nr[1]*(r*ir)+Ns[1]*(s*iss)
     vx=Nr[0]*(r*ir)+Ns[0]*(s*iss)
-    R0,R1,R2=(A*gr-B*gs for A,B in zip(Nr,Ns))
     def mu(H):
         return [(H[j-1]*inv0(j)if j else R.zero)-(H[j]if j<len(H)else R.zero)
                 for j in range(len(H)+1)]
-    def Xi(H0):
+    def Xi(H0,Am=A,Mr=Nr[0],Ms=Ns[0]):
         H=H0[:];quo=[R.zero]*3
         for k in range(len(H)-1,1,-1):
             t=H[k];quo[k-2]=t
             H[k-1]=H[k-1]-t*Q[1];H[k-2]=H[k-2]-t*Q[0]
-        return sum((a*q for a,q in zip(A,quo)),R.zero)+ve(H0,r)*Nr[0]*ir+ve(H0,s)*Ns[0]*iss
+        return sum((a*q for a,q in zip(Am,quo)),R.zero)+ve(H0,r)*Mr*ir+ve(H0,s)*Ms*iss
     f,g,c,C0=[Xi(mu(V))for V in ([R.one],[R.zero,R.one],Q,[R.zero]+Q)]
     D=A1*A1-A0*A2
     V=c*A1-C0*A0
     Z=c*A2-C0*A1
     F=f*D-u1*V+v1*Z
     G=g*D-ux*V+vx*Z
-    RR=(c*R2-C0*R1)*V+(C0*R0-c*R1)*Z
     assert A0*Z-A1*V+c*D==R.zero
     assert A1*Z-A2*V+C0*D==R.zero
+    if ratio_free:
+        # Third-live comparison, with fourth clock v latent:
+        # complement of the (y,third) pair is (V X-Z)(X-v).
+        def third(WW):
+            Aw=[M([R.zero]*j+pmul(Q,WW))for j in range(3)]
+            Mr=jmom(0,r,dr,pmul([R.one*(-s),R.one],WW))
+            Ms=jmom(0,s,ds,pmul([R.one*(-r),R.one],WW))
+            fw,gw,cw,Cw=[Xi(mu(B),Aw,Mr,Ms)for B in
+                          ([R.one],[R.zero,R.one],Q,[R.zero]+Q)]
+            return [((c*Z-C0*V)*D*fw0
+                     -(Z*cw-V*Cw)*(u*V-v0*Z)
+                     -D*(c*Cw-C0*cw)*(u*c-v0*C0))
+                    for fw0,u,v0 in ((fw,u1,v1),(gw,ux,vx))]
+        h0,h1=third([R.zero,-Z,V]),third([Z,-V,R.zero])
+        norms=[w2*m*m-w1*m*n+w0*n*n for m,n in zip(h0,h1)]
+        return R,((F,3),(G,3),*((N,15)for N in norms)),(D,V,Z),(C0,f,g)
+    def gp(x):
+        return 2*x-one-x*x*K.convert(inv0(2))
+    gr,gs=gp(r),gp(s)
+    assert gr and gs
+    R0,R1,R2=(A*gr-B*gs for A,B in zip(Nr,Ns))
+    RR=(c*R2-C0*R1)*V+(C0*R0-c*R1)*Z
     return R,((F,3),(G,3),(RR,4)),(D,V,Z)
+
+def both_distinguished_fibres(role,A):
+    expected=((4,),(1,1))[role]
+    assert A.degree()==(4,2)[role] and A.gcd(A.diff()).degree()==0
+    factors=A.factor_list()[1]
+    assert tuple(B.degree()for B,k in factors)==expected
+    assert all(k==1 and B.is_irreducible for B,k in factors)
+    assert A.monic()==prodpoly([B.monic()for B,k in factors])
+    return [Ext(B.monic())for B,_ in factors],expected
 
 def both_distinguished():
     d=6
     target=3*comb(d,2)-2*comb(d-1,2)
     assert target==25
     for role,A in enumerate(oa_poly):
-        expected=((4,),(1,1))[role]
-        assert A.degree()==(4,2)[role] and A.gcd(A.diff()).degree()==0
-        factors=A.factor_list()[1]
-        assert tuple(B.degree()for B,k in factors)==expected
-        assert all(k==1 and B.is_irreducible for B,k in factors)
-        assert A.monic()==prodpoly([B.monic()for B,k in factors])
-        for B,_ in factors:
-            K=Ext(B.monic())
+        fields,expected=both_distinguished_fibres(role,A)
+        for K in fields:
             R,F,(Delta,_,_)=forms(K,K.generator,role)
             assert Delta and all(w and {sum(t)for t in w.monoms()}=={h} for w,h in F)
             mat=mixed_matrix(F,d,R)
@@ -161,6 +182,22 @@ def both_distinguished():
             assert rank(K,mat)==target
         print("Paid third-old kernel, distinguished (T,tau)",(("1","a"),("a","1"))[role],
               "endpoint factors",expected,"all true denominator guards; degree-six rank",target,flush=True)
+
+def both_distinguished_ratio_free():
+    d=16
+    target=3*comb(d,2)-2*comb(d-1,2)
+    assert target==150
+    for role,A in enumerate(oa_poly):
+        fields,expected=both_distinguished_fibres(role,A)
+        for K in fields:
+            R,rows,(Delta,_,_),guards=forms(K,K.generator,role,ratio_free=True)
+            assert Delta and all(F and {sum(t)for t in F.monoms()}=={h} for F,h in rows)
+            assert rank(K,mixed_matrix([(F,1)for F in guards],1,R))==3
+            mat=mixed_matrix(rows,d,R)
+            assert (len(mat),len(mat[0]))==(216,153)
+            assert rank(K,mat)==target
+        print("Paid second-old kernel, distinguished (T,tau)",(("1","b"),("b","1"))[role],
+              "endpoint factors",expected,"ratio-free ranks 3 and 150.",flush=True)
 
 def prodpoly(factors):
     out=factors[0]
@@ -275,8 +312,11 @@ def one_outside():
 
 
 if __name__=="__main__":
-    assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",))
-    if "--one-outside" not in argv:
-        both_distinguished()
-    if "--both-distinguished" not in argv:
-        one_outside()
+    assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",))
+    if "--ratio-free-both" in argv:
+        both_distinguished_ratio_free()
+    else:
+        if "--one-outside" not in argv:
+            both_distinguished()
+        if "--both-distinguished" not in argv:
+            one_outside()

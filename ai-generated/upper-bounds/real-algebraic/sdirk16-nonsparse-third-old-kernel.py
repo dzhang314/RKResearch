@@ -3,6 +3,7 @@
 from math import isqrt
 from pathlib import Path
 from runpy import run_path
+from sys import argv
 
 assert __debug__
 base=Path(__file__).resolve().parent
@@ -60,7 +61,7 @@ def roots(h,v):
     d=Ball(isqrt(disc.lo*Ball.unit),isqrt(disc.hi*Ball.unit)+1)
     return (h-d)/2,(h+d)/2
 
-def last_cut(a,y,z,theta,lambda_,Dy,Dz):
+def last_cut(a,y,z,theta,lambda_,Dy,Dz,*,scales=None):
     clock_hull=hull([one,a])
     K=hull([one,a,y])
     JK=JN(K)
@@ -70,7 +71,9 @@ def last_cut(a,y,z,theta,lambda_,Dy,Dz):
     la=lambda x:(x-one)/(a-one)
     E1=(Qz*l1(y)-Qy*l1(z))*peval(JK,one)
     Ea=(Qz*la(y)-Qy*la(z))*peval(JK,a)
-    return E0+E1*(2*lambda_)+Ea*(lambda_/sep(g2(a)))
+    if scales is None:
+        scales=2*lambda_,lambda_/sep(g2(a))
+    return E0+E1*scales[0]+Ea*scales[1]
 
 def cards(a,y,z,other):
     clocks=[one,a,y,z]+other
@@ -133,7 +136,45 @@ def one_fresh_third(a,T,tau,r,s,e,Rr):
             cuts.append(last_cut(a,y,z,Theta,lambda_,Dy,Dz))
     return len(proj),cuts,singular
 
-if __name__=="__main__":
+def ratio_free_both_outside():
+    # d is the other distinguished clock, literally b for support at a.
+    guards=[]; cuts=[]
+    _,fresh=endpoint_fibers()
+    assert len(fresh)==6
+    for d,T in fresh:
+        tau=fresh_penultimate(d,T)
+        Q=hull([one,d])
+        W=hull([one,d,T,tau])
+        A0,A1,A2=[M([zero]*j+W)for j in range(3)]
+        for r,s,j in ((one,d,1),(d,one,0)):
+            # Both initial sites outside: s is fourth, r third.
+            _,_,*xr=rows(d,r,[A0],[A1],[A2])
+            _,_,*xs=rows(d,s,[A0],[A1],[A2])
+            theta_r,theta_s=xr[j][0],xs[j][0]
+            E0,E1,_=[u*theta_s-v*theta_r for u,v in zip(xr[j+2],xs[j+2])]
+            guards.append(tuple(margin(sep(b))for b in (A1-s*A0,A0*E1-A1*E0)))
+            # Otherwise a distinguished second r requires an outside third w.
+            f1=sep(peval(mu(Q),r))
+            y=peval(mu([zero]+Q),r)/f1
+            Dw=sep(A1-y*A0)
+            w=(A2-y*A1)/Dw
+            Dy=sep(A1-w*A0)
+            clocks=(one,d,T,tau,y,w)
+            for i,x in enumerate(clocks):
+                for e in clocks[:i]:
+                    sep(x-e)
+            deltas=tuple(Dy*peval(mu(hull([y,j0])),r)/f1 for j0 in (d,one))
+            cuts.append(margin(last_cut(d,y,w,None,None,Dy,Dw,scales=deltas)))
+    assert len(guards)==len(cuts)==12
+    floors=(min(a for a,b in guards),min(b for a,b in guards),min(cuts))
+    assert all(x>1<<(Ball.bits+k) for x,k in zip(floors,(-11,-13,-4)))
+    print("Paid second-old kernel, both endpoints outside: 12 third/fourth Cramer checks,",
+          "12 third-read cuts; strict bounds 2^-11, 2^-13, 2^-4.",flush=True)
+
+
+if __name__=="__main__" and argv[1:]==["--ratio-free-outside"]:
+    ratio_free_both_outside()
+elif __name__=="__main__":
     fibers=endpoint_fibers()
     old,fresh=fibers
     second=[margin(second_labelled(a,r))for a,T in old+fresh for r in (one,a)]

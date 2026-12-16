@@ -286,3 +286,98 @@ At \(t=0\) the two distinguished values are exactly those in the [complete paid 
 The earlier distinguished-first/second and both-outside cuts use only the two-label transport for \(Q=(X-1)(X-d)\), those two defect values, and the same sealed moments and literal endpoint models. Their endpoint-fibre routines do not substitute the roots of the second-old-zero equation. The two endpoint-rank certificates then use the same scale equality \(g_r\delta_r=g_s\delta_s\) and the same old denominator checks; the outside clock that supports the generator is allowed in any outside slot, including an endpoint. The \(24+24\) earlier cuts and the degree-six rank \(25/24\) certificates can therefore be reused without changing or rerunning a polynomial model. Their endpoint census excludes this second-supported, zero-old-tap subcase.
 
 Apart from the separately closed \(g_2=0\) branch, the remaining paid short supports in this nonzero-mean head are support at \(1\), and support at \(a\) with nonzero literal \(L_{b,a}\). The zero-mean classifications and other physical charts are untouched. The unrestricted real interval remains **15–17**.
+
+## Two ratio-free endpoint exclusions for a paid second-old kernel
+
+### Both distinguished endpoints with a second-old kernel and arbitrary old tap
+
+**Result.** Keep the real ordinary-order-ten strict SDIRK width-16 fixed-head causal three-port chart, with its protected feed and adjoint, six distinct live groups, and nonzero pooled masses and fresh shares. Assume \(M\mathbf g\ne0\), and let the paid length-three mean-kernel generator be supported at the literal second old clock \(a\). Then the terminal and penultimate cannot be \(1,b\) in either order. The result does not assume any value of \(t=L_{b,a}\) or of the ratio \(g_1:g_b\). It does not settle the other endpoint placements for nonzero \(t\), a kernel supported at \(1\), or a different physical head.
+
+**Paid comparison.** The localization theorem gives the two distinguished labels \(r=T,\ s=\tau\), \(Q=(X-r)(X-s)\), old-null means \(\mathbf F(K)\), and
+\[
+ S\mathbf F(K)-\mathbf F(JK)\in\mathbb R\,Q(X)M\mathbf g
+ \qquad(\deg K\le3).
+\]
+Here a cubic has old corrections through length three, using \(\mathbf g,X\mathbf g,\mathbf k\); one primitive costs length at most four. The grouped triangular \(S\) has unit diagonal. Put \(\mu=J-I\), let \(y,z,w,v\) be the first four actual live clocks in order, and put \(W_2=(X-w)(X-v)=w_0+w_1X+w_2X^2\), physically \(w_2=1\). All four clocks are outside \(\{r,s\}\), but may include the supported site \(a\). For such a clock set \(\Psi_x(K)=D_xF(K)_x/Q(x)\). Since \(D_x(M\mathbf g)_x=\lambda\), rescaling a row by \(D_x/Q(x)\) turns the correction line into the same constant at every outside clock. The difference between the second and first rows of \(\Psi(\mu K)\) is therefore a multiple of \(\Psi_y(K)\); the difference between the **third and first** is a linear combination of \(\Psi_y(K),\Psi_z(K)\). These are comparisons of the actual three chronological rows, not freely chosen pairs of unordered roots.
+
+Use the preceding paid cubic observer with \(\{r,s\}=\{1,b\}\). The actual endpoint models \(P_r,P_s\) and compensation \(\delta_j=D_j-B'_6(j)/P_j(j)\) require no defect ratio. Likewise its moment rows \(M_{jn}\), \(A_n\), and the divided-difference functional \(\Xi=\Xi_{z,y}\) are independent of the ratio. Use its \(f,g,c,C_0,u_K,v_K\) (for \(K=1,X\)), and \(\Delta,V,Z\). The two cubic necessities \(F_1,F_X\in(\Delta,V,Z)\) still hold. We do **not** use its scale quartic \(F_\delta\). The rank-three residue check below shows \(C_0,f,g\) are independent linear forms in the hull. If \(c=0\) physically, the second comparison forces \(C_0=f=g=0\), impossible at \(w_2=1\). Therefore
+\[
+ \Delta=D_yD_z\ne0,\quad C_0=cy,\quad V=cD_z\ne0,\quad Z=zV,
+ \qquad
+ \Psi_y(K)=u_K-zv_K,\quad \Psi_z(K)=u_K-yv_K .
+\]
+
+**Third row.** Evaluate the same divided-difference observer for the pair \((w,y)\), replacing the complementary hull \(W_2\) by
+\[
+ W^\star=(VX-Z)(X-v).
+\]
+At the actual clocks this is \(V(X-z)(X-v)\), so the resulting observer is \(V\Xi_{w,y}\). The formula is linear in the complementary hull, including its \(A_2\) term: the requisite moment identity is now \(A_2^\star=(w+y)A_1^\star-wyA_0^\star\), since the live hull is \(Q(X-y)(X-w)W^\star/V\). Write \(m_K,c^\star,C^\star\) for the new evaluations on \(\mu K,\mu Q,\mu(XQ)\). They are formal quadratics in the hull coordinates, affine in \(v\). The third paid difference places \(m_K\) in the span of the first two reads as a functional on cubics. The values of these reads on \(Q,XQ\) are \(D_y,yD_y\) and \(D_z,zD_z\); their determinant is nonzero. Thus
+\[
+ (z-y)\Delta m_K
+ = D_z(zc^\star-C^\star)\Psi_y(K)
+   +D_y(C^\star-yc^\star)\Psi_z(K).
+\]
+Multiply by \(cV\) and substitute the true \(y=C_0/c,\ z=Z/V\) to obtain
+\[
+ H_K(v)=(cZ-C_0V)\Delta m_K
+  -(Zc^\star-VC^\star)(u_KV-v_KZ)
+  -\Delta(cC^\star-C_0c^\star)(u_Kc-v_KC_0)=0 .
+\]
+For \(K=1,X\), each coefficient \(H_{j,K}\) in \(H_K(v)=H_{0,K}+vH_{1,K}\) is homogeneous of degree seven and lies in \(\mathfrak B=(\Delta,V,Z)\). The correct coefficients come from \(W^\star\)'s ascending coefficient vectors \((0,-Z,V)\) and \((Z,-V,0)\). The necessary quadratic/linear norm
+\[
+ N_K=w_2H_{0,K}^2-w_1H_{0,K}H_{1,K}+w_0H_{1,K}^2=0
+\]
+lies in \(\mathfrak B\) and is homogeneous of degree fifteen. This follows at the actual fourth clock from \(W_2(v)=H_K(v)=0\); no leading coefficient of \(H_K\) is inverted, and no sufficiency of its norm is used.
+
+**Exact finite ranks.** The full old equations are \(R_1(b)=0\) for terminal \(1\), and \(R_b(1)=0\) for terminal \(b\); the modulus-1019 factors of full degrees four and two are respectively \((4)\) and \((1,1)\). Use the same sealed field and simple place, with moment determinant 274, as in the preceding paid endpoint proof. In each field the existing literal model check makes \(r-s,V_r(r),P_r(r),P_s(s)\) units. Together with the sealed denominators these are all denominators of the hull forms; in particular the prior \(g_r,g_s\) checks or known ratio are not used. Both old equations have unit leading coefficients, so an actual old parameter is integral in an extended place and reduces to one of the checked roots. The linear coefficient matrix of \(C_0,f,g\) has rank three on all three residues, and the \(216\times153\) degree-16 coefficient matrix of \(F_1,F_X,N_1,N_X\) has rank 150 on all three. Both lower bounds lift by a residue nonzero minor. This does not require any unknown live clock or hull coordinate to be integral.
+
+The upper bound is in characteristic zero on the **actual** fibre. If \(\Delta\) vanishes identically, the physical equality \(\Delta=D_yD_z\ne0\) already fails. Otherwise the two exact rows \((c,-A_1,A_0)\), \((C_0,-A_2,A_1)\) of syzygies among \((\Delta,V,Z)\) are independent over the rational function field: their last-two determinant is \(-\Delta\). They contribute independent homogeneous multiples, giving \(\dim\mathfrak B_{16}\le3\dim S_{14}-2\dim S_{13}=150\) with \(S_d\) the ternary degree-\(d\) space. This uses neither ideal height nor a resolution hypothesis and applies even on a specialized fibre of smaller height. The four necessary forms therefore span \(\mathfrak B_{16}\) in those degrees. In particular their multiples contain \(\Delta w_2^{14}\), a contradiction at the actual monic hull.
+
+Run [the same shared endpoint-rank replay](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with \(\texttt{--ratio-free-both}\). The legacy default, \(\texttt{--both-distinguished}\) and \(\texttt{--one-outside}\) retain their previous checks. The unrestricted strict real SDIRK10 stage interval remains **15–17**.
+
+### Both endpoints outside the distinguished pair, with no defect-ratio assumption
+
+Keep the preceding ratio-free second-old kernel hypotheses, but suppose neither terminal \(T\) nor penultimate \(\tau\) is in the distinguished pair \(\{1,b\}\). This entire endpoint cell is impossible. An outside label can be the supported old clock \(a\); nothing is assumed about the literal old tap. Use the same cubic transport, and write \(\mu_j(K)=(JK-K)(j)\). At a distinguished \(j\), the primitive comparison is exact because \(Q(j)=0\) and the mean read is \(F(K)_j=(1-\rho_j)K(j)\) with \(1-\rho_j\ne0\). In particular a distinguished first row would force \(\mu_j=0\) as a functional, impossible on \(1,X\). If a distinguished \(r\) is second after outside first \(y\), then \(\mu_r\) is a multiple of \(F(\cdot)_y\). The multiple is nonzero, so from \(Q,XQ\) we have \(\mu_r(Q)\ne0\) and \(y=\mu_r(XQ)/\mu_r(Q)\).
+
+Both endpoints being outside, the earlier endpoint equations give the same six enclosed \((b,T)\) pairs with an outside terminal and the unique necessary outside \(\tau\) from the separated penultimate minor; this uses no defect ratio. Set
+\[
+ Q=(X-1)(X-b),\qquad A_n=\mathcal M(X^nQ(X-T)(X-\tau)),\quad n=0,1,2.
+\]
+
+**Both initial clocks outside.** The two distinguished clocks now necessarily occur third and fourth; call them \(r,s\) in that order. Let \(H=(X-y)(X-z)=X^2-hX+p\), so \(A_2-hA_1+p A_0=0\) and \(\Delta=D_yD_z\ne0\). For \(j=r,s\) define the third/fourth calibration at the single cardinal label \(s\) by
+\[
+ f_{j0}=\mu_j(XQ),\quad f_{j1}=\mu_j(Q),\quad
+ L_j=\mu_j((X-r)H),\quad
+ \Theta_j=f_{j0}(s A_0-A_1)+f_{j1}(A_2-s A_1).
+\]
+The actual third equation has \(\mu_r\) in the span of \(F(\cdot)_y,F(\cdot)_z\). The actual fourth has \(\mu_s\) in their span **plus** the read at \(r\), a multiple of \(\operatorname{ev}_r\). On the cubic Lagrange inputs at \(y,z,s\) this extra read is zero. The \(y,z\) inputs therefore fix the same two coefficients as in the preceding third-label calculation, and its equation at \(s\) applies to each row:
+\[
+ \Theta_r\delta_s+L_r\Delta=0,\qquad
+ \Theta_s\delta_s+L_s\Delta=0 .
+\]
+Only the \(r\)-coefficient of the fourth comparison has been dropped. There is no assumption that its \(r\)-tap vanishes. Elimination without dividing by the \(\Theta_j\) gives \(E_2-hE_1+pE_0=0\), where
+\[
+ E_i=\mu_r((X-r)X^i)\Theta_s-\mu_s((X-r)X^i)\Theta_r .
+\]
+This and the scalar moment equation are linear in \(h,p\). The true two-row determinant \(A_0E_1-A_1E_0\) is nonzero in all twelve ordered fibres; so is \(A_1-sA_0\). To identify the unique solution **exactly**, take \(\eta=(A_2-sA_1)/(A_1-sA_0)\) and \(H=(X-s)(X-\eta)\). It satisfies the scalar equation, and \(L_j=f_{j0}-\eta f_{j1}\), \(\Theta_j=-(A_1-sA_0)L_j\) show it satisfies the eliminated equation. Thus the actual \(H\) would have \(H(s)=0\), contradicting distinct clocks. No root lift or rejection on box overlap is used here.
+
+**A distinguished second clock \(r\).** With \(s\) the other distinguished clock, it cannot be third: in that position \(\mu_s\) would be in the span of \(F(\cdot)_y,\operatorname{ev}_r\). Testing \(Q,XQ\) forces the same \(y\) as the second row, but
+\[
+ \mu_r(Q)\mu_s(XQ)-\mu_r(XQ)\mu_s(Q)
+ =r^2s^2(r-s)^3/24 .
+\]
+Indeed \(JQ(r)=r^2(3s-r)/6,\ J(XQ)(r)=r^3(2s-r)/12\), and likewise at \(s\). If \(r=0\), the second-row \(\mu_r(Q)\ne0\) already fails. If \(s=0\), testing \(Q\) forces the \(F(\cdot)_y\) coefficient in \(\mu_0\) to be zero, but \(\mu_0=-\operatorname{ev}_0\) is not a multiple of \(\operatorname{ev}_r\).
+
+It remains for an outside \(w\) to be third, and \(s\) fourth. Now the scalar moment equation of \(Q(X-y)(X-w)(X-T)(X-\tau)\) determines
+\[
+ D_w=A_1-yA_0,\qquad w=(A_2-yA_1)/D_w,\qquad D_y=A_1-wA_0.
+\]
+At second, the multiple in \(\mu_r=\kappa F(\cdot)_y\) is \(\kappa=\mu_r(Q)/Q(y)\). For \(j=1,b\), test the quadratic \((X-y)(X-\bar j)\), \(\bar j\) the other distinguished label. Its first clock value is zero; the other distinguished value vanishes. Its \(j\)-value times \(\ell_j(y)\) is \(-Q(y)\), so the two compensations are
+\[
+ \delta_j=D_y\frac{\mu_r((X-y)(X-\bar j))}{\mu_r(Q)} .
+\]
+On \(K=(X-y)Q\) both earlier actual reads \(F(K)_y,F(K)_r\) vanish. The rescaled third row at \(w\) therefore has the same \(\Psi_w(\mu K)\) as \(\Psi_y(\mu K)\), the shared strict primitive difference with the two compensations just recovered. Its necessary equality fails on all twelve ordered lifts. No ratio or reconstructed tap is used.
+
+Run [the existing early-row replay](sdirk16-nonsparse-third-old-kernel.py) with \(\texttt{--ratio-free-outside}\). It checks twelve each of the distinct-clock/Cramer hypotheses, two-row determinants and actual third cuts on the same six enclosed endpoint pairs. The strict lower bounds for \(|A_1-sA_0|\), \(|A_0E_1-A_1E_0|\), and the cleared third difference are \(2^{-11},2^{-13},2^{-4}\). In the distinguished-second lifts the code also separates \(\mu_r(Q),D_w,D_y\) and all clock differences. The historical default is unchanged. First distinguished is impossible, so these two early cases exhaust the both-outside endpoint cell.
+
+For a paid kernel at \(a\) with nonzero literal \(L_{b,a}\), exactly one distinguished endpoint is the remaining endpoint cell. A paid kernel at \(1\) and the zero-grouped-mean branches are not covered by these two exclusions.

@@ -59,18 +59,19 @@ theorem physicalInterval_ingress_restriction_finrank (T : (Fin n → K) →ₗ[K
   change finrank K (S.map A)=_
   omega
 
-private theorem physicalInterval_extend_into_primitive_kernel
+/-- The lower-triangular terminal primitive on a zero-extended
+interval is exactly the zero extension of its literal block action. -/
+theorem physicalInterval_mulVecLin_extend
     (M : Matrix (Fin n) (Fin n) K) (tri : ∀ i j, i.val<j.val → M i j=0)
-    (W : Submodule K (Fin n → K)) (ac : a≤c) (a₀ : 0<a) :
+    (ac : a≤c) (a₀ : 0<a) :
+    let I := PhysicalPrefix n c
     let J := PhysicalInterval n a c
     let B := M.submatrix (Subtype.val : J → Fin n) Subtype.val
+    let M' := M.submatrix (Subtype.val : I → Fin n) Subtype.val
     let f := physicalIntervalInclusion (n := n) (c := c) a₀
-    B.mulVecLin.ker.map (extendColumn f) ≤ (prefixPrimitive M W c).ker := by
+    ∀ u, M'.mulVecLin (extendColumn f u)=extendColumn f (B.mulVecLin u) := by
   classical
-  intro J B f w hw
-  obtain ⟨u,hu,rfl⟩ := hw
-  let M' := M.submatrix (Subtype.val : PhysicalPrefix n c → Fin n)
-    (Subtype.val : PhysicalPrefix n c → Fin n)
+  intro I J B M' f u
   let E := extendColumn (K := K) f
   let h := physicalPrefixInclusion (n := n) ac
   have head : E u ∘ h=0 := by
@@ -81,17 +82,44 @@ private theorem physicalInterval_extend_into_primitive_kernel
     have z := congrArg (fun j : PhysicalPrefix n c => j.val.val) eq
     exact (Nat.not_lt.mpr i.property.1) (z.symm ▸ j.property.2)
   have tail : E u ∘ f=u := funext fun j => f.injective.extend_apply u 0 j
-  have kill : M' *ᵥ E u=0 := by
-    rw [physicalPrefix_mulVec_split ac a₀,head,tail,Matrix.mulVec_zero,zero_add]
-    funext i
-    by_cases hi : a ≤ i.val.val
-    · exact congrFun (LinearMap.mem_ker.mp hu) ⟨i.val,hi,i.property.2⟩
-    · change ∑ j : J, M i.val j.val * u j=0
-      exact Finset.sum_eq_zero fun j _ => by
-        rw [tri _ _ ((Nat.lt_of_not_ge hi).trans_le j.property.1),zero_mul]
+  change M' *ᵥ E u=E (B.mulVecLin u)
+  rw [physicalPrefix_mulVec_split ac a₀,head,tail,Matrix.mulVec_zero,zero_add]
+  funext i
+  by_cases hi : a ≤ i.val.val
+  · let j : J := ⟨i.val,hi,i.property.2⟩
+    have fi : f j=i := Subtype.ext rfl
+    have eval : E (B.mulVecLin u) i=B.mulVecLin u j := by
+      rw [← fi]
+      exact f.injective.extend_apply _ _ _
+    rw [eval]
+    rfl
+  · have off : ¬∃ j, f j=i := by
+      rintro ⟨j,e⟩
+      apply hi
+      exact (congrArg (fun j : I => j.val.val) e) ▸ j.property.1
+    have eval : E (B.mulVecLin u) i=0 := Function.extend_apply' _ _ _ off
+    rw [eval]
+    change ∑ j : J, M i.val j.val*u j=0
+    exact Finset.sum_eq_zero fun j _ => by
+      rw [tri _ _ ((Nat.lt_of_not_ge hi).trans_le j.property.1),zero_mul]
+
+private theorem physicalInterval_extend_into_primitive_kernel
+    (M : Matrix (Fin n) (Fin n) K) (tri : ∀ i j, i.val<j.val → M i j=0)
+    (W : Submodule K (Fin n → K)) (ac : a≤c) (a₀ : 0<a) :
+    let J := PhysicalInterval n a c
+    let B := M.submatrix (Subtype.val : J → Fin n) Subtype.val
+    let f := physicalIntervalInclusion (n := n) (c := c) a₀
+    B.mulVecLin.ker.map (extendColumn f) ≤ (prefixPrimitive M W c).ker := by
+  classical
+  intro J B f w hw
+  obtain ⟨u,hu,rfl⟩ := hw
+  let M' : Matrix (PhysicalPrefix n c) (PhysicalPrefix n c) K :=
+    M.submatrix Subtype.val Subtype.val
   apply LinearMap.mem_ker.mpr
-  change (prefixErrors W c).mkQ (M' *ᵥ E u)=0
-  rw [kill,map_zero]
+  change (prefixErrors W c).mkQ (M'.mulVecLin (extendColumn f u))=0
+  have hit : M'.mulVecLin (extendColumn f u)=extendColumn f (B.mulVecLin u) :=
+    physicalInterval_mulVecLin_extend M tri ac a₀ u
+  rw [hit,LinearMap.mem_ker.mp hu,map_zero,map_zero]
 
 /-- The actual physical whole-prefix primitive kernel is the
 zero extension from a flat interval with fully paid ingress.

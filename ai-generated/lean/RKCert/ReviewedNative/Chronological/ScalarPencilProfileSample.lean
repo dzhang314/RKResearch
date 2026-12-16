@@ -18,7 +18,7 @@ open scoped BigOperators
 
 variable {K I κ : Type*} [Field K] [Fintype I]
 
-private theorem polynomial_read_to_rational (A : Matrix κ I K) (r : I → K[X]) (i : κ) :
+theorem polynomial_read_to_rational (A : Matrix κ I K) (r : I → K[X]) (i : κ) :
     rationalRead A (algebraMap K[X] (RatFunc K) ∘ r) i=
       algebraMap K[X] (RatFunc K) ((A.map C *ᵥ r) i) := by
   let ρ := algebraMap K[X] (RatFunc K)
@@ -29,7 +29,7 @@ private theorem polynomial_read_to_rational (A : Matrix κ I K) (r : I → K[X])
   rw [same] at eq
   exact eq.symm
 
-private theorem eval_polynomial_read (A : Matrix κ I K) (r : I → K[X]) (a : K) (i : κ) :
+theorem eval_polynomial_read (A : Matrix κ I K) (r : I → K[X]) (a : K) (i : κ) :
     ((A.map C *ᵥ r) i).eval a=(A *ᵥ (fun k => (r k).eval a)) i := by
   have same : (A.map C).map (evalRingHom a)=A := by
     ext k j
@@ -104,7 +104,7 @@ private theorem scalar_polynomial_profile_linear [DecidableEq I]
   rw [LinearMap.toMatrix'_mulVec,LinearMap.toMatrix'_mulVec] at tr
   exact ⟨pr,tr⟩
 
-private theorem scalar_profile_eval_ne_zero (r : I → K[X])
+theorem scalar_profile_eval_ne_zero (r : I → K[X])
     (bezout : ∃ p : I → K[X], ∑ j, p j*r j=1) (s : K) :
     (fun j => (r j).eval s)≠0 := by
   intro zero

@@ -2082,50 +2082,72 @@ zero-corrected endpoint combination and satisfies the
 same paid primitive row without a terminal mask.
 Thus \(\Phi\) gives at most two \(y\)'s in this case.
 
-**\(D_*=0\) or \(D_*\ne0,A=0\): second-clock finiteness.**
-For any eligible fixed \(a,y\) define the two polynomial
-cardinal reads using
+**Shared second-clock finiteness, in all regular branches.**
+For any eligible fixed \(a,y,T\), define the cardinal reads
 \[
  N_0=C_y\Omega(y)K(z)+f(y)\Omega(z),\qquad
  D_0=\frac{C_y\Omega(y)f(z)-f(y)C_z\Omega(z)}{z-y}.
 \]
 The quotient is exact, both have degree at most two in \(z\),
-and \(N_0|_{z=y}=\gamma Q(y)\Omega(y)\ne0\).
-Also
+and \(N_0(y)=\gamma Q(y)\Omega(y)\ne0\). Also
 \(C_zN_0+(z-y)D_0=C_y\Omega(y)\gamma Q(z)\).
 Both \(E_X=L_XN_0+H_XD_0\) and \(E_R=L_RN_0+T_RD_0\)
 are paid cubic-or-lower necessary equations in \(z\).
+If both were zero polynomials, eliminating \(D_0\) using
+\(N_0\ne0\) gives \(L_XT_R-H_XL_R\equiv0\).
 
-If both were identically zero, then the determinant
-\(L_XT_R-H_XL_R\) would be identically zero by eliminating
-\(D_0\) and \(N_0\ne0\) as a polynomial. Evaluate it at
-\(z_0=2(a+1)-y\), where \(L_X=0\). If \(H_X(z_0)\ne0\),
-this forces the same \(B'_R(a+1)=0\) centre-level
-polynomial as the already published rank guard. Otherwise
-\(r_X\) is a nonzero constant vector times \(z-z_0\)
-(the linear \(L_X\) slope is nonzero).
-Then \(E_X\equiv0\) makes \(D_0\) proportional to \(N_0\).
-The displayed cubic identity forces \(N_0\) to divide
-the exact cubic \(Q\) and to have degree two, because
-the remaining multiplier is affine. Thus for two
-distinct old labels \(i,j\) one has \(N_0(i)=N_0(j)=0\),
-forcing \(K(i)\Omega(j)-K(j)\Omega(i)=0\).
-These three ratio polynomials, scaled by \(2D\) and
-deflated by exact old guards only, have degrees \(5,8,7\)
-and complete real covers \(5,6,5\). Together with
-the \(2,4,4\) centre covers there are \(18,20,20\)
-suspect \(a\)-boxes by terminal. At every one, both
-\(E_D\) and the padded determinant of \((A,\Phi)\)
-separate. Hence no simultaneous zero polynomial
-\(z\)-row survives in either exceptional physical
-branch, including \(A=D_*=0\). Every such fixed
-\(a,y\) has at most three \(z\)'s.
+Write \(B=B_R,\ u=U_{J(XK)}/\gamma,\ U=U_R/\gamma\)
+and \(\Theta=B'(a+1)\). If \(\Theta=0\),
+\(L_R=(B_2/p_2)L_X\) and \(B-(B_2/p_2)p\) is constant.
+After cancelling \(L_X\), the \(z\)-slope of
+\(p_2T_R-B_2H_X\) must vanish. It is the \(y\)-independent
+\(p_2(U_1+B_0)-B_2(u_1+p_0)\).
+This separates by more than \(1/32\) in the same \(2+4+4\)
+centre-derivative boxes of the preceding rank guard.
+
+If \(\Theta\ne0\), set \(z_0=2(a+1)-y\). Here \(L_X=0\)
+and \(L_R=\Theta\), so \(H_X(z_0)=0\).
+Cancelling \(z-z_0\) in \(E_X\equiv0\) makes \(D_0\)
+proportional to \(N_0\); if \(H_X\) is the zero polynomial,
+\(E_X\equiv0\) instead directly contradicts \(N_0\ne0\).
+The cubic identity now makes \(N_0\) a quadratic factor of
+\(Q\), since the other factor is affine. Let its distinct
+old roots be \(j,k\), and \(i\) the remaining old clock.
+The first read at \(j\) forces \(\Omega(j)\ne0\); the two
+reads give \(K(j)\Omega(k)-K(k)\Omega(j)=0\).
+These ratio polynomials, scaled by \(2D\) and deflated
+only by guarded old factors, have degrees \(5,8,7\)
+and complete real covers of \(5,6,5\) boxes.
+
+Set \(\zeta=[X^2](\Omega(j)K-K(j)\Omega)\).
+The polynomial inside the coefficient has roots \(j,k\),
+so equals \(\zeta(X-j)(X-k)\), also when it is zero. By
+\(f+CK=\gamma Q\),
+\[
+ \Omega(j)f(Y)+K(j)C(Y)\Omega(Y)
+   =(Y-j)(Y-k)\bigl(\gamma\Omega(j)(Y-i)-\zeta C(Y)\bigr).
+\]
+The left side vanishes at \(Y=y\) by \(N_0(j)=0\).
+Both first-clock differences \(y-j,y-k\) are nonzero.
+The remaining affine equation has slope
+\(\gamma\Omega(j)-\zeta C_1\) with absolute value \(>2^{-14}\)
+on all 16 ratio boxes. At its unique possible \(y\),
+the required \(H_X(2(a+1)-y)=0\) separates by more than
+\(1/64\) on every box.
+
+This proves the \(z\)-fibre guard without any penultimate
+model or mask assumption. The prior replay checked only
+the two exceptional branches via 58 branch-specific
+determinants; the shared guard replaces those checks.
+Every eligible fixed \(a,y,T\) has at most three candidate
+second clocks from these rows, including the \(A=D_*=0\)
+branch. This is a finiteness result, not a frame exclusion.
 
 | Actual branch | Finite \(a\) witness | Fixed \(a\): finite \(y\) | Fixed \(a,y\): finite \(z\) |
 | --- | --- | --- | --- |
 | \(D_*A\ne0\) | \(\operatorname{Res}_y(P_X,P_R)\) | Nonzero \(P_X\), including the 48 leading-drop boxes | Unique \(z=N/A\) |
-| \(D_*=0\), including \(A=0\) | \(E_D=0\) | Unique \(y=d_2/d_1\), since \(d_1\ne0\) | At least one nonzero cubic-or-lower row \(E_X,E_R\), by the 58-box check |
-| \(D_*\ne0,\ A=0\) | \(\operatorname{Res}_y(A,\Phi)\) | Nonzero \(\Phi\), using the paid first-calibration degree-drop guard | Same 58-box check |
+| \(D_*=0\), including \(A=0\) | \(E_D=0\) | Unique \(y=d_2/d_1\), since \(d_1\ne0\) | At least one nonzero cubic-or-lower row \(E_X,E_R\), by the shared cardinal guard |
+| \(D_*\ne0,\ A=0\) | \(\operatorname{Res}_y(A,\Phi)\) | Nonzero \(\Phi\), using the paid first-calibration degree-drop guard | Same shared cardinal guard |
 
 Finally each \(a,y,z\) fixes \(w\) uniquely by scalar
 precision, dividing \(\mathcal M(XQ(X-y)(X-z))\)
@@ -2136,13 +2158,13 @@ Run `sdirk16-affine-linked-nonold-penultimate-finite.py` adjacent
 to the shared `sdirk16-nonsparse-linked-one-old-penultimate.py`. It checks the scalar and leading-coefficient identities symbolically.
 Within the same directed enclosure of the sealed bank, it cross-checks
 both paid-row substitutions against the original scalar calibration,
-then records the nonidentity samples and the 48/58 fixed-fibre boxes
-separately. It does
+then records the nonidentity samples, 48 first-clock boxes, and the
+shared fixed-second-clock guard separately. It does
 not isolate the roots of the high-degree finite-a determinant.
 
-## An affine zero-mask old-penultimate projection with finitely many old parameters
+## Finite affine linked zero-mask clocks with an old penultimate
 
-**Result, not a clock-frame exclusion.** Keep the real ordinary order-ten
+**Finiteness, not a clock-frame exclusion.** Keep the real ordinary order-ten
 width-sixteen fixed-head causal six-site chart, true feed, protected isolation,
 weighted adjoint and nonzero-share/distinctness hypotheses, nonzero grouped
 quadratic defect, and no length-three paid pure mean kernel. Use the affine
@@ -2152,9 +2174,8 @@ Keep \(\gamma K(1)K(a)K(b)\ne0\) and set aside the complementary intersection
 \(a=5/3\). Every such frame has \(B_{R_T}(y)\ne0\). A single shared polynomial
 projection for the six ordered roles \(T,\tau,d\) (the remaining old label
 is \(d\)) restricts \(a\) to finite sets, including the vanishing penultimate
-coefficient case. This does not assert finite ordered clocks for every
-specialized \(a\), a root cover of the surviving projected \(a\)'s, or any
-regular chart exclusion.
+coefficient case. The shared first- and second-clock fibre checks below
+then prove finite ordered clock frames. No regular frame is excluded.
 
 Use the actual affine \(K,C,\gamma\) and the five-row old-null model bank
 in the tracked affine-old-pair and old-terminal notes. As in the common
@@ -2306,14 +2327,6 @@ sealed head. This is a second finite old-parameter locus,
 including any rank-degenerate specialization. No proof here
 excludes \(\omega=n=0\) at a physical \(a,y\).
 
-On either locus a specialized first-clock resultant can vanish
-identically, and in the ordinary branch the quadratic \(P_2\)
-can also be zero. Even at zero \(P_2\) the two actual second
-model rows still hold. These fixed-parameter cases are kept,
-not removed merely because a sample polynomial has full
-degree. One cannot conclude finite ordered clock frames
-until their additional physical guards are checked.
-
 Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py`
 beside the tracked `sdirk16-nonsparse-linked-one-old-penultimate.py`.
 The replay uses one refined sealed head; the same six-role loop
@@ -2322,3 +2335,84 @@ model and the bidegree drop, and monic division checks remainders.
 The real covers are for the small terminal \(B_R\) guard only;
 the large determinants are nonidentity checks at a single
 exact parameter, not a real candidate sweep.
+
+
+### Shared fixed-parameter fibres finish clock finiteness
+
+The old-parameter result alone left specialized first- and
+second-clock fibres open. Both are finite using only the
+terminal rows already used above, with no further penultimate
+pivot. In particular no roots of the large old-parameter
+projections are isolated. Put \(P=p_2\ne0,\ B=B_R\),
+\(U=U_R/\gamma,\ u=U_{J(XK)}/\gamma,\ \Theta=B'(a+1)\).
+Write the exact wedge
+\[
+ L_XB(y)-L_Rp(y)=A_0+A_1(y+z)+A_2 yz,\qquad
+ A_1=PB_0-B_2p_0,\quad A_2=PB_1-B_2p_1=P\Theta.
+\]
+Then \(C_{\rm rel}=L_XU(z)-L_R(y+u(z))+(z-y-2)(A_0+A_1(y+z)+A_2 yz)\).
+Its \(z^2,z,1\) coefficients, respectively, have leading
+terms \(A_2 y+O(1),-A_2 y^2+O(y),-(B_2+A_1)y^2+O(y)\).
+If \(\Theta\ne0\), for large real \(y\) its two roots are
+distinct. By the quadratic formula or the sum and product,
+one tends to \(z_\infty=-(B_2+A_1)/A_2\), the other is \(z=y+O(1)\).
+Dividing the compatibility equation on the latter by \(y^2\)
+gives \(z-y-2=-2M/A_2+o(1)\), where \(M=P U_1-B_2(1+u_1)\).
+This is a statement about formal polynomial roots at infinity,
+not about possible physical clocks.
+
+Let \(S(X)=C(X)\Omega(X)\), \(d_2(z)=f_3 S(z)-S_3 f(z)\)
+and \(d_{22}=[z^2]d_2\). The polynomial \(d_2\) is
+\([y^2]D_0\); on the moving branch \(D_0/y^4\to d_{22}\).
+On the bounded branch \(H_X/y^3\to-P\) and \(L_XN_0/y^5\to0\).
+On the moving branch \(N_0/y^5\to\gamma\Omega_2\),
+\(L_X/y\to2P\), and \(H_X/y^2\to-2PM/A_2\).
+Thus the corresponding \(E_X\) leading reads are
+\[
+ -P d_2(z_\infty)\,y^5,\qquad
+ 2P(\gamma\Omega_2-d_{22}M/A_2)\,y^6 .
+\]
+If both coefficients are nonzero, sufficiently large formal
+\(y\) has neither compatibility root on \(E_X=0\). The padded
+\(z\)-resultant of \((E_X,C_{\rm rel})\), with degrees
+\((3,2)\), is therefore not identically zero in \(y\).
+This determinant is still nonzero at such a sample if \(E_X\)
+drops degree, since \(C_{\rm rel}\) has actual degree two and
+its two finite roots are not roots of \(E_X\).
+
+The two possibly zero face factors are
+\(A_2^2 d_2(-(B_2+A_1)/A_2)\) and
+\(\gamma\Omega_2 A_2-d_{22} M\). Their cleared polynomials
+have exact degrees \((24,17),(28,19),(28,19)\) for \(T=1,a,b\).
+The replay checks the old interpolation numerator and exact
+primitive quotient identities, and removes only exact factors
+of the nonzero old scales. There are \((12,11),(16,13),(16,15)\)
+real root boxes for these six factors. Together with the
+\(2+4+4\) centre boxes for \(\Theta=0\), each of the 93 boxes
+has an exact nonzero formal-\(y\) sample of the same padded
+\(z\)-resultant, with absolute lower bound \(>2^{-8}\).
+Thus neither a vanishing face, nor the different behaviour
+at \(\Theta=0\), leaves an identically zero first-clock
+polynomial. This argument checks both possible degree drops
+without assigning a physical leading coefficient.
+
+| Actual old-penultimate branch | Finite \(a\) witness | Fixed \(a,T\): finite \(y\) | Fixed \(a,y,T\): finite \(z\) |
+| --- | --- | --- | --- |
+| \(\omega\ne0\) | The six padded \((22,12)\) projections | Nonzero shared \(\operatorname{Res}_z(E_X,C_{\rm rel})\), including all face boxes | The shared cardinal \(z\)-guard above |
+| \(\omega=n=0\) | The six padded \((2,2)\) old-parameter projections | Same nonzero first-clock polynomial; no use of \(G\) as an actual nonzero input | Same shared cardinal \(z\)-guard |
+
+Each \(a,y,z\) fixes the last non-old clock
+\(w=\mathcal M(XQ(X-y)(X-z))/\mathcal M(Q(X-y)(X-z))\):
+the denominator is its actual nonzero scalar cardinal read.
+This proves finite ordered clocks in the stated regular
+zero-mask linked chart, for old as well as non-old
+penultimate. It gives neither finiteness of taps nor
+exclusion or existence of any projected frame.
+
+Run `sdirk16-affine-linked-nonold-penultimate-finite.py` off the shared sealed provider; with
+the flag `--old-terminal-fibres` it replays the three-terminal first-clock
+guard and the shared second-clock guard. The separately
+published finite-parameter command above supplies the
+old-penultimate finite-\(a\) witnesses. The default
+`sdirk16-affine-linked-nonold-penultimate-finite.py` replay retains the non-old-penultimate
+nonidentity and first-clock checks.

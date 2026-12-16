@@ -2,6 +2,7 @@
 """Affine zero-mask linked old terminal/non-old penultimate: finite ordered clocks."""
 from pathlib import Path
 from runpy import run_path
+from sys import argv
 
 assert __debug__
 base = Path(__file__).resolve().parent
@@ -47,11 +48,46 @@ def scalar_guard():
     assert S.cancel(dx.coeff_monomial(Ys)-(lead*c-c1*(c*k1-gamma*q0)*d1))==0
     assert S.cancel(dx.coeff_monomial(Ys*Zs)-(lead*c1+(c1*f2-c*f3)*d1))==0
 
-def leading_polys():
+def infinity_identity_guard():
+    import sympy as S
+    y,z,l,b0,b1,b2,p0,p1,p2,u0,u1,v0,v1=S.symbols(
+        "y z l b0 b1 b2 p0 p1 p2 u0 u1 v0 v1")
+    P=p0+p1*y+p2*y*y
+    B=b0+b1*y+b2*y*y
+    L=p1+p2*(y+z)
+    R=b1+b2*(y+z)
+    A0,A1,A2=p1*b0-b1*p0,p2*b0-b2*p0,p2*b1-b2*p1
+    wedge=A0+A1*(y+z)+A2*y*z
+    assert S.expand(L*B-R*P-wedge)==0
+    H=y+u0+u1*z+(z-y-2)*P
+    T=v0+v1*z+(z-y-2)*B
+    comp=S.expand(L*T-R*H)
+    assert S.Poly(comp,y).nth(2)==S.expand(-b2-A1-A2*z)
+    assert S.expand(S.Poly(comp,z).nth(2).coeff(y)-A2)==0
+    M=p2*v1-b2*(1+u1)
+    assert S.Poly(S.expand(comp.subs(z,y+l)),y).nth(2)==S.expand(2*M+(l-2)*A2)
+    c0,c1,o0,o1,o2,f0,f1,f2,f3,k0,k1,k2=S.symbols(
+        "c0 c1 o0 o1 o2 f0 f1 f2 f3 k0 k1 k2")
+    O=lambda x:o0+o1*x+o2*x*x
+    U=lambda x:(c0+c1*x)*O(x)
+    f=lambda x:f0+f1*x+f2*x*x+f3*x*x*x
+    K=lambda x:k0+k1*x+k2*x*x
+    d=S.cancel((U(y)*f(z)-f(y)*U(z))/(z-y))
+    assert S.Poly(d,y,z).degree(y)==S.Poly(d,y,z).degree(z)==2
+    assert S.Poly(d,y).nth(2)==S.expand(f3*U(z)-c1*o2*f(z))
+    assert S.Poly(d,y,z).coeff_monomial(y*y*z*z)==S.expand(f3*(c0*o2+c1*o1)-c1*o2*f2)
+    N=U(y)*K(z)+f(y)*O(z)
+    assert S.Poly(S.expand(N.subs(z,y+l)),y).nth(5)==S.expand((c1*k2+f3)*o2)
+
+
+def leading_polys(with_faces=False):
     from sympy import QQ
     from sympy.polys.rings import ring
-    R,a,m0,m1,m2,m3,m4,m5,m6=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
-    M=(m0,m1,m2,m3,m4,m5,m6)
+    names="a,m0,m1,m2,m3,m4,m5,m6"
+    if with_faces:
+        names+=",r0,r1,r2,r3,r4"
+    R,a,*variables=ring(names,QQ)
+    M=variables[:7]
     Xr,X=ring("X",R.to_domain())
     G=Xr.ground_new
     D=a**3-7*a*a+10*a-2; S2=a*a-4*a+2
@@ -74,20 +110,27 @@ def leading_polys():
     o2=q[1]**2-q[0]*q[2];o1=q[0]*q[3]-q[1]*q[2];o0=q[2]**2-q[1]*q[3]
     R1,t=ring("a",QQ)
     guards1=(t-1,t-2,t-3,3*t-5,t**3-7*t*t+10*t-2,t*t-4*t+2,4*t**3-24*t*t+39*t-17)
-    def deflate(p):
+    def deflate(p,expected=None):
+        assert p
         groups={}
         for (j,*m),c in p.items():
             groups.setdefault(tuple(m),{})[(j,)]=c
         groups={m:R1.from_dict(g) for m,g in groups.items()}
+        counts=[]
         for d in guards1:
+            n=0
             while True:
                 cuts={m:g.div(d) for m,g in groups.items()}
                 if any(r for q,r in cuts.values()):
                     break
                 groups={m:q for m,(q,r) in cuts.items()}
+                n+=1
+            counts.append(n)
+        if expected is not None:
+            assert tuple(counts)==expected
         return R.from_dict({(j,)+m:c for m,g in groups.items() for (j,),c in g.items()})
     output=[]
-    for T in (R.one,a,b):
+    for T in (() if with_faces else (R.one,a,b)):
         QT=Q.exquo(X-G(T))
         Del=lambda p:measure((X-G(T))*(J(p)-p))
         d0,d1,dc=Del(QT),Del(Q),Del((X-G(T))*Q)
@@ -107,7 +150,65 @@ def leading_polys():
     kt=[kn.evaluate(X,i) for i in (R.one,a,b)]
     oo=[o0+i*o1+i*i*o2 for i in (R.one,a,b)]
     ratios=[deflate(kt[i]*oo[j]-kt[j]*oo[i]) for i,j in ((0,1),(0,2),(1,2))]
-    return output,ratios
+    faces=()
+    if with_faces:
+        rs=variables[7:]
+        assert len(rs)==5
+        gs=(R.one,a,b)
+        qs=[Q.exquo(X-G(t)) for t in gs]
+        Is=(a-1)**2*S2*Eb
+        rscale=2*D*Is
+        bscale=2*H*Is
+        Cp=G(cn0)+G(cn1)*X
+        fnum=J(kn)-kn
+        def numerator_model(r):
+            F=G(S2*Eb*r.evaluate(X,gs[0]))*qs[0]
+            F+=G(2*Eb*r.evaluate(X,gs[1]))*qs[1]
+            F-=G(D*r.evaluate(X,gs[2]))*qs[2]
+            for xi in gs:
+                assert F.evaluate(X,xi)*kn.evaluate(X,xi)==rscale*r.evaluate(X,xi)
+            u1=n2*F.get((2,),R.zero)-rscale*r.get((4,),R.zero)
+            u0=n2*F.get((1,),R.zero)+n1*F.get((2,),R.zero)-rscale*r.get((3,),R.zero)-Q[(2,)]*u1
+            U=G(u0)+G(u1)*X
+            assert kn*F-G(rscale)*r==Q*U
+            return U,Cp*U-G(2*H)*F
+        pn0=2*(a-2)*(a-1)*(2*a-3)
+        pn1=-2*(a+1)*(3*a-5)
+        pn2=3*a-5
+        un0=(a-2)*(a-1)*(2*a-3)
+        un1=-3*(a-1)*(2*a*a-10*a+11)
+        # The first physical row model is verified, not a duplicate fit.
+        XU,XB=numerator_model(J(X*kn))
+        rz=2*D*bscale
+        assert G(rz)*(G(pn0)+G(pn1)*X+G(pn2)*X**2)==G(4*Eb)*(G(rz)*X+XB)
+        assert G(rz)*(G(un0)+G(un1)*X)==G(2*Eb*Cscale)*XU
+        U,B=numerator_model(sum(G(r)*X**j for j,r in enumerate(rs)))
+        BU=pn2*B[(1,)]-pn1*B[(2,)]
+        B0=4*Eb*B[(2,)]+pn2*B[(0,)]-pn0*B[(2,)]
+        MU=pn2*Cscale*U[(1,)]-B[(2,)]*(4*Eb+2*un1)
+        # BU, B0, MU clear 4*Eb*bscale from A2, B2+A1, M.
+        Omega=G(o0)+G(o1)*X+G(o2)*X**2
+        DD=G(f3)*Cp*Omega-G(cn1*o2)*fnum
+        assert DD.degree()==2
+        # Clear 2*D*Cscale from d2 and from gamma=2*H/(2*D*Cscale).
+        fd=DD[(2,)]*B0*B0-DD[(1,)]*B0*BU+DD[(0,)]*BU*BU
+        fm=2*H*o2*BU-DD[(2,)]*MU
+        faces=(deflate(fd,(4,0,0,0,2,2,2)),deflate(fm,(2,0,1,0,1,1,1)))
+        assert tuple(f.degree(a) for f in faces)==(24,17)
+    return output,ratios,faces
+
+def affine_first_model(a):
+    e=sep(4*a**3-24*a*a+39*a-17)
+    p=scale([2*(a-2)*(a-1)*(2*a-3),-2*(a+1)*(3*a-5),3*a-5],one/(4*e))
+    ux=scale([(a-2)*(a-1)*(2*a-3),-3*(a-1)*(2*a*a-10*a+11)],one/(2*e))
+    return p,ux
+
+def affine_terminal_model(old,K,C,gamma,Q,t):
+    R=RT(old[t])
+    FR=add(*(scale(Qi,peval(R,i)/(sep(peval(Qi,i))*sep(peval(K,i))))
+              for j,i in enumerate(old) for Qi in (hull(old[:j]+old[j+1:]),)))
+    Ur=scale(quo(sub(mul(K,FR),R),Q),one/gamma)
+    return Ur,sub(mul(C,Ur),FR)
 
 def data(a,t):
     old=(one,a,2*a-one)
@@ -133,10 +234,7 @@ def data(a,t):
     assert all(c.contains0() for c in A[4:])
     A=A[:4]
     N=add(scale(A,T),mul(Ds,Phi))
-    e=4*a**3-24*a*a+39*a-17
-    sep(e)
-    p=scale([2*(a-2)*(a-1)*(2*a-3),-2*(a+1)*(3*a-5),3*a-5],one/(4*e))
-    ux=scale([(a-2)*(a-1)*(2*a-3),-3*(a-1)*(2*a*a-10*a+11)],one/(2*e))
+    p,ux=affine_first_model(a)
     def p_val(y):
         Ay,Ny=peval(A,y),peval(N,y)
         hy=peval(C,y)
@@ -148,21 +246,32 @@ def data(a,t):
         LX=Ay*(p[1]+p[2]*y)+p[2]*Ny
         HX=Ay*(y+ux[0])+ux[1]*Ny+(diff-2*Ay)*peval(p,y)
         return LX*W+HX*Dp
-    HD=lambda P:sum(x*dc**i*d1**(2-i)for i,x in enumerate(P))
-    return p_val,A,Phi,HD(E),d1,dc,T
+    return p_val,T
 def result(P,Q):
     n,m=len(P)-1,len(Q)-1
     rows=[[zero]*j+A[::-1]+[zero]*(k-1-j) for A,k in ((P,m),(Q,n)) for j in range(k)]
     return u["numeric_det"](rows)
-def iv(poly):
+def iv(poly,model=None):
+    from functools import cache
     ms=[M([zero]*j+[one]) for j in range(7)]
     pw=[[v**i for i in range(5)] for v in ms]
+    @cache
+    def model_factor(powers):
+        p=[one]
+        for j,e in enumerate(powers):
+            for _ in range(e):
+                p=mul(p,model[j])
+        return p
     out=[zero]*(poly.degree(poly.ring.gens[0])+1)
     for (j,*mp),c in poly.items():
         x=one*int(c.numerator)/int(c.denominator)
-        for i,p in enumerate(mp):
+        for i,p in enumerate(mp[:7]):
             x*=pw[i][p]
-        out[j]+=x
+        val=model_factor(tuple(mp[7:]))
+        if len(out)<j+len(val):
+            out.extend([zero]*(j+len(val)-len(out)))
+        for i,p in enumerate(val,j):
+            out[i]+=x*p
     return out
 
 def project_sample(a,t):
@@ -191,14 +300,8 @@ def project_sample(a,t):
         return P[:n+1]
     A=cut_degree(sub(scale(mul(f,Ds),Om[2]),scale(mul(Om,E),k)),3)
     N=add(scale(A,T),mul(Ds,Phi))
-    e=sep(4*a**3-24*a*a+39*a-17)
-    p=scale([2*(a-2)*(a-1)*(2*a-3),-2*(a+1)*(3*a-5),3*a-5],one/(4*e))
-    Ux=scale([(a-2)*(a-1)*(2*a-3),-3*(a-1)*(2*a*a-10*a+11)],one/(2*e))
-    R=RT(T)
-    FR=add(*(scale(Qi,peval(R,i)/(sep(peval(Qi,i))*sep(peval(K,i))))
-              for j,i in enumerate(old) for Qi in (hull(old[:j]+old[j+1:]),)))
-    Ur=scale(quo(sub(mul(K,FR),R),Q),one/gamma)
-    Br=sub(mul(C,Ur),FR)
+    p,Ux=affine_first_model(a)
+    Ur,Br=affine_terminal_model(old,K,C,gamma,Q,t)
     W0=cut_degree(sub(mul(Ds,sub(scale(QT,gamma),scale([zero]+C,K[2]))),
                       scale([zero]+E,k)),2)
     W1=add(scale(mul(Ds,C),K[2]),scale(E,k))
@@ -251,15 +354,15 @@ def center_coefficients(t):
     return add(*(mul(w,vi) for w,vi in zip(cf,v)))
 
 
-def exceptional_guards(lead,ratios):
-    def boxes(P,depth,count):
-        sep(P[-1])
-        cc=cover(P,depth)
-        assert len(cc)==count
-        cc=[tighten(P,b) for b in cc]
-        assert all(b is not None for b in cc)
-        return cc
+def boxes(P,depth,count):
+    sep(P[-1])
+    cc=cover(P,depth)
+    assert len(cc)==count
+    cc=[tighten(P,b) for b in cc]
+    assert all(b is not None for b in cc)
+    return cc
 
+def first_clock_guards(lead):
     # These leading coefficients are exact low-degree polynomials, not
     # truncated numerical expansions. Their deflation only uses old guards.
     first=[]
@@ -269,32 +372,108 @@ def exceptional_guards(lead,ratios):
         for j,F in enumerate(pair):
             assert F.degree(F.ring.gens[0])==degrees[ti][j]
             for a in boxes(iv(F),80,counts[ti][j]):
-                px,_,_,_,_,_,T=data(a,ti)
+                px,T=data(a,ti)
                 first.append(max(margin(px(y)) for y in (zero,one,3*one,-2*one,T)))
     assert len(first)==48 and min(first)>Ball.unit//(1<<25)
 
-    # If both z rows were zero polynomials, a lies in one of these
-    # centre-derivative or old Omega-ratio fibres. Neither exceptional
-    # first-clock condition survives on any such fibre.
-    ratio_boxes=[]
-    for p,degree,count in zip(ratios,(5,8,7),(5,6,5)):
-        assert p.degree(p.ring.gens[0])==degree
-        ratio_boxes.extend(boxes(iv(p),85,count))
-    hd,ar=[],[]
-    for ti,count in enumerate((2,4,4)):
-        for a in boxes(center_coefficients(ti),85,count)+ratio_boxes:
-            _,A,Phi,ED,_,_,_=data(a,ti)
-            hd.append(margin(ED))
-            ar.append(margin(result(A,Phi)))
-    assert len(hd)==len(ar)==58
-    assert min(hd)>Ball.unit//(1<<14) and min(ar)>Ball.unit//(1<<65)
     print("Fixed-a regular: 48 leading-degree boxes, each with a nonzero first-clock probe.")
-    print("Fixed-a exceptional: 58 suspect z-identity boxes; both exceptional first-clock conditions separate.")
+
+
+def cardinal_z_guard(ratios):
+    # The two z-rows could be identically zero only here. These
+    # checks are independent of masks and penultimate placement.
+    centre=[]
+    for ti,count in enumerate((2,4,4)):
+        cf=center_coefficients(ti)
+        assert len(cf)==(5,7,7)[ti]
+        for a in boxes(cf,85,count):
+            old=(one,a,2*a-one)
+            K,C=u["ap"]["old_data"](a)
+            gamma=sep(K[2]*(C[1]+one/3))
+            T,B=affine_terminal_model(old,K,C,gamma,hull(old),ti)
+            p,ux=affine_first_model(a)
+            sep(p[2])
+            centre.append(p[2]*(T[1]+B[0])-B[2]*(ux[1]+p[0]))
+    assert len(centre)==10 and min(map(margin,centre))>Ball.unit//32
+
+    slopes,cuts=[],[]
+    for (j,k),poly,degree,count in zip(((0,1),(0,2),(1,2)),ratios,(5,8,7),(5,6,5)):
+        assert poly.degree(poly.ring.gens[0])==degree
+        for a in boxes(iv(poly),85,count):
+            old=(one,a,2*a-one)
+            K,C=u["ap"]["old_data"](a)
+            gamma=sep(K[2]*(C[1]+one/3))
+            Q=hull(old)
+            q=[M([zero]*v+Q) for v in range(4)]
+            Om=u["omega_polynomial"](q,lambda a,b:a*b,lambda a,b:a-b)
+            oj=sep(peval(Om,old[j]))
+            kj=sep(peval(K,old[j]))
+            i=old[3-j-k]
+            zeta=K[2]*oj-kj*Om[2]
+            # If y were physical it cannot be either factored old root.
+            slope=sep(gamma*oj-zeta*C[1])
+            y=(gamma*oj*i+zeta*C[0])/slope
+            z=2*(a+1)-y
+            p,ux=affine_first_model(a)
+            slopes.append(slope)
+            cuts.append(y+peval(ux,z)+(z-y-2)*peval(p,y))
+    assert len(slopes)==len(cuts)==16
+    assert min(map(margin,slopes))>Ball.unit//(1<<14)
+    assert min(map(margin,cuts))>Ball.unit//64
+    print("Shared z-identity guard: 2+4+4 centre slopes >1/32; "
+          "5+6+5 affine slopes >2^-14 and row cuts >1/64.")
+
+
+def first_coordinate_guard(faces):
+    def probe(a,ti):
+        old=(one,a,2*a-one)
+        K,C=u["ap"]["old_data"](a)
+        gamma=sep(K[2]*(C[1]+one/3))
+        Q=hull(old)
+        q=[M([zero]*v+Q) for v in range(4)]
+        Om=u["omega_polynomial"](q,lambda a,b:a*b,lambda a,b:a-b)
+        S=mul(C,Om)
+        f=sub([zero]+[v/(j+1) for j,v in enumerate(K)],K)
+        p,ux=affine_first_model(a)
+        Ur,B=affine_terminal_model(old,K,C,gamma,Q,ti)
+        def at(y):
+            px,bx=peval(p,y),peval(B,y)
+            sy,fy=peval(S,y),peval(f,y)
+            N=add(scale(K,sy),scale(Om,fy))
+            DD=quo(sub(scale(f,sy),scale(S,fy)),[-y,one])
+            LX,LR=[p[1]+p[2]*y,p[2]],[B[1]+B[2]*y,B[2]]
+            HX=add([y],ux,scale([-y-2,one],px))
+            TR=add(Ur,scale([-y-2,one],bx))
+            EX=add(mul(LX,N),mul(HX,DD))
+            CC=sub(mul(LX,TR),mul(LR,HX))
+            assert len(EX)==4 and len(CC)==3
+            return margin(result(EX,CC))
+        return max(at(y) for y in (zero,one,-one,2*one,-2*one,3*one,old[ti]))
+
+    A=[zero,one]
+    out=[]
+    for ti,T in enumerate(([one],A,[-one,2*one])):
+        model=[add([c0],scale(T,c1),scale(mul(T,T),c2))
+               for c0,c1,c2 in zip(u["R0"],u["R1"],u["R2"])]
+        fs=[center_coefficients(ti)]+[iv(p,model) for p in faces]
+        deg=((4,24,17),(6,28,19),(6,28,19))[ti]
+        counts=((2,12,11),(4,16,13),(4,16,15))[ti]
+        for F,d,n in zip(fs,deg,counts):
+            assert len(F)==d+1
+            for a in boxes(F,80,n):
+                out.append(probe(a,ti))
+    assert len(out)==93 and min(out)>Ball.unit//(1<<8)
+    print("Shared first-clock finiteness: 93 centre or infinity-face boxes; formal z-resultants >2^-8.")
 
 
 if __name__=="__main__":
-    scalar_guard()
-    lp,oratio=leading_polys()
+    assert argv[1:] in ([],["--old-terminal-fibres"])
+    old_fibres=bool(argv[1:])
+    if old_fibres:
+        infinity_identity_guard()
+    else:
+        scalar_guard()
+    lp,oratio,faces=leading_polys(with_faces=old_fibres)
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
     saved=Ball.bits,Ball.unit
@@ -308,9 +487,13 @@ if __name__=="__main__":
             u[k] for k in ("one","zero","peval","sep","margin","hull","RT","add","mul",
                            "scale","sub","quo","cover","tighten","M"))
         u["u"]["omega_guard"]()
-        for ti in range(3):
-            project_sample(zero,ti)
-        print("Finite-a nonidentity: all three regular degree-10 Sylvesters and both small exceptional samples pass.")
-        exceptional_guards(lp,oratio)
+        if old_fibres:
+            first_coordinate_guard(faces)
+        else:
+            for ti in range(3):
+                project_sample(zero,ti)
+            print("Finite-a nonidentity: all three regular degree-10 Sylvesters and both small exceptional samples pass.")
+            first_clock_guards(lp)
+        cardinal_z_guard(oratio)
     finally:
         Ball.bits,Ball.unit=saved

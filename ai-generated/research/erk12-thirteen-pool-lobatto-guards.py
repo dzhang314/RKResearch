@@ -1531,6 +1531,74 @@ def proper_repeat_mass_places():
     assert n==24
     print("ERK12 proper mixed repeat/live17/raw-origin: degree70 irreducible, p311 (a,r)=(18,226), all 6+24 roles excluded",flush=True)
 
+    proper_repeat_living_eleven(a,f,r,y,m,F,coeff,L6,A0)
+
+
+def proper_repeat_living_eleven(a,f,r,y,m,F,coeff,L6,A0):
+    """One additional true first read in the shared mass model."""
+    D=D5
+    # Ordinary proper weight from the affine Legendre pencil.
+    def wt(P):
+        return sum(c/((j+2)*(j+3)) for (j,),c in s.Poly(P,y).terms())
+    I=wt(s.cancel((L6(y)-L6(f))/(y-f)))
+    J0=wt(s.cancel((D(y)-D(f))/(y-f)))
+    assert wt(D(y))==0 and s.expand(D(f)*I-L6(f)*J0)==s.Rational(1,42)
+
+    M4=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4))).inv()
+    R4=M4*s.Matrix([m[j] for j in range(2,7)])
+    Rf=sum(R4[j]*f**j for j in range(5))
+    alpha_f=-f*f*(6*f*f-15*a*f+10*a*a)/(10*a**4*(a-f))
+    assert s.cancel(coeff[0]+f*coeff[1]-alpha_f)==0
+    dPf=(f-a)*D(a)*(D(f)*s.diff(L6(f),f)-L6(f)*s.diff(D(f),f))
+    dPf+=(L6(a)*D(f)-L6(f)*D(a))*D(f)
+    E=primitive(s.expand((f*(6*f*f-15*a*f+10*a*a)*Rf*(f-a)*D(a)
+                      +420*a**4*(a-f)*dPf).subs(f,a*r)),r,a)
+    E=E.exquo(s.Poly(a**7*(r-1),r,a))
+    assert E.degree_list()==(10,13)
+    R=primitive(s.resultant(E.as_expr(),F,r),a)
+    facs=R.factor_list()[1]
+    assert R.degree()==97 and [(q.degree(),k) for q,k in facs]==[(2,1),(8,1),(87,1)]
+    assert all(q.count_roots(-s.oo,s.oo)==0 for q,_ in facs[:2])
+    Rn=facs[-1][0]
+
+    # The degree-87 actual pole selects an integral 313-place.
+    p,aa,rr=313,172,251
+    assert s.isprime(p) and int(Rn.LC())%p==174
+    Rred=s.Poly(Rn.as_expr(),a,modulus=p)
+    assert Rred.eval(aa)==0 and Rred.diff().eval(aa)!=0
+    Ered=s.Poly(E.as_expr().subs(a,aa),r,modulus=p)
+    Fred=s.Poly(F.subs(a,aa),r,modulus=p)
+    assert (Ered.degree(),Fred.degree())==(10,6)
+    assert Ered.gcd(Fred)==s.Poly(r-rr,r,modulus=p)
+
+    S=(f-a)*D(a)*D(f)*L6(y)-(L6(a)*D(f)*(f-y)+L6(f)*D(a)*(y-a))*D(y)
+    K=primitive(s.cancel(S/(20*(f-a)*(y-a)*(y-f))),y,a,f)
+    f0=aa*rr%p
+    assert D(aa)%p and D(f0)%p
+    Kr=s.Poly(K.as_expr().subs({a:aa,f:f0}),y,modulus=p)
+    roots=[23,112,142,202]
+    assert Kr.degree()==4 and all(not Kr.eval(x) for x in roots)
+    assert len({aa,f0,*roots})==6 and all(x not in (0,1) for x in (aa,f0,*roots))
+    def rho(y0):
+        assert y0%p
+        return (1-aa*pow(int(y0)%p,-1,p))%p
+    def pair(v,w):
+        return (rr*A0.subs(r,rr)*rho(v)*rho(w)-(rr-1)**2)%p
+    n=0
+    for v,w in itertools.combinations(roots,2):
+        assert pair(v,w)
+        n+=1
+    assert n==6
+    n=0
+    for u,t,w in itertools.permutations(roots,3):
+        k=(1+rho(u)*rho(t))%p
+        assert k
+        v=aa*pow(k,-1,p)%p
+        assert pair(v,w)
+        n+=1
+    assert n==24
+    print("proper uncharged mixed repeat/living11: degree2/8 Sturm zero, degree87 p313 (a,r)=(172,251), 6+24 exact pairs",flush=True)
+
 
 import sys
 

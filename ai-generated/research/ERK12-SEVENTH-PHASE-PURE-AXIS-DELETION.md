@@ -4029,6 +4029,66 @@ uncharged \(m=12\) mixed repeat therefore has living literal
 origin, living 17, and nonzero Legendre coefficient. This says
 nothing about a numerical-zero pole or unrestricted width.
 
+#### The first tap cannot be living
+
+In this remaining proper mixed-repeat frame, suppose 11 lives.
+For the same mass \(q_f\) and rescaled \(r_0\), the strict
+\(Ar_0\)-read at 11 is zero. At this living site the genuine
+\(r_0\)-read is \(P_5(f)\) because \(F_5\) is wholly raw.
+The exact mass coefficient therefore gives
+\[
+  b_fP_5(f)=1/(\alpha+f\gamma)
+           =-\frac{10a^4(a-f)}{f^2(6f^2-15af+10a^2)}.
+\]
+This argument is specific to physical 11; the corresponding
+zero primitive is not true at physical 12.
+
+Let \(\Pi=L_6+\ell D_5\), \(\ell\) affine, normalize the actual
+reflected proper hull. Ordinary quadrature of
+\(y(1-y)\Pi(y)/(y-f)\) yields
+\(b_f f(1-f)D_5(f)\Pi'(f)=1/42\).
+Both endpoints and all other proper roots have zero test
+value, and the raw peer has no ordinary weight. The exact
+divided differences against \(y(1-y)\,dy\) give
+\(D_5(f)I_{L_6}(f)-L_6(f)I_{D_5}(f)=1/42\); the term
+\(\ell'D_5\) integrates to zero. Thus, with \(R=P_5/(1-y)\),
+\[
+ f(6f^2-15af+10a^2)R(f)+420a^4(a-f)D_5(f)\Pi'(f)=0.
+\]
+Compute the affine slope from \(a,f\): the actual factors
+\((f-a)D_5(a)\) and \(D_5(f)\) are nonzero by simple proper
+roots and Legendre coprimality. Clearing the displayed
+derivative denominator \((f-a)D_5(a)\), setting \(r=f/a\)
+and stripping only \(a^7(r-1)\) gives \(E(a,r)\), of
+\((a,r)\)-bidegree \((13,10)\).
+
+Its resultant with the same \(F\) has exact irreducible
+factors of degrees 2, 8, and 87. The first two have no real
+roots by Sturm; the degree-87 pole selects \(a=172\) at
+\(p=313\), a simple root with unit leader. Both \(E,F\)
+retain their full degrees in \(r\) and have gcd \(r-251\),
+so the actual normalized tap is integral and reduces to
+251. The true proper quartic after removing \(a,f\) keeps
+its leader, and its four reduced reflected roots are
+\(23,112,142,202\).
+
+Write \(\rho_y=1-a/y\). The same fifth repeat bank gives
+\(\rho_v\rho_{w_*}=(r-1)^2/[r(12r^2-29r+20)]\).
+If both checkpoints live, the replay rules out all six
+proper pairs. If one is raw, the two calibrated living
+\(R_1\)-reads give \(\rho_{\rm raw}=-\rho_u\rho_t\) at
+its affine zero. The raw clock therefore reduces by
+\(a/(1+\rho_u\rho_t)\), whose denominator is a unit in
+all 24 ordered proper choices; the same pair equation
+fails in every role. The same exact repeat mode checks
+the weight identity, Sturm counts, and this place.
+
+The surviving proper uncharged \(m=12\) mixed repeat
+therefore has **raw 11 / living 12**, with living literal
+origin, living 17, and nonzero Legendre coefficient. This
+orientation remains open.
+
+
 ### A numerical-zero pole requires living 17
 
 Here \(a=1\). If 17 were raw, the genuine inlet quadratic

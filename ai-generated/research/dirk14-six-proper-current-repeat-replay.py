@@ -2101,3 +2101,116 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair',
             print("six-proper reflected five, actual fourth residual norms:",p,pairs,norms)
 
         check_reflected_five()
+
+
+if '--six-shared-first-seven' in __import__('sys').argv[1:]:
+    if 'actual_four' not in globals():
+        raise SystemExit('Use --physical-ten-fourth-cube --six-shared-first-seven')
+    def check_six_shared_first_seven():
+        _,hull,_,_,_,_,_,_ = aux['helpers'](p,S)
+        def res(F,G): return aux['binary_resultant'](F,G,det)
+        # The all-present first proper receiver has seven scalar labels.
+        def geometry(b):
+            T=[0,*S]
+            K={x:J(hull([z for z in T if z!=x]),b) for x in T}
+            D={x:prod(x-z for z in T if z!=x)%p for x in T}
+            return T,K,D
+
+        C=[0]*5
+        P=[1]*5
+        guard=[1]*5
+        def rec(j,value):
+            assert value%p
+            C[j]+=1
+            P[j]=P[j]*value%p
+
+        for b,y in permutations(S,2):
+            T,K,D=geometry(b)
+            U=[i for i in S if i not in (b,y)]
+            dp={x:prod(x-z for z in U if z!=x)%p for x in U}
+            # Invisible genuine fifth: the received Hankel numerator is constant.
+            c=[sum(x**j*K[x]*inv(dp[x]) for x in U)%p for j in range(3)]
+            rec(0,c[0]*c[2]-c[1]**2)
+            den=prod(K[x]-K[b] for x in U)%p
+            assert den
+            guard[0]=guard[0]*den%p
+            h={x:D[x]*inv((K[x]-K[b])*dp[x])%p for x in U}
+            for r,s,w in permutations(U,3):
+                start,_=actual_four(r,s,w,())
+                rec(1,start(h)[-1])
+
+            # Zero old proper scalar weight (including every visible true fifth).
+            den=prod(K[x]-K[y] for x in T if x!=y)%p
+            assert den
+            c={x:inv((K[x]-K[y])*dp[x]) for x in U}
+            L=[sum(x**j*(x-y)*c[x] for x in U)%p for j in range(2)]
+            N={x:(L[0]*x-L[1])%p for x in T}
+            assert N[y] and N[b]
+            h={x:D[x]*c[x]%p for x in U}
+            h[y]=-D[y]*sum(N[x]*c[x] for x in U)*inv(N[y])%p
+            assert h[y]
+            for i,z in enumerate((den,N[y],N[b],h[y]),1):
+                guard[i]=guard[i]*z%p
+            for r,s,w in permutations([*U,y],3):
+                start,_=actual_four(r,s,w,())
+                rec(2,start(h)[-1])
+
+        # Regular cyclic fifth, with arbitrary t=eta*L(b); no nonleading
+        # specialization is removed except the proved scalar denominator zeros.
+        cache={}
+        leader=[1,1]
+        def sample_fit(nodes,values):
+            if nodes not in cache:
+                cache[nodes]=[card(nodes,t) for t in nodes]
+            return [sum(b*P[j] for b,P in zip(values,cache[nodes]))%p
+                    for j in range(len(nodes))]
+
+        def strip(F,r):
+            # Exact division by T+r.
+            Q=[0]*(len(F)-1)
+            for j in range(len(Q)-1,-1,-1):
+                Q[j]=(F[j+1]-(r*Q[j+1] if j+1<len(Q) else 0))%p
+            assert (F[0]-r*Q[0])%p==0
+            return Q
+
+        for b in S:
+            T,K,_=geometry(b)
+            U=[x for x in S if x!=b]
+            for r,s,w,x in permutations(U,4):
+                B=(r,s,w,x)
+                start,end=actual_four(r,s,w,(x,))
+                def projection(t):
+                    Q={i:(t+K[i])%p for i in B}
+                    assert all(Q.values())
+                    dq=[prod(Q[i] for i in B[:n])**2%p for n in (3,4)]
+                    h={i:i*(i-b)*inv(Q[i])%p for i in B}
+                    def sample(m):
+                        H={i:(1+m*(i-r))*h[i]%p for i in B}
+                        bank=start(H)
+                        f=bank[-1]*dq[0]%p
+                        g,k=end(bank,x,H[x])
+                        return f,g*dq[1]%p,k*dq[1]%p
+                    F,G,H=map(interp,zip(*(sample(m) for m in range(5))))
+                    assert not F[-1]
+                    return res(F[:4],G),res(F[:4],H)
+
+                nodes=tuple(v for v in range(30) if all((v+K[i])%p for i in B))
+                ts=nodes[:25]
+                evals=list(zip(*(projection(t) for t in ts)))
+                A,E=[sample_fit(ts,vs) for vs in evals]
+                assert A[-1] and E[-1]
+                assert tuple(ev(f,nodes[25]) for f in (A,E))==projection(nodes[25])
+                leader=[z*f[-1]%p for z,f in zip(leader,(A,E))]
+                for i in B[:3]:
+                    for _ in range(4):
+                        A,E=strip(A,K[i]),strip(E,K[i])
+                assert len(A)==len(E)==13
+                unit=gcd(A,E)
+                assert len(unit)==1 and unit[0],(b,r,s,w,x)
+                rec(3,unit[0])
+                rec(4,prod(K[i]-K[j] for j in U for i in U if i>j))
+        assert C==[30,720,1800,720,720] and P==[34239,26437,89766,94369,64765]
+        assert guard==[52900,32333,94714,49063,38886] and leader==[76133,7293]
+        print("all-present first seven:",p,C,P,guard,leader)
+
+    check_six_shared_first_seven()

@@ -8217,6 +8217,121 @@ diagonal multiplying \(Z_x\). Its existing 1260 roles
 (product 27711) cover the unit and either coincident head
 clock. No new replay is needed.
 
+### 15.42. The all-present first unshared proper receiver is not seven
+
+Keep the full-six forward cubic, fully shared \(m=e=6\),
+dead-literal-origin mask. Suppose the first weighted clock \(b\)
+is the unique unshared proper clock and all five other proper
+labels are already available. Its physical row is not seven.
+This does not exclude the later all-present or missing-label cases.
+
+Use the [receiver-free five-cubic minimum](#receiver-free-five-cubic-minimum)
+with \(f_5^-\le3\) from §15.37. The same pinned seven nonzero
+reflected seed labels occur here. Unlike the live-literal-origin
+consumer, §15.1 retains the reflected unit and gives zero total
+pools on the six labels including forward zero. Five proper cubic
+labels violate §15.37, so \(u=\Delta^-X^2\) has exactly five labels,
+four proper and the literal/weighted forward-zero pair. Its five
+true block components \(u\mathcal P_4(Y)\) fill the mixed cofactor
+kernel of §15.39. The nonzero constant sixth cofactor and the two
+tests in that section give the same genuine bank
+\(F_6^+=d\mathcal P_3(C)+\mathbb R e\), \(e\) on one clock, without
+a live-seventh or \(\eta\ne0\) premise. The fifth is cyclic at
+rank three, and \(e\) is a genuine fifth at rank four.
+
+At seven the strict rows are literal zero and \(U=S\setminus\{b\}\)
+once each, where \(S\) is the six proper labels. Set
+\(k_x=J[P/(X-x)](b)\), \(t=\eta L(b)\), with \(P\) as in (20).
+The true singleton scalar, adjoint and proper cubic pools are
+\[
+ \omega_x=(t+k_x)/P'(x),\qquad
+ \mathfrak w_x=N(x)/P'(x),\qquad
+ \omega_x d_x=M(x)/P_U'(x).
+\]
+Here \(\mathfrak w=\beta A-\beta(b-C)\), \(N,M\) are affine,
+and the true current entry of \(\mathfrak w\) is \(\omega_b^2\).
+These use (20), five scalar adjoint moments, and the three true
+\(\beta C^j d\) tests. Both \(\mathfrak w d,\mathfrak w Cd\) are
+paid by cleanliness of the actual receiver.
+
+**Invisible fifth.** If \(e\in F_5^+\) is invisible through seven,
+the first four proper sites are cubic-active by their true sixth
+short hulls. If the fifth proper \(y\) were also active,
+\(Ae\in F_6^+\) would be zero on at least four active labels
+off \(e\)'s clock, forcing its cubic multiplier zero and the
+prohibited invariant line. Thus \(d_y=0\). At most one old proper
+\(\omega_x\) can vanish (the checked \(k\)-differences), so \(M\ne0\)
+and \(M\propto X-y\). All four weights on \(B=U\setminus\{y\}\)
+are then nonzero. The two adjoint tests are a signed Hankel system
+on \(N\), with \(L_j(t)=\sum_{x\in B}x^j/[(t+k_x)P_B'(x)]\),
+\(j=0,1,2\). Multiplying its determinant by
+\(\prod_B(t+k_x)\) gives a polynomial, by the pairwise expansion
+of \(L_0L_2-L_1^2\). The three barycentric sums show formally that
+\(L_j=O(t^{-2})\), so this polynomial is the constant
+\(C_0C_2-C_1^2\), \(C_j=\sum_B x^jk_x/P_B'(x)\).
+It is a unit. Thus \(N=0\) and \(t=-k_b\) by the current entry.
+The actual affine fourth ratios apply through this prefix since
+\(e\) is invisible; their leading-third \(Ad\) test excludes the
+now fixed cubic shape \(P'(x)/[(k_x-k_b)P_B'(x)]\).
+
+**An ignored old proper tap.** If \(\omega_y=0\), put \(t=-k_y\)
+and \(B=U\setminus\{y\}\). All other weights, including current,
+are nonzero. The first four proper short hulls detect the true
+sixth, so some proper site off \(y\) and off \(e\)'s clock
+has active cube and nonzero tap. Thus \(M=\Gamma(X-y)\),
+\(\Gamma\ne0\). With \(c_x=[(k_x-k_y)P_B'(x)]^{-1}\), the paid
+\(\mathfrak w(C-y)d\) fixes nonzero \(N\) projectively as
+\(l_0X-l_1\), \(l_j=\sum_B x^j(x-y)c_x\). Its \(N(y)\) is a unit.
+The remaining \(\mathfrak w d\) fixes even the ignored cube:
+\(d_y/\Gamma=-P'(y)\sum_B N(x)c_x/N(y)\);
+\(d_x/\Gamma=P'(x)c_x\) on \(B\). A visible genuine fifth \(e\)
+must be at an ignored old proper singleton by \(\beta e=0\).
+If \(e\) were fourth it would also give \(\mathfrak w_y=0\),
+impossible. Thus the fourth is cyclic in this case and already
+so at fifth rank three. The same leading-third test excludes
+the fixed shape. This disposes of rank four and of any old
+proper zero weight at rank three.
+
+**Regular cyclic fifth.** Normalize \(M/M(r)=1+m(X-r)\)
+at the first proper \(r\), which has nonzero weight and cube.
+For the first four proper clocks \(r,s,w,x\) the true
+cube numerators of §18.13 are
+\(h_i=i(i-b)[1+m(i-r)]/(t+k_i)\).
+Use the actual \(R_0,R_1,R_2\) moment solves there, including
+the current diagonals. They are homogeneous of degrees \(3,4,4\)
+in the leading three/four cubes, with each individual exponent
+at most two by the square-free scaled tap equations.
+Clearing the products of squared denominators gives \(F,G_1,G_2\)
+of bidegrees at most \((3,3),(4,4),(4,4)\) in \(m,t\).
+
+Each padded \(\operatorname{Res}_m(F,G_j)\) has \(t\)-degree at
+most 24 and contains the exact factor \(\prod_{i=r,s,w}(t+k_i)^4\).
+Indeed shift the slope to the root of \(1+m(i-r)\) for \(i=s,w\),
+or reverse the homogeneous slope chart for \(i=r\), where
+its root is at infinity. A cube exponent \(q\) contributes
+\(q\) in that local slope coordinate and \(2-q\) in \(t+k_i\).
+Thus both coefficient arrays have valuation floors \(2,1,0,\ldots\).
+In the padded Sylvester matrix the first column uses a
+shift-zero row. The second either uses shift one, contributing
+another two, or uses the other shift-zero row; then the third
+contributes at least one more beyond the first two's three.
+Every determinant term has valuation at least four. The three
+factors are distinct by the checked \(k\)-differences and
+none vanishes at an actual regular candidate. Raw degree 24
+and coprime degree-12 quotients at the split prime exclude
+the regular case without assuming an actual slope leading degree.
+
+Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+with \(\texttt{--physical-ten-fourth-cube --six-shared-first-seven}\).
+At \(100279\) the invisible Hankel and fixed third, ignored-tap
+third, and cyclic quotient gcd/difference guards have counts
+\([30,720,1800,720,720]\) and products
+\([34239,26437,89766,94369,64765]\).
+The divided weight and fixed-profile guard products are
+\([52900,32333,94714,49063,38886]\); the two cyclic leaders give
+\([76133,7293]\). Exact interpolation uses the proved degrees,
+and the unit resultants lift as in §13.
+
 ## 16. A live literal origin delays the first nonzero live to stage nine
 
 Fix the real width-twenty order-fourteen, twelve-dead
@@ -12962,10 +13077,12 @@ cubic \(v=\Delta^-X^2\) must be active on **all six** proper
 labels. This is a restriction on this exact chart, not its
 exclusion or an unrestricted stage bound.
 
+<a id="receiver-free-five-cubic-minimum"></a>
+
 **At least five clocks.** The rank-four cut of §18.15 gives
 \(f_5^-\le3\). The zero-, one- and two-cubic-label arguments
 of §15.41 use only the true rank-three fifth budget and the
-pinned seeded labels: zero fails at the first nonzero
+pinned seven nonzero seed clocks and literal zero: zero fails at the first nonzero
 seeded clock; one fails by the typed §16.10 comparison;
 two genuine fourth axes fit the first two seeded nondirty
 hulls and give four independent fifths. No old receiver

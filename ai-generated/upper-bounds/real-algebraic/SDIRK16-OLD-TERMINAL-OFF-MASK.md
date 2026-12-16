@@ -2633,8 +2633,9 @@ are non-old. If the third label \(w\) is also non-old, its strict tap
 of the second tap, both with no masks and with a sole terminal mask.
 In the linked **zero-mask** chart with penultimate \(a\), both middle
 orders \((b,w)\) and \((w,b)\) therefore admit an exact rational second-clock
-projection from the same three affine comparisons. Nonzero-tap frames
-are not excluded, and no unrestricted stage bound follows.
+projection from the same three affine comparisons. The graph itself is
+only necessary; the last section excludes the regular linked zero-mask
+role with penultimate \(a\). No unrestricted stage bound follows.
 
 Use \(Q=(X-1)(X-a)(X-b)\), \(f=(J-I)K=\mu K\),
 \(f+CK=\gamma Q\), and \(R=R_1\). For a model \(F\) write
@@ -2921,3 +2922,78 @@ tracked sealed linked provider. The default shares one head load
 between both checks. `--zero-tap` is unchanged and `--graph` now
 replays the stronger rank test; revision `b0c87ba40` retains the
 original 19-box slope replay.
+
+## Regular linked affine zero-mask terminal 1, penultimate a, is impossible
+
+Maintain the real, fixed-head affine, linked zero-mask scope of the rank-three pencil above, with \(T=1,\tau=a,d=b\), both starts non-old, and either remaining third clock \(b\) or \(w\). In particular the earlier \(\beta,\omega,R_1(b),P_2,V_z\) and actual third-gain guards apply. Both middle orders are impossible. This is a scoped real ordinary order-ten result for the sealed fixed-head width-sixteen chart, not an unrestricted stage bound. Use the matching terminal-one pencil and old-terminal guards in `SDIRK16-OLD-TERMINAL-OFF-MASK.md` and the local-factor lemma in `SDIRK16-MASKED-ONE-TWO-NEW-STARTS.md` (main `a8c975f2f`).
+
+### Common equations
+
+Choose the polynomial cofactor representative
+\(G=(X-b)(K_0 I+P U)\) from the two paid moment rows and \(B_G(y)=0\), with \(P=Q/(X-b)\). Let \(k_j\) be the signed early-pencil minors after the common old factor \((a-1)^2DS_2^2 E_b\). They have old degree at most 17, and \(y\)-degrees \(4,5,2,3\). Write \(d=k_2,n=k_3\) just in this projection. If \(C_0+C_1\nu+C_2\nu^2\) is the normalized \(X,R_1\) compatibility and \(P_0+P_1\nu+P_2\nu^2\) the normalized old-penultimate equation, put
+\[
+ W=k_0n+2(y+1)k_0d-k_1d,\qquad
+ N=(P_2C_0-C_2P_0)d+(P_2C_1-C_2P_1)n .
+\]
+The actual null direction \(k\sim(r,r(y+z),1,\nu)\) makes both zero without division. In particular \(d(y)\ne0\) at an actual frame. The old degree caps of \(C_i,P_i\) are \(6,16\); their first-clock caps are \((2,2,1),(6,5,4)\). The two leading old \(X\) b-columns are \(4(y-5),-8\) in degree three, two degrees higher than their \(a_1\) column and one higher than their \(a_0\) column. Thus the degree-17 leading cofactor forms satisfy \(2n_\infty=(y-5)d_\infty\). At infinity of the old parameter the two first-clock equations have the common binary factor \(d_\infty\) of padded degree two (if the entire leading pair vanishes the bound only improves). Their \(y\)-pads are \(7,9\), and the old resultant cap is \(577\) rather than \(579\). The same graph-only cap for \(\operatorname{Res}_y(d,n)\) is \(83\).
+
+The normalization degrees follow from the affine model coefficients: \(I,U\) have old bounds \(9,8\), and the three scaled rows old bounds \(3,13,13\) before the common degree-12 minor factor. The alternating \(B_G(X)\) is divisible by \(X-y\) with symmetric biaffine quotient. Subtract \(y a_0+y^2a_1\) from \(b_1\) in the third minor; the top entries become constant and the last becomes \(T_{G,1}+B_{G,0}\). The analogous allowed single-column subtractions give the other listed \(y\) bounds. The replay computes the shared affine/interpolation rows and exact scales, not rounded degree cuts.
+
+For clarity, let \(K_n=2DK,\ c_s=3S_2D,\ C_n=c_sC,\ H_0=(a-3)(a-2)^2(a-1)^3\); then \(c_s(J-I)K_n+C_nK_n=2H_0Q\). The two polynomial cofactor row corrections of \(G\) are \(H_0 B_G/D=-c_cI-C_nU\) and \(H_0U_G/(D\gamma)=-3S_2((3a-5)I+DU)\), where \(c_c=-G_b(X+a-4)\) satisfies \(D c_c=(3a-5)C_n+H_0(X-b)\). For the terminal row use \(F_s=(a-1)^2S_2E_b\), its interpolation numerator \(F_n=F_sF_R\), \(U_n=2DF_s U_R\) and \(B_n=C_nU_n-2H_0F_n=2H_0F_sB_R\). The X row has the tracked scale \(4E_b\). The normalized compatibility divides the X/R cross-minor by \((a-1)^2DS_2E_b\). The endpoint numerator is
+\[
+ H_n(X)=2D\,C_n(y)\Omega_Q(y)\widehat G(X)
+       +c_s f_n(y)\Omega_Q(X)I(X),\qquad f_n=(J-I)K_n ;
+\]
+divide by \(X-y\) and \(DS_2\), then set \(X=y+2+\nu\) for the coefficients in the projection.
+
+These are exact old coefficient divisions. The terminal row contains \((a-1)^2\) because its interpolant is regular in the monic \(Q\) quotient at \(a=1\), with \(K\) invertible there. At \(D=0\), \(K_n=-2(3a-5)P\), \(F_n\) is divisible by \(X-b\), and \(C_n=-H_0(X-b)/(3a-5)\); hence \(B_n=0\) and \(c_sU_n=0\). At \(S_2=0\), \(K_n=2D\ell(X-a)(X-b)\), \(C_n\ell=H_0(X-1)/D\), and \(F_n\) is divisible by \(X-1\), so the terminal row vanishes there too. The whole \(G\) row also vanishes modulo \(S_2\): the coefficient-frame kernel \(I=X-1,\ U=-K_0/(X-a)\) kills both moment rows and the correction row, since it gives \(U_G=\ell(X-b)\) and \(B_G=0\) in the scaled row. The cofactor is in that kernel line if the row rank is three and otherwise zero. In particular \(\widehat G=0\) there, which gives the endpoint \(S_2\) factor (its \(D\) factor is explicit). At \(E_b=0\) only the b-interpolation value can have a pole; the pole parts of the X and R models are proportional to one fixed pair, and the extra X-mark terms carry the explicit \(E_b\). Thus both their compatibility and the maximal minors have the stated \(E_b\) factor. These old divisors are coprime.
+
+### Exact old divisors
+
+Put \(\Delta=-2(3a-5)\Theta\), with \(\Theta=(H_0/D)B'_{R_1}(a+1)\). The first two cofactor equations give
+\[
+ \Delta W=C_0d^2+C_1dn+C_2n^2.
+\]
+Use the shared local factor lemma in the masked companion. At each \(H_0\)-pole \(t=a-a_0\), set \(h=v_t(H_0)\) and centre at \(-c_0/c_1\), where \(C_n=c_0+c_1X\). The affine-row identities give \(d,n\in(t^h,Y)^2\) there, \(d\) globally in \(t^h\) and \(C_i,P_i\) of orders respectively \(h,2h\) in that ideal. For the minors this follows by adding \(-c_s/C_{n,1}\) times the appropriate \(a\)-column combinations to \(b_0,b_1\): their \(X,R_1\) entries have order \(h\), and their \(G\) entries have order \(2h\) because the \(G\) cofactor row already has order \(h\). Thus \(W,N\in(t^h,Y)^5\) and give \(H_0^{25}\). At the additional simple noncentral root of \(N\bmod t\), \(L_1=P_2C_1-C_2P_1\) and \(\Delta\) are units. Its lift satisfies \(n\in(t^h)\) by \(N=0\), and hence \(W\in(t^{2h})\). Removing the unit-root factor retains the same ideal on the remaining degree-eight pad, giving \(H_0^{27}\). The graph determinant gets \(H_0^5\), since \(d/H_0\) has order one and \(n\) order two in the recentered ideal, and scaling back \(d\) contributes \(H_0^3\).
+
+At \(G_b=0\) centre at \(y=b\); the correction cofactor row and \(f_n(y)\) have order one, giving orders \(2,3\) for \(W,N\), hence \(G_b^6\) in the outer determinant and \(G_b\) in the graph. At \(3a-5=0\) the shared \(R/G\) minor is quadratic, and at \(\Theta=0\) the common \(G\)-offset is quadratic; each gives a square factor in both projections. Thus the graph determinant has remaining factor \(B_{40}=R_1(b)^2 B_{32}\), up to a nonzero scalar. The exact formal modular receipt proves its degree, square-free \(B_{32}\), and needed generic coprimalities. At a \(B_{32}\) prime, the graph determinant has valuation one, so the binary \(d,n\) have a common linear factor modulo that prime. Translate its root (or reverse the binary chart at infinity). By the \(\Delta W\) identity, \(W,N\) have respective ideal orders \(2,1\), giving a square factor there. At each \(R_1(b)\) prime the common factor is quadratic \(B_{R_1}\): at either of its roots the normalized endpoint cofactor is proportional to \(R_1\) or zero. The same monic-factor lemma gives a fourth power. These are formal divisor identities; the guarded leading factors permit their specialization to the exact sealed head.
+
+The resulting common old projection has degree \(307\). The forbidden old factors and \(R_1(b)=0\) are not actual fibres, but \(G_b,\Theta,B_{32}\) are all restored. At \(G_b\) divide \(W,N\) by \((y-b)^2,(y-b)^3\) on that exact fibre only. At \(\Theta\) divide by the actual common quadratic \(G\)-offset. At a \(B_{32}\) root the \(n\bmod d\) remainder has separated linear slope; its root is the shared \(d,n\) root. Factor out this linear polynomial once from \(N\), twice from \(W\) when \(\Delta\ne0\). No actual \(y\) is deleted, since actual \(d(y)\ne0\).
+
+The small exact X-row checks for this recentering use \(p_n=p_0+p_1X+p_2X^2\), \(u_n=u_0+u_1X\) in its \(4E_b\)-scale. The two remainders
+\[
+ \begin{split}
+ &(p_0+u_1)c_1^2-c_0(p_1c_1-c_0p_2)-c_s p_2c_1,\\
+ &-c_0c_1(4E_b+u_1)+(u_0+2u_1)c_1^2
+    -c_sc_1(p_1+2p_2)+2c_sc_0p_2
+ \end{split}
+\]
+are divisible by \(H_0\) by the explicit affine formulas. For the terminal and \(G\) rows use \(B=C_n U\bmod H_0\) in their respective regularized scales and the exact divided difference \(B[z,y]=c_1U(z)+C_n(y)[X]U\bmod H_0\). The first X identity also shows that the \(b_1\) column is a common linear combination of \(a_0,a_1\bmod H_0\), proving \(d\in(H_0)\) globally in \(y\). The cofactor scale remaining after removing the \((a-1)^2\) terminal-row factor is a unit at these three poles. Modulo \(G_b\), recentering at \(y=b\) gives \(C_n(y),c_c(y),f_n(y)\) and \(I,U\) first ideal order; hence \(W,N\) have orders \(2,3\) directly, with no generic leading clock coefficient invoked.
+
+At a simple generic \(B_{32}\) prime, the graph determinant's order one implies Sylvester nullity one in the residue field. This is exactly the degree of the binary common factor of the nonzero \(d,n\); translate that residue root, or reverse the binary coordinates if it is infinity. At an \(R(b)\) prime the actual residue polynomial \(B_R\) has degree two and the formal modular witnesses give both nonzero leading coefficient and nonzero discriminant at every such prime. The exact graph ranks and simple noncentral \(N\)-root witnesses are separately checked on the generic rational bank sample modulo \(1000033\); the identities then specialize by division in \(a\) by leading units, not by assuming a generic sealed clock.
+
+### Direct third comparisons and real covers
+
+Let \(H(X)\) be the scaled exact endpoint cubic \((X-y)P_2(X)\) in the same scale throughout, with \(\widehat G=G/(X-b)\), \(B_R(y)=\beta\), and \(m_j=\mathcal M(P\mu F_j)\) as above. The b-third comparator is \(D_b^{\rm read}=k_2 A_b-k_0 B_b\). Multiplying the published w comparator by \(b-y\) gives the same necessary condition without fitting the last clock:
+\[
+ D_w^{\rm read}
+   =\beta H(b)(k_2m_1-k_0 m_2)
+    -\left(\mathcal M(PH)+\frac{f(y)}{K_b}\mathscr D(\widehat G)\right)
+        D_b^{\rm read}.
+\]
+When a polynomial scale is applied to \(H\), apply it also to the \(\mathscr D\) term.
+
+The scaled \(A_b,B_b\) have old degree at most 20: the terminal correction has bound 13 and the evaluated primitives at \(b\) bound 7. The b comparison therefore has bound \(20+17=37\). Also \(H_n(b)\) has bound \(21+3=24\), and the \(K_n(b)\)-cleared bracket has bound 27 (the moment term has bound \(5+1+21\), the \(\mathscr D\) term at most \(3+5+3+15\)). The scaled \(m_j\) have bound 4. Thus the w comparison has bound \(\max(5+13+24+17+4,27+37)=64\). Their first-clock bounds are respectively 6 and 11.
+
+A frame must therefore give a common \(W,N\) root with at least one of these paid reads zero: there is no slope, second clock or missing-clock denominator in this cut. If both highest \(y\) coefficients drop, the existing \(J(y)=\operatorname{Res}_z(C_{\rm rel},E_X)\) is also necessary. Its proved fixed-\(a\) infinity terms give degree at most \(14\), and its coefficient there is separated in all such boxes. For remaining lifts keep the two genuine quadratics in \(\nu\), the actual scalar pair, and both third tests; when the endpoint quadratic gives two separated root intervals, their two allocations to \(z,w\) avoid a reconstructed \(w\) denominator. A zero-containing cofactor interval is never divided.
+
+### Exact replay and scope
+
+The degree-307 outer cover at the same sealed head uses 4608-bit directed samples and an outward Bernstein cover on both half-lines (155 target bits in the compactified real parameter). It gives 145 core old boxes, plus \(2+3+22\) separate restored parameter boxes for \(\Theta,G_b,B_{32}\). The ordinary local pass uses joint Bernstein rows for \(W,N\) and the two alternative third comparisons, with coefficient-centred outward evaluation of the preinterpolated old polynomials. Only 13 directed first-clock bands remain. Their full quadratic second-clock covers have 26 boxes, all cut by the actual early rows. The J14 fallback is available without assuming a clock degree; the final deep core cover does not need it. Separately the coarse restored-only replay checked 99 remaining first-clock boxes and cut them all by the other common equation. There are no uncut boxes or failed pivots in these checked components. Every physical ordering in scope has either actual third \(b\) or actual third \(w\); the joint cover keeps the union of these options and then tests paid first/second rows only at the proposed second clock. No stage swap or non-local equality is assumed.
+
+Run `sdirk16-affine-linked-terminal-one-old-a-exclusion.py` beside the
+tracked sealed linked provider. The replay has no stored root boxes
+or standalone head data, and checks the formal residue witnesses
+before the real covers. This is a written exact-arithmetic result for
+the stated role only, not a Lean certificate or an unrestricted
+width-16 statement.

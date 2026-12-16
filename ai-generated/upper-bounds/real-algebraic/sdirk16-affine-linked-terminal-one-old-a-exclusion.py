@@ -1,0 +1,769 @@
+#!/usr/bin/env python3
+"""Shared exact zero-mask affine exclusion: old terminal 1 and penultimate a."""
+from pathlib import Path
+from runpy import run_path
+from sys import argv
+from time import monotonic
+
+def setup(bits=8192):
+    base=Path(__file__).resolve().parent
+    run_path(str(base/"sdirk16-triple-port.py"))
+    from witness import Ball
+    import witness
+    def fastmul(self,o):
+        if isinstance(o,witness.Jet):return NotImplemented
+        if isinstance(o,int):
+            return Ball(self.lo*o,self.hi*o) if o>=0 else Ball(self.hi*o,self.lo*o)
+        if not isinstance(o,Ball):return NotImplemented
+        def gt(l,h,v):
+            if not v:return Ball(0)
+            sh=(abs(v)&-abs(v)).bit_length()-1
+            k=Ball.bits-sh
+            if v<0:l,h=-h,-l;v=-v
+            v>>=sh
+            if k<=0:return Ball(l*v<<(-k),h*v<<(-k))
+            return Ball(l*v>>k,-((-h*v)>>k))
+        if o.lo==o.hi:return gt(self.lo,self.hi,o.lo)
+        if self.lo==self.hi:return gt(o.lo,o.hi,self.lo)
+        a,b,c,d=self.lo,self.hi,o.lo,o.hi
+        if a>=0:
+            if c>=0:l,h=a*c,b*d
+            elif d<=0:l,h=b*c,a*d
+            else:l,h=b*c,b*d
+        elif b<=0:
+            if c>=0:l,h=a*d,b*c
+            elif d<=0:l,h=b*d,a*c
+            else:l,h=a*d,a*c
+        elif c>=0:l,h=a*d,b*d
+        elif d<=0:l,h=b*c,a*c
+        else:l,h=min(a*d,b*c),max(a*c,b*d)
+        return Ball(l>>Ball.bits,-((-h)>>Ball.bits))
+    def fastdiv(self,o):
+        if isinstance(o,int):
+            if o>0:return Ball(self.lo//o,-((-self.hi)//o))
+            if o<0:return (-self)/(-o)
+        return self*Ball.fromval(o).inv()
+    Ball.__mul__=Ball.__rmul__=fastmul
+    Ball.__truediv__=fastdiv
+    Ball.bits=bits;Ball.unit=1<<bits
+    prov=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))
+    prov["prepare"](radius_bits=(bits-950 if bits>=1600 else 650),rounds=(bits//260+4 if bits>=1600 else 7))
+    u=prov["prepare"].__globals__
+    h=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))
+    return u,h["linked_data"],Ball,prov
+
+def rows(a,u,R,receipts=False,include_BR=False):
+    (one,z,peval,sep,add,mul,scale,sub,quo,M)=(
+        u[k] for k in ("one","zero","peval","sep","add","mul","scale","sub","quo","M"))
+    b=2*a-1; D=a**3-7*a*a+10*a-2;S2=a*a-4*a+2;E=4*a**3-24*a*a+39*a-17
+    H=(a-3)*(a-2)**2*(a-1)**3;Gb=2*a**3-14*a*a+23*a-9;h=3*a-5
+    Qb=mul([-one,one],[-a,one]);xb=[-b,one];Q=mul(Qb,xb)
+    K0=[-one,2*one,-one/2]
+    Kn=sub(scale(K0,2*D),scale(Qb,2*h))
+    h0=Kn[2]-3*D;cs=3*S2*D
+    Cn=[cs+3*S2*Kn[1]/2+S2*h0+h0,S2*Kn[2]-h0]
+    J=lambda p:[z]+[v/(i+1)for i,v in enumerate(p)]
+    mu=lambda p:sub(J(p),p)
+    U0=lambda p:[z]+p
+    sc=lambda c,f:scale(f,c)
+    # G=(X-b)(K0 I+Qb U), a homogeneous kernel of the two paid
+    # endpoint rows and the exact zero first correction.
+    Gc=[-Gb*(a-4),-Gb]
+    LL=[M(p)for p in (mul(Q,K0),U0(mul(Q,K0)),mul(Q,Qb),U0(mul(Q,Qb)))]
+    DD=[M(mul([-one,one],mu(p)))for p in (mul(xb,K0),U0(mul(xb,K0)),Q,U0(Q))]
+    fr=[Gc,U0(Gc),Cn,U0(Cn)]
+    def det3(l,v,g):
+        return add(sc(l[0]*v[1]-l[1]*v[0],g[2]),sc(l[1]*v[2]-l[2]*v[1],g[0]),sc(l[2]*v[0]-l[0]*v[2],g[1]))
+    def cof(i):
+        js=[j for j in range(4)if i!=j]
+        return sc((-1)**i,det3([LL[j]for j in js],[DD[j]for j in js],[fr[j]for j in js]))
+    I,U=(cof(0),cof(1)),(cof(2),cof(3))
+    def bm(f,g):
+        x=[[z]for _ in range(len(f)+len(g)-1)]
+        for j,v in enumerate(f):
+            for k,w in enumerate(g):
+                x[j+k]=add(x[j+k],mul(v,w))
+        return x
+    def flat(f):
+        return [[v]for v in f]
+    def sum_b(f,g):
+        return [add(f[i]if i<len(f)else[z],g[i]if i<len(g)else[z])for i in range(max(len(f),len(g)))]
+    BG=[sc(-one,v)for v in sum_b(bm(flat(Gc),I),bm(flat(Cn),U))]
+    TG=[sc(-3*S2,add(sc(h,p),sc(D,q)))for p,q in zip(I,U)]
+    Fs=(a-1)**2*S2*E
+    FR=add(sc(S2*E*peval(R,one),mul([-a,one],xb)),sc(2*E*peval(R,a),mul([-one,one],xb)),
+           sc(-D*peval(R,b),Qb))
+    UR=quo(sub(mul(Kn,FR),sc(2*D*Fs,R)),Q)
+    BR=sub(mul(Cn,UR),sc(2*H,FR))
+    p0=2*(a-2)*(a-1)*(2*a-3);p1=-2*(a+1)*h
+    p=[p0,p1,h];ux0=p0;ux1=-6*(a-1)*(2*a*a-10*a+11)
+    a0=([p1],[BR[1]],BG[1]);a1=([h],[BR[2]],BG[2])
+    b0=([ux0+2*ux1,4*E+ux1],[cs*(UR[0]+2*UR[1]),cs*UR[1]],add(TG[0],mul([2*one,one],TG[1])))
+    b1=(add([ux1],p),add([cs*UR[1]],BR),TG[1])
+    cols=(a0,a1,b0,b1)
+    def det(ms):
+        (a,b,c),(d,e,f),(g,h,i)=ms
+        return add(mul(a,sub(mul(e,i),mul(f,h))),mul(b,sub(mul(f,g),mul(d,i))),mul(c,sub(mul(d,h),mul(e,g))))
+    def fit(f,n):
+        assert all(x.contains0()for x in f[n+1:])
+        return f[:n+1]+[z]*max(0,n+1-len(f))
+    gs=(a-1)**2*S2**2*D*E
+    k=[fit(sc((-1)**i/sep(gs),det([[cols[j][r]for j in range(4)if j!=i]for r in range(3)])),n)
+       for i,n in enumerate((4,5,2,3))]
+    k0,k1,k2,k3=k
+    W=fit(add(mul(k0,k3),mul([2*one,2*one],mul(k0,k2)),sc(-one,mul(k1,k2))),7)
+    mid=[2*one,2*one]
+    LX,LR=[add(a0[i],mul(mid,a1[i]))for i in (0,1)]
+    c0=sub(mul(LX,b0[1]),mul(LR,b0[0]))
+    c1=add(mul(LX,b1[1]),mul(a1[0],b0[1]),sc(-one,mul(LR,b1[0])),sc(-one,mul(a1[1],b0[0])))
+    c2=sub(mul(a1[0],b1[1]),mul(a1[1],b1[0]))
+    C0,C1,C2=[sc(one/sep(D*S2*E*(a-1)**2),f)for f in (c0,c1,c2)]
+    q=[M([z]*i+Q)for i in range(4)]
+    O=[q[2]**2-q[1]*q[3],q[0]*q[3]-q[1]*q[2],q[1]**2-q[0]*q[2]]
+    s0=sc(2*D,mul(Cn,O)); s1=sc(cs,mu(Kn))
+    GH=sum_b(bm(flat(K0),I),bm(flat(Qb),U))
+    HH=sum_b(bm([s0],GH),bm([s1],bm(flat(O),I)))
+    c2,c1=HH[3],add(HH[2],U0(HH[3]))
+    c0=add(HH[1],U0(c1))
+    sh=[2*one,one]
+    p0=add(c0,mul(sh,c1),mul(mul(sh,sh),c2))
+    p1=add(c1,sc(2*one,mul(sh,c2)))
+    P0,P1,P2=[sc(one/sep(D*S2),f)for f in (p0,p1,c2)]
+    N=fit(add(mul(sub(mul(P2,C0),mul(C2,P0)),k2),
+              mul(sub(mul(P2,C1),mul(C2,P1)),k3)),9)
+    main=W,N,k,(C0,C1,C2),(P0,P1,P2),O,(BR[1]+2*(a+1)*BR[2])/sep(2*D*Fs),add(BG[1],sc(2*(a+1),BG[2]))
+    if include_BR:return (*main,BR)
+    if not receipts:return main
+    # Compare each third role directly, without fitting z or w.
+    f=mu(Kn); g=mu(U0(Kn)); t=mu(f)
+    mu1=[peval(g,b),-peval(f,b)]
+    oldscale=D*H*(a-1)**2*S2*peval(R,b)
+    Ab=sub(mul(BR,mu1),sc(oldscale,p))
+    Bb=sub(sc(peval(t,b),BR),sc(oldscale,sub([4*E],p)))
+    mb1=[M(mul(Qb,g)),-M(mul(Qb,f))]
+    mb2=M(mul(Qb,t))
+    cutb=sub(mul(k2,Ab),mul(k0,Bb))
+    kd=peval(Kn,b)
+    hg=add(*(sc(b**j,v)for j,v in enumerate(HH)))
+    mh=add(*(sc(M(U0N),v)for j,v in enumerate(HH)for U0N in ([z]*j+Qb,)))
+    aa=q[0]*q[2]-q[1]**2
+    bb=2*q[1]*q[2]*q[3]-q[0]*q[3]**2-q[2]**3
+    dd=sub(sc(aa,add(*(sc(q[j+1],GH[j])for j in range(3)))),sc(bb,GH[3]))
+    numer=add(sc(kd,mh),sc(2*D*cs,mul(f,dd)))
+    sumread=sub(mul(k2,mb1),sc(mb2,k0))
+    cutw=sub(sc(kd,mul(mul(BR,hg),sumread)),mul(numer,cutb))
+    return (*main,cutb,cutw)
+
+def resultant(f,g,u):
+    one,zero,sep,margin=(u[k]for k in ("one","zero","sep","margin"))
+    d=one
+    while len(g)>1:
+        m,n=len(f)-1,len(g)-1
+        if g[-1].contains0():return None
+        if m<n:
+            if m*n%2:d=-d
+            f,g=g,f
+            continue
+        lead=sep(g[-1])
+        r=f[:]
+        for i in range(m-n,-1,-1):
+            v=r[n+i]/lead
+            for j in range(n):
+                r[i+j]-=v*g[j]
+        r=r[:n]
+        if r[-1].contains0():return None
+        if m*n%2:d=-d
+        d=d*lead**(m-(n-1))
+        f,g=g,r
+    return d*g[0]**(len(f)-1)
+
+def newton(v,a0,h,u):
+    one,zero,add,mul,scale=(u[k]for k in ("one","zero","add","mul","scale"))
+    w=[zero];q=[one]
+    for k in range(len(v)):
+        w=add(w,scale(q,v[0]))
+        if len(v)>1:
+            v=[(c-b)/(k+1)for b,c in zip(v,v[1:])]
+            q=mul(q,[-a0/h-k,one/h])
+    return w
+
+
+def exact_cover(co,Ball,depth=90):
+    # On a half-line map x = sign*t/(1-t); the Bernstein scale in
+    # each coefficient is binomial(N,i). Work in raw dyadic ints.
+    from math import comb
+    U=Ball.unit
+    M=1<<188
+    shift=max(0,max(v.bound().bit_length()for v in co)-1600)
+    raw=[(v.lo>>shift,-((-v.hi)>>shift))for v in co]
+    n=len(co)-1
+    den=[comb(n,i)for i in range(n+1)]
+    roots=[]
+    visited=0
+    def fsign(a,b):
+        return 1 if a>0 else -1 if b<0 else 0
+    def at_frac(p,q,sign):
+        l,r=raw[-1]
+        for a,b in raw[-2::-1]:
+            if sign<0:l,r=-r,-l
+            l=a+l*p//q
+            r=b-((-r*p)//q)
+        return fsign(l,r)
+    for sign in (-1,1):
+        p=[(v,w)if sign>0 or i%2==0 else (-w,-v)for i,(v,w)in enumerate(raw)]
+        stack=[([l//z for (l,r),z in zip(p,den)],[-((-r)//z)for(l,r),z in zip(p,den)],0,M,0)]
+        while stack:
+            l,r,b0,b1,e=stack.pop()
+            visited+=1
+            if visited%500==0:print("certified subdivision",sign,visited,e,len(roots),flush=True)
+            if min(l)>0 or max(r)<0:continue
+            sig=[fsign(a,b)for a,b in zip(l,r)]
+            if all(sig) and sum(x!=y for x,y in zip(sig,sig[1:]))==1:
+                l0,r0=b0,b1
+                ql=sig[0]
+                while r0==M or r0-l0>M>>depth:
+                    w=r0-l0
+                    for t0 in (l0+w//2,l0+w//4,r0-w//4):
+                        if t0<=l0 or t0>=r0 or t0==M:continue
+                        v=at_frac(t0,M-t0,sign)
+                        if not v:continue
+                        if v==ql:l0=t0
+                        else:r0=t0
+                        break
+                    else:break
+                b0,b1=l0,r0
+                if b1<M and b1-b0<=M>>depth:
+                    l0=b0*U//(M-b0);r0=-((-b1*U)//(M-b1))
+                    roots.append((l0,r0)if sign>0 else(-r0,-l0))
+                    continue
+                # The partially shrunk endpoints apply only after a
+                # definite one-variation test; no skipped subinterval.
+                # If no further sign is available, retain that bracket.
+                if b1<M:
+                    l0=b0*U//(M-b0);r0=-((-b1*U)//(M-b1))
+                    roots.append((l0,r0)if sign>0 else(-r0,-l0))
+                    continue
+                raise ArithmeticError("unexpected unresolved unbounded bracket")
+            if e==depth or not any(sig):
+                if b1==M:raise ArithmeticError("unexpected unresolved tail")
+                l0=b0*U//(M-b0);r0=-((-b1*U)//(M-b1))
+                roots.append((l0,r0)if sign>0 else(-r0,-l0))
+                continue
+            LL,LR,RL,RR=[l[0]],[r[0]],[l[-1]],[r[-1]]
+            while len(l)>1:
+                l=[(a+b)>>1 for a,b in zip(l,l[1:])]
+                r=[(a+b+1)>>1 for a,b in zip(r,r[1:])]
+                LL.append(l[0]);LR.append(r[0]);RL.append(l[-1]);RR.append(r[-1])
+            mid=(b0+b1)//2
+            stack.extend(((LL,LR,b0,mid,e+1),(RL[::-1],RR[::-1],mid,b1,e+1)))
+    merged=[]
+    for l,r in sorted(roots):
+        if merged and merged[-1][1]>=l:
+            merged[-1]=(merged[-1][0],max(merged[-1][1],r))
+        else:merged.append((l,r))
+    print("exact cover nodes",visited,flush=True)
+    return [Ball(l,r)for l,r in merged]
+
+
+
+def joint_cover(F,G,Ball,depth=82,required=(),either=()):
+    from math import comb
+    U=Ball.unit;T=1<<depth
+    records=[]
+    if (all(p[-1].contains0() for p in (F,G,*required)) and
+        (not either or any(p[-1].contains0()for p in either))):
+        return None
+    def split(lo,hi):
+        A,B,C,D=[lo[0]],[hi[0]],[lo[-1]],[hi[-1]]
+        while len(lo)>1:
+            lo=[(a+b)>>1 for a,b in zip(lo,lo[1:])]
+            hi=[(a+b+1)>>1 for a,b in zip(hi,hi[1:])]
+            A.append(lo[0]); B.append(hi[0])
+            C.append(lo[-1]);D.append(hi[-1])
+        return (A,B),(C[::-1],D[::-1])
+    for sign in (-1,1):
+        boxes=[]
+        for co in (F,G,*required,*either):
+            d=len(co)-1
+            c=[comb(d,i)for i in range(d+1)]
+            a,b=zip(*[(x.lo,x.hi)if sign>0 or i%2==0 else(-x.hi,-x.lo)for i,x in enumerate(co)])
+            boxes.append(([v//s for v,s in zip(a,c)],[-((-v)//s)for v,s in zip(b,c)]))
+        stack=[(tuple(boxes),0,T,0)]
+        while stack:
+            allrows,i,j,k=stack.pop()
+            apart=[min(l)>0 or max(r)<0 for l,r in allrows]
+            if any(apart[:2+len(required)])or (either and all(apart[2+len(required):])):
+                continue
+            if k==depth or all(not any(a>0 or b<0 for a,b in zip(l,r))for l,r in allrows[:2+len(required)]):
+                if j==T: return None
+                xl=i*U//(T-i);xr=-((-j*U)//(T-j))
+                records.append((xl,xr)if sign>0 else(-xr,-xl))
+                continue
+            cc=list(zip(*(split(*r)for r in allrows)))
+            m=(i+j)//2
+            stack.extend(((cc[0],i,m,k+1),(cc[1],m,j,k+1)))
+    merged=[]
+    for x,y in sorted(records):
+        if merged and x<=merged[-1][1]:
+            merged[-1]=(merged[-1][0],max(y,merged[-1][1]))
+        else:merged.append((x,y))
+    return [Ball(x,y)for x,y in merged]
+
+
+def y_guard(a,u,data,CPA):
+    (one,zero,add,mul,scale,sub,peval,M,mu)=(u[k]for k in ("one","zero","add","mul","scale","sub","peval","M","mu"))
+    K,C,ga,Q,model,_=data(u,(one,a,2*a-1))
+    Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
+    p=add([zero,one],Bx)
+    f=mu(K)
+    q=[M([zero]*j+Q)for j in range(4)]
+    O=u["omega_polynomial"](q,lambda a,b:a*b,lambda a,b:a-b)
+    S=mul(C,O)
+    def fit(q,m):
+        assert all(c.contains0()for c in q[m+1:])
+        return q[:m+1]
+    # z is the array's outer variable and y its coefficient variable.
+    N=[add(scale(S,k),scale(f,o))for k,o in zip(K,O)]
+    T=[sub(scale(S,i),scale(f,j))for i,j in zip(f,S)]
+    D2=T[3];D1=add(T[2],[zero]+D2);D0=add(T[1],[zero]+D1)
+    Dd=[fit(c,2)for c in (D0,D1,D2)]
+    LX=[[p[1],p[2]],[p[2]]]
+    HX=[sub(add([zero,one],[Ux[0]]),mul([2*one,one],p)),add([Ux[1]],p)]
+    xadd,xmul,xscale=(u[k]for k in ("xap","xmul","xsc"))
+    Ex=xadd(xmul(LX,N),xmul(HX,Dd))
+    # Undo the translation nu=z-y-2; the resultant is unchanged by it.
+    cy=[2*one,one]
+    C0,C1,C2=CPA
+    Cr=[add(C0,scale(mul(cy,C1),-1),mul(mul(cy,cy),C2)),sub(C1,scale(mul(cy,C2),2)),C2]
+    Cr=[fit(q,2)for q in Cr]
+    Ju=u["ap"]["polynomial_det"](u["ap"]["sylvester"](Ex,Cr))
+    # The nonzero generic first-clock infinity terms give y^14:
+    # CC_2^3 (degree 3) times E_X at the bounded and moving
+    # roots (degrees 5,6), as in the tracked fixed-a proof.
+    return fit(Ju,14)
+
+def read_third(a,y,z,u,data,w_given=None):
+    (one,zero,sep,margin,peval,add,sub,mul,scale,M,RT,mu)=(
+      u[k] for k in ("one","zero","sep","margin","peval","add","sub","mul","scale","M","RT","mu"))
+    b=2*a-1;old=(one,a,b)
+    K,C,ga,Q,model,_=data(u,old)
+    R=RT(one);f=mu(K)
+    UR,BR=model(R); FR=sub(mul(C,UR),BR)
+    q=[M([zero]*i+Q)for i in range(4)]
+    O=[q[2]**2-q[1]*q[3],q[0]*q[3]-q[1]*q[2],q[1]**2-q[0]*q[2]]
+    sy=peval(C,y)*peval(O,y); fy=peval(f,y);oz=peval(O,z)
+    N=sy*peval(K,z)+fy*oz;d=sy*peval(f,z)-fy*peval(C,z)*oz
+    D=(z-y)
+    vx=d;vz=D*N;nu=z-y-2
+    JX=[zero,zero]+[v/(i+2)for i,v in enumerate(K)]
+    Ux,Bx=model(JX);Px=add([zero,one],Bx)
+    lX=Px[1]+(y+z)*Px[2]
+    tX=y+peval(Ux,z)+nu*peval(Px,y)
+    lR=BR[1]+(y+z)*BR[2]
+    tR=peval(UR,z)+nu*peval(BR,y)
+    cX=lX*vz+tX*vx; cR=lR*vz+tR*vx
+    if margin(cX) or margin(cR):return "early",min(v for v in (margin(cX),margin(cR))if v),None,None
+    F=sub(scale(mul([-y,one],K),vx),scale(f,vz))
+    J=lambda p:[zero]+[v/(i+1)for i,v in enumerate(p)]
+    _,BJ=model(J(F)); U1,B1=model(mu(F));FI=sub(mul(C,U1),B1)
+    cf=peval(BJ,y);beta=peval(BR,y)
+    cb=beta*peval(mu(F),b)-cf*peval(R,b)
+    if w_given is None:
+        H=mul(mul(Q,[-y,one]),[-z,one])
+        dw=M(H)
+        if dw.contains0():return "w pole",0,margin(cb),None
+        w=M([zero]+H)/dw
+    else:w=w_given
+    ow=peval(O,w)
+    cw=beta*(sy*peval(mu(F),w)+fy*ow*peval(FI,w))-cf*(sy*peval(R,w)+fy*ow*peval(FR,w))
+    return "third",0,margin(cb),margin(cw)
+
+
+def old_cover():
+    u,data,Ball,pr=setup(4608)
+    one,zero,sep,peval,cover,tighten,margin=(u[k]for k in ("one","zero","sep","peval","cover","tighten","margin"))
+    R=u["RT"](one)
+    # The exact old factors and caps are proved in the note; no
+    # small coefficient or suspect clock is removed numerically.
+    a0=-160*one/16+one/512;h=one/16
+    times=monotonic(); v=[]
+    e0=-4*one+one/512;eh=one/4
+    small=[rows(e0+j*eh,u,R) for j in range(40)]
+    dec=[]
+    for k,c in enumerate((8,10)):
+        coeffs=[newton([ss[k][j]for ss in small],e0,eh,u)for j in range(c)]
+        if k==0:
+            assert all(x.contains0()for w in coeffs for x in w[35:])
+            coeffs=[w[:35]for w in coeffs]
+        dec.append(coeffs)
+    kc=[]
+    for i,num in ((2,3),(3,4)):
+        kc.append([newton([ss[2][i][j]for ss in small[:18]],e0,eh,u)for j in range(num)])
+    theta=newton([x[-2]for x in small[:5]],e0,eh,u)
+    def old(a):
+        return (a-1)**3*(a-2)**2*(a-3),2*a**3-14*a*a+23*a-9,peval(theta,a)
+    def graph_value(a):
+        d,n=[[peval(p,a)for p in row]for row in kc]
+        H,Gb,th=old(a)
+        p=resultant(d,n,u)
+        assert p is not None
+        return p/sep(H**5*(3*a-5)**2*Gb*th**2)
+    B40=newton([graph_value(a0+j*h)for j in range(41)],a0,h,u)
+    for a in (31*one/128,971*one/128,100*one):
+        assert (peval(B40,a)-graph_value(a)).contains0()
+    print("component and graph polynomial interpolation",monotonic()-times,flush=True)
+    def value(a):
+        C0,C1=[[peval(p,a)for p in cc]for cc in dec]
+        H,Gb,th=old(a)
+        p=resultant(C0,C1,u)
+        if p is None:
+            print("pivot fallback",a,flush=True)
+            ap=u["ap"]
+            ss=ap["sylvester"]([[v]for v in C0],[[v]for v in C1])
+            p=pr["numeric_det"]([[v[0]for v in r]for r in ss])
+        return p/sep(H**27*(3*a-5)**2*Gb**6*th**2*peval(B40,a)**2)
+    for i in range(308):
+        v.append(value(a0+i*h))
+        if i%40==0:print("sample",i,monotonic()-times,flush=True)
+    print("interpolate",flush=True)
+    F=newton(v,a0,h,u)
+    for a in (313*one/32+one/256,911*one/64+one/128,20*one):
+        assert (peval(F,a)-value(a)).contains0()
+    sep(F[-1]);print("leading",F[-1], "cover",flush=True)
+    aa=exact_cover(F,Ball,155)
+    Bp=R[-1:]
+    for v0 in R[-2::-1]:
+        Bp=u["add"](u["mul"](Bp,[-one,2*one]),[v0])
+    B32=u["quo"](u["quo"](B40,Bp),Bp)
+    restore=[theta,[-9*one,23*one,-14*one,2*one],B32]
+    print("core old",len(aa),flush=True)
+    aa=[(a,F,0)for a in aa]
+    for mode,pp in enumerate(restore,1):
+        sep(pp[-1])
+        bb=cover(pp,85)
+        print("restore",mode,len(bb),flush=True)
+        aa.extend((a,pp,mode)for a in bb)
+    denbits=280
+    shift=Ball.bits-denbits
+    clip=lambda x:(x.lo>>shift,-((-x.hi)>>shift))
+    boxes=[(clip(a),mode)for a,_,mode in aa]
+    polys=[[],*[list(map(clip,v))for v in restore]]
+    assert [sum(mode==j for _,mode in boxes)for j in range(4)]==[145,2,3,22]
+    return denbits,boxes,polys
+
+def lift_old(denbits,boxes,polys):
+    u,data,Ball,pr=setup(1536)
+    one,zero,sep,peval,cover,tighten,margin=(u[k]for k in ("one","zero","sep","peval","cover","tighten","margin"))
+    R=u["RT"](one)
+    times=monotonic()
+    e0=-4*one+one/512;eh=one/4
+    more=[rows(e0+j*eh,u,R,True) for j in range(65)]
+    def tab(f,ny,na):
+        return [newton([(v[j] if j<len(v)else zero) for v in (f(r)for r in more[:na+1])],e0,eh,u)
+                for j in range(ny+1)]
+    raw_tables=[tab(lambda row:row[0],7,34),tab(lambda row:row[1],9,39)]
+    raw_tables+=[tab(lambda row,i=i:row[2][i],n,17)for i,n in enumerate((4,5,2,3))]
+    raw_tables+=[tab(lambda row,i=i,j=j:row[i][j],n,d)for i,d,ns in ((3,6,(2,2,1)),(4,16,(6,5,4)))for j,n in enumerate(ns)]
+    raw_tables+=[tab(lambda row:row[-2],6,37),tab(lambda row:row[-1],11,64)]
+    def tightval(P,x):
+        m=(x.lo+x.hi)//2
+        d=[i*v for i,v in enumerate(P)if i]
+        if not d:return P[0]
+        return peval(P,Ball(m))+Ball(x.lo-m,x.hi-m)*peval(d,x)
+    def eval_a(table,a):return [tightval(co,a)for co in table]
+    print("same-root local coefficient tables",monotonic()-times,flush=True)
+    up=Ball.bits-denbits
+    rb=lambda t:Ball(t[0]<<up,t[1]<<up)
+    olds=[list(map(rb,p))for p in polys]
+    aa=[(rb(t),olds[mode],mode)for t,mode in boxes]
+    Bp=R[-1:]
+    for v in R[-2::-1]:Bp=u["add"](u["mul"](Bp,[-one,2*one]),[v])
+    cnt=[0,0,0,0,0,0]
+    bad=[];tail=[]; core=None
+    for i,(a0,ap,mode) in enumerate(aa):
+        if i==145:
+            core=cnt[:]
+            assert core==[13,0,0,26,26,0] and not bad and not tail,(core,bad,tail)
+            print("Core 145 old boxes: 13 joint bands and 26 strict early cuts.",flush=True)
+        # The degree-307 bracket is already directed. For the degree
+        # ≤32 restores only, use a cheap further Newton intersection.
+        a=(tighten(ap,a0)or a0) if mode else a0
+        forbidden=(a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,a*a-4*a+2,4*a**3-24*a*a+39*a-17,peval(Bp,a))
+        if any(x.contains0()for x in forbidden):
+            bad.append((i,"old guard",a0))
+            print("bad",bad[-1],flush=True)
+            continue
+        W,N,k,Cpa,PP,Op,th,lam,cutb,cutw=rows(a,u,R,True)
+        W,N,*rest=map(lambda p:eval_a(p,a),raw_tables)
+        k0,k1,d,n,*rest=rest
+        Cpa=rest[:3];PP=rest[3:6];cutb,cutw=rest[6:]
+        quo=u["quo"]
+        if mode==1:
+            # Exact identity at every zero of Theta via matching first
+            # two entries of a_0+2(a+1)a_1, no Delta division.
+            if not margin(lam[-1]):
+                bad.append((i,"Theta restore divisor lead",a))
+                continue
+            W,N=quo(W,lam),quo(N,lam)
+        elif mode==2:
+            # Exact cofactor/recenter identities at Gb=0. Physical y≠b.
+            g=[-(2*a-1),one]
+            W=quo(quo(W,g),g);N=quo(quo(quo(N,g),g),g)
+        elif mode==3:
+            if not margin(d[-1]):
+                bad.append((i,"B32 d leading",a))
+                continue
+            r=n[:]
+            for j in (1,0):
+                c=r[2+j]/d[2]
+                for k in (1,0):
+                    r[j+k]-=c*d[k]
+            if not margin(r[1]):
+                bad.append((i,"B32 subresultant lead",a))
+                continue
+            y0=-r[0]/r[1]
+            g=[-y0,one]
+            W=quo(W,g);N=quo(N,g)
+            if margin(th):
+                W=quo(W,g)
+        pp,qq=(W,N)if margin(W[-1])else (N,W)
+        yy=joint_cover(pp,qq,Ball,either=(cutb,cutw))
+        if yy is None:
+            print("J14 infinity guard",i,mode,a,flush=True)
+            Jg=y_guard(a,u,data,Cpa)
+            if not margin(Jg[-1]):
+                bad.append((i,"y infinity fallback lead",a))
+                continue
+            yy=joint_cover(pp,qq,Ball,required=(Jg,),either=(cutb,cutw))
+            if yy is None:
+                bad.append((i,"y infinity joint with guard",a))
+                continue
+        for y0 in yy:
+            y=tighten(pp,y0)or y0
+            y=tighten(qq,y)or y
+            cnt[0]+=1
+            if margin(peval(pp,y))or margin(peval(qq,y)):
+                cnt[1]+=1
+                continue
+            cb0,cw0=margin(tightval(cutb,y)),margin(tightval(cutw,y))
+            if cb0 and cw0:
+                cnt[5]+=1
+                continue
+            zden=tightval(d,y);znum=tightval(n,y)
+            CC=[tightval(f,y)for f in Cpa]; EE=[tightval(f,y)for f in PP]
+            pair=None
+            if margin(EE[2]):
+                from math import isqrt
+                Dq=EE[1]*EE[1]-4*EE[0]*EE[2]
+                if Dq.hi<0:
+                    cnt[4]+=1
+                    continue
+                sq=Ball(isqrt(max(0,Dq.lo)*Ball.unit),isqrt(Dq.hi*Ball.unit)+1)
+                lo=(-EE[1]-sq)/(2*EE[2]);hi=(-EE[1]+sq)/(2*EE[2])
+                if max(lo.lo,hi.lo)>min(lo.hi,hi.hi):
+                    pair=[(lo,y+2+hi),(hi,y+2+lo)]
+                else:
+                    pair=[(Ball(min(lo.lo,hi.lo),max(lo.hi,hi.hi)),None)]
+            if margin(zden):
+                vv0=znum/zden
+                if pair is None: nus=[(vv0,None)]
+                else:
+                    nus=[]
+                    for vv,w_given in pair:
+                        l0,r0=max(vv0.lo,vv.lo),min(vv0.hi,vv.hi)
+                        if l0<=r0:nus.append((Ball(l0,r0),w_given))
+                    if not nus:cnt[4]+=1
+            elif pair is not None:
+                nus=pair
+            else:
+                # Never divide a box containing a zero cofactor.
+                L0,L1=[EE[2]*CC[h]-CC[2]*EE[h]for h in (0,1)]
+                if margin(L1):
+                    nus=[(-L0/L1,None)]
+                elif margin(CC[2])or margin(EE[2]):
+                    cf=CC if margin(CC[2]) else EE
+                    nus=[(tighten(cf,h)or h,None) for h in cover(cf,90)]
+                elif margin(L0):
+                    tau=-L1/L0
+                    if margin(peval(CC[::-1],tau))or margin(peval(EE[::-1],tau)):
+                        cnt[4]+=1
+                        continue
+                    if margin(tau):nus=[(one/tau,None)]
+                    else:nus=None
+                else:nus=None
+                if nus is None:
+                    print("quadratic exceptional",i,mode,a,y,CC,EE,flush=True)
+                    cnt[2]+=1
+                    continue
+                print("quadratic lift",i,mode,a,y,len(nus),flush=True)
+            for vv,w_given in nus:
+                z=y+2+vv
+                cnt[3]+=1
+                if margin(peval(CC,vv))or margin(peval(EE,vv))or margin(zden*vv-znum):
+                    cnt[4]+=1
+                    continue
+                rc=read_third(a,y,z,u,data,w_given)
+                if rc[0]=="early":cnt[4]+=1
+                elif (cb0 or rc[2]) and (cw0 or rc[3]):cnt[5]+=1
+                else:tail.append((i,a,y,z,rc,bool(cb0),bool(cw0)))
+                print("lift",i,mode,a,y,z,rc[0],bool(rc[2]),bool(rc[3]),flush=True)
+        if i%4==0:print("processed",i,mode,cnt,monotonic()-times,flush=True)
+    assert core is not None and cnt[2]==0 and not bad and not tail,(cnt,bad,tail)
+    print("Affine zero-mask terminal 1, penultimate a: 145+2+3+22 old boxes; all joint and paid lifts cut.",cnt,flush=True)
+def check_formal_residue():
+    p=1000033
+    from math import isqrt
+    assert all(p%d for d in range(2,isqrt(p)+1))
+    class M:
+        def __init__(self,x=0): self.x=(x.x if isinstance(x,M) else x)%p
+        def __add__(self,o): return M(self.x+M(o).x)
+        __radd__=__add__
+        def __sub__(self,o): return M(self.x-M(o).x)
+        def __rsub__(self,o): return M(M(o).x-self.x)
+        def __mul__(self,o): return M(self.x*M(o).x)
+        __rmul__=__mul__
+        def __neg__(self): return M(-self.x)
+        def __truediv__(self,o): assert M(o).x; return M(self.x*pow(M(o).x,p-2,p))
+        def __rtruediv__(self,o): return M(o)/self
+        def __pow__(self,k): return M(pow(self.x,k,p))
+        def __repr__(self): return repr(self.x)
+        def __bool__(self): return bool(self.x)
+        def contains0(self): return not self
+    zero,one=M(0),M(1)
+    def sep(x): assert x;return x
+    def margin(x):return bool(x)
+    def add(*P):
+        return [sum(r[i]for r in P if i<len(r))for i in range(max(map(len,P)))]
+    def scale(P,k): return [k*v for v in P]
+    def sub(f,g):return add(f,scale(g,-1))
+    def mul(f,g):
+        a=[zero]*(len(f)+len(g)-1)
+        for i,v in enumerate(f):
+            for j,w in enumerate(g):a[i+j]+=v*w
+        return a
+    def peval(f,x):
+        a=zero
+        for v in f[::-1]:a=a*x+v
+        return a
+    def quo(f,g):
+        r=f[:];q=[zero]*max(0,(len(f)-len(g)+1))
+        for i in range(len(q)-1,-1,-1):
+            q[i]=r[i+len(g)-1]/sep(g[-1])
+            for j,v in enumerate(g):r[i+j]-=q[i]*v
+        assert not any(r)
+        return q
+    def det(A):
+        A=[r[:]for r in A]
+        d=one
+        for i in range(len(A)):
+            j=next((j for j in range(i,len(A)) if A[j][i]), None)
+            if j is None:return zero
+            if j!=i:
+                A[i],A[j]=A[j],A[i]
+                d=-d
+            q=A[i][i];d*=q
+            for j in range(i+1,len(A)):
+                c=A[j][i]/q
+                for k in range(i+1,len(A)):A[j][k]-=c*A[i][k]
+        return d
+    def sres(f,g,u):
+        h=resultant(f,g,u)
+        if h is not None:return h
+        n,m=len(f)-1,len(g)-1
+        return det([[zero]*j+l[::-1]+[zero]*(k-j-1)for l,k in ((f,m),(g,n))for j in range(k)])
+    mm=list(map(M,[3,5,7,11,19,29,43]))
+    def mean(f):return sum(mm[i]*v for i,v in enumerate(f))
+    u=dict(one=one,zero=zero,sep=sep,margin=margin,peval=peval,add=add,scale=scale,sub=sub,mul=mul,quo=quo,M=mean)
+    from itertools import product
+    mrows=[[mm[i+j] for j in range(5)] for i in range(3)]+[[mm[i+j+1]/(j+1)for j in range(5)]for i in range(2)]
+    di=sep(det(mrows))
+    R=[det([[row[k]if k!=j else one for k in range(5)]for row in mrows])/di for j in range(5)]
+    def trim(f):
+        while len(f)>1 and not f[-1]:f.pop()
+        return f
+    def gcd(f,g):
+        f,g=trim(f[:]),trim(g[:])
+        while any(g):
+            r=f[:]
+            while len(r)>=len(g) and any(r):
+                c=r[-1]/g[-1];shift=len(r)-len(g)
+                for j,v in enumerate(g):r[j+shift]-=c*v
+                r=trim(r)
+            f,g=g,r
+        return scale(f,one/f[-1])
+    h1,h2,h3=[-one,one],[-2*one,one],[-3*one,one]
+    H=mul(mul(mul(h1,h1),h1),mul(mul(h2,h2),h3))
+    h=[-5*one,3*one]
+    gb=[-9*one,23*one,-14*one,2*one]
+    def mpow(v,k):
+        r=[one]
+        for i in range(k):r=mul(r,v)
+        return r
+    aa=M(-2000)
+    pairs=[rows(aa+i,u,R,include_BR=True) for i in range(90)]
+    theta=trim(newton([r[-3] for r in pairs[:5]],aa,one,u))
+    assert len(theta)==5
+    assert all(peval(theta,aa+i).x==r[-3].x for i,r in enumerate(pairs))
+    B=trim(newton([sres(r[2][2],r[2][3],u)for r in pairs[:84]],aa,one,u))
+    assert len(B)==84
+    assert all(peval(B,aa+i).x==sres(r[2][2],r[2][3],u).x for i,r in enumerate(pairs))
+    B40=trim(quo(quo(quo(quo(B,mpow(H,5)),mpow(h,2)),gb),mpow(theta,2)))
+    assert len(B40)==41
+    Bp=R[-1:]
+    for c in R[-2::-1]:Bp=add(mul(Bp,[-one,2*one]),[c])
+    B32=trim(quo(B40,mpow(Bp,2)))
+    assert len(B32)==33
+    assert all(len(gcd(B40,q))==1 for q in [H,h,gb,theta])
+    assert len(gcd(B32,Bp))==1
+    assert len(gcd(B32,[i*v for i,v in enumerate(B32)if i]))==1
+    assert [f[-1].x for f in (B,theta,B40,B32)]==[798873,324464,916031,79252]
+
+    def dy(f):return [i*v for i,v in enumerate(f) if i]
+    def poly(f,cap):
+        P=trim(newton([f(r)for r in pairs[:cap+1]],aa,one,u))
+        assert all(peval(P,aa+i).x==f(r).x for i,r in enumerate(pairs))
+        return P
+    dscale=[-2*one,10*one,-7*one,one]
+    s2=[2*one,-4*one,one]
+    E=[-17*one,39*one,-24*one,4*one]
+    BR=[poly(lambda row:row[-1][k],18)for k in range(3)]
+    L2=poly(lambda row:row[-2][2],16)
+    disc=sub(mul(BR[1],BR[1]),scale(mul(BR[2],BR[0]),4))
+    assert len(gcd(theta,dy(theta)))==1 and len(gcd(theta,L2))==1
+    assert len(gcd(Bp,dy(Bp)))==1
+    assert all(len(gcd(Bp,q))==1 for q in (H,h,gb,theta,dscale,s2,E,BR[2],disc))
+    print('Generic graph, leading and restore divisors checked over',p,flush=True)
+
+    assert all(len(gcd(theta,q))==1 for q in (H,h,gb))
+    def point_coeff(aa,fun,n_a,n_y):
+        return [peval(newton([fun(r)[j] if j<len(fun(r))else zero for r in pairs[:n_a+1]],M(-2000),one,u),aa)
+                for j in range(n_y+1)]
+    def at_f(f,y):
+        l=[f[-1]]
+        for x in f[-2::-1]:l=add(mul(l,[y,one]),[x])
+        return l
+    def centre(a):
+        D=a**3-7*a*a+10*a-2;S2=a*a-4*a+2;h=3*a-5
+        k1=4*D+2*h*(1+a);k2=-D-2*h;v=k2-3*D
+        c0=3*S2*D+3*S2*k1/2+S2*v+v
+        c1=S2*k2-v
+        return -c0/c1
+    for t in map(M,(1,2,3)):
+        y=centre(t)
+        n=at_f(point_coeff(t,lambda r:r[2][3],17,3),y)
+        N=at_f(point_coeff(t,lambda r:r[1],39,9),y)
+        C1=point_coeff(t,lambda r:r[3][1],6,2)
+        C2=point_coeff(t,lambda r:r[3][2],6,1)
+        P1=point_coeff(t,lambda r:r[4][1],16,5)
+        P2=point_coeff(t,lambda r:r[4][2],16,4)
+        assert n[2] and n[3] and not any(n[:2])
+        x=-n[2]/n[3];L1=sub(mul(P2,C1),mul(C2,P1))
+        assert x and peval(L1,x+y) and peval(theta,t)
+        assert N[9] and N[5] and not any(N[:5])
+        print('H tail units',t,[N[9],N[5],n[2],n[3],peval(L1,x+y)])
+    assert rows(M(5)/3,u,R)[2][2][2]
+    print('h=0: common R/G minor degree two')
+
+if __name__=="__main__":
+    check_formal_residue()
+    lift_old(*old_cover())

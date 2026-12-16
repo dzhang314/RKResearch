@@ -8113,6 +8113,110 @@ are \(120/81816\), the \(\omega,\Omega\) guard products
 same monic split lift; no determinant divides by a contrast
 tap.
 
+### 15.41. The full-six proper-first, unshared-second mask is empty
+
+Keep exactly the full-six forward cubic, fully shared \(m=e=6\),
+dead-literal-origin mask with first weighted proper \(a\) and
+unique unshared proper \(b\) second. There is no such tableau,
+without a reflected-cubic hypothesis. Other placements and the
+unrestricted real DIRK14 bound are unchanged.
+
+**The actual reflected cubic has at most two clocks.** Let
+\(d=\Delta^-X^2\) in the reflected orientation. Six active
+labels violate the five proper detections of §15.37, and
+five are excluded by §§15.38–40. At most four remain, so
+the four paid moments of \(\langle d_x,\Delta^+P_\Lambda\rangle\)
+kill every pairing. The actual support identity of §15.38
+makes each precisely \(P_\Lambda(b)(Nd_x)_r\), \(r=1-b\);
+all reverse cubic pools at that receiver are zero.
+
+By §15.40 there are at most four strict raw rows at \(r\).
+The six strict seeds are on \(0,S\) with \(S\) the unit and
+four proper labels; \(h=1-a\) can occur only as a raw clock.
+The actual receiver is seventh-clean, with genuine degree-six
+scalar cardinal weights. Concentrate its actual output row
+at the latest nonzero raw tap per clock, carrying the seed
+by same-clock similarity as in §15.27. Each seeded block
+leaves a unit-normalizable measurement with zero cubic;
+on a raw-only block all seeds stay zero. In the remaining
+zero-output sites of each clock causally concentrate the
+cubic on the first nonzero coordinate. Each strict active
+label needed a nonzero original raw cubic by its zero
+pool, so there are at most four distinct dirty axes.
+
+If the global cubic uses at least three labels, its three
+powers fill the actual fifth: tightness bounds the rank by
+four and §15.37 forbids four. The first nonzero seeded
+clean slot \(y\) then needs three distinct earlier seeded
+axes by its genuine degree-four short hull. If exactly
+three axes precede it they are all seeded, with \(y\)
+distinct. In the three-axis case the fourth crop cannot
+fill those axes, since advancing their lifts would kill
+all their taps at \(y\), contradicting the same short
+hull. Thus the fourth crop is \(d\mathcal P_1\) (at four
+active labels this follows by clock advance). Interspersed
+zero-seed clean spares have no marked scalar or cubic
+input. The actual first-clean §15.10 test (840 roles,
+product 90187) therefore excludes exactly three axes
+before \(y\). Hence four axes precede it, with no spare
+and at most one zero seed, in the third or fourth axis
+by the original 19/18 visibility. The two typed seed-zero
+tests of §15.23 cover all seven possible nonzero clock
+values, so also a raw-only ghost, which cannot be seeded.
+If all are seeded there is no ghost, and the same section's
+proper/unit copy and unpaired tests apply. This excludes
+the global three- and four-label cases without a new replay.
+
+**Two labels.** Now causally concentrate the cubic alone
+at its first nonzero physical read at each of its two
+clocks, in the original actual flag. The two coordinate
+axes have genuine fourth lifts from \(d,Yd\). Take the first
+two distinct nonzero seeded nondirty labels \(x,y\), at their
+first such physical sites. These exist: the earliest nonzero
+seed of each numerical block survives the shear and at most
+two of the seven nonzero seed labels can occur only on
+dirty axes. The marked inputs \(p=X(X-x)(X-y)\), \(Xp\)
+fit the two true fourth lifts on the entire prefix through
+\(y\): off the axes every seeded input, including both
+currents, is at \(0,x,y\). The two primitives minus their
+actual discrepancies give fifth reads \(Jp,J(Xp)\) at
+\(x,y\), up to the two nonzero seed factors. Their determinant
+is \(-x^3y^3(y-x)^3/120\ne0\). Along with the two true axes
+this forces rank four at fifth, impossible by §15.37.
+This argument allows every seeded or unseeded spare.
+
+**One label.** The actual first nonzero seed at physical 19
+has normalized cubic \(u^3/6\ne0\), so zero labels are
+impossible. With one label concentrate at this head as above.
+The next distinct original seed \(v\) at physical 18 is
+unchanged. Normalize nonzero seeds. With \(Z=N(d/d_u)\)
+its actual \(Z_v=-v^3/[6u(u-v)]\ne0\), from the degree-two
+row on \(0,u,v\). Thus the fourth is \(\langle d,Z\rangle\)
+by the strict rank budget. If \(YZ\) is dependent on this
+plane then \((Y-v)Z\in\mathbb R d\). The first nonzero
+seeded nondirty clock \(x\ne v\), possibly a repeat of \(u\),
+is fourth-clean and has zero dirty-head tap \(Z_x\). The
+actual \(X(X-v)(X-x)\) mark contradicts that cleanness.
+Thus the fifth is \(\langle d,Z,YZ\rangle\).
+
+The typed §16.10 test now applies. Off the head,
+\(\Delta X^3=\alpha Z\) with \(\alpha=u(u-v)(2u-v)/2\),
+and \(\Delta X^4,NZ\) are affine multiples of \(Z\).
+Before the third distinct seeded nondirty label, a zero-seed
+row with at most three earlier seeded labels has zero
+scalar pools through degree two, hence zero \(\Delta X^3\)
+and zero \(Z\). With four earlier labels \(0,u,v,w\) the
+\(X(X-v)(X-w)\) mark gives the unequal coefficient
+\(u(u-v)(u-w)\ne\alpha\), so that row also reads zero \(Z\).
+This argument includes any raw ghost. The seeded repeats
+of \(v,w\) have identical \(Z\) by the actual typed solves,
+with the head column separate even at the same clock.
+The third seeded nondirty label consequently has the
+true five-input comparison of §16.10, including its actual
+diagonal multiplying \(Z_x\). Its existing 1260 roles
+(product 27711) cover the unit and either coincident head
+clock. No new replay is needed.
+
 ## 16. A live literal origin delays the first nonzero live to stage nine
 
 Fix the real width-twenty order-fourteen, twelve-dead

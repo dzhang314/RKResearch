@@ -896,6 +896,50 @@ Thus every old algebraic residue is accounted for in this pairing, with no scann
 
 Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with assertions enabled. Its default is the finite-old specialization (three first-clock norm families, twelve cleared cuts); `--terminal-c-penultimate-one` runs the explicit literal-chronology exclusion. Both reuse the existing sealed residue and symbolic fixed-missing providers. The anchored replay and its historical modes are unchanged. No other penultimate is eliminated by the literal check.
 
+## Residual late missing-third chart: the literal second clock cannot be one
+
+**Result.** In the guarded real fixed-head causal six-group width-sixteen strict ordinary-order-ten construction with \(M\mathbf g=0\) and unique missing literal third old defect \(c=b\), the actual second live clock cannot equal the old label \(1\). Use the already paid residual guards \(c\ne0,\ c^2-4c+2\ne0,\ y\notin\{0,1\}\), late \(c\) in slots 4–6 and nonzero \(\kappa_y,\kappa_z\). Earlier anchors cover those omitted inputs. Both \(T=c\) and \(T\ne c\) are treated, with no assumption about the penultimate group. This does not swap the two early chronological rows and is not an unrestricted bound.
+
+### Literal second row and shallow old projections
+
+Set \(z=1\) in the paid pure quintic and the two terminal rows of the fixed-missing provider. The pure input is \(-6P_3\), where
+\[
+ P_3=y^3+(2c-3)y^2+(2c^2+6c)y+c^2(c-3).
+\]
+Use \(\operatorname{Res}_{y,[3,4]}(-6P_3,F_{\rm m})\) if \(T=c\). Otherwise use the corresponding norm of \(F_{\rm n}\) with the true synthetic cubic quotient \(R_T/(X-c)\), followed by the padded \(T\)-resultant against \(R_T(c)\), with pads \(2,6\). These two projections contain all physical fibres by common finite-root retention. The leading coefficient of \(P_3\) in \(y\) is one.
+
+For the first old-degree cap, as \(c\) goes to infinity all three \(P_3\)-roots have \(u=y/c\) tending to the distinct roots of \((u+1)(u^2+u+1)\), at \(O(1/c)\) in the scaled coordinate. With \(R_c\) inserted the highest possible \(c^8\)-part of \(F_{\rm m}(c,cu,1)\) is proportional to \(u^2(1+u+u^2)\), from the \(r_4\) terms \(-8c^4 y^2-8c^3 y^3-8c^2y^4\) times \(r_4=[X^4]R_c\). Thus the three evaluations contribute orders at most \(8,7,7\), giving **22**. For the nonmatching projection the quadratic roots in \(T\) stay bounded as \(c\) grows: \([T^2 X^4]R_T(X)\) is nonzero by the sealed model. On these roots every coefficient of \(R_T/(X-c)\) is \(O(1/c)\), working up from the constant coefficient and using \(R_T(c)=0\). The formal \(F_{\rm n}(c,y,1)\) has total degree at most four in \(c,y\) before substituting those cubic-model coefficients. This gives order at most three at each \(y\)-root and order at most nine for each inner norm at a \(T\)-root. The sixth power of the leading coefficient of \(R_T(c)\) contributes at most degree 24, so the outer cap is **42**. These growth proofs are for polynomials with padded determinants, not assumptions on individual finite leading coefficients (and hold with complex roots counted with multiplicity).
+
+### Exact forbidden factors and physical retention
+
+At \(c=0\), the \(P_3\)-roots are a simple one at \(y=3\) and two at zero. With \(y=c+v\),
+\[
+ P_3=v^3+(5c-3)v^2+9c^2v+6c^3.
+\]
+Thus the two branches at zero satisfy \(v=O(c^{3/2})\) (e.g. the lowest-order term would be unique if \(v\) had smaller order). The degree-two part of \(F_{\rm m}(c,y,1)\) in \(c,y\) is exactly \(-3r_0(y-c)^2\), where \(r_0\) is the formal quartic-model constant term, so each gives order at least three. The simple branch \(y=3-4c+O(c^2)\) gives order at least two: at \(c=0\) the row is \(r_0 y^2(y-3)\), and its \(c\)-derivative at \(y=3\) is \(36r_0\), canceling the moving-root derivative. This earns \(c^8\). For \(F_{\rm n}\) the formal constant at \((c,y)=(0,0)\) is zero, so the two near-zero roots each give order at least one, hence \(c^2\) in the inner norm. Homogeneity in the padded degree-two \(T\)-resultant gives \(c^4\) in the outer.
+
+At \(c=3\), the pure row is \(y(y^2+3y+36)\); its root at zero is simple and moves by \(y=-(c-3)/4+O((c-3)^2)\). The formal linear parts of \(F_{\rm m}\) and \(F_{\rm n}\) there are respectively \(r_0(9(c-3)+36y)\) and \(h_0(3(c-3)+12y)\), with \(h_0\) the cubic-model constant term. They both vanish to order at least two along that root, so the factors are \((c-3)^2\) and \((c-3)^4\) respectively, the latter after the outer norm. These local identities hold before inserting the model coefficients. The actual real \(c=3\) is impossible: the quadratic has discriminant \(-135\) and \(y=0\) is already excluded. Literal \(c=0\) is anchored elsewhere. Thus the exact removed factors are \(c^8(c-3)^2\) and \(c^4(c-3)^4\); the remaining caps are respectively \(12,34\).
+
+### Integral ordered lifts and genuine third comparison
+
+At the legal sealed-head place 1019 the two raw old polys attain \(22,42\) with leaders \(397,337\). The deflated old polys therefore have unit leading coefficients and all actual old roots reduce finitely. Their complete simple residue factors have degrees \((1,2,2,3,4)\) and \((1,1,1,6,7,18)\) respectively. In the nonmatching case the actual \(R_T(c)\) has unit quadratic lead in every field; its gcd with the inner norm is monic linear. In both cases \(P_3\) is monic and retains every ordered first-clock lift, with the common \(y\) gcd again monic linear. All needed nonzero guards for recovering the actual first two responses by Cramer, and \(a\) by the exact old source, are separately checked in these fields. In particular the relevant five or four prescribed labels used below are already distinct in residue, so there is no old-coordinate reuse deleted silently.
+
+Use \(Q=(X-y)(X-1)(X-c)\). On its old-null input the first two grouped means vanish, so at the **actual third** clock \(w\) the true scalar identity is
+\[
+ (y-c)\kappa_y\,\mu_w(Q) D_w
+  -(w-c)\pi(w)\,\mu_y(Q)+\kappa_y(w-y)\pi(w)\,\mu_c(Q)=0,
+ \qquad
+ \pi(w)=\frac{\kappa_yD_y(1-w)+\kappa_zD_z(w-y)}{1-y}.
+\]
+This is a multiplied version of the paid transport, not a higher-word or assumed inactive-row comparison.
+
+* If \(T\ne c\), the five known labels \(y,1,c,a,T\) give the sixth by the true scalar completion \(\mathcal M(XB_5)/\mathcal M(B_5)\), whose denominator is a unit in the lift. The only third choices are \(a\) and the completed clock (because \(c\) is later, and \(T\) is terminal). Both third tests are nonzero in every one of the six residue fields.
+* If \(T=c\), compose the known four-node hull \(B_4\) on \(y,1,c,a\) with a monic unknown quadratic \(U(X)=X^2+v X+u\). The scalar hull moment and \((D_c-\pi(c))R_c(c)=B_4'(c)U(c)\) are two linear rows in \(u,v\) and have a unit pivot in every one of the five fields. This makes the two residual clock roots integral. Possible third \(a\) is cut directly; for either root \(w\) of \(U\), the true cardinal numerator is \(\mathcal M(B_4(X)(X+w+v))\). Substitute this affine polynomial in the third test and take its gcd with \(U\); it is one in each field. This also covers a coincident or multiple residual reduction and does not assert its real feasibility.
+
+Every projected residue branch is thus excluded. These are finite projections with complete residue lifting through their true monic equations, not cuts at sampled real old clocks. There is no broader fixed-head or unrestricted claim.
+
+Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--literal-second-one`. The matching/nonmatching old degree/retained-degree results are \(22/12\) and \(42/34\), with all five and six residue fields cut respectively. The default and `--terminal-c-penultimate-one` outputs are unchanged.
+
 ### Scope ledger for the causal six-group head
 
-The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing is excluded, but the other exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.
+The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing and the literal second-clock-one slice are excluded. The other exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.

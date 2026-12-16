@@ -293,10 +293,139 @@ def terminal_c_penultimate_one():
           "second pivot",by_kind[1],"terminal own",by_kind[2],"Delta",ds,flush=True)
 
 
+def literal_second_one():
+    S,y,T,c=ring("y T c",gf)
+    assert RB[2][4]
+    def term(name,r):
+        # The literal z=1 specialization discards only the z exponent.
+        return sum((y**i*c**j*(int(v.p)*pow(int(v.q),-1,p)%p)
+                    *prod(a**n for a,n in zip(r,ee)if n)for (_,i,j,*ee),v in BANK[name][2]),S.zero)
+    def ev(a,x):
+        return sum((v*x**i for i,v in enumerate(a)),S.zero)
+    def rT(T):
+        return [sum(a*T**i for i,a in enumerate(row))for row in zip(*RB)]
+
+    P3,p0,p1=[term(u,[S.one]*5)for u in ("P5","p0","p1")]
+    assert P3==-6*(y**3+(2*c-3)*y*y+(2*c*c+6*c)*y+c*c*(c-3))
+    Fm=term("Fm",rT(c))
+    h=rT(T)[1:]
+    for j in (2,1,0):
+        h[j]=rT(T)[j+1]+c*h[j+1]
+    Fn=term("An",h+[S.zero])
+    cvar=symbols("c")
+
+    def completion(K,c,y,t,k,l):
+        one=K.one; zero=K.zero
+        R=H["ResidueRows"](K)
+        R.m=[K.convert(x)for x in H["mom"]]
+        def mu(F,y):
+            return R.ev(R.mu(F),y)
+        u=mu([-c,one],y)+k*c*c*K.convert(pow(2,-1,p))
+        v=mu([c,-c-one,one],y)-k*c*c*(3-c)*K.convert(pow(6,-1,p))
+        L=(one-c)*v-u
+        assert L
+        a=((2-3*c)*v-c*u)/L
+        q=R.hull(c,y,one)
+        def guard(sites):
+            for j,x in enumerate(sites):
+                assert all(x-z for z in sites[:j])
+        def third(x,d,dy,dz):
+            pi=(k*dy*(one-x)+l*dz*(x-y))/(one-y)
+            return (y-c)*k*mu(q,x)*d-(x-c)*pi*mu(q,y)+k*pi*(x-y)*mu(q,c)
+
+        X=[y,one,c,a]
+        guard(X)
+        if t!=c:
+            X.append(t)
+            guard(X)
+            B=R.hull(*X)
+            D=R.M(B)
+            assert D
+            w=R.M([zero]+B)/D
+            X.append(w)
+            guard(X)
+            dy,dz,da,dw=[R.M(R.hull(*(X[:i]+X[i+1:])))for i in (0,1,3,5)]
+            assert third(a,da,dy,dz) and third(w,dw,dy,dz)
+            return
+        B=R.hull(*X)
+        Rc=model(K,c)
+        def row(V):
+            dy,dz,dc=[R.M(R.mul(R.hull(*(X[:i]+X[i+1:])),V))for i in (0,1,2)]
+            pc=(k*dy*(one-c)+l*dz*(c-y))/(one-y)
+            return R.M(R.mul(B,V)),(dc-pc)*R.ev(Rc,c)-prod(c-z for z in (y,one,a))*R.ev(V,c)
+        A,C,D=[row([zero]*i+[one])for i in range(3)]
+        d=A[0]*C[1]-C[0]*A[1]
+        assert d
+        v=(D[0]*A[1]-A[0]*D[1])/d
+        u=(C[0]*D[1]-D[0]*C[1])/d
+        Q=[u,v,one]
+        dy,dz,da=[R.M(R.mul(R.hull(*(X[:i]+X[i+1:])),Q))for i in (0,1,3)]
+        assert third(a,da,dy,dz)
+        # For a root w of Q, the true cardinal numerator there is M(B*(X+w+v)).
+        D,w=ring("w",K)
+        dw=w*R.M(B)+D.one*(R.M([zero]+B)+v*R.M(B))
+        k1=(l*dz-k*dy)/(one-y)
+        pi=w*k1+D.one*(k*dy-y*k1)
+        muw=sum((w**i*g for i,g in enumerate(R.mu(q))),D.zero)
+        test=dw*muw*((y-c)*k)-(w-c)*pi*mu(q,y)+(w-y)*pi*(k*mu(q,c))
+        def co(F):
+            return [F.get((i,),K.zero)for i in range(F.degree()+1)]if F else []
+        assert len(H["univ_gcd"](co(w*w+w*v+D.one*u),co(test)))==1
+
+    for missing,Q,degree,lead,wanted in (
+        (True,Fm,22,397,(1,2,2,3,4)),
+        (False,Fn,42,337,(1,1,1,6,7,18)),
+    ):
+        inn=P3.resultant(Q)
+        tt=T.drop(y)
+        old=inn.drop(tt)if missing else ev(rT(T),c).drop(y).resultant(inn)
+        G=Poly.from_dict({(j,):int(v)for (j,),v in old.items()},cvar,modulus=p)
+        assert G.degree()==degree and int(G.LC())%p==lead
+        ghost=Poly(cvar**(8 if missing else 4)*(cvar-3)**(2 if missing else 4),cvar,modulus=p)
+        reduced=G.exquo(ghost)
+        ff=reduced.factor_list()[1]
+        assert tuple(f.degree()for f,e in ff)==wanted and all(e==1 and f.is_irreducible for f,e in ff)
+        for f,_ in ff:
+            K=Ext(f.monic());cc=K.generator
+            assert cc*(cc-1)*(cc-3)
+            if missing:
+                T0=cc
+            else:
+                R=[sum(K.convert(v)*cc**i for i,v in enumerate(row))for row in RB]
+                assert R[-1]
+                A=[sum((K.convert(int(v))*cc**j for (i,j),v in inn.items()if i==q),K.zero)
+                   for q in range(inn.degree()+1)]
+                g=H["univ_gcd"](R,A)
+                assert len(g)==2 and g[1]==K.one
+                T0=-g[0]
+                assert (T0-cc)*(T0-1)
+            def at(F):
+                E=[K.zero]*(F.degree(y)+1)
+                for (i,j,k),v in F.items():
+                    E[i]+=K.convert(int(v))*T0**j*cc**k
+                return E
+            g=H["univ_gcd"](at(P3),at(Q))
+            assert len(g)==2 and g[1]==K.one
+            yy=-g[0]
+            assert yy*(yy-1)*(yy-cc)
+            def value(U):
+                return sum(v*yy**i for i,v in enumerate(at(U)))
+            u,v=value(p0),value(p1)
+            assert u*v
+            ky=-yy*yy*v/(cc*cc*u)
+            kz=-v/(cc*cc*(yy-cc)**2)
+            assert ky*kz
+            completion(K,cc,yy,T0,ky,kz)
+        print("Literal second 1", "T=c" if missing else "T!=c",
+              "old degrees",degree,reduced.degree(),"strict third fields",wanted,flush=True)
+
+
 if __name__=="__main__":
     if not argv[1:]:
         finite_old()
     elif argv[1:]==["--terminal-c-penultimate-one"]:
         terminal_c_penultimate_one()
+    elif argv[1:]==["--literal-second-one"]:
+        literal_second_one()
     else:
-        raise SystemExit("Optional mode: --terminal-c-penultimate-one")
+        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one")

@@ -2339,3 +2339,145 @@ The common decoder kernel is the line of \(\mathcal E(R_T)-e_T/q_T\), with liter
 No \(R_T(i)\), model coefficient, second response, or tap is divided. The same lift is checked against both literal possibilities for the third; no old order is inferred by symmetry.
 
 The shared exact replay covers the old, center, and joint-box counts \((29,87,29),(19,57,19),(30,90,30)\) respectively. On the \(29+19+30\) matched boxes all \(156\) possible literal third comparisons separate by more than \(2^{-19}\). No tableau is constructed. Run the same finite-abscissa checker with `--zero-X-row`; the other options and default keep the same exact provider and computations.
+
+## A linked regular affine fresh-terminal frame cannot have zero second response
+
+**Scoped result.** Keep the same real ordinary order-ten, width-sixteen, fixed-head physical six-site chart as the finite-abscissa theorem in `SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md`: actual feed and protection, weighted adjoint, distinct live sites with nonzero shares and masses, nonzero grouped defect mean, no pure mean kernel through length three, regular affine old labels \(1,a,b=2a-1\) outside \(3a-5=0\), no masks, non-old first two and terminal clocks \(y,z,T\), and a nonzero linked second strict tap. The penultimate \(\tau\) is any old label; both possible literal old thirds \(i\ne\tau\) are covered. Then the actual second response \(V_z\) is nonzero. The claim does not touch the remaining nonzero-response feasibility problem or the unrestricted \(15\)–\(17\) interval. The branch \(V_z=0\) is not the zero-tap branch: its actual primitive response is \(\delta=\gamma Q(z)\ne0\).
+
+### 1. One rational second-clock graph and two paid polynomial equations
+
+Use \(D_o=a^3-7a^2+10a-2,\ S_2=a^2-4a+2,\ e=4a^3-24a^2+39a-17,\ h=3a-5,\ H_0=(a-3)(a-2)^2(a-1)^3\) and \(p_0=4a^3-18a^2+26a-12=e+h b\). Put \(P(y)=h[y^2-2(a+1)y]+p_0\). The known X-model coefficients satisfy \(4e\,p_X(y)=P(y)\), \(4e\,U_X(z)=p_0-3(e+h)z\). Its actual paid second row has the form \(L_X(z-y)V_z+H_X\delta=0\), where \(H_X=y+U_X(z)+(z-y-2)p_X(y)\). Thus
+\[
+ 4eH_X=A(y)z-Z(y),\qquad
+ A=P-3(e+h),\quad Z=(y+2)P-4ey-p_0 .
+\]
+If \(A=0\), the intercept is \((e-3h)y+p_0-6(e+h)\). Its two coefficients are coprime as old polynomials. The exact resultant of \(A\) and this affine intercept is
+\[
+ -4(a-1)(a^3-3a^2-6a+14)(32a^5-352a^4+1456a^3-2960a^2+3015a-1239).
+\]
+Only the already forbidden \(a=1\) factor is removed. Each of the other factors has a full three-box real cover. The affine coefficient separates on all six old boxes. On the resulting \(y\), use the genuine directed endpoint polynomial and the second-response numerator
+\[
+ C(y)K^h(c-yb_0,b_0+\ell y)+f(y)(b_0^2+\ell c),\qquad f=(J-I)K.
+\]
+Here \(b_0=q_2-Tq_1,\ \ell=Tq_0-q_1,\ c=q_3-Tq_2,\ q_j=\mathcal M(X^j Q)\), and \(K^h\) is quadratic homogenization. Cover a separated leading quadratic for each literal penultimate, and test both polynomials on every terminal box. All eight terminal boxes fail, with a strict margin \(>2^{-15}\). Henceforth \(A\ne0\) and \(z=Z/A\).
+
+Set \(Q=(X-1)(X-a)(X-b)\), \(Q_\tau=Q/(X-\tau)\), and define in the first clock
+\[
+ d=q_2-yq_1,\quad l=yq_0-q_1,\quad c_0=q_3-yq_2,\quad
+ \Omega=d^2+lc_0,\qquad D=dA+lZ,\quad N=c_0A-dZ .
+\]
+The actual scalar terminal graph is \(T=N/D\), with \(D=A\,\mathcal M(Q(X-y)(X-z))\ne0\). In this scope the cardinal relations also give \(D_T B(y)=\Omega(y)\) and \(D_T B(z)=\Omega(z)\), where \(D_T=D/A\) and \(B(X)=b_0+\ell X\) uses the actual \(T\). The first calibration \(u_y=-f(y)/C(y)\) and \(u_z/u_y=B(z)/B(y)\) are understood in the cross-multiplied sense, so no inverse of \(u_y\) is needed. Since \(V_z=K(z)-u_z=0\), multiplying its actual numerator by \(D_T\), then by \(A^2\) and the nonzero old scales, gives the padded degree-nine polynomial
+\[
+ V=C_n(y)\Omega(y)K_n^h(Z,A)+c_s f_n(y)\Omega^h(Z,A)=0,
+\]
+where \(K_n=2D_o K,\ C_n=c_s C,\ c_s=3S_2D_o,\ f_n=(J-I)K_n\). The reproduced identity is \(C_n K_n+c_s f_n=2H_0Q\).
+
+For the actual endpoint row, let \(b_h=Dq_2-Nq_1,\ \ell_h=Nq_0-Dq_1,\ c_h=Dq_3-Nq_2,\ B_h=b_h+\ell_h X,\ F_h^\tau=Xb_h-c_h+\tau B_h\), and \(\Delta_h(F)=\mathcal M((DX-N)(J-I)F)\). Use the already exact divisors
+\[
+ \beta_\tau=(D_o,D_o S_2,S_2),\quad
+ n_n=\{C_n(y)K_n[y,\tau]-2H_0Q_\tau(y)\}/\beta_\tau,\quad
+ k_n=K_n(\tau)/\beta_\tau
+\]
+in the role order \(1,a,b\). The second paid equation is
+\[
+ E=\Delta_h\{n_n QF_h^\tau+k_n C_n(y)Q_\tau[F_h^\tau+(y-X)B_h]\}=0 .
+\]
+It is the genuine directed endpoint equation \(E_\tau\) times \(6S_2D_o^2D^2/\beta_\tau\), with pad ten in \(y\). In particular the following identity needs no inverse at a specialized old parameter:
+\[
+ (y-\tau)E=-k_n C_n(y)\Omega(y)\Delta_h[Q_\tau(X-y)(AX-Z)]
+            -(c_s/\beta_\tau) f_n(y)\Delta_h(QF_h^\tau). \tag{1}
+\]
+For (1), use \(F_h^\tau+(y-\tau)B_h=\Omega(y)(AX-Z)\) and \((y-\tau)n_n=-(c_s/\beta_\tau)f_n(y)-k_n C_n(y)\). The order conditions pay both \(V,E\) without dividing by \(C(z)\), \(R_T(i)\), \(N\), \(Z\), a fitting tap, or a graph norm.
+
+### 2. Two resultant divisions retain genuine common roots
+
+All polynomials below are formed over the exact sealed coefficient field. Padded resultants are binary; a missing leading coefficient represents a root at infinity. Write \(U=\xi A^h\), where \(\xi\) is the binary homogenizer and \(A^h\) has degree two. Thus \(U,Z^h\) both have pad three. Up to the fixed resultant signs, their norm is \(\overline R=hR\), with
+\[
+ R=\operatorname{Res}_{3,2;y}(Z,A)
+ =-4h^2(a-1)(a^3-3a^2-6a+14)(32a^5-352a^4+1456a^3-2960a^2+3015a-1239).
+\]
+The factor \(h^2\) in this formula is the pad cost when reducing \(Z\) modulo \(A\) to its affine intercept. The pad-four pair \(D^h=d^h U+l^h Z^h,\ N^h=c_0^h U-d^h Z^h\) has norm \(\pm\overline R\,L\), where
+\[
+ \Lambda=\operatorname{Res}_{1,1;y}(d,l)=q_1^2-q_0q_2,\qquad
+ L=\operatorname{Res}_{2,4;y}(\Omega,D)/\Lambda
+\]
+(up to an immaterial sign convention). To see this, take the norm of \(l^hN^h+d^hD^h=\Omega^h U\) against \(D^h\), expand by padded multiplicativity, and cancel the common factor \(\operatorname{Res}(l^h,U)\) in the universal coefficient ring. The division by \(\Lambda\) is polynomial before specialization: in the universal \(q\)'s, the irreducible \(\Lambda\) makes \(d,l\) share the finite root \(q_1/q_0\) over the fraction field of the quotient, hence also makes \(\Omega,D^h\) share it. Each \(q_i\) has old degree at most two. The leading \(y^2\) coefficient of \(\Omega\) is \(\Lambda\), of certified old degree four. Its two binary roots are bounded at old infinity; \(D\) has fixed-\(y\) old degree at most five. The numerator degree is at most \(4\cdot4+2\cdot5=26\), so \(L\) has degree at most twenty-two, and the exact leading coefficient check gives equality. The computation divides by \(\Lambda\) only at separated rational interpolation samples.
+
+We give the retention argument because deleting roots of either norm by proximity would be unsound. Work at any old prime over an algebraic closure of the coefficient field. Let \(v\) be its valuation and let the primitive binary roots of \(E\) be \(\alpha_r\), with content \(c\). At them put \(d_1=\min(v(U),v(Z^h))\) and \(d_2=\min(v(D^h),v(N^h))\). A generic linear combination of either pair has evaluation valuation equal to the corresponding minimum at every \(\alpha_r\). The polynomial \(E\) is quadratic in each pair, with integral binary multipliers at the displayed pads. The product formula, taken in both orientations against that linear combination, therefore gives
+\[
+ 3c+\sum d_1\ \ge 2v(\overline R),\qquad
+ 4c+\sum d_2\ \ge 2v(\overline R\,L).
+\]
+Indeed, for a pad-\(r\) pair, reduction modulo the generic combination leaves the square of the other component times an integral multiplier; the content of the combination spends \(10\) against \(2r\le10\). The degree-nine \(V\) is quadratic in the first pair. This alone gives \(v\operatorname{Res}(E,V)\ge 4v(\overline R)+3c\), with strict inequality relative to \(4v(\overline R)\) at any genuine common root with \(A\ne0\): for \(c=0\) a reducing primitive \(E\) root at the actual \(y\) contributes a positive residual valuation with \(d_1=0\).
+
+At a root of \(L\) use \(A V\) with its natural pad eleven. The identities \(B_h(y)=A\Omega(y)\) and \(b_hA+\ell_h Z=\Omega^h(Z,A)\) give at finite primitive roots
+\[
+ v(A V)\ \ge 2d_1+d_2 .
+\]
+For instance \(A V=C_n K_n^h(Z,A)B_h(y)+c_s f_n A(b_hA+\ell_h Z)\). At reducing infinity \(d_1=d_2=0\): \(h\ne0\) on \(L=0\), and the leading pair of \((D^h,N^h)\) is \(h(q_0,q_1)\); the latter cannot vanish simultaneously, by the sealed padded \(q_0,q_1\) resultant. Thus the same bound is valid there at pad eleven by integrality, without treating a pad-twelve reciprocal factor as a real constraint. It follows that
+\[
+ v\operatorname{Res}(E,A V)\ \ge 4v(\overline R)+2v(\overline R L)+c.
+\]
+Exactly \(\operatorname{Res}(E,A)=R^2 R_\infty\), by reducing the \(E\) pair modulo \(A\): then \((D,N)=Z(l,-d)\). Here \(R_\infty\) is the padded \((4,2)\) resultant of the endpoint at \((D,N)=(l,-d)\) and \(A\). The replay uses the endpoint before \(\beta_\tau\) normalization for the \(R_\infty\) check. Its weighted degree in \(a,y\) is at most twenty-one (before the resultant), so the old resultant cap is \(2\cdot21+4\cdot3-8=46\). All three padded \(L,R_\infty\) resultants separate on the actual sealed head, including complex old roots; thus the unnormalized \(R_\infty\), and consequently the normalized one, is a unit at \(L\). Since \(h\) is also a unit there, division gives
+\[
+ v\operatorname{Res}(E,V)\ \ge 4v(\overline R)+2v(L).
+\]
+It is strict for every genuine \(A D\ne0\) common root, including a simultaneous norm root: if \(c>0\) keep the displayed gain \(c\), and if \(c=0\) that reducing root has \(d_1=d_2=0\) but a positive residual valuation in \(A V\). This proves that the quotient by \(\overline R^4L^2\) is polynomial and still vanishes at every physical old parameter. The two graph-norm zero sets are never reasons to discard an old or first-clock box.
+
+### 3. Degree bound at old infinity and exact forbidden factors
+
+For weights give \(a,y\) weight one and the model indeterminate \(X\) weight zero. The old weights of \(A,Z,D,N\) are at most \(3,4,7,7\), respectively, and \(D,N\) have fixed-\(y\) old degree at most five. The weighted \(V\) cap is twenty-two, from
+\[
+ V=C_n(y)\{\Omega(y)K_n^h(Z,A)-K_n(y)\Omega^h(Z,A)\}
+     +2H_0 Q(y)\Omega^h(Z,A).
+\]
+The bracket factors by \(Z-yA\) of weight four; the remaining terms are old coefficients of weight at most seven times \(A,Z+yA,yZ\) of weights \(3,4,5\). The second summand has weight at most twenty-one, and the fixed-\(y\) old degree is at most eighteen.
+
+The \(E\) caps in \((a,y)\) weights are \((25,23,26)\) by \(\tau=1,a,b\). Indeed \((\deg n_n,\deg k_n)=(7,0),(5,0),(8,3)\) in this weighting, and the two side roles cancel their top term: the high parts have \(Q=-\tau Q_\tau\) and \(F_h^\tau=\tau B_h\), and the already checked normalization identity is \((\tau^2 n_n)_{\rm top}=(k_n C_n(y)(y+\tau))_{\rm top}\). This works before substituting \(D,N\), with them of weight seven. For the fixed-\(y\) caps, (1) gives right-side degrees at most \(19,18,21\): \(B_h,c_h\) have degree seven, \(\Delta_h(QF_h^\tau)\) at most \(14,15,15\), and \(\Delta_h(Q_\tau(X-y)(AX-Z))\) at most \(10,9,9\). Divide by \(y-\tau\) of old degrees \(0,1,1\) to get \(19,17,20\).
+
+Put \(a=1/t,y=Y/t\) and homogenize with the indicated weights at \(t=0\). At \(Y=0\), the fixed-\(y\) caps give \((t,Y)^4\) for \(V\) and \((t,Y)^6\) for \(E\). At each of the two nonzero roots of \(Y^2-2Y-4\), the highest part of \(Z\) is \(3Y(Y^2-2Y-4)\), and both leading normalized \(D,N\) vanish. The weighted \(E\) is quadratic in those two normalized inputs with integral multipliers, so has order at least two at each such centre. The top-weight \(V\) can only come from the \(yZ\) summand of the displayed bracket factorization, so has order at least one there. The mixed-depth binary resultant bound already used in `SDIRK16-OLD-TERMINAL-OFF-MASK.md` gives old-infinity gain \(4\cdot6+2+2=28\). It applies to the three distinct centres with depth one; the total centre orders fit the pads (\(6+2+2=10,\ 4+1+1=6\le9\)). Subtract also \(9\cdot10=90\) for the substitution in the \(y\) pads. Thus the raw old caps are \(10\cdot22+9(25,23,26)-90-28=(327,309,336)\).
+
+The remaining divisions below concern only **proved forbidden old parameters**, not guessed coincidences in the real cover. The replay checks the six auxiliary \(G_i,S_2,D_o,e\) factors against each other and the prior graph and integer-pole factors. Integer-pole valuations are paid independently, as follows.
+
+* At \(a_0=1,2,3\), the simple moving \(C_n\)-zero \(y_c(a)\) specializes respectively to \(3,2,1\). At the nine centres, the slope of \(C_n\), \(A,D\), the scaled endpoint coefficient \(\Delta_h(QF_h^\tau)\), and \(E_y\) all separate. On \(y_c\), both \(E,V\) have at least the order of \(H_0\); both gain one whenever \(Q_\tau(y_c)\) contains the coinciding old label (\(a_0=2,\tau\ne a\) or \(a_0=3,\tau\ne1\)). The simple primitive \(E\) root \(y_E\) therefore differs from \(y_c(a)\) by that order, paying the same order in \(V(y_E)\).
+* At \(a_0=1\) this order is in fact at least four, for all three \(\tau\). To see the fourth power, set \(P_2=(X-y)(X-z)\), \(G=\Delta_T(Q_\tau P_2)\), \(M_0=\Delta_T(Q_\tau B)\), \(\Phi=B G-M_0P_2\), and \(J_\tau=\Delta_T(QF^\tau)\). Then \(\Phi(\tau)=J_\tau\), and \(U_\tau=(J_\tau K-K(\tau)\Phi)/(X-\tau)\) is a polynomial, with the old and scalar graph denominators regular locally. Because \(\Phi(z)=B(z)G\), the published endpoint identity gives
+\[
+ B(z)(y-\tau)E_\tau+J_\tau[C(y)B(y)K(z)+f(y)B(z)]
+  =C(y)B(y)(z-\tau)U_\tau(z).
+\]
+On the simple local \(E=0\) root, \(C(y)\) has order at least three and \(z-\tau\) has order at least one: \(A(3)\ne0\) and \(Z(3)/A(3)=1\) at \(a=1\), where all three old labels specialize to one. The scale and \(J_\tau\) are units. This proves the extra order without any division by a response. In particular \(a-1\) already divides \(\overline R\); it is **not** a coprimality claim. At the simple primitive \(E\) root reducing to \(y=3\), \(A(3)\) is a unit, so \(d_1=0\). Its independently proved \(v(V)\ge4\) contributes four additional units to \(9c+\sum v(V)\), beyond the \(2\sum d_1\) paying \(\overline R^4\). The same argument pays the independent local orders at the other two integer centres, and \(L\) is a unit at all three. The total \((a-1,a-2,a-3)\) exponents are \((4,3,1),(4,2,2),(4,3,2)\).
+* For \(i\ne\tau\) the exact factor \(G_i\) of \(C_n(i)\) is a divisor of the projection. Here \(G_1=4a^2-7a+1,\ G_a=a^5-14a^4+60a^3-90a^2+45a-6,\ G_b=2a^3-14a^2+23a-9\). At every one of its complex old roots \(y=i\) makes \(C_n(y)=Q_\tau(y)=Q(y)=f_n(y)=0\), and hence \(E=V=0\). The previously proved no-old-\(C\)-zero theorem excludes these parameters for every \(\tau\) in this precise chart, with no second response divided there.
+* For \(\tau=1\) at \(S_2=0\), and for \(\tau=b\) at \(D_o=0\), the two rows share the whole degree-two \(\Omega\) on the specialized fibre. In (1) the second coefficient \(c_s/\beta_\tau\) then vanishes, and the \(V\) formula has \(c_s=0\). The two quadratics' leading coefficients, discriminants and \(\Omega(\tau)\) separate at every root of the corresponding old pole. All these old roots are real and simple: the \(S_2,D_o\) sign alternations at \(0,1,4\) and \(0,1,2,6\) certify their two and three roots, respectively. A two-dimensional specialized Sylvester corank contributes at least a square of the old factor. This pays \(S_2^2\) in the first role and \(D_o^2\) in the last.
+* In the last role \(\tau=b\), at \(e=0\) the normalized \(k_n=-e\) is zero. The exact identity \((y-b)n_n=-(3D_o)f_n(y)-k_n C_n(y)\) therefore identifies \(n_n\) with \(-3D_o f_n/(y-b)\) on this fibre, canceling the monic factor polynomially, not by division at a root. Explicit symbolic reductions give \(f_n(b)=0\), \(h f_n/(y-b)=([X^2]K_n)P/3\), and \(K_n(b/3)=0\), all modulo \(e\). Consequently \(E\) vanishes at both distinct roots of \(P\). At \(P=0\) one has \(A=-3h\ne0,\ Z=-p_0\), so \(z=b/3\); hence both terms of \(V\) vanish. The specialized \(P\) leading and discriminant are units modulo \(e\). This pays \(e^2\) by the same Sylvester corank argument.
+
+These factors are forbidden by regularity (distinct labels, \(D_oS_2eH_0\ne0\), and the prior old-\(C\) theorem). Their valuations add to the graph divisions by the preceding extra contribution at the integer centres, and by exact coprimalities and sealed \(L\) unit tests for the auxiliary factors. The retained \(a\)-polynomial caps are **215, 204, 216**; subtract \(4\deg\overline R+2\deg L=92\), the listed three integer-pole exponents, the appropriate \(G_i\)'s and the extra squares from the raw caps. The replay interpolates only these bounded univariate polynomials, using outward pivoted Sylvester determinants of size nineteen at separated rational samples. It does not expand a symbolic resultant or truncate any unresolved leading coefficient.
+
+### 4. Both genuine chronological third rows finish the certificate
+
+At \(V_z=0\) the paid old-null input \((X-y)\mathbf V\), of length at most three, has zero actual entries at its first two sites. The genuine strictly lower \(S-I\) sends it to a column zero at the literal third site, with polynomial model \(F=(J-I)((X-y)K)\) of degree at most four. Its first entry is also zero. The one-dimensional decoder kernel spanned by the actual terminal unit minus \(\mathcal E(R_T)\) gives a cross-comparison without dividing by a terminal model coefficient: at \(y\) the model mean is \(-V_y B_F(y)\), and at an unmasked old \(i\) it is \((1-u_i/K(i))F(i)\). Both multipliers being nonzero, the two zero entries yield
+\[
+ B_{R_T}(y)F(i)-p_X(y)R_T(i)=0 .
+\]
+Here \(B_F=p_X\), since \(B_f=0\), \(B_{XK}=-X\) and \(p_X=X+B_{J(XK)}\). This argument uses the actual order of the three early rows. It does not infer a second first-row calibration, and checks each literal \(i\ne\tau\) independently.
+
+For the replay let \(R^h=D^2R_0+DN R_1+N^2R_2\) in the exact sealed basis (these basis subscripts are unrelated to the graph norm \(R\)). The shared polynomial-normalized helper returns \(B_{R^h}^{\rm raw}=2H_0 F_s B_{R^h}\), with \(F_s=(a-1)^2 S_2 e\). Apply the entirely polynomial comparison
+\[
+ B_{R^h}^{\rm raw}(y)\,[(J-I)((X-y)K_n)](i)
+ -D_o H_0(a-1)^2 S_2\,P(y)\, R^h(i) .
+\]
+This is the genuine equation just multiplied by \(4D_o H_0 F_s D^2\); it never divides an interval by \(A,D,\Omega\) or by a possible old/terminal model zero.
+
+Use the full outward Bernstein real cover of each retained old polynomial and then a lifted \(y\)-polynomial with separated leading coefficient. On every first-clock box keep any joint possibility of \(E=V=0\); separate both actual-third comparisons on every retained box. No circle of near-collision or near-pole exclusions is used. The exact counts are
+\[
+\begin{array}{c|r|rrrr}
+ \tau&\text{old degree}&\text{old boxes}&\text{first boxes}&\text{joint boxes}&\text{actual-third cuts}\\ \hline
+ 1&215&73&418&73&146\\
+ a&204&74&424&74&148\\
+ b&216&86&532&86&172
+\end{array}
+\]
+All 466 third cuts separate by more than \(2^{-29}\). The small singular-\(A\) check above completes the whole scoped zero-second-response branch. No statement about the existence, uniqueness of taps, or feasibility of any of the remaining nonzero-response abscissae is made.
+
+### Replay
+
+Run `sdirk16-affine-linked-fresh-finite-clocks.py --zero-second-response` with the existing sibling providers. The `--zero-second-response-guards` option runs the singular \(A\), symbolic division, complex graph-norm and local unit checks. Options `--zero-second-response-1`, `--zero-second-response-a`, and `--zero-second-response-b` reproduce the three exact real covers individually. The original options and default are unchanged. All modes share one sealed head; there are no saved numerical boxes or unrestricted or Lean claim.

@@ -4,7 +4,8 @@ assert __debug__
 from pathlib import Path
 from runpy import run_path
 provider=Path(__file__).resolve().with_name("sdirk16-affine-linked-terminal-one-old-a-exclusion.py")
-u,_,Ball,link=run_path(str(provider))["setup"](3584)
+model_provider=run_path(str(provider))
+u,_,Ball,link=model_provider["setup"](3584)
 one,zero,sep,margin,peval,hull,M,mu,add,mul,sub,scale,quo,cover,tighten=(
  u[k]for k in("one","zero","sep","margin","peval","hull","M","mu","add","mul","sub","scale","quo","cover","tighten"))
 def syl(A,B):
@@ -590,10 +591,275 @@ def guard_reflected_X_zero():
     assert counts==[(29,87,29),(19,57,19),(30,90,30)]
     print("All 156 literal old third comparisons separate (>2^-19).",flush=True)
 
+
+def hx_graph(a):
+    e=4*a**3-24*a*a+39*a-17;h=3*a-5;p0=4*a**3-18*a*a+26*a-12
+    P=[p0,-2*h*(a+1),h]
+    A=sub(P,[3*(e+h)])
+    Z=sub(mul([2*one,one],P),[p0,4*e])
+    Q=hull([one,a,2*a-one])
+    q0,q1,q2,q3=[M([zero]*i+Q)for i in range(4)]
+    d,ell,c=[q2,-q1],[-q1,q0],[q3,-q2]
+    D=add(mul(d,A),mul(ell,Z));N=sub(mul(c,A),mul(d,Z))
+    Om=add(mul(d,d),mul(ell,c))
+    Lam=q1*q1-q0*q2
+    return A,Z,Q,d,ell,c,D,N,Om,Lam
+
+def hx_E_infty(a,j):
+    old,Q,Kn,Cn,_,H,_=za_model(a)
+    tau=old[j]
+    A,Z,_,d,ell,c,D,N,Om,Lam=hx_graph(a)
+    Qt=hull(old[:j]+old[j+1:])
+    q0,q1,q2,q3=[M([zero]*i+Q)for i in range(4)]
+    def oneE(y):
+        Dt,Nt=peval(ell,y),-peval(d,y)
+        bb=Dt*q2-Nt*q1;ll=Nt*q0-Dt*q1;cc=Dt*q3-Nt*q2
+        B=[bb,ll];F=add([-cc,bb],scale(B,tau))
+        C_y=peval(Cn,y); n=C_y*(Kn[1]+(y+tau)*Kn[2])-2*H*peval(Qt,y)
+        P=add(scale(mul(Q,F),n),scale(mul(Qt,add(F,mul([y,-one],B))),peval(Kn,tau)*C_y))
+        return M(mul([-Nt,Dt],mu(P)))
+    return prefix_syl(itp(4,oneE),A)
+
+
+def za_model(a):
+    data=model_provider["old_polys"](a,u)
+    return [one,a,data[0]],data[11],data[13],data[15],mu(data[13]),data[4],data[14]
+
+def za_polynomials(a,j,kb):
+    A,Z,Q,d,l,c,D,N,Om,Lam=hx_graph(a)
+    old,_,Kn,Cn,fn,H,cs=za_model(a)
+    tau=old[j];Qt=hull(old[:j]+old[j+1:])
+    _,_,data=kb
+    nt_s,kt_s=data[j]
+    nt=[sum(q*a**r for (iy,r),q in nt_s if iy==I)for I in range(3)]
+    kt=sum(q*a**r for (r,),q in kt_s)
+    q0,q1,q2,q3=[M([zero]*i+Q)for i in range(4)]
+    cache={}
+    def pair(y):
+        assert y.lo==y.hi
+        n=y.lo
+        if n in cache:return cache[n]
+        a0,z0=peval(A,y),peval(Z,y)
+        dh,nh=peval(D,y),peval(N,y)
+        cy=peval(Cn,y);fy=peval(fn,y)
+        VV=cy*peval(Om,y)*(Kn[0]*a0*a0+Kn[1]*a0*z0+Kn[2]*z0*z0)+cs*fy*(Om[0]*a0*a0+Om[1]*a0*z0+Om[2]*z0*z0)
+        Bh=[dh*q2-nh*q1,nh*q0-dh*q1]
+        F=add([nh*q2-dh*q3,Bh[0]],scale(Bh,tau))
+        G=add(scale(mul(Q,F),peval(nt,y-a-1)),scale(mul(Qt,add(F,mul([y,-one],Bh))),kt*cy))
+        EE=M(mul([-nh,dh],mu(G)))
+        cache[n]=EE,VV
+        return cache[n]
+    return itp(10,lambda x:pair(x)[0]),itp(9,lambda x:pair(x)[1]),(A,Z,D,N,Om)
+def za_denom(a):
+    h=3*a-5
+    c3=a**3-3*a*a-6*a+14
+    q5=32*a**5-352*a**4+1456*a**3-2960*a*a+3015*a-1239
+    R1=-4*h*h*(a-1)*c3*q5
+    _,_,_,_,_,_,D,_,Om,Lam=hx_graph(a)
+    K=prefix_syl(Om,D)/sep(Lam)
+    return sep(R1)**4*sep(K)**2
+
+def za_third(a,y,j,Ydata):
+    A,Z,D,N,_=Ydata
+    dh,nh=peval(D,y),peval(N,y)
+    R=add(scale(u["R0"],dh**2),scale(u["R1"],dh*nh),scale(u["R2"],nh**2))
+    data=model_provider["old_polys"](a,u)
+    b,D_o,S,e,H=data[:5];h=3*a-5;k=data[13]
+    P=h*(y*y-2*(a+1)*y)+4*a**3-18*a*a+26*a-12
+    B,_,_=model_provider["old_model"](a,u,R,data)
+    W=mu(mul([-y,one],k))
+    sc=D_o*H*(a-1)**2*S*P
+    return [peval(B,y)*peval(W,x)-sc*peval(R,x)for n,x in enumerate((one,a,b))if n!=j]
+def za_poles(a,j):
+    m2=2 if j==1 else 3
+    m3=1 if j==0 else 2
+    G=(4*a*a-7*a+1,
+       a**5-14*a**4+60*a**3-90*a*a+45*a-6,
+       2*a**3-14*a*a+23*a-9)
+    S=a*a-4*a+2
+    D=a**3-7*a*a+10*a-2
+    e=4*a**3-24*a*a+39*a-17
+    cal=G[(j+1)%3]*G[(j+2)%3]
+    more=(S*S,one,(D*e)**2)[j]
+    return (3*a-5)**4*(a-1)**4*(a-2)**m2*(a-3)**m3*cal*more
+def za_cover(P):
+    return [tighten(P,B)or B for B in cover(P,100)]
+def za_project(j,kb):
+    def sample(a):
+        E,V,_=za_polynomials(a,j,kb)
+        F=za_denom(a)*sep(za_poles(a,j))
+        return syl(E,V)/F
+    cap=(215,204,216)[j]
+    P=itp(cap,sample)
+    lp=margin(P[-1])
+    assert lp>Ball.unit//(1<<34)
+    b=za_cover(P)
+    cuts=[]; ycount=0; matches=0
+    for a in b:
+        E,V,data=za_polynomials(a,j,kb)
+        H=next((P for P in (E,V) if margin(P[-1])),None)
+        if not H:
+            raise AssertionError(('no leading',a.bounds()))
+        ys=za_cover(H);ycount+=len(ys)
+        for y in ys:
+            if margin(peval(E,y)) or margin(peval(V,y)):continue
+            matches+=1
+            L=za_third(a,y,j,data)
+            assert len(L)==2
+            cuts.extend(map(margin,L))
+    counts=(len(b),ycount,matches,len(cuts))
+    assert counts==[(73,418,73,146),(74,424,74,148),(86,532,86,172)][j]
+    assert min(cuts)>Ball.unit//(1<<29)
+    print("V_z=0:",("tau=1","tau=a","tau=b")[j],"degree",cap,
+          "old/first/joint/cuts",counts,"min bound exponent",min(cuts).bit_length()-1-Ball.bits,flush=True)
+
+def za_symbolic_units():
+    from sympy import Poly, expand, rem, resultant, symbols
+    a,y=symbols("a y")
+    tau=(1,a,2*a-1)
+    S=a*a-4*a+2;D=a**3-7*a*a+10*a-2
+    e=4*a**3-24*a*a+39*a-17;h=3*a-5
+    H=(a-3)*(a-2)**2*(a-1)**3; P=h*(y*y-2*(a+1)*y)+4*a**3-18*a*a+26*a-12
+    A=P-3*(e+h); Z=expand((y+2)*P-4*e*y-(e+h*(2*a-1)))
+    Kn=Poly(D*(-2+4*y-y*y)-2*h*(y-1)*(y-a),y)
+    fn=expand(sum(c*y**(i+1)/(i+1) for (i,),c in Kn.terms())-Kn.as_expr())
+    h0=Kn.nth(2)-3*D
+    cs=3*S*D
+    Cn=cs+3*S*Kn.nth(1)/2+S*h0+h0+(S*Kn.nth(2)-h0)*y
+    Q=(y-1)*(y-a)*(y-(2*a-1))
+    assert expand(Cn*Kn.as_expr()+cs*fn-2*H*Q)==0
+    assert [expand(Kn.as_expr().subs(y,x)) for x in tau]==[expand(D),expand(-D*S),expand(-e*S)]
+    G=(4*a*a-7*a+1,a**5-14*a**4+60*a**3-90*a*a+45*a-6,2*a**3-14*a*a+23*a-9)
+    for i,x,g,t in zip(range(3),tau,G,((a-3)*S,2-a,-D)):
+        assert expand(Cn.subs(y,x)-t*g)==0
+    c3=a**3-3*a*a-6*a+14;q5=32*a**5-352*a**4+1456*a**3-2960*a*a+3015*a-1239
+    R1=-4*h*h*(a-1)*c3*q5
+    assert expand(resultant(Z,A,y)-R1)==0
+    forbidden=(G[0],G[1],G[2],S,D,e)
+    prev=h*R1*H
+    for F in forbidden:
+        f=Poly(F,a)
+        assert f.gcd(f.diff()).degree()==0 and f.gcd(Poly(prev,a)).degree()==0
+        prev*=F
+    b=tau[2]
+    assert rem(Kn.as_expr().subs(y,b/3),e,a)==0
+    Qf=Poly(fn-fn.subs(y,b),y).exquo(Poly(y-b,y)).as_expr()
+    assert rem(fn.subs(y,b),e,a)==0
+    assert rem(h*Qf-Kn.nth(2)*P/3,e,a)==0
+    assert Poly(resultant(P,Poly(P,y).diff().as_expr(),y),a).gcd(Poly(e,a)).degree()==0
+    assert Poly(Kn.nth(2)*h,a).gcd(Poly(e,a)).degree()==0
+    return [[int(c)*one for c in reversed(Poly(f,a).all_coeffs())]for f in forbidden]
+
+def za_shared_guards(kb):
+    G1,Ga,Gb,S,D,e=za_symbolic_units()
+    def q(a,j):
+        return M([zero]*j+hx_graph(a)[2])
+    q0,q1=(itp(2,lambda a:q(a,j))for j in range(2))
+    # Include degree-two padding, so this also separates simultaneous infinity.
+    sep(syl(q0,q1))
+    lam=itp(4,lambda a:hx_graph(a)[9])
+    sep(lam[-1])
+    K=itp(22,lambda a:prefix_syl(hx_graph(a)[8],hx_graph(a)[6])/sep(hx_graph(a)[9]))
+    sep(K[-1])
+    for a in (one,2*one,3*one,5*one/3):
+        sep(peval(K,a))
+    for F in (G1,Ga,Gb,S,D,e):
+        sep(syl(F,K))
+    kmargins=[]
+    for j in range(3):
+        R=itp(46,lambda a:hx_E_infty(a,j))
+        q=margin(syl(K,R))
+        assert q
+        kmargins.append(q.bit_length()-1-Ball.bits)
+    for F,j,k in ((S,0,2),(D,2,3)):
+        B=root(F)
+        assert len(B)==k
+        for a in B:
+            *_,Om,_=hx_graph(a)
+            sep(Om[-1])
+            sep(Om[1]*Om[1]-4*Om[0]*Om[2])
+            sep(peval(Om,(one,a,2*a-one)[j]))
+    hmargins=[]
+    for o,Y in ((1,3),(2,2),(3,1)):
+        a,y=o*one,Y*one
+        old,Q,Kn,Cn,f,H,cs=za_model(a)
+        assert peval(Cn,y).lo==peval(Cn,y).hi==0
+        hmargins.append(margin(Cn[1]))
+        q0,q1,q2,q3=[M([zero]*i+Q)for i in range(4)]
+        for j in range(3):
+            E,V,(A,Z,D,N,Om)=za_polynomials(a,j,kb)
+            da,na=peval(D,y),peval(N,y)
+            Jm=M(mul([-na,da],mu(mul(Q,add([na*q2-da*q3,da*q2-na*q1],
+                   scale([da*q2-na*q1,na*q0-da*q1],old[j]))))))
+            dE=peval([k*c for k,c in enumerate(E)if k],y)
+            hmargins.extend(map(margin,(peval(A,y),da,Jm,dE)))
+    assert len(hmargins)==39 and min(hmargins)
+    assert min(kmargins)>=-237
+    print("Graph units: K degree 22, six pole norms, three E-infinity norms >2^-238,"
+          " five Omega degree/simple/site guards, nine simple H0 centres.",flush=True)
+
+def exact_old_director():
+    from sympy import Poly, gcd, resultant, symbols
+    a,y=symbols("a y")
+    e=4*a**3-24*a*a+39*a-17;h=3*a-5;p=4*a**3-18*a*a+26*a-12
+    A=h*(y*y-2*(a+1)*y)+p-3*(e+h)
+    b1=e-3*h;b0=p-6*(e+h)
+    x=a**3-3*a*a-6*a+14
+    z=32*a**5-352*a**4+1456*a**3-2960*a*a+3015*a-1239
+    assert Poly(gcd(b1,b0),a).degree()==0
+    assert Poly(resultant(A,b1*y+b0,y)+4*(a-1)*x*z,a).is_zero
+    return [[int(w)*one for w in reversed(Poly(q,a).all_coeffs())]for q in (x,z)]
+
+def guard_singular_HX_director():
+    history=[];cuts=[]
+    for P in exact_old_director():
+        az=root(P)
+        boxes=0
+        for a in az:
+            e=4*a**3-24*a*a+39*a-17;h=3*a-5;p=4*a**3-18*a*a+26*a-12
+            y=-(p-6*(e+h))/sep(e-3*h)
+            once=rows_fixed(a)
+            Q=hull([one,a,2*a-one])
+            q0,q1,q2,q3=[M([zero]*j+Q)for j in range(4)]
+            k,c=u["ap"]["old_data"](a);f=mu(k)
+            cy=peval(c,y);fy=peval(f,y)
+            def num(T):
+                b0=q2-T*q1;ell=T*q0-q1;cc=q3-T*q2
+                D=b0+ell*y;Z=cc-y*b0
+                return cy*(k[0]*D*D+k[1]*D*Z+k[2]*Z*Z)+fy*(b0*b0+ell*cc)
+            N=itp(2,num)
+            for tau in range(3):
+                E,_,_=once(y,tau)
+                F=E if margin(E[-1])else N
+                vals=root(F)
+                boxes+=len(vals)
+                for T in vals:
+                    cuts.append(max(margin(peval(F,T))for F in (E,N)))
+        history.append((len(az),boxes))
+    assert history==[(3,4),(3,4)] and len(cuts)==8 and min(cuts)>Ball.unit//(1<<15)
+    print("Singular H_X director in V_z=0: six old boxes, all eight terminal cuts >2^-15.",flush=True)
+
+ZERO_SECOND_RESPONSE_MODES=("--zero-second-response","--zero-second-response-guards",
+                            "--zero-second-response-1","--zero-second-response-a",
+                            "--zero-second-response-b")
+
+def guard_zero_second_response(mode):
+    kb=x_reflect_seed()
+    if mode in ZERO_SECOND_RESPONSE_MODES[:2]:
+        guard_singular_HX_director()
+        za_shared_guards(kb)
+    roles=(range(3) if mode==ZERO_SECOND_RESPONSE_MODES[0] else ()
+           if mode==ZERO_SECOND_RESPONSE_MODES[1] else (ZERO_SECOND_RESPONSE_MODES.index(mode)-2,))
+    for j in roles:
+        za_project(j,kb)
+
 if __name__=="__main__":
     from sys import argv
-    assert argv[1:] in ([],["--singular-prefix"],["--c-zero-fibres"],["--zero-X-row"])
-    if argv[1:]==["--zero-X-row"]:
+    mode=argv[1:]
+    assert mode in ([],["--singular-prefix"],["--c-zero-fibres"],["--zero-X-row"], *([v]for v in ZERO_SECOND_RESPONSE_MODES))
+    if mode and mode[0] in ZERO_SECOND_RESPONSE_MODES:
+        guard_zero_second_response(mode[0])
+    elif mode==["--zero-X-row"]:
         guard_reflected_X_zero()
     elif argv[1:]==["--c-zero-fibres"]:
         guard_old_C_zeros()

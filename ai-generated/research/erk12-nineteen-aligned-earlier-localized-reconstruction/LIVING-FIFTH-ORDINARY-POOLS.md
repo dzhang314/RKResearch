@@ -3171,14 +3171,11 @@ localized invariant-third two-head living-fifth chart,
 protected first thirteen physical reads. Keep the genuine
 \(\sigma\in L_3\) (hence \(\sigma E_8=0\)) at its raw nonunit
 latest support \(p\), \(h_p\sigma_p\ne0\), as in the original
-weighted-head chart. For \(N=11\), an escaping
-terminal is impossible without raw spill (either scoring);
-it is also impossible with raw spill if unscored. For an
-unscored contained terminal, no-spill cases and the two-proper
-mask case are impossible. The unscored contained true-spill
-case with a zero common root and one proper common root, the
-remaining scored cases, and the unrestricted ERK12 interval
-are not settled here.
+weighted-head chart. For \(N=11\), a terminal escape
+without raw spill is impossible under either scoring flag,
+and all unscored cases (either terminal status, with or
+without true spill) are impossible. The remaining scored
+cases and the unrestricted ERK12 interval are separate.
 
 The genuine comparison leaves thirteen nonendpoint reads.
 Each nonzero pool except a scored \(H_0\) needs a distinct
@@ -3513,6 +3510,139 @@ the no-spill subcase only; it does not assume that
 a genuine contained raw spill would share its
 early \(E_6\) duplicate-read guard.
 
+### Unscored contained terminal with a true spill: a Green mask
+
+It remains to treat the actual raw sixth spill \(g\) at a single
+clock \(\alpha\), with the marker still contained. Its spare
+and the proper mask spare leave no unused active raw root.
+Thus \(S\propto X(X-c)\) in this last case. Use
+\(\Phi=D_5/(X-c)\), \(L=S/[X(X-c)]\) constant,
+\(\phi=\Phi(c)/L\ne0\), and \(Y=I-C\).
+
+**True gauge.** Subtract actual \(u_1,u_w\in U\) to clear
+the \(U\)-pivot reads of \(1,w\). Write
+\(\widehat\epsilon=1-u_1,\widehat w=w-u_w\), and
+\(\epsilon,w\) for their retained reads. The actual local
+products \(u_1^2,u_1,u_1\widehat w\) are paid by \(hE_9=0\)
+and \(\sigma E_8=0\); locality follows from invariant \(U\).
+Since \(\eta_p=0\), on each fibre the original gauge gives
+\(\sum k\epsilon^2=\sum k\epsilon,\ \sum k\epsilon w=\sum kw\)
+in the retained \(\eta\)-weights \(k\), before any seed rescale.
+In particular on a sole retained active raw,
+\(k(\epsilon-1)w=0\) since living seeds are one.
+
+The actual grade-four column
+\(\widehat\delta=\Phi(C)\widehat\epsilon-L\widehat w\)
+has scalar model \(\Phi\) (the invariant \(U\)-part remains pure).
+It and \(C\widehat\delta\) clear the \(U\) pivots and are
+reconstructed by the genuine same-clock \(\sigma\) cut.
+Thus the living reads of the true \(AC\widehat\delta\) are
+\(B_*C\delta\) for retained \(\delta=\epsilon\Phi-Lw\).
+The contained marker gives \(\epsilon T=wS\) off literal
+terminal, so \(\delta\) is supported at numerical \(0,c\)
+and literal terminal.
+
+At \(c\), the true divided moments give
+\(G_c=\phi H_c,\ J_{h,c}=\phi^2H_c\). There is exactly one
+living ordinary mask read \(m\) with \(w_m=0\).
+If \(c\) is raw-active, \(P(c)=0\) gives living head zero;
+the mandatory raw carrier and the mask spare leave one
+living mask site and one retained raw, or two raws if the
+spill is at \(c\). Here \(H_c\ne0\) by the unused-root debit.
+If \(c\) is raw-inactive, only an uncharged spill raw can
+remain there. With \(H_c=0\) the sole living read is the mask.
+With \(H_c\ne0\), there are two living reads; both cannot
+be active since the signed first/square moments would make
+both fit \(w=\phi\), leaving no mask. One fits, the other
+is inactive and has head zero. These counts allow zero raw
+weights; in particular the mask is not identified by any
+sign of \(b\).
+
+At numerical zero, the ordinary mask can read only at
+literal origin. Any other living zero is a sole required
+carrier for \(H_0\ne0\), not an extra site (the spill is raw).
+There is then no active anchored raw zero. If \(P(0)=0\),
+all living heads there would vanish, contrary to
+\(LG_0=\Phi(0)H_0\ne0\). Hence \(P(0)\ne0\) and
+\(\eta_1=0\); that living zero carries the whole pool and
+fits the divided relation. Extra raw zero reads, if any,
+do not contribute ordinary weight.
+
+**Green identity.** Ordinary order twelve pays the true
+grade \(5+6\) product
+\[
+ b[(Y\widehat\delta)\odot A(C\widehat\delta)]
+  =\int_0^1(1-x)\Phi(x)\int_0^x s\Phi(s)\,ds\,dx>0 .
+\]
+Indeed twice the scalar integral is \(\int_0^1\Phi W\), where
+\(W(x)=\int_0^1\min(x,s)(1-\max(x,s))\Phi(s)\,ds\).
+Here \(-W''=\Phi,\ W(0)=W(1)=0\), so it is
+\(\int_0^1(W')^2>0\), independent of all physical weight
+signs. Terminal is killed by \(Y\); at literal origin the
+strict advance is zero. On input, \(C\delta\) kills the
+entire zero fibre, and literal terminal is later than \(m\).
+Thus the positive actual value is
+\(b_m(1-c)\Phi(c)(B_*C\delta)_m\); it requires an earlier
+raw \(c\)-read with nonzero \(\delta\) feeding \(m\).
+If \(\alpha\ne c\), a sole active raw there has
+\(w=J_{h,c}/G_c=\phi\), then \(\epsilon=1\) by the mixed
+test, so fits; on a raw-inactive fibre there is no
+retained raw at \(c\). Consequently \(\alpha=c\).
+
+**First repeat.** The measured compared \(E_6\) is
+\(\epsilon\mathcal P_6+w\mathcal P_2+\mathbb Rg\), with
+\(g\) on the \(c\)-raws only. At any other clock a zero
+seed/head gives zero read, and zero-clock head zero is
+proportional to literal origin. An invisible \(c\)-raw
+(\(\epsilon=w=0\)) is impossible too: if there is another
+raw, it supplies all of \(G_c,J_{h,c}\) and thus has
+\(w=\phi,\epsilon=1\); otherwise the invisible raw is sole.
+All raw mask residuals would vanish, contradicting Green.
+
+An early first repeated unit-seeded pair at \(c\) cannot
+have equal heads. For two raws with equal normalized
+head \(\omega\), \(J_{h,c}=\omega G_c\) by the signed
+\(\epsilon^2=\epsilon\) equation, hence \(\omega=\phi\)
+and both residuals vanish. A raw with the same head as
+a fitted living read likewise fits. The two living reads
+when present are unlike. Finally a raw \(r\) of head zero
+paired with the clean \(m\) is the only nonzero raw
+mask read: any other active raw supplies all of
+\(G_c,J_{h,c}\) and fits by the mixed test. Green then
+forces \(r<m\) and \(B_{*,mr}\ne0\). But the two receiver
+seeds normalize to one, and equal heads give equal
+actual scalar advances through degree four. Interpolate
+on their preceding distinct seeded clocks; \(r\) is the
+sole prior \(c\)-donor, so \(B_{*,mr}=0\). Another
+\(c\)-peer would be the fitted unit-seeded read, hence
+already an earlier unlike repeat. This checks the
+first-two nonsilent case with interposed silent donors
+as well as the first four physical reads. Nonzero raw
+seeds are normalized only after these gauge tests.
+
+Apply the same scalar-silent first-four gate as in the
+unscored twelve-pool proof. An unlike nonsilent repeat
+before fourth fails the paid paired primitive; equal
+heads have just been checked on the only possible
+nonzero repeated fibre \(c\). The two affine tests
+exclude earlier head-bearing silent reads, and the
+fourth Radau case uses its two true primitive errors.
+After three regulars the fourth numerical-zero test
+uses \(L_b(0)\ne0\). If the fourth is a nonzero-clock
+zero seed with nonzero head, the actual marker forces its
+clock to be \(c\); the common-root determinant then
+forces the **golden first three** with third label \(c\).
+Otherwise the actual ordinary four-read gate forces the
+golden unlike repeat there. In either case the first
+two unit-seeded regulars \(a,b\) are off the common
+roots and fit the same constant \(L\) for \(\Phi\).
+The golden ratio gives the identical proportional
+remainders of \(D_5(cX)\) and \((X-1)p_*(X)\) modulo
+\(X^2-X+1/5\) from the unscored twelve-pool argument.
+Its exact residues \(32,53,28,44,17\bmod113\) exclude
+this last case. No grade-seven decay or grade-ten
+adjoint identity is used.
+
 **Scoped census consequence.** The ten actual tests
 \(hC^j\mathbf1=0\) for \(0\le j\le9\) imply that either
 all ordinary \(h\)-pools vanish or \(N\ge11\); vanishing
@@ -3524,11 +3654,8 @@ without a scored or terminal-status premise, and excludes
 \(N=0\). The ordinary debit gives \(N\le13\), with
 \(N=13\) necessarily scored. The tracked thirteen- and
 twelve-pool exits then leave exactly \(N=11\) in any
-surviving tableau of this chart. In particular, terminal
-escape without a raw spill, and unscored terminal escape
-with or without spill, are excluded in the **whole stated
-chart**. An unscored survivor would need a contained
-terminal with a genuine raw spill and the zero-plus-proper
-mask. Scored contained-terminal and scored escaping true-
-spill cases at eleven pools remain open here. No claim is
-made about the unrestricted real ERK12 interval.
+surviving tableau of this chart. Any survivor must therefore have a scored origin, and
+an escaping terminal requires a true raw sixth spill. Scored contained-terminal
+and scored escaping true-spill cases at eleven pools remain
+open here. No claim is made about the unrestricted real
+ERK12 interval.

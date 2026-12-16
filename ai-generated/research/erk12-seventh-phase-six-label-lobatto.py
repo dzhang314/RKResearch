@@ -926,6 +926,57 @@ if '--two-escape-proper-sole-local-repeat' in _host_args:
     two_escape_proper_sole_local_repeat()
 
 
+def _proper_double_anchor_norm(mod,P0):
+    """One padded half-root test in the monic reflected fifth-read algebra."""
+    from functools import lru_cache
+    from sympy import Poly
+    p=mod.get_modulus()
+    t=mod.gens[0]
+    pp=lambda a:Poly(sum(x*t**i for i,x in enumerate(a)),t,modulus=p)
+    assert mod.degree()==3 and mod.LC()==1 and len(P0)<=6 and not P0[0]%p
+    zero,one,xi=pp([0]),pp([1]),pp([1,-1])
+
+    def M(x,y):
+        return (x*y).rem(mod)
+
+    def E(cs):
+        ans=zero
+        for c in cs[::-1]:
+            ans=M(ans,xi)+pp([c])
+        return ans
+
+    px=E(P0)
+    den=M(xi,px)
+    assert den.gcd(mod).degree()==0
+    nu=pp([pow(int(P0[1])%p,-1,p)])
+    F0=[0,-1,20,-120,300,-330,132]
+    mu=M(-E(F0)-M(nu,px),den.invert(mod))
+    num=[pp([x])for x in F0]
+    for i,z in enumerate(P0):
+        num[i]=num[i]+M(pp([z]),nu)
+        num[i+1]=num[i+1]+M(pp([z]),mu)
+    q=num[1:]
+    for i in range(len(q)-1,0,-1):
+        q[i-1]=q[i-1]+M(xi,q[i])
+    assert num[0]+M(xi,q[0])==zero and q[:2]==[zero,zero]
+    f=[M(pp([j]),q[j])for j in range(2,6)]
+    g=[M(pp([2**i]),v)for i,v in enumerate(f)]
+    mat=[[zero]*i+v[::-1]+[zero]*(2-i) for v in (f,g) for i in range(3)]
+
+    @lru_cache(None)
+    def det(mask):
+        if not mask:
+            return one
+        row=6-mask.bit_count()
+        kept=[j for j in range(6) if mask>>j&1]
+        return sum(((-1)**i*M(mat[row][j],det(mask^(1<<j)))
+                    for i,j in enumerate(kept)),zero).rem(mod)
+
+    U=det(63)
+    assert U.gcd(mod).degree()==0
+    return int(mod.resultant(U))%p
+
+
 def two_escape_proper_sole_local_distinct():
     """Exact tail recovery and the double-anchor root pair in the measured proper phase."""
     from itertools import permutations,combinations
@@ -1033,7 +1084,6 @@ def two_escape_proper_sole_local_distinct():
      vals=lambda z:ev(T,z)*ev(C,z)%p
      return vals(b),vals(1),prod(vals(g) for g in RR)%p
 
-    from functools import lru_cache
     from sympy import Poly, symbols
 
     def reflected(P):
@@ -1059,42 +1109,7 @@ def two_escape_proper_sole_local_distinct():
         value=lambda x:Bdens(x,a)*ev(P,x)*iv((1-x)**2*Dp(x))%p
         B3=interp(RR[:4],value)
         assert ev(B3,RR[4])==value(RR[4]) and B3[-1]
-        mod=pp(B3).monic()
-        zero,one,xi=pp([0]),pp([1]),pp([1,-1])
-        def M(x,y):return (x*y).rem(mod)
-        def E(cs):
-         ans=zero
-         for c in cs[::-1]:
-          ans=M(ans,xi)+pp([c])
-         return ans
-        px=E(P0)
-        den=M(xi,px)
-        assert den.gcd(mod).degree()==0
-        nu=pp([iv(P0[1])])
-        F0=[0]+D
-        mu=M(-E(F0)-M(nu,px),den.invert(mod))
-        num=[pp([x])for x in F0]
-        for i,z in enumerate(P0):
-         num[i]=num[i]+M(pp([z]),nu)
-         num[i+1]=num[i+1]+M(pp([z]),mu)
-        q=num[1:]
-        for i in range(len(q)-1,0,-1):
-         q[i-1]=q[i-1]+M(xi,q[i])
-        assert num[0]+M(xi,q[0])==zero and q[:2]==[zero,zero]
-        f=[M(pp([j]),q[j])for j in range(2,6)]
-        g=[M(pp([2**i]),v)for i,v in enumerate(f)]
-        matrix=[[zero]*i+cs[::-1]+[zero]*(2-i) for cs in (f,g) for i in range(3)]
-        @lru_cache(None)
-        def det(mask):
-         if not mask:
-          return one
-         row=6-mask.bit_count()
-         kept=[j for j in range(6) if mask>>j&1]
-         return sum((M(matrix[row][j],det(mask^(1<<j)))*(-1)**i
-                        for i,j in enumerate(kept)),zero).rem(mod)
-        U=det(63)
-        assert U.gcd(mod).degree()==0
-        vals.append(int(mod.resultant(U))%p)
+        vals.append(_proper_double_anchor_norm(pp(B3).monic(),P0))
       out.extend((len(vals),prod(vals)%p))
      assert out==[20,694,30,525]
      print("proper distinct double-anchor p1277:",*out)
@@ -1106,6 +1121,182 @@ def two_escape_proper_sole_local_distinct():
 
 if '--two-escape-proper-sole-local-distinct' in _host_args:
     two_escape_proper_sole_local_distinct()
+
+def two_escape_proper_two_local_early():
+    """Five marked critical-onset norms and the shared mod-five occupancy."""
+    from math import prod
+    from sympy import (
+        Matrix, Poly, Rational, cancel, diff, expand, gcd, integrate,
+        resultant, symbols,
+    )
+
+    x, r = symbols("X r")
+    G = -24*x**5+(30*r+45)*x**4-(60*r+20)*x**3+30*r*x**2
+    H = integrate(G, x)
+    k = r**3*(6*r*r-15*r+10)
+    L = 18*r**3-39*r*r+25*r-3
+    half = Rational(1, 2)
+    alpha = r*(r-1)*(6*r-5)/(6*r*r-15*r+10)
+    beta = -r*(4*r-5)/(6*r*r-15*r+10)
+    A = -12*r*r+18*r-4
+    B = 18*r**3-21*r*r-4*r+5
+    C = -18*r**3+33*r*r-15*r
+    theta = H-(alpha+beta*x)*G
+    assert cancel(theta-10*x*x*(x-1)*(x-r)*(A*x*x+B*x+C)/(6*r*r-15*r+10)) == 0
+    assert expand((A*x*x+B*x+C).subs(x, half)+L/2) == 0
+    assert diff(G,x).expand() == (-60*x*(2*x-1)*(x-1)*(x-r)).expand()
+    det = Matrix([[G.subs(x,t),(x*G).subs(x,t),H.subs(x,t)]
+                  for t in (1,r,half)]).det()
+    assert expand(det+5*r**3*(r-1)*(2*r-1)*L/16) == 0
+    assert gcd(resultant(cancel(G/x**2),cancel(H/x**3),x),L) == 1
+
+    p = 181
+    pp = lambda f: Poly(f,r,modulus=p)
+    D5 = lambda x: 132*x**5-330*x**4+300*x**3-120*x*x+20*x-1
+    D5p = lambda x: 660*x**4-1320*x**3+900*x*x-240*x+20
+    proper = [v for v in range(p) if D5(v)%p == 0]
+    assert 132%p and proper == [52,81,91,101,130]
+    assert all(v not in (0,1) and D5p(v)%p for v in proper)
+    D = pp(L)
+    assert D.degree() == 3
+    D = D.monic()
+    assert pp(A).gcd(D).degree() == pp(2*C).gcd(D).degree() == 0
+    star = (pp(2*C)*pp(A).invert(D)).rem(D)
+    starinv = star.invert(D)
+
+    def F0(t):
+        f = pp(0)
+        for c in (132,-330,300,-120,20,-1,0):
+            f = (f*t+c).rem(D)
+        return f
+
+    critical = []
+    for d in proper:
+        z = (d*starinv).rem(D)
+        rz = (pp(r)*z).rem(D)
+        Hpair = ((z-d)*F0(rz)-pp(k)*(rz-d)*F0(z)).rem(D)
+        critical.append(int(D.resultant(Hpair))%p)
+    assert critical == [3,173,114,4,78] and prod(critical)%p == 145
+    print("Proper two-local critical onset p181:",len(critical),prod(critical)%p)
+
+    Y = symbols("Y")
+    assert Poly(D5(Y)-2*(Y-3)**5,Y,modulus=5).is_zero
+    assert [(27-12*(y+z)+6*y*z)%5 for y,z in ((1,1),(1,3),(3,3))] == [4,2,4]
+
+
+
+def two_escape_proper_two_local_final_host():
+    """True proper two-local final-host tail and proper mixed anchor checks."""
+    import sympy as S
+
+    X=S.symbols('X')
+    p=1277
+    poly=lambda f:S.Poly(f,X,modulus=p)
+    inv=lambda x:pow(int(x)%p,-1,p)
+    D=poly(132*X**5-330*X**4+300*X**3-120*X*X+20*X-1)
+    Dp=D.diff()
+    F0=poly(X)*D
+    roots=tuple(x for x in range(p) if D.eval(x)%p==0)
+    assert D.degree()==5 and roots==(340,561,639,717,938)
+    assert all(x not in (0,1) for x in roots)
+
+    def interp(ns,fn):
+        return sum((poly(prod(X-z for z in ns if z!=y))
+                    * (int(fn(y))*inv(prod(y-z for z in ns if z!=y))%p)
+                    for y in ns),poly(0))
+
+    def Q0(y,a):
+        return y*(6*y*y-15*a*y+10*a*a)*inv(120)%p
+
+    def M(y,a):
+        return y*Q0(y,a)%p
+
+    def M1(y,a):
+        return y**3*(2*y*y-6*a*y+5*a*a)*inv(240)%p
+
+    def beta(y):
+        return inv(42*y*(1-y)**2*Dp.eval(y)**2)
+
+    def calibration(a,u,t):
+        q=a*inv(1+(1-a*inv(u))*(1-a*inv(t)))%p
+        assert q not in (0,1,*roots)
+        k=(t-a)*inv(4*(t-q))%p
+        return q,k,(1-a*inv(2*t))%p
+
+    def unmarked(a,u,t,c,d):
+        q,k,W=calibration(a,u,t)
+        R1=poly(k*(X-q))
+        R3=interp([u,t,c,d],lambda x:4*R1.eval(x)*Q0(x,a)*inv(x-a))
+        T=poly((X-c)*(X-d))
+        E=(poly(2*X-c-d)*R1+T*W)*R3-T*poly(X-a)*R1**2
+        return q,R3,E
+
+    def B_of(R,ys,a):
+        return interp(ys,lambda y:R.eval(y)*M1(y,a)*inv(M(y,a)))
+
+    def result(A,B,da,db):
+        assert A.degree()==da and B.degree()==db
+        return int(A.resultant(B))%p
+
+    res0,res1,eproper,z0,z1,dir0,dir1,dir2=[],[],[],[],[],[],[],[]
+    for a,u,t,c,d in permutations(roots):
+        q,R3,E=unmarked(a,u,t,c,d)
+        B=B_of(R3,roots,a)
+        res0.append(result(E,B,5,4))
+        z0.append(int(B.eval(1))%p)
+        dir0.append(result(R3,B,3,4))
+
+    for a,u,t,v,g in permutations(roots):
+        q,_,_=calibration(a,u,t)
+        _,R3,E=unmarked(a,u,t,v,q)
+        H2=R3.exquo(poly(X-q))
+        B=B_of(H2,[a,u,t,v],a)
+        res1.append(result(E,B,5,3))
+        eproper.append(int(E.eval(g))%p)
+        z1.append(int(B.eval(1))%p)
+        dir1.append(result(H2,B,2,3))
+        dir2.append(sum(int(H2.eval(y))*M1(y,a)*inv(M(y,a)*Dp.eval(y))
+                        for y in roots)%p)
+
+    tail=tuple(prod(z)%p for z in (res0,res1,eproper,z0,z1,dir0,dir1,dir2))
+    assert all(len(z)==120 for z in (res0,res1,eproper,z0,z1,dir0,dir1,dir2))
+    assert tail==(78,190,952,413,719,4,170,275)
+    print("proper final-host tail p1277:",*tail)
+
+    # Proper mixed nonzero cross. Normalize the late h-pool scale to one;
+    # reconstruct the P0 anchor and the paid grade-six cubic.
+    jp,zero_clock,anchor,halves=[],[],[],[]
+    for a,u,t,v,s in permutations(roots):
+        q,k,_=calibration(a,u,t)
+        H2=interp([u,t,v],lambda y:4*k*Q0(y,a)*inv(y-a))
+        others=[a,u,t,v]
+        w={y:-int(H2.eval(y))*inv(Dp.eval(y)*M(y,a))%p for y in others}
+        w[s]=-sum(M1(y,a)*w[y] for y in others)*inv(M1(s,a))%p
+        P=interp([1,*roots],lambda y:0 if y==1 else w[y]*inv(beta(y)))
+        jp.append(sum(int(c)*(1-pow(s,j[0]+1,p))*inv(j[0]+1)
+                      for j,c in P.terms())%p)
+        P0=P.compose(poly(1-X))
+        assert P0.eval(0)==0
+        ps=int(P0.nth(1))%p
+        anchor.append(ps)
+        J=lambda y:w[y]*((y-s)*M(y,a)-M1(y,a))*int(Dp.eval(y))%p
+        B3=interp(roots[:4],J)
+        assert B3.eval(roots[4])%p==J(roots[4]) and B3.degree()==3
+        zero_clock.append(int(B3.eval(1))%p)
+
+        halves.append(_proper_double_anchor_norm(B3.monic(),[P0.nth(j) for j in range(6)]))
+
+    mixed=tuple(prod(z)%p for z in (jp,zero_clock,anchor,halves))
+    assert all(len(z)==120 for z in (jp,zero_clock,anchor,halves))
+    assert mixed==(603,591,730,225)
+    print("proper final-host mixed p1277:",*mixed)
+
+
+
+if '--two-escape-proper-two-local' in _host_args:
+    two_escape_proper_two_local_early()
+    two_escape_proper_two_local_final_host()
+
 
 def two_escape_five_critical():
     """Extra first-five checks for the exact-five two-escape proper pole."""

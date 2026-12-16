@@ -745,6 +745,148 @@ In particular \(n\) uses \(F'_0(0)=-1\); no affine-head root is being reduced. T
 
 Run the [shared replay](erk12-seventh-phase-six-label-lobatto.py) with \(\mathtt{--two-escape-proper-sole-local-distinct}\). At the split place 1277, the tail products are 614 on the early-proper guard; mixed \(93,281,949,594,640\), and both-raw \(594,339,1139,612,1117\), over 120 roles each. For the shape \(P_0\) and \(B_3\) only the 20 mixed \((a,y)\) and 30 both-raw \((a,\{v,w\})\) choices matter. The cubic leading coefficient, anchor derivative and denominator norms are units, so the actual \(Y_{10}\) is integral and the monic division and padded resultant can be taken in \(\mathbb F_{1277}[Y_{10}]/(B_3)\). Its norm products are **694 and 525**, excluding a true common root without choosing sharp residual degrees or any early-clock residues. This rules out the distinct nonzero cross and therefore excludes the **calibrated proper one-local inlet** under the exact aligned two-escape hypotheses above.
 
+## Proper two-local inlet: admission of the other host, and exclusion of physical 12
+
+**Scope.** Real aligned strict width-19 ordinary ERK12, the same calibrated wholly raw \(F_5=U+\mathbb Rw\) two-escape phase with invariant four-core \(U\) detected through 6 and its actual first-two head normalization, the original proper 15/16 inlet \(a\), and **two** local sixth lines. Keep the genuine sixth and fifth adjoint rooms and actual concentrated seven Lobatto pools. Write the second local host \(s\ne a\), with
+\[
+             W=hP_3+\mathbb R(r_a-r_s),\qquad
+             L_6=hP_4+\langle r_a,r_s\rangle
+\]
+from the existing two-local bank. This proves that \(s\) must be one of 17,18,14,13,12, then excludes the new final host \(s=Y_{12}\) (that clock has not occurred in \(u,t,Y_{14},Y_{13}\)). It includes the raw-literal-origin stage-12 endpoint and assumes neither \(h\odot U=0\) nor wholly raw \(F_6\) there. It leaves the other four host locations open.
+
+### The actual host admission
+
+The earlier proper inlet occupancy test still works if a nonliteral numerical-zero site lives. After signed concentration any possible nonzero weighted \(Av_0\)-support in 16–18 lies at reflected proper values (residue 3 at five) or numerical zero \(Y=1\). The true quadratic mask with two support labels \(x,z\) gives \(3a^2-4a(x+z)+6xz=0\), with residues \(4,2,4\) on the three possibilities. Thus 16–18 live, and 15 is raw. If literal origin is raw, its contrast with the sole living zero is a nonzero local sixth row, so \(s=1\). It suffices to study \(s\notin\{u,t\}\), \(u=Y_{17},t=Y_{18}\); then all \(a,u,t\) are proper in either origin case.
+
+Use the literal weighted comparison of the [proper checkpoint earner](#earn-the-actual-crossed-checkpoint); its tail formulas and scalar compatibility use only the genuine inlet, \(L_4=hP_2,W=L_5\). Thus \(V\) stops at 14,
+\[
+ U_A=VA=\beta L+h(Y-a)R_1,\quad
+ U_{AA}=VAA=\beta M+hR_3+\lambda(r_a-r_s),
+\]
+where \(L=X(X-a)^2/4,\ M=XQ_0=X^2(6X^2-15aX+10a^2)/120\), \(R_1=k(X-q)\), \(R_1(t)=(t-a)/4\), and \(q=a/[1+(1-a/u)(1-a/t)]\) is off every ordinary label. The last guard is the same proper-root valuation proof. As in that earner, \(\lambda\ne0\) immediately by \(U_{AA}v_0=0,\ \beta v_0 M(a)\ne0,\ hv_0=0\). The actual companion \(B_*\), with scalar primitive \(J_B=X^2/3-aX/2\), gives \(B_*A=R_*U_A-20U_{AA}/a^2\) once \(VD=0\); \(J_B-R_*L\) is nonzero at every nonzero real clock.
+
+A clock-local anchored raw column killing \(W\) is genuine \(E_6\) and pure: its degree-six model \(P_0=XP_1\) is anchored at literal zero, and its six paid scalar moments vanish by rawness, so \(\int_0^1 X P_1(X)^2\,dX=0\). Thus it is in \(F_5\) by the clock preimage, then \(U\) by locality. Such a column cannot be supported after 6. We use this for an offhost pair of raw peers (restriction rank at most one), a quiet raw on a zero \(U_{AA}\)-read (the true accessory then vanishes), or a raw repeat of the pole at a zero \(U_{AA}\)-read (compare the active \(s_0/h\) ratio with raw15).
+
+Assume \(s\notin\{u,t,Y_{14},Y_{13}\}\). At 14 the strict zeros of \(U_A,U_{AA}\) preclude a quiet site or repeat of old tails, since those tails live properly; thus it is fresh active \(c\), with \(V_{14}\ne0\) by the true \(D_2\) test. The paid \(VD\in W\) loses its accessory on \(Dv_0=0\), and four active roots force \(VD=0\). At 13 the offhost repeat \(c\) is impossible by the true \(B_*A=R_*U_A\) ratio comparison at the zero \(U_{AA,13}\)-read, or the raw-peer test; hence \(A_{14,13}=0\). The actual zero \(U_A,U_{AA}\)-reads now make 13 fresh active \(d\) and \(V_{13}\ne0\). Both \(c,d\) are offhost. At 12 the same ratio and raw tests prohibit all old labels, since \(U_{AA,12}=0\); a quiet offhost living site is also impossible by the scalar comparison. The true sixth suffix rank is six (five active \(h\)-labels and the independent inlet accessory); its prefix line through 12 is \(\mathbb Rr_s\). Thus \(VYD=\kappa r_s\) by the paid support, and the true two-tap read at 12 is \((Y_{12}-c)(Y_{12}-d)U_{A,12}\).
+
+If 12 is offhost, or \(r_{s,12}=0\) there, this makes \(U_{A,12}=0\) at a fifth offpole unmarked read. The word “unmarked” means here either offhost or an actual zero \(r_s\)-read, not a presumed row model. A quiet site cannot survive both zero rows: raw gives a core axis, living gives nonzero \(\beta L\). The five actual zeros at \(u,t,c,d,Y_{12}\) would give five distinct roots of
+\[
+                   (X-a)R_3-4R_1Q_0
+\]
+of degree at most four and nonzero value at \(a\). Consequently \(Y_{12}=s,\ r_{s,12}\ne0\). This also gives \(U_AD=0\): the true row lies in \(L_6\), stops at 11, and the sole prefix row \(r_s\) reads 12. If \(s=1\) and literal origin is raw, \(r_s\) is proportional to \(e_j^*-e_1^*\) for the sole living zero \(j\), so \(j=12\). This includes the first-living-zero **stage 12** endpoint, without requiring that it is first living. If that stage is living, no raw at 14 or 13 can share it: the zero weighted rows and \(R_1(1)\ne0\) would make a literal silent core axis (earn \(VD\) at 14 and the adjacent zero at 13 in that order). Thus there is no extra first-living-zero chronology outside the final-host endpoint.
+
+### A single late \(h\)-measure
+
+Take a true nonzero \(r_0\in E_5\) zero through 10 with reflected scalar \(P\), \(P(1)=0\). Its model is nonzero. Indeed the local head pools \(h_xw^x\) cannot all vanish: together with \(r_aw^x=r_sw^x=0\) this would put each \(w^x\) in \(W^\perp\), hence local pure fifth and then \(U\). The five paid head moments give at least six nonzero head pools. A pure nonzero \(r_0\) would supply a head representative supported on at most five raw sites after 10, impossible (16–19 live); replacing \(w\) by \(U\)-corrections leaves these pools unchanged. We always use
+\[
+        U_{AA} Ar_0=0,\qquad
+        \int_0^1 y M_1(y)P(y)\,dy=0,\qquad
+        M_1=X^3(2X^2-6aX+5a^2)/240.
+\]
+The first zero is actual (the primitive starts at 12 but \(U_{AA}\) stops at 11); the second is its true absolute \(5+6\) pairing. Neither claims an individual sixth living read is scalar if literal origin is raw. At every proper living site the actual \(r_0\)-read is scalar by rawness of \(F_5\). At numerical zero it vanishes by the true anchor and at terminal \(\beta=0\).
+
+When \(h_x r_0\) is supported on the six specified late labels below, its five \(hP_4\) moments give barycentric weights, including a possible zero common scale. The scale cannot vanish: on proper fibres away from a repeated marked host, actual \(U_{AA}\) is zero on the probe support and the local correction kills \(r_0\), so \(\beta_x M(x)P(x)=-R_3(x)h_xr_0\). Earlier proper model reads are already zero. If a proper repeated host still remains, the true \(M_1\)-moment then kills its lone possible model value. Thus a zero scale would make \(P\) vanish at all proper nodes and the anchor, impossible.
+
+### Zero cross at the final host
+
+If \(\kappa=0\), \(U_{A,12}=0\). If 11 repeats \(s\), two raw members are impossible: their zero \(U_{AA}\)-reads give the equal accessory-to-\(h\) ratio (or a silent axis), a forbidden raw contrast. The only possible mixed order is living12, raw11 (a raw proper or numerical-zero 12 cannot be an active affine zero). If \(Y_{11}=x\ne s\), the exact local test \(r_s r_0=0\) and its nonzero 12-read give \((r_0)_{12}=0\). Physical 11 is then fresh off the old labels by the same zero-\(U_{AA}\) ratio/raw tests and may be raw or living. In either chronology \(U_{AA}\) stops at 10, so its true first moment on \(r_0\) is zero as well.
+
+* If all \(u,t,c,d\) live, they and \(a\) are the five proper labels. The sixth \(h r_0\) label is the raw 11 clock \(x\), or numerical zero \(x=1\) in the repeated endpoint pair. On proper \(y\) the barycentric weights are proportional to \(1/[(y-x)D_5'(y)]\). Let \(B_4\) interpolate \(R_3(y)M_1(y)/M(y)\) on the five proper labels. The \(M_1\)-moment gives \(B_4(x)=0\); the first moment gives \(R_3(x)=0\) by the same partial fractions. The padded \((3,4)\) resultant excludes raw \(x\); at numerical zero the checked unit \(B_4(1)\) suffices.
+* If a checkpoint is raw at \(q\), write \(v\) for the other living checkpoint and \(H_2=R_3/(X-q)\); its values at \(u,t,v\) come from the two unmarked zero rows. If the missing proper \(g\) is living through 10, or is \(s\) with \(r_0(s)=0\) from the distinct local test, then \(P(g)=0\). The six-node h-measure uses four contributing proper clocks \(a,u,t,v\), raw \(q\), and raw \(x=Y_{11}\) (or numerical zero \(x=1\) at the repeated endpoint). After canceling the \(q\)-factor in \(R_3\), the two moments give \(H_2(x)=B_3(x)=0\), where \(B_3\) interpolates \(H_2 M_1/M\) on those four proper clocks. The padded \((2,3)\) resultant, or \(B_3(1)\) at the endpoint, excludes this.
+* Otherwise the fifth proper \(g\) is living at 11, or it is the repeated proper host living at 12. The h-measure uses the five proper labels and raw \(q\), so its proper weights have denominator \((y-q)D'_5(y)\). The actual zero \(U_{AA}\) pairing now gives \(\sum H_2(y)M_1(y)/(D'_5(y)M(y))=0\) over the five proper labels. The exact unit excludes it.
+
+These are partial fraction identities for polynomials interpolated on the indicated **proper** nodes; the omitted numerical-zero model read is zero, not a restriction on its stage weight.
+
+### Nonzero cross at the final host
+
+At 12, \(U_A\ne0\). If 11 had a different clock, \(U_AD=0\) would give \(A_{12,11}=0\); it is offhost, so \(VYD_{11}=0\) and the two true tap identity then gives \(U_{A,11}=U_{AA,11}=0\). Before dividing the two differences, old clock repeats are excluded by the zero-\(U_{AA}\) ratio and raw tests. This is the forbidden fifth unmarked root. Hence 11 also has clock \(s\). Two living reads are unavailable. If \(s=1\) with raw literal origin it is the already identified living12 endpoint. For that endpoint, \(P(1)=0\) and the true second moment again gives \(B_4(1)=0\) or \(B_3(1)=0\) as in the zero-cross proof; no \(F_6\) scalar trace is used there.
+
+For **two raw reads** at \(s\), \(h_{12}R_1(s)\ne0\), \(R_3(s)\ne0\) by \(r_{s,12}\ne0\) and the zero \(U_{AA,12}\). Put \(T_c=(X-c)(X-d)\), \(W_0=1-a/(2t)\). The actual read including the row-12 term is
+\[
+ (VYD)_{11}=T_c(s)U_{A,11}
+          -[(2s-c-d)U_{A,12}+T_c(s)V_{12}]A_{12,11}.
+\]
+In this formula \(U_{AA,11}=U_{A,12}A_{12,11}\). The tap \(A_{12,11}\) is nonzero, or the two zero \(U_{AA}\)-reads would give a forbidden raw contrast on \(s\). Substituting \(VYD=\kappa r_s\), the raw weighted row at 12, and this formula at 11 gives the necessary actual polynomial
+\[
+ E(s)=0,\quad E=[(2X-c-d)R_1+T_cW_0]R_3-T_c(X-a)R_1^2 .
+\]
+Indeed \(\kappa/\lambda=T_c(s)(s-a)R_1(s)/R_3(s)\) from 12, and at 11 the terms independent of \(A_{12,11}\) cancel. If all unmarked \(u,t,c,d\) live, \(s\) is nonproper and the six-node h-measure and true \(M_1\)-moment give \(B_4(s)=0\) as above. If there is one raw \(q\), a proper \(s\) would be the missing proper \(g\) (living through 10), ruled out directly by \(E(g)\). Otherwise \(g\) is living earlier and its model zero makes the same \(B_3(s)=0\) after canceling \(q\). Both padded resultants for \(E,B_4\) and \(E,B_3\) are units.
+
+For a **proper mixed pair**, literal origin lives (a raw literal origin would force \(s=1\)); hence true \(F_6\) is wholly raw. There is one raw checkpoint \(q\) and one proper \(v\), since \(a,u,t,s\) already give four proper living sites. The six late h-labels are exactly the five proper and \(q\). Normalize their nonzero scale to \(h_xr_0=1/[(x-q)D'_5(x)]\) at proper \(x\). With \(H_2=R_3/(X-q)\), the proper model values are then determined by
+\[
+    \beta_xP(x)=-H_2(x)/[D'_5(x)M(x)]\quad(x\ne s),\qquad
+    M_1(s)\beta_s P(s)=-\sum_{x\ne s}M_1(x)\beta_xP(x).
+\]
+The anchor \(P(1)=0\) makes this a unique degree-five model. If 11 lives, true \(JP(s)=0\) by strictness, contradicted by the exact proper model. Now suppose 12 lives.
+
+### The proper mixed 12 receiver: an earlier true cutoff
+
+The genuine grade-six row \(U_A(Y-s)A=U_{AA}(Y-s)-U_{AAA}\) stops at 9: \(U_A(Y-s)\) has zero reads at both 11 and 12. Its scalar density is \(\beta M_s\), \(M_s=(X-s)M-M_1\), and its correction is \(hR_4+\lambda_a r_a+\lambda_s r_s\) in the true \(L_6\). The raw \(q\)-read gives \(R_4(q)=0\), so \(R_4=(X-q)B_3\). Multiply the actual zero support by \(r_0\) and use \(r_a r_0=r_s r_0=0\); the cubic is determined on the five proper labels by
+\[
+                        B_3(x)=-\beta_x M_s(x)P(x) D'_5(x).
+\]
+At physical 10, raw, its clock is not \(q\) (forbidden offhost raw peer). If at \(a\) or \(s\), the actual pair with raw 15 or raw 11 must have independent \(h,r_a\) or \(h,r_s\) reads; otherwise there is a local core contrast after 6. Their two zero row reads thus force \(B_3(Y_{10})=0\). At an offhost raw10, \(h_{10}\ne0\) or it is a literal core axis, giving the same conclusion. This uses no wholly raw seventh space.
+
+All five retained nonorigin reads through 10 are raw and distinct. Indeed the saturation of \(\langle\mathbf1,U,T,w\rangle\) has codimension two and keeping only scalar/core loses at most one feature (at the root of \(Q_1\)). There are \(12-\epsilon\) scalar classes, six ordinary preterminal and \(6-\epsilon\) foreign, \(\epsilon=0,1\). The six nonzero head pools give every foreign scalar class effective, and a nonzero extra head pool if present. At either proper host the single raw quotient slot is already consumed (15 at \(a\), 11 at \(s\)) unless the extra head is there; then only one earlier raw read can be added. Offhost a scalar class gives a single seeded retained read, or a lone seedless extra when its scalar is absorbed by the marker. Hence first-four clocks are distinct, and the local-\(W\) pullback plus the actual Hermite comparison gives four nonzero seeded reads there: the first three by the true value basis, the fourth by \(v=B\epsilon F'_H,\ Cv=B(C\epsilon F'_H+v)\), where the first two derivative inputs vanish, giving \((c_4-c_3)v_4=0\). Any zero-clock or seedless extra in these four would have nonzero head yet zero Hermite head read. A numerical-zero clock at the fifth (10) is excluded by \(B_3(1)\ne0\).
+
+Write \(P_0(X)=P(1-X)\) and \(\xi=1-Y_{10}\). The physical first-four Hermite profile \(F_H\) is calibrated and has a double anchor at zero. If the fifth is seeded, true early fits give \(P_0+\zeta F_H=\eta X K_4\) and \(Q_1P_0+\zeta F_0=\gamma X(X-\xi)K_4\), where \(K_4\) is the first-four root product. The nonzero \(\zeta,\eta\) follow from the five distinct seeded clocks and the checked \(P'_0(0)\ne0\). Also \(\gamma\ne0\): otherwise a polynomial quotient \(P_0\propto F_0/Q_1\) would force at least three of the four proper off-host model values zero, contradicted by the degree-two \(H_2\) and their nonzero total normalization. In the hidden seedless case at 10, \(\zeta=0\), so \(P_0\propto XK_4\); the affine marker has root \(\xi\) and agrees with \(F_H\) at the four seeded reads, hence \((X-\xi)F_H-F_0\) after common rescaling is divisible by \(P_0\). **Both branches give exactly the same normalized shape**
+\[
+ \widetilde F_H(X)=\frac{F_0(X)+(mX+n)P_0(X)}{X-\xi},\qquad
+ n=1/P'_0(0),\quad m=-\frac{F_0(\xi)+nP_0(\xi)}{\xi P_0(\xi)} .
+\]
+The value of \(n\) uses the double anchor \(F'_0(0)=-1\), and the unit guards for \(m\) are checked on the actual \(B_3\)-quotient. The calibrated \(\widetilde F_H'/X\) has the genuine root pair \(a_0,a_0/2\) (first forward clock \(a_0\)). The padded resultant of \(f(X),f(2X)\) for that cubic must vanish.
+
+**Exact place.** The [shared replay](erk12-seventh-phase-six-label-lobatto.py), `--two-escape-proper-two-local`, checks the five proper labels at 1277 and all 120 ordered roles per weighted test. For \(E,B_4\), \(E,B_3\), \(E(g)\), \(B_4(1)\), \(B_3(1)\), \(R_3,B_4\), \(H_2,B_3\), and the direct \(H_2\) sum, the nonzero products are \(78,190,952,413,719,4,170,275\). In the proper mixed case the four products for \(JP(s), B_3(1),P'_0(0)\) and the padded root-pair norm are \(603,591,730,225\). The padded half-root check shares the existing proper sole-local algebra. The cubic leading and all inverted factors are units; its quotient permits reduction of \(Y_{10}\) and synthetic division without reducing the unknown first clocks or any raw root in the padded tail resultants. This completes the actual final-host \(s=Y_{12}\) exclusion in the stated calibrated proper two-local phase, including the literal-raw endpoint. No broader claim is made.
+
+## A raw-literal numerical zero in the proper two-local chart is later than 12
+
+Keep the same proper two-local inlet and suppose literal origin is raw, with living numerical zero at physical \(j\). After actual signed concentration its unique local line is \(r_1=e_j^*-e_1^*\), so the other host is \(s=1\) in reflected units. Concentration fixes \(E_5\) pointwise (its living reads agree in each clock class) and respects both clocks and chronology, preserving the original four-core pivots, weighted inlet and actual first-two head normalization. We first rule out early \(j\) by the true sixth comparison, without presuming a wholly raw \(F_6\) or imposing which proper sites live earlier.
+
+### From the actual Hermite gate to the first five retained reads
+
+In the chronological \(U\)-quotient write \(\epsilon,\omega,B,C\) for seed, head, strict advance and normalized forward clocks, using the physical first nonzero retained clock \(z_0\) as scale. No local row annihilates the projected true \(E_6\), by its clock-respecting pullback to \(W\). The true Hermite residuals \(\mathcal T(P')=\epsilon P-B\epsilon P'\), \(P\in X^2P_4,\ P'(1)=P'(r)=0\), have independent values at the first three distinct seeded nonzero reads \(1,r,s\): double roots at \(0,1,r\) and another root at \(s\) exceed degree six. They span the projected \(F_6\), and any intervening zero seed, zero-clock read or repeat through the third would give a local annihilator. Thus these are the first three actual retained nonorigin reads. The first-two calibration gives \(G(1)=1,\ G(r)=k=r^3(6r^2-15r+10)\) for
+\[
+ G=-24X^5+(30r+45)X^4-(60r+20)X^3+30rX^2,\quad
+ G'=-60X(2X-1)(X-1)(X-r).
+\]
+The genuine identities and sixth pure are
+\[
+ v=\epsilon G-\omega=B\epsilon G',\qquad
+ Cv=B(C\epsilon G'+v),\qquad H_*=\epsilon JG-Bv,\quad JG(X)=\int_0^X G .
+\]
+Every living site has retained \(\epsilon=1,\omega=0\).
+
+#### The critical determinant without the three-head restriction
+
+We need the usual determinant on detecting reads \(1,r,1/2\), either the actual first three, or rows 1, 2 and a distinct fourth with the actual \(B_{4,3}=0\). In either chronology these reads detect the true sixth residual space, and if the intervening \(v\)-reads are zero, the values of \(\omega,C\omega,H_*\) are seeded \(G,XG,JG\). Their determinant divided by the seeds is \(-5r^3(r-1)(2r-1)L(r)/16\) with
+\[
+                     L(r)=18r^3-39r^2+25r-3.
+\]
+Here \(L=0\) would give \(H_*=(\alpha+\beta C)\omega\) everywhere; independence of \(\omega,C\omega\) follows from their first two reads. We now exclude this relation at **any** \(r\) with \(L(r)=0\), using the actual marker rather than counting three available heads.
+
+Put \(\Theta=JG-(\alpha+\beta X)G\). Interpolating \(\alpha,\beta\) on \(1,r\) gives
+\[
+ \Theta=\frac{10 X^2(X-1)(X-r)}{6r^2-15r+10}(A X^2+B_0 X+D_0),
+ \quad A=-12r^2+18r-4,\quad D_0=-18r^3+33r^2-15r ,
+\]
+where \(B_0=18r^3-21r^2-4r+5\). At \(L=0\) its quadratic has roots \(1/2\) and \(s_*=2D_0/A\); both \(A,D_0\) are nonzero there (the unit checks below suffice). Also \(G,JG\) have no common nonzero root when \(L=0\), by their exact resultant modulo \(L\). At any proper living read \(\omega=0,\epsilon=1\), so if \(v\) had remained zero through the first such read, both \(G,JG\) would have to vanish there. Hence there is a first nonzero \(v_i\) preterminal. At every earlier seeded read the identities force \(\Theta(C)=0\). Of these roots only \(s_*\) can supply a nonzero derivative input, since \(G'\) kills \(0,1,r,1/2\). Actual strictness and the commutation at \(i\) therefore give \((C_i-s_*)v_i=0\), and require at least one earlier seeded donor at \(s_*\). The actual marker at that donor and at \(i\) forces \(Q_1(D)=0\), \(D=z_0s_*\): otherwise the marker at \(i\) would still give \(\omega_i=\epsilon_iG(s_*)\). At the donor \(\epsilon\ne0\), hence \(F_0(D)=0\); since \(D\ne0\), it is proper.
+
+The first two reads now pay \((z_0-D)F_0(rz_0)-k(rz_0-D)F_0(z_0)=0\), with \(z_0=D/s_*\). Split the proper roots at 181 as \(52,81,91,101,130\). The leader of \(L\) and the norms of \(A,2D_0\) are units; the actual \(r,D,z_0\) are therefore integral at the extended place with this substitution. In \(\mathbb F_{181}[r]/(L)\) the [same replay](erk12-seventh-phase-six-label-lobatto.py) gives pair-equation norms \(3,173,114,4,78\), product \(145\). None can vanish. This excludes the dependent critical basis without an exact-five or three-head hypothesis.
+
+#### Rule out the early numerical zero in the actual order
+
+In the critical-third case \(v=0\) through four, since the first three derivatives vanish. The independent sixth basis just obtained makes the fourth a distinct nonzero seeded read by the same local test. A living zero through the fifth would read zero in all three sixth basis directions (at the fifth, \(Bv=0\) by the earlier zeros), hence at living zero in all of actual \(F_6\). This is impossible: \(r_1\) is a nonzero local \(L_6\)-line, not in \(W\), and its nonzero sixth-pure read is exactly the living-zero value, the literal origin pure read being zero.
+
+For a noncritical third, a fourth read \(d\ne s\) gives \(B_{4,3}=0\) by commutation, since \(G'(s)\ne0\). The residual basis makes \(d\) distinct, nonzero and seeded. If \(d=1/2\), the critical determinant now uses the actual detecting rows \(1,r,d\), with \(B_{4,3}=0\); the same argument bars a fifth living zero, without a comparison permutation. Otherwise at a putative fifth living zero the two genuine \(v,Cv\) equations isolate the two actual distinct derivative donors \(s,d\), forcing both taps from them to zero. All residual basis reads there vanish, again impossible. If the fourth repeats \(s\), its tap from the third is nonzero by the local test, hence \(v_4\ne0\). At a fifth living zero subtract \(s v_5\) from the commutation: the earlier derivative donors have clock \(s\), so \(B_{5,4}v_4=0\), then \(v_5=0\) gives \(B_{5,3}=0\) as well. The same residual contradiction applies. This handles both fourth orders with no cutoff assumption on the physical tableau.
+
+The living zero is thus at least the sixth retained nonorigin read. Since all four removed pivots occur through physical 6, it is at least physical 11. If it is first living, six later lives are required, with raw15 and 16–19 living; consequently it is 11 or 12.
+
+### Physical 11 is also impossible
+
+If \(j=11\), the shared tail occupancy puts 16–18 living **properly**, so the proper-tail valuation gives \(R_1(1)\ne0\). At a contender \(Y_{14}=1\), 14 is raw and \(r_{a,14}=r_{1,14}=0\). Its literal zero \(U_A\)-read forces \(h_{14}=0\); its raw axis would kill \(W\). The anchored local purity test above would place that axis in \(U\) despite its support after 6. This requires no wholly raw \(F_6\). With 14 offhost the proved first-new-active step gives \(VD=0\). At a contender \(Y_{13}=1\ne c\), the actual adjacent \(VD\)-read forces \(A_{14,13}=0\), hence \(U_{A,13}=0\) and the identical raw-axis veto. Thus \(s=1\) is not among \(u,t,c,d\), and the general host admission forces \(r_{1,12}\ne0\), contrary to the literal support \(\{1,11\}\). No earlier proper living site was assumed absent.
+
+The final-host exclusion above independently rules out \(j=12\). Hence the raw-literal-origin numerical zero is strictly later than physical 12. In this chart it cannot be the first living site: raw15 and the six required later lives would put a first-living zero at or before 12. Earlier proper living followed by zero at 13, 14, 17 or 18, and the other remaining proper two-local host roles, are not excluded here.
+
 ## Exactly five active labels: the critical third clock is impossible
 
 Keep the original proper-pole two-escape five-label phase above, so there are exactly three head labels modulo \(U\) and \(\tau=u+wQ_1(c)\) with \(Q_1\ne0\). Use only the actual \(U\)-quotient and [Hermite gate](ERK12-FOUR-CORE-HERMITE-GATE.md#two-exact-ranks-force-the-gate). The local pullback test and the first-three value basis give distinct seeded first reads \(1,r,s\), and [physical calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md) gives head ratios \(1,k=r^3(6r^2-15r+10)\). Write \(a\ne0\) for the normalization scale, \(G=-24X^5+(30r+45)X^4-(60r+20)X^3+30rX^2,\ H=JG\). The actual gate gives \(v=\epsilon G-\omega=B\epsilon G'\), \(Cv=B(C\epsilon G'+v)\), and the true sixth pure \(H_*=\epsilon H-Bv\).

@@ -97,6 +97,77 @@ private theorem constantColumnCombination_intDegree_le {ι β : Type*} [Fintype 
   change (∑ j, U i j * algebraMap K (RatFunc K) (a j)).intDegree ≤ e
   simpa only [mul_comm] using h
 
+/-- A full commuting block pays a quadratic proper-clock row in
+every nonzero constant combination of the same normalized basis.
+The unit head minor and proper cap are kept as actual coordinates. -/
+theorem physicalPrefix_full_block_proper_degree_two
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
+    (M : Matrix (Fin n) (Fin n) K) (tri : ∀ i j, i.val<j.val → M i j=0)
+    (clk : Fin n → K) (W : Submodule K (Fin n → K)) (bc : b ≤ c) (b0 : 0<b)
+    (L : ((PhysicalPrefix n c → K) ⧸ prefixErrors W c) ≃ₗ[K] (κ → K))
+    (detect : Disjoint (prefixErrors W c) (physicalPrefixRestriction bc).ker)
+    (support : ∀ w∈(prefixPrimitive M W c).ker, w ∘ physicalPrefixInclusion bc=0) :
+    let B := M.submatrix (Subtype.val : PhysicalInterval n b c → Fin n) Subtype.val
+    let y := fun i : PhysicalInterval n b c => clk i.val
+    let D := (L.toLinearMap.comp (prefixPrimitive M W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock clk W c)).toMatrix'
+    B.mulVecLin.ker=LinearMap.range B.mulVecLin →
+    (∀ v, B.mulVecLin (y*v)=y*B.mulVecLin v) →
+    ∀ (U : Matrix (PhysicalPrefix n c) β (RatFunc K))
+      (rows : β ↪ PhysicalPrefix n b),
+      U.submatrix (rows.trans (physicalPrefixInclusion bc)) id = 1 →
+      (∀ i : PhysicalPrefix n b, ∀ j, (U (physicalPrefixInclusion bc i) j).intDegree ≤ 0) →
+      (∀ i, clk i.val ≠ 0 → ∀ j, (U i j).intDegree ≤ 2) →
+      (∀ j, (fun i => U i j) ∈ rationalPencilKernel T D 0) →
+      ∀ a : β → K, a ≠ 0 →
+      ∃ i : PhysicalPrefix n c, b ≤ i.val.val ∧ clk i.val ≠ 0 ∧
+        (U.mulVecLin (algebraMap K (RatFunc K) ∘ a) i).intDegree = 2 := by
+  classical
+  intro B y D T bker comm U rows piv reg cap pen a nz
+  let f := physicalIntervalInclusion (n := n) (c := c) b0
+  let τ := algebraMap K (RatFunc K)
+  let z := U.mulVecLin (τ ∘ a)
+  have state : z ∈ rationalPencilKernel T D 0 :=
+    rationalPencil_apply_of_matrix T D 0 U ((rationalPencil_columns_iff_matrix T D 0 U).mp pen) _
+  have bound (i : PhysicalPrefix n b) : (z (physicalPrefixInclusion bc i)).intDegree ≤ 0 :=
+    constantColumnCombination_intDegree_le U a _ le_rfl (reg i)
+  have peak : ∃ i : PhysicalPrefix n b, z (physicalPrefixInclusion bc i) ≠ 0 ∧
+      (z (physicalPrefixInclusion bc i)).intDegree = 0 := by
+    have existe : ∃ i, a i ≠ 0 := by
+      by_contra! h
+      exact nz (funext h)
+    obtain ⟨j,hj⟩ := existe
+    have val : z (physicalPrefixInclusion bc (rows j)) = τ (a j) := by
+      change ((U.submatrix (rows.trans (physicalPrefixInclusion bc)) id).mulVecLin (τ ∘ a)) j = _
+      rw [piv,Matrix.mulVecLin_one,LinearMap.id_apply]
+      rfl
+    refine ⟨rows j,?_ ,?_⟩
+    · rw [val]
+      simpa only [map_zero] using τ.injective.ne hj
+    · rw [val]
+      change ((algebraMap K (RatFunc K)) (a j)).intDegree = 0
+      rw [RatFunc.algebraMap_eq_C]
+      exact RatFunc.intDegree_C (a j)
+  obtain ⟨j,high⟩ := physicalPrefix_full_block_clock_growth M tri clk W
+    bc b0 L detect support z bker comm state 0 le_rfl bound peak
+  change 0+1 < ((clk j.val) • z (f j)).intDegree at high
+  have proper : clk j.val ≠ 0 := by
+    intro h
+    rw [h,zero_smul,RatFunc.intDegree_zero] at high
+    norm_num at high
+  have ze : z (f j) ≠ 0 := by
+    intro h
+    rw [h,smul_zero,RatFunc.intDegree_zero] at high
+    norm_num at high
+  have dz := constantColumnCombination_intDegree_le U a (f j) (by decide) (cap (f j) proper)
+  have cne : RatFunc.C (clk j.val) ≠ 0 := by
+    simpa only [map_zero] using (RatFunc.C_injective (K := K)).ne proper
+  rw [RatFunc.smul_eq_C_mul,RatFunc.intDegree_mul cne ze,RatFunc.intDegree_C,zero_add] at high
+  have exactDegree : (z (f j)).intDegree = 2 := by
+    change (z (f j)).intDegree ≤ 2 at dz
+    omega
+  exact ⟨f j,j.property.1,proper,exactDegree⟩
+
 /-- The actual terminal plateau has a degree-two proper row in
 every nonzero constant combination of normalized basis columns.
 The upper bound and the lower growth are both used on the same
@@ -125,65 +196,24 @@ theorem ResidualBand.first_deficient_terminal_proper_degree_two
       ∀ a : β → K, a ≠ 0 →
       ∃ i : PhysicalPrefix (d+1) c, b ≤ i.val.val ∧ P.x i.val ≠ 0 ∧
         (U.mulVecLin (algebraMap K (RatFunc K) ∘ a) i).intDegree = 2 := by
-  classical
-  intro T₀ C₀ e b c bc short D T U rows piv reg cap pen a nz
+  intro T₀ C₀ e b c bc short D T
   have b0 : 0 < b := by dsimp only [b]; omega
   let f := physicalIntervalInclusion (n := d+1) (c := c) b0
-  let τ := algebraMap K (RatFunc K)
-  let z := U.mulVecLin (τ ∘ a)
-  have state : z ∈ rationalPencilKernel T D 0 :=
-    rationalPencil_apply_of_matrix T D 0 U ((rationalPencil_columns_iff_matrix T D 0 U).mp pen) _
   have detect := P.first_deficient_terminal_errors_visible tri origin top large near short
   obtain ⟨ker,_⟩ := P.first_deficient_prefix_kernel tri origin top large near short
-  have support (w) (kw : w ∈ (prefixPrimitive P.primitiveMatrix P.W c).ker) :
-      w ∘ physicalPrefixInclusion bc = 0 := by
+  have support (w) (kw : w∈(prefixPrimitive P.primitiveMatrix P.W c).ker) :
+      w ∘ physicalPrefixInclusion bc=0 := by
     obtain ⟨v,_,rfl⟩ := ker ▸ kw
     funext i
-    change Function.extend f v 0 (physicalPrefixInclusion bc i) = 0
-    have away : ¬∃ j, f j = physicalPrefixInclusion bc i := by
+    change Function.extend f v 0 (physicalPrefixInclusion bc i)=0
+    have away : ¬∃ j, f j=physicalPrefixInclusion bc i := by
       rintro ⟨j,eq⟩
       exact Nat.not_lt.mpr j.property.1
         ((congrArg (fun p : PhysicalPrefix (d+1) c => p.val.val) eq).symm ▸ i.property.2)
     rw [Function.extend_apply' _ _ _ away,Pi.zero_apply]
-  have bound (i : PhysicalPrefix (d+1) b) : (z (physicalPrefixInclusion bc i)).intDegree ≤ 0 :=
-    constantColumnCombination_intDegree_le U a _ le_rfl (reg i)
-  have peak : ∃ i : PhysicalPrefix (d+1) b, z (physicalPrefixInclusion bc i) ≠ 0 ∧
-      (z (physicalPrefixInclusion bc i)).intDegree = 0 := by
-    have existe : ∃ i, a i ≠ 0 := by
-      by_contra! h
-      exact nz (funext h)
-    obtain ⟨j,hj⟩ := existe
-    have val : z (physicalPrefixInclusion bc (rows j)) = τ (a j) := by
-      change ((U.submatrix (rows.trans (physicalPrefixInclusion bc)) id).mulVecLin (τ ∘ a)) j = _
-      rw [piv,Matrix.mulVecLin_one,LinearMap.id_apply]
-      rfl
-    refine ⟨rows j,?_ ,?_⟩
-    · rw [val]
-      simpa only [map_zero] using τ.injective.ne hj
-    · rw [val]
-      change ((algebraMap K (RatFunc K)) (a j)).intDegree = 0
-      rw [RatFunc.algebraMap_eq_C]
-      exact RatFunc.intDegree_C (a j)
   obtain ⟨bker,_,comm⟩ := P.first_deficient_columns tri origin top large near short
-  obtain ⟨j,high⟩ := physicalPrefix_full_block_clock_growth P.primitiveMatrix tri P.x P.W
-    bc b0 L detect support z bker comm state 0 le_rfl bound peak
-  change 0+1 < ((P.x j.val) • z (f j)).intDegree at high
-  have proper : P.x j.val ≠ 0 := by
-    intro h
-    rw [h,zero_smul,RatFunc.intDegree_zero] at high
-    norm_num at high
-  have ze : z (f j) ≠ 0 := by
-    intro h
-    rw [h,smul_zero,RatFunc.intDegree_zero] at high
-    norm_num at high
-  have dz := constantColumnCombination_intDegree_le U a (f j) (by decide) (cap (f j) proper)
-  have cne : RatFunc.C (P.x j.val) ≠ 0 := by
-    simpa only [map_zero] using (RatFunc.C_injective (K := K)).ne proper
-  rw [RatFunc.smul_eq_C_mul,RatFunc.intDegree_mul cne ze,RatFunc.intDegree_C,zero_add] at high
-  have exactDegree : (z (f j)).intDegree = 2 := by
-    change (z (f j)).intDegree ≤ 2 at dz
-    omega
-  exact ⟨f j,j.property.1,proper,exactDegree⟩
+  exact physicalPrefix_full_block_proper_degree_two P.primitiveMatrix tri P.x P.W bc b0 L
+    detect support bker comm
 
 /-- The actual normalization, denominator, and regular errors
 can be chosen simultaneously with exact degree-two attainment

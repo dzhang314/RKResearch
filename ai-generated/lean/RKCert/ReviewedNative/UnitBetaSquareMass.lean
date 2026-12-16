@@ -102,7 +102,8 @@ theorem mass_C_mul (c : K) (P : K[X]) :
     mass (C c * P) = c * mass P := by
   simpa only [smul_eq_C_mul, smul_eq_mul] using (mass (K := K)).map_smul c P
 
-private theorem mass_X_pow (a : ℕ) :
+/-- The exact monomial moments of the formal unit mass. -/
+theorem mass_X_pow (a : ℕ) :
     mass (X^a : K[X]) = ((a : K) + 1)⁻¹ := by
   rw [mass_apply]
   have m : (X : K[X])^a = monomial a (1 : K) := by
@@ -368,6 +369,29 @@ natural endpoint exponents, over any ordered field and at every degree. -/
 theorem mass_beta_square_pos (a b : ℕ) {P : K[X]} (hP : P ≠ 0) :
     0 < mass (betaWeight a b * P^2) :=
   mass_beta_square_pos_of_degree P.natDegree a b le_rfl hP
+
+/-- A product of nonpositive clock factors keeps every weighted
+square mass positive. Each inserted factor is a positive combination
+of the current monomial weight and its one-power shift. -/
+theorem mass_nonpositive_nodal_square_pos {ι : Type*} [DecidableEq ι]
+    (s : Finset ι) (x : ι → K) (nonpos : ∀ i ∈ s, x i ≤ 0)
+    (a : ℕ) {Q : K[X]} (nonzero : Q ≠ 0) :
+    0 < mass ((s.prod fun i => X-C (x i))*X^a*Q^2) := by
+  induction s using Finset.induction_on generalizing a with
+  | empty =>
+    simpa [betaWeight] using mass_beta_square_pos a 0 nonzero
+  | @insert i s fresh ih =>
+    have old (j : ι) (hj : j ∈ s) : x j ≤ 0 := nonpos j (Finset.mem_insert_of_mem hj)
+    let H : K[X] := s.prod fun j => X-C (x j)
+    rw [Finset.prod_insert fresh]
+    change 0 < mass ((X-C (x i))*H*X^a*Q^2)
+    have expand : (X-C (x i))*H*X^a*Q^2 =
+        H*X^(a+1)*Q^2 - C (x i)*(H*X^a*Q^2) := by rw [pow_succ]; ring
+    rw [expand, map_sub, mass_C_mul]
+    have p₀ : 0 < mass (H*X^a*Q^2) := ih old a
+    have p₁ : 0 < mass (H*X^(a+1)*Q^2) := ih old (a+1)
+    exact sub_pos.mpr ((mul_nonpos_of_nonpos_of_nonneg (nonpos i (Finset.mem_insert_self _ _))
+      p₀.le).trans_lt p₁)
 
 theorem mass_beta_square_eq_zero_iff (a b : ℕ) (P : K[X]) :
     mass (betaWeight a b * P^2) = 0 ↔ P = 0 := by

@@ -117,6 +117,22 @@ def IsDecoder (A : Matrix ι ι K) (q : ℕ) (D : Matrix (Fin (q+1)) ι K) : Pro
   ∀ (t : FiniteRootedTree) (ht : (t.order : ℕ) ≤ q+1),
     D *ᵥ normalized A t = Pi.single ⟨(t.order : ℕ)-1, by have := t.order.pos; omega⟩ 1
 
+omit [CharZero K] in
+/-- An observation bank that pays the actual monomial column can
+be decoded by a left inverse of its scalar system. The scalar system
+need not be square, and the observations need not be just two reads. -/
+theorem decoder_of_observed_columns {ρ : Type*} [Fintype ρ] {q : ℕ}
+    {A : Matrix ι ι K} (O : Matrix ρ ι K) (M : Matrix ρ (Fin (q+1)) K)
+    (L : Matrix (Fin (q+1)) ρ K)
+    (observe : ∀ (t : FiniteRootedTree) (ht : (t.order : ℕ) ≤ q+1),
+      O *ᵥ normalized A t =
+        M.col ⟨(t.order : ℕ)-1, by have := t.order.pos; omega⟩)
+    (inverse : L * M = 1) :
+    IsDecoder A q (L * O) := by
+  intro t ht
+  rw [← Matrix.mulVec_mulVec, observe t ht,
+    ← Matrix.mulVec_single_one, Matrix.mulVec_mulVec, inverse, Matrix.one_mulVec]
+
 /-- An exact left inverse of the scalar mixed system yields a decoder
 on every reviewed rooted tree on the paid size range. -/
 theorem twoDonorDecoder [DecidableEq ι] {q : ℕ}
@@ -124,10 +140,8 @@ theorem twoDonorDecoder [DecidableEq ι] {q : ℕ}
     (h₀ : PureAt A a₀ (q+1)) (h₁ : PureAt A a₁ (q+1))
     (L : Matrix (Fin (q+1)) (Fin (q+1)) K)
     (hinv : L * mixed K q (clocks A a₀) (clocks A a₁) = 1) :
-    IsDecoder A q (L * observations q A b a₀ a₁) := by
-  intro t ht
-  rw [← Matrix.mulVec_mulVec, observed_eq_column h h₀ h₁ t ht,
-    ← Matrix.mulVec_single_one, Matrix.mulVec_mulVec, hinv, Matrix.one_mulVec]
+    IsDecoder A q (L * observations q A b a₀ a₁) :=
+  decoder_of_observed_columns _ _ L (observed_eq_column h h₀ h₁) hinv
 
 end Field
 

@@ -11960,3 +11960,121 @@ roles give \(L_0,M(a)\), and the five-read determinant products
 All are on the usual monic split-place lift of §13.
 The genuinely three-contrast \(\delta\ne0\) case, all \(M=0\)
 cases, and any other unlisted branch remain open here.
+
+### 18.13. The reflected fifth and an ignored old \(a\)-tap
+
+**Live-origin rank saturation.** In the six-proper mask of §18,
+\(f_5^-=4\) forces at most five forward cubic labels, just as
+in the dead-origin argument of §15.37. Only the endpoint
+localization changes. For true \(v\in F_7^-\), multiply by the
+degree-six hull \(Q(Y)\) of the proper reflected clocks,
+\(Y=I-C\). This is a genuine grade-thirteen reverse pure and its
+coordinate sum is zero. The literal reflected-origin read is
+already zero; the only surviving possible read is the literal
+forward origin at reflected unit, where \(Q(1)\ne0\). Thus it
+vanishes. Degree-five cardinals then give zero **total** pool on
+each proper fibre at grade at most twelve. With these physical
+support and pool facts, the §15.37 block saturation and the
+actual three-silent compensation apply without change.
+
+In particular, in the three-contrast \(t^2u^2\) stage-ten case
+with active old \(a\) and \(M\ne0\), a rank-four reflected
+fifth requires a globally silent proper singleton at a root of
+\(M\), other than \(a,t,u\). When \(M(a)=0\) this is impossible.
+This does not exclude a rank-three reflected fifth.
+
+**The ignored-old-\(a\) separator.** Retain the genuine
+three-contrast \(t^2u^2\) case of §18.12, with active old \(a\),
+both other pairs unequal, and \(\kappa M\ne0\). Suppose the
+old raw \(a\)-tap of \(\beta\) vanishes, and the first three
+distinct proper clocks avoid \(t,u\). We show the actual early
+square reads must belong to \(d\mathcal P_3(C)\).
+In particular a pair of two nonzero unequal cubes is impossible
+under these guards. The actual diagonal is \(\delta=\omega_a\ne0\)
+and \(M=\eta(X-a)\), \(\eta\ne0\). Put \(B=S\setminus\{a,t,u\}\),
+\(D=S\setminus\{a\}\), \(T=d_{\rm old\,a}/\eta\), and
+\(h_a=T,\ h_x=(x-a)/[\omega_xP'(x)]\) on \(B\).
+
+The actual \(E_5^+\) crop is
+\(\mathcal P_5(C)\mathbf1+d\mathcal P_2(C)\): its nine columns
+are independent by the three actual contrasts, and its
+annihilator contains the nonzero \(\mathfrak w\).
+Subtracting a genuine cubic multiple from a fifth prefix
+therefore leaves a scalar read \(p\in\mathcal P_5\), with
+\(p(0)=p(a)=0\). If nonzero, its true sixth advances give
+\(p,Xp,Jp\) as scalar reads. Their space has rank at most two:
+\(d\mathcal P_3\) has rank four and its scalar part has rank
+at most one by the three contrasts. Thus
+\(Jp=(\alpha+\gamma X)p\) as polynomials (degrees at most six
+on seven clocks). The first nonzero power at zero forces
+\(\alpha=0\); comparison of coefficients makes \(p\) a
+monomial, impossible at \(a\ne0\). Hence the fifth crop is
+\(d\mathcal P_2\), and the fourth crop is \(d\mathcal P_1\)
+by its actual clock advance.
+
+Put \(q=(X-t)(X-u)\), and fit \(p_j\in\mathcal P_6\), \(j=0,1\),
+to \(C^j q(C)d/\eta\) **strictly** before ten. Its values are
+\(x^jq(x)h_x\) at \(a,B\), and zero at \(0,t,u\). Then
+\(V_j=p_j(C)\mathbf1-C^jq(C)d/\eta\) has current read
+\(p_j(a)\), not zero, and \(Jp_j(a)=\delta p_j(a)\) by the true
+\(\beta\)-tests. The actual seventh
+\(AV_j-(Jp_j)(C)\mathbf1+\delta C^jq(C)d/\eta\) reads
+\((\delta-J)p_j\) through ten, including the corrected current
+read. The genuine sixth \((C-a)q(C)d/\eta\) reads
+\(f=(X-a)p_0\); its clock advance reads \(Xf\).
+
+On \(D\) let \(\ell\) be the signed maximal-minor row of
+\([f,Xf,(\delta-J)p_0,(\delta-J)p_1]\). At most four seventh
+directions can read only functions of the clock, by the three
+contrasts; thus \(\ell\) kills all these scalar reads (or is
+zero if the bank has deficient rank). Interpolate the three
+physical paired cube sums at \(a,t,u\) by \(Q_2\). The true
+rooted sixth \(s=d^2-dQ_2(C)\) is scalar through ten, zero at
+\(0,a\). Its true clock advance and compensated primitive give
+\(Xs,J\widehat s\), with \(\widehat s\) its degree-six scalar
+fit. The four rows \(\omega^T,\ell,\ell X,\ell J\) therefore
+kill the reads of both \(s\) and \(f\); \(J\) here integrates
+the scalar fit anchored at \(0,a\). Unless the early square
+belongs to \(d\mathcal P_3\), these two vectors are independent.
+In that case any four-by-four minor of these rows vanishes.
+Use \(G(T)\) omitting one label of \(B\). It has degree at most
+three: \(f,Xf\) on \(D\) are independent of \(T\), and subtracting
+\(a\) times column three of the bank from column four makes
+the latter independent of \(T\) as well, since \(p_1-ap_0\)
+has \(T\)-independent interpolation values. Thus each
+\(\ell\)-entry is affine in \(T\). All omitted-\(B\) minors are
+necessary, so the split check may take its first \(B\)-residue.
+
+The first three distinct proper clocks \(r,s_0,w\) avoiding
+\(t,u\) are the actual physical rows two, three, four, since
+only \(t,u\) can repeat before ten. Their cubes \(\eta h_x\)
+are nonzero and \(\eta=(r^3/6)/h_r\). As in the true leading
+moment solves of §18.5, compute the second row's taps
+multiplied by \(h_r\) from moments one and two. This gives
+the actual ratios \(\Delta X^3/d,Ad/d\), scaled respectively
+by \(h_{s_0},h_rh_{s_0}\). Interpolate them affinely from
+\(r,s_0\) (values \(3r/2,r/2\) at \(r\) before scaling).
+The third row's moments one, two and three, multiplied by
+\(h_rh_{s_0}\), then give its actual taps, including diagonal.
+The residual \(R(T)\) of its \(Ad\)-read is at most quadratic:
+only one of \(h_r,h_{s_0},h_w\) can be \(T\); the second taps
+are affine, the scaled \(\Delta X^3/d\) is affine, the scaled
+\(Ad/d\) is at most quadratic, and the third taps are affine
+whether \(T\) enters early or only in the third cube. The
+cleared \(Ad\) equation sums those last taps times the \(h_x\)
+and subtracts the scaled ratio times \(h_w\). These clearings
+use the actual nonzero leading cubes.
+
+The [optional shared replay](dirk14-six-proper-current-repeat-replay.py)
+\(\texttt{--physical-ten-ignored-old-a}\) verifies no common
+root of \(G,R\). Cubic leading and constant products in the
+sixty geometry roles are \([1041,708]\), \([45693,71998]\)
+at 1237 and 100279. For the four groups of 360 real leading
+orders (position of \(a\), or absent), the Sylvester products
+are \([952,952,952,37]\), \([18873,18873,18873,13320]\);
+\(R\) is constant in the absent case. The split lift of §13
+uses the unit cubic leader, and no projective root or factor
+is discarded. Thus the independent early square cannot occur
+in this guarded case. The prefix-dependent square,
+\(M(a)\ne0\), and an off-current doubled label among the first
+three remain open here.

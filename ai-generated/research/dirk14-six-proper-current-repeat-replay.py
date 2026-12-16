@@ -1104,3 +1104,85 @@ if '--physical-ten-off-doubles' in __import__('sys').argv[1:]:
         assert len(zero_diag) == 60 and zero_products == delta_expected
         print("six-proper physical-ten silent old-a off-doubles:", p, counts, products)
         print("six-proper physical-ten off-doubles zero-diagonal:", p, len(zero_diag), zero_products)
+
+
+# Optional narrow ignored-old-a separator; earlier modes are byte-stable.
+if '--physical-ten-ignored-old-a' in __import__('sys').argv[1:]:
+    from itertools import combinations, permutations
+    shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+    for p, S, expected in (
+        (1237, [184,435,507,731,803,1054], [1041,708,952,952,952,37]),
+        (100279, [26138,39768,49844,50436,60512,74142],
+         [45693,71998,18873,18873,18873,13320]),
+    ):
+        inv, _, ev, card, J, det, _, _ = shared['helpers'](p,S)
+        def interpolate(values):
+            X = list(range(len(values)))
+            return [sum(card(X,x)[j]*values[x] for x in X) % p for j in X]
+        def moment(x,j):
+            return pow(x,j+1,p)*inv(j+1) % p
+        def row(xs, values):
+            return {x: sum(b*m for b,m in zip(card(xs,x),values))*inv(x) % p for x in xs}
+        counts = [0]*5
+        products = [1]*6
+        for a in S:
+            D = [x for x in S if x != a]
+            L = {x:card([0,*S],x) for x in S}
+            omega = {x:J(L[x],a) for x in S}
+            dp = {x:prod(x-y for y in S if x != y) % p for x in S}
+            assert all(omega.values()) and all(dp.values())
+            delta = omega[a]
+            for t,u in combinations(D,2):
+                B = [x for x in S if x not in (a,t,u)]
+                hs = {x:(x-a)*inv(omega[x]*dp[x]) % p for x in B}
+                def q(x):
+                    return (x-t)*(x-u) % p
+                pol = [[sum(x**j*q(x)*hs[x]*L[x][k] for x in B) % p for k in range(7)]
+                       for j in (0,1)]
+                move = [[a**j*q(a)*v % p for v in L[a]] for j in (0,1)]
+                f = {x:(x-a)*ev(pol[0],x) % p for x in D}
+                assert all(f[x] for x in B)
+                retained = [x for x in D if x != B[0]]
+                def cofactor(T):
+                    polys = [[(v+T*w) % p for v,w in zip(u0,u1)]
+                             for u0,u1 in zip(pol,move)]
+                    assert all((J(v,a)-delta*ev(v,a)) % p == 0 for v in polys)
+                    reads = [[f[x],x*f[x],*((delta*ev(v,x)-J(v,x)) % p for v in polys)]
+                             for x in D]
+                    ell = {x:(-1)**i*det(reads[:i]+reads[i+1:]) % p
+                           for i,x in enumerate(D)}
+                    return det([[omega[x],ell[x],x*ell[x],
+                                 sum(ell[y]*J(L[x],y) for y in D) % p]
+                                for x in retained])
+                G = interpolate([cofactor(T) for T in range(4)])
+                assert G[-1] and G[0] and ev(G,11) == cofactor(11)
+                counts[0] += 1
+                products[0] = products[0]*G[-1] % p
+                products[1] = products[1]*G[0] % p
+                for r,s,w in permutations([a,*B],3):
+                    c = r**3*inv(6) % p
+                    lr,ls = [ev(card([r,s],x),w) for x in (r,s)]
+                    def early(T):
+                        model = {**hs,a:T}
+                        hr,h_s,hw = (model[x] for x in (r,s,w))
+                        V = row([r,s],[hr*moment(s,1),hr*moment(s,2)+c*h_s])
+                        Es = (sum(x**3*V[x] for x in V)-hr*moment(s,3))*inv(c) % p
+                        Zs = sum(V[x]*model[x] for x in V) % p
+                        Ew = (lr*h_s*3*r*inv(2)+ls*Es) % p
+                        Zw = (lr*hr*h_s*r*inv(2)+ls*Zs) % p
+                        U = row([r,s,w],[hr*h_s*moment(w,1),hr*h_s*moment(w,2)+c*h_s*hw,
+                                          hr*h_s*moment(w,3)+c*Ew*hw])
+                        return (sum(U[x]*model[x] for x in U)-Zw*hw) % p
+                    R = interpolate([early(T) for T in range(3)])
+                    assert ev(R,11) == early(11)
+                    group = (r,s,w).index(a) if a in (r,s,w) else 3
+                    if group == 3:
+                        assert not any(R[1:])
+                        R = R[:1]
+                    assert R[-1]
+                    unit = shared['binary_resultant'](G,R,det)
+                    assert unit, (p,a,t,u,r,s,w)
+                    counts[1+group] += 1
+                    products[2+group] = products[2+group]*unit % p
+        assert counts == [60,360,360,360,360] and products == expected
+        print("six-proper physical-ten ignored-old-a separator:", p, counts, products)

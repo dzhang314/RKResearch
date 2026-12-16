@@ -1610,9 +1610,18 @@ the same mask/penultimate setting.
 #### Exact pole saturation for this role
 
 The replay forms \(F\) and the quintic in a rational polynomial
-ring before enclosing the sealed moments. Use the same
-\(K_n=2DK,C_n=(3S_2D)C,H_0,F_s\) and exact interpolation
-numerator as in the earlier side-terminal replay.
+ring before enclosing the sealed moments. Put \(K_n=2DK,\ C_n=(3S_2D)C\),
+\(H_0=(a-3)(a-2)^2(a-1)^3\),
+\(E_b=4a^3-24a^2+39a-17\), and \(F_s=(a-1)^2S_2E_b\).
+For a model \(R\) with old interpolant \(F_R\), the exact
+interpolation numerator and monic quotient are
+\[
+ F_s F_R=S_2E_bR(1)Q_1+2E_bR(a)Q_a-DR(b)Q_b,\qquad
+ U_n=\frac{K_n F_s F_R-2DF_sR}{Q},\qquad Q_x=\frac{Q}{X-x}.
+\]
+These follow from \(K_n(1)=D\), \(K_n(a)=-DS_2\),
+\(K_n(b)=-S_2E_b\), and interpolation at the three old clocks.
+The normalizations are shared by both third-clock placements.
 Here \(k_n=K_n(a)=-D S_2\), and
 \((C_nK_n[y,T]-2H_0Q_T)/k_n=(3S_2D)\rho\) is an exact
 polynomial quotient. The quartic is scaled by \((3S_2D)^2\).
@@ -1682,130 +1691,125 @@ and valuation calculations are for this role, while the
 quartic and the simplified paid coordinates above are not
 specialized to its chronological placement.
 
-### The second clock has nonzero defect in the side-terminal, third-1 chronology
+### The other side-terminal chronology has no real frame
 
-*Historical slice.* The full-role exclusion above supersedes this
-zero-response-only result in the same chronology. The original argument
-and its exact replay are retained.
+Retain the exact physical fixed-head, regular affine, nonzero grouped
+defect mean, no length-three pure mean kernel, true weighted adjoint,
+feed, share and distinctness hypotheses of the preceding result. In
+particular, \(1,a,b=2a-1\) are distinct, \(\gamma K(1)K(a)K(b)\ne0\),
+and the complementary intersection \(a=5/3\) is separate. The sole
+mask is at \(T=a\); the two starts \(y,z\) and the penultimate \(w\)
+are non-old. Suppose now that the actual third live clock is \(b\)
+(and hence the fourth is \(1\)). This chronology is also impossible.
+Together with the preceding result, this excludes both possible
+third-clock placements for this terminal and penultimate type only.
+There is no condition on the vanishing of \(V_z\) or the second
+strict coefficient, and no inference about another terminal, mask
+inventory, or unrestricted stage bound.
 
-**Scope.** Keep the regular affine sole-terminal-mask case, with two
-non-old initial clocks \(y,z\) and non-old penultimate \(w\).
-In this result the terminal is \(T=a\) and the actual third live
-clock is \(i=1\); the fourth is the other old label \(b=2a-1\).
-The regular old-family, model, distinctness and nonzero-share
-guards remain in force, and \(a=5/3\) belongs to the separate
-complementary case. Then the actual grouped defect at \(z\),
-\(V_z=K(z)-u_z\), is nonzero. This excludes only the zero-defect
-branch in this chronology, not general regular affine clock
-frames or any unrestricted stage count.
+Use the same shared reductions for singular \(\mathsf H_T\) and
+\(D_*=0\), the same \(F\), and the same reduced paid coordinates
+\((\overline W,\overline D)\). In the third receipt (16) take \(i=b\);
+the second polynomial is \(B_b\overline W-A_b\overline D\).
+All three ingredients come from the same shared rank-one moments,
+primitive normalization and actual paid rows. In particular there
+is no division by \(V_z\), no new moment bank, and no extra
+determinant beyond the single padded \((4,5)\) projection for
+this role.
 
-Normalize the penultimate model \(Q_TH\) as in (9), with \(H(T)=1\)
-and \(k=K(T)\). Its zero first two means give \(u_x=kH(x)\) at
-\(x=y,z\). If \(V_z=0\), the quadratic \(K-kH\) has the two
-distinct zeros \(T,z\), and its value at \(y\) is
-\(\gamma Q(y)/C_y\ne0\). Thus
+Use the same rational scales as before. At the five monomial
+terminal models \(R=X^j\), the interpolation numerator is unchanged;
+only the third receipt evaluates its model and primitives at \(b\)
+instead of \(1\). The scaled quintic for each of the five models
+now has the exact common factor
+\((a-1)^2D^2S_2^2E_b\), where
+\(E_b=4a^3-24a^2+39a-17\) and \(K_n(b)=-S_2E_b\).
+All removed factors are nonzero in the regular chart. After
+division each coefficient has \(a\)-degree at most 21 per model,
+and at most 23 after inserting the quadratic-in-\(a\) sealed
+terminal model \(R_a\). As the unchanged quartic coefficients
+have \(a\)-degree at most 14, the padded determinant has degree
+at most \(5\cdot14+4\cdot23=162\); its degree-162 coefficient
+separates before deflation.
+
+The exact valuations at \(a-1,a-2\) are bounded as previously,
+giving factors of multiplicity at least 18 and 12. For the
+remaining factors the table gives the new valuations. As above,
+recenter at \(p/q\) with \(y=(p+t^hY)/q\), after multiplying
+the polynomials by \(q^4,q^5\). Here \(h=1\) in all three rows.
+
+| \(t\) | \(p/q\) | Quartic valuations | Quintic valuations | Resultant valuation at least |
+| --- | --- | --- | --- | ---: |
+| \(a-3\) | \(-C_{n,0}/C_{n,1}\) | \(4,3,2,3,4\) | \(4,3,3,3,4,5\) | 8 |
+| \(G_1=4a^2-7a+1\) | \(1\) | \(2,2,2,3,4\) | \(1,1,2,3,4,5\) | 2 |
+| \(G_b=2a^3-14a^2+23a-9\) | \(b\) | \(2,2,2,3,4\) | \(2,2,2,3,4,5\) | 4 |
+
+The coefficients are divided in the rational polynomial ring of
+the formal moments and \(a\), uniformly for all five terminal
+monomials. The minimum Sylvester transversal valuation less \(20h\)
+gives the last column, since \(q\) is a unit at the respective
+factor. This proves, before evaluating any sealed head intervals,
+the divisibility by
+\((a-1)^{18}(a-2)^{12}(a-3)^8G_1^2 G_b^4\).
+The reduced projection has degree \(108\).
+
+The forbidden poles \(a=1,2,3\) discard no eligible parameter.
+The real zeros of \(G_1,G_b\) must be considered again. They are
+exactly the respective \(C(1)=0,C(b)=0\) exceptional fibres after
+the old-family guards, since \(C_n(1)=(a-3)S_2G_1\) and
+\(C_n(b)=-D G_b\). At either type, with \(\ell\in\{1,b\}\) denoting
+the old clock where \(C(\ell)=0\), the identity \(f+CK=\gamma Q\)
+and the quotient formula for \(\rho\) give \(f(\ell)=\rho(\ell)=0\).
+Thus all three moment polynomials \(L_j\) share the linear factor
+\(y-\ell\). The true first clock is non-old, so cover the degree-two
+polynomial obtained by dividing \(F\) by \((y-\ell)^2\)
+at the appropriate exact parameter roots.
+This is an exact specialization, not a deletion of near-old
+first clocks.
+
+The complete signed Bernstein covers give 60 ordinary old-parameter
+boxes plus two \(G_1\) and three \(G_b\) boxes. Each restored fibre
+gives two first-clock boxes. There are 242 first-clock boxes across
+all three covers. The paid quintic separates on 176, and the same
+two graph reconstructions as in the preceding result fix the
+necessary \(z\) in the remaining 66: the support graph in 60,
+and the affine paid first-model/third receipt in six. Each then
+fails at least one actual early cardinal row or actual third-row
+comparison. All leading coefficients and needed lift denominators
+separate on their respective boxes.
+
+Use \(\texttt{sdirk16-affine-mask-side-role-replay.py --third-b}\)
+for this role, or \(\texttt{--both}\) for both roles with a single
+sealed provider preparation. The default still runs and reports
+the preceding third-\(1\) proof. The historical zero-response
+replay is unchanged.
+
+### Historical zero-response slice
+
+The full third-\(1\) exclusion above supersedes the earlier \(V_z=0\)
+proof in the same chronology. Its distinct useful reduction is as
+follows. On a true non-old-penultimate frame with \(V_z=0\), the
+normalized penultimate factor gives
 \[
- K(X)-kH(X)=\kappa (X-T)(X-z),\qquad
- \kappa C_y(y-z)=\gamma Q_T(y),\qquad \kappa\ne0.
+ K(X)-kH(X)=\kappa(X-T)(X-z),\qquad
+ \kappa C(y)(y-z)=\gamma Q_T(y),\qquad
+ \kappa\bigl(\Delta_T(XQ)-z\Delta_T(Q)\bigr)=\Delta_T(Q_TK).
 \]
-Write \(d_1=\Delta_T(Q)\), \(d_2=\Delta_T(XQ)\), and
-\(E_K=\Delta_T(Q_T K)\). The paid \(\Delta_T(Q_TH)=0\)
-gives \(\kappa(d_2-zd_1)=E_K\) with the indicated positive sign.
-The three moments of \(Q_TH\) are proportional to
-\((1,w,w^2)\). It follows that the three polynomials
-\[
- E_j(z)\coloneqq(d_2-zd_1)\mathcal M(X^jQ_TK)
-                  -E_K(q_{j+1}-zq_j),
- \qquad q_j\coloneqq \mathcal M(X^jQ),
-\]
-satisfy \(E_0E_2-E_1^2=0\). They are affine in \(z\): in fact they
-are the three moments of \(Q_TH\) times \(k(d_2-zd_1)\).
-This necessary quadratic keeps \(d_2-zd_1=0\) and does not divide
-by that expression or a penultimate moment.
+Multiplying the first three moments of \(Q_TH\) by
+\(k(\Delta_T(XQ)-z\Delta_T(Q))\) gives three affine polynomials
+in \(z\). Their \(2\times2\) Hankel determinant has degree at most two;
+no division by this scalar is needed. Also the two genuine early
+rows and receipt (16) imply \(H_X=T_R=A_i=0\) since
+\(\delta=\gamma Q(z)\ne0\).
+The active quartic/quintic proof needs none of this extra
+zero-response elimination.
 
-Here \(\delta=\gamma Q(z)\ne0\). The paid model rows give
-\(H_X=T_R=0\); the actual third receipt (16) gives \(A_i=0\).
-Put \(\alpha_i(y)=((J-I)(XK))(i)-y f(i)\), and abbreviate
-\(u_R^*(z)=U_R(z)/\gamma,\ \xi(z)=U_{J(XK)}(z)/\gamma\)
-within this comparison. Combining the three zero equations gives
-the bi-affine equation
-\[
-  \alpha_i(y)u_R^*(z)-R_T(i)[y+\xi(z)]=0.
-\]
-Indeed it is exactly \(\alpha_i T_R-R_T(i)H_X-\nu A_i\):
-the two \(\nu=z-y-2\) terms cancel. This uses the actual third
-input, not an extra assumed model identity or a nonzero second
-model pivot.
-
-The companion builds these equations on the affine old family before
-enclosing coefficients. For its purely polynomial normalization,
-write \(K_n=2DK,\ c_s=3S_2D,\ C_n=c_s C\),
-\(H_0=(a-3)(a-2)^2(a-1)^3\), and
-\(F_s=(a-1)^2 S_2 E_b\).
-For a model \(R\), if \(F_R\) is its old interpolant, its numerator is
-\[
- F_s F_R=S_2E_b R(1)Q_1+2E_b R(a)Q_a-DR(b)Q_b,\qquad
- Q_x\coloneqq Q/(X-x).
-\]
-This follows directly from the three old values of \(K\).
-The exact monic quotient \(U_n=(K_n F_sF_R-2DF_sR)/Q\)
-gives \(u_R^*=c_s U_n/(2H_0 F_s)\).
-Use \(\xi_n=2E_b\xi\) and
-\(\alpha_n=((J-I)(XK_n))(1)-y((J-I)K_n)(1)\).
-The bi-affine row, multiplied by \(4DH_0F_s\), is precisely
-\[
- \alpha_n c_s U_n(z)
- -2DH_0(a-1)^2S_2R(1)(2E_b y+\xi_n(z)).
-\]
-Thus the symbolic construction can use five monomial \(R\)'s and
-apply the terminal \(R_a\) only after enclosing coefficients.
-
-Set \(z=1+D Z\), an invertible change at every eligible \(a\).
-The quadratic built with \(K_n\) then divides exactly by \(D^2\).
-For the bi-affine row, the coefficient of each monomial in \(y\)
-divides exactly by \((a-1)^2 D S_2\), and the recentered row divides
-by a further \(D\). The companion checks these divisions polynomially,
-before using any sealed-head intervals. For example at \(D=0\),
-\(Q_TK_n\) is a scalar times \((X-1)Q\), so each recentered moment
-numerator vanishes at \(Z=0,z=1\) modulo \(D\). The proof discards
-no real root by thinning a box around a specialized guard.
-
-Write the resulting bi-affine row as \(e_0(Z)+e_1(Z)y\).
-On a true solution take the polynomial
-\(e_1^3(4E_b H_X)(-e_0/e_1,1+DZ)\), interpreted by expanding in
-the four powers of \(y\). Its degree in \(Z\) is at most four,
-and it vanishes even if both \(e_0,e_1\) vanish; no division
-by \(e_1\) is made. The recentered moment row has degree at
-most two in \(Z\). Their padded \((2,4)\) Sylvester determinant
-is therefore a necessary univariate polynomial in \(a\).
-The coefficients of the quadratic in ascending \(Z\) powers
-have \(a\)-degrees at most \(8+3j\), and those of the quartic at
-most \(27+3j\). Each resultant term takes four from the quadratic
-and two from the quartic, with the selected \(Z\)-indices summing
-to \(8\), so the \(a\)-degree is at most \(110\).
-The replay separates its leading coefficient at degree \(110\)
-and covers all 58 real parameter boxes. No degree is removed by
-checking only an interval around zero.
-
-Every old-family divisor separates on these boxes. In each,
-the original rank-one quadratic in \(z\) has separated leading
-coefficient and positive discriminant, giving both its real
-roots by directed quadratic formula. At each of the 116 lifts
-use the entire real cover of the true cubic \(H_X(y,z)\)
-in \(y\), whose leading coefficient is separated. There are
-312 first-clock boxes in all. On each, at least one of
-\(A_i,\ T_R\), the scalar cardinal numerator for \(V_z\),
-or \(E_K C_y(y-z)-\gamma Q_T(y)(d_2-zd_1)\) separates by more
-than \(2^{-30}\). All are zero on the proposed branch, giving
-the contradiction. If refinement is inconclusive the original
-cover interval is kept; the proof does not require a projected
-root to be simple or a specialised resultant to have full degree.
-
-Run [the dedicated companion](sdirk16-affine-mask-side-second-defect.py)
-beside the published Hankel and linked terminal providers. It loads one
-shared sealed head and imports the existing old-family model evaluation.
-Its arithmetic is a full real cover for this one orientation,
-not a sample nonidentity test or a claim about another old terminal.
+The [historical replay](sdirk16-affine-mask-side-second-defect.py)
+has unchanged bytes and checks the original 58 old boxes, 116
+second lifts and 312 first-lift cuts. The full original derivation
+is preserved in the [pinned original note](https://github.com/dzhang314/RKResearch/blob/a64e07e4cc332c54d193a6169a99e3bddbe5bc1c/ai-generated/upper-bounds/real-algebraic/SDIRK16-MASKED-ONE-TWO-NEW-STARTS.md).
+The interpolation normalization that both arguments use is
+included in the shared proof above.
 
 Run the sibling `sdirk16-affine-masked-terminal-hankel.py` beside
 `sdirk16-nonsparse-linked-one-old-penultimate.py`.

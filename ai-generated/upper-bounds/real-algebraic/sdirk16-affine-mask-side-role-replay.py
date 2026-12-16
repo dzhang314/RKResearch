@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""The regular affine sole-mask T=a / third=1 / non-old-penultimate role has no real frame."""
+"""Exclude both regular affine sole-mask T=a / non-old-penultimate roles."""
 from sympy import QQ
 from sympy.polys.rings import ring
 assert __debug__
 
-def symbolic():
+def symbolic(i_old):
     R,a,*moments=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
     P,Y=ring("Y",R.to_domain())
     G=P.ground_new
@@ -30,6 +30,7 @@ def symbolic():
     Del=lambda p:M((Y-G(t))*mu(p))
     assert G(cs)*mu(kn)+cn*kn==2*G(H)*Q
     assert cn.evaluate(Y,R.one)==(a-3)*S2*(4*a*a-7*a+1)
+    assert cn.evaluate(Y,b)==-D*(2*a**3-14*a*a+23*a-9)
     kt=kn.evaluate(Y,t)
     assert kt==-D*S2
     kd=G(n1+n2*t)+G(n2)*Y
@@ -41,7 +42,8 @@ def symbolic():
     q=[M(Y**j*Q)for j in range(4)]
     B=[G(q[j+1])-G(q[j])*Y for j in range(3)]
     aa=[cn*G(A[j])+rho_n*G(q[j])for j in range(3)]
-    L=[Dp*aa[j]-Ep*B[j]for j in range(3)]
+    L=[cn*(Dp*G(A[j])-G(d0)*B[j])+rho_n*G(d2*q[j]-d1*q[j+1]) for j in range(3)]
+    assert L==[Dp*aa[j]-Ep*B[j]for j in range(3)]
     assert all(f.degree()<=2 for f in L)
     F=L[0]*L[2]-L[1]*L[1]
     Mz,Nz=L[0]*B[1]-L[1]*B[0],L[0]*B[2]-L[1]*B[1]
@@ -67,14 +69,15 @@ def symbolic():
     XX=4*D*H*Fs
     assert G(XX)*pn==G(4*E)*(G(XX)*Y+BX)
     assert XX*ux1==2*E*cs*UX[1,]
-    al=G(mu(Y*kn).evaluate(Y,R.one))-Y*G(mu(kn).evaluate(Y,R.one))
-    be=G(mu(mu(kn)).evaluate(Y,R.one))
+    i=(R.one,a,b)[i_old]
+    al=G(mu(Y*kn).evaluate(Y,i))-Y*G(mu(kn).evaluate(Y,i))
+    be=G(mu(mu(kn)).evaluate(Y,i))
     scale=D*H*(a-1)**2*S2
     ps=[]
     for j in range(5):
         _,B=oldmodel(Y**j)
-        Ai=B*al-G(scale)*pn
-        Bi=B*be-G(scale)*(G(4*E)-pn)
+        Ai=B*al-G(scale*i**j)*pn
+        Bi=B*be-G(scale*i**j)*(G(4*E)-pn)
         g=G(cs)*Bi*W-Ai*DD
         assert g.degree()<=5
         ps.append(g)
@@ -99,12 +102,12 @@ def symbolic():
         return [out[k:k+d+1]for k in range(0,len(out),d+1)],factors
     Fs,sg=sat([F],4)
     Gs,sh=sat(ps,5)
-    assert sg==[0,0,0,0,0,0,0] and sh==[2,0,0,0,2,2,0]
+    assert sg==[0,0,0,0,0,0,0] and sh==[2,0,0,0,2,2,int(i_old==2)]
     assert all(p.degree(a)==14 for p in Fs[0])
-    assert all(p.degree(a)==20 for g in Gs for p in g)
+    assert all(p.degree(a)==20+(i_old==2) for g in Gs for p in g)
     return Fs[0],Gs
 
-def prove_saturation(F,G):
+def prove_saturation(F,G,i_old):
     from math import comb
     from functools import lru_cache
     R=F[0].ring; a=R.gens[0]
@@ -126,11 +129,14 @@ def prove_saturation(F,G):
         d=len(coeff)-1
         return [sum(comb(k,j)*coeff[k]*mid**(k-j)*den**(d-k)for k in range(j,d+1))
                 for j in range(d+1)]
+    low=[2,2,2,3,4]
+    unit=[2,2,2,3,4,5]
     gs=[
       (u-1,-cn0,cn1,3,[6,6,6,9,12],[9,9,9,9,12,15],18),
       (u-2,-cn0,cn1,2,[4,4,4,6,8],[6,6,6,6,8,10],12),
-      (u-3,-cn0,cn1,1,[4,3,2,3,4],[5,4,3,3,4,5],10),
-      (4*u*u-7*u+1,R.one,R.one,1,[2,2,2,3,4],[2,2,2,3,4,5],4)]
+      (u-3,-cn0,cn1,1,[4,3,2,3,4],[4,3,3,3,4,5] if i_old==2 else [5,4,3,3,4,5],8 if i_old==2 else 10),
+      (4*u*u-7*u+1,R.one,R.one,1,low,[1,1,2,3,4,5] if i_old==2 else unit,2 if i_old==2 else 4)]
+    if i_old==2:gs.append((2*u**3-14*u*u+23*u-9,2*a-1,R.one,1,low,unit,4))
     assert all(cn1.evaluate(a,j)!=0 for j in (1,2,3))
     for g,mid,den,h,fv,pv,expected in gs:
         for arr,bounds in [(F,fv)]+[(P,pv)for P in G]:
@@ -144,16 +150,17 @@ def prove_saturation(F,G):
             row=rows[9-mask.bit_count()]
             return min(row[j]+val(mask^(1<<j))for j in range(9)if (mask>>j)&1)
         assert val((1<<9)-1)-20*h==expected
-    print("Exact old resultant valuations >= 18,12,10,4",flush=True)
+    print("Exact old resultant valuations >=",",".join(str(p[-1])for p in gs),flush=True)
+    return [([int(g.get((j,),0))for j in range(g.degree()+1)],n) for g,*_,n in gs]
 from pathlib import Path
 from runpy import run_path
-from math import isqrt
+from sys import argv
 base=Path(__file__).resolve().parent
-def audit(u,linked_data):
+def audit(u,linked_data,i_old):
     Ball,one,zero,peval,sep,margin,add,mul,scale,sub,cover,tighten,M,hull,mu,quo=(u[k]for k in
       ("Ball","one","zero","peval","sep","margin","add","mul","scale","sub","cover","tighten","M","hull","mu","quo"))
-    F,G=symbolic()
-    prove_saturation(F,G)
+    F,G=symbolic(i_old)
+    factors=prove_saturation(F,G,i_old)
     pw=[[v**j for j in range(5)]for v in (M([zero]*i+[one])for i in range(7))]
     def enc(p):
         if not p:return [zero]
@@ -166,26 +173,30 @@ def audit(u,linked_data):
     F=list(map(enc,F))
     rr=[list(j)for j in zip(u["R0"],u["R1"],u["R2"])]
     P=[add(*(mul(r,enc(g[j]))for r,g in zip(rr,G)))for j in range(6)]
-    assert list(map(len,F))==[15]*5 and list(map(len,P))==[23]*6
+    assert list(map(len,F))==[15]*5 and list(map(len,P))==[23+(i_old==2)]*6
     ap=u["ap"]
     res=ap["polynomial_det"](ap["sylvester"](F,P))
-    assert len(res)==159
+
+    assert len(res)==159+4*(i_old==2)
     sep(res[-1])
-    for cut,n in (([-one,one],18),([-2*one,one],12),([-3*one,one],10),([one,-7*one,4*one],4)):
+    factors=[([one*c for c in p],n)for p,n in factors]
+    for cut,n in factors:
         for _ in range(n):
             res=quo(res,cut)
-    assert len(res)==111
+    assert len(res)==111-2*(i_old==2)
     sep(res[-1])
     aa=cover(res,75)
-    guard=[one,-7*one,4*one]
-    cc=cover(guard,95)
-    assert len(aa)==61 and len(cc)==2
+    cc=[cover(g,95)for g,_ in factors[3:]]
+    count_old,special_count=(60,[2,3]) if i_old==2 else (61,[2])
+    assert len(aa)==count_old and list(map(len,cc))==special_count
     bad=[]; nums=[0,0,0,0]
+    poly_margins,graph_margins=[],[]
     graphs=[0,0]
-    special_y=0
+    special_y=[0]*len(cc)
     def ff(v):return (v.lo+v.hi)/(2*Ball.unit)
-    for r0,isC in [(box,False)for box in aa]+[(box,True)for box in cc]:
-        a=tighten(guard if isC else res,r0)
+    special=[(box,q,k)for k,((q,_),row)in enumerate(zip(factors[3:],cc))for box in row]
+    for r0,proj,which in [(box,res,-1)for box in aa]+special:
+        a=tighten(proj,r0)
         if a is None:a=r0
         guards=(a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,a*a-4*a+2,4*a**3-24*a*a+39*a-17)
         if any(g.contains0()for g in guards):
@@ -209,31 +220,39 @@ def audit(u,linked_data):
         L=[sub(mul(Dp,aa0[j]),mul(E,bb0[j]))for j in range(3)]
         assert all(all(v.contains0()for v in l[3:])for l in L)
         L=[l[:3]for l in L]
-        if isC:
-            # C(1)=0 forces f(1)=rho(1)=0, hence every L_j(1)=0.
-            L=[quo(l,[-one,one])for l in L]
+        if which>=0:
+            # At the reinserted C(i)=0 fibres all three L_j share y-i.
+            i_special=old[2*which]
+            L=[quo(l,[-i_special,one])for l in L]
         Fy=sub(mul(L[0],L[2]),mul(L[1],L[1]))
         loadp=[peval(p,a)for p in P]
         if not margin(Fy[-1]):
             bad.append(("F lead",ff(a),ff(Fy[-1])));continue
         yb=cover(Fy,68)
         nums[0]+=len(yb)
-        if isC:
-            special_y+=len(yb)
+        if which>=0:
+            assert len(yb)==2
+            special_y[which]+=len(yb)
         JX=[zero,zero]+[v/(j+2)for j,v in enumerate(K)]
         Ux,Bx=model(JX);p=add([zero,one],Bx)
         R=u["RT"](a);Ur,Br=model(R)
-        ff0=peval(JX,one)-peval(K,one)
-        ff1=peval(f,one)
-        gg0=peval(mu(f),one)
+        i=old[i_old]
+        Ri=peval(R,i)
+        ff0=peval(JX,i)-i*peval(K,i)
+        ff1=peval(f,i)
+        gg0=peval(mu(f),i)
         for y0 in yb:
             y=tighten(Fy,y0)
             if y is None:y=y0
-            if margin(peval(loadp,y)):nums[1]+=1;continue
+            mp=margin(peval(loadp,y))
+            if mp:
+                nums[1]+=1
+                poly_margins.append(mp)
+                continue
             Cy,fy,oy=(peval(g,y)for g in (C,f,omega))
             Ay=fy*peval(Dp,y)*omega[2]-k*oy*peval(E,y)
-            ai= peval(Br,y)*(ff0-y*ff1)-peval(R,one)*peval(p,y)
-            bi= peval(Br,y)*gg0-peval(R,one)*(one-peval(p,y))
+            ai= peval(Br,y)*(ff0-y*ff1)-Ri*peval(p,y)
+            bi= peval(Br,y)*gg0-Ri*(one-peval(p,y))
             SX=p[2]*ai+(Ux[1]+peval(p,y))*bi
             if margin(Ay):
                 z=a+peval(Dp,y)*peval(Phi,y)/Ay
@@ -255,13 +274,26 @@ def audit(u,linked_data):
             HX=y+peval(Ux,z)+(z-y-2)*peval(p,y)
             TR=peval(Ur,z)+(z-y-2)*peval(Br,y)
             cuts=[LX*N0+HX*d0,LR*N0+TR*d0,LX*ai+HX*bi,LR*ai+TR*bi]
-            if max(map(margin,cuts)):nums[3]+=1;continue
+            mg=max(map(margin,cuts))
+            if mg:
+                nums[3]+=1
+                graph_margins.append(mg)
+                continue
             bad.append(("unseparated",ff(a),ff(y),ff(z),[ff(c)for c in cuts],(a.hi-a.lo)/Ball.unit))
-    assert nums==[237,172,65,65] and not bad,(nums,bad)
-    print("Affine sole mask T=a / third 1 / non-old penultimate: 61+2 old boxes, 237 y lifts, 172 polynomial cuts and 65 graph cuts.")
-    print("Support and first-row graphs used:",graphs,"; first-clock boxes in the two C(1) fibres:",special_y)
+    expect=([242,176,66,66],[60,6],[4,6]) if i_old==2 else ([237,172,65,65],[56,9],[4])
+    assert (nums,graphs,special_y)==expect and not bad,(nums,graphs,special_y,bad)
+    if i_old==0:
+        print("Affine sole mask T=a / third 1 / non-old penultimate: 61+2 old boxes, 237 y lifts, 172 polynomial cuts and 65 graph cuts.")
+        print("Support and first-row graphs used:",graphs,"; first-clock boxes in the two C(1) fibres:",special_y[0])
+    else:
+        print("Affine sole mask T=a / third b / non-old penultimate: 60+2+3 old boxes, 242 y lifts, 176 polynomial cuts and 66 graph cuts.")
+        print("Support and first-row graphs used:",graphs,"; first-clock boxes by C(1), C(b) fibres:",special_y)
+        print("Strict dyadic lower exponents for polynomial and graph cuts:",
+              [min(m).bit_length()-Ball.bits-2 for m in (poly_margins,graph_margins)])
 
 if __name__=="__main__":
+    modes={(): (0,), ("--third-b",): (2,), ("--both",): (0,2)}
+    assert tuple(argv[1:]) in modes
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
     saved=Ball.bits,Ball.unit
@@ -273,6 +305,7 @@ if __name__=="__main__":
         u=p["prepare"].__globals__
         u["u"]["omega_guard"]()
         h=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))
-        audit(u,h["linked_data"])
+        for i_old in modes[tuple(argv[1:])]:
+            audit(u,h["linked_data"],i_old)
     finally:
         Ball.bits,Ball.unit=saved

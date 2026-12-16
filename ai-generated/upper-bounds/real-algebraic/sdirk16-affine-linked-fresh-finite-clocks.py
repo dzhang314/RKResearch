@@ -249,6 +249,221 @@ def guard_y():
     print("Fixed-a y-projection: 16+44 leading-coefficient root boxes all cut by rational probes (>2^-22).",flush=True)
 
 
-guard_old()
-guard_terminal()
-guard_y()
+
+# The small supports need padded resultants even when both rows vanish at an
+# exact lifted clock. Unlike the large nonidentity probe, do not pivot here.
+def prefix_syl(A,B):
+    from functools import lru_cache
+    n,m=len(A)-1,len(B)-1
+    F=[[zero]*i+P[::-1]+[zero]*(k-i-1) for P,k in ((A,m),(B,n)) for i in range(k)]
+    @lru_cache(None)
+    def det(cols):
+        if not cols:
+            return one
+        j=n+m-len(cols)
+        return sum((-1)**k*F[j][i]*det(cols[:k]+cols[k+1:]) for k,i in enumerate(cols))
+    return det(tuple(range(n+m)))
+
+def prefix_dd(P,i,d):
+ return sum(c*sum(i**k*d**(j-1-k) for k in range(j)) for j,c in enumerate(P[1:],1))
+def prefix_rows(a,j,k):
+ old=[one,a,2*a-one]
+ i,ta,d=(old[l]for l in (j,k,3-j-k))
+ Q=hull(old)
+ Qi=hull([old[l]for l in range(3)if l!=j])
+ U=[
+  [2*a+2,4*a-12,3-a],
+  [-16*a**3+47*a*a-50*a+16,18*a**3-54*a*a+60*a-18,-a**3],
+  [-2*one,4*one,-one],
+ ][j]
+ def psi(F):
+   P=mul(Q,F)
+   return [M([zero]+P),-M(P)]
+ def xi(F):
+   P=mul([-ta,one],mu(mul([-i,one],F)))
+   return [M([zero]+P),-M(P)]
+ def lam(F):
+   P=mu(mul([-i,one],F))
+   hp=peval(P,d)
+   hd=prefix_dd(P,i,d)
+   return [peval(R,d)*hd-hp*prefix_dd(R,i,d)for R in (u[n] for n in ('R0','R1','R2'))]
+ def wedge(X,Y):
+   return sub(mul(X[0],Y[1]),mul(X[1],Y[0]))
+ p,x,l=([f(U),f(Qi)]for f in (psi,xi,lam))
+ return wedge(p,x),wedge(p,l),wedge(x,l),p,x,l
+
+def prefix_endpoint(a,T,j,k,p,x,l):
+ old=[one,a,2*a-one];i,ta,d=(old[t]for t in (j,k,3-j-k))
+ Q=hull(old);Qt=hull([old[t]for t in range(3)if t!=k])
+ D=a**3-7*a*a+10*a-2; S=a*a-4*a+2; H=(a-3)*(a-2)**2*(a-1)**3
+ Kn=sub(scale([-2*one,4*one,-one],D),scale(hull(old[:2]),2*(3*a-5)))
+ h0=Kn[2]-3*D;cs=3*S*D
+ Cn=[cs+3*S*Kn[1]/2+S*h0+h0,S*Kn[2]-h0]
+ rho=[S,one,D][j]
+ row=max(([peval(P,T)for P in R]for R in (p,x,l)),key=lambda R:margin(R[1]))
+ u,v=row
+ eh=(Kn[2]+rho*[a-3,a**3,one][j])*v+rho*u
+ yd=2*H*v-Cn[1]*eh
+ yh=2*H*i*v+Cn[0]*eh
+ cyh=Cn[0]*yd+Cn[1]*yh
+ nt=cyh*((Kn[1]+ta*Kn[2])*yd+Kn[2]*yh)
+ nt-=2*H*(Qt[0]*yd**2+Qt[1]*yd*yh+yh**2)
+ q0,q1,q2,q3=[M([zero]*t+Q)for t in range(4)]
+ b0=q2-T*q1;ell=T*q0-q1;c=q3-T*q2
+ B=[b0,ell];F=add([-c,b0],scale(B,ta))
+ P=add(scale(mul(Q,F),nt),scale(mul(Qt,add(scale(F,yd),mul([yh,-yd],B))),peval(Kn,ta)*cyh))
+ assert margin(v)
+ return M(mul([-T,one],mu(P)))
+
+
+def prefix_symbolic_caps():
+    from sympy import Poly, symbols, expand, integrate
+    a,x,T=symbols("a X T")
+    old=(1,a,2*a-1)
+    D=a**3-7*a*a+10*a-2
+    S=a*a-4*a+2
+    Q=(x-1)*(x-a)*(x-old[2])
+    Kn=D*(-2+4*x-x*x)-2*(3*a-5)*(x-1)*(x-a)
+    basis=(2*a+2+(4*a-12)*x+(3-a)*x*x,
+           -16*a**3+47*a*a-50*a+16+(18*a**3-54*a*a+60*a-18)*x-a**3*x*x,
+           -2+4*x-x*x)
+    shifts=(a-3,a**3,1)
+    m=symbols("m0:7");r=symbols("r0:5")
+    R=sum(c*x**i for i,c in enumerate(r))
+    def dt(P):
+        v=Poly(P,x)
+        return ([sum(c*m[k+1] for (k,),c in v.terms()),-sum(c*m[k]for (k,),c in v.terms())])
+    def mU(P):return integrate(P,x)-P
+    def ddivs(P,i,d):
+        return sum(c*sum(i**k*d**(s-1-k) for k in range(s))for (s,),c in Poly(P,x).terms())
+    def rows(F,i,tau,d):
+        Fm=mU((x-i)*F)
+        Trow=expand(R.subs(x,d)*ddivs(Fm,i,d)-Fm.subs(x,d)*ddivs(R,i,d))
+        return dt(Q*F),dt((x-tau)*Fm),Trow
+    def expr(pair):
+        return pair[0]+T*pair[1]
+    out={}
+    for j,i in enumerate(old):
+        Qi=Poly(Q,x).exquo(Poly(x-i,x)).as_expr()
+        assert expand(Kn-(S,1,D)[j]*basis[j]-(Poly(Kn,x).nth(2)+(S,1,D)[j]*shifts[j])*Qi)==0
+        for k,tau in enumerate(old):
+            if j==k:continue
+            d=old[3-j-k]
+            p0,x0,l0=rows(basis[j],i,tau,d)
+            p1,x1,l1=rows(Qi,i,tau,d)
+            A=Poly(expand(expr(p0)*expr(x1)-expr(p1)*expr(x0)),T)
+            # One independent quartic coefficient vector at each T power.
+            B0=Poly(expand(expr(p0)*l1-expr(p1)*l0),T)
+            adeg=[Poly(A.nth(i),a).degree()for i in range(3)]
+            bdeg=[max(Poly(B0.nth(i),a).degree()for i in range(max(0,jj-2),min(1,jj)+1))for jj in range(4)]
+            ucap,vcap=max(adeg),max(bdeg)
+            assert (ucap,vcap)=={
+                (0,1):(6,8),(0,2):(6,8),(1,0):(7,13),(1,2):(8,10),(2,0):(4,10),(2,1):(5,7)
+            }[j,k]
+            out[j,k]=3*ucap+2*vcap
+    return out
+
+def guard_singular_prefix():
+    caps=prefix_symbolic_caps()
+    assert list(caps.values())==[34,34,47,44,32,29]
+    counts=[]
+    for (j,k),degree in caps.items():
+        def project(a):
+            E,G,*_=prefix_rows(a,j,k)
+            return prefix_syl(E,G)
+        P=itp(degree,project,(-127*one/32,one/2))
+        boxes=root(P)
+        skipped,lifts,cuts=0,0,0
+        for a in boxes:
+            E,G,H,p,x,l=prefix_rows(a,j,k)
+            if margin(prefix_syl(E,H)) or margin(prefix_syl(G,H)):
+                skipped+=1
+                continue
+            F=max((F for F in (E,G,H) if margin(F[-1])),key=lambda F:margin(F[-1]))
+            for T in root(F):
+                lifts+=1
+                if any(margin(peval(V,T)) for V in (E,G,H)):
+                    continue
+                assert margin(prefix_endpoint(a,T,j,k,p,x,l))>Ball.unit//(1<<16)
+                cuts+=1
+        counts.append((len(boxes),skipped,lifts,cuts))
+    print("Singular prefix: old degrees",tuple(caps.values()),"and old/skip/terminal/joint counts",counts,flush=True)
+    assert counts==[(14,5,27,9),(14,5,27,9),(19,6,37,13),(18,6,36,12),(16,5,31,11),(11,5,16,6)]
+    print("All 60 joint terminal boxes fail the homogeneous paid endpoint (>2^-16).",flush=True)
+
+
+def c_zero_factors():
+    from sympy import Poly, expand, symbols
+    a,X=symbols("a X")
+    D=a**3-7*a*a+10*a-2
+    S=a*a-4*a+2
+    old=(1,a,2*a-1)
+    Kn=Poly(D*(-2+4*X-X*X)-2*(3*a-5)*(X-1)*(X-a),X)
+    h0=Kn.nth(2)-3*D
+    C=3*S*D+3*S*Kn.nth(1)/2+S*h0+h0+(S*Kn.nth(2)-h0)*X
+    G=(4*a*a-7*a+1,
+       a**5-14*a**4+60*a**3-90*a*a+45*a-6,
+       2*a**3-14*a*a+23*a-9)
+    for i,p,q in zip(old,((a-3)*S,2-a,-D),G):
+        assert expand(C.subs(X,i)-p*q)==0
+    return [[int(c)*one for c in reversed(Poly(g,a).all_coeffs())]for g in G]
+
+def c_zero_rows(a,i,tau):
+    from functools import lru_cache
+    old=[one,a,2*a-one]
+    once=rows_fixed(a)
+    @lru_cache(None)
+    def trial(y_units):
+        return once(Ball(y_units),tau)
+    def sample(y,j,k):
+        assert y.lo==y.hi
+        return trial(y.lo)[j][k]
+    e,x,g=[
+        [itp(yd,lambda y:sample(y,j,k))for k in range(td+1)]
+        for j,(yd,td) in enumerate(((2,2),(6,3),(4,4)))
+    ]
+    if i!=tau:
+        # Monic first-clock quotient on the exact C(i)=0 old fibre.
+        e=[[P[1]+old[i]*P[2],P[2]]for P in e]
+    return e,x,g
+
+def guard_old_C_zeros():
+    summary=[];cuts=[]
+    for i,P in enumerate(c_zero_factors()):
+        az=[tighten(P,A) or A for A in cover(P,168)]
+        same=other=0
+        for a in az:
+            for tau in range(3):
+                e,x,g=c_zero_rows(a,i,tau)
+                def eval_T(P,T):
+                    return [peval(list(row),T)for row in zip(*P)]
+                def projected(row,T):
+                    return prefix_syl(eval_T(e,T),eval_T(row,T))
+                k=len(e[0])-1
+                F=itp(8+4*k,lambda T:projected(g,T))
+                G=itp(12+3*k,lambda T:projected(x,T))
+                sep(G[-1])
+                Ts=root(F)
+                if i==tau:
+                    same+=len(Ts)
+                else:
+                    other+=len(Ts)
+                for T in Ts:
+                    cuts.append(margin(peval(G,T)))
+        summary.append((len(az),same,other))
+    assert summary==[(2,14,14),(5,40,56),(3,12,28)]
+    assert len(cuts)==164 and min(cuts)>Ball.unit//(1<<86)
+    print("C(i)=0: old / same-penultimate / other-penultimate terminal boxes",summary,flush=True)
+    print("All 164 terminal boxes separate the second projection (>2^-86).",flush=True)
+
+if __name__=="__main__":
+    from sys import argv
+    assert argv[1:] in ([],["--singular-prefix"],["--c-zero-fibres"])
+    if argv[1:]==["--c-zero-fibres"]:
+        guard_old_C_zeros()
+    elif argv[1:]:
+        guard_singular_prefix()
+    else:
+        guard_old()
+        guard_terminal()
+        guard_y()

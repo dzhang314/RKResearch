@@ -2149,3 +2149,132 @@ In particular no computed kernel pivot \(d\) is inverted. All sixteen old boxes 
 For each of the three literal old penultimate roles, the first proof confines the old parameter to a finite real set. The second proof applies even on a special old-parameter fibre of that first resultant, and the last proof applies even on a special first-clock fibre. Therefore there are at most \(16\cdot2=32\) ordered triples \((y,T,z)\) per admissible \(a,\tau\), since the scalar graph gives the unique real second \(z\). If recording the full live clock chronology, there are at most two orders of the other two old labels between \(z\) and \(\tau\), hence at most 64 such orders per \(a,\tau\). The statements concern abscissae only; taps, weights beyond their necessary normalization, existence, and global stage-count changes are not claimed. In particular we do not tabulate the roots of the outer old eliminant.
 
 Run `sdirk16-affine-linked-fresh-finite-clocks.py` beside the tracked sealed provider `sdirk16-affine-linked-terminal-one-old-a-exclusion.py`. One replay verifies the genuine \(a=0\) probe, the sixteen terminal-coefficient kernel cuts, and the sixty first-clock cover vetoes with one shared head. This is a mathematical and exact-arithmetic certificate, not a Lean theorem.
+
+## A full-rank first-three prefix is necessary in the regular linked affine fresh-terminal chart
+
+**Result.** Keep exactly the real order-ten width-sixteen fixed-head causal six-site chart of the finite-abscissa theorem: actual feed and protection, weighted adjoint, distinct nonzero live masses and shares, nonzero grouped defect mean, no length-three pure mean kernel, regular affine old labels \(1,a,b=2a-1\) with \(K(1)K(a)K(b)\gamma\ne0\) outside \(3a-5=0\), zero masks, non-old first two and terminal clocks, and a nonzero linked second tap. The first three chronological rows of the actual grouped input bank \((\mathbf V,X\mathbf V,EQ)\) have rank three, where \(\mathbf V=\mathcal E(K)\) and \(Q=(X-1)(X-a)(X-b)\). This holds for all six literal assignments of the old third and penultimate clocks. It is a rank obstruction only, not a reconstruction, a count of taps or tableaux, or an existence decision.
+
+### Three necessary rows depending only on the old parameter and the terminal
+
+Write the six clocks in their actual order \(y,z,i,d,\tau,T\). The middle two clocks \(i,d\) and penultimate \(\tau\) are the three old labels, and \(T\) is genuinely non-old. Write \(Q_i=Q/(X-i)\), \(P_2=(X-y)(X-z)\), and \(\mu=J-I\). On every old site \(j\), a model \(\mathcal E(F)\) has mean \((1-u_j/K(j))F(j)\), with nonzero multiplier by zero masks. The three right inputs are actual old-null columns paid through length three.
+
+If the prefix has rank less than three, a nonzero linear combination vanishes at \(y,z,i\). The old entry \(i\), with \(\mathbf V_i\ne0\) and \(EQ(i)=0\), makes its first two coefficients proportional to \((-i,1)\). The coefficient of \(X\mathbf V\) cannot be zero, because \(Q(y)\ne0\). Normalize to
+\[
+ v=(X-i)\mathbf V-\eta EQ,\qquad
+ \eta=\frac{\gamma(y-i)}{C(y)},\qquad F=K-\eta Q_i .
+\]
+The first-row formula \(C(y)\mathbf V_y=\gamma Q(y)\) gives the expression for \(\eta\). The actual model of \(v\) is \((X-i)F\): its old interpolation is \(X-i\), since \(K(j)\ne0\) and \(Q(j)=0\). At \(x=y,z\), this same zero read states \(F(x)=u_x\), as \(x-i\ne0\).
+
+Use the scalar notation \(B(X)=b_0+\ell X\), \(b_0=q_2-Tq_1,\ \ell=Tq_0-q_1,\ q_s=\mathcal M(X^sQ)\). The true first two means are \(u_x=-rB(x)\) with the same \(r\). Thus \(F+rB\) is a scalar multiple of \(P_2\). The functional
+\[
+ \Psi_T(F)=\mathcal M(Q(X-T)F)
+\]
+kills \(P_2\) by the actual scalar precision, and kills \(B\) by \(b_0(-\ell)+\ell b_0=0\). Hence \(\Psi_T(F)=0\).
+
+Because \(v\) vanishes at the first three coordinates, the strictly lower grouped operator \(S-I\) sends it to a vector supported only at \(\tau,T\). Its actual model is \(\mu((X-i)F)\). The first three weighted moment rows on this length-at-most-four primitive therefore give
+\[
+ \Xi_{T,\tau,i}(F)
+   =\mathcal M((X-\tau)(X-T)\mu((X-i)F))=0 .
+\]
+
+There is a second consequence of the same support, using its zero entries at \(i,d\). The normalized terminal unit has literal model \(R_T\) by the full moment model and the last column of the genuine unit-diagonal primitive. The difference of this unit and \(\mathcal E(R_T)\) spans the one-dimensional mean decoder kernel. It is nonzero: if the unit were \(\mathcal E(A)\) for a polynomial \(A\) of degree at most four, its three zero old entries would imply \(A=Q\) times an affine polynomial, and its zero entries at \(y,z\) would imply \(A=0\). At each off-terminal old site \(j\), removing the common nonzero multiplier \(1-u_j/K(j)\) therefore shows that \(\mu((X-i)F)(j)\) equals one common scalar times \(R_T(j)\) when the actual primitive defect entry there is zero. In particular
+\[
+ \Lambda_{T,i,d}(F)
+  =\frac{R_T(d)\mu((X-i)F)(i)-R_T(i)\mu((X-i)F)(d)}{i-d}=0 .
+\]
+Only the true difference of distinct old clocks is canceled; the polynomial evaluation uses divided differences before specialization and never divides by a terminal model value. The two middle orders are not identified by symmetry. These three rows are affine, affine and quadratic in \(T\), respectively, and none involves \(y\) or \(z\).
+
+### Exact finite projection with all six roles
+
+Use the established \(D_o=a^3-7a^2+10a-2,\ S_2=a^2-4a+2,\ H_0=(a-3)(a-2)^2(a-1)^3\), and \(K_n=2D_o K,\ C_n=3S_2D_o C\). Replace the basis \(K_n,Q_i\) by \(L_i,Q_i\) using the exact polynomial identity
+\[
+ K_n=\rho_i L_i+([X^2]K_n+\rho_i\pi_i)Q_i .
+\]
+By literal \(i=1,a,b\), the triples \((\rho_i,\pi_i,L_i)\) are
+\[
+\begin{array}{c|c|c|l}
+i &\rho_i&\pi_i& L_i\\ \hline
+1&S_2&a-3&2a+2+(4a-12)X+(3-a)X^2\\
+a&1&a^3&-16a^3+47a^2-50a+16+
+ (18a^3-54a^2+60a-18)X-a^3X^2\\
+b&D_o&1&-2+4X-X^2 .
+\end{array}
+\]
+The \(\rho_i\) are nonzero in the chart and \(K_n,Q_i\) are independent since their evaluations at the other old labels are nonzero and zero respectively. Therefore the three rows evaluated on \(L_i,Q_i\) must have rank at most one. Let \(E,G,H\) be the three minors using \((\Psi,\Xi),(\Psi,\Lambda),(\Xi,\Lambda)\). Their \(T\) pads are \(2,3,3\).
+
+The exact free-moment and quartic-model computation gives old degree caps of \(E,G\) by role
+\[
+\begin{array}{c|rrrrrr}
+(i,\tau)&(1,a)&(1,b)&(a,1)&(a,b)&(b,1)&(b,a)\\ \hline
+E&6&6&7&8&4&5\\
+G&8&8&13&10&10&7 .
+\end{array}
+\]
+This uses only moments through degree six and the independent five coefficients of each quartic model; specializing to the three actual \(R_T\) coefficients cannot increase the bounds. In particular the padded resultant \(\operatorname{Res}_{2,3;T}(E,G)\) has old caps \(34,34,47,44,32,29\). All six leading coefficients separate over the actual sealed head. No factor of any resultant is removed. If a finite actual terminal exists, all padded resultants of pairs of rows vanish even at specialized degree drops. Over the exact full real cover of the first resultant, use the other two padded pair resultants when they separate; otherwise cover a \(T\)-polynomial with a separated leading coefficient, and retain every box where all three original minors can vanish. A separated leading coefficient is verified on every required lift. No old collision or near-forbidden interval is used to omit a box.
+
+### Homogeneous first-clock lift and final cut
+
+At a retained box write \((s,t)\) for any of the three functional rows on \(L_i,Q_i\), choosing one with separated \(t\). Such a row is verified at every retained box. The true normalized linear relation \(K_n-(2D_o\eta)Q_i\) gives
+\[
+ e_h=([X^2]K_n+\rho_i\pi_i)t+\rho_i s=(2D_o\eta)t,\qquad
+ d_y=2H_0t-[X]C_n\,e_h,\qquad
+ Y=2H_0 i t+[1]C_n\,e_h .
+\]
+Since \(2D_o\eta=2H_0(y-i)/C_n(y)\), this yields \(Y=y d_y\) without division.
+
+Apply the already-paid endpoint polynomial from the finite-abscissa proof, homogenized in this first clock. With \(F^\tau=Xb_0-c+\tau B\), \(Q_\tau=Q/(X-\tau)\), define
+\[
+\begin{split}
+ C_h&=[1]C_n\,d_y+[X]C_n\,Y,\\
+ n_h&=C_h\{([X]K_n+\tau[X^2]K_n)d_y+[X^2]K_n\,Y\}
+                 -2H_0 Q_\tau^h(Y,d_y),\\
+ E_h&=\Delta_T\big(n_h QF^\tau
+       +K_n(\tau)C_h Q_\tau[d_y F^\tau+(Y-d_y X)B]\big).
+\end{split}
+\]
+Here \(Q_\tau^h\) is the degree-two homogeneous form of \(Q_\tau\). At a physical lift \(E_h=6S_2D_o^2d_y^2 E_\tau(y,T)=0\); no fitted tap or division by \(d_y\), a model coefficient, or a response is used. The exact old, skipped-old, terminal-lift, and joint-box counts are
+\[
+ (14,5,27,9),\ (14,5,27,9),\ (19,6,37,13),\
+ (18,6,36,12),\ (16,5,31,11),\ (11,5,16,6).
+\]
+All sixty joint boxes fail this genuine endpoint equality by more than \(2^{-16}\). This excludes a singular first-three prefix and proves the asserted rank condition. The full-rank case remains a separate feasibility problem.
+
+Run the same three-level finite-abscissa checker with `--singular-prefix` for this test. The default still runs the three original finite-abscissa checks, and the new option uses the same single sealed-head provider. There are no stored root boxes and no Lean or unrestricted lower-bound claim.
+
+## No old zero of C in the regular linked affine fresh-terminal chart
+
+**Result.** In the same real width-sixteen fixed-head regular affine linked fresh-terminal chart as the finite-abscissa theorem, \(C(1)C(a)C(b)\ne0\). This is a specialized feasibility exclusion, not a full-rank assumption or an unrestricted stage-count change. In particular no second response is divided and the first-three rank result is not needed.
+
+### Exactly how an old zero changes the endpoint row
+
+Use the existing directed endpoint polynomial
+\[
+ E_\tau=\Delta_T\{n_\tau QF^\tau+K(\tau)C(y)Q_\tau[F^\tau+(y-X)B]\},\qquad
+ n_\tau=C(y)K[y,\tau]-\gamma Q_\tau(y).
+\]
+Let \(i\) be the actual old clock at which \(C(i)=0\). Then \(C(y)=C_1(y-i)\), regardless of whether \(C_1\) is used as a pivot. If \(\tau\ne i\), then \(Q_\tau(y)=(y-i)(y-d)\), with \(d\) the third literal old label. Both summands have the exact factor \(y-i\); in the quotient the two factors \(n_\tau,C(y)\) are replaced by \(C_1 K[y,\tau]-\gamma(y-d),C_1\), respectively. The actual \(y\) is non-old, so \(y-i\ne0\). This is a genuinely independent factor from the already canceled \(y-\tau\). If \(\tau=i\) there is no such independent factor: the checker keeps the potentially quadratic \(E_\tau\), with no second cancellation at the same clock. Call the used polynomial \(\widehat E_\tau\), of bidegree \((d_y,2)\) with \(d_y=1\) or \(2\) in the two cases.
+
+In the usual scale \(C_n=3S_2 D_o C\), the exact old evaluations are \((a-3)S_2 G_1,\ (2-a)G_a,\ -D_o G_b\), with
+\[
+ G_1=4a^2-7a+1,\quad
+ G_a=a^5-14a^4+60a^3-90a^2+45a-6,\quad
+ G_b=2a^3-14a^2+23a-9 .
+\]
+The other factors are excluded by the regular guards. The full exact real old covers of these three polynomials have \(2,5,3\) boxes, respectively. No interval resembling an exceptional old label is silently excluded.
+
+### Two shared projections sufficed
+
+At each old box use the actual \(X_c,G_c\) of the finite-abscissa proof and the same literal penultimate \(\tau\):
+\[
+ P(T)=\operatorname{Res}_{d_y,4;y}(\widehat E_\tau,G_c),\qquad
+ S(T)=\operatorname{Res}_{d_y,6;y}(\widehat E_\tau,X_c).
+\]
+These are necessary even with degree drops at the actual finite \(T,y\). Their \(T\)-degree caps are \(16,18\) if \(\tau=i\) and \(12,15\) otherwise, by the two existing bidegree bounds and padded homogeneity. The replay certifies separation of both leading coefficients in all thirty old-box/penultimate roles. It uses interval interpolation with the exact existing \(y\)-coefficient caps; in the unequal case the monic quotient has coefficients \(E_1+iE_2,E_2\) for the exact \(E_\tau=E_0+yE_1+y^2E_2\). There is no division by the linear coefficient.
+
+Cover all real \(T\) roots of \(P\). The counts by \(i=1,a,b\) are respectively \(14+14,\ 40+56,\ 12+28\), split by \(\tau=i\) first and \(\tau\ne i\) second. The second padded projection separates by more than \(2^{-86}\) on every one of the 164 terminal boxes. Thus no \(y\)-lift is needed; no root or factor of either terminal projection is removed.
+
+#### Consequence for the alternative order of projection
+
+At a physical \((a,T,\tau)\), the established endpoint coefficient \(J_\tau=\Delta_T(QF^\tau)\) is nonzero and independent of \(y\). In the direct endpoint identity, \(-(y-\tau)E_\tau=K(\tau) C(y)B_y\,\Delta_T(Q_\tau P_2)+f(y)J_\tau\). The product \(B_y\,\Delta_T(Q_\tau P_2)\) is polynomial in \(y\) of degree at most two after the true scalar graph \(z=Z/B_y\). If \(E_\tau(a,\cdot,T)\) were identically zero and \(C\) nonconstant, then \(C\) would divide \(f\) and hence \(\gamma Q\), contrary to the just-proved old zero exclusion. If \(C\) is constant, the cubic term \(f_3=K_2/3\) is nonzero: \([X^2]K_n=-(a-2)^2(a-3)\) by the regular affine formulas, and the right-hand correction through \(B_y\) has degree at most two. Thus the directed endpoint row is also nonzero on every physical \((a,T,\tau)\) fibre, with at most two first clocks on each. This guards the alternative projection order only; it does not settle the remaining regular nonzero-\(C\) feasibility problem.
+
+Run `sdirk16-affine-linked-fresh-finite-clocks.py --c-zero-fibres` beside the same sealed head provider. This test needs neither the earlier singular-prefix exclusion nor a separate numerical head. It is exact interval arithmetic with no stored root boxes, not a Lean theorem.

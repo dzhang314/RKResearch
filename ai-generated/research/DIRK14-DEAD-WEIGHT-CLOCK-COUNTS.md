@@ -15632,3 +15632,116 @@ from §§15.34 and 16.1 checks the mask products
 three-label tests, and the \(30/302\) four-label test.
 All compensated integrals here use actual forward
 word grades and the same fixed scalar coefficients.
+
+
+### 18.33. Three active cubic labels are impossible at the unique eleventh receiver
+
+**Scope.** Keep §18.32 with first proper weighted row at
+physical eleven and no earlier copy of its clock \(a\).
+Its zero cubic pools cannot have exactly three active
+numerical labels in the strict prefix. The one- and
+two-active cases and any repeated current are separate.
+
+Let \(D=S\setminus\{a\}\), \(Q=XP_D\), \(H=(X-a)Q\).
+There are four strict extras; the actual current has
+\(\delta=\omega_a,\ \kappa=\omega_a^2H'(a)\).
+Both raw rows ignore each active block by the zero
+cubic pools and the three paid \(\mathfrak w C^jd\) tests.
+Causally concentrate the cubes, and then the passive
+\(\beta\)-taps with their nonzero seeds. This gives three
+real fifth axis lifts via \(d,Cd,C^2d\), five unit-seeded
+measurements on \(D\), and one spare \(s\) at \(\tau\in D\)
+with arbitrary seed \(\gamma\) and zero raw \(\beta\)-tap.
+The dirty heads keep their original seeds, and both
+rows ignore them. All lifts and comparisons are causal
+prefix assertions; no rooted square is used after a shear.
+
+**Rank zero.** The measured fifth has rank at most one.
+If zero, a fifth spare axis would leave measured sixth
+rank at most one, while the first-two hulls \(Jp,J(Xp)\)
+of §16.9 give independent sixths by matching all four
+actual fifth axes. Hence all passive sites are fifth-clean.
+The fourth is \(d\mathcal P_1\): if it filled all three
+axes, the marked \(X(X-y)\) at the first seeded passive
+proper row would give a nonzero fifth there. Its actual
+grade-four scalar rule forces all three seeded dirty
+heads earlier and \(y\) distinct from them by the short
+hull guard. The actual \(Ad=ACd=0\) and affine fourth
+then give the 840/90187 first-clean test of §15.10,
+as in §16.8. An earlier zero-seed passive row has no
+marked scalar or cubic input to those equations.
+
+**Rank one and the last pair.** Choose an actual fifth
+\(z\) with measured part \(N/(\omega_x P_D')\),
+\(0\ne N\in\mathcal P_2\), via the two \(\beta\)-moments.
+Its first shift adds an independent sixth. The sixth
+on **all** passive coordinates is \(z\mathcal P_1\).
+Write \(B\) for the strict passive submatrix and \(G(p)\)
+for its scalar input. The genuine fifth-axis compensations
+and primitive corrections give
+\[
+ B G(p)=G(Jp)+q_p(C)z\quad(\deg p\le5),\qquad
+ Bz=q_z(C)z,\qquad \deg q_p,\deg q_z\le1 ,
+\]
+using \(z\) with its dirty reads removed.
+If \(z_s=\gamma z_\tau\), the pair contrast annihilates
+the full sixth and its strict scalar tests calibrate all
+pools of its advance to zero (there are just six nodes
+\(0,D\)). The genuine advanced axes kill the dirty taps.
+Thus the contrast line is \(A,C\)-invariant and seed-zero,
+impossible by full \(E_{11}^+\).
+
+With nonzero contrast, keep an earlier zero \(z\)-read
+if present, or causally clear the later one. The carried
+seed is nonzero, and the site is sixth-clean. Its true
+degree-five rule ignores all three axis taps, so requires
+the four other \(D\)-measurements earlier by the short
+hull. The later mate is therefore the last passive site.
+Use the original coordinates for its column. If the
+earlier mate is unseeded, it is the spare, where
+\(z_s\ne0\). The degree-five \(\tau\)-cardinal on \(0,D\)
+marks precisely the last measured column. At the earlier
+seed-zero spare its vanishing column read kills the
+affine correction at \(\tau\). This gives the actual
+diagonal \(JL_\tau(\tau)\) and the zero-seed last-column
+residual of §16.10 (30/859), with only the current tap
+\(\omega_a\) later. It needs no nonzero raw spare tap.
+
+**The paid seventh.** Otherwise fit \(p\) on \(0,D\) to
+the erased-dirty \(z\) off the last passive site: zero at
+zero, \(z_x\) off \(\tau\), and the earlier \(\tau\)
+read divided by its nonzero seed. The input \(G(p)-z\)
+is supported on the last passive column. Its earlier
+zero rows yield \(Jp=q p\) on \(D\) for an affine \(q\).
+
+The genuine \(-\Delta Q\) is scalar \(JQ(C)g\) strictly.
+It is independent of \(z\mathcal P_2\) by the nonzero
+pair contrast and \(JQ(\tau)\ne0\). The three dirty
+axes, three actual \(z\)-shifts and this pure fill the
+true seventh. The actual sixth \((C-\tau)z\), matching
+\((X-\tau)p\) after the three dirty corrections, advances
+to a compensated seventh with scalar reads
+\(Jp_1\), \(p_1=(X-\tau)p\). Its model and the same
+pair contrast give, on \(D\setminus\{\tau\}\),
+\[
+ JQ(\tau)Jp_1(x)-Jp_1(\tau)JQ(x)
+       \ \in\ (x-\tau)z_x\,\mathcal P_1 .
+\]
+Thus \(Jp\in p\mathcal P_1\) on \(D\) and this second
+affine fit give ten and four cleared third-site
+cofactors, respectively: for reads \(f\in v\mathcal P_1\)
+on \(R\) of size three use
+\(\sum_{x\in R} f_x\prod_{y\ne x}v_y/P_R'(x)=0\).
+
+The equations are homogeneous cubics in the three
+coefficients of \(N\) and \(U=p(\tau)\), without a pure
+\(U^3\) term before reduction. Their four monomial shifts
+span all 34 quartics except \(U^4\) in the exact test;
+in particular they span each fourth power of a coefficient
+of \(N\), contradicting \(N\ne0\). The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+mode `--physical-eleven-unique-three-active` checks all
+30 ordered \(a,\tau\) roles. The \(JQ(\tau)\) and
+full-rank products are \([1036,131]\) at \(1237\) and
+\([41952,73313]\) at \(100279\). The split minors lift
+by §13. No candidate division or assumed raw weight
+equality enters this new guard.

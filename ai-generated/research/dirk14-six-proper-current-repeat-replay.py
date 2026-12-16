@@ -3726,3 +3726,93 @@ if '--physical-ten-seed-zero-old-a-two-hulls' in __import__('sys').argv[1:]:
     for p,S in ((1237,[184,435,507,731,803,1054]),
                 (100279,[26138,39768,49844,50436,60512,74142])):
         check_two_hulls(p,S)
+
+
+if '--physical-eleven-unique-three-active' in __import__('sys').argv[1:]:
+    from itertools import combinations
+
+    def mons(d,k):
+        if k==1:return [(d,)]
+        return [(i,*m) for i in range(d+1) for m in mons(d-i,k-1)]
+    def test_physical_eleven_unique_three(p,S):
+        ext=_dirk14_external_shared()
+        inv,hull,_,card,J,*_=ext["helpers"](p,S)
+        def poladd(F,G):
+            T=F.copy()
+            for m,v in G.items():
+                T[m]=(T.get(m,0)+v)%p
+            return T
+        def scale(F,v):return {m:c*v%p for m,c in F.items()}
+        def mul(F,G):
+            T={}
+            for m,c in F.items():
+                for n,d in G.items():
+                    w=tuple(x+y for x,y in zip(m,n))
+                    T[w]=(T.get(w,0)+c*d)%p
+            return T
+        def linear(c):return dict(zip(reversed(mons(1,len(c))),c))
+        def coef(z,F,C):
+            A={}
+            for x in C:
+                u=F[x]
+                for y in C:
+                    if y!=x:
+                        u=mul(u,z[y])
+                A=poladd(A,scale(u,inv(prod(x-y for y in C if y!=x))))
+            return A
+        k=4
+        def rank(F,d):
+            cols=mons(d,k)[1:] # exclude pure T^d
+            j={c:i for i,c in enumerate(cols)}
+            L={}
+            pp=1
+            for f in F:
+                for b in mons(d-3,k):
+                    v=[0]*len(cols)
+                    for c,y in f.items():
+                        cb=tuple(i+j for i,j in zip(c,b))
+                        if cb not in j:
+                            assert not y
+                        else:
+                            v[j[cb]]=y
+                    for i,w in enumerate(v):
+                        if not w:continue
+                        if i in L:v=[(x-w*y)%p for x,y in zip(v,L[i])]
+                        else:
+                            pp=pp*w%p
+                            L[i]=[x*inv(w)%p for x in v];break
+            return len(L),pp
+        product=guard=1
+        count=0
+        for a,t in permutations(S,2):
+            D=[x for x in S if x!=a]
+            T=[0,*D]
+            def shapes(x):
+                z=inv(J(card([0,*S],x),a)*prod(x-y for y in D if y!=x))
+                return [z,z*x,z*x*x,0]
+            z={x:linear(shapes(x) if x!=t else [0,0,0,1]) for x in D}
+            Jp={};Jpp={}
+            for x in D:
+                Jp[x]={}
+                Jpp[x]={}
+                for y in D:
+                    L=card(T,y)
+                    Jp[x]=poladd(Jp[x],scale(z[y],J(L,x)))
+                    Jpp[x]=poladd(Jpp[x],scale(z[y],J([0]+L,x)-t*J(L,x)))
+            E=[coef(z,Jp,C) for C in combinations(D,3)]
+            B=[x for x in D if x!=t]
+            C={x:J(hull(T),x) for x in D}
+            assert C[t]
+            guard=guard*C[t]%p
+            w={x:poladd(scale(Jpp[x],C[t]),scale(Jpp[t],-C[x])) for x in B}
+            zp={x:scale(z[x],x-t) for x in B}
+            E.extend(coef(zp,w,R) for R in combinations(B,3))
+            assert len(E)==14
+            r,v=rank(E,4)
+            assert r==34,(p,a,t,r)
+            product=product*v%p
+            count+=1
+        assert (count,guard,product)=={1237:(30,1036,131),100279:(30,41952,73313)}[p]
+        print("physical eleven, three cubic labels, paid seventh:",p,count,guard,product)
+    for p,S in ((1237,[184,435,507,731,803,1054]),(100279,[26138,39768,49844,50436,60512,74142])):
+        test_physical_eleven_unique_three(p,S)

@@ -3,7 +3,6 @@ module
 public import RKCert.ReviewedNative.Chronological.AnchoredPrecedingPrimitiveHeadLine
 public import RKCert.ReviewedNative.Chronological.AnchoredTerminalClockErrorResidue
 public import RKCert.ReviewedNative.Chronological.RationalRegularResidueRead
-import RKCert.ReviewedNative.Chronological.ProperClockEigenPairing
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega
@@ -19,30 +18,6 @@ open Module Matrix Reverse
 variable {K : Type*} [Field K]
 
 set_option maxHeartbeats 1100000
-
-private theorem exists_clock_eigenvector {I β : Type*} [Fintype I] [Fintype β] [Nonempty β]
-    (x : I → K) (V : Matrix I β K) (G : Matrix β β K)
-    (inj : Function.Injective V.mulVecLin)
-    (law : ∀ i j, (V*G) i j=x i*V i j) :
-    ∃ (ξ : K) (z : β → K), z≠0 ∧ G *ᵥ z=ξ • z := by
-  classical
-  let j := Classical.choice (inferInstance : Nonempty β)
-  let u := (Pi.single j (1:K) : β → K)
-  have u0 : u≠0 := by
-    intro zero
-    have q := congrFun zero j
-    change (Pi.single j (1:K) : β → K) j=0 at q
-    rw [Pi.single_eq_same] at q
-    exact one_ne_zero q
-  obtain ⟨i,hi⟩ : ∃ i, (V *ᵥ u) i≠0 := by
-    by_contra! all
-    exact u0 (inj ((funext all).trans (map_zero V.mulVecLin).symm))
-  have row0 : V i≠0 := by
-    intro h
-    exact hi (by change V i ⬝ᵥ u=0; rw [h,zero_dotProduct])
-  have left : V i ᵥ* G=x i • V i := funext (law i)
-  obtain ⟨z,ze,zn⟩ := (proper_clock_left_eigen_pairing x V G inj law (x i) (V i) left).2 row0
-  exact ⟨x i,z,fun q => zn (by rw [q,map_zero]),ze⟩
 
 /-- In the equal-error, full-visible preceding allocation, the
 first-jet-normalized terminal transfer supplies the head clock
@@ -115,47 +90,11 @@ theorem ResidualBand.first_deficient_early_head_clock_lift
   have wa0 : wA≠0 := fun eq => wp (congrFun eq p)
   have headLine := P.first_deficient_preceding_primitive_head_line origin top tri large near a b ab w hw
     ha hb short rankA rankB invis wa0
-  obtain ⟨ξ,z,zn,eig⟩ := exists_clock_eigenvector (fun i : {i : I // x i≠0} => x i.val) V₂ G₀ inj law
+  obtain ⟨ξ,z,_,eig,err,notZero⟩ :=
+    P.first_deficient_terminal_clock_error_witness origin top tri large near short L U G
+      regHead regG tr shift prim cap inj law matching
   let E : I → β → K := fun i j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)
   let eC : I → K := fun i => E i ⬝ᵥ z
-  have notZero : eC≠0 := by
-    obtain ⟨i,_,_,seen⟩ :=
-      P.first_deficient_terminal_clock_error_detects_eigen origin top tri large near short U G regHead regG
-        shift prim cap inj law matching ξ z zn eig
-    exact fun q => seen (congrFun q i)
-  have qClk := (physicalPrefix_reads_as_products P.primitiveMatrix P.x P.W L).2
-  change Q*diagonal x=T at qClk
-  have readError (j : β) :
-      rationalRead Q (fun i => (rationalRowShift G (U i)-x i • U i) j)=0 := by
-    have right : (fun i => (x i • U i) j)=rationalRead (diagonal x) (fun i => U i j) :=
-      funext fun i => (rationalRead_diagonal_apply x (fun i => U i j) i).symm
-    change rationalRead Q ((fun i => rationalRowShift G (U i) j)-(fun i => (x i • U i) j))=0
-    rw [map_sub,right,← LinearMap.comp_apply,← rationalRead_mul,qClk]
-    apply sub_eq_zero.mpr
-    funext i
-    change (Q.map (algebraMap K (RatFunc K))*(U.map (parameterShift (1:K))*G)) i j=
-      (T.map (algebraMap K (RatFunc K))*U) i j
-    rw [← Matrix.mul_assoc,tr]
-  have errCol (j : β) : (fun i => E i j)∈prefixErrors P.W c := by
-    let v : I → RatFunc K := fun i => (rationalRowShift G (U i)-x i • U i) j
-    have rv (i : I) : (v i).intDegree≤0 := (mem_regularRationalRows _).mp (shift i) j
-    apply (Submodule.Quotient.mk_eq_zero _).mp
-    apply L.injective
-    rw [map_zero]
-    change (L.toLinearMap.comp (prefixErrors P.W c).mkQ) (infinityResidue ∘ v)=0
-    rw [← LinearMap.toMatrix'_mulVec]
-    change Q.mulVecLin (infinityResidue ∘ v)=0
-    funext i
-    rw [← (rationalRead_regular_residue Q v rv i).2,readError j,Pi.zero_apply,
-      infinityResidue_eq_zero_of_below (Or.inl rfl : rationalGrowthBelow (0 : RatFunc K) 0)]
-    rfl
-  have err : eC∈prefixErrors P.W c := by
-    have eq : eC=∑ j : β, z j • (fun i => E i j) := by
-      funext i
-      change (∑ j, E i j*z j)=(∑ j : β, z j • (fun k => E k j)) i
-      simp only [Finset.sum_apply,Pi.smul_apply,smul_eq_mul,mul_comm]
-    rw [eq]
-    exact Submodule.sum_mem _ (fun j _ => Submodule.smul_mem _ _ (errCol j))
   obtain ⟨w0,hw0,err0⟩ := err
   change (fun i : I => w0 i.val)=eC at err0
   have errHead : (fun i : A => eC (iA i))≠0 := by

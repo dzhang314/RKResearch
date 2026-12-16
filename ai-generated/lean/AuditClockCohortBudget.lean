@@ -1,0 +1,12 @@
+module
+
+import RKCert.ReviewedNative.ClockCohortBudget
+
+open RKResearch.Certified.SDIRKReusableCohorts
+
+#check @younger_meeting_pair_card_le
+#check @cohort_clock_load_lt_five_mul
+#check @exists_paid_clock_weight_schedule_above_five_mul
+#print axioms younger_meeting_pair_card_le
+#print axioms cohort_clock_load_lt_five_mul
+#print axioms exists_paid_clock_weight_schedule_above_five_mul

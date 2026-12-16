@@ -13,7 +13,9 @@ namespace RKResearch.Certified.Graded.Chronological
 open Matrix
 open scoped Classical
 
-private theorem degree_two_guard {K : Type*} [Field K] {m : ℕ} (pos : 0<m)
+/-- The paid integer units and one endpoint unit make the scalar
+signed-grade shift factor nonzero throughout the guarded interval. -/
+theorem degree_two_guard {K : Type*} [Field K] {m : ℕ} (pos : 0<m)
     (units : ∀ n : ℕ, 0<n → n≤m → (n:K)≠0) (endUnit : ((m+1:ℕ):K)≠0)
     {k : ℤ} (lo : -(↑(m-1:ℕ):ℤ)≤k) (hi : k≤0) : (k:K)-2≠0 := by
   let n := (2-k).toNat

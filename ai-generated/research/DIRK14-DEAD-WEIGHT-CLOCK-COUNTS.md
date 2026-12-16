@@ -2342,3 +2342,269 @@ uses the exact initial reflected restriction injection
 at grade seven and the two actual outside receivers,
 not an asserted generic grade-eight injection or any
 assumption on five or more dead labels.
+
+## 15. Fully shared twelve-dead masks and two successive retaps
+
+**Written chronological restrictions.** In the width-twenty real
+order-fourteen mask with twelve dead rows, \(m\) is the number
+of numerical dead labels, and \(e\) counts those shared with
+live labels other than the literal terminal's unit clock.
+The pooled restriction below applies at \(e=m\). The retap
+and tail obstruction apply at \(e=m=5\) with a dead literal
+origin. In that case the first live row occurs by stage ten.
+No whole-mask or unrestricted stage-count exclusion follows.
+
+### 15.1. The actual pooled matrix
+
+If all dead labels are shared, the scalar terminal parameter
+is pinned: literal \(c_1=0\) would be an unshared dead label
+if \(\sigma=56b_{20}\ne1\), since \(G_\sigma(1)=\sigma-1\)
+in [the live terminal family](DIRK14-GENERIC-SHARED-CLOCK-CHRONOLOGY.md).
+Thus the eight distinct live inventory is the Lobatto set
+\(\mathcal X=\{0,1\}\cup\{D=0\}\), with \(L=P_7(2x-1)\)
+and \(D=L'/56\). No dead stage has clock one. Forward
+\(F_6^+\) is dead already for words: its eight paid scalar
+powers separate the eight distinct live sites. The
+reflected \(F_7^-\) localizes to the dead labels: if
+\(m\le6\), apply the hull detector of §13 at grade \(7+m\)
+to the \(7-m\) unshared nonunit live sites. If \(m=7\)
+there are no such sites. Its literal reflected origin
+read is zero. Its seven unweighted scalar moments
+therefore kill every clock pool.
+
+For each live \(\lambda\), write \(i(\lambda)\) for its
+unique live row, \(\beta_\lambda=b_{i(\lambda)}\), and
+\(M_{\lambda\mu}=\sum_{c_j=\mu}a_{i(\lambda),j}\).
+Let \(Jp(x)=\int_0^x p\), \(Kp(x)=\int_x^1p\), and
+\(M^\star=W^{-1}M^TW\), \(W=\operatorname{diag}(\beta)\).
+The true scalar primitive conditions give \(Mp=Jp\)
+through degree five on the live rows. Pooling the actual
+reflected primitive defects gives \(M^\star p=Kp\)
+through degree six. In the latter equation the donor
+live rows for label \(\mu\) can only be at or after its
+first physical occurrence \(j(\mu)\). If at most five
+nonterminal live clocks were in that suffix, the reflected
+hull of those clocks including the literal reflected
+origin would kill all marked input. Its integral to
+\(1-\mu\) is nonzero by the pinned ordered tuple check
+(§13, and [length five here](DIRK14-GENERIC-SHARED-CLOCK-CHRONOLOGY.md));
+the singleton integral is \(- (1-\mu)^3/6\).
+Thus every nonterminal label first occurs no later than
+the second nonterminal live row.
+
+Put \(P(x)=xD(x)/429=\prod_{\mu\in\mathcal X\setminus\{1\}}(x-\mu)\).
+The actual terminal column is zero. Let \(M_0\) integrate
+the degree-six interpolant on the seven nonterminal nodes.
+Then \(M_0^\star p=Kp\) through degree six, by
+\((p,M_0q)_W=\int pJq=\int(Kp)q\) for \(\deg p,\deg q\le6\):
+the error is orthogonal to degrees through six and has
+zero terminal read, so the possible \(L\)-component
+vanishes. The difference \(M-M_0\) ignores the terminal
+input and kills polynomials through degree five, so is
+a column times the leading-coefficient functional on
+that interpolant. Exactness of its adjoint through
+degree six puts that column on the \(L\)-line. Hence
+\[
+       M_{\lambda\mu}=
+       \frac{\displaystyle J\!\left(\frac{P(x)}{x-\mu}\right)(\lambda)
+                       +\eta L(\lambda)}{P'(\mu)}
+       \quad(\mu\ne1),\qquad M_{\lambda,1}=0.                 \tag{20}
+\]
+All divisions by \(x-\mu\) are exact polynomials. When
+literal row one is live, its zero row forces \(\eta=0\).
+Equation (20) never identifies an individual repeated-clock
+coefficient with its pooled entry.
+
+### 15.2. The first live pair must retap through a dead row
+
+Now take \(m=e=5\) and a dead literal origin. The pinned
+tuple test under \(F_7^-\) localization forces the first
+five reflected nonunit live clocks shared. Thus the
+first two forward live clocks \(a,b\) are the only
+unshared nonterminal ones, both proper interior nodes.
+Their physical rows \(i_a<i_b\) satisfy \(M_{ab}=0\),
+so (20) fixes
+\(\eta=-J(P/(x-b))(a)/L(a)\ne0\) by the pinned
+length-five integral; \(L\) is nonzero at every Lobatto
+node. Hence the forward seventh pure
+live image is exactly the \(L\)-line. The first live
+row \(a\) sees all five shared labels earlier as dead
+stages: if a proper shared label were absent, the
+degree-five hull of the other possible inputs (including
+zero and \(a\), but not the unavailable \(b,1\)) would
+contradict the exact primitive by the pinned length-four
+test. Omitting a zero pooled proper-shared tap gives
+the same contradiction.
+
+Set \(Q=P/((x-a)(x-b))\) and \(v=AQ(c)-JQ(c)\in F_6^+\).
+On dead rows before \(i_a\), \(v_j=-JQ(c_j)\); on
+\(i_a<j<i_b\), add \(a_{j i_a}Q(a)\). There is no
+shared live input before either receiver, and \(v\)
+vanishes at all live rows. Let \(T\) interpolate \(JQ\)
+on the five shared nodes and zero at \(a,b\), of degree
+at most six. Comparing the reads of \(Av\) on the
+\(L\)-line at \(a,b\), the \(\eta\) in (20) cancels:
+\[
+       Q(a)\sum_{i_a<j<i_b} a_{i_b j}a_{j i_a}
+              =(JT)(b)-L(b)(JT)(a)/L(a).                     \tag{21}
+\]
+Only the constant-on-clock part uses pools. The exact
+nonvanishing certificate below forces a genuine dead
+retap in the open interval between the receivers.
+
+### 15.3. The reverse five-label split
+
+Write \(N=A^T\) in reverse, \(Y=I-C\), \(g=b\), and
+\(d^-=N Y^2g-Y^3g/3\). The actual reflected **word**
+\(F_7^-\) has zero read at \(i_b\) by localization; this
+does not assume anything from the cubic verifier.
+Its scalar primitives prescribe \(a_{j i_b}b_j/b_{i_b}\)
+as the unique degree-six quadrature on the seven suffix
+live nodes, including the actual current node \(i_b\)
+with its diagonal. At each shared live donor \(j\)
+this weight is nonzero: its cardinal numerator is the
+hull of the other six donor nodes, with reflected zero
+and five nonzero labels including \(1-b\), so use the
+pinned length-five check. Stage 19 has \(d^-_{19}\ne0\)
+by its actual first nonzero reflected read and the exact
+second primitive.
+
+For \(0\le j\le3\), \(NY^j d^-\in F_7^-\), so at
+\(i_b\) the five-label vector
+\[
+          R_\mu=\sum_{s>i_b,\ c_s=\mu}a_{s i_b}d^-_s
+\]
+has four zero scalar moments. Do not drop dead \(s\):
+their \(d^-_s\) may be nonzero. Thus \(R\) is zero
+or every coordinate is nonzero. Call a shared clock
+active if \(AQ(c)\ne0\) at a dead row there. Activity
+can only occur after \(i_a\). At any inactive proper
+label the shared live cubic is zero: the five paid
+pairings of \(v\) with \(d^-\) and clock powers through
+four separate the dead blocks, and \(d^-\) has zero
+total clock pool. Since \(v=-JQ(\mu)\) in that block
+and \(JQ(\mu)\ne0\) by the pinned length-four test,
+the live cubic is forced zero.
+
+If no dead stage follows \(i_b\), the row-19 product
+makes \(R\ne0\) and all four proper shared clocks
+need active dead rows between \(i_a,i_b\). In general
+\(R\ne0\) requires an after-\(i_a\) dead representative
+at each proper shared clock: either it is active or,
+if not, some later \(s>i_b\) gives \(a_{s i_b}d^-_s\ne0\)
+at that same clock. At the latter site the actual
+taps from \(i_a,i_b\) are both nonzero and satisfy
+\(a_{s i_a}Q(a)+a_{s i_b}Q(b)=0\). Thus \(R\ne0\)
+implies \(i_a\le9\). If \(R=0\), the nonzero
+row-19 product must be cancelled by a later dead row
+at its clock. The first retap (21) and this later
+contribution are separate requirements.
+
+### 15.4. The zero moment vector needs two later dead rows
+
+Suppose \(R=0\) with exactly one later dead row \(s\).
+Then \(i_b=13\), \(14\le s\le17\), and the cropped
+reflected word cubic has precisely the two nonzero
+entries at physical \(19,s\), the same clock. These
+entries have cancelling output products at \(i_b\);
+all other shared live reads are zero by the nonzero
+quadrature taps. Crop the eight actual reflected rows
+\(20,19,\ldots,13\) as local slots \(0,1,\ldots,7\).
+If \(\ell\) denotes the slot of \(s\), shear by
+\(S=I-(d^-_\ell/d^-_1)e_\ell e_1^T\), with the
+operators and seed transformed simultaneously.
+The shear is causal, commutes with the clock, and
+moves the dead seed to a nonzero one at \(\ell\).
+With \(G=\operatorname{diag}(Sg)\), take
+\(\widetilde A=G^{-1}SNS^{-1}G\), lower triangular
+with seed \(\mathbf1\),
+the same clocks, and cubic a nonzero multiple of
+\(e_1\). The last output row \(\omega^T\) has
+\(\omega_1=0\), with its former coefficient moved
+to \(\ell\) at the same clock. The physical slot
+order is unchanged. This output integrates all
+word inputs through grade six from \(0\) to \(r=1-b\)
+by the exact actual reflected row at \(i_b\); no
+ordinary adjoint order is assumed.
+
+Let \(\mathcal S\) be the five shared reflected
+labels, \(H=\prod_{\xi\in\{0,r\}\cup\mathcal S}(x-\xi)\),
+and \(U_\xi=J(H/(x-\xi))(r)\). On the seven distinct
+output slots \(\omega_\xi=U_\xi/H'(\xi)\). For
+\(m=0,1\), take \(K_m(x)=\int_x^r t^m\,dt\) and
+\(w_m=\omega^TC^m\widetilde A-(\omega\odot K_m(c))^T\).
+The word conditions kill the physical slot-1 read
+and give orthogonality to degrees \(5-m\) on the
+other slots, by exact \(\int x^m Jp=\int K_m p\).
+The cardinal coefficient at degree six and the
+actual last column then give, at those slots,
+\[
+       w_0(\xi)=\kappa/H'(\xi),\qquad
+       (w_1-rw_0)(\xi)=\tau(\xi-r)/H'(\xi),\qquad
+       \kappa=\omega_r^2 H'(r).
+\]
+At the actual penultimate slot 6 (physical row 14,
+including if it was the sheared dead row), its clock
+\(q\) is shared; only slots 6,7 can read its column.
+Their entries give
+\[
+                \tau=\kappa+U_q((r-q)/2-\omega_r).
+\]
+Let \(Z=\widetilde A e_1\). The grade-four pure
+proportional to \(Z\) yields \(\omega^TC^j Z=0\)
+for \(j=0,1,2\) and \(w_m Z=0\) for \(m=0,1\);
+the latter uses the actual output tests of
+\(C^m\widetilde A Z\), grades five and six.
+Triangularity gives \(Z_0=0\) and the last row
+gives \(Z_7=\omega_1=0\). If \(\kappa,\tau\)
+and the determinant with five shared rows
+\([1,\xi,U_\xi,\xi U_\xi,\xi^2U_\xi]\) are nonzero,
+these five probes force \(Z=0\) at all shared
+output slots (divide those values by \(H'(\xi)\)).
+But at local slot 2 (physical row 18) the
+degree-two primitive is exact, its cubic read
+being zero. For its clock \(v\) and slot 1's
+distinct nonzero clock \(u\), apply it to
+\(x(x-v)\): only slot 1 can supply a nonzero
+input, and
+\(\widetilde a_{2,1}u(u-v)=-v^3/6\ne0\).
+This is the contradiction.
+
+The [combined split replay](dirk14-twelve-dead-five-label-retaps-replay.py)
+checks all guards in (21) and §15.4 at the split
+prime \(1237\). For (21), use
+\(T=JQ-(JQ)(a)P/(P'(a)(x-a))-(JQ)(b)P/(P'(b)(x-b))\)
+and clear \(P'(a)P'(b)\) in the cross-read.
+For §15.4, check \(U_r\), the five-node determinant,
+and
+\[
+ H'(r)\tau=U_r^2+U_q\bigl(H'(r)(r-q)/2-U_r\bigr)
+\]
+at every ordered proper pair \(1-a,r\) and all
+five shared choices of \(q\). The replay checks
+the 30 ordered pairs and 150 penultimate choices,
+with products \(40,329\) for the first cross-read
+and its cleared version and \(545,509,517,592\) for
+the tail factors and normalized combined test.
+The full ordered-root algebra of \(D/429\) over
+\(\mathbb Z_{(1237)}\) is finite free by successive
+monic divisions; its reduction splits on all
+distinct interior-root tuples. Derivatives in the
+cardinal divisions are units at these residues.
+The cleared elements are polynomials in the roots
+with antiderivative denominators at most seven,
+and their multiplication determinants are nonzero
+on the split reduction. Thus each cleared element
+is a unit after scalar extension to \(\mathbb Q\)
+and cannot vanish at any ordered real tuple.
+The remaining unmarked interior roots only permute
+the determinant rows and the five \(q\) choices.
+
+If \(R=0\), two later dead rows and the intervening
+retap use at least three of the twelve dead rows
+after \(i_a\). Thus \(i_a\le10\), since \(R\ne0\)
+already gives \(i_a\le9\). At equality \(i_a=10\),
+necessarily \(i_b=12\), there is one intervening
+dead row and precisely two later dead rows, at
+least one at clock \(c_{19}\). This residual and
+the other five-label cases are not excluded here.

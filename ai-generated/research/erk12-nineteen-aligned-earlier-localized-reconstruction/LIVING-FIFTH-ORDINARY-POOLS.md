@@ -1327,3 +1327,330 @@ the origin row and the genuine \(\sigma\); its \(Y,Y^2\)
 reverse tests hold at the corrected axis as just proved.
 The same §17→§9 reflected degree-eight callback closes.
 No new exact replay, transport or worktree edit is used.
+
+## The mixed localizer when the terminal marker is contained
+
+**Claim.** In the same real strict ordinary ERK12 width-19
+aligned earlier-localized genuine \((5,7)\), invariant-third,
+living-fifth rank-three chart, assume the genuine nonunit
+localizer has both raw and living support. Keep
+\(0\ne P\in\mathcal P_1\). The terminal-contained alternative
+\(\tau=T(c)-e_{19}/(42b_{19})\in V\), \(T=XD_5\), is impossible.
+The preceding section handles the terminal-escape alternative. All conclusions concern this chart, not the
+unrestricted width-19 problem.
+
+Keep \(D=E_5+CE_5=\mathcal P_6(c)+V\), a codimension-one
+bank in \(E_6\); \(V=U+w\mathcal P_3(C)\), \(U=F_3\),
+\(w,Cw\in F_4\), \(\eta=h-\rho\sigma\), \(Bw=P\eta\).
+The true row \(h\odot w\) annihilates \(D\); mixed support
+makes \(h\odot U=0\). The contained read is
+\(\tau=u+wS(C)\), \(u\in U,\deg S\le3\), \(b_{19}=1/42\).
+Write \(\theta\) for the pole and \(\zeta\) for the root
+of \(P\), if it has one. The actual \(W=\operatorname{Ann}E_6\)
+has only its literal \(\sigma\)-line local at \(\theta\)
+and no local row elsewhere. A degree-three \(h\)-multiplier
+cannot localize, by at least nine generic labels away from
+two specified clocks. All physical nonterminal mask reads
+with \(h=0\) precede \(p\): the protected later rows of
+README §5 are \(h\)-active and \(\sigma\)-silent.
+
+### Local bank contrasts and the absence of raw spill
+
+If a local row \(\lambda\) at \(a\) annihilates \(D\) and
+is outside \(W\), it pays the actual fit
+\(h\odot w=h\varphi+\nu\sigma+\mu\lambda\).
+There can be no second such local row at another clock:
+in \(W+\mathbb R\lambda\) a localized \(h\)-polynomial
+would have to vanish at all but two labels. In particular,
+away from the exception clocks two living \(w=0\) reads
+at the same clock would give a forbidden local contrast.
+The analogous comparison uses the literal origin if a
+nonliteral living numerical-zero read has \(w=0\).
+
+Here is the marked consumer for a contrast **at the pole**.
+The living heads fit away from \(\theta\), so at nine or
+more distinct generic labels the terminal identity gives
+\(T=\varphi S\) polynomially. For a genuine anomaly at
+\(\theta\) one has \(S(\theta)=0\); when \(S(\theta)\ne0\)
+all living heads there already fit. The common degree-eight
+mask is the canonical four-label Lobatto mask, since
+\(\varphi\) is a cubic divisor of \(T\) and every nonliteral
+mask label is a \(T\)-root. If there is no pole anomaly,
+the last supported nonterminal clean axis is literal,
+and the former mod-five reverse veto applies. Otherwise
+mark by \(C-\theta I\). This kills both local rows and
+the entire pole discrepancy; the raw restriction is in
+the anchored raw \(E_6\) kernel. It lies in \(U\) even if
+there is a raw sixth spill: any such spill must be
+localized at the contrast clock \(\theta\), since a raw
+spill at another clock would be killed by \(\lambda\).
+If the marked model \(\Phi=(X-\theta)\varphi\) does not have
+a factor \(X\), its effective zero is the literal living
+origin, by uniqueness of offpole zero reads. In the other
+case its literal origin read is zero, even with raw origin.
+The raw discrepancy is thus anchored and can be gauged
+by \(U\). All three surviving support labels have sole
+physical reads. With a factor \(X\), the first proper
+read gives the impossible quartic primitive (multiply by
+five; \(t^5\ne0\) at a proper Lobatto root). Otherwise
+the physical support is \(0,t,1\) and \(\Phi\propto
+D_5/(X-t)\); use the existing paired mod-113 test. Canonical
+ordinary weights on the three sites follow from the
+degree-seven marked mask. Thus a true local contrast at
+the pole is impossible.
+
+A putative anchored raw sixth spill gives a clock-local
+line in the anchored raw kernel modulo \(U\); choose
+\(u_*\) supported at its clock \(\chi\). If \(h\odot w\)
+does not kill it, then \(\chi\in\{\theta,\zeta\}\) and
+\(S(\chi)=T(\chi)=0\) by the actual \(T=u+wS\) read on
+\(h\)-active raws and \(h\odot U=0\).
+If \(\chi=\theta\) and the local anchored raw rank is two,
+\(k\) raw coordinates there have \(\dim U_\theta=k-3\).
+With the living pole site the bank dimension bound
+\(2+k-3\) leaves a second local null row. If the anchored
+raw rank is one there, nonzero pairing needs two
+\(\sigma\)-supported anchored raw heads with different
+\(w\)-values. Then \(\sigma(1,w,w^2)=0\) requires at
+least four supported coordinates; all have zero \(U\)-read
+(on supported raws \(h=\rho\sigma\ne0\)). The same bank
+rank gives a second local null row. These are the
+excluded pole contrasts.
+
+If \(\chi=\zeta\ne\theta\), divide \(T,wS\) by \(X-\zeta\).
+The paid degree-six mask for \(T/(X-\zeta)\) is supported on
+\(\zeta,1\) and forces a living \(\zeta\) slot by canonical
+Lobatto. Its raw and living local bank dimensions give a
+contrast at \(\zeta\) exactly as in the wholly raw
+terminal-contained local-line argument. Since a second
+contrast is impossible, none occurs at \(\theta\). In
+particular when \(P(\theta)\ne0\) the mixed \(\sigma\)
+has to be a literal opposite raw \(p\)/living \(s\) pair:
+all supported sites are \(U\)-silent, four would give a
+contrast, and three have equal heads by the paid moments
+and so have rank-one bank there and another contrast.
+There is at most one other \(U\)-silent pole coordinate,
+with a different head, or again a contrast. If the pair
+head is \(a_0\), its fitted equations give
+\((h_s-\rho\sigma_s)(a_0-\varphi(\theta))=0\);
+hence \(a_0=\varphi(\theta)\) or \(a_0=0\).
+Any other living pole head fits or is zero. Thus at most
+one physical clean pole mask remains. If it is \(s\),
+it has the genuine \(e_s+e_p\) axis and the raw discrepancy
+at \(p\) is the same late copy. The three-label consumer
+after marking by \(C-\zeta I\) applies exactly as above,
+with that copy ignored by the true forward/paired reads:
+the surviving nonterminal mask sites precede \(p\).
+Off \(\zeta,\theta\) clean reads are unique by the local
+contrast test; at \(\theta\) uniqueness is the pair
+calculation. A surviving zero read is literal (its
+contrast with the origin could not be the \(p,s\) row).
+
+If \(h\odot w\) kills the raw spill, the ordinary cubic
+fit is paid and its canonical reverse veto applies.
+For \(P(\theta)\ne0\), the preceding absence-of-contrast
+pair argument supplies the corrected mask axis. For
+\(P(\theta)=0\), a supported pole mask with \(\nu\ne0\)
+has at most three supported \(U\)-silent sites (else a
+contrast), hence all heads zero, and size three would
+again give a bank contrast; the corrected opposite
+pair suffices. If \(\nu=0\) and a pole mask occurs, all
+living pole heads are zero and \(h\)-silent, while \(p\)
+has \(w_p=\varphi(\theta)\ne0\). Two living zero-head
+reads there (or the literal raw origin at that clock)
+give a pole contrast; two \(h\)-active raws with equal
+head similarly give one. Otherwise a supported silent
+raw is needed by \(\sigma w=0\), making local raw rank
+two. If the spill is at \(\theta\), rank two gives
+the contrast as before. If not, the silent supported
+raws' \(\sigma\)-kernel is in \(U\), so
+\(\sigma(u\odot w)=0\) makes their heads constant and
+the first/square moments, with the single living head
+zero, contradict \(w_p\ne0\).
+This completes the no-raw-spill result in the contained
+mixed branch as well.
+
+### The noncommon pole and the endpoint alternatives
+
+If \(S(\theta)\ne0\), a paid ordinary or root-local fit
+has no living discrepancy at \(\theta\), by \(T=\varphi S\)
+and the actual contained read there. Hence all the
+wholly raw marker cases transfer. For clarity, an unscored
+literal origin on \(\sigma\) at zero is corrected by \(p\);
+when it is scored, an anchored \(\eta\)-read at zero
+permits the rank-two correction. If the correction is at
+\(\theta=0\), the actual \(T=u+wS\) makes \(h\odot w\)
+kill it, and its living-origin marker escapes (both
+markers contained would force \(S=XL\)). The raw origin
+correction supplies its own \(L_6\) marker; any missing
+fit on that line is only at \(\zeta\ne\theta\), and the
+same local three-mask veto applies. A scored origin
+with an additional living clock-zero supplies a local
+zero contrast, as before.
+
+For the rational both-contained proof use \(\eta\)-heads:
+their pooled \(1,w,w^2\) are precisely the \(h\)-pools,
+by the local \(\sigma\) tests. At most one virtual raw
+\(\eta\)-head is needed. When \(\zeta\ne\theta\) there
+is at most one active raw there, since \(p\) already
+uses an active slot of four raws on which \(h\odot U=0\).
+When \(\zeta=\theta\) and two raws are \(h\)-active,
+\(U\) spans the silent axes, so \(\sigma\) is zero there
+and the \(\eta\)-heads share \(T(\theta)/S(\theta)\).
+If only \(p\) is active, on three silent raws \(U\)
+is the \(\sigma\)-kernel, making their supported heads
+constant. Local \(\sigma w=0\) makes their moments
+cancel unless this is the head at the living pole.
+This gives the same one virtual atom and the same
+charged count. For a contained endpoint pair \(S=XL\)
+implies \(\theta\ne0,\ L(\theta)\ne0\); hence all
+rational divided/marked discrepancies are zero on
+living pole sites and the raw \(\sigma\)-gauge is paid.
+Likewise the last scored divided mask has
+\(R(\theta)\ne0\); it vanishes on the living pole and
+gauges before the same true first quartic read.
+Thus the already established endpoint/rational
+consumers close every noncommon-pole case.
+
+### The common pole reduces to one late copy
+
+Now \(S(\theta)=T(\theta)=0\). Assume no local pole
+contrast (already excluded) and no raw sixth spill.
+If \(P(\theta)\ne0\), the preceding pair argument
+forces exactly the raw \(p\)/living \(s\) opposite
+pair with equal \(w\). An unscored raw literal origin
+is off this pair; its true correction pays the fit
+or has a zero-local line already handled as above.
+A scored origin has \(\zeta=0\ne\theta\). If it has
+another living zero, its zero-local contrast pays the
+modified fit and the \(C\)-mark (with the late pole
+copy ignored as above). With anchored \(\eta\ne0\)
+and a living scored origin, the corrected-origin
+proof from the wholly raw appendix applies: the zero
+correction and its virtual weight are off the pole,
+and \(S(0)=0\) gives \(v_0-e_{19}\in E_5\) by the
+actual \(D_5-w(S/X)\) model. If its corrected marker
+is contained, the forced hidden pair at zero gives
+the same rational count, then no offzero active
+anomaly, and the first proper \(C\)-marked read.
+For a scored raw literal origin with \(\eta\) nonzero on anchored raws and no other living zero, \(\zeta=0\ne\theta\). If \(S(0)=0\), the degree-six divided mask \(D_5-w(S/X)\) would require the nonzero canonical Lobatto weight at zero, where there is no living site. Hence \(S(0)\ne0\). The actual raw correction \(v_0\) at zero kills \(h\odot w\) by the contained identity \(T(0)=0\) and \(h\odot U=0\). Its \(L_6\)-model difference has terminal read one and earns the ordinary cubic fit; the same marked reverse test rules it out.
+
+At raw uncorrected scored origin or living no-axis
+score use the \(N=11,\ldots,15\) scored divided
+census; only the known late copy at \(p\) survives
+gauging, and does not change the marked forward read.
+Thus in the remaining case with \(P(\theta)\ne0\)
+the origin is living and unscored. Its raw \(\eta\)
+virtual head, if present, is at \(\zeta\ne\theta\)
+and unique, as above.
+
+If \(P(\theta)=0\) (affine only), all living pole
+heads are zero. More than one such living row, or
+a literal raw origin there as well, gives a pole
+contrast. Thus there is one living pole site \(s\).
+At anchored raw rank one the raw \(\eta\)-row vanishes,
+\(p\) is the sole \(h\)-active raw on three anchored
+raws by \(h\odot U=0\), and \(\sigma\) is the opposite
+pair. At rank two, if \(G_\theta=0\) the raw \(w\)
+restriction on \(\theta\) would be \(\sigma,h\)-neutral,
+hence in \(U\), lowering the bank rank on the living
+site plus its \(k\) local raws to \(1+k-2\); this
+would give a pole contrast. Thus \(G_\theta\ne0\).
+There is one virtual raw \(\eta\)-atom: if there
+are two \(h\)-active raws, \(U\) spans the silent
+axes so only the other active besides \(p\) can have
+nonzero \(\eta\); if only \(p\) is active, \(U\) is
+the silent \(\sigma\)-kernel and those supported
+heads are constant. After reduction by \(R=\gcd(T,S)\),
+\(LG=\Phi F,\ L^2J=\Phi^2F\) below imply \(L(\theta)\ne0\)
+(since \(G\) has a pole) and \(H_\theta\ne0\).
+The virtual head and possible living \(s\) head are
+at most two reads; \(H,G,J\) force both to fit
+\(Lw=\Phi\). Since \(\Phi(\theta)\ne0\) and \(w_s=0\),
+\(\eta_s=0\); rank one gives the same from \(G_\theta=0\).
+Thus the living pole axis is corrected by
+\(-(\sigma_s/\sigma_p)e_p\). There is no scored origin:
+if \(\theta=0\) it is this living \(s\), and otherwise
+any raw origin is off \(\sigma\) and unscored, so its
+literal axis pays the ordinary fit and reversed veto.
+For a living origin we reach the same charged census
+below. This also explains the necessary extra step
+when \(P(\theta)=0\), absent for constant \(P\).
+
+### The common divided-mask census for the unscored pair
+
+Use the actual \(h\odot u=0\) in the contained terminal
+identity to get \(SG=TF,\ SJ=TG\) by pooling, with both
+differences decaying. Put \(R=\gcd(T,S),\ m=\deg R\),
+\(d=\deg S,\ L=S/R,\ \Phi=T/R\). Then
+\(LG=\Phi F,\ L^2J=\Phi^2 F\), and the numerator degree
+is at most \(N-17+2d\). A root of \(L\) requires a
+double zero of \(F\) per multiplicity, except for
+one degree at a hidden \(J\)-pole, which itself
+requires at least three active head sites and is
+possible only at an \(R\)-root. The mask
+\(b(\Phi(c)-wL(C))\) is supported on the \(R\)-roots
+plus terminal and paid through \(5+m\). Each \(R\)-root
+is effective by canonical Lobatto. There are at most
+fourteen charged sites outside the literal origin
+and terminal: a fourth raw is exactly paid for by
+its sole virtual \(\eta\)-head. There are \(14-N\)
+spares. Each effective \(R\)-root costs one, except
+zero can use the literal living origin slot. A
+nonzero-pool mask anomaly costs two (at least three
+active heads), and a hidden \(J\)-pole costs three.
+A hidden pair off the \(P\)-root has equal nonzero
+heads and cancels its ordinary mask; at the \(P\)-root
+it can be an anomaly but still costs two.
+
+For \(N=14\), the root-degree test needs \(m\ge2\)
+while no spare beyond the origin credit exists.
+At \(N=13\), \(m=2\) and the two effective roots
+must be \(0,t\), with \(t\) clean. At \(N=12\), a
+nonconstant \(L\) needs a hidden triple, exceeding
+two spares. Hence \(m=3\) and zero is an effective
+root, with both proper roots clean. At \(N=11\) the
+numerator is constant, so \(m=3\). If zero is not
+among the roots all three proper roots are clean;
+if it is, at most one proper anomaly can spend the
+extra slot. In this last case an anomaly at the
+zero label would cost two slots and leave no room
+for the two proper labels, so it is not possible.
+
+The genuine discrepancy \(\Phi-wL\) gauges on raws
+except for the known copy at \(p\). When \(P(\theta)\ne0\)
+it equals its living-pair read there; any virtual
+raw \(\zeta\) discrepancy is either fitted or is at
+the marked anomaly (a hidden/root misfit costs the
+same extra slots). When \(P(\theta)=0\), at \(\theta\)
+the virtual \(\eta\)-discrepancy is zero and the raw
+\(\sigma\)-read is minus the living \(s\)-read,
+so remove the copy
+\(-(\sigma_s/\sigma_p)\Phi(\theta)e_p\); the remaining
+raw tests vanish. Any marked-away zero discrepancy
+is harmless. This makes all raw corrections actual
+members of \(U\), except that one untransported
+late copy at \(p\).
+
+For \(N=13\) the scalar model is quartic
+\(D_5/(X-t)\) with actual mask \(0,t,1\), so use the
+paired mod-113 test. At \(N=12\), or at \(N=11\)
+without a proper anomaly, mark by \(C\) (model now
+quartic). With the sole anomaly \(a\), mark by
+\(C-aI\); the remaining physical mask is \(0,t,1\)
+with model \(D_5/(X-t)\). The forward and paired
+tests are genuine grade-four/grade-five tests
+because \(Cw\in F_4\). The copy at \(p\) contributes
+to none of them: surviving clean nonterminal reads
+are physically before \(p\), and the paired row
+is killed at the terminal. Without a zero mask
+the first proper read forces a quartic primitive
+which, normalized monic, has five times its value
+\(t^5\ne0\bmod5\): all factors are integral, including
+the mark \(X-a\) at a proper Lobatto clock. With
+\(0,t,1\), the actual three canonical weights and
+\(D_5/(X-t)\) meet exactly the existing mod-113
+paired calculation. This excludes both values of
+\(P(\theta)\) in the common-root branch, completing
+the mixed localizer. No new replay, rank model or
+worktree edit is needed.

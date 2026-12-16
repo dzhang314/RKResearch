@@ -1872,3 +1872,39 @@ This uses the same safe saturated endpoint formula; it does not assume any first
 If \(\tau=b\), then both old nonzero-defect labels are off the endpoints and unmasked. Thus \(G=Q A\) with \(A\) affine and \(F=\theta Q_2\). At \(y,z\) one has \((x-b)A(x)=\theta u_x\), with \(\theta\ne0\) by nonzero mean. Scalar exactness gives \(F^b(y)=-(z-b)D_z\), \(F^b(z)=-(y-b)D_y\); their ratio agrees with that of \(A\) by \(u_xD_x=\lambda\). They are nonzero at the actual clocks, so \(A\) is proportional to \(F^b\). The mark in this role is therefore just \(\Delta_T(QF^b)=0\), not a formula divided by \(K(b)\). For both constructions the normalized endpoint-supported mean and its primitive differ only at the terminal, exactly paying the mark.
 
 The replay gives first-box counts \(14,18,14\) and the same counts of matched second-clock lifts, for three old parameter boxes. On all 46 matches all three literal endpoint marks separate by more than \(2^{-13}\), for 138 strict cuts. No third-tap reconstruction, zero-tap premise, or mask assumption beyond the stated zero masks is needed. Run `sdirk16-affine-missing-defect-fresh-terminal.py` beside the tracked sealed provider `sdirk16-affine-linked-terminal-one-old-a-exclusion.py`. This exact written result does not improve the unrestricted real interval.
+
+## Old terminal in the affine missing-old-defect chart
+
+**Result.** Keep the real ordinary order-ten width-sixteen fixed-head causal physical six-site chart, with actual feed, protected isolation, weighted adjoint, distinct live clocks of nonzero masses and shares, nonzero grouped defect mean and no pure mean kernel through length three. Use affine old labels \(1,a,b=2a-1\), with \(K(b)=0\), two non-old starts \(y,z\), and an old terminal \(T\). This chart is impossible for every penultimate and every actual second strict coefficient. There is no further mask assumption: the shared old-null rank already allows at most one old mask, and \(b\) cannot be masked since \(K(b)=0\ne u_b\); neither possible mask at \(1,a\) is divided out. The result is not an unrestricted stage bound or a regular affine exclusion.
+
+### Reuse the same two actual early rows
+
+In the preceding fresh-terminal missing-defect theorem the first two comparisons only use the actual terminal mean being zero at \(y,z\). They do not require its abscissa to be non-old. In particular the old-null line is \(\mathbb R\,u\mathcal E Q_2\), \(Q_2=(X-1)(X-a)\), and the genuine commutator yields the same row \(E=E_0/(z-y)\), of bidegree at most \((3,3)\), total at most five. Let \(R_T\) be the literal actual normalized old-terminal model. The corrected combination of the paid \(R_T(b)S(\mathcal E Q)\) and the actual terminal mean with coefficient \(-JQ(b)\) has model \(P=R_T(b)JQ-JQ(b)R_T\), so the same \(H_{R_T}\) comparison applies, of bidegree at most \((2,2)\), total at most three. The early derivation does not divide by \(R_T(b),\delta,V_z,K(b)\) or by a mask. In particular \(T=b\) means that the actual normalized terminal unit is at \(b\); it does not mean its model value there vanishes.
+
+Write \(w\) for the third non-old clock. The same moment pair \(D=q_2-(y+z)q_1+yzq_0,\ N=q_3-(y+z)q_2+yzq_1\) now gives \(w=N/D\), not \(T\). The scalar identities for \(\Omega(y),\Omega(z)\) and their nonvanishing are unchanged; \(D=D_w\ne0\) isolates the \(w\) site. Do not substitute this scalar graph for the literal old terminal in \(H_{R_T}\).
+
+For each of the three real old-parameter boxes and each literal \(T\), project \(H_{R_T}\) and \(E\) to \(y\) by the padded resultant of degree pair \((2,3)\) in \(z\). Its initial \(y\)-cap is 12. Their leading total forms are multiples of \((z-y)yz\) and \((z-y)y^2z^2\), respectively, so both reversed polynomials are in \((t^2,v-t)\) at the reciprocal centre \(t=1/y,v=1/z\). The same independent local-content check as in the preceding proof pays two degrees at old-fixed \(y\) infinity. Thus the resultant has degree at most ten, with leading coefficient separating in each case. **No finite factor is removed**, in particular there is no division by \(\Omega\) and no finite base-point restoration. Lift the whole real cover and recover \(w\) with the separated \(D_w\) on every match.
+
+### One actual endpoint determinant for all three penultimate choices
+
+The two normalized actual endpoint means are independent and supported on the last two distinct sites. Choose a nonzero linear combination whose model \(G\) satisfies \(G(b)=0\); this is one homogeneous condition on two freely selectable endpoint coefficients. The same combination has nonzero mean. In the old-null relation the \(b\) read sets the pure mean-kernel coefficient to zero: \(K(b)/u_b=0\), \(G(b)=0\) and the old \(k_b\ne0\). This holds even if \(b\) is an endpoint. Thus the combined actual mean has form
+\[
+ \mathcal E G-u\mathcal E F,\qquad
+ G=(X-b)\sum_{j=0}^3 g_j X^j,\qquad
+ F=\sum_{j=0}^3 g_j F_j+\theta Q_2 ,
+\]
+where \(F_j\) is affine and interpolates \((i-b)i^j/K(i)\) at \(i=1,a\). Only \(K(1),K(a)\ne0\) and the two distinct old interpolation labels are needed. A nonzero mean guarantees the tuple \((g_0,g_1,g_2,g_3,\theta)\) is nonzero. The pure coefficient argument is valid at every allowed mask and does not depend on the mask-free normalization of \(Q_\tau\) used in the other theorem.
+
+At each of the four off-endpoint sites \(x_i\) there is a genuine zero mean. Since \(u_iD_i=u_yD_y=-D_yf(y)/C(y)\), the zero equation is
+\[
+ C(y)D_i G(x_i)+D_y f(y)F(x_i)=0 .
+\]
+Here \(D_i=\mathcal M(\prod_{j\ne i}(X-x_j))\) for all six actual sites. These are cleared equalities; the replay never computes or divides by any \(u_i\). Use unknown \(\widehat\theta=D_yf(y)\theta\) in the fifth column, preserving a nonzero tuple since \(D_y f(y)\ne0\) in the actual chart, and the column is simply \(Q_2(x_i)\). This does not divide by \(\theta\). One more paid row is \(\Delta_T(G)=\mathcal M((X-T)(J-I)G)=0\), because the primitive of an endpoint-supported mean can differ from it only at the terminal site. The resulting five equations on the five nonzero-combination coefficients require the \(5\times5\) determinant to vanish. Its last column is zero in the moment row. No tap, penultimate scale, mask factor or terminal model coefficient is fitted or inverted.
+
+For each literal old terminal the penultimate is one of the two other old sites or \(w\). These are all three choices; the endpoint determinant does not depend on which of the other two occurs third. For the three old boxes, in literal terminal order \(1,a,b\), the first-clock and matched second counts are \((10,10,8)\), \((8,8,8)\), \((10,10,10)\), respectively. There are 82 first boxes, 164 second boxes in the full lifts and 82 matches, with all 246 endpoint determinants separating by more than \(2^{-35}\). No approximate clock-collision filter is used.
+
+Replay with `python3 -B sdirk16-affine-missing-defect-fresh-terminal.py --old-terminal`; the historical default still checks the fresh-terminal theorem, and `--both` shares one sealed provider. With the independently verified both-new-start ingress, non-old \(T\) leaves only an old penultimate (there are only three non-old labels). Therefore this result, the fresh-terminal missing-defect theorem and the earlier positive-mask exclusion for non-old terminals close the \(K(b)=0\) branch **only** in this guarded affine nonzero-mean, no-short-kernel fixed-head chart. No unrestricted stage bound changes.
+
+The [original fresh-terminal checker](https://github.com/dzhang314/RKResearch/blob/5a089276b7ab4c774d7db3a0f314fcfec64838e3/ai-generated/upper-bounds/real-algebraic/sdirk16-affine-missing-defect-fresh-terminal.py)
+is pinned for the historical replay. Its default computation and
+report are unchanged in the shared checker.

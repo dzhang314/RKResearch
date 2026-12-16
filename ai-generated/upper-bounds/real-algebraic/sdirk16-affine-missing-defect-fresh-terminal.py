@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Exact fresh-terminal affine missing-defect exclusion, all old penultimates."""
+"""Exact affine missing-defect exclusions; default fresh terminal or --old-terminal."""
 assert __debug__
 from pathlib import Path
 from runpy import run_path
+from sys import argv
 from sympy import Poly, QQ, cancel, div, expand, integrate, interpolate, invert, prod, symbols
 
 a,X,Y,Z=symbols("a X Y Z")
@@ -142,7 +143,7 @@ def compact(P,degree,total):
     return P
 
 
-def audit(A):
+def frame(A):
     b0=2*A-one
     old=[one,A,b0]
     k,c,f0,f20=(encode(P,A) for P in (K,C,f,f2))
@@ -151,9 +152,6 @@ def audit(A):
     Q=mul(Q2,[-b0,one])
     q0,q1,q2,q3=[M([zero]*i+Q) for i in range(4)]
     O=[q2*q2-q1*q3,q0*q3-q1*q2,q1*q1-q0*q2]
-    sep(O[-1]);sep(O[1]*O[1]-4*O[0]*O[2])
-    sep(syl(O,[q1,-q0]))
-    sep(syl(O,[q2,-2*q1,q0]))
     d=[[q2,-q1],[-q1,q0]]
     n=[[q3,-q2],[-q2,q1]]
     nu=[[-2*one,-one],[one]]
@@ -170,6 +168,15 @@ def audit(A):
     E=compact(E,3,5)
 
     bank=[nested(P,A) for P in banks]
+    return old,k,c,f0,g,Q,Q2,(q0,q1,q2,q3),O,d,n,E,bank
+
+
+def audit_fresh(A):
+    old,k,c,f0,g,Q,_,q,O,d,n,E,bank=frame(A)
+    q0,q1,q2,q3=q
+    sep(O[-1]);sep(O[1]*O[1]-4*O[0]*O[2])
+    sep(syl(O,[q1,-q0]))
+    sep(syl(O,[q2,-2*q1,q0]))
     H=[[zero]]
     for coeff,graph in zip((u["R0"],u["R1"],u["R2"]),(xmul(d,d),xmul(d,n),xmul(n,n))):
         F=[[zero]]
@@ -187,7 +194,7 @@ def audit(A):
     assert len(R)==19
     ys=roots(R,150)
     matches=0
-    masks=[2**25*Ball.unit]*3
+    margins=[2**25*Ball.unit]*3
     for y0 in ys:
         P,S=ev(H,y0),ev(E,y0)
         if margin(P[-1])<margin(S[-1]):
@@ -210,15 +217,77 @@ def audit(A):
                     F=add(scale(mul(Q,Ft),nt),
                           scale(mul(Qt,add(Ft,mul([y0,-one],B))),peval(k,tau)*cy))
                 cut=M(mul([-T,one],mu(F)))
-                masks[i]=min(masks[i],margin(cut))
+                margins[i]=min(margins[i],margin(cut))
     assert matches==len(ys)
-    assert all(v>Ball.unit//(1<<13) for v in masks)
+    assert all(v>Ball.unit//(1<<13) for v in margins)
     return len(ys),matches
+
+
+def audit_old(A):
+    old,k,c,f0,_,_,Q2,_,_,d,n,E,bank=frame(A)
+    models=[[zero]*j+[-old[2],one] for j in range(4)]
+    ks=[sep(peval(k,i)) for i in old[:2]]
+    old_diff=sep(A-one)
+    corr=[]
+    for G in models:
+        f1,fa=[peval(G,i)/ki for i,ki in zip(old[:2],ks)]
+        l=(fa-f1)/old_diff
+        corr.append([f1-l,l])
+    counts=[]
+    for j,T in enumerate(old):
+        H=[[zero]]
+        for r,P in zip(u["RT"](T),bank):
+            H=xap(H,scale_nested(P,r))
+        assert len(H)==3
+        H=compact(H,2,3)
+        R=interpolate_interval(12,lambda xx:syl(ev(H,xx),ev(E,xx)))
+        assert all(v.contains0() for v in R[11:])
+        ys=roots(R[:11],155)
+        matches=second=cuts=0
+        moment_row=[M(mul([-T,one],mu(G))) for G in models]+[zero]
+        for y0 in ys:
+            P,S=ev(H,y0),ev(E,y0)
+            if margin(P[-1])<margin(S[-1]):
+                P,S=S,P
+            zs=roots(P,138)
+            second+=len(zs)
+            for z0 in zs:
+                if not peval(S,z0).contains0():
+                    continue
+                matches+=1
+                W=peval(ev(n,y0),z0)/sep(peval(ev(d,y0),z0))
+                x=old+[y0,z0,W]
+                Ds=[M(hull(x[:i]+x[i+1:])) for i in range(6)]
+                cy=peval(c,y0)
+                w0=Ds[3]*peval(f0,y0)
+                rows=[]
+                for i,xx in enumerate(x):
+                    left=cy*Ds[i]
+                    rows.append([left*peval(G,xx)+w0*peval(F,xx)
+                                 for G,F in zip(models,corr)]+[peval(Q2,xx)])
+                for t in (0,1,2,5):
+                    if t==j:
+                        continue
+                    A0=[rows[i] for i in range(6) if i not in (t,j)]+[moment_row]
+                    assert margin(linked["numeric_det"](A0))>Ball.unit//(1<<35)
+                    cuts+=1
+        counts.append((len(ys),second,matches,cuts))
+    return counts
 
 
 old=roots([-17*one,39*one,-24*one,4*one],180)
 assert len(old)==3
-counts=[audit(A) for A in old]
-assert counts==[(14,14),(18,18),(14,14)]
-print("Three missing-defect old boxes, degree18: 14+18+14 complete first/second lifts;",
-      "each of three old penultimates fails (138 cuts >2^-13).",flush=True)
+mode=argv[1:]
+assert mode in ([],["--old-terminal"],["--both"])
+if mode!=["--old-terminal"]:
+    counts=[audit_fresh(A) for A in old]
+    assert counts==[(14,14),(18,18),(14,14)]
+    print("Three missing-defect old boxes, degree18: 14+18+14 complete first/second lifts;",
+          "each of three old penultimates fails (138 cuts >2^-13).",flush=True)
+if mode:
+    counts=[audit_old(A) for A in old]
+    assert counts==[[(10,20,10,30),(10,20,10,30),(8,16,8,24)],
+                    [(8,16,8,24),(8,16,8,24),(8,16,8,24)],
+                    [(10,20,10,30),(10,20,10,30),(10,20,10,30)]]
+    print("Old terminal on three missing-defect boxes, degree10: 82 first, 164 second,",
+          "82 matched (246 endpoint determinants >2^-35).",flush=True)

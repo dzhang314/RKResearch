@@ -1444,3 +1444,175 @@ provider's terminal-one specialization keeps its original
 projectors and all prior acceptance counts. This is an exact
 directed replay of a scoped written exclusion, not a Lean
 certificate.
+
+## Complementary linked side terminal with either old penultimate
+
+Keep the real ordinary order-ten causal fixed-head six-site chart, with nonzero
+grouped mean of the quadratic defect, no pure mean-kernel generator through length
+three, and the same feed, protected-isolation, weighted-adjoint, distinctness,
+and nonzero-share hypotheses as the published terminal-one linked theorem.
+In the complementary old family \(b=4-a,\ t=0\), assume zero masks, two initial
+non-old labels \(y,z\), and a nonzero strict coefficient from the first
+to the second of those live rows. If a side label is terminal, **neither old
+penultimate label is possible**. This theorem does not cover a non-old
+penultimate, affine old clocks, or an unrestricted stage lower bound.
+
+The orientation with the other side old penultimate is proved in the previous
+side-linked section, with the same 31 ordinary lifts and exact cuts. What
+follows is its companion for penultimate \(1\). In both orientations use the
+published parameterized provider, which does not change its terminal-one
+default. We may call the terminal \(a\), since the complementary scalar
+formulas use the set of side clocks, and \(K(a)=K(b)=s\). No physical old rows
+are interchanged. The linked relation remains \(z=(3y-1)/2\).
+
+### Penultimate 1: one shared projector of degree 96
+
+Let \(R=R_a\), \(V=V_a\), and use \(d=b\) for the remaining old label.
+In the homogeneous endpoint comparison use
+\[
+ A\coloneqq\frac{R_1-R_a}{1-a}
+       =R^{[1]}+(1+a)R^{[2]},\qquad
+ R_t=R^{[0]}+tR^{[1]}+t^2R^{[2]}.
+ \tag{1}
+\]
+The comparison is alternating in terminal and penultimate models before
+the actual penultimate correction is removed, and \(1-a\ne0\).
+Thus the usual homogeneous calculation gives a model \(G\) with
+\(G(b)=B_G(y)=0\) and zero corrected mean. More explicitly its coefficients
+are the cofactors of the two rows of \(B_F(y)\) and \(F(b)\) evaluated
+on \((R,V,A)\). No penultimate pivot is divided out.
+Use the same necessary equations
+\[
+ \mathcal F=N L_R+D T_R=0,\qquad
+ \mathcal G=3L_R U_G^\#(z)-L_G T_R=0.
+ \tag{2}
+\]
+The new degree issue is the moving evaluation \(d=b\). In the alternating
+model \(G\) only, one may replace \(R_a\) by \(R_1\) because
+\(R_a=R_1+(a-1)A\). The three model coefficient degrees
+in \(a-2\) are then bounded by \(0,1,1\), and evaluation at \(b\) adds at most
+four in just one row. Thus \(G\) has degree at most six in \(a-2\).
+The same \(B_G(X)\) alternating divided-difference identity bounds the
+\(Y\)-degree of \(L_G\) by two, where \(Y=y-1\). Both \(B_F\) and \(U_F^\#\)
+are fixed linear maps in the coefficients of \(F\) in this complementary
+family. Consequently (2) has bidegrees at most \((8,7),(8,5)\) in
+\((a-2,Y)\), and the padded Sylvester determinant has degree at most 96.
+Its leading coefficient separates in the replay.
+
+### Guard every removed fibre
+
+First remove \(H_C(b)\), not the \(Y=0\) factor used for penultimate \(b\).
+At a root of \(H_C(b)\), choose \(y=b\).
+The complementary identity gives \(f_0(b)=-H_C(b)/3=0\).
+The exact relation \(b\ne1\) follows from \(H_C(b)=0\) and \(s\ne0\)
+there; hence \(y\ne z\). Both \(N,D\) vanish, and
+\(B_F(b)=-F(b)/s\) makes the alternating endpoint combination \(G\)
+zero. Thus (2) has the forbidden root \(y=b\) on every such fibre.
+The cubic has three distinct simple real roots, by sign changes on
+\((-3,-2),(1,2),(3,4)\) for \(a\); the replay also checks its derivative.
+The final quotient separates at all three, and so does \(\delta=[X^2]B_R\).
+Two different finite common roots at one of these values of \(a\)
+would give two independent evaluation vectors in the padded Sylvester
+kernel, contradicting simplicity of the resultant factor.
+
+Next remove \(\delta^2\) using the reciprocal-root proof in the
+preceding side-terminal section. The reversed second row has exactly
+the same form as (2) there. The same derivative and nonzero-quotient
+guards again show these fibres have no finite root.
+
+The final quotient has degree 89. To preserve directed enclosures
+one may divide by the reversed coefficient array of \(\delta\)
+from the low-degree end and reverse the quotient back. The nonzero
+constant pivot is checked. This is exactly the same algebraic division,
+not a new saturation; the two roots in \(a-2\) have magnitude greater
+than one, so it avoids needless interval growth in the degree-96
+interpolation.
+
+### Use the same two last comparisons
+
+The ordinary real cover now has 53 old-clock boxes, with one accepted
+directed \(Y\) enclosure for each. Since both \(G\) and \(F_G\) vanish
+at \(d=b\), divide the actual second comparative identity by \(X-b\)
+before evaluating at the non-old \(z\). In its cleared form the necessary
+identity is
+\[
+ H_C(y)\Omega(y)\left(\frac{G}{X-b}\right)(z)
+       +3f_0(y)\Omega(z)\left(\frac{sF_G}{X-b}\right)(z)=0.
+ \tag{3}
+\]
+Ten lifts separate by more than \(2^{17}\).
+The remaining 43 use the existing paid cubic input whose first two
+means vanish. Its third clock is \(b\) or the other non-old clock \(w\).
+The shared old third comparison at \(b\) separates on all 43 by more
+than \(1/2\); the shared non-old third comparison separates on all 43
+by more than \(2^{-24}\), in the same replay normalizations.
+
+The combined runner replaces the source adjacent to the already-published
+side-linked section, but with no flags retains its original orientation and
+same output. Pass `--penultimate-one` for the new orientation alone
+or `--both` to prepare one sealed head and check both orientations.
+Expected counts are:
+- Other side old penultimate: 2 finite forbidden and 2 reciprocal-only
+  fibres; 31 lifts, 2 exact second-row quotients, 29 + 29 actual third cuts.
+- Penultimate 1: 3 finite forbidden and 2 reciprocal-only fibres;
+  53 lifts, 10 exact second-row quotients, 43 + 43 actual third cuts.
+
+This is a scoped written theorem with exact directed replays, not a Lean
+certificate.
+
+## Linked complementary terminal 1 with a non-old penultimate
+
+**Result.** Keep the real ordinary order-ten fixed-head causal physical six-site chart, nonzero \(M\mathbf g\), no pure mean kernel through length three, and the same feed, protected isolation, weighted adjoint, distinctness and nonzero-share hypotheses. Use \(b=4-a,\ t=0\), **no masks**, terminal old clock \(1\), two non-old first live clocks \(y,z\) with nonzero second strict coefficient, and a **non-old penultimate**. This chart is impossible. It is separate from affine clocks, side terminals, and the unrestricted width-16 question.
+
+The complementary split gives \(z=(3y-1)/2\). Write \(r=ab\), \(s=(r-2)/2\), \(h=3s\), \(Q_2=(X-a)(X-b)\), \(Q=(X-1)Q_2\), \(K=-X^2/2+2X-1\), \(f_0=(J-I)K\), \(H_C=3sC=(5-X)s-2(X-1)\). Here \(s\ne0\), as in the shared no-early-kernel entrance. Use the terminal-one linked proof's canonical \(\Omega\), definitions \(N,D,L_R,T_R\), and exact terminal second-row equation
+\[
+             \mathcal F=N L_R+D T_R=0
+\]
+for \(R=R_1\). The third and fourth live labels are \(a,b\) in either order; the penultimate \(w\) is the remaining non-old label. Swapping names \(a,b\) in these symmetric formulas does not reorder the physical old rows.
+
+### A two-factor exact saturation
+
+For an old-null input of model \(F\), write \(F_F\) for the old interpolant \(F(i)/K(i)\) and \(B_F=H_C(KF_F-F)/Q-F_F\). Its corrected mean is on the one-dimensional actual pure line. For an input with zero first-row mean, its first corrected entry is \(V_y B_F(y)\), \(V_y\ne0\). If the terminal coefficient \(B_R(y)=0\), take \(G=R\). Otherwise take the actual normalized penultimate model \(F_w=R_w+\eta V_1\) and \(G=B_R(y)F_w-B_{F_w}(y)R\). In both cases its corrected mean vanishes at \(y\) and hence globally, and its actual mean is nonzero and supported on the last two labels (the terminal in the first case, and a nonzero \(w\)-read in the second). At the two unmasked old zero-mean labels \(a,b\) this gives \(G(a)=G(b)=0\), so \(G=Q_2 H\), \(H\in\mathcal P_2\), and \(F_G=2H(1)Q_2\). Cancel the two exact old factors before testing the two non-old zero-mean rows. This yields \(H(y)=2H(1)u_y,\ H(z)=2H(1)u_z\). If \(H(1)=0\), the three distinct roots \(1,y,z\) force \(G=0\), contradicting the nonzero \(w\)-mean and zero corrected line. Normalize \(H(1)=1\).
+
+For \(\Delta_1(F)=\mathcal M((X-1)(JF-F))\), one has \(\Delta_1(Q_2H)=0\). In fact the actual grouped primitive of its two-endpoint-supported mean changes it only at the terminal; the two paid left marked primitive rows and the first moment rows give exactly this difference. No normalized model coefficient at the penultimate is divided out.
+
+### Two low-degree endpoint cuts
+
+Put \(v=X-1,\ Y=y-1,\ Z=z-1=3Y/2\), and \(d_i=\Delta_1(Q_2v^i)\), \(i=0,1,2\). Then
+\[
+ H=1+\frac{t}{H_y}v+h_2 v(v-Y),\quad H_y=H_C(y),\quad
+ t=sY^2-6sY+4s+2 .
+\]
+Indeed \(2u_y=-2h f_0(y)/H_y=1+Yt/H_y\). The actual cardinal ratio gives \(u_z/u_y=\Omega(z)/\Omega(y)\), and the second normalized read gives
+\[
+ h_2=\frac{(H_y+Yt)\Omega[z,y]-t\Omega(y)}{Z H_y\Omega(y)},\qquad
+ \Omega[z,y]=[X]\Omega+(y+z)[X^2]\Omega.
+\]
+This is an exact divided difference, using that \(Y,Z,Z-Y,H_y,\Omega(y)\) are nonzero in the actual chart. Define \(D_*=d_2-Yd_1,\ E_*=H_y d_0+t d_1\). The true penultimate condition is \(E_*+H_y D_* h_2=0\), so a first endpoint projector is
+\[
+ \mathcal P=Z\Omega(y)E_*+
+ D_*[(H_y+Yt)\Omega[z,y]-t\Omega(y)]=0.
+\]
+The \(Y^5\) terms cancel: with \(Z=(3/2)Y\), their two coefficients are \(+(3/2)s d_1[X^2]\Omega\) and its negative. Thus \(\mathcal P\) has bidegrees at most \((4,4)\) in \((r,Y)\), and \(\mathcal F\) at most \((3,7)\) by the earlier projector bounds (there is no side-terminal \(a\)-dependence). Their padded resultant has degree at most \(7\cdot4+4\cdot3=40\).
+
+A second endpoint test does not use numerical divisions in \(D_*\) or any \(\Omega\). Let \(H_z=H_C(z)\), \(T=T_R\), \(L=L_R\), and \(C_R=H_zT-h(Z-Y)L\), so the actual second terminal row is \(C_R V_z=Q(z)T\). Write \(S_*=t+(Z-2)H_y\). The normalized second read gives \(V_z=-(Z/(2H_y))[S_*+H_y h_2(Z-Y)]\). Use the penultimate condition to eliminate \(h_2\) from the last row, obtaining
+\[
+ C_R[D_*S_*-(Z-Y)E_*]+2D_*H_yQ_2(z)T=0.
+\]
+Here \(t=-2Q_2(y)-(Y-2)H_y\). Consequently
+\(H_z S_*+2H_yQ_2(z)=(Z-Y)F_c\), where
+\(F_c=H_zH_y+2[H_y(Y+Z-2)+(s+2)Q_2(y)]\).
+Substitute \(C_R\) and cancel \(Z-Y\ne0\), giving the exact pointwise cut
+\[
+ T[D_*F_c-H_zE_*]-hL[D_*S_*-(Z-Y)E_*]=0.                 \tag{*}
+\]
+This cancellation needs no model-rank or prefix-rank guard.
+
+### Real fibres and the actual third row
+
+At a root of \(r^3+9r^2-72r+84\), take \(Y=4s/(s+2)\); the existing exact complementary identity
+\((s+2)^2Q_2(1+Y)=(r^3+9r^2-72r+84)/4\) holds there at this value. The replay guards \(s,s+2\). Thus \(H_y=f_0(y)=0\) and \(t=0\), so both \(\mathcal F,\mathcal P\) vanish. This supplies an exact cubic factor. Its three real roots are simple by sign changes on \((-15,-14),(1,2),(3,4)\). The degree-37 quotient separates at all three roots; if another finite \(Y\) occurred on one of these fibres, two independent evaluation vectors in the padded Sylvester kernel would force a second power of its factor, contradicting that separation. The only finite root there is the forbidden old first clock.
+
+The remaining full-real cover has 29 \(r\) boxes. One is entirely \(r>4\), impossible since \(r=4-(a-2)^2\). On each of the other 28 boxes the exact linear-remainder lift, or a full-real cover fallback, encloses every \(Y\). Thirteen lifts separate (*). On each of the other fifteen, take the same actual paid cubic input vanishing at the first two live rows as in the terminal-one old-penultimate proof. At the third site its grouped primitive must agree with its own mean. The same unmasked old interpolation cut applies at either \(a\) or \(b\) (each with nonzero old defect); both cuts separate on all fifteen lifts. No actual rank reconstruction of a putative survivor is needed.
+
+Run `sdirk16-nonsparse-linked-one-nonold-penultimate.py` beside the canonical terminal-one linked provider. It keeps the latter's same-root sealed head, terminal projector, exact interpolation/cover/lift, and parameterized paid third-row cuts. The new projector adds only the displayed two-old-factor cancellation and penultimate \(\Delta_1\) test. This is a written scoped chart exclusion with directed arithmetic, not a Lean certificate or a new unrestricted stage bound.

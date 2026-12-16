@@ -236,3 +236,7 @@ The gate product then is a unit in \(R\) by the definition of
 This does not give the bound over \(\mathbb Z[1/p!]\) or prove
 it for arbitrary characteristic-zero rings. The sharp leading
 lower bound still descends to a residue field for unit diagonal.
+
+The [literal order-four selective ladder](../selective-pins/README.md#local-versus-global-units-at-order-four)
+gives a small example in which all residue choices exist but no
+global choice on that grid satisfies the two required pin units.

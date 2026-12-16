@@ -1479,3 +1479,66 @@ def reverse_four_axis_seed_guards():
     print("four late/no spare: zero-seed third/fourth axes:",counts,products)
 
 reverse_four_axis_seed_guards()
+
+# Four-late k=3 passive crop; append after the tracked leading-triple replay.
+# Uses only its existing p, proper, weights, det, I, J, at, hull and card.
+
+def passive_cubic_rank(rows):
+    E = [list(row) for row in rows]
+    rank = 0
+    product = 1
+    for j in range(len(E[0])):
+        k = next((k for k in range(rank, len(E)) if E[k][j]), None)
+        if k is None:
+            continue
+        E[k], E[rank] = E[rank], E[k]
+        lead = E[rank][j]
+        product = product * lead % p
+        inverse = I(lead)
+        for k in range(rank + 1, len(E)):
+            f = E[k][j] * inverse % p
+            E[k] = [(a - f*b) % p for a,b in zip(E[k], E[rank])]
+        rank += 1
+        if rank == len(E):
+            break
+    return rank, product
+
+seedzero_count, seedzero_product = 0, 1
+seeded_counts, seeded_products = [0,0], [1,1]
+passive_grid = [(0,0),(1,0),(2,0),(3,0),(0,1),(0,2),(1,1),(1,2),(2,1)]
+for h,r in permutations(proper,2):
+    S = [1] + [v for v in proper if v not in (h,r)]
+    T0 = [0] + S
+    out_nodes = [0,r] + S
+    beta = dict(zip(out_nodes,[at(J(L),r) for L in card(out_nodes)]))
+    assert beta[r] and all(beta[x] for x in S)
+    kappa = beta[r]**2 * at(hull(v for v in out_nodes if v != r),r) % p
+    JP = [J(L) for L in card(T0)[1:]]
+    Jtab = [[at(L,x) for L in JP] for x in S]
+    Q = hull((1-x) % p for x in S)
+    adj = [weights[(1-x)%p] * at(J(Q),(1-x)%p) % p for x in S]
+    for j,tau in enumerate(S):
+        Hprime = at(hull(v for v in out_nodes if v != tau),tau)
+        res = (beta[tau]*(Jtab[j][j] + beta[r] - r + tau) - kappa*I(Hprime)) % p
+        assert res, (h,r,tau)
+        seedzero_count += 1
+        seedzero_product = seedzero_product * res % p
+        fixed0 = [beta[x]*(x-tau) % p for x in S]
+        for mark in S:
+            fixed1 = [w*(x-mark)*(x-tau) % p for x,w in zip(S,adj)]
+            E = []
+            for T,Z in passive_grid:
+                dynamic = [[(u - (T+(x-tau)*Z)*(i==j)) % p for j,u in enumerate(row)]
+                           for i,(x,row) in enumerate(zip(S,Jtab))]
+                E.append([det([fixed0, fixed1, dynamic[i], dynamic[j], dynamic[k]])
+                          for i,j,k in combinations(range(5),3)])
+            rank, pivot_product = passive_cubic_rank(E)
+            assert rank == 9, (h,r,tau,mark,rank)
+            j0 = int(mark == tau)
+            seeded_counts[j0] += 1
+            seeded_products[j0] = seeded_products[j0] * pivot_product % p
+
+assert (seedzero_count,seedzero_product) == (150,38403)
+assert seeded_counts == [600,150] and seeded_products == [49155,54779]
+print("four late/one spare, earlier zero seed:", seedzero_count, seedzero_product)
+print("four late/one spare, earlier nonzero seed:", seeded_counts, seeded_products)

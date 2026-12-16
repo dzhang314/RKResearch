@@ -2351,9 +2351,9 @@ of numerical dead labels, and \(e\) counts those shared with
 live labels other than the literal terminal's unit clock.
 The pooled restriction below applies at \(e=m\). The retap
 and tail obstruction apply at \(e=m=5\) with a dead literal
-origin. In that case the first live row occurs by stage eight.
-If the first live row is at stage eight and the reflected pools
-are zero, four dead rows follow the second live row.
+origin. In that case the first live row is by stage eight,
+and by stage seven when the five reflected cubic pools
+vanish at the second live row (\(R=0\)).
 No whole-mask or unrestricted stage-count exclusion follows.
 
 ### 15.1. The actual pooled matrix
@@ -5543,11 +5543,11 @@ nonzero) above. Hence if a pinned
 \(i_a=8,\ R=0\) tableau exists,
 it has exactly four later dead
 rows, \(i_b=10\), with a single
-intermediate retap. That four-late
-case, \(R\ne0\), earlier first
-live rows, and other masks remain
-open. The unrestricted stage-count
-interval is unchanged.
+intermediate retap. Sections 15.23–25
+exclude this four-late chart. The
+\(R\ne0\) and earlier first-live cases
+remain separate. The unrestricted
+stage-count interval is unchanged.
 
 ### 15.23. Four distinct cubic axes are impossible in the four-late tail
 
@@ -5792,3 +5792,366 @@ All \(k=4\) possibilities are thus
 excluded. Four-late tails with
 \(k\le3\) and other masks are
 not addressed by this argument.
+
+### 15.24. A passive last-column identity excludes three axes
+
+**Claim.** In the real width-twenty ordinary order-fourteen, twelve-dead mask
+with \(m=e=5\) and dead literal origin, suppose \(R=0\), \(i_a=8\), \(i_b=10\)
+(and hence four later dead stages). There cannot be exactly three distinct
+reflected cubic-active labels. Together with §15.23, this leaves at most two
+active labels in this chart. Earlier first-live rows, \(R\ne0\), and other
+masks are not addressed.
+
+Use the word crop \(20,\ldots,10\), and the causal normalization of
+§15.14. Its operator is \(A_*\), reflected clock \(Y\), seed \(g\),
+actual last row \(\beta^T\) at \(r=1-b\), and actual cubic pure \(d\).
+Write \(\mathcal S\) for the five distinct shared reflected labels,
+\(T_0=\{0\}\cup\mathcal S\), and \(H(X)=\prod_{\xi\in T_0\cup\{r\}}(X-\xi)\).
+Throughout \(Jp(x)=\int_0^x p(t)\,dt\). There are seven geometric
+coordinates (seed one), with nonzero last-row weights at each shared label
+and at \(r\); the three axes and spare have zero raw last-row weights.
+Indeed every active label requires a dead site for the cancelled \(R=0\)
+block, so the causal shears leave exactly three distinct axes and one
+spare \(s\), sharing a geometric clock \(\tau\), with arbitrary seed
+\(\gamma\). This includes a three-site block with an axis and both mates.
+The only zero clock is the literal reflected origin. All order in the
+proof is actual cropped reverse chronology. The forward mark is
+\(\lambda_*=c_9\); write \(m_*=1-\lambda_*\).
+
+**1. A nonzero fifth line and the last passive pair.**
+
+Set \(\mathfrak w=\beta^T A_*-(\beta\odot(r-c))^T\), where \(c\) denotes
+the reflected coordinates of \(Y\). The paid \(A_*Y^j d\) output tests,
+\(0\le j\le2\), kill \(\mathfrak w\) on all three axes. The old five fourth
+probes \(\mathfrak w,\mathfrak wY,\beta,\beta Y,\beta Y^2\) run on the actual
+\(F_4^-\) pures; they give the one-spare response \(G_\tau\) of §15.14.
+For the shifted-column crossing, subtract the unique polynomial of degree
+at most two times \(d\) that kills the three axis reads. Do this in the
+actual coordinates, using the inverse similarity for the forward pairing.
+This adjusted fourth column may have grade five, not four. The mask
+\((C-\lambda_* I)(C-(1-\tau)I)\) still costs only \(6+2+5=13\) with
+\(V=AQ(c^+)-JQ(c^+)\) of §15.2 and forward clock \(C\). The old nonzero
+\(G_\tau\) test (750 roles) therefore kills every geometric fourth read.
+The same actual five-by-five crossing of §15.14 at grade five needs only
+one numerical mark, not \(i_a=9\): its two shifted tests have grades
+at most \(6+2+5\). All its hypotheses hold with row 9 as the sole possible
+intermediate contribution. In particular on fifth pures, the geometric
+and spare reads are determined by the single linear measurement
+\(\delta(f)=f_s-\gamma f_\tau\). If both spare coefficients vanish, the
+geometric fifth image is zero.
+
+That geometric image is not zero. If it were zero but the spare
+fifth read were nonzero, the fifth crop would fill the three axes
+and spare, four directions in the grade-six geometric kernel. Thus
+their actual tap columns on geometry have rank at most one by
+\(\dim F_6^-=5\). At the first nonorigin geometry \(w\) the tap row is
+nonzero, else the exact scalar primitive of \(X(X-w)\) has no input.
+At the second distinct geometry \(x\) subtract proportional actual
+tap rows, including their seeded scalar inputs. Degree-four exactness
+then makes the difference of \(J(\cdot)(x)\) and a multiple of
+\(J(\cdot)(w)\) supported on evaluations at \(0,w,x\). The determinant
+on \(p=X(X-w)(X-x),Xp\) is \(-w^3x^3(x-w)^3/120\ne0\), as in §15.23.
+
+If the spare fifth read also vanished, the first seeded nonorigin
+nonaxis coordinate would need all three distinct seeded axes earlier,
+and a clock different from theirs, by the nonzero pinned hull
+integrals through degree four. If the fourth crop filled the three
+axes, its advanced columns would kill all those axis taps at this
+row, contrary to that hull. Otherwise the fourth crop is
+\(\operatorname{span}(d,Yd)\), since this two-plane is independent
+and the fourth crop is supported on the three axes. The old 840-role
+first-clean check (90187, §15.10 and its reuse in §15.23) now applies:
+its first three seeded axes have true scalar moments and the affine
+\(A_*d/d\) model; the first clean row has its exact five-label
+degree-four cardinal weights and zero \(A_*d,A_*Yd\) reads.
+Any preceding zero-seed spare has zero \(d\) and contributes neither
+marked scalar input nor cubic input to those equations. The check is
+local and does not require the old nonzero-\(R\) order.
+
+Let \(P\) denote the passive coordinates, the six geometric coordinates
+at \(T_0\) and the spare (omit \(r\)). Choose a fifth pure \(W\) generating
+the nonzero passive line, adjusted to have zero axis reads. Write
+\(\delta=W_s-\gamma W_\tau\ne0\). The two paid moments
+\(\beta^TW=\beta^TYW=0\) give at least three different nonzero geometric
+support labels; all nonorigin geometry weights are nonzero, and the
+origin and \(r\) pure reads are zero. Thus \(W,YW\) are independent and
+fill the passive sixth image, of dimension at most two after the axes.
+At the \(\tau\) pair all sixth reads therefore occupy the line of \(W\)
+on that pair, but the seed is not on that line. An equal-clock causal
+elimination obtains a sixth-clean seeded read by the later mate: use
+the earlier mate if its \(W\)-read is already zero (its seed is then
+nonzero), or subtract its pure ratio from the later one, transforming
+the primitive and seed too. At the clean read \(A_*Y^j d=0,\ 0\le j\le2\)
+kills the three individual axis taps by Vandermonde. Degree-five scalar
+exactness then needs all four other shared geometric coordinates
+earlier: otherwise the hull of zero, the current clock and the available
+earlier seeded nonaxis clocks has degree at most five and nonzero
+pinned integral. The later of the \(\tau\) mates is thus last in \(P\).
+Return now to the normalization before this last temporary elimination.
+
+**2. A common passive-column identity.**
+
+Write \(B=A_*[P,P]\), \(G(p)=p(Y_P)g_P\). Let \(U\) be the polynomial
+of degree at most five interpolating \(W\) at the geometric nodes \(T_0\),
+so \(U(0)=0\); \(L_j\) denotes the cardinal polynomial at the node
+\(j\in T_0\). For every \(\deg p\le5\),
+\[
+ B G(p)=G(Jp)+q_p(Y_P)W,\qquad BW=q_W(Y_P)W,                 \tag{A}
+\]
+with \(q_p,q_W\) affine. In fact each actual axis column is, on the
+crop, a preimage \(P_2(Y)d\) of grade at most five. The full scalar word
+\(p(Y)g\) therefore differs from its passive input by these axis inputs
+and a future \(r\) coordinate. Restricting its grade-six primitive
+discrepancy and subtracting the true advanced axis inputs gives the
+first assertion; the second advances the adjusted pure \(W\) of grade
+five. Both use the two-dimensional passive sixth image, not genuine
+ordinary adjoint order.
+
+**Later spare.** Here \(\delta e_s=W-G(U)\) and the raw last-column
+\(\mathfrak w_s\) vanishes. Indeed every earlier geometric row is
+causally zero in column \(s\), any later axis has zero \(\beta\)-weight,
+and the final entry \((A_*)_{r,s}=\beta_s=0\). Scalar orthogonality
+gives \(\mathfrak w_\xi=\kappa/H'(\xi)\) on geometry in this case,
+\(\kappa=\beta_r^2H'(r)\ne0\), just as in §15.5. The paid test
+\(\mathfrak w W=0\) yields \(\sum_{\xi\in T_0}W_\xi/H'(\xi)=0\).
+The cardinal interpolation formula \(L_\xi(r)=-H'(r)/H'(\xi)\)
+then gives \(U(r)=0\); exact scalar degree-five quadrature and
+\(\beta W=0\) give \(JU(r)=0\). From (A) and causality of column \(s\),
+\(JU=qU\) at all six nodes \(T_0\), for an affine \(q\). The polynomial
+\(JU-qU\) has degree at most six and vanishes also at \(r\), so it is
+identically zero. At each of \(0,r\), if \(U\) has multiplicity
+\(n\ge1\), \(JU\) has multiplicity \(n+1\), since its value vanishes
+there and its derivative is \(U\). Thus \(q\) vanishes at both distinct
+points, an impossibility for \(JU=qU\) with \(U\ne0\).
+
+**Later geometry \(t\), earlier spare of zero seed.** Now
+\(G(L_\tau)=e_t\), \(W_s=\delta\ne0\). The earlier spare component in
+(A) gives \(q_{L_\tau}(\tau)=0\), by causality, so the actual diagonal
+at \(t\) equals \(JL_\tau(\tau)\). The direct weighted read is
+\[
+ \mathfrak w_t=\beta_\tau(JL_\tau(\tau)+\beta_r-r+\tau).
+\]
+There are no later geometries before \(r\), and axes and spare have zero
+raw last-row weights. On the other hand the scalar orthogonality identity
+of §15.14 gives \(\mathfrak w_t=\kappa/H'(\tau)\) because \(\gamma=0\).
+Their difference is a unit in all 150 ordered \(h=1-a,r,\tau\) roles
+(product 38403 at the shared prime).
+
+**Later geometry \(t\), earlier seeded spare.** Now
+\(p=\gamma U+\delta L_\tau\) satisfies
+\(\delta e_t=G(p)-\gamma W\), with \(p(0)=0\).
+For every earlier seeded representative (the spare at \(\tau\),
+each other distinct geometry), \(p(\xi)=\gamma W_j/g_j\):
+at \(s\), for example, \(p(\tau)=\gamma W_\tau+\delta=W_s\).
+Thus (A) and the zero earlier entries of column \(t\) give
+\[
+   Jp(\xi)=q(\xi)p(\xi) \quad(\xi\in\mathcal S)
+\]
+for one affine \(q\). There is no division by any \(W\) read.
+The vector \(p(\xi)\) is nonzero because
+\(\sum_{\xi\in\mathcal S}\beta_\xi p(\xi)=\delta\beta_\tau\ne0\).
+Two more homogeneous read equations have rows
+\[
+ \big[\beta_\xi(\xi-\tau)\big]_{\xi\in\mathcal S},\qquad
+ \big[b_{i(1-\xi)} JQ(1-\xi)(\xi-m_*)(\xi-\tau)\big]_{\xi\in\mathcal S}.
+\]
+The first follows from the two \(\beta\) moments. The second is the
+actual mark-and-spare masked \(V\) crossing at grade \(6+2+5=13\);
+the additional \(L_\tau\) value contributes zero because the row
+vanishes at \(\tau\). There is no claimed individual raw tap equality.
+
+Put \(T=q(\tau)\), \(Z\) its slope. In the five unknowns \(p(\xi)\)
+the five dynamic rows have entries
+\(JL_\eta(\xi)-(T+(\xi-\tau)Z)\mathbf1_{\xi=\eta}\).
+Append any three dynamic rows to the two fixed rows. The ten
+determinants, homogenized with variable \(H_0\), are cubics
+with no \(Z^3\) term: at \([T:Z:H_0]=[0:1:0]\) their
+entire \(\tau\)-column is zero. The 9-by-10 coefficient
+matrix on the other nine monomials has full row rank at every
+100279 split role. The replay tests rank by evaluating at
+\((T,Z)=(0,0),(1,0),(2,0),(3,0),(0,1),(0,2),(1,1),(1,2),(2,1)\).
+Evaluation is invertible: write the dehomogenized polynomial as
+\(a(T)+Z b(T)+Z^2 c(T)\) with degrees at most \(3,2,1\),
+respectively, and solve on those three horizontal levels
+(equivalently use the two \(Z\ne0\) values at each of \(T=0,1\)).
+The exact rank receipts are 600 distinct-mark and 150 equal-mark
+roles, pivot products 49155,54779. Over the localized integer
+ordered-root algebra, the reduction of the coefficient map is
+surjective on each field component, hence the map is surjective
+by Nakayama over the localized integers (its cokernel is finite).
+Thus its cubics span \(H_0^3\). An actual finite \(T,Z\) would
+make every cubic vanish at \(H_0=1\), because the five-variable
+system has the nonzero vector \(p(\xi)\), a contradiction.
+
+**Replay guards.** Use the existing split prime 100279 and
+finite-free monic ordered-root algebra of the six proper roots.
+The two receiver roots are distinct and the five remaining shared
+labels include the reflected unit. Reordering the unmarked proper
+roots permutes rows/columns or changes determinant signs, but
+preserves every rank and scalar nonvanishing, so the 30 ordered
+receiver choices and five choices each of spare and mark cover all
+components. All cardinal denominators are products of distinct
+clock differences; integrals here use denominators at most seven.
+The scalar residual in the zero-seed branch lifts by its
+multiplication determinant; the seeded branch uses the rectangular
+surjectivity above. This completes only the one-spare \(k=3\) case
+under the stated chart guards.
+
+### 15.25. Cyclic passive growth closes the two- and one-axis tails
+
+Keep the exact chart of §15.24. With \(k=1\) or \(2\) cubic axes,
+there are \(s=4-k\) spares. Write \(P\) for the six nonfinal geometric
+coordinates at \(T_0\) and all spares, and \(W,V_6\) for the passive
+images of \(F_5^-,F_6^-\). Their dimensions are at most \(s,s+1\):
+all \(k\) axis coordinates have independent actual preimages in
+\(\operatorname{span}(d,Yd)\) of grade at most four.
+The single-mark system of §15.14, with one additive term per spare
+as in §15.15, makes the vector of typed differences
+\(\delta_j(f)=f_{s_j}-g_{s_j}f_{\tau_j}\) injective on \(W\).
+Both shifted tests still cost at most \(6+2+5=13\) after adjustment
+to zero on the axes. The raw \(\mathfrak w\) formula sums these same
+typed spare contributions.
+
+**Full fifth passive rank.** Suppose \(\dim W=s\). If fifth geometry
+is zero, the axes and all spares give four fifth directions in
+the grade-six geometric kernel. Their tap matrix there has rank
+at most one, and the first two distinct geometric rows contradict
+degree-four exactness by the determinant in §15.24.
+
+If \(W\) has a clock eigenvector, the \(\beta\) moment kills its only
+possible geometric read. It is supported on spares at one clock.
+A causal same-clock shear clears its later nonzero reads,
+transforming seed and primitive, without altering their zero raw
+outputs. The adjusted actual fifth pure is now the coordinate \(e_j\).
+Its raw \(\mathfrak w_j\) and masked \((\lambda_j-\lambda_*)\ell'_j\)
+vanish by the grade-six advanced test and the grade-twelve
+\(V^T(C-\lambda_* I)e_j\) test, respectively. Remove this coordinate
+from the passive set, not from the tableau: compensate its seeded
+input by its actual fifth preimage before advancing. Both dimensions
+fall by one (the sixth is a cap), the remaining typed differences
+are still injective, and the geometric image is unchanged.
+Repeat until no clock eigenvector remains. The nonzero geometric
+image ensures at least one remaining spare.
+
+Let \(m\le3\) be the number remaining. The sixth cap is \(m+1\),
+and \(Y\) is injective on pure passive reads (the origin read is zero).
+Put \(K_j=\{w\in W:Y^iw\in W,\ 0\le i\le j\}\). The first step
+has codimension at most one by \(\dim(W+YW)\le m+1\). For \(j\ge1\),
+\(K_{j+1}\) is the kernel of \(K_j\stackrel{Y^j}{\longrightarrow}
+W/K_1\). Thus some nonzero \(w\in K_{m-1}\) gives the cyclic basis
+\(w,\ldots,Y^{m-1}w\); a first dependence would make a nonzero invariant
+subspace for the diagonal clock and supply an eigenvector.
+Likewise \(Y^mw\) adds the last sixth direction. The isomorphism onto
+typed differences shows the remaining spare clocks are distinct
+and \(\delta_j(w)\ne0\), since \(\delta_j(Y^i w)=\tau_j^i\delta_j(w)\).
+
+With \(B=A_*[P,P]\) and \(G(p)=p(Y_P)g_P\) on the remaining
+passive set, the compression (A) now has correction \(q(Y_P)w\),
+\(\deg q\le m\), both for \(BG(p)-G(Jp)\), \(\deg p\le5\), and
+for \(Bf,\ f\in W\). Each compensated axis and every such \(f\)
+has a true grade-five crop preimage before advancing; expressing
+\(f\) in the cyclic basis does not lower any word's grade.
+
+Take the last passive physical coordinate \(l\).
+If its clock \(\xi\) has no spare, \(G(L_\xi)=e_l\) for the degree-five
+cardinal on \(T_0\). The zero typed difference of \(Be_l\) at any
+earlier spare pair of clock \(\rho\) forces \(q(\rho)=0\); then at its
+geometry \(JL_\xi(\rho)=0\), contrary to the pinned length-four hull.
+Otherwise \(l\) is a mate at spare clock \(\tau\). Take
+\(W_\tau=\prod_{\rho\ne\tau}(Y-\rho I)w\in W\).
+Its only nonzero typed difference is \(\delta=\delta_\tau(W_\tau)\).
+Its geometry is nonzero: otherwise \(w\)'s geometry is supported
+on at most two clocks, where its two \(\beta,\beta Y\) moments
+kill it, contrary to the cyclic span's nonzero geometric image.
+Let \(U\) interpolate its geometry on \(T_0\). If \(l\) is the spare,
+\(\delta e_l=W_\tau-G(U)\); if it is the geometry,
+\(\delta e_l=G(\gamma U+\delta L_\tau)-\gamma W_\tau\), with
+\(\gamma\) the spare seed. After applying \(B\), the **combined**
+correction \(q(Y)w\) has zero typed difference at every earlier
+other pair, so \(q(\rho)=0\) for all \(\rho\ne\tau\). The resulting
+correction is an affine multiple of \(W_\tau\), just as in
+§15.24. Those three last-column arguments apply unchanged,
+including their 150/750 exact tests: the other spare terms are
+zero by the typed differences or the invisible-axis tests.
+
+**Lower rank with two axes.** The fifth geometric image cannot
+vanish: at the first nonorigin geometry the exact \(A_*d,A_*Yd\)
+reads then kill both axis taps, and the remaining scalar hull
+of zero, the current clock and up to two spare clocks contradicts
+fifth cleanness. Thus the fifth passive image is a nonzero line.
+Its fourth image is zero, since otherwise clock advance would
+make the line an eigenline, with zero geometry by the \(\beta\)
+moment. The fourth crop is now exactly the two axes. Their
+actual tap columns and \(D_5\) are proportional passive fifth
+reads. Use the first two **distinct** seeded nonorigin passive
+labels \(w,x\); the first has a nonzero axis tap by its short
+scalar hull. Subtract proportional actual rows, including the
+\(D_5\) correction; preceding seeded repeats can only use \(w\).
+The remaining evaluations are \(0,w,x\), which contradict the
+same two-polynomial determinant.
+
+**Lower rank with one axis.** Let \(u\) be the axis clock and
+\(Z=A_*e_u\) with genuine grade-four preimage. The physical
+row 18, of distinct clock \(v\), is seeded even after the causal
+shears (no earlier same-clock read). Its exact degree-two
+primitive of \(X(X-v)\) makes \(Z_v\ne0\). Thus the fourth
+passive image \(U_4\) is nonzero.
+
+If \(U_4\) contains a clock eigenvector it has only spare reads
+by \(\beta\). Shear it to a coordinate input, now with an actual
+grade-four preimage. If fifth geometry is zero, at its first
+nonorigin row the two discarded-input taps are zero by their
+paid advances (grades four and five), leaving only the two
+remaining spare clocks, zero and the current clock in its
+fifth-clean scalar hull, impossible. Otherwise the remaining
+fifth image is a line with nonzero geometry; the remaining
+fourth image vanishes by the eigenline argument just used.
+The two omitted actual input columns have fourth preimages
+and the same lower-rank two-axis determinant applies.
+
+If \(U_4\) has no eigenvector, it is a line: if it had dimension
+two it would equal the fifth image and be \(Y\)-invariant.
+So \(U_4=\operatorname{span}(Z)\) and \(W=\operatorname{span}(Z,YZ)\)
+on passive slots. The true grades give
+\(D_4=\alpha Z,\ D_5=L(Y)Z,\ A_*Z=T(Y)Z\) there, for affine \(L,T\).
+At the actual seeded \(v\)-row the inputs \(0,u,v\) give
+\(\alpha=u(u-v)(2u-v)/2\ne0\), as in §15.15.
+
+Take \(v,w,x\) the first three **distinct seeded** nonorigin
+nonaxis labels. Before the first \(x\), any zero-seed row with
+at most three earlier seeded labels has zero scalar pools by
+degrees zero to two, hence \(D_4=\alpha Z=0\) there. If there
+are four such labels, they are exactly \(0,u,v,w\) with the axis
+the only seeded input at \(u\). The marked input
+\(X(X-v)(X-w)\) yields both \(\alpha Z\) and
+\(u(u-v)(u-w)Z\); the coefficients differ since \(w\ne v/2\)
+by the pinned length-two guard. So again \(Z=0\). These rows
+give neither marked scalar nor \(Z\) input before \(x\).
+
+For a seeded \(v\) or \(w\) copy before \(x\), pool the nonaxis
+columns into \(0,v,w\), retaining the actual axis column
+separately even if \(w=u\); pad absent pools by zero.
+The old typed degree-three four-input matrix of §15.15, with
+\(\alpha\) subtracted in the axis column, is a unit. Its
+same-label right sides are identical, so every such copy has
+the same individual axis tap \(Z_v\) or \(Z_w\). Their \(A_*Z\)
+inputs therefore pool with their scalar inputs; at the first
+\(w\) row the \(w\) term still is its actual diagonal.
+The first \(v,w\) rows give the same \(D_5,A_*Z\) targets and
+the nonzero \(Z_v,Z_w\) in the old 1260-role check.
+At the first \(x\) the five physical input types
+\(0,u,v,w,x\) solve the exact same typed equations and violate
+the checked \(A_*Z\) residual, including its current diagonal
+times \(Z_x\). This uses only grades four and five and the
+same products (total 27711) in §15.15; there is no new replay.
+
+**Census.** Physical 19 has \(d_u=u^3/6\ne0\) by the true
+leading reflected seed and diagonal \(u/2\), so \(k=0\) is
+impossible. Every cubic-active label needs a later dead site
+under \(R=0\), so \(k\le4\) in the four-late chart of §15.22.
+Sections 15.23–25 exclude all four possible values. Thus with
+twelve dead weights, pinned \(m=e=5\), dead literal origin
+and \(R=0\), the first live row is by stage seven in a real
+width-twenty order-fourteen tableau. With \(R\ne0\) the prior
+stage-eight limit is unchanged. No other mask or unrestricted
+stage-count bound follows.

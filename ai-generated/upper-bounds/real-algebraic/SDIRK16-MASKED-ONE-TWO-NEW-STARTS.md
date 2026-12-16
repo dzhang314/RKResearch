@@ -1305,38 +1305,48 @@ The degree-132 coefficient of this projection separates.
 
 #### Exact local factors and restored old fibres
 
-There are two useful common ideals in the lifted first clock.
+**Local factor lemma.** In a commutative ring \(A\), let \(\mathfrak a\)
+be an ideal and \(W\in A[Y]\) monic of degree \(s\ge1\).
+If \(F\in(\mathfrak a,W)^m\), \(G\in(\mathfrak a,W)^n\), and their
+Sylvester degrees are padded to \(p\ge sm,\ q\ge sn\), then the
+determinant belongs to \(\mathfrak a^{smn}\).
+The leading coefficients of \(F,G\) need not be units.
+
+Indeed, the polynomials \(Y^rW^j\) with \(0\le r<s\) are
+monic of degree \(sj+r\), giving a unipotent change of basis in
+each degree range. A coefficient at \(Y^rW^j\) of any
+polynomial in \((\mathfrak a,W)^h\) belongs to
+\(\mathfrak a^{\max(h-j,0)}\), since multiplying by \(W^i\)
+shifts the second index by \(i\).
+Use this basis in the input blocks and output of the Sylvester map.
+Assign height \(m+i\) to the row \(Y^rW^iF\) and height \(n+j\)
+to the row \(Y^rW^jG\). For each \(1\le \ell\le m+n\), the
+first \(s\ell\) columns use distinct rows in a determinant term.
+At most \(s\max(\ell-m,0)+s\max(\ell-n,0)\) rows have height
+below \(\ell\). Every other chosen entry contributes an ideal
+power at level \(\ell\), since its column level is below
+\(\ell\) and its row height is at least \(\ell\). Each entry
+pays for all such levels by its coefficient bound.
+Summing the lower bound on the number of contributions over
+\(\ell\) gives \(smn\), proving the lemma.
+
 At the old poles \(a=1,2,3\) use \(Y=y+a-4\).
 The identity \(C_n(4-a)=H_0\) and the exact bank calculation give
-\(F(0)\in(H_0)\) and all coefficients of \(L,R\) in
-\((H_0,Y)\), viewed as polynomials in \(z\).
-All these constant evaluations are checked before enclosing
-the head. Therefore \(\mathscr E\in(H_0,Y)^4\).
+\(F\in(H_0,Y)\) and all coefficients in \(z\) of \(L,R\) in
+\((H_0,Y)\). Thus the four rows of the inner Sylvester determinant
+give \(\mathscr E\in(H_0,Y)^4\). Use the lemma with \(W=Y\) to
+get \(H_0^4\) in the outer resultant.
 
-Prove the factor before specialization. Take the generic old-null
-model \(\sum_{j=1}^4 p_j(X^j-b^j)\) with independent \(p_j\),
-and keep the terminal model and moment coefficients formal. At
-each of the three linear old primes the leading coefficient of
-\(F\) is a unit in the resulting valuation ring: at least one
-coefficient of \(p_j\), checked on \(X^j-b^j\), is a unit.
-Writing the valuation as \(v\), the two translated roots
-\(Y_1,Y_2\) are integral and satisfy
-\(v(Y_1)+v(Y_2)\ge v(H_0)\) by their product. Hence
-\(v(\mathscr E(Y_i))\ge4\min(v(H_0),v(Y_i))\), which proves the exact
-\(H_0^4\) factor in the outer resultant.
-At the roots of \(G_b=2a^3-14a^2+23a-9\) use \(Y=y-b\).
-Now \(F(0)\in(G_b)\) and all scalar \(L\)-coefficients lie in
-\((G_b,Y)\), with no such assertion required for \(R\).
-Two scalar rows of the Sylvester determinant give
-\(\mathscr E\in(G_b,Y)^2\), and the same product argument yields
-\(G_b^2\). At each prime of \(G_b\) at least one monomial leading
-witness for \(F\) is a unit, by the family gcd check, and the removed
-coefficient scales are units there. Euclidean division by these
-factors in \(a\) uses only constant leading coefficients. Its remainder
-is zero in the formal coefficient ring, so the identities specialize to
-the actual \(P\), terminal model and sealed moments. This does not
-assert that the actual leading coefficient is a unit at a forbidden
-pole. The removals leave degree \(102\).
+For \(G_b=2a^3-14a^2+23a-9\) use \(Y=y-b\).
+Now \(F\in(G_b,Y)\) and every coefficient in \(z\) of \(L\)
+lies in \((G_b,Y)\); no such assertion is required for \(R\).
+The two scalar rows give \(\mathscr E\in(G_b,Y)^2\).
+The lemma gives \(G_b^2\) in the outer resultant.
+These constant evaluations are exact before enclosing the head:
+the first model's coefficient division by \(E_b\) retains the
+memberships since \(E_b\) is coprime to \(H_0G_b\).
+The factors \(H_0,G_b\) are coprime, so the two removals leave degree
+\(102\).
 
 The old poles are forbidden, but \(G_b=0\) is not: it is the
 exact \(C(b)=0\) family. At those parameters alone the first
@@ -2533,37 +2543,15 @@ receipt entries, for either actual old third. Hence
 \(P_5\in\mathfrak I^2\) locally at every factor of \(e\),
 also after its guarded coefficient deflation.
 
-Over the fraction field of the formal moments and terminal
-model coefficients, localize the old-parameter polynomial
-ring at any prime factor of \(e\). The leading coefficient
-of \(\rho_*\) is \(D K_{n,2}\), a unit there. The leading
-coefficient of \(F\) is also a unit: modulo \(e\) it is the
-leading coefficient of \(\rho_*^2 F_0\), where
-\[
- F_0=(d_2q_0-d_1q_1)(d_2q_2-d_1q_3)
-       -(d_2q_1-d_1q_2)^2.
-\]
-For the formal witness with \(m_5=1\) and the other moments
-zero, \(q_0=q_1=0,\ q_2=1,\ d_1=1/4\), so \(F_0=-1/16\).
-This proves the unit claim in the formal coefficient field,
-not an assumption on any specialized sealed moments.
-Since \(F\in\mathfrak I^2\), division by the unit-leading
-quadratic gives \(F=u\rho_*^2+e\rho_*A_1+e^2 A_0\) with
-\(u\) a unit and \(A_0,A_1\) affine.
-
-In the quartic quotient set \(\eta=\rho_*/e\). The lattice
-with basis \(1,Y,\eta,Y\eta\) is preserved by multiplication
-by \(Y\) and by \(\eta\): \(Y^2\) is a linear combination of
-\(1,Y,e\eta\) over the local ring, and
-\(\eta^2=-u^{-1}(A_1\eta+A_0)\) is in the lattice. These
-relations also control \(Y^2\eta\) and \(Y\eta^2\).
-Multiplication by \(P_5\) maps this rank-four lattice into
-\(e^2\) times itself. Its determinant is the padded resultant
-up to a unit, and is divisible by \(e^8\). This holds at
-each prime of the squarefree \(e\), so the \(E_b^8\) division
-is exact before enclosing the head. No assumption of distinct
-roots of \(\rho_*\) or a specialized head unit is made. The
-factor \(e\) is a true old-family guard, not a restored
+At each prime factor of \(e\), the leading coefficient \(D K_{n,2}\)
+of \(\rho_*\) is a unit, so dividing by it gives a monic quadratic
+\(W\) with \((e,W)=\mathfrak I\) in that local ring. Apply the
+[local factor lemma](#exact-local-factors-and-restored-old-fibres)
+with \(s=m=n=2\) and padded degrees \(4,5\).
+It gives \(e^8\) in the resultant at each such prime, so the
+\(E_b^8\) division is exact before enclosing the head. No leading
+unit for the quartic or distinct roots of \(\rho_*\) are needed.
+The factor \(e\) is a true old-family guard, not a restored
 \(C\)-fibre.
 
 #### Recenter and lift the real cover
@@ -2660,7 +2648,7 @@ is already subtracted in the final column.
 | \(G_1\) | \(1,1,2,3,4,5\) | 2 |
 | \(G_a\) | \(2,2,2,3,4,5\) | 4 |
 
-The same lattice argument applies to this third receipt,
+The same local factor lemma applies to this third receipt,
 so remove \(E_b^8\) as well. All six removed factors are
 pairwise coprime, as checked in the polynomial ring before
 enclosing the moments. Their degrees count as

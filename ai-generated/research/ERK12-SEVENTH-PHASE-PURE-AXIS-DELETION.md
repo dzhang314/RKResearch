@@ -2449,6 +2449,286 @@ with argument `living-origin-double-raw` for these checks.
 The usual invocation retains the previous raw-origin
 and Lobatto regression modes.
 
+## Living origin and mixed taps: both 13 and 14 must live
+
+**Scope.** Keep the actual real width-19 ordinary order-12 aligned
+late-localized rank-sixteen, wholly raw rank-one \(F_5=U+\mathbb Rw\)
+phase at thirteen effective \(h\)-pools, in either the tight or
+proportional anchored-raw ledger. Suppose literal origin lives, 17 lives,
+19 is the sole living unit, and the ordinary proper-node pencil has
+nonzero Legendre component. If exactly one of 13/14 is raw, then 11/12
+cannot consist of one raw and one living stage. This does not treat both
+living checkpoints or both living taps.
+
+### Two paid equations and a genuine fifth zero
+
+Use the [common physical
+cut](#common-paid-inputs-without-a-raw17-assumption), with \(v\) the raw
+checkpoint, \(w_*\) its living peer, \(u,t\) the living 17/18, and
+\(j,g\) the raw and living taps at 11/12 in either order. Let
+\(a=Y_{15}=Y_{16}\) and \(\rho_y=1-a/y\), with
+\(\Delta=\rho_v\rho_{w_*}\ne0\). These reflected clocks are distinct,
+nonzero and off the pole except for the specified pair. The six proper
+living labels are \(a,u,t,w_*,g,f\), where \(f\) is the unique proper
+living label through physical 10. The two endpoint labels are literal
+origin and terminal. In the actual calibrated first five retained
+positions \(5,7,8,9,10\), exactly one is living; it is \(f\). Invariance
+and \(h\odot U\subseteq\mathbb R\sigma\) make the seeds one and the core
+correction zero at these active offpole positions.
+
+The actual supported fifth column \(r_0\) is zero through 10, and
+\(Ar_0\) is zero through 12 because \(A_{12,11}=0\). The former has
+scalar \(P_5(y)=(1-y)R_4(y)\), with \(P_5(f)=0\) by wholly raw \(F_5\).
+The four paid moments give
+\[
+(m_2,\ldots,m_6)/m_3=((1-\Delta)/(3a),1,2a,10a^2/3,5a^3),\qquad m_3\ne0,
+\]
+where \(m_i=\int_0^1 y^iP_5(y)\,dy\). These are the [same genuine fifth
+moments](#one-fifth-moment-cut-if-an-earlier-proper-label-lives), not a
+sixth scalar read. Write \(B(f)\Delta=N(a,f)\) for the fifth-zero
+equation from the positive \(y^2(1-y)\) Gram inverse, with a common
+integer scaling. The primitive of \(B\) is
+\(B_4(y)=99y^4-231y^3+189y^2-63y+7\).
+
+Let \(k_4=99a^4-165a^3+90a^2-18a+1\), \(W=4-20a+20ak_4/\Delta\), and let
+\(s,p\) be the sum and pair sum of the proper late triple
+\(\rho_u,\rho_t,\rho_{w_*}\). The actual affine \(R_1\)-root gives
+\(\rho_v=-\rho_u\rho_t\), hence the triple product is \(-\Delta\). By
+(6), \(J_2\), the taps \(r=\rho_g,\ z=\rho_j\) have \(rz=\Delta,\
+r+z=W+10\Delta\). The actual \(R_3\)-root at the raw tap gives
+\[
+z^2-(s+10\Delta)z+p+5\Delta=0;
+\]
+this is the displayed normalized raw cubic after its known, distinct
+raw-checkpoint factor. Subtract the tap quadratic to obtain
+\(z(W-s)+p+4\Delta=0\).
+
+The proper six-root hull is \(L_6(y)+\ell(y)D_5(y)\), \(\ell\) affine.
+Here \(D_5(a)D_5(f)\ne0\) by coprimality and the nonzero Legendre
+component. Solve the affine term at the two distinct actual roots
+\(a,f\). The primitive polynomial with other four roots \(g,u,t,w_*\) is
+\[
+J(a,f;y)=\operatorname{prim}
+\frac{(f-a)D_5(a)D_5(f)L_6(y)-[(f-y)L_6(a)D_5(f)+(y-a)L_6(f)D_5(a)]D_5(y)}
+{(f-a)(y-a)(y-f)}.
+\]
+Division is exact in the polynomial ring. Write \(\ell_0=J(a,f;0)\) and
+\(e_i/\ell_0=E_i\) for the elementary symmetrics of the four normalized
+roots, from the coefficients of \((1-Z)^4J(a,f;a/(1-Z))\). Thus
+\(\ell_0e_4\ne0\), \(E_1=s+r,\ E_2=p+sr,\ E_4=-r\Delta\). The equations
+just paid give
+\[
+ \Delta^3+E_4(W+10\Delta)\Delta+E_4^2=0,\qquad
+ (W+10\Delta)(W-E_1)+E_2+4\Delta-10E_4=0.
+\]
+The second left side simplifies to \(z(W-s)+p+4\Delta\). In particular no
+new unearned tap or primitive equality is used. Let
+\(S_0(\Delta),M_0(\Delta)\) be these cubics cleared by \(\ell_0^2\) and
+\(\ell_0\Delta^2\), respectively. Do **not** divide the fifth-zero
+equation by \(B(f)\) until its zero case has been checked.
+
+### Exact norm degree without constructing its large coefficients
+
+On \(B(f)\ne0\), substitute \(\Delta=N/B\) into the two cubics and clear
+\(B^3\). Write \(S,M\) for the primitive results, dividing the second
+numerator additionally by its exact factor \(a\) (which is nonzero).
+Their \((a,f)\)-bidegrees are \((20,20),(15,16)\). Let \(\mathcal
+N(a)=\operatorname{Res}_f(S,M)\), of naive degree at most 620. The
+following are **characteristic-zero** factor and degree calculations.
+
+At a finite point of a fibre, if the two local vanishing orders are at
+least \(m,n\), the local contribution to the resultant order is at least
+\(mn\). One direct justification is to make a generic linear change of
+the two local parameters and use formal Weierstrass division on the first
+function of order \(m\): its distinguished degree-\(m\) factor has all
+\(m\) roots of parameter valuation at least one, since the coefficient of
+degree \(i\) has valuation at least \(m-i\). The second function then has
+valuation at least \(n\) on each. This computes the local quotient
+length, which is invariant under the change of parameters. In the
+original fibre, the Sylvester order dominates the sum of these lengths:
+make a projective change in \(f\) so a polynomial nonzero on the fibre
+has unit leader and use its Hensel factors, or first remove an overall
+fibre factor. An overall fibre factor by itself contributes at least 16,
+enough for the nonzero finite fibres below; at \(a=0\), \(S(0,f)\) is a
+nonzero multiple of \(B(f)^5\).
+
+* At \(a=0\), each of the four \(B_4(f)\)-roots makes \(N,B,\ell_0,e_i\)
+  vanish: \(N(0,f)=B(f)\), \(\ell_0(0,f)=-B_4(f)\), and all normalized
+  coefficients there are multiples of \(\ell_0\). The first cleared
+  numerator has order at least five (two hull factors and three \(N,B\)
+  factors). The second before division by \(a\) has order at least four;
+  after division its order is at least three. The norm has factor
+  \(a^{60}\).
+* At a root \(a\) of \(B_4\), take each of the other three
+  \(B_4(f)\)-roots. The degree-six hull is proportional to \(y^2
+  B_4(y)\), since \(L_6+(1-22y)D_5=-20 y^2 B_4\); here \(D_5\) is coprime
+  to \(B_4\). Consequently \(\ell_0=e_1=B=0\)
+  (\(e_1=4\ell_0+a\,\partial_yJ(a,f;0)\)). The local orders are at least
+  two and one. Thus \(B_4(a)^6\) divides the norm.
+* At a root \(a\) of \(D_5\), each of the other four \(D_5(f)\)-roots
+  makes \(J\) identically zero by its cross product. The same orders two
+  and one give \(D_5(a)^8\).
+* The exact \(f\)-resultant of \(B,N\) is a constant times \(a^4
+  K_{12}(a)\). Each root of \(K_{12}\) has a common finite \(B,N\)-root,
+  where the two homogeneous cubic numerators in \(B,N\) have order at
+  least three. Thus \(K_{12}(a)^9\) divides. \(K_{12}\) is irreducible by
+  the full-degree reduction mod 659. The four displayed guard polynomials
+  are pairwise coprime.
+
+For infinity let \(t=1/a\). Hats denote reversal with powers \(4\) for
+\(N,\ell_0\), \(4+i\) for \(e_i\), and \(5\) for
+\(W_N=(4-20a)N+20ak_4B\). The exact Gram identity
+\[
+  W_N\ell_0-e_1N=-N\ell_0+(5e_4-e_3)B
+\]
+makes the reversals \(t^{20}S,t^{15}M\), up to nonzero constants, of the
+forms
+\[
+\begin{split}
+ \widehat S &=\widehat N^2(\widehat\ell_0^{\,2}\widehat N+
+      10\widehat e_4\widehat\ell_0 B)
+      +t^3\widehat e_4\widehat\ell_0 B^2\widehat W_N+t^4\widehat e_4^2B^3,\\
+ \widehat M &=\widehat N^2\,U_0+t^3V_0,\quad
+U_0=-6\widehat N\widehat\ell_0+(40\widehat e_4-10t\widehat
+e_3+t^2\widehat e_2)B .
+\end{split}
+\]
+At \(t=0\), \(\widehat N\) and \(\widehat\ell_0\) are proportional
+squarefree quartics, coprime to \(B\widehat e_4\). The specialization
+\(\widehat M(0,f)\) has full degree 16, with exactly two local roots at
+each of those four quartic roots. On each of its two branches there,
+\(U_0\) is a unit and \(\operatorname{ord}_t(\widehat N)\ge3/2\); also
+\(\operatorname{ord}_t(\widehat\ell_0)\ge1\) by the proportional
+specialization. Every term of \(\widehat S\) has order at least four. The
+other \(\widehat M\)-roots are integral because its leader is a unit.
+Hence the reversal of the norm has order at least 32, and \(\deg\mathcal
+N\le588\).
+
+The executable evaluates the *fixed-size* Sylvester determinants and
+reconstructs their full polynomials of cap 620 over 631 and 641. Both
+degrees are 588, so the exact degree bound is sharp, with neither modular
+leading degree lost. Delete just the proved factors, of total degree 232.
+The resulting exact degree-356 polynomial has factor degrees
+\((1,5,47,303)\) and \((9,17,63,267)\) at the two primes. Their
+factor-degree subset sums intersect only in \(0,356\). Thus this exact
+polynomial is irreducible, without constructing its large coefficients.
+
+### Every finite factor and the exceptional fifth zero
+
+The actual \(a=0,D_5(a)=0\) are forbidden by the inlet and the
+proper-node pencil. If \(B(f)=0\) then \(N(a,f)=0\), so \(a\) is a root
+of \(K_{12}\) by the exact resultant above (not also of \(B_4(a)\)). At
+the \(K_{12}\) place \(a=105\bmod691\), the actual \(f\) is integral
+since it is a root of \(B\) with unit leader, and the \(B,N\) residue gcd
+is \(f-210\). The two original cubics in \(\Delta\) have full degree at
+\((105,210)\) with gcd one. Their unit leader makes \(\Delta\) integral
+there, so no zero, finite, or infinite alternative survives this
+exceptional \(B(f)=N=0\) case.
+
+Now \(B(f)\ne0\). When \(B_4(a)=0\), the three other exact
+\(B_4(f)\)-roots already divide \(S,M\). At the place \(a=252\bmod631\)
+both degrees persist and the gcd has degree three, so there are no
+further exact common roots. When \(K_{12}(a)=0\), a common \(B,N\)-root
+contributes an exact common cubic power to \(S,M\) by homogeneity. At
+\(a=105\bmod691\) both degrees persist and the gcd \((f-210)^3\) has
+degree three. Again every exact common root has \(B(f)=0\), already
+excluded. Both place transfers use irreducibility of their pole
+polynomials and a unit leader: any common monic divisor divides a monic
+integral polynomial, is integral, and keeps its degree. Thus no exact gcd
+degree is inferred from a potentially colliding denominator.
+
+Only the irreducible degree-356 pole remains. At its simple place
+\(a=327\bmod631\), the full-degree \(f\)-gcd is \(f-383\). The other
+exact guards are units there; \(N/B,\ -e_4/(\ell_0\Delta)\) give
+\(\Delta=602,\ g=220\). In particular \(D_5(a),D_5(f),f-a\) are units at
+this place, so the actual affine pencil recovered from the two proper
+roots has integral slope. No slope at infinity was discarded in the
+derivation of the cross product or in either exceptional reduction.
+
+### Actual initial-rank checks
+
+In forward clocks write \(p=P_5(1-X)/m_3\), \(F=1-f,\ G=1-g\),
+\(T_0=XD_5(X)\), and \(J_0Q=\int_0^X Q\). The normalized model \(p\)
+agrees with one nonzero multiple of the actual head on the first five
+retained reads since \(r_0\) is zero there. The multiple is nonzero:
+otherwise the model has the literal origin and all five distinct nonzero
+initial reads as roots, exceeding degree five. The calibrated head ratio
+is \(r^3(6r^2-15r+10)\) with \(r\ne0\) and a negative quadratic
+discriminant, so both first reads are nonzero. The one proper living read
+in this prefix is therefore third, fourth, or fifth.
+
+If it is third or fourth, reuse the [actual first-four Hermite gate and
+cross-multiplication](#the-actual-early-fifth-reads-exclude-that-residue),
+with **this** \(p,F\) at the finite \(631\) place. In particular the true
+early head matches \(p\) on the first four; the noncritical secant is
+symmetric in their third and fourth. If the third is critical and raw it
+is \(A/2\); if it is critical and living take \(A=2F,B=7A/30\). The four
+exact removed factors of the first-head equation \(A\,N_B(N_B-AD_B)J_f\)
+are protected by distinct actual labels as in that gate, and have unit
+leaders at this place. The replay obtains degree nine after these
+divisions, both cross-multiplied read gcds one, and critical-living
+residual 571. This does not use a read at a possibly vanishing residue
+denominator.
+
+If \(F\) is fifth, all four earlier reads are active raw. Write
+\(q=p/[X(X-F)]\) and define the polynomial operator
+\[
+ \mathcal D(v)=\frac{J_0v-J_0v(F)T_0/T_0(F)}{X(X-F)}
+ \quad(v(0)=0),\qquad R=\mathcal D(p),\quad
+ \mathcal S=\operatorname{span}(q,Xq,R).
+\]
+The actual \(F_6\) living trace is the line of \(\tau=T_0(c)-\kappa
+e_{19}\); its anchored raw kernel is \(U+wP_1\). Since \(Ar_0\) is zero
+through 12, at those four raw positions \(R-\ell q\) vanishes for an
+affine \(\ell\): subtract the true \(\tau\) component from
+\(J_0p-Ar_0/m_3\) using its living read at \(F\), and compare with the
+\(w\)-reads obtained from \(r_0=0\). On these offpole positions \(U\) is
+pointwise zero and every \(q\)-read is nonzero since each raw head is
+active. At \(G\), \(R(G)=0\), but \(p(G)\ne0\): the true row \(U_A(Y-j)\)
+on \(r_0\) has only the living-tap read and gives
+\[
+ (U_A)_g(r_0)_g/m_3=a^2(a-j)/(12g(g-j))\ne0
+\]
+by evaluating \(U_A(Y-j)r_0\) and dividing by \(g-j\). The paid tap
+product is \((1-a/g)(1-a/j)=\Delta\), and these moments have absolute
+cost at most ten. If \(R-\ell q\) were zero identically then
+\(\ell(G)=0\) and the actual \(Ar_0\) living reads, away from terminal,
+would be a fixed multiple of \((Y-g)P_5(Y)\). The two genuine \(bY^k\)
+tests \(k=3,4\) would give \(m_{k+1}/(k+1)=c(m_{k+1}-gm_k)\), forcing
+\(a=g\) by the paid moments. This is false. Thus the monic hull \(G_E\)
+of the four distinct earlier raw labels belongs to \(\mathcal S\), and
+\(\dim\mathcal S=3\) (if \(R\in\operatorname{span}(q,Xq)\) the same four
+nonzero \(q\)-reads would force \(R=\ell q\)).
+
+Let \(F_*\) be the calibrated degree-five Hermite head matching \(p\) on
+those first four after quotienting the invariant \(U\) along its
+chronological pivots. It has a double origin zero. Consequently \(F_*-p=k
+XG_E\). At the chosen place \(p'(0)=215\ne0\), so \(k\ne0\) in
+characteristic zero. In the actual comparison \(B_{\rm cmp}=\pi A S_U\),
+the lift of \(F_*-\gamma w\) has zero first four quotient reads, so its
+strict advance has zero first five. Its genuine sixth pure discrepancy
+makes \(J_0 F_*\) equal at those five reads to an affine head plus a
+multiple of \(\tau\). After the read at \(F\) fixes the
+\(\tau\)-coefficient, \(\mathcal D(F_*)-\ell_*q\) vanishes on the four
+raw labels for an affine \(\ell_*\). Its degree is at most four, so it is
+a multiple of \(G_E\), giving \(\mathcal D(F_*)\in\mathcal S\) and
+\(\mathcal D(XG_E)\in\mathcal S\). This uses only true grade-six
+comparison modulo \(U\), not a reduced tableau or a grade-seven pure
+read.
+
+But \(p/X=(X-F)q\) is a second, independent element of \(\mathcal S\)
+with \(\mathcal D(p)\in\mathcal S\), since \(F\) is not a root of
+\(G_E\). Hence the map \(h\mapsto\mathcal D(Xh)\) from \(\mathcal S\) to
+\(P_4/\mathcal S\) has rank at most one. The characteristic-zero rank of
+\([\mathcal S,\mathcal D(X\mathcal S)]\) is at most four, whereas the
+unit five-column minor at 631 is nonzero. This exhausts the actual early
+roles without any copied or transported seventh scalar model.
+
+Run the [shared exact replay](erk12-thirteen-pool-lobatto-guards.py) with
+`living-origin-mixed`. Its checks use bounded integer arithmetic for the
+finite-field norms and factor degrees, with no exact degree-588
+coefficient expansion.
+
 ## Global slack raw rank: at most twelve effective \(h\)-pools
 
 Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\)

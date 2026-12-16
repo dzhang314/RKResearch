@@ -1,6 +1,6 @@
 # Strict common nonzero diagonals over general coefficient rings
 
-**Status:** the prescribed nilpotent conversion and the upper-bound comparisons are written arguments. The [nonnilpotent and reduced-ring lower transfers](../../lean/RKCert/ReviewedNative/NonnilpotentACWordStageFloor.lean) are checked in Lean 4.34.1 and 4.36.0.
+**Status:** the [prescribed nilpotent conversion](../../lean/RKCert/ReviewedNative/NilpotentBlockRealization.lean) and the [nonnilpotent and reduced-ring lower transfers](../../lean/RKCert/ReviewedNative/NonnilpotentACWordStageFloor.lean) are checked in Lean 4.34.1 and 4.36.0. The asymptotic comparison still uses the written localized explicit upper bound.
 
 Let \(R\) be a nonzero commutative unital ring and let \(p!\) be a unit. Write \(s_E,s_D,s_S\) for the minimum stages of order at least \(p\) for explicit, lower-triangular, and common **nonzero**-diagonal tableaux, respectively. The last class allows nonunit diagonals.
 
@@ -11,7 +11,7 @@ These comparisons are uniform over admissible \((R,p)\). They do not imply that 
 
 ## Exact conversion for a prescribed nilpotent diagonal
 
-Let \(\gamma^r=0\), with \(r\ge1\). Given any \(s\)-stage explicit tableau \((A,b)\) over \(R\), the following \(rs\)-stage lower-triangular tableau has common diagonal \(\gamma\) and exactly the same output elementary weights at **every** rooted tree. If \(\gamma\ne0\), this is a strict SDIRK tableau; all exact-order defects of the explicit source are preserved. No paid denominators are needed for the conversion.
+Let \(\gamma^r=0\), with \(r\ge1\). Given any \(s\)-stage explicit tableau \((A,b)\) over \(R\), the following \(rs\)-stage lower-triangular tableau has common diagonal \(\gamma\) and exactly the same output elementary weights at **every** rooted tree. If \(\gamma\ne0\), this is a strict SDIRK tableau; all exact-order defects of the explicit source are preserved. No paid denominators are needed for the conversion. The [Lean realization](../../lean/RKCert/ReviewedNative/NilpotentBlockRealization.lean) uses the exponent `r+1` in its parameterization, gives a physical matrix on exactly `Fin (s*(r+1))`, and proves every rooted output equality and the ordinary order equivalence.
 
 Replace stage \(i\) by the consecutive block \((i,1),\ldots,(i,r)\). Every row in this block reads \(a_{ij}\) from the last copy \((j,r)\) of each earlier block \(j<i\). Inside its own block it has diagonal \(\gamma\) and, for \(k>1\), the one predecessor tap \(-\gamma\) into \((i,k-1)\). Give only the last copy \((i,r)\) the output weight \(b_i\).
 

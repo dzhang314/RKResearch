@@ -1,5 +1,7 @@
 module
 
+public import RKCert.ReviewedNative.Chronological.AnchoredScalarProfileClock
+
 public import RKCert.ReviewedNative.Chronological.AnchoredTwoShortCofactor
 public import RKCert.ReviewedNative.Chronological.AnchoredSupportedShortZeroImage
 public import RKCert.ReviewedNative.Chronological.RationalScalarNumerator
@@ -70,10 +72,8 @@ theorem ResidualBand.anchored_two_short_polynomial_numerator
   let p₀ := a₀.trans_le (ab.trans bp)
   let M := P.primitiveMatrix
   let Q' := L.toLinearMap.comp W.mkQ
-  let B' := prefixPrimitive M P.W c
-  let T' := prefixClock P.x P.W c
-  let D' := L.toLinearMap.comp B'
-  let C' := L.toLinearMap.comp T'
+  let D' := L.toLinearMap.comp (prefixPrimitive M P.W c)
+  let C' := L.toLinearMap.comp (prefixClock P.x P.W c)
   let R (i : I) := (r i).comp (X+C (t:K))
   let S (i : I) := (e i).comp (X+C (t:K))
   -- The next use of stable existence supplies only a physical subspace
@@ -108,38 +108,13 @@ theorem ResidualBand.anchored_two_short_polynomial_numerator
     omega
   refine ⟨J,onto,guard,r,e,m,j,v,mNZ,pencil,transfer,bezout,pNZ,maximal,shiftNZ,mem,line,final,
     shiftBezout,degreeShift,q₂,headCap,peak,half,paid,?_⟩
-  let P' : Matrix I I K := M.submatrix Subtype.val Subtype.val
-  have bDef : Q*P'=D := (physicalPrefix_reads_as_products M P.x P.W L).1
-  have qr : Q.mulVecLin=Q' := LinearMap.ext fun v => LinearMap.toMatrix'_mulVec _ v
-  have dr : D.mulVecLin=D' := LinearMap.ext fun v => LinearMap.toMatrix'_mulVec _ v
-  have tr' : T.mulVecLin=C' := LinearMap.ext fun v => LinearMap.toMatrix'_mulVec _ v
-  have zeroL : L.toLinearMap.ker=⊥ := LinearMap.ker_eq_bot.mpr L.injective
-  have dq : D.mulVecLin.ker=B'.ker := by rw [dr,show D'=L.toLinearMap.comp B' from rfl,
-    LinearMap.ker_comp_of_ker_eq_bot _ zeroL]
-  have tq : T.mulVecLin.ker=T'.ker := by rw [tr',show C'=L.toLinearMap.comp T' from rfl,
-    LinearMap.ker_comp_of_ker_eq_bot _ zeroL]
-  have qq : Q.mulVecLin.ker=W := by rw [qr,show Q'=L.toLinearMap.comp W.mkQ from rfl,
-    LinearMap.ker_comp_of_ker_eq_bot _ zeroL,Submodule.ker_mkQ]
-  have read := (P.weak_plateau_detection tri origin top a₀ ab (bc.trans last)
-    flat₁ paid₁ le_rfl (ac.trans last)).2.2
-  have visible : Disjoint D.mulVecLin.ker Q.mulVecLin.ker := by
-    rw [dq,qq]
-    exact P.prefix_primitive_disjoint_of_head_read tri origin ac read
   let Z := (LinearMap.mulLeft K (fun k : PhysicalInterval (d+1) p c => P.x k.val)).ker.map
     (extendColumn (K := K) (physicalIntervalInclusion (n := d+1) (c := c) p₀))
-  have img : Z.map P'.mulVecLin=D.mulVecLin.ker⊓T.mulVecLin.ker := by
-    rwa [dq,tq]
-  have sub : D.mulVecLin.ker⊓T.mulVecLin.ker≤Z := by rwa [dq,tq]
-  have zc : Z≤T.mulVecLin.ker := by rwa [tq]
-  apply rational_scalar_numerator_dvd_X_of_zero_image Q T D P' bDef visible Z img sub zc
-    ?_ r e (r j).natDegree maximal
+  have read := (P.weak_plateau_detection tri origin top a₀ ab (bc.trans last)
+    flat₁ paid₁ le_rfl (ac.trans last)).2.2
+  exact physicalPrefix_scalar_numerator_of_zero_image M P.x P.W L Z
+    (P.prefix_primitive_disjoint_of_head_read tri origin ac read) zImage hZ zClock
+    (fun n nz u z hz pe eq => (noPred n nz u z hz pe eq).1) r e (r j).natDegree maximal
     (fun n pos hi => units n pos (hi.trans paid)) bezout m mNZ pencil transfer
-  intro n nz u z zZ pEq tEq
-  rw [tr',dr,show C'=L.toLinearMap.comp T' from rfl,show D'=L.toLinearMap.comp B' from rfl,
-    LinearMap.comp_apply,LinearMap.comp_apply] at pEq
-  rw [tr',qr,show C'=L.toLinearMap.comp T' from rfl,show Q'=L.toLinearMap.comp W.mkQ from rfl,
-    LinearMap.comp_apply,LinearMap.comp_apply] at tEq
-  have pp : T' u=n • B' u := by apply L.injective; rwa [map_smul]
-  exact (noPred n nz u z zZ pp (L.injective tEq)).1
 
 end RKResearch.Certified.Graded.Chronological

@@ -15,6 +15,57 @@ open Module Matrix Reverse
 
 variable {K : Type*} [Field K]
 
+/-- For a diagonal clock commuting with the primitive, retaining
+only the zero-clock coordinates of a candidate preimage leaves
+its zero-clock read unchanged, and removes all proper-clock reads. -/
+private theorem block_zero_fiber_preimage_of_zero_read
+    {J : Type*} [Fintype J] [DecidableEq J] (B : Matrix J J K) (x : J → K)
+    (comm : B*diagonal x=diagonal x*B) (v u : J → K) (vZero : x*v=0)
+    (read : ∀ i, x i=0 → B.mulVecLin u i=v i) :
+    ∃ z, x*z=0 ∧ B.mulVecLin z=v := by
+  classical
+  let z₀ (i : J) : K := if x i=0 then 1 else 0
+  let Z := diagonal z₀
+  let S := Z.mulVecLin
+  have off (i j : J) (neq : x i≠x j) : B i j=0 := by
+    have e := congrArg (fun A : Matrix J J K => A i j) comm
+    change (B*diagonal x) i j=(diagonal x*B) i j at e
+    rw [Matrix.mul_diagonal,Matrix.diagonal_mul,mul_comm (B i j)] at e
+    exact (mul_eq_zero.mp (show (x j-x i)*B i j=0 by rw [sub_mul,e,sub_self])).resolve_left
+      (sub_ne_zero.mpr neq.symm)
+  have cm : B*Z=Z*B := by
+    ext i j
+    change (B*diagonal z₀) i j=(diagonal z₀*B) i j
+    rw [Matrix.mul_diagonal,Matrix.diagonal_mul]
+    by_cases e : x i=x j
+    · change B i j*(if x j=0 then 1 else 0)=(if x i=0 then 1 else 0)*B i j
+      rw [e,mul_comm]
+    · rw [off i j e,zero_mul,mul_zero]
+  have bc (u : J → K) : B.mulVecLin (S u)=S (B.mulVecLin u) := by
+    have q := congrArg (fun A : Matrix J J K => A.mulVecLin u) cm
+    simpa only [S,Matrix.mulVecLin_mul,LinearMap.comp_apply] using q
+  have sApply (z : J → K) (i : J) : S z i=z₀ i*z i := Matrix.mulVec_diagonal _ _ _
+  have sKeep : S v=v := by
+    funext i
+    rw [sApply]
+    by_cases e : x i=0
+    · simp only [z₀,e,ite_true,one_mul]
+    · have vi : x i*v i=0 := congrFun vZero i
+      rw [(mul_eq_zero.mp vi).resolve_left e,mul_zero]
+  refine ⟨S u,?_ ,?_⟩
+  · funext i
+    change x i*S u i=0
+    rw [sApply]
+    by_cases e : x i=0
+    · rw [e,zero_mul]
+    · simp only [z₀,e,ite_false,zero_mul,mul_zero]
+  · rw [bc]
+    funext i
+    rw [sApply,← congrFun sKeep i,sApply]
+    by_cases e : x i=0
+    · rw [read i e]
+    · simp only [z₀,e,ite_false,zero_mul]
+
 private theorem block_zero_fiber_onto_of_proper_quotient
     {J : Type*} [Fintype J] [DecidableEq J] (B : Matrix J J K) (x : J → K)
     (comm : B*diagonal x=diagonal x*B)
@@ -40,48 +91,32 @@ private theorem block_zero_fiber_onto_of_proper_quotient
     have zero : Q.mkQ (v'-a • w')=0 := by rw [map_sub,map_smul,ha,sub_self]
     exact (Submodule.Quotient.mk_eq_zero Q).mp zero
   obtain ⟨u,hu⟩ := residue
-  let z₀ (i : J) : K := if x i=0 then 1 else 0
-  let Z := diagonal z₀
-  let S := Z.mulVecLin
-  have off (i j : J) (neq : x i≠x j) : B i j=0 := by
-    have e := congrArg (fun A : Matrix J J K => A i j) comm
-    change (B*diagonal x) i j=(diagonal x*B) i j at e
-    rw [Matrix.mul_diagonal,Matrix.diagonal_mul,mul_comm (B i j)] at e
-    exact (mul_eq_zero.mp (show (x j-x i)*B i j=0 by rw [sub_mul,e,sub_self])).resolve_left
-      (sub_ne_zero.mpr neq.symm)
-  have cm : B*Z=Z*B := by
-    ext i j
-    change (B*diagonal z₀) i j=(diagonal z₀*B) i j
-    rw [Matrix.mul_diagonal,Matrix.diagonal_mul]
-    by_cases e : x i=x j
-    · change B i j*(if x j=0 then 1 else 0)=(if x i=0 then 1 else 0)*B i j
-      rw [e,mul_comm]
-    · rw [off i j e,zero_mul,mul_zero]
-  have bc (u : J → K) : B.mulVecLin (S u)=S (B.mulVecLin u) := by
-    have q := congrArg (fun A : Matrix J J K => A.mulVecLin u) cm
-    simpa only [S,Matrix.mulVecLin_mul,LinearMap.comp_apply] using q
-  have sApply (z : J → K) (i : J) : S z i=z₀ i*z i := Matrix.mulVec_diagonal _ _ _
-  have sKill : S w=0 := by
-    funext i
-    rw [sApply,Pi.zero_apply]
-    by_cases e : x i=0
-    · rw [wProper i e,mul_zero]
-    · simp only [z₀,e,ite_false,zero_mul]
-  have sKeep : S v=v := by
-    funext i
-    rw [sApply]
-    by_cases e : x i=0
-    · simp only [z₀,e,ite_true,one_mul]
-    · have vi : x i*v i=0 := congrFun vZero i
-      rw [(mul_eq_zero.mp vi).resolve_left e,mul_zero]
-  refine ⟨S u,?_ ,?_⟩
-  · funext i
-    change x i*S u i=0
-    rw [sApply]
-    by_cases e : x i=0
-    · rw [e,zero_mul]
-    · simp only [z₀,e,ite_false,zero_mul,mul_zero]
-  · rw [bc,hu,map_sub,map_smul,sKeep,sKill,smul_zero,sub_zero]
+  refine block_zero_fiber_preimage_of_zero_read B x comm v u vZero ?_
+  intro i hi
+  have e := congrFun hu i
+  change B.mulVecLin u i=v i-a*w i at e
+  rwa [wProper i hi,mul_zero,sub_zero] at e
+
+/-- A full commuting block maps its zero-clock fiber onto its
+zero-clock primitive kernel. -/
+theorem full_block_zero_fiber_preimage
+    {J : Type*} [Fintype J] [DecidableEq J] (B : Matrix J J K) (x : J → K)
+    (full : B.mulVecLin.ker=LinearMap.range B.mulVecLin)
+    (comm : ∀ v, B.mulVecLin (x*v)=x*B.mulVecLin v)
+    (v : J → K) (hv : v∈B.mulVecLin.ker) (zero : x*v=0) :
+    ∃ z, x*z=0 ∧ B.mulVecLin z=v := by
+  have cm : B*diagonal x=diagonal x*B := by
+    apply Matrix.toLin'.injective
+    change (B*diagonal x).mulVecLin=(diagonal x*B).mulVecLin
+    rw [Matrix.mulVecLin_mul,Matrix.mulVecLin_mul]
+    apply LinearMap.ext
+    intro w
+    have d (u : J → K) : (diagonal x).mulVecLin u=x*u :=
+      funext fun i => Matrix.mulVec_diagonal _ _ i
+    rw [LinearMap.comp_apply,LinearMap.comp_apply,d,d,comm]
+  obtain ⟨u,hu⟩ := full ▸ hv
+  exact block_zero_fiber_preimage_of_zero_read B x cm v u zero (fun i _ => congrFun hu i)
+
 
 private theorem affineBlock_clock_residue_class
     {I J : Type*} [Fintype I] [Fintype J] [DecidableEq J]

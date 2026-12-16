@@ -73,29 +73,18 @@ theorem ResidualBand.anchored_two_short_polynomial_denominator
     ⟨k,kLate,kProper,kDegree⟩,half,paid,P.x k.val,kProper,?_⟩
   let bc := bp.trans pc
   let ac := ab.trans bc
-  let f := physicalPrefixInclusion (n := d+1) ac
-  let M := P.primitiveMatrix
-  let x (i : I) := P.x i.val
   have read := (P.weak_plateau_detection tri origin top a₀ ab (bc.trans last)
     flat₁ paid₁ le_rfl (ac.trans last)).2.2
   have detect := P.prefixErrors_disjoint_restriction_of_head_read tri origin ac read
-  have qRead : Q.mulVecLin=L.toLinearMap.comp W.mkQ :=
-    LinearMap.ext fun v => LinearMap.toMatrix'_mulVec _ v
-  have qKer : Q.mulVecLin.ker=W := by
-    rw [qRead,LinearMap.ker_comp_of_ker_eq_bot _ (LinearMap.ker_eq_bot.mpr L.injective),Submodule.ker_mkQ]
-  have see (w : I → K) (hw : w∈Q.mulVecLin.ker) (h0 : ∀ i, w (f i)=0) : w=0 := by
-    have hw' : w∈W := qKer ▸ hw
-    exact Submodule.disjoint_def.mp detect _ hw' (LinearMap.mem_ker.mpr (funext h0))
-  have clock : Q*diagonal x=T := (physicalPrefix_reads_as_products M P.x P.W L).2
   have qK₂ : 2≤(r k).natDegree := kDegree.symm ▸ q₂
   have qKd : (r k).natDegree≤d := by
     rw [kDegree]
     omega
   have qCast : ((r k).natDegree:K)≠0 := units _ (by omega) qKd
-  have hgap (i : PhysicalPrefix (d+1) a) : (r (f i)).natDegree+2≤(r k).natDegree :=
-    (headGap (f i) i.property.2).trans_eq kDegree.symm
-  have eq := rational_scalar_clock_denominator_of_numerator_X Q T D x clock f see r k kProper
-    qK₂ qCast hgap m mNZ num pencil transfer
+  have hgap (i : I) (hi : i.val.val<a) : (r i).natDegree+2≤(r k).natDegree :=
+    (headGap i hi).trans_eq kDegree.symm
+  have eq := physicalPrefix_scalar_clock_denominator_of_numerator_X P.primitiveMatrix P.x P.W ac
+    detect L r k kProper qK₂ qCast hgap m mNZ num pencil transfer
   rwa [kDegree] at eq
 
 end RKResearch.Certified.Graded.Chronological

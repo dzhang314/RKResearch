@@ -12,7 +12,7 @@ namespace RKResearch.Certified.Graded.Chronological
 
 open Matrix Module Reverse
 
-private theorem physicalPrefix_supported_zero_image
+theorem physicalPrefix_zero_image_of_block_subspace
     {K : Type*} [Field K] {n p c : ℕ}
     (M : Matrix (Fin n) (Fin n) K) (tri : ∀ i j, i.val<j.val → M i j=0)
     (clk : Fin n → K) (W : Submodule K (Fin n → K)) (pc : p≤c) (p₀ : 0<p) :
@@ -27,14 +27,14 @@ private theorem physicalPrefix_supported_zero_image
     let H := B'.ker ⊓ T'.ker
     let X := LinearMap.mulLeft K y
     let Z := X.ker.map E
-    B'.ker=B.mulVecLin.ker.map E →
+    H≤B.mulVecLin.ker.map E → B.mulVecLin.ker.map E≤B'.ker →
     Disjoint B'.ker (prefixErrors W c) →
     LinearMap.range B.mulVecLin≤B.mulVecLin.ker →
     (∀ v, B.mulVecLin (y*v)=y*B.mulVecLin v) →
     (∀ v∈B.mulVecLin.ker, y*v=0 → ∃ w, y*w=0 ∧ B.mulVecLin w=v) →
     H≤Z ∧ Z≤T'.ker ∧ Z.map M'.mulVecLin=H ∧ 2*finrank K H=finrank K Z := by
   classical
-  intro I J B M' y E B' T' H X Z readKer visible square comm preimage
+  intro I J B M' y E B' T' H X Z support inside visible square comm preimage
   let f := physicalIntervalInclusion (n := n) (c := c) p₀
   let x := fun i : I => clk i.val
   let V := B.mulVecLin.ker
@@ -53,11 +53,11 @@ private theorem physicalPrefix_supported_zero_image
   have Hdecomp : H=S.map E := by
     apply le_antisymm
     · rintro w ⟨db,tc⟩
-      obtain ⟨v,hv,rfl⟩ := readKer ▸ db
+      obtain ⟨v,hv,rfl⟩ := support ⟨db,tc⟩
       have stable : X v∈V := LinearMap.mem_ker.mpr
         (by rw [show B.mulVecLin (X v)=y*B.mulVecLin v from comm v,
           LinearMap.mem_ker.mp hv,mul_zero])
-      have hx : E (X v)∈B'.ker := readKer.symm ▸ Submodule.mem_map_of_mem stable
+      have hx : E (X v)∈B'.ker := inside (Submodule.mem_map_of_mem stable)
       have hz : E (X v)∈prefixErrors W c := by
         apply (Submodule.Quotient.mk_eq_zero _).mp
         have zero := LinearMap.mem_ker.mp tc
@@ -69,7 +69,7 @@ private theorem physicalPrefix_supported_zero_image
       have dead : v∈X.ker := LinearMap.mem_ker.mpr (inj (zero.trans (map_zero E).symm))
       exact Submodule.mem_map_of_mem ⟨hv,dead⟩
     · rintro _ ⟨v,⟨hv,dead⟩,rfl⟩
-      refine ⟨readKer.symm ▸ Submodule.mem_map_of_mem hv,LinearMap.mem_ker.mpr ?_⟩
+      refine ⟨inside (Submodule.mem_map_of_mem hv),LinearMap.mem_ker.mpr ?_⟩
       change (prefixErrors W c).mkQ (x*E v)=0
       rw [extClock,LinearMap.mem_ker.mp dead,map_zero,map_zero]
   have Zinto : Z≤T'.ker := by
@@ -216,7 +216,8 @@ theorem ResidualBand.anchored_supported_short_guarded_zero_image
     P.anchored_supported_short_column_quotient tri origin top anchor units p₀ pc last g₀ short flat₂ paid₂
   have hit := P.anchored_supported_short_zero_clock_preimage tri origin top anchor units
     a₀ ab bp pc last g₀ short L U G inj unit flat₁ flat₂ paid₁ paid₂ pencil transfer
-  obtain ⟨inc,zt,img,dim⟩ := physicalPrefix_supported_zero_image M tri P.x P.W pc p₀ ker vis square comm hit
+  obtain ⟨inc,zt,img,dim⟩ := physicalPrefix_zero_image_of_block_subspace M tri P.x P.W pc p₀
+      (inf_le_left.trans ker.le) ker.ge vis square comm hit
   have onto : Function.Surjective T' :=
     P.prefix_clock_onto anchor origin (fun j => units _ (by omega) (by omega)) c
   have dimT : finrank K T'.ker=finrank K (prefixErrors P.W c) := by

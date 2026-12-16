@@ -18,6 +18,58 @@ open Matrix
 
 variable {K : Type*} [Field K] {n b c : ℕ}
 
+/-- The exact corrected coupling kernel is the head read of the
+full primitive kernel, for any literal partition with triangular
+head read. The pivot-deleted partition is allowed. -/
+theorem coupled_kernel_has_lift_in_partition
+    {I A J : Type*} (e : A ⊕ J ≃ I)
+    (B : (I → K) →ₗ[K] (I → K)) (B₁ : (A → K) →ₗ[K] (A → K))
+    (B₀ : (A → K) →ₗ[K] (J → K)) (L : (J → K) →ₗ[K] (J → K))
+    (W : Submodule K (I → K)) (W₁ : Submodule K (A → K))
+    (E : (A → K) →ₗ[K] (I → K)) (into : ∀ v, E v∈W) :
+    let h := fun i => e (Sum.inl i)
+    let f := fun i => e (Sum.inr i)
+    let F := (LinearMap.funLeft K K f).comp E
+    let C := B₀-F.comp B₁
+    (∀ v, (B v) ∘ h=B₁ (v ∘ h)) →
+    (∀ v, (B v) ∘ f=B₀ (v ∘ h)+L (v ∘ f)) →
+    (∀ u∈W₁, E u ∘ h=u) →
+    L.ker=LinearMap.range L →
+    ∀ u∈(W₁.mkQ.comp B₁).ker, u∈(L.comp C).ker →
+      ∃ w∈(W.mkQ.comp B).ker, w ∘ h=u := by
+  intro h f F C head block sectionOn full u hu hc
+  have err : B₁ u∈W₁ := (Submodule.Quotient.mk_eq_zero _).mp (LinearMap.mem_ker.mp hu)
+  have pre : C u∈LinearMap.range L := full ▸ (show C u∈L.ker from
+    LinearMap.mem_ker.mpr (LinearMap.mem_ker.mp hc))
+  obtain ⟨z,ez⟩ := pre
+  let w := Sum.elim u (-z) ∘ e.symm
+  have wh : w ∘ h=u := by
+    funext i
+    change Sum.elim u (-z) (e.symm (e (Sum.inl i)))=u i
+    rw [Equiv.symm_apply_apply]
+    rfl
+  have wf : w ∘ f= -z := by
+    funext i
+    change Sum.elim u (-z) (e.symm (e (Sum.inr i)))=(-z) i
+    rw [Equiv.symm_apply_apply]
+    rfl
+  have eqH : B w ∘ h=E (B₁ u) ∘ h := by rw [head,wh,sectionOn _ err]
+  have eqF : B w ∘ f=E (B₁ u) ∘ f := by
+    rw [block,wh,wf,map_neg,ez]
+    rw [← sub_eq_add_neg]
+    change B₀ u-(B₀ u-F (B₁ u))=F (B₁ u)
+    exact sub_sub_cancel _ _
+  have eq : B w=E (B₁ u) := by
+    funext i
+    obtain ⟨j,rfl⟩ := e.surjective i
+    rcases j with j | j
+    · exact congrFun eqH j
+    · exact congrFun eqF j
+  refine ⟨w,LinearMap.mem_ker.mpr ?_,wh⟩
+  change W.mkQ (B w)=0
+  rw [eq]
+  exact (Submodule.Quotient.mk_eq_zero _).mpr (into _)
+
 /-- A head state killed by the earlier primitive and corrected
 coupling lifts into the actual later primitive kernel. This also
 applies when the later kernel has some live head directions. -/
@@ -40,54 +92,27 @@ theorem physicalPrefix_coupled_kernel_has_lift
       ∃ w ∈ (prefixPrimitive M W c).ker, physicalPrefixRestriction bc w = u := by
   classical
   intro h f A L A₀ A₁ F C full u ku cu
-  have headError : A₁.mulVecLin u ∈ prefixErrors W b :=
-    (Submodule.Quotient.mk_eq_zero _).mp (LinearMap.mem_ker.mp ku)
-  have intoImage : C.mulVecLin u ∈ LinearMap.range L.mulVecLin := by
-    rw [← full]
-    apply LinearMap.mem_ker.mpr
-    have z := LinearMap.mem_ker.mp cu
-    rwa [Matrix.mulVecLin_mul,LinearMap.comp_apply] at z
-  obtain ⟨z,ez⟩ := intoImage
-  let w : PhysicalPrefix n c → K := Sum.elim u (-z) ∘ (physicalPrefixSplit bc b0).symm
-  have headW : w ∘ h = u := by
+  let e := physicalPrefixSplit (n := n) bc b0
+  have eqF : F.mulVecLin=(LinearMap.funLeft K K f).comp E := by
+    apply LinearMap.ext
+    intro v
     funext i
-    change Sum.elim u (-z) ((physicalPrefixSplit bc b0).symm (physicalPrefixSplit bc b0 (Sum.inl i))) = u i
-    rw [Equiv.symm_apply_apply]
+    exact congrFun (LinearMap.toMatrix'_mulVec E v) (f i)
+  have eqC : C.mulVecLin=A₀.mulVecLin-((LinearMap.funLeft K K f).comp E).comp A₁.mulVecLin := by
+    apply LinearMap.ext
+    intro v
+    change (A₀-F*A₁) *ᵥ v=
+      A₀ *ᵥ v-((LinearMap.funLeft K K f).comp E) (A₁ *ᵥ v)
+    rw [Matrix.sub_mulVec,← Matrix.mulVec_mulVec,← eqF]
     rfl
-  have lateW : w ∘ f = -z := by
-    funext j
-    change Sum.elim u (-z) ((physicalPrefixSplit bc b0).symm (physicalPrefixSplit bc b0 (Sum.inr j))) = (-z) j
-    rw [Equiv.symm_apply_apply]
-    rfl
-  have joint : A.mulVecLin w = E (A₁.mulVecLin u) := by
-    funext i
-    obtain ⟨j,rfl⟩ := (physicalPrefixSplit bc b0).surjective i
-    rcases j with j | j
-    · have same : (A.mulVecLin w) ∘ h = A₁.mulVecLin u := by
-        change ((A *ᵥ w) ∘ h) = A₁ *ᵥ u
-        rw [← headW]
-        exact physicalPrefix_mulVec_head bc b0 A (fun i j lt => lower i.val j.val lt) w
-      exact (congrFun same j).trans
-        ((congrFun (sectionOn (A₁.mulVecLin u) headError) j).symm)
-    · have read : (A.mulVecLin w) (f j) = (A₀.mulVecLin u + L.mulVecLin (-z)) j := by
-        have eq := congrFun (physicalPrefix_mulVec_split bc b0 A w) (f j)
-        change (A.mulVecLin w) (f j) =
-          (A₀.mulVecLin (w ∘ h) + L.mulVecLin (w ∘ f)) j at eq
-        rwa [headW,lateW] at eq
-      have sub : C.mulVecLin u = A₀.mulVecLin u - F.mulVecLin (A₁.mulVecLin u) := by
-        change (A₀ - F*A₁) *ᵥ u = A₀ *ᵥ u - F *ᵥ (A₁ *ᵥ u)
-        rw [Matrix.sub_mulVec,Matrix.mulVec_mulVec]
-      have val : A₀.mulVecLin u + L.mulVecLin (-z) = F.mulVecLin (A₁.mulVecLin u) := by
-        rw [map_neg,ez,sub]
-        abel
-      rw [physicalPrefixSplit_inr,read,val]
-      exact congrFun (LinearMap.toMatrix'_mulVec E (A₁.mulVecLin u)) (f j)
-  have wk : w ∈ (prefixPrimitive M W c).ker := by
-    apply LinearMap.mem_ker.mpr
-    change (prefixErrors W c).mkQ (A.mulVecLin w) = 0
-    rw [joint]
-    exact (Submodule.Quotient.mk_eq_zero _).mpr (into _)
-  exact ⟨w,wk,headW⟩
+  have ca : u∈(L.mulVecLin.comp (A₀.mulVecLin-
+      ((LinearMap.funLeft K K f).comp E).comp A₁.mulVecLin)).ker := by
+    rwa [← eqC,← Matrix.mulVecLin_mul]
+  exact coupled_kernel_has_lift_in_partition e A.mulVecLin A₁.mulVecLin A₀.mulVecLin L.mulVecLin
+    (prefixErrors W c) (prefixErrors W b) E into
+    (fun v => physicalPrefix_mulVec_head bc b0 A (fun i j lt => lower i.val j.val lt) v)
+    (fun v => funext (fun i => congrFun (physicalPrefix_mulVec_split bc b0 A v) (f i)))
+    sectionOn full u ku ca
 
 /-- If the terminal primitive kernel is entirely supported on the
 new block, the corrected coupling detects the head primitive

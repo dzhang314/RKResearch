@@ -432,39 +432,6 @@ theorem ResidualBand.first_deficient_early_pivot_clock_descends
   rw [eq]
   exact (Submodule.Quotient.mk_eq_zero _).mpr (Submodule.mem_map_of_mem ⟨wX,hwX,rfl⟩)
 
-private theorem pivot_subtracted_row_is_constant_read
-    {I J β : Type*} [Fintype I] [DecidableEq I]
-    (U : Matrix I β (RatFunc K)) (f : J → I) (u : J → K)
-    (p i : J) :
-    let τ := algebraMap K (RatFunc K)
-    let l : β → RatFunc K := fun j => τ ((u p)⁻¹)*U (f p) j
-    let V := U.submatrix f id-vecMulVec (τ ∘ u) l
-    let a : I → K := Pi.single (f i) 1-(u i*(u p)⁻¹) • Pi.single (f p) 1
-    (τ ∘ a) ᵥ* U=V i := by
-  classical
-  intro τ l V a
-  have axis (i : I) : τ ∘ (Pi.single i (1:K) : I → K)=(Pi.single i (1:RatFunc K) : I → RatFunc K) := by
-    funext k
-    by_cases h : k=i
-    · rw [h,Function.comp_apply,Pi.single_eq_same,Pi.single_eq_same,map_one]
-    · rw [Function.comp_apply,Pi.single_eq_of_ne h,Pi.single_eq_of_ne h,map_zero]
-  have eq : τ ∘ a=(Pi.single (f i) (1:RatFunc K) : I → RatFunc K)-
-      τ (u i*(u p)⁻¹) • (Pi.single (f p) (1:RatFunc K) : I → RatFunc K) := by
-    funext k
-    change τ ((Pi.single (f i) (1:K) : I → K) k-
-      (u i*(u p)⁻¹)*(Pi.single (f p) (1:K) : I → K) k)=_
-    have ii : τ ((Pi.single (f i) (1:K) : I → K) k)=(Pi.single (f i) (1:RatFunc K) : I → RatFunc K) k :=
-      congrFun (axis (f i)) k
-    have pp : τ ((Pi.single (f p) (1:K) : I → K) k)=(Pi.single (f p) (1:RatFunc K) : I → RatFunc K) k :=
-      congrFun (axis (f p)) k
-    rw [map_sub,map_mul τ (u i*(u p)⁻¹),ii,pp]
-    rfl
-  rw [eq,sub_vecMul,smul_vecMul,Matrix.single_one_vecMul,Matrix.single_one_vecMul]
-  funext j
-  change U (f i) j-τ (u i*(u p)⁻¹)*U (f p) j=
-    U (f i) j-τ (u i)*(τ ((u p)⁻¹)*U (f p) j)
-  rw [map_mul,mul_assoc]
-
 /-- The actual early-pivot allocation u=v=g collapses to the
 invisible line on the entire preceding prefix. The line coefficient
 is the literal removed pivot divided by its nonzero error value.

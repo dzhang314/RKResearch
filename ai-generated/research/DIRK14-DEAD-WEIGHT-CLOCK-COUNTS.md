@@ -5548,3 +5548,247 @@ case, \(R\ne0\), earlier first
 live rows, and other masks remain
 open. The unrestricted stage-count
 interval is unchanged.
+
+### 15.23. Four distinct cubic axes are impossible in the four-late tail
+
+Keep the pinned five-shared twelve-dead mask with dead
+literal origin and \(R=0\). Consider exactly four later
+dead rows, so \(i_b=10\). We exclude four distinct
+cubic-active shared labels in this tail; in particular
+any surviving stage-eight four-late branch has at most
+three. This is separate from the three-late exclusion.
+
+**Four axes force a cyclic fifth crop.** Each active
+label needs a later dead representative to cancel its
+nonzero cubic output. With four active labels and four
+later dead rows, every active block is a pair and
+there is no spare. Apply the causal same-clock
+normalization of §15.14. There are seven geometric
+slots with nonzero seed and nonzero scalar output
+weight, and four distinct cubic axes of zero raw
+output. Some axis seeds could initially be zero.
+The scalar output integrates actual word inputs
+through grade six at \(i_b\) by \(F_7^-\) localization;
+we do not use a fourth \(\mathfrak w\)-axis test.
+
+The independent \(d,Cd,C^2d,C^3d\) occupy all
+four axes in \(F_6^-\), leaving at most one
+geometric direction. If an \(F_5^-\) read on
+geometry is nonzero, its clock advance is
+in that same one-dimensional sixth image.
+The read must therefore be supported on one
+geometric clock. But the exact output kills
+every fifth pure, the axes have zero raw
+output, and the scalar weight at that
+geometry is nonzero. Thus every geometry
+is fifth-clean.
+
+If the cropped fifth space fills the four axes,
+each individual axis column of \(A_*\), read
+on geometry, comes from a genuine sixth
+pure (use a crop preimage and causality).
+The matrix of the axis taps on geometry
+would have rank at most one. Its first
+nonorigin row \(w\) has a nonzero axis tap,
+else its short scalar hull contradicts
+cleanliness. At the next geometry \(x\ne w\),
+the two axis rows are proportional.
+Degree-four scalar exactness would make
+\(J(\cdot)(x)-tJ(\cdot)(w)\), for this
+proportionality \(t\), supported on the
+evaluations at \(0,w,x\): subtract the
+actual scalar rows, with axis seeds carried
+on both. This does not identify an axis
+coefficient with a same-clock diagonal.
+For \(p=X(X-w)(X-x)\), testing \(p,Xp\)
+requires a zero determinant, whereas
+\[
+ Jp(w)J(Xp)(x)-Jp(x)J(Xp)(w)
+                  =-w^3x^3(x-w)^3/120\ne0 .
+\]
+Hence the fifth crop is exactly
+\(\operatorname{span}(d,Cd,C^2d)\), and the
+fourth is \(\operatorname{span}(d,Cd)\)
+by one clock advance. In particular
+\(E=D_4\) and \(Ad\) have affine ratios to \(d\)
+on axes, while \(D_5\) and \(A Cd\) have
+quadratic ratios.
+
+**The first four nonorigin physical slots are axes.**
+The first nonorigin geometry must have at least
+three distinct earlier seeded axes: with fewer,
+the scalar-input hull through its own clock
+has degree at most four and a nonzero pinned
+integral. If exactly three physical axes preceded
+it, they would all be seeded and its own clock
+would differ from them, by the same hull test.
+Then the local 840-role check of §15.10 applies:
+the first geometry is fifth-clean, its actual
+five-input cardinal row has \(Ad=A Cd=0\),
+and those equations reconstruct the cubics for
+the third axis's actual scalar/\(Ad\) test.
+This use requires only the cyclic ratios and
+the local rows, not the original nonzero-\(R\)
+chronology. Therefore the axes are physical
+19,18,17,16, of clocks \(u,v,w,x\) in that
+order. At most one seed vanishes, and it
+can only be at \(w\) or \(x\) by the leading
+seed-clock lemma. Denote the first nonorigin
+geometry clock by \(y\).
+
+**The two possible zero seeds.** Write \(L_E,L_A\)
+for the actual affine ratios of \(E,Ad\) and \(P_5\)
+for the quadratic ratio of \(D_5\), with input
+row preimages from scalar moments as in §15.9.
+All nonzero seeds are normalized to one.
+If one axis has seed zero, \(y\) is distinct
+from the three seeded axis clocks (else the
+fifth-clean scalar hull would be too short).
+The five seeded inputs of its actual row fix
+the scalar degree-four cardinal weights.
+The zero-seed input is still a separate raw
+column. In \(A(C-\xi I)d=0\) at \(y\), for
+the zero-seed clock \(\xi\), its actual
+coefficient cancels (also when \(y=\xi\)).
+
+If \(w\) has seed zero, the scalar moments
+at \(w\) on \(0,u,v\) give
+\(L_E(w)=u+v\), \(P_5(w)=u^2+uv+v^2\).
+Together with the actual first two axis
+rows this fixes \(d_v\) uniquely: the second
+row gives \(E_v-(u+v)d_v=v^3(v-2u)/12\).
+At the seeded row \(x\) the scalar degree-zero
+through degree-three equations on \(0,u,v,x\)
+have an affine solution \(B+d_xH\), using the
+degree-two and degree-three corrections
+\(d_x,L_E(x)d_x\). The degree-four scalar
+residual gives a linear equation in \(d_x\)
+by \(D_5(x)=P_5(x)d_x\). Combine it with the
+linear \(A(C-w I)d=0\) equation at \(y\).
+Their cross residual is nonzero in every
+split role. No division by an unknown
+degree-four correction is needed.
+
+If \(x\) has seed zero, its actual scalar input
+hull on \(0,u,v,w\) gives
+\[
+ P_5(x)-(u+v+w)L_E(x)+(uv+uw+vw)=0 .
+\]
+The \(A(C-xI)d=0\) equation at \(y\) fixes
+\(t=d_w\) affine in \(s=d_v\), by the
+nonzero cardinal coefficient on \(w\)
+and \(w-x\ne0\). The hull equation after
+clearing the nonzero \(st\) has degree
+at most two in \(s\): the ratios
+\(L_E,P_5\) involve only \(1,s^{-1},t^{-1}\),
+by the actual seeded \(v,w\) preimages
+through degree three. The actual seeded
+\(w\)-row \(Ad\) residual, after clearing
+\(s\), has degree at most three: its
+scalar row has terms in \(1,t,t/s\),
+and the affine \(Ad/d\) model has powers
+\(-1,0,1\) in \(s\). Its current diagonal
+still multiplies \(t\). The padded
+five-by-five Sylvester determinant
+excludes a common finite root; no assumed
+top-degree preservation at a real
+specialization is needed.
+
+Both zero-seed checks have 3360 roles
+(\(7\cdot6\cdot5\cdot4\) ordered axes,
+and four \(y\) choices outside the three
+seeded axes). Products at 100279 are
+81352 and 58609. The cubic bound above
+justifies exact coefficient recovery
+from four distinct nonzero \(s\) choices
+also avoiding \(t=0\), and all divisions
+are checked. Thus all four axes are seeded.
+
+**The all-seeded first geometry.** A zero-seed
+physical dead site retained as the earliest
+cubic in a two-site block would stay
+zero-seeded under this normalization:
+only its mate can be sheared using it,
+and there is one geometric slot. Therefore
+the four seeded axes are original live
+rows. The first geometry \(y\) is either
+a later copy at one of their clocks or
+the unpaired fifth nonzero live.
+
+At a copy of clock \(\mu\) the actual
+scalar input consists of the five earlier
+distinct clocks \(0,u,v,w,x\) and its
+current same-clock column. The fifth-clean
+condition fixes the degree-four scalar
+pools. Its \(A(C-\mu I)d=0\) removes the
+same-clock taps, giving exactly (22).
+With the actual cyclic ratios proved
+above, the four local prefix/copy
+checks of §15.11 apply when \(\mu\) is
+proper. The same checks for \(\mu=1\)
+now cover 120 roles for each copy pivot
+or residual, products
+\(3542,11270,29558,8907,95968\).
+Only the earlier proper-copy scope
+had excluded that unit role.
+
+For unpaired \(y\), its actual fifth
+cleanliness gives \(d_y=D_{5,y}=0\)
+and the two zero cubic-input reads.
+Use the same local \(F=tS_w,G\)
+from the four preceding seeded axes
+as in §15.12 (\(s,t\) here are written
+\(t,z\) there), with \(D=d_x\).
+At the actual six-input row \(y\),
+the earlier taps are \(J\ell_i(y)-
+a_{yy}\ell_i(y)\) for the degree-four
+cardinals on \(0,u,v,w,x\).
+Eliminating this actual diagonal
+from its \(Ad=A Cd=0\) equations
+gives \(S_y(D)=s_0+s_1D=0\).
+The terms quadratic in \(D\) cancel
+because both columns' \(D\)-parts
+are on the typed vector \((1,x)^T\).
+The same cancellation for the
+\(w\)-coordinate bounds the degree
+in the third cubic \(z\) of \(s_0\)
+by one; also \(s_1\) is linear in
+the earlier cubics. Since the
+fourth row gives \(q_0=q_1D\),
+an actual solution must satisfy
+\[
+                  H=tz(s_0q_1+s_1q_0)=0.
+\]
+The uncleared \(q_1\) has exponents
+at least \(-1\) individually and
+total degree at most one, with
+\(q_0\) linear in the earlier cubics;
+thus \(H\) is a polynomial of
+\(z\)-degree at most three. We
+divide by neither \(q_1\) nor a
+possible vanishing geometric diagonal.
+
+The exact \(t^3F_2\) boundary factor
+of \(\operatorname{Res}_z(F,G)\)
+and degree-12 quotient \(N\) are
+the ones in §15.12, depending only
+on the four-axis prefix. The
+checked finite \(F_2=0\) branch
+is already excluded there. An
+actual root must therefore kill
+\(N\) and \(\operatorname{Res}_z(F,H)\).
+The shared replay checks the
+resultant norm in the monic
+\(N\)-quotient on the 1800 distinct
+ordered shared five-tuples
+(which always contain the numerical
+unit), product 44698 at 100279.
+This is the same exact quadratic
+pseudo-reduction and finite-free
+lift; no nonzero cubic cofactor is
+assumed at the clean \(y\).
+
+All \(k=4\) possibilities are thus
+excluded. Four-late tails with
+\(k\le3\) and other masks are
+not addressed by this argument.

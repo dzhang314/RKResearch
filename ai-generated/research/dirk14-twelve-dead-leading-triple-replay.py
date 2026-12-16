@@ -426,6 +426,10 @@ inactive_product=1
 first_copy_roles=set()
 first_copy_counts=[0]*5
 first_copy_products=[1]*5
+unit_copy_counts=[0]*5
+unit_copy_products=[1]*5
+clean_fifth_roles=set()
+clean_fifth_product=1
 five_counts=[0]*4
 five_products=[[1]*4 for _ in range(4)]
 tv=Laurent(1,(1,0))
@@ -456,8 +460,27 @@ def sole_record(i,z,role):
 
 def first_copy_record(i,z,role):
     assert z,(i,role)
-    first_copy_counts[i]+=1
-    first_copy_products[i]=first_copy_products[i]*z%p
+    counts,products=(unit_copy_counts,unit_copy_products) if role[-1]==1 else (first_copy_counts,first_copy_products)
+    counts[i]+=1
+    products[i]=products[i]*z%p
+
+
+def clean_fifth_norm(F,Nu,q0,q1,X,polys,dl,y):
+    # Actual scalar/Ad/ACd feasibility for a fifth-clean unpaired row.
+    h0,h1,z0c,z1c=([Laurent()] for _ in range(4))
+    for t,f,b,di in zip(X,polys,[at(J(f),y) for f in polys],dl):
+        z=smul(di,b)
+        z0c=add(z0c,z)
+        z1c=add(z1c,smul(z,t))
+        z=smul(di,at(f,y))
+        h0=add(h0,neg(z))
+        h1=add(h1,neg(smul(z,t)))
+    residual=add(mul(h1,z0c),neg(mul(h0,z1c)))
+    assert all(not a.coef for a in residual[2:])
+    H=pz(psub(residual[:2],q0,q1,1),1,1,3)
+    V=resultant_z_quadratic(F,H)
+    _,V=pdiv(V,Nu)
+    return resmod(Nu,V)
 
 for h,R in permutations(proper,2):
     shared=[1]+[x for x in proper if x not in (h,R)]
@@ -637,6 +660,12 @@ for h,R in permutations(proper,2):
             dyK=dot(Ly,[b for a,b in initial_ratios])
             D0=[Laurent(),Laurent(1)]
             dl=[[live_d[t]] for t in uvw]+[D0]
+            clean_role=(u,v,w,x,y)
+            if clean_role not in clean_fifth_roles:
+                clean_fifth_roles.add(clean_role)
+                clean_pivot=clean_fifth_norm(F,Nu,q0,q1,X,polys,dl,y)
+                assert clean_pivot,clean_role
+                clean_fifth_product=clean_fifth_product*clean_pivot%p
             for k,rho in enumerate((u,v,w,x)):
                 if any(t==1 for t in (u,v,w,x) if t!=rho):
                     continue
@@ -672,7 +701,7 @@ for h,R in permutations(proper,2):
             Cx=card(seeded)
             for mu in (u,v,w,x):
                 first_role=(u,v,w,x,mu)
-                if mu==1 or first_role in first_copy_roles:
+                if first_role in first_copy_roles:
                     continue
                 first_copy_roles.add(first_role)
                 a=[at(J(f),mu) for f in Cx]
@@ -892,6 +921,10 @@ assert len(inactive_roles)==840 and inactive_product==90187
 print("zero fourth live cubic:",len(inactive_roles),inactive_product)
 assert first_copy_counts==[720]*5 and first_copy_products==[33042,30452,34650,15876,17132]
 print("first copy before fifth, projected maps and Sylvester:",first_copy_counts,first_copy_products)
+assert unit_copy_counts==[120]*5 and unit_copy_products==[3542,11270,29558,8907,95968]
+print("four late/no spare: first unit copy:",unit_copy_counts,unit_copy_products)
+assert len(clean_fifth_roles)==1800 and clean_fifth_product==44698
+print("four late/no spare: first unpaired fifth geometry:",len(clean_fifth_roles),clean_fifth_product)
 assert five_counts==[1440]*4
 assert five_products==[[32299,58818,85586,54690],[41731,94371,87843,86906],
                        [78682,35692,31477,40260],[91677,9717,64133,65546]]
@@ -1353,3 +1386,96 @@ def forward_origin_repeat_guards():
     print("R=0 repeated origin forward-cube timing:",count,products)
 
 forward_origin_repeat_guards()
+
+# Four-late no-spare: possible zero seed at the third or fourth cubic axis.
+def reverse_four_axis_seed_guards():
+    labels=[1]+proper
+    counts=[0,0]
+    products=[1,1]
+
+    def coeff(f,j):
+        return f[j] if j<len(f) else 0
+
+    def power(row,slots,j):
+        return dot(row,[pow(x,j,p) for x in slots])
+
+    def defect(row,slots,x,j):
+        return (power(row,slots,j)-pow(x,j+1,p)*I(j+1))%p
+
+    def values(polys,x):
+        return [at(f,x) for f in polys]
+
+    def univariate(points,cardinals,ys,k):
+        return [sum(coeff(f,j)*v for f,v in zip(cardinals,ys))%p for j in range(k)]
+
+    for u,v,w,x in permutations(labels,4):
+        du=pow(u,3,p)*I(6)%p
+        slots2=[0,u,v]
+        slots3=[0,u,v,w]
+        slotsx=[0,u,v,x]
+        C2,C3,Cx=card(slots2),card(slots3),card(slotsx)
+        J2=[at(J(f),v) for f in C2]
+        J3=[at(J(f),w) for f in C3]
+        Jx=[at(J(f),x) for f in Cx]
+        L2=card([u,v])
+        L3=card([u,v,w])
+        E0,A0,F0=3*u*I(2)%p,u*I(2)%p,9*u*u*I(5)%p
+
+        # Seed zero at w: fix dv, then eliminate dx without division.
+        dv=pow(v,3,p)*(v-2*u)*(u-w)*I(12*(v-w)*(u*I(2)-v))%p
+        assert dv,(u,v,w,x)
+        r2=[(b+dv*coeff(f,2))%p for b,f in zip(J2,C2)]
+        Ex=dot([E0,defect(r2,slots2,v,3)*I(dv)%p],values(L2,x))
+        Px=dot([F0,defect(r2,slots2,v,4)*I(dv)%p,(u*u+u*v+v*v)%p],values(L3,x))
+        Hx=[(coeff(f,2)+Ex*coeff(f,3))%p for f in Cx]
+        rhs=defect(Jx,slotsx,x,4)
+        lhs=(Px-power(Hx,slotsx,4))%p
+        for y in (q for q in labels if q not in (u,v,x)):
+            by=[at(J(f),y) for f in card([0,u,v,x,y])]
+            z=(by[3]*(x-w)*rhs+(by[1]*(u-w)*du+by[2]*(v-w)*dv)*lhs)%p
+            assert z,(u,v,w,x,y)
+            counts[0]+=1
+            products[0]=products[0]*z%p
+
+        # Seed zero at x: first geometric row gives t=h+l*s.
+        W2=values(L2,w)
+        X2=values(L2,x)
+        X3=values(L3,x)
+        sig1=u+v+w
+        sig2=u*v+u*w+v*w
+        for y in (q for q in labels if q not in (u,v,w)):
+            by=[at(J(f),y) for f in card([0,u,v,w,y])]
+            den=I(by[3]*(w-x))
+            h=-by[1]*(u-x)*du*den%p
+            l=-by[2]*(v-x)*den%p
+            assert l,(u,v,w,x,y)
+            points=[s for s in range(1,6) if (h+l*s)%p][:4]
+            assert len(points)==4
+
+            def residuals(s):
+                t=(h+l*s)%p
+                rv=[(b+s*coeff(f,2))%p for b,f in zip(J2,C2)]
+                E=[E0,defect(rv,slots2,v,3)*I(s)%p]
+                A=[A0,dot(rv,[0,du,s])*I(s)%p]
+                Ew=dot(E,W2)
+                rw=[(b+t*(coeff(f,2)+Ew*coeff(f,3)))%p for b,f in zip(J3,C3)]
+                P5=[F0,defect(rv,slots2,v,4)*I(s)%p,defect(rw,slots3,w,4)*I(t)%p]
+                zero=(dot(P5,X3)-sig1*dot(E,X2)+sig2)*s*t%p
+                row3=(dot(rw,[0,du,s,t])-t*dot(A,W2))*s%p
+                return zero,row3
+
+            Z,W=zip(*(residuals(s) for s in points))
+            C=card(points)
+            f=univariate(points,C,Z,4)
+            assert f[3]==0,(u,v,w,x,y)
+            g=univariate(points,C,W,4)
+            a0=f[:3];a1=g
+            z=det([[0]*i+a0+[0]*(2-i) for i in range(3)]
+                 +[[0]*i+a1+[0]*(1-i) for i in range(2)])
+            assert z,(u,v,w,x,y)
+            counts[1]+=1
+            products[1]=products[1]*z%p
+    assert counts==[3360,3360] and products==[81352,58609]
+    print("four late/no spare: zero-seed third/fourth axes:",counts,products)
+
+reverse_four_axis_seed_guards()

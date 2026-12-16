@@ -49,6 +49,125 @@ for first_unknown,expected in ((True,3),(False,5)):
 print('PASS: both local-marker statuses and all first-four branches')
 
 
+def two_escape_numeric_living_host():
+    """One crossed-selector replay for either actual living late host."""
+    from itertools import combinations
+    from sympy import cancel
+
+    u,t=symbols('u t')
+    R_t=(t-1)/4
+    R_u=-(2*t-1)*u*(u-1)/(4*t*(1-2*u))
+    unit=t*(1-2*u)/(u*(1-2*t))
+    assert cancel(unit*R_u-(u-1)/4)==0
+    assert cancel(unit*R_t+(2*u-1)*t*(t-1)/(4*u*(1-2*t)))==0
+    d=-1+u*t/((1-u)*(1-t))-20+1/(1-u)
+    assert cancel(d*(1-u)*(1-t)-(u-20*(1-u)*(1-t)))==0
+    assert D(1)==1 and Poly(D(x),x).diff().eval(1)==20
+    assert Poly(D(x)-2*(x-3)**5,x,modulus=5).is_zero
+
+    def roots(p):
+        assert 132 % p
+        return [x for x in range(p)
+                if D(x) % p == 0]
+
+    def q(x):
+        return x*(6*x*x-15*x+10)
+
+    def data(t,u):
+        bt=t*(1-2*u)*(t-1)
+        bu=-(2*t-1)*u*(u-1)
+        return lambda x: bt*(x-u)+bu*(t-x)
+
+    def det(rows,p):
+        n=len(rows)
+        return sum((-1)**sum(s[i]>s[j] for i in range(n) for j in range(i+1,n))
+                   * prod(rows[i][s[i]] for i in range(n))
+                   for s in permutations(range(n))) % p
+
+    def affine(nodes,u,B,p):
+        rows=[]
+        for i,x in enumerate(nodes):
+            if B is None:  # old raw u; cancel x-u before specializing
+                A=30*(x-1)**2
+                rows.append([A,x*A,-q(x),(i//2)*q(x)])
+            else:
+                A=30*(x-1)**2*B(x)
+                rows.append([A,x*A,-q(x)*B(x),(i//2)*q(x)*(x-u)])
+        return det(rows,p)
+
+    def quadratic(nodes,u,B,p):
+        rows=[]
+        for i,x in enumerate(nodes):
+            A=30*(x-1)**2
+            rows.append([A,x*A,x*x*A,-q(x)*B(x),(i//3)*q(x)*(x-u)])
+        return det(rows,p)
+
+    def scalar(x,u,B,p):
+        return ((x-1)**2*q(u)*B(x)-(u-1)**2*q(x)*B(u)) % p
+
+    def secant(x,u,c,d,B,p):
+        k0=(x-u)*(x-1)**2*(u-1)**2
+        rows=[]
+        for v in (c,d):
+            ln=q(x)*(u-1)**2*(v-u)+q(u)*(x-1)**2*(x-v)
+            J=B(u)*ln*(v-1)**2
+            K=B(v)*q(v)*k0
+            rows.append([v*J-u*K,K-J])
+        return det(rows,p)
+
+    p=43
+    r=roots(p)
+    assert r == [2,9,22,35,42]
+    mid=pow(2,-1,p)
+    out=[[] for _ in range(8)]
+    for omitted in r:
+        rem=[x for x in r if x != omitted]
+        for pair in combinations(rem,2):
+            out[0].append(affine(list(pair)+[x for x in rem if x not in pair],None,None,p))
+    for t,u in permutations([x for x in r if x != mid],2):
+        if (t+u-1) % p == 0:
+            continue
+        B=data(t,u)
+        rem=[x for x in r if x not in (t,u)]
+        for v in rem:
+            out[1].append(affine([u,v]+[x for x in rem if x != v],u,B,p))
+
+    p=113
+    r=roots(p)
+    assert r == [7,21,57,93,107]
+    mid=pow(2,-1,p)
+    for t,u in permutations(r,2):
+        if u != mid:
+            out[4].append(scalar(t,u,data(t,u),p)*pow((t-u)%p,-1,p) % p)
+    for t,u in permutations([x for x in r if x != mid],2):
+        B=data(t,u)
+        comp=(t+u-1) % p == 0
+        rem=[x for x in r if x not in (t,u)]
+        if not comp:
+            for v,y in permutations(rem,2):
+                out[2].append(affine([u,v,t,y],u,B,p))
+        for c,d in combinations(rem,2):
+            if not comp or mid not in (c,d):
+                out[5].append(secant(t,u,c,d,B,p))
+        for y in rem:
+            if not comp:
+                out[6].append(scalar(y,u,B,p))
+            if not comp or y == mid:
+                c,d=[x for x in rem if x != y]
+                out[3].append(quadratic([u,c,d,t,y],u,B,p))
+                out[7].append(secant(y,u,c,d,B,p))
+
+    checks=((43,30,3),(43,24,4),(113,48,44),(113,28,41),
+            (113,16,74),(113,28,51),(113,24,36),(113,28,77))
+    for values,(p,n,receipt) in zip(out,checks):
+        assert len(values)==n and prod(values) % p == receipt
+        print(f'mod{p}: {n} roles, product {receipt}')
+
+
+if '--two-escape-numeric-living-host' in __import__('sys').argv[1:]:
+    two_escape_numeric_living_host()
+
+
 def two_escape_five_critical():
     """Extra first-five checks for the exact-five two-escape proper pole."""
     from sympy import Rational, cancel, expand, factor, rem, resultant
@@ -104,7 +223,7 @@ if '--two-escape-five-critical' in __import__('sys').argv[1:]:
     two_escape_five_critical()
 
 
-def two_escape_five_first_living_zero():
+def two_escape_five_first_living_zero(living_origin=False):
     """One actual grade-five probe, with its early guards at the same place."""
     import sympy as S
     from itertools import product
@@ -246,6 +365,96 @@ def two_escape_five_first_living_zero():
     assert len(rn)==len(dn)==100 and dr==300
     print("PASS p1277 first living zero: repeated fourth (100), distinct/new fifth (100), distinct/repeated fifth (300); resultant products",prod(rn)%p,prod(dn)%p)
 
+    if not living_origin:
+        return
 
-if '--two-escape-five-first-living-zero' in __import__('sys').argv[1:]:
-    two_escape_five_first_living_zero()
+    # Living fifth: the exact H(e) guard in the distinct case, and the
+    # homogenized H(e)=(e-s)G(e) guard in the repeated case.
+    def repeat_projection(t,N,D0):
+        B=P(A); AD=B*D0
+        c=[P(e) for e in (-12*t**3+23*t*t*A-10*t*A*A,
+                           24*t**3-25*t*t*A-21*t*A*A+20*A**3,
+                           -12*t**3-15*t*t*A+65*t*A*A-37*A**3,
+                           18*A*(t-A)**2)]
+        return sum((c[i]*N**i*AD**(3-i) for i in range(4)),P(0)).exquo(B)
+
+
+    tt,uu=S.symbols('tt uu')
+    num=(20*tt*uu-15*uu**2)*A**2+(-45*tt*uu**2+36*uu**3)*A+24*tt*uu**3-20*uu**4
+    den=(30*tt-20*uu)*A**2+(-60*tt*uu+45*uu**2)*A+30*tt*uu**2-24*uu**3
+    exact=A**4*(H(r,uu/A)-((uu-tt)/A)*G(uu/A))/(uu/A)**2
+    assert S.cancel(exact-r*A*den+num)==0
+    quartic=66*X**4-132*X**3+84*X**2-18*X+1
+    assert S.expand((2*X-1)*quartic-D5)==0
+    assert S.expand(quartic.subs(X,X+3))==66*X**4+660*X**3+2460*X**2+4050*X+2485
+    residue=S.Poly(X**4+2,X,modulus=5)
+    assert residue.eval(0) and residue.gcd(residue.diff()).degree()==0
+    d5=[]; r5=[]
+    for t,u in product(roots,repeat=2):
+        U0=u*pow(t,-1,p)%p
+        C=P(2*jg.subs(X,U0),v)
+        M=specialize(closed,(t,))
+        assert C.degree()==4 and C.gcd(M).degree()==0
+        d5.append(int(C.resultant(M))%p)
+        if t!=u:
+            N=P((20*t*u-15*u*u)*A*A+(-45*t*u*u+36*u**3)*A+24*t*u**3-20*u**4)
+            D0=P((30*t-20*u)*A*A+(-60*t*u+45*u*u)*A+30*t*u*u-24*u**3)
+            C=repeat_projection(t,N,D0)
+            M=repeated_marker(t,P(A),N,D0)
+            assert C.degree()==10 and C.gcd(M).degree()==0
+            r5.append(int(C.resultant(M))%p)
+    assert len(d5)==25 and len(r5)==20
+    print("PASS p1277 proper fifth: 25 distinct, 20 repeated; products",prod(d5)%p,prod(r5)%p)
+
+    # 120 M(y)=y²(6y²−15 p y+10 p²); integrate the actual beta density.
+    from math import factorial
+    gc=S.Poly(g,X,v); qc=S.Poly(q,X,v)
+    def beta(n,k):
+        return factorial(n)*factorial(k)*pow(factorial(n+k+1),-1,p)%p
+    def weighted(pole,k,mark,scale):
+        def moment(j):
+            return 6*beta(5+j,k)-15*pole*beta(4+j,k)+10*pole*pole*beta(3+j,k)
+        return (moment(0) if mark is None else moment(1)-mark*moment(0))*pow(scale,-k,p)%p
+    def integrate_coeffs(R,W):
+        c={}
+        for (i,j),a in R.terms():
+            c[j]=(c.get(j,0)+int(a)*W[i])%p
+        return S.Poly.from_dict({(i,):a for i,a in c.items()},[v],modulus=p)
+
+    # In the physical-13 landing use no mark; in the 12 landing mark by
+    # the reflected raw physical-11 clock. Both use the same true density.
+    for landing in (13,12):
+        repeated_res=[]; distinct_res=[]; nr=0
+        for t,u,pole in product(roots,repeat=3):
+            forbidden={t,u,(1-pole)%p}
+            if len(forbidden)!=3:
+                continue
+            marks=[None] if landing==13 else [e for e in roots if (1-e)%p not in forbidden]
+            for mark in marks:
+                w=[weighted(pole,i,mark,1) for i in range(6)]
+                I=[w[i+3]-(t+u)*w[i+2]+t*u*w[i+1] for i in range(3)]
+                N=P(I[2]-A*I[1]); D0=P(I[1]-A*I[0])
+                C=repeat_projection(t,N,D0); M=repeated_marker(t,P(A),N,D0)
+                assert C.degree()==7 and C.gcd(M).degree()==0
+                repeated_res.append(int(C.resultant(M))%p)
+
+                W=[weighted(pole,i,mark,t) for i in range(6)]
+                Ig=integrate_coeffs(gc,W); Iq=integrate_coeffs(qc,W)
+                U0=u*pow(t,-1,p)%p
+                C=Ig*P(q.subs(X,U0),v)-Iq*P(g.subs(X,U0),v)
+                M=specialize(closed,(t,))
+                assert C.degree()==14 and C.gcd(M).degree()==0
+                distinct_res.append(int(C.resultant(M))%p)
+                for ep,degree in [(v-U0,1),(Bn-U0*Bd,2),(Yn-U0*Yd,7)]:
+                    E0=P(ep,v)
+                    assert E0.degree()==degree and E0.gcd(Iq).gcd(M).degree()==0
+                    nr+=1
+        count=60 if landing==13 else 120
+        assert len(repeated_res)==len(distinct_res)==count and nr==3*count
+        print(f"PASS p1277 physical-{landing}: {count} repeated fourth, {count} distinct/new fifth, {nr} distinct/repeated fifth; products",
+              prod(repeated_res)%p,prod(distinct_res)%p)
+
+
+args=__import__('sys').argv[1:]
+if '--two-escape-five-first-living-zero' in args or '--two-escape-five-living-origin' in args:
+    two_escape_five_first_living_zero('--two-escape-five-living-origin' in args)

@@ -17554,6 +17554,47 @@ The actual diagonal would have to be both \(x/(m+1)\) and
 without a receiver-position, repetition, \(M\), or \(\kappa\)
 assumption in this exact mask.
 
+### 18.50b. The first globally omitted cubic clock is late
+
+Keep the exact six-proper live-origin mask of §18 and exactly five
+global forward cubic labels, with \(y\) the sole omitted proper label.
+The uniform case is excluded by §18.50a. Otherwise the actual rooted
+square and §18.47's block argument give
+\(F_7^+=d\mathcal P_4+d^2\mathcal P_1\). In particular every
+physical \(y\)-site is genuinely seventh-clean.
+
+Suppose its first occurrence is at physical \(j\le11\), weighted or
+not. Its actual primitive row is exact through degree six. The
+nonzero proper cardinal integrals force all five labels
+\(D=S\setminus\{y\}\) strictly before it. The sole \(y\)-input is its
+own current, giving the nonzero unique-current diagonal and adjoint
+cofactor. Before \(j\), the genuine seventh \(\Delta(XP_D)\) reads
+\(-J(XP_D)\), nonzero at every \(D\)-label. Its true seventh
+expression is quadratic in the physical cube, hence there is no zero
+strict cube and each strict fibre has at most two values. At most
+nine strict proper sites on five labels leave a singleton, so its
+nonzero cube and real cardinal tap force the local pool
+\(M_j=\eta(X-y)\), \(\eta\ne0\).
+
+The same actual signed mask and three-/four-label projection of
+§18.32 now apply at \(j\). The genuine fourth-through-seventh
+payments are available by seventh cleanliness at this row, and the
+strict sixth/seventh difference ranks are exactly the number of
+varied labels: \(d\mathcal P_3\) sees each contrast and the square
+directions are blockwise proportional on at most two levels. The
+scalar fits, balance and compensated strict sevenths take place on
+\(0,D\) with the actual row \(j\), not on a substituted weighted row.
+There are at most four excess sites, so the same no-new-replay
+comparison is impossible. The first physical \(y\) is at least twelve.
+
+In particular if the first proper weighted row is physical twelve
+at \(a\ne y\), its genuine nonzero \(y\)-cardinal forces \(y\) to
+occur strictly earlier, a contradiction. If \(a=y\) and has a strict
+copy, that also contradicts the first occurrence bound. Thus exactly
+five global forward cubic labels cannot occur in the repeated-current
+physical-twelve case of this mask, regardless of its \(M\).
+No other global cubic count is excluded here.
+
 ### 18.51. The physical-eleven cubic cofactor must vanish
 
 Keep the exact six-proper live-origin width-twenty mask and first

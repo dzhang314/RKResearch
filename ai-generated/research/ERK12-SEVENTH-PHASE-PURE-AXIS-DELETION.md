@@ -3193,154 +3193,147 @@ Both retain their degree and their gcd is one. Thus the actual \(e\) would be al
 Run the [exact mixed-tap replay](erk12-thirteen-pool-living-origin-both-live-mixed.py)
 with Python, SymPy, and NumPy. No Lean certificate is claimed.
 
-## Global slack raw rank: at most twelve effective \(h\)-pools
+<a id="global-slack-raw-rank-at-most-twelve-effective-h-pools"></a>
 
-Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\) be the global
-raw debit, distinct from the local \(\delta\). In the same actual phase
-with \(g=11+\varepsilon\), the separate clock-local anchored-raw kernel
-of \(W\) has dimension **five**, not four. This does not cover
-\(g=11,\delta=0,\varepsilon=1\). In particular there are at most six
-active anchored-raw labels off the six roots of \(T_0=XD_5(X)\);
-\(m\le12\), and equality requires all six on-root pools effective.
+## Global slack raw rank: the proper-pole ledger is impossible
 
-The global raw \(W\)-rank is \(4+\varepsilon\) by the five offpole active
-raw labels. Thus the anchored raw \(E_6\) kernel has dimension seven and,
-by its anchor and ordinary moments, is all \(F_6\). The true terminal
-pure is wholly raw, terminal is the sole living unit with \(\kappa=1\),
-and ordinary quadrature has all seven effective Lobatto labels.
-For \(\varepsilon=0\) there are eight physical lives including literal
-origin, with the sole repeated living label at the proper pole
-(\(\sigma\) is a nonzero purely living zero-sum row there).
-For \(\varepsilon=1\) there are seven distinct lives including origin,
-and the [Lobatto inlet](#the-resonant-pair-is-mandatory-lobatto-consequence)
-makes 16–18 live and 15 active raw.
+Use the same actual aligned rank-sixteen late-localized wholly raw
+rank-one phase. Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\)
+be the global raw rank debit and keep \(g=11+\varepsilon\). We exclude
+this ledger **at a proper pole**; the \(g=11,\delta=0,\varepsilon=1\)
+ledger, a numerical-zero pole, and other alignment phases are not
+included.
 
-### The four-dimensional local bank would give early detection
+The anchored raw \(W\)-rank is \(4+\varepsilon\) by at least five
+offpole active raw labels. Its true \(E_6\) kernel has dimension
+seven, is pure by its anchor and ordinary moments, and is all \(F_6\).
+Thus the true terminal pure is wholly raw. The terminal is the sole
+living unit and the ordinary rule is exactly the seven effective
+Lobatto labels, by the endpoint square test. The earlier
+[off-root cap](https://github.com/dzhang314/RKResearch/blob/ba4bd95dd/ai-generated/research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#global-slack-raw-rank-at-most-twelve-effective-h-pools)
+is not needed in the proof below. Its original scope and the numerical-zero
+pole case are not strengthened by this section.
 
-Suppose the separate local raw bank equals \(U\). The paid
-\(h\odot F_3\subset W\), zero clock pools by invariance, and
-the effective pool count give \(h\odot U\subset\mathbb R\sigma\) by the
-invariant hull. Hence offpole active raw labels are singletons and
-offpole quiet raw axes are literal pivots. At the pole the retained
-raw count is its raw local rank, at most one if \(\varepsilon=0\),
-at most two otherwise. Any raw member of 15/16 is retained: an
-\(U\)-vector first detected at that last active raw pole coordinate
-could not kill \(h\). So at most one **early** raw pole site is retained.
+At a proper pole, \(\varepsilon=0\) gives eight physical lives
+including literal origin and the sole repeated living label at the
+pole: the purely living local \(\sigma\) needs two living sites.
+For \(\varepsilon=1\) there are seven distinct lives including origin.
+The [genuine inlet moments](#the-resonant-pair-is-mandatory-lobatto-consequence)
+make 16–18 living in either case. Indeed a raw 17 forces \(2t=a\)
+by testing its weighted suffix on \((Y-a)(Y-t)\); then a raw 16
+forces the other inlet quadratic by \((Y-u)(Y-t)\). Both fail at
+proper Lobatto roots modulo five.
 
-The four-core pivots are 2,3,4,6 with nonzero retained head at 5,
-now without a distinct-first-two premise. Use the
-[original calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md)
-with its actual \(F_4\subset U,\ f_4=3\) debit. In its four-dirty case,
-the living proper clocks give two nonzero clean clocks. At the first,
-the \(J(XD)\) primitive is zero; if \(D(0)=0\), \(JD\) is also zero,
-and their nonzero two-by-two determinant contradicts \(D\ne0\).
-Thus the pinned first-clean and first-six calculations give pivots
-2,3,4,6. The true \(Q(c)-dL_2(c)\), \(Q=X^2(X-1)^2\), then detects
-the first head by its nonzero primitive at clean 5.
+### The local bank determines early detection
 
-In the one-dirty case the original formulas give pivots 2,3,4 and
-seeded clean 5 at normalized clock 2. Its input
-\(Q(c)-Q(a_2)d/d_2+(C-2I)u_0/(u_0)_3\), \(Q=X^2(X-2)^2\)
-(\(a_2=c_2\) in these units), vanishes through 5, so the primitive
-detects its head there. The dirty-6 or fresh-clean-6 calculations
-already give the fourth pivot. The only extra branch is clean 6 at
-2; it too is retained and seeded by the same duplicate veto. The
-input then vanishes through 6 and its nonzero primitive at 2 forces
-nonzero retained head at **both** 5 and 6. They must both be raw.
-This is impossible by offpole singleton activity and the at-most-one
-early retained raw pole site. Thus \(F_5\) is detected through 10.
+Let \(\mathcal B\) be the separate anchored-raw clock-local \(W\)-kernel,
+of dimension \(g-r-\delta\), containing \(U\). It has dimension at most
+five: \(r\ge6\), and for \(g=12\) the case \(r=6,\delta=0\) would make
+a nonzero proportional raw \(\sigma\)-restriction kill one of the six
+nonzero head pools. Thus \(\dim(\mathcal B/U)\le1\), and any spare is
+on just one clock. At least five effective \(h\)-pools are off the
+\(T_0\)-roots by the [eleven-pool floor](#eleven-effective-second-adjoint-pools-are-necessary).
+They require anchored raw reads. In the **one-spare** bank there is at
+most one active raw overlap with a **nonterminal living \(T_0\)-root
+away from the pole**: for \(g=11\) use \(r=6\); for \(g=12\) use
+\(r+\delta=7\) and active raw 15 at the pole.
 
-### Recover the physical cutoff
+For a four-bank (\(\mathcal B=U\)), use the calculation in the
+[previous calibrated section](https://github.com/dzhang314/RKResearch/blob/0011163af/ai-generated/research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#the-four-dimensional-local-bank-would-give-early-detection):
+the pivots are 2,3,4,6 and the head at 5 is nonzero. The same
+pivots hold in the one-spare four-dirty or regular one-dirty
+stage-6 branches. Here four-dirty uses only the original first-six
+provider (the living proper clocks supply the two clean clocks);
+one-dirty already detects the head at retained 5 by the true
+\(X^2(X-2)^2\) primitive in the \(c_3=1\) normalization.
+A dirty 6 or a clean 6 at a fresh label is its fourth pivot.
 
-Use the true weighted calibration, with \(U_A=VA\).
-For a physical position in 12–14 all strictly later \(U_A\)-reads
-are zero: only two later new active labels are possible beyond the
-tail \(a,u,t\). The paid identity \(TA=R(Y)U_A+\text{const}\cdot U_AA\)
-excludes a quiet living offpole read there by its
-[pinned nonzero quadratic coefficient](https://github.com/dzhang314/RKResearch/blob/506de17a9e04f08a8de71b261048d97f28c8eecc/ai-generated/research/erk12-nineteen-aligned-fifth-localized-four-five/README.md#2-the-two-comparison-rows-and-their-nonzero-quadratic).
-It also fixes the \(\beta/h\) ratio at an earlier offpole repeat
-to that of its measured later peer. An offpole repeat costing a
-fresh label in 12–14 would be mixed raw/living (raw active sites
-are singletons, and only the pole can repeat among living sites);
-their ratios cannot agree. Thus only an extra pole site could
-cost a new read.
+In the exception, clean 6 repeats \(c_5=2\). Both 5 and 6 are
+retained and seeded, and the same nonzero primitive on their
+common clock proves they are both raw. This spends the one spare
+at 2: offpole the local raw rank is at most one, while at the pole
+its rank is at most two with the actual late raw member, if present,
+already retained. Thus no further early raw is retained at 2.
+Before the fourth pivot, a fresh clean clock \(s\notin\{0,1,2\}\)
+has \(u_s=0\) in the original \(U=\mathbb R d+uP_2\) formulas.
+The true input \(Q(c)-Q(a_2)d/d_2\), \(Q=X(X-1)(X-2)\), vanishes
+on the preceding clean \(0,1,2\) and dirty \(a_2=c_2\) rows.
+Its discrepancy is zero at that candidate, so
+\(JQ(s)=s^2(s-2)^2/4=0\), impossible. Thus before the fourth pivot
+there is at most one base retained stage at 1 and one dirty at a
+distinct \(a_2\). An added active raw at 0, a second retained stage
+at 1, or a preterminal living read at 2 requires the single
+offpole overlap. At the pole the two physical late roles leave
+at most one earlier retained base read. So at most three extra
+sites beyond 6 precede the fourth pivot, which is by 10.
+In all cases actual \(F_5\) is detected through 10.
 
-Use the following true prime-moment test. For clock-local
-\(v\in E_6\), \(Yv=zv\), \(bv\ne0\), the actual primitive and moments give
-\(bY^kAv=(bv)z^{k+1}/(k+1)\) for \(0\le k\le4\).
-If at most four later ordinary labels were available, a monic
-degree-four mask vanishing on them would have zero integral on
-\([0,z]\). At a proper Lobatto \(z\), all ordinary labels are integral
-above 5 and \(z\equiv3\). Multiplying the integral by 5 and reducing
-leaves \(z^5\ne0\), a contradiction. This uses no integrality of
-tableau coefficients.
+### Detect the cutoff before decoding the taps
 
-There can be at most one retained extra pole site \(p\) before
-15/16. There is a true \(v\in E_6\) on \(\{p,15,16\}\) with \(bv\ne0\):
-for a living pair give both living reads one and cancel \(h\) at
-the raw site; for a singleton living pole cancel its \(h,\sigma\)
-reads using the two retained independent raw columns. If
-\(p\in\{12,13,14\}\), the host factor gives \((U_A)_p=0\);
-\(VD=0\) gives \((VYA)_p=0\) since \((U_AA)_p=0\).
-At most two other new \(V\)-labels lie strictly later before 15,
-so these two zero moments separate and kill their taps from
-\(p\). Thus \(Av\) has only the four tail labels available,
-contrary to the prime-moment test. We have \(j_6=12\), with
-\(U_{A,12}\ne0,\ V_{13}V_{14}\ne0,\ A_{14,13}=0\).
-If necessary the actual \(V\)-read excludes raw 17 by \(t=a/2\),
-impossible at proper Lobatto roots modulo five.
+Tail geometry always gives \(j_6\le12\). If \(j_6\le11\), the
+[five model-detecting densities](#actual-injections-repeat-and-commutator)
+at \(x=Y_{j_6}\) would be supported through 10: \(U_A\) is supported
+through \(j_6\), and its last read is cleared by \(Y-x\).
+At \(x=0\) the alternate last density is the same
+\(VY(Y-v)(Y-w_*)\) test; the two later measured \(V\)-labels are
+the only possible nonzero ones by the true repeat and quiet-score
+calibration. The known nonzero determinants then make \(E_5\)
+injective through 10, using early \(F_5\) detection. This contradicts
+\(\dim E_5=11\). Hence \(j_6=12\), 13/14 are the two fresh \(V\)-reads,
+\(U_{A,12}\ne0\), and \(A_{14,13}=0\).
 
-### Decode the two possible tap placements
+Write \(x=Y_{12}\), \(z=Y_{11}\). In the weighted cutoff the true
+\(R_3(y)=4[R_1(y)Q_0(y)-c_0J_4(y)]/(y-a)\) holds from the four
+offpole zeros, with \(c_0\ne0\). At the actual pole the factor in
+\(V,U_A\) is calibrated by the nonzero \(h\)-read of a pole
+constituent, whether raw or living. Since \(Q_0(0)=0\) and
+\(J_4(0)=utvw_*\ne0\), \(R_3(0)\ne0\).
+Thus \(x\ne0\): a unit sixth read would be active \(h\) with
+\(\beta=\sigma=0\) in the zero \(U_AA\)-row at 12.
 
-Choose any nonzero \(r_0\in E_5\) zero through 10 by \(\dim E_5=11\).
-The \(F_5\) detection makes its anchored scalar model nonzero.
+The original \(F_7\) suffix injection through 11 uses \(U_A,V,VY\)
+at 12–14 and \(bP_3,hP_1\) on the actual tail. Choose nonzero
+\(r_0\in E_5\) zero through 10. Its model is nonzero, and the same
+supported-density test through 11 gives \(r_{0,11}\ne0\).
+Strictness and the suffix injection give \(Dr_0=0\).
 
-* **Distinct 11/12.** The
-  [five supported densities](#actual-injections-repeat-and-commutator)
-  through 11, including the alternate last density at \(Y_{12}=0\),
-  give \(r_{0,11}\ne0\) by the positive Gram test. The true \(F_7\)
-  suffix injection first uses \(U_A,V,VY\) at 12–14, then
-  \(bP_3,hP_1\) and the actual \(b,h\) pole independence. Hence
-  \(Dr_0=0\) and its 12-read gives \(A_{12,11}=0\).
-  Now \((U_AA)_{11}=0\). An extra pole at 11 is excluded by the same
-  local carrier: \(V,VY\) kill its 13/14 taps since the 12 tap is
-  zero. At an offpole 11 the paid ratio equation now also excludes
-  a quiet scored read. A nonunit later peer would have the same
-  \(\beta/h\) ratio, excluding mixed peers (offpole both-raw and
-  both-living repeats were already excluded). Thus the
-  [common paid cut](#actual-chronology-and-common-paid-densities)
-  gives (6) and \(J_2\), with (6) itself excluding a raw unit tap.
-* **Repeated 11/12.** They must be mixed on a proper clock \(f\),
-  since offpole active raw labels are singletons, quiet raw axes
-  are pivots, and only the pole repeats among living sites.
-  Do not assume \(A_{12,11}=0\). Write \(B=(y-v)(y-w_*)\),
-  \(M=\mathcal JL,\ H=(y-f)L,\ G=(y-a)(y-a/2)B\).
-  The [actual common-tap identity](#a-placement-independent-original-tap)
-  still gives \(VB=Q(f)U_A\) at physical 12 by strictness.
-  Hence \((VB-Q(f)U_A)A\) is supported through 10, as are
-  \(U_A(Y-f),U_A(Y-f)Y,(U_AA)(Y-f),U_A(Y-f)A\).
-  The five densities \(H,yH,(y-f)M,\mathcal JH,\mathcal JG-Q(f)M\)
-  must annihilate the nonzero anchored fifth model in its Gram
-  pairing. Their actual costs are at most six.
+* **Distinct taps.** The 12-read gives \(A_{12,11}=0\).
+  The [polynomial five-row bank](#actual-chronology-and-common-paid-densities)
+  gives (6) without requiring \(z\ne0,a\): the candidate 12 tap into
+  11 is zero, so only 13/14 contribute to the later \(V\)-moments
+  there. In (6), \(z=a\) gives \(-xB_*(a)=0\), \(z=0\) gives
+  \(x=a\), and \(z=v\) gives \(v(a-v)(w_*-x)=0\) (similarly for
+  \(w_*\)); all are impossible. A quiet raw offpole 11 would be
+  a literal \(F_6\) axis with strict \(A\)-advance zero by the suffix
+  injection, and hence deletable. At a scored offpole 11 the
+  paid \(TA-R(Y)U_A\) relation with \((U_AA)_{11}=0\) forbids a quiet
+  read or a mixed repeat with \(u,t\) by their calibrated ratios.
+  This earns the actual nonunit offpole \(J_2\) cut.
+* **Mixed repeat.** On the proper tap \(f=x=z\), use the same short
+  five-density test: \(VB=Q(f)U_A\) at 12 by strictness, so
+  \((VB-Q(f)U_A)A\) is supported through 10. Together with
+  \(U_A(Y-f)\), its mark, \((U_AA)(Y-f)\), and \(U_A(Y-f)A\),
+  it gives the five-density Gram without assuming a tap zero.
+* **Both-raw repeat.** A quiet offpole 11 is deletable as above.
+  For two active raw reads the local \(h\)-neutral contrast on
+  11/12 belongs to true \(F_6\), so its strict advance is zero
+  by the same suffix injection. Its 12-read forces \(A_{12,11}=0\)
+  even without dividing by the clock difference. Equation (6)
+  therefore gives the quadratic
+  \(vw_*(a-2f)+f^2(v+w_*-a)=0\), \(f=x=z\). The live/live repeat
+  is impossible offpole.
 
-By the actual affine \(R_1\), at most one of 13/14 is raw.
-The five proper Lobatto labels exhaust the allowed roles:
-both living forces both distinct taps raw, whereas one raw
-checkpoint permits both raw or mixed distinct taps, or the mixed
-repeat. The shared [p239 replay](erk12-thirteen-pool-lobatto-guards.py)
-uses (6) alone in the 60 distinct both-living roles, (6), \(J_2\)
-in the 120 distinct one-raw roles, and the nonsingular five-density
-Gram in those same 120 one-raw repeated roles. This contradicts
-the four-dimensional local bank.
+The affine \(R_1\) allows at most one raw checkpoint, and the five
+proper Lobatto labels give the same role counts. The shared
+[p239 replay](erk12-thirteen-pool-lobatto-guards.py) handles the
+distinct and mixed-repeat cases as before. For both-raw repeats
+the new quadratic is coprime to the original \(R_3\) in all 60
+both-living roles, and to \(R_3\) divided by its raw-checkpoint
+factor in all 120 one-raw roles (the fresh \(f\) differs from that
+raw checkpoint). It uses no quartic interpolation, averaging
+of raw stages, or projected seventh-grade rank.
 
-Since \(g-r-\delta\) is its dimension, the remaining global-slack
-banks have dimension five. For \(g=11\) this is \(r=6\).
-For \(g=12\) the remaining \((r,\delta)\) are \((6,1)\) or \((7,0)\):
-\((6,0)\) would force a nonzero proportional raw pole restriction
-of \(\sigma\) to kill one of the six nonzero head pools.
-For \(g=11\) all \(r\) off-root labels are bounded by six; for \(g=12\)
-the active raw pole is on a \(T_0\)-root, so at most six are off-root
-there too. At \(m=12\) exactly six are off-root and every root
-pool is effective; hence the only remaining inventories are
-\((g,r,\delta)=(11,6,0)\) and \((12,7,0)\).
-Neither one-spare inventory is excluded here.
+Thus \(m\le10\) in the proper-pole global-slack ledger, contradicting
+its tracked eleven-pool floor. In particular both former \(m=12\)
+one-spare inventories \((g,r,\delta)=(11,6,0),(12,7,0)\) are
+excluded. This does not alter the unrestricted real stage interval.

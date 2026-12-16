@@ -186,6 +186,11 @@ def repeated_lobatto_gram(a,v,w,f):
             A[r]=[u-s*v for u,v in zip(A[r],A[j])]
 
 
+def paired_raw_quadratic(a,v,w):
+    # Exact (6) for p=f² and q=2f, coefficients in f.
+    return trim([v*w*a,-2*v*w,v+w-a])
+
+
 def p239_lobatto(test,role,repeated=False):
     rt=roots(239,[61,99,120,141,179])
     count=0
@@ -200,6 +205,8 @@ def p239_lobatto(test,role,repeated=False):
         # The paid pair equation (6) already excludes both-live checkpoints.
         # In this substitution J2 would be quartic, not quadratic.
         assert len(gcd(A,C))==1
+        if repeated:
+            assert len(gcd(A,paired_raw_quadratic(a,v,w)))==1
         count+=1
     assert count==60
     count=0
@@ -213,11 +220,13 @@ def p239_lobatto(test,role,repeated=False):
         reject_mixed(Q,a,v,w,g,test)
         if repeated:
             repeated_lobatto_gram(a,v,w,g)
+            assert len(gcd(Q,paired_raw_quadratic(a,v,w)))==1
         count+=1
     assert count==120
     print(f"p239: {role}, 60 both-living plus 120 one-raw 13/14 assignments",flush=True)
     if repeated:
         print("p239: all 120 repeated mixed tap Gram determinants nonzero",flush=True)
+        print("p239: repeated both-raw quadratic gcd one in all 60/120 roles",flush=True)
 
 
 def zero_legendre():

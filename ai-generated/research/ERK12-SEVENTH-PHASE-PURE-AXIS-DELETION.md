@@ -609,7 +609,180 @@ rational factor would retain its degree too, impossible.
 
 Thus stage 17 must live in this guarded one-living 11/12
 repeat. The tap is a necessary condition in the complementary
-phase, not an exclusion of it or a change to unrestricted ERK12.
+phase; the next cut uses it to exclude its raw-16 part.
 For the historical separate tap proofs and older exact checks,
 see the pinned revisions 236c53a104e48723dc978e2ed43d4fb7f408ef76
 and 88a9c7375187119895107af14806ea820323c94b.
+
+
+## The guarded live-17 repeat also requires physical 16 living
+
+Keep the original weighted cut, measured one-living 11/12
+repeat and the all-six seeded prefix (core pivots 2,3,4,6;
+first six retained proper labels at 5,7,8,9,10,11). With
+17 living, suppose 16 raw and hence 15 living. The Hermite
+support guard above requires at least three living reads among
+13,14,17,18. Thus **two raw 13/14 are already impossible**
+since 18 lives; only both living or exactly one raw remain.
+The six active labels are still \(a,f,v_*,w_*,u,t\).
+No late raw-stage tap is read as a scalar value.
+
+The actual \(Av_0\) weighted reads are now only at 17 and 18
+with labels \(u,t\) (16 raw, terminal reflected zero, and
+strictness gives zero through 15). Its three true inlet
+moments tested against \((Y-u)(Y-t)\) give
+\[
+                   3a^2-4a(u+t)+6ut=0.                 \tag{4}
+\]
+Use the common necessary equation \(G=0\) and
+\(v_*+w_*=a+(I/F)v_*w_*\) without any restriction on the
+living 11/12 placement. Set \(B_0=2af A_*\),
+\(r_n=-2C_*,\ s_n=3f A_*\). Then \(B_0\ne0\)
+(\(a,f\) are proper and \(A_*\) has negative discriminant),
+and the pair sums satisfy
+\[
+       v_*+w_*=a+(r_n/B_0)v_*w_*,
+       \qquad u+t=3a/4+(s_n/B_0)ut .                  \tag{5}
+\]
+The endpoint pencil uses the same actual indicators and
+eight distinct living clocks, not their late physical
+order. Interpolating it at its proper roots \(a,f\) gives
+the quartic \(K_{af}=k_4y^4+\cdots+k_0\) on the other
+four proper living labels. Its formula is the preceding
+one for \(K\) with \(t\) replaced by \(f\), and \(a-f\)
+in place of \(a\) in the denominator (scalar normalization
+only). The divided factors are exact polynomial factors;
+\(a,f\) are distinct, not \(D_5\)-roots, \(k_4\ne0\),
+and the coefficient bidegrees are at most \((4,4)\).
+
+### Two numerical pairs
+
+If both 13 and 14 live, the roots of \(K_{af}\) are
+\(v_*,w_*,u,t\). The same numerical case applies if one
+of 13/14 is raw but its label is the remaining earlier
+proper living label \(g\). With \(W_*=v_*w_*, Q_*=ut\),
+the first and third Vieta equations in (5) give
+\[
+ \begin{split}
+ 4k_4r_n W_*+4k_4s_n Q_*&=X_1=B_0(-4k_3-7ak_4),\\
+ 3ak_4 B_0 W_*+4ak_4 B_0 Q_*&=X_3=-4[B_0k_1+(r_n+s_n)k_0].
+ \end{split}
+\]
+Set \(D=4aB_0k_4(4r_n-3s_n)\),
+\(W_n=4(aB_0X_1-s_nX_3)\), \(Q_n=4r_nX_3-3aB_0X_1\).
+Thus \(DW_*=W_n,\ DQ_*=Q_n\), **without dividing by \(D\)**.
+The fourth and second Vieta coefficients give
+\[
+ \begin{split}
+ H_1^0&=k_4W_nQ_n-k_0D^2=0,\\
+ H_2^0&=D(4B_0^2k_2-3a^2B_0^2k_4-4r_ns_nk_0)
+   -k_4[(4B_0^2+3aB_0r_n)W_n+10B_0^2Q_n]=0 .
+ \end{split}
+\]
+The replay divides exactly by \(f A_* k_4\) and
+\((af A_*)^2 k_4\) respectively, all nonzero. The two
+formal Sylvester norms against \(G/f\) have modular gcd \(a^{36}\);
+the second exact norm has degree 133, valuation 36 at
+\(a=0\), and retains its degree modulo 1009. After its
+guarded division by \(a^{36}\), the coprime modular
+reductions exclude this numerical case.
+
+### One raw 13/14: determine one quartic root
+
+Write \(z\) for the raw label and \(l\) for the living
+label of 13/14. The quartic now has roots \(l,g,u,t\),
+where \(g\) is the earlier proper living label.
+
+* **11 living, 12 raw.** The genuine \(E_6\) indicator at
+  \(f\) minus its chronological \(U\)-interpolant has read
+  1 at 11 and no other read on the support of \(U_A A\):
+  all four pivots are cleared and the six early retained
+  labels are distinct. The true grade-five row gives
+  \((U_AA)_{11}=\beta_{11}M(f)\). Acting on \(r_0\) gives
+  \(\int yPM=\beta_{11}M(f)P(f)\), since 11 lives.
+  Ordinary quadrature and \(P(g)=P(1)=0\) leave the
+  \(a,l,u,t\) sum when this \(f\)-term is subtracted.
+  Interpolate \(Q_0/(y-f)\) on those four labels as
+  \([Q_0(y)-Q_0(f)G_l(y)/G_l(f)]/(y-f)\), where
+  \(G_l=(y-a)K_l,\ K_l=(y-l)(y-u)(y-t)\). The true
+  Hermite test on \(Z\) has zero value there. Using
+  \(2Q_0(a)+aQ_0'(a)=0\) yields
+  \(K_l(a)/K_l(f)=Q_0(a)/Q_0(f)\). Thus
+  \[
+    [Q_0(a)K_{af}(f)-Q_0(f)K_{af}(a)]g
+       =aQ_0(a)K_{af}(f)-fQ_0(f)K_{af}(a).
+  \]
+  The left coefficient is nonzero: otherwise the
+  right side is \((a-f)Q_0(a)K_{af}(f)\ne0\).
+  This route does not suppose \(U_{12}=0\).
+
+* **11 raw, 12 living.** Use the actual anchored raw \(W\)-kernel
+  \(U+wP_1(C)\) from the indicator argument: the four \(h\)-marks
+  on six effective raw head pools and the independent proper
+  pole \(\sigma\)-read have rank five on eleven anchored raws.
+  Any local member is in \(U\) by its five off-label pools.
+  The [four-core calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md)
+  has disjoint indicator masks in the four-dirty case. In the
+  one-dirty case \(U=\langle d,u_c,Cu_c,C^2u_c\rangle\),
+  \(u_c=Ad\) has exactly three support labels (pivots 3,4,6;
+  invariance and \((u_c)_2=0,\ d_2\ne0\) give the upper bound).
+  The raw \(u_c^{\odot2}\) is in \(U+wP_1(C)\), and its
+  three-label support clears the affine head multiplier.
+  Row two clears \(d\), so \(u_c^2=u_cP_2(C)\) fixes its
+  nonzero amplitude on each label. The local \(d\,u_c\in F_5\)
+  belongs to \(U\); row 2 then the clean matching pivot show
+  \(d\,u_c=0\). Thus these four masks are also disjoint.
+  The nonzero seed at 11 implies \(U_{11}=0\): an earlier
+  mask pivot would otherwise clear its constant seed.
+
+  For \(u_0\in F_3\), the actual \(r_0\odot u_0\in F_8\)
+  is supported only at raw 16 and the raw \(z\)-read.
+  The true \(hP_1\) tests kill both. The coefficient of the
+  fifth head in \(r_0\) is nonzero (without it the scalar
+  model vanishes at the first five seeded proper reads and
+  the origin). Its pool at \(z\) therefore does not vanish,
+  and only the raw \(z\)-read can contribute. So \(r_{0,z}\ne0\),
+  \(F_3|_z=0\), and its invariant hull \(U|_z=0\).
+  A second active raw at \(z\) would give a local anchored
+  \(W\)-neutral contrast reading at \(z\), contrary to this
+  vanishing. Its zero \(h\)-pool now requires a living mate.
+  This is \(g\) or literal origin with reflected label 1.
+  The former is the two-pair case already excluded. For
+  \(z=1\), (5) gives \(l=B_0(a-1)/(B_0-r_n)\), with
+  nonzero denominator since \(B_0(a-1)\ne0\).
+
+### One residual triple test
+
+In either of the remaining one-raw placements, the preceding
+equations give a true root \(n/d\) of \(K_{af}\) with
+\(d\ne0\) (it is \(g\) for living 11 and \(l\) for living 12).
+The other three roots include \(u,t\). Let their elementary
+symmetric coefficients be \(\Sigma_3/(k_4d)\),
+\(\Lambda_3/(k_4d^2)\), \(\Pi_3/(k_4d^3)\) from synthetic
+division. For their shifts \(x_i=3y_i-2a\), one pair
+satisfies \(x_i x_j=-a^2/2\) by (4). The clearing form
+of \(\prod_{i<j}(x_ix_j+a^2/2)=0\) is
+\[
+       8P_N^2+4a^2S_N P_N d^2+
+          2a^4k_4L_Nd^4+a^6k_4^2d^6=0 ,
+\]
+where \(S_N,L_N,P_N\) are the shifted symmetric numerators
+with denominators \(k_4d,\ k_4d^2,\ k_4d^3\). This one
+test and \(d^4 K_{af}(n/d)=0\) give both exact checks.
+
+The [shared replay](erk12-seventh-phase-live17-raw16.py) uses
+\(G/f\) for all three norm pairs. For the origin mate, its
+first integer norm has degree 200 and exact \(a\)-valuation 72;
+the modular gcd is \(a^{72}\). For the living-11 root,
+remove \(f-a\) from numerator and denominator and divide the
+first polynomial exactly by \(K_{af}(a)K_{af}(f)\), both
+true units. Its first integer norm has degree 308 and exact
+\(a\)-valuation 48; the modular gcd is \(a^{48}\). In
+each test the first norm retains its degree modulo 1009.
+Removing its exact power of \(a\ne0\) leaves coprime
+modular reductions, so no common real zero survives.
+No specialized degree drop is thrown out.
+
+Thus in the measured repeat, stage 17 lives and physical
+16 must also live. The proof leaves that live-16 phase
+and the unrestricted ERK12 interval open.

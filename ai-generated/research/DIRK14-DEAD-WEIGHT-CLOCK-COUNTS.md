@@ -10670,3 +10670,219 @@ All additional
 constant tests are at monic split proper-root places; reduction
 of the selected monic quotient justifies every gcd step. Nothing
 here claims a feasible tableau in the remaining alternatives.
+
+### 18.7. Cubic donor columns and the silent-axis exclusion
+
+**Scope.** Stay in the real ordinary width-20 DIRK14, twelve-dead,
+live-literal-origin mask with exactly the six proper Lobatto numerical
+dead labels and no dead endpoint. For a putative first proper live
+row at physical nine, this packet gives two additions to the previously
+audited basic zero-adjoint result:
+* If its actual diagonal is nonzero, the second proper live row is no
+  earlier than physical thirteen. This uses the prior conclusion that
+  the current clock is tripled, with two distinct nonzero old cubes,
+  a root-free affine cofactor on the six proper labels, and globally
+  cyclic fourth/fifth spaces.
+* If its actual diagonal is zero, the zero cubic pool with one ignored
+  old cube is impossible. Hence the cubic cofactor is nonzero and both
+  actual output taps on the sole old doubled clock are nonzero.
+
+Neither conclusion closes physical nine or a different mask. No
+contrast countdown or reverse two-receiver hypothesis is used.
+
+**The degree-five donor plane.**
+
+Write \(S\) for the six proper clocks, \(P=P_S\), \(d=\Delta^+X^2\);
+use \(A,C,b\) for the actual forward tableau. For each \(y\in S\)
+and each actual forward live clock \(x\), form the actual donor column
+\[
+        T_y(x)=\sum_{i:c_i=y} A_{i(x),i}d_i ,
+\]
+where \(i(x)\) is the unique live row at \(x\). This is cubic-weighted,
+not the scalar sum of the taps and not a selected representative from
+a repeated block.
+
+Take an actual reflected primitive \(\Delta^-p=A^{\mathsf T}p(I-C)b
+-(Jp)(I-C)b\), where \(b\) on the right is the column of output weights.
+Since \(d_i b_i=0\) at every physical coordinate, pairing it with
+\(C^j d\) is exactly
+\[
+ \sum_{y\in S}y^j\sum_{x\ {\rm live}}b_{i(x)}T_y(x)p(1-x).
+\]
+For \(\deg p\le4\), the paid grade bound
+\(3+j+(\deg p+1)\le13\) allows all \(j\le5\).
+The unequal six labels isolate every inner sum. Thus the scalar
+interpolant of \(T_y\) on the eight Lobatto nodes is orthogonal to
+degrees \(0{:}4\), by the actual degree-thirteen quadrature.
+It vanishes at the literal origin. Let \(L_k\) be the shifted Legendre
+polynomial \(P_k(2x-1)\) and \(\ell(x)=xL_7(x)\). The interpolant is in
+\(\operatorname{span}(L_5,L_6,L_7)\); on Lobatto nodes,
+\[
+ L_6=(2x-1)L_7,\qquad
+ 6L_5=(13(2x-1)^2-7)L_7 .
+\]
+The first identity is the usual derivative relation (valid at both
+endpoints too) and the second is the three-term recurrence.
+Consequently \(T_y(x)=\ell(x)(A_y+B_y x)\) pointwise.
+The interpolants of \(\ell\) and \(x\ell\) have \(L_5\)-coefficients
+\(0,3/26\), respectively.
+
+Now use a degree-five \(p\) with \(p(1-x)=L_5(x)\). The same true
+pairing pays \(j\le4\), so the five moments of the \(L_5\)-coefficients
+across \(S\) vanish. The one-dimensional cofactor line gives
+\(P'(y)B_y=\gamma\) independent of \(y\). At the first proper receiver
+\(a\), the four genuine cubic moments of \(\beta=e_9^{\mathsf T}A\)
+give \(T_y(a)=M(y)/P'(y)\), \(M\) affine. Therefore on all nonzero
+live clocks,
+\[
+      \frac{P'(y)T_y(x)}{\ell(x)}
+            =\frac{M(y)}{\ell(a)}+\gamma(x-a).
+\]
+All pairings are on true full spaces; no equality of individual
+repeated-stage taps, or of ordinary and reflected rooted order,
+is used.
+
+**Nonzero diagonal: two untouched clocks fail.**
+
+In the already restricted nonzero-diagonal triple, the old strict
+prefix contains one physical proper site at every \(y\ne a\),
+with the nonzero cubic \(d_y=M(y)/(\omega_y(a)P'(y))\).
+Here \(\omega_y(x)=JL_y^{0,S}(x)\) denotes the actual scalar pool
+at every proper live row, since the genuine forward \(F_7\) is
+dead. Suppose the second proper live \(b\) is at physical at most
+twelve. There are only zero, one, or two dead rows between its
+row and physical nine. Choose two distinct proper live clocks
+\(y,z\) strictly later than \(b\) which have no copy among those
+middle rows; at least two exist among four. No new physical
+site of clock \(y\) or \(z\) is available at the \(b\)-row.
+Hence \(T_y(b)=\omega_y(b)d_y\) and similarly for \(z\),
+with their original singleton cubes. The donor plane gives
+\[
+ K_y M(y)=K_z M(z),\qquad
+ K_y=\frac{\omega_y(b)}{\ell(b)\omega_y(a)}
+                       -\frac1{\ell(a)}.
+\]
+This determines the projective \(M\) by a genuine full-tableau
+pairing; no assumption about variation of the middle cubes is
+needed, and \(y,z\) may have any later dead copies.
+
+The exact 180 ordered \(a,b\) and unordered \(y,z\) roles at
+split prime \(100279\) guard all six reads of the fixed affine
+\(M=(yK_y-zK_z)+(K_z-K_y)X\), product 41083.
+The initial physical \(a\)-cube is now the only unknown scaled
+cube \(T\). Use the same actual cyclic row solver as §18.5:
+the first three seeded proper cubes are nonzero by their true
+short hulls, and no physical repeat precedes the fourth distinct
+one (the seeded fifth-clean causal copy of the unequal \(a\)-pair
+would be too early). Use \(h_a=T\) for the first \(a\)-cube and
+the fixed normalized cofactor values for all other labels.
+If \(a\) is not among the first three distinct proper rows, the
+first nonzero \(Ad(w)\) residual alone suffices. In the other
+three ingress cases the prior three true cyclic residuals have
+gcd one; an attained expression degree bound gives a unit
+leader on every split role and thus a monic finite-free lift.
+No denominator factors are removed. The four receipt groups
+are \([10800,10800,10800,10800]\) with products
+\([45844,45844,45844,76165]\). This contradicts \(i_b\le12\),
+not asynchronous placements beyond twelve.
+
+**Zero diagonal: the ignored-cubic alternative is impossible.**
+
+Assume the remaining \(M=0,\delta=0\) case, with true old adjoint
+row \(\mathfrak w=0\). The only nonzero old cubic is the first
+proper head at \(t\), ignored by \(\beta\), and the other six
+proper old coordinates are the six measured labels \(S\) with
+their nonzero \(\omega\)-taps. At the second actual proper
+\(v\ne t\), the true \(Ad\) read is nonzero: the degree-two
+cardinal on \(0,t,v\) has nonzero \(t\)-tap since \(d_v=0\).
+On measured proper labels \(Z=Ad\) has at least four nonzero
+reads by the three true \(\beta C^j Z=0,\ j=0,1,2\);
+the only dirty head is ignored, and the three masked
+Vandermonde moments are nondegenerate on any ≤3 supports.
+
+Use geometry to mean just these six old measured reads. The
+invisible kernel on the actual strict prefix is at most the
+line \(d\) (literal zero is pure-zero and only the ignored
+head is left). If fifth geometry had rank ≤2, the fourth
+geometry would be a line: \(Z\ne0\), and rank two would make
+the two images equal and clock-invariant, forbidden by the
+true \(\beta\) hyperplane with all coefficients nonzero.
+Then the true fourth/fifth strict prefixes would be
+\(\langle d,Z\rangle,\langle d,Z,CZ\rangle\), and the
+historical typed 1260 check of §16.10 applies exactly as in
+§18.5–6 (first two original distinct seeds, one dirty head,
+all remaining original proper scalar inputs including any
+clean copy at the same clock). Hence fifth geometry has
+rank three. The true \(F_5\) is at most four-dimensional,
+so the two invisible true fifths \(d,Cd\) must be dependent
+globally. Thus \(d\) is supported on one numerical clock.
+
+
+The genuine sixth geometry has rank exactly four: the fifth
+image and its shift give at least four by noninvariance,
+and \(d\) is a genuine invisible sixth. Its global invisible
+kernel for these old measurements is exactly \(\mathbb R d\),
+a clock eigenline. The one-growth argument of §18.5 gives
+\(W_5=z\mathcal P_2\) and \(W_6=z\mathcal P_3\) on these six
+measurements, with the first three shifts of a single lift
+genuinely fifth on the strict prefix. The true \(\beta\)
+tests give four moments, hence
+\[
+          z_x=\frac{B_0+B_1x}{\omega_x(a)P'(x)}.
+\]
+This is a geometry numerator, distinct from the zero cubic
+pool cofactor.
+
+For \(k=0,1,2\) let \(p_k\) be the anchored degree-at-most-six
+interpolant of \(x^kz_x\) on \(0,S\), and \(F_k=[X^6]p_k\).
+Every combination \(p=\sum q_kp_k\) with \(F\cdot q=0\)
+matches a genuine fifth prefix by compensating the sole
+dirty head with \(d\); the current scalar need not match.
+It follows from its actual primitive correction that \(Jp\)
+on the six measurements belongs to \(z\mathcal P_3\).
+If all \(z_x\ne0\), the top two divided differences give
+two linear rows in \(q\) that must vanish on \(\ker F\).
+Clear \(\prod_x(B_0+B_1x)\); their coefficients are
+\[
+ G_{j,k}=\sum_{x\in S} x^j\omega_x(a)Jp_k(x)
+                   \prod_{y\ne x}(B_0+B_1y),\qquad j=0,1.
+\]
+All minors of \(F,G_0,G_1\) taken between \(F\) and a \(G_j\)
+must vanish. The actual scalar degree-six rule gives
+\(Jp_k(a)=\sum_x x^k(B_0+B_1 x)/P'(x)=0\) identically.
+Thus the \(G_j\), and the degree-seven minors, have the
+**exact** factor \(B_0+B_1a\): the summand indexed by \(a\)
+is identically zero, and every other term contains that factor.
+The homogeneous leading guard excludes \(B_0=0\); on
+\(B_0=1\), after the exact factor division the residues
+are coprime in all six roles (leading guard product 290 at 1237; a unit
+leader supplies the finite-free lift). Hence all nonzero \(z_x\) is impossible.
+
+Otherwise the affine nonzero numerator has one root \(y\) among
+the six proper labels. The genuine corrected primitives all
+have zero \(y\)-read, so \(Jp_k(y)\) must be proportional to
+the row \(F\) (or zero). The two-coordinate minor of these
+two rows is nonzero in all 30 roles \(y\ne a\), product 539 at 1237. Thus the only
+possible zero is \(y=a\), and after a common scale
+\(z_x=1/(\omega_x(a)P_D'(x))\) on \(D=S\setminus\{a\}\).
+
+The actual old measured row \(s\) at \(a\) is now **sixth-clean**
+since the entire sixth geometry vanishes there. It may be the
+clean copy of \(t=a\), or the only old \(a\) if \(t\ne a\).
+The genuine \(A_s d=0\) removes the sole dirty tap, and an
+actual fifth lift of \((X-t)z\) on measured labels is paid at
+\(s\). The exact old-\(a\) scalar tests of §18.6 apply unchanged:
+with four clean measured proper labels the cardinal residual
+is nonzero, and with five its cofactor forces scalar pools
+\(\omega(a)\). Fewer than four contradict the short hull.
+The ignored tap is zero in both rows and every measured
+coordinate is now available through \(s\), so its true row
+\(\beta_s\) equals \(\beta\) (current \(\delta=0\)), and its own
+diagonal is \(\omega_a(a)\ne0\). Thus its adjoint defect would
+be both \(\mathfrak w=0\) and nonzero on its last column.
+This excludes the ignored-cubic alternative.
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py) mode
+`--physical-nine-donor` uses the same actual cyclic row solver and
+retains the prior checks. All proper-root, denominator and
+leading guards use the ordinary split finite-free lift.

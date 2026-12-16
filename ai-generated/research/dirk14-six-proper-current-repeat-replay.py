@@ -189,7 +189,7 @@ def check_physical_eight_final():
 check_physical_eight_final()
 
 # The physical-nine supplemental branch preserves the default bytes and checks.
-if any(mode in __import__('sys').argv[1:] for mode in ('--physical-nine','--physical-nine-zero')):
+if any(mode in __import__('sys').argv[1:] for mode in ('--physical-nine','--physical-nine-zero','--physical-nine-donor')):
     from itertools import combinations
     N=run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
     p=1237
@@ -412,7 +412,7 @@ if any(mode in __import__('sys').argv[1:] for mode in ('--physical-nine','--phys
     print('physical-nine uniform old cubic ingress:',uniform_count,uniform_cyclic)
 
 # Additional zero-adjoint checks reuse the physical-nine cyclic solver.
-if '--physical-nine-zero' in __import__('sys').argv[1:]:
+if any(mode in __import__('sys').argv[1:] for mode in ('--physical-nine-zero','--physical-nine-donor')):
     helper=N['helpers']
     inv0=inv
     def inv(x):return x.inv() if hasattr(x,'inv') else inv0(x)
@@ -581,3 +581,87 @@ if '--physical-nine-zero' in __import__('sys').argv[1:]:
                     counts[i]+=1
     assert disc_guard==971 and counts==[4320,4320,4320] and lead_product==[746]*3
     print('zero-diagonal one vanishing raw output tap:',disc_guard,counts,lead_product)
+
+# The cubic-donor and silent-axis check reuses the same actual row solver.
+if '--physical-nine-donor' in __import__('sys').argv[1:]:
+    provider=N
+    helpers=provider['helpers']
+    p=1237
+    S=[184,435,507,731,803,1054]
+    I,hull,ev,card,J,det,_,_=helpers(p,S)
+    inv=I
+    PD={x:prod(x-y for y in S if y!=x)%p for x in S}
+    L={x:card([0,*S],x) for x in S}
+    Jtab={i:{x:J(L[x],i) for x in S} for i in S}
+    norm=[1,1]; counts=[0,0]
+    for a in S:
+        w={x:J(L[x],a) for x in S}
+        z={x:[I(w[x]*PD[x]),x*I(w[x]*PD[x])%p] for x in S}
+        F=[adds(*(sm(z[x],x**k*L[x][-1]) for x in S)) for k in range(3)]
+        Jf={i:[adds(*(sm(z[x],x**k*Jtab[i][x]) for x in S)) for k in range(3)] for i in S}
+        assert not any(any(q) for q in Jf[a])
+        s={x:provider['binary_linprod']([y for y in S if x!=y],p) for x in S}
+        G=[[adds(*(sm(mul(s[x],Jf[x][k]),x**j*w[x]) for x in S))
+            for k in range(3)] for j in range(2)]
+        E=[sub(mul(F[j],G[t][k]),mul(F[k],G[t][j]))
+            for t in range(2) for j,k in combinations(range(3),2)]
+        assert len(E[0])==8 and E[0][-1]
+        norm[0]=norm[0]*E[0][-1]%p;counts[0]+=1
+        Q=[]
+        for f in E:
+            q,r=rem(f,[1,a])
+            assert not r
+            Q.append(q)
+        g=[]
+        for f in Q:g=gcd(g,f)
+        assert g==[1]
+        for y in S:
+            if y==a:continue
+            f=[(-y*(u+[0,0])[0]+(u+[0,0])[1])%p for u in F]
+            j=[(-y*(u+[0,0])[0]+(u+[0,0])[1])%p for u in Jf[y]]
+            d=(f[0]*j[1]-f[1]*j[0])%p
+            assert d
+            norm[1]=norm[1]*d%p;counts[1]+=1
+    assert counts==[6,30] and norm==[290,539]
+    print('ignored dirty axis: affine geometry norm and sole root',counts,norm)
+
+    p=100279
+    S=[26138,39768,49844,50436,60512,74142]
+    I,hull,ev,card,J,det,_,_=helpers(p,S)
+    inv=I
+    PD={x:prod(x-y for y in S if y!=x)%p for x in S}
+    W={x:{y:J(card([0,*S],y),x) for y in S} for x in S}
+    def xleg(x):
+        h=2*x-1
+        v,w=1,h
+        for j in range(2,8):v,w=w,((2*j-1)*h*w-(j-1)*v)*I(j)%p
+        return x*w%p
+    L={x:xleg(x) for x in S}
+    counts=[0]*4;leads=[1]*4;fixed=1;roles=0
+    for a,b in permutations(S,2):
+        D=[q for q in S if q!=a]
+        tail=[q for q in D if q!=b]
+        h0={q:I(W[a][q]*PD[q]) for q in D}
+        C={q:(W[b][q]*I(W[a][q]*L[b])-I(L[a]))%p for q in tail}
+        for y,z in combinations(tail,2):
+            M=[y*C[y]-z*C[z],C[z]-C[y]]
+            assert all(ev(M,x) for x in S)
+            fixed=fixed*prod(ev(M,x) for x in S)%p;roles+=1
+            h={x:[ev(M,x)*h0[x]%p] for x in D};h[a]=[0,1]
+            for u,v,w in permutations(S,3):
+                if a not in (u,v,w):
+                    const=fs(h,u,v,w,a)[0]
+                    assert len(const)==1 and const[0]
+                    leads[3]=leads[3]*const[0]%p;counts[3]+=1
+                    continue
+                for x in S:
+                    if x in (u,v,w):continue
+                    F=fs(h,u,v,w,x)
+                    B=bound({y:len(q)-1 for y,q in h.items()},u,v,w,x)
+                    lead=next(f[-1] for f,bnd in zip(F,B) if len(f)==bnd+1)
+                    assert gcd(gcd(F[0],F[1]),F[2])==[1]
+                    k=(u,v,w).index(a)
+                    leads[k]=leads[k]*lead%p;counts[k]+=1
+    assert roles==180 and fixed==41083
+    assert counts==[10800]*4 and leads==[45844,45844,45844,76165]
+    print('two unchanged late donor clocks:',p,roles,fixed,counts,leads)

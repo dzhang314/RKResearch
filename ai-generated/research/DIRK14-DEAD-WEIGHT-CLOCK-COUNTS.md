@@ -13928,3 +13928,215 @@ homogeneous tests include infinity. Both the masked
 and unmasked physical-twelve inventories are
 excluded, with no conclusion about physical thirteen
 or other stage-ten charts.
+
+### 18.21. The two-triple placement at physical thirteen is impossible
+
+Keep the genuine both-six independent-square three-contrast
+chart of §§18.17–18.20. Suppose the second proper weighted row
+\(b\) is thirteen, the two intermediates are the late \(a\)-copy
+and the late \(\theta\)-copy for \(\theta\in B\), and
+\(b\in Z=\{t,u,\theta\}\). Then the two triples through
+thirteen are at \(a,b\). Both intermediate orders are excluded.
+The one-triple and no-triple placements are not treated.
+
+Write \(c,d'\) for \(B\setminus\{\theta\}\), \(P=P_S\), and
+\(g=J(XP)\) as in §18.19. Both weighted mates and later raws
+of \(c,d'\) are still future at thirteen. The two actual
+old-singleton grid equations
+\[
+ K_x[1+m(x-a)]=D,\qquad
+ K_x=\frac{\omega_{bx}/g(b)-\omega_{ax}/g(a)}{\omega_{ax}},
+ \quad x=c,d'
+\]
+fix \(m,D\) by a checked unit. Define
+\(f_a=(C-a)(C-t)(C-u)d_0\), \(d_0=d/M(a)\), and fit its
+scalar reads through ten by \(p_a\). Write \(j_x=Jp_a(x)\),
+and \(F_\theta^*=(\theta-a)(\theta-t)(\theta-u)\);
+\(p_a(\theta)=F_\theta^* h\), with \(h\) the old normalized
+\(\theta\)-cube.
+
+**Two actual reflected profiles.** Let \(r,s\) be the two
+unmasked strict seeded proper clocks in forward notation:
+\(r=t,s=u\) if \(b=\theta\), otherwise \(r\) is the other
+off-current clock and \(s=\theta\). Put \(\bar x=1-x\).
+In the strict reverse crop before \(b\), take \(H=Y\)
+times the four proper seeded clock hull and \(P_R\) the
+quadratic hull of the actual raws at \(\bar c,\bar d'\).
+The genuine raw-zero sixth is
+\(\langle q_1,q_2,Yq_2\rangle\), where
+\(q_1=\Delta^-H\) and \(q_2=vP_R(Y)\) is a true fifth.
+Indeed the raw rank is two from \(v,Yv\); the strict
+\(q_1\) seed reads \(-JH\) are nonzero at \(c,d'\),
+where the \(q_2\) directions vanish, and those directions
+are independent on the other two seeds.
+
+Normalize products \(P_x=\Pi_x/\Pi_r\), where \(\Pi_x\)
+is the product of the two dead normalized cubes at \(x\).
+The actual mixed square gives \(v_{i(x)}\Pi_x=\rho/P'(x)\),
+with \(\rho\ne0\). Thus the normalized \(q_2\) weighted
+reads, up to one common scale, are \(F_x/P_x\) on \(Z\),
+where \(F_x=(x-c)(x-d')/[b_xP'(x)]\). The true primitive
+of the scalar fit of \(q_2\) through the strict crop
+is earned in grade six by compensation (both raw seeds
+and reads vanish). Its \(c,d'\) seed reads are
+proportional to \(-JH\). With the cardinals \(L_x^-\)
+at \(\bar x\) on the five strict seeded clocks this
+fixes \(q_s=F_s/P_s=-A_rF_r/A_s\), where
+\[
+ A_x=\frac{JL_x^-(\bar c)}{JH(\bar c)}
+       -\frac{JL_x^-(\bar d')}{JH(\bar d')}.
+\]
+All divisions here are checked uniformly.
+
+**Actual forward multiplier and commutator.** The true
+seventh \(Af_a-\Delta^+p_a\) has affine square multiplier
+\(L_F\). Its common reads on the two dead copies at
+\(t,u\) give \(L_F(x)=-j_x/\Pi_x\). At the late
+\(\theta\)-copy only the current input mismatch matters
+(the possible earlier late \(a\)-copy has none). The
+actual two read-per-cube values yield
+\(\Pi_\theta L_F(\theta)=\delta_\theta p_a(\theta)-j_\theta\).
+
+The true reverse seventh \((YN-NY-N^2)H(Y)g_-\)
+is supported in forward rows through thirteen.
+Its six proper and origin scalar pools vanish.
+Its four paid \(d_0P_3\) moments isolate the mixed
+pools on the four contrast clocks \(a,t,u,\theta\);
+the other labels are singletons on this support.
+Thus on each doubled clock both actual reads vanish
+by unequal cubes; only the two triples can support
+the commutator. It is a common rescale of the actual
+row difference \(L_{13,\bullet}/g(b)-L_{10,\bullet}/g(a)\)
+for \(L=CA-AC-A^2\), by the marked-seed ratio of §18.20.
+Hence when \(b\ne\theta\) we have \(L_{13,i_\theta}=0\).
+When \(b=\theta\), write \(D_\theta\) for the late
+normalized cube. The *local* zero scalar and \(d_0\)
+pools on that triple give instead
+\[
+             (D_\theta-h)L_{13,i_\theta}
+                    =h L_{13,13}=-h\,\delta_b^2 .
+\]
+This is an actual same-clock row identity, without
+dividing by a diagonal or a commutator read.
+
+**Late \(a\) first.** The true marked seventh vanishes
+on the complete \(a\)-triple (there is no prior
+\(\theta\) mismatch), so \(L_F(a)=0\). Consequently
+\(\Pi_r L_F(X)=\nu(X-a)\) with
+\(\nu=-j_r/(r-a)\). For \(b=\theta\), the already
+fixed \(P_s\) fails \(-j_s=P_s\nu(s-a)\).
+Otherwise \(P_b=-j_b/[\nu(b-a)]\) and the forward
+multiplier fixes
+\(\delta_\theta=(j_\theta+P_s\nu(\theta-a))/p_a(\theta)\).
+The actual retap to the consecutive \(\theta\)-raw
+is nonzero by §18.19; \(L_{13,i_\theta}=0\) then
+fixes \(\delta_b=b-\theta-\delta_\theta\).
+Fit the now known \(q_2\)-reads \(F_x/P_x\)
+through the current \(b\) as well as the strict
+seeds. The true compensated primitive remains
+in the raw-zero sixth. Its \(q_1\) component is
+fixed at \(c\), and its three remaining \(Z\)
+reads must lie in \(\langle q_2,Yq_2\rangle\).
+The actual three-read determinant, using current
+\(q_1(b)=\delta_b H(\bar b)-JH(\bar b)\), is a unit.
+
+**Late \(a\) last.** Use \(z=P_b\ne0\) and
+\(U=z\delta_b\). At the three proper labels \(Z\),
+\(q'_2=zq_2\) has normalized reads
+\(zF_r,zq_s,F_b\). Its fit through the current seeded
+row still pays a raw-zero sixth primitive; let \(J'\)
+denote the primitive of that degree-five fit. Put
+\(f_1=-JH\) on the reflected clock values. In the
+three-read determinant use the rescaled \(zq_1\),
+with current scalar \(z f_1(b)+UH(\bar b)\).
+The third column after removing the \(q_1\) component
+at \(c\) can be taken as
+\(z f_1(c)J'q_2'-(J'q_2')_c\,zq_1\).
+Divide the two strict rows \(r,s\) by their common
+nonzero \(z\). The result is \(R(z,U)=0\).
+
+Interpolate the actual pair cube sums at \(a,t,u,\theta\)
+by \(R_3\). The sixth
+\(\zeta=(d_0^2-d_0R_3(C))/\Pi_r\) has scalar fit \(p\)
+through eleven, with \(p_a=p_0=0,\ p_x=-P_x\) on \(Z\).
+Here \(p_x\) denotes a read of this fit, not the
+earlier fit polynomial \(p_a\). At late \(a\)
+let \(v_a=\zeta_{12}\) be its actual mismatch;
+at current \(b\) the mismatch is \(-p_b\).
+Writing \(U_0=A_{13,12}v_a\), the genuine weighted
+test and \(\lambda(C-b)\zeta=0\) give
+\[
+ U_0=-U-Jp(b),\qquad
+ Jp(a)=0,\qquad
+ \sum_x E_x(x-b)p_x+(a-b)U_0/g(b)=0.
+\]
+The last equality keeps the actual late \(a\)-read
+and drops only the current \(b\) mismatch by its
+clock factor. The two-column pivot gives \(p_c,p_{d'}\)
+affine in \(z,U\). The seventh \(A\zeta-\Delta^+p\)
+has the common scalar \(Jp\) on the two dead sites
+at each \(x\in Z\) (through eleven). Its square
+multiplier is affine, so clearing the nonzero
+products gives
+\[
+ Q(z,U)=\sum_{x\in Z}\frac{Jp(x)}{P_Z'(x)}
+                        \prod_{y\in Z\setminus\{x\}}p_y=0 .
+\]
+
+Finally set \(\mathcal L(x)=\Pi_r L_F(x)\), recovered
+from \(\mathcal L(t)=-j_t/P_t,\mathcal L(u)=-j_u/P_u\).
+The actual forward \(\theta\)-read gives
+\(\delta_\theta=[j_\theta+P_\theta\mathcal L(\theta)]/
+p_a(\theta)\). At the late \(a\)-copy the same marked
+seventh equates \(A_{12,11}F_\theta^*(D_\theta-h)\)
+with \(v_a\mathcal L(a)\). Hence the actual
+two-tap product times \(D_\theta-h\) is
+\(U_0\mathcal L(a)/F_\theta^*\).
+Put \(G=g(b)[M(\theta)/\{M(a)g(a)\}+D]/P'(\theta)
+-\omega_{b\theta}h\). The grid gives
+\(A_{13,11}(D_\theta-h)=G+\delta_b h\mathbf1_{b=\theta}\).
+Multiplying the proper commutator equation by
+\((D_\theta-h)z\) now gives the third condition:
+\[
+\begin{array}{ll}
+ b\ne\theta: &G[(b-\theta)z-U-z\delta_\theta]
+                          -U_0 z\mathcal L(a)/F_\theta^*=0,\\
+ b=\theta: &-G(U+z\delta_\theta)-hU\delta_\theta
+                          -U_0 z\mathcal L(a)/F_\theta^*=0 .
+\end{array}
+\]
+In the second line the same-clock identity contributes
+\(-h\delta_b^2\) on the right and the same term occurs
+on the left; these cancel before clearing \(z\).
+No square-diagonal value is divided.
+
+In all three conditions the coefficient of \(U\)
+has degree at most one in \(z\), and the constant
+coefficient degree at most two. In the \(b\ne\theta\)
+case \(z\delta_\theta\) is affine; in the \(b=\theta\)
+case \(\mathcal L\) is fixed and \(\delta_\theta\)
+is affine. The two minors eliminating \(U\) with
+\(R\) as the common equation have degree at most
+three with checked leaders and unit Sylvester.
+This excludes the reverse intermediate order
+without any case assuming a nonzero \(U\)-coefficient.
+
+**Exact replay.** The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-thirteen-two-triples}\) uses
+the same clock-field helpers as §18.20. At \(100279\),
+the two role counts are \([360,180]\) for \(b=t,u\)
+and \(b=\theta\). The shared product is 3034 and
+the scalar/fit guards are
+\[
+ [[62088,24260,30354,983,15320,20073,6497],
+  [74065,97824,10684,39295,32480,26322,38554]].
+\]
+The a-first terminal products are \([26509,29978]\);
+the a-last pivot, degree-three leaders and Sylvester
+products are
+\[
+ [[20073,40980,28352,74628],[26322,46684,2476,15161]].
+\]
+The bounds and identities precede reduction; all
+units lift as in §13. No other physical-thirteen
+inventory is excluded.

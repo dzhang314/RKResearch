@@ -2487,3 +2487,159 @@ if '--physical-twelve-cubic-grid-closure' in __import__('sys').argv[1:]:
         print("physical twelve, scalar kernel:",p,core,counts,products)
 
     check_physical_twelve_cubic_grid_closure()
+
+
+if '--physical-thirteen-two-triples' in __import__('sys').argv[1:]:
+    def check_physical_thirteen_two_triples():
+        import contextlib
+        import io
+        from itertools import combinations
+
+        shared = globals().get('aux')
+        if shared is None:
+            with contextlib.redirect_stdout(io.StringIO()):
+                shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+        p=100279
+        S=[26138,39768,49844,50436,60512,74142]
+        inv,hull,ev,card,J,det,*_=shared["helpers"](p,S)
+        resultant=shared["binary_resultant"]
+        Pprime={x:prod(x-y for y in S if y!=x)%p for x in S}
+        bw={x:J(card([0,*S,1],x),1) for x in S}
+        g={x:J(hull([0,*S]),x) for x in S}
+        W={(x,y):J(card([0,*S],y),x) for x in S for y in S}
+        core=prod(g.values())*prod(W.values())*prod(bw.values())*prod(Pprime.values())%p
+        assert core
+        B4=[card(range(4),x) for x in range(4)]
+        def fit(values):
+            return [sum(v*c[j] for v,c in zip(values,B4))%p for j in range(4)]
+
+        counts=[0,0]
+        guards=[[1]*7 for _ in range(2)]
+        earlier=[1,1]
+        reverse=[[1]*4 for _ in range(2)]
+        def record(values,new):
+            return [v*x%p for v,x in zip(values,new)]
+
+        for a in S:
+            D=[x for x in S if x!=a]
+            for t,u in combinations(D,2):
+                B=[x for x in D if x not in (t,u)]
+                for theta in B:
+                    c,d=[x for x in B if x!=theta]
+                    Z=[t,u,theta]
+                    PZ={x:inv(prod(x-y for y in Z if y!=x)) for x in Z}
+                    for b in Z:
+                        kind=int(b==theta)
+                        r,s=([t,u] if kind else [x for x in Z if x!=b])
+                        if not kind and r==theta:
+                            r,s=s,r
+                        E={x:(W[b,x]*inv(g[b])-W[a,x]*inv(g[a]))%p for x in S}
+                        K={x:E[x]*inv(W[a,x])%p for x in (c,d)}
+                        leader=(K[c]*(c-a)-K[d]*(d-a))%p
+                        assert leader
+                        m=(K[d]-K[c])*inv(leader)%p
+                        M={x:(1+m*(x-a))%p for x in B}
+                        assert all(M.values())
+                        D0=K[c]*M[c]%p
+                        h=M[theta]*inv(W[a,theta]*Pprime[theta])%p
+                        Ftheta=(theta-a)*(theta-t)*(theta-u)%p
+                        f={x:(x-a)*(x-t)*(x-u)*M[x]*inv(W[a,x]*Pprime[x])%p for x in B}
+                        Jf={x:sum(W[x,y]*f[y] for y in B)%p for x in Z}
+                        prior=[0,1-r,1-s,1-c,1-d]
+                        H=hull(prior)
+                        jc,jd=[J(H,1-x) for x in (c,d)]
+                        A={x:(J(card(prior,1-x),1-c)*inv(jc)-
+                              J(card(prior,1-x),1-d)*inv(jd))%p for x in (r,s)}
+                        F={x:(x-c)*(x-d)*inv(Pprime[x]*bw[x])%p for x in Z}
+                        qs=-A[r]*F[r]*inv(A[s])%p
+                        Ps=F[s]*inv(qs)%p
+                        Q={r:1,s:Ps}
+                        seed=[0,*[1-x for x in D]]
+                        JR={(x,y):J(card(seed,1-y),1-x) for x in D for y in Z}
+                        f1={x:-J(H,1-x)%p for x in (b,r,s,c)}
+                        Hr=ev(H,1-b)
+                        G=(g[b]*(M[theta]*inv(g[a])+D0)*inv(Pprime[theta])-
+                           W[b,theta]*h)%p
+                        L={x:(E[x]*(x-b)-(a-b)*W[b,x]*inv(g[b]))%p for x in D}
+                        pivot=det([[W[a,c],W[a,d]],[L[c],L[d]]])
+                        assert pivot
+                        guards[kind]=record(guards[kind],
+                            [leader,prod(M.values()),jc,jd,A[r]*A[s],pivot,Jf[t]*Jf[u]])
+                        assert all(guards[kind])
+
+                        # Forward a-copy first, so the first square multiplier
+                        # is exactly zero on the a-triple.
+                        slope=-Jf[r]*inv(r-a)%p
+                        if kind:
+                            unit=(-Jf[s]-(s-a)*slope*Ps)%p
+                        else:
+                            Qb=-Jf[b]*inv(slope*(b-a))%p
+                            ds=(Jf[theta]+Ps*slope*(theta-a))*inv(f[theta])%p
+                            db=(b-theta-ds)%p
+                            q={r:F[r],s:qs,b:F[b]*inv(Qb)%p}
+                            j={x:sum(JR[x,y]*v for y,v in q.items())%p for x in (b,r,s,c)}
+                            f1b=(f1[b]+db*Hr)%p
+                            wc=j[c]*inv(f1[c])%p
+                            unit=det([[q[r],r*q[r],j[r]-wc*f1[r]],
+                                      [q[s],s*q[s],j[s]-wc*f1[s]],
+                                      [q[b],b*q[b],j[b]-wc*f1b]])
+                        assert unit,(a,t,u,theta,b,"a-first")
+                        earlier[kind]=earlier[kind]*unit%p
+
+                        # Theta first, then a. Use z=Pi_b/Pi_r and U=delta_b*z.
+                        lra, lrb = [ev(card([t,u],x),a) for x in (t,u)]
+                        lrh, lbh = [ev(card([t,u],x),theta) for x in (t,u)]
+                        def coeffs(z,U):
+                            q2={r:z*F[r],s:z*qs,b:F[b]}
+                            j={x:sum(JR[x,y]*v for y,v in q2.items())%p
+                               for x in (b,r,s,c)}
+                            R=det([[F[r],r*F[r],f1[c]*j[r]-j[c]*f1[r]],
+                                   [qs,s*qs,f1[c]*j[s]-j[c]*f1[s]],
+                                   [F[b],b*F[b],z*f1[c]*j[b]-j[c]*(z*f1[b]+U*Hr)]])
+                            p0={b:-z,r:-1,s:-Ps}
+                            rhs1=-sum(W[a,x]*q for x,q in p0.items())%p
+                            rhs2=((a-b)*U*inv(g[b])-sum(L[x]*q for x,q in p0.items()))%p
+                            p0[c]=(rhs1*L[d]-W[a,d]*rhs2)*inv(pivot)%p
+                            p0[d]=(W[a,c]*rhs2-rhs1*L[c])*inv(pivot)%p
+                            jp={x:sum(W[x,y]*v for y,v in p0.items())%p for x in Z}
+                            Q0=sum(PZ[x]*jp[x]*prod(p0[y] for y in Z if y!=x) for x in Z)%p
+                            A0=-Jf[t]*lra*(1 if t==b else z*inv(Q[t]))
+                            A0-=Jf[u]*lrb*(1 if u==b else z*inv(Q[u]))
+                            I=-Jf[t]*lrh*(1 if t==b else z*inv(Q[t]))
+                            I-=Jf[u]*lbh*(1 if u==b else z*inv(Q[u]))
+                            U0=-U-jp[b]
+                            if kind:
+                                Is=-Jf[t]*lrh*inv(Q[t])-Jf[u]*lbh*inv(Q[u])
+                                ds=(Jf[theta]+z*Is)*inv(f[theta])%p
+                                C=(-G*(U+z*ds)-h*U*ds-U0*A0*inv(Ftheta))%p
+                            else:
+                                zds=(z*Jf[theta]+Ps*I)*inv(f[theta])%p
+                                C=(G*((b-theta)*z-U-zds)-U0*A0*inv(Ftheta))%p
+                            return R,Q0,C
+
+                        M1=[];M2=[]
+                        for z in range(4):
+                            r0,q0,c0=coeffs(z,0)
+                            r1,q1,c1=[(x-y)%p for x,y in zip(coeffs(z,1),(r0,q0,c0))]
+                            assert coeffs(z,2)==tuple((x+2*y)%p for x,y in
+                                                     zip((r0,q0,c0),(r1,q1,c1)))
+                            M1.append((r0*q1-q0*r1)%p)
+                            M2.append((r0*c1-c0*r1)%p)
+                        P,T=fit(M1),fit(M2)
+                        r0,q0,c0=coeffs(7,0)
+                        r1,q1,c1=[(x-y)%p for x,y in zip(coeffs(7,1),(r0,q0,c0))]
+                        assert (ev(P,7),ev(T,7))==((r0*q1-q0*r1)%p,(r0*c1-c0*r1)%p)
+                        unit=resultant(P,T,det)
+                        assert P[-1] and T[-1] and unit,(a,t,u,theta,b,"a-last")
+                        reverse[kind]=record(reverse[kind],[pivot,P[-1],T[-1],unit])
+                        counts[kind]+=1
+        assert core==3034 and counts==[360,180]
+        assert guards==[[62088,24260,30354,983,15320,20073,6497],
+                        [74065,97824,10684,39295,32480,26322,38554]]
+        assert earlier==[26509,29978]
+        assert reverse==[[20073,40980,28352,74628],[26322,46684,2476,15161]]
+        print("physical thirteen two triples, shared guards:",p,core,counts,guards)
+        print("physical thirteen two triples, a-copy first:",p,counts,earlier)
+        print("physical thirteen two triples, a-copy last:",p,counts,reverse)
+
+    check_physical_thirteen_two_triples()

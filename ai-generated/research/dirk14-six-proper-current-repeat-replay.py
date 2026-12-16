@@ -1188,43 +1188,7 @@ if '--physical-ten-ignored-old-a' in __import__('sys').argv[1:]:
         print("six-proper physical-ten ignored-old-a separator:", p, counts, products)
 
 
-# Shared physical-ten fourth comparison, preserving all earlier modes.
-if {'--physical-ten-fourth-cube','--six-shared-early-pair',
-    '--physical-ten-early-away','--physical-ten-singleton-root-norm',
-    '--physical-ten-ignored-a-closure','--physical-ten-reflected-five',
-    '--physical-ten-both-six-dependent-square'} & set(__import__('sys').argv[1:]):
-    from itertools import combinations, permutations
-    aux = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
-    p = 100279
-    S = [26138,39768,49844,50436,60512,74142]
-    inv, _, ev, card, J, det, _, _ = aux['helpers'](p,S)
-    add,mul,scale,_ = aux['binary_ops'](p)
-
-    def trim(F):
-        F = [x % p for x in F]
-        while F and not F[-1]:
-            F.pop()
-        return F
-
-    def rem(F,G):
-        F,G = trim(F),trim(G)
-        c = inv(G[-1])
-        while len(F) >= len(G):
-            k = len(F)-len(G)
-            y = F[-1]*c % p
-            F = trim(F[:k]+[(x-y*z) % p for x,z in zip(F[k:],G)])
-        return F
-
-    def gcd(F,G):
-        F,G = trim(F),trim(G)
-        while G:
-            F,G = G,rem(F,G)
-        return F
-
-    interpolation = {n:[card(list(range(n)),x) for x in range(n)] for n in (3,4,5,7,11,27,35)}
-    def interp(values):
-        return [sum(v*b[j] for v,b in zip(values,interpolation[len(values)])) % p
-                for j in range(len(values))]
+def _shared_actual_four(p,S,inv,ev,card):
     def moment(x,j):
         return pow(x,j+1,p)*inv(j+1) % p
 
@@ -1268,6 +1232,48 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair',
             return ((sum(M[z]*h[z] for z in M)-Zx*Hw*H) % p,
                     (sum(z*M[z]*h[z] for z in M)-Yx*H) % p)
         return start,end
+
+    return actual_four,row,moment
+
+
+# Shared physical-ten fourth comparison, preserving all earlier modes.
+if {'--physical-ten-fourth-cube','--six-shared-early-pair',
+    '--physical-ten-early-away','--physical-ten-singleton-root-norm',
+    '--physical-ten-ignored-a-closure','--physical-ten-reflected-five',
+    '--physical-ten-both-six-dependent-square'} & set(__import__('sys').argv[1:]):
+    from itertools import combinations, permutations
+    aux = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+    p = 100279
+    S = [26138,39768,49844,50436,60512,74142]
+    inv, _, ev, card, J, det, _, _ = aux['helpers'](p,S)
+    add,mul,scale,_ = aux['binary_ops'](p)
+
+    def trim(F):
+        F = [x % p for x in F]
+        while F and not F[-1]:
+            F.pop()
+        return F
+
+    def rem(F,G):
+        F,G = trim(F),trim(G)
+        c = inv(G[-1])
+        while len(F) >= len(G):
+            k = len(F)-len(G)
+            y = F[-1]*c % p
+            F = trim(F[:k]+[(x-y*z) % p for x,z in zip(F[k:],G)])
+        return F
+
+    def gcd(F,G):
+        F,G = trim(F),trim(G)
+        while G:
+            F,G = G,rem(F,G)
+        return F
+
+    interpolation = {n:[card(list(range(n)),x) for x in range(n)] for n in (3,4,5,7,11,27,35)}
+    def interp(values):
+        return [sum(v*b[j] for v,b in zip(values,interpolation[len(values)])) % p
+                for j in range(len(values))]
+    actual_four,row,moment=_shared_actual_four(p,S,inv,ev,card)
 
     def leading_four(r,s,w,xs,model,deg,zero_clock=None,fixed_profile=False):
         start,end = actual_four(r,s,w,xs)
@@ -2489,13 +2495,18 @@ if '--physical-twelve-cubic-grid-closure' in __import__('sys').argv[1:]:
     check_physical_twelve_cubic_grid_closure()
 
 
-def _physical_thirteen_clock_bank(p, S):
+def _dirk14_external_shared():
     import contextlib
     import io
     shared = globals().get('aux')
     if shared is None:
         with contextlib.redirect_stdout(io.StringIO()):
             shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+    return shared
+
+
+def _physical_thirteen_clock_bank(p, S):
+    shared=_dirk14_external_shared()
     inv,hull,ev,card,J,det,*_=shared["helpers"](p,S)
     Pprime={x:prod(x-y for y in S if y!=x)%p for x in S}
     bw={x:J(card([0,*S,1],x),1) for x in S}
@@ -2801,3 +2812,186 @@ if '--physical-thirteen-one-triple-at-a' in __import__('sys').argv[1:]:
         print("physical thirteen, one triple coordinate roots:",p,[counts]*3,exceptional)
 
     check_physical_thirteen_one_triple()
+
+if '--physical-ten-second-proper-fifteen' in __import__('sys').argv[1:]:
+    def check_physical_ten_second_proper_fifteen():
+        from itertools import combinations, product
+
+        p=100931
+        S=[(1-x)%p for x in [19534,20887,49996,50936,80045,81398]]
+        shared=_dirk14_external_shared()
+        iv,hull,ev,card,J,det,*_=shared["helpers"](p,S)
+        inv=iv
+        res=shared["binary_resultant"]
+        fit=_physical_thirteen_interpolator(p,card)
+        actual_four,_,_=_shared_actual_four(p,S,iv,ev,card)
+
+        def times(P,x):
+            return [((P[i-1] if i else 0)-x*(P[i] if i<len(P) else 0))%p
+                    for i in range(len(P)+1)]
+
+        def J2(P,x):
+            return sum(v*pow(x,i+2,p)*iv((i+1)*(i+2)) for i,v in enumerate(P))%p
+
+        def record(A,B):
+            assert all(B)
+            return [x*y%p for x,y in zip(A,B)]
+
+        # Exact ties and two distinct raws before the third seed.
+        tie=[1,1,1]
+        for u,v in permutations(S,2):
+            q=hull([0,u,v])
+            tie=record(tie,[(2*v-u)%p,J(q,u)*J(q,v)%p,1])
+        for U in combinations(S,3):
+            q=hull([0,*U])
+            tie=record(tie,[1,1,prod(J(q,x) for x in U)%p])
+        assert tie==[83775,8643,80917]
+
+        guard2=[1]*4
+        after2=[]
+        for u,v,w,tau in permutations(S,4):
+            def le(Y):
+                return (3*u*iv(2)+(u+v-3*u*iv(2))*(Y-u)*iv(tau-u))%p
+            p3=hull([0,u,v])
+            jv=J(p3,v)
+            cv=(le(v)-u-v)%p
+            dv=-jv*iv(cv)%p
+            du=u**3*iv(6)%p
+            lv=((u+v)*le(v)-u*v-J([0]+p3,v)*iv(dv))%p
+            shape=[(u,9*u*u*iv(5)%p),(v,lv),(tau,(u*u+u*v+v*v)%p)]
+            l4w=sum(x*ev(card([u,v,tau],y),w) for y,x in shape)%p
+            jw=J(hull([0,u,v,w]),w)
+            cw=(l4w-(u+v+w)*le(w)+u*v+u*w+v*w)%p
+            dw=-jw*iv(cw)%p
+            guard2=record(guard2,[jv,cv,jw,cw])
+            U=[u,v,w]
+            d=dict(zip(U,[du,dv,dw]))
+            last=sum(ev(card(U,x),tau)*iv(d[x])*
+                     sum(J(times(card([0,*U],y),tau),x)*d[y] for y in U)
+                     for x in U)%p
+            assert last
+            after2.append(last)
+
+        after3=[];guard3=[1]*2
+        for tau in S:
+            for U in combinations([x for x in S if x!=tau],3):
+                H=hull([0,*U])
+                h={x:J(H,x) for x in U}
+                C={x:ev(card(U,x),tau) for x in U}
+                weights={x:iv(prod(x-y for y in U if x!=y)) for x in U}
+                J1={(x,y):J(card([0,*U],y),x) for x in U for y in U}
+                J_2={(x,y):J2(card([0,*U],y),x) for x in U for y in U}
+                guard3=record(guard3,[prod(h.values())%p,prod(C.values())%p])
+                u,v,w=U
+                def form(s,t):
+                    r={u:s,v:t,w:-(C[u]*h[u]*s+C[v]*h[v]*t)*iv(C[w]*h[w])%p}
+                    def val(M,L):
+                        return sum(L[x]*r[x]*M[x,y]*prod(r[z] for z in U if z!=y)
+                                   for x in U for y in U)%p
+                    return val(J1,weights),val(J_2,C)
+                forms=[fit(V) for V in zip(*(form(1,i) for i in range(4)))]
+                assert tuple(v[-1] for v in forms)==form(0,1)
+                last=res(*forms,det)
+                assert last
+                after3.append(last)
+
+        assert len(after2)==360 and len(after3)==60
+        assert guard2==[80640,3770,53741,7037] and guard3==[99234,1]
+        assert [prod(after2)%p,prod(after3)%p]==[40922,17557]
+        print("reverse first raw, tied and two-seed guards:",p,tie)
+        print("reverse first raw, after two proper seeds:",p,len(after2),guard2,prod(after2)%p)
+        print("reverse first raw, after three proper seeds:",p,len(after3),guard3,prod(after3)%p)
+
+        def coefficients(f):
+            h=f[-1];a=f[0];z=f[1]
+            return a,(z-h)*inv(2)%p,((z+h)*inv(2)-a)%p
+
+        common=[1,1]
+        counts=[0]*5
+        products=[[1,1,1] for i in range(5)]
+        for r,s,w,x in permutations(S,4):
+            D=[r,s,w,x]
+            start,end=actual_four(r,s,w,(x,))
+            def vector(u,v):
+                h={r:1,s:u,w:v}
+                state=start(h)
+                records={k:end(state,x,k) for k in (-1,0,1)}
+                R=[records[k][0] for k in (0,1,-1)]
+                E=[(records[k][1]-x*records[k][0])%p for k in (0,1,-1)]
+                R0,R1,R2=coefficients(R)
+                K,L,Z=coefficients(E)
+                assert not Z
+                return state[-1],R0,R1,R2,K,L
+
+            def f_v(u):
+                return (vector(u,1)[0]-vector(u,-1)[0])*inv(2)%p
+            l0=f_v(0)
+            l2=((f_v(-1)+f_v(1))*inv(2)-l0)%p
+            common=record(common,[l0,l2])
+            F4=hull([0,*D])
+            C={y:card([0,*D],y) for y in D}
+            R={y:[((C[y][j-1] if j else 0)-C[y][-1]*F4[j])%p
+                  for j in range(5)] for y in D}
+            J0={(y,z):J(C[z],y) for y,z in product(D,repeat=2)}
+            J1={(y,z):J(R[z],y) for y,z in product(D,repeat=2)}
+
+            # A tied fourth seed gives a direct linear equation independent of h_x.
+            T=[(J1[x,z]-x*J0[x,z])%p for z in D]
+            assert T[-1]==0 and T[2]
+            def tied_last(u):
+                v=(-T[0]-T[1]*u)*inv(T[2])%p
+                F,A0,A1,A2,K,L=vector(u,v)
+                return F,(A2*K*K-A1*K*L+A0*L*L)%p
+            F=fit([tied_last(u)[0] for u in range(4)])
+            G=fit([tied_last(u)[1] for u in range(11)])
+            assert (ev(F,23),ev(G,23))==tied_last(23)
+            unit=res(F,G,det)
+            products[4]=record(products[4],[T[2],F[-1],unit])
+            counts[4]+=1
+
+            tab={(u,v):vector(u,v) for u in [*range(19),23] for v in range(6)}
+            for tau in [y for y in S if y!=x]:
+                if tau not in (r,s,w):
+                    kind=0
+                    dG,dQ,RG,RQ,zG,zQ=4,5,14,18,2,3
+                    Co={z:[ev(card([r,s,w],y),tau)*(J1[y,z]-tau*J0[y,z])%p
+                           for y in (r,s,w)] for z in D}
+                    def raw(u,v):
+                        v0,v1,v2,v3=[sum(a*b for a,b in zip(Co[z],(u*v,v,u)))%p for z in D]
+                        return (v0+u*v1+v*v2)%p,v3
+                else:
+                    kind=D.index(tau)+1
+                    dG,dQ,RG,RQ,zG,zQ={1:(3,3,10,10,2,2),
+                                        2:(3,3,9,9,1,1),
+                                        3:(2,2,9,9,1,1)}[kind]
+                    T=[(J1[tau,z]-tau*J0[tau,z])%p for z in D]
+                    assert not T[kind-1]
+                    def raw(u,v):
+                        return (T[0]+T[1]*u+T[2]*v)%p,T[3]
+
+                def fins(u):
+                    fo,go,qo=[],[],[]
+                    for v in range(max(dG,dQ)+1):
+                        F,A0,A1,A2,K,L=tab[u,v]
+                        T0,T1=raw(u,v)
+                        fo.append(F);go.append((K*T1-L*T0)%p)
+                        qo.append((A0*T1*T1-A1*T0*T1+A2*T0*T0)%p)
+                    F,G,Q=fit(fo[:3]),fit(go[:dG+1]),fit(qo)
+                    return res(F,G,det),res(F,Q,det)
+
+                vals=list(zip(*(fins(u) for u in range(max(RG,RQ)+1))))
+                G,Q=fit(vals[0][:RG+1]),fit(vals[1][:RQ+1])
+                assert (ev(G,23),ev(Q,23))==fins(23)
+                assert not any(G[:zG]) and not any(Q[:zQ])
+                G,Q=G[zG:],Q[zQ:]
+                unit=res(G,Q,det)
+                products[kind]=record(products[kind],[G[-1],Q[-1],unit])
+                counts[kind]+=1
+
+        assert common==[28433,28433] and counts==[720,360,360,360,360]
+        assert products==[[39165,35317,92092],[31162,64075,743],[3815,97184,743],
+                          [73899,33925,23979],[73741,82399,24851]]
+        print("reverse first raw, fifth-seed simple-root guards:",p,common)
+        print("reverse first raw, fifth-seed closure:",p,counts,products)
+
+    check_physical_ten_second_proper_fifteen()

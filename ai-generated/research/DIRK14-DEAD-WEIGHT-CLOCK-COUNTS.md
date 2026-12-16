@@ -14293,3 +14293,171 @@ and resultant give \([62187,6815,1047]\), and the three
 sets of 360 coordinate roots give \([44043,19010,16643]\).
 The analytic degrees and exact common factors precede
 reduction in the monic split ordered-root algebra of §13.
+
+### 18.23. The second proper receiver is exactly fifteen
+
+Keep the exact both-six, independent-square three-contrast
+physical-ten chart of §§18.17–18.18, with \(M(a)\ne0\) and
+no singleton root. The first proper receiver is \(a\) at
+ten. We show the second is **fifteen**; this subsumes the
+earlier placements excluded in §§18.20–18.22 only in this
+same chart. No other physical-ten inventory is covered.
+
+Use the reflected actual clock, primitive, seed and cube
+\(Y,N,g_-,v\). The true word banks are \(F_4^-=v\mathcal P_1(Y)\),
+\(F_5^-=v\mathcal P_2(Y)\), and every proper cube read is
+nonzero, including at seedless raws. The literal reflected
+origin is the nonzero-weight terminal, seeded at zero
+with cube zero. The remote unit seed is literal forward
+row one, absent before all the proper probes below. The
+exact \(C^-(2)\) scalar moments apply; no reflected rooted
+product is used.
+
+We prove that the first raw needs **five** earlier proper
+seeded stages. After the second proper forward receiver are
+exactly four weighted proper stages and the weighted
+terminal, so its physical index is at most fifteen. At any
+smaller index there is also a later dead stage, giving a
+strict reflected raw among only four proper seeds. Thus
+the index is fifteen, stages \(15,\ldots,20\) are all
+weighted, and the four late copies of \(a,B\) are the
+actual intervening raws \(11,\ldots,14\).
+
+**At most two earlier proper seeds.**
+
+At a raw with fewer than two earlier proper seeds, the two actual moments at that row force the properly seeded taps to vanish (there are at most the two distinct scalar labels zero and one proper). Thus \(N Y^2g_-\) is zero there and the raw cube is zero, impossible.
+
+Suppose the first raw of clock \(\tau\) follows the first two proper seeded clocks \(u,v_1\) and precedes the third \(w\). Write \(d_x\) for the **seed-divided** cube at a seeded \(x\), and \(L_e,L_4\) for the ratios of \(\Delta^-(Y^3)\), \(\Delta^-(Y^4)\) to the actual cube at any proper site. These are affine and quadratic by the stated banks. At the raw the two earlier proper seeded moments give
+\[
+       L_e(\tau)=u+v_1,\qquad
+       L_4(\tau)=u^2+uv_1+v_1^2 .
+\]
+In detail, at a seedless row the first proper seed-weighted moment is zero; on the two nonzero labels the recurrence gives the cubic and quartic moments from the second moment by those factors. The origin contributes no positive power. No tap or raw diagonal enters these ratios. If another raw of distinct clock precedes \(w\), these two equal \(L_e\)-reads force \(L_e\) constant. But at the first proper \(u\), its actual \(C^-(2)\) diagonal is \(u/2\), and
+\[
+      d_u=u^3/6,\qquad L_e(u)=3u/2,\qquad L_4(u)=9u^2/5 .
+\]
+This would give \(v_1=u/2\), excluded by the pinned two-clock guard. Any other raw before \(w\) must therefore have the same clock \(\tau\); the crop argument below masks all of them.
+
+If \(\tau=u,v_1\), the genuine \(\Delta^- P_3\), \(P_3=Y(Y-u)(Y-v_1)\), is zero at the raw but has nonzero \(-JP_3\) seed-divided read at its seeded mate; this contradicts the same-clock actual fourth model and the nonzero cubes. If \(\tau=w\), use instead \(P_4=P_3(Y-w)\) at the raw and at \(w\) and the true fifth model. The pinned primitive guards are nonzero in every tied case.
+
+For distinct \(u,v_1,w,\tau\), \(L_e\) is now known from \(u,\tau\); the actual zero \(P_3\) input through \(v_1\) and zero \(YP_3\) input give
+\[
+ \begin{aligned}
+ [L_e(v_1)-u-v_1]d_{v_1}&=-JP_3(v_1),\\
+ L_4(v_1)&=(u+v_1)L_e(v_1)-uv_1-J(YP_3)(v_1)/d_{v_1}.
+ \end{aligned}
+\]
+So all three necessary \(L_4\) nodes \(u,v_1,\tau\) are known. The true \(\Delta^-P_4\) at \(w\) gives
+\[
+   [L_4(w)-(u+v_1+w)L_e(w)+(uv_1+uw+v_1w)]d_w=-JP_4(w),
+\]
+using no read at any intervening seedless site as a scalar input. All denominators are guarded.
+
+Let \(p\) be the degree-three fit of the three actual seed-divided cubes \(d_x\) and zero at literal zero. On the entire crop through \(w\), \((Y-\tau)v\) agrees with the scalar input \((Y-\tau)p(Y)g_-\): all raws there are at \(\tau\) and hence masked. Thus the genuine fifth
+\[
+ N[(Y-\tau)v]-\Delta^-[(Y-\tau)p]
+\]
+reads \(J[(Y-\tau)p](Y)g_-\) there. Its ratio to \(v\) is quadratic and zero at the active raw. At \(u,v_1,w\) the seed-divided ratios are \(J[(Y-\tau)p](x)/d_x\). Evaluating their actual quadratic interpolant at \(\tau\) is a checked unit in all 360 ordered roles, contradiction.
+
+**Exactly three earlier proper seeds.**
+
+Let \(U=\{u,v_1,w\}\) be the strict three proper seeded clocks before the first raw \(\tau\), and \(H=Y\prod_{x\in U}(Y-x)\). If \(\tau\in U\), the true fifth \(\Delta^-H\) is zero at the raw while its true seeded read at that clock is \(-JH\ne0\); again the same-clock fifth model contradicts this. Otherwise write \(r_x=1/d_x\) and \(\ell_x\) for the quadratic cardinals on \(U\). Because the actual input \(H(Y)g_-\) vanishes through the raw, the quadratic ratio of \(\Delta^-H\) yields
+\[
+              \sum_{x\in U}\ell_x(\tau)\,JH(x)\,r_x=0.
+\]
+Every coefficient is nonzero with the numerical guards. The three \(r_x\) thus lie on a projective line.
+
+Again take \(p\) the degree-three fit on zero and the three strict seeds. The genuine fourth \(Nv-\Delta^-p\) has ratios \((Jp)(x)r_x\) at the three seeded sites, hence these are affine. At the first raw, the only actual input mismatch so far is its own \(v_\tau\). Both this fourth and \(N(Yv)-\Delta^-(Yp)\) retain the corresponding diagonal corrections, \(\delta_\tau v_\tau\) and \(\tau\delta_\tau v_\tau\). Their true fifth difference
+\[
+    N(Yv)-\Delta^-(Yp)-Y(Nv-\Delta^-p)
+\]
+has zero raw read, and its seed-divided values are \(-J^2p\) by integration by parts. Thus
+\[
+     \sum_{x\in U}\frac{(Jp)(x)r_x}{P_U'(x)}=0,\qquad
+     \sum_{x\in U}\ell_x(\tau)(J^2p)(x)r_x=0 .
+\]
+The actual fit \(p\) is linear in \(1/r_x\). Multiply by the three nonzero \(r\)'s and impose the linear relation from \(\Delta^-H\); both equations are homogeneous binary cubics on that line. Their padded Sylvester is a checked unit in all sixty roles, with no assumed nonzero diagonal or affine-projective chart.
+
+**Exactly four earlier proper seeds.**
+
+Call the four chronological proper seeded clocks \(r,s,w,x\), and let the following first raw have clock \(\tau\). There are no preceding raw stages and the only other preceding seed is literal zero. Use uppercase \(U,V,W\) for the seeded ratios at \(s,w,x\), with \(h_r=1,h_s=U,h_w=V,h_x=W\); here \(h_y\) is the seed-divided cube at \(y\) divided by the seed-divided cube \(r^3/6\) at the first proper \(r\). All are nonzero. The corresponding common rescale of \(v\) is harmless. Let \(p_4\) be the degree-four scalar fit of these four values and zero at literal zero, and \(H_4=Y(Y-r)(Y-s)(Y-w)(Y-x)\). Write \(p_1=(Yp_4)\bmod H_4\), the exact degree-four fit of \(Yv\) through the four seeds.
+
+Both
+\[
+       Nv-\Delta^-p_4,\qquad N(Yv)-\Delta^-p_1
+\]
+are genuine **fifths**: their primitive parts have grades four and five, and both scalar discrepancies have grade at most five. At seeded \(y\) their seed-divided reads are \(Jp_4(y)\) and \(Jp_1(y)\), while at the first raw their actual reads are \(\delta_\tau v_\tau\) and \(\tau\delta_\tau v_\tau\), since the only input mismatch through the raw is its own coordinate and its seed is zero. Their ratios to \(v\) are therefore two true quadratic polynomials whose values at \(\tau\) differ by the factor \(\tau\), **without dividing by the raw diagonal**.
+
+If \(\tau\) is not among \(r,s,w,x\), interpolate the two ratio quadratics on \(r,s,w\), with cardinals \(\ell_y\) on those three clocks. The necessary linear-in-\(W\) equation is
+\[
+ T=T_0+T_1W
+   =\sum_{y\in\{r,s,w\}}\ell_y(\tau)\,
+      [Jp_1(y)-\tau Jp_4(y)]
+        \prod_{z\in\{r,s,w\}\setminus\{y\}}h_z=0 .
+\]
+For a tie at any of the four seeded clocks, read the same ratio comparison at its **actual seeded mate** instead. Now use \(T=J(p_1-\tau p_4)(\tau)=0\) directly, dividing only by its nonzero seeded cube. Its coefficient of \(h_\tau\) vanishes identically: for the cardinal \(L_\tau\) on \(0,r,s,w,x\), \((Y-\tau)L_\tau\) is a scalar multiple of \(H_4\); its remainder is zero. In particular a tie at \(x\) gives an equation just in \(1,U,V\). For an early tie this direct \(T\) removes only the nonzero monomial \(UV,V,U\), respectively, relative to the interpolation form.
+
+**Use the actual leading-four solver.**
+
+The tracked \(\texttt{actual\_four}\) provider in the current-repeat replay applies word-for-word to these first four **seeded** rows. Use the seed-divided actual tap row (multiply the physical tap by source seed and divide by receiver seed); literal zero drops out of moments of positive degree. At the second proper, solve moments one and two using its cube, at the third moments one through three using the affine fourth profile, and at the fourth moments one through four using the quadratic fifth profile. These are unique Vandermonde rows: the physical current coordinate is included in each. Compute \(Nv\) and \(N(Yv)\) on those rows. The former must be affine times \(v\) and the latter quadratic times \(v\). This is exactly the solver previously used in §18.13 (but here no special old-cube model is imposed).
+
+Call its necessary third relation \(F(U,V)=0\), fourth affine and quadratic residuals \(R_1,R_2\), with the actual fourth normalized cube \(W\) free. Use
+\[
+ R_1=A_0+A_1W+A_2W^2,\qquad
+ R_2-xR_1=K+LW .
+\]
+The quadratic term cancels: only the actual current tap times its own cube can supply \(W^2\), and the \(Yv\) residual multiplies that term by its clock \(x\). For distinct or early-tied \(\tau\), necessary planar equations, with **no division by \(T_1\) or \(L\)**, are
+\[
+       F=0,\qquad G=KT_1-LT_0=0,\qquad
+       Q=A_0T_1^2-A_1T_0T_1+A_2T_0^2=0 .
+\]
+For \(\tau=x\), solve the directly checked linear \(T=0\) for \(V\) affine in \(U\) (the \(V\)-coefficient is checked). On this line use
+\(F=0\) and \(A_2K^2-A_1LK+A_0L^2=0\), the old fourth comparison without dividing by \(L\). Their degrees are at most three and ten; the padded resultant is a unit in all 360 chronological roles.
+
+**Exact factors in the four other comparisons.**
+
+Before setting \(h_r=1\), the leading solver is homogeneous in the first three cube variables. The third \(F\) has degree three and no single-variable cube monomial: the moment rows use \(h_rh_s\) and \((\alpha h_r+\beta h_s)h_w\), and the actual \(Nv\) comparison multiplies these by a cube or multiplies a quadratic in \(h_r,h_s\) by \(h_w\). In \(U,V\), \(F\) therefore has coordinate degrees at most two, no constant, and the coefficient guards are \([V]F(0,V)\ne0\) and \([U^2V]F\ne0\).
+
+For clarity the fourth row's constant tap vector in \(W\) is a scalar multiple of \(h_rh_sh_w\); its linear tap vector is a squarefree quadratic in \(h_r,h_s,h_w\). In the explicit moment solve the latter uses \(h_sh_w,\ E_xh_w,\ F_x\), where \(E_x\) is linear in \(h_r,h_s\) and \(F_x\) is a linear combination of \(h_sh_w,\ F_sh_w,\ F_w\), with \(F_s\) linear in \(h_r,h_s\) and \(F_w\) squarefree quadratic. Hence the actual \(A_0,K\) early degrees are four, the \(A_1,L\) degrees three, the \(A_2\) degree two. The first four have coordinate degrees in \(U,V\) at most two; \(A_2\) has at most one. Their orders at \(U=V=0\) are at least two for \(A_0,K\) (the factor \(UV\)) and at least one for \(A_1,L,A_2\) by the same tap ledger. These are structural bounds, not conclusions from modular interpolation.
+
+For distinct \(\tau\), \(T_0,T_1\) have homogeneous early degrees three and two, coordinate degrees at most two and one, and both vanish at \(U=V=0\). For early ties the corresponding degrees are one and zero, and \(T_0\) lacks the tied variable. This gives the table for \(G,Q\), listing the common coordinate bound when they agree; the two entries of the total and local order columns are for \(G,Q\) respectively:
+\[
+\begin{array}{c|c|c|c|c|c}
+\tau &\deg_{U,V}G,\deg_{U,V}Q\text{ bounded by}
+     &\deg_h(G,Q)&\operatorname{ord}_{(U,V)}(G,Q)
+     &\text{resultant degree caps}&\text{exact removable }U\text{ powers}\\ \hline
+\text{distinct}&(4,4),(5,5)&(6,8)&(2,3)&(14,18)&(2,3)\\
+r &(3,3)&(4,4)&(2,2)&(10,10)&(2,2)\\
+s &(2,3)&(4,4)&(1,1)&(9,9)&(1,1)\\
+w &(3,2)&(4,4)&(1,1)&(9,9)&(1,1)
+\end{array}
+\]
+
+Here the resultants eliminate \(V\) against \(F\). At \(U=0\), \(F\) has the **simple** \(V=0\) root by its first coefficient guard. The formal root through it has \(V=O(U)\); substitution into \(G,Q\) gives the displayed powers in the resultant by multiplicativity. At infinity, rescale \(U=1/\epsilon,\ V=z/\epsilon\) and homogenize by the listed early degrees. The rescaled \(F\) has the **simple** \(z=0\) root at \(\epsilon=0\) by \([U^2V]F\ne0\). For a comparison \(G_*\) with homogeneous degree \(d\), \(V\)-bound \(n\) and \(U\)-bound \(k\), its rescaled form vanishes to order at least \(d-k\) along that lifted root. The Sylvester scaling is
+\[
+  \operatorname{Res}_{z}(\epsilon^3 F(1/\epsilon,z/\epsilon),
+                   \epsilon^d G_*(1/\epsilon,z/\epsilon))
+   =\epsilon^{\,3n+2d-2n}\operatorname{Res}_V(F(1/\epsilon,V),G_*(1/\epsilon,V)).
+\]
+Thus the resultant degree cap is \(n+d+k\), exactly the table. This proves all removals before reduction. Only physically nonzero \(U\) is removed; no equation discards any possible finite \(V\).
+
+**Exact replay.** The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+flag \(\texttt{--physical-ten-second-proper-fifteen}\) checks
+all probes at the split \(100931\), using the same actual-four
+provider as §18.13. Tied early-read and half-clock guard
+products are \([83775,8643,80917]\). The after-two ordered
+roles give \(360/[80640,3770,53741,7037]/40922\), and the
+after-three unordered triples give \(60/[99234,1]/17557\).
+For exactly four earlier proper seeds, simple-root guards
+are \([28433,28433]\); the distinct and four tied counts
+are \([720,360,360,360,360]\) with products
+\[
+ [[39165,35317,92092],[31162,64075,743],[3815,97184,743],
+   [73899,33925,23979],[73741,82399,24851]] .
+\]
+The last row gives the tied-fourth affine coefficient,
+its substituted third leader and the padded resultant.
+All degrees and exact factor removals precede reduction
+in the monic split ordered-root algebra of §13. The result
+is only the stated second-receiver chronology, not a
+width gain or a claim of existence.

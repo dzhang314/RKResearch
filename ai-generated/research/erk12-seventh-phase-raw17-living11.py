@@ -161,3 +161,35 @@ for n, d, norm in zip((6, 18), bounds, (R, T)):
         assert (int(norm.eval(x))-sample(x, n)) % p == 0
 assert s.gcd(R, T).is_one
 print("guarded raw17 / both 11--12 placements:", bounds, "mod 1009 gcd 1")
+
+# The genuine grade-five prefix test of the 11/12 ingress.
+def original_late_start_determinants():
+    x, v, w = s.symbols("x v w")
+    L = y*(y-a)**2/4
+    def J(P):
+        return sum(c*y**(i+1)/(i+2) for (i,),c in s.Poly(P,y).terms())
+    M = J(L)
+    family = [M,y*M,J(y*L),(y-x)*L,y*(y-x)*L]
+    def det(fam):
+        return s.factor(s.Matrix([[s.expand(P).coeff(y,j) for j in range(1,6)]
+                                  for P in fam]).det(method="domain-ge"))
+    exceptional = [P.subs(x,0) for P in family[:4]]+[(y-a)*(y-a/2)*y*(y-v)*(y-w)]
+    assert det(family)==a**6*x*(x-a)/5529600
+    assert det(exceptional)==-a**6*v*w/2764800
+    print("actual late-start density determinants verified")
+
+
+original_late_start_determinants()
+
+
+# At a raw literal origin the anchored rank forces the reflected pole a=1.
+H=s.Poly(-G.as_expr().subs(a,1),f)
+content,H=H.primitive()
+assert content==2 and H.all_coeffs()==[1332,-4312,5578,-3675,1494,-217,10]
+chain=H.sturm()
+assert [q.degree() for q in chain]==list(range(6,-1,-1))
+plus=[int(s.sign(q.LC())) for q in chain]
+minus=[z*(-1)**q.degree() for q,z in zip(chain,plus)]
+assert plus==[1,1,1,-1,1,1,-1] and minus==[1,-1,1,1,1,-1,-1]
+assert all(sum(x*y<0 for x,y in zip(signs,signs[1:]))==3 for signs in (plus,minus))
+print("raw literal origin, a=1: exact Sturm variations 3/3, no real zero")

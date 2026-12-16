@@ -304,6 +304,196 @@ The chronological latest-\(\sigma\) reconstruction is exact on \(E_6\), even if 
 Thus the upper small-label count \(n_h\le7\) and the \(n_h=7\) exclusion have a single invariant local-core mechanism across these Lobatto inventories. The distinct \(n_h=6\) one-local-marker proof remains its own existing branch (where the local neutral dimension can be five), and no \(n_h\ge11\) closure is claimed.
 
 
+## The original repeat ingress with a living literal origin
+
+Keep the stated rank-sixteen late-localized physical-tail
+phase, \(W=hP_3+\mathbb R\sigma,\ L_4=hP_2\), six active
+\(h\)-labels, a wholly raw \(F_5=U+\mathbb Rw\) with the
+invariant four-core and \(f_6=7\), and eight distinct living
+sites including the literal origin and terminal. In this
+phase the original measured 11/12 repeat and its commutator
+ingress follow; the subsequent exclusion therefore needs no
+extra measured assumptions in this living-origin case.
+This does not assert the physical-tail hypotheses globally.
+
+### Weighted cutoff, calibration and literal fork
+
+The exact physical inlet gives a proper reflected pole
+\(a=Y_{15}=Y_{16}\), with one member living, distinct active
+\(u=Y_{17},t=Y_{18}\), and the true contrast \(v_0\).
+The [pinned weighted calibration, §§2–3](https://github.com/dzhang314/RKResearch/blob/506de17a9e04f08a8de71b261048d97f28c8eecc/ai-generated/research/erk12-nineteen-aligned-fifth-localized-four-five/README.md#2-the-two-comparison-rows-and-their-nonzero-quadratic)
+applies through the second new active label, as in the
+preceding physical extra-cost argument. Use the original
+same-clock triangular basis with first pole column \(v_0\)
+and omit only the terminal's zero weighted read; no copy
+fold is needed. This yields true \(V,T,VD=0\) and
+\(U_A=VA=\beta L+hP_2\), \(L=y(y-a)^2/4\).
+\(V\) vanishes on 15–19 and is nonzero at the first two
+new active labels, which have nonzero reflected clocks.
+\(U_A\) vanishes strictly after the reverse sixth label
+\(j_6\), and \(j_6\le12\) because the pole repeats and
+the terminal's \(h\)-read is zero.
+
+The invariant-intermediate debit gives \(Cw\notin F_5\),
+hence \(F_4\subset U\) and \(f_3=2,f_4=3\) by the
+lower debits. Remove the actual latest \(\sigma\)-read,
+then the chronological \(U\) pivots, for **grade-six**
+comparison only. On the pole \(h\) cannot be proportional
+to \(\sigma\), by \(hv_0=0,\sigma v_0\ne0\) and active \(h\);
+so the retained \(hP_3\) has all six labels. \(U\) is killed
+by each mark and removes no label. There is no clock-local
+annihilator. Choose the first three distinct nonzero visible
+labels (there are at least five untouched proper living
+sites). The Hermite primitive family detects the three
+projected sixth pures there. A zero-seed, numerical-zero
+or repeated read before these would be zero or proportional
+to a same-clock read on all \(E_6\): on the earlier
+predecessors the corresponding Hermite derivatives vanish.
+This contradicts the clock-local annihilator test.
+Thus the [original calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md)
+gives pivots 2,3,4,6 and first retained reads 5,7.
+
+The [paid all-label indicator argument](#six-required-prefix-labels-from-one-paid-moment)
+uses only the six separate zero \(h\)-pools, local zero-sum
+\(\sigma\), and the same actual \(U_A A\). Apply it at the
+six proper living clocks here. They need six seeded reads
+strictly before \(j_6\), so occupy exactly 5,7,8,9,10,11
+and \(j_6=12\). If \((U_A)_{12}=0\), \(U_A A\) would
+be supported through 10 and have only five such slots,
+impossible. Consequently 14,13,12 are the three new reverse
+labels. \(V_{14} A_{14,13}=(U_A)_{13}=0\) forces
+\(A_{14,13}=0\). At 12, \(VYA=U_A Y-U_A A\) gives
+weighted mean \(x=Y_{12}\) of the two terms
+\(V_i A_{i,12}\) for \(i=13,14\), with nonzero sum
+\((U_A)_{12}\). Since their clocks \(v=Y_{13},w_*=Y_{14}\)
+differ from \(x\), both taps are nonzero. The corrected
+indicator at the sixth seeded label sees just the read
+at 11 in \(U_A A\), so \((U_AA)_{11}=(U_A)_{12}A_{12,11}
+\ne0\). This has not assumed a repeat.
+
+### Actual injections, repeat and commutator
+
+A true \(F_7\) vector zero through 11 pairs to zero with
+\(U_A,V,VY\) at costs at most \(4+7=11\). The first kills
+12, the last two kill 13 and 14 using their distinct
+nonzero \(V\)-reads. Its true \(bP_4\) moments then kill
+the at most four distinct living suffix reads (one pole
+member, 18, terminal, and possibly 17). Its only possible
+other reads are the active raw pole member and raw 17;
+\(hP_2\) kills these by distinct labels even at numerical
+zero or unit. The literal origin was cleared in the
+prefix. Thus this is actual \(F_7\) injectivity, not a
+seventh-grade reconstruction.
+
+If a true \(E_5\) vector is supported from 12, use the
+five original rows supported through 11:
+\[
+ U_A A,\quad (U_A A)Y,\quad U_A Y A,\quad
+ U_A(Y-x),\quad U_A(Y-x)Y .
+\]
+At cost at most six their scalar densities against \(\beta\)
+are \(M,yM,\mathcal J(yL),(y-x)L,y(y-x)L\). Their determinant
+on \(y,\ldots,y^5\) is \(a^6x(x-a)/5529600\). If \(x=0\)
+replace the last by \(VY(Y-v)(Y-w_*)\) (also supported
+through 11), giving \(-a^6vw_*/2764800\ne0\).
+Both are in the [exact shared replay](erk12-seventh-phase-raw17-living11.py).
+Thus \(\int y^2P(y)q(y)=0\) for every \(q\in P_4\) for
+its true model \(P\). The literal anchor gives \(P(1)=0\),
+so test \(q=P/(y-1)\) to get \(P=0\) by the fixed-interval
+Gram. The column is then pure, and the actual \(F_7\)
+injection above proves the \(E_5\) injection.
+
+In units of the first retained clock, write the six true
+seeded proper labels \(1,r,s,d,e,f_0\). The calibrated
+\(F-\omega\) vanishes through the fourth by its Hermite
+commuting identity (also at the critical third clock).
+Subtract a multiple of \(X(X-1)(X-r)(X-s)(X-d)\) to
+clear the fifth (\(e\) distinct and seeded). Its true
+grade-five lift, clearing the \(U\)-pivots, is \(r_0\)
+zero through 10; the nonzero head coefficient makes
+it nontrivial. The actual \(E_5\) injection gives
+\(r_{0,11}\ne0\). The genuine \(D r_0\in F_7\) is zero
+through 11 by strictness and hence identically zero.
+Its physical 12 read is
+\((Y_{11}-Y_{12})A_{12,11}r_{0,11}\), proving their
+proper-clock repeat. Both cannot live by distinctness;
+both raw would give a local anchored raw \(W\)-neutral
+contrast outside the four cleared pivots. It would be
+in \(U\): the raw kernel is \(U+wP_1\) by the actual
+six head pools and independent proper raw \(\sigma\),
+and a local vector has zero affine head multiplier
+on five other labels. Thus exactly one lives.
+
+Now \(Z=(Y-f)r_0\) is zero through 12. The actual zero
+\(A_{14,13}\) makes \(AZ\) and \(DZ\) zero through 14.
+The genuine \(DZ\in F_8\) has four true \(bP_3\)
+moments and at most four distinct living suffix reads,
+so Vandermonde kills them all, including terminal.
+Then \(hP_1\) kills the active raw pole member and
+possible raw 17. This gives \(DZ=0\) on the original
+tableau. Each measured guard of the subsequent repeat
+exclusion has now been obtained without a seventh
+comparison.
+
+## The distinct eight-living phase with a raw literal origin
+
+Keep the exact same physical-tail and pure-space hypotheses
+but now literal origin is raw. The grade-six invariant debit
+gives the six-dimensional \(V=U+wP_1(C)\) inside the
+anchored raw \(W\)-kernel: \(w\) is anchored and \(Cw\notin F_5\).
+There are ten anchored raw axes, so \(W\) has rank at most
+four there. The six nonzero \(h\)-head pools are all anchored
+raw, hence \(hP_3\) already has rank four on these axes.
+The restriction of \(\sigma\) is therefore a marked \(h\)-row;
+the five offpole active raw labels force its polynomial
+to be zero. A nonzero local zero-sum \(\sigma\), with no
+anchored raw read and at most one living site per clock,
+must join literal origin to a living numerical-zero site.
+Its late support is on the actual matched 15/16 pole.
+Therefore the original reflected pole is \(a=1\).
+The anchored raw member of the pole has nonzero \(h\)
+but zero \(\sigma\); in particular the pole's \(h\)-label
+survives genuine late-\(\sigma\) deletion.
+
+The preceding original ingress argument applies with these
+adjustments. The weighted cutoff uses \(a\ne0\), not
+\(a\ne1\). Replace the late living zero via its true
+\(\sigma\) relation to the earlier literal origin in the
+grade-six comparison. Literal origin retains seed one
+because \(U\) is anchored and the deletion is late; this
+does not use \(b_1\). Along with terminal, the living
+numerical zero leaves six proper living sites. The
+same six paid proper-label indicator tests through physical
+11 and the raw \(U\) pivots give exactly the same six
+seeded proper slots, and the same true fork. The five
+supported densities still test \(P(1)=0\) at the **literal
+stage anchor**, which does not depend on its zero weight.
+For the both-raw repeat guard the anchored raw kernel is
+again \(V\), now by rank \(10-4=6\). The exact \(F_7\)
+and \(DZ\in F_8\) suffix proofs used only at most four
+distinct living suffix nodes (their true \(bP_4\) and
+\(bP_3\) tests, respectively), so cover a numerical-zero
+living pole as well. This proves the actual proper
+one-living 11/12 repeat and \(DZ=0\) in the raw-origin
+case, not a transported seventh-order relation.
+
+Use the common tap below, whose actual coefficient
+identity, marked support tests and divisions require
+\(a\ne0\) and distinct \(a,f,v_*,w_*,u,t\), not that
+\(a\ne1\). This portion precedes and does not need
+the endpoint pencil. It gives \(G=0\) on original
+reads for either placement. At \(a=1\) the primitive
+positive-leading normalization of \(-G/f\), \(f\ne0\), is
+\[
+ 1332f^6-4312f^5+5578f^4-3675f^3+1494f^2-217f+10.
+\]
+The [shared exact replay](erk12-seventh-phase-raw17-living11.py)
+finds Sturm signs \((+,-,+,+,+,-,-)\) at minus infinity and
+\((+,+,+,-,+,+,-)\) at plus infinity, three variations
+each. There is no real zero. This separately excludes
+the raw-literal-origin distinct eight-living case under
+the stated actual rank-one phase hypotheses.
+
 ## A reflected pole cut in the guarded eight-living phase with raw stage 17
 
 **Scope.** Keep the actual real width-19 aligned order-12

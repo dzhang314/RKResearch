@@ -4,6 +4,7 @@ public import RKCert.ReviewedNative.Chronological.AnchoredPostTerminalScalarDegr
 import RKCert.ReviewedNative.Chronological.ScalarEndpointProfile
 import RKCert.ReviewedNative.Chronological.AnchoredPostTerminalScalarExit
 import RKCert.ReviewedNative.Chronological.AnchoredSupportedShortZeroImage
+import RKCert.ReviewedNative.Chronological.AnchoredFirstDeficientThreeSlack
 import Lean.Elab.Tactic.Omega
 
 public section
@@ -18,7 +19,7 @@ open Matrix Module Polynomial Reverse
 final read of the same translated polynomial outer profile. -/
 private theorem normalized_shifted_outer_kernel_line
     {K I B R : Type*} [Field K] [Fintype I] [Fintype B] [Fintype R]
-    (E : Submodule (RatFunc K) (B → RatFunc K)) (dim : finrank (RatFunc K) E=1)
+    (E : Submodule (RatFunc K) (B → RatFunc K)) (dim : finrank (RatFunc K) E≤1)
     (V : Matrix B R (RatFunc K)) (span : LinearMap.range V.mulVecLin=E)
     (endRead : I → B) (p : I → K[X]) (z : R → RatFunc K) (zNZ : z≠0)
     (a : K) (j : I) (jNZ : p j≠0)
@@ -56,7 +57,7 @@ private theorem normalized_shifted_outer_kernel_line
   have wNZ : w≠0 := fun eq => live (congrFun eq (endRead j))
   have all : Submodule.span (RatFunc K) ({w} : Set (B → RatFunc K))=E :=
     Submodule.eq_of_le_of_finrank_le ((Submodule.span_singleton_le_iff_mem ..).mpr wE)
-      (by rw [finrank_span_singleton wNZ,dim])
+      (by rwa [finrank_span_singleton wNZ])
   have line (y : B → RatFunc K) (hy : y∈E) : ∃ s : RatFunc K, y=s • w := by
     obtain ⟨s,hs⟩ := Submodule.mem_span_singleton.mp (all.symm ▸ hy)
     exact ⟨s,hs.symm⟩
@@ -162,7 +163,7 @@ theorem ResidualBand.anchored_post_terminal_no_bank
   have final : V.submatrix (fun i : I => (Fin.last t,i)) id=
       (vecMulVec (τ ∘ p) f).map (parameterShift (t:K)) := by
     rw [last,outer]
-  obtain ⟨v,vm,line,profile⟩ := normalized_shifted_outer_kernel_line E rankChain V span
+  obtain ⟨v,vm,line,profile⟩ := normalized_shifted_outer_kernel_line E rankChain.le V span
     (fun i : I => (Fin.last t,i)) p f fNZ (t:K) j pivotNZ final
   let F := P.anchored_rows (e := 0) tri origin top
   have cn : c≤d+1 := cut ▸ (rowEnd_le (T := S) (Y := Y) (g+1))
@@ -235,5 +236,151 @@ theorem ResidualBand.anchored_post_terminal_no_deletion_no_bank
   intro S C₀ Y e b c short cut rankB I D T H policy
   have rankA := P.anchored_post_terminal_head_rank_if_no_deletion origin top tri (by omega) short cut rankB
   exact P.anchored_post_terminal_low_head_rank_no_bank anchor origin units endUnit top tri large width short cut rankA policy
+
+/-- At the earlier terminal cut, a shorter first-deficient bank
+with two full outgoing blocks and no preceding deletion is
+impossible. The actual cuts and the same gauge feed the existing
+paid scalar suffix. The collision policy is still explicit. -/
+theorem ResidualBand.anchored_earlier_full_no_deletion_no_bank
+    {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (width : d+2=2*g*g+5*g) :
+    let S := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C₀ ⊓ annih P.W
+    let e := rowEnd S Y
+    let a := e (g-2)+1
+    let b := e (g-1)
+    let h := e g+1
+    let c := e (g+1)
+    rowIngress S 0 (b+1) (e g)<g → c+1=g*g+5*g →
+    b=a+2*(g-1) → c=h+2*g → finrank K (prefixErrors P.W b)=g-1 →
+    let I := PhysicalPrefix (d+1) c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H : Submodule K (I → K) := D.ker ⊓ T.ker
+    ((∀ k : ℕ, 0<k → k≤2*d → (k:K)≠0) ∨ 4≤g ∨ 0<finrank K H) → False := by
+  classical
+  intro S C₀ Y e a b h c short earlier wideA wideH rankB I D T H policy
+  obtain ⟨ab,bm,hc,cn,_,flatA,flatH,ia,_,ih,_,_,low,mono,_,κA,_,wA,_,_⟩ :=
+    P.first_deficient_three_slack_paid_geometry origin top tri large width short
+  have a₀ : 0<a := Nat.succ_pos _
+  have h₀ : 0<h := Nat.succ_pos _
+  have b₀ := a₀.trans_le ab
+  have bh : b≤h := ((Nat.le_succ b).trans bm).trans (Nat.le_succ _)
+  have bn := bh.trans (hc.trans cn)
+  have rankA : finrank K (prefixErrors P.W a)=g-1 := by
+    change g-1≤finrank K (prefixErrors P.W a) at low
+    change finrank K (prefixErrors P.W a)≤finrank K (prefixErrors P.W b) at mono
+    omega
+  let κ := rowKappa S C₀ 0
+  have denseA : κ b=κ a+2*(g-1) := by
+    have eq := wA
+    change (b-a)+(κ a+2*(g-1)-κ b)=2*(g-1)+
+      (finrank K (prefixErrors P.W b)-finrank K (prefixErrors P.W a)) at eq
+    change κ b+(κ a+2*(g-1)-κ b)=κ a+2*(g-1) at κA
+    rw [rankA,rankB,Nat.sub_self,add_zero] at eq
+    omega
+  let flag := P.anchored_rows (e := 0) tri origin top
+  let BlockA := PhysicalInterval (d+1) a b
+  let Bₐ : Matrix BlockA BlockA K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+  obtain ⟨fullA,dimA,commA⟩ := full_block_columns Bₐ (fun i => P.x i.val)
+    (AnchoredRows.full_block_of_quota P.x S P.primitiveMatrix flag tri a₀ ab bn flatA wideA denseA ia.le)
+  let Dₐ := prefixPrimitive P.primitiveMatrix P.W b
+  let Rₐ := physicalPrefixRestriction (n := d+1) (K := K) ab
+  have dimDₐ : finrank K Dₐ.ker=g-1 :=
+    (P.anchored_prefix_primitive_duality origin top tri b₀ bn).2.1.trans rankB
+  have dimSupp : g-1≤finrank K (Dₐ.ker ⊓ Rₐ.ker : Submodule K (PhysicalPrefix (d+1) b → K)) :=
+    dimA.ge.trans (physicalPrefix_block_kernel_finrank_le_supported P.primitiveMatrix tri P.W ab a₀)
+  have support : Dₐ.ker≤Rₐ.ker :=
+    (Submodule.eq_of_le_of_finrank_le inf_le_left (dimDₐ.trans_le dimSupp)).ge.trans inf_le_right
+  have mg : g+1≤d := by
+    have gg : g≤g*g := by simpa only [Nat.one_mul] using
+      Nat.mul_le_mul_right g (by omega : 1≤g)
+    omega
+  have total : d+2=g*g+g*g+5*g := by rwa [Nat.mul_assoc,Nat.two_mul] at width
+  have terminalBudget : c+g*g≤d+2 := by omega
+  have jetBudget : c-1+g*g≤d+2 := by omega
+  let W := prefixErrors P.W c
+  let L := (Module.finBasis K ((I → K) ⧸ W)).equivFun
+  let Q' := L.toLinearMap.comp W.mkQ
+  let D' := L.toLinearMap.comp D
+  let T' := L.toLinearMap.comp T
+  let τ := algebraMap K (RatFunc K)
+  let ρ := algebraMap K[X] (RatFunc K)
+  let t := g-finrank K H
+  obtain ⟨J,ontoJ,split,r,U,G,rows,pos,full,unit,_,pivot,regU,regG,pen,trans,chain,
+    lower,inject,unit₀,leading,jet⟩ := P.anchored_full_paid_terminal_normalized_clock_jet
+      anchor origin units top tri large h₀ hc cn wideH jetBudget flatH ih.ge
+  have grade := degree_two_guard_of_three_slack_width large width units endUnit
+  have degBound : c-1+g*g-1≤2*g*g+5*g-2 := by
+    rw [Nat.mul_assoc,Nat.two_mul]
+    omega
+  have lower' (v : I → K) (j : Fin r) (nz : ((τ ∘ v) ᵥ* U) j≠0) :
+      -(↑(2*g*g+5*g-2) : ℤ)≤(((τ ∘ v) ᵥ* U) j).intDegree :=
+    (neg_le_neg (Int.ofNat_le.mpr degBound)).trans (lower v j nz)
+  have zeroB := P.no_deletion_regular_block_collapses_of_supported_prefix
+    tri a₀ ab bh hc (rankA.trans rankB.symm) support grade fullA commA L U G regU regG unit
+    pen trans lower' inject unit₀ leading jet
+  have read := (P.weak_plateau_detection tri origin top h₀ hc cn flatH ih.ge le_rfl
+    (hc.trans cn)).2.2
+  have detect := P.prefixErrors_disjoint_restriction_of_head_read tri origin hc read
+  have denseH : κ c=κ h+2*g := by
+    have head := (P.weak_plateau_detection tri origin top h₀ hc cn flatH ih.ge le_rfl
+      (hc.trans cn)).2.1
+    have last := (P.weak_plateau_detection tri origin top h₀ hc cn flatH ih.ge hc cn).2.1
+    change κ h+g+1=h at head
+    change κ c+g+1=c at last
+    omega
+  let BlockH := PhysicalInterval (d+1) h c
+  let Bₕ : Matrix BlockH BlockH K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+  obtain ⟨_,_,commH⟩ := full_block_columns Bₕ (fun i => P.x i.val)
+    (AnchoredRows.full_block P.x S P.primitiveMatrix flag tri h₀ hc cn flatH wideH denseH)
+  obtain ⟨shift,prim,cap⟩ := physicalPrefix_errors_and_proper_clock_cap P.primitiveMatrix
+    tri P.x P.W hc detect L U G regU regG pen trans
+  let x := fun i : I => P.x i.val
+  have matching := proper_clock_first_jet_matching (fun i : {i : I // x i≠0} => x i.val)
+    (properQuadraticLeading x U) (properQuadraticFirstJet x U)
+    (regularTransferLeading G) (regularTransferFirstJet G) jet
+  let : Nonempty (Fin r) := ⟨⟨0,pos⟩⟩
+  have witness := physicalPrefix_terminal_clock_error_witness P.primitiveMatrix
+    P.x P.W hc commH L U G regU regG trans shift prim cap inject leading matching
+  have penCol : T'.toMatrix'.map τ*U=(RatFunc.X : RatFunc K) • (D'.toMatrix'.map τ*U) := by
+    simpa only [map_zero,add_zero] using
+      (rationalPencil_columns_iff_matrix T'.toMatrix' D'.toMatrix' 0 U).mp pen
+  obtain ⟨sep,F,Fh,rankF,_,w,hw,pivotF,p0,lineF,eigen,⟨wX,hwX,xEq⟩,primF⟩ :=
+    P.paid_terminal_first_visible_line_of_preceding origin top tri (by omega)
+      b₀ bh hc cn L U G unit flatH ih.ge regU regG penCol trans (Or.inl ⟨rankB,zeroB⟩) witness
+  obtain ⟨one,p,f,_,_,_,_,_,_,μ,ε,_,_,fNZ,μNZ,outer,_,_,_,⟨u,bezout⟩,scalar⟩ :=
+    P.paid_terminal_polynomial_profile_of_visible_line tri Fh hc L U G unit pos full
+      sep rankF w wX hw hwX pivotF p0 regU regG penCol trans lineF eigen xEq primF
+  obtain ⟨j,_,_,q₂,deg,head,penP,cleared,_⟩ :=
+    P.paid_full_terminal_scalar_degree_of_outer_profile origin top tri h₀ hc cn wideH
+      L U G rows p f μ ε flatH ih.ge pivot regU regG pen trans fNZ μNZ outer scalar
+  let A := shiftedChainPencil (t := t) Q' T' D' J
+  let E := (A.map ρ).mulVecLin.ker
+  obtain ⟨V,span,last⟩ := chain
+  have dim : finrank (RatFunc K) E≤1 := by
+    have upper := V.mulVecLin.finrank_range_le
+    rw [finrank_fintype_fun_eq_card,Fintype.card_fin] at upper
+    rw [show LinearMap.range V.mulVecLin=E from span] at upper
+    exact upper.trans one.le
+  have pivotNZ : p j≠0 := by
+    intro z
+    change 2≤(p j).natDegree at q₂
+    rw [z,natDegree_zero] at q₂
+    omega
+  have final : V.submatrix (fun i : I => (Fin.last t,i)) id=
+      (vecMulVec (ρ ∘ p) f).map (parameterShift (t:K)) := by
+    rw [last,outer]
+  obtain ⟨v,vm,line,profile⟩ := normalized_shifted_outer_kernel_line E dim V span
+    (fun i : I => (Fin.last t,i)) p f fNZ (t:K) j pivotNZ final
+  have half : 2*finrank K H≤g :=
+    P.anchored_full_paid_joint_dead_bound anchor origin units top tri h₀ hc cn wideH flatH ih.ge
+  exact P.anchored_paid_terminal_no_bank_of_scalar_profile anchor origin units top tri
+    large h₀ hc cn mg terminalBudget J ontoJ L flatH ih.ge half split policy p u j v μ μNZ q₂ deg
+    head bezout penP cleared (LinearMap.mem_ker.mp vm) line profile
 
 end RKResearch.Certified.Graded.Chronological

@@ -17,6 +17,34 @@ open Matrix Module Polynomial Reverse
 
 set_option maxHeartbeats 1500000
 
+/-- The same signed-grade factor is paid throughout the shorter
+bank; the outer endpoint factors into two already paid casts. -/
+theorem degree_two_guard_of_three_slack_width
+    {K : Type*} [Field K] {d g : ℕ} (large : 3≤g) (width : d+2=2*g*g+5*g)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
+    (k : ℤ) (lo : -(↑(2*g*g+5*g-2) : ℤ)≤k) (hi : k≤0) : (k:K)-2≠0 := by
+  have factored : d+1+1=g*(2*g+5) := by
+    calc
+      _ = d+2 := rfl
+      _ = 2*g*g+5*g := width
+      _ = _ := by ring
+  have gd : g≤d := by
+    have gg : g≤g*g := by simpa only [Nat.one_mul] using
+      Nat.mul_le_mul_right g (by omega : 1≤g)
+    omega
+  have hd : 2*g+5≤d := by
+    have gg : 0<g*g := Nat.mul_pos (by omega) (by omega)
+    omega
+  have outer : ((d+1+1:ℕ):K)≠0 := by
+    rw [factored,Nat.cast_mul]
+    exact mul_ne_zero (units g (by omega) gd) (units (2*g+5) (by omega) hd)
+  have mid (n : ℕ) (npos : 0<n) (bound : n≤d+1) : (n:K)≠0 := by
+    by_cases eq : n=d+1
+    · exact eq.symm ▸ endUnit
+    · exact units n npos (by omega)
+  rw [show 2*g*g+5*g-2=d+1-1 by omega] at lo
+  exact degree_two_guard (m := d+1) (Nat.succ_pos _) mid outer lo hi
+
 /-- If the paid preceding end still sees only g−1 errors, then its
 preceding head sees exactly the same number. -/
 theorem ResidualBand.anchored_post_terminal_head_rank_if_no_deletion
@@ -137,28 +165,7 @@ private theorem ResidualBand.anchored_post_terminal_with_clock_data
   let : Nonempty (Fin r) := ⟨⟨0,pos⟩⟩
   have witness := physicalPrefix_terminal_clock_error_witness P.primitiveMatrix
     P.x P.W hc comm L U G regU regG trans shift prim cap inject leading matching
-  have factored : d+1+1=g*(2*g+5) := by
-    calc
-      _ = d+2 := rfl
-      _ = 2*g*g+5*g := width
-      _ = _ := by ring
-  have gd : g≤d := by
-    have gg : g≤g*g := by simpa only [Nat.one_mul] using
-      Nat.mul_le_mul_right g (by omega : 1≤g)
-    omega
-  have hd : 2*g+5≤d := by
-    have gg : 0<g*g := Nat.mul_pos (by omega) (by omega)
-    omega
-  have outer : ((d+1+1:ℕ):K)≠0 := by
-    rw [factored,Nat.cast_mul]
-    exact mul_ne_zero (units g (by omega) gd) (units (2*g+5) (by omega) hd)
-  have mid (n : ℕ) (npos : 0<n) (bound : n≤d+1) : (n:K)≠0 := by
-    by_cases eq : n=d+1
-    · exact eq.symm ▸ endUnit
-    · exact units n npos (by omega)
-  have grade (k : ℤ) (lo : -(↑(2*g*g+5*g-2) : ℤ)≤k) (hi : k≤0) : (k:K)-2≠0 := by
-    rw [show 2*g*g+5*g-2=d+1-1 by omega] at lo
-    exact degree_two_guard (m := d+1) (Nat.succ_pos _) mid outer lo hi
+  have grade := degree_two_guard_of_three_slack_width large width units endUnit
   have eqlow : c-1+g*g-1=2*g*g+5*g-2 := by
     rw [Nat.mul_assoc,Nat.two_mul]
     dsimp only [c]
@@ -292,6 +299,79 @@ theorem ResidualBand.anchored_post_terminal_no_deletion_normalized_transfer
   exact ⟨J,ontoJ,split,r,U,G,rows,pos,full,unit,apart,pivot,regU,regG,pen,trans,chain,
     bh.trans hc,only.2⟩
 
+/-- Once a paid terminal head detects the errors, the same
+first-visible line and its constant residue are obtained from
+the actual preceding profile, independent of the absolute cuts. -/
+theorem ResidualBand.paid_terminal_first_visible_line_of_preceding
+    {K κ β : Type*} [Field K] [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
+    {d g b h c : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0) (g₀ : 0<g)
+    (b₀ : 0<b) (bh : b≤h) (hc : h≤c) (cn : c≤d+1)
+    (L : ((PhysicalPrefix (d+1) c → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+    (U : Matrix (PhysicalPrefix (d+1) c) β (RatFunc K)) (G : Matrix β β (RatFunc K))
+    (unit : IsUnit G) :
+    let S := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C₀ ⊓ annih P.W
+    rowLevel S Y 0 h=rowLevel S Y 0 c → g≤rowIngress S 0 h c →
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    let τ := algebraMap K (RatFunc K)
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    T.map τ*U=(RatFunc.X : RatFunc K) • (D.map τ*U) →
+    Q.map τ*U.map (parameterShift (1:K))*G=T.map τ*U →
+    let UB := U.submatrix (physicalPrefixInclusion (bh.trans hc)) id
+    ((finrank K (prefixErrors P.W b)=g-1 ∧ UB=0) ∨
+      (finrank K (prefixErrors P.W b)=g ∧ ∃ w∈P.W, w≠0 ∧
+        ∃ l : β → RatFunc K, UB=vecMulVec (τ ∘ (fun i : PhysicalPrefix (d+1) b => w i.val)) l)) →
+    (∃ (ξ : K) (z : β → K), z≠0 ∧ regularTransferLeading G *ᵥ z=ξ • z ∧
+      let eC : I → K := fun i =>
+        (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z
+      eC∈prefixErrors P.W c ∧ eC≠0) →
+        Disjoint (prefixPrimitive P.primitiveMatrix P.W h).ker (prefixErrors P.W h) ∧
+        ∃ (F : ℕ) (Fh : F≤h), finrank K (prefixErrors P.W F)=g ∧
+          (∀ j<F, finrank K (prefixErrors P.W j)<g) ∧
+          ∃ w∈P.W, ∃ p : PhysicalPrefix (d+1) F, w p.val≠0 ∧
+            let UF := U.submatrix (physicalPrefixInclusion (Fh.trans hc)) id
+            let l : β → RatFunc K := fun j => τ ((w p.val)⁻¹)*UF p j
+            let wF : PhysicalPrefix (d+1) F → K := fun i => w i.val
+            UF=vecMulVec (τ ∘ wF) l ∧
+            (∃ (ξ : K) (z : β → K),
+              regularTransferLeading G *ᵥ z=ξ • z ∧ (infinityResidue ∘ l) ⬝ᵥ z≠0) ∧
+            (∃ wX∈P.W, ∀ i : PhysicalPrefix (d+1) F, P.x i.val*w i.val=wX i.val) ∧
+            wF∈(prefixPrimitive P.primitiveMatrix P.W F).ker := by
+  classical
+  intro S C₀ Y flat paid I x τ Q D T regU regG penCol trans UB branch witness
+  let W := prefixErrors P.W c
+  have hn : 0<h := b₀.trans_le bh
+  have read := (P.weak_plateau_detection tri origin top hn hc cn flat paid le_rfl
+    (hc.trans cn)).2.2
+  have detect := P.prefixErrors_disjoint_restriction_of_head_read tri origin hc read
+  have sep : Disjoint (prefixPrimitive P.primitiveMatrix P.W h).ker (prefixErrors P.W h) :=
+    P.prefix_primitive_disjoint_of_head_read tri origin le_rfl read
+  have rankD := (P.anchored_supported_block_kernel tri origin top hn hc cn flat paid).2.1
+  have rankC : finrank K W=g :=
+    ((P.anchored_prefix_primitive_duality origin top tri (hn.trans_le hc) cn).2.1).symm.trans rankD
+  have rankW : finrank K P.W=g :=
+    le_antisymm P.rank (calc
+      g = finrank K W := rankC.symm
+      _ ≤ finrank K P.W := Submodule.finrank_map_le _ _)
+  have rankH : finrank K (prefixErrors P.W h)=g :=
+    (prefixErrors_finrank_eq_of_disjoint_restriction P.W hc detect).trans rankC
+  obtain ⟨F,Fh,rankF,first,w,hw,p,p0,line⟩ :=
+    physicalPrefix_first_full_visible_line b₀ bh hc (hc.trans cn) g₀
+      P.primitiveMatrix tri P.x P.W rankW rankH L U G unit penCol trans
+      branch
+  obtain ⟨residue,clockLift,primitive⟩ := physicalPrefix_visible_line_clock_residue
+    Fh hc P.primitiveMatrix tri P.x P.W L U G w hw p (rankF.trans rankC.symm)
+      penCol trans regU regG line witness
+  exact ⟨sep,F,Fh,rankF,first,w,hw,p,p0,line,residue,clockLift,primitive⟩
+
 /-- The same normalized moving plane supplies the first fully
 visible error line at the unchanged paid terminal cut, in all
 three preceding allocations. The early deletion uses that
@@ -358,21 +438,6 @@ theorem ResidualBand.anchored_post_terminal_first_visible_line
       flat,paid,b0,bh,branch,witness⟩ :=
     P.anchored_post_terminal_with_clock_data anchor origin units endUnit top tri large width short cut
   have cn : c≤d+1 := cut ▸ (rowEnd_le (T := T₀) (Y := Y) (g+1))
-  have hn : 0<h := by dsimp only [h]; omega
-  have read := (P.weak_plateau_detection tri origin top hn hc cn flat paid le_rfl
-    (hc.trans cn)).2.2
-  have detect := P.prefixErrors_disjoint_restriction_of_head_read tri origin hc read
-  have sep : Disjoint (prefixPrimitive P.primitiveMatrix P.W h).ker (prefixErrors P.W h) :=
-    P.prefix_primitive_disjoint_of_head_read tri origin le_rfl read
-  have rankD := (P.anchored_supported_block_kernel tri origin top hn hc cn flat paid).2.1
-  have rankC : finrank K W=g :=
-    ((P.anchored_prefix_primitive_duality origin top tri (hn.trans_le hc) cn).2.1).symm.trans rankD
-  have rankW : finrank K P.W=g :=
-    le_antisymm P.rank (calc
-      g = finrank K W := rankC.symm
-      _ ≤ finrank K P.W := Submodule.finrank_map_le _ _)
-  have rankH : finrank K (prefixErrors P.W h)=g :=
-    (prefixErrors_finrank_eq_of_disjoint_restriction P.W hc detect).trans rankC
   have penCol : T'.toMatrix'.map τ*U=(RatFunc.X : RatFunc K) • (D'.toMatrix'.map τ*U) := by
     simpa only [map_zero,add_zero] using
       (rationalPencil_columns_iff_matrix T'.toMatrix' D'.toMatrix' 0 U).mp pen
@@ -383,15 +448,9 @@ theorem ResidualBand.anchored_post_terminal_first_visible_line
       change finrank K (prefixErrors P.W b)=g at eq
       omega)
     exact ⟨bh.trans hc,only.2⟩
-  obtain ⟨F,Fh,rankF,first,w,hw,p,p0,line⟩ :=
-    physicalPrefix_first_full_visible_line b0 bh hc (hc.trans cn) (by omega : 0<g)
-      P.primitiveMatrix tri P.x P.W rankW rankH L U G unit penCol trans
-      branch
-  obtain ⟨residue,clockLift,primitive⟩ := physicalPrefix_visible_line_clock_residue
-    Fh hc P.primitiveMatrix tri P.x P.W L U G w hw p (rankF.trans rankC.symm)
-      penCol trans regU regG line witness
-  exact ⟨J,ontoJ,split,r,U,G,rows,pos,full,unit,apart,pivot,regU,regG,pen,trans,chain,zero,sep,
-    F,Fh,rankF,first,w,hw,p,p0,line,residue,clockLift,primitive⟩
+  have lineData := P.paid_terminal_first_visible_line_of_preceding origin top tri (by omega)
+    b0 bh hc cn L U G unit flat paid regU regG penCol trans branch witness
+  exact ⟨J,ontoJ,split,r,U,G,rows,pos,full,unit,apart,pivot,regU,regG,pen,trans,chain,zero,lineData⟩
 
 /-- At preceding head rank g−1, the same normalized shorter plane
 covers both no deletion and the actual late pivot. Both supply

@@ -94,6 +94,15 @@ private theorem edgeCosts {g : ℕ} (large : 2 ≤ g) :
   conv => rhs; lhs; rw [← sub₁]
   ring
 
+private theorem three_paid_at_three_slack {g z r a b m s p c u v w : ℕ}
+    (large : 2≤g) (base : r+2*g≤z) (last : z+4*g≤c+2)
+    (left : a≤r+1) (lc : b≤a+2*u) (lu : u≤g-1)
+    (mid : m≤b+1) (mc : s≤m+2*v) (mv : v<g)
+    (right : p≤s+1) (rc : c≤p+2*w) (rw : w≤g) :
+    u=g-1 ∧ v=g-1 ∧ w=g ∧ (c+1=z+4*g ∨ c+2=z+4*g) ∧
+      (a+2*(g-1)-b)+(p+2*g-c)+c+1≤z+4*g := by
+  omega
+
 namespace AnchoredRows
 
 variable (h : AnchoredRows g 0 x T B R C Y)
@@ -269,6 +278,76 @@ theorem first_deficient (large : 2 ≤ g) (near : 2*g*g+5*g ≤ n)
   change rowKappa T C 0 (rowEnd T Y (g+1))=g*g+4*g-1 at atEnd
   have width : n=2*g*g+5*g := by omega
   exact ⟨width,cuts.2.2.2.2⟩
+
+/-- A skipped level whose ingress budget is at least two already
+costs more than three weak-ledger debits. -/
+theorem weak_three_slack_present {i : ℕ} (hi : i < 2*g)
+    (ingress : 2≤min (i+1) (2*g-i)) (near : 2*g*g+5*g≤n+1) :
+    let b := rowEnd T Y i
+    let c := rowEnd T Y (i+1)
+    let u := rowIngress T 0 (b+1) c
+    b<c ∧ min (i+1) (2*g-i)≤u+1 := by
+  obtain ⟨bound,_⟩ := h.weak_envelope (by omega : i≤2*g+1)
+  obtain ⟨_,paid⟩ := h.weak_envelope (by omega : i+1≤2*g+1)
+  rw [weakBudget_step (by omega : i≤2*g)] at paid
+  have total : 2*g*(g+2)+1+(g+1)=2*g*g+5*g+2 := by ring
+  have present : rowEnd T Y i<rowEnd T Y (i+1) := by
+    apply lt_of_le_of_ne (rowEnd_mono (Nat.le_succ _))
+    intro eq
+    rw [← eq] at paid
+    omega
+  obtain ⟨_,_,entry,split,_,_,_⟩ := h.weak_block present
+  exact ⟨present,by omega⟩
+
+/-- With three debits, the first short ingress spends two. The
+preceding and terminal ingresses are full, and their combined lost
+outgoing charge is at most the single residual debit. -/
+theorem first_deficient_cuts_of_three_slack (large : 3≤g) (near : 2*g*g+5*g≤n+1)
+    (short : rowIngress T 0 (rowEnd T Y (g-1)+1) (rowEnd T Y g)<g) :
+    let a := rowEnd T Y (g-2)+1
+    let b := rowEnd T Y (g-1)
+    let s := rowEnd T Y g
+    let p := s+1
+    let c := rowEnd T Y (g+1)
+    let κ := rowKappa T C 0
+    let u := rowIngress T 0
+    a≤b ∧ b+1≤s ∧ p≤c ∧
+    rowLevel T Y 0 a=g-1 ∧ rowLevel T Y 0 a=rowLevel T Y 0 b ∧
+    rowLevel T Y 0 p=rowLevel T Y 0 c ∧
+    u a b=g-1 ∧ u (b+1) s=g-1 ∧ u p c=g ∧ rowGraph T 0 b≤C ∧
+    (κ c+1=g*g+4*g ∨ κ c+2=g*g+4*g) ∧
+    κ b≤κ a+2*(g-1) ∧ κ c≤κ p+2*g ∧
+    (κ a+2*(g-1)-κ b)+(κ p+2*g-κ c)+κ c+1≤g*g+4*g := by
+  intro a b s p c κ u
+  let e := rowEnd T Y
+  have s₁ : g-1+1=g := by omega
+  have s₂ : g-2+1=g-1 := by omega
+  obtain ⟨early,late,_⟩ := edgeCosts (by omega : 2≤g)
+  have base := (h.weak_envelope (by omega : g-2≤2*g+1)).1
+  have paid := (h.weak_envelope (by omega : g+1≤2*g+1)).2
+  rw [late,Nat.add_assoc _ (2*g*(g+2)+1),
+    show 2*g*(g+2)+1+(g+1)=2*g*g+5*g+2 by ring] at paid
+  change n+(g*g+4*g+1)≤κ c+(2*g*g+5*g+2) at paid
+  have last : g*g+4*g≤κ c+2 := by omega
+  have present {i : ℕ} (lo : g - 2 ≤ i) (hi : i ≤ g) : e i < e (i+1) :=
+    (h.weak_three_slack_present (i := i) (by omega) (by omega) near).1
+  have aB : e (g-2) < e (g-2+1) := present le_rfl (Nat.sub_le _ _)
+  have bS : e (g-1) < e (g-1+1) := present (by omega) (Nat.sub_le _ _)
+  have pC : e g < e (g+1) := present (Nat.sub_le _ _) le_rfl
+  have left := h.weak_block aB
+  have middle := h.weak_block bS
+  have right := h.weak_block pC
+  rw [s₂] at aB left
+  rw [s₁] at bS middle
+  obtain ⟨la,lb,le₀,lc,lu,_,cover⟩ := left
+  obtain ⟨_,_,me,mc,_,_,_⟩ := middle
+  obtain ⟨lp,lC,re,rc,ru,_,_⟩ := right
+  rw [min_eq_left (by omega : g-1≤2*g-(g-2))] at lu
+  rw [show min (g+1) (2*g-g)=g by omega] at ru
+  obtain ⟨u₀,v₀,w₀,endCharge,combined⟩ := three_paid_at_three_slack (by omega)
+    ((Nat.add_le_add_right base _).trans_eq early) last le₀ lc lu me mc short re rc ru
+  exact ⟨aB,bS,pC,la,la.trans lb.symm,lp.trans lC.symm,u₀,v₀,w₀,cover u₀,endCharge,
+    u₀ ▸ lc,w₀ ▸ rc,combined⟩
 
 end AnchoredRows
 

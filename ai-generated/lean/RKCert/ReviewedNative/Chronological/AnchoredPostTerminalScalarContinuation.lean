@@ -16,6 +16,73 @@ open Matrix Module Polynomial Reverse
 
 set_option maxHeartbeats 1600000
 
+/-- The visible error line supplies the primitive polynomial
+profile without fixing either paid cut. The affine Bézout pair and
+the scalar transfer are on the same U and G. -/
+theorem ResidualBand.paid_terminal_polynomial_profile_of_visible_line
+    {K κ : Type*} [Field K] [Fintype κ] [DecidableEq κ]
+    {d g h c F r : ℕ} (P : ResidualBand K d g)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0) (Fh : F≤h) (hc : h≤c)
+    (L : ((PhysicalPrefix (d+1) c → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+    (U : Matrix (PhysicalPrefix (d+1) c) (Fin r) (RatFunc K))
+    (G : Matrix (Fin r) (Fin r) (RatFunc K))
+    (unit : IsUnit G) (pos : 0<r) (full : Function.Injective U.mulVecLin)
+    (sep : Disjoint (prefixPrimitive P.primitiveMatrix P.W h).ker (prefixErrors P.W h))
+    (rankF : finrank K (prefixErrors P.W F)=g)
+    (w wX : Fin (d+1) → K) (hw : w∈P.W) (hwX : wX∈P.W)
+    (p : PhysicalPrefix (d+1) F) (p0 : w p.val≠0) :
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let τ := algebraMap K (RatFunc K)
+    let Q := (L.toLinearMap.comp W.mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    T.map τ*U=(RatFunc.X : RatFunc K) • (D.map τ*U) →
+    Q.map τ*U.map (parameterShift (1:K))*G=T.map τ*U →
+    let UF := U.submatrix (physicalPrefixInclusion (Fh.trans hc)) id
+    let l := fun j : Fin r => τ ((w p.val)⁻¹)*UF p j
+    let wF := fun i : PhysicalPrefix (d+1) F => w i.val
+    UF=vecMulVec (τ ∘ wF) l →
+    (∃ (ξ : K) (z : Fin r → K), regularTransferLeading G *ᵥ z=ξ • z ∧
+      (infinityResidue ∘ l) ⬝ᵥ z≠0) →
+    (∀ i : PhysicalPrefix (d+1) F, P.x i.val*w i.val=wX i.val) →
+    wF∈(prefixPrimitive P.primitiveMatrix P.W F).ker →
+    r=1 ∧
+    let ρ := algebraMap K[X] (RatFunc K)
+        ∃ (p : I → K[X]) (f : Fin r → RatFunc K) (i₀ i₁ : I) (a₀ a₁ b₀ b₁ μ ε : K),
+          i₀.val.val < i₁.val.val ∧ i₁.val.val < h ∧ f≠0 ∧ μ≠0 ∧
+          U=vecMulVec (ρ ∘ p) f ∧
+          p i₀=C a₀+C a₁*X ∧ p i₁=C b₀+C b₁*X ∧ a₀*b₁-a₁*b₀≠0 ∧
+          (∃ u : I → K[X], ∑ i, u i*p i=1) ∧
+          ρ (X+C ε) • rationalRowShift G f=(RatFunc.X*RatFunc.C μ) • f := by
+  classical
+  intro I W τ Q D T regU regG penCol trans UF l wF line eigen xEq primF
+  have rankC : finrank K W=g := by
+    refine le_antisymm ((Submodule.finrank_map_le _ _).trans P.rank) ?_
+    rw [← rankF]
+    exact prefixErrors_finrank_mono P.W (Fh.trans hc)
+  obtain ⟨_,z,_,paired⟩ := eigen
+  have residue : (infinityResidue ∘ l)≠0 := by
+    intro z₀
+    apply paired
+    rw [z₀,zero_dotProduct]
+  obtain ⟨w₁,_,w₂,_,w₃,_,i₀,i₁,l,f,hp,lt,ih,f₀,before,eqs,Δ,γ,aff₀,aff₁,shift⟩ :=
+    physicalPrefix_first_adjusted_affine_pair_of_visible_line Fh hc P.primitiveMatrix
+      tri P.x P.W L U G w hw wX hwX p p0 (rankF.trans rankC.symm) sep
+      penCol trans regU regG unit line residue xEq primF
+  obtain ⟨R,a₀,a₁,b₀,b₁,μ,ε,μ₀,outer,affP,affI,independent,scalar⟩ :=
+    physicalPrefix_polynomial_profile_of_adjusted_pair P.primitiveMatrix tri P.x U G unit
+      w₁ w₂ w₃ i₀ i₁ l f hp lt f₀ before eqs Δ γ aff₀ aff₁ shift
+  have one : r=1 := by
+    have k := Matrix.rank_vecMulVec_le (algebraMap K[X] (RatFunc K) ∘ R) f
+    rw [← outer,Matrix.rank,LinearMap.finrank_range_of_inj full,finrank_fintype_fun_eq_card,
+      Fintype.card_fin] at k
+    exact le_antisymm k pos
+  have bezout := polynomial_profile_bezout_of_affine_pair R i₀ i₁ a₀ a₁ b₀ b₁ affP affI independent
+  exact ⟨one,R,f,i₀,i₁,a₀,a₁,b₀,b₁,μ,ε,lt,ih,f₀,μ₀,outer,affP,affI,independent,bezout,scalar⟩
+
 /-- The unchanged paid terminal cut supplies the same primitive polynomial profile across all three preceding allocations. -/
 theorem ResidualBand.anchored_post_terminal_primitive_polynomial_profile
     {K : Type*} [Field K] {d g : ℕ} (P : ResidualBand K d g)
@@ -78,33 +145,12 @@ theorem ResidualBand.anchored_post_terminal_primitive_polynomial_profile
       F,Fh,rankF,_,w,hw,p,p0,line,eigen,⟨wX,hwX,xEq⟩,primF⟩ :=
     P.anchored_post_terminal_first_visible_line anchor origin units endUnit top tri large width
       short cut
-  have rankC : finrank K W=g := by
-    refine le_antisymm ((Submodule.finrank_map_le _ _).trans P.rank) ?_
-    rw [← rankF]
-    exact prefixErrors_finrank_mono P.W (Fh.trans hc)
   have penCol : T'.toMatrix'.map τ*U=(RatFunc.X : RatFunc K) • (D'.toMatrix'.map τ*U) := by
     simpa only [map_zero,add_zero] using
       (rationalPencil_columns_iff_matrix T'.toMatrix' D'.toMatrix' 0 U).mp pen
-  let UF := U.submatrix (physicalPrefixInclusion (Fh.trans hc)) id
-  let l : Fin r → RatFunc K := fun j => τ ((w p.val)⁻¹)*UF p j
-  obtain ⟨_,z,_,paired⟩ := eigen
-  have residue : (infinityResidue ∘ l)≠0 := by
-    intro z₀
-    apply paired
-    change (infinityResidue ∘ l) ⬝ᵥ z=0
-    rw [z₀,zero_dotProduct]
-  obtain ⟨w₁,_,w₂,_,w₃,_,i₀,i₁,l,f,hp,lt,ih,f₀,before,eqs,Δ,γ,aff₀,aff₁,shift⟩ :=
-    physicalPrefix_first_adjusted_affine_pair_of_visible_line Fh hc P.primitiveMatrix
-      tri P.x P.W L U G w hw wX hwX p p0 (rankF.trans rankC.symm) sep
-      penCol trans regU regG unit line residue xEq primF
-  obtain ⟨R,a₀,a₁,b₀,b₁,μ,ε,μ₀,outer,affP,affI,independent,scalar⟩ :=
-    physicalPrefix_polynomial_profile_of_adjusted_pair P.primitiveMatrix tri P.x U G unit
-      w₁ w₂ w₃ i₀ i₁ l f hp lt f₀ before eqs Δ γ aff₀ aff₁ shift
-  have one : r=1 := by
-    have k := Matrix.rank_vecMulVec_le (algebraMap K[X] (RatFunc K) ∘ R) f
-    rw [← outer,Matrix.rank,LinearMap.finrank_range_of_inj full,finrank_fintype_fun_eq_card,
-      Fintype.card_fin] at k
-    exact le_antisymm k pos
+  obtain ⟨one,R,f,i₀,i₁,a₀,a₁,b₀,b₁,μ,ε,lt,ih,f₀,μ₀,outer,affP,affI,independent,bezout,scalar⟩ :=
+    P.paid_terminal_polynomial_profile_of_visible_line tri Fh hc L U G unit pos full sep rankF
+      w wX hw hwX p p0 regU regG penCol trans line eigen xEq primF
   obtain ⟨V,rng,last⟩ := chain
   let σ := (parameterShift (t:K)).toRingHom
   let read := rows.trans (physicalPrefixInclusion hc)
@@ -124,7 +170,6 @@ theorem ResidualBand.anchored_post_terminal_primitive_polynomial_profile
   have kerRank :=
     (congrArg (fun S : Submodule (RatFunc K) ((Fin (t+1) × I) → RatFunc K) =>
       finrank (RatFunc K) S) rng).symm.trans rankChain
-  have bezout := polynomial_profile_bezout_of_affine_pair R i₀ i₁ a₀ a₁ b₀ b₁ affP affI independent
   exact ⟨J,ontoJ,split,r,U,G,rows,pos,full,unit,apart,pivot,regU,regG,pen,trans,⟨V,rng,last⟩,zero,sep,
     one,kerRank,R,f,i₀,i₁,a₀,a₁,b₀,b₁,μ,ε,lt,ih,f₀,μ₀,outer,affP,affI,independent,bezout,scalar⟩
 

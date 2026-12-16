@@ -150,6 +150,82 @@ private theorem regular_supported_preceding_block_zero
   · exact congrArg (fun T : Matrix A β (RatFunc K) => T k j) hz
   · exact congrArg (fun T : Matrix J β (RatFunc K) => T k j) vz
 
+/-- The signed no-deletion collapse uses only the relative
+preceding/head/terminal cuts, the full local block and primitive
+support on that block. It is independent of the absolute bank width. -/
+theorem ResidualBand.no_deletion_regular_block_collapses_of_supported_prefix
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
+    {d g a b h c bound : ℕ} (P : ResidualBand K d g)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (a₀ : 0<a) (ab : a≤b) (bh : b≤h) (hc : h≤c)
+    (equal : finrank K (prefixErrors P.W a)=finrank K (prefixErrors P.W b))
+    (support : (prefixPrimitive P.primitiveMatrix P.W b).ker≤(physicalPrefixRestriction ab).ker)
+    (paidGrade : ∀ k : ℤ, -(↑bound : ℤ)≤k → k≤0 → (k:K)-2≠0) :
+    let J := PhysicalInterval (d+1) a b
+    let y := fun j : J => P.x j.val
+    let B : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    B.mulVecLin.ker=LinearMap.range B.mulVecLin →
+    (∀ v, B.mulVecLin (y*v)=y*B.mulVecLin v) →
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    let τ := algebraMap K (RatFunc K)
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    IsUnit G →
+    (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
+    Q.map τ * U.map (parameterShift (1:K))*G=T.map τ*U →
+    (∀ (u : I → K) (j : β), ((τ ∘ u) ᵥ* U) j≠0 →
+      -(↑bound : ℤ)≤(((τ ∘ u) ᵥ* U) j).intDegree) →
+    let V₂ := properQuadraticLeading x U
+    let V₁ := properQuadraticFirstJet x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    IsUnit G₀ →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ i j, ((V₁+(2:K) • V₂)*G₀+V₂*G₁) i j=x i.val*V₁ i j) →
+    U.submatrix (physicalPrefixInclusion (bh.trans hc)) id=0 := by
+  classical
+  intro J y B' full commuteCol I x L U G Q D T τ regHead regG
+    rationalUnit pen tr lower V₂ V₁ G₀ G₁ inj unit law jet
+  let bc := bh.trans hc
+  let B := PhysicalPrefix (d+1) b
+  let iB := physicalPrefixInclusion (n := d+1) bc
+  let UB := U.submatrix iB id
+  let LB := (Module.finBasis K ((B → K) ⧸ prefixErrors P.W b)).equivFun
+  have penCol : T.map τ*U=(RatFunc.X : RatFunc K) • (D.map τ*U) := by
+    simpa only [map_zero,add_zero] using (rationalPencil_columns_iff_matrix T D 0 U).mp pen
+  have step := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W bc LB L
+    U G penCol tr
+  have regUB (i : B) (j : β) : (UB i j).intDegree≤0 := regHead (physicalPrefixInclusion bh i) j
+  have guard (i : B) (k : ℤ) (nonpos : k≤0) (rowCap : ∀ j, UB i j=0 ∨ (UB i j).intDegree≤k)
+      (peak : ∃ j, UB i j≠0 ∧ (UB i j).intDegree=k)
+      (tiny : ∀ j, rationalGrowthBelow
+        (rationalRowShift G (UB i) j-RatFunc.C (P.x i.val)*UB i j) (k-1)) : False := by
+    obtain ⟨j,nz,deg⟩ := peak
+    let coeff : I → K := Pi.single (iB i) 1
+    have axis : τ ∘ coeff=(Pi.single (iB i) (1:RatFunc K) : I → RatFunc K) := by
+      funext k
+      change τ ((Pi.single (iB i) (1:K) : I → K) k)=(Pi.single (iB i) (1:RatFunc K) : I → RatFunc K) k
+      by_cases hit : k=iB i
+      · rw [hit,Pi.single_eq_same,Pi.single_eq_same,map_one]
+      · rw [Pi.single_eq_of_ne hit,Pi.single_eq_of_ne hit,map_zero]
+    have rowEq : (τ ∘ coeff) ᵥ* U=UB i := by
+      rw [axis,Matrix.single_one_vecMul]
+      rfl
+    have low := lower coeff j (by rwa [rowEq])
+    rw [rowEq,deg] at low
+    have guard := paidGrade k low nonpos
+    exact rational_clock_no_two_lower_grades _ _ _ G regG (P.x i.val) (UB i) k rowCap
+      ⟨j,nz,deg⟩ tiny guard inj unit law jet
+  exact regular_supported_preceding_block_zero P.primitiveMatrix tri P.x P.W ab a₀
+    equal support UB G rationalUnit regG regUB guard full commuteCol step.1 step.2
+
 /-- The same no-deletion regular collapse, assuming the actual
 unchanged terminal cut and the paid signed-degree factor. No
 lower bound on the total bank width enters the block proof. -/
@@ -204,36 +280,6 @@ theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses_at_term
   have bh : b≤h := by
     rw [hb,← hcut]
     exact (rowEnd_mono (T := T₀) (Y := C₀ ⊓ annih P.W) (Nat.sub_le g 1)).trans (Nat.le_succ _)
-  let bc := bh.trans hc
-  let B := PhysicalPrefix (d+1) b
-  let iB := physicalPrefixInclusion (n := d+1) bc
-  let UB := U.submatrix iB id
-  let LB := (Module.finBasis K ((B → K) ⧸ prefixErrors P.W b)).equivFun
-  have penCol : T.map τ*U=(RatFunc.X : RatFunc K) • (D.map τ*U) := by
-    simpa only [map_zero,add_zero] using (rationalPencil_columns_iff_matrix T D 0 U).mp pen
-  have step := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W bc LB L
-    U G penCol tr
-  have regUB (i : B) (j : β) : (UB i j).intDegree≤0 := regHead (physicalPrefixInclusion bh i) j
-  have guard (i : B) (k : ℤ) (nonpos : k≤0) (rowCap : ∀ j, UB i j=0 ∨ (UB i j).intDegree≤k)
-      (peak : ∃ j, UB i j≠0 ∧ (UB i j).intDegree=k)
-      (tiny : ∀ j, rationalGrowthBelow
-        (rationalRowShift G (UB i) j-RatFunc.C (P.x i.val)*UB i j) (k-1)) : False := by
-    obtain ⟨j,nz,deg⟩ := peak
-    let coeff : I → K := Pi.single (iB i) 1
-    have axis : τ ∘ coeff=(Pi.single (iB i) (1:RatFunc K) : I → RatFunc K) := by
-      funext k
-      change τ ((Pi.single (iB i) (1:K) : I → K) k)=(Pi.single (iB i) (1:RatFunc K) : I → RatFunc K) k
-      by_cases hit : k=iB i
-      · rw [hit,Pi.single_eq_same,Pi.single_eq_same,map_one]
-      · rw [Pi.single_eq_of_ne hit,Pi.single_eq_of_ne hit,map_zero]
-    have rowEq : (τ ∘ coeff) ᵥ* U=UB i := by
-      rw [axis,Matrix.single_one_vecMul]
-      rfl
-    have low := lower coeff j (by rwa [rowEq])
-    rw [rowEq,deg] at low
-    have guard := paidGrade k low nonpos
-    exact rational_clock_no_two_lower_grades _ _ _ G regG (P.x i.val) (UB i) k rowCap
-      ⟨j,nz,deg⟩ tiny guard inj unit law jet
   have a0 : 0<a := by rw [ha]; exact Nat.succ_pos _
   obtain ⟨lowRank,monoRank,_,_,_,_⟩ :=
     P.first_deficient_preceding_error_dimensions_at_terminal_cut origin top tri large short cut
@@ -249,14 +295,10 @@ theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses_at_term
   have support :=
     P.first_deficient_preceding_supported_kernel_without_deletion_at_terminal_cut origin top tri large
       a b ab ha hb short cut rankA rankB
-  exact ⟨bc,regular_supported_preceding_block_zero P.primitiveMatrix tri P.x P.W ab a0
-    equal support UB G rationalUnit regG regUB guard full commuteCol step.1 step.2⟩
+  exact ⟨bh.trans hc,P.no_deletion_regular_block_collapses_of_supported_prefix
+    tri a0 ab bh hc equal support paidGrade full commuteCol L U G regHead regG rationalUnit
+    pen tr lower inj unit law jet⟩
 
-/-- In the actual no-deletion allocation u=v=g−1, the original
-preceding prefix of the same regular terminal U is zero. Unlike the
-early-pivot case, there is no invisible line to subtract and no
-changed state basis. This uses the same explicit endpoint unit of
-the terminal two-grade prohibition. -/
 theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses_of_two
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
     {d g : ℕ} (P : ResidualBand K d g)

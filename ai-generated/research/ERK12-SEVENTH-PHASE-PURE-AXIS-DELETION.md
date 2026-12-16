@@ -3653,3 +3653,76 @@ with literal origin. If the total \(h\)-pool there were zero,
 the zero sum of \(\sigma\) would extend its nonzero raw
 proportionality to the sole living member, contradicting the
 actual \(h\)-neutral inlet with nonzero \(\sigma\)-read.
+
+## Two terminal-frame transfers
+
+Keep the actual aligned rank-sixteen phase and the preceding
+terminal frame. The following consequences use existing paid
+rows and replays; neither excludes every twelve-pool case.
+
+### A charged proper pole at twelve pools requires living origin
+
+Suppose \(m=12\) and the proper pole is head-charged. The linear
+overlap defect was spent at the pole, so the charged actual
+cut makes \(x=Y_{12},z=Y_{11}\) distinct. In particular the
+genuine \(r_0\in E_5\) is zero through 10, its model is nonzero,
+and \(r_{0,11}\ne0,\ Dr_0=0\) by the actual \(j_6=12\) and
+\(F_7\) suffix tests. Thus \(A_{12,11}=0\). If \(x=0\), its actual zero
+\(U_AA\)-read would require \(R_3(0)=0\), whereas interpolation gives
+\(R_3(0)=4c_0utvw_*/a\). Thus \(u=0\), contrary to freshness.
+Equation (6) now excludes \(z=0,a,v,w_*\) before any division,
+and the true \(J_2\) row is then paid on the original taps.
+
+If literal origin were raw, there could be no living numerical
+zero: a separate same-clock nonanchored read is forbidden by
+the nonraw trace away from the proper \(\sigma\)-clock.
+Hence \(b_0=0\), and the actual proper six-root pencil in
+reflection is \(L_6(y)-\lambda(y-1)D_5(y)\). All six numerical
+roots live, are simple and off both endpoints; any physical
+repeat at the pole does not add a numerical root.
+
+If 17 is raw, its actual \(V\)-read gives \(t=a/2\) and both
+checkpoints living. The affine \(R_1\) has simple root \(u=Y_{17}\).
+Every raw tap is active (a quiet raw 11 deletes by the same suffix),
+is an \(R_3\)-root by its zero \(U_AA\)-read, and is different from
+\(u\) by the offpole raw singleton. Thus each lies in \(R_3/R_1\). Interpolating the actual pencil at \(a,t\) gives
+the same nonzero-Legendre quartic of the [three raw17
+consumers](#one-quartic-three-exact-uses), with nonzero leader
+by simplicity of the six proper roots. Each uses only this
+proper-root census, the true (6), \(J_2\) and the raw root
+tests, all now earned. Their [existing replay](erk12-thirteen-pool-raw17.py)
+excludes raw17.
+
+With 17 living the [raw-origin quintic and tap
+consumers](#thirteen-effective-pools-require-a-living-literal-origin),
+including the [reciprocal cut](#raw-origin-double-raw-taps-both-13-and-14-must-live),
+have their full numerical and physical inputs. The proper quintic
+after removing \(a\) is their same \(K(a,y)\), and offpole living
+taps cannot repeat a prior living label. When an inventory requires
+one or two proper living labels through 10, the true \(r_0\)
+already vanishes there; wholly raw \(F_5\) gives the required
+actual fifth zeros. Thus the existing three symmetric modes,
+double-raw reciprocal and double-living checks apply without a
+grade-six scalar read, a seeded comparison, or an \(m=13\) premise
+after this ingress. They exclude raw literal origin in the stated
+charged proper case.
+
+### A numerical-zero pole requires living 17
+
+Here \(a=1\). If 17 were raw, the genuine inlet quadratic
+\((Y-a)(Y-t)\) on \(\beta Av_0\) would give \(2t=a\).
+Thus living 18 would have both reflected and forward clock
+\(1/2\). At that true root of \(P\), \(D_5,T_0\) vanish but
+\(L_6(1/2)=-5/16\), forcing \(b_0=1/42\). Then
+\[
+                        P(X)=((1-\lambda)X-1)D_5(X).
+\]
+Its six distinct nonendpoint roots would be the five proper
+Lobatto nodes and one extra proper root \(\rho\). The exact
+ordinary degree-seven test of \(X(1-X)D_5(X)\) has integral
+zero by \(42D_5=L'_6\) and Legendre orthogonality. Among living
+labels only \(\rho\) could contribute, with nonzero polynomial
+value. Its pooled ordinary weight would therefore be zero,
+requiring a proper repeated living clock away from the zero
+\(\sigma\)-pole. This contradicts the nonraw trace. No
+effective-pool count or tap determinant is needed for this exit.

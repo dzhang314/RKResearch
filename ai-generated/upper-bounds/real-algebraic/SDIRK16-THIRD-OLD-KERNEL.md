@@ -730,3 +730,93 @@ At each quadratic quartic-leader pole the specialized \(R_T\) has degree three a
 In the finite fibres the monic \(R_T(r)\) and monic divided difference in \(s\) give the exact quotient of dimension \(n(n-1)\), \(n=3\) or \(4\). This allows coincident reduced roots whenever the divided difference allows them. In both cubic fibres \(F_0\) alone generates the unit ideal (rank 6). On each quartic fibre it gives rank 11; adding (2) for literal third one, or adding (4) **separately for each initial orientation**, gives full rank 12. The matrices use all normal-basis monomial multiples, so these ranks exclude any point over an extension of the residue field. There is no integrality assumption on the outside live coordinates in these two cases.
 
 Run the [shared endpoint-rank replay](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with `--support-one-both-endpoints-outside`. It uses the same sealed-field provider, and the default and earlier modes are unchanged.
+
+## A paid first-old kernel: distinguished terminal, outside penultimate
+
+**Result.** Retain the real ordinary-order-ten width-sixteen fixed-head causal three-port chart with its protected isolation, exact feed and weighted adjoint, six distinct live groups, nonzero pooled masses and fresh shares, and \(M\mathbf g\ne0\). Let the paid length-three mean kernel be supported at the literal first old clock \(1\). If exactly one endpoint is distinguished and is the terminal \(r=T\), the chart is impossible. The first part treats literal order \(y,z,w,s,e,r\), where all of \(y,z,w,e=\tau\) are outside the pair. The shared quotient below treats actual second and third \(s\). No strict tap is assumed zero.
+
+### Eliminate the free compensation by actual chronology
+
+Keep the established \(F(K),D_x,\rho_j,\mu=J-I\) of the tracked third-old-kernel note. Write \(B_6\) for the actual live hull and \(\sigma_j=(D_j-\delta_j)/B'_6(j)\). At distinguished terminal \(r\), \(\sigma_r=1/b,\ b=R_r(r)\ne0\). Put \(\nu=\mathcal M-\sigma_r\operatorname{ev}_r-\sigma_s\operatorname{ev}_s\), \(\nu_e(K)=\nu((X-e)K)\), and \(M_e(K)=\mathcal M((X-e)K)\). The old-null mean correction and the primitive comparison are paid through lengths three and four respectively. The signed observer makes the first three actual rescaled rows span
+\[
+ {\cal U}=\langle \nu_e(K),\nu_e(XK),\nu_e(X^2K)\rangle,\qquad K\in\mathcal P_3 .
+\]
+Indeed their quadratic numerator factors without \(X-e\) are the Lagrange basis on \(y,z,w\). The second-minus-first and third-minus-first primitive comparisons put the rows \(\nu_e((X-w)\mu K)\) and \(\nu_e((X-z)\mu K)\) in \({\cal U}\). As \(w\ne z\), both \(\nu_e(\mu K)\) and \(\nu_e(X\mu K)\) lie in it. At the actual fourth \(s\) the correction line vanishes, and \(1-\rho_s\ne0\); hence the row \(\mu_s(K)=\mu K(s)\) lies in the same span. These inclusions require no rank-three hypothesis.
+
+Use the row \(\nu_e(X^j(X-s)K)\) for \(j=0,1\), the two primitive rows and \(\mu_s\). The first has no free \(\sigma_s\) part; remove it from the two primitive rows using the last row. Subtract \(r\) times the second from the third to remove its \(r\)-correction. Scale the first two rows by \(b\). For \(\alpha=r-e\) these are true polynomial necessities on \(K=1,X,X^2,X^3\):
+\[
+ F_j=\det\begin{pmatrix}
+ bM_e(X^j(X-s)K)-\alpha(r-s)r^jK(r)\\
+ bM_e(\mu K)-\alpha\mu_r(K)\\
+ M_e((X-r)\mu K)\\
+ \mu_s(K)
+ \end{pmatrix}=0,\qquad j=0,1 . \tag{1}
+\]
+The other known necessities are \(A=R_r(s)=0\) and the outside-penultimate determinant \(G=0\). Its rows on \(H=1,X,X^2\) are \(\mathcal M(Q(X-e)H),\mathcal M(XQ(X-e)H),\mathcal M((X-r)\mu(QH))\), with \(Q=(X-r)(X-s)\).
+
+### Identify the exact old gcd
+
+The \(e,s,r\) caps of \(G\) are \(2,3,4\); those of \(F_j\) are \(3,5,12\). For the last cap, expand (1) in its two \(r\)-read corrections. In the \(b^2\) term the second raw row removes the \(r\)-part of the third, so the \(r\)-cap is 12. With just the first correction the same cancellation gives \(6+1+1+j+3\le12\); with just the second it is \(6+1+4+1=12\). With both, the evaluation and primitive rows at \(r\) have wedge degree at most six: their \(i,k\) minor is \(r^{i+k+1}((k+1)^{-1}-(i+1)^{-1})\). This term has cap \(2+1+j+6+1\le11\). Thus the padded \(H_j=\operatorname{Res}_e(G,F_j)\) with pads \(2,3\) has \(s,r\)-caps \(19,36\); the padded \(L_j=\operatorname{Res}_s(A,H_j)\) with pads \(4,19\) has \(r\)-cap \(182\). The determinants remain necessary at degree drops.
+
+At the same simple sealed residue place 1019 the two \(L_j\) attain that cap, with leaders \(438,770\). Let \(\chi=K_3(r,X)\) be the ordinary degree-three moment reproducing kernel, and \(c=b-\chi(r)\). The replay checks the moment-matrix inverse, full degree-six \(b,c\), squarefreeness, coprimality, quartic leaders and needed reads. The residue gcd has degree 96 and is the monic form of \(b^{10}c^6\). The following local factors make the identity exact.
+
+* **Forbidden own read \(b=0\).** At each simple old root \(r_0\) take the four simple \(s\)-branches of \(A=0\). On the diagonal branch \(s=r_0\) at the centre, \(s-r=O(r-r_0)\). The first row of (1) has order at least one. Adding \(\alpha\mu_s\) to the second writes it as \(bM_e(\mu K)+\alpha(\mu_s-\mu_r)(K)\), also of order at least one. Thus \(F_j\) has coefficientwise order at least two along that branch, for all \(e\). The padded inner determinant is homogeneous of degree two in \(F_j\), contributing at least four. On each of the three other \(s\)-branches, at the centre \(R_r\) is divisible by \(Q\). Its quotient satisfies the three rows giving \(G(e=r_0)=0\) by the five defining moments of \(R_r\). The replay checks \(G_e(e=r)\ne0\) on each such branch. Along the simple finite \(e\)-branch, \(\alpha,b\) both have order at least one, so both first rows of (1) have order at least one and \(F_j\) has order at least two. These three contributions add six, giving \(b^{10}\). No \(e\)-leading coefficient of \(G\) is needed on the diagonal. For a selected simple finite root off-diagonal, dividing by its monic linear factor exhibits the contribution and leaves an integral padded factor.
+
+* **Reproducing-kernel value \(c=0\).** As in the both-distinguished theorem, \(R_r-\chi\) is orthogonal to \(\mathcal P_2\) and vanishes at \(r\). The null space of those three moments on \(\mathcal P_4\) has dimension two, and \(V_r(r)\ne0\) as checked in the shared model. The polynomials there also vanishing at \(r\) form the line of \((X-r)\chi\). Hence \(R_r=\chi[1+\beta(X-r)]\) with \(\beta=[X^4]R_r/[X^3]\chi\ne0\). Define \(M^r=\mathcal M-b^{-1}\operatorname{ev}_r\). It annihilates \(\chi\mathcal P_3\), since \(b=\chi(r)\). Division by \(\chi\) and interpolation of the quadratic remainder make \(M^r\) a three-node rule exact through degree six. Its nodes, the three simple roots of \(\chi\), and the extra linear \(s\)-root are distinct as checked at the residue place.
+
+  When \(s\) is one of those three nodes, take either other node as \(e\). The first two rows of \(G\) use \(M^r\), since \(Q(r)=0\), and are supported on the same remaining node, so \(G=0\). The checked quadratic leader and distinctness make these two \(e\)-roots simple. In (1) the second row divided by \(b\) is \(M^r((X-e)\mu K)\) and the third is \(M^r((X-e)(X-r)\mu K)\). Both belong to the span of the two \(\mu\)-reads at \(s\) and the remaining node, so with \(\mu_s\) they are dependent. Thus each inner norm contributes at least two along each of the three simple \(\chi\)-branches of \(s\), giving \(c^6\).
+
+The old \(A\) leaders are nonzero at these centres, since their reductions are units. Formal root lifting and the padded products therefore give the stated divisibilities, with nonnegative contributions from all other roots. The full old leading degrees at the sealed place make every root of the monic characteristic-zero gcd integral, hence its coefficients integral as well. Its degree cannot exceed the residue gcd degree. Therefore \(b^{10}c^6\) exhausts the exact gcd.
+
+#### The actual fourth read
+
+Because \(b\ne0\) physically, \(c=0\) exactly. The extra linear root \(s=r-\beta^{-1}\) is inadmissible: in each conductor residue field at least one actual inner norm \(H_j\) is nonzero there, with unit denominators and no coincident reduction. Hence \(\chi(s)=0\) exactly. For every polynomial \(P\) of degree at most three, \(\nu(\chi P)=0\): the terminal signed correction cancels reproduction at \(r\) and the \(s\)-correction is zero. Consequently all three earlier outside means of \(F(\chi)\) vanish by the signed formula. The actual fourth equation at \(s\) forces \(\mu_s(\chi)=J\chi(s)=0\). But \(\chi,J\chi\) have gcd one in all five conductor residue fields, and the cubic leader is a unit, so there is no actual common root.
+
+No choice of the location of \(1\) was used for this fourth placement. No unrestricted stage-count gain is claimed.
+
+### The same paid quotient handles the other two placements
+
+The distinguished label \(s\) cannot be first, and if it is third it cannot be zero. In the latter case \(\mu_0=-\operatorname{ev}_0\); its values on \(Q,XQ\) are zero, which forces both coefficients of the first two outside reads to vanish, contrary to this nonzero row. If \(s\) is second, \(\mu_sQ\ne0\) for the same first-read reason, so again \(s\ne0\).
+
+In the following quotient write \([U]\) for a cubic row modulo the span of \(\mu_s,\operatorname{ev}_s\). Let \(G_0=\nu_e(\mu K), G_1=\nu_e(X\mu K)\). The terms containing the unknown \(\sigma_s\) disappear in this quotient.
+
+* **Actual third \(s\): \(y,z,s,w,e,r\).** The span of the two outside reads \(y,z\) contains \(\mu_s\); its quotient dimension is at most one. From the second comparison, \([G_1-wG_0]\) is in that line; the fourth comparison similarly gives \([G_1-zG_0]\), because its only additional distinguished read is \(\operatorname{ev}_s\). Thus \([G_0],[G_1]\) are in that line. Also the row \(\nu_e((X-s)(X-w)K)\) is in the first-two span, since their numerator factors without \(X-e\) share \(X-w\).
+
+* **Actual second \(s\): \(y,s,w,v,e,r\).** The first read is proportional to \(\mu_s\), so it is zero in the quotient. The third comparison then gives \([G_1-vG_0]=0\). The fourth gives \([G_1-wG_0]\) in the line generated by the actual third outside read. By \(v\ne w\), \([G_0]\) and \([G_1]\) lie in that line.
+
+Therefore a shared necessary old determinant in both placements is
+\[
+ D=\frac1{s^2}\det\begin{pmatrix}
+ bM_e(\mu K)-\alpha\mu_r(K)\\ M_e((X-r)\mu K)\\
+ \mu_s(K)\\K(s)
+ \end{pmatrix}=0,\qquad K=1,X,X^2,X^3 .
+ \tag{2}
+\]
+The last two rows have wedge coefficients proportional to \(s^{i+k+1}\) for \(i<k\), giving the exact \(s^2\) factor; the physical \(s\ne0\) was just proved. Thus \(D\) has \(e,s,r\)-caps \(2,4,6\). For \(r\) the \(b\)-term removes the \(rM_e(\mu K)\) part of the second row, and the \(\alpha\mu_r\) term has degree at most \(1+4+1=6\). The inner norm \(H=\operatorname{Res}_e(G,D)\) has \(s,r\)-caps \(14,20\), and the outer \(L=\operatorname{Res}_s(A,H)\) has full old degree 108 with leading residue \(530\).
+
+The same characteristic-zero local proof gives exactly the needed divisor \(b^5 c^6\) of \(L\). The \(s^2\) division is a unit at all local centres: \(A(r,0)\) is coprime to \(b c\) at the sealed place. At \(b=0\) on the diagonal the first row after adding \(\alpha\mu_s\) is of order one, contributing at least two by homogeneity of the inner norm. The other three branches \(e=r_0\) contribute at least one each. At \(c=0\), the same two primitive rows on the two remaining \(\chi\)-node reads give order one at each of the six centres, as in (1). Thus the exact quotient \(L/(b^5c^6)\) has degree 42 and its residue factors have degrees \(1,7,34\), with unit leaders and disjoint from the two named old factors.
+
+If the actual \(c=0\), the extra linear \(s\)-root fails the actual inner norm \(H\) on each conductor residue field, so \(\chi(s)=0\). In either actual chronology the preceding outside reads of \(\chi\) vanish by \(\nu(\chi\mathcal P_3)=0\), and no other distinguished read precedes \(s\). Thus the actual distinguished row again requires \(J\chi(s)=0\), contradicting the same gcd-one check. The actual \(b=0\) is still forbidden by the terminal own read.
+
+On each of the three remaining regular fields, \(A(r,\cdot)\) has its full quartic leading coefficient and has a linear gcd with \(H(r,\cdot)\). Thus the actual \(s\) is integral and its residue is known. Then \(G,D\) have their quadratic leading coefficients in \(e\) and linear gcd. This earns a known finite \(e\)-residue. These are unit-leader arguments, not an assumption that an uncomputed clock reduces finitely.
+
+#### The actual third placement
+
+For third \(s\), put \(W_2=(X-e)(X-w)\), \(A_i=\mathcal M(X^iQW_2)\), \(\Delta=A_1^2-A_0A_2\), and use the previously established actual third calibration with \(\Theta_r\delta_r+L_r\Delta=0\). Here we divide its known evaluations by \(s^2\), so let \(f_0=s(2r-s)/12,\ f_1=(3r-s)/6\) and \(\Theta=f_0(rA_0-A_1)+f_1(A_2-rA_1)\). Substitution of the terminal read \(\sigma_r=1/b\), followed by exactly the earlier cancellation of the nonzero early hull value \((r-y)(r-z)\), gives the polynomial
+\[
+ C(w)=b(f_0 A_0^2-f_1 A_0A_1-\Delta/2)
+     +\Theta\,\bigl[b\mathcal M((X-s)W_2)-(r-s)W_2(r)\bigr]=0 .
+\]
+The sign of \(-\Delta/2\) is \(\mu_s(X-s)/s^2=-1/2\). The same actual first-two span also makes the determinant whose first row is
+\[
+ bM_e((X-s)(X-w)K)-\alpha(r-s)(r-w)K(r)
+\]
+and whose other three rows are the first, third and fourth rows of (2) vanish. This is because the first row and the first row of (2) are collinear modulo \(\mu_s,\operatorname{ev}_s\). The determinant is affine in \(w\). In every regular residue field \(C\) attains its degree-two cap and has gcd one with this affine row. In particular \(w\) must be integral at the extended place and no common residue remains, including a possible repeated quadratic root.
+
+#### The actual second placement
+
+The exact second read on \(Q,XQ\) gives \(y=s(2r-s)/(2(3r-s))\). The quotient equation \([G_1-vG_0]=0\) from the actual third is evaluated on a polynomial annihilated by both \(\mu_s,\operatorname{ev}_s\). The two choices \((X-s)(X-s/3)\), \(X(X-s)(X-s/2)\) furnish such polynomials identically. At least one of the scaled \(G_0\) values is a unit in each residue field; this gives \(v\) by the actual \(G_1/G_0\) ratio. The live hull moment fixes \(w\) by division by the nonzero \(D_w=\mathcal M(Q(X-e)(X-y)(X-v))\), also a residue unit. The checks certify both true rational reconstructions and \((y-1)(w-1)(v-1)\ne0\) in every field. But \(1\) is a live outside group and neither endpoint is \(1\), so one of these three actual outside clocks must be \(1\). This contradiction uses the support-at-one chart precisely here.
+
+Thus every placement of \(s\) is impossible for distinguished terminal \(r\) and outside penultimate. The earlier literal \(\tau=1\) result supplies that endpoint separately. The opposite endpoint orientation, terminal outside and penultimate distinguished with \(T,\tau\ne1\), remains open, as do the zero-mean and other-head cases.
+
+Run the [shared endpoint-rank replay](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with `--support-one-distinguished-terminal-all-slots`. It uses the existing sealed-field provider and leaves all prior modes unchanged.

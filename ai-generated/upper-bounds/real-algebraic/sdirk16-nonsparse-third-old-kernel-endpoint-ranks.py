@@ -1017,12 +1017,193 @@ def support_one_both_endpoints_outside():
                   "both infinity gcds 0.",flush=True)
 
 
+
+def support_one_dist_terminal_span(third=False):
+    P,e,s,r=ring("e,s,r",GF(p))
+    f=ResidueRows(P)
+    z,o=P.zero,P.one
+    Qe=f.hull(r,s,e)
+    G=short_det([[f.M(Qe,i+j)for j in range(3)]for i in range(2)]
+                +[f.delta(f.hull(r,s),r)],z)
+    R=f.rt(r)
+    A,b=f.ev(R,s),f.ev(R,r)
+    assert (G.degree(e),G.degree(s),G.degree(r))==(2,3,4)
+    assert (A.degree(s),A.degree(r))==(4,2)
+    K=[f.mu([z]*i+[o])for i in range(4)]
+    D=[b*f.M(f.mul(f.hull(e),U))-(r-e)*f.ev(U,r)for U in K]
+    W=[f.M(f.mul(f.hull(e,r),U))for U in K]
+    Ys=[f.ev(U,s)for U in K]
+    H=[]
+    if third:
+        F=short_det([D,W,Ys,[s**i for i in range(4)]],z).exquo(s**2)
+        assert (F.degree(e),F.degree(s),F.degree(r))==(2,4,6)
+        H=[G.resultant(F)]
+        expected_inner,expected_outer=(14,20),[(108,530)]
+    else:
+        for j in range(2):
+            E=[b*f.M(f.hull(s,e),i+j)-(r-e)*(r-s)*r**(i+j)for i in range(4)]
+            F=short_det([E,D,W,Ys],z)
+            assert (F.degree(e),F.degree(s),F.degree(r))==(3,5,12)
+            H.append(G.resultant(F))
+        expected_inner,expected_outer=(19,36),[(182,438),(182,770)]
+    assert all((U.degree(0),U.degree(1))==expected_inner for U in H)
+    As=A.drop(e)
+    outer=[old_projection(As.resultant(U))for U in H]
+    assert [(F.degree(),int(F.LC())%p)for F in outer]==expected_outer
+    # Same degree-three reproducing kernel as in the both-distinguished proof.
+    M4=[[mom[i+j]for j in range(4)]for i in range(4)]
+    inv=inv0(short_det(M4,0))
+    C=[[(-1)**(i+j)*inv*short_det([[M4[k][l]for l in range(4)if l!=i]
+                                  for k in range(4)if k!=j],0)%p for j in range(4)]for i in range(4)]
+    assert all(sum(M4[i][k]*C[k][j]for k in range(4))%p==(i==j)
+               for i in range(4)for j in range(4))
+    chi=sum((r**i*s**j*C[i][j]for i in range(4)for j in range(4)),z)
+    B,c=[old_projection(V)for V in (b,b-chi.compose(s,r))]
+    V=f.ev([o*u+r*v for u,v in zip(*VB)],r)
+    assert B.degree()==c.degree()==6 and B.gcd(c).degree()==0
+    assert B.gcd(B.diff()).degree()==c.gcd(c.diff()).degree()==0
+    assert (B*c).gcd(old_projection(R[-1]*V)).degree()==0
+    if third:
+        # s² is an actual physical unit in this chronology and nonzero at
+        # every local factor centre by the checked constant coefficient.
+        assert (B*c).gcd(old_projection(R[0])).degree()==0
+        tail=outer[0].exquo(B**5*c**6)
+        assert tail.degree()==42 and tail.gcd(B*c).degree()==0
+    else:
+        assert outer[0].gcd(outer[1]).monic()==(B**10*c**6).monic()
+    G1=G.diff(e).compose(e,r)
+    Gr=G.compose(e,r)
+    counts=[]
+    for diagonal,Z in ((True,B),(False,c)):
+        degrees=[]
+        for U,k in Z.factor_list()[1]:
+            assert k==1 and U.is_irreducible
+            K=Ext(U.monic()); rr=K.generator
+            def at(F,h=0):
+                return [sum((K.convert(int(v))*rr**l for (q,i,l),v in F.items()if q==h and i==j),K.zero)
+                        for j in range(F.degree(s)+1)]
+            def ev(L,x):
+                return sum((v*x**i for i,v in enumerate(L)),K.zero)
+            def diff(L):
+                return [K.convert(i)*v for i,v in enumerate(L)if i]
+            A0=at(A)
+            assert len(A0)==5 and A0[-1] and len(univ_gcd(A0,diff(A0)))==1
+            if diagonal:
+                assert not ev(A0,rr)
+                # Synthetic division by the exact diagonal linear factor.
+                S=[A0[-1]]
+                for v in A0[-2:0:-1]:
+                    S.insert(0,v+rr*S[0])
+                assert len(univ_gcd(S,at(G1)))==1 and len(univ_gcd(S,at(Gr)))==4
+            else:
+                X=at(chi)
+                assert len(X)==4 and X[-1] and ev(X,rr)
+                JX=[K.zero]+[K.convert(inv0(i+1))*v for i,v in enumerate(X)]
+                assert len(univ_gcd(X,JX))==1
+                assert len(univ_gcd(X,at(G,2)))==1
+                extra=rr-X[-1]/A0[-1]
+                assert not ev(A0,extra)
+                assert ev(X,extra)
+                vals=[ev(at(P.from_dict({(0,*t):v for t,v in U0.items()})),extra)for U0 in H]
+                assert any(vals)
+            degrees.append(U.degree())
+        counts.append(degrees)
+    assert counts==[[1,2,3],[1,1,1,1,2]]
+    if not third:
+        print("Paid first-old kernel, distinguished terminal and distinguished fourth live:",
+              "182/182, gcd96=b^10 c^6; three diagonal and five conductor fields;",
+              "extra s roots and actual fourth primitive cut.",flush=True)
+        return
+    deg=[]
+    for T,k in tail.factor_list()[1]:
+        assert k==1 and T.is_irreducible
+        K=Ext(T.monic())
+        rr=K.generator
+        def at_s(F):
+            return [sum((K.convert(int(v))*rr**l for (i,l),v in F.items()if i==j),K.zero)
+                    for j in range(F.degree(0)+1)]
+        A0=at_s(As)
+        assert A0[-1]
+        S=univ_gcd(A0,at_s(H[0]))
+        assert len(S)==2
+        ss=-S[0]
+        def at_e(F):
+            return [sum((K.convert(int(v))*rr**l*ss**i for (q,i,l),v in F.items()if q==j),K.zero)
+                    for j in range(F.degree(e)+1)]
+        g0,d0=at_e(G),at_e(F)
+        assert g0[-1] and d0[-1]
+        E=univ_gcd(g0,d0)
+        assert len(E)==2
+        support_one_dist_terminal_actual_third(K,rr,ss,-E[0])
+        support_one_dist_terminal_actual_second(K,rr,ss,-E[0])
+        deg.append(T.degree())
+    assert deg==[1,7,34]
+    print("Paid first-old kernel, distinguished terminal and distinguished third live:",
+          "108, exact b^5 c^6 deflation; regular fibres 1/7/34;",
+          "three common-w gcd0, three literal-one exclusions and five conductor cuts.",flush=True)
+
+
+def support_one_dist_terminal_actual_third(K,rr,ss,ee):
+    P,w=ring("w",K)
+    f=ResidueRows(P)
+    z,o=P.zero,P.one
+    r,s,e=(o*x for x in (rr,ss,ee))
+    b=f.ev(f.rt(r),r)
+    assert b and s and (r-s)*(e-r)*(e-s)
+    Q=f.hull(r,s)
+    W=f.hull(e,w)
+    QW=f.mul(Q,W)
+    A0,A1,A2=[f.M(QW,j)for j in range(3)]
+    f0,f1=s*(2*r-s)*inv0(12),(3*r-s)*inv0(6)
+    th=f0*(r*A0-A1)+f1*(A2-r*A1)
+    C=b*(f0*A0*A0-f1*A0*A1-(A1*A1-A0*A2)*inv0(2))
+    C+=(b*f.M(f.mul(f.hull(s),W))-(r-s)*f.ev(W,r))*th
+    M=[f.mu([z]*i+[o])for i in range(4)]
+    alpha=r-e
+    H=[b*f.M(f.hull(s,e),i+1)-alpha*(r-s)*r**(i+1)
+       -w*(b*f.M(f.hull(s,e),i)-alpha*(r-s)*r**i)for i in range(4)]
+    D=[b*f.M(f.mul(f.hull(e),V))-alpha*f.ev(V,r)for V in M]
+    E=short_det([H,D,[f.ev(V,s)for V in M],[s**i for i in range(4)]],z)
+    assert C.degree()==2 and E.degree()==1 and length_gcd(C,E,K)==0
+
+
+def support_one_dist_terminal_actual_second(K,rr,ss,ee):
+    P,unused=ring("v",K)
+    f=ResidueRows(P)
+    o=P.one
+    r,s,e=(o*x for x in (rr,ss,ee))
+    b=f.ev(f.rt(r),r)
+    def inv(U):
+        assert U and U.degree()==0
+        return U.LC.inverse()
+    y=s*(2*r-s)*inv(2*(3*r-s))
+    for H in (f.hull(s,s*inv0(3)),f.hull(P.zero,s,s*inv0(2))):
+        rho=f.mu(H)
+        assert not f.ev(H,s) and not f.ev(rho,s)
+        d=b*f.M(f.mul(f.hull(e),rho))-(r-e)*f.ev(rho,r)
+        if d:
+            n=b*f.M(f.mul(f.hull(e),rho),1)-(r-e)*r*f.ev(rho,r)
+            v=n*inv(d)
+            break
+    else:
+        assert False,"no paid fourth-clock pivot"
+    V=f.hull(r,s,e,y,v)
+    w=f.M(V,1)*inv(f.M(V))
+    assert (y-o)*(v-o)*(w-o)
+
+
+
+def support_one_distinguished_terminal_all_slots():
+    support_one_dist_terminal_span(True)
+    support_one_dist_terminal_span(False)
 if __name__=="__main__":
     assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",),
                                ("--ratio-free-one-outside-fourth",),("--support-one-terminal-one",),
                                ("--support-one-penultimate-one",),("--support-one-fourth-both-distinguished",),
-                               ("--ratio-free-both-all-slots",),("--support-one-both-endpoints-outside",))
-    if "--support-one-both-endpoints-outside" in argv:
+                               ("--ratio-free-both-all-slots",),("--support-one-both-endpoints-outside",),("--support-one-distinguished-terminal-all-slots",))
+    if "--support-one-distinguished-terminal-all-slots" in argv:
+        support_one_distinguished_terminal_all_slots()
+    elif "--support-one-both-endpoints-outside" in argv:
         support_one_both_endpoints_outside()
     elif "--ratio-free-both-all-slots" in argv:
         ratio_free_both_all_slots()

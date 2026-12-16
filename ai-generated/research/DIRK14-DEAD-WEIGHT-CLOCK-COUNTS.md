@@ -9082,7 +9082,7 @@ unit has numerical \(Y=0\), not the literal origin. The [leading-clock
 lemma](DIRK14-CLOCK-SEED-RANK-AND-ACTUAL-SHARED-TUPLES.md#1-a-general-leading-two-seed-clock-lemma)
 gives two initial true proper seeds at distinct labels. The actual
 normalized row \(\beta=N_{r,:}/g_r\) integrates degree five and kills true
-pures through five. For \(P_S=\prod_S(X-x), H_r=(X-r)XP_S\), its seeded
+pures through five. For \(P_S=\prod_S(X-x), H=XP_S,\ H_r=(X-r)H\), its seeded
 pools are the six-node cardinals \(\omega_x\). The actual \(\mathfrak
 w=\beta N-\beta(rI-Y)\) kills pures through four; its five scalar tests
 give pools \(\kappa/H_r'\), \(\kappa=\omega_r^2H_r'(r)\) by the real last
@@ -9107,12 +9107,12 @@ clock-invariant. Thus \(W=\langle z,Xz\rangle\) and sixth geometry is
 zero proper read, so all \(A+Bx\ne0\). Interpolate \(f|_S=z,\ f(0)=0\) in
 degree at most four. Correcting a fifth representative by the two true axes
 lifts the entire scalar input \(f(Y)g\), so \(Jf(Y)g\) is sixth as well.
-For \(G=JH,Jf\), the cofactor test is \(\sum_S\omega_xG(x)/(A+Bx)=0\). The
-cleared homogeneous cubic/quartic resultant fails in all 30 roles,
-including infinity. If the axes are fourth, the first two clean seeded
-labels \(x,y\) give rank two: \(p=X(X-x)(X-y),Xp\) match their marked
-inputs on those axes, and the true \(Jp,J(Xp)\) two-read determinant is
-nonzero in all 60 roles. This works for seed-zero axes.
+For \(G=JH,Jf\), the cofactor test is \(\sum_S\omega_xG(x)/(A+Bx)=0\).
+The [ramified check below](#the-four-proper-ramified-checks) rules out
+both homogeneous equations. If the axes are fourth, the first two clean
+seeded labels \(x,y\) give rank two: \(p=X(X-x)(X-y),Xp\) match the
+axes, and the true \(Jp,J(Xp)\) two-read determinant is nonzero, also
+for seed-zero axes.
 
 **No late unit.** The proper cubic pools are \(\Gamma/P_S'(x)\) by the
 three paid moments. For \(\Gamma\ne0\) and at most one active raw clock,
@@ -9127,7 +9127,7 @@ by the active raw/seeded pairs. The fifth \((Y-t)(Y-q)d/\Gamma\) has scalar
 prefix \(f\) supported at the two unpaired clocks \(x,y\) with values
 \(1/(\omega_x(x-y)),1/(\omega_y(y-x))\). Its true sixth primitive
 correction has scalar profile \(Jf\), which would be proportional to \(JH\)
-at the paired clocks. All 180 crosses fail.
+at the paired clocks, contrary to the nonzero primitive cross below.
 
 Thus the pools are zero. No extra contradicts the first cubic. On each
 active block both rows kill the cubic (separate two blocks by \(\mathfrak
@@ -9136,7 +9136,7 @@ head, preserving the word bank and its seed. The measured seed stays
 nonzero: if the earlier head was seeded, its raw mate cube must be nonzero
 by the original zero cubic pool and nonzero scalar pool; if earlier raw,
 the later seed stays nonzero. With one copy the trace \(V_r\) and the
-first-two actual fourth \(Jp\) contradict the 60-role cross test. Two
+first-two actual fourth \(Jp\) contradict the scalar cross below. Two
 distinct active pairs have true fourth axes \(d,Yd\), so the two-axis test
 applies.
 
@@ -9174,8 +9174,7 @@ create any word, contradicting full \(E_{11}^-\). For \(t=0,z_{\rm
 spare}\ne0\), raw-zero sixths instead are \((Yz)\mathcal P_2\). The genuine
 fifths \(Yz,Y^2z\) give the same affine cofactor numerator for \(Yz\).
 Correcting its scalar interpolant only by \(d\) pays its \(Jf\). Both
-\(JH,Jf\) belong to this raw-zero sixth geometry, so the same binary
-resultant fails.
+\(JH,Jf\) belong to this raw-zero sixth geometry, so the same binary test fails.
 
 **Late-unit rank and the single-copy cut.** If no proper raw cube is
 active, at least one unit cube is active: otherwise the shared affine trace
@@ -9183,7 +9182,7 @@ makes \(d=0\). Then \(Yd\) is true fourth, raw-zero, and scalar on the
 strict prefix with \(f\propto V_r\) by the shared quadratic trace. More
 generally for any such fourth with \(\deg f\le4\), \(f,Xf,X^2f,Jf\) are
 actual raw-zero sixths (advance and subtract the true \(\Delta f\)). Here
-their four proper reads are independent in all 30 roles, so the raw sixth
+their four proper reads are independent by the ramified check, so the raw sixth
 restriction is at most the line of \(d\). Two late sites would leave a
 sixth-clean one: either its cube is zero or two active unit cubes can be
 cleared at the later one by a causal same-clock shear. At a zero-seed
@@ -9195,7 +9194,7 @@ If a proper copy \(t\) is active and the unit silent, the proper cubic
 pools are again \(\Gamma/P_S'\). When \(\Gamma\ne0\), use the raw-zero
 fourth \((Y-t)d\): its scalar profile has \(f(0)=f(t)=0\) and values
 \(\Gamma/(\omega_xP_{S\setminus\{t\}}'(x))\) elsewhere. Its first three
-shifts have rank three off \(t\); \(Jf(t)\ne0\) in all 120 roles. The same
+shifts have rank three off \(t\), and \(Jf(t)\ne0\) by the check below. The same
 sixth-rank contradiction rules this out. Its zero-pool alternative was
 proved above.
 
@@ -9219,11 +9218,86 @@ Finally with both mixed raw cubes active but **all** actual cubic pools
 concentration; the unit axis already has zero seed. The shared two-axis
 test excludes this.
 
-The [same exact replay](dirk14-external-clock-replay.py) has mode
-`--reverse-unit`, using the split monic role lift of §13. Thus a remaining
+The [exact replay](dirk14-external-clock-replay.py) retains the single-unit
+chronology in mode `--reverse-unit`, using the split monic role lift of §13. Thus a remaining
 unit case has two late dead, so \(i_b=13,\ i_a=11\), with one middle stage.
 The late sites are one unit and one proper, both with nonzero actual
 reflected cubics and a nonzero actual reflected cubic pool vector.
+
+#### The four-proper ramified checks
+
+Write \(P=P_S,\ H=XP,\ K=(X-r)H,\ c_*=1/2\), and \(Jf(t)=\int_0^t f\).
+In the valuation ring \(\mathcal O\) at a place over five take \(\pi^6=5\) and write \(x_*=(x-c_*)/\pi\).
+The identity
+\[
+ D_6(c_*+X)=429X^6-495X^4/4+135X^2/16-5/64
+\]
+makes \(D_6(c_*+\pi T)/(429\cdot5)\) monic integral with residue \(T^6-1\).
+The six proper roots reduce to \(h=\bar c_*\ne0\), and their six \(x_*\) have distinct residues in \(\mu_6\).
+Put \(U(T)=5\int_0^r(K(X)-K(T))/(X-T)\,dX\) and \(A=5JH\).
+Their residues are \(h^5T,hT^5\): only the coefficient of \(X^4\) in either integrand survives,
+and \(-r-\sum S\) reduces to \(0\), \(-\sum S\) to \(h\).
+Thus \(U(x)=5\omega_xK'(x)\) is a unit at each proper cardinal, and \(JH(x)\ne0\) there.
+
+For an integral polynomial \(G\) of degree at most five, put \(B=5JG\).
+The primitive difference at \(t_0=c_*+\pi a_0\) is
+\[
+ (A(t_0)B(t)-B(t_0)A(t))/5=\int_{t_0}^t R,\qquad R=A(t_0)G-B(t_0)H .
+\]
+Here \([X^4]R\in5\mathcal O\), as both terms reduce to the same product modulo \(5\mathcal O\).
+If \(\widehat R(T)=R(c_*+\pi T)/\pi^j\) is integral with \(0\le j\le3\),
+\((A(t_0)B(t)-B(t_0)A(t))/(5\pi^{j+1})\) reduces to \(\int_{\bar a_0}^{T}\overline{\widehat R}\).
+Indeed the single nonunit integration divisor \(5\) is on the \(T^4\) term:
+its unscaled coefficient lies in \(5\pi^4\mathcal O\) even after translation.
+
+**Two-axis cofactor.** A common projective root may be taken algebraic. Write \(L(X)=A_1+B_1X\) for its
+linear denominator, and scale so \(\ell(T)=L(c_*+\pi T)\) is primitive integral.
+Let \(d=\bar r_*\) and \(Q=\prod_{x\in S}(T-\bar x_*)\). The scaled weights \(5\pi^4\omega_x\)
+reduce to \(h^5/[(\bar x_*-d)Q'(\bar x_*)]\).
+After multiplying the first homogeneous equation by \(25\pi^4\), a reduced denominator
+zero at one of the four measured roots gives exactly one nonzero term. A constant
+reduced denominator gives a nonzero multiple of \(-1/Q(d)\).
+Otherwise let \(s\) be its finite residue root, outside those four roots; the first equation,
+after legitimate division by the denominator values, gives \(F(1)=0\), where
+\[
+                      F(M)=\sum_{Q(a)=0}\frac{M(a)}{(a-d)(a-s)Q'(a)} .
+\]
+The simultaneous scalar interpolant has \(f(0)=0,\ f(x)=L(x)/(\omega_xP'(x))\).
+Use \(G=\pi f/5\): \(G/X\) is the remainder of \(\pi(X-r)L/U\) modulo \(P\), so
+it is integral (\(\pi L\) is integral and \(U\) is a unit in the monic quotient).
+The distinct scaled nodes give \(G(c_*+\pi T)/\pi^2\) integral with residue
+\(h(T-d)\bar\ell(T)/\bar U(h)\) by interpolation; \(H(c_*+\pi T)\) is divisible by \(\pi^4\).
+With \(B=\pi Jf,\ t_0=c_*,j=2\), the primitive difference now gives from the two
+actual equations \(F(M)=0\) for \(M(T)=\int_0^T(v-d)(v-s)\,dv\).
+If \(s\ne d\), partial fractions in the two tests give \(Q(d)=Q(s)\), then \(M(d)=M(s)\);
+the affine polynomial part of the second test has zero top divided difference.
+But \(M(s)-M(d)=-(s-d)^3/6\ne0\). If \(s=d\), the first test requires \(Q'(d)=0\),
+whereas \(Q'(d)/Q(d)=5/(2d)-1/(d-e)=-1/(d-e)\) for the omitted proper residue \(e\).
+This covers all projective denominators, including reduction at a marked clock or infinity.
+
+**Other scalar checks.**
+* For the two paired labels \(u,v\), take the stated \(f\) and set \(G=f/5=X(X-u)(X-v)q\);
+  the affine \(q\) interpolates \((X-r)/U\) on the other two labels. This is integral by
+  remainder modulo the monic two-node hull; scaled interpolation gives \(G(c_*+\pi T)/\pi^3\) with residue
+  \(h(T-\bar u_*)(T-\bar v_*)(T-d)/\bar U(h)\). At \(t_0=u,j=3\) the primitive difference
+  gives the \(JH,Jf\) cross divided by \(\pi^4\), with residue a unit times
+  \(-(\bar v_*-\bar u_*)^3(\bar u_*+\bar v_*-2d)/12\).
+  There is no distinct midpoint in \(\mu_6\): \(a+b=2d\) gives \(a^{-1}+b^{-1}=2/d\) by
+  Frobenius, hence \(ab=d^2\) and \(a=b=d\).
+* \(Jp(x)=x^3(2y-x)/12\) for \(p=X(X-x)(X-y)\) is nonzero by the residue (also swap \(x,y\)).
+  Its cross with \(V_r\), divided by \(y-x\), has all-equal specialization \(h^7/12\)
+  by \(V_r(r)=0,V_r'(r)=r^3\). The \(Jp,J(Xp)\) two-read determinant is
+  \(-x^3y^3(y-x)^3/120\) exactly.
+* \(V_r\) is nonzero on \(S\), and \(JV_r/V_r=X(X-r)(2X-r)/(2Q_2)\) has cubic
+  remainder modulo \(P\) with leading residue \(1/h^2\), because \(Q_2\) reduces to \(h^2\).
+  This proves independence of \(V_r,XV_r,X^2V_r,JV_r\) there.
+* In the masked late primitive test, \(G=f/(5\Gamma)=X(X-t)q\), where \(q\) is the degree-two remainder of
+  \((X-r)/U\) on \(S\setminus\{t\}\). Its residue is the expansion of
+  \((X-h)/(h^5 X)\) modulo \((X-h)^3\), with leading coefficient \(-1/h^7\).
+  Hence \(Jf(t)/\Gamma=5JG(t)\) reduces to \(-1/h^2\).
+
+These scalar proofs replace only the fixed `proper` and `late` groups of
+the [historical split replay](https://github.com/dzhang314/RKResearch/blob/f63153bd39e7c0ce35a5aecd7bac2afdee48e064/ai-generated/research/dirk14-external-clock-replay.py).
 
 ### 17.6. The last mixed pair at the dead unit
 

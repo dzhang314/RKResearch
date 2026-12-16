@@ -307,8 +307,8 @@ def binary_resultant(F,G,det):
 
 
 def check_reverse_unit(p,R):
-    """Adjacency and actual reverse suffix guards with one exterior unit."""
-    inv,hull,ev,card,intat,det,_,_=helpers(p,R)
+    """Adjacency and single-copy chronology; fixed geometry is proved in §17.5."""
+    inv,hull,ev,card,intat,_,_,_=helpers(p,R)
 
     def J(P):
         return [0]+[c*inv(j+1)%p for j,c in enumerate(P)]
@@ -319,9 +319,7 @@ def check_reverse_unit(p,R):
     def solve(P,M):
         return {y:sum(a*b for a,b in zip(card(P,y),M))*inv(y)%p for y in P}
 
-    labels={
-        "retap":6, "proper":5, "late":3, "sole":4,
-    }
+    labels={"retap":6, "sole":4}
     values={tag:[[] for _ in range(n)] for tag,n in labels.items()}
 
     def record(tag,k,v):
@@ -334,10 +332,7 @@ def check_reverse_unit(p,R):
     assert all(G.values())
     for r,s in permutations(R,2):
         S=[x for x in R if x not in (r,s)]
-        T=[0,*S]
-        W={x:intat(card([*T,r],x),r) for x in [r,*S]}
-        assert all(W.values())
-        H=hull(T)
+        H=hull([0,*S])
         q,I=J(H),J(J(H))
 
         # Actual exterior retap: its value at unit and its affine coefficient.
@@ -348,36 +343,6 @@ def check_reverse_unit(p,R):
         rho=G[r]*inv(G[s])%p
         for i,v in enumerate([fr,fs,fs-rho*fr,-r*fs+rho*s*fr,ev(I,r),ev(I,s)]):
             record("retap",i,v)
-
-        # Proper two-active rank and common binary resultant.
-        C={x:intat(H,x) for x in S}
-        assert all(C.values())
-        JP={x:{y:intat(card(T,y),x) for y in S} for x in S}
-        record("proper",0,W[r])
-        for a,b in combinations(S,2):
-            u,v=[x for x in S if x not in (a,b)]
-            F=lambda x:(JP[x][a]*inv(W[a]*(a-b))+JP[x][b]*inv(W[b]*(b-a)))%p
-            record("proper",1,C[u]*F(v)-C[v]*F(u))
-        Wp={x:W[x]*prod(x-y for y in S if y!=x)%p for x in S}
-        P3,P4=[0]*4,[0]*5
-        for x in S:
-            fac=binary_linprod([y for y in S if y!=x],p)
-            for i,c in enumerate(fac):
-                P3[i]=(P3[i]+W[x]*C[x]*c)%p
-            for j in (0,1):
-                v=W[x]*sum(y**j*JP[x][y]*inv(Wp[y]) for y in S)%p
-                for i,c in enumerate(fac):
-                    P4[i+j]=(P4[i+j]+v*c)%p
-        record("proper",4,binary_resultant(P3,P4,det))
-
-        # Four true sixth reads when an active late axis cannot be kept.
-        record("late",0,prod(W.values()))
-        f=[0,-r**3,6*r*r,-10*r,5]
-        record("late",1,det([[ev(f,x),x*ev(f,x),x*x*ev(f,x),intat(f,x)] for x in S]))
-        for t in S:
-            B=[x for x in S if x!=t]
-            Jft=sum(JP[t][x]*inv(W[x]*prod(x-y for y in B if y!=x)) for x in B)
-            record("late",2,Jft)
 
         # Sole seed-zero unit: genuine cyclic fourths and two physical orders.
         record("sole",0,intat(card([0,r,*S],0),r)-r*inv(12))
@@ -400,27 +365,14 @@ def check_reverse_unit(p,R):
                                 Jpower(3,w)+E(w)*d(w)])
                 record("sole",3,sum(q*d(x) for x,q in b.items())-Z(w)*d(w))
 
-    for r in R:
-        V=lambda x:x*(x-r)*(5*x*x-5*r*x+r*r)%p
-        for x,y in combinations([q for q in R if q!=r],2):
-            P=hull([0,x,y])
-            px,py=intat(P,x),intat(P,y)
-            assert px and py
-            record("proper",2,px*V(y)-py*V(x))
-            record("proper",3,px*intat([0]+P,y)-py*intat([0]+P,x))
     counts={tag:list(map(len,Z)) for tag,Z in values.items()}
-    assert counts=={
-        "retap":[30]*6, "proper":[30,180,60,60,30],
-        "late":[30,30,120], "sole":[30,120,360,720],
-    }
+    assert counts=={"retap":[30]*6, "sole":[30,120,360,720]}
     products={tag:[prod(z)%p for z in Z] for tag,Z in values.items()}
     expected={
         1237:{"retap":[527,527,449,440,1036,1036],
-              "proper":[1062,383,131,1090,948],
-              "late":[912,407,730], "sole":[1066,746,207,1148]},
+              "sole":[1066,746,207,1148]},
         100279:{"retap":[72177,72177,14617,83548,41952,41952],
-                "proper":[84654,39316,37402,39478,78607],
-                "late":[67471,32164,47950], "sole":[94554,28955,12257,57431]},
+                "sole":[94554,28955,12257,57431]},
     }
     assert products==expected[p],(p,products)
     print("exterior reverse unit:",p,counts,products,flush=True)

@@ -389,12 +389,14 @@ private theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis
     (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
     (large : 2≤g) (a₀ : 0<a) (ab : a≤b) (bp : b≤p) (pc : p≤c) (last : c≤d+1)
-    (width : c-1+g*g≤d+2) (tight : 3≤g ∨ c-1+g*g≤d+1) (liveWidth : g<c-p) :
+    (width : c-1+g*g≤d+2) (tight : 3≤g ∨ c-1+g*g≤d+1) :
     let T₀ := P.bandTransport.vecMulLinear
     let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let Y := C₀ ⊓ annih P.W
     rowLevel T₀ Y 0 a=rowLevel T₀ Y 0 b → rowLevel T₀ Y 0 p=rowLevel T₀ Y 0 c →
     g≤rowIngress T₀ 0 a b → g≤rowIngress T₀ 0 p c →
+    (g<c-p ∨ finrank K ((prefixPrimitive P.primitiveMatrix P.W c).ker ⊓ (prefixClock P.x P.W c).ker :
+      Submodule K (PhysicalPrefix (d+1) c → K)) < g) →
     let I := PhysicalPrefix (d+1) c
     let W := prefixErrors P.W c
     let L := (Module.finBasis K ((I → K) ⧸ W)).equivFun
@@ -418,7 +420,7 @@ private theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis
           LinearMap.range V.mulVecLin = (A.map (algebraMap K[X] (RatFunc K))).mulVecLin.ker ∧
           V.submatrix (fun i => (Fin.last t,i)) id = U.map (parameterShift (t:K)) := by
   classical
-  intro T₀ C₀ Y flat₁ flat₂ paid₁ paid₂ I W L Qm Dm Tm H h t
+  intro T₀ C₀ Y flat₁ flat₂ paid₁ paid₂ liveWidth I W L Qm Dm Tm H h t
   let bc := bp.trans pc
   let ac := ab.trans bc
   let p₀ := a₀.trans_le (ab.trans bp)
@@ -435,7 +437,7 @@ private theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis
     congrFun (sC z hz.1) ⟨i.val,i.property.1,hi.trans_le (ab.trans bp)⟩
   obtain ⟨stable,rank⟩ := P.anchored_supported_terminal_clock_kernel tri origin top anchor units
     p₀ pc last flat₂ paid₂
-  have hlt : h<g := rank liveWidth
+  have hlt : h<g := liveWidth.elim rank id
   have read := (P.weak_plateau_detection tri origin top a₀ ab (bc.trans last)
     flat₁ paid₁ le_rfl (ac.trans last)).2.2
   have vis := P.prefix_primitive_disjoint_of_head_read tri origin ac read
@@ -489,7 +491,7 @@ theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis
           V.submatrix (fun i => (Fin.last t,i)) id = U.map (parameterShift (t:K)) := by
   intro T₀ C₀ Y flat₁ flat₂ paid₁ paid₂ I W L Qm Dm Tm H h t
   exact P.anchored_supported_matrix_transfer_with_final_basis_of_width_charge anchor origin units top tri
-    (by omega) a₀ ab bp pc last width (Or.inl large) liveWidth flat₁ flat₂ paid₁ paid₂
+    (by omega) a₀ ab bp pc last width (Or.inl large) flat₁ flat₂ paid₁ paid₂ (Or.inl liveWidth)
 
 /-- The actual fully supported transfer also covers a two-error
 bank when one more physical width is available to pay the finite
@@ -531,7 +533,50 @@ theorem ResidualBand.anchored_supported_tight_matrix_transfer_with_final_basis
           V.submatrix (fun i => (Fin.last t,i)) id = U.map (parameterShift (t:K)) := by
   intro T₀ C₀ Y flat₁ flat₂ paid₁ paid₂ I W L Qm Dm Tm H h t
   exact P.anchored_supported_matrix_transfer_with_final_basis_of_width_charge anchor origin units top tri
-    large a₀ ab bp pc last (width.trans (Nat.le_succ _)) (Or.inr width) liveWidth flat₁ flat₂ paid₁ paid₂
+    large a₀ ab bp pc last (width.trans (Nat.le_succ _)) (Or.inr width) flat₁ flat₂ paid₁ paid₂ (Or.inl liveWidth)
+
+/-- The tighter entrance only needs the actual live joint-kernel
+dimension, including when a two-row terminal block has a proper
+clock but is no wider than the two-error budget. -/
+theorem ResidualBand.anchored_supported_tight_matrix_transfer_of_live_joint
+    {K : Type*} [Field K] {d g a b p c : ℕ} (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (a₀ : 0<a) (ab : a≤b) (bp : b≤p) (pc : p≤c) (last : c≤d+1)
+    (width : c-1+g*g≤d+1) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C₀ ⊓ annih P.W
+    rowLevel T₀ Y 0 a=rowLevel T₀ Y 0 b → rowLevel T₀ Y 0 p=rowLevel T₀ Y 0 c →
+    g≤rowIngress T₀ 0 a b → g≤rowIngress T₀ 0 p c →
+    finrank K ((prefixPrimitive P.primitiveMatrix P.W c).ker ⊓ (prefixClock P.x P.W c).ker :
+      Submodule K (PhysicalPrefix (d+1) c → K))<g →
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let L := (Module.finBasis K ((I → K) ⧸ W)).equivFun
+    let Q := (L.toLinearMap.comp W.mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    let H := (prefixPrimitive P.primitiveMatrix P.W c).ker ⊓ (prefixClock P.x P.W c).ker
+    let h := finrank K H
+    let t := g-h
+    ∃ J : (I → K) →ₗ[K] (Fin h → K), Function.Surjective J ∧ IsCompl J.ker H ∧
+      ∃ (r : ℕ) (U : Matrix I (Fin r) (RatFunc K)) (G : Matrix (Fin r) (Fin r) (RatFunc K)),
+        0<r ∧ Function.Injective U.mulVecLin ∧ IsUnit G ∧
+        Disjoint ((rationalRead D).ker ⊓ (rationalRead T).ker) (LinearMap.range U.mulVecLin) ∧
+        (∀ j, (fun i => U i j) ∈ rationalPencilKernel T D 0) ∧
+        (Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K)) * G =
+          T.map (algebraMap K (RatFunc K)) * U) ∧
+        ∃ V : Matrix (Fin (t+1) × I) (Fin r) (RatFunc K),
+          let A := shiftedChainPencil (t := t) (L.toLinearMap.comp W.mkQ)
+            (L.toLinearMap.comp (prefixClock P.x P.W c))
+            (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)) J
+          LinearMap.range V.mulVecLin = (A.map (algebraMap K[X] (RatFunc K))).mulVecLin.ker ∧
+          V.submatrix (fun i => (Fin.last t,i)) id = U.map (parameterShift (t:K)) := by
+  intro T₀ C₀ Y flat₁ flat₂ paid₁ paid₂ live I W L Qm Dm Tm H h t
+  exact P.anchored_supported_matrix_transfer_with_final_basis_of_width_charge anchor origin units top tri
+    large a₀ ab bp pc last (width.trans (Nat.le_succ _)) (Or.inr width) flat₁ flat₂ paid₁ paid₂ (Or.inr live)
 
 /-- The actual samples of any two fully supported, paid plateaus
 give an invertible moving transfer under the same width and live

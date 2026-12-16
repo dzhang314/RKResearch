@@ -190,3 +190,108 @@ and zero quadrature readout, giving the new unpaid bush of
 size \(p+1\). For the small targets, use the one-row tableau
 \((1/7,1)\) at order one, the two-stage seed above at order two,
 and the one-order tails thereafter.
+
+## The same upper bound over paid coefficient domains
+
+**Theorem.** Let \(p\ge1\), and let \(K\) be a field in which \(p!\) is
+invertible. Suppose \(K\) is infinite or
+\[
+                    |K|>20p(1+\lceil\sqrt p\rceil).
+\]
+There is a strict SDIRK tableau over \(K\) with literal common diagonal
+\(1\), exact ordinary rooted-tree order \(p\), and at most
+\(p^2/8+\frac13p^{3/2}+O(p)\) stages, with an absolute \(O(p)\) constant.
+The same holds for a nonzero commutative semilocal ring with \(p!\) a
+unit if each residue field satisfies the stated size condition. This
+is a written construction; the rational \(1/7\)-diagonal construction
+and the finite rational table above are unchanged.
+
+**Keep the protected schedule.** At odd target \(t=2n+1\) use \(t\)
+sites instead of \(t-1\), so ordinary Lagrange quadrature suffices. For
+\(n\ge100\) keep the \(a=n-1\) reflected pins last, now at
+\(1-(2i-1)\), \(1\le i\le a\). Their differences are units. The
+first \(n+2\) rows contain the same \(n\) designated slots for copies,
+preparations and high rows, followed by two basic unsampled rows:
+one replaces the solved site and one is new. The strict block and
+old-feed corrections still affect only the last \(a\) pivots. Copies
+remain first, and the mixed banks sample actual old rows or completed
+fresh rows, never virtual copies. The same folds retain the original
+donors and their purity. At \(n=99\) use \(q=a=99\): with old order 197,
+two of the 100 free head rows are pure through size 100 and pay the
+decoder through 100; two later rows then become pure through 101 for
+the next step. The 70 preparations at \(n=100\), the warmup, and the
+moving-depth schedule above are unchanged. Thus every odd lift
+costs just one additional row, an \(O(p)\) total. Use the same
+one-order construction with \(t\) free sites for the initial lifts
+from order two and the final even lift.
+
+**Quadrature gates.** Use the formal moments \(I(X^j)=1/(j+1)\) on the
+paid degree range. Treat each fresh clock as a variable, retaining its
+label when it is copied later. Require unit differences between sites
+used in each one lift. A cardinal weight has numerator
+\[
+                 I\!\left(F(X)\prod_{i=1}^r(X-u_i)\right),
+\]
+where \(F\) is the surviving monic fixed-pin hull, of degree \(f\),
+and \(r=t-1-f\ge f\). Indeed \(2f+1\le t\) for all the odd lifts,
+including the bootstrap; there are no fixed pins in the one-order
+lifts. The squarefree coefficients include, up to sign, all
+\(I(X^jF)\), \(0\le j\le f\). They cannot all vanish over an
+admissible field: the size-\((f+1)\) Hilbert matrix has unit Cauchy
+determinant, with largest denominator \(2f+1\). Thus each weight
+numerator is a nonzero polynomial there. Unit differences and those
+numerators give unit physical weights.
+
+**Mixed-bank gates.** From old order \(P\), a decoder through size
+\(d\le P\) can use \(h=\max(0,2d-P-1)\) pure samples. If \(h=0\),
+use the ordinary size-\(d\) Hilbert solve. Otherwise subtract the
+sample interpolant and factor the monic sample hull
+\(G(X)=\prod_{i=1}^h(X-u_i)\). Unit sample differences justify this
+factorization even over a ring. The remaining quotient has degree at
+most \(r=P-d\), and its moment matrix has entries \(I(X^{j+k}G)\),
+\(0\le j,k\le r\). Its largest denominator is \(h+2r+1=P\).
+The coefficient of \(\prod_i u_i^{r+1}\) in its determinant is
+\((-1)^{h(r+1)}\) times the size-\((r+1)\) Hilbert determinant.
+Hence this gate is nonzero over each admissible field and has
+separate degree at most \(r+1\le p\). A unit gate gives the mixed
+inverse on the actual samples of the protected construction, with no
+ordering or sign hypothesis on the field.
+
+**Simultaneous choice and exact order.** A label enters the scalar
+sites at birth and in at most \(L_m\) later lifts if born at step
+\(m\). Per such visit its degree contribution from the pair
+differences, cardinal-weight numerators and optional terminal hull
+gate is at most \(2p\). A marked label enters at most two mixed
+determinants, the immediate next base and deep banks; unmarked
+preparatory labels enter at most one. The same budgets apply during
+the fixed startup and warmup, whose successive preparation batches
+are distinct. The separate degree of the product of all the gates
+is therefore below \(20p(1+\lceil\sqrt p\rceil)\). A nonzero
+polynomial of separate degree below the field size cannot vanish
+on every tuple, by induction on the number of variables and the
+univariate root bound. For a semilocal ring choose such a tuple in
+each residue field, and lift the finitely many component choices by
+the Chinese remainder theorem. Every required gate is then a unit
+in the ring. All remaining equations are identities of the same
+paid Newton, feed and fold constructions, not equations to be
+lifted separately.
+
+If \(p+1\) is a unit, include the terminal gate \(I(\mathcal H)\ne0\)
+(a unit over a ring), where \(\mathcal H\) is the monic hull of all
+\(p\) terminal sites. This gate uses the same Hilbert argument with
+\(r=p-f\) and the now-paid denominator \(p+1\). The hull reads zero
+at the sites, and all its lower-degree terms are already paid;
+therefore the degree-\(p\) moment fails. The next bush, of size
+\(p+1\), is the exact-order witness for the final lift, including
+the even lift. If \(p+1\) is not a unit, order \(p+1\) is impossible
+by its cleared tall-tree equation. At order one use \(A=b=[1]\);
+at order two use diagonal \(1\), lower entry \(-1\), and weights
+\((1/2,1/2)\). Their next bush defects, when paid, have magnitudes
+\(1/2\) and \(1/6\), respectively.
+
+The nonsingular word lower floor applies in the fields and descends
+to a residue field in the ring case. Thus the sharp leading
+coefficient is \(1/8\) as \(p\) grows through admissible orders and
+domains. The theorem does not cover all paid rings or all paid prime
+fields close to \(p\), and a fixed positive characteristic cannot
+support unbounded \(p\).

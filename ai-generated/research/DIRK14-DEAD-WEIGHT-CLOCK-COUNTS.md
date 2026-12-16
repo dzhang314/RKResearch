@@ -10005,86 +10005,56 @@ for all 120 masks with \(a\ne x\).
 Hence **there is no variation: every actual cube
 is zero or its old value at that clock**.
 
-At the next proper live \(b\), this same cubic
-mask argument applies whenever there are at most
-three distinct proper silent labels through it
-(mask all, padding to three). Since \(b\) is
-genuinely seventh-clean, that is impossible.
-Thus at least two distinct silent dead labels
-besides \(a,b\) have occurred before \(b\).
-Let \(x,y\) be the first two new silent clocks
-other than \(a\), in actual forward order.
-Through their first silent rows the available
-proper silent labels are exactly \(\{a,x\}\)
-and \(\{a,x,y\}\), respectively.
+In the no-variation case, the actual seventh space already
+contains six independent directions in
+\(d\mathcal P_4(C)+d^2\mathcal P_1(C)\). Indeed, after dividing
+the old reads by their nonzero cubes, the top divided
+difference kills \(\mathcal P_4\) and reads the two entries of
+\(G(A_0,A_1)^{\mathsf T}\) on \(d,Xd\); at least one is nonzero.
+All these directions vanish at every silent row. Thus the
+seventh trace on any set of silent rows has rank at most one.
 
-In the no-variation case the clock directions
-\(d\mathcal P_4+d^2\mathcal P_1\) have rank six.
-After division by nonzero cubes they are functions
-on the six old labels, with five scalar directions;
-at least one of \(d,Xd\) adds a sixth because
-\(G(A_0,A_1)^{\mathsf T}\ne0\). Let \(\chi=\Delta X^6\)
-be the actual seventh. At a silent row \(v\),
-the true sixth cleanliness fixes its pooled scalar
-taps on \(T\) to
-\(\omega_z(v)+\chi_v/H'(z)\), by the actual
-degree-six discrepancy \(\chi_v\). Nothing
-identifies two individual taps at a repeat.
-For functions on \(S\) put
-\(L_v(F)=\sum_S\omega_z(v)F(z)\) and
-\(U(F)=\sum_SF(z)/H'(z)\).
-At the first new silent clock \(x\), write
-\(p_2=(X-a)(X-x)\), \(A_x=L_x(p_2 d)\),
-\(B_x=U(p_2d)\), using old cube values in these
-functions. The true sixth \(A(p_2(C)d)\) gives
-\(A_x+\chi_x B_x=0\): the mask kills every available
-silent label, including the current one, while
-all other available cubes equal their old values.
-The 30 binary guards for \(\mathcal Q,A_x\)
-are nonzero, so \(\chi_x\ne0\). Thus \(\chi\)
-supplies the seventh direction beyond the six
-clock directions. The true \(AC^3d,A(d^2)\) read,
-at every silent row, fixed multiples \(k\chi,e\chi\).
+Let \(b\) be the next proper live row. Stop there, or at the
+first earlier row giving a third distinct proper silent clock.
+The proper silent labels through the cut are then distinct
+\(x_1,\ldots,x_n\), including \(a\), with \(n=2\) or \(3\).
+If \(n=2\), use the two actual live rows \(a,b\) for the trace:
+both have zero seventh read. If \(n=3\), take one silent row
+at each label (at \(a\) use the live row).
 
-Use the monic cubics \(p_x=Xp_2\) and
-\(p_y=(X-a)(X-x)(X-y)\). For \(v=x,y\), let
-\(q_v\) interpolate old cubes at the two or three
-available proper silent labels, and let
-\(F_v=d(d-q_v)\) as a function on \(S\).
-The old-value functions \(p_vd,F_v\) match the
-actual \(p_v(C)d,d^2-q_v(C)d\) through their
-respective physical rows: any silent mode is
-masked, and other cubes equal their old reads.
-Monicity and the true sixth \(A(q_v(C)d)\)
-then give the two actual equations
-\[
- k\chi_v=L_v(p_vd)+\chi_v U(p_vd),\qquad
- e\chi_v=L_v(F_v)+\chi_v U(F_v).
-\]
-No reflected rooted identity is asserted.
-At \(x\) set
-\(K_x=A_xU(p_xd)-B_xL_x(p_xd)\) and
-\(E_x=A_xU(F_x)-B_xL_x(F_x)\).
-The read equations give \(A_x k=K_x\) and
-\(A_x e=E_x\). Eliminating the actual \(\chi_y\)
-gives, without division by either seventh read,
-\[
- L_y(F_y)\big(K_x-A_xU(p_yd)\big)
- -L_y(p_yd)\big(E_x-A_xU(F_y)\big)=0 .
-\]
-This homogeneous quartic has nonzero resultant
-with \(\mathcal Q\) in every ordered \(a,x,y\)
-role. It contradicts physical eight. The isolated
-local witness of §18.2 remains valid: the two
-new silent rows and the global grade-six/seven
-spaces are essential.
+Put \(H_*=X\prod_i(X-x_i)\). Among the \(n\)-dimensional
+space \(H_*\mathcal P_{n-1}\), requiring the six old scalar
+reads of \(p\) to lie in the old image of \(F_6^+\) imposes at
+most one linear condition, since that image has rank five.
+For each such \(p\), choose its actual sixth preimage \(v\).
+It matches \(p(C)\) on the **whole physical prefix**: on an
+active proper row its read is the old read at that clock
+by no variation and the sixth basis, and on every silent
+row both reads are zero. The literal origin is included
+and the literal unit is later. The marked input therefore
+matches even at current diagonals. Since \(\deg p\le 2n\le6\),
+the genuine seventh \(Av-\Delta p\) reads \(Jp\) there.
+
+The map \(q\mapsto ((J(H_*q))(x_i))_i\) on
+\(\mathcal P_{n-1}\) is injective. If all its reads vanish,
+sort the distinct real points \(0,x_1,\ldots,x_n\). The integral
+of \(H_*q\) on each successive interval is zero, and \(H_*\)
+has a strict fixed sign inside that interval. Every interval
+therefore contains a root of a nonzero \(q\), impossible in
+degree at most \(n-1\). Thus the compensated primitives give
+at least \(n-1\) independent seventh reads on the chosen rows.
+This contradicts the rank-zero live trace for \(n=2\) or the
+rank-one bound for \(n=3\).
 
 The [same replay](dirk14-six-proper-current-repeat-replay.py)
-checks the extra groups \([36,360,120,30,120]\)
-(old cubes, cyclic fifth, seventh mask, first
-silent primitive, and final quartic). Products are
-\([991,817,1180,1067,860]\) at \(1237\) and
-\([80934,71825,30793,68227,47785]\) at \(100279\)
-with the same monic split-role lift. These tests
-exclude only physical eight in this six-proper
-chart, not physical nine or unrestricted DIRK14.
+checks \([36,360,120]\) roles (old cubes, cyclic fifth, and
+variation mask), with products \([991,817,1180]\) at \(1237\)
+and \([80934,71825,30793]\) at \(100279\), using the same
+monic split-role lift. The former first-silent and quartic
+checks remain pinned in the
+[earlier proof](https://github.com/dzhang314/RKResearch/blob/8121382a33a9b6c027d6c0af9a5a89098f2f86ff/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#184-the-actual-later-silent-receivers-eliminate-physical-eight)
+and its
+[five-group replay](https://github.com/dzhang314/RKResearch/blob/8121382a33a9b6c027d6c0af9a5a89098f2f86ff/ai-generated/research/dirk14-six-proper-current-repeat-replay.py).
+This excludes only physical eight in this six-proper chart,
+not physical nine or unrestricted DIRK14. The isolated local
+witness of §18.2 remains valid.

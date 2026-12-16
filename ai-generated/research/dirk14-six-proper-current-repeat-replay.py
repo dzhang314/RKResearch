@@ -115,8 +115,8 @@ def check_physical_eight_final():
 
     provider=run_path(str(Path(__file__).with_name("dirk14-external-clock-replay.py")))
     for p,S,want in (
-        (1237,[184,435,507,731,803,1054],[991,817,1180,1067,860]),
-        (100279,[26138,39768,49844,50436,60512,74142],[80934,71825,30793,68227,47785]),
+        (1237,[184,435,507,731,803,1054],[991,817,1180]),
+        (100279,[26138,39768,49844,50436,60512,74142],[80934,71825,30793]),
     ):
         I,hull,ev,card,J,det,_,_=provider["helpers"](p,S)
         resultant=lambda a,b:provider["binary_resultant"](a,b,det)
@@ -139,12 +139,11 @@ def check_physical_eight_final():
         def solve(P,M):
             return {x:sc(sm(sc(b,v) for v,b in zip(card(P,x),M)),I(x)) for x in P}
 
-        values=[[] for _ in range(5)]
+        values=[[] for _ in range(3)]
         PD={u:prod(u-v for v in S if v!=u)%p for u in S}
         W={x:{u:J(card([0,*S],u),x) for u in S} for x in S}
         assert all(w for ww in W.values() for w in ww.values())
         L=lambda A,x:sm(sc(A[u],W[x][u]) for u in S)
-        U=lambda A:sm(sc(A[u],I(u*PD[u])) for u in S)
 
         for a in S:
             K={x:W[a][x]*PD[x]%p for x in S}
@@ -180,30 +179,10 @@ def check_physical_eight_final():
                     if a not in H or x not in H:continue
                     f={v:sc(d[v],prod(v-k for k in H)) for v in S}
                     values[2].append(resultant(square,L(f,x)))
-                px={v:sc(d[v],(v-a)*(v-x)) for v in S}
-                Ax,Bx=L(px,x),U(px)
-                values[3].append(resultant(square,Ax))
-                pxe={v:sc(px[v],v) for v in S}
-                Dx=add(mul(Ax,U(pxe)),sc(mul(L(pxe,x),Bx),-1))
-
-                def dprod(T):
-                    return {v:mul(d[v],add(d[v],sc(sm(sc(d[k],ev(card(T,k),v)) for k in T),-1)))
-                            for v in S}
-                fx=dprod([a,x])
-                Ex=add(mul(Ax,U(fx)),sc(mul(L(fx,x),Bx),-1))
-                for y in S:
-                    if y in (a,x):continue
-                    py={v:sc(d[v],(v-a)*(v-x)*(v-y)) for v in S}
-                    fy=dprod([a,x,y])
-                    A=add(Dx,sc(mul(Ax,U(py)),-1))
-                    B=add(Ex,sc(mul(Ax,U(fy)),-1))
-                    quartic=add(mul(L(fy,y),A),sc(mul(L(py,y),B),-1))
-                    assert len(quartic)==5
-                    values[4].append(resultant(square,quartic))
 
         counts=list(map(len,values))
         products=[prod(V)%p for V in values]
-        assert counts==[36,360,120,30,120] and products==want and all(products)
+        assert counts==[36,360,120] and products==want and all(products)
         print("six-proper physical-eight final gates:",p,counts,products)
 
 

@@ -1,0 +1,14 @@
+module
+
+import RKCert.ReviewedNative.SDIRKMovingWidth
+
+open RKResearch.Certified.SDIRKReusableCohorts
+
+#check @movingIncrement_late
+#check @exists_paidExactMoving_on_field
+#check movingExactWidth_le_scaled
+#check @exists_paidExactMoving_bounded_on_field
+#print axioms movingIncrement_late
+#print axioms exists_paidExactMoving_on_field
+#print axioms movingExactWidth_le_scaled
+#print axioms exists_paidExactMoving_bounded_on_field

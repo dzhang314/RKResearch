@@ -2464,7 +2464,7 @@ if '--proper-nonlocal-lobatto-both-raw' in args:
 
 
 
-def proper_nonlocal_lobatto_mixed(reverse=False):
+def proper_nonlocal_lobatto_mixed(reverse=False, completion=False):
     """Exact localized pole and E8 tests for mixed taps."""
     import sympy as S
     from sympy.polys.agca.extensions import FiniteExtension
@@ -2626,6 +2626,46 @@ def proper_nonlocal_lobatto_mixed(reverse=False):
             out.append((fac.degree(),H.degree(),gd.degree(),gp.degree()))
         return out
 
+    if completion:
+        from math import comb
+        Z=S.symbols('z')
+        I=[sum(S.Rational((-1)**k*comb(3,k),(j+4+k)*(j+5+k))*Z**(3-k)
+               for k in range(4)) for j in range(5)]
+        H=S.Poly(S.Matrix(3,3,lambda i,j:I[i+j]).det(),Z,domain=S.QQ)
+        den=1936363968000
+        num=S.Poly(10890*Z**9-58806*Z**8+140184*Z**7-193710*Z**6+171171*Z**5
+                   -100485*Z**4+39298*Z**3-9912*Z**2+1470*Z-98,Z,domain=S.QQ)
+        assert H*den==num and H.gcd(S.Poly(D(Z),Z,domain=S.QQ)).degree()==0
+        p=113
+        roots=[z for z in range(p) if D(z)%p==0]
+        assert den*132%p and roots==[7,21,57,93,107]
+        hvals=[int(num.eval(z))%p for z in roots]
+        assert hvals==[78,37,57,95,110]
+        inv=lambda a:pow(int(a)%p,-1,p)
+        fw=[]
+        live_values=[]
+        old_normalized=[]
+        for z in roots:
+            P,F,H6,Hb,_,_,_,V,cand,_,_,Qstar,L2,_,_,_=frame(p,z)
+            R=P(X-1)*L2*inv(500)
+            S3=P(X-1)*Qstar*inv(500)
+            assert Hb.gcd(cand).degree()==0
+            gate=(P(X)*Hb*inv(6)+R-V*S3).rem(cand)
+            assert cand.gcd(gate).degree()==0
+            fw.append(int(cand.resultant(gate))%p)
+            A2=int(V.nth(2))%p
+            assert A2
+            third=(-int(cand.nth(2))*inv(cand.LC())+int(V.nth(1))*inv(A2))%p
+            live_values.append((A2,int(cand.eval(third))%p))
+            old_normalized.append(int(F.eval(inv(2)))*live_values[-1][1]%p)
+        assert fw==[36,2,4,2,90]
+        print("equal checkpoints, distinct early clocks: degree-nine Hankel gcd one; p113",hvals)
+        print("living11 then equal raw12: p113 common-scale cubic resultants",fw)
+        assert live_values==[(11,17),(50,5),(101,103),(50,73),(49,48)]
+        print("both early taps living: p113 quadratic leading and third-root veto",live_values)
+        assert old_normalized==[104,98,103,8,86]
+        return
+
     if not reverse:
         p=113
         roots=[a for a in range(p) if D(a)%p==0]
@@ -2651,3 +2691,7 @@ if '--proper-nonlocal-lobatto-distinct-mixed' in args:
 
 if '--proper-nonlocal-lobatto-reverse-equal' in args:
     proper_nonlocal_lobatto_mixed(True)
+
+
+if '--proper-nonlocal-lobatto-living9-final' in args:
+    proper_nonlocal_lobatto_mixed(completion=True)

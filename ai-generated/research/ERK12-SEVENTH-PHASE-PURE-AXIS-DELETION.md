@@ -236,4 +236,34 @@ whose six roots are exactly the six proper living clocks divided by \(z\). The f
 
 **Critical \(s=1/2\).** Equation (2) at \(s\) implies \(\mathcal C(z)=0\), where \(T_0(z)L(z/2)-T_0(z/2)L(z)=-z\mathcal C(z)/16\) with irreducible degree-ten \(\mathcal C\). At the simple split place \(p=277,\bar z=119\), all six original roots reduce distinctly to \(95,105,119,152,198,209\), all nonzero. The normalized reading determinant of \(F,XF,H\) at \(1,r,s\) is nonzero for every one of the four possible \(r\)'s. Since \(v=0\) through the fourth by \(F'(s)=0\), the three corresponding sixth pures have exactly these seeded polynomial values through the fourth (use \(Bv=0\) there for \(H\)). They span the entire projected sixth pure space by the first-three determinant. The all-six test already proves the fourth is distinct, nonzero and seeded. But the true terminal pure adds \(T\) to these readings and the four-by-four determinant at \(1,r,s,d\) is nonzero for each choice of \(r,d\), a contradiction.
 
-The [exact replay](erk12-seventh-phase-nonlobatto-pencil.py) gives products 202 and 214 modulo 277. Since the anchor polynomial is irreducible in characteristic zero, each possible anchor admits the same simple place after identification with the abstract number field. The degree-six pencil has unit leading coefficient and splits into six distinct roots at that place, so its characteristic-zero roots have distinct reductions. The replay also retains a separate repeated-fourth check; the all-six support test makes that check unnecessary here. This rules out the critical third clock, not the noncritical distinct prefix. No grade-seven reconstruction or ordinary order of the comparison is asserted.
+The [exact replay](erk12-seventh-phase-nonlobatto-pencil.py) gives products 202 and 214 modulo 277. Since the anchor polynomial is irreducible in characteristic zero, each possible anchor admits the same simple place after identification with the abstract number field. The degree-six pencil has unit leading coefficient and splits into six distinct roots at that place, so its characteristic-zero roots have distinct reductions. The replay also retains a separate repeated-fourth check; the all-six support test makes that check unnecessary here. This rules out the critical third clock; the noncritical distinct prefix is handled below. No grade-seven reconstruction or ordinary order of the comparison is asserted.
+
+### Noncritical distinct fourth in the six-label non-Lobatto pencil
+
+**Result.** Keep exactly the true real ERK12 scope of the clock-indicator terminal-pencil ingress: aligned strict width 19, \(E_7=16\), \(W=hP_3(C)+\mathbb R\sigma\) with its actual late nonunit pole, \(L_4=hP_2(C)\), wholly raw invariant rank-one \(F_5\), six \(h\)-active clocks, seven distinct living clocks including the literal unit terminal and none at numerical zero. The earlier grade-six critical-third test and the all-six prefix together leave only \(s\ne1/2\) with distinct seeded \(1,r,s,d\). That last case is also impossible. This proof needs only the first four comparison rows, the true terminal marker, and the indicator pencil; no grade-seven projection, sixth tap condition, or later support inventory is involved.
+
+Put \(T(X)=XD_5(zX)\), \(L_z(X)=L_6(zX)\) and \(P(X)=T(X)L_6(z)-T(1)L_z(X)\). Here \(z\) is the original first nonzero seeded clock, and all four labels are roots of \(P\) by the actual clock-indicator ingress. \(T(1)L_6(z)\ne0\): \(T_0(z),L_6(z)\) are coprime and \(T_0(z)=\mu L_6(z)\) with \(\mu\ne0\). Let \(Q=6r^2-15r+10>0,\ k=r^3Q,\ \Sigma=s+d,\ \Pi=sd\). The calibrated true grade-six Hermite gate gives \(B_{d,s}=0\) and
+\[
+ k(\Pi-\Sigma+1)+r^2(\Pi-r\Sigma+r^2)=0.
+\]
+On \(X^2P_4\), the four-label functional killing the three-space of sixth pure reads is normalized as \(D\mapsto D'(r)-kD'(1)\): this derivative difference kills the Hermite family and descends to values on the four labels by exactly the secant. On \(XP_5\) extend it as
+\[
+ \Lambda D=D'(r)-kD'(1)+\nu D'(0),\qquad \nu=T'(r)-kT'(1)
+\]
+since the actual grade-six terminal pure has seeded values \(T\) there and \(T'(0)=-1\). The extension compares only seeded scalar values (the rows are before the terminal), not the pencil temporarily replacing the terminal pure.
+
+Apply \(\Lambda\) to the evaluation-null \(X(X-1)(X-r)(X-s)(X-d)\). Its derivatives at \(0,1,r\) are \(r\Pi,(1-r)(\Pi-\Sigma+1),r(r-1)(\Pi-r\Sigma+r^2)\), respectively, so the secant gives \(r^2\Pi\nu+k(r-1)^2(\Pi-\Sigma+1)=0\). Put \(v=\nu/(r-1)\) and eliminate \(\Sigma,\Pi\) linearly:
+\[
+ D_0=(Q+1)v+Q(r-1)^2,\quad
+ D_0\Sigma=(Q+r)v+(1+r)Q(r-1)^2,\quad
+ D_0\Pi=rQ(r-1)^2 .
+\]
+The right side in the last equation is nonzero, hence \(D_0\ne0\). Call the second and third right sides \(S_0,P_0\). Thus \(D_0X^2-S_0X+P_0\) divides \(P(X)/(X-1)\) at the alleged solution, since \(s,d\) are different and neither equals 1.
+
+**Exact two-variable check.** In \(\mathbb Q[r,z]\) form \(A=P(r)/(r-1)\) and the two pseudo-remainder coefficients \(B,C\) of \(P(X)/(X-1)\) modulo \(D_0X^2-S_0X+P_0\) (each elimination step multiplies by \(D_0\), a known unit at the alleged solution). Remove only factors \(r,r-1,z,D_0,T(1),L_6(z)\), all nonzero by the stated guards, and take primitive integral coefficients. Degrees in \((z,r)\) are \((10,5),(25,24),(29,24)\). The exact replay gives
+\[
+ \gcd(\operatorname{Res}_z(A,B),\operatorname{Res}_z(A,C))=r^{55}
+\]
+up to nonzero content, with first resultant degree 365. The only factor is **linear \(r\)**, of multiplicity 55. A finite common root kills both Sylvester determinants also when leading coefficients specialize to zero. No exceptional specialization is dropped except the explicit nonzero guards; even if \(z\) is transcendental, the resultant evaluations vanish whenever the common zero equations hold. Contradiction to \(r\ne0\).
+
+See the [paired exact replay](erk12-seventh-phase-nonlobatto-distinct.py). Together with the actual all-six prefix (which excludes every repeat) and the independently frozen \(s=1/2\) split-place determinant, this closes exactly the **six-active-label, seven-distinct-living, no-living-zero** late-localized branch. It does not close the more-than-six-label, eight-living, or other true-rank-sixteen branches, and does not replace the separate Lobatto inventories.

@@ -109,15 +109,15 @@ def fsharp(R, a, b):
     return [r0+r*(r3+5*r4+rs), r1-(r+4)*r3-(4*r+20)*r4-4*rs,
             r2+5*r3+(21-r)*r4+rs]
 
-def third_cuts(a, Y, Z, P0, B, om, hc):
+def third_cuts(a, Y, Z, P0, B, om, hc, *, terminal=None, other_old=None):
     b = 4-a
     sep((a*b-2)/2)
     U, w = complete_pair(a, Y, Z)
     P = mu(mu(K))
-    R = RT(one)
+    R = RT(one if terminal is None else terminal)
     BT = B[0]-B[2]*P0
     left = lambda x: BT*peval(P, x)-3*peval(R, x)/4
-    cut_b = left(b)
+    cut_b = left(b if other_old is None else other_old)
     D = BT*peval(fsharp(P, a, b), w)-3*peval(fsharp(R, a, b), w)/4
     cuts_w = []
     for y, z in ((Y, Z), (Z, Y)):

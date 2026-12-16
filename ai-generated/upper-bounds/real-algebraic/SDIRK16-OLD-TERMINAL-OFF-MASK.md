@@ -467,3 +467,168 @@ and cubic-defect calibration in the two branches. These
 are exact directed enclosures and a written chart exclusion,
 not a Lean certificate. This combined version replaces the
 earlier independently scoped zero-tap notes for integration.
+
+## Complementary side old terminals with no mask and zero second strict coefficient
+
+**Result.** Keep the real ordinary order-ten causal physical fixed-head
+six-site chart, \(M\mathbf g\ne0\), no pure mean-kernel generator through
+length three, and the feed, isolation, weighted-adjoint, distinctness and
+nonzero-share hypotheses of the preceding companions. Use
+\(b=4-a,\ t=0\), no masks, and two initially non-old clocks \(y,z\)
+with zero strict coefficient from \(y\) to \(z\).
+Neither \(a\) nor \(b\) can be terminal. There is no restriction
+on the penultimate clock. Together with the terminal-\(1\) companion
+and the prior ingress theorem requiring two new initial clocks,
+this excludes every complementary **old-terminal, no-mask,
+zero-second-strict-coefficient** chronology in this chart.
+It does not cover the linked nonzero second coefficient, the affine
+old family, a non-old terminal, or an unrestricted stage-count bound.
+
+The formulas used below are symmetric in the two side old labels:
+\(K(a)=K(b)=s\), and \(K,Q,H_C\) and (1) of the terminal-\(1\)
+companion do not distinguish their names. We therefore write \(T=a\).
+This relabels the scalar formulas only; it does not permute the
+physical old rows.
+
+### Cancel the shared product denominator first
+
+Use \(B_R,F_R,U_R\) from the companion. Write
+\((B_0,B_1,B_2)\) for the coefficients of \(B_{R_a}\).
+The equality of the two early corrected-mean ratios for the terminal
+input gives \(B_1+(y+z)B_2=0\), since \(y\ne z\).
+The two real cover boxes of \(B_2\) separate \(B_1\).
+Put
+\[
+ \delta\coloneqq B_2,\qquad \nu\coloneqq -B_1,\qquad
+ S\coloneqq y+z=\nu/\delta,\qquad
+ \widehat P\coloneqq\delta yz .
+ \tag{1}
+\]
+The same ordered cubics \(f=\mu K,\ g=H_C\Omega\) as in the
+terminal-\(1\) companion give the divided difference of the scalar
+two-row equation. With its notation
+\([i,j]=[X^i]f[X^j]g-[X^j]f[X^i]g\), this is, in homogeneous product
+coordinates,
+\[
+ \begin{aligned}
+ A_0+A_1\widehat P+A_2\widehat P^2&=0,\\
+ A_0&=\delta^2[1,0]+\nu\delta[2,0]+\nu^2[3,0],\\
+ A_1&=\delta([2,1]-[3,0])+\nu[3,1],\qquad A_2=[3,2].
+ \end{aligned}
+ \tag{2}
+\]
+These coefficients have degrees at most \(10,8,6\) in \(a\).
+All formulas use the same direct \(\Omega\) and its checked coefficient
+orientation.
+
+For a model \(R\), write
+\(\ell(R)=\delta[X]B_R+\nu[X^2]B_R\). The normalized
+penultimate model is \(R_\tau+\eta V_a\) and must satisfy
+\(\ell(R_\tau)+\eta\ell(V_a)=0\).
+Hence with
+\(\bar R_\tau=\ell(V_a)R_\tau-\ell(R_\tau)V_a\), its grouped
+mean is \(\ell(V_a)\mathbf e_\tau/q_\tau\), including if
+\(\ell(V_a)=0\). There is no division by this coefficient.
+The quadratic coefficient of \(B_{\bar R_\tau}\) has an exact
+factor \(\delta\):
+\[
+ [X^2]B_{\bar R_\tau}=\delta W,\qquad
+ W\coloneqq [X]B_{V_a}[X^2]B_{R_\tau}
+            -[X]B_{R_\tau}[X^2]B_{V_a}.
+ \tag{3}
+\]
+Indeed the two terms containing \(\nu[X^2]B_{V_a}[X^2]B_{R_\tau}\)
+cancel. The source checks this identity symbolically using the same
+wedge function as the computation. The zero-corrected endpoint
+combination from the companion is consequently
+\[
+ G_\tau=(B_0-\widehat P)\bar R_\tau
+           -\bigl([X^0]B_{\bar R_\tau}-\widehat P W\bigr)R_a .
+ \tag{4}
+\]
+It is affine in \(\widehat P\) and vanishes at every unmasked
+old clock other than \(a,\tau\). This construction is homogeneous
+in the penultimate model before the correction. Equations (2)–(4)
+cancel the apparent factor \(\delta^2\) of a projection in the
+unscaled product: the coefficient of \(P=yz\) in (4) carries
+one \(\delta\), and clearing the denominators of \(S\) in the
+scalar row contributes the other factors. Equivalently one works
+throughout with \(\widehat P\), so no rounded polynomial degree
+is discarded.
+
+### Non-old penultimate
+
+The two middle clocks must be \(1,b\), so the third one \(j\)
+is either \(1\) or \(b\). The shared paid third-row calculation
+gives
+\[
+ (B_0-\widehat P)R_*(j)-\tfrac34 R_a(j)=0,\qquad R_*=\mu^2K .
+\]
+It determines \(\widehat P\) unless \(R_*(j)=0\).
+For \(j=1\), \(R_*(1)=5/8\); for \(j=b\), the four real
+cover boxes of \(R_*(b)\) separate the other numerator.
+Substituting into (2) gives projections of degrees ten and
+eighteen. The directed cover has, respectively, ten and fourteen
+boxes. One and three have negative discriminant. On all the
+remaining nine and eleven boxes, scalar precision gives the
+third non-old clock \(w=\tau\) from the two early clocks.
+By (4), \(G_w(1)=G_w(b)=0\) would be necessary. At least
+one separates by more than \(2^{11}\) for each unordered
+early pair. No collision is inferred just from overlapping
+intervals.
+
+### Old penultimate
+
+If \(\tau=1\), evaluate (4) at \(b\). Its constant and
+linear coefficients as polynomials in \(\widehat P\)
+are exactly divisible by \(a-1\): at \(a=1\),
+\(R_\tau=R_a\), making (4) identically zero. After the
+division the two polynomial coefficients \(g_0,g_1\) have
+degrees at most eight and six, so (2) gives a degree-twenty-two
+projection \(A_0g_1^2-A_1g_0g_1+A_2g_0^2\).
+The three real simple roots of \(H_C(b)\) are again forbidden
+fibres. At one of them put \(P_b=b(S-b)\).
+Then \(f(b)=g(b)=0\), so \(P_b\) satisfies the scalar row
+by the divided difference at the two distinct clocks
+\(b,S-b\). Formula (4) at \(b\) and this product is
+\(H_C(b)(U_{R_a}(b)\bar R_\tau(b)-U_{\bar R_\tau}(b)R_a(b))\);
+the \(F_R(b)=R(b)/s\) terms cancel. It therefore vanishes.
+The replay separates \(a-1,\delta,g_1\) and \(2b-S\) at
+all three roots. Thus \(P_b\) is the only possible product
+there, forcing an old initial clock. This proves the exact
+cubic factor and excludes the full fibres before using the
+degree-nineteen quotient.
+
+If \(\tau=b\), evaluate (4) at \(1\). The combination (4)
+vanishes identically when its penultimate model is \(R_a\).
+Writing \(R_t=R^{[0]}+tR^{[1]}+t^2R^{[2]}\), we may replace
+\(R_b\) by the divided difference
+\((R_b-R_a)/(a-2)=-2(R^{[1]}+4R^{[2]})\); this is constant
+in \(a\). Thus the evaluated coefficients have degrees at
+most five and three, and the projection degree is sixteen.
+This use of \(a-2\) is allowed because \(a,b\) are distinct.
+
+In each case the equation is \(g_0+\widehat P g_1=0\).
+The four real product-pole boxes in the first case and the
+single one in the second are inconsistent by \(g_0\ne0\).
+The retained projections have nine and ten boxes; the second
+has one negative discriminant. Each branch has nine positive
+frames. In each of them the actual third row is the remaining
+old clock (\(b\) or \(1\)) or the non-old clock \(w\).
+The companion's shared
+\((S_{\rm live}-I)^2\mathbf V\) calculation excludes the old
+clock by its unmasked evaluation, then excludes \(w\) in
+both orientations. For each branch all nine old cuts and
+eighteen non-old cuts separate by more than \(2^{-12}\).
+The shared recovery guard and distinctness of the recovered new clocks are checked. Distinctness of the three old labels is a standing hypothesis.
+
+### Replay
+
+Run `sdirk16-nonsparse-zero-mask-side-zero-tap.py` beside
+`sdirk16-nonsparse-zero-mask-one-zero-tap.py`, with the latter's
+third-row check parameterized by terminal and remaining old clock.
+The existing helper's defaults still give its terminal-\(1\) replay.
+The side replay loads the same sealed head once, checks the
+common \(\Omega\) and \(\mu^2K\) identities, and checks the
+new cancellation (3). This is an exact directed replay of a
+written chart exclusion, not a Lean certificate.

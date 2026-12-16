@@ -55,6 +55,21 @@ Equality is fibrewise: \(g=7+r,\ N=d+2\), and \(w\) modulo \(U\) has exactly tho
 
 At the actual numerical-zero inlet one of physical 15/16 lives at zero and repeats literal origin, whether or not origin lives. There cannot be two living members: that would give two independent contrasts on one clock. The actual raw member is \(h\)-active by the right-pivot refund. But equality above makes each repeated nonanchored fibre one of the missing anchored \(h\)-labels. The raw late member is anchored at this very label, a contradiction. This five-label exclusion only needs the true rank-six spread, not the length-two flag; the remaining five-label pole is proper.
 
+## A proper inlet with no local line forces a sixth terminal spill
+
+Keep the [actual two-escape bank and original right pivots](#two-clock-escapes-the-exact-sixth-bank-and-its-local-fibres), the whole \(F_5\) raw with rank-six spread \(V=F_5+CF_5\), and the proper physical 15/16 inlet at forward \(\alpha=1-a\notin\{0,1\}\). Suppose there is no local \(L_6\) line at this pole. Then the actual terminal pure satisfies \(\tau\notin V\), hence \(F_6=V+\mathbb R\tau\). Neither raw nor nonraw \(\tau\) is asserted.
+
+The literal terminal is inert and in \(E_6=W^\perp\), with the model \(42b_{19}F_0\) above, \(F_0=XD_5\). At the pole the actual \(E_5+\mathbb RT\) restriction fills its fibre because there is no local annihilating row. There is exactly one living member of that fibre: the inlet's \(\beta v_0\ne0\) gives one, and two preterminal living reads would give a local contrast. The raw member \(r\) of 15/16 is \(h\)-active, directly for raw16 and by \(hv_0=0,\ h_{16}\ne0,\ \beta v_0\ne0\) for raw15. Since \(T\) misses this fibre and the living coordinate detects the scalar constant, the full raw restriction comes from \(F_5\). Use the preceding rank-six chain \(F_5=U+wP_{d-1}(C)\). Its raw fibre is \(U_\alpha+\mathbb R w^\alpha\), with one-dimensional quotient by \(U_\alpha\) represented by the actual \(e_r\), since the local \(h\)-read kills \(U_\alpha\) but reads \(e_r\).
+
+If \(\tau=u+Q(C)w\in V\), \(\deg Q\le d\), it is wholly raw. The living read gives the simple proper root \(F_0(\alpha)=0\). Thus \(\tau^\alpha=0\) on the whole fibre, giving \(Q(\alpha)=0,\ u^\alpha=0\) since \(w^\alpha\notin U_\alpha\). Let \(u'=\sum_{x\ne\alpha}u^x/(x-\alpha)\), a true element of the clock-invariant pure \(U\). Then
+\[
+ z=\left(\frac{F_0(X)}{X-\alpha}\right)(C)\mathbf1
+    -\frac{T}{42b_{19}(1-\alpha)}-u'
+    -\left(\frac{Q(X)}{X-\alpha}\right)(C)w
+       \in E_5+\mathbb RT .
+\]
+The scalar has degree five and the head polynomial has degree at most \(d-1\). The original equality gives \((C-\alpha)z=0\), and its living read is \(F_0'(\alpha)\ne0\). Subtract a true \(U_\alpha\) element to leave its raw part a multiple of \(e_r\), even if the fibre has earlier raw sites. This nonzero column on literal 15/16 kills \(W\), in particular \(h\). Hence it is a multiple of \(v_0\), since \(h_{16}\ne0\). The original right \(W\)-pivot reads \(v_0\) nontrivially through 15, a contradiction.
+
 ## Two clock escapes: the terminal pure has a nonzero head if it belongs to the clock spread
 
 Return to the original four-core two-escape phase, **without** the five-label assumption. Suppose \(\tau\in U\). From \(Cw\notin F_5\) and \(CF_4\subset F_5\) we have \(F_4\subset U\); the genuine low invariant-intermediate gains give \(f_3=2,f_4=3\) as in the [original calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md). Here \(F_2\ne0\) since the second row would otherwise duplicate literal origin, a stall at grade three or four would make the preceding pure room invariant, and \(F_4=U\) would give an invariant room with only one next direction.

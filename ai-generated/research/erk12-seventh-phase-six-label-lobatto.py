@@ -2695,3 +2695,358 @@ if '--proper-nonlocal-lobatto-reverse-equal' in args:
 
 if '--proper-nonlocal-lobatto-living9-final' in args:
     proper_nonlocal_lobatto_mixed(completion=True)
+
+
+
+def proper_nonlocal_lobatto_equal_live10():
+    """All 11/12 tap inventories at the measured same-clock living10."""
+    import sympy as S
+    from sympy.polys.agca.extensions import FiniteExtension
+    from sympy.polys.rings import ring
+    X=S.symbols('X')
+    D=lambda X:132*X**5-330*X**4+300*X**3-120*X**2+20*X-1
+    def db(p,z):
+        h=pow(2,-1,p)
+        P=lambda f:S.Poly(f,X,modulus=p)
+        F=P(z*X*D(z*X)); Q=P(5*X**2-5*X+1)
+        b=F.rem(Q).nth(1); avg=F.rem(Q).eval(h)
+        G=(P(4*(X-h))*F+P(X**3*(X-1)**3)*(P(25*b)+P(500*avg*(X-h)))).exquo(P(X*(X-1))*Q)
+        return P,F,G
+
+    def check(p,z,K,d):
+        T,x=ring('u',K)
+        inv=lambda t:pow(int(t)%p,-1,p)
+        d=T(d)
+        F=z*x*D(z*x); qf=x*(x-1)*(x*x-x+inv(5))
+        J=lambda f:T.from_dict({(i+1,):v*inv(i+1) for (i,),v in f.items()})
+        ev=lambda f,xv:sum((xv**i*T(v) for (i,),v in f.items()),T.zero)
+        f_d=ev(F,d); j_f=J(F); jf1=ev(j_f,T.one)
+        assert f_d and jf1 and ev(qf,d) and d-T(inv(2))
+        p1=(x-d)*qf; g1=J(p1); H6=g1-T(ev(g1,d).LC/f_d.LC)*F
+        Q=H6.exquo(x*(x-1)*(x-d))
+        assert Q.degree()==3
+        def div(f,g):
+            r=f; q=T.zero
+            while r and r.degree()>=g.degree():
+                u=T(r.LC/g.LC)*x**(r.degree()-g.degree())
+                q+=u; r-=u*g
+            return q,r
+        def inv_mod(f,q):
+            R0,R1=q,div(f,q)[1]
+            U0,U1=T.zero,T.one
+            while R1:
+                A,R=div(R0,R1)
+                R0,R1=R1,R
+                U0,U1=U1,U0-A*U1
+            return div(U0*T(R0.LC.inverse()),q)[1] if R0.degree()==0 else None
+        assert inv_mod(qf,Q) is not None
+        iF=inv_mod((x-d)*F,Q)
+        assert iF is not None
+        j2=J(x*p1); N=j2-T(ev(j2,T.one).LC/jf1.LC)*j_f
+        N=N-T(ev(N,d).LC/f_d.LC)*F
+        QB=5*x*x-5*x+1
+        FF=div(F,QB)[1]
+        av=ev(FF,T(inv(2))); b0=T(FF.get((1,),K.zero))
+        f_s=T(inv(3))-500*T(ev(g1,d).LC/f_d.LC)*av
+        B=x*x*(x-1)**2
+        assert f_s
+        R1=div(N*inv_mod(B*(x-T(inv(2)))*(x-d),QB),QB)[1]
+        S1=25*b0+500*av*(x-T(inv(2)))
+
+        U2=(f_s*N-H6*R1).exquo(x*(x-1)*(x-d)*QB)
+        W2=(f_s*(x-d)*F-H6*S1).exquo(x*(x-1)*(x-d)*QB)
+        assert U2.degree()<=2 and W2.degree()==2 and inv_mod(U2,W2) is not None
+
+        def norm(q):
+            n=q**((p**K.rank-1)//(p-1))
+            assert n.rep.degree()==0
+            return int(n.rep.LC())%p
+
+        def tail(Q):
+            # Polynomials in a are coefficient lists over the l-quotient.
+            red=lambda f:div(f,Q)[1]
+            def trim(u):
+                while u and not u[-1]: u.pop()
+                return u
+            def add(u,v):
+                return trim([red((u[i] if i<len(u) else T.zero)+(v[i] if i<len(v) else T.zero))
+                             for i in range(max(len(u),len(v)))])
+            def sc(k,u):
+                return trim([red(k*w) for w in u])
+            def sub(u,v): return add(u,sc(-T.one,v))
+            def mul(u,v):
+                if not u or not v: return []
+                r0=[T.zero]*(len(u)+len(v)-1)
+                for i,w in enumerate(u):
+                    for j,g in enumerate(v): r0[i+j]+=w*g
+                return trim([red(w) for w in r0])
+            def power(u,k):
+                a0=[T.one]
+                for j in range(k): a0=mul(a0,u)
+                return a0
+            # Y(1-Y)(Y-s)(Y-e)(Y-g), variable Y.
+            weights=[T.one]
+            s0=T((1-z)%p); e0=T.one-z*d; g0=T.one-z*x
+            for q0 in ([T.zero,T.one],[T.one,-T.one],[-s0,T.one],[-e0,T.one],[-g0,T.one]):
+                weights=mul(weights,q0)
+            M=[sum((u*inv(i+j+1) for i,u in enumerate(weights)),T.zero) for j in range(7)]
+            Acols=[trim([M[j+4]*inv(5),-M[j+3]*inv(2),M[j+2]*inv(3)]) for j in range(3)]
+            Bcols=[trim([M[j+3],-M[j+2]]) for j in range(3)]
+            Ccols=[trim([M[j+2],-M[j+1]]) for j in range(3)]
+            det2=lambda x,y,i,j:sub(mul(x[i],y[j]),mul(x[j],y[i]))
+            Ha=add(sub(mul(Acols[0],det2(Bcols,Ccols,1,2)),mul(Bcols[0],det2(Acols,Ccols,1,2))),
+                   mul(Ccols[0],det2(Acols,Bcols,1,2)))
+            assert len(Ha)==4
+            Ha_lc=inv_mod(Ha[-1],Q)
+            assert Ha_lc is not None
+            Ha=sc(Ha_lc,Ha)
+            assert Ha[-1]==T.one
+            def reduce_a(v):
+                v=v[:]
+                while len(v)>=4:
+                    v=sub(v,mul([T.zero]*(len(v)-4)+[v[-1]],Ha))
+                return v
+            def ideal_rank(eqs):
+                rows={}
+                for eq in eqs:
+                    for j in range(3):
+                        for i in range(3):
+                            ar=reduce_a(mul(eq,[T.zero]*j+[x**i]))
+                            vec=[ar[a].get((l,),K.zero) if a<len(ar) else K.zero for a in range(3) for l in range(3)]
+                            for k,piv in sorted(rows.items()):
+                                coeff=vec[k]
+                                if coeff:
+                                    vec=[x-coeff*y for x,y in zip(vec,piv)]
+                            k=next((i for i,a in enumerate(vec) if a),None)
+                            if k is not None:
+                                rows[k]=[a/vec[k] for a in vec]
+                return len(rows)
+            return Acols,Bcols,Ccols,det2,red,trim,add,sc,sub,mul,power,reduce_a,ideal_rank
+
+        def reverse():
+            # Reverse equal raw 11/living 12: cubic and equal-checkpoint Hankel.
+            Un=(f_s*N-H6*R1).exquo(x*(x-1)*(x-d)*QB)
+            Wn=(f_s*(x-d)*F-H6*S1).exquo(x*(x-1)*(x-d)*QB)
+            Re= Wn*(x*f_s-R1)+Un*S1
+            assert Re.degree()==3
+            for guard in (Wn,H6,qf,x-d):
+                assert inv_mod(guard,Re) is not None
+            known=x*(x-1)*(x-d)*QB    # forward normalized 0,z,zd,zx,zy
+            # Moment product (1-X) known(X/z) (X/z-l), with unknown l in ring variable x.
+            rr=lambda f:div(f,Re)[1]
+            m0=[sum((T(a)*inv(z**k*(i+k+1)*(i+k+2)) for (k,),a in known.items()),T.zero) for i in range(6)]
+            M0=[m0[i+1]*inv(z)-x*m0[i] for i in range(5)]
+            he=rr(M0[0]*(M0[2]*M0[4]-M0[3]**2)-M0[1]*(M0[1]*M0[4]-M0[2]*M0[3])+M0[2]*(M0[1]*M0[3]-M0[2]**2))
+            assert inv_mod(he,Re) is not None
+            Acols,Bcols,Ccols,det2,red,trim,add,sc,sub,mul,power,reduce_a,ideal_rank=tail(Re)
+            Q=Re
+            Delta=det2(Bcols,Ccols,0,1)
+            bN=det2(Acols,Ccols,0,1)
+            cN=det2(Bcols,Acols,0,1)
+            adda=add
+            mula=lambda u,v:reduce_a(mul(u,v))
+            aconst=lambda u:trim([red(u)])
+            a_var=[T.zero,T.one]
+            zero=[]
+            one=[T.one]
+            def xpadd(u,v):
+                r0=[adda(u[i] if i<len(u) else [],v[i] if i<len(v) else []) for i in range(max(len(u),len(v)))]
+                return trim(r0)
+            def xpsc(k,u):
+                return trim([mula(k,w) for w in u])
+            def xpsub(u,v): return xpadd(u,xpsc([-T.one],v))
+            def xpmul(u,v):
+                if not u or not v: return []
+                r0=[[] for i in range(len(u)+len(v)-1)]
+                for i,c0 in enumerate(u):
+                    for j,e00 in enumerate(v):
+                        r0[i+j]=adda(r0[i+j],mula(c0,e00))
+                return trim(r0)
+            def xpval(u,v):
+                r0=[]
+                for e00 in u[::-1]:
+                    r0=xpadd(xpmul(r0,v),[e00])
+                return r0
+            def aval(u,v):
+                r0=[]
+                for e00 in u[::-1]:
+                    r0=adda(mula(r0,v),[e00])
+                return r0
+            xv=[zero,one]; Y=[one,[T(-z)]]; Yv=[zero,one]
+            s0=T((1-z)%p)
+            ds=[T(132)]
+            for coef in (-330,300,-120,20): ds.append(T(coef)+s0*ds[-1])
+            ds.reverse()
+            assert -1+s0*ds[0]==0
+            DStar=[[c] for c in ds]
+            Dstar_a=aval(ds,a_var)
+            M4=[[],[],sc(T(inv(12)),mula(a_var,a_var)),sc(T(-inv(8)),a_var),[T(inv(20))]]
+            M4_a=sc(T(inv(120)),reduce_a(power(a_var,4)))
+            hull=xpsub(xpsc(sc(T(4),mula(Delta,Dstar_a)),M4),xpsc(sc(T(4),mula(Delta,M4_a)),DStar))
+            hull=xpsub(hull,xpsc(Dstar_a,xpmul(xpmul(Yv,[sc(-T.one,a_var),one]),[cN,bN])))
+            early=xpmul(xpmul(xv,[[-T.one],one]),xpmul([[-d],one],[[-x],one]))
+            Sfull=xpmul(early,xpval(hull,Y))
+            Xpole=[sc(T(-inv(z)),sub(one,a_var)),one]
+            G6=xpmul([[T.one],[T(-5)],[T(5)]],xpmul(xpmul([[-T.one],one],[[-d],one]),
+                                                           xpmul([[-x],one],Xpole)))
+            # Rational normalized head interpolation; all five early carriers.
+            wh=x*x*(x-1)*(x-T(inv(2)))
+            s_l=inv_mod(f_s*(x-1)*(x-d),Q)
+            assert s_l is not None
+            w_l=red(H6*s_l)
+            sum1=T(T(inv(10)).LC/(T.one-d).LC)
+            A1=red((red((w_l-wh)*inv_mod(QB*(x-d),Q))-sum1)*inv_mod(x-1,Q))
+            B1=red(sum1-A1)
+            wpoly=[[T.zero],[T.zero],[T(inv(2))],[T(-3*inv(2))],[T.one]]
+            qbase=[[T.one],[T(-5)],[T(5)]]
+            Phead=xpadd(wpoly,xpmul(qbase,xpmul([[-d],one],[[B1],[A1]])))
+            assert len(Phead)==5
+            invhead=inv_mod(Phead[-1][0],Q)
+            assert invhead is not None
+            Phead=xpsc([invhead],Phead)
+            def rex(v):
+                r0=v[:]
+                while len(r0)>=5:
+                    r0=xpsub(r0,xpmul([[]]*(len(r0)-5)+[r0[-1]],Phead))
+                return [r0[i] if i<len(r0) else [] for i in range(4)]
+            from itertools import permutations
+            C4=[rex(v0) for v0 in (Sfull,G6,xpmul(xv,G6),xpmul(xpmul(xv,xv),G6))]
+            det4=[]
+            for perm in permutations(range(4)):
+                term=[T((-1)**sum(perm[i]>perm[j] for i in range(4) for j in range(i+1,4)))]
+                for k,i in enumerate(perm):term=mula(term,C4[k][i])
+                det4=adda(det4,term)
+            eqs=[mula(Delta,det4)]
+            assert ideal_rank(eqs)==9
+            return Re.degree()
+
+        def both_raw():
+            wa=x*Q*T(f_s.LC.inverse())
+            w0=x*x*(x-1)*(x-T(inv(2)))
+            Ld=T((ev(w0-wa,d)).LC/ev(QB,d).LC)
+            L1=T(inv(10))-ev(wa,T.one)
+            L0=L1*d*d-Ld
+            Ls=-L1*d+Ld
+            Lp=L1-Ld
+            u0,u1,u2=[T(U2.get((i,),K.zero)) for i in range(3)]
+            w0a,w1a,w2a=[T(W2.get((i,),K.zero)) for i in range(3)]
+            R0=u1*w0a-u0*w1a
+            Rs=u2*w0a-u0*w2a
+            Rp=u2*w1a-u1*w2a
+            dd=Ls*Rp-Rs*Lp
+            assert dd
+            Sraw=T((Lp*R0-Rp*L0).LC/dd.LC); Praw=T((Rs*L0-Ls*R0).LC/dd.LC)
+            den1=T.one-Sraw+Praw
+            dend=d*d-Sraw*d+Praw
+            assert den1 and dend
+            lamb=T(L1.LC/den1.LC)
+            Qraw=(x*x-Sraw*x+Praw)
+            Phead=wa+lamb*QB*Qraw
+            assert Phead.degree()==4
+            # Both-raw suffix: one ordinary moment determinant and one genuine E8 remainder.
+            Yweight=x*(1-x)*(x-(1-z))*(x-(1-z*d))
+            II=[sum((T(a)*inv(j+k+1) for (k,),a in Yweight.items()),T.zero) for j in range(8)]
+            def ypadd(f,g):
+                r0=[(f[i] if i<len(f) else T.zero)+(g[i] if i<len(g) else T.zero) for i in range(max(len(f),len(g)))]
+                while r0 and not r0[-1]: r0.pop()
+                return r0
+            def ypsc(k,p):
+                return ypadd([],[k*q for q in p])
+            def ypmul(f,g):
+                if not f or not g:return []
+                r0=[T.zero]*(len(f)+len(g)-1)
+                for i,w in enumerate(f):
+                    for j,v in enumerate(g):
+                        r0[i+j]+=w*v
+                return ypadd([],r0)
+            def ypval(f,g):
+                r0=[]
+                for a in f[::-1]:
+                    r0=ypadd(ypmul(r0,g),[a])
+                return r0
+            def coeff(g):
+                return [T(g.get((i,),K.zero)) for i in range(g.degree()+1)]
+            key_y=[1-z*Sraw+z*z*Praw,-2+z*Sraw,T.one]
+            pp_y=ypmul(ypmul([T.zero,T.one],[-x,T.one]),ypmul([-x,T.one],key_y))
+            ma=[T.zero,T.zero,x*x*inv(12),-x*inv(8),T(inv(20))]
+            moment=lambda f,j:sum((a*II[i+j] for i,a in enumerate(f)),T.zero)
+            aa=[4*moment(ma,j) for j in range(3)]
+            bb=[4*moment(ma,j+1) for j in range(3)]
+            cc=[moment(pp_y,j) for j in range(3)]
+            ha=aa[0]*(bb[1]*cc[2]-bb[2]*cc[1])-bb[0]*(aa[1]*cc[2]-aa[2]*cc[1])+cc[0]*(aa[1]*bb[2]-aa[2]*bb[1])
+            assert ha.degree()==6
+            de=aa[0]*bb[1]-aa[1]*bb[0]
+            rr0=cc[0]*bb[1]-bb[0]*cc[1]
+            rr1=aa[0]*cc[1]-cc[0]*aa[1]
+            Ds=D(x).exquo(x-(1-z))
+            b5=ypadd(ypsc(4*Ds,ypmul([rr0,rr1],ma)),
+                     ypsc(-4*x**4*inv(120),ypmul([rr0,rr1],coeff(Ds))))
+            b5=ypadd(b5,ypsc(-de*Ds,pp_y))
+            S8=ypmul(coeff(x*(x-1)*(x-d)),ypval(b5,[T.one,T(-z)]))
+            G6=QB*(x-1)*(x-d)*Qraw
+            PL=coeff(Phead); pinv=T(Phead.LC.inverse())
+            def ry(P):
+                r0=P[:]
+                while len(r0)>=5:
+                    r0=ypadd(r0,ypsc(-r0[-1]*pinv, [T.zero]*(len(r0)-5)+PL))
+                return [r0[i] if i<len(r0) else T.zero for i in range(4)]
+            from itertools import permutations
+            C4=[ry(q) for q in [S8,coeff(G6),coeff(x*G6),coeff(x*x*G6)]]
+            D8=T.zero
+            for perm in permutations(range(4)):
+                term=T((-1)**sum(perm[i]>perm[j] for i in range(4) for j in range(i+1,4)))
+                for j,i in enumerate(perm):term*=C4[j][i]
+                D8+=term
+            def gcd(a,b):
+                while b:a,b=b,div(a,b)[1]
+                return a*T(a.LC.inverse()) if a else a
+            rg=gcd(ha,de*D8)
+            assert rg.degree()==0 and D8.degree()==10
+            return (norm(dd.LC),norm(Phead.LC),ha.degree(),D8.degree(),rg.degree())
+
+        V=div(N*iF,Q)[1]
+        gate=x*f_s-R1+V*S1
+        assert inv_mod(gate,Q) is not None
+        I=[sum((T(c)*inv(z**i*(j+i+1)*(j+i+2)) for (i,),c in g1.items()),T.zero) for j in range(5)]
+        Hdet=I[0]*(I[2]*I[4]-I[3]**2)-I[1]*(I[1]*I[4]-I[2]*I[3])+I[2]*(I[1]*I[3]-I[2]**2)
+        assert Hdet
+        Acols,Bcols,Ccols,det2,red,trim,add,sc,sub,mul,power,reduce_a,ideal_rank=tail(Q)
+        eqs=[]
+        for i,j in ((0,1),(0,2),(1,2)):
+            D0=det2(Acols,Ccols,i,j); N0=det2(Acols,Bcols,i,j)
+            n0=sub(D0,N0); d0=sc(T(z),D0)
+            poly_a=[]
+            for k in range(3):
+                b0=T(U2.get((k,),K.zero))-V*T(W2.get((k,),K.zero))
+                poly_a=add(poly_a,sc(b0,mul(power(n0,k),power(d0,2-k))))
+            eqs.append(reduce_a(poly_a))
+        assert ideal_rank(eqs)==9
+        a,b=V.get((2,),K.zero),V.get((1,),K.zero)
+        assert a
+        third= -Q.get((2,),K.zero)/Q.LC+b/a
+        v=ev(Q,T(third))
+        assert v
+        return norm(a),norm(v.LC),norm(Hdet.LC),reverse(),both_raw()
+
+    p=113
+    zs=[z for z in range(p) if D(z)%p==0]
+    assert zs==[7,21,57,93,107] and 132%p
+    res=[]
+    for z in zs:
+        _,_,E=db(p,z)
+        assert E.degree()==3
+        rows=[]
+        for fac,m in S.factor_list(E)[1]:
+            assert m==1 and fac.is_irreducible
+            K=FiniteExtension(fac.monic())
+            assert K.is_Field
+            rows.append((fac.degree(),)+check(p,z,K,K.generator))
+        res.append((z,sorted(rows)))
+    assert res==[(7,[(3,44,61,48,3,(74,25,6,10,0))]),(21,[(3,48,40,98,3,(76,27,6,10,0))]),
+                 (57,[(3,98,108,101,3,(39,99,6,10,0))]),(93,[(3,92,15,112,3,(2,48,6,10,0))]),
+                 (107,[(1,67,69,54,3,(49,57,6,10,0)),(2,43,2,21,3,(56,54,6,10,0))])]
+    print("same-clock raw9/living10: both-live and mixed norms; rank-nine mixed quotients; both-raw 6/10 gcds",res)
+
+
+if '--proper-nonlocal-lobatto-equal-live10' in args:
+    proper_nonlocal_lobatto_equal_live10()

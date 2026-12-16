@@ -59,6 +59,77 @@ private theorem supported_sample_set {K : Type*} [Field K] [DecidableEq K] {d t 
 
 set_option maxHeartbeats 3000000
 
+/-- The supported final block pays both endpoint losses and the
+quotient dimension for its actual shifted pencil, for every
+surjective terminal chart and complementary initial guard. -/
+theorem ResidualBand.anchored_supported_guarded_endpoint_charges
+    {K κ η : Type*} [Field K] [Fintype κ] [DecidableEq κ] [DecidableEq η]
+    {d g p c : ℕ} (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0) (p₀ : 0<p) (pc : p≤c) (last : c≤d+1)
+    (G : (PhysicalPrefix (d+1) c → K) →ₗ[K] (η → K))
+    (L : ((PhysicalPrefix (d+1) c → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K)) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C₀ ⊓ annih P.W
+    rowLevel T₀ Y 0 p=rowLevel T₀ Y 0 c → g≤rowIngress T₀ 0 p c →
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H := D.ker ⊓ T.ker
+    let t := g-finrank K H
+    IsCompl G.ker H →
+    let A := shiftedChainPencil (t := t) (L.toLinearMap.comp W.mkQ)
+      (L.toLinearMap.comp T) (L.toLinearMap.comp D) G
+    Fintype.card κ+g=Fintype.card I ∧
+      t≤finrank K (A.map (evalRingHom (0:K))).mulVecLin.ker ∧
+      t≤finrank K (affineLeading A shiftedChainVariableRows).mulVecLin.ker := by
+  classical
+  intro T₀ C₀ Y flat paid I W D T H t split A
+  let Q := L.toLinearMap.comp W.mkQ
+  let B := L.toLinearMap.comp D
+  let C := L.toLinearMap.comp T
+  let X : Module.End K (I → K) := LinearMap.mulLeft K (fun i => P.x i.val)
+  have dimD : finrank K D.ker=g :=
+    (P.anchored_supported_block_kernel tri origin top p₀ pc last flat paid).2.1
+  have stable := (P.anchored_supported_terminal_clock_kernel tri origin top anchor units p₀ pc last flat paid).1
+  have ontoT : Function.Surjective T :=
+    P.prefix_clock_onto anchor origin (fun j => units _ (by omega) (by omega)) c
+  have ontoD : Function.Surjective D :=
+    (P.anchored_prefix_primitive_duality origin top tri (p₀.trans_le pc) last).2.2
+  have noK : L.toLinearMap.ker=⊥ := LinearMap.ker_eq_bot.mpr L.injective
+  have dKer : B.ker=D.ker := LinearMap.ker_comp_of_ker_eq_bot _ noK
+  have tKer : C.ker=T.ker := LinearMap.ker_comp_of_ker_eq_bot _ noK
+  have dimT : finrank K T.ker=g := by
+    have pa := T.finrank_range_add_finrank_ker
+    have pb := D.finrank_range_add_finrank_ker
+    rw [LinearMap.range_eq_top.mpr ontoT,finrank_top] at pa
+    rw [LinearMap.range_eq_top.mpr ontoD,finrank_top] at pb
+    exact (Nat.add_left_cancel (pa.trans pb.symm)).trans dimD
+  have quotient : Fintype.card κ+g=Fintype.card I := by
+    have p := D.finrank_range_add_finrank_ker
+    have chart := L.finrank_eq.trans (finrank_fintype_fun_eq_card _)
+    rw [LinearMap.range_eq_top.mpr ontoD,finrank_top,dimD,chart,finrank_fintype_fun_eq_card] at p
+    exact p
+  have ht : finrank K H+t=g :=
+    Nat.add_sub_of_le ((Submodule.finrank_mono (inf_le_left : H≤D.ker)).trans_eq dimD)
+  refine ⟨quotient,?_,?_⟩
+  · have witness := shiftedChainPencil_zero_nullity (t := t) Q C B G
+    rw [tKer] at witness
+    have s := support_complement_count (S := T.ker) (V := G.ker) (H := H) inf_le_right split
+    rw [dimT] at s
+    have eq : finrank K (T.ker ⊓ G.ker : Submodule K (I → K))=t :=
+      Nat.add_right_cancel (s.trans (ht.symm.trans (Nat.add_comm _ _)))
+    exact eq.symm.le.trans witness
+  · have witness := shiftedChainPencil_infinity_nullity (t := t) Q C B G X rfl D.ker dKer.ge stable
+    have s := support_complement_count (S := D.ker) (V := G.ker) (H := H) inf_le_left split
+    rw [dimD] at s
+    have eq : finrank K (D.ker ⊓ G.ker : Submodule K (I → K))=t :=
+      Nat.add_right_cancel (s.trans (ht.symm.trans (Nat.add_comm _ _)))
+    exact eq.symm.le.trans witness
+
 /-- The paid supported transfer, with the same guard and a basis
 of the entire shifted-chain kernel whose literal final coordinates
 are the translated moving columns. -/
@@ -146,17 +217,7 @@ theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis
   let Q := L.toLinearMap.comp W.mkQ
   let T := L.toLinearMap.comp A
   let D := L.toLinearMap.comp B
-  have ontoA : Function.Surjective A :=
-    P.prefix_clock_onto anchor origin (fun j => units _ (by omega) (by omega)) c
-  have ontoB : Function.Surjective B :=
-    (P.anchored_prefix_primitive_duality origin top tri (a₀.trans_le ac) last).2.2
   have ontoQ : Function.Surjective Q := L.surjective.comp W.mkQ_surjective
-  have dimA : finrank K A.ker=g := by
-    have pa := A.finrank_range_add_finrank_ker
-    have pb := B.finrank_range_add_finrank_ker
-    rw [LinearMap.range_eq_top.mpr ontoA,finrank_top] at pa
-    rw [LinearMap.range_eq_top.mpr ontoB,finrank_top] at pb
-    exact (Nat.add_left_cancel (pa.trans pb.symm)).trans dimC
   have noK : L.toLinearMap.ker=⊥ := LinearMap.ker_eq_bot.mpr L.injective
   have dKer : D.ker=B.ker := LinearMap.ker_comp_of_ker_eq_bot _ noK
   have tKer : T.ker=A.ker := LinearMap.ker_comp_of_ker_eq_bot _ noK
@@ -167,23 +228,9 @@ theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis
   let Pen := shiftedChainPencil (t := t) Q T D G
   let R := shiftedChainVariableRows
     (t := t) (κ := Fin (finrank K ((I → K) ⧸ W))) (η := Fin h)
-  have zero : t≤finrank K (Pen.map (evalRingHom (0:K))).mulVecLin.ker := by
-    have witness := shiftedChainPencil_zero_nullity (t := t) Q T D G
-    rw [tKer] at witness
-    have n := support_complement_count (S := A.ker) (V := G.ker) (H := H) inf_le_right split
-    rw [dimA] at n
-    change finrank K (A.ker ⊓ G.ker : Submodule K (I → K))+h=g at n
-    have eq : t=finrank K (A.ker ⊓ G.ker : Submodule K (I → K)) :=
-      Nat.add_right_cancel ((Nat.add_comm t h).trans (ht.trans n.symm))
-    exact eq.le.trans witness
-  have infi : t≤finrank K (affineLeading Pen R).mulVecLin.ker := by
-    have witness := shiftedChainPencil_infinity_nullity (t := t) Q T D G X rfl B.ker dKer.ge stable
-    have n := support_complement_count (S := B.ker) (V := G.ker) (H := H) inf_le_left split
-    rw [dimC] at n
-    change finrank K (B.ker ⊓ G.ker : Submodule K (I → K))+h=g at n
-    have eq : t=finrank K (B.ker ⊓ G.ker : Submodule K (I → K)) :=
-      Nat.add_right_cancel ((Nat.add_comm t h).trans (ht.trans n.symm))
-    exact eq.le.trans witness
+  obtain ⟨cardQ,zero,infi⟩ :=
+    P.anchored_supported_guarded_endpoint_charges anchor origin units top tri p₀ pc last
+      G L flat₂ paid₂ split
   let lo := if t=1 then 2 else 1
   let S := (Finset.Icc lo (d-t)).image (fun j : ℕ => ((j+1 : ℕ):K))
   obtain ⟨noZero,count⟩ := supported_sample_set units t₀
@@ -207,10 +254,7 @@ theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis
   let ℓ := Fintype.card I
   let m := finrank K ((I → K) ⧸ W)
   have cardI : ℓ=c-1 := physical_block_card (a₀.trans_le ac) last
-  have quotient : m+g=ℓ := by
-    have p := B.finrank_range_add_finrank_ker
-    rw [LinearMap.range_eq_top.mpr ontoB,finrank_top,dimC,finrank_fintype_fun_eq_card] at p
-    exact p
+  have quotient : m+g=ℓ := by simpa only [Fintype.card_fin] using cardQ
   have width' : ℓ+g*g≤d+2 := cardI.symm ▸ width
   have budget : Fintype.card (Fin (t+1) × I) <
       S.card+t+t+(t*Fintype.card (Fin m)+Fintype.card (Fin h)) := by

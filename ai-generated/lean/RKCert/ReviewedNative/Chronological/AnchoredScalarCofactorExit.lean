@@ -48,6 +48,82 @@ private theorem terminal_card {n c : ℕ} (hc : c ≤ n) (nz : c ≠ 0) :
   have h := (Fintype.card_congr f).trans (Fintype.card_fin _)
   omega
 
+/-- Retaining all constant rows of an actual shifted-chain pencil,
+its two endpoint charges and exceptional nonzero samples bound the
+degree of a whole-kernel primitive polynomial final profile. -/
+theorem shiftedChainPencil_scalar_cofactor_cost
+    {K ι κ η : Type*} [Field K] [Fintype ι] [DecidableEq ι]
+    [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {t g : ℕ}
+    (Q T D : (ι → K) →ₗ[K] (κ → K)) (G : (ι → K) →ₗ[K] (η → K))
+    (ontoQ : Function.Surjective Q) (ontoG : Function.Surjective G)
+    (rank : Fintype.card κ+g=Fintype.card ι) :
+    let A := shiftedChainPencil (t := t) Q T D G
+    let R := shiftedChainVariableRows (t := t) (κ := κ) (η := η)
+    let τ := algebraMap K[X] (RatFunc K)
+    t≤finrank K (A.map (evalRingHom (0:K))).mulVecLin.ker →
+    t≤finrank K (affineLeading A R).mulVecLin.ker →
+    ∀ (bad : Finset K) (v : (Fin (t+1) × ι) → RatFunc K) (p u : ι → K[X]) (j : ι),
+      0∉bad →
+      (∀ a∈bad, 2≤finrank K (A.map (evalRingHom a)).mulVecLin.ker) →
+      p j≠0 →
+      (A.map τ).mulVecLin v=0 →
+      (∀ w∈(A.map τ).mulVecLin.ker, ∃ a : RatFunc K, w=a • v) →
+      (∀ i, v (Fin.last t,i)=τ (p i)/τ (p j)) →
+      (∑ i, u i*p i=1) →
+      (p j).natDegree+bad.card+(t-1)+(t-1)+Fintype.card η+1 ≤ Fintype.card ι+t*g := by
+  classical
+  intro A R τ zero leading bad v p u j off high p0 vker line profile bezout
+  let seed : (Fin t × κ ⊕ η) ↪ ChainPencilRow t κ η := ⟨Sum.inr,Sum.inr_injective⟩
+  have const (i : Fin t × κ ⊕ η) : seed i ∉ R := by
+    intro h
+    obtain ⟨_,_,eq⟩ := Finset.mem_map.mp h
+    cases eq
+  have deg (i j) : (A i j).natDegree ≤ if i ∈ R then 1 else 0 :=
+    shiftedChainPencil_affine Q T D G i j
+  have dc (i : Fin t × κ ⊕ η) (j : Fin (t+1) × ι) : (A (seed i) j).natDegree ≤ 0 := by
+    simpa only [const i,ite_false] using deg (seed i) j
+  have onto := constant_seed_rational_onto A seed dc
+    (shiftedChainPencil_constant_onto (t := t) Q T D G 0 ontoQ ontoG)
+  have cofactor := rational_rank_one_profile_cofactor_budget A R (insert 0 bad) seed const deg
+    onto (fun i => (Fin.last t,i)) j p u v p0 vker line profile bezout
+  have finite : bad.card ≤ ∑ a ∈ bad, (finrank K (A.map (evalRingHom a)).mulVecLin.ker-1) := by
+    rw [← show (∑ _ ∈ bad, (1:ℕ))=bad.card by simp]
+    apply Finset.sum_le_sum
+    intro a ha
+    have := high a ha
+    omega
+  let zLoss := finrank K (A.map (evalRingHom (0:K))).mulVecLin.ker-1
+  let iLoss := finrank K (affineLeading A R).mulVecLin.ker-1
+  let bLoss := ∑ a ∈ bad, (finrank K (A.map (evalRingHom a)).mulVecLin.ker-1)
+  have lowerZ : t-1 ≤ zLoss := Nat.sub_le_sub_right zero 1
+  have lowerI : t-1 ≤ iLoss := Nat.sub_le_sub_right leading 1
+  have known : (p j).natDegree+(zLoss+bLoss)+iLoss+(t*Fintype.card κ+Fintype.card η)+1 ≤
+      t*Fintype.card ι+Fintype.card ι := by
+    rw [Finset.sum_insert off,Fintype.card_sum,Fintype.card_prod,Fintype.card_fin,
+      Fintype.card_prod,Fintype.card_fin,Nat.add_mul,one_mul] at cofactor
+    exact cofactor
+  have smaller : (p j).natDegree+((t-1)+bad.card)+(t-1)+(t*Fintype.card κ+Fintype.card η)+1 ≤
+      t*Fintype.card ι+Fintype.card ι :=
+    (Nat.add_le_add_right (Nat.add_le_add_right
+      (Nat.add_le_add (Nat.add_le_add_left (Nat.add_le_add lowerZ finite) _) lowerI) _) _).trans known
+  have mult : t*Fintype.card κ+t*g=t*Fintype.card ι := by rw [← Nat.mul_add,rank]
+  clear * - smaller mult
+  omega
+
+/-- The common end-count normalization for the cofactor cost of a
+rank-one guarded pencil, in terms of its physical terminal cut. -/
+theorem shiftedChainPencil_scalar_cofactor_rank_budget {q b t g h ell c : ℕ} (t₀ : 0<t)
+    (ends : t+h=g) (width : ell+1=c)
+    (cost : q+b+(t-1)+(t-1)+h+1≤ell+t*g) :
+    q+b+2*g+h*(g-1)≤c+g*g := by
+  have hg : h*(g-1)+h=h*g := by
+    calc
+      h*(g-1)+h = h*(g-1)+h*1 := by rw [Nat.mul_one]
+      _ = h*((g-1)+1) := (Nat.mul_add _ _ _).symm
+      _ = h*g := by rw [Nat.sub_add_cancel (by omega : 1≤g)]
+  have mult : t*g+h*g=g*g := by rw [← Nat.add_mul,ends]
+  omega
+
 /-- Conditional on a primitive scalar final profile of the entire
 guarded kernel, the actual first-deficient cofactor estimates give
 degree plus exceptional starts at most m−5. The nonzero finite
@@ -92,20 +168,7 @@ theorem ResidualBand.first_deficient_scalar_cofactor_budget
   let D := L.toLinearMap.comp B
   let Y := L.toLinearMap.comp T
   let R := shiftedChainVariableRows (t := t) (κ := κ) (η := η)
-  let seed : (Fin t × κ ⊕ η) ↪ ChainPencilRow t κ η := ⟨Sum.inr,Sum.inr_injective⟩
-  have const (i : Fin t × κ ⊕ η) : seed i ∉ R := by
-    intro h
-    obtain ⟨_,_,eq⟩ := Finset.mem_map.mp h
-    cases eq
-  have deg (i j) : (A i j).natDegree ≤ if i ∈ R then 1 else 0 :=
-    shiftedChainPencil_affine Q Y D G i j
-  have dc (i : Fin t × κ ⊕ η) (j : Fin (t+1) × I) : (A (seed i) j).natDegree ≤ 0 := by
-    simpa only [const i,ite_false] using deg (seed i) j
   have ontoQ : Function.Surjective Q := L.surjective.comp W.mkQ_surjective
-  have onto := constant_seed_rational_onto A seed dc
-    (shiftedChainPencil_constant_onto (t := t) Q Y D G 0 ontoQ ontoG)
-  have cofactor := rational_rank_one_profile_cofactor_budget A R (insert 0 bad) seed const deg
-    onto (fun i => (Fin.last t,i)) j p u v p0 vker line profile bezout
   let h := finrank K H
   have ⟨half,zero,leading⟩ : 2*h ≤ g ∧ t ≤ finrank K (A.map (evalRingHom (0:K))).mulVecLin.ker ∧
       t ≤ finrank K (affineLeading A R).mulVecLin.ker :=
@@ -131,39 +194,13 @@ theorem ResidualBand.first_deficient_scalar_cofactor_budget
   have rankB := B.finrank_range_add_finrank_ker
   have chart := L.finrank_eq.trans (finrank_fintype_fun_eq_card _)
   rw [LinearMap.range_eq_top.mpr bOnto,finrank_top,chart,bDim,finrank_fintype_fun_eq_card] at rankB
-  have finite : bad.card ≤ ∑ a ∈ bad, (finrank K (A.map (evalRingHom a)).mulVecLin.ker-1) := by
-    rw [← show (∑ _ ∈ bad, (1:ℕ))=bad.card by simp]
-    apply Finset.sum_le_sum
-    intro a ha
-    have := high a ha
-    omega
-  let zLoss := finrank K (A.map (evalRingHom (0:K))).mulVecLin.ker-1
-  let iLoss := finrank K (affineLeading A R).mulVecLin.ker-1
-  let bLoss := ∑ a ∈ bad, (finrank K (A.map (evalRingHom a)).mulVecLin.ker-1)
-  have lowerZ : t-1 ≤ zLoss := Nat.sub_le_sub_right zero 1
-  have lowerI : t-1 ≤ iLoss := Nat.sub_le_sub_right leading 1
-  have known : (p j).natDegree+(zLoss+bLoss)+iLoss+(t*Fintype.card κ+h)+1 ≤ t*ell+ell := by
-    rw [Finset.sum_insert off,Fintype.card_sum,Fintype.card_prod,Fintype.card_fin,hdim,
-      Fintype.card_prod,Fintype.card_fin,Nat.add_mul,one_mul] at cofactor
-    exact cofactor
-  have smaller : (p j).natDegree+((t-1)+bad.card)+(t-1)+(t*Fintype.card κ+h)+1 ≤ t*ell+ell :=
-    (Nat.add_le_add_right (Nat.add_le_add_right
-      (Nat.add_le_add (Nat.add_le_add_left (Nat.add_le_add lowerZ finite) _) lowerI) _) _).trans known
-  have mult : t*Fintype.card κ+t*g=t*ell := by rw [← Nat.mul_add,rankB]
-  have cost : (p j).natDegree+bad.card+(t-1)+(t-1)+h+1 ≤ ell+t*g := by
-    clear * - smaller mult
-    omega
+  have cost := shiftedChainPencil_scalar_cofactor_cost (t := t) Q Y D G ontoQ ontoG rankB
+    zero leading bad v p u j off high p0 vker line profile bezout
+  rw [hdim] at cost
+  change (p j).natDegree+bad.card+(t-1)+(t-1)+h+1≤ell+t*g at cost
   refine ⟨first_deficient_scalar_cofactor_arithmetic large ends pos width cost,?_⟩
-  have gh : h*(g-1)+h = h*g := by
-    calc
-      h*(g-1)+h = h*(g-1)+h*1 := by rw [Nat.mul_one]
-      _ = h*((g-1)+1) := (Nat.mul_add _ _ _).symm
-      _ = h*g := by rw [Nat.sub_add_cancel (by omega : 1≤g)]
-  have eq : t*g+h*g=g*g := by rw [← Nat.add_mul,ends]
   change ell+1=g*g+5*g at width
-  change (p j).natDegree+bad.card+2*g+h*(g-1) ≤ 2*g*g+5*g
-  rw [Nat.mul_assoc]
-  clear * - cost gh eq ends width pos
-  omega
+  have main := shiftedChainPencil_scalar_cofactor_rank_budget pos ends width cost
+  exact main.trans_eq (by rw [Nat.mul_assoc]; omega)
 
 end RKResearch.Certified.Graded.Chronological

@@ -818,20 +818,255 @@ def exclude_side_mask_zero_third_tap(u):
     print("Affine side terminal sole mask / old penultimate: 92 old boxes, 184 first-clock cuts >2^-13; no second-clock lifts.")
 
 
+def old_penultimate_one_a_formal(shared):
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    A,a,*ms=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
+    P,X,G,D,S2,e,H,Gb,b,Q,Kn,Cn,J,M,pn=shared["affine"](A,a,ms)
+    Q1=Q.exquo(X-1)
+    Fb=(a-1)**2*S2*e
+    old=(A.one,a,b)
+    T=A.one
+    cs=3*S2*D
+    # Y is the real first clock, Z the real second clock.
+    V,Y,Z=ring("Y,Z",A.to_domain()); U=V.ground_new
+    def ev(P,t):
+        return sum((U(c)*t**j for (j,),c in P.items()),V.zero)
+    def norm(R):
+        I=G(S2*e*R.evaluate(X,A.one))*Q.exquo(X-1)
+        I+=G(2*e*R.evaluate(X,a))*Q.exquo(X-G(a))
+        I-=G(D*R.evaluate(X,b))*Q.exquo(X-G(b))
+        q=(Kn*I-2*G(D*Fb)*R).exquo(Q)
+        # The two numerator factors of the interpolant are exact.
+        I.exquo(G((a-1)**2)); q.exquo(G((a-1)**2))
+        return ((Cn*q-2*G(H)*I).exquo(G(D*S2*(a-1)**2)),3*q.exquo(G((a-1)**2)))
+    bases=[norm(X**j)for j in range(5)]
+    for j,(Bj,_)in enumerate(bases):
+        for c in (Bj-G(b**j)*bases[0][0]).values():assert c.rem(e)==0
+    # The leading B_P coefficient after division by E is a formal unit
+    # at each linear old pole: test P=X^j-b^j in the actual homogeneous basis.
+    assert all(any((Bj[2,]-b**j*bases[0][0][2,]).evaluate(a,x)for j,(Bj,_)in enumerate(bases))for x in (1,2,3))
+    Cx=ev(Cn,Y)
+    k1=Kn[1,];k2=Kn[2,]
+    rho=(Cn*(G(k1+k2*T)+G(k2)*X)-2*G(H)*Q1).exquo(G(Kn.evaluate(X,T)))
+    mom=[M(X**j*Q1)for j in range(5)]
+    q=[U(mom[j+1])-Z*U(mom[j])for j in range(4)]
+    a0=q[1]*q[1]-q[0]*q[2]; b0=q[1]*q[2]-q[0]*q[3]; g0=q[2]*q[2]-q[1]*q[3]
+    mask=ev(rho,Y)*(g0-U(T)*b0+U(T*T)*a0)+Cx*(b0-(U(T)+Y)*a0)
+    t=Z-Y-2
+    px=ev(pn,Y)
+    ux1=-6*(a-1)*(2*a*a-10*a+11)
+    # 4 E U_{J(XK)}/gamma = p_n(0)+u1_n X.
+    bx,ux=norm(J(X*Kn))
+    assert bx==G(H)*(pn-4*G(e)*X)
+    assert ux==G(H)*(G(pn[0,])+G(ux1)*X)
+    LX=U(pn.get((1,),A.zero))+U(pn.get((2,),A.zero))*(Y+Z)
+    HX=4*U(e)*Y+U(pn[0,])+U(ux1)*Z+t*px
+    cr=[]
+    for B,Uj in bases:
+        LR=U(B[1,])+U(B[2,])*(Y+Z)
+        TR=ev(Uj,Z)+t*ev(B,Y)
+        row=LX*TR-HX*LR
+        assert row.degree(Y)<=2 and row.degree(Z)<=2
+        cr.append(V.from_dict({ij:c.exquo(e) for ij,c in row.items()}))
+    # Exact collision centres before enclosing sealed data.
+    assert Cn.evaluate(X,4-a)==H
+    assert H.gcd(Cn[1,]*cs*D*S2*e)==A.one
+    assert Gb.gcd(e*D*S2*H)==A.one
+    def at_y(pol,y0):
+        return [sum(c*y0**j if j else c for (j,k),c in pol.items()if k==i) for i in range(3)]
+    for c in at_y(mask,4-a):
+        if c:c.exquo(H)
+    for c in at_y(mask,b):
+        if c:c.exquo(Gb)
+    for row in cr:
+        for c in at_y(row,4-a):
+            if c:c.exquo(H)
+    g=Gb
+    for j,(B,_) in enumerate(bases):
+        B.evaluate(X,4-a).exquo(H)
+        g=g.gcd(B[2,]-b**j*bases[0][0][2,])
+        (B-G(b**j)*bases[0][0]).evaluate(X,b).exquo(Gb)
+    assert g==A.one
+    assert mask.degree(Y)<=2 and mask.degree(Z)<=2
+    return mask,cr,bases
+
+def exclude_old_penultimate_one_a(u):
+    Ball=u["Ball"]
+    shared=run_path(str(base/"sdirk16-affine-linked-terminal-one-third-replay.py"))
+    one,zero,RT,VT,R0,R1,R2,M,add,mul,scale,sub,quo,sep,margin,peval,cover,tighten,hull,mu,xxadd,xxmul,xxsc=(u[k] for k in (
+        "one","zero","RT","VT","R0","R1","R2","M","add","mul","scale","sub","quo","sep","margin","peval","cover","tighten","hull","mu",
+        "xap","xmul","xsc"))
+    enc=shared["enclose_coefficients"](one,zero,[M([zero]*j+[one])for j in range(7)])
+    Mf,Rf,bases=old_penultimate_one_a_formal(shared)
+    ec=[-17*one,39*one,-24*one,4*one]
+    old_guards=shared["old_guards"]
+    # Two outer coefficient levels: z index, then y index, each carrying an a-polynomial.
+    Ms=[[enc(Mf.get((j,k),Mf.ring.domain.zero))for j in range(3)]for k in range(3)]
+    R=RT(one); Vr=VT(one)
+    const_enc=enc
+    Rs=[[add(*(scale(const_enc(p.get((j,k),p.ring.domain.zero)),r)for p,r in zip(Rf,R)))for j in range(3)]for k in range(3)]
+    def epa(p,x):
+        t=p[-1]
+        for v in p[-2::-1]:t=add(mul(t,x),v)
+        return t
+    B=[-one,2*one];RP=[list(row)for row in zip(R0,R1,R2)]
+    vb,pb=epa([[v]for v in Vr],B),epa(RP,B)
+    FP=[None]*3
+    for j in range(3):
+        rp=add(*(mul(p,const_enc(raw.get((j,),raw.ring.domain.zero)))for p,(raw,_)in zip(RP,bases)))
+        vp=add(*(scale(const_enc(raw.get((j,),raw.ring.domain.zero)),v)for v,(raw,_)in zip(Vr,bases)))
+        FP[j]=quo(sub(mul(vb,rp),mul(pb,vp)),ec)
+    assert list(map(len,FP))==[10]*3
+    def cut_w(j,k):return xxadd(xxmul(Ms[j],Rs[k]),xxsc(xxmul(Ms[k],Rs[j]),[-one]))
+    w20,w21,w10=cut_w(2,0),cut_w(2,1),cut_w(1,0)
+    Jp=xxadd(xxmul(w20,w20),xxsc(xxmul(w21,w10),[-one]))
+    assert len(Jp)==9
+    @__import__("functools").lru_cache(None)
+    def powp(a,n): # 0..2 index of the F coefficients
+        if not n:return [one]
+        return mul(FP[a],powp(a,n-1))
+    n=len(Jp)-1
+    S=[[2*one],scale(FP[1],-1)]
+    Bf=mul(FP[0],FP[2])
+    for j in range(2,n+1):S.append(sub(scale(mul(FP[1],S[-1]),-1),mul(Bf,S[-2])))
+    result=add(*(mul(mul(Jp[i],Jp[i]),mul(powp(0,i),powp(2,n-i)))for i in range(n+1)),
+               *(mul(mul(Jp[i],Jp[j]),mul(S[j-i],mul(powp(0,i),powp(2,n-j))))
+                 for j in range(1,n+1) for i in range(j)))
+    assert len(result)==133
+    sep(result[-1])
+    gb=[-9*one,23*one,-14*one,2*one]
+    for d,mul0 in (([-one,one],12),([-2*one,one],8),([-3*one,one],4),(gb,2)):
+        for _ in range(mul0):
+            fv,rv=quo(result,d),quo(result[::-1],d[::-1])[::-1]
+            ends=[(max(l.lo,r.lo),min(l.hi,r.hi))for l,r in zip(fv,rv)]
+            assert all(x<=y for x,y in ends)
+            result=[Ball(x,y)for x,y in ends]
+    assert len(result)==103
+    sep(result[-1])
+    for old in (1,2,3):sep(peval(result,old*one))
+    def fast_tighten(poly,box):
+        deriv=[i*v for i,v in enumerate(poly) if i]
+        lo,hi=box.lo,box.hi
+        for _ in range(9):
+            derivative=peval(deriv,Ball(lo,hi))
+            if not margin(derivative):break
+            c=(lo+hi)//2
+            delta=-peval(poly,Ball(c))/derivative
+            x,y=max(lo,c+delta.lo),min(hi,c+delta.hi)
+            if x>y:return None
+            if x==lo and y==hi:break
+            lo,hi=x,y
+        return Ball(lo,hi)
+    def quadratic_cover(pol):
+        if len(pol)==2:
+            return [-pol[0]/sep(pol[1])]
+        c0,c1,c2=pol
+        sep(c2)
+        d=c1*c1-4*c0*c2
+        if d.hi<0:return []
+        root=Ball(isqrt(max(0,d.lo)*Ball.unit),isqrt(d.hi*Ball.unit)+1)
+        x,v=(-c1-root)/(2*c2),(-c1+root)/(2*c2)
+        if max(x.lo,v.lo)<=min(x.hi,v.hi):
+            return [Ball(min(x.lo,v.lo),max(x.hi,v.hi))]
+        return [x,v]
+    # Exercise the directed quadratic branch cases before using it on the cover.
+    assert len(quadratic_cover([2*one,-3*one,one]))==2
+    assert not quadratic_cover([one,zero,one])
+    touch=quadratic_cover([zero,zero,one])
+    assert len(touch)==1 and touch[0].contains0()
+    straddle=quadratic_cover([Ball(-Ball.unit//4,Ball.unit//4),zero,one])
+    assert len(straddle)==1 and straddle[0].lo<=-Ball.unit//2 and straddle[0].hi>=Ball.unit//2
+    arange=cover(result,64)
+    special=[fast_tighten(gb,x)or x for x in cover(gb,85)]
+    # Reduce modulo the exactly known special factor to avoid evaluating
+    # a high-degree polynomial across the uncontracted algebraic root.
+    rem=result[:]
+    for j in range(len(rem)-1,2,-1):
+        c=rem[j]/gb[-1]
+        for k in range(3):rem[j-3+k]-=c*gb[k]
+    assert len(arange)==54 and len(special)==3
+    for x in special:sep(peval(rem[:3],x))
+    unresolved=[]; counts=[0]*5; cuts=[]; restored_y=0
+    def mid(x):return (x.lo+x.hi)/(2*Ball.unit)
+    for a0,specialized in ([(x,False)for x in arange]+[(x,True)for x in special]):
+        a=fast_tighten(gb if specialized else result,a0)or a0
+        guards=old_guards(a)[:7]
+        if any(g.contains0()for g in guards):
+            unresolved.append(("a guard",mid(a),[i for i,g in enumerate(guards)if g.contains0()]))
+            continue
+        F=[peval(p,a)for p in FP]
+        if not margin(F[-1]):
+            unresolved.append(("F lead",mid(a),[mid(g)for g in F]));continue
+        if specialized:
+            b=2*a-one
+            assert peval(F,b).contains0()
+            F=quo(F,[-b,one])
+            assert len(F)==2
+        ya=quadratic_cover(F);counts[0]+=len(ya)
+        if specialized:
+            assert len(ya)==1
+            restored_y+=1
+        old=(one,a,2*a-one)
+        K,C,gamma,Q,model,compat=linked_data(u,old)
+        Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
+        Ur,Br=model(R)
+        p=add([zero,one],Bx)
+        f=mu(K)
+        qs=[M([zero]*j+Q)for j in range(4)]
+        O=u["omega_polynomial"](qs,lambda a,b:a*b,lambda a,b:a-b)
+        J0=[peval(r,a)for r in Jp]
+        ZQ=[[peval(v,a)for v in c]for c in Ms]
+        for y0 in ya:
+            y=fast_tighten(F,y0)or y0
+            jcut=margin(peval(J0,y))
+            if jcut:
+                counts[1]+=1;cuts.append(jcut);continue
+            counts[2]+=1
+            cc=[peval(v,y)for v in ZQ]
+            if not margin(cc[-1]):
+                unresolved.append(("Z lead",mid(a),mid(y),*[mid(v)for v in cc]));continue
+            zz=quadratic_cover(cc)
+            counts[3]+=len(zz)
+            f0=peval(f,y);sy=peval(C,y)*peval(O,y)
+            for z0 in zz:
+                z=fast_tighten(cc,z0)or z0
+                oz=peval(O,z)
+                N=sy*peval(K,z)+f0*oz
+                D=peval(quo(sub(scale(f,sy),scale(mul(C,O),f0)),[-y,one]),z)
+                d=z-y-2
+                lx=p[1]+p[2]*(y+z);hx=y+peval(Ux,z)+d*peval(p,y)
+                lr=Br[1]+Br[2]*(y+z);tr=peval(Ur,z)+d*peval(Br,y)
+                ns=[lx*N+hx*D,lr*N+tr*D,lx*tr-hx*lr]
+                x=max(map(margin,ns))
+                if x:
+                    counts[4]+=1;cuts.append(x)
+                else:unresolved.append(("early",mid(a),mid(y),mid(z),[mid(v)for v in ns]))
+    assert restored_y==3 and counts==[111,20,91,176,176] and not unresolved,(restored_y,counts,unresolved)
+    assert min(cuts)>Ball.unit//1024
+    print("Affine sole mask T=1, old penultimate a: degree 102 (54+3 old), 111 first boxes; 20 inner cuts and 176 actual early cuts >2^-10.")
+
+
 if __name__=="__main__":
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
     saved=Ball.bits,Ball.unit
     try:
-        Ball.bits=896
+        from sys import argv
+        one_a=argv[1:]==["--old-penultimate-early-one-a"]
+        Ball.bits=2304 if one_a else 896
         Ball.unit=1<<Ball.bits
         p=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))
-        p["prepare"]()
+        if one_a:
+            p["prepare"](radius_bits=1700,rounds=24)
+        else:
+            p["prepare"]()
         u=p["prepare"].__globals__
         u["u"]["omega_guard"]()
         hankel_guard()
-        from sys import argv
-        if argv[1:]==["--old-penultimate-third-graph"]:
+        if one_a:
+            exclude_old_penultimate_one_a(u)
+        elif argv[1:]==["--old-penultimate-third-graph"]:
             exclude_side_mask_zero_third_tap(u)
             exclude_joint_linear_identity(u,linked_data,check_mask=True)
         elif argv[1:] in (["--old-penultimate-guards"],["--old-penultimate-cubic-pivot"]):

@@ -1234,6 +1234,177 @@ Run `sdirk16-affine-masked-terminal-hankel.py --old-penultimate-third-graph`
 for the four side zero-tap projections and the shared slope
 boxes. The terminal-one zero-tap replay is unchanged.
 
+### The regular terminal-one sole-mask role with penultimate \(a\)
+
+Keep the preceding regular affine sole-terminal-mask hypotheses,
+with \(T=1,\ \tau=a,\ d=b\) and \(b=2a-1\). Both starts are non-old.
+The regular old scales
+\(D,S_2,E_b,H_0,3a-5\) are nonzero, and the feed, protected
+isolation, weighted adjoint, nonzero shares, distinctness,
+nonzero grouped mean and absence of a length-three pure mean
+kernel are as above. Use the already proved penultimate model
+guards \(V_1(b)\ne0\), \([X^2]B_P\ne0\), and nonsingular
+\(\mathsf H_T\), together with the regular primitive scale \(\gamma\ne0\).
+The argument uses only the actual terminal and early scalar and paid
+equations; it does not
+assume which of \(b,w\) is the third live clock. The goal is to exclude
+the role by a single projected real parameter and the actual
+first- and second-clock conditions.
+
+#### Two homogeneous eliminations
+
+Let \(Q_1=Q/(X-1)\), and use the earlier model
+\(P=V_1(b)R_a-R_a(b)V_1\). Keep \(K_n=2DK,\ C_n=3S_2DC\),
+\(c_s=3S_2D,\ e=E_b\), and \(H_0=(a-3)(a-2)^2(a-1)^3\).
+In the scalar mask equation and the early compatibility \(\mathscr R\)
+of (6)–(8), use the polynomial scales
+\[
+ \begin{aligned}
+ F&\coloneqq (2H_0/D)B_P,\\
+ L&\coloneqq \rho_n(y)\Omega_T(z)+C_n(y)N(y,z),\\
+ R&\coloneqq(8H_0e/D)\det(r_X,r_{R_1}),\\
+ \rho_n(X)&\coloneqq
+ \frac{C_n(X)K_n[X,1]-2H_0Q_1(X)}{D}.
+ \end{aligned}                                                   \tag{31}
+\]
+Here \(\Omega_T,N\) are the four-site scalar cofactors (5).
+The scale for \(L\) relative to (6) is \(-c_s/K(1)\).
+These are polynomial identities: in the model bank first
+use \(\widetilde B_R=B_n/(DS_2(a-1)^2)\) and
+\(\widetilde U_R=3U_n/(a-1)^2\).
+The exact \(e\) quotient in \(F=\widetilde B_P/e\) uses \(P(b)=0\).
+The raw compatibility determinant in the \(4e\)-scaled \(X\) row
+and the \((2H_0e/D)\)-scaled terminal row also has an exact coefficient
+factor \(e\), checked on the five monomial terminal models before
+enclosing the sealed head. Dividing it gives \(R\) in (31).
+All scales are nonzero in the actual chart.
+
+Both \(L,R\) have bidegree at most \((2,2)\) in \((y,z)\).
+Writing their ascending \(z\)-coefficients as \(l_i,r_i\), set
+\(w_{ij}\coloneqq l_i r_j-l_j r_i\).
+The padded quadratic/quadratic resultant
+\[
+                  \mathscr E\coloneqq w_{20}^2-w_{21}w_{10}        \tag{32}
+\]
+must vanish at the actual \(a,y\); the evaluation kernel at the
+true \(z\) requires no leading-degree assumption on the terminal
+comparison. The outer padded resultant is \(\operatorname{Res}_y(F,\mathscr E)\).
+Here \(F\) has old degree at most nine and \(y\)-degree two.
+One may compute the latter resultant without monic division:
+if \(\mathscr E=\sum g_i y^i\) padded to \(n=8\), put
+\(S_0=2,\ S_1=-F_1,\ S_i=-F_1S_{i-1}-F_0F_2S_{i-2}\).
+The coefficient formula is
+\[
+ \operatorname{Res}_y(F,\mathscr E)=
+ \sum_i g_i^2 F_0^i F_2^{n-i}
+   +\sum_{i<j}g_i g_j F_0^i F_2^{n-j}S_{j-i}.
+\]
+It follows from \(F_2^n\mathscr E(y_1)\mathscr E(y_2)\) in the fraction field
+and is a polynomial identity, including specialized degree drops.
+The degree-132 coefficient of this projection separates.
+
+#### Exact local factors and restored old fibres
+
+There are two useful common ideals in the lifted first clock.
+At the old poles \(a=1,2,3\) use \(Y=y+a-4\).
+The identity \(C_n(4-a)=H_0\) and the exact bank calculation give
+\(F(0)\in(H_0)\) and all coefficients of \(L,R\) in
+\((H_0,Y)\), viewed as polynomials in \(z\).
+All these constant evaluations are checked before enclosing
+the head. Therefore \(\mathscr E\in(H_0,Y)^4\).
+
+Prove the factor before specialization. Take the generic old-null
+model \(\sum_{j=1}^4 p_j(X^j-b^j)\) with independent \(p_j\),
+and keep the terminal model and moment coefficients formal. At
+each of the three linear old primes the leading coefficient of
+\(F\) is a unit in the resulting valuation ring: at least one
+coefficient of \(p_j\), checked on \(X^j-b^j\), is a unit.
+Writing the valuation as \(v\), the two translated roots
+\(Y_1,Y_2\) are integral and satisfy
+\(v(Y_1)+v(Y_2)\ge v(H_0)\) by their product. Hence
+\(v(\mathscr E(Y_i))\ge4\min(v(H_0),v(Y_i))\), which proves the exact
+\(H_0^4\) factor in the outer resultant.
+At the roots of \(G_b=2a^3-14a^2+23a-9\) use \(Y=y-b\).
+Now \(F(0)\in(G_b)\) and all scalar \(L\)-coefficients lie in
+\((G_b,Y)\), with no such assertion required for \(R\).
+Two scalar rows of the Sylvester determinant give
+\(\mathscr E\in(G_b,Y)^2\), and the same product argument yields
+\(G_b^2\). At each prime of \(G_b\) at least one monomial leading
+witness for \(F\) is a unit, by the family gcd check, and the removed
+coefficient scales are units there. Euclidean division by these
+factors in \(a\) uses only constant leading coefficients. Its remainder
+is zero in the formal coefficient ring, so the identities specialize to
+the actual \(P\), terminal model and sealed moments. This does not
+assert that the actual leading coefficient is a unit at a forbidden
+pole. The removals leave degree \(102\).
+
+The old poles are forbidden, but \(G_b=0\) is not: it is the
+exact \(C(b)=0\) family. At those parameters alone the first
+polynomial has factor \(y-b\), and a genuine first clock is
+non-old. Restore all its real parameter roots using
+\(F/(y-b)\) there. Every ordinary parameter box uses the
+undivided \(F\). The reduced degree-102 polynomial and the restored cubic give
+54 ordinary and three restored boxes. The three cubic roots
+are distinct, by the sign changes on \((0,1),(1,2),(3,5)\).
+The exact degree-at-most-two remainder of the reduced projection
+modulo \(G_b\) separates on all three restored boxes.
+Their fibre division is by the exact forbidden \(y-b\) only,
+not by a near collision in an ordinary box.
+
+#### Test the actual early rows
+
+The three-site cardinal identity gives \(\Omega_Q(y)=D_zD_w\ne0\).
+Define the pair using the first calibration and
+\(f=(J-I)K\):
+\[
+ \begin{aligned}
+ s_y&\coloneqq C(y)\Omega_Q(y),\\
+ N_0&\coloneqq s_y K(z)+f(y)\Omega_Q(z),\\
+ D_0&\coloneqq\frac{s_y f(z)-f(y)C(z)\Omega_Q(z)}{z-y}.
+ \end{aligned}                                                   \tag{33}
+\]
+The numerator of \(D_0\) vanishes at \(z=y\) identically.
+Since \(u_z=-f(y)\Omega_Q(z)/s_y\), the actual vector
+\(((z-y)V_z,\delta)\) equals \((z-y)(N_0,D_0)/s_y\).
+It is nonzero even if the second strict coefficient vanishes:
+\(\delta+C(z)V_z=\gamma Q(z)\ne0\).
+Thus the lifts must satisfy both \(r_{R_1}\cdot(N_0,D_0)=0\)
+and \(r_X\cdot(N_0,D_0)=0\), not just their compatibility.
+The scalar quadratic (6) is not the zero polynomial by the
+Hankel guard. Both \(z\) and \(w\) are roots by symmetry of its
+scalar moment derivation, so its leading coefficient is nonzero
+in a genuine frame.
+On the directed lifts the leading coefficients separate.
+Both real roots of each lifted quadratic are covered by the
+outward formula. For a discriminant enclosure \([l,h]\) in
+fixed-point units \(2^{-q}\), if \(h<0\) there is no real root;
+otherwise the integer square roots of
+\(2^q\max(0,l)\) and \(2^q\max(0,h)\), rounded down and up
+respectively, enclose every needed radical. When the two root
+boxes overlap the replay takes their union hull. The same
+procedure is used for the first-clock quadratic; at a restored
+fibre the exact quotient is linear. Direct interval Newton
+intersections preserve all roots, not only simple ones.
+
+There are 111 first-clock boxes; in 20 of them the inner
+resultant separates. The remaining 91 give 176 second-clock
+boxes. Each separates one of the two actual cardinal comparisons
+or the early compatibility by more than \(2^{-10}\); the
+20 inner cuts have the same strict lower bound. No extra
+assumption on \(V_z\) or the non-old third gain is used.
+This excludes precisely the specified regular sole-mask role,
+in both middle orders. It does not address zero masks, another
+terminal or penultimate, or unrestricted width.
+
+Run `sdirk16-affine-masked-terminal-hankel.py --old-penultimate-early-one-a`.
+This opt-in mode reuses the existing affine model and directed
+cover with one deep certified enclosure of the same head.
+It checks positive, negative, zero and sign-straddling quadratic
+discriminants, and checks the exact factor on all three restored
+linear lifts. There is no standalone head data or saved numerical
+root list. Other replay modes retain their original precision
+and checks.
+
 ### Regular non-old penultimate: project the penultimate clock first
 
 The nonsingular Hankel matrix also gives finiteness when the penultimate

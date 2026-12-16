@@ -7701,6 +7701,142 @@ The [earlier chronology-specific proofs](https://github.com/dzhang314/RKResearch
 remain pinned; they are not needed for the rank-four
 five-label bound.
 
+### 15.38. Five reflected cubic labels force an early unshared second live
+
+Stay in the fully shared \(m=e=6\), dead-literal-origin mask.
+Suppose the forward cubic is active on all six dead labels and
+the reflected cubic \(u=\Delta^-X^2\) is active on exactly five
+numerical labels. If the first weighted clock \(a\) is proper
+and the unique unshared proper clock \(b\) is second, then
+\(i_b\le9\). This uses neither a fifth-rank hypothesis nor a
+statement about a zero-first or unshared-first chronology.
+
+**Paying the five actual receiver pools.** The grade-three
+criterion of §15.37 implies that the nonzero numerical-zero
+block of \(u\) consists only of its literal and unique weighted
+reads: five proper labels, or four proper labels and a
+nonliteral dead zero, would be five eligible detections. The
+two zero-block reads are opposite by §15.1. Set \(P_\Lambda\)
+to the hull of the six dead labels. In (20), \(M_{ab}=0\)
+because the unique physical \(b\) column is later than \(a\).
+The pinned length-five integral then gives
+\(\eta=-J[P/(X-b)](a)/L(a)\ne0\); hence the actual
+\(v=\Delta^+P_\Lambda\in F_7^+\) reads \(\eta L\) on the
+weighted sites.
+
+For each active numerical block let \(u_x\) denote its full
+physical component. The five \(\langle u_x,v\rangle\) have
+four zero clock moments (cost \(3+3+7=13\)). At zero the
+literal \(v\)-read is zero, whereas its weighted read
+\(\eta L(0)\) is nonzero, so this pairing, and therefore
+all five pairings, are nonzero. The marked input
+\(P_\Lambda(C)\mathbf1\) has support only at \(b\) and the
+terminal. Since \(Ae_{20}=0\) and each \(u_x\) has zero total
+pool, these pairings are exactly
+\(P_\Lambda(b)(N u_x)_r\) at the actual reverse receiver
+\(r=1-b\), with \(N\) the reversed adjoint. In particular its
+strict past contains the weighted zero row: the only other
+zero-block contributor is the unavailable original literal
+origin.
+
+**The possible exchanged label.** Strictly before \(r\)
+there are six seeded sites on \(0,S\), where \(S\) is the
+reflected unit and four proper labels. Write \(P_T\) for the
+monic hull of a label set \(T\). Normalize the nonzero
+strict seeds and the receiver seed to one. The five active
+cubic labels \(U\) either equal \(S\) or exchange an inactive
+seeded label \(\rho\) for an active raw-only label \(\mu\).
+Here \(\rho\) is cubic-zero at every physical site and the
+strict raw block at \(\mu\) has a nonzero cubic, by its
+nonzero actual receiver pool. Write \(A_0\subset U\) for
+the labels with nonzero cubic at some strict raw.
+
+As \(r\) is unshared, its true seventh read is zero.
+The actual scalar row \(\beta\) has the degree-six cardinal
+pools \(\omega_x\) on \(0,r,S\); the four paid \(NY^j u\)
+tests give the cubic pools \(\Gamma/P_U'(x)\) on \(U\),
+with \(\Gamma\ne0\).
+The actual \(\mathfrak w=\beta N-\beta(r-Y)\) has scalar
+pools \(\kappa/H_r'\), \(H_r=X(X-r)P_S\), by the six scalar
+tests of §15.27, with \(\kappa=\omega_r^2H_r'(r)\ne0\)
+from its current column. Its paid reads \(\mathfrak w\,l(Y)u\)
+vanish for \(\deg l\le2\). If \(|A_0|\le2\), mask every
+active raw label by \(l\) of degree at most two. At the
+remaining sites all cubic reads entering this test are
+seeded, so
+\[
+   \sum_{x\in S\cap U}\frac{l(x)}
+       {H_r'(x)\omega_x P_U'(x)}=0 .
+\]
+In the exchanged case \(\mu\in A_0\), and
+\(P_U'(x)=P_S'(x)(x-\mu)/(x-\rho)\) on \(S\cap U\).
+Replacing \(l\) by \((X-\rho)l/(X-\mu)\) restores the same
+polynomial mask on \(S\), with zero term at the inactive
+seed \(\rho\). The §15.27 test excludes both inventories:
+[its existing replay](dirk14-twelve-dead-leading-triple-replay.py)
+gives \([30,150,300]/[87039,58626,72978]\) at \(100279\).
+Thus there are at least three active raw labels.
+
+**The strict grade-seven comparison.** Suppose there are
+at most four strict raws. Use \(K_7=u\mathcal P_4(Y)\) and
+the true seventh \(-\Delta^-(XP_S)\) reading \(C_x=J(XP_S)(x)\)
+on the seeds and zero on raws. The nonzero actual receiver
+pools detect \(K_7\) on the strict prefix. At the comparator
+seeds \(B=S\setminus(U\setminus A_0)\), every raw-zero
+\(K_7\) column vanishes: a nonzero raw at that label forces
+its multiplier zero, or the seed is the inactive \(\rho\).
+Since \(C_x\ne0\), the strict seventh rank is at least six.
+A true sixth invisible on the whole strict prefix would
+then put itself and both advances in the same at-most-one-
+dimensional seventh kernel, contradicting full opposite
+\(E_{11}^+\) as in §15.34.
+
+Each raw-zero sixth has an anchored scalar fit \(f\) on
+the **whole** prefix (degree at most five on the seeded
+\(0,S\), with \(f(0)=0\)). The actual primitive minus
+\(\Delta^-f\) reads \(Jf\) there. Its unshared receiver
+balance is \(\sum_S\omega_x f(x)=0\), since the sixth and
+its primitive are zero at \(r\), including the current term.
+For \(p=\prod_{x\in A_0}(X-x)\), the true raw-zero
+\(p(Y)u/\Gamma\) has fit supported on \(U\setminus A_0\);
+there its reads are \(1/[\omega_x\prod_{y\in U\setminus A_0,\ y\ne x}(x-y)]\)
+by the actual receiver pools. No raw-only label enters
+this interpolation.
+
+* For three active labels, if the raw sixth rank is
+  larger than three, an extra raw direction fills \(F_7^-\)
+  with \(K_7\) and the scalar seventh. It cannot contribute
+  to the raw-zero \(Jf_0\) primitive of the displayed fit.
+  Thus \(Jf_0/C\) is constant on \(B\), contrary to (26).
+  At rank three the raw-zero sixth is two-dimensional.
+  The two unmasked live directions \(p(Y)u,Yp(Y)u\)
+  make the raw-zero seventh projection to \(B\) at most
+  two-dimensional. Some sixth fit is nonzero on \(B\) by
+  the balance, and the projection contains \(C,Jf_0,f,Xf,Jf\).
+  This is exactly the §16.1 three-coordinate test, with
+  \(B\) in place of its paired seeds. The [same scalar residual
+  calculation](dirk14-twelve-dead-four-label-lobatto-replay.py)
+  uses the ordered proper omitted/current pair \(h,r\) and
+  the split \(100279\) roots
+  \(26138,39768,49844,50436,60512,74142\), taking \(S\) in
+  that order with \(h,r\) omitted and the unit appended.
+  The \(180,120\) residual products are \(69300,23490\),
+  separated by whether the unmasked pair contains the unit;
+  the needed cross guards are (26) at \(1237\). The test
+  divides by no component of the cross product.
+* For four active labels, the raw-zero sixth is a line
+  (the four actual raw cubic reads detect \(u\mathcal P_3\)).
+  The single unmasked seventh axis bounds the comparator
+  projection by two. The nonzero fit is not zero on \(B\)
+  by the balance, and the projection contains \(C,f,Xf,Jf\).
+  This is the §15.34 four-active test, including its
+  single-supported-read cross veto and both projective
+  quartics (counts \(120,30\), products \(362,7\) at \(1237\)).
+
+All scalar guards use the same split ordered-root lift
+as §§15.27 and 15.34. Thus at least five dead rows and
+six weighted rows follow \(i_b\), proving \(i_b\le9\).
+
 ## 16. A live literal origin delays the first nonzero live to stage nine
 
 Fix the real width-twenty order-fourteen, twelve-dead

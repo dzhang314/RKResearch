@@ -45,6 +45,8 @@ The [receiver-tail model and cubic proof](research/DIRK14-ROW12-MODEL-PLANE-AND-
 
 For the measured row-19 branch on that advancing model plane, the [clock-fibre classification](research/DIRK14-ROW12-MEASURED-TERMINAL-FIBERS.md) forces eight measured nonterminal sites. The active cubic pair must occur at rows 12 and 19 or 13 and 19, with a fixed Jacobi quartic in the latter case. A third measured site at that clock may have zero cubic read. The unequal pair reads force another cubic-active stage before row 12, leaving three to five live active stages overall. Neither placement is excluded. In the triple-with-zero case the repeated clock is a fixed terminal Jacobi root with exactly six live stages, three cubic-active. In the pure-double case there are exactly three cubic-active live stages, and a fixed Jacobi kernel sets the inactive taps up to a nonzero scalar, without determining the diagonal.
 
+A [shared receiver and zero-weight theorem](research/DIRK14-CLOCK-MASK-AND-LEAKAGE.md) limits DIRK14 at width twenty to eight zero weights at a single clock, or seven total if all zero weights share that clock. Its word-order proof puts the first nonzero primitive from a weight-null clock eigenvector by row 12, or by row 11 for a sixth-pure vector. No diagonal-count or sign assumption is needed.
+
 The [proper grade-five contact theorem](research/DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md)
 rules out a matched forward and reflected grade-five pivot at an interior
 clock other than zero or one using word order fourteen alone. At width

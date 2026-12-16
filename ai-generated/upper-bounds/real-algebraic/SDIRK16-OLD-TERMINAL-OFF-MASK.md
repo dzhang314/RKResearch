@@ -2654,102 +2654,140 @@ The class contributes its stated sum less
 and the resultant content \(gC+fD\) pays both losses.
 Infinite distances use the limiting bound.
 
-At any factor \(t\) of \(H\), take \(v=\operatorname{ord}_tH\)
-and \(I=(t^v,C_n(y))\). The relevant old scalars \(c_s,q,e,h\)
-are units. Set \(r_0=-c_s/q\). The exact identity
+**Graph gain in the quotient.** Let \(F,G\) be the two outer
+forms, with \(F\) quadratic and \(G\) linear in receipt forms
+\(U,V\) of pads \(p\ge q>0\) and nonzero receipt norm.
+Let \(g\) be the pad of \(G\).
+At each of distinct residue centres \(c_j\), suppose \(F\) has a
+mixed-depth profile \(S_j\). For a primitive binary root \(\alpha\)
+of \(F\), set \(d_\alpha=\min(v(U(\alpha)),v(V(\alpha)))\)
+and \(\rho_{j,h}=\min(h,v(\alpha-c_j))\) in that centre's chart
+(zero outside its residue class). If at every such root
+\(v(G(\alpha))\ge d_\alpha+\sum_j\sum_{h\in T_j}\rho_{j,h}\), then
 \[
- q\bigl(\mu(XK_n)-y f_n\bigr)+c_s\mu f_n
-                    =2H\mu Q-C_n(y)f_n
+ v\operatorname{Res}(F,G)-2v\operatorname{Res}(U,V)
+ \ge \sum_j\sum_{s\in S_j,h\in T_j}\min(s,h)
+       +(g-p-\textstyle\sum_j|T_j|)\,c_F ,
 \]
-in the read variable uses \(y\) as a scalar. The cutoff
-\((q-c_s)p_n+4e c_s\in I\) and
-\(\widetilde B_R=C_n\widetilde U_R/c_s+O(H)\) now imply
-\(b_b\in I\), \(a_b-r_0 b_b\in I^2\).
-The same exact two X-row congruences as in the early pencil
-give both X entries on \((r_0,1)\) in \(I\). For the R row this
-follows directly from \(\widetilde B_R=C_n\widetilde U_R/c_s
-\pmod H\) and the affine \(\widetilde U_R\), by evaluating at
-the centre of \(C_n\). Thus the X and shortened rows on the
-receipt pair belong to \(I^2\), and \(W\in I^4\).
+where \(c_F\) is the content valuation of \(F\). If the last
+coefficient is positive, the inequality without its content term
+is strict whenever \(F,G\) have a common residue root away from
+the centres at which one receipt is a unit.
 
-Also \(\phi\in I\), **including where the centre equals 1**:
-rewrite its exact quotient as
+Indeed work in the valued splitting field. Choose a binary form
+\(L\) of pad \(p-q\) that is a unit at all primitive \(F\)-roots,
+and a residue-generic unit \(\lambda\). Then \(A=U+\lambda LV\)
+has \(v(A(\alpha))=d_\alpha\) and
+\(\operatorname{Res}(A,V)=\operatorname{Res}(U,V)\).
+Modulo \(A\), the nonzero pad-\(f\) form \(F\) is \(V^2\) times
+an integral multiplier of pad \(f-2q\). The binary resultant product gives
+\(p c_F+\sum_\alpha d_\alpha\ge2v\operatorname{Res}(U,V)\).
+Each Gauss test gives
+\(c_F+\sum_\alpha\rho_{j,h}\ge\sum_{s\in S_j}\min(s,h)\).
+Sum these in the product formula \(g c_F+\sum_\alpha v(G(\alpha))\).
+The primitive factors and unit local charts include infinity.
+Strictness follows from \(c_F>0\), or otherwise from a primitive
+factor reducing to the stated common root: there \(G\) has positive
+valuation but the receipt minimum and all centre contributions
+are zero. Zero determinants need no pivot.
+
+At any factor of \(H\), take \(I=(t^v,C_n(y))\) with
+\(v=\operatorname{ord}_tH\) and put \(r_0=-c_s/q\), where now
+\(q=C_{n,1}\). The normalizers \(c_s,q,e,h\) are units here.
+The two receipt entries satisfy
 \[
- C_n(y)\left[\frac{\Omega(y)-\Omega(1)}{y-1}
-    -\Omega(1)\frac{K_n(y)-D}{D(y-1)}\right]
-           +\frac{2H}{D}Q_T(y)\Omega(1).
+ b_i\in I,\quad a_i-r_0 b_i\in I^2 .
 \]
-The formulas give \(\widehat A,Z,E_n\in I\) and
-\(\widehat D,\widehat W\in I^2\). In fact before the
-homogenized substitution the combined expression for
-\(\widehat D+q\widehat W\), without its multiplier
-\(\widehat A\), is
+Indeed the exact identity in the read variable is
 \[
- 2H D_* C_n(y) Q_T[y,z]
-                -C_n(y)\{D_* C_n(y)K_{n,2}+E_n\}.
+ q(\mu(XK_n)-y f_n)+c_s\mu f_n=2H\mu Q-C_n(y)f_n.
 \]
-After that substitution it has order three in \(I\). With
-\(a_b-r_0b_b\in I^2\) this gives \(E\in I^4\).
-At the separate finite centre of \(\widetilde U_R\) on \(H\),
-both receipt entries have order one, hence \(W,E\) have
-orders \((2,1)\). The nonzero slope and separation of this
-centre from \(C_n=0\) are exact generic polynomial tests.
-The mixed-depth bound gives \(H^{18}\).
-The same rule on \((a_b-r_0b_b,b_b)\) pays
-\((2,1)\) and \((1,1)\) on the receipt norm itself, hence \(H^3\).
+Together with \((q-c_s)p_n+4e c_s\in I\) and
+\(\widetilde B_R=C_n\widetilde U_R/c_s\bmod H\), this gives the
+shifted orders, in either receipt scale. The same two X-row
+congruences as in the early pencil and the exact divided
+difference of \(C_n\widetilde U_R\), with \(\widetilde U_R\) affine,
+put both early rows on \((r_0,1)\) in \(I\).
+Thus \(W\in I^4\). In the shifted receipts
+\(U=a_i-r_0b_i,\ V=b_i\), the \(UV,V^2\) multipliers in \(W\)
+are in \(I,I^2\); its \(U^2\) multiplier is
+\(h(\widetilde B_{R,1}+2(a+1)\widetilde B_{R,2})/(2e)\).
+The short modular witness checks this is a unit over the **generic**
+moment field at the three \(H\) poles for \(R_1,R_a\).
 
-At \(G_b=0\) use the centre \(y=b\). It has \(C_n(b)=0\)
-and both receipt entries vanish there (exactly, before
-substituting \(R\)). This gives \(G_b\) in the receipt norm.
-Here \(f_n,C_n(y),Q_T(y),\phi,\widehat A,Z,E_n\) all have
-order one in \((G_b,y-b)\). Both homogeneous endpoint
-entries now have order two, so \(W,E\) have orders \((2,3)\).
-The outer determinant therefore has \(G_b^6\), not merely
-the square supplied by the receipt norm.
-
-Finally, at \(R(b)=0\) the two receipt entries have the common
-binary quadratic \(\widetilde B_R\), giving \(R(b)^2\) in their
-norm. The exact generic receipt witness checks
+There is no pole from the first-clock quotient at this centre.
+Write \(\lambda_T=D\) for \(T=1\), or \(DS_2\) for \(T=a\). Then
 \[
-  \operatorname{Res}_y(a_b,b_b)=H^3G_bR(b)^2K_{21}
+ \lambda_T\phi=C_n(y)[K_n(T)\Omega[y,T]-\Omega(T)K_n[y,T]]
+                         +2H Q_T(y)\Omega(T).
 \]
-with the displayed degree, simple \(G_b,R(b),K_{21}\), and
-the four components pairwise coprime. Thus the exact separate
-orders at \(H,G_b\) above replace, rather than duplicate,
-the orders already paid by the graph square. In the universal
-polynomial ring the graph quotient is a polynomial, and the
-extra \(H,G_b\) divisions have constant nonzero leading
-coefficients. Their identities therefore specialize to the
-sealed head without assuming genericity of its moments.
-The final old divisor is
+Use \(B_*=D_* C_n K_{n,2}+E_n=
+ C_n(y)\Delta_T(K_n Q_T)-2H\Delta_T(Q)Q_T(y)\).
+The endpoint formulas give \(\phi,\widehat A,Z,B_*\in I\) and
+\(\widehat D,\widehat W\in I^2\), and their exact combination is
 \[
- H^{18}G_b^6R(b)^4K_{21}^{\,2},
+ \widehat D+q\widehat W =
+ C_n(y)\{2HD_*[(Q_{T,1}+y)\widehat A+Z]-\widehat A B_*\},
+ \qquad Q_{T,1}=[X]Q_T .
 \]
-leaving cap \(399-108-18-16-42=215\).
-The independently checked terminal-at-third guard makes
-\(R(b)=0\) ineligible for this actual role.
+Thus in \(E\) the \(U,V\) multipliers are respectively in \(I^2,I^3\)
+(the second is \(-3(\widehat D+q\widehat W)/q\)). At a \(W\)-root
+near this centre the unit \(U^2\) multiplier forces
+\(v(U)\ge v(V)+\rho_{j,v}\), since otherwise \(U^2\) alone
+has least valuation. Thus \(v(E)\ge d_\alpha+3\rho_{j,v}\).
+Four depths \(v\) in \(W\) against three in this gain pay
+\(H^{12}\) directly in the graph quotient. No secondary centre is used. This is a generic calculation;
+\(H=0\) remains physically forbidden.
 
-### Directed old cover and restores
+At \(G_i=0\), use \(i=b\) with \(G_i=G_b\), or \(i=1\) with
+\(G_i=G_1=4a^2-7a+1\). The literal centre is \(y=i\), where
+\(C_n(i)=0\) and both receipts vanish identically modulo \(G_i\).
+With \(I=(G_i,y-i)\), the exact formulas give
+\(f_n,C_n(y),Q_T(y),\phi,\widehat A,Z,B_*\in I\).
+Now \(W\in I^2\) and **both** endpoint multipliers
+\(\widehat D/(DS_2),-3\widehat W\) of \(E\) belong to \(I^2\).
+This gives \(G_i^4\) beyond the graph square. Here
+\(7>3+2\) and the actual first clock is not \(i\), with \(B_i(y)\ne0\).
+Hence the quotient still vanishes at every actual old parameter
+on \(G_i=0\), even when the receipt norm has additional vanishing.
+Away from \(G_i=0\) use empty depth lists and \(7>3\) to retain
+every actual root off the receipt base. The remaining old
+divisors \(H\), and the extra \(a-3\) power below, are forbidden.
 
-Run the shared non-old-penultimate companion with option
-`--terminal-one-third-b`. It loads one sealed head and reuses the
-existing directed old interpolation and Bernstein engine.
-The degree-215 quotient gives 81 core old boxes in 258
-subdivisions (both compactified real half-lines). Restore
-three \(G_b\) and eleven \(K_{21}\) old boxes explicitly.
-At the former the common receipt root \(y=b\) is physically
-forbidden. At the latter the quadratic receipt leading
-coefficient and the linear remainder slope separate, so its
-exact common root is obtained from that degree-one remainder;
-a physical first clock cannot be this root, since \(B_i\ne0\).
-On either exact fibre remove this linear factor twice from
-\(W\) and once from \(E,P_J,P_X\). This removes no physical
-first clock. All other old scales separate throughout.
+The leading-norm check uses a polynomial after \(H^3\).
+For this, put \(\alpha=\mu(XK_n)(i)-yf_n(i)\), \(h_i=\mu f_n(i)\)
+and \(L_i=(4e-p_n)\alpha-p_n h_i\). The identity
+\(h_i a_i-\alpha b_i=HR_T(i)L_i/s_i\) uses \(s_i=e\) for \(i=b\)
+and \(1\) otherwise. At \(a=1,2,3\), the values of \(h_i\) are
+\((5/6,3,-28)\) for \(b\), and \((5/6,-1/3,4)\) for \(1\).
+The binary norm is unchanged up to the unit \(h_i^2\) by this
+row replacement, so the scalar \(H\) pays two orders. The identity
+with \(\alpha-r_0h_i\) and the \(p_n\) congruence put \(L_i,b_i\)
+in \(I\); their one-centre resultant pays the remaining \(H\).
+This check does not use a second centre.
 
-The outward joint first-clock covers of the four paid
-polynomials are empty on every one of the \(81+3+11=95\)
-old boxes. There is no second-clock lift or old-clock
-proximity filter. The side-terminal order below uses the same projection.
+The universal graph quotient is polynomial before localization.
+Division by the fixed constant-leading old powers just proved
+therefore specializes to the sealed head, preserving its generic
+degree cap. The replay also checks the actual receipt norm degree
+\(50\) (leading coefficient after \(H^3\)). Thus the projection
+\[
+ \mathscr F=\operatorname{Res}_y(W,E)/
+    [\operatorname{Res}_y(a_i,b_i)^2 H^{12}G_b^4]
+\]
+has degree at most \(399-100-72-12=215\), attained in the exact
+replay. This argument neither removes an eligible old parameter
+nor deletes a physical first clock on a divided fibre.
+
+### Directed old cover
+
+Run the shared non-old-penultimate companion
+`sdirk16-affine-linked-nonold-penultimate-finite.py --terminal-one-third-b`.
+It uses one sealed head and the exact outward Bernstein cover;
+the unchanged degree-215 polynomial has 81 old boxes in 258
+subdivisions. The four paid first-clock polynomials have empty
+joint covers on all 81 boxes. No separate old-parameter restore
+or second-clock lift is needed.
 
 ### The literal side terminal \(a\)
 
@@ -2812,29 +2850,15 @@ cap one, so \(B_*\) has cap ten. The scaled endpoint caps are
 The four old caps are \(32,32,30,25\); the y-pads remain
 \(7,7,7,8\).
 
-The same local \(H,G_b\) arguments apply. In the rewriting of
-\(\phi\) at \(H\), use
-\[
- DS_2\phi=C_n(y)\!\left[
-      K_n(a)\Omega[y,a]-\Omega(a)K_n[y,a]\right]
-                   +2H Q_T(y)\Omega(a).
-\]
-The scale \(DS_2\) is a unit at \(H\) and \(G_b\).
-At \(G_b=0,y=b\), \(Q_T(b)=0\) and \(b-a\ne0\), as needed.
-The receipt norm now has degree \(60\), \(R_a(b)\) degree six,
-and the exact quotient after \(H^3G_bR_a(b)^2\) is \(K_{27}\).
-The same modular witness uses the literal quadratic family
-\(R_a\) and checks the generic factor coprimalities. The old
-divisor is \(H^{18}G_b^6R_a(b)^4K_{27}^2\), leaving
-\(7(32+32)-108-18-24-54=244\).
+The shared local factors and physical-root retention apply with
+the literal \(R_a\) and \(Q_T\). The actual receipt norm has degree
+60. The same quotient has cap \(7(32+32)-120-72-12=244\),
+attained in the replay.
 
 Run the same companion with option `--terminal-a-third-b`.
-The 244-degree core has 84 boxes in 304 subdivisions; the
-two restores add \(3+17\) boxes. The same root divisions
-apply, and \(R_a(b)=0\) is excluded by the audited
-terminal-at-third guard. All 104 joint first-clock covers are
-empty, with no second-clock lift or clock-overlap filter.
-The same projection handles the remaining side-terminal order below.
+The degree-244 core gives 84 old boxes in 304 subdivisions.
+All 84 joint first-clock covers are empty, with no restore or
+second-clock lift. There is no interchange of old labels.
 
 ### The other side-terminal order: actual third \(1\)
 
@@ -2879,71 +2903,27 @@ Here both \(Q_T\) and \(Q\) contain \(y-1\in I\). The
 endpoint quotient rewritten by \(c_s f_n+C_nK_n=2H Q\)
 therefore gives \(\phi,\widehat A,Z,B_*\in I'\).
 Consequently \(\widehat W,\widehat D\in (I')^2\).
-The same exact combination
-\[
- \widehat D+C_{n,1}\widehat W
- = C_n(y)\bigl\{2HD_*\bigl[(Q_{T,1}+y)\widehat A+Z\bigr]
-                         -\widehat A B_*\bigr\}
-\]
-belongs to \(I(I')^2\); in this display \(Q_{T,1}=[X]Q_T\).
-Combining with \(b_i\in I'\) and \(a_i-r_0b_i\in t I'\)
-gives \(E\in I(I')^3\).
-The shared mixed-depth local bound counts profiles
-\((1,1,2,2)\) and \((1,2,2,2)\), giving 22 at this
-centre. The same separate \(\widetilde U_R\) centre as
-before adds two. Thus the outer order at \(a=3\) is at
-least 24, six more than the \(H^{18}\) count there.
-For the receipt norm use \(a_i-r_0b_i\) instead of \(a_i\)
-and take out its factor \(t\) (twice in the determinant,
-because \(b_i\) has pad two). At the main centre both
-\((a_i-r_0b_i)/t\) and \(b_i\) have depth two; this yields
-a total of four, one more than \(H^3\) at this prime.
-No extra noncentral receipt contribution is needed for this
-last count.
+The shared combined endpoint identity puts
+\(\widehat D+q\widehat W\) in \(I(I')^2\). Thus the \(U,V\)
+multipliers of \(E\) lie respectively in \((I')^2,I(I')^2\).
+The \(U^2\) multiplier of \(W\) is still a generic unit and the
+\(UV,V^2\) multipliers still have orders one and two in \(I\).
+The same root comparison pays depths \((1,2,2)\) against
+\(W\)'s \((1,1,2,2)\), a gain of \(4+2\cdot6=16\).
+This is four extra powers at \(a=3\) beyond \(H^{12}\) in the
+graph quotient, with no separate tail count.
 
-**The two other old factors.** At \(G_1=4a^2-7a+1=0\),
-the identity \(C_n(1)=(a-3)S_2G_1\) gives the exact centre
-\(y=1\). The \(G_b\) argument from above applies there
-with the literal \(i=1\): the receipts have order one and
-\(W,E\) orders two and three. This gives \(G_1\) in their
-norm and \(G_1^6\) in the outer determinant. At \(e=E_b=0\)
-the exact older interpolation numerator gives
-\[
- (a-1)^2\widetilde B_R
-      =3D\,R(b)\,L_e,\qquad
- (a-1)^2H p_n=3D\,J(XK_n)(b)\,L_e \pmod e,
- \qquad L_e=f_n/(X-b)\pmod e .
-\]
-The quotient is exact in the residue ring since
-\(K_n(b)=0=f_n(b)\) there. Both receipt forms share this
-binary quadratic; their norm has \(e^2\). Only the
-universal graph square is used for its fourth power in the
-outer determinant.
-
-The generic receipt-norm check now gives precisely the factors
-\(H^3(a-3)G_1e^2R_a(1)^2K_{24}\), with the remaining
-components pairwise coprime apart from the specified \(a=3\)
-overlap. Hence the exact outer divisor is
-\[
-         H^{18}(a-3)^6G_1^6e^4R_a(1)^4K_{24}^2,
-\]
-leaving degree \(427-108-6-12-12-8-48=233\). The same
-constant-leading old divisions and universal graph quotient
-specialize this identity to the sealed head. The old root
-\(R_a(1)=0\) is ruled out by the actual-third guard; the old
-forbidden factors are not treated as physical fibres.
-
+Use the shared \(G_1^4\) gain at the new literal centre.
+The actual receipt norm has degree 55. The ratio by its square
+and \(H^{12}(a-3)^4G_1^4\) has degree cap
+\(427-110-72-4-8=233\), attained in the replay.
 Run the same companion with option `--terminal-a-third-one`.
-The degree-233 core has 87 boxes in 268 subdivisions, and
-the exact \(G_1,K_{24}\) restores add \(2+14\) boxes.
-At \(G_1\) the common receipt root is \(y=1\); at
-\(K_{24}\) it is obtained by the same guarded linear
-remainder. Both are ruled out for the physical first
-clock by distinctness or \(B_i\ne0\), respectively.
-Every one of the 103 joint first-clock covers is empty,
-without fitting a second clock. The three other
-non-old-penultimate zero-mask roles are not decided by
-these covers.
+The degree-233 core has 87 boxes in 268 subdivisions, all with
+empty joint first-clock covers. None of the three modes uses
+restores or fits a second clock. The [earlier shared replay](https://github.com/dzhang314/RKResearch/blob/91bce27de486b69c779219d6ed309218332bbaed/ai-generated/upper-bounds/real-algebraic/sdirk16-affine-linked-nonold-penultimate-finite.py)
+preserves the explicit receipt-factor and restore checks.
+The three other non-old-penultimate zero-mask roles are not
+decided by these covers.
 
 ## Finite affine linked zero-mask clocks with an old penultimate
 

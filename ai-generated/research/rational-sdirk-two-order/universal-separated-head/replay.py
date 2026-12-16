@@ -428,6 +428,45 @@ class Method:
         assert pending is None
         return self
 
+
+    def build_block_reuse(self, cap=None):
+        """Keep one deep decoder and pure head representatives per block."""
+        assert cap is None or cap >= 1
+        N, m = self.p//2, 1 if self.eps else 2
+        self.block_roles = []
+        while m <= N:
+            t, d0 = 2*m+self.eps, m-1+self.eps
+            D = self.base_decoder(d0)
+            if m < 5:
+                self.lift(t,D,D,[None]*(t+1))
+                m += 1
+                continue
+            B = min(isqrt(4*m),N-m+1,N if cap is None else cap)
+            assert B <= m-1 and d0+B <= t-2
+            start = len(self.A)
+            for k in range(1,B+1):
+                old = len(self.A)
+                D = self.buy(t-2,d0+k,D,self.repair_spec)
+                assert len(self.A)-old == 2*k+self.eps
+            assert len(self.A)-start == B*(B+1+self.eps)
+            prefix = tuple(tuple(row) for row in self.A)
+            fixed = tuple(tuple(row) for row in D)
+            refs = []
+            for n in range(m,m+B):
+                t = 2*n+self.eps
+                old = len(self.A)
+                assert (t-1)//2 <= len(D) <= t-2
+                indices = self.lift(t,D,D,refs+[None]*(t+1-len(refs)))
+                assert indices[:len(refs)] == refs
+                assert all(self.pure[i] >= len(D)+1 for i in indices)
+                assert len(self.A)-old == t+1-len(refs)+t-len(D)-1
+                assert prefix == tuple(tuple(row) for row in self.A[:len(prefix)])
+                assert fixed == tuple(tuple(row) for row in D)
+                refs = indices
+            self.block_roles.append((m,B,len(D),len(self.A)-start))
+            m += B
+        return self
+
 def trees(p):
     ss, ff, kids = [1],[1],[()]
     def combine(total,lo=0):
@@ -499,7 +538,25 @@ def receipt(p,future=False,repair=False,taper=False):
         print("base-change",p,mod,verify(M,mod),"zero head weights mod 11",
               sum(modf(w,11)==0 for w in M.last_head_weights),flush=True)
 
-if __name__ == "__main__":
+def block_receipt(p, cap=None):
+    assert p >= 1
+    M = Method(p).build_block_reuse(cap)
+    print("p",p,"width",len(M.A),"ordinary/local",verify(M),
+          "probes/nonunit-first",M.probes,M.nonunit,"folds",M.copies,
+          "block (start,length,depth,new width)",M.block_roles,flush=True)
+    mod = 121 if p == 10 else 289 if p in (11,14,15) else None
+    if mod is not None:
+        print("base-change",p,mod,verify(M,mod),flush=True)
+
+
+if __name__ == "__main__" and "--block-reuse" in argv:
+    caps = [int(x.split("=")[1]) for x in argv if x.startswith("--block-cap=")]
+    assert len(caps) <= 1
+    cap = caps[0] if caps else None
+    orders = [x for x in argv[1:] if x != "--block-reuse" and not x.startswith("--block-cap=")]
+    for p in map(int,orders or [10,11,12,13]):
+        block_receipt(p,cap)
+elif __name__ == "__main__":
     taper = "--expiry-depth" in argv
     repair = "--rank-repair" in argv or taper
     future = "--future-probes" in argv or repair

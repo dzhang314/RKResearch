@@ -155,3 +155,60 @@ A fresh output-head label at step \(m\) is genuinely pure through \(q_m+L_m+1\),
 Since \((t_n+1)/\lfloor\sqrt n\rfloor=2\sqrt n+O(1)\) and \(2L_n+\epsilon+2=2\sqrt n+O(1)\), after the \(n-1\) pins per main lift the combined overhead is at most \(4\sum_{n=3}^N\sqrt n+O(p)=(2\sqrt2/3)p^{3/2}+O(p)\). For \(N<3\), use only the all-fresh initializer. All operations take place over \(A_p\) before base change to a paid ring.
 
 The shared replay's \(\texttt{--expiry-depth}\) mode uses the actual \(L_n=\lfloor\sqrt n\rfloor\) schedule at both parities, with no forced small-order jump. At order eight or nine the real jump at \(n=4\) consumes the previous bank of size four or five and additionally buys a true six- or seven-probe bank at the highest depth. At orders ten and eleven the first head representatives actually expire at \(n=5\), after a fold at \(n=4\); the replay records seven or eight physical refreshes. The same order-ten tableau again passes modulo \(121\). Widths for orders \(6,\ldots,13\) are \(24,32,39,49,58,70,71,84\); they only check the proof mechanisms.
+
+### One fixed deep decoder per block
+
+**Sharper written bound.** The same diagonal-one construction has exact
+ordinary order \(p\) and uses at most
+\[
+  \frac{p^2}{8}+\frac{\sqrt 2}{3}p^{3/2}+O(p)
+\]
+stages over \(\mathbb Z[1/p!]\), hence over every nonzero commutative
+unital ring in which \(p!\) is a unit. The saving comes from using a
+deeper decoder for the weighted lift itself, not just for creating head
+rows.
+
+Write \(p=2N+\epsilon\) and \(t_n=2n+\epsilon\). Use the same seeds
+and the ordinary all-fresh Hilbert lifts for \(n<5\). At the start
+\(m\ge5\) of a block take
+\(B=\min(\lfloor2\sqrt m\rfloor,N-m+1)\).
+The old tableau has order \(P=t_m-2\). Start from its Hilbert decoder of
+size \(d_0=m-1+\epsilon\) and buy successive one-surplus banks up to
+\(D=d_0+B\). Since \(B\le m-1\), all these sizes are at most \(P\).
+At size \(d_0+k\) the additional cost is \(2k+\epsilon\) physical
+zero-output stages, so the total decoder cost is \(B(B+1+\epsilon)\).
+
+Use \(q=D\) at **every** lift \(n=m,\ldots,m+B-1\). This is legal:
+\(\lfloor(t_n-1)/2\rfloor\le D\le t_n-2\). Build every head label
+fresh at the first lift. Thereafter build only the two new integer
+labels, and fold each other virtual head row into its representative
+from the same block, which is pure through size \(D+1\). The decoder
+is the original linear map on its physical prefix, padded by zeros on
+new coordinates. Reassigning the output weights does not affect any old
+stage vector or that fixed linear map; the original bank's moment rows
+are not recomputed from the new output. Folding deletes only newly
+introduced virtual copies, never any of the decoder's physical inputs.
+The causal order proof, pin equations and unit next-bush defect are
+therefore the same as in the separated-head lift.
+
+The pin width is \(t_n-D-1=2n-m-B>0\). Relative to \(n-1\) pins
+per lift, the saved width across the block is \(B(B-1)/2\).
+The fresh head width is \(2m+\epsilon+1+2(B-1)\); adding the
+decoder cost and subtracting the pin savings gives
+\(2m+B^2/2+O(B)\) above the pin baseline. For a full block,
+\[
+  2m+B^2/2 = 2B\sqrt m+(2\sqrt m-B)^2/2
+             \le 2B\sqrt m+1/2.
+\]
+Summing the first term is bounded by \(2\sum_{n\le N}\sqrt n\).
+The final truncated block costs \(O(N)\), and the sum of the
+linear remainders is also \(O(N)\). The pin baseline is
+\(N^2/2+O(N)\); the excess is at most \((4/3)N^{3/2}+O(N)\).
+Substitution gives the stated coefficient.
+
+The [shared replay](replay.py) option `--block-reuse` uses the
+same physical lift and independent rooted recurrence. The two-block
+test `--block-reuse --block-cap=2 14 15` exercises both parities,
+both a folded interior lift and a block refresh, and base change
+modulo 289. The cap is for the finite replay, not the asymptotic
+estimate. This sharper upper bound is not a Lean certificate.

@@ -9329,3 +9329,81 @@ in the exact real width-twenty, live-literal-origin, \(m=5,e=4\),
 twelve-dead chart without dead numerical zero. No conclusion is drawn about
 the other exterior clocks, the finite exceptional set, or the unrestricted
 stage interval.
+
+### 17.7. Only finitely many exterior clocks can survive
+
+The same real width-twenty \(m=5,e=4\) clock chart, with twelve
+dead output weights, a live literal origin and no dead
+numerical zero, admits at most finitely many algebraic
+values of \(\lambda\). This is not a classification or
+exclusion of those candidates, which do not include \(1\).
+The live Lobatto labels remain fixed; \(\lambda\) is not a
+quadrature parameter.
+
+Discard the finite first-eleven exceptions of §17.3 and
+the at most fifteen adjacency candidates of §17.4. Then
+\(i_b\ge13\), with at most two late dead rows. In the
+reflected crop every late exterior row has zero seed at
+\(\xi=1-\lambda\), even when it shares numerical zero
+with the literal origin. The six seeded scalar cardinals,
+both true local rank caps and their paid \(\beta,\mathfrak w\)
+tests are therefore unchanged. No late exterior uses the
+same proper-suffix exclusion of §17.5. For every remaining
+case use the same four proper measured labels \(S\).
+
+If no proper raw cube is active, at least one exterior
+cube is active by the unmasked definite cubic trace.
+Use \((Y-\xi)d\) in the four-direction sixth test of §17.5;
+it has the same scalar shape \(V_r\) and is raw-zero.
+Thus two extras still force an impossible sixth-clean
+zero-seed row. A silent exterior with an active proper
+copy has the same proper cubic pool and the same \(Jf(t)\)
+test when the pool is nonzero. Its remaining zero-pool
+passive-rank transfer also survives: a possible fifth
+eigenline is the spare axis, and in the rank-three
+no-eigenline case the raw-zero sixth image is
+\((Y-\xi)z\mathcal P_2\). The genuine fifths
+\((Y-\xi)z,Y(Y-\xi)z\) give the same two proper moments;
+correcting the scalar interpolant by the true dirty axis
+pays \(Jf\) and the unchanged binary test. An unseeded
+exterior does not add a seeded role to the typed 1260
+guard. Both active with all pools zero still gives the
+two genuine fourth axes.
+
+For one active exterior only, the proper cube profile
+is proportional to \(V_r(x)/(x-\xi)\). Its raw \(\beta\)-tap
+guard is the sum of these proper weighted values. Using
+\(\beta(Y-\xi)\) for the raw-zero fourth equation gives
+the same two independent geometry rows by the definite
+Gram, so fourths are cyclic. The early raw still has
+moments \(0,d_j\) because its seed is zero, and must
+satisfy \(E(\xi)=u+v\). The other order uses the same
+actual third-proper \(Nd\) residual. These rational
+guards specialize to the nonzero sole-unit tests.
+
+With two active raws and nonzero pools, \(Y(Y-t)d\) in
+§17.6 becomes \((Y-\xi)(Y-t)d\), with the same scalar
+profile \(f_0\): the pure-zero literal origin is separate
+and the exterior raw has zero seed. The pool hull is
+\((X-\xi)P_S\), so the two binary cyclicity forms are
+unchanged. The early and late first-four ghost tests
+replace \(h=0\) by \(h=\xi\) in their degree-bounded
+padded residuals; their denominators require only
+differences from the proper seeded labels. In the
+proper-first case the linear guard uses
+\(f(x)=f_0(x)/(x-\xi)\) on the other proper labels.
+In the exterior-first case use \(w_x=(x-\xi)d_x\);
+the same actual final diagonal gives \(J\phi(t)=\delta w_t\).
+The proper cubic pool and \(\mathfrak w(Y-\xi)d\) give
+the identical quadratic and sextic as before.
+
+For each of the finitely many fixed proper tuples,
+the few varying denominators and determinant guards
+are rational functions of \(\xi\), defined and nonzero
+at \(\xi=0\) by the existing split-role replays (the
+padded ghost formulas have their proved degree bounds).
+Their zeros and poles are finite algebraic sets.
+Outside their union and the two initial exception
+sets, all late inventories have been excluded.
+No fresh replay or numerical interval assumption on
+\(\xi\) is needed.

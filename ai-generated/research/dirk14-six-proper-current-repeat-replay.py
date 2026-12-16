@@ -2223,9 +2223,16 @@ if '--six-shared-first-seven' in __import__('sys').argv[1:]:
     check_six_shared_first_seven()
 
 
-if '--physical-ten-both-six-dependent-square' in __import__('sys').argv[1:]:
-    def check_both_six_dependent_square():
-        resultant=aux["binary_resultant"]
+if {'--physical-ten-both-six-dependent-square', '--physical-eleven-active-old-a-cyclic-two-level'} & set(__import__('sys').argv[1:]):
+    def check_both_six_dependent_square(active_eleven=False):
+        from itertools import combinations
+        shared = globals().get('aux')
+        if shared is None:
+            shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+        p, S = 100279, [26138,39768,49844,50436,60512,74142]
+        inv, _, ev, card, J, det, _, _ = shared['helpers'](p,S)
+        actual_four, _, _ = _shared_actual_four(p,S,inv,ev,card)
+        resultant=shared["binary_resultant"]
         fit_bank={n:[card(range(n),i) for i in range(n)] for n in (3,4,12)}
         def fit(values):
             return [sum(x*B[j] for x,B in zip(values,fit_bank[len(values)]))%p
@@ -2260,7 +2267,10 @@ if '--physical-ten-both-six-dependent-square' in __import__('sys').argv[1:]:
                       sum(ev(C[z],x)*W[z]*(z-a) for z in B)%p,
                       ev(C[a],x)] for x in S}
                 for r,s,w in permutations(S,3):
-                    if t not in (r,s,w) and u not in (r,s,w):
+                    if active_eleven:
+                        if a not in (r,s,w) or t in (r,s,w) or u in (r,s,w):
+                            continue
+                    elif t not in (r,s,w) and u not in (r,s,w):
                         continue
                     A=[h[z] for z in (r,s,w)]
                     d=det(A);assert d
@@ -2308,6 +2318,14 @@ if '--physical-ten-both-six-dependent-square' in __import__('sys').argv[1:]:
                         case_prod[case]=[v*z%p for v,z in zip(case_prod[case],
                                                                (Qs[0][-1],Qs[1][-1],unit))]
         assert (roles0,simple)==(120,[85674,85674])
+        if active_eleven:
+            assert (weight,model_roles,model_product)==(52439,1080,47219)
+            assert case_roles==[2160,360,360,360]
+            assert case_prod==[[44279,27621,62244],[64781,34608,28784],
+                               [70330,73868,28784],[70439,68350,74842]]
+            print("physical eleven, active old a all-six a+2B:",p,weight,model_roles,
+                  model_product,case_roles,case_prod)
+            return
         assert (weight,model_roles,model_product)==(52439,5760,41236)
         assert case_roles==[15120,720,720,720]
         assert case_prod==[[94596,87544,96377],[50648,16826,79940],
@@ -2316,7 +2334,8 @@ if '--physical-ten-both-six-dependent-square' in __import__('sys').argv[1:]:
         print("both-six dependent square, scalar units:",p,weight,model_roles,model_product)
         print("both-six dependent square, first-four Sylvesters:",p,case_roles,case_prod)
 
-    check_both_six_dependent_square()
+    if '--physical-ten-both-six-dependent-square' in __import__('sys').argv[1:]:
+        check_both_six_dependent_square()
 
 
 if '--physical-ten-cubic-grid-retap' in __import__('sys').argv[1:]:
@@ -3941,8 +3960,8 @@ if '--physical-eleven-silent-old-a-three-active' in __import__('sys').argv[1:]:
     check_physical_eleven_silent_three(100279,[26138,39768,49844,50436,60512,74142])
 
 
-if '--physical-eleven-silent-current-cyclic' in __import__('sys').argv[1:]:
-    def check_physical_eleven_silent_current_cyclic():
+if {'--physical-eleven-silent-current-cyclic', '--physical-eleven-active-old-a-cyclic-two-level'} & set(__import__('sys').argv[1:]):
+    def check_physical_eleven_silent_current_cyclic(active_root=False):
         from itertools import combinations, permutations
         from math import prod
         from pathlib import Path
@@ -4006,11 +4025,12 @@ if '--physical-eleven-silent-current-cyclic' in __import__('sys').argv[1:]:
         weights = {a:{x:J(card([0,*S],x),a) for x in S} for a in S}
         counts, units, guard = [0]*5, [1]*5, 1
         bank_cache = {}
-        for a in S:
-            D = [x for x in S if x!=a]
+        roles = permutations(S,2) if active_root else ((a,a) for a in S)
+        for a,y in roles:
+            D = [x for x in S if x!=y]
             Dp = {x:prod(x-y for y in D if y!=x)%p for x in D}
             K = {x:I(weights[a][x]*Dp[x]) for x in D}
-            for pair in combinations(D,2):
+            for pair in combinations([x for x in D if x!=a],2):
                 t,u,v = [x for x in D if x not in pair]
                 k = sum(K[x]*I(Dp[x]) for x in pair)%p
                 assert k
@@ -4049,8 +4069,33 @@ if '--physical-eleven-silent-current-cyclic' in __import__('sys').argv[1:]:
                     assert value,(a,pair,R,x,case)
                     counts[case]+=1
                     units[case]=units[case]*value%p
+        if active_root:
+            assert guard==27807 and counts==[8640,6480,2160,2160,2160]
+            assert units==[88561,16076,98331,98331,94393]
+            print("physical eleven, active old a singleton-root cyclic first four:",p,guard,counts,units)
+            return
         assert guard==93243 and counts==[2880,2160,720,720,720]
         assert units==[58445,92080,4621,4621,18458]
         print("physical eleven, silent-old-a cyclic first four:",p,guard,counts,units)
 
-    check_physical_eleven_silent_current_cyclic()
+    if '--physical-eleven-silent-current-cyclic' in __import__('sys').argv[1:]:
+        check_physical_eleven_silent_current_cyclic()
+
+
+if '--physical-eleven-active-old-a-cyclic-two-level' in __import__('sys').argv[1:]:
+    def check_active_old_a_scalar_support():
+        shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+        for p,S,expect in ((1237,[184,435,507,731,803,1054],328),
+                           (100279,[26138,39768,49844,50436,60512,74142],34730)):
+            _,_,_,card,J,det,*_=shared['helpers'](p,S)
+            L={x:card([0,*S],x) for x in S}
+            M={(r,x):J(L[x],r) for r in S for x in S}
+            values=[det([[x**j*M[r,x] for x in S if x not in (a,l)]
+                         for r in (a,l) for j in (0,1)])
+                    for a,l in permutations(S,2)]
+            assert len(values)==30 and all(values) and prod(values)%p==expect
+            print("physical eleven, active old a triple-contrast scalar support:",p,30,expect)
+
+    check_active_old_a_scalar_support()
+    check_both_six_dependent_square(active_eleven=True)
+    check_physical_eleven_silent_current_cyclic(active_root=True)

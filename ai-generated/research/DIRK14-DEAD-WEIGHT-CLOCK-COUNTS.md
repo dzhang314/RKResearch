@@ -16204,3 +16204,89 @@ mode \(\texttt{--physical-ten-repeated-current}\) and §18.11's
 unchanged six-role and signed-mask guards suffice. No case
 with one varying off-\(a\) label and \(\kappa=0\), a larger
 variation inventory, or \(M=0\) is excluded here.
+
+### 18.40. Three two-level contrasts with an active old current cannot be cyclic
+
+Keep the exact six-proper live-origin mask and first proper
+weighted stage eleven. Suppose \(M\ne0\), some old \(a\)-cube is
+active, and exactly three fibres \(a,t,u\) vary through the
+actual receiver, each with at most two cubic levels. We exclude
+\(F_5^+=d\mathcal P_2(C)\) in this inventory, without a restriction
+on \(\kappa,\delta\).
+
+Let \(R\) be all physical within-clock differences through
+eleven, and \(K_j=d\mathcal P_{j-3}(C)\). The true scalar sixth
+\(f=(C-a)(C-t)(C-u)d\) has fit \(M_0p_0+M_1p_1\) in the
+§18.12 two-mask bank, including any equal old copies and the
+current. Advance this true sixth and compensate its scalar fit
+to get the genuine scalar seventh \(Jf\). It cannot vanish at both \(t,u\) by the old
+two-primitive guard. Thus it is independent of \(K_7\), whose
+scalar reads vanish at the varied labels. Six independent
+seventh prefix reads give sixth injectivity by §18.32.
+
+In fact \(RF_6^+\) has rank four. Otherwise its rank is three;
+no seventh contrast growth gives a proper rank-ten plateau.
+With growth the scalar sixth \(U\) has dimension two,
+and its at-most-three-dimensional scalar seventh contains
+\(U+XU\) and \(JU\) by actual degree-six prefix fits. Nonzero
+\(\beta\) weights exclude a clock eigenline in \(U\), so
+\(U=\langle z,Xz\rangle\) and the scalar seventh is
+\(\langle z,Xz,X^2z\rangle\). Both \(z,Xz\) have true sixth
+lifts by membership in \(U\). Since \(f\) is an affine clock
+multiple of \(z\) with at most three support labels, \(z\)
+omits some \(\lambda\ne a\). Then \(\beta z,\beta Xz,
+Jz(\lambda),J(Xz)(\lambda)\) all vanish. This contradicts the
+four-by-four guard \(x^jJL_x(r)\), with \(r=a,\lambda\),
+\(j=0,1\), \(x\in S\setminus\{a,\lambda\}\), and the degree-six
+cardinals \(L_x\) on \(0,S\).
+
+For each varied label the square's contrast is the
+sum-of-levels multiple of the cubic contrast. Interpolate
+these three sums by a quadratic. Thus \(R(d^{\odot2})\in RK_6\)
+and \(d^{\odot2}\in K_6\), the whole inverse image of that
+rank-three contrast in the five-dimensional sixth.
+
+If the fifth were cyclic, the fourth would be \(d\mathcal P_1\).
+Before the first silent row, equal-clock active repeats have
+equal nonzero cubes by the rooted square, so the actual scalar
+and marked taps pool on the first distinct active labels.
+The first occurrence of a new label keeps its real diagonal.
+A silent row before the fourth distinct active label is
+impossible by a short hull, or by the actual pooled 840/90187
+clean-fourth test when it follows three distinct active labels
+and introduces a new clock. The §18.13 first-four solver
+therefore applies to the first four distinct active labels,
+not necessarily four consecutive rows.
+
+If all six proper labels have nonzero strict cubes, the three
+unvaried values are fixed by \(M\) and the nonzero old \(a\)
+value is a free coordinate. The active cubes at \(t,u\) follow
+by cubic interpolation, giving exactly §18.18's homogeneous
+model, without its reflected hypotheses. The old check covers
+first-three orders containing \(t\) or \(u\); the §18.13
+free-fourth guard, including its nonzero leading constant
+profile for \(M(a)=0\), covers three unvaried labels.
+Extend the same fixed-model selector to the first three being
+\(a\) and two unvaried labels. The existing quotient degrees
+and exact factors remain the same.
+
+Otherwise the sole unvaried root \(y\) of \(M\) omits one
+cubic label. With \(M\) proportional to \(X-y\), the factor
+\(x-y\) cancels in the remaining two unvaried cube values,
+leaving \(1/(\omega_xP_{S\setminus\{y\}}'(x))\) up to scale.
+This is exactly the §18.38 five-label cubic model with only
+the omitted label changed to \(y\ne a\); the actual weights
+still evaluate at \(a\). Its free-fourth and sparse exact
+nonzero-cube divisions are unchanged.
+
+The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-eleven-active-old-a-cyclic-two-level}\)
+checks the thirty scalar pivots (products 328 and 34730 at
+\(1237,100279\)), then just the added fixed-model roles.
+At \(100279\), all-six counts are \([2160,360,360,360]\)
+with Sylvester products \(62244,28784,28784,74842\);
+omitted-root counts are \([8640,6480,2160,2160,2160]\)
+with products \(88561,16076,98331,98331,94393\).
+The same coefficient lifts apply. Noncyclic fifths, genuine
+third cubic levels, other variation inventories and other
+widths are not addressed.

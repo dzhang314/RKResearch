@@ -160,6 +160,10 @@ def earlier_unit():
     mat=s.Matrix([[wt(f,i) for i in range(4)] for f in rows])
     fac=s.cancel(mat.det()/(a**4*early(a,p,q)))
     assert fac.is_Rational and fac
+    p239_lobatto(early,"earlier unit")
+
+
+def p239_lobatto(test,role):
     rt=roots(239,[61,99,120,141,179])
     count=0
     for a,u,t,v,w in itertools.permutations(rt):
@@ -170,7 +174,7 @@ def earlier_unit():
         def check(h):
             return c+b*h+h*h,-b-h
         C=degree_two(lambda h:pair(a,v,w,*check(h)))
-        D=degree_two(lambda h:early(a,*check(h)))
+        D=degree_two(lambda h:test(a,*check(h)))
         assert len(gcd(gcd(A,C),D))==1
         count+=1
     assert count==60
@@ -181,11 +185,11 @@ def earlier_unit():
         assert v*(a-v)*(v-u)*(v-t)*(v-w)*(v-g)
         Q=exact(r3(a,u,t,v,w,first),[-v,E(1)])
         p,q=Q[0],-Q[1]
-        assert pair(a,v,w,p,q) or early(a,p,q)
-        reject_mixed(Q,a,v,w,g,early)
+        assert pair(a,v,w,p,q) or test(a,p,q)
+        reject_mixed(Q,a,v,w,g,test)
         count+=1
     assert count==120
-    print("p239: earlier unit, 60 both-living plus 120 one-raw 13/14 assignments",flush=True)
+    print(f"p239: {role}, 60 both-living plus 120 one-raw 13/14 assignments",flush=True)
 
 
 def zero_legendre():
@@ -229,3 +233,4 @@ def zero_legendre():
 
 earlier_unit()
 zero_legendre()
+p239_lobatto(J2,"global slack m=13")

@@ -1983,3 +1983,108 @@ unit, impossible. Thus there are eight effective
 ordinary labels in the first orientation and seven,
 none zero, in the second. These latter cases
 remain open.
+
+## Global slack raw rank: at most twelve effective \(h\)-pools
+
+Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\)
+be the **global** raw rank debit, distinct from the
+local \(\delta\) above. In the same real actual phase,
+if \(g=11+\varepsilon\), then \(m\le12\).
+This does not cover \(g=11,\delta=0,\varepsilon=1\).
+The published tight scope \(g=10+\delta\) is unchanged:
+there \(r=6\), so the six nonzero head pools and
+\(\sigma w=0\) preclude a nonzero proportional raw
+\(\sigma\)-restriction, making the two debits equal.
+
+The global raw \(W\)-rank is \(4+\varepsilon\) by
+the five offpole active raw labels, even if the
+raw pole restriction is proportional to its local
+\(h\)-read. Hence the anchored raw \(E_6\) kernel
+has dimension seven. It is pure by its anchor and
+six ordinary moments, so it is **all \(F_6\)**.
+Thus the true terminal pure is wholly raw, not
+just supported at unit in a comparison: terminal
+is the sole living unit with \(\kappa=1\), and the
+ordinary rule has all seven effective Lobatto labels
+by the endpoint square test.
+
+The effective \(h\)-Cauchy row \(S/H\) for this
+inventory has \(T_0 S/H\) as the row of \(h\odot\tau\).
+Its poles are anchored raw active labels off the six
+zeros of \(T_0\). The local bank gives \(r\le8\).
+For \(r\le7\) there are at most seven such poles.
+For \(r=8\) one has \(g=12,\varepsilon=1,\delta=0\),
+so there are seven distinct living sites including
+literal origin; the actual raw pole member is
+\(h\)-active at a \(T_0\)-root. Again at most seven
+poles survive. Hence \(m\le13\); at thirteen all six
+\(T_0\)-roots are effective and exactly seven
+effective raw labels are outside them.
+
+* **\(r=7\).** The seven raw active labels avoid every
+  \(T_0\)-root. The living pole therefore cannot share
+  with a raw member of 15/16 (it would have an actual
+  active raw read). Both live, so this is the
+  eight-physical-living case with living literal
+  origin, \(g=11,\varepsilon=0\), and only the proper
+  pole doubled. Its \(\sigma\) is purely living.
+* **\(r=8\).** The proper pole is the only anchored
+  raw active overlap with the \(T_0\)-roots. The seven
+  distinct living Lobatto sites give 16,17,18 living
+  by the [actual inlet test](#the-resonant-pair-is-mandatory-lobatto-consequence).
+  Physical 15 is raw. The raw \(\sigma\)-restriction
+  is proportional to raw \(h\) at this pole, but
+  independent of the global marked bank as above.
+
+In each case the separate raw local bank is \(U\).
+For genuine \(q\in F_3\subset U\), \(h\odot q\in W\)
+has zero clock pools by invariance, so effective
+\(h\)-pools kill its cubic multiplier. The invariant
+hull gives \(h\odot U\subset\mathbb R\sigma\), pointwise
+zero off pole. Thus every active offpole raw label
+is a singleton in raw \(h\)-support: two such reads
+would give an actual \(U\)-contrast with nonzero
+pointwise product. Every anchored \(h\)-silent axis
+is in \(U\) and hence is a literal chronological pivot.
+
+For \(r=8\), \(U\) on the pole's raw axes is the
+kernel of their \(h\)-row. If there are \(k\) active
+raw pole sites, its pointwise \(h\)-image has
+dimension \(k-1\), at most one. If \(\sigma\) reads
+the living member this image is zero, so \(k=1\).
+If \(k=2\), the supported raw neutral contrast
+forces the earlier raw occurrence to be a
+chronological \(U\)-pivot: a later read cannot
+remove this first independent contrast. The other
+raw site is physical 15. In the \(r=7\) case no raw
+pole \(h\)-read is present.
+
+The original early calibration gives pivots
+2,3,4,6, since the true comparison retains the
+nonzero head pools. Consequently the unrelated
+offpole nonterminal roles after 6 have distinct
+active labels, the only late coincidence being
+the original 15/16 pair. Thus \(j_6=12\). The genuine
+weighted cutoff, true scalar lift and suffix tests
+in the [thirteen-pool chronology](#actual-chronology-and-common-paid-densities)
+transfer and give exactly the paid (6), \(J_2\).
+For \(r=8\) the \(F_7\) suffix step can also be read
+directly: \(bP_3\) kills the distinct living
+16,17,18,19 reads, and \(h\) kills raw 15.
+Neither test uses an \(E_7\) projection.
+
+For \(r=7\), raw 17 would give \(t=a/2\) by the
+actual \(V\) row, impossible for the two proper
+Lobatto reflections modulo five. Thus in both
+roles 17 lives. If 13/14 both live, all remaining
+proper living labels are accounted for and the
+11/12 taps are both raw. If one of 13/14 is raw,
+the one remaining proper living \(g\) allows
+both-raw or mixed tap placements. The same
+[p239 Lobatto replay](erk12-thirteen-pool-lobatto-guards.py)
+applies, now with the genuine (6) and \(J_2\),
+**not** the earlier-unit \(P_5(0)=0\) test.
+All 60 both-living and 120 one-raw 13/14
+assignments fail the same guarded cubic or
+quadratic root tests. This excludes \(m=13\)
+in the global slack ledger only.

@@ -400,6 +400,149 @@ if '--two-escape-numeric-nonproper-raw17' in _host_args:
     two_escape_numeric_nonproper_raw17()
 
 
+def two_escape_numeric_first_backward_new_distinct():
+    """Exact receiver-host selector for distinct physical 14 and 13."""
+    p = 181
+    inv = lambda x: pow(x % p, -1, p)
+    D = lambda x: 132*x**5-330*x**4+300*x**3-120*x*x+20*x-1
+    P = lambda x: x*(6*x*x-15*x+10)
+    phi = lambda x: P(x)*inv((x-1)**2)%p
+    roots = [x for x in range(p) if D(x)%p == 0]
+    mid = inv(2)
+    assert 132 % p and roots == [52,81,91,101,130] and mid in roots
+    assert all(x not in (0,1) and phi(x) for x in roots)
+    assert set(roots) == {(1-x)%p for x in roots}
+
+    def add(*pp):
+        return [sum(q[j] for q in pp if j < len(q)) % p
+                for j in range(max(map(len,pp)))]
+
+    def scale(q,c):
+        return [c*a%p for a in q]
+
+    def mul(q,r):
+        w = [0]*(len(q)+len(r)-1)
+        for i,a in enumerate(q):
+            for j,b in enumerate(r):
+                w[i+j] = (w[i+j]+a*b)%p
+        return w
+
+    def at(q,x):
+        v = 0
+        for a in reversed(q):
+            v = (v*x+a)%p
+        return v
+
+    def interp(xs,ys):
+        w = [0]
+        for i,x in enumerate(xs):
+            q = [1]
+            for j,z in enumerate(xs):
+                if i != j:
+                    q = mul(q,[-z,1])
+            w = add(w,scale(q,ys[i]*inv(at(q,x))))
+        assert [at(w,x) for x in xs] == [v%p for v in ys]
+        return w
+
+    def divide(q,y):
+        a = q[1:]
+        for i in range(len(a)-1,0,-1):
+            a[i-1] = (a[i-1]+y*a[i])%p
+        assert (q[0]+y*a[0])%p == 0
+        assert mul(a,[-y,1]) == [x%p for x in q]
+        return a
+
+    def det(M):
+        M = [list(v) for v in M]
+        n = len(M)
+        d = 1
+        for i in range(n):
+            j = next((j for j in range(i,n) if M[j][i]%p),None)
+            if j is None:
+                return 0
+            if j != i:
+                d = -d
+                M[i],M[j] = M[j],M[i]
+            c = M[i][i]%p
+            d = (d*c)%p
+            z = inv(c)
+            for k in range(i+1,n):
+                b = M[k][i]*z%p
+                for j in range(i+1,n):
+                    M[k][j] = (M[k][j]-b*M[i][j])%p
+        return d%p
+
+    def mixed(H,B,Q,s,y):
+        # Add (y-s)H(e)Q(e), then divide the actual distinct e-y.
+        By,Qy,Hy = at(B,y),at(Q,y),at(H,y)
+        q = scale(divide(add(scale(Q,By),scale(B,-Qy)),y),phi(y))
+        r = scale(mul(Q,divide(add(H,[-Hy]),y)),y-s)
+        F = add(q,r)
+        assert len(H)==3 and len(F)==4
+        rhs = add(scale(Q,phi(y)*By-(y-s)*Hy),
+                  scale(B,-phi(y)*Qy),scale(mul(H,Q),y-s))
+        assert mul(F,[-y,1]) == rhs
+        return det([[0]*i+v[::-1]+[0]*(k-1-i)
+                    for v,k in ((H,3),(F,2)) for i in range(k)])
+
+    out = {}
+    def emit(key,v):
+        out.setdefault(key,[]).append(v%p)
+
+    for t,u in permutations([x for x in roots if x!=mid],2):
+        bt,bu = t*(1-2*u)*(t-1),-(2*t-1)*u*(u-1)
+        R = [-bt*u+bu*t,bt-bu]
+        assert all(v%p for v in (R[1],at(R,t),at(R,u)))
+        r0 = -R[0]*inv(R[1])%p
+        comp = (u+t)%p==1
+        assert (r0==mid if comp else r0 not in roots)
+        Q = mul([-u,1],[-t,1])
+        unused = [x for x in roots if x not in (t,u)]
+        for slot,frames in (
+            ('LL',permutations(unused,2)),
+            ('RL',((r0,x) for x in unused if not comp or x!=mid)),
+            ('LR',(() if comp else ((x,r0) for x in unused)))):
+            for s,d in frames:
+                if slot=='LL' and comp and mid in (s,d):
+                    continue
+                assert len({t,u,s,d})==4 and 1 not in (t,u,s,d)
+                H = interp([t,u,d],[phi(t)*at(R,t),phi(u)*at(R,u),
+                                    0 if slot=='LR' else phi(d)*at(R,d)])
+                B = mul([-s,1],R)
+                unmarked = [t,u]+([s] if slot!='RL' else [])+([d] if slot!='LR' else [])
+                mark = [x for x in roots if x not in unmarked]
+                if slot=='LR' or (slot=='RL' and not comp):
+                    rows = [[phi(y)*at(Q,y), phi(y)*at(B,y)-(y-s)*at(H,y)] for y in mark]
+                    assert len(rows)==2
+                    emit(slot+'2L',det(rows))
+                if slot!='LR':
+                    emit(slot+'2R',phi(u)*(t-s)-phi(t)*(u-s))
+                for y in mark:
+                    if slot=='RL' and comp and y==mid:
+                        continue
+                    assert y!=s
+                    emit(slot+'M',mixed(H,B,Q,s,y))
+
+    for s,d in permutations([x for x in roots if x!=mid],2):
+        t = mid
+        L = interp([t,d],[phi(t),phi(d)])
+        marks = [x for x in roots if x not in (t,s,d)]
+        emit('uR2L',det([[phi(y)*(y-t),(y-s)*(phi(y)-at(L,y))] for y in marks]))
+        for y in marks:
+            a,b = (y-s)*at(L,y),phi(y)*(s-t)
+            emit('uRM',det([L,[-t*a-y*b,a+b]]))
+
+    expected = {'LL2R':(56,121),'LLM':(56,102),
+                'RL2L':(24,165),'RL2R':(32,135),'RLM':(56,117),
+                'LR2L':(24,13),'LRM':(48,65),'uR2L':(12,95),'uRM':(24,87)}
+    assert {key:(len(v),prod(v)%p) for key,v in out.items()} == expected
+    print('first backward-new: distinct 14/13, mod181',expected)
+
+
+if '--two-escape-numeric-first-backward-new-distinct' in _host_args:
+    two_escape_numeric_first_backward_new_distinct()
+
+
 def two_escape_five_critical():
     """Extra first-five checks for the exact-five two-escape proper pole."""
     from sympy import Rational, cancel, expand, factor, rem, resultant

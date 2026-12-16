@@ -65,6 +65,19 @@ noncomputable def properQuadraticLeading (clk : ι → K) (U : Matrix ι β (Rat
 noncomputable def regularTransferLeading (G : Matrix β β (RatFunc K)) : Matrix β β K :=
   G.map infinityResidue
 
+omit [Fintype β] in
+/-- Entry formula for the opaque proper quadratic leading matrix. -/
+@[simp] theorem properQuadraticLeading_apply (clk : ι → K)
+    (U : Matrix ι β (RatFunc K)) (i : {i : ι // clk i ≠ 0}) (j : β) :
+    properQuadraticLeading clk U i j = infinityResidue (quadraticGrowthScale K * U i.val j) := by
+  rw [properQuadraticLeading,Matrix.of_apply]
+
+omit [Fintype β] in
+/-- Entry formula for the opaque leading transfer. -/
+@[simp] theorem regularTransferLeading_apply (G : Matrix β β (RatFunc K)) (i j : β) :
+    regularTransferLeading G i j = infinityResidue (G i j) := by
+  rw [regularTransferLeading,Matrix.map_apply]
+
 /-- If every nonzero constant column combination attains degree two
 on a proper clock, the extracted leading map is injective. The
 regular shift law intertwines this map with a nonzero diagonal,

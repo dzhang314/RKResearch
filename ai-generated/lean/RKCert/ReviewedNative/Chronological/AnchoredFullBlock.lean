@@ -96,31 +96,32 @@ private theorem interval_rank {a c : ℕ} (ac : a ≤ c) (L : Submodule K E)
   dsimp only [V,P] at count size
   omega
 
-/-- On a weak plateau whose growth fills all 2g positions, the literal
-primitive block has kernel equal to its image, of dimension g, and
-commutes with the clock. Neither conclusion is assumed of the incoming
-primitive. -/
-theorem AnchoredRows.full_block (x : E) (T : E →ₗ[K] E) (M : Matrix (Fin n) (Fin n) K)
+/-- On a weak plateau whose full width is twice its ingress
+quota, the literal primitive has image equal to its kernel, of
+dimension equal to that quota, and commutes with the clock.
+The local quota need not equal the global error budget g. -/
+theorem AnchoredRows.full_block_of_quota (x : E) (T : E →ₗ[K] E) (M : Matrix (Fin n) (Fin n) K)
     {R C Y : Submodule K E} (h : AnchoredRows g 0 x T M.vecMulLinear R C Y)
     (lower : ∀ i j, i.val < j.val → M i j = 0)
-    {a c : ℕ} (start : 0 < a) (ac : a ≤ c) (endCut : c ≤ n)
+    {a c k : ℕ} (start : 0 < a) (ac : a ≤ c) (endCut : c ≤ n)
     (flat : rowLevel T Y 0 a = rowLevel T Y 0 c)
-    (wide : c = a + 2*g) (dense : rowKappa T C 0 c = rowKappa T C 0 a + 2*g) :
+    (wide : c = a + 2*k) (dense : rowKappa T C 0 c = rowKappa T C 0 a + 2*k)
+    (quota : rowIngress T 0 a c ≤ k) :
     let J := {i : Fin n // a ≤ i.val ∧ i.val < c}
     let y : J → K := fun j => x j.val
     let D := (M.submatrix (Subtype.val : J → Fin n) (Subtype.val : J → Fin n)).vecMulLinear
-    D.ker = LinearMap.range D ∧ finrank K D.ker = g ∧ ∀ v, D (y*v) = y*D v := by
+    D.ker = LinearMap.range D ∧ finrank K D.ker = k ∧ ∀ v, D (y*v) = y*D v := by
   intro J y D
   let ρ : E →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
   let L := rowGraph T 0 c
   let P := rowPrefix K n a
   let V := L ⊔ P
   let U := V.map ρ
-  obtain ⟨inc,gain,split,cap,_⟩ := h.plateau start ac endCut flat
-  have size : finrank K U = g := by
+  obtain ⟨inc,gain,split,_,_⟩ := h.plateau start ac endCut flat
+  have size : finrank K U = k := by
     have rank : finrank K U = finrank K L - finrank K (L ⊓ P : Submodule K E) :=
       interval_rank ac L inf_le_left
-    clear * - rank gain split cap dense
+    clear * - rank gain split quota dense
     dsimp only [L,P] at rank
     omega
   have stable (i) (v) (hv : v ∈ rowPrefix K n i) : x*v ∈ rowPrefix K n i :=
@@ -160,6 +161,25 @@ theorem AnchoredRows.full_block (x : E) (T : E →ₗ[K] E) (M : Matrix (Fin n) 
       exact (rowFlag_plateau_interval_fiber x T M a c 0 ac lower Y inc h.clock
         (fun v hv => h.recover v (h.yc hv)) t).2.1
   exact ⟨result.1.trans result.2.1.symm, result.1 ▸ size, result.2.2⟩
+
+/-- On a weak plateau whose growth fills all 2g positions, the literal
+primitive block has kernel equal to its image, of dimension g, and
+commutes with the clock. Neither conclusion is assumed of the incoming
+primitive. -/
+theorem AnchoredRows.full_block (x : E) (T : E →ₗ[K] E) (M : Matrix (Fin n) (Fin n) K)
+    {R C Y : Submodule K E} (h : AnchoredRows g 0 x T M.vecMulLinear R C Y)
+    (lower : ∀ i j, i.val < j.val → M i j = 0)
+    {a c : ℕ} (start : 0 < a) (ac : a ≤ c) (endCut : c ≤ n)
+    (flat : rowLevel T Y 0 a = rowLevel T Y 0 c)
+    (wide : c = a + 2*g) (dense : rowKappa T C 0 c = rowKappa T C 0 a + 2*g) :
+    let J := {i : Fin n // a ≤ i.val ∧ i.val < c}
+    let y : J → K := fun j => x j.val
+    let D := (M.submatrix (Subtype.val : J → Fin n) (Subtype.val : J → Fin n)).vecMulLinear
+    D.ker = LinearMap.range D ∧ finrank K D.ker = g ∧ ∀ v, D (y*v) = y*D v := by
+  obtain ⟨_,_,_,pay,_,_,_⟩ := h.plateau start ac endCut flat
+  have one : 1 ≤ max 1 (rowLevel T Y 0 a-g) := le_max_left _ _
+  have quota : rowIngress T 0 a c ≤ g := by omega
+  exact AnchoredRows.full_block_of_quota x T M h lower start ac endCut flat wide dense quota
 
 /-- The second central interval in the first-deficient allocation is
 a full commuting block at the actual physical indices. -/

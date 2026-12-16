@@ -256,3 +256,33 @@ Use the exact sealed-head field and its complete simple scalar place \(1019\), w
 * For one distinguished endpoint and \(T=e\), the equation \(R_e(1)=0\) has its full quadratic degree and two simple linear residue factors. In each the remaining literal \(R_e(X)/(X-1)\) has full cubic degree, squarefree residue factors \((1,2)\), and supplies \(a\). Both choices of the distinguished penultimate are checked. Together there are 11 one-outside residue fields; all genuine model denominators \(r-s,P_r(r)\) and \(V_e(s)\) when used, and the two \(g\)'s, are units. Every field gives independent first jets and degree-six rank 24.
 
 Consequently the exact paid conditions contradict the actual two nonzero cardinal reads in every remaining endpoint arrangement. Run [the shared endpoint-rank replay](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with \(\texttt{python -B}\); it uses the consolidated sealed-field provider. Default checks both ranks, and the optional modes \(\texttt{--both-distinguished}\) and \(\texttt{--one-outside}\) select the two certificates. No numerical old-clock box, arbitrary stage permutation, or physical tap reconstruction is used.
+
+## Localization of a paid short kernel and a zero-old-tap corollary
+
+**Scope.** Keep the real ordinary-order-ten width-sixteen fixed-head causal three-port chart, with the specified feed, protected isolation and weighted adjoint, six distinct live groups, nonzero pooled live masses and nonzero fresh shares. Assume \(M\mathbf g\ne0\) and a nonzero mean-kernel generator through length three. Then the generator is supported on exactly one of the three old-clock groups \(1,a,b\), with a nonzero old read there. If that group is \(a\) and the **literal old** strict coefficient \(t=L_{b,a}\) is zero, the chart is impossible. This is not a hypothesis about the second live tap or about \(a+b\).
+
+### One supported old group and its two distinguished reads
+
+Use the [paid rank and cardinal argument](SDIRK16-NONSPARSE-TERMINAL.md#which-moment-is-paid). The length-four zero-model space \(W_4\) has dimension four and old rank three. The five paid rows include \(q^\mathsf T,q^\mathsf TX,q^\mathsf TX^2\), which constrain \(MW_4\) to dimension at most three because they are independent at the six distinct clocks with nonzero pooled masses. The paid cardinal relation \(u_x=(M\mathbf g)_x=\lambda/D_x\), \(\lambda\ne0\), gives three independent means \(u,Xu,X^2u\), so the mean kernel on \(W_4\) is one dimensional.
+
+If \(0\ne\mathbf k\) is paid through length three with zero mean, then \(X\mathbf k\in W_4\) and \(M X\mathbf k=XM\mathbf k=0\) by grouping only equal clocks. Hence \(X\mathbf k=\xi\mathbf k\) for one clock \(\xi\). A non-old group has just its fresh representative and nonzero share, so cannot support a nonzero zero-mean vector. In an old group, if its old read of \(\mathbf k\) were zero then its single fresh read would also be zero, by the same nonzero-share equation. Thus the old read at \(\xi\) is nonzero, even if an individual old share is zero.
+
+Let \(r,s\) be the other two old labels. The basis \(\mathbf g,X\mathbf g,X^2\mathbf g,\mathbf k\) of \(W_4\) and its old rank imply \(g_r,g_s\ne0\). Clear a model's old values at \(r,s\) using \(\mathbf g,X\mathbf g\), and clear the remaining old read with the paid \(\mathbf k\). This gives the same two-label old-null means
+\[
+ F(K)_x=K(x)-\frac{\lambda}{D_x}
+             \sum_{j=r,s}\ell_j(x)\frac{K(j)}{g_j},
+ \qquad Q=(X-r)(X-s),
+\]
+where \(\ell_j\) are the affine two-label cardinal functions. The old-null zero-model mean line is \(Q(X)u\). The representative of a cubic uses only the length-three corrections just stated; one primitive costs length at most four and gives the established comparison with \(F(JK)\). The mean formula itself applies also to the length-four endpoint models. At each distinguished old read \(j\), \(F(K)_j=(1-\rho_j)K(j)\), \(\rho_j=u_j/g_j\). As in the [old-read identity](SDIRK16-NONSPARSE-TERMINAL.md#the-kernel-certificate), \(\rho_j=1\) would make mean and old read agree on \(W_4\) and on the clock powers, contradicting the nonzero fresh share. The correction line vanishes at both distinguished labels, justifying the actual terminal and penultimate model zero reads. None of these transport steps depends on which old position is supported.
+
+### The same endpoint certificates when the supported site is a and the old tap is zero
+
+If \(\xi=a\), the distinguished labels are \(1,b\). The old primitive's literal third strict entries are \(b-1-t,t\), so
+\[
+ g_1=1/2,\qquad g_b=2b-1-b^2/2+(a-1)t .
+\]
+At \(t=0\) the two distinguished values are exactly those in the [complete paid third-old endpoint proof](#complete-endpoint-census-for-the-paid-third-old-kernel), with its scalar distinguished parameter named \(d=b\) and \(g_d=2d-1-d^2/2\). This is a substitution of the known distinguished values, not a permutation of old rows or of chronological live reads.
+
+The earlier distinguished-first/second and both-outside cuts use only the two-label transport for \(Q=(X-1)(X-d)\), those two defect values, and the same sealed moments and literal endpoint models. Their endpoint-fibre routines do not substitute the roots of the second-old-zero equation. The two endpoint-rank certificates then use the same scale equality \(g_r\delta_r=g_s\delta_s\) and the same old denominator checks; the outside clock that supports the generator is allowed in any outside slot, including an endpoint. The \(24+24\) earlier cuts and the degree-six rank \(25/24\) certificates can therefore be reused without changing or rerunning a polynomial model. Their endpoint census excludes this second-supported, zero-old-tap subcase.
+
+Apart from the separately closed \(g_2=0\) branch, the remaining paid short supports in this nonzero-mean head are support at \(1\), and support at \(a\) with nonzero literal \(L_{b,a}\). The zero-mean classifications and other physical charts are untouched. The unrestricted real interval remains **15–17**.

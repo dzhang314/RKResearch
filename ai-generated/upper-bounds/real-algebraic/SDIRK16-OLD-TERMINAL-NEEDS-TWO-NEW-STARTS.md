@@ -1908,3 +1908,130 @@ Replay with `python3 -B sdirk16-affine-missing-defect-fresh-terminal.py --old-te
 The [original fresh-terminal checker](https://github.com/dzhang314/RKResearch/blob/5a089276b7ab4c774d7db3a0f314fcfec64838e3/ai-generated/upper-bounds/real-algebraic/sdirk16-affine-missing-defect-fresh-terminal.py)
 is pinned for the historical replay. Its default computation and
 report are unchanged in the shared checker.
+
+## Regular affine linked fresh terminals: two nonzero calibrations
+
+**Result.** Keep the real ordinary order-ten width-sixteen fixed-head causal physical six-site chart, the actual feed, protected isolation, weighted adjoint, distinct live sites of nonzero masses and shares, nonzero grouped defect mean and no pure mean kernel through length three. Use regular affine old labels \(1,a,b=2a-1\), \(K(1)K(a)K(b)\gamma\ne0\), outside the complementary intersection \(3a-5=0\). Let \(y,z,T\) be non-old, the actual penultimate \(\tau\) any old label, the mask inventory empty, and the second strict coefficient nonzero. Then the endpoint calibration coefficient \(J_\tau\) defined below is nonzero. This is not an exclusion of the general regular chart.
+
+### Three small necessary minors when a coefficient vanishes
+
+Let \(Q=(X-1)(X-a)(X-b)\), \(Q_\tau=Q/(X-\tau)\), \(s=y+z,\ p=yz,\ P_2=X^2-sX+p\), \(q_j=\mathcal M(X^jQ)\), and
+\[
+ b_0=q_2-Tq_1,\qquad \ell=Tq_0-q_1,\qquad c=q_3-Tq_2,\qquad B=b_0+\ell X .
+\]
+Scalar precision gives \(c=sb_0+\ell p\) and \(\Omega(y)=D_T B(y),\ \Omega(z)=D_T B(z)\); these actual factors are nonzero. Use \(f=(J-I)K\) and the true scalar \(r=f(y)/(C(y)B(y))\), giving \(u_y=-r B(y),\ u_z=-rB(z)\). Here \(C(y)\ne0\) follows from the first-row equation \(C(y)V_y=\gamma Q(y)\).
+
+Take a nonzero combination of the two actual endpoint means with zero corrected line. The two unmasked off-endpoint old labels force its model \(Q_\tau H\) with \(H\in\mathcal P_2\). The two zero means at \(y,z\) imply \(K(\tau)H(x)=u_x\) after normalization \(H(\tau)=1\). This normalization is valid because otherwise both \(y,z\) and \(\tau\) would be distinct zeros of \(H\), contradicting the nonzero mean. Thus
+\[
+ K(\tau)H=-rB+\beta P_2,\qquad
+ P_2(\tau)\beta=K(\tau)+r B(\tau).
+\]
+The endpoint-supported mean and its primitive differ only at the terminal; the usual paid mark \(\Delta_T(F)=\mathcal M((X-T)(J-I)F)\) therefore gives
+\[
+ K(\tau)\Delta_T(Q_\tau P_2)+r J_\tau=0,\qquad
+ J_\tau=B(\tau)\Delta_T(Q_\tau P_2)-P_2(\tau)\Delta_T(Q_\tau B).
+\]
+Suppose \(J_\tau=0\). Since \(K(\tau)\ne0\) and \(P_2(\tau)\ne0\), both \(\Delta_T(Q_\tau P_2)\) and \(\Delta_T(Q_\tau B)\) vanish. Put \(A_j=\Delta_T(X^jQ_\tau)\) for \(j=0,1,2\), \(G=A_2-sA_1+pA_0\) and \(M=\ell A_1+b_0 A_0\). Thus \(G=M=0\), and the scalar relation gives two more necessary equations
+\[
+ V=\ell A_2+c A_0=\ell G+sM=0,\qquad
+ W=b_0 A_2-c A_1=b_0 G-pM=0 .
+\]
+These are the three pair minors, not three asserted independent relations: \(b_0 V-cM=\ell W\). No division by \(\ell\) or \(b_0\) occurs in this deduction.
+
+All three minors are quadratic in \(T\), of old degree at most four for \(\tau=1\) and at most three for \(\tau=a,b\). Indeed \(A_j\) is affine in \(T\), with old degree at most two or one respectively, while the coefficients of \(b_0,\ell,c\) have old degree at most two in every role. The padded quadratic resultant of \(M,W\) has old caps \(16,12,12\). Its leading coefficients separate with precisely those degrees. Cover all real old boxes, keep the other two padded resultants as possible necessary checks, and cover one leading-separated minor in \(T\) wherever those checks cannot separate. Then test all three original minors at every lift. This yields \(8,6,6\) old boxes and \(6,5,5\) joint old/terminal matches. Importantly all sixteen matched interval boxes for the necessary relations have separated \(\ell\ne0\); the overlapping \(\ell=0\) possibility is excluded by this full cover, not by assuming it away. No finite factor is removed.
+
+### A quartic at each lifted old/terminal frame
+
+Now \(p=(c-sb_0)/\ell\) is affine in \(s\). Use the actual first-two linked equations, with normalized pair \(((z-y)V_z,\delta)\), \(\delta=S_{zy}V_y\ne0\). In the common notation \(B_R=CU_R/\gamma-F_R\), and \(R=R_T\) is the literal actual terminal model. Write \(P(X)=X+B_{J(XK)}(X)\) and \(B_R(X)\) for the two quadratic model polynomials, and write \(U_X=U_{J(XK)}/\gamma,\ U_R^*=U_R/\gamma\) for their affine primitive polynomials. The two actual rows are
+\[
+ (L_X,H_X)=(P[y,z],\ y+U_X(z)+(z-y-2)P(y)),\quad
+ (L_R,H_R)=(B_R[y,z],\ U_R^*(z)+(z-y-2)B_R(y)).
+\]
+They necessarily have zero determinant because their common physical vector is nonzero. No model row or second response is inverted.
+
+For a quadratic \(B_\bullet(X)=B_{\bullet0}+B_{\bullet1}X+B_{\bullet2}X^2\), define
+\[
+ L_\bullet=B_{\bullet1}+sB_{\bullet2},\qquad
+ \widehat B_\bullet=B_{\bullet0}-p B_{\bullet2}.
+\]
+The two choices of \(B_\bullet\) here are \(P\) and \(B_R\). The common wedge
+\(F=L_X\widehat B_R-L_R\widehat P\) is affine in \(s\): the \(s p\) coefficient cancels. In \(L_X H_R-L_R H_X\), reduce \(y^2=sy-p\) and \(z=s-y\). The result is \(d_0(s)+d_1(s)y\), with
+\[
+\begin{split}
+ d_0&=L_X(U_{R0}^*+sU_{R1}^*)-L_R(U_{X0}+sU_{X1})+(s-2)F,\\
+ d_1&=-U_{R1}^* L_X-(1-U_{X1})L_R-2F .
+\end{split}
+\]
+The contributions \(2p L_X L_R\) in the constant coefficient cancel, as do the common \(-(s+2)L_X L_R\) contributions in the slope. Thus \(d_0,d_1\) have degrees at most two and one. Their pair norm \(d_0^2+s d_0d_1+p d_1^2\) is a necessary quartic, including any case where the actual coefficient \(d_1(s)\) vanishes. No first-root solve using \(d_1(s)\) is required.
+
+On each fixed old/terminal box, cover this quartic with a separated leading coefficient, then cover the pair quadratic in \(y\) and set \(z=s-y\), preserving the two chronology choices. Form the direct cleared scalar responses
+\[
+ V_c=C(y)B(y)K(z)+f(y)B(z),\qquad
+ W_c=\frac{C(y)B(y)f(z)-f(y)C(z)B(z)}{z-y}.
+\]
+At true clocks these are \(C(y)B(y)V_z\) and \(C(y)B(y)\delta/(z-y)\). The divided difference is evaluated as its polynomial expression in \(s,p\), without interval division by \(z-y\). Thus \(L_X V_c+H_X W_c=L_R V_c+H_R W_c=0\) are necessary. The entire cover has \(18,18,20\) sum boxes and \(36,36,40\) first/second choices by literal penultimate \((1,a,b)\); at each choice at least one of the two calibrated rows separates. No old/terminal proximity test, tap fitting, independent-slope premise or division by \(V_z\) is used.
+
+The default exact replay has 112 cuts with strict margin \(>2^{-10}\). Run `sdirk16-affine-linked-fresh-endpoint-coefficient.py` beside the tracked `sdirk16-affine-linked-terminal-one-old-a-exclusion.py` sealed provider. This proves \(J_\tau\ne0\) only in the stated linked regular chart and does not resolve the unrestricted real stage count.
+
+### Balanced cardinal branch of regular affine linked fresh terminals
+
+**Result.** In the preceding exact real regular affine linked scope, with both starts and the terminal non-old, zero masks and the actual penultimate old, \(\ell=Tq_0-q_1\ne0\). All three old penultimates are covered. Neither the remaining \(\ell\ne0\) regular chart nor the unrestricted stage bound is decided.
+
+#### Eliminate the endpoint parameter before projecting a first clock
+
+On the putative \(\ell=0\) branch, the sealed padded resultant of \(q_0,q_1\), viewed as quadratics in \(a\), separates by \(>2^{-11}\). Hence \(T=q_1/q_0\). Put
+\[
+ \Lambda=q_0q_2-q_1^2,\quad \Sigma=q_0q_3-q_1q_2,\quad
+ s=y+z=\Sigma/\Lambda .
+\]
+Here \(\Lambda=q_0 b_0\ne0\): the scalar relation with \(\ell=0\) has \(b_0=B(y)=B(z)\ne0\). The actual means have \(u_y=u_z=u\), and \(P_2=(X-y)(X-z)\), with \(p=yz\) still free.
+
+Use the previously paid normalized actual endpoint combination \(Q_\tau H\), \(\deg H\le2\), \(H(\tau)=1\), \(K_\tau H(y)=K_\tau H(z)=u\). The reviewed nonzero coefficient \(J_\tau\) now reads \(b_0 E_\tau\), where
+\[
+ A_\tau=\Delta_T(Q_\tau),\quad E_\tau=\Delta_T(Q(X+\tau-s)),\quad
+ G_\tau=\Delta_T(Q_\tau P_2)=E_\tau+P_2(\tau)A_\tau .
+\]
+The last equality is polynomial division of \(Q_\tau P_2\) by \(X-\tau\), and this \(E_\tau\ne0\) follows from \(J_\tau\ne0\). The actual endpoint equation therefore determines \(u=K_\tau G_\tau/E_\tau\). In particular the common endpoint correction is meaningful regardless of any \(V_z\) or model slope.
+
+The genuine first calibration \(C(y)u=-f(y)\) now gives
+\[
+ K_\tau C(y)P_2(\tau) A_\tau+(K_\tau C(y)+f(y))E_\tau=0 .
+\]
+Both summands have the literal \(y-\tau\) factor: \(P_2(\tau)=-(y-\tau)(\tau-z)\), and
+\(K_\tau C(y)+f(y)=-(y-\tau)n_\tau\) for \(n_\tau=C(y)K[y,\tau]-\gamma Q_\tau(y)\), by \(f+CK=\gamma Q\). Cancel this true nonzero factor to obtain
+\[
+ \mathcal E_\tau(y)=K_\tau C(y)(\tau-z)A_\tau+n_\tau E_\tau=0 .
+\]
+This is quadratic in \(y\) at fixed \(s\); it is the reduced endpoint-calibration equation, not an extra calibration at the second row. The other projection uses the same actual two-row determinant \(L_XH_R-L_RH_X=0\) from the preceding proof, cubic in \(y\) after \(z=s-y\).
+
+#### Small exact scale factors and physical retention
+
+Use \(D_o=a^3-7a^2+10a-2,\ S_2=a^2-4a+2,\ e=4a^3-24a^2+39a-17,\ H_0=(a-3)(a-2)^2(a-1)^3\), and \(K_n=2D_o K,\ C_n=3S_2D_o C,\ f_n=(J-I)K_n\). Write \(\beta_\tau=D_o,D_o S_2,S_2\) for \(\tau=1,a,b\), respectively. All are units in the physical chart. Set \(K_\tau^n=K_n(\tau)/\beta_\tau\) and
+\[
+ n_\tau^n=\frac{C_n(y)K_n[y,\tau]-2H_0 Q_\tau(y)}{\beta_\tau}.
+\]
+This quotient is exact: multiplying by \(y-\tau\) gives \(-K_\tau^n C_n-(3S_2D_o/\beta_\tau)f_n\). Use the polynomial operator \(\Delta^n(P)=\mathcal M((q_0 X-q_1)(J-I)P)\) in place of \(q_0\Delta_T(P)\), and put \(F_0=\Lambda\Delta^n(XQ)+(\tau\Lambda-\Sigma)\Delta^n(Q)\). The cleared endpoint row is
+\[
+ E=K_\tau^n C_n(y)[(\tau+y)\Lambda-\Sigma]\Delta^n(Q_\tau)+n_\tau^n F_0 .
+\]
+It retains the actual equation since the cleared \(q_0,\Lambda,S_2,D_o,\beta_\tau\) factors are nonzero physically. Its old degrees are bounded by \(13,11,14\). For \(\tau=1\) the direct bounds use \(\deg_a n_\tau^n\le5\) and \(\deg_a F_0\le8\). For a side label, after multiplying by \(y-\tau\), the bracket multiplying \(K_\tau^n C_n\) is
+\[
+ \Lambda[y^2\Delta^n(Q_\tau)-\Delta^n(X^2Q_\tau)]
+ -\Sigma[y\Delta^n(Q_\tau)-\Delta^n(XQ_\tau)] .
+\]
+This follows from \(Q=(X-\tau)Q_\tau\); it has old degree at most seven because \(Q_\tau\) is affine in \(a\) on a side. The other term is
+\(-(3S_2D_o/\beta_\tau) f_n F_0\). Both terms have degree at most twelve for \(\tau=a\) and fifteen for \(\tau=b\), using \(\deg_a F_0\le9\). Division by the linear \(y-\tau\) reduces the old cap by one.
+
+For the other row use \(R^h=q_0^2 R_0+q_0q_1R_1+q_1^2R_2\), literal \(R_T\) rescaled by \(q_0^2\). Normalize its model data by \((\widetilde B_R,\widetilde U_R)=(2H_0 e/D_o)(B_R,U_R/\gamma)\) and the \(X\)-row data by \(4e\). Scale each row by \(\Lambda\) before substituting \(z=(\Sigma-\Lambda y)/\Lambda\). The resulting determinant has an exact factor \(e\). At a root of \(e\), the other old denominators are units, \(K(b)/e\) is a unit, and \(eF_R\) is the single \(b\)-Lagrange term proportional to \(R(b)\). Therefore \(eU_R\) and \(eB_R\) have the same rank-one dependence on \(R(b)\); in the \(X\) row the additional \(X\) and first-mean terms carry \(e\). Both rows are proportional after reduction modulo \(e\), so their determinant vanishes. The checker constructs the polynomial quotient for each of the five quartic model directions, with old cap six before composing the two homogeneous \(\Lambda,\Sigma\) factors and the terminal \(q_0,q_1\) basis factors. Consequently the normalized determinant \(G\) has old degree at most eighteen, cubic in \(y\).
+
+The padded resultant \(\Phi=\operatorname{Res}_{2,3;y}(E,G)\) has old caps \(75,69,78\). Its only finite deflation is \(H_0\), using a single common ghost clock of the needed local orders. At \(a=1,2,3\) the \(C\)-slope is a unit and the scalar \(\Lambda\) is separately checked nonzero. Write \(\omega=-C_n(0)/C_n'\). At \(y=\omega\), the endpoint row is in \((H_0)\) locally, since \(C_n(\omega)=0\) and \(n_\tau^n=-2H_0 Q_\tau/\beta_\tau\) there. For the other row the old interpolation \(F_R\) is regular at all three parameters: at the coincident \(a=1\) sites it is given by removable divided differences of the analytic \(R/K\) near \(X=1\), where \(K(1)\ne0\); at \(2,3\) the old sites are distinct with nonzero defects. The monic quotient \(U_R\) is then regular as well. Thus \(\widetilde B_R=C\widetilde U_R-(2H_0e/D_o)F_R\) gives \(\widetilde B_R(\omega)=0\bmod H_0\) and the exact difference \(\widetilde B_R[\omega,z]=C'\widetilde U_R(z)-(2H_0e/D_o)F_R[\omega,z]\), even at a repeated argument. Thus \(\widetilde L_R=C'\widetilde U_R(z)\bmod H_0\), \(\widetilde H_R=\widetilde U_R(z)\bmod H_0\). The exact affine model calculation used here is the identity
+\[
+ (L_X-C' H_X)\big|_{y=\omega}\in(H_0)
+\]
+in each of the three local rings, checked with a free \(z\) and unit denominators. Hence \(G(\omega)=0\bmod H_0\). Translation by \(y=\omega\) puts the two local constants in powers \(3,2,1\) at \(a=1,2,3\), so the padded resultant has those same divisors. These old factors are forbidden physically by distinctness and \(\gamma\ne0\). All other roots of the resulting degrees \(69,63,72\) are retained.
+
+#### Exact lift and genuine early cut
+
+Cover each retained old polynomial, then the better separated polynomial of the lifted \(E,G\) pair in \(y\), evaluating the other one on every box. The old, first and matched counts by \(\tau=1,a,b\) are respectively \(41,98,41;\ 37,87,37;\ 38,88,38\). Compute \(s=\Sigma/\Lambda,\ z=s-y,\ T=q_1/q_0\) with separated denominators on all retained boxes. From the actual endpoint value \(u=K_\tau G_\tau/E_\tau\), the homogeneous second responses are \(E_\tau K(z)-K_\tau G_\tau,\ E_\tau f(z)+C(z)K_\tau G_\tau\). Apply each of the same two actual linked rows to their appropriately scaled pair, without any fitted tap or division by \(E_\tau\) in the interval arithmetic.
+
+The balanced exact companion uses the original endpoint-coefficient verifier as default. Run `sdirk16-affine-linked-fresh-endpoint-coefficient.py --balanced` for this slice, or `--both` for both with one sealed provider. All 116 matched chronological boxes are cut by at least one of the two actual calibrated rows, with margin greater than \(2^{-12}\). The generic \(\ell\ne0\) slice remains open.

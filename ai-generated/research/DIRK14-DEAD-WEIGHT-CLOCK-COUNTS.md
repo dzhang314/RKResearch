@@ -8332,170 +8332,166 @@ The divided weight and fixed-profile guard products are
 \([76133,7293]\). Exact interpolation uses the proved degrees,
 and the unit resultants lift as in §13.
 
-### 15.43. A first weighted zero has all five proper clocks and occurs at least ten
+<a id="1543-a-first-weighted-zero-has-all-five-proper-clocks-and-occurs-at-least-ten"></a>
 
-Keep real width twenty, twelve dead, fully shared \(m=e=6\),
-dead literal forward origin, and all six forward cubic labels
-active. If the first weighted clock is numerical zero, all five
-shared proper labels already occur and its physical row is at least
-ten. This excludes neither later zero-first nor other masks.
+### 15.43. A first weighted zero is impossible
 
-The unique unshared proper \(b\) is second weighted by §15.1.
-Its missing physical column in the first weighted zero row of
-(20) gives \(\eta=0\); every scalar clock pool of the actual row
-\(\beta\) there is zero. Use the receiver-free five-cubic minimum
-and true sixth bank of §15.42. The five actual \(u\)-components
-give the dead envelope \(D_0+\mathbb R e\), the sum of the local
-dead \(u\)-orthogonals, with \(e\) on clock \(\theta\). At zero
-there are exactly two dead sites if \(\theta\ne0\), literal and
-active nonliteral, or three if \(\theta=0\), literal and two
-independent nonliteral \(d,e\)-reads.
+Keep the full-six forward cubic, fully shared \(m=e=6\),
+dead-literal-origin mask. If \(\eta=0\) in (20), the first
+weighted site is at most nine. In particular it cannot
+be at numerical zero: that receiver gives \(\eta=0\),
+but its own taps exclude all positions through nine.
+No other mask or unrestricted stage bound is asserted.
 
-**First cover all proper labels.** With at most four proper
-labels in the strict prefix, their hull including zero pays a
-common nonzero sixth discrepancy on each proper fibre. Off
-\(\theta\) all proper cubes are active and equal on repeats
-by the rooted square. Use the earliest bad pair: a proper
-equal-sixth pair, or in the cyclic fifth a tied-cube proper
-\(\theta\) pair with different \(e\), or a first cube-zero
-nonliteral at numerical-zero \(\theta\).
-Before it the off-\(\theta\) proper rows are singletons.
-There cannot be three earlier distinct proper \(\theta\)-states:
-the common hull read and \(d^2\) allow at most two when \(d\)
-varies; for constant cubes, a genuine fifth \(e\) has the
-local \(u e^2=0\) test (cost \(13\)), again giving at most
-two, while a cyclic fifth would have an earlier bad pair.
+**Paid seventh.** As in §15.42, the reflected cubic \(u\)
+has four proper blocks and the literal/weighted zero pair,
+with no other numerical-zero read. Each detected proper
+block needs two dead sites by the local mixed pool, the other
+proper block needs one, and zero needs literal and active
+nonliteral sites. The one extra dead site is at the clock
+\(\theta\) of the true sixth \(e\); the dead orthogonal of the
+five actual \(u\)-blocks is \(V=D_0+\mathbb R e\), where
+\(D_0=\bigoplus_x\mathbb R d_x\) is algebraic. The sixth is
+\(d\mathcal P_3+\mathbb R e\); either \(e\) is fifth or the
+fifth is \(d\mathcal P_2\).
 
-The proper equal-sixth pair first detects grade \(k\ge7\).
-Before the last residual column \(\ell\) the true
-\(d\mathcal P_4+\mathbb R e\) can fit all genuine pure reads:
-at most four proper labels and zero use the separate cubic
-coefficients, and two distinct \(\theta\)-reads are independent
-by their common nonzero hull read. At numerical zero the
-local envelope supplies the fit. Subtract this seventh fit
-from the first detecting pure. Its contrast is unchanged and
-§15.26 with \(h=14-k\) gives the impossible word fold.
-A cyclic tied-cube proper contrast with differing \(e\) must
-be only the second \(\theta\) (with all three present the hull
-makes \(e\) affine in nonconstant \(d\); for constant \(d\)
-take the first different \(e\)). Its common cube is nonzero
-by the hull. For a cube-zero nonliteral against literal zero,
-there is only one possible earlier nonliteral zero, active by
-earliest choice. Either grade-six contrast is at \(t\le7\) by
-the preceding singleton counts. Fit the earlier same-clock
-ratio by \(e-dp(C)\), \(\deg p\le3\), putting roots at the
-other clocks strictly before \(\ell<t\) (at most three if
-one earlier same-clock nonliteral is being cleared). If none
-needs clearing take \(e\). This gives the genuine grade-six
-correction for §15.26 with \(h=8\). Both folds are impossible.
+Let \(U\) be the five shared proper labels, \(b\) the
+unshared proper one, \(P_\Lambda=XP_U\), \(q=\Delta P_\Lambda\).
+For \(\eta=0\), \(q\) is a dead seventh. Its five \(u\)-block
+pairings have four zero moments (cost \(7+3+3\)), and its
+zero-block pairing vanishes separately by the two literal
+and weighted reads. Hence \(q\in V\). Before weighted \(b\)
+its proper reads are the checked nonzero \(-JP_\Lambda(x)\):
+both possible marked inputs, at \(b\) and the terminal, are
+future. Off \(\theta\) all those proper cubes are consequently
+active and equal on repeats.
 
-Off \(\theta\) the earlier proper rows are now singletons
-with zero actual \(\beta\)-taps. At a proper \(\theta\), two
-distinct cubes are separated by the zero scalar pool and
-\(\beta Cd=0\); a genuine fifth \(e\) kills the alternative
-distinct \(e\)-reads. The remaining numerical-zero raw tap
-is killed by \(\beta d\), or by \(\beta d,\beta e\) together
-if \(\theta=0\) and \(e\) is fifth. A row tapping only
-literal/current zero with sum zero gives identical word reads
-at those two sites, contradicting full \(E_{11}^+\).
+Three distinct proper \(\theta\)-states before \(b\) exhaust
+that dead fibre. There \(q\) is a nonzero common linear read
+of \((d,e)\), and \(d^2\) is another linear read. If the
+\(q\)-coefficient of \(e\) were nonzero, elimination gives
+a monic quadratic for \(d\), allowing only two states.
+Thus \(q\in D_0\), the cubes tie nonzero, and the \(e\)-reads
+are distinct. A fifth \(e\) would give zero \(u_\theta\)
+moments of \(1,e,e^2\) (respectively \(q\), the local
+pair, and the true rooted grade-thirteen pair), killing its
+dead block. So the fifth is cyclic.
 
-In the remaining cyclic \(\theta=0\) case, both nonliteral
-zeros must occur and be active (or the one active tap vanishes
-by \(\beta d\)). Divide the actual proper tap rows of the
-two raw zeros by their own cubes, padding unavailable columns
-by zero. Their first \(n\le4\) positive moments agree, the
-initial segment of \((0,1,E(0),F(0))\) from the true cyclic
-\(\Delta X^3=E(C)d,\ \Delta X^4=F(C)d\).
-The proper input columns on the full four-site zero block
-are therefore all multiples of its cube \(d_0\). Its
-zero-to-zero primitive sends \(\mathbf1,d_0\) into
-\(\mathbb R d_0\) by the actual row sums and \(Ad\in
-d\mathcal P_1\). Every word then reads on that block in
-\(\langle\mathbf1,d_0\rangle\), since \(C\) kills it and \(A\)
-preserves this read condition. Rank two on the four actual
-coordinates again contradicts full words.
+**Earliest folds.** In a cyclic fifth, a same-clock contrast
+killing the seed and \(d\) and detecting \(e\), latest at
+\(j\le7\), takes the grade-six fold of §15.26: use \(e-dR\)
+to clear the rows before its last residual column \(\ell<j\).
+In the applications there is at most one earlier nonliteral
+\(\theta\)-read; if it must be cleared it is active. Fit its
+\(e/d\) and put roots at the at most three other earlier
+nonliteral active clocks. If it need not be cleared, use
+\(e\). This includes the first two tied proper states and
+the two nonliteral zeros with the first active.
 
-**All present, before ten.** There are at most two excess
-strict sites over literal zero and the five proper firsts.
-Remove any earliest proper equal-sixth pair by the same
-actual seventh fit: before \(\ell<t\le8\) there are at most
-five nonliteral rows. If all five proper labels occur there,
-only the fifth could be sixth-clean. Adjoin the true seventh
-\(q=\Delta P_\Lambda\), \(P_\Lambda=XP_U\) for the five
-shared proper labels \(U\). Its scalar strict reads \(-JP_\Lambda\)
-supply the possible missing read and do not change the
-same-clock contrast. With at most four labels the short-hull
-fit above applies; three earlier sites at \(\theta\) would
-already spend both extras before the chosen repeat.
+There is no proper equal-sixth pair among the first nine
+initial raws (or any shorter such prefix). For the earliest
+pair at \(j\le9\), its axis difference kills \(E_6^+\). At
+first detection \(7\le k\le11\), subtract the scalar model.
+To fold it with \(h=14-k\), fit and subtract its true pure
+reads strictly before \(\ell<j\) using seventh pures.
+There are at most seven rows in this fit. Earlier
+off-\(\theta\) proper reads are singleton. Three earlier
+\(\theta\)-states would have tied cubes and second at most
+six, already folded. Two distinct proper \(\theta\)-reads
+are independent in \((d,e)\) by their common nonzero
+\(q\)-read; at zero the two nonliteral directions are
+independent intrinsically. Thus \(d\mathcal P_4+\mathbb R e\)
+fits whenever there are at most five active numerical labels,
+including a possible lone cube-zero \(\theta\)-read via \(e\).
 
-The cubic pools of \(\beta\) can be nonzero only at a repeated
-proper label or a numerical zero with an extra raw site.
-At most two such labels occur; \(\beta d,\beta Cd=0\) separate
-their pools. If \(\beta e=0\), all proper taps vanish: each
-pair has distinct sixth reads, and a proper \(\theta\)-triple
-either has affine rank three on \((1,d,e)\) or has a common
-affine relation. In the latter case nonconstant \(d\) and
-the rooted square give at most two states; with constant
-\(d\) a genuine fifth \(e\) gives the same by its square.
-For cyclic fifth and three distinct \(e\)-reads the first
-different pair is already at most seven and takes the grade-six
-fold (the common cube is active on the full triple). Thus
-the triple has rank three or folds. The zero-block envelope
-then kills the raw zero taps by their cubic pool and \(\beta e\).
-As this would collapse literal/current, \(\beta e\ne0\) and
-the fifth is cyclic.
+Otherwise \(j=9,\ell=8\) and the first seven consist of
+literal origin and six distinct active reads (including
+nonliteral zero). A visible \(e\) fits the missing direction.
+If \(e\) is zero through seven, row eight either changes
+a proper cube, giving a second contrast by \(d,Cd\), or
+gives a new \(e\)-read (a tied proper repeat, or the second
+nonliteral at \(\theta=0\)). A genuine fifth \(e\) gives
+the second contrast in the latter case. These alternatives
+make \(E_5^+\) rank eight there, contradicting the nonzero
+fold residual supported through eight which kills \(E_5^+\).
+In the remaining cyclic alternatives use the contrast
+latest at eight that kills seed and \(d\) and detects \(e\),
+on the two proper or the three zero sites. The true \(e\)
+itself is causal since it is zero through seven. This
+also folds.
 
-The actual \(Ae\) gives a nonzero weighted seventh, so the
-dead part of \(F_7\) is \(d\mathcal P_4+\mathbb R e\) (the
-weighted seventh line has dimension one). Equation (20)
-makes \(q\) dead since \(\eta=0\). Its strict scalar reads
-give \(\beta q=0\), and all cubic pools of \(\beta\) are
-zero. Thus \(q=dR_4(C)\). Every prior proper cube is now
-nonzero and constant on its clock by the checked nonzero
-\(JP_\Lambda\) reads.
+**The common eighth-site obstruction.** Suppose the first
+seven are literal origin and one active site on each dead
+label, and a cyclic seed/cube contrast latest at eight
+detects \(e\). Its nonzero fold residual (otherwise use
+\(e\) directly) kills \(E_4^+\) through seven. The degree-four scalar rank is five; \(d\) adds
+the independent numerical-zero contrast, giving rank six. Since \(Cd\) has no zero contrast, it matches
+\(p(C)\mathbf1\) there with \(p=XD_3,\ \deg D_3\le3\).
+The genuine \(A(Cd)-\Delta p\) reads \(Jp\), including
+the current diagonals. In the cyclic fifth its quadratic
+multiplier has root zero at the active zero. Thus
+\(J(XD_3)=X(\alpha+\gamma X)D_3\) at six labels, identically
+by degree five. The lowest term gives \(\alpha=0\) and
+the others \(D_3=cX^k\), \(c\ne0,\ 0\le k\le3\).
 
-If \(\theta\) is proper, the only possible proper repeat
-is a single tied-cube \(\theta\)-pair: a triple would have
-an earlier sixth contrast that folds. That repeat is needed
-for \(\beta e\ne0\); take its axis difference \(z\). In the
-cyclic \(\theta=0\) case there is no proper repeat and both
-nonliteral zero raws are needed to avoid the literal/current
-collapse (a first cube-zero nonliteral folds). Take \(z\) on
-literal and these two raws, killing the seed and \(d\) but
-detecting \(e\). In both cases the grade-six fit rules out
-latest support at most seven. Hence \(i_0=9\), latest support
-eight, and the first-seven crop consists of literal zero,
-one active numerical-zero raw, and five distinct proper labels.
-
-The actual nonzero row \(z^{\mathsf T}AS\) of the fold is
-supported through seven and annihilates its \(E_4^+\) crop
-because \(z\) kills \(E_5^+\). If it were zero the left
-\(z\)-line would already be invariant. Scalar degree-four
-read rank is five, and \(d\) gives an independent sixth
-read by its numerical-zero contrast. Since \(Cd\) has no
-such contrast, the crop rank cap six forces it to be scalar
-degree four. Thus \(p=XD_3\), \(D_3\) cubic, matches \(Cd\)
-there and at stage eight by the equal proper cubes.
-The true fifth \(A(Cd)-\Delta p\) reads \(Jp\) on this actual
-prefix. Cyclic fifths and the active zero give its multiplier
-in \(d\mathcal P_2\) a factor \(X\). At the five proper
-labels and zero this yields the degree-at-most-five identity
+If \(q=dR_4(C)\), the active zero gives \(R_4(0)=0\)
+and interpolation of \(R_4(X)/X\) through the five
+proper labels requires
 \[
-                    J(XD_3)=X(\alpha+\gamma X)D_3 .
+       \sum_{x\in U}\frac{JP_\Lambda(x)}{x^{k+1}P_U'(x)}=0 .
 \]
-The lowest power gives \(\alpha=0\); coefficient comparison
-makes \(D_3=cX^k\), \(0\le k\le3\), \(c\ne0\).
-Also \(R_4(0)=0\) by the same active zero. The degree-three
-divided difference on the five proper labels would require
-\[
-            \sum_{x\in U}\frac{JP_\Lambda(x)}{x^{k+1}P_U'(x)}=0.
-\]
-The [shared replay](dirk14-external-clock-replay.py) with
-\(\texttt{--six-shared-zero-first-ninth}\) gives the nonzero
-primitive guard 41952 and six-role products
-\([99504,64358,60104,26385]\) at split \(100279\).
-All denominators and root differences are actual clock
-factors. This excludes the final ninth-row case.
+The unchanged [shared replay](dirk14-external-clock-replay.py)
+with \(\texttt{--six-shared-zero-first-ninth}\) gives
+primitive guard 41952 and \([6,6,6,6]\) residual roles
+with products \([99504,64358,60104,26385]\) at \(100279\).
+
+**Nine initial dead rows.** With no proper equal-sixth pair,
+the exact block counts force all proper firsts, one active
+nonliteral zero, and a proper \(\theta\)-triple. Its cubes tie
+and fifth is cyclic. The second \(\theta\) is eight, or it
+folds earlier; the third is nine. This gives the common
+contrast and \(q\in D_0\). If \(q\notin d\mathcal P_4\),
+it pays all of \(D_0\), so \(F_7^+=D_0+\mathbb R e\).
+A contrast killing seed and \(e\) on the three proper
+\(\theta\)-sites kills \(E_7^+\) and is latest at nine.
+At first detection, the true \(D_0\) fits all reads before
+its last residual column (at most the first seven singleton
+active reads, and literal zero). The fold is impossible.
+Thus \(q=dR_4(C)\) and the common obstruction applies.
+
+**First weighted zero through nine.** From its absent
+\(b\)-tap in (20), \(\eta=0\) and all scalar pools of its
+actual row \(\beta\) vanish. Off-\(\theta\) proper singletons
+have zero taps; \(\beta d=\beta Cd=0\) separates the possible
+cubic pools at \(\theta\) and numerical zero. If only
+literal/current remain, their zero-sum taps give identical
+word reads, impossible.
+
+For proper \(\theta\) the sole active nonliteral zero has
+zero tap. A proper triple would fold at its second, at most
+seven. A singleton or a pair with unequal cubes has zero
+taps by the scalar and cubic pools. Thus the nontrivial
+retap is a tied-cube pair with \(\beta e\ne0\), forcing the
+cyclic fifth. Its second is eight. For \(\theta=0\), the
+independent \(d,e\)-reads of the two nonliteral zeros force
+\(\beta e\ne0\) or collapse, so the fifth is cyclic here too.
+A first cube-zero nonliteral folds directly with \(e\),
+which has no earlier read. A sole active nonliteral has
+zero tap, so both are present. Their contrast killing seed
+and \(d\) would fold if latest at most seven, so it is
+latest at eight.
+
+The seven preceding raws exhaust the available singleton
+proper and earlier zero sites. This is the common inventory. Since \(Ae\) has a live read and seven
+scalar moments bound the live seventh image by one,
+\(F_7^+\cap Z=d\mathcal P_4+\mathbb R e\). The dead \(q\)
+has no \(e\)-coefficient by identical reads at the tied
+proper pair, or zero reads at the two independent zero
+sites. Thus \(q=dR_4(C)\), again impossible. This closes
+the first-weighted-zero case.
+
+The [earlier lower-side proof](https://github.com/dzhang314/RKResearch/blob/0c771c82f76b5015dfbbdb62ad40732a704dc5e8/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1543-a-first-weighted-zero-has-all-five-proper-clocks-and-occurs-at-least-ten)
+and its unchanged exact mode remain pinned.
 
 ## 16. A live literal origin delays the first nonzero live to stage nine
 

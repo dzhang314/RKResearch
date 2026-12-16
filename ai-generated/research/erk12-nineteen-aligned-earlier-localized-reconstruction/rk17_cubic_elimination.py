@@ -144,7 +144,10 @@ rows = [[substitute(a) for a in r] for r in [p,q,s]]
 cf = [(-1)**i * det(*(r[:i]+r[i+1:] for r in rows)) for i in range(4)]
 scale = cf[3].inverse()
 cf = [c*scale for c in cf]
-z = dot(list(map(substitute,v)),cf)*substitute(d).inverse()
+# The last row of the right companion eigen-equation gives d*z=d*cf[2]+v[3].
+z = cf[2] + substitute(v[3])*substitute(d).inverse()
+assert all(not sum((substitute(m[i+j+1])-z*substitute(m[i+j]))*cf[j]
+                   for j in range(4)).a for i in range(4))
 
 # Also exclude §13's affine ratio K/F, without a valuation split (eta != 0).
 def affine_row(r):

@@ -970,6 +970,14 @@ remain available, including the `--cubic-p5` replay in
 
 ## 13. A third clean read for the remaining coprime cubic fit
 
+**Replay correction.** The coefficient column is a right eigenvector
+of \(T=\operatorname{adj}(M_0)M_1\). With its last component normalized
+to one, the last row gives \(z=\mathrm{cf}_2+v_3/\det M_0\).
+The previous replay used the last component of the transposed
+matrix product. The corrected replay checks all four equations
+\((M_1-zM_0)\mathrm{cf}=0\) in the entire degree-156 quotient and
+rechecks the determinant here and the reflected test in §17.
+
 Keep the \(r=4\), two-raw part of §12, but let \(\varphi\) be
 cubic and coprime to the genuinely affine \(R\). The twelve
 regular clocks are distinct; the five effective clean slots

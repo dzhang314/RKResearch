@@ -14565,13 +14565,7 @@ Let \(\tau_1,\tau_2,\tau_3\) be the first three actual reflected raw clocks, and
 \]
 Here \(\ell(\tau)\) denotes the scaled inverse cube at its corresponding **forward** clock. The first has constant and the second affine surplus coefficient before multiplication by the inverse cube. These tests are actual raw-zero comparisons with no unearned statement of full reflected order, no erased physical diagonal and no later input. Each is linear in \(m\). Their two-by-two coefficient determinant is necessary, with no division by a coefficient of \(m\).
 
-**Exact replay and scope.** Run the same-stem checker with the tracked external-clock helper and tracked current-repeat replay (the same actual-four provider as §18.23). The known scalar degrees and divisions precede reduction. All modulo \(100931\) tests are over the single split ordered-root place of §13, with monic degree-twelve projection; each denominator and final determinant is certified a unit by its polynomial norm. Across all \(720\) leading seeded roles, zero-cube and lost-degree alternatives are guarded or excluded as above. For each leading order there are only the twenty first-three raw-label sets and the three first-two choices within them; the fourth raw and \(t,u\) need not be enumerated. The resulting two groups of \(21600\) comparisons (missing leading \(a\) outside or inside the first three) all have unit determinant. Exact output:
-```text
-physical fifteen, monic profile split and scalar guards: 100931 57393 720 [79110, 79110, 38942, 79110, 79110, 26493, 61753]
-physical fifteen, actual profile denominators: 100931 720 [4609, 20377, 33433, 39154, 1, 1, 99990, 65470]
-physical fifteen, two actual raw masks: 100931 [21600, 21600] [27871, 93447]
-```
-This closes the stipulated both-six physical-ten three-contrast independent-square branch, using the physical-fifteen necessity, and leaves other real DIRK14 masks untouched.**Exact replay.** Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+**Exact replay.** Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
 option \(\texttt{--physical-ten-both-six-closure}\). It shares
 the actual-four provider with §§18.13 and 18.23. At the split
 \(100931\), the shared clock product is \(57393\). The 720
@@ -14587,3 +14581,55 @@ and exact factor removals precede reduction. All divisions
 and final two-mask determinants lift in the monic split
 ordered-root algebra of §13. This closes only the stated
 remaining both-six chart, not an unrestricted stage count.
+
+### 18.25. Zero cubic pools with one active old current copy
+
+Keep the six-proper live-origin mask of §18, with first proper
+receiver \(a\) at physical ten. Suppose \(M\equiv0\), and there is
+exactly one strict old row at \(a\), with nonzero true cubic.
+This slice is impossible; silent or multiple strict \(a\)-copies
+are not covered.
+
+Put \(D=S\setminus\{a\}\), \(H=X P_S\), and use the actual
+\(\beta,\mathfrak w,\omega_x\) of §§18.5 and 18.10. Only a
+repeated strict label in \(D\) can have a nonzero cubic, since
+a singleton has its actual nonzero tap \(\omega_x\) and its
+cubic pool is zero. There are two excess sites on \(D\), so
+there are at most three active labels including \(a\).
+The three paid \(\mathfrak w C^j d=0\), \(0\le j\le2\), separate
+these labels. Both actual raw rows thus kill each active
+cubic block, in particular the single active old \(a\)-read.
+The two \(a\)-clock scalar pools now give the actual diagonal
+\(\delta=\omega_a\) and \(\kappa=\delta^2 H'(a)\ne0\).
+
+Causally concentrate every active block on its first nonzero
+cubic, carrying its seed and both raw rows. The dirty axes
+are ignored by both rows, including the one at clock \(a\).
+The actual pure-zero receiver stays last, and all passive
+strict proper sites stay on the five measured labels \(D\).
+A seeded measurement can be chosen at every label by the
+nonzero \(\omega_x\), leaving zero, one or two passive spares for
+three, two or one dirty axes, respectively. The original
+first two proper seeded reads stay available. A marked
+scalar input on any selected physical prefix matches the
+\(k\) dirty axes by a degree-at-most-\((k-1)\) clock multiple
+of \(d\), using the actual carried seed even if it is zero.
+
+For three axes, §16.7's signed Gram and Cramer hull use
+only measurements in \(D\). If fifth measurements vanish,
+the three seeded heads precede the first clean read; the
+next clean read is a copy in \(D\) or a new singleton. The
+typed copy and distinct integrals guard all proper head
+roles, including a dirty head at \(a\). For two axes, the
+only doubled passive fibre lies in \(D\), so both branches
+of §16.9 use the same two word lifts \(d,Cd\), passive
+rank floor and actual fourth/fifth primitive fits. For
+one axis, the nonzero first proper cube makes the old
+\(a\) the actual head; all three distinct non-axis reads
+in the typed §16.10 test are available on \(D\). Both
+spares are on \(D\), and the final passive last-column
+test removes the dirty head, retaining the actual
+receiver diagonal \(\omega_a\). Thus §§16.7, 16.9 and 16.10
+exclude all three inventories with their existing replays.
+No new arithmetic or ordinary-product assertion after
+the causal changes is required.

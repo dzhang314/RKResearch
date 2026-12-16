@@ -7,7 +7,7 @@ from runpy import run_path
 assert __debug__
 base = Path(__file__).resolve().parent
 
-def prepare():
+def prepare(*,radius_bits=650,rounds=7):
     global u, p, ap, Ball, one, zero, peval, sep, margin, hull, M, RT, VT
     global add, mul, scale, sub, xap, xsc, xneg, xmul, quo, at
     global lift, ep, bmodel, fsharp, omega_polynomial, K, mu, R0, R1, R2, cover
@@ -20,7 +20,7 @@ def prepare():
                        "lift", "ep", "bmodel", "fsharp", "omega_polynomial", "K", "mu"))
     refine = run_path(str(base / "sdirk16-nonsparse-affine-generic-completion.py"))["refine_head"]
     refine.__globals__.update(Ball=Ball, hull=hull)
-    moments = refine(p["prior"])
+    moments = refine(p["prior"],radius_bits=radius_bits,rounds=rounds)
     ap["xm"].__globals__["moments"] = moments
     solve = p["prior"]["solve"]
     model_module = solve.__globals__

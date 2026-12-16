@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Exclude both regular affine sole-mask T=a / non-old-penultimate roles."""
+"""Guarded regular affine sole-terminal-mask roles with non-old penultimate."""
 from sympy import QQ
 from sympy.polys.rings import ring
 assert __debug__
 
-def symbolic(i_old):
+def symbolic(i_old,t_old=1):
     R,a,*moments=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
     P,Y=ring("Y",R.to_domain())
     G=P.ground_new
@@ -12,7 +12,7 @@ def symbolic(i_old):
     S2=a*a-4*a+2
     H=(a-3)*(a-2)**2*(a-1)**3
     E=4*a**3-24*a*a+39*a-17
-    t=a
+    t=a if t_old else R.one
     b=2*a-1
     Fs=(a-1)**2*S2*E
     xs=2*D
@@ -31,8 +31,9 @@ def symbolic(i_old):
     assert G(cs)*mu(kn)+cn*kn==2*G(H)*Q
     assert cn.evaluate(Y,R.one)==(a-3)*S2*(4*a*a-7*a+1)
     assert cn.evaluate(Y,b)==-D*(2*a**3-14*a*a+23*a-9)
+    assert cn.evaluate(Y,a)==(2-a)*(a**5-14*a**4+60*a**3-90*a*a+45*a-6)
     kt=kn.evaluate(Y,t)
-    assert kt==-D*S2
+    assert kt==(-D*S2 if t_old else D)
     kd=G(n1+n2*t)+G(n2)*Y
     rho_n=(cn*kd-2*G(H)*QT).exquo(G(kt))
     d0,d1,d2=Del(QT),Del(Q),Del(Y*Q)
@@ -103,11 +104,12 @@ def symbolic(i_old):
     Fs,sg=sat([F],4)
     Gs,sh=sat(ps,5)
     assert sg==[0,0,0,0,0,0,0] and sh==[2,0,0,0,2,2,int(i_old==2)]
-    assert all(p.degree(a)==14 for p in Fs[0])
-    assert all(p.degree(a)==20+(i_old==2) for g in Gs for p in g)
+    fdeg,gdeg=(14,20+(i_old==2)) if t_old else (18,27)
+    assert all(p.degree(a)==fdeg for p in Fs[0])
+    assert all(p.degree(a)==gdeg for g in Gs for p in g)
     return Fs[0],Gs
 
-def prove_saturation(F,G,i_old):
+def prove_saturation(F,G,i_old,t_old=1):
     from math import comb
     from functools import lru_cache
     R=F[0].ring; a=R.gens[0]
@@ -136,7 +138,15 @@ def prove_saturation(F,G,i_old):
       (u-2,-cn0,cn1,2,[4,4,4,6,8],[6,6,6,6,8,10],12),
       (u-3,-cn0,cn1,1,[4,3,2,3,4],[4,3,3,3,4,5] if i_old==2 else [5,4,3,3,4,5],8 if i_old==2 else 10),
       (4*u*u-7*u+1,R.one,R.one,1,low,[1,1,2,3,4,5] if i_old==2 else unit,2 if i_old==2 else 4)]
-    if i_old==2:gs.append((2*u**3-14*u*u+23*u-9,2*a-1,R.one,1,low,unit,4))
+    Gb=2*u**3-14*u*u+23*u-9
+    if i_old==2:gs.append((Gb,2*a-1,R.one,1,low,unit,4))
+    if not t_old:
+        Ga=u**5-14*u**4+60*u**3-90*u*u+45*u-6
+        gs=gs[:1]+[
+          (u-2,-cn0,cn1,2,[6,5,4,6,8],[8,7,6,6,8,10],16),
+          (u-3,-cn0,cn1,1,low,[3,3,3,3,4,5],6),
+          (Ga,a,R.one,1,low,unit,4),
+          (Gb,2*a-1,R.one,1,low,[1,1,2,3,4,5],2)]
     assert all(cn1.evaluate(a,j)!=0 for j in (1,2,3))
     for g,mid,den,h,fv,pv,expected in gs:
         for arr,bounds in [(F,fv)]+[(P,pv)for P in G]:
@@ -156,11 +166,11 @@ from pathlib import Path
 from runpy import run_path
 from sys import argv
 base=Path(__file__).resolve().parent
-def audit(u,linked_data,i_old):
+def audit(u,linked_data,i_old,t_old=1):
     Ball,one,zero,peval,sep,margin,add,mul,scale,sub,cover,tighten,M,hull,mu,quo=(u[k]for k in
       ("Ball","one","zero","peval","sep","margin","add","mul","scale","sub","cover","tighten","M","hull","mu","quo"))
-    F,G=symbolic(i_old)
-    factors=prove_saturation(F,G,i_old)
+    F,G=symbolic(i_old,t_old)
+    factors=prove_saturation(F,G,i_old,t_old)
     pw=[[v**j for j in range(5)]for v in (M([zero]*i+[one])for i in range(7))]
     def enc(p):
         if not p:return [zero]
@@ -171,23 +181,33 @@ def audit(u,linked_data,i_old):
             out[j]+=w
         return out
     F=list(map(enc,F))
-    rr=[list(j)for j in zip(u["R0"],u["R1"],u["R2"])]
+
+    rr=[list(j)for j in zip(u["R0"],u["R1"],u["R2"])] if t_old else [[v]for v in u["RT"](one)]
     P=[add(*(mul(r,enc(g[j]))for r,g in zip(rr,G)))for j in range(6)]
-    assert list(map(len,F))==[15]*5 and list(map(len,P))==[23+(i_old==2)]*6
+    fdeg,pdeg=(14,22+(i_old==2)) if t_old else (18,27)
+    assert list(map(len,F))==[fdeg+1]*5 and list(map(len,P))==[pdeg+1]*6
     ap=u["ap"]
     res=ap["polynomial_det"](ap["sylvester"](F,P))
 
-    assert len(res)==159+4*(i_old==2)
+
+    assert len(res)==1+5*fdeg+4*pdeg
     sep(res[-1])
     factors=[([one*c for c in p],n)for p,n in factors]
     for cut,n in factors:
         for _ in range(n):
-            res=quo(res,cut)
-    assert len(res)==111-2*(i_old==2)
+            forward=quo(res,cut)
+            if t_old:
+                res=forward
+            else:
+                reverse=quo(res[::-1],cut[::-1])[::-1]
+                ends=[(max(x.lo,y.lo),min(x.hi,y.hi))for x,y in zip(forward,reverse)]
+                assert all(l<=r for l,r in ends)
+                res=[Ball(l,r)for l,r in ends]
+    assert len(res)==(111-2*(i_old==2) if t_old else 133)
     sep(res[-1])
-    aa=cover(res,75)
+    aa=cover(res,75 if t_old else 90)
     cc=[cover(g,95)for g,_ in factors[3:]]
-    count_old,special_count=(60,[2,3]) if i_old==2 else (61,[2])
+    count_old,special_count={(1,0):(61,[2]),(1,2):(60,[2,3]),(0,1):(61,[5,3])}[t_old,i_old]
     assert len(aa)==count_old and list(map(len,cc))==special_count
     bad=[]; nums=[0,0,0,0]
     poly_margins,graph_margins=[],[]
@@ -202,16 +222,18 @@ def audit(u,linked_data,i_old):
         if any(g.contains0()for g in guards):
             bad.append(("old guard",ff(a), (a.hi-a.lo)/Ball.unit)); continue
         old=(one,a,2*a-one)
-        QT=hull((one,2*a-one))
+        T=old[t_old]
+        QT=hull(old[:t_old]+old[t_old+1:])
         K,C,gamma,Q,model,_=linked_data(u,old)
-        k=sep(peval(K,a))
+        k=sep(peval(K,T)) if t_old else one/2
         q=[M([zero]*j+Q)for j in range(4)]
         A0=[M([zero]*j+QT)for j in range(3)]
         f=mu(K)
         omega=u["omega_polynomial"](q,lambda x,y:x*y,lambda x,y:x-y)
-        Phi=quo(add(scale(mul(C,omega),k),scale(f,peval(omega,a))),[-a,one])
-        rho=scale(sub(mul(C,[K[1]+a*K[2],K[2]]),scale(QT,gamma)),one/k)
-        Del=lambda g:M(mul([-a,one],mu(g)))
+
+        Phi=quo(add(scale(mul(C,omega),k),scale(f,peval(omega,T))),[-T,one])
+        rho=scale(sub(mul(C,[K[1]+T*K[2],K[2]]),scale(QT,gamma)),one/k)
+        Del=lambda g:M(mul([-T,one],mu(g)))
         s0,s1,s2=Del(QT),Del(Q),Del([zero]+Q)
         Dp=[s2,-s1]
         E=add(scale(C,s0),scale(rho,s1))
@@ -222,20 +244,20 @@ def audit(u,linked_data,i_old):
         L=[l[:3]for l in L]
         if which>=0:
             # At the reinserted C(i)=0 fibres all three L_j share y-i.
-            i_special=old[2*which]
+            i_special=old[2*which if t_old else 1+which]
             L=[quo(l,[-i_special,one])for l in L]
         Fy=sub(mul(L[0],L[2]),mul(L[1],L[1]))
         loadp=[peval(p,a)for p in P]
         if not margin(Fy[-1]):
             bad.append(("F lead",ff(a),ff(Fy[-1])));continue
-        yb=cover(Fy,68)
+        yb=cover(Fy,68 if t_old else 80)
         nums[0]+=len(yb)
         if which>=0:
             assert len(yb)==2
             special_y[which]+=len(yb)
         JX=[zero,zero]+[v/(j+2)for j,v in enumerate(K)]
         Ux,Bx=model(JX);p=add([zero,one],Bx)
-        R=u["RT"](a);Ur,Br=model(R)
+        R=u["RT"](T);Ur,Br=model(R)
         i=old[i_old]
         Ri=peval(R,i)
         ff0=peval(JX,i)-i*peval(K,i)
@@ -254,8 +276,8 @@ def audit(u,linked_data,i_old):
             ai= peval(Br,y)*(ff0-y*ff1)-Ri*peval(p,y)
             bi= peval(Br,y)*gg0-Ri*(one-peval(p,y))
             SX=p[2]*ai+(Ux[1]+peval(p,y))*bi
-            if margin(Ay):
-                z=a+peval(Dp,y)*peval(Phi,y)/Ay
+            if margin(Ay) and (t_old or not margin(SX) or margin(Ay)>Ball.unit//(1<<80)):
+                z=T+peval(Dp,y)*peval(Phi,y)/Ay
                 nums[2]+=1
                 graphs[0]+=1
             elif margin(SX):
@@ -280,9 +302,16 @@ def audit(u,linked_data,i_old):
                 graph_margins.append(mg)
                 continue
             bad.append(("unseparated",ff(a),ff(y),ff(z),[ff(c)for c in cuts],(a.hi-a.lo)/Ball.unit))
-    expect=([242,176,66,66],[60,6],[4,6]) if i_old==2 else ([237,172,65,65],[56,9],[4])
+    expect={(1,0):([237,172,65,65],[56,9],[4]),
+            (1,2):([242,176,66,66],[60,6],[4,6]),
+            (0,1):([247,182,65,65],[58,7],[10,6])}[t_old,i_old]
     assert (nums,graphs,special_y)==expect and not bad,(nums,graphs,special_y,bad)
-    if i_old==0:
+    if not t_old:
+        assert min(poly_margins)>Ball.unit//(1<<30) and min(graph_margins)>32*Ball.unit
+        print("Affine sole mask T=1 / third a / non-old penultimate: 61+5+3 old boxes, 247 y lifts, 182 polynomial cuts and 65 graph cuts.")
+        print("Support and first-row graphs used:",graphs,"; first-clock boxes by C(a), C(b) fibres:",special_y)
+        print("Minimum cut lower bounds >2^-30 (polynomial) and >2^5 (graph).")
+    elif i_old==0:
         print("Affine sole mask T=a / third 1 / non-old penultimate: 61+2 old boxes, 237 y lifts, 172 polynomial cuts and 65 graph cuts.")
         print("Support and first-row graphs used:",graphs,"; first-clock boxes in the two C(1) fibres:",special_y[0])
     else:
@@ -292,20 +321,26 @@ def audit(u,linked_data,i_old):
               [min(m).bit_length()-Ball.bits-2 for m in (poly_margins,graph_margins)])
 
 if __name__=="__main__":
-    modes={(): (0,), ("--third-b",): (2,), ("--both",): (0,2)}
+    modes={(): ((0,1),), ("--third-b",): ((2,1),), ("--both",): ((0,1),(2,1)),
+           ("--terminal-one-third-a",): ((1,0),)}
     assert tuple(argv[1:]) in modes
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
     saved=Ball.bits,Ball.unit
     try:
-        Ball.bits=896
-        Ball.unit=1<<896
+
+        deep=tuple(argv[1:])==("--terminal-one-third-a",)
+        Ball.bits=2304 if deep else 896
+        Ball.unit=1<<Ball.bits
         p=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))
-        p["prepare"]()
+        if deep:
+            p["prepare"](radius_bits=1700,rounds=24)
+        else:
+            p["prepare"]()
         u=p["prepare"].__globals__
         u["u"]["omega_guard"]()
         h=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))
-        for i_old in modes[tuple(argv[1:])]:
-            audit(u,h["linked_data"],i_old)
+        for i_old,t_old in modes[tuple(argv[1:])]:
+            audit(u,h["linked_data"],i_old,t_old)
     finally:
         Ball.bits,Ball.unit=saved

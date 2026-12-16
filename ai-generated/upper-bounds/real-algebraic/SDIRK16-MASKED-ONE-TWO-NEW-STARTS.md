@@ -1814,6 +1814,100 @@ the six mesh-fibre exclusions, and the complete check of the joint linear-second
 identity locus. No regular roots outside these specified vanishing-normalization, mesh,
 or joint-row-identity fibres are enumerated here.
 
+### A terminal mask at 1 with actual third clock \(a\)
+
+Retain the real order-ten fixed-head, regular affine physical chart
+used above: actual feed, protected isolation, weighted adjoint,
+distinct clocks, nonzero shares, nonzero grouped defect mean, and no paid
+length-three pure mean kernel. Use the distinct old clocks
+\(1,a,b=2a-1\), with \(\gamma K(1)K(a)K(b)\ne0\); the intersection
+\(a=5/3\) remains separate. The sole mask is now at \(T=1\); the
+first two clocks \(y,z\) and the penultimate \(w\) are non-old,
+and the actual third clock is \(i=a\). This role is impossible.
+Neither the vanishing of \(V_z\) nor the value of the second strict
+tap is restricted. The role with actual third \(b\), the other
+terminal and penultimate cases, and the unrestricted width bound
+are not thereby decided.
+
+After the shared singular-\(\mathsf H_T\) and \(D_*=0\) cuts,
+use the same rank-one quartic \(F\) and simplified paid quintic
+\(B_i\overline W-A_i\overline D\) of the side-terminal proof.
+Only \(T=1\) and \(i=a\) are substituted. Here \(k=K(1)=1/2\)
+and \(R_T=R_1\) is independent of \(a\). The polynomial normalization
+of \(\rho\), with \(c_s=3S_2D\), is
+\[
+ c_s\rho(Y)=\frac{C_n(Y)K_n[Y,1]-2H_0Q_T(Y)}{D}.
+\]
+This is exact as a polynomial: \(K_n(1)=D\) and
+\(c_s(J-I)K_n+C_nK_n=2H_0Q\) rewrite the numerator as
+\(-D(3S_2(J-I)K_n(Y)+C_n(Y))/(Y-1)\), whose inner quotient
+is exact by its value at \(1\). In the five monomial terminal
+models the scaled quintic still divides by the guarded
+\((a-1)^2D^2S_2^2\); there is no new division by a clock difference
+or a tap. The scaled quartic and reduced quintic coefficients
+have respective \(a\)-degree at most \(18\) and \(27\).
+Thus the one padded \((4,5)\) projection has degree at most
+\(5\cdot18+4\cdot27=198\), and its leading coefficient separates
+at degree \(198\).
+
+For exact projection deflation use the same Sylvester valuation
+argument as for the side-terminal proof. Change the first clock
+to \(y=(p+t^hY)/q\) and multiply the two rows by \(q^4,q^5\).
+At \(t=a-1,a-2,a-3\) use \(p=-[X^0]C_n,\ q=[X]C_n\);
+\(q\) is a unit there. At the other two factors use \(q=1\)
+and the indicated old center. The coefficient valuations hold
+in the rational polynomial ring of the formal sealed moments,
+uniformly for the five terminal-model monomials.
+
+| \(t\) | \(h\) | Recenter if \(q=1\) | Quartic valuations | Quintic valuations | Resultant valuation at least |
+| --- | ---: | --- | --- | --- | ---: |
+| \(a-1\) | 3 | | \(6,6,6,9,12\) | \(9,9,9,9,12,15\) | 18 |
+| \(a-2\) | 2 | | \(6,5,4,6,8\) | \(8,7,6,6,8,10\) | 16 |
+| \(a-3\) | 1 | | \(2,2,2,3,4\) | \(3,3,3,3,4,5\) | 6 |
+| \(G_a\) | 1 | \(a\) | \(2,2,2,3,4\) | \(2,2,2,3,4,5\) | 4 |
+| \(G_b\) | 1 | \(b\) | \(2,2,2,3,4\) | \(1,1,2,3,4,5\) | 2 |
+
+Here \(G_a=a^5-14a^4+60a^3-90a^2+45a-6\) and
+\(G_b=2a^3-14a^2+23a-9\). Subtract \(20h\) from the
+minimum Sylvester transversal valuation as before. The exact
+division by the factors in the table leaves degree \(132\).
+Restore all five real boxes of \(G_a\) and all three of \(G_b\):
+\(C_n(a)=(2-a)G_a\) and \(C_n(b)=-D G_b\). At either exceptional
+old clock \(\ell\in\{a,b\}\) the identity \(f+CK=\gamma Q\)
+and the divided difference formula for \(\rho\) give
+\(C(\ell)=f(\ell)=\rho(\ell)=0\). The three moment polynomials
+\(L_j\) have the exact factor \(y-\ell\), so the true non-old
+first clock satisfies \(F/(y-\ell)^2=0\) on these specializations.
+All eight reduced polynomials have degree two and retain two
+first-clock boxes each. No \(C(1)=0\) parameter is discarded by
+this deflation.
+
+For the real cover of the degree-\(132\) projection, contract the
+**same** certified sealed head to a radius \(2^{-1700}\) box, with
+2304-bit directed arithmetic. Its smaller box and uniqueness are
+checked by the same contraction test, not by an estimated loss of
+digits. For each exact deflation the factor has nonzero constant and
+leading coefficients; intersect the forward and reverse directed
+polynomial quotient enclosures coefficientwise. They enclose the same
+exact quotient, so neither refinement discards a root. The existing
+side-terminal replay modes retain their original arithmetic.
+
+The complete covers have 61 ordinary old-parameter boxes plus
+the five \(C(a)=0\) and three \(C(b)=0\) fibres. There are 247
+first-clock boxes: 182 fail the paid quintic with margin
+\(>2^{-30}\). Of the remaining 65, reconstruct the necessary
+second clock in 58 by the support graph (11b) and in seven by the
+affine paid first-model/third-row comparison (17), in each case
+with a separated denominator. Each of those lifts fails a genuine
+early cardinal or third-row comparison with margin \(>2^5\).
+There are no unseparated pole, degree, or graph boxes.
+
+Run the shared companion
+\(\texttt{sdirk16-affine-mask-side-role-replay.py --terminal-one-third-a}\).
+It adds one old-parameter projection, with the original shared
+moment and row machinery, and leaves both earlier \(T=a\) modes
+and the historical zero-response script unchanged.
+
 ## Affine sole terminal mask with zero third old defect
 
 **Result.** Retain the real ordinary order-ten fixed-head causal physical

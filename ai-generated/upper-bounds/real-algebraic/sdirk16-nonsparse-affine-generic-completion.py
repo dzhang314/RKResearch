@@ -198,14 +198,14 @@ def integer_guards(common):
         assert divisible(isum(*(imul(h,ipow(z,i)) for i,h in enumerate(H))),P)
         assert divisible(isum(C0,imul(C1,z)),P)
 
-def refine_head(pr):
+def refine_head(pr,*,radius_bits=650,rounds=7):
     eq,jac,matvec,matmul,eye=(pr[k] for k in ("eq","jac","matvec","matmul","eye"))
     center=list(pr["mid"])
     pre=pr["pre"]
-    for _ in range(7):
+    for _ in range(rounds):
         nxt=[a-b for a,b in zip(center,matvec(pre,eq(*center)))]
         center=[Ball((u.lo+u.hi)//2) for u in nxt]
-    rad=1<<(Ball.bits-650)
+    rad=1<<(Ball.bits-radius_bits)
     box=[Ball(v.lo-rad,v.hi+rad) for v in center]
     assert all(u.lo<v.lo<=v.hi<u.hi for u,v in zip(pr["outer"],box))
     assert 2*max(u.bound() for u in matvec(pre,eq(*center)))<rad

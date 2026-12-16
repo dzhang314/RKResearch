@@ -1218,6 +1218,32 @@ def forward_two_cubic_guards():
     def quad(z0,z1,zm):
         return [z0,(z1-zm)*I(2)%p,((z1+zm)*I(2)-z0)%p]
 
+    def passive_resultant(slots,passive,Kfirst,Dfirst,d,cd,beta,JQ):
+        m,n,s,t=passive
+        Km,Kn=Kfirst
+        Dm,Dn=Dfirst
+        MS=moments(slots,5)+[d+[0]]
+        ds=det(MS)
+        assert ds and beta[t],(slots,t)
+        rs0=crossing_response(MS,integrals(s,5)+[0])
+        rs1=crossing_response(MS,[0,0,0,0,1,0])
+        ks0,ks1=dot(rs0,cd),dot(rs1,cd)
+        V=[-at(JQ,x)%p for x in passive]
+
+        def minors(q):
+            Ks=(ks0+ks1*q)%p
+            Kt=-(beta[m]*Km+beta[n]*Kn+beta[s]*Ks)*I(beta[t])%p
+            Dt=-(beta[m]*Dm+beta[n]*Dn+beta[s]*q)*I(beta[t])%p
+            K=[Km,Kn,Ks,Kt]
+            D=[Dm,Dn,q,Dt]
+            bank=[[k,d,x*k,x*d,vv] for x,k,d,vv in zip(passive,K,D,V)]
+            return det([row[1:] for row in bank]),det([[row[0],*row[2:]] for row in bank])
+
+        f,g=[quad(*vals) for vals in zip(minors(0),minors(1),minors(-1))]
+        af,bf,cf=f
+        ag,bg,cg=g
+        return ds,det([[af,bf,cf,0],[0,af,bf,cf],[ag,bg,cg,0],[0,ag,bg,cg]])
+
     counts=0
     pivots=[1,1,1]
     result=1
@@ -1234,29 +1260,7 @@ def forward_two_cubic_guards():
         JQ=J(hull(X))
         beta=dict(zip(X+[a],scalar_row(X+[a],a)))
         for s,t in ((u,v),(v,u)):
-            S=[*X,s]
-            MS=moments(S,5)+[d+[0]]
-            ds=det(MS)
-            assert ds and beta[t],(u,v,m,n,a,b,s,t)
-            rs0=crossing_response(MS,integrals(s,5)+[0])
-            rs1=crossing_response(MS,[0,0,0,0,1,0])
-            ks0,ks1=dot(rs0,cd),dot(rs1,cd)
-            passive=[m,n,s,t]
-            V=[-at(JQ,x)%p for x in passive]
-
-            def minors(q):
-                Ks=(ks0+ks1*q)%p
-                Kt=-(beta[m]*Km+beta[n]*Kn+beta[s]*Ks)*I(beta[t])%p
-                Dt=-(beta[m]*Dm+beta[n]*Dn+beta[s]*q)*I(beta[t])%p
-                K=[Km,Kn,Ks,Kt]
-                D=[Dm,Dn,q,Dt]
-                bank=[[k,d,x*k,x*d,vv] for x,k,d,vv in zip(passive,K,D,V)]
-                return det([row[1:] for row in bank]),det([[row[0],*row[2:]] for row in bank])
-
-            f,g=[quad(*vals) for vals in zip(minors(0),minors(1),minors(-1))]
-            af,bf,cf=f
-            ag,bg,cg=g
-            qres=det([[af,bf,cf,0],[0,af,bf,cf],[ag,bg,cg,0],[0,ag,bg,cg]])
+            ds,qres=passive_resultant([*X,s],[m,n,s,t],[Km,Kn],[Dm,Dn],d,cd,beta,JQ)
             assert qres,(u,v,m,n,a,b,s)
             counts+=1
             result=result*qres%p
@@ -1265,4 +1269,87 @@ def forward_two_cubic_guards():
     assert counts==1440 and pivots==[4954,14058,18521] and result==28368
     print("R=0 two forward cubes: early passive rank two:",counts,pivots,result)
 
+    # Interleaved early rows 0,u,v,m,s,n,t: at s only four distinct inputs.
+    def early_s(u,v,m,s,t,d,cd):
+        X=[0,u,v,m]
+        B=scalar_row(X,s)
+        ix=1 if t==u else 2
+        K=B[ix]*(t-s)*d[ix]%p
+        return K,nth_defect(B,X,s,4)
+
+    early_count=0
+    early_product=1
+    for u,v,m in permutations(proper,3):
+        d,cd,Km,Dm=early_m(u,v,m)
+        for s,t in ((u,v),(v,u)):
+            Ks,Ds=early_s(u,v,m,s,t,d,cd)
+            z=(Km*Ds-Ks*Dm)%p
+            assert z,(u,v,m,s,t)
+            early_count+=1
+            early_product=early_product*z%p
+    assert (early_count,early_product)==(240,87991)
+
+    inter_count=0
+    inter_products=[1,1,1]
+    for u,v,m,n,a,b in permutations(proper):
+        d,cd,Km,Dm=early_m(u,v,m)
+        X=[0,u,v,m,n]
+        JQ=J(hull(X))
+        beta=dict(zip(X+[a],scalar_row(X+[a],a)))
+        for s,t in ((u,v),(v,u)):
+            Ks,Ds=early_s(u,v,m,s,t,d,cd)
+            z,qres=passive_resultant([0,u,v,m,s,n],[m,s,n,t],[Km,Ks],[Dm,Ds],d,cd,beta,JQ)
+            assert qres,(u,v,m,n,a,b,s)
+            inter_count+=1
+            for i,h in enumerate((z,beta[t],qres)):
+                inter_products[i]=inter_products[i]*h%p
+    assert inter_count==1440 and inter_products==[14058,18521,28368]
+    print("R=0 interleaved early repeats:",[early_count,inter_count],[early_product,*inter_products])
+
 forward_two_cubic_guards()
+
+# R=0: numerical origin and one unmarked proper clock both repeat early.
+def forward_origin_repeat_guards():
+    def integrate_cards(X,x):
+        return [at(J(f),x) for f in card(X)]
+
+    def scalar_defect(row,X,x,j):
+        return (dot(row,[pow(y,j,p) for y in X])-pow(x,j+1,p)*I(j+1))%p
+
+    count=0
+    products=[1,1,1]
+    for x1,x2,x3,v,a,b in permutations(proper):
+        X=[x1,x2,x3]
+        T=[0,*X,v]
+        beta=dict(zip(T+[a],integrate_cards(T+[a],a)))
+        gamma=dict(zip(T,integrate_cards(T,v)))
+        P2=card([x1,x2])
+        X2=[0,x1,x2]
+        X3=[0,x1,x2,x3]
+        C2,C3=card(X2),card(X3)
+        for u in X:
+            m,n=[y for y in X if y!=u]
+            k=-beta[m]*m*(m-u)*I(beta[n]*n*(n-u))%p
+            after=((m-u)*gamma[m]+(n-u)*gamma[n]*k)%p
+            ur=-I(u*gamma[u])*(m*gamma[m]+n*gamma[n]*k)%p
+            relative={m:1,n:k,u:ur}
+            assert all(relative.values()),(X,v,a,b,u)
+            scale=pow(x1,3,p)*I(6*relative[x1])%p
+            d={x:z*scale%p for x,z in relative.items()}
+            d[0]=0
+            R2=[(at(J(f),x2)+f[2]*d[x2])%p for f in C2]
+            e=[3*x1*I(2)%p,scalar_defect(R2,X2,x2,3)*I(d[x2])%p]
+            z=[x1*I(2)%p,dot(R2,[d[x] for x in X2])*I(d[x2])%p]
+            before4=(dot(e,[at(f,0) for f in P2])-x1-x2)%p
+            at3=[at(f,x3) for f in P2]
+            LE,LA=dot(e,at3),dot(z,at3)
+            R3=[(at(J(f),x3)+d[x3]*(f[2]+LE*f[3]))%p for f in C3]
+            before5=(dot(R3,[d[x] for x in X3])-LA*d[x3])%p
+            for i,z in enumerate((after,before4,before5)):
+                assert z,(X,v,a,b,u,i)
+                products[i]=products[i]*z%p
+            count+=1
+    assert count==2160 and products==[46147,53018,57470]
+    print("R=0 repeated origin forward-cube timing:",count,products)
+
+forward_origin_repeat_guards()

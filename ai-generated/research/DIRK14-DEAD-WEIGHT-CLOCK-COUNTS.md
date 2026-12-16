@@ -2352,6 +2352,8 @@ live labels other than the literal terminal's unit clock.
 The pooled restriction below applies at \(e=m\). The retap
 and tail obstruction apply at \(e=m=5\) with a dead literal
 origin. In that case the first live row occurs by stage eight.
+If the first live row is at stage eight and the reflected pools
+are zero, four dead rows follow the second live row.
 No whole-mask or unrestricted stage-count exclusion follows.
 
 ### 15.1. The actual pooled matrix
@@ -4419,7 +4421,7 @@ after the first live row. The retap and §15.5 give only
 two possible splits: \((i_b,\text{later dead})=(10,4)\)
 with one intermediate, or \((11,3)\) with intermediates
 9 and 10. The latter requires two distinct active marks.
-This does not exclude that two-mark split
+This step alone does not exclude that two-mark split
 or the four-late split. The previously paid \(F_5^-\)
 crossing with two mark factors has only one moment at
 total grade thirteen; multiplying by another clock power
@@ -5046,3 +5048,503 @@ and the same split finite-free lift applies.
 This exhausts the stated paired initial inventory
 by §§15.18–15.20. Other early repeats, a marked
 origin, and the four-late case remain open.
+
+### 15.21. In the two-mark three-late split the early origin must repeat
+
+Keep the pinned \(m=e=5\) mask with dead literal origin
+and \(R=0,\ i_a=8,\ i_b=11\). There are seven rows before
+the first live row, and all five shared numerical labels
+occur there. The two intervening marks are distinct and
+active by §15.16. We show that numerical zero occurs
+at least twice before \(i_a\). This is a statement about
+original physical rows with clock zero, not about
+nonunit weights or zero diagonals.
+
+We use the actual fourth restriction test of §§15.17–18:
+for an unmarked label it is on the early block, and for
+a marked label one includes the intermediate site. In
+either case a nonzero constant across the tested block
+is impossible. At a singleton this gives complete
+fourth cleanness. The source-support gate from §15.17
+requires every shared source to tap at least two distinct
+unmarked early output labels. In particular the latest
+first occurrence of any shared label is by row 6,
+and the first occurrences of both marks are by row 5.
+
+**No triple.** There are exactly two excess early
+occurrences beyond the five distinct labels. If both
+are at a marked label, all unmarked labels are singletons,
+contradicting the source-support test at the latest
+first occurrence. If the triple is at unmarked zero,
+the two proper unmarked singletons are fourth-clean.
+The forward cubic pools then have at most three
+supported labels (zero and the marks) and their three
+moments at \(a\) make all zero. But the first proper
+row is a marked singleton with nonzero cubic and
+nonzero cardinal tap. This contradiction allows
+arbitrary raw cubic reads on the other zero copies.
+
+For a proper unmarked triple \(u\), every other
+unmarked label is a singleton, so again at most
+three forward cubic pools are supported and
+\(R_a^+=0\). The proper marks have no early cubic,
+leaving the sole cubic at \(u=c_2\). Physical 3
+is fourth-active at a distinct proper clock:
+zero \(d_3,Ad_3\) would kill the tap to physical 2
+and contradict the degree-two primitive of
+\(X(X-c_3)\). If one mark is zero, the only
+possible early fourth pools are at \(u\) and the
+proper mark. The two moments \(A f,A C f\) at \(a\)
+separate them, making the proper mark fourth-clean.
+This leaves no active clock at physical 3.
+
+If both marks are proper, physical 3 must be
+one of them. The three forward fourth pools at
+the marks and \(u\) lie on a nonzero cofactor
+line (the same two zero moments). Both early
+marks are fourth-active, so their intermediate
+copies are fourth-clean after the same-clock
+shears. At the triple \(u\), keep the cubic
+axis at physical 2 and clear the other two
+cubic reads causally. The block has fourth
+rank exactly two: a third direction violates
+constant exclusion, and rank one with the
+cube tap zero at \(a\) cannot give the nonzero
+fourth pool. Keep the first remaining fourth
+head and clear the other row. That clean row
+has nonzero seed: otherwise the transformed
+seed lies in the two active coordinate
+directions, hence in the block fourth space.
+The fourth head's seed itself may be zero.
+
+The off-axis fourth image is now one line
+on the two early marks and the fourth head:
+their raw taps from \(a\) are nonzero and
+the weighted fourth reads lie on the cofactor
+line. As in §15.19 its generator is \(Z=A_*e_1\).
+The four independent \(d,Z,CZ,C^2Z\) in
+\(F_6^+\) leave at most one passive direction;
+\(V\) sees the clean early \(u\) and the proper
+unmarked singleton at distinct clocks. Thus
+fifth passives are zero. A full four-axis
+fifth restriction would kill the singleton
+marked tap at \(a\); hence the fifth crop is
+\(\operatorname{span}(d,Z,CZ)\), giving the
+same affine typed model as §15.19.
+
+Only the \(u\) fourth head can have zero seed.
+It cannot be physical 3, which has a different
+clock. If it is physical 4 or 5, its first
+three marked moments have zero right side.
+With at most three distinct seeded predecessors,
+their pools all vanish, contradicting
+\(E=\alpha Z\ne0\) at the head. Otherwise
+the four predecessors are \(0,u,c_3,c_4\);
+the unique axis tap is
+\(\alpha Z/[X(X-u)(X-c_3)(X-c_4)]'(u)\)
+from the cubic marked moment. Equality to its
+actual \(Z\) forces \(c_4=c_3/2\), since
+\(\alpha=u(u-c_3)(2u-c_3)/2\). This contradicts
+the pinned length-two integral. The current
+zero seed, not a zero current tap, was used.
+Now the seeded first-three-off-axis check of
+§15.19 applies: repeated nonaxis columns give
+equal nonzero axis taps against a single
+fourth-active site per clock, and the distinct
+case is the same 1260-role actual diagonal
+residual. No triple survives.
+
+**If zero is a singleton, only two proper doubles
+remain to consider.** Two marked doubles are
+impossible by the same latest-first source test.
+Two unmarked proper doubles with both marks
+proper were excluded in §§15.18–20. Otherwise
+there are two possibilities: the origin is a
+mark and both doubles are proper unmarked, or
+one double is a proper mark and the other
+proper unmarked. There are at most three
+possible early cubic labels, since every
+proper unmarked singleton is fourth-clean.
+Thus \(R_a^+=0\), and all early marked
+singletons have zero cubic. The early cubes
+are among the two repeated proper clocks.
+
+**One early cube.** Consider the actual fourth
+pools at \(a\). Apart from the two repeated proper
+labels, only a singleton proper mark could contribute
+(the origin and the unmarked singletons are clean).
+If the pools vanish, each repeated early pair has
+fourth rank at most one and is not constant: its
+two raw reads are annihilated by the first-live
+tap row on that pair, whose sum is the nonzero
+cardinal tap. Normalize both pairs to one head
+and one clean seeded site by causal shears. The
+fourth image before \(a\) has just the cubic
+head and at most one other fourth head. Physical
+3 is fourth-active, so it is the other head.
+The first fourth-clean proper row cannot
+integrate degree three. Its zero \(A_*d\) read
+kills the sole cube tap, and the only other
+seeded clocks then are zero, the other head's
+clock and its current clock. Their short
+pinned hull yields the contradiction.
+
+If a fourth pool is nonzero, there must be
+three possible proper support labels, so
+both marks are proper, one repeated, say \(m\),
+and the other a singleton \(n\). The other
+repeat, \(u\), is unmarked. The cubic cannot
+be at \(u\): its pair has fourth rank one
+and its cube tap from \(a\) vanishes, forcing
+its fourth pool zero, while the two moments
+require all three pools nonzero. Thus \(m\)
+contains the cube. After clearing the early
+cubic on its second site, this early fourth
+head has nonzero seed: its actual first-live
+tap times its seed is the nonzero pooled
+cardinal coefficient of \(m\), since the
+cube tap is zero. The two independent early
+fourth reads on the \(m\) block allow its
+intermediate copy to be made clean, and
+the fourth-active \(n\) singleton similarly
+cleans its intermediate. On the crop the
+off-axis fourth image is the line of \(Z\)
+on the heads at \(m,u,n\), from the nonzero
+three-pool cofactor. The clean early \(u\)
+and the proper unmarked singleton detect
+two different passive \(V\) clocks. Exactly
+as in §15.19 the fourth/fifth rank argument
+gives the one-axis affine typed model and
+the first three off-axis rows have nonzero
+seeds. The same existing 1260 check excludes
+this branch.
+
+**Two early cubes.** The two repeats each have a
+cube axis, with actual tap zero from \(a\).
+A doubled unmarked block has no other active
+fourth coordinate, by its rank-one constant
+test. If one double is marked, its only
+possible extra early fourth head and the other
+proper mark are the only remaining fourth pools.
+The two moments kill these pools. The early
+copy at the repeated mark is then fourth-clean:
+the cube tap is zero and the scalar pooled
+cardinal tap is nonzero, so the other physical
+coordinate has nonzero seed and tap. Thus all
+early proper rows except the two axes are
+fourth-clean, whether the repeats are both
+unmarked or one is marked.
+
+Consequently the two axes are physical 2,3 at
+proper \(u,v\). Physical 4 cannot be a clean
+repeat with only \(0,u,v\) available, so it is
+a proper singleton \(m\) (here \(m\) denotes
+a clock by chronology, not necessarily a mark).
+The other singleton \(n\) is physical 5 or 6.
+The possible passive orders are therefore
+\((m,n,s,t)\) or \((m,s,n,t)\), with \(s,t\)
+the two repeats. The first possibility is
+exactly the early row calculation of §15.20.
+For the interleaved second possibility,
+physical \(m,s\) have the same four scalar
+labels \(0,u,v,m\); their exact degree-three
+pooled taps fix \(D_5\). At \(m\) the zero
+\(Ad\) fixes \(d_v\) as before. At the repeat
+\(s\), \(K=A_*Cd\) is the unrepeated
+axis tap times \((t-s)d_t\), by cancellation
+of both \(s\) columns in \(A(C-sI)d\).
+The two reads of \(K,D_5\) at \(m,s\) are
+independent in 240 roles, product 87991.
+
+In either chronology both intermediates
+must be fourth-clean by the passive rank
+argument of §15.20. For clarity, an active
+intermediate at a cube clock can share
+that clock's eigenspace: the projection
+of the fourth space onto the old cube
+and its new fourth head then has rank
+two (the latter cubic was cleared).
+Thus its clock hull still fills all
+distinguished coordinates in two clock
+advances, including this two-dimensional
+same-clock projection. A four-axis hull
+leaves at most one passive sixth direction,
+and a three-axis hull leaves two which
+would then be clock-invariant and could
+not contain \(V\) on four early passive
+clocks. Both contradict the two independent
+passive fifth reads.
+
+In the interleaved case the two fifth
+columns must see at least three clocks:
+if both remaining passive reads were
+zero, \(AK=AD_5=0\) at \(a\) would give
+a nontrivial zero combination of the
+independent reads at \(m,s\), whose
+cardinal weights are nonzero. Thus
+\(W+CW\), \(W=\operatorname{span}(K,D_5)\)
+on passive sites, again has rank three
+and contains \(V\). At the actual row \(n\)
+(physical 6) the five scalar moments,
+with \(q=D_{5,n}\), plus \(Ad=0\) fix an
+affine row on its six actual inputs,
+including the earlier \(s\) copy. The
+first-live zero \(AK,AD_5\) equations
+give the last passive \(K_t,D_{5,t}\)
+affinely in \(q\), as in §15.20: the
+raw cube taps are zero, so the four
+remaining proper coefficients are the
+actual passive pooled cardinal weights.
+The same two minors of
+\([K,D_5,CK,CD_5,V]\) must share \(q\).
+The interleaved 1440-role determinant
+product is 28368, with the two solving
+pivot products 14058 and 18521. Its
+degree-two coefficient recovery and
+padded Sylvester check are identical
+to §15.20. This excludes both orders.
+
+The census exhausts early triples and all
+double-repeat inventories with a singleton
+origin. It does not exclude an early
+numerical origin repeat, a four-late
+tail, or a different reflected pool
+case, and gives no unrestricted
+stage-count increase.
+
+### 15.22. The zero-pool stage-eight case needs four later dead rows
+
+In the same real width-twenty order-fourteen, twelve-dead
+pinned \(m=e=5\) mask, no \(i_a=8,\ R=0\) tableau has
+exactly three dead rows after \(i_b\). We complete the
+inventory using the necessary origin repeat from §15.21.
+The retap and preceding counts already force \(i_b=11\)
+and two distinct active intermediate marks in this case.
+
+There are seven early rows and all five shared labels
+occur. As triples are excluded, zero is doubled and
+exactly one proper label \(u\) is doubled; the other
+three proper labels are singletons. They are the only
+possibilities used below.
+
+**Zero cannot be a mark.** If zero is marked, the
+proper double \(u\) must be unmarked; otherwise every
+unmarked label would be an early singleton, contrary
+to the source-support test at the latest first label.
+The sole proper mark \(m\) is a singleton and the two
+other proper singleton labels are fourth-clean.
+The early cubic pools have support only at \(0,u,m\),
+so \(R_a^+=0\). This makes the proper mark's cubic
+zero; the first proper cubic is at \(u=c_2\).
+At the unmarked \(u\) pair the fourth restriction is
+a line containing the nonzero cubic restriction, so
+its fourth pool at \(a\) is zero for every pure.
+Only the zero label and \(m\) could then contribute
+to the early fourth pools. Their two zero moments
+separate them, making \(m\) fourth-clean. This
+leaves no possible fourth-active clock at physical
+3, distinct from zero and \(u\). Indeed zero
+\(d_3,Ad_3\) would kill its tap to physical 2 and
+contradict the degree-two scalar primitive.
+
+Thus both marks \(m,n\) are proper and zero is
+unmarked. The double \(u\) may be marked or unmarked.
+
+**The zero forward cubic pool cannot occur.**
+Suppose \(R_a^+=0\). Every proper singleton's
+cubic is zero: it is fourth-clean if unmarked,
+and otherwise its unique cardinal tap at \(a\)
+is nonzero. Thus \(c_2=u\) is the sole possible
+proper early cubic label. Physical 3 has a
+distinct proper clock and must be a singleton
+mark with nonzero fourth read (its cubic is zero).
+
+If the early zero copy has nonzero cubic, its
+individual tap from \(a\) is zero, since the
+literal origin has zero cubic. Its fourth pool
+is then zero too, as the literal origin has
+zero fourth reads. With \(u\) unmarked, its
+one-dimensional fourth block has zero pool
+because its cubic pool is zero. With \(u\)
+marked, there are still at most two remaining
+proper fourth-pool labels (the two marks).
+The two zero moments then force the physical
+3 singleton mark fourth-clean, impossible.
+Hence the zero copy has zero cubic; the sole
+early cubic is at \(u\).
+
+Now the fourth pools at \(a\) are supported
+on \(0,m,n\) (if \(u\) is unmarked its fourth
+pool is zero as above). The physical 3 marked
+read makes this pool image nonzero, hence the
+cofactor line on all three clocks. The zero
+copy and the two early marked blocks are
+fourth-active. If a mark is doubled, keep the
+cube first and the independent fourth head
+at its other early site; that head has
+nonzero seed since the cube tap is zero and
+the pooled cardinal tap is nonzero. Its
+intermediate third site can be made clean by
+the pre-\(i_b\) constant exclusion. Singleton
+marked heads have clean intermediate copies
+by the same rank-one argument. If \(u\) is
+unmarked, its passive copy is clean and
+seeded. All these shears are actual causal
+equal-clock similarities.
+
+Thus through \(i_b\) the cubic has only
+the \(u\) axis and the off-axis fourth
+image is a line generated by \(Z=A_*e_1\)
+on the zero copy and the two proper marked
+heads. Indeed all three of their raw taps
+from \(a\) are nonzero and the weighted
+reads lie on the cofactor line. The four
+directions \(d,Z,CZ,C^2Z\) leave at most
+one passive sixth dimension. \(V\) has
+nonzero passive reads at two distinct
+proper early clocks: if \(u\) is unmarked,
+the clean \(u\) copy and the proper unmarked
+singleton; otherwise the two proper
+unmarked singletons. As in §15.19, the
+fifth passive image is zero, and rank
+four on the distinguished sites would
+kill the singleton proper marked tap
+at \(a\). Thus the affine fifth model of
+§15.19 holds on this actual forward crop.
+
+The first three off-axis sites are seeded.
+Physical 3 is a proper singleton mark,
+of clock \(w\ne u\). If physical 4 is
+the zero copy, pool its column with the
+literal zero: the first three scalar
+equations have zero right side on the
+three types \(0,u,w\), forcing the
+individual cube tap zero. If physical
+5 is the zero copy, first exclude a repeat of the
+physical-3 off-axis clock at physical 4 by the
+equal-tap argument of §15.19. Then pool the zero copy
+with literal zero on the four typed columns. The first
+four scalar equations again have zero
+right side, with the same cubic correction
+only in the axis column. The four-input
+pivot of §15.15 is nonzero even if the
+previous off-axis clock equaled \(u\);
+it again forces \(Z=0\) at the zero
+copy. Both contradict its nonzero fourth
+pool. If neither row is the zero copy,
+the repeat argument and 1260 exact
+three-row residuals of §15.19 apply
+without change. This excludes \(R_a^+=0\).
+
+**A nonzero forward cubic pool is also impossible.**
+If \(u\) is marked, only \(0,m,n\) can carry
+early cubic pools, already forcing \(R_a^+=0\).
+So \(u\) is unmarked and the other unmarked
+proper label \(v\) is a fourth-clean singleton.
+Nonzero \(R_a^+\) forces all four pools
+\(0,u,m,n\) nonzero, by their three moments.
+The zero copy is the zero-clock cube axis;
+the other three axes are the proper ones
+\(u,m,n\). Both marked intermediate copies
+are fourth-clean after their causal shears.
+After cleaning the \(u\) pair, the two clean
+proper sites at \(u,v\) both detect \(V\).
+The same four-axis sixth cap and two-clock
+passive argument as in §15.18 forces the
+fifth crop to be \(\operatorname{span}(d,Cd,C^2d)\)
+and the fourth to be \(\operatorname{span}(d,Cd)\).
+In particular the passive sites are all
+fifth-clean. Each such proper site needs
+all five shared clocks available; a shorter
+hull would have nonzero pinned integral.
+Consequently \(u\) first occurs actively
+(otherwise its first passive and the
+singleton \(v\) would each have to follow
+the other's first occurrence), \(v\) is
+the latest first proper label, and the
+passive \(u\) repeat follows \(v\).
+
+Let \(x_1,x_2,x_3\) be the proper axes in
+their physical order, a permutation of
+\(u,m,n\). Denote the first live pooled
+cardinal weights on \(0,u,m,n,v,a\) by
+\(\beta\), and the scalar degree-four
+weights on \(0,u,m,n,v\) to \(v\) by
+\(\gamma\). The actual degree-six read
+\(A C(C-uI)d=0\) at \(a\) fixes
+\[
+             k=d_n/d_m
+               =-\frac{\beta_m m(m-u)}{\beta_n n(n-u)} .
+\]
+Here the zero and \(u\) contributions
+cancel without using their individual
+taps. If the zero copy follows \(v\),
+there are five actual inputs at \(v\)
+on the five distinct clocks. Its zero
+\(A(C-uI)d\) read would force
+\[
+             (m-u)\gamma_m+(n-u)\gamma_n k=0 ,
+\]
+the first excluded scalar residual.
+
+If the zero copy precedes \(v\), its
+own tap need not be known. The zero
+\(A C d\) read at \(v\) still gives
+\[
+            d_u/d_m=-(m\gamma_m+n\gamma_n k)/(u\gamma_u),
+\]
+since both origin inputs are killed
+by the clock. Thus all three proper
+cubics are fixed by \(d_{x_1}=x_1^3/6\).
+The first two proper rows are physical
+2,3, by the leading distinct-clock
+condition. The remaining zero copy
+must be physical 4 or 5 (before \(v\),
+which precedes the passive \(u\)
+repeat). At \(x_2\) use its three
+actual scalar moments with the fixed
+cubic correction. These two proper
+rows fix the actual affine \(E/d\)
+and \(Ad/d\) ratios. If the zero
+copy is physical 4, the zero-input
+polynomial \(X(X-x_1)(X-x_2)\)
+requires \(E_0/d_0=x_1+x_2\), excluded
+by the second residual. This uses
+the actual nonzero \(d_0\). If it
+is physical 5, the preceding
+proper axis \(x_3\) has the four
+distinct actual inputs \(0,x_1,x_2,x_3\).
+Its scalar moments through degree
+three determine the row from the
+known \(d_{x_3}\) and affine \(E\)
+target. Its actual \(Ad\) read
+(including the current diagonal
+times \(d_{x_3}\)) disagrees with
+the affine \(Ad\) target by the
+third residual.
+
+The three residuals and all their
+solving denominators are checked
+in the shared replay, for the
+720 ordered proper \(x_1,x_2,x_3,v,a,b\)
+and three choices of \(u\) among
+the first three. At 100279 the
+2160-role products are
+\(46147,53018,57470\), in the
+order above. The same split
+finite-free lift applies.
+
+This exhausts early triples and
+singleton origins by §15.21, and
+then both remaining double-repeat
+inventories and both signs of the
+forward-pool alternative (zero or
+nonzero) above. Hence if a pinned
+\(i_a=8,\ R=0\) tableau exists,
+it has exactly four later dead
+rows, \(i_b=10\), with a single
+intermediate retap. That four-late
+case, \(R\ne0\), earlier first
+live rows, and other masks remain
+open. The unrestricted stage-count
+interval is unchanged.

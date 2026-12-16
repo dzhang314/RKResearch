@@ -7350,3 +7350,212 @@ No single early repeat survives. This excludes the real
 width-twenty twelve-dead mask with \(m=e=5\) and
 dead literal origin, not other twelve-dead distributions
 or the whole real DIRK14 width-twenty problem.
+
+## 16. A live literal origin delays the first nonzero live to stage nine
+
+Fix the real width-twenty order-fourteen, twelve-dead
+\(m=e=5\) mask, now with a **live literal forward origin**.
+Its first nonzero live row has physical index at least
+nine. Moreover zero is not a dead numerical label and
+this row's proper clock \(a\) is the unique unshared
+proper live clock. No other living-origin mask or
+whole-mask exclusion follows.
+
+By §13.2, the literal live origin gives the pinned
+Lobatto inventory and \(F_7^+\) is dead. The actual
+\(a\)-row therefore integrates word inputs through grade
+six, since their primitive discrepancies are in \(F_7^+\).
+Its physical scalar prefix, including the current
+diagonal, must have at least seven numerical labels:
+otherwise its degree-at-most-six hull would have zero
+marked input but a nonzero pinned integral to the
+proper current node (the length checks of §13).
+The only possible labels are \(0,a\) and the five shared
+dead labels. Hence zero is not dead, \(a\) is unshared,
+and all five shared proper clocks \(\Lambda\) occur
+before \(a\) as dead sites. A putative \(a\)-row at
+stage seven sees all singleton labels; at stage eight
+exactly one proper label repeats, once.
+
+Use the actual prefix primitive \(A_*\), output row
+\(\beta^{\mathsf T}\), \(P=\prod_{x\in\Lambda}(X-x)\),
+\(H=X(X-a)P\), and the degree-six cardinal weights
+\(\omega_x\) to \(a\) on \(0,a,\Lambda\). The shared
+[1237 replay](dirk14-twelve-dead-four-label-lobatto-replay.py)
+checks the proper/current weights (\([30,6]\) factors
+and products \([170,153]\)) under the finite-free
+Lobatto lift of §13. In particular the current
+\(\beta_a=\omega_a\) is nonzero. As in §15.31 put
+\(\mathfrak w=\beta^{\mathsf T}A_*-
+(\beta\odot(a-c))^{\mathsf T}\).
+Its six scalar moments through degree five vanish by
+the genuine degree-six row, giving clock pools
+\(\kappa/H'(x)\) with \(\kappa=\beta_a^2H'(a)\)
+from the actual last column. The physical origin
+and current pure reads vanish. The four paid moments
+of \(d=d^+\) thus give \(T_d(x)=\Gamma/P'(x)\) on
+the proper shared labels.
+
+If \(\Gamma\ne0\), choose two proper shared labels
+\(\mu,\nu\), including the repeat if present, and
+mask \(L=(X-\mu)(X-\nu)\). The test
+\(\mathfrak w L(C)d=0\) costs at most grade six at
+\(\beta\); it removes all reads at both labels.
+For the other three proper singleton labels \(B\),
+put \(P_B=\prod_{x\in B}(X-x)\), \(U_x=H'(x)\omega_x\).
+This gives \(\sum_{x\in B}1/[P_B'(x)U_x]=0\).
+By the signed Gram calculation of §15.31, now for
+density \(t(t-a)L(t)\), it demands
+\(M_0M_2-M_1^2=0\), with
+\(M_j=\int_0^a t^{1+j}(t-a)L(t)\,dt\).
+The three cardinal weights \(U_x/P_B'(x)\) are
+nonzero, so the Gram is invertible.
+At a place over 5, \(D_6\bmod5=4(X-3)^6\) and all
+proper roots reduce to 3. Scale \(t=ax\): the residues
+of \(5M_j/a^{5+j}\), \(j=0,1,2\), are the degree-four
+coefficients of \(x^{1+j}(x-1)(x-\mu/a)(x-\nu/a)\),
+namely \(1,-3,3\). All other integration denominators
+are units. Thus \(25(M_0M_2-M_1^2)/a^{12}\equiv3-9\ne0\).
+
+At stage seven the first proper stage is physical 2,
+with true cubic \(c_2^3/6\ne0\) by the exact second
+primitive. Its singleton weight is nonzero, so
+the excluded \(\Gamma\ne0\) case applies. At stage
+eight, \(\Gamma=0\) makes \(d\) vanish except at the
+repeated pair \(\mu\), the first proper clock. Both
+\(\beta d=\mathfrak w d=0\) are paid, so their raw
+two-coordinate rows there are proportional, with
+ratio \(\kappa/[\omega_\mu H'(\mu)]\) by the scalar
+pools. Consequently for every genuine fourth pure
+\(f\), its true proper \(\beta,\mathfrak w\) pools are
+\(\omega_x f_x,\kappa f_x/H'(x)\), respectively,
+for the same effective values \(f_x\)
+(the \(\beta\)-pool divided by \(\omega_x\)).
+No repeated individual tap is identified with a pool.
+
+The paid \(\mathfrak w f,\mathfrak w Cf\) tests make the
+interpolant \(q\) of \(f_x/[x(x-a)]\) on the five
+proper labels have degree at most two. The signed
+weights \(H'(x)\omega_x/P'(x)\) integrate degree at
+most four against \(t(t-a)\) to \(a\). Hence the
+three true \(\beta C^j f\) moments (\(j=0,1,2\))
+give vanishing \(qR\) integrals for every \(R\) of
+degree at most two. Take \(R=q\): since \(0<a<1\)
+the density is strictly negative inside, so \(q=0\).
+This would make every proper effective fourth read
+zero. At the second distinct proper singleton \(v\),
+the genuine fourth discrepancy of \(X(X-\mu)(X-v)\)
+has the nonzero read \(v^3(v-2\mu)/12\), by its
+true zero marked input and the pinned length-two
+test. That excludes stage eight and proves the claim.
+
+### 16.1. Nonzero reflected cubic pools force equality
+
+In this same live-literal-origin chart let \(r=1-a\) be
+the reflected clock of the second live row, and let \(R\)
+be its actual five-label reflected cubic pool. If
+\(R\ne0\), the first nonzero forward live row is exactly
+nine, with exactly five later dead rows. This leaves
+the zero-pool case open.
+
+The strict reverse prefix at \(r\) has seeded labels
+\(0,S\), where \(S\) consists of the other five proper
+Lobatto roots. Numerical unit is unshared at the
+reflected literal-forward-origin row, outside this
+prefix. The actual shared localization of §15.1 applies
+without a dead-literal-origin hypothesis: \(F_7^-\)
+vanishes at \(r\), and the literal reflected origin
+is pure-zero. Its normalized actual scalar receiver
+weights are the degree-six cardinal integrals
+\(\omega_x\) to \(r\) on \(0,r,S\). The four paid
+\(NY^j d^-\) reads at \(r\), \(j\le3\), give the
+normalized cubic pools \(\Gamma/P_S'(x)\), \(\Gamma\ne0\).
+Hence the actual weighted repeat mask of §15.27
+applies with this \(h=1\) inventory. Its causal seed
+normalization and actual grades are unchanged. The
+only new guard is the nonzero scalar mask sum for
+each erased subset of the five shared labels of
+size at most two. The shared split-1237 replay in
+§16 checks \([6,30,60]\) roles and products
+\([1197,404,968]\). There must be at least three
+numerical labels with a nonzero later dead cubic.
+
+Here is a direct grade-seven test if there are exactly
+three such active labels \(U\), allowing additional
+physical duplicates or silent sites. Write
+\(p=\prod_{x\in U}(X-x)\), \(H=XP_S\), and use
+\(\Phi=\Delta^-(H)\) of §15.34, reading \(-JH(Y)g\)
+on the actual strict prefix. There \(K_7+\mathbb R\Phi\)
+has rank six, from the three active dead labels,
+the two unpaired live cubics read by nonzero pools,
+and the nonzero live \(\Phi\) with zero dead reads.
+The actual dead restriction of \(K_7\) has rank three.
+For the two unpaired shared labels \(a_0,a_1\) the
+actual pure \(p(Y)d^-/\Gamma\in F_6^-\) reads
+\(f_0(Y)g\), with \(f_0(a_i)=
+1/[\omega_{a_i}(a_i-a_{1-i})]\), zero elsewhere on
+\(0,S\). Its primitive minus \(\Delta^-(f_0)\)
+reads \(Jf_0(Y)g\) and is a dead-zero seventh pure.
+
+If the true dead restriction of \(F_6^-\) has rank
+larger than three, choose one sixth pure independent
+of \(K_7\) on that mask. Together with \(K_7,\Phi\)
+it fills \(F_7^-\), so the new sixth coefficient
+in any dead-zero seventh pure vanishes. The zero dead
+read of a remaining \(K_7+\mathbb R\Phi\) pure forces
+its \(K_7\) polynomial coefficient to vanish at all
+active labels. Applied to the preceding \(Jf_0\)
+primitive, this would make \(Jf_0/JH\) agree across
+the three active live labels, contrary to the
+cross-products (26) with the current five-proper
+role inventory.
+
+If the dead rank is three, the actual dead-zero
+\(F_6^-\) kernel has dimension two and is injective
+on the prefix: otherwise an invisible sixth pure
+and both advances lie in the same at-most-one-
+dimensional seventh prefix kernel, contradicting
+full \(E_{11}^+\) as in §15.34. Its scalar profiles
+\(f\) have \(\sum_S\omega_x f(x)=0\) by the true
+unshared \(Nv\) read at \(r\). They cannot all be
+supported only at the two unpaired sites, which
+would leave at most one dimension after the balance.
+In \(F_7^-\) the dead-zero kernel has dimension at most four
+and the two independent unpaired axes \(p(Y)d^-\),
+\(Yp(Y)d^-\) vanish on the paired live sites. Thus
+its paired projection has dimension at most two.
+After dividing by the individual live seeds it
+contains \(C=JH\), \(L=Jf_0\), and \(f,Xf,Jf\) for
+every sixth-kernel \(f\), using actual word advances
+and the true \(Nv-\Delta^-(f)\) read. This accounts
+for all dead sites, including silent extras.
+
+On the three paired labels take \(\ell=C\times L\).
+Its three components are nonzero by (26).
+Then \(A=\ell\cdot(XC)\), \(B=\ell\cdot(XL)\) are
+not both zero: otherwise \(X\ell\) would be a
+multiple of \(\ell\), impossible on three distinct
+labels with all three components nonzero. The
+conditions on \(f,Xf\) force a nonzero paired
+\(f\) to be proportional to \(BC-AL\). Scale to
+that vector, subtract an \(f_0\) multiple to set
+the first unpaired value zero, and use the balance
+to fix the second. Now the required \(\ell\cdot Jf=0\)
+fails in every role. The shared replay gives 180
+cross-products with product 1158 and 60 residuals
+with product 552. Neither case uses a folded crop.
+
+If there were at most four physical later dead
+rows, the remaining possibility would be four
+distinct active copies. The actual four-active
+grade-seven kernel of §15.34 does not assume cyclic
+fifths and transfers unchanged: it uses the same
+\(K_7,\Phi\), actual unshared grade-seven zero, one
+unpaired axis, and two affine tests on the four
+paired lives. Its projective quartic test at
+\(h=1\) gives 30 proper-unpaired roles, product 302.
+All tests use the monic ordered-root lift of §13
+and the shown nonzero cardinal and primitive
+denominators. Thus at least five dead rows follow
+the second live. There are six live rows after it,
+so it is no later than physical nine, as claimed.

@@ -153,3 +153,87 @@ for a,u,v,w in permutations(roots,4):
     product = product*delta % p
 assert (count,product,guard) == (360,640,1012)
 print("pinned stage-seven repeated origin:",count,product,guard)
+
+
+# Living literal origin: first nonzero receiver's seven scalar nodes.
+# Append to the shared split-1237 Lobatto replay.
+C7 = card([0,*roots])
+count, product = [0,0], [1,1]
+for a in roots:
+    for x in roots:
+        v = ev(J(C7[x]),a)
+        assert v, (a,x)
+        k = int(x == a)
+        count[k] += 1
+        product[k] = product[k]*v % p
+assert count == [30,6] and product == [170,153]
+print("living-origin DIRK14 first-receiver cardinals:",count,product)
+
+# Living-literal-origin h=1: genuine reflected weighted and hull roles.
+mask_count, mask_prod = [0,0,0], [1,1,1]
+cross_count, cross_prod, three_count, three_prod = 0,1,0,1
+four_count, four_prod = 0,1
+for r in roots:
+    S = [x for x in roots if x != r]
+    scalar = [0,r,*S]
+    omega = {x:ev(J(f),r) for x,f in card(scalar).items()}
+    assert all(omega[x] for x in [r,*S])
+    weights = {
+        x:inv(omega[x]*ev(hull(y for y in scalar if y != x),x)*
+              ev(hull(y for y in S if y != x),x)) for x in S
+    }
+    for k in range(3):
+        for T in combinations(S,k):
+            L = hull(T)
+            v = sum(weights[x]*ev(L,x) for x in S) % p
+            assert v,(r,T)
+            mask_count[k] += 1
+            mask_prod[k] = mask_prod[k]*v % p
+
+    H = J(hull([0,*S]))
+    C = {x:ev(H,x) for x in S}
+    Jtab = {x:J(f) for x,f in card([0,*S]).items()}
+    assert all(C.values())
+    for a,b in combinations(S,2):
+        U = [x for x in S if x not in (a,b)]
+        f0 = [(ev(Jtab[a],x)*inv(omega[a]*(a-b))+
+               ev(Jtab[b],x)*inv(omega[b]*(b-a))) % p for x in U]
+        ell = [(C[U[(i+1)%3]]*f0[(i+2)%3]-
+                C[U[(i+2)%3]]*f0[(i+1)%3]) % p for i in range(3)]
+        assert all(ell), (r,a,b)
+        for l in ell:
+            cross_count += 1
+            cross_prod = cross_prod*l % p
+        A = sum(l*x*C[x] for l,x in zip(ell,U)) % p
+        B = sum(l*x*t for l,x,t in zip(ell,U,f0)) % p
+        f = {x:(B*C[x]-A*t) % p for x,t in zip(U,f0)}
+        f[b] = -sum(omega[x]*f[x] for x in U)*inv(omega[b]) % p
+        v = sum(l*sum(t*ev(Jtab[y],x) for y,t in f.items())
+                for l,x in zip(ell,U)) % p
+        assert v, (r,a,b)
+        three_count += 1
+        three_prod = three_prod*v % p
+
+    for psi in S:
+        U = [x for x in S if x != psi]
+        other = {x:hull(-t for t in U if t != x)[::-1] for x in U}
+        F = [[0]*5 for k in (0,1)]
+        for y in U:
+            den = inv(C[y]*ev(hull(t for t in U if t != y),y))
+            for x in U:
+                v = ((ev(Jtab[x],y)-omega[x]*inv(omega[psi])*ev(Jtab[psi],y))
+                     *C[x]*den) % p
+                coef = conv([1,y],other[x])
+                for k in (0,1):
+                    F[k] = [(a+pow(y,k,p)*v*b) % p for a,b in zip(F[k],coef)]
+        v = det([[0]*j+f+[0]*(3-j) for f in F for j in range(4)])
+        assert v,(r,psi)
+        four_count += 1
+        four_prod = four_prod*v % p
+assert mask_count == [6,30,60] and mask_prod == [1197,404,968]
+assert (cross_count,cross_prod,three_count,three_prod) == (180,1158,60,552)
+assert (four_count,four_prod) == (30,302)
+print("living-origin DIRK14 reflected repeat masks:",mask_count,mask_prod)
+print("living-origin DIRK14 three-active cross/kernel:",
+      cross_count,cross_prod,three_count,three_prod)
+print("living-origin DIRK14 four-active kernel:",four_count,four_prod)

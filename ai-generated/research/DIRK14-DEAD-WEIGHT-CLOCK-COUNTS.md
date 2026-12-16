@@ -14633,3 +14633,61 @@ receiver diagonal \(\omega_a\). Thus §§16.7, 16.9 and 16.10
 exclude all three inventories with their existing replays.
 No new arithmetic or ordinary-product assertion after
 the causal changes is required.
+
+### 18.26. The physical-ten receiver cannot have both cofactors nonzero
+
+Keep the six-proper live-origin mask of §18. If the first
+proper weighted row is physical ten, \(\kappa=0\) or the
+affine cubic cofactor \(M=0\). This conclusion does not
+eliminate the remaining zero-cofactor placements.
+
+By §18.10 the current \(a\) repeats. Among the strict old
+rows the extra multiplicities are \(a^3,t^3,a^2t^2,t^2u^2\).
+Section 18.11 excludes the first three when
+\(\kappa M\ne0\) (sole \(a\) needs only \(M\ne0\)).
+In \(t^2u^2\), the old \(a\)-cube is active by §18.12.
+If neither other pair has unequal cube reads,
+\(\mathfrak w(C-a)C^jd=0\), \(j=0,1\), gives the
+same checked two-by-two mask as §18.1: the common
+cube on either pair uses its pooled \(\omega\) tap.
+Thus \(M=0\), contradiction. With both pairs unequal,
+§18.12 excludes zero current diagonal and
+§§18.13–18.24 close the remaining genuine
+three-contrast branch.
+
+It remains that the \(t\)-pair is unequal and the \(u\)-pair
+has equal cube reads. Use the one-repeat calculation of
+§18.11 with \(B=S\setminus\{a,t\}\), which now includes
+the equal pair at \(u\). The genuine fifth
+\(f=(C-a)(C-t)d\) has scalar fit \(p\) on **all ten**
+physical rows, zero at \(0,a,t\). At \(x\in B\) its
+value is \((x-a)(x-t)M(x)/[\omega_xP'(x)]\),
+including the two \(u\) rows: only their **sum** of
+actual output taps is used. The genuine
+\(\mathfrak w f=0\) kills \([X^6]p\); the same
+§18.11 signed mask fixes \(M\) with no proper root.
+Its unchanged guards give \(Jp(t)\ne0\) and \(R(a)\ne0\),
+where \(R\) interpolates \(Jp(x)/d_x\) on \(B\).
+
+Thus \(z=Af-\Delta^+p\) is a genuine sixth with
+scalar reads \(Jp\) through ten. In a relation
+\(dQ_4(C)+(\alpha+\gamma C)z=0\) on the prefix,
+the two different \(t\)-cubes force \(Q_4(t)=0\)
+and \(\alpha+\gamma t=0\). At \(a\) the old active
+cube and \(Jp(a)=0\) give \(Q_4(a)=0\). The top
+divided difference on \(S\) gives
+\[
+ 0=\gamma\sum_{x\in B}\frac{(x-t)Jp(x)}{d_xP'(x)}
+   =-\gamma R(a)/P_B(a).
+\]
+All six labels are cubic-active, so this makes
+the five \(d\mathcal P_4\) directions and \(z,Cz\)
+a basis of the seventh prefix. Every read is constant
+on each actual \((c_i,d_i)\) state. There are nine
+states: seven labels, with exactly the two contrasts
+at \(a,t\). The scalar cardinals and \(d,Cd\) already
+span their functions in \(E_6^+\). Therefore the
+sixth and seventh prefix spaces coincide; the causal
+advances make this plateau permanent, contradicting
+full \(E_{11}^+\). This uses the existing §18.11
+guards only; no new replay is required.

@@ -3816,3 +3816,50 @@ if '--physical-eleven-unique-three-active' in __import__('sys').argv[1:]:
         print("physical eleven, three cubic labels, paid seventh:",p,count,guard,product)
     for p,S in ((1237,[184,435,507,731,803,1054]),(100279,[26138,39768,49844,50436,60512,74142])):
         test_physical_eleven_unique_three(p,S)
+
+
+if '--physical-eleven-unique-low-active' in __import__('sys').argv[1:]:
+    from itertools import combinations
+
+    def check_physical_eleven_unique_low(p,S):
+        ext=_dirk14_external_shared()
+        I,_,_,card,J,det,*_=ext["helpers"](p,S)
+        add,mul,scale,_=ext["binary_ops"](p)
+        p2=p3=g=1;n2=n3=0
+        for a in S:
+            D=[x for x in S if x!=a];T=[0,*D]
+            weight={x:J(card([0,*S],x),a) for x in D}
+            geom={x:I(weight[x]*prod(x-y for y in D if x!=y)) for x in D}
+            M={(y,x):J(card(T,x),y) for y in D for x in D}
+            for t,r in permutations(D,2):
+                F={x:scale([1,x],(x-r)*geom[x]) for x in D if x!=t}
+                assert M[r,t]
+                F[t]=scale([sum(F[x][j]*M[r,x] for x in D if x!=t)%p for j in (0,1)],-I(M[r,t]))
+                R=[x for x in D if x!=r]
+                Jp={x:[sum(M[x,y]*F[y][j] for y in D)%p for j in (0,1)] for x in R}
+                Es=[]
+                for U in combinations(R,3):
+                    A=[0]*4
+                    for x in U:
+                        i,j=[y for y in U if y!=x]
+                        A=add(A,scale(mul(Jp[x],mul(F[i],F[j])),I(prod(x-y for y in U if x!=y))))
+                    Es.append(A)
+                u=det(Es)
+                assert u,(p,a,t,r)
+                p2=p2*u%p
+                g=g*M[r,t]%p
+                n2+=1
+            for t in D:
+                for r,s in combinations([x for x in D if x!=t],2):
+                    F={x:(x-r)*(x-s)*geom[x]%p for x in D if x!=t}
+                    jr=sum(M[r,x]*v for x,v in F.items())%p
+                    js=sum(M[s,x]*v for x,v in F.items())%p
+                    u=(jr*M[s,t]-js*M[r,t])%p
+                    assert u,(p,a,t,r,s)
+                    p3=p3*u%p
+                    n3+=1
+        assert [n2,n3]==[120,180]
+        assert [g,p2,p3]=={1237:[532,483,286],100279:[78608,46545,96219]}[p]
+        print("physical eleven, cyclic passive last columns:",p,[n2,n3],[g,p2,p3])
+    for p,S in ((1237,[184,435,507,731,803,1054]),(100279,[26138,39768,49844,50436,60512,74142])):
+        check_physical_eleven_unique_low(p,S)

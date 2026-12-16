@@ -15745,3 +15745,135 @@ full-rank products are \([1036,131]\) at \(1237\) and
 \([41952,73313]\) at \(100279\). The split minors lift
 by §13. No candidate division or assumed raw weight
 equality enters this new guard.
+
+
+### 18.34. The physical-eleven receiver needs an earlier copy
+
+**Scope.** In the exact width-twenty, six-proper, twelve-dead,
+live-literal-origin ordinary DIRK14 mask of §18, if the first
+proper weighted row is physical eleven, its clock already occurs
+strictly earlier. This does not exclude repeated-current eleven.
+
+By §18.32 a unique current \(a\) has zero cubic pools. Its
+leading actual cube \(d_2\ne0\) rules out zero activity.
+Four active labels use all four extras as distinct pairs.
+The forward §16.8 proof needs only the true local zero pools,
+the original seeds and the grade-seven-clean receiver:
+the 840-role first-clean gate, the proper copy tests and the
+720/64359 unpaired norm have all the required proper roles.
+Three active labels are §18.33. It remains to exclude one or two.
+
+**True lower ranks.** Put \(D=S\setminus\{a\}\). Concentrate the
+\(k=1,2\) cubes and the actual passive \(\beta\)-taps as in §18.33.
+The dirty axes' two raw rows vanish by the paid cubic moments.
+There are \(s=4-k\) spares, five \(D\)-measurements, and just the
+six strict scalar nodes \(0,D\). The axes cost at most four and the
+passive fifth \(W\) has dimension at most \(s\).
+
+The lower-rank parts of §15.25 use only this local bank. With
+two real fourth axes and at most one passive fifth, fifth-clean
+measurements are impossible: at the first measurement both
+axis taps would vanish by their paid advances, and a hull of
+zero, its own clock and at most two spare clocks is too short.
+A nonzero fifth geometry line has zero passive fourth, since
+an invariant measured line is forbidden by \(\beta\).
+Thus the two actual axis tap columns and \(\Delta X^4\) are
+proportional passive fifth reads. On the first two distinct
+seeded nonaxis clocks, cancel the axis taps with a multiple
+of the first row (which has a nonzero tap by the short hull).
+The two \(Jp,J(Xp)\) tests of §16.9, using only the remaining
+physical clocks \(0,x,y\), contradict that proportionality.
+
+With one dirty axis and at most two passive fifths, the actual
+fourth has \(Z=Ad/d_2\) nonzero at the second original proper
+row by its degree-two cardinal. A fourth eigenline has no
+measurement by \(\beta\), and can be sheared to an invisible
+fourth coordinate, reducing to the two-axis argument.
+Otherwise the passive fourth is a line and \(W=(Z,CZ)\).
+Normalize all surviving nonzero passive seeds before the
+§15.25/§16.10 typed 1260 test of the actual flags
+\((d,Z),(d,Z,CZ)\). Its first distinct seeded labels,
+separate actual dirty tap and pooled identical repeated
+donors are unchanged; no reflected condition is used.
+
+**Full rank and the cyclic passive bank.** If \(W\) fills
+dimension \(s\) but has zero geometry, all spares and dirty
+axes are true fifth inputs. The first two genuine compensated
+sixth hulls contradict measured sixth rank at most one.
+For nonzero geometry, a fifth eigenline is on spares only
+by \(\beta\); shear it to an actual fifth coordinate and
+compensate it together with the dirty axes. Both its
+raw taps are zero. This drops the passive dimension and
+spare count by one and preserves measured geometry.
+Repeat. With \(1\le m\le3\) spares left, \(W\) is
+\(z\mathcal P_{m-1}\) and the sixth is \(z\mathcal P_m\)
+passively: the one-dimensional clock exit costs at most
+one dimension per required shift, and a dependence would
+give an eigenline. These shifts have genuine fifth lifts
+after the hidden-coordinate corrections, and the last is
+a sixth. The \(m+1\) paid \(\beta\)-moments give
+\[
+        z_x=G_xN(x),\quad G_x=1/(\omega_xP_D'(x)),\quad
+        0\ne N\in\mathcal P_{3-m}.
+\]
+
+A row annihilating the seed and \(z\) separately on each
+passive fibre kills the true sixth. Its advance ignores
+all hidden taps by their actual sixths; its degree-five
+scalar tests kill all pools on \(0,D\). Its true tests on
+\(C^jz,\ 0\le j<m\), now separate the \(z\)-sums at the
+at most \(m\) repeated clocks. Thus the space of such rows
+is \(A,C\)-invariant and kills the seed, which contradicts
+full \(E_{11}^+\) unless it is zero. Consequently the
+\(m\) spares are at distinct clocks, each in a pair
+with nonzero actual contrast. For \(m=1\) the three genuine
+hidden fifth inputs and one measured mode are exactly
+§18.33's rank-one proof, without any new cubic assumption.
+
+**Actual last column, \(m=2,3\).** The passive primitive
+takes \(G(p)=p(C)g\) to \(G(Jp)\) modulo \(z\mathcal P_m\)
+for \(\deg p\le5\), by hiding only the genuine paid axes;
+it takes the genuine fifths to \(z\mathcal P_m\).
+At a last passive singleton, its cardinal marks exactly
+its column. The earlier zero typed difference at a pair
+kills the correction there, wrongly giving a zero
+proper cardinal integral. Hence the last site is a mate
+at some spare clock \(\tau\).
+
+If its earlier mate is unseeded, the earlier \(z\)-read
+is nonzero and at the zero-seed spare. Its zero read in
+the last measured column kills the correction at \(\tau\).
+The actual diagonal and \(\mathfrak w\)-pool give exactly
+the old §16.10 30/859 test, with the unchanged current
+tap \(\omega_a\). Otherwise let \(R\) be the other spare
+clocks and \(f=P_R(C)z\in W\). Fit scalar \(p\) on \(0,D\)
+to \(f\) off the last passive site: at the earlier
+\(\tau\) use its genuinely nonzero seed, and at every
+other \(\rho\in R\) the physical pair has \(f=0\).
+The input \(G(p)-f\) is supported on the actual last
+column by the nonzero contrast, even if the last
+mate is a zero-seed spare. Its earlier zero typed
+differences force the correction polynomial to have
+the factor \(P_R\). The earlier genuine seeded reads
+therefore require
+\[
+ Jp(\rho)=0\ (\rho\in R),\qquad
+ Jp\in p\mathcal P_1\text{ on }D\setminus R,\qquad
+ p(x)=P_R(x)G_xN(x)\ (x\ne\tau,\ x\in D).
+\]
+Here \(p(0)=0\) and \(U=p(\tau)\) is free. For \(m=2\)
+the first equation fixes \(U\) by a nonzero
+\(JL_\tau(\rho)\); the four cleared triple cofactors
+of the affine fit span all binary cubics in the
+two coefficients of \(N\). For \(m=3\) the two
+\(Jp(\rho)\) equations have nonsingular coefficient
+matrix in the constant \(N\) and \(U\).
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode `--physical-eleven-unique-low-active` checks
+the \([120,180]\) roles. The pivot and two exact matrix
+products are \([532,483,286]\) at \(1237\) and
+\([78608,46545,96219]\) at \(100279\). Lifting the
+minors by §13 excludes these nonzero \(N\)'s before
+any candidate read is divided. This completes the
+unique-current census, not the repeated-current chart.

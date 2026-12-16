@@ -9013,35 +9013,14 @@ The dirty-axis kernel has rank at least three from \(K_5\);
 thus the fifth measurement rank is at most one and the
 sixth measurement rank is at most two.
 
-**A nonzero fifth measurement.** Write its line as
-\(\mathbb R\psi\subset\mathcal B\).
-There are at least three nonzero proper values of \(\psi\),
-since the two actual receiver moments
-\(\sum\omega_x\psi_x=\sum\omega_x x\psi_x=0\) with
-distinct nodes and nonzero weights would kill support
-of size at most two. Thus \(\psi,X\psi\) are independent
-and form the sixth measurement space. Let \(U\) be the
-first four clean proper measurement labels, and
-\(p_U=X\prod_{x\in U}(X-x)\). Through the last selected
-physical row, \(p_U(Y)g\) is zero at all measurements and
-the literal origin. On the three possible dirty axes
-it matches \(q(Y)d\) for an interpolant \(\deg q\le2\),
-because their cubic reads are nonzero and clocks distinct.
-This matches the true input including every current
-diagonal, even if one dirty seed is zero or a dirty row
-is not yet available. Consequently \(Jp_U\) on \(U\) is
-a true sixth measurement, from \(Nq(Y)d-\Delta(p_U)\).
-
-On the four labels the basis \(B_2,B_3,XB_2,XB_3\) is
-invertible by the exact small check. A vector spanned
-by \(\psi,X\psi\) has rank-one \(2\times2\) coefficients in
-this order (or the zero vector), since \(\psi\in\mathcal B\).
-If \(c_j\) are the four Cramer numerators for \(Jp_U\),
-this demands \(c_0c_3-c_1c_2=0\). At the split place 1237
-all 30 roles (six \(r\)'s, five omitted labels of \(S\))
-give nonzero determinants and cross-numerators, products
-701 and 547 respectively. The homogeneous test also
-covers vanishing coefficients of \(\psi\).
+**A nonzero fifth measurement.** The two actual scalar moments and
+nonzero proper weights force at least three nonzero measurements of
+its generator \(\psi\). Thus \(\psi,X\psi\) fill the true measured
+sixth. The three actual fifth axes \(d,Yd,Y^2d\) pay every hidden
+mark, so §16.7a excludes the rank-one bank. The
+[earlier Cramer proof](https://github.com/dzhang314/RKResearch/blob/97bc942e4c3c2a7f08b43293bc947a5bc255bba0/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#167-one-proof-for-three-distinct-active-doubled-labels)
+and its 30/701/547 check remain the provider for the unit-inclusive
+transfer in §17.
 
 **Zero fifth measurements.** Every clean proper
 measurement integrates true scalar powers through
@@ -9098,6 +9077,40 @@ are guarded; antiderivative denominators are within the
 same small paid range. The residuals use only the physical
 head taps just proved singleton; no other placement claim
 or ordinary rooted identity in the re-expressed crop is used.
+
+### 16.7a. Three actual passive reads exclude a rank-one fifth
+
+Suppose a genuine passive fifth \(z\) spans the passive fifth and the
+sixth restricts to \(z\mathcal P_1\). Match all other marked inputs by
+actual fifth coordinate lifts. Through the first three distinct seeded
+proper labels \(R\) from the six pinned proper roots, the only other
+seed-carrying passive labels allowed are zeros with zero fifth read.
+Seed-zero rows can have other clocks.
+
+For each passive clock subtract from every later row its carried
+seed ratio times the first seeded same-clock row. This clears the
+later seeds. The invertible lower triangular, clock-commuting map
+conjugates the primitive and carries the true word flags and hidden
+coordinate lifts; no rooted products are transported.
+
+Put \(K=XP_R\). Through the actual third read, \(K,XK\) mark only
+the paid hidden coordinates. Their compensated sixths read
+\(A=JK|_R,B=J(XK)|_R\) after seed division. Section 2 gives rank two.
+An earlier seed-zero site with nonzero \(z\) would force the two
+affine multipliers to share its clock root, making their rank at
+most one. Thus each such actual spare has zero \(z\)-read on this cut.
+
+The fixed cross \(\ell=A\times B\) has nonzero components. As
+\(\ell\) kills \(z,Xz\), the proper seed-divided profile is proportional
+to \(z_x=1/(\ell_xP_R'(x))\). Fit it by \(p_z=\sum_{x\in R}z_xL_x\)
+on \(0,R\). This matches the whole passive cut, including the
+unseeded rows, and the hidden marks cost at most five. Hence the
+actual sixth primitive requires \(\ell^{\mathsf T}Jp_z|_R=0\).
+The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+\(\texttt{--rank-one-three-passive-reads}\) checks all 20 unordered
+proper triples at each of \(1237,100279\), with cross-component and
+forbidden primitive products \([1068,172]\), \([56369,18292]\).
+The fixed minors lift by §13. No spare contrast or fourth read is needed.
 
 ### 16.8. Four distinct active doubled labels
 
@@ -9413,27 +9426,12 @@ and \(XQ_3\) supplies degree four. Four measured
 directions plus two dirty axes would exceed
 \(f_6=5\).
 
-By the shared fifth-rank floor (which still applies
-to the spare if it is seeded), the geometric fifth
-image is exactly a line \(\mathbb R\psi\), and
-there is a true fifth supported on the spare
-after removing dirty-axis reads. These three
-single-coordinate directions imply sixth
-measurement rank at most two, filled by
-\(\psi,X\psi\) because \(\beta\psi=\beta Y\psi=0\)
-and the weights are nonzero. The hull of zero
-and the first four proper measurement clocks has
-degree five. Through the last selected site its
-marked input fits an affine clock multiple of
-\(d\) on the two dirty axes and the actual fifth
-axis at the spare. Its primitive and discrepancy
-therefore give a true sixth integral profile on
-those four measurements, even if the spare is
-seeded at a label not among the four. The same
-rank-one Cramer test as the shared three-axis
-proof (30 roles/products 701,547) excludes
-this case. No new arithmetic is needed for
-proportional raw rows.
+By the shared fifth-rank floor (including a seeded spare), the measured
+fifth is a line \(\mathbb R\psi\), and the actual spare is a third
+hidden fifth input after subtracting its dirty reads. The two paid
+\(\beta\)-moments force \(\psi,X\psi\) independent, filling the measured
+sixth. The two dirty axes and the actual spare pay all hidden inputs
+for §16.7a, including a seeded spare off the selected labels.
 
 Thus exactly two active numerical blocks are
 impossible with three extra sites, whether
@@ -9557,11 +9555,8 @@ Along with \(d\) they leave fifth geometry at
 most one direction. If nonzero, its read
 \(\psi\) and \(X\psi\) fill the sixth geometry:
 independence follows from the two paid \(\beta\)
-moments and nonzero weights. The degree-five hull
-of zero and first four proper measurements fits
-the same three axes, now at grade five. Its true
-sixth integral contradicts the 30/701/547 rank-one
-Cramer check of §16.7. If fifth geometry is zero,
+moments and nonzero weights. The three actual fifth
+axes pay all hidden marks in §16.7a. If fifth geometry is zero,
 at its first proper row the possible scalar
 seeded labels are zero, \(u\), two spare clocks,
 and the current clock. All five must be seeded
@@ -10122,10 +10117,11 @@ final scalar-balanced residual pass with unit
 roles. The latter is denominator-free in the
 cross coefficients, and its split prime is
 independent of their split prime. For zero pools
-apply §§16.7, 16.9 and 16.10, keeping the real
-linear/primitive bank and unchanged original
-leading seed visibility. The new checks extend
-the sixth Cramer test, both zero-fifth orders,
+apply the historical linear/primitive banks of §§16.7, 16.9 and
+16.10 with unchanged original leading seed visibility. Here the
+[older Cramer test](https://github.com/dzhang314/RKResearch/blob/97bc942e4c3c2a7f08b43293bc947a5bc255bba0/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#167-one-proof-for-three-distinct-active-doubled-labels),
+not the proper-only §16.7a reader, is extended to unit. The new
+checks also extend both zero-fifth orders,
 the independent raw pair, and both spare seeds
 in the final column. The earlier typed 1260-role
 small-prefix test and short scalar hulls already
@@ -14626,8 +14622,9 @@ scalar input on any selected physical prefix matches the
 \(k\) dirty axes by a degree-at-most-\((k-1)\) clock multiple
 of \(d\), using the actual carried seed even if it is zero.
 
-For three axes, §16.7's signed Gram and Cramer hull use
-only measurements in \(D\). If fifth measurements vanish,
+For three axes, §16.7's signed Gram and §16.7a's
+rank-one veto use only the proper measurements in \(D\).
+If fifth measurements vanish,
 the three seeded heads precede the first clean read; the
 next clean read is a copy in \(D\) or a new singleton. The
 typed copy and distinct integrals guard all proper head
@@ -14641,9 +14638,8 @@ in the typed §16.10 test are available on \(D\). Both
 spares are on \(D\), and the final passive last-column
 test removes the dirty head, retaining the actual
 receiver diagonal \(\omega_a\). Thus §§16.7, 16.9 and 16.10
-exclude all three inventories with their existing replays.
-No new arithmetic or ordinary-product assertion after
-the causal changes is required.
+exclude all three inventories with the shared replays.
+No ordinary-product assertion after the causal changes is required.
 
 ### 18.26. The physical-ten receiver cannot have both cofactors nonzero
 
@@ -15091,7 +15087,7 @@ degrees. All historical flags and guards are retained.
 
 Let \(D=S\setminus\{a\}\), \(H=XP_S\). Use the genuine rows \(\beta,\mathfrak w\), proper pools \(\omega_x,\kappa/H'(x)\), and pure-zero origin and weighted current of §18.5. The zero cubic pools make every singleton in \(D\) cubic-zero and make \(\beta\) kill the two actual cubic blocks. The genuine \(\mathfrak w d,\mathfrak w C d\) separate those two blocks. At each pair the two rows are therefore proportional on the one-dimensional annihilator of its nonzero two-vector, with nonzero scalar \(\beta\) pool. Concentrate the cubic causally, carrying the seed and both rows, then normalize its one passive measurement seed by the nonzero pool. The strict crop now has two ignored dirty axes, paid by \(d,Cd\) at grade four, and one passive seeded proper site on each of the six proper labels. The passive site at \(a\) is the silent old copy, still of seed one. Write \(b_*,w_*\) for the two row taps there. All five other passive taps are \(\omega_x,\kappa/H'(x)\), respectively. No rooted square after similarity is needed.
 
-If \(b_*=w_*=0\), the two current-clock pools give \(\delta=\omega_a\) and \(\kappa=\delta^2 H'(a)\ne0\). Use the proportional case of §16.9: the five measured \(D\) reads have the original aligned Gram. The two actual fourth axes give §16.9's rank-two passive fifth floor; either selected seeded label may be the unmeasured \(a\). The measured fifth rank is at least one and at most one: filling the whole aligned two-dimensional shape gives four sixth measured directions after the clock shift, plus the two axes. Thus the unmeasured old \(a\)-site has a true fifth coordinate lift. The measured sixth is \(\langle\psi,X\psi\rangle\), since those two are independent by the two \(\beta\) moments and the three invisible genuine axes. The degree-five hull of the first four measured labels and zero fits the input on all three axes, including the off-grid old \(a\). The same checked rank-one Cramer cut of §16.7 applies, with no use of \(a\) as a measurement.
+If \(b_*=w_*=0\), the two current-clock pools give \(\delta=\omega_a\) and \(\kappa=\delta^2 H'(a)\ne0\). Use the proportional case of §16.9: the five measured \(D\) reads have the original aligned Gram. The two actual fourth axes give §16.9's rank-two passive fifth floor; either selected seeded label may be the unmeasured \(a\). The measured fifth rank is at least one and at most one: filling the whole aligned two-dimensional shape gives four sixth measured directions after the clock shift, plus the two axes. Thus the unmeasured old \(a\)-site has a true fifth coordinate lift. The measured sixth is \(\langle\psi,X\psi\rangle\), since those two are independent by the two \(\beta\) moments and the three invisible genuine axes. The three axes pay all hidden marks in §16.7a, including the off-grid old \(a\), without using \(a\) as a measurement.
 
 Suppose at least one old tap \(b_*,w_*\) is nonzero. A fifth zero on \(D\) has zero old \(a\)-read by the actual two row tests. The same first-two passive tests now give rank at least two on \(D\). Write \(U\) for this fifth trace. Its clock shift is in the sixth trace, of dimension at most three because the two true dirty axes are invisible. Also \(U\) is in the hyperplane with all-nonzero normal \(((x-a)\omega_x)_{x\in D}\) by the paid \(\beta(C-a)\) test. A nonzero clock-invariant subspace would contain a coordinate axis; hence \(\dim U=2,\ \dim(U+XU)=3\). Choose \(\psi,X\psi\) spanning \(U\) and lift \(\psi\) to a genuine fifth \(z\). The true sixth \(Cz\) and a fifth lift of \(X\psi\) differ on the prefix only by the two dirty axes: the sixth kernel on \(D\) has exactly that dimension. Thus \(z,Cz\) have genuine fifth prefix lifts and \(C^2z\) a sixth lift. On all six proper passive sites the true fifth/sixth images are exactly \(z\mathcal P_1,z\mathcal P_2\), respectively. Here \(z\) means the actual passive read, with a separate value \(z_a\).
 
@@ -15643,80 +15639,13 @@ then give the 840/90187 first-clean test of §15.10,
 as in §16.8. An earlier zero-seed passive row has no
 marked scalar or cubic input to those equations.
 
-**Rank one and the last pair.** Choose an actual fifth
-\(z\) with measured part \(N/(\omega_x P_D')\),
-\(0\ne N\in\mathcal P_2\), via the two \(\beta\)-moments.
-Its first shift adds an independent sixth. The sixth
-on **all** passive coordinates is \(z\mathcal P_1\).
-Write \(B\) for the strict passive submatrix and \(G(p)\)
-for its scalar input. The genuine fifth-axis compensations
-and primitive corrections give
-\[
- B G(p)=G(Jp)+q_p(C)z\quad(\deg p\le5),\qquad
- Bz=q_z(C)z,\qquad \deg q_p,\deg q_z\le1 ,
-\]
-using \(z\) with its dirty reads removed.
-If \(z_s=\gamma z_\tau\), the pair contrast annihilates
-the full sixth and its strict scalar tests calibrate all
-pools of its advance to zero (there are just six nodes
-\(0,D\)). The genuine advanced axes kill the dirty taps.
-Thus the contrast line is \(A,C\)-invariant and seed-zero,
-impossible by full \(E_{11}^+\).
-
-With nonzero contrast, keep an earlier zero \(z\)-read
-if present, or causally clear the later one. The carried
-seed is nonzero, and the site is sixth-clean. Its true
-degree-five rule ignores all three axis taps, so requires
-the four other \(D\)-measurements earlier by the short
-hull. The later mate is therefore the last passive site.
-Use the original coordinates for its column. If the
-earlier mate is unseeded, it is the spare, where
-\(z_s\ne0\). The degree-five \(\tau\)-cardinal on \(0,D\)
-marks precisely the last measured column. At the earlier
-seed-zero spare its vanishing column read kills the
-affine correction at \(\tau\). This gives the actual
-diagonal \(JL_\tau(\tau)\) and the zero-seed last-column
-residual of §16.10 (30/859), with only the current tap
-\(\omega_a\) later. It needs no nonzero raw spare tap.
-
-**The paid seventh.** Otherwise fit \(p\) on \(0,D\) to
-the erased-dirty \(z\) off the last passive site: zero at
-zero, \(z_x\) off \(\tau\), and the earlier \(\tau\)
-read divided by its nonzero seed. The input \(G(p)-z\)
-is supported on the last passive column. Its earlier
-zero rows yield \(Jp=q p\) on \(D\) for an affine \(q\).
-
-The genuine \(-\Delta Q\) is scalar \(JQ(C)g\) strictly.
-It is independent of \(z\mathcal P_2\) by the nonzero
-pair contrast and \(JQ(\tau)\ne0\). The three dirty
-axes, three actual \(z\)-shifts and this pure fill the
-true seventh. The actual sixth \((C-\tau)z\), matching
-\((X-\tau)p\) after the three dirty corrections, advances
-to a compensated seventh with scalar reads
-\(Jp_1\), \(p_1=(X-\tau)p\). Its model and the same
-pair contrast give, on \(D\setminus\{\tau\}\),
-\[
- JQ(\tau)Jp_1(x)-Jp_1(\tau)JQ(x)
-       \ \in\ (x-\tau)z_x\,\mathcal P_1 .
-\]
-Thus \(Jp\in p\mathcal P_1\) on \(D\) and this second
-affine fit give ten and four cleared third-site
-cofactors, respectively: for reads \(f\in v\mathcal P_1\)
-on \(R\) of size three use
-\(\sum_{x\in R} f_x\prod_{y\ne x}v_y/P_R'(x)=0\).
-
-The equations are homogeneous cubics in the three
-coefficients of \(N\) and \(U=p(\tau)\), without a pure
-\(U^3\) term before reduction. Their four monomial shifts
-span all 34 quartics except \(U^4\) in the exact test;
-in particular they span each fourth power of a coefficient
-of \(N\), contradicting \(N\ne0\). The [shared runner](dirk14-six-proper-current-repeat-replay.py)
-mode `--physical-eleven-unique-three-active` checks all
-30 ordered \(a,\tau\) roles. The \(JQ(\tau)\) and
-full-rank products are \([1036,69]\) at \(1237\) and
-\([41952,89399]\) at \(100279\). The split minors lift
-by §13. No candidate division or assumed raw weight
-equality enters this new guard.
+**Rank one.** The two paid \(\beta\)-moments on \(D\) make the
+generator \(z\) and its clock advance independent on the measurements.
+They fill the passive sixth, including the spare. The three true fifth
+axes pay its hidden marks for §16.7a, without a pair-alignment or
+last-site hypothesis. The [former last-column and seventh proof](https://github.com/dzhang314/RKResearch/blob/97bc942e4c3c2a7f08b43293bc947a5bc255bba0/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1833-three-active-cubic-labels-are-impossible-at-the-unique-eleventh-receiver)
+and its \texttt{--physical-eleven-unique-three-active} mode remain
+available as historical regression checks.
 
 
 ### 18.34. The physical-eleven receiver needs an earlier copy
@@ -15776,7 +15705,9 @@ passively: the one-dimensional clock exit costs at most
 one dimension per required shift, and a dependence would
 give an eigenline. These shifts have genuine fifth lifts
 after the hidden-coordinate corrections, and the last is
-a sixth. The \(m+1\) paid \(\beta\)-moments give
+a sixth. For \(m=1\) the three hidden fifth axes pay all marks
+of §16.7a on the seeded proper \(D\)-reads. For \(m=2,3\) the
+\(m+1\) paid \(\beta\)-moments give
 \[
         z_x=G_xN(x),\quad G_x=1/(\omega_xP_D'(x)),\quad
         0\ne N\in\mathcal P_{3-m}.
@@ -15791,9 +15722,7 @@ at most \(m\) repeated clocks. Thus the space of such rows
 is \(A,C\)-invariant and kills the seed, which contradicts
 full \(E_{11}^+\) unless it is zero. Consequently the
 \(m\) spares are at distinct clocks, each in a pair
-with nonzero actual contrast. For \(m=1\) the three genuine
-hidden fifth inputs and one measured mode are exactly
-§18.33's rank-one proof, without any new cubic assumption.
+with nonzero actual contrast.
 
 **Actual last column, \(m=2,3\).** The passive primitive
 takes \(G(p)=p(C)g\) to \(G(Jp)\) modulo \(z\mathcal P_m\)
@@ -15870,15 +15799,10 @@ Thus the one- and two-active tests of §18.34 apply with
 the actual old \(a\)-marked inputs compensated. Its
 invariant rows kill the old tap by the paid dirty-axis
 advance **before** calibrating the pools on \(0,D\).
-For \(k=3\), the §18.33 rank-zero, pair and last-column
-arguments use the same carrier. In its seventh argument
-\(Q=XP_D\) is no longer a zero input on the strict crop.
-Match its only nonzero marked read, at old \(a\), by
-the actual fifth axis lift \(v\). Then \(Av-\Delta Q\)
-is a true seventh with strict scalar reads \(JQ(C)g\),
-without matching the later current. The other scalar
-seventh likewise matches its old \(a\)-input by the
-paid axis. All the rank-34 tests remain unchanged.
+For \(k=3\), the same actual carrier gives §18.33's rank-zero
+test or §16.7a's genuine rank-one veto. The latter matches any
+nonzero old \(a\)-mark using its true fifth lift strictly before
+the current; no separately compensated seventh is needed.
 
 For \(k=4\), there are three active \(D\)-pairs and two
 \(D\)-singletons. Use only the raw \(\beta\) concentration:
@@ -15995,58 +15919,14 @@ all three heads earlier and \(y\) distinct from them.
 If the nonzero fifth line were a clock eigenline, the
 true \(\beta\) test confines it to old \(a\), giving a fourth
 invisible fifth axis. With just the seeded \(0,D\) outside
-these axes, §18.34's four-axis hull obstruction applies. Thus the passive fifth/sixth
-are \(\mathbb R z,z\mathcal P_1\). In the strict passive
-matrix \(B\), compensating the three actual fifth axes
-gives \(BG(p)=G(Jp)\bmod z\mathcal P_1\) for
-\(\deg p\le5\), with \(G(p)=p(C)g\).
-
-**Actual first four passive reads.** Let \(L_i\) be the
-cardinals on \(0,S\), \(\alpha_i=[X^6]L_i\), and
-\(F_{ef}=\alpha_fL_e-\alpha_eL_f\).
-If the passive \(e,f\) columns are both later than a read,
-their zero earlier column entries force \(JF_{ef}\)
-there into \(z\mathcal P_1\). For the first-three set \(P\)
-use a basis of the last-three mark plane. The cross \(\ell\)
-of its two integral triples has all components nonzero.
-Thus \(z\) and \(Xz\) span that plane, and the normalized
-first three reads are \(z_i=1/(\ell_i P'_P(i))\).
-Use the same test with the last two columns through the
-fourth site \(x\). The fixed affine quotient \(JF_{ef}/z\)
-on \(P\) has nonzero value at \(x\), so it fixes \(z_x\).
-The genuine \(\beta(C-a)z=0\) is then
-\(\sum_{i\in S}\omega_i(i-a)z_i=0\). This erases the
-actual old \(a\) and current, and solves one of the
-last two reads with a nonzero proper weight. The
-resulting affine parameter has slope supported on
-\(b=1\) clock if \(a\) is in the last two and \(b=2\)
-otherwise. No old-\(a\) raw weight is divided.
-
-**Two genuine scalar sevenths.** On \(0,S\) fit the
-actual strict profiles \(z,Cz\) by \(p_z,p_{Cz}\) of
-degree at most six, with the three real axis inputs
-corrected. Advancing those true fifth/sixth inputs
-and subtracting their discrepancies pays \(Jp_z,Jp_{Cz}\)
-on the strict passive sites, without a match at the
-later current. Thus the passive seventh contains
-\(z,Xz,X^2z,Jp_z,Jp_{Cz}\), but with the three
-invisible axes its passive dimension is at most four.
-The five-row minors must vanish. The slope matrices
-have rank at most \(2b\): the three first columns
-use the \(b\) supported clocks, and the two integral
-slopes are the fixed \(J\)-map of the first two.
-The degree cap \(2b\) therefore holds over the original field.
-
-The [shared replay](dirk14-six-proper-current-repeat-replay.py)
-mode `--physical-eleven-silent-old-a-three-active` at
-\(100279\) checks the 20 first-three crosses and
-60 fourth values, products \([97262,34629]\).
-The minor gcd is one in all \([120,240]\) roles,
-with unit leaders at the true caps \(2,4\), products
-\([59737,26865]\). The five evaluations interpolate
-the bounded minors without removing any factor.
-The cap leaders give the monic split-place lift of
-§13, ruling out every actual finite parameter.
+these axes, §18.34's four-axis hull obstruction applies. Thus the passive
+fifth/sixth are \(\mathbb R z,z\mathcal P_1\).
+The three paid fifth axes and the six true proper seeds give
+§16.7a, including the actual old \(a\)-read whether or not its
+raw tap is nonzero. The
+[earlier first-four and seventh proof](https://github.com/dzhang314/RKResearch/blob/97bc942e4c3c2a7f08b43293bc947a5bc255bba0/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1837-a-sole-silent-old-current-at-eleven-cannot-have-three-active-doubles)
+and its \texttt{--physical-eleven-silent-old-a-three-active} replay
+remain as historical regression checks.
 
 ### 18.38. A silent old current with nonzero cubic cofactor is impossible at eleven
 
@@ -16294,11 +16174,11 @@ first two distinct labels.
 A clock eigenline in the two-dimensional \(W\) is confined to the spare or
 old \(a\) and ignored by both raw rows. Compensate this true fifth axis.
 Zero remaining \(D\)-geometry gives a fourth hidden fifth axis,
-the exact four-axis hull obstruction of §18.34. Otherwise, deleting the
-spare gives exactly §18.37's rank-one bank (three genuine fifth axis
-inputs); deleting old \(a\) gives §18.33's rank-one bank with
-\(\delta=\omega_a,\ \kappa=\delta^2H'(a)\). In the latter transfer the scalar
-seventh is the genuinely old-\(a\)-compensated \(\Phi\) of §18.35.
+the exact four-axis hull obstruction of §18.34. Otherwise the remaining
+fifth has a nonzero \(D\)-read and its clock advance is independent by \(\beta(C-a)\); these fill the passive sixth.
+The three paid hidden fifth inputs and the actual surviving proper
+seeds give §16.7a, whether the compensated input is the spare or old
+\(a\). No scalar current fit is used.
 
 Thus \(W=z\mathcal P_1\) and the passive sixth is \(z\mathcal P_2\) by the
 one-dimensional clock exit; both \(z,Cz\) have true fifth lifts after
@@ -16714,13 +16594,9 @@ coordinate by their genuine fifth lifts. Their advances cost at most
 six. The actual passive last column and the current diagonal are
 unchanged, and no scalar fit at the current is used. If two lines are
 removed, three hidden fifth lifts leave the rank-one fifth/sixth
-consumer of §§18.33–37, with either \(0,D\) or \(0,S\) and at most one
-nonaligned spare. A zero measured mode gives the fourth actual
-hidden fifth input, contradicted by §18.34's hull obstruction.
-A remaining aligned pair is forbidden as in §18.34: after correcting
-the hidden inputs, its contrast advance has zero scalar pools on the
-six nodes \(0,D\) and preserves the seed-zero contrast line. Full
-\(E_{11}^+\) forbids it.
+bank excluded by §16.7a on the actual surviving proper seeds.
+A zero measured mode gives the fourth actual hidden fifth input,
+contradicted by §18.34's hull obstruction.
 
 **A fifth-only spare: the early-mark refund.** If the only removed
 line is a proper hidden spare \(e\) at \(t\), there are six proper

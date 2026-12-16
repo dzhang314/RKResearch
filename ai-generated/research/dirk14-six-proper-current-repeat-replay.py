@@ -4898,3 +4898,35 @@ if '--physical-eleven-global-missing-singleton-retap' in __import__('sys').argv[
         result=[prod(G.values())%p,prod(W.values())%p,prod(vals)%p]
         assert result==expect
         print("globally missing cubic, pinned singleton retap:",p,120,result)
+
+
+def _dirk14_rank_one_three_reads(p, S, provider):
+    from itertools import combinations
+
+    inv, hull, _, card, J, _, *_ = provider["helpers"](p,S)
+    products, count = [1,1], 0
+    for R in combinations(S,3):
+        K = hull([0,*R])
+        A = [J(K,x) for x in R]
+        B = [J([0]+K,x) for x in R]
+        ell = [(A[(i+1)%3]*B[(i+2)%3]-B[(i+1)%3]*A[(i+2)%3]) % p
+               for i in range(3)]
+        assert all(ell), (p,R)
+        z = {x: inv(e*prod(x-y for y in R if y != x)) for x,e in zip(R,ell)}
+        L = {x: card([0,*R],x) for x in R}
+        test = sum(e*z[y]*J(L[y],x) for x,e in zip(R,ell) for y in R) % p
+        assert test, (p,R)
+        products = [u*v % p for u,v in zip(products, (prod(ell),test))]
+        count += 1
+    return count, products
+
+
+if '--rank-one-three-passive-reads' in __import__('sys').argv[1:]:
+    provider = _dirk14_external_shared()
+    for p,S,expect in (
+        (1237,[184,435,507,731,803,1054],[1068,172]),
+        (100279,[26138,39768,49844,50436,60512,74142],[56369,18292]),
+    ):
+        result = _dirk14_rank_one_three_reads(p,S,provider)
+        assert result == (20,expect)
+        print("rank-one three passive reads:",p,*result)

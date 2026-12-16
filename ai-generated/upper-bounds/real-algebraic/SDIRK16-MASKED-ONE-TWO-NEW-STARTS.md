@@ -215,20 +215,11 @@ scans are used.
 
 ## Separate affine \(\gamma=0\) corollary
 
-Retain the same fixed-head no-paid-kernel ingress, but
-use the affine old family with \(\gamma=0\),
-two non-old initial labels, and any old terminal.
-This forces \(a=2,b=3,K=X/2\) or
-\(a=3,b=5,K=1/2\); the unique root of \(C\) is old.
-The identity \(S\mathbf V=(I-C)\mathbf V\) therefore
-forces \(V_y=V_z=Z_y=Z_z=0\) by causality.
-In particular the corrected terminal mean vanishes on
-both early rows, so \(Q U_{R_T}=KF_{R_T}-R_T\)
-vanishes at both non-old clocks. The affine quotient
-is identically zero, making \(R_T\) of degree at most
-three. The six old-terminal leading quartic coefficients
-separate by more than one. This argument does not assume
-a mask or any penultimate placement.
+The [zero-scale obstruction](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#affine-zero-primitive-scale-with-two-non-old-starts)
+rules out two non-old initial labels at affine \(\gamma=0\), for
+any terminal, penultimate, mask inventory, or second strict tap.
+The original narrower old-terminal checks remain reproducible
+with the script below and its unchanged sealed provider.
 
 Run the sibling `sdirk16-nonsparse-masked-one-two-fresh.py`
 with assertions enabled. These are exact real chart

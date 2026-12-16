@@ -1206,17 +1206,10 @@ whole cover.
 
 ### The zero-scale affine clocks
 
-At affine \(\gamma=0\) with nonzero old defects, the two
-possibilities are \(a=2\) and \(a=3\). The root of \(C\) is
-old in both. At two non-old starts with zero connecting tap
-we therefore have \(V_y=V_z=Z_y=Z_z=0\).
-Apply the actual length-four primitive of the literal
-old-null input \(E Q\). Its first two reads are \(Q(y),Q(z)\);
-its corrected line must vanish there. Thus
-\(U_{JQ}(y)=U_{JQ}(z)=-1\). The exact quotients
-\(U_{JQ}=-X/4\) and \(U_{JQ}=-(X-3)/4\) in the two cases
-have nonzero slope, contradicting distinctness. This
-short argument does not use either endpoint.
+The [zero-scale obstruction](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#affine-zero-primitive-scale-with-two-non-old-starts)
+rules out two non-old initial labels at affine \(\gamma=0\), without
+a zero-tap, terminal-type, or mask assumption. The earlier
+zero-tap replay below is unchanged.
 
 Run the existing `sdirk16-nonsparse-affine-zero-tap-old-terminal.py`
 with `--fresh-terminal`. Its old-terminal default is
@@ -1340,20 +1333,12 @@ strict lower bound on their absolute margins. Run
 `--fresh-terminal`; its historical old-terminal mode is
 unchanged.
 
-For affine \(K(b)=0\), the earlier exceptional first-pair
-projection (6) did not use the terminal. It gives three
-old boxes, one negative discriminant. Both surviving
-early clocks are non-old and the scalar completion in
-that same replay returns the third non-old clock. Here
-that clock is the **actual \(T\)**, not an assumed old
-terminal. Substitute its normalized model in the unchanged
-mixed-model subtraction \(\bar R=R_T(b)R_*-R_*(b)R_T\) and
-two-row comparison (7). Both cuts separate by \(>1/2\).
-This proof does not need division by the vanishing
-old defect or an assumption on the third live row.
-Run `sdirk16-nonsparse-affine-zero-tap-old-terminal.py`
-with `--fresh-terminal-zero-third`; both prior modes are
-unchanged.
+The [missing-defect proof](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#fresh-terminal-in-the-affine-missing-old-defect-chart)
+covers the non-old terminal with \(K(b)=0\) and any old penultimate,
+regardless of the connecting second tap, under zero masks.
+The historical `--fresh-terminal-zero-third` mode of
+`sdirk16-nonsparse-affine-zero-tap-old-terminal.py` retains its
+two earlier zero-tap cuts (margin \(>1/2\)); its prior modes are unchanged.
 
 For the regular third-site comparison, no mask or a sole
 mask at \(\tau\) leaves both possible old third sites

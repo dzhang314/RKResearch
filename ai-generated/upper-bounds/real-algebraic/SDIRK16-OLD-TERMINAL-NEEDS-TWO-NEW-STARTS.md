@@ -1784,3 +1784,91 @@ In the following table, **Off-mask** denotes `SDIRK16-OLD-TERMINAL-OFF-MASK.md`;
 | \(T\) non-old, \(\tau\) old | No masks, nonzero tap | Two starts, the two linked non-old-terminal sections immediately above, covering \(\tau=1\) and either side. |
 
 Any exceptional zero strict connecting coefficient is retained in the zero-tap rows, not divided away. Degenerate \(G\) or \(E\) coefficients, zero terminal corrections and incidental near-collisions are not a new physical chart: the linked new-terminal proofs use the true \(D_T\ne0\) and the full retained real covers. The union excludes \(t=0,\ b=4-a\) in this nonzero-mean, no-length-three-kernel fixed-head chart. It says nothing about the separate affine branch, a paid early mean kernel, zero defect mean, or other physical width-sixteen charts. The unrestricted real strict SDIRK10 interval remains **15–17**.
+
+## Affine zero primitive scale with two non-old starts
+
+Keep the real ordinary order-ten width-sixteen fixed-head causal physical six-site chart, with actual feed, protected isolation, weighted adjoint, distinct clocks and nonzero masses/shares, nonzero grouped defect mean and no pure mean kernel through length three. Assume affine \(b=2a-1\), primitive scale \(\gamma=0\), and two non-old initial live clocks \(y,z\). This chart is impossible, without assumptions on the terminal label, penultimate label, mask inventory or initial strict tap.
+
+The existing affine zero-scale entrance identifies \(a=2,b=3,K=X/2,C=1-X/2\) or \(a=3,b=5,K=1/2,C=1-X\). The two cases have all old defects nonzero and \(C\) vanishes at an old label only. Therefore \(C(y),C(z)\ne0\). The true relation \((S-I)\mathbf V=-C(X)\mathbf V\) at scale zero gives \(V_y=0\) in the first row and then \(V_z=0\) in the second, even when the second row has nonzero first tap. The true commutator \(\mathbf Z=(XS-SX-S^2)\mathbf V\) has \(Z_y=Z_z=0\) as well. It still spans the old-null pure mean line: the old-null input of nonzero model \(K\) has nonzero mean by the mean isomorphism, and the commutator is triangular with diagonal \(-1\). This argument does not use either endpoint.
+
+Let \(R_T\) be the sealed normalized actual terminal model, \(F_T\) interpolate \(R_T(i)/K(i)\) at the three distinct old labels, and \(U_T=(KF_T-R_T)/Q\), of degree at most one. The terminal mean itself vanishes at \(y,z\). Its corrected mean lies on the line of \(\mathbf Z\), so it vanishes at both rows. Since \(V_y=V_z=0\), the corrections there are \(Q(y)U_T(y)\) and \(Q(z)U_T(z)\). Thus \(U_T\) vanishes at two distinct non-old clocks, is identically zero, and forces \(R_T=KF_T\).
+
+At \(a=2\) this requires \(R_T(0)=0\) and \([X^4]R_T=0\); at \(a=3\) it requires \([X^3]R_T=[X^4]R_T=0\). Each is a pair of quadratic polynomials in the actual \(T\), from the same sealed terminal basis. The two padded \(4\times4\) Sylvester determinants separate from zero respectively by \(>2^{15}\) and \(>2^7\), including any candidate leading-degree drop. Hence neither pair has a common finite terminal. This uses an actual terminal model, not a claim that two zero early defects imply a zero strict tap. It strengthens the prior old-terminal and zero-tap subcases, while leaving the distinct affine \(K(b)=0\) and regular linked cases untouched.
+
+Replay `sdirk16-affine-zero-scale-two-nonold-starts.py` beside the tracked `sdirk16-affine-linked-terminal-one-old-a-exclusion.py` provider. The standalone tiny exact replay is a reusable numerical witness; it does not constitute an unrestricted stage bound.
+
+## Fresh terminal in the affine missing-old-defect chart
+
+**Result.** Keep the real ordinary order-ten width-sixteen fixed-head causal physical six-site chart, actual feed, protected isolation, weighted adjoint, distinct live clocks and nonzero masses and shares, nonzero grouped defect mean and no pure mean kernel through length three. Let the affine old labels be \(1,a,b=2a-1\), with \(K(b)=0\), zero masks, two non-old starts \(y,z\), a non-old terminal \(T\), and old penultimate \(\tau\). This chart is impossible for all three old penultimate labels and either order of the middle labels. No condition on the second strict coefficient is imposed. This does not use or prove an affine zero-scale exclusion, a regular affine exclusion, or an unrestricted stage bound.
+
+### Two genuine early comparisons
+
+Use the established affine \(K,C,\gamma\), \(Q=(X-b)Q_2\), \(Q_2=(X-1)(X-a)\), and \(f=(J-I)K\). The old parameter satisfies \(e=4a^3-24a^2+39a-17=0\), by the affine \(K(b)\) formula and the guarded old denominators. The three roots have distinct old labels, \(K(1),K(a)\ne0\) and \(\gamma\ne0\). From \(f+CK=\gamma Q\) write \(K=(X-b)K_1\), \(f=(X-b)f_2\); also \(f_2+CK_1=\gamma Q_2\). The replay works exactly modulo \(e\) for every old-model coefficient, with each division by a unit in \(\mathbb Q[a]/(e)\). The squarefree irreducible \(e\) has a complete three-box real cover.
+
+Write \(\mathcal E\) for literal evaluation on the six live sites. The old-null pure mean line is spanned by \(u\mathcal E Q_2\): the zero old defect at \(b\) forces the old kernel entry \(k_b\ne0\), so an old-null pure vector has zero \(\mathbf k\)-coefficient, and its quadratic cardinal multiplier vanishes at \(1,a\). This is the same line as in the preceding missing-defect proofs, not the regular all-three-defect interpolation. The first-row identities give \(V_y=\gamma Q(y)/C(y)\), \(u_y=-f(y)/C(y)\), and \(Z_y=-V_y\). Thus \(C(y),f_2(y)\ne0\), and the actual commutator is \(\mathbf Z=(\gamma/f_2(y))u\mathcal E Q_2\). Put \(\nu=z-y-2\) and use the physical second row
+\[
+ \delta=S_{zy}V_y=f(z)+C(z)u_z,\quad
+ V_z=K(z)-u_z,\quad Z_z=\nu\delta-V_z .
+\]
+Here \(\delta\) is not divided out. With \(q_j=\mathcal M(X^jQ)\) define
+\[
+ D=q_2-(y+z)q_1+yzq_0,\quad N=q_3-(y+z)q_2+yzq_1,\qquad DT=N,
+\]
+and \(\Omega(x)=(q_2-xq_1)^2-(q_1-xq_0)(q_3-xq_2)\). Then \(D=D_T\ne0,\ \Omega(y)=D_TD_z\ne0\) on the actual sites, and \(u_z\Omega(y)=u_y\Omega(z)\). Comparing the commutator value at \(z\) with its genuine line, and substituting the first calibration and the scalar cardinal ratio, gives the polynomial
+\[
+ E_0=C(y)\Omega(y)[-K(z)+\nu f(z)]
+       +(y-b)\Omega(z)[-(1+\nu C(z))f_2(y)+\gamma Q_2(z)]=0 .
+\]
+We canceled only \(f_2(y)\ne0\). The polynomial vanishes identically at \(z=y\), by \(f+CK=\gamma Q\), so use \(E=E_0/(z-y)\); the actual \(y,z\) are distinct.
+
+For the independent terminal equation put \(R=R_T\), \(r=R(b)\), and \(P=rJQ-JQ(b)R\). This is the model of the actual length-four combination \(r S(\mathcal E Q)-JQ(b)\mathbf v_{R_T}\); it has \(P(b)=0\) and is paid by the length-three literal \(\mathcal E Q\) input and the normalized actual terminal. It is **not** the b-cleared \(S(X\mathbf V)\) comparison, which is redundant here. Interpolate \(F_P(i)=P(i)/K(i)\) at \(i=1,a\) using an affine polynomial; \(U_P=(K F_P-P)/Q\) is then affine since \(K(b)=P(b)=0\). The corrected mean of this combination lies on \(\mathbb R\mathbf Z\). Denote
+\[
+ B(X)=C(X)(r+U_P(X))/\gamma-F_P(X),\quad \ell=B[y,z],\qquad
+ h=\frac{r(C(y)+1)+U_P(z)}{\gamma}+\nu B(y).
+\]
+Its first corrected entry is \(V_y B(y)\), because the true first \(S(\mathcal E Q)\) read is \(Q(y)\). Its second corrected entry before comparison is
+\(V_z B(z)+\delta[r(C(y)+1)+U_P(z)]/\gamma\):
+the primitive has true second mean \(Q(z)+S_{zy}Q(y)=Q(z)+\delta C(y)/\gamma\), and \(\gamma Q(z)=\delta+C(z)V_z\).
+The same pure line therefore gives \((z-y)V_z\ell+\delta h=0\).
+
+Eliminate \(u_z\) between the last comparison and the commutator:
+\[
+\begin{split}
+ &(1+\nu C(z)-\gamma Q_2(z)/f_2(y))u_z=K(z)-\nu f(z),\\
+ &((z-y)K(z)\ell+f(z)h)+(-(z-y)\ell+C(z)h)u_z=0 .
+\end{split}
+\]
+Cross multiply these two equations. Using \(f+CK=\gamma Q\), the cleared expression is a nonzero factor times
+\[
+ H_R=\ell(\nu f_2(y)-K_1(z))-f_2[y,z]h .
+\]
+Explicitly the factors in passing from the cross expression to \(H_R\) are \(\gamma Q_2(z)(z-b)(z-y)/f_2(y)\), all safe at an actual frame. No second coefficient, \(r\), early denominator coefficient of \(u_z\), or \(V_z\) is inverted. Thus the same \(H_R\) equation is necessary for every actual second tap.
+
+### A degree-eighteen projection retaining the physical graph
+
+For quadratic \(F=f_2\) and \(B\), the brace \(F(y)B[y,z]-F[y,z]B(y)\) is a linear combination of \(1,y+z,yz\). Hence the \(\nu\)-part of \(H_R\) has bidegree at most \((2,2)\), total at most three, and leading total form a multiple of \((z-y)yz\); the remaining terms have total degree at most two. The replay checks this for all five terminal model coefficient bases modulo \(e\). Scale \(R\) linearly to \(D^2R_{N/D}\) using the three sealed terminal-basis polynomials, and call the resulting row \(H\). Its binary bidegree caps are \((4,4)\), total at most seven; its top total form is a multiple of \((z-y)y^3z^3\). There is no terminal graph division here. For \(E\), the total-degree-seven terms of \(E_0\) cancel because \([X^3]f=[X^2]f_2\). The quotient has bidegree caps \((3,3)\), total at most five, and leading total form a multiple of \((z-y)y^2z^2\). This sign and cap are independently checked with free formal coefficients satisfying \(f_2+CK_1=\gamma Q_2\).
+
+For \(\Phi(y)=\operatorname{Res}_{4,3;z}(H,E)\) the padded old-fixed \(y\)-cap first gives 24. In the reciprocal coordinates \(t=1/y,v=1/z\), reverse both binary factors in their actual pads. The two leading total forms just proved imply both reversed polynomials are in \((t^2,v-t)\). Indeed their constant terms vanish and their degree-one forms are multiples of \(v-t\), even if one leading coefficient is zero. The local-content resultant rule with height two and multiplicities \(1,1\) gives valuation at least two at \(t=0\), in the shifted coordinate \(v-t\). The reversed resultant is \(t^{24}\Phi(1/t)\) up to a fixed sign; thus the actual finite cap is 22.
+
+One graph factor can be removed exactly. If \(\Omega(y_0)=0\), set \(\beta=q_1-y_0q_0,\ \xi=q_2-y_0q_1\). The replay separately checks \(\Omega\) has nonzero leading coefficient, simple roots, and is coprime to \(\beta\) and \(\xi-y_0\beta\), on each certified old fibre. At the graph base point \(z_0=\xi/\beta\ne y_0\), both \(D,N\) vanish. Also \(\Omega(z_0)=0\) by the symmetric identity \(\Omega(z_0)=(q_2-z_0q_1)D-(q_1-z_0q_0)N\), and therefore \(E(y_0,z_0)=0\). Locally, \(H\) is in the square of \((y-y_0,z-z_0)\) because it is homogeneous of degree two in \(D,N\); \(E\) is in its first power. The same local-content rule at height one, multiplicities \(2,1\), pays two powers at each simple root of \(\Omega\). Consequently \(\Omega^2\mid\Phi\), and this division preserves every actual \(y\), where \(\Omega(y)=D_TD_z\ne0\). No other finite factor is removed. The retained polynomial has degree \(22-4=18\) in each of the three old fibres, as certified by the leading enclosures.
+
+### The actual endpoint marks exclude every penultimate
+
+For each old fibre the degree-eighteen cover is followed by the full real cover in \(z\) of the better-separated polynomial of the \(H,E\) pair, with the other one used for exact separation. At every match \(D\) separates and the same \(T=N/D\) is used. Keep every box, regardless of proximity of labels.
+
+For all three choices of \(\tau\), take a nonzero combination of the two actual endpoint inputs whose model \(G\) vanishes at \(b\). The combination has nonzero mean supported at \(\tau,T\), and cannot have zero model: a nonzero pure mean has quadratic cardinal numerator and cannot be supported at just two of the six distinct sites. The zero model value at \(b\) forces zero \(\mathbf k\)-coefficient in the actual old-null relation, even when \(b\) itself is the penultimate; in that relation \(\rho_b=0\). Thus its mean is \(\mathcal E G-u\mathcal E F\) for a correction \(F\) of degree at most two with the two old values \(F(i)=G(i)/K(i)\) at \(1,a\).
+
+If \(\tau\ne b\), the distinct other old nonzero-defect label has zero mean and is unmasked, so \(G=Q_\tau A\), \(Q_\tau=Q/(X-\tau)\). Also \(F(b)=0\) because \(v_b=G(b)=0\), and this fixes \(F=Q_\tau A(\tau)/K(\tau)\). As in the shared saturated endpoint proof, \(A(\tau)\ne0\) since otherwise both fresh off-endpoint labels \(y,z\) as well as \(\tau\) would be zeros of \(A\), forcing zero mean. Normalize \(A(\tau)=1\), and use the genuine mark with the first \(y\)-calibration:
+\[
+ \Delta_T\{n_\tau QF^\tau+
+     K(\tau)C(y)Q_\tau[F^\tau+(y-X)B_0]\}=0,\qquad
+ n_\tau=C(y) K[y,\tau]-\gamma Q_\tau(y).
+\]
+Here \(\Delta_T(P)=\mathcal M((X-T)(J-I)P)\),
+\(B_0=q_2-Tq_1+X(Tq_0-q_1)\), and
+\(F^\tau=X(q_2-Tq_1)-(q_3-Tq_2)+\tau B_0\).
+This uses the same safe saturated endpoint formula; it does not assume any first-row calibration at \(z\).
+
+If \(\tau=b\), then both old nonzero-defect labels are off the endpoints and unmasked. Thus \(G=Q A\) with \(A\) affine and \(F=\theta Q_2\). At \(y,z\) one has \((x-b)A(x)=\theta u_x\), with \(\theta\ne0\) by nonzero mean. Scalar exactness gives \(F^b(y)=-(z-b)D_z\), \(F^b(z)=-(y-b)D_y\); their ratio agrees with that of \(A\) by \(u_xD_x=\lambda\). They are nonzero at the actual clocks, so \(A\) is proportional to \(F^b\). The mark in this role is therefore just \(\Delta_T(QF^b)=0\), not a formula divided by \(K(b)\). For both constructions the normalized endpoint-supported mean and its primitive differ only at the terminal, exactly paying the mark.
+
+The replay gives first-box counts \(14,18,14\) and the same counts of matched second-clock lifts, for three old parameter boxes. On all 46 matches all three literal endpoint marks separate by more than \(2^{-13}\), for 138 strict cuts. No third-tap reconstruction, zero-tap premise, or mask assumption beyond the stated zero masks is needed. Run `sdirk16-affine-missing-defect-fresh-terminal.py` beside the tracked sealed provider `sdirk16-affine-linked-terminal-one-old-a-exclusion.py`. This exact written result does not improve the unrestricted real interval.

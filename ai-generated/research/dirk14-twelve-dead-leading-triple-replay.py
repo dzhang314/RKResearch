@@ -1542,3 +1542,26 @@ assert (seedzero_count,seedzero_product) == (150,38403)
 assert seeded_counts == [600,150] and seeded_products == [49155,54779]
 print("four late/one spare, earlier zero seed:", seedzero_count, seedzero_product)
 print("four late/one spare, earlier nonzero seed:", seeded_counts, seeded_products)
+
+# Nonzero cubic pool: two erased repeat labels cannot balance the actual w row.
+def nonzero_repeated_label_masks():
+    counts=[0,0,0]
+    products=[1,1,1]
+    for h,r in permutations(proper,2):
+        shared=[1]+[x for x in proper if x not in (h,r)]
+        X=[0,r]+shared
+        omega=dict(zip(X,[at(J(f),r) for f in card(X)]))
+        assert omega[r] and all(omega[x] for x in shared)
+        W={x:I(at(hull(t for t in X if t!=x),x)*omega[x]*
+               at(hull(t for t in shared if t!=x),x)%p) for x in shared}
+        for k in range(3):
+            for labels in combinations(shared,k):
+                L=hull(labels)
+                value=sum(W[x]*at(L,x) for x in shared)%p
+                assert value,(h,r,labels)
+                counts[k]+=1
+                products[k]=products[k]*value%p
+    assert counts==[30,150,300] and products==[87039,58626,72978]
+    print("nonzero cubic pool: repeated-label masks:",counts,products)
+
+nonzero_repeated_label_masks()

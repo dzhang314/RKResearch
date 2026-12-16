@@ -6287,3 +6287,137 @@ zero would then give \(T_d=0\), a contradiction.
 These are necessary placement conditions in the stated
 **noncyclic** nonzero-pool chart, not the exclusion of
 all \(i_a=8,\ R\ne0\) tableaux.
+
+### 15.27. A weighted clock mask forces at least three later dead rows
+
+**Claim.** Keep the real width-twenty ordinary order-fourteen,
+twelve-dead, pinned \(m=e=5\) mask with dead literal origin, and
+\(R\ne0\), with the first and second live rows \(i_a,i_b\).
+At least three dead rows follow \(i_b\). If exactly three do,
+their clocks are distinct and the actual **word** annihilator
+\(M_5^-=(E_8^+)^\perp\) has rank three. At each repeated suffix
+clock in that case the actual dead cubic is nonzero, and the
+two physical input columns have rank two under the two row
+reads \(\beta^T,\beta^TA_*\) in the reverse crop.
+This is a necessary condition, not exclusion of the three-
+or four-late chart. No ordinary reverse order is assumed.
+
+**Actual compressed output and the scalar obstruction.**
+
+Use the reverse crop through \(i_b\), current clock \(r=1-b\),
+and its actual last row \(\beta^T\). Its seven scalar labels
+are \(\mathcal X=\{0,r\}\cup\mathcal S\) from §15.6, with
+five shared reflected labels \(\mathcal S\). For the crop the
+actual row integrates words through grade six, by reflected
+\(F_7^-\) localization at the unshared \(r\).
+Write \(H(X)=\prod_{\xi\in\mathcal X}(X-\xi)\),
+\(P(X)=\prod_{\xi\in\mathcal S}(X-\xi)\), and \(\omega_\xi\)
+for the exact degree-six cardinal weights integrated to \(r\).
+
+At each shared clock choose the latest reverse physical
+coordinate with nonzero raw output coefficient. Add the
+earlier output-bearing rows to that coordinate with their
+output ratios; use the causal same-clock similarity and
+transform the seed. Its new raw coefficient is the chosen
+nonzero one, all other raw coefficients at that clock are zero,
+and the product with its transformed seed is the original
+nonzero \(\omega_\xi\). Normalize this geometric seed to one.
+There are seven geometric coordinates, with weight
+\(\beta_\xi=\omega_\xi\); every added spare slot has zero
+raw last-row coefficient, with seed \(\gamma_s\) and clock
+\(\tau_s\). Keep actual chronological indices; no reordering
+or identification of individual taps with their pools.
+Use \(A_*,Y,g,d\) for the conjugated crop primitive, clock, seed
+and actual cubic pure. At the origin and \(r\) the cubic read
+is zero by the anchors. Its \(R\ne0\) five-label moment pool,
+with the actual last row, gives
+\[
+                  \beta_\xi\,d_\xi=\Gamma/P'(\xi)
+                  \quad (\xi\in\mathcal S),\qquad \Gamma\ne0.
+\]
+
+Put \(\mathfrak w=\beta^T A_*-(\beta\odot(r-c))^T\), with
+\(c\) the reflected clocks. Its tests on \(p(Y)g\), \(\deg p\le5\),
+vanish by the exact scalar word models
+\(\int_0^r Jp(x)\,dx=\int_0^r(r-x)p(x)\,dx\).
+Therefore the seven pooled \(\mathfrak w\) coefficients satisfy
+\[
+       \mathfrak w_\xi+\sum_{s:\tau_s=\xi}\gamma_s\mathfrak w_s
+                     =\kappa/H'(\xi),\qquad
+       \kappa=\beta_r^2H'(r)\ne0 .
+\]
+The actual last column gives \(\kappa\); no spare is at \(r\).
+The \(\beta_r\) and other scalar weights used below are nonzero
+by the pinned checks (also tested directly in the fragment).
+Exact word reads \(\mathfrak w Y^jd=0\), \(0\le j\le2\), hold:
+\(\beta\) acts on \(A_*Y^jd\) and on \((r-Y)Y^jd\), both pure
+of grade at most six. With the pooled scalar formula they give,
+for every polynomial \(L\) of degree at most two,
+\[
+ 0=\kappa\Gamma
+       \sum_{\xi\in\mathcal S}
+        \frac{L(\xi)}{H'(\xi)\omega_\xi P'(\xi)}
+   +\sum_s L(\tau_s)\mathfrak w_s(d_s-\gamma_s d_{\tau_s}).
+ \tag{*}
+\]
+Thus all possible correction terms are on numerical repeat labels.
+
+If the correction is supported on at most two labels, choose
+\(L\) to be their monic hull, including the empty hull.
+The first sum is a unit on every split role. The exact replay
+at 100279 checks the 30 ordered proper \(1-a,r\), and every
+subset of 0, 1 or 2 of the five shared labels, with counts
+30, 150, 300 and products 87039, 58626, 72978. All actual
+differences and divided weights are checked; the six proper
+roots and all monic divisions give the same finite-free
+ordered-root lift as §15.6. Permutation of complementary
+proper labels just permutes the summands and mask choices.
+Hence (*) is impossible with at most two effective repeat
+labels. In particular at most two later dead sites are
+impossible, and exactly three later dead require three
+distinct late clocks, with each individual correction
+\(\mathfrak w_s(d_s-\gamma_s d_{\tau_s})\ne0\).
+The second factor is the seed/cubic two-by-two determinant
+on that pair after normalization. Its nonvanishing is
+clock-similarity invariant and in original coordinates it
+is a nonzero scalar multiple of the dead cubic (the original
+dead seed is zero). The first factor similarly says
+\(\beta,\beta A_*\) have rank two when restricted to that
+pair; subtraction of \((r-\tau_s)\beta\) does not change rank.
+In particular an unweighted spare cannot be the last
+nonfinal crop site.
+
+**Removing a third repeat by the grade-five annihilator.**
+
+Use word annihilators \(M_i^-=(E_{13-i}^+)^\perp\).
+\(M_6^-=F_6^-\), \(\dim M_5^-\le4\) by strict advance
+(no invariant plateau annihilating full \(E_{11}^+\)).
+If the rank is four, let \(K_j\) be the cyclic span of \(d\)
+as usual. The quadratic pool ratio also holds for **every**
+\(w\in M_5^-\), not just the word pure \(F_5^-\).
+Indeed \(Nw,Yw\in M_6^-=F_6^-\) by the actual adjoint
+advances, hence \(NYw\in F_7^-\). These two true receiver zeros give
+both pooled moments and hence the quadratic ratio.
+The same one-clock argument of §15.26 now gives
+\(M_5^-=K_5+\mathbb Rz\), \(F_6^-=K_6+\mathbb Rz\), where
+\(Yz=\tau z,\ T_z=0\) and \(z\) has nonzero crop. This
+derivation does not require the word pure \(F_5^-\) itself
+to have rank four.
+
+If there are exactly three later dead sites, their labels
+are already distinct by (*). At the one-clock \(\tau\), the
+geometric \(z\) vanishes by \(T_z=0\), so \(z\) in the
+crop is a nonzero multiple of its sole spare coordinate.
+The actual \(\mathfrak w z=0\): its advance is in \(F_6^-\),
+and multiplication by the clock preserves its eigenline.
+Thus \(\mathfrak w_s=0\) at this spare, leaving only two possible
+correction labels in (*), impossible. Consequently
+\(M_5^-=K_5\) in the three-late chart and \(F_5^-=K_5\).
+Also \(F_4^-=K_4\) there (clock advance in \(K_5\)).
+Thus at \(i_a=8,\ R\ne0\) the second live row is \(i_b=10\)
+or \(11\); at \(11\) the three-late crop has the cyclic
+fifths just established. At \(i_a=9\), this subsumes the
+older sole- and two-late exclusions (the local tests in
+§§15.6–9 are kept for their other uses). The four-late
+and the remaining cyclic distinct-three cases are not
+excluded here.

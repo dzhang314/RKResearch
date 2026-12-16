@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Finite regular clock projections and singular Hankel cuts."""
+"""Finite regular clocks, singular Hankel cuts and exact mesh-fibre exclusions."""
 from itertools import permutations
 from pathlib import Path
 from runpy import run_path
@@ -264,6 +264,125 @@ def hankel_exceptional(u):
     assert len(results)==16 and min(results)>5*Ball.unit
     print("Singular terminal Hankel: 4+2+2 old-parameter boxes, 16 old-penultimate coefficient cuts.")
 
+def mesh_fibres(u):
+    (Ball,one,zero,peval,sep,margin,cover,hull,RT,add,mul,scale,sub,quo,mu,M,tighten,xmul)=(
+        u[k]for k in ("Ball","one","zero","peval","sep","margin","cover","hull","RT","add",
+                       "mul","scale","sub","quo","mu","M","tighten","xmul"))
+    ap,packet=u["ap"],u["p"]
+    J=packet["prior"]["JN"]
+    _,_,_,_,G,R,S=packet["prior"]["box"]
+    rho,sigma=R/sep(G),S/sep(G)
+    sep(rho-one); sep(sigma-one); sep(rho-sigma)
+    mesh=hull([one,rho,sigma])
+    assert all(M([zero]*j+mesh).contains0()for j in range(3))
+    defect=sep(M([zero]*3+mesh))
+    assert margin(defect)>Ball.unit//32
+
+    def weight(r,s,t):
+        P=hull([s,t])
+        return sep(M(P)/sep(peval(P,r)))
+    weight1=weight(one,rho,sigma)
+
+    def delta_poly(P,T):
+        JP=[[zero]]+[scale(v,one/(i+1))for i,v in enumerate(P)]
+        MUP=[sub(v,P[i]if i<len(P)else [zero])for i,v in enumerate(JP)]
+        return ap["xm"](xmul([scale(T,-one),[one]],MUP))
+
+    def at_x(P,x):
+        return add(*(scale(v,x**i)for i,v in enumerate(P)))
+
+    sites=([one],[zero,one],[-one,2*one])
+    misses=0
+    cuts=[]
+    for ti,T in enumerate(sites):
+        QT=[[one]]
+        for i,x in enumerate(sites):
+            if i!=ti:
+                QT=xmul(QT,[scale(x,-one),[one]])
+        for wi,(w,s)in enumerate(((rho,sigma),(sigma,rho))):
+            weights=weight(s,one,w)
+            if ti:
+                # This is the linear factor after the exact mesh reduction.
+                H=[[-s],[one]]
+            else:
+                A=scale(at_x(QT,one),weight1)
+                B=scale(at_x(QT,s),weights)
+                h1=scale(sub(scale(A,(w-one)/(s-w)),B),one/(s-one))
+                h2=scale(mul(A,B),-(one-w)*(one-s)/defect)
+                H=[add(sub(B,h1),scale(h2,s)),sub(h1,scale(h2,one+s)),h2]
+            projection=delta_poly(xmul(QT,H),T)
+            assert len(projection)==(7 if ti==0 else 3)
+            sep(projection[-1])
+            aa=cover(projection,90)
+            assert len(aa)==(4 if ti==wi==0 else 2)
+            for ai in aa:
+                a=tighten(projection,ai)
+                assert a is not None
+                old=(one,a,2*a-1)
+                t=old[ti]
+                hs=[peval(v,a)for v in H]
+                ht=sep(peval(hs,t))
+                K,C,gamma,Q,model,_=linked_data(u,old)
+                k=sep(peval(K,t))
+                Qt=hull(old[:ti]+old[ti+1:])
+                f=mu(K)
+                Y=quo(add(scale(mul(C,hs),k),scale(f,ht)),[-t,one])
+                assert len(Y)==3
+                den=2*sep(Y[2])
+                disc=Y[1]*Y[1]-4*Y[2]*Y[0]
+                if disc.hi<0:
+                    misses+=1
+                    continue
+                d=packet["square_root"](disc)
+
+                R=RT(t)
+                _,Br=model(R)
+                _,Bx=model(J([zero]+K))
+                Px=add(Bx,[zero,one])
+                JX,Rstar=mu([zero]+K),mu(f)
+                Vq=quo(sub(scale(K,ht),scale(hs,k)),[-t,one])
+                for y in ((-Y[1]-d)/den,(-Y[1]+d)/den):
+                    QP=mul(Q,hull([y,w]))
+                    z=M([zero]+QP)/sep(M(QP))
+                    V1=peval(Vq,z)
+                    ell=gamma*ht*peval(Qt,z)-peval(C,z)*V1
+                    h=-(z-y)*V1
+                    py,by=peval(Px,y),peval(Br,y)
+                    for i,x in enumerate(old):
+                        if i!=ti:
+                            cuts.append(by*(ell*(peval(JX,x)-y*peval(f,x))+h*peval(Rstar,x))
+                                        -peval(R,x)*(ell*py+h*(1-py)))
+    assert misses==2 and len(cuts)==48
+    assert min(map(margin,cuts))>Ball.unit//64
+    print("Affine terminal masks at the two penultimate mesh clocks: 4+2+2+2+2+2 old boxes, 2 negative discriminants.")
+    print("24 ordered early lifts; all 48 actual old third-row cuts exceed 2^-6.")
+
+def third_row_base_locus_sample(u):
+    """Nonidentity only, not exclusion of any eligible base-locus fibre."""
+    one,zero,Ball,sep,margin,peval,add=(u[k]for k in
+        ("one","zero","Ball","sep","margin","peval","add"))
+    old=(one,zero,-one)  # exact a=0, independent of physical admissibility
+    K,_,_,_,model,_=linked_data(u,old)
+    Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
+    px=add([zero,one],Bx)
+    p0,p1,p2=px
+    sep(p2)
+    assert (p1+2*p2).contains0()
+    residuals=[]
+    for T in old:
+        Ur,Br=model(u["RT"](T))
+        b0,b1,b2=Br
+        s0=p2*(Ur[1]+b0)-b2*(Ux[1]+p0)
+        s1=sep(p2*b1-b2*p1)
+        assert margin(s1)>256*Ball.unit
+        assert (s1-p2*(b1+2*b2)).contains0()
+        y=-s0/s1
+        z0=2-y
+        residuals.append(y+peval(Ux,z0)+(z0-y-2)*peval(px,y))
+    assert len(residuals)==3
+    assert min(map(margin,residuals))>Ball.unit//16
+    print("Affine rational-second-clock exceptional locus: three nonidentity checks at a=0.")
+
 if __name__=="__main__":
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
@@ -280,5 +399,7 @@ if __name__=="__main__":
         hankel_exceptional(u)
         sample_nonold(u)
         nonold_degeneracies(u)
+        mesh_fibres(u)
+        third_row_base_locus_sample(u)
     finally:
         Ball.bits,Ball.unit=saved

@@ -1062,12 +1062,295 @@ first clocks. Scalar precision then fixes \(z\) uniquely.
 This completes finite **ordered clocks** for nonsingular \(H_T\)
 and non-old penultimate, with no inference about taps or existence.
 
+### A paid third-row cut from the normalized penultimate model
+
+Continue the regular sole-terminal-mask chart with non-old penultimate \(w\).
+The two possible third live labels are the two nonterminal old labels, both
+unmasked. Let \(H^*\) be any polynomial of degree at most two proportional
+to the actual normalized \(H\), so \(H=H^*/H^*(T)\) with \(H^*(T)\ne0\).
+No condition on the second strict coefficient is needed here. Define
+\[
+ \begin{aligned}
+ V_1(X)&\coloneqq\frac{H^*(T)K(X)-kH^*(X)}{X-T},\\
+ \ell&\coloneqq\gamma H^*(T)Q_T(z)-C(z)V_1(z),\qquad
+ h\coloneqq-(z-y)V_1(z).
+ \end{aligned}
+ \tag{12}
+\]
+The quotient is exact because \(k=K(T)\). Since the penultimate correction
+gives \(u_z=kH(z)\), these numbers are
+\[
+  (\ell,h)=\frac{H^*(T)}{z-T}\bigl(\delta,-(z-y)V_z\bigr),
+  \qquad \delta=((S-I)\mathbf V)_z .
+\]
+This uses a true non-old clock, so \(z\ne T\), and is valid for a zero
+strict tap as well. Neither \(r_X\) nor \(r_{R_T}\) has to be a nonzero
+pivot to use the comparison.
+
+The actual paid input
+\(\ell(X-y)\mathbf V+h(S-I)\mathbf V\) has zero means on both first
+rows. Its model is \(F=\ell(X-y)K+h f\), with \(f=(J-I)K\).
+At the actual third clock \(i\), its primitive mean equals its own
+mean, since both earlier entries vanish and the diagonal is one.
+On this unmasked old site \(F(i)=K(i)[\ell(i-y)-hC(i)]\).
+Comparing the corrected primitive with the normalized terminal mean
+at \(y\) and then at \(i\), and cancelling \(1-u_i/K(i)\ne0\), gives
+\[
+ B_R(y)((J-I)F)(i)-R_T(i)B_{JF}(y)=0,\qquad B_R=B_{R_T}.
+\]
+Indeed the two corrected means at \(y\) are their \(B(y)\) coefficients
+times \(V_y\ne0\), and the one-dimensional correction line is the same
+for both. For an explicit cut use \(p_X=X+B_{J(XK)}\).
+The identities \(B_K=B_{JK}=-1\) and
+\(B_{(J-I)^2K}=1-p_X\) from the shared early-row model imply
+\(B_{JF}(y)=\ell p_X(y)+h(1-p_X(y))\). Thus the paid cut is
+\[
+ \begin{split}
+ 0={}& B_R(y)\bigl[
+       \ell\bigl((J-I)(XK)(i)-y f(i)\bigr)+h(J-I)^2K(i)\bigr]\\
+ &\hspace{0.4in}
+       -R_T(i)\bigl[\ell p_X(y)+h(1-p_X(y))\bigr].
+ \end{split}
+ \tag{13}
+\]
+This is quadratic in \(z\) for fixed \(y,H^*\), independent of
+\(\Omega\), and uses no fit for the second strict coefficient.
+
+### Exclude the two sealed mesh values for the penultimate clock
+
+Assume now \(w=r\) is one of the two fixed old-normalized mesh values
+\(\rho,\sigma\), and put \(s\) for the other. This is a restriction on the
+non-old penultimate, not an assumption that the remaining live labels
+form the mesh. The exact identities of the same sealed head give
+\[
+ \mathcal M((X-1)(X-\rho)(X-\sigma)X^j)=0\quad(0\le j\le2),
+ \qquad
+ \varepsilon\coloneqq\mathcal M((X-1)(X-\rho)(X-\sigma)X^3)\ne0 .
+\]
+These imply the following precise quadrature statement. Let
+\(\lambda_\xi\) be the \(\mathcal M\)-moment of the degree-two Lagrange
+polynomial for a node \(\xi\in\{1,\rho,\sigma\}\). Polynomial division
+by the monic cubic mesh hull shows
+\[
+ \mathcal M(P)=
+ \sum_{\xi\in\{1,\rho,\sigma\}}\lambda_\xi P(\xi)
+       +\varepsilon [X^6]P,\qquad \deg P\le6 .
+ \tag{14}
+\]
+Indeed the remainder has degree at most two. Only the leading cubic
+coefficient of the quotient can contribute a nonzero moment of the
+discarded multiple. Thus the three-node rule is exact through degree
+five; it is not used as an exact degree-six rule or as a positive
+measure. The two mesh nodes are distinct from each other and from
+\(1\); their required weights and \(\lambda_1\) separate in the sealed
+head enclosure. If \(s\) were either other old label, the actual full
+degree-six hull would contain all three mesh factors, using \(w=r\).
+Its moment would then be \(\varepsilon\ne0\), contradicting scalar
+precision. In particular \(Q_T(s)\ne0\).
+
+The actual penultimate mean is supported at \(r\), so
+\(\mathcal M((X-r)^jQ_T H)=0\) for \(j=1,2\).
+Write \(A=\lambda_1 Q_T(1)\), \(B=\lambda_s Q_T(s)\ne0\).
+Using (14), the first moment gives
+\(B H(s)=A(r-1)H(1)/(s-r)\); the second then gives
+\(\varepsilon[X^2]H=-A(1-r)(1-s)H(1)\).
+Here the degree-six residual matters: its coefficient is precisely
+\([X^2]H\), by the monic factors \(Q_T\) and \((X-r)^2\).
+
+For a side terminal \(T=a\) or \(b\), \(Q_T(1)=0\), so these identities
+force \(H\) to be affine with root \(s\). Thus use \(H^*=X-s\)
+and \(T\ne s\) follows from \(H(T)=1\). For \(T=1\), \(H(1)=1\)
+and the same identities give the polynomial-in-\(a\) representative
+\[
+ H^*(X)\coloneqq B+(X-1)\left[
+ \frac{A(r-1)/(s-r)-B}{s-1}
+       -\frac{AB(1-r)(1-s)}{\varepsilon}(X-s)\right].
+ \tag{15}
+\]
+It is \(BH\), and its normalization value is \(B\ne0\).
+No division by a small interval in the parameter \(a\) is involved in
+(15). Divisors are the distinct mesh gaps and the nonzero sealed
+residual.
+
+The paid equation \(\Delta_T(Q_T H^*)=0\) is now a single polynomial
+of degree at most six in \(a\) for terminal \(1\), and at most two for
+the two side terminals. For each retained \(a\) the first calibration
+gives the same polynomial quotient as in (10), replacing
+\(\widehat H_w\) by \(H^*\); it is quadratic in \(y\).
+Finally \(z=\mathcal M(XQ(X-y)(X-r))/\mathcal M(Q(X-y)(X-r))\),
+whose denominator is the genuine nonzero \(D_z\).
+Each actual third clock is one of the two old labels other than \(T\),
+so it must pass the paid cut (13).
+
+The exact replay covers \(4+2\) parameter boxes at terminal \(1\)
+and \(2+2\) at each side terminal, in the two mesh choices respectively.
+All projected \(a\)-leading coefficients separate. It verifies the
+old-family and interpolation divisors, nonzero \(H^*(T)\), quadratic
+leading coefficients and completeness of the directed quadratic
+lifts. Two negative discriminants leave no real \(y\).
+For the 24 remaining ordered \(y,z\) lifts the scalar lift divisor
+also separates, and both possible old third-row cuts separate by more
+than \(1/64\), for 48 cuts altogether. No candidate is removed because a
+clock difference is small, and no assumption of a nonzero second tap
+is made. This excludes exactly the six mesh-penultimate choices under
+the regular, sole-terminal-mask hypotheses. Other regular fibres and
+the unrestricted stage bound are not decided.
+
+### A nonzero paid third row and a rational second-clock projection
+
+Continue the regular affine sole-terminal-mask chart. Take \(i\) to be
+the actual third live clock and suppose it is old, hence unmasked.
+This always holds for the non-old penultimate cases here. Keep the two
+non-old first clocks, and set aside \(a=5/3\) for the complementary
+chart. The following argument works for either value, zero or nonzero,
+of the second strict coefficient.
+
+Write \(f=(J-I)K\), \(\Delta=z-y\), \(\delta=((S-I)\mathbf V)_z\),
+\(R=R_T\), \(B=B_{R_T}(y)\), and \(p=p_X(y)\) from (8).
+The actual normalized terminal correction has value \(1/q_T\ne0\)
+at the mask: \(u_T=K(T)\) cancels the evaluated model and interpolant
+there. The correction is on the line of \(\mathbf Z\), with \(Z_y=-V_y\)
+and \(V_y\ne0\), so \(B\ne0\).
+
+Consider the two actual old-null length-three inputs
+\((X-y)\mathbf V\) and \((S-I)\mathbf V\), with models \((X-y)K\)
+and \(f\). Both first means are zero, and their second means are
+\(\Delta V_z\) and \(\delta\). Their two actual primitive model
+corrections at the first row use \(B_{J((X-y)K)}(y)=p\) and
+\(B_{Jf}(y)=1-p\), as in (13).
+At the actual old third clock the primitive of either input with
+model \(F\) gains exactly \(S_{iz}\) times its second mean,
+since its first mean is zero. Its corrected value there is
+\[
+ (S\mathbf v_F)_i-(1-u_i/K(i))JF(i)
+       =-B_{JF}(y)Z_i,\qquad
+ Z_i=(1-u_i/K(i))R(i)/B .
+\]
+The two input values at \(i\) before this gain are
+\((1-u_i/K(i))F(i)\), using \(f(i)=-C(i)K(i)\) for the second
+input. Consequently
+\[
+ \begin{aligned}
+ A_i&\coloneqq B\bigl((J-I)(XK)(i)-y f(i)\bigr)-R(i)p,\\
+ B_i&\coloneqq B(J-I)^2K(i)-R(i)(1-p),\\
+ (A_i,B_i)&=\frac{B\,S_{iz}}{1-u_i/K(i)}\,(\Delta V_z,\delta).
+ \end{aligned}
+ \tag{16}
+\]
+The denominator is legitimate because \(i\) is unmasked. This is a
+receipt identity for an actual physical tap, not just a model
+annihilator. The pair on its right cannot vanish:
+\(C(z)V_z+\delta=\gamma Q(z)\ne0\) and \(\Delta\ne0\).
+
+The zero-tap swap rules out \(S_{iz}=0\). In the actual unprotected
+reverse block the fresh part \(L_{ff}\) of the primitive satisfies
+\(S=N L_{ff}N^{-1}\), where \(N\) is the invertible diagonal matrix
+of fresh shares. Thus \(S_{iz}=0\) makes the corresponding physical
+fresh entry zero. The reversed entry is zero by triangularity.
+Swapping the consecutive fresh rows \(z,i\) and their columns
+preserves lower triangularity, with all three old rows still first.
+
+This swap has a physical realization in the virtual forward tableau.
+Place its protected forward suffix rows before the unprotected suffix
+rows. Each protected row has no incoming dependency from any other
+suffix row, protected or unprotected; its self diagonal and incoming
+head feed are unchanged. Its possible outgoing dependencies to
+unprotected suffix rows now go to later rows; it has no outgoing
+dependency to the earlier head, and the protected rows have no
+off-diagonal dependencies on each other. The head is fixed. Under the
+suffix permutation \(P\), the actual feed
+\((E_fJ_f-B_fE_f)D\) becomes
+\(P(E_fJ_f-B_fE_f)D\) with \(E_f'=PE_f\) and \(B_f'=PB_fP^\mathsf T\).
+The protected clock and twin identities are only relabeled. In this
+order the two unprotected rows are adjacent physically; the zero
+reverse entry gives the opposite forward entry zero by weighted
+adjoint and their nonzero physical weights. Their forward permutation
+therefore preserves a causal tableau and all ordinary order conditions.
+
+Equivalently, on the actual cropped reverse coordinates, their
+permutation conjugates the primitive and literal clock matrix and
+permutes the means, fresh shares and weights accordingly. All paid
+moments are unchanged; the nonzero grouped defect mean and absence
+of a length-three pure mean kernel are invariant. The old family,
+protective isolation and exact feed are unchanged. The mask depends
+only on the values attached to each label, so the sole terminal
+mask remains at \(T\), and neither endpoint changes position.
+The permuted chart now has a non-old first live clock \(y\) and an
+old second live clock \(i\), contrary to the affine first-non-old,
+second-old case of the [two-new-starts theorem](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#affine-old-terminal-with-a-non-old-first-and-an-old-second).
+That theorem has the same physical fixed-head, order-ten, nonzero
+mean, no-short-kernel and feed/share/adjoint guards, and allows every
+mask and penultimate type. Thus \(S_{iz}\ne0\), and (16) gives a
+nonzero third row \(r_i=(-B_i,A_i)\).
+
+### Linear elimination in the second clock
+
+The actual rows \(r_X,r_R,r_i\) annihilate the same nonzero pair
+\((\Delta V_z,\delta)\). For fixed \(a,y,T,i\), the equations
+\[
+              \det(r_X,r_i)=0,\qquad \det(r_R,r_i)=0                 \tag{17}
+\]
+are affine in \(z\): the third row in (16) is independent of \(z\).
+In the shifted variable \(\nu=z-y-2\) their intercepts and slopes
+have degree at most four in \(y\). This follows since \(A_i,B_i\)
+have degrees at most three and two, the constant terms of the
+two early rows in \(\nu\) are affine in \(y\), their first slopes
+are constant and their second slopes are quadratic. If either
+linear equation is not identically zero, its slope at an actual
+eligible frame cannot vanish. It determines \(z\) rationally
+without any nested elimination; the other equation gives a
+polynomial consistency check in the first clock.
+
+The exceptional situation where both equations are identically
+zero has only finitely many eligible \((a,y)\). To see this, write
+\(p_2=[X^2]p_X\), \(b_2=[X^2]B_{R_T}\), and
+\(z_0=2(a+1)-y\). Here
+\(p_2=(3a-5)/(4E_b)\ne0\), with \(E_b\) nonzero by the genuine
+affine old-defect guards. All affine coefficient rows must then
+lie on the line of \(r_i\). The first slope of \(r_X\) is \(p_2\),
+so that line has a nonzero first coordinate; hence
+\(H_X(y,z_0)=0\) where \(L_X(y,z_0)=0\).
+Also \(B'_{R_T}(a+1)\ne0\), because otherwise \(r_R(y,z_0)\)
+would vanish on this same line, hence both model rows would vanish.
+This uses the [algebraic common-zero cover](sdirk16-affine-linked-no-common-row-zero.py):
+its proof tests every real parameter root and all real
+\(H_X(y,z_0)=0\) lifts, not only distinct or non-old \(y,z_0\).
+All its old-family divisors are the present guards; no physical
+condition at the fictitious \(z_0\) is used.
+
+In particular the slopes of the two early rows are parallel, which
+requires the affine equation
+\[
+ \mathscr S(y)\coloneqq
+ p_2\bigl([X]U_R/\gamma+B_{R_T}(y)\bigr)
+       -b_2\bigl([X]U_{J(XK)}/\gamma+p_X(y)\bigr)=0 .
+ \tag{18}
+\]
+Its quadratic term cancels, and its linear coefficient is
+\(p_2B'_{R_T}(a+1)\ne0\), since
+\([X]p_X=-2(a+1)p_2\). Thus \(y\) is fixed rationally by \(a\)
+on this exceptional projection. Substitute it into
+\(H_X(y,2(a+1)-y)=0\). At the exact parameter \(a=0\) the
+three rational functions for this last equation separate by more
+than \(1/16\) in the same sealed-head box, with all sample divisions
+and the affine leading coefficient guarded. This is a nonidentity
+test only, not an exclusion at an unknown \(a\). Their zeros can
+therefore give only finitely many eligible pairs \(a,y\).
+At those pairs, the exact first-mask polynomial (6) is a nonzero
+quadratic or lower in \(z\) whenever \(\mathsf H_T\) is nonsingular;
+the singular case is already excluded above. No exceptional
+second-clock fibre is dismissed by a zero linear pivot.
+
+This gives a uniform nonzero third row and a rational second-clock
+projection with an explicitly finite exceptional set. It does not
+exclude any of the remaining regular clock frames.
+
 Run the sibling `sdirk16-affine-masked-terminal-hankel.py` beside
-the shared `sdirk16-nonsparse-linked-one-old-penultimate.py` provider.
-A single refined sealed-head enclosure serves the singular branch
-and both regular projections. The replay covers only the low-degree
-degeneracy guards and evaluates the nonidentity samples; it does not
-enumerate or exclude the regular projected roots.
+`sdirk16-nonsparse-linked-one-old-penultimate.py`.
+The replay shares one refined sealed-head enclosure across the singular
+case, the two regular finiteness projections, the six mesh-fibre exclusions, and the rational-second-clock
+nonidentity checks. No regular roots outside the specified mesh fibres are
+enumerated here.
 
 ## Affine sole terminal mask with zero third old defect
 

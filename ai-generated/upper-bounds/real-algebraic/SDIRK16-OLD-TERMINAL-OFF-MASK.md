@@ -1878,3 +1878,264 @@ Run `sdirk16-affine-linked-no-common-row-zero.py` adjacent to the
 tracked `sdirk16-nonsparse-linked-one-old-penultimate.py`. The script
 checks the basis identities in the rational function field and
 uses the same refined sealed head and exact directed real covers.
+
+## Finite affine linked zero-mask clocks with a non-old penultimate
+
+**Result, not an exclusion.** Keep the real ordinary order-ten width-sixteen
+causal fixed-head six-site chart with its true old/fresh representation,
+feed, weighted adjoint, protected isolation, distinctness and nonzero-share
+hypotheses, nonzero grouped quadratic-defect mean and no length-three pure
+mean kernel. Use the affine old family \(1,a,b=2a-1\), no masks, an old
+terminal \(T\), and two non-old first live clocks \(y,z\) with a nonzero
+second strict coefficient. The penultimate is the third non-old clock \(w\).
+With the regular guards \(K(1)K(a)K(b)\gamma\ne0\), these ordered clock
+frames are finite, for every old terminal choice. Set aside \(a=5/3\) as
+the complementary intersection (already handled by the complementary
+zero-mask old-terminal result). No regular root cover, tap finiteness,
+realizable frame, or wider chart exclusion is claimed.
+
+Use the published affine \(K,C,\gamma\) and the actual corrected-line
+model rows \(r_X=(L_X,H_X)\), \(r_R=(L_R,T_R)\) from the preceding common affine rank guard. Both annihilate
+\(((z-y)V_z,d)\), where \(d=((S-I)\mathbf V)_z\ne0\).
+Write \(f=(J-I)K\), so \(f+CK=\gamma Q\), \(Q=(X-1)(X-a)(X-b)\).
+All derivatives and quotients in the formulas are polynomials in the
+indicated clock, with the old-family coefficients held fixed. Let
+\(\mathcal M\) be the sealed scalar functional, \(k=K(T)\),
+\(Q_T=Q/(X-T)\), and \(\Omega\) the published scalar cardinal
+quadratic built from \(\mathcal M(X^jQ)\), \(j=0,\ldots,3\).
+In particular
+\[
+  u_y=-f(y)/C_y,\quad
+  u_z\Omega(y)=u_y\Omega(z),\quad
+  \Omega(y)\Omega(z)\ne0,\quad C_y\ne0.
+\]
+
+### Exact linear-second-clock projection
+
+The actual normalized terminal input has model \(R_T\); the actual
+normalized penultimate has model \(P=R_w+\eta V_T\), with the same
+five model rows as in the published bank. Kill the first corrected
+entry by taking their combination
+\(G=B_R(y)P-B_P(y)R\) if \(B_R(y)\ne0\); otherwise take \(G=R\).
+Its nonzero actual mean is supported on \(\{T,w\}\), and its whole
+corrected line vanishes because \(V_y\ne0\). At the other two
+unmasked old labels \(i\), \(V_i\ne0\) then forces \(G(i)=0\).
+Thus \(G=Q_T H\), \(\deg H\le2\), and its old interpolant is
+\(F_G=H(T)Q_T/k\). The zero first two actual means give
+\(H(y)=u_y H(T)/k,\ H(z)=u_z H(T)/k\); \(H(T)=0\) would give
+three distinct roots and make the actual mean zero. Normalize \(H(T)=1\).
+
+Use the paid difference \(\Delta_T(F)=\mathcal M((X-T)(J-I)F)\).
+It vanishes on every \(R_t\) and on \(V_T\) by the five model
+rows, hence on \(G\). Set
+\[
+\begin{aligned}
+ \rho(X)&=\frac{-f(X)/k-C(X)}{X-T},&
+ H(X)&=1+(X-T)[\rho(y)/C_y+\theta(X-y)],\\
+ D_*&=\Delta_T(XQ)-y\Delta_T(Q),&
+ E_*&=C_y\Delta_T(Q_T)+\rho(y)\Delta_T(Q).
+\end{aligned}
+\]
+The first quotient is exact by \(f(T)+kC(T)=0\); the second
+formula follows from the first calibration. The paid primitive
+condition is \(C_y D_*\theta+E_*=0\).
+Put
+\[
+ A=f(y)D_*[X^2]\Omega-k\Omega(y)E_*,
+ \qquad
+ \Phi=\frac{k C_y\Omega(y)+f(y)\Omega(T)}{y-T}.
+\]
+The latter is an exact quadratic quotient with this **positive**
+numerator. Multiply the second scalar calibration for \(H(z)\)
+by \(C_yD_*\), and divide the exact polynomial factor \(z-y\).
+The result is
+\[
+                      (z-T)A=D_*\Phi . \tag{1}
+\]
+In detail, for arbitrary \(\theta\), the left minus right of
+(1) equals
+\[
+ D_*\frac{k C_y\Omega(y)H(z)+f(y)\Omega(z)}{z-y}
+    -k\Omega(y)(z-T)(C_yD_*\theta+E_*).
+\]
+This is an exact symbolic identity checked in the replay.
+No \(D_*\), \(A\), or small interval difference has been divided out.
+
+Write \(k_2=[X^2]K,\ C_1=[X]C\), and define
+\[
+\begin{aligned}
+ W&=D_*\bigl(\gamma Q_T(y)+C_y k_2(z-y)\bigr)+k(z-y)E_*,\\
+ D'&=D_*\bigl(\gamma C_y Q_T[y,z]-\gamma C_1Q_T(y)
+                    -C_y C_z k_2\bigr)-k C_z E_* .
+\end{aligned}
+\]
+Here \(Q_T[y,z]\) is the polynomial divided difference.
+The actual \(V_z=K(z)-kH(z)\), \(d=\gamma Q(z)-C_zV_z\)
+and the paid \(\theta\)-equation give
+\[
+                 (W,D')=\frac{C_yD_*}{(z-T)(z-y)}
+                                    ((z-y)V_z,d).
+\]
+Both relevant cross-multiplied identities, before setting
+\(C_yD_*\theta+E_*=0\), are checked symbolically. This proves
+\(L_XW+H_XD'=L_RW+T_RD'=0\) with no pivot assumption.
+
+### Finite old parameters: three nonidentity tests per terminal
+
+**Ordinary graph.** If \(D_*A\ne0\), put \(N=TA+D_*\Phi\) and
+\(z=N/A\). Form the two univariate first-clock polynomials
+\(P_X=A^2(L_XW+H_XD')|_{z=N/A}\) and
+\(P_R=A^2(L_RW+T_RD')|_{z=N/A}\).
+They have degree at most ten in \(y\). In fact \(A,N\) have
+degree at most three (the leading \(y^4\) of \(A\) cancels),
+\(W\) has bidegrees at most \((2,1)\) in \((y,z)\), and
+\(D'\) has bidegrees at most \((1,1)\). The latter cancellations
+use \([X^3]f=k_2/3\), \(\gamma=(C_1+1/3)k_2\) and
+\([y^2]\rho=-k_2/(3k)\), and are likewise checked in the
+rational identity guard. Thus \(AW|_{z=N/A}\) has degree
+at most five, \(AD'|_{z=N/A}\) at most four; the multiplied
+first row components have degree at most four and the
+second components at most six. This is a structural degree
+cutoff, not dropping an interval coefficient which contains zero.
+
+**\(D_*=0\)** (including \(D_*=A=0\)). The actual \(E_*=0\).
+The published \(\Delta_T(Q),\Delta_T(XQ)\) common-zero check
+rules out both zero and does not use a mask. Consequently here
+\(d_1=\Delta_T(Q)\ne0\) and the sole possible first clock is
+\(y=d_2/d_1\), \(d_2=\Delta_T(XQ)\). Its necessary condition is
+the homogeneous quadratic evaluation
+\(E_D=d_1^2 E_*(d_2/d_1)=0\), represented without division.
+
+**\(D_*\ne0,\ A=0\).** Equation (1) forces \(A(y)=\Phi(y)=0\).
+Both are exact polynomials of degrees at most three and two.
+
+For each \(T=1,a,b\), take the padded degree-\((10,10)\)
+Sylvester determinant of \((P_X,P_R)\), the rational
+function \(E_D\), and the padded degree-\((3,2)\)
+determinant of \((A,\Phi)\), respectively. All are rational
+functions in \(a\) over the exact sealed coefficient field.
+The only denominators are old-family/model denominators and \(k\),
+already guarded. No specialized leading coefficient is inverted
+in any necessary resultant. At exact \(a=0\) all three samples
+of the first determinant, \(E_D\), and the last determinant
+separate in the sealed head's directed enclosure. They
+are therefore nonzero functions: actual \(a\)'s in the three
+branches belong to finite sets. This is only the old-parameter
+step, not yet clock finiteness.
+
+### Fixed-a guards: no vanishing first- or second-clock fibre
+
+**Ordinary graph first-clock rows.** It suffices that \(P_X\)
+is not identically zero for any eligible \(a\). Here write
+\(Y=y-T\), \(Z=z-T\), \(c=C(T)\), \(s=C_1\),
+\(\ell=K'(T)\), \(q=Q_T(T)\); let \(f_i,\omega_i\) denote
+the coefficients of \(f(T+Y),\Omega(T+Y)\).
+Set \(d_0=\Delta_T(Q_T)\), \(e=d_2-Td_1\),
+\(m=f_3e-ksd_0\). The exact high coefficients are
+\[
+ \begin{aligned}
+ A_3&=m\omega_2+f_3\omega_1d_1,&
+ \Phi_2&=ks\omega_2+f_3\omega_0,\\
+ \delta_0&=mc-s(c\ell-\gamma q)d_1,&
+ \delta_1&=ms+(sf_2-cf_3)d_1 .
+ \end{aligned}
+\]
+The last two are the \(Y,YZ\) coefficients of \(D'\).
+Thus the \(Y^4\) coefficient of the homogenized \(D'\) is
+\[
+                  D_4=\delta_0 A_3-\delta_1d_1\Phi_2 .
+\]
+The \(Y^{10}\) coefficient of \(P_X\) is
+\(-[X^2](X+B_{J(XK)})\,A_3D_4\): the other row product has
+degree at most nine, and \(AH_X\) after substitution has
+leading term \(-[X^2](X+B_{J(XK)})A_3Y^6\).
+The displayed head curvature is nonzero away from the
+complementary intersection. Symbolic construction of
+\(A_3,D_4\), clearing the old scales and dividing only
+exact factors in the already guarded old-family polynomials,
+gives degrees \((11,21),(10,20),(13,23)\) for the three \(T\)'s.
+The complete real covers have respectively
+\((5,11),(4,10),(7,11)\) boxes. At each of these 48 boxes
+an exact first-clock sample of \(P_X\) separates, so even
+there \(P_X\) is a nonzero polynomial. Every eligible
+ordinary fixed-\(a\) fibre has finitely many \(y\)'s,
+and \(z=N/A\) is unique.
+
+**\(D_*=0\) or \(D_*\ne0,A=0\): first-clock finiteness.**
+The first case has the unique \(y=d_2/d_1\).
+In the second case \(\Phi\) is nonzero on a physical
+exceptional fibre. Indeed if \(\Phi\equiv0\) then
+\(kC\Omega+f\Omega(T)\equiv0\) and \(\Omega(T)\ne0\).
+The whole second-calibration polynomial for the actual
+\(H\) is zero when \(A(y)=\Phi(y)=0\) and \(D_*\ne0\), by
+the same exact identity proving (1). Hence \(H=\Omega/\Omega(T)\).
+This gives \(f+kCH=0\). The affine \(C\) is nonconstant
+because \(f\) has degree three. Its unique zero is an old
+label \(i\) by \(f+CK=\gamma Q\); this would give
+\(kH=K-\gamma(Q/(X-i))/C_1\). If \(i=T\), this contradicts
+\(H(T)=1\). For \(i\ne T\) it fails the already published
+twenty evaluations of \(\Delta_T\) on exactly this proposed
+model times \(Q_T\) (affine terminal-mask first-calibration
+degree-drop test in `SDIRK16-MASKED-ONE-TWO-NEW-STARTS.md`).
+This reuse is scalar only: the present \(H\) is the actual
+zero-corrected endpoint combination and satisfies the
+same paid primitive row without a terminal mask.
+Thus \(\Phi\) gives at most two \(y\)'s in this case.
+
+**\(D_*=0\) or \(D_*\ne0,A=0\): second-clock finiteness.**
+For any eligible fixed \(a,y\) define the two polynomial
+cardinal reads using
+\[
+ N_0=C_y\Omega(y)K(z)+f(y)\Omega(z),\qquad
+ D_0=\frac{C_y\Omega(y)f(z)-f(y)C_z\Omega(z)}{z-y}.
+\]
+The quotient is exact, both have degree at most two in \(z\),
+and \(N_0|_{z=y}=\gamma Q(y)\Omega(y)\ne0\).
+Also
+\(C_zN_0+(z-y)D_0=C_y\Omega(y)\gamma Q(z)\).
+Both \(E_X=L_XN_0+H_XD_0\) and \(E_R=L_RN_0+T_RD_0\)
+are paid cubic-or-lower necessary equations in \(z\).
+
+If both were identically zero, then the determinant
+\(L_XT_R-H_XL_R\) would be identically zero by eliminating
+\(D_0\) and \(N_0\ne0\) as a polynomial. Evaluate it at
+\(z_0=2(a+1)-y\), where \(L_X=0\). If \(H_X(z_0)\ne0\),
+this forces the same \(B'_R(a+1)=0\) centre-level
+polynomial as the already published rank guard. Otherwise
+\(r_X\) is a nonzero constant vector times \(z-z_0\)
+(the linear \(L_X\) slope is nonzero).
+Then \(E_X\equiv0\) makes \(D_0\) proportional to \(N_0\).
+The displayed cubic identity forces \(N_0\) to divide
+the exact cubic \(Q\) and to have degree two, because
+the remaining multiplier is affine. Thus for two
+distinct old labels \(i,j\) one has \(N_0(i)=N_0(j)=0\),
+forcing \(K(i)\Omega(j)-K(j)\Omega(i)=0\).
+These three ratio polynomials, scaled by \(2D\) and
+deflated by exact old guards only, have degrees \(5,8,7\)
+and complete real covers \(5,6,5\). Together with
+the \(2,4,4\) centre covers there are \(18,20,20\)
+suspect \(a\)-boxes by terminal. At every one, both
+\(E_D\) and the padded determinant of \((A,\Phi)\)
+separate. Hence no simultaneous zero polynomial
+\(z\)-row survives in either exceptional physical
+branch, including \(A=D_*=0\). Every such fixed
+\(a,y\) has at most three \(z\)'s.
+
+| Actual branch | Finite \(a\) witness | Fixed \(a\): finite \(y\) | Fixed \(a,y\): finite \(z\) |
+| --- | --- | --- | --- |
+| \(D_*A\ne0\) | \(\operatorname{Res}_y(P_X,P_R)\) | Nonzero \(P_X\), including the 48 leading-drop boxes | Unique \(z=N/A\) |
+| \(D_*=0\), including \(A=0\) | \(E_D=0\) | Unique \(y=d_2/d_1\), since \(d_1\ne0\) | At least one nonzero cubic-or-lower row \(E_X,E_R\), by the 58-box check |
+| \(D_*\ne0,\ A=0\) | \(\operatorname{Res}_y(A,\Phi)\) | Nonzero \(\Phi\), using the paid first-calibration degree-drop guard | Same 58-box check |
+
+Finally each \(a,y,z\) fixes \(w\) uniquely by scalar
+precision, dividing \(\mathcal M(XQ(X-y)(X-z))\)
+by \(\mathcal M(Q(X-y)(X-z))=D_w\ne0\).
+This yields finite ordered clock frames, not finite taps.
+
+Run `sdirk16-affine-linked-nonold-penultimate-finite.py` adjacent
+to the shared `sdirk16-nonsparse-linked-one-old-penultimate.py`. It checks the scalar and leading-coefficient identities symbolically.
+Within the same directed enclosure of the sealed bank, it cross-checks
+both paid-row substitutions against the original scalar calibration,
+then records the nonidentity samples and the 48/58 fixed-fibre boxes
+separately. It does
+not isolate the roots of the high-degree finite-a determinant.

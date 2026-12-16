@@ -3593,7 +3593,8 @@ if '--physical-ten-one-active-measured-lower-rank' in __import__('sys').argv[1:]
                     U=[0]*len(M)
                     for t,v in F.items():
                         U[k0[tuple(i+j for i,j in zip(m,t))]]=v
-                    for j,c in enumerate(U):
+                    for j in range(len(U)):
+                        c=U[j]  # Read after all earlier row subtractions.
                         if not c:continue
                         if j in base:
                             U=[(x-c*y)%p for x,y in zip(U,base[j])]
@@ -3637,8 +3638,8 @@ if '--physical-ten-one-active-measured-lower-rank' in __import__('sys').argv[1:]
 
     for p,S in ((1237,[184,435,507,731,803,1054]),(100279,[26138,39768,49844,50436,60512,74142])):
         result=check_one_active_lower_measured(p,S)
-        assert result=={1237:(258,1197,[6,30,6],1077,742),
-                        100279:(65139,69288,[6,30,6],3362,80872)}[p]
+        assert result=={1237:(258,1197,[6,30,6],344,1028),
+                        100279:(65139,69288,[6,30,6],97884,23499)}[p]
         print("one active, measured hidden fifth:",p,*result)
 
 
@@ -3775,7 +3776,8 @@ if '--physical-eleven-unique-three-active' in __import__('sys').argv[1:]:
                             assert not y
                         else:
                             v[j[cb]]=y
-                    for i,w in enumerate(v):
+                    for i in range(len(v)):
+                        w=v[i]  # Read after all earlier row subtractions.
                         if not w:continue
                         if i in L:v=[(x-w*y)%p for x,y in zip(v,L[i])]
                         else:
@@ -3812,7 +3814,7 @@ if '--physical-eleven-unique-three-active' in __import__('sys').argv[1:]:
             assert r==34,(p,a,t,r)
             product=product*v%p
             count+=1
-        assert (count,guard,product)=={1237:(30,1036,131),100279:(30,41952,73313)}[p]
+        assert (count,guard,product)=={1237:(30,1036,69),100279:(30,41952,89399)}[p]
         print("physical eleven, three cubic labels, paid seventh:",p,count,guard,product)
     for p,S in ((1237,[184,435,507,731,803,1054]),(100279,[26138,39768,49844,50436,60512,74142])):
         test_physical_eleven_unique_three(p,S)

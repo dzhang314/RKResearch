@@ -15248,8 +15248,8 @@ Use the [shared replay](dirk14-six-proper-current-repeat-replay.py) option \(\te
 
 Both split primes check six binary roles and \(30+6\) ternary roles. The exact receipts \((\mathrm{clock},\mathrm{binary\ pivot},\mathrm{counts},\mathrm{binary\ rank\ product},\mathrm{ternary\ rank\ product})\) are
 \[
- (258,1197,[6,30,6],1077,742),\qquad
- (65139,69288,[6,30,6],3362,80872)
+ (258,1197,[6,30,6],344,1028),\qquad
+ (65139,69288,[6,30,6],97884,23499)
 \]
 at \(1237,100279\), respectively. Existing typed and two-axis providers are reused without new checks for the cases not having a fifth-only spare. Together with §18.28, this excludes the measured old-\(a\) branch with one active cubic in the stated zero-pool mask. An unmeasured old \(a\) is not covered.
 
@@ -15730,8 +15730,8 @@ in particular they span each fourth power of a coefficient
 of \(N\), contradicting \(N\ne0\). The [shared runner](dirk14-six-proper-current-repeat-replay.py)
 mode `--physical-eleven-unique-three-active` checks all
 30 ordered \(a,\tau\) roles. The \(JQ(\tau)\) and
-full-rank products are \([1036,131]\) at \(1237\) and
-\([41952,73313]\) at \(100279\). The split minors lift
+full-rank products are \([1036,69]\) at \(1237\) and
+\([41952,89399]\) at \(100279\). The split minors lift
 by §13. No candidate division or assumed raw weight
 equality enters this new guard.
 

@@ -48,7 +48,9 @@ private theorem physical_card {c : ℕ} (endCut : c ≤ n) :
       right_inv := fun i => Fin.ext (Nat.add_sub_cancel_left 1 i.val) }
   exact (Fintype.card_congr f).trans (Fintype.card_fin _)
 
-private theorem physical_restrict_injective
+/-- Removing the virtual origin loses no rank on a supported
+row subspace of an anchored image. -/
+theorem physical_restrict_injective
     {C A : Submodule K Stage} (inC : A ≤ C) (inside : A ≤ rowPrefix K n c)
     (anchor : ¬ rowPrefix K n 1 ≤ C) :
     Set.InjOn (LinearMap.funLeft K K (Subtype.val : PhysicalPrefix n c → Fin n)) A := by
@@ -107,7 +109,9 @@ private theorem mulVec_extend_sum {ι J : Type*} [Fintype ι] [Fintype J]
       rw [Finset.sum_map]
       exact Finset.sum_congr rfl (fun j _ => by simp only [F,f.injective.extend_apply])
 
-private theorem physical_row_local
+/-- A supported triangular primitive row restricts to the literal
+physical square submatrix, with no virtual-row contribution. -/
+theorem physical_row_local
     (M : Matrix (Fin n) (Fin n) K) (tri : ∀ i j, i.val < j.val → M i j = 0)
     {c : ℕ} (v : Stage) (hv : v ∈ rowPrefix K n c) :
     let I := PhysicalPrefix n c

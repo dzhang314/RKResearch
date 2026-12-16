@@ -179,6 +179,17 @@ private theorem seed_nonzero_at_origin (P : ResidualBand K d g)
   rw [form]
   exact C.smul_mem _ ec
 
+/-- At a positive cut the supported actual primitive source is
+exactly the physical error annihilator, with a unique virtual lift. -/
+theorem ResidualBand.anchored_prefix_source_duality (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0) (start : 0<c) :
+    let R := LinearMap.funLeft K K (Subtype.val : PhysicalPrefix (d+1) c → Fin (d+1))
+    let U := rowPrefix K (d+1) c ⊓ annih P.primitiveSpace
+    U.map R = annih (prefixErrors P.W c) ∧ Function.Injective (R.domRestrict U) :=
+  physicalPrefix_annihilator_restriction P.W (P.basisMatrix.col 0) (Nat.succ_pos d) start
+    origin (seed_nonzero_at_origin P origin top tri)
+
 /-- The paid prefix primitive rank plus the visible error rank is
 exactly the number of physical rows. No full-error detection is
 assumed, so this applies on the earlier plateau. -/
@@ -192,8 +203,7 @@ theorem ResidualBand.anchored_prefix_error_width (P : ResidualBand K d g)
   let R := LinearMap.funLeft K K (Subtype.val : PhysicalPrefix (d+1) c → Fin (d+1))
   let U := rowPrefix K (d+1) c ⊓ annih P.primitiveSpace
   obtain ⟨eq,inj⟩ : U.map R=annih (prefixErrors P.W c) ∧ Function.Injective (R.domRestrict U) :=
-    physicalPrefix_annihilator_restriction P.W (P.basisMatrix.col 0) (Nat.succ_pos d) start
-      origin (seed_nonzero_at_origin P origin top tri)
+    P.anchored_prefix_source_duality origin top tri start
   have h := LinearMap.finrank_range_of_inj inj
   rw [LinearMap.range_domRestrict,eq] at h
   have hRank := (P.anchored_rows (e := 0) tri origin top).rank c

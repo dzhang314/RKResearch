@@ -380,8 +380,73 @@ def first_one_regular():
           "with strict third cuts on all finite candidate roots.",flush=True)
 
 
+
+def second_zero_response():
+    # Q at the actual second clock; both old c and first live y are roots.
+    def Q(z):
+        return [z*z*(z-6),-6*z*(z-5),6*(z-4)]
+    def values(z):
+        return [peval(R,z)for R in model]
+    def norm(A,B):
+        m,n=len(A)-1,len(B)-1
+        rows=[([zero]*j+C+[zero]*(nbr-1-j))for C,nbr in ((A,n),(B,m))
+              for j in range(nbr)]
+        return det(rows)
+    def proj(z,missing):
+        C,B,A=Q(z)
+        R=values(z)
+        if missing:
+            return norm([C,B,A],R)
+        # Cubic (R_T(X)-R_T(z))/(X-z), with quadratic T-coefficients.
+        d=[ [sum(R[j]*z**(j-k-1)for j in range(k+1,5))for R in model]
+            for k in range(4)]
+        u=add(scale(d[0],A*A),scale(d[2],-A*C),scale(d[3],B*C))
+        v=add(scale(d[1],A*A),scale(d[2],-A*B),scale(d[3],B*B-A*C))
+        H=scale(add(scale(mul(u,u),A),scale(mul(u,v),-B),scale(mul(v,v),C)),one/(A*A))
+        return norm(R,H)
+    # Bounded roots in T at z-infinity for the second projection.
+    sep(model[2][4])
+    for missing,n,floor in ((True,14,-3),(False,30,-6)):
+        points=[one*j/2 for j in range(-n-2,n+3)if j!=8][:n+1]
+        P=interp(lambda z:proj(z,missing),points)
+        boxes=cover(P,88)
+        assert len(boxes)==14
+        cuts=[]
+        for z in boxes:
+            sep(z)
+            sep(z-4)
+            sep(peval([j*P[j]for j in range(1,n+1)],z))
+            cs=roots(Q(z))
+            assert len(cs)==2
+            sep(cs[0]-cs[1])
+            ts=[None]if missing else roots(values(z))
+            if not missing:
+                assert len(ts)==2
+                sep(ts[1]-ts[0])
+            for c,y in (cs,cs[::-1]):
+                for t in ts:
+                    T=c if missing else t
+                    if not peval(RT(T),z if missing else c).contains0():
+                        continue
+                    for e in (c,y,z,T,c-one,y-one,z-one,T-one,c-y,z-y,z-c):
+                        sep(e)
+                    if not missing:
+                        sep(T-c)
+                    k=-(y*(z-1)-(z*z/2-z))/sep(z*z/2-z-c*(z-1))
+                    sep(k)
+                    a=old_a(c,y,k)
+                    cuts.append(known_cut(c,z,y,a,T,missing,k,zero))
+        assert len(cuts)==14 and min(cuts)>pow2(floor)
+        print("Zero second response:", "T=c" if missing else "T!=c",
+              "degree/boxes/cuts", n,len(boxes),len(cuts),"floor",floor,flush=True)
+
+
 if __name__=="__main__":
     assert __debug__
+    from sys import argv
+    if argv[1:]==["--zero-second-response"]:
+        second_zero_response()
+        raise SystemExit
     cuts=[missing_third(),*missing_zero(),*first_zero(),*terminal_one(),first_one_zero_response()]
     first_one_regular()
     counts=[len(A)for A in cuts]

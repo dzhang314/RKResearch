@@ -510,7 +510,7 @@ Run [the exactly-one-missing old-second replay](sdirk16-weak-mean-one-missing-ol
 | Literal terminal \(T=1\) | four exact old root boxes, 32 regular early lifts and 64 actual third cuts; 8/12 zero-first/zero-second-mean cuts |
 | First live \(y=1\) | 9 zero-second-mean cuts; full old degrees 34/62 with regular residue fields \(2,7,13\) and \(1,1,4,7,33\) |
 
-These anchors may overlap. They leave nonzero \(c\) in slots 4–6, \(y\notin\{0,1\}\), and \(T\ne1\). The numerical \(c^2-4c+2=0\) subcase is already covered by the fixed-missing-clock proof. Neither \(\kappa_z=0\) nor a rank drop of the recovered old source is excluded generically.
+These anchors may overlap. They leave nonzero \(c\) in slots 4–6, \(y\notin\{0,1\}\), and \(T\ne1\). The numerical \(c^2-4c+2=0\) subcase is already covered by the fixed-missing-clock proof. The remaining cases are narrowed by the source and second-response results below.
 
 ### The actual old-source recovery
 
@@ -597,6 +597,101 @@ For \(T\ne c\), first take the padded \(z\)-resultant, then the padded \(T\)-res
 The norms attain the two caps with respective sealed residues \(361,143\). The first Cramer comparator \(p_0(1,c,z)\) has old degree two. Remove only the exact forbidden factors above. The regular residue fields have degrees \(2,7,13\) or \(1,1,4,7,33\). All required leading coefficients are units. In the first case the \(z\)-gcd is linear. In the second case the known monic \(P_5(z)\) and \(R_T(c)\) give a ten-dimensional product quotient, and the ideal of \(F_{\rm n}\) has rank nine. Normalizing the annihilator at the constant monomial recovers the single **common** \((z,T)\) residue, not two potentially incompatible separate projections. Both Cramer scales and the source recovery divisor in (1) are units on all eight fields. If \(T=c\), the scalar/terminal-own two-row system gives the unknown monic quadratic, with no real-root assumption: (2) at \(a\) separates and the normalized numerator of (2) has gcd one with that quadratic for either possible other actual third. If \(T\ne c\), the scalar completion gives both third outside candidates and each cut separates.
 
 Run [the anchored old-third replay](sdirk16-weak-mean-one-missing-old-third-anchored.py) with assertions enabled. The fixed-old-second projector supplies its optional physical completion and enclosure depth; its default invocation and outputs are unchanged. These exact arithmetic tests do not close the residual generic slots or change the unrestricted real stage interval.
+
+## Single missing third old defect: source pivot and paid chronological reductions
+
+Keep the guarded fixed-head chart and \(c=b\) as in the preceding section. Here \(c,y\ne0,\ y\ne1\), and \(c,y,z\) are distinct. The actual source pivot is nonzero away from the already excluded numerical \(c^2-4c+2=0\) case. The second mean \(\kappa_z\) cannot vanish. For the remaining early frames the actual third clock outside \(c,y,z\) has a nonzero quadratic gate, and when \(c\) is actually fourth, the third clock is determined by two homogeneous affine rows. The latter are necessary reductions only; they do not exclude the remaining regular arrangements.
+
+### The source recovery divisor cannot vanish
+
+Use \(J K(X)=\int_0^X K(t)\,dt\), \(\mu_x(K)=JK(x)-K(x)\), and \(k=\kappa_y\). Let \(U(K)=\mu_y(K)-kJK(c)\), \(u=U(X-c)\), \(v=U((X-c)(X-1))\). A rank drop \(u=v=0\) gives
+\[
+3v+(3-c)u=(y-c)[y^2-(c+3)y+c]=0.
+\]
+Thus \(c=y(y-3)/(y-1)\) and \(k=(y-4)(y-1)^2/[y(y-3)^2]\). The physical guards make \(y, y-1,y-3,y-4\) nonzero. Put \(Q=(X-y)(X-c)\), \(m=\mu_c(Q)=y^4(y-3)^2/[3(y-1)^3]\), \(L(c)=1,L(y)=k\) with \(L\) affine. Since \(Q\) belongs to the span of the two source polynomials, \(\mu_y(Q)=k\mu_c(Q)\). The actual second comparison (3) on \(Q\) then gives \(\kappa_z=\mu_z(Q)/m\) without any nonzero-second assumption.
+
+Take \(K=XQ+3m L/4\), whose actual first mean is zero as well. Substituting the displayed \(c,k\) gives the exact identities
+\[
+\frac{(X-c)\mu_y(K)/k-(X-y)\mu_c(K)}{(y-c)m}
+    =\frac{6X+y+c-6}{8},\qquad
+\mu_X(K)-\frac{6X+y+c-6}{8}\mu_X(Q)=-\frac34(X-y)(X-c).
+\]
+These follow by expanding the affine polynomial on the left of the first identity, then using \(y^2-(c+3)y+c=0\) and the displayed \(m\) in the second. In particular, after the quartic and cubic terms cancel the residual has the two specified roots and quadratic coefficient \(-3/4\). At \(X=z\), the strict tap in (3) is zero on this input and its other terms force the residual to vanish. Distinctness contradicts this. This proves \(u,v\) cannot vanish together.
+
+The anchored actual old-source equation \(U(P_g)=0\) implies \(v=0\Rightarrow u=0\). Therefore \(v\ne0\). With \(L_*=(1-c)v-u\), \(N_*=(2-3c)v-cu\), that same equation and the physical old \(g_a\) give \(a L_*=N_*\). If \(L_*=0\), then \(N_*=(c^2-4c+2)v\), so this is precisely the previously excluded numerical missing-clock case. Thus the Cramer recovery \(a=N_*/L_*\) is valid throughout the residual scope.
+
+### Zero response at the actual second clock
+
+If \(\kappa_z=0\), (3) makes \(\mu_z\) a multiple of \(\operatorname{ev}_y-k\operatorname{ev}_c\). It vanishes on \((X-y)(X-c)\) and its first mark. As \(yc\ne0\), \(z=0\) is impossible. If \(U_2=y+c,\ V_2=yc\), the two equalities give
+\[
+V_2=\frac{2U_2z-z^2}{6},\qquad U_2(z-4)=z(z-5).
+\]
+The second identity excludes \(z=4\). Thus \(y,c\) are the two distinct roots of the quadratic
+\[
+Q_z(X)=6(z-4)X^2-6z(z-5)X+z^2(z-6).
+\]
+Its discriminant is \(12z^2[(z-5)^2+2]\). The coefficients of \(\operatorname{ev}_y,\operatorname{ev}_c\) in \(\mu_z\) are determined on \(1,X\); their ratio gives
+\[
+k=-\frac{y(z-1)-(z^2/2-z)}{z^2/2-z-c(z-1)}.
+\]
+The divisor is the \(\operatorname{ev}_y\) coefficient times \(y-c\); the coefficient is the actual strict tap and cannot vanish since \(\mu_z\ne0\).
+
+For either terminal \(T\), the true unit mean vanishes at \(z\) where both corrections vanish, so \(R_T(z)=0\). If \(T=c\) project by the padded \(X\)-resultant of \(Q_z(X)\) and \(R_X(z)\), where \(R_X(z)\) is quadratic in the terminal parameter \(X\). If \(T\ne c\) also \(R_T(c)=0\). Put
+\[
+D_T(X;z)=\frac{R_T(X)-R_T(z)}{X-z},\quad
+H(z,T)=\operatorname{Res}_{X,[2,3]}(Q_z,D_T),\quad
+N(z)=\operatorname{Res}_{T,[2,4]}(R_T(z),H(z,T)).
+\]
+Because \(z\ne c\), the divided terminal row keeps all physical roots. Both determinants are padded with the displayed degrees, so specialization cannot delete any actual common finite root even when leading coefficients drop.
+
+The first old projection has degree at most **14**: the two \(Q_z\)-roots are \(O(z)\) at infinity, each \(R_X(z)\) at a root is \(O(z^6)\), and the leading \(Q_z\) contributes its square, of degree two. In the second, \([T^2X^4]R_T(X)\ne0\) by the sealed-model test. The two roots in \(T\) of \(R_T(z)\) stay bounded at infinity; on these roots \([X^4]R_T(X)=O(z^{-1})\). Both \(Q_z\)-roots divided by \(z\) tend to \((1\pm1/\sqrt3)/2\), neither one. Thus each \(D_T\) evaluation is \(O(z^2)\), including its true \(X-z\) divisor, giving \(H=O(z^7)\) there. The two evaluations and the fourth power of \([T^2]R_T(z)\) give the bound **30**. These arguments apply with multiplicities over the complex field, and hence bound the polynomial degrees. The code evaluates the inner norm via exact pseudo-reduction by the nonzero sampled \(6(z-4)\), avoiding any division in the determinant's physical retention argument.
+
+The exact old projections attain degrees 14 and 30. Their outward real covers have 14 boxes each. Both possible labelings of the two \(Q_z\) roots are tested, including both roots of the terminal quadratic in the nonmatching case. All participating leading coefficients and distinctness guards separate in their actual lifts. The 14 own-terminal and 14 nonmatching candidate triples are lifted by \(a=N_*/L_*\) and scalar completion on the five distinct clocks \(y,z,c,1,a\). For \(T=c\) reject the true own equation \((D_c-\pi(c))R_c(c)-B'_6(c)=0\). For \(T\ne c\) reject \(T\) from every one of the six reconstructed clock positions. These are the same anchored completion checks, with strict floors \(2^{-3}\) and \(2^{-6}\). Run the same [anchored replay](sdirk16-weak-mean-one-missing-old-third-anchored.py) with `--zero-second-response`. Its default is unchanged.
+
+### Nonzero quadratic for the actual third clock
+
+By the paid transport (2) its true row, after subtracting the unit diagonal, is \([(S-I)F(K)]_x=\mu_x(K)-\kappa_x h_K(x)\); the first row fixes the observer used below.
+
+Define \(Q=(X-c)(X-y)(X-z)\) and the unique quadratic-or-lower \(P\) with \(P(c)=1,\ P(y)=\kappa_y,\ P(z)=\kappa_z\). The two inputs \(Q,P\) are a basis of the cubic model kernel of the first two genuine means; the kernel dimension is two because evaluation at \(y,z,c\) is independent. For each \(K\) the first row fixes the affine observer
+\[
+h_K(X)=\mu_c(K)+(X-c)\frac{\mu_y(K)/\kappa_y-\mu_c(K)}{y-c}.
+\]
+Set \(h_0=h_Q,\ h_1=h_P\). At \(y,z\), \((S-I)F(Q)\) and \((S-I)F(P)\) vanish by chronology. At \(c\) use \(h_K(c)=\mu_c(K)\). Thus the following are exact polynomial divisions:
+\[
+\mu Q-h_0P=QC,\qquad \mu P-h_1P=QB,\qquad
+C=X/4+\nu,\quad B\text{ constant}.
+\]
+Writing \(\sigma=c+y+z\), \(p_2=[X^2]P\), and \(\alpha_i=[X]h_i\), the coefficients are \(\nu=-1-\sigma/12-p_2\alpha_0\) and \(B=p_2(1/3-\alpha_1)\).
+At the actual third row the first two inputs vanish, hence
+\[
+ C(w)+I h_0(w)=B+I h_1(w)=0,\quad
+ I=(P(w)-\kappa_w)/Q(w).
+\]
+Since \(Q(w)\ne0\), this gives \(W=C h_1-B h_0=0\) at \(w\), including any zero row without a division by \(h_0(w),h_1(w)\).
+
+To see \(W\not\equiv0\), first \(h_0\ne0\): otherwise \(JQ\) has distinct double roots \(y,c\) and root \(0\), impossible for its degree four. If \(W\equiv0\), then \(\mu Q\,h_1=\mu P\,h_0\). As \(\mu Q\) has degree four, \(\mu P\) is nonzero of degree at most three, and \(h_0,h_1\) are affine, this forces \(h_1\) a nonzero constant, \(h_0\) of degree one, and \(P\) of degree two. Write \(\mu Q=L\mu P\) with nonconstant affine \(L\). The characteristic-zero factorial functional \(\Phi(X^j)=j!\) satisfies
+\[
+\Phi(\mu K)=0,\quad \Phi(X\mu K)=\Phi(K),\quad
+\Phi(X^2\mu K)=2\Phi(XK)+2\Phi(K).
+\]
+Apply the first two identities to \(\mu Q=L\mu P\) to get \(\Phi(P)=0\). Constancy of \(h_1\) also gives \(JP-(1+h_1)P=BQ\) where \(B=p_2/3\ne0\). Applying \(\Phi\) gives \(\Phi(Q)=0\). Now apply \(\Phi(X\,\cdot)\) to \(\mu Q=L\mu P\), obtaining \(\Phi(XP)=0\). The two factorial moments force \(P\) proportional to \(V=X^2-4X+2\). The relation for \(JP\) and the affine divisibility of \(\mu Q\) would force \(\mu(JV)\) to be an affine multiple of \(\mu V\). But \(\mu(JV)(0)=0,\ \mu V(0)=-2\); the constant multiplier is zero. Leading coefficients force the multiplier \(X/4\), and the \(X^3\)-coefficients disagree, respectively \(-1,-3/4\). This proves the nonidentity without sampling or the sealed moments.
+
+### Actual missing label fourth: a homogeneous rational third clock
+
+In the same physical chart, assume \(c\) is the **actual fourth** live clock. At the actual third \(w\) the cubic \(P-IQ\) has zero means at all preceding live sites, including \(w\). Its fourth comparison at \(c\) gives \((1-\kappa_c)(\mu_c(P)-I\mu_c(Q))=0\). Because the physical old-label share pays \(1-\kappa_c\ne0\), write \(m_i=h_i(c)\), so \(m_0 I=m_1\).
+
+If \(m_0=0\), then \(m_1=0\). In this case \(\mu_c\) annihilates the entire two-dimensional cubic kernel \(\langle Q,P\rangle\). Consequently it factors through the two genuine evaluations \(F(K)_y,F(K)_z\). Equivalently, \(J_c\) has a cubic-exact quadrature on \(y,z,c\) with \(\kappa_y W_y+\kappa_z W_z+W_c=1\). These are exactly the old pure missing-third calibrations (not their chronology), together with the same actual first-two equation. The audited anchored early provider covers them by its four boxes. Recover the literal old \(a\) by the same old-source equation and complete the sixth clock. At the actual third \(w\in\{1,a,\text{sixth completed label}\}\), the input \(Q\) kills the first two genuine means, so the actual comparison is the same as the 12 anchored cuts, which also covered those same next-outside choices when \(c\) was third. That calculation only used the extra fact \(F(Q)_c=0\) for that chronology. Thus the true fourth orientation has no \(m_0=0\) branch, with no new arithmetic.
+
+In the remaining case \(m_0\ne0\), the actual third is on the two homogeneous affine rows
+\[
+ m_0 C(w)+m_1h_0(w)=0,\qquad m_0 B+m_1h_1(w)=0.
+\]
+They cannot both be zero polynomials: eliminating \(m_1\) would force \(W\equiv0\). If they have a common finite root then at least one has a nonzero slope, so the actual third clock is a single rational function in the early-frame scalars. In coordinates \(w-c\), the slope/intercept rows are
+\[
+(m_0/4+m_1\alpha_0,\ m_0(C(c)+m_1)),\qquad
+(m_1\alpha_1,\ m_0B+m_1^2).
+\]
+Their two-by-two determinant is a necessary scalar equation involving only \(c,y,z,\kappa_y,\kappa_z\), with no unknown third tap and no clock-root choice. Here \(T\ne c\) automatically. The terminal model consequently gives \(R_T(c)=0\), and, on off-terminal clocks other than \(c\), the quotient \(R_T(X)/(X-c)\) is a **nonzero** common multiple of their \(\kappa_x\): its correction coefficient cannot vanish since otherwise the degree-four nonzero \(R_T\) would vanish at all five off-terminal sites. This allows a further comparison on the uniquely recovered third clock without dividing by its response. In the particular physical chronology \(y,z,w\notin\{1,a,c\}\) and \(T\ne1\), the last two clocks are exactly \(1,a\) and the terminal is \(T=a\); plug this literal \(T\) into the same shared equations.
 
 ### Scope ledger for the causal six-group head
 

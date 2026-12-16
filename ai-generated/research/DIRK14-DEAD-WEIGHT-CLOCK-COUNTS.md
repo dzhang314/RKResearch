@@ -8696,15 +8696,17 @@ forward seventh pures vanishing on the live rows. Use \((m,e)\)
 for the number of dead numerical labels and the number shared
 with the seven nonterminal live labels, as in the
 [shared-clock chronology](DIRK14-GENERIC-SHARED-CLOCK-CHRONOLOGY.md#2-chronology-forced-by-shared-labels).
-In the chart \(m=5,e=4\) **without a dead numerical zero**,
-write \(\lambda\) for the sole exterior dead label. The first
-proper live row can only be physical nine or ten and the second
-at most twelve without being consecutive (§§17.2, 17.7).
-Thus the remaining placements are (9,11), (9,12), (10,12), among
-the finite first-eleven exceptions of §17.3.
-A dead numerical unit is not the literal live terminal;
-its specialization is excluded in §§17.4–6. The finite
-candidates are not asserted feasible, and this is not a new
+**The chart \(m=5,e=4\) is empty.** A dead numerical zero would
+share \(y=1\) with the literal forward origin, the last nonzero
+reflected live row. All four shared labels occur among the first
+four reflected nonzero live rows by the [actual shared-clock bound](DIRK14-CLOCK-SEED-RANK-AND-ACTUAL-SHARED-TUPLES.md#the-actual-fourth-shared-receiver-in-the-twelve-dead-dirk14-mask),
+so no dead numerical zero is possible in this chart.
+Write \(\lambda\) for the sole exterior dead label.
+Sections 17.2–7 reduce to the first two proper live positions
+\((9,11),(9,12),(10,12)\); §17.8 excludes them all by the
+reverse raw rank and the forward late pure spaces.
+A dead numerical unit is not the literal live terminal; its
+specialization is also treated in §§17.4–6. This is not a new
 unrestricted stage bound.
 
 ### 17.1. Actual exterior columns and physical availability
@@ -9818,12 +9820,11 @@ Thus the remaining placements are \((9,11),(9,12),(10,12)\),
 among the finite first-eleven exceptions. No existence
 or exclusion of the remaining placements is asserted.
 
-### 17.8. The remaining reverse cubic pools are zero
+### 17.8. The exterior mask is excluded
 
-For each remaining placement \((i_a,i_b)=(9,11),(9,12),(10,12)\)
-in this exact chart, the actual reverse cubic pools are zero.
-The common cut is a rank bound on the true global seventh space,
-not a zero-pool exclusion.
+The cut below rules out any \(i_b\le12\) in this exact chart,
+using the global actual sixth and seventh ranks. Together with
+the \(i_b\ge13\) exclusions in §17.7 this exhausts the chart.
 
 **The paid raw rank.** Use the actual reverse setup \(r,s,S,\xi,Y,N,g\) of §17.4:
 the strict \(r\)-prefix has four proper **seeded** labels \(S\),
@@ -9896,50 +9897,87 @@ Use the monic split-root lift of §13: no sampled exterior value or
 reduction of \(\xi\) is needed.
 
 
-**From rank to zero pools.** Let \(d=\Delta X^2\). There cannot
-be three distinct raw clocks
-with actual nonzero cubic, since the genuine \(d,Yd,Y^2d\)
-would have rank three on the raw sites in \(\mathcal K\).
-Suppose now that the \(\beta\)-weighted cubic pools are not
-all zero. The three paid \(\beta Y^j d,\ j\le2\), force at
-least four distinct nonzero cubic clock pools.
+**The forward late cut.** In forward notation let \(a,b\) be the
+first two proper live clocks at \(i_a,i_b\).
+Let \(J_b\) be the \(n=15-i_b\) dead positions strictly after
+\(i_b\), and \(k=\operatorname{rank}(\mathcal K|_{J_b})\le2\).
+The exact seam and the nonzero seventh at \(i_b\) give
+\[
+ \mathcal K^\perp
+   =E_6^+\oplus\mathbb R e_{20}\oplus\mathbb R e_{i_b}.
+\]
+For \(v\in E_6^+\) supported at or after \(i_b\), pairing with
+the raw-zero \(\mathcal K_0\) makes \(v\) zero at all four
+proper live positions after \(i_b\). Conversely a \(J_b\)-supported
+annihilator of \(\mathcal K\) lifts uniquely by the two axes to
+such a \(v\). Its scalar model is a multiple of
+\(X(X-a)P_{S_+}(X)\), where \(S_+\) is the four proper forward
+clocks other than \(a,b\): it has zero reads at \(0,a,S_+\),
+and forward live reads reveal the scalar model. Causality gives
+\(Av(a)=0\), so \(Jp(a)=0\) on its model, impossible for a
+nonzero such multiple: \(J(X(X-a)P_{S_+})(a)=-J^2(XP_{S_+})(a)\ne0\)
+by the above \(I(r)\) guard on the reflected ordered proper tuple.
+Consequently all the lifts are pure, supported on \(J_b\) alone:
+\[
+ \dim(F_6^+\cap\mathbb R^{J_b})=n-k,\qquad
+ \dim(F_6^+|_{\le i_b})=5-n+k.
+\]
 
-If a proper raw is active, \(d\mathcal P_3(Y)\) has rank four
-already before \(r\) by those nonzero clock pools. \(\Phi\)
-is independent of it by that active raw and its seeded mate:
-the raw kills the cyclic coefficient there, but the seed reads
-\(-q(x)\ne0\) by the same proper-clock guard of §17.5.
-These fill the true global sixth. Thus every cubic-zero raw is
-actually sixth-clean.
+**No plateau on the paid forward crop.** The same-clock quotient
+argument in [the early word gains](DIRK-EARLY-GAINS.md#what-a-single-gain-would-imply)
+applies to a true leading crop. If its \(F_j,F_{j+1}\) reads
+are the same space \(W\), it is invariant under both advances.
+Use a same-clock echelon basis of \(W\) pivoted at the earliest
+rows. Subtract the pivot contributions and drop those rows:
+the quotient map \(R\) is causal, \(RC=\widehat C R\) and
+\(\ker R=W\). Zero insertion \(S\) has \(RS=I\). The quotient has the
+lower-triangular primitive \(RAS\), and \(RA=(RAS)R\).
+For \(j\ge3\) the quotient has all three primitive identities
+through input \(X^2\) because \(\Delta 1,\Delta X,\Delta X^2\)
+are in \(W\). If \(\beta W=0\) but \(\beta Cg\ne0\), then
+\(RCg\ne0\); at the first nonzero clock with nonzero quotient
+seed, the degree-one and degree-two identities force the
+diagonal both \(c/2\) and \(c/3\). Thus this plateau is impossible.
 
-If no proper raw is active, an exterior raw must be active:
-otherwise the aligned fourth trace of §17.5, using the genuine
-\(\mathfrak w d,\mathfrak w Yd\) and \(\beta d,\beta Yd\), would kill
-the entire proper cubic profile. The true fourth \((Y-\xi)d\)
-is now raw-zero with nonzero proper profile proportional to
-\(V_r\) by the same aligned trace. Its clock shifts and actual
-corrected primitive pay four independent raw-zero sixth reads
-\(V_r,XV_r,X^2V_r,JV_r\) by the §17.5 scalar check (its proof
-uses only \(0,S,r\)). The raw image of the true sixth is at
-most the line of the raw cubic, so again each cubic-zero raw
-is actually sixth-clean.
+On the crop through \(i_b\), the actual \(\beta=e_{i_a}^{\mathsf T}A\)
+kills \(F_6^+\) by live seventh cleanliness, and
+\(\beta C\mathbf 1=a^2/2\ne0\). The first two original nonzero
+clocks \(u,v\) are distinct, at physical two and three. If the
+cubic at \(v\) is nonzero, \(d^+,Cd^+\) already give rank two
+in the fourth; otherwise \(A_{32}\ne0\) by the degree-one moment
+and the cubic, so \(Ad^+\) gives the second direction.
+Two strict advances therefore give cropped sixth rank at least
+four. With \(k\le2\) the late rank identity excludes \(n\ge4\).
+If \(i_b\le12\) we must have \(n=3,k=2\) and a nonzero
+one-dimensional forward sixth supported on \(J_b\).
 
-At each raw clock keep the earliest nonzero cube and clear
-later cubes by causal same-clock subtraction of that row.
-The full word similarity commutes with \(Y\), preserves zero
-seeds in the two raw positions and the numerical pools, and
-transports the genuine sixth and full \(E_{11}^-\); no rooted
-square is imposed after transport. With at most two distinct
-active raw clocks among three or four physical raws, some raw
-is now sixth-clean. At the earliest clean raw its true scalar
-moments through five kill all taps to prior seeded types
-(there are at most five, all distinct). Its true \(Nd,NYd,NY^2d\)
-then kill its prior raw taps, on distinct active clocks with
-nonzero cubes. The actual diagonal contributes to neither
-test. A zero seed and zero strict row contradict full
-\(E_{11}^-\). Thus the reverse receiver cubes must have zero
-numerical pools. No zero-pool configuration is asserted feasible
-or excluded here.
+**The same line at grades six and seven.** The true reverse
+cubic has some nonzero raw read in \(J_b\): otherwise the aligned
+trace of §17.5, with the paid \(\mathfrak w d,\mathfrak w Yd\)
+and \(\beta d,\beta Yd\), kills the entire proper cubic profile,
+contrary to its first seeded proper read. If \(F_6^-\) had raw
+rank one, that image would be the cubic line, at one clock by
+\(Yd\). Clear the later active raw cubes by causal same-clock
+subtraction, transporting the true word spaces and keeping
+the raw seeds zero. At the earliest resulting sixth-clean raw,
+scalar moments through five kill all prior seeded taps on
+\(0,S\), and \(Nd\) kills the only possible earlier active
+raw tap. Its own diagonal contributes neither seed nor cubic,
+so it has no word read, contradicting full \(E_{11}^-\).
+Therefore \(F_6^-\) has raw rank exactly two.
+
+By \(E_7^+=(F_6^-)^\perp\) and the dead-support purity of §1,
+the forward seventh supported on \(J_b\) also has dimension
+\(3-2=1\). It is the same late line as the sixth. Both \(A,C\)
+advance the sixth to seventh, preserve the cut by causality,
+and the seventh vanishes on live rows. This nonzero line is
+therefore invariant under both advances and is annihilated by
+the output weights. It annihilates every reflected word on the
+output-weight seed, contrary to full \(E_{11}^-\). This finishes the
+\(i_b\le12\) exclusion with no new arithmetic.
+
+The intermediate [zero-pool-only proof](https://github.com/dzhang314/RKResearch/blob/f3bfc62b877c1e86a14fb022c2bc1bcd979e3e99/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#178-the-remaining-reverse-cubic-pools-are-zero)
+remains pinned.
 
 
 ## 18. Six shared proper labels without a dead zero

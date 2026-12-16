@@ -14825,6 +14825,97 @@ and the §18.9 gates via \(\texttt{--physical-nine-closure}\).
 The equal-state and early distinct-label arguments use actual
 coordinates, not a folded tableau.
 
+### 18.26b. The varying old-current pair cannot include one zero cube
+
+Keep the \(\kappa=0,\ M\ne0\) branch of §18.26a with
+strict \(a^2t^2\) and both strict pairs varying. Suppose one
+old \(a\)-cube is zero; call its actual position \(s_0\)
+and the nonzero one's \(s_*\). We exclude this case for
+either diagonal \(\delta\). Two nonzero old \(a\)-cubes
+and the two off-current doubles remain separate.
+
+**Five scalar sevenths.** Put \(f=(C-a)(C-t)d\), a true
+fifth. It and \(Cf\) have degree-six scalar fits \(p_0,p_1\)
+through all ten rows, including the weighted current. At
+\(B=S\setminus\{a,t\}\) the cubes are
+\(h_x=M(x)/[\omega_xP'(x)]\). The five paid scalar seventh
+profiles are \(f,Xf,X^2f,Jp_0,Jp_1\), the last two by
+compensating the actual primitives of the matched fits.
+If independent on \(D=S\setminus\{a\}\), they would fill
+the seventh with \(d,Cd\), all constant on the nine
+physical \((c,d)\) states. The sixth already spans those
+nine state functions by cardinals and \(d,Cd\), giving
+the forbidden causal plateau. The determinant \(G(M)\)
+therefore vanishes. This is the §18.17 quintic with
+\(\psi=t\). Its checked leader and root values exclude
+\(M(a)=0\) and all other proper roots.
+
+If all sixths agreed at \(s_0\) and current, the physical
+contrast \(v=e_{s_0}^{\mathsf T}-e_{10}^{\mathsf T}\)
+would kill \(E_6^+\). Then \(vA\) has scalar pools
+\(\rho/H'\); its \(f\)-test gives \(\rho[X^6]p_0=0\).
+If the leader vanishes, §18.11's same signed-fit proof
+uses this degree-five fit, not a nonzero \(\kappa\):
+the unchanged \(Jp_0(t),R(a)\) guards fill the seventh
+with state-constant reads, again a plateau. Otherwise
+\(\rho=0\), and the two \(d,Cd\) tests on \(vA\) separate
+its two varying blocks. It is then supported on the
+equal-state pair with sum zero, hence on \(v\). This
+right-\(A,C\)-invariant seed annihilator is impossible.
+
+**The unaligned sixth.** The square is consequently
+dependent, \(d^2=dQ_3(C)\), since an independent square
+would fill the sixth by the state-constant
+\(d\mathcal P_3,d^2\). The unequal \(t\)-pair also has
+one zero cube. If the fifth were \(d\mathcal P_3\),
+its advance would give the state-constant \(d\mathcal P_4\).
+If a true fifth \(z\) lies outside \(d\mathcal P_3\), it
+completes \(F_6^+\), so \(z_{s_0}\ne0\). Its clock advance
+has \((C-\lambda)z=dR_3\). At \(s_0\) it gives
+\(\lambda=a\), and at \(s_*\) it gives \(R_3(a)=0\).
+Subtract the paid \(d[R_3/(X-a)](C)\) to obtain a true
+fifth \(e\) supported at \(a\), with \(e_{s_0}\ne0\).
+
+The true \(\mathfrak w(C-t)d\) test kills the raw
+\(\mathfrak w\)-tap at \(s_*\). Its tap at \(s_0\) is
+therefore \(-\delta^2\), so \(\mathfrak w e=0\) earns
+\(\delta=0\). The two actual old \(\beta\)-taps at \(a\)
+now sum to \(\omega_a\ne0\), and the old reads of \(e\)
+span their mean-zero line. Use the §18.9 fits for
+\(q_j=(X-t)X^j,\ j=0,1\), with mean cube
+\(M(a)/[\omega_aP'(a)]\) at \(a\). Correct their two
+strict old-\(a\) mismatches by genuine multiples of \(e\).
+The standard top-zero combination gives
+\(V\in E_5^+\) zero strictly and \(AV=0\) through ten
+by the zero actual diagonal. In \(AV=Jp+d r_3+\nu e\)
+the current, old silent \(a\), and old active \(a\) give
+\(Jp(a)=\nu=r_3(a)=0\). The silent and active \(t\)
+give \(W_*=Jp(t)=r_3(t)=0\). The two cleared cofactors
+give \(U_0=U=0\), excluded by §18.9's existing quadratic
+check. No raw old tap is divided.
+
+**The cyclic model.** It remains \(F_5^+=d\mathcal P_2\),
+\(F_4^+=d\mathcal P_1\). The four active \(B\) values fix
+the actual cubic \(Q_3\) by interpolation: every nonzero
+cube equals it at its clock. The first three distinct
+proper rows are active by the fifth-clean short hull.
+Any earlier equal-clock inputs have the same nonzero
+cube, so they use their summed actual taps in the
+§18.9 first-three \(R_0\) test, with the current diagonal
+included. This makes \(R_0\) a cubic in the two coefficients
+of \(M\), since \(Q_3\) is affine in the slope
+\(m\) after \(M(a)=1\).
+
+Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+flag \(\texttt{--physical-ten-zero-adjoint-a-split-one-zero}\).
+At split 100279 the 30 quintic leaders and proper-root
+guards have products \(81980,10444\). The padded resultant
+of \(G,R_0\) has unit products \([94175,52018,77668]\)
+over \([720,2160,720]\) ordered first-three roles, grouped
+by membership of \(a,t\). The monic \(G\)-quotient lifts the
+check without an actual leading-degree assumption on \(R_0\).
+Only the cyclic \(R_0\) consumer is new; prior flags are unchanged.
+
 ### 18.27. A silent old current cannot have two active off-current doubles
 
 **Scope.** Keep the width-twenty real ordinary DIRK14 six-proper, twelve-dead, live-literal-origin chart of §18. The first proper weighted row is \(a\) at physical ten; its only strict old \(a\)-copy is cubic-silent. The other two strict excesses are at distinct proper labels \(t,u\ne a\), and both true cubic blocks are active. Assume the actual cubic cofactor \(M\equiv0\). This exact inventory is impossible, for all \(\kappa\) and actual current diagonals \(\delta\). No single-active inventory, additional old \(a\)-copy, or unrestricted stage bound is claimed.

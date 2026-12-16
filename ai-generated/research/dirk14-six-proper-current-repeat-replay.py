@@ -3250,6 +3250,54 @@ if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
     check_physical_ten_both_six_closure()
 
 
+if '--physical-ten-zero-adjoint-a-split-one-zero' in __import__('sys').argv[1:]:
+    def check_zero_adjoint_a_split_one_zero():
+        p,S=100279,[26138,39768,49844,50436,60512,74142]
+        I,_,E,L,_,det,res,Pp,_,_,W,_=_physical_thirteen_clock_bank(p,S)
+        actual_four,_,_=_shared_actual_four(p,S,I,E,L)
+        fit=_physical_thirteen_interpolator(p,L)
+        lead=roots=1
+        counts=[0]*3
+        units=[1]*3
+        for a,t in permutations(S,2):
+            B=[x for x in S if x not in (a,t)]
+            D=[x for x in S if x!=a]
+            den={x:I(W[a,x]*Pp[x]) for x in B}
+            values=lambda m:{x:(1+m*(x-a))*den[x]%p for x in B}
+            def scalar_gate(m):
+                vv=values(m)
+                f={x:(x-a)*(x-t)*vv.get(x,0)%p for x in D}
+                js=[{x:sum(f[z]*pow(z,j,p)*W[x,z] for z in B)%p for x in D}
+                    for j in (0,1)]
+                return det([[f[x],x*f[x],x*x*f[x],js[0][x],js[1][x]] for x in D])
+            G=fit([scalar_gate(m) for m in range(6)])
+            assert G[-1] and E(G,17)==scalar_gate(17)
+            lead=lead*G[-1]%p
+            for y in D:
+                v=E(G,-I(y-a))
+                assert v
+                roots=roots*v%p
+            K={(x,z):E(L(B,z),x) for x in S for z in B}
+            def cube_model(m):
+                v=values(m)
+                return {x:sum(v[z]*K[x,z] for z in B)%p for x in S}
+            H=[cube_model(m) for m in range(4)]
+            test=cube_model(17)
+            for U in permutations(S,3):
+                start,_=actual_four(*U,())
+                F=fit([start(v)[-1] for v in H])
+                assert E(F,17)==start(test)[-1]
+                v=res(G,F,det)
+                assert v,(a,t,U)
+                j=len(set(U)&{a,t})
+                counts[j]+=1
+                units[j]=units[j]*v%p
+        assert (lead,roots,counts,units)==(81980,10444,[720,2160,720],[94175,52018,77668])
+        print("zero-adjoint old-a zero/active split, cyclic fixed profiles:",p,lead,roots,counts,units)
+
+    check_zero_adjoint_a_split_one_zero()
+
+
 if '--physical-ten-silent-old-a-two-active' in __import__('sys').argv[1:]:
     def check_silent_two_active(p,S):
         I,H,E,L,J,_,_,Pp,_,_,W,_=_physical_thirteen_clock_bank(p,S)

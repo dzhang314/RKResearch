@@ -5,6 +5,7 @@ from fractions import Fraction as Q
 from pathlib import Path
 from runpy import run_path
 from itertools import permutations
+from math import prod
 from sympy import Poly, symbols
 
 def head_cubic():
@@ -55,6 +56,7 @@ def head_cubic():
 
 x=symbols("X")
 PV=[56,-544,1048,-464,49] # ascending
+SCALAR_PLACE=(1019,(600,933,873,734))
 WC=head_cubic()
 
 def data(p,v,w,z):
@@ -94,7 +96,7 @@ def irreducible(F):
         if n%k==0:
             assert (power(X,p**(n//k))-X).gcd(F).degree()==0
 
-def scalar_moment_det(v,w,z,h,p):
+def _scalar_moment_rows(v,w,z,h,p):
     def mul(A,B):
         y=[0]*(len(A)+len(B)-1)
         for i,a in enumerate(A):
@@ -104,11 +106,27 @@ def scalar_moment_det(v,w,z,h,p):
     m=[sum(c*pow(i+j+1,-1,p)for i,c in enumerate(P))*pow(h,j-3,p)%p for j in range(7)]
     A=[m[j:j+5]for j in range(3)]+[
         [m[i+j+1]*pow(j+1,-1,p)%p for j in range(5)]for i in range(2)]
-    val=0
-    for a in permutations(range(5)):
-        from math import prod
-        val+=(-1)**sum(a[i]>a[j]for i in range(5)for j in range(i+1,5))*prod(A[i][a[i]]for i in range(5))
-    return val%p
+    return m,A
+
+def _det5(A,p):
+    return sum((-1)**sum(a[i]>a[j]for i in range(5)for j in range(i+1,5))
+               *prod(A[i][a[i]]for i in range(5))
+               for a in permutations(range(5)))%p
+
+def scalar_moment_det(v,w,z,h,p):
+    _,A=_scalar_moment_rows(v,w,z,h,p)
+    return _det5(A,p)
+
+def scalar_moment_model(v,w,z,h,p):
+    """Protected moments and the three coefficient lists of R0+T R1+T^2 R2."""
+    m,A=_scalar_moment_rows(v,w,z,h,p)
+    det=_det5(A,p)
+    inv=pow(det,-1,p)
+    targets=((1,0,0,1,0),(0,1,0,0,1),(0,0,1,0,0))
+    basis=[[_det5([[B[i] if k==j else A[i][k] for k in range(5)]
+                   for i in range(5)],p)*inv%p for j in range(5)]
+           for B in targets]
+    return m,basis,det
 
 def main():
     cases=((17,(),0),(19,(3,),1),(29,(1,7),2),(103,(43,60,49),3))
@@ -116,7 +134,7 @@ def main():
         F=data(p,*(roots+(0,)*(3-len(roots))))
         for P,t in zip(F,roots): simple(P,t)
         irreducible(F[stage])
-    p=1019;roots=(600,933,873,734)
+    p,roots=SCALAR_PLACE
     Fs=data(p,*roots[:3])
     residual=[]
     for P,t in zip(Fs,roots):

@@ -21,19 +21,15 @@ def co(f,k,v=0):
 def cf(f,v):
     return [co(f,k,v) for k in range(f.degree(v)+1)] if f else [R.zero]
 def inv(n):return pow(n%p,-1,p)
-# Consume the tracked model basis, and independently validate its exact scalar
-# place against the tracked sealed-field equations. No local head snapshot.
-root=Path(__file__).resolve().parent
-provider=run_path(str(root/"sdirk16-affine-linked-fresh-NB-all-six.py"))
-head=run_path(str(root/"sdirk16-sealed-head-field-check.py"))
-assert provider["p"]==p
-v,w,z,H=provider["HEAD"]
-assert (v,w,z,H)==(600,933,873,734)
-for equation,x in zip(head["data"](p,v,w,z),(v,w,z,H)):
+# Reuse the exact head field, its complete simple place, and the protected
+# moment systems for the normalized literal fresh-terminal model.
+head=run_path(str(Path(__file__).resolve().with_name("sdirk16-sealed-head-field-check.py")))
+head_prime,roots=head["SCALAR_PLACE"]
+assert head_prime==p
+for equation,x in zip(head["data"](p,*roots[:3]),roots):
     head["simple"](equation,x)
-det=head["scalar_moment_det"](v,w,z,H,p)
+mom,model_basis,det=head["scalar_moment_model"](*roots,p)
 assert det==274
-mom,model_basis=provider["scalar_head"]()
 RT=sum(((model_basis[0][j]+T*model_basis[1][j]+T*T*model_basis[2][j])*y**j
         for j in range(5)),R.zero)
 print("Legal",p,"residue, protected moments",mom,"model det",det,flush=True)

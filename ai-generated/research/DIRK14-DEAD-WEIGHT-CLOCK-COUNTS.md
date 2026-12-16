@@ -15084,53 +15084,26 @@ If \(b_*=w_*=0\), the two current-clock pools give \(\delta=\omega_a\) and \(\ka
 
 Suppose at least one old tap \(b_*,w_*\) is nonzero. A fifth zero on \(D\) has zero old \(a\)-read by the actual two row tests. The same first-two passive tests now give rank at least two on \(D\). Write \(U\) for this fifth trace. Its clock shift is in the sixth trace, of dimension at most three because the two true dirty axes are invisible. Also \(U\) is in the hyperplane with all-nonzero normal \(((x-a)\omega_x)_{x\in D}\) by the paid \(\beta(C-a)\) test. A nonzero clock-invariant subspace would contain a coordinate axis; hence \(\dim U=2,\ \dim(U+XU)=3\). Choose \(\psi,X\psi\) spanning \(U\) and lift \(\psi\) to a genuine fifth \(z\). The true sixth \(Cz\) and a fifth lift of \(X\psi\) differ on the prefix only by the two dirty axes: the sixth kernel on \(D\) has exactly that dimension. Thus \(z,Cz\) have genuine fifth prefix lifts and \(C^2z\) a sixth lift. On all six proper passive sites the true fifth/sixth images are exactly \(z\mathcal P_1,z\mathcal P_2\), respectively. Here \(z\) means the actual passive read, with a separate value \(z_a\).
 
-**One set of true chronological reads.**
+The first four proper passive sites in this branch are all distinct and
+seeded. The no-spare case of [the shared four-read test](#1842-the-shared-four-passive-read-test)
+excludes these actual fifth/sixth banks, independently of the taps at
+old \(a\). The earlier aligned rank-one argument is separate.
 
-Take the first three and four **physical proper passive** sites, with respective distinct clock sets \(T\subset U_4\). Put \(K_R=X\prod_{x\in R}(X-x)\). Through the last selected row the hull input lies only on the two dirty axes, where it has a genuine fourth lift. Thus \(JK_T\) on \(T\) is a true fifth and \(JK_{U_4}\) on \(U_4\) a true sixth. On the same \(U_4\), also fit \(z,Xz\) and literal zero by degree-four polynomials \(p_0,p_1\). Their marked inputs match actual fifths after compensating the two dirty coordinates by their fourth lifts. Applying \(A\) and subtracting the genuine discrepancies pays \(Jp_0,Jp_1\) as true sixth reads on \(U_4\). The matching includes the actual current probe column; no prior assumption on the chronology of the passive \(a\)-site is made.
-
-Write \(c_R(x)=JK_R(x)/P_R'(x)\). The exact guards give \(JK_R(x)\ne0\) on both selected hulls, so all selected \(z_x\ne0\). The first equation and the fourth-site equations are
+**Two weight profiles retained for §18.31.** The three paid \(\beta C^jz=0\), \(0\le j\le2\),
+give a weighted numerator \(N/P_S'\), \(\deg N\le2\), on six nonzero
+weight labels. In the \(b_*\kappa\ne0\) chart the paid
+\(\mathfrak w(C-a)z=0\) fixes one coefficient by
 \[
- \sum_{x\in T}c_T(x)\prod_{y\in T\setminus\{x\}}z_y=0,\qquad
- \sum_{x\in U_4}\frac{I_x}{P_{U_4}'(x)}\prod_{y\in U_4\setminus\{x\}}z_y=0,
- \quad I=JK_{U_4},Jp_0,Jp_1.
+ \sum_{x\in D}\frac{(x-a)N(x)}{\omega_x xP_S'(x)^2}=0
 \]
-These are homogeneous of degrees \(2,3,4,4\) in the passive reads. The last two are actual \(J\) of the fitted values, not formal untruncated products.
+with the fixed nonzero constant-term pivot. Thus the \(D\)-profile is
+binary with values \(N(x)/[\omega_xP_S'(x)]\).
+If \(b_*=0\), or if \(\kappa=0,\delta\ne0\) when \(\mathfrak w z=0\)
+forces \(z_a=0\), the five measured moments instead give
+\(z_x=(\lambda+\mu x)/[\omega_xP_D'(x)]\) on \(D\).
+The [prior profile-by-profile proof and receipts](https://github.com/dzhang314/RKResearch/blob/6981e20a0fd137a177d82b52a827a147ce12f72c/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1827-a-silent-old-current-cannot-have-two-active-off-current-doubles)
+and their runner mode remain available.
 
-**Three coefficient charts, with exact divisors.**
-
-The three genuine \(\beta C^j z=0\), \(0\le j\le2\), are paid by the lifts above. On a set of \(n\) distinct passive labels with nonzero row weights their weighted values have numerator of degree at most \(n-4\) over the monic hull derivative.
-
-* **\(b_*\kappa\ne0\).** On six labels, write the weighted values as \(N(x)/P_S'(x)\), \(\deg N\le2\). The true \(\mathfrak w(C-a)z=0\) (the first clock shift has a fifth lift) gives
-\[
- \sum_{x\in D}\frac{(x-a)N(x)}{\omega_x xP_S'(x)^2}=0.
-\]
-The coefficient of the constant term is a checked unit. Thus the measured reads on \(D\) are linear forms \(\ell_x(\lambda,\mu)=N(x)/[\omega_xP_S'(x)]\) in two homogeneous coordinates, leaving the old \(z_a\) free for the chronology test.
-* **\(b_*=0\), or \(\kappa=0,\delta\ne0\).** In the second alternative the proper measured \(\mathfrak w\) taps are zero and the old \(a\)-tap is \(-\delta^2\); hence \(z_a=0\). In either alternative only the five \(D\) terms contribute to the three \(\beta\) moments, giving \(\ell_x=(\lambda+\mu x)/[\omega_x P_D'(x)]\). We may keep \(z_a\) free in the equations, including when it is known zero.
-* **\(\kappa=\delta=0,\ b_*\ne0\).** Now \(b_*=\omega_a\) by the actual \(a\)-clock scalar pool, so every passive weight is known. On all six labels \(z_x=N(x)/[\omega_x P_S'(x)]\), \(\deg N\le2\).
-
-For the first two charts, if \(a\notin U_4\), directly use the four binary forms with \(z_x=\ell_x\). If \(a\in T\), solve the first hull equation for \(z_a\); if \(a=U_4\setminus T\), use the second hull equation instead. Denote the chosen set by \(R\) (\(T\) or \(U_4\)). With
-\[
- Q=\sum_{x\in R\setminus\{a\}} c_R(x)
-             \prod_{y\in R\setminus\{a,x\}}\ell_y,\qquad
- B=-c_R(a)\prod_{y\in R\setminus\{a\}}\ell_y
-\]
-the equation is \(Qz_a=B\). All factors of \(B\) are actual nonzero reads or checked clock scalars, so \(Q\ne0\). Use \(z'_a=B,\ z'_x=Q\ell_x\) elsewhere. From each remaining fourth-site determinant remove exactly the common factor \(Q^2\prod_{R\setminus\{a\}}\ell_y\). This is a polynomial factor before reduction: in the summand at \(a\), the resulting product is \(Q\prod_{U_4\setminus R}\ell_y\); in a summand at \(x\ne a\) it is \(-c_R(a)\prod_{U_4\setminus\{a,x\}}\ell_y\). If \(a\) is fourth the first-three determinant remains unscaled. The respective binary degree lists are \((2,4,4)\), \((2,5,5)\), or \((2,3,4,4)\) according as \(a\) is among the first three, fourth, or absent. The affine gcd and the nonvanishing at the projective infinity exclude the entire binary line at each split place.
-
-In the third chart the first three passive reads are linear coordinates of \(N\). Normalize them to \(1,U,V\). Let \(x,y,w\) be those three clocks in order and \(c_i=c_T(x_i)\). Then \(c_1UV+c_2V+c_3U=0\). Put \(P=c_1U+c_2\); it is nonzero at a candidate by the nonzero \(U,c_3\). The common-scaled first three reads are \(P,UP,-c_3U\); the fourth read is their fixed linear combination from interpolation of \(N\) on \(T\). Substituting into the last three determinants, \(UP\) is an exact common factor: at each of its two distinct roots two of the four reads vanish. Before division, the read degrees among the first three are \(1,2,1\), and the fourth is at most \(2\); the three determinant degree caps are \(5,7,7\). After division the caps are \(3,5,5\). A checked unit leader at one attained cap makes its equation monic, and the three gcd is one at the split place.
-
-**Shared replay.**
-
-Use the [shared replay](dirk14-six-proper-current-repeat-replay.py) option \(\texttt{--physical-ten-silent-old-a-two-active}\). It uses the tracked clock and finite-field polynomial bank; no new actual-row solver is needed. Over both \(1237\) and \(100279\) it exhausts the 2160 choices of \(a\) and ordered first-four passive clocks in each coefficient chart. The first two charts split as \([360,360,360,360,720]\) by the first-four position of \(a\) or its absence. The nonvanishing of all homogeneous gcd tests at infinity and the unit leaders in the affine chart give the standard monic ordered-root lift of §13; all exact degree bounds and cancelled factors precede reduction. The silent-old-\(a\) case with exactly one active off-current label is not part of this test.
-
-
-Exact receipts, respectively common scalar guard, shape and primitive guards, grouped binary infinity leader products, and affine primitive/leader products:
-\[
-\begin{array}{c|r|c|c|c}
-p & \mathrm{core} & \mathrm{shape,primitive} & \mathrm{binary\ leaders} & \mathrm{affine}\\ \hline
-1237 & 258 &(1197,197)&(330,330,330,237,504);(69,69,69,499,364)&(388,431)\\
-100279 & 65139 &(69288,70341)&(43212,43212,43212,8894,83384);(82858,82858,82858,59573,68519)&(23159,72718)
-\end{array}
-\]
 
 ### 18.28. One active cube cannot have measured fifth rank three
 
@@ -15188,7 +15161,7 @@ At the first two **distinct seeded non-axis** proper labels \(x,y\), the hull \(
 
 If the measurement projection has no additional fifth kernel after removing the dirty axis, the strict fourth/fifth are \(\langle d,Z\rangle,\langle d,Z,CZ\rangle\), where \(Z=Ad/d_u\) at the genuine first proper head \(u\). Its actual second-proper read is nonzero by the degree-two cardinal. Indeed \(Z\) is a genuine fourth, and the strict passive fourth injects into the one-dimensional geometry; the fifth is generated by its two independent clock reads. The typed §16.10 1260 test uses just these grades and the first three distinct seeded non-axis labels, which are available on the six proper measurements even if one is the old \(a\). Actual repeated passive labels are pooled as in that provider; no placement is inferred for the spare.
 
-Otherwise the additional hidden fifth is precisely an actual \(e_s\)-lift, after removing its dirty-axis read using \(d\). Both raw rows ignore it, by \(\beta_s=0\) and \(\mathfrak w F_5=0\). If it has a genuine fourth lift, the two genuine fourth coordinate lifts \(d,e_s\) (even if at the same clock) give exactly the passive two-axis bank used in §18.27 after its carrier normalization. That argument uses only the matching by two actual fourth lifts, the six proper passive measurements with the actual old \(a\)-weight, and the exact three coefficient charts. No rank or cubic claim about \(e_s\) is imported.
+Otherwise the additional hidden fifth is precisely an actual \(e_s\)-lift, after removing its dirty-axis read using \(d\). Both raw rows ignore it, by \(\beta_s=0\) and \(\mathfrak w F_5=0\). If it has a genuine fourth lift, the two genuine fourth coordinate lifts \(d,e_s\) (even if at the same clock) give exactly the passive two-axis bank used in §18.27 after its carrier normalization. The shared four-read test uses only the matching by two actual fourth lifts, the six proper seeded passive sites, and their earned cyclic fifth/sixth bank. No rank or cubic claim about \(e_s\) is imported.
 
 It remains a genuine fifth-only spare. Take a true fourth \(z\) with nonzero measured line. Both \(Cz\) and \(C^2z\) have the true fifth and sixth lifts, respectively. The paid \(\beta z,\beta Cz,\beta C^2z\) imply at least three nonzero measured sites; hence the measured fifth and sixth are exactly \(z\mathcal P_1,z\mathcal P_2\) by independence and the two actual invisible axes. On **all six** measurements
 \[
@@ -15365,10 +15338,9 @@ If the passive \(a\)-site is seeded, use §18.27 after
 normalization: its two axis lifts are only used to match
 actual inputs and for the sixth dimension budget. Its
 fully aligned Cramer branch includes that possible
-off-measurement seed. In the other branches its \(a\)-tap
-is the actual raw weight, equaling \(\omega_a\) when
-\(\kappa=\delta=0\), and the binary branches leave its
-individual read free.
+off-measurement seed. With at least one raw old \(a\)-tap,
+its distinct-seeded cyclic bank uses the no-spare test of
+§18.42 without fixing a value for the old \(a\)-read.
 
 If this site is unseeded, \(\kappa=\delta^2H'(a)\ne0\).
 The first two distinct seeded nonaxis labels are in \(D\).
@@ -16298,10 +16270,9 @@ widths are not addressed.
 Keep the exact width-twenty, six-proper, twelve-dead, live-literal-origin
 real ordinary DIRK14 mask. Let the first proper weighted row be physical
 eleven at \(a\), with \(M=0\), one strict old \(a\) whose cube is zero, and
-two strict cubic-active labels off \(a\). The column tests below leave only
-\(\kappa\delta\ne0\), with either old \(a\) last passively or the later mate of
-the passive repeat last and its earlier mate seeded. Section 18.42 rules out
-the first of these. This is not a one-active or a multiple-old current result.
+two strict cubic-active labels off \(a\). This inventory is impossible
+for every \(\kappa,\delta\). No one-active, multiple-old-current, or
+unrestricted stage bound is asserted.
 
 **Actual passive bank.** Use §18.5's \(\beta,\mathfrak w\),
 \(H=XP_S\), current diagonal \(\delta\), and
@@ -16350,143 +16321,81 @@ is monomial, by degree, the order at zero and coefficient comparison.
 But \(\beta(C-a)z=0\) would then give
 \(\int_0^a(X-a)p_z(X)\,dX=0\), impossible.
 
-**Shared scalar sevenths.** Fit \(h=(C-\tau)z\) by \(p\) on \(0,S\),
-degree at most six, with \(p(0)=p(\tau)=0\). Its leading coefficient
-\(\alpha=[X^6]p\) is nonzero: otherwise its genuine compensated sixth reads
-\(Jp\), and the typed \(\tau\)-contrast forces the quadratic multiplier
-to vanish at \(\tau\). This would give \(Jp=pq_1\) identically and hence a
-monomial with a nonzero root. The true \(h,Ch,\mathfrak w h\) tests,
-restoring the actual current mark, give
+The shared test below now excludes this one-spare bank in either
+chronological order. The earlier passive reductions, including the
+rank-one transfers, are unchanged.
+
+
+### 18.42. The shared four-passive-read test
+
+The actual passive fifth and sixth are \(z\mathcal P_1,z\mathcal P_2\),
+with true fifth lifts of \(z,Cz\), literal-origin read zero, and genuine
+fourth lifts of the removed coordinate inputs. The proper seeded measurements are distinct and from \(S\), with at
+most one passive extra at a repeated clock. Assume a nonzero typed
+contrast if that repeat occurs, and make its spare seed zero:
+if the earlier mate is seeded, subtract its row times the ratio of
+carried seeds from the later row. This causal similarity commutes with
+the clock and leaves the hidden fourth lifts in place. The zero-seed spare
+still has nonzero \(z\)-read. The no-repeat case of §18.27 needs no shear.
+
+Let \(R\) be the first four proper seeded passive clocks, \(T\) their
+first three, and \(K_U=XP_U\). At seeded sites use seed-divided reads.
+The two hull inputs have only actual hidden marks through their cuts,
+even if the zero-seed spare has occurred. Match those marks by the
+fourth axes. Advancing and subtracting the true degree-four or
+degree-five discrepancy pays \(JK_T\) on \(T\) as a fifth and \(JK_R\)
+on \(R\) as a sixth, including the last physical row of each crop. The
+fixed proper hull integrals are nonzero, so every \(z_x\) on \(R\) is
+nonzero. Write \(c_x=JK_T(x)/P_T'(x)\), \(b_x=JK_R(x)/P_R'(x)\).
+
+**No spare before the fourth read.** Fit the two actual fifths \(z,Cz\)
+on \(0,R\) by degree-four polynomials and compensate their hidden
+inputs. Their true sixth primitives give \(Jp_j\) on \(R\).
+Set \(r_x=1/z_x\). The first two hull tests give
 \[
- Jp(a)=\delta p(a),\qquad J((X-a)p)(a)=\alpha JH(a),\qquad
- \kappa\alpha=\delta^2p(a).
+ \sum_{x\in T}c_x r_x=0,\qquad \sum_{x\in R}b_x r_x=0.
 \]
-For the middle identity use \(p_1=Xp-\alpha H\), the degree-six true
-strict fit of \(Ch\), and its current mark \(a p(a)\).
-The compensated advances of \(h,Ch\) give \(Jp,Jp_1\) as scalar sevenths
-strictly. After the two hidden axes and the nonaligned \(z\), the passive
-seventh has scalar dimension at most four. Thus all five-row minors of
-\([p,Xp,X^2p,Jp,Jp_1]\) on \(S\) vanish.
-
-If \(\kappa=0,\delta\ne0\), the two paid \(\mathfrak w z,\mathfrak w Cz\)
-tests separate the old \(a\)-tap and the \(\tau\)-contrast, giving
-\(z_a=\mathfrak w_s=0\). Old \(a\) is truly sixth-clean. Its raw row
-and \(\beta\) both integrate degree five and kill fifths; their difference
-has pools \(R/H'\). Its \(h\)-test gives \(R\alpha=0\) since \(p(a)=0\).
-The actual axis advances and the \(z\)-test remove the dirty and
-\(\tau\)-contrast taps. Only opposite actual \(a\)-taps remain, again a
-forbidden seed-zero invariant line. Also \(\delta=0\) implies \(\kappa=0\).
-
-**Last physical passive column.** Write \(B\) for the strict passive
-primitive and \(G(v)=v(C)g\). For \(\deg v\le5\), the compensated
-\(BG(v)-G(Jv)\) is in \(z\mathcal P_2\). The advance of a genuine fifth
-is there as well. Write \(Q_l=H/(X-l)\).
-
-* If the last passive site is a singleton \(l\), put \(U=\alpha Q_l-p\).
-  Its degree is at most five. The marked \(\alpha Q_l\) is supported
-  only at \(l\); the two earlier \(\tau\)-reads therefore force the
-  quadratic correction to vanish at \(\tau\). Thus \(JU(\tau)=0\) and
-  \(JU\in U\mathcal P_1\) on \(S\setminus\{l,\tau\}\). The cleared
-  triple cofactors and the shared five-row minors exclude \(l\ne a\).
-  For \(l=a,\delta=0\), the replay retains the historical check with
-  \(Jp(a)=0\). Section 18.42 now handles all \(l=a\), independently of it.
-* If the last site is the measured \(\tau\)-mate and the earlier spare
-  is unseeded, use \(U=\alpha Q_\tau-p\). The earlier spare has nonzero
-  \(z_s\); the zero earlier column kills the correction at \(\tau\).
-  Hence \(JU\in U\mathcal P_1\) on \(S\setminus\{\tau\}\) and the actual
-  diagonal is \(JU(\tau)/(\alpha Q_\tau(\tau))\).
-  The raw adjoint pool there is
-  \(\omega_\tau(A_{ll}+\delta-a+\tau)=\kappa/H'(\tau)\): the earlier
-  spare has seed zero, and only the current can add a later raw tap.
-  The paid moment identities then give, without dividing \(p(a)\),
-  \[
-   p(a)JU(\tau)+\alpha Q_\tau(\tau)
-        [Jp(a)-(a-\tau)p(a)]-[Jp(a)]^2/\omega_\tau=0.
-  \]
-  Add this quadratic and the ten cleared affine-fit triple cofactors to the common minors.
-* If the last site is a \(\tau\)-mate with earlier seed nonzero and
-  \(\delta=0\), then \(\kappa=0\) and the actual \(\mathfrak w\) row
-  vanishes by its \(z\)-test. Put \(P=p/(X-\tau)\) and fit
-  \(f=P+cQ_\tau\) to the normalized earlier \(\tau\)-read as well as
-  every other proper read. The actual \(G(f)-z\) has just the last
-  column, nonzero by the typed contrast. For \(U=\alpha f-cp\) the
-  earlier rows give \(JU=fq_2\) on \(S\), and the actual last row gives
-  \(q_2(\tau)=\alpha A_{ll}\) by subtracting the earlier typed equation,
-  not by dividing \(f(\tau)\).
-  If the earlier mate is measured, \(\beta z=0\) gives
-  \(c=-JP(a)/(\omega_\tau Q_\tau(\tau))\); use the cleared four-site
-  quadratic-fit cofactors of \(JU\).
-  If the earlier mate is the spare, the last measured column instead
-  has \(A_{ll}=a-\tau\). The same last row gives \(cE=\alpha V\), where
-  \[
-    E=\alpha[JQ_\tau(\tau)-(a-\tau)Q_\tau(\tau)]-Jp(\tau),\qquad
-    V=(a-\tau)P(\tau)-JP(\tau).
-  \]
-  Do not divide \(E\). With \(f_*=EP+\alpha VQ_\tau,\ U_*=f_*-Vp\),
-  the genuine condition on the other five labels is
-  \([JU_*-(a-\tau)f_*]/(X-\tau)\in f_*\mathcal P_1\).
-  Use its cleared triple cofactors and the common minors.
-
-**Exact replay.** The [shared runner](dirk14-six-proper-current-repeat-replay.py)
-mode \(\texttt{--physical-eleven-silent-old-a-two-active}\) uses homogeneous
-coefficient spans at \(100279\). It solves the fixed linear moment rows
-while retaining \(\alpha\) as a free homogeneous coordinate. Evaluating the
-chart \(\alpha=1\) on the integer simplex is an isomorphism for polynomials
-of total degree at most the checked cap: products of binomial polynomials
-give a triangular unit evaluation matrix. Full rank after the indicated
-monomial shifts thus gives full coefficient rank before reduction by §13,
-not merely a residue-field search. The receipts (roles, full rank, linear
-pivot product, rank product), in order for singleton off \(a\), earlier
-unseeded \(\tau\), zero-diagonal earlier measurement, zero-diagonal earlier
-spare and zero-diagonal last \(a\), are
+Pivot at a member of \(T\) and at \(R\setminus T\), leaving two
+homogeneous reciprocal coordinates. For the degree-four cardinals
+\(L_y\) on \(0,R\), the two quadratic fits of \(Jp_j\) require the
+homogeneous quartics
 \[
- (120,45,67535,91372),\ (30,165,44566,4370),\
- (30,55,90143,13272),\ (30,45,90143,63298),\ (30,8,92721,48087).
+ \sum_{x,y\in R}\frac{y^j(JL_y)(x)}{P_R'(x)}
+              r_x\prod_{v\in R\setminus\{y\}}r_v=0,\qquad j=0,1 .
 \]
+The invertible homogeneous Sylvester excludes the nonzero reciprocal
+pair without excluding an affine chart or dropping any factor.
 
-
-### 18.42. The last passive site cannot be the old current
-
-Keep exactly the two-active mask and actual bank of §18.41. We exclude the
-last passive singleton being old \(a\), for arbitrary actual seed at the
-earlier mate and all \(\kappa,\delta\). Let \(D=S\setminus\{a\}\),
-\(E=D\setminus\{\tau\}\), \(Q_a=XP_D\), and
+**Spare before the fourth read.** The genuine \(JK_R\) sixth has zero
+at the physical spare, so its multiplier in \(z\mathcal P_2\) vanishes at
+\(\tau\). If \(\tau\in R\), its seeded read contradicts the fixed hull
+integral there. Otherwise \(h=(C-\tau)z\) is a true fifth nonzero on \(R\),
+and \(JK_R/h\) is affine. Put \(r_x=1/h_x\). This and the earlier
+\(JK_T/z\) affine fit give three fixed rows
 \[
- U=\alpha Q_a-p\in X(X-\tau)\mathcal P_3 .
+ \sum_{x\in R}x^j b_x r_x=0\quad(j=0,1),\qquad
+ \sum_{x\in T}(x-\tau)c_x r_x=0 .
 \]
-The genuine current-inclusive moment for \(Ch\) in §18.41 gives
-\(J((X-a)U)(a)=0\), or \(J^2U(a)=0\).
+Their signed maximal minors give a fixed projective reciprocal vector,
+with all coordinates nonzero. Fit the real \(h\) on \(0,R\) by an
+anchored degree-four polynomial \(P_h\). It matches the physical spare:
+both scalar and true fifth reads there are zero. Compensate the hidden
+fourth inputs, advance and subtract \(\Delta P_h\). Its genuine sixth
+has zero spare read, so \(JP_h/h\) must also be affine on \(R\). The fixed
+reciprocal profile fails that test.
 
-Before old \(a\), the actual fifth \(h=(C-\tau)z\) agrees passively with
-\(-U(C)g\), including both physical \(\tau\)-reads and the literal zero.
-Compensate the two actual dirty inputs by their true fourth axes, advance
-the fifth and subtract the true degree-five discrepancy of \(-U\).
-This gives a genuine sixth with scalar reads \(-JU(C)g\) on that strict
-crop; no fit is claimed at either \(a\)-site. The typed \(\tau\)-difference
-kills scalar reads and detects \(z\), so the quadratic multiplier in
-\(z\mathcal P_2\) has root \(\tau\). The unit-seeded \(\tau\)-site gives
-\(JU(\tau)=0\), and on the four other reads \(JU\in U\mathcal P_1\), since
-\(U(x)=-(x-\tau)z_x\) there. If \(U=0\), \(z\) is supported only on the
-\(a,\tau\) fibres. Then \(z\mathcal P_1\) is at most a line or contains
-both clock components, contrary to its two-dimensional no-eigenline
-bank. In particular no candidate read is divided.
-
-The two primitive rows on \(X(X-\tau)\mathcal P_3\) have a nonzero fixed
-pivot and leave two homogeneous coefficients. The cleared affine
-conditions on the four triples \(T\subset E\) are the cubics
-\[
- \sum_{x\in T}\frac{JU(x)}{P_T'(x)}
-                  \prod_{y\in T\setminus\{x\}}U(y)=0 .
-\]
-The products of these cubics by the two variables span all five binary
-quartics. The [shared runner](dirk14-six-proper-current-repeat-replay.py)
-mode \(\texttt{--physical-eleven-last-old-a-binary}\) gives
-\(30/18354/27090\) at \(100279\) (ordered roles, moment pivots, full
-coefficient minors). The split-place lift §13 then contradicts \(U\ne0\).
-This replaces separate last-\(a\) seed chronology and its legacy
-zero-diagonal test, but does not replace the last-\(\tau\) tests or old
-replay modes. The only unresolved §18.41 orientation has the later
-\(\tau\)-mate last with earlier nonzero seed and \(\kappa\delta\ne0\).
+**Replay.** The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--four-passive-reads}\) checks both configurations. For
+\(1237,100279\), respectively, the late-spare case has 60 roles and
+products \([421,1077,288,651]\), \([46488,51856,86282,39043]\);
+the early-spare case has 120 roles and
+\([860,1169,53,335,988]\), \([63351,42771,85000,89088,22900]\).
+The latter products check the two fixed hull rows, nonzero signed
+minors, and both forbidden affine coefficients. These are clock
+guards with the §13 split-place lift, not a search in candidate fields.
+The [earlier seventh and last-column arguments](https://github.com/dzhang314/RKResearch/blob/6981e20a0fd137a177d82b52a827a147ce12f72c/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1841-a-silent-old-current-at-eleven-with-two-active-proper-blocks)
+and [last-old-\(a\) binary proof](https://github.com/dzhang314/RKResearch/blob/6981e20a0fd137a177d82b52a827a147ce12f72c/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#1842-the-last-passive-site-cannot-be-the-old-current)
+are historical; their executable modes are unchanged.
 
 ### 18.43. The active-old-current chart at eleven cannot have exactly two varied fibres
 

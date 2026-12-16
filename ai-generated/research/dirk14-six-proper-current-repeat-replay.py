@@ -4305,3 +4305,77 @@ if '--physical-eleven-last-old-a-binary' in __import__('sys').argv[1:]:
     receipt = _physical_eleven_binary_passive_primitive(100279, S, permutations(S, 2))
     assert receipt == (30, 18354, 27090)
     print("last old a, binary quartic", *receipt)
+
+
+def _dirk14_four_passive_reads(p, proper):
+    from itertools import combinations
+
+    external = _dirk14_external_shared()
+    inv, hull, _, cardinal, J, det, *_ = external["helpers"](p, proper)
+    add, mul, scale, _ = external["binary_ops"](p)
+    sylvester = external["binary_resultant"]
+    late, early = [], []
+
+    def weight(T, x):
+        return inv(prod(x-y for y in T if y != x) % p)
+
+    for R in combinations(proper, 4):
+        JL = {(x,y): J(cardinal([0,*R], y), x) for x in R for y in R}
+        K4 = hull([0,*R])
+        b = {x: J(K4, x) * weight(R, x) % p for x in R}
+        assert all(b.values())
+        for last in R:
+            T = [x for x in R if x != last]
+            u, v, w = T
+            K3 = hull([0,*T])
+            c = {x: J(K3, x) * weight(T, x) % p for x in T}
+            assert all(c.values())
+
+            r = {u: [1,0], v: [0,1], w: scale([c[u],c[v]], -inv(c[w]))}
+            r[last] = scale(
+                add(add(scale(r[u], b[u]), scale(r[v], b[v])), scale(r[w], b[w])),
+                -inv(b[last]))
+            quartics = [[0]*5 for _ in range(2)]
+            for y in R:
+                rest = [1]
+                for z in R:
+                    if z != y:
+                        rest = mul(rest, r[z])
+                integral = [0,0]
+                for x in R:
+                    integral = add(integral, scale(r[x], JL[x,y] * weight(R,x)))
+                term = mul(rest, integral)
+                for j in range(2):
+                    quartics[j] = add(quartics[j], scale(term, y**j))
+            d = sylvester(*quartics, det)
+            assert d, (p, R, last)
+            late.append((prod(c.values()), prod(b.values()), c[w]*b[last], d))
+
+            for tau in (x for x in proper if x not in R):
+                C = {x: (x-tau)*c[x] % p for x in T}
+                M = [[b[x] for x in R], [x*b[x] for x in R],
+                     [C.get(x,0) for x in R]]
+                rv = [(-1)**i * det([row[:i]+row[i+1:] for row in M]) % p
+                      for i in range(4)]
+                assert all(rv) and all(not sum(a*z for a,z in zip(row,rv)) % p
+                                       for row in M)
+                h = {x: inv(a) for x,a in zip(R,rv)}
+                IP = {x: sum(h[y] * JL[x,y] for y in R) % p for x in R}
+                f = [sum(x**j * IP[x] * a * weight(R,x) for x,a in zip(R,rv)) % p
+                     for j in range(2)]
+                assert all(f), (p, tau, R, last)
+                early.append((prod(b.values()), prod(C.values()), prod(rv), *f))
+
+    return [(len(rows), [prod(v) % p for v in zip(*rows)]) for rows in (late,early)]
+
+
+if '--four-passive-reads' in __import__('sys').argv[1:]:
+    for p, proper, want in (
+        (1237, [184,435,507,731,803,1054], [[421,1077,288,651],[860,1169,53,335,988]]),
+        (100279, [26138,39768,49844,50436,60512,74142],
+                 [[46488,51856,86282,39043],[63351,42771,85000,89088,22900]]),
+    ):
+        result = _dirk14_four_passive_reads(p, proper)
+        assert result == list(zip([60,120],want))
+        for name, data in zip(("late spare", "early spare"), result):
+            print("four passive reads,", name + ":", p, *data)

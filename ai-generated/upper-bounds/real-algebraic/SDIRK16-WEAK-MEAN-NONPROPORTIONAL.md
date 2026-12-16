@@ -494,10 +494,110 @@ In each case take \(K=(X-c)(X-y)(X-z)\). Its first two actual means are zero, le
 \]
 The exact checks reject all forty and forty-two respective chronological choices. The grounded margins for the four cut classes are greater than \(2^5,2^{-2},2^{-7},2^{-26}\), respectively. This uses no forward or reverse row rearrangement and no assumption that a box of a necessary condition is physically realizable.
 
-After the one-label transport, the proof uses only the fixed numerical identity \(c^2-4c+2=0\), its resulting positivity, and the literal live clock \(1\); it also applies if the unique missing label is the literal third old clock with that numerical identity. Variable \(c=b\) is not covered. The replay reuses the existing fixed-missing provider's sealed moment and quadratic-resultant code; its own checks differ only in the zero-first, zero-second-mean and hull-completion steps above.
+After the one-label transport, the proof uses only the fixed numerical identity \(c^2-4c+2=0\), its resulting positivity, and the literal live clock \(1\); it also applies if the unique missing label is the literal third old clock with that numerical identity. Variable \(c=b\) is not covered by that numerical argument; the following section covers its anchored placements. The replay reuses the existing fixed-missing provider's sealed moment and quadratic-resultant code; its own checks differ only in the zero-first, zero-second-mean and hull-completion steps above.
 
 Run [the exactly-one-missing old-second replay](sdirk16-weak-mean-one-missing-old-second.py) with assertions enabled. Existing replay entry points are unchanged.
 
+## Exactly one missing old defect: anchored literal third-old zero
+
+**Scope.** Retain the real ordinary-order-ten width-sixteen fixed-head causal six-group chart, with the exact protected head, feed, redirects and weighted adjoint, distinct old labels and live groups, and nonzero pooled masses and fresh shares. Here \(M\mathbf g=0,\ g_2\ne0,\ g_3=0\). Let \(c=b\) be the unique missing old label. This supplement excludes the following anchors in that chart, not a general \(c=b\) configuration.
+
+| Anchor | Exact finite checks |
+|---|---|
+| Missing \(c\) actually third | four existing calibrated early boxes and 12 actual fourth checks |
+| Literal \(c=0\) | five terminal-own cuts at \(T=c\); four absent-terminal cuts otherwise |
+| First live \(y=0\) | seven terminal-own cuts at \(T=c\); ten absent-terminal cuts otherwise |
+| Literal terminal \(T=1\) | four exact old root boxes, 32 regular early lifts and 64 actual third cuts; 8/12 zero-first/zero-second-mean cuts |
+| First live \(y=1\) | 9 zero-second-mean cuts; full old degrees 34/62 with regular residue fields \(2,7,13\) and \(1,1,4,7,33\) |
+
+These anchors may overlap. They leave nonzero \(c\) in slots 4–6, \(y\notin\{0,1\}\), and \(T\ne1\). The numerical \(c^2-4c+2=0\) subcase is already covered by the fixed-missing-clock proof. Neither \(\kappa_z=0\) nor a rank drop of the recovered old source is excluded generically.
+
+### The actual old-source recovery
+
+Use the one-label transport of the preceding single-missing proof. The paid dimension and support argument applies unchanged when \(c\) is the third old rather than the second: \(M L\mathbf g=0\) is already excluded, and otherwise \(W_4=\langle\mathbf g,X\mathbf g,\mathbf h,X\mathbf h\rangle,\ M\mathbf d=\alpha M\mathbf h\), \(\mathbf h=L\mathbf g\). Clearing cubic models gives \(F(K)=EK-\kappa K(c)\), old-null line \((X-c)\kappa\), and its paid primitive comparison. Here \(D_x\kappa_x=\pi(x)\) is affine. The same actual first-two comparison (3), pure cubic \(P_5\), terminal rows and fixed-\((c,T)\) degree-twelve projection apply.
+
+Let \(P_g\) interpolate the three literal old \(g\)-values. The physical length-two source \(P_g(X)-\mathbf g\) is old-null. The defect of its primitive from the model \(JP_g\) is \(p_1\mathbf g+p_2\mathbf d-\mathbf h\), where \(p_i=[X^i]P_g\). On this three-vector space the mean is the old value at \(c\) times \(\kappa\); this old residual is \(-JP_g(c)\). Therefore \(S EP_g-EJP_g=-\kappa JP_g(c)\). In particular if \(U(K)=\mu_y K-\kappa_y JK(c)\), then \(U(P_g)=0\).
+
+Write
+\[
+ P_g(X)=\frac{X-c}{2(1-c)}+A(X-c)(X-1).
+\]
+Set \(u=U(X-c), v=U((X-c)(X-1))\). Since the literal old second defect is \(P_g(a)=2a-1-a^2/2\) and \(a\ne1\), substitution gives
+\[
+ a=\frac{(2-3c)v-cu}{(1-c)v-u}. \tag{1}
+\]
+Every replay using (1) checks its actual divisor. In particular this is not the sparse identification of a second source root with the other old label.
+
+### Degree-six hull completions and actual later reads
+
+Scalar quadrature supplies the sixth live clock from a hull on five distinct prescribed clocks, \(u_6=\mathcal M(XB_5)/\mathcal M(B_5)\); the known cardinal guard is checked in the lift. If \(T=c\) and only four distinct clocks are known, the scalar hull moment and the true terminal own read
+\[
+ (D_c-\pi(c))R_c(c)-B'_6(c)=0
+\]
+are linear in the two coefficients of the missing monic quadratic. The frame is reconstructed only when the two-by-two pivot is separated. For an actual next outside clock \(w\), take the cubic vanishing at \(y,z,c\); its earlier means are zero, including the actual third \(c\) when \(w\) is fourth. The difference with the first primitive row gives the genuine test
+\[
+ (y-c)\kappa_y\mu_w(K)-(w-c)\kappa_w\mu_y(K)
+       +\kappa_y\kappa_w(w-y)\mu_c(K)=0,\qquad K=(X-y)(X-z)(X-c).
+ \tag{2}
+\]
+No intervening tap is dropped on a nonzero input.
+
+**Missing third.** The pure third-label projection, before any sparse old-site completion, has the four certified early boxes from the nonproportional proof. They give \(c,y,z,\kappa_y,\kappa_z\). Equation (1) gives \(a\), completing the sixth clock with known \(y,z,c,1,a\). Test (2) on each of the three actual fourth choices.
+
+**Terminal one.** The four roots of \(R_1(c)=0\) are complete, separated from 0 and 1. With this terminal fixed, reuse the pure fixed-\((c,T)\) degree-twelve projection, as well as the zero-first and zero-second-mean checks. The old-source recovery replaces the sparse recovery in all 32 regular lifts. The sixth clock is forced from \(y,z,c,1,a\). Since third \(c\) is already covered, the two possible third outside clocks are \(a\) and the completed sixth; both fail (2) in every frame. The inherited projection and case counts do not treat any root box as a physical existence certificate.
+
+### The two zero anchors
+
+**Literal \(c=0\).** Pure cubic quadrature excludes this distinguished clock in the first four slots; in particular \(y,z\ne0\). Test (3) on \(X,X^2,X^3\) and then on \(1\). This gives
+\[
+ y=\frac{z(z-4)}{z-2},\quad
+ \kappa_y=-\frac{2z}{(z-3)(z-2)^2},\quad
+ \kappa_z=-\frac{2(z-6)}{(z-4)^2(z-3)}.
+\]
+The distinctness and nonzero-mean guards exclude \(z=0,2,4\); at \(z=3\) the constant-row recovery would have zero coefficient and nonzero right side \(4/(z-4)^2\), so this value is also impossible. Equation (1) simplifies to
+\[
+ a=\frac{2z^4-25z^3+92z^2-96z+24}{(z^2-8z+4)(z^2-6z+6)} .
+\]
+With \(Y=z(z-4), L=z-2\), the terminal equation for \(T=0\) is the cleared equation
+\[
+ (z-6)(z-3)\,R_0^{[4]}(Y,L)
+ -z(z-4)^3(z-2)(z-3)R_0(z)+4z(z-2)(z-6)R_0(0)=0 .
+\]
+Here \(P^{[d]}\) denotes the homogeneous evaluation at pad \(d\). For \(T\ne0\) require \(R_T(0)=0\), write \(H=R_T/X\), and use
+\((z-6)H^{[3]}(Y,L)-z(z-4)^2(z-2)H(z)=0\).
+The displayed degrees are bounded by nine and six: in each case the two highest-degree terms cancel. The exact real cover and old recovery produce the five own-coordinate and four absent-terminal cuts in the ledger.
+
+**Literal \(y=0\), nonzero \(c\).** The same zero-first recovery now gives \(c=Y/L\) with \(Y=z(z-4), L=z-2\),
+\[
+ \kappa_y=-\frac{(z-3)(z-2)^2}{2z},\quad
+ \kappa_z=\frac{(z-6)(z-2)^2}{z(z-4)^2},\quad
+ a=\frac{(z-2)(3z^5-47z^4+268z^3-650z^2+588z-168)}
+ {(z^2-6z+6)(z^4-13z^3+58z^2-96z+56)} .
+\]
+Again \(z=0,2,3,4\) is forbidden by distinctness, the structural quadratic, or \(\kappa_y\ne0\). For \(T=c\), put \(R^\ast=L^2R_{Y/L}\), coefficientwise. The normalized terminal equation is
+\[
+ L[z(z-4)^3(z-3)R^\ast(z)-4z(z-6)R^\ast(0)]
+ -(z-6)(z-3)(R^\ast)^{[4]}(Y,L)=0 ,
+\]
+of degree at most 13 by its leading cancellation. For \(T\ne c\) use the two \(T\)-quadratics
+\[
+ R_T^{[4]}(Y,L)=0,\qquad 4(z-6)R_T(0)-(z-4)^3(z-3)R_T(z)=0 .
+\]
+Their padded resultant has degree at most 28. Indeed as \(z\) grows, \(c=Y/L=z+O(1)\) and both \(T\)-roots of the first equation stay bounded by its leading quartic-clock coefficient. On those roots the coefficients of \(R_T/(X-c)\) are \(O(1/z)\) by \(R_T(c)=0\), so \(R_T(z)=(z-c)(R_T/(X-c))(z)=O(z^2)\). The product bound is \(2\cdot8+2\cdot6=28\). At each of \(z=0,4\) the two quadratic rows are proportional to the same \(R_T(0)\); the padded matrix has corank at least two, giving exact factors \(z^2(z-4)^2\). Their actual zeros are forbidden, and only this exact factor is removed. The real degree-24 cover yields ten nonmatching terminals; the degree-13 missing-terminal cover yields seven strict terminal-own cuts.
+
+### Literal first \(y=1\)
+
+For \(\kappa_z=0\), \(\mu_z\) lies in \(\langle\operatorname{ev}_1,\operatorname{ev}_c\rangle\). Its values on \((X-1)(X-c),X(X-1)(X-c)\) give
+\(z^3-12z^2+36z-24=0\) and \(c=(z^2-6z+4)/(z-4)\), with the nonzero guards already paid by the same two equations. The terminal model must vanish at \(z\), whether \(T=c\) or \(R_T(c)=0\); the three real \(z\)-boxes against these terminal choices give nine cuts.
+
+Otherwise use the regular pure polynomials \(P_5,F_{\rm m},F_{\rm n}\) at \(y=1\). For \(T=c\), the padded \(z\)-resultant has old degree bounded by 34: the top \(c^3\) coefficient of \(P_5\) is \((z^2-4z+1)(z^2-4z+6)\), and the top \(c^6\) coefficient of \(F_{\rm m}\), after inserting \(R_c\), is a nonzero multiple of \(z^2-4z+1\). Both quadratic roots approach these simple roots at rate \(O(1/c)\). The two evaluations are therefore \(O(c^2)\), giving \(5\cdot6+2\cdot2=34\). At \(c=0\), the first two coefficients of the formal remainder on division by \(F_{\rm m}\) vanish with generic quartic model coefficients, checked before inserting \(R_c\). In the same normalization \(F_{\rm m}(1,0,z)=r_0(z^2-5z+2)\), and the actual \(R_0(0)\) is nonzero. This earns \(c^4\); the already audited \((y-c)^8\) factor gives \((c-1)^8\).
+
+For \(T\ne c\), first take the padded \(z\)-resultant, then the padded \(T\)-resultant with \(R_T(c)\). At \(c\)-infinity the two \(T\)-roots remain bounded and all four coefficients of \(R_T/(X-c)\) are \(O(1/c)\), using \(R_T(c)=0\). Thus the \(z\)-quadratic \(F_{\rm n}\) has coefficients \(O(c)\) there. The inner products are \(O(c^{2\cdot3+5})\); the outer leading factor has degree \(4\cdot10\). This proves cap 62. The universal \((y-c)^8\) inner factor appears to power 16 in the outer determinant by homogeneity of the two-quadratic-first operand.
+
+The norms attain the two caps with respective sealed residues \(361,143\). The first Cramer comparator \(p_0(1,c,z)\) has old degree two. Remove only the exact forbidden factors above. The regular residue fields have degrees \(2,7,13\) or \(1,1,4,7,33\). All required leading coefficients are units. In the first case the \(z\)-gcd is linear. In the second case the known monic \(P_5(z)\) and \(R_T(c)\) give a ten-dimensional product quotient, and the ideal of \(F_{\rm n}\) has rank nine. Normalizing the annihilator at the constant monomial recovers the single **common** \((z,T)\) residue, not two potentially incompatible separate projections. Both Cramer scales and the source recovery divisor in (1) are units on all eight fields. If \(T=c\), the scalar/terminal-own two-row system gives the unknown monic quadratic, with no real-root assumption: (2) at \(a\) separates and the normalized numerator of (2) has gcd one with that quadratic for either possible other actual third. If \(T\ne c\), the scalar completion gives both third outside candidates and each cut separates.
+
+Run [the anchored old-third replay](sdirk16-weak-mean-one-missing-old-third-anchored.py) with assertions enabled. The fixed-old-second projector supplies its optional physical completion and enclosure depth; its default invocation and outputs are unchanged. These exact arithmetic tests do not close the residual generic slots or change the unrestricted real stage interval.
+
 ### Scope ledger for the causal six-group head
 
-The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. This leaves the general unique missing literal third old defect in this fixed head, other physical charts, and the unrestricted stage question open.
+The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual generic late placements, other physical charts, and the unrestricted stage question remain open.

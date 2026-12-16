@@ -94,7 +94,7 @@ def complete(c,y,z,t,R,missing,ky,kz):
     return ans
 
 
-def regular(c,bank):
+def regular(c,bank,*,completion=complete,depth=85):
     projected=candidates=0
     counts=[[],[]]
     Pc=compile_F(P5,c,[zero]*5)
@@ -115,7 +115,7 @@ def regular(c,bank):
         fn=lambda y:[peval(f,y)for f in Fc]
         nodes=[one*j/2 for j in range(-6,8)if j!=0]
         coeff=interp(lambda y:res(pn(y),fn(y))/(y**4*(y-c)**8),nodes)
-        ys=cover(coeff,85)
+        ys=cover(coeff,depth)
         projected+=len(ys)
         for y in ys:
             sep(y)
@@ -131,7 +131,7 @@ def regular(c,bank):
                 n=[det(mat[:i]+[me(z)]+mat[i+1:])for i in range(4)]
                 kz=sep(-n[1]*(y-c)/(D*(z-y)))
                 ky=sep(-n[1]*(z-c)/(n[0]*(z-y))if not n[0].contains0()else -n[3]/sep(n[2]))
-                counts[missing]+=complete(c,y,z,t,R,missing,ky,kz)
+                counts[missing]+=completion(c,y,z,t,R,missing,ky,kz)
     return projected,candidates,counts
 
 

@@ -2234,76 +2234,49 @@ if any(x in args for x in ('--two-escape-five-first-living-zero',
 
 
 
-def proper_nonlocal_five_early_heads():
-    """Exact rational identities for the degree-two head exclusion."""
-    from sympy import QQ, Poly, cancel, symbols
-    from sympy.polys.rings import ring
+def proper_nonlocal_four_early_heads():
+    """Exact rational primitive fits for the four-head veto."""
+    from sympy import Poly, QQ, cancel, symbols
 
-    RR,r,t=ring("r,t",QQ)
-    rational=lambda a,b:QQ(a)/QQ(b)
-    H=2*r*t-3*r-4*t+5
-    K=5*r*r-4*r*t-3*r+2*t
-    D=(r-1)**2*(t-1)*K
-    p1=D
-    p2=-r**3*(r-t)*H*(r-1)**2
-    p3=-t**2*(r-t)*H*(t-1)*K
-    v1=(r-1)*(t-1); v2=(r-1)*(r-t); v3=(t-1)*(t-r)
-    A=p1.exquo(v1)+p2.exquo(v2)+p3.exquo(v3)
-    B=-(r+t)*p1.exquo(v1)-(1+t)*p2.exquo(v2)-(1+r)*p3.exquo(v3)
-    C=r*t*p1.exquo(v1)+t*p2.exquo(v2)+r*p3.exquo(v3)
-    S=1+r+t; T=r+t+r*t; U=r*t
-
-    # Independent exact cross product for the two first-three fits.
-    def g0(z): return rational(1,4)*z**4-rational(1,3)*(1+r)*z**3+rational(1,2)*r*z*z
-    def g1(z): return rational(1,5)*z**5-rational(1,4)*(1+r)*z**4+rational(1,3)*r*z**3
-    w0,w1=[f(RR.one) for f in (g0,g1)]
-    x0,x1=[f(r) for f in (g0,g1)]
-    y0,y1=[f(t) for f in (g0,g1)]
-    cross=[x0*y1-y0*x1,y0*w1-w0*y1,w0*x1-x0*w1]
-    assert cross==[-r**3*t*t*(r-t)**2*H/120,t*t*(t-1)**2*K/120,-r**3*(r-1)**3/120]
-    assert all(p1*v1*cross[0]==p*v*z for p,v,z in zip((p1,p2,p3),(v1,v2,v3),cross))
-
-    # F+dL=0 at the fourth raw head. The vectors below are the two
-    # actual divided remainders multiplied by C*A^3; no extra division.
-    xx=[(RR.one,RR.zero),(RR.zero,RR.one)]
-    for i in range(2,5):
-        k,m=xx[-1]
-        xx.append((-m*C,k*A-m*B))
-    def rem(q):
-        return tuple(sum(z*A**(3-max(0,j-1))*xx[j][i] for j,z in enumerate(q)) for i in (0,1))
-    F0,F1=rem([0,U*C,T*C+2*U*B,-S*C/3+4*U*A/3])
-    L0,L1=rem([-U*C,T*C,-S*C,C])
-    obstruction=r*r*t+r*r-4*r*t+r+t
-    assert F0*L1-F1*L0 == (8*A**4*C*r**4*t**3*(r-1)**4*(t-1)**2*(r-t)**2*H*K*obstruction)
-
-    # One guarded rational pivot after eliminating t.
-    x,r=symbols("X r")
-    Delta=r*r-4*r+1; M=r*r-7*r+1; N=r*r-r+1
-    t=-r*(r+1)/Delta
-    H,K=[cancel(z) for z in (2*r*t-3*r-4*t+5,5*r*r-4*r*t-3*r+2*t)]
-    D=(2*r-1)*Delta**2
-    PA=-(r-1)**2*M*N/D
-    PB=-9*r*r*(r-1)**2*(r+1)/D
-    PC=r*r*(r+1)**2*N/D
-    P=PA*x*x+PB*x+PC
-    given=[1,-r**3*(r-t)*H/((t-1)*K),-t*t*(r-t)*H/(r-1)**2]
-    assert all(cancel(P.subs(x,z)-p)==0 for z,p in zip((1,r,t),given))
-    field=QQ.frac_field(r)
-    poly=lambda z:Poly(z,x,domain=field)
-    A3=poly((x-1)*(x-r)*(x-t)); PP=poly(P)
-    L=A3.rem(PP)
-    F=poly(4*A3.integrate().as_expr()-x*A3.as_expr()+4*r*t*PP.integrate().as_expr()/PC).rem(PP)
-    Lstar=-3*r**3*(r-2)*(r+1)*(2*r-1)*Delta/((r-1)**2*M**2*N)
-    assert cancel(L.nth(0)-Lstar)==0
-    d=r*(r+1)*N/((r-2)*(2*r-1)*Delta)
-    assert F+poly(d)*L==poly(0)
-    e=(1+r+t+d)/4
-    A4=A3*poly(x-d); A5=A4*poly(x-e)
-    E=(60*(poly(x)*A3).integrate()-12*A5-15*poly(d)*A4).rem(PP)
-    f=72*r**4*(r+1)**3/((r-2)*(2*r-1)*M**2)
-    assert cancel(E.nth(0)-f)==0
-    print("degree two: exact bivariate determinant, single guarded rational pivot, and nonzero constant residue")
+    X, r, s = symbols("X r s")
+    field = QQ.frac_field(r, s)
+    J = lambda p: Poly(p, X, domain=field).integrate().as_expr()
 
 
-if '--proper-nonlocal-five-early-heads' in args:
-    proper_nonlocal_five_early_heads()
+    def affine(f, pr):
+        return f.subs(X, 1) + (X-1)*(f.subs(X, r)/pr-f.subs(X, 1))/(r-1)
+
+
+    g0, g1 = (J(X**j*(X-1)*(X-r)) for j in (1, 2))
+    a, b, c = ([f.subs(X, z) for f in (g0, g1)] for z in (1, r, s))
+    H = 2*r*s-3*r-4*s+5
+    K = 5*r*r-4*r*s-3*r+2*s
+    cross = (-r**3*s**2*(r-s)**2*H, s**2*(s-1)**2*K, -r**3*(r-1)**3)
+    assert all(cancel(120*x-y)==0 for x,y in
+               zip((b[0]*c[1]-b[1]*c[0], c[0]*a[1]-c[1]*a[0], a[0]*b[1]-a[1]*b[0]), cross))
+    pr = -r**3*(r-s)*H/((s-1)*K)
+    ps = -s**2*(r-s)*H/(r-1)**2
+    phi = (X-1)*(X-r)*(X-s)
+    interpolant = ((X-r)*(X-s)/((1-r)*(1-s)) + pr*(X-1)*(X-s)/((r-1)*(r-s))
+                   + ps*(X-1)*(X-r)/((s-1)*(s-r)))
+    g = J(interpolant.subs(X, 0)*phi+r*s*interpolant)
+    Delta = r*r-4*r+1
+    gate = 2*r*s**3*(r-s)**2*(s-1)*(s*Delta+r*r+r)/((r-1)**2*K)
+    assert cancel(g.subs(X, s)-ps*affine(g, pr).subs(X, s)-gate)==0
+
+    f = J(X*phi)
+    t = -r*(r+1)/Delta
+    field = QQ.frac_field(r)
+    p = lambda f: Poly(f, X, domain=field)
+    phi, f, g = (p(z.subs(s, t)).as_expr() for z in (phi, f, g))
+    pr = cancel(pr.subs(s, t))
+    assert cancel(pr + r**3*(r-2)/(2*r-1))==0
+    lf, lg = (p(affine(z, pr)).as_expr() for z in (f, g))
+    scale = -r*r*(r+1)/(10*(r-2)*(2*r-1))
+    assert p(f*lg-g*lf) == p(scale*X**2*phi*(X-t))
+    assert cancel(lg.subs(X, 0)-r**3*(r+1)**2*(r*r-r+1)/(4*(r-2)*(2*r-1)*Delta**2))==0
+    print("early heads: exact first-three fit, fourth determinant, and nonzero anchor")
+
+
+if '--proper-nonlocal-four-early-heads' in args:
+    proper_nonlocal_four_early_heads()

@@ -7556,6 +7556,95 @@ ordered cyclic roles at \(100279\), with residual products
 \([64998,90247]\); the earlier suffix receipts and the
 typed bank are unchanged.
 
+### 15.37. A complementary reflected cubic excludes six forward cubic labels
+
+In the fully shared \(m=e=6\) mask with dead literal forward origin,
+suppose four distinct **proper** weighted labels have nonzero
+reflected cubics at their weighted sites, and a **nonliteral dead
+site** at one of the other two shared labels has nonzero reflected
+cubic. Then the forward cubic is active at at most five dead
+numerical labels. The two complementary labels are zero and one
+proper label.
+
+**Fibrewise square.** Write \(Z_\lambda\) for the physical dead
+fibre, \(d=\Delta^+X^2\), and \(u=\Delta^-X^2\) in original
+coordinates. The twelve-dead count of §1 puts the entire true
+\(F_6^+\), including the genuine rooted square \(d^2\), on the
+dead mask. Pair \(d\) with the degree-five clock cardinal times
+\(u\) to get \(\sum_{Z_\lambda}u_jd_j=0\) on each of the six
+fibres. The square pools \(\sum_{Z_\lambda}u_jd_j^2\) have
+five zero moments (cost \(3+6+4=13\)). A nonzero cofactor
+vector has all six entries nonzero. The first identity would
+then require two physical nonzero forward cubes in every dead
+fibre, impossible because literal stage one is dead and has
+zero cube. Thus the square pools vanish separately as well.
+This square argument uses six dead labels and the dead literal
+origin, not full sharing.
+
+**Eleven sites and the spare.** Suppose instead that \(d\) is
+active at all six labels. Each selected proper fibre has a
+nonzero dead sum of \(u\) by §15.1 and therefore needs at least
+two dead sites. Numerical zero needs literal origin and a
+nonzero cube; the complementary proper label needs a site.
+This uses eleven. Two unequal nonzero cubes in a fibre use the
+spare wherever they occur: the two mixed moments would force
+both reflected cubes zero in a selected two-site fibre; at
+zero the literal origin is an additional site; and the
+complementary proper fibre would need a second site. If such
+variation occurs, (1) the complementary proper fibre is a
+dirty singleton or the unequal pair, and (2) the nonliteral
+zero sites consist of one dirty site or the unequal pair.
+The two moments kill all complementary nonliteral reflected
+reads, contrary to hypothesis. Hence the nonzero cubes agree
+within every fibre.
+
+The complementary tap now uses the spare. If it is proper,
+that fibre has two dead sites and zero is literal origin plus
+one active site. If it is at zero, zero has literal origin plus
+two other sites, and the complementary proper fibre is an
+active singleton. Each of the four selected proper fibres
+has two sites; its nonzero dead sum forces exactly one active
+cube, and \(u\) is nonzero at the other site only. For the two
+eligible sites in the enlarged complement there is either one
+active and one zero cube, with the assumed nonzero \(u\) at
+the zero cube, or two equal active cubes, with opposite
+nonzero \(u\)-reads. No nonzero sum is needed in this last pair.
+
+**Actual sixths and silent seventh reads.** For \(v\in F_6^+\),
+the six pools \(\sum_{Z_\lambda}u_jv_j\) again have five zero
+moments. If the tap is proper, the zero pool is zero because
+\(v_1=0\) and \(u\) vanishes at its active mate. If the tap
+is at numerical zero, its complementary proper singleton
+is active and has \(u=0\). Thus all six pools vanish. This
+kills every nonliteral zero-cube read of \(v\) on the dead
+mask, and forces equal \(v\)-reads on the equal active pair
+when present. The actual sixth space is therefore detected
+by six **numerical active values**, has rank five there, and
+vanishes on every cubic-zero site. Its sum with its clock
+advance has dimension at least six (otherwise clock
+invariance would include all six independent powers of \(d\)).
+This true seventh bank still vanishes at cubic-zero sites,
+so the full seventh space has silent read rank at most one.
+
+Take the earliest three distinct proper labels \(x_i\) with
+an actual cubic-zero site, cutting at the third such site.
+They exist by the proper weighted sites. There is no earlier
+unit, and any other silent clock through the cut is zero.
+For \(p\) in the three-dimensional space
+\(X\prod_i(X-x_i)\mathcal P_2\), matching the six active
+values by an actual sixth \(v\) costs at most one condition.
+Then \(v=p(C)\mathbf1\) through the full physical cut,
+since both are zero at silent sites and agree at every
+active copy. The genuine seventh \(Av-\Delta^+p\) reads
+\(Jp(x_i)\) there, including the actual diagonals. This
+integral map is injective: if all three reads vanish, the
+fixed degree-four factor has strict constant sign on each
+of the successive intervals with endpoints \(0,x_1,x_2,x_3\)
+in numerical order, so a nonzero quadratic multiplier
+would need an interior root in each interval. Thus there
+are at least two independent silent seventh reads, a
+contradiction. The argument is arithmetic-free.
+
 ## 16. A live literal origin delays the first nonzero live to stage nine
 
 Fix the real width-twenty order-fourteen, twelve-dead

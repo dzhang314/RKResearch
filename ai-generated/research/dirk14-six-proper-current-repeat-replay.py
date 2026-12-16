@@ -3018,7 +3018,8 @@ if '--physical-ten-second-proper-fifteen' in __import__('sys').argv[1:]:
 
 if {'--physical-ten-both-six-closure',
     '--physical-eleven-reverse-five-fifteen',
-    '--physical-eleven-four-varied-unequal'} & set(__import__('sys').argv[1:]):
+    '--physical-eleven-four-varied-unequal',
+    '--physical-eleven-four-varied-uniform'} & set(__import__('sys').argv[1:]):
     def check_physical_fifteen_profiles(run_both,run_five):
         from itertools import combinations
 
@@ -3177,6 +3178,8 @@ if {'--physical-ten-both-six-closure',
         five_counts=[0]*3; five_norms=[1]*3; five_units=[1]*6
         run_four='--physical-eleven-four-varied-unequal' in __import__('sys').argv[1:]
         four_counts=[0]*3; four_norms=[1]*3
+        run_uniform='--physical-eleven-four-varied-uniform' in __import__('sys').argv[1:]
+        uniform_count=[0]; uniform_units=[1]*3
 
         def reverse_five(X,a,P,h,ih,times,evalq,JL):
             sc=lambda value,poly:trim([(value*z)%p for z in poly])
@@ -3230,6 +3233,26 @@ if {'--physical-ten-both-six-closure',
                 for i in range(d):
                     for j,v in enumerate(G):M[i+e][i+j]=v
                 return detq(M)
+            if run_uniform:
+                h5=sumq(sc(ev(card(X[:4],i),y),h[i]) for i in X[:4])
+                assert not add(qcols[1][0],sc(y,h5))
+                mark=add(bcols[1][0],times(h5,bcols[1][1]))
+                roots=[pow(s*inv(r)%p,m,p) for m in (1,2,3)]
+                leads=prod(ev(v2,z) for z in roots)%p
+                distinct=prod(roots)*prod(roots[j]-roots[i]
+                           for j in range(3) for i in range(j))%p
+                Q=P
+                for m,z in enumerate(roots,1):
+                    assert ev(h[w],z)==pow(w*inv(r)%p,m,p)
+                    assert ev(h[x],z)==pow(x*inv(r)%p,m,p)
+                    for _ in range(m):
+                        Q,rem=qr(Q,[-z,1])
+                        assert not rem,(X,roots)
+                assert len(Q)==7 and Q[-1]==1
+                uniform_units[:]=record(uniform_units,[leads,distinct,norm(Q,qr(mark,Q)[1])])
+                uniform_count[0]+=1
+            if not run_five:
+                return
             Xf=[1-z for z in X]
             hb={1-i:([[],[1]] if i==y else [h[i]]) for i in X}
             der=lambda T,z:prod(z-q for q in T if q!=z)%p
@@ -3316,9 +3339,9 @@ if {'--physical-ten-both-six-closure',
             ih={z:mi(h[z],P) for z in X[:4]}
 
             JL={(i,j):J(card([0,*X],j),i) for i in X for j in X}
-            if run_five or run_four:
+            if run_five or run_four or run_uniform:
                 five_units=record(five_units,[norm(P,z) for z in (v2,vr1,lv,h[s],h[w],h[x])])
-            if run_five:
+            if run_five or run_uniform:
                 reverse_five(X,a,P,h,ih,times,evalq,JL)
             if run_four:
                 reverse_four_varied(X,a,P,h,times,JL)
@@ -3406,6 +3429,12 @@ if {'--physical-ten-both-six-closure',
             assert four_counts==[8640,4320,8640] and four_norms==[90884,85488,55317]
             print("four varied masked continuation, inherited first-four guards:",p,720,scalar_guards,five_units)
             print("four varied masked continuation, two paid rows:",p,four_counts,four_norms)
+
+        if run_uniform:
+            assert five_units==[4609,20377,33433,1,1,99990]
+            assert uniform_count==[720] and uniform_units==[13439,37925,40197]
+            print("uniform cyclic fifth, inherited guards:",p,uniform_count[0],scalar_guards,five_units)
+            print("uniform cyclic fifth, monomial deflation:",p,uniform_count[0],uniform_units)
 
     def check_pure_cyclic_raw_masks():
         from itertools import combinations

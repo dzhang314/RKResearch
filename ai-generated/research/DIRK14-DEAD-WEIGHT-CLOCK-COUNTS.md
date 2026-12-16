@@ -17319,3 +17319,197 @@ last-column branch nor \(K=\kappa\). Hence \(K=0\).
 The true \(z\)-test kills the remaining nonclean passive \(a\)-tap,
 so \(\ell A\) is proportional to \(\ell\) by its zero seeded pool.
 This again contradicts full \(E_{11}^+\). No new replay is needed.
+
+### 18.50. Completion of the four-varied chart for uniform nonzero values
+
+Keep the exact hypotheses of §18.48 except that each proper dead
+fibre has **at most one nonzero** forward cube value; a fibre can
+be globally zero. This finishes the four-varied, active-old-\(a\),
+\(M\ne0\) chart at physical eleven. In particular it asserts
+nothing about the other variation counts or the unrestricted width.
+
+**The scalar cyclic test.** Suppose the true forward fourth/fifth
+are \(d\mathcal P_1,d\mathcal P_2\), and a fixed cubic \(h\) gives the
+nonzero forward cube at each active label. The first five proper
+rows are distinct and active. Before them a new first silent row
+fails the seeded short/840/720 checks used in §18.44. If the first
+silent row repeats an active label, subtract its earlier unit-seed
+mate in the causal word flag. It becomes an active seedless raw
+tied to an earlier seed, excluded by the actual §18.23 ingress tests.
+This is a word similarity only. The strict census in this chart
+prevents two active old rows on any clock, so no earlier active
+repeat is concealed here.
+
+Use §18.24's monic degree-twelve first-four quotient
+\(\mathcal P(U)\), at the actual first five clocks \(r,s,w,x,y\).
+The fifth normalized cube \(H\) is the degree-three interpolation
+of the first four cubes. The current-diagonal column of the
+\(ACd\) comparison is zero: \(Xh(X)/c\), \(c=r^3/6\), is the
+degree-four fit on \(0,r,s,w,x\). Thus the second actual marked
+residual of §18.44 itself vanishes at \(H\).
+
+For \(m=1,2,3\) put \(U_m=(s/r)^m\). The exact factor of
+\(\mathcal P\) at \(U_m\) has order at least \(m\). Indeed use
+\(h_\epsilon(X)=c((X-\epsilon)/(r-\epsilon))^m\) in the actual
+first-four moment solves. Modulo \(\epsilon^m\) its origin value
+vanishes, so the true \(d,Cd\) inputs on this cut match
+\(h_\epsilon, Xh_\epsilon\). The constructed scalar discrepancies
+through degree four are \(0,0,d,E(C)d,D(C)d\), with \(E,D\) affine
+and quadratic. The primitive ratios \(Jh_\epsilon/h_\epsilon\)
+and \(J(Xh_\epsilon)/h_\epsilon\) are affine and quadratic modulo
+\(\epsilon^m\) (the constant endpoint terms have higher order).
+Thus the calibrated \(Ad/d,ACd/d\) comparisons are actually
+satisfied modulo \(\epsilon^m\), giving
+\(F,R_1,R_2=0\bmod\epsilon^m\). The physically removed
+\(h_rh_sh_w\) is a unit there, so the padded \(F,G^\flat\)
+resultant vanishes to that order. The derivative of
+\(U(\epsilon)=((s-\epsilon)/(r-\epsilon))^m\) at zero is nonzero.
+The old \(U^3,F_2(U)\) factors are units at these parameters
+(the \(F_2\)-guard is checked). Hence divide exactly by
+\(\prod_{m=1}^3(U-U_m)^m\) before reducing the algebra. The
+degree-six quotient has unit fifth marked norm.
+
+For a removed parameter the actual \(V,W\) recoveries are the
+corresponding monomial ones, by the zero-shift profile and the
+same unit recoveries. Thus \(h\) is a nonzero multiple of \(X^m\).
+Let \(s_0\) mark the cubic-zero sites. At the first proper silent
+row of clock \(z\), the actual cyclic fourth/fifth and scalar
+discrepancies give the primitive reads \(Jh(z),J(Xh)(z)\) of
+\(h(C)s_0=h(C)\mathbf1-d\) and its clock shift. Both inputs
+vanish strictly before that row, including at literal zero.
+Their genuine diagonals would be both \(z/(m+1)\) and \(z/(m+2)\).
+This rejects all removed monomial parameters.
+
+**Six global forward cubic labels.** By §§18.13/17 the reverse
+fifth is cyclic, there are five or six reverse labels, and the
+grade-six mixed \(d\)-cofactor is nonzero. Earn \(b=15\) and the
+five active seeded proper predecessors by the same actual ingress
+of §18.48.
+
+With six reverse labels all dead fibres double. On the five
+actual preceding proper seeds, the weighted reverse detection
+forces one forward-active and one forward-silent dead site, with
+the reverse dead cube solely on the latter. This does not
+require weighted detection at \(a\). Put
+\(D_0=\bigoplus_x\mathbb R d_x\). The true forward sixth is dead,
+and its six local pairings with \(v\) lie on the constant
+cofactor line by \(v\mathcal P_4\). Its local-zero kernel on dead
+coordinates is \(D_0\). If \(F_6^+\subset D_0\), its dimension
+and first advance give rank at least six with zero silent
+trace, and the §15.37 compensation gives two independent
+seventh reads at the first three proper silent labels,
+contradicting the sole remaining direction. Thus
+\(F_6^+=d\mathcal P_3+\mathbb R z\) with \(z\) nonzero on the
+five silent sites just detected. Since the rooted square is
+in \(D_0\), it is in \(d\mathcal P_3\), giving the cubic \(h\).
+A true fifth with a \(z\)-coefficient could not clock-advance
+inside the sixth's one-dimensional silent trace (five distinct
+clocks); a degree-three cubic multiplier cannot advance there
+either. This gives the cyclic fifth and, by one more backward
+grade comparison, the cyclic fourth. Apply the scalar test.
+
+With five reverse labels, use the genuine one-clock sixth
+\(e_\theta\) of §18.17, not a representation of it by the
+rooted square. It cannot be strictly invisible: then \(Ae_\theta\)
+would also be invisible strictly, but independent of \(e_\theta\)
+since a common \(A,C\) invariant dead line annihilates the full
+reverse flag. The seven directions \(d\mathcal P_4,e_\theta,
+Ae_\theta\) would then leave just \(d\mathcal P_4\) strictly
+(the five cubic powers are independent on the at least five
+strict active labels). The true sixth masking the three strict
+varied labels \(T\) fits \(p\) through the strict crop, nonzero at
+old \(a\), zero at \(0,T\). Its real compensated seventh \(Jp\)
+would vanish at the three strict zero cube sites in \(T\);
+four double roots in degree at most seven forbid this. Thus a
+selected triple cannot be on a strict singleton: its actual
+\(\omega_{a\theta}\ne0\) and \(\beta_a e_\theta=0\) would make it
+strictly invisible.
+
+If a strictly missing \(y\) is later active, it is therefore
+a selected double, with zero late reverse cube by its actual
+linear pairing. One of the other raws belongs to an ordinary
+selected double with nonzero old cube, and is active. The last
+is either silent omitted \(a\) or on the distinct selected triple.
+Use the §18.48 one- or two-active mask through all three raws.
+It kills the mixed \(d_y\) pool and the already checked pure
+mask is impossible.
+
+Now all six labels are active strictly. In the omitted double
+\(e_a\) has nonzero old read, since otherwise its literal late
+axis kills the true reverse seventh (and sixth) by the paid
+\(6+7\) pair. A sixth-clean raw with at most two earlier active
+distinct raws is impossible by the scalar and marked taps of
+§18.48. Mask both ordinary active raws and the late \(a\) is
+already silent. Its actual compensated zero read and the
+\(e_a\)-pairing kill the old active read, giving the old pure mask.
+
+Otherwise the selected triple has a strict \(0,h\) pair. If
+its late forward cube is \(h\), the two active dead sites'
+reverse cubes sum to zero. The paid rooted \(de_\theta\)
+(grade nine, paired to \(v\) at grade twelve) kills the active
+part of \(v\cdot e_\theta\), so the old-zero \(e_\theta\)-read
+is zero. A nonzero late reverse cubic would then make the two
+active \(e_\theta\)-reads equal, hence \(e_\theta\parallel
+d_\theta\), impossible. If instead both the late forward cube
+and the old-zero \(e_\theta\)-read vanish, the late \(e_\theta\)
+read is nonzero and again the late reverse cubic is zero.
+In either silent branch the old active \(e_\theta\)-read is
+nonzero (else a literal sixth-clean axis). The mask of both
+ordinary raws then kills the mixed pool via \(e_\theta\),
+giving the same pure veto.
+
+In the remaining triple case the late forward cube is zero
+and the old-zero \(e_\theta\)-read is nonzero. The two old
+\(e_\theta\)-reads differ by \(\beta_a e_\theta=0\) and the actual
+nonzero tap sum. The old active tap is nonzero too, so
+\(M(\theta)\ne0\). Adjust the true sixth masking \(a\) and the
+two other varied clocks by \(e_\theta\) to cancel the strict
+contrast. Its scalar fit on the three late labels \(L\) is
+\(p(z)=M(z)/[\omega_{az}P'_L(z)]\), zero elsewhere, by the actual
+tap sums; the compensated seventh gives the ordinary \(L_1\).
+Mask the first two active raws, with any interspersed silent
+input zero. At a masked \(\theta\) its compensated read is
+zero, so the two actual old reads annihilate the old
+\(e_\theta\)-pair, just like the two true \(\beta_a\) taps.
+Their proportionality is \(\gamma\rho/M(\theta)\) from their
+actual mixed pool. The old aggregate is
+\(\gamma\rho\omega_{a\theta}/M(\theta)\), and by total zero its
+weighted read is the negative of that. This gives the old
+\(L_2\) on the chosen pair, without claiming separate cyclic
+cancellation at \(\theta\). The unchanged §18.44 norm excludes
+these ordinary \(L_1,L_2\) profiles.
+
+**One global omission \(y\).** There are five active clock
+lines \(D_0\); the sixth cannot be all of \(D_0\) by the
+invariant guard. Thus the rooted square in \(D_0\) is already
+in \(d\mathcal P_3\), giving the scalar cyclic test if the
+forward fifth is cyclic (the fourth follows by advancement).
+Otherwise take a true fifth \(f\notin D_0\), since a degree-three
+multiplier within \(D_0\) cannot advance within the sixth
+intersection \(d\mathcal P_3\). Then \(V=F_6^+=d\mathcal P_3+
+\mathbb R f\), \((C-\theta)f\in d\mathcal P_3\) for some scalar
+\(\theta\), and \(V+CV=d\mathcal P_4+\mathbb R f\) has dimension
+six. The four distinct proper strict silent sites are \(T\)
+and \(y\); take the first three with zero \(f\)-read. By the
+six known seventh directions their genuine seventh trace has
+rank at most one.
+
+On the cut through the last selected row, use the degree-six
+hull family \(X\prod_{j\ {\rm selected}}(X-c_j)\mathcal P_2\).
+At the possible sole earlier exceptional silent site use a
+multiple of the actual \(f\) to match its input. Matching all
+remaining active sites by \(d\mathcal P_3\) costs at most one
+linear condition (at most five distinct active clocks, each
+with its actual nonzero cube). This matches every physical
+input. Its compensated seventh gives at least two independent
+primitive traces at the selected three by the double-root
+injection, contradiction.
+
+The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-eleven-four-varied-uniform}\) reuses
+both §18.24's first-four profile and §18.44's actual fifth
+marked columns. At 100931 all 720 roles give products
+[13439,37925,40197] for the \(F_2\) guards, distinct/nonzero
+monomial roots and degree-six quotient norm. All old modes
+are unchanged. The analytic factor orders above precede the
+§13 split lift; no real chart is inferred from a modular gcd.

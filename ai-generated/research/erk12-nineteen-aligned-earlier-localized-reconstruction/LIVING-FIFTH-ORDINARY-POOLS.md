@@ -534,3 +534,110 @@ Thus \(N=11\) throughout the stated constant multiplier,
 entirely raw pole subcase. The finite computation is only
 the five forced labels, not a tableau-parameter search.
 No repository edits.
+
+
+## Raw origin is impossible at the rank-three constant multiplier
+
+**Scope and result.** The real strict ordinary order-12 width-19
+earlier-localized aligned invariant-third living-fifth chart of
+head length three, with \(P\) constant nonzero and \(\sigma\)
+entirely raw at its nonunit pole. The literal origin must
+be living. No assumption on whether the actual terminal
+marker belongs to \(V\) is made. This is not an exclusion of
+the remaining living-origin chart.
+
+Use the paid cubic fit, the no-raw-sixth-spill result and
+exact \(N=11\) pool count from
+[the constant-multiplier count](#eleven-ordinary-pools-at-constant-head-multiplier).
+For raw origin the cubic fit is always paid by its own
+raw model axis or by the terminal, regardless of the
+terminal-contained alternative. There are exactly three
+anchored raws; with the raw origin, fifteen sites are
+living. The constant multiplier puts at least eleven
+nonzero \(w\)-reads on distinct living labels, and the
+signed clean mask needs at least four physical slots.
+Thus the four clean living slots are distinct effective
+mask labels and include the terminal. A clean numerical-zero
+label among them would supply both endpoints, force the
+endpoint Lobatto cubic mask by the clean hull orthogonality,
+and contradict the paid last-clean reverse primitive
+by its mod-five leading term, exactly as in the cited
+note. Write the three nonterminal clean clocks in physical
+order as \(x,y,z\), all nonzero and distinct.
+
+## Recover exactly the previously excluded polynomial pencil
+
+Put \(T=XD_5\), and let \(L\) be the shifted Legendre
+polynomial of degree six with \(L(0)=1\). The genuine
+raw origin-read-one vector \(v_0\) is \(e_1\) if the origin
+is not on \(\sigma\)-support, and \(e_1+e_p\) if it is.
+In the second case \(\sigma\) is the literal zero pair:
+its raw support values of \(U\) are constant, and a
+two-dimensional anchored \(U\) on the four raws forces
+at most this pair if the origin belongs to the support.
+The scalar model of \(v_0\) is \(L\) by the origin anchor
+and its six zero ordinary moments. Thus \(G=L(c)-v_0\)
+is a genuine sixth pure, and \(G_{19}=1\) shows it
+generates \(F_6/V\), since \(V\) is zero at the terminal.
+
+Let \(\lambda=1-1/(42b_{19})\). The actual terminal
+pure \(\tau=T(c)-e_{19}/(42b_{19})\) has
+\(\tau-\lambda G\in V\) by this terminal read, hence
+\[
+                       T(t)=\lambda L(t)\qquad(t=x,y,z)
+\]
+because all \(V\)-reads vanish on these clean living rows.
+The clean mask integrates \(\varphi\) through degree eight,
+where \(\varphi\) is the actual cubic fit (possibly lower
+degree). Testing its clean hull times \(\mathcal P_4\)
+shows that
+\(\varphi(X)(X-x)(X-y)(X-z)\) is orthogonal to
+\(\mathcal P_4\) for \((1-X)dX\). That degree-at-most-six
+room is the two-dimensional span of \(T,L\). These have
+no common root (\(T=XL'/42\), \(L(0)=1\), and the roots
+of \(L\) are simple). Comparing the common root \(x\)
+identifies the normalized polynomial with \(T-\lambda L\).
+This includes its degree-five leading drop.
+
+## The actual two-read callback
+
+On the raws gauge \(\Delta=\varphi(c)-w\) by \(U\) so that
+only zero-clock discrepancy can remain. If the literal
+origin is off \(\sigma\)-support, the anchored raw
+part kills \(\sigma\), hence \(h\) (constant multiplier,
+wholly raw \(\sigma\)), and lies in the genuine anchored
+raw \(E_6\) kernel \(U\). If the origin is on support,
+only the literal zero pair is exceptional; the other
+two silent raw axes span \(U\). Thus \(C\Delta\) and
+\(C^2\Delta\) have zero raw reads. They are genuine
+grades at most four and five respectively, since
+\(w,Cw\in F_4\), \(\deg\varphi\le3\) and \(U\) is invariant.
+
+Let \(I_j(t)=\int_0^t X^j\varphi(X)\,dX\).
+At the first nonterminal clean receiver \(x\),
+strictness and \(F_5\)-rawness *at that receiver* give
+\(I_1(x)=0\). At \(y\) only the earlier clean receiver
+\(x\) can contribute to these two advances. In grade
+five the read is exact there; in grade six the
+clean error is one common multiple of \(L\), since
+\(F_6=V+\mathbb RG\). Eliminating the actual \(A_{y,x}\)
+tap gives
+\[
+      I_1(x)=0,\qquad
+      L(x)\bigl[I_2(y)-xI_1(y)\bigr]
+       =L(y)\bigl[I_2(x)-xI_1(x)\bigr].
+\]
+No wholly raw sixth space is assumed.
+
+These are precisely the first pencil and the paid
+two-read veto \((*)\) in the published earlier-localized
+reconstruction README §11, subsection **The remaining
+two fits and a shared two-read veto**. Its complete
+degree-five and cubic characteristic-zero valuation
+argument uses only this \(T-\lambda L\) pencil, these
+two equations, and that \(x,y\) are distinct nonzero
+roots in the clean hull. It does not use the older
+noncore third-space hypotheses once those inputs are
+supplied. All are obtained here from the actual
+low-grade reads. Hence the raw-origin inventory is
+impossible. No new arithmetic or repository edits.

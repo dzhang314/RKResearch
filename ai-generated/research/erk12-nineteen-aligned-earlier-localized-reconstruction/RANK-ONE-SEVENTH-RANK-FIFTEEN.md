@@ -81,3 +81,25 @@ Use its one-escape filtration to write
 For the second equality use the escaping last mark of \(\rho\). In particular \(K\) truly kills \(E_7\). At an early omitted local equation \(s\in K\), \(sA\in\operatorname{Ann}E_6\) follows from \(AE_6\subset E_7\), even if \(s\notin L_4\). This replaces the sole use of a genuine grade-four backward core in the early-deletion veto. The original \(L_5\) still supplies the reflected tests on \(E_6\), and the original terminal-alias/one-spill providers are unchanged.
 
 All remaining parts of the unified comparison use only these numerical annihilators, \(KE_7=0\), and the original exact-order payments. For \(r=0\) read \(P_{-1}=0\): there are eleven retained comparison positions, three or four structural anchored raws, at least three head labels, the single \(\bar\rho\) sixth annihilator, and the full projected \(E_7\). Its suffix dimensions after sites six and seven are automatically four and three, while sixth-prefix surjectivity uses the same \(r+7=7\) scalar moments. Thus the existing continuation and first-read guards still apply. This is a scope widening of the shared proof, not a new scalar case. It leaves open the true sixteen-dimensional seventh room.
+
+
+## The calibrated exclusion uses a linear seventh bank, not all rooted grade seven
+
+The unified rank-one wholly raw exclusion and its numerical-seventh addendum extend to
+\[
+                    \dim(E_6+C E_6+A E_6)=15
+\]
+even if the **actual rooted** \(E_7\) has dimension 16. Keep real ordinary aligned width nineteen, true \(W=L_5=\operatorname{Ann}E_6\) rank five, \(f_5=5,f_6=7\), invariant four-core \(F_5=U+\mathbb Rw\) wholly raw. Use
+\[
+                      {\cal A}=E_6+C E_6 .
+\]
+Since invariant \(W\) would localize wholly raw \(F_5\) into an invariant pure intermediate in \(F_6\), \({\cal A}\) strictly contains \(E_6\). The hypothesis therefore gives \(\dim{\cal A}=15,\ A E_6\subseteq{\cal A}\) and the same exact one-escape description \(W=K+\rho P_r,\ \operatorname{Ann}{\cal A}=K+\rho P_{r-1}\) as the numerical-seventh addendum.
+
+In the unified proof replace its transported grade-seven comparison space by \(\pi{\cal A}\) and its seventh pure space by \(\pi(F_7\cap{\cal A})\). This retains every required property:
+
+* \(K\) kills \({\cal A}\), and \(KA\subset W\); these are precisely the two original forward uses of its admission grade (true insertion/paid models, and the early \(sA\) veto).
+* \({\cal A}\) contains all degree-seven scalar evaluations, because \(P_6(c)\subset E_6\). Thus \(E_7={\cal A}+F_7\). The terminal alias rank \(f_7=\dim E_7-6\) yields \(\dim(F_7\cap{\cal A})=15-6=9\), even if \(f_7=10\). The invariant \(U\) is inside this intersection, hence the projected cap is five as before.
+* The grade-seven models in the consumers are obtained only by a single last \(A\)-advance or clock mark on a genuine grade-at-most-six lift, or are scalar/terminal columns. In particular the commutators \(B(CY+BY)-CBY\) start on grade-at-most-five \(Y\); their two terms have final inputs of grade at most six. Every such column lies in \(\pi{\cal A}\), with differences of equal scalar model in \(\pi(F_7\cap{\cal A})\). No grade-seven nonlinear lift of the shortened comparison is used. Previously measured output scores, supported-space bounds, pure detection and the residue/computation checks require only these columns.
+* All marked output tests remain genuine at grade at most seven; the omitted \(K\)-reads vanish also after any clock mark by locality/invariance. The reflected primitive is still the original true \(L_5\) test on \(E_6\) and uses the actual \(AE_6\subset{\cal A}\).
+
+Thus the same early calibration, output concentrations, and calibrated Seven/Eleven continuation exclude dimension fifteen for the *linear* bank. This does not identify the original rooted \(E_7\) with that bank. In a one-escape true-rank-sixteen survivor, \(E_7={\cal A}+AE_6\) must be filled by an actual extra primitive. In the late localized \(W=hP_3+\mathbb R\sigma,\ L_4=hP_2\) case, \(\operatorname{Ann}{\cal A}=hP_2+\mathbb R\sigma\), so necessarily \(\sigma A\notin W\): otherwise all actual \(AE_6\) would lie in \({\cal A}\). The remaining phase is not solely a nonlinear product at grade seven.

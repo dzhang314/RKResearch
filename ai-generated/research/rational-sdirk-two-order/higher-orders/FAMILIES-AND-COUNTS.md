@@ -299,14 +299,19 @@ support unbounded \(p\).
 ## One extra clock improves the paid-field size cutoff
 
 **Theorem.** The above written diagonal-one construction has the same
-exact ordinary order and stage bound under the weaker hypothesis that
-the paid field is infinite or has size \(>3p\). The same holds for a
-nonzero commutative semilocal ring with \(p!\) a unit and such residue
-fields. In particular it covers every finite field of extension degree
-at least two over its prime field when \(p!\) is invertible:
-for \(p\ge3\) its size is at least \((p+1)^2>3p\), and the two small
-seeds above need no size condition. No claim is made for all paid prime
-fields or all paid rings.
+exact ordinary order and stage bound over a paid field \(K\) if it is
+infinite or satisfies the following size condition. For \(p\ge199\), put
+\(N=\lfloor(p-1)/2\rfloor\) and \(L_N=\lfloor\sqrt{N/2}\rfloor\); it suffices that
+\[
+             |K|>\max\{3N+10L_N+9,\;2N+257,\;p+2\}.
+\]
+This threshold is \((3/2)p+O(\sqrt p)\) and is smaller than \(3p\).
+For \(3\le p<199\) keep the previous bound \(|K|>3p\); the two seeds
+need no size condition. The claim also holds for a nonzero commutative
+semilocal ring with \(p!\) a unit if each residue field satisfies the
+condition. In particular every paid finite field of extension degree
+at least two qualifies, since \((p+1)^2>3p\) for \(p\ge3\). This does not
+cover all paid prime fields or all paid rings.
 
 **Free the degree-\(t\) moment.** At a lift to order \(t\ge3\) take
 \(t+1\) distinct sites with unit differences. Prescribe the moments
@@ -377,26 +382,35 @@ with \(n\le m+L_m\). It cannot have expired already at \(n\).
 Since \(L_m\le L_n\), there are at most \(L_n\) such older cohorts
 with at most \(2L_n+6\) labels each. So earlier births charge at
 most \(n+6L_n\) to the exponent of this new variable.
-Let \(2N+1\le p\) be the largest odd lift. A birth at \(n\) has
-at most \(n+3\) head rows even before subtracting any older copies,
-so at most \(n+2\) same-birth partners. This also covers the \(101\)
-free head slots at \(n=99\). The nested fixed pin set has at most
-\(N\) elements. For a nonempty mixed sample at lift \(2m+1\), the
-paid old order is \(P=2m-1\) and its decoder depth \(d\) satisfies
-\(2d-P-1>0\), hence \(d\ge m+1\). The determinant then charges
-\(P-d+1\le m-1\) per sampled label. Each label is sampled at most
-twice, including the distinct bootstrap preparation batches.
-Together the exponent bound is
+Let \(2N+1\le p<2N+3\) be the last odd lift. Each marked cohort
+at birth \(m\ge100\) is pure through \(m+L_m+2\). In lift \(m+1\),
+choose disjoint samples within it for the base bank (two marks) and
+the deep bank at unchanged depth or the intermediate bank at a depth
+increase (\(2L_m+2\) marks). Their sum \(2L_m+4\) fits within
+\(H_m=2L_m+6\). At a depth increase the deeper bank uses the newly
+prepared batch, not those marks. The bootstrap's size-100 and size-101
+samples and the 70 startup preparations already come in distinct
+batches; the virtual copies are never sampled. Thus each label belongs
+to at most one mixed determinant. At odd lift \(2m+1\) the old order
+is \(P=2m-1\); a nonempty mixed bank has \(2d-P-1>0\), hence \(d\ge m+1\).
+It charges at most \(P-d+1\le N-1\) to each sampled label.
+
+For \(n\ge108\) there are only \(n+3-t_n=H_n+P_n+3\le4L_n+11\)
+actual head births, so same-birth pairs charge at most \(4L_n+10\)
+to any variable. For \(99\le n\le107\) keep the looser bound \(n+2\),
+also valid for the 101 free bootstrap rows. The nested fixed pin
+sets contain at most \(N\) distinct pins. Combining the old-birth,
+same-birth, pin and sample charges gives
 \[
- n+6L_n+(n+2)+N+2(N-1)
- \ \le\ 5N+6L_N\ \le\ 6N\ <\ 3p.
+ \begin{array}{ll}
+ (n+6L_n)+(4L_n+10)+N+(N-1)\le3N+10L_N+9,& n\ge108,\\[2pt]
+ (n+6L_n)+(n+2)+N+(N-1)\le2N+257,& 99\le n\le107
+ \end{array}
 \]
-Here \(L_N=\lfloor\sqrt{N/2}\rfloor\), so \(6L_N\le2L_N^2\le N\)
-for \(N\ge99\). The initial one-order lifts and the final even lift
-have no repeated label from an earlier lift, no pins, and no mixed
-gates; their exponent bound is just \(p\), including for targets
-\(3\le p<199\). Weight selection forbids at most \(p+2<3p\) choices
-of the free moment.
+since \(L_{107}=7\). The initial one-order lifts and the final even
+lift have no reused labels, pins or mixed gates, so their bound stays
+\(p\). The separate weight and final-exactness choice forbids at most
+\(p+2\) values.
 
 For a polynomial with a nonzero coefficient at a full-total-degree
 monomial \(\prod_i u_i^{e_i}\), choosing \(e_i+1\) candidate values at
@@ -404,9 +418,31 @@ coordinate \(i\) suffices for a nonzero grid evaluation. Indeed, apply
 in each variable the Lagrange coefficient functional at degree \(e_i\).
 It kills any smaller exponent, and every other monomial of total
 degree at most \(\sum_i e_i\) has a smaller exponent somewhere.
-A field of size \(>3p\) supplies all these grids. A semilocal ring
+A field of the stated size supplies these grids. A semilocal ring
 again uses the residue-field choices and CRT, making all scheduled
 gate values units. The Newton solves, actual mixed samples, literal
 folds, and count are those of the preceding construction.
 This strengthens only the written coefficient-domain theorem, not
 the finite table or the scope of the native Lean results.
+
+**Limit of this gate-product certificate.** For \(N\ge108\), put
+\(L=L_N\). Of the \(t_N\) labels copied into the last odd lift, at
+least \(k=t_N-4(L-1)\ge N-8L-4>0\) were used in a deep or intermediate
+bank immediately after birth: that bank used all but four marks in
+each of the last \(L-1\) cohorts. For such a label born at \(m\),
+the bank used \(P=2m+1\), \(d=m+L_m+2\). The unique top-total-degree
+monomial of that determinant forces an exponent \(m-L_m\ge N-2L+1\).
+The \(N-1\) fixed-pin factors in the last odd lift force a further
+\(N-1\) powers of the same label. The selected labels occur together
+in that lift, so their pair differences contain their Vandermonde.
+Every term of this Vandermonde has exponents \(0,\ldots,k-1\) in some
+order. Hence every monomial in the product's top-degree part has
+some selected exponent at least
+\[
+                    2N-2L+k-1\ge 3N-10L-5 .
+\]
+Other factors only add exponents; cancellation cannot create an
+absent monomial. For \(|K|\le3N-10L-5\) no other variable order or
+full-total-degree monomial of this product can give a coefficient-grid
+certificate. This does not rule out assignments by another argument,
+a different schedule, or tableaux over those fields.

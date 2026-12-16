@@ -12657,6 +12657,16 @@ falls under (i): the old raw \(a\)-tap of \(\mathfrak w\) is
 \(-\delta^2\) by its zero pool, and the paid
 \(\mathfrak w(C-t)(C-u)d=0\) isolates that old cube.
 
+**Paid state plateau.** On a leading crop with all seven labels
+\(0,S\) and literal seed \(\mathbf1\), suppose at most two clocks vary in \(d\), each with
+two levels, and some \((c,d)\) state repeats. If a true fifth
+matches a scalar fit of degree six with nonzero leader, the fit
+adds all scalar cardinals to the fifth: degrees zero through
+five are already paid. The columns \(d,Cd\) separate the state
+contrasts at the varying clocks. A state-constant sixth then
+coincides with the fifth on this proper subspace. Causal
+\(A,C\) keep all forward words there, contrary to full \(E_{11}^+\).
+
 **The old \(a\)-cube is zero.** Now \(M=\eta(X-a)\), \(\eta\ne0\),
 so each of the five labels \(D=S\setminus\{a\}\) has an active
 cube. At a fibre with a constant cube its value is
@@ -12687,17 +12697,10 @@ sixth already spans the eight state functions. There is at most
 one seventh direction outside; if any sixth goes outside,
 the same rank-nine plateau results.
 
-Otherwise write \(T=\{t\}\). The two-dimensional row space \(W\)
-of zero-sum taps on the two equal pairs \(a,u\) annihilates
-the whole sixth crop. For \(v\in W\), the actual \(\ell=vA\)
-kills \(E_5^+\), so its scalar pools are \(\rho/H'\).
-The true \(\ell(C-t)d=0\) is
-\(\rho\eta\sum_{x\in D}(x-t)K(x)/H'(x)=0\); the old-\(a\)
-scalar guard of §18.6 gives \(\rho=0\). Then \(\ell d=0\)
-kills both raw \(t\)-taps (all other paired contributions are
-equal-cube). Thus \(\ell\in W\), which is also invariant under
-\(C\). The physical rows in \(W\) kill the seed and hence all
-forward words, again impossible.
+Otherwise the sixth is state-constant and \(T=\{t\}\).
+The old-\(a\) scalar guard of §18.6 gives the nonzero
+leader \(\eta\sum_D(x-t)K(x)/H'(x)\) of the true fifth
+fit of \((C-t)d\). The paid state plateau applies.
 
 **Both off-current contrasts with \(\kappa\ne0,\delta=0\).**
 Put \(q=(X-t)(X-u)\), \(B=S\setminus\{t,u\}\) (includes \(a\)).
@@ -14716,15 +14719,9 @@ functions in the sixth, so the causal sixth and seventh
 prefix spaces plateau. If there are two levels, the sixth
 already spans all eight state functions and there is room
 for at most one seventh outside them. Any non-state-constant
-sixth again causes a plateau. Otherwise take the nonzero row
-space \(W\) annihilating all eight state functions. For
-\(v\in W\), the actual \(\ell=vA\) kills \(E_5^+\), so its
-scalar pools are \(\rho/H'\). The identical §18.12 test
-\(\ell(C-t)d=0\) forces \(\rho=0\). Then \(\ell d=0\)
-separates the two \(t\)-level sums, so \(\ell\in W\).
-This works also when the redundant pair is at \(t\) or
-three equal states are at \(a\). Right \(A,C\) invariance
-and the zero seed pairing contradict full \(E_{11}^+\).
+sixth again causes a plateau. Otherwise the same old-\(a\)
+guard as in §18.12 gives a nonzero top coefficient for the
+true fifth fit of \((C-t)d\), and the paid state plateau applies.
 
 **A strict contrast and a true sixth.** Assume now
 \(\kappa=0\); let \(\tau\) be the one varying clock, or
@@ -14756,13 +14753,9 @@ zero through ten, and \(Jp(a)=0\) also follows from the
 actual \(\beta\) rule on this fit.
 
 If there are at most two \(\tau\)-levels, the strict
-nine rows have at most eight states. If all sixths are
-state-constant strictly, take their strict state
-annihilator \(W\). For \(v\in W\), \(vA\) is still
-strictly supported, has scalar pools \(\rho/H'\), and
-the two paid \(q_j(C)d\) tests give \(\rho F_j^*=0\).
-The zero scalar pools and the \(d\)-test put \(vA\) back
-in \(W\), giving the same invariant contradiction.
+nine rows have at most eight states. A state-constant
+sixth contradicts the paid state plateau of §18.12 on
+this strict crop, using whichever \(q_j(C)d\) has \(F_j^*\ne0\).
 In particular an independent square supplies the whole
 state-constant sixth \(d\mathcal P_3+\mathbb R d^2\).
 In the uniform case independence is §18.4's nonsingular
@@ -14850,18 +14843,12 @@ therefore vanishes. This is the §18.17 quintic with
 \(\psi=t\). Its checked leader and root values exclude
 \(M(a)=0\) and all other proper roots.
 
-If all sixths agreed at \(s_0\) and current, the physical
-contrast \(v=e_{s_0}^{\mathsf T}-e_{10}^{\mathsf T}\)
-would kill \(E_6^+\). Then \(vA\) has scalar pools
-\(\rho/H'\); its \(f\)-test gives \(\rho[X^6]p_0=0\).
-If the leader vanishes, §18.11's same signed-fit proof
-uses this degree-five fit, not a nonzero \(\kappa\):
-the unchanged \(Jp_0(t),R(a)\) guards fill the seventh
-with state-constant reads, again a plateau. Otherwise
-\(\rho=0\), and the two \(d,Cd\) tests on \(vA\) separate
-its two varying blocks. It is then supported on the
-equal-state pair with sum zero, hence on \(v\). This
-right-\(A,C\)-invariant seed annihilator is impossible.
+If all sixths agreed at \(s_0\) and current, the sixth
+would be state-constant. With \([X^6]p_0\ne0\), the
+true fifth \(f\) pays the state plateau of §18.12.
+With zero leader, §18.11's signed-fit proof uses this
+degree-five fit, not a nonzero \(\kappa\): the unchanged
+\(Jp_0(t),R(a)\) guards give the seventh state plateau.
 
 **The unaligned sixth.** The square is consequently
 dependent, \(d^2=dQ_3(C)\), since an independent square
@@ -15237,7 +15224,18 @@ If \(\kappa\ne0\), choose \(q=X-a\). The actual \(\mathfrak w(C-a)z=0\) gives th
 \]
 Its constant coefficient is a checked unit; write \(N\) in the remaining two homogeneous coordinates. The adjusted genuine fifth \(qz\) matches \(p_q\) including the current, where its true read and \(p_q(a)\) both vanish. Hence \(\kappa[X^6]p_q=0\). On \(D\), every \({\cal T}_U(Jp_q)\), \(U\subset D\) of size four, is a homogeneous binary quartic in \(N\). The exact full coefficient rank at degree seven excludes any common projective root.
 
-If \(\kappa=0,\delta\ne0\), the actual \(\mathfrak w\)-tap at old \(a\) is \(-\delta^2\), so \(z_a=0\). All genuine sixths vanish there (the two axes and \(z\mathcal P_2\) vanish). Its actual row \(\beta^{\rm old}\) integrates degree five and kills the dirty and spare taps by the genuine \(Ad,Ae_s\) of degrees four and six. The actual \(\beta-\beta^{\rm old}\) pools are \(\rho/H'\). Both rows kill \(z,Cz\), since \(z\) is genuinely fourth, hence the two corresponding advances have grades five and six. In the five \(D\) terms the numerator is \(N/(X-a)\), of degree at most one, over \(\omega_x P_D'(x)\). The two equations for \(\rho\ne0\) are precisely the old §18.1 signed two-by-two mask, contradiction. Thus \(\rho=0\). The actual rows agree on every singleton and on the measured \(\tau\) (both its spare taps are zero); both ignore the dirty axis. They differ only on the two \(a\)-slots, where the old row has its entire pool at its own diagonal and the new one has current \(\delta\). Therefore \((e_{\rm current}-e_{\rm old})^{\mathsf T}A=\delta(e_{\rm current}-e_{\rm old})^{\mathsf T}\). This same-clock row kills the actual seed, contradicting full \(E_{11}^+\). No new arithmetic is involved.
+**Clean-old-\(a\) comparison (\(\kappa=0,\delta\ne0\)).** The sole
+strict \(\mathfrak w\)-tap \(-\delta^2\) gives \(z_a=0\). The two axes and
+\(z,Cz,C^2z\) span the sixth on the crop, so the clean old row
+\(\beta^{\rm old}\) integrates degree five and kills
+\(d,e_s,z,Cz\) by their actual advance grades \(4,6,5,6\); so does \(\beta\).
+The difference has pools \(\rho/H'\). On \(D\) the reads are
+\(z_x=n(x)/(\omega_xP_D'(x))\) with \(n=N/(X-a)\) nonzero affine.
+The two tests on \(z,Cz\) are §18.1's signed pair, so \(\rho=0\).
+Both rows ignore the axes; the equal pools give equal taps off the two \(a\)-slots.
+Causality gives \((e_{\rm current}-e_{\rm old})^{\mathsf T}A
+=\delta(e_{\rm current}-e_{\rm old})^{\mathsf T}\), a same-clock, seed-zero
+invariant line, contrary to full \(E_{11}^+\). Only the affine shape on \(D\) was used.
 
 **The last measured column when \(\kappa=\delta=0\).**
 
@@ -15312,7 +15310,10 @@ If \(\kappa\ne0\), \(\mathfrak w(C-a)z=0\) fixes projective \(N=T_0 X-T_1\). The
 \]
 The exact unit in every one of these thirty roles contradicts it, without dividing any candidate reading.
 
-If \(\kappa=0\), then \(w_a=-\delta^2\), so the true fourth \(z\) has \(z_a=0\). All true sixths are clean at old \(a\) by the two axes and their three measured \(z\)-shifts. Its actual row integrates degree five and kills both dirty and spare taps by their actual primitive grades four and six. As in the measured fifth-only proof, subtract it from \(\beta\): scalar pools are \(\rho/H'\), and the two paid reads on \(z,Cz\) give the original §18.1 signed two-by-two tests against \(N\) on \(D\). Thus \(\rho=0\); actual taps coincide at every other clock and the two \(a\)-taps differ by \(\delta(e_{\rm current}-e_{\rm old})^{\mathsf T}\). The zero-sum same-clock row is then \(A,C\)-invariant, contrary to full \(E_{11}^+\).
+If \(\kappa=0\), then \(w_a=-\delta^2\ne0\).
+The \(n=N\) affine shape on \(D\), the two genuine axes and
+the three sixth shifts give the clean-old-\(a\) contradiction
+of §18.29 verbatim, without a measurement at old \(a\).
 
 **Shared replay.**
 

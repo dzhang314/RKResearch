@@ -1,0 +1,13 @@
+module
+
+import RKCert.ReviewedNative.Chronological.DIRKWordStageCoefficient
+
+open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.Chronological
+
+#check @HasACWordOrder.dirk_stage_coefficient_two_slack
+#check @HasOrder.dirk_stage_coefficient_two_slack
+#check dirk_two_slack_ledger_order498
+
+#print axioms HasACWordOrder.dirk_stage_coefficient_two_slack
+#print axioms HasOrder.dirk_stage_coefficient_two_slack
+#print axioms dirk_two_slack_ledger_order498

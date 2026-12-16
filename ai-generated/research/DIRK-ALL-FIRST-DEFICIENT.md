@@ -275,5 +275,6 @@ local application follows from \(p\ge 2N\) and invertibility of \(p!\).
 The cleared tall condition forces that invertibility; reduction modulo
 a maximal ideal therefore gives the same bound over any nonzero
 commutative unital ring, without changing the number of stages. Only
-linear word conditions are needed. The Lean-certified floor remains
-1,320 at order 256.
+linear word conditions are needed. The [general Lean theorem](../lean/RKCert/ReviewedNative/Chronological/DIRKWordThirdGainClosed.lean)
+certifies this count for every word order at least twelve, including
+1,350 stages at order 256.

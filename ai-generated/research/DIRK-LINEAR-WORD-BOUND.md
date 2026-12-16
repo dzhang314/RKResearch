@@ -21,11 +21,13 @@ improves every written DIRK threshold from the third onward by two grades.
 The [grade-eighteen proof](DIRK-THIRD-GAIN-18.md#consequence-for-the-stage-floor)
 then lowers the third threshold from 19 to 18, giving 1,342 stages at order 256. The [fourth-rank improvement](DIRK-FOURTH-GAIN-33.md#stage-count)
 raises it to 1,344. The [general first-deficient proof](DIRK-ALL-FIRST-DEFICIENT.md#consequence-for-the-uniform-stage-count)
-raises it to **1,350**. These are written bounds, not the Lean baseline below.
+raises it to **1,350**. The [general Lean theorem](../lean/RKCert/ReviewedNative/Chronological/DIRKWordThirdGainClosed.lean)
+now certifies this strengthened count for every word order at least
+twelve. The older calculation below is retained for comparison.
 
 ## Count the same residual layers from both ends
 
-At order 256, linear word conditions alone force **1312 DIRK stages**
+In the earlier calculation, at order 256, linear word conditions alone force **1312 DIRK stages**
 and **1427 ERK stages**. Ordinary rooted order raises the explicit bound to **1428**. The
 change is to stop near the middle and use the same matrix estimate on
 both sides. There is no need to turn the backward rows into a tableau
@@ -240,6 +242,34 @@ total 1298. The central count is 129 in both cases.
 
 ### Asymptotic and all-order coefficients
 
+The [sharpened all-order bound](../lean/RKCert/ReviewedNative/Chronological/DIRKWordStageCoefficient.lean)
+gives
+\[
+  s \ge \frac{3646}{498^{3/2}}\,p^{3/2}
+     \quad \left(\frac{3646}{498^{3/2}}=0.3280746318\ldots\right)
+\]
+at every positive order over any nonzero commutative unital ring.
+Time-dependent linear word conditions suffice. Lean states the
+inequality as \(3646^2 p^3\le498^3 s^2\), so the coefficient
+comparison requires no square roots in the coefficient ring.
+
+For \(12\le p<2304\), the two charges for threshold \(d_k\)
+sum to \(\max(0,p+1-2d_k)\); the exact count is the sum of
+these charges plus \(\lceil p/2\rceil+1\). The finite check
+uses this count and the earlier small-order bounds, with equality
+only at \(p=498\) and count \(3646\). For \(p\ge2304\),
+the earlier inequality \(s>p^{3/2}/3-p/4\) gives
+\(s/p^{3/2}>21/64\). The comparison to the new coefficient is
+exact: \(21^2 498^3-64^2 3646^2=16{,}720{,}136>0\).
+The count itself satisfies the same strict tail inequality:
+for \(m=\lfloor\sqrt p/2\rfloor\), the comparison sum \(H\)
+below and the improved thresholds give
+\(B(p)\ge H-m(m+1)+6m-4>p^{3/2}/3-p/4\) for \(p\ge2304\).
+The coefficient is therefore sharp for the counting bound,
+not for the actual minimum number of stages. The leading asymptotic
+coefficient of the count is still \(1/3\).
+
+
 The displayed word bounds in both classes have leading coefficient
 \(1/3\), but opposite linear corrections:
 \[
@@ -248,7 +278,7 @@ The displayed word bounds in both classes have leading coefficient
 \]
 The ERK count strictly exceeds \(p^{3/2}/3\) at every positive
 order. For DIRK, \(1/3\) is only asymptotic. The sharp shared
-coefficient for this count at all positive orders is \(23/18^{3/2}\).
+coefficient for the earlier count in this section at all positive orders is \(23/18^{3/2}\).
 
 For \(p\ge4\) write \(t=\sqrt p/2=m+\delta\), with
 \(m=\lfloor t\rfloor\) and \(0\le\delta<1\). Use the comparison sum

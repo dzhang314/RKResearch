@@ -253,3 +253,284 @@ to \(U\) there. It follows that \(d^3\in\operatorname{span}(d,d^2)\),
 forcing a common quadratic on the nonzero values. If \(d^2\)
 is proportional to \(d\), only one nonzero value occurs.
 All this describes a remaining case, not its exclusion.
+
+## 4. The surviving eleven-stage zero-weight mask
+
+**New result.** If all weighted clock pools of the one live seventh
+direction are zero, there is **no nonliteral zero-diagonal endpoint**.
+In particular, by the published five-zero endpoint theorem, that
+branch is impossible with exactly five zero diagonals. If any pool
+is nonzero, the first two distinct nonzero live clocks outside
+\(\Lambda\) both debut at proper live zero-diagonal stages. The latter
+branch is not excluded.
+
+### The pool split and exact clock inventory
+
+The nine live positions include literal row 1, at clock zero and
+with zero diagonal, and literal row 20, at clock one and with zero
+diagonal. Here live means nonzero individual output weight.
+Row 1 is live because none of the dead labels is zero.
+Let \(w\) be a nonzero vector in the live image of \(F_7^+\); use
+\(\beta_\theta=\sum_{c_i=\theta}b_i\) for the quadrature pool and
+\(M_\theta=\sum_{c_i=\theta}b_i w_i\) for the pure pool (only live
+indices matter). Then \(w_1=0\), and the seven scalar moments
+\(\sum_\theta M_\theta\theta^j=0\) for \(0\le j\le6\) are paid.
+
+There are at least seven distinct **nonunit** labels with
+\(\beta_\theta\ne0\): otherwise integrate \(1-x\) times the square
+of their at-most-six-label hull, of degree at most thirteen.
+The scalar value is zero while the integral is strictly positive.
+With literal terminal row 20 this ensures at least eight distinct
+live numerical labels; at most one label can be doubled, and no
+label can be tripled.
+
+Use the terminal model from DIRK-EVEN-TIGHT-BORDERS.md, scaled as
+\[
+ {\cal T}(x)=56b_{20}xD(x),\qquad
+ D(x)=429x^6-1287x^5+1485x^4-825x^3+225x^2-27x+1.
+\]
+Thus \(D(1)=1\); it is the normalized derivative of the shifted
+Legendre polynomial of degree seven and its six roots are all in
+\((0,1)\) by the positive Jacobi orthogonality. The literal
+axis difference \(e_{20}-{\cal T}(c)\) is a seventh pure, so its
+live image is a multiple of \(w\).
+
+* **Some \(M_\theta\ne0\).** Vandermonde forces at least eight
+  distinct nonzero pure pools. Since \(w_1=0\), all the other
+  eight live sites have nonzero read and are at distinct clocks.
+  In particular the unit clock is unique among live stages (the
+  terminal), and \(w_{20}\ne0\); terminal order is exactly six,
+  since all sixth rooted pures vanish there and some seventh pure
+  does not. If \(b_{20}\ne1/56\), the terminal axis difference
+  has nonzero live image. Since the model vanishes at zero, this
+  implies there is no other live origin and there are nine
+  distinct live clocks; every nonterminal live site other than
+  row 1 avoids all roots of \({\cal T}\). If \(b_{20}=1/56\),
+  the terminal axis difference has zero terminal read and hence
+  zero live image. Every nonterminal live clock is a root of
+  \(xD(x)\). There are seven such roots and eight nonterminal
+  live sites, and the seven nonterminal sites besides row 1
+  have distinct clocks. Thus there is exactly a doubled live
+  origin and all the other clocks are the usual eight-point
+  Lobatto inventory, each occurring once among the live sites.
+
+* **All \(M_\theta=0\).** The nonzero \(w\) is confined to the
+  unique live double, at a clock denoted \(\tau\), with both
+  reads nonzero. It cannot be a double at zero, since the live
+  read at literal row 1 is zero. It also cannot be at a member
+  of \(\Lambda\): otherwise the entire seventh pure space would
+  be supported on just the three dead numerical labels, ruled
+  out by the audited three-clock support test. The terminal
+  axis difference is zero-pooled as well, whether its live image
+  is zero or nonzero. At each nonunit label its pool is
+  \(-{\cal T}(\theta)\beta_\theta\), and at the unit it is
+  \(b_{20}(1-56\beta_1)\). Thus the seven distinct nonunit
+  quadrature labels with nonzero pool are exactly the seven
+  roots of \(xD(x)\), and \(\beta_1=1/56\). Since there is
+  already a double, the entire live inventory consists of
+  these eight Lobatto clocks with the single nonzero label
+  \(\tau\) doubled. If \(\tau\ne1\), \(w_{20}=0\) and
+  \(b_{20}=1/56\); the terminal has order at least seven.
+  If \(\tau=1\), the *additional* live unit stage has nonzero
+  output weight, so \(b_{20}\ne1/56\), and terminal order is
+  exactly six.
+
+As a separate location check in either branch, row 19 is live
+and nonunit. The published DIRK14-TWO-TERMINAL-ROWS.md, under
+the literal ends and exact \(C(2),D(2)\) already supplied here by
+the tight borders, gives \(t\ge18\) for the last nonzero read of
+\((I-C)b\). If \(t=18\), both 19 and 20 are live unit stages
+distinguished on an actual profile through grade six. This is
+impossible here because \(F_6^+\) is dead and the models agree
+there. Thus \(t=19\). None of the endpoint arguments below needs
+this location check.
+
+### Chronological diagonals without assuming numerical clock order
+
+Select \(a\) and \(b\) as the values at the **first occurrences
+of the first two distinct nonzero numerical labels outside
+\(\Lambda\)**, in forward physical order. Refer also to their
+physical rows by their labels. These rows are live because all
+dead clocks lie in \(\Lambda\). There are at least four distinct
+nonzero labels outside \(\Lambda\) among live stages (there are
+at least eight distinct live labels including zero), so neither
+witness is the literal terminal. No inequality \(a<b\) is assumed.
+
+Let \(H\) be the monic cubic hull of \(\Lambda\), \(Q=xH\),
+and \(R=(x-a)Q\). Define \(Jp(x)=\int_0^xp\), true primitive
+defect \(\Delta(p)=Ap(c)-(Jp)(c)\), and the commutator
+\({\cal L}=CA-AC-A^2\). Before the row of \(a\), \(Q(c)\)
+vanishes; before the row of \(b\), \(R(c)\) vanishes (including
+all repeats at \(a\)). Since \({\cal L}Q(c)\) is sixth pure
+and the row of \(a\) is live, \(a_{aa}=0\). Consequently
+\[
+                   JQ(a)=J(xQ)(a)=0.                     \tag{4}
+\]
+The primitive inputs have degrees four and five. All three
+dead labels must actually occur before \(a\); if fewer did,
+the shorter polynomial \(x\) times the square of their hull
+would have degree at most five, vanish strictly before \(a\),
+and with zero diagonal would give a nonzero integral equal to
+zero. This is an inventory assertion, not that their clock
+values must be numerically below \(a\).
+
+The seventh pure \({\cal L}R(c)\) has zero \(a\)-read by
+causality (the input is zero through \(a\)). If \(w_a\ne0\),
+it must have zero reads on all live stages and hence \(a_{bb}=0\)
+because \(R(b)\ne0\). If \(w_b=0\) instead, its \(b\)-read
+still vanishes directly and likewise \(a_{bb}=0\).
+
+#### Nonzero-pool case
+
+In this case \(w_a,w_b\ne0\), so both diagonals are zero.
+Both clocks are **proper** (different from 0 and 1): the only
+live unit clock is literal row 20, already excluded as a
+witness. The model separation also implies
+\(J(x^2Q)(a)\ne0\). Indeed if it vanished, (4) would fix the
+scaled cubic to \(H_1\) below; the seventh \(\Delta(xR)\)
+then vanishes at \(a\), so also at \(b\). The sixth \(\Delta(R)\)
+already vanishes at \(b\); with zero diagonal there this gives
+the two impossible common-zero equations for \(H_1\) below.
+
+This is an exact restriction for the existing five-zero
+classification, not a new unrestricted exclusion. With exactly
+five diagonal zeros, the literal endpoints and the two proper
+live zeros consume four. The published theorem cited below
+forces the fifth to be a nonliteral endpoint zero. If
+\(b_{20}\ne1/56\) there is no living endpoint repeat, so this
+must be a dead unit-clock zero diagonal, and no other dead
+diagonals can vanish. If \(b_{20}=1/56\), it can instead be
+the second live origin. That extra origin cannot occur until
+at least three distinct nonzero outside labels have appeared:
+otherwise the two paid zero reads \(\Delta(Q)\), \(\Delta(xQ)\)
+there force all \(Q\)-weighted outside taps to vanish by the
+two-node Vandermonde test, and then \(\Delta(x^2Q)\) would
+also vanish there, contrary to its nonzero live image from \(a\).
+All nonzero outside clocks have just one physical occurrence
+in this case (they are not dead and the live duplicate is
+only at zero).
+
+#### Zero-pool case, first reduce the doubled label to \(b\)
+
+If \(\tau\notin\{a,b\}\), sixth and seventh pures both vanish
+at the two witness rows. Both diagonals are zero. At the row
+of \(a\) equation (4) and \(J(x^2Q)(a)=0\), after scaling
+\(a\) to one, fix the monic cubic to
+\[
+ H_1(x)=x^3-\frac{12}{7}x^2+\frac67x-\frac4{35}.
+\]
+The scale is legitimate since \(a\ne0\). At \(t=b/a\) the two
+primitive tests \(R,xR\) have zero exact integrals, with the
+factors
+\[
+ V_1(t)=\frac{t^2(t-1)^2(5t-2)(7t-6)}{210},\qquad
+ W_1(t)=\frac{t^3(t-1)^2(30t^2-35t+8)}{210}.
+\]
+These cannot both vanish when \(t\ne0,1\): at \(2/5\) and
+\(6/7\) the last quadratic equals \(-6/5\) and \(2/49\),
+respectively.
+
+If \(\tau=a\), at \(b\) the seventh live read is zero, and
+the diagonal there is zero as above. At \(a\) only the two
+equations (4) are used. The normalized monic cubic now has
+the form \(H_1+\rho H_2\), with
+\(H_2=x^2-6x/5+3/10\): both are orthogonal to \(1,x\) for
+\(x\,dx\) on \([0,1]\), and the positive two-dimensional
+Gram gives the claimed affine line. At \(b\) the moments of
+\(R\) and \(xR\) still vanish. This is the two-column integral
+system at \(t\) for \(x(x-1)H_1,x(x-1)H_2\) with coefficient
+vector \((1,\rho)\). Its determinant is
+\[
+ -\frac{t^6(t-1)^2}{126000}
+ (100t^4-460t^3+819t^2-672t+210).
+\]
+Thus \(P(t)=100t^4-460t^3+819t^2-672t+210=0\).
+But in this pool case \(a,b\) are nonzero Lobatto labels, so
+\(F(a)=F(ta)=0\) for \(F(x)=(x-1)D(x)\). Consequently
+\(\operatorname{Res}_x(F(x),F(tx))\) must vanish at \(t\).
+The enclosed exact replay verifies that \(P\) and that
+**full** resultant are coprime modulo 101: the determinant
+polynomial has degree 49 before and after reduction, and its
+modular remainder in ascending powers modulo \(P\) is
+\((70,11,69,39)\) with gcd one. The polynomial \(P\) has
+leading coefficient 100, \(F\) has leading coefficient 429,
+and all denominators of the moment expressions are units
+modulo 101. Hence their rational gcd is one. The original
+ratios have \(t\ne0,1\) because both clocks are nonzero and
+distinct. No resultant factors at \(0,1\) are removed or
+assumed absent; the replay uses the full padded Sylvester
+determinant, and \(P(0)=210,P(1)=-3\) are units mod 101.
+
+Both alternatives are impossible, so **\(\tau=b\)**.
+
+#### Zero-pool case, endpoint absence and the exact-five consequence
+
+Now \(w_a=0\), so normalized \(H=H_1\) by (4) and
+\(J(x^2Q)(a)=0\). The clock \(a\) is an interior Lobatto
+root: it is nonzero; if \(a=1\), since \(\tau=b\ne a\),
+there is just one live unit stage, literal row 20, which
+cannot be the first outside witness. All roots of \(H_1\)
+are strictly in \((0,1)\), since it is the monic cubic
+orthogonal to \(1,x,x^2\) for the strictly positive weight
+\(x\,dx\) on that interval. For example, if fewer than three
+interior sign changes existed, multiplication by their
+degree-at-most-two hull would give a nonzero fixed-sign
+integral. Therefore **all three dead clocks lie strictly in
+\((0,a)\)** and are proper.
+
+At the physical row of \(b=\tau\), the grade-six condition
+\(\Delta(R)_b=0\) pays its actual diagonal exactly:
+\[
+                         a_{bb}=JR(b)/R(b).
+\]
+Here \(R(c)\) vanishes on the entire strictly earlier prefix,
+and \(R(b)\ne0\) as \(b\) differs from zero, \(a\), and the
+three dead labels. For \(\tau=1\), \(t=b/a>1\), so \(V_1(t)\)
+is nonzero and the extra unit diagonal \(a_{bb}\) is nonzero.
+For proper \(\tau=b\) the same holds: the other possible
+roots of \(V_1\) give \(b/a=2/5\) or \(6/7\), but the replay
+checks that \(D(x)\) is coprime to each \(D((2/5)x)\) and
+\(D((6/7)x)\) modulo 101. (Both \(a,b\) are then interior
+Lobatto roots.) This last nonunit-diagonal detail is not
+needed for the endpoint absence.
+
+It follows, **without a diagonal-count assumption**, that there
+is no nonliteral zero-diagonal endpoint in the zero-pool
+branch. Indeed there is no nonliteral clock-zero stage.
+If \(\tau\ne1\), there is no nonliteral unit stage. If
+\(\tau=b=1\), \(b\) is the **first chronological unit
+occurrence**, strictly before the literal terminal. Its
+diagonal has just been proved nonzero. The only other unit
+occurrence is physical row 20, whose diagonal is zero by
+the literal terminal identity and does **not** qualify as
+nonliteral. No dead stage is at an endpoint.
+
+The independently audited theorem
+DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md, section
+“A consequence at width twenty,” says that a real ordinary
+width-20 order-14 tableau with **exactly five zero diagonals**
+must have a nonliteral zero-diagonal stage at clock 0 or 1.
+Applying it excludes the entire zero-pool eleven-dead branch
+at that exact diagonal count. Alternatively the endpoint
+absence refutes any chart that assumes a nonliteral zero
+endpoint independently. Neither statement excludes other
+diagonal counts without that additional premise, or the
+nonzero-pool eleven-dead branch.
+
+### Exact replay
+
+The [Python replay](dirk14-eleven-dead-terminal-pools-replay.py) uses rational arithmetic for the
+moment determinant and only a 14-by-14 padded Sylvester
+determinant at 50 distinct field samples for the modular
+resultant. Degree at most 49 follows because seven Sylvester
+rows have entries of degree at most seven in the ratio.
+Finite differences interpolate the full degree-49 polynomial
+modulo 101, including any degree-drop specialization in a
+matrix row (e.g. \(t=0\)). The following expected output
+is sealed with the replay:
+\[
+ (\deg {\rm Res},\,{\rm Res}\bmod P)=(49,\,(70,11,69,39)),
+ \qquad \gcd=1 .
+\]
+It is an arithmetic check of the scalar exclusions, not a
+native Lean verification or a search over tableaux.

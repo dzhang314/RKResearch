@@ -1342,11 +1342,34 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair'} & set(__import__('sy
         const_n, const_p = [0,0], [1,1]
         zero_n, zero_p = 0, 1
         cyc_n, cyc_ld, cyc_p = [0]*3, [1]*3, [1]*3
+        contrast_n, contrast_p = 0, 1
+        early_weight_p, contrast_weight_p = 1, 1
+        theta_n, theta_p = [0,0], [1,1]
+        contrast_det = aux['helpers'](p,S)[5]
+        leg = [-1,56,-756,4200,-11550,16632,-12012,3432]
         for a,b in permutations(S,2):
             T = [x for x in S if x != b]
             U = [x for x in T if x != a]
             omega = {x:J(card([0,*T],x),a) for x in T}
             W = {x:inv(omega[x]*prod(x-y for y in T if y!=x)) for x in T}
+            # Adjacent contrast: genuine cardinal pools at both actual receivers.
+            ratio = ev(leg,b)*inv(ev(leg,a)) % p
+            cards = {x:card([0,*S],x) for x in U}
+            contrast = {x:(J(cards[x],b)-ratio*J(cards[x],a)) % p for x in U}
+            assert all(contrast.values())
+            early_weight_p = early_weight_p*prod(omega[x] for x in U) % p
+            contrast_weight_p = contrast_weight_p*prod(contrast.values()) % p
+            for X in combinations(U,3):
+                v = contrast_det([[contrast[x],x*contrast[x],omega[x]] for x in X])
+                assert v, (a,b,X)
+                contrast_n += 1
+                contrast_p = contrast_p*v % p
+            for j,theta in enumerate((0,a)):
+                v = contrast_det([[contrast[x],x*contrast[x],x*x*contrast[x],
+                                   omega[x]*(x-theta)] for x in U])
+                assert v, (a,b,theta)
+                theta_n[j] += 1
+                theta_p[j] = theta_p[j]*v % p
             marks = {x:inv(x*(x-a)*omega[x]*
                           prod((x-y)**2 for y in U if y!=x)) for x in U}
             L0 = sum(marks.values()) % p
@@ -1394,3 +1417,8 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair'} & set(__import__('sy
         print("six-shared early pair, fixed cubic profile:",p,const_n,const_p)
         print("six-shared early pair, F4-clean old a:",p,zero_n,zero_p)
         print("six-shared early pair, cyclic rows:",p,cyc_n,cyc_ld,cyc_p)
+        assert (contrast_n,contrast_p,early_weight_p,contrast_weight_p) == (
+            120,81816,78608,5459)
+        assert (theta_n,theta_p) == ([30,30],[72331,92596])
+        print("six-shared adjacent contrast, two strict repeats:",p,
+              contrast_n,contrast_p,early_weight_p,contrast_weight_p,theta_n,theta_p)

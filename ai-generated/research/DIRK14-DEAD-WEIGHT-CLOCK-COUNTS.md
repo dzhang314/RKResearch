@@ -7992,6 +7992,103 @@ contradicts the same (21) nonzero guard (30 roles, product
 40 at \(1237\)). Only the literal absence of an old
 \(a\)-input is used, not a globally unshared \(a\).
 
+### 15.40. The proper-first five-cubic-label subcase is empty
+
+Under exactly §15.38's full-six forward, five-label reflected
+cubic and proper-first/unshared-second hypotheses, the actual
+\((8,9)\) pair of §15.39 is impossible. This does not exclude
+the zero-first or unshared-first placements or change the
+unrestricted real DIRK14 bound.
+
+The seven strict dead inputs at \(a\) contain the six dead
+labels \(0,T\), where \(T\) comprises the five shared proper
+labels, and exactly one label is doubled. Put \(U=T\setminus
+\{a\}\). Every strict proper slot is sixth-detected: through
+five use its short hull; at six or seven a hypothetical
+sixth-clean row has exactly the actual local inputs of the
+clean-row tests in §§15.34–35 and 15.39. At seven those inputs
+have one repeat, either off-current or current. The tests use
+the actual zero sixth and available pinned scalar labels,
+not that the tested row is weighted. Thus each strict proper
+slot off the special \(\theta\) in the sixth bank has nonzero
+cubic.
+
+**One actual adjacent contrast.** Let \(\beta=A_{i_a,\bullet}\)
+and \(\gamma=A_{i_b,\bullet}-[L(b)/L(a)]\beta\). The actual
+seventh live trace on \(L\) gives \(\gamma F_6^+=0\). Applying
+this same live cancellation to \(\Delta p\), \(\deg p\le6\),
+gives the scalar pools
+\(\Omega_x=J\ell_x(b)-[L(b)/L(a)]J\ell_x(a)\) of \(\gamma\)
+on all seven nonterminal labels, where \(\ell_x\) is their
+degree-six cardinal. This includes the actual current \(b\)
+input. Let \(\omega_x\) be the degree-five scalar pools of
+\(\beta\) on \(0,T\). At each strict singleton \(x\in U\)
+these are the two actual taps; the older \(a\)-tap is not
+identified with a scalar pool. There are three paid
+\(\beta C^j d\) moments and four \(\gamma C^j d\) moments with
+zero read, since \(A F_5^+\subset F_6^+\) and
+\(\gamma F_6^+=0\).
+
+If the strict repeat is proper, numerical zero contributes
+no cubic. On the five proper labels the two physical cubic
+pools have numerators \(M\) affine and \(K\) constant over
+\(P_T'\). At any three singleton labels of \(U\) one requires
+\(\Omega_xM(x)=K\omega_x\). The split matrix
+\([\Omega,x\Omega,\omega]\) on those three labels is invertible,
+so \(M=K=0\). There is a true active singleton off \(\theta\)
+there, contradicting the nonzero \(\omega_xd_x\).
+
+**Strict zero repeat.** If \(\theta\ne0\), the nonliteral
+strict zero cube is nonzero. Otherwise its sixth reads
+agree with the literal zero. The difference \(z\) of those
+two physical axes kills \(E_6^+\); at its first detection
+\(7\le k\le11\) subtract the word's scalar model to get a true \(k\)-pure with
+\(z^{\mathsf T}v=1\). For the fold of §15.26 the last
+residual column \(\ell<t\le7\) precedes the later zero slot
+\(t\). Strictly before \(\ell\) there are at most four
+distinct proper reads plus literal zero. The proper
+sixth reads there are onto by \(d\mathcal P_3+\mathbb R e\):
+use the distinct active cubes and \(e\) if a single
+\(\theta\)-read is cubic-zero. Subtract a sixth to clear
+these rows without changing \(z^{\mathsf T}v\). The
+\(h=14-k\) fold is then causal and paid, contradicting the
+19-stage word-order obstruction.
+
+The true \(q=\Delta^+P_\Lambda\) has nonzero live read at
+\(a\) by §15.38. Thus \(F_7^+=d\mathcal P_4+\mathbb R e+
+\mathbb R q\): the first six directions are dead and
+independent, using the five active labels off \(\theta\).
+If \(e\) had no strict read, \((Ae)_a=0\) would kill its
+\(q\)-coefficient. Its quartic multiplier would vanish
+at five earlier active labels off \(\theta\): the five
+proper labels when \(\theta=0\), or the four other proper
+labels and the nonliteral zero otherwise. Then \(Ae\) is
+on the one-clock line of \(e\), impossible by full opposite
+\(E_{11}^-\). So \(e\) is really visible.
+
+Since the singleton contrast taps \(\Omega_x\) are nonzero
+on \(U\), the actual \(\gamma e=0\) excludes any
+\(\theta\in U\). Thus \(\theta=0\) or \(a\). At either clock
+its sole eligible strict read is at the nonliteral zero
+or at the one older \(a\); the literal origin and weighted
+\(a\) read zero on pures. Hence that physical contrast tap
+is zero, and the cubic-weighted contrast pool at \(\theta\)
+is zero too. On all six labels the two cubic pools have
+numerators \(M\) quadratic and \(N\) affine over \(P_\Lambda'\).
+We have \(N(\theta)=0\), so \(N=k(X-\theta)\), possibly zero.
+The four actual singleton comparisons are
+\(\Omega_x M(x)=k\omega_x(x-\theta)\). The split matrix
+\([\Omega,x\Omega,x^2\Omega,\omega(x-\theta)]\) is invertible,
+again contradicting the nonzero actual singleton cubes.
+
+The same `--six-shared-early-pair` replay adds only these
+scalar factors at \(100279\): the proper triple factors
+are \(120/81816\), the \(\omega,\Omega\) guard products
+\(78608,5459\), and the zero-repeat determinants for
+\(\theta=0,a\) are \([30,30]/[72331,92596]\). All use the
+same monic split lift; no determinant divides by a contrast
+tap.
+
 ## 16. A live literal origin delays the first nonzero live to stage nine
 
 Fix the real width-twenty order-fourteen, twelve-dead

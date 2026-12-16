@@ -1588,3 +1588,66 @@ allowed seventh-grade alias, not a zero polynomial.
 Already \(Ae_{19}=0\) despite the nonzero primitive of
 its sixth scalar model. The bound therefore does not
 exclude the remaining thirteen-pool inventory.
+
+## The sixth active label forces a seventh backward direction
+
+Keep the actual late-localized nonunit inlet and \(L_4,L_5\)
+of the physical-tail phase above, with at least six active
+\(h\)-labels. No rank-one fifth or living inventory is
+required. The genuine weighted cutoff has \(VD=0\) and
+\(U_A=VA\) zero strictly after the first reverse read \(j_6\)
+of the sixth distinct active label. Then
+\[
+                         (U_A)_{j_6}\ne0 .
+\]
+Indeed the [original weighted calibration](#one-extra-backward-cost-propagates-the-physical-inlet-beyond-five-labels)
+gives \(U_A=\beta L+h(Y-a)R_1\), \(L=y(y-a)^2/4\),
+\(R_1\) affine with \(R_1(a)\ne0\). The genuine absolute
+cost-five row is
+\[
+ U_AA=\beta M+hR_3+c_*\sigma,\qquad \deg R_3\le3,\qquad
+ M=\mathcal J L,\quad
+ Q_0=M/y=y(6y^2-15ay+10a^2)/120 .
+\]
+This follows from the true weighted primitive and
+\(hP_2 A\subset L_5\). Suppose \(U_A\) also vanished at
+\(j_6\). Then \(U_AA\) would vanish there and later by
+strictness. The initial active labels are \(a,u,t\);
+the three new labels through \(j_6\), together with
+\(u,t\), give five distinct **offpole** active reads.
+On each nonzero clock there, the two rows give
+\((y-a)R_3-4R_1Q_0=0\) by eliminating \(\beta\) at
+its actual active \(h\)-read. At \(y=0\), alignment
+gives \(\beta=0\), hence \(R_1(0)=R_3(0)=0\).
+The same polynomial thus has five roots in degree at
+most four, but at \(a\) it equals \(-4R_1(a)Q_0(a)\ne0\)
+since \(Q_0(a)=a^3/120\).
+
+In fact the true absolute-cost-six row **\(VYD\) is
+outside \(hP_4+\mathbb R\sigma\)**. If it belonged
+there, the genuine inlet \(v_0\) would kill its
+\(\sigma\)-coefficient because \(Dv_0=0,\ hv_0=0\)
+and \(\sigma v_0\ne0\). As in the first
+[paid extra-cost step](#one-extra-backward-cost-propagates-the-physical-inlet-beyond-five-labels),
+\(VYD\) vanishes at the initial three and the first
+two new active labels. At the second new read the
+strictly later \(V\)-reads are confined to the first
+new label, so its \(VYD\)-read is that clock times the
+already-zero \(VD\)-read. Five roots would kill its
+degree-four \(h\)-multiplier.
+
+If \(VYD=0\), use \(VD=0\) and strict later vanishing
+of \(U_A\) at \(j_6\): with \(x=y_{j_6}\),
+\(VYA=xU_A\) and \(VY^2A=x^2U_A\) there. The two
+strictly later \(V\)-label taps \(q_i\) at the first
+two new clocks \(z_i\) would obey
+\(\sum_i(z_i^d-x^d)q_i=0\) for \(d=1,2\).
+The two-by-two determinant factors into the nonzero
+\(z_i-x\) and the Vandermonde at \(z_1,z_2\), so both
+taps would vanish, contrary to \((U_A)_{j_6}\ne0\).
+The genuine bank \(hP_4+\mathbb R\sigma\) has rank
+six (a cubic or quartic multiplier cannot localize
+to the pole among five offpole active labels). Thus
+\(\dim L_6\ge7\), strengthening the earlier conditional
+active-label restriction. No free numerical indicators
+or forward comparison at grade seven enter this argument.

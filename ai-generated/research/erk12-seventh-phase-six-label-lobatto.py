@@ -982,8 +982,8 @@ def _proper_double_anchor_resultant(mod,P0):
     return mod.resultant(U)
 
 
-def two_escape_proper_sole_local_distinct():
-    """Exact tail recovery and the double-anchor root pair in the measured proper phase."""
+def two_escape_proper_sole_local_distinct(length_two=False):
+    """Shared genuine tail recovery; choose the calibrated or length-two consumer."""
     from itertools import permutations,combinations
     from math import prod
     p = None
@@ -1042,6 +1042,8 @@ def two_escape_proper_sole_local_distinct():
     def val_at(xs, fun, x):
      return ev(interp(xs,fun),x)
 
+    frames=set()
+
     def tail_checks():
      setup(1277,(340,561,639,717,938))
      prod_early=prod((g+1-2*a)%p for a,g in permutations(RR,2))%p
@@ -1061,7 +1063,7 @@ def two_escape_proper_sole_local_distinct():
       co,ca=eq(lambda x:1),eq(lambda x:x-a)
       b=eq(lambda x:x)*iv(co)%p
       assert b not in RR
-      out1.append((co,ca,*advanced(P,a,b,poly([q,e]))))
+      out1.append((co,ca,*advanced(P,a,b,poly([q,e]),(0,y))))
      for a,u,t,v,w in permutations(RR):
       P,J,A,B=pol(a,(v,w),params=True)
       n=(v+w-a)*iv(v*w)%p
@@ -1075,17 +1077,20 @@ def two_escape_proper_sole_local_distinct():
       assert c0*cq%p and ev(Z,0)==ev(Z,q)==ev(Z,a)==0
       b=(-Z[3]*iv(Z[4])-a-q)%p
       za=ev(deriv(Z),a)
-      out2.append((Z[4]%p,za,*advanced(P,a,b,T)))
+      out2.append((Z[4]%p,za,*advanced(P,a,b,T,(1,tuple(sorted((v,w)))))))
      products=lambda rows: tuple(prod(xs)%p for xs in zip(*rows))
      assert len(out1)==len(out2)==120
      a1,a2=products(out1),products(out2)
      assert (prod_early,a1,a2)==(614,(93,281,949,594,640),(594,339,1139,612,1117))
      print("proper distinct tail p1277:",prod_early, len(out1),a1,len(out2),a2)
 
-    def advanced(P,a,b,T):
+    def advanced(P,a,b,T,role):
      Y=lambda x:Bdens(x,a)*ev(P,x)*iv((1-x)**2*Dp(x))%p
      C=interp(RR[:4],Y)
      assert ev(C,RR[4])==Y(RR[4])
+     if length_two:
+      assert b not in (0,1,*RR) and ev(T,b)
+      frames.add((role[0],a,role[1],b,tuple(reflected(P)),tuple(C)))
      vals=lambda z:ev(T,z)*ev(C,z)%p
      return vals(b),vals(1),prod(vals(g) for g in RR)%p
 
@@ -1121,11 +1126,19 @@ def two_escape_proper_sole_local_distinct():
 
 
     tail_checks()
-    head_checks()
+    if length_two:
+        from erk12_tail_marker_pencils import check_sole_local_marker
+        check_sole_local_marker(frames)
+    else:
+        head_checks()
 
 
 if '--two-escape-proper-sole-local-distinct' in _host_args:
     two_escape_proper_sole_local_distinct()
+
+if '--two-escape-proper-sole-local-length-two' in _host_args:
+    two_escape_proper_sole_local_repeat()
+    two_escape_proper_sole_local_distinct(length_two=True)
 
 def two_escape_proper_two_local_early():
     """Five marked critical-onset norms and the shared mod-five occupancy."""

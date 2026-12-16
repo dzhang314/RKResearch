@@ -2417,6 +2417,43 @@ old-penultimate finite-\(a\) witnesses. The default
 `sdirk16-affine-linked-nonold-penultimate-finite.py` replay retains the non-old-penultimate
 nonidentity and first-clock checks.
 
+### The terminal model does not vanish at the remaining old clock
+
+Keep the same regular linked zero-mask old-penultimate scope,
+and use the six ordered pairs \(T,\tau\) as above. The 24
+complete real boxes for \(R_T(d)=0\) all have
+\(\lvert V_T(d)\rvert>1/8\). At a putative zero \(R(d)=0\)
+we therefore have \(\omega=B_R(y)V_T(d)\ne0\). Put
+\(L=V_T(d)R_\tau-R_\tau(d)V_T\). Then the actual homogeneous
+endpoint combination above simplifies to
+\(G=B_R(y)L-B_L(y)R\); in particular the exact \(P_2\)
+equation at \(z\) remains necessary. This does not assume
+that \(P_2\) is a nonzero polynomial.
+
+For each of the 24 fixed old-parameter fibres use the shared
+cardinal and compatibility equations. The padded
+\((3,2)\) resultant in \(z\) of \((E_X,C_{\rm rel})\) has
+\(y\)-degree at most **14**. In fact \(\Theta\ne0\) on all
+24 boxes, by a direct centre-coefficient check. As established
+in the shared first-clock guard, for large formal \(y\) the
+compatibility roots are one bounded and one \(z=y+O(1)\);
+the leading \(z^2\) coefficient is \(O(y)\) and nonzero
+there. On the bounded branch \(E_X=O(y^5)\); on the moving
+branch \(D_0=O(y^4), N_0=O(y^5), H_X=O(y^2), L_X=O(y)\),
+so \(E_X=O(y^6)\). Thus their product times the cube of the
+leading coefficient is \(O(y^{3+5+6})\). This proves the
+polynomial degree cap before any interval evaluation.
+
+The actual coefficient at degree 14 separates on every
+fixed-parameter box. The complete first-clock covers have
+\(44,46,68,24,66,24\) boxes (272 total) over the ordered pairs
+\((1,a),(1,b),(a,1),(a,b),(b,1),(b,a)\). At each, lift a
+guarded early cardinal row in the second clock. There are 768
+second lifts: 566 fail the other early row, and the remaining
+202 fail the actual \(P_2(z)\) evaluation, all by more than
+\(2^{-18}\). No third-row trial or penultimate pivot assumption
+is involved. Thus \(R_T(d)\ne0\) throughout the stated chart.
+
 ### Two exceptional old-penultimate fibres are impossible
 
 Keep the same regular, linked, zero-mask old-penultimate
@@ -2426,11 +2463,9 @@ following smaller fibres now exclude \(\omega=n=0\), and
 exclude \(P_2\equiv0\) when \(\omega\ne0\). They do not
 exclude a regular frame.
 
-**Zero penultimate coefficient.** If \(R(d)=0\), then
-\(\omega=0\) and the published \(B_R(y)\ne0\) guard force
-\(V_T(d)=0\). The 24 real boxes of \(R_T(d)\) all separate
-\(V_T(d)\) by more than \(1/8\). Otherwise \(R(d)\ne0\)
-and \(\omega=n=0\) make the functional \(A\) vanish on
+**Zero penultimate coefficient.** We can use \(R(d)\ne0\)
+from the preceding 24-fibre guard. If \(\omega=n=0\), the
+functional \(A\) vanishes on
 \(\operatorname{span}(R_T,R_\tau,V_T)\). This span is exactly
 the common kernel in \(\mathcal P_4\) of
 \(\mathcal M((X-T)(X-\tau)\,\cdot)\) and \(\Delta_T\).
@@ -2531,6 +2566,6 @@ to an old clock. Hence for a regular survivor
 \(P_2\) is a genuine quadratic, since it has both
 distinct non-old roots \(z,w\).
 
-Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py --singular` for both small-fibre checks.
+Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py --singular` for the terminal-fibre and both singular checks.
 The default replay and all previously checked
 finite-parameter samples are unchanged.

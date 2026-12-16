@@ -143,7 +143,7 @@ def replay(check_singular=False):
 
 
 def singular_fibres(u):
-    """The zero-model-pivot and zero-P2 fibres, leaving the regular branch alone."""
+    """The terminal-model fibre and the two remaining coefficient exceptions."""
     from itertools import permutations
     from sympy import QQ
     from sympy.polys.rings import ring
@@ -221,6 +221,62 @@ def singular_fibres(u):
         Tr=add(Ur,scale([-y-2,one],peval(B,y)))
         return add(mul(Lx,N),mul(Hx,D)),add(mul(Lr,N),mul(Tr,D))
 
+    def terminal_zero_fibres(a0,ti,pi,d):
+        data=case_data(a0,ti)
+        olds,K,C,Om,f,p,Ux,B,Ur=data
+        T,tau=olds[ti],olds[pi]
+        sep(B[1]+2*(a0+1)*B[2])  # degree-14 infinity argument uses Theta!=0
+        S=mul(C,Om)
+        xa,xm,xs,xf=(u[k] for k in ("xap","xmul","xsc","lift"))
+        Lx,Lr=[p[1:],[p[2]]],[B[1:],[B[2]]]
+        nu=[[-2*one,-one],[one]]
+        Hx=xa(xa([[zero,one]],xf(Ux)),xm(nu,[p]))
+        Tr=xa(xf(Ur),xm(nu,[B]))
+        N=xa(xs(xf(K),S),xs(xf(Om),f))
+        num=u["minus"](xs(xf(f),S),xs(xf(S),f))
+        Dc=[None]*3
+        Dc[2]=num[3]
+        Dc[1]=add(num[2],[zero]+Dc[2])
+        Dc[0]=add(num[1],[zero]+Dc[1])
+        assert all(c.contains0() for c in add(num[0],[zero]+Dc[0]))
+        assert all(c.contains0() for q in Dc for c in q[3:])
+        Dc=[q[:3] for q in Dc]
+        Ex=xa(xm(Lx,N),xm(Hx,Dc))
+        Cr=u["minus"](xm(Lx,Tr),xm(Hx,Lr))
+        assert len(Ex)==4 and len(Cr)==3
+        assert all(c.contains0() for q in Ex for c in q[6:])
+        assert all(c.contains0() for q in Cr for c in q[3:])
+        ap=u["ap"]
+        proj=ap["polynomial_det"](ap["sylvester"]([q[:6] for q in Ex],[q[:3] for q in Cr]))
+        # Structural cap, from two compatibility roots at infinity, not a trim.
+        assert all(v.contains0() for v in proj[15:])
+        ys=boxes(proj[:15],75)
+        R=RT(T)
+        Ptau=RT(tau)
+        VT0=VT(T)
+        vd,pd=peval(VT0,d),peval(Ptau,d)
+        L=sub(scale(Ptau,vd),scale(VT0,pd))
+        _,BL=link(u,olds)[4](L)
+        ordinary=[]; rescue=[]
+        for y in ys:
+            Ny,Dy=[peval(c,y) for c in N],[peval(c,y) for c in Dc]
+            ex,er=early(data,y,Ny,Dy)
+            if not margin(ex[-1]):
+                ex,er=er,ex
+            for z in boxes(ex,75):
+                early_cut=peval(er,z)
+                if margin(early_cut):
+                    ordinary.append(early_cut)
+                    continue
+                G0=sub(scale(L,peval(B,y)),scale(R,peval(BL,y)))
+                FG=add(*(scale(Qi,peval(G0,x)/(sep(peval(Qi,x))*sep(peval(K,x))))
+                           for j,x in enumerate(olds) for Qi in (hull(olds[:j]+olds[j+1:]),)))
+                P3=add(scale(quo(G0,[-d,one]),peval(S,y)),
+                       scale(mul(Om,quo(FG,[-d,one])),peval(f,y)))
+                P2=quo(P3,[-y,one])
+                rescue.append(peval(P2,z))
+        return len(ys),ordinary,rescue
+
     def rank_projection(ti,pi):
         T,tau,d=old[ti],old[pi],old[3-ti-pi]
         Qd=Q.exquo(X-G(d))
@@ -250,6 +306,7 @@ def singular_fibres(u):
     old_ball=([one],[zero,one],[-one,2*one])
     rd_cuts=[]; rank_cuts=[]; zero_cuts=[[],[]]
     slopes=[]
+    terminal_y=[]; terminal_early=[]; terminal_P2=[]
     for i,(ti,pi) in enumerate(roles):
         di=3-ti-pi
         tb,db=old_ball[ti],old_ball[di]
@@ -263,6 +320,8 @@ def singular_fibres(u):
         for a0 in aa:
             olds=(one,a0,2*a0-one)
             rd_cuts.append(peval(VT(olds[ti]),olds[di]))
+            ny,ce,cp=terminal_zero_fibres(a0,ti,pi,olds[di])
+            terminal_y.append(ny);terminal_early.extend(ce);terminal_P2.extend(cp)
 
         U,V,pr=rank_projection(ti,pi)
         cut=deflate(pr,rank_factors[i])
@@ -320,6 +379,10 @@ def singular_fibres(u):
             assert first_count==zero_y[i][mode] and len(cuts)==zero_z[i][mode]
             zero_cuts[mode].extend(cuts)
     assert len(rd_cuts)==24 and min(map(margin,rd_cuts))>Ball.unit//8
+    assert sum(terminal_y)==272 and (len(terminal_early),len(terminal_P2))==(566,202)
+    assert min(map(margin,terminal_early+terminal_P2))>Ball.unit//(1<<18)
+    print("Affine terminal R(d)=0: 24 parameter boxes, 272 first lifts; 566 early + 202 P2 cuts >2^-18.")
+
     assert len(slopes)==100 and min(map(margin,slopes))>Ball.unit//(1<<24)
     assert len(rank_cuts)==268 and min(map(margin,rank_cuts))>Ball.unit//(1<<24)
     assert [len(c) for c in zero_cuts]==[86,32]

@@ -14136,3 +14136,160 @@ products are
 The bounds and identities precede reduction; all
 units lift as in §13. No other physical-thirteen
 inventory is excluded.
+
+### 18.22. The one-triple placement at \(a\) is impossible
+
+Keep the same exact three-contrast physical-ten chart as in
+§§18.17–18.21. The two intermediate rows before the second
+proper weighted \(b\) at physical thirteen are still the late
+\(a\)-copy and the late \(\theta\)-copy, \(\theta\in B\).
+Now \(b\in B\setminus\{\theta\}\), so the only triple through
+thirteen is \(a\). Both intermediate orders are impossible.
+Other one-triple and zero-triple placements are untreated.
+
+Use \(d_0,\Pi_x,\lambda,g,E_x,K_x,H\) as in §§18.19–18.21.
+Write \(c\) for the remaining \(B\) clock, \(Z=\{t,u,\theta\}\),
+\(I=S\setminus\{c\}\), \(P=P_S\), and \(W_{yx}=\omega_{yx}\)
+for the degree-six numerical scalar pools on \(0,S\).
+Only old \(c\) is available at either receiver, so the cubic
+grid gives \(D=K_cM_c\) with \(M_x=1+m(x-a)\).
+At \(b\) only the old cube \(h_b=M_b/[W_{ab}P'(b)]\) contributes.
+Retaining the actual current scalar tap gives
+\[
+ \delta_b=B_0/M_b,\qquad
+ B_0=(W_{bb}-g(b)W_{ab}/g(a))M_b-g(b)W_{ab}D .
+\]
+At \(\theta\) the weighted mate is future. If \(h,d_\ell\)
+are its old and late cubes and \(s\) is its physical late row,
+\[
+ A_{13,s}(d_\ell-h)=G,\quad
+ G=g(b)(M_\theta/g(a)+D)/P'(\theta)-W_{b\theta}h,\quad
+ h=M_\theta/[W_{a\theta}P'(\theta)].
+\]
+
+**The common reverse tests and actual commutator.**
+The strict reverse seeded proper clocks are the reflections
+of \(Z\cup\{c\}\), and the two raw clocks are the reflections
+of \(b,c\). Use the same raw-zero sixth bank
+\(\langle q_1,q_2,Yq_2\rangle\) as in §18.21, with
+\(q_1=\Delta^-H\) and \(q_2=vP_{\rm raw}(Y)\) using their
+quadratic hull. Its independence uses the nonzero
+\(f_1(c)=-JH(1-c)\) and the three distinct \(q_2\) reads
+on \(Z\). In seed-divided coordinates these reads are
+\(q_x=F_x R_x\) up to a common scale, where
+\[
+ F_x=(x-b)(x-c)/[b_xP'(x)],\qquad R_x\ \propto\ 1/\Pi_x .
+\]
+Use \(J'q\) for the integral of the degree-five fit through
+the actual current reverse \(b\), with zero values at \(b,c\)
+and literal zero. The compensated \(Nq_2-\Delta^-({\rm fit})\)
+is a true raw-zero sixth, with these \(J'q\) reads. Comparing
+its \(q_1\) part at \(c,b\) and its remaining part on \(Z\)
+gives
+\[
+ \begin{split}
+ \mathcal R(q)
+   &=M_b f_1(c)(J'q)_b
+       -(M_b f_1(b)+B_0H(1-b))(J'q)_c=0,\\
+ \mathcal D(q)
+   &=\det_{x\in Z}
+     [q_x,xq_x,f_1(c)(J'q)_x-f_1(x)(J'q)_c]=0 .
+ \end{split}
+\]
+The term \(B_0H(1-b)\) retains the current primitive diagonal.
+
+The true seventh \(w=(YN-NY-N^2)H(Y)g_-\), with the **actual** reflected seed \(g_-\), is zero on the strict reverse prefix because its entire input vanishes there. Thus it is supported in forward rows at most thirteen. Its scalar pools on \(0,S\) vanish by the seam. Only the five contrast clocks in \(I\) can have a nonzero mixed \(d_0\) pool, and the four paid \(d_0\mathcal P_3\) tests give mixed pools proportional to \(1/P_I'\). In forward notation \(w\) is a common nonzero multiple of \(L_{13,\bullet}/g(b)-L_{10,\bullet}/g(a)\), \(L=CA-AC-A^2\), by the exact seed ratio of §18.20. At \(b\) the pool is minus \(h_b\) times the weighted-current read, while at \(\theta\) it is \((d_\ell-h)\) times the late read. Since \(L_{13,13}=-\delta_b^2\), this gives the actual identity
+\[
+ (d_\ell-h)L_{13,s}=
+     \frac{S_0B_0^2}{M_b},
+ \qquad S_0=\frac{P_I'(b)}{P_I'(\theta)W_{ab}P'(b)} .
+\]
+The cofactor need not be nonzero. No zero current diagonal is assumed.
+
+Let \(f\) be the degree-six scalar fit of \((C-a)(C-t)(C-u)d_0\) through ten, put \(j=Jf\), and \(F_\theta^*=(\theta-a)(\theta-t)(\theta-u)\). The genuine seventh obtained by advancing that sixth and subtracting \(\Delta^+ f\) has an **affine** square multiplier \(L_F\) in \(d_0\mathcal P_4+d_0^2\mathcal P_1\). At \(t,u\) the two equal reads \(j(x)\) give \(\Pi_x L_F(x)=-j(x)\). At the late \(\theta\) row there is only its own input mismatch, with correction \(\delta_\theta F_\theta^*(d_\ell-h)\); a preceding late \(a\) has zero marked input. Hence
+\[
+ \Pi_\theta L_F(\theta)=\delta_\theta f(\theta)-j(\theta).
+\]
+At the late \(a\) row the seventh is zero if this row comes first, and otherwise equals \(A_{12,11}F_\theta^*(d_\ell-h)\). Its reads at old and weighted \(a\) are zero since \(j(a)=0=f(a)\). All these are actual rooted-bank comparisons with the current coefficient retained.
+
+**The late \(a\)-copy comes first.**
+
+Then \(L_F(a)=0\). Its slope is nonzero because the affine functions \(j(t),j(u)\) have checked nonzero two-by-two coefficient determinant. Thus \(\Pi_x\ne0\) implies both \(j(t),j(u)\ne0\). The actual direct tap from thirteen to the late \(\theta\) row is nonzero by the retap theorem §18.19 (late \(a\) precedes \(\theta\)), so \(G\ne0\). The rows \(s=12\), thirteen are adjacent, and the commutator gives
+\[
+ \delta_\theta=N_\theta/(M_b G),\qquad
+ N_\theta=[(b-\theta)M_b-B_0]G-S_0B_0^2 .
+\]
+Set \(U=j(\theta)M_bG-f(\theta)N_\theta\). Using \(L_F(X)=\nu(X-a)\), the three actual \(q\) reads can be scaled together to
+\[
+ q_t=(t-a)F_t j(u)U,\quad
+ q_u=(u-a)F_u j(t)U,\quad
+ q_\theta=(\theta-a)F_\theta M_bG\,j(t)j(u).
+\]
+The scaling is nonzero: \(U/M_bG=-\Pi_\theta\nu(\theta-a)\ne0\). The reverse tests become polynomials in \(m\), respectively of degree at most five and twelve, because every displayed \(q_x\) has degree at most four. Their padded Sylvester is a unit at every ordered residue role.
+
+**The late \(a\)-copy comes last.**
+
+Now the late \(\theta\) is eleven. Interpolate the true cube sums at \(a,t,u,\theta\) by a cubic \(R_3\), using \(d_{0,\mathrm{old}\,a}\) at \(a\), where the weighted cube is zero. Let \(\zeta=(d_0^2-d_0R_3(C))/\Pi_*\) be the true sixth for an arbitrary nonzero common normalization, and take \(R_x=\Pi_*/\Pi_x\) on \(Z\). Its scalar fit \(p\) through eleven has \(p(0)=p(a)=0,\ p_x=-1/R_x\) on \(Z\). Its only mismatches through thirteen are \(z_a=\zeta_{12}\) at late \(a\) and \(-p_b\) at weighted \(b\). With \(U_0=A_{13,12}z_a\), genuine \(A\zeta\) at the two weighted sites gives \(Jp(a)=0\) and \(U_0=\delta_b p_b-Jp(b)\). The true \(\lambda(C-b)\zeta=0\) gives
+\[
+ \sum_x (x-b)E_x p_x+(a-b)U_0/g(b)=0 .
+\]
+The \(b\) mismatch is masked by \(C-b\), but the late \(a\) mismatch is explicitly retained. Eliminate \(p_b\) from these equations using \(W_{ab}\) and the actual formula for \(\delta_b\). The coefficients at \(x\ne a,b\), up to a common nonzero factor, become \(W_{ax}[(x-a)K_x M_b-(b-a)D]\). In particular the \(c\) coefficient is exactly \(W_{ac}K_c(c-b)\) since \(D=K_cM_c\). Thus
+\[
+ p_c=-\frac{\sum_{x\in Z}W_{ax}[(x-a)K_x M_b-(b-a)D]p_x}
+                  {W_{ac}K_c(c-b)},\qquad
+ p_b=-\sum_{x\in Z\cup\{c\}}W_{ax}p_x/W_{ab}.
+\]
+The pivot is constant in \(m\), not an unchecked polynomial. Use the scaled \(\widehat p=R_tR_uR_\theta p\), so \(\widehat p_x=-\prod_{y\in Z\setminus\{x\}}R_y\) on \(Z\). Each fit coordinate is quadratic in \(R\), with coefficients affine in \(m\). The exact seventh \(A\zeta-\Delta^+p\) reads \(Jp\) at both physical dead sites of each clock in \(Z\), before any mismatch, so its affine square coefficient requires
+\[
+       \mathcal Q(R)=\sum_{x\in Z}
+          R_x (J\widehat p)(x)/P_Z'(x)=0 .
+\]
+
+Put \(\mathcal L(X)=\Pi_* L_F(X)\), affine through the two reads \(\mathcal L(t)=-j(t)R_t,\ \mathcal L(u)=-j(u)R_u\). The actual late \(a\)-read of the marked seventh is \(z_a\mathcal L(a)\): its old \(a\) read is zero and the cubic coefficient at \(a\) is therefore \(-d_{0,\mathrm{old}\,a}L_F(a)\). By the actual earlier \(\theta\)-mismatch,
+\[
+ A_{13,12}A_{12,11}(d_\ell-h)
+             =U_0\mathcal L(a)/F_\theta^* .
+\]
+No division by either physical tap or by \(z_a\) is used. Since \(s=11\), the true \(L_{13,11}\) has diagonal factor \(b-\theta-\delta_b-\delta_\theta\) times \(A_{13,11}\), minus this one two-step product before multiplication by \((d_\ell-h)\). Insert \(\delta_\theta f(\theta)R_\theta=j(\theta)R_\theta+\mathcal L(\theta)\) and the preceding commutator identity. Clearing only the known denominators gives the homogeneous cubic
+\[
+\begin{split}
+ \mathcal C(R)&=
+ G R_tR_u\{f(\theta)R_\theta[(b-\theta)M_b-B_0]
+      -M_b[j(\theta)R_\theta+\mathcal L(\theta)]\}\\
+ &\quad -(B_0\widehat p_b-M_b(J\widehat p)(b))
+                   \mathcal L(a)f(\theta)/F_\theta^*
+          -S_0 B_0^2 f(\theta)R_tR_uR_\theta=0 .
+\end{split}
+\]
+This handles a zero as well as a nonzero two-step link.
+
+**Exact elimination, including coordinate roots.**
+
+Write \(\mathcal R(FR)=\alpha_t R_t+\alpha_uR_u+\alpha_\theta R_\theta\). Its three affine coefficients have checked nonzero leaders and pairwise distinct roots. If \(\alpha_i=0\) at the actual \(m\), choose the other coordinates \((R_j,R_k)=(\alpha_k,-\alpha_j)\) by rescaling and use the free affine coordinate \(R_i\). The cubics \(\mathcal D(FR),\mathcal Q(R)\) both vanish at the pure \(i\)-coordinate at infinity, so have affine degree at most two. Their padded quadratic resultant is a unit at the three actual coefficient roots. This also handles the pivot root; it does not exclude it by assuming \(\alpha_\theta\ne0\).
+
+For the remaining values use
+\[
+ R_t=\alpha_\theta T,\quad R_u=\alpha_\theta V,\quad
+ R_\theta=\ell=-\alpha_tT-\alpha_uV.
+\]
+The binary cubics \(\mathcal D^*=\mathcal D(FR)/\alpha_\theta\), \(\mathcal Q^*=\mathcal Q(R)/\alpha_\theta\), \(\mathcal C^*=\mathcal C(R)/\alpha_\theta^2\) are exact polynomial quotients. Indeed the determinant uses two distinct coordinate factors, each \(\widehat p\) term uses two distinct coordinates, and the commutator uses either \(R_tR_u\) or one such \(\widehat p\) and one factor \(\mathcal L\) supported on \(t,u\). Their coefficient degrees in \(m\) are at most \(2,3,5\): before substitution the respective bounds are \(0,1,4\) and the substitution adds at most three. Take the two binary resultants
+\[
+ A(m)=\operatorname{Res}_{T,V}(\mathcal D^*,\mathcal Q^*),
+ \qquad B(m)=\operatorname{Res}_{T,V}(\mathcal D^*,\mathcal C^*).
+\]
+They have degrees at most fifteen and twenty-one.
+
+Both have the **exact** factor \(\alpha_t\alpha_u\alpha_\theta^2\), for the following reasons. At either nonpivot coefficient root the substituted line contains the corresponding pure coordinate, where all three cubics vanish. At the pivot root work locally with uniformizer \(\pi=\alpha_\theta\) in the coefficient polynomial ring and with the independent linear coordinate \(\ell\) centered at that root's projective point. The same factor ledger above gives \(\mathcal D^*,\mathcal Q^*\in(\pi,\ell)^2\), \(\mathcal C^*\in(\pi,\ell)\). Thus for the first resultant the reduced forms share a double \(\ell\) factor, and the Sylvester corank at least two makes \(\pi^2\) divide the determinant. For the second, if the reduced \(\mathcal C^*\) also has a double root, use the same argument. Otherwise take the affine chart at \(\ell=0\): the simple root of \(\mathcal C^*\) lifts modulo \(\pi^2\) by the linear correction, and the lifted \(\ell\) is in \((\pi)\), so \(\mathcal D^*\) vanishes there modulo \(\pi^2\). Evaluation at this actual residue-ring root makes the resultant zero modulo \(\pi^2\). This proves the shared factor over the actual clock field, before modular reduction. The three distinct coordinate-root cases were checked separately above.
+
+The analytic degree bounds, checked leaders, and monic division by the four exact root factors give a degree-eleven and a degree-seventeen quotient. Their Sylvester is a unit; no residual \(m\) is possible.
+
+**Exact replay.** Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+flag \(\texttt{--physical-thirteen-one-triple-at-a}\).
+At the split \(100931\) the 360 unordered-\(t,u\) roles have
+shared scalar products \(80284\) and \([12592,55786,43192]\);
+the a-first affine guard, leaders and resultant give
+\([91649,59529,2829,58583]\). The a-last quotient leaders
+and resultant give \([62187,6815,1047]\), and the three
+sets of 360 coordinate roots give \([44043,19010,16643]\).
+The analytic degrees and exact common factors precede
+reduction in the monic split ordered-root algebra of §13.

@@ -2489,29 +2489,51 @@ if '--physical-twelve-cubic-grid-closure' in __import__('sys').argv[1:]:
     check_physical_twelve_cubic_grid_closure()
 
 
+def _physical_thirteen_clock_bank(p, S):
+    import contextlib
+    import io
+    shared = globals().get('aux')
+    if shared is None:
+        with contextlib.redirect_stdout(io.StringIO()):
+            shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+    inv,hull,ev,card,J,det,*_=shared["helpers"](p,S)
+    Pprime={x:prod(x-y for y in S if y!=x)%p for x in S}
+    bw={x:J(card([0,*S,1],x),1) for x in S}
+    g={x:J(hull([0,*S]),x) for x in S}
+    W={(x,y):J(card([0,*S],y),x) for x in S for y in S}
+    core=prod(g.values())*prod(W.values())*prod(bw.values())*prod(Pprime.values())%p
+    assert core
+    return inv,hull,ev,card,J,det,shared["binary_resultant"],Pprime,bw,g,W,core
+
+
+def _physical_thirteen_interpolator(p, card):
+    cards={}
+    def fit(V, X=None):
+        X=tuple(range(len(V)) if X is None else X)
+        if X not in cards:
+            cards[X]=[card(X,x) for x in X]
+        return [sum(v*r[i] for v,r in zip(V,cards[X]))%p for i in range(len(V))]
+    return fit
+
+
+def _physical_thirteen_reverse_bank(p, inv, hull, ev, card, J, Pprime, bw, D, Z, b, raw):
+    strict=[0,*[1-x for x in D if x!=b]]
+    H=hull(strict)
+    seed=[0,*[1-x for x in D]]
+    JR={(x,y):J(card(seed,1-y),1-x) for x in D for y in Z}
+    F={x:prod(x-y for y in raw)*inv(Pprime[x]*bw[x])%p for x in Z}
+    f1={x:-J(H,1-x)%p for x in D}
+    return strict,H,ev(H,1-b),f1,JR,F
+
+
 if '--physical-thirteen-two-triples' in __import__('sys').argv[1:]:
     def check_physical_thirteen_two_triples():
-        import contextlib
-        import io
         from itertools import combinations
 
-        shared = globals().get('aux')
-        if shared is None:
-            with contextlib.redirect_stdout(io.StringIO()):
-                shared = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
         p=100279
         S=[26138,39768,49844,50436,60512,74142]
-        inv,hull,ev,card,J,det,*_=shared["helpers"](p,S)
-        resultant=shared["binary_resultant"]
-        Pprime={x:prod(x-y for y in S if y!=x)%p for x in S}
-        bw={x:J(card([0,*S,1],x),1) for x in S}
-        g={x:J(hull([0,*S]),x) for x in S}
-        W={(x,y):J(card([0,*S],y),x) for x in S for y in S}
-        core=prod(g.values())*prod(W.values())*prod(bw.values())*prod(Pprime.values())%p
-        assert core
-        B4=[card(range(4),x) for x in range(4)]
-        def fit(values):
-            return [sum(v*c[j] for v,c in zip(values,B4))%p for j in range(4)]
+        inv,hull,ev,card,J,det,resultant,Pprime,bw,g,W,core=_physical_thirteen_clock_bank(p,S)
+        fit=_physical_thirteen_interpolator(p,card)
 
         counts=[0,0]
         guards=[[1]*7 for _ in range(2)]
@@ -2545,19 +2567,14 @@ if '--physical-thirteen-two-triples' in __import__('sys').argv[1:]:
                         Ftheta=(theta-a)*(theta-t)*(theta-u)%p
                         f={x:(x-a)*(x-t)*(x-u)*M[x]*inv(W[a,x]*Pprime[x])%p for x in B}
                         Jf={x:sum(W[x,y]*f[y] for y in B)%p for x in Z}
-                        prior=[0,1-r,1-s,1-c,1-d]
-                        H=hull(prior)
+                        prior,H,Hr,f1,JR,F=_physical_thirteen_reverse_bank(
+                            p,inv,hull,ev,card,J,Pprime,bw,D,Z,b,(c,d))
                         jc,jd=[J(H,1-x) for x in (c,d)]
                         A={x:(J(card(prior,1-x),1-c)*inv(jc)-
                               J(card(prior,1-x),1-d)*inv(jd))%p for x in (r,s)}
-                        F={x:(x-c)*(x-d)*inv(Pprime[x]*bw[x])%p for x in Z}
                         qs=-A[r]*F[r]*inv(A[s])%p
                         Ps=F[s]*inv(qs)%p
                         Q={r:1,s:Ps}
-                        seed=[0,*[1-x for x in D]]
-                        JR={(x,y):J(card(seed,1-y),1-x) for x in D for y in Z}
-                        f1={x:-J(H,1-x)%p for x in (b,r,s,c)}
-                        Hr=ev(H,1-b)
                         G=(g[b]*(M[theta]*inv(g[a])+D0)*inv(Pprime[theta])-
                            W[b,theta]*h)%p
                         L={x:(E[x]*(x-b)-(a-b)*W[b,x]*inv(g[b]))%p for x in D}
@@ -2643,3 +2660,144 @@ if '--physical-thirteen-two-triples' in __import__('sys').argv[1:]:
         print("physical thirteen two triples, a-copy last:",p,counts,reverse)
 
     check_physical_thirteen_two_triples()
+
+
+if '--physical-thirteen-one-triple-at-a' in __import__('sys').argv[1:]:
+    def check_physical_thirteen_one_triple():
+        from itertools import combinations
+
+        p = 100931
+        S = [19534, 20887, 49996, 50936, 80045, 81398]
+        iv,hull,ev,card,J,det,res,Pprime,bw,g,W,core=_physical_thirteen_clock_bank(p,S)
+        fit=_physical_thirteen_interpolator(p,card)
+        def remove_root(F,r):
+            Q = [0]*(len(F)-1)
+            for i in range(len(Q)-1,-1,-1):
+                Q[i] = (F[i+1]+(r*Q[i+1] if i+1<len(Q) else 0))%p
+            assert (F[0]+r*Q[0])%p == 0
+            return Q
+        def record(A,B):
+            assert all(B)
+            return [x*y%p for x,y in zip(A,B)]
+
+        counts, shared_units = 0, [1]*3
+        earlier, later, exceptional = [1]*4, [1]*3, [1]*3
+        for a in S:
+            D = [x for x in S if x!=a]
+            for t,u in combinations(D,2):
+                B = [x for x in D if x not in (t,u)]
+                for theta,b,c in permutations(B):
+                    Z = [t,u,theta]
+                    zcard = {x:iv(prod(x-y for y in Z if y!=x)) for x in Z}
+                    E = {x:(W[b,x]*iv(g[b])-W[a,x]*iv(g[a]))%p for x in D}
+                    K = {x:E[x]*iv(W[a,x])%p for x in D}
+                    Ft = (theta-a)*(theta-t)*(theta-u)%p
+                    I = [x for x in S if x!=c]
+                    Iprime = {x:prod(x-y for y in I if y!=x)%p for x in (b,theta)}
+                    S0 = Iprime[b]*iv(Iprime[theta]*W[a,b]*Pprime[b])%p
+                    _,_,Hb,f1,JR,F = _physical_thirteen_reverse_bank(
+                        p,iv,hull,ev,card,J,Pprime,bw,D,Z,b,(b,c))
+                    inv_pivot = iv(W[a,c]*K[c]*(c-b))
+                    inv_b = iv(W[a,b])
+                    shared_units = record(shared_units,[f1[c],Hb,K[c]])
+
+                    def interp(m):
+                        M = {x:(1+m*(x-a))%p for x in D}
+                        Db = K[c]*M[c]%p
+                        Mb = M[b]
+                        B0 = ((W[b,b]-g[b]*W[a,b]*iv(g[a]))*Mb-g[b]*W[a,b]*Db)%p
+                        G = (g[b]*(M[theta]*iv(g[a])+Db)*iv(Pprime[theta])-
+                             W[b,theta]*M[theta]*iv(W[a,theta]*Pprime[theta]))%p
+                        f = {x:(x-a)*(x-t)*(x-u)*M[x]*iv(W[a,x]*Pprime[x])%p for x in D}
+                        j = {x:sum(W[x,y]*f[y] for y in B)%p for x in Z}
+                        alpha = [(Mb*f1[c]*JR[b,x]-(Mb*f1[b]+B0*Hb)*JR[c,x])*F[x]%p
+                                 for x in Z]
+                        pc = {x:-inv_pivot*W[a,x]*((x-a)*K[x]*Mb-(b-a)*Db)%p for x in Z}
+                        return Mb,B0,G,f,j,alpha,pc
+
+                    def reverse(q):
+                        j = {x:sum(JR[x,y]*q[y] for y in Z)%p for x in D}
+                        test = det([[q[x],x*q[x],f1[c]*j[x]-f1[x]*j[c]] for x in Z])
+                        return j,test
+
+                    def a_first(m):
+                        Mb,B0,G,f,j,_,_ = interp(m)
+                        Nt = (((b-theta)*Mb-B0)*G-S0*B0*B0)%p
+                        L = (j[theta]*Mb*G-f[theta]*Nt)%p
+                        q = {t:F[t]*(t-a)*j[u]*L%p,
+                             u:F[u]*(u-a)*j[t]*L%p,
+                             theta:F[theta]*(theta-a)*Mb*G*j[t]*j[u]%p}
+                        Jq,test = reverse(q)
+                        R = (Mb*f1[c]*Jq[b]-(Mb*f1[b]+B0*Hb)*Jq[c])%p
+                        return R,test
+
+                    P = fit([a_first(m)[0] for m in range(6)])
+                    T = fit([a_first(m)[1] for m in range(13)])
+                    assert (ev(P,27),ev(T,27))==a_first(27)
+                    j0,j1 = [interp(m)[4] for m in (0,1)]
+                    earlier = record(earlier,[det([[j0[x],j1[x]-j0[x]] for x in (t,u)]),
+                                              P[-1],T[-1],res(P,T,det)])
+
+                    def tests(data,R):
+                        Mb,B0,G,f,j,_,pc = data
+                        Rt,Ru,Rh = [R[x] for x in Z]
+                        P = {x:-prod(R[y] for y in Z if y!=x)%p for x in Z}
+                        P[c] = sum(pc[x]*P[x] for x in Z)%p
+                        P[b] = -inv_b*sum(W[a,x]*P[x] for x in (*Z,c))%p
+                        JP = {x:sum(W[x,y]*P[y] for y in D)%p for x in D}
+                        Q = sum(R[x]*JP[x]*zcard[x] for x in Z)%p
+                        Dc = reverse({x:F[x]*R[x]%p for x in Z})[1]
+                        la,lh = [(j[t]*Rt*(u-x)+j[u]*Ru*(x-t))*iv(t-u)%p for x in (a,theta)]
+                        U0 = (B0*P[b]-Mb*JP[b])%p
+                        C = (G*Rt*Ru*(f[theta]*Rh*((b-theta)*Mb-B0)-
+                                       Mb*(j[theta]*Rh+lh))-
+                             U0*la*f[theta]*iv(Ft)-S0*B0*B0*f[theta]*Rt*Ru*Rh)%p
+                        return Dc,Q,C
+
+                    a0,a1 = [interp(m)[5] for m in (0,1)]
+                    al = [(v,(w-v)%p) for v,w in zip(a0,a1)]
+                    roots = [-v*iv(w)%p for v,w in al]
+                    assert len(set(roots))==3
+                    for i,m in enumerate(roots):
+                        data = interp(m)
+                        alpha = data[5]
+                        j,k = [x for x in range(3) if x!=i]
+                        assert alpha[i]==0 and alpha[j] and alpha[k]
+                        def simple(s):
+                            R = {Z[i]:s,Z[j]:alpha[k],Z[k]:-alpha[j]}
+                            return tests(data,R)[:2]
+                        polys = [fit(v) for v in zip(*(simple(s) for s in range(3)))]
+                        assert tuple(ev(v,17) for v in polys)==simple(17)
+                        unit = res(*polys,det)
+                        exceptional[i] = record([exceptional[i]],[unit])[0]
+
+                    def univariate_test(m):
+                        data = interp(m)
+                        At,Au,Ah = data[5]
+                        ia = iv(Ah)
+                        def binary(s,v):
+                            out = tests(data,{t:Ah*s,u:Ah*v,theta:-At*s-Au*v})
+                            return out[0]*ia%p,out[1]*ia%p,out[2]*ia*ia%p
+                        A,Q,C = [fit(v) for v in zip(*(binary(1,s) for s in range(4)))]
+                        assert (A[-1],Q[-1],C[-1])==binary(0,1)
+                        return res(A,Q,det),res(A,C,det)
+
+                    ms = [m for m in range(24) if m!=roots[2]]
+                    samples = list(zip(*(univariate_test(m) for m in ms[:22])))
+                    A = fit(samples[0][:16],ms[:16])
+                    H = fit(samples[1],ms[:22])
+                    assert (ev(A,ms[22]),ev(H,ms[22]))==univariate_test(ms[22])
+                    assert A[-1] and H[-1]
+                    for r in [*roots,roots[2]]:
+                        A,H = remove_root(A,r),remove_root(H,r)
+                    later = record(later,[A[-1],H[-1],res(A,H,det)])
+                    counts += 1
+        assert core==80284 and counts==360 and shared_units==[12592,55786,43192]
+        assert earlier==[91649,59529,2829,58583] and later==[62187,6815,1047]
+        assert exceptional==[44043,19010,16643]
+        print("physical thirteen, one triple guards:",p,core,counts,shared_units)
+        print("physical thirteen, one triple a-first:",p,counts,earlier)
+        print("physical thirteen, one triple a-last:",p,counts,later)
+        print("physical thirteen, one triple coordinate roots:",p,[counts]*3,exceptional)
+
+    check_physical_thirteen_one_triple()

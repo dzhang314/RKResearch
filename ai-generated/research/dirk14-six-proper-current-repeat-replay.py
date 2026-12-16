@@ -3016,8 +3016,9 @@ if '--physical-ten-second-proper-fifteen' in __import__('sys').argv[1:]:
     check_physical_ten_second_proper_fifteen()
 
 
-if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
-    def check_physical_ten_both_six_closure():
+if {'--physical-ten-both-six-closure',
+    '--physical-eleven-reverse-five-fifteen'} & set(__import__('sys').argv[1:]):
+    def check_physical_fifteen_profiles(run_both,run_five):
         from itertools import combinations
 
         p=100931
@@ -3172,6 +3173,91 @@ if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
         scalar_guards=[1]*5
         profile_units=[1]*8
         mask_units=[1,1];counts=[0,0]
+        five_counts=[0]*3; five_norms=[1]*3; five_units=[1]*6
+
+        def reverse_five(X,a,P,h,ih,times,evalq,JL):
+            sc=lambda value,poly:trim([(value*z)%p for z in poly])
+            sumq=lambda objs: __import__('functools').reduce(add,objs,[])
+            sub=lambda f,g:add(f,neg(g))
+            r,s,w,x,y=X
+            c=r**3*inv(6)%p
+            start,_=actual_four(r,s,w,(x,))
+            _,_,_,_,Es,Fs,Zs,Ys,Fw,Yw,_=start({r:1,s:U,w:V})
+            recover=lambda B:evalq(B,h[s],h[w],[])
+            sw=times(ih[s],ih[w])
+            Z={r:[r*inv(2)%p],s:times(recover(Zs),ih[s])}
+            Y={r:[r*r*inv(2)%p],s:times(recover(Ys),ih[s]),w:times(recover(Yw),sw)}
+            D3={r:[3*r*inv(2)%p],s:times(recover(Es),ih[s])}
+            D4={r:[9*r*r*inv(5)%p],s:times(recover(Fs),ih[s]),w:times(recover(Fw),sw)}
+            ca=lambda T,A,z:sumq(sc(ev(card(T,j),z),A[j]) for j in T)
+            Ey,Dy,Zy,Yy=ca((r,s),D3,y),ca((r,s,w),D4,y),ca((r,s),Z,y),ca((r,s,w),Y,y)
+            C4={i:card((0,r,s,w,x),i) for i in (r,s,w,x)}
+            pred={i:sc(c,add([C4[i][2]],add(sc(C4[i][3],Ey),sc(C4[i][4],Dy)))) for i in C4}
+            hv=sumq(sc(ev(C4[i],y),h[i]) for i in C4)
+            hyv=sumq(sc(i*ev(C4[i],y),h[i]) for i in C4)
+            # Both columns use the actual fifth diagonal and a free fifth cube.
+            qcols=([neg(hv),[1]],[neg(hyv),[y]])
+            bcols=[]
+            for j,tr in enumerate((Zy,Yy)):
+                bcols.append([neg(sumq(sc(i**j*J(C4[i],y),h[i]) for i in C4)),
+                        sub(tr,sumq(sc(i**j,times(pred[i],h[i])) for i in C4))])
+            def bprod(v,w):
+                out=[[] for _ in range(len(v)+len(w)-1)]
+                for i,a0 in enumerate(v):
+                    for j,b0 in enumerate(w):out[i+j]=add(out[i+j],times(a0,b0))
+                return out
+            def bsub(v,w):
+                return [sub(v[j] if j<len(v) else [],w[j] if j<len(w) else [])
+                        for j in range(max(len(v),len(w)))]
+            sy=bsub(bprod(qcols[0],bcols[1]),bprod(qcols[1],bcols[0]))
+            def detq(M):
+                z=[]
+                for sigma in permutations(range(len(M))):
+                    sgn=(-1)**sum(sigma[i]>sigma[j] for i in range(len(M)) for j in range(i+1,len(M)))
+                    s0=[1]
+                    for i,j in enumerate(sigma):s0=times(s0,M[i][j])
+                    z=add(z,sc(sgn,s0))
+                return z
+            def resq(F,G):
+                d,e=len(F)-1,len(G)-1
+                if not e:return times(G[0],G[0])
+                M=[[[] for _ in range(d+e)] for i in range(d+e)]
+                for i in range(e):
+                    for j,v in enumerate(F):M[i][i+j]=v
+                for i in range(d):
+                    for j,v in enumerate(G):M[i+e][i+j]=v
+                return detq(M)
+            Xf=[1-z for z in X]
+            hb={1-i:([[],[1]] if i==y else [h[i]]) for i in X}
+            der=lambda T,z:prod(z-q for q in T if q!=z)%p
+            factor=lambda m,z:1 if not m else z-a
+            # L1 uses the strict silent pair; L2 masks the actual first two raws.
+            for t,u0 in combinations(Xf,2):
+                B0=[z for z in Xf if z not in (t,u0)]
+                cf=[]
+                for k in range(2):
+                    jj={z:sum(WW[z,i]*factor(k,i)*inv(WW[a,i]*der(B0,i)) for i in B0)%p for z in (t,u0)}
+                    cf.append(bsub([sc(BW[t]*jj[t]*der(Xf,t),q) for q in hb[t]],
+                                   [sc(BW[u0]*jj[u0]*der(Xf,u0),q) for q in hb[u0]]))
+                for l,m in combinations(B0,2):
+                    lr,mr=1-l,1-m
+                    qh=hull((lr,mr))
+                    pm={}
+                    for v in (l,m):
+                        pm[v]=[sumq(sc(ev(qh,i)*JL[1-v,i],hb[1-i][j]) for i in X
+                                      if j<len(hb[1-i])) for j in range(2)]
+                    cm=[]
+                    for k in range(2):
+                        cm.append(bsub([sc(BW[l]*factor(k,l)*inv(WW[a,l]),q) for q in pm[l]],
+                                       [sc(BW[m]*factor(k,m)*inv(WW[a,m]),q) for q in pm[m]]))
+                    vv=bsub(bprod(cf[0],cm[1]),bprod(cf[1],cm[0]))
+                    case=0 if 1-y in (l,m) else 1 if 1-y in B0 else 2
+                    assert not any(vv[case+1:])
+                    rr=norm(P,resq(sy,vv[:case+1]))
+                    assert rr,(X,(t,u0),(l,m),case)
+                    five_counts[case]+=1
+                    five_norms[case]=five_norms[case]*rr%p
+
         for X in permutations(S,5):
             r,s,w,x,y=X
             aa,=set(S)-set(X)
@@ -3196,6 +3282,11 @@ if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
             ih={z:mi(h[z],P) for z in X[:4]}
 
             JL={(i,j):J(card([0,*X],j),i) for i in X for j in X}
+            if run_five:
+                five_units=record(five_units,[norm(P,z) for z in (v2,vr1,lv,h[s],h[w],h[x])])
+                reverse_five(X,a,P,h,ih,times,evalq,JL)
+            if not run_both:
+                continue
             PQ={z:inv(prod(z-q for q in X if z!=q)) for z in X}
             jv={}
             for i in X:
@@ -3258,15 +3349,24 @@ if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
                     counts[i]+=1
                     mask_units[i]=mask_units[i]*unit%p
 
-        assert clock==57393 and counts==[21600,21600]
-        assert scalar_guards==[79110,79110,38942,79110,79110]
-        assert profile_units==[4609,20377,33433,39154,1,1,99990,65470]
-        assert mask_units==[27871,93447]
-        print("physical fifteen, monic profile split and scalar guards:",p,clock,720,scalar_guards)
-        print("physical fifteen, actual profile denominators:",p,720,profile_units)
-        print("physical fifteen, two actual raw masks:",p,counts,mask_units)
+        assert clock==57393 and scalar_guards==[79110,79110,38942,79110,79110]
+        if run_both:
+            assert clock==57393 and counts==[21600,21600]
+            assert profile_units==[4609,20377,33433,39154,1,1,99990,65470]
+            assert mask_units==[27871,93447]
+            print("physical fifteen, monic profile split and scalar guards:",p,clock,720,scalar_guards)
+            print("physical fifteen, actual profile denominators:",p,720,profile_units)
+            print("physical fifteen, two actual raw masks:",p,counts,mask_units)
 
-    check_physical_ten_both_six_closure()
+        if run_five:
+            assert five_units==[4609,20377,33433,1,1,99990]
+            assert five_counts==[8640,4320,8640] and five_norms==[7366,20502,41174]
+            print("physical eleven reverse-five at fifteen, inherited prefix guards:",p,720,scalar_guards,five_units)
+            print("physical eleven reverse-five at fifteen, actual mixed two-raw norm:",p,five_counts,five_norms)
+
+    check_physical_fifteen_profiles(
+        '--physical-ten-both-six-closure' in __import__('sys').argv[1:],
+        '--physical-eleven-reverse-five-fifteen' in __import__('sys').argv[1:])
 
 
 if '--physical-ten-zero-adjoint-a-split-one-zero' in __import__('sys').argv[1:]:

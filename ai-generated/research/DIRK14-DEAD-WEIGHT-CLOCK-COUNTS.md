@@ -16483,3 +16483,184 @@ retains §18.26b's \(G\)-leader/root guards \(81980,10444\),
 guards \(739,987\). No stage-ten second-receiver or both-six
 final replay is transferred. Three or more varied fibres,
 \(M=0\), and unrestricted width are unaffected.
+
+### 18.44. A third-level, three-varied chart at eleven cannot have five opposite labels
+
+Keep the exact six-proper live-origin width-twenty mask and first proper weighted
+row \(a\) at physical eleven. Assume \(M\ne0\), all six forward cubic labels
+active strictly before \(a\), and exactly three varied fibres through \(a\),
+including one with a third cube level. We exclude **five** reflected cubic
+labels, for all \(\kappa,\delta\), without assuming \(M(a)\ne0\) or a cyclic
+forward fifth. Six reflected labels and a missing strict forward label are
+not included.
+
+**The actual reverse crop.** The third-level mixed-cofactor argument of
+§18.43 uses only the six active forward labels and the independent rooted
+square, not the number of varied fibres. It gives \(f_5^-\le3\),
+\(F_4^-=v\mathcal P_1(Y)\), \(F_5^-=v\mathcal P_2(Y)\), and a true reverse
+sixth \(w\) with \(\langle w,d_x\rangle=\rho/P_S'(x)\), \(\rho\ne0\).
+In the five-label case the local orthogonal and \(w,Yw\) give
+\(F_6^+=d\mathcal P_3(C)+\mathbb R e_\theta\) as there, with a true
+single-clock \(e_\theta\). Only \(\theta\) can have two unequal nonzero
+cube values. Thus the other varied labels have levels \(0,h\). With
+\(\mu\) the omitted label, the twelve dead sites are either all doubled
+(\(\theta=\mu\)), or have a selected triple at \(\theta\) and a singleton
+at \(\mu\).
+
+In the first case the third level requires \(\theta=a\) with two old
+unequal nonzero cubes. In the second, an off-\(a\) triple must be entirely
+strict; if the triple is at \(a\), exactly two of its dead sites are
+strict (a third would leave more than nine strict dead sites). The strict
+inventory in each case shows that any late copy other than a possible
+third copy of \(a\) is a selected double with one active old cube. Its
+late \(v\)-read cannot vanish by the local linear pairing. A late \(a\)
+in the selected triple is also active: otherwise the two earlier
+unequal nonzero cubes kill their two \(v\)-reads by the local linear and
+square pairings, leaving zero total detection at \(a\).
+
+Before the first reverse raw, a first zero-cube proper seed would be
+fifth-clean. Use the short anchored hull with at most two earlier proper
+seeds, the §15.10 840-role first-clean test with three, and the
+§§15.23/16.8 all-proper 720/64359 first-unpaired test with four.
+These local tests only need the real seeded rows and cyclic ratios.
+In the after-two case the next third proper seed is active as well:
+the degree-four hull through it and the earlier seeds has no marked
+input, including through any seedless raws, and has nonzero primitive.
+The first-raw gates of §18.23 now require five active proper predecessors,
+without a both-six hypothesis. Thus the second forward receiver is
+physical fifteen, rows 15–20 are all weighted, and the remote unit
+seed is absent before the probes.
+
+The five detected seeded clocks are \(D=S\setminus\{a\}\), hence
+\(\mu=a\). If all dead fibres are doubled, \(\theta=a\) and the other two
+varied labels \(t,u\) are strict pairs. Otherwise \(a\) is the omitted
+singleton, and \(t,u\) are the wholly strict selected triple \(\theta\)
+and the other strict pair. In both layouts \(B=S\setminus\{a,t,u\}\)
+are the distinct late raw clocks at 12–14, each with its one strict active
+singleton. At \(B\) the local linear and square pairings permit equal
+nonzero dead cubes or a single nonzero. The former would kill the weighted
+\(v\)-read by zero total pool, so the late cube is zero.
+
+**Two homogeneous rows in \(M\).** Let \(h_x\) be the normalized
+reverse seed-divided cube at forward clock \(x\), with actual proper
+seed \(b_x\). Set \(p\) to the degree-six fit of the true forward sixth
+\((C-a)(C-t)(C-u)d\) through the current. Its only nonzero possible
+values are \(p(z)=M(z)/[\omega_{az}P_B'(z)]\) on \(B\), because
+their old singleton \(\beta_a\)-taps are exactly \(\omega_{az}\).
+The actual compensated seventh \(\Phi\) has reads \(Jp\) on this cut.
+All dead sites at \(t,u\), including a possible strict triple, have the
+same \(\Phi=Jp(x)\) on each fibre. Since \(\Phi\) is dead-supported, its
+fibre pairing with \(v\) is \(-v_{i(x)}Jp(x)\) by the zero total pool
+and the unique weighted mate \(i(x)\). The four \(v\mathcal P_3\)
+pairings give the constant cofactor on \(D\), hence
+\[
+ L_1(M)=b_t h_t Jp(t)P_D'(t)-b_u h_u Jp(u)P_D'(u)=0 .
+\]
+Take the first two actual reverse raws at forward clocks \(\lambda,\nu\)
+and their reflected quadratic hull \(Q\). The degree-five fit \(p_Q\)
+of seed-divided \(Qv\) at zero and the five seeds agrees through both
+raws, including each current zero input. Thus \(N(Qv)-\Delta^-p_Q\)
+is a genuine sixth, zero at those raws, with weighted reads
+\(b_xJp_Q(1-x)\). In \(F_6^-=v\mathcal P_3+\mathbb Rw\) the cyclic
+part cancels on each raw/weighted pair; the \(w\)-pair sum equals
+\(-w_{\rm old,x}\) by zero total pool. The actual old singleton satisfies
+\(w_{\rm old,x}M(x)=\rho\,\omega_{ax}\). Hence
+\[
+ L_2(M)=\frac{b_\lambda M(\lambda)}{\omega_{a\lambda}}Jp_Q(1-\lambda)
+       -\frac{b_\nu M(\nu)}{\omega_{a\nu}}Jp_Q(1-\nu)=0 .
+\]
+No weighted cubic model for a general reverse sixth is used. A nonzero
+affine \(M\) forces the two-by-two coefficient determinant to vanish.
+
+**The dense fifth and the exact cut.** Reuse §18.24's monic degree-twelve
+algebra through the actual fourth cube, stopping before that section's
+both-six fifth recovery. For the first five reflected seeded clocks
+\(r,s,w_0,x,y\), leave the normalized fifth cube \(H\) free and write
+\(c=r^3/6\). The actual cyclic ratios are \(\mathcal E,\mathcal Z\) for
+\(\Delta^-(Y^3),Nv\) and \(\mathcal D,\mathcal K\) for
+\(\Delta^-(Y^4),NYv\). With degree-four cardinals \(\ell_i\) on
+\(0,r,s,w_0,x\), the earlier seed-divided taps at \(y\) are
+\(B_i(H)-\delta_y\ell_i(y)\), where
+\(B_i(H)=J\ell_i(y)+cH([X^2]\ell_i+\mathcal E(y)[X^3]\ell_i+
+\mathcal D(y)[X^4]\ell_i)\). The two true marked equations, with
+\(m_i=(1,i)^\mathsf T\), require the columns
+\[
+ Hm_y-\sum_i\ell_i(y)h_im_i,\qquad
+ H(\mathcal Z(y),\mathcal K(y))^\mathsf T-\sum_i B_i(H)h_im_i
+\]
+to have zero determinant: the second is \(\delta_y\) times the first.
+Both columns are affine in \(H\); no diagonal or cube is divided.
+The \(L_1,L_2\) coefficient determinant has degree at most zero, one,
+or two in \(H\) according as \(1-y\) is on the raw mask, the other
+late label, or one of \(t,u\). Test the square of the constant or the padded
+\((2,1)\), \((2,2)\) Sylvester against the actual fifth determinant.
+A finite common root still annihilates the padded determinant if a
+specialization loses degree.
+
+The [shared runner](dirk14-six-proper-current-repeat-replay.py) flag
+\(\texttt{--physical-eleven-reverse-five-fifteen}\) checks the inherited
+720 prefix roles and gives counts \([8640,4320,8640]\), quotient norm
+products \([7366,20502,41174]\) at \(100931\). The prefix and old
+denominator products are exactly the corresponding §18.24 guards;
+the §13 split lift is unchanged. The
+[original shared verifier](https://github.com/dzhang314/RKResearch/blob/e6166a07693fae7200f9278e507895143f7a89f4/ai-generated/research/dirk14-six-proper-current-repeat-replay.py)
+pins the prior mode, whose output is unchanged. This excludes the exact
+five-opposite-label case above, not all physical eleven.
+
+### 18.45. The exact strict six-label third-level chart at eleven is impossible
+
+Retain the forward assumptions of §18.44: first proper weighted row
+eleven, \(M\ne0\), six active strict forward cubic labels, exactly
+three varied fibres through the current, and a third cube level.
+The receiver-free §18.17 minimum leaves five or six reflected labels;
+the five-label case is excluded by §18.44. We treat **six** by the
+separate no-\(a\) comparison of §18.24.
+
+The nonzero mixed sixth cofactor is as in §18.43. All six reflected
+labels need two dead sites by the local linear tests. Their six dead
+orthogonal lines are \(\mathbb R d_x\); the actual \(w,Yw\) forms cut
+their sum to \(d\mathcal P_3\). Consequently \(d^2\notin d\mathcal P_3\)
+has nonzero mixed-square cofactor against \(v\), so every dead pair
+has nonzero unequal cubes. Its two raw \(v\)-reads and unique weighted
+\(v\)-read are all nonzero. Nine strict dead sites make exactly three
+strict doubles, and a third level through \(a\) can only be the two
+old \(a\) cubes and the current zero. Thus the doubles are \(a,t,u\);
+the three later dead clocks are the remaining singletons
+\(B=S\setminus\{a,t,u\}\), with **no late \(a\)**. As the weighted seeds
+and all raws are active, §18.23's first-raw cut again puts the second
+receiver at physical fifteen.
+
+The grade-nine rooted \(d^3\) and the actual reverse \(v,Yv\) give
+the same cubic sum profile of the dead pairs as in §18.24. Its
+actual sixth \(\zeta\) reads minus the product at both dead sites.
+Pairing \(\zeta,C\zeta\) gives the weighted cubic reverse sixth ratio;
+subtracting that part leaves the dead sum-zero line of
+\(z=v\odot d\) with its nonzero mixed cofactor. Thus the same true banks
+\(v\mathcal P_3+\mathbb Rz,\ v\mathcal P_4+z\mathcal P_1\) earn
+§18.24's first-five seed recovery and its two actual compensations
+on the first two and first three raws. No fourth raw enters either
+cut; the compensated grades remain six and seven.
+
+For the actual late cube \(D_x\) at \(x\in B\), the mixed square
+pool and the true original singleton tap at \(a\) give
+\[
+    v_{i(x)}d_{{\rm old},x}D_x=\rho/P_S'(x),\qquad
+    \omega_{ax}P_S'(x)d_{{\rm old},x}=M(x),
+    \qquad \rho/D_x=v_{i(x)}M(x)/\omega_{ax}.
+\]
+The two mask comparisons are homogeneous linear rows in the
+coefficients of the nonzero \(M\) in \(1,X-a\); their determinant
+must be zero. In the existing **no-\(a\)** roles of the
+\(\texttt{--physical-ten-both-six-closure}\) mode, both rows
+are multiplied by the same formal quotient factor \(c_a\).
+The exceptional inverse-cube entry at \(a\) is never read.
+Multiplying the zero determinant by \(c_a^2\) still gives zero
+in that checked quotient, contradicting the existing 21600/27871
+unit norm at \(100931\). Neither \(M(a)\) nor \(c_a\) is divided;
+no actual late \(a\)-value is presumed. The including-\(a\)
+roles and a new replay are unnecessary.
+
+This exhausts only the stated genuine-third-level three-varied
+physical-eleven chart with all six strict cube labels. It says
+nothing about four varied fibres, missing strict cubic labels,
+other masks, or unrestricted width twenty.

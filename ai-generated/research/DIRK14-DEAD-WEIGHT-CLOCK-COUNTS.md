@@ -16146,3 +16146,61 @@ products \([58445,92080,4621,4621,18458]\). All projected degrees
 and removals precede reduction; the unit leaders give the
 split lift of §13. This completes only the stated
 \(M\ne0\), all-old-\(a\)-silent physical-eleven slice.
+
+### 18.39. An active old current at eleven needs further cubic variation
+
+Keep the exact six-proper live-origin mask of §18. Suppose the
+first proper weighted row is physical eleven, \(M\ne0\), and at
+least one old \(a\)-cube is nonzero. A label varies when its
+actual cubes through the receiver differ. We exclude no off-\(a\)
+variation for all adjoint cofactors, and only one off-\(a\)
+variation if \(\kappa\ne0\). Extra equal physical copies do not
+change either test.
+
+If only \(a\) varies, every off-\(a\) cube is
+\(M(x)/(\omega_xP_S'(x))\), using the summed true tap in its fibre.
+The §18.11 fits of \((C-a)C^jd\), \(j=0,1\), still match all
+inputs through eleven. Its \(G_0,G_1\) guard makes at least one
+compensated scalar seventh independent of \(d\mathcal P_4\).
+If a model cube vanishes, the old single-surviving-term guard
+uses its actual zero read, without dividing by it. If \(a\)
+has at least three levels, the rooted square completes these
+six directions to a seventh basis. The scalar cardinals,
+\(d,d^{\odot2}\) already fill the rank-nine read space at six
+(constant off \(a\), quadratic in \(d\) at \(a\)), giving a
+proper causal plateau.
+
+With two levels, the state-affine space is paid at six and
+has rank eight. Any sixth outside it would use the sole
+available seventh direction outside it and again plateau.
+Otherwise take the rows \(W\) with zero seed and cubic pairings
+separately on **every** prefix fibre. For \(v\in W\),
+\(\ell=vA\) kills \(E_5^+\), so its scalar pools are
+\(\rho/(XP_S)'(x)\). The two genuine tests
+\(\ell(C-a)C^jd=0,\ j=0,1\) yield the same §18.1 mask on
+\(\rho M\) and force \(\rho=0\). The off-\(a\) cube is uniform
+in each fibre, so zero pools kill those \(d\)-pairings,
+and the total \(\ell d=0\) kills the remaining \(a\)-pairing.
+Hence \(W\) is \(A,C\)-invariant and annihilates the seed,
+contrary to full \(E_{11}^+\).
+
+If one other label \(t\) varies and \(\kappa\ne0\), the true
+fifth \(f=(C-a)(C-t)d\) is scalar throughout the actual prefix.
+Its fit \(p\) has degree at most five by the \(\mathfrak w\)-test.
+All unmasked fibres have uniform cubes, so the two-contrast
+guard of §18.11 pays the same \(Jp(t),R(a)\ne0\). For the
+genuine sixth scalar \(z=Af-\Delta p\), \(Jp(a)=0\) follows
+from the actual receiver. The \(t\)-difference and an active
+old \(a\) force \(Q_4(t)=Q_4(a)=0\) in a relation between
+\(dQ_4\) and \((\alpha+\gamma C)z\); the old top cofactor
+\(-\gamma R(a)/P_{S\setminus\{a,t\}}(a)\) makes
+\(d\mathcal P_4,z,Cz\) a seventh basis. The rooted square
+allows just two levels on each varied fibre. The seventh
+read space is then already filled at six by the seven
+cardinals and \(d,Cd\), a deficient rank-nine plateau.
+
+The [existing replay](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-ten-repeated-current}\) and §18.11's
+unchanged six-role and signed-mask guards suffice. No case
+with one varying off-\(a\) label and \(\kappa=0\), a larger
+variation inventory, or \(M=0\) is excluded here.

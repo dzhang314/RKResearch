@@ -107,3 +107,104 @@ for p,S,want in (
             stats[6]=stats[6]*z%p
     assert stats==want
     print("six-proper current repeat:",p,[6,6,6,6,6,6,30],stats)
+
+
+# Global elimination of the previously isolated physical-eight residual.
+def check_physical_eight_final():
+    from itertools import combinations
+
+    provider=run_path(str(Path(__file__).with_name("dirk14-external-clock-replay.py")))
+    for p,S,want in (
+        (1237,[184,435,507,731,803,1054],[991,817,1180,1067,860]),
+        (100279,[26138,39768,49844,50436,60512,74142],[80934,71825,30793,68227,47785]),
+    ):
+        I,hull,ev,card,J,det,_,_=provider["helpers"](p,S)
+        resultant=lambda a,b:provider["binary_resultant"](a,b,det)
+        def add(a,b):
+            h=[0]*max(len(a),len(b))
+            for i,x in enumerate(a): h[i]+=x
+            for i,x in enumerate(b): h[i]+=x
+            return [x%p for x in h]
+        def sc(a,v): return [x*v%p for x in a]
+        def mul(a,b):
+            h=[0]*(len(a)+len(b)-1)
+            for i,x in enumerate(a):
+                for j,y in enumerate(b): h[i+j]+=x*y
+            return [x%p for x in h]
+        def sm(V):
+            a=[0]
+            for b in V: a=add(a,b)
+            return a
+        def Jp(k,x): return x**(k+1)*I(k+1)%p
+        def solve(P,M):
+            return {x:sc(sm(sc(b,v) for v,b in zip(card(P,x),M)),I(x)) for x in P}
+
+        values=[[] for _ in range(5)]
+        PD={u:prod(u-v for v in S if v!=u)%p for u in S}
+        W={x:{u:J(card([0,*S],u),x) for u in S} for x in S}
+        assert all(w for ww in W.values() for w in ww.values())
+        L=lambda A,x:sm(sc(A[u],W[x][u]) for u in S)
+        U=lambda A:sm(sc(A[u],I(u*PD[u])) for u in S)
+
+        for a in S:
+            K={x:W[a][x]*PD[x]%p for x in S}
+            h=[sum(x**j*I(W[a][x]*PD[x]**2) for x in S)%p for j in range(3)]
+            assert (h[0]*h[2]-h[1]**2)%p
+            square=[h[0],2*h[1],h[2]]
+            d={x:sc([1,x],I(K[x])) for x in S}
+            for omit in S:
+                B=[x for x in S if x!=omit]
+                values[0].append(sum(I(W[a][x]*prod(x-y for y in B if y!=x)**2) for x in B)%p)
+
+            # Original first three proper nodes: real current taps in the
+            # affine-fourth case, with only the guarded z_u,z_v cleared.
+            for u,v,w in permutations([x for x in S if x!=a],3):
+                d0=u**3*I(6)%p
+                fuv=mul(d[u],d[v])
+                av=solve((u,v),[sc(d[u],Jp(1,v)),add(sc(d[u],Jp(2,v)),sc(d[v],d0))])
+                Ev=add(sm(sc(g,x**3) for x,g in av.items()),sc(d[u],-Jp(3,v)))
+                Nv=sm(mul(g,sc(d[x],d0)) for x,g in av.items())
+                s=(w-u)*I(v-u)%p
+                B3=add(sc(mul(d[w],d[v]),(1-s)*d0*3*u*I(2)),sc(mul(Ev,d[w]),s))
+                aw=solve((u,v,w),[sc(fuv,Jp(1,w)),
+                    add(sc(fuv,Jp(2,w)),sc(mul(d[v],d[w]),d0)),add(sc(fuv,Jp(3,w)),B3)])
+                Nw=sm(mul(g,sc(d[x],d0)) for x,g in aw.items())
+                pred=mul(d[w],add(sc(fuv,(1-s)*d0*u*I(2)),sc(Nv,s)))
+                residual=add(Nw,sc(pred,-1))
+                assert len(residual)==4
+                values[1].append(resultant(square,residual))
+
+            for x in S:
+                if x==a:continue
+                for H in combinations(S,3):
+                    if a not in H or x not in H:continue
+                    f={v:sc(d[v],prod(v-k for k in H)) for v in S}
+                    values[2].append(resultant(square,L(f,x)))
+                px={v:sc(d[v],(v-a)*(v-x)) for v in S}
+                Ax,Bx=L(px,x),U(px)
+                values[3].append(resultant(square,Ax))
+                pxe={v:sc(px[v],v) for v in S}
+                Dx=add(mul(Ax,U(pxe)),sc(mul(L(pxe,x),Bx),-1))
+
+                def dprod(T):
+                    return {v:mul(d[v],add(d[v],sc(sm(sc(d[k],ev(card(T,k),v)) for k in T),-1)))
+                            for v in S}
+                fx=dprod([a,x])
+                Ex=add(mul(Ax,U(fx)),sc(mul(L(fx,x),Bx),-1))
+                for y in S:
+                    if y in (a,x):continue
+                    py={v:sc(d[v],(v-a)*(v-x)*(v-y)) for v in S}
+                    fy=dprod([a,x,y])
+                    A=add(Dx,sc(mul(Ax,U(py)),-1))
+                    B=add(Ex,sc(mul(Ax,U(fy)),-1))
+                    quartic=add(mul(L(fy,y),A),sc(mul(L(py,y),B),-1))
+                    assert len(quartic)==5
+                    values[4].append(resultant(square,quartic))
+
+        counts=list(map(len,values))
+        products=[prod(V)%p for V in values]
+        assert counts==[36,360,120,30,120] and products==want and all(products)
+        print("six-proper physical-eight final gates:",p,counts,products)
+
+
+check_physical_eight_final()

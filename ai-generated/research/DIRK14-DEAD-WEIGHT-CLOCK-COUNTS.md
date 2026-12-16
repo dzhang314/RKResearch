@@ -9590,15 +9590,15 @@ In real ordinary width-twenty DIRK14, assume twelve dead weights,
 a live literal origin, and exactly six dead numerical labels,
 all six proper Lobatto clocks. Neither endpoint has a dead copy.
 This is not the [six-shared chart with a dead zero](DIRK14-SIX-SHARED-THREE-EXTRAS.md)
-or a chart with an exterior label. The first proper live row
-is at least eight. At physical eight, its only possible
-repeat is a copy of its own clock \(a\) at physical seven.
-Both diagonals at seven and eight are then zero, and the
-first seven rows with actual output \(\beta=e_8^{\mathsf T}A\)
-form an ordinary order-seven tableau of span \(a\) with
-\(D(1),D(2)\). The local conditions admit exact real examples;
-the actual width-twenty case also has the global slack of §18.3.
-Neither this chart nor unrestricted width twenty is excluded.
+or a chart with an exterior label. **The first proper live
+row is at least nine.** At physical eight the only local
+candidate has an earlier copy of \(a\) at physical seven,
+both diagonals zero, and an ordinary local order-seven
+tableau with \(D(1),D(2)\). Exact real examples realize
+that local bank (§18.2), but do not extend: the true
+later sixth/seventh shapes and two silent receivers
+exclude it (§18.4). No physical-nine result or new
+unrestricted stage bound is asserted.
 
 ### 18.1. The actual current-clock repeat
 
@@ -9785,3 +9785,172 @@ masked square, Jacobi factor/square resultant,
 global Jacobi read, \(J^2Q(a)\), and local final cofactor.
 These use the existing monic ordered-root split-place
 lift; rational intervals only certify the local sign.
+
+
+### 18.4. The actual later silent receivers eliminate physical eight
+
+Retain the hypothetical repeat of §18.1, with the old seven
+rows \(0,S\) once each. The old proper cubes are
+\(d_x=M(x)/(\omega_x P'(x))\), with \(M=A_0+A_1X\), and
+\(\mathcal Q(M)=\sum_S M(x)^2/(\omega_x P'(x)^2)=0\) by
+the true rooted square at \(a\). Its two-by-two Gram
+\(G\) is nonsingular. All six old \(d_x\ne0\): if
+\(M(y)=0\), the same masked square of §18.1 on
+\(S\setminus\{y\}\) would vanish, disallowed for every
+ordered \(a,y\). Here “old” always means the measured
+cube on the first occurrence in the first seven rows,
+without assuming equality at any later copy.
+
+The genuine \(d^2\) and \(d\mathcal P_3(C)\) are
+independent already on the old rows: otherwise the
+old values \(d_x\) would interpolate in degree three,
+and their two cofactor moments give
+\(G(A_0,A_1)^{\mathsf T}=0\).
+Tight \(f_6^+=5\) therefore gives exactly those
+five as the actual sixth basis. **Every cubic-zero
+stage is sixth-clean**, including a dead stage.
+
+The fifth is not \(d\mathcal P_2(C)\). In that case the
+true clock advance, and independence through \(C^3d\)
+on the old rows, force \(F_4=d\mathcal P_1(C)\).
+Set \(z_i=M(i)/(\omega_iP'(i))\), and at the first
+three actual proper rows \(u,v,w\) use
+\(d_i=(u^3/6)z_i/z_u\). The affine ratios
+\(E=(\Delta X^3)/d,\ Z=Ad/d\) have
+\(E(u)=3u/2,\ Z(u)=u/2\). The true \(v\) taps
+on \(u,v\) follow from moments one and two,
+the \(w\) taps on \(u,v,w\) from moments one, two
+and three (third right side \(w^4/4+E(w)d_w\)).
+Both solves include their current diagonal.
+The resulting \(Ad(w)-Z(w)d_w\), multiplied by
+\(z_u^2z_v\), is a homogeneous cubic: the \(v\)
+taps times \(z_u\) are linear, the ratios \(E(v)\)
+and \(Z(v)\) have denominators \(z_v,z_uz_v\),
+and the \(w\) taps times \(z_uz_v\) are quadratic.
+Its resultant with \(\mathcal Q\) is nonzero
+in all 360 roles. Thus the fifth is noncyclic
+(and \(f_5=4\) by strict growth into the sixth).
+
+A proper clock is *varying* if it has two distinct
+nonzero cubes. There is at most one. In fact, for
+\(f\in F_5\) write \(f=p(C)d+\alpha d^2\) and
+\(Cf=q(C)d+\gamma d^2\) in the actual sixth basis.
+At a varying \(x\), compare the two divided reads
+to get \(\gamma=x\alpha\). Two such clocks force
+\(\alpha=\gamma=0\), and \(q=Xp\) on six old nodes
+forces \(\deg p\le2\), contradicting the noncyclic
+fifth. If there is one varying clock, the seven
+directions \(d\mathcal P_4,d^2,Cd^2\) are independent:
+a relation on the old rows, after dividing by
+\(d\), has shape \(p_4(x)+(A'+B'x)d_x=0\).
+Its top cofactor gives
+\((A',B')\cdot G(A_0,A_1)^{\mathsf T}=0\).
+Since \(\mathcal Q=0\) and \(G\) is nonsingular,
+\((A',B')\) is proportional to \((A_0,A_1)\).
+A nontrivial global relation would therefore
+force every nonzero cube at each proper clock
+to equal its old cube (all \(M(x)\ne0\)), contrary
+to variation. So under variation all seven true
+seventh pures have factor \(d\): every cubic-zero
+stage is then seventh-clean.
+
+Take the first silent (cubic-zero) proper row
+of clock \(x\ne a\), which exists by the next
+proper live. Its only earlier proper silent clock
+is \(a\). In the varying case choose a cubic
+mask \(q_3\) with three proper roots containing
+\(a,x\) and the sole varying clock, padding if
+needed. The true seventh \(A(q_3(C)d)\) vanishes
+there; the scalar degree-six rule at this
+seventh-clean row then gives
+\(\sum_S\omega_z(x)q_3(z)d_z=0\), where
+\(\omega_z(x)=JL_z(x)\). Indeed every unmasked
+available cube equals its old value. The
+linear-versus-\(\mathcal Q\) resultant is nonzero
+for all 120 masks with \(a\ne x\).
+Hence **there is no variation: every actual cube
+is zero or its old value at that clock**.
+
+At the next proper live \(b\), this same cubic
+mask argument applies whenever there are at most
+three distinct proper silent labels through it
+(mask all, padding to three). Since \(b\) is
+genuinely seventh-clean, that is impossible.
+Thus at least two distinct silent dead labels
+besides \(a,b\) have occurred before \(b\).
+Let \(x,y\) be the first two new silent clocks
+other than \(a\), in actual forward order.
+Through their first silent rows the available
+proper silent labels are exactly \(\{a,x\}\)
+and \(\{a,x,y\}\), respectively.
+
+In the no-variation case the clock directions
+\(d\mathcal P_4+d^2\mathcal P_1\) have rank six.
+After division by nonzero cubes they are functions
+on the six old labels, with five scalar directions;
+at least one of \(d,Xd\) adds a sixth because
+\(G(A_0,A_1)^{\mathsf T}\ne0\). Let \(\chi=\Delta X^6\)
+be the actual seventh. At a silent row \(v\),
+the true sixth cleanliness fixes its pooled scalar
+taps on \(T\) to
+\(\omega_z(v)+\chi_v/H'(z)\), by the actual
+degree-six discrepancy \(\chi_v\). Nothing
+identifies two individual taps at a repeat.
+For functions on \(S\) put
+\(L_v(F)=\sum_S\omega_z(v)F(z)\) and
+\(U(F)=\sum_SF(z)/H'(z)\).
+At the first new silent clock \(x\), write
+\(p_2=(X-a)(X-x)\), \(A_x=L_x(p_2 d)\),
+\(B_x=U(p_2d)\), using old cube values in these
+functions. The true sixth \(A(p_2(C)d)\) gives
+\(A_x+\chi_x B_x=0\): the mask kills every available
+silent label, including the current one, while
+all other available cubes equal their old values.
+The 30 binary guards for \(\mathcal Q,A_x\)
+are nonzero, so \(\chi_x\ne0\). Thus \(\chi\)
+supplies the seventh direction beyond the six
+clock directions. The true \(AC^3d,A(d^2)\) read,
+at every silent row, fixed multiples \(k\chi,e\chi\).
+
+Use the monic cubics \(p_x=Xp_2\) and
+\(p_y=(X-a)(X-x)(X-y)\). For \(v=x,y\), let
+\(q_v\) interpolate old cubes at the two or three
+available proper silent labels, and let
+\(F_v=d(d-q_v)\) as a function on \(S\).
+The old-value functions \(p_vd,F_v\) match the
+actual \(p_v(C)d,d^2-q_v(C)d\) through their
+respective physical rows: any silent mode is
+masked, and other cubes equal their old reads.
+Monicity and the true sixth \(A(q_v(C)d)\)
+then give the two actual equations
+\[
+ k\chi_v=L_v(p_vd)+\chi_v U(p_vd),\qquad
+ e\chi_v=L_v(F_v)+\chi_v U(F_v).
+\]
+No reflected rooted identity is asserted.
+At \(x\) set
+\(K_x=A_xU(p_xd)-B_xL_x(p_xd)\) and
+\(E_x=A_xU(F_x)-B_xL_x(F_x)\).
+The read equations give \(A_x k=K_x\) and
+\(A_x e=E_x\). Eliminating the actual \(\chi_y\)
+gives, without division by either seventh read,
+\[
+ L_y(F_y)\big(K_x-A_xU(p_yd)\big)
+ -L_y(p_yd)\big(E_x-A_xU(F_y)\big)=0 .
+\]
+This homogeneous quartic has nonzero resultant
+with \(\mathcal Q\) in every ordered \(a,x,y\)
+role. It contradicts physical eight. The isolated
+local witness of §18.2 remains valid: the two
+new silent rows and the global grade-six/seven
+spaces are essential.
+
+The [same replay](dirk14-six-proper-current-repeat-replay.py)
+checks the extra groups \([36,360,120,30,120]\)
+(old cubes, cyclic fifth, seventh mask, first
+silent primitive, and final quartic). Products are
+\([991,817,1180,1067,860]\) at \(1237\) and
+\([80934,71825,30793,68227,47785]\) at \(100279\)
+with the same monic split-role lift. These tests
+exclude only physical eight in this six-proper
+chart, not physical nine or unrestricted DIRK14.

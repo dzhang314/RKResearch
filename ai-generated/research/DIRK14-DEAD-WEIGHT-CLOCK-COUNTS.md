@@ -15924,7 +15924,7 @@ clocks \(T=\{t,u,v\}\subset D=S\setminus\{a\}\) vary in their
 actual cubic reads. The nine strict dead rows then have one old
 \(a\), three \(T\)-doubles and two \(D\)-singletons. We show
 \(F_5^+=d\mathcal P_2(C)\) in this exact inventory; the cyclic case
-itself is not excluded. No diagonal or adjoint assumption is used.
+is treated in §18.38. No diagonal or adjoint assumption is used.
 
 On the actual prefix through eleven, let \(R\) take all four
 within-clock differences, and put \(K_j=d\mathcal P_{j-3}(C)\).
@@ -16076,3 +16076,73 @@ with unit leaders at the true caps \(2,4\), products
 the bounded minors without removing any factor.
 The cap leaders give the monic split-place lift of
 §13, ruling out every actual finite parameter.
+
+### 18.38. A silent old current with nonzero cubic cofactor is impossible at eleven
+
+Keep the exact real width-twenty order-fourteen six-proper
+live-origin mask of §18. Suppose the first proper weighted site
+is physical eleven, \(M\ne0\), and all old \(a\)-cubes are zero.
+Section 18.12 excludes at most two varied clocks. The nine
+strict dead sites allow at most three; in that last inventory
+§18.36 gives \(F_5^+=d\mathcal P_2(C)\) and \(d^{\odot2}=dQ_3(C)\).
+Thus the three varied \(D\)-pairs each have one zero and one
+nonzero cube. The five nonzero strict cubes are at distinct
+\(D\)-labels \(D=S\setminus\{a\}\). A cubic-zero row is fifth-clean:
+before four active proper rows the short marked hull or, for
+a distinct clean fourth, the actual §15.10 first-clean test
+(840/90187) excludes it. Hence the first four physical proper
+rows \(r,s,w,x\) are active and distinct. The clock advance
+also gives \(F_4^+=d\mathcal P_1(C)\).
+
+Let \(B\) be the two singleton labels of \(D\), and put
+\(M=\eta(X-a)\). The projective active cube model has
+\(h_b=\eta_* K_b\) for \(b\in B\), \(K_b=1/(\omega_bP_D'(b))\),
+\(\eta_*\ne0\), and \(\sum_D h_y/P_D'(y)=0\) by the cubic
+multiplier. It is linear in \(\eta_*\) and two varied cube
+values. The checked sum \(\sum_B K_b/P_D'(b)\ne0\) earns
+independence of any three leading models with at most one
+singleton. Use the actual §18.13 \((R_0,R_1,R_2)\) moment
+solves, retaining the fourth diagonal.
+
+With two leading singletons, set \(\eta_*=1\); \(R_0\) is a
+quadratic in the third free value. Leave the fourth cube \(H\)
+free. The existing division-free residual \(B_2K^2-B_1LK+B_0L^2\)
+has degree at most ten in the free leading value by the
+homogeneous quartic bounds. Its checked quotient norm and the
+quadratic leader exclude this case.
+
+Otherwise use \((R,S,W)=(h_r,h_s,h_w)\) as homogeneous coordinates
+with \(R=1,U=S/R,V=W/R\). The fourth model \(H\) is linear. If
+it is the second singleton, \(H\) is a multiple of the actual
+nonzero leading singleton cube \(q\). Both fourth residuals
+are divisible by \(q\): the unmarked fourth RHS carries
+\(RSW\), and every added term and subtraction carries \(H\).
+After division they are homogeneous cubics of \(V\)-degree
+at most two. In the other case they are the usual quartics
+of \(V\)-degree at most three. In both cases the fourth
+residuals and \(R_0\) vanish at \((1,0,0),(0,1,0)\).
+Even after division, the remaining product of two early
+cubes is zero at these axes, and the scaled third taps,
+\(F_x^*\) and \(Y_x^*\) vanish there; the other added terms
+carry \(W\).
+
+For a fourth residual of homogeneous degree \(g\) and assigned
+\(V\)-degree \(b\), its padded resultant against \(R_0\) is
+\(\epsilon^{-b-2g}\) times the resultant at
+\((R,S)=(\epsilon,1)\) when \(U=1/\epsilon\).
+The two axis roots give a factor \(U\) and degree at most
+\(b+2g-1\), namely ten or seven. Remove only this \(U\)
+factor (both leading cube values are nonzero), then test
+the two projected quotients for coprimality. No higher
+valuation, diagonal division or unproved clock order is used.
+
+The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-eleven-silent-current-cyclic}\) uses
+the unchanged actual-four provider. At \(100279\) the geometric
+sum product is \(93243\); the one-singleton, two-leading-singleton,
+and three leading positions of the singleton when its mate is
+fourth have counts \([2880,2160,720,720,720]\) and nonzero
+products \([58445,92080,4621,4621,18458]\). All projected degrees
+and removals precede reduction; the unit leaders give the
+split lift of §13. This completes only the stated
+\(M\ne0\), all-old-\(a\)-silent physical-eleven slice.

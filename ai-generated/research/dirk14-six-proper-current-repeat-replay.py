@@ -3939,3 +3939,118 @@ if '--physical-eleven-silent-old-a-three-active' in __import__('sys').argv[1:]:
         print("physical eleven, sole silent old a, three active:",p,cnt,[bg,qg],lead)
 
     check_physical_eleven_silent_three(100279,[26138,39768,49844,50436,60512,74142])
+
+
+if '--physical-eleven-silent-current-cyclic' in __import__('sys').argv[1:]:
+    def check_physical_eleven_silent_current_cyclic():
+        from itertools import combinations, permutations
+        from math import prod
+        from pathlib import Path
+        from runpy import run_path
+        p, S = 100279, [26138,39768,49844,50436,60512,74142]
+        ext = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+        I, _, ev, card, J, det, *_ = ext['helpers'](p,S)
+        four, _, _ = _shared_actual_four(p,S,I,ev,card)
+        res = lambda F,G: ext['binary_resultant'](F,G,det)
+        cards = {n:[card(range(n),i) for i in range(n)] for n in (3,4,11,12)}
+        def fit(values):
+            return [sum(v*f[j] for v,f in zip(values,cards[len(values)]))%p
+                    for j in range(len(values))]
+
+        def free_cut(start,end,x,fixed,z):
+            def at(t):
+                bank = start({**fixed,z:t})
+                R = [end(bank,x,H) for H in range(3)]
+                B0,B1,B2 = fit([u for u,v in R])
+                K,L,N = fit([(v-x*u)%p for u,v in R])
+                assert N==0
+                return bank[-1], (B2*K*K-B1*L*K+B0*L*L)%p
+            vals = [at(t) for t in range(11)]
+            F = fit([u for u,v in vals[:3]])
+            assert F[2] and all(ev(F,t)==f for t,(f,g) in enumerate(vals))
+            G = fit([v for u,v in vals])
+            assert ev(G,11)==at(11)[1]
+            F = [v*I(F[2])%p for v in F]
+            while len(G)>2:
+                c = G.pop()
+                G[-1] = (G[-1]-c*F[1])%p
+                G[-2] = (G[-2]-c*F[0])%p
+            return res(F,G)
+
+        def linked_cut(end,bank,x,H,sparse):
+            n = 4 if H[2] else 3
+            rows = [[],[]]
+            for U,bs in enumerate(bank):
+                GG = [fit(v) for v in zip(*(end(b,x,(H[0]+H[1]*U+H[2]*V)%p)
+                                           for V,b in enumerate(bs[:n])))]
+                if sparse==1 and U:
+                    GG = [[v*I(U)%p for v in g] for g in GG]
+                if sparse==2:
+                    assert all(not g[0] for g in GG)
+                    GG = [g[1:] for g in GG]
+                for out,g in zip(rows,GG): out.append(g)
+            if sparse==1:
+                ell = [ev(card((1,2,3,4),i),0) for i in (1,2,3,4)]
+                for row in rows:
+                    row[0] = [sum(ell[i-1]*row[i][j] for i in (1,2,3,4))%p
+                              for j in range(3)]
+            D = 10 if sparse is None else 7
+            RR = []
+            for row in rows:
+                R = fit([res(fit([b[-1] for b in bs[:3]]),g)
+                         for bs,g in zip(bank,row)])
+                assert not R[0] and R[D] and not any(R[D+1:])
+                RR.append(R[1:D+1])
+            return res(*RR)
+
+        weights = {a:{x:J(card([0,*S],x),a) for x in S} for a in S}
+        counts, units, guard = [0]*5, [1]*5, 1
+        bank_cache = {}
+        for a in S:
+            D = [x for x in S if x!=a]
+            Dp = {x:prod(x-y for y in D if y!=x)%p for x in D}
+            K = {x:I(weights[a][x]*Dp[x]) for x in D}
+            for pair in combinations(D,2):
+                t,u,v = [x for x in D if x not in pair]
+                k = sum(K[x]*I(Dp[x]) for x in pair)%p
+                assert k
+                guard=guard*k%p
+                model = {x:[K[x],0,0] for x in pair}
+                model.update({t:[0,1,0],u:[0,0,1],
+                              v:[-Dp[v]*k%p,-Dp[v]*I(Dp[t])%p,-Dp[v]*I(Dp[u])%p]})
+                for r,s,w,x in permutations(D,4):
+                    R = (r,s,w)
+                    if R not in bank_cache:
+                        start,end=four(*R,[y for y in S if y not in R])
+                        bank=[[start({r:1,s:U,w:V}) for V in range(4)] for U in range(12)]
+                        bank_cache[R]=start,end,bank
+                    start,end,bank = bank_cache[R]
+                    leading = [j for j,y in enumerate(R) if y in pair]
+                    if len(leading)==2:
+                        case=1
+                        z=next(y for y in R if y not in pair)
+                        value=free_cut(start,end,x,K,z)
+                    else:
+                        sparse=leading[0] if leading and x in pair else None
+                        A = [model[y] for y in R]
+                        d = det(A)
+                        assert d
+                        invd=I(d)
+                        H=[sum(h*det([row[:i]+[int(k==j)]+row[i+1:]
+                                      for k,row in enumerate(A)])
+                               for i,h in enumerate(model[x]))*invd%p for j in range(3)]
+                        if sparse is None:
+                            assert all(H)
+                            case=0
+                        else:
+                            assert [bool(h) for h in H]==[j==sparse for j in range(3)]
+                            case=2+sparse
+                        value=linked_cut(end,bank,x,H,sparse)
+                    assert value,(a,pair,R,x,case)
+                    counts[case]+=1
+                    units[case]=units[case]*value%p
+        assert guard==93243 and counts==[2880,2160,720,720,720]
+        assert units==[58445,92080,4621,4621,18458]
+        print("physical eleven, silent-old-a cyclic first four:",p,guard,counts,units)
+
+    check_physical_eleven_silent_current_cyclic()

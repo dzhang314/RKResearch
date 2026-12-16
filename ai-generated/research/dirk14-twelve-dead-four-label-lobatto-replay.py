@@ -320,3 +320,78 @@ assert pair_count == [720,1440] and pair_prod == [597,153]
 assert pair_guard == [640,153]
 print("living-origin DIRK14 stage-nine one-active doubles:",
       pair_count,pair_prod,pair_guard)
+
+
+# Live-origin R=0, three distinct active copies without spare.
+r0_nz_count, r0_nz_det, r0_nz_cross = 0,1,1
+for r,omit in permutations(roots,2):
+    U = [x for x in roots if x not in (r,omit)]
+    JP = J(hull([0,*U]))
+    M = []
+    for x in U:
+        q2 = x*(x-r)*(5*x*x-5*r*x+r*r)%p
+        q3 = x*(x-r)*(14*x**3-21*r*x*x+9*r*r*x-r**3)%p
+        M.append([q2,q3,x*q2,x*q3])
+    dd = det(M)
+    c = [det([[ev(JP,x) if i==j else v for i,v in enumerate(row)]
+              for x,row in zip(U,M)]) for j in range(4)]
+    zz = (c[0]*c[3]-c[1]*c[2]) % p
+    assert dd and zz, (r,omit)
+    r0_nz_count += 1
+    r0_nz_det = r0_nz_det*dd % p
+    r0_nz_cross = r0_nz_cross*zz % p
+assert (r0_nz_count,r0_nz_det,r0_nz_cross) == (30,701,547)
+print("R0 three active, nonzero fifth trace:",r0_nz_count,r0_nz_det,r0_nz_cross)
+
+r0_z_count, r0_z_prod, r0_z_guard = [0,0],[1,1],1
+for u,v,w,x in permutations(roots,4):
+    T = (u,v,w)
+    V = (0,u,v,w,x)
+    C4 = card(V)
+    W = {i:ev(J(C4[i]),x) for i in T}
+    assert all(W.values())
+    r0_z_guard = r0_z_guard*W[u]*W[v]*W[w] % p
+    d = {i:inv(W[i]*ev(hull(j for j in T if i!=j),i)) for i in T}
+    for t in T:
+        z = sum((i-t)*ev(J(C4[i]),t)*d[i] for i in T if i!=t) % p
+        assert z,(u,v,w,x,t)
+        r0_z_count[0] += 1
+        r0_z_prod[0] = r0_z_prod[0]*z % p
+    for y in roots:
+        if y in T or y==x:
+            continue
+        C5 = card((*V,y))
+        a = [sum(i**k*ev(J(C5[i]),y)*d[i] for i in T) for k in (0,1)]
+        b = [sum(i**k*C5[i][5]*d[i] for i in T) for k in (0,1)]
+        z = (a[0]*b[1]-a[1]*b[0]) % p
+        assert z,(u,v,w,x,y)
+        r0_z_count[1] += 1
+        r0_z_prod[1] = r0_z_prod[1]*z % p
+assert r0_z_count == [1080,720] and r0_z_prod == [292,766] and r0_z_guard==207
+print("R0 three active, zero fifth trace:",r0_z_count,r0_z_prod,r0_z_guard)
+
+# Exactly two cubic-active blocks, three extra sites: independent raw t-pair.
+# Reuse the living-origin stage-nine split-1237 trace helper.
+two_act_count,two_act_prod,two_act_guard=0,[1,1],1
+for r,t,x,y,w in permutations(roots,5):
+    V=stage9_trace(r,t)
+    U=(x,y,w)
+    vx,vy,vw=(V(i) for i in U)
+    assert vx and vy and vw
+    two_act_guard=two_act_guard*vx*vy*vw%p
+    K=J(hull((0,x,y,w)))
+    f=[ev(K,i)*inv(V(i))%p for i in U]
+    z0=(f[0]+(w-x)*(f[1]-f[0])*inv(y-x)-f[2])%p
+    P=J(hull((0,t,x,y)))
+    T=J(hull((0,t,x,y,w)))
+    C2=card((x,y))
+    L=sum(ev(C2[i],t)*ev(P,i)*inv(V(i)) for i in (x,y))%p
+    C3=card(U)
+    Q=sum(ev(C3[i],t)*ev(T,i)*inv(V(i)) for i in U)%p
+    z1=(ev(P,t)*Q-ev(T,t)*L)%p
+    assert z0 and z1,(r,t,x,y,w)
+    two_act_count+=1
+    two_act_prod=[a*b%p for a,b in zip(two_act_prod,(z0,z1))]
+assert (two_act_count,two_act_prod,two_act_guard)==(720,[134,30],197)
+print("two active/three extras: independent pair:",
+      two_act_count,two_act_prod,two_act_guard)

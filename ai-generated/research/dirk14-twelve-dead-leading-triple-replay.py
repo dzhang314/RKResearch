@@ -434,6 +434,8 @@ unit_copy_counts=[0]*5
 unit_copy_products=[1]*5
 clean_fifth_roles=set()
 clean_fifth_product=1
+proper_clean_roles=set()
+proper_clean_product=1
 five_counts=[0]*4
 five_products=[[1]*4 for _ in range(4)]
 tv=Laurent(1,(1,0))
@@ -487,12 +489,13 @@ def clean_fifth_norm(F,Nu,q0,q1,X,polys,dl,y):
     _,V=pdiv(V,Nu)
     return resmod(Nu,V)
 
-for h,R in permutations(proper,2):
-    shared=[1]+[x for x in proper if x not in (h,R)]
+for h,R in [*permutations(proper,2),*((1,R) for R in proper)]:
+    proper_only=h==1
+    shared=([] if proper_only else [1])+[x for x in proper if x not in (h,R)]
     support=[0,R]+shared
     omega={}
     Hprime={}
-    for x in shared:
+    for x in (() if proper_only else shared):
         f=hull([t for t in support if t!=x])
         omega[x]=at(J(f),R)*I(at(f,x))%p
         Hprime[x]=at(hull([t for t in shared if t!=x]),x)
@@ -501,13 +504,13 @@ for h,R in permutations(proper,2):
     proper_forward=[(1-x)%p for x in shared if x!=1]
     Q=hull([0]+proper_forward)
     scale={}
-    for x in shared:
+    for x in (() if proper_only else shared):
         if x!=1:
             lam=(1-x)%p
             W1=at(hull([z for z in proper_forward if z!=lam]),lam)
             scale[x]=W1*at(J(Q),lam)*weights[lam]%p
             assert scale[x]
-    for seed_clocks in combinations(shared,4):
+    for seed_clocks in combinations(() if proper_only else shared,4):
         JP=J(hull([0]+list(seed_clocks)))
         for marked in combinations([t for t in seed_clocks if t!=1],3):
             z=sum(scale[t]*at(JP,t)*I(at(hull([s for s in marked if s!=t]),t))
@@ -515,7 +518,7 @@ for h,R in permutations(proper,2):
             assert z,(h,R,seed_clocks,marked)
             early_count+=1
             early_product=early_product*z%p
-    for U in combinations(shared,3):
+    for U in combinations(() if proper_only else shared,3):
         JP=J(hull([0]+list(U)))
         G={t:omega[t]*at(hull([z for z in U if z!=t]),t)*at(JP,t)%p for t in U}
         for x,y in combinations(U,2):
@@ -532,8 +535,9 @@ for h,R in permutations(proper,2):
         Qv=card(uv)
         Qw=card(uvw)
         phi=card([u,v,w])
-        base=omega[u]*Hprime[u]*pow(u,3,p)*I(6)%p
-        clean={x:base*I(omega[x]*Hprime[x])%p for x in shared}
+        if not proper_only:
+            base=omega[u]*Hprime[u]*pow(u,3,p)*I(6)%p
+            clean={x:base*I(omega[x]*Hprime[x])%p for x in shared}
         following=[t for t in shared if t not in (u,v,w)]
         assert len(following)==2
 
@@ -561,7 +565,7 @@ for h,R in permutations(proper,2):
         JP=J(P)
         marks={t:at(JP,t) for t in (u,v,w)}
         assert all(marks.values())
-        lam={t:omega[t]*Hprime[t]%p for t in (u,v,w)}
+        lam={t:omega[t]*Hprime[t]%p for t in (() if proper_only else (u,v,w))}
         def fourth_model(d,rows,target,x):
             # Return the actual row-x data affine in the not-yet-set cubic D.
             er,zr=target(x,ratio=True)
@@ -600,7 +604,7 @@ for h,R in permutations(proper,2):
             residual-=dot(taps,[(t-eta)*d[t] for t in nodes])
             return fw*I(d[w]),residual
 
-        for eta in following:
+        for eta in (() if proper_only else following):
             key=(h,R,u,v,w,eta)
             L0,L1,_=card([u,v,eta])
             du=pow(u,3,p)*I(6)%p
@@ -619,7 +623,7 @@ for h,R in permutations(proper,2):
             dw=C*I(Lw)%p
             sole_record(1,typed_early({0:0,u:du,v:dv,w:dw},eta,True)[1],key)
 
-        for x in following:
+        for x in (() if proper_only else following):
             key=(u,v,w,x)
             if key not in inactive_roles:
                 inactive_roles.add(key)
@@ -671,11 +675,17 @@ for h,R in permutations(proper,2):
             D0=[Laurent(),Laurent(1)]
             dl=[[live_d[t]] for t in uvw]+[D0]
             clean_role=(u,v,w,x,y)
-            if clean_role not in clean_fifth_roles:
-                clean_fifth_roles.add(clean_role)
+            clean_roles=proper_clean_roles if proper_only else clean_fifth_roles
+            if clean_role not in clean_roles:
+                clean_roles.add(clean_role)
                 clean_pivot=clean_fifth_norm(F,Nu,q0,q1,X,polys,dl,y)
                 assert clean_pivot,clean_role
-                clean_fifth_product=clean_fifth_product*clean_pivot%p
+                if proper_only:
+                    proper_clean_product=proper_clean_product*clean_pivot%p
+                else:
+                    clean_fifth_product=clean_fifth_product*clean_pivot%p
+            if proper_only:
+                continue
             for k,rho in enumerate((u,v,w,x)):
                 matched_unit=any(t==1 for t in (u,v,w,x) if t!=rho)
                 fc,fp=(five_unit_counts,five_unit_products) if matched_unit else (five_counts,five_products)
@@ -706,6 +716,8 @@ for h,R in permutations(proper,2):
                 for j,val in enumerate((N[-1],value,pivot,finite)):
                     fp[k][j]=fp[k][j]*val%p
 
+        if proper_only:
+            continue
         for x in following:
             seeded=uvw+[x]
             Cx=card(seeded)
@@ -936,6 +948,8 @@ assert unit_copy_counts==[120]*5 and unit_copy_products==[3542,11270,29558,8907,
 print("four late/no spare: first unit copy:",unit_copy_counts,unit_copy_products)
 assert len(clean_fifth_roles)==1800 and clean_fifth_product==44698
 print("four late/no spare: first unpaired fifth geometry:",len(clean_fifth_roles),clean_fifth_product)
+assert len(proper_clean_roles)==720 and proper_clean_product==64359
+print("four active/no spare: all-proper fifth geometry:",len(proper_clean_roles),proper_clean_product)
 assert five_counts==[1440]*4
 assert five_products==[[32299,58818,85586,54690],[41731,94371,87843,86906],
                        [78682,35692,31477,40260],[91677,9717,64133,65546]]

@@ -8394,3 +8394,522 @@ puts any remaining live-literal-origin pinned tableau
 at \(k=10\) or \(11\), with **both** actual forward and
 reflected cubic pools zero. This is a necessary
 restriction, not closure of those configurations.
+
+### 16.7. One proof for three distinct active doubled labels
+
+In the real ordinary order-14, width-20, fully shared twelve-zero-weight
+family with a live literal forward origin, the following two inventories
+are impossible:
+
+- The first proper live stage is stage ten. Among its eight preceding
+  zero-weight stages, three distinct proper abscissae are doubled and
+  each such pair has a nonzero forward cubic read.
+- The first proper live stage is stage eleven. Its three following
+  zero-weight stages have distinct proper reflected abscissae and each
+  has a nonzero reflected cubic read.
+
+The two statements reduce to the same paired word problem. In the
+first, take receiver clock \(r=c_{10}\), primitive \(N=A\),
+clock \(Y=C\), and seed \(g=\mathbf1\); in the second, take
+\(r=1-c_{11}\), \(N=A^{\mathsf T}\) in reverse, \(Y=I-C\),
+and \(g=b\). Use \(d\) for the actual cubic discrepancy in the
+chosen orientation. In either orientation let \(S\) be the other five
+proper Lobatto roots. The numerical strict prefix consists of the
+literal zero and five proper labels \(S\), with three of those
+proper labels doubled and two singleton. In reverse each pair
+initially has one seeded live coordinate and one seed-zero coordinate;
+in forward both coordinates initially have unit seed. The three
+paired cubic two-vectors are nonzero by hypothesis. The actual cubic
+pools are zero by §§16.4 and 16.6. The receiver integrates word
+inputs through grade six; the literal origin and actual current
+\(r\) have zero pure reads. The tight word border gives
+\(f_5\le4\), \(f_6=5\), and the true cardinal weights on proper
+labels are nonzero (§§16–16.1).
+
+In a normalized crop let \(\beta\) be the actual receiver row,
+\(\mathfrak w=\beta^{\mathsf T}N-(\beta\odot(r-y))^{\mathsf T}\).
+Write \(y_i=Y_{ii}\). The **seed-weighted** scalar row pools
+\(\sum_{i:Y_i=x}\beta_i g_i\) and
+\(\sum_{i:Y_i=x}\mathfrak w_i g_i\) are respectively
+\(\omega_x\) and \(\kappa/H'(x)\), \(H=X(X-r)\prod_S(X-x)\);
+these are the actual scalar moment identities of §16.1.
+Outside the three paired labels the live cubic is zero since
+\(R=0\). At each pair the two raw rows \(\beta,\mathfrak w\)
+annihilate its cubic two-vector: the first does by \(R=0\)
+and the second by the three paid \(\mathfrak w Y^j d=0\)
+tests on the three distinct active clocks. Thus they are
+proportional there, since each cubic two-vector is nonzero.
+
+Causally concentrate each pair's raw receiver row at its
+latest nonzero-raw-tap coordinate by a same-clock shear:
+absorb the earlier coefficient using its ratio to the later
+(if the later is nonzero), otherwise keep the earlier.
+This carries the seed and also concentrates \(\mathfrak w\)
+by proportionality. The resulting measurement seed is
+nonzero because its clock scalar pool \(\omega_x\) is nonzero.
+Normalize the measurement seeds to one, retaining each dirty
+axis's actual seed, which may be zero. All true word profiles
+and the tight rank bounds survive as simultaneous similarities
+commuting with the clock. No ordinary adjoint products are
+used. There are now five proper measurement coordinates with
+actual raw \(\beta,\mathfrak w\) weights \(\omega_x,\kappa/H'(x)\),
+and three dirty axes (one per active clock) with both raw
+weights zero. The cubic is nonzero on every dirty axis and
+zero at measurements and anchors. Hence \(d,Yd,Y^2d\) span
+the three dirty axes on this crop.
+
+The signed measurement Gram as in §16 gives zero fourth
+measurements: for \(f\in F_4\), the two genuine
+\(\mathfrak w f,\mathfrak w Yf\) tests put the interpolant of
+\(f_x/[x(x-r)]\) in degree at most two, and the three true
+\(\beta Y^j f=0\) tests force orthogonality to itself for
+the definite density \(t(t-r)\) to \(r\). Fifth measurements
+lie in the two-dimensional scalar shape
+\[
+ \mathcal B=\operatorname{span}\{B_2,B_3\},\quad
+ B_j=X(X-r)Q_j,\qquad
+ Q_2=5X^2-5rX+r^2,\quad Q_3=14X^3-21rX^2+9r^2X-r^3 .
+\]
+Indeed the paid fifth \(\mathfrak w f,\beta f,\beta Yf\)
+give degree at most three and orthogonality to \(1,X\)
+for that same density by the true cardinal formula.
+The dirty-axis kernel has rank at least three from \(K_5\);
+thus the fifth measurement rank is at most one and the
+sixth measurement rank is at most two.
+
+**A nonzero fifth measurement.** Write its line as
+\(\mathbb R\psi\subset\mathcal B\).
+There are at least three nonzero proper values of \(\psi\),
+since the two actual receiver moments
+\(\sum\omega_x\psi_x=\sum\omega_x x\psi_x=0\) with
+distinct nodes and nonzero weights would kill support
+of size at most two. Thus \(\psi,X\psi\) are independent
+and form the sixth measurement space. Let \(U\) be the
+first four clean proper measurement labels, and
+\(p_U=X\prod_{x\in U}(X-x)\). Through the last selected
+physical row, \(p_U(Y)g\) is zero at all measurements and
+the literal origin. On the three possible dirty axes
+it matches \(q(Y)d\) for an interpolant \(\deg q\le2\),
+because their cubic reads are nonzero and clocks distinct.
+This matches the true input including every current
+diagonal, even if one dirty seed is zero or a dirty row
+is not yet available. Consequently \(Jp_U\) on \(U\) is
+a true sixth measurement, from \(Nq(Y)d-\Delta(p_U)\).
+
+On the four labels the basis \(B_2,B_3,XB_2,XB_3\) is
+invertible by the exact small check. A vector spanned
+by \(\psi,X\psi\) has rank-one \(2\times2\) coefficients in
+this order (or the zero vector), since \(\psi\in\mathcal B\).
+If \(c_j\) are the four Cramer numerators for \(Jp_U\),
+this demands \(c_0c_3-c_1c_2=0\). At the split place 1237
+all 30 roles (six \(r\)'s, five omitted labels of \(S\))
+give nonzero determinants and cross-numerators, products
+701 and 547 respectively. The homogeneous test also
+covers vanishing coefficients of \(\psi\).
+
+**Zero fifth measurements.** Every clean proper
+measurement integrates true scalar powers through
+degree four at its row, since all its \(F_5^-\) reads
+vanish. At the first such measurement, if fewer than
+three genuinely seeded dirty axes preceded it, the
+scalar hull of all available seeded labels including
+the current one would have degree at most four and
+nonzero integral by the pinned length checks. This
+is impossible. Thus the three dirty axes occupy the
+first three nonzero proper slots \(u,v,w\), all with
+nonzero seed. In particular the first clean measurement
+\(x\) cannot repeat one of those clocks (same hull
+argument), so \(x\) is a singleton. After the
+normalization any still seeded dirty axis can itself
+be scaled to unit seed, which preserves its zero raw
+output taps. Through \(x\) there are exactly the five
+distinct physical scalar inputs \(0,u,v,w,x\).
+
+Let \(W_i\) be the degree-four cardinal integral to
+\(x\) for its actual taps from \(i=u,v,w\); these are
+nonzero by the exact guard. The true \(Nd\) and \(NYd\)
+reads at \(x\) vanish (grades four and five). Since
+\(d_x=0\), the actual head cubics therefore satisfy
+\[
+                   d_i=\Gamma/[W_i P'_{uvw}(i)],\qquad
+ P_{uvw}=(X-u)(X-v)(X-w),\quad \Gamma\ne0 .
+\]
+There are two possibilities for the next clean
+measurement (all dirty axes are already past).
+
+* If it is the first copy at \(t\in\{u,v,w\}\), the
+  scalar pools are the degree-four cardinals to \(t\)
+  on \(0,u,v,w,x\). The typed row \(N(Y-t)d=0\)
+  eliminates the repeated clock's raw tap; all other
+  head taps are actual singleton cardinals. The
+  resulting sum cannot vanish: all 1080 roles give
+  nonzero residual (product 292), and the common
+  \(W_i\) guards give product 207.
+* Otherwise it is the last singleton \(y\), before any
+  copy. At this row the true six scalar inputs are
+  \(0,u,v,w,x,y\). Its taps are degree-five cardinal
+  integrals to \(y\), plus their \(X^5\) coefficients
+  times the single true sixth read \(\Delta(X^5)_y\);
+  the lower primitive discrepancies are zero. In the
+  two rows \(Nd=NYd=0\), eliminate that read by the
+  \(2\times2\) determinant of constant and linear
+  coefficients. No slope is divided. The 720 ordered
+  distinct proper roles give nonzero product 766.
+
+Every check uses the same split-1237 monic ordered-root
+algebra of §13. Proper cardinal differences and \(W_i\)
+are guarded; antiderivative denominators are within the
+same small paid range. The residuals use only the physical
+head taps just proved singleton; no other placement claim
+or ordinary rooted identity in the re-expressed crop is used.
+
+### 16.8. Four distinct active doubled labels
+
+**Scope.** Real ordinary order-fourteen width-twenty DIRK,
+exactly twelve dead output weights, fully shared \(m=e=5\),
+live literal forward origin. Suppose the first proper live
+row is physical eleven and the nine dead predecessors
+consist of four doubled proper labels and one singleton.
+If each doubled block contains a nonzero forward cubic
+read, this inventory is impossible. This is not a claim
+about inactive pairs, higher repeats, all stage eleven,
+or a reflected crop with initially seed-zero axes.
+
+For the forward proof, use the forward-pool transfer: this actual receiver's
+forward cubic pools vanish. The initial word seed is one,
+ordinary \(F_7^+\) vanishes at the receiver, and its actual
+row integrates through input grade six on the seven
+scalar nodes of §16. In particular its proper scalar taps
+are nonzero. By the zero cubic pools its singleton has
+zero cubic. As in the shared no-spare lemma, at each of
+the four pairs causally concentrate the raw \(\beta\)-row
+at the latest nonzero output tap, with its seed carried.
+This is only the \(\beta\) concentration; we do not
+assume that four \(\mathfrak w\)-axis taps vanish.
+The measurement seed is nonzero by the nonzero scalar
+\(\omega_x\), and is normalized to one. The other row
+of each pair is a nonzero dirty cubic axis with zero
+raw \(\beta\) tap. **Every dirty axis is seeded**: if
+the later tap was nonzero the dirty row is the
+untouched earlier coordinate, and otherwise there
+was no shear and the dirty row is the untouched
+later coordinate. Thus all dirty seeds stay one
+in this forward application. Simultaneous causal
+clock-preserving changes retain the actual word data
+and \(f_5\le4,f_6=5\); no ordinary order is asserted
+for the changed seed.
+
+We can now use the orientation-free part of §15.23.
+The four distinct dirty axes give four independent
+actual \(d,Cd,C^2d,C^3d\) in the sixth prefix space.
+Thus its measurement rank is at most one. Any fifth
+measurement profile and its clock advance lie in that
+line. The distinct measurement clocks and the paid
+\(\beta f=0\) with nonzero measurement weights rule
+out a nonzero line invariant under the clock. So all
+measurements are fifth-clean.
+
+If the fifth prefix filled the four dirty axes,
+their individual primitive columns on measurements
+would have rank at most one (use actual fifth
+preimages and causality). The first two nonorigin
+measurements have distinct clocks \(w,x\), and the
+first has some nonzero axis tap (otherwise its
+only effective scalar inputs are \(0,w\)).
+Subtract a multiple of the two actual scalar
+rows to cancel all four axis inputs; the remaining
+evaluations are at \(0,w,x\) only. The two polynomials
+\(p=X(X-w)(X-x)\) and \(Xp\) give the nonzero
+§15.23 determinant \(-w^3x^3(x-w)^3/120\),
+a contradiction. Hence the actual fifth prefix is
+\(d\mathcal P_2(C)\), and the fourth is
+\(d\mathcal P_1(C)\) by the clock advance on four
+distinct axes.
+
+The first proper measurement has at least three
+earlier axes, or its zero-input scalar hull
+(including its own clock) would have degree at
+most four and nonzero pinned integral. If exactly
+three axes precede it, this measurement is
+distinct from them for the same reason. The
+unchanged local first-clean test of §15.10 then
+uses its exact degree-four cardinal row and
+actual \(Ad=ACd=0\) to reconstruct the first
+three axis cubics and contradict the actual
+third-axis scalar and \(Ad\) reads. Its old 840
+ordered roles cover four distinct proper clocks.
+Thus the first four proper slots are the four
+seeded axes. If the first measurement is a copy
+of one of these, its fifth-clean degree-four
+pools and actual typed \(A(C-\mu)d=0\) are
+precisely the proper first-copy tests in §15.11,
+whose 720 roles per marked position include
+every all-proper ordered quartet. This leaves
+only the unpaired fifth proper clock.
+
+For that first unpaired clock, the identical
+first-unpaired fifth-clean norm of §15.23 applies.
+It needs only the four preceding genuine seeded
+axes and their cyclic ratios, the actual fifth
+cleanliness \(d_y=D_{5,y}=0\), and the actual
+\(Ad=A Cd=0\) at the six-input row \(y\). The
+two typed equations eliminate its actual diagonal;
+the fixed \(t^3F_2\) boundary factor, checked
+finite \(F_2=0\) branch, and resultant quotient
+are unchanged. There is no forward nonzero-pool
+assumption and no division by the geometric
+diagonal or \(q_1\). The old 1800 roles have
+a unit among the five chosen labels. Widen just
+this *existing* norm loop and its already paid
+boundary guards to the 720 ordered all-proper
+five-tuples at 100279 (one omitted proper
+receiver). Every norm is again nonzero, product
+64359. Earlier formulae and older roles are
+unchanged. This excludes the all-active
+four-pair forward inventory.
+
+**Reflected application.** In the same family, suppose the first
+proper live stage is ten and the four later dead stages occur
+at distinct proper reflected abscissae, each with nonzero
+reverse cubic. The actual \(R=0\) receiver at \(r=1-a\) has the
+same five paired or singleton proper labels and input grade-six
+bank of §16.1. Its strict prefix initially has one live seed at
+each label of \(0,S\) and four seed-zero copies. Concentrate only
+the actual \(\beta\) row as in the forward proof. If the later tap is nonzero, only the later row is changed,
+and the dirty axis is the original earlier row. Otherwise
+there is no shear, and the dirty axis is the original later
+row. Thus in either ordering a physical row that is a dirty
+axis keeps its original zero/nonzero seed, up to a
+nonzero scaling.
+The cubic at the unpaired live site vanishes by its nonzero weight.
+The word rank argument above transfers without any change, using
+\(Y=I-C\) and \(N=A^{\mathsf T}\) in reverse. In particular the
+measurements are fifth-clean and the true fifth and fourth prefix
+profiles are \(d\mathcal P_2(Y)\) and \(d\mathcal P_1(Y)\).
+
+The first proper measurement must have at least three
+earlier **seeded** axes (otherwise the hull of its entire
+available seeded clocks, including its current clock,
+has degree at most four and a nonzero pinned integral,
+contrary to actual fifth cleanness). If exactly three
+physical axes precede it, all three must therefore be
+seeded, and its clock must be distinct from them by the
+same hull test. The old first-clean check of §15.10 applies:
+the actual degree-four cardinal row and \(Nd=NYd=0\)
+reconstruct the earlier cubics for the true third-axis
+test. Its 840 ordered roles already include all proper
+quartets. Thus the first four actual nonorigin slots
+are the four axes. Physical 19 and 18 are originally
+live by the independent word-only seed visibility at
+§16.5, so, as dirty axes, their seeds are untouched.
+The first measurement needs at least three seeded
+axes among these four physical axes; this rules out
+two zero seeds immediately. Therefore any lone zero
+seed lies at the third or fourth axis, not at 19/18.
+
+For a third- or fourth-axis zero seed, the previously
+tracked §15.23 typed guards already cover the
+all-proper inventory. The shared replay's
+reverse_four_axis_seed_guards uses labels=[1]+proper,
+with every ordered four-axis tuple and every first
+measurement clock outside the three seeded axes.
+Thus it includes all actual proper-only roles, even
+if the first measurement clock equals the zero-seed
+axis clock, under the original [3360,3360] role counts
+and [81352,58609] products. No additional zero-seed
+replay is needed.
+
+If all four axes are seeded, the proper-copy and all-proper
+unpaired checks are exactly those of the forward case, including
+the 720/64359 norm. This completes the reflected case with no new
+arithmetic or ordinary adjoint assumption. Repeated or inactive
+copies are not covered.
+
+### 16.9. Exactly two cubic-active abscissae among three extra sites
+
+**Scope and actual bank.** In either chronological word
+orientation take the seven-node proper receiver bank of the
+live-literal-origin, fully shared twelve-dead width-twenty
+ordinary DIRK14 chart. The current proper node \(r\) and literal
+origin are true zero pure reads, the genuine output is exact
+through input grade six, and \(f_6=5\). There are five other
+distinct proper labels \(S\), with actual nonzero scalar
+cardinals \(\omega_x\), and exactly three extra physical sites
+on these labels in the strict prefix (beyond one per proper
+label and literal zero). The actual cubic pools at the
+receiver all vanish. An active numerical block has a nonzero
+actual cubic read somewhere in it. We exclude **exactly two**
+active blocks. This applies both to forward physical ten
+and reflected physical eleven under the proved both-zero
+pool and proper-clock transfer; it neither assumes nor
+concludes rooted order for a transformed orientation.
+
+Use the genuine primitive \(N\), clock \(Y\), seed \(g\),
+cubic \(d=\Delta(X^2)\), output row \(\beta\), and
+\(\mathfrak w=\beta N-(\beta\odot(r-c))^{\mathsf T}\).
+The seeded scalar pools are respectively
+\(\omega_x\) and \(\kappa/H'(x)\), \(H=X(X-r)P\),
+\(P=\prod_S(X-x)\), by the true output tests.
+On each active block both raw rows annihilate the cubic:
+for \(\beta\) this is the zero pool, and the paid
+\(\mathfrak w d,\mathfrak w Yd\) separate the two blocks.
+On each block causally clear all cubic reads after its
+earliest nonzero cubic via equal-clock subtraction.
+Conjugate the primitive, carry the seed and both raw rows.
+The only remaining nonzero cubic reads are two dirty
+axes on distinct clocks, with zero raw \(\beta,\mathfrak w\)
+taps. Their span is the two-dimensional subspace of the fourth prefix flag
+\(U_0=\operatorname{span}(d,Yd)\) supported on those two axes.
+The remaining strict proper sites consist of one per
+label except one label \(t\) with two non-dirty physical
+coordinates. Normalize any nonzero non-dirty seeds as
+needed. Their seeded pools remain unchanged; on the
+four singleton coordinates \(B=S\setminus\{t\}\) their
+seeds are nonzero by the scalar guard. No componentwise
+product is used.
+
+**A shared fifth-rank floor.** The fifth restriction to
+all non-dirty coordinates has rank at least two.
+Take the first two distinct proper *seeded non-dirty*
+labels \(x,y\) and their first such actual coordinates.
+Through the second coordinate the marked inputs for
+\(p=X(X-x)(X-y)\) and \(Xp\) are zero off the dirty
+axes, including every available diagonal. On the two
+dirty axes each input matches a linear polynomial
+times \(d\). Thus \(Jp,J(Xp)\) on \(x,y\) are genuine
+fifth reads, by advancing a fourth axis profile and
+subtracting the corresponding scalar discrepancy. The
+determinant \(-x^3y^3(y-x)^3/120\) of these integral
+reads is nonzero. This handles repeated \(t\) and
+unseeded spares without interpreting a raw tap as a
+pooled coefficient.
+
+**Independent raw \(t\)-pair.** Suppose the raw
+\(\beta,\mathfrak w\) rows on the two non-dirty \(t\)-slots
+are independent. Any fifth with zero reads on \(B\)
+has zero \(t\)-reads by the true \(\beta,\mathfrak w\)
+tests, since both ignore the dirty axes. Thus the
+fifth \(B\)-trace has rank at least two. It lies in
+\[
+       W=\{f:\ \sum_{x\in B}\omega_x(x-t)f_x=0\}
+\]
+by the paid \(\beta(Y-t)f\) test (unit singleton seeds).
+If it filled \(W\), it and its clock advance would
+span four measured directions because \(W\) has a
+normal all of whose coordinates are nonzero. Together
+with the two independent dirty axes in the sixth
+space this would exceed five. Hence the fifth
+\(B\)-trace \(U\) has dimension two and \(U+XU\) has
+dimension three: it is at least three since \(W\)
+contains no coordinate axis, and at most three by
+the same sixth-space bound. The true sixth kernel
+on \(B\) is precisely the two dirty axes.
+
+Choose nonzero \(\psi\in U\) with \(X\psi\in U\)
+(by the one-dimensional clock exit). They are
+independent, since \(W\) contains no axis. Take a
+true fifth lift \(z\) of \(\psi\). Its clock advance
+and a suitable fifth lift of \(X\psi\) differ on the
+prefix by a true sixth with zero \(B\)-reads, hence
+only by the clock-invariant dirty axes. Therefore
+\(Yz\) has a genuine fifth prefix lift, and \(Y^2z\)
+has a genuine sixth prefix lift. The actual fifth
+and sixth prefix spaces are consequently
+\(U_0+\operatorname{span}(z,Yz)\) and
+\(U_0+\operatorname{span}(z,Yz,Y^2z)\).
+
+Scale \(z\) so its singleton reads are
+\(V_t(x)=x(x-r)G_t(x)\), where \(G_t\) is the
+same cross-moment quadratic of the tripled-fibre
+proof, for \(s(s-r)(s-t)\,ds\) on \([0,r]\).
+Indeed, the lifted true tests
+\(\mathfrak w(Y-t)z=0\) and
+\(\beta(Y-t)z=\beta Y(Y-t)z=0\) give its degree-two
+interpolant and two orthogonalities as in §16.3.
+These tests cost at most six precisely by the
+lifts just proved; a generic \(Y^2\) of a fifth
+would not be paid. The proper mod-5 guard from
+that proof gives \(V_t\ne0\) at every \(B\)-site.
+
+Let \(x,y,w\) be the first three seeded measurements
+from \(B\). If the first seeded non-dirty \(t\)-slot
+comes after \(w\), the marked input of
+\(K=X(X-x)(X-y)(X-w)\) through \(w\) is supported
+only on the dirty axes, so \(JK\) on \(x,y,w\)
+is a true fifth read. Its values divided by
+\(V_t\) must be affine there. This is the first
+720-role exact residual below.
+
+If the first seeded non-dirty \(t\)-slot comes
+before \(w\), put \(P_0=X(X-t)(X-x)(X-y)\),
+\(P_1=(X-w)P_0\). Through the later of \(y\)
+and that \(t\)-slot the marked \(P_0\) input can
+only hit the dirty axes; through \(w\) the same
+is true of \(P_1\). Consequently \(JP_0\) is a
+fifth on the first two \(B\)-sites and the actual
+seeded \(t\)-slot, and \(JP_1\) is a sixth on
+the first three \(B\)-sites and that \(t\)-slot.
+Let \(L,Q\) interpolate their normalized \(B\)-reads,
+affine and quadratic respectively. At the chosen
+\(t\)-read both are multiples of the same unknown
+unit-seed \(z_t\), so
+\[
+                 JP_0(t)Q(t)-JP_1(t)L(t)=0 .
+\]
+No \(t\)-read, coefficient of a multiplier, or
+individual output tap is divided. The exact
+replay of the two alternatives uses all 720
+distinct proper \(r,t,x,y,w\) roles at 1237.
+Their products are 134 and 30; the \(V_t(x),
+V_t(y),V_t(w)\) guard product is 197. All
+interpolation differences and integration denominators
+are guarded. The monic ordered-root lift of §13
+applies with no new numerical-order assumption.
+
+**Proportional raw \(t\)-pair.** Otherwise the two
+raw rows there are proportional (neither is zero
+by the seeded pools). Causally concentrate the
+actual \(\beta\) at its latest nonzero raw tap,
+also concentrating \(\mathfrak w\), leaving one
+spare with both raw taps zero. The resulting five
+proper measurement seeds are nonzero, normalize
+to one. The true fifth measurement shape is
+\(\operatorname{span}(B_2,B_3)\) of the shared
+three-axis no-spare proof, where \(B_i=X(X-r)Q_i\).
+It cannot be filled: the four profiles
+\(B_2,B_3,XB_2,XB_3\) would then lie in the sixth
+measurements. They are independent by five
+distinct labels and degree at most four after
+the common factor. In particular
+\(14XQ_2-5Q_3-7rQ_2=2r^2(2X-r)\ne0\),
+and \(XQ_3\) supplies degree four. Four measured
+directions plus two dirty axes would exceed
+\(f_6=5\).
+
+By the shared fifth-rank floor (which still applies
+to the spare if it is seeded), the geometric fifth
+image is exactly a line \(\mathbb R\psi\), and
+there is a true fifth supported on the spare
+after removing dirty-axis reads. These three
+single-coordinate directions imply sixth
+measurement rank at most two, filled by
+\(\psi,X\psi\) because \(\beta\psi=\beta Y\psi=0\)
+and the weights are nonzero. The hull of zero
+and the first four proper measurement clocks has
+degree five. Through the last selected site its
+marked input fits an affine clock multiple of
+\(d\) on the two dirty axes and the actual fifth
+axis at the spare. Its primitive and discrepancy
+therefore give a true sixth integral profile on
+those four measurements, even if the spare is
+seeded at a label not among the four. The same
+rank-one Cramer test as the shared three-axis
+proof (30 roles/products 701,547) excludes
+this case. No new arithmetic is needed for
+proportional raw rows.
+
+Thus exactly two active numerical blocks are
+impossible with three extra sites, whether
+the raw multiplicities are three pairs or one
+triple and one pair. The result does not cover
+four extra sites or one active block.

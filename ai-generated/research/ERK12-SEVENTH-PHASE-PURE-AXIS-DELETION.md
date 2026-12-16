@@ -1197,3 +1197,206 @@ rank-sixteen wholly raw rank-one fifth chart. It does
 not assert that the measured original-data ingress holds
 in every width-19 method; the unrestricted interval
 remains 19–20.
+
+## Exhaustion of the six-label late phase
+
+Keep the **actual** late-localized rank-sixteen phase and inlet above:
+\(W=hP_3+\mathbb R\sigma,\ L_4=hP_2\), a nonunit late pole,
+\(f_6=7\), exactly six active \(h\)-labels, and the wholly raw
+\(F_5=U+\mathbb Rw\) with invariant four-core. Then no tableau
+remains. This excludes the stated phase, not unrestricted width
+nineteen. Below a living site is a physical nonzero \(b_i\);
+an effective label has nonzero **pooled** ordinary weight.
+
+### Rank and effective inventory
+
+There are at least ten anchored raw axes: \(V=U+wP_1\) has
+dimension six on them, and the six nonzero anchored \(h\)-head
+pools \(\gamma_x\) give rank four to \(hP_3\) there. These are
+head pools, not ordinary masses. Write \(g\) for the anchored
+raw count and \(\delta=1\) when \(\sigma\) reads those axes.
+Such a read adds one local rank at the pole, since
+proportionality to its raw \(h\)-read contradicts
+\(\sigma w=0,\gamma_{\rm pole}\ne0\). Thus the direct sum of
+the separate anchored raw, true \(E_6\) kernels by clock has
+dimension \(g-6-\delta\) and contains \(U\). In particular
+if \(g=10\) it equals \(U\), \(\sigma\) has no anchored raw
+read, and the full anchored raw \(E_6\) kernel is \(V\).
+
+At least six effective labels are required by the square of a
+hull of at most five nodes. At six, neither endpoint can be
+effective: multiply the squared hull of the other five by
+\(X\) or \(1-X\) and use its strictly positive integral. The
+literal terminal lives, so six effective labels would require
+at least eight physical lives, and at least ten if literal
+origin also lives. Thus at most seven physical lives means
+exactly seven distinct effective labels; there is no repeated
+terminal or separate ineffective endpoint to check. The
+[original Lobatto proof](#six-active-second-adjoint-labels-cannot-support-the-seven-living-late-phase)
+covers living literal origin; for raw literal origin use
+[the distinct living-zero extension](#raw-literal-origin-extension-of-the-six-label-lobatto-exclusion)
+if numerical zero lives, or
+[the critical](#the-critical-third-clock) and
+[noncritical pencil tests](#noncritical-distinct-fourth-in-the-six-label-non-lobatto-pencil)
+otherwise. These raw-origin consumers use the literal anchor
+even when \(b_1=0\).
+
+The rank count permits at most nine physical lives, with
+literal origin necessarily living at nine. The two distinct
+eight-living inventories are already excluded above. With
+eight physical lives and a repeat, six effective labels is
+also impossible for raw literal origin: it would spend two
+lives at a canceled unit and six singleton lives off the
+endpoints. But \(g=10\) then leaves only these lives and the
+literal raw origin available to the nonzero local zero-sum
+\(\sigma\); no nonunit label has two such sites. Hence
+repeated eight has seven effective, all distinct living
+labels effective. Nine lives have \(g=10\), so the nonunit
+\(\sigma\)-pole has at least two living sites. There are at
+most eight distinct living labels, and seven or eight
+effective labels.
+
+### Seven effective pools with eight or nine physical lives
+
+All numerical indicators are true \(E_6\), by the six separate
+zero \(h\)-pools and the local zero sum of \(\sigma\).
+Use \(\tau=T_0(c)-\kappa e_{19}\), \(T_0=XD_5\),
+\(\kappa=1/(42b_{19})\). In the true grade-six chronological
+comparison the retained \(h\) keeps all six head pools:
+the actual same-clock \(\sigma\)-insertion fixes each \(I_xw\)
+and the clockwise \(U\)-correction is killed by \(h\).
+Thus \(h_{\rm ret}P_3\) has no local annihilator; the actual
+three-read Hermite onset and original early calibration apply.
+Unit is effective: at eight all distinct living labels are
+effective, while at nine any canceled label forces eight
+distinct living labels and is therefore the only doubled
+label, the nonunit pole.
+
+* **Both endpoints effective.** The five other effective
+  labels are the \(D_5\) roots by ordinary quadrature of
+  their hull times \(X(1-X)P_4\). If unit is sole,
+  ordinary quadrature of \(T_0\) gives \(b_{19}=1/42\).
+  In that case only an inactive proper living label could
+  give a nonzero living \(\tau\)-read: it can occur only at
+  nine lives, consuming the sole duplicated label. If unit
+  is doubled, only unit can give nonzero living reads.
+  Every other clock component of \(\tau\) is anchored raw
+  and genuine \(E_6\), by the indicators and terminal axis.
+  If there is a living exceptional label the local bank
+  equals \(U\): either \(g=10\), or eight lives with living
+  literal origin and a doubled unit, when the nonunit
+  \(\sigma\) needs an anchored raw read (\(\delta=1\)).
+  With no living exceptional label the local bank modulo
+  \(U\) has dimension at most one, at one clock. Thus the
+  marker is zero or one-clock in the comparison. Apply the
+  [same three first-four tests](#three-tests-of-the-first-fourth-read):
+  the supported clock can be unit, since its nonzero
+  preterminal read is \(T_0(1)\) and axis subtraction is later.
+* **No effective zero.** Unit is effective and sole. For
+  repeated eight literal origin is raw, no living zero is
+  present, and \(\sigma\) needs a doubled nonunit living
+  label. At nine the sole doubled label is the canceled
+  zero. On the seven effective labels,
+  the clockwise trace of \(\tau\) is \(\mu L_6(c)\),
+  \(\mu=1-\kappa\), by the six ordinary moments and the
+  terminal read. Thus the six proper effective labels are
+  roots of \(N=T_0-\mu L_6\), \(\mu\ne0,1/7\) by root
+  count and degree. Coprimality of \(T_0,L_6\) supplies the
+  usual nonzero pencil guards. Here \(I_0\) has model \(L_6\) from its
+  anchor and zero ordinary pool, whether physically raw
+  or containing the two canceled living zero reads.
+  Every clock component of \(N(c)+\mu I_0-\kappa e_{19}\)
+  is actual \(E_6\) and anchored raw, hence in \(U\) since
+  \(g=10\). Every seeded proper preterminal label is
+  therefore an \(N\)-root, but the **true** terminal marker
+  still reads \(T_0\). The [original paid proper-indicator cutoff](#six-required-prefix-labels-from-one-paid-moment)
+  applies to the six nonzero effective proper pools:
+  \(\beta\) on each corrected indicator is its ordinary
+  pool times its nonzero reflected clock. It gives the six
+  distinct seeded slots before the cutoff. The same
+  split-277 critical and \(r^{55}\) noncritical checks
+  exclude these actual early reads.
+
+### Eight effective pools with nine physical lives
+
+There is a single doubled living label, the \(\sigma\)-pole.
+Its two living reads agree on actual \(E_6\), since
+\(\sigma\) is a nonzero zero-sum row on those two sites.
+The [original weighted cutoff](#weighted-cutoff-calibration-and-literal-fork)
+uses the original same-clock triangular basis at 15/16
+with inlet column \(v_0\), not a weighted copy-fold;
+its support statements return to the original coordinates.
+The paid proper-indicator read is again nonzero at each
+of the six proper **numerical** labels, including the pole
+if proper, by its effective weight. It gives the same
+\(5,7,8,9,10,11\) slots and true tap fork.
+
+Only the last part of the original injection needs a new
+argument. For a vector supported from 15, its four true
+\(bP_3\)-moments separate the numerical living suffix pools
+\(a,u\) (if 17 lives), \(t,0\). These kill individual living
+reads off the pole. The \(hP_1\) tests then separate the
+pole's \(h\)-pool from a possible raw 17. On the physical
+15/16 pair the \(b,h\) rows are independent, since
+\(h_{16}\ne0,\ hv_0=0,\ \beta v_0\ne0\) and
+\(\beta=a b\) there. Thus these two pool equations kill
+both pole reads, also when both live. Use this argument
+in both genuine suffix tests of the
+[original ingress](#actual-injections-repeat-and-commutator):
+\(F_7\) uses \(bP_4\) after the three paid prefix reads,
+and \(DZ\in F_8\) uses \(bP_3\). The same five supported
+densities therefore give true \(E_5\) detection; its
+calibrated \(r_0\) starts at 11 and gives the proper 11/12
+repeat \(f\ne a\) with \(DZ=0\). Both 11/12 cannot live
+because only \(a\) is doubled. Both raw would give a local
+contrast in \(U\) outside the four cleared pivots.
+
+In the [common tap](#a-placement-independent-original-tap)
+the two residual polynomials have a factor \(Y-a\) from
+physical **16**: \(V_{16}=U_{A,16}=0\), the scalar factors
+are zero there and \(h_{16}\ne0\). No raw pole member is
+needed. The four offpole tests, \(G=0\), and
+\(v_*+w_*=a+(I/F)v_*w_*\) follow on the actual reads.
+If \(a=1\), use the [same Sturm test](#the-distinct-eight-living-phase-with-a-raw-literal-origin).
+Otherwise the [same affine Jacobi pencil](#the-reflected-jacobi-frame)
+follows from the two true endpoint pure traces and their
+six moments on seven effective nonorigin pools. In all
+scalar tests \(r_0\) reads its true model \(P\) at **both**
+living pole sites because \(F_5\) is wholly raw.
+
+* **17 raw.** The marked Hermite support test forces
+  13,14,18 living. \(Av_0\) is zero at 15 by strictness,
+  even if 15 lives. If 16 were raw only 18 could give a
+  weighted read, inconsistent with the three inlet ratios.
+  Thus 16 lives; the only \(\beta\)-reads of \(Av_0\) are
+  at 16 and 18. Their quadratic hull test gives
+  \(0=(\beta v_0)a^2(2t-a)/12\), so \(t=a/2\).
+  No 15-raw conclusion is needed. Apply the
+  [existing raw17 norm](#exact-elimination-when-stage-17-is-raw)
+  to the six proper numerical labels.
+* **17 living.** The marked Hermite test forbids two raw
+  13/14. With both living apply the
+  [quartet good place](#a-good-place-checks-the-actual-first-two-calibration)
+  directly; its inputs are the common tap, the quartet and
+  the paid first-two reads, not the 16-raw moment. With
+  exactly one raw 13/14 at \(z\), use the
+  [two first-norm tests](#the-last-one-raw-live16-inventory).
+  For raw 11, the same calibrated disjoint masks (now
+  with anchored raw kernel \(V\) on ten axes) give
+  \(U_{11}=0\); \(r_0\odot F_3\) can read only at \(z\)
+  and at most one raw pole member. The two \(hP_1\)
+  tests, the nonzero \(z\)-head pool and local \(U\)
+  then force the living mate \(g\) or origin, giving the
+  quartet or first origin-mate norm. For living 11 the
+  genuine \(f\)-indicator still reads sole physical 11
+  in \(U_AA\). Subtract its measured term and use
+  \(P(g)=P(1)=0\); the same Hermite interpolation on
+  \(a,l,u,t\) uses the numerical pole pool, with \(P(a)\)
+  at each of its living sites. This gives the first
+  living-11 norm. Neither first norm uses any two-node
+  \(Av_0\) ratio or needs a prescribed raw pole stage.
+
+All cases reuse the exact replays at their linked consumers.
+Only actual grade-six comparison and the original paid
+higher-grade tests are used. The unrestricted real ERK12
+interval remains 19–20.

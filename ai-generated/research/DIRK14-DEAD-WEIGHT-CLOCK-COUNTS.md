@@ -14691,3 +14691,63 @@ sixth and seventh prefix spaces coincide; the causal
 advances make this plateau permanent, contradicting
 full \(E_{11}^+\). This uses the existing §18.11
 guards only; no new replay is required.
+
+### 18.27. A silent old current cannot have two active off-current doubles
+
+**Scope.** Keep the width-twenty real ordinary DIRK14 six-proper, twelve-dead, live-literal-origin chart of §18. The first proper weighted row is \(a\) at physical ten; its only strict old \(a\)-copy is cubic-silent. The other two strict excesses are at distinct proper labels \(t,u\ne a\), and both true cubic blocks are active. Assume the actual cubic cofactor \(M\equiv0\). This exact inventory is impossible, for all \(\kappa\) and actual current diagonals \(\delta\). No single-active inventory, additional old \(a\)-copy, or unrestricted stage bound is claimed.
+
+**The paid passive word space.**
+
+Let \(D=S\setminus\{a\}\), \(H=XP_S\). Use the genuine rows \(\beta,\mathfrak w\), proper pools \(\omega_x,\kappa/H'(x)\), and pure-zero origin and weighted current of §18.5. The zero cubic pools make every singleton in \(D\) cubic-zero and make \(\beta\) kill the two actual cubic blocks. The genuine \(\mathfrak w d,\mathfrak w C d\) separate those two blocks. At each pair the two rows are therefore proportional on the one-dimensional annihilator of its nonzero two-vector, with nonzero scalar \(\beta\) pool. Concentrate the cubic causally, carrying the seed and both rows, then normalize its one passive measurement seed by the nonzero pool. The strict crop now has two ignored dirty axes, paid by \(d,Cd\) at grade four, and one passive seeded proper site on each of the six proper labels. The passive site at \(a\) is the silent old copy, still of seed one. Write \(b_*,w_*\) for the two row taps there. All five other passive taps are \(\omega_x,\kappa/H'(x)\), respectively. No rooted square after similarity is needed.
+
+If \(b_*=w_*=0\), the two current-clock pools give \(\delta=\omega_a\) and \(\kappa=\delta^2 H'(a)\ne0\). Use the proportional case of §16.9: the five measured \(D\) reads have the original aligned Gram. The first two distinct seeded non-axis labels (one may be the unmeasured \(a\)) give rank two for the full passive fifth by the two genuine \(Jp,J(Xp)\) tests with \(p=X(X-x)(X-y)\). Both scalar inputs match the actual two dirty axes by a linear clock multiple of \(d\), and the two-integral determinant is nonzero. The measured fifth rank is at least one and at most one: filling the whole aligned two-dimensional shape gives four sixth measured directions after the clock shift, plus the two axes. Thus the unmeasured old \(a\)-site has a true fifth coordinate lift. The measured sixth is \(\langle\psi,X\psi\rangle\), since those two are independent by the two \(\beta\) moments and the three invisible genuine axes. The degree-five hull of the first four measured labels and zero fits the input on all three axes, including the off-grid old \(a\). The same checked rank-one Cramer cut of §16.7 applies, with no use of \(a\) as a measurement.
+
+Suppose at least one old tap \(b_*,w_*\) is nonzero. A fifth zero on \(D\) has zero old \(a\)-read by the actual two row tests. The same first-two passive tests now give rank at least two on \(D\). Write \(U\) for this fifth trace. Its clock shift is in the sixth trace, of dimension at most three because the two true dirty axes are invisible. Also \(U\) is in the hyperplane with all-nonzero normal \(((x-a)\omega_x)_{x\in D}\) by the paid \(\beta(C-a)\) test. A nonzero clock-invariant subspace would contain a coordinate axis; hence \(\dim U=2,\ \dim(U+XU)=3\). Choose \(\psi,X\psi\) spanning \(U\) and lift \(\psi\) to a genuine fifth \(z\). The true sixth \(Cz\) and a fifth lift of \(X\psi\) differ on the prefix only by the two dirty axes: the sixth kernel on \(D\) has exactly that dimension. Thus \(z,Cz\) have genuine fifth prefix lifts and \(C^2z\) a sixth lift. On all six proper passive sites the true fifth/sixth images are exactly \(z\mathcal P_1,z\mathcal P_2\), respectively. Here \(z\) means the actual passive read, with a separate value \(z_a\).
+
+**One set of true chronological reads.**
+
+Take the first three and four **physical proper passive** sites, with respective distinct clock sets \(T\subset U_4\). Put \(K_R=X\prod_{x\in R}(X-x)\). Through the last selected row the hull input lies only on the two dirty axes, where it has a genuine fourth lift. Thus \(JK_T\) on \(T\) is a true fifth and \(JK_{U_4}\) on \(U_4\) a true sixth. On the same \(U_4\), also fit \(z,Xz\) and literal zero by degree-four polynomials \(p_0,p_1\). Their marked inputs match actual fifths after compensating the two dirty coordinates by their fourth lifts. Applying \(A\) and subtracting the genuine discrepancies pays \(Jp_0,Jp_1\) as true sixth reads on \(U_4\). The matching includes the actual current probe column; no prior assumption on the chronology of the passive \(a\)-site is made.
+
+Write \(c_R(x)=JK_R(x)/P_R'(x)\). The exact guards give \(JK_R(x)\ne0\) on both selected hulls, so all selected \(z_x\ne0\). The first equation and the fourth-site equations are
+\[
+ \sum_{x\in T}c_T(x)\prod_{y\in T\setminus\{x\}}z_y=0,\qquad
+ \sum_{x\in U_4}\frac{I_x}{P_{U_4}'(x)}\prod_{y\in U_4\setminus\{x\}}z_y=0,
+ \quad I=JK_{U_4},Jp_0,Jp_1.
+\]
+These are homogeneous of degrees \(2,3,4,4\) in the passive reads. The last two are actual \(J\) of the fitted values, not formal untruncated products.
+
+**Three coefficient charts, with exact divisors.**
+
+The three genuine \(\beta C^j z=0\), \(0\le j\le2\), are paid by the lifts above. On a set of \(n\) distinct passive labels with nonzero row weights their weighted values have numerator of degree at most \(n-4\) over the monic hull derivative.
+
+* **\(b_*\kappa\ne0\).** On six labels, write the weighted values as \(N(x)/P_S'(x)\), \(\deg N\le2\). The true \(\mathfrak w(C-a)z=0\) (the first clock shift has a fifth lift) gives
+\[
+ \sum_{x\in D}\frac{(x-a)N(x)}{\omega_x xP_S'(x)^2}=0.
+\]
+The coefficient of the constant term is a checked unit. Thus the measured reads on \(D\) are linear forms \(\ell_x(\lambda,\mu)=N(x)/[\omega_xP_S'(x)]\) in two homogeneous coordinates, leaving the old \(z_a\) free for the chronology test.
+* **\(b_*=0\), or \(\kappa=0,\delta\ne0\).** In the second alternative the proper measured \(\mathfrak w\) taps are zero and the old \(a\)-tap is \(-\delta^2\); hence \(z_a=0\). In either alternative only the five \(D\) terms contribute to the three \(\beta\) moments, giving \(\ell_x=(\lambda+\mu x)/[\omega_x P_D'(x)]\). We may keep \(z_a\) free in the equations, including when it is known zero.
+* **\(\kappa=\delta=0,\ b_*\ne0\).** Now \(b_*=\omega_a\) by the actual \(a\)-clock scalar pool, so every passive weight is known. On all six labels \(z_x=N(x)/[\omega_x P_S'(x)]\), \(\deg N\le2\).
+
+For the first two charts, if \(a\notin U_4\), directly use the four binary forms with \(z_x=\ell_x\). If \(a\in T\), solve the first hull equation for \(z_a\); if \(a=U_4\setminus T\), use the second hull equation instead. Denote the chosen set by \(R\) (\(T\) or \(U_4\)). With
+\[
+ Q=\sum_{x\in R\setminus\{a\}} c_R(x)
+             \prod_{y\in R\setminus\{a,x\}}\ell_y,\qquad
+ B=-c_R(a)\prod_{y\in R\setminus\{a\}}\ell_y
+\]
+the equation is \(Qz_a=B\). All factors of \(B\) are actual nonzero reads or checked clock scalars, so \(Q\ne0\). Use \(z'_a=B,\ z'_x=Q\ell_x\) elsewhere. From each remaining fourth-site determinant remove exactly the common factor \(Q^2\prod_{R\setminus\{a\}}\ell_y\). This is a polynomial factor before reduction: in the summand at \(a\), the resulting product is \(Q\prod_{U_4\setminus R}\ell_y\); in a summand at \(x\ne a\) it is \(-c_R(a)\prod_{U_4\setminus\{a,x\}}\ell_y\). If \(a\) is fourth the first-three determinant remains unscaled. The respective binary degree lists are \((2,4,4)\), \((2,5,5)\), or \((2,3,4,4)\) according as \(a\) is among the first three, fourth, or absent. The affine gcd and the nonvanishing at the projective infinity exclude the entire binary line at each split place.
+
+In the third chart the first three passive reads are linear coordinates of \(N\). Normalize them to \(1,U,V\). Let \(x,y,w\) be those three clocks in order and \(c_i=c_T(x_i)\). Then \(c_1UV+c_2V+c_3U=0\). Put \(P=c_1U+c_2\); it is nonzero at a candidate by the nonzero \(U,c_3\). The common-scaled first three reads are \(P,UP,-c_3U\); the fourth read is their fixed linear combination from interpolation of \(N\) on \(T\). Substituting into the last three determinants, \(UP\) is an exact common factor: at each of its two distinct roots two of the four reads vanish. Before division, the read degrees among the first three are \(1,2,1\), and the fourth is at most \(2\); the three determinant degree caps are \(5,7,7\). After division the caps are \(3,5,5\). A checked unit leader at one attained cap makes its equation monic, and the three gcd is one at the split place.
+
+**Shared replay.**
+
+Use the [shared replay](dirk14-six-proper-current-repeat-replay.py) option \(\texttt{--physical-ten-silent-old-a-two-active}\). It uses the tracked clock and finite-field polynomial bank; no new actual-row solver is needed. Over both \(1237\) and \(100279\) it exhausts the 2160 choices of \(a\) and ordered first-four passive clocks in each coefficient chart. The first two charts split as \([360,360,360,360,720]\) by the first-four position of \(a\) or its absence. The nonvanishing of all homogeneous gcd tests at infinity and the unit leaders in the affine chart give the standard monic ordered-root lift of §13; all exact degree bounds and cancelled factors precede reduction. The silent-old-\(a\) case with exactly one active off-current label is not part of this test.
+
+
+Exact receipts, respectively common scalar guard, shape and primitive guards, grouped binary infinity leader products, and affine primitive/leader products:
+\[
+\begin{array}{c|r|c|c|c}
+p & \mathrm{core} & \mathrm{shape,primitive} & \mathrm{binary\ leaders} & \mathrm{affine}\\ \hline
+1237 & 258 &(1197,197)&(330,330,330,237,504);(69,69,69,499,364)&(388,431)\\
+100279 & 65139 &(69288,70341)&(43212,43212,43212,8894,83384);(82858,82858,82858,59573,68519)&(23159,72718)
+\end{array}
+\]

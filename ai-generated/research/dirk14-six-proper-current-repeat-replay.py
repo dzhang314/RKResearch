@@ -3252,3 +3252,129 @@ if '--physical-ten-both-six-closure' in __import__('sys').argv[1:]:
         print("physical fifteen, two actual raw masks:",p,counts,mask_units)
 
     check_physical_ten_both_six_closure()
+
+
+if '--physical-ten-silent-old-a-two-active' in __import__('sys').argv[1:]:
+    def check_silent_two_active(p,S):
+        I,H,E,L,J,_,_,Pp,_,_,W,_=_physical_thirteen_clock_bank(p,S)
+        add,mul,scale,_=_dirk14_external_shared()['binary_ops'](p)
+        core=prod(W.values())*prod(Pp.values())%p
+        assert core
+
+        def trim(P):
+         while P and not P[-1]:P.pop()
+         return P
+        def sf(F,s):
+            return trim(scale(F,s))
+
+        def qr(F,G):
+            F=trim(F[:])
+            inv=I(G[-1]); n=len(G)
+            Q=[0]*max(0,len(F)-n+1)
+            while len(F)>=n:
+                k=len(F)-n; v=F[-1]*inv%p
+                Q[k]=v
+                F=trim(F[:k]+[(a-v*b)%p for a,b in zip(F[k:],G)])
+            return trim(Q),F
+
+        def gcd(F,G):
+            F,G=trim(F[:]),trim(G[:])
+            while G:
+                F,G=G,qr(F,G)[1]
+            return sf(F,I(F[-1])) if F else []
+
+        def psum(xs):
+         z=[]
+         for x in xs:z=add(z,x)
+         return z
+        def pp(xs):
+         z=[1]
+         for x in xs:z=mul(z,x)
+         return z
+
+        # Two binary shape charts; factor Q^2 times the known selected reads symbolically.
+        counts=[[0]*5 for _ in (0,1)];leads=[[1]*5 for _ in (0,1)];guards=[1,1]
+        for typ in (0,1):
+         for a in S:
+          D=[x for x in S if x!=a]
+          if typ==0:
+           dd=[sum((x-a)*x**j*I(W[a,x]*x*Pp[x]**2) for x in D)%p for j in range(3)]
+           assert dd[0]
+           guards[0]=guards[0]*dd[0]%p
+           ell={x:sf([(x-dd[1]*I(dd[0]))%p,(x*x-dd[2]*I(dd[0]))%p],I(W[a,x]*Pp[x])) for x in D}
+          else:
+           ell={x:sf([1,x],I(W[a,x]*prod(x-y for y in D if y!=x))) for x in D}
+          for U in permutations(S,4):
+           T=U[:3];C=[{x:J(H([0,*R]),x)*I(prod(x-z for z in R if z!=x))%p for x in R} for R in (T,U)]
+           assert all(C[0].values()) and all(C[1].values())
+           guards[1]=guards[1]*prod(C[0].values())*prod(C[1].values())%p
+           loc=U.index(a) if a in U else 4
+           if loc==4:
+            zz={x:ell[x] for x in U}
+            residual=[psum(sf(pp(ell[t] for t in R if t!=x),c[x]) for x in R) for R,c in zip((T,U),C)]
+            fac={x:pp(ell[t] for t in U if t!=x) for x in U}
+            degs=[2,3,4,4]
+           else:
+            R,c=(T,C[0]) if loc<3 else (U,C[1])
+            Q=psum(sf(pp(ell[t] for t in R if t not in (a,x)),c[x]) for x in R if x!=a)
+            rho=sf(pp(ell[t] for t in R if t!=a),-c[a])
+            zz={x:rho if x==a else mul(Q,ell[x]) for x in U}
+            fac={x:(mul(Q,pp(ell[j] for j in U if j not in R)) if x==a else
+                    sf(pp(ell[j] for j in U if j not in (a,x)),-c[a])) for x in U}
+            if loc<3:
+             residual=[psum(sf(fac[x],C[1][x]) for x in U)]
+             degs=[2,4,4]
+            else:
+             residual=[psum(sf(pp(ell[t] for t in T if t!=x),C[0][x]) for x in T)]
+             degs=[2,5,5]
+           jM={(x,z):J(L([0,*U],z),x) for x in U for z in U}
+           for k in (0,1):
+            jv={x:psum(sf(zz[z],jM[x,z]*pow(z,k,p)) for z in U) for x in U}
+            residual.append(psum(sf(mul(fac[x],jv[x]),I(prod(x-t for t in U if t!=x))) for x in U))
+           residual=[trim(F) for F in residual]
+           G=[]
+           for F in residual:G=gcd(G,F)
+           leader=next((F[-1] for F,d in zip(residual,degs) if len(F)==d+1),0)
+           assert len(G)==1 and leader,(typ,loc,a,U,G,leader)
+           counts[typ][loc]+=1
+           leads[typ][loc]=leads[typ][loc]*leader%p
+
+        # Three affine numerator coefficients: normalize first read and use the first-three hull.
+        count3=0;lead3=gb=1
+        for a in S:
+         for R in permutations(S,4):
+          U=R[:3];x,y,z,w=R
+          c={x:J(H([0,*U]),x)*I(prod(x-t for t in U if t!=x))%p for x in U}
+          assert all(c.values())
+          P=[c[y],c[x]]
+          Z={x:P,y:[0,*P],z:[0,-c[z]%p]}
+          Z[w]=psum(sf(Z[i],E(L(U,i),w)*W[a,i]*Pp[i]*I(W[a,w]*Pp[w])) for i in U)
+          JH={x:J(H([0,*R]),x) for x in R}
+          jM={(i,j):J(L([0,*R],j),i) for i in R for j in R}
+          forms=[JH]+[{i:psum(sf(Z[j],jM[i,j]*j**k) for j in R) for i in R} for k in (0,1)]
+          Eqs=[]
+          base=[0,*P]
+          for f in forms:
+           e=psum(sf(mul(f[i] if isinstance(f[i],list) else [f[i]],pp(Z[j] for j in R if j!=i)),I(prod(i-j for j in R if j!=i))) for i in R)
+           q,en=qr(e,base)
+           assert not en
+           Eqs.append(q)
+          G=[]
+          for F in Eqs:G=gcd(G,F)
+          lead=next((F[-1] for F,d in zip(Eqs,[3,5,5]) if len(F)==d+1),0)
+          lead3=lead3*lead%p
+          gb=gb*prod(c.values())*prod(JH.values())%p
+          count3+=1
+          assert len(G)==1 and lead,(a,R,G,lead)
+
+        assert counts==[[360,360,360,360,720]]*2 and count3==2160
+        return core,guards,counts,leads,count3,gb,lead3
+
+    expected={
+        1237: ([1197,197],[[330,330,330,237,504],[69,69,69,499,364]],388,431),
+        100279: ([69288,70341],[[43212,43212,43212,8894,83384],[82858,82858,82858,59573,68519]],23159,72718),
+    }
+    for p,S in ((1237,[184,435,507,731,803,1054]),(100279,[26138,39768,49844,50436,60512,74142])):
+        core,guards,counts,leads,n,gb,lead=check_silent_two_active(p,S)
+        assert (guards,leads,gb,lead)==expected[p]
+        print("silent old a, two active, passive hulls:",p,core,guards,counts,leads,n,gb,lead)

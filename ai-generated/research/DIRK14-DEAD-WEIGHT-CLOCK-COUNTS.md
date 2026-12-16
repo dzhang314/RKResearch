@@ -12097,7 +12097,7 @@ All are on the usual monic split-place lift of §13.
 The genuinely three-contrast \(\delta\ne0\) case, all \(M=0\)
 cases, and any other unlisted branch remain open here.
 
-### 18.13. The reflected fifth and an ignored old \(a\)-tap
+### 18.13. The reflected fifth and a free fourth cube
 
 **Live-origin rank saturation.** In the six-proper mask of §18,
 \(f_5^-=4\) forces at most five forward cubic labels, just as
@@ -12119,98 +12119,123 @@ fifth requires a globally silent proper singleton at a root of
 \(M\), other than \(a,t,u\). When \(M(a)=0\) this is impossible.
 This does not exclude a rank-three reflected fifth.
 
-**The ignored-old-\(a\) separator.** Retain the genuine
-three-contrast \(t^2u^2\) case of §18.12, with active old \(a\),
-both other pairs unequal, and \(\kappa M\ne0\). Suppose the
-old raw \(a\)-tap of \(\beta\) vanishes, and the first three
-distinct proper clocks avoid \(t,u\). We show the actual early
-square reads must belong to \(d\mathcal P_3(C)\).
-In particular a pair of two nonzero unequal cubes is impossible
-under these guards. The actual diagonal is \(\delta=\omega_a\ne0\)
-and \(M=\eta(X-a)\), \(\eta\ne0\). Put \(B=S\setminus\{a,t,u\}\),
-\(D=S\setminus\{a\}\), \(T=d_{\rm old\,a}/\eta\), and
-\(h_a=T,\ h_x=(x-a)/[\omega_xP'(x)]\) on \(B\).
-
+**The true three-contrast prefix.** Keep the physical-ten
+\(t^2u^2\) inventory of §18.12, with active old \(a\), unequal
+cubes in each of the two other pairs, and \(\kappa M\ne0\).
 The actual \(E_5^+\) crop is
-\(\mathcal P_5(C)\mathbf1+d\mathcal P_2(C)\): its nine columns
-are independent by the three actual contrasts, and its
-annihilator contains the nonzero \(\mathfrak w\).
-Subtracting a genuine cubic multiple from a fifth prefix
-therefore leaves a scalar read \(p\in\mathcal P_5\), with
-\(p(0)=p(a)=0\). If nonzero, its true sixth advances give
-\(p,Xp,Jp\) as scalar reads. Their space has rank at most two:
-\(d\mathcal P_3\) has rank four and its scalar part has rank
-at most one by the three contrasts. Thus
-\(Jp=(\alpha+\gamma X)p\) as polynomials (degrees at most six
-on seven clocks). The first nonzero power at zero forces
-\(\alpha=0\); comparison of coefficients makes \(p\) a
-monomial, impossible at \(a\ne0\). Hence the fifth crop is
-\(d\mathcal P_2\), and the fourth crop is \(d\mathcal P_1\)
-by its actual clock advance.
+\(\mathcal P_5(C)\mathbf1+d\mathcal P_2(C)\): these nine columns
+are independent by the three physical contrasts and lie in the
+nonzero \(\mathfrak w\)-kernel. Subtracting a genuine cubic
+multiple from a fifth prefix therefore leaves scalar reads
+\(p\in\mathcal P_5\), with \(p(0)=p(a)=0\). If nonzero, its true
+sixth advances give \(p,Xp,Jp\) as scalar reads. Their space has
+rank at most two: \(d\mathcal P_3\) has rank four and its scalar
+part has rank at most one by the three contrasts.
+Thus \(Jp=(\alpha+\gamma X)p\) as polynomials of degree at most
+six on seven clocks. The first nonzero power at zero forces
+\(\alpha=0\); comparison of coefficients makes \(p\) a monomial,
+impossible at \(a\ne0\). The fifth crop is \(d\mathcal P_2\);
+by actual clock advance its fourth crop is \(d\mathcal P_1\).
 
-Put \(q=(X-t)(X-u)\), and fit \(p_j\in\mathcal P_6\), \(j=0,1\),
-to \(C^j q(C)d/\eta\) **strictly** before ten. Its values are
-\(x^jq(x)h_x\) at \(a,B\), and zero at \(0,t,u\). Then
-\(V_j=p_j(C)\mathbf1-C^jq(C)d/\eta\) has current read
-\(p_j(a)\), not zero, and \(Jp_j(a)=\delta p_j(a)\) by the true
-\(\beta\)-tests. The actual seventh
-\(AV_j-(Jp_j)(C)\mathbf1+\delta C^jq(C)d/\eta\) reads
-\((\delta-J)p_j\) through ten, including the corrected current
-read. The genuine sixth \((C-a)q(C)d/\eta\) reads
-\(f=(X-a)p_0\); its clock advance reads \(Xf\).
+**One actual fourth comparison.** In all applications below the
+first three proper clocks \(r,s,w\) avoid \(t,u\), hence are
+physical rows two to four, and are active: a fifth-clean site
+among these rows would have a zero marked input but a nonzero
+proper primitive of the length-at-most-four hull through it.
+Write their actual cubes as \(\eta h_z\), and \(c=d_r=r^3/6\),
+so \(\eta=c/h_r\). The next proper row \(x\) is physical five,
+at a new label. Use \(H_*=d_x/\eta\) for its actual cube.
 
-On \(D\) let \(\ell\) be the signed maximal-minor row of
-\([f,Xf,(\delta-J)p_0,(\delta-J)p_1]\). At most four seventh
-directions can read only functions of the clock, by the three
-contrasts; thus \(\ell\) kills all these scalar reads (or is
-zero if the bank has deficient rank). Interpolate the three
-physical paired cube sums at \(a,t,u\) by \(Q_2\). The true
-rooted sixth \(s=d^2-dQ_2(C)\) is scalar through ten, zero at
-\(0,a\). Its true clock advance and compensated primitive give
-\(Xs,J\widehat s\), with \(\widehat s\) its degree-six scalar
-fit. The four rows \(\omega^T,\ell,\ell X,\ell J\) therefore
-kill the reads of both \(s\) and \(f\); \(J\) here integrates
-the scalar fit anchored at \(0,a\). Unless the early square
-belongs to \(d\mathcal P_3\), these two vectors are independent.
-In that case any four-by-four minor of these rows vanishes.
-Use \(G(T)\) omitting one label of \(B\). It has degree at most
-three: \(f,Xf\) on \(D\) are independent of \(T\), and subtracting
-\(a\) times column three of the bank from column four makes
-the latter independent of \(T\) as well, since \(p_1-ap_0\)
-has \(T\)-independent interpolation values. Thus each
-\(\ell\)-entry is affine in \(T\). All omitted-\(B\) minors are
-necessary, so the split check may take its first \(B\)-residue.
+Use the true leading moment solves of §18.5. With
+\(m_z(j)=z^{j+1}/(j+1)\), scale the second row's positive-clock
+taps by \(h_r\), and the third row's by \(h_rh_s\). Their right
+sides are, respectively,
+\[
+ \bigl(h_rm_s(1),h_rm_s(2)+ch_s\bigr),\qquad
+ \bigl(h_rh_sm_w(1),h_rh_sm_w(2)+ch_sh_w,
+                    h_rh_sm_w(3)+c E_w^*h_w\bigr).
+\]
+Here \(E_z^*,Z_z^*\) interpolate the true affine
+\(\Delta X^3/d,Ad/d\) ratios with scales \(h_s,h_rh_s\).
+The actual leading \(Ad\) comparison gives \(R_0=0\):
+if the third scaled taps are \(U_z\), then
+\(R_0=\sum_z U_z h_z-Z_w^*h_w\). This is homogeneous cubic
+in the three cube numerators. If just one numerator is a
+parameter, the second taps and the third taps are affine
+in it, the scaled \(Z_w^*\) at most quadratic, and \(R_0\)
+is at most quadratic.
 
-The first three distinct proper clocks \(r,s_0,w\) avoiding
-\(t,u\) are the actual physical rows two, three, four, since
-only \(t,u\) can repeat before ten. Their cubes \(\eta h_x\)
-are nonzero and \(\eta=(r^3/6)/h_r\). As in the true leading
-moment solves of §18.5, compute the second row's taps
-multiplied by \(h_r\) from moments one and two. This gives
-the actual ratios \(\Delta X^3/d,Ad/d\), scaled respectively
-by \(h_{s_0},h_rh_{s_0}\). Interpolate them affinely from
-\(r,s_0\) (values \(3r/2,r/2\) at \(r\) before scaling).
-The third row's moments one, two and three, multiplied by
-\(h_rh_{s_0}\), then give its actual taps, including diagonal.
-The residual \(R(T)\) of its \(Ad\)-read is at most quadratic:
-only one of \(h_r,h_{s_0},h_w\) can be \(T\); the second taps
-are affine, the scaled \(\Delta X^3/d\) is affine, the scaled
-\(Ad/d\) is at most quadratic, and the third taps are affine
-whether \(T\) enters early or only in the third cube. The
-cleared \(Ad\) equation sums those last taps times the \(h_x\)
-and subtracts the scaled ratio times \(h_w\). These clearings
-use the actual nonzero leading cubes.
+For the true fourth solve, interpolate the quadratic
+\(\Delta X^4/d,ACd/d\) ratios from the same leading rows,
+scaled by \(h_sh_w,h_rh_sh_w\) as in §18.5. Call these
+\(F_x^*,Y_x^*\). The fourth taps \(K_z\), scaled by
+\(h_rh_sh_w\), solve the actual four positive moments with
+right sides
+\[
+ h_rh_sh_w m_x(1),\quad h_rh_sh_w m_x(2)+ch_sh_wH_*,\quad
+ h_rh_sh_w m_x(3)+cE_x^*h_wH_*,\quad
+ h_rh_sh_w m_x(4)+cF_x^*H_* .
+\]
+The true \(Ad,ACd\) equations are
+\[
+ R_1=\sum_zK_z h_z-Z_x^*h_wH_*=0,\qquad
+ R_2=\sum_z zK_z h_z-Y_x^*H_*=0,\qquad h_x=H_* .
+\]
+All current diagonals are included and \(H_*\) is not divided.
+Both equations are homogeneous degree four in the numerators.
+Only the current term contributes \(H_*^2\), so writing
+\(R_1=A_2H_*^2+A_1H_*+A_0,\ R_2-xR_1=L H_*+K\) gives the
+necessary residual
+\[
+                    A_2K^2-A_1LK+A_0L^2=0 .
+\]
+This is \(L^2 R_1\) with \(LH_*=-K\); if \(L=0\), the
+actual linear equation forces \(K=0\) instead. No division
+or removal of a singular case is involved.
 
-The [optional shared replay](dirk14-six-proper-current-repeat-replay.py)
-\(\texttt{--physical-ten-ignored-old-a}\) verifies no common
-root of \(G,R\). Cubic leading and constant products in the
-sixty geometry roles are \([1041,708]\), \([45693,71998]\)
-at 1237 and 100279. For the four groups of 360 real leading
-orders (position of \(a\), or absent), the Sylvester products
-are \([952,952,952,37]\), \([18873,18873,18873,13320]\);
-\(R\) is constant in the absent case. The split lift of §13
-uses the unit cubic leader, and no projective root or factor
-is discarded. Thus the independent early square cannot occur
-in this guarded case. The prefix-dependent square,
-\(M(a)\ne0\), and an off-current doubled label among the first
-three remain open here.
+**Three guarded applications.** Put \(B=S\setminus\{a,t,u\}\).
+
+* If \(M(a)\ne0\) and the first three proper clocks are exactly
+  \(B\), normalize \(M/M(a)=1+m(X-a)\). Those three actual cube
+  numerators are \([1+m(z-a)]/[\omega_zP'(z)]\). The fourth clock
+  can be \(a,t,u\), with \(H_*\) completely free. The true \(R_0\)
+  is cubic in \(m\); its degree-three leader is the nonzero
+  all-\(B\) constant profile from \(M=X-a\), checked directly.
+* If \(M(a)=0\) and the first three avoid \(t,u\), the active
+  old \(a\)-cube forces its raw \(\beta\)-tap zero and the
+  actual diagonal is \(\omega_a\). Put \(M=\eta(X-a)\),
+  \(h_a=d_{\rm old\,a}/\eta=T\) and
+  \(h_z=(z-a)/[\omega_zP'(z)]\) on \(B\). With \(a\) absent from
+  the first three the old constant \(R_0\) check already
+  contradicts them. Otherwise \(R_0\) is quadratic in \(T\).
+  The fourth may be the remaining singleton or \(t,u\), all
+  with free \(H_*\). There is no early square distinction.
+* If \(f_5^-=4\) and the first three avoid \(t,u\), the saturation
+  above gives a globally silent singleton \(y\in B\), and
+  \(M=\eta(X-y)\). Its actual zero cube excludes it from the
+  first three by the same marked fifth-clean test. Thus these
+  rows are \(a,B\setminus\{y\}\); \(h_a=T\) and
+  \(h_z=(z-y)/[\omega_zP'(z)]\) at the other two. The leading
+  \(R_0(T)\) is quadratic. At fourth clock \(y\) use the true
+  two equations with \(H_*=0\); at \(t,u\) use the free-cube
+  residual.
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-ten-fourth-cube}\) checks these three
+applications at the good split prime 100279. Respectively the
+three fourth-label counts are \([360,360,360]\),
+\([1080,1080,1080]\), and \([1080,1080,1080]\). The first
+two terminal gcd products are \([81278,66817,13735]\) and
+\([65870,94708,33141]\), with cubic/quadratic leader products
+\(75609,17281\). The rank-four consumer's terminal products,
+split also by the leading position of \(a\), are
+\((6868,6868,6868),(8201,8201,8201),(7092,7092,7092)\).
+The checked leaders give the monic split lifts of §13;
+all displayed gcds are units. These exclusions do not cover
+early \(t,u\), zero pools, or the general rank-three case with
+\(M(a)\ne0\) and \(a\) among the first three.
+
+The [earlier ignored-tap square-cofactor proof](https://github.com/dzhang314/RKResearch/blob/d6410cf/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#L11986)
+is pinned with its exact \(\texttt{--physical-ten-ignored-old-a}\)
+mode unchanged; the second application above supersedes its
+square-independence guard.

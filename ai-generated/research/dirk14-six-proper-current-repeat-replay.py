@@ -1186,3 +1186,151 @@ if '--physical-ten-ignored-old-a' in __import__('sys').argv[1:]:
                     products[2+group] = products[2+group]*unit % p
         assert counts == [60,360,360,360,360] and products == expected
         print("six-proper physical-ten ignored-old-a separator:", p, counts, products)
+
+
+# Shared physical-ten fourth comparison, preserving all earlier modes.
+if '--physical-ten-fourth-cube' in __import__('sys').argv[1:]:
+    from itertools import combinations, permutations
+    aux = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+    p = 100279
+    S = [26138,39768,49844,50436,60512,74142]
+    inv, _, ev, card, J, _, _, _ = aux['helpers'](p,S)
+    add,mul,scale,_ = aux['binary_ops'](p)
+
+    def trim(F):
+        F = [x % p for x in F]
+        while F and not F[-1]:
+            F.pop()
+        return F
+
+    def rem(F,G):
+        F,G = trim(F),trim(G)
+        c = inv(G[-1])
+        while len(F) >= len(G):
+            k = len(F)-len(G)
+            y = F[-1]*c % p
+            F = trim(F[:k]+[(x-y*z) % p for x,z in zip(F[k:],G)])
+        return F
+
+    def gcd(F,G):
+        F,G = trim(F),trim(G)
+        while G:
+            F,G = G,rem(F,G)
+        return F
+
+    interpolation = {n:[card(list(range(n)),x) for x in range(n)] for n in (3,4,5)}
+    def interp(values):
+        return [sum(v*b[j] for v,b in zip(values,interpolation[len(values)])) % p
+                for j in range(len(values))]
+    def moment(x,j):
+        return pow(x,j+1,p)*inv(j+1) % p
+
+    weights = {U:{x:[v*inv(x) % p for v in card(U,x)] for x in U}
+               for n in (2,3,4) for U in permutations(S,n)}
+    def row(U,A):
+        return {x:sum(v*z for v,z in zip(b,A)) % p for x,b in weights[U].items()}
+
+    def leading_four(r,s,w,xs,model,deg,zero_clock=None):
+        c = r**3*inv(6) % p
+        aff = {x:[ev(card([r,s],z),x) for z in (r,s)] for x in (w,*xs)}
+        quad = {x:[ev(card([r,s,w],z),x) for z in (r,s,w)] for x in xs}
+        def start(T):
+            h = model(T)
+            Hr,Hs,Hw = (h[x] for x in (r,s,w))
+            V = row((r,s),[Hr*moment(s,1),Hr*moment(s,2)+c*Hs])
+            Es = (sum(x**3*V[x] for x in V)-Hr*moment(s,3))*inv(c) % p
+            Fs = (sum(x**4*V[x] for x in V)-Hr*moment(s,4))*inv(c) % p
+            Zs = sum(V[x]*h[x] for x in V) % p
+            Ys = sum(x*V[x]*h[x] for x in V) % p
+            l,b = aff[w]
+            Ew = (l*Hs*3*r*inv(2)+b*Es) % p
+            Zw = (l*Hr*Hs*r*inv(2)+b*Zs) % p
+            U = row((r,s,w),[Hr*Hs*moment(w,1),Hr*Hs*moment(w,2)+c*Hs*Hw,
+                              Hr*Hs*moment(w,3)+c*Ew*Hw])
+            R0 = (sum(U[x]*h[x] for x in U)-Zw*Hw) % p
+            Fw = (sum(x**4*U[x] for x in U)-Hr*Hs*moment(w,4))*inv(c) % p
+            Yw = sum(x*U[x]*h[x] for x in U) % p
+            return h,Hr,Hs,Hw,Es,Fs,Zs,Ys,Fw,Yw,R0
+        bank = [start(T) for T in range(5)]
+        R0 = interp([z[-1] for z in bank[:deg+1]])
+        assert R0[-1] and ev(R0,4) == bank[4][-1]
+        results = []
+        for x in xs:
+            def end(T,H):
+                h,Hr,Hs,Hw,Es,Fs,Zs,Ys,Fw,Yw,_ = bank[T]
+                l,b = aff[x]
+                b0,b1,b2 = quad[x]
+                Ex = (l*Hs*3*r*inv(2)+b*Es) % p
+                Zx = (l*Hr*Hs*r*inv(2)+b*Zs) % p
+                Fx = (b0*Hs*Hw*9*r*r*inv(5)+b1*Fs*Hw+b2*Fw) % p
+                Yx = (b0*Hr*Hs*Hw*r*r*inv(2)+b1*Ys*Hw+b2*Yw) % p
+                pre = Hr*Hs*Hw % p
+                M = row((r,s,w,x),[pre*moment(x,1),pre*moment(x,2)+c*Hs*Hw*H,
+                                    pre*moment(x,3)+c*Ex*Hw*H,pre*moment(x,4)+c*Fx*H])
+                h = {**h,x:H}
+                return ((sum(M[z]*h[z] for z in M)-Zx*Hw*H) % p,
+                        (sum(z*M[z]*h[z] for z in M)-Yx*H) % p)
+            if x == zero_clock:
+                R1,R2 = map(interp,zip(*(end(T,0) for T in range(5))))
+                unit = gcd(gcd(R0,R1),R2)
+            else:
+                coeffs = []
+                for T in range(5):
+                    U,V = map(interp,zip(*(end(T,H) for H in range(3))))
+                    assert (V[2]-x*U[2]) % p == 0
+                    coeffs.append([*U,(V[0]-x*U[0]) % p,(V[1]-x*U[1]) % p])
+                A0,A1,A2,K,L = [rem(interp(z),R0) for z in zip(*coeffs)]
+                comparison = add(add(mul(A2,mul(K,K)),scale(mul(A1,mul(L,K)),-1)),
+                                 mul(A0,mul(L,L)))
+                unit = gcd(R0,comparison)
+            assert len(unit) == 1 and unit[0], (r,s,w,x,R0,unit)
+            results.append(unit[0])
+        return R0[-1],results
+
+    counts = [[0]*3 for _ in range(2)]
+    products = [[1]*3 for _ in range(2)]
+    leaders = [1,1]
+    rank_four_counts = [0]*3
+    rank_four_products = [[1]*3 for _ in range(3)]
+
+    def record(i,leader,results):
+        leaders[i] = leaders[i]*leader % p
+        for j,v in enumerate(results):
+            counts[i][j] += 1
+            products[i][j] = products[i][j]*v % p
+
+    for a in S:
+        D = [x for x in S if x != a]
+        omega = {x:J(card([0,*S],x),a) for x in S}
+        dp = {x:prod(x-y for y in S if x != y) % p for x in S}
+        assert all(omega.values()) and all(dp.values())
+        for t,u in combinations(D,2):
+            B = [x for x in D if x not in (t,u)]
+            sca = {x:inv(omega[x]*dp[x]) for x in B}
+            for r,s,w in permutations(B):
+                record(0,*leading_four(r,s,w,(a,t,u),
+                             lambda T:{x:(1+T*(x-a))*sca[x] % p for x in B},3))
+            h0 = {x:(x-a)*sca[x] % p for x in B}
+            for r,s,w in permutations([a,*B],3):
+                if a not in (r,s,w):
+                    continue
+                x, = set(B)-{r,s,w}
+                record(1,*leading_four(r,s,w,(x,t,u),lambda T:{**h0,a:T},2))
+            for y in B:
+                hy = {x:(x-y)*sca[x] % p for x in B}
+                for r,s,w in permutations([a]+[x for x in B if x != y]):
+                    _, units = leading_four(r,s,w,(y,t,u),lambda T:{**hy,a:T},2,zero_clock=y)
+                    k = (r,s,w).index(a)
+                    for j,v in enumerate(units):
+                        rank_four_counts[j] += 1
+                        rank_four_products[j][k] = rank_four_products[j][k]*v % p
+
+    assert counts == [[360]*3,[1080]*3]
+    assert products == [[81278,66817,13735],[65870,94708,33141]]
+    assert leaders == [75609,17281]
+    print("six-proper physical-ten free fourth, nonzero M(a):",p,counts[0],leaders[0],products[0])
+    print("six-proper physical-ten free fourth, ignored old a:",p,counts[1],leaders[1],products[1])
+
+    assert rank_four_counts == [1080]*3
+    assert rank_four_products == [[6868]*3,[8201]*3,[7092]*3]
+    print("six-proper physical-ten singleton-root rank-four:",p,rank_four_counts,rank_four_products)

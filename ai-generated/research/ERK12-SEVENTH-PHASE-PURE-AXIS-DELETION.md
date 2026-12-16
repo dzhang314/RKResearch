@@ -1651,3 +1651,195 @@ to the pole among five offpole active labels). Thus
 \(\dim L_6\ge7\), strengthening the earlier conditional
 active-label restriction. No free numerical indicators
 or forward comparison at grade seven enter this argument.
+
+## Thirteen effective pools: physical 17 must live
+
+Keep the actual tight anchored-raw ledger and equality \(m=13\)
+of the Cauchy cap. We exclude **raw physical 17** for all
+living/raw placements at 11 and 12. This is only the stated
+late-localized rank-one phase.
+
+### Actual chronology and common paid densities
+
+The Cauchy equality gives \(g=10\), proper living pole pair
+15/16, \(\sigma\) supported on that pair, and six anchored raw
+\(h\)-labels disjoint from the seven effective nonanchored
+labels. For the true \(q\in F_3\subset U\), the paid product
+\(h\odot q\) belongs to \(W\), and its clock pools vanish by
+invariance of \(U\). If it equals \(hP_q+\lambda_q\sigma\),
+the thirteen effective \(h\)-pools kill the cubic \(P_q\).
+The living \(\sigma\)-support kills \(\lambda_q\), since
+\(q\) is wholly raw. Thus \(h\) kills the invariant
+four-core hull pointwise. Its four axes are precisely the
+four \(h\)-silent anchored raws; the six active anchored
+raw labels need one physical site each. The actual
+[original early calibration](#weighted-cutoff-calibration-and-literal-fork)
+gives the four pivots \(2,3,4,6\), since the chronological
+late deletion preserves the six effective head pools.
+Outside these four pivots and 15/16, every nonterminal
+site is \(h\)-active at a distinct label. Hence \(j_6=12\), the already-paid
+cutoff gives \(U_{A,12}\ne0\), and the original weighted
+calibration has \(V_{13}V_{14}\ne0,\ A_{14,13}=0\).
+
+Use reflected \(x=y_{12},z=y_{11},v=y_{13},w_*=y_{14},
+u=y_{17},t=y_{18}\), and \(a=y_{15}=y_{16}\).
+With 17 raw its actual \(V\)-read gives \(\mu=0\) in
+\(V=(Y-a)[\beta(Y-a/2)+\mu h]\). Hence \(t=a/2\) by
+the living 18 read, and 13,14 live by their nonzero
+\(V\)-reads. Terminal is sole living unit: otherwise
+the Cauchy pencil has \(P(1)=0\), hence \(\lambda=0\),
+\(b_0=1/42\), and all proper living clocks are Lobatto;
+\(t=a/2\) between proper reflected Lobatto roots is
+then impossible modulo five, where both reduce to 3.
+The six proper living numerical labels therefore consist
+of \(a,t,v,w_*\) and exactly two labels at or before 12.
+
+Make the same pivot-cleared calibrated \(r_0\in E_5\)
+as in the [original ingress](#actual-injections-repeat-and-commutator),
+zero through 10, with nonzero model \(P_5(y)=(1-y)R(y)\),
+\(R\in P_4\). The early retained slots are distinct and
+seeded; the true commuting identity clears \(F-\omega\)
+through the fourth, and subtracting \(X\) times the
+four-label hull clears the fifth. The actual five
+supported densities through 11 force any \(E_5\) vector
+zero there to be pure \(F_5\); the four pivots and
+nonzero calibrated head at 5 then detect it. Thus
+\(r_{0,11}\ne0\). The true \(F_7\) injection uses
+\(U_A,V,VY\) through 14, then \(bP_3,hP_1\) to
+separate the late labels and the physical \(b,h\)
+pole pair. Consequently \(Dr_0=0\), and its 12 read
+\((z-x)A_{12,11}r_{0,11}\) now gives \(A_{12,11}=0\)
+since the labels are distinct. In particular \(U_AA\)
+and \(U_A Y A\) are supported through 10. This is an
+original pure suffix test, not a grade-seven comparison.
+
+Put \(L=y(y-a)^2/4,\ M=\mathcal J L,\ Q_0=M/y\),
+\(B_*=(y-v)(y-w_*)\); \(\mathcal J f=y^{-1}\int_0^y s f(s)\,ds\).
+The genuine \(K_6=VYD\) satisfies
+\(K_{6,i}=B_*(y_i)U_{A,i}\) at both \(i=11,12\):
+\(VYA=U_A Y-U_AA\), only the later 13,14 taps contribute
+(\(A_{12,11}=0\)), and the weighted first and second
+powers on those two clocks give the displayed quadratic.
+All reads above 12 in this difference are zero by
+the weighted cutoff. Thus the actual rows \(U_AA,(U_AA)Y,U_A Y A,\)
+\(U_A(Y-x)(Y-z),U_AB_*(Y)-K_6\) are supported through 10.
+Their true densities are
+\[
+ M,\quad yM,\quad\mathcal J(yL),\quad(y-x)(y-z)L,\quad B_*L .
+\]
+Their \(y,\ldots,y^5\) determinant is
+\(-a^6[T(a-q)+p(U_*-a)]/5529600\), where
+\(p=xz,\ q=x+z,\ T=vw_*,\ U_*=v+w_*\).
+Nonzero determinant would detect the nonzero anchored
+model by the positive \(y^2(1-y)\) Gram test. Hence
+\[
+                     T(a-q)+p(U_*-a)=0.                 \tag{6}
+\]
+Also \(p\ne0\): if \(p=0\), \(q=a\) since \(T\ne0\),
+against distinctness and the offpole inventory.
+
+The [same actual common-tap calculation](#a-placement-independent-original-tap)
+gives \(VB_*=U_A Q\) at **both** \(x,z\), because
+\(U_AA\) is zero there and \(x,z\ne0,a\).
+Here \(Q=4[(y-a/2)B_*-\chi Q_0]/[y(y-a)]\),
+\(\chi=60B_*(a)/a^2\), with the same nonzero
+\(R_1(a),Q_0(a),(a-u)(a-t)B_*(a)\) guards.
+The pole at \(a\) cancels and the residue at zero is
+\(2T\). For the affine interpolant \(\ell\) of \(Q\)
+at \(x,z\), \(Q-\ell=2T(y-x)(y-z)/(yp)\). Thus the
+actual row \(VB_*-U_A\ell\) is supported through 10
+and has density
+\[
+ \mathcal R_*=\frac{T}{2p}(y^2-qy+p)(y-a)^2+\chi(y-a)Q_0.
+\]
+The five rows with densities \(M,yM,\mathcal J(yL),
+(y^2-qy+p)L,\mathcal R_*\) annihilate \(P_5\) in the paid
+\(\beta\)-pairing. Their determinant on \(R\in P_4\)
+with weight \(y(1-y)\), using (6), is a nonzero rational
+constant times \(a^4 T J_2(a,p,q)/p\), with explicit
+\(J_2\) in the [exact replay](erk12-thirteen-pool-raw17.py).
+Hence \(J_2=0\), **before** any assumption about
+which of 11,12 lives.
+
+### One quartic, three exact uses
+
+The actual Cauchy pure-trace polynomial has the six
+distinct proper living labels as roots. If its \(L_6\)
+component is nonzero, reflection gives the same
+affine \(L_6+\ell D_5\) frame; \(D_5(a)D_5(t)\ne0\)
+by coprimality. Interpolation at \(a,t=a/2\) gives the
+[original quartic](#exact-elimination-when-stage-17-is-raw)
+\(K\) on the other four proper labels, with leading
+coefficient nonzero by the six simple full roots.
+When the \(L_6\) coefficient vanishes (so \(b_0=1/42\)),
+the proper hull is the five \(D_5\)-roots plus one extra.
+Ordinary quadrature of its degree-seven indicator
+forces that extra pool zero by comparison with Lobatto.
+Only the doubled proper label \(a\) could cancel, so
+\(D_5(t)=0\) and \(K=D_5/(y-t)\) at the alleged solution
+(the symbolic monic quotient is used).
+
+* **Both 11/12 living.** Now \(K\) has roots \(x,z,v,w_*\).
+  Under the transform \(Z=a/y-1\), equation (6) says
+  the two pair products agree. For the coefficients
+  \(C_i\) of \((Z+1)^4 K(a/(Z+1))\), this gives
+  \(C_4 C_1^2-C_3^2 C_0=0\), with \(C_4=K(0)\ne0\).
+  In the affine frame strip only \(a^3(a-1)^3\).
+  The remaining degree-24 polynomial has gcd one with
+  \(a k_4 C_3\); hence the common pair product is \(C_1/C_3\).
+  Setting \(d=(1-C_1/C_3)/a\) gives \(q=a+dp,\ U_*=a+dT\).
+  Vieta now fixes \(pT=k_0/k_4\) and
+  \(p+T=(-k_1/k_4-2d k_0/k_4)/a\). Eliminate \(p\)
+  from that monic quadratic and \(J_2(a,p,a+dp)\):
+  the degree-80 norm is coprime to the degree-24
+  polynomial. In the zero-Legendre frame the transformed
+  degree-12 condition has gcd \(a-1\) with \(D_5(a/2)\),
+  also forbidden.
+
+* **Both 11/12 raw.** The affine \(R_1\) has simple root
+  \(u\), and \(R_3\not\equiv0\) by the living 18 read.
+  True \(U_AA=0\) at raw \(u,x,z\) gives those three
+  roots of \(R_3\). Thus \(R_3/R_1\) is proportional
+  to \(P_x=y^2-qy+p\). Matching the three actual zero
+  reads at \(v,w_*,t\) gives
+  \((y-a)P_x-\lambda Q_0=k(y-t)B_*\).
+  At zero \(k=2p/T\); at \(a\), (6) gives
+  \(\lambda=-aP_x(a)/Q_0(a)\).
+  Since \(Q_0(a/2)=2Q_0(a)\), its \(t\)-read and leading
+  coefficient give \(q=(15a^2+12p)/(14a)\),
+  \(p=2a^2T/(7a^2-3T)\) and \(U_*=5a/4+3T/(4a)\).
+  The middle denominator is nonzero because
+  \(2a^2T\ne0\). Substitute in \(J_2\) and use the
+  two remainders of \(K\) by \(y^2-U_*y+T\).
+  The \(T\)-resultants have exact degrees \(52,55\)
+  or \(41,39\) in the two Legendre alternatives,
+  both with gcd \(a^{18}\).
+
+* **Mixed.** Let \(F=f/a,R_*=r/a\) for the living and raw
+  11/12 labels, and \(S=U_*/a,W=T/a^2\).
+  The same \(R_3/R_1\) has the actual root \(r\); its
+  three values at \(v,w_*,t\) and its numerator at \(a\)
+  give \(Q_0(r)B_*(a)(a-t)=Q_0(a)B_*(r)(r-t)\).
+  Insert (6) and cancel \(R_*-1\ne0\). With
+  \(D=(F-1)(6R_*^2-15R_*+10)+2R_*-1\), this is
+  \(DW=FR_*(2R_*-1)\), \(DS=D+(F+R_*-1)(2R_*-1)\).
+  The product on the right is nonzero since both reflected
+  labels are nonzero and \(r\ne t\). Thus \(D\ne0\).
+  The monic quotient of normalized \(K(aX)\) by \(X-F\)
+  contains the pair, so divide its cubic by
+  \(DX^2-DS X+DW\). Eliminate \(R_*\) from its two
+  pseudo-remainders and \(J_2(a,a^2FR_*,a(F+R_*))/a^4\),
+  then \(F\) against the actual \(K(aF)\).
+  Strip only the nonzero guards \(a,a-1,F,F-1,2F-1\).
+  The two final norms have degrees \(152,168\) with
+  gcd \(a^{16}\) in the zero-Legendre frame, or \(304,316\)
+  with gcd \(a^{16}\operatorname{prim}(\operatorname{lc}K)^6\)
+  in the affine frame; the actual leading coefficient is
+  nonzero as above.
+
+Every projection is a formal resultant, retaining actual
+finite common roots even at specialized degree drops.
+The [shared exact replay](erk12-thirteen-pool-raw17.py)
+checks the two genuine density determinants and all
+three placements. This leaves only **living 17** in
+the thirteen-effective-pool tight-ledger phase.

@@ -1908,6 +1908,92 @@ It adds one old-parameter projection, with the original shared
 moment and row machinery, and leaves both earlier \(T=a\) modes
 and the historical zero-response script unchanged.
 
+### The other third clock for a sole mask at 1
+
+Keep the preceding regular affine fixed-head physical hypotheses and
+\(T=1\), with exactly the terminal masked. The starts \(y,z\) and
+the penultimate \(w\) are non-old, the old defects and \(\gamma\)
+are nonzero, and \(a=5/3\) is separate. If the actual third clock
+is \(b=2a-1\), the fourth is \(a\) and this role is impossible
+as well. Thus both possible third clocks are ruled out for
+this terminal and penultimate type. There is no assumption on
+\(V_z\) or on the second strict coefficient, and no other mask
+or unrestricted stage bound is decided.
+
+Use the same quartic \(F\), support graph, and paid quintic
+\(B_i\overline W-A_i\overline D\), now with \(i=b\).
+As in the preceding proof \(R_T=R_1\) is fixed in \(a\).
+The additional factor \(E_b\) of the scaled quintic has a direct
+interpretation. Modulo \(E_b\), the common interpolation numerator
+for a model \(P\) retains only \(-D P(b)Q_b\). Since \(K_n(b)=0\)
+in this quotient, the normalized correction numerator \(B_n(P)\)
+also depends on \(P\) only through the scalar \(P(b)\).
+
+In more detail, write \(p_n=4E_b p_X\) and
+\(s_0=D H_0(a-1)^2S_2\). The shared scaled \(p_X\) identity gives
+\(s_0 p_n=B_n(J(XK_n))\) modulo \(E_b\). Also
+\(((J-I)K_n)(b)=-E_bG_b/3\) by \(C_n(b)=-DG_b\), so
+modulo \(E_b\) the two differences in the third receipt are
+\(((J-I)(XK_n))(b)=(J(XK_n))(b)\) and
+\(((J-I)^2K_n)(b)=-(J(XK_n))(b)\).
+The two scaled receipt entries therefore cancel separately:
+their terms using \(B_n(P)J(XK_n)(b)\) and
+\(P(b)B_n(J(XK_n))\) agree. This is only a polynomial specialization
+used to divide out a guarded factor; it does not import a theorem
+from the separate zero-old-defect chart.
+
+The replay checks the full common factor
+\((a-1)^2D^2S_2^2 E_b\) exactly in the quintic coefficients.
+The \(a\)-degree bound consequently becomes \(24\) for the
+quintic while remaining \(18\) for the unchanged quartic. The
+padded Sylvester determinant has degree at most \(5\cdot18+
+4\cdot24=186\), with separated degree-\(186\) coefficient.
+Use the same first-clock centers and the same quartic coefficient
+valuations as in the preceding proof. The quintic valuations
+and the resulting determinant valuations are as follows.
+
+| Factor | Quintic coefficient valuations, in ascending first-clock powers | Resultant valuation at least |
+| --- | --- | ---: |
+| \(a-1\) | \(9,9,9,9,12,15\) | 18 |
+| \(a-2\) | \(7,6,6,6,8,10\) | 14 |
+| \(a-3\) | \(3,3,3,3,4,5\) | 6 |
+| \(G_a\) | \(1,1,2,3,4,5\) | 2 |
+| \(G_b\) | \(2,2,2,3,4,5\) | 4 |
+
+These are coefficientwise exact divisibilities in the rational
+polynomial ring of the formal moments and terminal-model basis.
+The same minimum-transversal argument, less \(20h\) at each
+recentered factor, now leaves a degree-\(126\) projection.
+The two specializations are still precisely the real roots of
+\(G_a\) and \(G_b\) after the old guards. Restore them separately
+and divide \(F\) by \((y-\ell)^2\) only in the actual \(C(\ell)=0\)
+family. The ordinary projection cover always lifts the undivided
+quartic, even if a numerical old box touches a special enclosure.
+The replay also separates the other \(C\)-factor on every restored
+box.
+
+The same deep certified sealed head and forward/reverse directed
+quotient intersection enclose the exact projection. The complete covers have 53 ordinary old-parameter boxes plus the
+five \(C(a)=0\) and three \(C(b)=0\) fibres. No ordinary box
+overlaps either exact \(C\)-root family, and each restored
+specialization supplies two first-clock boxes. In total there
+are 217 first-clock boxes. The quintic separates on 160 by
+more than \(2^{-26}\). The support graph determines the second
+clock on 50 of the remaining boxes, and the actual affine
+first-model/third-row comparison determines it on seven, always
+using a separated divisor. Each of those 57 ordered lifts
+fails a genuine early cardinal row or paid third-row comparison
+by more than \(2^4\). No pole, degree or graph box is left.
+
+Together with the two known \(T=a\) roles, the only remaining old
+terminal under these exact regular affine sole-mask, two-new-starts
+and non-old-penultimate hypotheses is \(T=b\).
+
+Run the shared companion
+\(\texttt{sdirk16-affine-mask-side-role-replay.py --terminal-one-third-b}\).
+The other three role modes and the historical zero-response
+replay remain unchanged.
+
 ## Affine sole terminal mask with zero third old defect
 
 **Result.** Retain the real ordinary order-ten fixed-head causal physical

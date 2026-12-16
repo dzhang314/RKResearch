@@ -104,7 +104,7 @@ def symbolic(i_old,t_old=1):
     Fs,sg=sat([F],4)
     Gs,sh=sat(ps,5)
     assert sg==[0,0,0,0,0,0,0] and sh==[2,0,0,0,2,2,int(i_old==2)]
-    fdeg,gdeg=(14,20+(i_old==2)) if t_old else (18,27)
+    fdeg,gdeg=(14,20+(i_old==2)) if t_old else (18,27-3*(i_old==2))
     assert all(p.degree(a)==fdeg for p in Fs[0])
     assert all(p.degree(a)==gdeg for g in Gs for p in g)
     return Fs[0],Gs
@@ -142,11 +142,14 @@ def prove_saturation(F,G,i_old,t_old=1):
     if i_old==2:gs.append((Gb,2*a-1,R.one,1,low,unit,4))
     if not t_old:
         Ga=u**5-14*u**4+60*u**3-90*u*u+45*u-6
+
+        weak=[1,1,2,3,4,5]
+        p2=[7,6,6,6,8,10] if i_old==2 else [8,7,6,6,8,10]
         gs=gs[:1]+[
-          (u-2,-cn0,cn1,2,[6,5,4,6,8],[8,7,6,6,8,10],16),
+          (u-2,-cn0,cn1,2,[6,5,4,6,8],p2,14 if i_old==2 else 16),
           (u-3,-cn0,cn1,1,low,[3,3,3,3,4,5],6),
-          (Ga,a,R.one,1,low,unit,4),
-          (Gb,2*a-1,R.one,1,low,[1,1,2,3,4,5],2)]
+          (Ga,a,R.one,1,low,weak if i_old==2 else unit,2 if i_old==2 else 4),
+          (Gb,2*a-1,R.one,1,low,unit if i_old==2 else weak,4 if i_old==2 else 2)]
     assert all(cn1.evaluate(a,j)!=0 for j in (1,2,3))
     for g,mid,den,h,fv,pv,expected in gs:
         for arr,bounds in [(F,fv)]+[(P,pv)for P in G]:
@@ -184,7 +187,7 @@ def audit(u,linked_data,i_old,t_old=1):
 
     rr=[list(j)for j in zip(u["R0"],u["R1"],u["R2"])] if t_old else [[v]for v in u["RT"](one)]
     P=[add(*(mul(r,enc(g[j]))for r,g in zip(rr,G)))for j in range(6)]
-    fdeg,pdeg=(14,22+(i_old==2)) if t_old else (18,27)
+    fdeg,pdeg=(14,22+(i_old==2)) if t_old else (18,27-3*(i_old==2))
     assert list(map(len,F))==[fdeg+1]*5 and list(map(len,P))==[pdeg+1]*6
     ap=u["ap"]
     res=ap["polynomial_det"](ap["sylvester"](F,P))
@@ -203,12 +206,18 @@ def audit(u,linked_data,i_old,t_old=1):
                 ends=[(max(x.lo,y.lo),min(x.hi,y.hi))for x,y in zip(forward,reverse)]
                 assert all(l<=r for l,r in ends)
                 res=[Ball(l,r)for l,r in ends]
-    assert len(res)==(111-2*(i_old==2) if t_old else 133)
+    assert len(res)==(111-2*(i_old==2) if t_old else 133-6*(i_old==2))
     sep(res[-1])
     aa=cover(res,75 if t_old else 90)
     cc=[cover(g,95)for g,_ in factors[3:]]
-    count_old,special_count={(1,0):(61,[2]),(1,2):(60,[2,3]),(0,1):(61,[5,3])}[t_old,i_old]
-    assert len(aa)==count_old and list(map(len,cc))==special_count
+    new_role=(t_old,i_old)==(0,2)
+    if new_role:
+        assert list(map(len,cc))==[5,3]
+        print("Terminal 1 / third b old-parameter covers:",len(aa), *map(len,cc),flush=True)
+    else:
+        count_old,special_count={(1,0):(61,[2]),(1,2):(60,[2,3]),(0,1):(61,[5,3])}[t_old,i_old]
+        assert len(aa)==count_old and list(map(len,cc))==special_count
+    c_overlaps=0
     bad=[]; nums=[0,0,0,0]
     poly_margins,graph_margins=[],[]
     graphs=[0,0]
@@ -218,6 +227,13 @@ def audit(u,linked_data,i_old,t_old=1):
     for r0,proj,which in [(box,res,-1)for box in aa]+special:
         a=tighten(proj,r0)
         if a is None:a=r0
+        if new_role:
+            c_values=[peval(g,a)for g,_ in factors[3:]]
+            if which<0:
+                # An ordinary box always lifts the undivided quartic.
+                c_overlaps+=any(v.contains0() for v in c_values)
+            else:
+                sep(c_values[1-which])
         guards=(a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,a*a-4*a+2,4*a**3-24*a*a+39*a-17)
         if any(g.contains0()for g in guards):
             bad.append(("old guard",ff(a), (a.hi-a.lo)/Ball.unit)); continue
@@ -302,6 +318,15 @@ def audit(u,linked_data,i_old,t_old=1):
                 graph_margins.append(mg)
                 continue
             bad.append(("unseparated",ff(a),ff(y),ff(z),[ff(c)for c in cuts],(a.hi-a.lo)/Ball.unit))
+    if new_role:
+        assert not bad and nums[0]==nums[1]+nums[2] and nums[2]==nums[3] and special_y==[10,6],(nums,graphs,special_y,bad)
+        print("Affine sole mask T=1 / third b / non-old penultimate:",len(aa),"+5+3 old boxes;",
+              nums[0],"y lifts;",nums[1],"polynomial cuts and",nums[3],"graph cuts.")
+        print("Support and first-row graphs used:",graphs,"; first-clock boxes by C(a), C(b) fibres:",special_y)
+        print("Ordinary boxes touching a C-root enclosure (lifted without deflation):",c_overlaps)
+        print("Strict dyadic lower exponents for polynomial and graph cuts:",
+              [min(m).bit_length()-Ball.bits-2 if m else None for m in (poly_margins,graph_margins)])
+        return
     expect={(1,0):([237,172,65,65],[56,9],[4]),
             (1,2):([242,176,66,66],[60,6],[4,6]),
             (0,1):([247,182,65,65],[58,7],[10,6])}[t_old,i_old]
@@ -322,14 +347,14 @@ def audit(u,linked_data,i_old,t_old=1):
 
 if __name__=="__main__":
     modes={(): ((0,1),), ("--third-b",): ((2,1),), ("--both",): ((0,1),(2,1)),
-           ("--terminal-one-third-a",): ((1,0),)}
+           ("--terminal-one-third-a",): ((1,0),), ("--terminal-one-third-b",): ((2,0),)}
     assert tuple(argv[1:]) in modes
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
     saved=Ball.bits,Ball.unit
     try:
 
-        deep=tuple(argv[1:])==("--terminal-one-third-a",)
+        deep=modes[tuple(argv[1:])][0][1]==0
         Ball.bits=2304 if deep else 896
         Ball.unit=1<<Ball.bits
         p=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))

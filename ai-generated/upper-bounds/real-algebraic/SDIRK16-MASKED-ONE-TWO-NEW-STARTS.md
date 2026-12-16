@@ -1642,6 +1642,100 @@ It shares the terminal-\(a\) mask and primitive rows, the sealed
 head, and the same factor, cover and lift procedure. The previous
 three opt-ins and the default and other modes are unchanged.
 
+### Regular sole mask at \(b\) with old penultimate \(1\)
+
+Keep the same regular real affine fixed-head sole-mask chart, now
+\(T=b,\ \tau=1,\ d=a\). The two starts are non-old, and the third
+is either \(a\) or the remaining non-old clock. Use the actual
+first model \(P=V_b(a)R_1-R_1(a)V_b\) and \(F=\widetilde B_P\),
+without an \(E_b\) division of this first polynomial.
+
+#### The terminal-\(b\) row and its fourth power of \(E_b\)
+
+Put \(e=E_b\). Since \(K_n(b)=-S_2e\), multiply the scalar row
+of (31) by \(e\). Its polynomial factor at the first clock is
+\[
+      \rho_b^*(X)\coloneqq \frac{3D f_n(X)-eC_n(X)}{X-b}.
+                                                              \tag{38}
+\]
+Indeed \(3S_2D f_n+C_nK_n=2H_0Q\) rewrites the numerator
+\(C_n K_n[X,b]-2H_0Q_T\) as \((-S_2)\rho_b^*(X)\).
+Use \(L=\rho_b^*(y)\Omega_T(z)+e C_n(y)N(y,z)\);
+this is \(6D^2\) times the actual scalar equation (6).
+The compatibility is still \((8H_0e/D)\det(r_X,r_{R_T})\),
+now with the actual \(R_T=R_b\). Its exact monomial coefficient
+division by \(e\) precedes inserting this terminal model, just as
+in (31). No interchange of old labels or physical rows is used.
+
+The old-degree caps of \(L\) and the monomial compatibility
+numerators are nine and six. Inserting \(R_b\) adds at most
+two to the latter. The coefficients of \(P\) have old degree
+at most five, so the old cap of \(F\) is eleven. Thus the
+common inner determinant (32) has old cap \(34\) and
+first-clock cap eight, and the padded outer resultant has
+old cap \(2\cdot34+8\cdot11=156\).
+Its degree-156 coefficient separates.
+
+To obtain the exact factor at the forbidden \(e=0\) family,
+use the ideal \((e,\rho_b^*)\). The leading coefficient of
+\(\rho_b^*\) is \(D[X^2]K_n\), a unit locally at each factor of \(e\).
+Modulo \(e\) the old interpolation and primitive numerators for
+any model \(P\) satisfy
+\(I_n\equiv-DP(b)Q_T\) and
+\(U_n\equiv-DP(b)K_n/(X-b)\). The normalization identity
+for \(\rho_b^*\), using \(K_n(b)=0\bmod e\), gives
+\[
+                B_n(P)\equiv DS_2P(b)\rho_b^* \pmod e .
+\]
+The \(DS_2(a-1)^2\) divisor of \(B_n\) is a unit there.
+Thus \(F\) and every \(z\)-coefficient of \(L\) are in
+\((e,\rho_b^*)\). The two scalar rows put \(\mathscr E\)
+in \((e,\rho_b^*)^2\); no such membership for the compatibility
+rows is required. Apply the common monic-factor lemma with
+degree two and ideal powers one and two, obtaining \(e^4\) in
+the outer resultant.
+
+#### The other local factors and the exact real lifts
+
+The common old-centre identities give \(H_0^4\).
+At \(G_a=0\) centre at \(y=a\). Since \(P(a)=0\),
+\(I_n(a)=Q_T(a)=0\), and \(C_n(a)=-(a-2)G_a\), the first polynomial
+and all scalar \(z\)-coefficients belong to \((G_a,y-a)\).
+The same local count gives \(G_a^2\). At \(t=a-2\) instead
+use \(y_*\) of (35), which equals \(a\bmod t\), and differs from
+\(4-a\) by a multiple of \(t^2\). The identities
+\(I_n(a)=Q_T(a)=0\) again give the extra \(t\) for the first and
+scalar constant terms at \(y_*\); the compatibility keeps order
+two. The termwise \((1,4)\) count with weight two and
+\((1,2)\) count with weight one therefore give \(t^{10}\).
+These row divisibilities are checked symbolically under the
+terminal-\(b\) normalization, not inferred from a symmetry.
+
+The removals
+\((a-1)^{12}(a-2)^{10}(a-3)^4G_a^2E_b^4\)
+leave degree 108. The reduced values at the three linear poles
+separate. Its remainder modulo \(E_b\) separates at all three
+real \(E_b\)-root boxes, certifying exact multiplicity four
+there. Those parameters violate the old \(K(b)\ne0\) guard
+and are not restored. Restore all five exact \(G_a=0\) fibres
+instead, checking the reduced remainder on each and using
+\(F/(y-a)\) only there. Every ordinary box lifts the full first
+polynomial; no near-old collision is discarded.
+
+The complete real cover has 68 ordinary and five restored old
+boxes. The 141 first-clock boxes give 20 inner cuts; the
+other 121 give 240 second-clock boxes. Each fails an actual
+early equation on the cardinal pair (33) with \(R_b\), or the
+compatibility. All 260 cuts exceed \(2^{-13}\). Neither the
+identity of the third clock nor \(V_z\ne0\) is needed, so both
+middle orders in this specified regular sole-mask \(T=b,\tau=1\)
+role are excluded. This says nothing about the other \(T=b\)
+penultimate or unrestricted width.
+
+Run \(\texttt{sdirk16-affine-masked-terminal-hankel.py --old-penultimate-early-b-one}\).
+The opt-in uses the same formal row bank, sealed head, projection,
+and directed lifts; all earlier modes are unchanged.
+
 ### Regular non-old penultimate: project the penultimate clock first
 
 The nonsingular Hankel matrix also gives finiteness when the penultimate

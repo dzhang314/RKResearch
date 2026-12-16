@@ -818,7 +818,7 @@ def exclude_side_mask_zero_third_tap(u):
     print("Affine side terminal sole mask / old penultimate: 92 old boxes, 184 first-clock cuts >2^-13; no second-clock lifts.")
 
 
-def old_penultimate_terminal_one_formal(shared, tau_b, side_a=False, side_penult_b=False):
+def old_penultimate_terminal_one_formal(shared, tau_b, side_a=False, side_penult_b=False, terminal_b_one=False):
     from sympy import QQ
     from sympy.polys.rings import ring
     A,a,*ms=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
@@ -830,6 +830,9 @@ def old_penultimate_terminal_one_formal(shared, tau_b, side_a=False, side_penult
     if side_a:
         T=a
         Q1=Q.exquo(X-G(T))  # Use the terminal-a, rather than terminal-one, old quotient.
+    if terminal_b_one:
+        T=b
+        Q1=Q.exquo(X-G(T))
     cs=3*S2*D
     # Y is the real first clock, Z the real second clock.
     V,Y,Z=ring("Y,Z",A.to_domain()); U=V.ground_new
@@ -851,13 +854,22 @@ def old_penultimate_terminal_one_formal(shared, tau_b, side_a=False, side_penult
     assert all(any((Bj[2,]-b**j*bases[0][0][2,]).evaluate(a,x)for j,(Bj,_)in enumerate(bases))for x in (1,2,3))
     Cx=ev(Cn,Y)
     k1=Kn[1,];k2=Kn[2,]
-    rho=(Cn*(G(k1+k2*T)+G(k2)*X)-2*G(H)*Q1).exquo(G(Kn.evaluate(X,T)))
+    if terminal_b_one:
+        assert not tau_b and not side_a and not side_penult_b
+        assert Kn.evaluate(X,T)==-S2*e
+        rho=(Cn*(G(k1+k2*T)+G(k2)*X)-2*G(H)*Q1).exquo(G(-S2))
+        assert rho==(3*G(D)*(J(Kn)-Kn)-G(e)*Cn).exquo(X-G(T))
+        assert rho[2,]==D*Kn[2,] and rho[2,].gcd(e)==A.one
+    else:
+        rho=(Cn*(G(k1+k2*T)+G(k2)*X)-2*G(H)*Q1).exquo(G(Kn.evaluate(X,T)))
     if side_a:
         assert Kn.evaluate(X,T)==-D*S2 and D.gcd(H*Gb)==A.one and S2.gcd(H*Gb)==A.one
         assert rho==(3*(J(Kn)-Kn)-Cn).exquo(X-G(T))
     mom=[M(X**j*Q1)for j in range(5)]
     q=[U(mom[j+1])-Z*U(mom[j])for j in range(4)]
     a0=q[1]*q[1]-q[0]*q[2]; b0=q[1]*q[2]-q[0]*q[3]; g0=q[2]*q[2]-q[1]*q[3]
+    if terminal_b_one:
+        Cx=U(e)*Cx
     mask=ev(rho,Y)*(g0-U(T)*b0+U(T*T)*a0)+Cx*(b0-(U(T)+Y)*a0)
     t=Z-Y-2
     px=ev(pn,Y)
@@ -883,8 +895,15 @@ def old_penultimate_terminal_one_formal(shared, tau_b, side_a=False, side_penult
         return [sum(c*y0**j if j else c for (j,k),c in pol.items()if k==i) for i in range(3)]
     for c in at_y(mask,4-a):
         if c:c.exquo(H)
-    for c in at_y(mask,b):
-        if c:c.exquo(Gb)
+    if terminal_b_one:
+        Ga=-Cn.evaluate(X,a).exquo(a-2)
+        assert Ga==a**5-14*a**4+60*a**3-90*a**2+45*a-6
+        assert Ga.gcd(D*S2*e*H*(3*a-5))==A.one
+        assert e.gcd(D*S2*H*(3*a-5))==A.one
+        for c in at_y(mask,a):c.exquo(Ga)
+    else:
+        for c in at_y(mask,b):
+            if c:c.exquo(Gb)
     for row in cr:
         for c in at_y(row,4-a):
             if c:c.exquo(H)
@@ -949,16 +968,43 @@ def old_penultimate_terminal_one_formal(shared, tau_b, side_a=False, side_penult
             at_ratio(mask,k).exquo(t3**2)
             for row in cr:at_ratio(row,k).exquo(t3)
         # Outer height count (1,4) + (1,2) gives the pole order six.
+    if terminal_b_one:
+        F=[B-G(a**j)*bases[0][0]for j,(B,_)in enumerate(bases)if j]
+        for Bj in F:
+            Bj.evaluate(X,a).exquo(Ga)
+            Bj.evaluate(X,4-a).exquo(H)
+        den,num=Cn[1,],-Cn[0,];t2=a-2
+        assert den.evaluate(a,2)==-6 and (num-a*den).evaluate(a,2)==0
+        assert num-(4-a)*den==-H
+        def at_ratio(pol,k):
+            return sum((c*num**j*den**(2-j)for (j,i),c in pol.items()if i==k),A.zero)
+        for Bj in F:
+            sum((c*num**j*den**(2-j)for(j,),c in Bj.items()),A.zero).exquo(t2**3)
+        for k in range(3):
+            at_ratio(mask,k).exquo(t2**3)
+            for row in cr:at_ratio(row,k).exquo(t2**2)
+        # Modulo e, keep a degree-two monic factor after localizing at rho's lead.
+        def common_rho(f):
+            return all(not c.rem(e)for c in (G(rho[2,])*f-G(f.get((2,),A.zero))*rho).values())
+        def row_coeff(row,k):
+            return P.from_dict({(j,):c for (j,i),c in row.items()if i==k})
+        assert all(common_rho(B)for B,_ in bases)
+        assert all(common_rho(row_coeff(mask,k))for k in range(3))
+        assert max(c.degree(a)for c in mask.values())<=9
+        assert max(c.degree(a)for row in cr for c in row.values())<=6
+        assert max(c.degree(a)for B,_ in bases for c in B.values())<=6
     return mask,cr,bases
 
-def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=False):
+def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=False, terminal_b_one=False):
     Ball=u["Ball"]
     shared=run_path(str(base/"sdirk16-affine-linked-terminal-one-third-replay.py"))
     one,zero,RT,VT,R0,R1,R2,M,add,mul,scale,sub,quo,sep,margin,peval,cover,tighten,hull,mu,xxadd,xxmul,xxsc=(u[k] for k in (
         "one","zero","RT","VT","R0","R1","R2","M","add","mul","scale","sub","quo","sep","margin","peval","cover","tighten","hull","mu",
         "xap","xmul","xsc"))
     enc=shared["enclose_coefficients"](one,zero,[M([zero]*j+[one])for j in range(7)])
-    if side_a:
+    if terminal_b_one:
+        Mf,Rf,bases=old_penultimate_terminal_one_formal(shared, tau_b, terminal_b_one=True)
+    elif side_a:
         if side_penult_b:
             Mf,Rf,bases=old_penultimate_terminal_one_formal(shared, tau_b, side_a=True, side_penult_b=True)
         else:
@@ -971,7 +1017,13 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
     Ms=[[enc(Mf.get((j,k),Mf.ring.domain.zero))for j in range(3)]for k in range(3)]
     R=RT(one); Vr=VT(one)
     const_enc=enc
-    if side_a:
+    if terminal_b_one:
+        r_terminal=[[r0-r1+r2,2*r1-4*r2,4*r2]for r0,r1,r2 in zip(R0,R1,R2)]
+        Rs=[[add(*(mul(const_enc(p.get((j,k),p.ring.domain.zero)),r)
+                   for p,r in zip(Rf,r_terminal)))for j in range(3)]for k in range(3)]
+        V0,V1=(VT.__globals__[q]for q in ("V0","V1"))
+        VP=[[v0-v1,2*v1]for v0,v1 in zip(V0,V1)]
+    elif side_a:
         r_terminal=list(zip(R0,R1,R2))
         Rs=[[add(*(mul(const_enc(p.get((j,k),p.ring.domain.zero)),r)
                    for p,r in zip(Rf,r_terminal)))for j in range(3)]for k in range(3)]
@@ -989,7 +1041,11 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
     else:
         d_poly=[-one,2*one]
         RP=[list(row)for row in zip(R0,R1,R2)]
-    if side_a:
+    if terminal_b_one:
+        RP=[[r]for r in R]
+        d_poly=[zero,one]
+        vb,pb=epa(VP,d_poly),epa(RP,d_poly)
+    elif side_a:
         if side_penult_b:
             RP=[[r0-r1+r2,2*r1-4*r2,4*r2]for r0,r1,r2 in zip(R0,R1,R2)]
             d_poly=[one]
@@ -1001,16 +1057,22 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
     FP=[None]*3
     for j in range(3):
         rp=add(*(mul(p,const_enc(raw.get((j,),raw.ring.domain.zero)))for p,(raw,_)in zip(RP,bases)))
-        if side_a:
+        if terminal_b_one:
+            vp=add(*(mul(const_enc(raw.get((j,),raw.ring.domain.zero)),v)for v,(raw,_)in zip(VP,bases)))
+        elif side_a:
             vp=add(*(mul(const_enc(raw.get((j,),raw.ring.domain.zero)),v)for v,(raw,_)in zip(VP,bases)))
         else:
             vp=add(*(scale(const_enc(raw.get((j,),raw.ring.domain.zero)),v)for v,(raw,_)in zip(Vr,bases)))
         c=sub(mul(vb,rp),mul(pb,vp))
-        if side_penult_b:
+        if terminal_b_one:
+            FP[j]=c
+        elif side_penult_b:
             FP[j]=c
         else:
             FP[j]=c if tau_b else quo(c,ec)
-    if side_a:
+    if terminal_b_one:
+        assert list(map(len,FP))==[12]*3
+    elif side_a:
         if side_penult_b:
             assert list(map(len,FP))==[10]*3
         else:
@@ -1032,7 +1094,9 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
     result=add(*(mul(mul(Jp[i],Jp[i]),mul(powp(0,i),powp(2,n-i)))for i in range(n+1)),
                *(mul(mul(Jp[i],Jp[j]),mul(S[j-i],mul(powp(0,i),powp(2,n-j))))
                  for j in range(1,n+1) for i in range(j)))
-    if side_a:
+    if terminal_b_one:
+        assert len(result)==157
+    elif side_a:
         if side_penult_b:
             assert len(result)==129
         else:
@@ -1044,13 +1108,18 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
                  [-9*one,23*one,-14*one,2*one])
     if side_penult_b:
         special_pol=[one,-7*one,4*one]
-    for d,mul0 in (([-one,one],12),([-2*one,one],10 if tau_b else 8),([-3*one,one],6 if side_penult_b else 4),(special_pol,2)):
+    if terminal_b_one:
+        special_pol=[-6*one,45*one,-90*one,60*one,-14*one,one]
+    for d,mul0 in ((([-one,one],12),([-2*one,one],10),([-3*one,one],4),(special_pol,2),(ec,4))
+                   if terminal_b_one else (([-one,one],12),([-2*one,one],10 if tau_b else 8),([-3*one,one],6 if side_penult_b else 4),(special_pol,2))):
         for _ in range(mul0):
             fv,rv=quo(result,d),quo(result[::-1],d[::-1])[::-1]
             ends=[(max(l.lo,r.lo),min(l.hi,r.hi))for l,r in zip(fv,rv)]
             assert all(x<=y for x,y in ends)
             result=[Ball(x,y)for x,y in ends]
-    if side_a:
+    if terminal_b_one:
+        assert len(result)==109
+    elif side_a:
         if side_penult_b:
             assert len(result)==99
         else:
@@ -1091,6 +1160,14 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
     assert len(touch)==1 and touch[0].contains0()
     straddle=quadratic_cover([Ball(-Ball.unit//4,Ball.unit//4),zero,one])
     assert len(straddle)==1 and straddle[0].lo<=-Ball.unit//2 and straddle[0].hi>=Ball.unit//2
+    if terminal_b_one:
+        re=result[:]
+        for j in range(len(re)-1,2,-1):
+            c=re[j]/ec[-1]
+            for k in range(3):re[j-3+k]-=c*ec[k]
+        epoles=[fast_tighten(ec,x)or x for x in cover(ec,85)]
+        assert len(epoles)==3
+        for x in epoles:sep(peval(re[:3],x))
     arange=cover(result,64)
     special=[fast_tighten(special_pol,x)or x for x in cover(special_pol,85)]
     # Reduce modulo the exactly known special factor to avoid evaluating
@@ -1100,7 +1177,9 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
     for j in range(len(rem)-1,n0-1,-1):
         c=rem[j]/special_pol[-1]
         for k in range(n0):rem[j-n0+k]-=c*special_pol[k]
-    if side_penult_b:
+    if terminal_b_one:
+        assert (len(arange),len(special))==(68,5)
+    elif side_penult_b:
         assert (len(arange),len(special))==(52,2)
     else:
         assert (len(arange),len(special))==((66,5)if tau_b else (54,3))
@@ -1117,7 +1196,9 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
         if not margin(F[-1]):
             unresolved.append(("F lead",mid(a),[mid(g)for g in F]));continue
         if specialized:
-            if side_penult_b:
+            if terminal_b_one:
+                d=a
+            elif side_penult_b:
                 d=one
             else:
                 d=a if tau_b else 2*a-one
@@ -1131,7 +1212,9 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
         old=(one,a,2*a-one)
         K,C,gamma,Q,model,compat=linked_data(u,old)
         Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
-        if side_a:
+        if terminal_b_one:
+            Ur,Br=model(RT(2*a-one))
+        elif side_a:
             Ur,Br=model(RT(a))
         else:
             Ur,Br=model(R)
@@ -1167,7 +1250,10 @@ def exclude_old_penultimate_terminal_one(u, tau_b, side_a=False, side_penult_b=F
                     counts[4]+=1;cuts.append(x)
                 else:unresolved.append(("early",mid(a),mid(y),mid(z),[mid(v)for v in ns]))
     assert restored_y==len(special) and not unresolved,(restored_y,counts,unresolved)
-    if side_penult_b:
+    if terminal_b_one:
+        assert counts==[141,20,121,240,240] and min(cuts)>Ball.unit//8192,counts
+        print("Affine sole mask T=b, old penultimate 1: degree 108 (68+5 old), 141 first boxes; 20 inner cuts and 240 actual early cuts >2^-13.")
+    elif side_penult_b:
         assert counts==[106,29,77,154,154] and min(cuts)>Ball.unit//32768,counts
         print("Affine sole mask T=a, old penultimate b: degree 98 (52+2 old), 106 first boxes; 29 inner cuts and 154 actual early cuts >2^-15.")
     elif side_a:
@@ -1195,6 +1281,9 @@ if __name__=="__main__":
             side_a=True
         if side_a:
             one_role=True
+        terminal_b_one=argv[1:]==["--old-penultimate-early-b-one"]
+        if terminal_b_one:
+            one_role=True
         Ball.bits=2304 if one_role else 896
         Ball.unit=1<<Ball.bits
         p=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))
@@ -1206,7 +1295,9 @@ if __name__=="__main__":
         u["u"]["omega_guard"]()
         hankel_guard()
         if one_role:
-            if side_a:
+            if terminal_b_one:
+                exclude_old_penultimate_terminal_one(u,tau_b,terminal_b_one=True)
+            elif side_a:
                 if side_penult_b:
                     exclude_old_penultimate_terminal_one(u,tau_b,side_a=True,side_penult_b=True)
                 else:

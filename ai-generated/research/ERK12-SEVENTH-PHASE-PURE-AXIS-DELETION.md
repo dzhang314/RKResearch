@@ -2729,6 +2729,197 @@ Run the [shared exact replay](erk12-thirteen-pool-lobatto-guards.py) with
 finite-field norms and factor degrees, with no exact degree-588
 coefficient expansion.
 
+## Living origin and two living taps: no one-raw checkpoint case
+
+**Scope.** Keep the actual real width-19 ordinary order-12 aligned
+late-localized rank-sixteen phase, wholly raw rank-one \(F_5\), thirteen
+effective \(h\)-pools, and either the tight or proportional anchored-raw
+ledger. Keep living literal origin and physical 17, sole living unit 19,
+and the nonzero Legendre component. If exactly one of 13 and 14 is raw,
+then 11 and 12 cannot both live. This assertion alone does not cover
+either other tap count or an unrestricted tableau.
+
+### Three small, projective equations for the actual pair
+
+Use the [common original
+cut](#common-paid-inputs-without-a-raw17-assumption). In reflection
+\(Y=I-C\), let \(a=Y_{15}=Y_{16}\), \(v\) be the raw checkpoint, \(w_*\)
+its living peer, \(u,t\) the living 17/18, and \(x,z\) the living 11/12.
+The six distinct proper living labels are \(a,u,t,w_*,x,z\), so the
+calibrated first five retained positions \(5,7,8,9,10\) are all raw,
+seeded, and at distinct nonzero forward labels. These effective offpole
+raw reads kill the invariant core \(U\) pointwise.
+
+Put \(\rho_y=1-a/y\), \(d=\Delta=\rho_v\rho_{w_*}\ne0\),
+\(k_4=99a^4-165a^3+90a^2-18a+1\), and \(s_T=4-20a+10d+20ak_4/d\). The two
+paid tap equations (6), \(J_2\) give the normalized quadratic
+\(Z^2-s_TZ+d\) on \(\rho_x,\rho_z\). The actual raw checkpoint is the
+affine \(R_1\)-root, so \(\rho_v=-\rho_u\rho_t\) and the normalized late
+triple has product \(-d\). All these actual reflected labels are nonzero
+and the offpole labels differ from the pole.
+
+The six proper roots have hull \(L_6+\ell D_5\) with \(\ell\) affine.
+Since \(L_6,D_5\) are coprime, \(D_5(a)\ne0\). Write
+\[
+ K_\eta(y)=\frac{D_5(a)L_6(y)-L_6(a)D_5(y)}{y-a}
+             +\eta D_5(a)D_5(y)=K_0(y)+\eta D_5(a)D_5(y),\qquad
+ Q_\eta(Z)=(1-Z)^5 K_\eta(a/(1-Z)).
+\]
+This removes the known root \(a\), not a physical stage. Its normalized
+coefficients \(q_i\) satisfy \(q_5=-K_\eta(0)\ne0\) and the exact
+factorization
+\[
+ Q_\eta/q_5=(Z^2-s_TZ+d)(Z^3-sZ^2+pZ+d),
+\]
+where \(s,p\) are the late triple sum and pair sum. Comparing columns for
+\(Z^4,Z^1\) eliminates \(s,p\). With \(n=d s_T\), the following three
+rows are zero:
+\[
+ \begin{split}
+ A(q)&=d^2q_3+dnq_4-(d^3+dn-n^2)q_5-dq_1,\\
+ B(q)&=d^2q_2-d^3q_4+nq_1-(d^3+d^2n-n^2)q_5,\\
+ C(q)&=q_0-d^2q_5 .
+ \end{split}
+\]
+They only used the tap quadratic and the physical raw-checkpoint product.
+Apply \((A,B-A,C)\) to the separately known constant and slope parts of
+\(Q_\eta\); the resulting vectors \(V,W\) satisfy \(V+\eta W=0\). Take
+the three \(2\times2\) minors **without** solving a scalar equation for
+\(\eta\) or dividing by a determinant. After removing only powers of the
+known \(a,D_5(a)\), their \((d,a)\)-bidegrees are
+\((7,22),(5,18),(5,17)\). The three pairwise pole norms have degrees
+\(136,142,111\), reduced by just \(a,D_5(a)\) to \(133,139,110\). Their
+exact gcd is \(B_4(a)k_4(a)A_{86}(a)\) up to content, where
+\(B_4=99a^4-231a^3+189a^2-63a+7\) and \(A_{86}\) is irreducible. Over the
+two quartic fields the exact common minor gcds in \(d\) are \(1,d\).
+These exclude the quartics even if all slope entries vanished. Only
+\(A_{86}\) remains.
+
+For clarity there is also a real guard on \(C(q)\) itself. Put \(D=D_5\),
+\(\mathcal H(a)=D(a)K_0(0)+K_0(a)\). Then
+\[
+ (D(a)-d^2)K_\eta(0)=\mathcal H(a)
+  =aD(a)^2\left(\frac{L_6(a)+D(a)}{aD(a)}\right)' .
+\]
+At a simple proper root \(r\) of \(D\), its shifted Legendre equation
+gives \(L_6(r)=-r(1-r)D'(r)\). Thus the rational function on the right
+has each residue \(-(1-r)\) and a constant polynomial part. Its
+derivative is \(\sum_r(1-r)/(a-r)^2>0\) for real \(a\) off those roots,
+so \(\mathcal H(a)\ne0\). Thus \(D(a)-d^2\ne0\) at an actual candidate.
+This was **not** divided out of the minor projection; its residue will
+vanish.
+
+At the simple \(A_{86}\) place \(a=36\bmod53\), all three minors retain
+their \(d\)-degrees and their gcd is \(d-26\). This makes the actual
+\(d\) algebraic and integral. The residual vectors are \(V=(34,12,43)\),
+\(W=0\), so the actual algebraic slope \(\eta\) is not integral.
+Equivalently the exact \(C(q)\) equation has slope coefficient
+\(D(a)(D(a)-d^2)\), reducing to zero while its constant part is a unit.
+After scaling by \(\eta^{-1}\), the reduced \(Q_\eta\) is the transformed
+\(D_5\) times a unit, with full quintic degree and a nonzero value at
+\(Z=1\).
+
+### An actual early rank test, also at primitive infinity
+
+Use forward clocks \(X\), and put \(p_5(X)=P_5(1-X)/m_3\) for the actual
+\(r_0\) zero through 10. The [common paid
+moments](#one-fifth-moment-cut-if-an-earlier-proper-label-lives) for this
+column apply without the additional premise of any early proper living
+zero: \(m_2,\ldots,m_6\) have the same normalized values
+\(((1-d)/(3a),1,2a,10a^2/3,5a^3)\). Put \(J_0 v=\int_0^X v\),
+\(T_0=XD_5(X)\), and \(q=p_5/X\). The actual sixth trace on living sites
+is the line of \(\tau=T_0(c)-\kappa e_{19}\). Since \(Ar_0\) vanishes
+through 12, \(J_0p_5-\zeta T_0\) vanishes at both actual living taps
+\(1-x,1-z\) for a single scalar \(\zeta\). The true \(T_0\)-reads there
+do not vanish by the proper hull.
+
+Neither \(p_5\)-read at the two taps is zero. For example \(U_A(Y-z)r_0\)
+has only its \(x\)-read by original support; the \(hP_3\) term in the
+actual \(U_A=\beta L+h(Y-a)R_1\) drops and the ordinary \(\beta=bY\)
+moment is
+\[
+ U_A(Y-z)r_0/m_3=\int_0^1 y(y-z)L(y)P_5(y)\,dy/m_3
+  =a^2(a-z)/(12x)\ne0 .
+\]
+Here \(L=y(y-a)^2/4\), and \(d=(1-a/x)(1-a/z)\). The other role is
+identical.
+
+Let \(R=(J_0p_5-\zeta T_0)/X\), and let \(G_5\) be the hull of the five
+initial raw labels. At those reads \(p_5\) is one nonzero multiple of the
+head: otherwise its zero anchor and the five reads would kill it. The
+anchored raw sixth kernel is \(U+wP_1\). Comparing the actual \(Ar_0\)
+sixth pure discrepancy and the already zero \(r_0\) readings therefore
+shows \(R-\lambda q\) vanishes at these five raw sites for an affine
+\(\lambda\). It is not identically zero: equivalence \(J_0p_5-\zeta
+T_0=\lambda p_5\) at the two distinct taps forces \(\lambda=0\), and the
+double origin zero of the primitive compared with the simple one of
+\(T_0\) then kills \(p_5\). So \(R-\lambda q\) is a nonzero multiple of
+\(G_5\).
+
+The calibrated Hermite head \(F_*\) agrees with \(p_5\) on the first four
+reads, and has a double origin zero. At the selected place \(p_5'(0)\) is
+a unit, so \(F_*-p_5=kXG_4\) with \(k\ne0\), where \(G_4\) is the
+first-four raw hull. The genuine grade-six discrepancy of the advance of
+the \(F_*\)-head difference gives, on the first **five** reads,
+\(J_0F_*\) equal to an affine head plus some multiple of \(T_0\): in the
+grade-six comparison modulo \(U\) the input is zero through four and the
+advance is strict. This is only a comparison of original profiles.
+Dividing by \(X\), its difference from an affine \(q\) and a multiple of
+\(D_5\) is therefore a multiple of \(G_5\). Consequently for \(\mathcal
+L(h)=J_0(Xh)/X\),
+\[
+ \mathcal L(G_4)\in\mathcal E=\operatorname{span}\{q,Xq,D_5,J_0p_5/X\}.
+\]
+If \(e\) is the fifth raw label, \(q(e)\ne0\) by its active head and
+\((X-e)G_4=G_5\). The previous hull identity gives
+\[
+ \mathcal L\!\left(\frac{R(X)q(e)-R(e)q(X)}{X-e}\right)\in\mathcal E.
+\]
+Indeed the quotient is a nonzero multiple of \(G_4\) plus a multiple of
+\(q\), and \(\mathcal L(q)=J_0p_5/X\). This is the independent early cut.
+The quotient is polynomial in \(X,e\); its coefficient of \(e^4\) is
+\(R_5 q(X)\) and higher coefficients are zero. Therefore testing it
+modulo \(\mathcal E\) gives polynomials of degree at most three in \(e\).
+
+At the \(53\)-place, the forward tap quadratic is \(3X^2-3X+24\) and
+\[
+ p_5=9X^5-5X^4+25X^3-2X^2+7X,\qquad
+ T_0\bmod Q_x=0,\quad J_0p_5\bmod Q_x=-22X-2 .
+\]
+The tap quadratic has unit leader, so remainders of these polynomials
+lift without losing the relation. The exact primitive remainder relation
+makes \(\zeta\) algebraic over \(\mathbb Q(a,d)\) and **nonintegral** at
+the place (some exact \(T_0\) remainder is nonzero because neither proper
+tap is a \(D_5\)-root). Use \(R/\zeta\), whose residue is \(-D_5\); the
+early cut is homogeneous in \(R\). This second infinity is treated
+explicitly, independently of the affine-pole slope.
+
+The displayed basis for \(\mathcal E\) has a unit four-row minor in
+coefficients, hence its two annihilating tests lift integrally. With
+\(R\) replaced by the scaled residue, the two cubic tests are
+\[
+ -7e^3-18e^2-3e+14,\qquad 5e^3+17e^2+8e-2\pmod{53}.
+\]
+They have full degree and gcd one. An integral lift of either test has
+unit leader and degree three, so the actual raw \(e\) would be algebraic
+and integral at an extension of this place, with an impossible common
+residue. No splitting of the tap quadratic or advancement of a
+transported seventh-grade vector is used.
+
+Run the [shared exact replay](erk12-thirteen-pool-lobatto-guards.py) with
+`living-origin-double-living`. It leaves all earlier entry points
+unchanged.
+
+**One-raw checkpoint census.** In this same living-origin, tight or
+proportional thirteen-pool residual, exactly one raw checkpoint at
+13/14 is impossible: zero living taps at 11/12 was excluded by the
+[double-raw
+proof](#living-origin-and-two-raw-taps-both-13-and-14-must-live),
+one by the [mixed
+proof](#living-origin-and-mixed-taps-both-13-and-14-must-live),
+and two by the argument here. This census only concerns
+the one-raw-checkpoint case.
+
 ## Global slack raw rank: at most twelve effective \(h\)-pools
 
 Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\)

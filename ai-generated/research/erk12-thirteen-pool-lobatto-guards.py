@@ -827,12 +827,115 @@ def living_origin_mixed():
     assert (p5.eval(B0)-p5.eval(A0)*r0**3*(6*r0*r0-15*r0+10))%p==571
     print("mod 631: early Hermite degree 9, gcds 1/1, critical-living residual 571",flush=True)
 
+def living_origin_double_living():
+    from sympy.polys.rings import ring
+    zS,dS,aS=s.symbols("Z d a")
+    D=D5
+    def L(x):return 924*x**6-2772*x**5+3150*x**4-1680*x**3+420*x*x-42*x+1
+    def k4(x):return 99*x**4-165*x**3+90*x*x-18*x+1
+    R,Z,d,a=ring("Z,d,a",s.ZZ)
+    S,dd,aa=ring("d,a",s.ZZ)
+    def tr(P,n):
+     return sum(int(s.Poly(P(aS),aS).nth(i))*a**i*(1-Z)**(n-i) for i in range(n+1))
+    DZ=tr(D,5)
+    Q0=(D(a)*tr(L,6)-L(a)*(1-Z)*DZ).exquo(a*Z);Q1=D(a)*DZ
+    T0=d*Z*Z-((4-20*a)*d+10*d*d+20*a*k4(a))*Z+d*d
+    def zcoeff(q,i):return S.from_dict({(j,k):v for (l,j,k),v in q.items() if l==i})
+    tN=(4-20*aa)*dd+10*dd*dd+20*aa*k4(aa)
+    def eqs(Q):
+     q=[zcoeff(Q,i) for i in range(6)]
+     r0=dd*dd*q[3]+dd*tN*q[4]-(dd**3+dd*tN-tN*tN)*q[5]-dd*q[1]
+     r1=dd*dd*q[2]-dd**3*q[4]+tN*q[1]-(dd**3+dd*dd*tN-tN*tN)*q[5]
+     return [r0,r1-r0,q[0]-dd*dd*q[5]]
+    v,w=map(eqs,[Q0,Q1])
+
+    minor=[]
+    pairs=list(itertools.combinations(range(3),2))
+    for i,j in pairs:
+        r=v[i]*w[j]-v[j]*w[i]
+        for guard in [aa,D(aa)]:
+            while not r.rem(guard):r=r.exquo(guard)
+        minor.append(r.primitive()[1])
+    assert [(q.degree(0),q.degree(1)) for q in minor]==[(7,22),(5,18),(5,17)]
+    def up(x):return s.Poly(x,aS)
+    norm=[]
+    for (i,j),degrees in zip(pairs,[(136,133),(142,139),(111,110)]):
+        r=up(minor[i].resultant(minor[j]).as_expr()).primitive()[1]
+        first=r.degree()
+        for guard in [up(aS),up(D(aS))]:
+            while (g:=r.gcd(guard)).degree():r=r.exquo(g)
+        assert (first,r.degree())==degrees
+        norm.append(r.primitive()[1])
+    common=norm[0].gcd(norm[1]).gcd(norm[2]).primitive()[1]
+    B4=99*aS**4-231*aS**3+189*aS*aS-63*aS+7
+    quartics=[up(B4),up(k4(aS))]
+    assert common.degree()==94 and all(B.is_irreducible for B in quartics)
+    A86=common.exquo(quartics[0]*quartics[1]).primitive()[1]
+    assert A86.degree()==86 and A86.is_irreducible
+    for B,expected in zip(quartics,[1,dS]):
+        K=s.QQ.algebraic_field(s.CRootOf(B.as_expr(),0))
+        def specialize(r):
+            M=s.Poly(r.as_expr(),dS)
+            c={i:K.new(s.Poly(M.nth(i),aS).rem(B).all_coeffs()) for i in range(M.degree()+1)}
+            return s.Poly.from_dict({(i,):x for i,x in c.items()},dS,domain=K)
+        m=[specialize(r) for r in minor]
+        assert m[0].gcd(m[1]).gcd(m[2]).monic().as_expr()==expected
+    print("degree 94 -> irreducible 86; quartic-field gcds 1 and Delta",flush=True)
+
+    # The irreducible pole uses a place with projective infinity for both slopes.
+    p,a0,d0=53,36,26
+    def P(q,x):return s.Poly(q,x,modulus=p)
+    A53=P(A86.as_expr(),aS)
+    assert A53.degree()==86 and not A53.eval(a0)%p and A53.diff().eval(a0)%p==2
+    mm=[P(q.as_expr().subs(aS,a0),dS) for q in minor]
+    assert [q.degree() for q in mm]==[7,5,5]
+    assert mm[0].gcd(mm[1]).gcd(mm[2]).monic()==P(dS-d0,dS)
+    da=D(a0)%p;C=(da-d0*d0)%p
+    assert a0 and d0 and da==40 and C==0
+    def value(q):return int(q.as_expr().subs({aS:a0,dS:d0}))%p
+    vv,ww=[[value(q) for q in c] for c in [v,w]]
+    assert vv==[34,12,43] and not any(ww)
+    assert value(-v[2])==10 # -H, since D5(a)-Delta^2 vanishes at this place.
+    Qinf=P(Q1.as_expr().subs(aS,a0),zS)
+    assert Qinf.degree()==5 and Qinf.eval(1)%p
+    st=(4-20*a0+10*d0+20*a0*k4(a0)*pow(d0,-1,p))%p
+    assert Qinf.rem(P(zS*zS-st*zS+d0,zS)).is_zero
+
+    # Actual fifth model and its primitive. No split of the tap quadratic is needed.
+    X,E=s.symbols("X E")
+    def Px(q):return P(q,X)
+    T=Px(X*D(X))
+    Jdiv=Px(D(X))
+    Qx=Px((1-st+d0)*(1-X)**2+a0*(st-2)*(1-X)+a0*a0)
+    assert Qx.as_expr()==3*X*X-3*X+24 and Qx.gcd(Qx.diff()).is_one
+    H=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4))).inv()
+    def red(q):return int(q.p)*pow(int(q.q),-1,p)%p
+    m=H*s.Matrix([s.Rational(1-d0,3*a0),1,2*a0,s.Rational(10,3)*a0*a0,5*a0**3])
+    P5=Px(X*sum(red(q)*(1-X)**i for i,q in enumerate(m)))
+    assert P5.as_expr()==9*X**5-5*X**4+25*X**3-2*X*X+7*X
+    Jp=Px(sum(int(P5.nth(i))*pow(i+1,-1,p)*X**(i+1) for i in range(6)))
+    assert T.rem(Qx).is_zero and Jp.rem(Qx).as_expr()==-22*X-2
+    q=P5.exquo(Px(X));R=-Jdiv
+    basis=[q,P5,Jdiv,Jp.exquo(Px(X))]
+    mat=s.Matrix(6,4,lambda i,j:int(basis[j].nth(i)))
+    assert int(mat[:4,:].det())%p
+    covectors=[(27,3,33,2,1,0),(47,12,42,6,0,1)]
+    for r in covectors:assert all(int(c)%p==0 for c in s.Matrix(1,6,r)*mat)
+    Bz=P(R.as_expr()*q.as_expr().subs(X,E)-R.as_expr().subs(X,E)*q.as_expr(),(X,E)).exquo(P(X-E,(X,E)))
+    cubics=[P(sum(int(c)*pow(i+2,-1,p)*u[i+1]*E**j for (i,j),c in Bz.terms()),E)
+            for u in covectors]
+    assert [q.as_expr() for q in cubics]==[-7*E**3-18*E**2-3*E+14,5*E**3+17*E**2+8*E-2]
+    assert cubics[0].gcd(cubics[1]).is_one
+    print("p53 (a,Delta)=(36,26), both ratios at infinity, fifth-raw cubics gcd one",flush=True)
+
 import sys
 
 if sys.argv[1:]==["living-origin-double-raw"]:
     living_origin_double_raw()
 elif sys.argv[1:]==["living-origin-mixed"]:
     living_origin_mixed()
+elif sys.argv[1:]==["living-origin-double-living"]:
+    living_origin_double_living()
 else:
     earlier_unit()
     zero_legendre()

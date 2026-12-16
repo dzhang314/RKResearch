@@ -2324,8 +2324,8 @@ The two quadratics \((\omega,n)\) in \(y\) have a necessary
 padded \((2,2)\) resultant. All six such rational functions
 separate at \(a=0\) by more than \(2^{63}\) in the exact
 sealed head. This is a second finite old-parameter locus,
-including any rank-degenerate specialization. No proof here
-excludes \(\omega=n=0\) at a physical \(a,y\).
+including any rank-degenerate specialization. This finite-parameter step alone does not
+exclude \(\omega=n=0\) at a physical \(a,y\).
 
 Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py`
 beside the tracked `sdirk16-nonsparse-linked-one-old-penultimate.py`.
@@ -2416,3 +2416,121 @@ published finite-parameter command above supplies the
 old-penultimate finite-\(a\) witnesses. The default
 `sdirk16-affine-linked-nonold-penultimate-finite.py` replay retains the non-old-penultimate
 nonidentity and first-clock checks.
+
+### Two exceptional old-penultimate fibres are impossible
+
+Keep the same regular, linked, zero-mask old-penultimate
+scope. The finite-frame theorem did not need either
+\(\omega\) or the polynomial \(P_2\) to be nonzero. The
+following smaller fibres now exclude \(\omega=n=0\), and
+exclude \(P_2\equiv0\) when \(\omega\ne0\). They do not
+exclude a regular frame.
+
+**Zero penultimate coefficient.** If \(R(d)=0\), then
+\(\omega=0\) and the published \(B_R(y)\ne0\) guard force
+\(V_T(d)=0\). The 24 real boxes of \(R_T(d)\) all separate
+\(V_T(d)\) by more than \(1/8\). Otherwise \(R(d)\ne0\)
+and \(\omega=n=0\) make the functional \(A\) vanish on
+\(\operatorname{span}(R_T,R_\tau,V_T)\). This span is exactly
+the common kernel in \(\mathcal P_4\) of
+\(\mathcal M((X-T)(X-\tau)\,\cdot)\) and \(\Delta_T\).
+Indeed both vanish on the three models; the first
+functional reads nonzero on \(R_d\), and the second
+reads \(\tau-T\ne0\) on \(V_\tau\), where the first
+vanishes. Thus \(B_F(y)=0\) on every model in that
+kernel with \(F(d)=0\).
+
+Use \(K_n=2DK,\ C_n=3S_2DC\), and the nonzero old
+factor \(H=(a-3)(a-2)^2(a-1)^3\). Write
+\(F=(X-d)K_n I+QU\) with \(I,U\) affine. This is a
+basis of all \(F(d)=0\), by interpolating \(F/(X-d)\)
+at \(T,\tau\) where \(K_n\ne0\), then dividing by
+\((X-T)(X-\tau)\). The old interpolant is
+\(F_F=(X-d)2DI\), hence
+\[
+ B_F=-\frac{D}{H}\bigl(C_n U+2H(X-d)I\bigr).
+\]
+Let \(\ell,v\) be the two moment rows above on the
+four coefficients \(I_0,I_1,U_0,U_1\). The vanishing
+of \(B_F(y)\) on their common kernel says
+\[
+ (2H(y-d),\,2Hy(y-d),\,C_n(y),\,yC_n(y))
+        \in\operatorname{span}(\ell,v).
+\]
+No rank assumption on these two rows is needed.
+Index their columns \(0,1,2,3\), and put
+\(J_2=\ell_2v_3-\ell_3v_2\),
+\(A_j=\ell_jv_3-v_j\ell_3\),
+\(B_j=v_j\ell_2-\ell_jv_2\), \(j=0,1\).
+Taking the two minors against columns 2,3 gives
+\[
+ R_j(y)=2H J_2(y-d)y^j-C_n(y)(A_j+B_jy)=0.
+\]
+No division by \(J_2\) is made. The difference
+\(R_1-yR_0=-C_n(y)P(y)\), where
+\(P(Y)=A_1+(B_1-A_0)Y-B_0Y^2\).
+The first calibration gives \(C_n(y)\ne0\). Thus
+\(P(y)=0\) and \(E(y)=0\) for the **affine**
+\(E=R_0-[X]C_n\,P\). With \(P=P_2^{\rm r}Y^2+
+P_1^{\rm r}Y+P_0^{\rm r}\) and \(E=e_1Y+e_0\),
+the necessary padded \((2,1)\) resultant is
+\(P_2^{\rm r}e_0^2-P_1^{\rm r}e_0e_1+P_0^{\rm r}e_1^2\),
+also if \(e_1=0\).
+
+The replay divides its exact powers of \(D,S_2\)
+only, giving degrees \(18,21,21,22,24,22\) in the
+ordered roles \((1,a),(1,b),(a,1),(a,b),(b,1),(b,a)\).
+There are \(16,17,17,14,20,16\) full-real old boxes.
+In all 100 boxes the actual affine coefficient
+\(e_1\) is separated before constructing the unique
+possible \(y=-e_0/e_1\). Cover a nonzero early
+cardinal row in \(z\) and compare the other: all
+268 second lifts separate by more than \(2^{-24}\).
+This rules out the zero penultimate coefficient.
+
+**Identically zero second-clock quadratic.** Now
+\(\omega\ne0\) and \(G\) has a nonzero actual mean
+at \(\tau\). Its corrected line is zero, so no mask
+there gives \(F_G(\tau)=G(\tau)/K(\tau)\ne0\). If
+\(P_2\equiv0\), its cubic numerator gives
+\(C_y\Omega(y)G+f(y)\Omega F_G\equiv0\); hence
+\(\Omega(\tau)\ne0\) and
+\(G=(K(\tau)/\Omega(\tau))\,\Omega F_G\).
+If \(F_G(T)=0\), its two old roots \(T,d\) give
+\(G\propto Q_\tau\Omega\). The paid \(\Delta_T(G)=0\)
+then gives an old-parameter condition
+\(\Delta_T(Q_\tau\Omega)=0\). Otherwise evaluation
+at \(T\) gives the old ratio condition
+\(K(T)\Omega(\tau)-K(\tau)\Omega(T)=0\).
+
+Use \(N^\sharp=\Omega(\tau)K-K(\tau)\Omega\) and
+\(H^\sharp=\Omega(\tau)f+K(\tau)C\Omega\). Both have
+the exact factor \(X-\tau\), and in the ratio
+branch both also have \(X-T\), by \(f+CK=\gamma Q\).
+Call the resulting old divisor \(Q_o\). The actual
+first clock is a root of \(H^\sharp/Q_o\); use the
+polynomial quotients
+\[
+ N^s=N^\sharp/Q_o,\qquad D^s=(H^\sharp/Q_o)/(X-y).
+\]
+At the actual second read, \((N_0,D_0)\) is the
+pair \((N^s(z),D^s(z))\) multiplied by
+\(C_y\Omega(y)Q_o(z)/\Omega(\tau)\ne0\). Thus the
+two true early rows, after these exact cancellations,
+give quadratic-or-lower second equations in the
+first branch, affine-or-lower in the ratio branch.
+
+The six \(\Delta_T(Q_\tau\Omega)\) polynomials
+have degrees \(5,5,7,6,7,6\); the ratio branch
+reuses the three existing small ratio covers.
+There are 24 and 32 old boxes, 44 and 32 first lifts,
+and 86 and 32 second lifts, respectively. All
+second checks separate by more than \(2^{-24}\).
+No root is discarded by its numerical proximity
+to an old clock. Hence for a regular survivor
+\(P_2\) is a genuine quadratic, since it has both
+distinct non-old roots \(z,w\).
+
+Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py --singular` for both small-fibre checks.
+The default replay and all previously checked
+finite-parameter samples are unchanged.

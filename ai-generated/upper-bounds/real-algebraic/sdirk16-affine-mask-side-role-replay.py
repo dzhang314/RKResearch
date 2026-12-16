@@ -1,0 +1,278 @@
+#!/usr/bin/env python3
+"""The regular affine sole-mask T=a / third=1 / non-old-penultimate role has no real frame."""
+from sympy import QQ
+from sympy.polys.rings import ring
+assert __debug__
+
+def symbolic():
+    R,a,*moments=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
+    P,Y=ring("Y",R.to_domain())
+    G=P.ground_new
+    D=a**3-7*a*a+10*a-2
+    S2=a*a-4*a+2
+    H=(a-3)*(a-2)**2*(a-1)**3
+    E=4*a**3-24*a*a+39*a-17
+    t=a
+    b=2*a-1
+    Fs=(a-1)**2*S2*E
+    xs=2*D
+    cs=3*S2*D
+    kn=D*(-Y*Y+4*Y-2)-2*G(3*a-5)*(Y-1)*(Y-G(a))
+    n1,n2=kn[1,],kn[2,]
+    h=n2-3*D
+    cn0,cn1=cs+3*S2*n1/2+S2*h+h,S2*n2-h
+    cn=G(cn0)+G(cn1)*Y
+    Q=(Y-1)*(Y-G(a))*(Y-G(b))
+    QT=Q.exquo(Y-G(t))
+    J=lambda p:P.from_dict({(j+1,):c/(j+1)for (j,),c in p.items()})
+    mu=lambda p:J(p)-p
+    M=lambda p:sum(c*moments[j]for (j,),c in p.items())
+    Del=lambda p:M((Y-G(t))*mu(p))
+    assert G(cs)*mu(kn)+cn*kn==2*G(H)*Q
+    assert cn.evaluate(Y,R.one)==(a-3)*S2*(4*a*a-7*a+1)
+    kt=kn.evaluate(Y,t)
+    assert kt==-D*S2
+    kd=G(n1+n2*t)+G(n2)*Y
+    rho_n=(cn*kd-2*G(H)*QT).exquo(G(kt))
+    d0,d1,d2=Del(QT),Del(Q),Del(Y*Q)
+    Dp=G(d2)-G(d1)*Y
+    Ep=cn*G(d0)+rho_n*G(d1)
+    A=[M(Y**j*QT)for j in range(3)]
+    q=[M(Y**j*Q)for j in range(4)]
+    B=[G(q[j+1])-G(q[j])*Y for j in range(3)]
+    aa=[cn*G(A[j])+rho_n*G(q[j])for j in range(3)]
+    L=[Dp*aa[j]-Ep*B[j]for j in range(3)]
+    assert all(f.degree()<=2 for f in L)
+    F=L[0]*L[2]-L[1]*L[1]
+    Mz,Nz=L[0]*B[1]-L[1]*B[0],L[0]*B[2]-L[1]*B[1]
+    alpha=G(A[0])*B[1]-G(A[1])*B[0]
+    beta=G(A[2])*B[0]-G(A[1])*B[1]+Y*alpha
+    U=aa[0]*B[1]-aa[1]*B[0]
+    Wq=cn*G(A[0]*A[2]-A[1]*A[1])+rho_n*(G(A[0]*q[2]+A[2]*q[0]-2*A[1]*q[1])-alpha)
+    assert Mz==Dp*U
+    Rn=Dp*(U*kd+G(kt)*Wq)-G(kt)*Ep*beta
+    W=Rn+G(n2)*(Nz-Y*Mz)
+    DD=2*G(H)*((G(QT[1,])+Y)*Mz+Nz)-G(n2)*(G(cn0)*Mz+G(cn1)*Nz)-G(cn1)*Rn-G(kt)*Ep*U
+    assert W.degree()<=3 and DD.degree()<=2
+    def oldmodel(r):
+        F=G(S2*E*r.evaluate(Y,R.one))*Q.exquo(Y-1)
+        F+=G(2*E*r.evaluate(Y,a))*Q.exquo(Y-G(a))
+        F-=G(D*r.evaluate(Y,b))*Q.exquo(Y-G(b))
+        U=(kn*F-2*G(D*Fs)*r).exquo(Q)
+        return U,cn*U-2*G(H)*F
+    p2=3*a-5
+    pn=G(2*(a-2)*(a-1)*(2*a-3))-G(2*(a+1)*p2)*Y+G(p2)*Y*Y
+    ux1=-3*(a-1)*(2*a*a-10*a+11)
+    UX,BX=oldmodel(J(Y*kn))
+    XX=4*D*H*Fs
+    assert G(XX)*pn==G(4*E)*(G(XX)*Y+BX)
+    assert XX*ux1==2*E*cs*UX[1,]
+    al=G(mu(Y*kn).evaluate(Y,R.one))-Y*G(mu(kn).evaluate(Y,R.one))
+    be=G(mu(mu(kn)).evaluate(Y,R.one))
+    scale=D*H*(a-1)**2*S2
+    ps=[]
+    for j in range(5):
+        _,B=oldmodel(Y**j)
+        Ai=B*al-G(scale)*pn
+        Bi=B*be-G(scale)*(G(4*E)-pn)
+        g=G(cs)*Bi*W-Ai*DD
+        assert g.degree()<=5
+        ps.append(g)
+    A,t0=ring("a",QQ)
+    guards=(t0-1,t0-2,t0-3,3*t0-5,t0**3-7*t0*t0+10*t0-2,t0*t0-4*t0+2,4*t0**3-24*t0*t0+39*t0-17)
+    def group(v):
+        data={}
+        for (j,*m),c in v.items():
+            data.setdefault(tuple(m),{})[(j,)]=c
+        return {m:A.from_dict(p)for m,p in data.items()}
+    def sat(Q,d):
+        rows=[group(f.get((j,),R.zero))for f in Q for j in range(d+1)]
+        factors=[]
+        for g in guards:
+            n=0
+            while True:
+                qr=[{m:p.div(g)for m,p in row.items()}for row in rows]
+                if any(r for row in qr for q,r in row.values()):break
+                rows=[{m:q for m,(q,r)in row.items()}for row in qr];n+=1
+            factors.append(n)
+        out=[R.from_dict({(b,)+m:c for m,p in row.items()for (b,),c in p.items()})for row in rows]
+        return [out[k:k+d+1]for k in range(0,len(out),d+1)],factors
+    Fs,sg=sat([F],4)
+    Gs,sh=sat(ps,5)
+    assert sg==[0,0,0,0,0,0,0] and sh==[2,0,0,0,2,2,0]
+    assert all(p.degree(a)==14 for p in Fs[0])
+    assert all(p.degree(a)==20 for g in Gs for p in g)
+    return Fs[0],Gs
+
+def prove_saturation(F,G):
+    from math import comb
+    from functools import lru_cache
+    R=F[0].ring; a=R.gens[0]
+    D=a**3-7*a*a+10*a-2
+    S2=a*a-4*a+2
+    cs=3*S2*D
+    n1=4*D+2*(3*a-5)*(a+1)
+    n2=-D-2*(3*a-5)
+    h=n2-3*D
+    cn0,cn1=cs+3*S2*n1/2+S2*h+h,S2*n2-h
+    A,u=ring("a",QQ)
+    def divisible(p,g,n):
+        gs={}
+        for (j,*e),c in p.items():
+            gs.setdefault(tuple(e),{})[(j,)]=c
+        for v in gs.values():
+            A.from_dict(v).exquo(g**n)
+    def move(coeff,mid,den):
+        d=len(coeff)-1
+        return [sum(comb(k,j)*coeff[k]*mid**(k-j)*den**(d-k)for k in range(j,d+1))
+                for j in range(d+1)]
+    gs=[
+      (u-1,-cn0,cn1,3,[6,6,6,9,12],[9,9,9,9,12,15],18),
+      (u-2,-cn0,cn1,2,[4,4,4,6,8],[6,6,6,6,8,10],12),
+      (u-3,-cn0,cn1,1,[4,3,2,3,4],[5,4,3,3,4,5],10),
+      (4*u*u-7*u+1,R.one,R.one,1,[2,2,2,3,4],[2,2,2,3,4,5],4)]
+    assert all(cn1.evaluate(a,j)!=0 for j in (1,2,3))
+    for g,mid,den,h,fv,pv,expected in gs:
+        for arr,bounds in [(F,fv)]+[(P,pv)for P in G]:
+            for j,(X,v) in enumerate(zip(move(arr,mid,den),bounds)):
+                assert v>=j*h
+                divisible(X,g,v-j*h)
+        rows=[[999]*j+A[::-1]+[999]*(k-1-j)for A,k in ((fv,5),(pv,4))for j in range(k)]
+        @lru_cache(None)
+        def val(mask):
+            if not mask:return 0
+            row=rows[9-mask.bit_count()]
+            return min(row[j]+val(mask^(1<<j))for j in range(9)if (mask>>j)&1)
+        assert val((1<<9)-1)-20*h==expected
+    print("Exact old resultant valuations >= 18,12,10,4",flush=True)
+from pathlib import Path
+from runpy import run_path
+from math import isqrt
+base=Path(__file__).resolve().parent
+def audit(u,linked_data):
+    Ball,one,zero,peval,sep,margin,add,mul,scale,sub,cover,tighten,M,hull,mu,quo=(u[k]for k in
+      ("Ball","one","zero","peval","sep","margin","add","mul","scale","sub","cover","tighten","M","hull","mu","quo"))
+    F,G=symbolic()
+    prove_saturation(F,G)
+    pw=[[v**j for j in range(5)]for v in (M([zero]*i+[one])for i in range(7))]
+    def enc(p):
+        if not p:return [zero]
+        out=[zero]*(p.degree(p.ring.gens[0])+1)
+        for (j,*exp),c in p.items():
+            w=one*int(c.numerator)/int(c.denominator)
+            for i,k in enumerate(exp):w*=pw[i][k]
+            out[j]+=w
+        return out
+    F=list(map(enc,F))
+    rr=[list(j)for j in zip(u["R0"],u["R1"],u["R2"])]
+    P=[add(*(mul(r,enc(g[j]))for r,g in zip(rr,G)))for j in range(6)]
+    assert list(map(len,F))==[15]*5 and list(map(len,P))==[23]*6
+    ap=u["ap"]
+    res=ap["polynomial_det"](ap["sylvester"](F,P))
+    assert len(res)==159
+    sep(res[-1])
+    for cut,n in (([-one,one],18),([-2*one,one],12),([-3*one,one],10),([one,-7*one,4*one],4)):
+        for _ in range(n):
+            res=quo(res,cut)
+    assert len(res)==111
+    sep(res[-1])
+    aa=cover(res,75)
+    guard=[one,-7*one,4*one]
+    cc=cover(guard,95)
+    assert len(aa)==61 and len(cc)==2
+    bad=[]; nums=[0,0,0,0]
+    graphs=[0,0]
+    special_y=0
+    def ff(v):return (v.lo+v.hi)/(2*Ball.unit)
+    for r0,isC in [(box,False)for box in aa]+[(box,True)for box in cc]:
+        a=tighten(guard if isC else res,r0)
+        if a is None:a=r0
+        guards=(a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,a*a-4*a+2,4*a**3-24*a*a+39*a-17)
+        if any(g.contains0()for g in guards):
+            bad.append(("old guard",ff(a), (a.hi-a.lo)/Ball.unit)); continue
+        old=(one,a,2*a-one)
+        QT=hull((one,2*a-one))
+        K,C,gamma,Q,model,_=linked_data(u,old)
+        k=sep(peval(K,a))
+        q=[M([zero]*j+Q)for j in range(4)]
+        A0=[M([zero]*j+QT)for j in range(3)]
+        f=mu(K)
+        omega=u["omega_polynomial"](q,lambda x,y:x*y,lambda x,y:x-y)
+        Phi=quo(add(scale(mul(C,omega),k),scale(f,peval(omega,a))),[-a,one])
+        rho=scale(sub(mul(C,[K[1]+a*K[2],K[2]]),scale(QT,gamma)),one/k)
+        Del=lambda g:M(mul([-a,one],mu(g)))
+        s0,s1,s2=Del(QT),Del(Q),Del([zero]+Q)
+        Dp=[s2,-s1]
+        E=add(scale(C,s0),scale(rho,s1))
+        aa0=[add(scale(C,A0[j]),scale(rho,q[j]))for j in range(3)]
+        bb0=[[q[j+1],-q[j]]for j in range(3)]
+        L=[sub(mul(Dp,aa0[j]),mul(E,bb0[j]))for j in range(3)]
+        assert all(all(v.contains0()for v in l[3:])for l in L)
+        L=[l[:3]for l in L]
+        if isC:
+            # C(1)=0 forces f(1)=rho(1)=0, hence every L_j(1)=0.
+            L=[quo(l,[-one,one])for l in L]
+        Fy=sub(mul(L[0],L[2]),mul(L[1],L[1]))
+        loadp=[peval(p,a)for p in P]
+        if not margin(Fy[-1]):
+            bad.append(("F lead",ff(a),ff(Fy[-1])));continue
+        yb=cover(Fy,68)
+        nums[0]+=len(yb)
+        if isC:
+            special_y+=len(yb)
+        JX=[zero,zero]+[v/(j+2)for j,v in enumerate(K)]
+        Ux,Bx=model(JX);p=add([zero,one],Bx)
+        R=u["RT"](a);Ur,Br=model(R)
+        ff0=peval(JX,one)-peval(K,one)
+        ff1=peval(f,one)
+        gg0=peval(mu(f),one)
+        for y0 in yb:
+            y=tighten(Fy,y0)
+            if y is None:y=y0
+            if margin(peval(loadp,y)):nums[1]+=1;continue
+            Cy,fy,oy=(peval(g,y)for g in (C,f,omega))
+            Ay=fy*peval(Dp,y)*omega[2]-k*oy*peval(E,y)
+            ai= peval(Br,y)*(ff0-y*ff1)-peval(R,one)*peval(p,y)
+            bi= peval(Br,y)*gg0-peval(R,one)*(one-peval(p,y))
+            SX=p[2]*ai+(Ux[1]+peval(p,y))*bi
+            if margin(Ay):
+                z=a+peval(Dp,y)*peval(Phi,y)/Ay
+                nums[2]+=1
+                graphs[0]+=1
+            elif margin(SX):
+                ix=(p[1]+2*p[2]*(y+1))*ai+(y+Ux[0]+Ux[1]*(y+2))*bi
+                z=y+2-ix/SX
+                nums[2]+=1
+                graphs[1]+=1
+            else:
+                bad.append(("graph pivot",ff(a),ff(y),ff(Ay),ff(SX)));continue
+            sy=Cy*oy
+            N0=sy*peval(K,z)+fy*peval(omega,z)
+            d=sub(scale(f,sy),scale(mul(C,omega),fy))
+            dq=quo(d,[-y,one])
+            d0=peval(dq,z)
+            LX=p[1]+p[2]*(y+z);LR=Br[1]+Br[2]*(y+z)
+            HX=y+peval(Ux,z)+(z-y-2)*peval(p,y)
+            TR=peval(Ur,z)+(z-y-2)*peval(Br,y)
+            cuts=[LX*N0+HX*d0,LR*N0+TR*d0,LX*ai+HX*bi,LR*ai+TR*bi]
+            if max(map(margin,cuts)):nums[3]+=1;continue
+            bad.append(("unseparated",ff(a),ff(y),ff(z),[ff(c)for c in cuts],(a.hi-a.lo)/Ball.unit))
+    assert nums==[237,172,65,65] and not bad,(nums,bad)
+    print("Affine sole mask T=a / third 1 / non-old penultimate: 61+2 old boxes, 237 y lifts, 172 polynomial cuts and 65 graph cuts.")
+    print("Support and first-row graphs used:",graphs,"; first-clock boxes in the two C(1) fibres:",special_y)
+
+if __name__=="__main__":
+    run_path(str(base/"sdirk16-triple-port.py"))
+    from witness import Ball
+    saved=Ball.bits,Ball.unit
+    try:
+        Ball.bits=896
+        Ball.unit=1<<896
+        p=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))
+        p["prepare"]()
+        u=p["prepare"].__globals__
+        u["u"]["omega_guard"]()
+        h=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))
+        audit(u,h["linked_data"])
+    finally:
+        Ball.bits,Ball.unit=saved

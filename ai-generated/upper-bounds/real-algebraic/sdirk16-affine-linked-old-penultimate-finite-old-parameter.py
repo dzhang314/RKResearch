@@ -3,6 +3,7 @@
 from pathlib import Path
 from runpy import run_path
 from itertools import permutations
+from sys import argv
 
 assert __debug__
 base=Path(__file__).resolve().parent
@@ -26,7 +27,7 @@ def symbolic_guard():
     assert S.expand(om*bp-en*bv+et*br)==0
     assert S.expand(om*pd-en*vd+et*rd)==0
 
-def replay():
+def replay(check_singular=False):
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
     Ball.bits=896; Ball.unit=1<<896
@@ -137,6 +138,197 @@ def replay():
     print("Common-zero pivot: six padded (2,2) finite-parameter norms >2^63.")
 
 
+    if check_singular:
+        singular_fibres(u)
+
+
+def singular_fibres(u):
+    """The zero-model-pivot and zero-P2 fibres, leaving the regular branch alone."""
+    from itertools import permutations
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    (Ball,one,zero,peval,sep,margin,hull,RT,VT,add,mul,scale,sub,quo,cover,tighten,M)=(
+        u[k] for k in ("Ball","one","zero","peval","sep","margin","hull","RT","VT",
+                       "add","mul","scale","sub","quo","cover","tighten","M"))
+    link=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))["linked_data"]
+    _,ratios,_=run_path(str(base/"sdirk16-affine-linked-nonold-penultimate-finite.py"))["leading_polys"]()
+    A,a,*mom=ring("a,m0,m1,m2,m3,m4,m5,m6",QQ)
+    P,X=ring("X",A.to_domain())
+    G=P.ground_new
+    old=(A.one,a,2*a-1)
+    Q=(X-1)*(X-G(a))*(X-G(old[2]))
+    mean=lambda p:sum(c*mom[j] for (j,),c in p.items())
+    J=lambda p:P.from_dict({(j+1,):v/(j+1) for (j,),v in p.items()})
+    q=[mean(X**i*Q) for i in range(4)]
+    O=G(q[2]**2-q[1]*q[3])+G(q[0]*q[3]-q[1]*q[2])*X+G(q[1]**2-q[0]*q[2])*X**2
+    D=a**3-7*a*a+10*a-2
+    S2=a*a-4*a+2
+    H=(a-3)*(a-2)**2*(a-1)**3
+    Kn=D*(-X*X+4*X-2)-2*G(3*a-5)*(X-1)*(X-G(a))
+    n1,n2=Kn[1,],Kn[2,]
+    h=n2-3*D
+    Cn=G(3*S2*D+3*S2*n1/2+S2*h+h)+G(S2*n2-h)*X
+    assert G(3*S2*D)*(J(Kn)-Kn)+Cn*Kn==2*G(H)*Q
+    A1,t=ring("a",QQ)
+    guards=(t**3-7*t*t+10*t-2,t*t-4*t+2)
+    mu_h=[M([zero]*j+[one]) for j in range(7)]
+
+    def enc(p):
+        if not p:
+            return [zero]
+        deg=p.degree(p.ring.gens[0])
+        exp=max(max(m[1:]) for m in p)
+        powers=[[m**j for j in range(exp+1)] for m in mu_h]
+        out=[zero]*(deg+1)
+        for (j,*exps),c in p.items():
+            v=one*int(c.numerator)/int(c.denominator)
+            for i,e in enumerate(exps):
+                v*=powers[i][e]
+            out[j]+=v
+        return out
+
+    def deflate(p,orders):
+        groups={}
+        for (j,*exps),c in p.items():
+            groups.setdefault(tuple(exps),{})[(j,)]=c
+        factor=guards[0]**orders[0]*guards[1]**orders[1]
+        terms={}
+        for exps,cs in groups.items():
+            q=A1.from_dict(cs).exquo(factor)
+            for (j,),c in q.items():
+                terms[(j,)+exps]=c
+        return A.from_dict(terms)
+
+    def boxes(p,depth):
+        sep(p[-1])
+        return [tighten(p,b) or b for b in cover(p,depth)]
+
+    def case_data(a0,ti):
+        olds=(one,a0,2*a0-one)
+        K,C,gamma,Q,model,_=link(u,olds)
+        O=u["omega_polynomial"]([M([zero]*j+Q) for j in range(4)],
+                                lambda a,b:a*b,lambda a,b:a-b)
+        f=u["mu"](K)
+        UX,BX=model([zero,zero]+[v/(j+2) for j,v in enumerate(K)])
+        PX=add([zero,one],BX)
+        UR,BR=model(RT(olds[ti]))
+        return olds,K,C,O,f,PX,UX,BR,UR
+
+    def early(data,y,N,D):
+        _,_,_,_,_,p,Ux,B,Ur=data
+        Lx,Lr=[p[1]+p[2]*y,p[2]],[B[1]+B[2]*y,B[2]]
+        Hx=add([y],Ux,scale([-y-2,one],peval(p,y)))
+        Tr=add(Ur,scale([-y-2,one],peval(B,y)))
+        return add(mul(Lx,N),mul(Hx,D)),add(mul(Lr,N),mul(Tr,D))
+
+    def rank_projection(ti,pi):
+        T,tau,d=old[ti],old[pi],old[3-ti-pi]
+        Qd=Q.exquo(X-G(d))
+        DD=lambda p:mean((X-G(T))*(J(p)-p))
+        l=[mean(p) for p in (Q*Kn,X*Q*Kn,Q*Qd,X*Q*Qd)]
+        v=[DD(p) for p in ((X-G(d))*Kn,X*(X-G(d))*Kn,Q,X*Q)]
+        j=l[2]*v[3]-l[3]*v[2]
+        a0,a1=[l[i]*v[3]-v[i]*l[3] for i in range(2)]
+        b0,b1=[v[i]*l[2]-l[i]*v[2] for i in range(2)]
+        U=G(a1)+G(b1-a0)*X-G(b0)*X*X
+        V=G(2*H*j)*(X-G(d))-Cn*(G(a0)+G(b0)*X)-G(Cn[1,])*U
+        assert U.degree()<=2 and V.degree()<=1
+        v0,v1=[V.get((j,),A.zero) for j in range(2)]
+        u0,u1,u2=[U.get((j,),A.zero) for j in range(3)]
+        return (u0,u1,u2),(v0,v1),u2*v0*v0-u1*v0*v1+u0*v1*v1
+
+    roles=tuple(permutations(range(3),2))
+    dp=(5,5,7,6,7,6)
+    zero_a=((3,5),(3,6),(5,5),(4,5),(5,6),(4,5))
+    zero_y=((6,5),(4,6),(10,5),(6,5),(10,6),(8,5))
+    zero_z=((12,5),(8,6),(20,5),(12,5),(18,6),(16,5))
+    rank_deg=(18,21,21,22,24,22)
+    rank_factors=((3,2),(2,2),(3,2),(2,3),(2,2),(2,3))
+    rank_a=(16,17,17,14,20,16)
+    rank_z=(42,47,43,38,52,46)
+    rd_count=(4,4,6,2,6,2)
+    old_ball=([one],[zero,one],[-one,2*one])
+    rd_cuts=[]; rank_cuts=[]; zero_cuts=[[],[]]
+    slopes=[]
+    for i,(ti,pi) in enumerate(roles):
+        di=3-ti-pi
+        tb,db=old_ball[ti],old_ball[di]
+        R=[add([c0],scale(tb,c1),scale(mul(tb,tb),c2))
+           for c0,c1,c2 in zip(u["R0"],u["R1"],u["R2"])]
+        Rd=R[-1]
+        for c in R[-2::-1]:
+            Rd=add(mul(Rd,db),c)
+        aa=boxes(Rd,95)
+        assert len(aa)==rd_count[i]
+        for a0 in aa:
+            olds=(one,a0,2*a0-one)
+            rd_cuts.append(peval(VT(olds[ti]),olds[di]))
+
+        U,V,pr=rank_projection(ti,pi)
+        cut=deflate(pr,rank_factors[i])
+        assert cut.degree(a)==rank_deg[i]
+        aa=boxes(enc(cut),85)
+        assert len(aa)==rank_a[i]
+        Ud,Vd=list(map(enc,U)),list(map(enc,V))
+        cuts=[]
+        for a0 in aa:
+            v0,v1=[peval(p,a0) for p in Vd]
+            # All boxes are checked: no discarded zero-slope fibre.
+            slopes.append(sep(v1))
+            y=-v0/v1
+            data=case_data(a0,ti)
+            _,K,C,Om,f,*_=data
+            sy,fy=peval(C,y)*peval(Om,y),peval(f,y)
+            N=add(scale(K,sy),scale(Om,fy))
+            D0=quo(sub(scale(f,sy),scale(mul(C,Om),fy)),[-y,one])
+            EX,ER=early(data,y,N,D0)
+            if not margin(EX[-1]):
+                EX,ER=ER,EX
+            assert len(EX)==len(ER)==4
+            cuts.extend(peval(ER,z) for z in boxes(EX,75))
+        assert len(cuts)==rank_z[i]
+        rank_cuts.extend(cuts)
+
+        target=Q.exquo(X-G(old[pi]))*O
+        poly=mean((X-G(old[ti]))*(J(target)-target))
+        assert poly.degree(a)==dp[i]
+        pair=((0,1),(0,2),(1,2)).index(tuple(sorted((ti,pi))))
+        for mode,pp in enumerate((poly,ratios[pair])):
+            aa=boxes(enc(pp),87)
+            assert len(aa)==zero_a[i][mode]
+            first_count=0
+            cuts=[]
+            for a0 in aa:
+                data=case_data(a0,ti)
+                olds,K,C,Om,f,*_=data
+                T,tau=olds[ti],olds[pi]
+                Ot,Kt=sep(peval(Om,tau)),sep(peval(K,tau))
+                Hs=quo(add(scale(f,Ot),scale(mul(C,Om),Kt)),[-tau,one])
+                Ns=quo(sub(scale(K,Ot),scale(Om,Kt)),[-tau,one])
+                if mode==1:
+                    Hs=quo(Hs,[-T,one])
+                    Ns=quo(Ns,[-T,one])
+                ys=boxes(Hs,87)
+                first_count+=len(ys)
+                for y in ys:
+                    Ds=quo(Hs,[-y,one])
+                    EX,ER=early(data,y,Ns,Ds)
+                    assert len(EX)==len(ER)==3-mode
+                    if margin(EX[-1])<margin(ER[-1]):
+                        EX,ER=ER,EX
+                    cuts.extend(peval(ER,z) for z in boxes(EX,80))
+            assert first_count==zero_y[i][mode] and len(cuts)==zero_z[i][mode]
+            zero_cuts[mode].extend(cuts)
+    assert len(rd_cuts)==24 and min(map(margin,rd_cuts))>Ball.unit//8
+    assert len(slopes)==100 and min(map(margin,slopes))>Ball.unit//(1<<24)
+    assert len(rank_cuts)==268 and min(map(margin,rank_cuts))>Ball.unit//(1<<24)
+    assert [len(c) for c in zero_cuts]==[86,32]
+    assert min(map(margin,zero_cuts[0]+zero_cuts[1]))>Ball.unit//(1<<24)
+    print("Affine old-penultimate rank: 24 R(d) boxes and 100 old boxes with linear y; 268 second cuts >2^-24.")
+    print("Identically zero P2 excluded: 24+32 old boxes, 44+32 first lifts, 86+32 second cuts >2^-24.")
+
+
 if __name__=='__main__':
+    assert argv[1:] in ([],["--singular"])
     symbolic_guard()
-    replay()
+    replay(check_singular=bool(argv[1:]))

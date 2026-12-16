@@ -1520,7 +1520,173 @@ linear equation from (17). It does not exclude the
 remaining regular frames or claim any unrestricted
 stage bound.
 
+### The remaining regular side-terminal, third-1 role is empty
+
+**Scope.** Keep the real fixed-head causal six-site chart, its actual
+feed/protected/adjoint and nonzero-share/distinctness hypotheses,
+nonzero grouped defect mean and absence of a length-three pure
+mean kernel. Use distinct affine old clocks \(1,a,b=2a-1\) with
+\(\gamma K(1)K(a)K(b)\ne0\), separate \(a=5/3\), and take the sole
+mask at the terminal \(T=a\). The first two live clocks \(y,z\)
+and the penultimate \(w\) are non-old, and the actual third live
+clock is \(1\). This role is impossible. No other terminal,
+third-clock or mask role is excluded here.
+
+Use the shared singular-Hankel and \(D_*=0\) exclusions, and normalize
+the penultimate model \(Q_TH\) by \(H(T)=1\). After those shared
+reductions the present result subsumes the previous \(V_z=0\)-only
+result in this role; no sign or vanishing assumption on \(V_z\)
+is used. The historical
+[zero-response replay](sdirk16-affine-mask-side-second-defect.py)
+is unchanged (SHA-256 \(\texttt{fe09e8bad42f4683cc20fe28c7a6703fc3e4f41baa2c0e16250dc4fdd36a4ed9}\)).
+
+#### A quartic and a paid third-row quintic
+
+With \(d_0,d_1,d_2,D_*,E_*,\rho,k\) as above, put
+\[
+ \begin{aligned}
+ A_j&\coloneqq\mathcal M(X^jQ_T),& q_j&\coloneqq\mathcal M(X^jQ),\\
+ a_j&\coloneqq C(y)A_j+\rho(y)q_j,&
+ b_j&\coloneqq q_{j+1}-y q_j,&
+ L_j&\coloneqq D_*a_j-E_*b_j .
+ \end{aligned}
+\]
+The three \(L_j\) are the first three moments of \(Q_TH\) times
+\(C(y)D_*\), so they are a common nonzero multiple of
+\((1,w,w^2)\). Thus \(F\coloneqq L_0L_2-L_1^2=0\), and each
+\(L_j\) has degree at most two in \(y\) by cancellation of the
+highest \(\rho\)-terms. Set
+\(M_z=L_0b_1-L_1b_0,\ N_z=L_0b_2-L_1b_1\).
+Scalar completion at the actual sites gives \(M_z=L_0D_z\ne0\)
+and \(z=N_z/M_z\).
+
+For a reusable simplification of the third-row comparison, use
+\[
+ \begin{aligned}
+ W&=D_*\bigl(\gamma Q_T(y)+C(y)K_2(z-y)\bigr)+k(z-y)E_*,\\
+ D'&=D_*\bigl(\gamma C(y)Q_T[y,z]-\gamma C_1Q_T(y)
+                   -C(y)C(z)K_2\bigr)-k C(z)E_*,
+ \end{aligned}
+\]
+where \(C_j,K_j\) are clock-polynomial coefficients. Substituting
+\(H\) and \(C(y)D_*H_2+E_*=0\) in the physical
+\(V_z=K(z)-kH(z)\), \(\delta=\gamma Q(z)-C(z)V_z\),
+gives
+\[
+ (W,D')=\frac{C(y)D_*}{(z-T)(z-y)}
+                    ((z-y)V_z,\delta).
+\]
+Let \(U=a_0b_1-a_1b_0\), \(P_0=a_0a_2-a_1^2\),
+\(B_0=a_2b_0-a_1b_1\). The exact scalar identities
+\[
+ M_z=D_*U,\qquad E_* N_z=D_*(D_*P_0-E_*B_0)-F
+\]
+remove the redundant normalization. In detail, write
+\[
+ \begin{aligned}
+ \alpha&=A_0b_1-A_1b_0,& \beta&=A_2b_0-A_1b_1+y\alpha,\\
+ S&=C(y)(A_0A_2-A_1^2)
+       +\rho(y)(A_0q_2+A_2q_0-2A_1q_1-\alpha),\\
+ G&=D_*\bigl(U K[y,T]+kS\bigr)-kE_*\beta,\\
+ \overline W&=G+K_2(N_z-yM_z),\\
+ \overline D&=\gamma\bigl(([X]Q_T+y)M_z+N_z\bigr)
+                -K_2(C_0M_z+C_1N_z)-C_1G-kE_*U .
+ \end{aligned}
+\]
+Here \(P_0-\rho U=C(y)S\) and \(B_0+yU=C(y)\beta\).
+After substituting \(z=N_z/M_z\), direct expansion gives
+\(M_zW=D_*C(y)\overline W-kF\) and
+\(M_zD'=D_*C(y)\overline D+kC_1F\).
+On an actual frame \((\overline W,\overline D)\) is therefore
+proportional to the physical pair. The third-row receipt (16)
+requires
+\(B_i\overline W-A_i\overline D=0\), with \(i=1\).
+The degrees of the two simplified coordinates in \(y\) are
+at most three and two, so this condition has degree at most
+five. No \(V_z\) is divided out. The rank-one and normalization
+identities in this paragraph apply to every old terminal in
+the same mask/penultimate setting.
+
+#### Exact pole saturation for this role
+
+The replay forms \(F\) and the quintic in a rational polynomial
+ring before enclosing the sealed moments. Use the same
+\(K_n=2DK,C_n=(3S_2D)C,H_0,F_s\) and exact interpolation
+numerator as in the earlier side-terminal replay.
+Here \(k_n=K_n(a)=-D S_2\), and
+\((C_nK_n[y,T]-2H_0Q_T)/k_n=(3S_2D)\rho\) is an exact
+polynomial quotient. The quartic is scaled by \((3S_2D)^2\).
+In the third comparison use \(A_i,B_i\) scaled by
+\(4DH_0F_s\), \(\overline W\) by \(2D(3S_2D)\), and
+\(\overline D\) by \(2D(3S_2D)^2\), so the two monomials
+have the same scale. The resulting quintic has a common exact
+factor \((a-1)^2D^2S_2^2\), already nonzero in the chart.
+After these operations the quartic coefficients have
+\(a\)-degree at most 14; the quintic coefficients have degree at
+most 20 per monomial terminal model, hence at most 22 after
+inserting \(R_a\). The padded \((4,5)\) Sylvester determinant
+has degree at most \(5\cdot14+4\cdot22=158\), with separated
+leading coefficient. It is a necessary projection at all
+actual solutions, even at a lifted drop in degree.
+
+The following factors are removed **exactly**, not inferred
+from small intervals around forbidden abscissae. For each
+guard \(t\) in the table change the first variable to
+\(y=(p+t^h Y)/q\). Here \(p=-C_{n,0},q=C_{n,1}\) at the
+three old poles, and \(p=q=1\) for \(t=4a^2-7a+1\).
+The replay proves the displayed lower bounds on the
+coefficient valuations in ascending \(Y\) powers, after
+multiplying the transformed quartic and quintic by \(q^4,q^5\).
+
+| \(t\) | \(h\) | Quartic valuations | Quintic valuations | Resultant valuation at least |
+| --- | ---: | --- | --- | ---: |
+| \(a-1\) | 3 | \(6,6,6,9,12\) | \(9,9,9,9,12,15\) | 18 |
+| \(a-2\) | 2 | \(4,4,4,6,8\) | \(6,6,6,6,8,10\) | 12 |
+| \(a-3\) | 1 | \(4,3,2,3,4\) | \(5,4,3,3,4,5\) | 10 |
+| \(4a^2-7a+1\) | 1 | \(2,2,2,3,4\) | \(2,2,2,3,4,5\) | 4 |
+
+The proof of the last column uses the minimum sum over Sylvester
+transversals. Changing variables multiplies the resultant by
+\(q^{20}t^{20h}\), with \(q\) a unit at the indicated factor.
+Subtract \(20h\) from the minimum sum. The exact coefficient
+divisibilities are checked before enclosing any head data;
+in particular no approximate multiplicity, sign near a pole or
+numerical leading-degree trimming is used.
+
+The deflated degree-110 polynomial has a complete signed Bernstein
+cover of 61 real \(a\)-boxes. The linear poles are forbidden, but
+the two roots of \(4a^2-7a+1\) need separate checks:
+\(C(1)=0\) there since \(C_n(1)=(a-3)S_2(4a^2-7a+1)\).
+Then \(f(1)=\rho(1)=0\), so all three \(L_j\) have the exact
+factor \(y-1\). Since a genuine \(y\) is non-old, use the
+reduced quartic \(F/(y-1)^2\) at those two \(a\)-fibres.
+Both reductions have degree two and both real covers contain
+two first-clock boxes. This keeps all admissible nearby
+first clocks and discards only the exact forbidden \(y=1\)
+on the two special fibres.
+
+There are 237 first-clock boxes across the 61 ordinary boxes
+and the two special fibres. The paid quintic separates on
+172. In each of the remaining 65, reconstruct \(z\) by the
+support graph (11b), or by the paid affine third-row equation
+when its slope separates. Every such lifted box fails at least
+one of the two genuine early cardinal comparisons or one of
+the two paid third-row comparisons. There are no remaining
+pole, degree, denominator or unresolved graph boxes.
+
+The [full-role replay](sdirk16-affine-mask-side-role-replay.py)
+uses the existing sealed-head/model and padded Sylvester
+implementations. It constructs one old-parameter projection
+for this role and checks its entire real lift cover. The degree
+and valuation calculations are for this role, while the
+quartic and the simplified paid coordinates above are not
+specialized to its chronological placement.
+
 ### The second clock has nonzero defect in the side-terminal, third-1 chronology
+
+*Historical slice.* The full-role exclusion above supersedes this
+zero-response-only result in the same chronology. The original argument
+and its exact replay are retained.
 
 **Scope.** Keep the regular affine sole-terminal-mask case, with two
 non-old initial clocks \(y,z\) and non-old penultimate \(w\).

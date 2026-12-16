@@ -27,13 +27,16 @@ def symbolic_guard():
     assert S.expand(om*bp-en*bv+et*br)==0
     assert S.expand(om*pd-en*vd+et*rd)==0
 
-def replay(check_singular=False):
+def replay(check_singular=False,check_zero_response=False):
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
     Ball.bits=896; Ball.unit=1<<896
     P=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))
     P["prepare"]()
     u=P["prepare"].__globals__
+    if check_zero_response:
+        zero_second_response(u)
+        return
     (one,zero,peval,sep,margin,hull,RT,VT,add,mul,scale,sub,quo,cover,tighten,M,
      xap,xsc,xmul,xeval,lift,minus,pyn)=(u[k]for k in ("one","zero","peval","sep","margin","hull","RT","VT","add","mul","scale","sub","quo","cover","tighten","M",
      "xap","xsc","xmul","xeval","lift","minus","pyn"))
@@ -391,7 +394,152 @@ def singular_fibres(u):
     print("Identically zero P2 excluded: 24+32 old boxes, 44+32 first lifts, 86+32 second cuts >2^-24.")
 
 
+def zero_second_polys():
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    A,a,*coef=ring("a,r0,r1,r2,r3,r4,m0,m1,m2,m3,m4,m5,m6",QQ)
+    rr,mm=coef[:5],coef[5:]
+    P,X=ring("X",A.to_domain()); G=P.ground_new
+    b=2*a-1
+    D=a**3-7*a*a+10*a-2
+    S2=a*a-4*a+2
+    H=(a-3)*(a-2)**2*(a-1)**3
+    Eb=4*a**3-24*a*a+39*a-17
+    Fs=(a-1)**2*S2*Eb
+    cs=3*S2*D
+    Kn=D*(-X*X+4*X-2)-2*G(3*a-5)*(X-1)*(X-G(a))
+    n1,n2=Kn[1,],Kn[2,]
+    h=n2-3*D
+    Cn=G(cs+3*S2*n1/2+S2*h+h)+G(S2*n2-h)*X
+    qb=(X-1)*(X-G(a)); Q=qb*(X-G(b))
+    mean=lambda f:sum(c*mm[j]for(j,),c in f.items())
+    J=lambda f:P.from_dict({(i+1,):c/(i+1)for(i,),c in f.items()})
+    DD=lambda f:mean((X-1)*(J(f)-f))
+    assert G(cs)*(J(Kn)-Kn)+Cn*Kn==2*G(H)*Q
+    l0,l1,l2,l3=[mean(f)for f in (Q*Kn,X*Q*Kn,Q*qb,X*Q*qb)]
+    z0,z1,z2,z3=[DD(f)for f in ((X-G(b))*Kn,X*(X-G(b))*Kn,Q,X*Q)]
+    L0,L1=G(2*H)*(X-G(b)),G(2*H)*X*(X-G(b))
+    det3=lambda l,v,g: l[0]*(v[1]*g[2]-v[2]*g[1])-l[1]*(v[0]*g[2]-v[2]*g[0])+l[2]*(v[0]*g[1]-v[1]*g[0])
+    g0=det3((G(l0),G(l1),G(l3)),(G(z0),G(z1),G(z3)),(L0,L1,Cn*X))
+    g1=det3((G(l0),G(l1),-G(l2)),(G(z0),G(z1),-G(z2)),(L0,L1,-Cn))
+    assert g0.degree()<=2 and g1.degree()<=2
+    R=sum(G(r)*X**j for j,r in enumerate(rr))
+    F=G(S2*Eb*R.evaluate(X,A.one))*Q.exquo(X-1)+G(2*Eb*R.evaluate(X,a))*Q.exquo(X-G(a))-G(D*R.evaluate(X,b))*Q.exquo(X-G(b))
+    U=(Kn*F-G(2*D*Fs)*R).exquo(Q)
+    B=Cn*U-2*G(H)*F
+    p2=3*a-5
+    px=G(2*(a-2)*(a-1)*(2*a-3))-G(2*(a+1)*p2)*X+G(p2)*X*X
+    ux1=-6*(a-1)*(2*a*a-10*a+11)
+    h0=G(4*Eb)*X+G(px[0,])-(X+2)*px
+    h1=G(ux1)+px
+    t0=G(cs*U[0,])-(X+2)*B
+    t1=G(cs*U[1,])+B
+    t=h1*t0-h0*t1
+    g=h1*g0-h0*g1
+    assert (t.degree(),g.degree())==(3,5)
+    A1,k=ring("a",QQ)
+    guards=(k-1,k-2,k-3,3*k-5,k**3-7*k*k+10*k-2,k*k-4*k+2,4*k**3-24*k*k+39*k-17)
+    def group(f):
+        out={}
+        for (i,*es),c in f.items():
+            out.setdefault(tuple(es),{})[(i,)]=c
+        return {es:A1.from_dict(rows)for es,rows in out.items()}
+    def raw(f):
+        return {j:group(v)for (j,),v in f.items()}
+    def unpack(d):
+        return P.from_dict({(j,):A.from_dict({(i,)+es:v for es,f in cs.items()for (i,),v in f.items()})for j,cs in d.items()})
+    def sat(f,ps=guards):
+        f=raw(f)
+        counts=[]
+        for v in ps:
+            n=0
+            while True:
+                quot={j:{es:g.div(v)for es,g in frob.items()}for j,frob in f.items()}
+                if any(r for cs in quot.values()for _,r in cs.values()):break
+                f={j:{es:q for es,(q,_) in cs.items()}for j,cs in quot.items()}
+                n+=1
+            counts.append(n)
+        return unpack(f),counts
+    ff=[]
+    for f,orders,degrees in ((t,[2,0,0,0,1,1,1],[6,6,6,6]),
+                              (g,[0,0,0,0,1,0,0],[14,14,14,12,12,11])):
+        p,cs=sat(f)
+        assert cs==orders
+        assert [p[j,].degree(a)for j in range(p.degree()+1)]==degrees
+        ff.append(p)
+    # At a=1 both stripped polynomials have the common root y=0.
+    assert ff[0][0,].evaluate(a,1)==ff[1][0,].evaluate(a,1)==0
+    return A,a,ff,t0,t1
+
+
+def zero_second_response(u):
+    from witness import Ball
+    (one,zero,peval,sep,margin,add,scale,quo,cover,tighten,M,RT,hull,mu)=(
+        u[k]for k in ("one","zero","peval","sep","margin","add","scale","quo","cover","tighten","M","RT","hull","mu"))
+    ap=u["ap"]
+    A,a,fs,t0,t1=zero_second_polys()
+    vs=RT(one)+[M([zero]*j+[one])for j in range(7)]
+    pw=[[one,v,v*v]for v in vs]
+    def enc(F):
+        if not F:return [zero]
+        o=[zero]*(F.degree(a)+1)
+        for (j,*es),c in F.items():
+            b=one*int(c.numerator)/int(c.denominator)
+            for i,e in enumerate(es):
+                if e:b*=pw[i][e]
+            o[j]+=b
+        return o
+    def poly(P):
+        return [enc(P.get((j,),A.zero))for j in range(P.degree()+1)]
+    es=[poly(p)for p in fs]
+    pr=ap["polynomial_det"](ap["sylvester"](*es))
+    assert len(pr)==73
+    sep(pr[-1])
+    pr=quo(pr,[-one,one])
+    assert len(pr)==72
+    oldboxes=cover(pr,90)
+    assert len(oldboxes)==29
+    h0,h1=map(poly,(t0,t1))
+    first_cuts=[]; second_cuts=[]; t_slopes=[]
+    total_y=0
+    for px in oldboxes:
+        a=tighten(pr,px) or px
+        old=(one,a,2*a-one)
+        for g in (a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,
+                  a*a-4*a+2,4*a**3-24*a*a+39*a-17):
+            sep(g)
+        t,g=[[peval(p,a)for p in f]for f in es]
+        sep(t[-1])
+        Y0=cover(t,85)
+        total_y+=len(Y0)
+        K,C=ap["old_data"](a)
+        Q=hull(old)
+        f=mu(K)
+        m=[M([zero]*j+Q)for j in range(4)]
+        O=u["omega_polynomial"](m,lambda a,b:a*b,lambda a,b:a-b)
+        TF0,TF1=([peval(p,a)for p in h]for h in (h0,h1))
+        for y0 in Y0:
+            y=tighten(t,y0) or y0
+            g_y=peval(g,y)
+            if margin(g_y):
+                first_cuts.append(g_y)
+                continue
+            ts=sep(peval(TF1,y))
+            z=-peval(TF0,y)/ts
+            N0=add(scale(K,peval(C,y)*peval(O,y)),scale(O,peval(f,y)))
+            t_slopes.append(ts)
+            second_cuts.append(peval(N0,z))
+    assert (total_y,len(first_cuts),len(second_cuts))==(69,40,29)
+    assert min(map(margin,first_cuts))>Ball.unit//64
+    assert min(map(margin,second_cuts))>Ball.unit//(1<<13)
+    print("Affine linked old terminal 1 / old penultimate a: V_z=0 impossible.")
+    print("Degree-71 exact projection: 29 old boxes, 69 y lifts; 40 affine-minor and 29 cardinal cuts.")
+    print("All lifted scaled T_R z-slopes are separated; minimum strict dyadic exponent:",
+          min(map(margin,t_slopes)).bit_length()-Ball.bits-2)
+
+
 if __name__=='__main__':
-    assert argv[1:] in ([],["--singular"])
+    assert argv[1:] in ([],["--singular"],["--zero-second-response"])
     symbolic_guard()
-    replay(check_singular=bool(argv[1:]))
+    replay(check_singular=argv[1:]==["--singular"],
+           check_zero_response=argv[1:]==["--zero-second-response"])

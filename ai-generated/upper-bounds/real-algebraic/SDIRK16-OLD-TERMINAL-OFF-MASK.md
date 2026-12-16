@@ -2569,3 +2569,56 @@ distinct non-old roots \(z,w\).
 Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py --singular` for the terminal-fibre and both singular checks.
 The default replay and all previously checked
 finite-parameter samples are unchanged.
+
+### The second response cannot vanish at \(T=1,\tau=a\)
+
+**Scope.** Keep the regular real order-ten fixed-head width-sixteen causal six-site chart, actual feed, protected isolation, adjoint, distinctness and nonzero shares, nonzero mean defect and no paid length-three pure mean kernel. The old labels are \(1,a,b=2a-1\); there are no masks, \(T=1,\tau=a\), both starts \(y,z\) are non-old and the second strict coefficient is nonzero. Keep \(\gamma K(1)K(a)K(b)\ne0\) and set aside \(a=5/3\). Then \(V_z\ne0\), regardless of whether the actual third live label is \(b\) or the other non-old clock. No regular nonzero-response frame or unrestricted stage count is decided.
+
+#### Use a linear model for the zero-response fibre
+
+Use \(Q,K,C,\gamma,f=(J-I)K\), the two actual early rows \(r_X=(L_X,H_X)\), \(r_R=(L_R,T_R)\) and the homogeneous endpoint model \(G\) from the preceding old-penultimate proof. The paid \(\omega\ne0\) guard makes \(G\) an actual nonzero combination with zero corrected line. It has \(G(b)=0\), \(B_G(y)=0\), zero actual means at \(y,z\), and
+\[
+     \mathcal M((X-1)(X-a)G)=\Delta_1(G)=0,\qquad
+     \Delta_1(F)=\mathcal M((X-1)(J-I)F).
+\]
+These moment rows are paid for \(R_1,R_a,V_1\); the homogeneous combination uses no new moment.
+
+Suppose \(V_z=0\), so \(u_z=K(z)\). The zero corrected line and second mean give \(G(z)-K(z)F_G(z)=0\). Write \(Q_b=(X-1)(X-a)\) and \(G=(X-b)KI+QJ_G\), with \(I,J_G\) affine, exact by old interpolation \(F_G=(X-b)I\). Since \(Q(z)\ne0\), this implies \(J_G(z)=0\), including the case \(J_G\equiv0\). With \(K_n=2DK\), absorb the nonzero scale into \(I\) and use the basis
+\[
+                      G=(X-b)K_n(I_0+I_1X)+s\,Q(X-z).
+\]
+The actual entered coefficients \((I_0,I_1,s)\) are not all zero. Let \(S_2=a^2-4a+2\), \(H=(a-3)(a-2)^2(a-1)^3\), \(C_n=3S_2DC\), with the usual \(D=a^3-7a^2+10a-2\). The three rows on those coefficients are the two paid functionals above and, from \(B_G(y)=0\),
+\[
+       (2H(y-b),\ 2Hy(y-b),\ C_n(y)(y-z)).
+\]
+Indeed \(F_G=(X-b)2D(I_0+I_1X)\) and \(U_G=-s(X-z)\), so \(B_G(y)\) is the latter row times \(-D/H\). Their determinant \(G_0+zG_1\) is affine in \(z\), with \(y\)-degree at most two in its coefficients. Neither \(s\) nor a coefficient pivot is divided out.
+
+#### Two affine minors and a 71-degree old projection
+
+The actual nonzero \(\delta=\gamma Q(z)\) gives \(H_X=T_R=0\). Use polynomial numerators \(h_0+zh_1,\ t_0+zt_1\) for those expressions. Their old scales are \(4E_b\) and \(2H F_s\), where \(E_b=4a^3-24a^2+39a-17\) and \(F_s=(a-1)^2S_2E_b\). All are nonzero by the fixed entrance:
+\(K(a)=-S_2/2\), \(K(b)=-S_2E_b/(2D)\), and \(\gamma=H/(3S_2D^2)\).
+The replay uses the same exact interpolation numerator
+\[
+ \begin{aligned}
+ F_sF_R&=S_2E_bR(1)Q_1+2E_bR(a)Q_a-DR(b)Q_b,\\
+ U_n&=(K_n F_sF_R-2DF_sR)/Q,\quad
+ B_n=C_nU_n-2H F_s F_R,
+ \end{aligned}
+\]
+where \(R=R_1\). Thus \(2HF_s\,T_R=3S_2D\,U_n(z)+(z-y-2)B_n(y)\).
+The \(H_X\) numerator uses the published \(4E_b\) scale of
+\(p_X\) and \(U_{J(XK)}/\gamma\) in the same affine family.
+
+The true common second clock requires
+\[
+ F_1=h_1t_0-h_0t_1=0,\qquad F_2=h_1G_0-h_0G_1=0.
+\]
+These are padded affine minors, even if \(h_0=h_1=0\) at a specialization. In the exact polynomial ring in the formal moments and the five terminal coefficients, \(F_1,F_2\) have \(y\)-degrees 3 and 5. Their coefficientwise old deflations are precisely \((a-1)^2DS_2E_b\) and \(D\), respectively, among the guarded factors. The reduced coefficients in ascending \(y\) order have old degrees \((6,6,6,6)\) and \((14,14,14,12,12,11)\). Therefore their padded \((3,5)\) Sylvester resultant has degree at most \(5\cdot6+3\cdot14=72\). Its degree-72 coefficient separates in the exact sealed enclosure. At \(a=1\) both reduced rows have the exact root \(y=0\), shown symbolically before enclosure, so an exact division by the forbidden \(a-1\) leaves degree 71. No other parameter factor or suspected collision is discarded.
+
+The complete signed Bernstein cover has **29 old boxes**, and every old-family divisor above and \(3a-5\) separates on every box. The leading coefficient of the actual reduced \(F_1\) is separated in each; its cover gives **69 first-clock lifts**. The other reduced affine minor cuts 40 with margin \(>2^{-6}\). On every remaining 29 the actual scaled \(T_R\) coefficient \(t_1(y)\) is separated (strict dyadic lower bound \(2^{-4}\)), so the necessary lift is \(z=-t_0(y)/t_1(y)\). No \(H_X\) slope or penultimate pivot is required in these graph lifts. At each the necessary scalar
+\[
+                    N_0(z)=C_y\Omega(y)K(z)+f(y)\Omega(z)=0
+\]
+fails by \(>2^{-13}\). This last polynomial is the \(V_z\) numerator of the actual cardinal identities, not a divided test at a near collision. All cases within the stated response-zero scope fail.
+
+Run `sdirk16-affine-linked-old-penultimate-finite-old-parameter.py --zero-second-response` beside the same tracked provider. The default and `--singular` commands remain unchanged.

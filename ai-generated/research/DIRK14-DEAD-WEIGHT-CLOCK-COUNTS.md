@@ -7649,10 +7649,9 @@ sevenths have at least two independent silent reads,
 a contradiction.
 
 **An actual one-raw consumer.** In §15.36 suppose \(i_4=15\)
-and \(f_5^-=4\), the four newest nonterminal weighted
-clocks are proper, and the sole later dead clock differs
-from all four. Then the test just proved applies with
-\(k=5\). The [clock quotient in the sixth-surplus proof](DIRK-SIXTH-SURPLUS.md#remove-the-invariant-part)
+and \(f_5^-=4\), with four proper newest nonterminal
+weighted clocks. There is one strict late raw.
+The [clock quotient in the sixth-surplus proof](DIRK-SIXTH-SURPLUS.md#remove-the-invariant-part)
 gives \(F_6^-=F_5^-+YF_5^-\): its noninvariance test
 uses only the actual single gain and the inherited scalar
 moments, not the other gains of that reductio. The
@@ -7671,18 +7670,81 @@ with \(n\le2\) factors the normalized integral has unit
 residue \((-1)^n/[(n+1)(n+2)]\), and when \(n=3\) its
 leading term uniquely has denominator \(5\).
 
-The sole late raw is fifth-detected as well: invisibility
-would make its degree-zero through four scalar reads zero
-on at most four strict seeded labels, killing all taps
-as there is no earlier raw. Its zero seed would then
-contradict full reverse \(E_{11}^-\). Finally the first
-proper seed has nonzero true cubic \(u_1^3g_{u_1}/6\), and
-the next proper seed is read by the true fourth mark
-\(X(X-u_1)(X-u_2)\), which vanishes on the entire marked
-prefix and has unit integral by the same two-factor
-guard. These are the two required weighted anchors.
-The conclusion here is only at most five forward active
-cubic labels in the stated one-raw branch.
+The sole late raw \(\tau\) is fifth-detected: invisibility
+would give zero degree-zero through four scalar reads on at
+most four strict seeded labels, killing all taps (there is
+no earlier raw). Its zero seed would then contradict full
+reverse \(E_{11}^-\). The first proper seed has true cubic
+\(u_1^3g_{u_1}/6\ne0\); the next is read by the genuine
+fourth mark \(X(X-u_1)(X-u_2)\), whose actual inputs vanish
+through its row and whose integral is nonzero by the same
+two-factor guard. These give the two weighted anchors.
+
+* **Different late raw clock.** If \(\tau\) has a clock
+  different from the four seeded proper labels, this gives
+  a fifth eligible detection, including a nonliteral dead
+  numerical zero. Thus at most five forward cubic labels
+  are active.
+* **Adjacent proper weighted row.** Suppose \(i_3=14\), its
+  clock \(a\) is proper, and the sole raw shares a clock
+  \(\mu\) with the four earlier proper seeds \(K\). If this
+  fifth weighted row were fifth-clean it would be
+  sixth-clean. Normalize its nonzero seeds to one. Its
+  actual row \(\beta\) then integrates degree-five marks
+  on \(0,K,a\) and kills true fifth inputs. The sole raw
+  has seed zero and the current label is unique through
+  the row. Thus the proper cardinal weights are nonzero
+  by the degree-four numerator test above \(5\), and the
+  actual diagonal is \(\omega_a\ne0\). The signed row
+  \(\mathfrak w=\beta N-\beta(a-Y)\) kills genuine fourths
+  and has scalar pools \(\kappa/H'\), with
+  \(H=X(X-a)P_K\), \(\kappa=\omega_a^2 H'(a)\) by its
+  actual current column. This is the proper-repeat bank
+  of §15.35, except the extra \(\mu\)-seed is zero.
+
+  The same \((X-\mu)\) signed three-node Hankel test
+  kills the cubic pools: its unmasked proper sites are
+  actual singletons. Only the \(\mu\)-pair can carry
+  cubes, and \(\mu\) is the first seeded proper clock.
+  The two actual rows annihilate this nonzero pair,
+  so their proportionality gives the same aligned
+  fourth shape of §15.35. If the raw precedes the third
+  proper seed, the marked fourth on \(0,\mu,v\) reads
+  zero on the **raw** (zero seed); its effective read
+  at \(\mu\) is still the actual seeded mate's read,
+  since the scalar pool there is the mate's raw tap.
+  Hence the same \(B(\mu,v)=0\) contradiction applies.
+  If the raw follows the third proper seed, the actual
+  first four rows and the \(Ad,e\) comparison of
+  §15.35 are unchanged. Thus this adjacent proper
+  weighted row supplies the fifth proper detection,
+  again giving at most five forward cubic labels.
+* **Next physical row raw.** If original physical fourteen
+  is raw and fifth-invisible, it is sixth-invisible. Its
+  five strict seeded taps are killed by the degree-zero
+  through four tests. The true primitive of a \(\tau\)-
+  detecting fifth then kills its only other strict tap,
+  to \(\tau\). Full reverse \(E_{11}^-\) forbids this.
+  Thus if this raw has a new label outside the four
+  earlier proper seeds, it supplies the fifth detection
+  and the same five-label conclusion.
+* **Equal raw clocks: an identified silent label.** If
+  the two raw clocks at original fourteen and sixteen
+  coincide, their actual sixth read rank is two.
+  Otherwise a causal same-clock subtraction of the
+  earlier raw clears the later sixth row and preserves
+  its zero seed, so the preceding strict-tap obstruction
+  applies. At an equal clock the sixth read image equals
+  the fifth read image, by \(F_6^-=F_5^-+YF_5^-\). The
+  paid fibrewise pairing of \(d\) with true fifths now
+  makes both forward cubes zero **if every other dead
+  cube at that clock is zero**. This identifies the
+  silent label under that extra guard, rather than
+  claiming a new clock detection.
+
+These conclusions do not cover a different old raw
+label or a fifth weighted numerical-zero site merely
+from its position.
 
 ## 16. A live literal origin delays the first nonzero live to stage nine
 

@@ -454,3 +454,59 @@ This is the same sealed quartic, not two new equations to project. The outward r
 For distinguished fourth, use the same three added determinants and degree-six first-jet rank test as before. Here no old-field eliminant is needed: the reduction of \(R_1\) at the legal place 1019 is unit-leading, irreducible quartic and separable. The actual two old roots are integral in an extended place. Their distinctness survives reduction: if two distinct roots reduced to the same residue, the exact difference quotient \((R_1(r)-R_1(s))/(r-s)=0\) would reduce to the nonzero derivative there. After a simultaneous Frobenius automorphism fixing the sealed scalar residues, the residue of \(r\) can therefore be the chosen generator of the quartic field, and \(s=r^{1019^j}\) for \(j=1,2,3\). The replay verifies all these offsets in that same field. It checks the true \(r-s,V_1(s),P_r(r)\) units, the rank-three zero-\(c\) guard, independent first jets, and rank 24 of the \(29\times28\) matrix on each. The nonzero minors lift and the same height-free jet argument forces \(\Delta=0\), without requiring integral live-hull coefficients.
 
 The [early](sdirk16-nonsparse-third-old-kernel.py) and [endpoint-rank](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) runners both use \(\texttt{--support-one-terminal-one}\) for these checks. Both plausible penultimate types have been covered; the literal terminal \(1\) is outside the distinguished pair so it cannot also supply a both-distinguished endpoint case. This does not change the unrestricted real interval **15–17**.
+
+## A paid kernel at the first old clock when the penultimate clock is one
+
+**Result.** Retain the real ordinary-order-ten strict SDIRK width-16 fixed-head causal chart of the preceding first-old result, with \(M\mathbf g\ne0\) and a paid length-three mean kernel supported at the literal old clock \(1\). The penultimate live clock cannot be \(1\). As before the distinguished pair is \(\{a,b\}\); the supported clock \(1\) is outside that pair. We do not assume its old tap vanishes or permute any physical reads. The two arguments below distinguish the actual terminal \(T\).
+
+### Distinguished terminal
+
+Put \(r=T,\ s\) the other distinguished clock, \(e=\tau=1\), and \(Q=(X-r)(X-s)\). The literal old equations are \(A(r,s)=R_r(s)=0\) and \(G(r,s)=0\), with \(G\) the [paid outside-penultimate determinant](SDIRK16-NONSPARSE-TERMINAL.md#the-same-endpoint-rows-as-before). Its rows on \(1,X,X^2\) are
+\[
+  \mathcal M(Q(X-1)\,\cdot),\quad
+  \mathcal M(XQ(X-1)\,\cdot),\quad
+  \mathcal M((X-r)\mu(Q\,\cdot)).
+\]
+The degree bounds in \((r,s)\) are \((2,4)\) for \(A\) and \((4,3)\) for this determinant: its first two rows have bidegree at most \((1,1)\) and its last row at most \((2,1)\). The padded resultant in \(s\), with pads \(4,3\), therefore has \(r\)-degree at most \(3\cdot2+4\cdot4=22\). At the sealed simple place 1019 the full degree 22 is attained, with distinct irreducible factors of degrees \(1,5,16\). Thus the actual \(r\) is integral in an extended place; the leading \(s\)-coefficient of \(A\) is a unit on each residue, so the actual \(s\) is integral there too. The two residual equations have linear gcd in every factor field, and substituting its unique root checks both literal equations. The \(A,G\) \(s\)-leaders are checked separately. All old-model divisors needed at these pairs, in particular \(P_r(r)=R_r(r)\) and \(r-s\), are units.
+
+The [same three one-outside tests](#exactly-one-distinguished-endpoint-all-three-chronological-cases) apply without a ratio, now certified directly in these residue fields:
+* If \(s\) is second, \(\mu_s(Q)\) and the endpoint Cramer determinant are units. The literal third/fourth hull is the same monic quadratic in \(w\), so \(w\) is integral. The same actual third-read difference is a polynomial in \(w\) after these old denominators, and has gcd one with the monic quadratic.
+* If \(s\) is third, the cancelled \(r\)-equation for the fourth clock \(w\) attains its full quadratic degree on each residue; its leader is therefore a unit at the actual old pair and \(w\) is integral. The cancelled \(s\)-equation gives the free \(t_s\) with denominator \(\Theta_s\), whose gcd with the quadratic is one. Substitution in the first paid cubic and clearing \(\Theta_s^3\) gives another gcd-one cut on each old residue. This is a lift of actual necessary equations, not just a numerical lift of projected candidates.
+* If \(s\) is fourth, the same degree-six matrix and first-jet guards give \(c\)-guard rank three, jet rank two and degree-six rank 24 at each old residue. The height-free argument lifts and contradicts the actual nonzero \(\Delta\).
+
+### Outside terminal
+
+Write \(T\) for the outside terminal and \(r,s\) for the distinguished pair (the two chronological roles below will specify their order). Set \(Q=(X-r)(X-s)\), \(e=\tau=1\) and
+\[
+ C_{ij}=M_i D_j-M_j D_i,\qquad
+ M_i=\mathcal M(X^iQ(X-T)(X-1)),\qquad
+ D_i=\mathcal M((X-T)\mu(X^iQ)),\qquad i,j\in\{0,1,2\}.
+\]
+The [outside-endpoint moment argument](SDIRK16-NONSPARSE-TERMINAL.md#the-same-endpoint-rows-as-before) gives \(C_{ij}=0\), also when a row is zero. The two old roots satisfy \(R_T(r)=R_T(s)=0\). The polynomial \(B_T(r,s)=(R_T(s)-R_T(r))/(s-r)\) vanishes for the actual distinct pair.
+
+For each of the three \(C_{ij}\), form the padded nested resultant: first in \(s\) with pads \(3,2\) on \(B_T,C_{ij}\), then in \(r\) with pads \(4,12\) on \(R_T\) and that inner resultant. The respective \(r\)-degrees before the first resultant are at most three and two, and their \(T\)-degrees at most two each. Thus the inner \(r,T\) caps are \(12,10\), and the final \(T\)-cap is \(12\cdot2+4\cdot10=64\). A physical common finite pair makes both resultants vanish even if a degree drops. The replay interpolates the exact residues from 65 nonpole input values, accounting for each lower actual degree by powers of the appropriate quartic leader; it does not assume no degree drops at the sample points. All three reach degree 64 with nonzero leaders \(106,948,777\). In particular the actual \(T\) is integral at an extended place. The three residual projections have a common gcd of degree 52, with factor degrees and multiplicities \((1,2),(1,2),(2,8),(5,2),(11,2)\).
+
+On the degree-two factor the specialized quartic leader vanishes, with nonzero cubic coefficient. Infinity is simple in the homogeneous quartic, so both old clocks cannot reduce to infinity: the exact difference quotient of the reversed quartic at their distinct reciprocals would reduce to its nonzero derivative at zero. If one old clock reduces to infinity, the other is finite. Dividing its \(C_{ij}\) by the square of the escaping clock gives the residue test on the linear hull \(X-s\) (where \(s\) is the finite residue); its joint gcd with the cubic \(R_T(s)\) is one. For two finite reductions the smallest appropriate quotient uses the cubic \(R_T(r)\) and its quadratic divided difference in \(s\); it has dimension six, and the \(C_{ij}\) alone generate the unit ideal. The other four factor fields have nonzero quartic leader, so both old clocks are integral. The quotient by the monic quartic in \(r\) and the monic cubic divided difference in \(s\) has dimension twelve. It retains equal residue roots when allowed by the divided difference, and does not discard any clock collision by interval overlap.
+
+In that twelve-dimensional quotient, the \(C_{ij}\) have ideal rank ten. Each of the following true chronological comparisons separately raises the ideal to full rank twelve. Here \(A_i=\mathcal M(X^iQ(X-T)(X-1))\) and \(f_{j0}=\mu_j(XQ),\ f_{j1}=\mu_j(Q)\) for \(j=r,s\).
+
+* **Two initial outside clocks.** Now \(r,s\) are actual third and fourth. In the notation of the [both-outside argument](#both-endpoints-outside-the-distinguished-pair-with-no-defect-ratio-assumption), put \(H=(X-y)(X-z)=X^2-hX+q\), \(\Theta_j=f_{j0}(sA_0-A_1)+f_{j1}(A_2-sA_1)\), and \(n_j=\mu_j(X-r)\). The two real comparisons at \(s\) give \(L_r\Theta_s-L_s\Theta_r=0\) with \(L_j=\mu_j((X-r)H)\). Using \(L_j=f_{j0}-(h-s)f_{j1}+n_jH(s)\) and \(A_2-hA_1+qA_0=0\), this expression is
+\[
+ H(s)\,[\,n_r\Theta_s-n_s\Theta_r-A_0(f_{r0}f_{s1}-f_{s0}f_{r1})\,] .
+\]
+The bracket is necessary since the actual \(H(s)\ne0\). The pole-free polynomial bracket is the first added row.
+
+* **Distinguished second.** A distinguished first or adjacent distinguished second and third are impossible by the preceding actual-row arguments. Thus \(r\) is second, followed by outside \(w\) and distinguished \(s\). Write \(Y=f_{r1}, y_n=f_{r0}\), \(W=A_1Y-A_0y_n,\ w_n=A_2Y-A_1y_n,\ d_y=A_1W-A_0w_n\). The true reconstruction has \(y=y_n/Y,\ w=w_n/W,\ D_w=W/Y,\ D_y=d_y/W\), with actual \(YW\ne0\). Let \(\rho=\mu((YX-y_n)Q)\), and denote by \(\widehat Q_y,\widehat Q_w\) its \(Q\)-evaluations homogenized at \((y_n,Y),(w_n,W)\) to degree two; likewise \(\widehat\rho_y,\widehat\rho_w\) to degree four. On this cubic the first and distinguished second means vanish. Clear the resulting actual \((w,y)\) difference by \(Y^4W^3(r-s)\), using \(\delta_j=D_y\mu_r((X-y)(X-k))/Y\) for \(\{j,k\}=\{r,s\}\). The necessary polynomial is
+\[
+ (r-s)(Y\widehat Q_y\widehat\rho_w-d_y\widehat Q_w\widehat\rho_y)
+  +d_y[\,P(r,s)-P(s,r)\,],
+\]
+\[
+ P(j,k)=\mu_r((YX-y_n)(X-k))\,
+  [\,\widehat Q_w(y_n-kY)Y-\widehat Q_y(w_n-kW)W\,]\,\rho(j).
+\]
+No guard at a residue zero of \(Y\) or \(W\) is used in this polynomial test.
+
+For a quotient of dimension \(n(n-1)\), the rank calculation uses each constraint times every monomial in the normal-form basis \(s^ir^j\), \(i<n-1,\ j<n\). Full rank includes the constant \(1\); so no point satisfying the equations remains over any extension of the residue field. This needs neither distinct reduced roots nor a lift of the physical early clocks. The chronology is exhaustive because the two endpoints are outside and no distinguished clock can be first.
+
+The [existing endpoint-rank runner](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with \(\texttt{--support-one-penultimate-one}\) checks both subcases. Together with the preceding terminal-one exclusion this forces \(T,\tau\ne1\) for any remaining paid kernel at \(1\) in this fixed-head nonzero-mean chart. Those chronologies and the zero-mean cases are still open here. The unrestricted real interval remains **15–17**.

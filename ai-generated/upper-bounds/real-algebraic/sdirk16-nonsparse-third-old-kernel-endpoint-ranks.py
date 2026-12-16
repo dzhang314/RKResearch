@@ -369,10 +369,281 @@ def support_one_terminal_one():
           "quartic Frobenius offsets 1,2,3; c rank3, first jet rank2, degree-six rank24.",flush=True)
 
 
+
+class ResidueRows:
+    """Literal polynomial rows, with ascending clock coefficients."""
+    def __init__(self,R):
+        self.R=R
+        self.z,self.o=R.zero,R.one
+        self.m=[R.domain.convert(c)for c in mom]
+
+    def mul(self,A,B):
+        C=[self.z]*(len(A)+len(B)-1)
+        for i,x in enumerate(A):
+            for j,y in enumerate(B):
+                C[i+j]+=x*y
+        return C
+
+    def hull(self,*xs):
+        H=[self.o]
+        for x in xs:
+            H=self.mul(H,[-x,self.o])
+        return H
+
+    def M(self,A,i=0):
+        assert i+len(A)<=len(self.m)
+        return sum((x*c for x,c in zip(A,self.m[i:])),self.z)
+
+    def mu(self,A):
+        z=self.z
+        return [(A[j-1]*inv0(j)if j else z)-(A[j]if j<len(A)else z)
+                for j in range(len(A)+1)]
+
+    def ev(self,A,x):
+        return sum((x**j*a for j,a in enumerate(A)),self.z)
+
+    def evh(self,A,x,y,d):
+        assert len(A)<=d+1
+        return sum((x**j*y**(d-j)*a for j,a in enumerate(A)),self.z)
+
+    def rt(self,T):
+        return [self.o*a+T*b+T*T*c for a,b,c in zip(*RB)]
+
+    def delta(self,Q,T):
+        return [self.M(H,1)-T*self.M(H)
+                for H in (self.mu([self.z]*i+Q)for i in range(3))]
+
+    def endpoint_minors(self,Q,T,e):
+        W=self.mul(Q,self.hull(T,e))
+        N=[self.M(W,i)for i in range(3)]
+        D=self.delta(Q,T)
+        return [N[i]*D[j]-N[j]*D[i]for i,j in ((0,1),(0,2),(1,2))]
+
+def coeff_row(F,K):
+    return [F.get((j,),K.zero)for j in range(F.degree()+1)] if F else []
+
+def length_gcd(A,B,K):
+    return len(univ_gcd(coeff_row(A,K),coeff_row(B,K)))-1
+
+def penultimate_one_distinguished_fibres():
+    P,s,r=ring("s,r",GF(p))
+    f=ResidueRows(P)
+    Q=f.hull(r,s)
+    W=f.mul(Q,f.hull(P.one))
+    A=f.ev(f.rt(r),s)
+    box=[[f.M(W,i+j)for j in range(3)]for i in range(2)]+[f.delta(Q,r)]
+    G=sum(((-1)**sum(q[i]>q[j]for i in range(3)for j in range(i+1,3))
+           *prod(box[i][q[i]]for i in range(3))for q in permutations(range(3))),P.zero)
+    assert (A.degree(r),A.degree(s),G.degree(r),G.degree(s))==(2,4,4,3)
+    g=Poly.from_dict({e:int(v)for e,v in A.resultant(G).items()},a,modulus=p)
+    parts=g.factor_list()[1]
+    assert g.degree()==22 and tuple(B.degree()for B,k in parts)==(1,5,16)
+    assert all(k==1 and B.is_irreducible for B,k in parts)
+    for B,_ in parts:
+        K=Ext(B.monic())
+        r0=K.generator
+        def at(F):
+            return [sum((r0**i*K.convert(int(c))for (j,i),c in F.items()if j==n),K.zero)
+                    for n in range(F.degree(s)+1)]
+        U,V=at(A),at(G)
+        assert U[-1] and V[-1]
+        S=univ_gcd(U,V)
+        assert len(S)==2 and S[1]==K.one
+        s0=-S[0]
+        assert not any(sum((v*s0**j for j,v in enumerate(row)),K.zero)for row in (U,V))
+        yield K,r0,s0,B.degree()
+
+def penultimate_one_distinguished():
+    counts=[]
+    for K,r0,s0,n in penultimate_one_distinguished_fibres():
+        P,w=ring("w",K)
+        f=ResidueRows(P)
+        z,e=P.zero,P.one
+        r,s=e*r0,e*s0
+        Q=f.hull(r,s)
+        Pr=f.ev(f.rt(r),r)
+        def inv(C):
+            assert C and C.degree()==0
+            return C[(0,)].inverse()
+        Pr_inv=inv(Pr)
+        assert (r-s)*(r-e)*(s-e)
+        # Labelled second: literal Cramer and actual strict third.
+        f1=f.ev(f.mu(Q),s)
+        f1_inv=inv(f1)
+        y=f.ev(f.mu([z]+Q),s)*f1_inv
+        beta=f.ev(f.mu(f.hull(y,s)),s)*f1_inv
+        A=[f.M(f.hull(r,s,e,y),i)for i in range(3)]
+        Qe=f.mul(Q,f.hull(e))
+        C=[f.M(f.hull(s,e,y),i)-r**i*(r-s)*(r-e)*(r-y)*Pr_inv-beta*f.M(Qe,i)
+           for i in range(3)]
+        d=inv(A[0]*C[1]-A[1]*C[0])
+        h0=(A[0]*C[2]-A[2]*C[0])*d
+        pi=(A[1]*C[2]-A[2]*C[1])*d
+        H=w*w-w*h0+pi
+        Dy=f.M(f.mul(Qe,[pi,-h0,e]))
+        Dw=A[1]-(h0-w)*A[0]
+        g=f.mu(f.hull(r,s,y))
+        Qy,Qw=f.ev(Q,y),f.ev(Q,w)
+        difference=Dw*Qy*f.ev(g,w)-Dy*Qw*f.ev(g,y)
+        for j,k in ((r,s),(s,r)):
+            scale=Dy*f.ev(f.mu(f.hull(y,k)),s)*f1_inv*inv(j-k)
+            difference+=scale*(Qw*(y-k)-Qy*(w-k))*f.ev(g,j)
+        assert H.degree()==2 and length_gcd(H,difference,K)==0
+        # Labelled third: identical H(j) cancellation for both true reads.
+        W=f.hull(e,w)
+        A0,A1,A2=[f.M(f.mul(Q,W),i)for i in range(3)]
+        D=A1*A1-A0*A2
+        f0=f.ev(f.mu([z]+Q),s)
+        def theta(j):
+            return (A0*j-A1)*f0+(A2-A1*j)*f1
+        core=(A0*f0-A1*f1)*A0
+        gamma=f.M(f.mul(f.hull(s),W))-f.ev(W,r)*(r-s)*Pr_inv
+        H3=core+theta(r)*gamma+f.ev(f.mu(f.hull(s)),s)*D
+        th=theta(s)
+        tn=f.M(f.mul(f.hull(r),W))*th+core+f.ev(f.mu(f.hull(r)),s)*D
+        assert H3.degree()==2 and length_gcd(H3,th,K)==0
+        data=forms(K,r0,0,K.one,False,nodes=(r0,s0),ratio_free_fourth=True)
+        F,dg=data[1][0]
+        cleared=sum(((-w)**i*tn**k*th**(dg-k)*c for (i,j,k),c in F.items()),z)
+        assert length_gcd(H3,cleared,K)==0
+        # Labelled fourth: only here use the three extra chronological rows.
+        one_outside_rank(K,data,s0,True)
+        counts.append(n)
+    assert counts==[1,5,16]
+    print("Paid first-old kernel, penultimate 1, distinguished terminal:",
+          "old degree 22 (1,5,16); both quadratic lifts coprime, c rank3/jet2/rank24.",flush=True)
+
+def penultimate_one_outside_old_factors():
+    P,s,r=ring("s,r",GF(p))
+    f=ResidueRows(P)
+    Q=f.hull(r,s)
+    t=symbols("T")
+    def sample(t0):
+        T=P.one*t0
+        A=f.rt(T)
+        lead=int(A[-1].get((0,0),0))
+        if not lead:
+            return None
+        B=sum((sum((s**j*r**(n-1-j)for j in range(n)),P.zero)*A[n]
+               for n in range(1,5)),P.zero)
+        R=Poly.from_list([int(F.get((0,0),0))for F in A[::-1]],t,modulus=p)
+        row=[]
+        for C in f.endpoint_minors(Q,T,P.one):
+            assert B.degree(s)==3 and B.degree(r)<=3 and C.degree(r)<=2 and C.degree(s)<=2
+            if not C:
+                row.append(0)
+                continue
+            H0=B.resultant(C)*pow(lead,2-C.degree(s),p)
+            H=Poly.from_dict({e:int(c)for e,c in H0.items()},t,modulus=p)
+            assert H.degree()<=12
+            row.append(int(R.resultant(H))*pow(lead,12-H.degree(),p)%p if H else 0)
+        return row
+    F=[Poly(0,t,modulus=p)for _ in range(3)]
+    N=Poly(1,t,modulus=p)
+    count=0
+    for e in range(p):
+        values=sample(e)
+        if values is None:
+            continue
+        inv=inv0(int(N.eval(e)))
+        F=[A+N*((b-int(A.eval(e)))*inv%p)for A,b in zip(F,values)]
+        N*=Poly(t-e,t,modulus=p)
+        count+=1
+        if count==65:
+            break
+    assert count==65
+    assert [A.degree()for A in F]==[64,64,64]
+    assert [int(A.LC())%p for A in F]==[106,948,777]
+    common=F[0].gcd(F[1]).gcd(F[2])
+    parts=common.factor_list()[1]
+    assert common.degree()==52 and tuple((B.degree(),k)for B,k in parts)==((1,2),(1,2),(2,8),(5,2),(11,2))
+    assert all(B.is_irreducible for B,k in parts)
+    return parts
+
+def penultimate_one_outside_fibre(K,T0):
+    P,s,r=ring("s,r",K)
+    f=ResidueRows(P)
+    z,e=P.zero,P.one
+    T=e*T0
+    A=trim([v.get((0,0),K.zero)for v in f.rt(T)])
+    n=len(A)-1
+    assert n in (3,4)
+    lc=A[-1]
+    R=f.ev([e*(v/lc)for v in A],r)
+    B=sum((sum((s**j*r**(k-1-j)for j in range(k)),z)*(A[k]/lc)
+           for k in range(1,n+1)),z)
+    def rem(H):
+        return H.rem(B).rem(R)
+    idx=[(i,j)for i in range(n-1)for j in range(n)]
+    dim=len(idx)
+    def ideal(rows):
+        H=[]
+        for F0 in rows:
+            F0=rem(F0)
+            for v in idx:
+                M0=rem(F0.mul_monom(v))
+                H.append([M0.get(t,K.zero)for t in idx])
+        return rank(K,H)
+    Q=f.hull(r,s)
+    C=f.endpoint_minors(Q,T,e)
+    k=ideal(C)
+    if n==3:
+        # The quartic leading coefficient is zero, the cubic is a unit.
+        # If one old clock reduces to infinity, use the linear hull instead.
+        g=A
+        for H in f.endpoint_minors(f.hull(s),T,e):
+            assert not H or H.degree(r)==0
+            W=[H.get((j,0),K.zero)for j in range(H.degree(s)+1)] if H else []
+            g=univ_gcd(g,W)
+        assert len(g)==1 and k==dim==6
+        return n,k,dim,dim
+    W=f.mul(Q,f.hull(T,e))
+    A0,A1,A2=[f.M(W,i)for i in range(3)]
+    f0r,f1r=f.ev(f.mu([z]+Q),r),f.ev(f.mu(Q),r)
+    f0s,f1s=f.ev(f.mu([z]+Q),s),f.ev(f.mu(Q),s)
+    nr,ns=f.ev(f.mu(f.hull(r)),r),f.ev(f.mu(f.hull(r)),s)
+    Thrs=(A0*s-A1)*f0r+(A2-s*A1)*f1r
+    Thss=(A0*s-A1)*f0s+(A2-s*A1)*f1s
+    cut0=nr*Thss-ns*Thrs-A0*(f0r*f1s-f0s*f1r)
+    # Clear the actual labelled-second case in the old variables; y=yn/Y,
+    # w=wn/Wd. Neither leading denominator is divided in the residue field.
+    yn,Y=f0r,f1r
+    wn,Wd=A2*Y-A1*yn,A1*Y-A0*yn
+    dy=A1*Wd-A0*wn
+    rho=f.mu(f.mul([-yn,Y],Q))
+    Qy,Qw=f.evh(Q,yn,Y,2),f.evh(Q,wn,Wd,2)
+    rhoy,rhow=f.evh(rho,yn,Y,4),f.evh(rho,wn,Wd,4)
+    def part(j,b):
+        g=f.ev(f.mu(f.mul([-yn,Y],f.hull(b))),r)
+        return g*(Qw*(yn-b*Y)*Y-Qy*(wn-b*Wd)*Wd)*f.ev(rho,j)
+    cut1=(r-s)*(Y*Qy*rhow-dy*Qw*rhoy)+dy*(part(r,s)-part(s,r))
+    v0,v1=ideal([*C,cut0]),ideal([*C,cut1])
+    assert (dim,k,v0,v1)==(12,10,12,12)
+    return n,k,v0,v1
+
+def penultimate_one_outside():
+    parts=penultimate_one_outside_old_factors()
+    receipts=[]
+    for B,k in parts:
+        K=Ext(B.monic())
+        receipts.append((B.degree(),k,penultimate_one_outside_fibre(K,K.generator)))
+    assert receipts==[(1,2,(4,10,12,12)),(1,2,(4,10,12,12)),(2,8,(3,6,6,6)),
+                      (5,2,(4,10,12,12)),(11,2,(4,10,12,12))]
+    print("Paid first-old kernel, penultimate 1, outside terminal:",
+          "old degree 64, residue gcd 52;",
+          "four (10,12,12) pair quotients; one cubic pole with gcd0 companions and rank6.",flush=True)
+
+def support_one_penultimate_one():
+    penultimate_one_distinguished()
+    penultimate_one_outside()
+
 if __name__=="__main__":
     assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",),
-                               ("--ratio-free-one-outside-fourth",),("--support-one-terminal-one",))
-    if "--support-one-terminal-one" in argv:
+                               ("--ratio-free-one-outside-fourth",),("--support-one-terminal-one",),
+                               ("--support-one-penultimate-one",))
+    if "--support-one-penultimate-one" in argv:
+        support_one_penultimate_one()
+    elif "--support-one-terminal-one" in argv:
         support_one_terminal_one()
     elif "--ratio-free-both" in argv:
         both_distinguished_ratio_free()

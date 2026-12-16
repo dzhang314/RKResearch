@@ -197,3 +197,62 @@ bounds are \(2^{-5},2^{-14},2^{-9},2^{-28}\) in the replay
 normalizations. No physical taps are fitted. The untested
 placements and the paid-kernel hypothesis are essential
 to the scope of the claim.
+
+## Complete endpoint census for the paid third-old kernel
+
+**Theorem.** Retain the real fixed-head causal width-sixteen strict-SDIRK chart of this note, ordinary order ten, \(M\mathbf g\ne0,\ g_2\ne0\), and a mean-kernel line through length four with a generator paid through length three supported at the literal third old clock \(b\). There is no such tableau. The distinguished labels in this statement are \(1,a\); "outside" means outside this pair and can include \(b\).
+
+Here is the complete endpoint census under these hypotheses. The preceding transport proof and its 24 exact distinguished-second cuts make both first live clocks \(y,z\) outside the distinguished pair. If both endpoints are outside, the two middle live positions are distinguished and the preceding both-outside check finishes. If both endpoints are distinguished, the rank-25 certificate below finishes. If exactly one is distinguished, the other distinguished clock is in position three or four and the rank-24 certificate below handles either order. This last certificate subsumes the earlier distinguished-third-only check. The [completed no-short-kernel chart](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#completion-of-the-fixed-head-nonzero-mean-chart-without-a-short-mean-kernel) and the [nonzero-mean, second-old-zero result](SDIRK16-NONSPARSE-TERMINAL.md#both-distinguished-endpoints-are-impossible) are separate. This argument does not rule out a paid short kernel at either other old label or the remaining zero-grouped-mean cases. The unrestricted real stage interval remains **15–17**.
+
+### The same paid cubic transport in both remaining endpoint classes
+
+Write \(r,s\) for the distinguished pair. If both are endpoints, \(r=T,\ s=\tau\). Otherwise \(r\) is the distinguished endpoint, \(e\) the outside endpoint and \(s\) the distinguished middle clock. Let \(Q=(X-r)(X-s)\), \(H=(X-y)(X-z)\), \(B_6=QH W_2\), where \(W_2\) is the hull of the remaining two live clocks, and \(D_x=\mathcal M(B_6/(X-x))=q_x B'_6(x)\). The compensations \(\delta_j=\lambda/g_j\) at \(j=r,s\) use \(g_1=1/2,\ g_a=2a-1-a^2/2\). The established old-null mean is \(F(K)_x=K(x)-D_x^{-1}\sum_{j=r,s}\delta_j\ell_j(x)K(j)\) with affine Lagrange polynomials \(\ell_j\). For cubic \(K\) the paid primitive comparison \(S\mathbf F(K)-\mathbf F(JK)\) lies on the line \(Q(X)M\mathbf g\).
+
+The established [old-read identity](SDIRK16-NONSPARSE-TERMINAL.md#the-kernel-certificate) gives \(1-\rho_j\ne0\) at the two distinguished reads, with \(\rho_j=(M\mathbf g)_j/g_j\): equality of mean and old read on the pure space would extend to clock polynomials and hence to all inputs, contrary to the nonzero fresh share. Thus a zero mean read at the other distinguished clock forces the endpoint model's value there to vanish. For a distinguished endpoint \(j\), its true normalized model \(P_j\) satisfies \(\delta_j=D_j-B'_6(j)/P_j(j)\), since the correction line vanishes there. At a distinguished terminal \(T\) its model is \(P_T=R_T\); at a distinguished penultimate \(j\) it is \(P_j=R_j+\eta V_T\), choosing \(\eta\) from its zero model evaluation at the other distinguished clock. All its divisors are checked on the relevant exact old fibres below. A normalized terminal at an outside \(T\) has \(R_T\) vanishing at both distinguished clocks; at a distinguished \(T\) it vanishes at the other one.
+
+Let \(A_j=\mathcal M(X^j QW_2)\) for \(j=0,1,2\). When both endpoints are distinguished, take the three homogeneous coefficients of \(W_2\) as the unknowns, with its quadratic coefficient physically one. For \(j=r,s,\ n=0,1,2\), put
+\[
+ M_{jn}=\mathcal M(X^n(X-\bar j)W_2)-
+               j^n (j-\bar j)W_2(j)/P_j(j).
+\]
+Here \(\bar r=s,\ \bar s=r\). When just one endpoint is distinguished, instead put \(W_2=(X-e)(u_0+u_1X)\) and replace only the \(s\)-row by
+\[
+ M_{sn}=\mathcal M(X^n(X-r)W_2)-s^n t .
+\]
+The three homogeneous coordinates are then \((u_0,u_1,t)\), physically \(u_1=1\) and \(t=(D_s-\delta_s)/H(s)\). This is legitimate because the first two clocks differ from \(s\); no nonexistent endpoint model at the intermediate \(s\) is used. In both cases, for example,
+\((D_y-\delta_s)/(y-s)=M_{s1}-zM_{s0}\).
+
+Put \(\Psi_x(K)=D_x F(K)_x/Q(x)\) for \(x=y,z\) and \(\Xi(K)=(\Psi_z(K)-\Psi_y(K))/(z-y)\). The [shared endpoint divided-difference formula](SDIRK16-NONSPARSE-TERMINAL.md#a-shared-divided-difference-row) writes, for \(h_0+h_1X+h_2X^2\) the quotient of \(K\) by \(Q\),
+\[
+ \Xi(K)= A_0h_0+A_1h_1+A_2h_2+
+       K(r)M_{r0}/(r-s)+K(s)M_{s0}/(s-r).
+\]
+In the quadratic-quotient term this uses the exact scalar relation \(A_2=(y+z)A_1-yzA_0\). Also \(D_y=A_1-zA_0,\ D_z=A_1-yA_0\), so \(\Delta=A_1^2-A_0A_2=D_yD_z\ne0\) at a physical frame.
+
+Use \(\mu=J-I\) and set \(f=\Xi(\mu1),\ g=\Xi(\mu X),\ c=\Xi(\mu Q),\ C_0=\Xi(\mu(XQ))\). Write \(\Psi_y(K)=u_K-zv_K\) for \(K=1,X\), where \(u_K=K(r)M_{r1}/(r-s)+K(s)M_{s1}/(s-r)\), and \(v_K\) uses index zero. The \(u_K\)'s are row coefficients, not the homogeneous hull coordinate. The actual first two primitive rows make \(\Xi(\mu K)\) proportional to \(\Psi_y(K)\): after scaling by \(D_x/Q(x)\) the correction line cancels on subtraction, and only the second strict tap times the first read remains. Since \(\Psi_y(Q)=D_y,\ \Psi_y(XQ)=yD_y\), the true conditions are \(C_0=cy,\ D_y f=c\Psi_y(1),\ D_y g=c\Psi_y(X)\). They hold also when \(c=0\), with \(C_0=f=g=0\) there.
+
+Now use \(V=cA_1-C_0A_0,\ Z=cA_2-C_0A_1,\ R_n=g_rM_{rn}-g_sM_{sn}\). At a physical hull \(V=cD_z,\ Z=zV\). The necessary homogeneous forms of degrees \(3,3,4\) are
+\[
+ \begin{split}
+ F_1&=f\Delta-u_{1}V+v_{1}Z,\qquad F_X=g\Delta-u_XV+v_XZ,\\
+ F_\delta&=(cR_2-C_0R_1)V+(C_0R_0-cR_1)Z .
+ \end{split}
+\]
+The cubic evaluations are the preceding two defects times \(D_z\); the quartic evaluates to \(cV(R_2-(y+z)R_1+yzR_0)=0\) by equality of \(g_r\delta_r,g_s\delta_s\). Thus none of these requirements divides by \(c,V,t\) or by an early read.
+
+### Why the two small ranks suffice
+
+All three forms lie in \(\mathfrak B=(\Delta,V,Z)\), the signed-minor ideal of the linear matrix with rows \((A_0,A_1,c),(A_1,A_2,C_0)\). The exact syzygies are \(c\Delta-A_1V+A_0Z=0\) and \(C_0\Delta-A_2V+A_1Z=0\). If \(\Delta\) is the zero polynomial there is already a contradiction to \(D_yD_z\ne0\). Otherwise the two syzygy rows are independent over the fraction field (their last-two determinant is \(-\Delta\)). Consequently \(\dim\mathfrak B_6\le3\dim S_4-2\dim S_3=25\), where \(S_d\) is the ternary homogeneous degree-\(d\) space. No ideal-height or resolution exactness assumption enters. The degree-six coefficient matrix of the necessary forms, \(S_3F_1+S_3F_X+S_2F_\delta\), is \(26\times28\).
+
+* **Both distinguished.** Its exact residue rank is 25 in every possible old fibre, as specified below. This lifts to rank at least 25, hence the paid span equals \(\mathfrak B_6\). It contains \(\Delta\) times the fourth power of the monic hull coefficient, and thus forces \(\Delta=0\) at a physical hull.
+* **One distinguished.** Dehomogenize \(t=1\) at the formal point \(u_0=u_1=0\). All three minors vanish there, and \(\Delta\) has zero first jet (the first jet is the pair of coefficients of \(u_0,u_1\)). The jets of \(Vt^4,Zt^4\) are independent by the exact checks, so the jet map on \(\mathfrak B_6\) is onto. At the formal point \(M_{rn}=0,\ M_{sn}=-s^n,\ R_n=g_s s^n\), and \(u_K=s v_K\). Hence each necessary form vanishes there and its first jet is proportional to the jet of \(Z-sV\) (the quartic's proportionality is \(g_s(C_0-cs)\) evaluated there). The same holds for their degree-six multiples. The inverse image of this jet line thus has dimension at most 24. Their exact residue rank 24 makes the actual span all of that subspace. In particular it contains \(\Delta u_1^4\), which has zero jet. Since \(u_1=1\) physically, this again forces \(\Delta=0\). This formal point argument does not assume \(t\ne0\) at an actual frame.
+
+### Exhaustive small old-field certificates
+
+Use the exact sealed-head field and its complete simple scalar place \(1019\), with moment determinant 274. The \(V_T\) basis uses the same two additional primitive right sides of the exact head model. The old fibre polynomials and every actual coefficient denominator below have legal integral specialization. The unit-leading old equations make each actual old clock integral at an extended place. The necessary spans then lift by a nonzero residue matrix minor in every possible fibre. No actual unknown live hull coordinate is required to be integral.
+
+* For both distinguished endpoints the old equations are \(R_1(a)=0\) for \(T=1\), or \(R_a(1)=0\) for \(T=a\). Their full old degrees are four and two. The squarefree residue factor degrees are \((4)\) and \((1,1)\), with genuine \(r-s,V_r(r),P_r(r),P_s(s),g_r,g_s\) units on each, and degree-six rank 25.
+* For one distinguished endpoint and \(T=r\), first use that same old equation. The paid outside penultimate model is \(QH_2\) with nonzero \(H_2\in\mathcal P_2\); its three moment rows on \(X^j,\ 0\le j\le2\), are \(\mathcal M(Q(X-e)X^j),\mathcal M(XQ(X-e)X^j),\mathcal M((X-r)\mu(QX^j))\), as in the [singleton endpoint reduction](SDIRK16-NONSPARSE-TERMINAL.md#the-same-endpoint-rows-as-before). Their determinant is quadratic or lower in \(e\), and its leading coefficient is a unit at all residue roots of the old equation. The separating residue projection \(\xi=a+e\) has squarefree degree \(8\) or \(4\), with factors \((8)\) or \((2,2)\). A linear gcd recovers the original \(a\) on each factor, and substitution of both literal equations is checked.
+* For one distinguished endpoint and \(T=e\), the equation \(R_e(1)=0\) has its full quadratic degree and two simple linear residue factors. In each the remaining literal \(R_e(X)/(X-1)\) has full cubic degree, squarefree residue factors \((1,2)\), and supplies \(a\). Both choices of the distinguished penultimate are checked. Together there are 11 one-outside residue fields; all genuine model denominators \(r-s,P_r(r)\) and \(V_e(s)\) when used, and the two \(g\)'s, are units. Every field gives independent first jets and degree-six rank 24.
+
+Consequently the exact paid conditions contradict the actual two nonzero cardinal reads in every remaining endpoint arrangement. Run [the shared endpoint-rank replay](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with \(\texttt{python -B}\); it uses the consolidated sealed-field provider. Default checks both ranks, and the optional modes \(\texttt{--both-distinguished}\) and \(\texttt{--one-outside}\) select the two certificates. No numerical old-clock box, arbitrary stage permutation, or physical tap reconstruction is used.

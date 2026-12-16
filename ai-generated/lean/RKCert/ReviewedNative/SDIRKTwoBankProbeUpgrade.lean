@@ -36,6 +36,25 @@ theorem exists_paid_hilbert_ringDecoder (paid : IsUnit (p.factorial : R))
   let _ : IsEmpty (Fin (q-q) ⊕ Fin (q-q)) := by rw [Nat.sub_self]; infer_instance
   exact plan hold isEmptyElim (funext fun i => isEmptyElim i) (fun i => isEmptyElim i)
 
+/-- Literal append receipts for any chosen scalar clock plan.
+The rank selection is independent of the actual physical probes. -/
+theorem append_decoder_probe_receipt
+    (paid : IsUnit (p.factorial : R)) (width : q+1≤p)
+    {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R} (hold : HasOrder p A b)
+    (D : Matrix (Fin (q+1)) (Fin s) R) (decode : Decodes A D)
+    (γ : R) (lower : A.IsLowerTriangular) (diag : ∀ i, A i i = γ)
+    (x : Fin n → R) :
+    let U := decodedProbeFeed paid width D x γ
+    let B := appendRows A U γ
+    ClosedPrefix A B ∧ B.IsLowerTriangular ∧ (∀ i, B i i = γ) ∧
+      HasOrder p B (padWeights n b) ∧
+      ∀ i, clocks B (Fin.natAdd s i) = x i ∧ PureAt B (Fin.natAdd s i) (q+2) := by
+  let U := decodedProbeFeed paid width D x γ
+  have closed := appendRows_closedPrefix A U γ
+  obtain ⟨newLower,newDiag⟩ := appendRows_chronological A U γ lower diag
+  exact ⟨closed,newLower,newDiag,(closed.hasOrder_pad b p).mpr hold,
+    appendRows_pure_of_decoder paid width A D decode x γ⟩
+
 /-- One genuine probe upgrade. Starting with a decoder through q+1,
 append exactly two banks of q+1-r physical rows, each pure through
 q+2. Their zero old-output weights and closed prefix preserve the
@@ -60,10 +79,8 @@ theorem exists_twoBank_probeUpgrade
   let x : Fin (h+h) → R := clock ∘ e.symm
   let U := decodedProbeFeed paid width D x γ
   let B := appendRows A U γ
-  have closed := appendRows_closedPrefix A U γ
-  obtain ⟨newLower, newDiag⟩ := appendRows_chronological A U γ lower diag
-  have keep : HasOrder p B (padWeights (h+h) b) := (closed.hasOrder_pad b p).mpr hold
-  have pure := appendRows_pure_of_decoder paid width A D decode x γ
+  obtain ⟨closed, newLower, newDiag, keep, pure⟩ :=
+    append_decoder_probe_receipt paid width hold D decode γ lower diag x
   let sample : Fin h ⊕ Fin h → Fin (s+(h+h)) := Fin.natAdd s ∘ e
   have actual : (fun j => clocks B (sample j)) = clock := by
     funext j

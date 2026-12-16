@@ -1327,6 +1327,60 @@ def wholly_raw_terminal(zero_only=False):
               "6 raw17; all unit guards, distinct and repeat tests pass",flush=True)
 
 
+def proper_charged_twelve_living_origin():
+    """Small evaluations/ranks at the five already audited pole places."""
+    global prime, modulus
+    X=s.symbols("X")
+    H=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4))).inv()
+    cases=[(43,10,15,30,(1,1,2)),(631,327,602,7,(1,1,2)),
+           (53,36,26,39,(1,3)),(41,16,23,29,(1,1,2)),(23,4,20,7,(4,))]
+    for p,a,d,want,pattern in cases:
+        assert s.isprime(p)
+        R=H*s.Matrix([s.Rational(1-d,3*a),1,2*a,s.Rational(10,3)*a*a,5*a**3])
+        def red(w):return int(w.p)*pow(int(w.q),-1,p)%p
+        Q=s.Poly(sum(red(v)*(1-X)**i for i,v in enumerate(R)),X,modulus=p)
+        assert Q.degree()==4 and Q.eval(0)%p and Q.gcd(Q.diff()).is_one
+        assert (1-a)*Q.eval(1-a)%p==want!=0
+        fs=Q.factor_list()[1]
+        assert tuple(f.degree() for f,k in fs)==pattern
+        prime=p
+        ext=[f.monic() for f,k in fs if f.degree()>1]
+        assert len(ext)<=1
+        modulus=[0,1] if not ext else [int(c)%p for c in ext[0].all_coeffs()[::-1]]
+        zeros=[]
+        for f,k in fs:
+            assert k==1
+            if f.degree()==1:
+                zeros.append(-E(int(f.nth(0)))/E(int(f.nth(1))))
+            else:
+                z=E([0,1])
+                for _ in range(f.degree()):
+                    zeros.append(z)
+                    z=z**p
+        assert len(zeros)==len({z.v for z in zeros})==4 and all(zeros)
+        q=[E(int(Q.nth(i))) for i in range(5)]
+        assert all(not ev(q,z) for z in zeros)
+        def rem(t):
+            r=div(t,q)[1]
+            return r+[E()]*(4-len(r))
+        J=rem([E()]+[u/(i+2) for i,u in enumerate(q)])
+        T=rem([E(c) for c in (-1,20,-120,300,-330,132)])
+        def det(C):
+            return (C[0][0]*(C[1][1]*C[2][2]-C[1][2]*C[2][1])
+                    -C[1][0]*(C[0][1]*C[2][2]-C[0][2]*C[2][1])
+                    +C[2][0]*(C[0][1]*C[1][2]-C[0][2]*C[1][1]))
+        count=0
+        for A,B in itertools.permutations(zeros,2):
+            r=B/A
+            # A^5 F_r(X/A)/X.
+            F=[E(),30*r*A**3,(-60*r-20)*A**2,(30*r+45)*A,E(-24)]
+            V=rem(mul([E(a-1),E(1)],F))
+            assert any(det([[J[i],T[i],V[i]] for i in I])
+                       for I in itertools.combinations(range(4),3))
+            count+=1
+        assert count==12
+        print(p,a,d,want,"all 12 ordered pairs have rank three",flush=True)
+
 import sys
 
 if sys.argv[1:]==["living-origin-double-raw"]:
@@ -1341,6 +1395,8 @@ elif sys.argv[1:]==["numerical-zero-anchored-surplus"]:
     wholly_raw_terminal(zero_only=True)
 elif sys.argv[1:]==["wholly-raw-terminal"]:
     wholly_raw_terminal()
+elif sys.argv[1:]==["proper-charged-twelve-living-origin"]:
+    proper_charged_twelve_living_origin()
 else:
     earlier_unit()
     zero_legendre()

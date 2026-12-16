@@ -3707,6 +3707,145 @@ grade-six scalar read, a seeded comparison, or an \(m=13\) premise
 after this ingress. They exclude raw literal origin in the stated
 charged proper case.
 
+
+### Completing the proper head-charged twelve-pool case
+
+It remains to take living origin. Keep the same true distinct
+tap cut above. First \(b_0\ne1/42\) and 17 lives. Indeed if
+\(b_0=1/42\), the extra proper root of \(P\) beyond \(D_5\)
+has zero ordinary pool by the degree-seven test described
+below, so it must be the duplicated proper \(\sigma\)-clock.
+The genuine \(U_AA\) has \(R_3(a)=0\): evaluate at an anchored
+raw pole member, where \(\beta=\sigma=0\), or sum the two late
+living pole reads, whose \(b,\sigma\)-pools are zero and whose
+\(h\)-pool is nonzero by the actual \(b,h\) independence. If
+17 is raw, \(t=a/2\), \(v,w_*\) live, and \(R_1(u)=0\).
+The logarithmic derivative of the interpolated numerator
+of \(R_3\) at \(a\) then gives
+\(-4/a=1/(a-v)+1/(a-w_*)\). Thus
+\(6a^2-5a(v+w_*)+4vw_*=0\), but modulo five \(t,v,w_*\)
+reduce to 3 and \(a=2t\) to 1, giving 2. If 17 lives, the
+same \(R_3(a)=0\) and the true distinct taps are precisely
+the inputs of the [canceled-pole check](#sole-living-unit-with-zero-legendre-component-283).
+It excludes this Legendre alternative. With \(b_0\ne1/42\),
+a raw 17 is excluded by the same [proper quartic
+consumers](#one-quartic-three-exact-uses) used above; they
+do not require a raw literal origin once this pencil and
+the actual tap cut are established.
+
+#### One pole value and the seeded comparison
+
+Use the five living-origin place selections already earned
+*before* the early-read tests: [one raw checkpoint with two
+raw](#three-late-roots-and-the-actual-slope-at-infinity),
+[mixed](#living-origin-and-mixed-taps-both-13-and-14-must-live) or
+[two living taps](#three-small-projective-equations-for-the-actual-pair),
+and [two living checkpoints with two
+raw](#living-origin-two-living-checkpoints-and-two-raw-taps)
+or [mixed taps](#living-origin-one-raw-tap-with-two-living-checkpoints).
+Their inputs are the same actual six proper labels and the
+paid tap equations. Each earlier proper \(f\ne a\) required
+by its inventory is through 10, so \(P_5(f)=0\) is a true
+fifth read. A possible earlier living copy of \(a\) is not an
+additional proper numerical label. The pole and overlap
+parameter places \((p,a,\Delta)\) are
+\((43,10,15),(631,327,602),(53,36,26),(41,16,23),(23,4,20)\).
+
+The common paid model \(P_5/m_3=(1-y)\sum q_j y^j\)
+has moments \(m_2,\ldots,m_6\) divided by \(m_3\) equal to
+\(((1-\Delta)/(3a),1,2a,10a^2/3,5a^3)\).
+At those places its value at \(a\) is respectively
+\(30,7,39,29,7\), by the same five-by-five moment matrix.
+Hence \(P_5(a)\ne0\): no earlier living site can echo the
+pole through 10.
+
+The true four-bank calibration has pivots \(2,3,4,6\).
+The first five retained nonorigin reads \(5,7,8,9,10\)
+have distinct nonzero labels: the charge rules out offpole
+overlap, there is no earlier living pole, and at most one
+earlier retained raw pole read. Let \(\pi\) be the actual
+causal clockwise projection along \(U\), \(\epsilon=\pi\mathbf1\),
+\(\omega=\pi w\), and \(p(X)=P_5(1-X)/m_3\).
+If all five seeds are nonzero, the zero \(r_0\) reads give
+\(\epsilon_i p(c_i)+\gamma\omega_i=0\) in this normalization.
+Here \(\gamma\ne0\), or a nonzero fifth polynomial has six
+roots including literal origin. Offpole retained raws have
+nonzero head by singleton; a seeded raw pole read has it
+by the nonzero pole value just paid.
+
+Thus the old seeded early tests apply even when an earlier
+raw read is at the pole. In the causal quotient an actual
+sixth pure correction \(U+\ell(C)w+\zeta\tau\) reads as
+\(\ell(c)\omega+\zeta\epsilon T_0(c)\) on the early prefix.
+The polynomial-plus-head inputs are lifted in true \(E_5\)
+with their \(U\)-correction; zero projected reads at the
+retained sites and cleared pivots give actual zero through
+that prefix, before the strict advance. Dividing the
+resulting reads by their nonzero seeds gives exactly the
+old first-four Hermite and raw-hull primitive tests, with
+no pointwise-core or raw-clock integrality assumption.
+None divides by an early raw clock's distance from the pole.
+
+#### A rank test at the only possible invisible read
+
+True \(E_5\) injectivity through 11 makes the retained
+evaluation rows there independent. In particular any
+zero seed there has nonzero head. Physical 5 is seeded.
+A true \(E_4\) input vanishing through 6 with nonzero
+primitive at 5 rules out a zero seed at 7, since its
+advance vanishes through 7 and has nonzero head.
+Four-dirty or fresh clean6 uses the calibrated input;
+if 6 is dirty, \(Q=X^2(X-1)(X-2)\) corrected by
+\(Q(c_2)d/d_2\) vanishes through 6 and \(J_0Q(2)=-4/15\).
+At physical 8, choose a nonzero quartic or lower polynomial
+vanishing at literal zero and the two previous seeded
+labels. This two-dimensional space can satisfy the one
+condition that its four pivot reads lie in true \(F_4\).
+After that true \(F_4\) correction the input vanishes
+through 7. If 8 were unseeded, its strict advance through
+8 would have zero head coefficient, forcing the primitive
+to have three double roots in degree at most five.
+An invisible 9 is also impossible: the true Hermite gate
+propagates through the fourth visible read at 10 because
+the third clock does not recur, including on the
+intervening invisible row.
+
+So only a zero seed at 10 remains. The head coefficient of
+\(r_0\) is then zero, and \(q=p/X\) has exactly the four
+preceding seeded labels as roots. Write \(A,B\) for the first
+two and \(r=B/A\). At those four sites the true normalized
+head is proportional to the calibrated \(F_r(X/A)\).
+The actual \(Ar_0/m_3\) is zero through 12; its pure
+discrepancy has affine head coefficient \(\ell\).
+At unseeded 10 the projected scalar and \(\tau\) reads
+vanish, so \(\ell(c_p)\omega_{10}=0\), hence
+\(\ell\) is a multiple of \(X-c_p\). Projecting the first
+four reads and dividing by their nonzero seeds and clocks
+therefore gives
+\[
+ J_0p/X\bmod q\ \in\
+ \operatorname{span}\bigl(D_5\bmod q,\
+                 (X-c_p) F_r(X/A)/X\bmod q\bigr).
+\]
+All three remainder columns are in the algebraic
+clock/model field; the rank condition does not require
+the head or trace multipliers to reduce.
+
+At the same five places \(q\) has unit leader and four
+simple nonzero roots. Their factor-degree patterns are
+\((1,1,2),(1,1,2),(1,3),(1,1,2),(4)\).
+The [shared exact replay](erk12-thirteen-pool-lobatto-guards.py)
+with mode `proper-charged-twelve-living-origin` checks the
+five nonzero pole reads and all 12 ordered root pairs at
+each place. In all 60 tests a rank-three minor is nonzero,
+contradiction. This adds only the small remainder ranks
+to the old place selections, not a new pole eliminant.
+
+The preceding raw-origin and this living-origin transfer
+exclude all **proper head-charged** \(m=12\) in the stated
+phase. They do not exclude uncharged twelve-pool cases
+or a numerical-zero pole.
+
 ### A numerical-zero pole requires living 17
 
 Here \(a=1\). If 17 were raw, the genuine inlet quadratic

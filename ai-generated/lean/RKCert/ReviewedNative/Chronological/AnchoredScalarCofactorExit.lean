@@ -110,6 +110,87 @@ theorem shiftedChainPencil_scalar_cofactor_cost
   clear * - smaller mult
   omega
 
+/-- The literal final pivot leaves all first-state zero-endpoint
+witnesses intact. A coprime scalar factor then adds its full
+degree without changing the independent constant rows or the
+mixed infinity rank loss of the same selected square solve. -/
+theorem shiftedChainPencil_scalar_cofactor_cost_with_final_pivots
+    {K ι κ η : Type*} [Field K] [Fintype ι] [DecidableEq ι]
+    [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {t g : ℕ}
+    (Q T D : (ι → K) →ₗ[K] (κ → K)) (G : (ι → K) →ₗ[K] (η → K))
+    (ontoQ : Function.Surjective Q) (ontoG : Function.Surjective G)
+    (rank : Fintype.card κ+g=Fintype.card ι) (t₀ : 0<t)
+    (zero : t≤finrank K (T.ker ⊓ G.ker : Submodule K (ι → K))) :
+    let A := shiftedChainPencil (t := t) Q T D G
+    let τ := algebraMap K[X] (RatFunc K)
+    t≤finrank K (affineLeading A shiftedChainVariableRows).mulVecLin.ker →
+    ∀ (bad : Finset K) (v : (Fin (t+1) × ι) → RatFunc K) (p u : ι → K[X]) (j : ι),
+      0∉bad →
+      (∀ a∈bad, 2≤finrank K (A.map (evalRingHom a)).mulVecLin.ker) →
+      p j≠0 →
+      (A.map τ).mulVecLin v=0 →
+      (∀ w∈(A.map τ).mulVecLin.ker, ∃ a : RatFunc K, w=a • v) →
+      (∀ i, v (Fin.last t,i)=τ (p i)/τ (p j)) →
+      (∑ i, u i*p i=1) →
+      ∀ E : K[X], IsCoprime E (X-C (0:K)) → (∀ a∈bad, IsCoprime E (X-C a)) →
+      (∀ (w : (Fin (t+1) × ι) → K[X]) (s : K[X]),
+        (A.map τ).mulVecLin (τ ∘ w)=0 → (∀ i, w (Fin.last t,i)=s*p i) → E∣s) →
+      (p j).natDegree+bad.card+t+(t-1)+Fintype.card η+1+E.natDegree ≤ Fintype.card ι+t*g := by
+  classical
+  intro A τ leading bad v p u j off high p0 vker line profile bezout E apart₀ apart extra
+  let R := shiftedChainVariableRows (t := t) (κ := κ) (η := η)
+  let seed : (Fin t × κ ⊕ η) ↪ ChainPencilRow t κ η := ⟨Sum.inr,Sum.inr_injective⟩
+  have const (i : Fin t × κ ⊕ η) : seed i ∉ R := by
+    intro h
+    obtain ⟨_,_,eq⟩ := Finset.mem_map.mp h
+    cases eq
+  have deg (i j) : (A i j).natDegree ≤ if i ∈ R then 1 else 0 :=
+    shiftedChainPencil_affine Q T D G i j
+  have dc (i : Fin t × κ ⊕ η) (j : Fin (t+1) × ι) : (A (seed i) j).natDegree ≤ 0 := by
+    simpa only [const i,ite_false] using deg (seed i) j
+  have onto := constant_seed_rational_onto A seed dc
+    (shiftedChainPencil_constant_onto (t := t) Q T D G 0 ontoQ ontoG)
+  let e (a : K) : ℕ := if a=0 then t else 1
+  let B (j : ι) : Matrix Unit (Fin (t+1) × ι) K := Matrix.of fun _ => Pi.single (Fin.last t,j) 1
+  have pivot (j : ι) : (B j).mulVecLin.ker=
+      (LinearMap.proj (Fin.last t,j) : (Fin (t+1) × ι → K) →ₗ[K] K).ker := by
+    have read (v : Fin (t+1) × ι → K) : (B j).mulVecLin v ()=v (Fin.last t,j) := by
+      change (∑ i, (B j) () i*v i)=v (Fin.last t,j)
+      simp only [B,Matrix.of_apply]
+      rw [Finset.sum_eq_single (Fin.last t,j)]
+      · rw [Pi.single_eq_same,one_mul]
+      · intro i _ ne
+        rw [Pi.single_eq_of_ne ne,zero_mul]
+      · simp
+    apply Submodule.ext
+    intro z
+    rw [LinearMap.mem_ker,LinearMap.mem_ker,LinearMap.proj_apply]
+    exact ⟨fun zz => (read z).symm.trans (congrFun zz ()),fun zz => funext fun k => by
+      cases k; exact (read z).trans zz⟩
+  have paid (i : ι) (a : K) (ha : a∈insert 0 bad) :
+      e a≤finrank K (pencilRowStack (A.map (evalRingHom a)) (B i)).mulVecLin.ker := by
+    by_cases az : a=0
+    · subst a
+      rw [show e 0=t by simp only [e,ite_true],pencilRowStack_ker,pivot]
+      exact zero.trans (shiftedChainPencil_zero_final_pivot_nullity Q T D G t₀ i)
+    · have h := pencilRowStack_one_row_kernel_loss (A.map (evalRingHom a)) (B i)
+      have hb := high a ((Finset.mem_insert.mp ha).resolve_left az)
+      rw [show e a=1 from ite_eq_right az]
+      exact (by omega : 1≤finrank K (A.map (evalRingHom a)).mulVecLin.ker-1).trans h
+  have budget := rational_rank_one_profile_cofactor_budget_with_final_pivots
+    A R (insert 0 bad) seed const deg onto (fun i => (Fin.last t,i)) j p u v
+    p0 vker line profile bezout e paid E (fun a ha =>
+      (Finset.mem_insert.mp ha).elim (fun h => h.symm ▸ apart₀) (apart a)) extra
+  have sum : ∑ a ∈ insert 0 bad, e a=t+bad.card := by
+    rw [Finset.sum_insert off,show e 0=t by simp only [e,ite_true],Nat.add_right_inj]
+    exact Finset.sum_congr rfl (fun a ha => ite_eq_right (by rintro rfl; exact off ha)) |>.trans (by simp)
+  rw [sum,Fintype.card_sum,Fintype.card_prod,Fintype.card_fin,
+    Fintype.card_prod,Fintype.card_fin,Nat.add_mul,one_mul] at budget
+  have mult : t*Fintype.card κ+t*g=t*Fintype.card ι := by rw [← Nat.mul_add,rank]
+  have infi : t-1≤finrank K (affineLeading A R).mulVecLin.ker-1 := Nat.sub_le_sub_right leading 1
+  clear * - budget mult infi
+  omega
+
 /-- The common end-count normalization for the cofactor cost of a
 rank-one guarded pencil, in terms of its physical terminal cut. -/
 theorem shiftedChainPencil_scalar_cofactor_rank_budget {q b t g h ell c : ℕ} (t₀ : 0<t)

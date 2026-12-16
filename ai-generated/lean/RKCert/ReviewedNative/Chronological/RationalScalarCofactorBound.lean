@@ -3,6 +3,7 @@ module
 public import RKCert.ReviewedNative.Chronological.AffineOneRowCofactor
 public import RKCert.ReviewedNative.Chronological.RationalPivotCofactor
 import RKCert.ReviewedNative.Chronological.RationalMinorSelection
+import Mathlib.Tactic.FieldSimp
 import Lean.Elab.Tactic.Omega
 
 public section
@@ -17,11 +18,11 @@ namespace RKResearch.Certified.Graded.Chronological
 
 open Matrix Module Polynomial
 
-/-- A primitive polynomial projection of a one-dimensional rational
-kernel fits the remaining cofactor allowance. Sampled kernel
-nullity loses only one direction, even though intermediate states
-are not assumed polynomial. -/
-theorem rational_rank_one_profile_cofactor_budget
+/-- Charge sampled nullity after appending the actual final pivot,
+and any coprime polynomial factor of the common scalar multiplier.
+The selected cofactors use the same full polynomial kernel vector,
+including its intermediate states. -/
+theorem rational_rank_one_profile_cofactor_budget_with_final_pivots
     {K α β γ ι : Type*} [Field K] [Fintype α] [Fintype β] [Fintype γ] [Fintype ι]
     [DecidableEq α] [DecidableEq β]
     (A : Matrix α β K[X]) (R : Finset α) (S : Finset K)
@@ -36,10 +37,18 @@ theorem rational_rank_one_profile_cofactor_budget
       ∃ a : RatFunc K, w = a • v)
     (profile : ∀ i, v (f i) = algebraMap K[X] (RatFunc K) (p i) /
       algebraMap K[X] (RatFunc K) (p j))
-    (bezout : ∑ i, u i*p i = 1) :
-    (p j).natDegree +
-      (∑ a ∈ S, (finrank K (A.map (evalRingHom a)).mulVecLin.ker-1)) +
-      (finrank K (affineLeading A R).mulVecLin.ker-1) + Fintype.card γ + 1 ≤ Fintype.card β := by
+    (bezout : ∑ i, u i*p i = 1)
+    (e : K → ℕ)
+    (paid : ∀ i a, a ∈ S → e a ≤ finrank K
+      (pencilRowStack (A.map (evalRingHom a))
+        (Matrix.of fun _ : Unit => Pi.single (f i) 1)).mulVecLin.ker)
+    (E : K[X]) (apart : ∀ a∈S, IsCoprime E (X-C a))
+    (extra : ∀ (w : β → K[X]) (s : K[X]),
+      (A.map (algebraMap K[X] (RatFunc K))).mulVecLin (algebraMap K[X] (RatFunc K) ∘ w)=0 →
+      (∀ i, w (f i)=s*p i) → E∣s) :
+    (p j).natDegree + (∑ a ∈ S, e a) +
+      (finrank K (affineLeading A R).mulVecLin.ker-1) +
+      Fintype.card γ + 1 + E.natDegree ≤ Fintype.card β := by
   classical
   let τ := algebraMap K[X] (RatFunc K)
   let B (i : ι) : Matrix Unit β K := Matrix.of fun _ => Pi.single (f i) 1
@@ -128,10 +137,10 @@ theorem rational_rank_one_profile_cofactor_budget
       clear h
       subst k
       rw [right,normalized,Pi.single_eq_same]
-  let factor : K[X] := ∏ a ∈ S, (X-C a)^(finrank K (A.map (evalRingHom a)).mulVecLin.ker-1)
+  let factor : K[X] := ∏ a ∈ S, (X-C a)^(e a)
   have fac0 : factor ≠ 0 :=
     Finset.prod_ne_zero_iff.mpr fun a _ => pow_ne_zero _ (X_sub_C_ne_zero a)
-  have df : factor.natDegree = ∑ a ∈ S, (finrank K (A.map (evalRingHom a)).mulVecLin.ker-1) := by
+  have df : factor.natDegree = ∑ a ∈ S, e a := by
     dsimp only [factor]
     rw [natDegree_prod _ _ (fun a _ => pow_ne_zero _ (X_sub_C_ne_zero a))]
     simp only [natDegree_pow,natDegree_X_sub_C,mul_one]
@@ -154,15 +163,46 @@ theorem rational_rank_one_profile_cofactor_budget
           cases k
           exact False.elim (e (rows.injective (h.trans rowAt.symm)))
     rw [repl]
-    exact (affine_one_row_augmented_minor_charges A (B i) R S rows degree).1
-  obtain ⟨q,hq,divq⟩ :=
+    let P' := pencilRowStack A ((B i).map C)
+    have roots := subminor_sample_factors_dvd P' S rows (Function.Embedding.refl β)
+    change (∏ a ∈ S, (X-C a)^(finrank K (P'.map (evalRingHom a)).mulVecLin.ker -
+      (Fintype.card β-Fintype.card β))) ∣ _ at roots
+    simp only [Nat.sub_self,Nat.sub_zero] at roots
+    apply (Finset.prod_dvd_prod_of_dvd _ _ (fun a ha => pow_dvd_pow _ ?_)).trans roots
+    have cmp : P'.map (evalRingHom a)=pencilRowStack (A.map (evalRingHom a)) (B i) := by
+      ext k l
+      rcases k with k|k
+      · simp only [P',Matrix.map_apply,pencilRowStack_inl]
+      · simp only [P',Matrix.map_apply,pencilRowStack_inr]
+        exact eval_C
+    rw [cmp]
+    exact paid i a ha
+  obtain ⟨q,hq,⟨s,hs⟩⟩ :=
     polynomial_pivot_profile_divides_residual_cofactor Q r f j p u v factor fac0 p0
       rowPiv actual profile bezout shared
   have q0 : q ≠ 0 := by
     intro z
     exact det0 (by rw [hq,z,mul_zero])
-  have pq := natDegree_le_of_dvd divq q0
-  have cap := (affine_one_row_augmented_minor_charges A (B j) R S rows degree).2 det0
+  have s₀ : s≠0 := by
+    intro zero
+    exact q0 (by rw [hs,zero,mul_zero])
+  let w (i : β) := Q.adjugate i r
+  have pair : τ ∘ w=τ Q.det • v := funext (polynomial_solve_adjugate_column Q r v actual)
+  have wker : (A.map τ).mulVecLin (τ ∘ w)=0 := by rw [pair,map_smul,vker,smul_zero]
+  have wlast (i : ι) : w (f i)=(factor*s)*p i := by
+    apply RatFunc.algebraMap_injective
+    have read := congrFun pair (f i)
+    change τ (w (f i))=τ Q.det*v (f i) at read
+    rw [read,profile,hq,hs,map_mul,map_mul,map_mul,map_mul]
+    have piv₀ := RatFunc.algebraMap_ne_zero p0
+    field_simp [piv₀]
+    ring
+  have cop : IsCoprime E factor :=
+    IsCoprime.prod_right fun a ha => (apart a ha).pow_right
+  have sD := cop.dvd_of_dvd_mul_left (extra w (factor*s) wker wlast)
+  have ds := natDegree_le_of_dvd sD s₀
+  have pq : (p j).natDegree+E.natDegree≤q.natDegree := by rw [hs,natDegree_mul p0 s₀]; omega
+  have cap := (affine_one_row_augmented_minor_charges A (B j) R ∅ rows degree).2 det0
   change Q.det.natDegree + _ ≤ (Finset.univ.filter (fun i => rows i ∈ oneRowAugmentedVariables R)).card at cap
   rw [hq,natDegree_mul fac0 q0,df] at cap
   let T := Finset.univ.filter (fun i => rows i ∈ oneRowAugmentedVariables R)
@@ -186,5 +226,35 @@ theorem rational_rank_one_profile_cofactor_budget
       _ ≤ _ := Finset.card_le_univ _
   change _ ≤ T.card at cap
   omega
+
+/-- A primitive polynomial projection of a one-dimensional rational
+kernel fits the remaining cofactor allowance. Sampled kernel
+nullity loses only one direction, even though intermediate states
+are not assumed polynomial. -/
+theorem rational_rank_one_profile_cofactor_budget
+    {K α β γ ι : Type*} [Field K] [Fintype α] [Fintype β] [Fintype γ] [Fintype ι]
+    [DecidableEq α] [DecidableEq β]
+    (A : Matrix α β K[X]) (R : Finset α) (S : Finset K)
+    (seed : γ ↪ α) (constant : ∀ j, seed j ∉ R)
+    (degree : ∀ i j, (A i j).natDegree ≤ if i ∈ R then 1 else 0)
+    (onto : Function.Surjective
+      ((A.map (algebraMap K[X] (RatFunc K))).submatrix seed id).mulVecLin)
+    (f : ι → β) (j : ι) (p u : ι → K[X]) (v : β → RatFunc K)
+    (p0 : p j ≠ 0)
+    (vker : (A.map (algebraMap K[X] (RatFunc K))).mulVecLin v = 0)
+    (line : ∀ w ∈ (A.map (algebraMap K[X] (RatFunc K))).mulVecLin.ker,
+      ∃ a : RatFunc K, w = a • v)
+    (profile : ∀ i, v (f i) = algebraMap K[X] (RatFunc K) (p i) /
+      algebraMap K[X] (RatFunc K) (p j))
+    (bezout : ∑ i, u i*p i = 1) :
+    (p j).natDegree +
+      (∑ a ∈ S, (finrank K (A.map (evalRingHom a)).mulVecLin.ker-1)) +
+      (finrank K (affineLeading A R).mulVecLin.ker-1) + Fintype.card γ + 1 ≤ Fintype.card β := by
+  have budget := rational_rank_one_profile_cofactor_budget_with_final_pivots
+    A R S seed constant degree onto f j p u v p0 vker line profile bezout
+    (fun a => finrank K (A.map (evalRingHom a)).mulVecLin.ker-1)
+    (fun i a _ => pencilRowStack_one_row_kernel_loss _ _) 1
+    (fun _ _ => isCoprime_one_left) (fun _ _ _ _ => one_dvd _)
+  simpa only [natDegree_one,Nat.add_zero] using budget
 
 end RKResearch.Certified.Graded.Chronological

@@ -77,6 +77,100 @@ theorem ResidualBand.power_no_three_physical_prefix (P : ResidualBand K d g)
     exact ⟨read 0,read ⟨1,by decide⟩,read ⟨2,by decide⟩⟩
   exact P.power_no_three anchor origin units top tri b visible (j := s) bound all
 
+/-- Genuine positive powers on a physical prefix satisfy the
+primitive read at their own paid parameter, and every available
+advance has its literal quotient/clock equality. -/
+theorem ResidualBand.physical_power_prefix_relations (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0) (c : ℕ) :
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let B := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let raw (j : Fin (d+1)) : I → K := fun i => P.powerColumn j i.val
+    (∀ j, j≠0 → T (raw j)=((j.val+1:ℕ):K) • B (raw j)) ∧
+    (∀ i : Fin d, W.mkQ (raw i.succ)=T (raw i.castSucc)) := by
+  intro I W B T raw
+  let ρ : (Fin (d+1) → K) →ₗ[K] (I → K) := LinearMap.funLeft K K Subtype.val
+  let M := P.primitiveMatrix.submatrix (Subtype.val : I → Fin (d+1))
+    (Subtype.val : I → Fin (d+1))
+  obtain ⟨_,pos,clk,pr⟩ := P.power_relations anchor origin units top
+  constructor
+  · intro j positive
+    have h := Submodule.mem_map_of_mem (f := ρ) (pr j)
+    have z := (Submodule.Quotient.mk_eq_zero W).mpr h
+    change W.mkQ (ρ ((((j.val+1:ℕ):K) •
+      P.primitiveMatrix.mulVecLin (P.powerColumn j))-P.x*P.powerColumn j))=0 at z
+    have loc : ρ (P.primitiveMatrix.mulVecLin (P.powerColumn j))=M.mulVecLin (raw j) :=
+      P.anchored_prefix_primitive_local tri _ (pos _ positive)
+    rw [map_sub,map_smul,loc,map_sub,map_smul,sub_eq_zero] at z
+    exact z.symm
+  · intro i
+    have e := (Submodule.Quotient.mk_eq_zero W).mpr
+      (Submodule.mem_map_of_mem (f := ρ) (clk i))
+    change W.mkQ (ρ (P.powerColumn i.succ-P.x*P.powerColumn i.castSucc))=0 at e
+    rw [map_sub,map_sub,sub_eq_zero] at e
+    exact e
+
+/-- Guard only the initial state of the literal shifted tuple.
+The returned tuple is allowed to be zero; a consumer may use
+its actual predecessor instead of a three-state argument. -/
+theorem ResidualBand.actual_guarded_chain_sample_data (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K) ≠ 0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0) {c : ℕ}
+    (G : (PhysicalPrefix (d+1) c → K) →ₗ[K] (η → K))
+    {s t : ℕ} (start : 0<s) (endCol : s+t≤d) :
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let B := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H : Submodule K (I → K) := B.ker ⊓ T.ker
+    let raw (i : Fin (t+1)) : I → K := fun k =>
+      P.powerColumn ⟨s+i.val,by have := i.isLt; omega⟩ k.val
+    (G.ker ⊔ H = ⊤) →
+    ∃ r : Fin (t+1) → I → K,
+      (∀ i : Fin (t+1), T (r i) = (((s+1 : ℕ):K)+(i.val:K)) • B (r i)) ∧
+      chainShiftRows W.mkQ T t r=0 ∧ G (r 0)=0 ∧
+      (∀ i, i≠0 → r i=raw i) ∧ ∃ z∈H, r 0+z=raw 0 := by
+  classical
+  intro I W B T H raw cover
+  let j (i : Fin (t+1)) : Fin (d+1) := ⟨s+i.val,by have := i.isLt; omega⟩
+  have ⟨pr,step⟩ := P.physical_power_prefix_relations anchor origin units top tri c
+  have localP (i : Fin (t+1)) :
+      T (raw i) = (((s+1 : ℕ):K)+(i.val:K)) • B (raw i) := by
+    have nz : j i≠0 := fun eq => (Nat.ne_of_gt (by dsimp [j]; omega)) (congrArg Fin.val eq)
+    have sc : (((j i).val+1 : ℕ):K)=(((s+1 : ℕ):K)+(i.val:K)) := by
+      change ((s+i.val+1:ℕ):K) = ((s+1:ℕ):K)+ (i.val:K)
+      simp only [Nat.cast_add,Nat.cast_one]
+      ring
+    exact sc ▸ pr (j i) nz
+  have localX (i : Fin t) : W.mkQ (raw i.succ)=T (raw i.castSucc) := by
+    let k : Fin d := ⟨s+i.val,by have := i.isLt; omega⟩
+    exact step k
+  obtain ⟨u,hu,z,hz,eq⟩ := Submodule.mem_sup.mp (cover.ge (Submodule.mem_top (x := raw 0)))
+  let r (i : Fin (t+1)) := if i=0 then u else raw i
+  have r0 : r 0=u := by simp [r]
+  have same (i : Fin (t+1)) : B (r i)=B (raw i) ∧ T (r i)=T (raw i) := by
+    by_cases h : i=0
+    · subst i
+      rw [r0,←eq,map_add,map_add,LinearMap.mem_ker.mp hz.1,LinearMap.mem_ker.mp hz.2,add_zero,add_zero]
+      exact ⟨rfl,rfl⟩
+    · simp [r,h]
+  refine ⟨r,?_,?_,?_,?_,?_⟩
+  · intro i
+    rw [(same i).1,(same i).2,localP]
+  · funext i
+    change W.mkQ (r i.succ)-T (r i.castSucc)=0
+    have q : r i.succ = raw i.succ := by simp [r,Fin.succ_ne_zero]
+    rw [q,(same i.castSucc).2,localX,sub_self]
+  · rw [r0]
+    exact LinearMap.mem_ker.mp hu
+  · intro i hi
+    exact ite_eq_right hi
+  · exact ⟨z,hz,by rw [r0,eq]⟩
+
 /-- Consecutive genuine inputs give a nonzero guarded sample.
 The returned tuple retains every literal later power and changes
 only the initial power by the stated joint-kernel vector. -/
@@ -100,72 +194,25 @@ theorem ResidualBand.actual_chain_sample_with_later_reads (P : ResidualBand K d 
       (∀ i : Fin (t+1), T (r i) = (((s+1 : ℕ):K)+(i.val:K)) • B (r i)) ∧
       chainShiftRows W.mkQ T t r=0 ∧ G (r 0)=0 ∧
       (∀ i, i≠0 → r i=raw i) ∧ ∃ z∈H, r 0+z=raw 0 := by
-  classical
   intro I W B T H raw cover hides
-  let ρ : (Fin (d+1) → K) →ₗ[K] (I → K) := LinearMap.funLeft K K Subtype.val
-  let X : I → K := fun i => P.x i.val
-  let M := P.primitiveMatrix.submatrix (Subtype.val : I → Fin (d+1))
-    (Subtype.val : I → Fin (d+1))
-  let j (i : Fin (t+1)) : Fin (d+1) := ⟨s+i.val,by have := i.isLt; omega⟩
-  obtain ⟨_,pos,clk,pr⟩ := P.power_relations anchor origin units top
-  have localP (i : Fin (t+1)) :
-      T (raw i) = (((s+1 : ℕ):K)+(i.val:K)) • B (raw i) := by
-    have h := Submodule.mem_map_of_mem (f := ρ) (pr (j i))
-    have z := (Submodule.Quotient.mk_eq_zero W).mpr h
-    change W.mkQ (ρ (((((j i).val+1:ℕ):K) •
-      P.primitiveMatrix.mulVecLin (P.powerColumn (j i))) - P.x*P.powerColumn (j i)))=0 at z
-    have head : P.powerColumn (j i) 0=0 := pos _ (fun eq =>
-      (Nat.ne_of_gt (by dsimp [j]; omega)) (congrArg Fin.val eq))
-    have loc : ρ (P.primitiveMatrix.mulVecLin (P.powerColumn (j i))) = M.mulVecLin (raw i) :=
-      P.anchored_prefix_primitive_local tri _ head
-    have sc : (((j i).val+1 : ℕ):K)=(((s+1 : ℕ):K)+(i.val:K)) := by
-      change ((s+i.val+1:ℕ):K) = ((s+1:ℕ):K)+ (i.val:K)
-      simp only [Nat.cast_add,Nat.cast_one]
-      ring
-    rw [map_sub,map_smul,loc,sc, map_sub,map_smul,sub_eq_zero] at z
-    exact z.symm
-  have localX (i : Fin t) : W.mkQ (raw i.succ)=T (raw i.castSucc) := by
-    let k : Fin d := ⟨s+i.val,by have := i.isLt; omega⟩
-    have hz := (Submodule.Quotient.mk_eq_zero W).mpr
-      (Submodule.mem_map_of_mem (f := ρ) (clk k))
-    change W.mkQ (ρ (P.powerColumn k.succ - P.x*P.powerColumn k.castSucc))=0 at hz
-    rw [map_sub,map_sub,sub_eq_zero] at hz
-    exact hz
-  obtain ⟨u,hu,z,hz,eq⟩ := Submodule.mem_sup.mp (cover.ge (Submodule.mem_top (x := raw 0)))
-  let r (i : Fin (t+1)) := if i=0 then u else raw i
-  have r0 : r 0=u := by simp [r]
-  have same (i : Fin (t+1)) : B (r i)=B (raw i) ∧ T (r i)=T (raw i) := by
-    by_cases h : i=0
-    · subst i
-      rw [r0,←eq,map_add,map_add,LinearMap.mem_ker.mp hz.1,LinearMap.mem_ker.mp hz.2,add_zero,add_zero]
-      exact ⟨rfl,rfl⟩
-    · simp [r,h]
-  refine ⟨r,?_,?_,?_,?_,?_,?_⟩
-  · intro zero
-    have zh : u=0 := r0.symm.trans (congrFun zero 0)
-    have short (k : Fin (t+1)) (i : I) (hi : i.val.val<b) : raw k i=0 := by
-      by_cases h : k=0
-      · subst k
-        rw [←eq,zh,zero_add]
-        exact hides z hz i hi
-      · have p := congrFun zero k
-        change r k = 0 at p
-        rw [show r k = raw k by simp [r,h]] at p
-        exact congrFun p i
-    apply P.power_no_three_physical_prefix anchor origin units top tri bc visible start (by omega)
-    intro j i hi
-    exact short ⟨j.val,by have := j.isLt; omega⟩ i hi
-  · intro i
-    rw [(same i).1,(same i).2,localP]
-  · funext i
-    change W.mkQ (r i.succ)-T (r i.castSucc)=0
-    have q : r i.succ = raw i.succ := by simp [r,Fin.succ_ne_zero]
-    rw [q,(same i.castSucc).2,localX,sub_self]
-  · rw [r0]
-    exact LinearMap.mem_ker.mp hu
-  · intro i hi
-    exact ite_eq_right hi
-  · exact ⟨z,hz,by rw [r0,eq]⟩
+  obtain ⟨r,pen,step,guard,later,z,hz,initial⟩ :=
+    P.actual_guarded_chain_sample_data anchor origin units top tri G start endCol cover
+  refine ⟨r,?_,pen,step,guard,later,z,hz,initial⟩
+  intro zero
+  have vanish (k : Fin (t+1)) (i : I) (hi : i.val.val<b) : raw k i=0 := by
+    by_cases h : k=0
+    · subst k
+      have r0 : r 0=0 := congrFun zero 0
+      have eq := congrFun initial i
+      change r 0 i+z i=raw 0 i at eq
+      rw [r0,Pi.zero_apply,hides z hz i hi,add_zero] at eq
+      exact eq.symm
+    · have qi : r k=0 := congrFun zero k
+      rw [later k h] at qi
+      exact congrFun qi i
+  apply P.power_no_three_physical_prefix anchor origin units top tri bc visible start (by omega)
+  intro j i hi
+  exact vanish ⟨j.val,by have := j.isLt; omega⟩ i hi
 
 /-- Consecutive genuine inputs give a nonzero solution at every
 eligible sampled start, even after restricting only the first state.

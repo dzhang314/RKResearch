@@ -26,24 +26,26 @@ private theorem rank_of_injected_submodule {U V : Type*} [AddCommGroup U] [Modul
     (inside : S.map E ≤ H) : finrank K S ≤ finrank K H :=
   (Submodule.equivMapOfInjective E inj S).finrank_eq.le.trans (Submodule.finrank_mono inside)
 
-/-- The first state alone gives the finite zero-endpoint nullity. -/
-theorem shiftedChainPencil_zero_nullity
-    (P T D : (ι → K) →ₗ[K] (κ → K)) (G : (ι → K) →ₗ[K] (η → K)) :
-    finrank K (T.ker ⊓ G.ker : Submodule K (ι → K)) ≤
-      finrank K ((shiftedChainPencil (t := t) P T D G).map (evalRingHom (0:K))).mulVecLin.ker := by
-  let f : (ι → K) →ₗ[K] (Fin (t+1) × ι → K) :=
-    LinearMap.pi fun j => if j.1=0 then LinearMap.proj j.2 else 0
-  have inject : Function.Injective f := by
-    intro v w h
-    funext j
-    have eq := congrFun h ((0 : Fin (t+1)),j)
-    simpa only [f,LinearMap.pi_apply,ite_true,LinearMap.proj_apply] using eq
-  apply rank_of_injected_submodule f inject
-  rintro _ ⟨v,hv,rfl⟩
+private def zeroShiftedInitial : (ι → K) →ₗ[K] (Fin (t+1) × ι → K) :=
+  LinearMap.pi fun j => if j.1=0 then LinearMap.proj j.2 else 0
+
+omit [Fintype ι] [DecidableEq ι] in
+private theorem zeroShiftedInitial_injective :
+    Function.Injective (zeroShiftedInitial (K := K) (ι := ι) (t := t)) := by
+  intro v w h
+  funext j
+  have eq := congrFun h ((0 : Fin (t+1)),j)
+  simpa only [zeroShiftedInitial,LinearMap.pi_apply,ite_true,LinearMap.proj_apply] using eq
+
+private theorem zeroShiftedInitial_mem
+    (P T D : (ι → K) →ₗ[K] (κ → K)) (G : (ι → K) →ₗ[K] (η → K))
+    (v : ι → K) (hv : v∈T.ker ⊓ G.ker) :
+    zeroShiftedInitial (t := t) v∈
+      ((shiftedChainPencil (t := t) P T D G).map (evalRingHom (0:K))).mulVecLin.ker := by
   let r (i : Fin (t+1)) := if i=0 then v else 0
-  have fe : f v = fun j => r j.1 j.2 := by
+  have fe : zeroShiftedInitial (t := t) v = fun j => r j.1 j.2 := by
     funext j
-    by_cases h : j.1=0 <;> simp [f,r,h]
+    by_cases h : j.1=0 <;> simp [zeroShiftedInitial,r,h]
   rw [fe,shiftedChainPencil_sample_iff]
   have z := LinearMap.mem_ker.mp hv.1
   refine ⟨?_,?_,?_⟩
@@ -57,6 +59,30 @@ theorem shiftedChainPencil_zero_nullity
     rw [show r i.succ=0 by simp [r,Fin.succ_ne_zero],map_zero,Pi.zero_apply]
     by_cases h : i.castSucc=0 <;> simp [r,h,z]
   · simpa [r] using LinearMap.mem_ker.mp hv.2
+
+/-- The first state alone gives the finite zero-endpoint nullity. -/
+theorem shiftedChainPencil_zero_nullity
+    (P T D : (ι → K) →ₗ[K] (κ → K)) (G : (ι → K) →ₗ[K] (η → K)) :
+    finrank K (T.ker ⊓ G.ker : Submodule K (ι → K)) ≤
+      finrank K ((shiftedChainPencil (t := t) P T D G).map (evalRingHom (0:K))).mulVecLin.ker := by
+  apply rank_of_injected_submodule zeroShiftedInitial zeroShiftedInitial_injective
+  rintro _ ⟨v,hv,rfl⟩
+  exact zeroShiftedInitial_mem P T D G v hv
+
+/-- A last-state coordinate pivot removes none of the zero-endpoint
+clock-kernel witnesses. The initial states are literal, and
+every witness has every later state zero. -/
+theorem shiftedChainPencil_zero_final_pivot_nullity
+    (P T D : (ι → K) →ₗ[K] (κ → K)) (G : (ι → K) →ₗ[K] (η → K))
+    (positive : 0<t) (j : ι) :
+    finrank K (T.ker ⊓ G.ker : Submodule K (ι → K)) ≤
+      finrank K (((shiftedChainPencil (t := t) P T D G).map (evalRingHom (0:K))).mulVecLin.ker ⊓
+        (LinearMap.proj (Fin.last t,j) : (Fin (t+1) × ι → K) →ₗ[K] K).ker : Submodule K (Fin (t+1) × ι → K)) := by
+  apply rank_of_injected_submodule zeroShiftedInitial zeroShiftedInitial_injective
+  rintro _ ⟨v,hv,rfl⟩
+  refine ⟨zeroShiftedInitial_mem P T D G v hv,LinearMap.mem_ker.mpr ?_⟩
+  have nz : Fin.last t≠0 := fun eq => (Nat.ne_of_gt positive) (congrArg Fin.val eq)
+  simp only [LinearMap.proj_apply,zeroShiftedInitial,LinearMap.pi_apply,ite_eq_right nz,LinearMap.zero_apply]
 
 /-- Iterating the clock on a stable primitive-kernel subspace gives
 infinity witnesses with independently prescribed first states. -/

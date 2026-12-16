@@ -114,6 +114,81 @@ theorem scalar_profile_eval_ne_zero (r : I → K[X])
   simp only [map_sum,map_mul,z,mul_zero,Finset.sum_const_zero,map_one] at e'
   exact zero_ne_one e'
 
+/-- When the joint kernel vanishes, the last polynomial scale of
+a guarded chain has a root at the parameter for which its
+penultimate state has clock read zero. This needs no claim about
+whether the penultimate state itself has a polynomial profile. -/
+theorem scalar_polynomial_shift_last_factor
+    {η : Type*} [DecidableEq I] {t : ℕ}
+    (Q T D : (I → K) →ₗ[K] (κ → K)) (G : (I → K) →ₗ[K] (η → K))
+    (r : I → K[X]) (μ ε : K) (ε₀ : ε≠0) (t₀ : 0<t)
+    (dead : D.ker ⊓ T.ker=(⊥ : Submodule K (I → K)))
+    (bezout : ∃ p : I → K[X], ∑ j, p j*r j=1) :
+    let ρ := algebraMap K[X] (RatFunc K)
+    let u := ρ ∘ r
+    let A := shiftedChainPencil (t := t) Q T D G
+    let a := 1-(t:K)
+    u∈rationalPencilKernel T.toMatrix' D.toMatrix' 0 →
+    ρ (X+C ε) • rationalRead D.toMatrix' u=
+      RatFunc.C μ • rationalRead Q.toMatrix' (parameterShiftVec I (1:K) u) →
+    ∀ (w : (Fin (t+1) × I) → K[X]) (s : K[X]),
+    (ρ ∘ w)∈(A.map ρ).mulVecLin.ker →
+    (∀ i, w (Fin.last t,i)=s*(r i).comp (X+C (t:K))) →
+    X-C a∣s := by
+  classical
+  intro ρ u A a pen scalar w s rational literal
+  let ev (b : K) (i : I) := (r i).eval b
+  have step := scalar_polynomial_profile_linear Q T D r μ ε pen scalar 0
+  have top : Q (ev 1)≠0 := by
+    intro zero
+    have tRead : T (ev 0)=0 := by
+      have e := step.1
+      change T (ev 0)= (0:K) • D (ev 0) at e
+      rwa [zero_smul] at e
+    have dRead : D (ev 0)=0 := by
+      have e := step.2
+      change ((0:K)+ε) • D (ev 0)=μ • Q (ev (0+1)) at e
+      rw [zero_add,zero_add,zero,smul_zero] at e
+      exact (smul_eq_zero.mp e).resolve_left ε₀
+    have nz := scalar_profile_eval_ne_zero r bezout 0
+    apply nz
+    have inside : ev 0∈D.ker ⊓ T.ker := ⟨LinearMap.mem_ker.mpr dRead,LinearMap.mem_ker.mpr tRead⟩
+    rwa [dead,Submodule.mem_bot] at inside
+  have eq : A.mulVecLin w=0 := by
+    funext i
+    apply (FaithfulSMul.algebraMap_injective K[X] (RatFunc K))
+    calc
+      ρ (A.mulVecLin w i) = (A.map ρ).mulVecLin (ρ ∘ w) i := RingHom.map_mulVec ρ A w i
+      _ = ρ 0 := by rw [LinearMap.mem_ker.mp rational,Pi.zero_apply,map_zero]
+  let v (i : Fin (t+1)) (j : I) := (w (i,j)).eval a
+  have inSample : (fun j : Fin (t+1) × I => v j.1 j.2)∈(A.map (evalRingHom a)).mulVecLin.ker := by
+    apply LinearMap.mem_ker.mpr
+    funext i
+    calc
+      _ = (A.mulVecLin w i).eval a := (RingHom.map_mulVec (evalRingHom a) A w i).symm
+      _ = 0 := by rw [eq,Pi.zero_apply,eval_zero]
+  obtain ⟨prim,shift,_⟩ := (shiftedChainPencil_sample_iff Q T D G a v).mp inSample
+  let i : Fin t := ⟨t-1,by omega⟩
+  have last : i.succ=Fin.last t := Fin.ext (Nat.sub_add_cancel t₀)
+  have atZero : a+(i.val:K)=0 := by
+    change 1-(t:K)+((t-1:ℕ):K)=0
+    rw [Nat.cast_sub t₀,Nat.cast_one]
+    ring
+  have middle : T (v i.castSucc)=0 := by
+    have read := prim i.castSucc
+    change T (v i.castSucc)=(a+(i.val:K)) • D (v i.castSucc) at read
+    rwa [atZero,zero_smul] at read
+  have lastZero : Q (v (Fin.last t))=0 := by
+    have e := congrFun shift i
+    change Q (v i.succ)-T (v i.castSucc)=0 at e
+    rwa [last,middle,sub_zero] at e
+  have tail : v (Fin.last t)=s.eval a • ev 1 := by
+    funext j
+    change (w (Fin.last t,j)).eval a=s.eval a*(r j).eval 1
+    rw [literal,eval_mul,eval_comp,eval_add,eval_X,eval_C,show a+(t:K)=1 by dsimp only [a]; ring]
+  rw [tail,map_smul] at lastZero
+  exact dvd_iff_isRoot.mpr ((smul_eq_zero.mp lastZero).resolve_right top)
+
 private def scalarFrameWeight (μ ε a : K) : ℕ → K
   | 0 => 1
   | j+1 => (μ*(a+(j:K))/(a+(j:K)+ε))*scalarFrameWeight μ ε a j

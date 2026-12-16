@@ -18138,6 +18138,54 @@ the proper raw roles of §18.42. That shared test excludes the
 bank, with no new arithmetic.
 
 
+### 18.55a. Three zero-pool blocks, and four at physical twelve
+
+Keep the exact §18 mask and \(M=0\) at the first proper weighted
+receiver. Three active strict cubic blocks are impossible,
+independently of its position. Four are impossible at physical
+twelve, with either a unique or repeated current.
+
+Concentrate the actual cubes and focus \(\beta\) on the five
+\(D=S\setminus\{a\}\) measurements. Each retains its nonzero
+seed by \(\omega_x\ne0\); the dirty heads retain original seeds.
+The strict dirty coordinates are genuinely lifted by the
+marked cubics, and every primitive below restores all hidden
+inputs on its actual cut.
+
+**Three blocks.** Three hidden fifths give passive fifth rank at
+most one. A noninvariant line and its clock advance give §16.7a;
+an invariant line vanishes on the \(D\)-measurements by the true
+\(\beta(C-a)\) test. Removing that true fifth would give four
+hidden fifth inputs, contradicted by the two-hull sixth rank of
+§18.34. If the passive fifth is zero, its first passive proper
+site is seeded: otherwise five true scalar moments kill all
+earlier taps to the at most three dirty heads and literal zero,
+giving a zero word row. The fourth cannot fill all three heads,
+since then the marked \(X(X-x)\) at this first passive \(x\)
+would give a nonzero actual fifth read. Thus the fourth and fifth
+are \(d\mathcal P_1,d\mathcal P_2\). The short scalar hull forces
+all three heads earlier and off \(x\); the actual first-clean
+§15.10 comparison (840/90187) excludes the bank. No later
+passive census enters the argument.
+
+**Four blocks at twelve.** After four sixth heads and five
+\(D\)-measurements, the ten strict proper sites leave exactly one
+passive spare. This can be an old \(a\). The measured sixth has
+rank at most one. A nonzero measured fifth would make this line
+invariant under the clock, forbidden by \(\beta(C-a)\) on the
+distinct \(D\)-measurements. If a fifth reads the sole spare,
+the actual sixth has all five hidden coordinate lifts. Match
+\(XP_R\mathcal P_2\) through the first three distinct \(D\)-reads
+\(R\), including any actual seeded hidden marks. The compensated
+sevenths have rank three there by the four-double-root test of
+§2, against the cap \(7-5=2\). Thus the passive fifth is zero.
+Four hidden fifths would already fail the two-hull sixth rank
+test, so \(F_5,F_4\) are \(d\mathcal P_2,d\mathcal P_1\) on the
+crop. The first passive site must be seeded by its five true
+moments (at most four seeded heads plus zero before it). The
+actual §16.8 first-clean/first-copy/unpaired checks now apply,
+including the all-proper \(720/64359\) roles. No replay changes.
+
 ### 18.56. In the six-proper live-origin chart, the first proper weighted row is at least twelve
 
 **Scope.** Keep the exact real ordinary DIRK14 width-twenty mask of

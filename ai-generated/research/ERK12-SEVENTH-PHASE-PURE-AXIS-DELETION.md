@@ -3195,107 +3195,91 @@ with Python, SymPy, and NumPy. No Lean certificate is claimed.
 
 ## Global slack raw rank: at most twelve effective \(h\)-pools
 
-Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\)
-be the **global** raw rank debit, distinct from the
-local \(\delta\) above. In the same real actual phase,
-if \(g=11+\varepsilon\), then \(m\le12\).
-This does not cover \(g=11,\delta=0,\varepsilon=1\).
-The published tight scope \(g=10+\delta\) is unchanged:
-there \(r=6\), so the six nonzero head pools and
-\(\sigma w=0\) preclude a nonzero proportional raw
-\(\sigma\)-restriction, making the two debits equal.
+Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\) be the
+**global** raw rank debit, distinct from the local \(\delta\).
+In the same actual phase with \(g=11+\varepsilon\), there are at most
+six active anchored-raw \(h\)-labels off the roots of \(T_0=XD_5(X)\).
+Thus \(m\le12\), and equality requires all six \(T_0\)-root \(h\)-pools
+to be effective. The \(g=11,\delta=0,\varepsilon=1\) ledger is not covered.
 
-The global raw \(W\)-rank is \(4+\varepsilon\) by
-the five offpole active raw labels, even if the
-raw pole restriction is proportional to its local
-\(h\)-read. Hence the anchored raw \(E_6\) kernel
-has dimension seven. It is pure by its anchor and
-six ordinary moments, so it is **all \(F_6\)**.
-Thus the true terminal pure is wholly raw, not
-just supported at unit in a comparison: terminal
-is the sole living unit with \(\kappa=1\), and the
-ordinary rule has all seven effective Lobatto labels
-by the endpoint square test.
+The global raw \(W\)-rank is \(4+\varepsilon\) by the five offpole
+active raw labels, even if the raw pole restriction is locally
+proportional to \(h\). Thus the anchored raw \(E_6\) kernel has
+dimension seven and is pure by its anchor and six ordinary moments.
+It is all \(F_6\). In particular the true terminal pure is wholly
+raw: 19 is the sole living unit, with \(\kappa=1\), and the ordinary
+rule has all seven effective Lobatto labels by the endpoint square
+test. Effective \(h\)-pools off the \(T_0\)-roots can come only from
+anchored raws.
 
-The effective \(h\)-Cauchy row \(S/H\) for this
-inventory has \(T_0 S/H\) as the row of \(h\odot\tau\).
-Its poles are anchored raw active labels off the six
-zeros of \(T_0\). The local bank gives \(r\le8\).
-For \(r\le7\) there are at most seven such poles.
-For \(r=8\) one has \(g=12,\varepsilon=1,\delta=0\),
-so there are seven distinct living sites including
-literal origin; the actual raw pole member is
-\(h\)-active at a \(T_0\)-root. Again at most seven
-poles survive. Hence \(m\le13\); at thirteen all six
-\(T_0\)-roots are effective and exactly seven
-effective raw labels are outside them.
+### The seven-off-root alternative
 
-* **\(r=7\).** The seven raw active labels avoid every
-  \(T_0\)-root. The living pole therefore cannot share
-  with a raw member of 15/16 (it would have an actual
-  active raw read). Both live, so this is the
-  eight-physical-living case with living literal
-  origin, \(g=11,\varepsilon=0\), and only the proper
-  pole doubled. Its \(\sigma\) is purely living.
-* **\(r=8\).** The proper pole is the only anchored
-  raw active overlap with the \(T_0\)-roots. The seven
-  distinct living Lobatto sites give 16,17,18 living
-  by the [actual inlet test](#the-resonant-pair-is-mandatory-lobatto-consequence).
-  Physical 15 is raw. The raw \(\sigma\)-restriction
-  is proportional to raw \(h\) at this pole, but
-  independent of the global marked bank as above.
+The separate local bank has dimension \(g-r-\delta\ge4\).
+If \(g=11\), then \(r\le7\). If \(g=12\), then \(r\le8\), and seven
+physical living sites including literal origin are forced by the
+ordinary rule. The [Lobatto inlet](#the-resonant-pair-is-mandatory-lobatto-consequence)
+makes 16,17,18 live, so the active raw pole member 15 is on a
+\(T_0\)-root. In either case at most seven anchored-raw active labels
+can be off the roots. Suppose seven occur. For \(g=11\), \(r=7\),
+both pole members live (a raw member would be active at a \(T_0\)-root),
+and these are eight physical lives with only the proper pole doubled.
+For \(g=12\), \(r=8,\delta=0\), and the proper pole is the only active
+raw overlap with a \(T_0\)-root.
 
-In each case the separate raw local bank is \(U\).
-For genuine \(q\in F_3\subset U\), \(h\odot q\in W\)
-has zero clock pools by invariance, so effective
-\(h\)-pools kill its cubic multiplier. The invariant
-hull gives \(h\odot U\subset\mathbb R\sigma\), pointwise
-zero off pole. Thus every active offpole raw label
-is a singleton in raw \(h\)-support: two such reads
-would give an actual \(U\)-contrast with nonzero
-pointwise product. Every anchored \(h\)-silent axis
-is in \(U\) and hence is a literal chronological pivot.
+In both cases the four-dimensional separate local raw bank is \(U\).
+The paid \(h\odot F_3\subset W\), zero clock pools by invariance, and
+the effective pool count give \(h\odot U\subset\mathbb R\sigma\)
+by the invariant hull. Thus offpole active raw labels are singletons,
+and every raw \(h\)-silent axis is a \(U\)-pivot. On the raw pole the
+local kernel of \(h\) on \(k\) active coordinates has pointwise
+\(h\)-image of dimension \(k-1\le1\); if \(k=2\), its earlier member
+is a pivot and its other member is 15. Before 15 the first two
+retained reads after origin are therefore seeded at distinct nonzero
+clocks: the off-root raw labels are disjoint from the distinct early
+living Lobatto labels. The actual four-core calibration gives pivots
+2,3,4,6 and a nonzero first head read at 5. They detect \(F_5\) through
+physical 10.
 
-For \(r=8\), \(U\) on the pole's raw axes is the
-kernel of their \(h\)-row. If there are \(k\) active
-raw pole sites, its pointwise \(h\)-image has
-dimension \(k-1\), at most one. If \(\sigma\) reads
-the living member this image is zero, so \(k=1\).
-If \(k=2\), the supported raw neutral contrast
-forces the earlier raw occurrence to be a
-chronological \(U\)-pivot: a later read cannot
-remove this first independent contrast. The other
-raw site is physical 15. In the \(r=7\) case no raw
-pole \(h\)-read is present.
+### Recover the paid tap cut
 
-The original early calibration gives pivots
-2,3,4,6, since the true comparison retains the
-nonzero head pools. Consequently the unrelated
-offpole nonterminal roles after 6 have distinct
-active labels, the only late coincidence being
-the original 15/16 pair. Thus \(j_6=12\). The genuine
-weighted cutoff, true scalar lift and suffix tests
-in the [thirteen-pool chronology](#actual-chronology-and-common-paid-densities)
-transfer and give exactly the paid (6), \(J_2\).
-For \(r=8\) the \(F_7\) suffix step can also be read
-directly: \(bP_3\) kills the distinct living
-16,17,18,19 reads, and \(h\) kills raw 15.
-Neither test uses an \(E_7\) projection.
+At any physical 12,13,14, at most two new active labels lie strictly
+later beyond the calibrated tail \(a,u,t\). Hence all strictly later
+\(U_A=VA\)-reads vanish. A quiet site there cannot be a raw pivot and
+would be a living nonunit offpole. But the actual weighted row identity
+gives \(TA=R(Y)U_A\) there, whereas its quiet scored read has
+\(TA-R(Y)U_A=\beta[J_T(Y)-R(Y)J_V(Y)]\ne0\) by the
+[pinned real quadratic guard](https://github.com/dzhang314/RKResearch/blob/506de17a9e04f08a8de71b261048d97f28c8eecc/ai-generated/research/erk12-nineteen-aligned-fifth-localized-four-five/README.md#2-the-two-comparison-rows-and-their-nonzero-quadratic).
+So the three sites are active distinct new reads, \(j_6=12\),
+\(U_{A,12}\ne0\), \(V_{13}V_{14}\ne0\), and \(A_{14,13}=0\).
+In the both-living pole case raw 17 would give \(t=a/2\) by the
+actual \(V\)-row, impossible modulo five at proper Lobatto roots;
+so 17 lives in both orientations.
 
-For \(r=7\), raw 17 would give \(t=a/2\) by the
-actual \(V\) row, impossible for the two proper
-Lobatto reflections modulo five. Thus in both
-roles 17 lives. If 13/14 both live, all remaining
-proper living labels are accounted for and the
-11/12 taps are both raw. If one of 13/14 is raw,
-the one remaining proper living \(g\) allows
-both-raw or mixed tap placements. The same
+The true \(F_7\) suffix injection through 11 follows as in the
+[actual physical cut](#actual-chronology-and-common-paid-densities):
+\(U_A,V,VY\) first kill 12–14, then \(bP_3,hP_1\) separate the late
+living sites and the physical pole pair. In the both-living pole
+pair this uses the true \(b,h\) independence; in the other pair
+\(bP_3\) kills the living member and \(h\) kills the raw member.
+
+Choose any nonzero \(r_0\in E_5\) zero through 10, by \(\dim E_5=11\).
+It has nonzero anchored model by the \(F_5\) detection above.
+If it were also zero at 11, the
+[five supported densities](#actual-injections-repeat-and-commutator)
+through 11 (using the alternate last density at \(Y_{12}=0\))
+would kill that model by the positive Gram argument. Thus
+\(r_{0,11}\ne0\), without assuming five seeded retained reads.
+The strict \(Dr_0\in F_7\) is zero through 11 and hence zero.
+Its 12-read gives \(A_{12,11}=0\) because the offpole labels
+at 11 and 12 are distinct. The same paid rows now give (6) and
+\(J_2=0\) as in the actual physical cut, without a seventh-grade
+comparison or an on-root \(h\)-pool count.
+
+At most one of 13/14 is raw by the actual affine \(R_1\).
+If both live, the five proper living labels are exhausted, so
+both taps are raw. Otherwise at most one tap lives. The tracked
 [p239 Lobatto replay](erk12-thirteen-pool-lobatto-guards.py)
-applies, now with the genuine (6) and \(J_2\),
-**not** the earlier-unit \(P_5(0)=0\) test.
-For the 60 both-living 13/14 assignments the quadratic (6)
-alone is coprime to the actual omitted-root cubic. The
-120 one-raw assignments use (6) with \(J_2\); in their mixed
-tap case the product and sum are affine functions of the
-raw tap, so the \(J_2\) test really is quadratic. This
-excludes \(m=13\) in the global slack ledger only.
+uses (6) alone against the actual omitted-root cubic in the 60
+both-living roles, and the paid (6), \(J_2\) in the 120 one-raw roles.
+It does not use \(P_5(0)=0\). This contradicts seven off-root active
+raw labels, including when some on-root \(h\)-pools are zero.

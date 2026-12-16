@@ -359,31 +359,40 @@ class Method:
         assert [dot(self.b,[x**j for x in self.c]) for j in (0,t)] == [1,0]
         return indices[:t+1]
 
-    def build(self, future=False, depth=None, repair=False):
+    def build(self, future=False, depth=None, repair=False, taper=False):
         N = self.p//2
         L = depth if depth is not None else (
             max(1,isqrt(self.p//8)) if future else cube_root_floor(self.p))
         if repair and depth is None:
             L = max(1,isqrt(self.p)//2)
-        assert L >= 1 and (future or not repair)
+        assert L >= 1 and (future or not repair) and (repair or not taper)
         plan = self.repair_spec if repair else self.bank_spec
-        self.depth = L
+        self.depth = 'expiry' if taper else L
         pending = None
         self.future_roles = []
-        n0 = L+2
+        self.jump_roles = []
+        n0 = 3 if taper else L+2
         for n in range(1 if self.eps else 2,N+1):
             t = 2*n+self.eps
+            if taper:
+                L = isqrt(n)
             d0 = n-1+self.eps
             if n < n0:
                 D = self.base_decoder(d0)
                 self.lift(t,D,D,[None]*(t+1))
                 continue
             if future and n > n0:
-                assert pending[0][:2] == (t-2,d0+L+1)
+                assert pending[0][0] == t-2
                 D = self.bank_decoder(pending)
-                base = D[:d0+1]
+                assert len(D) == d0+L+1 or (taper and len(D) == d0+L)
                 self.future_roles.append((n,len(pending[1])))
                 pending = None
+                if len(D) < d0+L+1:
+                    start = len(self.A)
+                    D = self.buy(t-2,d0+L+1,D,plan)
+                    assert len(self.A)-start == 2*L+2+self.eps
+                    self.jump_roles.append((n,len(self.A)-start))
+                base = D[:d0+1]
             else:
                 D = self.base_decoder(d0)
                 start = len(self.A)
@@ -398,15 +407,17 @@ class Method:
                 assert len(pending[1]) == (2*L+2+self.eps if repair else 4*L+2+2*self.eps)
             refs, births = [], []
             for x in range(t+1):
-                if x not in self.reps or (x-n)%L == 0:
-                    self.refreshes += x in self.reps
-                    refs.append(None)
-                    births.append(x)
-                else:
+                if x in self.reps:
                     i,m = self.reps[x]
-                    assert n-m <= L
-                    refs.append(i)
-            if n > n0:
+                    renew = n-m > isqrt(m) if taper else (x-n)%L == 0
+                    if not renew:
+                        assert n-m <= (isqrt(m) if taper else L)
+                        refs.append(i)
+                        continue
+                    self.refreshes += 1
+                refs.append(None)
+                births.append(x)
+            if n > n0 and not taper:
                 assert len(births) <= 2+(t+L-2)//L
             index = self.lift(t,base,D,refs)
             for x in births:
@@ -472,22 +483,28 @@ def verify(M,mod=None):
         assert gcd(modf(defect,mod),mod) == 1
     return len(W),tests
 
-def receipt(p,future=False,repair=False):
+def receipt(p,future=False,repair=False,taper=False):
     assert p >= 1
-    M = Method(p).build(future=future,depth=2 if future else None,repair=repair)
+    M = Method(p).build(future=future,depth=2 if future and not taper else None,
+                        repair=repair,taper=taper)
     rr = verify(M)
     print("p",p,"width",len(M.A),"ordinary/local",rr,"probes/nonunit-first",M.probes,M.nonunit,
           "copies/refreshes",M.copies,M.refreshes,"main",M.main_roles,flush=True)
     if future:
         print("future depth/literal consumed banks",M.depth,M.future_roles,flush=True)
+    if taper:
+        print("genuine extra depth buys at square jumps",M.jump_roles,flush=True)
     if p == 10:
         mod = 11**2
         print("base-change",p,mod,verify(M,mod),"zero head weights mod 11",
               sum(modf(w,11)==0 for w in M.last_head_weights),flush=True)
 
 if __name__ == "__main__":
-    repair = "--rank-repair" in argv
+    taper = "--expiry-depth" in argv
+    repair = "--rank-repair" in argv or taper
     future = "--future-probes" in argv or repair
-    args = [x for x in argv[1:] if x not in ("--future-probes","--rank-repair")]
-    for p in map(int,args or ([8,9,10,11,12,13] if future else [1,2,8,9,10,11,12,13])):
-        receipt(p,future,repair)
+    args = [x for x in argv[1:] if x not in ("--future-probes","--rank-repair","--expiry-depth")]
+    default = [6,7,8,9,10,11,12,13] if taper else (
+              [8,9,10,11,12,13] if future else [1,2,8,9,10,11,12,13])
+    for p in map(int,args or default):
+        receipt(p,future,repair,taper)

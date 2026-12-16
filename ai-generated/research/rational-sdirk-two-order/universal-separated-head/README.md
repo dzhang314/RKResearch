@@ -4,7 +4,7 @@
 \[
                         p^2/8+O(p^{5/3}).
 \]
-The same tableau base-changes to every nonzero commutative unital ring with \(p!\) a unit. Its cleared next bush defect is a unit. For the minimum restricted to unit diagonals, the [Lean-certified nonsingular word floor](../../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean) gives the matching leading constant \(1/8\) over each such ring. The [one-lift-ahead refinement below](#improved-remainder-one-lift-ahead-probes) lowers this to \(O(p^{3/2})\) on the same domain; the [single-surplus decoder](#one-spare-evaluation-gives-a-global-paid-decoder) gives an explicit coefficient \(1\). All upper bounds here are written constructions.
+The same tableau base-changes to every nonzero commutative unital ring with \(p!\) a unit. Its cleared next bush defect is a unit. For the minimum restricted to unit diagonals, the [Lean-certified nonsingular word floor](../../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean) gives the matching leading constant \(1/8\) over each such ring. The [one-lift-ahead refinement below](#improved-remainder-one-lift-ahead-probes) lowers this to \(O(p^{3/2})\) on the same domain; the [expiry schedule](#vary-the-depth-and-refresh-only-at-expiry) gives the explicit coefficient \(2\sqrt2/3\). All upper bounds here are written constructions.
 
 The change is to separate scalar quadrature from the chronological weighted pivots. Prescribe each late pivot's weight to be \(1\), and solve the residual scalar moments on a large unrelated head. Nearly all its apparent width is paid by literal virtual copies. The two mixed sample banks are genuinely new old-prefix stages with zero old output, not extra weighted quadrature sites.
 
@@ -134,20 +134,24 @@ Without the extra evaluation this fails for general moment rows: in \(A_2=\mathb
 
 ### Apply it to the all-ring separated-head schedule
 
-**Written bound.** The exact ordinary order-\(p\), diagonal-one SDIRK construction over \(A_p\), and by base change over every nonzero commutative unital ring with \(p!\) a unit, now uses
-\[
-                           p^2/8+p^{3/2}+O(p)
-\]
-stages. The upper correction is one-sided; only the leading term is sharp. The narrower field correction and earlier simpler constructions are unchanged.
-
 For an old order \(P\) and a decoder size \(d\le P\), start with the \(m=r+1=P-d+1\) genuine old moment rows on \(\mathcal P_{d-1}\). If \(m\ge d\), use the ordinary paid dense decoder as before. Otherwise their first square size-\(m\) minor is the Hilbert determinant with largest denominator \(2m-1\le P\). It is a unit in \(A_p\). The rank-extension lemma therefore pays the \(h=d-m=2d-P-1\) evaluation deficit with \(h+1\) genuine probes. They all use the **same** already earned size-\((d-1)\) decoder to build their actual pure rows through size \(d\); the CRT selection is on rows of the coefficient matrix, not a chronological bootstrap using yet-unearned sample data. These physical rows are appended in the old prefix with output weight zero, exactly as in the previous proof.
 
-Use the same one-lift-ahead interface. With \(t_n=2n+\epsilon\), \(q_n=n+\epsilon\), \(D_n=q_n+L\), entry \(n_0=L+2\), the first main lift buys successive true depths \(d_0+1,\ldots,d_0+L+1\) as before, now using \(h+1=2k+\epsilon\) probes at depth \(d_0+k\). This costs \((L+1)(L+2+\epsilon)=O(L^2)\) created probes. Before the current weighted lift at \(n<N\), prepare the next actual \(h+1=2L+\epsilon+2\) zero-output probes from the already highest decoder through \(D_n\). Their true purity \(D_n+1=D_{n+1}\) pays the new top decoder, whose old moments must be taken after the current ordinary lift and folds. None of their physical rows is a weighted head representative. They remain zero in the current old and new outputs, and no rank condition depends on their clock separation or on a head/pin weight. The head, physical unit pins, exact ordinary induction and next bush are all unchanged.
+The [fixed-depth coefficient-one proof](https://github.com/dzhang314/RKResearch/blob/b170e1446e759e7440687e7979a7ed1e2aff6ab4/ai-generated/research/rational-sdirk-two-order/universal-separated-head/README.md#apply-it-to-the-all-ring-separated-head-schedule) remains available at its original commit and in the shared replay's `--rank-repair` mode.
 
-The paid pins cost \(p^2/8+O(p)\). The head count after folding is still at most \(p^2/(4L)+O(p+L^2)\), and the new probe count is at most \(pL+O(p+L^2)\), including entry. Therefore
+### Vary the depth and refresh only at expiry
+
+**Refined written bound.** With the same one-surplus global decoder the all-ring diagonal-one exact ordinary construction satisfies
 \[
-                       s\le p^2/8+\frac{p^2}{4L}+pL+O(p+L^2).
+                     s\le p^2/8+\frac{2\sqrt2}{3}p^{3/2}+O(p).
 \]
-Take \(L=\max(1,\lfloor\sqrt p/2\rfloor)\). The main correction is at most \(p^{3/2}+O(p)\); the entry remains \(O(p)\). All coefficients and the unit cleared next bush base-change as before. This is a replacement of a scalar rank gate only, not an assumption on unit weights, higher trees, or future clock lifetimes.
+The subleading coefficient is an upper bound, not a matching lower coefficient.
 
-The [shared replay](replay.py) mode \(\texttt{--rank-repair}\) implements this rank extension and both chronological uses. Both original modes retain byte-identical output. At orders \(8,\ldots,13\) the widths are \(43,53,59,71,78,91\). The order-ten check includes 1,205 ordinary and 3,034 local identities, a genuine nonunit square bank before repair, a carried six-probe bank, and the actual base change modulo \(121\). The order-eleven check includes 3,047 ordinary and 8,214 local identities and a carried seven-probe bank. These are sanity widths, not small-order records.
+Use \(t_n=2n+\epsilon\), \(P_n=t_n-2\), \(q_n=n+\epsilon\) as before. Start the main range at \(n=3\) with \(L_n=\lfloor\sqrt n\rfloor\) and highest size \(D_n=q_n+L_n\), so \(D_n\le P_n\). The first lift buys its successive protected probes by the ordinary same-lift construction with \(L_3=1\). Thereafter the preceding lift's one-surplus bank always has true local purity through \(D_{n-1}+1\), paid by the preceding highest decoder. A non-jump step has \(D_n=D_{n-1}+1\), so this is its top decoder. At each perfect-square step, \(D_n=D_{n-1}+2\); the actual old bank then first gives \(D_n-1\), and one same-prefix bank of \(2L_n+\epsilon+2\) real additional zero-output probes gives the last size \(D_n\). The ordinary moment rows come from the finished old tableau in both solves, because newly appended probes have zero old weights. Build the next pre-birth bank only after reaching the current highest decoder. Neither kind of probe is ever a weighted head representative. The two-order Newton lift, folding identity, and cleared next-bush defect therefore do not change. The one-lift-ahead bank charges \(2L_n+\epsilon+2\) at each nonterminal birth \(n\); the extra square-step charges sum to \(O(p)\), since \(\sum_{k^2\le N} k=O(N)\).
+
+A fresh output-head label at step \(m\) is genuinely pure through \(q_m+L_m+1\), so keep folding its copies until step \(m+L_m\) inclusive, and only refresh it at \(m+L_m+1\). New labels still enter when first required by the head-only quadrature. No limit on the number of fresh heads *within one lift* is needed: a burst merely replaces virtual copies at the same fixed integer head grid. Each completed life interval \([m,m+L_m]\) is charged exactly once, and throughout it \(L_n\le L_m+1\): indeed \(m<(L_m+1)^2\) and \(m+L_m<(L_m+2)^2\). Thus \(\sum_{n=m}^{m+L_m}1/L_n\ge1\). There is at most one unfinished interval per integer label. Summing across labels bounds the number of physical head births by
+\[
+                   (p+1)+\sum_{n=3}^N (t_n+1)/L_n.
+\]
+Since \((t_n+1)/\lfloor\sqrt n\rfloor=2\sqrt n+O(1)\) and \(2L_n+\epsilon+2=2\sqrt n+O(1)\), after the \(n-1\) pins per main lift the combined overhead is at most \(4\sum_{n=3}^N\sqrt n+O(p)=(2\sqrt2/3)p^{3/2}+O(p)\). For \(N<3\), use only the all-fresh initializer. All operations take place over \(A_p\) before base change to a paid ring.
+
+The shared replay's \(\texttt{--expiry-depth}\) mode uses the actual \(L_n=\lfloor\sqrt n\rfloor\) schedule at both parities, with no forced small-order jump. At order eight or nine the real jump at \(n=4\) consumes the previous bank of size four or five and additionally buys a true six- or seven-probe bank at the highest depth. At orders ten and eleven the first head representatives actually expire at \(n=5\), after a fold at \(n=4\); the replay records seven or eight physical refreshes. The same order-ten tableau again passes modulo \(121\). Widths for orders \(6,\ldots,13\) are \(24,32,39,49,58,70,71,84\); they only check the proof mechanisms.

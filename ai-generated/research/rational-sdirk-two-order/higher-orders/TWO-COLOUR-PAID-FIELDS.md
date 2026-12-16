@@ -235,8 +235,8 @@ The gate product then is a unit in \(R\) by the definition of
 
 This does not extend the stated subleading coefficient over
 \(\mathbb Z[1/p!]\) or arbitrary characteristic-zero rings. The
-[separated-head construction](../universal-separated-head/README.md#one-spare-evaluation-gives-a-global-paid-decoder)
-separately gives \(p^2/8+p^{3/2}+O(p)\) stages over every paid ring.
+[separated-head construction](../universal-separated-head/README.md#vary-the-depth-and-refresh-only-at-expiry)
+separately gives \(p^2/8+(2\sqrt2/3)p^{3/2}+O(p)\) stages over every paid ring.
 
 The [literal order-four selective ladder](../selective-pins/README.md#local-versus-global-units-at-order-four)
 gives a small example in which all residue choices exist but no

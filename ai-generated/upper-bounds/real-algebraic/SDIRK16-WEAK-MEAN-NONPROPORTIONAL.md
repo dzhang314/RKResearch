@@ -434,3 +434,70 @@ proved placements, the other one-mean regimes, or widths and
 chronologies outside the stated design. The unrestricted real
 strict SDIRK10 interval remains 15–17. These are written
 arguments and exact arithmetic replays, not new Lean theorems.
+
+## Exactly one missing old defect: literal second-old zero
+
+**Result.** Keep the real ordinary-order-ten width-sixteen causal six-group three-port chart, with its sealed protected seven-row head, actual feed and redirects, weighted adjoint, old-before-fresh primitive, three distinct old labels, and six distinct live groups off the protected hull with nonzero pooled masses and fresh shares. Suppose \(M\mathbf g=0\) and the literal old values satisfy \(g_2=0,\ g_3\ne0\). This chart is impossible. The converse one-missing orientation \(g_2\ne0,\ g_3=0\) is not covered in general. There is no new unrestricted stage bound.
+
+### The one-label transport without a sparse source
+
+Write \(\mathbf h=L\mathbf g\). The earlier decoder-free theorem already excludes \(M\mathbf h=0\) together with \(M\mathbf g=0\) in this causal chart. The two vectors \(\mathbf g,X\mathbf g\) are independent in the mean kernel through length four, since their two nonzero old clock coordinates have distinct labels. The usual paid zero-model space \(W_4\) has dimension four and old projection rank three. The first four marked moments of \(M\mathbf h\) vanish; since pooled weights are nonzero, this nonzero mean has at least five support sites and its first two clock marks form three independent vectors with it. In particular \(M\mathbf h,XM\mathbf h\) form a basis of \(MW_4\), and
+\(W_4=\langle\mathbf g,X\mathbf g,\mathbf h,X\mathbf h\rangle\).
+This also forces \(M\mathbf d=\alpha M\mathbf h\): if it had a nonzero \(XM\mathbf h\) coefficient, marking \(\mathbf d\) would place \(X^2M\mathbf h\) in that two-dimensional mean space.
+
+Put \(c=a\), the missing label. Old rank three gives \(h_c\ne0\), and \(c=2\pm\sqrt2\) by the literal second old \(g\) value. Set \(\kappa=M\mathbf h/h_c\). Clearing any cubic old values by the length-three vectors \(\mathbf g,X\mathbf g,\mathbf h\) gives the old-null means \(F(K)=EK-\kappa K(c)\); the old-null zero-model line is \((X-c)\kappa\). In particular \(1-\kappa_c\ne0\): equality of the mean row and literal old read at \(c\) on \(W_4\) would extend to the five clock powers, contrary to the nonzero corresponding fresh share. With \(S\) the actual normalized fresh reverse block, one primitive gives the same paid comparison as (2) of the sparse nonproportional proof,
+\[
+ S F(K)-F(JK)\in \mathbb R (X-c)\kappa,\qquad \deg K\le3 .
+\]
+This argument uses no claim that the old quadratic defect is supported just at \(1\), and does not substitute the sparse length-two source for the actual one.
+
+Let \(y,z\) be the first two live clocks and \(\mu_x(K)=JK(x)-K(x)\). The early-label exclusion from this same comparator applies: \(c\) cannot be first or second, nor third for \(c>0\) by the pure cubic compatibility and real third-label quadrature cover in the nonproportional proof, before it uses an old-site completion. Also \(\kappa_y\ne0\). Eliminating the line parameter from the two actual first rows gives the same (3),
+\[
+ \mu_z=
+ \frac{\kappa_z(z-c)}{\kappa_y(y-c)}\mu_y
+ -\frac{\kappa_z(z-y)}{y-c}\mu_c
+ +s_0(\operatorname{ev}_y-\kappa_y\operatorname{ev}_c).
+\]
+The first four moments of \(\kappa\) give \(D_x\kappa_x=\pi(x)\), affine, where \(D_x=\mathcal M(B_6/(X-x))=q_xB'_6(x)\). Scalar precision through degree six is unchanged.
+
+### Degenerate first/second rows
+
+If \(y=0\), write \(\mu_z=u\mu_c+v\operatorname{ev}_c+w\operatorname{ev}_0\). On \(X,X^2\) the determinant of the first two rows is \(c^4/6\), and the equation on \(X^3\) gives \(z^2-(c+4)z+2c=0\) after excluding \(z=0,c\). Then \(\kappa_z=cu/z\) and \(w\kappa_y=-v+u(z-c)/z\). Reducing these expressions on the quadratic gives
+\[
+ \kappa_z=((c-2)z-2c)/c^2,\qquad
+ \kappa_y=-2((c+1)z-2c)/(c^2-2c+(4-c)z).
+\]
+The two strict real terminal gates of the existing singleton proof reject all twelve \((c,z,T)\) checks, with unit denominators as checked.
+
+If \(y\ne0\) but \(\kappa_z=0\), then \(\mu_z\) is in the span of \(\operatorname{ev}_y,\operatorname{ev}_c\). In particular \(z\ne0\) and \(\mu_z\) vanishes on \(Q_0=(X-y)(X-c)\) and \(XQ_0\). Writing \(Q_0=X^2-uX+v\), subtraction gives \(v=(2uz-z^2)/6\), and the remaining equation gives \(u=z(z-5)/(z-4)\), with \(z=4\) impossible. The equation \(Q_0(c)=0\) becomes
+\[
+ z^2(z-6)-6cz(z-5)+6c^2(z-4)=0 .
+\]
+At the actual second clock both the terminal model's correction terms vanish, so \(R_T(z)=0\). The three real cubic root boxes for each \(c\) and all terminal choices give eighteen strict cuts. The exact interval replay carries out these two tests with the same sealed moments, not a new old-source computation.
+
+### Regular pair projection and terminal-specific completion
+
+For \(y\ne0,\ \kappa_z\ne0\), reuse the pure cubic \(P_5\) and the two quadratic terminal rows of the existing fixed-missing proof: they use just (3) and the terminal mean, not the later sparse-source recovery of the other old label. For \(T=c\) the terminal row is \(F_{\rm m}\); otherwise \(R_T(c)=0\) gives the other two possible \(T\)'s and the terminal row is \(F_{\rm n}\) formed with \(R_T/(X-c)\). The provider's exact padded projection and degree-twelve saturated cover give 34 first-clock intervals and 34 retained second-clock boxes. Its usual Cramer formulas recover both \(\kappa_y,\kappa_z\) with the checked denominators; no model \(Q=(X-c)(X-C)\) is imposed.
+
+If \(T\ne c\), the five clocks \(y,z,c,1,T\) are separated in these twenty boxes. The sixth is \(\mathcal M(X B_5)/\mathcal M(B_5)\), since the actual hull integrates to zero. Thus the actual third can be either of the two outside entries besides \(y,z,T\); \(c\) is excluded by the pure early-label result. No assignment of the remaining literal old clock is needed.
+
+If \(T=c\), the four known clocks are \(y,z,1,c\), and write the live hull as their monic hull times \(X^2+u_1X+u_0\). Use the exact scalar hull moment and the actual distinguished terminal own equation
+\[
+ \mathcal M(B_6)=0,\qquad (D_c-\pi(c))R_c(c)-B'_6(c)=0 .
+\]
+Both are linear in \(u_0,u_1\): \(D_x\) and \(B_6'(c)\) are linear in the unknown quadratic, and \(\pi\) is interpolated from \(\kappa_yD_y,\kappa_zD_z\). The two-by-two pivots separate for all fourteen boxes; both real roots of the resulting monic quadratic are enclosed with positive discriminant and all site differences separated. Here the actual third is 1 or either of those two roots.
+
+In each case take \(K=(X-c)(X-y)(X-z)\). Its first two actual means are zero, leaving no free strict tap in the third comparison. With the reconstructed \(\pi\) and \(\kappa_u=\pi(u)/D_u\), each candidate third \(u\) must satisfy
+\[
+ (y-c)\kappa_y\mu_u(K)-(u-c)\kappa_u\mu_y(K)
+       +\kappa_y\kappa_u(u-y)\mu_c(K)=0 .
+\]
+The exact checks reject all forty and forty-two respective chronological choices. The grounded margins for the four cut classes are greater than \(2^5,2^{-2},2^{-7},2^{-26}\), respectively. This uses no forward or reverse row rearrangement and no assumption that a box of a necessary condition is physically realizable.
+
+After the one-label transport, the proof uses only the fixed numerical identity \(c^2-4c+2=0\), its resulting positivity, and the literal live clock \(1\); it also applies if the unique missing label is the literal third old clock with that numerical identity. Variable \(c=b\) is not covered. The replay reuses the existing fixed-missing provider's sealed moment and quadratic-resultant code; its own checks differ only in the zero-first, zero-second-mean and hull-completion steps above.
+
+Run [the exactly-one-missing old-second replay](sdirk16-weak-mean-one-missing-old-second.py) with assertions enabled. Existing replay entry points are unchanged.
+
+### Scope ledger for the causal six-group head
+
+The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. This leaves the general unique missing literal third old defect in this fixed head, other physical charts, and the unrestricted stage question open.

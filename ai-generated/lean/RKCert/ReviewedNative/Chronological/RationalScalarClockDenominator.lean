@@ -2,6 +2,7 @@ module
 
 public import RKCert.ReviewedNative.Chronological.RationalScalarNumerator
 public import RKCert.ReviewedNative.Chronological.PolynomialClockParameter
+import RKCert.ReviewedNative.Chronological.RationalTerminalErrors
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega
 
@@ -105,5 +106,73 @@ theorem rational_scalar_clock_denominator_of_numerator_X
     _ = τ (X+C (q:K))*(RatFunc.X*rationalRead D u i) := by ring
     _ = (RatFunc.C (x j)*RatFunc.X)*rationalRead Q w i := h
     _ = _ := by ring
+
+/-- A cleared affine scalar profile that attains a proper maximum
+two degrees above the detecting head has the exact affine
+parameter given by its natural degree. This comparison needs no
+division by the degree cast and uses the same primitive profile. -/
+theorem rational_scalar_clock_of_cleared_affine_profile
+    {K I J κ : Type*} [Field K] [Fintype I] [DecidableEq I]
+    (Q Tm R : Matrix κ I K) (x : I → K) (Q₀ : Q*diagonal x=Tm) (head : J → I)
+    (sees : ∀ v∈Q.mulVecLin.ker, (∀ i, v (head i)=0) → v=0)
+    (r : I → K[X]) (j : I) (positive : 2≤(r j).natDegree)
+    (gap : ∀ k, (r (head k)).natDegree+2≤(r j).natDegree)
+    (μ ε : K) (μ₀ : μ≠0) :
+    let ρ := algebraMap K[X] (RatFunc K)
+    let u := ρ ∘ r
+    u∈rationalPencilKernel Tm R 0 →
+    ρ (X+C ε) • rationalRead R u=
+      RatFunc.C μ • rationalRead Q (parameterShiftVec I (1:K) u) →
+    x j=μ ∧ ε=((r j).natDegree:K) := by
+  classical
+  intro ρ u penr scalar
+  let q := (r j).natDegree
+  let Xr : RatFunc K := RatFunc.X
+  let error (k : I) : K[X] := C (x k)*(X*r k)+C (x k*ε)*r k-C μ*(X*taylor 1 (r k))
+  let err := ρ ∘ error
+  let a := (algebraMap K[X] (RatFunc K)) (X+C ε)
+  let B := diagonal x
+  have errE : err=a • rationalRead B u-(Xr*RatFunc.C μ) • parameterShiftVec I (1:K) u := by
+    funext k
+    have td : rationalRead B u k=x k • u k := rationalRead_diagonal_apply x u k
+    simp only [Pi.sub_apply,Pi.smul_apply,parameterShiftVec_apply,smul_eq_mul]
+    rw [td,RatFunc.smul_eq_C_mul]
+    have s' : parameterShift (1:K) (u k)=ρ (taylor 1 (r k)) := parameterShift_polynomial 1 (r k)
+    rw [s']
+    change (algebraMap K[X] (RatFunc K)) (error k)=_
+    have Ximage : (algebraMap K[X] (RatFunc K)) X=Xr := rfl
+    change ρ (error k)=ρ (X+C ε)*(RatFunc.C (x k)*ρ (r k))-(Xr*RatFunc.C μ)*ρ (taylor 1 (r k))
+    have Cimage (k : K) : ρ (C k)=RatFunc.C k := RatFunc.algebraMap_C _
+    change ρ X=Xr at Ximage
+    simp only [error,map_sub,map_add,map_mul,Cimage,Ximage]
+    ring
+  have prr : rationalRead Tm u=Xr • rationalRead R u := by
+    simpa only [map_zero,add_zero] using (mem_rationalPencilKernel Tm R 0 u).mp penr
+  have eqErr : rationalRead Q err=0 := by
+    rw [errE,map_sub,map_smul,map_smul,← LinearMap.comp_apply,← rationalRead_mul,Q₀,prr,
+      smul_comm a Xr]
+    rw [scalar,
+      smul_smul,sub_self]
+  have errDeg (k : I) : (error k).natDegree≤(r k).natDegree+1 := by
+    dsimp only [error]
+    refine (natDegree_sub_le _ _).trans (max_le ?_ ?_)
+    · refine (natDegree_add_le _ _).trans (max_le ?_ ?_)
+      · refine (natDegree_C_mul_le _ _).trans ((natDegree_mul_le (p := X) (q := r k)).trans ?_)
+        rw [natDegree_X,Nat.add_comm]
+      · exact (natDegree_C_mul_le _ _).trans (Nat.le_succ _)
+    · refine (natDegree_C_mul_le _ _).trans ((natDegree_mul_le (p := X) (q := taylor 1 (r k))).trans ?_)
+      rw [natDegree_X,natDegree_taylor,Nat.add_comm]
+  have polyNull : (Q.map C).mulVecLin error=0 := by
+    funext j
+    apply FaithfulSMul.algebraMap_injective K[X] (RatFunc K)
+    change ρ ((Q.map C *ᵥ error) j)=ρ 0
+    rw [← polynomial_read_to_rational,show ρ ∘ error=err from rfl,eqErr,map_zero,Pi.zero_apply]
+  have capCharge (k : J) : (error (head k)).natDegree≤q-1 := by
+    have e := errDeg (head k)
+    have b := gap k
+    omega
+  have atM := polynomial_read_kernel_degree_cap Q head sees error polyNull (q-1) capCharge j
+  have below : (error j).natDegree<q := by omega
+  exact polynomial_clock_shift_of_two_lost_coeffs (r j) (by omega : 0<q) (x j) μ ε μ₀ below
 
 end RKResearch.Certified.Graded.Chronological

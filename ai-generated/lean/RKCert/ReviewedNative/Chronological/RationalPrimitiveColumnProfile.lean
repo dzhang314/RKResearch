@@ -2,10 +2,11 @@ module
 
 public import RKCert.ReviewedNative.Chronological.RationalPencilDegree
 public import RKCert.ReviewedNative.Chronological.ScalarEndpointProfile
-import RKCert.ReviewedNative.Chronological.RationalTerminalErrors
+public import RKCert.ReviewedNative.Chronological.RationalTerminalErrors
 import Mathlib.RingTheory.Ideal.Operations
 import Mathlib.RingTheory.PrincipalIdealDomain
 import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega
 
 public section
@@ -244,5 +245,77 @@ theorem rational_polynomial_profile_degree_gap
     · simpa only [zero,natDegree_zero,zero_add] using ej
     · rw [scaleDegree zero,sDeg] at bound
       omega
+
+/-- A single primitive polynomial outer profile of a rational
+matrix transfer gives the exact cleared affine scalar law. The
+cancellation uses the same nonzero row factor and the same
+pencil, not a separate normalized scalar state. -/
+theorem rational_polynomial_outer_affine_profile
+    {K I κ β : Type*} [Field K] [Fintype I] [Fintype κ] [Fintype β]
+    (Kq Kt Kd : Matrix κ I K) (U : Matrix I β (RatFunc K))
+    (M : Matrix β β (RatFunc K)) (r : I → K[X]) (f : β → RatFunc K) (μ ε : K)
+    (fnz : f≠0) :
+    let ρ := algebraMap K[X] (RatFunc K)
+    let τ := algebraMap K (RatFunc K)
+    let u := ρ ∘ r
+    U=vecMulVec u f →
+    (∀ j, (fun k => U k j)∈rationalPencilKernel Kt Kd 0) →
+    Kq.map τ*(U.map (parameterShift (1:K)))*M=Kt.map τ*U →
+    ρ (X+C ε) • rationalRowShift M f=(RatFunc.X*RatFunc.C μ) • f →
+    u∈rationalPencilKernel Kt Kd 0 ∧
+    ρ (X+C ε) • rationalRead Kd u=RatFunc.C μ • rationalRead Kq (parameterShiftVec I (1:K) u) := by
+  classical
+  intro ρ τ u out pen tr scalar
+  let S := rationalRowShift M
+  let σ (a : K) := parameterShift a
+  obtain ⟨j,j₀⟩ : ∃ j, f j≠0 := by
+    by_contra! no
+    exact fnz (funext no)
+  have col (j : β) : (fun k => U k j)=f j • u := by
+    funext k
+    have h := congrArg (fun A : Matrix I (β) (RatFunc K) => A k j) out
+    exact h.trans (mul_comm _ _)
+  have pu : u∈rationalPencilKernel Kt Kd 0 := by
+    have mem := pen j
+    rw [col] at mem
+    have inv := (rationalPencilKernel Kt Kd 0).smul_mem (f j)⁻¹ mem
+    rwa [smul_smul,inv_mul_cancel₀ j₀,one_smul] at inv
+  have shiftedOut (a : K) : U.map (σ a)=vecMulVec (σ a ∘ u) (σ a ∘ f) := by
+    rw [out]
+    ext k j
+    exact map_mul (σ a) (u k) (f j)
+  have mv : Kq.map τ*(U.map (σ (1:K)))*M=Kt.map τ*U := tr
+  rw [shiftedOut,Matrix.mul_vecMulVec,Matrix.vecMulVec_mul] at mv
+  conv_rhs at mv => rw [out,Matrix.mul_vecMulVec]
+  have eq (k : κ) :
+      rationalRead Kq (parameterShiftVec I (1:K) u) k*S f j=rationalRead Kt u k*f j := by
+    have hu : parameterShiftVec I (1:K) u=σ (1:K) ∘ u :=
+      funext fun k => parameterShiftVec_apply (1:K) u k
+    change rationalRead Kq (parameterShiftVec I (1:K) u) k*rationalRowShift M f j=_
+    rw [hu,rationalRowShift_apply]
+    exact congrArg (fun A : Matrix κ (β) (RatFunc K) => A k j) mv
+  have pd : rationalRead Kt u=(RatFunc.X : RatFunc K) • rationalRead Kd u := by
+    simpa only [map_zero,add_zero] using (mem_rationalPencilKernel Kt Kd 0 u).mp pu
+  have sc : ρ (X+C ε)*S f j=((RatFunc.X : RatFunc K)*RatFunc.C μ)*f j := congrFun scalar j
+  have read : ρ (X+C ε) • rationalRead Kd u=
+      RatFunc.C μ • rationalRead Kq (parameterShiftVec I (1:K) u) := by
+    funext k
+    let q := rationalRead Kq (parameterShiftVec I (1:K) u) k
+    let t := rationalRead Kt u k
+    let b := rationalRead Kd u k
+    let Xr : RatFunc K := RatFunc.X
+    let l := ρ (X+C ε)
+    let a := RatFunc.C μ
+    change l*b=a*q
+    have eqd : t=Xr*b := congrFun pd k
+    have e := eq k
+    change q*S f j=t*f j at e
+    have s : l*S f j=Xr*a*f j := sc
+    apply mul_left_cancel₀ (mul_ne_zero (show Xr≠0 from RatFunc.X_ne_zero) j₀)
+    calc
+      _ = l*(t*f j) := by rw [eqd]; ring
+      _ = q*(l*S f j) := by rw [← e]; ring
+      _ = _ := by rw [s]; ring
+  exact ⟨pu,read⟩
 
 end RKResearch.Certified.Graded.Chronological

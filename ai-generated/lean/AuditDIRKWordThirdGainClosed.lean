@@ -1,0 +1,24 @@
+module
+
+import RKCert.ReviewedNative.Chronological.DIRKWordThirdGainClosed
+
+open RKResearch.Certified.Graded.Chronological
+
+#check ResidualBand.anchored_third_gain_two_short_no_bank
+#check ResidualBand.anchored_third_gain_second_deficient_no_bank
+#check ResidualBand.first_deficient_finite_no_predecessor
+#check ResidualBand.anchored_third_gain_first_deficient_regular_transfer
+#check ResidualBand.first_deficient_polynomial_profile
+#check ResidualBand.first_deficient_polynomial_profile_of_two
+#check rational_polynomial_outer_affine_profile
+#check rational_scalar_clock_of_cleared_affine_profile
+#check ResidualBand.anchored_third_gain_first_deficient_no_bank
+#print axioms ResidualBand.anchored_third_gain_first_deficient_no_bank
+
+#check dirk_third_gain18_rule_alg_closed
+#print axioms dirk_third_gain18_rule_alg_closed
+#check dirk_two_slack_word_charge_order256
+#check dirk_word_order256_stages_of_two_slack_high
+#check dirk_word_order256_stages_of_third_gain18_rule
+#check dirk_word_order256_stages_of_two_slack
+#print axioms dirk_word_order256_stages_of_two_slack

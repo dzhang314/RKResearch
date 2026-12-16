@@ -24,12 +24,12 @@ first-jet-normalized terminal transfer supplies the head clock
 lift for its actual preceding invisible error. It also certifies
 that the deleted pivot's constant row is live. No lift or live
 residue is assumed separately. -/
-theorem ResidualBand.first_deficient_early_head_clock_lift
+theorem ResidualBand.first_deficient_early_head_clock_lift_of_two
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [Nonempty β]
     {d g : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
     (a b : ℕ) (ab : a≤b)
     (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) a) :
     let T₀ := P.bandTransport.vecMulLinear
@@ -88,10 +88,10 @@ theorem ResidualBand.first_deficient_early_head_clock_lift
   let rb := physicalPrefixRestriction (K := K) (n := d+1) ab
   let wA : A → K := fun i => w i.val
   have wa0 : wA≠0 := fun eq => wp (congrFun eq p)
-  have headLine := P.first_deficient_preceding_primitive_head_line origin top tri large near a b ab w hw
+  have headLine := P.first_deficient_preceding_primitive_head_line_of_two origin top tri large near a b ab w hw
     ha hb short rankA rankB invis wa0
   obtain ⟨ξ,z,_,eig,err,notZero⟩ :=
-    P.first_deficient_terminal_clock_error_witness origin top tri large near short L U G
+    P.first_deficient_terminal_clock_error_witness_of_two origin top tri large near short L U G
       regHead regG tr shift prim cap inj law matching
   let E : I → β → K := fun i j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)
   let eC : I → K := fun i => E i ⬝ᵥ z
@@ -187,5 +187,53 @@ theorem ResidualBand.first_deficient_early_head_clock_lift
       rw [zero,zero_dotProduct]
     have scale : uA p=q*w p.val := (congrFun qeq p).symm
     exact (mul_ne_zero q0 wp) (scale.symm.trans unseen)
+
+theorem ResidualBand.first_deficient_early_head_clock_lift
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [Nonempty β]
+    {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (a b : ℕ) (ab : a≤b)
+    (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) a) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    finrank K (prefixErrors P.W a)=g →
+    finrank K (prefixErrors P.W b)=g →
+    w∈annih (rowGraph T₀ 0 b) →
+    w p.val≠0 →
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
+    Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K))*G=
+      T.map (algebraMap K (RatFunc K))*U →
+    (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
+    (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
+      ∑ k, P.primitiveMatrix i.val k.val • U k∈regularRationalRows K β) →
+    (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
+    let V₂ := properQuadraticLeading x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ (ξ : K) (z : β → K), G₀ *ᵥ z=ξ • z →
+      ∀ i, x i.val=ξ → (V₂ *ᵥ (G₁ *ᵥ z)) i=-(2*ξ)*(V₂ *ᵥ z) i) →
+    (∃ wX∈P.W, ∀ i : PhysicalPrefix (d+1) a, P.x i.val*w i.val=wX i.val) ∧
+    ∃ ac : a≤c, (fun j => infinityResidue (U (physicalPrefixInclusion ac p) j))≠0 := by
+  exact P.first_deficient_early_head_clock_lift_of_two origin top tri (by omega : 2≤g) near a b ab w hw p
 
 end RKResearch.Certified.Graded.Chronological

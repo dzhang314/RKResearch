@@ -155,12 +155,12 @@ preceding prefix of the same regular terminal U is zero. Unlike the
 early-pivot case, there is no invisible line to subtract and no
 changed state basis. This uses the same explicit endpoint unit of
 the terminal two-grade prohibition. -/
-theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses
+theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses_of_two
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
     {d g : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
     (units : ∀ n : ℕ, 0<n → n≤d → (n:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
     (a b : ℕ) (ab : a≤b) :
     let T₀ := P.bandTransport.vecMulLinear
@@ -243,11 +243,56 @@ theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses
     exact rational_clock_no_two_lower_grades _ _ _ G regG (P.x i.val) (UB i) k rowCap
       ⟨j,nz,deg⟩ tiny guard inj unit law jet
   have a0 : 0<a := by rw [ha]; exact Nat.succ_pos _
-  have support := P.first_deficient_preceding_supported_kernel_without_deletion origin top tri large near a b ab
+  have support := P.first_deficient_preceding_supported_kernel_without_deletion_of_two origin top tri large near a b ab
     ha hb short rankA rankB
-  obtain ⟨full,_,comm⟩ := P.first_deficient_preceding_full_of_equal_errors origin top tri large near a b
+  obtain ⟨full,_,comm⟩ := P.first_deficient_preceding_full_of_equal_errors_of_two origin top tri large near a b
     ha hb short (rankA.trans rankB.symm)
   exact ⟨bc,regular_supported_preceding_block_zero P.primitiveMatrix tri P.x P.W ab a0
     (rankA.trans rankB.symm) support UB G rationalUnit regG regUB guard full comm step.1 step.2⟩
+
+theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
+    {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (units : ∀ n : ℕ, 0<n → n≤d → (n:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
+    (a b : ℕ) (ab : a≤b) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    finrank K (prefixErrors P.W a)=g-1 →
+    finrank K (prefixErrors P.W b)=g-1 →
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    let τ := algebraMap K (RatFunc K)
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    IsUnit G →
+    (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
+    Q.map τ * U.map (parameterShift (1:K))*G=T.map τ*U →
+    (∀ (u : I → K) (j : β), ((τ ∘ u) ᵥ* U) j≠0 →
+      -(↑(2*g*g+5*g-2) : ℤ)≤(((τ ∘ u) ᵥ* U) j).intDegree) →
+    let V₂ := properQuadraticLeading x U
+    let V₁ := properQuadraticFirstJet x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    IsUnit G₀ →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ i j, ((V₁+(2:K) • V₂)*G₀+V₂*G₁) i j=x i.val*V₁ i j) →
+    ∃ bc : b≤c, U.submatrix (physicalPrefixInclusion bc) id=0 := by
+  exact P.first_deficient_no_deletion_regular_block_collapses_of_two origin top tri (by omega : 2≤g) near units endUnit a b ab
 
 end RKResearch.Certified.Graded.Chronological

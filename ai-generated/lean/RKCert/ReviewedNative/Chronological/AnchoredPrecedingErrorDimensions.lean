@@ -100,10 +100,10 @@ theorem anchored_level_le_visible_errors
 first-deficient allocation. In both cases with equal error
 dimensions, the interval has the full length 2(g−1). The differing
 case is necessarily the one-extra-row shortening case. -/
-theorem ResidualBand.first_deficient_preceding_error_dimensions
+theorem ResidualBand.first_deficient_preceding_error_dimensions_of_two
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0)
     (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) :
     let T := P.bandTransport.vecMulLinear
     let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let Y := C ⊓ annih P.W
@@ -156,5 +156,23 @@ theorem ResidualBand.first_deficient_preceding_error_dimensions
   refine ⟨u0,uv,vg,aw.symm,bw.symm,?_⟩
   have gg : 0<g*g := Nat.mul_pos (by omega) (by omega)
   omega
+
+theorem ResidualBand.first_deficient_preceding_error_dimensions
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    let a := e (g-2)+1
+    let b := e (g-1)
+    let u := finrank K (prefixErrors P.W a)
+    let v := finrank K (prefixErrors P.W b)
+    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    g-1≤u ∧ u≤v ∧ v≤g ∧
+      a-1=(g-1)*(g-1)+u ∧ b-1=g*g-1+v ∧
+      b = a+2*(g-1)+(v-u) := by
+  exact P.first_deficient_preceding_error_dimensions_of_two origin top tri (by omega : 2≤g) near
 
 end RKResearch.Certified.Graded.Chronological

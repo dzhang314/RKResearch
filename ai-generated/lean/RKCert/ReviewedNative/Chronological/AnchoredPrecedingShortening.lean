@@ -69,10 +69,10 @@ private theorem transport_source (P : ResidualBand K d g) (j : ℕ)
 restricts to full commuting square-zero arrows on the annihilator
 of the error supported in that block. Invariance of the carrier is
 a conclusion, not a prerequisite of shortening. -/
-theorem ResidualBand.first_deficient_preceding_shortening_rows
+theorem ResidualBand.first_deficient_preceding_shortening_rows_of_two
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) (w : Fin (d+1) → K) :
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) (w : Fin (d+1) → K) :
     let T := P.bandTransport.vecMulLinear
     let R := annih P.primitiveSpace
     let C := R.map P.primitiveMatrix.vecMulLinear
@@ -107,7 +107,7 @@ theorem ResidualBand.first_deficient_preceding_shortening_rows
   rw [← hb] at qb cover
   rw [← ha,← hb] at ingress
   obtain ⟨low,_,high,_,_,width⟩ :=
-    P.first_deficient_preceding_error_dimensions origin top tri large near short
+    P.first_deficient_preceding_error_dimensions_of_two origin top tri large near short
   change g-1≤finrank K (prefixErrors P.W (e (g-2)+1)) at low
   change finrank K (prefixErrors P.W (e (g-1)))≤g at high
   change e (g-1)=(e (g-2)+1)+2*(g-1)+
@@ -171,5 +171,32 @@ theorem ResidualBand.first_deficient_preceding_shortening_rows
     start ab last flat dense ingress.le H layers scope exactDim
   obtain ⟨stable,img,kernel,size,comm⟩ := paid
   exact ⟨stable,img.trans kernel.symm,kernel ▸ size,exactDim,comm⟩
+
+theorem ResidualBand.first_deficient_preceding_shortening_rows
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) (w : Fin (d+1) → K) :
+    let T := P.bandTransport.vecMulLinear
+    let R := annih P.primitiveSpace
+    let C := R.map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) →
+    w∈P.W → w∈annih (rowGraph T 0 b) → (∀ i, i.val<a → w i=0) →
+    let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
+    let ρ : (Fin (d+1) → K) →ₗ[K] (J → K) := LinearMap.funLeft K K Subtype.val
+    let y : J → K := fun j => P.x j.val
+    let M : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    let D := M.vecMulLinear
+    let X := LinearMap.mulLeft K y
+    let H := annih (K ∙ ρ w)
+    ρ w≠0 →
+      H ≤ H.comap X ∧ H.map D = H ⊓ D.ker ∧
+      finrank K (H ⊓ D.ker : Submodule K (J → K)) = g-1 ∧
+      finrank K H = 2*(g-1) ∧ H ≤ (D.comp X-X.comp D).ker := by
+  exact P.first_deficient_preceding_shortening_rows_of_two origin top tri (by omega : 2≤g) near a b w
 
 end RKResearch.Certified.Graded.Chronological

@@ -18,11 +18,11 @@ kept-coordinate chart the diagonal block of the projected whole
 prefix is full, clock-commuting, with primitive nullity g−1.
 The clock-multiplied invisible error is already killed by the
 literal deletion, even before quotienting the retained errors. -/
-theorem ResidualBand.first_deficient_late_pivot_kept_block
+theorem ResidualBand.first_deficient_late_pivot_kept_block_of_two
     {K : Type*} [Field K] {d g : ℕ}
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
     (a b : ℕ) (ab : a≤b) (a0 : 0<a)
     (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) b) :
     let T := P.bandTransport.vecMulLinear
@@ -66,7 +66,7 @@ theorem ResidualBand.first_deficient_late_pivot_kept_block
   have hpJ : wJ pJ≠0 := hp
   have live : wJ≠0 := fun z => hpJ (congrFun z pJ)
   obtain ⟨clock,full,size,dim,comm⟩ :=
-    P.first_deficient_preceding_shortening_rows origin top tri large near a b w ha hb short more hw invisible
+    P.first_deficient_preceding_shortening_rows_of_two origin top tri large near a b w ha hb short more hw invisible
       fullHead live
   let xJ : J → K := fun j => P.x j.val
   let V := K ∙ wJ
@@ -95,5 +95,41 @@ theorem ResidualBand.first_deficient_late_pivot_kept_block
     exact LinearMap.mem_ker.mp wk
   refine ⟨pJ,pEq,physicalLate_projected_primitive_block ab a0 pJ P.primitiveMatrix wB,k,r,c,?_⟩
   rw [wxB,map_smul,zeroPi,smul_zero]
+
+theorem ResidualBand.first_deficient_late_pivot_kept_block
+    {K : Type*} [Field K] {d g : ℕ}
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (a b : ℕ) (ab : a≤b) (a0 : 0<a)
+    (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) b) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T (C ⊓ annih P.W)
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T 0 (e (g-1)+1) (e g)<g →
+    finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) →
+    w∈annih (rowGraph T 0 b) →
+    (∀ i : PhysicalPrefix (d+1) a, w i.val=0) →
+    w p.val≠0 →
+    let I := PhysicalPrefix (d+1) b
+    let J := PhysicalInterval (d+1) a b
+    let f := physicalIntervalInclusion (n := d+1) (c := b) a0
+    let wB : I → K := fun i => w i.val
+    let wJ : J → K := wB ∘ f
+    let π := deleteAlong wB p
+    let B : Matrix I I K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    let L : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    ∃ pJ : J, f pJ=p ∧
+      let q := physicalLateBlock a0 pJ
+      let Bq := ((deleteAlong wB (f pJ)).comp B.mulVecLin).comp (insertWithout (f pJ))
+      let L' := ((deleteAlong wJ pJ).comp L.mulVecLin).comp (insertWithout pJ)
+      let X' := LinearMap.mulLeft K (fun j : {i : J // i≠pJ} => P.x j.val.val)
+      (((LinearMap.funLeft K K q).comp Bq).comp (extendColumn q)=L') ∧
+      L'.ker=LinearMap.range L' ∧ finrank K L'.ker=g-1 ∧
+      (∀ z, L' (X' z)=X' (L' z)) ∧
+      π (fun i : I => P.x i.val*w i.val)=0 := by
+  exact P.first_deficient_late_pivot_kept_block_of_two origin top tri (by omega : 2≤g) near a b ab a0 w hw p
 
 end RKResearch.Certified.Graded.Chronological

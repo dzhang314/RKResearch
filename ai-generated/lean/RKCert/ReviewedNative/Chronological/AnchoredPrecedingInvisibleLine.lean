@@ -55,11 +55,11 @@ theorem anchored_error_read_nullity
 
 /-- The actual preceding plateau has one and the same primitive
 error line at its start and its end. -/
-theorem ResidualBand.first_deficient_preceding_invisible_line
+theorem ResidualBand.first_deficient_preceding_invisible_line_of_two
     {K : Type*} [Field K] {d g : ℕ}
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) :
     let T := P.bandTransport.vecMulLinear
     let R := annih P.primitiveSpace
     let C := R.map P.primitiveMatrix.vecMulLinear
@@ -100,14 +100,31 @@ theorem ResidualBand.first_deficient_preceding_invisible_line
     (inf_le_inf_left P.W (annih_antitone inc)) (dA.trans_le dB.ge)).symm
   exact ⟨line,dB⟩
 
-/-- If the later physical prefix sees one more error than the
-earlier prefix, the common invisible line has a generator whose
-earlier coordinates vanish and whose block restriction is nonzero. -/
-theorem ResidualBand.first_deficient_preceding_supported_invisible
+theorem ResidualBand.first_deficient_preceding_invisible_line
     {K : Type*} [Field K] {d g : ℕ}
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) :
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    let T := P.bandTransport.vecMulLinear
+    let R := annih P.primitiveSpace
+    let C := R.map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    let a := e (g-2)+1
+    let b := e (g-1)
+    let Z := fun j => P.W ⊓ annih (rowGraph T 0 j)
+    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    Z a=Z b ∧ finrank K (Z b)=1 := by
+  exact P.first_deficient_preceding_invisible_line_of_two origin top tri (by omega : 2≤g) near
+
+/-- If the later physical prefix sees one more error than the
+earlier prefix, the common invisible line has a generator whose
+earlier coordinates vanish and whose block restriction is nonzero. -/
+theorem ResidualBand.first_deficient_preceding_supported_invisible_of_two
+    {K : Type*} [Field K] {d g : ℕ}
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) :
     let T := P.bandTransport.vecMulLinear
     let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let Y := C ⊓ annih P.W
@@ -124,7 +141,7 @@ theorem ResidualBand.first_deficient_preceding_supported_invisible
   have rankW : finrank K P.W=g :=
     (P.first_deficient_block tri origin top (by omega : 2≤g) near short).1
   obtain ⟨low,_,high,_,_,_⟩ :=
-    P.first_deficient_preceding_error_dimensions origin top tri large near short
+    P.first_deficient_preceding_error_dimensions_of_two origin top tri large near short
   change g-1≤finrank K (prefixErrors P.W (e (g-2)+1)) at low
   change finrank K (prefixErrors P.W (e (g-1)))≤g at high
   rw [← ha] at low
@@ -157,7 +174,7 @@ theorem ResidualBand.first_deficient_preceding_supported_invisible
     change row l w = row (fun i : PhysicalPrefix (d+1) a => l i.val) (ρ a w) at read
     rw [zeroA,map_zero] at read
     rw [row_apply,dotProduct_comm,← row_apply,read]
-  have same := (P.first_deficient_preceding_invisible_line origin top tri large near short).1
+  have same := (P.first_deficient_preceding_invisible_line_of_two origin top tri large near short).1
   change P.W ⊓ annih (rowGraph T 0 (e (g-2)+1))=
     P.W ⊓ annih (rowGraph T 0 (e (g-1))) at same
   rw [← ha,← hb] at same
@@ -173,5 +190,23 @@ theorem ResidualBand.first_deficient_preceding_supported_invisible
     · exact congrFun zero ⟨i.val,le_of_not_gt h,i.property.2⟩
   rw [bKer] at mem
   exact (Submodule.mem_bot _).mp mem
+
+theorem ResidualBand.first_deficient_preceding_supported_invisible
+    {K : Type*} [Field K] {d g : ℕ}
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    finrank K (prefixErrors P.W a)<finrank K (prefixErrors P.W b) →
+    let J := {i : Fin (d+1) // a ≤ i.val ∧ i.val < b}
+    ∃ w∈P.W, w∈annih (rowGraph T 0 b) ∧ (∀ i, i.val<a → w i=0) ∧
+      (fun i : J => w i.val) ≠ 0 := by
+  exact P.first_deficient_preceding_supported_invisible_of_two origin top tri (by omega : 2≤g) near a b
 
 end RKResearch.Certified.Graded.Chronological

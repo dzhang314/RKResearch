@@ -29,12 +29,12 @@ obtained by the literal nonzero pivot value on that prefix.
 The row's constant residue is nonzero on a right eigendirection
 of the original transfer. The primitive and clock reads of this
 same error line are errors through that prefix. -/
-theorem ResidualBand.first_deficient_first_full_visible_line
+theorem ResidualBand.first_deficient_first_full_visible_line_of_two
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β] [Nonempty β]
     {d g : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
     (units : ∀ n : ℕ, 0<n → n≤d → (n:K)≠0) (endUnit : ((d+1:ℕ):K)≠0) :
     let T₀ := P.bandTransport.vecMulLinear
     let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
@@ -125,14 +125,14 @@ theorem ResidualBand.first_deficient_first_full_visible_line
     ((Nat.le_succ (e g)).trans (endH ▸ le_rfl))
   let B := PhysicalPrefix (d+1) b
   let UB := U.submatrix (physicalPrefixInclusion (bh.trans hc)) id
-  obtain ⟨ab,alloc⟩ := P.first_deficient_preceding_projection_pair origin top tri large near a b rfl rfl short
+  obtain ⟨ab,alloc⟩ := P.first_deficient_preceding_projection_pair_of_two origin top tri large near a b rfl rfl short
   have b0 : 0<b := (Nat.succ_pos (e (g-2))).trans_le ab
   have shape : (finrank K (prefixErrors P.W b)=g-1 ∧ UB=0) ∨
       (finrank K (prefixErrors P.W b)=g ∧ ∃ w∈P.W, w≠0 ∧
         ∃ l : β → RatFunc K, UB=vecMulVec (τ ∘ (fun i : B => w i.val)) l) := by
     rcases alloc with ⟨rankA,rankB⟩ | ⟨rankB,w,hw,invA,invB,kerA,kerB,cases⟩
     · left
-      obtain ⟨_,zero⟩ := P.first_deficient_no_deletion_regular_block_collapses origin top tri large near
+      obtain ⟨_,zero⟩ := P.first_deficient_no_deletion_regular_block_collapses_of_two origin top tri large near
         units endUnit a b ab rfl rfl short rankA rankB L U G regHead regG rationalUnit pen tr lower
         injective unit0 law jet
       exact ⟨rankB,zero⟩
@@ -140,11 +140,11 @@ theorem ResidualBand.first_deficient_first_full_visible_line
       refine ⟨rankB,w,hw,?_⟩
       rcases cases with ⟨rankA,before,p,live,_,_,_⟩ | ⟨rankA,p,live,liveB,_,_,_⟩
       · have head (i : PhysicalPrefix (d+1) a) : w i.val=0 := congrFun before i
-        obtain ⟨_,line⟩ := P.first_deficient_late_pivot_regular_block_collapses origin top tri large near
+        obtain ⟨_,line⟩ := P.first_deficient_late_pivot_regular_block_collapses_of_two origin top tri large near
           units endUnit a b ab w hw p rfl rfl short rankA rankB invB head live L U G regHead regG
           rationalUnit pen tr lower injective unit0 law jet
         exact ⟨fun w0 => live (congrFun w0 p.val),_,line⟩
-      · obtain ⟨_,_,line⟩ := P.first_deficient_early_pivot_regular_block_collapses origin top tri large near
+      · obtain ⟨_,_,line⟩ := P.first_deficient_early_pivot_regular_block_collapses_of_two origin top tri large near
           units endUnit a b ab w hw p rfl rfl short rankA rankB invB live L U G regHead regG
           rationalUnit pen tr lower shift prim cap injective unit0 law jet
         exact ⟨fun w0 => live (congrFun w0 p.val),_,line⟩
@@ -173,7 +173,7 @@ theorem ResidualBand.first_deficient_first_full_visible_line
     change infinityResidue ((algebraMap K (RatFunc K)) (w i.val)*l j)=_
     rw [RatFunc.algebraMap_eq_C,infinityResidue_mul (RatFunc.intDegree_C _).le (regL j),infinityResidue_const]
   obtain ⟨ξ,z,_,eig,err,errNZ⟩ :=
-    P.first_deficient_terminal_clock_error_witness origin top tri large near short L U G
+    P.first_deficient_terminal_clock_error_witness_of_two origin top tri large near short L U G
       regHead regG tr shift prim cap injective law matching
   let errC : I → K := fun i =>
     (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z
@@ -239,5 +239,58 @@ theorem ResidualBand.first_deficient_first_full_visible_line
   have ker := Submodule.smul_mem (prefixPrimitive P.primitiveMatrix P.W F).ker (l₀ j)⁻¹ memPrim
   rw [smul_smul,inv_mul_cancel₀ j0,one_smul] at ker
   exact ⟨F,Fh,rankF,first,w,hw,p,hp,line,⟨ξ,z,eig,s0⟩,lift,ker⟩
+
+theorem ResidualBand.first_deficient_first_full_visible_line
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β] [Nonempty β]
+    {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (units : ∀ n : ℕ, 0<n → n≤d → (n:K)≠0) (endUnit : ((d+1:ℕ):K)≠0) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    let τ := algebraMap K (RatFunc K)
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    IsUnit G →
+    (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
+    Q.map τ * U.map (parameterShift (1:K))*G=T.map τ*U →
+    (∀ (u : I → K) (j : β), ((τ ∘ u) ᵥ* U) j≠0 →
+      -(↑(2*g*g+5*g-2) : ℤ)≤(((τ ∘ u) ᵥ* U) j).intDegree) →
+    (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
+    (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
+      ∑ k, P.primitiveMatrix i.val k.val • U k∈regularRationalRows K β) →
+    (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
+    let V₂ := properQuadraticLeading x U
+    let V₁ := properQuadraticFirstJet x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    IsUnit G₀ →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ i j, ((V₁+(2:K) • V₂)*G₀+V₂*G₁) i j=x i.val*V₁ i j) →
+    ∃ (F : ℕ) (Fh : F≤h), finrank K (prefixErrors P.W F)=g ∧
+      (∀ j<F, finrank K (prefixErrors P.W j)<g) ∧
+      ∃ w∈P.W, ∃ p : PhysicalPrefix (d+1) F, w p.val≠0 ∧
+        let UF := U.submatrix (physicalPrefixInclusion (Fh.trans hc)) id
+        let l : β → RatFunc K := fun j => τ ((w p.val)⁻¹)*UF p j
+        let wF : PhysicalPrefix (d+1) F → K := fun i => w i.val
+        UF=vecMulVec (τ ∘ wF) l ∧
+        (∃ (ξ : K) (z : β → K), G₀ *ᵥ z=ξ • z ∧ (infinityResidue ∘ l) ⬝ᵥ z≠0) ∧
+        (∃ wX∈P.W, ∀ i : PhysicalPrefix (d+1) F, P.x i.val*w i.val=wX i.val) ∧
+        wF∈(prefixPrimitive P.primitiveMatrix P.W F).ker := by
+  exact P.first_deficient_first_full_visible_line_of_two origin top tri (by omega : 2≤g) near units endUnit
 
 end RKResearch.Certified.Graded.Chronological

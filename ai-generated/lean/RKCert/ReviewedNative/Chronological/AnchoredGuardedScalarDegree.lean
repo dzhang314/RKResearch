@@ -2,6 +2,7 @@ module
 
 public import RKCert.ReviewedNative.Chronological.AnchoredGuardedPolynomialProfile
 public import RKCert.ReviewedNative.Chronological.PolynomialClockParameter
+import RKCert.ReviewedNative.Chronological.RationalScalarClockDenominator
 import RKCert.ReviewedNative.Chronological.RationalTransferReflection
 import RKCert.ReviewedNative.Chronological.RationalPrimitiveColumnProfile
 import RKCert.ReviewedNative.Chronological.ScalarPencilProfileSample
@@ -72,7 +73,6 @@ theorem ResidualBand.first_deficient_guarded_scalar_degree
   let Q := Q'.toMatrix'
   let R := D'.toMatrix'
   let Tm := T'.toMatrix'
-  let Xr : RatFunc K := RatFunc.X
   let σ (a : K) := parameterShift a
   obtain ⟨r,p,i,a₀,a₁,b₀,b₁,μ,ε,μ₀,rp,ri,independent,penr,scalar,final,rank,budget⟩ :=
     P.first_deficient_guarded_polynomial_profile anchor origin units endUnit top tri large near
@@ -147,41 +147,6 @@ theorem ResidualBand.first_deficient_guarded_scalar_degree
     omega
   have head (k : I) (kh : k.val.val < h) : (r k).natDegree+2≤q :=
     head' k (regU (⟨k.val,k.property.1,kh⟩ : J) j)
-  let error (k : I) : K[X] := C (x k)*(X*r k)+C (x k*ε)*r k-C μ*(X*taylor 1 (r k))
-  let err := ρ ∘ error
-  let a := (algebraMap K[X] (RatFunc K)) (X+C ε)
-  let B := diagonal x
-  have Q₀ : Q*B=Tm := (physicalPrefix_reads_as_products P.primitiveMatrix P.x P.W L).2
-  have errE : err=a • rationalRead B u-(Xr*RatFunc.C μ) • parameterShiftVec I (1:K) u := by
-    funext k
-    have td : rationalRead B u k=x k • u k := rationalRead_diagonal_apply x u k
-    simp only [Pi.sub_apply,Pi.smul_apply,parameterShiftVec_apply,smul_eq_mul]
-    rw [td,RatFunc.smul_eq_C_mul]
-    have s' : parameterShift (1:K) (u k)=ρ (taylor 1 (r k)) := parameterShift_polynomial 1 (r k)
-    rw [s']
-    change (algebraMap K[X] (RatFunc K)) (error k)=_
-    have Ximage : (algebraMap K[X] (RatFunc K)) X=Xr := rfl
-    change ρ (error k)=ρ (X+C ε)*(RatFunc.C (x k)*ρ (r k))-(Xr*RatFunc.C μ)*ρ (taylor 1 (r k))
-    have Cimage (k : K) : ρ (C k)=RatFunc.C k := RatFunc.algebraMap_C _
-    change ρ X=Xr at Ximage
-    simp only [error,map_sub,map_add,map_mul,Cimage,Ximage]
-    ring
-  have prr : rationalRead Tm u=Xr • rationalRead R u := by
-    simpa only [map_zero,add_zero] using (mem_rationalPencilKernel Tm R 0 u).mp penr
-  have eqErr : rationalRead Q err=0 := by
-    rw [errE,map_sub,map_smul,map_smul,← LinearMap.comp_apply,← rationalRead_mul,Q₀,prr,
-      smul_comm a Xr]
-    rw [show a • rationalRead R u=RatFunc.C μ • rationalRead Q (parameterShiftVec I (1:K) u) from scalar,
-      smul_smul,sub_self]
-  have errDeg (k : I) : (error k).natDegree≤(r k).natDegree+1 := by
-    dsimp only [error]
-    refine (natDegree_sub_le _ _).trans (max_le ?_ ?_)
-    · refine (natDegree_add_le _ _).trans (max_le ?_ ?_)
-      · refine (natDegree_C_mul_le _ _).trans ((natDegree_mul_le (p := X) (q := r k)).trans ?_)
-        rw [natDegree_X,Nat.add_comm]
-      · exact (natDegree_C_mul_le _ _).trans (Nat.le_succ _)
-    · refine (natDegree_C_mul_le _ _).trans ((natDegree_mul_le (p := X) (q := taylor 1 (r k))).trans ?_)
-      rw [natDegree_X,natDegree_taylor,Nat.add_comm]
   have qRead : Q.mulVecLin=Q' := LinearMap.ext fun v => LinearMap.toMatrix'_mulVec _ v
   have qKer : Q.mulVecLin.ker=W := by
     rw [qRead,show Q'=L.toLinearMap.comp W.mkQ from rfl,
@@ -189,18 +154,9 @@ theorem ResidualBand.first_deficient_guarded_scalar_degree
   have sees (v : I → K) (hv : v∈Q.mulVecLin.ker) (z : ∀ k, v (jH k)=0) : v=0 := by
     have vw : v∈W := qKer ▸ hv
     exact Submodule.disjoint_def.mp detect _ vw (LinearMap.mem_ker.mpr (funext z))
-  have polyNull : (Q.map C).mulVecLin error=0 := by
-    funext j
-    apply FaithfulSMul.algebraMap_injective K[X] (RatFunc K)
-    change ρ ((Q.map C *ᵥ error) j)=ρ 0
-    rw [← polynomial_read_to_rational,show ρ ∘ error=err from rfl,eqErr,map_zero,Pi.zero_apply]
-  have capCharge (k : J) : (error (jH k)).natDegree≤q-1 := by
-    have e := errDeg (jH k)
-    have b := head (jH k) k.property.2
-    omega
-  have atM := polynomial_read_kernel_degree_cap Q jH sees error polyNull (q-1) capCharge m
-  have below : (error m).natDegree<q := by omega
-  obtain ⟨clk,εeq⟩ := polynomial_clock_shift_of_two_lost_coeffs (r m) (by omega : 0<q) (x m) μ ε μ₀ below
+  obtain ⟨clk,εeq⟩ := rational_scalar_clock_of_cleared_affine_profile Q Tm R x
+    (physicalPrefix_reads_as_products P.primitiveMatrix P.x P.W L).2 jH sees r m q2
+    (fun k => head _ k.property.2) μ ε μ₀ penr scalar
   refine ⟨r,m,μ,μ₀,clk,mh,q2,every,head,⟨b,bezout⟩,penr,?_,final,rank,?_⟩
   · rw [← εeq]
     exact scalar

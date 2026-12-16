@@ -178,10 +178,9 @@ theorem shiftedChainPencil_matrix_transfer_of_rational_kernel
   exact ⟨_,U,M,pos,inj,unit,range.symm ▸ apart,pencil,transfer⟩
 
 omit [DecidableEq κ] [DecidableEq η] in
-/-- When the initial guard is a complement of the dead space, the
-same paid transfer may be chosen with the exact final basis of the
-entire rational chain kernel. -/
-theorem shiftedChainPencil_matrix_transfer_with_final_basis_of_rational_kernel
+/-- The actual paid rational kernel supplies its moving plane and
+literal final coordinate equivalence before a gauge is chosen. -/
+theorem shiftedChainPencil_moving_plane_with_final_equiv_of_rational_kernel
     (Q T D : (ι → K) →ₗ[K] (κ → K)) (G : (ι → K) →ₗ[K] (η → K))
     (visible : Disjoint D.ker Q.ker)
     (guarded : IsCompl G.ker (D.ker ⊓ T.ker : Submodule K (ι → K)))
@@ -191,16 +190,13 @@ theorem shiftedChainPencil_matrix_transfer_with_final_basis_of_rational_kernel
     (kernel : 1≤finrank (RatFunc K) ((shiftedChainPencil (t := t) Q T D G).map
       (algebraMap K[X] (RatFunc K))).mulVecLin.ker) :
     let E := ((shiftedChainPencil (t := t) Q T D G).map (algebraMap K[X] (RatFunc K))).mulVecLin.ker
-    ∃ (r : ℕ) (U : Matrix ι (Fin r) (RatFunc K)) (M : Matrix (Fin r) (Fin r) (RatFunc K)),
-      0<r ∧ Function.Injective U.mulVecLin ∧ IsUnit M ∧
-      Disjoint ((rationalRead D.toMatrix').ker ⊓ (rationalRead T.toMatrix').ker)
-        (LinearMap.range U.mulVecLin) ∧
-      (∀ j, (fun i => U i j) ∈ rationalPencilKernel T.toMatrix' D.toMatrix' 0) ∧
-      (Q.toMatrix'.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K)) * M =
-        T.toMatrix'.map (algebraMap K (RatFunc K)) * U) ∧
-      ∃ V : Matrix (Fin (t+1) × ι) (Fin r) (RatFunc K),
-        LinearMap.range V.mulVecLin=E ∧
-        V.submatrix (fun i => (Fin.last t,i)) id=U.map (parameterShift (t:K)) := by
+    ∃ R : Submodule (RatFunc K) (ι → RatFunc K),
+      R≠⊥ ∧ R≤rationalPencilKernel T.toMatrix' D.toMatrix' 0 ∧
+      Disjoint ((rationalRead D.toMatrix').ker ⊓ (rationalRead T.toMatrix').ker) R ∧
+      (∃ move : R ≃ₗ[RatFunc K] R.map (parameterShiftVec ι (1:K)),
+        ∀ v : R, rationalRead Q.toMatrix' (move v)=rationalRead T.toMatrix' v) ∧
+      ∃ last : E ≃ₗ[RatFunc K] R.map (parameterShiftVec ι (t:K)),
+        ∀ v : E, (last v : ι → RatFunc K)=fun i => v.val (Fin.last t,i) := by
   classical
   intro E
   obtain ⟨r,prim,shift,live⟩ := shiftedChainPencil_live_chain_of_rational_kernel Q T D G visible
@@ -228,8 +224,36 @@ theorem shiftedChainPencil_matrix_transfer_with_final_basis_of_rational_kernel
       ((rationalRead D.toMatrix').ker ⊓ (rationalRead T.toMatrix').ker) := by
     apply rationalRead_guard_complement
     rwa [as_matrix_read,as_matrix_read,as_matrix_read]
+  exact rationalPencil_moving_plane_with_final_equiv Q T D G u primitive step visible liveU cash no_pred guard
+
+omit [DecidableEq κ] [DecidableEq η] in
+/-- When the initial guard is a complement of the dead space, the
+same paid transfer may be chosen with the exact final basis of the
+entire rational chain kernel. -/
+theorem shiftedChainPencil_matrix_transfer_with_final_basis_of_rational_kernel
+    (Q T D : (ι → K) →ₗ[K] (κ → K)) (G : (ι → K) →ₗ[K] (η → K))
+    (visible : Disjoint D.ker Q.ker)
+    (guarded : IsCompl G.ker (D.ker ⊓ T.ker : Submodule K (ι → K)))
+    (leading : Disjoint (D.ker.map T) ((D.ker ⊓ T.ker : Submodule K (ι → K)).map Q))
+    (paid : finrank (RatFunc K) (rationalPencilKernel T.toMatrix' D.toMatrix' 0) ≤
+      finrank K (D.ker ⊓ T.ker : Submodule K (ι → K))+t)
+    (kernel : 1≤finrank (RatFunc K) ((shiftedChainPencil (t := t) Q T D G).map
+      (algebraMap K[X] (RatFunc K))).mulVecLin.ker) :
+    let E := ((shiftedChainPencil (t := t) Q T D G).map (algebraMap K[X] (RatFunc K))).mulVecLin.ker
+    ∃ (r : ℕ) (U : Matrix ι (Fin r) (RatFunc K)) (M : Matrix (Fin r) (Fin r) (RatFunc K)),
+      0<r ∧ Function.Injective U.mulVecLin ∧ IsUnit M ∧
+      Disjoint ((rationalRead D.toMatrix').ker ⊓ (rationalRead T.toMatrix').ker)
+        (LinearMap.range U.mulVecLin) ∧
+      (∀ j, (fun i => U i j) ∈ rationalPencilKernel T.toMatrix' D.toMatrix' 0) ∧
+      (Q.toMatrix'.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K)) * M =
+        T.toMatrix'.map (algebraMap K (RatFunc K)) * U) ∧
+      ∃ V : Matrix (Fin (t+1) × ι) (Fin r) (RatFunc K),
+        LinearMap.range V.mulVecLin=E ∧
+        V.submatrix (fun i => (Fin.last t,i)) id=U.map (parameterShift (t:K)) := by
+  classical
+  intro E
   obtain ⟨R,nzR,leR,apart,⟨move,eq⟩,⟨last,literal⟩⟩ :=
-    rationalPencil_moving_plane_with_final_equiv Q T D G u primitive step visible liveU cash no_pred guard
+    shiftedChainPencil_moving_plane_with_final_equiv_of_rational_kernel Q T D G visible guarded leading paid kernel
   obtain ⟨pos,U,M,inj,range,unit,pencil,transfer⟩ :=
     rationalPencil_transfer_coordinates Q.toMatrix' T.toMatrix' D.toMatrix' 1 R nzR leR move eq
   have finalRange : LinearMap.range (U.map (parameterShift (t:K))).mulVecLin=

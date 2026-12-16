@@ -4,6 +4,8 @@ public import RKCert.ReviewedNative.Chronological.AnchoredRationalEndpointPlane
 public import RKCert.ReviewedNative.Chronological.AnchoredFirstDeficientPrefixRank
 public import RKCert.ReviewedNative.Chronological.AnchoredPrefixTransferGauge
 public import RKCert.ReviewedNative.Chronological.RationalEndpointBasis
+public import RKCert.ReviewedNative.Chronological.RationalSampledTransfer
+import RKCert.ReviewedNative.Chronological.AnchoredGenericPencilRank
 import RKCert.ReviewedNative.Chronological.RationalTransferCoordinates
 import Lean.Elab.Tactic.Omega
 
@@ -29,13 +31,12 @@ private theorem physical_prefix_card {n c : ℕ} (hc : c ≤ n) :
 its literal paid earlier pivots. In addition to the paid denominator
 degree, retain the basis of the entire guarded chain kernel and the
 exact literal projection of that basis onto the same shifted U. -/
-theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree_and_final_basis
+theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree_and_final_basis_of_rational_kernel
     {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
-    (P : ResidualBand K d g) (anchor : P.x 0 = 0)
+    (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0 = 0)
-    (units : ∀ k : ℕ, 0<k → k≤d → (k:K) ≠ 0)
     (top : P.TopPaid) (tri : ∀ i j, i.val < j.val → P.B i j = 0)
-    (large : 3≤g) (near : 2*g*g+5*g ≤ d+1)
+    (large : 2≤g) (near : 2*g*g+5*g ≤ d+1)
     (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
     (ontoG : Function.Surjective G)
     (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) ≃ₗ[K] (κ → K)) :
@@ -58,6 +59,7 @@ theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree_and_f
       let t := g-finrank K H
       let A := shiftedChainPencil (t := t) (L.toLinearMap.comp W.mkQ)
         (L.toLinearMap.comp T) (L.toLinearMap.comp D) G
+      1≤finrank (RatFunc K) (A.map (algebraMap (Polynomial K) (RatFunc K))).mulVecLin.ker →
       ∃ (r : ℕ) (U : Matrix I (Fin r) (RatFunc K)) (M : Matrix (Fin r) (Fin r) (RatFunc K))
         (rows : Fin r ↪ PhysicalPrefix (d+1) b),
         0 < r ∧ Function.Injective U.mulVecLin ∧ IsUnit M ∧
@@ -74,16 +76,40 @@ theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree_and_f
         ∀ (u : I → K) (j : Fin r), ((algebraMap K (RatFunc K) ∘ u) ᵥ* U) j ≠ 0 →
           -(↑(2*g*g+5*g-2) : ℤ) ≤ (((algebraMap K (RatFunc K) ∘ u) ᵥ* U) j).intDegree := by
   classical
-  intro T₀ C₀ e c I W D T H short split Q B C b hbc t A
+  intro T₀ C₀ e c I W D T H short split Q B C b hbc t A paidKernel
   let X := L.toLinearMap.comp W.mkQ
   let Y := L.toLinearMap.comp T
   let Z := L.toLinearMap.comp D
+  have Lker : L.toLinearMap.ker=⊥ := LinearMap.ker_eq_bot.mpr L.injective
+  have dKer : Z.ker=D.ker := LinearMap.ker_comp_of_ker_eq_bot _ Lker
+  have tKer : Y.ker=T.ker := LinearMap.ker_comp_of_ker_eq_bot _ Lker
+  have qKer : X.ker=W :=
+    (LinearMap.ker_comp_of_ker_eq_bot _ Lker).trans (Submodule.ker_mkQ W)
+  have joint : Disjoint Z.ker X.ker := by
+    rw [dKer,qKer]
+    exact (P.first_deficient_prefix_pencil tri origin top large near short).2.1
+  have guard : IsCompl G.ker (Z.ker ⊓ Y.ker : Submodule K (I → K)) := by
+    rw [dKer,tKer]
+    exact split
+  have leading : Disjoint (Z.ker.map Y) ((Z.ker ⊓ Y.ker : Submodule K (I → K)).map X) := by
+    rw [dKer,tKer]
+    change Disjoint (D.ker.map (L.toLinearMap.comp T)) (H.map (L.toLinearMap.comp W.mkQ))
+    rw [Submodule.map_comp,Submodule.map_comp]
+    exact Submodule.disjoint_map L.injective (P.first_deficient_clock_no_predecessor tri origin top large near short)
+  have cash : finrank (RatFunc K) (rationalPencilKernel C B 0)≤
+      finrank K (Z.ker ⊓ Y.ker : Submodule K (I → K))+t := by
+    have dim := (P.first_deficient_prefix_kernel tri origin top large near short).2
+    change finrank K D.ker=g at dim
+    have hle : finrank K H≤g :=
+      (Submodule.finrank_mono (inf_le_left : H≤D.ker)).trans_eq dim
+    rw [dKer,tKer,show finrank K H+t=g from Nat.add_sub_of_le hle]
+    exact P.first_deficient_rational_pencil_finrank tri origin top large near L short
   obtain ⟨R,nz,rK,apart,⟨move,emove⟩,⟨last,elast⟩⟩ :=
-    P.first_deficient_moving_plane_with_final_equiv anchor origin units top tri large near
-      G ontoG L short split
+    shiftedChainPencil_moving_plane_with_final_equiv_of_rational_kernel X Y Z G
+      joint guard leading cash paidKernel
   obtain ⟨pos,U,M,full,rng,unit,pencil,transfer⟩ :=
     rationalPencil_transfer_coordinates Q C B 1 R nz rK move emove
-  have large' : 2 ≤ g := Nat.le_trans (by decide : 2 ≤ 3) large
+  have large' : 2 ≤ g := large
   have headFull := P.first_deficient_transfer_full_on_normalizing_prefix
     tri origin top large' near L U M full unit short pencil transfer
   have detect : Disjoint (prefixPrimitive P.primitiveMatrix P.W b).ker (prefixErrors P.W b) :=
@@ -135,6 +161,55 @@ theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree_and_f
     (rows.trans (physicalPrefixInclusion hbc)) ident chainRange rankD
     (Nat.sub_le g (finrank K H)) (by simpa only [Fintype.card_fin] using pos) u j neShift
   rwa [cardI,align,parameterShift_intDegree] at bound
+
+theorem ResidualBand.first_deficient_regular_transfer_with_terminal_degree_and_final_basis
+    {K κ η : Type*} [Field K] [Fintype κ] [Fintype η] [DecidableEq κ] [DecidableEq η] {d g : ℕ}
+    (P : ResidualBand K d g) (anchor : P.x 0 = 0)
+    (origin : ∀ w∈P.W, w 0 = 0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K) ≠ 0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val < j.val → P.B i j = 0)
+    (large : 3≤g) (near : 2*g*g+5*g ≤ d+1)
+    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
+    (ontoG : Function.Surjective G)
+    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) ≃ₗ[K] (κ → K)) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (Reverse.annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ Reverse.annih P.W)
+    let c := g*g+5*g
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let D := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H := D.ker ⊓ T.ker
+    rowIngress T₀ 0 (e (g-1)+1) (e g) < g →
+      IsCompl G.ker H →
+      let Q := (L.toLinearMap.comp W.mkQ).toMatrix'
+      let B := (L.toLinearMap.comp D).toMatrix'
+      let C := (L.toLinearMap.comp T).toMatrix'
+      let b := g*g+3*g
+      let hbc : b ≤ c := by dsimp [b,c]; omega
+      let t := g-finrank K H
+      let A := shiftedChainPencil (t := t) (L.toLinearMap.comp W.mkQ)
+        (L.toLinearMap.comp T) (L.toLinearMap.comp D) G
+      ∃ (r : ℕ) (U : Matrix I (Fin r) (RatFunc K)) (M : Matrix (Fin r) (Fin r) (RatFunc K))
+        (rows : Fin r ↪ PhysicalPrefix (d+1) b),
+        0 < r ∧ Function.Injective U.mulVecLin ∧ IsUnit M ∧
+        Disjoint ((rationalRead B).ker ⊓ (rationalRead C).ker) (LinearMap.range U.mulVecLin) ∧
+        U.submatrix (rows.trans (physicalPrefixInclusion hbc)) id = 1 ∧
+        (∀ i : PhysicalPrefix (d+1) b, ∀ j, (U ((physicalPrefixInclusion hbc) i) j).intDegree ≤ 0) ∧
+        (∀ i j, (M i j).intDegree ≤ 0) ∧
+        (∀ j, (fun i => U i j) ∈ rationalPencilKernel C B 0) ∧
+        ((Q.map (algebraMap K (RatFunc K))) * (U.map (parameterShift (1:K))) * M =
+          (C.map (algebraMap K (RatFunc K))) * U) ∧
+        (∃ chain : Matrix (Fin (t+1) × I) (Fin r) (RatFunc K),
+          LinearMap.range chain.mulVecLin = (A.map (algebraMap (Polynomial K) (RatFunc K))).mulVecLin.ker ∧
+          chain.submatrix (fun i => (Fin.last t,i)) id = U.map (parameterShift (t:K))) ∧
+        ∀ (u : I → K) (j : Fin r), ((algebraMap K (RatFunc K) ∘ u) ᵥ* U) j ≠ 0 →
+          -(↑(2*g*g+5*g-2) : ℤ) ≤ (((algebraMap K (RatFunc K) ∘ u) ᵥ* U) j).intDegree := by
+  intro T₀ C₀ e c I W D T H short split
+  exact P.first_deficient_regular_transfer_with_terminal_degree_and_final_basis_of_rational_kernel
+    origin top tri (by omega) near G ontoG L short split
+    (P.first_deficient_rational_kernel anchor origin units top tri large near G ontoG L short split)
 
 /-- Normalize the actual first-deficient terminal transfer through
 the literal earlier pivots. Each nonzero constant row combination

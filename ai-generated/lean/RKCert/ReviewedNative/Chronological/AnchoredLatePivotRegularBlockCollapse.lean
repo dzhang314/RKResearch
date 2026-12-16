@@ -239,12 +239,12 @@ preceding state is a multiple of its selected invisible error.
 This uses the literal kept block and the same G, with the explicit
 extra endpoint unit of the terminal degree prohibition. It does
 not assert nonvanishing of the line coefficient at the late pivot. -/
-theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses
+theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses_of_two
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
     {d g : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
     (units : ∀ n : ℕ, 0<n → n≤d → (n:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
     (a b : ℕ) (ab : a≤b)
     (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) b) :
@@ -325,7 +325,7 @@ theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses
     rw [rankA,rankB]
     omega
   obtain ⟨pJ,fp,_,full,_,comm,zeroClk⟩ :=
-    P.first_deficient_late_pivot_kept_block origin top tri large near a b ab a0 w hw p
+    P.first_deficient_late_pivot_kept_block_of_two origin top tri large near a b ab a0 w hw p
       ha hb short more invis before hp
   subst p
   let B' := {i : B // i≠f pJ}
@@ -346,7 +346,7 @@ theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses
   let x' : B' → K := fun i => P.x i.val.val
   let R := LinearMap.funLeft K K h'
   have ⟨support,mapW,detect⟩ :=
-    P.first_deficient_late_pivot_kernel_supported origin top tri large near a b ab a0 w hw pJ
+    P.first_deficient_late_pivot_kernel_supported_of_two origin top tri large near a b ab a0 w hw pJ
       ha hb short rankA rankB invis before hp
   have ⟨hd,bd⟩ := physicalLate_projected_primitive_parts ab a0 pJ P.primitiveMatrix tri u before
   obtain ⟨C,pp,tt⟩ := P.anchored_prefix_projected_transfer_of_invisible origin top tri b0 bl w hw
@@ -436,5 +436,59 @@ theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses
     change UB i j=τ (u i)*(τ ((u (f pJ))⁻¹)*UB (f pJ) j)
     rw [← mul_assoc,← map_mul,← div_eq_mul_inv]
     exact sub_eq_zero.mp zero
+
+theorem ResidualBand.first_deficient_late_pivot_regular_block_collapses
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
+    {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (units : ∀ n : ℕ, 0<n → n≤d → (n:K)≠0) (endUnit : ((d+1:ℕ):K)≠0)
+    (a b : ℕ) (ab : a≤b)
+    (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalPrefix (d+1) b) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    finrank K (prefixErrors P.W a)=g-1 →
+    finrank K (prefixErrors P.W b)=g →
+    w∈annih (rowGraph T₀ 0 b) →
+    (∀ i : PhysicalPrefix (d+1) a, w i.val=0) →
+    w p.val≠0 →
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    let τ := algebraMap K (RatFunc K)
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    IsUnit G →
+    (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
+    Q.map τ * U.map (parameterShift (1:K))*G=T.map τ*U →
+    (∀ (u : I → K) (j : β), ((τ ∘ u) ᵥ* U) j≠0 →
+      -(↑(2*g*g+5*g-2) : ℤ)≤(((τ ∘ u) ᵥ* U) j).intDegree) →
+    let V₂ := properQuadraticLeading x U
+    let V₁ := properQuadraticFirstJet x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    IsUnit G₀ →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ i j, ((V₁+(2:K) • V₂)*G₀+V₂*G₁) i j=x i.val*V₁ i j) →
+    ∃ bc : b≤c,
+      let B := PhysicalPrefix (d+1) b
+      let u : B → K := fun i => w i.val
+      let UB := U.submatrix (physicalPrefixInclusion bc) id
+      let l : β → RatFunc K := fun j => τ ((w p.val)⁻¹)*UB p j
+      UB=vecMulVec (τ ∘ u) l := by
+  exact P.first_deficient_late_pivot_regular_block_collapses_of_two origin top tri (by omega : 2≤g) near units endUnit a b ab w hw p
 
 end RKResearch.Certified.Graded.Chronological

@@ -33,10 +33,10 @@ projections: if neither sees the last error no deletion is needed; if
 only the later one sees it, a later pivot leaves the earlier state
 unchanged; if both see it, the same earlier pivot is deleted in both.
 The compatibility is a commuting equation for the physical row reads. -/
-theorem ResidualBand.first_deficient_preceding_projection_pair
+theorem ResidualBand.first_deficient_preceding_projection_pair_of_two
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) :
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) :
     let T := P.bandTransport.vecMulLinear
     let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let Y := C ⊓ annih P.W
@@ -66,7 +66,7 @@ theorem ResidualBand.first_deficient_preceding_projection_pair
   classical
   intro T C Y e ha hb short A B u v
   obtain ⟨low,mid,high,_,_,width⟩ :=
-    P.first_deficient_preceding_error_dimensions origin top tri large near short
+    P.first_deficient_preceding_error_dimensions_of_two origin top tri large near short
   change g-1 ≤ finrank K (prefixErrors P.W (e (g-2)+1)) at low
   change finrank K (prefixErrors P.W (e (g-2)+1)) ≤ finrank K (prefixErrors P.W (e (g-1))) at mid
   change finrank K (prefixErrors P.W (e (g-1))) ≤ g at high
@@ -92,7 +92,7 @@ theorem ResidualBand.first_deficient_preceding_projection_pair
     have rkW : finrank K P.W=g :=
       (P.first_deficient_block tri origin top (by omega : 2≤g) near short).1
     let Z := P.W ⊓ annih (rowGraph T 0 b)
-    have line := (P.first_deficient_preceding_invisible_line origin top tri large near short).2
+    have line := (P.first_deficient_preceding_invisible_line_of_two origin top tri large near short).2
     change finrank K (P.W ⊓ annih (rowGraph T 0 (e (g-1))) : Submodule K (Fin (d+1) → K))=1 at line
     rw [← hb] at line
     obtain ⟨w,hwZ,nonzero⟩ := Submodule.exists_mem_ne_zero_of_ne_bot
@@ -129,7 +129,7 @@ theorem ResidualBand.first_deficient_preceding_projection_pair
     · left
       have less : u<v := by omega
       obtain ⟨w',hw',invis',head',nz'⟩ :=
-        P.first_deficient_preceding_supported_invisible origin top tri large near a b ha hb short less
+        P.first_deficient_preceding_supported_invisible_of_two origin top tri large near a b ha hb short less
       have w'ne : w'≠0 := fun eq => nz' (by rw [eq]; rfl)
       have eq : Z=K ∙ w' := by
         symm
@@ -161,5 +161,37 @@ theorem ResidualBand.first_deficient_preceding_projection_pair
       rw [z,zero_div,mul_zero,sub_zero]
   · left
     exact ⟨by omega,by omega⟩
+
+theorem ResidualBand.first_deficient_preceding_projection_pair
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1) (a b : ℕ) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    let A := PhysicalPrefix (d+1) a
+    let B := PhysicalPrefix (d+1) b
+    let u := finrank K (prefixErrors P.W a)
+    let v := finrank K (prefixErrors P.W b)
+    ∃ ab : a≤b,
+      let f := physicalPrefixInclusion (n := d+1) ab
+      let R := physicalPrefixRestriction (K := K) (n := d+1) ab
+      (u=g-1 ∧ v=g-1) ∨
+      (v=g ∧ ∃ w∈P.W, w∈annih (rowGraph T 0 a) ∧ w∈annih (rowGraph T 0 b) ∧
+        let wA : A → K := fun i => w i.val
+        let wB : B → K := fun i => w i.val
+        wA∈(prefixPrimitive P.primitiveMatrix P.W a).ker ∧
+        wB∈(prefixPrimitive P.primitiveMatrix P.W b).ker ∧
+        ((u=g-1 ∧ wA=0 ∧ ∃ p : B, wB p≠0 ∧
+            ∃ j : A ↪ {i : B // i≠p}, (∀ i, (j i).val=f i) ∧
+              (LinearMap.funLeft K K j).comp (deleteAlong wB p)=R) ∨
+         (u=g ∧ ∃ p : A, wA p≠0 ∧ wB (f p)≠0 ∧
+            ∃ j : {i : A // i≠p} ↪ {i : B // i≠f p}, (∀ i, (j i).val=f i.val) ∧
+              (LinearMap.funLeft K K j).comp (deleteAlong wB (f p))=(deleteAlong wA p).comp R))) := by
+  exact P.first_deficient_preceding_projection_pair_of_two origin top tri (by omega : 2≤g) near a b
 
 end RKResearch.Certified.Graded.Chronological

@@ -51,11 +51,11 @@ nonzero constant residue on every nonzero right eigenvector of the
 same normalized transfer. A detecting row is on that eigenvector's
 own clock and inside the terminal block. This reads only the first
 jet, with no extra integer-unit or characteristic assumption. -/
-theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen
+theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen_of_two
     {β : Type*} [Fintype β] {d g : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) :
     let T₀ := P.bandTransport.vecMulLinear
     let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let e := rowEnd T₀ (C₀ ⊓ annih P.W)
@@ -234,6 +234,39 @@ theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen
     · rw [show a k=0 from ite_eq_right bk,zero_mul]
   exact (mul_ne_zero (neg_ne_zero.mpr (mul_ne_zero ξ0 ξ0)) iz) (paired.symm.trans done)
 
+theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen
+    {β : Type*} [Fintype β] {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let b := g*g+3*g
+    let c := g*g+5*g
+    let bc : b≤c := by dsimp only [b,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    ∀ (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    (∀ i : PhysicalPrefix (d+1) b, ∀ j, (U (physicalPrefixInclusion bc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
+    (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
+      ∑ k, P.primitiveMatrix i.val k.val • U k∈regularRationalRows K β) →
+    (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
+    let V₂ := properQuadraticLeading x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ (ξ : K) (z : β → K), G₀ *ᵥ z=ξ • z →
+      ∀ i, x i.val=ξ → (V₂ *ᵥ (G₁ *ᵥ z)) i=-(2*ξ)*(V₂ *ᵥ z) i) →
+    ∀ (ξ : K) (z : β → K), z≠0 → G₀ *ᵥ z=ξ • z →
+      ∃ i : I, b ≤ i.val.val ∧ x i=ξ ∧
+        (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z≠0 := by
+  exact P.first_deficient_terminal_clock_error_detects_eigen_of_two origin top tri (by omega : 2≤g) near
+
 private theorem exists_clock_eigenvector {I β : Type*} [Fintype I] [Fintype β] [Nonempty β]
     (x : I → K) (V : Matrix I β K) (G : Matrix β β K)
     (inj : Function.Injective V.mulVecLin)
@@ -262,12 +295,12 @@ private theorem exists_clock_eigenvector {I β : Type*} [Fintype I] [Fintype β]
 ground-field error space, on a right eigendirection of the same
 normalized transfer. This is the common witness used for full
 visibility at either an early or the first fully visible cut. -/
-theorem ResidualBand.first_deficient_terminal_clock_error_witness
+theorem ResidualBand.first_deficient_terminal_clock_error_witness_of_two
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [Nonempty β]
     {d g : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) :
     let T₀ := P.bandTransport.vecMulLinear
     let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let e := rowEnd T₀ (C₀ ⊓ annih P.W)
@@ -307,7 +340,7 @@ theorem ResidualBand.first_deficient_terminal_clock_error_witness
   let eC : I → K := fun i => E i ⬝ᵥ z
   have notZero : eC≠0 := by
     obtain ⟨i,_,_,seen⟩ :=
-      P.first_deficient_terminal_clock_error_detects_eigen origin top tri large near short U G regHead regG
+      P.first_deficient_terminal_clock_error_detects_eigen_of_two origin top tri large near short U G regHead regG
         shift prim cap inj law matching ξ z zn eig
     exact fun q => seen (congrFun q i)
   have qClk := (physicalPrefix_reads_as_products P.primitiveMatrix P.x P.W L).2
@@ -344,5 +377,45 @@ theorem ResidualBand.first_deficient_terminal_clock_error_witness
     rw [eq]
     exact Submodule.sum_mem _ (fun j _ => Submodule.smul_mem _ _ (errCol j))
   exact ⟨ξ,z,zn,eig,err,notZero⟩
+
+theorem ResidualBand.first_deficient_terminal_clock_error_witness
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [Nonempty β]
+    {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K))*G=
+      T.map (algebraMap K (RatFunc K))*U →
+    (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
+    (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
+      ∑ k, P.primitiveMatrix i.val k.val • U k∈regularRationalRows K β) →
+    (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
+    let V₂ := properQuadraticLeading x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ (ξ : K) (z : β → K), G₀ *ᵥ z=ξ • z →
+      ∀ i, x i.val=ξ → (V₂ *ᵥ (G₁ *ᵥ z)) i=-(2*ξ)*(V₂ *ᵥ z) i) →
+    ∃ (ξ : K) (z : β → K), z≠0 ∧ G₀ *ᵥ z=ξ • z ∧
+      let eC : I → K := fun i =>
+        (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z
+      eC∈prefixErrors P.W c ∧ eC≠0 := by
+  exact P.first_deficient_terminal_clock_error_witness_of_two origin top tri (by omega : 2≤g) near
 
 end RKResearch.Certified.Graded.Chronological

@@ -15,11 +15,11 @@ open Matrix Module Reverse
 kernel is supported on the kept block and the retained errors
 are detected by the unchanged earlier head. This uses the same
 selected literal late pivot in both the block and the prefix. -/
-theorem ResidualBand.first_deficient_late_pivot_kernel_supported
+theorem ResidualBand.first_deficient_late_pivot_kernel_supported_of_two
     {K : Type*} [Field K] {d g : ℕ}
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
     (a b : ℕ) (ab : a≤b) (a0 : 0<a)
     (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalInterval (d+1) a b) :
     let T := P.bandTransport.vecMulLinear
@@ -61,7 +61,7 @@ theorem ResidualBand.first_deficient_late_pivot_kernel_supported
     rw [rankA,rankB]
     omega
   obtain ⟨q,qp,block,_,dimL,_,_⟩ :=
-    P.first_deficient_late_pivot_kept_block origin top tri large near a b ab a0 w hw (f p)
+    P.first_deficient_late_pivot_kept_block_of_two origin top tri large near a b ab a0 w hw (f p)
       ha hb short more invis head hp
   have same : q=p := f.injective qp
   subst q
@@ -160,5 +160,37 @@ theorem ResidualBand.first_deficient_late_pivot_kernel_supported
   have v0 : (⟨v,hv⟩ : W')∈(R.domRestrict W').ker := LinearMap.mem_ker.mpr (LinearMap.mem_ker.mp hr)
   rw [Submodule.finrank_eq_zero.mp r0] at v0
   exact congrArg Subtype.val ((Submodule.mem_bot _).mp v0)
+
+theorem ResidualBand.first_deficient_late_pivot_kernel_supported
+    {K : Type*} [Field K] {d g : ℕ}
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (near : 2*g*g+5*g≤d+1)
+    (a b : ℕ) (ab : a≤b) (a0 : 0<a)
+    (w : Fin (d+1) → K) (hw : w∈P.W) (p : PhysicalInterval (d+1) a b) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T (C ⊓ annih P.W)
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T 0 (e (g-1)+1) (e g)<g →
+    finrank K (prefixErrors P.W a)=g-1 →
+    finrank K (prefixErrors P.W b)=g →
+    w∈annih (rowGraph T 0 b) →
+    (∀ i : PhysicalPrefix (d+1) a, w i.val=0) →
+    w p.val≠0 →
+    let I := PhysicalPrefix (d+1) b
+    let f := physicalIntervalInclusion (n := d+1) (c := b) a0
+    let u : I → K := fun i => w i.val
+    let π := deleteAlong u (f p)
+    let ι := insertWithout (K := K) (f p)
+    let W := prefixErrors P.W b
+    let W' := W.map π
+    let B : Matrix I I K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+    let B' := (π.comp B.mulVecLin).comp ι
+    let D' := W'.mkQ.comp B'
+    let R := LinearMap.funLeft K K (physicalLateHead ab a0 p)
+    D'.ker≤R.ker ∧ W'.map R=prefixErrors P.W a ∧ Disjoint W' R.ker := by
+  exact P.first_deficient_late_pivot_kernel_supported_of_two origin top tri (by omega : 2≤g) near a b ab a0 w hw p
 
 end RKResearch.Certified.Graded.Chronological

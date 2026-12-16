@@ -10192,7 +10192,7 @@ a live literal origin, and exactly six dead numerical labels,
 all six proper Lobatto clocks. Neither endpoint has a dead copy.
 This is not the [six-shared chart with a dead zero](DIRK14-SIX-SHARED-THREE-EXTRAS.md)
 or a chart with an exterior label. **The first proper live
-row is at least nine.** At physical eight the only local
+row is at least ten.** At physical eight the only local
 candidate has an earlier copy of \(a\) at physical seven,
 both diagonals zero, and an ordinary local order-seven
 tableau with \(D(1),D(2)\). Exact real examples realize
@@ -10200,8 +10200,9 @@ that local bank (§18.2), but do not extend: the true
 later sixth/seventh shapes and two silent receivers
 exclude it (§18.4). At physical nine the current clock needs an earlier
 copy and the actual adjoint defect has zero scalar pools (§18.5).
-Its actual diagonal must be zero (§18.8). The zero-diagonal branch
-of physical nine and unrestricted width twenty remain open.
+The nonzero diagonal is impossible (§18.8), and the remaining
+zero-diagonal cases fail in §18.9. This does not resolve
+unrestricted width twenty.
 
 ### 18.1. The actual current-clock repeat
 
@@ -11257,5 +11258,300 @@ ordered roles are checked. The products report
  \end{array}
 \]
 This supersedes the lower bound on the second live position in
-§18.7 for the nonzero-diagonal branch. The zero-diagonal branch
-of physical nine and unrestricted width twenty remain open.
+§18.7 for the nonzero-diagonal branch. The zero diagonal is
+treated separately in §18.9.
+
+### 18.9. The first proper live row is at least ten
+
+In this exact six-proper mask, physical nine is impossible.
+The local order-seven construction at physical eight and the
+unrestricted width-twenty question are unchanged.
+
+Here is the exhausted census. Nonzero proper scalar taps at the
+first proper live require all six labels, giving at least seven;
+§18.1 excludes seven and §18.4 excludes eight. At nine, §18.5
+excludes the unique current and nonzero adjoint-pool alternatives.
+The nonzero diagonal is excluded by §18.8, using the true
+current triple of §18.6. With zero diagonal, §18.5 gives
+\(\mathfrak w=0\), with six distinct proper labels and exactly
+one old doubled clock \(t\) on the eight strict rows. Its two
+old cubes differ, so either two or one are nonzero. The
+\(M=0\) moments would force a sole ignored old cube, excluded
+by §18.7 (the leading cube is nonzero). At \(M\ne0\) §18.6
+rules out a zero raw tap; the two old taps sum to \(\omega_t(a)\)
+even when \(t=a\). Thus the following three cases exhaust
+physical nine: two nonzero old cubes; one nonzero and independent
+rooted square; one nonzero and dependent square.
+
+**Scalar tests at an old sixth-clean site.** Use notation of
+§18.8, with \(d_x=M(x)/[\omega_x(a)P'(x)]\) at an old singleton
+\(x\ne t\); at \(t\) this quotient denotes the \(\beta\)-mean,
+not either physical cube. The actual row at a sixth-clean old
+site of clock \(y\) has degree-five scalar pools
+\(\omega_x(y)+\rho/(XP)'(x)\), padding unavailable labels by
+zero. Its two paid masked cubic tests are \(A_s C^j(C-t)d=0\),
+\(j=0,1\).
+
+At a silent singleton \(y\ne t\), \(M\) is proportional to
+\(X-y\); the two equations in \(1,\rho\) have the coefficients
+\(\sum_{x\notin\{t,y\}}x^j(x-t)d_x
+[\omega_x(y),1/(xP'(x))]\).
+For \(y\ne a\) their determinant is nonzero in every role.
+For \(y=a\) the constant terms vanish and the first cofactor
+is nonzero. Thus its pools equal \(\beta\)'s; their true cubic
+tests give equality of the two raw \(t\)-taps, as the cubes
+differ. The rows are equal. But the old row has a nonzero
+own diagonal and so cannot obey \(\beta A=\beta(a-C)\) on
+its last column.
+
+At a sixth-clean silent old \(t=a\), the same masked equations
+on all five singleton labels are the nonsingular §18.1
+two-mask Gram, so again the pools equal \(\beta\)'s. Comparing
+the actual \(d\) read fixes the tap on the active old \(a\),
+then the pool fixes the silent tap, giving the same contradiction
+with \(D(1)\).
+
+At a sixth-clean silent old \(t\ne a\), let \(p_j\) interpolate
+the five values \((x-t)x^j d_x\) on \(S\setminus\{t\}\), and
+zero at \(0,t\), with \(\deg p_j\le6\), \(j=0,1\).
+Put \(F_j^*=[X^6]p_j\), \(p=F_1^*p_0-F_0^*p_1\), and \(W_*=Jp(t)\).
+The two masked equations give \(Jp_j(t)+\rho F_j^*=0\), hence
+\(W_*=0\). In that monic quadratic quotient \(F_0^*\) and
+all five singleton pool numerators
+\(B_x=F_0^*\omega_x(t)-Jp_0(t)/(xP'(x))\) are units (100279).
+All five singleton donors must therefore precede the silent
+site. Put \(Z=\sum_{x\ne t}B_xd_x,\ \tau=M(t)/P'(t)\),
+\(Q=\sum_{x\ne t}\omega_x(a)d_x^2\). The active mate has
+cube \(-Q/\tau\) by the genuine \(\beta d^2=0\).
+If the silent site precedes the mate, its actual \(Ad=0\)
+gives \(Z=0\). Otherwise literal zero, those five singleton
+donors and both \(t\)-copies force the silent site to be
+physical eight. Column eight of \(D(1)\) with \(\beta_9=0\)
+and \(\beta_8\ne0\) gives \(A_{88}=a-t\), so actual \(Ad=0\)
+gives \(\tau Z-Q[B_t-(a-t)F_0^*]=0\). Both norms are units.
+
+**The sixth basis and the noncyclic fifth.** Two nonzero
+old cubes, being unequal, make \(d\mathcal P_3,d^2\) an
+independent actual sixth basis by comparing divided \(t\)
+reads. The same basis holds by definition in the one-active
+independent-square case. In either case every cubic-zero
+stage is sixth-clean. The three tests above exclude old
+silent singletons and one-active independent square. If both
+cubes are nonzero and \(t=a\), §18.8 applies using the
+five nonzero singleton cubes and the two old nonzero unequal
+\(a\)-cubes: no calculation there needs \(M(a)\ne0\) or
+the value of the current diagonal.
+
+For a noncyclic fifth in the remaining two-active split,
+\(F_6\cap d\mathcal P_4=d\mathcal P_3\) by the old unequal
+nonzero reads. Thus a fifth outside \(d\mathcal P_2\)
+has a square component, and advancing it gives
+\((C-\lambda)d^2=dR_4(C)\). Comparing the old \(t\)-reads
+forces \(\lambda=t,R_4(t)=0\); subtracting the resulting
+cubic multiple gives \(h=d^2-d[R_4/(X-t)](C)\), supported
+only at \(t\). Comparing the degree-four polynomial
+component modulo this independent \(h\) in the clock advance
+shows \(F_5=d\mathcal P_2+\mathbb R h\). A top cofactor on
+\(S\) gives \(\sigma_t=\sum_{x\ne t}(x-t)d_x/P'(x)=0\).
+
+In the remaining one-active dependent-square case,
+\(d^2=dQ_3(C)\). If the fifth is noncyclic and contained in
+\(d\mathcal P_3\), it equals that space; then the sixth is
+\(d\mathcal P_4\) by clock advance, making the old silent
+mate sixth-clean, already impossible. Otherwise take a true
+fifth \(z\) outside \(d\mathcal P_3\). Its old silent read
+cannot vanish, since \(F_6=d\mathcal P_3+\mathbb Rz\).
+In \((C-\lambda)z=dR_3(C)\) the silent read forces
+\(\lambda=t\), then the active mate gives \(R_3(t)=0\).
+Hence \(h=z-d[R_3/(X-t)](C)\) is a true fifth supported
+at \(t\), subtracting only a paid \(d\mathcal P_2\) column.
+The sixth is \(d\mathcal P_3+\mathbb R h\). Any silent
+singleton would be sixth-clean and was excluded above.
+On the other singleton cubes \(Q_3(x)=d_x\), so again
+\(\sigma_t=0\).
+
+In both noncyclic cases \(\sigma_t=0\) fixes projective
+\(M\). Use the §18.8 fifth polynomial \(p\) made from
+\(q_j=(X-a)X^j\), with the \(\beta\)-mean cube at \(t\)
+when \(t\ne a\). The discrepancy at the two old \(t\)
+sites of \(p(C)\mathbf1-q(C)d\) is a \(\beta\)-mean-zero
+two-vector, so can be removed by a true fifth multiple of
+\(h\); both taps are nonzero and \(\beta h=0\).
+For \(t=a\) those reads are already zero.
+The resulting \(V\) and \(AV\) vanish through nine. In
+\(AV=Jp(C)\mathbf1+d r_3(C)+\eta h\), the old and current
+\(a\)-reads give \(r_3(a)=Jp(a)=0\) (if \(t=a\) the
+old silent read first kills \(\eta\)). The \(t\)-mean
+and singleton reads give \(r_3(x)=-Jp(x)/d_x\), using
+the mean at \(t\). Thus its top cofactor
+\(\sum_{x\ne a}Jp(x)/(d_xP'(x))=0\) is the fixed-model
+unit at \(\sigma_t=0\): the thirty split roles below,
+or the \(F_1^*=0\) guard of §18.8 when \(t=a\).
+
+**A common first-three test.** In the cyclic fifth
+\(F_5=d\mathcal P_2,\ F_4=d\mathcal P_1\).
+As in §18.5 the unequal old cubes produce a fifth-clean
+\(t\)-site no later than the repeat, with nonzero carried
+seed (or an already silent old site). The short hull
+forbids a repeat or silent row within the first three
+proper rows \(u,v,w\). Their actual positive taps at
+\(v\) and \(w\) use the one/two and one/two/three
+moments, respectively, including the current diagonals.
+Calibrate \(\Delta X^3/d,Ad/d\) at \(u,v\), solve the
+actual \(w\)-row and require its \(Ad\) to have the
+calibrated value. This is the same cleared degree-three
+residual \(F_0\) used in §§18.4–5, with the normalized
+old cube numerators \(h_x\) and actual scale
+\(u^3/(6h_u)\).
+
+For dependent square, with no singleton zero one has
+\(\sigma_t=0\) as above; with a singleton zero \(y\)
+one has \(M=X-y\) and omits \(y\) from the first three.
+The model \(h_x=d_x\) off \(t\) and \(h_t=-Q/\tau\) is
+now fixed projectively. All nonzero denominators, active
+cubes and \(F_0\) are guarded in the two 4320/10800-role
+groups, excluding this cyclic case.
+
+**Cyclic split with two nonzero old cubes.** Use the
+strict-prefix \(p_j,F_j^*,p,q,W_*\) with mark \(X-t\)
+defined at the silent-row test above. Here \(W_*\)
+need not vanish. The true \(V=p(C)\mathbf1-q(C)d\)
+vanishes before nine, and \(AV\) through nine since
+\(\beta_9=0\). Write \(\sigma=\sigma_t\),
+\(D_0=\sum_{x\ne t}d_x/P'(x)\), \(\Pi=P'(t)\),
+\(D=S\setminus\{a,t\}\), \(B_m=\prod_D M(x)\), and
+\[
+ U_j=\sum_{x\in D}(x-t)^j\omega_x(a)Jp(x)
+                      \prod_{z\in D\setminus\{x\}}M(z),
+ \qquad U=U_1 .
+\]
+In \(AV=Jp+d r_3+\eta d^2\), the two old \(t\)-reads
+give \(\eta=W_*/\pi_*,r_3(t)=-\eta s_*\) for the
+old sum/product \(s_*,\pi_*\). The cofactors for \(1,X-t\)
+give
+\[
+ U\pi_*=-W_*\sigma B_m,\qquad Us_*=\Pi(\sigma U_0-D_0U).
+\]
+Indeed the equations before division are
+\(\pi_*U+W_*\sigma B_m=0\),
+\(\pi_*U_0+W_*(D_0+s_*/\Pi)B_m=0\), so the unit \(U\)
+at \(\sigma=0\), the gcd of \(W_*,U_0,U\), all singleton
+cubes and \(\pi_*\ne0\) justify the divisions.
+
+Now \(d\mathcal P_4+d^2\mathcal P_1\) is independent
+through nine: comparing the two old \(t\)-reads makes
+the square multiplier proportional to \(X-t\), and the
+top cofactor then kills it by \(\sigma\ne0\). Thus it is
+the entire seventh. The sixth through nine has rank
+nine (seven scalar powers and the two independent
+\(d,Cd\) contrasts at \(a,t\)). Row ten cannot repeat
+an old (clock,cube) pair: then \(E_6,E_7\) on its actual
+leading crop both have rank nine by the seventh shape,
+an invariant plateau inconsistent with full \(E_{11}\).
+Its clock \(y\) is proper.
+
+Take three sixth marks \(V_i=p_i(C)\mathbf1-r_i(C)d-\eta_i d^2\)
+zero through nine, as follows. Put \(r_0=(X-a)(X-t),r_1=Xr_0\),
+\(\eta_0=\eta_1=0,\eta_2=U\). The affine \(r_2\) has
+values \(-Ud_a,-Us_*\) at \(a,t\). Interpolate \(p_i\) on
+\(0,S\) with zero at zero, value \(d_x r_i(x)+\eta_i d_x^2\)
+at \(x\ne t\), and \(-\eta_i\pi_*\) at \(t\). This fits
+all actual rows, including the early contrasts. Write
+\(J_i=Jp_i,\ D_*=W_*\sigma B_m\), and
+\[
+ T_i=\sum_{x\in D}\omega_x(a)J_i(x)
+                   \prod_{z\in D\setminus\{x\}}M(z),\qquad
+ \Lambda_i(y)=-J_i(t)U-(y-t)(W_*T_i-J_i(t)U_0).
+\]
+For the genuine \(AV_i=J_i+dR_{i,4}+d^2 L_i\) with affine
+\(L_i\), the old \(t\)-reads give \(L_i(t)=J_i(t)/\pi_*\)
+and \(R_{i,4}(t)=-s_*L_i(t)\). Taking the top cofactor
+of \(R_{i,4}\) gives \(D_*L_i(y)=\Lambda_i(y)\).
+
+If \(y\) is \(t\) or \(a\), \(V_0,V_1\) vanish at ten,
+so their actual advances vanish there. At that clock
+each quadratic \(AV_i\) has three distinct roots (two
+old cubes, then a new one). At \(t\) this forces the
+two linear reads \(J_i(t)=0\), with nonzero determinant;
+at \(a\) it forces \(\Lambda_i(a)=0\), with the two
+degree-six homogeneous numerators coprime.
+
+If \(y\in D\), let \(z=d_{10}\ne d_y\). Every earlier
+\(V_i\)-input is zero, so the actual \(AV_i\) row is
+\(A_{10,10}(V_i)_{10}\). Divide the genuine contrast
+\(d_y-z\) to obtain
+\[
+ J_i(y)=d_y A_{10,10}(r_i(y)+\eta_i d_y)
+       +\frac{d_y z}{D_*}\Lambda_i(y)+d_y A_{10,10}z\eta_i .
+\]
+Write \(v_i=r_i(y)+\eta_i d_y\), \(j_i=J_i(y)\), and put
+\(c_0=v_0\Lambda_1-v_1\Lambda_0,\ c_1=j_0\Lambda_1-j_1\Lambda_0,\
+c_2=v_0j_1-v_1j_0,\ c_3=\det[v,\Lambda,j]\).
+Cofactors of the three columns \(v,\Lambda,(0,0,U)^{\mathsf T}\)
+give the degree-twenty gate \(G=D_*U c_1c_2-d_y c_0 c_3=0\);
+this cancels \(U\ne0\), not a potentially zero determinant.
+
+**Exact normalization.** The factors below are proved over
+the coefficient field before reduction. If \(\sigma=0\),
+the five off-\(t\) cubes interpolate to a cubic \(Q_3\)
+with \(Q_3(t)=-\Pi D_0\). Then \(U\pi_*=0\),
+\(Us_*=UQ_3(t)\); \(r_2+UQ_3\) is a combination of
+\(r_0,r_1\) (vanishes at \(a,t\)). So is \(p_2\), and
+the third entries of \(v,\Lambda,j\) give \(c_3=0\).
+Also \(D_*=0\), yielding the factor \(\sigma\).
+
+At \(M(x)=0\), \(x\in D\), one has \(U=(x-t)U_0\),
+\(U\pi_*=0\), \(Us_*=U s^\dagger\), with
+\(s^\dagger=\Pi[\sigma-(x-t)D_0]/(x-t)\).
+The off-\(x,t\) cubes together with \(s^\dagger\)
+at \(t\) interpolate to a cubic \(Q_3\): their top
+cofactor is
+\(\sum_{z\ne x,t}(z-x)d_z/P'(z)+(t-x)s^\dagger/\Pi=0\).
+Then \(r_2+UQ_3\) and \(p_2\) are again the same
+combination of the first two. If \(x\ne y\), this
+also holds for \(v,\Lambda,j\); \(c_3=D_*=0\) proves
+the \(M(x)\) factor.
+
+At \(x=y\) set \(\epsilon=M(y)\), \(B'=B_m/\epsilon\),
+\(k=(y-t)W_*\omega_y(a)B'\). Isolate the \(y\)-summands:
+\(\Lambda=-k j+\epsilon\Psi\), with \(\Psi\) linear
+in the \(p_i\) for fixed \(M\). Thus
+\(c_0=-k c_2+\epsilon c'_0\), \(c_1=\epsilon c'_1\),
+\(c_3=\epsilon c'_3\), with \(c'_1=j_0\Psi_1-j_1\Psi_0\),
+\(c'_3=\det[v,\Psi,j]\). Both \(D_*\) and \(d_y\)
+have a factor \(\epsilon\). At \(\epsilon=0\) the third
+entry of \(v\) differs from the above combination by
+\(-UQ_3(y)\), so \(c'_3=UQ_3(y)c'_1\). The remaining
+coefficient of \(G/\epsilon^2\) is
+\[
+  W_*B'Uc'_1c_2\{\sigma+(y-t)Q_3(y)/P'(y)\}=0,
+\]
+the bracket being the top cofactor of \((X-t)Q_3\).
+Hence the multiplicity at \(y\) is at least three.
+The distinct linear factors give \(\widetilde G
+=G/[\sigma B_m M(y)^2]\) of degree thirteen. All
+removed factors are nonzero at actual candidates.
+
+At the split prime 100279, the leading coefficient is
+a unit and the monic degree-thirteen quotient guards
+\(U,\sigma,W_*,B_m,M(a)\). Adjoin an old \(t\)-cube
+\(z_*\) by the monic quadratic \(z_*^2-s_*z_*+\pi_*=0\);
+the cofactors above supply its coefficients. The true
+first-three residual \(F_0\) now uses \(h_x=d_x\) off \(t\)
+and \(h_t=z_*\). Its quadratic norm is coprime to
+\(\widetilde G\) in all 14400 actual ordered roles, hence
+is a unit in the finite-free algebra. Thus no actual
+common root exists, eliminating the last branch.
+
+Run the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+with `--physical-nine-closure`. Old modes retain their exact
+bytes. The elementary mask counts are \(30,120,30\) and
+the fixed-model and same-clock counts are thirty each. The
+silent-row norm products at 100279 are
+\([60642,25606,46427,90521]\), and the dependent-profile
+denominator and residual products are
+\([72149,24632]\), \([37736,7661]\). In the normalized
+row-ten test the leading product is 99612 and the four
+coprime groups are \([2400,2400,2400,7200]\) with
+last-constant products \([69481,69481,69481,73090]\).
+The monic proper-root split-place lift is as in §13.

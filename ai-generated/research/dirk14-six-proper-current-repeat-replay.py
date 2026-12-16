@@ -738,3 +738,298 @@ if '--physical-nine-late-commutator' in __import__('sys').argv[1:]:
                 receipts[3] = receipts[3]*norm % p
         assert counts == [6,30] and receipts == expected, (p,counts,receipts)
         print("six-proper nine late commutator", p, counts, receipts)
+
+
+# One optional mode, sharing the exterior finite-field helpers.
+if '--physical-nine-closure' in __import__('sys').argv[1:]:
+    shared=run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
+    for p,S in ((1237,[184,435,507,731,803,1054]),
+                (100279,[26138,39768,49844,50436,60512,74142])):
+        inv,hull,ev,card,J,det,_,_=shared['helpers'](p,S)
+        add,mul,sc,_=shared['binary_ops'](p)
+        sub=lambda a,b:add(a,sc(b,-1))
+        linprod=lambda X:shared['binary_linprod'](X,p)
+        resultant=lambda f,g:shared['binary_resultant'](f,g,det)
+        B=[0,*S]
+        dp={x:prod(x-z for z in S if x!=z)%p for x in S}
+        Hprime={x:x*dp[x]%p for x in S}
+        L={x:card(B,x) for x in S}
+        W={a:{x:J(L[x],a) for x in S} for a in S}
+        assert all(w for row in W.values() for w in row.values())
+
+        def sums(F):
+            h=[0]
+            for f in F:h=add(h,f)
+            return h
+        def trim(f):
+            f=[x%p for x in f]
+            while f and not f[-1]:f.pop()
+            return f
+        def rem(f,g):
+            f,g=trim(f),trim(g)
+            while len(f)>=len(g):
+                n=len(f)-len(g)
+                f=trim(sub(f,[0]*n+sc(g,f[-1]*inv(g[-1])%p)))
+            return f
+        def gcd(f,g):
+            f,g=trim(f),trim(g)
+            while g:f,g=g,rem(f,g)
+            return sc(f,inv(f[-1])) if f else []
+        def interpolate(values):
+            return [sum(L[x][j]*values.get(x,0) for x in S)%p for j in range(7)]
+        def record(A,V):
+            assert len(A)==len(V) and all(x%p for x in V),V
+            for i,x in enumerate(V):A[i]=A[i]*x%p
+
+
+        def divmod_poly(f,g):
+            f,g=trim(f),trim(g)
+            q=[0]*max(0,len(f)-len(g)+1)
+            ilc=inv(g[-1])
+            while len(f)>=len(g):
+                n=len(f)-len(g)
+                q[n]=f[-1]*ilc%p
+                f=trim(sub(f,[0]*n+sc(g,q[n])))
+            return trim(q),f
+
+        def last_remainder(f,g):
+            f,g=trim(f),trim(g)
+            while g:f,g=g,divmod_poly(f,g)[1]
+            return f
+
+        def quadratic_ring(H,Snum,Pnum,U):
+            """F_p[m,z]/(H, z²-Sz+P) with S=Snum/U,P=Pnum/U."""
+            H=sc(H,inv(H[-1]))
+            n=len(H)-1
+            def red(f):
+                f=list(f)
+                for k in range(len(f)-1,n-1,-1):
+                    c=f[k]%p
+                    if c:
+                        for j,h in enumerate(H[:-1]):f[k-n+j]-=c*h
+                return trim(f[:n])
+            def a(f,g):return trim(add(f,g))
+            def b(f,g):return trim(sub(f,g))
+            def m(f,g):return red(mul(f,g)) if f and g else []
+            def s(f,z):return trim(sc(f,z%p))
+            f,g=H,red(U)
+            z,w=[],[1]
+            while g:
+                k,r=divmod_poly(f,g)
+                f,g,z,w=g,r,w,b(z,m(k,w))
+            assert len(f)==1
+            iU=s(z,inv(f[0]))
+            sp,pp=m(Snum,iU),m(Pnum,iU)
+
+            def za(u,v):return (a(u[0],v[0]),a(u[1],v[1]))
+            def zb(u,v):return (b(u[0],v[0]),b(u[1],v[1]))
+            def zs(u,w):return (s(u[0],w),s(u[1],w))
+            def zm(u,v):
+                Z=m(u[1],v[1])
+                return (b(m(u[0],v[0]),m(pp,Z)),a(
+                       a(m(u[0],v[1]),m(u[1],v[0])),m(sp,Z)))
+            def norm(F):
+                U,V=F
+                return a(a(m(U,U),m(sp,m(U,V))),m(pp,m(V,V)))
+            return (za,zb,zs,zm,([],[])),norm
+
+        def first3(u,v,w,h,ring):
+            A0,B0,S0,M0,zero=ring
+            def sum0(fs):
+                z=zero
+                for f in fs:z=A0(z,f)
+                return z
+            hu,hv,hw=(h[x] for x in (u,v,w))
+            d0=u**3*inv(6)%p
+            mom=lambda x,i:pow(x,i+1,p)*inv(i+1)%p
+            def taps(T,M):
+                C={x:card(T,x) for x in T}
+                return {x:S0(sum0(S0(f,z) for f,z in zip(M,C[x])),inv(x))
+                        for x in T}
+            tv=taps([u,v],[S0(hu,mom(v,1)),A0(S0(hu,mom(v,2)),S0(hv,d0))])
+            E=S0(B0(sum0(S0(f,x**3) for x,f in tv.items()),S0(hu,mom(v,3))),inv(d0))
+            Z=sum0(M0(f,h[x]) for x,f in tv.items())
+            ru,rv=[ev(card([u,v],x),w) for x in (u,v)]
+            huv=M0(hu,hv)
+            Ew=A0(S0(hv,ru*3*u*inv(2)),S0(E,rv))
+            Zw=A0(S0(huv,ru*u*inv(2)),S0(Z,rv))
+            tw=taps([u,v,w],[S0(huv,mom(w,1)),
+                A0(S0(huv,mom(w,2)),S0(M0(hv,hw),d0)),
+                A0(S0(huv,mom(w,3)),S0(M0(Ew,hw),d0))])
+            return B0(sum0(M0(f,h[x]) for x,f in tw.items()),M0(Zw,hw))
+        # Actual sixth-clean old singleton with M=X-y.
+        mask_count=[0]*3;mask_prod=[1]*3
+        for a in S:
+          for t in S:
+           for y in [z for z in S if z!=t]:
+            U=[x for x in S if x not in (t,y)]
+            z={x:(x-t)*(x-y)*inv(W[a][x]*dp[x])%p for x in U}
+            w=[sum(x**j*z[x]*W[y][x] for x in U)%p for j in range(2)]
+            h=[sum(x**j*z[x]*inv(Hprime[x]) for x in U)%p for j in range(2)]
+            k=2 if y==a else (0 if t==a else 1)
+            v=h[0] if y==a else (w[0]*h[1]-w[1]*h[0])%p
+            assert v
+            mask_count[k]+=1;mask_prod[k]=mask_prod[k]*v%p
+
+        sigma_prod=[1,1];strict_prod=[1]*3;turn_prod=[1]*4
+        silent_count=0;silent_prod=[1]*4
+        gate_count=0;gate_prod=[1,1]
+        closure_count=[0]*4;closure_prod=[1]*4;closure_lead=1
+        if p==100279:
+            grid=list(range(21)); grid_card=[card(grid,x) for x in grid]
+
+        for a,t in permutations(S,2):
+            D=[x for x in S if x not in (a,t)]
+            off=[x for x in S if x!=t]
+            Mx={x:[1,x] for x in S}
+            hx={x:sc(Mx[x],inv(W[a][x]*dp[x])) for x in S}
+            dp_m=linprod(D)
+            Sig=sums(sc(hx[x],(x-t)*inv(dp[x])) for x in off)
+            D0=sums(sc(hx[x],inv(dp[x])) for x in off)
+            Q=sums(sc(mul(hx[x],hx[x]),W[a][x]) for x in off)
+
+            # Fixed M for the noncyclic, two-old-nonzero branch.
+            fix=[Sig[1],-Sig[0]]
+            d={x:ev(hx[x],-Sig[0]*inv(Sig[1])%p)*Sig[1]%p for x in S}
+            p_a=[interpolate({x:(x-a)*x**j*d[x]%p for x in S}) for j in range(2)]
+            g=sub(sc(p_a[0],p_a[1][6]),sc(p_a[1],p_a[0][6]))
+            val=sum(J(g,x)*inv(d[x]*dp[x]) for x in S if x!=a)%p
+            record(sigma_prod,[prod(ev(fix,x) for x in S),val])
+
+            def profiles(fact): # coefficient columns M_0,M_1
+                return [interpolate({x:fact(x)*hx[x][j]%p for x in off})
+                        for j in range(2)]
+            def jread(prof,x):
+                return [J(f,x) for f in prof]
+            def uread(jf,mark): # cleared using prod_{x in D} M(x)
+                return sums(sc(mul(jf(x),linprod([z for z in D if z!=x])),
+                               W[a][x]*mark(x)) for x in D)
+            p0,p1=(profiles(lambda x,j=j:(x-t)*x**j) for j in range(2))
+            F0,F1=([f[6] for f in v] for v in (p0,p1))
+            jp=lambda x:sub(mul(F1,jread(p0,x)),mul(F0,jread(p1,x)))
+            WW=jp(t)
+            U0,U=(uread(jp,mark) for mark in (lambda x:1,lambda x:x-t))
+            assert not trim(jp(a))
+            assert len(trim(WW))==3 and gcd(WW,gcd(U0,U))==[1]
+            record(strict_prod,[WW[2],Sig[1],ev(U,-Sig[0]*inv(Sig[1])%p)])
+            if p==100279:
+                def qnorm(f):
+                    h=rem(f,WW)+[0,0]
+                    c,e=h[:2]
+                    return (c*c*WW[2]-c*e*WW[1]+e*e*WW[0])%p
+                j0=jread(p0,t)
+                pool={x:sub(sc(F0,W[t][x]),sc(j0,inv(Hprime[x]))) for x in S}
+                Z=sums(mul(pool[x],hx[x]) for x in off)
+                later=sub(mul(sc(Mx[t],inv(dp[t])),Z),mul(Q,sub(pool[t],sc(F0,a-t))))
+                record(silent_prod,[qnorm(F0),prod(qnorm(pool[x]) for x in off),
+                                    qnorm(Z),qnorm(later)])
+                silent_count+=1
+
+            # Two genuine late sixths with square coefficient zero.
+            ps=[profiles(lambda x,j=j:(x-a)*(x-t)*x**j) for j in range(2)]
+            jts=[jread(f,t) for f in ps]
+            jt=[uread(lambda x:jread(f,x),lambda x:1) for f in ps]
+            Nt=[add(mul(Jt,sub(U,sc(U0,a-t))),sc(mul(WW,h),a-t))
+                for Jt,h in zip(jts,jt)]
+            record(turn_prod,[det(jts),Nt[0][6],Nt[1][6],resultant(*Nt)])
+
+            # Evaluate the fraction-free physical-ten gate at both projective axes.
+            def gates(m0,m1):
+                M=lambda x:(m0+m1*x)%p
+                at=lambda f:sum(f[j]*m0**(len(f)-1-j)*m1**j for j in range(len(f)))%p
+                s,u0,u0x,ww,pM,dM=map(at,(Sig,U0,U,WW,dp_m,D0))
+                d={x:M(x)*inv(W[a][x]*dp[x])%p for x in S}
+                den=ww*s*pM%p
+                Pnum=-den
+                Snum=dp[t]*(s*u0-dM*u0x)%p
+                etas=[0,0,u0x]
+                r0=lambda x:(x-a)*(x-t)%p
+                rf=[r0,lambda x:x*r0(x)%p,
+                    lambda x:-((x-t)*u0x*d[a]+(a-x)*Snum)*inv(a-t)%p]
+                F=[interpolate({x:(0 if i<2 else -Pnum) if x==t
+                                else d[x]*(f(x)+etas[i]*d[x])%p for x in S})
+                   for i,f in enumerate(rf)]
+                assert all(J(f,a)==0 for f in F)
+                Lmom=[sum(W[a][x]*J(f,x)*prod(M(z) for z in D if z!=x)
+                          for x in D)%p for f in F]
+                for y in D:
+                    j=[J(f,y) for f in F]
+                    v=[r(y)+eta*d[y] for r,eta in zip(rf,etas)]
+                    w=[-J(f,t)*u0x-(y-t)*(ww*g-J(f,t)*u0) for f,g in zip(F,Lmom)]
+                    k0=v[0]*w[1]-v[1]*w[0]
+                    k1=j[0]*w[1]-j[1]*w[0]
+                    k2=v[0]*j[1]-v[1]*j[0]
+                    k3=det(list(map(list,zip(v,w,j))))
+                    yield (den*u0x*k1*k2-d[y]*k3*k0)%p
+            for f,g in zip(gates(1,0),gates(0,1)):
+                gate_count+=1; record(gate_prod,[f,g])
+
+            if p==100279:
+                samples=[list(gates(1,m)) for m in grid]
+                infinity=list(gates(0,1))
+                for j,y in enumerate(D):
+                    # The proved homogeneous degree is twenty; interpolation here
+                    # just evaluates that polynomial after base change.
+                    full=sums(sc(c,row[j]) for c,row in zip(grid_card,samples))
+                    assert len(full)==21 and full[20]==infinity[j]
+                    normalized,left=divmod_poly(full,mul(mul(Sig,dp_m),mul(Mx[y],Mx[y])))
+                    assert not left and len(normalized)==14 and normalized[-1]
+                    closure_lead=closure_lead*normalized[-1]%p
+                    assert all(gcd(normalized,f)==[1] for f in (Sig,U,WW,dp_m,Mx[a]))
+                    ring,norm=quadratic_ring(normalized,sc(sub(mul(Sig,U0),mul(D0,U)),dp[t]),
+                                             sc(mul(mul(WW,Sig),dp_m),-1),U)
+                    hv={x:(hx[x],[]) if x!=t else ([],[1]) for x in S}
+                    for u,v,w in permutations(S,3):
+                        mn=norm(first3(u,v,w,hv,ring))
+                        g=last_remainder(normalized,mn)
+                        assert len(g)==1 and g[0],(p,a,t,y,u,v,w,g)
+                        k=(u,v,w).index(t) if t in (u,v,w) else 3
+                        closure_count[k]+=1;closure_prod[k]=closure_prod[k]*g[0]%p
+
+        assert (mask_count,gate_count)==([30,120,30],120)
+        expect={
+           1237:([739,688,404],[1166,170],[317,558,1150],
+                 [556,743,362,87],[278,542]),
+           100279:([76652,21859,8017],[59136,50564],[56897,73956,59919],
+                    [7941,32720,77744,15136],[70127,17247]),
+        }[p]
+        assert (mask_prod,sigma_prod,strict_prod,turn_prod,gate_prod)==expect
+        print("zero-diagonal masks",p,mask_count,mask_prod,"fixed cofactor",sigma_prod)
+        print("actual row ten",p,strict_prod,turn_prod,gate_count,gate_prod)
+        if p==100279:
+            assert (silent_count,silent_prod)==(30,[60642,25606,46427,90521])
+            print("one-old-zero silent cut",p,silent_count,silent_prod)
+        if p==100279:
+            assert (closure_lead,closure_count,closure_prod)==(
+                99612,[2400,2400,2400,7200],[69481,69481,69481,73090])
+            print("row ten normalized coprime first-three",p,closure_lead,closure_count,closure_prod)
+
+            # Independent terminal branch: one old zero and d²=dQ3. Reuse F0.
+            dep_count=[0,0];dep_prod=[1,1];dep_units=[1,1];sig_lead=1
+            for a in S:
+                wa=W[a]
+                for t in S:
+                    off=[x for x in S if x!=t]
+                    model_den={x:inv(wa[x]*dp[x]) for x in off}
+                    sig=[sum((x-t)*x**j*model_den[x]*inv(dp[x]) for x in off)%p
+                         for j in range(2)]
+                    sig_lead=sig_lead*sig[1]%p
+                    for y in [None,*off]:
+                        M=[sig[1],-sig[0]] if y is None else [-y,1]
+                        model={x:ev(M,x)*model_den[x]%p for x in off}
+                        tau=ev(M,t)*inv(dp[t])%p
+                        model[t]=-sum(wa[x]*model[x]**2 for x in off)*inv(tau)%p
+                        U=[x for x in S if x!=y]
+                        g=tau*prod(model[x] for x in U)%p
+                        k=int(y is not None)
+                        assert g
+                        dep_units[k]=dep_units[k]*g%p
+                        for u,v,w in permutations(U,3):
+                            z=first3(u,v,w,model,
+                                 (lambda x,y:(x+y)%p,lambda x,y:(x-y)%p,
+                                  lambda x,y:x*y%p,lambda x,y:x*y%p,0))
+                            assert z,(a,t,y,u,v,w)
+                            dep_count[k]+=1;dep_prod[k]=dep_prod[k]*z%p
+            assert (sig_lead,dep_units,dep_count,dep_prod)==(
+                39386,[72149,24632],[4320,10800],[37736,7661])
+            print("dependent square fixed profiles",p,sig_lead,dep_units,dep_count,dep_prod)

@@ -12515,3 +12515,109 @@ The [earlier ignored-tap square-cofactor proof](https://github.com/dzhang314/RKR
 is pinned with its exact \(\texttt{--physical-ten-ignored-old-a}\)
 mode unchanged; the second application above supersedes its
 square-independence guard.
+
+### 18.14. The first three proper clocks include an off-current double
+
+In the genuine three-contrast \(t^2u^2\) inventory of §18.13
+with \(\kappa M\ne0\), at least one of the first three proper clocks
+is \(t\) or \(u\). The same section already handles \(M(a)=0\)
+and the case where all three belong to \(B=S\setminus\{a,t,u\}\).
+For the rest, they are \(a\) and two elements of \(B\), distinct
+and active. At physical five the fourth proper clock \(x\) is
+necessarily new, the unused singleton or \(t,u\). Put
+\(\eta=M(a)\), \(M(X)=\eta[1+m(X-a)]\), \(d_0=d/\eta\),
+\(T=(d_0)_{\rm old\,a}\) and \(h_z=(1+(z-a)m)/[\omega_zP'(z)]\)
+on \(B\). The raw old-\(a\) relation gives
+\(\delta=\omega_a-1/[P'(a)T]\), \(T\ne0\).
+
+**Fourth singleton.** Insert the actual affine \(h_x\) in both
+fourth comparisons \(R_1,R_2\) of §18.13. These and \(R_0\) have
+\(T\)-degree at most two: the scaled second, third and fourth
+taps are respectively linear, square-free bilinear and
+square-free trilinear, and the remaining scaled \(Ad,ACd\)
+terms have each exponent at most two. The two \(T\)-Sylvesters
+\(\operatorname{Res}_T(R_0,R_j)\), \(j=1,2\), have degree at most
+ten in \(m\) (total degrees \(3,4\), total \(T\)-index four).
+For either leading singleton \(z\), put \(h_z=T=0\). Then
+two of the three leading numerators are zero, so all scaled
+third/fourth taps and the other residual terms vanish. Thus
+both Sylvesters contain both linear factors \(1+(z-a)m\)
+before reduction. They are nonzero at actual candidates, and
+the two degree-eight quotients are coprime by the check below.
+
+**An additional actual cut for fourth \(t,u\).** In this case leave
+the fourth cube free and use the same \(W=A_2K^2-A_1LK+A_0 L^2\)
+from §18.13. Its total degree is at most ten in \(m,T\), and its
+\(T\)-degree is at most six. Set \(Q=(X-t)(X-u)\); interpolate the
+strict input \(Q(C)d_0\) by \(p\in\mathcal P_6\), with \(p(a)=Q(a)T\).
+The true \(V=p(C)\mathbf1-Q(C)d_0\) has zero strict reads, but
+actual current read \(p(a)\). The actual \(\beta Q(C)d_0=0\)
+and exact scalar row give \(Jp(a)=\delta p(a)\). Consequently
+\(AV-(Jp)(C)\mathbf1+\delta Q(C)d_0\) has the scalar prefix
+reads \((\delta-J)p\), including current.
+
+Write \(D=S\setminus\{a\}\). The scalar prefix \(f\) of
+\((C-a)Q(C)d_0\in F_6^+\) has reads
+\(f_z=(z-a)Q(z)h_z\) on \(B\) and zero elsewhere.
+For scalar reads zero at \(0,a\), let \(J\) act on the
+degree-six fit on \(0,S\). By actual clock and primitive
+advance, the scalar prefixes
+\[
+                K_7=[f,\ Xf,\ Jf,\ T(\delta-J)p]\quad\text{on }D
+\]
+are genuine sevenths. The \(Jf\) column is the true advance
+minus the discrepancy of the fit, not the primitive of an
+untruncated product. Let \(\ell\) be the signed maximal-minor
+row of \(K_7\). If nonzero, its four scalar directions plus
+the three physical contrasts from \(d\mathcal P_2\) give
+prefix rank seven, so the full \(F_7^+\) restricts injectively.
+The true sixth then has prefix rank five and its scalar
+subspace has rank two, by the same contrast map. Such
+scalar sixth reads \(h\) satisfy \(\omega h=0\) by the actual
+current row, and \(h,Xh,Jh\) all lie in the scalar seventh
+space. Thus \([\omega;\ell;\ell X;\ell J]\) has rank at most
+three, also if \(\ell=0\). No square independence is needed.
+
+This matrix kills \(f\) formally: the \(\omega\)-row is the top
+cofactor of \((X-a)Q(X)[1+m(X-a)]\) of degree four, and the
+other rows use \(K_7\). Hence its signed maximal minors are
+proportional to \(f\), or zero. Because the linear \(f_z\) on
+distinct \(B\) clocks are coprime, divide a fixed deletion
+minor exactly by its \(f_z\), obtaining \(G\). Another
+nonzero singleton \(f\)-read gives the same signed quotient,
+so \(G=0\) at actual points even when the fixed \(f_z=0\).
+The first three columns of \(K_7\) are linear and the last
+quadratic in \(m,T\), since it equals
+\((\omega_aT-1/P'(a))p-TJp\). Thus \(G\) has total degree at
+most fourteen and \(T\)-degree at most six.
+
+**Exact removal of the normalization factors.** At a leading
+singleton root \(m=m_z\) of \(h_z\), setting \(T=0\) kills
+the three first-four residuals for every fourth cube by the
+two-zero argument above. Each coefficient of the free-fourth
+elimination therefore vanishes, so \(W\in(T,m-m_z)^3\).
+Also \(f,Xf,p|_D\) are now supported on the two surviving
+singletons, hence \(p|_D\) is in the span of \(f,Xf\).
+The last column of \(K_7\) there is \(-p/P'(a)\); every
+\(\ell\)-entry vanishes. Its three determinant rows and
+the alternative division by a nonzero singleton show
+\(G\in(T,m-m_z)^3\). The tested \(\partial_T R_0(0,m_z)\ne0\)
+gives a formal root \(T(m)\in(m-m_z)\mathbb K[[m-m_z]]\)
+by coefficient recursion in the actual clock field.
+Factor out its monic linear term: resultant multiplicativity
+puts \([1+(z-a)m]^3\) in both \(\operatorname{Res}_T(R_0,W)\)
+and \(\operatorname{Res}_T(R_0,G)\) before reduction.
+The degree bounds in \(m\) are \(26,34\) before the
+two removals and \(20,28\) after. Their exact degree
+and coprime reduction contradict an actual \(m\).
+
+Use the [shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode `--physical-ten-early-away`. At split \(100279\), the fixed
+fourth has \([360,360,360]\) roles by the position of \(a\),
+each with two leaders and resultant product
+\([49470,9491,86296]\). The doubled fourth has \([720,720,720]\)
+roles, each with derivative, leader and gcd-constant products
+\([65937,65937,23130,27019,80261]\). All divisions and the
+proved removals lift in the ordered-root algebra as in §13.
+The first-three cases containing \(t\) or \(u\), zero pools
+and other strict multiplicities remain separate.

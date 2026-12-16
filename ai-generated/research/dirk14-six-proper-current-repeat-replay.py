@@ -1189,12 +1189,13 @@ if '--physical-ten-ignored-old-a' in __import__('sys').argv[1:]:
 
 
 # Shared physical-ten fourth comparison, preserving all earlier modes.
-if {'--physical-ten-fourth-cube','--six-shared-early-pair'} & set(__import__('sys').argv[1:]):
+if {'--physical-ten-fourth-cube','--six-shared-early-pair',
+    '--physical-ten-early-away'} & set(__import__('sys').argv[1:]):
     from itertools import combinations, permutations
     aux = run_path(str(Path(__file__).with_name('dirk14-external-clock-replay.py')))
     p = 100279
     S = [26138,39768,49844,50436,60512,74142]
-    inv, _, ev, card, J, _, _, _ = aux['helpers'](p,S)
+    inv, _, ev, card, J, det, _, _ = aux['helpers'](p,S)
     add,mul,scale,_ = aux['binary_ops'](p)
 
     def trim(F):
@@ -1218,7 +1219,7 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair'} & set(__import__('sy
             F,G = G,rem(F,G)
         return F
 
-    interpolation = {n:[card(list(range(n)),x) for x in range(n)] for n in (3,4,5)}
+    interpolation = {n:[card(list(range(n)),x) for x in range(n)] for n in (3,4,5,7,11,27,35)}
     def interp(values):
         return [sum(v*b[j] for v,b in zip(values,interpolation[len(values)])) % p
                 for j in range(len(values))]
@@ -1230,12 +1231,11 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair'} & set(__import__('sy
     def row(U,A):
         return {x:sum(v*z for v,z in zip(b,A)) % p for x,b in weights[U].items()}
 
-    def leading_four(r,s,w,xs,model,deg,zero_clock=None,fixed_profile=False):
+    def actual_four(r,s,w,xs):
         c = r**3*inv(6) % p
         aff = {x:[ev(card([r,s],z),x) for z in (r,s)] for x in (w,*xs)}
         quad = {x:[ev(card([r,s,w],z),x) for z in (r,s,w)] for x in xs}
-        def start(T):
-            h = model(T)
+        def start(h):
             Hr,Hs,Hw = (h[x] for x in (r,s,w))
             V = row((r,s),[Hr*moment(s,1),Hr*moment(s,2)+c*Hs])
             Es = (sum(x**3*V[x] for x in V)-Hr*moment(s,3))*inv(c) % p
@@ -1251,33 +1251,37 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair'} & set(__import__('sy
             Fw = (sum(x**4*U[x] for x in U)-Hr*Hs*moment(w,4))*inv(c) % p
             Yw = sum(x*U[x]*h[x] for x in U) % p
             return h,Hr,Hs,Hw,Es,Fs,Zs,Ys,Fw,Yw,R0
-        bank = [start(T) for T in range(5)]
+        def end(state,x,H):
+            h,Hr,Hs,Hw,Es,Fs,Zs,Ys,Fw,Yw,_ = state
+            l,b = aff[x]
+            b0,b1,b2 = quad[x]
+            Ex = (l*Hs*3*r*inv(2)+b*Es) % p
+            Zx = (l*Hr*Hs*r*inv(2)+b*Zs) % p
+            Fx = (b0*Hs*Hw*9*r*r*inv(5)+b1*Fs*Hw+b2*Fw) % p
+            Yx = (b0*Hr*Hs*Hw*r*r*inv(2)+b1*Ys*Hw+b2*Yw) % p
+            pre = Hr*Hs*Hw % p
+            M = row((r,s,w,x),[pre*moment(x,1),pre*moment(x,2)+c*Hs*Hw*H,
+                                pre*moment(x,3)+c*Ex*Hw*H,pre*moment(x,4)+c*Fx*H])
+            h = {**h,x:H}
+            return ((sum(M[z]*h[z] for z in M)-Zx*Hw*H) % p,
+                    (sum(z*M[z]*h[z] for z in M)-Yx*H) % p)
+        return start,end
+
+    def leading_four(r,s,w,xs,model,deg,zero_clock=None,fixed_profile=False):
+        start,end = actual_four(r,s,w,xs)
+        bank = [start(model(T)) for T in range(5)]
         R0 = interp([z[-1] for z in bank[:deg+1]]) if deg else [bank[0][-1]]
         assert R0[-1] and ev(R0,4) == bank[4][-1]
         results = []
         for x in xs:
-            def end(T,H):
-                h,Hr,Hs,Hw,Es,Fs,Zs,Ys,Fw,Yw,_ = bank[T]
-                l,b = aff[x]
-                b0,b1,b2 = quad[x]
-                Ex = (l*Hs*3*r*inv(2)+b*Es) % p
-                Zx = (l*Hr*Hs*r*inv(2)+b*Zs) % p
-                Fx = (b0*Hs*Hw*9*r*r*inv(5)+b1*Fs*Hw+b2*Fw) % p
-                Yx = (b0*Hr*Hs*Hw*r*r*inv(2)+b1*Ys*Hw+b2*Yw) % p
-                pre = Hr*Hs*Hw % p
-                M = row((r,s,w,x),[pre*moment(x,1),pre*moment(x,2)+c*Hs*Hw*H,
-                                    pre*moment(x,3)+c*Ex*Hw*H,pre*moment(x,4)+c*Fx*H])
-                h = {**h,x:H}
-                return ((sum(M[z]*h[z] for z in M)-Zx*Hw*H) % p,
-                        (sum(z*M[z]*h[z] for z in M)-Yx*H) % p)
             if x == zero_clock or fixed_profile:
-                R1,R2 = map(interp,zip(*(end(T,bank[T][0][x] if fixed_profile else 0)
+                R1,R2 = map(interp,zip(*(end(bank[T],x,bank[T][0][x] if fixed_profile else 0)
                                            for T in range(5))))
                 unit = gcd(gcd(R0,R1),R2)
             else:
                 coeffs = []
                 for T in range(5):
-                    U,V = map(interp,zip(*(end(T,H) for H in range(3))))
+                    U,V = map(interp,zip(*(end(bank[T],x,H) for H in range(3))))
                     assert (V[2]-x*U[2]) % p == 0
                     coeffs.append([*U,(V[0]-x*U[0]) % p,(V[1]-x*U[1]) % p])
                 A0,A1,A2,K,L = [rem(interp(z),R0) for z in zip(*coeffs)]
@@ -1422,3 +1426,154 @@ if {'--physical-ten-fourth-cube','--six-shared-early-pair'} & set(__import__('sy
         assert (theta_n,theta_p) == ([30,30],[72331,92596])
         print("six-shared adjacent contrast, two strict repeats:",p,
               contrast_n,contrast_p,early_weight_p,contrast_weight_p,theta_n,theta_p)
+
+    if '--physical-ten-early-away' in __import__('sys').argv[1:]:
+        I,fit = inv,interp
+        resultant = lambda F,G: aux["binary_resultant"](F,G,det)
+
+        def actual_samples(r,s,w,x):
+            start,end = actual_four(r,s,w,(x,))
+            def sample(h):
+                a = start(h)
+                return a[-1],*end(a,x,h[x])
+            def seeded(h):
+                a = start(h)
+                return a[-1],lambda H:end(a,x,H)
+            return sample,seeded
+
+        def quotient(F,G):
+            F = list(F)
+            ans = [0]*(len(F)-len(G)+1)
+            b = I(G[-1])
+            for k in reversed(range(len(ans))):
+                ans[k] = c = F[k+len(G)-1]*b % p
+                for j,v in enumerate(G):
+                    F[k+j] = (F[k+j]-c*v) % p
+            assert not any(F)
+            return ans
+
+        def tests(r,s,w,x,model):
+            sample,_ = actual_samples(r,s,w,x)
+            def gate(m):
+                F0,F1,F2 = map(fit,zip(*(sample(model(m,T)) for T in range(3))))
+                return resultant(F0,F1),resultant(F0,F2)
+            return tuple(map(fit,zip(*(gate(m) for m in range(11)))))
+
+        counts = [0]*3
+        products = [[1]*3 for _ in range(3)]
+        dp = {z:prod(z-y for y in S if z != y) % p for z in S}
+        for a in S:
+            D = [z for z in S if z != a]
+            om = {z:J(card([0,*S],z),a) for z in S}
+            sc = {z:I(om[z]*dp[z]) for z in D}
+            for t,u in combinations(D,2):
+                B = [z for z in D if z not in (t,u)]
+                def model(m,T):
+                    return {a:T,**{z:(1+(z-a)*m)*sc[z] % p for z in B}}
+                for x in B:
+                    for r,s,w in permutations([a]+[z for z in B if z != x]):
+                        y,z = [q for q in (r,s,w) if q != a]
+                        guard = [1,(y-a)+(z-a),(y-a)*(z-a)]
+                        P,Q = [quotient(F,guard) for F in tests(r,s,w,x,model)]
+                        assert len(P) == len(Q) == 9 and P[-1] and Q[-1]
+                        d = resultant(P,Q)
+                        assert d,(a,t,u,r,s,w,x)
+                        k = (r,s,w).index(a)
+                        counts[k] += 1
+                        products[k] = [v*b % p for v,b in zip(products[k],(P[-1],Q[-1],d))]
+        assert counts == [360,360,360]
+        assert products == [[49470,9491,86296]]*3
+        print("six-proper physical-ten fourth singleton:",p,counts,products)
+
+
+        # Fourth clock is a first physical copy of one of the two off-current
+        # repeated labels. The same true fourth comparator supplies the free
+        # cube gate; another paid cut comes from the scalar sixth/seventh ranks.
+        def unit_gcd(F,G):
+            U = gcd(F,G)
+            assert len(U)==1 and U[0]
+            return U[0]
+
+        def free_fourth(g):
+            (U0,V0),(U1,V1),(U2,V2) = [g(h) for h in range(3)]
+            return U0,U1,U2,V0,V1,V2
+
+        def reduced_rank_bank(a,t,u,B,D,omega,scale_cube,dj):
+            q = lambda z: (z-t)*(z-u)%p
+            i0 = D.index(B[0])
+            def sample(m):
+                f0 = {z:(1+(z-a)*m)*scale_cube[z]*q(z)%p if z in B else 0 for z in D}
+                f = {z:(z-a)*f0[z]%p for z in D}
+                jf = {z:sum(dj[z,y]*f[y] for y in D)%p for z in D}
+                # The fourth column of the K bank is quadratic in T.
+                def minors(T):
+                    ft = {**f0,a:q(a)*T}
+                    U = {z:((omega[a]*T-I(dp[a]))*f0[z]
+                            -T*sum(dj[z,y]*ft[y] for y in [a,*D]))%p for z in D}
+                    K = [[f[z],z*f[z]%p,jf[z],U[z]] for z in D]
+                    return [(-1)**i*det(K[:i]+K[i+1:])%p for i in range(5)]
+                elcoef = list(map(fit,zip(*(minors(T) for T in range(3)))))
+                i = next(i for i,z in enumerate(D) if f[z])
+                c = (-1)**(i+i0)*I(f[D[i]])
+                def reduced(T):
+                    el = {z:ev(F,T) for z,F in zip(D,elcoef)}
+                    return c*det([[omega[z],el[z],z*el[z],
+                                   sum(el[y]*dj[y,z] for y in D)]
+                                   for j,z in enumerate(D) if j!=i])%p
+                return fit([reduced(T) for T in range(7)])
+            return [sample(m) for m in range(35)]
+
+        cut_counts = [0]*3
+        cut_products = [[1]*5 for _ in range(3)]
+        for a in S:
+            D = [z for z in S if z!=a]
+            omega = {z:J(card([0,*S],z),a) for z in S}
+            sc = {z:I(omega[z]*dp[z]) for z in D}
+            dj = {(x,y):J(card([0,*S],y),x) for x in D for y in S}
+            for t,u in combinations(D,2):
+                B = [z for z in D if z not in (t,u)]
+                G = reduced_rank_bank(a,t,u,B,D,omega,sc,dj)
+                for y in B:
+                    for r,s,w in permutations([a]+[z for z in B if z!=y]):
+                        hroots = [z for z in (r,s,w) if z!=a]
+                        guard = [1]
+                        for z in hroots:
+                            for _ in range(3):
+                                guard = mul(guard,[1,z-a])
+                        k = (r,s,w).index(a)
+                        for x in (t,u):
+                            _,actual = actual_samples(r,s,w,x)
+                            def third(m,T):
+                                return actual({a:T,**{z:(1+(z-a)*m)*sc[z]%p for z in hroots}})
+                            H2 = I(2)
+                            def residual(m,T):
+                                R0,g = third(m,T)
+                                A0,U1,U2,V0,V1,V2 = free_fourth(g)
+                                A2 = (U2-2*U1+A0)*H2%p
+                                A1 = (U1-A2-A0)%p
+                                K = (V0-x*A0)%p
+                                L = (V1-x*U1-K)%p
+                                assert (V2-x*U2-K-2*L)%p==0
+                                return R0,(A2*K*K-A1*L*K+A0*L*L)%p
+                            norm_c,norm_g = [],[]
+                            for m in range(35):
+                                if m<27:
+                                    pairs = [residual(m,T) for T in range(7)]
+                                    F0 = fit([v for v,_ in pairs[:3]])
+                                    F1 = fit([v for _,v in pairs])
+                                    norm_c.append(resultant(F0,F1))
+                                else:
+                                    F0 = fit([third(m,T)[0] for T in range(3)])
+                                norm_g.append(resultant(F0,G[m]))
+                            P = quotient(fit(norm_c),guard)
+                            Q = quotient(fit(norm_g),guard)
+                            ds = [fit([third(-I(z-a)%p,T)[0] for T in range(3)])[1]
+                                  for z in hroots]
+                            assert all(ds) and len(P)==21 and len(Q)==29 and P[-1] and Q[-1]
+                            unit = unit_gcd(P,Q)
+                            cut_counts[k] += 1
+                            cut_products[k] = [v*b % p for v,b in zip(
+                                cut_products[k],(*ds,P[-1],Q[-1],unit))]
+        assert cut_counts == [720,720,720]
+        assert cut_products == [[65937,65937,23130,27019,80261]]*3
+        print("six-proper physical-ten doubled fourth:",p,cut_counts,cut_products)

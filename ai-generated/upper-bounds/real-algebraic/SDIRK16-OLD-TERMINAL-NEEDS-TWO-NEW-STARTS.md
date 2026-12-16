@@ -2591,3 +2591,94 @@ The retained early/third degrees and full early real-cover counts are
 All 90 old boxes are rejected by the independent third norm, by more than \(2^{-53}\). No old or terminal collision interval is silently discarded. Along with the 32 restoring cuts this excludes the literal third zero in all six roles.
 
 Run `sdirk16-affine-linked-fresh-finite-clocks.py --old-U-zero` beside the existing sibling providers. The `--old-U-zero-guards` option checks the structural units and all 32 restored comparisons. To split the full cover, use `--old-U-zero-1-a`, `--old-U-zero-1-b`, `--old-U-zero-a-1`, `--old-U-zero-a-b`, `--old-U-zero-b-1`, and `--old-U-zero-b-a` in the table order. The default and all earlier modes are unchanged. All modes use the same sealed head. This is exact outward arithmetic, not a Lean certificate or an unrestricted stage-count change.
+
+## The old penultimate cannot zero B and C cannot be constant
+
+**Scope.** Keep the existing real ordinary order-ten width-sixteen fixed-head causal physical six-site chart with its actual feed, protected isolation, weighted adjoint, distinct nonzero live masses and shares, nonzero grouped defect mean, no pure mean kernel through length three, regular affine old labels \(1,a,b=2a-1\) outside \(3a-5=0\), zero masks, non-old starts \(y,z\) and terminal \(T\), and nonzero linked second strict tap. In actual order \(y,z,i,d,\tau,T\), both \(i,d\) and the penultimate \(\tau\) are literal old labels. In this chart \(B(\tau)\ne0\). Separately the same direct rows show \(C'\ne0\). These are different slices, with one shared replay. No claim excludes the remaining chart, a zero of the endpoint norm of \(B\) with \(B(\tau)\ne0\), or any unrestricted stage range.
+
+### One denominator-free direct projection bank
+
+Use \(Q=(X-1)(X-a)(X-b)\), \(Q_\tau=Q/(X-\tau)\), and \(q_j=\mathcal M(X^jQ)\). Define \(b_0=q_2-Tq_1,\ \ell=Tq_0-q_1,\ c=q_3-Tq_2,\ \Omega=b_0^2+\ell c\), \(B(X)=b_0+\ell X\), \(B_y=B(y)\), \(Z_y=c-b_0y\). The actual scalar relation is \(z=Z_y/B_y\), with \(B_y\ne0\). As before the static endpoint uses \(M,V,W\) from the true three moment minors, \(\Phi=W+VX-MX^2,\ J_\tau=\Phi(\tau)\ne0\), \(\ell W=b_0V-cM\), and the affine director \(U_\tau=(J_\tau K-K(\tau)\Phi)/(X-\tau)\). Its genuine saturated endpoint is \(E_\tau=C U_\tau-\gamma J_\tau Q_\tau\). If \(H=e_1+e_2(y+z)\) for its coefficients, the actual calibration gives
+\[
+ J_\tau V_z=(z-\tau)U_\tau(z),\qquad J_\tau\delta=-(z-\tau)(z-y)H .
+\]
+Thus \(H\ne0\). These facts use the actual paid first calibration and endpoint; \(E_\tau(z)\) is not assumed zero.
+
+Use \(K_n=2D_o K,\ C_n=c_s C,\ f_n=2D_o(J-I)K,\ c_s=3S_2D_o,\ H_0=(a-3)(a-2)^2(a-1)^3\) with \(C_nK_n+c_s f_n=2H_0Q\). Let \(U_n=2D_o U_\tau=w_0+w_1X\), and put
+\[
+ E^n=(C_n U_n-2H_0J_\tau Q_\tau)/\beta_\tau,\qquad \beta_\tau=(D_o,D_oS_2,S_2).
+\]
+These are the existing polynomial endpoint divisions, before scalar-clock substitution. Write \(\mathcal L_T(P)=\mathcal M(Q(X-T)P)\). The direct endpoint coefficient \(B_*=\mathcal L_T(E_\tau)=e_2c+b_0e_1-\ell e_0\) is \(B_y H\) at the actual root; more generally \(B_y[e_1+e_2(y+z)]=B_*+\ell E_\tau(y)\). Thus \(B_*\ne0\) physically, with no quadratic leading pivot. A useful universal normalization is
+\[
+ B_{\mathrm{flat}}=2D_o B_*=
+    -J_\tau\mathcal L_T(f_n[X,\tau])
+    +f_n(\tau)\mathcal L_T(\Phi[X,\tau]).
+\]
+Indeed \((X-\tau)(C_n U_n-2H_0J_\tau Q_\tau)=-c_sJ_\tau f_n-K_n(\tau)C_n\Phi\). Using \(K_n(\tau)C_n(\tau)=-c_s f_n(\tau)\), divide polynomially and use \(\mathcal L_T(\Phi)=0\). This proves the denominator-free formula without imposing a spectral pole. Put \(U_h=w_0 B_y+w_1Z_y\). The actual ratio \(U_\tau(z)/H\) is \(U_h/B_{\mathrm{flat}}\).
+
+Normalize the true early \(X\) row by \(4e\), \(e=4a^3-24a^2+39a-17\), and set \(P=4e p_X\), with \(P_2=h=3a-5,\ P_1=-2h(a+1),\ P_0=p_0=4a^3-18a^2+26a-12\); also \(4eU_X=p_0-3(e+h)X\). The \(B_y\)-scaled early polynomials are
+\[
+ L^h=P_1 B_y+P_2(yB_y+Z_y),\qquad
+ H^h=B_y(4ey+p_0)-3(e+h)Z_y+[Z_y-(y+2)B_y]P(y).
+\]
+The actual early comparison is then \(X_{\mathrm{dir}}=L^h U_h-B_{\mathrm{flat}}H^h=0\).
+
+For the true third let \(R=R_T\) and \(\widetilde B_R=(2H_0e/D_o)B_R\). At the literal \(i\) define
+\[
+ A_1=\widetilde B_R(y)\,\mu((X-y)K_n)(i)-H_0P(y)R(i),\qquad
+ A_2=\widetilde B_R(y)\,\mu f_n(i)-H_0(4e-P(y))R(i),\quad\mu=J-I.
+\]
+Then \(I_{\mathrm{dir}}=B_{\mathrm{flat}}A_1+U_h A_2=0\). Indeed \(H(X-y)K+U_\tau(z)f\) is the paid length-three actual input with first two reads zero, by the displayed actual response identities. Its strict primitive has zero actual third read, giving the literal fresh-terminal decoder wedge. Use \(B_{\mu((X-y)K)}=p_X\), \(B_{\mu f}=1-p_X\), and \((2D_o)(2H_0e/D_o)/(4e)=H_0\) for the two normalized comparisons above. This derivation does not invert a model value, a third response, or \(V_z\).
+
+The \((y,T)\)-pads of \(E^n,X_{\mathrm{dir}},I_{\mathrm{dir}}\) are \((2,2),(4,4),(3,5)\). Their old caps are \(m=(9,7,10)\), \(14\), and \(18+4\deg_a i\). For these bounds \(w_0,w_1\) have cap seven by the static minor formulas, hence \(U_h\) cap nine. Likewise \(\mathcal L_T(E^n)\) has cap \(m+2\), and \(B_{\mathrm{flat}}=\mathcal L_T(E^n)/(c_s/\beta_\tau)\) is a polynomial by the universal identity above, so has cap nine. Both early-row caps are five. The free quartic model calculation gives cap six for \(\widetilde B_R\), and each \(A_j\) then cap \(9+4\deg_a i\). The padded \(y\)-norms
+\[
+ \Pi_X=\operatorname{Res}_{2,4;y}(E^n,X_{\mathrm{dir}}),\qquad
+ \Pi_I=\operatorname{Res}_{2,3;y}(E^n,I_{\mathrm{dir}})
+\]
+both have \(T\)-degree at most sixteen. Any actual frame makes both norms zero, even under a specialized degree drop.
+
+### Two exact old divisions; the e-square is polynomial
+
+First \(H_0\) divides each padded \(y\)-norm coefficientwise in \(T\). In the local rings at \(a=1,2,3\) let \(\omega=-C_n(0)/C_n'\), whose slope divisor and the other old scales are units. At \(y=\omega\), \(E^n\in(H_0)\), and \(\widetilde B_R(\omega)\in(H_0)\) by the exact free quartic old-model interpolation (the coincident old interpolation at \(a=1\) is removable). Therefore \(I_{\mathrm{dir}}(\omega)\in(H_0)\). For the early row the identity
+\[
+ c_s B_{\mathrm{flat}}
+ =C_n' U_h+C_n(y)(b_0 w_1-\ell w_0)-2H_0J_\tau\,\mathcal L_T(Q_\tau)
+\]
+gives \(B_{\mathrm{flat}}=(C_n'/c_s)U_h\) modulo \(H_0\) at \(\omega\). The already exact affine relation \(L_X-C'H_X\in(H_0)\) at that ghost, checked with free \(z\), makes the homogeneous early row zero modulo \(H_0\) there as well. A finite evaluation vector at \(\omega\) gives a common Sylvester null over the corresponding power-quotient of each local ring, with a unit coordinate. This proves the old factor before homogenizing or substituting any terminal clock.
+
+There is a second, disjoint factor only for \(\tau=b\). Modulo the squarefree old \(e\), the other \(D_o,S_2,h,H_0,a-1\) scales are units. The exact reductions are
+\[
+ K_n=\kappa(X-b)(X-b/3),\quad f_n(b)=0,\quad
+ h\, f_n/(X-b)=\kappa P/3,\qquad \kappa=[K_n]_2 .
+\]
+The existing symbolic guards verify the polynomial remainders, including exact \(K_n(b)=-S_2e\); the displayed factorization also uses the checked \(K_n(b/3)=0\bmod e\) and \(b\) a unit modulo \(e\). Then \(U_n=J_\tau\kappa(X-b/3)\) and
+\[
+ E^n=-(c_s/\beta_\tau)J_\tau\kappa P/(3h)\pmod e.
+\]
+Consequently \(B_{\mathrm{flat}}=-J_\tau\kappa\mathcal L_T(P)/(3h)\bmod e\). Modulo \(P(y)\), \(L^h=\mathcal L_T(P)\) and \(H^h=-3h[Z_y-(b/3)B_y]\), since \(p_0\equiv hb\) and \(4e=0\). This proves \(X_{\mathrm{dir}}\in(P(y))\bmod e\) without dividing by \(J_\tau\) or a clock. For the literal-third row, the raw model at \(e=0\) has only the old \(b\)-interpolation summand. Write \(Q_b=Q/(X-b)\); its normalized interpolation numerator is \(-D_o Q_b R(b)\) modulo \(e\). The numerator of the quotient model becomes \(-D_oR(b)K_n/(X-b)\), so the raw correction is
+\[
+ D_o R(b)[2H_0Q_b-C_n K_n/(X-b)]
+   =D_o c_s R(b)f_n/(X-b)\pmod e .
+\]
+Divide only the unit normalizing scales to get the same factor \(P\) in \(\widetilde B_R\). With \(P=0\) and \(4e=0\), both \(A_j\) vanish modulo \(e\), so \(I_{\mathrm{dir}}\in(P(y))\bmod e\). Both specialized Sylvester pairs therefore have a common degree-two polynomial \(P\), of leading coefficient \(h\) a unit. The corank is at least two over every residue field of \(e\), and the two norm determinants have valuation at least two at each old prime. Thus **both norms are polynomially divisible by \(e^2\)** before any terminal substitution. This is not a statement about proximity of a lifted old interval to a forbidden pole.
+
+### Full old-penultimate zero lane
+
+Assume \(B(\tau)=0\), with no condition on the endpoint norm of \(B\). Set \(t_0=\tau q_1-q_2,\ t_1=\tau q_0-q_1\). Since \(B(\tau)=t_1 T-t_0\), the affine row fixes \(T=t_0/t_1\) on all actual frames: the exact sealed padded resultant in \(a\) of \(t_0,t_1\) separates for each \(\tau\), using old caps \(d_\tau=2,3,3\). Thus neither a double-zero fibre of the linear terminal row nor a common complex root is dropped. Homogenize each T norm to pad sixteen and substitute \((t_0,t_1)\). The resulting old polynomial is divided by the proven \(H_0\), and additionally by \(e^2\) in the last role. All these removed roots are forbidden by the regular chart, regardless of a possible specialized terminal degree drop. No other old, terminal or near-collision factor is removed.
+
+The raw old caps before the stated divisions are \(4m+28+16d_\tau\) for the early norm and \(3m+2(18+4\deg_a i)+16d_\tau\) for the literal-third norm. Their retained degrees and complete old real covers (cover the smaller-degree polynomial and evaluate the other by exact outward Taylor recentering) are:
+\[
+\begin{array}{c|rr|r}
+(\tau,i)&\text{early degree}&\text{third degree}&\text{complete old boxes}\\\hline
+(1,a)&90&97&40\\(1,b)&90&97&40\\
+(a,1)&98&99&38\\(a,b)&98&107&38\\
+(b,1)&104&102&52\\(b,a)&104&110&52
+\end{array}
+\]
+Every inherited leading coefficient at the displayed cap separates on the actual sealed head. All 260 old boxes are cut by the other norm (strict margin \(>2^{-127}\)); no T or y lift is discarded by approximate pole overlap. This excludes the full \(B(\tau)=0\) lane in all literal orders, whether or not the endpoint's norm of \(B\) is zero. The independent axis \(N_B=0\) with \(B(\tau)\ne0\) is not part of this result.
+
+### Constant-C lane with the same direct rows
+
+If \(C_n'=0\), the explicit old polynomial is \(-a^5+11a^4-42a^3+62a^2-34a+6\). It has a complete three-box real cover; this slice has \(e_2=-\gamma J_\tau\ne0\) in unscaled endpoint coordinates. Evaluate the same two terminal norms at each old box, without the \(B(\tau)\) condition or any old or terminal deflation, and cover the first \(T\) norm of pad sixteen with separated leading coefficient. For role order as above the three old-box counts are \((4,4,4,4,6,6),(6,6,4,4,4,4),(4,4,4,4,4,4)\). All 80 terminal boxes are separated by the true-third norm with normalized margin \(>2^{-48}\). This uses the same direct bank, with no extra terminal comparison.
+
+Run `sdirk16-affine-linked-fresh-direct-guards.py` beside the tracked shared finite-clock replay and its siblings. This opt-in sibling does not change the finite-clock runner or any of its modes. Its own default runs both independent slices; `--B-tau-zero` and `--constant-C` split them, `--guards` checks the structural identities and three affine terminal units, and `0`–`5` split only the six \(B(\tau)=0\) roles in table order. All checks use one sealed provider per invocation and exact outward arithmetic. No separate numerical boxes are stored and no Lean or unrestricted stage-count claim is made.

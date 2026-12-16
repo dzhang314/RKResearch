@@ -6170,7 +6170,7 @@ so \(DS=I,\ SD=I-e_j z^{\mathsf T}\). Define
 let \(\ell\) be its last nonzero physical column (use zero if
 none). Triangularity gives \(\ell<j\).
 
-If a vector \(v\) on that clock, supported in rows \(i\ge\ell\),
+If a vector \(v\) supported in rows \(i\ge\ell\) (on any clocks)
 annihilates reflected words through grade \(h-1\) and satisfies
 \(z^{\mathsf T}v=1\), set \(R_v=I-vz^{\mathsf T}\), \(P=DR_v\).
 The reduced tableau has
@@ -6182,9 +6182,9 @@ The reduced tableau has
 The correction is lower triangular by the definition of \(\ell\);
 the plain fold \(DAS\) only redistributes a column to earlier
 columns. Also \(SP=R_v,\ PS=I,\ R_v\mathbf1=\mathbf1\),
-and \(R_v\) commutes with \(C\). Thus \(\widehat C\) is the
-actual row-sum clock and \(S\widehat A=R_vAS\),
-\(S\widehat C=CS\). Lift a word output and expand occurrences
+\(z^{\mathsf T}CS=0\) gives \(S\widehat C=CS\), and \(z^{\mathsf T}c=0\)
+makes \(\widehat C\) the actual row-sum clock. Since \(S\widehat A=R_vAS\),
+lift a word output and expand occurrences
 of \(R_v A=A-vz^{\mathsf T}A\). In a marked term the rightmost
 mark pairs \(z\) with a genuine forward word, including the
 mark's own \(A\). If its grade is below \(p-h\), it dies.
@@ -6563,3 +6563,153 @@ ordinary adjoint order. The added exact roles use the same
 split finite-free ordered-root lift and guarded divisions as
 the shared proof. This completes only the exactly-three-later
 nonzero-pool case; the four-late stage-eight case remains open.
+
+### 15.29. Local folding in the four-late nonzero-pool chart
+
+Keep the pinned real width-twenty order-fourteen, twelve-dead
+\(m=e=5\) mask with dead literal origin and \(i_a=8,\ R\ne0\).
+Thus \(i_b=10\) and four dead rows follow it. This section
+uses a local crop, not a reduced full order-fourteen tableau.
+
+The three-late proof in §15.28 needs the actual causal reverse
+crop and its stage profiles through grade five, with cyclic
+fifths, the seven distinct seeded scalar labels and their
+exact scalar output weights, and the five nonzero cubic
+output pools. Its three seed-zero copies must have distinct
+shared clocks and nonzero cubics. In particular the early
+hull, true fourth/fifth row solves, first-copy test and
+unpaired cofactor equations do not require that a crop
+reduction preserves arbitrary grade-six word outputs.
+The cubic cofactor and the specific pooled fifth targets
+follow from the preserved grade-five model and output pools.
+
+**Cyclic fifth crop.** If two late dead sites \(s<t\) in
+reverse share a clock, put \(q=d_s e_t-d_t e_s\). Their seeds
+are zero, and each pure through grade five is cyclic, so
+\(q\) annihilates all true stage words through grade five.
+It is nonzero: by §15.27 the four late sites have at least
+three effective repeat labels; for a double block the
+other two dead cubics are nonzero and at least one of the
+double is nonzero. Drop the latest support \(j\) of \(q\)
+using \(D\), and use the causal same-clock fill \(S\) of
+\(q^{\mathsf T}x=0\). The local primitive \(DA_*S\)
+preserves all retained stage profiles through grade five
+by word induction. Its genuine retained output is
+\(\beta^TS\); \(SDg=g,\ SDd=d,\ S\widehat Y=YS\) preserve
+the scalar weights and all \(T_d\) pools. The retained
+double mate is active: if \(d_s\ne0\) delete \(t\), otherwise
+delete \(s\) and \(d_t\ne0\). There are exactly three
+distinct active dead copies, contrary to the local bank.
+
+If all four late labels are distinct but one dead is
+cubic-silent, its zero seed and cyclic fifth reads make
+\(q=e_j\) a valid plain fold at that site. At least three
+effective labels force every other dead cubic nonzero.
+The same local bank gives the contradiction. Hence with
+\(F_5^-=K_5\) the four later labels must be **distinct and
+individually cubic-active**.
+
+**Noncyclic proper double.** Let the extra actual fifth
+direction be the one-clock \(z\) of §15.26, restricted to
+the crop. The two late dead reads \((d_s,z_s),(d_t,z_t)\)
+are independent. The dead \(d\) pair is nonzero by the
+effective-repeat test. If the dead \(z\) pair were
+proportional to \(d\), \(B_d=B_z=0\) and the nonzero proper
+live coefficient \(JQ(\lambda)\) would force the same
+ratio at the live site. Then \(T_z=0\) and \(T_d\ne0\)
+would kill the whole crop \(z\), impossible.
+
+With \(q=d_s e_t-d_t e_s\) normalized at its latest support,
+take \(v=z/(q^{\mathsf T}z)\), \(R_v=I-vq^{\mathsf T}\)
+and \(P=DR_v\); thus \(SP=R_v\). The local primitive
+\(P A_* S\) is causal **provided** its rank-one correction
+\(-(Dv)q^{\mathsf T}A_*S\) is lower triangular. This holds
+if the two copies are adjacent and either their live mate
+is later than both in reverse, or its \(z\)-read is zero:
+every touched retained row is at least as late as the
+earlier adjacent copy, and the last nonzero retained
+correction column precedes the deleted support.
+The projection commutes with \(Y\), fixes \(d,g\), kills
+\(z\), and leaves the output row \(\beta^TS\) genuine
+because \(v_r=0\).
+
+True words through grade four lift to \(R_v\) of the old
+ones, since \(q\) annihilates the old grades through three.
+If \(F_4^-=K_4\) the same holds through five. Otherwise the
+only new grade-five primitive term is a multiple of
+\(R_v A_*z\): input grade four can have one actual \(z\)
+component. In this case \(z\in F_4^-\) and
+\(A_*z=\alpha z+P_2(Y)d\), so that correction is still cyclic.
+Clock advances commute with the projection. Hence the
+reduced fifths are cyclic in either case, and the scalar
+and cubic output pools are preserved as before. This gives
+the local three-late contradiction under the stated
+causality guard, not for arbitrary noncyclic doubles.
+
+**Early scope.** If the noncyclic doubled copies both
+precede the fourth nonzero live in reverse, the grade-five
+primitive discrepancy of the degree-four hull (zero and
+the first three live labels) vanishes at both seed-zero copies.
+Their independent pair reads force its extra \(z\) coefficient
+and its cyclic coefficient at the doubled label to vanish. That label
+therefore is not among those initial live labels. Each
+ordinary early copy gives an outside root of the cyclic
+quadratic by its nonzero cubic. Two ordinary early copies,
+or both doubled copies plus an ordinary early copy, would
+give the same two-unpaired-label comparator of §15.28.
+Thus if both doubled copies are early, none of the ordinary
+copies are early. The adjacent ordering is then covered
+by the guarded fold above; **separation by the third live**
+(physical 17 dead, 16 live, 15 dead) is not ruled out here.
+These local folds do not exclude the entire all-distinct chart
+or change the unrestricted DIRK14 floor.
+
+### 15.30. A whole-suffix rank test at a late reflected unit
+
+By the strengthened §15.26 fold, \(z|_I\) on the whole physical
+suffix \(I=\{i\ge\ell\}\) belongs to the restriction of the actual
+opposite word-row space through grade \(h-1\); otherwise an
+annihilating \(v\) on \(I\) would give the forbidden word fold.
+
+Consider the pinned \(i_a=8,i_b=10,R\ne0\) chart of §15.29
+in which the four late labels are distinct: three proper
+shared reflected clocks and unit (original zero). Row 9
+has the missing proper clock. Suppose the actual word
+annihilator \(M_5^-\) has rank four, even if \(F_5^-\)
+itself is cyclic. Use the genuine single-clock \(z\) from
+§15.27. The surplus proof of §15.26 applies to it because
+it is in \(M_6^-=F_6^-\) and its actual \(B_z=0,\ T_z=0\).
+Its clock must be reflected unit; its read at the late
+unit dead site \(s_0\) is nonzero (otherwise the live
+unit tap would kill the crop by \(T_z=0\)).
+The unit geometric read is zero after output normalization
+by \(T_z=0\), and \(\mathfrak w z=0\) makes the unit spare
+correction zero. Therefore all three proper dead cubic
+reads are nonzero by the two-label mask of §15.27.
+
+Use \(h=4\) when \(z\in M_4^-\), otherwise \(h=5\);
+as in §15.26, \(M_{h-1}^-=K_{h-1}\). The whole-suffix
+test now reads
+\[
+ z_i=b_i q(Y_i)+d_i p_0(Y_i)\quad(i\ge\ell),\qquad
+ \deg q\le h-1,\quad \deg p_0\le h-4 .
+\]
+Thus \(h-3\) distinct active proper dead labels in that
+suffix force \(p_0=0\). If \(s_0\) is still in the suffix
+this contradicts \(z_{s_0}\ne0\); otherwise \(h\)
+distinct off-unit live labels there also force \(q=0\),
+contradicting \(j>\ell\).
+
+There are three active proper dead and five off-unit
+live rows after 10. Thus \(\ell\ge13\) when \(h=5\):
+with \(\ell\le12\) at most one row after 10 is omitted,
+leaving two active proper dead, and if \(s_0\) is omitted
+all five off-unit live remain. For \(h=4\) analogously
+\(\ell\ge14\): with \(\ell\le13\) at most two are omitted,
+leaving one active proper dead, and if \(s_0\) is omitted
+at least four off-unit live remain. If the latest support
+\(j\) is \(s_0\), at most \(h-4\) of the three proper
+active dead remain in the suffix, so at least \(7-h\)
+are strictly before \(\ell\), hence before \(s_0\).
+These are support restrictions in this rank-four distinct-unit
+case, with no all-lives-first assumption and no chart closure.

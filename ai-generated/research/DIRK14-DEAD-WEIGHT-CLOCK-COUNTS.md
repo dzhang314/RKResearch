@@ -513,9 +513,8 @@ must have a nonliteral zero-diagonal stage at clock 0 or 1.
 Applying it excludes the entire zero-pool eleven-dead branch
 at that exact diagonal count. Alternatively the endpoint
 absence refutes any chart that assumes a nonliteral zero
-endpoint independently. Neither statement excludes other
-diagonal counts without that additional premise, or the
-nonzero-pool eleven-dead branch.
+endpoint independently. These endpoint arguments alone do not exclude other diagonal
+counts. The next section removes the diagonal-count assumption.
 
 ### Exact replay
 
@@ -534,3 +533,45 @@ is sealed with the replay:
 \]
 It is an arithmetic check of the scalar exclusions, not a
 native Lean verification or a search over tableaux.
+
+## 5. Excluding the zero-pooled branch without counting diagonals
+
+In the zero-pooled branch, §4 gives \(\tau=b\), so every seventh pure vanishes at the physical row \(r\) of the first outside clock \(a\). The commutator gives \(a_{rr}=0\), and all earlier clocks belong to \(\{0\}\cup\Lambda\). By §3, \(F_5^+\) is contained in the clock-invariant space \(U\subset F_6^+\). We show that these statements already contradict the paid primitive identities.
+
+Put \(Q(x)=x\prod_{\lambda\in\Lambda}(x-\lambda)\), of degree
+four. The scalar primitive discrepancy
+\[
+                 v=AQ(c)-(JQ)(c)
+\]
+is a genuine fifth pure, hence belongs to \(U\). Every entry
+of \(Q(c)\) before \(r\) is zero, so triangularity gives
+\[
+                         v_j=-JQ(c_j)\quad(j<r).
+\]
+For \(\lambda\in\Lambda\), let \(P_\lambda\) be the ordinary
+coordinate projection to the full physical clock block
+\(c_j=\lambda\). It equals a polynomial in the actual
+diagonal clock matrix by finite spectral interpolation.
+Because \(U\) is invariant, \(P_\lambda v\in U\subset F_6^+\);
+no polynomial degree is charged for this projection. Its
+actual primitive therefore lies in \(F_7^+\), whose \(r\)-read
+is zero. The projected entry at \(r\) also vanishes as
+\(c_r=a\notin\Lambda\). Consequently
+\[
+ 0=(A P_\lambda v)_r
+  =-JQ(\lambda)
+       \sum_{\substack{j<r\\c_j=\lambda}}a_{rj}.
+\]
+Every displayed raw tap pool is nonzero. Indeed the exact
+primitive through input degree five at this row, applied to
+\(x\prod_{\mu\in\Lambda,\,\mu\ne\lambda}(x-\mu)^2\), sees
+just that pool: the polynomial vanishes on every other
+earlier clock and the diagonal is zero. Its integral from
+0 to \(a\) is strictly nonzero (rescale \(x=at\) to get
+\(a^6\) times the integral of \(t\) times a square on \([0,1]\)).
+The factor evaluated at \(\lambda\) is also nonzero.
+
+Thus \(JQ(\lambda)=0\) for all three dead labels. Together
+with \(JQ(0)=0\) and the derivative \(Q\) vanishing at these
+four distinct points, this gives four double roots for the
+nonzero degree-five polynomial \(JQ\), a contradiction.

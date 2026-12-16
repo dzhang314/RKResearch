@@ -1488,3 +1488,103 @@ have any nonanchored \(h\)-read: at least
 \(m-(18-g)\ge g-7\) effective \(h\)-labels are supplied
 solely by anchored raw reads. These are pooled support
 budgets, not bounds on signs or individual weights.
+
+## Tight anchored-raw ledger: thirteen effective \(h\)-pools at most
+
+Keep the same actual phase and suppose \(g=10+\delta\), with
+the anchored raw count and local \(\sigma\)-rank debit as above.
+Then there are exactly six active anchored raw labels \(R\),
+all with nonzero head pools, and the anchored raw \(E_6\)
+kernel is \(V=U+wP_1\) of dimension six. The separate
+clock-local kernel is \(U\). In this ledger the number \(m\)
+of effective \(h\)-pools is at most thirteen. With wholly raw
+terminal pure it is at most twelve.
+
+Use forward clocks, and write \(\eta_x=\sum_{c_i=x}h_i\),
+\(G(Z)=\prod_{x\in R}(Z-x)\), and
+\(H(Z)=\prod_{\eta_x\ne0}(Z-x)\). The genuine five head moments
+and ten \(h\)-moments give the ordinary partial fractions
+\[
+ \sum_x\frac{\gamma_x}{Z-x}=\frac{\nu}{G(Z)},\qquad
+ \sum_x\frac{\eta_x}{Z-x}=\frac{S(Z)}{H(Z)},
+ \qquad \nu\ne0,\quad \deg S\le m-11,\quad (S,H)=1 .
+\]
+A denominator root always has nonzero residue. Put
+\(T_0=XD_5,\ \kappa=1/(42b_{19})\), and
+\(\tau=T_0(c)-\kappa e_{19}\), the genuine sixth pure.
+If \(\tau\) is wholly raw it lies in \(V\), giving
+\(T_0S/H=\nu(A+BZ)/G\) by pooling; \(h_{19}=0\) and
+clockwise \(U\) contributes zero. Scalar multiplication
+introduces no polynomial part by the paid zero moments.
+At most six effective \(h\)-poles can cancel in \(T_0\)
+and all others lie in \(R\), so \(m\le12\). In this raw
+case the ordinary living frame is Lobatto: the terminal
+is sole living unit and \(\kappa=1\), all other living
+clocks are \(T_0\)-roots, and an effective unit forbids
+a six-label rule by the endpoint square test.
+
+For nonraw \(\tau\), correct the actual numerical-zero
+indicator \(I_0\) on anchored raw axes, instead of
+assuming it is a genuine column. Choose the correction
+\(r_0\) with \(h\)-pool Cauchy row
+\[
+ R_0(Z)=\eta_0\,\frac{G(0)-G(Z)}{ZG(Z)} .
+\]
+This has simple poles only in \(R\): the numerator loses
+a factor \(Z\), and if \(0\in R\) the row is just
+\(-\eta_0/Z\). Realize the residues on the raw \(h\)-reads.
+The expansion \(-\eta_0/Z+O(Z^{-7})\) cancels the four
+marked moments of \(I_0\). If \(\sigma\) reads anchored
+raws, its restriction at the pole is independent of
+the raw \(h\)-read by \(\sigma w=0,\gamma_{\rm pole}\ne0\);
+correct its read along the local raw \(h\)-kernel without
+changing the residue data. Thus \(I_0+r_0\) is actual
+\(E_6\), with anchor one and ordinary moments \(b_0\delta_{j0}\)
+through five, where \(b_0=\sum_{c_i=0}b_i\).
+Its model is \(M_0=(1-42b_0)L_6+b_0(X-1)L'_6\) by
+integration by parts. In particular
+\(\xi=M_0(c)-I_0-r_0\) is a true sixth pure.
+
+The physical living trace of \(F_6\) has rank one because
+its raw kernel is \(V\). Take \(\lambda\) with
+\(\xi-\lambda\tau\in V\), set \(P=M_0-\lambda T_0\), and
+write this pure as \(u+(A+BC)w\), \(u\in U\).
+Then \(P(0)=1,\ P(1)=-\lambda\kappa\), and \(P\) vanishes
+at every proper living label (and at unit if there is an
+earlier living unit). Pooling the actual relation gives
+\[
+                  P(Z)\frac{S(Z)}{H(Z)}
+       =\frac{\eta_0G(0)+\nu Z(A+BZ)}{ZG(Z)} .
+\]
+At most six effective poles can cancel on the left and
+at most seven remain on the right. This yields \(m\le13\).
+Equality forces \(\eta_0G(0)\ne0\), a degree-six \(P\), and
+\(H=ZGP/\operatorname{lc}(P)\) with thirteen distinct roots.
+
+In particular \(R\) meets neither numerical zero nor any
+proper living label. The original physical 15/16 inlet
+has at least one living member; if the other were raw
+it would have nonzero \(h\), contrary to this disjointness
+at the nonunit pole. Thus both live. The seven effective
+labels outside \(R\) need seven distinct nonanchored
+\(h\)-labels; eight nonanchored sites cannot supply them
+because terminal has \(h_{19}=0\) and 15/16 coincide.
+So \(g=10\). A zero pole would give a triple coincidence
+with literal origin and again too few labels. The pole
+is proper, \(\sigma\) is supported on its two physical
+15/16 living sites, and there is no further nonterminal
+nonanchored coincidence. In particular \(\eta_0=h_1\ne0\).
+A coincidence with the \(h\)-silent terminal at unit
+is not excluded by this count.
+
+**Limitation.** Multiplying the displayed identity by
+\(Z\) gives a genuine grade-seven pure lift, by matching
+the \(h\)-pools of \(XP(c)\) with those of a quadratic
+multiple of \(w\) and removing the terminal read.
+But its model remainder is
+\(XP-(P(1)/\kappa)T_0=XM_0+\lambda X(1-X)D_5\), with
+zero anchor and five zero ordinary moments. This is an
+allowed seventh-grade alias, not a zero polynomial.
+Already \(Ae_{19}=0\) despite the nonzero primitive of
+its sixth scalar model. The bound therefore does not
+exclude the remaining thirteen-pool inventory.

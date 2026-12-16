@@ -68,13 +68,13 @@ theorem rowEnd_mono : Monotone (rowEnd T Y) := fun _ _ le =>
 /-- All three entry edges and plateau charges are tight when their
 combined allowance is exhausted. The first-deficient allocation
 has ingress caps p,p,p+1. -/
-private theorem three_tight {p g z t m n r a b a' c a'' d u v w : ℕ}
-    (base : r+2*g ≤ z) (near : m ≤ n) (last : n+(z+4*g+1) ≤ d+(m+2))
+private theorem three_tight {p g z t r a b a' c a'' d u v w : ℕ}
+    (base : r+2*g ≤ z) (last : z+4*g ≤ d+1)
     (before : p+1 = g) (square : t+2*g = z+1)
     (left : a ≤ r+1) (lc : b ≤ a+2*u) (lu : u ≤ p)
     (mid : a' ≤ b+1) (mc : c ≤ a'+2*v) (mv : v < g)
     (right : a'' ≤ c+1) (rc : d ≤ a''+2*w) (rw : w ≤ g) :
-    n = m ∧ a = t ∧ b = z-1 ∧ u = p ∧ a' = z ∧ c = z+2*g-2 ∧ v = p ∧
+    a = t ∧ b = z-1 ∧ u = p ∧ a' = z ∧ c = z+2*g-2 ∧ v = p ∧
     a'' = z+2*g-1 ∧ d = z+4*g-1 ∧ w = g := by
   omega
 
@@ -186,6 +186,63 @@ theorem weak_two_slack {i : ℕ} (hi : i < 2*g) (near : 2*g*g + 5*g ≤ n) :
   obtain ⟨_,_,entry,split,_,_,_⟩ := h.weak_block present
   exact ⟨present, by omega⟩
 
+/-- A first-deficient ingress and a fully paid terminal rank fix
+the preceding and central cuts. Only slack through that terminal
+cut is used here; no lower bound on the total bank width is needed. -/
+theorem first_deficient_cuts_of_terminal_rank (large : 2 ≤ g)
+    (endRank : g*g+4*g ≤ rowKappa T C 0 (rowEnd T Y (g+1))+1)
+    (short : rowIngress T 0 (rowEnd T Y (g-1)+1) (rowEnd T Y g) < g) :
+    let a := rowEnd T Y (g-2)+1
+    let b := rowEnd T Y (g-1)
+    let c := rowEnd T Y g
+    let d := rowEnd T Y (g+1)
+    let κ := rowKappa T C 0
+    let u := rowIngress T 0
+    a≤b ∧ c+1≤d ∧ rowLevel T Y 0 a=g-1 ∧ rowLevel T Y 0 (c+1)=rowLevel T Y 0 d ∧
+    κ a = (g-1)*(g-1) ∧ κ b = g*g-1 ∧ u a b = g-1 ∧ rowGraph T 0 b ≤ C ∧
+    κ (b+1) = g*g ∧ κ c = g*g+2*g-2 ∧ u (b+1) c = g-1 ∧
+    κ (c+1) = g*g+2*g-1 ∧ κ d = g*g+4*g-1 ∧ u (c+1) d = g ∧
+    finrank K (rowGraph T 0 d) ≤ κ d+1 := by
+  have sub₁ : g-1+1 = g := by omega
+  have sub₂ : g-2+1 = g-1 := by omega
+  obtain ⟨early,late,square⟩ := edgeCosts large
+  have base := (h.weak_envelope (by omega : g-2 ≤ 2*g+1)).1
+  have prefixPaid {i : ℕ} (hi : i≤g+1) :
+      weakBudget g i ≤ rowKappa T C 0 (rowEnd T Y i)+2 := by
+    have pay := h.weak_budget hi (by omega : g+1≤2*g+1)
+    dsimp only at pay
+    rw [late] at pay
+    omega
+  have present {i : ℕ} (hi : i≤g) : rowEnd T Y i < rowEnd T Y (i+1) := by
+    obtain same|lt := (rowEnd_mono (T := T) (Y := Y) (Nat.le_succ i)).eq_or_lt
+    · have hi' : i+1≤g+1 := Nat.succ_le_succ hi
+      have lo := prefixPaid hi'
+      have up := (h.weak_envelope (by omega : i≤2*g+1)).1
+      have step := weakBudget_step (by omega : i≤2*g)
+      rw [← same,step] at lo
+      have cost : 1≤min (i+1) (2*g-i) := by omega
+      omega
+    · exact lt
+  have left := h.weak_block (present (Nat.sub_le g 2))
+  have middle := h.weak_block (present (Nat.sub_le g 1))
+  have right := h.weak_block (present (le_refl g))
+  rw [sub₂] at left
+  rw [sub₁] at middle
+  obtain ⟨level₀,_,entry₀,split₀,bound₀,_,full₀⟩ := left
+  obtain ⟨_,_,entry₁,split₁,_,_,_⟩ := middle
+  obtain ⟨fst₂,lst₂,entry₂,split₂,bound₂,read₂,_⟩ := right
+  rw [min_eq_left (by omega : g-1≤2*g-(g-2))] at bound₀
+  rw [show min (g+1) (2*g-g)=g by omega] at bound₂
+  obtain ⟨a,b,u,m,c,v,s,d,w⟩ := three_tight
+    ((Nat.add_le_add_right base _).trans_eq early) endRank sub₁ square
+    entry₀ split₀ bound₀ entry₁ split₁ short entry₂ split₂ bound₂
+  have ab := present (Nat.sub_le g 2)
+  rw [sub₂] at ab
+  rw [w] at read₂
+  refine ⟨ab,present le_rfl,level₀,fst₂.trans lst₂.symm,a,b,u,full₀ u,m,c,v,s,d,w,?_⟩
+  clear * - read₂
+  omega
+
 /-- A deficit in the first central ingress spends both missing charges.
 This identifies the preceding, first central and second central intervals
 without assuming either error detection or a physical block placement. -/
@@ -202,33 +259,16 @@ theorem first_deficient (large : 2 ≤ g) (near : 2*g*g+5*g ≤ n)
     κ (b+1) = g*g ∧ κ c = g*g+2*g-2 ∧ u (b+1) c = g-1 ∧
     κ (c+1) = g*g+2*g-1 ∧ κ d = g*g+4*g-1 ∧ u (c+1) d = g ∧
     finrank K (rowGraph T 0 d) ≤ κ d+1 := by
-  have sub₁ : g-1+1 = g := by omega
-  have sub₂ : g-2+1 = g-1 := by omega
-  have base := (h.weak_envelope (by omega : g-2 ≤ 2*g+1)).1
+  obtain ⟨_,late,_⟩ := edgeCosts large
   have last := (h.weak_envelope (by omega : g+1 ≤ 2*g+1)).2
-  have min₀ : min (g-1) (2*g-(g-2)) = g-1 := min_eq_left (by omega)
-  have min₂ : min (g+1) (2*g-g) = g := by omega
-  have upper : g < 2*g := by omega
-  have left := h.weak_block (h.weak_two_slack ((Nat.sub_le g 2).trans_lt upper) near).1
-  have middle := h.weak_block (h.weak_two_slack ((Nat.sub_le g 1).trans_lt upper) near).1
-  have right := h.weak_block (h.weak_two_slack upper near).1
-  rw [sub₂] at left
-  rw [sub₁] at middle
-  obtain ⟨_,_,entry₀,split₀,bound₀,_,full₀⟩ := left
-  obtain ⟨_,_,entry₁,split₁,_,_,_⟩ := middle
-  obtain ⟨_,_,entry₂,split₂,bound₂,read₂,_⟩ := right
-  obtain ⟨early,late,square⟩ := edgeCosts large
   have total : 2*g*(g+2)+1+(g+1) = 2*g*g+5*g+2 := by ring
   rw [late, Nat.add_assoc _ (2*g*(g+2)+1), total] at last
-  rw [min₀] at bound₀
-  rw [min₂] at bound₂
-  obtain ⟨width,a,b,u,m,c,v,s,d,w⟩ := three_tight
-    ((Nat.add_le_add_right base _).trans_eq early) near last sub₁ square
-    entry₀ split₀ bound₀ entry₁ split₁ short entry₂ split₂ bound₂
-  rw [w] at read₂
-  refine ⟨width,a,b,u,full₀ u,m,c,v,s,d,w,?_⟩
-  clear * - read₂
-  omega
+  have paid : g*g+4*g ≤ rowKappa T C 0 (rowEnd T Y (g+1))+1 := by omega
+  have cuts := h.first_deficient_cuts_of_terminal_rank large paid short
+  have atEnd := cuts.2.2.2.2.2.2.2.2.2.2.2.2.1
+  change rowKappa T C 0 (rowEnd T Y (g+1))=g*g+4*g-1 at atEnd
+  have width : n=2*g*g+5*g := by omega
+  exact ⟨width,cuts.2.2.2.2⟩
 
 end AnchoredRows
 

@@ -96,14 +96,10 @@ theorem anchored_level_le_visible_errors
   rw [read] at lr
   omega
 
-/-- Exact physical counts on the preceding plateau in the actual
-first-deficient allocation. In both cases with equal error
-dimensions, the interval has the full length 2(g−1). The differing
-case is necessarily the one-extra-row shortening case. -/
-theorem ResidualBand.first_deficient_preceding_error_dimensions_of_two
+private theorem ResidualBand.first_deficient_preceding_error_dimensions_of_terminal_rank
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0)
     (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 2≤g) (near : 2*g*g+5*g≤d+1) :
+    (large : 2≤g) :
     let T := P.bandTransport.vecMulLinear
     let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let Y := C ⊓ annih P.W
@@ -113,26 +109,19 @@ theorem ResidualBand.first_deficient_preceding_error_dimensions_of_two
     let u := finrank K (prefixErrors P.W a)
     let v := finrank K (prefixErrors P.W b)
     rowIngress T 0 (e (g-1)+1) (e g) < g →
+    g*g+4*g≤rowKappa T C 0 (e (g+1))+1 →
     g-1≤u ∧ u≤v ∧ v≤g ∧
       a-1=(g-1)*(g-1)+u ∧ b-1=g*g-1+v ∧
       b = a+2*(g-1)+(v-u) := by
   classical
-  intro T C Y e a b u v short
+  intro T C Y e a b u v short endRank
   let h := P.anchored_rows (e := 0) tri origin top
-  obtain ⟨_,qa,qb,_,cover,_,_,_,_,_,_,_⟩ := h.first_deficient (by omega : 2≤g) near short
+  obtain ⟨ab,_,level,_,qa,qb,_,cover,_,_,_,_,_,_,_⟩ :=
+    h.first_deficient_cuts_of_terminal_rank large endRank short
   change rowKappa T C 0 a=(g-1)*(g-1) at qa
   change rowKappa T C 0 b=g*g-1 at qb
   change rowGraph T 0 b≤C at cover
-  have present : e (g-2) < e ((g-2)+1) := (h.weak_two_slack (by omega : g-2<2*g) near).1
-  have ab : a≤b := by
-    change e (g-2)+1≤e (g-1)
-    rw [← show g-2+1=g-1 by omega]
-    exact present
   have ofA : rowGraph T 0 a≤C := (rowGraph_mono ab).trans cover
-  have ⟨la,_,_,_,_,_,_⟩ := h.weak_block present
-  have level : rowLevel T Y 0 a=g-1 := by
-    change rowLevel T Y 0 a=g-2+1 at la
-    omega
   have extOrigin (w) (hw : w∈P.W) (i : Fin (d+1)) (hi : i.val=0) : w i=0 := by
     rw [show i=0 from Fin.ext hi]
     exact origin w hw
@@ -156,6 +145,61 @@ theorem ResidualBand.first_deficient_preceding_error_dimensions_of_two
   refine ⟨u0,uv,vg,aw.symm,bw.symm,?_⟩
   have gg : 0<g*g := Nat.mul_pos (by omega) (by omega)
   omega
+
+/-- The unchanged terminal cut already pays the preceding physical
+error dimensions; no bound on the size of the remaining bank is needed. -/
+theorem ResidualBand.first_deficient_preceding_error_dimensions_at_terminal_cut
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    let a := e (g-2)+1
+    let b := e (g-1)
+    let u := finrank K (prefixErrors P.W a)
+    let v := finrank K (prefixErrors P.W b)
+    rowIngress T 0 (e (g-1)+1) (e g) < g → e (g+1)=g*g+5*g →
+    g-1≤u ∧ u≤v ∧ v≤g ∧
+      a-1=(g-1)*(g-1)+u ∧ b-1=g*g-1+v ∧
+      b = a+2*(g-1)+(v-u) := by
+  intro T C Y e a b u v short cut
+  let h := P.anchored_rows (e := 0) tri origin top
+  have here : e (g+1)+0≤d+1 := by
+    simpa only [Nat.add_zero] using (rowEnd_le (T := T) (Y := Y) (g+1))
+  have paid := h.paid (e (g+1)) here
+  change e (g+1)+0≤rowKappa T C 0 (e (g+1))+(g+1) at paid
+  have endRank : g*g+4*g≤rowKappa T C 0 (e (g+1))+1 := by omega
+  exact P.first_deficient_preceding_error_dimensions_of_terminal_rank
+    origin top tri large short endRank
+
+/-- Exact physical counts on the preceding plateau in the actual
+first-deficient allocation. In both cases with equal error
+dimensions, the interval has the full length 2(g−1). The differing
+case is necessarily the one-extra-row shortening case. -/
+theorem ResidualBand.first_deficient_preceding_error_dimensions_of_two
+    (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0)
+    (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) :
+    let T := P.bandTransport.vecMulLinear
+    let C := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C ⊓ annih P.W
+    let e := rowEnd T Y
+    let a := e (g-2)+1
+    let b := e (g-1)
+    let u := finrank K (prefixErrors P.W a)
+    let v := finrank K (prefixErrors P.W b)
+    rowIngress T 0 (e (g-1)+1) (e g) < g →
+    g-1≤u ∧ u≤v ∧ v≤g ∧
+      a-1=(g-1)*(g-1)+u ∧ b-1=g*g-1+v ∧
+      b = a+2*(g-1)+(v-u) := by
+  intro T C Y e a b u v short
+  let h := P.anchored_rows (e := 0) tri origin top
+  obtain ⟨_,_,_,_,_,_,_,_,_,endPaid,_,_⟩ := h.first_deficient large near short
+  change rowKappa T C 0 (e (g+1))=g*g+4*g-1 at endPaid
+  have paid : g*g+4*g≤rowKappa T C 0 (e (g+1))+1 := by omega
+  exact P.first_deficient_preceding_error_dimensions_of_terminal_rank origin top tri large short paid
 
 theorem ResidualBand.first_deficient_preceding_error_dimensions
     (P : ResidualBand K d g) (origin : ∀ w∈P.W, w 0=0)

@@ -150,6 +150,170 @@ private theorem regular_supported_preceding_block_zero
   · exact congrArg (fun T : Matrix A β (RatFunc K) => T k j) hz
   · exact congrArg (fun T : Matrix J β (RatFunc K) => T k j) vz
 
+/-- The same no-deletion regular collapse, assuming the actual
+unchanged terminal cut and the paid signed-degree factor. No
+lower bound on the total bank width enters the block proof. -/
+theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses_at_terminal_cut
+    {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
+    {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g)
+    (paidGrade : ∀ k : ℤ, -(↑(2*g*g+5*g-2) : ℤ)≤k → k≤0 → (k:K)-2≠0)
+    (a b : ℕ) (ab : a≤b) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let h := g*g+3*g
+    let c := g*g+5*g
+    let hc : h≤c := by dsimp only [h,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    a=e (g-2)+1 →
+    b=e (g-1) →
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g → e (g+1)=c →
+    finrank K (prefixErrors P.W b)=g-1 →
+    ∀ (L : ((I → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+      (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    let τ := algebraMap K (RatFunc K)
+    (∀ i : PhysicalPrefix (d+1) h, ∀ j, (U (physicalPrefixInclusion hc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    IsUnit G →
+    (∀ j, (fun i => U i j)∈rationalPencilKernel T D 0) →
+    Q.map τ * U.map (parameterShift (1:K))*G=T.map τ*U →
+    (∀ (u : I → K) (j : β), ((τ ∘ u) ᵥ* U) j≠0 →
+      -(↑(2*g*g+5*g-2) : ℤ)≤(((τ ∘ u) ᵥ* U) j).intDegree) →
+    let V₂ := properQuadraticLeading x U
+    let V₁ := properQuadraticFirstJet x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    IsUnit G₀ →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ i j, ((V₁+(2:K) • V₂)*G₀+V₂*G₁) i j=x i.val*V₁ i j) →
+    ∃ bc : b≤c, U.submatrix (physicalPrefixInclusion bc) id=0 := by
+  classical
+  intro T₀ C₀ e h c hc I x ha hb short cut rankB L U G Q D T τ regHead regG
+    rationalUnit pen tr lower V₂ V₁ G₀ G₁ inj unit law jet
+  let flag := P.anchored_rows (e := 0) tri origin top
+  have cn : c≤d+1 := cut ▸ (rowEnd_le (T := T₀) (Y := C₀ ⊓ annih P.W) (g+1))
+  have inc : e (g+1)+0≤d+1 := by rw [Nat.add_zero,cut]; exact cn
+  have endPaid := flag.paid (e (g+1)) inc
+  change e (g+1)+0≤rowKappa T₀ C₀ 0 (e (g+1))+(g+1) at endPaid
+  have endRank : g*g+4*g≤rowKappa T₀ C₀ 0 (e (g+1))+1 := by
+    rw [Nat.add_zero,cut] at endPaid
+    rw [cut]
+    change g*g+5*g≤rowKappa T₀ C₀ 0 c+(g+1) at endPaid
+    omega
+  obtain ⟨_,pc,levelA,flat₂,qa,qb,ingress,_,_,_,_,entry₂,_,paid₂,_⟩ :=
+    flag.first_deficient_cuts_of_terminal_rank large endRank short
+  have hcut : e g+1=h := by
+    have count := (P.weak_plateau_detection tri origin top (Nat.succ_pos _) pc
+      (rowEnd_le _) flat₂ paid₂.ge le_rfl (pc.trans (rowEnd_le _))).2.1
+    change rowKappa T₀ C₀ 0 (e g+1)+g+1=e g+1 at count
+    change rowKappa T₀ C₀ 0 (e g+1)=g*g+2*g-1 at entry₂
+    rw [entry₂] at count
+    have pos : 0<g*g := Nat.mul_pos (by omega) (by omega)
+    dsimp only [h]
+    omega
+  have bh : b≤h := by
+    rw [hb,← hcut]
+    exact (rowEnd_mono (T := T₀) (Y := C₀ ⊓ annih P.W) (Nat.sub_le g 1)).trans (Nat.le_succ _)
+  let bc := bh.trans hc
+  let B := PhysicalPrefix (d+1) b
+  let iB := physicalPrefixInclusion (n := d+1) bc
+  let UB := U.submatrix iB id
+  let LB := (Module.finBasis K ((B → K) ⧸ prefixErrors P.W b)).equivFun
+  have penCol : T.map τ*U=(RatFunc.X : RatFunc K) • (D.map τ*U) := by
+    simpa only [map_zero,add_zero] using (rationalPencil_columns_iff_matrix T D 0 U).mp pen
+  have step := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W bc LB L
+    U G penCol tr
+  have regUB (i : B) (j : β) : (UB i j).intDegree≤0 := regHead (physicalPrefixInclusion bh i) j
+  have guard (i : B) (k : ℤ) (nonpos : k≤0) (rowCap : ∀ j, UB i j=0 ∨ (UB i j).intDegree≤k)
+      (peak : ∃ j, UB i j≠0 ∧ (UB i j).intDegree=k)
+      (tiny : ∀ j, rationalGrowthBelow
+        (rationalRowShift G (UB i) j-RatFunc.C (P.x i.val)*UB i j) (k-1)) : False := by
+    obtain ⟨j,nz,deg⟩ := peak
+    let coeff : I → K := Pi.single (iB i) 1
+    have axis : τ ∘ coeff=(Pi.single (iB i) (1:RatFunc K) : I → RatFunc K) := by
+      funext k
+      change τ ((Pi.single (iB i) (1:K) : I → K) k)=(Pi.single (iB i) (1:RatFunc K) : I → RatFunc K) k
+      by_cases hit : k=iB i
+      · rw [hit,Pi.single_eq_same,Pi.single_eq_same,map_one]
+      · rw [Pi.single_eq_of_ne hit,Pi.single_eq_of_ne hit,map_zero]
+    have rowEq : (τ ∘ coeff) ᵥ* U=UB i := by
+      rw [axis,Matrix.single_one_vecMul]
+      rfl
+    have low := lower coeff j (by rwa [rowEq])
+    rw [rowEq,deg] at low
+    have guard := paidGrade k low nonpos
+    exact rational_clock_no_two_lower_grades _ _ _ G regG (P.x i.val) (UB i) k rowCap
+      ⟨j,nz,deg⟩ tiny guard inj unit law jet
+  have a0 : 0<a := by rw [ha]; exact Nat.succ_pos _
+  have last : b≤d+1 := hb ▸ rowEnd_le _
+  obtain ⟨lowRank,monoRank,_,_,_,size⟩ :=
+    P.first_deficient_preceding_error_dimensions_at_terminal_cut origin top tri large short cut
+  change g-1≤finrank K (prefixErrors P.W (e (g-2)+1)) at lowRank
+  change finrank K (prefixErrors P.W (e (g-2)+1))≤finrank K (prefixErrors P.W (e (g-1))) at monoRank
+  change e (g-1)=(e (g-2)+1)+2*(g-1)+
+    (finrank K (prefixErrors P.W (e (g-1)))-finrank K (prefixErrors P.W (e (g-2)+1))) at size
+  rw [← ha] at lowRank
+  rw [← ha,← hb,rankB] at monoRank
+  have rankA : finrank K (prefixErrors P.W a)=g-1 := le_antisymm monoRank lowRank
+  have equal := rankA.trans rankB.symm
+  rw [← ha,← hb,equal,Nat.sub_self,add_zero] at size
+  have ge : g-2+1=g-1 := by omega
+  have present : e (g-2)<e (g-2+1) := by
+    rw [ge,← hb]
+    change e (g-2)+1≤b
+    rwa [← ha]
+  obtain ⟨_,levelB,_,_,_,_,_⟩ := flag.weak_block present
+  change rowLevel T₀ (C₀ ⊓ annih P.W) 0 (e (g-2)+1)=g-1 at levelA
+  change rowLevel T₀ (C₀ ⊓ annih P.W) 0 (e (g-2+1))=g-2+1 at levelB
+  rw [← ha] at levelA
+  rw [ge,← hb] at levelB
+  have flat := levelA.trans levelB.symm
+  change rowKappa T₀ C₀ 0 (e (g-2)+1)=(g-1)*(g-1) at qa
+  change rowKappa T₀ C₀ 0 (e (g-1))=g*g-1 at qb
+  change rowIngress T₀ 0 (e (g-2)+1) (e (g-1))=g-1 at ingress
+  rw [← ha] at qa
+  rw [← hb] at qb
+  rw [← ha,← hb] at ingress
+  have sq : (g-1)*(g-1)+2*(g-1)+1=g*g := by
+    calc
+      _ = ((g-1)+1)*((g-1)+1) := by ring
+      _ = _ := by rw [Nat.sub_add_cancel (by omega : 1≤g)]
+  have dense : rowKappa T₀ C₀ 0 b=rowKappa T₀ C₀ 0 a+2*(g-1) := by
+    rw [qa,qb,← sq,Nat.add_sub_cancel]
+  let J := PhysicalInterval (d+1) a b
+  let B' : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
+  let y := fun i : J => P.x i.val
+  have topDim : finrank K (⊤ : Submodule K (J → K))=2*(g-1) := by
+    have card : Fintype.card J=b-a := physical_block_card ab last
+    rw [finrank_top,finrank_fintype_fun_eq_card,card,size,Nat.add_sub_cancel_left]
+  obtain ⟨_,img,kernel,dim,comm⟩ := AnchoredRows.full_block_in_carrier P.x T₀ P.primitiveMatrix
+    flag tri a0 ab last flat dense ingress.le ⊤ le_top le_top topDim
+  rw [Submodule.map_top] at img
+  rw [top_inf_eq] at kernel
+  have commute (v : J → K) : B'.vecMulLinear (y*v)=y*B'.vecMulLinear v :=
+    sub_eq_zero.mp (LinearMap.mem_ker.mp (comm (show v∈(⊤ : Submodule K (J → K)) from Submodule.mem_top)))
+  obtain ⟨full,dimBlock,commuteCol⟩ := full_block_columns B' y
+    ⟨kernel.trans img.symm,kernel ▸ dim,commute⟩
+  let R := physicalPrefixRestriction (K := K) (n := d+1) ab
+  let DB := prefixPrimitive P.primitiveMatrix P.W b
+  have dimDB : finrank K DB.ker=g-1 :=
+    (P.anchored_prefix_primitive_duality origin top tri (a0.trans_le ab) last).2.1.trans rankB
+  have low := physicalPrefix_block_kernel_finrank_le_supported P.primitiveMatrix tri P.W ab a0
+  have dimSupp : finrank K DB.ker≤finrank K (DB.ker ⊓ R.ker : Submodule K (B → K)) :=
+    dimDB ▸ (dimBlock ▸ low)
+  have eqSupp : DB.ker ⊓ R.ker=DB.ker := Submodule.eq_of_le_of_finrank_le inf_le_left dimSupp
+  have support : DB.ker≤R.ker := eqSupp ▸ inf_le_right
+  exact ⟨bc,regular_supported_preceding_block_zero P.primitiveMatrix tri P.x P.W ab a0
+    equal support UB G rationalUnit regG regUB guard full commuteCol step.1 step.2⟩
+
 /-- In the actual no-deletion allocation u=v=g−1, the original
 preceding prefix of the same regular terminal U is zero. Unlike the
 early-pivot case, there is no invisible line to subtract and no
@@ -198,57 +362,26 @@ theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses_of_two
     (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
     (∀ i j, ((V₁+(2:K) • V₂)*G₀+V₂*G₁) i j=x i.val*V₁ i j) →
     ∃ bc : b≤c, U.submatrix (physicalPrefixInclusion bc) id=0 := by
-  classical
-  intro T₀ C₀ e h c hc I x ha hb short rankA rankB L U G Q D T τ regHead regG
-    rationalUnit pen tr lower V₂ V₁ G₀ G₁ inj unit law jet
-  have bh : b≤h := by
-    have ehead := (P.first_deficient_block tri origin top (by omega : 2≤g) near short).2.1
-    change e g+1=h at ehead
-    rw [hb,← ehead]
-    exact (rowEnd_mono (T := T₀) (Y := C₀ ⊓ annih P.W) (Nat.sub_le g 1)).trans (Nat.le_succ _)
-  let bc := bh.trans hc
-  let B := PhysicalPrefix (d+1) b
-  let iB := physicalPrefixInclusion (n := d+1) bc
-  let UB := U.submatrix iB id
-  let LB := (Module.finBasis K ((B → K) ⧸ prefixErrors P.W b)).equivFun
-  have penCol : T.map τ*U=(RatFunc.X : RatFunc K) • (D.map τ*U) := by
-    simpa only [map_zero,add_zero] using (rationalPencil_columns_iff_matrix T D 0 U).mp pen
-  have step := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W bc LB L
-    U G penCol tr
-  have regUB (i : B) (j : β) : (UB i j).intDegree≤0 := regHead (physicalPrefixInclusion bh i) j
-  have nd : d+1=2*g*g+5*g :=
-    ((P.anchored_rows (e := 0) tri origin top).first_deficient (by omega : 2≤g) near short).1
+  intro T₀ C₀ e h c hc I x ha hb short _ rankB
+  let flag := P.anchored_rows (e := 0) tri origin top
+  obtain ⟨nd,_,_,_,_,_,_,_,_,endDim,endIngress,_⟩ := flag.first_deficient large near short
+  have arrive : e g < e (g+1) := (flag.weak_two_slack (by omega : g<2*g) near).1
+  obtain ⟨headLevel,terminalLevel,_,_,_,_,_⟩ := flag.weak_block arrive
+  have cn : e (g+1)≤d+1 := rowEnd_le _
+  have count := (P.weak_plateau_detection tri origin top (Nat.succ_pos _) arrive cn
+    (headLevel.trans terminalLevel.symm) endIngress.ge arrive cn).2.1
+  change rowKappa T₀ C₀ 0 (e (g+1))+g+1=e (g+1) at count
+  change rowKappa T₀ C₀ 0 (e (g+1))=g*g+4*g-1 at endDim
+  have cut : e (g+1)=c := by dsimp only [c]; omega
   have posD : 0<d := by
     have prod : 0<g*g := Nat.mul_pos (by omega) (by omega)
     omega
   have pred : 2*g*g+5*g-2=d-1 := by omega
-  have guard (i : B) (k : ℤ) (nonpos : k≤0) (rowCap : ∀ j, UB i j=0 ∨ (UB i j).intDegree≤k)
-      (peak : ∃ j, UB i j≠0 ∧ (UB i j).intDegree=k)
-      (tiny : ∀ j, rationalGrowthBelow
-        (rationalRowShift G (UB i) j-RatFunc.C (P.x i.val)*UB i j) (k-1)) : False := by
-    obtain ⟨j,nz,deg⟩ := peak
-    let coeff : I → K := Pi.single (iB i) 1
-    have axis : τ ∘ coeff=(Pi.single (iB i) (1:RatFunc K) : I → RatFunc K) := by
-      funext k
-      change τ ((Pi.single (iB i) (1:K) : I → K) k)=(Pi.single (iB i) (1:RatFunc K) : I → RatFunc K) k
-      by_cases hit : k=iB i
-      · rw [hit,Pi.single_eq_same,Pi.single_eq_same,map_one]
-      · rw [Pi.single_eq_of_ne hit,Pi.single_eq_of_ne hit,map_zero]
-    have rowEq : (τ ∘ coeff) ᵥ* U=UB i := by
-      rw [axis,Matrix.single_one_vecMul]
-      rfl
-    have low := lower coeff j (by rwa [rowEq])
-    rw [rowEq,deg,pred] at low
-    have guard := degree_two_guard posD units endUnit low nonpos
-    exact rational_clock_no_two_lower_grades _ _ _ G regG (P.x i.val) (UB i) k rowCap
-      ⟨j,nz,deg⟩ tiny guard inj unit law jet
-  have a0 : 0<a := by rw [ha]; exact Nat.succ_pos _
-  have support := P.first_deficient_preceding_supported_kernel_without_deletion_of_two origin top tri large near a b ab
-    ha hb short rankA rankB
-  obtain ⟨full,_,comm⟩ := P.first_deficient_preceding_full_of_equal_errors_of_two origin top tri large near a b
-    ha hb short (rankA.trans rankB.symm)
-  exact ⟨bc,regular_supported_preceding_block_zero P.primitiveMatrix tri P.x P.W ab a0
-    (rankA.trans rankB.symm) support UB G rationalUnit regG regUB guard full comm step.1 step.2⟩
+  have grade (k : ℤ) (low : -(↑(2*g*g+5*g-2) : ℤ)≤k) (nonpos : k≤0) : (k:K)-2≠0 := by
+    rw [pred] at low
+    exact degree_two_guard posD units endUnit low nonpos
+  exact P.first_deficient_no_deletion_regular_block_collapses_at_terminal_cut origin top tri
+    large grade a b ab ha hb short cut rankB
 
 theorem ResidualBand.first_deficient_no_deletion_regular_block_collapses
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]

@@ -1994,6 +1994,163 @@ Run the shared companion
 The other three role modes and the historical zero-response
 replay remain unchanged.
 
+### Sole mask at \(b\) with actual third clock \(1\)
+
+Keep the same regular real order-ten affine physical fixed-head
+chart, with distinct old labels \(1,a,b=2a-1\), nonzero old
+defects and \(\gamma\), and \(a\ne5/3\). The sole mask is at
+\(T=b\), the first two live clocks \(y,z\) and the penultimate
+\(w\) are non-old, and the actual third live clock is \(1\).
+This role is impossible. There is no condition on the second
+strict tap or on the vanishing of \(V_z\). The other third
+placement \(a\) and unrestricted width remain separate.
+
+#### Normalize the same two projections
+
+Use the same rank-one quartic and paid third-row quintic after
+the shared singular-\(\mathsf H_T\) and \(D_*=0\) cuts. Only
+their polynomial scales in the old parameter change. Put
+\(e=E_b\), \(c_s=3S_2D\), and use
+\[
+ C_* = eC_n,\qquad
+ \rho_* = e c_s\rho
+    =\frac{C_n K_n[Y,b]-2H_0Q_T}{-S_2}
+    =\frac{3D(J-I)K_n-eC_n}{Y-b}.
+\]
+Here \(K_n(b)=-S_2e\). These are exact polynomial quotients,
+since \(((J-I)K_n)(b)=-eG_b/3\) and \(C_n(b)=-DG_b\).
+Use \(C_*,\rho_*\) in the moment row and scales \(2Dc_se\)
+and \(2Dc_s^2e\) in the two reduced paid coordinates,
+respectively. The second scale follows by cancelling one
+explicit \(e\) in the \(2D(c_s e)^2\)-scaled numerator.
+Thus the same paid comparison is computed with no new chart
+denominator. The quintic coefficients still divide exactly
+by \((a-1)^2D^2S_2^2\). The old degrees are at most \(20\)
+in the quartic and \(23\) per monomial terminal model in the
+quintic, hence \(25\) after inserting the quadratic-in-\(a\)
+model \(R_b\). The padded \((4,5)\) projection has degree at
+most \(200\), with separated degree-\(200\) coefficient.
+
+#### An exact \(E_b^8\) factor
+
+There is a structural factor beyond recentering at an old
+clock. In the formal polynomial coefficients let
+\(\mathfrak I=(e,\rho_*)\). The scaled \(L_j\) all lie in
+\(\mathfrak I\), so \(F\in\mathfrak I^2\). The scaled
+\(M_z,N_z,U,S,G\) and \(E_*\) also lie in \(\mathfrak I\).
+The two reduced paid numerators therefore lie in
+\(\mathfrak I\): after the explicit \(e\)-cancellation in the
+second, the coefficients of these terms are the original
+\(C_n,2H_0\) and \(k_n/e=-S_2\).
+The two scaled receipt entries also lie in \(\mathfrak I\).
+Modulo \(e\), the interpolation and primitive numerators of
+a model \(P\) reduce to \(-D P(b)Q_T\) and
+\(-D P(b)K_n/(Y-b)\). The same old identity
+\(c_s(J-I)K_n+C_nK_n=2H_0Q\) then gives
+\[
+                 B_n(P)\equiv D S_2P(b)\rho_* \pmod e .
+\]
+Set \(s_0=D H_0(a-1)^2S_2,\ p_n=4e p_X\). The common
+\(p_X\) normalization gives
+\(s_0p_n\equiv B_n(J(YK_n))\pmod e\), so
+\(s_0p_n\), \(s_0(4e-p_n)\), and \(B_n(R)\) all lie in
+\(\mathfrak I\). This proves the same for both scaled
+receipt entries, for either actual old third. Hence
+\(P_5\in\mathfrak I^2\) locally at every factor of \(e\),
+also after its guarded coefficient deflation.
+
+Over the fraction field of the formal moments and terminal
+model coefficients, localize the old-parameter polynomial
+ring at any prime factor of \(e\). The leading coefficient
+of \(\rho_*\) is \(D K_{n,2}\), a unit there. The leading
+coefficient of \(F\) is also a unit: modulo \(e\) it is the
+leading coefficient of \(\rho_*^2 F_0\), where
+\[
+ F_0=(d_2q_0-d_1q_1)(d_2q_2-d_1q_3)
+       -(d_2q_1-d_1q_2)^2.
+\]
+For the formal witness with \(m_5=1\) and the other moments
+zero, \(q_0=q_1=0,\ q_2=1,\ d_1=1/4\), so \(F_0=-1/16\).
+This proves the unit claim in the formal coefficient field,
+not an assumption on any specialized sealed moments.
+Since \(F\in\mathfrak I^2\), division by the unit-leading
+quadratic gives \(F=u\rho_*^2+e\rho_*A_1+e^2 A_0\) with
+\(u\) a unit and \(A_0,A_1\) affine.
+
+In the quartic quotient set \(\eta=\rho_*/e\). The lattice
+with basis \(1,Y,\eta,Y\eta\) is preserved by multiplication
+by \(Y\) and by \(\eta\): \(Y^2\) is a linear combination of
+\(1,Y,e\eta\) over the local ring, and
+\(\eta^2=-u^{-1}(A_1\eta+A_0)\) is in the lattice. These
+relations also control \(Y^2\eta\) and \(Y\eta^2\).
+Multiplication by \(P_5\) maps this rank-four lattice into
+\(e^2\) times itself. Its determinant is the padded resultant
+up to a unit, and is divisible by \(e^8\). This holds at
+each prime of the squarefree \(e\), so the \(E_b^8\) division
+is exact before enclosing the head. No assumption of distinct
+roots of \(\rho_*\) or a specialized head unit is made. The
+factor \(e\) is a true old-family guard, not a restored
+\(C\)-fibre.
+
+#### Recenter and lift the real cover
+
+Use the following exact Sylvester valuation bounds in the
+formal coefficients. For the first three rows recenter at
+\(-C_{n,0}/C_{n,1}\), and in the last two at the indicated
+old clock. As above the transformed rows are multiplied by
+\(q^4,q^5\), and subtract \(20h\) from the minimum transversal
+valuation.
+
+| Factor | \(h\) | Old center when \(q=1\) | Quartic valuations | Quintic valuations | Resultant valuation at least |
+| --- | ---: | --- | --- | --- | ---: |
+| \(a-1\) | 3 | | \(6,6,6,9,12\) | \(9,9,9,9,12,15\) | 18 |
+| \(a-2\) | 2 | | \(6,5,4,6,8\) | \(7,6,6,6,8,10\) | 14 |
+| \(a-3\) | 1 | | \(4,3,2,3,4\) | \(5,4,3,3,4,5\) | 10 |
+| \(G_1=4a^2-7a+1\) | 1 | \(1\) | \(2,2,2,3,4\) | \(2,2,2,3,4,5\) | 4 |
+| \(G_a=a^5-14a^4+60a^3-90a^2+45a-6\) | 1 | \(a\) | \(2,2,2,3,4\) | \(1,1,2,3,4,5\) | 2 |
+
+Together with the \(E_b^8\) factor these leave degree \(116\).
+The exact zeros of \(G_1,G_a\) are restored as the
+\(C(1)=0,C(a)=0\) fibres, respectively. The identity
+\(f+CK=\gamma Q\) and the divided difference for \(\rho\)
+again give \(C(\ell)=f(\ell)=\rho(\ell)=0\) at the
+specialized nonterminal old clock \(\ell\). Thus \(F\) is
+divided by \((y-\ell)^2\) **only** on that exact fibre.
+Ordinary projected boxes always lift the full quartic.
+
+The same deep sealed-head contraction and bidirectional
+exact-factor quotient enclosures give the complete real
+cover. The exact remainder of the reduced projection modulo
+\(E_b\) has degree at most two. Evaluate its directed
+enclosure separately on the three real \(E_b\)-root boxes;
+the cubic has one root each in \((1/2,1),(3/2,2),(3,4)\)
+by its opposite endpoint signs. The three separated
+remainder values certify the coprime quotient and exact
+multiplicity eight at each forbidden root. The ordinary
+projected rational boxes are checked disjoint from those
+three boxes, rather than discarding any near overlap.
+The remainder separates by more than \(2^{-6}\) on each
+of the three forbidden root boxes, and the complete ordinary
+cover is disjoint from them by more than \(2^{-10}\). The
+other removed factors are also coprime to \(E_b\).
+
+There are 49 ordinary old-parameter boxes and the two
+\(C(1)=0\) and five \(C(a)=0\) boxes. No ordinary box overlaps
+either restored \(C\)-factor enclosure. They give 193 first-clock
+boxes altogether, including four and ten in the two restored
+families. The paid quintic separates on 142 by more than
+\(2^{-17}\). Of the remaining 51, the support graph constructs
+46 necessary second clocks and the affine first-model/third
+comparison constructs five; each uses a separated divisor.
+Every one fails at least one actual early cardinal row or
+paid third comparison by more than \(2^{-4}\). No pole,
+projected degree, or lifted graph box remains unresolved.
+
+Run the shared companion
+\(\texttt{sdirk16-affine-mask-side-role-replay.py --terminal-b-third-one}\).
+This adds one role, with no change to the four previous modes,
+their sealed provider, or the historical zero-response replay.
+
 ## Affine sole terminal mask with zero third old defect
 
 **Result.** Retain the real ordinary order-ten fixed-head causal physical

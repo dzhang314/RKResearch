@@ -12,8 +12,8 @@ def symbolic(i_old,t_old=1):
     S2=a*a-4*a+2
     H=(a-3)*(a-2)**2*(a-1)**3
     E=4*a**3-24*a*a+39*a-17
-    t=a if t_old else R.one
     b=2*a-1
+    t=(R.one,a,b)[t_old]
     Fs=(a-1)**2*S2*E
     xs=2*D
     cs=3*S2*D
@@ -33,17 +33,28 @@ def symbolic(i_old,t_old=1):
     assert cn.evaluate(Y,b)==-D*(2*a**3-14*a*a+23*a-9)
     assert cn.evaluate(Y,a)==(2-a)*(a**5-14*a**4+60*a**3-90*a*a+45*a-6)
     kt=kn.evaluate(Y,t)
-    assert kt==(-D*S2 if t_old else D)
+    m=E if t_old==2 else R.one
+    assert kt==(D,-D*S2,-S2*E)[t_old]
+    reduced_kt=kt.exquo(m)
+    cnm=G(m)*cn
     kd=G(n1+n2*t)+G(n2)*Y
-    rho_n=(cn*kd-2*G(H)*QT).exquo(G(kt))
+    rho_n=(cn*kd-2*G(H)*QT).exquo(G(reduced_kt))
+    if t_old==2:
+        assert (Y-G(b))*rho_n==G(3*D)*mu(kn)-G(E)*cn
+        assert rho_n[2,]==D*n2
+        assert E.gcd(E.diff(a))==E.gcd((a-1)*D*S2*n2)==R.one
+        # F at e=0 is rho_n^2 times a moment scalar.  m5=1 and other
+        # moments zero gives ell_0=0 and ell_1=-1/4, hence scalar -1/16.
+        assert Q.get((3,),R.zero)==1
+        assert ((Y-G(b))*mu(Q)).get((5,),R.zero)==QQ(1,4)
     d0,d1,d2=Del(QT),Del(Q),Del(Y*Q)
     Dp=G(d2)-G(d1)*Y
-    Ep=cn*G(d0)+rho_n*G(d1)
+    Ep=cnm*G(d0)+rho_n*G(d1)
     A=[M(Y**j*QT)for j in range(3)]
     q=[M(Y**j*Q)for j in range(4)]
     B=[G(q[j+1])-G(q[j])*Y for j in range(3)]
-    aa=[cn*G(A[j])+rho_n*G(q[j])for j in range(3)]
-    L=[cn*(Dp*G(A[j])-G(d0)*B[j])+rho_n*G(d2*q[j]-d1*q[j+1]) for j in range(3)]
+    aa=[cnm*G(A[j])+rho_n*G(q[j])for j in range(3)]
+    L=[cnm*(Dp*G(A[j])-G(d0)*B[j])+rho_n*G(d2*q[j]-d1*q[j+1]) for j in range(3)]
     assert L==[Dp*aa[j]-Ep*B[j]for j in range(3)]
     assert all(f.degree()<=2 for f in L)
     F=L[0]*L[2]-L[1]*L[1]
@@ -51,18 +62,22 @@ def symbolic(i_old,t_old=1):
     alpha=G(A[0])*B[1]-G(A[1])*B[0]
     beta=G(A[2])*B[0]-G(A[1])*B[1]+Y*alpha
     U=aa[0]*B[1]-aa[1]*B[0]
-    Wq=cn*G(A[0]*A[2]-A[1]*A[1])+rho_n*(G(A[0]*q[2]+A[2]*q[0]-2*A[1]*q[1])-alpha)
+    Wq=cnm*G(A[0]*A[2]-A[1]*A[1])+rho_n*(G(A[0]*q[2]+A[2]*q[0]-2*A[1]*q[1])-alpha)
     assert Mz==Dp*U
     Rn=Dp*(U*kd+G(kt)*Wq)-G(kt)*Ep*beta
     W=Rn+G(n2)*(Nz-Y*Mz)
-    DD=2*G(H)*((G(QT[1,])+Y)*Mz+Nz)-G(n2)*(G(cn0)*Mz+G(cn1)*Nz)-G(cn1)*Rn-G(kt)*Ep*U
+    DD=2*G(H)*((G(QT[1,])+Y)*Mz+Nz)-G(n2)*(G(cn0)*Mz+G(cn1)*Nz)-G(cn1)*Rn-G(reduced_kt)*Ep*U
     assert W.degree()<=3 and DD.degree()<=2
     def oldmodel(r):
         F=G(S2*E*r.evaluate(Y,R.one))*Q.exquo(Y-1)
         F+=G(2*E*r.evaluate(Y,a))*Q.exquo(Y-G(a))
         F-=G(D*r.evaluate(Y,b))*Q.exquo(Y-G(b))
         U=(kn*F-2*G(D*Fs)*r).exquo(Q)
-        return U,cn*U-2*G(H)*F
+        B=cn*U-2*G(H)*F
+        if t_old==2:
+            # At E_b=0 the correction numerator is D S2 r(b) rho_n.
+            (B-G(D*S2*r.evaluate(Y,b))*rho_n).exquo(G(E))
+        return U,B
     p2=3*a-5
     pn=G(2*(a-2)*(a-1)*(2*a-3))-G(2*(a+1)*p2)*Y+G(p2)*Y*Y
     ux1=-3*(a-1)*(2*a*a-10*a+11)
@@ -104,7 +119,7 @@ def symbolic(i_old,t_old=1):
     Fs,sg=sat([F],4)
     Gs,sh=sat(ps,5)
     assert sg==[0,0,0,0,0,0,0] and sh==[2,0,0,0,2,2,int(i_old==2)]
-    fdeg,gdeg=(14,20+(i_old==2)) if t_old else (18,27-3*(i_old==2))
+    fdeg,gdeg=((18,27-3*(i_old==2)),(14,20+(i_old==2)),(20,23))[t_old]
     assert all(p.degree(a)==fdeg for p in Fs[0])
     assert all(p.degree(a)==gdeg for g in Gs for p in g)
     return Fs[0],Gs
@@ -140,6 +155,13 @@ def prove_saturation(F,G,i_old,t_old=1):
       (4*u*u-7*u+1,R.one,R.one,1,low,[1,1,2,3,4,5] if i_old==2 else unit,2 if i_old==2 else 4)]
     Gb=2*u**3-14*u*u+23*u-9
     if i_old==2:gs.append((Gb,2*a-1,R.one,1,low,unit,4))
+    if t_old==2:
+        Ga=u**5-14*u**4+60*u**3-90*u*u+45*u-6
+        gs=[gs[0],
+          (u-2,-cn0,cn1,2,[6,5,4,6,8],[7,6,6,6,8,10],14),
+          gs[2],gs[3],(Ga,a,R.one,1,low,[1,1,2,3,4,5],2)]
+        e=4*u**3-24*u*u+39*u-17
+        assert all(e.gcd(g)==A.one for g,*_ in gs)
     if not t_old:
         Ga=u**5-14*u**4+60*u**3-90*u*u+45*u-6
 
@@ -185,9 +207,17 @@ def audit(u,linked_data,i_old,t_old=1):
         return out
     F=list(map(enc,F))
 
-    rr=[list(j)for j in zip(u["R0"],u["R1"],u["R2"])] if t_old else [[v]for v in u["RT"](one)]
+
+    if t_old==2:
+        tb=[-one,2*one]
+        tbsq=mul(tb,tb)
+        rr=[add([r0],scale(tb,r1),scale(tbsq,r2))for r0,r1,r2 in zip(u["R0"],u["R1"],u["R2"])]
+    elif t_old==1:
+        rr=[list(j)for j in zip(u["R0"],u["R1"],u["R2"])]
+    else:
+        rr=[[v]for v in u["RT"](one)]
     P=[add(*(mul(r,enc(g[j]))for r,g in zip(rr,G)))for j in range(6)]
-    fdeg,pdeg=(14,22+(i_old==2)) if t_old else (18,27-3*(i_old==2))
+    fdeg,pdeg=((18,27-3*(i_old==2)),(14,22+(i_old==2)),(20,25))[t_old]
     assert list(map(len,F))==[fdeg+1]*5 and list(map(len,P))==[pdeg+1]*6
     ap=u["ap"]
     res=ap["polynomial_det"](ap["sylvester"](F,P))
@@ -195,25 +225,47 @@ def audit(u,linked_data,i_old,t_old=1):
 
     assert len(res)==1+5*fdeg+4*pdeg
     sep(res[-1])
+
     factors=[([one*c for c in p],n)for p,n in factors]
+    c_factors=factors[3:]
+    if t_old==2:
+        # P_5 maps the quartic lattice (1,Y,rho_n/E_b,Y rho_n/E_b)
+        # into E_b^2 times itself.  E_b^8 is not a restored C fibre.
+        eb=[-17*one,39*one,-24*one,4*one]
+        factors=factors+[(eb,8)]
     for cut,n in factors:
         for _ in range(n):
             forward=quo(res,cut)
-            if t_old:
+            if t_old==1:
                 res=forward
             else:
                 reverse=quo(res[::-1],cut[::-1])[::-1]
                 ends=[(max(x.lo,y.lo),min(x.hi,y.hi))for x,y in zip(forward,reverse)]
                 assert all(l<=r for l,r in ends)
                 res=[Ball(l,r)for l,r in ends]
-    assert len(res)==(111-2*(i_old==2) if t_old else 133-6*(i_old==2))
+    assert len(res)==(133-6*(i_old==2),111-2*(i_old==2),117)[t_old]
     sep(res[-1])
-    aa=cover(res,75 if t_old else 90)
-    cc=[cover(g,95)for g,_ in factors[3:]]
-    new_role=(t_old,i_old)==(0,2)
+    aa=cover(res,75 if t_old==1 else 90)
+    if t_old==2:
+        # Certify the gcd after exact deflation by evaluation of the
+        # degree-two remainder on the three separately covered E_b roots.
+        rem=res[:]
+        for j in range(len(rem)-1,2,-1):
+            c=rem[j]/eb[3]
+            for k in range(3):rem[j-3+k]-=c*eb[k]
+        e_boxes=[tighten(eb,r) or r for r in cover(eb,110)]
+        assert len(e_boxes)==3
+        for r in e_boxes:sep(peval([39*one,-48*one,12*one],r))
+        res_margins=[margin(sep(peval(rem[:3],r)))for r in e_boxes]
+        gap=min(max(r.lo-v.hi,v.lo-r.hi)for r in e_boxes for v in aa)
+        assert gap>0
+        print("Coprime E_b remainder on all 3 roots; strict dyadic lower exponents",
+              min(res_margins).bit_length()-Ball.bits-2, "and disjoint-box gap",gap.bit_length()-Ball.bits-2,flush=True)
+    cc=[cover(g,95)for g,_ in c_factors]
+    new_role=(t_old,i_old) in ((0,2),(2,0))
     if new_role:
-        assert list(map(len,cc))==[5,3]
-        print("Terminal 1 / third b old-parameter covers:",len(aa), *map(len,cc),flush=True)
+        assert list(map(len,cc))==([5,3] if not t_old else [2,5])
+        print("Old-parameter covers for terminal/third indices",t_old,i_old,":",len(aa), *map(len,cc),flush=True)
     else:
         count_old,special_count={(1,0):(61,[2]),(1,2):(60,[2,3]),(0,1):(61,[5,3])}[t_old,i_old]
         assert len(aa)==count_old and list(map(len,cc))==special_count
@@ -223,12 +275,12 @@ def audit(u,linked_data,i_old,t_old=1):
     graphs=[0,0]
     special_y=[0]*len(cc)
     def ff(v):return (v.lo+v.hi)/(2*Ball.unit)
-    special=[(box,q,k)for k,((q,_),row)in enumerate(zip(factors[3:],cc))for box in row]
+    special=[(box,q,k)for k,((q,_),row)in enumerate(zip(c_factors,cc))for box in row]
     for r0,proj,which in [(box,res,-1)for box in aa]+special:
         a=tighten(proj,r0)
         if a is None:a=r0
         if new_role:
-            c_values=[peval(g,a)for g,_ in factors[3:]]
+            c_values=[peval(g,a)for g,_ in c_factors]
             if which<0:
                 # An ordinary box always lifts the undivided quartic.
                 c_overlaps+=any(v.contains0() for v in c_values)
@@ -241,7 +293,10 @@ def audit(u,linked_data,i_old,t_old=1):
         T=old[t_old]
         QT=hull(old[:t_old]+old[t_old+1:])
         K,C,gamma,Q,model,_=linked_data(u,old)
-        k=sep(peval(K,T)) if t_old else one/2
+        if t_old==2:
+            k=sep(-(a*a-4*a+2)*(4*a**3-24*a*a+39*a-17)/(2*(a**3-7*a*a+10*a-2)))
+        else:
+            k=sep(peval(K,T)) if t_old else one/2
         q=[M([zero]*j+Q)for j in range(4)]
         A0=[M([zero]*j+QT)for j in range(3)]
         f=mu(K)
@@ -260,16 +315,16 @@ def audit(u,linked_data,i_old,t_old=1):
         L=[l[:3]for l in L]
         if which>=0:
             # At the reinserted C(i)=0 fibres all three L_j share y-i.
-            i_special=old[2*which if t_old else 1+which]
+            i_special=old[(1+which,2*which,which)[t_old]]
             L=[quo(l,[-i_special,one])for l in L]
         Fy=sub(mul(L[0],L[2]),mul(L[1],L[1]))
         loadp=[peval(p,a)for p in P]
         if not margin(Fy[-1]):
             bad.append(("F lead",ff(a),ff(Fy[-1])));continue
-        yb=cover(Fy,68 if t_old else 80)
+        yb=cover(Fy,68 if t_old==1 else 80)
         nums[0]+=len(yb)
         if which>=0:
-            assert len(yb)==2
+            if t_old!=2:assert len(yb)==2
             special_y[which]+=len(yb)
         JX=[zero,zero]+[v/(j+2)for j,v in enumerate(K)]
         Ux,Bx=model(JX);p=add([zero,one],Bx)
@@ -292,7 +347,7 @@ def audit(u,linked_data,i_old,t_old=1):
             ai= peval(Br,y)*(ff0-y*ff1)-Ri*peval(p,y)
             bi= peval(Br,y)*gg0-Ri*(one-peval(p,y))
             SX=p[2]*ai+(Ux[1]+peval(p,y))*bi
-            if margin(Ay) and (t_old or not margin(SX) or margin(Ay)>Ball.unit//(1<<80)):
+            if margin(Ay) and (t_old==1 or not margin(SX) or margin(Ay)>Ball.unit//(1<<80)):
                 z=T+peval(Dp,y)*peval(Phi,y)/Ay
                 nums[2]+=1
                 graphs[0]+=1
@@ -318,11 +373,18 @@ def audit(u,linked_data,i_old,t_old=1):
                 graph_margins.append(mg)
                 continue
             bad.append(("unseparated",ff(a),ff(y),ff(z),[ff(c)for c in cuts],(a.hi-a.lo)/Ball.unit))
+
     if new_role:
-        assert not bad and nums[0]==nums[1]+nums[2] and nums[2]==nums[3] and special_y==[10,6],(nums,graphs,special_y,bad)
-        print("Affine sole mask T=1 / third b / non-old penultimate:",len(aa),"+5+3 old boxes;",
-              nums[0],"y lifts;",nums[1],"polynomial cuts and",nums[3],"graph cuts.")
-        print("Support and first-row graphs used:",graphs,"; first-clock boxes by C(a), C(b) fibres:",special_y)
+        assert not bad and nums[0]==nums[1]+nums[2] and nums[2]==nums[3],(nums,graphs,special_y,bad)
+        if t_old==2:
+            print("Affine sole mask T=b / third 1 / non-old penultimate:",len(aa),"+2+5 old boxes;",
+                  nums[0],"y lifts;",nums[1],"polynomial cuts and",nums[3],"graph cuts.")
+            print("Support and first-row graphs used:",graphs,"; first-clock boxes by C(1), C(a) fibres:",special_y)
+        else:
+            assert special_y==[10,6]
+            print("Affine sole mask T=1 / third b / non-old penultimate:",len(aa),"+5+3 old boxes;",
+                  nums[0],"y lifts;",nums[1],"polynomial cuts and",nums[3],"graph cuts.")
+            print("Support and first-row graphs used:",graphs,"; first-clock boxes by C(a), C(b) fibres:",special_y)
         print("Ordinary boxes touching a C-root enclosure (lifted without deflation):",c_overlaps)
         print("Strict dyadic lower exponents for polynomial and graph cuts:",
               [min(m).bit_length()-Ball.bits-2 if m else None for m in (poly_margins,graph_margins)])
@@ -347,14 +409,15 @@ def audit(u,linked_data,i_old,t_old=1):
 
 if __name__=="__main__":
     modes={(): ((0,1),), ("--third-b",): ((2,1),), ("--both",): ((0,1),(2,1)),
-           ("--terminal-one-third-a",): ((1,0),), ("--terminal-one-third-b",): ((2,0),)}
+           ("--terminal-one-third-a",): ((1,0),), ("--terminal-one-third-b",): ((2,0),),
+           ("--terminal-b-third-one",): ((0,2),)}
     assert tuple(argv[1:]) in modes
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
     saved=Ball.bits,Ball.unit
     try:
 
-        deep=modes[tuple(argv[1:])][0][1]==0
+        deep=modes[tuple(argv[1:])][0][1]!=1
         Ball.bits=2304 if deep else 896
         Ball.unit=1<<Ball.bits
         p=run_path(str(base/"sdirk16-nonsparse-linked-one-old-penultimate.py"))

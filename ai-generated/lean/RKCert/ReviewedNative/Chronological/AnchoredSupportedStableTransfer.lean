@@ -176,7 +176,7 @@ theorem ResidualBand.anchored_supported_guarded_endpoint_charges
     P.anchored_guarded_endpoint_charges_of_clock_subspace (loss := 0) anchor origin units top tri
       (p₀.trans_le pc) last G L dimD D.ker le_rfl stable (by rw [dimD,add_zero]) split
 
-private theorem ResidualBand.anchored_matrix_transfer_with_final_basis_of_width_charge
+theorem ResidualBand.anchored_matrix_transfer_with_final_basis_of_width_charge
     {K : Type*} [Field K] {d g a c loss : ℕ} (P : ResidualBand K d g)
     (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
     (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)

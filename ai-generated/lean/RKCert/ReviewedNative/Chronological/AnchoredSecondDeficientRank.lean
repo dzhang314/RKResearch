@@ -39,13 +39,13 @@ degree two on a proper row of the first full block. The terminal
 leading plane is in the primitive kernel, whose restriction there
 has dimension at most one. The gauge and exact attained rows are
 returned for the scalar profile, not separately chosen. -/
-theorem ResidualBand.anchored_second_deficient_normalized_rank
+theorem ResidualBand.anchored_second_deficient_normalized_rank_of_two
     {K κ β : Type*} [Field K] [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
     {d g a b p c : ℕ} (P : ResidualBand K d g)
     (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
     (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 3≤g) (a₀ : 0<a) (ab : a≤b) (bp : b≤p) (pc : p≤c) (last : c≤d+1)
+    (large : 2≤g) (a₀ : 0<a) (ab : a≤b) (bp : b≤p) (pc : p≤c) (last : c≤d+1)
     (wide₁ : b=a+2*g) (wide₂ : c=p+2*(g-1))
     (L : ((PhysicalPrefix (d+1) c → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
     (U : Matrix (PhysicalPrefix (d+1) c) β (RatFunc K)) (G : Matrix β β (RatFunc K))
@@ -109,7 +109,7 @@ theorem ResidualBand.anchored_second_deficient_normalized_rank
   have supportB := (P.anchored_supported_block_kernel tri origin top a₀ ab
     (bc.trans last) flat₁ paid).2.2
   obtain ⟨_,_,_,_,_,_,_,projRank,_,_,_⟩ :=
-    P.anchored_second_deficient_clock_subspace anchor origin units top tri large
+    P.anchored_second_deficient_clock_subspace_of_two anchor origin units top tri large
       a₀ ab bp pc last wide₂ flat₁ flat₂ paid quota
   have pMat : T.map (algebraMap K (RatFunc K))*U =
       (RatFunc.X : RatFunc K) • (D.map (algebraMap K (RatFunc K))*U) := by
@@ -197,5 +197,53 @@ theorem ResidualBand.anchored_second_deficient_normalized_rank
   refine ⟨card,rows,A,Aunit,pivot,regU,regG,pen,trans,bound,zero,unitLead,early,columns,?_⟩
   intro i proper j
   exact quadratic_clock_entry x U' G' clockLead i proper j
+
+theorem ResidualBand.anchored_second_deficient_normalized_rank
+    {K κ β : Type*} [Field K] [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β]
+    {d g a b p c : ℕ} (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 3≤g) (a₀ : 0<a) (ab : a≤b) (bp : b≤p) (pc : p≤c) (last : c≤d+1)
+    (wide₁ : b=a+2*g) (wide₂ : c=p+2*(g-1))
+    (L : ((PhysicalPrefix (d+1) c → K) ⧸ prefixErrors P.W c) ≃ₗ[K] (κ → K))
+    (U : Matrix (PhysicalPrefix (d+1) c) β (RatFunc K)) (G : Matrix β β (RatFunc K))
+    (inj : Function.Injective U.mulVecLin) (unit : IsUnit G) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let Y := C₀ ⊓ annih P.W
+    let Q := (L.toLinearMap.comp (prefixErrors P.W c).mkQ).toMatrix'
+    let D := (L.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W c)).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock P.x P.W c)).toMatrix'
+    rowLevel T₀ Y 0 a=rowLevel T₀ Y 0 b → rowLevel T₀ Y 0 p=rowLevel T₀ Y 0 c →
+    g≤rowIngress T₀ 0 a b → rowIngress T₀ 0 p c≤g-1 →
+    (∀ j, (fun i => U i j) ∈ rationalPencilKernel T D 0) →
+    Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K)) * G =
+      T.map (algebraMap K (RatFunc K)) * U →
+    Fintype.card β≤1 ∧
+    ∃ (rows : β ↪ PhysicalPrefix (d+1) a) (A : Matrix β β (RatFunc K)),
+      let I := PhysicalPrefix (d+1) c
+      let bc := bp.trans pc
+      let ac := ab.trans bc
+      let x := fun i : I => P.x i.val
+      let U' := U*A
+      let G' := rationalTransferGauge 1 G A
+      let V := U'.map (fun f => infinityResidue (quadraticGrowthScale K*f))
+      let D' := prefixPrimitive P.primitiveMatrix P.W c
+      IsUnit A ∧ U'.submatrix (rows.trans (physicalPrefixInclusion ac)) id=1 ∧
+      (∀ i : PhysicalPrefix (d+1) a, ∀ j, (U' (physicalPrefixInclusion ac i) j).intDegree≤0) ∧
+      (∀ i j, (G' i j).intDegree≤0) ∧
+      (∀ j, (fun i => U' i j) ∈ rationalPencilKernel T D 0) ∧
+      Q.map (algebraMap K (RatFunc K)) * U'.map (parameterShift (1:K)) * G' =
+        T.map (algebraMap K (RatFunc K)) * U' ∧
+      (∀ i j, (U' i j).intDegree≤2) ∧
+      (∀ i, x i=0 → U' i∈regularRationalRows K β) ∧
+      IsUnit (regularTransferLeading G') ∧
+      (∀ v : β → K, v≠0 → ∃ i : PhysicalPrefix (d+1) b, P.x i.val≠0 ∧
+        (U'.mulVecLin (algebraMap K (RatFunc K) ∘ v) (physicalPrefixInclusion bc i)).intDegree=2) ∧
+      (∀ j, (fun i => V i j)∈D'.ker) ∧
+      ∀ i : I, x i≠0 → ∀ j, (∑ k, V i k*regularTransferLeading G' k j)=x i*V i j := by
+  exact P.anchored_second_deficient_normalized_rank_of_two anchor origin units top tri (by omega)
+    a₀ ab bp pc last wide₁ wide₂ L U G inj unit
 
 end RKResearch.Certified.Graded.Chronological

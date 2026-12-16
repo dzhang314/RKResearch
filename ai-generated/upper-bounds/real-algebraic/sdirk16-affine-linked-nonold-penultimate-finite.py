@@ -858,7 +858,227 @@ def close_terminal_model_zero_third(u,linked_data,formal):
     print("Affine linked zero mask / non-old penultimate: actual R_T(i) nonzero,",
           counts,"old boxes,",lifts,"first-clock lifts, all 54 endpoint cuts >2^-34.")
 
+
+def terminal_one_third_b_algebra(formal):
+    from sympy import QQ, GF, Matrix, Rational
+    from sympy.polys.rings import ring
+    A,a,*r=ring("a,r0,r1,r2,r3,r4",QQ)
+    P,X,G,D,S2,e,H,Gb,b,Q,Kn,Cn,J,_,p=formal["affine"](A,a,[A.zero]*7)
+    cs=3*S2*D;q=Cn[1,];m=-Cn[0,];h=3*a-5
+    u0=p[0,];u1=-6*(a-1)*(2*a*a-10*a+11)
+    Py=p[0,]*q*q+p[1,]*m*q+h*m*m
+    assert H.gcd(q*cs*e*h)==A.one and H.gcd(Gb)==A.one
+    ((q-cs)*Py+4*e*cs*q*q).exquo(H)
+    (-cs*q*(p[1,]*q+h*m)+4*e*m*q*q+u0*q**3-(m+2*q)*Py).exquo(H)
+    (-cs*h*q+u1*q*q+Py).exquo(H)
+    R=sum(G(v)*X**j for j,v in enumerate(r))
+    I=G(S2*e*R.evaluate(X,A.one))*Q.exquo(X-1)+G(2*e*R.evaluate(X,a))*Q.exquo(X-G(a))-G(D*R.evaluate(X,b))*Q.exquo(X-G(b))
+    U=(Kn*I-2*G(D*(a-1)**2*S2*e)*R).exquo(Q)
+    U=3*U.exquo(G((a-1)**2))
+    B=(Cn*U-6*G(H)*I.exquo(G((a-1)**2))).exquo(G(cs))
+    assert max(c.degree(a)for v in (B,U)for c in v.values())==6
+    assert all(U[1,].evaluate(a,j) and (U[0,]*q+U[1,]*m).evaluate(a,j) for j in (1,2,3))
+    Cn.evaluate(X,b).exquo(Gb)
+    F=J(Kn)-Kn;g=J(X*Kn)-X*Kn;f2=J(F)-F
+    assert G(cs)*F+Cn*Kn==2*G(H)*Q
+    assert D.gcd(h)==A.one
+    for f in (Cn-G(Cn[1,])*(X-1),Kn-G(Kn[2,])*(X-G(a))*(X-G(b))):
+        f.exquo(G(S2))
+    Rb=R.evaluate(X,b)
+    A_b=(B*(G(g.evaluate(X,b))-G(F.evaluate(X,b))*X)-G(H*Rb)*p).exquo(G(e))
+    B_b=(G(f2.evaluate(X,b))*B-G(H*Rb)*(4*G(e)-p)).exquo(G(e))
+    assert [f.degree()for f in (A_b,B_b)]==[3,2]
+    assert max(c.degree(a)for v in (A_b,B_b)for c in v.values())==10
+    assert not A_b.evaluate(X,b).rem(Gb) and not B_b.evaluate(X,b).rem(Gb)
+
+    # Nonidentity witness for the old pole units, not a real head sample.
+    mo=(3,5,7,11,19,29,43)
+    mat=Matrix([[mo[i+j]for j in range(5)]for i in range(3)]+[
+               [Rational(mo[i+j+1],j+1)for j in range(5)]for i in range(2)])
+    rc=mat.inv()*Matrix([1,1,1,1,1])
+    prime=1000033
+    K,y,t=ring("y,a",GF(prime))
+    def resval(c):
+        n,d=c.as_numer_denom()
+        return int(n)*pow(int(d),-1,prime)
+    def to_mod(f):
+        out=K.zero
+        for (j,),p0 in f.items():
+            for (k,*es),c in p0.items():
+                u=K.domain(int(c.numerator)*pow(int(c.denominator),-1,prime))
+                for v,w in zip(rc,es):
+                    if w:u*=K.domain(pow(resval(v),w,prime))
+                out+=K.from_dict({(j,k):u})
+        return out
+    Ab,Bb=map(to_mod,(A_b,B_b))
+    norm=Ab.resultant(Bb);O=norm.ring;aa=O.gens[0]
+    h0=(aa-1)**3*(aa-2)**2*(aa-3);gg=2*aa**3-14*aa*aa+23*aa-9
+    rr=O.from_dict({(k,):v for (_,k),v in to_mod(G(Rb)).items()})
+    k21=norm.exquo(h0**3*gg*rr**2)
+    assert norm.degree()==50 and k21.degree()==21 and int(k21.LC)==518826
+    for z in (gg,rr,k21):
+        assert z.gcd(z.diff(aa)).degree()==0
+    factors=(h0,gg,rr,k21)
+    assert all(f.gcd(g).degree()==0 for j,f in enumerate(factors)for g in factors[j+1:])
+    print("Terminal-one/third-b exact affine local identities and generic receipt norm factors checked.")
+
+
+def terminal_one_third_b_rows(a,u,frame):
+    one,zero,peval,sep,hull,add,mul,scale,sub,quo,M,mu,RT=(
+      u[k]for k in ("one","zero","peval","sep","hull","add","mul","scale","sub","quo","M","mu","RT"))
+    old=frame["old_polys"](a,u)
+    b,D,S2,e,H,Gb,h,_,xa,xb,_,Q,_,Kn,cs,Cn=old
+    QT=mul(xa,xb)
+    R=RT(one)
+    Br0,Ur0,Fs=frame["old_model"](a,u,R,old)
+    Br=scale(Br0,one/sep(D*S2*(a-1)**2))
+    Ur=scale(Ur0,3*one/sep((a-1)**2))
+    p0=2*(a-2)*(a-1)*(2*a-3)
+    px=[p0,-2*(a+1)*h,h]
+    ux=[p0,-6*(a-1)*(2*a*a-10*a+11)]
+    f=mu(Kn);g=mu([zero]+Kn);ff=mu(f)
+    rb=peval(R,b)
+    Ai=scale(sub(mul(Br,[peval(g,b),-peval(f,b)]),scale(px,H*rb)),one/sep(e))
+    Bi=scale(sub(scale(Br,peval(ff,b)),scale(sub([4*e],px),H*rb)),one/sep(e))
+    n=(h*Br[1]-Br[2]*px[1])/sep(2*e)
+    j0c=scale(sub(scale(add(Ur,[2*Ur[1]]),h),
+                scale(add(ux,[2*ux[1],4*e]),Br[2])),one/sep(2*e))
+    j1c=scale(sub(scale(add([Ur[1]],Br),h),scale(add([ux[1]],px),Br[2])),one/sep(2*e))
+    assert j1c[2].contains0()
+    j1c=j1c[:2]
+    j0=add(scale(Ai,n),mul(j0c,Bi));j1=mul(j1c,Bi)
+    x0=add(mul([px[1]+2*h,2*h],Ai),mul([ux[0]+2*ux[1],4*e+ux[1]],Bi))
+    x1=add(scale(Ai,h),mul(add([ux[1]],px),Bi))
+    W=scale(sub(mul(j0,x1),mul(j1,x0)),one/sep(h))
+    def fit(p,n):
+        assert all(v.contains0()for v in p[n+1:]),(a,p,n)
+        return p[:n+1]+[zero]*max(0,n-len(p)+1)
+    W=fit(W,7)
+    qs=[M([zero]*i+Q)for i in range(4)]
+    O=u["omega_polynomial"](qs,lambda x,y:x*y,lambda x,y:x-y)
+    phi=quo(add(mul(Cn,O),scale(f,3*S2*peval(O,one))),[-one,one])
+    delta=lambda v:M(mul([-one,one],mu(v)))
+    mm0,mm1,mm2=[delta([zero]*j+QT)for j in range(3)]
+    d1=mm1-mm0;Ds=[mm2-mm1,-d1]
+    A=fit(sub(scale(f,3*S2*delta(mul(QT,O))),mul(phi,[-mm1,mm0])),3)
+    Z=add(A,mul(Ds,phi))
+    ep0=sub(mul([one,one],A),mul(Ds,phi))
+    assert all(v.contains0()for v in sub(Z,sub(mul([2*one,one],A),ep0)))
+    Jp=fit(sub(mul(j0,A),mul(j1,ep0)),7)
+    Ec=add(scale(Cn,D*mm0),scale(quo(sub(scale(f,-cs),scale(Cn,D)),[-one,one]),d1))
+    hyaz=add(scale(A,Cn[0]),scale(Z,Cn[1]))
+    Wh=fit(add(scale(mul(mul(Ds,QT),A),2*H),mul(sub(Z,[zero]+A),
+                    add(scale(mul(Ds,Cn),Kn[2]),Ec))),5)
+    Dh=fit(sub(mul(Ds,sub(scale(sub(
+                  mul(Cn,add(mul([QT[1],one],A),Z)),scale(mul(QT,A),Cn[1])),2*H),
+                  scale(mul(Cn,hyaz),Kn[2]))),mul(hyaz,Ec)),4)
+    PE=fit(sub(mul(Ai,scale(Dh,one/sep(D*S2))),scale(mul(Bi,Wh),3)),7)
+    Px=fit(sub(mul(x0,A),mul(x1,ep0)),8)
+    return W,PE,Jp,Px,Ai,Bi,H
+
+def terminal_one_third_b_res(f,g,u,pr,frame):
+    v=frame["resultant"](f,g,u)
+    if v is not None:return v
+    one,zero=u["one"],u["zero"]
+    n,m=len(f)-1,len(g)-1
+    mat=[[zero]*j+P[::-1]+[zero]*(k-j-1)for P,k in ((f,m),(g,n))for j in range(k)]
+    return pr["numeric_det"](mat)
+
+def close_terminal_one_third_b():
+    from time import monotonic
+    formal=run_path(str(base/"sdirk16-affine-linked-terminal-one-third-replay.py"))
+    terminal_one_third_b_algebra(formal)
+    frame=run_path(str(base/"sdirk16-affine-linked-terminal-one-old-a-exclusion.py"))
+    u,_,Ball,pr=frame["setup"](4608)
+    one,zero,peval,sep,margin=(u[k]for k in ("one","zero","peval","sep","margin"))
+    t0=monotonic()
+    a0=-10*one+one/512;step=one/16
+    def value(a):
+        W,PE,Jp,Px,Ai,Bi,H=terminal_one_third_b_rows(a,u,frame)
+        kn=terminal_one_third_b_res(Ai,Bi,u,pr,frame)/sep(H)**3
+        v=terminal_one_third_b_res(W,PE,u,pr,frame)/sep(H**18*kn**2)
+        return v,kn
+    out=[]
+    for j in range(228):
+        a=a0+j*step
+        out.append(value(a))
+        if not j%40:print("ordinary WE sample",j,monotonic()-t0,flush=True)
+    F=frame["newton"]([v[0]for v in out],a0,step,u)
+    K=frame["newton"]([v[1]for v in out[:33]],a0,step,u)
+    sep(F[-1]);sep(K[-1])
+    for a in (91*one/128,899*one/512,8879*one/512,one/7):
+        fv,kv=value(a)
+        assert (peval(F,a)-fv).contains0() and (peval(K,a)-kv).contains0(),a
+    quo=u["quo"];mul=u["mul"];add=u["add"];scale=u["scale"]
+    Gb=[-9*one,23*one,-14*one,2*one]
+    F=quo(quo(quo(quo(F,Gb),Gb),Gb),Gb)
+    R=u["RT"](one);rb=[R[-1]]
+    for c in R[-2::-1]:rb=add(mul(rb,[-one,2*one]),[c])
+    K0=quo(quo(quo(K,rb),rb),Gb)
+    assert len(F)==216 and len(K0)==22
+    sep(F[-1]);sep(K0[-1])
+    print("WE exact interpolation leads",len(F)-1,len(K0)-1,monotonic()-t0,flush=True)
+    B=frame["exact_cover"](F,Ball,155)
+    print("WE ordinary old cover",len(B),monotonic()-t0,flush=True)
+    refresh=[B,u["cover"](Gb,111),u["cover"](K0,111)]
+    assert [len(p)for p in refresh]==[81,3,11]
+    print("WE old boxes by mode",[len(p)for p in refresh],flush=True)
+    d0=-4*one+one/512;dh=one/4
+    samples=[terminal_one_third_b_rows(d0+j*dh,u,frame)for j in range(32)]
+    caps=(26,31,27,24)
+    pad=(7,7,7,8)
+    polys=[[frame["newton"]([v[k][j]for v in samples],d0,dh,u)
+            for j in range(pad[k]+1)]for k in range(4)]
+    for k,de in enumerate(caps):
+        assert all(all(x.contains0()for x in v[de+1:])for v in polys[k]),(k,de)
+        polys[k]=[x[:de+1]for x in polys[k]]
+    def local(P,a):
+        m=(a.lo+a.hi)//2
+        c=Ball(m);r=a-c
+        return [peval(x,c)+r*peval([i*v for i,v in enumerate(x)if i],a)for x in P]
+    bad=[];success=[0,0,0]
+    for mode,bs in enumerate(refresh):
+        for j,a0 in enumerate(bs):
+            if j%12==0:print("local start",mode,j,success,monotonic()-t0,flush=True)
+            a=(u["tighten"](([],Gb,K0)[mode],a0)or a0)if mode else a0
+            guards=(a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,a*a-4*a+2,4*a**3-24*a*a+39*a-17,
+                    peval(rb,a))
+            if mode==0:guards=(*guards,peval(Gb,a),peval(K0,a))
+            if mode==1:guards=(*guards,peval(K0,a))
+            if mode==2:guards=(*guards,peval(Gb,a))
+            if any(v.contains0()for v in guards):
+                bad.append((a,mode,"old or graph",[i for i,v in enumerate(guards)if v.contains0()]));continue
+            W,PE,Jp,Px=[local(P,a)for P in polys]
+            if mode:
+                if mode==1:
+                    y0=2*a-one
+                else:
+                    _,_,_,_,A1,B1,_=terminal_one_third_b_rows(a,u,frame)
+                    if not margin(B1[-1]):
+                        bad.append((a,mode,"Bi lead",None));continue
+                    r=A1[:]
+                    for k in (1,0):
+                        c=r[2+k]/B1[2]
+                        r[k]-=c*B1[0];r[k+1]-=c*B1[1]
+                    if not margin(r[1]):
+                        bad.append((a,mode,"Ai/Bi remainder",None));continue
+                    y0=-r[0]/r[1]
+                g=[-y0,one]
+                W=quo(quo(W,g),g);PE=quo(PE,g);Jp=quo(Jp,g);Px=quo(Px,g)
+            roots=frame["joint_cover"](W,PE,Ball,required=(Jp,Px),depth=103)
+            if roots==[]:success[mode]+=1
+            else:bad.append((a,mode,"first",roots))
+    assert not bad,bad
+    assert success==[81,3,11]
+    print("Affine linked zero mask / non-old penultimate: terminal 1, actual third b excluded.",
+          success,"empty first-clock covers; no second-clock lifts.",flush=True)
+
+
+
 if __name__=="__main__":
+    if argv[1:]==["--terminal-one-third-b"]:
+        close_terminal_one_third_b()
+        raise SystemExit
     small_fibres=argv[1:]==["--small-fibres"]
     assert small_fibres or argv[1:] in ([],["--old-terminal-fibres"])
     old_fibres=bool(argv[1:])

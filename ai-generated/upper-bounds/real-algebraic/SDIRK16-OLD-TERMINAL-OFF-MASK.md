@@ -2501,6 +2501,254 @@ This reuses one sealed head and the existing exact cover, centre
 coefficients and symbolic normalizations. The default and
 `--old-terminal-fibres` replays are unchanged.
 
+## Terminal \(1\), actual third \(b\), non-old penultimate
+
+**Result.** Keep the preceding real ordinary order-ten, regular
+affine linked zero-mask fixed-head width-sixteen chart and all of
+its actual feed, isolation, share, adjoint, and mean hypotheses.
+In the literal live order \(y,z,b,a,w,1\), with \(w\) the
+non-old penultimate, no frame exists. This is only one of the six
+non-old-penultimate roles, not a new unrestricted stage bound.
+
+### First-clock equations that use the actual third
+
+Use the preceding endpoint equation \(e_0+A\nu=0\), where
+\(\nu=z-y-2\) and \(e_0=(y+2-T)A-D_*\Phi\).
+For the actual \(i=b\), use its paid pair \((A_i,B_i)\) and the
+actual terminal model \(R=R_1\). In particular the old third tap
+is nonzero and \(B_i\ne0\); no comparison at the fourth clock
+is substituted for this receipt. The earlier small-fibre result
+gives \(D_*A\ne0\). The two projected necessities are:
+
+* \(W\) is the minor of the actual early X row and the lowered
+  row from \(p_2r_R-B_2r_X\); their \(\nu\)-coefficient degrees
+  in \(y\) give pad seven.
+* \(E\) compares the actual third receipt to the endpoint pair
+  \((W_{\rm ep},D'_{\rm ep})\) of the finite-frame proof above,
+  at \(z=T+D_*\Phi/A\). That pair is proportional to
+  \(((z-y)V_z,\delta)\), so \(A_iD'_{\rm ep}-B_iW_{\rm ep}=0\).
+  These endpoint entries have bidegrees \((2,1),(1,1)\); after
+  homogenizing their substitution this equation also has pad
+  seven. This comparison uses a physical primitive, not another
+  scalar interpolation constraint.
+
+Keep two further necessary equations \(P_J,P_X\), the minors of
+the lowered and X rows with \(e_0+A\nu\). All four equations
+are used only as necessary conditions. They do not invert an
+actual first-clock slope or a second-clock quadratic.
+
+### Polynomial normalizations and their sizes
+
+Use the published \(e=E_b\), \(H=(a-3)(a-2)^2(a-1)^3\),
+\(h=3a-5\), \(K_n=2DK\), \(C_n=c_s C\),
+\(c_s=3DS_2\), and \(f_n=\mu K_n\), with
+\(c_s f_n+C_nK_n=2H Q\). Write \(k_n=K_n(1)=D\),
+\(q=C_{n,1}\), and \(Q_T=(X-a)(X-b)\).
+Here \(U_R\) again denotes the raw primitive quotient. The model
+and its primitive use the same normalized polynomials as the short-slope proof:
+\[
+ \widetilde B_R=(2He/D)B_R,\quad
+ \widetilde U_R=(2He/D)(U_R/\gamma),\quad
+ p_n=4ep_X,\quad u_n=4e\,U_{J(XK)}/\gamma .
+\]
+The actual receipts have the polynomial numerators
+\[
+ (a_b,b_b)=4H(A_i,B_i).
+\]
+These are the previous \(4He\)-scaled receipts divided by the
+exact \(e\) factor at \(i=b\). They have y-pads \(3,2\) and
+old-degree caps \(10,10\). In the \(4e\) and \(2He/D\) scales
+let \(X_0,X_1\) denote the X-row intercept and slope on
+\((a_b,b_b)\); let \(J_0,J_1\) denote the corresponding
+coefficients of \((h r_R^{(n)}-\widetilde B_{R,2}r_X^{(n)})/(2e)\).
+The previous exact normalization makes both \(J_j\) polynomial.
+The replay uses \(W=(J_0X_1-J_1X_0)/h\); it is polynomial since
+the undivided minor is \(h/(2e)\) times the terminal/X minor, and
+\(h,e\) are coprime. Use two independent formal receipt coordinates in this argument:
+the quotient remains quadratic in them with polynomial multipliers.
+This division never uses a physical frame at the complementary intersection.
+
+Let \(\widehat A=2c_s A\), \(\phi=2c_s\Phi\),
+\(Z=\widehat A+D_*\phi\), and \(\widehat e_0=2c_s e_0\).
+The implementation uses the exact first-clock formulas
+\[
+ \phi=\frac{C_n(y)\Omega(y)+3S_2 f_n(y)\Omega(1)}{y-1},\qquad
+ \widehat A=3S_2f_n(y)\Delta_1(Q_T\Omega)-\phi(y m_0-m_1),
+ \quad m_j=\Delta_1(X^j Q_T).
+\]
+The scale of \(W_{\rm ep}\) is \(2D c_s\), and that of
+\(D'_{\rm ep}\) is \(2D c_s^2\). Write the two thus scaled
+coefficients after substitution, multiplied by \(\widehat A\),
+as \(\widehat W,\widehat D\). In their formulas
+\(E_n=c_s D E_*\), explicitly
+\[
+ E_n=D C_n(y)m_0+\Delta_1(Q)
+               \frac{-c_s f_n(y)-D C_n(y)}{y-1}.
+\]
+The final implemented forms are
+\[
+ E=a_b\widehat D/(D S_2)-3b_b\widehat W,\qquad
+ P_J=J_0\widehat A-J_1\widehat e_0,\quad
+ P_X=X_0\widehat A-X_1\widehat e_0 .
+\]
+
+For the exact division in \(E\), before substituting \(z\)
+call the \(2D c_s^2\)-scaled expression \(D_n'(y,z)\).
+At \(D=0\), \(E_n=0\),
+\(K_{n,2}=-2h\), \(C_n=-H(X-b)/h\), and substitution in its
+formula gives zero: the bracket reduces to
+\(Q_T[y,z]-(y-a)-(z-b)=0\).
+At \(S_2=0\), \(C_n=q(X-1)\), \(K_n=K_{n,2}Q_T\), and
+\(D=K_{n,2}Q_T(1)\). Hence
+\[
+ D_n'(y,z)=-Dq^2[D_*+(z-1)(y m_0-m_1)] \pmod {S_2}.
+\]
+This is zero after homogeneous substitution because
+\(\widehat A=-\phi(y m_0-m_1)\) and \(Z-\widehat A=D_*\phi\).
+Thus \(\widehat D\) divides by both coprime factors \(D,S_2\).
+
+The model numerators \(\widetilde B_R,\widetilde U_R\) have
+old degree at most six (checked formally over the five
+coefficients of \(R\)). Therefore the \(e\)-divided
+terminal/X minor has old cap \(16+13-3=26\). For the endpoint
+substitution, the moments \(m_j\) and \(D_*\) have old cap
+two, \(\Omega\) cap four, \(\Delta_1(Q_T\Omega)\) cap six,
+\(\phi\) cap nine, and \(\widehat A,Z,\widehat e_0\) cap
+eleven. With \(E_n\) of old cap ten, the displayed scaled
+endpoint formulas give \(\widehat W,\widehat D\) caps 21,26.
+After the exact division this gives \(E\) cap 31.
+The four y-pads are \(7,7,7,8\), and old caps \(26,31,27,24\),
+respectively. The padded outer cap of \(\operatorname{Res}_y(W,E)\)
+is \(7(26+31)=399\).
+
+### Three exact factors, using one local counting rule
+
+Use the universal graph-resultant factor rule on the pair of
+binary receipt forms \(a_b,b_b\) of pads \(3,2\). The normalized
+\(W\) is quadratic in this pair and \(E\) linear, with compatible
+homogeneous multiplier degrees. Hence the squared receipt norm
+\(\operatorname{Res}_y(a_b,b_b)^2\) divides the outer resultant
+before any specialization of moments.
+
+We use the following multiple-centre form of the local factor
+lemma. At one old prime \(t\), let the finite residue centres
+\(c_j\) be pairwise distinct. Suppose binary forms \(F,G\) of
+pads \(f,g\) belong locally to
+\((t^v,y-c_j)^{m_j}\), \((t^v,y-c_j)^{n_j}\), with
+\(f\ge\sum m_j\), \(g\ge\sum n_j\). Then their padded norm has
+old order at least \(v\sum m_j n_j\). To see this, split the
+binary forms over a valued algebraic closure into primitive
+linear factors with contents of valuations \(C,D\). Gauss
+content after \(y=c_j+t^vY\) gives
+\(C+\sum \rho_i\ge vm_j\) and \(D+\sum \sigma_k\ge vn_j\),
+where \(\rho,\sigma\) are the distances to that centre truncated
+at \(v\) in valuation units, zero outside its residue class.
+For factors in the same class their cross-root determinant has
+valuation at least \(\min(\rho_i,\sigma_k)\ge\rho_i\sigma_k/v\).
+Thus that class contributes at least
+\(v m_j n_j-n_j C-m_j D\). The classes are disjoint; restoring
+the content term \(gC+fD\) proves the claim. No leading pivot or
+simplicity of either padded polynomial is required.
+
+At any factor \(t\) of \(H\), take \(v=\operatorname{ord}_tH\)
+and \(I=(t^v,C_n(y))\). The relevant old scalars \(c_s,q,e,h\)
+are units. Set \(r_0=-c_s/q\). The exact identity
+\[
+ q\bigl(\mu(XK_n)-y f_n\bigr)+c_s\mu f_n
+                    =2H\mu Q-C_n(y)f_n
+\]
+in the read variable uses \(y\) as a scalar. The cutoff
+\((q-c_s)p_n+4e c_s\in I\) and
+\(\widetilde B_R=C_n\widetilde U_R/c_s+O(H)\) now imply
+\(b_b\in I\), \(a_b-r_0 b_b\in I^2\).
+The same exact two X-row congruences as in the early pencil
+give both X entries on \((r_0,1)\) in \(I\). For the R row this
+follows directly from \(\widetilde B_R=C_n\widetilde U_R/c_s
+\pmod H\) and the affine \(\widetilde U_R\), by evaluating at
+the centre of \(C_n\). Thus the X and shortened rows on the
+receipt pair belong to \(I^2\), and \(W\in I^4\).
+
+Also \(\phi\in I\), **including where the centre equals 1**:
+rewrite its exact quotient as
+\[
+ C_n(y)\left[\frac{\Omega(y)-\Omega(1)}{y-1}
+    -\Omega(1)\frac{K_n(y)-D}{D(y-1)}\right]
+           +\frac{2H}{D}Q_T(y)\Omega(1).
+\]
+The formulas give \(\widehat A,Z,E_n\in I\) and
+\(\widehat D,\widehat W\in I^2\). In fact before the
+homogenized substitution the combined expression for
+\(\widehat D+q\widehat W\), without its multiplier
+\(\widehat A\), is
+\[
+ 2H D_* C_n(y) Q_T[y,z]
+                -C_n(y)\{D_* C_n(y)K_{n,2}+E_n\}.
+\]
+After that substitution it has order three in \(I\). With
+\(a_b-r_0b_b\in I^2\) this gives \(E\in I^4\).
+At the separate finite centre of \(\widetilde U_R\) on \(H\),
+both receipt entries have order one, hence \(W,E\) have
+orders \((2,1)\). The nonzero slope and separation of this
+centre from \(C_n=0\) are exact generic polynomial tests.
+The multiple-centre rule now gives \(H^{18}\).
+The same rule on \((a_b-r_0b_b,b_b)\) pays
+\((2,1)\) and \((1,1)\) on the receipt norm itself, hence \(H^3\).
+
+At \(G_b=0\) use the centre \(y=b\). It has \(C_n(b)=0\)
+and both receipt entries vanish there (exactly, before
+substituting \(R\)). This gives \(G_b\) in the receipt norm.
+Here \(f_n,C_n(y),Q_T(y),\phi,\widehat A,Z,E_n\) all have
+order one in \((G_b,y-b)\). Both homogeneous endpoint
+entries now have order two, so \(W,E\) have orders \((2,3)\).
+The outer determinant therefore has \(G_b^6\), not merely
+the square supplied by the receipt norm.
+
+Finally, at \(R(b)=0\) the two receipt entries have the common
+binary quadratic \(\widetilde B_R\), giving \(R(b)^2\) in their
+norm. The exact generic receipt witness checks
+\[
+  \operatorname{Res}_y(a_b,b_b)=H^3G_bR(b)^2K_{21}
+\]
+with the displayed degree, simple \(G_b,R(b),K_{21}\), and
+the four components pairwise coprime. Thus the exact separate
+orders at \(H,G_b\) above replace, rather than duplicate,
+the orders already paid by the graph square. In the universal
+polynomial ring the graph quotient is a polynomial, and the
+extra \(H,G_b\) divisions have constant nonzero leading
+coefficients. Their identities therefore specialize to the
+sealed head without assuming genericity of its moments.
+The final old divisor is
+\[
+ H^{18}G_b^6R(b)^4K_{21}^{\,2},
+\]
+leaving cap \(399-108-18-16-42=215\).
+The independently checked terminal-at-third guard makes
+\(R(b)=0\) ineligible for this actual role.
+
+### Directed old cover and restores
+
+Run the shared non-old-penultimate companion with option
+`--terminal-one-third-b`. It loads one sealed head and reuses the
+existing directed old interpolation and Bernstein engine.
+The degree-215 quotient gives 81 core old boxes in 258
+subdivisions (both compactified real half-lines). Restore
+three \(G_b\) and eleven \(K_{21}\) old boxes explicitly.
+At the former the common receipt root \(y=b\) is physically
+forbidden. At the latter the quadratic receipt leading
+coefficient and the linear remainder slope separate, so its
+exact common root is obtained from that degree-one remainder;
+a physical first clock cannot be this root, since \(B_i\ne0\).
+On either exact fibre remove this linear factor twice from
+\(W\) and once from \(E,P_J,P_X\). This removes no physical
+first clock. All other old scales separate throughout.
+
+The outward joint first-clock covers of the four paid
+polynomials are empty on every one of the \(81+3+11=95\)
+old boxes. There is no second-clock lift or old-clock
+proximity filter. The other five non-old-penultimate
+chronologies and the unrestricted real SDIRK10 width
+problem are not settled by this calculation.
+
 ## Finite affine linked zero-mask clocks with an old penultimate
 
 **Finiteness, not a clock-frame exclusion.** Keep the real ordinary order-ten

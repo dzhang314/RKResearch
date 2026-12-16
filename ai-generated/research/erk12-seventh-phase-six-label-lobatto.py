@@ -713,6 +713,26 @@ if '--two-escape-numeric-first-backward-new-repeat' in _host_args:
 
 
 
+def two_escape_numeric_two_local_length_two_raw17_backward_new():
+    """Additional actual fifth-/sixth-read guards for raw17 backward hosts."""
+    from fractions import Fraction
+    p=181
+    roots=[x for x in range(p) if D(x)%p==0]
+    t=pow(2,-1,p)
+    assert 132%p and roots==[52,81,91,101,130] and t==91
+    assert D(Fraction(3,16))==Fraction(34475,262144)
+    roles=permutations([x for x in roots if x!=t],2)
+    vals=[((x-s)*(6*x*x-15*x+10)-x*(5-6*x+2*x*x))%p for s,x in roles]
+    assert len(vals)==12 and prod(vals)%p==80
+    print("Raw17 backward-new extra guards:",D(Fraction(3,16)),len(vals),prod(vals)%p)
+
+
+if '--two-escape-numeric-two-local-length-two-raw17-backward-new' in _host_args:
+    two_escape_numeric_first_backward_new()
+    two_escape_numeric_first_backward_new(repeated=True)
+    two_escape_numeric_two_local_length_two_raw17_backward_new()
+
+
 def two_escape_numeric_sole_local(length_two=False):
     """Numerical-zero sole-local cut, including the two retained complementary roles."""
     from itertools import combinations

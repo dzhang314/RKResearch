@@ -302,3 +302,171 @@ In each equality branch the full separate local neutral bank therefore **equals 
 The chronological latest-\(\sigma\) reconstruction is exact on \(E_6\), even if the removed pole stage lives; it is at the late physical pair. The subsequent invariant-core quotient therefore gives a zero projected terminal pure. Every seeded **nonzero** preterminal label must be a proper Lobatto root. Effective raw head pools survive both deletions: the original \(w\) obeys \(\sigma\), and every \(U\) correction has zero \(h\)-pool at its own clock. If all \(h\odot w\) pools vanished, every actual clock piece of anchored raw \(w\) would kill \(W\) and lie in \(U\), contrary to the fifth-space decomposition. The five paid head moments therefore require at least six nonzero head pools. So the projected true sixth annihilator has no single-clock row, giving the first-three seeded distinct onset and the unchanged original calibration. The [tracked exact check](erk12-seventh-phase-six-label-lobatto.py) gives three obstructions. The proper Lobatto labels are distinct and nonzero at the split place \(p=181\), and the two-to-one product 10 forbids a critical third label \(s=1/2\) in the normalized clocks. If the fourth label differs from \(s\), the grade-six Hermite gate forces a zero third-to-fourth tap; a zero seed or a repeated clock would then give a forbidden local sixth annihilator, so all four labels are distinct proper roots. The calibrated secant gives product 108, ruling this out. If the fourth label repeats \(s\), the tap must be nonzero by the same local-annihilator argument. The repeated-third Hermite functional must vanish on \(JF\), since \(\epsilon F-\omega\) vanishes through the third read. The resulting three-label test has product 145, again nonzero. These are the zero-marker uses of the existing checks, and need only the actual comparison through grade six.
 
 Thus the upper small-label count \(n_h\le7\) and the \(n_h=7\) exclusion have a single invariant local-core mechanism across these Lobatto inventories. The distinct \(n_h=6\) one-local-marker proof remains its own existing branch (where the local neutral dimension can be five), and no \(n_h\ge11\) closure is claimed.
+
+
+## A reflected pole cut in the guarded eight-living phase with raw stage 17
+
+**Scope.** Keep the actual real width-19 aligned order-12
+rank-sixteen late-localized phase, \(W=hP_3+\mathbb R\sigma
+=\operatorname{Ann}E_6,\ L_4=hP_2=\operatorname{Ann}E_7\),
+exactly six active h-labels, a rank-one wholly raw fifth and
+exactly eight living stages at pairwise distinct clocks, including
+the literal origin and terminal. Use the true physical 15/16 inlet above, with
+\(a=Y_{15}=Y_{16}\) proper. In the original physical
+11/12 repeat subchart, keep the following measured ingress:
+\(f=Y_{11}=Y_{12}\ne a\) is proper, \(A_{14,13}=0\);
+a true \(r_0\in E_5\) with nonzero scalar model starts at 11;
+and \(Z=(Y-f)r_0\) satisfies \(DZ=0\),
+\(D=AY-YA-A^2\). The true \(\beta\)-row
+\(U_A=VA=\beta\,y(y-a)^2/4+hP_2\) is supported through
+12 as in the weighted cutoff, and \(Y_{13},Y_{14}\)
+are distinct from each other and the three initial tail labels.
+Here no grade-seven reconstruction or ordinary-order claim for
+a comparison is made. These are *original-data ingress
+guards*, not conditions inferred merely from an endpoint fit.
+
+**Result.** If physical 17 is raw, then physical 15 is raw,
+16 lives, \(Y_{18}=a/2\), and \(d_1<a<2d_5,\ a\ne1\),
+where \(d_1<\cdots<d_5\) are the proper roots of \(D_5\).
+This leaves the interior of this guarded phase open.
+
+### The original support and the extra four-node moment
+
+Write \(v_*=Y_{13},w_*=Y_{14},t=Y_{18}\). Strictness
+gives \(Z=0\) through 12 and \(AZ=0\) through 14.
+The three independent \(hP_2\) tests on the distinct
+late labels \(a,Y_{17},t\) give \(S=AZ=\delta v+\chi
+e_{19}\) with the actual late contrast \(v\) from the
+[physical inlet](#exact-physical-inlet-at-15). In particular
+\(Dv=0,\ \beta v\ne0,\ v_{15}\ne0\).
+
+Let \(P(y)=(1-y)R(y)\), \(R\in P_4\), be the true
+scalar model of \(r_0\) in reflected coordinates, and
+\(m_j=\int_0^1 y^j P(y)\,dy\). Put \(L=y(y-a)^2/4\),
+\(\mathcal JQ=y^{-1}\int_0^y tQ(t)\,dt\).
+The original rows \(U_A(Y-f),\,U_A(Y-f)Y,\,
+(U_A A)(Y-f),\,U_A A^2\) are supported through 10.
+Their \(\beta\)-densities are
+\((y-f)L,\ y(y-f)L,\ (y-f)\mathcal JL,\ \mathcal J^2L\),
+of true absolute grades \(5,6,6,6\); their paid tests on
+\(r_0\) are zero. The four independent equations on
+\((m_2,\ldots,m_6)\) have the projective solution
+\[
+\begin{split}
+ (m_2,\ldots,m_6)=\big(&a^2(a-2f)(a^2+2af-2f^2),\
+ a^3 f(a^2-10af+6f^2),\\
+ &-2a^4 f^2(7a-4f),\ -10a^5 f^2(2a-f),\
+ -5a^6 f^2(5a-2f)\big).
+\end{split}
+\]
+This is the signed-minor vector of the four densities;
+its last two entries cannot both vanish. The moment map
+from \(R\) is the positive Gram of \(y^2(1-y)\);
+the nonzero model permits the displayed scaling. Hence
+\[
+ F:=\beta S=(m_3-fm_2)/2
+   =-a^2 f^2(5a^2-6af+2f^2)<0.
+\]
+The sign is a choice of model scale, not a sign restriction
+on stage weights. In particular \(S_{15}\ne0\).
+The genuine marked primitives for \(Z\in E_6\) give
+\(bY^jS=bY^{j+1}Z/(j+1)=a^{j-1}F\) for \(1\le j\le4\).
+Thus \(bY^2 q(Y)Z=F[2q(a)+a q'(a)]\) for \(q\in P_3\).
+Taking \(q=(Y-a)\) times the hull of at most two
+contributing offpole labels shows that at least three
+of 13,14,17,18 live with nonzero \(Z\)-reads. Thus
+when 17 is raw, 13,14,18 all live.
+
+Set \(X=Y-a\). From \(DZ=Dv=0\),
+\(AXZ=\delta Av-a\chi e_{19}\) and
+\((X+A)AXZ=a^2\chi e_{19}\). Therefore
+\(Q=D(XZ)=AX^2Z-a^2\chi e_{19}\) is true \(F_9\),
+supported from 15. At 15 only the 13/14 donors enter;
+the zero \(AXZ\)-read and nonzero \(S_{15}\) give
+\(Q_{15}=-(v_*-a)(w_*-a)S_{15}\ne0\).
+If 15 lived, the only living suffix sites would be
+the three distinct clocks at 15,18,19; the paid
+\(bP_2 Q=0\) would kill their reads. Thus 16 lives.
+Test the genuine weighted primitive \(Av\) with
+\((Y-a)(Y-t)\) on its two weighted living reads 16,18.
+It gives \(0=(\beta v)a^2(2t-a)/12\), hence \(t=a/2\).
+
+Put \(G_4=(y-v_*)(y-w_*)(y-a)(y-t)\) and
+\(I_1=m_2-fm_1\). The paid \(bYG_4(Y)Z=0\)
+(grade \(5+6=11\)) follows from the above support.
+Applying the marked moment to
+\(q=(G_4-G_4(0))/y\) therefore yields
+\(0=G_4(0)I_1+F[G_4'(a)-G_4(0)/a]\), or
+\[
+       \frac{H}{F}=\frac{(a-v_*)(a-w_*)}{v_*w_*},
+                \qquad H=F-aI_1.                 \tag{1}
+\]
+The true fixed-interval Jacobi orthogonality also gives
+\(m_1=20m_2-120m_3+300m_4-330m_5+132m_6\)
+by \(\int y(1-y)R(y)D_5(y)\,dy=0\).
+
+### The reflected Jacobi frame
+
+All h-pools separately vanish at six labels and the true
+one-clock \(\sigma\) kills every indicator, so \(I_0\in E_6\).
+Its degree-six scalar model in physical clock \(x\) is
+\((1-42b_1)L_6-42b_1(1-x)D_5\), by anchor and the
+six ordinary moments. Both this model minus \(I_0\) and
+\(\tau=xD_5-e_{19}/(42b_{19})\) are pure and anchored.
+Their traces on the seven nonorigin living clocks belong
+to the same one-dimensional six-moment kernel. The terminal
+trace of \(\tau\) is nonzero, since six distinct proper
+living clocks cannot all be roots of \(xD_5\). If
+\(1-42b_1=0\), the first trace is zero at terminal and
+hence everywhere, making its degree-six model vanish at
+seven distinct labels despite its nonzero anchor. Thus
+after subtracting a multiple of \(\tau\) and reflecting,
+the six proper living clocks are roots of a nonzero
+pencil \(L_6(y)+\ell(y)D_5(y)\), \(\ell\) affine.
+In particular neither \(a\) nor \(t=a/2\) is a root of
+\(D_5\), by coprimality of \(D_5,L_6\).
+
+Use \(L_6=(7y-7/2)D_5-\tfrac52D_4\), with both
+\(D_j\) orthogonal for \(y(1-y)\). Subtracting the affine
+interpolant at \(a,t\) shows that the four other roots
+are the zeros of
+\[
+  D_5(y)\sum_{i=1}^5
+    \frac{\rho_i}{(a-d_i)(a/2-d_i)(y-d_i)},\qquad
+  \rho_i=D_4(d_i)/D'_5(d_i)>0 .
+\]
+The residue sign is strict interlacing of the consecutive
+orthogonal polynomials with positive leaders. If \(a<d_1\)
+or \(a>2d_5\), all displayed residues are positive, so
+there is one root in each successive \(D_5\)-interval
+(the rational part decreases from \(+\infty\) to
+\(-\infty\)). Those four roots include \(f,v_*,w_*\).
+The explicit \(D_5=(2y-1)[66u^2-18u+1]\), \(u=y(1-y)\),
+gives \(1/12<d_1<17/200,\ d_2>1/4,\ d_5>7/8\).
+Sorting only the two numerical values, not their stages,
+we have \(v_*>1/12,\ w_*>1/4,\ 1/12<f<1\).
+
+* For \(a=-A<0\), the right side of (1) is less than
+  \(B=(1+12A)(1+4A)\).
+* For \(a>2d_5>7/4\), it is less than
+  \(B=(12a-1)(4a-1)\).
+* For \(0<a<d_1\), normalizing the residues by the first
+  makes each later ratio decrease with \(a\) from \(a=0\).
+  At \(y=1/5\in(d_1,d_2)\) the later denominators are
+  negative, so the normalized rational part is at least
+  its value at \(a=0\), whose sign is that of
+  \((D_4/D_5+1+6y)/y^2=6760/357>0\).
+  The first of the four roots is therefore greater
+  than \(1/5\). With \(a<17/200\) all factors are
+  positive and the right side of (1) exceeds
+  \(B=(1-5a)(1-4a)\).
+
+The [finite exact coefficient check](erk12-seventh-phase-raw17-pole.py)
+gives \(H/F>B\) in each of the first two ranges and
+\(H/F<B\) in the third. It clears positive denominators
+and uses \(F<0\) in the cofactor scale. This contradicts
+(1) in all three ranges. The endpoints \(a=0,1\)
+are already forbidden by properness, and \(a=2\) would
+give \(t=1\), a second living numerical zero. The values
+\(a=d_1,\,2d_5\) are forbidden by the pencil and
+\(D_5,L_6\) coprimality.

@@ -214,3 +214,62 @@ for k, expected in enumerate([1192, 787, 994, 395, 636], 2):
               for A in combinations([b for b in roots if b != a], k-1)]
     assert all(values) and prod(values) % p == expected
 ```
+
+## A genuine scalar exception to the shared-clock tuple guard
+
+This is an exact scalar quadrature example, **not an RK
+tableau or a new stage-width result**. It shows why the
+finite exceptional parameters in the preceding argument cannot simply be
+discarded by interpolation or sign of the live weights.
+
+Let \(L=L_7\) be shifted Legendre normalized at one,
+\(D=L'/56\), and \(A(y)=(1-y)D(y)+L(y)\).
+In reflected variable the live nonunit hull is
+\(G_\sigma(y)=\sigma A(y)-L(y)\).
+The polynomial
+\[
+             C(u)=L(u)A(2u)-L(2u)A(u)
+\]
+has opposite signs at the rational endpoints
+\(1671996/10^7,\ 1671997/10^7\). The [exact replay](dirk14-z12-scalar-shared-exception-replay.py)
+checks these signs and also
+\(A(u)<L(u)<0<A(2u)\) throughout the interval
+by rational interval Horner. Thus some real root
+\(u\) there has \(0<\sigma=L(u)/A(u)<1\) (this
+one exceptional parameter is near \(0.787329\)), and
+\(u,2u\) are both distinct nonzero roots of \(G_\sigma\).
+The two-site tuple test vanishes:
+\[
+    \int_0^{2u} y(y-u)(y-2u)\,dy=0.
+\]
+
+This parameter gives a genuine admissible scalar live
+rule, rather than an algebraic hull with missing real
+roots. For \(0<\sigma<1\), at the seven distinct interior
+zeros of \(L\), the signs of \(G_\sigma\) are those of
+\(L'\), since \(\sigma(1-y)/56>0\). They alternate, so
+there are six roots in the six interior gaps. At the
+last zero of \(L\) its derivative is positive, whereas
+\(G_\sigma(1)=\sigma-1<0\), so the seventh root lies
+between that last zero and 1. This exhausts the degree;
+all seven roots are simple and interior. Add literal
+reflected zero. The unique cardinal weights are exact
+through degree thirteen: in the original variable the
+degree-eight live hull \((x-1)P_\sigma(x)\) is orthogonal
+to degrees through five by the defining Jacobi and
+Legendre orthogonalities, so polynomial division
+gives exact quadrature. Interior weights are positive
+by the squared-complement test with factor \(1-x\),
+and the literal terminal weight is \(\sigma/56>0\)
+by integrating \(P_\sigma\): its terminal read is one,
+all other reads are zero, and \(\int_0^1xD=(1/56)\int_0^1xL'=1/56\)
+by integration by parts and \(\int L=0\). Independently,
+if any nonterminal weight vanished, multiply \(1-x\) by
+the square of the hull of the at most six remaining
+nonterminal labels. This degree-at-most-thirteen test
+would have zero quadrature and strictly positive integral.
+Thus even positive
+and entirely interior nonendpoint live clocks do not
+remove the tuple exception. The additional DIRK
+rooted/chronological identities may of course still
+exclude such a parameter in a tableau.

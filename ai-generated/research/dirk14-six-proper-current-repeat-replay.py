@@ -4239,3 +4239,69 @@ if '--physical-eleven-silent-old-a-two-active' in __import__('sys').argv[1:]:
              (30,55,90143,13272),(30,45,90143,63298),(30,8,92721,48087)]
 
     check_physical_eleven_silent_two()
+
+
+def _physical_eleven_binary_passive_primitive(prime, S, roles):
+    from itertools import combinations
+
+    shared = _dirk14_external_shared()
+    inv, _, evaluate, _, J, determinant, *_ = shared["helpers"](prime, S)
+    _, multiply, _, _ = shared["binary_ops"](prime)
+
+    def integral(f):
+        return [0] + [c * inv(i+1) % prime for i, c in enumerate(f)]
+
+    pivots, minors = [], []
+    for a, tau in roles:
+        E = [x for x in S if x not in (a, tau)]
+        basis = [[0]*(i+1) + [-tau, 1] for i in range(4)]
+        rows = [[J(f, tau) for f in basis], [J(integral(f), a) for f in basis]]
+        for selected in combinations(range(4), 2):
+            pivot = [[row[i] for i in selected] for row in rows]
+            d = determinant(pivot)
+            if d:
+                break
+        else:
+            raise AssertionError((a, tau, rows))
+        pivots.append(d)
+        U = []
+        for free in (i for i in range(4) if i not in selected):
+            c = [0]*4
+            c[free] = 1
+            for j, i in enumerate(selected):
+                c[i] = determinant([
+                    [r[l] if l != j else -full[free] for l in range(2)]
+                    for r, full in zip(pivot, rows)
+                ]) * inv(d) % prime
+            f = [sum(t * b[i] for t, b in zip(c, basis) if i < len(b)) % prime
+                 for i in range(6)]
+            assert f[0] == 0 and not evaluate(f, tau)
+            assert not J(f, tau) and not J(integral(f), a)
+            U.append(f)
+
+        read = {x: [evaluate(f, x) for f in U] for x in E}
+        primitive = {x: [J(f, x) for f in U] for x in E}
+        cubics = []
+        for T in combinations(E, 3):
+            q = [0]*4
+            for x in T:
+                t = [inv(prod(x-y for y in T if y != x) % prime)]
+                for f in [primitive[x], *(read[y] for y in T if y != x)]:
+                    t = multiply(t, f)
+                q = [(v+w) % prime for v, w in zip(q, t)]
+            cubics.append(q)
+        shifts = [q + [0] for q in cubics] + [[0] + q for q in cubics]
+        for choice in combinations(range(len(shifts)), 5):
+            d = determinant([shifts[i] for i in choice])
+            if d:
+                break
+        else:
+            raise AssertionError((a, tau, cubics))
+        minors.append(d)
+    return (len(pivots), prod(pivots) % prime, prod(minors) % prime)
+
+if '--physical-eleven-last-old-a-binary' in __import__('sys').argv[1:]:
+    S = [26138, 39768, 49844, 50436, 60512, 74142]
+    receipt = _physical_eleven_binary_passive_primitive(100279, S, permutations(S, 2))
+    assert receipt == (30, 18354, 27090)
+    print("last old a, binary quartic", *receipt)

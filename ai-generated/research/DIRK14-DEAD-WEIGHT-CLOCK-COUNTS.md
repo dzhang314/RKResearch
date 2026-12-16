@@ -16298,10 +16298,10 @@ widths are not addressed.
 Keep the exact width-twenty, six-proper, twelve-dead, live-literal-origin
 real ordinary DIRK14 mask. Let the first proper weighted row be physical
 eleven at \(a\), with \(M=0\), one strict old \(a\) whose cube is zero, and
-two strict cubic-active labels off \(a\). We leave only \(\kappa\delta\ne0\)
-with either old \(a\) last passively or the later mate of the passive repeat
-last and its earlier mate seeded. This is not a one-active or a multiple-old
-current result.
+two strict cubic-active labels off \(a\). The column tests below leave only
+\(\kappa\delta\ne0\), with either old \(a\) last passively or the later mate of
+the passive repeat last and its earlier mate seeded. Section 18.42 rules out
+the first of these. This is not a one-active or a multiple-old current result.
 
 **Actual passive bank.** Use §18.5's \(\beta,\mathfrak w\),
 \(H=XP_S\), current diagonal \(\delta\), and
@@ -16388,7 +16388,8 @@ is there as well. Write \(Q_l=H/(X-l)\).
   quadratic correction to vanish at \(\tau\). Thus \(JU(\tau)=0\) and
   \(JU\in U\mathcal P_1\) on \(S\setminus\{l,\tau\}\). The cleared
   triple cofactors and the shared five-row minors exclude \(l\ne a\).
-  For \(l=a,\delta=0\), add \(Jp(a)=0\); the same test excludes this case.
+  For \(l=a,\delta=0\), the replay retains the historical check with
+  \(Jp(a)=0\). Section 18.42 now handles all \(l=a\), independently of it.
 * If the last site is the measured \(\tau\)-mate and the earlier spare
   is unseeded, use \(U=\alpha Q_\tau-p\). The earlier spare has nonzero
   \(z_s\); the zero earlier column kills the correction at \(\tau\).
@@ -16442,3 +16443,47 @@ spare and zero-diagonal last \(a\), are
  (120,45,67535,91372),\ (30,165,44566,4370),\
  (30,55,90143,13272),\ (30,45,90143,63298),\ (30,8,92721,48087).
 \]
+
+
+### 18.42. The last passive site cannot be the old current
+
+Keep exactly the two-active mask and actual bank of §18.41. We exclude the
+last passive singleton being old \(a\), for arbitrary actual seed at the
+earlier mate and all \(\kappa,\delta\). Let \(D=S\setminus\{a\}\),
+\(E=D\setminus\{\tau\}\), \(Q_a=XP_D\), and
+\[
+ U=\alpha Q_a-p\in X(X-\tau)\mathcal P_3 .
+\]
+The genuine current-inclusive moment for \(Ch\) in §18.41 gives
+\(J((X-a)U)(a)=0\), or \(J^2U(a)=0\).
+
+Before old \(a\), the actual fifth \(h=(C-\tau)z\) agrees passively with
+\(-U(C)g\), including both physical \(\tau\)-reads and the literal zero.
+Compensate the two actual dirty inputs by their true fourth axes, advance
+the fifth and subtract the true degree-five discrepancy of \(-U\).
+This gives a genuine sixth with scalar reads \(-JU(C)g\) on that strict
+crop; no fit is claimed at either \(a\)-site. The typed \(\tau\)-difference
+kills scalar reads and detects \(z\), so the quadratic multiplier in
+\(z\mathcal P_2\) has root \(\tau\). The unit-seeded \(\tau\)-site gives
+\(JU(\tau)=0\), and on the four other reads \(JU\in U\mathcal P_1\), since
+\(U(x)=-(x-\tau)z_x\) there. If \(U=0\), \(z\) is supported only on the
+\(a,\tau\) fibres. Then \(z\mathcal P_1\) is at most a line or contains
+both clock components, contrary to its two-dimensional no-eigenline
+bank. In particular no candidate read is divided.
+
+The two primitive rows on \(X(X-\tau)\mathcal P_3\) have a nonzero fixed
+pivot and leave two homogeneous coefficients. The cleared affine
+conditions on the four triples \(T\subset E\) are the cubics
+\[
+ \sum_{x\in T}\frac{JU(x)}{P_T'(x)}
+                  \prod_{y\in T\setminus\{x\}}U(y)=0 .
+\]
+The products of these cubics by the two variables span all five binary
+quartics. The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-eleven-last-old-a-binary}\) gives
+\(30/18354/27090\) at \(100279\) (ordered roles, moment pivots, full
+coefficient minors). The split-place lift §13 then contradicts \(U\ne0\).
+This replaces separate last-\(a\) seed chronology and its legacy
+zero-diagonal test, but does not replace the last-\(\tau\) tests or old
+replay modes. The only unresolved §18.41 orientation has the later
+\(\tau\)-mate last with earlier nonzero seed and \(\kappa\delta\ne0\).

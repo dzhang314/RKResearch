@@ -22,7 +22,9 @@ open scoped Matrix
 
 variable {K : Type*} [Field K] {d g : ℕ} {κ η : Type*}
 
-private theorem prefix_primitive_local (P : ResidualBand K d g)
+/-- The primitive restriction on an anchored full column is the literal
+physical primitive, including before the sampled suffix. -/
+theorem ResidualBand.anchored_prefix_primitive_local (P : ResidualBand K d g)
     (tri : ∀ i j, i.val < j.val → P.B i j=0)
     {c : ℕ} (v : Fin (d+1) → K) (head : v 0=0) :
     let I := PhysicalPrefix (d+1) c
@@ -85,7 +87,7 @@ theorem ResidualBand.actual_chain_sample_with_later_reads (P : ResidualBand K d 
     have head : P.powerColumn (j i) 0=0 := pos _ (fun eq =>
       (Nat.ne_of_gt (by dsimp [j]; omega)) (congrArg Fin.val eq))
     have loc : ρ (P.primitiveMatrix.mulVecLin (P.powerColumn (j i))) = M.mulVecLin (raw i) :=
-      prefix_primitive_local P tri _ head
+      P.anchored_prefix_primitive_local tri _ head
     have sc : (((j i).val+1 : ℕ):K)=(((s+1 : ℕ):K)+(i.val:K)) := by
       change ((s+i.val+1:ℕ):K) = ((s+1:ℕ):K)+ (i.val:K)
       simp only [Nat.cast_add,Nat.cast_one]

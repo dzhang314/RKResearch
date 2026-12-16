@@ -19,7 +19,7 @@ variable {K β : Type*} [Field K] [Fintype β] [DecidableEq β]
 /-- No primitive-factor division is needed to prove divisibility:
 test the cleared identity one step before the affine factor's
 root. The nonzero diagonal makes the preceding factor nonzero. -/
-private theorem affine_clearing_dvd
+theorem scalar_affine_clearing_dvd
     {K : Type*} [Field K] (s Q : K[X]) (y c β τ d : K)
     (c0 : c ≠ 0) (τ0 : τ ≠ 0)
     (cleared :
@@ -161,7 +161,7 @@ theorem rational_scalar_row_continuation
         have eqA : A=C y := by simp [A,a₀]
         refine ⟨C y⁻¹*N,?_⟩
         rw [eqA,← mul_assoc,← map_mul,mul_inv_cancel₀ y₀,map_one,one_mul]
-      · exact affine_clearing_dvd s Q y a δ μ ε a₀ μ₀ cleared
+      · exact scalar_affine_clearing_dvd s Q y a δ μ ε a₀ μ₀ cleared
     obtain ⟨p,hp⟩ := div
     refine ⟨p,?_⟩
     apply (smul_right_injective _ (RatFunc.algebraMap_ne_zero az))

@@ -1232,7 +1232,7 @@ def _proper_lobatto_pool_ops():
     return X,p,poly,inv,D5,D5p,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result
 
 
-def two_escape_proper_two_local_final_host():
+def two_escape_proper_two_local_final_host(marker=None):
     """True proper two-local final-host tail and proper mixed anchor checks."""
     (X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result
      )=_proper_lobatto_pool_ops()
@@ -1298,6 +1298,9 @@ def two_escape_proper_two_local_final_host():
         B3=interp(roots[:4],J)
         assert B3.eval(roots[4])%p==J(roots[4]) and B3.degree()==3
         zero_clock.append(int(B3.eval(1))%p)
+
+        if marker is not None:
+            marker("final", B3, P0, a, s)
 
         halves.append(_proper_double_anchor_norm(B3.monic(),[P0.nth(j) for j in range(6)]))
 
@@ -1519,7 +1522,7 @@ if '--two-escape-proper-two-local-raw-zero' in _host_args:
     two_escape_proper_two_local_repeated_zero()
 
 
-def two_escape_proper_two_local_living_repeated(ops):
+def two_escape_proper_two_local_living_repeated(ops, marker=None):
     """Genuine repeated checkpoint at a proper second host."""
     from sympy import Poly, symbols
     from sympy.polys.agca.extensions import FiniteExtension
@@ -1595,6 +1598,8 @@ def two_escape_proper_two_local_living_repeated(ops):
         gv=[base.convert((c0*z-c1)%p) for z in knots]
         assert all(gv)
         B3,P0=shapes(base,gv)
+        if marker is not None:
+            marker("repeat", B3, P0, a, s)
         tests[3].append(int(B3.eval(1))%p)
         tests[4].append(int(P0.nth(1))%p)
         tests[5].append(int(half_root(B3,P0))%p)
@@ -1616,6 +1621,8 @@ def two_escape_proper_two_local_living_repeated(ops):
             gv=[K.convert(T(z))*prod((K.convert(v)-e for v in knots if v!=z),
                                       start=K.one) for z in knots]
             B3,P0=shapes(K,gv)
+            if marker is not None:
+                marker("one-mark", B3, P0, a, s, factor)
             norm=half_root(B3,P0)
             tests[7].append(int(factor.monic().resultant(Poly(norm,E,modulus=p)))%p)
 
@@ -1675,6 +1682,15 @@ if '--two-escape-proper-two-local-living-origin' in _host_args:
     two_escape_proper_two_local_living_repeated(_living_ops)
     two_escape_proper_two_local_living_distinct(_living_ops)
     two_escape_proper_two_local_living_late(_living_ops)
+
+
+if '--two-escape-proper-two-head-marker' in _host_args:
+    from erk12_two_head_marker import MarkerAudit
+
+    _marker=MarkerAudit()
+    two_escape_proper_two_local_final_host(_marker)
+    two_escape_proper_two_local_living_repeated(_proper_lobatto_pool_ops(), _marker)
+    _marker.finish()
 
 
 def two_escape_five_critical():

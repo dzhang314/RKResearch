@@ -921,4 +921,89 @@ in the test.
 Thus in the measured live16/live17 repeat exactly one of
 13 and 14 must be raw: both raw are excluded by the paid
 Hermite support guard, and both living by this test. The
-one-raw phase and the unrestricted interval remain open.
+next check treats the guarded one-raw phase.
+
+
+## The last one-raw live16 inventory
+
+Keep the same measured repeat and all-six seeded prefix. With
+16 and 17 living, 15 is raw because it shares the clock of 16;
+exactly one of 13/14 is now raw. Let \(z\)
+be its label, \(l\) the other label of 13/14, and \(g\) the
+earlier proper living label. The six proper living labels
+are \(a,f,l,g,u,t\). They occupy the six earlier seeded
+positions by the same paid indicator test, so the actual
+first two have distinct labels among \(a,l,g,u,t\).
+
+Reuse **only the first substituted-root polynomial** of
+the corresponding preceding raw16 calculation:
+
+* **11 raw, 12 living.** The disjoint actual \(U\)-masks
+  still give \(U_{11}=0\). The true grade-eight product
+  \(r_0\odot F_3\) can now read only at raw 15 and the
+  raw \(z\)-read, rather than raw 16 and that read.
+  Both are active with different clocks, so \(hP_1\)
+  kills both. The same nonzero \(h\)-pool at \(z\)
+  gives \(r_{0,z}\ne0\), hence \(U|_z=0\); the local
+  anchored raw kernel prohibits a second active raw
+  there. Thus the living mate is \(g\) or literal origin
+  with reflected clock 1. At \(z=g\), the numerical
+  roots are again \(a,f,v_*,w_*,u,t\), so the preceding
+  p79 good place already excludes them. At \(z=1\),
+  the two common tap equations give
+  \(l=B_0(a-1)/(B_0-r_n)\) as before. Its nonzero
+  denominator and actual membership in \(K_{af}\)
+  give just the first origin-mate norm.
+
+* **11 living, 12 raw.** The \(E_6\) indicator at \(f\),
+  corrected at the four core pivots, still measures
+  solely the living 11 tap in \(U_A A\).
+  The four-node Hermite interpolation on \(a,l,u,t\)
+  again recovers \(g=n/d\), with nonzero \(d\), from
+  \(K_l(a)/K_l(f)=Q_0(a)/Q_0(f)\), \(K_l=(y-l)(y-u)(y-t)\).
+  In particular \(d^4K_{af}(n/d)=0\) gives just the
+  first living-11 norm, with the same actual nonzero
+  factors \(f-a,K_{af}(a),K_{af}(f)\) removed.
+
+These are conditions on the actual recovered root, not the
+second triple test that used the two-node moment (4). In
+particular both first norms still apply with 16 living.
+Neither placement assumes \(U_{12}=0\).
+
+The [same exact replay](erk12-seventh-phase-live17-raw16.py)
+with \(\texttt{--live16-one}\) uses the exact \(a\)-valuations
+of the two first integer norms to obtain their residuals
+of degrees 128 and 260. Each irreducibility certificate is
+by degree-preserving modular factorization and intersection
+of possible factor degrees as above. For degree 128 use
+primes 13,19,43; for degree 260 use 13,23,47.
+At a simple residue of the actual irreducible \(a\)-field,
+the unit-leading \(G_0\) makes \(f\) integral and the
+linear specialized gcd with the first substituted-root
+polynomial fixes its reduction. The unit-leading
+\(K_{af}\) splits simply, so all four roots reduce
+distinctly. The exact residues are
+\[
+\begin{array}{c|r|r|r|c|c}
+ &p&\bar a&\bar f&K_{af}\text{ roots}&
+   (\operatorname{lc}_f G_0,\operatorname{lc}_y K_{af})\\
+ z=1&137&16&93&7,40,87,108&127,30\\
+ \text{living 11}&43&35&19&2,9,22,42&30,24 .
+\end{array}
+\]
+On \(\bar a\) followed by the four quartic roots,
+the same integer cofactor model has readings
+\((66,61,119,135,88)\) and \((7,3,21,1,39)\)
+respectively. The true first-two calibration tests have
+twenty ordered distinct candidates in each case. The
+product of their cross-multiplied differences is 106
+modulo 137 and 42 modulo 43. Neither place permits a
+fit. All exact polynomial divisions were made before
+reducing, and the unknown true scalar scale cancels.
+
+This finishes the **measured six-active-label,
+eight-distinct-living 11/12 repeat** in the actual
+rank-sixteen wholly raw rank-one fifth chart. It does
+not assert that the measured original-data ingress holds
+in every width-19 method; the unrestricted interval
+remains 19–20.

@@ -145,11 +145,12 @@ def check_single(label,num,den,divisor,bidegrees,shape):
     assert s.gcd(N,s.Poly(R,a,modulus=p))==s.Poly(a**valuation,a,modulus=p)
     assert s.gcd(N,s.Poly(reduced,a,modulus=p)).is_one
     print(label, ": exact degree",degree,"a-valuation",valuation,"modular degree",mod_degree)
+    return H,reduced.primitive()[1]
 
 
 # Raw11/living12, with the offpole raw label at the literal origin.
 one=s.Poly(1,f,a)
-check_single("origin mate",B*(ax-1),B-nr,one,[(20,16),(32,26)],(200,72,515,352))
+Horigin,Rorigin=check_single("origin mate",B*(ax-1),B-nr,one,[(20,16),(32,26)],(200,72,515,352))
 
 # Living11/raw12, with an actual E6 indicator estimating the tap.
 Q0_scaled=y*(6*y*y-15*a*y+10*a*a)  # 120 times M(y)/y in the common tap
@@ -160,7 +161,7 @@ ka=s.Poly(K.as_expr().subs(y,a),f,a)
 kf=s.Poly(K.as_expr().subs(y,f),f,a)
 den=(qa*kf-qf*ka).exquo(fx-ax)
 num=(ax*qa*kf-fx*qf*ka).exquo(fx-ax)
-check_single("living11 indicator",num,den,ka*kf,[(28,20),(68,50)],(308,48,167,760))
+Heleven,Releven=check_single("living11 indicator",num,den,ka*kf,[(28,20),(68,50)],(308,48,167,760))
 
 
 # Optional complementary good-place check, sharing K, G and m2,...,m6.
@@ -183,28 +184,36 @@ def check_live16_both():
     assert norm.degree()==384 and min(i for (i,),_ in norm.terms())==108
     R=norm.exquo(s.Poly(a**108,a)).primitive()[1]
     assert R.degree()==276
-    possible=set(range(277))
-    for prime,want in [(19,[7,36,233]),(29,[17,259])]:
-        Rp=s.Poly(R,a,modulus=prime)
-        assert Rp.degree()==276
-        degrees=sorted(q.degree() for q,i in Rp.factor_list()[1] for _ in range(i))
+
+    verify_place("both 13/14 live",R,E0,[(19,[7,36,233]),(29,[17,259])],
+                 (79,34,51,[7,8,49,68],None,30,40,[64,71,2,58,39],63))
+
+
+def verify_place(label,R,H,factor_degrees,place):
+    degree=R.degree()
+    possible=set(range(degree+1))
+    for prime,want in factor_degrees:
+        Hp=s.Poly(R,a,modulus=prime)
+        assert Hp.degree()==degree
+        degrees=sorted(q.degree() for q,i in Hp.factor_list()[1] for _ in range(i))
         assert degrees==want
         sums={0}
         for d in degrees:
             sums|={j+d for j in sums}
         possible&=sums
-    assert possible=={0,276}
+    assert possible=={0,degree}
 
-    p=79
-    A0,F0=34,51
-    Rp=s.Poly(R,a,modulus=p)
-    assert Rp.degree()==276 and Rp.eval(A0)%p==0 and Rp.diff().eval(A0)%p
-    Gp=s.Poly(G.as_expr().subs(a,A0),f,modulus=p)
-    Ep=s.Poly(E0.as_expr().subs(a,A0),f,modulus=p)
-    assert Gp.degree()==6 and Gp.LC()%p==30 and s.gcd(Gp,Ep)==s.Poly(f-F0,f,modulus=p)
-    Kp=s.Poly(K.as_expr().subs({a:A0,f:F0}),y,modulus=p)
-    xs=[7,8,49,68]
-    assert Kp.degree()==4 and Kp.LC()%p==40 and Kp.monic()==s.Poly(s.prod(y-x for x in xs),y,modulus=p)
+    prime,A0,F0,xs,derivative,flc,klc,values,want_product=place
+    Rp=s.Poly(R,a,modulus=prime)
+    assert Rp.degree()==degree and Rp.eval(A0)%prime==0 and Rp.diff().eval(A0)%prime
+    if derivative is not None:
+        assert Rp.diff().eval(A0)%prime==derivative
+    Gp=s.Poly(G.as_expr().subs(a,A0),f,modulus=prime)
+    Hp=s.Poly(H.as_expr().subs(a,A0),f,modulus=prime)
+    assert Gp.degree()==6 and Gp.LC()%prime==flc and s.gcd(Gp,Hp)==s.Poly(f-F0,f,modulus=prime)
+    Kp=s.Poly(K.as_expr().subs({a:A0,f:F0}),y,modulus=prime)
+    assert Kp.degree()==4 and Kp.LC()%prime==klc
+    assert Kp.monic()==s.Poly(s.prod(y-x for x in xs),y,modulus=prime)
     assert len({A0,F0,*xs,0,1})==8
 
     # Projective cofactor scalar, not algebraicity of the true head scale.
@@ -212,21 +221,20 @@ def check_live16_both():
     bank=gram.inv()*s.Matrix([m2,m3,m4,m5,m6])
     P=s.Poly((1-y)*sum(c*y**i for i,c in enumerate(bank)),y,f,a).primitive()[1]
     assert all(c.is_Integer for c in P.coeffs())
-    Pp=s.Poly(P.as_expr().subs({a:A0,f:F0}),y,modulus=p)
-    clock=[A0,*xs]
-    reads={x:int(Pp.eval(x))%p for x in clock}
-    assert [reads[x] for x in clock]==[64,71,2,58,39]
+    Pp=s.Poly(P.as_expr().subs({a:A0,f:F0}),y,modulus=prime)
+    clocks=[A0,*xs]
+    reads={x:int(Pp.eval(x))%prime for x in clocks}
+    assert [reads[x] for x in clocks]==values
     product=1
-    for x in clock:
-        for z in clock:
+    for x in clocks:
+        for z in clocks:
             if x!=z:
                 X,Y=1-x,1-z
-                d=(reads[z]*X**5-reads[x]*Y**3*(6*Y**2-15*X*Y+10*X**2))%p
+                d=(reads[z]*X**5-reads[x]*Y**3*(6*Y**2-15*X*Y+10*X**2))%prime
                 assert d
-                product=product*d%p
-    assert product==63
-    print("live16/live17 both 13/14 live:",R.degree(),p,A0,F0,xs,
-          "leading G,K and calibration product",Gp.LC()%p,Kp.LC()%p,product)
+                product=product*d%prime
+    assert product==want_product
+    print("live16/live17",label,degree,prime,A0,F0,xs,"ratio product",product)
 
 
 if __name__ == '__main__':
@@ -234,3 +242,12 @@ if __name__ == '__main__':
 
     if '--live16-both' in sys.argv:
         check_live16_both()
+    if '--live16-one' in sys.argv:
+        # Only the first substituted-root norm, independent of the
+        # extra triple relation used by the earlier raw16 exclusions.
+        verify_place("origin mate",Rorigin,Horigin,
+                     [(13,[1,1,2,20,47,57]),(19,[2,2,3,24,37,60]),(43,[5,6,11,12,94])],
+                     (137,16,93,[7,40,87,108],121,127,30,[66,61,119,135,88],106))
+        verify_place("living11 indicator",Releven,Heleven,
+                     [(13,[1,1,2,11,14,15,75,141]),(23,[2,2,2,3,4,11,19,57,160]),(47,[1,6,126,127])],
+                     (43,35,19,[2,9,22,42],40,30,24,[7,3,21,1,39],42))

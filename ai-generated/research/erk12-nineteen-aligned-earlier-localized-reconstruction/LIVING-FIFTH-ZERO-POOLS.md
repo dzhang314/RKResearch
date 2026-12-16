@@ -1,6 +1,6 @@
 # Clock pools for a nonzero living fifth profile
 
-In the real ordinary order-12, width-19, aligned earlier-localized case with a raw nonunit pole, suppose \(F_3\subseteq U\), \((f_5,f_6)=(5,7)\), and the fifth pure space has a living read. The weighted-head fit below makes \(U\) raw, then gives a shared clock-fibre rank argument. When all ordinary \(h\)-clock pools vanish, head length three runs out of active sites. Head length two reduces to seven opposite-weight clock pairs; the forced early repeat and the paid sixth conditions then contradict the quadrature rule. At head length one, a constant multiplier and zero pools force a living literal origin and exclude active numerical endpoints. These are scoped zero-pool results. The unrestricted lower bound is unchanged.
+In the real ordinary order-12, width-19, aligned earlier-localized case with a raw nonunit pole, suppose \(F_3\subseteq U\), \((f_5,f_6)=(5,7)\), and the fifth pure space has a living read. The weighted-head fit below makes \(U\) raw, then gives a shared clock-fibre rank argument. When all ordinary \(h\)-clock pools vanish, head length three runs out of active sites. Head length two reduces to seven opposite-weight clock pairs; the forced early repeat and the paid sixth conditions then contradict the quadrature rule. At head length one, a constant multiplier and zero pools force a living literal origin and exclude active numerical endpoints. With equal endpoint weights, they also rule out a repeated third clock among the first four retained rows after the origin. These are scoped zero-pool results. The unrestricted lower bound is unchanged.
 
 ## Living fifth pure space with invariant third: raw count and an ordinary-pool exclusion
 
@@ -908,3 +908,61 @@ polynomials in \(w_0\) of degrees 16 and 68 with gcd one.
 No leading coefficient of the interpolant is divided, so
 linear and constant cases are included. There is no common
 finite root, even at an intermediate degree drop.
+
+### Complementary symmetric placement: a full reflected pair
+
+Keep the symmetric repeated-third hypotheses, but let the first
+three centered clocks contain a full reflected pair. Write them
+as \(\sqrt v,-\sqrt v,s\), leaving \(\sqrt w,-\sqrt w,-s\).
+Here \(s\) is the lone selected clock, not its chronological
+index. The true fifth is fresh by the preceding grade-six test.
+The six centered labels are distinct and avoid \(0,\pm1\);
+in particular \(v(1-v)(v-s^2)(1+s)\ne0\).
+
+The selected \(Q\) is \((t+1)(t^2-v)(t-s)\).
+Modulo \(t^2-v\), write \(J_2\equiv U+Bt\) and
+\(Q'\equiv m+nt\), where \(m=2(1-s)v,\ n=2(v-s)\).
+The target is \(\widetilde T'\equiv e+gt\), where
+\(e=165v^2-90v+5,\ g=e+33v^2-30v+5\).
+The two equations for \(U,B\) have determinant
+\(m^2-vn^2=4v(1-v)(v-s^2)\ne0\).
+The actual read at \(-1\) is \(8/[(1-v)(1+s)]\) and fixes
+the quadratic coefficient (subtract \(U-B\) and divide by
+\(1-v\)). This gives numerator coefficients \(j_0,j_1,j_2\)
+over a common true nonzero denominator. The remaining
+interpolation condition is \(J_2(s)Q'(s)=\widetilde T'(s)\).
+
+The centered pencil coefficients applied to
+\((t^2-v)(t^2-s^2)(t^2-w)\) give \(Dw=N,\ Ew=M\), where
+\[
+ D=1-21vs^2,\quad N=10/11-v-s^2,\quad
+ E=v+s^2-14vs^2,\quad M=5/33-vs^2 .
+\]
+Thus \(NE-MD=0\) is necessary. The fresh fifth either gives
+\(j_0-sj_1+s^2j_2=0\) (the mate \(-s\)) or
+\[
+             (Dj_0+Nj_2)^2-DN j_1^2=0
+\]
+(the other reflected pair). The latter follows by clearing
+the original equation \((j_0+w j_2)^2-w j_1^2=0\) using
+\(Dw=N\), with **no division by \(D\)**. If \(D=0\), the
+actual equations instead require \(N=0\), \(E=8/33\) and
+\(w=3/7\); the cleared implication is still necessary.
+
+The [same replay](../erk12-seventh-phase-nonlobatto-pencil.py)
+uses \(NE-MD\) in the three formal \(v\)-resultants with the
+interpolation condition and the two fifth choices. Their exact
+degrees in \(s\) are 26, 16 and 56. The first gcd is
+\((21s^4-14s^2+1)(33s^4-30s^2+5)\), for the mate;
+the second is \(s^2(33s^4-30s^2+5)\), for the other pair.
+No specialized leading degree is required. \(s=0\) is excluded,
+and \(33s^4-30s^2+5=0\) at \(s\ne0\) would make \(D_5=0\)
+at an actual pencil root, contradicting coprimality with \(L_6\).
+At the remaining mate factor \(21s^4-14s^2+1=0\), the
+symmetric equation specializes to
+\((5s^2-1)v=s^2-3/7\). Here \(5s^2-1\ne0\), so the
+factor equation gives \(vs^2=1/21\), \(v+s^2=2/3\).
+This is infeasible in the original equations: \(D=0\)
+but \(N=8/33\ne0\). Thus both fresh fifth options fail.
+
+Together the two reflection-pair selections exhaust the equal-endpoint-weight repeated-third case. The distinct-fourth and unequal-endpoint-weight cases remain open.

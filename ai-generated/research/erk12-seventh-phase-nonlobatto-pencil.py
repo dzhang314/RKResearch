@@ -130,3 +130,54 @@ def symmetric_paired_fifth():
 
 
 symmetric_paired_fifth()
+
+
+# The same fifth consumer when the selected clocks include a mirror pair.
+def symmetric_paired_fifth_full_reflection():
+    import sympy as p
+
+    v, s, t = p.symbols("v s t")
+    T=(t+1)*(33*t**5-30*t**3+5*t)
+    ep=165*v*v-90*v+5
+    gp=ep+33*v*v-30*v+5
+    m, n=2*(1-s)*v, 2*(v-s)
+    delta=4*v*(1-v)*(v-s*s)
+    U, B=m*ep-n*v*gp, m*gp-n*ep
+    d0=(1-v)**2*(1+s)
+    C=8*delta-(1-v)*(1+s)*(U-B)
+
+    def exact(P, divisor):
+        return p.Poly(P,v,s,domain=p.QQ).exquo(p.Poly(divisor,v,s)).as_expr()
+
+    def primitive(P):
+        return p.Poly(P,v,s).clear_denoms()[1].primitive()[1].as_expr()
+
+    j0,j1,j2,den=[exact(h,2*(v-1)) for h in
+                 (d0*U-v*C,d0*B,C,d0*delta)]
+    at_single=(j0+j1*s+j2*s*s)*(s+1)*(s*s-v)-den*p.diff(T,t).subs(t,s)
+    membership=primitive(exact(at_single,(s+1)*(s*s-v)))
+    at_mate=primitive(exact(j0-j1*s+j2*s*s,s*s-v))
+
+    D,N=1-21*v*s*s,p.Rational(10,11)-v-s*s
+    E,M=v+s*s-14*v*s*s,p.Rational(5,33)-v*s*s
+    sym=primitive(N*E-M*D)
+    other=primitive((D*j0+N*j2)**2-D*N*j1*j1)
+
+    def project(P):
+        return p.Poly(p.resultant(sym,P,v),s).primitive()[1]
+
+    R,Rm,Rp=map(project,(membership,at_mate,other))
+    H=21*s**4-14*s*s+1
+    Z=33*s**4-30*s*s+5
+    assert (R.degree(),Rm.degree(),Rp.degree())==(26,16,56)
+    assert R.gcd(Rm).monic()==p.Poly(H*Z,s).monic()
+    assert R.gcd(Rp).monic()==p.Poly(s*s*Z,s).monic()
+    # At the only unguarded projected factor, the original linear equation
+    # D*w=N is inconsistent. Verify the reduced symmetric equation here.
+    C0=-33*(N*E-M*D)
+    assert p.rem(C0-(8*(5*s*s-1)*v-8*(s*s-p.Rational(3,7))),H,s)==0
+    assert p.Rational(21,25)-p.Rational(14,5)+1!=0
+    print("symmetric full reflected pair: degrees 26/16/56, both fifth choices excluded")
+
+
+symmetric_paired_fifth_full_reflection()

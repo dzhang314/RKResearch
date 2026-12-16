@@ -222,14 +222,30 @@ Here \(\bar r=s,\ \bar s=r\). When just one endpoint is distinguished, instead p
 The three homogeneous coordinates are then \((u_0,u_1,t)\), physically \(u_1=1\) and \(t=(D_s-\delta_s)/H(s)\). This is legitimate because the first two clocks differ from \(s\); no nonexistent endpoint model at the intermediate \(s\) is used. In both cases, for example,
 \((D_y-\delta_s)/(y-s)=M_{s1}-zM_{s0}\).
 
-Put \(\Psi_x(K)=D_x F(K)_x/Q(x)\) for \(x=y,z\) and \(\Xi(K)=(\Psi_z(K)-\Psi_y(K))/(z-y)\). The [shared endpoint divided-difference formula](SDIRK16-NONSPARSE-TERMINAL.md#a-shared-divided-difference-row) writes, for \(h_0+h_1X+h_2X^2\) the quotient of \(K\) by \(Q\),
-\[
- \Xi(K)= A_0h_0+A_1h_1+A_2h_2+
-       K(r)M_{r0}/(r-s)+K(s)M_{s0}/(s-r).
-\]
-In the quadratic-quotient term this uses the exact scalar relation \(A_2=(y+z)A_1-yzA_0\). Also \(D_y=A_1-zA_0,\ D_z=A_1-yA_0\), so \(\Delta=A_1^2-A_0A_2=D_yD_z\ne0\) at a physical frame.
+Put \(\Psi_x(K)=D_x F(K)_x/Q(x)\) for \(x=y,z\) and \(\Xi(K)=(\Psi_z(K)-\Psi_y(K))/(z-y)\).
 
-Use \(\mu=J-I\) and set \(f=\Xi(\mu1),\ g=\Xi(\mu X),\ c=\Xi(\mu Q),\ C_0=\Xi(\mu(XQ))\). Write \(\Psi_y(K)=u_K-zv_K\) for \(K=1,X\), where \(u_K=K(r)M_{r1}/(r-s)+K(s)M_{s1}/(s-r)\), and \(v_K\) uses index zero. The \(u_K\)'s are row coefficients, not the homogeneous hull coordinate. The actual first two primitive rows make \(\Xi(\mu K)\) proportional to \(\Psi_y(K)\): after scaling by \(D_x/Q(x)\) the correction line cancels on subtraction, and only the second strict tap times the first read remains. Since \(\Psi_y(Q)=D_y,\ \Psi_y(XQ)=yD_y\), the true conditions are \(C_0=cy,\ D_y f=c\Psi_y(1),\ D_y g=c\Psi_y(X)\). They hold also when \(c=0\), with \(C_0=f=g=0\) there.
+Write \(\zeta_j=(D_j-\delta_j)/H(j)\) at a distinguished \(j\). At an actual endpoint \(j\) this is \((j-\bar j)W_2(j)/P_j(j)\), where \(\bar j\) is the other distinguished label. At the other distinguished **nonendpoint**, \(\zeta_j\) is the free read; no model value there is presumed. Define
+\[
+ {\cal N}_{W_2}(K)=\mathcal M(W_2K)
+   -\frac{\zeta_r}{r-s}K(r)-\frac{\zeta_s}{s-r}K(s).
+\]
+The [divided difference](SDIRK16-NONSPARSE-TERMINAL.md#a-shared-divided-difference-row) \(\Xi(K)\) is exactly \({\cal N}_{W_2}(K)\) for \(\deg K\le4\). Indeed the quotient term is \(\mathcal M(W_2 Q\operatorname{quo}_Q K)\); the two \(M_{j0}\) terms give the affine interpolation remainder in that same moment and the two subtracted reads above. This also works with a scaled complementary hull and the same scale on both reads, including the free read in the one-outside fourth comparison.
+
+More explicitly, for cubic \(K\) the physical first two rescaled means are
+\[
+ \Psi_y(K)={\cal N}_{W_2}((X-z)K),\qquad
+ \Psi_z(K)={\cal N}_{W_2}((X-y)K).
+\]
+For the quotient part, multiplying an affine function of \(X\) by \(W_2 Q(X-z)\) replaces that function by its value at \(y\), since \(\mathcal M(W_2 Q(X-y)(X-z))=0\). For the affine interpolation remainder, the coefficient at the distinguished \(j\) follows from
+\[
+ (D_y-\delta_j)/(y-j)
+ =\mathcal M(W_2(X-z)(X-\bar j))-(j-z)\zeta_j .
+\]
+The same identity holds when \(r\) is terminal, or when \(r\) is the distinguished penultimate with its actual \(R_r+\eta V_T\) model; it uses only the true own read. This replaces the duplicated quotient computation and does not enlarge its paid degree range.
+
+The exact scalar relation is \(A_2=(y+z)A_1-yzA_0\). Also \(D_y=A_1-zA_0,\ D_z=A_1-yA_0\), so \(\Delta=A_1^2-A_0A_2=D_yD_z\ne0\) at a physical frame.
+
+Use \(\mu=J-I\) and set \(f=\Xi(\mu1),\ g=\Xi(\mu X),\ c=\Xi(\mu Q),\ C_0=\Xi(\mu(XQ))\). Write \(\Psi_y(K)=u_K-zv_K\) for \(K=1,X\), where \(u_K={\cal N}_{W_2}(XK)\), \(v_K={\cal N}_{W_2}(K)\). The \(u_K\)'s are row coefficients, not the homogeneous hull coordinate. The actual first two primitive rows make \(\Xi(\mu K)\) proportional to \(\Psi_y(K)\): after scaling by \(D_x/Q(x)\) the correction line cancels on subtraction, and only the second strict tap times the first read remains. Since \(\Psi_y(Q)=D_y,\ \Psi_y(XQ)=yD_y\), the true conditions are \(C_0=cy,\ D_y f=c\Psi_y(1),\ D_y g=c\Psi_y(X)\). They hold also when \(c=0\), with \(C_0=f=g=0\) there.
 
 Now use \(V=cA_1-C_0A_0,\ Z=cA_2-C_0A_1,\ R_n=g_rM_{rn}-g_sM_{sn}\). At a physical hull \(V=cD_z,\ Z=zV\). The necessary homogeneous forms of degrees \(3,3,4\) are
 \[
@@ -510,3 +526,50 @@ No guard at a residue zero of \(Y\) or \(W\) is used in this polynomial test.
 For a quotient of dimension \(n(n-1)\), the rank calculation uses each constraint times every monomial in the normal-form basis \(s^ir^j\), \(i<n-1,\ j<n\). Full rank includes the constant \(1\); so no point satisfying the equations remains over any extension of the residue field. This needs neither distinct reduced roots nor a lift of the physical early clocks. The chronology is exhaustive because the two endpoints are outside and no distinguished clock can be first.
 
 The [existing endpoint-rank runner](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) with \(\texttt{--support-one-penultimate-one}\) checks both subcases. Together with the preceding terminal-one exclusion this forces \(T,\tau\ne1\) for any remaining paid kernel at \(1\) in this fixed-head nonzero-mean chart. Those chronologies and the zero-mean cases are still open here. The unrestricted real interval remains **15–17**.
+
+## Both distinguished endpoints and literal fourth-live one
+
+**Result.** Keep the real ordinary-order-ten strict SDIRK width-16 fixed-head causal nonzero-mean chart with a paid length-three mean-kernel generator supported at the literal old \(1\). If both endpoints are distinguished, \(r=T,\ s=\tau\) with \(\{r,s\}=\{a,b\}\), the fourth live clock cannot be \(1\). The first three live placements of \(1\), other endpoint types with \(T,\tau\ne1\), and the zero-mean cases are not covered here.
+
+Write \(\nu(F)=\mathcal M(F)-F(r)/P_r(r)-F(s)/P_s(s)\), and let \(P_i=\nu((X-1)X^i)\) for \(0\le i\le5\). All these moment inputs have degree at most six. Use length-four rows
+\[
+ A=(P_i),\quad B=(P_{i+1}),\quad C=(P_{i+2}),\quad
+ D=(P_{i+1}/(i+1)-P_i),\quad E=(P_{i+2}/(i+1)-P_{i+1}),
+ \qquad i=0,1,2,3 .
+\]
+For actual first, second, third clocks \(y,z,w\), the observer on \((z,y)\) has hull \((X-w)(X-1)\). Thus the initial rescaled rows span \(\langle B-wA,\ C-wB\rangle\); this follows from the signed formula on \(X^i\) and \(y\ne z\). The paid second comparison puts \(E-wD\) in this span. The actual third comparison on \((w,y)\), with complementary hull \((X-z)(X-1)\), also puts \(E-zD\) in that span. No endpoint or support-row strict coefficient is assumed zero. Since \(w\ne z\), both \(D,E\) belong to it. In particular the two old-only determinants with rows
+\[
+ (B-rA,\ B-sA,\ C-(r+s)B+rsA,\ E-jD),\qquad j=r,s,
+\]
+vanish. Also if \(p_U=U\wedge D\wedge E\) for \(U=A,B,C\), each coordinate satisfies \(p_B^2-p_Ap_C=0\): \(D\wedge E\) is a scalar multiple of \((B-wA)\wedge(C-wB)\). This includes dependent \(D,E\) and does not require a pivot or recovery of \(w\).
+
+**Old pole and two small projections.** Put \(\mathcal A=R_r(s)\) and \(v=V_r(r)\). If \(v=0\), the actual penultimate model \(R_s+\eta V_r\) with zero at \(r\) forces \(R_s(r)=0\). At the sealed simple place 1019 the degree-five polynomial \(v\) has full leader; its gcd with the \(s\)-leader of \(\mathcal A\) is one, as is its gcd with the padded \((4,2)\) \(s\)-resultant of \(\mathcal A,R_s(r)\). Thus \(r\), then \(s\), would be integral and give an impossible common residue. This checks the exceptional \(v=0\) branch without appealing to a penultimate model built by division by \(v\).
+
+Otherwise \(P_r=R_r,\ P_s=R_s-R_s(r)V_r/v\). Let \(p_r=R_r(r)\) and
+\[
+ p'=\frac{R_s(s)v-R_s(r)V_r(s)}{s-r},\qquad
+ a_r=(s-1)v,\qquad a_s=(r-s)(r-1).
+\]
+The numerator defining \(p'\) is exactly divisible. The normalization makes \(p_r,p'\ne0\) physically. For \(W_j=(X-1)(X-j)\), scale \(B-rA,E-rD\) by \(p'\) and \(B-sA,E-sD\) by \(p_r\). Their resulting rows on \(i\) are
+\[
+ \widehat B_r=p'\mathcal M(W_r X^i)-a_r s^i,\quad
+ \widehat E_r=p'\mathcal M(W_r\mu X^i)-a_r\mu_s(X^i),
+\]
+and the analogous rows \(\widehat B_s,\widehat E_s\) use \(p_r,W_s,a_s,r\). The middle row is purely \(\mathcal M(Q(X-1)X^i)\). The two normalized determinants \(G_r,G_s\) with those rows are necessary. Their raw degree caps in \((r,s)\) are \((17,12),(18,8)\): \(p'\) has caps \((4,5)\), \(p_r\) cap six in \(r\), and \(v\) cap five. One \(r\)-degree cancels in each determinant because the leading \(r\)-part of the middle row is \(-\mathcal M(W_s X^i)\), proportional to the leading \(r\)-part of \(\widehat B_s\). The \(a_s r^i\) correction is lower. Likewise one \(s\)-degree cancels against \(\widehat B_r\), whose endpoint correction is lower in \(s\). The exact caps are therefore \((16,11),(17,7)\). The padded \(s\)-resultants with \(\mathcal A\) have \(r\)-caps 86 and 82; both attain them at 1019, and their residual gcd has degree 30 in eight irreducible factors. Hence actual \(r\) is integral. The \(s\)-leader of \(\mathcal A\) is a unit at these factors, so the actual \(s\) is also integral. The common \(s\)-gcd of \(\mathcal A,G_r,G_s\) is linear in three of these fields and cubic in the other five.
+
+**Do not discard a diagonal residue.** On \(\mathcal A=0\), define the exact polynomial quotients
+\[
+ d_R=\frac{R_r(s)-R_r(r)}{s-r},\quad
+ d_V=\frac{V_r(s)-v}{s-r},\quad
+ L=\frac{p'-v d_R+\mathcal A d_V}{s-r}.
+\]
+The last numerator equals \(v\) times the difference of the two spatial divided differences of \(R_s,R_r\), minus \((R_s(r)-R_r(s))d_V\); it is divisible by \(s-r\) before any specialization. As \(p_r=(r-s)d_R\) on the actual old equation, the following are exact scaled signed moments:
+\[
+ d_Rp' P_i
+ =d_Rp'\mathcal M((X-1)X^i)
+ -v d_R\,\frac{(r-1)r^i-(s-1)s^i}{r-s}
+ +(r-1)r^i L.
+\]
+All displayed differences on the right are polynomial. Build the same \(A,B,C,D,E\) from these scaled moments and use their two determinants on \(A,B,C,D\) and \(A,B,C,E\), then the componentwise wedge equations above. This does not invert the residue of \(r-s\). In each of the three linear diagonal fibres a normalized determinant cuts the root; in each of the five cubics the joint gcd after the wedge equations is one. All necessary scaled equations therefore fail to have a common residue. This contradicts any actual frame, including one reducing to the diagonal.
+
+The [existing endpoint-rank runner](sdirk16-nonsparse-third-old-kernel-endpoint-ranks.py) checks this with \(\texttt{--support-one-fourth-both-distinguished}\). The previous modes use the same signed observer and retain their scopes. The unrestricted real strict SDIRK10 interval remains **15–17**.

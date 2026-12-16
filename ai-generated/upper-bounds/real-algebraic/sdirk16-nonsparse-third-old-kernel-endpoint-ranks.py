@@ -107,27 +107,19 @@ def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False,ratio_fre
         return Y
     A=[M([R.zero]*j+pmul(Q,W))for j in range(3)]
     A0,A1,A2=A
-    Wr=pmul([R.one*(-s),R.one],W)
-    Ws=pmul([R.one*(-r),R.one],W)
-    def jmom(j,x,P,W):
-        return M([R.zero]*j+W)-ve(W,x)*(x**j/P)
-    Nr=[jmom(j,r,dr,Wr)for j in range(3)]
-    Ns=[jmom(j,s,ds,Ws)for j in range(3)] if e is None else [
-        M([R.zero]*j+Ws)-w2*s**j for j in range(3)]
-    ir=(r-s).inverse();iss=-ir
-    u1=Nr[1]*ir+Ns[1]*iss
-    v1=Nr[0]*ir+Ns[0]*iss
-    ux=Nr[1]*(r*ir)+Ns[1]*(s*iss)
-    vx=Nr[0]*(r*ir)+Ns[0]*(s*iss)
+    ir=(r-s).inverse()
+    idr=dr.inverse()
+    ids=ds.inverse()
     def mu(H):
         return [(H[j-1]*inv0(j)if j else R.zero)-(H[j]if j<len(H)else R.zero)
                 for j in range(len(H)+1)]
-    def Xi(H0,Am=A,Mr=Nr[0],Ms=Ns[0]):
-        H=H0[:];quo=[R.zero]*3
-        for k in range(len(H)-1,1,-1):
-            t=H[k];quo[k-2]=t
-            H[k-1]=H[k-1]-t*Q[1];H[k-2]=H[k-2]-t*Q[0]
-        return sum((a*q for a,q in zip(Am,quo)),R.zero)+ve(H0,r)*Mr*ir+ve(H0,s)*Ms*iss
+    def Xi(H,WW=W,read_s=w2):
+        # Signed complementary moment. For a middle s, its free read is
+        # (D_s-delta_s)/((s-y)(s-z)) in the unscaled complementary hull.
+        sr=ve(WW,s)*ids if e is None else -read_s*ir
+        return M(pmul(WW,H))-ve(H,r)*ve(WW,r)*idr-ve(H,s)*sr
+    v1,u1,ux=[Xi([R.zero]*j+[R.one])for j in range(3)]
+    vx=u1
     f,g,c,C0=[Xi(mu(V))for V in ([R.one],[R.zero,R.one],Q,[R.zero]+Q)]
     D=A1*A1-A0*A2
     V=c*A1-C0*A0
@@ -140,10 +132,7 @@ def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False,ratio_fre
         # Third-live comparison, with fourth clock v latent:
         # complement of the (y,third) pair is (V X-Z)(X-v).
         def third(WW):
-            Aw=[M([R.zero]*j+pmul(Q,WW))for j in range(3)]
-            Mr=jmom(0,r,dr,pmul([R.one*(-s),R.one],WW))
-            Ms=jmom(0,s,ds,pmul([R.one*(-r),R.one],WW))
-            fw,gw,cw,Cw=[Xi(mu(B),Aw,Mr,Ms)for B in
+            fw,gw,cw,Cw=[Xi(mu(B),WW)for B in
                           ([R.one],[R.zero,R.one],Q,[R.zero]+Q)]
             return [((c*Z-C0*V)*D*fw0
                      -(Z*cw-V*Cw)*(u*V-v0*Z)
@@ -158,14 +147,12 @@ def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False,ratio_fre
         # other outside clock e is the outside endpoint, not a free root.
         WW=pmul([R.one*(-e),R.one],[-Z,V])
         WW=[a*(w1*s+w0)for a in WW]
-        Aw=[M([R.zero]*j+pmul(Q,WW))for j in range(3)]
-        Mr=jmom(0,r,dr,pmul([R.one*(-s),R.one],WW))
-        Ms=M(pmul([R.one*(-r),R.one],WW))-(V*s-Z)*w2
+        t=(V*s-Z)*w2
         B=([R.one],[R.zero,R.one],Q,[R.zero]+Q)
-        fw,gw,cw,Cw=[Xi(mu(H),Aw,Mr,Ms)for H in B]
+        fw,gw,cw,Cw=[Xi(mu(H),WW,t)for H in B]
         Vw,Zw=cw*A1-Cw*A0,cw*A2-Cw*A1
         U,Wrow=[u1,ux,A1,A2],[v1,vx,A0,A1]
-        raw=[Xi(H,Aw,Mr,Ms)for H in B]
+        raw=[Xi(H,WW,t)for H in B]
         read_s=[ve(mu(H),s)for H in B]
         mat=[U,Wrow,raw,read_s]
         G4=sum(((-1)**sum(j[i]>j[k]for i in range(4)for k in range(i+1,4))
@@ -177,7 +164,11 @@ def forms(K,ares,role,e=None,outside_terminal=False,*,ratio_free=False,ratio_fre
         return 2*x-one-x*x*K.convert(inv0(2))
     gr,gs=gp(r),gp(s)
     assert gr and gs
-    R0,R1,R2=(A*gr-B*gs for A,B in zip(Nr,Ns))
+    def N(j,x,b,h):
+        return M([R.zero]*j+pmul([R.one*(-b),R.one],W))-h*x**j
+    read_r=ve(W,r)*(r-s)*idr
+    read_s=ve(W,s)*(s-r)*ids if e is None else w2
+    R0,R1,R2=(N(j,r,s,read_r)*gr-N(j,s,r,read_s)*gs for j in range(3))
     RR=(c*R2-C0*R1)*V+(C0*R0-c*R1)*Z
     return R,((F,3),(G,3),(RR,4)),(D,V,Z)
 
@@ -637,11 +628,99 @@ def support_one_penultimate_one():
     penultimate_one_distinguished()
     penultimate_one_outside()
 
+
+def support_one_fourth_both_distinguished():
+    P,s,r=ring("s,r",GF(p))
+    f=ResidueRows(P)
+    z,e=P.zero,P.one
+    rt,rs=f.rt(r),f.rt(s)
+    A=f.ev(rt,s)
+    Pr=f.ev(rt,r)
+    Vr=[e*a+r*b for a,b in zip(*VB)]
+    v=f.ev(Vr,r)
+    rsr=f.ev(rs,r)
+    p1=(f.ev(rs,s)*v-rsr*f.ev(Vr,s)).exquo(s-r)
+    def sdiff(H):
+        return (f.ev(H,s)-f.ev(H,r)).exquo(s-r)
+    DR,DV=sdiff(rt),sdiff(Vr)
+    shift=(p1-v*DR+A*DV).exquo(s-r)
+    def det(rows,z0):
+        n=len(rows)
+        return sum(((-1)**sum(q[i]>q[j]for i in range(n)for j in range(i+1,n))
+                    *prod(rows[i][q[i]]for i in range(n))for q in permutations(range(n))),z0)
+    def old(F):
+        return Poly.from_dict({(q[-1],):int(c)for q,c in F.items()},a,modulus=p)
+    alc=old({(j,):c for (i,j),c in A.items()if i==4})
+    V0=old(v)
+    assert A.degree(s)==4 and rsr.degree(s)==2 and V0.degree()==5
+    # If V_r(r)=0 the actual penultimate model forces R_s(r)=0.
+    assert V0.gcd(alc).degree()==V0.gcd(old(A.resultant(rsr))).degree()==0
+
+    Qr,Qs,Q0=f.hull(e,r),f.hull(e,s),f.hull(e,r,s)
+    kr,ks=(s-e)*v,(r-s)*(r-e)
+    Br,Bs,C0,Dr,Ds=[],[],[],[],[]
+    for i in range(4):
+        mu=f.mu([z]*i+[e])
+        Br.append(p1*f.M(Qr,i)-kr*s**i)
+        Bs.append(Pr*f.M(Qs,i)-ks*r**i)
+        C0.append(f.M(Q0,i))
+        Dr.append(p1*f.M(f.mul(Qr,mu))-kr*f.ev(mu,s))
+        Ds.append(Pr*f.M(f.mul(Qs,mu))-ks*f.ev(mu,r))
+    Hr,Hs=[det([Br,Bs,C0,U],z)for U in (Dr,Ds)]
+    assert [(B.degree(r),B.degree(s))for B in (A,Hr,Hs)]==[(2,4),(16,11),(17,7)]
+    Fr,Fs=old(A.resultant(Hr)),old(A.resultant(Hs))
+    g=Fr.gcd(Fs)
+    parts=g.factor_list()[1]
+    assert (Fr.degree(),Fs.degree(),g.degree())==(86,82,30)
+    assert g.gcd(alc).degree()==0
+    assert tuple((B.degree(),k)for B,k in parts)==((1,2),(1,3),(1,3),(1,3),(1,3),(2,2),(2,3),(3,2))
+    assert all(B.is_irreducible for B,k in parts)
+    difs=[((r-e)*r**i-(s-e)*s**i).exquo(r-s)for i in range(6)]
+    receipts=[]
+    for f0,_ in parts:
+        K=Ext(f0.monic())
+        W,b=ring("b",K)
+        zz,rr=W.zero,W.one*K.generator
+        def at(F):
+            return sum((rr**j*b**i*K.convert(int(c))for (i,j),c in F.items()),zz)
+        S0=univ_gcd(coeff_row(at(A),K),coeff_row(at(Hr),K))
+        S0=univ_gcd(S0,coeff_row(at(Hs),K))
+        n=len(S0)-1
+        assert n in (1,3)
+        S=sum((b**j*c for j,c in enumerate(S0)),zz)
+        def red(Q):
+            return Q.rem(S)
+        dr,pq,vq,sh=(red(at(H))for H in (DR,p1,v,shift))
+        assert all(len(univ_gcd(S0,coeff_row(H,K)))==1 for H in (dr,pq,vq))
+        seq=[]
+        for i,L in enumerate(difs):
+            p0=dr*pq*K.convert((mom[i+1]-mom[i])%p)-vq*dr*at(L)+(rr-1)*rr**i*sh
+            seq.append(red(p0))
+        U,V,W0=seq[:4],seq[1:5],seq[2:6]
+        D=[seq[i+1]*inv0(i+1)-seq[i]for i in range(4)]
+        E=[seq[i+2]*inv0(i+1)-seq[i+1]for i in range(4)]
+        gg=S0
+        for H in (D,E):
+            gg=univ_gcd(gg,coeff_row(red(det([U,V,W0,H],zz)),K))
+        before=len(gg)-1
+        for i in range(4):
+            I=[j for j in range(4)if j!=i]
+            pA,pB,pC=[red(det([[x[j]for j in I]for x in (H,D,E)],zz))for H in (U,V,W0)]
+            gg=univ_gcd(gg,coeff_row(red(pB*pB-pA*pC),K))
+        assert len(gg)==1
+        receipts.append((n,before))
+    assert receipts==[(1,0),(3,3),(3,3),(3,3),(3,3),(1,0),(3,3),(1,0)]
+    print("Paid first-old kernel, fourth live 1, both distinguished endpoints:",
+          "old padded degrees 86/82, gcd30; separate V=0 coprime;",
+          "3 normalized diagonal and 5 Pluecker fibres, all excluded.",flush=True)
+
 if __name__=="__main__":
     assert tuple(argv[1:]) in ((),("--both-distinguished",),("--one-outside",),("--ratio-free-both",),
                                ("--ratio-free-one-outside-fourth",),("--support-one-terminal-one",),
-                               ("--support-one-penultimate-one",))
-    if "--support-one-penultimate-one" in argv:
+                               ("--support-one-penultimate-one",),("--support-one-fourth-both-distinguished",))
+    if "--support-one-fourth-both-distinguished" in argv:
+        support_one_fourth_both_distinguished()
+    elif "--support-one-penultimate-one" in argv:
         support_one_penultimate_one()
     elif "--support-one-terminal-one" in argv:
         support_one_terminal_one()

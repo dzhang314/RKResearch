@@ -223,29 +223,23 @@ def one_outside_early_pair_cases(cases):
                 second_cuts.append(margin(pair_cut(first,second,y,w,Dy,Dw,deltas)))
         # Distinguished third s: cancel H(j) for each j, then use the actual
         # endpoint equation for r and recover the free compensation at s.
-        moment,rows0,gamma,Delta,core,P=one_outside_third_pair_model(first,second,r,s,e,Pr)
+        moment,rows0,_,Delta,core,P=one_outside_third_pair_model(first,second,r,s,e,Pr)
         Th1,Thd,L1,Ld=rows0
         Ths,Ls=(Thd,Ld) if r is first else (Th1,L1)
         assert len(P)==3
         for w in cover(P,114):
             A0,A1,A2=(peval(x,w)for x in moment)
-            Wr,Ws=hull([s,e,w]),hull([r,e,w])
-            Nr0=peval(gamma[0],w)
-            Nr1=M([zero]+Wr)-r*peval(Wr,r)/Pr
+            W2=hull([e,w])
             theta=sep(peval(Ths,w))
             third_pivots.append(margin(theta))
-            Ns0=-peval(add(*core,scale(Delta,Ls[0])),w)/theta
-            Ns1=M([zero]+Ws)-s*(M(Ws)-Ns0)
-            def part(K):
-                B=mu(K)
-                return (peval(B,r)*Nr0-peval(B,s)*Ns0)/(r-s)
-            S,P0=r+s,r*s
-            f=part([one])
-            g=part([zero,one])+A0/2
-            c=part(Q)+A1/3-(one+S/6)*A0
-            C0=part([zero]+Q)+A2/4-(one+S/12)*A1+(P0/4-S*S/12)*A0
-            u1,v1=(Nr1-Ns1)/(r-s),(Nr0-Ns0)/(r-s)
-            ux,vx=(r*Nr1-s*Ns1)/(r-s),(r*Nr0-s*Ns0)/(r-s)
+            gamma_s=-peval(add(*core,scale(Delta,Ls[0])),w)/theta
+            ar=peval(W2,r)/Pr
+            ass=(M(mul(hull([r]),W2))-gamma_s)/sep(s-r)
+            def Xi(H):
+                return M(mul(W2,H))-ar*peval(H,r)-ass*peval(H,s)
+            f,g,c,C0=[Xi(mu(H))for H in ([one],[zero,one],Q,[zero]+Q)]
+            v1,u1,ux=[Xi([zero]*j+[one])for j in range(3)]
+            vx=u1
             D,V,Z=A1*A1-A0*A2,c*A1-C0*A0,c*A2-C0*A1
             third_cuts.append(max(margin(f*D-u1*V+v1*Z),margin(g*D-ux*V+vx*Z)))
     return second_pivots,nonreal,second_cuts,third_pivots,third_cuts

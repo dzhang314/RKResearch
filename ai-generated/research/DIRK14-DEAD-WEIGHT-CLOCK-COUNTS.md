@@ -8698,11 +8698,9 @@ with the seven nonterminal live labels, as in the
 [shared-clock chronology](DIRK14-GENERIC-SHARED-CLOCK-CHRONOLOGY.md#2-chronology-forced-by-shared-labels).
 In the chart \(m=5,e=4\) **without a dead numerical zero**,
 write \(\lambda\) for the sole exterior dead label. The first
-proper live row is at least physical nine for all \(\lambda\),
-but §17.7 excludes every placement with first proper live
-at least eleven and second proper live at least thirteen.
-Thus the remaining finite candidates have first index nine
-or ten, or adjacent proper receivers at eleven and twelve.
+proper live row can only be physical nine or ten, by §§17.2 and 17.7.
+Thus all remaining exterior clocks are among the finite
+first-eleven exceptions of §17.3.
 A dead numerical unit is not the literal live terminal;
 its specialization is excluded in §§17.4–6. The finite
 candidates are not asserted feasible, and this is not a new
@@ -9409,12 +9407,12 @@ stage interval.
 
 ### 17.7. Only finitely many exterior clocks can survive
 
-In the same chart, **\(i_a\ge11,\ i_b\ge13\) is impossible
-for every exterior \(\lambda\)**, where \(i_a,i_b\) are the
-first two proper live indices. Thus a candidate must have
-\(i_a=9,10\) or \((i_a,i_b)=(11,12)\). The finite
-first-eleven and adjacency guards in §§17.3–4 still apply;
-they do not classify or exclude those exceptional values.
+In the same chart, **\(i_a\ge11\) is impossible for every
+exterior \(\lambda\)**, where \(i_a,i_b\) are the first two
+proper live indices. First exclude \(i_a\ge11,\ i_b\ge13\);
+then handle the adjacent \(11,12\) case. Thus any candidate
+must have \(i_a=9,10\). The finite first-eleven guard of §17.3
+still applies; this does not classify or exclude those values.
 The previous [finite-only proof](https://github.com/dzhang314/RKResearch/blob/13934c2cdc67230fb8db3996f8fe558f10069df4/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#177-only-finitely-many-exterior-clocks-can-survive)
 remains pinned.
 
@@ -9580,8 +9578,144 @@ Finally the number of later dead stages after \(b\) is
 two intermediate physical rows and \(i_b=13\) at most
 one, exactly the masks used above. At \(i_b=15\) there
 are no later dead rows and §17.5 applies without the
-exterior. These counts do not exclude the still earlier
-or adjacent placements.
+exterior. For \(i_a\ge11\) only the adjacent \(11,12\) case
+is left.
+
+#### Adjacent first and second proper receivers at eleven and twelve
+
+There are three late dead stages. Now \(\rho=F(s)/F(r)\)
+by §17.4 and (26) holds with **no intermediate inputs**.
+Write \(\ell(f)=Jf_*(s)-\rho Jf_*(r)\), where \(f\) is
+the degree-four anchored interpolant of values on \(S\).
+Write \(\ell_x=\ell(L_x^{\,0,S})\).
+This is a paid row on every raw-zero true sixth prefix;
+all four \(\ell_x\ne0\) by the exact check.
+
+**The fifth injects into its three raw reads.** If \(z\)
+is a raw-zero fifth prefix with scalar read \(f\), the
+true \(Yz\) and \(Nz-\Delta f\) have raw-zero sixth
+prefix profiles \(Xf,Jf\), respectively. The \(\beta\)
+test and the three \(\ell\) tests give
+\(\omega f=\ell f=\ell(Xf)=\ell(Jf)=0\).
+Their \(4\times4\) determinant is nonzero, so the actual
+strict fifth crop has rank at most three. The last
+primitive equality uses causal prefix equality including
+the current diagonals, not a closed transformed method.
+
+**All cubic pools vanish.** Mask \(d\) at its \(k\)
+distinct cubic-active raw clocks (a raw is active when
+its actual cube is nonzero) and mark through \(Y^{3-k}\).
+The raw-zero sixths force the \(\ell_x x^j\) moments
+\(0\le j\le3-k\) of the unmasked proper profile \(f\)
+to vanish. With no active exterior these square
+Vandermonde moments give \(f=0\), impossible for nonzero
+\(\Gamma/P_S'\) pools. Otherwise put \(q=k-1\).
+If \(q=0\), \(f\) is a nonzero multiple of \(V_r\) and
+\(\ell(V_r)\ne0\). If \(q=1\), \(f\) at the three unmasked
+proper sites is \(M(x)/(\omega_xP_U'(x))\);
+the two moments are independent linear forms on \(M\).
+If \(q=2\), the single moment and the nonzero affine
+\(M\) force both unmasked values to be nonzero. The five
+actual cubic clocks give five independent \(d\mathcal P_4(Y)\)
+sevenths; \(\Phi=\Delta H,Y\Phi\) give two more independent
+modulo them, detected by the two active raw/seeded proper
+pairs where \(\Phi=-JH(Y)g\). All seven vanish at \(r\),
+contrary to \(f_7^-=7\) and \((\Delta X^6)_r/g_r=J^2H(r)\ne0\).
+
+**Ranks and activity at zero pools.** Three distinct active
+raw labels would make \(F_5\) on the crop equal \(d\mathcal P_2(Y)\),
+by its injective raw read. With active exterior there would
+be two fifth-clean proper seeded sites, one among the first
+three, impossible by the short anchored hull. Otherwise the
+three paired proper seeds \(u,v,w\) precede the only fifth-clean
+proper seed \(x\). The marked \(K=X(X-u)(X-v)(X-w)\) makes
+\(\Delta K\) vanish at any raw before \(x\), but not at its
+seeded mate, contrary to cyclic fifths. Thus the raw copies
+follow \(x\). Its true degree-four cardinal taps \(W_i\)
+and \(Nd=NYd=0\) give \(d_i\propto1/(W_iP'_{\{u,v,w\}}(i))\).
+At the first raw repeat \(t\), compare the genuine fifth
+\(\Delta L_i^{\,0,S}\) on the pair to obtain its true normalized
+raw tap as the seeded tap minus \(JL_i(t)\), divided by the
+seeded cube. Comparing the genuine fifth \(N(Y-t)d\) then
+cancels the seeded taps and kills the actual current diagonal
+by \(t-t=0\). It requires the nonzero residual
+\(\sum_{i=u,v,w}(i-t)JL_i(t)d_i=0\).
+
+At most two clocks are now active. If the fourth and fifth
+crops were equal, they would be clock-invariant. Causally
+concentrate \(\beta\) on each proper fibre to give one
+fifth-clean proper measurement of nonzero seed. Its first
+measurement needs three distinct seeded dirty proper clocks
+before it by the short hull (an exterior cannot acquire a
+seed). Thus all three extras are proper and precede it.
+Its true degree-four cardinal taps and \(Nd,NYd=0\) kill a
+cubic supported at at most two such clocks, impossible.
+Hence the fourth/fifth crop ranks are \(2,3\): the fourth
+contains \(d,Yd\) for two active clocks, or \(d,Nd\) in the
+one-active case by the leading second proper tap.
+
+**Two active clocks.** Fourth is \(d\langle1,Y\rangle\).
+The first two proper seeds \(u,v\) are both on active fibres
+and have nonzero cubic: if the second cubic were zero, its
+actual \(\Delta X^3=v^3(v-2u)/12\ne0\) could not be a
+cyclic fourth. A first raw before the third proper seed
+\(w\) either is silent and has zero strict row by its three
+scalar moments, or must have the ratio \(\Delta X^3/d=u+v\)
+from its two positive moments \(0,d_j\).
+Neither \(3u/2\) at \(u\) nor
+\(u+v+v^3(v-2u)/(12d_v)\) at \(v\) equals it.
+The true \(w\)-cardinals on \(0,u,v,w\) and \(Nd(w)=0\)
+fix \(d_v/d_u\). Put \(K=X(X-u)(X-v)(X-w)\) and
+\(Z_t=N(Y-t)d\) for \(t=u,v\). Its nonzero \(w\)-read is
+independent of \(t\), so \(\Delta K-cZ_t\) is fourth for
+\(c=-JK(w)/Z_t(w)\), by the rank-three fifth.
+If the first raw precedes \(x\), a silent raw again has
+zero strict row, this time by its four scalar moments.
+An active one at \(t\) has normalized positive taps
+\(\alpha_i\) on \(u,v,w\) from \(0,1,(\Delta X^3/d)(t)\).
+Its current diagonal is killed by \(Y-t\); comparing the
+actual fourth \(\Delta K-cZ_t\) with the seeded \(t\)-read
+requires
+\[
+ JK(t)/d_t+c\big(Z_t(t)/d_t-\sum_i(i-t)\alpha_i d_i\big)=0,
+\]
+an impossible exact residual. Thus at \(x\) the first
+three scalar powers and \(Nd=0\) solve the four actual
+positive taps, including the current diagonal. The
+fourth read \(a_{xx}K(x)-JK(x)-cZ_u(x)\) is nonzero there,
+although \(d_x=0\).
+
+**One active clock.** With \(e=d/d_u\) concentrated on
+clock \(u\), the fourth is \(\langle e,Z\rangle\),
+\(Z=Ne\), with \(Z_v\ne0\). If it is clock-invariant its
+other direction is local at \(v\). A first raw before
+\(w\) is impossible: if silent its first three moments
+kill every strict tap, and if active its true
+\(\Delta X^3/d=u+v\) contradicts \(3u/2\) at \(u\).
+Then the fourth-clean \(w\) has a nonzero degree-three
+cardinal at \(u\), contrary to \(Nd(w)=0\).
+If not clock-invariant, the fifth is
+\(\langle e,Z,YZ\rangle\). Causally clear the later
+cubic values on clock \(u\) so \(e\) is the actual head
+axis, carrying all seeds. The [typed check of §16.10](#the-typed-fifth-residual-covers-the-small-kernels)
+applies to the first three distinct seeded nonaxis
+proper labels: its degree-two or marked-cubic test
+kills preceding unseeded \(Z\)-inputs, and it separates
+the dirty tap from any surviving seeded \(u\)-repeat.
+The exterior remains unseeded and adds no scalar type.
+It uses the same actual current diagonal and the
+existing 1260-role residual, with no extra rooted
+projection or full padded rank assumption.
+
+All zero strict rows above have zero seed and contradict
+full actual \(E_{11}^-\), regardless of their diagonal.
+The same replay mode adds the adjacent \(\ell\), \(V_r\),
+affine, fifth-rank, and repeat/weight products
+\(30162,16990,74087,29427,37191,37236\) at \(100279\).
+The final two-label checks give \(1440,720,720\) roles
+with products \(69836,4954,28964\).
+This excludes the adjacent \(11,12\) case without
+taking any position on the remaining early placements.
 
 
 ## 18. Six shared proper labels without a dead zero

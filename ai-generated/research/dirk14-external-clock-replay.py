@@ -663,10 +663,104 @@ def check_exterior_two_receiver():
     assert receipt==[92741,78021,486,38723,6579,10876,28792,68155]
     print("exterior early and two-receiver masks:",p,counts,receipt,flush=True)
 
+def check_exterior_adjacent():
+    """The adjacent 11/12 actual read; its exterior clock is eliminated."""
+    p=100279
+    proper=[26138,39768,49844,50436,60512,74142]
+    inv,hull,ev,card,J,det,_,_=helpers(p,proper)
+    counts=[0]*11
+    products=[1]*11
+
+    def check(i,value,role):
+        value %= p
+        assert value,(i,role)
+        counts[i] += 1
+        products[i] = products[i]*value%p
+
+    def prim(f):return [0]+[a*inv(i+1)%p for i,a in enumerate(f)]
+    def moment(k,x):return x**(k+1)*inv(k+1)%p
+    def solve(S,rhs):
+        return {x:sum(a*b for a,b in zip(card(S,x),rhs))*inv(x)%p for x in S}
+
+    for r,s in permutations(proper,2):
+        S=[x for x in proper if x not in (r,s)]
+        T=[0,*S]
+        H=hull(T)
+        q,I=prim(H),prim(prim(H))
+        def diagonal(x):return ev(q,x)*inv(ev(H,x))%p
+        K=(diagonal(s)-diagonal(r))*inv(s-r)%p
+        def F(x):return ((1+K)*ev(I,x)-ev(q,x)*diagonal(x))%p
+        check(0,F(r),(r,s))
+        check(1,F(s),(r,s))
+        rho=F(s)*inv(F(r))%p
+        Lr,Ls=[card([*T,r,s],y) for y in (r,s)]
+        def ell(f):
+            fr,fs=ev(f,r),ev(f,s)
+            def corrected(x):return J(f,x)-fr*J(Lr,x)-fs*J(Ls,x)
+            return (corrected(s)-rho*corrected(r))%p
+
+        ellx={x:ell(card(T,x)) for x in S}
+        omega={x:J(card([*T,r],x),r) for x in S}
+        for x in S:check(2,ellx[x],(r,s,x))
+        check(3,ell([0,-r**3,6*r*r,-10*r,5]),(r,s))
+        for t in S:
+            U=[x for x in S if x!=t]
+            den={x:inv(omega[x]*prod(x-y for y in U if y!=x)) for x in U}
+            M=[[sum(ellx[x]*x**(j+k)*den[x] for x in U)
+                for k in range(2)] for j in range(2)]
+            check(4,det(M),(r,s,t))
+        aligned=[[omega[x] for x in S],
+                 [ellx[x] for x in S],
+                 [x*ellx[x] for x in S],
+                 [sum(ellx[y]*J(card(T,x),y) for y in S) for x in S]]
+        check(5,det(aligned),(r,s))
+
+        for u,v,w,x in permutations(S):
+            roles=(r,s,u,v,w,x)
+            active=(u,v,w)
+            L={i:card(T,i) for i in active}
+            W={i:J(L[i],x) for i in active}
+            cubes={i:inv(W[i]*prod(i-j for j in active if j!=i)) for i in active}
+            for t in active:
+                check(6,sum((i-t)*J(L[i],t)*cubes[i] for i in active),(*roles,t))
+                check(7,prod(W.values()),(*roles,t))
+
+            # Two active heads: the actual first clean row w fixes the cube ratio.
+            aw=solve((u,v,w),[moment(k,w) for k in (1,2,3)])
+            au={u:u*inv(2)}
+            av=solve((u,v),[moment(1,v),moment(2,v)])
+            du=u**3*inv(6)%p
+            dv=-aw[u]*du*inv(aw[v])%p
+            d={u:du,v:dv,w:0,x:0}
+            E={u:3*u*inv(2),v:(sum(a*i**3 for i,a in av.items())-moment(3,v))*inv(dv)%p}
+            K4=hull([0,u,v,w])
+            Zw=sum(a*(i-u)*d[i] for i,a in aw.items())%p
+            c=-J(K4,w)*inv(Zw)%p
+            for t,at in ((u,au),(v,av)):
+                ar=solve((u,v,w),[0,1,E[t]])
+                raw_Z=sum((i-t)*d[i]*a for i,a in ar.items())
+                seed_Z=sum((i-t)*d[i]*a for i,a in at.items())*inv(d[t])
+                check(8,J(K4,t)*inv(d[t])+c*(seed_Z-raw_Z),(*roles,t))
+
+            slots=(u,v,w,x)
+            M=[[i**k for i in slots] for k in (1,2,3)]+[[d[i] for i in slots]]
+            rhs=[moment(k,x) for k in (1,2,3)]+[0]
+            piv=det(M)
+            check(9,piv,roles)
+            ax=[det([[b if j==k else a for j,a in enumerate(row)]
+                     for row,b in zip(M,rhs)])*inv(piv)%p for k in range(4)]
+            Zx=sum(a*(i-u)*d[i] for i,a in zip(slots,ax))
+            check(10,ax[-1]*ev(K4,x)-J(K4,x)-c*Zx,roles)
+
+    assert counts==[30,30,120,30,120,30,2160,2160,1440,720,720]
+    assert products==[72177,72177,30162,16990,74087,29427,37191,37236,69836,4954,28964]
+    print("exterior adjacent rank and taps:",p,counts,products,flush=True)
+
 if __name__=="__main__":
     import sys
     if sys.argv[1:]==["--exterior-two-receiver"]:
         check_exterior_two_receiver()
+        check_exterior_adjacent()
         raise SystemExit(0)
     if sys.argv[1:]==["--reverse-unit"]:
         for p,R in ((1237,[184,435,507,731,803,1054]),

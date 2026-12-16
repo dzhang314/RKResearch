@@ -18,16 +18,15 @@ open Matrix
 
 variable {K : Type*} [Field K] {n b c : ℕ}
 
-/-- If the terminal primitive kernel is entirely supported on the
-new block, the corrected coupling detects the head primitive
-kernel after applying the block primitive once more. -/
-theorem physicalPrefix_supported_coupling_detect
+/-- A head state killed by the earlier primitive and corrected
+coupling lifts into the actual later primitive kernel. This also
+applies when the later kernel has some live head directions. -/
+theorem physicalPrefix_coupled_kernel_has_lift
     (M : Matrix (Fin n) (Fin n) K) (lower : ∀ i j, i.val < j.val → M i j = 0)
     (W : Submodule K (Fin n → K)) (bc : b ≤ c) (b0 : 0 < b)
     (E : (PhysicalPrefix n b → K) →ₗ[K] (PhysicalPrefix n c → K))
     (into : ∀ w, E w ∈ prefixErrors W c)
-    (sectionOn : ∀ u ∈ prefixErrors W b, physicalPrefixRestriction bc (E u) = u)
-    (support : ∀ w ∈ (prefixPrimitive M W c).ker, w ∘ physicalPrefixInclusion bc = 0) :
+    (sectionOn : ∀ u ∈ prefixErrors W b, physicalPrefixRestriction bc (E u) = u) :
     let h := physicalPrefixInclusion (n := n) bc
     let f := physicalIntervalInclusion (n := n) (c := c) b0
     let A := M.submatrix (Subtype.val : PhysicalPrefix n c → Fin n) Subtype.val
@@ -37,11 +36,10 @@ theorem physicalPrefix_supported_coupling_detect
     let F := E.toMatrix'.submatrix f id
     let C := A₀-F*A₁
     L.mulVecLin.ker = LinearMap.range L.mulVecLin →
-    Disjoint (prefixPrimitive M W b).ker (L*C).mulVecLin.ker := by
+    ∀ u ∈ (prefixPrimitive M W b).ker, u ∈ (L*C).mulVecLin.ker →
+      ∃ w ∈ (prefixPrimitive M W c).ker, physicalPrefixRestriction bc w = u := by
   classical
-  intro h f A L A₀ A₁ F C full
-  apply Submodule.disjoint_def.mpr
-  intro u ku cu
+  intro h f A L A₀ A₁ F C full u ku cu
   have headError : A₁.mulVecLin u ∈ prefixErrors W b :=
     (Submodule.Quotient.mk_eq_zero _).mp (LinearMap.mem_ker.mp ku)
   have intoImage : C.mulVecLin u ∈ LinearMap.range L.mulVecLin := by
@@ -89,6 +87,32 @@ theorem physicalPrefix_supported_coupling_detect
     change (prefixErrors W c).mkQ (A.mulVecLin w) = 0
     rw [joint]
     exact (Submodule.Quotient.mk_eq_zero _).mpr (into _)
-  exact headW.symm.trans (support w wk)
+  exact ⟨w,wk,headW⟩
+
+/-- If the terminal primitive kernel is entirely supported on the
+new block, the corrected coupling detects the head primitive
+kernel after applying the block primitive once more. -/
+theorem physicalPrefix_supported_coupling_detect
+    (M : Matrix (Fin n) (Fin n) K) (lower : ∀ i j, i.val < j.val → M i j = 0)
+    (W : Submodule K (Fin n → K)) (bc : b ≤ c) (b0 : 0 < b)
+    (E : (PhysicalPrefix n b → K) →ₗ[K] (PhysicalPrefix n c → K))
+    (into : ∀ w, E w ∈ prefixErrors W c)
+    (sectionOn : ∀ u ∈ prefixErrors W b, physicalPrefixRestriction bc (E u) = u)
+    (support : ∀ w ∈ (prefixPrimitive M W c).ker, w ∘ physicalPrefixInclusion bc = 0) :
+    let h := physicalPrefixInclusion (n := n) bc
+    let f := physicalIntervalInclusion (n := n) (c := c) b0
+    let A := M.submatrix (Subtype.val : PhysicalPrefix n c → Fin n) Subtype.val
+    let L := A.submatrix f f
+    let A₀ := A.submatrix f h
+    let A₁ := A.submatrix h h
+    let F := E.toMatrix'.submatrix f id
+    let C := A₀-F*A₁
+    L.mulVecLin.ker = LinearMap.range L.mulVecLin →
+    Disjoint (prefixPrimitive M W b).ker (L*C).mulVecLin.ker := by
+  intro h f A L A₀ A₁ F C full
+  apply Submodule.disjoint_def.mpr
+  intro u hu hc
+  obtain ⟨w,hw,hr⟩ := physicalPrefix_coupled_kernel_has_lift M lower W bc b0 E into sectionOn full u hu hc
+  exact hr.symm.trans (support w hw)
 
 end RKResearch.Certified.Graded.Chronological

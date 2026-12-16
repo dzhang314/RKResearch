@@ -33,6 +33,14 @@ private theorem interval_pair (u w : Fin n → K)
   rw [off,add_zero] at sum
   exact sum.symm
 
+/-- For a row supported through the interval end, pairing with
+a column vanishing on the earlier prefix uses only the block. -/
+theorem physical_interval_pair {a b : ℕ} (u w : Fin n → K)
+    (supported : u∈rowPrefix K n b) (head : ∀ i, i.val<a → w i=0) :
+    let J := {i : Fin n // a ≤ i.val ∧ i.val < b}
+    row u w = row (fun i : J => u i.val) (fun i : J => w i.val) :=
+  interval_pair u w supported head
+
 private theorem transport_source (P : ResidualBand K d g) (j : ℕ)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid) (tri : ∀ i j, i.val<j.val → P.B i j=0) :
     let T := P.bandTransport.vecMulLinear

@@ -1,6 +1,6 @@
 module
 
-public import RKCert.ReviewedNative.SDIRKProtectedCopyLift
+public import RKCert.ReviewedNative.SDIRKProtectedHeadLift
 import Lean.Elab.Tactic.Omega
 
 @[expose] public section
@@ -12,48 +12,6 @@ namespace RKResearch.Certified.SDIRKReusableCohorts
 open FiniteRootedTree TwoDonorDense TwoOrderMomentTail NewtonTail
   CausalStageMerge ParametricNodalMoments
 open scoped Matrix
-
-section Prefix
-
-variable {σ I J Z K : Type*} [Fintype I] [Fintype J] [Fintype Z] [Field K]
-    {x : σ → K} {grade : ℕ}
-
-private theorem StageCohort.exists_on_closedPrefix
-    {P : Matrix I I K} {M : Matrix J J K} (C : StageCohort P x grade)
-    (e : I ⊕ Z ≃ J)
-    (same : ∀ i j, M (e (Sum.inl i)) (e (Sum.inl j)) = P i j)
-    (closed : ∀ i j, M (e (Sum.inl i)) (e (Sum.inr j)) = 0) :
-    ∃ C' : StageCohort M x grade, ∀ i, C'.stage i = e (Sum.inl (C.stage i)) := by
-  let U : Matrix Z I K := fun i j => M (e (Sum.inr i)) (e (Sum.inl j))
-  let B : Matrix Z Z K := fun i j => M (e (Sum.inr i)) (e (Sum.inr j))
-  have reassemble : shifted e (tableau P U B) = M := by
-    ext i j
-    obtain ⟨i,rfl⟩ := e.surjective i
-    obtain ⟨j,rfl⟩ := e.surjective j
-    change tableau P U B (e.symm (e i)) (e.symm (e j)) = M (e i) (e j)
-    rw [Equiv.symm_apply_apply, Equiv.symm_apply_apply]
-    rcases i with (i | i) <;> rcases j with (j | j)
-    · exact (same i j).symm
-    · exact (closed i j).symm
-    · rfl
-    · rfl
-  let C₀ := C.append U B
-  change ∃ C' : StageCohort M x grade, ∀ i, C'.stage i = e (C₀.stage i)
-  have clk : clocks (shifted e (tableau P U B)) = clocks (tableau P U B) ∘ e.symm :=
-    action_shifted e (tableau P U B) 1
-  refine ⟨⟨C₀.stage.trans e.toEmbedding,?_,?_⟩,fun _ => rfl⟩
-  · intro i
-    rw [← reassemble]
-    change clocks (shifted e (tableau P U B)) (e (C₀.stage i)) = x i
-    have h := congrFun clk (e (C₀.stage i))
-    simpa only [Function.comp_apply,Equiv.symm_apply_apply,C₀.clock_eq] using h
-  · intro i
-    rw [← reassemble]
-    exact (pure_shifted_iff (tableau P U B) e (e (C₀.stage i)) grade).mpr (by
-      rw [Equiv.symm_apply_apply]
-      exact C₀.pureAt i)
-
-end Prefix
 
 /-- One actual steady two-order extension from the same previous high
 cohort. The two scheduled banks supply both old decoders. The fresh rows
@@ -103,68 +61,23 @@ theorem StageCohort.exists_paidSteadyCopyLift
   let y : Fin fresh → K := fun i => c (Sum.inl (Sum.inr i))
   let F : Matrix (Fin fresh) (Fin fresh) K := γ • 1
   let Uf := decodedBaseFeed y F D₁
-  let E : Matrix (ρ ⊕ Fin fresh) (ρ ⊕ Fin fresh) K := 0
-  have feed (t : FiniteRootedTree) (ht : (t.order : ℕ) ≤ n+1) (i : Fin fresh) :
-      (Uf *ᵥ normalized A t) i +
-        ((γ • 1+E) *ᵥ ((c ∘ Sum.inl)^((t.order : ℕ)-1))) (Sum.inr i) =
-      (1/(t.order : K)) * c (Sum.inl (Sum.inr i))^(t.order : ℕ) := by
-    have h := congrFun (decodedBaseFeed_hits_column read₁ F y t (by omega)) i
-    simpa [Uf,F,E,y,Matrix.smul_mulVec,Matrix.one_mulVec] using h
-  have enough : HasOrder (2*n+1-2) A b := by
-    rwa [show 2*n+1-2=2*n-1 by omega]
-  obtain ⟨U,B,keepOld,oldZero,keepFresh,noPivot,reverse,diagM,keepFeed,_,_,_,hM⟩ :=
-    copy.exists_paidReflectedCopyLift_withFreshFeed (p:=2*n+1) (q:=n) (a:=n-1)
-      select le_rfl enough (by omega) den (by omega) (by omega) D₀ read₀ γ diagPaid diag w c knots
-      nonzero quad clockCopy E (fun _ => rfl) (fun _ _ => rfl) Uf feed
-  let T := tableau A U B
-  let π := protectedCopyQuotient (η:=Fin fresh) (a:=n-1) (copy.stage ∘ select)
-  let keep := protectedCopyKeep (ι:=Fin old) (ρ:=ρ) (η:=Fin fresh) (a:=n-1)
-  let M := foldedMatrix π keep T
-  let v := foldedWeights π (Sum.elim 0 w)
-  have freshF (i j : Fin fresh) :
-      M (Sum.inr (Sum.inl i)) (Sum.inr (Sum.inl j)) = F i j := by
-    simpa [E,F,Matrix.smul_apply,Matrix.one_apply] using keepFresh i j
-  have lowerF (i j : Fin fresh) (h : i<j) :
-      M (Sum.inr (Sum.inl i)) (Sum.inr (Sum.inl j)) = 0 := by
-    exact (freshF i j).trans (by simp [F, Matrix.smul_apply, Matrix.one_apply_ne (ne_of_lt h)])
-  let e := protectedChronologicalEquiv old fresh (n-1)
-  obtain ⟨lowerOut,diagOut,orderOut⟩ :=
-    protectedFolded_chronological M v γ
-      (fun i j h => (keepOld i j).trans (lower h))
-      oldZero lowerF noPivot reverse diagM
-  let P := tableau A Uf F
-  let e₀ := Equiv.sumAssoc (Fin old) (Fin fresh) (Fin (n-1))
-  let e₁ := e₀.trans e
-  have same (i j : Fin old ⊕ Fin fresh) :
-      shifted e M (e₁ (Sum.inl i)) (e₁ (Sum.inl j)) = P i j := by
-    change M (e.symm (e (e₀ (Sum.inl i)))) (e.symm (e (e₀ (Sum.inl j)))) = P i j
-    rw [Equiv.symm_apply_apply, Equiv.symm_apply_apply]
-    rcases i with (i | i) <;> rcases j with (j | j)
-    · exact keepOld i j
-    · exact oldZero i (Sum.inl j)
-    · exact keepFeed i (fun _ => rfl) j
-    · exact freshF i j
-  have no (i : Fin old ⊕ Fin fresh) (j : Fin (n-1)) :
-      shifted e M (e₁ (Sum.inl i)) (e₁ (Sum.inr j)) = 0 := by
-    change M (e.symm (e (e₀ (Sum.inl i)))) (e.symm (e (e₀ (Sum.inr j)))) = 0
-    rw [Equiv.symm_apply_apply, Equiv.symm_apply_apply]
-    rcases i with (i | i)
-    · exact oldZero i (Sum.inr j)
-    · exact noPivot i j
   let birth := StageCohort.of_paidDecodedAppend read₁ F y
     (fun m pos hm => den m pos (by omega))
-  obtain ⟨C',location⟩ := birth.exists_on_closedPrefix e₁ same no
-  let eTail : Fin fresh ⊕ Fin (n-1) ≃ Fin (fresh+(n-1)) :=
-    (Equiv.sumCongr (Equiv.refl _) Fin.revPerm).trans finSumFinEquiv
-  have eOld (i : Fin old) : e (Sum.inl i) = i.castAdd (fresh+(n-1)) := rfl
-  have eNew (i : Fin fresh ⊕ Fin (n-1)) : e (Sum.inr i) = (eTail i).natAdd old := rfl
-  refine ⟨shifted e M,v ∘ e.symm,C',lowerOut,diagOut,(orderOut _).2 hM,?_,?_,location⟩
-  · intro i j
-    rw [← eOld,← eOld]
-    simpa only [shifted,Equiv.symm_apply_apply] using keepOld i j
-  · intro i j
-    obtain ⟨j,rfl⟩ := eTail.surjective j
-    rw [← eOld,← eNew]
-    simpa only [shifted,Equiv.symm_apply_apply] using oldZero i j
+  have freshLower : F.IsLowerTriangular := by
+    change ∀ ⦃i j⦄, i<j → F i j = 0
+    intro i j h
+    simp [F,Matrix.smul_apply,Matrix.one_apply_ne (ne_of_lt h)]
+  have freshDiag (i : Fin fresh) : F i i = γ := by simp [F,Matrix.smul_apply]
+  have headReceipt (i : Fin fresh) : clocks (tableau A Uf F) (Sum.inr i) =
+      c (Sum.inl (Sum.inr i)) ∧ PureAt (tableau A Uf F) (Sum.inr i) (n+2) :=
+    ⟨birth.clock_eq i,fun t h => birth.pureAt i t (by omega)⟩
+  have enough : HasOrder (2*n+1-2) A b := by
+    rwa [show 2*n+1-2=2*n-1 by omega]
+  obtain ⟨A',b',C',hl,hd,ho,old,oldZero,location⟩ :=
+    copy.exists_paidReflectedHeadLift (p:=2*n+1) (q:=n) (a:=n-1)
+      select le_rfl birth enough (by omega) den (by omega) (by omega)
+      D₀ read₀ γ diagPaid lower diag freshLower freshDiag w c knots
+      nonzero quad clockCopy headReceipt
+  exact ⟨A',b',C',hl,hd,ho,old,oldZero,location⟩
 
 end RKResearch.Certified.SDIRKReusableCohorts

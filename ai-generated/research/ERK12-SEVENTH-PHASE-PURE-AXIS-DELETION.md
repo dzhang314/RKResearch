@@ -2920,6 +2920,190 @@ proof](#living-origin-and-mixed-taps-both-13-and-14-must-live),
 and two by the argument here. This census only concerns
 the one-raw-checkpoint case.
 
+## Living origin, two living checkpoints and two raw taps
+
+**Scope.** Real width-19 ordinary order-12, aligned late-localized
+rank-sixteen with wholly raw rank-one \(F_5\), thirteen effective
+\(h\)-pools, tight or proportional anchored-raw ledger, living literal
+origin and 17, sole living unit 19, and nonzero Legendre component. This
+excludes **both 13/14 living and both 11/12 raw** in that residual, not
+the mixed-tap alternative or the unrestricted width.
+
+### Two independent symmetric equations in the ordered physical cut
+
+Use the [common paid cut](#common-paid-inputs-without-a-raw17-assumption)
+. The proper living labels are the pole \(a\), the late \(u,t,v,w\)
+(17/18 and 13/14), and one proper \(f\) through 10. The first five
+retained reads \(5,7,8,9,10\) thus have precisely four raw reads and that
+living read, all distinct, nonzero, seeded and outside the pointwise
+core. Write \(d=\Delta=\rho_v\rho_w\ne0\), \(\rho_y=1-a/y\), \(E_i\) for
+the elementary symmetrics of the four late \(\rho\)-labels,
+\(k_4=99a^4-165a^3+90a^2-18a+1\), and \(W=4-20a+20ak_4/d\).
+
+The two distinct raw taps have the paid normalized quadratic
+\(Z^2-(W+10d)Z+d\). They are both roots of the actual \(R_3\)-cubic from
+the
+[physical tap formula](#physical-tap-conditions-in-the-remaining-inventories)
+. Its linear remainder yields
+\[
+ (W+10d)(W-E_1)+E_2+4d-10E_4=0.
+\]
+Its constant remainder is exactly the already paid fifth moment (A); do
+not count it again. One independent condition is that the two **physical
+checkpoints** are a pair with normalized product \(d\). Set \(m=E_4/d\),
+\(s=\rho_u+\rho_t\), \(b=\rho_v+\rho_w\). Then \(E_2-m-d=sb\) and
+\(E_3-dE_1=(m-d)b,\ E_1m-E_3=(m-d)s\). Thus, **without dividing by
+\(m-d\)**,
+\[
+ (E_4-d^2)^2(dE_2-E_4-d^2)-d^2(E_3-dE_1)(E_1E_4-dE_3)=0 .
+\]
+The actual fifth column is zero through 10 and \(F_5\) wholly raw, so its
+scalar \(P_5\) truly has \(P_5(f)=0\). The late four-root polynomial
+\(J(a,f;y)\), its \(\rho\)-coefficients \(E_i=e_i/\ell_0\) with
+\(\ell_0=J(a,f;0)\ne0\), and the Gram relation \(B(f)d=N(a,f)\) are
+exactly those in the
+[mixed-tap projection](#living-origin-and-mixed-taps-both-13-and-14-must-live)
+. They use the two true proper roots \(a,f\) in the affine pencil, not a
+sixth-model read. In particular \(D_5(a)D_5(f)\ne0\).
+
+### A bounded modular norm, with the exact characteristic-zero bounds first
+
+Where \(B(f)\ne0\), substitute \(d=N/B\) in the two equations. Clear
+denominators, take primitive parts, and remove the exact factors
+\(a,a^6\) respectively, nonzero in the actual inlet. Call the resulting
+polynomials \(M,P\), of \((a,f)\)-bidegrees \((15,16),(30,36)\); \(M\) is
+literally the mixed-tap \(M\). For the pair numerator before division put
+\[
+ L_i=e_4B^2-\ell_0N^2,\quad E_q=e_2NB-e_4B^2-\ell_0N^2,\quad
+ U=e_3B-e_1N,\quad V=e_1e_4B-\ell_0e_3N .
+\]
+The numerator is \(L_i^2 E_q-N^2B^2UV\). Let \(\mathcal
+N=\operatorname{Res}_f(M,P)\), with naive degree cap \(1020\). Use the
+characteristic-zero local resultant order bound from the
+[same norm argument](#exact-norm-degree-without-constructing-its-large-coefficients)
+: orders \(r,s\) of the two equations at a common finite point contribute
+at least \(rs\). If either polynomial vanishes identically on a fibre,
+use the other in the local Hensel product. If both do, their two
+whole-fibre factors alone contribute 16+36, already more than the
+required debit on any one fibre. The following valuations are all
+characteristic zero.
+
+* At \(a=0\) every root of \(B_4(f)=\operatorname{prim} B(f)\) makes
+  \(B,N,\ell_0,e_i\) vanish as in the mixed proof. Before division the
+  pair numerator is homogeneous of hull degree three and \(B,N\)-degree
+  six, and the first has degrees one and three. Dividing by \(a^6,a\)
+  leaves local orders three and three. There are four roots, so
+  \(a^{36}\) divides.
+* At a root of \(B_4(a)\), the three other \(B_4(f)\)-roots give \(J\)
+  divisible by \(y^2\), by \(L_6+(1-22y)D_5=-20y^2B_4\). Here
+  \(B=\ell_0=e_1=0\), so \(L_i,E_q,U,V\) all vanish. The local orders are
+  one and three, giving \(B_4(a)^9\).
+* At a root of \(D_5(a)\), the four other \(D_5(f)\)-roots make \(J\)
+  identically zero. The hull degrees one and three give \(D_5(a)^{12}\).
+* The exact \(f\)-norm of \(B,N\) is a constant times \(a^4 K_{12}(a)\),
+  with \(K_{12}\) irreducible by its full mod-659 reduction. At any
+  \(K_{12}\)-root there is a finite \(B,N\) common root; their
+  homogeneous degrees three and six give \(K_{12}(a)^{18}\).
+
+At infinity put \(t=1/a\), with the same hats as in the mixed proof:
+\(t^4N,t^4\ell_0,t^{4+i}e_i\). The reversal of \(M\) has full
+\(f\)-degree at \(t=0\) and two roots at each of the four simple roots of
+\(\widehat N(0,f)\). On those eight branches
+\(\operatorname{ord}_t\widehat N\ge3/2,\
+\operatorname{ord}_t\widehat\ell_0\ge1\), from \(\widehat M=\widehat N^2
+U_0+t^3V_0\) with \(U_0\) a unit there. Reversing \(L_i,E_q,U,V\) with
+powers \(12,12,9,15\) gives the respective order bounds \(4,7/2,3/2,2\):
+for example \(\widehat L_i=t^4\widehat e_4 B^2-\widehat\ell_0\widehat
+N^2\) and \(\widehat V=t^2\widehat e_1\widehat
+e_4B-\widehat\ell_0\widehat e_3\widehat N\). Then \(t^{30}P(1/t,f)\) is,
+up to constant, \(\widehat L_i^2\widehat E_q -t^4\widehat N^2B^2\widehat
+U\widehat V\), of order at least \(21/2\) on each branch. The other
+\(M\)-roots are integral. Thus \(\deg\mathcal N\le1020-84=936\).
+
+The fixed-size finite-field Sylvester checks attain 936. Removing only
+the just-proved degree-348 guard product leaves degree 588; Gauss's lemma
+makes this exact quotient integral. The full norm degree and the guard's
+degree persist at the three primes. Over primes 1031, 1033 and 1039 the
+factor degrees are respectively
+\((3,11,12,29,45,66,118,304)\), \((1,1,1,1,5,7,7,8,8,9,17,29,494)\), and \((2,4,120,228,234)\). These reductions preserve their full degrees, and their possible factor-degree sums intersect only in \(0,588\), proving irreducibility of the exact normalized polynomial without constructing the degree-936 integer coefficients.
+
+### Actual guards and the simple small prime
+
+The \(a,D_5(a)\) factors are forbidden outright. The exceptional
+\(B(f)=N(a,f)=0\) implies \(K_{12}(a)=0\) since \(a\ne0\). At its simple
+place \(a=105\bmod691\), the integral \(f\) has residue \(210\) by the
+\(B,N\)-gcd and the unit \(B\)-leader. The two original
+\(\Delta\)-polynomials, before substituting \(N/B\), have full degrees
+three and six there and gcd one. In particular \(\Delta\) is integral and
+cannot specialize at infinity. This excludes the exceptional case.
+
+For \(B(f)\ne0\), if \(B_4(a)=0\) the three other \(B_4(f)\)-roots
+already divide the two exact polynomials; at \(a=252\bmod631\) the
+full-degree gcd has degree three, hence there are no other roots. If
+\(K_{12}(a)=0\) the exact common \(B,N\)-root contributes at least a
+common cubic power. At \(a=105\bmod691\) the full-degree gcd is exactly
+\((f-210)^3\), so again any exact common root has \(B(f)=0\). These
+comparisons use the unit leader for the monic gcd so its exact degree
+cannot drop at the chosen place.
+
+At \(p=41\) all guard factors are units at \(a=16\), and the two
+full-degree \(f\)-polynomials have gcd \(f-26\). Here \(M_f=4\) and \(M_f
+P_a-M_aP_f=21\). Indeed the unique common simple \(M\)-root admits a
+formal branch in \(a-16\), along which \(P\) has a simple zero by that
+Jacobian; all other factors in the local resultant product are units.
+Thus the irreducible degree-588 pole has a simple root modulo 41. Hensel
+lifts that root even without needing a global leading-degree check at
+this small prime. Irreducibility selects a place of the actual pole; full
+\(f\)-degrees make \(f\) integral, with residue \(26\). The fifth-zero
+equation then gives \(d=23\). This calculation uses the cross-multiplied
+quartic throughout; no slope at infinity could have been lost. At the
+selected place \(D_5(a),D_5(f),f-a\) are units, so the actual affine
+interpolation specializes without a pole.
+
+### Shared early gate, with no second living tap needed
+
+The first two head reads are nonzero by calibration, so the earlier
+proper \(f\) is third, fourth or fifth among the retained sites. For
+third or fourth use the
+[actual first-four Hermite and secant checks](#the-actual-early-fifth-reads-exclude-that-residue)
+with this fifth polynomial. At the chosen place its degree-nine guarded
+head polynomial is coprime to both cross-multiplied next reads; the
+critical living-third residual is 30.
+
+For fifth use forward \(p=P_5(1-X)/m_3,\ F=1-f,\ q=p/[X(X-F)]\),
+\(T_0=XD_5\), and the operator \(\mathcal
+D(v)=(J_0v-J_0v(F)T_0/T_0(F))/[X(X-F)]\) from the
+[true mixed early-rank proof](#actual-initial-rank-checks) . The same
+actual grade-six living trace and anchored raw kernel give \(R-\ell q\)
+zero at the four raw sites, where \(R=\mathcal D(p)\). Here there is no
+second earlier proper read. Instead if \(R=\ell q\), then \(Ar_0\) on all
+nonterminal living reads would be an affine multiple \((\alpha+\gamma
+Y)P_5\). The true marked moments give \(m_{k+1}/(k+1)=\alpha m_k+\gamma
+m_{k+1}\) for \(k=2,3,4\); terminal is killed by the marks. The last two
+force \((\alpha,\gamma)=(-a/2,1/2)\), and the first then forces \(d=0\),
+impossible. This shows the same four-raw hull lies in \(\mathcal
+S=\operatorname{span}\{q,Xq,R\}\). Its dimension is three: otherwise the
+four nonzero raw \(q\)-reads force that same forbidden affine relation.
+No grade-six scalar has been equated to an uncorrected living read.
+
+The same Hermite first-four match gives \(F_*-p=kXG_E\), \(k\ne0\) since
+at the selected place \(p'(0)=3\). The actual grade-six advance of the
+first-four zero input yields \(\mathcal D(XG_E)\in\mathcal S\) exactly as
+in the mixed proof. The independent \(p/X\) already maps into \(\mathcal
+S\), so the characteristic-zero five-column rank minor must vanish. Its
+residue is \(7\bmod41\), contradiction. This closes the stated
+both-raw/both-live slice only.
+
+Run the [shared exact replay](erk12-thirteen-pool-lobatto-guards.py) with
+`living-origin-both-live-double-raw`. The fixed-size integer modular
+determinants and Frobenius degree checks do not construct the degree-936
+integer coefficients.
+
+This is complementary to the preceding
+[one-raw census](#living-origin-and-two-living-taps-no-one-raw-checkpoint-case)
+: here both checkpoints live. The mixed tap inventory with both
+checkpoints living is not treated.
+
 ## Global slack raw rank: at most twelve effective \(h\)-pools
 
 Let \(\varepsilon=1_{\{\sigma|_{\rm anchored\ raw}\ne0\}}\)

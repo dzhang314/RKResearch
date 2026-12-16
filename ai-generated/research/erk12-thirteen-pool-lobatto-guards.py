@@ -928,6 +928,279 @@ def living_origin_double_living():
     assert cubics[0].gcd(cubics[1]).is_one
     print("p53 (a,Delta)=(36,26), both ratios at infinity, fifth-raw cubics gcd one",flush=True)
 
+def living_origin_both_live_double_raw():
+    """Exact bounded-size certificate for living origin, two live checkpoints and two raw taps."""
+
+    import numpy as np
+    import sympy as s
+    from sympy.polys.rings import ring
+
+    R,Y,a,f=ring("Y,a,f",s.ZZ)
+    def D(x):return 132*x**5-330*x**4+300*x**3-120*x*x+20*x-1
+    def L(x):return 924*x**6-2772*x**5+3150*x**4-1680*x**3+420*x*x-42*x+1
+    K=(f-a)*D(a)*D(f)*L(Y)-((f-Y)*L(a)*D(f)+(Y-a)*L(f)*D(a))*D(Y)
+    K=K.exquo((Y-a)*(Y-f)*(f-a)).primitive()[1]
+    assert [K.degree(i) for i in range(3)]==[4,4,4]
+    j4=sum(v*a**l*(1-Y)**(4-l)*a**j*f**k for (l,j,k),v in K.items())
+    ll=[R.from_dict({(0,j,k):v for (l,j,k),v in j4.items() if l==i}) for i in range(5)]
+    L0=ll[4];e=[L0]+[(-1)**i*ll[4-i] for i in range(1,5)]
+    T=99*a**4-165*a**3+90*a*a-18*a+1
+    V=s.Matrix(5,5,lambda i,j:s.Rational(1,(i+j+3)*(i+j+4))).inv()
+    vec=[R.from_expr(q) for q in V*s.Matrix([2,6*s.Symbol("a"),12*s.Symbol("a")**2,20*s.Symbol("a")**3,30*s.Symbol("a")**4])]
+    for v in vec:assert isinstance(v, type(a))
+    N=sum(q*f**i for i,q in enumerate(vec))
+    B=sum(int(2*V[i,0])*f**i for i in range(5))
+
+    A,F,X=s.symbols("a f X")
+    def up(expr,var,p=None):
+        return s.Poly(expr,var,modulus=p) if p else s.Poly(expr,var)
+    Bp=99*F**4-231*F**3+189*F**2-63*F+7
+    assert up(B.as_expr(),F).primitive()[1]==up(Bp,F)
+    assert L(Y)+(1-22*Y)*D(Y)==-20*Y*Y*(99*Y**4-231*Y**3+189*Y*Y-63*Y+7)
+    assert up(D(A),A).gcd(up(L(A),A)).is_one
+    assert up(D(F),F).gcd(up(Bp,F)).is_one
+    assert up(D(F),F).gcd(up(D(F),F).diff()).is_one
+    assert up(Bp,F,659).degree()==4 and up(Bp,F,659).is_irreducible
+    assert N.evaluate(a,0).as_expr()==B.evaluate(a,0).as_expr()
+    assert L0.evaluate(a,0).as_expr()==-Bp
+    assert e[1]==4*L0+a*R.from_dict({(0,i,j):v for (k,i,j),v in K.items() if k==1})
+
+    W=(4-20*a)*N+20*a*T*B
+    TT=W*B+10*N**2
+    assert W*L0-e[1]*N==-N*L0+(5*e[4]-e[3])*B
+    Li=e[4]*B**2-L0*N**2
+    Eq=e[2]*N*B-e[4]*B**2-L0*N**2
+    U=e[3]*B-e[1]*N
+    VV=e[1]*e[4]*B-L0*e[3]*N
+    S=(Li**2*Eq-N**2*B**2*U*VV).exquo(a**6).primitive()[1]
+    M0=TT*(W*L0-e[1]*N)+((e[2]-10*e[4])*B+4*N*L0)*N**2
+    M=M0.exquo(a).primitive()[1]
+    assert [(q.degree(1),q.degree(2)) for q in [S,M]]==[(30,36),(15,16)]
+    assert all(ei.degree(1)<=4+i for i,ei in enumerate(e))
+
+    # Inputs to the characteristic-zero factor and infinity valuation proof.
+    P12=up(s.resultant(Bp,N.as_expr(),F),A).primitive()[1].exquo(up(A**4,A))
+    assert P12.degree()==up(P12.as_expr(),A,659).degree()==12 and up(P12.as_expr(),A,659).is_irreducible
+    Bpa=up(Bp.subs(F,A),A);Dp=up(D(A),A)
+    for i,u in enumerate([up(A,A),Bpa,Dp,P12]):
+        for v in [up(A,A),Bpa,Dp,P12][:i]:assert u.gcd(v).is_one
+    def infinity(q,n):
+        return up(sum(v*F**j for (iy,ia,j),v in q.items() if ia==n),F).set_domain(s.QQ)
+    ni,li,ei,bi=infinity(N,4),infinity(L0,4),infinity(e[4],8),up(B.as_expr(),F)
+    assert ni.degree()==4 and ni.gcd(ni.diff()).is_one and ni.gcd(bi*ei).is_one
+    assert li.degree()==4 and ni.monic()==li.monic()
+    mi=infinity(M,15)
+    assert mi.degree()==16 and mi.exquo(ni**2).gcd(ni).is_one
+    assert M.evaluate(a,0) and S.evaluate(a,0)
+    print("B,N norm a^4 K12; eight branches at infinity, reversed pair order at least 21/2 each",flush=True)
+
+    # Two exact finite-field images of the fixed-size (padded) Sylvester norm.
+    def by_f(q):
+        return [[int(q.get((0,i,j),0)) for i in range(q.degree(1)+1)]
+                for j in range(q.degree(2)+1)]
+    sf,mf=map(by_f,[S,M]);sd,md=len(sf)-1,len(mf)-1
+    cap=md*S.degree(1)+sd*M.degree(1)
+    assert cap==1020
+    def mod_norm(p):
+        assert cap+2<p and (sd+md)*(p-1)**2<2**63
+        def detat(x):
+            powers=[pow(x,k,p) for k in range(31)]
+            h,k=([sum(c*z for c,z in zip(row,powers))%p for row in mat]
+                 for mat in [sf,mf])
+            A0=np.zeros((sd+md,sd+md),dtype=np.int64)
+            for i in range(md):A0[i,i:i+sd+1]=h
+            for i in range(sd):A0[md+i,i:i+md+1]=k
+            d=1
+            for i in range(sd+md):
+                rr=np.flatnonzero(A0[i:,i])
+                if not len(rr):return 0
+                j=i+int(rr[0])
+                if i!=j:A0[[i,j]]=A0[[j,i]];d=-d
+                a0=int(A0[i,i]);d=d*a0%p
+                q=A0[i+1:,i]*pow(a0,-1,p)%p
+                A0[i+1:,i:]=(A0[i+1:,i:]-q[:,None]*A0[i,i:])%p
+            return d
+        val=[detat(j) for j in range(cap+1)]
+        out=np.zeros(cap+1,dtype=np.int64)
+        basis=np.array([1],dtype=np.int64)
+        for j in range(cap+1):
+            out[:j+1]=(out[:j+1]+val[0]*basis)%p
+            val=[(b-a)%p for a,b in zip(val,val[1:])]
+            basis=np.convolve(basis,[-j,1])*pow(j+1,-1,p)%p
+        norm=up(sum(int(c)*A**i for i,c in enumerate(out) if c),A,p)
+        for x in [cap+1,p-1]:assert norm.eval(x)%p==detat(x)
+        assert norm.degree()==936
+        guard=up(A,A,p)**36*up(Bpa.as_expr(),A,p)**9*up(Dp.as_expr(),A,p)**12*up(P12.as_expr(),A,p)**18
+        assert guard.degree()==348
+        q=norm.exquo(guard).monic()
+        assert q.degree()==588 and q.gcd(guard).is_one and q.gcd(q.diff()).is_one
+        return q
+
+    def factor_degrees(q,p):
+     inv=[0]+[pow(i,-1,p) for i in range(1,p)]
+     assert 4*(q.degree()+1)*(p-1)**2<2**63
+     def tr(u):
+      nz=np.flatnonzero(u)
+      return u[:int(nz[-1])+1] if len(nz) else u[:0]
+     def scal(u,t):return u*t%p
+     def mon(u):return scal(u,inv[int(u[-1])])
+     def dvr(u,v):
+      if len(u)<len(v):return np.array([],dtype=np.int64),u.copy()
+      u=u.copy();Q=np.zeros(len(u)-len(v)+1,dtype=np.int64);c=inv[int(v[-1])]
+      for j in range(len(u)-1,len(v)-2,-1):
+       k=int(u[j])*c%p;Q[j-len(v)+1]=k
+       if k:u[j-len(v)+1:j+1]=(u[j-len(v)+1:j+1]-k*v)%p
+      return tr(Q),tr(u)
+     def gc(u,v):
+      while len(v):
+       u,v=v,dvr(u,v)[1]
+      return mon(u)
+     def diff(u,v):
+      if len(u)>=len(v):
+       u=u.copy();u[:len(v)]=(u[:len(v)]-v)%p;return tr(u)
+      return tr((-diff(v,u))%p)
+     def mult(u,v):
+      if not len(u) or not len(v):return np.array([],dtype=np.int64)
+      return tr(np.convolve(u,v)%p)
+     def ddf(u):
+      if len(u)<=1:return []
+      x=np.array([0,1],dtype=np.int64)
+      def mkmod(v):
+       l=len(v)
+       r=v[::-1]
+       I=np.zeros(l,dtype=np.int64);I[0]=inv[int(r[0])]
+       for k in range(1,l):
+        I[k]=(-int(np.dot(r[1:k+1],I[k-1::-1]))*int(I[0]))%p
+       def reduce(z):
+        a=len(z)-l+1
+        if a<=0:return z
+        q=np.convolve(z[::-1][:a],I[:a])[:a][::-1]%p
+        return tr((z-np.convolve(q,v))[:l-1]%p)
+       return reduce
+
+      v=mon(u); reduce=mkmod(v); N=p
+      y=np.array([1],dtype=np.int64);b=x
+      while N:
+       if N&1:y=reduce(mult(y,b))
+       N>>=1
+       if N:b=reduce(mult(b,b))
+      nn=len(v)-1;powers=np.zeros((nn,nn),dtype=np.int64)
+      z=np.array([1],dtype=np.int64);h=y
+      for i in range(nn):
+       powers[i,:len(z)]=z
+       if i+1<nn:z=reduce(mult(z,h))
+      out=[];d=1;w=np.zeros(nn,dtype=np.int64);w[1]=1
+      while len(v)-1>=2*d:
+       w=w@powers%p
+       g=gc(v,diff(tr(w),x))
+       if len(g)>1:
+        out.extend([d]*((len(g)-1)//d))
+        v0,r=dvr(v,g);assert not len(r)
+        v=mon(v0)
+       d+=1
+      if len(v)>1:out.append(len(v)-1)
+      return out
+
+     return ddf(np.array([int(q.nth(i))%p for i in range(q.degree()+1)],dtype=np.int64))
+
+    possible=set(range(589))
+    for p,want in [[1031,[3,11,12,29,45,66,118,304]],[1033,[1,1,1,1,5,7,7,8,8,9,17,29,494]],[1039,[2,4,120,228,234]]]:
+        qp=mod_norm(p)
+        assert factor_degrees(qp,p)==want
+        sums={0}
+        for j in want:sums|={i+j for i in sums}
+        possible&=sums
+        print(f"mod {p}: norm 936, guarded component 588, factor degrees {want}",flush=True)
+    assert possible=={0,588}
+    def spec(q,x,p):
+        u={}
+        for (i,j,k),v in q.items():
+            assert not i;u[(k,)]=(u.get((k,),0)+int(v)*pow(x,j,p))%p
+        return s.Poly.from_dict(u,F,modulus=p)
+    def f_gcd(p,ap,answer):
+        x,y=spec(S,ap,p),spec(M,ap,p)
+        assert (x.degree(),y.degree())==(36,16)
+        g=x.gcd(y).monic()
+        if answer is not None:assert g==up(answer,F,p).monic()
+        return g
+
+    # Local reductions for every excluded factor, and the B(f)=N(a,f)=0 branch.
+    assert not up(Bpa.as_expr(),A,631).eval(252)%631
+    g=f_gcd(631,252,None)
+    assert g.degree()==3 and up(Bp,F,631).rem(g).is_zero
+    assert not up(P12.as_expr(),A,691).eval(105)%691
+    assert up(P12.as_expr(),A,691).diff().eval(105)%691
+    f_gcd(691,105,(F-210)**3)
+    assert spec(B,105,691).degree()==4 and spec(B,105,691).gcd(spec(N,105,691)).monic()==up(F-210,F,691)
+    z=s.Symbol("d")
+    ap,fp,p=105,210,691
+    lv,kk=int(spec(L0,ap,p).eval(fp)),int(spec(T,ap,p).eval(fp))
+    ev=[int(spec(q,ap,p).eval(fp)) for q in e]
+    wz=(4-20*ap)*z+20*ap*kk
+    p0=(ev[4]-lv*z*z)**2*(ev[2]*z-ev[4]-lv*z*z)-z*z*(ev[3]-ev[1]*z)*(ev[1]*ev[4]-lv*ev[3]*z)
+    p1=(wz+10*z*z)*(lv*wz-ev[1]*z)+(ev[2]-10*ev[4]+4*lv*z)*z*z
+    x,y=up(p0,z,p),up(p1,z,p)
+    assert (x.degree(),y.degree())==(6,3) and x.gcd(y).is_one
+    print("B-pole mod 631: gcd degree 3 on B; K12 mod 691: f=210, Delta gcd 1",flush=True)
+
+
+    # A simple small-prime pole: use the local resultant derivative rather than
+    # reconstructing this norm at a prime smaller than its degree.
+    p,ap,fp=41,16,26
+    assert ap%p and all(up(q,A,p).eval(ap)%p for q in [Bpa.as_expr(),Dp.as_expr(),P12.as_expr()])
+    f_gcd(p,ap,F-fp)
+    def evf(q):return int(spec(q,ap,p).eval(fp))%p
+    mf=evf(M.diff(f)); jac=(mf*evf(S.diff(a))-evf(M.diff(a))*evf(S.diff(f)))%p
+    assert mf==4 and jac==21
+    bn=evf(B); dn=evf(N)
+    assert bn and evf(L0) and D(fp)%p and (fp-ap)%p
+    delta=dn*pow(bn,-1,p)%p
+    assert delta==23
+    F0=(1-fp)%p
+    def red(x):return int(x.p)*pow(int(x.q),-1,p)%p
+    P=lambda x:up(x,X,p)
+    p5=P(X*sum(red(q)*(1-X)**i for i,q in enumerate(
+        V*s.Matrix([s.Rational(1-delta,3*ap),1,2*ap,s.Rational(10,3)*ap**2,5*ap**3]))))
+    assert p5.degree()==5 and p5.nth(1)%p==3 and not p5.eval(F0)%p
+    # Proper early f is fifth. The actual rank condition contradicts this unit minor.
+    T0=P(X*D(X))
+    assert T0.eval(F0)%p
+    cut=P(X*(X-F0))
+    def prim(q):
+        return P(sum(int(q.nth(i))*pow(i+1,-1,p)*X**(i+1) for i in range(q.degree()+1)))
+    def adj(q):
+        q=prim(q)
+        return (q-T0*(int(q.eval(F0))*pow(int(T0.eval(F0))%p,-1,p))).exquo(cut)
+    q0=p5.exquo(cut);R0=adj(p5);XX=P(X)
+    cols=[q0,XX*q0,R0,adj(XX*q0),adj(XX*R0)]
+    minor=int(s.Matrix(5,5,lambda i,j:cols[j].nth(i)).det())%p
+    assert minor==7
+    print(f"mod 41 (a,f,Delta)={(ap,fp,delta)}: exact fifth-rank minor {minor}",flush=True)
+
+    # Proper early f is third or fourth: cross multiplication from the actual Hermite gate.
+    AA=up(A,A,p);PA=up(p5.as_expr().subs(X,A),A,p)
+    def ph(n,d):
+        return sum((int(p5.nth(i))*n**i*d**(5-i) for i in range(6)),up(0,A,p))
+    Bn=up(F0*(24*F0**2-45*F0*A+20*A**2),A,p)
+    Bd=up(30*(A-F0)**2,A,p)
+    K0=6*Bn**2-15*AA*Bn*Bd+10*AA**2*Bd**2
+    head=AA**5*ph(Bn,Bd)-PA*Bn**3*K0
+    assert head.degree()==17
+    for diver in [AA,Bn,Bn-AA*Bd,up(10*A**2-15*F0*A+6*F0**2,A,p)]:head=head.exquo(diver)
+    assert head.degree()==9
+    den=Bn*K0*(F0-AA)+AA**3*(F0*Bd-Bn)*Bd**2
+    num=AA*Bn*K0*(F0-AA)+AA**3*(F0*Bd-Bn)*Bn*Bd
+    def read(n,d):
+        Q=(-24*n**5*Bd+(30*Bn+45*AA*Bd)*n**4*d
+           -(60*Bn*AA+20*AA**2*Bd)*n**3*d**2+30*Bn*AA**2*n*n*d**3)
+        return AA**5*ph(n,d)*Bd-PA*Q
+    assert head.gcd(read(num,den)).is_one and head.gcd(read(AA,up(2,A,p))).is_one
+    A0=2*F0%p
+    r0=7*pow(30,-1,p)%p
+    B0=A0*r0%p
+    assert (p5.eval(B0)-p5.eval(A0)*r0**3*(6*r0*r0-15*r0+10))%p==30
+    print("mod 41: early Hermite degree 9, gcds 1/1, critical-living residual 30",flush=True)
+
 import sys
 
 if sys.argv[1:]==["living-origin-double-raw"]:
@@ -936,6 +1209,8 @@ elif sys.argv[1:]==["living-origin-mixed"]:
     living_origin_mixed()
 elif sys.argv[1:]==["living-origin-double-living"]:
     living_origin_double_living()
+elif sys.argv[1:]==["living-origin-both-live-double-raw"]:
+    living_origin_both_live_double_raw()
 else:
     earlier_unit()
     zero_legendre()

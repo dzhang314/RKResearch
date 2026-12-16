@@ -471,6 +471,52 @@ def _two_escape_receiver_ops(p):
     return add,scale,mul,at,interp,divide,det,res
 
 
+def two_escape_numeric_two_local_length_two_raw17_host():
+    """Actual raw17-host paid cuts (proper or nonproper)."""
+    from itertools import combinations
+
+    p=113
+    I=lambda x:pow(int(x)%p,-1,p)
+    add,scale,mul,at,interp,divide,det,res=_two_escape_receiver_ops(p)
+    roots=[x for x in range(p) if D(x)%p==0]
+    assert 132%p and roots==[7,21,57,93,107]
+    t=I(2)
+    R=[x for x in roots if x!=t]
+    P=lambda x:x*(6*x*x-15*x+10)
+    phi=lambda x:P(x)*I((x-1)**2)%p
+    m=lambda h:sum(a*b for a,b in zip(h,(108,214,355)))%p
+    equal,mix,zero=[],[],[]
+    for u in R:
+        for c,d in combinations([z for z in R if z!=u],2):
+            B=(u-c)*(u-d)
+            equal.append((30*B*(u-1)**2*u*(u-1)
+                          -(2*u-c-d)*P(u)*u*(u-1)-4*(u-t)*B*P(u))%p)
+    for c,d in combinations(R,2):
+        y,z=[x for x in R if x not in (c,d)]
+        for y,g in ((y,z),(z,y)):
+            L=interp((t,y),(phi(t),phi(y)))
+            mix.append(m(mul([-g,1],L)))
+    for g in R:
+        u=(20-21*g)*I(21-22*g)%p
+        E=[1]
+        for x in roots:
+            if x!=g:E=mul(E,[-x,1])
+        E=scale(E,I(at(E,1)))
+        H=divide(divide(add(mul([-u,1],[0,10,-15,6]),scale(E,u-1)),1),1)
+        A=[-g,1]
+        line=[m(mul(A,[H[1],H[2]])),m(scale(A,H[2]))]
+        assert len(H)==3 and H[-1] and line[-1]
+        zero.append(res(H,line))
+    receipt=[(len(v),prod(v)%p) for v in (equal,mix,zero)]
+    assert receipt==[(12,30),(12,73),(4,106)]
+    print("Raw17 second host, numerical two-local length-two p113:",receipt)
+
+
+if '--two-escape-numeric-two-local-length-two-raw17-host' in _host_args:
+    two_escape_numeric_living_host(proper_raw17=True)
+    two_escape_numeric_two_local_length_two_raw17_host()
+
+
 def two_escape_numeric_first_backward_new(*, repeated=False):
     """Shared exact selector for the two physical 14/13 receiver orders."""
     p = 181

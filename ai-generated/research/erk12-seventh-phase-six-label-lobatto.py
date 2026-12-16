@@ -517,6 +517,24 @@ if '--two-escape-numeric-two-local-length-two-raw17-host' in _host_args:
     two_escape_numeric_two_local_length_two_raw17_host()
 
 
+def two_escape_numeric_two_local_length_two_raw17_living18():
+    """Equal-host relay; the distinct two-mark selector is already tracked."""
+    from itertools import combinations
+    p=43
+    t=pow(2,-1,p)
+    roots=[x for x in range(p) if D(x)%p==0]
+    assert 132%p and roots==[2,9,22,35,42] and t==22
+    equal=[(15*(t-c)*(t-d)-4*(1-c-d))%p
+           for c,d in combinations([x for x in roots if x!=t],2)]
+    assert len(equal)==6 and prod(equal)%p==5
+    print("Raw17 living18 host, numerical two-local length-two p43:",len(equal),prod(equal)%p)
+
+
+if '--two-escape-numeric-two-local-length-two-raw17-living18' in _host_args:
+    two_escape_numeric_living_host()
+    two_escape_numeric_two_local_length_two_raw17_living18()
+
+
 def two_escape_numeric_first_backward_new(*, repeated=False):
     """Shared exact selector for the two physical 14/13 receiver orders."""
     p = 181

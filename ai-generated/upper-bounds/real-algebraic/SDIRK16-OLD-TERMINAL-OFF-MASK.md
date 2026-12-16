@@ -970,6 +970,156 @@ The published \(\gamma=0\) and complementary intersection
 arguments are used only to combine the scopes; this replay
 does not repeat them.
 
+## Affine zero second tap with a non-old terminal
+
+**Result.** Keep the real ordinary order-ten width-sixteen fixed-head
+physical chart with nonzero grouped defect mean, no length-three
+pure mean kernel, and the same feed, protected isolation,
+weighted adjoint and distinct nonzero-share hypotheses. Take
+\(b=2a-1\), two non-old initial live labels \(y,z\), and a
+genuinely non-old terminal \(T\). The other three live labels
+are therefore old. In the regular affine family with nonzero
+old defects and \(3a-5\ne0\), if the actual third live label
+is unmasked, then the second strict tap is nonzero. This
+includes zero masks or a sole penultimate mask.
+The affine zero-primitive-scale case is also excluded below.
+The complementary intersection and vanishing old defect
+\(K(b)=0\) are not covered by the regular projection.
+
+### The first two zero-tap reads are symmetric
+
+Suppose \(S_{zy}=0\). At both first sites, \(S\) acts as the
+identity on any input, and the pure commutator has
+\(Z_x=-V_x\), \(x=y,z\). For \(\gamma\ne0\) the primitive of
+\(\mathbf V\) gives \(C(x)V_x=\gamma Q(x)\), hence \(C(x),V_x\ne0\).
+
+Write \(B_R=C U_R/\gamma-F_R\) for the corrected-line
+polynomial, where \(F_R\) is the old interpolant and
+\(U_R=(KF_R-R)/Q\). At these two sites the normalized terminal
+input has mean zero; comparison of its corrected line with
+\(\mathbf Z\) gives \(B_{R_T}(y)=B_{R_T}(z)\).
+For the actual grade-four primitive of \(X\mathbf V\), the
+two means are \(yV_y,zV_z\), so the analogous equality is
+\(p_X(y)=p_X(z)\), with \(p_X=X+B_{J(XK)}\).
+In its \(4E_b\) scale \(p_X\) has quadratic and linear
+coefficients \(3a-5\) and \(-2(a+1)(3a-5)\). Thus
+\[
+ s:=y+z=2(a+1),\qquad p:=yz .
+\]
+The replay checks the exact \(p_X\) model identity. The
+terminal equality, after dividing by \(z-y\), is a quadratic
+\(\Theta(T)\) in \(T\). More precisely with
+\(\widetilde B_R=(2HE_b/D)B_R\), use
+\(\Theta_R=(\widetilde B_{R,1}+s\widetilde B_{R,2})/(2E_b)\).
+This is an exact polynomial of old degree at most four
+for independent model coefficients, checked symbolically.
+Here \(H=(a-3)(a-2)^2(a-1)^3\), and the \(T\)-dependence is
+only the quadratic dependence of \(R_T\).
+
+### A direct second quadratic in the terminal
+
+Use \(m_i=\mathcal M(X^i Q)\), and abbreviate
+\[
+ U=m_2-sm_1+pm_0,\qquad V=m_3-sm_2+pm_1 .
+\]
+The paid scalar equation gives \(UT=V\), with \(U\ne0\)
+because its hull isolates the \(T\) site. Put
+\[
+ b_T=m_2-Tm_1,\qquad c_T=m_3-Tm_2,\qquad
+ \ell=Tm_0-m_1,\qquad g=c_T-sb_T .
+\]
+In particular \(\ell p=g\), without dividing by \(\ell\).
+Modulo the pair hull \(X^2-sX+p\), the cardinal quadratic
+\(\Omega\) reduces to \(U(b_T+\ell X)\), by its three
+explicit moment coefficients.
+
+The zero-tap primitive calibrations give
+\(u_x=-f_n(x)/(2D C(x))\) at \(x=y,z\), with \(f_n=(J-I)K_n\).
+Using \(u_y\Omega(z)=u_z\Omega(y)\) and the preceding remainder,
+the reduced polynomials \(C_n(b_T+\ell X)\) and \(f_n\)
+must have zero wedge at the two pair roots.
+Write \(C_n=C_0+C_1X\), \(f_n=\sum f_iX^i\).
+The affine remainder of \(C_n(b_T+\ell X)\) has entries
+\(A_0=C_0b_T-C_1 g\), \(A_1=C_1b_T+(C_0+sC_1)\ell\).
+Multiply the wedge by \(\ell\), again using \(\ell p=g\).
+Its resulting terminal quadratic is
+\[
+ \begin{aligned}
+ E(T)={}& f_1\ell A_0-f_0\ell A_1\\
+       &+f_2(C_0\ell c_T+gC_1b_T)
+        +f_3\big(sC_0\ell c_T+g(C_1c_T-C_0b_T)\big).
+ \end{aligned}
+\]
+The expansion is checked exactly. It is a necessary equation
+even when \(\ell=0\). There is no inversion of a reciprocal
+cardinal factor or restoration of a divided fibre.
+
+Each \(m_i\) has old cap two, \(C_i\) cap five, \(f_i\) cap
+three, and \(s\) cap one. The displayed form gives old cap
+thirteen for \(E(T)\). The padded quadratic resultant of
+\(\Theta(T),E(T)\) therefore has degree at most \(34\) in
+\(a\). Its leading coefficient separates. This is a direct
+terminal projection: no larger norm followed by graph-factor
+cancellation is needed.
+
+### The actual third read rules out all positive lifts
+
+For a projected old parameter, lift the two necessary
+quadratics in \(p\): the original cardinal wedge and
+\(U^2\Theta(V/U)\) in homogeneous form. In the first, set
+\(A=C_n\Omega\) and \(c_{ij}=A_i(f_n)_j-(f_n)_iA_j\).
+The symmetric wedge after the exact division by \(z-y\) is
+\[
+ c_{01}+s c_{02}+(s^2-p)c_{03}
+             +p c_{12}+s p c_{13}+p^2 c_{23}.
+\]
+Both choices of first clock are kept when \(s^2-4p>0\).
+
+Because the second tap is zero, the actual mean of
+\((S-I)^2\mathbf V\) vanishes up to the third live row:
+the strictly triangular \(S-I\) acts on a vector whose first
+two coordinates are zero. Scale its model to
+\(F=(J-I)^2K_n\). At an actual unmasked old third label \(i\),
+comparison of its corrected line with the terminal correction
+requires
+\[
+ \widetilde B_{R_T}(y)F(i)-\widetilde B_F(y)R_T(i)=0 .
+\]
+Indeed both actual means at \(i\) are zero, so their
+corrected values there are their old interpolants times
+\(-V_i\); at the first site the corresponding ratios use
+\(B\). Both old divisors \(V_i,K(i)\) are nonzero.
+The replay represents \(R_T\) by \(U^2R_{V/U}\), a homogeneous
+quadratic, and checks all three possible third labels
+without dividing by a projected \(U\).
+
+The exact degree-34 old cover has 24 boxes and 24 product
+lifts; five discriminants are negative. All 114 comparisons
+for the two orders of each positive lift and all three old
+third labels separate by more than \(2^{-8}\). No collision
+is filtered by proximity. The old guards separate on the
+whole cover.
+
+### The zero-scale affine clocks
+
+At affine \(\gamma=0\) with nonzero old defects, the two
+possibilities are \(a=2\) and \(a=3\). The root of \(C\) is
+old in both. At two non-old starts with zero connecting tap
+we therefore have \(V_y=V_z=Z_y=Z_z=0\).
+Apply the actual length-four primitive of the literal
+old-null input \(E Q\). Its first two reads are \(Q(y),Q(z)\);
+its corrected line must vanish there. Thus
+\(U_{JQ}(y)=U_{JQ}(z)=-1\). The exact quotients
+\(U_{JQ}=-X/4\) and \(U_{JQ}=-(X-3)/4\) in the two cases
+have nonzero slope, contradicting distinctness. This
+short argument does not use either endpoint.
+
+Run the existing `sdirk16-nonsparse-affine-zero-tap-old-terminal.py`
+with `--fresh-terminal`. Its old-terminal default is
+unchanged. The complementary \(p_X\) is constant, so the
+argument fixing \(s\) does not apply there. These are scoped
+chart exclusions, not an unrestricted stage bound.
+
 ## Linked complementary terminal 1 and an old penultimate: two singular guards
 
 **Scope.** Keep the real ordinary order-ten causal fixed-head six-site

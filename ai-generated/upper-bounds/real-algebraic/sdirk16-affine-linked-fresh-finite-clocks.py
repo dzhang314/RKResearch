@@ -853,11 +853,181 @@ def guard_zero_second_response(mode):
     for j in roles:
         za_project(j,kb)
 
+
+OLD_U_ROLES=((0,1),(0,2),(1,0),(1,2),(2,0),(2,1))
+# Retained early / true-third old degrees, with the expected early-box counts.
+OLD_U_CAPS=((59,78,11),(86,102,20),(54,65,12),(64,83,14),(81,89,15),(64,83,18))
+
+def old_u_rows(a,t,i,project=True):
+    b,Do,S,e,H,Gb,h,x1,xa,xb,Qb,Q,K0,Kn,cs,Cn=data=model_provider["old_polys"](a,u)
+    xyz=[one,a,b];tau=xyz[t];x=xyz[i];d=xyz[3-t-i]
+    U0,U1,U2=terminal_minors(a,t)
+    J=add(U2,scale(U1,tau),scale(U0,-tau*tau))
+    W1=add(scale(add(U2,scale(U1,tau)),Kn[2]),scale(U0,Kn[0]+tau*Kn[1]))
+    W0=sub(scale(U2,Kn[1]+tau*Kn[2]),scale(sub(U1,scale(U0,tau)),Kn[0]))
+    V=add(W0,scale(W1,x))
+    D=add(scale(W1,Cn[1]),scale(J,-2*H))
+    Y=add(scale(W1,-Cn[0]),scale(J,-2*H*d))
+    div={(0,1):Do,(0,2):one,(1,2):S}[tuple(sorted((t,i)))]
+    vinv=one/sep(div)
+    V=scale(V,vinv)
+    q0,q1,q2,q3=[M([zero]*j+Q)for j in range(4)]
+    if project:
+        l=[-q1,q0];bb=[q2,-q1];cc=[q3,-q2]
+        d0=add(cc,scale(bb,-(x+tau)),scale(l,-x*tau))
+        psi=add(scale(cc,Kn[2]),scale(bb,Kn[1]),scale(l,-Kn[0]))
+        D=scale(add(scale(psi,Cn[1]),scale(d0,-2*H)),vinv)
+        Y=scale(add(scale(psi,-Cn[0]),scale(d0,-2*H*d)),vinv)
+        w=scale(psi,cs/sep(div))
+    else:
+        D=scale(D,vinv)
+        Y=scale(Y,vinv)
+        w=scale(W1,cs/sep(div))
+    B=add(mul([q2,-q1],D),mul([-q1,q0],Y))
+    Z=sub(mul([q3,-q2],D),mul([q2,-q1],Y))
+    px0=4*a**3-18*a*a+26*a-12;px1=-2*h*(a+1);px2=h
+    p=[px0,px1,px2]
+    Ph=add(scale(mul(D,D),px0),scale(mul(D,Y),px1),scale(mul(Y,Y),px2))
+    f=mu(Kn)
+    def row(T,third=True,normalize=True):
+        y,th,v,c,d=(peval(F,T)for F in (Y,D,w,B,Z))
+        pp=peval(Ph,T)
+        # c = (b0+l*y_true)*H, d = (c0-b0*y_true)*H.
+        if not third:
+            l=px1*th*c+px2*(y*c+th*d)
+            hh=4*e*y*c+th*px0*c-3*(e+h)*th*d
+            return th*v*l-th*th*hh-(th*d-(y+2*th)*c)*pp
+        Rt=u["RT"](T);R_i=peval(Rt,x)
+        BR,_,Fs=model_provider["old_model"](a,u,Rt,data)
+        if normalize:
+            BR=scale(BR,one/sep((a-1)**2*S*Do))
+        bt=BR[0]*th*th+BR[1]*th*y+BR[2]*y*y
+        gg=peval(mu(add(mul([-y,th],Kn),scale(f,v))),x)
+        cf=H if normalize else Do*H*(a-1)**2*S
+        return bt*gg-cf*((th-v)*pp+4*e*v*th*th)*R_i
+    return V,row,(D,Y,B,Z,w)
+
+def old_u_pair(a,t,i):
+    d=model_provider["old_polys"](a,u)
+    old,Q,Kn=(one,a,d[0]),d[11],d[13]
+    tau,x=old[t],old[i]
+    q0,q1,q2,q3=[M([zero]*j+Q)for j in range(4)]
+    l=[-q1,q0];B=[q2,-q1];c=[q3,-q2]
+    D=add(c,scale(B,-(x+tau)),scale(l,-x*tau))
+    psi=add(scale(c,Kn[2]),scale(B,Kn[1]),scale(l,-Kn[0]))
+    return D,psi
+def old_u_pair_norm(a,t,i):
+    D,P=old_u_pair(a,t,i)
+    idx=tuple(sorted((t,i)))
+    div={(0,1):a**3-7*a*a+10*a-2,(0,2):one,(1,2):a*a-4*a+2}[idx]
+    return (D[0]*P[1]-D[1]*P[0])/sep(div)
+def old_u_pair_guards(t,i):
+    idx=tuple(sorted((t,i)));n={(0,1):5,(0,2):8,(1,2):7}[idx]
+    k=itp(n,lambda a:old_u_pair_norm(a,t,i));sep(k[-1])
+    qdeg=3 if 0 in idx else 4
+    c=itp(qdeg,lambda a:old_u_pair(a,t,i)[0][-1])
+    def pvt(a):
+        t0=(one,a,2*a-one)[t]
+        d,_=old_u_pair(a,t,i)
+        Q=model_provider["old_polys"](a,u)[11]
+        q0,q1,q2=[M([zero]*j+Q)for j in range(3)]
+        B=[q2-t0*q1,t0*q0-q1]
+        return d[0]*B[1]-d[1]*B[0]
+    g=itp(qdeg+(2 if t==0 else 3),pvt)
+    cuts=[margin(syl(k,F))for F in (c,g)]
+    den={(0,1):[-2*one,10*one,-7*one,one],(0,2):[one],(1,2):[2*one,-4*one,one]}[idx]
+    cuts.append(margin(syl(k,den)))
+    assert min(cuts)>Ball.unit//(1<<58)
+    for j in (1,2,3):
+        sep(peval(k,j*one))
+    return k
+
+def old_u_structural_units():
+    from sympy import Poly, QQ, cancel, expand, rem, symbols
+    a,X,z=symbols("a X z")
+    b=2*a-1;Do=a**3-7*a*a+10*a-2;S=a*a-4*a+2
+    e=4*a**3-24*a*a+39*a-17;H=(a-3)*(a-2)**2*(a-1)**3
+    h=3*a-5;cs=3*S*Do;p0=4*a**3-18*a*a+26*a-12
+    x1,xa,xb=X-1,X-a,X-b
+    Q=x1*xa*xb;Fs=(a-1)**2*S*e
+    gr=QQ.poly_ring(a)
+    p=lambda s:Poly(s,X,domain=gr)
+    Kn=p(Do*(-2+4*X-X*X)-2*h*x1*xa)
+    h0=Kn.nth(2)-3*Do
+    C1=S*Kn.nth(2)-h0
+    C0=cs+3*S*Kn.nth(1)/2+S*h0+h0
+    Cn=C0+C1*X
+    for F,k,P,R in ((Do,-2*h,x1*xa,xb),(S,Kn.nth(2),xa*xb,x1)):
+        assert rem(Kn.as_expr()-k*P,F,a)==0
+        assert rem(k*Cn-2*H*R,F,a)==0
+    den=Poly((a-1)**2*S*Do,a)
+    for j in range(5):
+        FR=p(S*e*xa*xb+2*e*a**j*x1*xb-Do*b**j*x1*xa)
+        UR=(Kn*FR-p(2*Do*Fs*X**j)).exquo(p(Q))
+        BR=p(Cn)*UR-p(2*H)*FR
+        assert all(Poly(BR.nth(k),a).exquo(den).degree()<=6 for k in range(3))
+    P=h*(X*X-2*(a+1)*X)+p0
+    HX=4*e*X+p0-3*(e+h)*z+(z-X-2)*P
+    cp=cs*h*(X+z-2*(a+1))-C1*HX
+    n,d=cancel(cp.subs(X,-C0/C1)).as_numer_denom()
+    assert rem(n,H,a)==0 and Poly(d,a).gcd(Poly(H,a)).degree()==0
+    for j in (1,2,3):
+        assert all(v.subs(a,j)!=0 for v in (Do,S,e,C1))
+
+def guard_old_u_restored(t,i,k):
+    cuts=[]
+    for a in za_cover(k):
+        candidates=old_u_pair(a,t,i)
+        L=max(candidates,key=lambda P:margin(P[-1]))
+        T=-L[0]/sep(L[1])
+        _,R,_=old_u_rows(a,t,i,project=False)
+        cuts.append(max(margin(R(T,True,False)),margin(R(T,False))))
+    assert len(cuts)=={(0,1):5,(0,2):6,(1,2):5}[tuple(sorted((t,i)))]
+    assert min(cuts)>Ball.unit//(1<<41)
+    return len(cuts),min(cuts).bit_length()-1-Ball.bits
+
+def guard_old_u_ordinary(t,i,ecap,rcap,nboxes):
+    def norm(a,third):
+        U,R,_=old_u_rows(a,t,i)
+        F=sep(old_u_pair_norm(a,t,i))**(3 if third else 4)
+        if not third:
+            F*=sep((a-3)*(a-2)**2*(a-1)**3)**2
+        return syl(U,itp(5,lambda T:R(T,third=third)))/F
+    E=itp(ecap,lambda a:norm(a,False))
+    R=itp(rcap,lambda a:norm(a,True))
+    sep(E[-1]);sep(R[-1])
+    old=za_cover(E)
+    assert len(old)==nboxes
+    cut=min(margin(peval(R,a))for a in old)
+    assert cut>Ball.unit//(1<<53)
+    return len(old),cut.bit_length()-1-Ball.bits
+
+OLD_U_MODES=("--old-U-zero","--old-U-zero-guards","--old-U-zero-1-a","--old-U-zero-1-b",
+             "--old-U-zero-a-1","--old-U-zero-a-b","--old-U-zero-b-1","--old-U-zero-b-a")
+
+def guard_old_u_zero(mode):
+    old_u_structural_units()
+    roles=range(6) if mode in OLD_U_MODES[:2] else (OLD_U_MODES.index(mode)-2,)
+    for j in roles:
+        t,i=OLD_U_ROLES[j]
+        k=old_u_pair_guards(t,i)
+        res=guard_old_u_restored(t,i,k)
+        if mode!=OLD_U_MODES[1]:
+            E,R,count=OLD_U_CAPS[j]
+            n,bound=guard_old_u_ordinary(t,i,E,R,count)
+            print("tau/i",t,i,"degrees",E,R,"old boxes",n,"margin floor",bound,
+                  "restored count/margin floor",res,flush=True)
+        else:
+            print("tau/i",t,i,"restored count/margin floor",res,flush=True)
+
 if __name__=="__main__":
     from sys import argv
     mode=argv[1:]
-    assert mode in ([],["--singular-prefix"],["--c-zero-fibres"],["--zero-X-row"], *([v]for v in ZERO_SECOND_RESPONSE_MODES))
-    if mode and mode[0] in ZERO_SECOND_RESPONSE_MODES:
+    assert mode in ([],["--singular-prefix"],["--c-zero-fibres"],["--zero-X-row"],
+                    *([v]for v in ZERO_SECOND_RESPONSE_MODES),*([v]for v in OLD_U_MODES))
+    if mode and mode[0] in OLD_U_MODES:
+        guard_old_u_zero(mode[0])
+    elif mode and mode[0] in ZERO_SECOND_RESPONSE_MODES:
         guard_zero_second_response(mode[0])
     elif mode==["--zero-X-row"]:
         guard_reflected_X_zero()

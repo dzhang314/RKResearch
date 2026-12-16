@@ -2481,3 +2481,113 @@ All 466 third cuts separate by more than \(2^{-29}\). The small singular-\(A\) c
 ### Replay
 
 Run `sdirk16-affine-linked-fresh-finite-clocks.py --zero-second-response` with the existing sibling providers. The `--zero-second-response-guards` option runs the singular \(A\), symbolic division, complex graph-norm and local unit checks. Options `--zero-second-response-1`, `--zero-second-response-a`, and `--zero-second-response-b` reproduce the three exact real covers individually. The original options and default are unchanged. All modes share one sealed head; there are no saved numerical boxes or unrestricted or Lean claim.
+
+## The affine endpoint director cannot vanish at either off-penultimate old label
+
+**Scope and result.** Keep the real ordinary order-ten width-sixteen fixed-head causal six-site chart of the existing regular affine linked fresh-terminal finite-abscissa theorem, with its actual feed, protection and weighted adjoint, distinct nonzero live masses and shares, nonzero grouped defect mean, no pure mean kernel through length three, regular affine old labels \(1,a,b=2a-1\) outside \(3a-5=0\), no masks, non-old starts \(y,z\) and terminal \(T\), old penultimate \(\tau\), and nonzero second strict tap. In the true chronological order \(y,z,i,d,\tau,T\), both \(U_\tau(i)\) and \(U_\tau(d)\) are nonzero for the affine endpoint director defined below. The result does not need the separate zero-second-response exclusion, and makes no feasibility or unrestricted stage-count claim.
+
+### A paid endpoint determines the actual orientation
+
+Write \(Q=(X-1)(X-a)(X-b),Q_\tau=Q/(X-\tau)\), \(f=(J-I)K\), \(q_j=\mathcal M(X^jQ)\), and \(b_0=q_2-Tq_1,\ \ell=Tq_0-q_1,\ c=q_3-Tq_2,\ B=b_0+\ell X\). Put \(s=y+z,p=yz\), so \(c=b_0s+\ell p\). With the previously paid \(\Delta_T(P)=\mathcal M((X-T)(J-I)P)\), let \(A_j=\Delta_T(X^j Q_\tau)\), and use the static minors
+\[
+ M=\ell A_1+b_0 A_0,\quad V=\ell A_2+c A_0,\quad W=b_0 A_2-c A_1,\qquad
+ J_\tau=W+\tau V-\tau^2M .
+\]
+Here \(J_\tau\ne0\) by the existing endpoint guard, not by a projection sample. If \(P_2=(X-y)(X-z)\), \(G=\Delta_T(Q_\tau P_2)\), then \(\Phi(X)=W+VX-MX^2=B(X)G-MP_2(X)\). In particular \(\Phi(\tau)=J_\tau\). Define the affine polynomial
+\[
+ U_\tau(X)=\frac{J_\tau K(X)-K(\tau)\Phi(X)}{X-\tau}=u_0+u_1X .
+\]
+The quotient is polynomial before evaluation. The already paid saturated endpoint is exactly \(E_\tau(X)=C(X)U_\tau(X)-\gamma J_\tau Q_\tau(X)\), since its three-minor expansion is \(nJ_\tau+K(\tau) C[-V+(\tau+X)M]\) with \(n=C K[X,\tau]-\gamma Q_\tau\).
+
+Let \(E_\tau(X)=e_2 X^2+e_1 X+e_0\) and \(H=e_1+e_2s\). The directed endpoint identity gives the following at the **actual** clocks:
+\[
+ E_\tau(y)=0,\quad (z-\tau)E_\tau(z)=-J_\tau\delta,\quad
+ J_\tau V_z=(z-\tau) U_\tau(z).
+\]
+Indeed \((x-\tau)E_\tau(x)=-K(\tau)C(x)B(x)G-f(x)J_\tau\) for \(x=y,z\). Use the paid \(K(\tau)G=-r J_\tau,\ r=f(y)/(C(y)B(y))\), and the actual \(u_z=-r B(z)\). No second first-row calibration is assumed. Thus \(H=(E_\tau(z)-E_\tau(y))/(z-y)\ne0\), and
+\[
+ H=-J_\tau\delta/[(z-\tau)(z-y)],\qquad
+ L_XU_\tau(z)-H_X H=L_RU_\tau(z)-H_R H=0
+\]
+are the two genuine linked rows after canceling only physical nonzero factors. This is also a useful orientation graph independent of the exclusion below. Since \(\ell\ne0\) is already known, write \(p=(c-s b_0)/\ell\). With \(C_s=c-sb_0,\ Y_s=e_2 C_s-\ell e_0,\ D_s=\ell(e_1+e_2 s)\), the true \(y=Y_s/D_s\) and \(z=s-y\); the pair equation is the genuine quadratic
+\[
+ Y_s^2+\ell(e_1+e_2s)[e_1 C_s+s\ell e_0]=0 .
+\]
+Its fibre cannot be identically zero physically: it is the padded endpoint/pair norm up to a fixed power of \(\ell\). A fixed root of all \(X^2-sX+p\) would force \(b_0^2+\ell c=B(y)B(z)=0\), and the endpoint is not the zero polynomial by the existing no-old-\(C\)-zero result.
+
+The real old chronological input \(F=H(X-y)K+U_\tau(z)f\) is paid through length three and has zero actual entries at the first two sites. At its old third,
+\[
+ F(i)=K(i)(i-z)[C(y)u_1+\gamma J_\tau(i-y)]
+     =-K(i)C(y)(i-z) U_\tau(d)/(y-d).
+\]
+For the first identity use \(f(i)=-C(i)K(i)\), \(H=C(y)u_1+C' U_\tau(z)-\gamma J_\tau Q_\tau[y,z]\), and \(C(y)U_\tau(y)=\gamma J_\tau Q_\tau(y)\). For the second, expand \(C(y)U_\tau(d)\) using \(Q_\tau=(X-i)(X-d)\). The genuinely full-rank first-three bank and no old masks force \(F(i)\ne0\), hence \(U_\tau(d)\ne0\). The only possible old zero is therefore the literal **third** \(i\). For reference, the projective determinant of the two affine functions of \(z\), \(H\) and \(U_\tau(z)\), is
+\[
+ u_1(e_1+e_2 y)-e_2 u_0=C(y)U_\tau(i)U_\tau(d)/Q_\tau(y).
+\]
+It follows by expanding \(E_\tau=C U_\tau-\gamma J_\tau Q_\tau\) and using its actual root \(y\). It becomes nonzero once the six cases below are excluded.
+
+### If the third is a zero, two small primitive tests suffice
+
+Assume \(U_\tau(i)=0\). The affine \(U_\tau\) is then \(u_1(X-i)\), with \(u_1\ne0\) by \(U_\tau(d)\ne0\); in particular \(V_z\ne0\) because \(z\) is non-old. Write \(\vartheta=u_1 C'-\gamma J_\tau\). The bracket in \(E_\tau(X)=(X-i)[u_1 C(X)-\gamma J_\tau(X-d)]\) has its actual root at \(y\). Its slope \(\vartheta\) is nonzero, since an identically zero bracket would give \(C(d)=0\). Thus \(H=\vartheta(z-i),\ U_\tau(z)=u_1(z-i)\); the true early \(X\) equation is \(u_1 L_X-\vartheta H_X=0\). The actual first-two null input is \(\vartheta(X-y)K+u_1 f\). Its strict primitive has zero actual first and third entries. The same actual terminal decoder and old unmasked multiplier as in the existing third-row proofs give \(B_R(y)\mu F(i)-B_{\mu F}(y)R(i)=0\), with \(\mu=J-I\) and literal \(R=R_T\). Here \(B_{\mu((X-y)K)}=p_X\), \(B_{\mu f}=1-p_X\); neither \(R(i)\) nor \(B_R(y)\) is inverted.
+
+Use \(K_n=2D_oK,C_n=c_s C,f_n=2D_o f,c_s=3S_2D_o\), and \(C_nK_n+c_sf_n=2H_0Q\) as in the regular formulas. Put \(U_n=2D_o U_\tau=w_0+w_1 X\), and \(U_i^n=w_0+iw_1\). Define
+\[
+ d_\star=c-(i+\tau)b_0-i\tau\ell,\qquad
+ \Psi=c[K_n]_2+b_0[K_n]_1-\ell[K_n]_0.
+\]
+The exact static syzygy
+\[
+ \Psi J_\tau=d_\star w_1+B(\tau) U_i^n
+\]
+follows by multiplying \(\ell J_\tau=B(\tau)V-(c+\tau^2\ell)M\) by \(K_n(\tau)\) and substituting the expressions for \(U_i^n,w_1\). It uses \(\ell W=b_0V-cM\) and is valid before dividing by a head factor. Thus on \(U_i^n=0\), either both \((d_\star,\Psi)\) are zero, or \(d_\star\ne0\) (since \(J_\tau\ne0\)) and \((w_1,J_\tau)\) may be replaced projectively by \((\Psi,d_\star)\).
+
+Let \(\lambda_o=D_o,1,S_2\) by unordered pair \(\{i,\tau\}=\{1,a\},\{1,b\},\{a,b\}\), respectively, local units on the physical chart. For either chosen pair \((w,j)=(\Psi,d_\star)\) or the restored \((w_1,J_\tau)\), set
+\[
+ \theta=(C_n' w-2H_0 j)/\lambda_o,\quad
+ Y=(-C_n(0)w-2H_0 d\,j)/\lambda_o,\quad
+ v=c_s w/\lambda_o .
+\]
+Also use \(U=U_i^n/\lambda_o\). These are polynomial divisions. Modulo \(D_o\), \(K_n=-2h(X-1)(X-a)\) and \((-2h)C_n=2H_0(X-b)\). Modulo \(S_2\), \(K_n=[K_n]_2(X-a)(X-b)\) and \([K_n]_2 C_n=2H_0(X-1)\). In both cases \(K_n(\tau)=0\) and its divided difference on \(i,\tau\) is zero modulo the factor, and \(U_n=J_\tau(K_n/(X-\tau))\) there. Likewise \(\Psi\) is the common quadratic leading coefficient times \(d_\star\) there. This proves all three divisions in \(\theta,Y,U\); the one in \(v\) follows from \(c_s\). At actual coordinates \(\theta\ne0,\ y=Y/\theta,\ z=Z/B_h\) with \(B_h=b_0\theta+\ell Y\ne0,\ Z=c\theta-b_0Y\). No new denominator is assumed.
+
+Put \(P=(4e)p_X\), \(P^h=\theta^2P(Y/\theta)\), with coefficients \(P_0,P_1,P_2\) (the subscript \(P_2\) here is not the pair hull). The verifier uses the following two polynomial rows:
+\[
+\begin{split}
+ X_r={}&\theta v\,[P_1\theta B_h+P_2(Y B_h+\theta Z)]\\
+       &-\theta^2[4e Y B_h+\theta p_0B_h-3\theta(e+h)Z]
+        -[\theta Z-(Y+2\theta)B_h]P^h,\\
+ I_r={}&\widetilde B_R^h(Y,\theta)\,\mu F_n(i)
+           -H_0[(\theta-v)P^h+4e v\theta^2]R(i),\qquad
+ F_n=(\theta X-Y)K_n+v f_n .
+\end{split}
+\]
+The first is \(4e\theta^2 B_h(v L_X-\theta H_X)\); \(v,\theta\) have precisely the same physical scale in this equality. The second is the true third comparison multiplied by the homogeneous first-clock and shared old-model scales; \(\widetilde B_R=(2H_0 e/D_o)B_R\), and \(B_{\mu F_n}=2D_o[\theta p_X(y)+v(1-p_X(y))]\). This fixes the sign and needs no division by a model value. The restored tests evaluate the same third row at the further scale \(D_o(a-1)^2S_2\), using the already tracked raw model helper.
+
+### Complete covers with genuine graph-factor retention
+
+The affine-pair norm \(L(a)=\operatorname{Res}_{1,1;T}(d_\star,\Psi)/\lambda_o\), up to a fixed sign, is polynomial by the same two reductions modulo \(D_o,S_2\). Its exact degree by unordered pair is \(5,8,7\). On all these old roots, the restoring linear pair has a separated slope; it gives \(5,6,5\) full terminal-cover boxes. Test the **raw** pair \((w_1,J_\tau)\) at each box for both literal \((\tau,i)\) orders. All 32 cuts separate by more than \(2^{-41}\), using at least one of the two genuine rows. The removed \(D_o,S_2\) factors are forbidden already. This handles the joint \(\Psi=d_\star=0\) branch without treating an overlapping interval as a zero.
+
+For the other branch use \((w,j)=(\Psi,d_\star)\). Both \(X_r,I_r\) have \(T\)-pad five, are homogeneous of degree four and three, respectively, in the projective pair, and have integral old coefficients after the displayed polynomial divisions. The full complex unit tests on the actual sealed head prove \(L\) shares no root with the \(T\)-slope of \(d_\star\), the affine-pair resultant \(\operatorname{Res}_T(d_\star,B(\tau))\), or the normalization \(\lambda_o\); also \(L(1)L(2)L(3)\ne0\). At a root of \(L\) of order \(k\), the moving \(d_\star\)-root \(\beta\) is therefore finite, with \(B(\tau)(\beta)\) a unit. Both pair components lie in \((t^k,T-\beta)\) for a local uniformizer \(t\). The exact syzygy gives \(U(\beta)\in(t^k)\).
+
+For a primitive binary factorization of the padded \(U\), of content \(c_U\), write \(\rho_r=\min(k,v(T_r-\beta))\) at roots reducing to the centre and zero elsewhere, including infinity. The Gauss/product formula gives \(c_U+\sum_r\rho_r\ge k\). A homogeneous row of degree \(m=4\) or \(3\) contributes at least \(m\rho_r\) at these roots. Because its pad is five, the resultant valuation is at least \(m k+(5-m)c_U\). It is **strict** above \(m k\) on any actual common finite root outside the pair base: if the content is positive the displayed surplus is positive, and otherwise its reducing primitive root contributes positive valuation separately from the centre. Thus division by \(L^4,L^3\) respectively is both polynomial and preserves every actual non-base root, including old fibres with a graph root at another terminal.
+
+There is one additional early factor only. At \(a=1,2,3\), the old slopes and scales are units, and modulo \(H_0\) the polynomial graph has \(y=\omega=-C_n(0)/C_n'\), \(v/\theta=c_s/C_n'\) over the local fraction field in \(T\). The already proved affine identity \((L_X-C'H_X)|_{y=\omega}\in(H_0)\), checked with free \(z\), makes \(X_r\) divisible by \(H_0\) coefficientwise (evaluate it homogeneously in \(z\)). Consequently the pad-two \(U\) pays \(H_0^2\) in its resultant with \(X_r\). Those explicit roots are forbidden; the \(L\) unit tests make these divisions disjoint.
+
+For completeness, \(U\) has old cap \(m_U=7+\deg_a i-\deg\lambda_o\), as both \(w_0,w_1\) have old cap seven from
+\[
+ w_1=[K_n]_2(W+\tau V)+([K_n]_0+\tau[K_n]_1)M,\quad
+ w_0=([K_n]_1+\tau[K_n]_2)W-[K_n]_0(V-\tau M).
+\]
+On the linear projective row \(\theta,Y,v\) have old cap \(n=10-\deg\lambda_o\), because \(\Psi\) has cap five and \(d_\star\) cap \(2+\deg i+\deg\tau\). The free quartic model check gives every \(\widetilde B_R\) coefficient old degree at most six before terminal specialization. Thus the old caps of \(X_r,I_r\) are \(4n+5,3n+9+4\deg i\), respectively, and the raw padded norms have caps \(5m_U+2(4n+5),5m_U+2(3n+9+4\deg i)\). Subtract \(4\deg L+12\) or \(3\deg L\), respectively. These are explicit coefficient bounds, not measured interpolation truncations.
+
+The retained early/third degrees and full early real-cover counts are
+\[
+\begin{array}{c|rr|r}
+(\tau,i)&\text{early degree}&\text{third degree}&\text{early old boxes}\\\hline
+(1,a)&59&78&11\\(1,b)&86&102&20\\
+(a,1)&54&65&12\\(a,b)&64&83&14\\
+(b,1)&81&89&15\\(b,a)&64&83&18
+\end{array}
+\]
+All 90 old boxes are rejected by the independent third norm, by more than \(2^{-53}\). No old or terminal collision interval is silently discarded. Along with the 32 restoring cuts this excludes the literal third zero in all six roles.
+
+Run `sdirk16-affine-linked-fresh-finite-clocks.py --old-U-zero` beside the existing sibling providers. The `--old-U-zero-guards` option checks the structural units and all 32 restored comparisons. To split the full cover, use `--old-U-zero-1-a`, `--old-U-zero-1-b`, `--old-U-zero-a-1`, `--old-U-zero-a-b`, `--old-U-zero-b-1`, and `--old-U-zero-b-a` in the table order. The default and all earlier modes are unchanged. All modes use the same sealed head. This is exact outward arithmetic, not a Lean certificate or an unrestricted stage-count change.

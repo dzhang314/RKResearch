@@ -639,6 +639,43 @@ if '--two-escape-numeric-first-backward-new-repeat' in _host_args:
     two_escape_numeric_first_backward_new(repeated=True)
 
 
+
+def two_escape_proper_sole_local_repeat():
+    """True same-clock mixed 11/12 cut in the measured proper sole-local phase."""
+    p = 1277
+    inv = lambda x: pow(x % p, -1, p)
+    roots = [x for x in range(p) if D(x) % p == 0]
+    assert 132 % p and roots == [340, 561, 639, 717, 938]
+    assert all(x not in (0, 1) for x in roots)
+    I, step = {}, {}
+    for x in roots:
+        Q = [1]
+        for d in roots:
+            if d != x:
+                Q = [u-d*v for u, v in zip([0]+Q, Q+[0])]
+        I[x] = sum(Q[j]*pow(x, j+2, p)*inv(j+2) for j in range(5)) % p
+        step[x] = I[x]*inv(x*prod(x-d for d in roots if d != x)) % p
+
+    guard, veto = [], []
+    for a, u, t, x, v in permutations(roots):
+        q = a*inv(1+(1-a*inv(u))*(1-a*inv(t))) % p
+        L = x*(x-a)**2*inv(4) % p
+        M = x*x*(6*x*x-15*a*x+10*a*a)*inv(120) % p
+        R = (t-a)*(x-q)*inv(4*(t-q)) % p
+        U = M*inv(step[x]) % p
+        H = (U-L)*inv((x-a)*R) % p
+        V = (x-a)*(x-a*inv(2)+H*(1-a*inv(2*t))) % p
+        guard.append(R*(x-q)*(x-v) % p)
+        veto.append((L-(V+(2*x-q-v)*U*inv((x-q)*(x-v)))*step[x]) % p)
+
+    answer = (len(I), prod(I.values()) % p, len(veto), prod(guard) % p, prod(veto) % p)
+    assert answer == (5, 722, 120, 566, 255)
+    print("Proper sole-local repeated cross:", *answer)
+
+
+if '--two-escape-proper-sole-local-repeat' in _host_args:
+    two_escape_proper_sole_local_repeat()
+
 def two_escape_five_critical():
     """Extra first-five checks for the exact-five two-escape proper pole."""
     from sympy import Rational, cancel, expand, factor, rem, resultant

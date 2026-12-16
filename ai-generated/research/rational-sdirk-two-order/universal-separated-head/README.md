@@ -1,0 +1,82 @@
+# A separated quadrature head gives the sharp SDIRK leading term over all paid rings
+
+**Theorem (written).** For every positive integer \(p\) there is an exact ordinary rooted-tree order-\(p\) strict SDIRK tableau with common diagonal \(1\) over \(A_p=\mathbb Z[1/p!]\), of width
+\[
+                        p^2/8+O(p^{5/3}).
+\]
+The same tableau base-changes to every nonzero commutative unital ring with \(p!\) a unit. Its cleared next bush defect is a unit. For the minimum restricted to unit diagonals, the [Lean-certified nonsingular word floor](../../../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean) gives the matching leading constant \(1/8\) over each such ring. This is not the sharper field remainder and is not a Lean claim.
+
+The change is to separate scalar quadrature from the chronological weighted pivots. Prescribe each late pivot's weight to be \(1\), and solve the residual scalar moments on a large unrelated head. Nearly all its apparent width is paid by literal virtual copies. The two mixed sample banks are genuinely new old-prefix stages with zero old output, not extra weighted quadrature sites.
+
+## 1. A literal two-order lift with unrelated head weights
+
+The old tableau has common diagonal \(1\), ordinary order \(P=t-2\ge1\), and a linear decoder \(D_q\) for normalized elementary columns of trees through size \(q\), with \(\lfloor(t-1)/2\rfloor\le q\le P\). For a rooted tree \(u\) write \(u!=|u|\prod_{v\text{ child of }u}v!\), and let \(N_u\) be its stage column normalized by \(\prod_v v!\). Its scalar model is \(X^{|u|-1}\); unary extension has column \(|u|AN_u\). Let \(I,J,J^*\) be the paid polynomial integrals on \([0,1]\), \([0,X]\), \([X,1]\). Put \(a=t-q-1\).
+
+Take \(t+1\) **head** rows at clocks \(0,\ldots,t\). After the entire head, append one block of \(a\) **pin** rows at \(\eta_k=2-2k,\ 1\le k\le a\), in reverse index order, with weight \(1\) each. For the head, solve the \(t+1\) scalar moments of degrees \(0,\ldots,t\) by the head-only Vandermonde: subtract the prescribed pin reads from \(1/(j+1)\) for \(j<t\), and from \(0\) for \(j=t\). There is no integration or division by \(t+1\). Head differences and pin differences within their own groups are units: \(1,\ldots,t\) are paid and \(2|k-k'|\) has only paid factors. In particular head \(0\) can and does coincide with pin \(0\). The actual physical weights of the head need not be units or even nonzero.
+
+Prescribe each head's full row into the old prefix, with diagonal \(1\) and no taps to other new head rows, so its **true** local purity is at least \(q+1\). The head feed can be built by the real decoder below or can be a literal copy of such an old row. Both requirements mean only actual stage reads, not a scalar assertion on higher children.
+
+Write \(P_j=\prod_{1\le k\le j}(X-\eta_k)\) and \(L_f=(w_i f(c_i))_i\) over the new rows, with each physical coordinate included even at equal clocks. For the strict part \(S\) of the new block solve just
+\[
+                          L_{P_j}S=-L_{P_{j+1}}/(j+1)
+                         \quad (0\le j<a).
+\]
+For an early head donor this is a square monic-basis evaluation solve in the \(a\) late pin taps, since each pin weight is \(1\). For the donor pin \(\eta_k\), solve the first \(k-1\) rows in the \(k-1\) later taps; the remaining equations hold because their left and right polynomials vanish at the appropriate pin clocks. Thus no head–pin or old–new separation is used, and the prescribed head is untouched. Put \(B=1+S\), with \(1\) the identity matrix. On these monic basis polynomials the adjoint representative is \(G P_j=P_j-P_{j+1}/(j+1)\). The leading coefficients give
+\[
+                     h_j=J^*(X^j)-G(X^j),\qquad
+            h_0=0,\quad \deg h_j\le j-1\quad (1\le j<a).
+\]
+In fact the coefficients of degrees \(j+1,j\) in \(J^*P_j-GP_j\) cancel: for the latter write \(s_j=\sum_{k\le j}\eta_k=j(1-j)\), so \(s_j/j-1-s_{j+1}/(j+1)=0\). The constant at \(j=0\) cancels by \(\eta_1=0\). Then change to the power basis.
+
+Let \(T\) evaluate at the new clocks. Start the new-old feed \(U\) on the pins with \((TJ-BT)D_q\); on the head keep the actual prescribed feed. On each old tree \(v\) of size \(\le q\) the two choices agree: the prescribed head's local unary test is \(J(X^{|v|-1})\) there, and its own correct diagonal contribution is \(X^{|v|-1}\) evaluated there. Therefore the replacement preserves the low identity on the entire new block. Use the right inverse of \((L_{X^j})_{0\le j<a}\) supported on the pins (their unit Vandermonde) to correct \(U\) only on those rows, so that
+\[
+                      L_{X^j}U=(b_0\odot h_j(c_0))^\intercal
+                        \quad (0\le j<a).
+\]
+This correction kills every old \(N_v\) of size at most \(q\): the initial left read there is \(I(h_jX^{|v|-1})\) by the genuine adjoint and the degree-\((t-1)\) quadrature, and the desired right read is the same by the old ordinary order. The quadrature degree used in this comparison is at most \(j+|v|\le t-2\), the old-tree cost at most \(|v|+j-1\), and \(h_0=0\). Hence every new row is now locally pure through \(q+1\), by induction on rooted size for all unary inputs and their products. The entire old prefix and every head row are unchanged in that correction.
+
+For a tree of size at most \(t\), all children of size at most \(q\) are handled by this local purity and the quadrature. Otherwise there is exactly one child \(v\) of size \(m>q\); let \(j\) be the sum of its siblings' sizes, so \(j<a\). The old-feed term of its weighted read is \(m I(h_jX^{m-1})\), paid because the old cost is at most \(m+j-1\le P\), with \(h_0=0\). The \(B\)-term is \(m L_{G(X^j)}N_v^{\rm new}\). Its monomials of degrees at most \(j+1\) are actual reads of \(v\) with extra leaf children, all of size at most \(t\) and with largest root child of size smaller than \(m\). Strong induction on that largest size makes this term \(mI(G(X^j)X^{m-1})\). The sum is
+\[
+                 m I(J^*(X^j) X^{m-1})=1/(m+j+1).
+\]
+These are the actual ordinary conditions, with arbitrary head weights and possible equal clocks; no high-stage scalar model was used. All primitive degrees needed are paid. The new output is supported on the new quadrature, not on the old weights. Its degree-\(t\) moment is \(0\), so the cleared next bush reads \((t+1)\cdot0-1=-1\); this remains nonzero in every nonzero coefficient ring. The construction can equally use a nonterminal lift with this same exact-order choice.
+
+## 2. Pay a higher decoder entirely inside the old prefix
+
+Fix an actual old order-\(P\) tableau. For requested size \(d\le P\), the old data for \(N_u\), \(|u|\le d\), supply \(I(X^j f)\), \(0\le j\le r=P-d\), with \(f=X^{|u|-1}\). Indeed each of these is a paid tree \(u\) with \(j\) leaf children added at its root. If \(2d-1\le P\), the ordinary size-\(d\) Hilbert matrix gives the decoder (its Cauchy determinant and inverse use only paid primes). Otherwise put \(h=d-r-1>0\).
+
+For \(h\) probe clocks \(u_i\) consider the square coefficient matrix \(M(u)\) on \(\mathcal P_{d-1}\) of the \(r+1\) moment rows followed by the \(h\) evaluations. The coefficient of \(\prod_{i=1}^h u_i^{r+i}\) in its determinant is the signed size-\((r+1)\) Hilbert determinant, a unit since \(2r+1\le P\). The separate degrees are at most \(d-1\). Choose one integer tuple with nonzero determinant, using the finite \(d\)-point grid over \(\mathbb Q\). There are finitely many primes \(q'>p\) dividing that value in \(A_p\). At each of these primes use the same nonzero coefficient and grid to choose a good residue tuple, and lift them to one integer tuple by CRT. The two determinants generate \(A_p\): no maximal ideal contains both. Combine their two adjugate solves by a Bézout identity between the determinants. This is one exact linear decoder at size \(d\), with neither determinant inverted singly. There is no unit separation assumption for the probes, or for any pair between their clocks and the future quadrature.
+
+With an already true decoder \(D_{d-1}\), each probe is an actual row at its chosen clock \(x\), using the strict old feed \(E_x(J-\mathrm{id})D_{d-1}\) and its own diagonal \(1\) (where \(E_x\) is evaluation). On each smaller child this is the correct scalar primitive after adding its own true low contribution, inducting on the child size; hence the new row is locally pure through \(d\). Append both banks before making the size-\(d\) decoder, and give each probe **zero current old output**. All earlier stage equations and the old output reads at every tree are unchanged, since old rows do not read the appended rows. Thus the expanded old prefix still has order \(P\), and the moment payment just used remains valid at every subsequent depth. Earlier probe rows are never changed, and in the final two-order lift these banks are old rows, not protected head rows. All coefficients so far are in \(A_p\).
+
+Once a final decoder \(D_D\) is available in this expanded prefix, the same row rule builds genuinely pure fresh quadrature head rows through size \(D+1\). A virtual copy of an existing such row copies precisely all of its strict old coefficients and uses its own diagonal \(1\); it does not also copy the original's diagonal as an old tap. It has no new-head tap. By induction on tree size its stage reads agree with the original for **every** tree, regardless of the grade through which either is pure. After the lift, redirect all later taps to the original, transfer the new quadrature weight there (not the obsolete old output weight), and delete the copy. The original physically precedes every new consumer, so all redirects remain strictly lower, the old stage equations are unchanged, and all weighted tree reads and clock moments are identical after folding. Existing old probes need not be kept zero in later steps for this argument, but the schedule never selects one for a quadrature head.
+
+## 3. A common residue-class refresh count for both parities
+
+Write \(p=2N+\epsilon\), \(\epsilon\in\{0,1\}\). Set \(L=\max(1,\lfloor p^{1/3}\rfloor)\), \(n_0=L+2\). Start from the order-one seed \((A,b)=(1,1)\) if odd, or the order-two diagonal-one seed with lower entry \(-1\) and weights \((1/2,1/2)\) if even. Their cleared next bushes are units. Up to \(n=n_0-1\) (or all the way for a small target), use the two-order lift above with \(t=2n+\epsilon\), \(q=\lfloor(t-1)/2\rfloor=n-1+\epsilon\), only the Hilbert decoder and all-fresh independent head. This uses \(O(L^2)\) stages before the main range. No prior sharp construction is an input.
+
+For each \(n_0\le n\le N\), take \(t=2n+\epsilon\), \(P=t-2\), \(d_0=n-1+\epsilon\). Starting from the paid Hilbert decoder at \(d_0\), buy the actual depths \(d=d_0+k,\ 1\le k\le L+1\) in the expanded old prefix. Here \(r=n-1-k\ge0\), \(d\le P\), and \(h=2k+\epsilon-1\); the count is exactly \(2(L+1)(L+1+\epsilon)\) zero-output probes. For the two-order lift use \(q=d_0+1=n+\epsilon\), which is the first new paid depth, so \(a=n-1\). For fresh quadrature head rows use the last paid depth \(q+L\), making them genuinely locally pure through \(q+L+1\).
+
+Maintain one physical representative of every integer head label \(x\in\{0,\ldots,t\}\). At the first main lift make all these representatives fresh. Thereafter make the two new labels fresh and refresh any already existing \(x\equiv n\pmod L\); otherwise use and then fold a virtual copy of its last representative. A label born in main step \(m\) remains usable at step \(n\) whenever \(n-m\le L\), since \(q_n+1\le q_m+L+1\). Its age before its first refresh is at most \(L\), and subsequent regular refreshes are exactly \(L\) apart. No purity of a refreshed predecessor, a probe, or a pin is assumed. More than one physical old row can legitimately have a given numerical clock, but the head-only quadrature lists each integer label once. Thus the full head of \(t+1\) unit-separated labels pays all scalar moments even close to characteristic \(p+1\), while the unrelated fixed pins always have unit physical weights.
+
+After the first main step, at most \(2+\lceil(t-1)/L\rceil\) head rows per lift are physical additions; the earlier labels are exactly \(0,\ldots,t-2\). Together with the \(n-1\) pins and the probes, and including the first head and the bootstrap, the final width is at most
+\[
+ \sum_{n=n_0}^N(n-1)+O\!\left(L^2+\frac{p^2}{L}+pL^2\right)
+              =p^2/8+O(p^{5/3}).
+\]
+The \(a\) pins always remain distinct physical rows after folding, including the pin at zero that coincides with the head label zero. No inversion of a head weight, mixed determinant separately, or head–pin difference appears anywhere. The normalized order identities, and the cleared unit next-bush defect, base-change from \(A_p\) to every paid coefficient ring.
+
+## Exact sanity replay
+
+Run the standalone [Python replay](replay.py) with no arguments (orders \(1,2,8,\ldots,13\)), or give it a list of orders. It implements the localized rational coefficient solves and nonunit mixed determinant Bézout combinations, the actual pin-column and old-feed equations, the clock coincidences, and the physical copies and refreshes. Its separate integer-scaled rooted recurrence checks every order condition, all marked pure reads through the target, and the next bush. The six main sanity orders give:
+
+| Order | Physical width of this replay | Ordinary conditions | Local purity checks | Folded head copies |
+|---:|---:|---:|---:|---:|
+| 8 | 49 | 200 | 1,358 | 0 |
+| 9 | 62 | 486 | 3,625 | 0 |
+| 10 | 77 | 1,205 | 3,812 | 5 |
+| 11 | 97 | 3,047 | 10,595 | 5 |
+| 12 | 108 | 7,813 | 10,709 | 10 |
+| 13 | 134 | 20,299 | 29,007 | 11 |
+
+The order-ten tableau also passes the independent recurrence after actual reduction modulo \(121\), with two final head weights zero modulo \(11\). This is an exact test of the unit next-bush witness even when \(p+1\) is nonunit. The replay uses deliberately simple finite schedules; these widths are not small-order upper records.

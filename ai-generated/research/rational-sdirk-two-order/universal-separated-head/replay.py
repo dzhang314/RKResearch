@@ -1,0 +1,383 @@
+#!/usr/bin/env python3
+"""Exact proof sanity: actual separated-head SDIRK constructions over Z[1/p!]."""
+from fractions import Fraction as F
+from functools import lru_cache
+from math import gcd, lcm, prod
+from sys import argv
+
+def dot(a, b):
+    return sum(x*y for x, y in zip(a, b) if x and y)
+
+def mv(M, v):
+    return [dot(row, v) for row in M]
+
+def linear_rows(M, D):
+    columns = list(zip(*D))
+    return [mv(columns, row) for row in M]
+
+def det(M):
+    A = [list(map(F,row)) for row in M]
+    n, ans = len(A), F(1)
+    for i in range(n):
+        j = next((j for j in range(i,n) if A[j][i]), None)
+        if j is None:
+            return F(0)
+        if i != j:
+            A[i],A[j] = A[j],A[i]
+            ans = -ans
+        q = A[i][i]
+        ans *= q
+        for j in range(i+1,n):
+            if A[j][i]:
+                k = A[j][i]/q
+                A[j] = [x-k*y for x,y in zip(A[j],A[i])]
+    return ans
+
+def adj(M):
+    return [[(-1)**(i+j)*det([row[:i]+row[i+1:]
+                for k,row in enumerate(M) if k != j])
+             for j in range(len(M))] for i in range(len(M))]
+
+def inverse(M):
+    a = det(M)
+    assert a
+    return [[x/a for x in row] for row in adj(M)]
+
+def egcd(a,b):
+    if b == 0:
+        return abs(a), 1 if a >= 0 else -1, 0
+    d,x,y = egcd(b,a%b)
+    return d,y,x-(a//b)*y
+
+def primes(n):
+    return [a for a in range(2,n+1) if all(a%b for b in range(2,int(a**.5)+1))]
+
+def paid(n,p):
+    for q in primes(p):
+        while n % q == 0:
+            n //= q
+    return n == 1
+
+def bad_primes(n,p):
+    n = abs(n)
+    for q in primes(p):
+        while n % q == 0:
+            n //= q
+    ans, q = [], p+1
+    while q*q <= n:
+        if n%q == 0:
+            ans.append(q)
+            while n%q == 0:
+                n //= q
+        q += 1
+    if n > 1:
+        ans.append(n)
+    return ans
+
+def hilbert(r,d):
+    return [[F(1,1+i+j) for j in range(d)] for i in range(r)]
+
+def ev(x,n):
+    return [x**j for j in range(n)]
+
+def modf(x,q):
+    x = F(x)
+    return x.numerator * pow(x.denominator,-1,q) % q
+
+def samples(H,d,p=None):
+    """Choose a completion by scanning the d-point evaluation grid."""
+    basis = {}
+    def add(row):
+        v = [modf(x,p) for x in row] if p else list(map(F,row))
+        for k, b in sorted(basis.items()):
+            u = v[k]
+            v = [(a-u*w)%p if p else a-u*w for a,w in zip(v,b)]
+        for k,u in enumerate(v):
+            if u:
+                basis[k] = [a*pow(u,-1,p)%p if p else a/u for a in v]
+                return True
+        return False
+    for row in H:
+        assert add(row)
+    out = [x for x in range(d) if len(basis) < d and add(ev(x,d))]
+    assert len(out) == d-len(H) and len(basis) == d
+    return out
+
+def crt(v,q,w,m):
+    return v + q*((w-v)*pow(q,-1,m)%m)
+
+def times_x_minus(f,a):
+    return [-a*f[0]] + [x-a*y for x,y in zip(f,f[1:])] + [f[-1]]
+
+def poly_eval(f,x):
+    z = 0
+    for a in reversed(f):
+        z = z*x+a
+    return z
+
+def cube_root_floor(p):
+    j = 1
+    while (j+1)**3 <= p:
+        j += 1
+    return j
+
+class Method:
+    def __init__(self,p):
+        self.p = p
+        self.eps = p%2
+        self.A = [[F(1)]] if self.eps else [[F(1)],[F(-1),F(1)]]
+        self.b = [F(1)] if self.eps else [F(1,2)]*2
+        self.c = [1] if self.eps else [1,0]
+        self.pure, self.reps = {}, {}
+        self.probes = self.nonunit = self.copies = self.refreshes = 0
+        self.main_roles = []
+        self.last_head_weights = []
+
+    def check_paid(self,D):
+        assert all(paid(F(x).denominator,self.p) for row in D for x in row)
+
+    def push(self, row, x, grade=None):
+        assert len(row) == len(self.A)+1 and row[-1] == 1 and sum(row) == x
+        self.check_paid([row])
+        if grade:
+            self.pure[len(self.A)] = grade
+        self.A.append(row)
+        self.c.append(x)
+        return len(self.A)-1
+
+    def moment_rows(self,r):
+        return [[bi*x**j for bi,x in zip(self.b,self.c)] for j in range(r)]
+
+    def base_decoder(self,d):
+        M = hilbert(d,d)
+        D = linear_rows(inverse(M),self.moment_rows(d))
+        self.check_paid(D)
+        return D
+
+    def feed(self,x,D):
+        return [dot(col,[F(x**(j+1),j+1)-x**j for j in range(len(D))])
+                for col in zip(*D)]
+
+    def buy(self,P,d,D):
+        r = P-d
+        H = hilbert(r+1,d)
+        h = d-r-1
+        assert len(D) == d-1 and r >= 0 and h > 0
+        u = samples(H,d)
+        C = H+[ev(x,d) for x in u]
+        d1 = det(C)
+        assert d1
+        bad = bad_primes(d1.numerator,self.p)
+        self.nonunit += bool(bad)
+        v, mod = ([0]*h,1) if bad else (u[:],1)
+        for e in bad:
+            v = [crt(x,mod,y,e) for x,y in zip(v,samples(H,d,e))]
+            mod *= e
+        E = H+[ev(x,d) for x in v]
+        d2 = det(E)
+        g,s,t = egcd(d1.numerator,d2.numerator)
+        assert paid(g,self.p)
+        c1,c2 = F(s*d1.denominator,g),F(t*d2.denominator,g)
+        assert c1*d1+c2*d2 == 1
+        m = len(self.A)
+        bsave = self.b[:]
+        for x in u+v:
+            f = self.feed(x,D)
+            self.push(f+[0]*(len(self.A)-len(f))+[1],x,d)
+            self.b.append(F(0))
+        self.probes += 2*h
+        assert self.b == bsave+[0]*(2*h)
+        data = self.moment_rows(r+1)
+        basis = [[int(i == j) for j in range(len(self.A))] for i in range(m,m+2*h)]
+        A1,A2 = adj(C),adj(E)
+        assert linear_rows(A1,C) == [[int(i==j)*d1 for j in range(d)] for i in range(d)]
+        assert linear_rows(A2,E) == [[int(i==j)*d2 for j in range(d)] for i in range(d)]
+        Z1 = linear_rows(A1,data+basis[:h])
+        Z2 = linear_rows(A2,data+basis[h:])
+        D = [[c1*x+c2*y for x,y in zip(a,b)] for a,b in zip(Z1,Z2)]
+        self.check_paid(D)
+        return D
+
+    def lift(self,t,D,deep,old_heads):
+        q,a = len(D), t-len(D)-1
+        eta = list(reversed([2-2*k for k in range(1,a+1)]))
+        c = list(range(t+1))+eta
+        m,s = len(self.A),len(c)
+        U = []
+        assert sum(x == 0 for x in c) == 2
+        for x,ref in enumerate(old_heads):
+            if ref is not None:
+                assert ref < m and self.c[ref] == x and self.pure[ref] >= q+1
+                f = self.A[ref][:-1]
+            else:
+                f = self.feed(x,deep)
+            U.append(f+[0]*(m-len(f)))
+        rhs = [(F(1,j+1) if j<t else F(0))-sum(x**j for x in eta)
+               for j in range(t+1)]
+        w = mv(inverse([list(r) for r in zip(*(ev(x,t+1) for x in range(t+1)))]),rhs)+[F(1)]*a
+        assert [dot(w,[x**j for x in c]) for j in range(t+1)] == [F(1,j+1) for j in range(t)]+[0]
+        self.last_head_weights = w[:t+1]
+        P = [[1]]
+        for x in reversed(eta):
+            P.append(times_x_minus(P[-1],x))
+        L = [[wi*poly_eval(f,x) for wi,x in zip(w,c)] for f in P]
+        S = [[F(0)]*s for _ in c]
+        inv = [None]+[inverse([row[-l:] for row in L[:l]]) for l in range(1,a+1)]
+        for i in range(s):
+            l = min(a,s-1-i)
+            for j,x in enumerate(mv(inv[l],[-L[k+1][i]/(k+1) for k in range(l)]) if l else []):
+                S[s-l+j][i] = x
+        assert linear_rows(L[:-1],S) == [[-x/(j+1) for x in L[j+1]] for j in range(a)]
+        B = [[x+int(i==j) for j,x in enumerate(row)] for i,row in enumerate(S)]
+        BT = linear_rows(B,[ev(x,q) for x in c])
+        Dpad = [row+[0]*(m-len(row)) for row in D]
+        U.extend(linear_rows([[F(c[i]**(j+1),j+1)-BT[i][j] for j in range(q)]
+                              for i in range(t+1,s)],Dpad))
+        H = []
+        for j in range(a):
+            f, g = [F(0)]*j+[F(1)], [F(0)]*(j+2)
+            for k in reversed(range(j+1)):
+                u = f[k]
+                for h, y in enumerate(P[k]):
+                    f[h] -= u*y
+                    g[h] += u*y
+                for h, y in enumerate(P[k+1]):
+                    g[h] -= u*y/(k+1)
+            h = [-x for x in g]
+            h[0] += F(1,j+1)
+            h[-1] -= F(1,j+1)
+            assert h[-2:] == [0,0] and not any(f)
+            H.append(h)
+        Lv = [[wi*x**j for wi,x in zip(w,c)] for j in range(a)]
+        wanted = [[bi*poly_eval(H[j],x) for bi,x in zip(self.b,self.c)]
+                  for j in range(a)]
+        extra = [[x-y for x,y in zip(r,u)]
+                 for r,u in zip(wanted,linear_rows(Lv,U))]
+        correction = linear_rows(inverse([r[-a:] for r in Lv]),extra)
+        for i in range(a):
+            U[t+1+i] = [x+y for x,y in zip(U[t+1+i],correction[i])]
+        assert linear_rows(Lv,U) == wanted
+        assert all(sum(row)+sum(b) == x for row,b,x in zip(U,B,c))
+        self.check_paid(U+B+[w])
+        indices = []
+        for i,x in enumerate(c):
+            ref = old_heads[i] if i <= t else None
+            if ref is not None:
+                assert not any(B[i][:i]) and U[i][:ref] == self.A[ref][:-1] and not any(U[i][ref:])
+                indices.append(ref)
+                self.copies += 1
+            else:
+                row = U[i]+[0]*(len(self.A)-m)
+                for j,y in enumerate(B[i][:i]):
+                    row[indices[j]] += y
+                indices.append(self.push(row+[1],x,len(deep)+1 if i<=t else q+1))
+        self.b = [F(0)]*len(self.A)
+        for i,wi in zip(indices,w):
+            self.b[i] += wi
+        assert [dot(self.b,[x**j for x in self.c]) for j in (0,t)] == [1,0]
+        return indices[:t+1]
+
+    def build(self):
+        N = self.p//2
+        L = cube_root_floor(self.p)
+        n0 = L+2
+        for n in range(1 if self.eps else 2,N+1):
+            t = 2*n+self.eps
+            d0 = n-1+self.eps
+            D = self.base_decoder(d0)
+            if n < n0:
+                self.lift(t,D,D,[None]*(t+1))
+                continue
+            start = len(self.A)
+            for k in range(1,L+2):
+                D = self.buy(t-2,d0+k,D)
+                if k == 1:
+                    base = D
+            assert len(self.A)-start == 2*(L+1)*(L+1+self.eps)
+            refs, births = [], []
+            for x in range(t+1):
+                if x not in self.reps or (x-n)%L == 0:
+                    self.refreshes += x in self.reps
+                    refs.append(None)
+                    births.append(x)
+                else:
+                    i,m = self.reps[x]
+                    assert n-m <= L
+                    refs.append(i)
+            if n > n0:
+                assert len(births) <= 2+(t+L-2)//L
+            index = self.lift(t,base,D,refs)
+            for x in births:
+                self.reps[x] = index[x],n
+            self.main_roles.append((n,len(births),len(refs)-len(births)))
+        return self
+
+def trees(p):
+    ss, ff, kids = [1],[1],[()]
+    def combine(total,lo=0):
+        if total == 0:
+            yield ()
+        else:
+            for i in range(lo,len(ss)):
+                k = ss[i]
+                if k > total:
+                    break
+                for tail in combine(total-k,i):
+                    yield (i,)+tail
+    for n in range(2,p+1):
+        rr = list(combine(n-1))
+        ss += [n]*len(rr)
+        ff += [n*prod(ff[i] for i in row) for row in rr]
+        kids += rr
+    return ss,ff,kids
+
+def verify(M,mod=None):
+    """Independent unnormalized rooted recurrence, using integer scaling."""
+    p,A,b,c,pure = M.p,M.A,M.b,M.c,M.pure
+    if mod is None:
+        d = lcm(*(F(x).denominator for row in A for x in row))
+        e = lcm(*(x.denominator for x in b))
+        aa = [[int(F(x)*d) for x in row] for row in A]
+        bb = [int(x*e) for x in b]
+    else:
+        d,e = 1,1
+        aa = [[modf(x,mod) for x in row] for row in A]
+        bb = [modf(x,mod) for x in b]
+    cut = (lambda v: v%mod) if mod else (lambda v:v)
+    weights = [(i,x) for i,x in enumerate(bb) if x]
+    nz = [[(i,x) for i,x in enumerate(row) if x] for row in aa]
+    W = []
+    @lru_cache(None)
+    def AW(i):
+        w = W[i]
+        return [cut(sum(x*w[j] for j,x in row)) for row in nz]
+    sizes, facts, children = trees(p)
+    tests = 0
+    for n,g,kids in zip(sizes,facts,children):
+        v = [cut(prod(col)) for col in zip(*(AW(i) for i in kids))] if kids else [1]*len(A)
+        W.append(v)
+        assert cut(g*sum(x*v[i] for i,x in weights)-e*d**(n-1)) == 0, (p,n,kids,mod)
+        for i,grade in pure.items():
+            if n <= grade:
+                assert cut(g*v[i]-n*d**(n-1)*c[i]**(n-1)) == 0,(p,n,i,kids,mod)
+                tests += 1
+    defect = (p+1)*dot(b,[x**p for x in c])-1
+    assert defect == (-1 if p>=3 else (1 if p==1 else F(1,2)))
+    if mod:
+        assert gcd(modf(defect,mod),mod) == 1
+    return len(W),tests
+
+def receipt(p):
+    assert p >= 1
+    M = Method(p).build()
+    rr = verify(M)
+    print("p",p,"width",len(M.A),"ordinary/local",rr,"probes/nonunit-first",M.probes,M.nonunit,
+          "copies/refreshes",M.copies,M.refreshes,"main",M.main_roles,flush=True)
+    if p == 10:
+        mod = 11**2
+        print("base-change",p,mod,verify(M,mod),"zero head weights mod 11",
+              sum(modf(w,11)==0 for w in M.last_head_weights),flush=True)
+
+if __name__ == "__main__":
+    for p in map(int,argv[1:] or [1,2,8,9,10,11,12,13]):
+        receipt(p)

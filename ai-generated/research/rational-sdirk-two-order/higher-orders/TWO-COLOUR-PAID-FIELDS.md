@@ -233,9 +233,11 @@ in \(S\). Lift the patched coordinates arbitrarily to \(R\).
 The gate product then is a unit in \(R\) by the definition of
 \(J(R)\). No idempotent has to lift.
 
-This does not give the bound over \(\mathbb Z[1/p!]\) or prove
-it for arbitrary characteristic-zero rings. The sharp leading
-lower bound still descends to a residue field for unit diagonal.
+This does not give the sharper \(O(p^{3/2})\) remainder over
+\(\mathbb Z[1/p!]\) or arbitrary characteristic-zero rings. The
+[separated-head construction](../universal-separated-head/README.md)
+separately achieves the same sharp leading constant over every paid
+ring, with remainder \(O(p^{5/3})\).
 
 The [literal order-four selective ladder](../selective-pins/README.md#local-versus-global-units-at-order-four)
 gives a small example in which all residue choices exist but no

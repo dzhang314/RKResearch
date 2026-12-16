@@ -1245,9 +1245,9 @@ leaves only zero masks. The complementary old-second result, including the overl
 \(3a-5=0\), and the affine zero-scale and missing-defect exceptions
 then leave precisely the two regular roles proved here.
 Thus 1 is impossible in both of the first two live slots.
-The four other regular affine mixed roles \((z,\tau)=(a,1),(a,b),
-(b,1),(b,a)\), and the linked two-non-old-start chronology with
-non-old terminal, remain separate.
+The [four other regular affine mixed roles](#no-old-second-a-or-b-with-a-regular-affine-fresh-terminal)
+use the separate shared side-second replay below. The linked
+two-non-old-start chronology with non-old terminal remains separate.
 
 Replay with `python3 -B sdirk16-affine-fresh-terminal-old-one-both-penultimates.py`
 beside the tracked sealed providers. This is a written exact-arithmetic
@@ -1259,3 +1259,248 @@ Python were pinned at SHA-256
 and `2e6f5d0c17cfa6dfede64211dbdad958cdceb654fe76c391696cb18555a1aa39`,
 respectively. The shared replay reproduces its 26/72/26/26 boxes
 and 52 comparisons without retaining a duplicate program.
+
+## No old second a or b with a regular affine fresh terminal
+
+**Result.** Keep the real ordinary order-ten width-sixteen fixed-head
+causal physical six-site chart, with the actual feed, protected
+isolation, weighted adjoint, distinct clocks and nonzero shares.
+Assume nonzero grouped defect mean, no pure mean kernel through
+length three, and zero masks. In the regular affine old family
+\(1,a,b=2a-1\), if the first live label \(y\) and terminal \(T\)
+are non-old, neither side \(a,b\) can be second when the
+penultimate \(\tau\) is old. We treat precisely the four
+\((z,\tau)\) roles \((b,1),(b,a),(a,1),(a,b)\), with both
+possible physical middle orders in each. The regular guards
+are those of the
+[old-second-1 proof](SDIRK16-OLD-TERMINAL-NEEDS-TWO-NEW-STARTS.md#no-old-second-clock-1-with-a-regular-affine-fresh-terminal).
+The conclusion is about this chart, not every sixteen-stage tableau.
+
+### Two paid second-row models for either literal old site
+
+Write \(D=a^3-7a^2+10a-2\), \(S_2=a^2-4a+2\),
+\(e=4a^3-24a^2+39a-17\), \(h=3a-5\), \(H_0=(a-3)(a-2)^2(a-1)^3\),
+and \(Q=(X-1)(X-a)(X-b)\).
+The actual first calibration gives \(C(y)V_y=\gamma Q(y)\ne0\).
+At the unmasked old second \(z\), \(S_{zy}V_y=-C(z)V_z\) and
+\(V_z\ne0\). If \(C(z)=0\), the legal consecutive physical swap
+would put an old label first, already excluded. Thus \(C(z)\ne0\).
+With the old numerator factors
+\[
+ P_3=2a^3-14a^2+23a-9,\qquad
+ P_5=a^5-14a^4+60a^3-90a^2+45a-6,
+\]
+the following scales implement the actual old \(C\) and \(F_R\)
+evaluations. Here \(c_z=s_z C(z)\).
+\[
+ \begin{array}{c|rrrr}
+ z&s_z&c_z&\xi_z&\beta_z\\ \hline
+ a&3S_2D&-(a-2)P_5&-24De&-12H_0e\\
+ b&3S_2&-P_3&-24D&-12H_0
+ \end{array}
+\]
+Indeed \(K(a)=-S_2/2\) and \(K(b)=-S_2e/(2D)\).
+The literal evaluation matters: the \(z=b\) read uses \(R_T(b)\),
+not another old clock.
+
+For a model \(R\), use \(F_R(i)=R(i)/K(i)\) at the old clocks,
+\(U_R=(KF_R-R)/Q\), \(B_R=CU_R/\gamma-F_R\),
+and \(B_R^n=(2H_0e/D) B_R\). Write \(R_X=J(XK)\) and
+\[
+ P_X=4e(X+B_{R_X})=
+ h[X^2-2(a+1)X]+4a^3-18a^2+26a-12 .
+\]
+Let \(A_z^n=s_z+(z-y-2)c_z\).
+The paid \(S(X\mathbf V)\) second row and actual normalized-terminal
+second row of the old-second-1 framework, now at \(z\), give
+\[
+ H=A_z^n P_X(y)+\xi_z R_X(z)-4e s_z z+4e c_z y=0,\qquad
+ G_n=A_z^n B_{R_T}^n(y)+\beta_z R_T(z)=0 .
+\]
+The first is the usual moment-free cubic multiplied by \(4e s_z\);
+the second is the actual terminal row multiplied by \(2H_0e s_z/D\).
+Use the lowered terminal polynomial
+\[
+ G=(hG_n-[X^2]B_{R_T}^n\, H)/e .
+\]
+The coefficient multiplying \(A_z^n\) is affine in \(y\), so this
+is quadratic in \(y\) as well as \(T\). Division by \(e\) is exact
+on the five literal model monomials. This also reflects the
+rank-one residue: modulo \(e\), the pole parts of \(F_R,B_R\)
+are multiples of \(R(b)\); removing the highest coefficient
+via the \(R_X\) row removes that residue. No \(A_z\), physical
+tap, or terminal model value is divided out.
+
+### One endpoint normalization for all three old penultimates
+
+Write \(K_n=2DK,\ C_n=3S_2DC,\ f_n=(J-I)K_n\).
+The identities \(K_n(1)=D,\ K_n(a)=-DS_2,\ K_n(b)=-S_2 e\)
+and \(C_nK_n-2H_0Q=-3S_2D f_n\) give a common normalized form
+of the paid saturated endpoint row. For \(Q_\tau=Q/(X-\tau)\)
+put
+\[
+ (\sigma_1,\eta_1)=(-1,S_2),\quad
+ (\sigma_a,\eta_a)=(1,1),\quad
+ (\sigma_b,\eta_b)=(e,D),\qquad
+ P_\tau=(\sigma_\tau C_n-3\eta_\tau f_n)/(X-\tau).
+\]
+The three quotients are exact. Starting from the true scalar
+endpoint formula with first multiplier \(C(y)K[y,\tau]-\gamma
+Q_\tau(y)\), clear \(6S_2D^2\) and cancel \(D,DS_2,S_2\) for
+\(\tau=1,a,b\), respectively. This yields
+\(\Delta_T(P_\tau(y)QF^\tau-\sigma_\tau C_n(y)
+Q_\tau[F^\tau+(y-X)B])=0\).
+Here \(F^\tau=L_0+\tau B\), with \(L_0,B\) as in the
+fresh-terminal scalar endpoint proof. Substituting
+\(\sigma_\tau C_n(y)=(y-\tau)P_\tau(y)+3\eta_\tau f_n(y)\)
+gives the grouped quadratic row
+\[
+ E_\tau=\Delta_T\Bigl(Q_\tau\bigl[(X-y)P_\tau(y)(L_0+yB)
+             -3\eta_\tau f_n(y)(L_0+(\tau+y-X)B)\bigr]\Bigr)=0 .
+\]
+This uses the true endpoint mean plane and the first calibration,
+not a fitted representative. Its degrees in \(y,T\) are each at
+most two.
+
+### Exact old degree and shared local guards
+
+For each literal \((z,\tau)\), let \(P(y)\) be the padded
+quadratic Bézout determinant of \(G,E_\tau\) in \(T\), and
+\(\Phi(a)=\operatorname{Res}_{3,8;y}(H,P)\). Every actual common
+finite \(y,T\) is retained, including specialization of a
+leading coefficient. The exact old degree caps of the ascending
+\(y\)-coefficients are
+\[
+ \begin{array}{c|cc}
+ z&H&G\\ \hline
+ a&(10,9,8,7)&(13,12,11)\\
+ b&(7,5,5,4)&(10,8,8)
+ \end{array}
+ \qquad
+ E_\tau:(d_\tau,d_\tau,d_\tau),\quad (d_1,d_a,d_b)=(9,7,10).
+\]
+At old infinity, all three roots of \(H\) have \(y=O(a)\):
+the \(H(a,aY)\) cubic divided by \(a^{10}\) for \(z=a\)
+or \(a^7\) for \(z=b\) has bounded coefficients with limiting
+leading coefficient \(3\) or \(6\), respectively. Hence \(G\)
+grows at most as \(a^{13}\) or \(a^{10}\), and \(E_\tau\)
+at most as \(a^{d_\tau+2}\) at each root. The product formula
+with the \(H\) leading coefficient to pad eight bounds the old
+degrees of \(\Phi\) by \(146+6d_\tau\) for \(z=a\) and
+\(104+6d_\tau\) for \(z=b\).
+
+The finite and reciprocal simple Hensel centres used for local
+factor removal are as follows. A pair of orders is the lower
+order of every \(G\) coefficient and every \(E_\tau\) coefficient,
+respectively, in the indicated old prime. The same pair applies
+to both allowed \(\tau\)'s for that second clock.
+
+| Old prime | Centre | For \(z=a\) | For \(z=b\) |
+| --- | --- | --- | --- |
+| \(a-1\) | \(y=3\) | \(3,3\) | \(3,3\) |
+| \(a-2\) | \(y=2\) | \(3,3\) | \(2,2\) |
+| \(a-2\) | reciprocal centre | \(2,0\) | not used |
+| \(a-3\) | \(y=1\) | \(1,1\) | \(1,1\) |
+| \(P_5\) or \(P_3\), respectively | \(y=z\) | \(1,1\) | \(1,1\) |
+| same old \(C(z)\) prime | reciprocal centre | \(2,0\) | \(2,0\) |
+
+The replay works over exact polynomial quotients, lifts every
+centre to fourth order, and checks these orders on the five
+literal terminal-model monomials and all scalar moment
+coefficients before specializing the sealed head. The binary pads
+are three for \(H\) and two for each terminal polynomial in
+the reciprocal coordinate. The \(T\)-Bézout determinant is
+homogeneous of degrees two and two, so each centre pays twice
+the sum of its two orders. As in the old-second-1 proof,
+the binary content of \(H\) is a unit and all other normalized
+root-pair evaluations have nonnegative order.
+
+Thus the common factors paid are \((a-1)^{12}(a-3)^4\),
+with \((a-2)^{16}P_5^8\) for \(z=a\) and
+\((a-2)^8P_3^8\) for \(z=b\).
+The same padded comparison of the lowered and unlowered
+terminal resultants pays \(h^4\): on \(H=0\), \(G=(h/e)G_n\);
+\(\operatorname{lc}_y H=-h c_z\); and \(e,c_z\), and the
+unlowered row denominators are units locally at \(h=0\).
+For the remaining \((z,\tau)=(a,b)\) extra factor,
+\(P_b\) is proportional to \(P_X\) mod \(e\) and
+\(H=A_a^n P_X\) there. The two simple \(P_X\) roots are
+separate from \(A_a^n\); each makes the \(E_b\) row vanish
+modulo \(e\), since its second multiplier has \(\sigma_b=e\).
+This pays \(e^4\). All removed factors are forbidden in
+the regular literal role. No exceptional restore is silently
+dropped: in particular \(e=0\) and \(a=2,3\) are different
+already-audited affine exceptions.
+
+### True third-row cuts and the four complete real covers
+
+The actual length-three input with model
+\(f=L(X-z)K-\gamma(y-z)Q\), \(L=C(y)\), has mean
+\(L(X-z)\mathbf V-\gamma(y-z)EQ\).
+It vanishes at both actual early live positions, so its
+paid length-four primitive agrees with the input at the
+actual third. With \(r=B_{R_T}(y)\), \(p=B_{Jf}(y)\), the
+same corrected-line comparison as before gives at the
+remaining old third \(d\)
+\[
+ r[L(d-z)-F_{Jf}(d)]+pF_{R_T}(d)=0 .
+\]
+Here \(d\) is the unique old label other than \(z,\tau\).
+For the alternative third clock \(w\) outside the old
+labels, use \(u_w\Omega(y)=u_y\Omega(w)\) and test
+\[
+ L\Omega(y)\,[r(f-Jf)+p R_T](w)
+ -(J-I)K(y)\Omega(w)\,
+ [r(F_{Jf}-L(X-z))-pF_{R_T}](w)=0 .
+\]
+The evaluation is homogeneous in pad four at the scalar
+numerator/denominator of \(w\). Neither read fits a tap
+or divides by the terminal response.
+
+| \((z,\tau)\) | Raw / retained degree | Old boxes | Cubic first boxes | Matched first / terminal lifts | Strict thirds | Old / non-old third margin \(>\) |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| \((b,1)\) | \(158/106\) | 40 | 118 | \(40/40\) | 80 | \(2^{-9},2^{-30}\) |
+| \((b,a)\) | \(146/94\) | 28 | 84 | \(28/28\) | 56 | \(2^{-6},2^{-30}\) |
+| \((a,1)\) | \(200/124\) | 50 | 144 | \(50/50\) | 100 | \(2^{-12},2^{-44}\) |
+| \((a,b)\) | \(206/118\) | 38 | 110 | \(38/38\) | 76 | \(2^{-3},2^{-39}\) |
+
+Every degree pivot used separates, and no approximate collision
+filter discards a candidate. The four covers share one
+sealed-head setup and the same symbolic and interval pipeline.
+
+### Consequence: both initial live labels are non-old
+
+Keep the fixed-head causal physical chart, real ordinary order
+ten, the nonzero grouped defect mean and no pure mean kernel
+through length three, with its usual feed, isolation, adjoint,
+distinctness and share assumptions. Allow either old family,
+either endpoint type and every allowed mask.
+
+The [old-first exclusion](#consequence-the-first-live-clock-is-always-non-old)
+already treats the first slot. If the second is old and the
+terminal is old, apply the [old-terminal start theorem](#an-old-terminal-requires-two-new-initial-live-clocks).
+If the terminal is non-old, the [neither-endpoint-old theorem](SDIRK16-NONZERO-MEAN-NO-EARLY-KERNEL.md)
+makes the penultimate old, and the [positive-mask exclusions](SDIRK16-OLD-TERMINAL-OFF-MASK.md#non-old-terminal-sole-mask-at-the-old-penultimate)
+make the inventory empty. The [complementary old-second proof](#non-old-terminal-after-a-non-old-first-and-an-old-second-complementary-family),
+including the affine-intersection old frame, and the
+[affine zero-scale and missing-old-defect proofs](#affine-exceptional-mixed-starts-with-a-non-old-terminal)
+dispose of their cases. The old-second-1 proof and the four present
+roles exhaust the regular affine choices. Thus neither of the
+first two live labels is old, under these physical guards.
+
+This does not settle the linked two-non-old-start chronologies
+or eliminate a general sixteen-stage tableau. In particular,
+for a non-old terminal in this chart the two middle live labels
+and the penultimate are the three old labels; work on that
+remaining linkage is separate. The unrestricted real strict
+SDIRK10 interval is unchanged.
+
+Replay with `python3 -B sdirk16-affine-fresh-terminal-side-second-all.py`.
+The exact written result is not a Lean assertion.
+
+The author replay hashes for the earlier standalone old-second-`b`,
+penultimate-1 source and the shared old-second-`b` source are
+`8ec9a1cf60f68a9cd08405f60e9ed4e197b117de054f49dae2bc0afc5c46e88f`
+and `b17cb94210c43233bd017046c4bad281d7acb0a4fab452a110283256875ecf9e`.
+The present shared replay reproduces both old-second-`b` covers,
+without retaining duplicate tracked programs.

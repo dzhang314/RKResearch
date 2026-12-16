@@ -17513,3 +17513,161 @@ marked columns. At 100931 all 720 roles give products
 monomial roots and degree-six quotient norm. All old modes
 are unchanged. The analytic factor orders above precede the
 §13 split lift; no real chart is inferred from a modular gcd.
+
+### 18.51. The physical-eleven cubic cofactor must vanish
+
+Keep the exact six-proper live-origin width-twenty mask and first
+proper weighted row \(a\) at physical eleven. We finish the
+\(M\ne0\) case. Sections 18.38–39, 18.43 and 18.48/50 already handle
+the silent-old-current case and the one-, two- and four-varied
+active-old cases. For three varied fibres \(a,t,u\), §§18.44–45/47
+handle a third level through the current, and §18.40 handles the
+two-level cyclic fifth. Below the three varied fibres have two
+levels through \(a\), an old \(a\)-cube is active, and the true
+fifth is noncyclic.
+
+All six proper clocks occur strictly by old \(a\) and the
+nonzero off-current scalar taps. At least five are strictly
+cubic-active, since a missing strict cube clock is a root of
+the nonzero affine \(M\). Let \(D_0=\bigoplus_{d_x\ne0}\mathbb R
+d_x\) on the proper dead mask. The genuine \(F_6^+,F_7^+\)
+are entirely dead by §1.
+
+**A globally unequal nonzero pair.** Then \(d^2\notin D_0\) and
+\(F_6^+=d\mathcal P_3+\mathbb R d^2\). A noncyclic true fifth
+\(f\) can be chosen outside \(D_0\): a degree-three multiplier
+in \(D_0\) cannot clock-advance into the sixth intersection
+\(d\mathcal P_3\) on at least five active labels. Therefore
+\((C-\theta)f=dQ_3(C)\) for some proper \(\theta\), the sole
+possible unequal-nonzero clock by the diagonal clock quotient
+by \(D_0\). Its active cube gives \(Q_3(\theta)=0\). Subtract
+\(d[Q_3(X)/(X-\theta)](C)\) to obtain a true single-clock
+fifth \(e\), proportional to \(d^2-dR_3(C)\) in that sixth
+basis. Its actual reads respect equal cube states.
+
+If \(e\) vanished through \(a\), so would \(Ae\), and both
+would be independent modulo \(d\mathcal P_4\). Those five
+cyclic directions are prefix-injective, and \(Ae\parallel e\)
+would make a common dead \(A,C\) line annihilating every actual
+reverse word by transposition, contradicting full rank. Thus
+the seventh prefix would just be \(d\mathcal P_4\). But the
+true sixth masking \(a,t,u\) has a scalar degree-six fit \(p_0\)
+through \(a\), nonzero by the unmasked pools and zero at
+\(0,a,t,u\). Its genuine compensated seventh gives \(Jp_0\).
+This vanishes at weighted \(a\), and as a scalar read of
+\(d\mathcal P_4\) would vanish at both varied \(t,u\). Four
+double roots in degree at most seven give a contradiction.
+
+Hence \(e\) has a genuine contrast at one varied clock:
+a constant read on any off-current fibre is zero by its
+nonzero \(\beta_a\) tap sum, and at \(a\) the current pure read
+is zero. Mask the other two varied clocks by a quadratic
+multiple of \(d\), and add a multiple of \(e\) cancelling the
+remaining two-level contrast. This is a true scalar **fifth**
+through \(a\). Its degree-at-most-six fit \(p\) has
+\(p(0)=p(a)=0\) and at least two nonzero reads on the other
+three proper labels, by the affine pools.
+
+If \(\deg p=6\), this fifth adds the seventh numerical
+cardinal to \(E_5^+\), and \(d,Cd,C^2d\) add three independent
+contrasts. Those ten directions already fill all functions
+of the ten actual clock/cube states (seven labels and three
+extra levels). \(E_6^+\) still has only these states, since
+its pures lie in \(d\mathcal P_3+\mathbb R d^2\). The causal
+\(E_5^+/E_6^+\) plateau on eleven physical rows contradicts
+full \(E_{11}^+\). Otherwise \(Jp\) is a genuine scalar sixth
+by its compensated primitive through the actual current.
+The scalar sixth prefix has dimension at most two by the
+three contrasts, so the independent reads \(p,Xp\) span it.
+The polynomial identity \(Jp=(\alpha+\beta X)p\) follows on
+the seven labels in degree at most six. Its lowest term
+forces \(\alpha=0\), then \(p\) is a monomial, impossible at
+\(a\ne0\).
+
+**Uniform nonzero levels, six global forward cube labels.**
+With six reverse labels the rank argument of §18.50 (not its
+monomial check) forces the cyclic forward fifth, already
+excluded by §18.40. With five reverse labels the shared
+ingress gives \(b=15\), active proper seeds before all three
+raws, and omitted label \(a\). The strict extras are
+\(a^2t^2u^2,\ t^3u^2\) (up to interchange), or \(t^2u^2\sigma^2\)
+with a dormant equal pair at \(\sigma\). In the first two,
+\(t,u\) are wholly strict and the three late labels \(L\)
+are ordinary selected doubles with singleton donors. In the
+dormant case \(\sigma\) must be the selected triple: two
+equal strict cubes at a selected double would be zero by
+weighted reverse detection, contrary to global activity.
+Here \(L\) consists of \(\sigma\) and the two ordinary donors,
+with \(t,u\) again wholly strict.
+
+The actual sixth masking \(a,t,u\) has fit
+\(p_0(z)=M(z)/[\omega_{az}P_L'(z)]\) on \(L\), zero elsewhere,
+using the true pair sum at a dormant \(\sigma\). The real
+compensated seventh gives §18.44's \(L_1\) at \(t,u\).
+Mask the first two active raws for \(L_2\). If an ordinary
+donor clock is strictly missing, its late raw is reverse-silent
+by the local linear pairing; every other ordinary raw is
+active. At the dormant triple, \(M(\sigma)=0\) exactly when
+\(\sigma\) is the strictly missing label: both old cubes are
+zero and its late raw is silent, leaving two active ordinary
+raws. Otherwise its two old cubes are the same \(h\ne0\),
+and the late one is forward-zero and reverse-active (by
+weighted detection and the linear pairing). Thus at least
+two distinct raws are active, and an interspersed silent
+raw has zero marked input.
+
+At a masked ordinary raw the usual singleton aggregate
+gives \(L_2\). At a masked dormant \(\sigma\) the actual
+mixed pool is \(h(U_1+U_2)=\gamma\rho/P'_S(\sigma)\) on the
+two old copies, since the late forward cube is zero. The
+actual tap sum gives \(h\omega_{a\sigma}=M(\sigma)/P'_S(\sigma)\).
+By total zero and the zero masked read, its weighted
+compensated read is therefore the negative of the usual
+aggregate \(\gamma\rho\omega_{a\sigma}/M(\sigma)\). This is
+the ordinary \(L_2\) without assuming a singleton.
+The unchanged §18.44 norm covers both equations, the true
+dense fifth and every first pair in \(L\).
+
+**Uniform nonzero levels, a global omission \(y\).** The
+five-dimensional \(D_0\) is not the whole sixth by the
+invariant guard. Again a noncyclic true fifth \(f\notin D_0\)
+satisfies \((C-\theta)f\in d\mathcal P_3\), and
+\(F_6^++CF_6^+=d\mathcal P_4+\mathbb Rf\) has dimension six.
+Off \(\theta\) its silent reads are zero. There are at least
+four distinct proper silent clocks through \(a\), namely
+\(a,t,u,y\).
+
+An off-\(\theta\) silent clock is eligible when first read.
+At \(\theta\), eligibility requires a silent read \(s\) with
+\(f_s=0\), or a silent read \(s\) and two actual equal-state
+sites \(i,j\) there with \(f_i\ne f_j\). In the latter case use
+\(e_s^{\mathsf T}-f_s(e_i^{\mathsf T}-e_j^{\mathsf T})/(f_i-f_j)\).
+Each eligible row test kills the six known seventh directions
+and reads the corresponding scalar value on a clock-scalar
+column. Stop at the first crop with three eligible clocks,
+so they have genuine seventh trace rank at most one.
+
+Use the three-dimensional degree-six hull family vanishing
+at zero and those three clocks. If \(\theta\) is eligible,
+all encountered silent clocks are selected, so use no \(f\)
+correction. If it is ineligible but a silent row at \(\theta\)
+already occurs, all those silent rows have the same nonzero
+\(f\)-read, and equal active states there have equal reads.
+One actual \(f\) multiple fits the exceptional silent inputs
+and leaves consistent targets at any equal active state.
+With no exceptional silent input use zero correction.
+Matching the remaining active inputs by \(d\mathcal P_3\)
+costs at most one condition on at most five numerical
+active labels. This fits the entire real crop, including
+any final diagonal and duplicate slots. The compensated
+seventh reads \(Jp\); the three eligible tests recover the
+three integral reads, injective by double roots. Their rank
+is at least two, impossible. This uses no new replay.
+
+This completes the \(M\ne0\) physical-eleven case: the old
+active \(a\) makes one varied clock and the three strict
+repetitions permit at most three others. Together with
+§18.34 the remaining physical-eleven chart in this exact
+mask requires a repeated \(a\) and \(M=0\), subject to the
+separate zero-pool exclusions. No unrestricted bound or
+existence assertion follows.

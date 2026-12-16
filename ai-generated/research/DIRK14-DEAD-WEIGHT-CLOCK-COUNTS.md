@@ -15915,3 +15915,81 @@ roles (840/90187, proper 720-role copies, 720/64359).
 Those roles test the actual local proper tuples without
 an omitted-receiver parameter, so they include \(a\)
 as a dirty head. No new arithmetic is needed.
+
+### 18.36. A silent old current with three varying clocks needs the cyclic fifth
+
+Keep the exact physical-eleven mask of §18 with \(M\ne0\) and
+all earlier \(a\)-cubes zero. Suppose three distinct off-current
+clocks \(T=\{t,u,v\}\subset D=S\setminus\{a\}\) vary in their
+actual cubic reads. The nine strict dead rows then have one old
+\(a\), three \(T\)-doubles and two \(D\)-singletons. We show
+\(F_5^+=d\mathcal P_2(C)\) in this exact inventory; the cyclic case
+itself is not excluded. No diagonal or adjoint assumption is used.
+
+On the actual prefix through eleven, let \(R\) take all four
+within-clock differences, and put \(K_j=d\mathcal P_{j-3}(C)\).
+Here \(M=\eta(X-a)\), \(\eta\ne0\); all five \(D\)-labels are
+cubic-active and \(RK_6=RK_7\) has rank three. For a scalar
+sixth profile \(f\), interpolate its reads by \(p\) of degree at
+most six on \(0,S\). The genuine seventh \(Af-\Delta p\)
+reads \(Jp\) on this prefix, including the current diagonal.
+Write these scalar reads as \(Jf\). Also \(Xf\) has a seventh
+lift, and \(\beta f=0\).
+
+The scalar sixth \(f_0=\prod_{\tau\in T}(C-\tau)d\) is supported
+at the two singleton labels, with both reads nonzero. For any
+pair \(t,u\) in \(T\) its fit is \(\eta(p_1-vp_0)\), where \(v\)
+is the remaining label and \(p_j\) are the §18.12 two-mask fits
+with values \(x^j(x-t)(x-u)(x-a)/(\omega_x P_S'(x))\) on \(D\),
+zero at \(0,a\). The checked two-primitive determinant at \(t,u\)
+implies \(Jf_0\) is nonzero at at least two labels of \(T\).
+A scalar column in \(K_7\) must vanish at all three by the
+physical differences. Thus \(K_7\) and this genuine seventh give
+six independent prefix reads. The invisible-line argument of
+§18.32 makes the sixth prefix restriction injective.
+
+In fact \(RF_6^+\) has rank four. If its rank were three and
+did not grow at the seventh, the seven paid scalar cardinals
+would give a proper rank-ten causal plateau on eleven sites.
+If it did grow, the two-dimensional scalar sixth space \(U\)
+would have \(U+XU\) and \(JU\) in the at-most-three-dimensional
+scalar seventh. No clock eigenline lies in \(U\): the pure
+reads at \(0,a\) are zero and the other scalar weights are nonzero
+in the \(\beta\) test. Thus \(U+XU\) has dimension three, and
+\(U=\langle h,Xh\rangle\) by the kernel of advancement modulo
+\(U\). The scalar seventh is supported on \(\operatorname{supp} h\).
+As \(f_0\) is an affine clock multiple of \(h\), this support
+contains at most one label outside the two singletons, contrary
+to the two nonzero varied reads of \(Jf_0\).
+
+The true rooted square has contrast in \(RK_6\), so lies in
+\(K_6\): that is the whole inverse image of this rank-three
+contrast in the five-dimensional sixth. Consequently each
+varying pair has one zero cube and one nonzero cube. If
+\(F_5^+\ne K_5\), choose a genuine fifth \(z\notin K_6\):
+otherwise \(F_5^+=K_6\) and its clock advance would give
+\(F_6^+=K_7\), with only three contrasts. The extra sixth
+contrast of \(z\) is at old/current \(a\), with zero current
+read. Hence \((C-a)z\in K_6\), making the three cubic-zero
+off-current rows truly sixth-clean. The six independent
+sevenths \(K_7+\mathbb Rz\) vanish there, leaving seventh trace
+rank at most one on those sites.
+
+Now use \(p\in X\prod_{\tau\in T}(X-\tau)\mathcal P_2\).
+Fitting these scalar inputs by a true sixth on the six other
+strict proper sites costs one independent linear condition:
+the sixth image there has rank five, and a mark supported on
+one singleton there cannot be fitted. Indeed its zero old
+\(a\)-read would kill the \(z\) coefficient, then the four other
+active clocks would kill the cubic multiplier of \(d\).
+Every fitted input agrees on the entire strict crop, including
+the three clean rows. Its compensated seventh advance reads
+\(Jp\) at them. This map is injective: zero reads would give
+four double roots of \(Jp\) at \(0,t,u,v\) in degree at most seven.
+The two-dimensional trace contradicts the cap one.
+
+No new arithmetic is needed. The [existing replay](dirk14-six-proper-current-repeat-replay.py)
+\(\texttt{--physical-ten-off-doubles}\) tests the sixty
+two-primitive determinants used above (products \(1013\) at
+\(1237\) and \(88659\) at \(100279\)). Other multiplicities,
+\(M=0\), and the unrestricted width are unaffected.

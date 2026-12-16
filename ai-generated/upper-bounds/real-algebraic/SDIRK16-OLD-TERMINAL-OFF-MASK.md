@@ -2162,6 +2162,229 @@ then records the nonidentity samples, 48 first-clock boxes, and the
 shared fixed-second-clock guard separately. It does
 not isolate the roots of the high-degree finite-a determinant.
 
+## The affine linked zero-mask non-old penultimate: a shorter physical projection
+
+Keep the regular real ordinary order-ten fixed-head six-site chart,
+with nonzero grouped defect mean, no length-three pure mean kernel,
+and the established physical feed, isolation, adjoint, distinctness
+and share hypotheses. There are no masks, the old clocks are
+\(1,a,b=2a-1\), the old terminal is \(T\), and the second strict tap
+is nonzero. Retain the regular old defect and affine denominators;
+in particular the intersection \(a=5/3\) is not part of this result.
+The penultimate is the third non-old clock \(w\).
+
+The six legal live orders are \(y,z,i,j,w,T\), one for each
+\(T\in\{1,a,b\}\) and \(i\) among the two other old clocks; \(j\)
+is the remaining old clock. The two non-old starts follow
+from the established entrance theorem. No order here has a
+non-old physical third clock.
+
+### The forbidden terminal interpolation
+
+Write \(R=R_T,\ k=K(T),\ f=(J-I)K,\ Q_T=Q/(X-T)\), and set
+\[
+ s=C_y\Omega(y),\qquad \sigma=-f(y)/s,\qquad
+ N_T=s k+f(y)\Omega(T),\qquad \Phi=N_T/(y-T).
+\]
+These use the actual first calibration and the degree-two cardinal
+polynomial \(\Omega\); the three non-old means satisfy
+\(u_x=\sigma\Omega(x)\). Both \(s\) and \(\sigma\) are nonzero.
+The quotient in \(\Phi\) is exact since \(f(T)=-C(T)k\).
+
+In an actual frame \(N_T\ne0\). Otherwise the degree-four paid model
+\(F=\sigma Q_T\Omega\) has the old interpolant \(F_F=Q_T\).
+The actual old-null input \(EF-\mathbf g\,EF_F\) has mean
+\(\mathcal E(F)=EF-\mathbf u\,EF_F\), zero at all three non-old
+sites and at the other old sites. Its value at \(T\) is
+\(Q_T(T)(k-u_T)\ne0\) because \(T\) is unmasked.
+The bijective old-null mean map makes this physical input a
+nonzero multiple of the normalized terminal input. In particular
+\(F\) must be the same multiple of \(R_T\). On the other hand its
+literal-corrected line is zero, which at the first site with zero
+mean reads \(V_y B_F(y)=0\). This forces \(B_{R_T}(y)=0\), contrary
+to the independent two-old-evaluation guard for a zero-mask
+terminal. Thus \(\Phi(y)\ne0\) at every actual frame. No such
+guard is assumed on a merely projected candidate.
+
+### One affine endpoint row, with no high-degree expansion
+
+Use the genuine two-endpoint combination \(G=Q_T H\) with its
+corrected line zero and \(H(T)=1\), from the finite-frame theorem.
+The first two actual zero means determine \(H(y),H(z)\), so exact
+quadratic interpolation gives
+\[
+ kH(X)=\sigma\Omega(X)
+       +\frac{k-\sigma\Omega(T)}{(T-y)(T-z)}(X-y)(X-z).
+\]
+Let \(m_\ell=\Delta_T(X^\ell Q_T)\) for \(\ell=0,1,2\), and
+\(L=\Delta_T(Q_T\Omega)\). After clearing the true non-old
+divisors, the paid \(\Delta_T(G)=0\) becomes \(G_0+zG_1=0\), where
+\[
+ \begin{aligned}
+ G_0&=\Phi(m_2-y m_1)+T f(y)L,\\
+ G_1&=\Phi(y m_0-m_1)-f(y)L .
+ \end{aligned}
+\]
+Both entries are at most cubic in \(y\). With the previous
+\(D_*=\Delta_T(XQ)-y\Delta_T(Q)\) and \(A\) this is exactly
+\(G_1=-A,\ G_0+T G_1=D_*\Phi\). Thus \(A=0\) if and only if
+\(D_*=0\) on an actual frame, using \(z\ne T\) and the proved
+\(\Phi(y)\ne0\). This rules out the earlier exceptional
+\(D_*\ne0,\ A=0\) branch without a root cover.
+
+### Which old third row is paid
+
+For the actual \(i\) in the live order, the earlier physical
+adjacent swap excludes \(S_{iz}=0\). The paid receipt (16) with
+the actual terminal \(R_T\) gives
+\[
+ (A_i,B_i)=\frac{B_{R_T}(y)S_{iz}}{1-u_i/K(i)}
+             \big((z-y)V_z,\delta\big),
+ \qquad \delta=((S-I)\mathbf V)_z\ne0 .
+\]
+Hence \(B_i\ne0\) and \(r=A_i/B_i\) even if \(V_z=0\).
+The two paid early equations are
+\(X=L_X A_i+H_XB_i=0,\ R'=L_R A_i+T_RB_i=0\);
+both are affine in \(\nu=z-y-2\). At least one fitted slope is
+nonzero by the already checked 60-cut joint-linear guard.
+The old fourth clock is not interchanged with the actual third.
+
+For a smaller polynomial dispatch keep \(X\) and replace \(R'\)
+by \(p_2 R'-B_2 X\), where \(p_2=[X^2]p_X\ne0\) and
+\(B_2=[X^2]B_{R_T}\). The remaining first component is
+\(p_2B'_R(a+1)\) and \(p_2B_R-B_2p_X\) is affine. Thus the
+lowered affine row has first-clock coefficient degrees at most
+\((3,3)\) (intercept, slope) instead of \((4,4)\).
+Together with the endpoint row of degrees \((4,3)\), its
+two-by-two minors with the endpoint and X rows have
+first-clock degree at most seven. These are necessary tests
+on the ordinary graph, not a cover of its roots.
+
+### The paid singular branch is empty
+
+If \(D_*=0\), the actual normalization also gives \(E_*=0\).
+The shared non-common-zero proof gives \(d_1=\Delta_T(Q)\ne0\);
+hence \(y=\Delta_T(XQ)/d_1\). The shared cleared
+\(\operatorname{primitive\_pivot\_polys}\) are exactly the
+homogeneous \(E_*\) evaluations, without any use of a mask.
+They have full real covers \(7+6+5\) in the three terminal roles.
+Lift the exact first clock and, for both possible actual old
+third clocks, test the determinant of the two affine comparisons
+\(L_X A_i+H_X B_i,\ L_R A_i+T_R B_i\).
+A real second clock would put both rows in the kernel of
+\((1,\nu)\), regardless of their degrees. All 36 determinants
+separate by more than \(2^{10}\). The replay checks the guarded
+old scales and exact degree identities. It uses neither the
+masked first-row equation nor a second-clock lift.
+
+Consequently every remaining actual frame is in \(D_*A\ne0\).
+
+### The centre-derivative fibres are empty too
+
+Now put \(\Theta=B'_{R_T}(a+1)\). At its exact zero the first
+components of \(p_2 r_R-B_2 r_X\) cancel because
+\(p_1=-2(a+1)p_2\) and \(B_1=-2(a+1)B_2\).
+The linked input \(\delta\ne0\) therefore forces the second
+component to vanish. Write \(U_R/\gamma=u_0+u_1X\) and
+\(U_{J(XK)}/\gamma=v_0+v_1X\). The polynomial
+\(p_2B_R-B_2p_X\) is constant on this exact fibre; call it
+\(c=p_2B_0-B_2p_0\). Thus
+\[
+ z=\frac{-p_2u_0+B_2v_0+2c+(B_2+c)y}{p_2u_1-B_2v_1+c}.
+\]
+The denominator is the already guarded centre slope (absolute
+margin \(>1/32\), also checked here). Insert this affine \(z\)
+in \(G_0+zG_1=0\) and lift its quartic in \(y\).
+The known complete \(\Theta\) covers \(2+4+4\) give
+\(6+14+12\) first-clock boxes. All 32 fail the actual
+\(E_X=L_XN_0+H_XD_0\) comparison by more than \(2^{-16}\).
+Here \(D_0\) is evaluated as its exact polynomial quotient,
+so no lifted near-collision is removed.
+The test needs no actual-third choice and no second tap value
+other than the linked \(\delta\ne0\) already assumed.
+
+Thus the remaining ordinary branches have \(D_*A\Theta\ne0\),
+and \(\Phi(y)\ne0\) by the actual decoder argument.
+
+### The first-three right prefix cannot lose rank
+
+Consider the first three actually live rows of
+\((\mathbf V,X\mathbf V,EQ)\). The same three-input space is
+spanned by \(\mathbf V,\mathcal E((X-y)K),\mathcal E(f)\),
+since \(\mathcal E(f)=\gamma EQ-C\mathbf V\).
+The first two rows have rank two: \(V_y\ne0\), the last two
+inputs vanish first, and the \(f\) input has second read
+\(\delta\ne0\). Their null model is
+\[
+       F=(X-y)K-rf,\qquad r=(z-y)V_z/\delta.
+\]
+If the first-three prefix were singular, \(\mathcal E(F)\)
+would also vanish at the actual old third label \(i\). This
+unmasked old read is \((K_i-u_i)(i-y+rC_i)\), so \(C_i\ne0\)
+and \(r=-(i-y)/C_i\).
+
+The scaled model \(H=\mu(C_i(X-y)K+(i-y)f)\) is a paid
+strict primitive of a length-three input. Its actual mean
+vanishes at all four sites \(y,z,i,j\) by strict causality,
+so is supported only at \(w,T\). The bank pays
+\(\Delta_T(H)=q^\mathsf T(X-T)(S-I)\mathbf h=0\):
+the strict primitive of \(\mathbf h\) can only reach \(T\).
+Moreover its old residual is on the actual pure line.
+At the two unmasked old labels with zero mean this gives
+\(R_T(j)H(i)-R_T(i)H(j)=0\), including if the pure
+coefficient is zero. No old model value is inverted.
+
+Write \(\ell(p)=R_T(j)p(i)-R_T(i)p(j)\); put
+\(g_n=\mu(XK_n), f_n=\mu K_n, h_n=\mu f_n\).
+Up to the common nonzero scale \(2D c_s\), the two tests are
+the affine equations on
+\[
+ A_n-yB_n,\qquad
+ A_n=C_n(i)g_n+c_s i h_n,\qquad
+ B_n=C_n(i)f_n+c_s h_n .
+\]
+Their \(2\times2\) determinant in the intercepts and slopes
+is a polynomial in the old parameter. It has the exact
+factor \(C_n(i)\): in the alternating expansion the
+\(h_n,h_n\) term cancels, and each other term has that
+factor. The physical \(C_i\ne0\) just proved licenses its
+removal. The next exact factor is
+\((a-1)^4(a-2)^2(a-3)\), times \(D\) for
+\((T,i)=(1,b),(a,b)\), or \(S_2\) for \((a,1),(b,1)\).
+These are existing forbidden old scales.
+
+| \(T,i\) | \(1,a\) | \(1,b\) | \(a,1\) | \(a,b\) | \(b,1\) | \(b,a\) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Reduced old degree | 12 | 9 | 9 | 9 | 9 | 12 |
+| Complete old boxes | 8 | 5 | 5 | 5 | 7 | 8 |
+
+At every one of the 38 boxes, independently check both affine
+slopes: at least one separates. Only a separated slope is used
+to compute \(y\). The test then uses the actual third receipt,
+which with this \(r\) would give
+\(C_i A_i+(i-y) B_i=0\). All 38 values separate by more than
+\(2^{-9}\), without a second-clock lift or discarding a near-old
+collision. Thus the first-three right prefix is invertible on
+every actual frame in this chart.
+
+This clarifies what a regular scalar survivor would still need
+to realize a tableau. With the explicit decoder and first-three
+rank guards checked on that candidate, the earlier conditional
+five-row construction extends to \(w\) penultimate: its
+normalized endpoint polynomial has
+\(H-\sigma\Omega/k=(k-\sigma\Omega(T))(X-y)(X-z)/
+[k(T-y)(T-z)]\), so the coefficient of the penultimate mean is
+nonzero. Its paid endpoint moments give \(R_w+\eta V_T\), and
+the last two distinct clocks \(w,T\) again solve the two left
+rows. No such scalar survivor is exhibited here; necessity of
+the rank guard for actual frames does not allow omitting its
+check on a candidate provided for reconstruction.
+
+Run `sdirk16-affine-linked-nonold-penultimate-finite.py --small-fibres`.
+This reuses one sealed head and the existing exact cover, centre
+coefficients and symbolic normalizations. The default and
+`--old-terminal-fibres` replays are unchanged.
+
 ## Finite affine linked zero-mask clocks with an old penultimate
 
 **Finiteness, not a clock-frame exclusion.** Keep the real ordinary order-ten

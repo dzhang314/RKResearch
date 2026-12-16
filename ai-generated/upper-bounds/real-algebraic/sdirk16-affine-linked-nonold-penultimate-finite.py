@@ -466,14 +466,257 @@ def first_coordinate_guard(faces):
     print("Shared first-clock finiteness: 93 centre or infinity-face boxes; formal z-resultants >2^-8.")
 
 
+def small_fibre_identities():
+    from sympy import Rational, cancel, expand, symbols, Poly
+    y,z,t,k,k1,k2,c0,c1,q0,q1,m0,m1,m2,o0,o1,o2=symbols(
+        "y z t k k1 k2 c0 c1 q0 q1 m0 m1 m2 o0 o1 o2")
+    C=c0+c1*(y-t)
+    K=k+k1*(y-t)+k2*(y-t)**2
+    f=k2*(c1+Rational(1,3))*(y-t)*(q0+q1*(y-t)+(y-t)**2)-C*K
+    O=o0+o1*y+o2*y*y
+    OT=O.subs(y,t)
+    phi=cancel((k*C*O+f*OT)/(y-t))
+    d1=m1-t*m0;d2=m2-t*m1;D=d2-y*d1
+    rho=cancel((-f/k-C)/(y-t))
+    E=C*m0+rho*d1
+    A=cancel(f*D*o2-k*O*E)
+    ell=m0*o0+m1*o1+m2*o2
+    G0=phi*(m2-y*m1)+f*t*ell
+    G1=phi*(y*m0-m1)-f*ell
+    assert cancel(G1+A)==0 and cancel(G0+t*G1-D*phi)==0
+    assert Poly(phi,y).degree()==2 and Poly(A,y).degree()==3
+    assert Poly(cancel(G0+(y+2)*G1),y).degree()==4
+    p0,p1,p2,B0,B1,B2,u0,u1,r0,r1,fi,gi,hi,Ri=symbols(
+        "p0 p1 p2 B0 B1 B2 u0 u1 r0 r1 fi gi hi Ri")
+    p=p0+p1*y+p2*y*y
+    B=B0+B1*y+B2*y*y
+    Ai=B*(gi-y*fi)-Ri*p
+    Bi=B*hi-Ri*(1-p)
+    X0=(p1+2*(y+1)*p2)*Ai+(y+u0+(y+2)*u1)*Bi
+    X1=p2*Ai+(u1+p)*Bi
+    R0=(B1+2*(y+1)*B2)*Ai+(r0+(y+2)*r1)*Bi
+    R1=B2*Ai+(r1+B)*Bi
+    assert all(Poly(expand(F),y).degree()<=4 for F in (X0,X1))
+    assert all(Poly(expand(p2*F-B2*G),y).degree()<=3
+               for F,G in ((R0,X0),(R1,X1)))
+
+    cc=p2*B0-B2*p0
+    ss=p2*r1-B2*u1+cc
+    difference=p2*(r0+r1*z+(z-y-2)*B)-B2*(y+u0+u1*z+(z-y-2)*p)
+    assert cancel(difference.subs(B1,B2*p1/p2)-(ss*z+p2*r0-B2*u0-2*cc-(B2+cc)*y))==0
+
+def close_singular(u, shared):
+    Ball,one,zero,peval,sep,margin,hull,add,mul,scale,sub,cover,tighten,M,mu,RT=(
+        u[k]for k in ("Ball","one","zero","peval","sep","margin","hull","add","mul",
+                       "scale","sub","cover","tighten","M","mu","RT"))
+    cuts=[]
+    for ti,(F,n) in enumerate(zip(shared["primitive_pivot_polys"](),(7,6,5))):
+        P=iv(F);sep(P[-1])
+        boxes=cover(P,95)
+        assert len(boxes)==n
+        for ai in boxes:
+            a=tighten(P,ai)
+            assert a is not None
+            for guard in (a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,
+                          a*a-4*a+2,4*a**3-24*a*a+39*a-17):
+                sep(guard)
+            old=(one,a,2*a-one)
+            T=old[ti];Q_T=hull(old[:ti]+old[ti+1:])
+            K,C,gamma,Q,model,_=shared["linked_data"](u,old)
+            Delta=lambda g:M(mul([-T,one],mu(g)))
+            d0,d1,d2=Delta(Q_T),sep(Delta(Q)),Delta([zero]+Q)
+            y=d2/d1
+            for i in old:sep(y-i)
+            Cy=sep(peval(C,y));k=sep(peval(K,T))
+            lam=gamma*peval(Q_T,y)-Cy*(K[1]+K[2]*(y+T))
+            assert (Cy*d0-lam*d1/k).contains0()
+            f=mu(K);ff=mu(f);g=mu([zero]+K)
+            Ux,Bx=model([zero,zero]+[c/(j+2)for j,c in enumerate(K)])
+            p=add([zero,one],Bx)
+            R=RT(T);UR,BR=model(R)
+            B=peval(BR,y);p_y=peval(p,y)
+            y2=y+2
+            X0,X1=p[1]+2*(y+1)*p[2],p[2]
+            X2,X3=y+peval(Ux,y2),Ux[1]+p_y
+            R0,R1=BR[1]+2*(y+1)*BR[2],BR[2]
+            R2,R3=peval(UR,y2),UR[1]+B
+            for k0,i in enumerate(old):
+                if ti==k0:continue
+                Ri=peval(R,i)
+                A_i=B*(peval(g,i)-y*peval(f,i))-Ri*p_y
+                B_i=B*peval(ff,i)-Ri*(one-p_y)
+                x0,x1=A_i*X0+B_i*X2,A_i*X1+B_i*X3
+                r0,r1=A_i*R0+B_i*R2,A_i*R1+B_i*R3
+                det=x0*r1-x1*r0
+                cuts.append(margin(det))
+                if not margin(det):print("unresolved",ti,k0,a,y,det,flush=True)
+    assert len(cuts)==36 and min(cuts)>1024*Ball.unit
+    print("Affine linked zero mask / non-old penultimate: D*=0 has 7+6+5 old boxes and 36 actual old-third cuts >2^10.")
+
+def center_fibres(u,linked_data):
+    Ball,one,zero,peval,sep,margin,hull,add,mul,scale,sub,quo,cover,tighten,M,mu,RT,R0,R1,R2=(
+        u[k]for k in ("Ball","one","zero","peval","sep","margin","hull","add","mul",
+                       "scale","sub","quo","cover","tighten","M","mu","RT","R0","R1","R2"))
+    X=[zero,one]
+    tests=[];seen=[];denominators=[]
+    for ti,(count,degree) in enumerate(((2,4),(4,6),(4,6))):
+        pTheta=center_coefficients(ti)
+        assert len(pTheta)==degree+1
+        aa=boxes(pTheta,90,count)
+        seen.append(0)
+        for a in aa:
+            for guard in (a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,
+                          a*a-4*a+2,4*a**3-24*a*a+39*a-17):
+                sep(guard)
+            old=(one,a,2*a-one);T=old[ti]
+            K,C,ga,Q,model,_=linked_data(u,old)
+            QT=hull(old[:ti]+old[ti+1:]); k=sep(peval(K,T))
+            q=[M([zero]*j+Q)for j in range(4)]
+            O=u["omega_polynomial"](q,lambda x,y:x*y,lambda x,y:x-y)
+            Delta=lambda p0:M(mul([-T,one],mu(p0)))
+            m0,m1,m2=[Delta([zero]*j+QT)for j in range(3)]
+            ell=Delta(mul(QT,O));D=[m2-T*m1,T*m0-m1]
+            f=mu(K)
+            SO=mul(C,O)
+            Phi=quo(add(scale(SO,k),scale(f,peval(O,T))),[-T,one])
+            A=sub(scale(f,ell),mul(Phi,[-m1,m0]))
+            Ux,Bx=model([zero,zero]+[c/(j+2)for j,c in enumerate(K)])
+            p=add(X,Bx)
+            R=RT(T);Ur,Br=model(R)
+            assert (Br[1]+2*(a+1)*Br[2]).contains0()
+            c=p[2]*Br[0]-Br[2]*p[0]
+            den=sep(p[2]*Ur[1]-Br[2]*Ux[1]+c)
+            denominators.append(margin(den))
+            z0=(-p[2]*Ur[0]+Br[2]*Ux[0]+2*c)/den
+            z1=(Br[2]+c)/den
+            PF=sub(mul([z0-T,z1],A),mul(D,Phi))
+            sep(PF[-1])
+            for y0 in cover(PF,90):
+                y=tighten(PF,y0)or y0;seen[-1]+=1
+                z=z0+z1*y
+                sy=peval(SO,y);fy=peval(f,y)
+                n=sy*peval(K,z)+fy*peval(O,z)
+                d=peval(quo(sub(scale(f,sy),scale(SO,fy)),[-y,one]),z)
+                lX=p[1]+(y+z)*p[2];hX=y+peval(Ux,z)+(z-y-2)*peval(p,y)
+                E=lX*n+hX*d
+                tests.append(margin(E))
+    assert len(denominators)==10 and min(denominators)>Ball.unit//32
+    assert seen==[6,14,12] and len(tests)==32 and min(tests)>Ball.unit//65536
+    print("Affine linked zero mask / non-old penultimate: Theta=0 has 2+4+4 old boxes and 32 actual X cardinal cuts >2^-16.")
+
+def prefix_rank_polys(affine):
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    A,a,*co=ring("a,m0,m1,m2,m3,m4,m5,m6,r0,r1,r2,r3,r4",QQ)
+    P,X,G,D,S2,e,H,Gb,b,Q,Kn,Cn,J,M,p=affine(A,a,co[:7])
+    old=(A.one,a,b)
+    f=J(Kn)-Kn; g=J(X*Kn)-X*Kn; h=J(f)-f
+    cs=3*S2*D
+    R=sum(G(r)*X**j for j,r in enumerate(co[7:]))
+    U,t=ring("a",QQ)
+    def strip(F):
+        rows={}
+        for (k,*m),c in F.items():rows.setdefault(tuple(m),{})[(k,)]=c
+        rows={m:U.from_dict(c)for m,c in rows.items()}
+        orders=[]
+        for divisor in (t-1,t-2,t-3,3*t-5,t**3-7*t*t+10*t-2,
+                        t*t-4*t+2,4*t**3-24*t*t+39*t-17):
+            assert divisor and divisor.degree(t)>0
+            n=0
+            while True:
+                scaled={m:p.div(divisor)for m,p in rows.items()}
+                if any(r for q,r in scaled.values()):break
+                rows={m:q for m,(q,r)in scaled.items()}
+                n+=1
+            orders.append(n)
+        return A.from_dict({(k,)+m:c for m,p in rows.items()for (k,),c in p.items()}),orders
+    for ti,T in enumerate(old):
+        Delta=lambda p:M((X-G(T))*(J(p)-p))
+        for ii,i in enumerate(old):
+            if ti==ii:continue
+            jj=3-ti-ii;j=old[jj]
+            ci=Cn.evaluate(X,i)
+            Ag=G(ci)*g+G(cs*i)*h
+            Bg=G(ci)*f+G(cs)*h
+            L=lambda p:R.evaluate(X,j)*p.evaluate(X,i)-R.evaluate(X,i)*p.evaluate(X,j)
+            E=Delta(Ag)*L(Bg)-Delta(Bg)*L(Ag)
+            F=E.exquo(ci)
+            check=ci*(Delta(g)*L(f)-Delta(f)*L(g))+cs*(Delta(g)*L(h)-Delta(h)*L(g)+i*(Delta(h)*L(f)-Delta(f)*L(h)))
+            assert F==check and F
+            F,o=strip(F)
+            caps=(F.degree(a),max(ex[0]+(2 if ti else 0)*sum(ex[8:13])for ex in F))
+            expected={
+                (0,1):((4,2,1,0,0,0,0),(12,12)), (0,2):((4,2,1,0,1,0,0),(9,9)),
+                (1,0):((4,2,1,0,0,1,0),(7,9)), (1,2):((4,2,1,0,1,0,0),(7,9)),
+                (2,0):((4,2,1,0,0,1,0),(7,9)), (2,1):((4,2,1,0,0,0,0),(10,12)),
+            }[(ti,ii)]
+            assert (tuple(o),caps)==expected
+            yield ti,ii,jj,F
+
+
+def close_prefix_rank(u, linked_data, formal):
+    Ball,one,zero,peval,sep,margin,add,mul,scale,sub,cover,tighten,M,mu,RT=(
+        u[k]for k in ("Ball","one","zero","peval","sep","margin","add","mul",
+                       "scale","sub","cover","tighten","M","mu","RT"))
+    R0,R1,R2=(u[k]for k in ("R0","R1","R2"))
+    allcuts=[];counts=[];bad=[];slopes=[]
+    for ti,ii,jj,F in prefix_rank_polys(formal["affine"]):
+        T=([one],[zero,one],[-one,2*one])[ti]
+        U=mul(T,T)
+        cols=[add([r0],scale(T,r1),scale(U,r2))for r0,r1,r2 in zip(R0,R1,R2)]
+        P=iv(F,cols);sep(P[-1])
+        assert len(P)-1=={(0,1):12,(0,2):9,(1,0):9,(1,2):9,(2,0):9,(2,1):12}[(ti,ii)]
+        boxes=cover(P,95);counts.append(len(boxes))
+        for a0 in boxes:
+            a=tighten(P,a0)or a0
+            if any(x.contains0() for x in (a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,
+                    a*a-4*a+2,4*a**3-24*a*a+39*a-17)):
+                bad.append(("old",ti,ii,a))
+                continue
+            old=(one,a,2*a-one);T,i,j=(old[k]for k in (ti,ii,jj))
+            K,C,_,Q,model,_=linked_data(u,old)
+            f=mu(K);g=mu([zero]+K);h=mu(f)
+            c=peval(C,i)
+            # Algebraic rows: no division by the potentially small old C_i.
+            Ag=add(scale(g,c),scale(h,i));Bg=add(scale(f,c),h)
+            Delta=lambda f0:M(mul([-T,one],mu(f0)))
+            R=RT(T);Ri,Rj=peval(R,i),peval(R,j)
+            L=lambda f0:Rj*peval(f0,i)-Ri*peval(f0,j)
+            d0,d1,l0,l1=Delta(Ag),Delta(Bg),L(Ag),L(Bg)
+            dm,lm=margin(d1),margin(l1)
+            if not dm and not lm:
+                bad.append(("both affine slopes",ti,ii,a,d0,d1,l0,l1))
+                continue
+            slopes.append(max(dm,lm))
+            y=d0/d1 if dm>=lm else l0/l1
+            Ux,Bx=model([zero,zero]+[v/(n+2)for n,v in enumerate(K)])
+            p_y=peval(add([zero,one],Bx),y)
+            _,Br=model(R);B=peval(Br,y)
+            A_i=B*(peval(g,i)-y*peval(f,i))-Ri*p_y
+            B_i=B*peval(h,i)-Ri*(one-p_y)
+            cut=c*A_i+(i-y)*B_i
+            if not margin(cut):
+                bad.append(("paid",ti,ii,a,y,cut,[int((y-q0).contains0())for q0 in old],int(c.contains0())))
+            else:allcuts.append(margin(cut))
+    assert not bad,bad
+    assert counts==[8,5,5,5,7,8] and len(slopes)==38 and min(slopes)>0
+    assert len(allcuts)==38 and min(allcuts)>Ball.unit//512
+    print("Affine linked zero mask / non-old penultimate: all six first-three rank drops cut,",
+          counts,"old boxes, 38 actual old-third cuts >2^-9.")
+
+
 if __name__=="__main__":
-    assert argv[1:] in ([],["--old-terminal-fibres"])
+    small_fibres=argv[1:]==["--small-fibres"]
+    assert small_fibres or argv[1:] in ([],["--old-terminal-fibres"])
     old_fibres=bool(argv[1:])
-    if old_fibres:
+    if small_fibres:
+        small_fibre_identities()
+    elif old_fibres:
         infinity_identity_guard()
     else:
         scalar_guard()
-    lp,oratio,faces=leading_polys(with_faces=old_fibres)
+    if not small_fibres:
+        lp,oratio,faces=leading_polys(with_faces=old_fibres)
     run_path(str(base/"sdirk16-triple-port.py"))
     from witness import Ball
     saved=Ball.bits,Ball.unit
@@ -487,13 +730,20 @@ if __name__=="__main__":
             u[k] for k in ("one","zero","peval","sep","margin","hull","RT","add","mul",
                            "scale","sub","quo","cover","tighten","M"))
         u["u"]["omega_guard"]()
-        if old_fibres:
+        if small_fibres:
+            shared=run_path(str(base/"sdirk16-affine-masked-terminal-hankel.py"))
+            formal=run_path(str(base/"sdirk16-affine-linked-terminal-one-third-replay.py"))
+            close_singular(u,shared)
+            center_fibres(u,shared["linked_data"])
+            close_prefix_rank(u,shared["linked_data"],formal)
+        elif old_fibres:
             first_coordinate_guard(faces)
         else:
             for ti in range(3):
                 project_sample(zero,ti)
             print("Finite-a nonidentity: all three regular degree-10 Sylvesters and both small exceptional samples pass.")
             first_clock_guards(lp)
-        cardinal_z_guard(oratio)
+        if not small_fibres:
+            cardinal_z_guard(oratio)
     finally:
         Ball.bits,Ball.unit=saved

@@ -400,18 +400,9 @@ if '--two-escape-numeric-nonproper-raw17' in _host_args:
     two_escape_numeric_nonproper_raw17()
 
 
-def two_escape_numeric_first_backward_new(*, repeated=False):
-    """Shared exact selector for the two physical 14/13 receiver orders."""
-    p = 181
+def _two_escape_receiver_ops(p):
+    """Polynomial and padded Sylvester arithmetic for the crossed-read checks."""
     inv = lambda x: pow(x % p, -1, p)
-    D = lambda x: 132*x**5-330*x**4+300*x**3-120*x*x+20*x-1
-    P = lambda x: x*(6*x*x-15*x+10)
-    phi = lambda x: P(x)*inv((x-1)**2)%p
-    roots = [x for x in range(p) if D(x)%p == 0]
-    mid = inv(2)
-    assert 132 % p and roots == [52,81,91,101,130] and mid in roots
-    assert all(x not in (0,1) and phi(x) for x in roots)
-    assert set(roots) == {(1-x)%p for x in roots}
 
     def add(*pp):
         return [sum(q[j] for q in pp if j < len(q)) % p
@@ -472,12 +463,30 @@ def two_escape_numeric_first_backward_new(*, repeated=False):
                     M[k][j] = (M[k][j]-b*M[i][j])%p
         return d%p
 
-    if repeated:
-        def res(A,B):
-            m,n = len(A)-1,len(B)-1
-            return det([[0]*i+q[::-1]+[0]*(k-i-1)
-                        for q,k in ((A,n),(B,m)) for i in range(k)])
+    def res(A,B):
+        m,n = len(A)-1,len(B)-1
+        return det([[0]*i+q[::-1]+[0]*(k-i-1)
+                    for q,k in ((A,n),(B,m)) for i in range(k)])
 
+    return add,scale,mul,at,interp,divide,det,res
+
+
+def two_escape_numeric_first_backward_new(*, repeated=False):
+    """Shared exact selector for the two physical 14/13 receiver orders."""
+    p = 181
+    inv = lambda x: pow(x % p, -1, p)
+    D = lambda x: 132*x**5-330*x**4+300*x**3-120*x*x+20*x-1
+    P = lambda x: x*(6*x*x-15*x+10)
+    phi = lambda x: P(x)*inv((x-1)**2)%p
+    roots = [x for x in range(p) if D(x)%p == 0]
+    mid = inv(2)
+    assert 132 % p and roots == [52,81,91,101,130] and mid in roots
+    assert all(x not in (0,1) and phi(x) for x in roots)
+    assert set(roots) == {(1-x)%p for x in roots}
+
+    add,scale,mul,at,interp,divide,det,res = _two_escape_receiver_ops(p)
+
+    if repeated:
         def coeff(xs,ys):
             return sum(y*inv(prod(x-z for z in xs if z!=x)) for x,y in zip(xs,ys))%p
 
@@ -638,6 +647,246 @@ if '--two-escape-numeric-first-backward-new-distinct' in _host_args:
 if '--two-escape-numeric-first-backward-new-repeat' in _host_args:
     two_escape_numeric_first_backward_new(repeated=True)
 
+
+
+def two_escape_numeric_sole_local():
+    """Numerical-zero sole-local cut, including the two retained complementary roles."""
+    from itertools import combinations
+
+    p = 239
+    I = lambda x: pow(x % p, -1, p)
+    add,scale,mul,at,interp,quo,det,res = _two_escape_receiver_ops(p)
+    P = lambda x: x*(6*x*x-15*x+10)
+    phi = lambda x: P(x)*I((x-1)**2)%p
+    roots = [x for x in range(p) if D(x)%p==0]
+    mid = I(2)
+    assert 132%p and roots==[61,99,120,141,179]
+    assert all(x not in (0,1) and phi(x) for x in roots)
+    assert set(roots)=={(1-x)%p for x in roots}
+    nonmid = [x for x in roots if x!=mid]
+
+    def pad(a,n):
+        assert not any(a[n+1:])
+        return (a+[0]*(n+1))[:n+1]
+
+    def lin(a):
+        assert len(a)==3
+        return (108*a[0]+214*a[1]+355*a[2])%p
+
+    def lift(a):
+        # The same linear functional on (H(X)-H(e))/(X-e).
+        assert len(a)==4
+        return [108*a[1]+214*a[2]+355*a[3],108*a[2]+214*a[3],108*a[3]]
+
+    def known(g):
+        return (355-214*g)*I(214-108*g)%p
+
+    def recover_K(xs,root=None):
+        A=interp(xs,[x*phi(x) for x in xs])
+        C=interp(xs,[phi(x) for x in xs])
+        if root is None:
+            b=lin(A)*I(lin(C))%p
+        else:
+            b=at(A,root)*I(at(C,root))%p
+        K=add(A,scale(C,-b))
+        if root is None:
+            return K,b
+        k=quo(K,root)
+        return K,b,-k[0]*I(k[1])%p
+
+    out={}
+    def pay(k,w):
+        out.setdefault(k,[]).append(w%p)
+
+    for t,u in permutations(nonmid,2):
+        a=t*(1-2*u)*(t-1)
+        b0=-(2*t-1)*u*(u-1)
+        R=[(-a*u+b0*t)%p,(a-b0)%p]
+        assert all(w%p for w in (R[1],at(R,u),at(R,t)))
+        q=-R[0]*I(R[1])%p
+        comp=(u+t)%p==1
+        assert q==mid if comp else q not in roots
+        Q=mul([-u,1],[-t,1])
+        rem=[v for v in roots if v not in (u,t)]
+        L=interp([u,t],[phi(u),phi(t)])
+        for c,d in combinations(rem,2):
+            y=next(x for x in rem if x not in (c,d))
+            X=[u,t,c,d]
+            H=interp(X,[phi(x)*at(R,x) for x in X])
+            pay('C-LL2R',det([[(phi(v)-at(L,v))*at(R,v),at(L,v)*at(Q,v)] for v in (c,d)]))
+            chi=(phi(y)*at(R,y)-at(H,y))*I(phi(y)*at(Q,y))%p
+            pay('C-LLM',res(H,add(R,scale(Q,-chi))))
+
+            if comp and y!=mid:
+                continue
+            pay('R-LL2R',at(L,known(y)))
+            A=interp(X,[x*phi(x)*at(R,x) for x in X])
+            C=H
+            RA=mul(R,[0,1])
+            def E(H,B):
+                return quo(add(scale(Q,phi(y)*at(B,y)-at(H,y)),
+                               scale(B,-phi(y)*at(Q,y)),mul(H,Q)),y)
+            M1=pad(add(mul(A,lift(C)),scale(mul(C,lift(A)),-1)),2)
+            M2=pad(add(mul(A,E(C,R)),scale(mul(C,E(A,RA)),-1)),4)
+            pay('R-LLM',res(M1,M2))
+
+        if comp:
+            continue
+        for v in rem:
+            y,z=[w for w in rem if w!=v]
+            X=[t,u,v]
+            K=interp(X,[phi(x) for x in X])
+            pay('C-LR2R',phi(t)*at(R,u)-phi(u)*at(R,t))
+            pay('C-LR2L',det([[phi(x)*at(Q,x),(phi(x)-at(K,x))*at(R,x)] for x in (y,z)]))
+            for x in (y,z):
+                chi=(phi(x)-at(K,x))*at(R,x)*I(phi(x)*at(Q,x))%p
+                pay('C-LRM',res(K,add(R,scale(Q,-chi))))
+            K,b=recover_K(X)
+            pay('R-LR2L',det([[phi(x)*at(Q,x),(phi(x)*(x-b)-at(K,x))*at(R,x)] for x in (y,z)]))
+            for x,g in ((y,z),(z,y)):
+                K,b,e=recover_K(X,known(g))
+                J=(phi(x)*(x-b)-at(K,x))*at(R,x)*at(Q,e)-phi(x)*at(Q,x)*(e-b)*at(R,e)
+                pay('R-LRM',J)
+
+    t=mid
+    residual=[]
+    for c,d in combinations(nonmid,2):
+        y,z=[x for x in nonmid if x not in (c,d)]
+        X=[t,c,d]
+        K=interp(X,[phi(x) for x in X])
+        pay('C-uR2L',det([[phi(x)*(x-t),phi(x)-at(K,x)] for x in (y,z)]))
+        for x in (y,z):
+            r=(phi(x)-at(K,x))*I(phi(x)*(x-t))%p
+            pay('C-uRM',res(K,[1+r*t,-r]))
+        K,b=recover_K(X)
+        if (c+d)%p!=1:
+            pay('R-uR2L',det([[phi(x)*(x-t),phi(x)*(x-b)-at(K,x)] for x in (y,z)]))
+        else:
+            assert (y+z)%p==1
+            residual.append((c,d,y,z))
+        for x,g in ((y,z),(z,y)):
+            K,b,e=recover_K(X,known(g))
+            pay('R-uRM',(phi(x)*(x-b)-at(K,x))*(e-t)-phi(x)*(x-t)*(e-b))
+
+    expected = {'C-LL2R':(36,101),'C-LLM':(36,71),'C-LR2R':(24,30),'C-LR2L':(24,147),
+                'C-LRM':(48,220),'C-uR2L':(6,87),'C-uRM':(12,126),
+                'R-LL2R':(28,81),'R-LLM':(28,72),'R-LR2L':(24,99),'R-LRM':(48,72),
+                'R-uR2L':(4,142),'R-uRM':(12,208)}
+    assert {k:(len(v),prod(v)%p) for k,v in out.items()}==expected
+    assert residual==[(61,179,99,141),(99,141,61,179)]
+    print('Numerical-zero sole-local nonzero cross:',expected)
+    print('Preserved complementary reciprocal roles:',residual)
+    _two_escape_numeric_complementary_heads()
+
+
+def _two_escape_numeric_complementary_heads():
+    """Exact anchored pencil and the genuine third read after the first pair."""
+    from functools import lru_cache
+    import sympy as S
+
+    x,v=S.symbols('x v')
+    P=lambda x:x*(6*x*x-15*x+10)
+    F=lambda x:1122*x**5-2145*x**4+1370*x**3-330*x*x+23*x
+    t=S.Rational(1,2)
+    m=528*v*v-120*v+5
+    T=(x-t)*((x-t)**2-v)
+
+    def rv(a):
+        n,d=S.fraction(S.cancel(a))
+        nr,dr=S.rem(n,m,v),S.rem(d,m,v)
+        return S.rem(nr*S.invert(dr,m,v),m,v)
+
+    def rpoly(a):
+        return S.Add(*[rv(c)*x**j for (j,),c in S.Poly(a,x).terms()])
+
+    U=rpoly(S.rem(S.invert((x-1)**2,T,x)*x*P(x),T,x))
+    V=rpoly(S.rem(S.invert((x-1)**2,T,x)*P(x),T,x))
+    weight=lambda a:108*a.coeff(x,0)+214*a.coeff(x,1)+355*a.coeff(x,2)
+    b=rv(weight(U)/weight(V))
+    K=rpoly(U-b*V)
+    assert S.expand(b-660*v/1723-S.Rational(3013,3446))==0
+    assert S.expand(K-3*(44*v+43)*(280*x*x-466*x+3)/6892)==0
+    S0=rpoly(S.rem(K*(1-x)**2*S.diff(D(x),x)*S.invert(P(x),D(x),x),D(x),x))
+    S0=rpoly(S0-rv(S0.subs(x,1))*D(x))
+    assert S.expand(S0+15*(44*v+43)*F(1-x)/1723)==0
+
+    a,r=S.symbols('a r')
+    k=r**3*(6*r*r-15*r+10)
+    A=S.cancel((D(r*a)-k*D(a))/(r-1))
+    B=S.cancel((F(r*a)-k*F(a))/(a*r*(r-1)))
+    ss=S.subresultants(A,B,a)
+    assert [S.degree(P0,a) for P0 in ss]==[5,4,3,2,1,0]
+    assert S.expand(S.resultant(A,B,a)-ss[-1])==0
+    R=S.cancel(ss[-1]/(588060000*r**10*(r-2)))
+    assert S.degree(R,r)==20 and S.denom(R)==1
+    assert S.gcd(A.subs(r,2),B.subs(r,2))==1
+    L,K=S.Poly(ss[-2],a).all_coeffs()
+
+    p=239
+    pp=lambda x:S.Poly(x,r,modulus=p)
+    Rb=pp(R)
+    assert Rb.degree()==20
+    Rb=Rb.monic()
+    rr,zero,one=pp(r),pp(0),pp(1)
+    plus=lambda a,b:(a+b).rem(Rb)
+    neg=lambda a:(-a).rem(Rb)
+    mul=lambda a,b:(a*b).rem(Rb)
+
+    def at(z,q):
+        w=zero
+        for c in reversed(z):
+            w=plus(mul(w,q),c)
+        return w
+
+    l=pp(L).rem(Rb)
+    assert l.gcd(Rb).degree()==0
+    aa=mul(neg(pp(K).rem(Rb)),l.invert(Rb))
+    for eq in (A,B):
+        cs=[pp(c).rem(Rb) for c in S.Poly(eq,a).all_coeffs()][::-1]
+        assert at(cs,aa)==zero
+    powers=[one]
+    for j in range(5):
+        powers.append(mul(powers[-1],aa))
+    G=[zero,zero,pp(30*r),pp(-60*r-20),pp(30*r+45),pp(-24)]
+
+    def red(cc):
+        vals=[mul(pp(c),a0) for c,a0 in zip(cc,powers)]
+        at_first=sum(vals,zero).rem(Rb)
+        v=[plus(x,neg(mul(at_first,g))) for x,g in zip(vals,G)]
+        def divide(v,z):
+            g=v[1:]
+            for i in range(len(g)-1,0,-1):
+                g[i-1]=plus(g[i-1],mul(z,g[i]))
+            assert plus(v[0],mul(z,g[0]))==zero
+            return g
+        return divide(divide(v,one),rr)
+
+    C=red([-1,20,-120,300,-330,132])
+    E=red([0,23,-330,1370,-2145,1122])
+    mat=[[zero]*i+v[::-1]+[zero]*(2-i) for v in (C,E) for i in range(3)]
+
+    @lru_cache(None)
+    def dt(mask):
+        if not mask:
+            return one
+        k=0
+        v=zero
+        i=6-mask.bit_count()
+        for col in range(6):
+            if mask>>col&1:
+                w=mul(mat[i][col],dt(mask^(1<<col)))
+                v=plus(v,neg(w) if k%2 else w)
+                k+=1
+        return v
+
+    U=dt(63)
+    result=(Rb.degree(),U.degree(),U.gcd(Rb).degree(),int(S.resultant(U,Rb)))
+    assert result==(20,19,0,83)
+    print('Complementary numerical-zero heads: exact pencil, pair degree, resultant degree/gcd/norm',result)
+
+
+if '--two-escape-numeric-sole-local' in _host_args:
+    two_escape_numeric_sole_local()
 
 
 def two_escape_proper_sole_local_repeat():

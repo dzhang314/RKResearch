@@ -46,31 +46,24 @@ private theorem residue_smul {f : RatFunc K} (hf : f.intDegree≤0) (a : K) :
     infinityResidue (a • f)=a*infinityResidue f := by
   rw [RatFunc.smul_eq_C_mul,infinityResidue_mul (RatFunc.intDegree_C _).le hf,infinityResidue_const]
 
-/-- On an actual full terminal block, the regular clock error has a
-nonzero constant residue on every nonzero right eigenvector of the
-same normalized transfer. A detecting row is on that eigenvector's
-own clock and inside the terminal block. This reads only the first
-jet, with no extra integer-unit or characteristic assumption. -/
-theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen_of_two
-    {β : Type*} [Fintype β] {d g : ℕ} (P : ResidualBand K d g)
-    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
-    (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 2≤g) (near : 2*g*g+5*g≤d+1) :
-    let T₀ := P.bandTransport.vecMulLinear
-    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
-    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
-    let b := g*g+3*g
-    let c := g*g+5*g
-    let bc : b≤c := by dsimp only [b,c]; omega
-    let I := PhysicalPrefix (d+1) c
-    let x := fun i : I => P.x i.val
-    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
-    ∀ (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
-    (∀ i : PhysicalPrefix (d+1) b, ∀ j, (U (physicalPrefixInclusion bc i) j).intDegree≤0) →
+/-- A literal clock-commuting terminal block lets the first jet detect
+the constant clock error on each nonzero right eigendirection. -/
+private theorem physicalPrefix_terminal_clock_error_detects_eigen
+    {n b c : ℕ} {β : Type*} [Fintype β]
+    (M : Matrix (Fin n) (Fin n) K) (clk : Fin n → K) (bc : b≤c)
+    (comm :
+      let J := PhysicalInterval n b c
+      let B : Matrix J J K := M.submatrix Subtype.val Subtype.val
+      let y := fun i : J => clk i.val
+      ∀ v, B.mulVecLin (y*v)=y*B.mulVecLin v)
+    (U : Matrix (PhysicalPrefix n c) β (RatFunc K)) (G : Matrix β β (RatFunc K)) :
+    let I := PhysicalPrefix n c
+    let x := fun i : I => clk i.val
+    (∀ i : PhysicalPrefix n b, ∀ j, (U (physicalPrefixInclusion bc i) j).intDegree≤0) →
     (∀ i j, (G i j).intDegree≤0) →
     (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
     (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
-      ∑ k, P.primitiveMatrix i.val k.val • U k∈regularRationalRows K β) →
+      ∑ k, M i.val k.val • U k∈regularRationalRows K β) →
     (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
     let V₂ := properQuadraticLeading x U
     let G₀ := regularTransferLeading G
@@ -83,7 +76,7 @@ theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen_of_two
       ∃ i : I, b ≤ i.val.val ∧ x i=ξ ∧
         (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z≠0 := by
   classical
-  intro T₀ C₀ e b c bc I x short U G regHead regG shift prim cap V₂ G₀ G₁ inj law matching ξ z nz eig
+  intro I x regHead regG shift prim cap V₂ G₀ G₁ inj law matching ξ z nz eig
   let s : RatFunc K := (RatFunc.X : RatFunc K)⁻¹
   let W := regularRationalRows K β
   have ds : s.intDegree=-1 := by
@@ -104,7 +97,7 @@ theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen_of_two
   have ξ0 : ξ≠0 := clock ▸ i.property
   have block : b ≤ i.val.val.val := by
     by_contra! hb
-    let k : PhysicalPrefix (d+1) b := ⟨i.val.val,i.val.property.1,hb⟩
+    let k : PhysicalPrefix n b := ⟨i.val.val,i.val.property.1,hb⟩
     have hz (j : β) : V₂ i j=0 := by
       change properQuadraticLeading x U i j=0
       rw [properQuadraticLeading_apply]
@@ -114,39 +107,38 @@ theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen_of_two
         Or.inr (by rw [quadraticGrowthScale_intDegree]; decide)
       simpa only [add_zero] using sm.mul q
     exact iz (by simp only [Matrix.mulVec,dotProduct,hz,zero_mul,Finset.sum_const_zero])
-  obtain ⟨_,_,comm⟩ := P.first_deficient_columns tri origin top (by omega) near short
-  let J := PhysicalInterval (d+1) b c
-  let B : Matrix J J K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
-  change ∀ v, B.mulVecLin ((fun p : J => P.x p.val)*v)=
-    (fun p : J => P.x p.val)*B.mulVecLin v at comm
-  let a : I → K := fun k => if b≤k.val.val then P.primitiveMatrix i.val.val k.val else 0
+  let J := PhysicalInterval n b c
+  let B : Matrix J J K := M.submatrix Subtype.val Subtype.val
+  change ∀ v, B.mulVecLin ((fun p : J => clk p.val)*v)=
+    (fun p : J => clk p.val)*B.mulVecLin v at comm
+  let a : I → K := fun k => if b≤k.val.val then M i.val.val k.val else 0
   have vanish (k : I) (off : x k≠ξ) : a k=0 := by
     by_cases hk : b≤k.val.val
-    · change (if b≤k.val.val then P.primitiveMatrix i.val.val k.val else 0)=0
+    · change (if b≤k.val.val then M i.val.val k.val else 0)=0
       rw [ite_eq_left hk]
       exact clock_commuting_entry B _ comm ⟨i.val.val,block,i.val.property.2⟩
         ⟨k.val,hk,k.property.2⟩ (by change x k ≠ x i.val; rw [clock]; exact off)
     · exact ite_eq_right hk
   let F : β → RatFunc K := ∑ k : I, a k • U k
-  let Head : β → RatFunc K := ∑ k : I, (P.primitiveMatrix i.val.val k.val-a k) • U k
+  let Head : β → RatFunc K := ∑ k : I, (M i.val.val k.val-a k) • U k
   have head : Head∈W := by
     apply W.sum_mem
     intro k _
     by_cases hk : b≤k.val.val
-    · change (P.primitiveMatrix i.val.val k.val-
-        (if b≤k.val.val then P.primitiveMatrix i.val.val k.val else 0)) • U k∈W
+    · change (M i.val.val k.val-
+        (if b≤k.val.val then M i.val.val k.val else 0)) • U k∈W
       rw [ite_eq_left hk,sub_self,zero_smul]
       exact W.zero_mem
-    · let l : PhysicalPrefix (d+1) b := ⟨k.val,k.property.1,Nat.lt_of_not_ge hk⟩
+    · let l : PhysicalPrefix n b := ⟨k.val,k.property.1,Nat.lt_of_not_ge hk⟩
       exact W.smul_mem _ ((mem_regularRationalRows _).mpr (regHead l))
-  have add : Head+F=∑ k : I, P.primitiveMatrix i.val.val k.val • U k := by
-    change (∑ k : I, (P.primitiveMatrix i.val.val k.val-a k) • U k)+
+  have add : Head+F=∑ k : I, M i.val.val k.val • U k := by
+    change (∑ k : I, (M i.val.val k.val-a k) • U k)+
       (∑ k : I, a k • U k)=_
     rw [← Finset.sum_add_distrib]
     exact Finset.sum_congr rfl (fun k _ => by rw [← add_smul,sub_add_cancel])
   have primF : s • (ξ • U i.val)-F∈W := by
     have eq : s • (ξ • U i.val)-F=
-        (s • (x i.val • U i.val)-∑ k : I, P.primitiveMatrix i.val.val k.val • U k)+Head := by
+        (s • (x i.val • U i.val)-∑ k : I, M i.val.val k.val • U k)+Head := by
       rw [← add,clock]
       abel
     rw [eq]
@@ -234,6 +226,46 @@ theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen_of_two
     · rw [show a k=0 from ite_eq_right bk,zero_mul]
   exact (mul_ne_zero (neg_ne_zero.mpr (mul_ne_zero ξ0 ξ0)) iz) (paired.symm.trans done)
 
+/-- On an actual full terminal block, the regular clock error has a
+nonzero constant residue on every nonzero right eigenvector of the
+same normalized transfer. A detecting row is on that eigenvector's
+own clock and inside the terminal block. This reads only the first
+jet, with no extra integer-unit or characteristic assumption. -/
+theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen_of_two
+    {β : Type*} [Fintype β] {d g : ℕ} (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ annih P.W)
+    let b := g*g+3*g
+    let c := g*g+5*g
+    let bc : b≤c := by dsimp only [b,c]; omega
+    let I := PhysicalPrefix (d+1) c
+    let x := fun i : I => P.x i.val
+    rowIngress T₀ 0 (e (g-1)+1) (e g)<g →
+    ∀ (U : Matrix I β (RatFunc K)) (G : Matrix β β (RatFunc K)),
+    (∀ i : PhysicalPrefix (d+1) b, ∀ j, (U (physicalPrefixInclusion bc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
+    (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
+      ∑ k, P.primitiveMatrix i.val k.val • U k∈regularRationalRows K β) →
+    (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
+    let V₂ := properQuadraticLeading x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ (ξ : K) (z : β → K), G₀ *ᵥ z=ξ • z →
+      ∀ i, x i.val=ξ → (V₂ *ᵥ (G₁ *ᵥ z)) i=-(2*ξ)*(V₂ *ᵥ z) i) →
+    ∀ (ξ : K) (z : β → K), z≠0 → G₀ *ᵥ z=ξ • z →
+      ∃ i : I, b ≤ i.val.val ∧ x i=ξ ∧
+        (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z≠0 := by
+  intro T₀ C₀ e b c bc I x short U G
+  obtain ⟨_,_,comm⟩ := P.first_deficient_columns tri origin top large near short
+  exact physicalPrefix_terminal_clock_error_detects_eigen P.primitiveMatrix P.x bc comm U G
+
 theorem ResidualBand.first_deficient_terminal_clock_error_detects_eigen
     {β : Type*} [Fintype β] {d g : ℕ} (P : ResidualBand K d g)
     (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
@@ -291,6 +323,88 @@ private theorem exists_clock_eigenvector {I β : Type*} [Fintype I] [Fintype β]
   obtain ⟨z,ze,zn⟩ := (proper_clock_left_eigen_pairing x V G inj law (x i) (V i) left).2 row0
   exact ⟨x i,z,fun q => zn (by rw [q,map_zero]),ze⟩
 
+/-- The nonzero ground-field clock error on a leading right
+eigendirection follows from regularity and the literal terminal block,
+with no constraint on the number of other stages. -/
+theorem physicalPrefix_terminal_clock_error_witness
+    {n b c : ℕ} {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [Nonempty β]
+    (M : Matrix (Fin n) (Fin n) K) (clk : Fin n → K) (W : Submodule K (Fin n → K))
+    (bc : b≤c)
+    (comm :
+      let J := PhysicalInterval n b c
+      let B : Matrix J J K := M.submatrix Subtype.val Subtype.val
+      let y := fun i : J => clk i.val
+      ∀ v, B.mulVecLin (y*v)=y*B.mulVecLin v)
+    (L : ((PhysicalPrefix n c → K) ⧸ prefixErrors W c) ≃ₗ[K] (κ → K))
+    (U : Matrix (PhysicalPrefix n c) β (RatFunc K)) (G : Matrix β β (RatFunc K)) :
+    let I := PhysicalPrefix n c
+    let x := fun i : I => clk i.val
+    let Q := (L.toLinearMap.comp (prefixErrors W c).mkQ).toMatrix'
+    let T := (L.toLinearMap.comp (prefixClock clk W c)).toMatrix'
+    (∀ i : PhysicalPrefix n b, ∀ j, (U (physicalPrefixInclusion bc i) j).intDegree≤0) →
+    (∀ i j, (G i j).intDegree≤0) →
+    Q.map (algebraMap K (RatFunc K)) * U.map (parameterShift (1:K))*G=
+      T.map (algebraMap K (RatFunc K))*U →
+    (∀ i, rationalRowShift G (U i)-x i • U i∈regularRationalRows K β) →
+    (∀ i, (RatFunc.X : RatFunc K)⁻¹ • (x i • U i)-
+      ∑ k, M i.val k.val • U k∈regularRationalRows K β) →
+    (∀ i, x i≠0 → ∀ j, (U i j).intDegree≤2) →
+    let V₂ := properQuadraticLeading x U
+    let G₀ := regularTransferLeading G
+    let G₁ := regularTransferFirstJet G
+    Function.Injective V₂.mulVecLin →
+    (∀ i j, (V₂*G₀) i j=x i.val*V₂ i j) →
+    (∀ (ξ : K) (z : β → K), G₀ *ᵥ z=ξ • z →
+      ∀ i, x i.val=ξ → (V₂ *ᵥ (G₁ *ᵥ z)) i=-(2*ξ)*(V₂ *ᵥ z) i) →
+    ∃ (ξ : K) (z : β → K), z≠0 ∧ G₀ *ᵥ z=ξ • z ∧
+      let eC : I → K := fun i =>
+        (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z
+      eC∈prefixErrors W c ∧ eC≠0 := by
+  classical
+  intro I x Q T regHead regG tr shift prim cap V₂ G₀ G₁ inj law matching
+  obtain ⟨ξ,z,zn,eig⟩ := exists_clock_eigenvector (fun i : {i : I // x i≠0} => x i.val) V₂ G₀ inj law
+  let E : I → β → K := fun i j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)
+  let eC : I → K := fun i => E i ⬝ᵥ z
+  have notZero : eC≠0 := by
+    obtain ⟨i,_,_,seen⟩ :=
+      physicalPrefix_terminal_clock_error_detects_eigen M clk bc comm U G regHead regG
+        shift prim cap inj law matching ξ z zn eig
+    exact fun q => seen (congrFun q i)
+  have qClk := (physicalPrefix_reads_as_products M clk W L).2
+  change Q*diagonal x=T at qClk
+  have readError (j : β) :
+      rationalRead Q (fun i => (rationalRowShift G (U i)-x i • U i) j)=0 := by
+    have right : (fun i => (x i • U i) j)=rationalRead (diagonal x) (fun i => U i j) :=
+      funext fun i => (rationalRead_diagonal_apply x (fun i => U i j) i).symm
+    change rationalRead Q ((fun i => rationalRowShift G (U i) j)-(fun i => (x i • U i) j))=0
+    rw [map_sub,right,← LinearMap.comp_apply,← rationalRead_mul,qClk]
+    apply sub_eq_zero.mpr
+    funext i
+    change (Q.map (algebraMap K (RatFunc K))*(U.map (parameterShift (1:K))*G)) i j=
+      (T.map (algebraMap K (RatFunc K))*U) i j
+    rw [← Matrix.mul_assoc,tr]
+  have errCol (j : β) : (fun i => E i j)∈prefixErrors W c := by
+    let v : I → RatFunc K := fun i => (rationalRowShift G (U i)-x i • U i) j
+    have rv (i : I) : (v i).intDegree≤0 := (mem_regularRationalRows _).mp (shift i) j
+    apply (Submodule.Quotient.mk_eq_zero _).mp
+    apply L.injective
+    rw [map_zero]
+    change (L.toLinearMap.comp (prefixErrors W c).mkQ) (infinityResidue ∘ v)=0
+    rw [← LinearMap.toMatrix'_mulVec]
+    change Q.mulVecLin (infinityResidue ∘ v)=0
+    funext i
+    rw [← (rationalRead_regular_residue Q v rv i).2,readError j,Pi.zero_apply,
+      infinityResidue_eq_zero_of_below (Or.inl rfl : rationalGrowthBelow (0 : RatFunc K) 0)]
+    rfl
+  have err : eC∈prefixErrors W c := by
+    have eq : eC=∑ j : β, z j • (fun i => E i j) := by
+      funext i
+      change (∑ j, E i j*z j)=(∑ j : β, z j • (fun k => E k j)) i
+      simp only [Finset.sum_apply,Pi.smul_apply,smul_eq_mul,mul_comm]
+    rw [eq]
+    exact Submodule.sum_mem _ (fun j _ => Submodule.smul_mem _ _ (errCol j))
+  exact ⟨ξ,z,zn,eig,err,notZero⟩
+
 /-- The nonzero terminal constant clock error occurs in the actual
 ground-field error space, on a right eigendirection of the same
 normalized transfer. This is the common witness used for full
@@ -333,50 +447,9 @@ theorem ResidualBand.first_deficient_terminal_clock_error_witness_of_two
       let eC : I → K := fun i =>
         (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z
       eC∈prefixErrors P.W c ∧ eC≠0 := by
-  classical
-  intro T₀ C₀ e h c hc I x short L U G Q T regHead regG tr shift prim cap V₂ G₀ G₁ inj law matching
-  obtain ⟨ξ,z,zn,eig⟩ := exists_clock_eigenvector (fun i : {i : I // x i≠0} => x i.val) V₂ G₀ inj law
-  let E : I → β → K := fun i j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)
-  let eC : I → K := fun i => E i ⬝ᵥ z
-  have notZero : eC≠0 := by
-    obtain ⟨i,_,_,seen⟩ :=
-      P.first_deficient_terminal_clock_error_detects_eigen_of_two origin top tri large near short U G regHead regG
-        shift prim cap inj law matching ξ z zn eig
-    exact fun q => seen (congrFun q i)
-  have qClk := (physicalPrefix_reads_as_products P.primitiveMatrix P.x P.W L).2
-  change Q*diagonal x=T at qClk
-  have readError (j : β) :
-      rationalRead Q (fun i => (rationalRowShift G (U i)-x i • U i) j)=0 := by
-    have right : (fun i => (x i • U i) j)=rationalRead (diagonal x) (fun i => U i j) :=
-      funext fun i => (rationalRead_diagonal_apply x (fun i => U i j) i).symm
-    change rationalRead Q ((fun i => rationalRowShift G (U i) j)-(fun i => (x i • U i) j))=0
-    rw [map_sub,right,← LinearMap.comp_apply,← rationalRead_mul,qClk]
-    apply sub_eq_zero.mpr
-    funext i
-    change (Q.map (algebraMap K (RatFunc K))*(U.map (parameterShift (1:K))*G)) i j=
-      (T.map (algebraMap K (RatFunc K))*U) i j
-    rw [← Matrix.mul_assoc,tr]
-  have errCol (j : β) : (fun i => E i j)∈prefixErrors P.W c := by
-    let v : I → RatFunc K := fun i => (rationalRowShift G (U i)-x i • U i) j
-    have rv (i : I) : (v i).intDegree≤0 := (mem_regularRationalRows _).mp (shift i) j
-    apply (Submodule.Quotient.mk_eq_zero _).mp
-    apply L.injective
-    rw [map_zero]
-    change (L.toLinearMap.comp (prefixErrors P.W c).mkQ) (infinityResidue ∘ v)=0
-    rw [← LinearMap.toMatrix'_mulVec]
-    change Q.mulVecLin (infinityResidue ∘ v)=0
-    funext i
-    rw [← (rationalRead_regular_residue Q v rv i).2,readError j,Pi.zero_apply,
-      infinityResidue_eq_zero_of_below (Or.inl rfl : rationalGrowthBelow (0 : RatFunc K) 0)]
-    rfl
-  have err : eC∈prefixErrors P.W c := by
-    have eq : eC=∑ j : β, z j • (fun i => E i j) := by
-      funext i
-      change (∑ j, E i j*z j)=(∑ j : β, z j • (fun k => E k j)) i
-      simp only [Finset.sum_apply,Pi.smul_apply,smul_eq_mul,mul_comm]
-    rw [eq]
-    exact Submodule.sum_mem _ (fun j _ => Submodule.smul_mem _ _ (errCol j))
-  exact ⟨ξ,z,zn,eig,err,notZero⟩
+  intro T₀ C₀ e h c hc I x short L U G
+  obtain ⟨_,_,comm⟩ := P.first_deficient_columns tri origin top large near short
+  exact physicalPrefix_terminal_clock_error_witness P.primitiveMatrix P.x P.W hc comm L U G
 
 theorem ResidualBand.first_deficient_terminal_clock_error_witness
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [Nonempty β]

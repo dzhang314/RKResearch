@@ -74,78 +74,10 @@ theorem ResidualBand.first_deficient_polynomial_profile_of_two
   obtain ⟨w,hw,wX,hwX,wB,hwB,p,i,l,f,hp,pi,ih,f₀,before,eqs,Δ₀,γ₀,line,adjust,shifted⟩ :=
     P.first_deficient_first_adjusted_affine_pair_of_two origin top tri large near units endUnit short L U G
       regHead regG isUnitG pen tr lower shift prim cap injective unit0 law jet
-  let B : Matrix I I K := P.primitiveMatrix.submatrix Subtype.val Subtype.val
-  let v : I → K := fun k => w k.val
-  let Z := U-vecMulVec (τ ∘ v) l
-  let δ : I → K := fun k => x k*v k-wX k.val
-  let γ : I → K := fun k => (B *ᵥ v) k-wB k.val
-  let a := B i i
-  let s := C (x i)-C a*X
-  let t := C (γ i)*X-C (δ i)
-  let Δ := x i*γ i-a*δ i
-  let μ := Δ/γ i
-  let ε := 1-δ i/γ i
-  have μ₀ : μ≠0 := div_ne_zero Δ₀ γ₀
-  have sMap : ρ s=RatFunc.C (x i)-RatFunc.C a*RatFunc.X := by
-    change (algebraMap K[X] (RatFunc K)) (C (x i)-C a*X)=_
-    rw [map_sub,map_mul,RatFunc.algebraMap_C,RatFunc.algebraMap_C]
-    rfl
-  have tMap : ρ t=RatFunc.C (γ i)*RatFunc.X-RatFunc.C (δ i) := by
-    change (algebraMap K[X] (RatFunc K)) (C (γ i)*X-C (δ i))=_
-    rw [map_sub,map_mul,RatFunc.algebraMap_C,RatFunc.algebraMap_C]
-    rfl
-  have ls : l=ρ s • f := by rw [sMap]; exact line
-  have scalar := rational_affine_pair_scalar_monic G f (γ i) (δ i) Δ γ₀ shifted
-  have sep : Function.Injective (fun k : I => k.val.val) := fun _ _ e => Subtype.ext (Fin.ext e)
-  have eqs' : ∀ k, rationalRowShift G (Z k)=x k • Z k+δ k • (ρ s • f) ∧
-      rationalRowShift G (Z k)=(RatFunc.X : RatFunc K) • ((∑ j, B k j • Z j)+γ k • (ρ s • f)) := by
-    intro k
-    rw [← ls]
-    exact eqs k
-  obtain ⟨z,ez⟩ := causal_rational_polynomial_profile (fun k : I => k.val.val) sep B
-    (fun k j h => tri k.val j.val h) x δ γ Z G isUnitG f f₀ s μ ε μ₀ scalar eqs'
-  let r : I → K[X] := fun k => C (v k)*s+z k
-  have uprofile : U=vecMulVec (ρ ∘ r) f := by
-    ext k j
-    have e := congrFun (ez k) j
-    change U k j-τ (v k)*l j=ρ (z k)*f j at e
-    have a := congrFun ls j
-    change l j=ρ s*f j at a
-    change U k j=ρ (C (v k)*s+z k)*f j
-    have coeff : ρ (C (v k))=τ (v k) := RatFunc.algebraMap_C (v k)
-    rw [map_add,map_mul,coeff]
-    rw [a] at e
-    exact (sub_eq_iff_eq_add.mp e).trans (by ring)
-  have unique {a b : K[X]} (same : ρ a • f=ρ b • f) : a=b := by
-    obtain ⟨j,j₀⟩ : ∃ j, f j≠0 := by
-      by_contra! no
-      exact f₀ (funext no)
-    apply FaithfulSMul.algebraMap_injective K[X] (RatFunc K)
-    exact mul_right_cancel₀ j₀ (congrFun same j)
-  have zp : z p=0 := by
-    apply unique
-    have h : Z p=0 := before p pi
-    rw [← ez p,h,map_zero,zero_smul]
-  have zi : z i=t := by
-    apply unique
-    rw [← ez i,tMap]
-    exact adjust
-  let a₀ := v p*x i
-  let a₁ := -(v p*a)
-  let b₀ := v i*x i-δ i
-  let b₁ := γ i-v i*a
-  refine ⟨r,f,p,i,a₀,a₁,b₀,b₁,μ,ε,pi,ih,f₀,μ₀,uprofile,?_,?_,?_,scalar⟩
-  · dsimp only [r,a₀,a₁,s]
-    rw [zp,add_zero,map_neg,map_mul,map_mul]
-    ring
-  · dsimp only [r,b₀,b₁,s]
-    rw [zi]
-    dsimp only [t]
-    simp only [map_mul,map_sub]
-    ring
-  · have eq : a₀*b₁-a₁*b₀=v p*Δ := by dsimp only [a₀,a₁,b₀,b₁,Δ]; ring
-    rw [eq]
-    exact mul_ne_zero hp Δ₀
+  obtain ⟨r,a₀,a₁,b₀,b₁,μ,ε,μ₀,outer,rp,ri,independent,scalar⟩ :=
+    physicalPrefix_polynomial_profile_of_adjusted_pair P.primitiveMatrix tri P.x U G isUnitG
+      w wX wB p i l f hp pi f₀ before eqs Δ₀ γ₀ line adjust shifted
+  exact ⟨r,f,p,i,a₀,a₁,b₀,b₁,μ,ε,pi,ih,f₀,μ₀,outer,rp,ri,independent,scalar⟩
 
 theorem ResidualBand.first_deficient_polynomial_profile
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β] [Nonempty β]

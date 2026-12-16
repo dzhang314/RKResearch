@@ -153,92 +153,13 @@ theorem ResidualBand.first_deficient_first_full_visible_line_of_two
   obtain ⟨F,Fh,rankF,first,w,hw,p,hp,line⟩ :=
     physicalPrefix_first_full_visible_line b0 bh hc (hc.trans endC) (by omega : 0<g)
       P.primitiveMatrix tri P.x P.W rankW rankH L U G rationalUnit penCol tr shape
-  let A := PhysicalPrefix (d+1) F
-  let fc := Fh.trans hc
-  let iF := physicalPrefixInclusion (n := d+1) fc
-  let UF := U.submatrix iF id
-  let l : β → RatFunc K := fun j => τ ((w p.val)⁻¹)*UF p j
-  let l₀ := infinityResidue ∘ l
-  let wF : A → K := fun i => w i.val
-  change UF=vecMulVec (τ ∘ wF) l at line
-  have regF (i : A) (j : β) : (UF i j).intDegree≤0 := regHead (physicalPrefixInclusion Fh i) j
-  have regL (j : β) : (l j).intDegree≤0 := by
-    change ((algebraMap K (RatFunc K)) ((w p.val)⁻¹)*UF p j).intDegree≤0
-    rw [RatFunc.algebraMap_eq_C]
-    exact rational_intDegree_mul_le_of_nonneg le_rfl (RatFunc.intDegree_C _).le (regF p j)
-  have const (i : A) : infinityResidue ∘ UF i=w i.val • l₀ := by
-    funext j
-    change infinityResidue (UF i j)=w i.val*infinityResidue (l j)
-    rw [line]
-    change infinityResidue ((algebraMap K (RatFunc K)) (w i.val)*l j)=_
-    rw [RatFunc.algebraMap_eq_C,infinityResidue_mul (RatFunc.intDegree_C _).le (regL j),infinityResidue_const]
-  obtain ⟨ξ,z,_,eig,err,errNZ⟩ :=
+  have witness :=
     P.first_deficient_terminal_clock_error_witness_of_two origin top tri large near short L U G
       regHead regG tr shift prim cap injective law matching
-  let errC : I → K := fun i =>
-    (fun j => infinityResidue ((rationalRowShift G (U i)-x i • U i) j)) ⬝ᵥ z
-  obtain ⟨w0,hw0,ew⟩ := err
-  change (fun i : I => w0 i.val)=errC at ew
-  have errHead : (fun i : A => errC (iF i))≠0 := by
-    intro zero
-    have hz : errC∈(physicalPrefixRestriction (K := K) (n := d+1) fc).ker :=
-      LinearMap.mem_ker.mpr zero
-    exact errNZ (Submodule.disjoint_def.mp
-      (prefix_errors_disjoint_of_equal_finrank P.W fc (rankF.trans rankC.symm)) errC
-      ⟨w0,hw0,ew⟩ hz)
-  let s := l₀ ⬝ᵥ z
-  have errRead (i : A) : errC (iF i)=ξ*(w i.val*s)-P.x i.val*(w i.val*s) := by
-    have shiftEq := rationalRowShift_regular_constant G regG (UF i) (regF i) (P.x i.val)
-    change errC (iF i)=_
-    change (fun j => infinityResidue ((rationalRowShift G (UF i)-P.x i.val • UF i) j)) ⬝ᵥ z=_
-    rw [shiftEq,const]
-    simp only [sub_dotProduct,← Matrix.dotProduct_mulVec,eig,dotProduct_smul,
-      smul_dotProduct,smul_eq_mul]
-    rfl
-  have s0 : s≠0 := by
-    intro z0
-    apply errHead
-    funext i
-    rw [errRead,z0,mul_zero,mul_zero,mul_zero,sub_zero,Pi.zero_apply]
-  let wX := ξ • w-s⁻¹ • w0
-  have lift : ∃ wX∈P.W, ∀ i : A, P.x i.val*w i.val=wX i.val := by
-    refine ⟨wX,P.W.sub_mem (P.W.smul_mem _ hw) (P.W.smul_mem _ hw0),?_⟩
-    intro i
-    have eq := congrFun ew (iF i)
-    change w0 i.val=errC (iF i) at eq
-    change P.x i.val*w i.val=ξ*w i.val-s⁻¹*w0 i.val
-    rw [eq,errRead]
-    field_simp [s0]
-    ring
-  obtain ⟨j,j0⟩ : ∃ j, l₀ j≠0 := by
-    by_contra! all
-    have zero : l₀=0 := funext all
-    exact s0 (by change l₀ ⬝ᵥ z=0; rw [zero,zero_dotProduct])
-  let LF := (Module.finBasis K ((A → K) ⧸ prefixErrors P.W F)).equivFun
-  let DF := (LF.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W F)).toMatrix'
-  let TF := (LF.toLinearMap.comp (prefixClock P.x P.W F)).toMatrix'
-  have step := physicalPrefix_rational_matrix_transfer_restrict P.primitiveMatrix tri P.x P.W fc LF L
-    U G penCol tr
-  have penF : ∀ j, (fun i => UF i j)∈rationalPencilKernel TF DF 0 :=
-    (rationalPencil_columns_iff_matrix TF DF 0 UF).mpr (by simpa only [map_zero,add_zero] using step.1)
-  let v := fun i => UF i j
-  have mem := rationalPencil_regular_constant_kernel TF DF v (fun i => regF i j) (penF j)
-  have memPrim : (infinityResidue ∘ v)∈(prefixPrimitive P.primitiveMatrix P.W F).ker := by
-    apply LinearMap.mem_ker.mpr
-    apply LF.injective
-    rw [map_zero]
-    exact (LinearMap.toMatrix'_mulVec (LF.toLinearMap.comp (prefixPrimitive P.primitiveMatrix P.W F)) _).symm.trans
-      (LinearMap.mem_ker.mp mem)
-  have scale : (infinityResidue ∘ v)=l₀ j • wF := by
-    funext i
-    change infinityResidue (UF i j)=l₀ j*w i.val
-    have eq := congrFun (const i) j
-    change infinityResidue (UF i j)=w i.val*l₀ j at eq
-    exact eq.trans (mul_comm _ _)
-  rw [scale] at memPrim
-  have ker := Submodule.smul_mem (prefixPrimitive P.primitiveMatrix P.W F).ker (l₀ j)⁻¹ memPrim
-  rw [smul_smul,inv_mul_cancel₀ j0,one_smul] at ker
-  exact ⟨F,Fh,rankF,first,w,hw,p,hp,line,⟨ξ,z,eig,s0⟩,lift,ker⟩
+  obtain ⟨residue,clockLift,primitive⟩ :=
+    physicalPrefix_visible_line_clock_residue Fh hc P.primitiveMatrix tri P.x P.W L U G
+      w hw p (rankF.trans rankC.symm) penCol tr regHead regG line witness
+  exact ⟨F,Fh,rankF,first,w,hw,p,hp,line,residue,clockLift,primitive⟩
 
 theorem ResidualBand.first_deficient_first_full_visible_line
     {κ β : Type*} [Fintype κ] [DecidableEq κ] [Fintype β] [DecidableEq β] [Nonempty β]

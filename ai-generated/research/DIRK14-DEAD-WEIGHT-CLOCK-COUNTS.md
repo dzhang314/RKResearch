@@ -8913,3 +8913,394 @@ impossible with three extra sites, whether
 the raw multiplicities are three pairs or one
 triple and one pair. The result does not cover
 four extra sites or one active block.
+
+### 16.10. The final one-active case
+
+**Exact scope.** Use the actual seven-node proper receiver bank of
+DIRK14-DEAD-WEIGHT-CLOCK-COUNTS §§16.5–16.9 at 260740a08: real
+width twenty, ordinary order fourteen, twelve dead output weights,
+fully shared \(m=e=5\), and live literal forward origin. The only
+remaining first proper live indices are 10 and 11, and both
+directional cubic pools are zero. Use the orientation with three
+physical extras (forward at 10, reflected at 11). We exclude exactly
+one active numerical cubic label in that orientation. An active label
+means some individual actual cubic read is nonzero, not a nonzero pool.
+
+Write \(r\) for the current unshared proper clock and \(S\) for the
+five other proper Lobatto labels. The literal zero read and the current
+read of genuine pures through grade seven vanish. The true normalized
+receiver row \(\beta\) integrates scalar inputs through degree six
+and annihilates pure inputs through grade six; \(f_6=5\).
+Use the actual primitive \(N\), clock \(Y\), seed \(g\),
+\(Jp(x)=\int_0^x p(t)\,dt\), and
+\(\Delta p=Np(Y)g-(Jp)(Y)g\).
+True pures advance by \(N,Y\), one grade each; \(\Delta p\)
+has grade at most \(1+\deg p\). The true row
+\(\mathfrak w=\beta N-\beta(rI-Y)\) annihilates pures of
+grade at most five. Its scalar seeded pools on
+\(T=\{0,r\}\cup S\) are \(\kappa/H'(x)\), where
+\(P=\prod_{x\in S}(X-x)\), \(H=X(X-r)P\), and
+\(\kappa=\omega_r^2H'(r)\). The actual \(\beta\) seeded pools
+are the degree-six cardinal integrals \(\omega_x\).
+All proper scalar weights and necessary short proper
+cardinal integrals are nonzero by §§13 and 16.
+
+The first proper physical row \(u\) is seeded and has
+\(d_u/g_u=u^3/6\ne0\), for \(d=\Delta(X^2)\). In the
+reflected direction this is physical 19, and the next
+row is physical 18 at distinct proper \(v\), seeded by
+§16.5. Forward these first two proper rows are physical
+2 and 3 and are also distinct: if the second had clock
+\(u\), the exact second scalar moment on \(0,u,u\)
+would give the same normalized cubic at both. The
+causal subtraction of the first \(u\) from its copy
+would then leave zero seed at the copy, and the first
+two exact primitive equations would kill its taps
+from the two earlier seeded labels \(0,u\). A diagonal
+cannot create a seed, contradicting full \(E_{11}^+\).
+All later shears preserve the nonzero seeds of the
+first occurrences at \(u,v\); normalize these seeds and
+the literal origin's seed to one as needed.
+
+Causally clear \(d\) on all later copies of \(u\).
+Its single remaining axis has zero raw \(\beta\)
+and \(\mathfrak w\) taps by the zero pool and the
+true \(\mathfrak w d=0\). On the other proper sites
+concentrate \(\beta\) at the latest nonzero raw tap
+of each fibre by a causal same-clock basis change.
+The five resulting measurement seeds are nonzero by
+\(\omega_x\ne0\); normalize them to one. Two extra
+non-dirty sites, called spares, have zero raw \(\beta\)
+taps but arbitrary seeds. These operations conjugate
+\(N\), carry \(g\), and contragrediently carry
+\(\beta,\mathfrak w\); they commute with \(Y\). All
+arguments below concern actual prefix restrictions
+of genuine words; no reflected rooted products or
+ordinary-order assertion after a shear is used.
+
+**Common geometry caps and aligned case.**
+
+Let geometry mean the five proper measurement coordinates.
+For \(f\in F_4,F_5,F_6\), the tests against
+\(\beta,\beta Y,\ldots\) through grade six give geometric
+profiles in \(G\) times polynomials of degree at most
+\(1,2,3\), respectively, where \(G(x)=1/(\omega_xP'(x))\).
+If the fifth geometry had rank three, it would fill
+\(G\mathcal P_2\), and clock advancement would give
+four independent sixth geometric directions. The
+sixth prefix kernel on geometry would be precisely
+the \(d\)-axis. Choose true fifth lifts of \(G,XG,X^2G\).
+The clock shift of the first minus the second has
+only a \(d\)-axis read in its sixth prefix. Thus the
+first lift and its first clock shift both have
+grade-five prefix lifts. Repeat to show the same
+for its second clock shift. This pays
+\(\mathfrak w L(Y)f=0\) for the lift \(f\) of \(G\),
+with \(L\) the quadratic vanishing at both spare
+clocks (add another proper label if equal). The
+mask removes both raw spares; the remaining sum is
+\[
+ \kappa\sum_{x\notin Z(L),\,x\in S}
+       \frac{L(x)}{\omega_x H'(x)P'(x)} ,
+\]
+nonzero by the actual proper quadratic mask of §16.1
+(the same sum as for its formal cubic pools). The
+tested profile really has a fifth lift; an arbitrary
+second shift of a fifth would not be paid. Thus
+fifth geometry has rank at most two. Fourth
+geometry has rank at most one, since a full
+\(G\mathcal P_1\) advances to three fifth directions.
+
+If both spare \(\mathfrak w\) taps are zero, the full
+aligned fourth Gram in §16 gives zero fourth geometry.
+Take the first two distinct proper seeded non-dirty
+labels \(x,y\) and the first such physical site at each.
+The degree-three hull \(p=X(X-x)(X-y)\) has no marked
+input through the second site except at the single
+dirty axis, where its input can be matched by \(d\).
+Consequently \(Jp\) there is a true fourth profile
+(after normalizing the seeded reads), nonzero at
+both labels by the length-two guard. Both sites must
+be the spares, seeded and at distinct clocks. Any
+proper measurement before the second spare would
+be at one of the same two labels and see the same
+nonzero fourth. Thus both spares precede all proper
+measurements.
+
+If their fourth trace has rank two, both coordinate
+axes have true fourth prefix lifts, subtracting
+\(d\) if needed. The degree-four hull of zero and
+the first three proper measurements fits all
+marked inputs on the three axes, and its integral
+is true fifth at the measurements. This contradicts
+the existing 60/154 fifth-shape test of §16.2.
+Otherwise the nonzero fourth spare mode reads
+nonzero at both distinct clocks. That mode and
+its clock shift lift both spare axes at grade five.
+Along with \(d\) they leave fifth geometry at
+most one direction. If nonzero, its read
+\(\psi\) and \(X\psi\) fill the sixth geometry:
+independence follows from the two paid \(\beta\)
+moments and nonzero weights. The degree-five hull
+of zero and first four proper measurements fits
+the same three axes, now at grade five. Its true
+sixth integral contradicts the 30/701/547 rank-one
+Cramer check of §16.7. If fifth geometry is zero,
+at its first proper row the possible scalar
+seeded labels are zero, \(u\), two spare clocks,
+and the current clock. All five must be seeded
+and distinct, else a short scalar hull contradicts
+fifth cleanness. The degree-four scalar cardinal
+at \(u\) is nonzero by the length-three guard;
+there is only the dirty head at \(u\), so its
+tap contradicts the true \(Nd=0\) there.
+
+If at least one spare \(\mathfrak w\) tap is nonzero,
+fourth geometry is nonzero. Otherwise the very same
+first-two hull puts its two nonzero nondirty reads
+on the two distinct spares. Applying the true
+\(\mathfrak w,\mathfrak w Y\) fourth tests to that
+one hull separates and kills both raw spare taps.
+Hence in every unaligned case fourth geometry is
+a line, nonzero at at least four of the five labels,
+as its \(G\) numerator is affine. Its shifts give
+fifth geometry of rank two and sixth geometry of
+rank at least three.
+
+**The typed fifth residual covers the small kernels.**
+
+Two nonzero raw spare \(\mathfrak w\) taps at the same
+clock may first be concentrated at their later
+coordinate (shear just the two spares, both already
+raw \(\beta\)-zero and cubic-zero). If there are two
+nonzero raw spare taps at distinct clocks, a
+geometry-zero fourth is only \(d\), by
+\(\mathfrak w,\mathfrak w Y\). A geometry-zero
+fifth beyond \(d\) would have two nonzero spare
+coordinates by \(\mathfrak w f=0\), so its clock
+advance and \(d\) give three independent
+geometry-zero sixth directions. The three geometric
+directions make six, impossible. Thus the actual
+fourth/fifth prefixes are
+\[
+        \langle d,Z\rangle,\qquad
+        \langle d,Z,YZ\rangle,\qquad Z=N e_u
+\]
+where \(e_u\) means the actual cubic prefix divided
+by \(d_u\), not an assumed pure coordinate outside it.
+Indeed \(Z\) is a true fourth prefix and at \(v\)
+its tap is nonzero by the degree-two cardinal,
+so it is not in the \(d\)-axis.
+
+If there is exactly one nonzero spare tap
+\(\mathfrak w_s\) at clock \(\tau\), call the other
+spare \(j\) (it may have the same clock).
+A geometry-zero fourth, or fifth, can only have
+reads on the dirty head and \(j\). If \(e_j\) has
+a genuine fourth prefix lift, use the independent
+\(t\)-pair part of §16.9 with the two actual
+marked axes \(e_u,e_j\) and \(t=\tau\).
+That proof requires two genuine coordinate
+lifts of grade at most four, raw \(\beta,\mathfrak w\)
+zero and clock-invariant on the prefix. It uses
+these axes only in matching the two inputs of
+the hulls and in the two-axis sixth dimension
+budget; it does not require them to be distinct
+cubic clocks. The remaining six proper coordinates
+have one double, \(\tau\), with independent
+raw \(\beta,\mathfrak w\) there because
+\(\beta_s=0,\ \mathfrak w_s\ne0,\ \beta_{\rm geom}\ne0\).
+So the same 720/[134,30]/197 test excludes a
+true fourth \(e_j\), even at a triple before the
+axes are removed. If \(e_j\) has no fifth lift
+either, the same small fourth/fifth prefixes above
+follow, using the two independent fifth geometry
+reads \(Z,YZ\).
+
+Here is the precise transfer of those small
+prefixes to §15.25's one-axis typed residual.
+On nonaxis sites write
+\(D_4=\alpha Z,\ D_5=L(Y)Z,\ NZ=T_1(Y)Z\)
+with \(L,T_1\) affine, using the actual grades.
+The first two seeded proper rows \(u,v\) give
+\(Z_u=u/2,\ Z_v=-v^3/[6u(u-v)]\), and
+\(\alpha=u(u-v)(2u-v)/2\ne0\) as in §15.15.
+The value at the head is needed only for \(NZ\).
+Take \(v,w,x\) to be the first three distinct
+proper seeded nonaxis labels, including their
+first actual sites. Before the first \(x\), an
+unseeded row with at most three earlier seeded
+labels has zero scalar pools by the degree-two
+primitive, so \(D_4=\alpha Z=0\) there. With
+four earlier seeded labels they must be
+\(0,u,v,w\), with the head the unique seed at
+\(u\). The marked \(X(X-v)(X-w)\) input gives
+also \(D_4=u(u-v)(u-w)Z\); the two coefficients
+differ since \(w\ne v/2\). Thus the same zero-input
+claim holds. These rows supply neither scalar
+marks nor \(Z\) reads to the typed system.
+
+For a seeded repeat of \(v\) or \(w\), pool
+just the nonaxis columns on \(0,v,w\), keeping
+the actual dirty tap separate even if \(w=u\).
+The same unit cubic typed matrix in §15.15
+gives identical \(Z\) at the repeat and its
+first such physical site (pad missing pools
+by zero). Normalize every surviving nonzero seed to one before this
+comparison, including seeded spares. At the first \(x\) the five scalar
+types \(0,u,v,w,x\) therefore supply exactly the
+actual \(NZ\) check in §15.25, including its
+current diagonal times \(Z_x\). It has no real
+solution by the old 1260 roles at 100279 (residual
+product 27711). All proper roles, including
+\(w=u\) or \(x=u\), were already covered.
+This transfer assumes no earlier nonaxis
+seed was at a new label omitted from these
+three by chronology.
+
+**A single measured spare and a genuine fifth hidden axis.**
+
+It remains that \(\mathfrak w_s\ne0\) is the sole
+spare tap, at \(\tau\), and \(e_j\) genuinely lifts
+at grade five but not four. Fourth geometry is a
+line. Its actual generator \(z\) can be chosen
+with geometry
+\(V_\tau(x)=x(x-r)G_\tau(x)\) on \(B=S\setminus\{\tau\}\),
+where \(G_\tau\) is the cross-moment quadratic
+of §16.3 for \(t(t-r)(t-\tau)\,dt\).
+Indeed, the paid \(\mathfrak w(Y-\tau)z=0\) and
+\(\beta(Y-\tau)z=\beta Y(Y-\tau)z=0\) give exactly
+that shape after removing the single fibre,
+without any division by a raw tap there. It is
+nonzero on all four \(B\) labels by the same
+guard. On the \(\tau\)-pair (geometry \(\ell\),
+spare \(s\) of seed \(\gamma\)), the typed contrast
+\(\delta=z_s-\gamma z_\ell\) is nonzero: if zero,
+this particular fourth profile has aligned pools
+on all five labels, so the full fourth Gram
+would kill its nonzero geometry. These are the
+reads of the genuine fourth before adjustments.
+
+Subtract the two axes from \(z\) to zero its
+reads there. Its passive reads do not change.
+After this adjustment \(z,Yz,Y^2z\) still have
+true prefix lifts of grades at most five, five
+and six, respectively: for the adjustment even
+\(Y^2 e_j\) on the prefix is a scalar multiple
+of the same true fifth lift. The three are
+independent on geometry. Along with the two
+axes they fill the entire sixth prefix, whose
+passive part is \(\{q(Y)z:\deg q\le2\}\).
+Let \(U\) be the strict pre-receiver physical rows with the two
+axes removed (do not fold the tableau),
+\(B_*=N[U,U]\), \(G(p)=p(Y_U)g_U\). On \(U\)
+we have
+\[
+ B_*G(p)=G(Jp)+q_p(Y_U)z\quad(\deg p\le5),
+ \qquad B_*z=q_z(Y_U)z,
+ \qquad \deg q_p,\deg q_z\le2 .
+\]
+For the first statement compensate the two axis
+inputs by their genuine grade-five prefix lifts
+before applying \(N\); then subtract the true
+\(\Delta p\) profile. The actual difference from
+\(G(Jp)\) is therefore sixth. For the second use
+the genuine adjusted fifth \(z\), whose two axis
+inputs are already zero. Lower triangularity alone
+justifies using only the strict prefix here.
+
+There is a sixth-clean seeded site of clock
+\(\tau\) no later than the later mate. If the
+earlier mate has zero \(z\)-read, it is already
+clean and necessarily seeded by \(\delta\ne0\).
+Otherwise subtract its appropriate multiple
+from the later mate; the latter is sixth-clean
+and its new seed is nonzero by the same contrast.
+At the clean site the taps from the two axes
+are zero: their actual primitive profiles have
+grades four and six, paid at that site. Its
+exact scalar degree-five primitive therefore
+requires all four other proper measurements
+to be earlier. Otherwise the hull of the
+available labels (zero, current \(\tau\),
+and at most three other proper clocks) has
+degree at most five and has nonzero integral
+at \(\tau\) by §13. This contradicts the clean
+read. Hence the later mate is the last passive
+site, also in the original coordinates before
+this temporary cleaning. It cannot be the
+spare: if last passive, its own \(\beta_s=0\)
+and all later \(\beta\) taps except the current
+receiver are zero. The receiver contributes
+only \(\beta_rN_{rs}=\beta_r\beta_s=0\) to
+\(\mathfrak w_s\). Thus \(\ell\) is last
+passive, and \(s\) is earlier. Undo the
+temporary cleaning before the following test.
+
+Put \(T_0=\{0\}\cup S\) and let \(L_\tau\) be
+the degree-five cardinal on \(T_0\). If
+\(\gamma=0\), then \(e_\ell=G(L_\tau)\).
+The earlier \(s\)-row reads zero on this
+column, and has seed zero and \(z_s\ne0\).
+Thus \(q_{L_\tau}(\tau)=0\) and the actual
+diagonal of \(\ell\) is \(JL_\tau(\tau)\).
+The only \(\beta\)-nonzero sites at or after
+\(\ell\) are \(\ell,r\). The actual raw row
+formula and the seeded scalar pool now demand
+\[
+ \omega_\tau\big(JL_\tau(\tau)+\omega_r-r+\tau\big)
+     =\kappa/H'(\tau).
+\]
+Clearing \(H'(\tau)\) yields the first exact fail.
+
+If \(\gamma\ne0\), interpolate the adjusted
+geometric \(z\) by \(V\) on \(T_0\), zero at 0.
+Then
+\(\delta e_\ell=G(p)-\gamma z\) for
+\(p=\gamma V+\delta L_\tau\).
+Apply \(B_*\). All its earlier physical rows
+are zero in column \(\ell\). On those rows
+\(G(p)=\gamma z\), hence for the four earlier
+unit-seed geometry sites and the earlier
+nonzero-seed \(\tau\)-spare we obtain
+\(Jp(x)=q(x)p(x)\) for a common quadratic \(q\).
+Divide \(p\) by \(\gamma\). Its four values
+on \(B\) are \(V_\tau(x)\ne0\), and at 0 it
+is zero. Thus \(p=p_0+bL_\tau\) for one scalar
+\(b\), where \(p_0\) is zero at \(0,\tau\) and
+has the four fixed values. The cubic divided
+difference of \((Jp)/V_\tau\) on \(B\) must
+vanish. Its nonzero linear pivot fixes \(b\).
+The now fixed quadratic \(q\) (interpolate
+at the four \(B\)-labels, whose cubic term is
+zero) must also satisfy \(Jp(\tau)=bq(\tau)\).
+This fails in every role. Neither a raw pure
+read at \(\ell\) nor \(b\) is divided.
+
+The companion replay appends to the tracked
+split-1237 Lobatto runner. All thirty ordered
+proper \(r,\tau\) roles are tested, using the
+existing \(G_\tau\) scale of \(\texttt{stage9_trace}\).
+The products of the zero-seed residual, nonzero-seed
+residual, pivot, and \(V_\tau\) guard are respectively
+859, 565, 1166, 733. Clock differences,
+integration denominators (at most seven),
+\(H'(r),H'(\tau),\omega_r,\omega_\tau,\kappa\)
+are nonzero at the split place. The monic full
+ordered-root finite-free lift of §13 therefore
+proves the nonvanishing over the actual real tuples.
+In particular this computation has no role
+depending on spare chronology or on a seed ratio.
+
+These three cases exhaust one active numerical
+label among three extras. In this *fully shared,
+live-literal-origin* family, the orientation with
+three extras has at least one active label by its
+first seeded proper cubic, and at most three
+because a zero cubic pool with nonzero singleton
+scalar tap precludes an active singleton. The
+two- and three-active cases are §§16.9 and 16.7.
+Consequently, combined with the existing two-pool
+reduction to stages 10/11, this excludes the
+entire indicated live-literal-origin family, not
+other clock masks or unrestricted width twenty.

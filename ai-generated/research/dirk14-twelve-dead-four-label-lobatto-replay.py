@@ -395,3 +395,51 @@ for r,t,x,y,w in permutations(roots,5):
 assert (two_act_count,two_act_prod,two_act_guard)==(720,[134,30],197)
 print("two active/three extras: independent pair:",
       two_act_count,two_act_prod,two_act_guard)
+
+# Append to the tracked split-1237 proof runner
+# dirk14-twelve-dead-four-label-lobatto-replay.py at 260740a08.
+def one_active_spare_last_column():
+    count, zero_prod, seed_prod, pivot_prod, trace_prod = 0, 1, 1, 1, 1
+    assert p == 1237 and len(roots) == 6
+    for r, t in permutations(roots, 2):
+        S = [x for x in roots if x != r]
+        T0 = [0, *S]
+        B = [x for x in S if x != t]
+        T = [*T0, r]
+        hd_t = ev(hull(x for x in T if x != t), t)
+        hd_r = ev(hull(T0), r)
+        full = card(T)
+        omega_t, omega_r = (ev(J(full[x]), r) for x in (t, r))
+        kappa = omega_r**2 * hd_r % p
+        assert hd_t and hd_r and omega_t and omega_r and kappa
+        cards, V = card(T0), stage9_trace(r, t)
+        Lt = cards[t]
+        JL = J(Lt)
+        zero = (omega_t * (ev(JL, t) + omega_r - r + t) * hd_t - kappa) % p
+        assert zero, ("zero seed", r, t)
+        zero_prod = zero_prod * zero % p
+
+        vx = {x: V(x) for x in B}
+        assert all(vx.values()), (r, t, vx)
+        trace_prod = trace_prod * prod(vx.values()) % p
+        p0 = [sum(vx[x] * cards[x][j] for x in B) % p for j in range(6)]
+        JP0 = J(p0)
+        top = {x: inv(vx[x] * ev(hull(y for y in B if y != x), x)) for x in B}
+        a = sum(top[x] * ev(JP0, x) for x in B) % p
+        b = sum(top[x] * ev(JL, x) for x in B) % p
+        assert b, ("slope pivot", r, t)
+        s = -a * inv(b) % p
+        LB = card(B)
+        qt = sum(ev(LB[x], t) * (ev(JP0, x) + s * ev(JL, x)) * inv(vx[x])
+                 for x in B) % p
+        seed = (ev(JP0, t) + s * ev(JL, t) - s * qt) % p
+        assert seed, ("nonzero seed", r, t)
+        seed_prod = seed_prod * seed % p
+        pivot_prod = pivot_prod * b % p
+        count += 1
+    receipt = (count, zero_prod, seed_prod, pivot_prod, trace_prod)
+    assert receipt == (30, 859, 565, 1166, 733)
+    print("one active/three extras: last-column residuals/guards:", *receipt)
+
+
+one_active_spare_last_column()

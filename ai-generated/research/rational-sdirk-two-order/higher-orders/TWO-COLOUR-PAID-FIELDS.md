@@ -181,3 +181,58 @@ The first remainder sums to \(O(p\log p)\). Split at \(n=p/3\); on the latter in
 Taking both \(\sqrt2\) factors yields \(\sqrt{2/3}\,p^{3/2}\). The fixed prefix and \(O(p)\) final lifts, and \(\sum n=p^2/8+O(p)\), give the stated bound.
 
 The [integer sanity replay](replay-two-colour-unimodal-count.py) checks 124,329 integer schedule indices; it neither tests tableaux nor replaces the existing proof of the paid solves.
+
+## Transfer to further coefficient rings
+
+The same written bound and exact diagonal-one order apply to a
+nonzero commutative ring \(R\) with \(p!\) invertible in any of these
+cases:
+
+- \(R\) has positive characteristic.
+- \(R\) has characteristic zero and only finitely many rational
+  primes are nonunits in \(R\).
+- \(R/J(R)\) is absolutely flat, where \(J(R)\) is the Jacobson
+  radical. This includes zero-dimensional rings and arbitrary
+  products of local rings.
+
+**The fixed choices and unit tests.** For a given \(p\) the schedule,
+the label reused at each copy, the sample and pivot rows, and the
+finishing lifts depend only on \(p\), not on the residue field.
+Choose the new clock variables and the free moments. The prescribed
+clock differences, mixed Gram determinants, and required cardinal
+weight numerators are a finite list of polynomial unit tests over
+\(\mathbb Z[1/p!]\); any already paid denominators can be cleared.
+All remaining coefficients come from the stated paid solves and
+folds, with no polynomial equality left to lift. Include the
+terminal polynomial \((p+1)\mu_p-1\), the cleared next-bush defect:
+it is \(-1\) when \(p+1\) vanishes in a residue field and is avoided
+by the free moment otherwise. The order-one and order-two seeds
+have respective unit defects \(1\) and \(1/2\). Thus a field-valued
+choice making the product \(G\) of these tests nonzero exists in
+every residue field, and a choice making \(G\) a unit gives the
+same exact-order proof over the ring.
+
+In positive characteristic \(m\), every prime divisor of \(m\) is
+greater than \(p\): an invertible prime \(q\mid m\) would annihilate
+the nonzero element \((m/q)1_R\). Construct over the finite
+semilocal prime subring \(\mathbb Z/m\) and base-change. In the
+second case construct over the semilocal localization of
+\(\mathbb Z\) inverting all primes that are units in \(R\).
+Both ring maps preserve the unit next-bush defect.
+
+For the third case put \(S=R/J(R)\). For each maximal ideal of
+\(S\) lift a suitable residue-field tuple to \(S\) and call its
+gate product \(f\). Absolute flatness gives \(f=f^2g\), so
+\(e=fg\) is idempotent and \(f\) is a unit on \(eS\). The resulting
+idempotents generate the unit ideal, since no maximal ideal
+contains them all. Choose finitely many, and replace them by the
+orthogonal \(d_j=e_j\prod_{i<j}(1-e_i)\), which sum to \(1\).
+Patch their tuples using these \(d_j\); polynomial evaluation
+agrees on each summand with its chosen tuple, so \(G\) is a unit
+in \(S\). Lift the patched coordinates arbitrarily to \(R\).
+The gate product then is a unit in \(R\) by the definition of
+\(J(R)\). No idempotent has to lift.
+
+This does not give the bound over \(\mathbb Z[1/p!]\) or prove
+it for arbitrary characteristic-zero rings. The sharp leading
+lower bound still descends to a residue field for unit diagonal.

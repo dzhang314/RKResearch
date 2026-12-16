@@ -2354,6 +2354,8 @@ and tail obstruction apply at \(e=m=5\) with a dead literal
 origin. In that case the first live row is by stage eight,
 and by stage seven when the five reflected cubic pools
 vanish at the second live row (\(R=0\)).
+If \(R\ne0\), at least four dead rows follow the second live
+row; in particular \(i_a=8\) forces \(i_b=10\).
 No whole-mask or unrestricted stage-count exclusion follows.
 
 ### 15.1. The actual pooled matrix
@@ -6421,3 +6423,143 @@ older sole- and two-late exclusions (the local tests in
 §§15.6–9 are kept for their other uses). The four-late
 and the remaining cyclic distinct-three cases are not
 excluded here.
+
+### 15.28. The distinct-three-late nonzero-pool tail is impossible
+
+**Claim.** In the real width-twenty ordinary order-fourteen tableau
+with twelve dead output weights, pinned \(m=e=5\), dead literal
+origin and \(R\ne0\), there cannot be exactly three dead rows after
+the second live row \(i_b\). Combined with the weighted mask, at least
+four dead rows follow \(i_b\). In particular, in the still-open
+\(i_a=8,\ R\ne0\) case, \(i_b=10\), row 9 is the unique
+intermediate, and four are later. This neither excludes that
+four-late chart nor changes the unrestricted stage-count floor.
+
+Use §15.27: the three later dead clocks would be distinct;
+every actual dead \(d^-\) read there is nonzero, and
+\(F_5^-=K_5=\operatorname{span}(d,Yd,Y^2d)\), \(F_4^-=K_4\).
+Six live rows follow \(i_b\); with exactly three later dead its
+index is 11. The prefix in reverse is the actual crop
+\(20,\ldots,11\). A shared label is called *matched* below if it
+has a later dead copy in that crop (not if an intermediate row
+happens to use it). A genuine live seed at any such clock remains
+nonzero until any explicit causal shear.
+
+**No early copy.** Let \(U=\{u,v,w\}\) be the first three
+nonzero live reflected clocks, and \(P_U\) their monic hull.
+The grade-five pure \(\Delta^-(XP_U)=L(Y)d\) has \(\deg L\le2\).
+At each of the three seeded live rows, its scalar input is zero
+through that row and the primitive discrepancy is
+\(-J(XP_U)(t)\) after seed normalization, nonzero by the pinned
+length-three check. Thus its \(d_t\) and \(L(t)\) are nonzero.
+Any later dead copy *before the fourth live in reverse* has
+zero seed and zero earlier marked scalar inputs for this hull;
+its actual \(d\ne0\), so its clock is a root of \(L\), outside
+\(U\).
+
+If two such early copies occur, they occupy the two clocks
+\(\eta,\theta\) outside \(U\). The third late copy is matched to
+a label in \(U\), leaving two labels in \(U\) unpaired.
+At the two unpaired sites their cubic is the clean output
+cofactor. Canceling \((t-\eta)(t-\theta)\) between the quadratic
+\(L\) and the shared hull derivative forces the same value
+of \(\omega_t P_U'(t)J(XP_U)(t)\) at those two labels.
+This is the old §15.8 scalar comparator. Its 360 unit-containing
+pair roles gave 11196; the remaining 540 arbitrary pairs,
+neither label the reflected unit, give 4950. Thus no two-early
+case survives; three are already impossible by distinctness.
+
+If exactly one early copy occurs, its \(\eta\notin U\) is
+original row 17 (before third live) or 16 (after third).
+Use the **actual** §15.10 one-early typed residual for either
+position, not the §15.8 one-match specialization. Its only
+ingredients are the local scalar row inputs, \(d_u=u^3/6\),
+\(L(\eta)=0\), actual \(d_\eta\ne0\), and the cyclic affine
+\(E/d,Ad/d\) and quadratic \(A Yd/d\) models. Concretely the
+first three live discrepancy readouts fix the corresponding
+values of \(L\); its vanishing at \(\eta\) sets the same
+\(d_w=-J(XP_U)(w)/L(w)\) univariate reduction. Before third
+live the seed-zero actual row has \(E_\eta/d_\eta=u+v\)
+and its typed difference removes its own diagonal; the extra
+physical input in the true \(w\)-row is recovered from \(Ad\).
+After third live the \(w\)-row is dense and the typed early
+row uses the degree-three scalar basis on \(0,u,v,w\).
+This is exactly the same Laurent/Sylvester proof; no input
+from a later copy nor a paired forward \(B_f\) identity occurs.
+The old 2880 proper-\(\eta\) products are
+81979, 77485, 71832. The additional unit-\(\eta\) roles
+give 720 each and products 60186, 19670, 52385.
+Hence there are no early copies at all. The grade-six
+fourth-live fit in §15.8 is not used.
+
+**Four initial live rows.** These are now the actual reverse
+indices 19–16, at \(u,v,w,x\), with original 20 as origin.
+The fourth cubic \(d_x\ne0\): otherwise cyclicity makes this
+a genuinely fifth-clean row, so its degree-four cardinal
+weights and zero \(Ad,AYd\) determine the two earlier cubics
+as in the 840-role contradiction of §15.10 (90187).
+Let \(y\) be the fifth nonzero live label.
+
+If \(y\) is matched, exactly two labels of \(u,v,w,x\) are
+matched. The two row-\(x\) obstructions of §15.9 apply before
+any actual copy, even if its \(y\)-copy lies before the live
+\(y\). If one match lies among \(u,v,w\) and the other is
+\(x\), the two unpaired initial cofactor reads, true initial
+rows, and arbitrary current cubic \(D=d_x\) give exactly the
+affine \(R_1\) and quadratic \(R_0\); the old 10800 roles each
+already include a possible unit match, with products
+29337 and 62216. If both matches lie among \(u,v,w\),
+\(x\) and the remaining initial label \(\rho\) are unpaired.
+The clean relation \(d_x=(\lambda_\rho/\lambda_x)d_\rho\),
+\(\lambda_\xi=\omega_\xi P_{\mathcal S}'(\xi)\), gives the same
+mixed-quintic coefficient map of §15.9. In addition to its
+accepted proper-match roles, the unit-matched extension
+gives \([1440,1440,1440]\) and products
+\([62976,62976,76969]\), by the three possible positions of
+\(\rho\). These old first-four tests never use the identity
+of the fifth live or the chronology after \(x\).
+Thus \(y\) cannot be matched.
+
+**Five initial live rows.** Now all three matched labels
+are among \(u,v,w,x\). If the first late copy occurs before
+\(y\), its live mate is earlier in reverse and both actual
+cubics are nonzero. Subtracting the earlier same-clock
+cubic ratio clears every actual fifth pure at the copy,
+because \(F_5^-=K_5\). The actual causal shear conjugates
+the primitive and carries the seed; the copy becomes
+seeded and its pure \(Ad,AYd\) reads vanish. This is exactly
+the degree-four scalar cardinal and two-cubic-tap test (22)
+in §15.11. Its old proper roles and the already accepted
+unit-copy roles of §15.23 cover all four placements.
+No forward \(AQ\ne0\) assumption is needed for the shear.
+
+Hence all five live rows precede all copies in reverse.
+There is exactly one unpaired label \(\rho\) among the
+first four, in addition to \(y\). The true six-input row at
+\(y\), the clean relation between \(d_y\) and \(d_\rho\), and
+the existing cyclic scalar/advance models are now precisely
+§15.12. The same Laurent clearing, \(t^3 F_2\) divisibility,
+monic degree-12 quotient and finite \(F_2=0\) check apply.
+The old proper-match roles persist. With the reflected unit
+among the three matched labels, the added 2160 roles in
+each of the four \(\rho\)-positions give the products
+\[
+ \begin{array}{c|rrrr}
+ \rho&\text{leading}&\text{norm}&\text{pivot}&\text{finite}\\
+ u&62188&20234&25154&96606\\
+ v&46741&50809&91309&96546\\
+ w&76607&7555&24946&17\\
+ x&11352&59507&71037&32732
+ \end{array}
+\]
+at 100279. All are units. These are new clock roles of the
+same equations, not a new model or a leading-degree
+assumption at an actual real root.
+
+The cutoffs, actual row reconstructions and scalar arguments
+here do not use the first-live physical index, a forward
+\(AQ\ne0\) premise, a paired forward \(B_f\) row, or any
+ordinary adjoint order. The added exact roles use the same
+split finite-free ordered-root lift and guarded divisions as
+the shared proof. This completes only the exactly-three-later
+nonzero-pool case; the four-late stage-eight case remains open.

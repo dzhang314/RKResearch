@@ -421,6 +421,10 @@ mixed_counts=[0]*3
 mixed_products=[1]*3
 sole_counts=[0]*3
 sole_products=[1]*3
+other_early_count,other_early_product=0,1
+sole_unit_counts,sole_unit_products=[0]*3,[1]*3
+mixed_unit_counts,mixed_unit_products=[0]*3,[1]*3
+five_unit_counts,five_unit_products=[0]*4,[[1]*4 for _ in range(4)]
 inactive_roles=set()
 inactive_product=1
 first_copy_roles=set()
@@ -455,8 +459,9 @@ def match_record(i,z,role):
 
 def sole_record(i,z,role):
     assert z,(i,role)
-    sole_counts[i]+=1
-    sole_products[i]=sole_products[i]*z%p
+    rc,rp=(sole_unit_counts,sole_unit_products) if role[-1]==1 else (sole_counts,sole_products)
+    rc[i]+=1
+    rp[i]=rp[i]*z%p
 
 def first_copy_record(i,z,role):
     assert z,(i,role)
@@ -510,12 +515,17 @@ for h,R in permutations(proper,2):
             assert z,(h,R,seed_clocks,marked)
             early_count+=1
             early_product=early_product*z%p
-    for l,m in combinations([t for t in shared if t!=1],2):
-        U=(1,l,m)
+    for U in combinations(shared,3):
         JP=J(hull([0]+list(U)))
         G={t:omega[t]*at(hull([z for z in U if z!=t]),t)*at(JP,t)%p for t in U}
-        for t in (l,m):
-            cyclic_record(0,(G[1]-G[t])%p,(h,R,l,m,t))
+        for x,y in combinations(U,2):
+            value=(G[x]-G[y])%p
+            assert value,(h,R,U,x,y)
+            if x==1:  # shared lists the reflected unit first
+                cyclic_record(0,value,(h,R,U,x,y))
+            else:
+                other_early_count+=1
+                other_early_product=other_early_product*value%p
     for u,v,w in permutations(shared,3):
         uv=[0,u,v]
         uvw=[0,u,v,w]
@@ -590,7 +600,7 @@ for h,R in permutations(proper,2):
             residual-=dot(taps,[(t-eta)*d[t] for t in nodes])
             return fw*I(d[w]),residual
 
-        for eta in [t for t in following if t!=1]:
+        for eta in following:
             key=(h,R,u,v,w,eta)
             L0,L1,_=card([u,v,eta])
             du=pow(u,3,p)*I(6)%p
@@ -667,8 +677,8 @@ for h,R in permutations(proper,2):
                 assert clean_pivot,clean_role
                 clean_fifth_product=clean_fifth_product*clean_pivot%p
             for k,rho in enumerate((u,v,w,x)):
-                if any(t==1 for t in (u,v,w,x) if t!=rho):
-                    continue
+                matched_unit=any(t==1 for t in (u,v,w,x) if t!=rho)
+                fc,fp=(five_unit_counts,five_unit_products) if matched_unit else (five_counts,five_products)
                 ratio=omega[rho]*Hprime[rho]*I(omega[y]*Hprime[y])%p
                 dy=smul(D0,ratio) if rho==x else [ratio*live_d[rho]]
                 B=[add([Laurent(at(J(f),y))],smul(dy,f[2]+f[3]*dyE+f[4]*dy5))
@@ -692,9 +702,9 @@ for h,R in permutations(proper,2):
                 _,Vr=pdiv(V,Nu)
                 value=resmod(Nu,Vr)
                 assert value,(h,R,u,v,w,x,y,rho)
-                five_counts[k]+=1
+                fc[k]+=1
                 for j,val in enumerate((N[-1],value,pivot,finite)):
-                    five_products[k][j]=five_products[k][j]*val%p
+                    fp[k][j]=fp[k][j]*val%p
 
         for x in following:
             seeded=uvw+[x]
@@ -844,18 +854,19 @@ for h,R in permutations(proper,2):
                 # With both matches among u,v,w, reinterpret mu as
                 # the sole unpaired initial label rho. The current x
                 # is unpaired too; here t,z are the cubic reads v,w.
-                if all(t!=1 for t in (u,v,w) if t!=mu):
-                    rho=mu
-                    bd={0:Laurent(),u:Laurent(pow(u,3,p)*I(6)),v:tv,w:zw}
-                    chi=omega[rho]*Hprime[rho]*I(omega[x]*Hprime[x])%p
-                    bd[x]=chi*bd[rho]
-                    br,bt,fw=actual_prefix(bd)
-                    R0,R1=fourth_residuals(bd,x,bd[x],fourth_model(bd,br,bt,x))
-                    shift=tv*zw*I(bd[x])
-                    z=mixed_determinant((tv*fw,shift*R0,shift*R1))
-                    assert z,role+(x,)
-                    mixed_counts[matched]+=1
-                    mixed_products[matched]=mixed_products[matched]*z%p
+                rho=mu
+                bd={0:Laurent(),u:Laurent(pow(u,3,p)*I(6)),v:tv,w:zw}
+                chi=omega[rho]*Hprime[rho]*I(omega[x]*Hprime[x])%p
+                bd[x]=chi*bd[rho]
+                br,bt,fw=actual_prefix(bd)
+                R0,R1=fourth_residuals(bd,x,bd[x],fourth_model(bd,br,bt,x))
+                shift=tv*zw*I(bd[x])
+                z=mixed_determinant((tv*fw,shift*R0,shift*R1))
+                assert z,role+(x,)
+                matched_unit=any(t==1 for t in (u,v,w) if t!=rho)
+                mc,mp=(mixed_unit_counts,mixed_unit_products) if matched_unit else (mixed_counts,mixed_products)
+                mc[matched]+=1
+                mp[matched]=mp[matched]*z%p
 
                 # For copies at 14 or 15, physical row 16 is instead
                 # the unique live x. Solve its fifth actual input.
@@ -930,6 +941,16 @@ assert five_products==[[32299,58818,85586,54690],[41731,94371,87843,86906],
                        [78682,35692,31477,40260],[91677,9717,64133,65546]]
 print("five-live resultant counts:",five_counts)
 print("leading, quotient norm, finite root pivot and residual:",five_products)
+assert (other_early_count,other_early_product)==(540,4950)
+assert sole_unit_counts==[720]*3 and sole_unit_products==[60186,19670,52385]
+assert mixed_unit_counts==[1440]*3 and mixed_unit_products==[62976,62976,76969]
+assert five_unit_counts==[2160]*4
+assert five_unit_products==[[62188,20234,25154,96606],[46741,50809,91309,96546],
+                            [76607,7555,24946,17],[11352,59507,71037,32732]]
+print("nonzero three late: two early, missing comparisons:",other_early_count,other_early_product)
+print("nonzero three late: one early unit:",sole_unit_counts,sole_unit_products)
+print("nonzero three late: matched unit at row x:",mixed_unit_counts,mixed_unit_products)
+print("nonzero three late: matched unit at row y:",five_unit_counts,five_unit_products)
 
 # R=0, distinct cubic axes: a third axis after both geometries
 # would force two independent geometric F5 reads.

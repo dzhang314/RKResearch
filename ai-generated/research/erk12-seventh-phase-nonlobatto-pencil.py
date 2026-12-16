@@ -84,6 +84,128 @@ critical()
 repeated()
 
 
+# An actual half-clock anywhere in the living-origin paired pencil.
+def paired_half_first():
+    import sympy as s
+
+    a, b, x = s.symbols("a b x")
+    c = a / 2
+    D = 132*x**5 - 330*x**4 + 300*x**3 - 120*x**2 + 20*x - 1
+    L = 924*x**6 - 2772*x**5 + 3150*x**4 - 1680*x**3 + 420*x**2 - 42*x + 1
+    T = x*D
+    F = -24*x**5 + (30*b+45*a)*x**4 - (60*a*b+20*a*a)*x**3 + 30*a*a*b*x*x
+    H = s.integrate(F, x)
+    assert s.expand(s.diff(F,x)+120*x*(x-a)*(x-b)*(x-c)) == 0
+
+    def at(f, y):
+        return f.subs(x, y)
+
+    def prim(f, *gens):
+        out = s.Poly(f, *gens, domain=s.QQ).clear_denoms(convert=True)[1].primitive()[1]
+        return -out if out.LC() < 0 else out
+
+    def divide(f, q, *gens):
+        return s.Poly(f, *gens, domain=s.QQ).exquo(s.Poly(q, *gens, domain=s.QQ)).as_expr()
+
+    pencil = (a-c)*at(D,a)*at(D,c)*L - (
+         at(L,c)*at(D,a)*(a-x) + at(L,a)*at(D,c)*(x-c)
+    )*D
+    K4 = prim(divide(pencil, a*(x-a)*(x-c), a, x), a, x).as_expr()
+    K4b = at(K4, b)
+    U, rem = s.div(s.Poly(K4,x), s.Poly(x-b,x))
+    assert s.expand(rem.as_expr()-K4b) == 0
+    k, l, m, n = U.all_coeffs()
+
+    models = [F, x*F, T, H]
+    M = s.Matrix([[s.expand(at(model,y)) for model in models] for y in (a,b,c)])
+    aux = a**5*b*(a-2*b)*(a-b)
+    cof = [divide((-1)**j*M[:,[i for i in range(4) if i!=j]].det(),aux,a,b)
+           for j in range(4)]
+    R = divide(sum(q*f for q,f in zip(cof,models)), x*(x-a)*(x-b)*(x-c), a,b,x)
+    A, B, C = s.Poly(R,x).all_coeffs()
+    def quotient_test(A,B,C):
+        return (k*(B*B-A*C)-l*A*B+m*A*A, k*B*C-l*A*C+n*A*A)
+    def project(equations):
+        return tuple(prim(s.resultant(K4b,prim(q,a,b).as_expr(),b),a)
+                     for q in equations)
+    fresh = quotient_test(A,B,C)
+    repeat = (s.resultant(U.as_expr(),R,x), s.resultant(U.as_expr(),cof[0]+cof[1]*x,x))
+
+    G = prim(s.Poly(K4,x).LC(),a)
+    assert G.degree() == 8
+    for name, equations, expected, power in [
+        ("fresh", fresh,(184,192),3),
+        ("repeat",repeat,(316,260),4),
+    ]:
+        projected = project(equations)
+        assert tuple(q.degree() for q in projected) == expected
+        g = prim(s.gcd(*projected).as_expr(),a)
+        assert g == G**power
+        print(name, expected, "gcd lead power", power)
+
+
+    # If half is fourth, recover the nonzero minor at a,b,a/2.
+    r, X = s.symbols("r X")
+    S = 18*r**3-39*r*r+25*r-3
+    assert prim(divide(cof[2].subs(b,a*r),a**9,a,r),r) == prim(r*r*S,r)
+    N3 = divide(cof[3].subs(b,a*r),a**4,a,r)
+    rank_projection = prim(s.resultant(K4b.subs(b,a*r),N3,a),r)
+    assert rank_projection.degree() == 68 and rank_projection.gcd(prim(S,r)).degree() == 0
+
+    # If half is second: actual noncritical distinct fourth.
+    Ta = X*D.subs(x,a*X)
+    nu = s.diff(Ta,X).subs(X,s.Rational(1,2))-s.diff(Ta,X).subs(X,1)/2
+    q = (1-10*nu)*x*x - a*(s.Rational(3,2)-9*nu)*x + a*a/2
+    rest = s.Poly(s.prem(K4,q,x),x)
+    coeffs = [prim(rest.nth(i),a) for i in range(2)]
+    assert [p.degree() for p in coeffs] == [23,26] and coeffs[0].gcd(coeffs[1]).degree() == 0
+
+    # If half is second: actual repeated third.
+    zs = s.symbols("z_s")
+    nodes = (0,1,s.Rational(1,2),zs)
+    Q4 = s.prod(X-i for i in nodes)
+    def hermite(derivative):
+        return s.factor(sum(derivative.subs(X,i)/s.diff(Q4,X).subs(X,i)**2 for i in nodes))
+    Fn = F.subs({a:1,b:s.Rational(1,2),x:X})
+    factor = -8*(2*zs-3)*(6*zs*zs-9*zs+4)/((zs-1)**2*(2*zs-1)**2)
+    assert s.cancel(hermite(Fn)-factor) == 0
+    third = s.Rational(3,2)
+    lhs = prim(hermite(s.diff(Ta,X)).subs(zs,third),a)
+    rhs = prim(K4.subs(x,3*a/2),a)
+    assert lhs.gcd(rhs).degree() == 0
+    print("half-fourth minor (68); half-second distinct (23,26) and repeat excluded")
+
+
+    # Half is unvisited, first four distinct: the actual secant quadratic in physical clocks.
+    qn = 6*b*b-15*a*b+10*a*a
+    N = a**5*at(s.diff(T,x),b)-b**3*qn*at(s.diff(T,x),a)
+    Z = (b-a)**3
+    quad = ((qn+a*a)*N+a*a*qn*Z,
+            -a*((qn+a*b)*N+a*(a+b)*qn*Z), a**3*b*qn*Z)
+    out = project(quotient_test(*quad))
+    assert tuple(p.degree() for p in out) == (240,240)
+    assert prim(s.gcd(*out).as_expr(),a) == G**3*prim(K4.subs(x,a),a)**2
+    print("half unvisited, distinct fourth: (240,240), simple-hull guards",flush=True)
+
+    # Half is unvisited, repeated third: two genuine Hermite derivatives.
+    z = s.symbols("z")
+    Q = x*(x-a)*(x-b)*(x-z)
+    den = a*a*b*b*z*z*(a-b)**2*(a-z)**2*(b-z)**2
+    def cleared_hermite(f):
+        return s.expand(sum(s.cancel(at(f,i)*den/at(s.diff(Q,x),i)**2)
+                            for i in (0,a,b,z)))
+    H1 = divide(cleared_hermite(F),a*a*b*b*z*z,a,b,z)
+    T1 = cleared_hermite(s.diff(T,x))
+    out = project([s.resultant(U.as_expr().subs(x,z),prim(f,a,b,z).as_expr(),z)
+                   for f in (H1,T1)])
+    assert tuple(p.degree() for p in out) == (264,428)
+    assert prim(s.gcd(*out).as_expr(),a) == G**9
+    print("half unvisited, repeated third: (264,428), gcd lead power 9")
+
+
+paired_half_first()
+
+
 # Symmetric constant-multiplier paired pencil: measured fifth read.
 def symmetric_paired_fifth():
     import sympy as s
@@ -188,7 +310,7 @@ def symmetric_paired_distinct_fourth():
     import sympy as s
     from sympy.polys.rings import ring
 
-    r,a,b,t,x=s.symbols("r a b t x")
+    r,a=s.symbols("r a")
     Q=6*r*r-15*r+10
     k=r**3*Q
     dc=(-1,20,-120,300,-330,132)
@@ -240,54 +362,7 @@ def symmetric_paired_distinct_fourth():
     assert (e1.degree(),e2.degree())==(29,42)
     assert e1.gcd(e2).primitive()[1]==rr**6*(rr-1)
 
-    def determinant(a,r,d):
-        F=lambda x:-24*x**5+(30*r+45)*x**4-(60*r+20)*x**3+30*r*x*x
-        H=lambda x:-4*x**6+(6*r+9)*x**5-(15*r+5)*x**4+10*r*x**3
-        def row(x):
-            return [F(x),x*F(x),H(x),x*D(a*x)]
-        M=s.Matrix([[s.cancel(z) for z in row(x)] for x in (s.Rational(1),r,s.Rational(1,2))])
-        return sum((-1)**(3+j)*M[:,[i for i in range(4) if i!=j]].det(method="domain-ge")*d0
-                   for j,d0 in enumerate(row(d)))
-
-    # Critical: a and a/2 in different pairs, the other reads their two mates.
-    P=num(L(a)*(a-1)*D(a/2)-L(a/2)*(2*a-1)*D(a),a)
-    for bb,dd in [(1-a,1-a/2),(1-a/2,1-a)]:
-        d=num(determinant(a,bb/a,dd/a),a)
-        assert (P.degree(),d.degree())==(10,17)
-        assert P.gcd(d).monic()==s.Poly(a-s.Rational(2,3),a,domain=s.QQ)
-    # Critical: a and a/2 themselves a pair, so a=2/3.
-    z=s.Rational(2,3)
-    ell=-L(z)/((2*z-1)*D(z))
-    Nb=num(L(b)+ell*(2*b-1)*D(b),b).exquo(s.Poly((3*b-1)*(3*b-2),b)).primitive()[1]
-    # Critical: a,b reflect; a/2 and fourth belong to two different pairs.
-    P8=P.exquo(s.Poly(a*(3*a-2),a)).primitive()[1]
-    p0,p1=(2*a-1)**2,(a-1)**2
-    d0,n0=1-21*p0*p1,s.Rational(10,11)-p0-p1
-    q=num(d0*t*t-n0,t,a)
-    assert P8.degree()==8
     print("symmetric noncritical fourth: first two reflected or two full pairs excluded")
-
-    # Finish all critical arrangements: one or two fourth/second reads on
-    # the last reflected pair, or arbitrary distinct b,d when a,a/2 reflect.
-    mates=((1-a,(1+t)/2),(1-a/2,(1+t)/2),((1+t)/2,1-a),
-           ((1+t)/2,1-a/2),((1+t)/2,(1-t)/2))
-    shapes=((6,16,56),(6,16,56),(9,15,66),(9,15,66),(14,11,76))
-    for (bb,dd), shape in zip(mates,shapes):
-        H=num(determinant(a,bb/a,dd/a),t,a)
-        rr=s.Poly(s.resultant(H.as_expr(),q.as_expr(),t),a).primitive()[1]
-        assert (H.degree(t),H.degree(a),rr.degree())==shape
-        assert rr.gcd(P8).is_one
-
-    dd=s.symbols("dd")
-    fixed=s.Rational(2,3)
-    Nbd=s.Poly(Nb.as_expr().subs(b,dd),dd)
-    H=num(determinant(fixed,b/fixed,dd/fixed),dd,b)
-    H=H.exquo(s.Poly(dd-b,dd,b)).primitive()[1]
-    R=s.Poly(s.resultant(H.as_expr(),Nbd.as_expr(),dd),b).primitive()[1]
-    assert (H.degree(dd),H.degree(b),R.degree())==(5,8,32)
-    assert R.gcd(Nb).is_one
-    print("symmetric critical distinct fourth: every reflection placement excluded")
-
 
 symmetric_paired_distinct_fourth()
 

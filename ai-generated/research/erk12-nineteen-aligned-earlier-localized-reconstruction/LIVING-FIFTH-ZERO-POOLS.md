@@ -827,6 +827,93 @@ canonical Lobatto. But paired nonzero weights and unequal
 heads with \(b_iw_i+b_jw_j=0\) forbid this. This living-origin,
 endpoint-free pencil remains open in general.
 
+### The pencil cannot contain half the first clock
+
+In the endpoint-free living-origin comparison just established, **half the first retained nonzero clock is not any of the six paired labels**. Endpoint weights need not agree. Use the same actual pure sixth basis \(w,Cw,\tau\), with \(T(X)=XD_5(X)\) the true preterminal read.
+
+#### When half is third: the true fifth read
+
+Use physical clock \(X\). Write \(a,b,c=a/2\) for the first three distinct nonzero post-origin clocks and \(d,e\) for the fourth and fifth. Homogeneously rescale the calibrated head so the tracked Hermite polynomial is
+\[
+ F=-24X^5+(30b+45a)X^4-(60ab+20a^2)X^3+30a^2bX^2,
+ \qquad F'=-120X(X-a)(X-b)(X-c).
+\]
+Here \(w\) means this same rescaled true head. The paid Hermite identities \(v=F(C)\mathbf1-w=BF'(C)\mathbf1\) and \(Cv=B(CF'(C)\mathbf1+v)\) hold in the actual comparison \(B\). The latter is the genuine commuting gate obtained by the degree-six pure difference and its first-three detection, not a statement about other high-grade word profiles.
+
+Since \(F'\) vanishes on all predecessors of the fourth row, \(v=0\) through that row. Consequently \(d\) is fresh by the unlike-head rule, and \(F'(d)\ne0\). The two identities at the actual fifth now give
+\[
+ v_e=B_{5,4}F'(d),\qquad (e-d)B_{5,4}F'(d)=0
+\]
+with subscripts in post-origin chronology. Thus if \(e\ne d\), \(w_e=F(e)\) and \(e\) is fresh; repeating any of the first three would have equal heads. The only repeat option is \(e=d\).
+
+The actual true sixth pure \(H(C)\mathbf1-Bv\), \(H=JF\), reads \(H\) through the fifth because \(v=0\) through the fourth. Express it uniquely as \(wL_H(C)+\gamma\tau\) with affine \(L_H\). Its coefficients are fixed by the first three detecting reads, where \(w=F\) and the terminal read is \(T\). Equivalently take the four signed three-row cofactors \(n_0,n_1,n_2,n_3\) of the matrix of \(F,XF,T,H\) at \(a,b,c\), so \(n_3\ne0\) by detection. The combination
+\[
+ K=n_0F+n_1XF+n_2T+n_3H=X(X-a)(X-b)(X-c)R(X)
+\]
+gives a polynomial \(R\) of degree at most two. \(K\) is not zero: a polynomial identity first makes \(n_2=0\) by differentiation at zero. Its derivative would then be \((n_0+n_1X)F'+(n_1+n_3)F=0\). If \(n_1+n_3=0\), the other affine multiplier is nonzero and this is impossible; otherwise \(F\) would vanish doubly at all four distinct roots of \(F'\), impossible in degree five. At \(d\) one has \(R(d)=0\). In a fresh fifth one also has \(R(e)=0\). At a repeated \(e=d\), the unequal actual pair heads in the two \(H\)-reads force \(L_H(d)=0\), hence \(n_0+n_1d=0\).
+
+## Small exact check with no specialization removed
+
+The actual pencil is fixed up to scale by \(a,c\), because \(D_5(a)D_5(c)(a-c)\ne0\). Interpolate its affine multiplier \(-L_6/D_5\) at those two clocks, then remove \((X-a)(X-c)\). Call the resulting quartic \(K_4(a,X)\), after dividing the symbolic common factor \(a\ne0\) and taking primitive integral coefficients. Its leading coefficient is nonzero at any actual solution, because the actual pencil has six distinct roots. One of the four remaining roots is \(b\). The polynomial quotient \(U(X)=K_4(a,X)\mathbin{\mathrm{quo}}(X-b)\) is therefore the exact remaining cubic at the alleged solution.
+
+Write \(U=kX^3+lX^2+mX+n,\ R=AX^2+BX+C\) just for this calculation. In the fresh case \(A\ne0\) by the two distinct roots, and \(R\) divides \(U\). The two cleared remainder coefficients are
+\[
+ k(B^2-AC)-lAB+mA^2,\qquad kBC-lAC+nA^2.
+\]
+In the repeat case \(U,R,n_0+n_1X\) have the actual common root \(d\). Use the two formal \(X\)-resultants of \(U\) with \(R\) and with \(n_0+n_1X\), respectively. Their vanishing requires no division by the affine or quadratic leading coefficients and still holds when a specialized polynomial drops degree or is zero.
+
+For each of the two requirements in either case, take the exact resultant in \(b\) with \(K_4(a,b)\). The [shared exact replay](../erk12-seventh-phase-nonlobatto-pencil.py) performs all operations over the rationals/integral primitive polynomials, removing from the signed cofactors only the common actual nonzero factor \(a^5b(a-2b)(a-b)\). The projection degrees and exact primitive gcds in \(a\) are
+\[
+\begin{array}{c|c|c}
+\text{fifth}&\deg&\gcd\\ \hline
+\text{fresh}&184,192& G^3\\
+\text{repeat}&316,260&G^4
+\end{array}
+\]
+where \(G=\operatorname{prim}_a(\operatorname{lc}_X K_4)\) with positive leading coefficient. Thus no actual \(a\) survives. Formal Sylvester determinants preserve the necessary finite-root implication under every specialized degree drop. No norm of an unguarded fitted weight, no finite-field lifting, and no equality of endpoint weights are used. Both the critical onset and the fifth relation are paid through true grade six.
+
+
+## When half is fourth: the same two equations
+
+Now \(a,b,t,c=a/2\) are the first four actual physical clocks, all distinct. The first three reads of \(v\) are zero by \(v=BF'\), since the only nonzero predecessors of the third have clocks \(a,b\), roots of \(F'\). The only potentially nonzero predecessor term for \(v_4\) is at \(t\), the third clock. The paid \(Cv=B(CF'+v)\) gives \((c-t)v_4=0\), so \(v_4=0\). At the fifth the only nonzero \(F'\) among the four predecessor clocks is still at \(t\). Thus \((e-t)v_e=0\). As before, either \(e\) is fresh with \(w_e=F(e)\), or the fifth repeats \(t\). The true pure \(H(C)\mathbf1-Bv\) reads literally \(H\) through the fifth. The previous equations apply with \(t\) in place of the other label \(d\).
+
+The same cofactor construction uses \(a,b,c\), but these are no longer the original first three detecting reads. If \(n_3=0\), the \(H\)-read is still in the span of \(F,XF,T\) there by the actual sixth basis, so \(n_2=0\) too. After the same common nonzero cofactor factor, \(n_2(a,ar)\) is a nonzero constant times \(a^9 r^2(18r^3-39r^2+25r-3)\), where \(r=b/a\ne0\). Remove only \(a^4\) from \(n_3(a,ar)\). Its \(a\)-resultant with \(K_4(a,ar)\) has degree 68 in \(r\) and exact gcd one with that cubic. Thus an actual \(n_3=0\) is impossible. The same two projections now exclude both fourth-half fifth chronologies.
+
+## When half is second: the two earlier consumers
+
+Now \(r=b/a=1/2\); the third is noncritical by the distinct onset. Continue using the same \(K_4\), since its removed labels \(a,a/2\) are now the first two. Put \(T_a(X)=XD_5(aX)\).
+
+If the fourth is distinct, the paid secant and terminal functional of the tracked noncritical fourth gate give the quadratic on the two normalized third/fourth clocks:
+\[
+ D_0 X^2-S_0 X+P_0,\qquad
+ D_0=1-10\nu,\quad S_0=3/2-9\nu,\quad P_0=1/2,\quad
+ \nu=T_a'(1/2)-T_a'(1)/2 .
+\]
+This is the specialization \(Q=4,\ k=1/2,\ v=\nu/(r-1)\) of that gate. \(D_0\ne0\) since the actual product equation has right side \(P_0\). In physical coordinates the quadratic \(D_0X^2-aS_0X+a^2P_0\) divides \(K_4\). Its two exact pseudo-remainder coefficients have degrees 23 and 26 in \(a\) and gcd one.
+
+If the fourth repeats the third normalized label \(s\), the repeated-third grade-six Hermite gate gives \(\lambda(JF_a)=\lambda(T_a)=0\) where \(F_a\) is the normalized \(F\) with first labels \(1,1/2\), \(Q_4=X(X-1)(X-1/2)(X-s)\), and \(\lambda M=\sum_{Q_4(i)=0}M'(i)/Q_4'(i)^2\). In fact the repeated unlike heads force the within-pair tap nonzero by \(v=BF_a'\). Each true \(H,T_a\) column has equal scalar reads at the pair; its unique pure Hermite representative on the first three then has derivative zero at \(s\), in addition to \(0,1,1/2\). The functional descends to the four value reads for degree at most six: the sum of simple-pole residues of \(M/Q_4^2\) equals zero, or equivalently \(\lambda M=\sum_i Q_4''(i)M(i)/Q_4'(i)^3\). Thus the actual \(H,T_a\) reads give the equations stated.
+
+Here \(\lambda(JF_a)=-8(2s-3)(6s^2-9s+4)/[(s-1)^2(2s-1)^2]\). Its only possible real zero is \(s=3/2\), since the quadratic discriminant is \(-15\). The normalized terminal derivative condition at that value and the actual quartic read \(K_4(a,3a/2)=0\) have exact gcd one. This case too is impossible.
+
+
+## When half has not yet been visited
+
+Suppose \(c=a/2\) is a pencil root but does not occur among the first four. The first three \(a,b,s\) are distinct and the fourth either repeats the third or is distinct from all three, by the actual Hermite commuting gate and unlike heads. In particular the third is noncritical. The same \(K_4(a,X)\) is available even though \(c\) is not an early receiver: it is determined by the two actual hull roots \(a,c\), not by a look-ahead primitive. The actual \(b\) is a root of \(K_4\). As before \(U=K_4\mathbin{\mathrm{quo}}(X-b)\) is the true remaining cubic. Besides \(\operatorname{lc}_X K_4\ne0\), also \(K_4(a,a)\ne0\) because the full six roots are simple and the factor \(X-a\) was already removed once.
+
+**Distinct fourth.** Use the same checked noncritical secant and true terminal condition with \(r=b/a\), \(q=6b^2-15ab+10a^2\), and \(N=a^5 T'(b)-b^3q T'(a)\), where \(T\) here is the physical \(XD_5(X)\). Clearing the actual nonzero scale \(a^6(b-a)\) in the normalized quadratic and converting to physical abscissae gives \(AX^2+BX+C\), with
+\[
+\begin{split}
+ A&=(q+a^2)N+a^2q(b-a)^3,\\
+ B&=-a[(q+ab)N+a(a+b)q(b-a)^3],\\
+ C&=a^3bq(b-a)^3.
+\end{split}
+\]
+Indeed the normalized \(Q=q/a^2,\ k=b^3q/a^5,\ v=N/[a^4(b-a)]\) give the same \(D_0,S_0,P_0\) from the paid \(D_0\Pi=P_0=rQ(r-1)^2\ne0,\ D_0\Sigma=S_0\). Thus its two true distinct roots \(s,d\) are in \(U\) and \(A\ne0\). Take the same two cleared remainder coefficients of \(U\) modulo this quadratic, as already in the critical fresh fifth. Their \(b\)-resultants against \(K_4(a,b)\) both have degree 240 in \(a\); the exact primitive gcd is \(G^3\,\operatorname{prim}_a(K_4(a,a))^2\). Both factors have just been guarded.
+
+**Repeated third.** The same true repeated-third Hermite test gives \(\lambda(JF)=\lambda(T)=0\) on the physical \(0,a,b,s\), with \(Q_s=X(X-a)(X-b)(X-s)\). Homogeneous scaling preserves the zero functional. These are \(\sum F(i)/Q_s'(i)^2=0\) and \(\sum T'(i)/Q_s'(i)^2=0\). Multiply by the squared pairwise-difference product of \(0,a,b,s\), and in the first numerator divide only the known nonzero \(a^2b^2s^2\). Both are now polynomial conditions on the actual root \(s\) of \(U\). Take the two formal \(s\)-resultants with \(U\), then the two \(b\)-resultants with \(K_4(a,b)\). Their exact degrees are 264 and 428, and their primitive gcd is \(G^9\). Again the only surviving factor is forbidden. There is no degree or resultant assumption on a specialized intermediate polynomial.
+
+The two unvisited checks use only existing paid grade-six early conditions. They share the same actual half-node pencil, primitive polynomial diagonal guards, and replay with the visited checks; they do not introduce an assumed seventh read.
+
 ### A fifth-read exclusion for symmetric endpoint weights
 
 Keep the remaining chart just described. Suppose the first four
@@ -1023,43 +1110,11 @@ There are three short one-variable tests.
   \(W=2r(Q+1), U=rQ+1, U_2=rU\). Their exact numerators of degrees
   29,42 have gcd \(r^6(r-1)\) up to scalar, impossible.
 
-**Critical.** Physically \(c=a/2\). The true Hermite defect
-\(v_0=F(c)-w\) vanishes through the fourth since \(F'\) is zero
-at the three predecessor labels and at zero. Thus \(F,XF,JF,T\)
-are the readings of four true sixth pures there (for \(JF\)
-subtract \(\mathcal Bv_0\), which is zero through the fourth).
-Their four-read determinant is zero.
-
-If \(a,c\) are from different pairs, equality of the centered
-pencil parameter gives the numerator
-\[
- L_6(a)(a-1)D_5(a/2)-L_6(a/2)(2a-1)D_5(a)=0 .
-\]
-It has degree ten; the factors \(a,3a-2\) are forbidden here.
-If the other reads are the two fixed mates \(1-a,1-a/2\),
-either determinant numerator of degree 17 has only the forbidden
-gcd \(3a-2\) with this condition. Otherwise at least one read
-comes from the pair still unassigned. With \(p_0=(2a-1)^2\) and
-\(p_1=(a-1)^2\) its actual centered root \(t\) satisfies
-\[
-             (1-21p_0p_1)t^2=10/11-p_0-p_1 .
-\]
-This is the original symmetric coefficient equation, with no
-division by its leading coefficient. The four ordered assignments
-of one fixed mate and one remaining read, and the assignment of
-both remaining mates, give five \(t\)-resultants of the determinant
-and this quadratic, of degrees 56,56,66,66,76 in \(a\). Each has
-exact gcd one with the guarded degree-eight condition.
-
-If \(a,c\) themselves mirror, \(a=2/3,c=1/3\) fixes the
-pencil. The remaining \(b,d\) are distinct roots of its quartic
-after removing that pair. Dividing the determinant numerator
-by the true nonzero \(d-b\), the \(d\)-resultant against that
-quartic has degree 32 in \(b\) and gcd one with the quartic.
-The [shared exact pencil replay](../erk12-seventh-phase-nonlobatto-pencil.py)
-checks these small univariate gcds and the guarded projections.
-No specialized leading-coefficient loss or ordering of numerical
-clocks is used.
+**Critical.** The first retained nonzero clock and its half would
+both be active, contrary to the preceding half-clock test.
+This supersedes the
+[pinned symmetric critical calculation](https://github.com/dzhang314/RKResearch/blob/30a9a0bf9edefcdae899dd2a1575b44692cd9b16/ai-generated/research/erk12-nineteen-aligned-earlier-localized-reconstruction/LIVING-FIFTH-ZERO-POOLS.md#symmetric-weights-with-a-distinct-fourth).
+The original exact replay remains at that revision.
 
 **Last noncritical arrangement.** The first two physical labels
 \(a,b=ar\) do not mirror, and exactly one complete reflection

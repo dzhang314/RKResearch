@@ -1,0 +1,29 @@
+module
+
+import RKCert.ReviewedNative.Chronological.DIRKWordComplementary256
+import RKCert.ReviewedNative.ComplementaryRankMap
+
+open RKResearch.Certified.Graded Chronological
+
+#check @complementaryPathCreditToWith.eq_1
+#check @complementaryPathCreditToWith.eq_2
+#check @complementaryPathCreditToWith.eq_def
+#check @dirk_two_slack_rank_step_of_rules
+#check @HasACWordOrder.reverse_two_grade_debit_of_kernel_budget
+#check @volterra_rank_budgets_map
+#check @HasACWordOrder.dirk_stages_of_local_charge_prefix
+#check @HasACWordOrder.dirk_stages_of_zero_sites_two_slack_path
+#check @HasACWordOrder.dirk_stages_of_square_two_slack_path
+#check @HasACWordOrder.dirk_order256_stages_of_zero_diagonal_cap
+#check @HasACWordOrder.dirk_order256_stages_of_square_kernel_budgets
+#check @HasACWordOrder.dirk_order256_stages_of_effective_zero_links
+
+#print axioms dirk_two_slack_rank_step_of_rules
+#print axioms HasACWordOrder.reverse_two_grade_debit_of_kernel_budget
+#print axioms volterra_rank_budgets_map
+#print axioms HasACWordOrder.dirk_stages_of_local_charge_prefix
+#print axioms HasACWordOrder.dirk_stages_of_zero_sites_two_slack_path
+#print axioms HasACWordOrder.dirk_stages_of_square_two_slack_path
+#print axioms HasACWordOrder.dirk_order256_stages_of_zero_diagonal_cap
+#print axioms HasACWordOrder.dirk_order256_stages_of_square_kernel_budgets
+#print axioms HasACWordOrder.dirk_order256_stages_of_effective_zero_links

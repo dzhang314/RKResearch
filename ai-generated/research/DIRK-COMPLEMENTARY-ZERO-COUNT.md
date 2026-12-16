@@ -271,9 +271,9 @@ linear word order 256. The field proof, including the effective-link transfer,
 is checked end to end in [the Lean audit](../lean/audit/complementary-word/AuditACWordComplementaryPath.lean)
 on Lean 4.34.1 and 4.36.0. The formal transfer uses the corrected
 Schur square \(SW^{-1}S\), where \(S\) is the Schur
-complement and \(W\) is its invertible weight. This proof does not
-formalize the stronger 5,757 below. Over a nonzero commutative
-unital ring, the written residue-field argument applies with at most 78 nonunit
+complement and \(W\) is its invertible weight. Over a nonzero commutative
+unital ring, the written residue-field argument for 5,752 applies with
+at most 78 nonunit
 tableau diagonals, literal zeros at the named link endpoints, and
 unit intervening tableau diagonals and effective links. The same
 test then holds in a maximal residue field.
@@ -289,8 +289,13 @@ same algebraic-closure extension, which preserves ranks. Replaying
 the same grid with these single-grade gains gives **3,816 stages**
 from \(Z\le78\) alone and **5,757 stages** with the additional caps
 \((z,z_{\square})=(39,42)\) above. The [replay](replay_complementary_zero_count.py)
-option `--two-slack-local-squares` checks the integers; these stronger
-conditional counts are not yet end-to-end Lean theorems.
+option `--two-slack-local-squares` checks the integers. The stronger conditional
+counts are now formalized over fields in the
+[shared Lean path](../lean/RKCert/ReviewedNative/Chronological/DIRKWordComplementary256.lean)
+and checked end to end on Lean 4.34.1 and 4.36.0. The 3,816 result
+needs no effective-link or endpoint hypothesis. The 5,757 result
+follows from the rank budgets directly or from \(Z\le78,L\ge39,T\ge38\)
+via the same effective-link adapter. Neither bound is unconditional.
 
 **How many zero diagonal sites are necessary?** Take \(H=\lfloor(p-2)/3\rfloor\ge4\), \(D=(2H+2-Z)_+\) and \(d=\min(D,\lfloor H/2\rfloor-2)\). Set \(a=\lfloor d/2\rfloor,\ b=\lfloor(d+4)/8\rfloor\). When \(d=0\) use only the ordinary bound. Otherwise pair these starts:
 \[

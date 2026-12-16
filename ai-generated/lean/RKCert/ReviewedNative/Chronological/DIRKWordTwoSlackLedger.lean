@@ -150,6 +150,22 @@ private theorem dirk_two_slack_paid_step
     exact ho.two_sided_rank_step (d:=2) (e:=0) (by decide) ordered (by decide) (by decide)
       (by omega) (by omega) (Or.inl (by omega))
 
+/-- The actual local two-slack payments, independently of the scheduled
+grade-six credit. The backward index is one less than physical grade. -/
+theorem dirk_two_slack_rank_step_of_rules
+    {K : Type u} [Field K] {s p n k : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (ha : A.IsLowerTriangular) (ho : HasACWordOrder p A b)
+    (third : k=3 → DirkThirdGain18Rule K) (last : DirkTwoSlackLastExits K)
+    (pos : 0 < k) (cut : n+2 ≤ p/2) (act : dirkTwoSlackRankThreshold k ≤ n+2) :
+    finrank K (acWordZeroSpace A (n+1))+k ≤ finrank K (acWordZeroSpace A (n+2)) ∧
+      finrank K (primitiveBack A b n)+k ≤ finrank K (primitiveBack A b (n+1)) := by
+  cases s with
+  | zero =>
+    have zero := ho.hasQuadratureOrder 0 (by omega : 0 < p)
+    simp [dotProduct] at zero
+  | succ s => exact dirk_two_slack_paid_step ha ho third last pos cut act
+
 /-- Conditional shared ledger for both actual flags. No unresolved
 allocation is asserted here; the two local rules are explicit. -/
 theorem dirk_two_sided_stages_field_of_two_slack_rules

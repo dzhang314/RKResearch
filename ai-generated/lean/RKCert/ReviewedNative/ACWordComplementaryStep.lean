@@ -144,6 +144,33 @@ theorem HasACWordOrder.forward_two_grade_step_of_kernel_budget (ho : HasACWordOr
   have mono := Submodule.finrank_mono (acWordZeroSpace_mono A (show h ≤ h+2 by omega))
   omega
 
+private theorem reverse_two_grade_step_of_local_loss (ho : HasACWordOrder p A b)
+    (pay : 2*ℓ+2 ≤ p) :
+    finrank K (reverseWordDefect A b ℓ) + ℓ+1 ≤ finrank K (reverseWordDefect A b (ℓ+2)) +
+      finrank K (reverseWordModel A b ℓ ⊓ annih (volterra A).range : Submodule K (Fin s → K)) := by
+  obtain ⟨R, ker, image⟩ := reverse_image ho (ℓ:=ℓ) (by omega)
+  have rear := finrank_map_add_localKer R (reverseWordModel A b ℓ)
+  rw [(ho.complementary_model_ranks (h:=ℓ) pay).2] at rear
+  have rear_cap := Submodule.finrank_mono image
+  have loss := Submodule.finrank_mono (inf_le_inf (le_refl (reverseWordModel A b ℓ)) ker)
+  omega
+
+/-- A solo reverse two-grade increment charges the actual Volterra nullity.
+The adjoint loss is the annihilator of the original Volterra image, so
+the same global debit as for a solo forward increment is sufficient. -/
+theorem HasACWordOrder.reverse_two_grade_debit_of_kernel_budget (ho : HasACWordOrder p A b)
+    (pay : 2*ℓ+2 ≤ p) {z : ℕ} (kernel : finrank K (volterra A).ker ≤ z) :
+    finrank K (reverseWordDefect A b ℓ) + ℓ+1 ≤ finrank K (reverseWordDefect A b (ℓ+2)) + z := by
+  have dim : finrank K (annih (volterra A).range) = finrank K (volterra A).ker := by
+    have dual := finrank_annih (volterra A).range
+    have rk := (volterra A).finrank_range_add_finrank_ker
+    rw [finrank_fintype_fun_eq_card] at rk
+    omega
+  have loss := Submodule.finrank_mono (inf_le_right :
+    reverseWordModel A b ℓ ⊓ annih (volterra A).range ≤ annih (volterra A).range)
+  exact (reverse_two_grade_step_of_local_loss ho pay).trans
+    (Nat.add_le_add_left (loss.trans (dim.le.trans kernel)) _)
+
 private theorem complementary_two_grade_step_of_loss (ho : HasACWordOrder p A b) {z : ℕ}
     (pay : 2 * max h ℓ + 2 ≤ p)
     (joint : finrank K (forwardWordModel A h ⊓ (volterra A).ker : Submodule K (Fin s → K)) +
@@ -152,12 +179,8 @@ private theorem complementary_two_grade_step_of_loss (ho : HasACWordOrder p A b)
     finrank K (acWordZeroSpace A h) + finrank K (reverseWordDefect A b ℓ) + h+ℓ+2 ≤
       finrank K (acWordZeroSpace A (h+2)) + finrank K (reverseWordDefect A b (ℓ+2)) +
         z := by
-  obtain ⟨R, ker, image⟩ := reverse_image ho (ℓ:=ℓ) (by omega)
   have front := forward_two_grade_step_of_local_loss ho (h:=h) (by omega)
-  have rear := finrank_map_add_localKer R (reverseWordModel A b ℓ)
-  rw [(ho.complementary_model_ranks (h:=ℓ) (by omega)).2] at rear
-  have rear_cap := Submodule.finrank_mono image
-  have loss := Submodule.finrank_mono (inf_le_inf (le_refl (reverseWordModel A b ℓ)) ker)
+  have rear := reverse_two_grade_step_of_local_loss ho (ℓ:=ℓ) (by omega)
   omega
 
 /-- Pair two physical two-grade increments. The two losses are charged

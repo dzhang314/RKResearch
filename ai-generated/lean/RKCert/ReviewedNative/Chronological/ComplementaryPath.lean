@@ -44,6 +44,27 @@ def DirkChargeMove.paid (p z i j : ℕ) : DirkChargeMove → Bool
   | .rear => dirkPathLayerPaid j
   | .pair => decide (i+(j-2)+max i (j-2)+2 ≤ p ∧ z ≤ i+j)
 
+/-- A fixed path's local arithmetic data, independent of the tableau. -/
+structure DirkPathPayment (Move : Type*) where
+  frontWidth : Move → ℕ
+  rearWidth : Move → ℕ
+  credit : Move → ℕ → ℕ → ℕ
+  paid : Move → ℕ → ℕ → Bool
+
+/-- Replay a paid schedule to prescribed grade endpoints. No search is needed. -/
+def DirkPathPayment.creditTo {Move : Type*} (P : DirkPathPayment Move) (stop : ℕ × ℕ) :
+    List Move → ℕ → ℕ → Option ℕ
+  | [], i, j => if i = stop.1 ∧ j = stop.2 then some 0 else none
+  | m::ms, i, j =>
+    if i+P.frontWidth m ≤ stop.1 ∧ stop.2+P.rearWidth m ≤ j ∧ P.paid m i j = true then
+      (P.creditTo stop ms (i+P.frontWidth m) (j-P.rearWidth m)).map (fun g => g + P.credit m i j)
+    else none
+
+def DirkChargeMove.payment (p z : ℕ) (extra : DirkChargeMove → ℕ → ℕ → Bool) :
+    DirkPathPayment DirkChargeMove :=
+  ⟨DirkChargeMove.frontWidth, DirkChargeMove.rearWidth, (fun m i j => m.credit z i j),
+    fun m i j => extra m i j || m.paid p z i j⟩
+
 /-- Arithmetic replay to prescribed grade endpoints with one extra
 admissibility predicate. The paid order stays fixed. -/
 def complementaryPathCreditToWith (p z : ℕ) (stop : ℕ × ℕ)
@@ -55,6 +76,16 @@ def complementaryPathCreditToWith (p z : ℕ) (stop : ℕ × ℕ)
       (complementaryPathCreditToWith p z stop extra ms (i+m.frontWidth) (j-m.rearWidth)).map
         (fun g => g + m.credit z i j)
     else none
+
+private theorem ordinary_path_replay_eq (p z : ℕ) (stop : ℕ × ℕ)
+    (extra : DirkChargeMove → ℕ → ℕ → Bool) (moves : List DirkChargeMove) (i j : ℕ) :
+    complementaryPathCreditToWith p z stop extra moves i j =
+      (DirkChargeMove.payment p z extra).creditTo stop moves i j := by
+  induction moves generalizing i j with
+  | nil => rfl
+  | cons m ms ih =>
+    simp only [complementaryPathCreditToWith, DirkPathPayment.creditTo, DirkChargeMove.payment, ih]
+    rfl
 
 /-- Shared arithmetic replay with one extra admissibility predicate. -/
 def complementaryPathCreditWith (p z : ℕ)
@@ -202,18 +233,18 @@ private theorem endpoint_extra_gain (hz : (zeroDiagonalSites A Finset.univ).card
     · exact frontStep hr less cost room
     · exact rearStep hi less cost room
 
-private theorem replay_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular)
-    (ordinary : OrdinaryPairPayment A b p z) (extra : DirkChargeMove → ℕ → ℕ → Bool)
-    (extraGain : ∀ {i j : ℕ} (m : DirkChargeMove), extra m i j = true →
-      F A i + R A b (j-m.rearWidth) + m.credit z i j ≤ F A (i+m.frontWidth) + R A b j)
+private theorem replay_gain {Move : Type*} (P : DirkPathPayment Move)
+    (sound : ∀ {i j : ℕ}, j ≤ (p-1)/2 → ∀ m,
+      i+P.frontWidth m ≤ p/2 → 1+p%2+P.rearWidth m ≤ j → P.paid m i j = true →
+      F A i + R A b (j-P.rearWidth m) + P.credit m i j ≤ F A (i+P.frontWidth m) + R A b j)
     {stop : ℕ × ℕ} (cap : stop.1 ≤ p/2) (rearLow : 1+p%2 ≤ stop.2)
-    (moves : List DirkChargeMove) :
-    ∀ {i j g}, j ≤ (p-1)/2 → complementaryPathCreditToWith p z stop extra moves i j = some g →
+    (moves : List Move) :
+    ∀ {i j g}, j ≤ (p-1)/2 → P.creditTo stop moves i j = some g →
       F A i + R A b stop.2 + g ≤ F A stop.1 + R A b j := by
   induction moves with
   | nil =>
     intro i j g high verify
-    unfold complementaryPathCreditToWith at verify
+    unfold DirkPathPayment.creditTo at verify
     split at verify
     · rename_i h
       obtain ⟨rfl, rfl⟩ := h
@@ -222,19 +253,41 @@ private theorem replay_gain (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangula
     · contradiction
   | cons m ms ih =>
     intro i j g high verify
-    unfold complementaryPathCreditToWith at verify
+    unfold DirkPathPayment.creditTo at verify
     split at verify
     · rename_i h
-      cases hr : complementaryPathCreditToWith p z stop extra ms (i+m.frontWidth) (j-m.rearWidth) with
+      cases hr : P.creditTo stop ms (i+P.frontWidth m) (j-P.rearWidth m) with
       | none => simp [hr] at verify
       | some c =>
         simp only [hr, Option.map_some, Option.some.injEq] at verify
         have next := ih (by omega) hr
-        have step := (Bool.or_eq_true_iff.mp h.2.2).elim
-          (extraGain m) (move_gain ho ha ordinary high m (h.1.trans cap)
-            ((Nat.add_le_add_right rearLow _).trans h.2.1))
+        have step := sound high m (h.1.trans cap) ((Nat.add_le_add_right rearLow _).trans h.2.1) h.2.2
         omega
     · contradiction
+
+/-- Any replay whose local payments hold on the actual word flags
+pays the same middle and interval budget, including a separate paid tail. -/
+theorem HasACWordOrder.dirk_stages_of_local_charge_prefix {Move : Type*}
+    (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
+    (P : DirkPathPayment Move)
+    (sound : ∀ {i j : ℕ}, j ≤ (p-1)/2 → ∀ m,
+      i+P.frontWidth m ≤ p/2 → 1+p%2+P.rearWidth m ≤ j → P.paid m i j = true →
+      finrank K (acWordZeroSpace A i) + finrank K (reverseWordDefect A b (j-P.rearWidth m)) + P.credit m i j ≤
+        finrank K (acWordZeroSpace A (i+P.frontWidth m)) + finrank K (reverseWordDefect A b j))
+    {stop : ℕ × ℕ} {finish : ℕ} (cap : stop.1 ≤ p/2)
+    (rear : 1+p%2 ≤ stop.2 ∧ stop.2 ≤ (p-1)/2)
+    (tail : finrank K (acWordZeroSpace A stop.1) + finish ≤ finrank K (acWordZeroSpace A (p/2)))
+    {moves : List Move} {g : ℕ}
+    (verify : P.creditTo stop moves 2 ((p-1)/2) = some g) :
+    (p-1)/2+2+(g+finish) ≤ s := by
+  have pay := replay_gain P sound cap rear.1 moves le_rfl verify
+  change F A stop.1 + finish ≤ F A (p/2) at tail
+  have budget := ho.dirk_stage_lower_of_disjoint_charges ha hp ({()} : Finset Unit)
+    (fun _ => 2) (fun _ => p/2) (fun _ => stop.2) (fun _ => (p-1)/2) (fun _ => g+finish)
+    (fun _ _ => ⟨le_rfl, by omega, le_rfl⟩) (fun _ _ => ⟨rear.1, rear.2, le_rfl⟩)
+    (by simp [Set.Pairwise]) (by simp [Set.Pairwise])
+    (fun _ _ => by change g+finish ≤ F A (p/2) - F A 2 + (R A b ((p-1)/2) - R A b stop.2); omega)
+  simpa using budget
 
 private theorem stages_of_complementary_prefix_with
     (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)
@@ -248,13 +301,11 @@ private theorem stages_of_complementary_prefix_with
     {moves : List DirkChargeMove} {g : ℕ}
     (verify : complementaryPathCreditToWith p z stop extra moves 2 ((p-1)/2) = some g) :
     (p-1)/2+2+(g+finish) ≤ s := by
-  have pay := replay_gain ho ha ordinary extra extraGain cap rear.1 moves le_rfl verify
-  have budget := ho.dirk_stage_lower_of_disjoint_charges ha hp ({()} : Finset Unit)
-    (fun _ => 2) (fun _ => p/2) (fun _ => stop.2) (fun _ => (p-1)/2) (fun _ => g+finish)
-    (fun _ _ => ⟨le_rfl, by omega, le_rfl⟩) (fun _ _ => ⟨rear.1, rear.2, le_rfl⟩)
-    (by simp [Set.Pairwise]) (by simp [Set.Pairwise])
-    (fun _ _ => by change g+finish ≤ F A (p/2) - F A 2 + (R A b ((p-1)/2) - R A b stop.2); omega)
-  simpa using budget
+  rw [ordinary_path_replay_eq] at verify
+  refine ho.dirk_stages_of_local_charge_prefix ha hp (DirkChargeMove.payment p z extra) ?_ cap rear tail verify
+  intro i j high m fu rl paid
+  change (extra m i j || m.paid p z i j) = true at paid
+  exact (Bool.or_eq_true_iff.mp paid).elim (extraGain m) (move_gain ho ha ordinary high m fu rl)
 
 private theorem stages_of_complementary_path_with
     (ho : HasACWordOrder p A b) (ha : A.IsLowerTriangular) (hp : 4 ≤ p)

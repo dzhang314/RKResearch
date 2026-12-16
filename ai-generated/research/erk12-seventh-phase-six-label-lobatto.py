@@ -649,7 +649,7 @@ if '--two-escape-numeric-first-backward-new-repeat' in _host_args:
 
 
 
-def two_escape_numeric_sole_local():
+def two_escape_numeric_sole_local(length_two=False):
     """Numerical-zero sole-local cut, including the two retained complementary roles."""
     from itertools import combinations
 
@@ -695,6 +695,7 @@ def two_escape_numeric_sole_local():
         return K,b,-k[0]*I(k[1])%p
 
     out={}
+    midpoint_roles=[]
     def pay(k,w):
         out.setdefault(k,[]).append(w%p)
 
@@ -731,6 +732,19 @@ def two_escape_numeric_sole_local():
             pay('R-LLM',res(M1,M2))
 
         if comp:
+            if length_two:
+                # When the shared midpoint q is raw at a checkpoint,
+                # its unique living copy is early. Only mixed marked taps
+                # survive the five-proper census and the two-early sign.
+                for v in (s for s in rem if s!=mid):
+                    x=next(s for s in rem if s not in (mid,v))
+                    xs=[t,u,v]
+                    K=interp(xs,[phi(s) for s in xs])
+                    chi=(phi(x)-at(K,x))*at(R,x)*I(phi(x)*at(Q,x))%p
+                    C=res(pad(K,2),pad(add(R,scale(Q,-chi)),2))
+                    K,b,e=recover_K(xs,known(mid))
+                    J=(phi(x)*(x-b)-at(K,x))*at(R,x)*at(Q,e)-phi(x)*at(Q,x)*(e-b)*at(R,e)
+                    midpoint_roles.append((C%p,J%p))
             continue
         for v in rem:
             y,z=[w for w in rem if w!=v]
@@ -776,10 +790,14 @@ def two_escape_numeric_sole_local():
     assert residual==[(61,179,99,141),(99,141,61,179)]
     print('Numerical-zero sole-local nonzero cross:',expected)
     print('Preserved complementary reciprocal roles:',residual)
-    _two_escape_numeric_complementary_heads()
+    if length_two:
+        answer=tuple(prod(v)%p for v in zip(*midpoint_roles))
+        assert len(midpoint_roles)==8 and answer==(5,88)
+        print('Numerical-zero length-two midpoint:',len(midpoint_roles),answer)
+    _two_escape_numeric_complementary_heads(length_two)
 
 
-def _two_escape_numeric_complementary_heads():
+def _two_escape_numeric_complementary_heads(length_two=False):
     """Exact anchored pencil and the genuine third read after the first pair."""
     from functools import lru_cache
     import sympy as S
@@ -809,6 +827,10 @@ def _two_escape_numeric_complementary_heads():
     S0=rpoly(S.rem(K*(1-x)**2*S.diff(D(x),x)*S.invert(P(x),D(x),x),D(x),x))
     S0=rpoly(S0-rv(S0.subs(x,1))*D(x))
     assert S.expand(S0+15*(44*v+43)*F(1-x)/1723)==0
+    if length_two:
+        from erk12_tail_marker_pencils import numerical_complementary_marker
+        numerical_complementary_marker(S.Poly(F(x),x),S.Poly(b,v))
+        return
 
     a,r=S.symbols('a r')
     k=r**3*(6*r*r-15*r+10)
@@ -887,6 +909,9 @@ def _two_escape_numeric_complementary_heads():
 
 if '--two-escape-numeric-sole-local' in _host_args:
     two_escape_numeric_sole_local()
+
+if '--two-escape-numeric-sole-local-length-two' in _host_args:
+    two_escape_numeric_sole_local(length_two=True)
 
 
 def two_escape_proper_sole_local_repeat():

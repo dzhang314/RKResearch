@@ -305,3 +305,41 @@ def check_sole_local_marker(frames):
        "78 residue factors; both quartics and both projective charts pass")
  print("quintic: exceptional (Y10,r,d)=(504,1163,1242); true-third gcd 1:",
        exceptional[0])
+
+
+def numerical_complementary_marker(P, b):
+    """The same quintic on the two actual numerical-zero reciprocal roles."""
+    def reduce(c):
+        n,d=c.as_numer_denom()
+        return int(n)*pow(int(d)%p,-1,p)%p
+
+    model=[reduce(P.nth(i)) for i in range(6)]
+    D=Poly(sum(c*X**i for i,c in enumerate(Scoef)),X,modulus=p)
+    assert tuple(y for y in range(p) if not D.eval(y))==RR
+    def value(y):
+        den=(1-y)**2*int(D.diff().eval(y))
+        return y*y*(5-6*y+2*y*y)*sum(c*pow(1-y,i,p) for i,c in enumerate(model))*pow(den%p,-1,p)%p
+
+    B3=Poly(0,X,modulus=p)
+    for y in RR[:4]:
+        q=Poly(1,X,modulus=p)
+        for z in RR[:4]:
+            if z!=y:q*=Poly(X-z,X,modulus=p)
+        B3+=q*(value(y)*pow(int(q.eval(y))%p,-1,p)%p)
+    assert B3.degree()==3 and int(B3.eval(RR[4]))%p==value(RR[4])
+    factors=B3.factor_list()[1]
+    assert all(g.degree()==n==1 for g,n in factors)
+    assert sorted(-int(g.nth(0))%p for g,_ in factors)==[6,936,1239]
+    poles=[]
+    for c in RR[:2]:
+        v=(c-pow(2,-1,p))**2%p
+        assert (528*v*v-120*v+5)%p==0 and b.degree()==1
+        beta=(reduce(b.nth(0))+v*reduce(b.nth(1)))%p
+        assert beta not in (0,1,*RR) and all(B3.eval(t) for t in (1,beta,*RR))
+        poles.append(beta)
+        for g,_ in factors:
+            ff=Place(g)
+            inf,f,_,_=quintic_marker(beta,model,ff)
+            assert inf==[0,0] and f==[ff.one]
+    assert poles==[316,656]
+    print("Numerical-zero length-two complementary:",poles,6,"finite/infinite gcds")

@@ -289,7 +289,236 @@ def check_unit_ten(p,roots):
     print("external unit physical ten:",p,counts,stats)
 
 
+
+def binary_linprod(roots,p):
+    """Ascending coefficients of the homogeneous product of (A+Bx)."""
+    a=[1]
+    for x in roots:
+        a=[((a[i] if i<len(a) else 0)+x*(a[i-1] if i else 0))%p
+           for i in range(len(a)+1)]
+    return a
+
+
+def binary_resultant(F,G,det):
+    a,b=len(F)-1,len(G)-1
+    return det([[0]*i+F+[0]*(b-1-i) for i in range(b)]+
+               [[0]*i+G+[0]*(a-1-i) for i in range(a)])
+
+
+
+def check_reverse_unit(p,R):
+    """Adjacency and actual reverse suffix guards with one exterior unit."""
+    inv,hull,ev,card,intat,det,_,_=helpers(p,R)
+
+    def J(P):
+        return [0]+[c*inv(j+1)%p for j,c in enumerate(P)]
+
+    def Jpower(k,x):
+        return pow(x,k+1,p)*inv(k+1)%p
+
+    def solve(P,M):
+        return {y:sum(a*b for a,b in zip(card(P,y),M))*inv(y)%p for y in P}
+
+    labels={
+        "retap":6, "proper":5, "late":3, "sole":4,
+    }
+    values={tag:[[] for _ in range(n)] for tag,n in labels.items()}
+
+    def record(tag,k,v):
+        v%=p
+        assert v,(p,tag,k)
+        values[tag][k].append(v)
+
+    live=[0,*R,1]
+    G={x:intat(card(live,x),1)*prod(x-y for y in live if x!=y)%p for x in R}
+    assert all(G.values())
+    for r,s in permutations(R,2):
+        S=[x for x in R if x not in (r,s)]
+        T=[0,*S]
+        W={x:intat(card([*T,r],x),r) for x in [r,*S]}
+        assert all(W.values())
+        H=hull(T)
+        q,I=J(H),J(J(H))
+
+        # Actual exterior retap: its value at unit and its affine coefficient.
+        D=lambda x:ev(q,x)*inv(ev(H,x))%p
+        K=(D(s)-D(r))*inv(s-r)%p
+        F=lambda x:((1+K)*ev(I,x)-ev(q,x)*D(x))%p
+        fr,fs=F(r),F(s)
+        rho=G[r]*inv(G[s])%p
+        for i,v in enumerate([fr,fs,fs-rho*fr,-r*fs+rho*s*fr,ev(I,r),ev(I,s)]):
+            record("retap",i,v)
+
+        # Proper two-active rank and common binary resultant.
+        C={x:intat(H,x) for x in S}
+        assert all(C.values())
+        JP={x:{y:intat(card(T,y),x) for y in S} for x in S}
+        record("proper",0,W[r])
+        for a,b in combinations(S,2):
+            u,v=[x for x in S if x not in (a,b)]
+            F=lambda x:(JP[x][a]*inv(W[a]*(a-b))+JP[x][b]*inv(W[b]*(b-a)))%p
+            record("proper",1,C[u]*F(v)-C[v]*F(u))
+        Wp={x:W[x]*prod(x-y for y in S if y!=x)%p for x in S}
+        P3,P4=[0]*4,[0]*5
+        for x in S:
+            fac=binary_linprod([y for y in S if y!=x],p)
+            for i,c in enumerate(fac):
+                P3[i]=(P3[i]+W[x]*C[x]*c)%p
+            for j in (0,1):
+                v=W[x]*sum(y**j*JP[x][y]*inv(Wp[y]) for y in S)%p
+                for i,c in enumerate(fac):
+                    P4[i+j]=(P4[i+j]+v*c)%p
+        record("proper",4,binary_resultant(P3,P4,det))
+
+        # Four true sixth reads when an active late axis cannot be kept.
+        record("late",0,prod(W.values()))
+        f=[0,-r**3,6*r*r,-10*r,5]
+        record("late",1,det([[ev(f,x),x*ev(f,x),x*x*ev(f,x),intat(f,x)] for x in S]))
+        for t in S:
+            B=[x for x in S if x!=t]
+            Jft=sum(JP[t][x]*inv(W[x]*prod(x-y for y in B if y!=x)) for x in B)
+            record("late",2,Jft)
+
+        # Sole seed-zero unit: genuine cyclic fourths and two physical orders.
+        record("sole",0,intat(card([0,r,*S],0),r)-r*inv(12))
+        psi=lambda x:(x-r)*(5*x*x-5*r*x+r*r)%p
+        for x in S:
+            record("sole",1,psi(x))
+        for u,v in permutations(S,2):
+            scale=u**3*inv(6*psi(u))%p
+            d=lambda x:scale*psi(x)%p
+            e_u,z_u=3*u*inv(2)%p,u*inv(2)%p
+            a=solve((u,v),[Jpower(1,v),Jpower(2,v)+d(v)])
+            e_v=(sum(q*x**3 for x,q in a.items())-Jpower(3,v))*inv(d(v))%p
+            z_v=sum(q*d(x) for x,q in a.items())*inv(d(v))%p
+            E=lambda x:(e_u+(x-u)*(e_v-e_u)*inv(v-u))%p
+            Z=lambda x:(z_u+(x-u)*(z_v-z_u)*inv(v-u))%p
+            record("sole",2,E(0)-u-v)
+            for w in S:
+                if w in (u,v):continue
+                b=solve((u,v,w),[Jpower(1,w),Jpower(2,w)+d(w),
+                                Jpower(3,w)+E(w)*d(w)])
+                record("sole",3,sum(q*d(x) for x,q in b.items())-Z(w)*d(w))
+
+    for r in R:
+        V=lambda x:x*(x-r)*(5*x*x-5*r*x+r*r)%p
+        for x,y in combinations([q for q in R if q!=r],2):
+            P=hull([0,x,y])
+            px,py=intat(P,x),intat(P,y)
+            assert px and py
+            record("proper",2,px*V(y)-py*V(x))
+            record("proper",3,px*intat([0]+P,y)-py*intat([0]+P,x))
+    counts={tag:list(map(len,Z)) for tag,Z in values.items()}
+    assert counts=={
+        "retap":[30]*6, "proper":[30,180,60,60,30],
+        "late":[30,30,120], "sole":[30,120,360,720],
+    }
+    products={tag:[prod(z)%p for z in Z] for tag,Z in values.items()}
+    expected={
+        1237:{"retap":[527,527,449,440,1036,1036],
+              "proper":[1062,383,131,1090,948],
+              "late":[912,407,730], "sole":[1066,746,207,1148]},
+        100279:{"retap":[72177,72177,14617,83548,41952,41952],
+                "proper":[84654,39316,37402,39478,78607],
+                "late":[67471,32164,47950], "sole":[94554,28955,12257,57431]},
+    }
+    assert products==expected[p],(p,products)
+    print("exterior reverse unit:",p,counts,products,flush=True)
+
+
+
+def check_mixed_final(p,R):
+    """Declared homogeneous gates for the actual two late raw orders."""
+    assert p==100279
+    I,hull,ev,card,J,det,_,_=helpers(p,R)
+
+    def add(F,G):
+        H=[0]*max(len(F),len(G))
+        for i,a in enumerate(F): H[i]+=a
+        for i,a in enumerate(G): H[i]+=a
+        return [a%p for a in H]
+
+    def mul(F,G):
+        H=[0]*(len(F)+len(G)-1)
+        for i,a in enumerate(F):
+            for j,b in enumerate(G): H[i+j]+=a*b
+        return [a%p for a in H]
+
+    def sc(F,a): return [x*a%p for x in F]
+
+    def det3(M):
+        d=[0]
+        for i,j,k in ((0,1,2),(1,2,0),(2,0,1)):
+            v=add(mul(M[1][j],M[2][k]),sc(mul(M[1][k],M[2][j]),-1))
+            d=add(d,mul(M[0][i],v))
+        return d
+
+    results=[1,1,1]
+    cases=0
+    for r,omit in permutations(R,2):
+        S=[x for x in R if x not in (r,omit)]
+        T=[0,*S]
+        G={x:J(hull(T),x) for x in S}
+        W={x:J(card([*T,r],x),r) for x in [r,*S]}
+        assert all(G.values()) and all(W.values())
+        def PD(x): return prod(x-y for y in S if y!=x)%p
+        kappa=W[r]**2*r*PD(r)%p
+        aw={x:kappa*I(x*(x-r)*PD(x))%p for x in S}
+        total=sum(W[x]*G[x] for x in S)%p
+        JP={x:{y:J(card(T,y),x) for y in S} for x in S}
+        for t in S:
+            U=[x for x in S if x!=t]
+            f={x:sc([1,x],I(W[x]*prod(x-y for y in U if y!=x))) for x in U}
+            Jf={x:[0,0] for x in S}
+            for x in S:
+                for y in U: Jf[x]=add(Jf[x],sc(f[y],JP[x][y]))
+            common=det3([[f[x],sc(f[x],x),
+                          add(sc(Jf[x],G[t]),sc(Jf[t],-G[x]))] for x in U])
+            assert len(common)==4
+
+            noncyc=sc(binary_linprod(U,p),total)
+            late_proper_first=[0,0]
+            for x in U:
+                noncyc=add(noncyc,sc([0]+binary_linprod([y for y in U if y!=x],p),
+                                      -W[x]*(x-t)*G[x]))
+                late_proper_first=add(late_proper_first,sc(f[x],JP[t][x]*I(x)))
+
+            # Unit first. w_x=x*d_x on the proper measuring coordinates.
+            # z=w_t is pinned out of the two equations R3+z R2=0 and
+            # Q0+z Q1+z^2 Q2=0 without any division by R2 or z.
+            w={x:sc(f[x],I(x-t)) for x in U}
+            F={x:[0,0] for x in S}
+            a=[0,0]
+            for y in U:
+                a=add(a,sc(w[y],aw[y]))
+                for x in S: F[x]=add(F[x],sc(w[y],JP[x][y]))
+            R3=det3([[w[x],sc(w[x],x),F[x]] for x in U])
+            R2=det3([[w[x],sc(w[x],x),[JP[x][t]]] for x in U])
+            h=sc([1,t],I(PD(t)))
+            ell=(JP[t][t]+W[r]-r+t)%p
+            Q0=mul(h,F[t])
+            Q1=add(a,add(sc(h,ell),sc(F[t],-W[t])))
+            Q2=(aw[t]-W[t]*ell)%p
+            unit_first=add(add(mul(mul(R2,R2),Q0),sc(mul(mul(R2,R3),Q1),-1)),
+                           sc(mul(R3,R3),Q2))
+            assert [len(z) for z in (noncyc,late_proper_first,unit_first)]==[4,2,7]
+            vals=[binary_resultant(common,V,det) for V in (noncyc,late_proper_first,unit_first)]
+            assert all(vals),(r,omit,t,vals)
+            results=[a*b%p for a,b in zip(results,vals)]
+            cases+=1
+
+    assert (cases,results)==(120,[23688,18089,3567])
+    print("exterior unit mixed final gates:",p,cases,results)
+
+
 if __name__=="__main__":
+    import sys
+    if sys.argv[1:]==["--reverse-unit"]:
+        for p,R in ((1237,[184,435,507,731,803,1054]),
+                    (100279,[26138,39768,49844,50436,60512,74142])):
+            check_reverse_unit(p,R)
+        check_mixed_final(p,R)
+        raise SystemExit(0)
     for p,R in ((1237,[184,435,507,731,803,1054]),
                 (100279,[26138,39768,49844,50436,60512,74142])):
         check_seven(p,R)

@@ -8701,9 +8701,9 @@ write \(\lambda\) for the sole exterior dead label. The first
 proper live row is at least physical nine for all \(\lambda\),
 and at least eleven outside a finite algebraic set of
 \(\lambda\) not containing \(1\). A dead numerical unit is
-allowed; it is not the literal live terminal. The finite
-exceptions are not asserted infeasible, and this is not a
-new unrestricted stage bound.
+not the literal live terminal; its specialization is excluded
+in §§17.4–6. The finite exceptions are not asserted infeasible,
+and this is not a new unrestricted stage bound.
 
 ### 17.1. Actual exterior columns and physical availability
 
@@ -9031,3 +9031,301 @@ nine/ten contradictions carry over, with no
 positivity or interval hypothesis on \(\lambda\).
 No exclusion of that exceptional set is needed
 for the generic placement theorem.
+
+ ### 17.4. The actual exterior retap
+
+Use reverse physical order \(N=A^{\mathsf T},Y=I-C,g=b\). Set
+\(r=1-c_b,s=1-c_a\), \(S\) the four other proper reflected labels,
+\(\xi=1-\lambda\), \(H=X\prod_S(X-x)\), \(q=JH,\ I=Jq\). The exterior
+spectral detector makes \(F_6^-\) vanish at \(r,s\). The seven paid scalar
+tests on a true seventh pure give total numeric pools proportional to
+\(1/P'(x)\) at the eight roots of \(P=(X-\xi)(X-1)(X-r)(X-s)\prod_S(X-x)\).
+Only the zero read at the literal reflected origin has been removed:
+\(\xi=0\) still has its dead unit pool. Both \(r,s\) are individual reads,
+with normalized ratio \(\rho=g_rP'(r)/(g_sP'(s))\).
+
+For \(Z=\Delta X^6\) this gives \(\eta_s=\rho\eta_r\) where
+\(\eta_x=Z_x/g_x\). The marked input for \((X-r)H\) is zero
+through \(r\), so \(\eta_r=-J((X-r)H)(r)=I(r)\). Therefore
+the normalized primitive at \(x=r,s\) through degree six
+is \(Jp(x)+\eta_x[X^6]p\). Use the true sixth \(\Phi=\Delta H\).
+Before \(r\) it is \(-q(Y)g\), at \(r,s\) zero, and at each
+actual middle dead stage \(j\) it is \(H(r)g_rN_{jr}\).
+Thus, for \(M=H(r)g_r\sum_{r<j<s}N_{sj}N_{jr}/g_s\) in
+**physical** order, the true seventh \(N\Phi\) reads
+\[
+ (N\Phi)_r/g_r=-I(r)-\eta_r/6+q(r)^2/H(r),\quad
+ (N\Phi)_s/g_s=-I(s)-\eta_s/6+\omega_{s,r}q(r)+\omega_{s,s}q(s)+M .
+\]
+The \(r\)-diagonal is \(q(r)/H(r)\); the actual \(s\)-cardinals
+for \(r,s\) are \(H(X)(X-s)/(H(r)(r-s))\) and
+\(H(X)(X-r)/(H(s)(s-r))\). Put \(D=q/H\),
+\(K=(D(s)-D(r))/(s-r)\), \(F(x)=(1+K)I(x)-q(x)^2/H(x)\).
+Those cardinals give \(\omega_{s,r}q(r)+\omega_{s,s}q(s)=
+q(s)^2/H(s)+(\eta_s-I(s))K\), so the seventh pool ratio
+gives \(M=F(s)-\rho F(r)\).
+
+At \(\xi=0\) write the ratio as \(\rho_0\); in general
+\(\rho=\rho_0s(r-\xi)/(r(s-\xi))\). Adjacency therefore requires
+\(rs(F(s)-\rho_0F(r))+\xi(-rF(s)+\rho_0sF(r))=0\). The exact unit residual
+and linear coefficient are nonzero in all 30 ordered roles. Swapping
+\(r,s\) scales the equation by \(-1/\rho_0\), giving at most fifteen
+exterior clock values for adjacency, none the unit. Thus at the unit
+\(i_b\ge i_a+2\ge13\), leaving at most two dead rows after \(b\). This paid
+retap does not require late exterior taps to vanish.
+
+### 17.5. The remaining dead-unit inventory
+
+At the unit, the strict reverse crop of \(r\) has seeded labels \(0,S\)
+(four distinct proper in \(S\)) and at most two seed-zero extras; a dead
+unit has numerical \(Y=0\), not the literal origin. The [leading-clock
+lemma](DIRK14-CLOCK-SEED-RANK-AND-ACTUAL-SHARED-TUPLES.md#1-a-general-leading-two-seed-clock-lemma)
+gives two initial true proper seeds at distinct labels. The actual
+normalized row \(\beta=N_{r,:}/g_r\) integrates degree five and kills true
+pures through five. For \(P_S=\prod_S(X-x), H_r=(X-r)XP_S\), its seeded
+pools are the six-node cardinals \(\omega_x\). The actual \(\mathfrak
+w=\beta N-\beta(rI-Y)\) kills pures through four; its five scalar tests
+give pools \(\kappa/H_r'\), \(\kappa=\omega_r^2H_r'(r)\) by the real last
+column. Use \(d=\Delta X^2\). All fourth/fifth/sixth spaces below are
+genuine cropped word spaces.
+
+**Common trace tests.** For aligned proper reads \(f_x\) (the physical
+measurement seed normalized, and no remaining raw contribution in the
+tests), \(\mathfrak w f=0\) puts \(f_x/[x(x-r)]\) in degree at most two.
+Then \(\beta f,\beta Yf=0\) give the line \(V_r=X(X-r)Q_2\),
+\(Q_2=5X^2-5rX+r^2\), by the definite \(X(X-r)\) Gram. If \(\mathfrak w
+Yf=0\) is paid as well, the quotient is affine and the same Gram gives
+zero.
+
+A two-axis test uses two genuine fifth lifts in the kernel of scalar
+geometry (the literal origin is already zero). If fifth geometry has rank
+at least two, it has rank exactly two, and sixth rank at most three. Since
+the fifth image \(W\) is killed by \(\omega\) with no zero entry, it is not
+clock-invariant. Thus \(W=\langle z,Xz\rangle\) and sixth geometry is
+\(z\mathcal P_2\). The two fifth moments give
+\(z_x=(A+Bx)/(\omega_xP_S'(x))\). The actual \(JH(Y)g\) is sixth with no
+zero proper read, so all \(A+Bx\ne0\). Interpolate \(f|_S=z,\ f(0)=0\) in
+degree at most four. Correcting a fifth representative by the two true axes
+lifts the entire scalar input \(f(Y)g\), so \(Jf(Y)g\) is sixth as well.
+For \(G=JH,Jf\), the cofactor test is \(\sum_S\omega_xG(x)/(A+Bx)=0\). The
+cleared homogeneous cubic/quartic resultant fails in all 30 roles,
+including infinity. If the axes are fourth, the first two clean seeded
+labels \(x,y\) give rank two: \(p=X(X-x)(X-y),Xp\) match their marked
+inputs on those axes, and the true \(Jp,J(Xp)\) two-read determinant is
+nonzero in all 60 roles. This works for seed-zero axes.
+
+**No late unit.** The proper cubic pools are \(\Gamma/P_S'(x)\) by the
+three paid moments. For \(\Gamma\ne0\) and at most one active raw clock,
+mask it (or any one label) in \(\mathfrak w(Y-\tau)d=0\). The remaining
+three readings give the last diagonal of the inverse Gram for weights
+\(x(x-r)(x-\tau)\omega_x\) and require it zero. Its principal cofactor is
+nonzero: the first three scaled moments at five are \(0,1,-2\), by actual
+degree-five quadrature. For two distinct active raw clocks \(t,q\), the
+true sixth prefix is \(d\mathcal P_3(Y)+\mathbb R\Delta H\): the nonzero
+pools give four cyclic directions, and \(\Delta H=-JH(Y)g\) is independent
+by the active raw/seeded pairs. The fifth \((Y-t)(Y-q)d/\Gamma\) has scalar
+prefix \(f\) supported at the two unpaired clocks \(x,y\) with values
+\(1/(\omega_x(x-y)),1/(\omega_y(y-x))\). Its true sixth primitive
+correction has scalar profile \(Jf\), which would be proportional to \(JH\)
+at the paired clocks. All 180 crosses fail.
+
+Thus the pools are zero. No extra contradicts the first cubic. On each
+active block both rows kill the cubic (separate two blocks by \(\mathfrak
+w,\mathfrak w Y\)). Use causal same-clock subtraction to concentrate each
+head, preserving the word bank and its seed. The measured seed stays
+nonzero: if the earlier head was seeded, its raw mate cube must be nonzero
+by the original zero cubic pool and nonzero scalar pool; if earlier raw,
+the later seed stays nonzero. With one copy the trace \(V_r\) and the
+first-two actual fourth \(Jp\) contradict the 60-role cross test. Two
+distinct active pairs have true fourth axes \(d,Yd\), so the two-axis test
+applies.
+
+**One active proper block, two extras, zero pools.** This includes a silent
+unit spare. Concentrate \(d\) on its actual head, and normalize one clean
+seed per proper label. Any second nonzero clean seed in a double is cleared
+causally; a spare already seed-zero before its mate stays so. The fifth
+passive image \(W\) after removing \(d\) has rank two or three by the same
+first-two \(p,Xp\) argument, and sixth rank at most four. Its only possible
+eigenline is \(e_{\rm spare}-(\beta_{\rm spare}/\omega_t)e_t\) for proper
+spare clock \(t\), or the spare axis itself at \(t=0\) (then \(\beta_{\rm
+spare}=0\)). For rank two with such an eigenline a passive fourth outside
+it has \((Y-\nu)f\) in that line. Then at most one proper read survives off
+the spare fibre; \(\beta(Y-t)f=0\) kills it, contrary to the first-two
+nonzero actual \(Jp\) reads. Without an eigenline fourth passive rank is
+one; \(Z=Nd/d_u\) is nonzero at the actual second seeded proper row by its
+degree-two cardinal. The prefixes are \(\langle d,Z\rangle,\langle
+d,Z,YZ\rangle\). The [typed 1260-role
+transfer](#1610-the-final-one-active-case) uses precisely these grades,
+exact zero-seed initial moments and the actual final diagonal; a zero-clock
+spare is not a seeded role. For rank three with an eigenline quotient by it
+and \(d\): the effective proper \(t\)-read is \(f_t+(\beta_{\rm
+spare}/\omega_t)f_{\rm spare}\) when \(t\ne0\), preserving scalar inputs,
+so the two-axis test applies.
+
+For rank three without an eigenline, \(W+YW\) has rank four. The conditions
+\(Yz,Y^2z\in W\) cost at most one dimension each; the first three shifts of
+a nonzero choice are independent, else their span would contain an
+eigenline. True passive fifths and sixths are \(z\mathcal P_2,z\mathcal
+P_3\). For proper \(t\), the \(JH\) read is zero at the spare and nonzero
+at its same-clock primary, so \(z_{\rm spare}=0\). Any fifth-clean spare is
+impossible: its zero seed and degree-four primitive kill all earlier seeded
+pools, then \(Nd=0\) kills the individual dirty tap. Its diagonal cannot
+create any word, contradicting full \(E_{11}^-\). For \(t=0,z_{\rm
+spare}\ne0\), raw-zero sixths instead are \((Yz)\mathcal P_2\). The genuine
+fifths \(Yz,Y^2z\) give the same affine cofactor numerator for \(Yz\).
+Correcting its scalar interpolant only by \(d\) pays its \(Jf\). Both
+\(JH,Jf\) belong to this raw-zero sixth geometry, so the same binary
+resultant fails.
+
+**Late-unit rank and the single-copy cut.** If no proper raw cube is
+active, at least one unit cube is active: otherwise the shared affine trace
+makes \(d=0\). Then \(Yd\) is true fourth, raw-zero, and scalar on the
+strict prefix with \(f\propto V_r\) by the shared quadratic trace. More
+generally for any such fourth with \(\deg f\le4\), \(f,Xf,X^2f,Jf\) are
+actual raw-zero sixths (advance and subtract the true \(\Delta f\)). Here
+their four proper reads are independent in all 30 roles, so the raw sixth
+restriction is at most the line of \(d\). Two late sites would leave a
+sixth-clean one: either its cube is zero or two active unit cubes can be
+cleared at the later one by a causal same-clock shear. At a zero-seed
+sixth-clean row scalar degrees through five kill all earlier seeded taps,
+and \(Nd=0\) kills the only other possible raw tap, contrary to full
+\(E_{11}^-\).
+
+If a proper copy \(t\) is active and the unit silent, the proper cubic
+pools are again \(\Gamma/P_S'\). When \(\Gamma\ne0\), use the raw-zero
+fourth \((Y-t)d\): its scalar profile has \(f(0)=f(t)=0\) and values
+\(\Gamma/(\omega_xP_{S\setminus\{t\}}'(x))\) elsewhere. Its first three
+shifts have rank three off \(t\); \(Jf(t)\ne0\) in all 120 roles. The same
+sixth-rank contradiction rules this out. Its zero-pool alternative was
+proved above.
+
+With just one late unit \(j\), write the known proper cubic
+\(d_x/g_x=D_0\psi(x)\) with \(\psi=(X-r)Q_2\). The actual raw tap satisfies
+\(\beta_jd_j=-D_0r^3(\omega_0-r/12)\ne0\). On fourth geometry the two rows
+\(\beta Y\) and \(\mathfrak w-(\mathfrak w_j/\beta_j)\beta\) are
+independent: dependence makes \(\mathfrak w_x/\omega_x\) affine, whose
+square in the definite \(X(X-r)\) rule has zero integral by the cofactor
+identity. The raw read is determined by \(\beta\); thus the actual fourths
+are \(d,Yd\). The leading proper \(u,v\) calibrate the affine \((\Delta
+X^3)/d,Nd/d\) using true moments one and two and the actual diagonal. If
+the unit occurs next, its two positive input moments \(0,d_j\) give
+\((\Delta X^3)_j/d_j=u+v\), contrary to the affine value at zero. Otherwise
+the third proper actual row has the three positive input moment solve
+through degree three and fails its \(Nd\) fit. All guards are exact in
+these 360 and 720 roles, retaining current-column values.
+
+Finally with both mixed raw cubes active but **all** actual cubic pools
+(including the unit pool) zero, \(d,Yd\) give two fourth axes after proper
+concentration; the unit axis already has zero seed. The shared two-axis
+test excludes this.
+
+The [same exact replay](dirk14-external-clock-replay.py) has mode
+`--reverse-unit`, using the split monic role lift of §13. Thus a remaining
+unit case has two late dead, so \(i_b=13,\ i_a=11\), with one middle stage.
+The late sites are one unit and one proper, both with nonzero actual
+reflected cubics and a nonzero actual reflected cubic pool vector.
+
+### 17.6. The last mixed pair at the dead unit
+
+In this crop let \(t\in S\) be the late proper
+copy, \(U=S\setminus\{t\}\), and \(G=J(XP_S)\).
+The three paid cubic moments give pools
+\(M(x)/(XP_S)'(x)\) on \(0,S\), \(M=A+BX\ne0\).
+At least four pools survive, so \(d\mathcal P_3(Y)\)
+has rank four. With \(\Delta(XP_S)=-G(Y)g\)
+this fills the true sixth prefix: a cyclic
+vector zero on the proper raw is zero at
+its seeded mate, where \(G(t)\ne0\). The true
+fifth \(Y(Y-t)d\) is scalar there with
+\(f_0(0)=f_0(t)=0\), \(f_0(x)=M(x)/(\omega_xP_U'(x))\)
+on \(U\). The entire raw-zero sixth geometry
+is \(\langle f_0,Xf_0,G\rangle\). The true
+scalar fifth lift pays \(Jf_0\) and gives
+\[
+ \mathcal C=\det_{x\in U}[f_0(x),xf_0(x),G(t)Jf_0(x)-Jf_0(t)G(x)]=0 .
+\]
+If fifths were not cyclic, their rank would
+be four and their two raw reads rank two,
+by \(d,Yd\). A second raw-zero fifth has
+profile \(C_0f_0+C_1Xf_0+C_2G\).
+Its \(\beta\) test gives \(C_1B+C_2T=0\),
+\(T=\sum_S\omega_xG(x)\). Its \((Y-t)\)-advance
+has zero \(t\)-read, so in sixth geometry is
+\(f_0\) times an affine polynomial. A zero
+of \(M\) on \(U\) forces \(C_2=0\), then
+\(B\ne0\) forces \(C_1=0\), impossible.
+Otherwise the top divided difference gives
+\(C_1+C_2\sum_U\omega_x(x-t)G(x)/M(x)=0\);
+\(C_2\ne0\), so
+\[
+ \mathcal N=T\prod_U M(x)-
+ B\sum_{x\in U}\omega_x(x-t)G(x)\prod_{y\in U\setminus\{x\}} M(y)=0 .
+\]
+Its homogeneous cubic/cubic resultant with
+\(\mathcal C\) is nonzero. Hence fifths are
+\(d\mathcal P_2(Y)\), and true clock advance
+and independence through \(Y^3d\) give
+fourths \(d\mathcal P_1(Y)\).
+
+Both raw sites follow all four seeded proper sites \(u,v,w,x\). Use the
+[actual cyclic first-four
+tests](https://github.com/dzhang314/RKResearch/blob/bc82e9f20/ai-generated/research/DIRK14-SIX-SHARED-THREE-EXTRAS.md#the-first-four-actual-proper-reads)
+and [exact
+guards](https://github.com/dzhang314/RKResearch/blob/bc82e9f20/ai-generated/research/dirk14-six-shared-zero-clock-replay.py);
+these use only the actual affine fourth and quadratic fifth ratios, not
+their older pool count. \(u,v\) precede both raws, and no \(u,v,w\) is
+fifth-clean by the short hull. A raw \(h\) before \(w\) gives \(\Delta
+X^3/d=u+v\) by its two seeded positive moments. Two such distinct raws
+would make the affine ratio constant, contrary to \(3u/2\) at \(u\). For
+\(h=u,v\) the leading reads and nonzero half factors contradict it; for
+\(h=w\) a causal same-clock subtraction would make \(w\) prematurely
+fifth-clean. Otherwise the before-third two tests at \(w\) use the \(\Delta
+X^4/d,N(Y-h)d/d\) ratios determined at \(u,v,h\). If the first raw is
+between \(w,x\), its marked hull \(X(X-u)(X-v)(X-w)\) has zero fifth read
+there and nonzero at each earlier seeded mate, so \(h\) cannot duplicate
+those clocks. The after-third tests are the actual \(Nd\) error at \(w\)
+and \(N(Y-h)d\) error at the first raw, with its diagonal killed. The
+proper/zero guards are \(46939,99022\) and \(92741,42480\) at \(100279\).
+There is no second earlier raw input and no division by the fourth seeded
+cube.
+
+**Proper raw first.** The true fourth \((Y-t)d\) is scalar through this raw
+with \(f(0)=f(t)=0,\ f(x)=f_0(x)/x\) on \(U\). Its fifth primitive
+correction is \(Jf(Y)g\) there, including the current column. The cyclic
+multiplier vanishes at the active raw \(t\), so \(Jf(t)=0\) at its seeded
+mate. This linear form has nonzero resultant with \(\mathcal C\).
+
+**Unit raw first.** Write \(w_x=xd_x\) at seeded proper clocks, \(z=w_t\),
+and \(\phi=\phi_0+zL_t\) the anchored interpolant, with \(L_t\) the
+cardinal on \(0,S\). The fifth \(N(Yd)-\Delta\phi\) is \(J\phi(Y)g\)
+through the first raw unit. Its cyclic multiplier vanishes at zero, hence
+\(J\phi(x)=q_1(x)w_x\) on the seeded sites for affine \(q_1\). At the last
+raw proper \(j\) the only new \(Yd-\phi(Y)g\) input is its own \(td_j\).
+Its actual fifth read \(tN_{jj}d_j\) gives \(q_1(t)=N_{jj}\), so
+\(J\phi(t)=N_{jj}z\) even at \(z=0\). On \(U\) the affine relation gives
+\(R_3+zR_2=0\), \(R_3=\det_U[w,Xw,J\phi_0]\), \(R_2=\det_U[w,Xw,JL_t]\),
+with no division.
+
+Because \(j\) is last before the receiver,
+\(\mathfrak w_j=\beta_j(N_{jj}+\omega_r-r+t)\);
+the proper pool gives \(t\beta_jd_j=M(t)/P_S'(t)-\omega_tz\).
+With \(a_x=\kappa/H_r'(x)\), multiplying the
+true \(\mathfrak w Yd=0\) by \(z\) yields
+\[
+ Q_0+zQ_1+z^2Q_2
+ =z\sum_{x\in S}a_xw_x+
+ (M(t)/P_S'(t)-\omega_tz)
+ [J\phi_0(t)+z(JL_t(t)+\omega_r-r+t)]=0 .
+\]
+The necessary sextic \(R_2^2Q_0-R_2R_3Q_1+R_3^2Q_2=0\)
+is valid also at \(R_2=0\). Its homogeneous
+resultant with \(\mathcal C\) is nonzero.
+
+The [same replay](dirk14-external-clock-replay.py) tests 120 ordered roles
+at \(100279\), products \([23688,18089,3567]\) for the noncyclic,
+proper-first and unit-first resultants. There is no division by a vanishing
+seeded read or omitted projective chart. This excludes only \(\lambda=1\)
+in the exact real width-twenty, live-literal-origin, \(m=5,e=4\),
+twelve-dead chart without dead numerical zero. No conclusion is drawn about
+the other exterior clocks, the finite exceptional set, or the unrestricted
+stage interval.

@@ -927,13 +927,18 @@ if '--two-escape-proper-sole-local-repeat' in _host_args:
 
 
 def _proper_double_anchor_norm(mod,P0):
-    """One padded half-root test in the monic reflected fifth-read algebra."""
+    """Prime-field interface retained for the earlier consumers."""
+    return int(_proper_double_anchor_resultant(mod,P0))%mod.get_modulus()
+
+
+def _proper_double_anchor_resultant(mod,P0):
+    """One padded half-root test over a prime or a finite residue extension."""
     from functools import lru_cache
     from sympy import Poly
-    p=mod.get_modulus()
+    K=mod.get_domain()
     t=mod.gens[0]
-    pp=lambda a:Poly(sum(x*t**i for i,x in enumerate(a)),t,modulus=p)
-    assert mod.degree()==3 and mod.LC()==1 and len(P0)<=6 and not P0[0]%p
+    pp=lambda a:Poly(sum(x*t**i for i,x in enumerate(a)),t,domain=K)
+    assert mod.degree()==3 and mod.LC()==1 and 2<=len(P0)<=6 and pp(P0[:1]).is_zero
     zero,one,xi=pp([0]),pp([1]),pp([1,-1])
 
     def M(x,y):
@@ -948,7 +953,7 @@ def _proper_double_anchor_norm(mod,P0):
     px=E(P0)
     den=M(xi,px)
     assert den.gcd(mod).degree()==0
-    nu=pp([pow(int(P0[1])%p,-1,p)])
+    nu=pp([P0[1]]).invert(mod)
     F0=[0,-1,20,-120,300,-330,132]
     mu=M(-E(F0)-M(nu,px),den.invert(mod))
     num=[pp([x])for x in F0]
@@ -974,7 +979,7 @@ def _proper_double_anchor_norm(mod,P0):
 
     U=det(63)
     assert U.gcd(mod).degree()==0
-    return int(mod.resultant(U))%p
+    return mod.resultant(U)
 
 
 def two_escape_proper_sole_local_distinct():
@@ -1308,10 +1313,31 @@ if '--two-escape-proper-two-local' in _host_args:
     two_escape_proper_two_local_final_host()
 
 
+def _proper_late_two_living(ops,a,l,v,y,z,q):
+    X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result=ops
+    H0=interp([l,v],lambda x:Phi(x,a))
+    J=poly((X-l)*(X-v))
+    H=H0-J*(moment(roots,H0,a)*inv(moment(roots,J,a))%p)
+    A=lambda x:(x-q)*(Phi(x,a)-H.eval(x))%p
+    B=lambda x:(x-l)*Phi(x,a)%p
+    return (A(y)*B(z)-A(z)*B(y))%p
+
+
+def _proper_late_mixed(ops,a,l,c,d,y,q):
+    X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result=ops
+    K=poly((X-l)*(X-c)*(X-d))
+    J=interp([l,c,d],lambda x:Phi(x,a)*(x-q))
+    ze=lambda x:(K*J.eval(x)-J*K.eval(x)).exquo(poly(X-x))
+    L=sum((ze(x)*(M1(x,a)*inv(M(x,a)*Dp.eval(x))%p)
+           for x in roots),poly(0))
+    C=ze(y)*poly(X-l)-K*(Phi(y,a)*(l-q))
+    return result(L,C,2,3)
+
+
 def two_escape_proper_two_local_late_zero():
     """Physical 17 or 18 is the living numerical zero."""
-    (X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result
-     )=_proper_lobatto_pool_ops()
+    ops=_proper_lobatto_pool_ops()
+    X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,beta,q_of,moment,result=ops
 
     z0,z1,z2=[],[],[]
     for a,l,c,d,w in permutations(roots):
@@ -1331,12 +1357,7 @@ def two_escape_proper_two_local_late_zero():
     two,one,both=[],[],[]
     for a,l,v,y,z in permutations(roots):
         q=q_of(a,1,l)
-        H0=interp([l,v],lambda x:Phi(x,a))
-        J=poly((X-l)*(X-v))
-        H=H0-J*(moment(roots,H0,a)*inv(moment(roots,J,a))%p)
-        A=lambda x:(x-q)*(Phi(x,a)-H.eval(x))%p
-        B=lambda x:(x-l)*Phi(x,a)%p
-        two.append((A(y)*B(z)-A(z)*B(y))%p)
+        two.append(_proper_late_two_living(ops,a,l,v,y,z,q))
 
         # Now z is the missing early proper node and the two marks are mixed.
         ys=[a,l,v,y]
@@ -1350,13 +1371,7 @@ def two_escape_proper_two_local_late_zero():
 
     for a,l,c,d,y in permutations(roots):
         q=q_of(a,1,l)
-        K=poly((X-l)*(X-c)*(X-d))
-        J=interp([l,c,d],lambda x:Phi(x,a)*(x-q))
-        ze=lambda x:(K*J.eval(x)-J*K.eval(x)).exquo(poly(X-x))
-        L=sum((ze(x)*(M1(x,a)*inv(M(x,a)*Dp.eval(x))%p)
-               for x in roots),poly(0))
-        C=ze(y)*poly(X-l)-K*(Phi(y,a)*(l-q))
-        both.append(result(L,C,2,3))
+        both.append(_proper_late_mixed(ops,a,l,c,d,y,q))
     nonzero=tuple(prod(z)%p for z in (two,one,both))
     assert all(len(z)==120 for z in (two,one,both)) and nonzero==(484,1242,19)
     print("proper late numerical-zero distinct cross p1277:",*nonzero)
@@ -1502,6 +1517,164 @@ if '--two-escape-proper-two-local-raw-zero' in _host_args:
     two_escape_proper_two_local_late_zero()
     two_escape_proper_two_local_distinct_zero()
     two_escape_proper_two_local_repeated_zero()
+
+
+def two_escape_proper_two_local_living_repeated(ops):
+    """Genuine repeated checkpoint at a proper second host."""
+    from sympy import Poly, symbols
+    from sympy.polys.agca.extensions import FiniteExtension
+
+    X,p,poly,inv,D,Dp,roots,interp0,L,Q0,M,M1,F,Beta,q_of,moment,result=ops
+    E=symbols("E")
+    J2=lambda z,a,s:((z-s)*M(z,a)-2*M1(z,a))%p
+    dprod=lambda xs,z:prod(z-y for y in xs if y!=z)
+    for i in range(11):
+        assert (inv(42)+sum(Beta(z)*pow(z,i,p) for z in roots))%p==inv(i+2)
+
+    class ResidueField(FiniteExtension):
+        # Exact divisions in the residue field, not its polynomial ring.
+        def exquo(self,a,b):
+            return a/b
+        quo=exquo
+
+    def interp(domain,knots,values):
+        return sum((Poly(prod(X-y for y in knots if y!=z),X,domain=domain)
+                    .mul_ground((v*domain.convert(inv(dprod(knots,z)))).as_expr())
+                    for z,v in zip(knots,values)),Poly(0,X,domain=domain))
+
+    def half_root(B3,P0):
+        assert B3.eval(1)!=0 and P0.degree()<=5
+        return _proper_double_anchor_resultant(B3.monic(),[P0.nth(i) for i in range(6)])
+
+    base=ResidueField(Poly(E,E,modulus=p))  # convenient common linear residue field
+    tests=[[] for _ in range(8)]
+    extension_count={1:0,2:0}
+    for a,u,t,s,x in permutations(roots):
+        q=q_of(a,u,t)
+        assert (2*t-a)%p
+        assert (t-a)*inv(4*(t-q))%p and (4*x-2*a)%p
+        Q=lambda z:(z-u)*(z-t)%p
+        B=lambda z:(z-s)*(z-q)%p
+        psi=lambda z:(F(z,a)*inv(z-s)-(z-a))%p
+        tests[0].append((-x*x*(6*x*x-15*a*x+10*a*a)*inv(6*a*a)
+                         +20*(x-s)*L(x,a)*inv(a*a))%p)
+        tests[1].append(J2(x,a,s))
+        knots=[u,t,x]
+
+        def atom(domain,ks,gv,z):
+            cv=domain.convert
+            if z in (a,s):
+                fit=sum((v*cv(psi(y)*prod(z-j for j in ks if j!=y)
+                              *inv(dprod(ks,y))%p) for y,v in zip(ks,gv)),domain.zero)
+                return -fit*cv(inv(M(z,a)))
+            return -4*gv[ks.index(z)]*cv(inv(z*(z-a)*(z-s)))
+
+        # Both distinct taps raw: the affine interpolation psi on u,t survives
+        # cancellation at every proper probe node.
+        raw_proper=[a,u,t,s]
+        tests[2].append(int(sum((atom(base,[u,t],[base.one]*2,z)
+                                 *base.convert(J2(z,a,s)*inv(dprod(raw_proper,z))%p)
+                                 for z in raw_proper),base.zero).as_expr())%p)
+
+        dual=[int(sum((atom(base,knots,[base.convert(int(i==j)) for j in range(3)],z)
+                                  *base.convert(J2(z,a,s)*inv(dprod(roots,z))%p)
+                                  for z in roots),base.zero).as_expr())%p for i in range(3)]
+
+        def shapes(domain,gv):
+            cv=domain.convert
+            vz={z:atom(domain,knots,gv,z) for z in roots}
+            knots0=[0]+[1-z for z in roots]
+            P0=interp(domain,knots0,[domain.zero]+[
+                vz[z]*cv(inv(dprod(roots,z)*Beta(z))) for z in roots])
+            B3=interp(domain,roots,[-vz[z]*cv(J2(z,a,s)) for z in roots])
+            return B3,P0
+
+        # Both marks: the affine line kernel fixes the model up to scale.
+        c0=sum(dual)%p
+        c1=sum(j*v for j,v in zip(knots,dual))%p
+        gv=[base.convert((c0*z-c1)%p) for z in knots]
+        assert all(gv)
+        B3,P0=shapes(base,gv)
+        tests[3].append(int(B3.eval(1))%p)
+        tests[4].append(int(P0.nth(1))%p)
+        tests[5].append(int(half_root(B3,P0))%p)
+
+        # Only x is necessarily marked: V12=0 fixes eta; the cleared moment
+        # gives a unit-leading quadratic in the unknown raw clock E.
+        eta=2*a*(a-q)*(x-s)*inv(Q(a)*(4*x-2*a))%p
+        T=lambda z:(B(z)-eta*Q(z))%p
+        raw_poly=Poly(sum(c*T(z)*prod(v-E for v in knots if v!=z)
+                           for z,c in zip(knots,dual)),E,modulus=p)
+        assert raw_poly.degree()==2 and raw_poly.discriminant()%p
+        assert raw_poly.gcd(Poly(prod(E-z for z in knots),E,modulus=p)).degree()==0
+        tests[6].append(int(raw_poly.LC())%p)
+        for factor,multiplicity in raw_poly.factor_list()[1]:
+            assert multiplicity==1 and factor.degree() in (1,2)
+            extension_count[factor.degree()]+=1
+            K=ResidueField(factor.monic())
+            e=K.generator
+            gv=[K.convert(T(z))*prod((K.convert(v)-e for v in knots if v!=z),
+                                      start=K.one) for z in knots]
+            B3,P0=shapes(K,gv)
+            norm=half_root(B3,P0)
+            tests[7].append(int(factor.monic().resultant(Poly(norm,E,modulus=p)))%p)
+
+    counts=tuple(len(group) for group in tests)
+    outs=tuple(prod(group)%p for group in tests)
+    assert counts==(120,120,120,120,120,120,120,162) and extension_count=={1:84,2:78}
+    assert outs==(490,999,1048,1193,591,1028,1216,660)
+    print("Proper two-local living origin repeated 13/14 p1277:", counts, outs,
+          extension_count)
+
+
+def two_escape_proper_two_local_living_distinct(ops):
+    """Distinct checkpoint with proper or nonordinary second host."""
+    X,p,P,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,Beta,q_of,moment,result=ops
+    hull=lambda zz:P(prod(X-z for z in zz))
+    invprod=lambda zz,v:inv(prod(v-z for z in zz if z!=v))
+    O=[[],[],[],[]]
+    for a,u,t,l,x in permutations(roots):
+        s=l
+        O[0].append(((2-a)*s-a+(x-1)*inv(1-a)*(s*s+(2-3*a)*s+a*a-a))%p)
+        K=a,u,t,x
+        affine=lambda z:(Phi(u,a)*inv(u-s)*(z-t)-Phi(t,a)*inv(t-s)*(z-u))*inv(u-t)%p
+        O[1].append(moment(K,interp((u,t),affine),a))
+        O[2].append((x+1-2*a)%p)
+        # Raw host q, other checkpoint l; one marked living x.
+        q=q_of(a,u,t)
+        Q=lambda z:(z-u)*(z-t)
+        R=lambda z:z-q
+        AA=(u,t,l)
+        K3=hull(AA)
+        # polynomial with variable raw e. Interpolation times C_e=prod(z-e)
+        K=lambda y:sum((P(prod(z-X for z in AA if z!=v))*(Phi(v,a)*R(v)
+                        *prod(y-z for z in AA if z!=v)*invprod(AA,v)%p) for v in AA),P(0))
+        num=sum((K(y)*(M1(y,a)*inv(M(y,a))*invprod(roots,y)%p) for y in roots),P(0))
+        E=P((x-q)*Q(X)*(x-X))*K(x)-Phi(x,a)*P((x-q)*Q(X)*R(x)-(X-q)*R(X)*Q(x))*(-K3)
+        E=E.exquo(P(X-x))
+        O[3].append(result(num,E,2,4))
+    out=tuple(prod(v)%p for v in O)
+    assert all(len(v)==120 for v in O) and out==(1160,916,166,691)
+    print('Proper two-local distinct living-origin checkpoint p1277:', *out)
+
+
+def two_escape_proper_two_local_living_late(ops):
+    """Reuse the two marked-living decoders at a proper tail host."""
+    X,p,poly,inv,D,Dp,roots,interp,L,Q0,M,M1,Phi,Beta,q_of,moment,result=ops
+    two=[_proper_late_two_living(ops,a,l,v,s,y,q_of(a,l,s))
+         for a,l,v,s,y in permutations(roots)]
+    both=[_proper_late_mixed(ops,a,l,c,d,s,q_of(a,l,s))
+          for a,l,c,d,s in permutations(roots)]
+    products=tuple(prod(w)%p for w in (two,both))
+    assert len(two)==len(both)==120 and products==(691,712)
+    print("Proper two-local living origin late host p1277:", *products)
+
+
+if '--two-escape-proper-two-local-living-origin' in _host_args:
+    _living_ops=_proper_lobatto_pool_ops()
+    two_escape_proper_two_local_living_repeated(_living_ops)
+    two_escape_proper_two_local_living_distinct(_living_ops)
+    two_escape_proper_two_local_living_late(_living_ops)
 
 
 def two_escape_five_critical():

@@ -17985,3 +17985,120 @@ lifts after restoring the two paid fourth inputs. Its extra
 sites, including an unmeasured or seed-zero old \(a\), are exactly
 the proper raw roles of §18.42. That shared test excludes the
 bank, with no new arithmetic.
+
+
+### 18.56. In the six-proper live-origin chart, the first proper weighted row is at least twelve
+
+**Scope.** Keep the exact real ordinary DIRK14 width-twenty mask of
+§18: twelve dead weights on the six proper clocks and a live literal
+forward origin. We finish physical eleven. This does not improve the
+unrestricted 20–21 interval.
+
+By §§18.34, 18.51 the current \(a\) repeats and \(M=0\). First suppose
+there is exactly one active strict cubic block. Concentrate it on the
+true third head \(d\), physically second, and focus the actual
+\(\beta\)-taps on \(D=S\setminus\{a\}\). Both raw rows ignore the head;
+the five \(D\)-seeds survive by \(\omega_x\ne0\). All changes carry the
+actual word flags and leave the current unchanged. If no passive
+old-\(a\) seed survives, use §§18.52–54. Otherwise there are six seeded
+proper labels and two passive extras. No assumption on the strict
+old-\(a\) scalar pool \(B_a\) is needed.
+
+**Lower ranks and the fifth-only lift.** The rank and eigen-axis
+reductions of §18.46 use the true physical-three \(Ad\)-read, the
+two-hull floor and the three-hidden rank-one veto of §16.7a. They work
+here with the five actual \(D\)-seeds: a passive eigenline is zero at
+every \(D\)-measurement by \(\beta\), so removing it uses a true
+coordinate lift and does not discard a \(D\)-seed. Without a fourth
+axis, passive fifth rank at most two gives the actual typed 1260 flags
+\((d,Ad),(d,Ad,CAd)\). Removing one eigenline leaves fifth rank two
+(by the two-hull floor for a fourth removal, by saturation otherwise).
+A further eigenline gives the three-hidden §16.7a or four-hidden
+§18.34 veto. With no further eigenline the bank is
+\(z\mathcal P_1,z\mathcal P_2\) at grades five and six. Two fourth
+lifts give §18.42. If the extra lift \(e\) is fifth-only, the genuine
+fourth projects to a nonzero constant multiple of \(z\) (its clock
+advance is still in \(z\mathcal P_1\)); choose such a fourth \(Z\).
+The kernel on fourths after removing \(d,e\) is just the dirty line.
+
+Clear later passive seeds as in §18.42 and let \(R\) be the first four
+proper seeded passive clocks, \(T\) their first three. The sixth
+\(JK_R\), \(K_U=XP_U\), is paid by the two genuine hidden inputs.
+If one active raw clock occurs through the fourth read, mask it
+in \(Z\); its true fifth fits degree four on the whole cut and the
+two affine ratios give §18.46's 15-role refund. If none occurs, the
+true \(z,Cz\) fits give the two quadratic-fit quartics and the same
+60/90/540 tests according to the actual \(e\)-mark. Neither case uses
+later raw reads or requires a seeded mate.
+
+**Two active raws at the fourth cut.** Their clocks are off \(R\),
+by the nonzero \(JK_R\) reads and the two roots in its multiplier.
+There are seven passive proper sites after the two hidden removals.
+If all six proper seeds survive there is only one extra; if both
+raw clocks were in \(D\), at most one could be outside \(R\).
+Thus the two clocks are \(a,\tau\), with
+\[
+ z_x=\frac{JK_R(x)}{(x-a)(x-\tau)}\quad(x\in R)
+\]
+up to scale, and the hidden \(e\) at \(a\) carries the entire old
+passive \(a\)-seed.
+
+If a raw \(\eta\) precedes the third passive seed, take
+\(K_{\{a,x,y\}}\) through the cut just before that seed, where \(x,y\)
+are the first two passive labels. The hidden \(e\)-mark vanishes;
+matching the true dirty input pays its fifth. The affine multiplier
+has root \(\eta\), so \((X-\eta')JK_{\{a,x,y\}}/JK_R\bmod P_{\{x,y\}}\)
+is constant, with \(\eta'\) the other raw. As in §18.42, the scaled
+primitives reduce to \(X^5\) and \(- (\sum R)X^5\) in the monic
+quotient modulo 5; the coefficient of \(X\)
+is \(-1/\sum R\ne0\). Both raws are therefore after \(T\). If \(e\)
+is also after \(T\), the paid \(JK_T\) fifth gives the same prohibited
+quadratic coefficient as §18.42.
+
+If \(e\) is between the second and third seeds, their first-two
+cubic hull \(Q=X(X-x)(X-y)\) gives the actual fourth ratio
+\(JQ(x)z_y-JQ(y)z_x=0\). If \(e\) precedes the second seed, the
+first two distinct seeded nonaxis clocks are \(a,x\).
+Their true cubic-hull fourth fixes the actual seed-divided read
+\(Z_e=z_x J[X(X-a)(X-x)](a)/J[X(X-a)(X-x)](x)\):
+a fourth with the same passive projection differs only by \(d\).
+Fit \(Z\) on \(0,a,T\) with that read, matching only the true dirty
+input; both raws are later. The true degree-four fit \(p\) must give
+\(Jp/z\) affine on \(T\). The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode `--physical-eleven-fifth-only-two-raws` checks these two 360-role
+conditions, respectively products \(86886,72881\) at \(100279\),
+with short-cubic guards \(62866,62866\) and \(JK_R\) guard \(22445\).
+All earlier replay modes are unchanged.
+
+**Saturated without an eigenline.** In \(z\mathcal P_2,z\mathcal P_3\),
+§18.46's scalar-pool annihilator forces two nonaligned pairs, using
+\(\beta(C-a)\) rather than any division by \(B_a\). If both are on
+\(D\), its remaining chronology and last-column tests have the
+same seeded old \(a\), with actual taps \(B_a,\kappa/H'(a)-\delta^2\),
+and the same true dirty compensation even if the dirty clock is \(a\).
+Otherwise one pair is at \(a\) and the other at \(\tau\). Clear the
+later \(a\)-read of \(z\) by the earlier one, or use the earlier
+read if already zero. Nonalignment leaves this sixth-clean site
+\(c\) with nonzero seed. Normalize and take
+\(\ell=e_{11}^{\mathsf T}-e_c^{\mathsf T}\). Its advance kills
+fifths and has scalar pools \(L/H'\) with scalar \(L\), by the
+actual degree-five tests. The true fifth \((C-a)(C-\tau)z\) fits
+\(p\) through the current by restoring the dirty mark. If
+\(\deg p\le5\), its real sixth forces \(Jp=pq_1\) on \(0,S\) and
+hence identically, by the two contrast roots. The nonzero anchored
+\(p\) would be monomial despite its proper roots. Its nonzero
+degree-six coefficient therefore makes \(L=0\). The two true
+\(\ell A z,\ell A Cz\) tests then kill the paired \(z\)-sums,
+leaving only opposite taps at the two clean \(a\)-sites.
+The resulting invariant seed-zero row contradicts full \(E_{11}^+\).
+
+**Census.** There is an active strict block by \(d_2\ne0\).
+This proves the one-active case; two are §18.55. Let \(m\ge1\)
+be the number of strict old-current copies. The five labels on
+\(D\) have \(4-m\) extras; every \(D\)-singleton is silent by the
+zero cubic pool. With \(m=1\), an active old \(a\) is §18.35;
+a silent old \(a\) with at least three active blocks has exactly
+three active \(D\)-doubles, §18.37. With \(m\ge2\), at least three
+requires \(m=2\), active \(a\) and two active \(D\)-doubles, §18.49.
+Earlier rows are already excluded in §18.31. Thus twelve is
+the bound on the first proper weighted row in this exact mask.

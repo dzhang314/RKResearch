@@ -5112,3 +5112,41 @@ if '--physical-eleven-seedless-a-last' in __import__('sys').argv[1:]:
             assert (n,[guards,result]) == (60,expected)
             print("physical eleven, seedless old a last:",p,n,[guards,result])
     seedless_a_last()
+
+
+if '--physical-eleven-fifth-only-two-raws' in __import__('sys').argv[1:]:
+    from itertools import combinations
+    p = 100279
+    S = [26138, 39768, 49844, 50436, 60512, 74142]
+    inv, hull, _, card, J, det, *_ = helpers(p, S)
+    tests = [[], []]
+    guard = 1
+    for R in combinations(S, 4):
+        a0, a1 = [x for x in S if x not in R]
+        K = hull([0, *R])
+        z = {x: J(K, x) * inv((x-a0)*(x-a1) % p) % p for x in R}
+        assert all(z.values())
+        guard = guard * prod(J(K, x) for x in R) % p
+        for a in (a0, a1):
+            for T in combinations(R, 3):
+                L = {x: card([0, a, *T], x) for x in [a, *T]}
+                for x, y in combinations(T, 2):
+                    Q = hull([0, x, y])
+                    qx, qy = J(Q, x), J(Q, y)
+                    cross = (qx*z[y]-qy*z[x]) % p
+                    assert qx*qy and cross
+                    tests[0].append((cross, qx*qy))
+                for x in T:
+                    Q = hull([0, a, x])
+                    qa, qx = J(Q, a), J(Q, x)
+                    assert qa*qx
+                    m = {a:qa*inv(qx)*z[x] % p, **{t:z[t] for t in T}}
+                    jfit = {t:sum(J(L[y], t)*m[y] for y in [a, *T]) % p for t in T}
+                    cross = det([[z[t], t*z[t] % p, jfit[t]] for t in T]) % p
+                    assert cross
+                    tests[1].append((cross, qa*qx))
+
+    out = [len(v) for v in tests], [[prod(t) % p for t in zip(*v)] for v in tests]
+    assert out == ([360, 360], [[86886, 62866], [72881, 62866]])
+    assert guard == 22445
+    print("one-active fifth-only, two early raw clocks:", p, guard, *out)

@@ -383,7 +383,7 @@ theorem ResidualBand.anchored_matrix_transfer_with_final_basis_of_clock_subspace
   exact P.anchored_matrix_transfer_with_final_basis_of_width_charge anchor origin units top tri
     (by omega) a₀ ac last width (Or.inl large) read dimC Stable good stay enough hlt vis noPred hidden pair
 
-private theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis_of_width_charge
+theorem ResidualBand.anchored_supported_matrix_transfer_with_final_basis_of_width_charge
     {K : Type*} [Field K] {d g a b p c : ℕ} (P : ResidualBand K d g)
     (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
     (units : ∀ k : ℕ, 0<k → k≤d → (k:K)≠0) (top : P.TopPaid)

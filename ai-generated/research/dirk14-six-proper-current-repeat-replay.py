@@ -4882,3 +4882,19 @@ if '--physical-eleven-one-active' in __import__('sys').argv[1:]:
             print("saturated one-active zero adjoint pools:",p,*zero)
             assert nonzero == (120,43,[74009,8613,1521])
             print("saturated one-active last measured nonzero adjoint:",p,*nonzero)
+
+
+if '--physical-eleven-global-missing-singleton-retap' in __import__('sys').argv[1:]:
+    for p, S, expect in (
+        (1237, [184,435,507,731,803,1054], [939,33,226]),
+        (100279, [26138,39768,49844,50436,60512,74142], [10991,21935,90037]),
+    ):
+        _,_,ev,_,_,_,_,_,_,G,W,_ = _physical_thirteen_clock_bank(p, S)
+        D=[1,-27,225,-825,1485,-1287,429]
+        assert len(set(S))==6 and 0 not in S and 1 not in S
+        assert all(ev(D,x)==0 for x in S)
+        vals=[(G[a]*W[y,x]-G[y]*W[a,x])%p for a,y,x in permutations(S,3)]
+        assert len(vals)==120 and all(vals)
+        result=[prod(G.values())%p,prod(W.values())%p,prod(vals)%p]
+        assert result==expect
+        print("globally missing cubic, pinned singleton retap:",p,120,result)

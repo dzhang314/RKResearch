@@ -16979,3 +16979,133 @@ and the \(120\) nonzero-pool rank-43 roles give
 \([74009,8613,1521]\). The simplex evaluations in degrees
 seven and eight are coefficient-space checks by the
 binomial-polynomial basis; all minors and scalar units lift by §13.
+
+### 18.47. A missing strict cubic label does not save the third-level chart
+
+Keep the exact six-proper live-origin width-twenty mask, first proper
+weighted stage eleven at \(a\), \(M\ne0\), active old \(a\), and
+exactly three varied fibres through that stage with a third level.
+Sections 18.44–45 handle full strict cubic support. Otherwise the
+nonzero scalar taps at \(a\) and the active old \(a\) give all six
+proper clocks strictly. A missing strict cube label \(y\) must satisfy
+\(M(y)=0\); it is unique and is not \(a\). The nine strict dead rows
+have three repeats, all spent at the varied labels (three doubles, or
+one wholly strict triple and one double). Thus \(y\) is a strict
+singleton.
+
+**Late activation.** If \(y\) becomes cubic-active, the six global
+labels still give the reverse five/six split and the mixed sixth
+cofactor. Six reverse labels would make both dead cubes nonzero
+on every fibre by §18.45, impossible at the strict \(y\).
+With five reverse labels, use the two local inventories of §18.44.
+Here \(y\) is a selected double: it is not the third-level clock and
+has its strict zero and a late nonzero. The local linear pairing
+forces reverse cube zero on its late raw. The other two late raws
+are distinct and active by the same linear/square count of §18.44.
+
+The silent seedless raw cannot follow fewer than five proper seeds
+in reverse. Its true fifth is clean, so its degree-zero through
+degree-four scalar moments kill the earlier seeded taps (at most
+four proper clocks and literal zero). Its actual \(Nv,N(Yv)\) reads
+are zero and kill the at most two earlier active raw taps by their
+distinct clocks. Neither calculation sees a marked current input.
+With no earlier taps or seed, this would give a zero true word row,
+contrary to full \(E_{11}^-\). Thus any first raw before five proper
+seeds is active. The same pre-raw fifth-clean guards of §18.44 make
+all its preceding seeds active, and the after-two anchored hull
+still earns the next third seed. The §18.23 first-raw tests again
+give second proper receiver fifteen. All five seeded proper cubes
+are consequently active, \(\mu=a\), and the three distinct late
+clocks are \(B=S\setminus\{a,t,u\}\).
+
+The true forward seventh of §18.44 gives exactly its \(L_1\), now
+with \(p(y)=0\) by \(M(y)=0\). In \(L_2\) mask the two **active**
+raws \(B\setminus\{y\}\). The actual input agrees with its scalar
+fit through the second active raw even if the silent raw
+interleaves or comes first, because that raw has \(Qv=0\) without
+masking. Only the active pair sums enter \(L_2\); the actual dense
+fifth and every raw-pair role are covered by the unchanged
+§18.44 norm. This excludes late activation without extra
+arithmetic or division by \(M(y)\).
+
+**The global omission.** Now \(d\) is active at exactly the other
+five labels \(D\). Let \(W\) consist of the proper zero-total reverse
+lifts whose dead reads kill each \(d_x\), \(x\in D\); it is a
+clock-invariant space of dimension \(12-5=7\). The proper support
+and total pools are §18.13, and the five paid mixed moments put
+\(F_6^-\subset W\). Let \(\lambda=\langle d^2,\cdot\rangle\) on
+\(W\). Its nonzero block components are exactly the fibres with
+unequal nonzero cube values, so the third level makes \(\lambda\ne0\).
+The paid \(6+7\) pairing and whole-sixth clock noninvariance give
+\[
+ F_6^-+YF_6^-=\ker_W\lambda,\qquad
+ F_6^-=\ker_W(\lambda,\lambda Y).
+\]
+For the first equality both sides have dimension six. A one-clock
+\(\lambda\) would make this sixth-to-seventh enlargement invariant,
+forbidden by §3. With at least two components the second equality
+follows by two independent rows and dimension; two components
+would make \(F_6^-\) invariant. Thus its support size \(k\) is at
+least three.
+
+Let \(s_*\) be the number of reverse cubic labels in \(D\). Each
+\(\lambda\)-clock needs an extra dead site beyond its first; each
+reverse-detected clock in \(D\) needs another extra, whether or not it
+is a \(\lambda\)-clock. In fact local linear pairing forces two dead
+sites at a detected active clock, and local linear and square tests
+force three on an unequal-nonzero detected clock (two would give zero
+dead and hence zero weighted detection). The five active clocks are
+isolated in these tests by true reverse cubic powers through grade
+seven. Hence \(k+s_*\le6\) and there are at most \(7-k\le4\) reverse
+cubic labels. The receiver-free §18.17 minimum now forces
+\(f_5^-=4\). Its two true clock advances and dimension give
+\(F_5^-=\ker_W(\lambda,\lambda Y,\lambda Y^2)\).
+
+On the forward side the five live cubic-label directions \(d\mathcal
+P_4\) and the two rooted directions \(d^2,Cd^2\) fill \(F_7^+\):
+an affine multiple of \(d^2\) in the cyclic span has zero affine
+factor at each unequal-nonzero fibre, by its two distinct nonzero
+cubes. These sevenths all vanish at \(y\). Its first physical row
+therefore follows all five other proper labels; otherwise the
+anchored hull through zero, the preceding proper labels and \(y\)
+has degree at most six, zero actual input and a nonzero pinned
+length-at-most-five primitive (§13). The difference of this first
+\(y\) and weighted \(y\) lies in the true \(F_5^-\) just described
+(all total, linear and square block tests vanish). Their actual
+forward reads through grade eight agree by the paid \(5+8\) pairing.
+
+**One singleton retap.** Select an active strict singleton \(x\)
+outside \(\{a,y\}\), possible since there are at least three strict
+singleton labels and \(M\) has only the root \(y\). Its unique
+physical occurrence \(i\) precedes first \(y\) and is still the sole
+\(x\)-input through \(a\). Isolate the actual cube \(d_x\) by a
+degree-four clock cardinal on \(D\), so \(d_x\) is a true seventh and
+\(A d_x\) a true eighth. The weighted image of every forward eighth
+is on the original pinned line \(G=J(XP_S)\) of §18.19: it has zero
+literal origin and six homogeneous moments on eight unique nonzero
+weights, and \(G\) is a true pure up to sign because \(XP_S(C)\mathbf1\)
+is on the literal terminal alone and its \(A\)-column is zero.
+Thus the read of \(A d_x\) at first \(y\), equal to its weighted
+\(y\) read, and its weighted \(a\) read have the same \(G\)-ratio.
+
+Both receivers are genuinely seventh-clean. Their actual pooled
+scalar taps on \(x\) are \(\omega_{yx},\omega_{ax}\), where
+\(\omega_{zx}=JL_x(z)\) for the degree-six cardinal on \(0,S\).
+In each row this is the tap on the **same single coordinate** \(i\).
+Similarly \(A d_x\) uses that tap times the same nonzero \(d_i\).
+Cancel it in the grade-eight comparison to obtain
+\[
+                  G(a)\omega_{yx}-G(y)\omega_{ax}=0 .
+\]
+The [shared runner](dirk14-six-proper-current-repeat-replay.py)
+flag \(\texttt{--physical-eleven-global-missing-singleton-retap}\)
+checks the 120 distinct roles, using only the existing scalar
+cardinal/primitive bank. At \(1237,100279\) the \(G\), \(\omega\)
+and determinant products are respectively \([939,33,226]\) and
+\([10991,21935,90037]\). The §13 split lift excludes the comparator
+zero. No individual off-clock two-step cancellation is assumed.
+
+Together with §§18.44–45 this excludes the exact genuine-third-level
+three-varied slice stated above, irrespective of strict/global cubic
+support. Four varied fibres, two-level cases, zero cofactor, other
+masks and the unrestricted width are not addressed.

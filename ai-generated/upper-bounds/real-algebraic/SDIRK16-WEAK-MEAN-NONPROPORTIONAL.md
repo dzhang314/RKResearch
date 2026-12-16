@@ -1114,6 +1114,45 @@ is a unit in the selected normalization. Since \(w=1\) and \(K=\zeta H+dQ_3\) wi
 
 Run the [same shared replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--literal-missing-fifth-fourth-one` for the common proportional guard and literal fourth one, or `--literal-missing-fifth-third-one` for literal third one and its full projective restores. Both use the same sealed model and formal first-two projection. The four previous replay modes have exact stdout parity.
 
+## Residual terminal missing-third chart: the zero-correction branch
+
+**Result.** Retain the guarded real strict ordinary-order-ten width-sixteen causal six-group sealed head, exact feed, protected isolation, redirects, weighted adjoint, distinct old rows before fresh rows, nonzero pooled weights and fresh shares, and the zero-mean unique missing literal third old defect \(c=b\). Keep the residual paid one-label transport and actual terminal \(T=c\). If \(y,z,w\) are the actual first three live clocks, the branch \(\eta=0\) defined below is impossible for every order of the other clocks. This is not a general terminal-\(c\) exclusion. In particular the nonzero-\(\eta\) regular and common-factor charts are separate.
+
+### A paid terminal divisor
+
+Use \(J=\int_0^X,\ \mu=J-I,\ \Lambda_c(F)=\mathcal M((X-c)\mu F)\). Let \(R=R_c\) be the true normalized terminal quartic model. At its own clock its read is \((1-\kappa_c)R(c)=1/q_c\), so \(R(c)\ne0\). The true group unit vanishes off the terminal and has correction proportional to \((X-c)\kappa\). Thus an actual affine polynomial \(D\), with \(D(c)=R(c)\), satisfies \(R(x)=D(x)\kappa_x\) at every off-terminal label \(x\). This uses no division at any off-terminal label.
+
+Let \(Q_3=(X-y)(X-z)(X-w)\) and let \(K\) be the cubic-or-lower with \(K(c)=1\) and \(K(x)=\kappa_x\) at those three distinct sites. The four known zeros give an exact polynomial identity
+\[
+                       D K-R=\eta(X-c)Q_3.
+\]
+The strict primitive of its true old-null cubic input is supported only at the last two sites because the first three inputs are zero. Its model is \(\mu K\) through length four. The paid left row with mark \(X-c\) sees the unit diagonal and no strict contribution on this support: the only possible strict destination is \(c\). Hence \(\Lambda_c(\mu K)=0\). This does not assume the actual fourth input of \(K\) vanishes.
+
+Suppose \(\eta=0\), so \(DK=R\). If \(D\) is constant, \(R\) has degree at most three and \(K=R/R(c)\). Thus \([X^4]R=0\) and \(\Lambda_c(\mu R_{\le3})=0\), using the cubic truncation only so the observation stays within degree six of \(\mathcal M\). These old polynomials are coprime in the legal sealed residue at 1019, and the quadratic quartic-leader row attains its unit full old degree. There is no constant \(D\) in this branch.
+
+For nonconstant \(D\), its root \(r\ne c\) satisfies \(R(r)=0\), and
+\[
+ U(X;r)=\frac{R(X)-R(r)}{X-r},\qquad
+ K=\frac{c-r}{R(c)}U,\qquad \Lambda_c(\mu U)=0 .
+\]
+Use the padded \(r\)-resultant of \(R(r),\Lambda_c(\mu U)\) at degrees \(4,3\). Their coefficient old degrees are at most \(2,3\), so the old cap is \(3\cdot2+4\cdot3=18\). It is attained with unit leader 42 at 1019, making every actual old \(c\) integral. Both polynomials and the resultant use only the established sealed model with rational primitive denominators.
+
+### All finite and reciprocal lifts
+
+The complete old residue factors have degrees and multiplicities \((1,1),(1,1),(2,4),(8,1)\). On the degree-two field both padded \(r\)-leaders vanish, but the two finite \(r\)-polynomials are coprime. If \(r\) reduces to infinity, the exact identity
+\[
+                (1-X/r)R(c)K=(1-c/r)R(X)
+\]
+shows coefficientwise that \(R(c)K\) is integral and reduces to \(\bar R\). Indeed solve its coefficients from the constant upward, using the unit constant term on the left. Since the \(r^4\) leader vanishes in this residue, \(\bar R\) has degree at most three. The true \(\Lambda_c(\mu(R(c)K))=0\) therefore requires the same truncated cubic row as in the constant-\(D\) test. That row is nonzero modulo this degree-two factor of the quartic-leader polynomial. This reciprocal restore makes no division by a potentially vanishing reduced \(R(c)\).
+
+On the three other fields the actual \(r\) is integral by the unit quartic lead and its common divisor is linear. Both \(R(c)\) and \(c-r\) are units, so \(K\) has its recovered residue above. Use the already paid pure quintic \(P_5\), terminal \(F_{\rm m}\), and exact universally saturated first-clock projection
+\[
+ Y_{12}(y)=\operatorname{Res}_{z,[5,2]}(P_5,F_{\rm m})/[y^4(y-c)^8].
+\]
+Exact interpolation of this degree-at-most-12 projection certifies its unit top coefficient on all three fields. Thus the actual \(y\) also reduces finitely. The real first-two Cramer ratio gives the additional cleared row \(c^2 p_0 K(y)+y^2p_1=0\), since the actual \(\kappa_y=K(y)\). Its padded \(z\)-resultant against \(F_{\rm m}\) uses pads \(3,2\). Its degree in \(y\) is at most \(2\cdot5+3\cdot4=22\), from the true degrees of \(p_0,p_1,F_{\rm m}\) and the cubic \(K\). Interpolation on 23 exact nodes therefore computes the full polynomial, not a point test. Its gcd with \(Y_{12}\) is one in each field, so no actual ordered first pair remains. No reduced \(p_0\) or second-clock pivot is inverted.
+
+Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--terminal-c-zero-eta`. The old pad and lead are 18/42, with finite \(r\) fields \(1,1,8\) and a reciprocal restore of degree two. The previous modes retain their exact outputs; this uses the same padded determinant as the matching-terminal/penultimate-one mode.
+
 ### Scope ledger for the causal six-group head
 
-The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth and fifth placements of the missing clock are excluded. The other terminal exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.
+The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth and fifth placements of the missing clock are excluded. The terminal zero-η branch is also excluded. The other terminal exceptional fibres are not classified. Other physical charts and the unrestricted stage question remain open.

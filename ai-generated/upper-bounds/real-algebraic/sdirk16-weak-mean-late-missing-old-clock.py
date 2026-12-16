@@ -127,6 +127,30 @@ def finite_old():
               "all common linear seconds and strict cleared terminal cuts.",flush=True)
 
 
+def padded_z_resultant(K,A,B):
+    zero = K.zero
+    a,b = len(A)-1,len(B)-1
+    n = a+b
+    M = [[zero]*j+C+[zero]*(m-1-j) for C,m in ((A,b),(B,a)) for j in range(m)]
+    s = K.one
+    for i in range(n):
+        j = next((j for j in range(i,n) if M[j][i]),-1)
+        if j<0:
+            return zero
+        if i!=j:
+            M[i],M[j] = M[j],M[i]
+            s = -s
+        d = M[i][i]
+        s *= d
+        u = d.inverse()
+        for j in range(i+1,n):
+            v = M[j][i]*u
+            if v:
+                for k in range(i+1,n):
+                    M[j][k] -= v*M[i][k]
+    return s
+
+
 def terminal_c_penultimate_one():
     R,y,c=ring("y c",GF(p))
     x=symbols("c")
@@ -241,27 +265,6 @@ def terminal_c_penultimate_one():
         by_kind[2].append(f.degree())
     assert by_kind==[[1,19],[3,37],[4,6,9,20,28,29]]
 
-    def small_res(K,A,B):
-        zero=K.zero
-        M=[[zero]*j+C+[zero]*(n-1-j)for C,n in ((A,2),(B,5))for j in range(n)]
-        s=K.one
-        for i in range(7):
-            j=next((j for j in range(i,7)if M[j][i]),-1)
-            if j<0:
-                return zero
-            if i!=j:
-                M[i],M[j]=M[j],M[i]
-                s=-s
-            d=M[i][i]
-            s*=d
-            u=d.inverse()
-            for j in range(i+1,7):
-                v=M[j][i]*u
-                if v:
-                    for k in range(i+1,7):
-                        M[j][k]-=v*M[i][k]
-        return s
-
     ds=[]
     for f in factors(delta,(1,2,7)):
         K=Ext(f)
@@ -282,7 +285,7 @@ def terminal_c_penultimate_one():
                         C[j]-=v*b
                         C[j+1]+=b
                     B=C
-            v=small_res(K,*actual_zrows(data,u))/(u**4*(u-cc)**8)
+            v=padded_z_resultant(K,*actual_zrows(data,u))/(u**4*(u-cc)**8)
             v/=prod((u-x for x in nodes if x!=u),start=K.one)
             g=[a+v*b for a,b in zip(g,B)]
         assert g[12] and len(H["univ_gcd"](kk,g))==1
@@ -716,6 +719,101 @@ def literal_missing_middle(H, RB, grid, *, fifth_one=False, fifth_third_one=Fals
           "; all ordered early pure cuts coprime.",flush=True)
 
 
+def terminal_c_zero_eta(H,RB,grid):
+    assert __debug__
+    p,m = H["p"],H["mom"]
+    assert p == 1019 and RB[2][4]
+    R,r,c = ring("r c",GF(p))
+    zero,one = R.zero,R.one
+
+    def mu(a):
+        return [x-y for x,y in zip(
+            [zero]+[v*pow(j+1,-1,p) for j,v in enumerate(a)],a+[zero])]
+
+    def two_marks(a):
+        return sum(v*(m[j+1]-c*m[j]) for j,v in enumerate(mu(mu(a))))
+
+    Rc = [sum(a*c**i for i,a in enumerate(row)) for row in zip(*RB)]
+    R0 = sum(v*r**j for j,v in enumerate(Rc))
+    U = Rc[1:]
+    for j in range(2,-1,-1):
+        U[j] += r*U[j+1]
+    N = two_marks(U)
+    assert (R0.degree(r),N.degree(r)) == (4,3)
+    old = R0.resultant(N)
+    assert (old.degree(),int(old.LC)) == (18,42)
+
+    var = symbols("cc")
+    def univariate(a):
+        return Poly.from_dict({(i,):int(v) for (i,),v in a.items()},var,modulus=p)
+
+    r4 = univariate(Rc[4].drop(r))
+    trunc = univariate(two_marks(Rc[:4]).drop(r))
+    assert r4.degree() == 2 and r4.gcd(trunc).degree() == 0
+
+    def pe(a,x):
+        return sum(v*x**i for i,v in enumerate(a))
+
+    ugcd = H["univ_gcd"]
+    factors = univariate(old).factor_list()[1]
+    assert tuple((f.degree(),e) for f,e in factors) == ((1,1),(1,1),(2,4),(8,1))
+    finite, infinity = [],[]
+    for f,e in factors:
+        K = Ext(f.monic())
+        cc = K.generator
+
+        def at_c(F):
+            a = [K.zero]*(F.degree(r)+1)
+            for (i,j),v in F.items():
+                a[i] += K.convert(int(v))*cc**j
+            return a
+
+        A,B = at_c(R0),at_c(N)
+        g = ugcd(A,B)
+        if f.degree() == 2:
+            assert not A[4] and not B[3] and len(g) == 1
+            assert r4.rem(f).is_zero and not trunc.rem(f).is_zero
+            infinity.append(f.degree())
+            continue
+        assert A[4] and len(g) == 2 and g[1] == K.one
+        rr = -g[0]
+        values = [at_c(v)[0] for v in Rc]
+        den = pe(values,cc)
+        assert den and cc!=rr
+        k = [(cc-rr)*pe(at_c(a),rr)/den for a in U]
+        Rr = H["ResidueRows"](K)
+        Rr.m = [K.convert(v) for v in m]
+
+        def interp(fn,points):
+            out = [K.zero]*len(points)
+            for i,x in enumerate(points):
+                h = Rr.hull(*(points[:i]+points[i+1:]))
+                t = fn(x)/pe(h,x)
+                out = [a+t*b for a,b in zip(out,h)]
+            return out
+
+        P,F,p0,p1 = [grid(K,cc,values,name) for name in ("P5","Fm","p0","p1")]
+        def at(row,y):
+            return [pe(a,y) for a in row]
+
+        yy = interp(lambda y:padded_z_resultant(K,at(P,y),at(F,y))/(y**4*(y-cc)**8),
+                    [K.convert(i) for i in range(1,16) if K.convert(i)!=cc][:13])
+        assert yy[12]
+
+        def calibrated(y):
+            A,B = at(p0,y),at(p1,y)
+            return padded_z_resultant(K,at(F,y),
+                                     [a*cc**2*pe(k,y)+b*y*y for a,b in zip(A,B)])
+
+        Kc = interp(calibrated,[K.convert(i) for i in range(23)])
+        assert len(ugcd(yy,Kc)) == 1
+        finite.append(f.degree())
+    assert finite == [1,1,8] and infinity == [2]
+    print("Terminal c, zero eta: old pad/lead 18/42; constant D absent.",flush=True)
+    print("Terminal c, zero eta: finite r fields",tuple(finite),
+          "; reciprocal restore",tuple(infinity),"; all calibrated early cuts.",flush=True)
+
+
 if __name__=="__main__":
     if not argv[1:]:
         finite_old()
@@ -729,5 +827,7 @@ if __name__=="__main__":
         literal_missing_middle(H,RB,grid,fifth_one=True)
     elif argv[1:]==["--literal-missing-fifth-third-one"]:
         literal_missing_middle(H,RB,grid,fifth_third_one=True)
+    elif argv[1:]==["--terminal-c-zero-eta"]:
+        terminal_c_zero_eta(H,RB,grid)
     else:
-        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one, --literal-missing-fourth, --literal-missing-fifth-fourth-one, --literal-missing-fifth-third-one")
+        raise SystemExit("Optional modes: --terminal-c-penultimate-one, --literal-second-one, --literal-missing-fourth, --literal-missing-fifth-fourth-one, --literal-missing-fifth-third-one, --terminal-c-zero-eta")

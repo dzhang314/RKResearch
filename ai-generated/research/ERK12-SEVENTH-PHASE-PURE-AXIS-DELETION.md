@@ -227,6 +227,18 @@ Both physical orders of either mixed pair were included. Together with the prece
 
 The earlier both-raw theorem, the mixed census, and this both-living veto exclude **the measured living9 orientation** of the stated proper nonlocal three-head phase. Raw9, a different prefix or forward flag, and unrestricted width nineteen remain outside.
 
+## Proper nonlocal terminal spill: distinct living 10 after raw 9 transfers to living 9
+
+Keep the exact measured three-head prefix through physical 8 of the preceding sections, but let 9 be raw. Use the same true fourth input \(v_f\) and normalized clock \(X=C/z\). The actual fifth defect on the new raw clock \(d=c_9/z\) gives \(w_9=W_*(d)\): strictness makes \(Av_f\) zero through 9 and the affine head is \(\ell_f=\delta(X-1)/50\). Distinct raw labels and the nonzero head exclude \(0,x,y,1,1/2\), hence \((v_f)_9=q_f(d)\ne0\).
+
+For the actual fourth \(v_g=q_g(C/z)\mathbf1-w+u_g\), \(q_g=X(10X^2-12X+3)/\delta\), the core clear gives zero through 7 and \(1/\delta\) at living8. The three known raw reads pay the fifth defect head \((1-X)/2\), since \(Jq_g=X^2(X-1)(5X-3)/(2\delta)\). Therefore
+\[
+ (Av_g)_9/z=Jq_g(d)-W_*(d)(1-d)/2=5d\,q_f(d)/\delta\ne0 .
+\]
+Its sole possible donor is physical 8, so \(A_{9,8}\ne0\). The actual \(D=AC-CA+A^2\) sends both \(v_f,v_g\) into \(F_6\) with zeros through 8. The kernel through 8 is at most a line because the core and first three raw heads detect \(U+wP_2\). On that line \(Dv_g\) reads \((z-c_9)A_{9,8}/\delta\ne0\) at 9, while \(Dv_f\) is zero there. Thus \(Dv_f=0\).
+
+If 10 lives at a **different** clock, the actual adjacent equation \(0=(Dv_f)_{10}=(c_9-c_{10})A_{10,9}q_f(d)\) forces \(A_{10,9}=0\). Its true fifth read then gives \(f(c_{10}/z)=0\); neither the living zero nor \(z\) can repeat, so \(c_{10}=z/2\). Transpose literal stages 9 and 10 in both row and column and transpose their weights. Both directed entries between the two are zero, so the tableau is still strict. Coordinate permutations preserve actual rooted profiles, pure rooms, and clock fibres. The first eight sites, the literal core axes and the three original head readings of the transported \(w\), the first living sixth-silent row, and the full 15–19 inlet and right suffix are unchanged. Thus the new actual tableau satisfies the measured living9 premises just excluded. This argument excludes raw9 followed by distinct living10 only; it leaves the equal-clock living10 and raw10 orders open.
+
 ## Two clock escapes: the terminal pure has a nonzero head if it belongs to the clock spread
 
 Return to the original four-core two-escape phase, **without** the five-label assumption. Suppose \(\tau\in U\). From \(Cw\notin F_5\) and \(CF_4\subset F_5\) we have \(F_4\subset U\); the genuine low invariant-intermediate gains give \(f_3=2,f_4=3\) as in the [original calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md). Here \(F_2\ne0\) since the second row would otherwise duplicate literal origin, a stall at grade three or four would make the preceding pure room invariant, and \(F_4=U\) would give an invariant room with only one next direction.

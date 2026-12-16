@@ -17873,6 +17873,97 @@ Repeated-current or zero-pool configurations at physical twelve
 are not excluded here.
 
 
+### Physical twelve: zero pools also require an earlier copy
+
+Keep the exact §18 mask and first proper weighted physical twelve
+at \(a\), with no earlier \(a\). Now suppose \(M=0\). The actual
+strict crop has ten proper sites on \(D=S\setminus\{a\}\), five
+extras beyond its five nonzero cardinal pools. A singleton is
+cubic-silent, while \(d_2\ne0\). Causally focus \(\beta\), then
+concentrate each active cubic away from its zero-cube measurement.
+There are \(k\) original seeded dirty heads, each a genuine strict
+coordinate of cost at most \(k+2\) from \(d\mathcal P_{k-1}\),
+where \(1\le k\le5\). All transfers concern actual word profiles.
+
+**Two, three and four blocks.** For two, the §18.55 two-fourth-axis
+hull and eigenline proof still gives the passive rank-two bank
+or the §16.7a contradiction. Its no-eigenline clause uses the
+generalized §18.42: three spare coordinates cause no change, since
+the four-passive-read test counts actual early raw clock roots.
+For three and four use §18.55a's actual shared axis arguments.
+
+**One block.** The typed 1260 transfer treats the low fifth without
+a fourth eigenline. Removing actual fourth/fifth eigenlines gives
+the §18.56 rank-one or four-hidden contradiction, or the rank-two
+passive \(z\mathcal P_1,z\mathcal P_2\). Two fourth lifts permit
+§18.42. A fifth-only lift uses §18.56's first-four refunds with
+its actual fourth lift of \(z\): every early active raw clock lies
+off those four seeded labels, so only one distinct such clock can
+occur in \(D\). The no-raw and one-clock refunds require no bound
+on later spares.
+
+It remains the saturated passive \(z\mathcal P_2,z\mathcal P_3\)
+without an eigenline. The three lower shifts have genuine fifth
+lifts. A row annihilating seed and \(z\) on each passive fibre and
+the hidden input kills the sixth. Its advance ignores the dirty
+input and its degree-five scalar moments separate the six seeded
+pools \(0,D\). The three true \(z,Cz,C^2z\) tests then isolate all
+remaining \(z\)-sums if at most three fibres are nonaligned; the
+other fibres have \(z\) proportional to seed. Such rows would form
+a nonzero invariant annihilator on the nine passive sites (at most
+eight constraints). Thus the four extras are four distinct
+nonaligned pairs.
+
+Clear one seed per pair causally. Through the cut before the fifth
+seeded label, the hull of zero and the first four seeded labels
+marks only the genuine dirty third. Its true scalar sixth has
+nonzero fixed reads at those four sites, so \(z\) is nonzero there.
+Each earlier active raw forces a multiplier root off these four
+labels. There is only one such clock in \(D\), so at most one raw
+precedes the fifth seed. Mask the first two actual raws
+\(\tau,\rho\) by the genuine fifth \((C-\tau)(C-\rho)z\).
+Through the second raw its anchored degree-five fit \(p\) uses all
+five actual seeds, with the dirty input restored. At least two of
+the four earned nonzero seed reads are not masked, so \(p\ne0\).
+Its actual sixth gives \(Jp(\tau)=Jp(\rho)=0\) and \(Jp\in
+p\mathcal P_1\) on the other three labels, from the two cubic
+multiplier roots. This is exactly §18.46's 60-role comparison with
+both roots in the fit set \(D\) (the omitted label is \(a\)).
+It leaves all three unmasked values free and divides by none.
+No earlier retained seed is identified with a later \(\beta\)-read.
+
+**Five blocks.** All \(D\)-fibres are strict doubles. Four genuine
+dirty sixth directions leave at most one measured sixth direction,
+so a nonzero measured fifth and its clock shift would give an
+invariant measured line forbidden by the actual \(\beta\)-weights.
+Five dirty-supported sixths are also impossible: they would pay the
+degree-six hull family through the first three measured labels,
+giving seventh rank three against \(7-5=2\). The dirty-supported
+sixth image is therefore \(d\mathcal P_3\), so the strict fifth and
+fourth are \(d\mathcal P_2,d\mathcal P_1\).
+
+If each pair has one zero cube, the original measurements were
+already at the zero cubes by the actual zero pools. The original
+square then lies in that dirty-supported sixth image and gives a
+cubic \(h\) on the five nonzero values. The first-silent guards and
+§18.50 scalar cyclic test apply to the true strict flags, including
+the actual first-silent diagonal. Otherwise a strict pair has
+unequal nonzero cubes. When \(a\) is globally omitted, the preceding
+omission proof gives the true seventh quadratic in the cube and
+the nonzero strict \(\Delta(XP_D)\) reads, so all five strict doubles
+are unequal and nonzero. Use its reverse two-slot and aligned
+fourth argument starting from those doubles, with no signed mask
+or nonzero \(M\) required. When \(a\) activates later, the preceding
+globally active proof needs only the five strict active \(D\)-labels
+and the latter activation: its actual mixed sixth, two-raw ingress,
+five-label masks and same-clock six-label comparison do not use
+\(M\). Thus it also applies here.
+
+Together with the nonzero-pool argument, an actual physical-twelve
+receiver in this exact mask must have an earlier copy of its clock.
+No repeated-current configuration is excluded by this union.
+There is no new replay.
+
 ### 18.52. A saturated seedless old current is fourth-clean and late
 
 Keep the exact twelve-dead, six-proper, live-literal-origin width-twenty

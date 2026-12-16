@@ -909,8 +909,99 @@ def check_exterior_reverse_rank():
     print("exterior reverse raw-rank:",p,count,leak,products)
 
 
+def check_fully_shared_weighted_suffix():
+    """Pinned three- and four-seed lifts with their actual current-row gauges."""
+    p=100279
+    proper=[26138,39768,49844,50436,60512,74142]
+    roles=[1,*proper]
+    inv,hull,ev,card,J,det,_,_=helpers(p,proper)
+    add,mul,scale,_=binary_ops(p)
+
+    def trim(f):
+        f=[x%p for x in f]
+        while f and not f[-1]:f.pop()
+        return f
+
+    def gcd(f,g):
+        f,g=trim(f),trim(g)
+        while g:
+            il=inv(g[-1])
+            while len(f)>=len(g):
+                k=len(f)-len(g);z=f[-1]*il%p
+                for j,c in enumerate(g):f[k+j]-=z*c
+                f=trim(f)
+            f,g=g,f
+        return scale(f,inv(f[-1])) if f else []
+
+    for m in (4,3):
+        n=[0,0];products=[1]*(8 if m==4 else 2)
+        nc=[0]*3;current=[1]*(4 if m==4 else 5)
+        for S in combinations(roles,m):
+            H=hull([0,*S])
+            L={x:card([0,*S],x) for x in S}
+            f=[]
+            for x in S:f=add(f,scale(L[x],J(H,x)))
+            W=[[J(H,x),x*J(H,x),J(f,x)] for x in S]
+            T=[[J(L[x],y) for x in S] for y in S]
+            M=[list(row[:3]) for row in zip(*W)]
+            a=det(M)
+            assert a
+            if m==4:
+                c=[det(W[:j]+W[j+1:]) for j in range(4)]
+                e=[(-1)**j*v%p for j,v in enumerate(c)]
+                B=[e,[x*u%p for x,u in zip(S,e)],
+                   [sum(e[i]*T[i][j] for i in range(m))%p for j in range(m)]]
+                d=[det([[row[j] for j in U] for row in B])
+                   for U in combinations(range(m),3)]
+                values=c+d
+            else:
+                values=[a]
+            assert all(values)
+            if m==4:products=[x*y%p for x,y in zip(products,values)]
+            else:products[1 in S]=products[1 in S]*a%p
+            n[1 in S]+=1
+
+            for w in [x for x in roles if x not in S]:
+                q=J(H,w)
+                rhs=[q,w*q,J(f,w)]
+                c0=[det([[rhs[i] if j==k else v for j,v in enumerate(row)]
+                         for i,row in enumerate(M)])*inv(a)%p for k in range(3)]
+                ell=[[v] for v in c0]
+                if m==4:ell=[[v,u] for v,u in zip([*c0,0],e)]
+                alpha=[scale(ell[j],x-w) for j,x in enumerate(S)]
+                gamma=[]
+                for j,x in enumerate(S):
+                    row=[-J(L[x],w)]
+                    for i in range(m):row=add(row,scale(ell[i],T[i][j]))
+                    gamma.append(row)
+                minors=[trim(add(mul(alpha[i],gamma[j]),scale(mul(alpha[j],gamma[i]),-1)))
+                        for i,j in combinations(range(m),2)]
+                if m==4:
+                    assert all(len(f)<=3 for f in minors)
+                    lead=next(f[2] for f in minors if len(f)==3)
+                    rem=[]
+                    for f in minors:rem=gcd(rem,f)
+                    assert rem==[1]
+                    values=[a,q,lead,e[-1]]
+                else:
+                    assert all(len(f)==1 and f[0] for f in minors)
+                    values=[a,q,*[f[0] for f in minors]]
+                assert all(values)
+                current=[x*y%p for x,y in zip(current,values)]
+                nc[1 if w==1 else 2 if 1 in S else 0]+=1
+        assert (n,products,nc,current)=={
+            4:([15,20],[32555,84426,51503,51196,92455,100024,19699,7604],
+               [30,15,60],[88886,88950,58754,11393]),
+            3:([20,15],[59025,10437],[60,20,60],[25545,15420,45465,16695,14850]),
+        }[m]
+        print("fully shared weighted suffix:",p,m,n,products,nc,current)
+
+
 if __name__=="__main__":
     import sys
+    if sys.argv[1:]==["--fully-shared-weighted-suffix"]:
+        check_fully_shared_weighted_suffix()
+        raise SystemExit(0)
     if sys.argv[1:]==["--exterior-reverse-rank"]:
         check_exterior_reverse_rank()
         raise SystemExit(0)

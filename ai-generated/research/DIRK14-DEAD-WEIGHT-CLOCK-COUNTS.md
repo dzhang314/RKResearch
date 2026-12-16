@@ -7351,6 +7351,166 @@ width-twenty twelve-dead mask with \(m=e=5\) and
 dead literal origin, not other twelve-dead distributions
 or the whole real DIRK14 width-twenty problem.
 
+### 15.36. Six shared labels and a dead literal origin: the weighted suffix
+
+In real ordinary width-twenty DIRK14 with twelve dead positions,
+take \(m=e=6\) and a **dead literal forward origin**. Write \(i_j\)
+for the physical \(j\)-th weighted stage. Then
+\[
+                  i_3\ge11,\qquad i_4\ge14,\qquad i_5\ge16 .
+\]
+At \(i_3=11\) its actual diagonal is zero and both reflected
+sixth and seventh ranks on the four later dead positions are
+four. At \(i_4=14\) its actual diagonal is zero, global
+\(f_5^-=3\), and the reflected grade-five through grade-seven
+ranks on the two later dead positions are two. If moreover
+\(i_5=16\), its actual diagonal is zero. These are necessary
+conditions on this mask, not an exclusion.
+
+**Late support.** By §15.1 the eight weighted labels are distinct
+pinned Lobatto nodes and the forward \(F_6^+\) is dead-supported.
+At a weighted cutoff let \(\mathcal J\) be the \(n\) dead sites
+strictly after it, and \(q_h=\operatorname{rank}(F_h^-|_{\mathcal J})\).
+The seams of §1 give
+\[
+ \dim(F_6^+\cap\mathbb R^{\mathcal J})=n-q_7,\qquad
+ \dim(F_7^+\cap\mathbb R^{\mathcal J})=n-q_6.
+\]
+Indeed a \(\mathcal J\)-supported annihilator of \(F_7^-\) lifts to
+\(E_6^+\) using \(e_{20}\); its model has seven distinct live
+zeros, so is pure and the terminal lift is unnecessary.
+A \(\mathcal J\)-supported \(E_7^+\) model vanishes at the literal
+origin, outside the cut, and is orthogonal to \(\mathcal P_6\);
+the definite \(XP\) test proves purity.
+
+An equal positive dimension at these two grades is impossible:
+both advances preserve the late cut, and any seventh zero at
+one earlier live site has zero live trace by its seven paid
+scalar moments. Thus the late line or space would be invariant
+under \(A,C\) and dead-weight supported, annihilating full
+reflected \(E_{11}^-\). The same argument works at grades seven
+and eight after at least two live rows: the grade-eight six
+moments prevent live spill, and the upper dimension bound
+\(n-\operatorname{rank}(M_5^-|_{\mathcal J})\),
+\(M_5^-=(E_8^+)^\perp\), needs no grade-eight purity assertion.
+
+For the cut through the third weighted row the forward sixth
+crop has rank at least four. The first two distinct physical
+nonzero clocks give two actual fourth directions: \(d,Cd\)
+if both cubic reads are nonzero, otherwise \(d,Ad\).
+A proper weighted row in the crop kills \(F_5^+\) by sixth
+cleanliness and has nonzero first scalar moment. The
+[same-clock quotient](DIRK-EARLY-GAINS.md#what-a-single-gain-would-imply)
+rules out plateaux at grades four and five on this crop:
+the quotient would have the first three primitive identities
+and a nonzero-clock seed, whose first occurrence would force
+the current diagonal to be both half and a third of its clock.
+Consequently \(q_7\ge n-1\) there.
+
+**One seeded primitive test.** Use the actual reverse order.
+Let \(w\) be the current weighted clock, and suppose the strict
+prefix has seeded clocks \(0,S\) and raw sites \(\mathcal J\).
+Normalize each seeded read by its nonzero seed. Put
+\(m_0=|S|\), \(H=X\prod_{x\in S}(X-x)\), \(Q=JH\) and \(q=Q|_S\).
+For reads \(f\) on \(S\), let \(p_f\) be their interpolant
+anchored at zero on \(0,S\), and \(Tf=Jp_f|_S\). Then
+\(v=-\Delta H\) is a true raw-zero \((m_0+2)\)-pure,
+with seeded reads \(q\) on the strict prefix. For any raw-zero
+pure \(u\) at that grade, with reads \(f\), its two genuine
+advances \(Yu,Nu-\Delta p_f\) read \(Xf,Tf\) on the same
+strict prefix. This follows from actual equality
+\(u=p_f(Y)g\) there, without assuming equality at \(w\).
+
+If the global raw-zero \(F_{m_0+3}^-\) projects injectively
+onto its seeded image, the true \((m_0+3)\)-pure
+\(([Y,N]-N^2)H(Y)g\) vanishes: its entire strict prefix is zero.
+At \(w\) its read is \(-N_{ww}^2H(w)g_w\) with nonzero mark,
+so the actual diagonal is zero. The normalized current read
+\(\ell\) on the injective seeded image then satisfies
+\[
+       \ell(q)=Q(w),\quad \ell(Xq)=wQ(w),\quad
+       \ell(Tq)=Jp_q(w).
+\]
+For each raw-zero lower-grade read \(f\) it also satisfies
+\(\ell((X-w)f)=\ell(Tf)-Jp_f(w)=0\). These last tests use
+only the strict input equality and the now zero diagonal.
+
+**Third weighted cutoff.** Here \(m_0=4,\ n=15-i_3\).
+The exact guard gives \(W=\langle q,Xq,Tq\rangle\) rank three
+and \(\{f:f,Xf,Tf\in W\}=\mathbb Rq\), using the signed
+minor annihilator \(l\) of \(W\) and the three rows \(l,lX,lT\).
+If the seeded image of the raw-zero seventh is \(W\), its
+hidden kernel has dimension \(7-q_7-3\); the raw-zero sixth
+projects to at most one direction. Thus \(5=\dim F_6^-\le
+1+(7-q_7-3)+q_6\), so \(q_6=q_7\).
+Always \(q_7\le4\) by the three genuine lifts. If \(n\ge5\),
+then \(q_7\ge n-1\) forces \(q_7=4\) and seeded image \(W\).
+The late invariant contradiction applies.
+
+For \(n=4\), either \(q_7=4\) with image \(W\) and \(q_6=4\),
+or \(q_7=3,\ q_6\le2\) with image all four coordinates
+(the equality branch would give a late invariant). Both
+projections are injective, paying the zero diagonal above.
+In the second case at least three seeded directions lift
+to raw-zero sixths, so the two calibrated rows
+\(\ell(X-w),\ell T-J(\,\cdot\,)(w)\) must be dependent.
+The calibrated \(\ell\) is an affine pencil. The exact
+quadratic-minor check gives a unit degree-two leader and
+coprime reductions in all roles, excluding this case.
+
+**Fourth and fifth weighted cutoffs.** Here \(m_0=3,\ n=16-i_4\).
+The three seeded sixth lifts are independent, so \(q_6\le2\).
+If \(n\ge2\), some fifth has nonzero raw read: otherwise the
+first raw's degree-four scalar moments kill all its earlier
+seeded taps, and its zero seed contradicts full \(E_{11}^-\).
+If \(q_6=1\), a fifth with nonzero raw read spans that line
+there, and its \(Y\)-advance forces one active raw clock.
+Causally clear later such reads by same-clock subtraction
+on the raw coordinates. At the earliest resulting sixth-clean
+raw, scalar moments kill all strictly prior seeded taps and
+the genuine primitive of that fifth kills its only possible
+active raw tap. A zero seed and zero strict row contradict
+the same full word span. Therefore \(q_6=2\); the raw-zero
+sixth projects isomorphically onto all three seeded reads.
+
+The above commutator and calibration pay the zero diagonal
+and the two rows on raw-zero fifths. With a uniquely calibrated
+\(\ell\) they have rank two in these roles, so the raw-zero
+fifth has dimension at most one. Since \(f_5^-\ge3\), this
+forces \(f_5^-=3,\ q_5=q_6=2\). In particular
+\(F_5^-\subset M_5^-\subset F_6^-\) gives raw rank two
+for \(M_5^-\). If \(n>2\), the equal positive late dimensions
+at grades seven and eight contradict invariance as above.
+Thus \(i_4\ge14\), with the asserted ranks and diagonal at
+equality.
+
+At \(i_4=14\) the two later raw coordinates are independent
+on \(F_5^-\); any later dead subset keeps this full rank.
+At the fifth weighted cutoff, let \(x,y\) be the two
+nonzero seeded clocks. The anchored \(H=X(X-x)(X-y)\)
+gives a true raw-zero fourth and its fifth clock advance,
+independent on \(x,y\) since \(JH(x)=x^3(2y-x)/12\) and
+the swapped value are nonzero on these pinned roles
+(two proper roots have common residue over five; for a
+unit the proper half is not a Lobatto root). Hence at most
+one dead site follows \(i_5\) by \(f_5^-=3\), so \(i_5\ge16\).
+At equality the two reads detect the entire raw-zero fifth
+and the same commutator gives the zero diagonal. For
+\(i_4>14\) the bound \(i_5\ge16\) is automatic.
+
+The [shared replay](dirk14-external-clock-replay.py) mode
+`--fully-shared-weighted-suffix` checks both anchored
+banks and both calibrations at \(100279\). The four-seed
+35 sets give the two minor-product groups
+\([32555,84426,51503,51196]\) and
+\([92455,100024,19699,7604]\); the 105 current roles give
+\([88886,88950,58754,11393]\), including all quadratic
+leaders used for the monic lift. The three-seed 35 sets
+give \([59025,10437]\) without/with unit, and the 140 current roles
+give \([25545,15420,45465,16695,14850]\).
+This is a fixed actual pinned-role check, not a sample
+of tableau coefficients.
+
 ## 16. A live literal origin delays the first nonzero live to stage nine
 
 Fix the real width-twenty order-fourteen, twelve-dead

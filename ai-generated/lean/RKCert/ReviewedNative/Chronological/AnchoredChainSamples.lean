@@ -45,10 +45,10 @@ private theorem prefix_primitive_local (P : ResidualBand K d g)
   rw [off,add_zero] at sum
   exact sum.symm
 
-/-- Consecutive genuine inputs give a nonzero solution at every
-eligible sampled start, even after restricting only the first state.
-The guard kernel plus the joint kernel need only span the space. -/
-theorem ResidualBand.actual_chain_sample (P : ResidualBand K d g)
+/-- Consecutive genuine inputs give a nonzero guarded sample.
+The returned tuple retains every literal later power and changes
+only the initial power by the stated joint-kernel vector. -/
+theorem ResidualBand.actual_chain_sample_with_later_reads (P : ResidualBand K d g)
     (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
     (units : ∀ k : ℕ, 0<k → k≤d → (k:K) ≠ 0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0) {b c : ℕ} (bc : b≤c)
@@ -60,19 +60,21 @@ theorem ResidualBand.actual_chain_sample (P : ResidualBand K d g)
     let B := prefixPrimitive P.primitiveMatrix P.W c
     let T := prefixClock P.x P.W c
     let H : Submodule K (I → K) := B.ker ⊓ T.ker
+    let raw (i : Fin (t+1)) : I → K := fun k =>
+      P.powerColumn ⟨s+i.val,by have := i.isLt; omega⟩ k.val
     (G.ker ⊔ H = ⊤) →
     (∀ z∈H, ∀ i : I, i.val.val<b → z i=0) →
     ∃ r : Fin (t+1) → I → K, r ≠ 0 ∧
       (∀ i : Fin (t+1), T (r i) = (((s+1 : ℕ):K)+(i.val:K)) • B (r i)) ∧
-      chainShiftRows W.mkQ T t r=0 ∧ G (r 0)=0 := by
+      chainShiftRows W.mkQ T t r=0 ∧ G (r 0)=0 ∧
+      (∀ i, i≠0 → r i=raw i) ∧ ∃ z∈H, r 0+z=raw 0 := by
   classical
-  intro I W B T H cover hides
+  intro I W B T H raw cover hides
   let ρ : (Fin (d+1) → K) →ₗ[K] (I → K) := LinearMap.funLeft K K Subtype.val
   let X : I → K := fun i => P.x i.val
   let M := P.primitiveMatrix.submatrix (Subtype.val : I → Fin (d+1))
     (Subtype.val : I → Fin (d+1))
   let j (i : Fin (t+1)) : Fin (d+1) := ⟨s+i.val,by have := i.isLt; omega⟩
-  let raw (i : Fin (t+1)) := ρ (P.powerColumn (j i))
   obtain ⟨_,pos,clk,pr⟩ := P.power_relations anchor origin units top
   have localP (i : Fin (t+1)) :
       T (raw i) = (((s+1 : ℕ):K)+(i.val:K)) • B (raw i) := by
@@ -106,7 +108,7 @@ theorem ResidualBand.actual_chain_sample (P : ResidualBand K d g)
       rw [r0,←eq,map_add,map_add,LinearMap.mem_ker.mp hz.1,LinearMap.mem_ker.mp hz.2,add_zero,add_zero]
       exact ⟨rfl,rfl⟩
     · simp [r,h]
-  refine ⟨r,?_,?_,?_,?_⟩
+  refine ⟨r,?_,?_,?_,?_,?_,?_⟩
   · intro zero
     have zh : u=0 := r0.symm.trans (congrFun zero 0)
     have short (k : Fin (t+1)) (i : I) (hi : i.val.val<b) : raw k i=0 := by
@@ -141,6 +143,34 @@ theorem ResidualBand.actual_chain_sample (P : ResidualBand K d g)
     rw [q,(same i.castSucc).2,localX,sub_self]
   · rw [r0]
     exact LinearMap.mem_ker.mp hu
+  · intro i hi
+    exact ite_eq_right hi
+  · exact ⟨z,hz,by rw [r0,eq]⟩
+
+/-- Consecutive genuine inputs give a nonzero solution at every
+eligible sampled start, even after restricting only the first state.
+The guard kernel plus the joint kernel need only span the space. -/
+theorem ResidualBand.actual_chain_sample (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K) ≠ 0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0) {b c : ℕ} (bc : b≤c)
+    (visible : ∀ w∈P.W, (∀ i : Fin (d+1), i.val<b → w i=0) → w=0)
+    (G : (PhysicalPrefix (d+1) c → K) →ₗ[K] (η → K))
+    {s t : ℕ} (start : 0<s) (three : 2≤t) (endCol : s+t≤d) :
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let B := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H : Submodule K (I → K) := B.ker ⊓ T.ker
+    (G.ker ⊔ H = ⊤) →
+    (∀ z∈H, ∀ i : I, i.val.val<b → z i=0) →
+    ∃ r : Fin (t+1) → I → K, r ≠ 0 ∧
+      (∀ i : Fin (t+1), T (r i) = (((s+1 : ℕ):K)+(i.val:K)) • B (r i)) ∧
+      chainShiftRows W.mkQ T t r=0 ∧ G (r 0)=0 := by
+  intro I W B T H cover hides
+  obtain ⟨r,nz,pen,tr,guard,_,_⟩ := P.actual_chain_sample_with_later_reads anchor origin units top
+    tri bc visible G start three endCol cover hides
+  exact ⟨r,nz,pen,tr,guard⟩
 
 /-- Actual nonzero finite kernel witnesses in the typed square-minor
 setting. Any coordinates on the quotient may be used for the reads. -/
@@ -181,34 +211,27 @@ theorem ResidualBand.actual_chain_sample_nullity (P : ResidualBand K d g)
   rw [Submodule.finrank_eq_zero.mp zero,Submodule.mem_bot] at mem
   exact nz (funext fun i => funext fun j => congrFun mem (i,j))
 
-/-- In the first-deficient allocation the earlier physical prefix
-provides visibility, and the entire joint kernel is supported after
-it. Consequently every eligible start supplies a nonzero finite
-sample of the actual guarded terminal pencil. -/
-theorem ResidualBand.first_deficient_sample_nullity (P : ResidualBand K d g)
-    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
-    (units : ∀ k : ℕ, 0<k → k≤d → (k:K) ≠ 0) (top : P.TopPaid)
+/-- The physical first-deficient head detects the full errors;
+actual joint-kernel vectors are supported strictly after it. Both
+facts therefore apply unchanged to a finite guarded sample. -/
+theorem ResidualBand.first_deficient_sample_geometry (P : ResidualBand K d g)
+    (origin : ∀ w∈P.W, w 0=0) (top : P.TopPaid)
     (tri : ∀ i j, i.val<j.val → P.B i j=0)
-    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
-    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
-    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) →ₗ[K] (κ → K))
-    {s t : ℕ} (start : 0<s) (three : 2≤t) (endCol : s+t≤d) :
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1) :
     let T₀ := P.bandTransport.vecMulLinear
     let C₀ := (Reverse.annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
     let e := rowEnd T₀ (C₀ ⊓ Reverse.annih P.W)
+    let b := g*g+3*g
     let c := g*g+5*g
     let I := PhysicalPrefix (d+1) c
-    let W := prefixErrors P.W c
     let B := prefixPrimitive P.primitiveMatrix P.W c
     let T := prefixClock P.x P.W c
     let H : Submodule K (I → K) := B.ker ⊓ T.ker
     rowIngress T₀ 0 (e (g-1)+1) (e g) < g →
-    G.ker ⊔ H = ⊤ →
-    let A := shiftedChainPencil (t := t) (L.comp W.mkQ) (L.comp T) (L.comp B) G
-    1 ≤ finrank K (A.map (evalRingHom (((s+1 : ℕ):K)))).mulVecLin.ker := by
+    (∀ w∈P.W, (∀ i : Fin (d+1), i.val<b → w i=0) → w=0) ∧
+      ∀ z∈H, ∀ i : I, i.val.val<b → z i=0 := by
   classical
-  intro T₀ C₀ e c I W B T H short cover A
-  let b := g*g+3*g
+  intro T₀ C₀ e b c I B T H short
   obtain ⟨_,head,_,_,_,read⟩ := P.first_deficient_block tri origin top large near short
   change e g+1 = b at head
   change ∀ w∈P.W, (∀ v∈rowPrefix K (d+1) (e g+1) ⊓ Reverse.annih P.primitiveSpace,
@@ -247,7 +270,37 @@ theorem ResidualBand.first_deficient_sample_nullity (P : ResidualBand K d g)
       have q : j.val = i.val := congrArg (fun i : I => i.val) eq
       exact (not_le_of_gt hi) (q ▸ j.property.1)
     rw [Function.extend_apply' _ _ _ miss,Pi.zero_apply]
+  exact ⟨visible,hidden⟩
+
+/-- In the first-deficient allocation the earlier physical prefix
+provides visibility, and the entire joint kernel is supported after
+it. Consequently every eligible start supplies a nonzero finite
+sample of the actual guarded terminal pencil. -/
+theorem ResidualBand.first_deficient_sample_nullity (P : ResidualBand K d g)
+    (anchor : P.x 0=0) (origin : ∀ w∈P.W, w 0=0)
+    (units : ∀ k : ℕ, 0<k → k≤d → (k:K) ≠ 0) (top : P.TopPaid)
+    (tri : ∀ i j, i.val<j.val → P.B i j=0)
+    (large : 2≤g) (near : 2*g*g+5*g≤d+1)
+    (G : (PhysicalPrefix (d+1) (g*g+5*g) → K) →ₗ[K] (η → K))
+    (L : ((PhysicalPrefix (d+1) (g*g+5*g) → K) ⧸ prefixErrors P.W (g*g+5*g)) →ₗ[K] (κ → K))
+    {s t : ℕ} (start : 0<s) (three : 2≤t) (endCol : s+t≤d) :
+    let T₀ := P.bandTransport.vecMulLinear
+    let C₀ := (Reverse.annih P.primitiveSpace).map P.primitiveMatrix.vecMulLinear
+    let e := rowEnd T₀ (C₀ ⊓ Reverse.annih P.W)
+    let c := g*g+5*g
+    let I := PhysicalPrefix (d+1) c
+    let W := prefixErrors P.W c
+    let B := prefixPrimitive P.primitiveMatrix P.W c
+    let T := prefixClock P.x P.W c
+    let H : Submodule K (I → K) := B.ker ⊓ T.ker
+    rowIngress T₀ 0 (e (g-1)+1) (e g) < g →
+    G.ker ⊔ H = ⊤ →
+    let A := shiftedChainPencil (t := t) (L.comp W.mkQ) (L.comp T) (L.comp B) G
+    1 ≤ finrank K (A.map (evalRingHom (((s+1 : ℕ):K)))).mulVecLin.ker := by
+  intro T₀ C₀ e c I W B T H short cover A
+  let b := g*g+3*g
+  have ⟨visible,support⟩ := P.first_deficient_sample_geometry origin top tri large near short
   exact P.actual_chain_sample_nullity anchor origin units top tri
-    (show b≤c by dsimp only [b,c]; omega) visible G L start three endCol cover hidden
+    (show b≤c by dsimp only [b,c]; omega) visible G L start three endCol cover support
 
 end RKResearch.Certified.Graded.Chronological

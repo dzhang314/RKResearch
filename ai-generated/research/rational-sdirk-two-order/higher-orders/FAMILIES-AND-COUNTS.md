@@ -300,11 +300,11 @@ support unbounded \(p\).
 
 **Theorem.** The above written diagonal-one construction has the same
 exact ordinary order and stage bound under the weaker hypothesis that
-the paid field is infinite or has size \(>5p\). The same holds for a
+the paid field is infinite or has size \(>3p\). The same holds for a
 nonzero commutative semilocal ring with \(p!\) a unit and such residue
 fields. In particular it covers every finite field of extension degree
 at least two over its prime field when \(p!\) is invertible:
-for \(p\ge3\) its size is at least \((p+1)^2>5p\), and the two small
+for \(p\ge3\) its size is at least \((p+1)^2>3p\), and the two small
 seeds above need no size condition. No claim is made for all paid prime
 fields or all paid rings.
 
@@ -376,19 +376,27 @@ at step \(n\) must come from a marked cohort born at \(m<n\)
 with \(n\le m+L_m\). It cannot have expired already at \(n\).
 Since \(L_m\le L_n\), there are at most \(L_n\) such older cohorts
 with at most \(2L_n+6\) labels each. So earlier births charge at
-most \(n+6L_n\) to the exponent of this new variable. Same-birth
-pairs charge at most \(p+1\), and the fixed pins charge at most
-\(\lfloor p/2\rfloor\): all the literal diagonal-one pin sets are
-nested. Mixed banks use each label at most twice, with charge at
-most \(p\) each, including the distinct bootstrap preparation
-batches. Thus each exponent is bounded by
+most \(n+6L_n\) to the exponent of this new variable.
+Let \(2N+1\le p\) be the largest odd lift. A birth at \(n\) has
+at most \(n+3\) head rows even before subtracting any older copies,
+so at most \(n+2\) same-birth partners. This also covers the \(101\)
+free head slots at \(n=99\). The nested fixed pin set has at most
+\(N\) elements. For a nonempty mixed sample at lift \(2m+1\), the
+paid old order is \(P=2m-1\) and its decoder depth \(d\) satisfies
+\(2d-P-1>0\), hence \(d\ge m+1\). The determinant then charges
+\(P-d+1\le m-1\) per sampled label. Each label is sampled at most
+twice, including the distinct bootstrap preparation batches.
+Together the exponent bound is
 \[
- n+6L_n+(p+1)+\lfloor p/2\rfloor+2p
- \ \le\ 4p+1+3\sqrt p\ <\ 5p\qquad (p\ge199).
+ n+6L_n+(n+2)+N+2(N-1)
+ \ \le\ 5N+6L_N\ \le\ 6N\ <\ 3p.
 \]
-The initial one-order lifts and the final even lift have no
-repeated label from an earlier lift, no pins, and no mixed gates.
-For \(3\le p<199\), their exponent bound is just \(p\).
+Here \(L_N=\lfloor\sqrt{N/2}\rfloor\), so \(6L_N\le2L_N^2\le N\)
+for \(N\ge99\). The initial one-order lifts and the final even lift
+have no repeated label from an earlier lift, no pins, and no mixed
+gates; their exponent bound is just \(p\), including for targets
+\(3\le p<199\). Weight selection forbids at most \(p+2<3p\) choices
+of the free moment.
 
 For a polynomial with a nonzero coefficient at a full-total-degree
 monomial \(\prod_i u_i^{e_i}\), choosing \(e_i+1\) candidate values at
@@ -396,7 +404,7 @@ coordinate \(i\) suffices for a nonzero grid evaluation. Indeed, apply
 in each variable the Lagrange coefficient functional at degree \(e_i\).
 It kills any smaller exponent, and every other monomial of total
 degree at most \(\sum_i e_i\) has a smaller exponent somewhere.
-A field of size \(>5p\) supplies all these grids. A semilocal ring
+A field of size \(>3p\) supplies all these grids. A semilocal ring
 again uses the residue-field choices and CRT, making all scheduled
 gate values units. The Newton solves, actual mixed samples, literal
 folds, and count are those of the preceding construction.

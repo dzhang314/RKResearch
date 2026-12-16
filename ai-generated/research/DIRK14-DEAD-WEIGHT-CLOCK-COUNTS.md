@@ -8685,3 +8685,349 @@ two- and three-active cases are §§16.9 and 16.7.
 With the dispatch of §16.4 this excludes the entire
 indicated live-literal-origin family, not other clock
 masks or unrestricted width twenty.
+
+
+## 17. One exterior dead clock with a live literal origin
+
+For real ordinary width-twenty DIRK14 with twelve dead output
+weights, assume the literal forward origin is live. The eight
+live clocks are then distinct pinned Lobatto nodes, with all
+forward seventh pures vanishing on the live rows. Use \((m,e)\)
+for the number of dead numerical labels and the number shared
+with the seven nonterminal live labels, as in the
+[shared-clock chronology](DIRK14-GENERIC-SHARED-CLOCK-CHRONOLOGY.md#2-chronology-forced-by-shared-labels).
+In the chart \(m=5,e=4\) **without a dead numerical zero**,
+write \(\lambda\) for the sole exterior dead label. The first
+proper live row is at least physical nine for all \(\lambda\),
+and at least eleven outside a finite algebraic set of
+\(\lambda\) not containing \(1\). A dead numerical unit is
+allowed; it is not the literal live terminal. The finite
+exceptions are not asserted infeasible, and this is not a
+new unrestricted stage bound.
+
+### 17.1. Actual exterior columns and physical availability
+
+For \(s=m-e\ge1\) exterior labels, let \(T_\lambda(x)\) be the
+sum of actual row taps from dead sites at \(\lambda\) into the
+live row at \(x\), and \(\Omega_x\) its output weight.
+For \(1\le s\le7\),
+\[
+       \sum_{x\ {\rm live}}\Omega_x T_\lambda(x)P(x)=0
+       \qquad(\deg P\le6-s).
+\]
+Indeed in reflection \(Y=I-C,N=A^{\mathsf T},g=b\), the
+spectral detector of the shared-clock chronology supports
+\(F_d^-\) on the dead labels for \(d\le7-s\). Its \(14-d\)
+paid scalar moments kill the numerical pools there:
+\(14-d\ge7+s\ge m\). Apply this to the true discrepancy
+\(\Delta p=Np(Y)g-(Jp)(Y)g\), \(\deg p\le6-s\),
+\(Jp(x)=\int_0^x p\). The exterior primitive model has zero
+pool, even for dead unit: the only live seed there is the
+literal reflected origin with \(Jp(0)=0\).
+Also \(A_{\cdot,20}=0\) by triangularity and \(D(1)\).
+The grade bound is genuine and does not give an eighth-pure
+retap. A nonzero column (or linear combination) has at least
+\(8-s\) nonzero live taps by polynomial isolation and must
+first occur no later than the \(s\)-th nonzero live clock
+in physical order. Its degree-seven scalar interpolant has
+factor \(x\) and the displayed pairing also holds as an
+integral by the actual Lobatto rule.
+
+Let \(L_\mu\) be the cardinal on the seven nonterminal live
+labels. Testing the actual scalar input \(L_\mu(C)\mathbf 1\)
+at every live row gives its physical pooled tap
+\[
+   M(x,\mu)=JL_\mu(x)-\sum_\lambda T_\lambda(x)L_\mu(\lambda).
+\]
+This is not an identity for individual repeated-site taps.
+For \(s=1\) the exterior column lies in the scalar shifted
+Legendre span of degrees six and seven; its literal zero
+read and \(L_6^{\rm Leg}=(2x-1)L_7^{\rm Leg}\) at Lobatto
+nodes give \(T_\lambda(x)=q x L_7^{\rm Leg}(x)\). In the stated
+\((5,4)\) chart the first two proper live clocks \(a,b\)
+are unshared by pinned chronology. Put \(B\) for the other
+four proper clocks, \(D=B\cup\{\lambda\}\),
+\(P=\prod_D(X-x)\), and \(H=X(X-a)P\).
+At \(a\) the actual row \(\beta\) integrates scalar degree
+six and kills actual pures through grade six. Its clock
+pools are \(\omega_x=JL_x(a)\), using the cardinals on
+\(\{0,a\}\cup D\) with absent labels assigned zero.
+In particular \(\omega_\lambda\ne0\): its numerator has
+only zero and five pinned proper nodes, paid by the length-five
+guard of §13. Thus \(q\ne0\) and an exterior stage precedes \(a\).
+
+At most one of the five proper \(\omega_x\) can vanish. If
+the weights of \(u,v\) vanish, their degree-six numerators
+force \(M_0M_2=M_1^2\) for
+\(M_j=\int_0^a x^j K(x)\,dx\),
+\(K=X\prod_{y\in(B\cup\{a\})\setminus\{u,v\}}(X-y)\).
+The two integrands are \(K(X)(X-\lambda)(X-u)\) and the
+one with \(v\); subtract and then substitute. At a place
+over \(5\), the proper roots reduce to \(3\), so after
+scaling \(x\) by \(a\), \(5M_j/a^{5+j}\) has residues
+\(1,-3,3\). The determinant is nonzero.
+For the true row \(\mathfrak w=\beta A-\beta(aI-C)\)
+the six scalar moments give pools \(\kappa/H'(x)\),
+\(\kappa=\beta_a^2 H'(a)\), because the unique current
+raw tap is \(\mathfrak w_a=\beta_a^2\). If any shared
+label were missing, its weight would be zero and
+\(\beta_a\ne0\), yet the six moments would kill all
+pools on at most six labels. Consequently **all five
+dead labels physically precede \(a\)**. The usual
+two-receiver retap is unavailable: a hull killing five
+dead labels and the literal seed zero has degree six,
+and its second primitive costs eight.
+
+### 17.2. Physical seven and eight are impossible
+
+Let \(d=\Delta(X^2)\) be the cubic discrepancy. Its
+literal zero and current reads vanish, and paid
+\(\beta C^j d=0\) for \(0\le j\le3\) makes its five dead
+pools \(\Gamma/P'(x)\). The true cubic at physical two
+is \(u^3/6\ne0\). At physical seven all dead labels are
+singletons. If \(\beta_a\ne0\), a vanishing scalar tap
+would force \(\Gamma=0\) and restrict \(d\) to that
+singleton, killed by its nonzero \(\mathfrak w\) tap.
+Otherwise put \(U_x=\omega_x H'(x)\); the genuine
+\(\mathfrak w C^j d\), \(j\le2\), make \(1/U_x\) affine
+on \(D\), by the top three cofactor coefficients.
+Pair this interpolant with itself in the scalar rule
+with weights \(U_x/P'(x)=x(x-a)\omega_x\). The pair
+vanishes by the cofactor identity but equals the
+definite-sign \(x(x-a)\) integral of a nonzero square.
+No node other than the receiver must lie in \((0,a)\).
+
+When \(\beta_a=0\), put \(Q=X\prod_B(X-x)\). Its actual
+degree-six cardinal equation requires
+\(\lambda=J(XQ)(a)/JQ(a)\); all dead scalar weights
+are nonzero. At physical seven, the genuine rooted
+grade-six input \(d^2\) then requires
+\(\sum_D(\omega_x P'(x)^2)^{-1}=0\).
+For the exceptional ratio, this sum and all
+denominators are nonzero in the exact 30-role checks.
+The weights may be computed without \(a\) by the
+degree-five rule since its tap is zero.
+
+At physical eight, exactly one predecessor label
+\(\tau\) repeats. First assume \(\beta_a\ne0\).
+If \(\Gamma=0\), the true \(\mathfrak w,\mathfrak w C\)
+tests kill any possible zero-\(\beta\) singleton cube,
+leaving only the repeated fibre. Both raw rows kill
+its nonzero \(d\), so their two-vectors there align,
+even if its \(\beta\) pool is zero. For any actual
+fourth pure \(f\) the \(\mathfrak w\) pools are
+\(\kappa q(x)/P'(x)\) with \(\deg q\le2\), by the two
+paid moments. The \(\beta\) pools are then
+\(x(x-a)\omega_x q(x)\), including zero-\(\beta\)
+singletons by the zero weight. The three \(\beta\)
+moments and the same definite Gram give \(q=0\) and
+all singleton fourth reads zero. The first cubic
+head \(u\) is physical two. The
+[leading-clock lemma](DIRK14-CLOCK-SEED-RANK-AND-ACTUAL-SHARED-TUPLES.md#1-a-general-leading-two-seed-clock-lemma)
+makes physical three a different singleton \(v\), so
+\((Ad)_v=0\) kills its only nonzero-clock predecessor
+tap, forcing \(d_v=v^3/6\ne0\). This is impossible.
+
+If \(\Gamma\ne0\), the two
+\(\mathfrak w (C-\tau)C^j d\) tests, \(j=0,1\), give an
+affine interpolant of \(1/U_x\) on the four singleton
+labels and a singular degree-one signed Gram for
+\(x(x-a)(x-\tau)\) on \([0,a]\). After scaling its
+determinant is \((5(\tau/a)^2-5\tau/a+1)/3600\).
+A proper \(\tau/a\) reduces to one at \(5\); hence
+\(\tau=\lambda\) and \(\lambda/a=(5\pm\sqrt5)/10\).
+The exact cardinal guards at these two ratios give all
+\(\omega_x\ne0\), including the repeated label's pool.
+If \(C^3d\) had a true fifth lift, the third masked
+test would give a constant interpolant and force
+\(\lambda/a=1/2\). As \(C^3d\) has no fifth lift, any fifth direction \(z\)
+outside \(\operatorname{span}(d,Cd,C^2d)\) is independent
+of the four-dimensional cyclic sixth prefix. It obeys
+\((C-\nu)z=q_3(C)d\) by the five-dimensional sixth cap.
+Its two paid \(\beta\) moments give pools \(R_2/P'\),
+so \((X-\nu)R_2=\Gamma q_3\) by interpolation on \(D\).
+Subtracting a quadratic multiple of \(d\) yields a
+nonzero one-clock fifth, necessarily at the double.
+Both raw taps kill it and therefore align on the
+double, which restores the impossible unmasked
+Gram of physical seven. Thus the actual fourth and
+fifth prefixes are cyclic.
+
+The two cubes on the double cannot be proportional
+to their seeds (the same unmasked Gram). A seeded
+fifth-clean mate is either the earlier stage or
+obtained at the later stage by causal same-clock
+subtraction. Its short scalar hull forces all first
+four nonzero seeded labels to occur without any
+earlier physical repeat. In the original coordinates,
+call them \(u,v,w,x\). Singleton cubic values are
+\(\Gamma/(\omega_yP'(y))\). The scale is fixed by
+\(d_u=u^3/6\) unless \(u=\lambda\); the sole free
+quantity is then that scale, or the first raw
+\(\lambda\) cube if \(u\ne\lambda\).
+The degree-three solve at \(w\) uses the affine
+ratios of \(\Delta X^3,Ad\) fixed at \(u,v\).
+The degree-four solve at \(x\) uses in addition
+the quadratic ratios of \(\Delta X^4,A(Cd)\)
+fixed at \(u,v,w\). All current diagonal terms
+are included. These are the shared after-fourth
+solver of [the six-shared chart](DIRK14-SIX-SHARED-ZERO-CLOCK.md#4-three-actual-probe-chronologies)
+and its three residuals: the \(Ad\) error at
+\(w\), and \(Ad,A(Cd)\) errors at \(x\).
+If \(\lambda=v,w\), its cube is nonzero by the
+same short hull, and the quadratic is Laurent
+only when \(\lambda=v\); if \(\lambda=x\) or is
+omitted, the first residual is a guarded
+nonzero constant. The replay lifts the quadratic
+pivots and quotient image at \(100279\), with both
+roots of the additional split monic quadratic.
+
+It remains to check physical eight with \(\beta_a=0\).
+As at seven, the exceptional \(\lambda\) is fixed,
+and all pooled scalar weights at dead labels are
+nonzero. Equal cubes at the double would give the
+same impossible rooted square sum. The true raw
+\(\mathfrak w\) now has zero pools, so would force
+equal cubes if nonzero; hence \(\mathfrak w=0\).
+The zero current diagonal and true rooted grade-seven
+cleanliness give an ordinary order-seven tableau on
+the preceding seven rows, normalized by nonzero \(a\).
+Its local reverse quadratic discrepancy is nonzero:
+at the last nonzero output \(\beta_j\),
+\(A_{jj}=a-c_j\) by \(\mathfrak w=0\), and that
+discrepancy reads \((a-c_j)^2\beta_j/2\).
+The paid local pairing implies \(\dim E_4^+\le6\).
+The degree-four scalar model space has rank five;
+its intersection with true fourth pures is at most
+the line
+\[
+     p_*(x)=x(35x^3-60ax^2+30a^2x-4a^3)
+\]
+by the literal zero and the three scalar moments.
+It is nonzero at every dead label: \(x/a\) is
+integral at \(5\) also for the exceptional
+\(\lambda\), by the \(5\)-scaled numerator and
+denominator residues \(6,-4\) of \(J(XQ)(a)/JQ(a)\)
+after normalizing \(a=1\). The cubic factor
+reduces to \(-4\).
+
+If \(\Gamma\ne0\), \(d,Cd\) are independent and
+would span the fourth pures and contain \(p_*\).
+Their scalar combination must vanish at the
+unequal double, impossible. If \(\Gamma=0\),
+\(\beta d=\beta d^2=0\) on that pair force a
+single dirty cube at the first head \(u\),
+with raw \(\beta_u=0\). Its true fourth
+\(Z=Ae_u\) is independent of \(d\); otherwise
+that stage deletes to a six-stage order-seven
+DIRK, violating the [order-seven floor](../lean/RKCert/ReviewedNative/DIRKUniform.lean#L107).
+Consequently \(Z_y\) off the head must be
+proportional to \(p_*(y)\), and the same
+fourth cap forces \(\Delta X^3\) proportional to
+\(Z\) there. The distinct physical-three \(v\)
+gives \(Z_v=-v^3/[6u(u-v)]\) and ratio
+\((\Delta X^3)_v/Z_v=u(u-v)(2u-v)/2\).
+At physical four \(w\ne v\), allowing \(w=u\).
+Use \(Z_w=Z_v p_*(w)/p_*(v)\) as the actual
+head tap and solve the two remaining taps on
+\(v,w\) by moments one and two, with \(d_w=0\).
+The true fourth residual is nonzero in all
+2400 exact ordered roles, including \(w=u\)
+with a separate current diagonal.
+This completes the uniform \(i_a\ge9\) proof.
+
+### 17.3. A dead unit and the finite-exception transfer
+
+Now put \(\lambda=1\). Both physical nine and ten
+use actual seven scalar nodes \(0,a,S\), \(S=B\cup\{1\}\),
+and full pure payment through six. Unit is a **seeded
+measured clock**, not a zero-seed endpoint spare.
+All current and measured cardinal weights and the
+short scalar hulls are nonzero in their exact roles
+(the current exceptional zero-diagonal clock
+reduces to \(3\) at \(5\), not \(1\)).
+When at most two labels have active extras, a quadratic
+mask in the paid \(\mathfrak w\) bank erases those
+labels, padding if necessary. Nonzero cubic pools
+would then force the three unmasked singleton/seeded
+points to make the signed Gram of \(x(x-a)(x-u)(x-v)\)
+to be singular. Its normalized three \(5\)-scaled
+moments reduce to \(1,-3,3\) for two proper masks;
+if one is unit they are \(1,1,0\). Both determinants
+are units.
+
+At physical nine there are two extras, so this
+proves zero pools. Use the local two-extra
+proofs of [historical §§16.2–16.4](https://github.com/dzhang314/RKResearch/blob/15a63fef1ad4c140f261b94ae91cd4ae31a80d6e/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#162-two-doubled-clocks-with-nonzero-cubic-reads),
+with the new roles including unit. The aligned
+first-three fifth determinant, the masked
+fourth quadratic \(V_t\) and pair comparator,
+the triple primitive, and the two independent
+one-active pair chronology equations all use
+the same actual taps and diagonal as there.
+The explicit \(V_t\) and comparison checks
+replace the old proper-only modulo-\(5\) test.
+
+At physical ten there are three extras. For
+nonzero pools, causal first-seed subtraction
+and the preceding mask force **three distinct
+active seed-zero labels**. The grade-seven
+kernel of [historical §16.1](https://github.com/dzhang314/RKResearch/blob/15a63fef1ad4c140f261b94ae91cd4ae31a80d6e/ai-generated/research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#161-nonzero-reflected-cubic-pools-force-equality)
+uses the true current-receiver word payment,
+\(K_7+\Delta(X\prod_S(X-x))\), and the four-dimensional
+upper bound for the seventh kernel on the three
+actual raw axes. Its three cross coefficients for
+each choice of the two unpaired labels and its
+final scalar-balanced residual pass with unit
+roles. The latter is denominator-free in the
+cross coefficients, and its split prime is
+independent of their split prime. For zero pools
+apply §§16.7, 16.9 and 16.10, keeping the real
+linear/primitive bank and unchanged original
+leading seed visibility. The new checks extend
+the sixth Cramer test, both zero-fifth orders,
+the independent raw pair, and both spare seeds
+in the final column. The earlier typed 1260-role
+small-prefix test and short scalar hulls already
+include unit. The \(d^2\) inputs used by these
+local proofs are actual rooted forward inputs
+before shearing, not reflected ordinary-order
+assumptions.
+
+The replay [dirk14-external-clock-replay.py](dirk14-external-clock-replay.py)
+checks these roles and denominators by the monic
+ordered-root split-place lift of §13, with unit
+fixed, never a seventh proper root. For example,
+at \(1237\) the stage-seven square products are
+\([708,680,749,160]\), the stage-eight zero-diagonal
+products are \([927,704,661]\), and the unit-nine
+products are \([1025,686,370,853,791,996,1179]\).
+The unit-ten kernel has 900 cross coefficients
+(product 236) at \(1237\) and 300 final residuals
+(product 27993) at \(100279\); all zero-pool and
+cyclic pivot receipts are asserted in the replay.
+
+For general \(\lambda\) replace unit by the variable
+in these **same ordered roles**. The analytic steps
+only need distinct measured nonzero labels and
+actual graded payment (the sign-definite density is
+on the integral interval \((0,a)\), not on the
+measured nodes). Exclude zeros and poles of:
+the clock and cardinal denominators and weights,
+the short and half-factor hulls, the signed
+two-mask Gram, the just-listed stage-nine and
+stage-ten families, and the historical typed
+1260-role scalar, cardinal and last-diagonal
+guards with their intended same-clock equalities.
+There are finitely many rational functions over
+the fixed proper-root number field. Each is
+defined and nonzero at \(\lambda=1\) for every
+actual ordered proper tuple, by the corresponding
+finite split-place replay or the two-mask
+modulo-\(5\) computation. Thus none is identically
+zero and the union of their zeros and poles is
+finite algebraic. Away from it the exact physical
+nine/ten contradictions carry over, with no
+positivity or interval hypothesis on \(\lambda\).
+No exclusion of that exceptional set is needed
+for the generic placement theorem.

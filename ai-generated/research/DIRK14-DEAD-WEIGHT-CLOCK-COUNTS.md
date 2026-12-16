@@ -4356,21 +4356,24 @@ is by stage eight in this mask. This does not
 exclude any other number of shared labels or
 strengthen the unrestricted stage-count interval.
 
-### 15.16. Two distinct intermediate marks are necessary in a zero-pool three-late tail
+### 15.16. Two distinct active intermediate marks are necessary in a zero-pool three-late tail
 
 Keep the real width-twenty order-fourteen, twelve-dead,
 pinned \(m=e=5\) mask with dead literal origin. If \(R=0\)
 and exactly three dead rows follow \(i_b\), then the open
 interval \(i_a<j<i_b\) contains at least two distinct
-numerical clocks. In particular at \(i_a=8\), the
-three-late option requires \(c_9\ne c_{10}\).
+numerical clocks of **active** rows, meaning \((AQ(c))_j\ne0\).
+In particular at \(i_a=8\), the three-late option requires
+\(c_9\ne c_{10}\) and both \(a_{9,8},a_{10,8}\ne0\).
 
 To see this, the six live rows after \(i_b\) and the three
-late dead rows give \(i_b=11\). The retap (21) ensures a
-nonempty intermediate interval; it tests the sum of the
-actual two-tap products, not the contribution of any
-specified physical row. Suppose every intermediate row
-has the same forward clock \(\lambda_*\) (possibly zero).
+late dead rows give \(i_b=11\). In the intermediate interval
+the actual input is \((AQ(c))_j=a_{j i_a}Q(a)\): all dead
+clocks are roots of \(Q\), and \(i_a\) is the sole preceding
+live site. The retap (21) ensures at least one active
+intermediate; it tests a sum of actual two-tap products.
+Suppose all active intermediates share the same forward
+clock \(\lambda_*\) (possibly zero).
 As in §§15.1–2 all earlier dead sites have \(AQ(c)=0\),
 since \(Q\) vanishes on every shared label and no live
 input has yet occurred. The reflected pure pools on the
@@ -4382,12 +4385,16 @@ against \(V=\Delta^+(Q)\) is therefore
        (AQ(c))_j f_j ,
 \]
 with the adjusted actual column when the cubic axes are
-removed. For \(\lambda\ne\lambda_*\), **every** dead row
-in this sum lies in the suffix after \(i_b\); for
-\(\lambda=\lambda_*\) the scalar mark kills the **entire**
-block, including all intermediate rows and any suffix
-copy at the same clock. No individual tap is replaced by
-a pool. The five pairings on \(C^jd^-\) still isolate the
+removed. The subtraction of the scalar primitive used
+the zero complete clock pool; the only intermediate
+coefficient left is its actual \((AQ(c))_j\). Thus an
+inactive intermediate contributes zero regardless of its
+reflected reads, with no seed or crop-slot assumption.
+For \(\lambda\ne\lambda_*\), every nonzero dead summand
+lies in the suffix after \(i_b\); for \(\lambda=\lambda_*\),
+the mark kills the entire block, including any suffix
+copy. No individual tap is replaced by a pool. The five
+pairings on \(C^jd^-\) still isolate the
 cubic block errors before this masking. Thus the raw
 suffix covectors, their causal shears, the \(\beta,\mathfrak w\)
 probes, the marked \(F_4^-\) probes, and the common five-by-five
@@ -4404,16 +4411,185 @@ this crop and the quoted crossings. In particular the
 fourth-zero-cubic receipt used in the no-spare proof is
 the local five-input scalar/\(A_*d,A_*Cd\) calculation;
 that use does not import §15.10's \(R\ne0\) chronology.
-Nothing now requires that the single numerical mark
+Nothing requires that the single active numerical mark
 come from just one physical row. This is the contradiction.
 
 For \(R=0,\ i_a=8\), precisely five dead stages remain
 after the first live row. The retap and §15.5 give only
 two possible splits: \((i_b,\text{later dead})=(10,4)\)
 with one intermediate, or \((11,3)\) with intermediates
-9 and 10. This argument restricts the latter to two
-distinct clocks. It does not exclude that two-mark split
+9 and 10. The latter requires two distinct active marks.
+This does not exclude that two-mark split
 or the four-late split. The previously paid \(F_5^-\)
 crossing with two mark factors has only one moment at
 total grade thirteen; multiplying by another clock power
 would cost grade fourteen.
+
+### 15.17. A different pure separates two-mark early blocks
+
+Keep the pinned \(m=e=5\) twelve-dead mask with a dead
+literal origin. Suppose \(R=0\), exactly three dead rows
+follow \(i_b\), and the intervening rows use exactly two
+distinct numerical marks \(M\) (at \(i_a=8\) these are
+the clocks of rows 9 and 10). Write \(P_S(X)=\prod_{\lambda\in
+S}(X-\lambda)\) for any set of shared clocks. There are two
+necessary conditions on the rows **strictly before**
+\(i_a\):
+
+* For each \(S\supset M\) of size three let \(E_S(p)\)
+  list the actual early \((Ap(c))_j\) at clocks outside
+  \(S\), for \(\deg p\le4\). A specified scalar functional
+  \(L_S\) below belongs to the row span of \(E_S\).
+  In particular every shared source label has nonzero
+  pooled taps into at least two of the three unmarked
+  early *output* labels.
+* At every unmarked \(\lambda\), the restriction of the
+  actual forward \(F_4^+\) to the early block at
+  \(\lambda\) does not contain its constant vector
+  \(\mathbf1\). In particular each unmarked early
+  singleton has all fourth-grade word pures zero.
+
+**The replacement fifth row.** The actual crop is still
+\(20,\ldots,11\). Use the causal normalization and adjusted
+actual pures of §15.14. Put
+\[
+ M_\xi^{(2)}=H'(\xi)b_{i(\lambda)}JQ(\lambda)P_M(\lambda),
+ \qquad \lambda=1-\xi .
+\]
+With the old \(\beta,\beta C,\mathfrak w\) probes, the paid
+\(V^TP_M(C)f^\circ\) gives four equations at \(F_5^-\).
+The clock multiple of this crossing is still paid at
+\(F_4^-\), but costs fourteen rather than thirteen at
+\(F_5^-\).
+
+Instead suppose \(p\) is in \(\ker E_S\), and use the
+genuine fifth pure \(W=\Delta^+(p)\) with mask \(P_S\).
+The scalar \(Jp\) drops out by the zero reflected pools;
+every unmasked early raw \(Ap(c)\) term is zero by the
+kernel condition. The two intervening labels are masked.
+In each remaining block the conjugated actual suffix
+covector is zero on its cubic axis, because the five
+pairings of \(W\) with \(C^jd^-\), \(0\le j\le4\),
+annihilate each complete raw cubic block. Its value on
+the actual seed is \(b_{i(\lambda)}Jp(\lambda)\), since
+\(W\) is dead-supported and the raw seed is on the unique
+live site. Hence it yields the fifth geometric row with
+entries \(H'(\xi)b_{i(\lambda)}Jp(\lambda)P_S(\lambda)\),
+and one contribution linear in each typed spare
+difference \(\delta_s\). Its grade is \(5+3+5=13\).
+Define \(L_S(p)\) as the determinant with transposed
+rows \([U_\xi,\xi U_\xi,1,M_\xi^{(2)},
+H'(\xi)b_{i(\lambda)}Jp(\lambda)P_S(\lambda)]\).
+It is linear in \(p\).
+
+There is a second replacement. If an actual \(W\in F_4^+\)
+reads a nonzero constant \(w\) throughout the early
+unmarked block at \(\lambda\), use the four-factor mask
+on all other shared labels. Subtract \(w\) times the
+zero complete reflected pool at \(\lambda\). No early
+term and no intermediate term remains; the actual
+suffix covector now has coefficients \(W_j-w\), seed
+value \(-w b_{i(\lambda)}\), and zero cubic-axis
+coefficient by the same exact block pairing. This
+fifth geometric row is a nonzero multiple of the
+coordinate row at \(\xi=1-\lambda\). Its grade is
+\(4+4+5=13\). In either replacement, its two moments
+with an \(F_4^-\) pure (the mask and its clock multiple)
+are paid through grade thirteen. This is the sole
+property of the replacement needed below besides
+invertibility of the five-row \(F_5^-\) system.
+
+**Why an invertible replacement excludes all spare
+counts.** If there are no spares, all geometric
+\(F_5^-\) reads vanish and the same local no-spare
+contradiction applies. With one spare, the two-mark
+\(V\) mask multiplied by the spare-clock factor tests
+the \(F_4^-\) response \(G_\tau\) by a checked nonzero
+number, so its geometric \(F_4^-\) image is zero.
+The \(F_5^-\) reads are determined by one typed spare
+difference. The one-spare proof of §15.14 uses only
+these facts and the spare being measured by at least
+one coefficient of this system (otherwise all
+geometric \(F_5^-\) reads vanish). It applies to either
+replacement unchanged.
+
+For two spares, the geometric \(F_4^-\) image cannot
+be zero. Otherwise the first geometry with zero
+\(Z=A_*e_1\) needs both distinct earlier seeded spare
+clocks, as in §15.15; each spare has a nonzero \(Z\)
+or \(E\) read. The two \(F_4^-\) moments for each of
+\(\mathfrak w,V,W\) then isolate the two distinct
+spare clocks and kill their coefficients separately.
+This would give zero geometric \(F_5^-\) image and
+the same hull contradiction at the first geometry.
+If the spare clocks coincide, a single spare-clock
+factor on \(V\) again kills their common \(G_\tau\)
+response, impossible.
+
+Now let their clocks be distinct. Suppose some
+\(F_4^-\) pure has only one nonzero typed difference,
+\(\delta_s\). Subtract \(\lambda_s\) times its
+\(V\) mask equation from the next clock-moment equation;
+this removes the raw spare contribution, whether or
+not its label is marked. The geometric part is
+\(-(\mathfrak w_s/\kappa)\delta_s\) times the same
+checked nonzero single-spare response. Thus its
+geometric read is zero. If the paired differences of
+all \(F_4^-\) pures had rank two, use each single-spare
+direction to force both geometric response coefficients
+zero, a contradiction. The difference image is
+therefore one line, with both components nonzero on a
+nonzero vector, since a single-coordinate line would
+also give zero geometry. The entire off-axis \(F_4^-\)
+image is determined by these differences and has rank
+one. Its generator \(Z\) has nonzero read at physical
+18. The two differences of \(Z,CZ\) span the
+pair space, so the invertible \(F_5^-\) system gives
+exactly the affine model of §15.15. The actual first
+three inputs and the typed scalar/AZ contradiction
+there apply without change. In particular it was not
+necessary to pay a \(V\) mask removing *both* spare
+clocks and both marks at once.
+
+**Exact certificates and consequences.** At 100279 the
+two-mark \(V\) mask with one spare factor has 1500
+nonzero \(G_\tau\) responses, product 27500
+(\(30\binom52\cdot5\), allowing repeated mask factors).
+The coordinate completions for an unmarked label
+have 900 nonzero determinants, product 21986.
+For \(L_S\), the 4500 roles
+\(30\binom52\cdot3\cdot5\) check
+\(L_S(Q/(X-\eta))\ne0\) for every shared \(\eta\),
+including zero, product 59409. The usual finite-free
+ordered-root lift applies. Thus a nonzero \(L_S(p)\)
+on \(\ker E_S\) or a nonzero constant early fourth
+read buys an invertible replacement and is impossible.
+
+For the first condition set \(p=Q/(X-\eta)\), so on the
+early input labels \(p\) is nonzero only at \(\eta\).
+For every pair of unmarked labels, at least one
+actual early row in that pair must have a nonzero
+pooled tap from \(\eta\); otherwise \(p\in\ker E_S\).
+This is a statement about the sum of same-clock
+input coefficients at a row, not about any
+individual repeated-clock coefficient. At \(i_a=8\)
+it implies that both marked labels first occur by
+physical row 5, and every shared label by row 6.
+If the last first occurrence is at row 6, rows 6 and
+7 must be distinct unmarked labels, and the source
+at row 6 is then unique in that prefix, forcing
+both \(a_{66}\) and \(a_{76}\) nonzero.
+
+For the second condition, separation of \(\mathbf1\)
+from the pure restriction gives a linear functional
+on the early same-clock block annihilating the
+restriction and reading the seed nonzero. Normalize
+its last nonzero coefficient to one and use it as
+a causal equal-clock row shear, transforming seed
+and operator together. Thus each unmarked proper
+label has an actual sheared fourth-grade clean seeded
+row. Its prefix through its diagonal must already have
+at least four distinct numerical clocks: the shorter marked hull
+would have a nonzero pinned integral. No two-mark
+chart is declared closed without these additional
+replacements.

@@ -938,6 +938,8 @@ cross_counts=[0,0]
 cross_products=[1,1]
 pair_mask_counts=[0,0]
 pair_mask_products=[1,1,1]
+distinct_mark_counts=[0,0,0]
+distinct_mark_products=[1,1,1]
 for h,r in permutations(proper,2):
     shared=[1]+[x for x in proper if x not in (h,r)]
     nodes=[0,r]+shared
@@ -945,8 +947,8 @@ for h,r in permutations(proper,2):
     Q=hull(forward)
     nodes_h={x:hull([t for t in nodes if t!=x]) for x in shared}
     U={x:at(J(f),r) for x,f in nodes_h.items()}
-    cross=[at(nodes_h[x],x)*weights[l]*at(J(Q),l)%p
-           for x,l in zip(shared,forward)]
+    mass=[at(nodes_h[x],x)*weights[l]%p for x,l in zip(shared,forward)]
+    cross=[b*at(J(Q),l)%p for b,l in zip(mass,forward)]
     M=list(zip(*[[1,x,U[x],x*U[x],x*x*U[x]] for x in shared]))
     G0=crossing_response(M,[1,0,0,0,0])
     G1=crossing_response(M,[0,1,0,0,0])
@@ -979,11 +981,40 @@ for h,r in permutations(proper,2):
                     k=dot(G,row)
                     assert k,(h,r,mark,tau1,tau2,i)
                     pair_mask_products[i]=pair_mask_products[i]*k%p
+    # Two numerical marks: alternate scalar-pure and coordinate rows.
+    Jgamma={l:J(hull([q for q in forward if q!=l])) for l in forward}
+    for m,n in combinations(forward,2):
+        two=[d*(l-m)*(l-n)%p for d,l in zip(cross,forward)]
+        for tau in shared:
+            G=[u+tau*v for u,v in zip(G0,G1)]
+            z=dot(G,[d*(l-1+tau) for d,l in zip(two,forward)])
+            assert z,(h,r,m,n,tau)
+            distinct_mark_counts[0]+=1
+            distinct_mark_products[0]=distinct_mark_products[0]*z%p
+        for q in forward:
+            if q in (m,n):
+                continue
+            top=[[U[x],x*U[x],1,d] for x,d in zip(shared,two)]
+            def fifth_row(row):
+                return det([a+[b] for a,b in zip(top,row)])
+            z=fifth_row([int(l==q) for l in forward])
+            assert z,(h,r,m,n,q)
+            distinct_mark_counts[1]+=1
+            distinct_mark_products[1]=distinct_mark_products[1]*z%p
+            lift=[b*(l-m)*(l-n)*(l-q)%p for b,l in zip(mass,forward)]
+            for gamma in forward:
+                z=fifth_row([b*at(Jgamma[gamma],l)%p for b,l in zip(lift,forward)])
+                assert z,(h,r,m,n,q,gamma)
+                distinct_mark_counts[2]+=1
+                distinct_mark_products[2]=distinct_mark_products[2]*z%p
 assert cross_counts==[150,750] and cross_products==[53679,33248]
 print("R=0 no-/one-spare shared crossing:",cross_counts,cross_products)
 
 assert pair_mask_counts==[600,900] and pair_mask_products==[63322,62512,45562]
 print("R=0 two-spare marked F4 masks:",pair_mask_counts,pair_mask_products)
+
+assert distinct_mark_counts==[1500,900,4500] and distinct_mark_products==[27500,21986,59409]
+print("R=0 two-mark replacement-row gates:",distinct_mark_counts,distinct_mark_products)
 
 # R=0 two spares: the first three off-axis seeded F5 reads.
 def typed_scalar(x,slots,corrections):

@@ -1,0 +1,19 @@
+module
+
+import RKCert.ReviewedNative.SDIRKSelectivePins
+
+open RKResearch.Certified.AffineClockQuadrature RKResearch.Certified.NewtonTail
+  RKResearch.Certified.SDIRKReusableCohorts
+
+#check @exists_affine_quadrature_selected_on_box
+#check @exists_inverseIndex_affine_quadrature_selected_on_box
+#check @reflectedSite_injective_of_paid_casts_up_to
+#check @exists_paidExactReflectedOfDecodedWeights
+#check @exists_paidSelectiveReflectedLift
+#check @exists_paidSelectiveReflectedExtension
+#print axioms exists_affine_quadrature_selected_on_box
+#print axioms exists_inverseIndex_affine_quadrature_selected_on_box
+#print axioms reflectedSite_injective_of_paid_casts_up_to
+#print axioms exists_paidExactReflectedOfDecodedWeights
+#print axioms exists_paidSelectiveReflectedLift
+#print axioms exists_paidSelectiveReflectedExtension

@@ -56,6 +56,53 @@ theorem not_hasOrder_succ_of_paidMomentDefect {ι K : Type*} [Fintype ι] [Field
   rw [read_eq_moment_of_field,one_mul]
   exact (eq_div_iff unit).mpr (by simpa only [mul_comm] using next)
 
+/-- Complete the same exact reflected tail from its actual lower
+ordinary order, decoder, and prescribed scalar weights. Only the
+pin weights must be nonzero; the number of free slots is independent
+of the paid quadrature degree. -/
+theorem exists_paidExactReflectedOfDecodedWeights
+    {K : Type*} [Field K] {old p q a f : ℕ}
+    {A : Matrix (Fin old) (Fin old) K} {b : Fin old → K}
+    (oldOrder : HasOrder (p-2) A b)
+    (width : q+a<p) (split : p≤2*(q+1)+2) (range : p≤(q+1)+a+1)
+    (den : ∀ k, 0<k → k≤p → (k : K) ≠ 0)
+    (D : Matrix (Fin (q+1)) (Fin old) K) (decode : IsDecoder A q D)
+    (γ : K) (diagPaid : γ ≠ 0) (oldLower : A.IsLowerTriangular) (oldDiag : ∀ i, A i i=γ)
+    (x : Fin f → K) (w : Fin f ⊕ Fin a → K) (nonzero : ∀ i, w (Sum.inr i) ≠ 0)
+    (quad : ∀ j<p, TwoOrderMomentTail.read w (Sum.elim x (reflectedSite γ)) j 1 = 1/((j+1 : ℕ) : K))
+    (bad : TwoOrderMomentTail.read w (Sum.elim x (reflectedSite γ)) p 1 ≠ 1/((p+1 : ℕ) : K)) :
+    ∃ (A' : Matrix (Fin (old+(f+a))) (Fin (old+(f+a))) K)
+      (b' : Fin (old+(f+a)) → K), A'.IsLowerTriangular ∧ (∀ i, A' i i=γ) ∧
+        HasOrder p A' b' ∧ ¬HasOrder (p+1) A' b' := by
+  let c : Fin f ⊕ Fin a → K := Sum.elim x (reflectedSite γ)
+  let E : Matrix (Fin f) (Fin f) K := 0
+  let Uhead := decodedBaseFeed x (γ • 1 + E) D
+  have early := decodedBaseFeed_hits_column decode (γ • 1 + E) x
+  obtain ⟨U,B,_,keepB,zeroB,reverseB,diagB,clocks_eq,good⟩ :=
+    exists_reflected_newton_tail_of_paid_casts oldOrder width den split range D decode γ diagPaid
+      w c rfl nonzero quad E (fun _ => rfl) Uhead early
+  let M := tableau A U B
+  let v : Fin old ⊕ (Fin f ⊕ Fin a) → K := Sum.elim 0 w
+  have component (i : Fin f ⊕ Fin a) : clocks M (Sum.inr i) = c i := congrFun clocks_eq i
+  have actual : TwoOrderMomentTail.read v (clocks M) p 1 = TwoOrderMomentTail.read w c p 1 := by
+    simp [TwoOrderMomentTail.read,row,dotProduct,Fintype.sum_sum_type,v,component]
+  have fail : ¬HasOrder (p+1) M v := by
+    apply not_hasOrder_succ_of_paidMomentDefect
+    rwa [actual]
+  let e := protectedChronologicalEquiv old f a
+  have hFresh (i j : Fin f) (h : i<j) : M (Sum.inr (Sum.inl i)) (Sum.inr (Sum.inl j)) = 0 := by
+    change B (Sum.inl i) (Sum.inl j) = 0
+    rw [keepB]
+    simp [E,Matrix.smul_apply,Matrix.one_apply_ne (ne_of_lt h)]
+  have literal (i : Fin old ⊕ (Fin f ⊕ Fin a)) : M i i = γ := by
+    rcases i with (i | i)
+    · exact oldDiag i
+    · exact diagB i
+  obtain ⟨lower,diag,order⟩ :=
+    protectedFolded_chronological M v γ (fun i j h => oldLower h) (fun _ _ => rfl)
+      hFresh zeroB reverseB literal
+  exact ⟨shifted e M,v ∘ e.symm,lower,diag,(order _).2 good,fun h => fail ((order _).1 h)⟩
+
 /-- A chronological reflected extension with exact ordinary order p,
 using a paid old Hilbert seed and the chosen-clock quadrature on a box.
 The p! guard suffices. The same statement supplies a donor-free odd
@@ -98,38 +145,10 @@ theorem exists_paidExactReflectedFromHilbert_tight_on_box
   have bad : TwoOrderMomentTail.read w c p 1 ≠ 1/((p+1 : ℕ) : K) := by
     rw [exchange]
     simpa only [slots] using bad0
-  let E : Matrix (Fin f) (Fin f) K := 0
-  let Uhead := decodedBaseFeed x (γ • 1 + E) D
-  have early := decodedBaseFeed_hits_column decode (γ • 1 + E) x
   have oldOrder : HasOrder (p-2) A b := fun t ht => hold t (ht.trans enough)
-  obtain ⟨U,B,_,keepB,zeroB,reverseB,diagB,clocks_eq,good⟩ :=
-    exists_reflected_newton_tail_of_paid_casts oldOrder width den split range D decode γ diagPaid
-      w c rfl (fun i => w0 (Sum.inl i)) quad E (fun _ => rfl) Uhead early
-  let M := tableau A U B
-  let v : Fin old ⊕ (Fin f ⊕ Fin a) → K := Sum.elim 0 w
-  have component (i : Fin f ⊕ Fin a) : clocks M (Sum.inr i) = c i := congrFun clocks_eq i
-  have actual : TwoOrderMomentTail.read v (clocks M) p 1 = TwoOrderMomentTail.read w c p 1 := by
-    simp [TwoOrderMomentTail.read,row,dotProduct,Fintype.sum_sum_type,v,component]
-  have fail : ¬HasOrder (p+1) M v := by
-    apply not_hasOrder_succ_of_paidMomentDefect
-    rwa [actual]
-  let e := protectedChronologicalEquiv old f a
-  have hFresh (i j : Fin f) (h : i<j) : M (Sum.inr (Sum.inl i)) (Sum.inr (Sum.inl j)) = 0 := by
-    change B (Sum.inl i) (Sum.inl j) = 0
-    rw [keepB]
-    simp [E,Matrix.smul_apply,Matrix.one_apply_ne (ne_of_lt h)]
-  have literal (i : Fin old ⊕ (Fin f ⊕ Fin a)) : M i i = γ := by
-    rcases i with (i | i)
-    · exact oldDiag i
-    · exact diagB i
-  obtain ⟨lower,diag,order⟩ :=
-    protectedFolded_chronological M v γ (fun i j h => oldLower h) (fun _ _ => rfl)
-      hFresh zeroB reverseB literal
-  have out : ∃ (A' : Matrix (Fin (old+(f+a))) (Fin (old+(f+a))) K)
-      (b' : Fin (old+(f+a)) → K), A'.IsLowerTriangular ∧ (∀ i, A' i i = γ) ∧
-        HasOrder p A' b' ∧ ¬HasOrder (p+1) A' b' :=
-    ⟨shifted e M,v ∘ e.symm,lower,diag,(order _).2 good,fun h => fail ((order _).1 h)⟩
-  rw [← size] at out ⊢
+  have out := exists_paidExactReflectedOfDecodedWeights oldOrder width split range den
+    D decode γ diagPaid oldLower oldDiag x w (fun i => w0 (Sum.inl i)) quad bad
+  rw [size] at out
   exact out
 
 /-- The previous box interface keeps its original size guard. -/

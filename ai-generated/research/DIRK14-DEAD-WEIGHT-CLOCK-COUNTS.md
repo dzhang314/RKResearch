@@ -2888,3 +2888,200 @@ products therefore lift by the same multiplication
 norm argument as in §15.4; results at the two primes
 concern their separate exact guards and are not
 identifying root labels across primes.
+
+### 15.6. The leading reflected triple and one physical copy
+
+In the pinned five-shared dead-origin mask, at least one dead
+row must follow \(i_b\). More generally, row 17 cannot be live
+with no suffix dead copy at any of the clocks of rows 19, 18,
+17. At equality \(i_a=9\) with \(R\ne0\), the sole dead row
+after \(i_b\) cannot be physical row 16. The latter conclusion
+uses one additional actual word row, not a new weight bound.
+
+Keep the actual reflected \(N,Y,g\) from §15.3, and write
+\(Jp(x)=\int_0^x p(t)\,dt\). The seven live suffix nodes are
+\(\{0,r\}\cup\mathcal S\), where \(r=1-b\), the current node,
+and \(\mathcal S\) consists of the five shared reflected
+clocks. The scalar weights \(\omega_\xi\) are the cardinal
+integrals over \(0\) to \(r\); they are nonzero on
+\(\mathcal S\). For a reflected pure \(f\) of word grade \(3\le k\le5\),
+let \(T_f(\xi)=\sum_{s>i_b,\ 1-c_s=\xi}a_{s i_b}f_s/b_{i_b}\),
+including dead sources. Its origin and current reads vanish.
+Since \(NY^j f\in F_7^-\) for \(0\le j\le6-k\), its
+read at \(i_b\) is zero and \(T_f\) annihilates those powers. Put
+\(P(X)=\prod_{\xi\in\mathcal S}(X-\xi)\).
+Cardinal interpolation gives the annihilator on five
+distinct nodes as \(p(\xi)/P'(\xi)\) with \(\deg p\le k-3\).
+In particular the cubic \(d^-\) has one cofactor,
+and the grade-four \(e^-=N(Y^3g)-Y^4g/4\) and \(Nd^-\)
+have affine pooled ratios to it when the cofactor is nonzero.
+
+**Clean triple.** Let \(u,v,w\) be the shared clocks at
+physical rows 19, 18, 17, with no later dead copy at these
+clocks. These are the first three nonzero live rows in
+reverse order, with no intervening physical stage.
+Diagonally normalize the actual prefix by its nonzero seeds,
+and write \(d,e,z\) for its normalized \(d^-,e^-,Nd^-\).
+In this prefix \(C(2)\) gives \(d_u=u^3/6\), and hence
+\[
+ d_\xi^0=\frac{\omega_uP'(u)\,u^3/6}{\omega_\xi P'(\xi)}
+ \quad(\xi\in\mathcal S).
+\]
+The clean rows have \(d_\xi=d_\xi^0\) and the two affine
+ratios \(e_\xi/d_\xi,z_\xi/d_\xi\).
+At \(u\), \(e_u=u^4/4,\ z_u=u d_u/2\). At \(v\) its
+scalar powers \(0,1,2\), with discrepancy \(d_v\) in
+the last, determine its actual three taps. Thus the
+two ratios are fixed at \(u,v\) and determine \(e_w,z_w\).
+The four actual inputs \(0,u,v,w\) to \(w\) must give
+the four scalar primitives through degree three with
+discrepancies \(d_w,e_w\) and the \(Ad\) read \(z_w\) for the normalized prefix.
+The corresponding five-by-five augmented determinant
+is nonzero by the split check below. This also proves
+the no-later-dead case, where the clean triple is automatic.
+
+**Fourth-grade paired block.** At \(i_a=9,\ R\ne0\),
+the four dead rows after \(i_a\) represent exactly the
+four proper shared labels, once each, by §15.3.
+For \(f\in F_4^-\), pair \(V=\Delta(Q)\in F_6^+\)
+against \(C^jf\), \(0\le j\le3\), of total grade at
+most 13. The dead zero-clock block of \(V\) is zero
+because it precedes \(i_a\). Separating the four proper
+blocks and using the zero total reflected pure pool gives
+\[
+ (AQ(c))_s f_s+JQ(\lambda) f_{i(\lambda)}=0
+\]
+at the unique after-\(i_a\) dead row \(s\) at the proper
+forward clock \(\lambda\) and its live row \(i(\lambda)\).
+Here \(JQ(\lambda)\ne0\) by the pinned length-four test.
+If row 17 is dead, this identity shows it cannot share
+the clock of either row 19 or row 18. Indeed in the
+reflected order its only earlier clocks are \(0,u,v\)
+and its own seed vanishes. Exact \(C(2)\) and
+\(Y^3=(u+v)Y^2-uvY\) on the earlier inputs make its
+\(f=e^--(u+v)d^-\) read zero. At the two possible
+live matches this \(f\), normalized by the live seed,
+reads \(u^3(u-2v)/12\) and \(v^3(v-2u)/12\), respectively,
+both nonzero by the pinned length-two test. This
+conditional placement constraint does not use activity.
+
+**Sole later dead row 16.** Keep \(i_a=9\) and \(R\ne0\). Now \(i_b=13\), and rows 19,18,17
+are live. The dead reflected clock \(\mu\) must be
+one of \(u,v,w\), since otherwise the triple is clean.
+If \((AQ(c))_{16}\ne0\), the block identity identifies
+the entire \(F_4^-\) read at row 16 with a nonzero
+multiple \(k\) of the earlier live read at \(\mu\).
+Conjugate \(N\) by the causal equal-clock shear
+\(S=I-k e_{16}e_\ell^T\), with \(\ell\) that earlier
+site, and transform \(g\) by \(S\) as well.
+The eight physical rows \(20,\ldots,13\) now all
+have nonzero seeds. Diagonally normalize them to
+one; call the resulting primitive \(A_*\) and its reflected
+clock matrix \(Y_*\). Clock and word reads are preserved, the copy has
+zero \(F_4\) read, and the output at \(r\) is unchanged
+apart from the input transformation and normalization.
+The two actual \(\mu\) coefficients sum to the
+geometric \(\omega_\mu\); write their split as
+\(q\omega_\mu,(1-q)\omega_\mu\), earlier first.
+Since the copy's cubic vanishes but \(R_\mu\ne0\),
+\(q\ne0\). The clean cofactor formula now gives
+\(d_\mu=d_\mu^0,\ d_\xi=q d_\xi^0\) for \(\xi\ne\mu\)
+if \(\mu=u\), or \(d_\mu=d_\mu^0/q,\ d_\xi=d_\xi^0\)
+otherwise. The grade-four \(e/d,z/d\) ratios at the
+earlier copies are still affine; the copy reads zero.
+
+Form the row at \(w\) from its four scalar primitives
+and define \(F_*(q)=(A_*d)_w-z_w\).
+The next actual row, physical 16, has exact scalar
+primitives through degree three, so its pools on
+\(0,u,v,w\) are cardinal weights integrated to \(\mu\).
+Its two individual \(\mu\) taps are determined by
+\((A_*d)_{16}=0\) since the earlier \(d_\mu\ne0\) and the
+copy cubic is zero. This fixes the actual rows through 16.
+For the grade-five profiles \(D_5=A_*Y_*^4\mathbf1-Y_*^5\mathbf1/5\)
+and \(A_*Y_*d\), their two paid probes at \(r\) (one or
+two letters, in grade six or seven) make their pooled
+ratios to the cubic cofactor quadratic. At \(u,v,w\)
+their actual ratios are \(f_\xi/d_\xi\), except that at
+\(\mu\) the numerator is \(f_\mu+(q^{-1}-1)f_{16}\).
+Thus the copy's possible grade-five read is retained.
+Interpolate to obtain both reads at the next live row
+15, at clock \(x\). On its six actual inputs
+\(0,u,v,w,\mu_{\rm copy},x\), five scalar primitives
+through degree four and the two \(A_*d,A_*Y_*d\) reads
+must hold. Let \(G_*(q)\) be their augmented determinant.
+An actual row requires \(F_*=G_*=0\).
+
+Here are the degree guards for the split calculation:
+\[
+ \begin{array}{c|cccc}
+ \mu&F&\deg F\le&G&\deg G\le\\ \hline
+ u&F_*&2&G_*&4\\
+ v&qF_*&2&q^2G_*&4\\
+ w&q^2F_*&2&q^2G_*&4 .
+ \end{array}
+\]
+For \(\mu=u\) the \(v,w,16\) rows and quartic targets
+are affine in \(q\), and the advanced cubic targets
+have degree at most two. The copy's \(q^{-1}\) in each
+grade-five ratio is paid by the factor \(d_x\propto q\);
+the \(D_5,A_*Y_*d\) targets have degrees at most two and
+three, respectively. Only the two cubic-input matrix
+rows have variable coefficients, of degree at most
+one. Taking at most one augmented entry gives degree
+four. For \(\mu=v,w\) only \(d_\mu\) scales as \(q^{-1}\).
+At \(v\) when \(\mu=v\), the quartic has powers \([-1,0]\)
+and \(z_v\) powers \([-2,0]\); interpolation gives
+\(e_w,z_w\) powers \([0,1],[-1,1]\). When \(\mu=w\)
+the \(v\)-data are fixed and \(e_w,z_w\) scale as \(q^{-1}\).
+Thus \(F_*\) has ranges \([-1,1]\) and \([-2,0]\)
+respectively. The copy row is affine in \(q\) in both
+cases and the row-\(x\) \(D_5,A_*Y_*d\) targets have
+powers \([0,2],[-1,2]\). The only negative coefficient
+entries of the two cubic-input rows lie in the same
+physical column, so with the augmented entry at most
+two factors \(q^{-1}\) enter a determinant term.
+This gives \(G_*\) powers \([-2,2]\).
+
+If instead \((AQ(c))_{16}=0\), the live \(\mu\)-row
+has zero \(F_4^-\) read. It cannot be \(u\) (nonzero
+cubic) or \(v\) (the preceding \(e^--(u+v)d^-\)
+test). At \(w\) it must read \(d_w=e_w=z_w=0\).
+The unpaired \(u,v\) data are the same as in the
+active case with \(\mu=w\). In that case these three
+\(w\)-targets scale as \(t=1/q\), so the inactive
+\(Ad\) residual is \(F_*(1/t)|_{t=0}=[q^2]F\).
+The same leading-coefficient check therefore excludes
+this inactive case as well.
+
+**Exact checks.** The [replay](dirk14-twelve-dead-leading-triple-replay.py)
+uses split prime 100279 with the six roots in §15.5.
+The clean determinant is counted once for each of
+\(30\cdot60=1800\) choices of ordered \(1-a,r\) and
+ordered \(u,v,w\); its product is 60978.
+It equals \(-\det(V_3)F_*(1)\), where \(V_3\) is
+the four-node scalar Vandermonde, so both tests share
+the same prefix reconstruction. For the copy there
+are three matched roles and two choices for the
+next shared clock \(x\), or 3600 per role.
+All divisions (including cardinal, cofactor, cubic,
+and interpolation factors) and every \(F\)
+leading coefficient are units on the split
+ordered-root components. The exact degree bounds
+let the six distinct nonzero \(q\)-samples recover
+the displayed polynomial reductions.
+Normalize \(F=q^2+f_1q+f_0\) to monic in the finite
+free ordered-root algebra over \(\mathbb Z_{(100279)}\)
+and reduce \(G\) in its rank-two quotient to
+\(g_0+g_1q\). The multiplication determinant
+\(g_0^2-g_0g_1f_1+g_1^2f_0\) is nonzero on every
+split component (each role product 95111; combined
+25407). The quotient is monic and finite free, so
+this conclusion does not require preservation of the
+leading degree of \(G\). The determinant is a unit
+over \(\mathbb Q\), and no real copy can give a common
+root. The test harmlessly includes reflected 1 as the
+copy clock although actual after-\(i_a\) dead clocks
+in this equality branch are proper. No other position
+of the sole late stage, or unpinned mask, is excluded
+by the row-16 argument.

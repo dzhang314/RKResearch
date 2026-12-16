@@ -1371,49 +1371,97 @@ eligible frame cannot vanish. It determines \(z\) rationally
 without any nested elimination; the other equation gives a
 polynomial consistency check in the first clock.
 
-The exceptional situation where both equations are identically
-zero has only finitely many eligible \((a,y)\). To see this, write
-\(p_2=[X^2]p_X\), \(b_2=[X^2]B_{R_T}\), and
-\(z_0=2(a+1)-y\). Here
-\(p_2=(3a-5)/(4E_b)\ne0\), with \(E_b\) nonzero by the genuine
-affine old-defect guards. All affine coefficient rows must then
-lie on the line of \(r_i\). The first slope of \(r_X\) is \(p_2\),
-so that line has a nonzero first coordinate; hence
-\(H_X(y,z_0)=0\) where \(L_X(y,z_0)=0\).
-Also \(B'_{R_T}(a+1)\ne0\), because otherwise \(r_R(y,z_0)\)
-would vanish on this same line, hence both model rows would vanish.
-This uses the [algebraic common-zero cover](sdirk16-affine-linked-no-common-row-zero.py):
-its proof tests every real parameter root and all real
-\(H_X(y,z_0)=0\) lifts, not only distinct or non-old \(y,z_0\).
-All its old-family divisors are the present guards; no physical
-condition at the fictitious \(z_0\) is used.
+Suppose both determinants are identically zero in \(z\). Each
+coefficient row of the two early rows is then on the line of
+\(r_i\). The first coordinate of the \(z\)-slope of \(r_X\) is
+\(p_2\ne0\). At the **formal** point \(z_0=2(a+1)-y\), \(L_X=0\),
+so \(H_X=0\) there as well. If \(B'_{R_T}(a+1)=0\), then \(L_R=0\)
+at \(z_0\), so both rows would vanish there, contrary to the
+[algebraic common-zero guard](sdirk16-affine-linked-no-common-row-zero.py).
+This applies to every real lift of those algebraic row equations,
+including collisions at \(z_0\); it does not use the separate
+physical theorem that \(r_X\) is nonzero at the actual second clock.
 
-In particular the slopes of the two early rows are parallel, which
-requires the affine equation
+Write \(R=R_T\), \(B=B_R\), \(p=p_X\), and let \(U_{R,1}\) and
+\(U_{X,1}\) denote the coefficients of \(X\) in \(U_R/\gamma\) and
+\(U_{J(XK)}/\gamma\), respectively. Proportionality of the two slopes
+requires
 \[
  \mathscr S(y)\coloneqq
- p_2\bigl([X]U_R/\gamma+B_{R_T}(y)\bigr)
-       -b_2\bigl([X]U_{J(XK)}/\gamma+p_X(y)\bigr)=0 .
+ p_2\bigl(U_{R,1}+B(y)\bigr)-B_2\bigl(U_{X,1}+p(y)\bigr)=0 .
  \tag{18}
 \]
-Its quadratic term cancels, and its linear coefficient is
-\(p_2B'_{R_T}(a+1)\ne0\), since
-\([X]p_X=-2(a+1)p_2\). Thus \(y\) is fixed rationally by \(a\)
-on this exceptional projection. Substitute it into
-\(H_X(y,2(a+1)-y)=0\). At the exact parameter \(a=0\) the
-three rational functions for this last equation separate by more
-than \(1/16\) in the same sealed-head box, with all sample divisions
-and the affine leading coefficient guarded. This is a nonidentity
-test only, not an exclusion at an unknown \(a\). Their zeros can
-therefore give only finitely many eligible pairs \(a,y\).
-At those pairs, the exact first-mask polynomial (6) is a nonzero
-quadratic or lower in \(z\) whenever \(\mathsf H_T\) is nonsingular;
-the singular case is already excluded above. No exceptional
-second-clock fibre is dismissed by a zero linear pivot.
+The first-clock projection simplifies before any elimination. With
+\(v_j(a)\) the five monomial polynomials of the existing
+centre derivative \(B'(a+1)\), put
+\[
+ H_0\coloneqq(a-3)(a-2)^2(a-1)^3,\qquad
+ V_R\coloneqq\sum_{j=0}^4 v_j(a)[X^j]R,\qquad
+ \ell_R\coloneqq\sum_{j=0}^4 j![X^j]R,\qquad m\coloneqq5-3a .
+\]
+The exact old interpolation and primitive quotient give
+\[
+ \frac{4 E_b H_0}{D}\,\mathscr S(y)
+   =(3a-5)V_R(y+a-4)+H_0\ell_R .
+ \tag{19}
+\]
+To verify this, use \(K_n=2DK\), \(C_n=3S_2D C\),
+\(F_s=(a-1)^2S_2E_b\), and
+\(F_s F_R=S_2E_b R(1)Q_1+2E_b R(a)Q_a-DR(b)Q_b\).
+The numerator of the primitive quotient is
+\(U_n=(K_n F_sF_R-2D F_sR)/Q\);
+thus \(U_R/\gamma=3S_2D U_n/(2H_0 F_s)\) and
+\(B_R=(C_nU_n-2H_0 F_sF_R)/(2H_0 F_s)\).
+The companion substitutes each of the five monomials for \(R\)
+and verifies the two coefficients in (19) formally. It also
+verifies the \(p\) and \(U_{X,1}\) scales from the same model.
+All denominators above are already guarded. In particular
+\(V_R=H_0B'(a+1)/D\ne0\) by the preceding algebraic argument.
 
-This gives a uniform nonzero third row and a rational second-clock
-projection with an explicitly finite exceptional set. It does not
-exclude any of the remaining regular clock frames.
+Now \(y=4-a+H_0\ell_R/(mV_R)\). The shared affine factorization
+\(2E_b H_X(y,z_0)=(y+a-4)q(y)\) uses
+\[
+ q(Y)=mY^2+(12a^2-26a+10)Y-8a^3+12a^2+11a-15 .
+\]
+Since \(q(4-a)=-23a^3+115a^2-191a+105\) and
+\(q'(4-a)=2m^2\), the old-parameter equations are simply
+\[
+ \ell_R=0
+ \quad\hbox{or}\quad
+ m V_R^2 q(4-a)+2m^2V_R H_0\ell_R+(H_0\ell_R)^2=0 .
+ \tag{20}
+\]
+Their degrees for \(T=1,a,b\) are
+\((0,12),(2,16),(2,16)\). There is no padded resultant or
+numerical deletion of an a-root: all cancellations are
+by the guarded old scales and \(mV_R\).
+The signed Bernstein covers are \(0+6,\ 2+10,\ 2+10\) boxes;
+\(mV_R\) separates on every box. Reconstruct \(y\) and use the
+genuine first-mask polynomial (6). Its leading coefficient
+separates and its discriminant has positive lower bound on
+every box. Lift both second clocks by the directed quadratic
+formula, irrespective of whether they would be physical.
+
+Finally, the slope
+\((p_2,U_{X,1}+p(y))\) is on the line of the actual paid \(r_i\),
+so it annihilates the actual pair \(((z-y)V_z,\delta)\).
+Use the scalar cardinal polynomials
+\[
+ N_0=C_y\Omega(y)K(z)+f(y)\Omega(z),\qquad
+ D_0=\frac{C_y\Omega(y)f(z)-f(y)C_z\Omega(z)}{z-y}.
+\]
+Their pair is the actual pair times \(C_y\Omega(y)/(z-y)\).
+The quotient for \(D_0\) is exact as a polynomial, so its
+evaluation uses no interval division by \(z-y\).
+The necessary slope equation
+\(p_2N_0+(U_{X,1}+p(y))D_0=0\) separates by more than
+\(2^{-15}\) on all \(12+24+24=60\) second-clock boxes.
+No calculation here divides by \(z-z_0\).
+This excludes the joint identity, so an actual eligible
+frame always determines \(z\) by at least one nonzero
+linear equation from (17). It does not exclude the
+remaining regular frames or claim any unrestricted
+stage bound.
 
 ### The second clock has nonzero defect in the side-terminal, third-1 chronology
 
@@ -1540,9 +1588,9 @@ Run the sibling `sdirk16-affine-masked-terminal-hankel.py` beside
 `sdirk16-nonsparse-linked-one-old-penultimate.py`.
 The replay shares one refined sealed-head enclosure across the singular
 case, the two regular finiteness projections, the vanishing primitive normalization,
-the six mesh-fibre exclusions, and the rational-second-clock nonidentity checks.
-No regular roots outside the specified vanishing-normalization or mesh fibres
-are enumerated here.
+the six mesh-fibre exclusions, and the complete check of the joint linear-second-clock
+identity locus. No regular roots outside these specified vanishing-normalization, mesh,
+or joint-row-identity fibres are enumerated here.
 
 ## Affine sole terminal mask with zero third old defect
 

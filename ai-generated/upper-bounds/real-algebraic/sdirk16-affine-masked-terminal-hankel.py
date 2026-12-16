@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Finite regular clocks, singular Hankel cuts and exact mesh-fibre exclusions."""
 from itertools import permutations
-from math import isqrt
+from math import factorial, isqrt
 from pathlib import Path
 from runpy import run_path
 
@@ -358,31 +358,121 @@ def mesh_fibres(u):
     print("Affine terminal masks at the two penultimate mesh clocks: 4+2+2+2+2+2 old boxes, 2 negative discriminants.")
     print("24 ordered early lifts; all 48 actual old third-row cuts exceed 2^-6.")
 
-def third_row_base_locus_sample(u):
-    """Nonidentity only, not exclusion of any eligible base-locus fibre."""
-    one,zero,Ball,sep,margin,peval,add=(u[k]for k in
-        ("one","zero","Ball","sep","margin","peval","add"))
-    old=(one,zero,-one)  # exact a=0, independent of physical admissibility
-    K,_,_,_,model,_=linked_data(u,old)
-    Ux,Bx=model([zero,zero]+[v/(j+2)for j,v in enumerate(K)])
-    px=add([zero,one],Bx)
-    p0,p1,p2=px
-    sep(p2)
-    assert (p1+2*p2).contains0()
-    residuals=[]
-    for T in old:
-        Ur,Br=model(u["RT"](T))
-        b0,b1,b2=Br
-        s0=p2*(Ur[1]+b0)-b2*(Ux[1]+p0)
-        s1=sep(p2*b1-b2*p1)
-        assert margin(s1)>256*Ball.unit
-        assert (s1-p2*(b1+2*b2)).contains0()
-        y=-s0/s1
-        z0=2-y
-        residuals.append(y+peval(Ux,z0)+(z0-y-2)*peval(px,y))
-    assert len(residuals)==3
-    assert min(map(margin,residuals))>Ball.unit//16
-    print("Affine rational-second-clock exceptional locus: three nonidentity checks at a=0.")
+def joint_linear_core():
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    A,a=ring("a",QQ)
+    P,X=ring("X",A.to_domain())
+    G=P.ground_new
+    D=a**3-7*a*a+10*a-2
+    S2=a*a-4*a+2
+    H=(a-3)*(a-2)**2*(a-1)**3
+    E=4*a**3-24*a*a+39*a-17
+    b=2*a-1
+    Fs=(a-1)**2*S2*E
+    Q=(X-1)*(X-G(a))*(X-G(b))
+    cs=3*S2*D
+    kn=D*(-X*X+4*X-2)-2*G(3*a-5)*(X-1)*(X-G(a))
+    n1,n2=kn[1,],kn[2,]
+    h=n2-3*D
+    cn=G(cs+3*S2*n1/2+S2*h+h)+G(S2*n2-h)*X
+    J=lambda p:P.from_dict({(j+1,):c/(j+1)for (j,),c in p.items()})
+    assert G(cs)*(J(kn)-kn)+cn*kn == 2*G(H)*Q
+    p2=3*a-5
+    px=G(2*(a-2)*(a-1)*(2*a-3))-G(2*(a+1)*p2)*X+G(p2)*X*X
+    ux1=-3*(a-1)*(2*a*a-10*a+11)
+    v=((a-3)**2*(a*a-6*a+7),(a-3)*(a-2)*(a*a-5*a+5),2*(a-3)*(a-2)**2*(a-1),
+        6*(a-2)**2*(a-1)**2,24*(a-1)**4)
+    def numerator_model(R):
+        F=G(S2*E*R.evaluate(X,A.one))*Q.exquo(X-1)
+        F+=G(2*E*R.evaluate(X,a))*Q.exquo(X-G(a))
+        F-=G(D*R.evaluate(X,b))*Q.exquo(X-G(b))
+        for x in (A.one,a,b):
+            assert F.evaluate(X,x)*kn.evaluate(X,x)==2*D*Fs*R.evaluate(X,x)
+        U=(kn*F-2*G(D*Fs)*R).exquo(Q)
+        return U,cn*U-2*G(H)*F
+    Ux,Bx=numerator_model(J(X*kn))
+    rxscale=4*D*H*Fs
+    assert G(rxscale)*px==G(4*E)*(G(rxscale)*X+Bx)
+    assert rxscale*ux1==2*E*cs*Ux[1,]
+    for j,w in enumerate(v):
+        U,B=numerator_model(X**j)
+        S=G(p2)*(G(cs*U[1,])+B)-G(B[2,])*(G(2*ux1)+px)
+        slope=2*p2*w
+        assert S == G(D*Fs)*(G((a-4)*slope+2*H*factorial(j))+G(slope)*X)
+    m=5-3*a
+    q=G(m)*X*X+G(12*a*a-26*a+10)*X+G(-8*a**3+12*a*a+11*a-15)
+    qc=-23*a**3+115*a*a-191*a+105
+    assert q.evaluate(X,4-a)==qc and q.diff(X).evaluate(X,4-a)==2*m*m
+    return v,H,m,qc
+
+def exclude_joint_linear_identity(u,linked_data):
+    (Ball,one,zero,peval,sep,margin,add,mul,scale,sub,cover,tighten,M,hull,mu) = (
+        u[k] for k in ("Ball","one","zero","peval","sep","margin","add","mul","scale","sub",
+                       "cover","tighten","M","hull","mu"))
+    v,h,m,qc=joint_linear_core()
+    def enc(p):
+        return [one*int(c.numerator)/int(c.denominator)
+                for c in (p.get((j,),p.ring.domain.zero)for j in range(p.degree()+1))]
+    v,H,Dp,Qc=list(map(enc,v)),enc(h),enc(m),enc(qc)
+    rc=list(zip(u["R0"],u["R1"],u["R2"]))
+    cuts=[]
+    for ti,T in enumerate(([one],[zero,one],[-one,2*one])):
+        R=[add([r0],scale(T,r1),scale(mul(T,T),r2))for r0,r1,r2 in rc]
+        V=add(*(mul(r,w)for r,w in zip(R,v)))
+        ell=add(*(scale(r,factorial(j))for j,r in enumerate(R)))
+        H_ell=mul(H,ell)
+        quad=add(mul(mul(Dp,Qc),mul(V,V)),scale(mul(mul(Dp,Dp),mul(V,H_ell)),2),mul(H_ell,H_ell))
+        assert (len(ell)-1,len(quad)-1)==((0,12),(2,16),(2,16))[ti]
+        terminal_cuts=[]
+        for branch,P in enumerate((ell,quad)):
+            sep(P[-1])
+            boxes=cover(P,95)
+            assert len(boxes)==((0,6),(2,10),(2,10))[ti][branch]
+            for box in boxes:
+                a=tighten(P,box)
+                assert a is not None
+                for g in (a-1,a-2,a-3,3*a-5,a**3-7*a*a+10*a-2,a*a-4*a+2,4*a**3-24*a*a+39*a-17):
+                    sep(g)
+                y=4-a+peval(H_ell,a)/sep(peval(Dp,a)*peval(V,a))
+                old=(one,a,2*a-one)
+                T0=old[ti]
+                K,C,gamma,Q,model,_=linked_data(u,old)
+                k=sep(peval(K,T0))
+                QT=hull(old[:ti]+old[ti+1:])
+                Cy=peval(C,y)
+                A=[M([zero]*j+QT)for j in range(5)]
+                s=[[A[j+1],-A[j]]for j in range(4)]
+                aa=sub(mul(s[1],s[1]),mul(s[0],s[2]))
+                bb=sub(mul(s[1],s[2]),mul(s[0],s[3]))
+                gg=sub(mul(s[2],s[2]),mul(s[1],s[3]))
+                Om=add(gg,scale(bb,-T0),scale(aa,T0*T0))
+                N=sub(bb,scale(aa,T0+y))
+                lam=gamma*peval(QT,y)-Cy*(K[1]+K[2]*(y+T0))
+                c0,c1,c2=sub(scale(Om,lam),scale(N,k*Cy))
+                sep(c2)
+                disc=c1*c1-4*c0*c2
+                assert disc.lo>0
+                sq=Ball(isqrt(disc.lo*Ball.unit),isqrt(disc.hi*Ball.unit)+1)
+                zs=((-c1+sq)/(2*c2),(-c1-sq)/(2*c2))
+                sep(zs[0]-zs[1])
+                Ux,Bx=model([zero,zero]+[v0/(j+2)for j,v0 in enumerate(K)])
+                p=add([zero,one],Bx)
+                slope=Ux[1]+peval(p,y)
+                q=[M([zero]*j+Q)for j in range(4)]
+                O=u["omega_polynomial"](q,lambda a,b:a*b,lambda a,b:a-b)
+                f=mu(K)
+                sy,fy=Cy*peval(O,y),peval(f,y)
+                N0=add(scale(K,sy),scale(O,fy))
+                w0,w1,w2,w3=sub(scale(f,sy),scale(mul(C,O),fy))
+                D0=[w1+y*(w2+y*w3),w2+y*w3,w3]
+                assert (w0+y*D0[0]).contains0()
+                paid=add(scale(N0,p[2]),scale(D0,slope))
+                terminal_cuts.extend(peval(paid,z)for z in zs)
+        assert len(terminal_cuts)==(12,24,24)[ti]
+        cuts.extend(terminal_cuts)
+    assert len(cuts)==60 and min(map(margin,cuts))>Ball.unit//(1<<15)
+    print("Affine sole terminal mask / non-old penultimate: no joint linear-z identity (0+6, 2+10, 2+10 a boxes; all 60 slope cuts >2^-15).")
 
 def primitive_pivot_polys():
     from sympy import QQ
@@ -497,7 +587,8 @@ if __name__=="__main__":
         sample_nonold(u)
         nonold_degeneracies(u)
         mesh_fibres(u)
-        third_row_base_locus_sample(u)
+        run_path(str(base/"sdirk16-affine-linked-no-common-row-zero.py"))["symbolic_guard"]()
+        exclude_joint_linear_identity(u, linked_data)
         exclude_singular_primitive(u, linked_data)
     finally:
         Ball.bits,Ball.unit=saved

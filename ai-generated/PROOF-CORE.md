@@ -356,6 +356,35 @@ This excludes the fitted-slot equality under precisely the
 clean origin and actual receiver conditions, without reducing
 the tableau itself modulo 5.
 
+### A positive Green pairing measures actual support
+
+For ordinary order \(p\ge2d+4\) over an ordered field,
+take any space \(\mathcal D\subset E_d\) of actual profiles
+with scalar model rank \(r\). Write \(Y=I-C\).
+Then \(L(u,v)=b[(Yu)\odot A(Cv)]\) has rank \(r\) on
+\(\mathcal D\), with both kernels equal to its zero-model
+subspace. Indeed the grades are \(d+1,d+2\), so with
+models \(f,g\) the actual product is
+\[
+ L(u,v)=\int_0^1(1-x) f(x)\int_0^x s g(s)\,ds\,dx.
+\]
+Let \(W_g(x)=(1-x)\int_0^x sg(s)\,ds+
+x\int_x^1(1-s)g(s)\,ds\). It has zero endpoint values and
+\(W_g''=-g\). Formal integration by parts gives
+\(L(u,v)+L(v,u)=\int_0^1 W_f'W_g'\). This is positive
+definite on the model space: the ordinary polynomial
+square Gram has positive rational \(LDL^t\) pivots, hence
+is positive over any ordered field. A one-sided null
+read can be tested against itself, proving the rank claim.
+
+In particular, if \(I\) is the actual support of
+\(C\mathcal D\) and \(O\) the actual support of
+\(\operatorname{diag}(b)Y\mathcal D\), then
+\(L(u,v)=(\operatorname{diag}(b)Yu)_O^t A_{O,I}(Cv)_I\).
+Thus the measured block has rank at least \(r\). Strict
+chronology and zero ordinary weights may be used directly
+in this block; there is no positivity premise on \(b\).
+
 ### A reverse primitive for a weighted row
 
 For ordinary rooted order \(p\) over a commutative unital ring,

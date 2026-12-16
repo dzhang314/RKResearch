@@ -327,15 +327,26 @@ at least two physical clean unit sites in addition to
 the three effective labels. Fewer than three effective
 nodes were already ruled out by the signed squared-hull
 test. Thus the raw-origin count is impossible, and the
-living-origin count gives four distinct effective clean
-sites including both endpoints. Their hull times
-\(\varphi\) gives \(X(1-X)D_5\) up to scalar by orthogonality
-to \(\mathcal P_4\). The last supported clean nonterminal
-site is exact for the reverse primitive because
-\(h=\sigma=0\) there. The true reverse row from the
-raw-spill veto gives
-\(\int_s^1(1-X)\varphi(X)\,dX=0\), impossible by the
-same mod-five leading term on the proper Lobatto clock.
+living-origin count gives four physical clean sites,
+the two literal endpoints and two distinct proper sites.
+In this constant-\(P\), wholly raw localizer branch,
+the raw restriction \(u\) of \(\varphi(c)-w\) kills
+\(\sigma\) by its clock locality and its paid tests,
+and kills \(h\mathcal P_3\) since \(h=\rho\sigma\) on raws.
+Thus \(u\in E_6\) and is anchored raw, since literal origin
+lives. Its zero ordinary moments leave only a possible
+\(L_6\) scalar model, excluded by the zero origin read.
+The true raw kernel therefore gives \(u\in U\).
+
+Now \(d=\varphi(c)-w-u\) is supported on the four literal
+mask sites, and \(d,Cd\in E_4\) by \(\deg\varphi\le3\),
+\(w,Cw\in F_4\) and invariant \(U\). Their scalar models
+\(\varphi,X\varphi\) are independent. The actual
+[Green rank test](../../PROOF-CORE.md#a-positive-green-pairing-measures-actual-support)
+requires rank two. Its inputs exclude the literal origin,
+its outputs exclude the literal terminal, and by strictness
+the only possible tap is earlier proper to later proper.
+The measured rank is at most one, a contradiction.
 Hence \(N=11\) in all these cases.
 
 ### In the contained case, two endpoint axes give one rational head

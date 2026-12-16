@@ -1182,3 +1182,79 @@ The vanishing centered constant coefficient gives
 Thus this comparison can only remain with unequal endpoint
 weights and no distinct reflected pair. The unrestricted
 width-19 problem remains open.
+
+### A fifth repeat of the third or fourth label is impossible
+
+Keep the same living-origin two-parameter pencil, with the
+first four post-origin labels distinct and no half-first label.
+Normalize by the first clock \(a\ne0\); the first two labels are
+\(1,r\), the next two \(e,t\) in either order, and the fifth
+repeats \(e\). Write \(Q=6r^2-15r+10,\ k=r^3Q\); the normalized
+\(F\) is the same Hermite polynomial above with \(a=1,b=r\),
+and the true terminal model is \(T=XD_5(aX)\).
+
+The distinct-fourth gate gives \(v=F-w=0\) through the fourth
+and the third-to-fourth tap zero. Neither \(F'(e)\) nor \(F'(t)\)
+vanishes by the half-clock exclusion. At the fifth, the identities
+\(v=BF'\), \(Cv=B(CF'+v)\) give \((e-t)B_{5,t}F'(t)=0\).
+Thus only the \(e\)-tap can contribute to \(v_5\), and it is
+nonzero by the unlike heads at \(e\). The true sixth pures
+\(JF-Bv,\tau\) read \(JF,T\) through the fifth. Represent each
+using the true Hermite primitive family \(P\in X^2\mathcal P_4\),
+\(P'(1)=P'(r)=0\), by its first three detecting reads. Its
+primitive defect \(P-BP'\) reads \(P\) through four because the
+third-to-fourth tap is zero. Its two equal scalar reads at \(e\)
+then force \(P'(e)=0\). For \(Q_4=X(X-1)(X-r)(X-e)\), the functional
+\[
+ \lambda M=\sum_{Q_4(i)=0}\frac{M'(i)}{Q_4'(i)^2}
+          =\sum_{Q_4(i)=0}\frac{Q_4''(i)M(i)}{Q_4'(i)^3}
+ \qquad(\deg M\le6)
+\]
+depends only on the four values, by the residues of \(M/Q_4^2\).
+Thus the actual fifth earns both \(\lambda(JF)=\lambda T=0\).
+
+The paid noncritical secant gives \(t=A/W\), where
+\(W=rQ(e-1)+(e-r)\) and \(A=rQ(e-1)+r(e-r)\). If \(W=0\)
+then the secant would give \(A=0\), but
+\(A-W=(r-1)(e-r)\ne0\). The paid terminal equation becomes
+\[
+ r^2eA[T'(r)-kT'(1)]+k(r-1)^2(e-1)(A-W)=0.
+\]
+Let \(G,M,U\) be the primitive numerators of the two functional
+equations and this terminal equation. The required additional
+pencil read \(N\) is obtained by interpolating the affine
+multiplier \(-L_6/D_5\) at the distinct physical clocks \(a,ar\)
+and evaluating the resulting pencil at \(ae\). Neither inlet
+is a \(D_5\) root; this pencil is not the terminal model \(T\).
+
+The [shared exact replay](../erk12-seventh-phase-nonlobatto-pencil.py)
+clears the squared differences in the functionals. It removes
+only factors of \(r,r-1,e,e-1,e-r\) from \(G,M\), these and
+\(a,W\) from \(U\), and the first list and \(a\) from \(N\).
+The formal \(a\)-resultant of \(M,U\) has bidegree \((55,35)\)
+in \(r,e\); remove only the distinct-label factors and \(W,Q\).
+The \(e\)-resultant with \(G\) then has degree 205. Removing
+\(r,r-1,2r-1,Q\) leaves a primitive factor \(\Phi(r)\) of degree
+108. All removed factors are nonzero by the label guards,
+the secant, \(Q>0\) and the half-clock exclusion. Formal
+resultants retain the finite-root implication even when
+intermediate leading coefficients drop.
+
+At primes \(19,29,31\) the degree of \(\Phi\) is preserved and
+the modular factor degrees are respectively
+\((6,6,8,12,76),(1,2,11,94),(2,3,3,36,64)\). Their possible
+subset sums intersect only in \(0,108\), which proves
+irreducibility. At prime 109, the simple root \(r=8\) therefore
+gives a place of the field of *any* actual \(r\), by Hensel
+lifting and extension to the other labels. The exact
+\(e\)-cubic \(G\) has unit leader and three distinct residues
+\(18,52,90\). At each, \(M,U\) retain degree five in \(a\),
+with leading pairs \((37,9),(31,99),(39,26)\). Thus \(e,a\)
+are algebraic and integral at this place. The three modular
+gcds are \(1,a+23,1\); at \(e=52,\ a=-23\) the integral
+pencil read \(N\) has residue 23, impossible. This covers every
+extension of the chosen place, not just one assignment.
+
+With a distinct fourth, a repeat at either of the first two
+labels or a fresh fifth remains open. The fourth-repeat
+branch likewise is not disposed of by this fifth test.

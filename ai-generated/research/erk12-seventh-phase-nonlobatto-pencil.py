@@ -450,3 +450,85 @@ def symmetric_noncritical_one_pair():
 
 
 symmetric_noncritical_one_pair()
+
+# Actual fifth repeats the third or fourth, with the first four distinct.
+def paired_repeat_fifth():
+    import sympy as s
+    a,r,e,x=s.symbols("a r e x")
+    def prim(f,*g):return s.Poly(f,*g,domain='QQ').clear_denoms(convert=True)[1].primitive()[1]
+    def strip(f,guards,*g):
+     p=prim(f,*g)
+     for q in guards:
+      q=s.Poly(q,*g,domain='ZZ')
+      while p and p.div(q)[1].is_zero:p=p.exquo(q)
+     return p.primitive()[1]
+    Q=6*r*r-15*r+10
+    k=r**3*Q
+    W=r*Q*(e-1)+(e-r)
+    V=r*Q*(e-1)+r*(e-r)
+    q4=x*(x-1)*(x-r)*(x-e)
+    D=lambda z:-1+20*z-120*z**2+300*z**3-330*z**4+132*z**5
+    L=lambda z:1-42*z+420*z**2-1680*z**3+3150*z**4-2772*z**5+924*z**6
+    T=x*D(a*x)
+    F=-24*x**5+(30*r+45)*x**4-(60*r+20)*x**3+30*r*x*x
+    den=r*r*e*e*(r-1)**2*(e-1)**2*(e-r)**2
+    def lam(P):
+     return s.expand(sum(s.cancel(den*P.subs(x,i)/s.diff(q4,x).subs(x,i)**2) for i in [0,1,r,e]))
+    G=strip(lam(F),[r,r-1,e,e-1,e-r],r,e)
+    M=strip(lam(s.diff(T,x)),[r,r-1,e,e-1,e-r],a,r,e)
+    nu=s.diff(T,x).subs(x,r)-k*s.diff(T,x).subs(x,1)
+    U=strip(r*r*e*V*nu+k*(r-1)**2*(e-1)*(V-W),[a,r,r-1,e,e-1,e-r,W],a,r,e)
+    Pin=(1-r)*D(a)*D(a*r)*L(a*x)-(L(a*r)*D(a)*(1-x)+L(a)*D(a*r)*(x-r))*D(a*x)
+    N=strip(Pin.subs(x,e),[a,r,r-1,e,e-1,e-r],a,r,e)
+    assert tuple((p.degree(a),p.degree(r),p.degree(e)) for p in (M,U,N)) == ((5,5,5),(5,6,2),(12,4,4))
+    R,aa,rr,ee=ring('a,r,e',s.ZZ)
+    K,Rr,Re=ring('e,r',s.ZZ)
+    def RR(p): return R.from_expr(p.as_expr())
+    def EK(p): return K.from_expr(p.as_expr())
+    m,u=map(RR,(M,U))
+    v=EK(G)
+
+    def sat(f,gs):
+     for g in gs:
+      while f and not f.rem(g):f=f.exquo(g)
+     return f.primitive()[1]
+
+    arp=m.resultant(u)
+    assert (arp.degree(0),arp.degree(1)) == (55,35)
+    ar=arp.set_ring(K)
+    ar=sat(ar,[Rr,Rr-1,Re,Re-1,Re-Rr,K.from_expr(W),K.from_expr(Q)])
+    w=v.resultant(ar)
+    assert w.degree() == 205
+    A108=strip(w.as_expr(),[r,r-1,2*r-1,Q],r)
+    assert A108.degree()==108 and G.degree(e)==3
+
+    # A rational factor must have a degree that occurs at all three primes.
+    possible=set(range(109))
+    for p, degrees in ((19,(6,6,8,12,76)), (29,(1,2,11,94)), (31,(2,3,3,36,64))):
+     P=s.Poly(A108.as_expr(),r,modulus=p)
+     assert P.degree()==108
+     factors=P.factor_list()[1]
+     assert tuple(sorted(f.degree() for f,n in factors for _ in range(n)))==degrees
+     sums={0}
+     for degree in degrees: sums |= {d+degree for d in sums}
+     possible &= sums
+    assert possible=={0,108}
+
+    p=109
+    P=s.Poly(A108.as_expr(),r,modulus=p)
+    assert P.degree()==108 and int(P.eval(8))%p==0 and int(P.diff().eval(8))%p
+    Ge=s.Poly(G.as_expr().subs(r,8),e,modulus=p)
+    assert Ge.degree()==3
+    assert [j for j in range(p) if int(Ge.eval(j))%p==0]==[18,52,90]
+    for e0, lc, degree in zip((18,52,90),((37,9),(31,99),(39,26)),(0,1,0)):
+     m0,u0,n0=(s.Poly(f.as_expr().subs({r:8,e:e0}),a,modulus=p) for f in (M,U,N))
+     assert m0.degree()==u0.degree()==5 and tuple(int(f.LC())%p for f in (m0,u0))==lc
+     gg=m0.gcd(u0).monic()
+     assert gg.degree()==degree
+     if degree:
+      assert gg==s.Poly(a+23,a,modulus=p) and int(n0.eval(-23))%p==23
+     assert gg.gcd(n0).degree()==0
+    print("repeated-third/fourth fifth: irreducible degree 108; p109 r=8 e=18,52,90; pencil residual 23")
+
+
+paired_repeat_fifth()

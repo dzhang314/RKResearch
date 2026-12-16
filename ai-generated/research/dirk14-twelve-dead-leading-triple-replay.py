@@ -1586,3 +1586,44 @@ def nonzero_repeated_label_masks():
     print("nonzero cubic pool: repeated-label masks:",counts,products)
 
 nonzero_repeated_label_masks()
+
+# The proper double separated by the third live: fifth-live mate.
+# The fourth-live mate uses a direct residue at 5, not this replay.
+def nonzero_interleaved_fifth_mate():
+    def numerator(nodes, values):
+        out=[0]*len(nodes)
+        for i, value in zip(nodes,values):
+            # Reversed coefficients give product_{j != i}(A+B*j).
+            co=hull(-j for j in nodes if j!=i)[::-1]
+            out=[(a+value*b)%p for a,b in zip(out,co)]
+        return out
+
+    roles, weight_roles, product, weight_product = 0, 0, 1, 1
+    assert len({0,1,*proper})==8 and all(at(D,x)==0 for x in proper)
+    for shared_proper in combinations(proper,4):
+        S=(*shared_proper,1)
+        for tau in shared_proper:
+            U4=tuple(x for x in S if x!=tau)
+            nodes=(0,*S)
+            W={x:at(J(f),tau) for x,f in zip(nodes,card(nodes))}
+            for wx in W.values():
+                assert wx, (S,tau,wx)
+                weight_product=weight_product*wx%p
+            weight_roles+=1
+            JP5=J(hull((0,*U4)))
+            for x4 in U4:
+                U3=tuple(x for x in U4 if x!=x4)
+                JP4=J(hull((0,*U3)))
+                f=numerator(U3,[(x-x4)*W[x]*at(JP4,x) for x in U3])
+                g=numerator(U4,[W[x]*at(JP5,x) for x in U4])
+                value=det([[0]*i+f+[0]*(2-i) for i in range(3)]+
+                          [[0]*i+g+[0]*(1-i) for i in range(2)])
+                assert value, (S,tau,x4)
+                product=product*value%p
+                roles+=1
+    assert (roles,product)==(240,89767)
+    assert (weight_roles,weight_product)==(60,88877)
+    print("proper early interleave, fifth-mate weight roles/determinants:",
+          [weight_roles,roles],[weight_product,product])
+
+nonzero_interleaved_fifth_mate()

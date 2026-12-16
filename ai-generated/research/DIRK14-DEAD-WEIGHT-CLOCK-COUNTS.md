@@ -6660,7 +6660,8 @@ give the same two-unpaired-label comparator of §15.28.
 Thus if both doubled copies are early, none of the ordinary
 copies are early. The adjacent ordering is then covered
 by the guarded fold above; **separation by the third live**
-(physical 17 dead, 16 live, 15 dead) is not ruled out here.
+(physical 17 dead, 16 live, 15 dead) is not ruled out by this
+fold; see §15.32 for a separate obstruction.
 These local folds do not exclude the entire all-distinct chart
 or change the unrestricted DIRK14 floor.
 
@@ -6791,3 +6792,224 @@ value is \(-(\sum_i x_i)a^5\ne0\). All actual hull derivatives
 are nonzero. This gives \(\kappa\ne0\) and nonzero singleton
 weights, and the signed test contradicts the determinant
 without a split replay.
+
+### 15.32. The early interleaved proper double is impossible
+
+Keep the pinned \(i_a=8,\ i_b=10,\ R\ne0\) chart of §15.29
+with noncyclic fifths and both copies of a proper doubled
+label \(\tau\) before the fourth nonzero reflected live.
+The remaining interleave \(17\) dead \(\tau\), \(16\) live,
+\(15\) dead \(\tau\) is impossible. This excludes only the
+both-early placement, not all proper doubles or all four-late
+layouts.
+
+Normalize the live seeds by diagonal similarity in the reverse
+crop, with actual primitive \(N\), clock \(Y\), and seed \(g\).
+Let \(U_3=\{u,v,w\}\) be the first three nonzero live
+clocks at physical \(19,18,16\), and let \(s,t\) be the
+two \(\tau\)-dead sites. At \(s,t\) the reads of \(d,z\)
+are independent by §15.29, and \(F_j^-=K_j+\mathbb Rz\)
+for \(j=5,6\), with the extra direction at \(\tau\).
+Write
+\[
+ P_4(X)=X\prod_{x\in U_3}(X-x),\qquad
+ \Delta(p)=Np(Y)g-(Jp)(Y)g,\qquad Jp(x)=\int_0^x p .
+\]
+The true grade-five \(\Delta(P_4)\) vanishes at both dead
+sites because every available seeded input is a root.
+Hence \(\Delta(P_4)=L_2(Y)d\), \(L_2(\tau)=0\), with
+\(\deg L_2\le2\). At each \(x\in U_3\), \(L_2(x)d_x=-JP_4(x)\ne0\)
+by the pinned length-three integral of §13.
+
+**Actual probes at the live mate.** It suffices to consider
+either the fourth or fifth nonzero live in reverse. For a fourth
+mate there are no ordinary copies before it, by §15.29.
+For a fifth mate put \(U_4=U_3\cup\{x_4\}\), with \(x_4\)
+the fourth live, and \(P_5=(X-x_4)P_4\). No ordinary copy is
+before the fourth live. The same hull and independence now
+give \(\Delta(P_5)=L_3(Y)d\) with \(\deg L_3\le3\),
+\(L_3(\tau)=0\), and \(L_3(x)d_x=-JP_5(x)\ne0\) for
+\(x\in U_4\) (length four in §13). If the first ordinary
+copy precedes the fifth live, its live mate is among \(U_4\).
+Both cubics are nonzero, at the dead copy by the three-effective-
+label mask of §15.27. Subtract the earlier live coordinate
+times the cubic ratio, conjugate the primitive and carry
+the seed. This causal same-clock shear makes the copy
+seeded and kills all its \(F_6^-\) reads, since the cubic
+is cleared and \(z\) has clock \(\tau\). But its actual
+\(\Delta(P_5)\) is minus the nonzero hull integral times
+its new seed: the earlier seeded numerical labels and
+the current seeded copy exhaust only \(0,U_4\).
+This contradiction puts both ordinary copies after the
+fifth live.
+
+In either case let \(U=U_3\) or \(U_4\), so the true input
+prefix at the \(\tau\)-live has seeded labels \(0,U,\tau\)
+and just the two extra seed-zero \(\tau\) copies. For
+\(k=0,1\), interpolate \(f_k\) of degree at most \(|U|+1\)
+on these numerical labels, with zero at \(0,\tau\) and
+\(f_k(x)=x^k(x-\tau)d_x\) at \(x\in U\).
+The physical columns \(f_k(Y)g,\ Y^k(Y-\tau)d\) agree on
+the entire prefix, including the dead copies and current
+diagonal. Thus the word pure
+\[
+             NY^k(Y-\tau)d-\Delta(f_k)\in F_6^-
+\]
+vanishes at both dead copies and reads \(Jf_k(\tau)\) at the
+live mate. The two terms cost at most \(5+k\) and \(|U|+2\),
+respectively. Independence at \(s,t\) kills the entire
+\(\tau\)-fibre of this pure, so \(Jf_k(\tau)=0\). If \(W_x\)
+are the cardinal integral weights to \(\tau\) on \(0,U,\tau\),
+the two null moments give
+\[
+ W_x(x-\tau)d_x=\frac{q(x)}{\prod_{y\in U\setminus\{x\}}(x-y)}
+ \quad(x\in U),\qquad \deg q\le |U|-3.
+\]
+The weights used below are nonzero by the respective exact
+checks, so \(q(x)\ne0\) at each \(x\in U\).
+
+**Fourth mate.** The constant \(q\ne0\) and the affine
+\(L_2/(X-\tau)\) give \(\sum_{x\in U_3} W_x JP_4(x)=0\)
+by the leading three-node divided difference. Interpolate
+\(JP_4-(X-\tau)P_4/5\), which is degree at most four, and
+subtract the current cardinal contribution. With
+\(I=\int_0^\tau(\tau-t)P_4(t)\,dt=\int_0^\tau JP_4(t)\,dt\)
+the condition is
+\[
+                (6/5)P_4(\tau)I=(JP_4(\tau))^2 .
+\]
+At a place above 5 the proper roots are integral and all
+reduce to 3, as \(D_6\bmod 5=4(X-3)^6\) with unit leading
+coefficient. The cardinal numerators are monic degree-four
+integrals to \(\tau\); multiplying by 5 leaves only
+\(\tau^5\ne0\) in the residue field, so all the weights
+are nonzero (no reduction of their denominators is needed).
+Likewise \(5JP_4(\tau)\equiv\tau^5\), while \(5I\) is integral
+(the denominators are \((j+1)(j+2)\), \(j\le4\)).
+As \(U_3\) contains a proper root, \(P_4(\tau)\equiv0\).
+Multiplying the displayed condition by 25 therefore gives
+zero on the left and \(\tau^{10}\ne0\) on the right.
+
+**Fifth mate.** Now \(q(X)=A+BX\). The affine and quadratic
+ratios \(L_2/(X-\tau)\) on \(U_3\) and \(L_3/(X-\tau)\) on
+\(U_4\) give their leading divided differences
+\[
+  0=\sum_{x\in U_3}\frac{(x-x_4)W_x JP_4(x)}{q(x)},
+  \qquad
+  0=\sum_{x\in U_4}\frac{W_x JP_5(x)}{q(x)} .
+\]
+Indeed the cubic moment cofactor cancels the derivatives of
+the two hulls on \(U_4,U_3\); their derivative ratio on
+\(U_3\) is \(x-x_4\). Clearing each product of \(q(x)\)
+gives binary homogeneous forms of degrees two and three.
+Their three and two shifted rows in degree four give a
+five-by-five determinant. A common projective root would
+kill all five rows by evaluation, including at infinity.
+
+The shared exact replay at \(100279\) tests the 15 unordered
+choices of the four proper shared labels, each of four
+proper \(\tau\)'s, and each of four \(x_4\)'s. The other
+label is reflected unit. Thus 240 determinant factors give
+product \(89767\); the scalar weight factors over the 60
+shared-set/mate roles give \(88877\). Every node difference,
+integral denominator and required weight is a unit on
+the split residue roles. The monic ordered-root algebra
+as in §15.6 lifts the determinant obstruction to every
+actual real clock choice: interchanging the two omitted
+proper labels, or permuting \(U_3\), changes no test.
+
+### 15.33. Two proper-triple restrictions from a fourth-profile mask
+
+Keep the proper triple at the first receiver of §15.31.
+If a true \(f\in F_4^+\) is constant on its three early \(\mu\)
+sites, then \(T_f(\xi)=\omega_\xi f_\xi=G_1(\xi)/P'(\xi)\)
+on the four proper labels by the paid \(\beta f,\beta Cf\)
+tests. The actual \(\mathfrak w f=0\) test uses input grade
+at most five and has no contrast term at the triple. Thus
+the interpolant \(q(\xi)=G_1(\xi)/U_\xi=f_\xi/[\xi(\xi-a)]\)
+has degree at most two, where \(U_\xi=H'(\xi)\omega_\xi\ne0\)
+by the same proper cardinal guard as §15.31, also at \(\mu\).
+The weights \(U_\xi/P'(\xi)\) integrate degrees through three
+against \(t(t-a)\) on \([0,a]\). Applied to \(q, Xq\), their
+sums vanish because \(G_1,XG_1\) have degree at most two.
+Hence \(q\) is a multiple of the degree-two orthogonal
+polynomial \(X^2-aX+a^2/5\). Equivalently
+\[
+             f_\xi=c\,\xi(\xi-a)g(\xi),\qquad
+             g(X)=5X^2-5aX+a^2.                           \tag{24}
+\]
+For distinct proper \(x,y\) the comparator
+\[
+ N(x,y)=x^2(x-2y)(y-a)g(y)-y^2(y-2x)(x-a)g(x)
+\]
+is nonzero. The exact polynomial \(N/(x-y)\) has value \(a^5\)
+at \(x=y=a\) (first put \(y=a\)). At a place over 5 all proper
+clocks reduce to 3 by §15.31, so this quotient is a unit.
+There is no division by a colliding residue.
+
+**Both repeats before the third nonzero clock.** The only
+case not already excluded by §15.31 has \(\mu\) first. Let
+\(v\) be the second distinct nonzero clock and \(e=AC^3\mathbf1-
+C^4\mathbf1/4\). The actual grade-four discrepancy of
+\(X(X-\mu)(X-v)\) is \(f=e-(\mu+v)d\) by the exact second
+primitive. Its marked input vanishes through every \(\mu\)
+site and the first \(v\). Thus \(f\) is constant on the
+triple and reads \(t^3(t-2t')/12\) at \(\mu,v\) (opposite
+label \(t'\)). Equation (24) requires \(N(\mu,v)=0\),
+contradicting the guard. No cubic-pool assumption is needed.
+
+**Zero cubic pools in the distinct proper-plus-unit tail.**
+Assume instead \(i_b=10,R\ne0\), three different proper later
+dead clocks and one reflected unit, with all first-receiver
+proper forward cubic pools zero. Then the four forward
+cubic values on the dead \(\mu\)-block cannot all be
+distinct and nonzero.
+
+Indeed the first nonzero clock is \(\mu\), and \(d\) vanishes
+on the other early sites and on all lives. Each proper
+post-first-live dead site is alone at its clock and has
+nonzero \(d^-\): for row 9 use its unmatched live \(T_{d^-}\)
+and proper \(B_{d^-}=0\), for the others §§15.29–30.
+The five paid clock shifts of \(d^{\mathsf T}d^-\) therefore
+kill \(d\) at those proper sites outside \(\mu\). At zero
+the only possibly nonzero read is the late unit dead; use
+its active reverse cubic in the cyclic case, or the true
+unit line \(z\) of §15.30 with \(z^{\mathsf T}d=0\).
+So the forward cubic is supported entirely at \(\mu\).
+
+If the four dead values \(d_i\) were distinct and nonzero,
+the weights \(w_i=d_i d_i^-\), not all zero, would be
+barycentric on those four values by the true rooted
+\(d,d^2,d^3\) pairings. For \(f=e\) or \(f=Ad\), the two
+true rooted products \(df,d^2f\) give \(\sum w_i f_i=
+\sum w_i d_i f_i=0\). These are paid: the largest forward
+grade is ten, and for any such input \(h\),
+\[
+ (d^-)^{\mathsf T}h=b^{\mathsf T}Y^2Ah-b^{\mathsf T}Y^3h/3=0
+\]
+by integration by parts on its scalar model
+(\(Y=I-C\)); both costs are at most thirteen.
+The two barycentric tests make \(f\) affine in \(d\)
+on the four sites, by killing its cubic then quadratic
+interpolation coefficient. Subtracting its slope times
+\(d\) makes each fourth profile constant on the early
+triple, so (24) applies to these two adjusted profiles.
+
+If the first repeat precedes the third distinct nonzero
+clock \(w\), the marked hull used above identifies the
+slope of \(e\) as \(\mu+v\) using the distinct two cubic
+values. This again requires \(N(\mu,v)=0\). Otherwise
+the row at \(w\) has exactly \(0,\mu,v,w\) as inputs.
+Since \(d_v=d_w=0\), the true cardinal rows give
+\[
+ e_v=v^3(v-2\mu)/12,\quad
+ a_{v\mu}=-v^3/[6\mu(\mu-v)],\qquad
+ a_{w\mu}=\frac{w^3(2v-w)/12+e_w}{\mu(\mu-v)(\mu-w)} .
+\]
+The actual \(Ad\) reads are \(a_{t\mu}d_\mu\) at \(t=v,w\).
+Equation (24) for the two adjusted profiles gives
+\(a_{w\mu}e_v=a_{v\mu}e_w\). Substituting
+\(e_w/e_v=w(w-a)g(w)/[v(v-a)g(v)]\) reduces it to
+\(N(w,v)=0\), again impossible. A zero or equal-pair
+forward cubic remains possible under this test; later
+repeat branches are not excluded in general.

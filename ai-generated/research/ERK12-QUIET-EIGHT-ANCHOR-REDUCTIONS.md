@@ -1086,7 +1086,16 @@ Thus the **padded degree-\((2,6)\)** determinant of \(q_2Y^2+q_1Y+q_0\) and \(\m
 
 Let \(m\) be the actual algebraic root of \(G_{90}\). For **each** place of \(\mathbb Q(m)\) over 101, the unit leader of \(G_{90}\) makes \(m\) integral and its two unit values at 0 and 2 exclude those reductions. The true \(C_0\) has \(a\)-leader \(116424m^6\), a unit at every such place. The actual \(a\) is algebraic over \(\mathbb Q(m)\); extend the chosen place to \(\mathbb Q(m,a)\), where its equation makes \(a\) integral. The genuine minors and padded determinant therefore reduce to the above ideal in **every** residue extension, forcing \(m=78\bmod101\) in every such place. This never requires \(b,g\) or the forward coefficients to be integral.
 
-The checker factors the characteristic-zero primitive \(G_{90}\) exactly in \(\mathbb Q[m]\) into irreducibles of degrees \(1,29,60\), once each; it pins their full coefficient vectors. At 101 all leaders retain degree and the evaluations at 78 are \(54,0,0\). The last two derivatives at 78 are \(86,10\), so those two components have 78 as a **simple** residue and each has another irreducible residue factor (possibly of degree greater than one). The degree-one component already contradicts the required residue. If the actual \(m\) lies on either larger irreducible component, its leading coefficient is a unit at 101, so \(\mathbb Z_{(101)}[m]\) is finite there; any irreducible factor of its reduced minimal polynomial gives a place in the integral closure above it. Choose the factor other than \(m-78\). Extending this place to the actual \(a\)-field as above contradicts the same required residue. This is an all-places contradiction at a **single prime**, not an inference of a characteristic-zero point from one rational residue. In particular the apparent singular ordinary cross product at \((18,78)\) is never divided out.
+Write \(F\) for the primitive minimal polynomial of \(m\). It divides \(G_{90}\) over the integers and retains its degree modulo 101 because the leader of \(G_{90}\) is a unit. Every irreducible factor of its reduction gives a place of the actual field, so the preceding argument forces its only residue root to be 78. But \(G_{90}\) has multiplicity exactly two there: the remainder modulo \((m-78)^3\) is \(20(m-78)^2\bmod101\). Thus \(\deg F\le2\).
+
+At 349 the projection retains degree 90 and
+\[
+ \gcd\bigl(G_{90}(X),\,X^{349^2}-X\bigr)=X+174,
+ \qquad G_{90}'(175)=211 .
+\]
+Hence the only residue root of degree at most two is 175, and it is simple. This root is accounted for by the exact factor \(2m-1\): substituting \(a=1,m=1/2\) in the moment matrix makes both projected minors zero. Since the quotient \(G_{90}/(2m-1)\) has no root in \(\mathbb F_{349^2}\), it has no characteristic-zero factor of degree one or two (the degrees of its factors also survive reduction). Therefore \(F\) is \(2m-1\) up to scale. Its root reduces to 51 rather than 78 at 101, a contradiction.
+
+These checks use only the existing projection \(G_{90}\), polynomial remainders at 101 and a modular power and gcd at 349. The original replay, which checks the larger rational factors directly, remains unchanged.
 
 ### Quiet eight anchors, repeated checkpoint: genuine live-12 tap
 

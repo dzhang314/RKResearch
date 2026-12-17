@@ -79,3 +79,74 @@ for a,b in product("AS",repeat=2):
 assert counts == [6,66,24] and maxg == [5,1]
 print("Exact four-label two-head guards: 6 inadmissible, 66 different, 24 same")
 print("Largest raw gcd degrees before paid deflation:",maxg)
+
+
+def lost_forward_ap():
+    """Paid singular and repeated configurations in the four-dirty dead head."""
+    v = Symbol("v")
+    receipts = []
+    for u0 in (1,2):
+        old = [1,1+u0,1+2*u0]
+        e = 1 if u0 == 1 else 0
+        a0 = old[e]
+        c0 = Rational(1,2) if u0 == 1 else 1
+        U0 = lambda x: Rational(1,2)*(x if u0 == 1 else 1)
+        theta = lambda x: c0*(x-a0)**2-2*c0*(x-a0)-1
+        T = Poly((v-old[0])*(v-old[1])*(v-old[2]),v,domain=QQ)
+        C = Poly(v**3,v,domain=QQ).rem(T)
+        E = Poly(v**3-v**4/4+C.nth(0)*(v-1)+C.nth(1)*(v**2/2-v)
+                 +C.nth(2)*(v**3/3-v**2),v,domain=QQ)
+        assert gcd(E,Poly(U0(v)*theta(v),v,domain=QQ)).degree()==0
+        for unknown in ((e,),(3,),(e,3)):
+            linked = len(unknown)==2
+            counts = [0,0,0,0]
+            cuts = []
+            for pi in permutations(range(4),3):
+                for kind in "AS":
+                    x = old+[v]
+                    a,b,c = (x[i] for i in pi)
+                    line = Poly(c-2*b+a if kind=="A" else b+c-2*a+2,v,domain=QQ)
+                    if line.nth(1):
+                        x[3] = -line.nth(0)/line.nth(1)
+                    elif line.nth(0):
+                        counts[0] += 1
+                        continue
+                    a,b,c = (x[i] for i in pi)
+                    h,g,guards,fourth = head(kind,a-b)
+                    r = dict(zip(pi,g))
+                    f = {i:U0(x[i]) for i in range(4) if i not in unknown}
+                    P = -theta(x[3])
+                    guards = (a+1,*guards,*f.values(),
+                              *(x[i]-x[j] for i,j in combinations(range(4),2)))
+                    if any(z==0 for z in guards) or (linked and P==0):
+                        counts[1] += 1
+                        continue
+                    known = [i for i in pi if i in f]
+                    i = known[0]
+                    crosses = [f[i]*r[j]-f[j]*r[i] for j in known[1:]]
+                    if linked and e in r and 3 in r:
+                        crosses += [r[3]-P*r[e]]
+                    assert all(not expand(z).has(v) for z in crosses)
+                    if any(crosses):
+                        counts[2] += 1
+                        continue
+                    j, = set(range(4)).difference(pi)
+                    B,M = fourth(a+1-x[j])
+                    if j in f:
+                        q = B*r[i]*f[j]-2*h*M*f[i]
+                    else:
+                        assert linked
+                        q = B*P*r[e]-2*h*M if j==3 else B*r[3]-2*h*P*M
+                    assert q!=0 and not expand(q).has(v)
+                    cuts.append(q)
+                    counts[3] += 1
+            receipts.append((tuple(counts),tuple(cuts)))
+    assert receipts == [
+        ((10,21,15,2),(80,80)), ((10,20,18,0),()), ((10,20,18,0),()),
+        ((10,20,14,4),(896,-2208,896,-2208)), ((10,20,16,2),(-24,-24)),
+        ((10,20,18,0),()),
+    ]
+    print("Four weighted dirty labels, early-dead lost AP u=1 or 2:",receipts)
+
+if __import__("sys").argv[1:] == ["--lost-forward-ap"]:
+    lost_forward_ap()

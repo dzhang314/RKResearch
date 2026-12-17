@@ -63,3 +63,103 @@ At a minimum cancelling dirty pair, the two nonzero weights are opposite, and po
 The nonzero-pool groups are the same as in the audited proof: three minimal stages give at most three nonzero defect values, whose individual subgroup masses are zero by the moments of \(g,g^2,g^3\) (an invertible Vandermonde times the nonzero defect factors). Nonzero total mass requires at least one weighted clean, so the two dirty stages have one nonzero common \(g\). With an exceptional four-stage nonzero-pool dirty group, every other dirty group is minimal, cancelling or noncancelling, and already has zero pooled \(qg^4\). The genuine unmarked \(qg^4=0\) gives the fourth moment on that exceptional group. The same Vandermonde leaves at least one weighted clean and at most three weighted dirty; all dirty copies share one nonzero defect with weighted sum zero. This includes three dirty copies, not only a pair.
 
 Thus \(K=\eta_0 qG\), its four disjoint label components and the common defect value at each label are exactly the ingredients used after the census in the audited two-head proof. The pairings, four-label determinant, forward and reflected actual head comparisons, raw deletions, and rational gcd check do not use the pooled masses. If the initial four are active, both heads still read the same four dirty labels; if there is such a tableau their comparison forces the single early zero individual weight. Source SHA remains 1f3488ab3a08160c21fb7f9347f02070f933618d53615f2c05af0abbcc54e556. This addendum does not address a quadratic defect profile on the four labels, fewer nonzero pools, or the residual early-dead case.
+
+## Four weighted dirty labels: the early-dead forward AP head keeps full degree
+
+**Result.** In the audited real, strict 15-stage, rooted-order-at-least-10 four-weighted-dirty-label chart with at least six nonzero pools and nonquadratic common defects on those four labels, the literal forward \(V_4=(1,x,x^2,g)|_{1,\ldots,4}\) is invertible, and the lost AP spacings \(u=1\) and \(u=2\) are impossible. Cancelling weighted labels are allowed by the separate proved census. In particular the remaining six-pool early-dead branch is regular: \(\eta\ne0\) in \(m-BU=\eta T\). The proof does not exclude regular first-four repeats involving the dead stage, or the regular fresh fourth.
+
+Use the normalization and rank/chronology of the audited four-label proof: \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ M=XL-LX-L^2,\ K=qM\). There are exactly six nonzero pools and exactly one dead row among the actual first four. The minimum count gives exactly two individually weighted dirty rows at each of the four dirty labels, with the same nonzero \(g\) there, and six weighted clean rows at distinct labels. The last four physical rows are individually weighted, dirty, and read the four different labels. We use the first-four proof's \(F_4=GE_2=ME_2\), \(\kappa\ne0\), and the true proportionality of the reflected defects \(\widehat g=-\eta_0 g/2\) on that active suffix. Forward and reverse heads are literal STAR/AP in the first three, and those clocks are distinct. The fifth-row calculation below uses **forward** \(F_4\); no reflected rooted order is assumed.
+
+The first four forward stages are dirty even if one is dead. The true clean fourth exclusion in the base proof did not use the weight of that fourth: a repeated clean read would make \(V_4\) invertible and could not have zero \(M E_2\) read; a fresh clean fourth similarly needs \(U(v)=m(v)=0\). When \(\eta=0\) this would be AP \(u=1\) at \(v=0\), with true quartic error \(-6\), or AP \(u=2\) where \(U=1/2\) has no zero. So the first four have three weighted dirty occurrences, necessarily of distinct labels: their matches are already in the last four. Only one more weighted dirty occurrence lies between these two windows.
+
+Write \(v=x_4,\ f=g-U(X)\mathbf1\), where \(U\) is the true initial quadratic defect interpolant and \(m=\mu U,\ \mu=J-I\), as in the base proof. At every stage the actual strict primitive is \(Nf=B(X)g-m(X)\mathbf1\). In particular its fourth read is zero and gives
+\[
+                   B(v)f_4=\eta T(v),\qquad
+ T(t)=(t-1)(t-x_2)(t-x_3).
+\]
+If \(f_4=0\) and \(\eta\ne0\), \(v\) is an earlier clock with the same actual defect, hence the same strict \(N1,Nx,Nx^2\) targets by the true cubic relations. The three distinct earlier clocks solve these targets uniquely, giving a padded duplicate, impossible. Since \(f_4=0\) is exactly the singular-four-read condition, it remains to exclude \(\eta=0\). The audited formula for \(\eta\) pays this only in AP with \(u=1,2\). In these two cases respectively,
+\[
+\begin{array}{c|c|c|c}
+u & (x_1,x_2,x_3)&U(t)&B(t)=c(t-a)\\ \hline
+1 &(1,2,3)&t/2 &(t-2)/2\\
+2 &(1,3,5)&1/2 &t-1 .
+\end{array}
+\]
+In either case \(m=BU\) identically, so \(Nf=B(X)f\), including at the physical dead row.
+
+### Actual weighted quartet when \(u=1\) or \(2\)
+
+**Singular fourth.** If \(f_4=0\), the fourth clock is fresh within the true first four, since an old clock with equal defect would give the same padded duplicate. Let \(e\) be the time of the remaining weighted dirty occurrence before the terminal four. All actual rows from five through \(e-1\) are weighted clean. Inductively \(f\) is zero there: if all earlier reads are zero, \((Mf)_i=-f_i\), whereas \(Mf\in F_4=GE_2\) has a zero clean read. At \(e\) the grade-two \(f_e\ne0\), since the other three weighted dirty labels already read \(U\) and the four weighted defects do not fit a quadratic. Still \(Nf_e=0\) by strictness, forcing \(B(x_e)=0\), or \(x_e=a\). This label did not yet occur with nonzero weight, so its first-three physical copy is the sole dead row. Thus the weighted quartet is the old three labels plus one distinct new label. On the old label \(a\) the weighted defect differs from the old dead \(U(a)\); all three other weighted dirty labels read \(U\).
+
+**Nonsingular fourth.** If \(f_4\ne0\), strict \(Nf_4=0\) forces \(x_4=a\), a repeat of an old numerical clock with a different \(g\). Because two weighted dirty copies at one label have equal \(g\), this pair has the sole dead row. If fourth is dead, the old first three are all active and read \(U\), and the fourth weighted dirty label has an as-yet unknown defect. This is the same four-label set with only its **new** label exceptional (the physical fourth being a dead old repeat).
+
+If the old stage at \(a\) is dead and fourth is weighted, \(g_4\ne0\). The actual first-three null line in \(F_4=GE_2\) gives
+\(Mf=-Gf/g_4\): both are true grade-four defects zero on the first three and their fourth reads are \(-f_4\). Here the first-four \(V_4\) is invertible, with these four dirty reads, so this comparison is injective. From \(Nf=c(X-a)f\) we get
+\[
+ Mf=\Theta(X)f-(1+1/c)N^2 f,\qquad
+ \Theta(t)=c(t-a)^2-2c(t-a)-1 .
+\]
+Indeed \(Xf=af+(1/c)Nf\), which gives the actual commutator. Since \(Nf\) is zero through the fourth, \(N^2 f_5=0\). At a clean fifth with clock \(w\), this implies \(\Theta(w)U(w)=0\). Independently its literal quartic error vanishes. Let \(C(t)=t^3\bmod T(t)\) (degree at most two); all four predecessors read \(x^3=C(x)\) because the fourth repeats. The true clean moments of \(N1,Nx,Nx^2\) therefore require
+\[
+ E(w)=0,\quad
+ E(t)=t^3-t^4/4+C_0(t-1)+C_1(t^2/2-t)+C_2(t^3/3-t^2).
+\]
+The exact gcd of \(E,U\Theta\) is 1 in each of the two cases. Thus fifth is the one remaining weighted dirty occurrence (all later slots are individually active, and each dirty label is already represented once at the terminal four). Its clock \(w\) is the distinct new weighted label. If \(f_5=0\), this is the same old-exception pattern as in the singular fourth. Otherwise literal \(Mf_5=\Theta(w) f_5=-g_5 f_5/g_4\) gives
+\[
+                       g_w=-\Theta(w)\,g_a
+\]
+for the two unknown weighted defect reads. Both are nonzero, so \(-\Theta(w)\ne0\). The two other weighted dirty labels have the genuine known \(U\)-values. The fourth remains the actual repeat, rather than substituting the unseen new label into a physical fourth equation.
+
+### Bounded exact comparison with the actual reverse head
+
+For each of \(u=1,2\) the weighted dirty label set is exactly \(1,1+u,1+2u,w\), all distinct. The actual defect records just earned are: only old \(a\) unknown; only new \(w\) unknown; or both unknown with the indicated paid ratio. No scalar quadrature assumption on these labels is added. Choose an ordered reverse triple among these four original labels, denoted \((p,q,r)\). The reflected clocks are \(1,1+p-q,1+p-r\) by the genuine \(\lambda=1+p\). The reverse AP and STAR comparisons respectively give \(r-2q+p=0\) and \(q+r-2p+2=0\). If \(w\) occurs here this fixes it by a nonzero integer coefficient; otherwise the condition is constant. Apply the same paid reverse guards as in the base checker: distinct clocks, \(\lambda\ne0,\ \widehat\kappa\ne0\), and in AP \(H,3u_{\rm rev}-2,D_3,u_{\rm rev}-1,u_{\rm rev}-2\ne0\). The last two are paid by **reverse** nonquadraticity on its distinct actual weighted quartet exactly as in the base proof. They do not assume that forward AP already keeps degree.
+
+The reverse initial defects given by the shared head formulas are \(\widehat g_i=r_i/(2h)\). On known shared labels their ratios are fixed by their genuine proportionality to the forward known read \(U\). In the linked two-unknown case, if both are in the reverse triple additionally \(r_w=-\Theta(w)r_a\). These crosses eliminate every linked case. For any other remaining reverse role the literal reverse fourth is a known forward label \(j\) and the cross from any common known index \(i\) is
+\[
+ B^\#(1+p-x_j)\,r_i\,U(x_j)-2h\,m^\#(1+p-x_j)U(x_i)=0 .
+\]
+This compares \(B\,\widehat g_4=m\) using their common scale. No \(B\)-inverse is taken. All such residual crosses are nonzero. The proof merely lists the algebraic reverse orientations; there is no imposed numerical order of clocks.
+
+**Exact receipt.** Run `python3 -B sdirk10-four-weighted-dirty-two-head-check.py --lost-forward-ap` with SymPy and assertions exits zero, empty stderr, stdout SHA256 86596a6038c2e390b5ae940ad85a6b2c5a40f0c3e7c7cb651b0a4122a3d44385. The default mode stdout is byte-identical to the base ca10717d…. Six groups of 48 roles are counted: geometry veto, identically forbidden guard, proportionality cross, or nonzero fourth cross. Both exact pure quartic gcds equal 1. This adds no duplicate bank or selector to the older five-Gauss runner.
+
+## Four weighted dirty labels: preterminal rank and the literal fifth or sixth
+
+**Result.** In the audited real strict width-15 order-at-least-10 chart with at least six nonzero pools, four weighted dirty labels, and a nonquadratic profile of the common weighted defects, the remaining weighted dirty label after the first four physical stages occurs at physical stage five or six. Exactly one of stages five and six is weighted dirty, and stages seven through eleven are weighted clean. Cancelling weighted dirty labels are allowed. This is independent of the separate lost-forward-AP check and does not exclude the two surviving chronologies.
+
+Use the proved census and actual first-four/terminal-four facts from the two-head and cancelling-label results. There are exactly six nonzero pools and one dead physical stage among the first four. The two individually weighted dirty rows at each of the four dirty labels have common nonzero \(g_i\), opposite weights, and one of their copies is in the actual last four. The six weighted clean rows are at distinct labels: each carries the sole clean mass of one nonzero pool; a cancelling dirty pair carries no clean mass. The true first four physical stages are dirty (the clean fourth veto uses the actual \(F_4\) and does not divide by its weight). Thus the first four have three weighted dirty rows and the only dead row, and exactly one further weighted dirty row is before the last four. Use \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ Y=\gamma^{-1}I-X,\ N=L-I,\ M=XL-LX-L^2,\ G=\operatorname{diag}g,\ K=qM,\ \mu=J-I\) as in the two-head proof.
+
+### True prefix rank from the paired adjoint space
+
+The four nonzero components \(K_\alpha\) of \(K\) on its weighted dirty labels span \(\operatorname{Ann}E_5\); their values on each dirty pair are opposite. The saturated dual word space has
+\[
+                 D_4=q\mathcal P_4(Y)+\operatorname{span}\{K_\alpha\},
+           \qquad \operatorname{Ann}E_3=D_4M .
+\]
+The first equality follows from the five independent pure dual models modulo the four-dimensional zero-model space; for the second, the nine-dimensional \(D_4M\) pairs to zero with \(E_3\) since \(M\) has zero scalar model, and the total grade is at most \(4+2+3=9\).
+
+A row of \(D_4\) supported in a physical prefix ending at or before stage eleven vanishes on all the weighted dirty rows: on each dirty pair its two coefficients are opposite and the terminal one is zero. It is also zero at the dead stage. The rows of \(D_4\) supported on such a prefix are exactly the pure-polynomial rows \(q p_4(Y)\) restricted to the included clean sites, with \(p_4\) vanishing at the other clean labels. Indeed the \(K_\alpha\) terms cancel the weighted dirty coefficients independently, even when a dirty label is also a clean label. If \(k\) distinct clean sites lie in the prefix, this space has dimension \(\max(0,k-1)\) by the \(6-k\) distinct clean zero conditions on a polynomial of degree at most four. Because both \(M,M^{-1}\) are invertible lower triangular, right multiplication by either preserves support within the prefix. The true \(E_3\) read rank on its \(s\) stages is therefore
+\[
+                         s-\max(0,k-1).
+\]
+In particular, the rank rises at each preterminal dirty read and at the first clean, but not at a second or subsequent clean before the last four.
+
+A related useful restriction is \(\operatorname{rank}(GE_3)=5\). Any putative \(\operatorname{Ann}E_3\) row supported on the five preterminal dirty sites has its \(M^{-1}\) preimage in \(D_4\), supported before the last four and therefore only at clean sites. Its last nonzero index is dirty and survives right multiplication by the negative-unit triangular \(M^{-1}\), contradiction. Hence the five actual dirty reads are independent, and the weighted dirty copies of the same label give equal \(E_3\) profiles by \(\operatorname{Ann}E_5\). In particular the clean restriction of \(F_5\) is one-dimensional: it is at most one by the five pure marks \(qX^j\), \(0\le j\le4\), since all weighted dirty contributions in a true \(F_5\) column cancel in their pairs. It is at least one because \(\dim F_5=6\) whereas the pair-equal subspace supported only on dirty sites has dimension five. On the six distinct clean labels, its weighted reads are the one-dimensional null line of a five-row Vandermonde, with every coordinate nonzero. Thus a true \(F_5\) defect vanishing at one clean site vanishes at every clean site.
+
+### Two clean rows cannot intervene before the last early dirty read
+
+Suppose the fourth weighted dirty label has not yet appeared by stage six. Then stages five and six are distinct weighted clean reads \(s,t\). By the true prefix formula, \(E_3\) has rank five on both the first five and the first six stages. Take a nonzero true first-five null \(f\in E_3\); it vanishes through the actual sixth. Its scalar model is a polynomial \(p\) of degree at most three. If \(p=0\), then \(f\in F_3=\operatorname{span}(g,Xg)\), and its zero reads at the two distinct initial dirty clocks force \(f=0\); so \(p\ne0\). At the clean \(s,t\) we have \(f=p\), and the genuine \(Nf-\mu p(X)\mathbf1\in F_4\) vanishes because \(F_4=GE_2\). Strict \(Nf=0\) there therefore gives
+\[
+                         p(s)=p(t)=\mu p(s)=\mu p(t)=0 .
+\]
+Thus \(Jp(s)=Jp(t)=0\). Rolle's theorem implies that \(p\) is cubic and has a third real root strictly between \(s,t\). The condition \(\int_s^t p=0\) makes that third root their midpoint: for roots \(s,t,r\), the \((x-s)(x-t)\) weight has nonzero integral and mean \((s+t)/2\) on the interval. Consequently for a nonzero constant \(A\),
+\[
+ p(X)= A(X-s)(X-t)(X-(s+t)/2),\qquad
+ Jp(X)=\tfrac A4[(X-s)^2(X-t)^2-s^2t^2].
+\]
+Its zeros at \(s,t\) force \(st=0\). Denote the nonzero one by \(t_*\).
+
+Now the true \(F_5\) defect \(N^2 f-\mu^2 p(X)\mathbf1\) has zero read at the clean clock zero: the strict \(N^2f\) is zero through six and the scalar value is zero there. By the clean \(F_5\) null line, its read at the other clean clock \(t_*\) is also zero. But \(N^2 f\) still vanishes there and
+\[
+                   \mu^2 p(t_*)=J^2p(t_*)=A\,t_*^5/120\ne0 .
+\]
+This contradiction is independent of numerical clock order, individual weight signs, and the dead clock value. It proves the asserted actual stage-five or stage-six chronology without an extra verifier.

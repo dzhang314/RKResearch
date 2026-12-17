@@ -5503,3 +5503,184 @@ No tableau tap, actual \(s\), or real polynomial
 leader in \(s\) was reduced.
 
 **Exact check.** Run the [final replay](erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py) with the preceding omitted-origin reduction helper and the proper-critical helper as its first two arguments, followed by the same four tracked providers. In the independent replay the entire previous transcript was byte-identical; the new line is `omitted-origin final 239 [720, 240, 2160, 720] [123, 18, 221, 43] [2, 0, 12, 2]`. Stdout SHA-256 is `cf1233062c9a8a111a6916ef920d1359c33d3b83ba060937b5c17528cd82393f`. This is a written proof with exact arithmetic checks, not a Lean result.
+
+
+## First proper ten cannot have a repeated 13/14 checkpoint
+
+**Scope.** The exact real strict aligned width-19 ordinary ERK12
+proper nonlocal/no-local-\(L_6\), active mixed 15/16, wholly raw
+\(F_5\), full raw rank-seven \(F_6\), \(U=F_2=\mathbb Rd_0\),
+and genuine \(\sigma=h\odot v,\ v=Ad_0\) chart. All numerical
+\(h\)-pools are zero and some numerical \(\sigma\)-pool is nonzero.
+Assume first proper living at actual10 and a repeated raw13/living14.
+This excludes that exact case. A distinct 13/14 checkpoint
+with first proper10 and all other core, pool, and ordinal
+cases are outside this result.
+
+Use the eight-label census and fifth gauge of \(8f4cbec2\),
+the true early \(z=2q\) critical double at 4/5, \(q=c_3\ne0\),
+and the checked repeated-tail rows of \(6e423eaf\). Write \(p_*=Y_{10}\)
+and \(p=1-p_*\). The actual proper reflected labels are
+\(a,c,u,t,p_*\) with the established meanings. The actual
+11/12 are exterior raw, both \(h\)-active. Neither clock is
+\(a,c\): singleton labels have their real raws at 15 and 13,
+and an exceptional proper double there must already have a
+literal earlier member by its true \(g\)-test at first proper10.
+
+### The shared cutoff and the real seventh reader at ten
+
+All true repeat construction applies with the actual \(v_0,v_c\)
+carriers, irrespective of the first proper ordinal. Both
+\(VYD,U_AD\) are in \(hP_4\) with the four roots \(a,c,u,t\).
+Writing \(x=Y_{12}\), the actual \(x=u,t\) contradiction is
+\((U_AD)_{12}=(x-c)K_{12}=(x-c)^2 (U_A)_{12}\ne0\).
+Thus \(x\) is outside these four roots, giving \(VYD=0\)
+and \(SD=0\) for \(S=V(Y-c)\). If 11/12 are distinct, the
+checked four-common-root repeat test applies unchanged and
+is impossible; the real position 10 is not one of the four
+roots used in that test.
+
+Write \(s=Y_{11}=Y_{12}\) in the remaining case. For the
+two real sixth rows \(ZA,\ [U_A(Y-c)]A\), with \(Z=SA\),
+use the same \(\Lambda_i,B_i,N_i\) compensation of \(6e423eaf\):
+their genuine corrected rows are \(\beta B_i+hN_i\), and
+\(\Lambda_i\) interpolate \(\phi_i/Q\) at \(a,c\).
+The checked affine determinant of \(\Lambda_1\) and
+\(\Lambda_2-R_1/\theta\), applied to the actual equal 11/12
+reads, kills the literal \(A_{12,11}\). Here \(s\ne p_*\):
+two exterior raws at a proper clock must be its exceptional
+double, which would need a real earlier donor for living10.
+Consequently \(SD_{10}=0\) gives \(Z_{10}=0\). Strictness
+and the common actual \(U_A/V=R_1(s)/\theta\) at raw11/12
+then give that both sixth rows also vanish at the **actual
+living10**. This does not make its \(h\)- or \(\beta\)-read zero.
+
+Write \(N_i(Y)=(Y-a)(Y-c)(Y-s)L_i(Y)\) with \(L_i\) affine,
+since both actual raw rows and the two matched tail raws are
+zero. At \(u,t\) use the actual \(U_A\)-read, and at \(p_*\)
+eliminate the common \(h,\beta\) factors from the two actual
+zero corrected reads. This yields
+\[
+ (t-p_*)(t-s)D_u+(p_*-u)(u-s)D_t=0,\qquad
+ D_y=\frac{R(y)[B_2(p_*)B_1(y)-B_1(p_*)B_2(y)]}
+             {y(y-a)^2(y-c)} ,                                  \tag{1}
+\]
+where \(R(y)=y(a-u)(a-t)+(y-a)ut\), proportional to \(R_1\).
+Indeed at \(u,t\), \(L_i(y)\) is a common nonzero scalar
+times \(R(y)B_i(y)/[y(y-a)^2(y-c)(y-s)]\). Interpolate
+there, and use \(N_1(p_*)B_2(p_*)-N_2(p_*)B_1(p_*)=0\).
+All three label factors at \(p_*\) are nonzero; this last
+identity follows even if \(h_{10}=0\), with no division
+by a physical read. Thus (1) is a genuine affine in \(s\).
+Its leader and its value at \(s=1\) are units in all
+60 roles at 113. The leader is also a unit at 239, where
+the other arithmetic below is performed. Consequently
+\(s\) is off-grid: it cannot be numerical origin, and a
+proper double at \(s\) would lack the necessary strictly
+earlier \(g\)-donor at its own clock. The two actual late
+raws at \(s\) are the entire off-grid double there.
+
+### The remaining exact first-ten inventories
+
+There are seven actual exterior raws through9. Actual raw13/15
+are at \(c,a\); raw11/12 are both at the unseen off-grid \(s\).
+The counts below follow from the eight-label census, with these
+literal four raws removed. Literal2 has zero receiver tap
+at first proper10 by \(v_{10}=0\). All scalar inputs of
+degree at most five are exact at that living read, and
+\(Aw_{10}=0\).
+
+**Omitted raw origin.** The prefix has the proper labels
+\(p,1-u,1-t\) and the two entire off-grid doubles \(z,b\);
+the third off-grid label \(s_f=1-s\) is the measured late
+double. Hence \(q\) is one of the three earlier proper
+labels or \(b\). Use the genuine two-off-grid \(w\)-probe of
+\(8c4b59aa\), now with \(H_4=X(X-p)(X-(1-u))(X-(1-t))\);
+its matching and primitive are paid in exactly the first-ten
+row, not in a shortened inner tableau:
+\[
+ [I_1-(m+n)I_0]zb+mn[(z+b)I_0-I_1]=0,\qquad
+ I_j=\int_0^p X^jH_4(X)\,dX,\quad m=1-a,\ n=1-c.
+\]
+Both \(a,c\) are proper singletons with whole pools beyond
+the true \(Z\)-support. Their actual zero pools give, with
+\(E_r=(1-r)\mathcal L_6(2r-1)\),
+\[
+ M(c)E_a\prod_{v=z,b,s_f}(v+c-1)
+ - M(a)E_c\prod_{v=z,b,s_f}(v+a-1)=0 .
+\]
+Here \(\mathcal L_6\) is the standard Legendre polynomial;
+\(\beta_r D_5'(r)=-1/(42E_r)\) is the already checked
+proper Lobatto identity. There is no extra reflected
+origin factor, since this exterior hull omits forward zero.
+Both equations in \(b\) have degree at most one when \(q\)
+is fixed, and at most two when \(q=b\). The padded two-
+or four-row Sylvester determinants at 239 are units in
+180/60 roles, with products 130/67, so the real equations
+cannot share a root. Only the fixed affine (1) is evaluated;
+no unknown \(b\) or leading coefficient in \(b\) is divided out.
+
+**Simple scalar hull.** If \(z=e\) is proper, then
+\(e\in\{p,1-u,1-t\}\), the other early off-grid double is
+at \(q=e/2\), and the zero singleton is early. Hence
+the exact degree-five hull is
+\(X(X-q)(X-p)(X-(1-u))(X-(1-t))\).
+If \(z\) is off-grid and either the zero-double is represented,
+or \(e\) is proper outside \(a,c\), the early clock set
+is instead \(0,z,p,1-u,1-t\), with \(q\) one of those three
+proper labels and \(z=2q\). In both cases the hull primitive
+would be zero at \(p\). At 239 their 180/180 fixed roles
+give products 200/98, with two simultaneous-complement
+fallbacks for the second case.
+
+**Exceptional proper double at a tail clock.** The last
+case has proper \(e_*\in\{a,c\}\) reflected, \(e=1-e_*\)
+forward, and \(z\) off-grid. The early numerical labels
+are exactly \(0,z,e,p,1-u,1-t\), with one literal early
+\(e\)-raw \(i\). The second \(e\)-raw \(j\) and its living
+mate are late. The checked true exceptional fifth
+\(g=G_5(C)\mathbf1-w/\nu+\text{literal2 correction}\)
+is supported only on that fibre and terminal, with
+\(G_5=X\prod_{\text{proper forward }r\ne e}(X-r)\).
+Here \((hg)_{\rm pool}=(\sigma g)_{\rm pool}=0\)
+by the actual fifth gauge and barycentric double ratios.
+Since \(K=0\) at the two actual late \(e\) sites,
+\(s_* h_{\rm live}v_j=\beta_{e_*}M(e_*)\). Subtract
+\(v_j\) times the \(hg\)-pool from the \(\sigma g\)-pool;
+the result is the actual comparison
+\[
+ (s_*\bar\sigma(e_*)+\beta_{e_*}M(e_*))g_i
+                    =\beta_{e_*}M(e_*)G_5(e).
+\]
+The true first living advance of \(g\) is
+\(T_e g_i=JG_5(p)\), with \(T_e\) its actual one literal
+\(e\)-tap. This is exactly the degree-five scalar cardinal
+for \(e\) integrated to \(p\) on the six known early
+labels, as literal2 has zero tap. At the other singleton
+\(r\in\{a,c\}\), \(K\) earns
+\(s_*\bar\sigma(r)=-\beta_r M(r)\).
+For \(P_{\rm raw}\) the actual numerical reflected hull of
+the eight exterior labels, barycentric ratios and the two
+\(g\) equations hence give
+\[
+ B_e P'_{\rm raw}(e_*)[T_eG_5(e)-JG_5(p)]
+              +B_r P'_{\rm raw}(r) JG_5(p)=0,\qquad
+ B_e=\beta_{e_*}M(e_*),\ B_r=\beta_r M(r).
+\]
+No physical tap or \(g_i\) is divided out. At 239,
+\(s\) is fixed by (1), \(q\) runs through the four
+early proper choices, and all 480 roles fail, product 54,
+with eight denominator-role complement fallbacks.
+The proper weights use \(b_r=1/[42\mathcal L_6(2r-1)^2]\)
+and \(\beta_r=r b_r\). The derivative includes the reflected
+zero label \(1\) because it is an exterior singleton here.
+
+All complement steps use the previously established exact
+simultaneous proper complement; raw quantities are recomputed
+from their actual rational formulas in the complemented role.
+No unknown tableau or sign is reduced. These inventories
+exhaust the repeated checkpoint. The distinct checkpoint
+at first proper10 remains open.
+
+
+**Exact check.** Run the [first-ten replay](erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py) with the final first-nine helper as its first argument, followed by its six existing provider arguments. The independent run reproduces all previous stdout unchanged. The complete output SHA-256 is `443e4af32ea74bbe6589bc2ab955f380d8673f869003cce9b41e28588fab4061`. This is a written argument with exact arithmetic, not a Lean theorem.

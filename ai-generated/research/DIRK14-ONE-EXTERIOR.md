@@ -1135,3 +1135,61 @@ The same two degree-three/four equations at the true passives give \(k\ne0\), bo
 In particular the anchored quadratic \(P\) through the two real old reads also matches \(Z_e\): if \(g_e=0\) or \(t=0\) both reads are zero, while for \(t=\nu\) or \(\mu\) it is the same normalized read. The later cubic \(P_3=P+\lambda q\) retains this match. Thus the genuine \(q,Xq,Q,XQ\) inputs, with \(Q=(X-x)q\), have no \(e\)-mark at any of their actual cuts; and the true \(NZ\) comparisons with \(P,P_3\) carry no hidden correction there. The commutator on \(q(X)g-q(u)e_u\) vanishes strictly before \(x\). Its \(d,Z,XZ\) coefficients vanish by the actual head and two old passive reads; a possible fifth-only \(e\)-component has zero read at \(x\). The actual \(x\)-diagonal is therefore zero, and the same typed \(\Xi\) relation and nonzero \(Jq(x)\) guard apply. The real fourth-\(y\) equations are the unchanged degree-four primitive and \(NZ\) comparison on the actual cut through that row.
 
 Finally \(\Delta(XQ)\) is a genuine sixth. On the passives its \(Z\)-multiplier is quadratic, so the same actual \(v,w,x\) reads determine the quadratic head refund and the existing [conditional through-six cross](#a-sixth-already-detected-at-the-actual-sixth-row) applies at \(y\). Its unit rules out the \(q\)-zero-mark case. This uses the *passive* \(Z\mathcal P_2\) band, not a rank-four claim on the whole seven-row prefix with \(e\) included. Neither a fourth lift of \(e\) nor an artificial passive read at \(e\) is used.
+
+
+## The Φ limb of the active slot-five third-passive alias
+
+**Result.** In either actual word orientation of the unpinned one-exterior DIRK14 chart, take the one-block cubic carrier with true fifth rank four and an invariant rank-two \(K\) whose second axis \(e\) is fifth-only. Suppose this actual seeded axis is at chronological row 5 and has the clock \(t\) of the third distinct seeded passive. Then the first three passive moving labels \(v,w,t\) cannot be a \(\Phi\)-vanishing triple. This concerns only the alias \(t=x\), slot 5, and \(\Phi=0\); it does not remove the separate \(\Theta\) limb or other slots. No opposite support premise is added.
+
+### Actual contacts through the third passive
+
+Use the already paid contiguity and \(q\)-mark: the physical order in this orientation is \(0,u,v,w,e,x,y\) with \(x\) at clock \(t\), and there are four distinct nonzero passive moving clocks \(v,w,t,y\). Normalize nonzero seeds. Write \(e_u\) for the true cubic head coordinate, \(a=u(u-v)\ne0\), \(z=aNe_u\), \(s=v+w,\ m=vw,\ \ell=v-2w,\ r=2v-w\), and \(R=(X-v)(X-w),\ q=XR\). The first two actual passive rows occur before \(e\), so the published typed formulas apply at them without any hidden mark. In particular \(z_v=-v^3/6,\ z_w=w^3r/(6\ell)\ne0\), the true half-clock factors \(\ell,r\) are nonzero, and the paid functions are
+\[
+ k=\ell/2,\quad D=-[ms+(4s^2-21m)X]/(10r),\quad B=J(Xq)-XJq,
+\]
+\[
+ P=X[ms+(3m-s^2)X]/(6\ell),\qquad
+ M=[s^3-3sm+3(s^2-6m)X]/(6\ell r).
+\]
+Here \(P\) fits the two old genuine \(z\)-reads, and \(M\) is the corresponding old affine head-refunded \(Nz\) multiplier. Use \(z_t\) for the actual passive read at \(x\), not at \(e\).
+
+The true \(q,Xq\) equations at \(x\) see the real head mark and the two physical contributions at clock \(t\), with total actual tap \(N_{x,e}+\delta_x\). Subtracting \(t\) times the first from the second therefore gives \(D(t)z_t=B(t)\). If \(D(t)=0\), then \(B(t)=0\), and the old identity \(D Jq-kB=-X^2 R\,\Xi/(20r)\) gives \(\Xi(v,w;t)=0\). The tracked \(\Phi,\Xi\) norms in this orientation are coprime. If instead \(z_t=0\), the true sixth primitives \(J[(X-t)q]\) and \(J[X(X-t)q]\) both vanish at \(t\) by genuine fifth compensation through \(x\) (the axis has clock \(t\)). This contradicts the nonzero entries of their cofactor vector in the tracked \(\Phi\) algebra. Thus \(D(t),z_t\ne0\) here. The other divided numbers below are the already nonzero actual distinct clock gaps, \(\ell,r\), and \(q(t)=tR(t)\ne0\).
+
+Let \(P_3=P+\eta q\) with \(\eta=(z_t-P(t))/q(t)\), so it fits the actual passive \(z\) at \(0,v,w,t\). This fit need not fit \(z_e\): set \(\Delta=z_e-z_t\). With \(M_3=M+\eta k\), the true \(Nz\) equation at \(x\) is
+\[
+                   N_{x,e}\Delta=M_3(t)z_t-JP_3(t)=:\Pi .
+\]
+Indeed the current \(x\)-mismatch is zero, the old passive \(v,w\)-inputs match, and the only additional input apart from the actual head correction is the measured e-axis mismatch. No diagonal is dropped. Since \(Ne\) is a true sixth and is zero at the two preceding passives \(v,w\), its passive \(z\)-multiplier is a scalar multiple of \(R\). Thus at the **later actual fourth passive** the uncompensated true e input in \(Nz\) is exactly
+\[
+               N_{y,e}\Delta=\tau R(y)z_y,\qquad
+               \tau=\Pi/[R(t)z_t].
+\]
+For \(NXz\) that e term is multiplied by \(t\). This is the actual later tap constraint, not a replacement by a scalar fit through an aliased row.
+
+### Eliminate the actual fourth diagonal and read
+
+Put \(Q=(X-t)q\), \(k_4=D+(X-t)k\). Both \(Q\) and \(XQ\) mask the true physical \(e\)-input and all old passive inputs through \(y\); they leave the real head and current marks. The head-refunded true \(\Delta(XQ)\) is quadratic on the passives, with multiplier \(k_5\) interpolated from \(J(XQ)(b)/z_b\) at \(b=v,w,t\). Subtracting \(y\) times the \(Q\)-equation gives
+\[
+ D_5(y)z_y=B_5(y),\qquad D_5=k_5-X k_4,\quad B_5=J(XQ)-XJQ.
+\]
+For \(NXz\) use the actual strict fit \(XP_3\), including the original head correction and the physical excess at \(e\). The combined quadratic \(M_4\) is determined by \(J(XP_3)(b)/z_b\) at \(v,w\) and \([J(XP_3)(t)+t\Pi]/z_t\) at the actual \(x\). The real \(y\)-row equations are therefore
+\[
+\begin{split}
+ \delta_y(z_y-P_3(y))+\tau R(y)z_y&=M_3(y)z_y-JP_3(y),\\
+ y\delta_y(z_y-P_3(y))+t\tau R(y)z_y&=M_4(y)z_y-J(XP_3)(y).
+\end{split}
+\]
+After eliminating the same current diagonal and using the scalar \(D_5 z_y\) equation, the necessary residual is
+\[
+ E_1=\big[M_4-XM_3-(t-X)\tau R\big]B_5
+                 -\big[J(XP_3)-XJP_3\big]D_5,\qquad E_1(y)=0 .
+\]
+We do not divide by \(D_5(y),z_y,\delta_y\), or any current stage difference.
+
+### A finite-free extension of the existing Φ check
+
+Use the existing simple normalized degree-45 \(\Phi\) parameter algebra in each orientation and its unique exact elected moving triple \(P_T\), obtained by the already verified rank-34 trace-adjugate provider. This also gives the monic complementary fourth-label quartic \(Q_{\rm mov}\). Adjoin \(t\) by \(P_T\), then \(v\) by the complementary monic quadratic, with \(w\) its other root. Finally adjoin the actual fourth \(y\) by \(Q_{\rm mov}\). All three choices of alias member, both orders of the other pair, and all four distinct fourth-label roles are retained: dimension \(45\cdot3\cdot2\cdot4=1080\) per orientation.
+
+At \(1013\), on every old base component the replay checks the displayed denominators by actual cubic/quadratic inversions. It multiplies \(E_1\) in the monic fourth algebra, then takes the quartic, ordered-pair and cubic multiplication determinants. The resulting norms to \(\mathbb F_{1013}\) are \(840\) and \(110\), respectively. A unit of this residue ring lifts to the exact finite-free ring; no reduction of an unknown tableau or characteristic-zero residue-factor identification is used. The necessary residual is therefore nonzero at every actual fourth role in the \(\Phi\) limb, a contradiction.
+
+Run `python -B ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py --slot5-alias-phi` from the repository root. The first 420 bytes of this mode are the existing default output. All existing modes retain their byte-identical outputs; the new check does not expand the other moving terminal divisors.

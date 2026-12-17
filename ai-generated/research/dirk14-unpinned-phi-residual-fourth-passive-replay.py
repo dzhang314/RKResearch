@@ -277,7 +277,7 @@ def eigen_data(f,p,flip):
   assert all(not K.nz(K.minus(eval_row(r),K.times(sl,v))) for r,v in zip(S,vec))
  return K,sig,ss
 
-def paid(f,p,flip,linear_norms=None):
+def paid(f,p,flip,linear_norms=None,alias_norms=None):
  K,sig,(s1,s2,s3)=eigen_data(f,p,flip)
  cf=[K.plus(K.lift(a),K.scl(sig,b-a)) for a,b in zip(L,XD)]
  inv=K.inv(cf[-1]);cf=[K.times(a,inv) for a in cf]
@@ -289,6 +289,11 @@ def paid(f,p,flip,linear_norms=None):
  pinv(pder(cf,K),cf,K)
  K.inv(cf[0])
  K.inv(sumK(cf,K))
+ if alias_norms is not None:
+  value=phi_alias_norm(K,P,h)
+  norm=det(np.array([K.times(value,K.lift([0]*j+[1])) for j in range(K.d)]),p)
+  assert norm,(flip,K.d)
+  alias_norms.append(norm)
  if linear_norms is not None:
   # Homogeneous resultant with (12*s2-3*s1^2)*Y-s1*s2; no slope inverse.
   x=K.times(s1,s2);d=K.minus(K.scl(s2,12),K.scl(K.times(s1,s1),3))
@@ -335,9 +340,9 @@ def sumK(v,K):
  for x in v:r=K.plus(r,x)
  return r
 
-def conditional_phi_refunds(nn,p,one_exception=False):
+def conditional_phi_refunds(nn,p,one_exception=False,slot5_alias=False):
  x=Symbol('x')
- rec=[];linear=[]
+ rec=[];linear=[];alias=[]
  for fl,orient in ((1,False),(3,True)):
   n=nn[fl];assert len(n)==46
   assert gcd(n,[i*a%p for i,a in enumerate(n) if i],p)==[1]
@@ -346,21 +351,18 @@ def conditional_phi_refunds(nn,p,one_exception=False):
    fac=[([int(k)%p for k in f.all_coeffs()[::-1]],e)
         for f,e in factor_list(Poly.from_list(n[::-1],x,modulus=p))[1]]
   product=[1];degrees=[];norms=[] if one_exception else None
+  alias_norms=[] if slot5_alias else None
   for f,e in fac:
    assert e==1 and f[-1]==1
    product=[int(v) for v in iprod(product,f,p)]
-   degrees.append(paid(f,p,orient,norms))
+   degrees.append(paid(f,p,orient,norms,alias_norms))
   if norms is not None:linear.append(prod(norms)%p)
+  if alias_norms is not None:alias.append(prod(alias_norms)%p)
   assert product==[a*pow(n[-1],-1,p)%p for a in n]
   rec.append(degrees)
  assert rec==[[1,5,13,26],[1,44]]
  print("Phi residual whole-cut fourth refunds:",p,rec,[4*sum(a) for a in rec])
- return linear
-
-if __name__=="__main__":
- import sys
- opt=sys.argv[1:]
- linear=conditional_phi_refunds(nn,p,opt==["--one-exception"])
+ return linear,alias
 
 # Condition only on the unique vanishing one-cubic typed role.
 
@@ -642,9 +644,86 @@ def conditional_xi_reads(nn,p,sixth_visible=False):
   print("Xi high-eight rank-three exclusion:",p,
         [8*sum(a) for a in rec],[64*sum(a) for a in rec],[192*sum(a) for a in rec])
 
+# Slot-five third-passive alias: the same elected Phi triple and fourth quartic.
+def extension_norm(a,h,B):
+ from itertools import permutations
+ n=len(h)-1
+ A=[prem([B.zero]*j+a,h,B) for j in range(n)]
+ A=[r+[B.zero]*(n-len(r)) for r in A]
+ s=B.zero
+ for v in permutations(range(n)):
+  a=B.one
+  for i,j in enumerate(v):a=B.times(a,A[i][j])
+  s=(B.minus if sum(v[i]>v[j] for i in range(n) for j in range(i+1,n))%2 else B.plus)(s,a)
+ return s
+
+def phi_alias_norm(K,pt,h):
+ # K[t]/pt (t=third/e), the ordered complementary pair, then fourth y.
+ T=Efield(K,pt);t=[K.zero,K.one]
+ s=T.minus(T.lift(K.minus(K.zero,pt[2])),t)
+ m=T.minus(T.lift(pt[1]),T.times(t,s))
+ class Pair(Quad):
+  def nz(self,a):return any(self.B.nz(c) for c in a)
+ V=Pair(T,s,m)
+ v=V.gen;w=V.minus(V.lift(s),v);t=V.lift(t)
+ def ck(n):return V.lift(T.lift(K.lift(n)))
+ def neg(n):return V.minus(V.zero,n)
+ def pr(*aa):
+  r=V.one
+  for a in aa:r=V.times(r,a)
+  return r
+ def scl(a,n):return V.times(a,ck(n))
+ def sc(A,a):return [V.times(c,a) for c in A]
+ def add(A,B):return pa(A,B,V)
+ def sub(A,B):return ps(A,B,V)
+ def mul(A,B):return pm(A,B,V)
+ def ev(A,a):
+  b=V.zero
+  for c in reversed(A):b=V.plus(V.times(b,a),c)
+  return b
+ def J(A):return [V.zero]+[scl(c,pow(i+1,-1,K.p)) for i,c in enumerate(A)]
+ def fit(values):
+  A=[]
+  for x,z,other in zip((v,w,t),values,((w,t),(v,t),(v,w))):
+   a,b=other
+   A=add(A,sc(mul([neg(a),V.one],[neg(b),V.one]),pr(z,V.inv(pr(V.minus(x,a),V.minus(x,b))))))
+  return A
+ s=V.plus(v,w);m=pr(v,w);ss=pr(s,s);l=V.minus(v,scl(w,2));r=V.minus(scl(v,2),w)
+ p=K.p
+ R=[m,neg(s),V.one];q=[V.zero]+R
+ D=sc([pr(m,s),V.minus(scl(ss,4),scl(m,21))],scl(V.inv(r),-pow(10,-1,p)))
+ k=scl(l,pow(2,-1,p))
+ B=sub(J([V.zero]+q),[V.zero]+J(q))
+ P0=sc([V.zero,pr(m,s),V.minus(scl(m,3),ss)],scl(V.inv(l),pow(6,-1,p)))
+ M=sc([V.minus(pr(s,s,s),scl(pr(s,m),3)),scl(V.minus(ss,scl(m,6)),3)],
+      scl(V.inv(pr(l,r)),pow(6,-1,p)))
+ zv=scl(pr(v,v,v),-pow(6,-1,p));zw=scl(pr(w,w,w,r,V.inv(l)),pow(6,-1,p))
+ zt=pr(ev(B,t),V.inv(ev(D,t)))
+ mu=pr(V.minus(zt,ev(P0,t)),V.inv(ev(q,t)))
+ P=add(P0,sc(q,mu));M3=add(M,[pr(mu,k)]);JP=J(P);JXP=J([V.zero]+P)
+ Pi=V.minus(pr(ev(M3,t),zt),ev(JP,t));tau=pr(Pi,V.inv(ev(R,t)),V.inv(zt))
+ Q=mul([neg(t),V.one],q);k4=add(D,[neg(pr(t,k)),k]);JQ=J(Q);JXQ=J([V.zero]+Q)
+ invz=list(map(V.inv,(zv,zw,zt)))
+ M4=fit([pr(V.plus(ev(JXP,x),pr(t,Pi) if i==2 else V.zero),u) for i,(x,u) in enumerate(zip((v,w,t),invz))])
+ D5=sub(fit([pr(ev(JXQ,x),u) for x,u in zip((v,w,t),invz)]),[V.zero]+k4)
+ B5=sub(JXQ,[V.zero]+JQ)
+ U=sub(sub(M4,[V.zero]+M3),sc(mul([t,neg(V.one)],R),tau))
+ F=sub(mul(U,B5),mul(sub(JXP,[V.zero]+JP),D5))
+ h=[V.lift(T.lift(a)) for a in h]
+ a,b=extension_norm(prem(F,h,V),h,V)
+ s,m=V.s,V.m
+ z=T.plus(T.plus(T.times(a,a),T.times(s,T.times(a,b))),T.times(m,T.times(b,b)))
+ return extension_norm(z,pt,K)
+
 if __name__=="__main__":
- assert opt in ([],["--eight-rank-three"],["--one-exception"])
+ import sys
+ opt=sys.argv[1:]
+ assert opt in ([],["--eight-rank-three"],["--one-exception"],["--slot5-alias-phi"])
+ linear,alias=conditional_phi_refunds(nn,p,opt==["--one-exception"],opt==["--slot5-alias-phi"])
  conditional_xi_reads(nn,p,opt==["--eight-rank-three"])
  if linear:
   assert linear==[199,557]
   print("Phi residual one-exception fourth linear guard:",p,[180,180],linear)
+ if alias:
+  assert alias==[840,110]
+  print("Phi residual slot-five third-alias guard:",p,[1080,1080],alias)

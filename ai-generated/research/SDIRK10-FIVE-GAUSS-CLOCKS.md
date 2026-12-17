@@ -242,7 +242,10 @@ The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be
 - [A coupling-free first-three opening with nonzero first-three parameter](SDIRK10-FIVE-GAUSS-TWO-DISTINCT-MIXED-STAR.md)
   also cannot have one outside row in slots 2/3 and the other in slots 4/5.
 - [Zero-parameter uncoupled opening at rows 2 and 3 forces binary quadratic defects](SDIRK10-FIVE-GAUSS-ZERO-KAPPA-NONBINARY-STAR.md);
-  the binary case itself and the progression opening remain open.
+  [the binary case](SDIRK10-FIVE-GAUSS-ZERO-KAPPA-BINARY-STAR.md) has at most two dirty stages, and two must have equal cubic defect.
 - [Mixed early outsiders with a progressed first-three opening](SDIRK10-FIVE-GAUSS-TWO-DISTINCT-MIXED-AP.md) are
   excluded when the first-three parameter is nonzero and the two outside
   positions are split between rows 2/3 and rows 4/5.
+
+- [Both outsiders in rows 4 and 5 in the progressed opening](SDIRK10-FIVE-GAUSS-BOTH-LATE-AP.md)
+  are excluded when the first-three parameter and the fourth quadratic defect are nonzero.

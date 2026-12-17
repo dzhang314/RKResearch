@@ -844,7 +844,7 @@ def ap_paid_model(data):
     assert not re and not rf and len(ze)<=2 and len(zf)<=2
     return ce,cf,ze,zf,e,f
 
-def ap_paid_cut(data,fit,v,w,t,power,degree):
+def ap_paid_cut(data,fit,v,w,t,power,degree,*,formal=False):
     _,U,m,_,_,_,B,T,eta,_,_,_,_,_,_,_=data
     ce,cf,ze,zf,e,f=fit
     def phi(poly):
@@ -858,7 +858,7 @@ def ap_paid_cut(data,fit,v,w,t,power,degree):
     beta=add(v,scale(alpha,U[2]))
     diff=sub(w,v)
     D=add(scale(diff,h),mul(alpha,sub(scale(w,u0),[u1])))
-    if len(w)==1 and not q(ev(T,w[0])):
+    if not formal and len(w)==1 and not q(ev(T,w[0])):
         # Repeated old fifth clock: the real fifth defect differs from U(w).
         E=add([q(ev(ce,w[0]))],scale(alpha,q(ev(B,w[0]))))
         F=add([q(ev(cf,w[0]))],scale(beta,q(ev(B,w[0]))))
@@ -874,7 +874,7 @@ def ap_paid_cut(data,fit,v,w,t,power,degree):
         assert not rem
         return Q
     E,F=quotient(ze,ce,alpha,e),quotient(zf,cf,beta,f)
-    return C,padded_syl(E,F,degree,degree)
+    return (C,E,F) if formal else (C,padded_syl(E,F,degree,degree))
 
 def ap_mixed_early_outsiders():
     place(10079,(613,2326,5040,7754,9467))
@@ -911,7 +911,205 @@ def ap_mixed_early_outsiders():
     print("Zero4/clean4/repeat4/new4/clean5/new5 counts per early slot: 128/80/320/480/48/480")
     print("Exact guarded products, early slots 2 and 3:",receipt)
 
-if "--ap-mixed-early-outsiders" in argv[1:]:
+
+def late_ap_resultant(data,fit,s,power):
+    # Characteristic-zero w-degree <= 2: interpolate its coefficients at 0,1,2.
+    rows=[ap_paid_cut(data,fit,[0,1],[a],s,power,5,formal=True) for a in range(3)]
+    assert len({r[0] for r in rows})==1 and rows[0][0]
+    assert all(len(p)<=6 for row in rows for p in row[1:])
+    def coeffs(i):
+        a,b,c=[r[i] for r in rows]
+        d=scale(add(sub(c,scale(b,2)),a),half)
+        return a,sub(sub(b,a),d),d
+    E,F=coeffs(1),coeffs(2)
+    h=sub(mul(E[2],F[0]),mul(F[2],E[0]))
+    j=sub(mul(E[2],F[1]),mul(F[2],E[1]))
+    k=sub(mul(E[1],F[0]),mul(F[1],E[0]))
+    R=sub(mul(h,h),mul(j,k))
+    assert len(R)==19
+    return R,E,F
+
+def late_ap_model(data,s,power):
+    _,U,_,_,_,_,B,T,eta,_,_,_,_,_,_,_=data
+    def phi(b):
+        for _ in range(power):
+            b=mu(b)
+        return q(ev(b,s))
+    u0,u1,h=phi(U),phi([0]+U),phi(T)
+    al=scale(B,inv(eta))
+    a=add([h],scale(al,u0))
+    b=add([0,h],scale(al,u1))
+    R=[u1,q(-u0)]
+    p3=[sub(add(scale(b,(U+[0])[j]),scale(a,-U[j-1] if j else 0)),scale(R,T[j]))
+        for j in range(4)]
+    return p3,lambda t:sub(b,scale(a,t))
+
+def eval_model(p3,t):
+    out=[]
+    for j,c in enumerate(p3):
+        out=add(out,scale(c,q(t**j)))
+    return out
+
+def shifted_probe(p3,s,t):
+    return sub(probe_at(p3,t,1),scale(probe_at(p3,t,0),s))
+
+def late_ap_live(data,p3,ell,s,a,t):
+    x,U,m,_,_,_,B,T,eta,_,_,_,_,_,_,_=data
+    alpha=scale(B,inv(eta))
+    d,n=ell(a),scale(eval_model(p3,a),-1)
+    nu=sub(n,scale(d,q(ev(U,a))))
+    mt=scale(mul(T,m),eta)
+    model=[add([T[j]],scale(alpha,(U+[0])[j])) for j in range(4)]
+    # Fit (Nf-mu p)/g at the three actual early reads and at the fourth.
+    V=[[1,b,q(b*b)] for b in x]
+    Y=[scale(probe_at(p3,b,0),q(-inv(ev(U,b)))) for b in x]
+    L=trans([solve(V,[(row+[0,0])[j] for row in Y]) for j in range(2)])
+    Lv=add(L[0],add([0]+L[1],[0,0]+L[2]))
+    H=scale(add(mul(B,polynomial_probe(p3,[0,1],0)),mul(m,Lv)),-1)
+    J=add(mul(mt,add(mul(probe_at(p3,a,0),mul(d,d)),
+                     mul(mul(n,d),eval_model(L,a)))),mul(mul(mul(n,nu),B),H))
+    A=mul(mul(mt,d),sub(scale(d,q(ev(T,a))),mul(alpha,nu)))
+    Us,Ut=shifted_probe(p3,s,s),shifted_probe(p3,s,t)
+    err=sub(mul(twice_probe(p3,s),Ut),mul(Us,twice_probe(p3,t)))
+    ps,lt=eval_model(p3,s),probe_at(p3,t,0)
+    def read(w):
+        Ds,Dt=shifted_probe(model,w,s),shifted_probe(model,w,t)
+        us=scale(eval_model(model,s),s-w)
+        g=sub(mul(ps,sub(mul(Us,Dt),mul(Ds,Ut))),mul(mul(us,Us),lt))
+        return add(mul(J,g),scale(mul(mul(A,ps),err),a-w))
+    v0=read(0)
+    return v0,sub(read(1),v0)
+
+def gcd_poly(a,b):
+    a,b=add(a,[]),add(b,[])
+    while b:
+        _,r=divrem(a,b)
+        a,b=b,r
+    return a
+
+def ap_both_late_regular():
+    place(10079,(613,2326,5040,7754,9467))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        data=late_model(ga)
+        x,U,m,gs,_,_,B,T,_,_,_,_,_,_,_,_=data
+        fit=ap_paid_model(data)
+        assert len(B)==2 and norm(fit[-2],m)
+        fullclean,fulldirty,simple5,oldroot=[],[],[],[]
+        live=0
+        for s in gs:
+            R,E,F=late_ap_resultant(data,fit,s,1)
+            R2,_,_=late_ap_resultant(data,fit,s,2)
+            p1,ell=late_ap_model(data,s,1)
+            p2,_=late_ap_model(data,s,2)
+            S=twice_probe(p1,s)
+            assert len(S)==2
+            fullclean.append(norm(R,S))
+            J=R
+            for _ in range(2):
+                J,r=divrem(J,m)
+                assert not r
+            roots=[]
+            for a in x:
+                d=ell(a)
+                assert len(d)==2 and norm(d,m)
+                v=q(-d[0]*inv(d[1]))
+                assert v!=a
+                roots.append(v)
+                _,e,f=ap_paid_cut(data,fit,[v],[0,1],s,1,2,formal=True)
+                e,r=divrem(e,[-a,1])
+                f,h=divrem(f,[-a,1])
+                assert not r and not h
+                oldroot.append(padded_syl(e,f,1,1))
+                J,r=divrem(J,d)
+                assert not r
+            assert len(set(roots))==3 and len(J)==10
+            U=shifted_probe(p1,s,s)
+            for t in gs:
+                if s==t:
+                    continue
+                Z=sub(mul(S,shifted_probe(p1,s,t)),mul(U,twice_probe(p1,t)))
+                assert len(Z)==3
+                simple5.append(norm(R,Z))
+                for a in gs:
+                    V=sub(scale(mul(eval_model(p2,s),twice_probe(p2,t)),q(s-a)),
+                          mul(probe_at(p2,s,0),shifted_probe(p2,a,t)))
+                    assert len(V)==3
+                    fulldirty.append(norm(R2,V))
+                    if a in x:
+                        continue
+                    L0,L1=late_ap_live(data,p1,ell,s,a,t)
+                    def elim(P):
+                        p0,p1,p2=P
+                        return add(sub(mul(p0,mul(L1,L1)),mul(p1,mul(L0,L1))),
+                                   mul(p2,mul(L0,L0)))
+                    assert len(gcd_poly(gcd_poly(J,elim(E)),elim(F)))==1
+                    live+=1
+        assert live==40
+        receipt.append(tuple(prod_nonzero(a,n) for a,n in
+                             ((fullclean,5),(fulldirty,100),(simple5,20),(oldroot,15))))
+    assert len(receipt)==4
+    print("Width15 both-late AP, regular all-dirty first five: p10079")
+    print("20/400/80 causal norms, 60 old-root retentions and 160 live-dirty intersections")
+    print("Exact norm and padded products by Gaussian diagonal:",receipt)
+
+
+def ap_both_late_clean_fifth():
+    place(10079,(613,2326,5040,7754,9467))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        _,U,m,gs,_,_,B,T,eta,_,_,_,_,_,_,_=late_model(ga)
+        Q,v_num=mu(m),mu([0]+U)
+        assert len(Q)==5 and Q[-1]
+        unit=norm(m,Q)
+        assert unit
+        # v=v_num(w)/m(w). Clear only this denominator in p_3/Delta.
+        delta=scale(U,-1)
+        S=sub(mul([0,1],m),v_num)
+        b=scale(add(scale(m,B[0]),scale(v_num,B[1])),inv(eta))
+        a=sub(mul(T,m),mul(delta,b))
+        c=sub(mul(mul(delta,b),[0,1]),mul(T,v_num))
+        r=mul(delta,S)
+        f=[add(add(scale(a,U[j-1] if j else 0),scale(c,(U+[0])[j])),scale(r,T[j]))
+           for j in range(4)]
+        first=[norm(probe_at(f,t,0),Q) for t in gs]
+        second=[norm(twice_probe(f,t),Q) for t in gs]
+        receipt.append((unit,prod_nonzero(first,5),prod_nonzero(second,5)))
+    assert len(receipt)==4
+    print("Width15 both-late AP, dirty fourth/clean fifth: four quartics and 20/20 probes at p10079")
+    print("Exact graph and probe products by Gaussian diagonal:",receipt)
+
+
+def zero_kappa_star_binary_two_dirty():
+    place(211,(55,82,106,130,157))
+    cuts=[[],[],[]]  # normalized 1 absent / tested / in the visible pair
+    for ga in nodes:
+        gs=[q(z*inv(ga)) for z in nodes]
+        for i,a in enumerate(gs):
+            for b in gs[:i]:
+                S=mul(mul([2,-4,1],[-a,1]),[-b,1])
+                probe=mu(S)
+                assert len(S)==5 and S[-1]==1 and len(probe)==6 and probe[-1]==inv(5)
+                for t in gs:
+                    if t in (a,b):
+                        continue
+                    k=0 if 1 not in (a,b,t) else (1 if t==1 else 2)
+                    cuts[k].append(q(ev(probe,t)))
+    products=tuple(prod_nonzero(c,n) for c,n in zip(cuts,(60,30,60)))
+    print("Width15 binary zero-kappa STAR, two dirty with unequal h: p211")
+    print("60/30/60 true first-clean probes:",products)
+
+if "--zero-kappa-star-binary-two-dirty" in argv[1:]:
+    zero_kappa_star_binary_two_dirty()
+elif "--ap-both-late-clean-fifth" in argv[1:]:
+    ap_both_late_clean_fifth()
+elif "--ap-both-late-regular" in argv[1:]:
+    ap_both_late_regular()
+elif "--ap-mixed-early-outsiders" in argv[1:]:
     ap_mixed_early_outsiders()
 elif "--zero-kappa-star-rank-three" in argv[1:]:
     zero_kappa_star_rank_three()

@@ -51,3 +51,25 @@ Use \(c=(1+x)/2\) with the same weights on \([0,1]\). By symmetry the odd center
 ## Reproduction
 
 Run `python -B verify-mod8-live.py` in this directory. The code independently tests the modulo-32 result by enumerating all primitive square residues, and checks the proposed positive rule with exact rational arithmetic. These finite arithmetic certificates are not Lean proofs.
+
+## Seven rational clocks at order ten: parity, endpoints and reflected pairs
+
+**Result.** Suppose seven distinct rational abscissae have nonzero pooled weights in a quadrature exact through degree nine. Exactly three reduced denominators are even: two have 2-adic valuation one, and the third is divisible by four. The other four clocks have the same numerator parity. At least two denominators are divisible by three. In particular, both endpoints cannot occur. Eight is sharp for endpoint-containing quadrature by the positive rule above; no unrestricted seven-clock rule or RK tableau is asserted.
+
+Write the node polynomial \(P=\sum_i C_i X^i\) as a product of seven primitive integer linear factors. Exactness gives \(\int_0^1 X^jP=0\) for \(j=0,1,2\). Multiply by 8 and reduce in the rationals with odd denominators modulo eight. The only nonzero monomial reads are at denominators 2, 4, 6, 8, 10, with values 4, 2, 4, 1, 4. In particular modulo four,
+\[
+ C_7=2C_3,\qquad C_6=2C_2,\qquad C_5=2C_1.
+\]
+The degree \(d\) of \(P\bmod2\) counts the odd-denominator clocks, so \(d\le4\). Above degree \(d+1\) every term contains two even leading coefficients and vanishes modulo four. If \(1\le d\le3\), the displayed identities would give \(0=C_{4+d}=2C_d\pmod4\), impossible. If \(d=0\), then \(2^i\mid C_i\), and the \(j=1\) moment reduces to the nonzero \(4C_0\bmod8\). Hence \(d=4\), and the same identities give \(C_3=C_2=0\bmod2\). The product \(X^a(X+1)^{4-a}\) has both coefficients zero only for \(a=0,4\), proving common parity and excluding the two endpoints together.
+
+Reflect if necessary so the odd-denominator clocks have even numerator. Up to a unit in the local ring at 2, \(P=FG\), where \(F\) is monic with four roots even modulo two, and \(G=\prod_{i=1}^3(1+b_i X)\) with each \(b_i\) even. In \(F\), the coefficient at degree \(i\) is divisible by \(2^{4-i}\). Write \(G=1+g_1 X+g_2 X^2+g_3 X^3\). The \(j=2,1\) moment equations modulo eight give \(g_1=0\) and \(g_2=4\), respectively. Thus the sum of the \(b_i/2\) is even and their second elementary symmetric function is odd: exactly two are odd. Each \(b_i\) has the valuation of its corresponding denominator, unchanged by reflection. At the prime 3, multiply by 9 and reduce modulo 3. Only the denominator 9 survives, so \(C_7=C_6=0\) modulo 3. At least two factors therefore lose their leading coefficient.
+
+**Reflected pairs.** In centered coordinates \(x=2c-1\), seven rational nodes can contain at most one pair \(\{\pm a\}\), \(a\ne0\). If the midpoint is a node, they cannot contain even one pair.
+
+With two such pairs factor \(P=Q(x^2)(x^3-s_1x^2+s_2x-s_3)\), with \(Q(t)=(t-a^2)(t-b^2)\). Put \(m_j=\int_{-1}^1 x^{2j}Q(x^2)\,dx/2\). The three moments are \(s_1m_1+s_3m_0=0\), \(m_2+s_2m_1=0\), and \(s_1m_2+s_3m_1=0\). If \(m_1\ne0\), then \(s_3=s_1s_2\): the cubic splits as \((x-s_1)(x^2+s_2)\), so its rational roots provide a third pair. The identity \(m_2+s_2m_1=0\) contradicts the symmetric modulo-32 obstruction above. If \(m_1=0\), then \(m_2=0\), so adjoining any rational third pair contradicts the same obstruction.
+
+With a midpoint and one pair, write \(P=x(x^2-u)(x^4-s_1x^3+s_2x^2-s_3x+s_4)\), \(u=a^2\). For \(Q(t)=t-u\), the zeroth and second moments give a homogeneous system for \(s_1,s_3\) with determinant up to sign
+\[
+ m_1m_3-m_2^2 = \frac{4}{33075}(15-70u+63u^2).
+\]
+Its discriminant \(1120\) is not a rational square. Thus the quartic is even, and the two resulting pairs again contradict the symmetric obstruction. No positivity of weights or location of nodes is used.

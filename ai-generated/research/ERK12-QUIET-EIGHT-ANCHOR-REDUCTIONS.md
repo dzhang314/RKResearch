@@ -627,3 +627,113 @@ The [common exact runner](erk12-quiet-eight-anchor-raw11-equal-living12-affine-n
 \[
  \texttt{quiet eight living11 equal closure 784 [208, 128] [4, 8, 8, 288] [(113, 15, 29), (113, 7, 56), (101, 17, 100)] [113, 14, 41, 13, 74, 111, 21]} .
 \]
+
+## Quiet eight anchors: different-clock mixed 11/12 retain two actual taps from physical10
+
+**Scope.** Keep the exact real strict aligned order-12 width-19 quiet proper nonlocal/two-escape full-fourth length-three chart: wholly raw fifth, true terminal spill, original quiet living15/active raw16, \(n=8,s=3\), and **distinct** actual mixed checkpoint 13/14 (active living \(g\), active raw \(x=q_*\), either order). Assume actual 11/12 consist of one quiet living and one raw at **different** reflected clocks. Then their actual adjacent tap is zero; in their permissible order **living11 at \(c\), raw12 at \(r\)**, physical10 cannot have clock \(c\); if it has clock \(r\), it must be raw and a legal swap reaches the **open** equal both-raw 11/12 chart. Otherwise \(s\notin\{c,r\}\) and both \(A_{11,10},A_{12,10}\) are nonzero. This is a strictness obstruction to a further local swap, not exclusion of the residual tableau. Use only the independently checked exact mixed-equality proof and the tracked two-quiet-live and two-different-raw reductions, without a new checker. This supersedes the withdrawn equality-dependent sentence of `9a9bea1d`; it does not use the proposed all-equal mask.
+
+### The adjacent swap and the nonzero quiet fifth read
+
+Use the calibrated \(D=AY-YA-A^2,\ S=VA,\ K=SA\) as above. The distinct checkpoint pays \(A_{14,13}=0,\ VD=0,\ S\) through12 and \(K\) through11. If 12 is quiet living at \(c\), the affine accessory of the genuine \(SD\in L_6=hP_4+\sigma P_1\) vanishes at \(a\) by \(Dv_0=0\), and at \(c\) by the literal \((SD)_{12}=0,\ h_{12}=0,\ \sigma_{12}\ne0\). Its remaining \(hP_4\) part has five strict active zeros \(a,x,g,u,t\). Thus \(SD=0\), so \(0=(Y_{11}-c)S_{12}A_{12,11}\) earns the literal adjacent zero, with \(S_{12}=\beta_cL(c)\ne0\). Swapping 11/12 now preserves strictness and the entire 13–19 block. It acts by simultaneous permutation on every rooted evaluation, row and flag space, without changing any clock or weight.
+
+In canonical living11/raw12 order, whether obtained by this swap or original, raw12 is active. Otherwise its literal \(K_{12}=0\) implies \(\sigma_{12}=0\); the resulting literal \(U\)-axis has genuine advance in \(F_5\), with six earlier distinct nonzero active head reads killing its quadratic head part. It has no later quiet raw support in \(U\), so the stage would be unused, contrary to the width-eighteen floor. Thus \(r\) is distinct from \(a,x,g,u,t\). Take any nonzero genuine \(f\in E_5\) clearing through10. The true \(Df\in F_7\) clears through11; five \(b_{\mathrm{out}}Y^j\) moments kill the five remaining living reads \(g,a,u,t,19\), and the three \(hP_2\) moments kill the remaining distinct active raws \(r,x,a\). Hence \(Df=0\).
+
+If \(f_{11}=0\), then its scalar \(p\) clears \(1,b,c\), with \(b\) the other earlier quiet living clock, and its true \(Af,A^2 f\) clear through12 and14 respectively (the latter uses the actual \(A_{14,13}=0\)). All quiet raws and five distinct active raw heads are through10. These are precisely the hypotheses used in the tracked two-different-raws proof **from “An actual nonzero tail coefficient and one forced clock” onward**: the \(hP_2\) separation supports \(A^2f\) on \(15,T\), the \(\alpha=0\) step uses the \(\tau\) read at an earlier proper zero and four earlier active heads, and the mask \(Q_4\) has no earlier \(p\)-read. The two scalar zeros \(b,c\) give its same padded moment determinant, already contradicted at the fixed 113 place. No fact that physical11 was raw is used after those supports are obtained. Therefore \(f_{11}=p(c)\ne0\), and the actual read \((Df)_{12}=(c-r)A_{12,11}f_{11}=0\) earns the adjacent zero also in this orientation. In particular the fifth kernel through10 is a line. The nonzero \(p(c)\) is exactly why the settled both-raw scalar proof does **not** simply transfer to the whole mixed case.
+
+### What can and cannot move through physical10
+
+After the earned adjacent zero, \(K\) stops through10. The claimed \(SD=0\) also holds in the original living11/raw12 orientation: \(SD\) and \(H=VYD\) belong to \(L_6\), have the genuine accessory root \(a\), and have strict zeros at the five active labels \(a,x,g,u,t\). This is a common line (an accessory-free \(hP_4\) member has five roots). The true \(H_{12}=(r-g)(r-x)S_{12}\ne0\), while \((SD)_{12}=0\). Thus \(SD=0\). Here \(S_{11}=\beta_cL(c)\) and \(S_{12}=h_{12}(r-a)\kappa_R(r-x)\) are both nonzero. On the genuine column10, \(KA\) has zero read and
+\[
+ 0=S_{11}(s-c)A_{11,10}+S_{12}(s-r)A_{12,10},\qquad s=Y_{10}.
+\]
+This is a constraint on the two actual incoming-to-later taps.
+
+- If \(s=c\), then \(A_{12,10}=0\); together with \(A_{12,11}=0\) this permits the block order \([12,10,11]\). Actual10 was raw (genuine living clocks are distinct). This makes the new 11/12 a raw/living equal pair at \(c\), excluded by the exact mixed-equality proof.
+- If \(s=r\), then \(A_{11,10}=0\); interchange 10/11. If 10 lives, the new living11/raw12 are equal at \(r\), excluded by the exact mixed-equality proof. If 10 is raw, the new 11/12 are equal **both raw**, a separate unresolved chart. The swap retains the original \(A_{12,10}\), now the actual 12←11 tap, and does not assume it zero.
+- For \(s\notin\{c,r\}\) one of the two coefficients vanishes iff both do. If both vanished and 10 were raw, the order \([11,10,12]\) would give the settled distinct both-raw pair. If 10 lived, the order \([12,10,11]\) would give the settled two quiet lives; it is legal since raw12 has both earlier taps in this block zero. Thus **both actual taps are nonzero**. Either attempted transposition across physical10 would create a nonzero entry above the diagonal.
+
+These permutations fix the literal origin, inlet, terminal and the full checkpoint/right block; they preserve the real chart and do not tamper with any retained tap. The remaining cases are the actual \(s\notin\{c,r\}\) branch with both taps present and the \(s=r\), raw10 branch reduced to the separate equal both-raw chart. Neither is a previously excluded tableau chart.
+
+## Quiet eight anchors: the actual stage-15 checkpoint taps and the preceding pair
+
+**Scope.** The tracked real strict width-19 ordinary ERK12 quiet proper nonlocal/two-escape full-fourth length-three bank, wholly raw fifth, true terminal spill, original quiet living15/active raw16, eight anchors and three active preterminal anchors. The actual distinct checkpoint 13/14 is active living \(g\) and active raw \(x=q_*\), in either order. First recover both nonzero actual taps into 15 from this checkpoint, independent of 11/12. In the two remaining early layouts, the same data and one genuine commutator read recover the preceding two taps into 15 as well. This is a proof-only necessity, not an exclusion or a determination of the free clocks. No withdrawn equal-mask argument is used.
+
+Use reflected \(Y=1-C\), \(\beta=b_{\rm out}Y\), \(D=AY-YA-A^2\), \(a=Y_{15}=Y_{16}\), \(u=Y_{17}\), \(t=Y_{18}\). The actual tail gives \(A_{14,13}=0\), distinct \(x,g,a,u,t\), and the five literal active \(h\)-reads there (at \(a\) the active coordinate is raw16). The other later coordinates are quiet ordinary15 at \(a\), with \(\sigma_{15}\ne0\), and terminal \(T=e_{19}\), with \(\beta_T=h_T=0\) but \(b_{19}\ne0\). The calibrated actual row is
+\[
+ S=VA=\beta L+h(Y-a)\kappa_R(Y-x),\qquad
+ L(Y)=Y(Y-a)^2/4 ,
+\]
+where \(\kappa_R\ne0\), \(S_g=S_u=S_t=0\) at the literal checkpoint/later lives, and \(\beta_a:=\beta_{15}\ne0\).
+
+### The canonical genuine sixth and its two paid advances
+
+Put \(P(Y)=(Y-g)(Y-u)(Y-t)\), \(B(Y)=(Y-x)(Y-a)P(Y)\). On the five actual active suffix sites prescribe \(z_i=1/[h_i B'(i)]\), denoting a read by its clock \(i\). Set all coordinates through12 and the terminal to zero; choose the actual quiet15 coefficient to make \(\sigma z=0\). The barycentric identities give \(hP_3 z=0\) (four powers). Hence this *literal* column is in \(E_6=\operatorname{Ann}(hP_3+\mathbb R\sigma)\), by the true adjoint equality, without assuming a fit to other columns.
+
+The actual \(Az\in E_7\) clears through14 by strictness and \(A_{14,13}=0\). The genuine \(hP_2 Az=0\) tests kill the three later distinct active reads at \(a,u,t\), with budget \(2+2+7=11\). Thus
+\[
+                            Az=\alpha e_{15}+\gamma T.
+\]
+For \(1\le j\le4\), ordinary rooted pairing and scalar Fubini give
+\[
+       \beta Y^j z=(j+1)\beta Y^{j-1}Az=(j+1)\alpha\beta_a a^{j-1}.
+\]
+Both sides have cost \(7+j\le11\). Indeed if \(p_z\) is the true scalar model, the primitive model is \(\int_Y^1p_z(s)\,ds\), whose \(Y^j\)-integral is the \(Y^{j+1}p_z\)-integral divided by \(j+1\). This uses no wholly raw sixth or seventh premise.
+
+For \(i\in\{g,u,t\}\) let \(\ell_i\) be its cardinal on \(a,g,u,t\). The actual \(\beta\)-support of \(z\) is on these four sites. Test the previous equations with the coefficients of \(Y\ell_i\); then
+\[
+ i\beta_i z_i=\alpha\beta_a a\ell_i'(a)
+             =-\frac{\alpha\beta_a a P(a)}{(i-a)^2P'(i)}.
+\]
+Meanwhile the literal \(S_i=0\) and the prescribed \(h_i z_i\) give
+\[
+ i\beta_i z_i=
+ -\frac{i\kappa_R(i-a)(i-x)}{L(i)B'(i)}
+ =-\frac{4\kappa_R}{(i-a)^2P'(i)}.
+\]
+In particular \(\alpha=4\kappa_R/[\beta_a aP(a)]\ne0\). The factors at \(x\) cancel here; the three choices give the same amplitude, not incompatible equations.
+
+Also \(Dz\in F_8\) by the exact scalar primitive identity, and its real read is zero through14 by the same actual cut and support. Its four ordinary moments \(b_{\rm out}Y^j Dz=0\) for \(j=0,\dots,3\), of cost \(8+j\le11\), separate the four remaining weighted reads \(a,u,t,19\). The only remaining possible raw read is literal16, killed by the true \(h\,Dz=0\) of cost \(2+8\le11\). Thus \(Dz=0\) globally. At physical15, \(A^2z\) has zero read since \(Az\) clears through14. Writing \(A_{15,i}\) for the tap from the actual checkpoint site of clock \(i\), the two genuine stage-15 equations are
+\[
+ A_{15,g}z_g+A_{15,x}z_x=\alpha,\qquad
+ (g-a)A_{15,g}z_g+(x-a)A_{15,x}z_x=0.
+\]
+Consequently \(A_{15,g}z_g=\alpha(a-x)/(g-x)\) and \(A_{15,x}z_x=\alpha(g-a)/(g-x)\); both are nonzero.
+
+### The two preceding taps use the same nonzero determinant
+
+Now take either canonical **different-clock living11/raw12** from the preceding swap argument, or **equal-clock both raw**, with \(c=Y_{11}\), \(r=Y_{12}\). In the distinct layout the earned \(A_{12,11}=0\), \(f_{11}\ne0\) and \(Df=0\) for any nonzero true fifth \(f\) clearing through10 are the first part of that proof. The six actual \(hf\)-pools on \(r,x,a,g,u,t\) have common barycentric numerator \(\rho\ne0\): otherwise all active reads clear, \(Kf=KYf=0\) through10 separate the two quiet ordinary reads \(a,c\) using \(K-\beta M\) on \(E_6\), and only the forbidden \(T\) remains. Thus \(f_{12}\ne0\) also.
+
+For the equal **both-raw** layout, the same literal unused-axis test makes 12 active: if quiet then \(K_{12}=0\) pays \(\sigma_{12}=0\), placing its axis in \(U\); six earlier nonzero active heads and no later quiet raw make the stage unused. Actual11 is quiet by distinctness of active raw labels. If \(\sigma_{11}=0\), five earlier nonzero heads and no later quiet raw apply the same deletion to 11. Hence \(K_{11}=s_*\sigma_{11}=S_{12}A_{12,11}\ne0\). The same six \(hf\)-pools have \(\rho\ne0\): if they cleared, \(K(Y-r)f=0\) with its actual \(\beta M\) compensation would kill quiet ordinary15, and \(Kf=\beta M f=0\) would kill raw11 by \(K_{11}\ne0\). The terminal alone cannot belong to \(E_5\). Thus \(f_{12}\ne0\). Here \(Df\in F_7\) clears through12 because the actual 11/12 clock difference vanishes and \((Af)_{11}=0\), irrespective of the nonzero tap. Its five ordinary moments kill later living \(g,a,u,t,19\), and \(h,hY\) kill later raws \(x,a\), giving \(Df=0\). If \(f_{11}=0\), then \((Af)_{12}=0\) while \((Df)_g=(r-g)A_{g,12}f_{12}\ne0\). Indeed the real \(S,VD\) equations and \(A_{14,13}=0\) give \(A_{g,12}=(r-x)S_{12}/[(g-x)V_g]\ne0\). This proves \(f_{11}\ne0\) in this layout independently of any proposed equal-pair closure.
+
+Write \(F=f_{11}\), \(G=f_{12}\), \(\eta=(Af)_{12}\). For the already recovered checkpoint taps define
+\[
+ \mathcal P=(Af)_{15}-\sum_{i=g,x}A_{15,i}f_i,\qquad
+ \mathcal Q=\sum_{i=g,x}A_{15,i}\bigl[(Af)_i-(i-a)f_i\bigr].
+\]
+All \(i=g,x\) reads denote the actual checkpoint coordinates. The true sixth read \((Af)_{15}\) may be taken from \(J_{\leftarrow}p(a)-J_{\leftarrow}p(b_*)\tau_a/\tau_{b_*}\), with \(p\) the genuine scalar of \(f\), \(J_{\leftarrow}p(Y)=\int_Y^1p\), and \(b_*\) an earlier quiet living site whose nonzero true \(\tau\)-read fixes the alias since \((Af)_{b_*}=0\). The earlier active \(Af\)-reads may be used directly; alternatively their true numeric affine ratio to \(f\) is fixed at \(r,g\) by \((Af)_{12}=\eta\) and \((c-g)(Af)_g=A_{g,12}[\eta+(c-r)G]\). That ratio exists by the five earlier distinct active raw zeros and the actual degree-five/six restrictions. No formula assumes \(c\ne x\).
+
+The strict read of \(Af\) at 15 and the genuine \(Df_{15}=0\), respectively, are
+\[
+ \begin{aligned}
+ F A_{15,11}+G A_{15,12}&=\mathcal P,\\
+ (c-a)F A_{15,11}+[(r-a)G-\eta]A_{15,12}&=\mathcal Q .
+ \end{aligned}
+\]
+The true two-step term from physical12 is retained. The determinant is \(-F[\eta+(c-r)G]\ne0\): in the different-clock case \(\eta=0\), \(c\ne r\), \(G\ne0\); in the equal both-raw case \(c=r\) and \(\eta=A_{12,11}F\ne0\). Thus
+\[
+ A_{15,12}=\frac{(c-a)\mathcal P-\mathcal Q}{\eta+(c-r)G},\qquad
+ A_{15,11}=\frac{\mathcal P-G A_{15,12}}{F}.
+\]
+This recovers actual coefficients from the stated true reads without a scan, and does not assert either coefficient itself is nonzero.
+
+### What the earlier fits alone do not fix
+
+On the prefix through14 an \(E_5\) column's active restriction is a polynomial of degree at most five (real cubic head and \(wP_2\) bank). If that prefix restriction is supported just at 13/14, it has six distinct earlier active raw roots, so both checkpoint reads vanish. Thus the rows \(\xi\) supported through14 and killing \(E_5\) project onto arbitrary pairs of checkpoint coefficients. In the two specified 11/12 layouts the restriction ranks through10 and through12 are 10 and 11: the through10 kernel is a line detected by \(f_{11}\ne0\). Hence the unique left-null direction on the prefix through12 projects nontrivially onto 11/12 and is there proportional to \((G,-F)\); otherwise it would be a left-null on the full-rank prefix through10.
+
+For either choice of \(\xi\), make the exact strict row variation
+\[
+ \Delta=(e_{15}+\eta_u e_{17}+\eta_t e_{18})\xi,\quad
+ b_{17}\eta_u=\frac{b_{15}(a-t)}{t-u},\qquad
+ b_{18}\eta_t=\frac{b_{15}(u-a)}{t-u}.
+\]
+It satisfies \(b\Delta=\beta\Delta=0\). The variation \(A+\varepsilon\Delta\) preserves the clocks and all actual elementary columns through \(E_6\) by \(\Delta E_5=0\) and the rooted recursion. It preserves \(bA,\beta A,h\) and the earlier \(V,S,K,VD,H,SD\) fits: their defining left rows \(V,S,VY\) and earlier advances stop through14. The real \(Dv_0\) read is unchanged since \(v_0\) is supported on literal15 and \(Av_0\) strictly after it, outside the columns of \(\Delta\). With the first choice of row this can vary both checkpoint taps independently; with the second it fixes those taps and varies only the free preceding direction. The coefficient of this latter variation in \(Df_{15}\) is \(F[\eta+(c-r)G]\ne0\), with \((G,-F)\) normalization. This is a row-variation witness, **not** an order-12 tableau: it separates the earlier fits and rank from the newly paid grade-seven/eight conditions.

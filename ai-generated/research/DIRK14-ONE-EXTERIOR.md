@@ -1705,3 +1705,34 @@ In the existing degree-75 reverse \(\Xi\) base over \(\mathbb Z_{(1013)}\), reus
 Run `python -B ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py --reverse-exterior-pole` on the exact additive provider postimage. It reuses the same role producer and appends one receipt line. The prior row-eight wrapper accepts both the exact old pinned provider and this exact additive successor, with its legacy receipt unchanged. The first nonzero exterior degree is three by the paired-column chronology proof. No restriction on where the forward physical-seven mismatch goes next is inferred.
 
 The independent replay reproduced stdout SHA-256 `d268895de2a9dc9be6a3627234b9a4f4804d0304ee58382e2dbb85ce5ca046ef`. Both old supplier modes and the old seeded row-eight replay retain their previous output byte-for-byte.
+
+## The reverse Xi cubic has only two physical reads
+
+**Result.** Keep the real width-twenty ordinary order-fourteen unpinned one-exterior carrier of the saturated two-copy census: forward one-block cubic with rank-four fifth, rank-two \(K_+\) and a genuine fifth-only axis; reflected one-block cubic with rank-three fifth. The original unnormalized reflected cubic \(d_-\) is supported exactly at its original live head \(19\) and one original dead row \(r<19\) at that clock, with opposite nonzero values. Every true forward sixth vanishes at \(r\). Once the actual immediate reverse fifth proper passive has been paid, the entire physical suffix \(14,\ldots,20\) is therefore forward sixth-clean, even if it contains one originally dead row. This conclusion does not exclude the two-copy case.
+
+### A genuine rooted local square debit
+
+Let \(u=1-c_{19}\) be the reflected head clock and \(D_u\) its original physical dead coordinates. There is exactly one original live site at \(u\), namely the real head \(19\). Let \(\mu=d_-|_{D_u}\) and \(a=\dim K_{+,u}\). The true reflected local total gives
+\[
+                      \sum_{i\in D_u}\mu_i=-(d_-)_{19}\ne0 .
+\]
+In the saturated census, the dead block has dimension \(a+2\) (the reflected cubic line contributes one axis at \(u\)). Its forward subspace \(B=K_{+,u}+\mathbb R\,z_{+,u}\) has dimension \(a+1\); independence of the last direction is the nonzero local cofactor read in that census. By the true \(5+3\) pairing against \(d_-\), \(B\) lies in the local kernel of \(\mu\), and so \(B=\ker\mu\).
+
+For any \(f,g\in B\) take actual original grade-at-most-five pure lifts \(k+\alpha z_+\) of their reads, with \(k\in K_{+,u}\). The lifts may have other dead-clock reads. Their original rooted product is a true pure of grade at most ten, and pairs to zero with the true unnormalized reflected cubic by \(5+5+3=13\). There is no contribution from another clock, since \(d_-\) has only this block. There is none at the live head, since both original lifts are forward sixth-silent there. Hence
+\[
+                        \sum_{i\in D_u}\mu_i f_i g_i=0
+                        \qquad(f,g\in\ker\mu).
+\]
+No reflected product or product of transported coordinates is being used.
+
+On the \(m\) nonzero coordinates of \(\mu\), the restriction of this kernel is the entire hyperplane of dimension \(m-1\) (extend by zero on the other coordinates). The displayed bilinear form is nondegenerate on these \(m\) coordinates, so total isotropy gives \(m-1\le1\). If \(m=2\), the vector \((\mu_2,-\mu_1)\) in this hyperplane has square value \(\mu_1\mu_2(\mu_1+\mu_2)\ne0\), by the true nonzero local total. Thus \(m=1\). Its unique physical coordinate is \(r\), and \(B=\ker e_r^{\mathsf T}\) on this block. All actual forward sixths \(K_++z_+\mathcal P_2\) have their local reads in \(B\), proving their silence at \(r\).
+
+### Original suffix and exterior readings
+
+In reflected chronology the literal terminal and actual head are originally weighted. The five paid successive proper passive seeds use distinct labels. Concentration of the true cubic changes a seed only at the head clock, and at an originally dead same-clock site its new seed is nonzero only if the original cubic read there is nonzero (the causal subtraction is at the actual cubic ratio). Thus any originally dead site among these five reads is exactly \(r\). Together with the original pointwise sixth silence on all live sites this gives the asserted whole physical suffix \(14,\ldots,20\).
+
+If the exterior fourth is active as proved above, its two opposite original reads give the additional actual row identity
+\[
+ A_{19,1}+A_{19,j}=A_{r,1}+A_{r,j},\qquad A_{19,j}-A_{r,j}\ne0
+\]
+for exterior \(1,j\). Indeed \(z_-\) is a nonzero scalar multiple of \(A^{\mathsf T}d_-\), and its exterior total is zero. If \(r<j\), triangularity makes \(A_{r,j}=0\) and the actual live tap \(A_{19,j}\) is nonzero. Neither the order of \(r,j\) nor vanishing of higher forward grades on this suffix is asserted.

@@ -2431,3 +2431,192 @@ by declaring the cubic positive or padding the
 old quadratic norm. No zero-total transfer,
 nonzero-\(\sigma\)-coefficient case, or whole
 one-core exclusion is claimed.
+
+## Pointwise-zero one-core, nonzero totals: an actual one-earlier fifth pivot
+
+**Exact scope.** Real strict aligned width-19 ordinary ERK12,
+proper nonlocal with the original active 15/16 pair and no
+local \(L_6\), wholly raw fifth, full rank-seven raw sixth
+spread, rank-one clock core \(U=F_2\), and **pointwise**
+\(h\odot v=0\) for \(v=Ad,\ d=Ac-c^{\odot2}/2\). Some
+numerical \(h\)-pool is nonzero. Use the audited shifted
+transfer above:
+the actual late cuts, \(E_5\) bijection through11, clean
+11 and 12 at distinct clocks, \((U_A)_{12}\ne0,\ U_AD=0\),
+and the two genuinely reconstructed early clean cubics.
+This closes only that precise pointwise-zero/nonzero-total
+one-core chart. The \(\sigma\)-normalized accessory case
+and the zero-total case remain open. The original
+zero-core three-primitive norm is **not** used.
+
+### 1. One earlier genuine column and a true sixth affine fit
+
+Write \(x=Y_{12},y=Y_{11}\) and
+\(G(Y)=F_0(1-Y)/(a-Y)=132(1-Y)\Pi_{\{c,d,u,t\}}(Y)\).
+Let \(H_3(Y)\) be the reconstructed **reflected** monic
+cubic of the first three nonorigin clean raws and
+\(H_4=(Y-1)H_3\). These are the four actual clean
+coordinates through10. In the both-living 13/14 case
+the preceding closed coefficient reconstruction gives
+the real unordered late raw pair \(x,y\); in the other
+tail case it gives the pair \(\{d,z_{\rm raw}\}\), with
+\(d\) living at 11 or 12. Each clean raw root of \(H_3\)
+is off the preterminal living grid and none is zero
+in forward clocks, so \(G\) is a unit modulo \(H_3\).
+
+Take the true \(f\in E_5\) with literal reads zero
+through9, \(f_{10}=1,\ f_{11}=0\). Its clean scalar
+profile is \(P=p+\eta G\) for its true fifth scalar
+polynomial \(p\) in reflected coordinates. Since 11/12
+are distinct and \((U_A)_{12}\ne0\), the actual
+adjacent \(U_AD=0\) gives \(K_{11}=0\) and then
+\(A_{12,11}=0\) by \(K_{11}=(U_A)_{12}A_{12,11}\).
+Thus \(K\) stops through10 and \(KA\) through9.
+Define
+\[
+ I(P)=\int_0^1 Y(\mathcal I M)(Y)P(Y)\,dY ,
+ \qquad (\mathcal I M)(Y)=Y^3(2Y^2-6aY+5a^2)/240 .
+\]
+The true cost-six row \(KA\) pairs to zero on this
+\(f\), hence \(I(p)=0\). It determines \(\eta=I(P)/I(G)\).
+Here \(I(G)=\beta_a(\mathcal I M)(a)G(a)\ne0\) by the
+actual Lobatto integration at total degree at most eleven.
+In particular \(P\not\equiv0\): otherwise \(\eta=p=0\),
+so \(f\in d+vP_2\) (its \(w\)-coefficient vanishes).
+It clears literal2 and at least four of the five quiet
+heads through9, since all quiet heads are through10;
+thus it would be zero, contrary to \(f_{10}=1\).
+
+On every clean node before15 the actual \(A f\)-read is
+\(Jp+G L_1\) with \(L_1\) affine by the true \(F_6\)
+projection, using the forward primitive
+\(Jp(Y)=\int_Y^1 p(t)\,dt\).
+On an actual earlier proper living node the same formula
+holds since \(G=0\). Because \(Af\) clears through10,
+the three actual nonorigin roots of \(H_3\) force
+\[
+ \mathcal R(p):= (Jp)\,G^{-1}\bmod H_3\quad\hbox{affine},\qquad
+          Af=Jp-G\mathcal R(p)\ \hbox{on clean 11/12}.              \tag{1}
+\]
+The latter equality follows because the affine head
+correction is fixed by those earlier actual reads; it
+is not a computed scalar primitive equated to a raw
+value without paying its correction.
+
+### 2. The real 10-type tests
+
+If actual10 is a quiet head, all four clean labels of
+\(H_4\) are through9 and the next clean label is \(y\)
+at 11. Thus \(P\) is a nonzero multiple of
+\(H_4(Y)(Y-y)\). The necessary quadratic-coefficient
+zero \([Y^2]\mathcal R(p)=0\) from (1) is the first
+exact test. No unknown clock of quiet10 is required.
+
+Otherwise actual10 is one of the three early clean
+raws, at a root \(z\) of \(H_3\); there was no proper
+living before11 by the two coefficient reconstructions.
+Put \(G_3=(Y-1)H_3/(Y-z)\). Then
+\[
+       P=(Y-y)G_3(A_0+A_1Y).
+\]
+The first necessary homogeneous row on \(A_0,A_1\)
+is \([Y^2]\mathcal R(p)=0\) after subtracting \(G\eta\)
+as above. A second row is the **actual** \(U_AD f=0\):
+\[
+  (U_A)_{11}(z-y)\,[Jp-G\mathcal R(p)](y)
+ + (U_A)_{12}(z-x)\,[Jp-G\mathcal R(p)](x)=0.                     \tag{2}
+\]
+Indeed \(Df\) clears through10. At 11 it reads
+\((z-y)A_{11,10}\); at 12 it reads \((z-x)A_{12,10}\).
+The chosen \(f_{11}=0\) and the actual \(A_{12,11}=0\)
+remove the two-component and two-step terms, respectively.
+Those taps are the actual \(Af\) reads, so (1) makes
+(2) the displayed exact scalar condition. One can use
+the whole degree-two \(\mathcal R\) in both columns
+of (2), since (1) cancels its top coefficient on
+the actual combination. The cleared \(2\times2\)
+determinant must be zero, with nonzero \((A_0,A_1)\).
+There is **no division** by \(U_{A,11}\) or \(U_{A,12}\).
+
+For completeness the weights in (2) can be recovered
+up to a common nonzero scale from the paid total-\(h\)
+hull. Write \(e=q_*\), \(\Pi_4=\Pi_{\{c,d,u,t\}}\),
+and let \(\beta^*_i=1/(\lambda_i\Pi_{\{a,c,d,u,t\}}'(i))\)
+on the five fixed proper labels, the true \(\beta\)
+pools up to a common factor. If 13/14 both live, \(x,y\)
+are both raw. From the measured hull
+\((Y-1)H_3(Y)(Y-x)(Y-y)\Pi_{\{a,c,d,u,t\}}(Y)\)
+the two usable weights after clearing are
+\[
+ \begin{split}
+   U_y^*&=(y-e)(x-1)H_3(x)\Pi_4(x),\\
+   U_x^*&=-(x-e)(y-1)H_3(y)\Pi_4(y).
+ \end{split}
+\]
+This clears the two simple raw denominators and cancels
+\(Y-a\) in \(\Pi_{\{a,c,d,u,t\}}\). If \(q_*\) is in the
+13/14 tail, write \(r=z_{\rm raw}\) for the other member
+of \(\{x,y\}=\{d,r\}\). Put
+\[
+   \Lambda(Y)=(Y-1)H_3(Y)(Y-d)(Y-r)(Y-e)\Pi_{\{a,c,u,t\}}(Y).
+\]
+The actual \(U_A(c)=0\) fixes the common \(\beta\)-scale
+relative to the \(h R_1\)-scale. The following are the
+true cleared weights for the two late roles:
+\[
+ \begin{split}
+ U_d^*={}&\Big[-(c-a)(c-e)\beta_d^* L(d)\Lambda'(d)
+       +\beta_c^* L(c)\Lambda'(c)(d-a)(d-e)\Big]\Lambda'(r),\\
+ U_r^*={}& \beta_c^* L(c)\Lambda'(c)(r-a)(r-e)\Lambda'(d).
+ \end{split}
+\]
+Indeed in unit \(hR_1\)-scale the scalar part is
+\(- (c-a)(c-e)\beta_i^* L(i)/
+[\Lambda'(c)\beta_c^*L(c)]\) at a proper live, and its
+\(h\)-part is \((i-a)(i-e)/\Lambda'(i)\).
+The common clearing is nonzero on the actual labels
+and both 11/12 orientations are tested without
+assuming that \(U_d\) is nonzero at 11.
+
+### 3. Bounded exact receipt
+
+The companion consumes the pinned tracked
+`ai-generated/research/erk12-nonzero-total-early-clean-replay.py`
+(SHA `529b956fa6e1d19544143b31dd353df131154609f57f811517024c77efa1491d`).
+It retains both reconstructed clock banks verbatim,
+with read-only capture of the already earned monic
+\(H_3\) and unordered-pair data, and retains both old
+receipts. It tests only the new \(KA\)-compensated
+primitive and actual \(U_AD\) row above.
+
+At the same \(p=283\) split, the both-living case has
+30 symmetric roles. For quiet10 take the multiplication
+norm in the monic quadratic of \(x,y\), with \(y\)
+the companion of \(x\). For clean10 additionally adjoin
+the independent monic cubic \(H_3(z)\), giving a
+finite-free rank-six algebra; the actual order among
+the other two cubic roots does not matter. The two
+nonzero norm products are \([131,101]\).
+For the \(q_*\)-tail case the late pair is already
+explicit; test both orders in all 60 proper roles.
+Quiet10 is scalar, and clean10 uses the one cubic
+extension for its \(z\). The two products over 120
+actual orientations are \([204,29]\).
+
+No split of these new quadratic or cubic rings into
+rational factors is presumed. The pinned unit
+reconstruction puts their coefficients in the
+valuation ring; primitive denominators and the checked
+\(G\)-inverse in the cubic quotient are units.
+Actual clocks reduce at an extension place because the
+root equations are monic. Their evaluated zero
+conditions would contradict the corresponding nonzero
+multiplication determinant. No unknown tableau entry
+is reduced.
+
+Thus the quiet and clean physical10 cases both fail
+in both surviving late inventories of the scoped
+transfer. This closes the pointwise-zero nonzero-total
+one-core slice only.
+
+To replay from this directory, run `python -B erk12-one-core-earlier-pivot-replay.py erk12-nonzero-total-early-clean-replay.py`. The earlier two output lines are unchanged, and the new line is `283 [30, 120] [[131, 101], [204, 29]]`. No exclusion is asserted for zero totals or for the other rank-one adjoint branch.

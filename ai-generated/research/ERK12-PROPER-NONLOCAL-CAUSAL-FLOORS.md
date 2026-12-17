@@ -2917,3 +2917,569 @@ reduces to 1. This forbids \(z=2q\) and closes the exact
 two-zero-measure normalized branch at the original fifth
 row. It is independent of all later 11–14 tests; their
 recorded exact receipts remain historical.
+
+## One core with zero accessory totals: both-living 13/14 require a nonzero actual twelfth advance
+
+**Exact scope.** Real strict width-19 ordinary aligned proper
+nonlocal ERK12, active mixed raw15/living16, no local \(L_6\),
+wholly raw fifth and full raw rank-seven sixth spread,
+\(U=F_2=\mathbb Rd_0\). Choose the actual accessory normalization
+\(\sigma=h\odot v,\ v=Ad_0\). Assume the numerical \(\sigma\)-pools
+are all zero but the numerical \(h\)-pools are not all zero.
+When actual13 and 14 both live, this excludes
+\((U_A)_{12}=0\), where \(U_A=VA\) is the original calibrated
+row. In particular its actual raw12 is not the affine pole
+\(q_*\). No claim on nonzero \((U_A)_{12}\), on the other
+13/14 statuses, or on pointwise \(h\odot v=0\).
+
+### The six raw labels and the true fifth prefix
+
+Use \(Y=I-C\); \(a=Y_{15}=Y_{16}\), \(c,d\) at the
+two earlier proper lives, \(u,t\) at 17/18, and \(o=1\)
+at literal origin. These are the six distinct preterminal
+Lobatto labels. The true \(h\)-neutral core is literal2
+and every other raw has \(h\ne0\). There are at most two
+such raws per label, and two at one label must have distinct
+\(v\): a raw local \(h,\sigma\)-neutral contrast would
+kill \(W+WY\), be pure by its preterminal living and terminal
+zeros, and lie in the invariant literal core. Thus zero
+\(\sigma\)-pools force five double labels of unequal nonzero
+\(v\), and a singleton \(\theta\) with zero \(v\), by the
+four \(\sigma v\) moments. The proof does not use zero
+total \(h\). Raw15 has \(v\ne0\) by the true inlet's
+nonzero \(\sigma\)-read and the zero living \(v\).
+
+Gauge the true \(w\) of \(F_5=\mathbb Rd_0+vP_2+\mathbb Rw\)
+by subtracting \(vP_2\) so that \(W(s)\), its raw value
+at label \(s\), is constant on each raw pair. As in the
+reviewed two-zero-measure census, the ratio of the
+\(\sigma w\)- to the \(\sigma v\)-pool at a double is
+the raw \(w\)-contrast divided by the \(v\)-contrast;
+the two former moments and four latter moments make that
+ratio quadratic. Raw \(W(a)\ne0\), since otherwise the
+local \(E_5+\mathbb RT\) restriction at the two raws
+and one live would have only scalar and \(v\) directions.
+Each double has nonzero raw \(h\)-sum \(H^{\rm r}_s\),
+since its zero \(\sigma\)-sum and differing \(v\) exclude a
+zero raw \(h\)-sum. The five \(hw\) moments therefore force
+a nonzero barycentric pool \(H^{\rm r}_sW(s)\) at all
+six raw labels, from the nonzero pool at \(a\).
+
+The actual marker \(F_0(C)\mathbf1-T\) in
+\(F_6=d_0+vP_3+wP_1\) has zero \(v\)-multiplier by
+comparing both raws at each of the five doubles. Its
+affine \(w\)-multiplier vanishes at \(a\). It is not
+identically zero, for that would put all the raw labels
+on the six preterminal nodes and kill every total \(h\)-pool
+by the ten scalar moments. It follows that the other five
+raw labels are off the preterminal grid, and their common
+raw values have the form \(W(s)=G(s)/\nu\), where
+\[
+        \Pi(Y)=(Y-c)(Y-d)(Y-u)(Y-t),\qquad
+        G(Y)=(Y-1)\Pi(Y),\qquad \nu\ne0 .
+\]
+There are therefore eleven distinct total \(h\)-labels,
+and all pools are nonzero and barycentric. In particular
+\(H_a^{\rm live}\ne0\): the original inlet is \(h\)-active.
+Let \(P_{\rm raw}\) be the monic hull of the six raw
+labels. The total hull is \(G P_{\rm raw}\). Comparing
+the two barycentric measures at the off-grid labels, then
+at \(a\), gives
+\[
+       H_a^{\rm r}W(a)=H_a^{\rm total}G(a)/\nu,\qquad
+                        W(a)\ne G(a)/\nu.                       \tag{1}
+\]
+No normalization of a physical pair's \(h\)-values is made.
+
+The true adjacent-tail gate pays \(A_{14,13}=0\) in
+this both-living case. Thus \(U_A\) stops through12 and
+\(K=U_AA\) through11. At all five proper lives \(K=U_A=0\).
+Write \(K=\beta M+hR+s_*\sigma\), \(s_*\ne0\), with \(R\)
+cubic, \(M=Y^2(6Y^2-15aY+10a^2)/120\), and
+\(U_A=\beta L+h(Y-a)R_1,\ L=Y(Y-a)^2/4\). As in the
+actual two-live cutoff, interpolation at those five lives
+gives the exact polynomial equality
+\[
+ -(Y-a)R=-4R_1 M/Y+\kappa_0\Pi,\qquad
+ \kappa_0=4R_1(a)M(a)/(a\Pi(a))\ne0.                             \tag{2}
+\]
+Here \(M/Y\) is a polynomial. At \(c,d,u,t\) this
+uses the actual ratio from \(U_A=0\), and at \(a\) both
+sides vanish.
+
+Suppose \((U_A)_{12}=0\). Raw12 cannot have clock \(a\),
+because its zero \(K\) and the zero \(K\) at raw15 would
+force their equal \(v\), forbidden in a double. Its reflected
+clock \(x\) is therefore \(q_*\), the root of \(R_1\).
+It is off the preterminal grid and \(x\ne0\), since \(R_1(0)
+\ne0\). Both \(R(x)\) and \(R(0)\) are nonzero by (2).
+Hence \(v_{12}\ne0\) by \(K_{12}=0\). Raw12 and raw15 are
+distinct split doubles; through11 three other doubles are
+completed, the singleton is present and all six raw labels
+are represented. The true \(E_5\) is therefore bijective
+through11: the three actual double contrasts kill the
+quadratic \(v\)-multiplier, the five off-grid raw zeros and
+literal origin kill \(P+\eta G/\nu\), and (1) at the
+earlier raw \(a\) kills \(\eta\). Literal2 detects \(d_0\).
+
+Take the true \(f\in E_5\) zero through10 with \(f_{11}=1\),
+with scalar \(P\) of degree at most five. Here \(P\ne0\):
+for a pure fifth, two completed doubles through10 force
+its \(w\)-coefficient zero, and at least four double labels
+are represented, killing its \(vP_2\); literal2 does the
+rest. The counts use only that the late active raws are
+11,12,15.
+
+### Five densities leave only raw unit11
+
+Now \(K\) stops through10. For \(y=Y_{11}\) the actual
+\((Y-y)U_A,Y(Y-y)U_A,K,YK,KA\) vanish against \(f\).
+Their true scalar densities, with the common factor
+\(\beta\) suppressed, are
+\[
+      (Y-y)L,\quad Y(Y-y)L,\quad M,\quad YM,\quad
+      \mathcal I M,\qquad
+      \mathcal I M(Y)=Y^3(2Y^2-6aY+5a^2)/240.
+\]
+The marks on \(U_A\) give \(hP_4\) corrections at worst;
+\(YW\subset L_6\); the original \(W\) correction kills
+the actual \(Af\in E_6\) when advancing \(K\), so the last
+primitive follows by the genuine weighted integration.
+Every cost is at most eleven, and the terminal \(\beta\)
+read and literal origin \(P\)-read vanish. These are
+equations on the five values \(\beta_s P(s)\) at proper
+labels.
+
+Divide the densities by the nonzero node \(Y\) and their
+constant scales. Put \(l=(Y-a)^2\), \(m=Y(6Y^2-15aY+10a^2)\),
+\(n=Y^2(2Y^2-6aY+5a^2)\). The pair \(m,Ym\) is
+independent modulo \(l\), since \(m(a)=a^3\ne0\); moreover
+\(n-(2Y-a)m=-10Y(Y-a)^3\). The five densities span all
+degree-at-most-four polynomials after division by \(Y\)
+unless \(y=0\) or \(y=a\), by evaluating the remaining
+quadratic factors \(Y-y,Y(Y-y),Y(Y-a)\) at \(y\).
+If full, this contradicts \(P\ne0\). The possibility
+\(y=a\) is excluded by the two zero raw \(K\)-reads at
+11 and 15. Thus \(y=0\).
+
+At \(y=0\), raw11 also has nonzero \(v\) since \(R(0)\ne0\).
+The four first densities after division by \(Y\) span
+\(YP_3\), by the same quotient argument. Hence
+\(\int_0^1 Y^{3+j}P(Y)\,dY=0\) for \(j=0,1,2,3\)
+by genuine Lobatto quadrature (the endpoint entries
+are zero and the maximum degree is eleven).
+With \(P(1)=0\), positivity for the weight \(Y^3(1-Y)\)
+makes this a rank-four condition on the degree-four
+quotient. Thus up to common nonzero scale
+\[
+        P(Y)=(Y-1)P_4(Y),\qquad
+        P_4=99Y^4-231Y^3+189Y^2-63Y+7 .
+\]
+
+### The actual critical early pair excludes the last unit
+
+Now \(0,x,a\) are three **distinct late split doubles**.
+The two completed doubles through10 have labels \(z_1,z_2\);
+let \(B_2=(Y-z_1)(Y-z_2)\). The \(v\)-multiplier of the
+prefix \(f\) is a nonzero multiple \(b_*B_2\): if zero,
+its five early off-grid zeros and (1) force \(f=0\).
+With \(F=P+\eta G/\nu\), the actual zero through10
+gives \(F=0\) at \(o,\theta,z_1,z_2\). Write
+\[
+     F=(Y-1)J_3 A_1,\qquad J_3=(Y-\theta)B_2,\quad \deg A_1\le1 .
+\]
+At off-grid split \(s=0,x\) let \(v_e(s),v_l(s)\) be
+the earlier and later actual \(v\)'s. The zero
+\(\sigma\)-pool gives
+\((\sigma v)_s=-H_s^{\rm r}v_e(s)v_l(s)\).
+The five \(\sigma v\)-pools are barycentric on the five
+double labels, while the six \(hw\)-pools are barycentric
+on these plus \(\theta\). Taking their ratio gives
+\(v_ev_l=-\zeta W(s)(s-\theta)\) for a common nonzero
+\(\zeta\). Actual \(K_{11}=K_{12}=0\) means
+\(v_l(s)=-R(s)/s_*\). The true earlier \(f\)-zero
+therefore gives
+\[
+        A_1(s)=b_*\mu(s-a)\quad(s=0,x)
+\]
+for a common nonzero \(\mu\): substitute \(F(s)=
+-v_e(s)b_*B_2(s)\), \(W(s)=G(s)/\nu\), and use (2)
+at these two nodes, where \(-4R_1(s)M(s)/s=0\).
+Thus \(A_1\) is a nonzero multiple of \(Y-a\).
+Evaluating \(F/(Y-1)\) at \(a\) fixes its \(G\)-multiple.
+Equivalently the three remaining off-grid clocks
+\(\theta,z_1,z_2\) are roots of the fixed cubic
+\[
+            J_a(Y)=\frac{P_4(Y)\Pi(a)-P_4(a)\Pi(Y)}{Y-a}.         \tag{3}
+\]
+
+The checked true first-four front and critical donor
+hull from the stage-five donor section above now pay the decisive chronological
+constraint. Physical4 and 5 have the same clock
+\(c_4=c_5=2c_3\). This **completed raw double** is one of
+\(z_1,z_2\); it cannot be one of the three split late
+labels. The physical3 reflected clock is therefore one
+of \(0,a,x\) or a root of (3), and the physical4 reflected
+clock would be \(2Y_3-1\), also a root of (3).
+
+The fixed split-113 check excludes these four possibilities:
+\(J_a(-1)\), \(J_a(2a-1)\), the cubic resultant with
+\(J_a(2Y-1)\), and the homogeneous evaluation at
+\(2x-1\) for \(x=aut/[(a-u)(a-t)+ut]\) are all nonzero.
+It checks \((5,7),(5,29),(5,1),(30,11)\) as count/product
+pairs. The homogeneous evaluation clears the cubic
+denominator before reduction; only the proper Lobatto
+roots at a common extension place enter. Run `python -B erk12-normalized-sigma-zero-living-tail-pole-replay.py` from this directory; no arguments are needed. Hence actual \((U_A)_{12}=0\)
+cannot occur in this exact both-living normalized
+\(\sigma\)-zero/nonzero-total-\(h\) branch.
+
+## One core, zero accessory pools / nonzero total h: the remaining both-living tail
+
+**Exact result.** Keep real strict aligned width-19 ordinary ERK12,
+proper nonlocal active mixed raw15/living16, no local \(L_6\), wholly
+raw \(F_5\), full raw rank-seven \(F_6=F_5+CF_5\), and
+\(U=F_2=\mathbb R d_0\). Use the actual normalization
+\(\sigma=h\odot v,\ v=Ad_0\). All numerical \(\sigma\)-pools are zero
+and the numerical \(h\)-pools are not all zero. If both actual
+13 and 14 live, the true \((U_A)_{12}\ne0\) case is excluded,
+for both distinct and equal actual 11/12 clocks. Together with
+the separate zero-advance proof above, the exact both-living
+tail is impossible. The other actual 13/14 inventories and the
+pointwise-zero \(h\odot v=0\) chart are not included.
+
+### 1. Shared actual grades and one fifth with a nonzero scalar
+
+Use the common census and calibration of \(228ff43f\), through
+its equation (2), **before** its assumption of zero advance.
+Write \(Y=I-C\) and \(a,c,d,u,t\) for the five proper reflected
+living labels: \(a\) is the original 15/16 pole, \(c,d\) are
+13/14, \(u,t\) are 17/18. There are five raw doubles with
+unequal nonzero \(v\), and one other raw singleton \(\theta\)
+with \(v=0\). Every exterior raw is \(h\)-active, all live
+\(v\)-reads are zero, and the only raw label on the preterminal
+Lobatto grid is \(a\). The gauged true fifth \(w\) reads
+\[
+ \frac{G(s)}{\nu}\quad\text{at every off-grid raw},\qquad
+ G(Y)=(Y-1)\Pi(Y),\quad \Pi(Y)=(Y-c)(Y-d)(Y-u)(Y-t).
+\]
+Its \(a\)-raw value differs from \(G(a)/\nu\), by the actual
+\(hw\) and total-\(h\) barycentric comparison (1) of that proof.
+The actual \(v_0\) at the proper inlet has
+\(h v_0=Dv_0=0\), \(\beta v_0\,\sigma v_0\ne0\).
+The common adjacent-tail calibration gives \(VD=0\),
+\(A_{14,13}=0\) literally, and \(V,U_A=VA,K=U_AA\) stopping
+through14, 12, 11, respectively. In particular \(K_{12}=K_{15}=0\).
+Set \(\beta=bY,\ D=AY-YA-A^2\) and
+\[
+ \begin{split}
+ V&=(Y-a)\big[\beta(Y-a/2)+\theta_Vh\big],
+       &\theta_V&=1-a/(2t),\\
+ U_A&=\beta L+h(Y-a)R_1,
+       &L&=Y(Y-a)^2/4,\\
+ K&=\beta M+hR_3+s_*\sigma,
+       &M&=Y^2(6Y^2-15aY+10a^2)/120,\qquad s_*\ne0,\\
+ R_0&=D_0Y-N_0,\quad D_0=(a-u)(a-t)+ut,\quad N_0=aut,
+       &R_1&=-R_0/[4t(a-2u)] .
+ \end{split}
+\]
+The exact polynomial identity from the actual five living reads is
+\[
+ G_*:=-(Y-a)R_3=-4R_1M/Y+\frac{4R_1(a)M(a)}{a\Pi(a)}\Pi .
+ \tag{1}
+\]
+The affine pole \(q_*=N_0/D_0\) is finite and off
+\(0,1,a,c,d,u,t\) by the previously checked calibration guards;
+\(G_*(q_*)\ne0\) by (1).
+
+Assume nonzero \((U_A)_{12}\) and put \(x=Y_{12},y=Y_{11}\).
+The two zero \(K\)-reads at 12 and 15 forbid \(x=a\), because the
+two raw \(v\)-reads within a double cannot be equal. In particular
+\(x\) is off the preterminal grid and \(R_1(x)\ne0\).
+Both true rows \(H=VYD\) and \(U_AD\) are in
+\(L_6=hP_4+\sigma P_1\). Their \(\sigma\)-multipliers vanish at
+\(a\) by applying the original \(Dv_0=0\) to \(VY\) or \(U_A\).
+Their \(h\)-multipliers vanish at the five proper lives: both rows
+stop through12 by the original support and \(A_{14,13}=0\),
+while \(\sigma\) vanishes on each living stage. Thus both rows
+are multiples of \((Y-a)\sigma\). The real 13/14 taps and
+\(VD_{12}=0\) give
+\[
+ H_{12}=(x-c)(x-d)(U_A)_{12}\ne0 .
+\]
+Hence \(H=\ell(Y-a)\sigma,\ \ell\ne0\), the real \(v_{12}\ne0\),
+and the zero \((U_AD)_{12}\) implies \(U_AD=0\). No adjacently
+co-clock tap has been erased.
+
+The labels \(a,x\) are therefore different split raw doubles,
+with one prior member apiece through11. The restriction of true
+\(E_5\) through11 has rank eleven. Indeed a zero restriction of
+\(P+vB+\eta w+\xi d_0\), \(\deg P\le5,\deg B\le2\), has three
+completed raw double contrasts through11, killing \(B\). The five
+off-grid zero reads and literal origin kill \(P+\eta G/\nu\).
+The other raw \(a\) read, using its differing \(w\)-value, kills
+\(\eta\); literal2 kills \(\xi\). Choose true \(f\in E_5\)
+zero through10 with \(f_{11}=1\). Its scalar \(P\ne0\):
+through10 at least two doubles are completed, and at least four
+different double labels have a raw read. If \(P=0\), completed
+contrasts force a quadratic \(B\) with their two roots, and a
+zero read there gives \(\eta=0\) since that double has nonzero
+\(w\). At least four labels with nonzero \(v\) then kill \(B\);
+literal2 finishes. Also \(P(1)=0\), from literal origin.
+
+All following supported density tests act on this real \(f\).
+The \(Y\)-marks on \(U_A\) have degree at most two, and those on
+\(K\) degree at most one, so their corrections are annihilators
+of \(E_5\). For \(KA\) and \([V(Y-c)(Y-d)]A\), the correction
+before advancing is in \(W=hP_3+\mathbb R\sigma\), annihilating
+actual \(Af\in E_6\). Scalar integration and the genuine
+\(\beta\)-moments give the density primitive
+\(\mathcal I Q(Y)=Y^{-1}\int_0^Y zQ(z)\,dz\). Every pairing
+has absolute cost at most \(5+6=11\). The scalar tests thus act
+on five values \(\beta_sP(s)\) at the proper living labels
+(literal terminal has \(\beta_{19}=0\), and \(P(1)=0\)).
+Their weights are nonzero. Ordinary exact quadrature on these
+Lobatto labels including the two endpoints may also be used:
+the largest weighted polynomial degree below is eleven.
+
+### 2. Distinct actual 11/12: an affine clock pencil, then the early donor
+
+If \(x\ne y\), the actual adjacent \(U_AD=0\) reads
+\((U_A)_{12}(y-x)A_{12,11}=0\), so \(A_{12,11}=0\) and \(K\)
+stops through10. The \(K_{11}=K_{15}=0\) contrast forbids
+\(y=a\); hence \(y\) is off the preterminal grid. The same
+real two-tap comparison gives \(H_{11}=(y-c)(y-d)(U_A)_{11}\).
+With \(\lambda=\ell/s_*\ne0\), at \(s=x,y\) it says
+\[
+ J_*(s)=\lambda G_*(s),\qquad
+ J_*(Y)=(Y-c)(Y-d)(Y-a)R_1(Y).
+ \tag{2}
+\]
+In particular \(y\ne q_*\) and both \(R_1\)-values and
+both \(v\)-reads at the two late raws are nonzero. Thus
+\(a,x,y\) are three different late split doubles.
+
+The five actual rows supported through10 are
+\[
+ K,\quad YK,\quad KA,\quad (Y-x)(Y-y)U_A,\quad [V(Y-c)(Y-d)]A .
+\]
+The last kills the 13/14 reads and then uses the **actual**
+\(A_{12,11}=0\). Their densities are
+\(M,YM,\mathcal I M,(Y-x)(Y-y)L,\mathcal I P_4\), where
+\(P_4=(Y-c)(Y-d)(Y-a)(Y-a/2)\).
+For the coefficient calculation divide each proper-node column
+by its nonzero \(Y\), and set
+\[
+ l=(Y-a)^2,\quad m=Y(6Y^2-15aY+10a^2),\quad
+ n=Y^2(2Y^2-6aY+5a^2),\quad
+ Q=\frac{2Y^2+(a-3c-3d)Y+3cd}{12}.
+\]
+Modulo \(l\), \(m,Ym\) span the two residues since \(m(a)=a^3\).
+Direct polynomial identities give
+\[
+ n-(2Y-a)m=-10lY(Y-a),\qquad
+ \frac{\mathcal I P_4}{Y}+\frac{a-c-d}{120}m=lQ.
+ \tag{3}
+\]
+The four fixed densities are independent: after the quotient,
+\(Q\) and \(Y(Y-a)\) are independent, as \(Q(0)=cd/4\ne0\).
+All five densities cannot be independent since \(P\ne0\).
+Thus the monic pair hull must be
+\[
+ E(Y)=(Y-x)(Y-y)=(1-r)Y(Y-a)+r(Y-c)(Y-d)
+               =Y^2-SY+C_0,\quad
+ S=a(1-r)+r(c+d),\quad C_0=rcd.                         \tag{4}
+\]
+Here \(r=xy/(cd)\) and \(r\ne0,1\): otherwise the roots
+would be \(0,a\) or \(c,d\), inconsistent with the off-grid
+pair and \(x,y\ne a\). In particular \(x,y\ne0\).
+
+The same four fixed rows fix \(\widetilde P=P/(Y-1)\) up to
+one nonzero scale. Equivalently its coefficients are the
+alternating maximal minors of the four-by-five matrix
+\[
+ \left[\int_0^1 Y^{i+1}(Y-1)\varphi(Y)\,dY\right]_
+ {\varphi=M,YM,\mathcal I M,\mathcal I P_4;\ 0\le i\le4},
+ \tag{5}
+\]
+by ordinary Lobatto quadrature and the nonzero proper weights.
+The endpoints give zero and the maximum integrand degree is
+eleven. Evaluation of the degree-four quotient at five
+distinct proper nodes is invertible, so its kernel is the
+same as for the four actual density rows.
+
+At a root \(s\) of (4), \((s-c)(s-d)=(r-1)s(s-a)/r\).
+Substitute in (2). Cancellation only of actual nonzero
+\(s,r,r-1\) and fixed scales gives proportional remainders
+modulo \(E\) of
+\[
+ J_2=(Y-a)^2R_0(Y),\qquad
+ G_2=-rR_0(Y)(6Y^2-15aY+10a^2)
+       +\frac{R_0(a)a^3}{\Pi(a)}(r-1)(Y-a)(Y-u)(Y-t).
+ \tag{6}
+\]
+The determinant of their two linear remainder columns is
+exactly divisible by \(r\): at \(r=0\) both vanish at \(a\),
+a root of \(E\). Its degree is at most three. Indeed determinants
+of remainders of \(1,Y,Y^2,Y^3\) are, up to sign,
+\(1,S,S^2-C_0,C_0,C_0S,C_0^2\), and the second cubic is
+affine in \(r\). Thus the actual \(r\) zeros an exact polynomial
+\(T\) of degree at most two after removing \(r\).
+
+For the true \(f\), the two completed early double labels
+\(z_1,z_2\) give \(B=b_*(Y-z_1)(Y-z_2)\), with \(b_*\ne0\).
+If \(b_*=0\), all six raw labels are already represented through10;
+the five off-grid zeros, original origin, and earlier \(a\)-read
+as in §1 give \(f=0\). Consequently
+\[
+ P+\eta G/\nu=(Y-1)J_3 A_{\rm prof},\qquad
+ J_3=(Y-\theta)(Y-z_1)(Y-z_2),\quad \deg A_{\rm prof}\le1.
+\]
+For \(s=x,y\), let \(v_e(s),v_l(s)\) denote true early/late
+same-clock \(v\). Zero \(\sigma\)-pool gives
+\((\sigma v)_s=-H_s^{\rm r}v_e(s)v_l(s)\).
+The five \(\sigma v\)-moment pools and the six \(hw\)-moment
+pools are separately barycentric, so their ratio gives
+\(v_e(s)v_l(s)=-\zeta W(s)(s-\theta)\) with common
+\(\zeta\ne0\). Also \(v_l(s)=-R_3(s)/s_*\) by the real
+zero \(K\)-read. The early \(f=0\)-reads now give
+\(A_{\rm prof}(s)\propto \Pi(s)/R_3(s)\) with a shared nonzero
+scale. By (1)–(2) this is proportional to
+\((s-u)(s-t)/R_0(s)\) at both \(s=x,y\). In particular the
+affine profile is proportional to the Cramer numerator \(A_0+A_1Y\)
+for that interpolation:
+\[
+ \begin{split}
+ A_0&=(ut-C_0)(D_0 S-N_0)+D_0 C_0(S-u-t),\\
+ A_1&=-N_0(S-u-t)-D_0(ut-C_0).
+ \end{split}
+ \tag{7}
+\]
+The denominator in this Cramer solve is
+\(R_0(x)R_0(y)\ne0\), already earned, not a new residue exclusion.
+
+The exact finite check below makes \(A_1\) and \(\Pi(b)\) units
+in the monic degree-two quotient, where \(b=-A_0/A_1\).
+Thus the true profile really has a finite root \(b\) and
+the true cubic \(J_3\) is a nonzero multiple of
+\[
+ C_3(Y)=
+ \frac{\widetilde P(Y)-\widetilde P(b)\Pi(Y)/\Pi(b)}{Y-b}.
+ \tag{8}
+\]
+No constant profile or vanishing evaluation case is dropped.
+The established literal first-four and true critical donor result
+of \(b67b0f0a\) (analytic source \(f24813a1\)) gives
+\(c_4=c_5=2c_3\) in this exact chart. Hence actual
+\(Y_4=2Y_3-1\) is a completed double among \(z_1,z_2\), while
+\(Y_3\) is one of \(a,x,y,\theta,z_1,z_2\). The three
+respective obstructions are
+\[
+ C_3(2a-1),\qquad
+ \operatorname{Res}_Y(E,C_3(2Y-1)),\qquad
+ \operatorname{Res}_Y(C_3(Y),C_3(2Y-1)).
+ \tag{9}
+\]
+All are units in the checked quotient, giving a contradiction.
+
+### 3. Equal actual 11/12: retain their actual nonzero retap
+
+Let \(y=x\). The two genuine raw \(v\)-values differ, so
+\(K_{11}/h_{11}=s_*(v_{11}-v_{12})\ne0\) and
+\(K_{11}=(U_A)_{12}A_{12,11}\). In particular that literal tap
+is **not** zero. Put \(P_x=(x-c)(x-d)\).
+The original same-clock identity (the corrected exact
+\(62f21b3ae\) identity) is
+\[
+ H_{11}=P_x(U_{A,11}-V_{12}A_{12,11})+(c+d-2x)K_{11}.
+\]
+It retains both direct 13/14 taps and the two-step term
+\(-(VYA)_{12}A_{12,11}=-xK_{11}\); the latter uses
+\(VD_{12}=K_{12}=0\). Subtract the normalized \(h\)-read at 12:
+\(U_A/h\) is identical at these two raws and
+\(H_{12}=P_x U_{A,12}\). Thus
+\[
+ \lambda(x-a)=c+d-2x-\rho,\qquad
+ \rho=P_x\,V_{12}/U_{A,12}=P_x\,\theta_V/R_1(x)
+                          =P_xT_0/R_0(x),\quad
+ T_0=2(a-2u)(a-2t).
+ \tag{10}
+\]
+Independently (2) still holds at real 12. Eliminate \(\lambda\)
+using the exact polynomial \(g=G_*/[-1/(4t(a-2u))]\) and
+\(j=(Y-c)(Y-d)(Y-a)R_0\):
+\[
+ {\cal H}(Y)=
+ \frac{R_0(Y)\big[(Y-a)j(Y)-(c+d-2Y)g(Y)\big]
+       +(Y-c)(Y-d)T_0g(Y)}{Y-a}.
+ \tag{11}
+\]
+Both \(j,g\) vanish at \(a\), so the quotient is exact, degree
+at most five, and vanishes at real \(x\ne a\).
+Here \(g=-4R_0M/Y+[4R_0(a)M(a)/(a\Pi(a))]\Pi\).
+
+The five actual rows supported through10 are now
+\[
+ (Y-x)U_A,\quad Y(Y-x)U_A,\quad (Y-x)K,\quad KA,\quad
+                 [V(Y-c)(Y-d)]A-\rho K.
+\]
+In the last row, killing the 13/14 reads leaves exactly the
+physical12-to-11 term \(P_xV_{12}A_{12,11}\), canceled by
+\(\rho K_{11}\); no assumption about the other donor taps is
+made. Their densities are \((Y-x)L,Y(Y-x)L,(Y-x)M,\mathcal I M,
+\mathcal I P_4-\rho M\). Therefore their proper five-by-five
+determinant is zero. Use the same \(l,m,n,Q\) of (3) and
+scale the last density by \(120R_0(x)\) after division by \(Y\).
+Its polynomial is \(B_xm+120R_0(x)lQ\), where
+\(B_x=(c+d-a)R_0(x)-P_xT_0\).
+The third row has polynomial \((Y-x)m\) and the fourth is
+\(n\); subtract twice the former from the latter to get
+\((2x-a)m-10lY(Y-a)\).
+In the basis \(m,Ym,l,lY,lY^2\), pivot only on the unit
+\(Ym\)-coefficient in the third row. The remaining determinant,
+using the first two rows \(l(Y-x),lY(Y-x)\), is proportional
+to the value at \(Y=x\) of
+\(12R_0(x)(2x-a)Q(Y)+B_xY(Y-a)\).
+This is a determinant expansion, **no division by \(2x-a\)**.
+Thus the quartic
+\[
+ {\cal M}(Y)=R_0(Y)(2Y-a)\,[2Y^2+(a-3c-3d)Y+3cd]
+       +[(c+d-a)R_0(Y)-(Y-c)(Y-d)T_0]Y(Y-a)
+ \tag{12}
+\]
+also vanishes at the same real \(x\). The exact check excludes
+that common root.
+
+### 4. One literal arithmetic check
+
+Run `python -B erk12-normalized-sigma-zero-living-tail-nonzero-replay.py` from this directory using SymPy. Work at \(p=50033\), where the ordinary
+proper Lobatto polynomial
+\(132Y^5-330Y^4+300Y^3-120Y^2+20Y-1\)
+splits simply on five nonzero nonunit nodes. There are exactly
+30 roles, \(a\) distinguished, \(\{c,d\}\) unordered and
+\(\{u,t\}\) its remaining complement. All denominators here
+are units from the checked distinct proper nodes and integers
+through twelve. The expressions are invariant under either
+within-pair swap; in (2) the scale contributed by \(R_1\)
+has already been removed. The same-clock test uses the
+symmetric ratio \(\theta_V/R_1\) in (10).
+
+In the distinct-clock calculation, \(T\) retains its full
+degree two with unit leader. Its monic quotient over the
+local coefficient ring is finite free of rank two, so a
+unit determinant of multiplication proves invertibility
+there (not merely absence of a visible modular root).
+The code checks the moment cofactor, the norms of \(A_1\),
+\(\Pi(b)\), the degree-three leader in (8), and the norms of
+(9). In the equal-clock case the two polynomial caps are
+5 and 4, both retained, with unit resultant. This is a
+valid common-place exclusion for the original proper algebraic
+labels, including an actual late raw clock not known to be
+rational; in the distinct case the monic \(T\) makes its
+actual \(r\) integral at an extending place, and in the equal
+case the resultant is already a unit identity. No finite
+residue-only factor was stripped from either polynomial.
+The literal receipt is:
+
+```text
+50033 30 [26591, 6645, 36250, 17096, 48352, 43376, 9640, 30380] 39561
+```

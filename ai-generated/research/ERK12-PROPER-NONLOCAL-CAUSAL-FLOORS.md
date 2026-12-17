@@ -5119,3 +5119,205 @@ python -B ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ni
 ```
 
 The helper pins and preserves all four earlier providers. Independent replay exited zero with empty stderr and stdout SHA-256 `345dc6dfd5413a100c99132ea98d1941e8c43068fa73cf722286f9197f92adb3`.
+
+
+## First proper nine reduces to omitted origin and distinct 13/14
+
+**Exact scope.** Keep the real strict aligned width-19 ordinary
+ERK12 proper nonlocal/no-local-\(L_6\), active mixed 15/16
+inlet, wholly raw \(F_5\), full raw rank-seven \(F_6\),
+\(U=F_2=\mathbb Rd_0\), true \(\sigma=h\odot v,\ v=Ad_0\),
+zero numerical \(h\)-pools and some nonzero numerical
+\(\sigma\)-pool. Suppose first proper living9 and no exterior
+numerical zero through8. The reviewed earlier results give
+the one completed critical double \(z=2q\) through8, \(q=c_3\).
+This excludes all repeated 13/14 and all distinct 13/14
+with **two** off-grid raw labels. The remaining first-nine
+case is the omitted literal-origin label \(e=0\) with
+**no exterior raw at zero anywhere** (three off-grid doubles),
+and distinct 13/14. No closure of that residue is claimed,
+nor a different first-proper ordinal.
+
+Reuse the proper-critical proof above's actual \(V,U_A=VA,K=VAA,D,L,M,R_1,
+s_*,a,c,u,t\), its genuine cutoff, and both exact density
+providers. In particular the raw members of 10–12 are real
+and exterior: one of 13/14 is the remaining earlier proper
+living, and 16–18 are the other three proper lives. All
+three of 10–12 are \(h\)-active, since literal2 is the
+sole \(h\)-quiet raw. Write \(d=q_*\) for the distinct
+checkpoint's actual reflected off-grid raw, and
+\(\theta=1-a/(2t)\ne0\).
+
+### Repeated 13/14, without a hypothesis on the exceptional label
+
+The actual raw13 and raw15 occupy \(c,a\). No one of 10–12
+can share \(a,c\): a singleton has only the measured raw
+there, and if either is the exceptional proper double it
+already has a genuine earlier member before first proper9
+by the earliest \(g\)-donor lemma. This leaves no third
+external raw. At any repeated later raw clock there are at
+most two exterior members. Thus if raw11/12 repeat, raw10
+has a different clock.
+
+Use the real \(h\)-neutral \(v_c\) on raw13/living14 from
+the proper-critical proof above, with \(\sigma v_c\ne0,\ Dv_c=0\). That
+argument uses the local \(K=0\) reads, not a numerical pool
+or a singleton hypothesis. Both \(VYD\) **and** \(U_AD\)
+lose the entire affine accessory on \(v_0,v_c\), and their
+\(hP_4\) polynomials have genuine roots \(a,c,u,t\).
+Put \(S=V(Y-c)\) and \(Z=SA=(Y-c)U_A-K\), with \(S\)
+stopping through12. If actual raw12 has clock \(x=u\) or
+\(t\), then the genuine adjacent read gives
+\[
+ (U_AD)_{12}=(x-c)K_{12}=(x-c)^2 (U_A)_{12}.
+\]
+Indeed the only later \(U_A\)-read is at 13 and \(Z_{12}=0\).
+Its right side is nonzero since \(R_1\)'s only root is off-grid,
+but the left side is zero by the actual \(hP_4\) root. Thus
+12 is outside \(a,c,u,t\), \(VYD\) has the fifth root there
+as \(c(VD)_{12}=0\), and \(SD=0\).
+
+If 11/12 are distinct, the earlier common repeat test
+applies verbatim: it gives \(A_{12,11}=0\), removes both
+affine accessories from \(ZA,[U_A(Y-c)]A\) on the **actual**
+\(v_0,v_c\), then gets four common roots of the \(hP_4\)
+parts at raw13,15,11,12. Its proper determinant in \(u,t\)
+is a unit. In particular the earlier test uses no pooled
+status of \(a,c\).
+
+If raw11/12 share a clock \(s\), retain \(g=A_{12,11}\).
+Write \(R_i\) for the two actual sixth rows \(ZA\) and
+\([U_A(Y-c)]A\), with \(\Lambda_i,B_i,N_i\) the same
+compensation \(R_i-\Lambda_i Z=\beta B_i+hN_i\) from the
+real local carriers. One has \(N_i(s)=0\) at raw12,
+where all true rows are zero. Hence the compensated rows
+also vanish at raw11. Strictness and the common actual
+ratio \(U_A/V=R_1(s)/\theta\) at raw12 give
+\[
+ Z_{11}=S_{12}g,\quad (ZA)_{11}=0,\quad
+ ([U_A(Y-c)]A)_{11}=\frac{R_1(s)}{\theta}Z_{11}.
+\]
+If \(g\ne0\), this forces the two **affines**
+\(\Lambda_1\) and \(\Lambda_2-R_1/\theta\) both to vanish
+at \(s\). Their determinant of values at \(a,c\) is a unit
+in all 120 proper roles at 239, product 81. Here
+\[
+ \frac{R_1(y)}{\theta}
+ =\frac{y(a-u)(a-t)+(y-a)ut}{2(a-2u)(a-2t)}
+\]
+by the actual endpoint calibration, with checked denominators.
+Thus \(g=0\). Now \(SD_{10}=0\), with only actual 11/12
+possible and their shared clock different from 10, gives
+\(Z_{10}=0\) (the one two-step term contained \(g\)).
+Consequently \(R_{1,10}=0\) and
+\(R_{2,10}=(R_1(s)/\theta)Z_{10}=0\), the latter because
+both actual input rows at 11/12 have the same ratio.
+The two \(hP_4\) parts now share four roots at \(a,c,s,Y_{10}\);
+the same determinant as before is impossible. This case
+does not assume that raw10 is numerical zero.
+
+### Distinct 13/14: a common real retap identity
+
+For this paragraph \(c,d\) are the distinct checkpoint
+clocks, with actual raw at \(d\). The original \(VD=0\)
+cuts \(A_{14,13}\). Thus \(U_A,K\) stop through12,11
+respectively. Suppose raw12 has \(x\ne a\) and the true
+guards of the following cutoff hold. Both \(H=VYD\) and
+\(F=U_AD\) clear the five active labels \(a,c,u,t,d\),
+and their affine accessories have the shared root \(a\).
+If \(x\notin\{c,d\}\), the actual
+\(H_{12}=(x-c)(x-d)(U_A)_{12}\ne0\), hence the same
+five-root cancellation in the proper-critical proof above gives \(F=0\).
+If \(x=d\), the two distinct actual \(v\)-reads on the
+\(d\)-raws strip the accessory of \(F\), which is zero
+at both. If \(x=c\), \(K=0\) at raw12 and at its living
+clock-mate pay \(v_{12}\ne0\) even when this is exceptional:
+\(v_{12}=0\) would give \(R_3(c)=0\) by the raw equation,
+then \(\beta_c M(c)=0\) at the living read. Since the two
+zero \(F\)-reads have unequal \(\sigma/h\), they strip
+its accessory. In either case the five roots give \(F=0\).
+
+The exact comparison at an earlier raw \(j\) of clock \(y\)
+can be written once, **with all actual intermediate taps**:
+\[
+ H_j=(y-c)(y-d)(U_A)_j+
+ \sum_{j<i\le12}
+ \big[-(x_i-c)(x_i-d)V_i-(x_i+y-c-d)(U_A)_i+K_i\big]A_{ij},
+ \qquad x_i=Y_i.                                              \tag{1}
+\]
+To check it, move \(VYA=U_AY-K\) from \(VD=0\) into the
+two-step term. The weighted direct clock sum at 13/14 is
+\(y(U_A)_j-K_j-\sum_{j<i\le12}x_i V_iA_{ij}\).
+On those two donors use \(X^2=(c+d)X-cd\), then substitute
+\(K_j=\sum_{j<i\le12}(U_A)_i A_{ij}\). This proves (1)
+with no deleted retap. In particular an intermediate at
+\(d\) with \(K_i=0\) contributes nothing, even if its
+literal tap is nonzero.
+
+The same compensated \(J,G\) forms of the proper-critical proof above apply:
+after removing the one affine accessory using \(K\),
+\[
+                H_j-\lambda(y-a)K_j=h_j\lambda G(y)
+\]
+on each exterior raw. This uses actual \(U_A=K=H=0\) at
+the proper calibration sites \(c,u,t\) and real \(d\)-raw,
+with \(R_1(d)=0\), and the inlet root \(a\). No table of
+clean \(\sigma/h\)-values is substituted.
+
+### Distinct with two off-grid labels
+
+If the critical double \(z\) is proper, use the independently
+audited the proper-critical proof above discrete roles and proof. Now take \(z\)
+off-grid. Since it is already complete, \(d\) must be the
+other off-grid label in reflection. The following counts use
+only the genuine raw/anchored inventory and the early
+exceptional proper \(g\)-donor guard.
+
+**Proper \(e\).** Raw10–12 are all distinct: an exceptional
+proper pair has someone before 9; the \(d\)-pair has a
+member at 13/14; the zero is singleton; and \(z\) is already
+completed. None is at \(a\), by the same early \(e\)-guard
+if necessary. The two latest actual non-\(d\) raws among
+10–12 now pay exactly the two-read cutoff of the proper-critical proof above:
+\(F=0\) clears the distinct \(12\leftarrow11\) tap whenever
+\(x_{12}\ne d\); if \(d\) is at 11 or12, clear only the
+other necessary tap into 10 and retain the \(d\)-tap, whose
+term in (1) is zero. Thus at these two chosen raws \(K=0\)
+and \(H/h=J\). Their possible reflected clocks are
+\(1,c,u,t,p\), with \(p=Y_9\). The exact old \(J,G\) forms
+with grid \((a,c,d,u,t)\) have all 1200 unordered pairs in
+these proper roles nonzero at 239, product 136.
+
+**Represented \(e=0\).** Both actual exterior zero raws are
+late, hence both among 10–12 (13/14's raw is off-grid and
+15 is proper). The other raw has reflected clock \(r=d\)
+or a proper singleton \(r\ne a\). Let \(\ell\) be the later
+zero and \(j\) the earlier. Then \(K_\ell=0\): either \(\ell=12\),
+or the other raw12 is at \(d\) with \((U_A)_{12}=0\), or
+\(F=0\) pays \(A_{12,11}=0\) at distinct clocks. Since the
+two zero raws have unequal actual \(v\), \(K_j\ne0\).
+
+If this other raw \(r\) is at \(d\) and is physical 11 or 12, it has actual \(K=0\):
+when it is 11 the distinct \(F\)-read on raw12 (zero)
+pays \(A_{12,11}=0\); for actual12 it is strict. Its entire
+term in (1) is therefore zero and its \(U_A\)-tap is zero.
+If \(r\) is physical 10 it is earlier than both selected columns and does not enter. If \(r\) is proper and physical12, \(F_{11}=0\) pays
+\(A_{12,11}=0\), and \(F_{10}=0\) pays \(A_{12,10}=0\)
+because 10 and 11 are at the same zero. If this proper
+\(r\) is instead physical11, \(F_{11}=0\) first cuts
+\(A_{12,11}\); \(F_{10}=0\) then kills \(A_{11,10}\)
+since 10 and 12 are at the same zero. If it is physical10
+it is earlier than both selected columns and does not enter.
+Thus (1) at the later zero gives \(H_\ell/h_\ell=J(1)\),
+so \(\lambda G(1)=J(1)\). At the earlier zero the only
+nontrivial intermediate contribution is from \(\ell\),
+with actual \(g=A_{\ell,j}\ne0\) by
+\(K_j=(U_A)_\ell g\ne0\). Keeping it in (1) gives
+\[
+  \lambda(1-a)=c+d-2-(1-c)(1-d)\theta/R_1(1).
+\]
+This is exactly the tracked same-clock determinant used
+with the present \(c,d\); no zero retap was assumed.
+The 120 proper roles at 239 give product 45, all units.
+
+**Exact check.** From the repository root, invoke this subsection's [replay](erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py) with the preceding proper-critical helper as its first argument and the same four provider files as the remaining arguments. The predecessor's stdout is byte-identical. The new line is `omitted-origin reduction 239 [120, 1200, 120] [81, 136, 45]`. Independent stdout SHA-256: `2f279e59e84c011147a9a925f62c64391dd18a0a0956211eec520b0bc50c7c18`.

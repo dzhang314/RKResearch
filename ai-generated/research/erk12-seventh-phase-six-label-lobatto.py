@@ -3203,3 +3203,72 @@ def proper_nonlocal_lobatto_both_raw_early():
 
 if '--proper-nonlocal-lobatto-both-raw-early' in args:
     proper_nonlocal_lobatto_both_raw_early()
+
+
+def proper_nonlocal_eight_anchored_eight_heads():
+    """Exact finite checks of the eight-anchor, eight-effective-head nonlocal phase."""
+    from itertools import permutations
+    from math import prod
+    import sympy as S
+
+    p=113
+    X=S.symbols('X')
+    inv=lambda x:pow(int(x)%p,-1,p)
+    D=lambda x:132*x**5-330*x**4+300*x**3-120*x**2+20*x-1
+    poly=lambda f:S.Poly(f,X,modulus=p)
+    J=lambda f:poly(sum(int(c)*inv(i+1)*X**(i+1) for (i,),c in f.terms()))
+    h=inv(2)
+    B=poly(X**2*(X-1)**2)
+    Q=poly(5*X**2-5*X+1)
+    p1=B*poly(X-h)
+    roots=[z for z in range(p) if D(z)%p==0]
+    assert roots==[7,21,57,93,107] and all(poly(D(X)).diff().eval(a) for a in roots)
+    early=[]
+    proper=[]
+    for z in roots:
+        F=poly(z*X*D(z*X))
+        fr=F.rem(Q)
+        fb=int(fr.eval(h)); b=int(fr.nth(1))
+        d=inv(z)
+        assert F.eval(d)==1 and d not in (0,1,h) and Q.eval(d)
+        N=J(poly(X)*p1)
+        JF=J(F)
+        assert JF.eval(1)
+        n=(N-JF.mul_ground(int(N.eval(1))*inv(JF.eval(1)))).exquo(B)
+        assert n.degree()==3
+        E=4*(d-h)+d**3*(d-1)**3*(25*b+500*fb*(d-h))
+        kap=d**3*(d-1)**3*inv(6)
+        T=(d-1)*(-25*kap*b+(-2*inv(3)-500*kap*fb)*(d-h))
+        cubic=6*n-poly(X**2*(X-1))
+        early.append((E%p,T%p,int(cubic.eval(d))%p))
+        proper.extend(int(cubic.eval(r*inv(z)%p))%p for r in roots if r!=z)
+    assert early==[(46,55,24),(43,14,38),(47,11,81),(31,93,41),(103,42,112)]
+    assert len(proper)==20 and all(proper)
+
+    # Hence no residue of a true repeated 11/12 proper or unit clock is missed.
+    # Direct ordinary cardinal weights at the effective seven Lobatto sites.
+    beta={}
+    for r in roots:
+        L=poly(S.prod(X-s for s in [0,1]+[q for q in roots if q!=r]))
+        assert L.eval(r)
+        beta[r]=r*int(J(L).eval(1))*inv(L.eval(r))%p
+        assert beta[r]
+    assert all((a-2*u)%p and (2*u-a)%p for a in roots for u in roots if a!=u)
+
+    # The fifth label (n/d) is either the unit or the true affine raw VA root.
+    bank=[[],[]]
+    for a,u,t,q,s in permutations(roots):
+        Ju=(1-u)**3*(s-u)**3
+        Jt=(1-t)**3*(s-t)**3
+        partu=beta[u]*(a-2*u)*Ju*(u-a)*(u-t)*(u-q)
+        partt=beta[t]*(2*t-a)*Jt*(t-a)*(t-u)*(t-q)
+        for i,(n,d) in enumerate([(0,1),(a*u*t,u*t+(a-u)*(a-t))]):
+            bank[i].append((partu*(d*u-n)+partt*(d*t-n))%p)
+    out=[(len(b),prod(b)%p) for b in bank]
+    assert out==[(120,97),(120,95)]
+    print("eight-anchor/eight-head early units",early,"proper pairs",len(proper),"product",prod(proper)%p)
+    print("five late h-pools: unit checkpoint, affine raw checkpoint",out)
+
+
+if '--proper-nonlocal-eight-anchored-eight-heads' in args:
+    proper_nonlocal_eight_anchored_eight_heads()

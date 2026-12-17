@@ -287,4 +287,6 @@ For the remaining nonzero-\(\kappa\) split use the actual placement:
 
 The [complete nonzero-parameter progression for rows 2 and 3](SDIRK10-FIVE-GAUSS-BOTH-EARLY-AP.md) supplies the remaining cases, including actual first-four rank before the conditional clean-fifth test. This argument uses written proofs and exact replays, not a new Lean certificate for the whole census.
 
-The next case of [exactly three outside stages all sharing one numerical label](SDIRK10-FIVE-GAUSS-THREE-SAME-OUTSIDERS.md) is also excluded. This does not rule out four or more repeats of one outside abscissa.
+The next case of [exactly three outside stages all sharing one numerical label](SDIRK10-FIVE-GAUSS-THREE-SAME-OUTSIDERS.md) is also excluded. The [four-or-more repeat proof](SDIRK10-FIVE-GAUSS-SIX-NUMERICAL-ABSCISSAE.md) excludes the remaining multiplicities at one outside abscissa. Consequently a width-fifteen tableau with exactly five nonzero pooled abscissae requires at least **seven distinct numerical abscissae**, as well as at least three physical outsider stages. This does not exclude two or more distinct outside abscissae.
+
+When there are exactly three outside stages on two numerical labels, [both labels must occur among the first five stages](SDIRK10-FIVE-GAUSS-DOUBLE-SINGLE-OUTSIDER.md). When the three outside labels are distinct, its separate corollary requires at least two early outside stages.

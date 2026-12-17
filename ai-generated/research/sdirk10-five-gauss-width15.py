@@ -1936,16 +1936,23 @@ def ap_both_early_regular_repeats():
           tuple(fixed),tuple(prod_nonzero(a,200) for a in (guards,fresh)))
 
 
+def reflected_same_clock_units(ga,m,Q):
+    invga=inv(ga)
+    zeta=[invga,q(-1)]
+    rivals=[norm(sub(zeta,[w]),Q)
+            for r in (q(u*invga) for u in nodes if u!=ga)
+            for w in (q((1+r)*half),q(2*r-1),q(4-r))]
+    H=norm(compose([-2,1,4,-1],sub(zeta,[1])),Q)
+    response=norm(compose(m,zeta),Q)
+    return rivals,H,response
+
 def three_same_outsiders():
     rev3,dead3,rev4,dead4=[],[],[],[]
     def one_early(ga,m,Q):
-        invga=inv(ga)
-        zeta=[invga,q(-1)]
-        dead3.append(norm(compose([-2,1,4,-1],sub(zeta,[1])),Q))
-        rev4.append(norm(compose(m,zeta),Q))
-        for r in (q(u*invga) for u in nodes if u!=ga):
-            for w in (q((1+r)*half),q(2*r-1),q(4-r)):
-                rev3.append(norm(sub(zeta,[w]),Q))
+        rivals,H,response=reflected_same_clock_units(ga,m,Q)
+        rev3.extend(rivals)
+        dead3.append(H)
+        rev4.append(response)
     def two_early(ga,U,Q):
         dead4.append(norm(reflected_fourth_raw_polynomial(ga,U),Q))
     repeated_late_probes(one_early)
@@ -1955,7 +1962,69 @@ def three_same_outsiders():
           tuple(prod_nonzero(a,n) for a,n in
                 zip((rev3,dead3,rev4,dead4),(336,28,28,4))))
 
-if "--three-same-outsiders" in argv[1:]:
+def many_same_outsiders():
+    rev3,dead3,rev4,probe6=[],[],[],[]
+    def two_early(ga,U,Q):
+        _,_,_,frame_U,m,_,_,_,_=three_frame((ga,half,q(1-ga)),True)
+        assert U==frame_U
+        rivals,H,response=reflected_same_clock_units(ga,m,Q)
+        rev3.extend(rivals)
+        dead3.append(H)
+        rev4.append(response)
+        v=[0,1]
+        p3=[sub([([0]+U)[j]],scale(v,(U+[0])[j])) for j in range(4)]
+        probe6.append(norm(polynomial_probe(p3,v,0),Q))
+    slot45_same_outsider(two_early)
+    print("Width15 at least four physical outsiders on one numerical clock: p2617")
+    print("48 reverse third, 4 raw third, 4 reverse fourth, 4 clean-sixth:",
+          tuple(prod_nonzero(a,n) for a,n in
+                zip((rev3,dead3,rev4,probe6),(48,4,4,4))))
+
+
+def raw_fourth_one_active_outside():
+    place(1579,(403,772,790,808,1177))
+    products=[]
+    for arithmetic in (False,True):
+        for slot in range(3):
+            values=[]
+            for frame in early_frames(arithmetic,slot):
+                _,xs,_,U,_,_,gs,_,_=three_frame(frame,arithmetic)
+                u=q(xs[1]-1)
+                k=q(1+2*u-u*u)
+                for t in gs:
+                    values.append(q((t-1-k*U[1])*(U[2]-3*half)
+                                    +k*U[2]*(t+1+U[1])))
+            products.append(prod_nonzero(values,80 if arithmetic else 100))
+    assert len(products)==6
+    print("Width15 raw dead fourth, one active outside in the reverse triple: p1579")
+    print("300 STAR / 240 AP Gaussian fourth affine guards:",products)
+
+
+def double_single_outsider_early_census():
+    raw_fourth_one_active_outside()
+    products=[]
+    def two_early(ga,U,Q):
+        # The old literal pulse has scalar model (X-v) U(X) in the v-module.
+        # Evaluate mu^2(XU)-v*mu^2(U) directly in that same module.
+        XU=[[0]]+[[c] for c in U]
+        plain=[[c] for c in U]
+        prods=[]
+        for z in nodes:
+            t=q(z*inv(ga))
+            shifted=twice_probe(XU,t)
+            base=twice_probe(plain,t)
+            prods.append(norm(sub(shifted,mul([0,1],base)),Q))
+        products.append(prod_nonzero(prods,5))
+    slot45_same_outsider(two_early)
+    assert len(products)==4
+    print("20 twice-strict repeated-early quadratic norms at p2617:",products)
+
+
+if "--double-single-outsider-early-census" in argv[1:]:
+    double_single_outsider_early_census()
+elif "--many-same-outsiders" in argv[1:]:
+    many_same_outsiders()
+elif "--three-same-outsiders" in argv[1:]:
     three_same_outsiders()
 elif "--ap-both-early-regular-repeats" in argv[1:]:
     ap_both_early_regular_repeats()

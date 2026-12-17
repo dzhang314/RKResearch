@@ -1271,3 +1271,70 @@ At active raw stages \(11,14,16\) the entire row on the left vanishes, so \(N\) 
  \left.\frac{P_*(k)L_\dagger(Y)-L_\dagger(k)P_*(Y)}{Y-k}\right|_{Y=c}=0.
 \]
 The quotient is taken as a polynomial, including when \(c=k\). Thus all candidates pass a common-root test for two polynomials of degree at most two, with coefficients fixed by the ordinary abscissae. This does not yet assert that the two polynomials are coprime on the ordinary moment locus.
+
+### The two quadratic conditions are incompatible
+
+The exact repeated checkpoint is excluded: the common-root condition is incompatible with the ordinary quadrature moments. This closes the active raw11 case left by the preceding exclusions. It does not exclude the distinct-clock checkpoint or change the unrestricted 19–20 bound.
+
+Use \(z=Y/a,\ v=g/a,\ m=x/a\). The inlet moment formulas give the normalized \(P_*\), up to nonzero scale, as \((z-v)[2(2-m)z^2-3z+m]\). For the first input to the divided difference we can use \(zR(z)\) by the explicit \(B_1\) formula. For the second, write \(Q(az)=a^4q(z)\), \(M(az)=a^4\mu(z)\), and \(D(z)=D_5(az)\). Put \(d=\mu(m)D(1)-\mu(1)D(m)\) and \(n=m\mu(m)D(1)-\mu(1)D(m)\); then \(e/a=n/d\), and the second input is proportional to
+\[
+ \frac{(dz-n)q(z)+(1-m)\mu(1)\mu(m)D(z)}{(z-m)(z-1)}.
+\]
+The numerator is divisible as a polynomial, and the proportionality is nonzero since \(d\ne0\). In each divided difference use \(z=1/2\) for the fixed argument. The padded degree-\((2,2)\) resultant of the resulting two polynomials in \(z\) therefore vanishes at the actual \(v\). It has degree at most four in \(v\).
+
+As before, take the ordinary moment matrix \(B\), its row \(0,3\) cross product \((q_0,q_1,q_2)\), and all four maximal minors \(C_i\). Either the cross product is zero or \(q_0+a q_1 v+a^2q_2v^2\) vanishes at the actual \(v=g/a\), by the ordinary nodes \(b,g\). In both cases its padded degree-\((2,4)\) resultant with the previous quartic must vanish at the actual \((a,m)\). This is a polynomial equation in \(a,m\) only: no assertion of integrality, nonvanishing after reduction, or fixed degrees is required for \(g,c\) or either intermediate resultant.
+
+Reuse \(G_{90}\) and the unit leaders at 101 from the preceding ordinary projection. A place over 101 makes the actual algebraic \(m\) integral with reduction off \(0,2\), and the \(a\)-leader \(116424m^6\) of \(C_0\) makes \(a\) integral at an extended place. Thus the ordinary minors and the padded resultant reduce there. But adjoining this resultant to the ordinary ideal over \(\mathbb F_{101}\) gives \([1]\), including the locus of a zero row cross product. This is a contradiction.
+
+For the exact replay, execute the following with the existing `erk12-quiet-eight-anchor-two-active-exclusion.py` as its sole argument. It uses that provider's ordinary moment matrix and finite-field reduction. No input is modified.
+
+~~~python
+from functools import lru_cache
+from runpy import run_path
+import sys
+from sympy import Poly, Rational as Q, groebner, symbols
+
+s = run_path(sys.argv[1])
+a,m,B,p,GB,r,D5 = (s[k] for k in ("a","m","B","p","B0","reduce","D5"))
+z,v = symbols("z v")
+k = Q(1,2)
+def mu(z):
+    return Q(1,120)*z*z*(6*z*z-15*z+10)
+q = (z-m)*z*(z-1)**2/4-mu(z)
+d = mu(m)*D5(a)-mu(1)*D5(a*m)
+n = m*mu(m)*D5(a)-mu(1)*D5(a*m)
+F = Poly((d*z-n)*q+(1-m)*mu(1)*mu(m)*D5(a*z),z)
+L = [z*((12*m*m-18*m+4)*z*z+(-18*m**3+21*m*m+4*m-5)*z
+        +3*m*(m-1)*(6*m-5)),
+     F.exquo(Poly((z-m)*(z-1),z)).as_expr()]
+P = (z-v)*(2*(2-m)*z*z-3*z+m)
+def vr(f):
+    return sum(r(coef)*v**i for (i,),coef in Poly(f,v).terms())
+Z = []
+for f in L:
+    J = Poly(P.subs(z,k)*f-f.subs(z,k)*P,z).exquo(Poly(z-k,z))
+    Z.append([vr(J.nth(i)) for i in range(3)])
+f0,f1,f2 = Z[0]
+q0,q1,q2 = Z[1]
+u0,u1,u2 = [vr(x) for x in (f2*q0-f0*q2,f2*q1-f1*q2,f1*q0-f0*q1)]
+R = Poly(vr(u0*u0-u1*u2),v)
+assert R.degree() == 4
+q0,q1,q2 = B[0,:].applyfunc(r).cross(B[3,:].applyfunc(r))
+J = [r(a*a*q2),r(a*q1),r(q0)]
+M = [[0]*6 for _ in range(6)]
+for i in range(4):
+    M[i][i:i+3] = J
+for i in range(2):
+    M[4+i][i:i+5] = [R.nth(j) for j in range(4,-1,-1)]
+
+@lru_cache(None)
+def det(i,cols):
+    if not cols:
+        return 1
+    return r(sum((-1)**j*M[i][c]*det(i+1,cols[:j]+cols[j+1:])
+                 for j,c in enumerate(cols) if M[i][c] != 0))
+
+res = det(0,tuple(range(6)))
+assert list(groebner([*GB,res],a,m,modulus=p,order="grevlex")) == [1]
+print("repeated checkpoint active raw: degree-four eliminant, unit at",p)
+~~~

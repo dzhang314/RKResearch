@@ -2106,3 +2106,159 @@ The three inventories exhaust actual3–6 after
 the one-core front. The first proper living is
 therefore at least physical9 in this exact
 one-core chart, with no broader width conclusion.
+
+## One-core full spread: the true cubic adjoint split and adjacent tail
+
+**Scope.** Exact real strict width-19 ordinary aligned proper
+nonlocal ERK12, original active mixed 15/16, no local
+\(L_6=\operatorname{Ann}(E_5+\mathbb RT)\), wholly raw fifth,
+rank-seven full raw sixth spread, and invariant core
+\(U=F_2\) of rank one. Use the [actual one-core front above](#with-one-invariant-core-direction-first-proper-living-is-at-least-nine): \(d=Ac-c^{\odot2}/2\), \(v=Ad\),
+\(d_2\ne0\), \(h\odot d=0\), and
+\[
+ F_4=\mathbb Rd+vP_1,\quad F_5=\mathbb Rd+vP_2+\mathbb Rw,\quad
+ F_6=\mathbb Rd+vP_3+wP_1 .
+\]
+The latter two follow by the same clock erosion/extension
+and exact dimensions. This is a real structural split, not
+a closure or a new lower bound. No new replay or arithmetic.
+
+Use \(Y=I-C,\ \beta=bY,\ h=2\beta A-\beta Y\), the true
+\(W=hP_3+\mathbb R\sigma,\ L_6=W+WY=hP_4+\sigma P_1\),
+and original \(D=AY-YA-A^2\). A local raw column \(g\)
+killing \(W\) also kills \(WY\), so it lies in true
+\(E_5+\mathbb RT\); the six distinct preterminal living
+zeros remove its scalar part and its raw support removes
+\(T\). Thus it lies in \(F_5\), and its clock locality
+puts it in \(U\). In particular an axis \(e_j\) at any
+\(j\ne2\) cannot be such a column because \(d_2\ne0\).
+Also every entry of the invariant line \(U\) is supported
+on \(h\)-silent coordinates; an actual nonzero contrast
+on \(h\)-active raw coordinates cannot be in \(U\).
+This argument does not assume that \(d\) is literal
+until that is earned in a branch.
+
+### Adjacent tail before the split
+
+The original proper calibration gives actual \(V=0\) after
+14 and \(U_A=VA,\ K=U_A A\), with
+\[
+ V=(Y-a)[\beta(Y-a/2)+\theta h],\
+ U_A=\beta L+h(Y-a)R_1,\
+ K=\beta M+hR_3+s_*\sigma,
+ \quad L(y)=y(y-a)^2/4,\ M(y)=y^2(6y^2-15ay+10a^2)/120 .
+\]
+The true inlet column \(v_0\) is \(h\)-neutral at \(a\),
+\(Dv_0=0\), \(\sigma v_0\,\beta v_0\ne0\), so \(s_*\ne0\).
+The same three actual proper late reads \(a,u,t\) give the
+old affine root \(q_*\) of \(R_1\), off the preterminal
+Lobatto grid and reflected zero, and
+\(\theta=1-a/(2t)\ne0\) by the inherited half guard.
+No condition on numerical \(h\)-totals is used here.
+
+At any raw \(j\ne2\) where \(K=0\), \(h_j\ne0\);
+otherwise \(K_j=s_*\sigma_j=0\) would put the literal
+\(e_j\) into the forbidden line \(U\). Two such actual
+raws at one clock \(y\) are impossible: both have
+\(\sigma_j/h_j=-R_3(y)/s_*\), so their nonzero local
+\(h\)-neutral contrast kills \(W\), forbidden on active
+raws. In particular the actual raw15 at \(a\) forbids
+another such raw at \(a\).
+
+Both \(U_A,K\) vanish at 14 strictly. If 14 is raw,
+it is therefore active, off \(a\), and has clock \(q_*\).
+If it lives, its proper clock \(r\ne a,u,t\) and
+\((U_A)_{14}=0\) force \(h_{14}\ne0\) via \(\beta L\).
+In either case \(V_{14}\ne0\). For a raw \(q_*\) this
+is the nonzero \((q_*-a)\theta h_{14}\). For a new
+proper living \(r\), eliminate \(\beta/h\) by \(U_A=0\).
+The numerator of \(V/h\) after multiplying by \(Y\)
+is \(Y(Y-a)\theta-4(Y-a/2)R_1(Y)\). It is nonzero at
+\(a/2\) and zero at \(u,t\), so has no other root.
+The true \(VD\in W\) loses its accessory by \(v_0\);
+its four active zero reads \(a,u,t,Y_{14}\) make
+\(VD=0\).
+
+Since \(K_{13}=0\) strictly, 13 and 14 cannot be two
+raws of the same clock, by the actual \(K\)-neutral
+contrast above. They cannot be two same-clock lives,
+and a living13 cannot repeat an off-grid raw14.
+The only retained repeat is **raw13 before living14
+at its proper clock**, without any conclusion that
+the retap is zero. If their clocks differ, the literal
+adjacent \(VD\)-read gives \(A_{14,13}=0\) and
+\((U_A)_{13}=0\). Then \(U_A\) stops through12,
+\(K\) through11, and any raw among 13/14 is at the
+single \(q_*\), with at most one such raw.
+
+### The true split of \(h\odot v\)
+
+The actual product \(h\odot v\) is in \(W\) by
+\(2+3+6=11\) and true \(v\in F_3\).
+If its \(\sigma\)-coefficient is nonzero, replace
+the accessory by the genuine \(h\odot v\).
+Then \(W=hP_3+\mathbb R(h\odot v)\) and
+\(L_6=hP_4+(h\odot v)P_1\) exactly. Any \(h\)-silent
+raw axis now kills \(W\), so the only such axis is
+literal2, and \(d\) is supported solely there.
+All other eleven raws are \(h\)-active. No assertion
+of scalar \(h\odot v\)-pool nonvanishing follows.
+
+Otherwise \(h\odot v=hP\) for a scalar cubic-or-less
+\(P\). The three proper living reads \(a,u,t\)
+are active and \(v=0\) on them, so if \(P\ne0\)
+those are its only roots. The other two earlier
+proper lives are then \(h\)-silent, since \(v=0\)
+there but \(P\) is nonzero. Their \(U_A=\beta L\)
+reads are nonzero. Neither is therefore actual14,
+so 14 must be the clean raw \(q_*\). Its actual
+previous row cannot repeat it by the adjacent
+tail gate (a proper living cannot share that
+off-grid label). Thus \(U_{A,13}=0\). Actual13
+cannot be a proper living, whose \(U_A\ne0\)
+was just earned. If raw it would need to be the
+same \(q_*\), also impossible. We conclude
+**\(h\odot v=0\) pointwise** in the accessory-free
+branch, not merely that its scalar pools vanish.
+
+### The exact support census in the pointwise-zero branch
+
+This paragraph is only for \(h\odot v=0\).
+Each nonzero \(v\)-read is raw, \(h\)-quiet and
+not dirty (the true local \(d\odot v\in U\) gives
+\(v=0\) on dirty sites). Its \(\sigma\) is nonzero
+or its literal axis would be in \(U\). There is
+at most one such read at each clock: a local
+\(\sigma\)-neutral contrast at two such sites
+would have to belong to \(U\), but has no dirty
+support. The four actual moments
+\(\sigma C^i v=0,\ 0\le i\le3\) (true \(vP_3\subset
+F_6\)) force at least five distinct nonzero
+\(v\)-reads.
+
+At the actual active raw15, local surjectivity
+of \(E_5+\mathbb RT\) over its living mate forces
+\(w_{15}\ne0\): those two sites have \(d,v=0\)
+and otherwise see only the common scalar read.
+There is no second \(h\)-active raw at that
+clock, because the two such raws and the living
+site would have only the same two features
+\(\mathbf1,w\). Thus its \(h\odot w\) pool is
+nonzero. The five true \(h C^i w=0,\ 0\le i\le4\)
+moments (cost \(2+5+i\le11\)) force at least six
+distinct active raw labels. The twelve raw
+positions therefore consist **exactly** of
+literal dirty2, five \(h\)-quiet distinct
+nonzero \(v\)-heads, and six \(h\)-active distinct
+nonzero \(w\)-heads. The two head groups are
+physical and may share numerical clocks. In
+particular no assumption of disjoint clock
+hulls is made. Finally \(v^{\odot2}\in F_6\)
+has representation \(\alpha d+vP_3+wP_1\);
+the six active \(w\)-heads force its affine
+\(w\)-multiplier zero, and literal2 removes
+\(\alpha d\). Thus \(v^{\odot2}=vR_3(C)\)
+for a nonzero scalar polynomial of degree
+at most three. This earns the shifted cubic
+profile, not the zero-core early quadratic
+read argument or any subsequent exclusion.

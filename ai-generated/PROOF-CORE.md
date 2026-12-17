@@ -654,8 +654,8 @@ beyond alignment, and \(k=1\) needs just \(\ell_2v=bYD=0\), since
 With alignment these kill all two-letter \(A,C\) contexts; the
 only extra grade-two product is by \(Ac=c^2/2+d\), so one also
 needs \((b\odot d)D=0\). An independently stronger annihilation
-by \(r\) can lower \(k\), without changing \(j\). The reflected-rank
-drop remains a written result.
+by \(r\) can lower \(k\), without changing \(j\). For the numerical-unit edit at the default grade budget,
+Lean also [certifies strict loss of the actual reflected flag](lean/RKCert/ReviewedNative/RootedClockOneReverseRefund.lean) under the stated selector and strictness hypotheses. The [audit](lean/AuditRootedClockOneReverseRefund.lean) checks an actual changed reverse seed. No width-specific rank floor or broader clock or grade claim is included.
 
 The [Lean rooted refund](lean/RKCert/ReviewedNative/RootedCausalRefund.lean)
 also handles the numerical-unit case over a commutative ring. On a genuine

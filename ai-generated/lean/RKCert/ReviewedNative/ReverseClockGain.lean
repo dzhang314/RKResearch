@@ -145,6 +145,20 @@ theorem reverse_primitive_next (n : ℕ) (P : K[X]) (d : P.natDegree ≤ n+1) :
   rw [P.as_sum_range' (n+2) (by omega),map_sum]
   exact (primitiveBack A b (n+1)).sum_mem fun k hk => mono k (by have := Finset.mem_range.mp hk; omega) _
 
+omit [CharZero K] in
+private theorem reverse_clock_detector_count (ho : HasOrder p A b) (n r : ℕ)
+    (pay : n+2 ≤ p) (countPay : 2*r ≤ p)
+    (inv : (primitiveBack A b n).map (diag (reflectedClock A)) ≤ primitiveBack A b n) :
+    MaskInvariant (reflectedClock A) (primitiveBack A b n) ∧
+      r ≤ (failedNodes (reflectedClock A) b (primitiveBack A b n) s).card := by
+  let U := primitiveBack A b n
+  have mask : MaskInvariant (reflectedClock A) U :=
+    clock_mask_invariant (fun _ hv => inv (Submodule.mem_map_of_mem hv))
+  have mass (v : Fin s → K) (hv : v∈U) : ∑ i,v i=0 := by
+    have h := mem_annih.mp (primitiveBack_annih ho 0 n (by omega) hv) _ (one_mem_treeSpace A 0)
+    simpa only [row_apply,dotProduct,Pi.one_apply,mul_one] using h
+  exact ⟨mask,reverse_failed_clock_blocks ho U mask mass countPay⟩
+
 /-- Genuine outgoing Hermite gain for a clock-invariant reverse flag. -/
 theorem reverse_clock_invariant_gain (ha : ∀ i j, i ≤ j → A i j=0)
     (ho : HasOrder p A b) (n : ℕ) (pay : n+2 ≤ p)
@@ -153,14 +167,33 @@ theorem reverse_clock_invariant_gain (ha : ∀ i j, i ≤ j → A i j=0)
   let U := primitiveBack A b n
   let Z := primitiveBack A b (n+1)
   let r := (n+2)/2
-  have mask : MaskInvariant (reflectedClock A) U :=
-    clock_mask_invariant (fun _ hv => inv (Submodule.mem_map_of_mem hv))
-  have mass (v : Fin s → K) (hv : v∈U) : ∑ i,v i=0 := by
-    have h := mem_annih.mp (primitiveBack_annih ho 0 n (by omega) hv) _ (one_mem_treeSpace A 0)
-    simpa only [row_apply,dotProduct,Pi.one_apply,mul_one] using h
   have rr : 2*r ≤ n+2 := by dsimp [r]; omega
-  have enough := reverse_failed_clock_blocks ho U mask mass (rr.trans pay)
+  obtain ⟨mask,enough⟩ := reverse_clock_detector_count ho n r pay (rr.trans pay) inv
   exact ordered_hermite_outgoing Fin.revPerm _ (causal_transpose ha) (reflectedClock A) b U Z
+    mask (adjointFlag_le_succ _ _) (fun _ hv => adjointFlag_transpose _ _ (Submodule.mem_map_of_mem hv))
+    r enough (fun P hp => reverse_primitive_next n P (by omega))
+
+/-- The inclusive reflected counterpart for DIRK. The detector uses
+original scalar moments and the true transpose advance, not reflected
+rooted order. For a grade-five flag (`n = 4`) it costs two directions. -/
+theorem dirk_reverse_clock_invariant_outgoing (ha : A.IsLowerTriangular)
+    (ho : HasOrder p A b) (n : ℕ) (pay : n+2 ≤ p)
+    (inv : (primitiveBack A b n).map (diag (reflectedClock A)) ≤ primitiveBack A b n) :
+    finrank K (primitiveBack A b n)+(n+1)/2 ≤ finrank K (primitiveBack A b (n+1)) := by
+  let U := primitiveBack A b n
+  let Z := primitiveBack A b (n+1)
+  let r := (n+1)/2
+  have rr : 2*r ≤ n+1 := by dsimp [r]; omega
+  obtain ⟨mask,enough⟩ := reverse_clock_detector_count ho n r pay (by omega) inv
+  have causal (i : Fin s) (v : Fin s→K)
+      (cut : ∀ j, Fin.revPerm j ≤ Fin.revPerm i → v j=0) : mat A.transpose v i=0 := by
+    simp only [mat_apply,Matrix.mulVec,dotProduct,Matrix.transpose_apply]
+    apply Finset.sum_eq_zero
+    intro j _
+    by_cases hj : j < i
+    · rw [ha hj,zero_mul]
+    · rw [cut j (Fin.rev_le_rev.mpr (le_of_not_gt hj)),mul_zero]
+  exact ordered_inclusive_hermite_outgoing Fin.revPerm _ causal (reflectedClock A) b U Z
     mask (adjointFlag_le_succ _ _) (fun _ hv => adjointFlag_transpose _ _ (Submodule.mem_map_of_mem hv))
     r enough (fun P hp => reverse_primitive_next n P (by omega))
 

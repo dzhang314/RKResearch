@@ -6,7 +6,7 @@ public import RKCert.ReviewedNative.RootedWordFirstPure
 public import RKCert.ReviewedNative.Chronological.DIRKWordEarlyCount
 
 import RKCert.ReviewedNative.Chronological.WordRankStep
-import RKCert.ReviewedNative.DIRKOrderSix
+import RKCert.ReviewedNative.DIRKLiveGradeSevenCut
 import Mathlib.Algebra.Polynomial.OfFn
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.LinearAlgebra.LinearIndependent.Defs
@@ -28,7 +28,9 @@ open scoped Matrix
 
 variable {K : Type*} [Field K] {A : Matrix (Fin 20) (Fin 20) K} {b : Fin 20 → K}
 
-private theorem clockPowers_independent_of_reads {ι : Type*} {m : ℕ} {x d : ι → K}
+/-- Measuring one nonzero read at each of the distinct clocks detects the
+corresponding consecutive clock powers. -/
+theorem clockPowers_independent_of_reads {ι : Type*} {m : ℕ} {x d : ι → K}
     (positive : 0 < m) (pick : Fin m → ι) (distinct : Function.Injective (x ∘ pick))
     (live : ∀ i, d (pick i) ≠ 0) :
     LinearIndependent K (fun j : Fin m => x^j.val * d) := by
@@ -73,18 +75,6 @@ private theorem cyclicHull_eq_of_small_rank {ι : Type*} [Fintype ι]
   · rw [LinearMap.finrank_range_of_inj inj, Module.finrank_fin_fun]
     exact cap n hn
 
-private theorem forward_word_pure_le_rooted (j : ℕ) :
-    acWordZeroSpace A j ≤ zeroSpace A j := by
-  apply Submodule.span_le.mpr
-  rintro _ ⟨t,u,_,_,e,paid,rfl⟩
-  exact normDiff_mem A t u e paid
-
-private theorem forward_word_columns_le_rooted (j : ℕ) :
-    acWordSpace A j ≤ treeSpace A j := by
-  apply Submodule.span_le.mpr
-  rintro _ ⟨t,_,paid,rfl⟩
-  exact Φ_mem_treeSpace A t paid
-
 private theorem widthTwenty_cyclicFifth_lowFlags_from_wordSevenRank
     (ho : HasOrder 14 A b) (tri : A.IsLowerTriangular) (live : ∀ i, b i ≠ 0)
     (front5 : finrank K (acWordZeroSpace A 5) = 3)
@@ -103,49 +93,21 @@ private theorem widthTwenty_cyclicFifth_lowFlags_from_wordSevenRank
   obtain ⟨f4,r4⟩ := step 3 (by decide) (by decide)
   simp only [Nat.reduceAdd] at f2 r2 f3 r3 f4 r4
   change finrank K (primitiveBack A b 4) = 3 at rear5
-  have ff2 : finrank K (acWordZeroSpace A 2) = 0 := by omega
-  have rr2 : finrank K (primitiveBack A b 1) = 0 := by omega
+  have mid := widthTwenty_dirkLiveCut ho tri live
   have ff3 : finrank K (acWordZeroSpace A 3) = 1 := by omega
   have rr3 : finrank K (primitiveBack A b 2) = 1 := by omega
   have ff4 : finrank K (acWordZeroSpace A 4) = 2 := by omega
   have rr4 : finrank K (primitiveBack A b 3) = 2 := by omega
   let T := normalizedReflection A b
-  have align := (dirk_primitiveBack_one_zero rr2).1
-  have fQuiet := Submodule.finrank_eq_zero.mp ff2
+  have align := (dirk_primitiveBack_one_zero mid.rearSecond).1
+  have fQuiet := Submodule.finrank_eq_zero.mp mid.frontSecond
   have rQuiet : acWordZeroSpace T 2 = ⊥ := by
     apply Submodule.finrank_eq_zero.mp
     rw [finrank_normalizedReflection_acWordZeroSpace_eq ho live align 2 (by decide)]
-    exact rr2
-  have first : ∀ j, A 0 j = 0 := by
-    have z := monomialStageDefect_mem_acWordZeroSpace A 1
-    rw [fQuiet, Submodule.mem_bot] at z
-    exact dirk_first_row_of_zero_quadratic tri (congrFun z 0)
-  obtain ⟨⟨g6,g7⟩,⟨h6,_⟩⟩ :=
-    Chronological.dirk_word_grade_three_to_six_and_seven_gains tri ho' (by decide)
-  change finrank K (acWordZeroSpace A 3)+4 ≤ finrank K (acWordZeroSpace A 6) at g6
-  change finrank K (acWordZeroSpace A 3)+6 ≤ finrank K (acWordZeroSpace A 7) at g7
-  change finrank K (primitiveBack A b 2)+4 ≤ finrank K (primitiveBack A b 5) at h6
-  have clockAndF7 : finrank K ↥((coeffEval A 7).range ⊔ acWordZeroSpace A 7) =
-      8+finrank K (acWordZeroSpace A 7) :=
-    finrank_range_sup_eq_of_separation _ _
-      (coeff_separated_acWord_zero_row ho' first (d:=7) (j:=7) (by decide) (by decide))
-  have dimWord7 : 15 ≤ finrank K (acWordSpace A 7) := by
-    have dim := Submodule.finrank_mono (acWordMidpoint_le_wordSpace A (q:=7) (j:=7) le_rfl)
-    omega
-  have dim7 := dimWord7.trans (Submodule.finrank_mono (forward_word_columns_le_rooted (A:=A) 7))
-  have gradeTen := high dimWord7
-  have cap6 := finrank_annih (treeSpace A 7)
-  rw [Fintype.card_fin] at cap6
-  have rev6 : finrank K (primitiveBack A b 5) ≤ finrank K (annih (treeSpace A 7)) :=
-    Submodule.finrank_mono (primitiveBack_annih ho 7 5 (by decide))
-  have r6exact : finrank K (reverseWordDefect A b 6) = 5 := by
-    change finrank K (primitiveBack A b 5) = 5
-    omega
-  have g6rooted := Submodule.finrank_mono (forward_word_pure_le_rooted (A:=A) 6)
-  have six : zeroSpace A 6 = acWordZeroSpace T 6 :=
-    zeroSpace_eq_normalizedReflection_acWordZeroSpace_of_cut ho live align (k:=7)
-      (by decide) (by omega) (by omega)
-  have g3rooted := Submodule.finrank_mono (forward_word_pure_le_rooted (A:=A) 3)
+    exact mid.rearSecond
+  have gradeTen := high mid.wordSeven.symm.le
+  have six := mid.sixthAgreement
+  have g3rooted := Submodule.finrank_mono (acWordZeroSpace_le_rooted A 3)
   have r3exact : finrank K (reverseWordDefect A b 3) = 1 := rr3
   have three : zeroSpace A 3 = acWordZeroSpace T 3 :=
     zeroSpace_eq_normalizedReflection_acWordZeroSpace_of_cut ho live align (k:=10)
@@ -245,7 +207,7 @@ theorem widthTwenty_cyclicFifth_lowFlags
   have a7 := finrank_annih (acWordSpace A 7)
   have a10 := finrank_annih (acWordSpace A 10)
   simp only [Fintype.card_fin] at a7 a10
-  have inc := Submodule.finrank_mono (forward_word_columns_le_rooted (A:=A) 10)
+  have inc := Submodule.finrank_mono (acWordSpace_le_rooted A 10)
   omega
 
 /-- Ordinary order fourteen of the actual reversed reflected DIRK

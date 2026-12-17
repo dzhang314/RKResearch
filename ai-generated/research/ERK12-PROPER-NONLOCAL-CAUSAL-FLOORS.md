@@ -3723,3 +3723,353 @@ stdout is
 ```text
 50033 60 [44442, 3989, 11045, 24898, 14947, 25696, 23994, 29345, 25505, 45084, 4892, 6413, 9168, 16344, 22148, 18038]
 ```
+
+## One core, zero h-pools and nonzero accessory total: eight raw labels
+
+**Scope.** Real strict aligned width-19 ordinary ERK12 in the
+proper nonlocal/no-local-\(L_6\) active mixed 15/16 chart with wholly
+raw \(F_5\), full raw rank-seven \(F_6=F_5+CF_5\), rank-one
+\(U=F_2=\mathbb Rd_0\), and the genuine nonzero accessory
+normalization \(\sigma=h\odot v,\ v=Ad_0\). Every numerical
+\(h\)-pool is zero, but at least one numerical \(\sigma\)-pool
+is nonzero. This gives a structural reduction and an actual
+earliest-donor condition, **not an exclusion**. It is disjoint
+from the normalized zero-\(\sigma\)-pool packets and from the
+pointwise \(h\odot v=0\) branch.
+
+### Eight labels, a true fifth gauge, and two sparse identities
+
+Use the actual intrinsic split from the cubic-adjoint section above.
+The only \(h\)-quiet raw is literal2 and \(d_0\) is supported
+there. There are eleven exterior raws, all \(h\)-active, and
+at most two at each clock. Indeed any local raw contrast
+that kills \(h\) and \(hv\) kills \(W\) and its shift, so it
+lies in \(E_5+\mathbb RT\); its actual living and terminal
+zeros make it pure fifth, and clock locality puts it in
+the invariant literal core. Thus a double has unequal
+actual \(v\)-values.
+
+The seven scalar \(\sigma\)-moments force at least eight
+nonzero numerical \(\sigma\)-pools, all at exterior raw
+labels since \(v\) is wholly raw. If there are \(d\) doubles,
+there are \(11-d\) raw labels and \(11-2d\) raw singletons.
+Every singleton must have an \(h\)-active living mate,
+because its total \(h\)-pool is zero and its own \(h\ne0\).
+There are six preterminal living labels and the literal
+terminal has zero \(h\), so \(11-2d\le6\) and \(11-d\ge8\)
+force \(d=3\). Thus there are exactly eight raw labels:
+three doubles and five singletons. All eight \(\sigma\)-pools
+are nonzero, with the one-dimensional barycentric measure.
+The five singleton labels are distinct preterminal
+Lobatto labels. Let \(e\) denote the sixth preterminal
+label, and let \(G_5\) be the monic hull of the five
+singletons. At most one of the doubles has a living
+mate, necessarily at \(e\), so at least two doubles
+are off the preterminal grid.
+
+In the actual bank \(F_5=d_0+vP_2+\mathbb Rw\),
+\(F_6=d_0+vP_3+wP_1\), use the five genuine \(h w\)-moments
+to gauge \(w\). Specifically, the ratio of its total
+numerical \((h\odot w)\)-pool to the nonzero \(\sigma\)-pool
+is the evaluation of a quadratic: multiplication by
+any polynomial of degree at most four preserves its
+orthogonality, and the dimension of the eight-label
+nullspace is three. Subtract the corresponding true
+\(vP_2\) column to make all \(hw\) pools zero, and subtract
+a multiple of \(d_0\) to set \(w_2=0\). At each singleton
+this \(w\) reads zero. At each off-grid double the
+two \(h\)-reads are opposite, so its two \(w\)-reads
+coincide.
+
+With forward \(X=C\), let
+\(F(X)=(X-e)G_5(X)\) be the monic preterminal Lobatto hull
+and \(T=e_{19}\). The actual marker is
+\(\tau=F(C)\mathbf1-F(1)T\in F_6\).
+Pool \(h\odot\tau\) in its \(F_6\) decomposition.
+The scalar marker has zero total \(h\)-pool at every
+clock, and \(h d_0=0\) and the new \(hw\)-pools are zero.
+Consequently the \(vP_3\) multiplier vanishes on all
+eight nonzero \(\sigma\)-pools, hence is zero:
+\(\tau=\kappa d_0+w L_1(C)\) for an affine \(L_1\).
+At each off-grid double \(F\ne0\), hence its common
+\(w\)-read is nonzero. The true two \(\sigma w\)-moments,
+paid by \(2+3+5+1=11\), are now supported on the three
+double labels. At least two of their pools are nonzero,
+because at an off-grid double the \(w\)-read is common
+and nonzero and its \(\sigma\)-pool is nonzero. In fact
+all three pools are nonzero by the two moments. The
+ratio of the three-label barycentric measure to the
+eight-label barycentric measure is precisely a common
+nonzero multiple of \(G_5\). Thus
+\[
+ \frac{(\sigma w)_{\rm pool}(s)}{\sigma_{\rm pool}(s)}
+       =\nu G_5(s)\quad\text{at the three double labels},\qquad
+        \nu\ne0 .
+\]
+At the two different off-grid doubles this is their
+literal common \(w\)-value. Comparing \(F=w L_1\) there
+determines the actual affine:
+\[
+               L_1(X)=(X-e)/\nu .
+\]
+For an on-grid double at \(e\) this only fixes the
+weighted \(\sigma\)-ratio, not literal equality of
+its two \(w\)-reads.
+
+Similarly the four true \(\sigma v\)-moments give a
+polynomial \(R_3\) of degree at most three whose value at
+each raw label is the ratio of its \(\sigma v\)-pool
+to its \(\sigma\)-pool. Apply the identical total-\(h\)
+argument to the genuine grade-six difference
+\(v\odot v-v R_3(C)\). It has no \(vP_3\) multiplier,
+and its literal2 read is zero. Hence
+\[
+            v\odot v-vR_3(C)=w L_2(C),\quad \deg L_2\le1 .
+\]
+On a singleton \(v=R_3\). At an off-grid double
+with common \(w_s\), the two unequal actual states satisfy
+\(v_i+v_j=R_3(s)\), \(v_i v_j=-w_sL_2(s)\).
+No assertion about the individual two raw reads at an
+on-grid double was needed.
+
+### A true fifth at the exceptional clock, with an earliest-input condition
+
+The actual fifth
+\[
+           g=G_5(C)\mathbf1-w/\nu-\xi d_0
+\]
+can be corrected on literal2. It reads zero away from
+the \(e\)-clock and literal terminal: at the singletons
+both terms vanish, at every off-grid double the literal
+common values coincide, and on the five singleton
+living mates the raw \(w\) is zero. Its living \(e\)-read
+is nonzero, \(G_5(e)\); the possible \(e\)-double is not
+erased. Strictness makes the terminal piece inert under
+\(A\). The true \(Ag\) has scalar \(JG_5(X)=\int_0^X
+G_5(s)\,ds\), and since \(F_6\) is wholly raw this is its
+**actual** read at every living stage.
+
+If \(e\) is proper, \(JG_5(x)\ne0\) at every proper
+Lobatto root \(x\), including \(x=e\). To verify this
+without a numerical scan, take a place above 5. All five
+proper roots are integral there and reduce to \(3\):
+the proper polynomial \(132X^5-330X^4+300X^3-120X^2+20X-1\)
+reduces to \(2(X-3)^5\). The coefficient of \(X^4\) in
+\(G_5=X\prod_{\text{other four proper }r}(X-r)\) reduces
+to \(-4\cdot3\ne0\). Thus \(5JG_5(x)\) reduces to that
+coefficient times \(x^5\); every other integration
+denominator is prime to 5. This is a unit at every
+proper \(x\).
+
+In particular if proper \(e\) had no exterior raw
+at its clock, its own actual \(Ag\)-read would be zero
+by strictness, a contradiction. It must instead host
+the one on-grid double. At least one of its two
+actual raws must be strictly before the first proper
+living stage and have a nonzero \(g\)-read: otherwise
+that stage would have no real earlier nonzero input to
+\(Ag\). The \(e\)-living piece cannot be such a donor,
+since its own site is either that first proper live
+or later. When \(e\) is literal origin no such
+preceding-raw claim is made; then all five singleton
+labels are the proper ones. No further tail, parameter,
+or stage exclusion is asserted.
+
+## One-core ERK12: an early two-primitive rank veto and the three-doubles cut
+
+**Exact scope.** Keep real strict aligned width-19 ordinary ERK12,
+proper nonlocal with the original active mixed 15/16 inlet and no
+local \(L_6\), wholly raw \(F_5\), full raw rank-seven \(F_6=F_5+CF_5\),
+\(U=F_2=\mathbb R d_0\), and the true nonzero accessory normalization
+\(\sigma=h\odot v,\ v=Ad_0\). The first rank veto below does not need
+\(h\)- or \(\sigma\)-pool conditions. For the first-living-9 application,
+also assume **zero numerical \(h\)-pools but some nonzero
+\(\sigma\)-pool**, and use the eight-label lemma proved in the eight-raw-label section above.
+It excludes completion of all three raw doubles through physical8
+when the first proper living is physical9. No statement about the
+other first-proper-9 inventories, later first proper lives, or the
+pointwise-zero split is made. There is no replay.
+
+### 1. Sixth is fresh; a return to the first head at seven is impossible
+
+Use the true one-core front and the critical donor identity
+\(b67b0f0a\): physical3 is at \(q=c_3\ne0\), physical4/5 at \(2q\),
+and the only core tap is the literal2 coordinate \(d_0\).
+Write \(\gamma=c_2\ne0\) and normalize \(X=C/q,\ B=A/q,\
+v'=v/(\gamma q^2)\). This is just homogeneous scaling of genuine
+columns, not a new tableau order. Here
+\[
+ v'_3=-1/4,\qquad v'_4=1,\qquad B v'=(1-X)v'.
+\]
+There are at most two exterior raws at each clock, with unequal
+actual \(v'\) on a double, by the normalized actual local
+\(h,\sigma\) test. All stages here through8 are raw apart from
+literal origin, by the true one-core living floor.
+
+At original stage6 of clock \(c_6=s\), the true three scalar
+moment sums on **only its actual strict nonzero clean donors**
+(the literal2 tap already removed) are
+\[
+ m_1=s^2/2+2U,\quad m_2=s^3/3+4qU/3,\quad
+ m_3=s^4/4+(2q^2-qs)U,\qquad U=v_6/\gamma .
+\]
+The only such donor labels are \(q,2q\), with both real 4/5
+taps in the latter pool. Their exact hull comparison gives
+\[
+ 0=m_3-3q m_2+2q^2 m_1
+   =(s-2q)\,[s^2(s-2q)/4-qU].
+\]
+A third exterior raw at \(2q\) is impossible. At \(s=q\)
+this forces the forbidden equal \(v\)-read with raw3. At \(s=0\)
+it gives \(U=0\), so the literal2 tap vanishes; the first two
+scalar sums kill the two clean clock pools. The true
+\(Av=(q-C)v\) then separates the 4/5 taps by their unequal
+\(v\)-reads, and the row sum duplicates literal origin. Thus
+physical6 is genuinely fresh and nonzero. Put \(x=s/q\); then
+\(x\notin\{0,1,2\}\) and its actual \(v'\)-read is
+\(x^2(x-2)/4\).
+
+There are now two true fourths clearing through6, with
+normalized scalar polynomials
+\[
+     F(X)=X^2(X-2)^2,\qquad P_4(X)=X(X-1)(X-2)(X-x).
+\]
+For \(P_4\) just correct the literal2 read. For \(F\) subtract
+\(4(X-2)v'\) and correct the literal2 read; this uses the
+actual states at \(1,x\) and the mask at the 4/5 pair.
+Both actual \(B\)-advances clear through7. A true fifth
+advancing one of these has actual model
+\(J F+v'B_2+\eta w\), or \(J P_4+v'\widetilde B_2+
+\widetilde\eta w\), apart from literal2, with
+\(Jf(X)=\int_0^X f\). If 7 repeats the actual raw3 at clock 1,
+then both models have two zero raw reads at each of 1 and 2.
+For any such double \(s\), eliminate the actual unequal
+\(v'_i,v'_j\) from its two zero reads. This gives
+\(J F(s)+\eta\,\widehat w_s=0\) and its second counterpart,
+where \(\widehat w_s=(v'_j w_i-v'_i w_j)/(v'_j-v'_i)\);
+no equality of the two literal \(w\)-reads is assumed.
+Thus the two scalar primitive value columns at 2 and 1
+are dependent, even if an effective \(w\)-value vanishes.
+But
+\[
+\begin{array}{c|cc}
+ & JF & JP_4\\ \hline
+ 2 &16/15&-4/15\\
+ 1 &8/15&(7-15x)/60
+\end{array}
+\]
+has determinant \(-4(x-1)/15\ne0\). Raw7 cannot repeat
+raw3. A repeat of fresh6 is not excluded here.
+
+### 2. All three doubles cannot be completed before a first living9
+
+Assume the first proper living is physical9, with forward
+clock \(c\), and all three doubles of proved in the eight-raw-label section above are
+completed through8. The six exterior raws 3–8 are then
+exactly those six raw reads, on the three distinct nonzero
+forward clocks \(q,2q,qx\). The preceding veto means
+the order of the remaining mates is raw7 at \(qx\) and
+raw8 at \(q\). The true scalar advances of \(P_4\)
+and \(X P_4\) at this living stage are zero: all actual
+earlier inputs are killed by their support polynomials
+apart from literal2, and the literal tap \(A_{9,2}\) is
+zero by \(v_9=0\). Their scalar primitive values are exact
+there by the wholly raw fifth and sixth banks. For
+\(k=c/q\), these are
+\(\int_0^k P_4=0\) and \(\int_0^k X P_4=0\).
+The first gives
+\[
+ x=\frac{k(12k^2-45k+40)}{15(k-2)^2},\qquad k\ne0,2,
+\]
+where the same equation excludes \(k=2\) directly.
+Substituting in the second gives
+\[
+                   6k^4-60k^3+225k^2-360k+200=0 .
+ \tag{1}
+\]
+
+Use a common place over 5 of these actual algebraic clocks,
+with valuation \(v_5(5)=1\). Every proper Lobatto root
+reduces to \(3\). The leader of (1) is a unit and its
+reduction is \(k^4\), so \(v_5(k)>0\). At a root the
+minimum of \(4v_5(k),1+v_5(k),2\) must occur twice (the
+other two terms have strictly larger valuation). Thus
+\(v_5(k)\) is \(1/3\) or 1. In the first case
+\(k^3/5\) reduces to \(2\), from \(6k^4-360k\), and the
+displayed formula gives \(x\) integral and \(x\equiv2\).
+In the second case \(x\equiv0\) and \(x/k\equiv-1\).
+
+If the exceptional preterminal label \(e\) of proved in the eight-raw-label section above
+is proper, that lemma makes it one of the three actual
+completed double labels \(q,2q,qx\). Its ratio to \(c\)
+must be a unit reducing to \(1\). But \(1/k,2/k\) are
+nonintegral; and \(x/k\) is nonintegral in the first
+valuation case and reduces to \(-1\) in the second.
+Therefore \(e\) is literal origin. It has no exterior
+raw in this inventory, since the three completed double
+labels are all nonzero. All three are off the preterminal
+grid. After the true \(hw\)-pool gauge, the common
+literal \(w\)-value at each is a nonzero common constant
+times \(D_5(s)\) in the actual **unscaled** forward clock
+\(s\): the five singleton labels are the five proper
+Lobatto roots and \(G_5=D_5/132\).
+
+To compare the first two common w-values numerically,
+rescale this one gauged head so that
+\[
+             w=B(Xv')-v'Q_2(C/q)-\xi d_0 .
+\]
+This is a legitimate nonzero rescaling. In fact
+\(B(Xv')\) genuinely adds the fifth direction outside
+\(d_0+v'P_2\): it has actual read \(-1\) at physical4,
+where \(v'_4=1\); its same-clock 4/5 contrast divided by
+the \(v'\)-contrast is instead \(-4/3\). To check the
+contrast, the two actual scalar moment differences at
+4/5 give \(B_{54}=-(v'_5-v'_4)/3\); hence
+\[
+ B(Xv')_5-B(Xv')_4=-(v'_5-v'_4)+B_{54}v'_4
+                         =-\tfrac43(v'_5-v'_4).
+\]
+Thus the true equal \(w\)-reads at clock \(2q\) force
+\(Q_2(2)=-4/3\) and \(w(2q)=1/3\).
+The actual \(B\)-advance of the corrected \(P_4\)
+clears through8. At the three completed doubles its
+scalar \(JP_4\) equals a common multiple of the literal
+\(w\)-reads, since the nonzero \(v'\)-contrast kills
+the quadratic correction there. Since \(JP_4(2)=-4/15\)
+and \(JP_4(1)=(7-15x)/60\), this gives \(w(q)=(15x-7)/48\).
+Therefore the genuine head comparison requires
+\[
+               16\,D_5(q)/D_5(2q)=15x-7 .                    \tag{2}
+\]
+
+Now \(v_5(q)=-v_5(k)\), since \(c\) is a proper unit.
+The degree-five leading terms dominate in \(D_5(q)\)
+and \(D_5(2q)\). More precisely,
+\[
+       16 D_5(q)/D_5(2q)-\tfrac12
+       =\frac{32D_5(q)-D_5(2q)}{2D_5(2q)}
+\]
+has valuation strictly greater than 1: the degree-five
+terms cancel, all remaining nonconstant rational
+coefficients are divisible by 5, and the constant term
+after division has valuation \(5v_5(k)>1\).
+Equation (2) thus implies \(x\equiv1/2\) at this place,
+contradicting the two alternatives \(x\equiv2,0\) above.
+This excludes the actual three-completed-doubles
+first-living-9 inventory.
+
+**Related affine consequence, not an extra exclusion.**
+In the proved in the eight-raw-label section above gauge each double's two actual \(w\)-reads
+are nonzero. At an off-grid double this is the common value;
+at an on-grid double the zero \(hw\)-pool implies one zero
+would force both zero, contrary to the nonzero \(\sigma w\)-pool.
+Singletons all have nonzero \(v\). Thus the true
+\(v\odot v-vR_3(C)=wL_2(C)\) shows that if \(L_2\ne0\)
+there is at most one zero-\(v\) exterior raw (one affine root,
+and at most one such read at that clock). If, at any first
+proper living, no more than three numerical predecessor labels
+have actual nonzero \(v\), the true \(A(vP_2)\) rows kill all their
+\(v\)-weighted input pools. This constrains the remaining
+input pools to completed doubles or actual zero-\(v\) reads;
+one does not identify an individual tap with such a pool.

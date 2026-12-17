@@ -1326,3 +1326,50 @@ This is a written scoped ERK exclusion with a small exact coefficient replay, no
 ## Conclusion for the literal-third maximal-nine chart
 
 The zero-marker cases are excluded above. The nonzero-marker case cannot begin at physical stage eight; at physical nine, the forced stage-10 and stage-11 ordering leaves just the two continuations excluded by the common primitive. This completes the exact chart, with wholly raw fifth, the original active mixed proper inlet, and the literal third-grade core. It does not exclude all aligned proper nonlocal cases or change the unrestricted 19–20 bound.
+
+## Maximal-nine full-fourth length three: first living is at least eight without a literal third flag
+
+**Scope.** Exact real strictly explicit aligned order-12 width-19 proper nonlocal/full-fourth length-three chart with an active proper mixed 15/16 inlet and nine anchored sites. Keep the tracked stationary transpose, wholly raw fifth, complete cubic head and the two literal core axes (2 and a second through5). The first nonliteral living site is at least physical8, without assuming \(F_3=U\) or \(U\subset F_3\). The new proof treats the sole missing first7 inventory. First8 is not excluded here.
+
+Use \(X=C/a,\ B=A/a\) with \(a\) the first nonliteral living clock, normalized to \(1\). Exterior raws have eight distinct clocks with nonzero heads \(w=P(X)\), \(\deg P\le3\), and \(P\) is nonzero on all eight preterminal anchors including 0. Use \(F_4=U+wP_1,\ F_5=U+wP_2,\ F_6=U+wP_3+\mathbb R\tau\). The actual inner output \(\hat b_i=B_{ji}\) at first living \(j\) has exact scalar quadrature through degree four. It kills \(U,w,Xw\) because their advances lie in the wholly raw \(F_5\). At a zero-\(\tau\) living read it also kills \(X^2w\) via the exact \(F_6\) bank. The at most two exterior raws before any \(j\le6\) are separated by the first two marked head moments. If \(\tau_j=0\), the first three marks separate even the three exterior raws before \(j=7\). In either case this leaves only the literal origin as a nonzero output donor, against the genuine first scalar moment.
+
+Let \(j=7,\ \tau_7\ne0\). Its three exterior raw donor weights times their nonzero heads form a nonzero three-node barycentric measure, so all are genuinely used. If one is numerical zero, the original raw-zero first7 proof in ERK12-MAXIMAL-ANCHORED-FIRST-TAU-ZERO.md applies with that zero in its actual place. Its left Radau weights use the two nonzero exterior clocks; its two true probes clear all earlier donors and literal core, and its exact fifth corrections divide by \(X\) at the actual raw zero. The seventh through ninth tap calculations do not read a specific prior raw tap or require the zero to be physical6.
+
+If all three exterior raw donors are nonzero, the original no-zero first7 proof applies whenever the actual \(E_3\) prefix through6 has rank six. Its inner adjoint annihilates the genuine \(E_3\) by exact degree-four and fourth residual pairings, without assuming \(U\subset F_3\) to obtain that annihilation. Full rank buys alignment and gives last actual raw6 clock \(1\). Its old comparison uses that literal raw6 clock, the other two nonzero exterior clocks and zeroes through6. This transfers immediately for \(U\subset F_3\), since the scalar \(P_3\) fills the four distinct exterior/origin labels and the two literal core directions are then available.
+
+### The deficient prefix yields a true cubic probe
+
+Assume the three exterior clocks are nonzero and the actual \(E_3\) prefix is deficient. Necessarily \(U\nsubseteq F_3\), and \(F_3\subset U+\mathbb Rw\) by \(XF_3\subset F_4\). Write \(d=Ac-c^{\odot2}/2\), \(c=C\mathbf1\), with \(d\in U\) by the two actual forward marks and \(d_2\ne0\). The true \(Ad\notin U\): if nonzero there, its zero second read and \(d_2\ne0\) span \(U\) in \(F_3\). If \(Ad=0\), its third read forces \(A_{32}=0\), so \(c_3\ne0\) by the duplicate-origin veto and \(d_3=-c_3^2/2\ne0\). The other core would be literal3, and \(c_3\ne c_2\) since otherwise rows2/3 duplicate. Then \(d,Cd\in F_3\) span \(U\), the same contradiction. Therefore choose \(w=Ad\) and \(F_3=\operatorname{span}(d,w)\). This is only a nonzero head rescale and core correction, retaining the complete cubic and nonzero guards.
+
+Let \(G_3\) be the hull of the three earlier exterior raw clocks. A nonzero actual \(E_3\) vector clearing through6 cannot be in \(F_3\), since the literal second read and an exterior nonzero head detect that space. Its head coefficient is nonzero: otherwise the scalar cubic vanishes on four distinct exterior/origin labels and the remaining core read detects \(d\). Normalize it to \(g=q-w+\delta d\), with \(q\) a genuine cubic and \(q(0)=0\). On those three ext raws \(P=q\), so \(P=q+\eta G_3\) as polynomials, \(\eta\ne0\) by \(P(0)\ne0\). The actual \(Bg,BXg\) clear7 and have exact scalar models at live7, giving \(\int_0^1 q=\int_0^1 Xq=0\). Orthogonality with weight \(X\) fixes the scalar after one common nonzero scale:
+\[
+          q=XQ_2,\quad Q_2=X^2-6X/5+3/10,\qquad g_7=q(1)=1/10 .
+\]
+The same scale applies to the head. The real \(D=BX-XB+B^2\) takes \(g\) to \(F_5\). Its zero through7 and the three early nonzero raw heads and core detect that space, so \(Dg=0\).
+
+Put \(\chi=Bg,\ \Omega=B\chi,\ \psi=(X-1)g\). The true scalar primitives for \(\chi,\Omega\) are
+\[
+             Jq=X^2(X-1)(5X-3)/20,\qquad
+             J^2q=X^3(X-1)^2/20 .
+\]
+The true raw fits are \(Jq+P L_1=G_3L_\chi\) and \(J^2q+P M_2=G_3L_\Omega\), with \(\deg L_1,\deg L_\chi\le1,\ \deg M_2,\deg L_\Omega\le2\). Here \(L_\chi\) is not zero because a zero raw fit and the double scalar origin, \(P(0)\ne0\), would make \(L_1=0\) and then \(Jq=0\). Also \(B\psi=(X-1)\chi-\Omega\) by the actual \(Dg=0\).
+
+If actual8 lives, its clock differs from 0 and 1, so the adjacent \(Dg=0\) kills \(B_{8,7}\). This gives \(\chi_8=\Omega_8=0\), impossible by their living primitives. Thus 8 is raw at a new exterior clock \(x\). The genuine \(D(Xg)\in F_6\) clears through8: the possible adjacent term at 8 equals that for \(Dg\) since \(X_7=1\), with no two-step path. The nonzero \(\tau_7\), the four distinct exterior raw heads through8 and the two core axes detect \(F_6\), hence \(D(Xg)=0\) and \(D\psi=0\).
+
+#### Raw8 at a clock different from 1
+
+If \(x\ne1\), \(Dg=0\) gives \(B_{8,7}=0\), so \(\chi_8=\Omega_8=0\), and the sole root of the nonzero affine \(L_\chi\) is \(x\). The actual \(\psi\) first reads at raw8, with \(\psi_8=-(x-1)\eta G_3(x)\ne0\). If actual9 differs from \(x\), \(D\psi=0\) gives the real \(B_{9,8}=0\). Also \(\Omega\) clears9 since \(\chi\) clears8. That zero excludes living9 regardless of its clock, by \(J^2q\). At raw9 the labels \(x\) and the three early raws cannot repeat, so \(\chi_9\ne0\). The same zero tap gives \(0=(B\psi)_9=(X_9-1)\chi_9\), hence \(X_9=1\).
+
+Now the actual \(\Omega\) raw fit vanishes at \(x,1\), and the actual \(\chi\) raw fit is a nonzero multiple of \(G_3(X-x)\). Hence \(\Omega_{\rm raw}=\rho(X-1)\chi_{\rm raw}\) as polynomials. Subtract their genuine fits: \(J^2q-\rho(X-1)Jq\) is \(P\) times a quadratic-or-less. The double origin and the zero at 1, with \(P(0)P(1)\ne0\), kill that polynomial. The displayed primitives would then give \(X=\rho(5X-3)\), impossible.
+
+#### Raw8 at the repeated clock 1
+
+If \(x=1\), strict \(\Omega_8=0\), \(J^2q(1)=0\) and \(P(1)\ne0\) give \(M_2=(X-1)M_1\) with \(\deg M_1\le1\). At the three early exterior raw roots \(P=q\) and both advances vanish. Thus the following cubics are constant multiples of \(G_3\), allowing zero constants:
+\[
+ \frac{X(X-1)(5X-3)}{20}+Q_2 L_1=C G_3,\qquad
+ \frac{X^2(X-1)}{20}+Q_2 M_1=C_2 G_3 .
+\]
+These follow by dividing \(Jq+qL_1\) by \(X\) and \(J^2q+qM_2\) by \(X(X-1)\); none of the three early raw nodes is 0 or 1, since raw8 uses 1. Eliminating \(G_3\) makes \(Q_2\) divide
+\(X(X-1)[C X-C_2(5X-3)]\). Coprimality with \(X(X-1)\) kills the affine factor, hence \(C=C_2=0\). The first identity would then require \(Q_2\) to divide \(X(X-1)(5X-3)\), impossible. No repeated-clock tap was assumed zero.
+
+Thus the genuinely missing first7 case is excluded without arithmetic. Together with the paid old cases this gives the claimed floor. In particular it does not assume inner alignment in the deficient case.

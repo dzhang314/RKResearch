@@ -3312,6 +3312,279 @@ def _ap_three_early_fixed_fourth_exact():
         q,inv=qa,ia
 
 
+def _ap_one_clean_exterior_probe_bank(x,a,U,T,w,gs,dirty,strict,at,unit):
+    # a is the sole clean exterior, T the cubic of the three old dirty labels.
+    Q=(a-x)*U
+    MQ=strict(Q)
+    if dirty:
+        first,wide=[],[]
+        for s in gs:
+            first.append(unit(at(MQ,s)))
+            B=strict((x-s)*Q)
+            for t in gs:
+                if t!=s:
+                    wide.append(unit(at(B,t)))
+        return first,wide
+    from itertools import permutations
+    def det3(B):
+        return sum(((-1)**sum(l[i]>l[j] for i in range(3) for j in range(i+1,3))*
+                    B[0][l[0]]*B[1][l[1]]*B[2][l[2]] for l in permutations(range(3))),0)
+    UA,UW=at(U,a),at(U,w)
+    L=-(w-x)*at(T,a)*UW-(x-a)*at(T,w)*UA
+    p=-(w-a)*UA*UW*T-L*U
+    assert not at(p,a) and not at(p,w)
+    H=strict(p)
+    Hw=at(H,w)
+    D=(x-w)*(x-a)
+    P=[D,D*x,D*x*x]
+    F=list(map(strict,P))
+    Fw=[at(f,w) for f in F]
+    entrance,rank4,head,dense=[unit(at(MQ,w))],[],[unit(Hw)],[]
+    for s in gs:
+        if s==w:
+            continue
+        rank4.append(unit(at(strict((x-w)*Q),s)))
+        Hs=at(H,s)
+        head.append(unit(Hs))
+        As=[at(f,s) for f in P]
+        Fs=[at(f,s) for f in F]
+        for t in gs:
+            if t in (w,s):
+                continue
+            B=[(s-t)*Hs*a+(t-w)*Hw*b for a,b in zip(Fw,Fs)]
+            dense.append(unit(det3([As,B,[at(f,t) for f in F]])))
+    return entrance,rank4,head,dense
+
+
+
+def ap_three_early_exterior_clean_fourth():
+    from sympy import GF, QQ
+    from sympy.polys.rings import ring
+    global q,inv
+
+    def old_exact():
+        global q,inv
+        qa,ia=q,inv
+        try:
+            q=lambda a:a
+            inv=lambda a:Fraction(1,a)
+            _,_,D,W,e,U,T,m,B,_,_,Z,*_=ap_early_u_frame(True)
+            A,v,u,w=ring("v,u,w",QQ)
+            def read(P,x):
+                return sum((A.from_dict({(0,i,0):a for i,a in enumerate(row) if a})*x**j
+                            for j,row in enumerate(P)),A.zero)
+            Uv,Uw,Tv,Tw,Mv,Mw=[read(F,x) for F in (U,T,m) for x in (v,w)]
+            E0=u_scale(u_mu(T),[-1])
+            Ev,Ew=read(E0,v),read(E0,w)
+            d,eta=read([D],v),read([e],v)
+            E=Uv*(read(Z,w)-d*read(B,v))+d*eta*(w-v-2)*Ev
+            C=Uv*Ew+Mw*Tv+Ev*((w-v-2)*Mw-Uw)
+            C=(C-(Tw-2*Ew)*Mv).exquo(v-w)
+            assert (Mv.degree(v),E.degree(v),C.degree(v))==(3,5,4)
+            R,uu,ww=ring("u,w",QQ)
+            G=u**8*d*read([W],v)**2
+            F=Mv.resultant(E)
+            assert F.degree(uu)==48
+            F=F.exquo(R.from_dict({(i,j):a for (k,i,j),a in G.items() if k==0}))
+            J=Mv.resultant(C)
+            assert (F.degree(uu),J.degree(uu))==(31,27)
+            S,t=ring("u",QQ)
+            J1=J.evaluate(ww,1).exquo(t-2)
+            assert J1.degree(t)==26
+            return ww,F,J,J1
+        finally:
+            q,inv=qa,ia
+
+    ww,FOld,JOld,J1=old_exact()
+    place(10079,(613,2326,5040,7754,9467))
+    R,v,x,u=ring("v,x,u",GF(p))
+    data=ap_early_u_frame()
+    U,T,m=data[5:8]
+    def lift(F,z):
+        return sum((R.from_dict({(0,0,i):a for i,a in enumerate(row) if a})*z**j
+                    for j,row in enumerate(F)),R.zero)
+    U,T,M=lift(U,x),lift(T,x),lift(m,v)
+    def strict(F):
+        return R.from_dict({(i,j+1,k):a*inv(j+1) for (i,j,k),a in F.items()})-F
+    def at(F,c):
+        if c==v:
+            return sum((a*v**(i+j)*u**k for (i,j,k),a in F.items()),R.zero)
+        return R.from_dict({(i,0,j):a for (i,j),a in F.evaluate(x,c).items()})
+    L,z=ring("u",GF(p))
+    M=M.evaluate(x,0)
+    W=L.from_dict({(i,):a for i,a in enumerate(data[3])})
+    v0=M.ring.gens[0]
+    assert M.degree(v0)==3 and L.from_dict({(i,):a for (j,i),a in M.items() if j==3})==W*inv(6)
+    def scalar_res(F):
+        return L.from_dict(dict(M.resultant(F.evaluate(x,0))))
+    def reduce_old(F):
+        terms={}
+        for (j,),a in F.items():
+            assert a.denominator%p
+            terms[(j,)]=q(a.numerator*inv(a.denominator))
+        return L.from_dict(terms)
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(a*inv(ga)) for a in nodes]
+        leaders,cubic_units,first,wide,entrance,rank4,head,dense=[],[],[],[],[],[],[],[]
+        for w in gs:
+            if w!=1:
+                A=reduce_old(FOld.evaluate(ww,w))
+                assert A.degree(z)==31
+                leaders.append(int(A.LC))
+                cubic_units.append(int(A.resultant(W)))
+                def unit(F):
+                    return int(A.resultant(scalar_res(F).rem(A)))
+                f,n=_ap_one_clean_exterior_probe_bank(x,v,U,T,w,gs,True,strict,at,unit)
+                first+=f
+                wide+=n
+            A=reduce_old(J1 if w==1 else JOld.evaluate(ww,w))
+            assert A.degree(z)==(26 if w==1 else 27)
+            leaders.append(int(A.LC))
+            cubic_units.append(int(A.resultant(W)))
+            def unit(F):
+                return int(A.resultant(scalar_res(F).rem(A)))
+            e,a,h,d=_ap_one_clean_exterior_probe_bank(x,v,U,T,w,gs,False,strict,at,unit)
+            entrance+=e
+            rank4+=a
+            head+=h
+            dense+=d
+        receipt.append(tuple(prod_nonzero(z,n) for z,n in zip(
+            (leaders,cubic_units,first,wide,entrance,rank4,head,dense),(9,9,20,80,5,20,25,60))))
+    assert len(receipt)==4
+    print("Width15 three early distinct outsiders, AP clean exterior fourth")
+    print("Exact old resultant degrees: dirty 48 to 31; clean 27/26")
+    print("p10079: 36 old leaders and 36 cubic units; dirty 80/320 first/wide; clean 20/80/100/240 entrance/wide/head/dense")
+    print("Exact products by noncentral diagonal:",receipt)
+
+
+def ap_three_early_exterior_clean_third():
+    from sympy import GF,QQ
+    from sympy.polys.rings import ring
+    global q,inv
+
+    def forms():
+        global q,inv
+        qa,ia=q,inv
+        try:
+            q=lambda a:a
+            inv=lambda a:Fraction(1,a)
+            H,k,D,_,e,U0,T0,m0,B0,*_=ap_early_u_frame(True)
+            R,v,x,u=ring("v,x,u",QQ)
+            S,s=ring("u",QQ)
+            Du=S.from_dict({(i,):c for i,c in enumerate(D)})
+            def C(A):return R.from_dict({(0,0,i):a for i,a in enumerate(A) if a})
+            def read(A,t):return sum((C(a)*t**j for j,a in enumerate(A)),R.zero)
+            def red(F):return F.rem(C(D))
+            def iv(A):
+                B=S.from_dict({(i,):a for i,a in enumerate(A) if a})
+                L,_,G=B.gcdex(Du)
+                assert G==1
+                return C([L.get((i,),0) for i in range(3)])
+            def strip(F,a):
+                ans=R.zero
+                while F and F.degree(v)>0:
+                    n=F.degree(v)-1
+                    A=R.from_dict({(0,j,k):c for (i,j,k),c in F.items() if i==n+1})
+                    ans+=A*v**n
+                    F=red(F-A*v**n*(v-a))
+                assert not F
+                return ans
+            def strict(F):
+                return R.from_dict({(i,j+1,k):a/(j+1) for (i,j,k),a in F.items()})-F
+            def at(F,t):
+                return red(sum((a*v**i*t**j*u**k for (i,j,k),a in F.items()),R.zero))
+            ih,ik,iu=iv(H),iv(k),iv([0,1])
+            one=R.one
+            y,z=1+u,1+2*u
+            S=(x-1)*(x-y)
+            Sz=at(S,z)
+            U,B=red(read(U0,x)*ih),red(read(B0,x)*ih*ik/3)
+            m,eta=red(read(m0,x)*ih),red(C(e)*ih*ih*ik/3)
+            T=red(read(T0,x))
+            assert not red(m-strict(U)) and not red(m-B*U-eta*T) and not at(U,z)
+            e0=red(-strict(T))
+            ez=at(e0,z)
+            P1=red(2*at(e0,one)+(x-1)*iu*(2*ik*at(e0,y)-2*at(e0,one)))
+            AS=red(2*(x+1+(x-1)*ik)/3-1-y)
+            bv,mv,Ev,Av,mSv,Pv=[at(F,v) for F in (B,m,e0,AS,strict(S),P1)]
+            V=red(bv*U+eta*(v-z)*S)
+            DT=red(bv*mSv+mv*Av)
+            Dr=strip(strip(DT,one),y)
+            Hr=strip(strip(red(bv*Sz*Ev-ez*(z+2-v)*DT-mv*Sz*Pv),one),y)
+            Mr=strip(mv,z)
+            K=red(bv*Sz*(v-z)-ez*(Dr-bv*(z+2-x)))
+            Eclean=red(eta*(v-z)*(Sz*e0-ez*(z+2-x)*strict(S))-ez*V-m*K)
+            Edirty=strip(red(mv*(bv*Sz*e0-ez*(z+2-x)*(bv*strict(S)+V*AS)-V*Sz*P1)
+                         +at(B,z)*S*(v-x)*Mr*K-V*S*Hr),x)
+            assert (Eclean.degree(v),Edirty.degree(v))==(2,4)
+            Tdirty=red((x-1)*(x-y)*(x-v))
+            return D,[(H,ih),(k,ik),([0,1],iu)],Eclean,Edirty,V,Tdirty
+        finally:
+            q,inv=qa,ia
+
+    D,guards,Eclean,Edirty,U,T=forms()
+    place(1000033,(264181,457184,500017,542850,735853))
+    G=GF(p)
+    R,v,x,u=ring("v,x,u",G)
+    V,v0,u0=ring("v,u",G)
+    L,z0=ring("u",G)
+    du=L.from_dict({(i,):a for i,a in enumerate(D)})
+    d=R.from_dict({(0,0,i):a for i,a in enumerate(D)})
+    def lift(F):
+        A={}
+        for e,a in F.items():
+            assert a.denominator%p
+            A[e]=q(a.numerator*inv(a.denominator))
+        return R.from_dict(A)
+    for a,ia in guards:
+        a=R.from_dict({(0,0,i):c for i,c in enumerate(a)})
+        assert (a*lift(ia)).rem(d)==1
+    C,E,U,T=map(lift,(Eclean,Edirty,U,T))
+    def at(F,a):
+        return sum((c*v**i*a**j*u**k for (i,j,k),c in F.items()),R.zero).rem(d)
+    def strict(F):
+        return R.from_dict({(i,j+1,k):a*inv(j+1) for (i,j,k),a in F.items()})-F
+    def drop(F):return V.from_dict(dict(F.rem(d).evaluate(x,0)))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(a*inv(ga)) for a in nodes]
+        leaders,first,wide,entrance,rank4,head,dense=[],[],[],[],[],[],[]
+        for w in gs:
+            for dirty in (True,False):
+                if dirty and w==1:
+                    continue
+                J=drop(at(E if dirty else C,w))
+                n=4 if dirty else 2
+                assert J.degree(v0)==n
+                ld=L.from_dict({(j,):a for (i,j),a in J.items() if i==n})
+                leaders.append(int(du.resultant(ld)))
+                def unit(F):
+                    return int(du.resultant(L.from_dict(dict(J.resultant(drop(F))))))
+                ans=_ap_one_clean_exterior_probe_bank(x,1+2*u,U,T,w,gs,dirty,strict,at,unit)
+                if dirty:
+                    a,b=ans
+                    first+=a
+                    wide+=b
+                else:
+                    a,b,c,h=ans
+                    entrance+=a
+                    rank4+=b
+                    head+=c
+                    dense+=h
+        receipt.append(tuple(prod_nonzero(values,n) for values,n in zip(
+            (leaders,first,wide,entrance,rank4,head,dense),(9,20,80,5,20,25,60))))
+    assert len(receipt)==4
+    print("Width15 three early distinct outsiders, AP clean third and dirty exterior fourth")
+    print("Exact D3 quotient: clean/dirty fifth paid v-degrees 2/4")
+    print("p1000033: 36 leaders; dirty 80/320 first/wide; clean 20/80/100/240 entrance/wide/head/dense")
+    print("Exact products by noncentral diagonal:",receipt)
+
+
 def five_dirty_pairs_quadratic_clean_bank():
     from functools import reduce
     from itertools import permutations
@@ -5581,5 +5854,9 @@ elif "--five-dirty-pairs-nonquadratic-clean-rank" in argv[1:]:
     five_dirty_pairs_nonquadratic_clean_rank()
 elif "--seven-weighted-dirty-one-clean-head" in argv[1:]:
     seven_weighted_dirty_one_clean_head()
+elif "--three-distinct-outsiders-three-early-ap-clean-third-exterior-fourth" in argv[1:]:
+    ap_three_early_exterior_clean_third()
+elif "--three-distinct-outsiders-three-early-ap-clean-exterior-fourth" in argv[1:]:
+    ap_three_early_exterior_clean_fourth()
 else:
     five_gauss()

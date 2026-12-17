@@ -1884,38 +1884,76 @@ def three_distinct_three_early_binary_two_dirty_carriers():
     print("AP unequal-h / invisible zero-Kj / visible fifth / visible fourth; STAR visible three phases:",receipts)
 
 
-def three_distinct_three_early_binary_two_dirty_high_kj(one_dirty=False):
-    from itertools import combinations, permutations
-    place(1579,(403,772,790,808,1177))
-    K=sqrt2_exact_coefficients()
-    s,a,d,m,n,iv,*_=K
-    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,_,ideal,interp,_=binary_distinct_polynomials(K)
+def _binary_three_early_null_tools(K):
+    from itertools import permutations
+    s,_,_,_,_,iv,*_=K
+    _,_,plus,times,sc,_,ap,ps,neg,pm,_,_,_,_,_,_,_=binary_distinct_polynomials(K)
     one=s(1)
     def prod(A):
         r=[one]
         for b in A:
             r=pm(r,b)
         return r
-    def poly_add(A,B):
+    def add(A,B):
         nr=max(len(A),len(B))
         return [ap(a,b) for a,b in zip(A+[[]]*(nr-len(A)),B+[[]]*(nr-len(B)))]
-    def poly_scale(A,b):
+    def scale(A,b):
         return [pm(a,b) for a in A]
-    def poly_eval(A,x):
+    def ev(A,x):
         r=[]
         for a in reversed(A):
             r=ap(a,ps(r,x))
         return r
-    def poly_strict(A):
-        return poly_add([[]]+[ps(a,s(inv(i+1))) for i,a in enumerate(A)],[neg(a) for a in A])
-    def determinant(A):
+    def ev_parameter(A):
+        r=[]
+        for a in reversed(A):
+            r=ap(a,[[]]+r)
+        return r
+    def mu(A):
+        return add([[]]+[ps(a,s(inv(i+1))) for i,a in enumerate(A)],[neg(a) for a in A])
+    def det(A,product=prod):
         nr=len(A)
         val=[]
         for perm in permutations(range(nr)):
             odd=sum(perm[i]>perm[j] for i in range(nr) for j in range(i+1,nr))%2
-            entry=prod(A[i][j] for i,j in enumerate(perm))
+            entry=product(A[i][j] for i,j in enumerate(perm))
             val=ap(val,neg(entry) if odd else entry)
         return val
+    def nulls(roles,den,heights,moving_h,js,moving_j):
+        # Common multiplier: denominator times the product of the three fixed-node differences.
+        Delta=prod([sc(x,-1),one] for x in roles)
+        def X_minus_v(A):
+            return add([[]]+[[x] for x in A],[[[],sc(x,-1)] for x in A])
+        def fit(values,moving):
+            out=scale([[a] for a in Delta],moving)
+            for x,f in zip(roles,values):
+                other=[a for a in roles if a!=x]
+                small=prod([sc(a,-1),one] for a in other)
+                d=times(plus(x,sc(other[0],-1)),plus(x,sc(other[1],-1)))
+                coeff=pm(ps(small,sc(iv(d),-1)),f)
+                out=add(out,scale(X_minus_v(small),coeff))
+            return [neg(a) for a in out]
+        weight=pm(Delta,den)
+        profiles=[scale(X_minus_v(Delta),weight),fit(heights,moving_h),
+                  fit([ps(a,x) for x,a in zip(roles,heights)],[[]]+moving_h),fit(([],[],js),moving_j)]
+        return profiles,list(map(mu,profiles)),[[],[],[],weight]
+    def next_cross(at,c,W,T,S,minus_B,dist,product=prod):
+        Da=det([S,c,W,T],product)
+        Dc=det([at,S,W,T],product)
+        Dw=det([at,c,S,T],product)
+        Dt=det([at,c,W,S],product)
+        return ap(product((Dw,minus_B,Da)),ps(product((Dt,Dc)),dist))
+    return prod,ev,ev_parameter,det,nulls,next_cross
+
+
+def three_distinct_three_early_binary_two_dirty_high_kj(one_dirty=False):
+    from itertools import combinations
+    place(1579,(403,772,790,808,1177))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,_,ideal,interp,_=binary_distinct_polynomials(K)
+    one=s(1)
+    _,poly_eval,_,determinant,nulls,next_cross=_binary_three_early_null_tools(K)
     receipts=[]
     invisible=[]
     for is_ap in (True,False):
@@ -1944,27 +1982,9 @@ def three_distinct_three_early_binary_two_dirty_high_kj(one_dirty=False):
                     v=s((2*w+1)*inv(3))
                     def check(*B):
                         return next((nm(pe(A,v)) for A in B if nm(pe(A,v))),0)
-                roles=y,z,b
-                Delta=prod([sc(x,-1),one] for x in roles)
-                def X_minus_v(L0):
-                    return poly_add([[]]+[[x] for x in L0],[[[],sc(x,-1)] for x in L0])
-                def cleared_fit(values,moving):
-                    out=poly_scale([[a] for a in Delta],moving)
-                    for x,f in zip(roles,values):
-                        other=[a for a in roles if a!=x]
-                        small=prod([sc(a,-1),one] for a in other)
-                        den=times(plus(x,sc(other[0],-1)),plus(x,sc(other[1],-1)))
-                        coef=pm(ps(small,sc(iv(den),-1)),f)
-                        out=poly_add(out,poly_scale(X_minus_v(small),coef))
-                    return [neg(a) for a in out]
                 hv=ps(m0,iv(bh))
                 jv=ps(U,s(-1 if is_ap else -half))
-                models=[poly_scale(X_minus_v(Delta),Delta),
-                        cleared_fit(([hy],[hz],[]),hv),
-                        cleared_fit(([times(y,hy)],[times(z,hz)],[]),[[]]+hv),
-                        cleared_fit(([],[],jw),jv)]
-                prim=list(map(poly_strict,models))
-                c=[[],[],[],Delta]
+                models,prim,c=nulls((y,z,b),[one],([hy],[hz],[]),hv,jw,jv)
                 W=[poly_eval(a,b) for a in prim]
                 heads.extend((check(jw),check(*W[:3])))
                 for t in gs:
@@ -1985,11 +2005,7 @@ def three_distinct_three_early_binary_two_dirty_high_kj(one_dirty=False):
                         if ss in (w,t):
                             continue
                         S=[poly_eval(p,s(ss)) for p in prim]
-                        Da=determinant([S,c,W,T0])
-                        Dc=determinant([at,S,W,T0])
-                        Dw=determinant([at,c,S,T0])
-                        Dt=determinant([at,c,W,S])
-                        G0=ap(ps(pm(pm(Dw,jw),Da),s(ss-w)),ps(pm(Dt,Dc),s(ss-t)))
+                        G0=next_cross(at,c,W,T0,S,ps(jw,s(ss-w)),s(ss-t))
                         clean_fresh.append(check(G0))
             nr=5 if is_ap else 4
             rows.append(tuple(prod_nonzero(v,count) for v,count in
@@ -2099,6 +2115,137 @@ def three_distinct_three_early_binary_one_dirty_visible_low():
           _three_early_binary_visible_carrier_tests(True))
     print("One Gaussian line, AP 25/200/200/200/600 and STAR 25/160/160/160/480:",
           _three_early_binary_common_visible_line_tests())
+
+
+def three_distinct_three_early_binary_one_dirty_visible_high():
+    place(2203,(537,740,1102,1464,1667))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,trim,ideal,interp,_=binary_distinct_polynomials(K)
+    _,ev,ev_parameter,det,nulls,next_cross=_binary_three_early_null_tools(K)
+    one=s(1)
+    receipts=[]
+    for is_ap in (True,False):
+        if is_ap:
+            y,z,hy,hz,Q,U,b,m0,m2,B,T=zero_kappa_ap_models(K)
+            C0=ap(pm(B,m0),neg(ps(m2,b)))
+            V=strip(C0,(y,z))
+            assert len(trim(V))==3 and nm(V[-1])
+        else:
+            y,z,hy,hz=(2,1),(2,q(-1)),(half,half),(half,q(-half))
+            Q=[s(2),s(-4),one]
+            U=ps(Q,s(-half)); m0=strict(U); b=s(4*inv(3))
+        rows=[]
+        for ga in nodes:
+            Pg=[box(s(c*ga**i)) for i,c in enumerate(P)]
+            vals=[times(pe(Pg,x),iv(h)) for x,h in ((y,hy),(z,hz))]
+            gs=[q(x*inv(ga)) for x in nodes]
+            assert all(nm(pe(m0,s(w))) for w in gs)
+            low,phase,paid,head,cut=[],[],[],[],[]
+            for w in gs:
+                wx=s(w)
+                roles=y,z,wx
+                D=interp(roles,vals+[[]])
+                hull=ap(ps(Pg,b),neg(pm(D,m0)))
+                H=strip(hull,roles)
+                assert len(trim(H))==3 and nm(trim(H)[-1])
+                # If the unique h-bearing physical row is later, the head Gaussian fifth has h=0.
+                for t in gs:
+                    tx=s(t)
+                    if is_ap:
+                        J=ap([sc(pe(U,tx),-1)],ps([s(t-2),s(-1)],pe(m0,tx)))
+                        F=strip(ap(pm(C0,J),neg(ps(U,times(b,pe(m2,tx))))),(y,z))
+                        low.append(ideal(H,2,F))
+                    elif t!=1:
+                        low.append(nm(pe(hull,s((2*t+1)*inv(3)))))
+                if not is_ap and w!=1:
+                    phase.append(nm(pe(hull,s((2*w+1)*inv(3)))))
+                # In AP these are the two outsider positions. In STAR they are the zero-tap
+                # case in either position and the nonzero tap with outside fifth.
+                for branch in range(2 if is_ap or w!=1 else 1):
+                    if is_ap and branch==0:
+                        anchor,degree=H,2
+                        den=ap([times(U[2],pe(B,wx))],neg(pm([s(w-2),s(-1)],V)))
+                        carry=ps([plus(V[1],times(V[2],wx)),V[2]],U[2])
+                        paid.append(ideal(H,2,den,carry))
+                        nf=ps(pm(carry,[sc(wx,-1),one]),pe(Q,wx))
+                        Hx=ps(pm(den,m0),iv(b)); Jx=neg(pm(den,U))
+                        Hw=ps(ap(ps(den,pe(m0,wx)),nf),iv(b))
+                        Jw=neg(ap(ps(den,pe(U,wx)),pm([s(w-2),s(-1)],nf)))
+                    elif is_ap or branch==1:
+                        den=D
+                        Hx=Pg
+                        Hw=ps(D,times(pe(m0,wx),iv(b)))
+                        Jw=ps(D,sc(pe(U,wx),-1 if is_ap else -half))
+                        Jx=ps(neg(ap(pm(D,U),pm([s(-w-2),one],hull))),s(1 if is_ap else half))
+                        if is_ap:
+                            C=times(pe(C0,wx),iv(raw(times(b,pe(U,wx)))))
+                            F=ap(ap(pm(D,m2),neg(pm(B,Pg))),ps(Jx,sc(C,-1)))
+                            anchor,degree=strip(F,roles),3
+                        else:
+                            anchor,degree=[s((1-3*w)*half),one],1
+                    else:
+                        den=[one]
+                        anchor,degree=H,2
+                        Hx=ps(m0,iv(b)); Jx=ps(U,s(-half))
+                        Hw=[times(pe(m0,wx),iv(b))]; Jw=[sc(pe(U,wx),-half)]
+                    anchor=trim(anchor)
+                    assert len(anchor)==degree+1 and nm(anchor[-1])
+                    monic_inverse=iv(anchor[-1])
+                    def remainder(A):
+                        A=trim(A)
+                        while len(A)>degree:
+                            move=len(A)-degree-1
+                            A=trim(ap(A,[[]]*move+neg(ps(anchor,times(A[-1],monic_inverse)))))
+                        return A
+                    def mul(A,B):
+                        return remainder(pm(A,B))
+                    def product(A):
+                        z0=[one]
+                        for f in A:
+                            z0=mul(z0,f)
+                        return z0
+                    def check(*A):
+                        return ideal(anchor,degree,*A)
+                    models,primitives,c=nulls(roles,den,(ps(den,hy),ps(den,hz),Hw),Hx,Jw,Jx)
+                    c=list(map(remainder,c))
+                    def W(x):
+                        return [remainder(ev(f,x)) for f in primitives]
+                    Wx=[remainder(ev_parameter(f)) for f in primitives]
+                    Wy,Wz,Ww=W(y),W(z),W(wx)
+                    Qw=pe(Q,wx)
+                    # Cleared barycentric evaluations of the exterior quadratic fit at w.
+                    Ey=ps(pm([wx,s(-1)],[sc(z,-1),one]),
+                          times(plus(z,sc(wx,-1)),iv(plus(y,sc(z,-1)))))
+                    Ez=ps(pm([wx,s(-1)],[sc(y,-1),one]),
+                          times(plus(y,sc(wx,-1)),iv(plus(z,sc(y,-1)))))
+                    A0=product((Jw,Q,Hx))
+                    A1=ps(mul(Hw,Jx),sc(Qw,-1))
+                    B0=product((den,Q,Hx))
+                    Whead=[]
+                    for rw,ry,rz,rx in zip(Ww,Wy,Wz,Wx):
+                        ay=ps(product((Hx,Ey,ry)),iv(hy))
+                        az=ps(product((Hx,Ez,rz)),iv(hz))
+                        ax=ps(mul(den,rx),Qw)
+                        Whead.append(remainder(ap(mul(B0,rw),neg(mul(Hw,ap(ap(ay,az),ax))))))
+                    def At(x):
+                        return ap(ps(A0,plus(wx,sc(x,-1))),mul(A1,[sc(x,-1),one]))
+                    for t in gs:
+                        tx=s(t)
+                        T0=W(tx)
+                        pt=[remainder(ev(f,tx)) for f in models]
+                        head.extend((check(At(tx)),check(*T0),check(det([pt,c,Whead,T0],product))))
+                        for u in gs:
+                            if u!=t:
+                                ux=s(u)
+                                cross=next_cross(pt,c,Whead,T0,W(ux),neg(At(ux)),s(u-t),product)
+                                cut.append(check(cross))
+            counts=(25,0,5,150,200) if is_ap else (20,4,0,135,180)
+            rows.append(tuple(prod_nonzero(A,k) for A,k in zip((low,phase,paid,head,cut),counts)))
+        receipts.append(rows)
+    print("Binary one dirty, one h-visible Gaussian, nonzero Kj pools: AP and STAR at p2203")
+    print("Early h=0, STAR phase, AP cleared-denominator, sixth and seventh:",
+          receipts)
 
 
 def three_distinct_three_early_binary_two_dirty():
@@ -3941,6 +4088,8 @@ elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-nonbinary" in argv[1:]:
     three_distinct_three_early_zero_kappa_nonbinary_ap()
+elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-visible-high" in argv[1:]:
+    three_distinct_three_early_binary_one_dirty_visible_high()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-visible-low" in argv[1:]:
     three_distinct_three_early_binary_one_dirty_visible_low()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-invisible" in argv[1:]:

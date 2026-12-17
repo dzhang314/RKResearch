@@ -163,3 +163,35 @@ Now the true \(F_5\) defect \(N^2 f-\mu^2 p(X)\mathbf1\) has zero read at the cl
                    \mu^2 p(t_*)=J^2p(t_*)=A\,t_*^5/120\ne0 .
 \]
 This contradiction is independent of numerical clock order, individual weight signs, and the dead clock value. It proves the asserted actual stage-five or stage-six chronology without an extra verifier.
+
+## Four weighted dirty labels: the regular forward fourth must be fresh
+
+**Result.** In real strict 15-stage SDIRK of ordinary rooted order at least ten with at least six nonzero pools, exactly four weighted dirty labels, and their common nonzero defects not fitting a quadratic, the **literal** first four forward clocks are distinct. Weighted cancelling labels are allowed. Use the proved early-dead census and the separately proved full-rank, regular literal forward head. This result leaves the fresh forward fourth and the unrestricted 15–17 stage interval alone. It does not depend on where the remaining weighted dirty label occurs between the two windows.
+
+Normalize \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ g=Lx-x^2/2\), \(N=L-I\), and \(f=g-U(X)\mathbf1\), with the actual quadratic \(U\) on the initial three defect reads. Use the genuine \(m=\mu U,\ B,\ \eta,\ T,\ m-BU=\eta T\) of the audited two-head proof. The true forward first-three clocks are \(1,1+u,z\), \(z=1+2u\) for AP and \(z=3-u\) for STAR. Here they are distinct and dirty, \(u\ne0,\kappa\ne0\), and in AP the actual third and non-lost case pay \(H,3u-2,D_3,u-1,u-2\ne0\). Full \(V_4\) was proved separately, hence \(f_4\ne0\).
+
+Suppose the literal fourth repeats an earlier label \(a\in\{1,1+u,z\}\). All strict predecessor reads of \(f\) are zero, so \(B(a)f_4=\eta T(a)=0\) and therefore \(B(a)=m(a)=0\). Up to paid factors, the exact old conditions are the following (computed by the same \(B^\#=6\kappa H B\) for AP and \(6\kappa B\) for STAR):
+\[
+\begin{array}{c|ccc}
+ &a=1&a=1+u&a=z\\\hline
+\text{AP}&4u^2+u-2&u^5-9u^4+14u^3+16u^2-6u-4&2u^3-8u^2+u+2\\
+\text{STAR}&1&u^3-6u^2+3u+4&u^3-9u+6 .
+\end{array}
+\]
+No nonzero coefficient of a strict tap was divided out. The two repeated physical \(g\)-reads are different because \(f_4\ne0\). Both cannot be weighted, by the common-defect property at each weighted dirty label; hence this repeat contains precisely the sole dead row.
+
+Consequently the four weighted dirty labels are exactly the three old labels and one distinct new label \(w\). If physical fourth is dead, all three old weighted defects are known from the true old head. If the repeated older copy is dead, the other two old defects are known, and the replacement weighted defect at \(a\) need not equal \(U(a)\). The new weighted defect is left completely unknown in both cases. This deduction uses only the two-copy census and the actual last four weighted dirty labels; it makes no first-fifth-stage assumption.
+
+### Shared exact reverse check
+
+Choose the actual reverse triple of original numerical labels \((A,B,C)\) among those four. Its normalized reflected clocks are \(1,1+A-B,1+A-C\) by the true last-column comparison, and its paid AP/STAR equation is \(C-2B+A=0\) or \(B+C-2A+2=0\). If \(w\) occurs here its coefficient is a nonzero integer, giving \(w\) affine in \(u\); if not, retain the old equation in \(u\). The true reverse head is fresh at its fourth and sees the same four common dirty defect values up to one nonzero proportionality constant. Thus the reverse guards \(\lambda=1+A\ne0,\widehat\kappa\ne0\), distinct clocks, and in AP \(H,3u_{\rm rev}-2,D_3,u_{\rm rev}-1,u_{\rm rev}-2\ne0\) are paid exactly as in the audited head proof. The last pair follows from its own nonquadratic fresh quartet, not from the forward repeat.
+
+The shared head helper supplies proportional numerator banks \(f_i\) and \(r_i\) for the known forward first-three and actual reverse first-three defects (over \(2h_F,2h_R\)). Retain the necessary crosses \(f_i r_j-f_j r_i=0\) between the known shared labels. For any remaining role, the exact comparisons show \(w\) was fixed by the affine reverse equation and its reverse fourth label \(j\) is one of the **known** forward labels. Its literal fresh reverse fourth equation \(B_R^\#(1+A-x_j)\widehat g_4=m_R^\#(1+A-x_j)\) then gives
+\[
+ B_R^\#(1+A-x_j)\,r_i f_j-2h_R m_R^\#(1+A-x_j) f_i=0
+\]
+for a common known index \(i\). Both \(B_R^\#\) and \(m_R^\#\) at the actual reverse fourth are nonzero: \(\widehat\eta T_R\ne0\) and the reverse fourth is dirty. Neither is used as a division. There is no reverse fifth comparison and no reconstruction of a putative missing forward defect.
+
+The exact common-polynomial checks are all in \(\mathbb Q[u]\); a factor is removed only if it divides a paid nonzero guard, repeating to remove its supported multiplicity. The five nonconstant retained old polynomials have degrees \(2,5,3,3,3\) (AP then STAR). Each has 48 literal reverse orders and types for each of the two dead placements. For dead fourth the 240 outcomes are 54 geometry vetoes, 20 paid guard vetoes, 162 common crosses, and 4 true reverse-fourth crosses. For dead old these counts are 54,20,60, plus 4 reverse-fourth guard vetoes and 102 true reverse-fourth crosses. Every retained gcd is constant. In particular the argument has no modular lift or real-root selection.
+
+**Exact replay.** Run `python3 -B sdirk10-four-weighted-dirty-two-head-check.py --regular-forward-repeat` uses SymPy exact rational arithmetic and assertions; exit zero, empty stderr, stdout SHA256 6f6271e740be180f23c7084d20896c871894ae716f4ae50780c04d8dd72e56a3. The old default and `--lost-forward-ap` stdout digests ca10717d… and 86596a60… are unchanged. This is an optional short shared head continuation, not a fork of the five-Gauss replay.

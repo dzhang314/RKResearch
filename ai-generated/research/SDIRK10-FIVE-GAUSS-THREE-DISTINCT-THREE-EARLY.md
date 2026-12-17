@@ -306,3 +306,77 @@ For fixed \(v=s\) its degree in outside \(w\) is at most one; for fixed \(w=s\) 
 ### Exact replay
 
 In the shared runner, the assertion-enabled mode --three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-visible-low exits zero with empty stderr, stdout SHA e0b5ef14f1c860f0a17669da017d2eeb784f30d2ac774f2db6f61e27a03eb115. All 51 older exit/stdout/stderr triples are byte-identical. AP and STAR share the same head carrier and scalar seventh helpers within the canonical runner. Split 1579 pays five distinct simple Gaussian roots and retains both signs in its quadratic field where 2 is nonsquare. Whenever an anchor is used, its exact factors and characteristic-zero degree bound above precede the check of its retained full lead; a unit ideal over the residue quotient certifies its characteristic-zero counterpart by a nonzero multiplication-column minor. No arbitrary outside root is reduced, and the other \(Kj\) and two-visible scopes remain open.
+
+## A single h-visible Gaussian at high K j: a paired actual seventh transfer
+
+**Result.** In real strict width-fifteen SDIRK of ordinary rooted order at least ten, with five nonzero Gaussian pools and exactly three singleton physical outsiders of distinct labels all among the first five, the binary zero-\(\kappa\), one-dirty, exactly-one \(h\)-visible Gaussian case is impossible when the \(Kj\) pools are nonzero. Four paid pure marks already say those five pools are either all zero or all nonzero. Thus the separate low case and this one together exclude exactly one \(h\)-visible label in the stated chart. Two visible labels and nonzero \(\kappa\) remain outside it.
+
+Use the true singleton ingress and the earlier one-visible normalization: \(L=A/\gamma,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ K=qM,\ g=Lx-x^2/2,\ h=Lg,\ \mu=J-I\). Row one is the sole dirty axis, in \(F_5\) by \(g\), so the clean \(F_5\) image has dimension five. The first two distinct outsiders \(y,z\) are stages two and three, \(Q=(X-y)(X-z)\), and the third different outsider \(\xi\) is fourth or fifth. The true \(F_4=\operatorname{span}(g,h,Xh,j)\) uses \(j=N^2g\) in STAR or \(j=-M(g-U(X)\mathbf1)\) in AP. The actual \(h_y,h_z,j_4\) are nonzero and \(j_y=j_z=0\); \(U=U_2Q\) interpolates \(g\) at the original first three, \(m=\mu U,\ m_2=\mu m\), and \(P_{\rm G}=P(\gamma X)\) is the genuine clean exterior hull in \(F_5\). The individual outside \(q,K\) and dirty \(q,K\) are zero.
+
+### The single clean physical h-bearing Gaussian
+
+Let \(s\) be the sole \(h\)-visible Gaussian. Each Gaussian label needs at least two clean sites with nonzero \(K\) by its zero \(K\)-pool and nonzero \(Kj\)-pool. The \(s\)-group must have an extra: on a two-site group, pooled \(Kh=0\) and opposite nonzero \(K\) force equal \(h\), which by pointwise \(q\,\operatorname{diag}h=0\) and positive pooled \(q\) is zero. The eleven clean Gaussian sites therefore consist of exactly a triple at \(s\) and four pairs. In that triple there is an active stage and hence at least one \(h=0\).
+
+The two new scalar uses are the genuinely paid \(Kh^2=0\) and \(K(hj)=0\) across the clean Gaussians. These are true grade-eight and grade-nine zero-model outputs \(qM(h^2)\), \(qM(hj)\), with no other \(K\)-support on which \(h\ne0\). Thus both vanish individually after pooling at \(s\). If two \(h\)-values in the triple are nonzero and different, the \(Kh,Kh^2\) pairing forces both of their \(K\)'s zero, and the remaining one vanishes by the \(K\)-pool, contrary to the nonzero \(Kj\). If the two h-values are the same, \(Kh=0\) gives opposite \(K\) at those two, with third \(K=0\); \(K(hj)=0\) then makes their \(j\)'s equal, again killing the pool. Hence **exactly one clean physical Gaussian has nonzero \(h\)**, at \(s\), and its actual \(K=0\) by pooled \(Kh=0\). The two remaining clean \(s\)-copies have opposite nonzero \(K\) and distinct \(j\)'s. The same distinct \(j\) assertion holds at each other Gaussian pair. The conclusion is about the two later eligible \(h=0\) reads even when \(s\) is the nonterminal Gaussian label.
+
+On the four other Gaussian labels the two profiles \(j,Xj\) are independent and \(h\mathcal P_2,P_{\rm G}\) vanish. Since \(h\mathcal P_2\) has rank three on \(y,z,s\), the five-dimensional clean rank gives
+\[
+             P_{\rm G}=h D,\qquad F_5|_{\rm clean}=h\mathcal P_2+j\mathcal P_1.
+\]
+Here \(D\) is the quadratic interpolant of \(P_{\rm G}/h\) at \(y,z\) and zero at \(s\). In particular \(h_\xi D(\xi)\ne0\). No \(X\)-invariance of this full image is assumed.
+
+If the unique clean Gaussian \(h\)-read is **not** in the first five, fourth must be \(\xi\) (a genuine Gaussian fourth has nonzero \(h\)), and fifth is a Gaussian \(w\), possibly of the same numerical label \(s\) but with \(h_w=0\). With \(b=B_h\) in AP or \(4/3\) in STAR, literal fourth \(h_\xi=m(\xi)/b\) forces the hull
+\[
+              H(X)=[bP_{\rm G}(X)-m(X)D(X)]/[Q(X)(X-s)]
+\]
+at \(\xi\). The degree bound two follows from \(m\) cubic, \(D\) quadratic, and the three exact factors with genuine initial values and \(D(s)=P_{\rm G}(s)=0\). STAR \(h_w=0,\ m(w)\ne0\) forces nonzero tap and \(v=(2w+1)/3\), impossible if \(w=1\) and otherwise contradicted by the direct hull tests. In AP put \(C_0=Bm-bm_2\) with \(B\) the genuine affine profile, so \(Q\mid C_0\). With actual \(n=(Nf)_5=-m(w)\), the same genuine fourth/fifth proof gives the companion
+\[
+            [C_0(X)(-U(w)+(w-X-2)m(w))-bU(X)m_2(w)]/Q(X).
+\]
+It has unit ideal with the full quadratic \(H\). These roles include \(s=w\) in AP and in the nontrivial STAR cases. This leaves only the physical early clean Gaussian at \(s\) with \(h_s\ne0\); all later Gaussians then have \(h=0\).
+
+### Same four actual nulls, with a weighted rather than literal old-head evaluation
+
+Use the four true first-five \(E_4\) nulls from the invisible high-\(Kj\) proof, now at the literal clean nodes \(y,z,\xi,s\): the degree-four nodal product and the actual \(h,Xh,j\) minus their cubics there, each corrected with \(g\) to kill physical row one. These are true inputs whether \(\xi\) is fourth or fifth. Use a common scale \(\Delta d_0\), with \(\Delta=(\xi-y)(\xi-z)(\xi-s)\) and a paid \(d_0\ne0\) clearing the actual early \(h,j\) fits. Denote the resulting four-vector of scalar reads by \(p\), its true strict model by \(R=\mu p\), and its \(j\)-coefficient vector by \(c=(0,0,0,\Delta d_0)\). At a later clean Gaussian \(t\), the actual four-vector input is \(p(t)+j_t c\) because \(h_t=0\).
+
+Each genuine error of the four \(N\)-images belongs to the same clean \(F_5\) bank, of shape \(h A_2(X)+j\ell(X)\), where \(A_2\) is a vector quadratic and \(\ell\) a vector affine. On the three actual exterior nodes \(e=y,z,\xi\) the strict read is zero, so
+\[
+     A_2(e)=-[R(e)+j_e\ell(e)]/h_e .
+\]
+Thus its fit at the actual early Gaussian \(s\) is \(A_2(s)=C(s)-\Lambda_\xi(s)j_\xi\,\ell(\xi)/h_\xi\), where \(C(s)=-\sum_e\Lambda_e(s)R(e)/h_e\) and \(\Lambda_e\) are the exterior quadratic cardinal polynomials. Write \(H_x,J_x\) for the \(h,j\) numerators with common denominator \(d_0\). Multiply the true zero strict read at \(s\) by \(d_0 Q(\xi) H_\xi\), nonzero as paid above, to get
+\[
+ A_0\ell(s)+A_1\ell(\xi)=-W,\quad
+ A_0=J_s Q(\xi)H_\xi,\quad A_1=-H_s Q(s)J_\xi,\quad
+ W=d_0 Q(\xi)H_\xi[R(s)+h_s C(s)] .
+\]
+There is no guessed stage at a new clock. The code clears the exterior cardinal evaluations by \(Q(\xi)\): at \(y\) its numerator is \(-(s-z)(s-\xi)(\xi-z)/(y-z)\), at \(z\) analogously, and at \(\xi\) it is \(Q(s)\). Consequently \(W,A_0,A_1\) are polynomial in the exterior parameter before passage to its monic quotient. This is exactly the same affine-head mechanism as the invisible proof, where the weighted evaluation is just a literal old clock times its \(j\).
+
+Let \(t=x_6\), \(T_0=R(t)\), \(a=p(t)\), and \(B(u)=A_0(s-u)+A_1(\xi-u)\). The check pays \(B(t)\ne0,\ T_0\ne0\), and the four rows \((a,c,W,T_0)\) independent for every literal possible Gaussian sixth, **including \(t=s\)**. The true zero strict sixth gives \(\ell(t)=-T_0/j_t\) with \(j_t\ne0\). Taking the affine difference to the weighted old-head equation yields
+\[
+     \ell(u)=-\frac{(u-t)W}{B(t)} -\frac{B(u)T_0}{B(t)j_t}.
+\]
+At seventh \(u=x_7\) the true strict read is a multiple of \(a+j_t c\), since only physical sixth may be nonzero in the strict input. Thus \(R(u)+j_u\ell(u)\in\mathbb R(a+j_tc)\). If \(u=t\), independence forces \(j_u=j_t\); that is impossible in the same \(h=0\) pair even when \(t=s\). Otherwise let \(D_a,D_c,D_W,D_T\) replace the indicated row of \((a,c,W,T_0)\) by \(R(u)\). Coefficients yield \(D_c=j_tD_a\) and \(D_W B(u)=D_T(u-t)j_t\), hence the true necessary cross
+\[
+                  -D_W B(u)D_a+D_T(u-t)D_c=0 .
+\]
+The exact check excludes this without any division by \(D_a,j_u\) or \(B(u)\). In the old invisible specialization \(B(u)=j_w(w-u)\), the same shared code gives the previous Cramer cross exactly.
+
+### Actual scalar providers and degree payment
+
+There is no trial over outsider roots. With \(v=x_4,w=x_5\), \(n=(Nf)_5,\ f=g-U(X)\mathbf1\), the literal fits are \(h_v=m(v)/b,\ j_v=-U(v)/\omega,\ h_w=(m(w)+n)/b,\ j_w=[-U(w)-(w-v-2)n]/\omega\), for \(\omega=1\) in AP or \(2\) in STAR. Use the following paid branches.
+
+* AP outside fourth: its anchor is \(H\) above. Put \(V=(Bm-bm_2)/Q\) of degree at most two. The genuine fifth algebra from the low-\(Kj\) case gives \(d_0 d=-U_2[V_1+V_2(\xi+s)]\), with \(n=d Q(s)(s-\xi)\) and \(d_0=U_2B(s)-(s-\xi-2)V(\xi)\). The checked unit ideal with \(H,d_0,U_2[V_1+V_2(\xi+s)]\) pays \(d_0\ne0\): if zero, so is the right side of the same true relation. Use these exact numerators.
+* AP outside fifth: first fourth is \(s\), use \(d_0=D(\xi)\) from the literal hull \(h_\xi=P_{\rm G}(\xi)/D(\xi)\). The numerator of its true \(n\) is \(bP_{\rm G}-Dm\), and \(J_\xi=-D U-(X-s-2)(bP_{\rm G}-Dm)\). The genuine fifth \(m_2\)-fit gives
+\[
+         [D m_2 - B P_{\rm G}- C_0(s)J_\xi/(bU(s))]/[Q(X)(X-s)].
+\]
+Its numerator has degree at most six; at \(y,z\), \(J_\xi=0\) and \(m_2=B h\), and at \(s\) both \(D,P_{\rm G}\) vanish so \(J_\xi=0\). The retained cubic again has full lead.
+* STAR zero tap: either outside position has the same local values \(m/b,-U/2\) at both positions and uses \(H\), with \(d_0=1\). Nonzero tap and outside fourth forces \(\xi=(2s+1)/3\), disallowed by direct hull as before. Nonzero tap and outside fifth forces \(\xi=(3s-1)/2\), \(s\ne1\); use the literal linear anchor for that value and \(d_0=D(\xi)\), with the same hull numerator for \(n\) and \(J_\xi\) divided by \(\omega=2\). All exact companions are polynomial with their already paid common scaling.
+
+### Exact replay
+
+In the shared verifier, the assertion-enabled --three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-visible-high exits zero with empty stderr, stdout SHA d52a28f7ac5b2821b0ccc7f5f8c6eb2ee8b99d73ba378d60938fedf536bffcbf. All 52 previous exit/stdout/stderr triples are byte-identical. The canonical runner shares the four-null/next-cross source with the older invisible clients. Split prime 2203 retains all five simple Gaussian labels and both signs in the quadratic extension with nonsquare 2. There are 125 AP and 100 STAR early-\(h=0\) roles, twenty STAR outside-fourth phase checks, and twenty-five AP cleared denominator pairs. With nonzero early \(h\) it checks 250 AP and 225 STAR actual sixth roles with three guards each, and 1000 AP and 900 STAR actual different-label seventh crosses. Full anchor leading degrees and their exact factors precede the cofactor/unit-ideal reduction; a nonzero maximal minor in the finite residue multiplication check gives the characteristic-zero unit ideal. No arbitrary real exterior is reduced. This closes only the stated high-\(Kj\) slice.
+
+## At least two Gaussian abscissae are visible
+
+The invisible, zero-pooled and nonzero-pooled cases in the preceding sections exhaust the at-most-one-visible cases, since the four pure marks on five Gaussian labels make the pooled Kj values either all zero or all nonzero. Thus if the first-three parameter is zero in the exactly-three-outside, five-pool case, the sole dirty stage has nonzero clean advances at at least two Gaussian abscissae. No larger stage lower bound is implied.

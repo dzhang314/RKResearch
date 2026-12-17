@@ -150,3 +150,78 @@ def lost_forward_ap():
 
 if __import__("sys").argv[1:] == ["--lost-forward-ap"]:
     lost_forward_ap()
+
+
+def repeated_forward_fourth():
+    """Regular weighted-dirty chart: a literal repeat involving the sole dead."""
+    v = Symbol("v")
+    def retain(F,guards):
+        for z in guards:
+            q = p(z)
+            if q.is_zero:
+                return p(1)
+            while F.degree()>0:
+                D = gcd(F,q)
+                if D.degree()==0:
+                    break
+                F = F.exquo(D)
+        return F.monic()
+    counts = [[0]*5 for _ in range(2)]
+    degrees = []
+    for af in "AS":
+        old = [1,1+u,1+2*u if af=="A" else 3-u]
+        hf,f,df,F4 = head(af,u)
+        for e,a0 in enumerate(old):
+            F,_ = F4(a0)
+            F = retain(p(F),(*df,*f,*(x-y for x,y in combinations(old,2))))
+            if F.degree()==0:
+                continue
+            degrees.append(F.degree())
+            for dead_old in (False,True):
+                cnt = counts[dead_old]
+                know = [i for i in range(3) if not dead_old or i!=e]
+                for pi in permutations(range(4),3):
+                    for ar in "AS":
+                        x = old+[v]
+                        a,b,c = (x[i] for i in pi)
+                        rel = Poly(c-2*b+a if ar=="A" else b+c-2*a+2,v)
+                        A = F
+                        if rel.nth(1):
+                            x[3] = -rel.nth(0)/rel.nth(1)
+                        else:
+                            A = gcd(A,p(rel.nth(0)))
+                        if A.degree()==0:
+                            cnt[0] += 1
+                            continue
+                        a,b,c = (x[i] for i in pi)
+                        hr,g,dr,R4 = head(ar,a-b)
+                        r = dict(zip(pi,g))
+                        A = retain(A,(a+1,*dr,
+                                      *(x[i]-x[j] for i,j in combinations(range(4),2)
+                                        if not expand(x[i]-x[j]).has(v))))
+                        if A.degree()==0:
+                            cnt[1] += 1
+                            continue
+                        shared = [i for i in pi if i in know]
+                        i = shared[0]
+                        for k in shared[1:]:
+                            A = gcd(A,p(f[i]*r[k]-f[k]*r[i]))
+                        if A.degree()==0:
+                            cnt[2] += 1
+                            continue
+                        j, = set(range(4)).difference(pi)
+                        assert x[3]!=v and j in know
+                        B,M = R4(a+1-x[j])
+                        A = retain(A,(B,M))
+                        if A.degree()==0:
+                            cnt[3] += 1
+                            continue
+                        assert gcd(A,p(B*r[i]*f[j]-2*hr*M*f[i])).degree()==0
+                        cnt[4] += 1
+    assert degrees==[2,5,3,3,3]
+    assert counts==[[54,20,162,0,4],[54,20,60,4,102]]
+    print("Regular forward fourth repeats excluded, retained head degrees:",degrees)
+    print("Dead fourth / dead old: geometry, guards, common cross, reverse guard/cross:",counts)
+
+if __import__("sys").argv[1:] == ["--regular-forward-repeat"]:
+    repeated_forward_fourth()

@@ -107,3 +107,33 @@ branch: after two raw rows, both 11 and 12 cannot also be raw by the count,
 and the Radau proof handles the two mixed orientations. This closes the
 raw-origin branch at the eight-site census, not the cases with seven or
 fewer anchored sites or the full width-nineteen problem.
+
+### The full zero-first-weight case: a one-polynomial lower cutoff
+
+A real order-\(p\) RK tableau with a nonzero output weight at abscissa
+\(1\) must have at least \(\lfloor p/2\rfloor\) distinct abscissae other
+than \(1\) with nonzero individual weights. Indeed, let \(D\) be this
+set. The polynomial
+\[
+                         (1-X)\prod_{d\in D}(X-d)^2
+\]
+is zero at every weighted abscissa, including all repeats of \(1\).
+It has positive integral on \([0,1]\). If \(|D|<\lfloor p/2\rfloor\),
+its degree is at most \(p-1\); the bushy-tree conditions would integrate
+it exactly, a contradiction. This argument does not require positive
+weights or abscissae in \([0,1]\).
+
+For the aligned width-19 ERK12 candidate, the last output weight is
+nonzero: otherwise deleting the last stage preserves order twelve,
+contrary to the 19-stage lower bound. The last column of \(A\) is
+zero, so \(b^{\mathsf T} A=b^{\mathsf T}(I-C)\) forces \(c_{19}=1\).
+The polynomial argument gives at least seven weighted stages.
+If the first stage has zero output weight, this gives
+\(\ell+\varepsilon\ge8\). The
+[maximal census bound](ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#proper-nonlocal-length-two-maximal-anchored-census)
+gives \(\ell+\varepsilon\le9\) under the standing chart assumptions.
+The eight-site case is closed above; the
+[nine-site raw literal-origin argument](ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#proper-nonlocal-maximum-anchored-census-raw-literal-origin-transfer)
+closes the other case. Therefore the entire zero-first-weight branch
+is impossible **in this aligned, proper mixed-inlet, no-local,
+length-two chart**, not in an arbitrary width-19 ERK12 tableau.

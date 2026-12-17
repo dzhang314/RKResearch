@@ -234,3 +234,5 @@ The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be
   the number of physical stages outside the five Gauss nodes is at least two.
 - [No common outsider in the first and last five stages](SDIRK10-FIVE-GAUSS-COMMON-REFLECTED-OUTSIDER.md)
   when the weighted quadratic defect is nonzero and each window has one outsider.
+- [A single extra numerical node needs at least three rows](SDIRK10-FIVE-GAUSS-CLEAN-SAME-OUTSIDER.md#consequence-without-a-weighted-defect-assumption)
+  when there are exactly five pooled nodes and six distinct abscissae.

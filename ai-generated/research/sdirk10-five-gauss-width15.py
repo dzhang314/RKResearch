@@ -127,12 +127,12 @@ def defect_fits(V,L4,x4,g4,x3,xg):
     f=solve(V,[q(dot(r,xg)*inv(g)) for r,g in zip(L4,g4)])
     return e,f
 
-def fifth_rows(clocks,arithmetic):
+def fifth_rows(clocks,arithmetic,fifth_mesh=None):
     output=[]
     for ga,v,L4,x4,g4,x3,xg,V,h,d,xx in fourth_frames(clocks,arithmetic):
         e,f=defect_fits(V,L4,x4,g4,x3,xg)
         vals=[]
-        for w in xx:
+        for w in xx if fifth_mesh is None else fifth_mesh:
             A=solve(trans(V),[w-1,w*w*half-w,w**3*inv(3)-w*w,0])
             D=solve(trans(V),[0,1,d(w),h(w)-1])
             r0=[q(dot(A,x3)+w**3-w**4*inv(4)),
@@ -164,6 +164,24 @@ def five_gauss():
     print("Width15 five-Gauss: 8 actual forward prefix frames, 40 padded fifth-row determinants")
     print("Gauss roots at p211:", nodes, "; forward prefix/resultant table:", rows)
 
+def early_frames(arithmetic,missing):
+    for a in nodes:
+        for b in nodes:
+            if a==b:
+                continue
+            # The only three-Gauss progression has the center and reflected endpoints.
+            if arithmetic and ((missing==0 and a==half) or
+                               (missing==1 and q(a+b)==1) or
+                               (missing==2 and b==half)):
+                continue
+            pair=iter((a,b))
+            clocks=[next(pair) if i!=missing else None for i in range(3)]
+            x=((2*a-b,(a+b)*half,2*b-a) if arithmetic
+               else ((a+b)*inv(4),4*a-b,4*a-b))[missing]
+            clocks[missing]=q(x)
+            assert clocks[missing] not in nodes and clocks[0]
+            yield clocks
+
 def early_outsider():
     place(1579,(403,772,790,808,1177))
     counts=[]
@@ -172,33 +190,15 @@ def early_outsider():
         for missing in range(3):
             frames=candidates=0
             product=1
-            for a in nodes:
-                for b in nodes:
-                    if a==b:
-                        continue
-                    # The only three-Gauss arithmetic progression has
-                    # midpoint 1/2 and reflected endpoints.
-                    if arithmetic:
-                        if ((missing==0 and a==half) or
-                            (missing==1 and q(a+b)==1) or
-                            (missing==2 and b==half)):
-                            continue
-                    data=iter((a,b))
-                    clocks=[next(data) if i!=missing else None for i in range(3)]
-                    if arithmetic:
-                        x=(2*a-b,(a+b)*half,2*b-a)[missing]
-                    else:
-                        x=((a+b)*inv(4),4*a-b,4*a-b)[missing]
-                    clocks[missing]=q(x)
-                    assert clocks[missing] not in nodes and clocks[0]
-                    frames+=1
-                    lifted=fifth_rows(clocks,arithmetic)
-                    assert len(lifted)==3
-                    for _,_,r in lifted:
-                        assert len(r)==5
-                        candidates+=len(r)
-                        for item in r:
-                            product=q(product*item)
+            for clocks in early_frames(arithmetic,missing):
+                frames+=1
+                lifted=fifth_rows(clocks,arithmetic)
+                assert len(lifted)==3
+                for _,_,r in lifted:
+                    assert len(r)==5
+                    candidates+=len(r)
+                    for item in r:
+                        product=q(product*item)
             assert (frames,candidates)==((16,240) if arithmetic else (20,300))
             counts.append((frames,candidates))
             products.append(product)
@@ -340,14 +340,22 @@ def compose(f,x):
         a=add(mul(a,x),[c])
     return a
 
-def fourth_outside_models(ga):
-    x,U,m,xx,h,d,B,T,eta,pe,pf,pol_e,pol_f,e4,f4,affine=late_model(ga)
+def fourth_residue_data(data):
+    _,_,m,_,_,d,B,T,eta,pe,pf,pol_e,pol_f,e4,f4,_=data
     dpoly=[d(0),q(d(1)-d(0))]
-    en=add(mul(B,e4),mul(m,add([pol_e[1]],scale(dpoly,pol_e[2]))))
-    fn=add(mul(B,f4),mul(m,add([pol_f[1],1],scale(dpoly,pol_f[2]))))
+    Ac=add([pol_e[1]],scale(dpoly,pol_e[2]))
+    Bc=add([pol_f[1],1],scale(dpoly,pol_f[2]))
+    en=add(mul(B,e4),mul(m,Ac))
+    fn=add(mul(B,f4),mul(m,Bc))
     e,rem_e=divrem(sub(en,mul(m,pe)),scale(T,eta))
     f,rem_f=divrem(sub(fn,mul(m,pf)),scale(T,eta))
     assert not rem_e and not rem_f and len(e)<=3 and len(f)<=3
+    return Ac,Bc,e,f
+
+def fourth_outside_models(ga):
+    data=late_model(ga)
+    x,U,m,xx,_,_,B,T,eta,_,_,_,_,_,_,affine=data
+    _,_,e,f=fourth_residue_data(data)
     for w in xx:
         A0,C0=affine(w,0)
         A10,C10=affine(w,1)
@@ -392,6 +400,32 @@ def fifth_outside_models(ga):
         assert n4[0]
         yield 4,Q,U,T,[v],[0,1],n4,[1],scale(L0,-1),L1,[]
 
+def monic_graph(model,mesh):
+    degree,Q,U,T,v,w,n4,d4,an,ad,guards=model
+    assert len(Q)==degree+1 and Q[-1]
+    Q=scale(Q,inv(Q[-1]))
+    checks=[n4,d4,an,ad,mesh,[q(j*c) for j,c in enumerate(Q) if j]]+guards
+    unit=prod_nonzero([norm(P0,Q) for P0 in checks],len(checks))
+    return Q,unit
+
+def null_model(model):
+    _,_,U,T,v,w,n4,d4,an,ad,_=model
+    # Clear the two prefix graph denominators in the grade-three null model.
+    n5=sub(an,mul(ad,compose(U,w)))
+    s5=mul(sub(w,v),n5)
+    r5=sub(mul(mul(n4,ad),compose(T,w)),mul(mul(compose(T,v),d4),n5))
+    tpart=mul(s5,n4)
+    upart=sub(mul(mul(d4,s5),compose(T,v)),mul(r5,v))
+    return [add(add(scale(tpart,T[j]),scale(upart,(U+[0])[j])),
+                scale(r5,([0]+U)[j])) for j in range(4)]
+
+def probe_at(p3,z,shift):
+    out=[]
+    for j,c in enumerate(p3):
+        k=j+shift
+        out=add(out,scale(c,q(z**(k+1)*inv(k+1)-z**k)))
+    return out
+
 def unique_outsider():
     place(2617,(41,1098,1309,1520,2577))
     counts={3:0,4:0,6:0}
@@ -402,27 +436,13 @@ def unique_outsider():
         gauss=[q(z*inv(ga)) for z in nodes]
         mesh=[q(c*ga**j) for j,c in enumerate(P)]
         for models in (fourth_outside_models(ga),fifth_outside_models(ga)):
-            for degree,Q,U,T,v,w,n4,d4,an,ad,guards in models:
-                assert len(Q)==degree+1 and Q[-1]
-                Q=scale(Q,inv(Q[-1]))
-                checks=[n4,d4,an,ad,mesh,[q(j*c) for j,c in enumerate(Q) if j]]+guards
-                products[degree][0]=q(products[degree][0]*prod_nonzero([norm(P0,Q) for P0 in checks],len(checks)))
-                # Clear the two prefix graph denominators before forming the grade-three null model.
-                n5=sub(an,mul(ad,compose(U,w)))
-                s5=mul(sub(w,v),n5)
-                r5=sub(mul(mul(n4,ad),compose(T,w)),mul(mul(compose(T,v),d4),n5))
-                tpart=mul(s5,n4)
-                upart=sub(mul(mul(d4,s5),compose(T,v)),mul(r5,v))
-                p3=[add(add(scale(tpart,T[j]),scale(upart,(U+[0])[j])),
-                        scale(r5,([0]+U)[j])) for j in range(4)]
-                def probe(z,shift):
-                    r=[]
-                    for j,c in enumerate(p3):
-                        k=j+shift
-                        r=add(r,scale(c,q(z**(k+1)*inv(k+1)-z**k)))
-                    return r
+            for model in models:
+                degree=model[0]
+                Q,unit=monic_graph(model,mesh)
+                products[degree][0]=q(products[degree][0]*unit)
+                p3=null_model(model)
                 for y in gauss:
-                    F,G=probe(y,0),probe(y,1)
+                    F,G=probe_at(p3,y,0),probe_at(p3,y,1)
                     n=norm(F,Q)
                     assert n
                     products[degree][1]=q(products[degree][1]*n)
@@ -453,7 +473,119 @@ def common_reflected_outsider():
     assert len(receipt)==4
     print("Width15 common reflected outsider: 112 monic clock comparisons at p2617",receipt)
 
-if "--common-reflected-outsider" in argv[1:]:
+def early_same_outsider():
+    place(1579,(403,772,790,808,1177))
+    receipt=[]
+    for arithmetic in (False,True):
+        for missing in range(3):
+            fourth,fifth=[],[]
+            for clocks in early_frames(arithmetic,missing):
+                _,x,_,U,_,_,_,h,d=three_frame(clocks,arithmetic)
+                z=x[missing]
+                fourth.append(q(h(z)-1-U[1]-U[2]*d(z)))
+                for _,_,r in fifth_rows(clocks,arithmetic,(z,)):
+                    assert len(r)==1
+                    fifth.extend(r)
+            n=16 if arithmetic else 20
+            receipt.append((prod_nonzero(fourth,n),prod_nonzero(fifth,3*n)))
+    print("Width15 clean same clock: early-repeat products (108/324)",receipt)
+
+def polynomial_probe(p3,z,shift):
+    out=[]
+    for j,c in enumerate(p3):
+        k=j+shift
+        out=add(out,mul(c,[0]*k+[q(-1),inv(k+1)]))
+    return compose(out,z)
+
+def repeated_late_probes():
+    place(2617,(41,1098,1309,1520,2577))
+    counts={3:0,4:0,6:0}
+    receipt={i:[1,1,1,1] for i in counts}
+    v=[0,1]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gauss=[q(z*inv(ga)) for z in nodes]
+        mesh=[q(c*ga**j) for j,c in enumerate(P)]
+        # Legacy reflected fourth raw determinant at the actual outside value.
+        _,_,_,U,_,_,_,_,_=three_frame((ga,half,q(1-ga)),True)
+        u=q(half*inv(ga)-1)
+        kap=q(1+2*u-u*u)
+        y=[inv(ga),q(-1)]
+        delta=add(scale(sub(y,[q(1+kap*U[1])]),q(U[2]-3*half)),
+                  scale(add(y,[q(1+U[1])]),q(kap*U[2])))
+        for models in (fourth_outside_models(ga),fifth_outside_models(ga)):
+            for model in models:
+                degree=model[0]
+                Q,_=monic_graph(model,mesh)
+                p3=null_model(model)
+                Fv,Gv=polynomial_probe(p3,v,0),polynomial_probe(p3,v,1)
+                cuts=[[norm(delta,Q)],[norm(Fv,Q)],[],[]]
+                for y in gauss:
+                    F,G=probe_at(p3,y,0),probe_at(p3,y,1)
+                    cuts[2].append(norm(sub(G,mul(v,F)),Q))
+                    cuts[3].append(norm(sub(Gv,scale(Fv,y)),Q))
+                for j,n in enumerate((1,1,5,5)):
+                    receipt[degree][j]=q(receipt[degree][j]*prod_nonzero(cuts[j],n))
+                counts[degree]+=1
+    assert counts=={3:12,4:8,6:8}
+    print("Width15 clean same clock: late repeat raw/zero6/mixed7 products",receipt)
+
+def slot45_degree_identity():
+    # After clearing 3 H kappa D, the leading relationship is degree at most 8.
+    for u in range(9):
+        H=-2+u+4*u*u-u**3
+        k=1+2*u-u*u
+        W=(u-2)*(u-1)**2
+        D=4*u**3-12*u*u+3*u+2
+        P0=4*u**5-20*u**4+19*u**3+24*u*u-9*u-6
+        B0=3*H-W*(k+1)
+        assert B0*D-W*P0+(3*H*k+B0)*(3*u-2)==0
+
+def slot45_same_outsider():
+    slot45_degree_identity()
+    place(2617,(41,1098,1309,1520,2577))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        data=late_model(ga)
+        x,U,m,gauss,_,_,B,T,eta,pe,pf,_,_,e4,f4,_=data
+        Ac,Bc,e,f=fourth_residue_data(data)
+        D=scale(mul(B,B),inv(eta))
+        Te=sub(add(Ac,D),pe)
+        Tf=sub(add(add(Bc,mul([0,1],B)),scale(D,U[2])),pf)
+        exc=norm(sub(mul(e4,Tf),mul(f4,Te)),m)
+        C=sub(mul(f,Te),mul(e,Tf))
+        assert len(C)<=4 and len(B)==2
+        Q,rem=divrem(C,B)
+        assert not rem and len(Q)==3 and Q[-1]
+        Q=scale(Q,inv(Q[-1]))
+        an=sub(mul(m,Te),mul(e,scale(T,eta)))
+        mesh=[q(c*ga**j) for j,c in enumerate(P)]
+        guards=[m,B,e,an,T,mesh,[Q[1],q(2*Q[2])]]
+        # The true null model is (X-v)U(X); no fifth graph division is used.
+        p3=[sub([([0]+U)[j]],scale([0,1],(U+[0])[j])) for j in range(4)]
+        row6=[]
+        row7=[]
+        for w in gauss:
+            F,G=probe_at(p3,w,0),probe_at(p3,w,1)
+            row6.append(norm(F,Q))
+            row7.extend(norm(sub(G,scale(F,t)),Q) for t in gauss)
+        assert exc
+        receipt.append((exc,prod_nonzero([norm(A,Q) for A in guards],len(guards)),
+                        prod_nonzero(row6,5),prod_nonzero(row7,25)))
+    assert len(receipt)==4
+    print("Width15 clean same clock: slots4/5 exceptional/graph/zero6/zero7 products",receipt)
+
+def clean_same_outsider():
+    early_same_outsider()
+    repeated_late_probes()
+    slot45_same_outsider()
+
+if "--clean-same-outsider" in argv[1:]:
+    clean_same_outsider()
+elif "--common-reflected-outsider" in argv[1:]:
     common_reflected_outsider()
 elif "--unique-outsider" in argv[1:]:
     unique_outsider()

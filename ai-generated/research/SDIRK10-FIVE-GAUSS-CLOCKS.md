@@ -230,3 +230,5 @@ The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be
   exact guards also force all five quadratic defects to be nonzero.
 - [Rank bound from the Gaussian nodal polynomial](SDIRK10-FIVE-GAUSS-KERNEL-RANK.md): a structural
   restriction on dirty Gaussian rows and arbitrary physical outsiders.
+- [No unique physical outsider](SDIRK10-FIVE-GAUSS-UNIQUE-OUTSIDER.md): at width fifteen and five nonzero pooled nodes,
+  the number of physical stages outside the five Gauss nodes is at least two.

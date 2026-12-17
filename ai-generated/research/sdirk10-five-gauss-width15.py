@@ -122,11 +122,15 @@ def fourth_frames(clocks,arithmetic):
         assert det(V)
         yield (ga,v,L4,x4,g4,x3,xg,V,h,d,xx)
 
+def defect_fits(V,L4,x4,g4,x3,xg):
+    e=solve(V,[q((dot(r,x3)-x**4*inv(4))*inv(g)) for r,x,g in zip(L4,x4,g4)])
+    f=solve(V,[q(dot(r,xg)*inv(g)) for r,g in zip(L4,g4)])
+    return e,f
+
 def fifth_rows(clocks,arithmetic):
     output=[]
     for ga,v,L4,x4,g4,x3,xg,V,h,d,xx in fourth_frames(clocks,arithmetic):
-        e=solve(V,[q((dot(r,x3)-x**4*inv(4))*inv(g)) for r,x,g in zip(L4,x4,g4)])
-        f=solve(V,[q(dot(r,xg)*inv(g)) for r,g in zip(L4,g4)])
+        e,f=defect_fits(V,L4,x4,g4,x3,xg)
         vals=[]
         for w in xx:
             A=solve(trans(V),[w-1,w*w*half-w,w**3*inv(3)-w*w,0])
@@ -202,85 +206,92 @@ def early_outsider():
     print("Width15 one early non-Gauss: 108 actual forward triples, 1620 padded fifth-row determinants")
     print("Gauss roots at p1579:",nodes,"; zero-tap/AP counts and products:",counts,products)
 
+def sub(a,b):
+    n=max(len(a),len(b))
+    c=[q(x-y) for x,y in zip(a+[0]*(n-len(a)),b+[0]*(n-len(b)))]
+    while c and not c[-1]:
+        c.pop()
+    return c
+
+def scale(a,t):
+    return [q(c*t) for c in a]
+
+def mul(a,b):
+    c=[0]*(len(a)+len(b)-1)
+    for i,x in enumerate(a):
+        for j,y in enumerate(b):
+            c[i+j]=q(c[i+j]+x*y)
+    return c
+
+def mu(a):
+    return sub([0]+[q(c*inv(i+1)) for i,c in enumerate(a)],a)
+
+def norm(f,m):
+    k=len(m)-1
+    assert k>0 and m[-1]
+    def red(g):
+        r=g+[]
+        for i in range(len(r)-1,k-1,-1):
+            lead=q(r[i]*inv(m[k]))
+            for j in range(k):
+                r[i-k+j]=q(r[i-k+j]-lead*m[j])
+            r[i]=0
+        return (r+[0]*k)[:k]
+    return det(trans([red([0]*i+f) for i in range(k)]))
+
+def prod_nonzero(items,n):
+    assert len(items)==n and all(items)
+    ans=1
+    for r in items:
+        ans=q(ans*r)
+    return ans
+
+def late_model(ga):
+    _,x,g,U,m,L3,xx,h,d=three_frame((ga,half,q(1-ga)),True)
+    assert len(m)==4 and m[-1] and all(q(ev(m,z)) for z in x)
+    vec3=[q(z**3) for z in x]
+    vecg=[q(z*b) for z,b in zip(x,g)]
+    V=[[1,z,q(z*z)] for z in x]
+    pe=solve(V,[q((dot(row,vec3)-z**4*inv(4))*inv(b)) for row,z,b in zip(L3,x,g)])
+    pf=solve(V,[q(dot(row,vecg)*inv(b)) for row,b in zip(L3,g)])
+    B=sub(sub([h(0),q(h(1)-h(0))],[q(1+U[1])]),
+          scale([d(0),q(d(1)-d(0))],U[2]))
+    assert len(B)>0 and all(q(ev(B,z)) for z in x)
+    T3=[1]
+    for z in x:
+        T3=mul(T3,[-z,1])
+    S=sub(m,mul(B,U))
+    assert len(S)==4
+    eta=S[3]
+    assert eta and S==scale(T3,eta)
+    pol_e=sub([0,0,0,1],T3)
+    pol_f=sub([0]+U,scale(T3,U[2]))
+    e4=scale(mu(T3),-1)
+    f4=mu(pol_f)
+    def fifth_affines(w,a):
+        moments=[q(w-1),q(w*w*half-w+a),q(w**3*inv(3)-w*w+d(w)*a)]
+        lam=q((h(w)-1)*a-dot(U,moments))
+        A=sub([q(w**3-w**4*inv(4)+dot(pol_e,moments)-a*ev(pe,w))],
+              scale(B,-lam*inv(eta)))
+        C=sub([q(w*a+dot(pol_f,moments)-a*ev(pf,w)),lam],
+              scale(B,-U[2]*lam*inv(eta)))
+        return A,C
+
+    return x,U,m,xx,h,d,B,T3,eta,pe,pf,pol_e,pol_f,e4,f4,fifth_affines
+
+def clean_pair(e,f):
+    return ([q(-e[0]),q(e[0]-e[1]),q(e[1]*half-e[2]),q(1+e[2]*inv(3)),q(-inv(4))],
+            [q(-f[0]),q(f[0]-f[1]),q(f[1]*half-f[2]),q(f[2]*inv(3))])
+
 def late_outsider_guards():
     place(211,(55,82,106,130,157))
-
-    def sub(a,b):
-        n=max(len(a),len(b))
-        c=[q(x-y) for x,y in zip(a+[0]*(n-len(a)),b+[0]*(n-len(b)))]
-        while c and not c[-1]:
-            c.pop()
-        return c
-
-    def scale(a,t):
-        return [q(c*t) for c in a]
-
-    def mul(a,b):
-        c=[0]*(len(a)+len(b)-1)
-        for i,x in enumerate(a):
-            for j,y in enumerate(b):
-                c[i+j]=q(c[i+j]+x*y)
-        return c
-
-    def mu(a):
-        return sub([0]+[q(c*inv(i+1)) for i,c in enumerate(a)],a)
-
-    def norm(f,m):
-        k=len(m)-1
-        assert k>0 and m[-1]
-        def red(g):
-            r=g+[]
-            for i in range(len(r)-1,k-1,-1):
-                lead=q(r[i]*inv(m[k]))
-                for j in range(k):
-                    r[i-k+j]=q(r[i-k+j]-lead*m[j])
-                r[i]=0
-            return (r+[0]*k)[:k]
-        return det(trans([red([0]*i+f) for i in range(k)]))
-
-    def prod_nonzero(items,n):
-        assert len(items)==n and all(items)
-        ans=1
-        for r in items:
-            ans=q(ans*r)
-        return ans
-
     products=[]
     affine_products=[]
     clean_products=[]
     for ga in nodes:
         if ga==half:
             continue
-        _,x,g,U,m,L3,xx,h,d=three_frame((ga,half,q(1-ga)),True)
-        assert len(m)==4 and m[-1] and all(q(ev(m,z)) for z in x)
-        vec3=[q(z**3) for z in x]
-        vecg=[q(z*b) for z,b in zip(x,g)]
-        V=[[1,z,q(z*z)] for z in x]
-        pe=solve(V,[q((dot(row,vec3)-z**4*inv(4))*inv(b)) for row,z,b in zip(L3,x,g)])
-        pf=solve(V,[q(dot(row,vecg)*inv(b)) for row,b in zip(L3,g)])
-        B=sub(sub([h(0),q(h(1)-h(0))],[q(1+U[1])]),
-              scale([d(0),q(d(1)-d(0))],U[2]))
-        assert len(B)>0 and all(q(ev(B,z)) for z in x)
-        T3=[1]
-        for z in x:
-            T3=mul(T3,[-z,1])
-        S=sub(m,mul(B,U))
-        assert len(S)==4
-        eta=S[3]
-        assert eta and S==scale(T3,eta)
-        pol_e=sub([0,0,0,1],T3)
-        pol_f=sub([0]+U,scale(T3,U[2]))
-        e4=scale(mu(T3),-1)
-        f4=mu(pol_f)
-        def fifth_affines(w,a):
-            moments=[q(w-1),q(w*w*half-w+a),q(w**3*inv(3)-w*w+d(w)*a)]
-            lam=q((h(w)-1)*a-dot(U,moments))
-            A=sub([q(w**3-w**4*inv(4)+dot(pol_e,moments)-a*ev(pe,w))],
-                  scale(B,-lam*inv(eta)))
-            C=sub([q(w*a+dot(pol_f,moments)-a*ev(pf,w)),lam],
-                  scale(B,-U[2]*lam*inv(eta)))
-            return A,C
-
+        x,U,m,xx,h,d,B,T3,eta,pe,pf,pol_e,pol_f,e4,f4,fifth_affines=late_model(ga)
         values=[]
         affine_tests=[]
         for w in xx:
@@ -301,8 +312,7 @@ def late_outsider_guards():
         for _,_,_,_,_,x3,xg,V4,_,_,_ in fourth_frames((ga,half,q(1-ga)),True):
             e=solve(V4,x3)
             f=solve(V4,xg)
-            clean_e=[q(-e[0]),q(e[0]-e[1]),q(e[1]*half-e[2]),q(1+e[2]*inv(3)),q(-inv(4))]
-            clean_f=[q(-f[0]),q(f[0]-f[1]),q(f[1]*half-f[2]),q(f[2]*inv(3))]
+            clean_e,clean_f=clean_pair(e,f)
             clean_products.append(norm(clean_f,clean_e))
 
     assert len(products)==len(affine_products)==4
@@ -311,7 +321,121 @@ def late_outsider_guards():
     print("Width15 late outsider: 20 affine guards and 8 zero-fifth quartic norms",
           affine_products,clean_products)
 
-if "--late-outsider-guards" in argv[1:]:
+def add(a,b):
+    return sub(a,scale(b,-1))
+
+def divrem(a,b):
+    r=add(a,[])
+    Q=[0]*max(0,len(r)-len(b)+1)
+    while len(r)>=len(b):
+        k=len(r)-len(b)
+        t=q(r[-1]*inv(b[-1]))
+        Q[k]=t
+        r=sub(r,[0]*k+scale(b,t))
+    return Q,r
+
+def compose(f,x):
+    a=[]
+    for c in reversed(f):
+        a=add(mul(a,x),[c])
+    return a
+
+def fourth_outside_models(ga):
+    x,U,m,xx,h,d,B,T,eta,pe,pf,pol_e,pol_f,e4,f4,affine=late_model(ga)
+    dpoly=[d(0),q(d(1)-d(0))]
+    en=add(mul(B,e4),mul(m,add([pol_e[1]],scale(dpoly,pol_e[2]))))
+    fn=add(mul(B,f4),mul(m,add([pol_f[1],1],scale(dpoly,pol_f[2]))))
+    e,rem_e=divrem(sub(en,mul(m,pe)),scale(T,eta))
+    f,rem_f=divrem(sub(fn,mul(m,pf)),scale(T,eta))
+    assert not rem_e and not rem_f and len(e)<=3 and len(f)<=3
+    for w in xx:
+        A0,C0=affine(w,0)
+        A10,C10=affine(w,1)
+        A1,C1=sub(A10,A0),sub(C10,C0)
+        L0,L1=sub(mul(f,A0),mul(e,C0)),sub(mul(f,A1),mul(e,C1))
+        if w in x:
+            Q=L1
+            an,ad=mul(m,A1),mul(B,e)
+            guards=[m,sub(an,scale(ad,ev(U,w)))]
+            degree=3
+        else:
+            D=sub(mul(A0,C1),mul(A1,C0))
+            assert len(D)<=2
+            R=add(mul(mul(m,D),L1),mul(mul(B,L0),add(L0,scale(L1,ev(U,w)))))
+            Q,rem=divrem(R,[-w,1])
+            assert not rem
+            an,ad=scale(L0,-1),L1
+            guards=[m]
+            degree=6
+        yield degree,Q,U,T,[0,1],[w],scale(T,eta),B,an,ad,guards
+
+def fifth_outside_models(ga):
+    _,U,_,_,h,d,_,T,_,*_=late_model(ga)
+    hh=[q(h(0)-1),q(h(1)-h(0))]
+    dd=[d(0),q(d(1)-d(0))]
+    def linear(R):
+        return add([R[1]],add(scale(dd,R[2]),scale(hh,R[3])))
+
+    for _,v,L4,x4,g4,x3,xg,V,_,_,_ in fourth_frames((ga,half,q(1-ga)),True):
+        e,f=defect_fits(V,L4,x4,g4,x3,xg)
+        R,S=solve(V,x3),solve(V,xg)
+        A0,B0=clean_pair(R,S)
+        A1,B1=sub(linear(R),e[:3]),sub(add(linear(S),[0,1]),f[:3])
+        assert e[3] and f[3]
+        L0=sub(scale(B0,-e[3]),scale(A0,-f[3]))
+        L1=sub(scale(B1,-e[3]),scale(A1,-f[3]))
+        Q=sub(mul(L0,L0),mul(L1,sub(mul(A1,B0),mul(A0,B1))))
+        for z in x4:
+            Q,rem=divrem(Q,[-z,1])
+            assert not rem
+        n4=[q(g4[-1]-ev(U,v))]
+        assert n4[0]
+        yield 4,Q,U,T,[v],[0,1],n4,[1],scale(L0,-1),L1,[]
+
+def unique_outsider():
+    place(2617,(41,1098,1309,1520,2577))
+    counts={3:0,4:0,6:0}
+    products={i:[1,1,1] for i in counts}
+    for ga in nodes:
+        if ga==half:
+            continue
+        gauss=[q(z*inv(ga)) for z in nodes]
+        mesh=[q(c*ga**j) for j,c in enumerate(P)]
+        for models in (fourth_outside_models(ga),fifth_outside_models(ga)):
+            for degree,Q,U,T,v,w,n4,d4,an,ad,guards in models:
+                assert len(Q)==degree+1 and Q[-1]
+                Q=scale(Q,inv(Q[-1]))
+                checks=[n4,d4,an,ad,mesh,[q(j*c) for j,c in enumerate(Q) if j]]+guards
+                products[degree][0]=q(products[degree][0]*prod_nonzero([norm(P0,Q) for P0 in checks],len(checks)))
+                # Clear the two prefix graph denominators before forming the grade-three null model.
+                n5=sub(an,mul(ad,compose(U,w)))
+                s5=mul(sub(w,v),n5)
+                r5=sub(mul(mul(n4,ad),compose(T,w)),mul(mul(compose(T,v),d4),n5))
+                tpart=mul(s5,n4)
+                upart=sub(mul(mul(d4,s5),compose(T,v)),mul(r5,v))
+                p3=[add(add(scale(tpart,T[j]),scale(upart,(U+[0])[j])),
+                        scale(r5,([0]+U)[j])) for j in range(4)]
+                def probe(z,shift):
+                    r=[]
+                    for j,c in enumerate(p3):
+                        k=j+shift
+                        r=add(r,scale(c,q(z**(k+1)*inv(k+1)-z**k)))
+                    return r
+                for y in gauss:
+                    F,G=probe(y,0),probe(y,1)
+                    n=norm(F,Q)
+                    assert n
+                    products[degree][1]=q(products[degree][1]*n)
+                    cuts=[norm(sub(G,scale(F,z)),Q) for z in gauss]
+                    products[degree][2]=q(products[degree][2]*prod_nonzero(cuts,5))
+                counts[degree]+=1
+    assert counts=={3:12,4:8,6:8}
+    print("Width15 unique outsider at p2617: prefix degrees/counts",counts)
+    print("Monic/pivot guards, clean6, clean7 (140/700 probes):",products)
+
+if "--unique-outsider" in argv[1:]:
+    unique_outsider()
+elif "--late-outsider-guards" in argv[1:]:
     late_outsider_guards()
 elif "--early-outsider" in argv[1:]:
     early_outsider()

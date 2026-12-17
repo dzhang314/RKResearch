@@ -248,17 +248,32 @@ theorem mem_momentIdeal {m : ℕ} {u : ι → K} :
   · rintro ⟨h, H⟩
     exact ⟨h, fun k => H k.1 k.2⟩
 
+/-- When the stage grade increases, the remaining paid probe window shrinks. -/
+theorem momentIdeal_mono {m n : ℕ} (h : m ≤ n) :
+    momentIdeal A b p m ≤ momentIdeal A b p n := by
+  intro u hu
+  obtain ⟨inE, kill⟩ := mem_momentIdeal.mp hu
+  exact mem_momentIdeal.mpr ⟨treeSpace_mono A h inE, fun k pay => kill k (by omega)⟩
+
+private theorem mat_mem_momentIdeal_of_flat_probes (ho : HasOrder p A b)
+    {m : ℕ} {u : ι → K} (hu : u ∈ treeSpace A m)
+    (flat : ∀ k : ℕ, k + m + 2 ≤ p → probe A b (k + 1) u = probe A b 0 u) :
+    mat A u ∈ momentIdeal A b p (m + 1) := by
+  refine mem_momentIdeal.mpr ⟨mat_treeSpace A m hu, ?_⟩
+  intro k pay
+  have law := probe_mat_eq ho (k := k) hu (by omega)
+  rw [flat k (by omega), sub_self] at law
+  have unit : IsUnit (((k + 1 : ℕ) : K)) :=
+    ho.hasQuadratureOrder.isUnit (by omega) (by omega)
+  exact unit.mul_left_cancel (law.trans (mul_zero _).symm)
+
 theorem mat_mem_momentIdeal (ho : HasOrder p A b) {m : ℕ} {u : ι → K}
     (hu : u ∈ momentIdeal A b p m) :
     mat A u ∈ momentIdeal A b p (m + 1) := by
   obtain ⟨uE, zero⟩ := mem_momentIdeal.mp hu
-  refine mem_momentIdeal.mpr ⟨mat_treeSpace A m uE, ?_⟩
+  apply mat_mem_momentIdeal_of_flat_probes ho uE
   intro k pay
-  have law := probe_mat_eq ho (k := k) uE (by omega)
-  rw [zero 0 (by omega), zero (k + 1) (by omega), sub_self] at law
-  have unit : IsUnit (((k + 1 : ℕ) : K)) :=
-    ho.hasQuadratureOrder.isUnit (by omega) (by omega)
-  exact unit.mul_left_cancel (law.trans (mul_zero _).symm)
+  rw [zero (k + 1) (by omega), zero 0 (by omega)]
 
 theorem mul_mem_momentIdeal (ho : HasOrder p A b) {m n : ℕ} {u w : ι → K}
     (hu : u ∈ momentIdeal A b p m) (hw : w ∈ treeSpace A n) :
@@ -306,18 +321,32 @@ private theorem defect_mem_momentIdeal (ho : HasOrder p A b) {j n : ℕ}
     {v : ι → K} {a cstar : K} (hv : v ∈ treeSpace A j)
     (clock : diag (nodes A) v = cstar • v) (quiet : row b v = 0)
     (bound : j + 1 ≤ n) : mat A v - a • v ∈ momentIdeal A b p n := by
-  have eD : mat A v - a • v ∈ treeSpace A (j + 1) :=
-    (treeSpace A (j + 1)).sub_mem (mat_treeSpace A j hv)
-      ((treeSpace A (j + 1)).smul_mem _ (treeSpace_mono A (by omega) hv))
-  have zero (k : ℕ) : probe A b k v = 0 := by rw [probe_clock_eigen clock, quiet, mul_zero]
-  refine mem_momentIdeal.mpr ⟨treeSpace_mono A bound eD, ?_⟩
-  intro k pay
-  rw [map_sub, map_smul, zero k, smul_zero, sub_zero]
-  have law := probe_mat_eq ho (k := k) hv (by omega)
-  rw [zero 0, zero (k + 1), sub_self] at law
-  have unit : IsUnit (((k + 1 : ℕ) : K)) :=
-    ho.hasQuadratureOrder.isUnit (by omega) (by omega)
-  exact unit.mul_left_cancel (law.trans (mul_zero _).symm)
+  have vPaid : v ∈ momentIdeal A b p j := by
+    refine mem_momentIdeal.mpr ⟨hv, ?_⟩
+    intro k _
+    rw [probe_clock_eigen clock, quiet, mul_zero]
+  apply momentIdeal_mono bound
+  exact (momentIdeal A b p (j + 1)).sub_mem (mat_mem_momentIdeal ho vPaid)
+    ((momentIdeal A b p (j + 1)).smul_mem _ (momentIdeal_mono (Nat.le_succ j) vPaid))
+
+/-- An inserted column with the actual required grade and paid clock
+moments suffices by the same rooted telescope, regardless of its source. -/
+theorem hasOrder_edited_of_paid_defect (ho : HasOrder p A b)
+    {j : ℕ} {d r : ι → K} (hd : d ∈ momentIdeal A b p (j + 1))
+    (hr : treeSpace A (j - 1) ≤ (row r).ker) :
+    HasOrder p (edited A d r) b := by
+  intro t ht
+  have diff :=
+    edited_tree_sub_mem (mem_momentIdeal.mp hd).1 hr (momentIdeal A b p)
+      (fun _ h => momentIdeal_mono h hd)
+      (fun _ {_} hu => mat_mem_momentIdeal ho hu)
+      (fun _ _ {_ _} hu hw => mul_mem_momentIdeal ho hu hw) t
+  have out := (mem_momentIdeal.mp diff).2 0
+    (by simpa only [zero_add, treeGrade_succ] using ht)
+  have eq : b ⬝ᵥ Φ t (edited A d r) = b ⬝ᵥ Φ t A := by
+    simpa only [probe, pow_zero, mul_one, map_sub, sub_eq_zero, row_apply] using out
+  rw [eq]
+  exact ho t ht
 
 /-- The rank-one refund preserves every paid ordinary rooted output.
 It uses the literal reviewed trees, not only the clock/primitive words. -/
@@ -325,20 +354,7 @@ theorem hasOrder_edited (ho : HasOrder p A b) {j : ℕ} {v r : ι → K} {a csta
     (hv : v ∈ treeSpace A j) (clock : diag (nodes A) v = cstar • v)
     (quiet : row b v = 0) (hr : treeSpace A (j - 1) ≤ (row r).ker) :
     HasOrder p (edited A (mat A v - a • v) r) b := by
-  intro t ht
-  let J := momentIdeal A b p
-  have hd : mat A v - a • v ∈ J (j + 1) :=
-    defect_mem_momentIdeal ho hv clock quiet le_rfl
-  have diff :=
-    edited_tree_sub_mem (mem_momentIdeal.mp hd).1 hr J
-      (fun _ hn => defect_mem_momentIdeal ho hv clock quiet hn)
-      (fun _ {_} hu => mat_mem_momentIdeal ho hu)
-      (fun _ _ {_ _} hu hw => mul_mem_momentIdeal ho hu hw) t
-  have out := (mem_momentIdeal.mp diff).2 0 (by simpa only [zero_add, treeGrade_succ] using ht)
-  have eq : b ⬝ᵥ Φ t (edited A (mat A v - a • v) r) = b ⬝ᵥ Φ t A := by
-    simpa only [probe, pow_zero, mul_one, map_sub, sub_eq_zero, row_apply] using out
-  rw [eq]
-  exact ho t ht
+  exact hasOrder_edited_of_paid_defect ho (defect_mem_momentIdeal ho hv clock quiet le_rfl) hr
 
 /-- Ordinary order, physical clocks, and the selected eigenvalue survive over a commutative ring. -/
 theorem refund_preserves_order_and_clocks (ho : HasOrder p A b)
@@ -350,6 +366,39 @@ theorem refund_preserves_order_and_clocks (ho : HasOrder p A b)
   dsimp only
   refine ⟨hasOrder_edited ho hv clock quiet hr, nodes_edited hr, ?_⟩
   rw [mat_edited, select, one_smul, sub_sub_cancel]
+
+/-- At the numerical terminal clock, advancing an eigenvector pays zero
+even if the original unmarked output on that eigenvector is nonzero. -/
+theorem mat_mem_momentIdeal_of_clock_one (ho : HasOrder p A b) {j : ℕ}
+    {v : ι → K} (hv : v ∈ treeSpace A j) (clock : diag (nodes A) v = v) :
+    mat A v ∈ momentIdeal A b p (j + 1) := by
+  apply mat_mem_momentIdeal_of_flat_probes ho hv
+  intro k _
+  have same (m : ℕ) : probe A b m v = row b v := by
+    have e : diag (nodes A) v = (1 : K) • v := by rw [clock, one_smul]
+    simpa only [one_pow, one_mul] using probe_clock_eigen e m
+  rw [same, same]
+
+/-- Terminal-clock refund with no assumption on the original output
+weight of the selected direction. This does not assert a rank drop. -/
+theorem refund_at_clock_one (ho : HasOrder p A b) {j : ℕ}
+    {v r : ι → K} (hv : v ∈ treeSpace A j) (clock : diag (nodes A) v = v)
+    (hr : treeSpace A (j - 1) ≤ (row r).ker) (select : row r v = 1) :
+    let A' := edited A (mat A v) r
+    HasOrder p A' b ∧ nodes A' = nodes A ∧ mat A' v = 0 := by
+  refine ⟨hasOrder_edited_of_paid_defect ho (mat_mem_momentIdeal_of_clock_one ho hv clock) hr,
+    nodes_edited hr, ?_⟩
+  rw [mat_edited, select, one_smul, sub_self]
+
+/-- If one additional output on the inserted column is paid, this edit
+also leaves the weighted tableau row unchanged. -/
+theorem refund_at_clock_one_preserves_weighted_row (ho : HasOrder p A b) {j : ℕ}
+    {v r : ι → K} (hv : v ∈ treeSpace A j) (clock : diag (nodes A) v = v)
+    (pay : j + 2 ≤ p) : b ᵥ* edited A (mat A v) r = b ᵥ* A := by
+  have h := (mem_momentIdeal.mp (mat_mem_momentIdeal_of_clock_one ho hv clock)).2 0 (by omega)
+  have zero : b ⬝ᵥ mat A v = 0 := by
+    simpa only [probe, pow_zero, mul_one, row_apply] using h
+  rw [edited, Matrix.vecMul_sub, Matrix.vecMul_vecMulVec, zero, zero_smul, sub_zero]
 
 end Paid
 

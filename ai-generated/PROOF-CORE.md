@@ -654,8 +654,19 @@ beyond alignment, and \(k=1\) needs just \(\ell_2v=bYD=0\), since
 With alignment these kill all two-letter \(A,C\) contexts; the
 only extra grade-two product is by \(Ac=c^2/2+d\), so one also
 needs \((b\odot d)D=0\). An independently stronger annihilation
-by \(r\) can lower \(k\), without changing \(j\). These are
-written rank edits, not Lean certificates.
+by \(r\) can lower \(k\), without changing \(j\). The reflected-rank
+drop remains a written result.
+
+The [Lean rooted refund](lean/RKCert/ReviewedNative/RootedCausalRefund.lean)
+also handles the numerical-unit case over a commutative ring. On a genuine
+\(v\in E_m\) with \(Cv=v\), all clock probes of \(v\) equal \(bv\), so the
+paid primitive transpose kills the probes on \(Av\) without assuming
+\(bv=0\). The same graded proof preserves ordinary order and the clocks
+for a selector killing \(E_{m-1}\); when \(m+2\le p\) it also gives
+\(bA'=bA\). The [audit](lean/AuditRootedClockOneRefund.lean) checks a
+strict edit with \(bv\ne0\), changed tall-tree reads on a live stage,
+and all of these preservation claims over \(\mathbb Z/25\mathbb Z\).
+It does not certify a reflected-rank drop.
 
 ## Preserve the needed diagonals in one field image
 

@@ -302,3 +302,8 @@ seven-live packet.
 Thus both early dispositions are impossible for a genuine
 relative fourth when \(n=7\). The numerical and causal chart
 with a raw fourth shadow is expressly not touched.
+### A different length-three case
+
+For the full-fourth length-three case, the [stationary transpose argument](ERK12-LENGTH-THREE-STATIONARY-TRANSPOSE.md)
+forces two literal core axes when both members of the mixed inlet are
+active for the dual row. It does not exclude that different family.

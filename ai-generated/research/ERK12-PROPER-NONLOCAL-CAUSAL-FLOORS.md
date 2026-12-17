@@ -6760,3 +6760,115 @@ Multiply the two equations by \(P_5(x)\ne0\). For each \(y\) the scaled \(Z_y\) 
 At the good split place 283 the five simple proper residues are \(69,106,142,178,215\). Both polynomial degrees remain five in all 30 proper roles, all denominators are units, and the product of their (5,5) Sylvester determinants is **157**. The 30 roles treat \(c,d\) as an unordered pair because interchanging them exchanges the two equations. Interchanging \(u,t\) only rescales \(R_1,\theta\) by a common nonzero scalar, leaves \(\theta/R_1\) and the \(\widehat V\)-ratios unchanged, and rescales the two polynomial rows together. This does not permute the physical tableau; it is an arithmetic role symmetry after the true two checkpoint equations. A true common scalar root would force the characteristic-zero resultant to vanish; retained degrees and a unit reduction exclude this. No unknown clock or tableau entry is reduced.
 
 The executable pins the tracked shared first-eleven replay at SHA-256 \(\texttt{cc5fa7dd6c2c3237446f245157b0cc7b208e0aff16b680b8b4377e6ecce9ca33}\), takes it as its first argument, and passes its same ten providers in their existing order. Run the [exact replay](erk12-one-core-zero-h-nonzero-accessory-first-thirteen-same-raw-replay.py) with `python -B`, the first-eleven checker as the first argument, and its ten dependencies as listed above. Its previous stdout is unchanged; the single new line is \(\texttt{first-thirteen same exterior 11/12 283 30 157}\). Exact source SHA-256 `ed1fbc67cd6d1971c7b232903019412695739e1430a251dfd4ef82bb091ab373`; canonical exit0 stdout 1330 bytes, SHA-256 `de81ff948c106cdccde50fa44898eb6c850973c55169061f4be327a0d5ba7682`, with the 1284-byte predecessor prefix unchanged. This is an exact written subcase exclusion, not Lean and not a claim that all first-proper13 layouts are impossible.
+
+
+## First proper thirteen: the two distinct exterior raws complete the exact one-core split
+
+**Result and scope.** Keep precisely the normalized real strict aligned width-19 ordinary ERK12 proper nonlocal/no-local-\(L_6\) one-core chart, original active raw15/living16 inlet, \(U=F_2=\mathbb Rd_0,\ v=Ad_0,\ \sigma=h\odot v\), wholly raw \(F_5\) and full raw rank-seven \(F_6\), with zero numerical \(h\)-pools but a nonzero numerical \(\sigma\)-pool. Suppose first proper living is actual **13** and the two active exterior raws at actual **11,12** have different clocks. This excludes that case. With the separately proved equal-clock exclusion and the preceding first-proper floor, this finishes this exact split: first proper beyond13 would leave at most four proper lives (14,16–18) rather than five. No other core, totals, or unrestricted stage interval is changed.
+
+**V2 repair.** The original generic off-proper reconstruction did not itself exclude a reflected-1 raw. If the exceptional label is proper, numerical forward zero could occur as an exterior **singleton**, so the late-double inventory did not yet follow. The new fixed \(W_2(1)\) unit check in all 30 proper roles excludes that label before any early count. The exceptional (y=q_*) branch already yields reflected raw11 zero (forward unit), and is unchanged.
+
+### Common real grade and tap cut
+
+The same-clock section earned the shared true \(F_7\) detector through actual12 for this first13 layout, irrespective of the two raw clocks. Use exactly its notation: \(x=Y_{11},y=Y_{12}\) distinct, both 13/14 actually living at proper \(c,d\), \(a=Y_{15}=Y_{16},u=Y_{17},t=Y_{18}\), five-proper hull \(P_5\), and \(q_*\) the finite root of \(R_1\), distinct from all proper roots and both 0 and 1. The literal \(A_{14,13}=0\) gives the actual supports \(S=VA\) through12, \(K=SA\) through11. Raw12 cannot have \(y=a\) by its true \(K_{12}=K_{15}=0\) and the unequal-\(v\) contrast on two active same-clock raws.
+
+Here are the necessary true cut distinctions. Both \(H=VYD\) and \(F=SD\) are multiples of \((Y-a)\sigma\), using the original \(Dv_0=0\) for the affine factor and the five actual zero proper \(hP_4\)-reads. As before \( -(Y-a)R_3=G_*\) and \(J_*(Y)=(Y-c)(Y-d)(Y-a)R_1(Y)\) with the fixed \(G_*\) of the preceding section. If \(S_{12}=0\), then \(y=q_*\) and \(K\) already stops through10, **without** cutting \(A_{12,11}\). If \(S_{12}\ne0\), then either \(y\notin\{c,d\}\) and the two actual taps into 12 give \(H_{12}=(y-c)(y-d)S_{12}\ne0\); or \(y=c,d\) and \(\sigma_{12}\ne0\) from the true late \(K=0,S=0\) living read and the actual \(K_{12}=0\) raw read. In either branch \(F_{12}=0\) makes \(F=0\). Hence its actual \(F_{11}=(x-y)S_{12}A_{12,11}\) proves \(A_{12,11}=0\); now too \(K\) stops through10. So in **every** distinct case \(K\) stops through10 and neither active raw can have clock \(a\). Only when \(y\ne q_*\) do we use the literal zero adjacent tap.
+
+Take true nonzero \(f\in E_5\) zero through10 and its anchored degree-five scalar model \(p\), as in the preceding section. Let \(X_j=\sum_{i:Y_i=j}h_i f_i,\ Z_j=\beta_jM(j)p(1-j)\) (the latter at proper \(j\)); the actual \(hP_4\) moments kill the pooled first five powers. The three actual weighted rows \(K,KY,KA\) all kill \(f\). Their true \(W,WY\) corrections kill the indicated grades, including \(Af\in E_6\). By weighted Fubini the last row uses the true reflected primitive \(\mathcal I M=s^{-1}\int_0^s zM(z)\,dz\). With \(T_j=\mathcal I M(j)/M(j)\) we have
+\[
+                   \sum Z_j=\sum j Z_j=\sum T_j Z_j=0.       \tag{1}
+\]
+There is no assumed scalar value at a raw read. Wherever a proper living \(j\ne a\) has no surviving suffix raw peer in \(f\), its actual zero \(S\) gives
+\[
+ Z_j=k_j X_j,\qquad
+ k_j=-M(j)(j-a)R_1(j)/L(j).                                  \tag{2}
+\]
+
+When \(y\ne q_*\), the true \(Df\in F_7\) clears through12 by the paid \(A_{12,11}=0\), so the shared detector gives \(Df=0\). From the actual \(S,VD\) equations into either physical raw at clock \(r=x,y\), after the two real adjacent tap cuts, its tap into actual living13 is \((r-d)S_r/[(c-d)V_c]\). All actual two-step contributions to \(Df_{13}\) on \(f\) now vanish, so the real \(Df_{13}=0\) gives the useful single relation
+\[
+                    \sum_{r=x,y} J_*(r)h_{\mathrm{raw}\ r} f_{\mathrm{raw}\ r}=0. \tag{3}
+\]
+We will not use (3) when \(y=q_*\). The other primitive or adjoint comparisons on the reconstructed pair are unnecessary.
+
+### At least one of \(x,y\) proper
+
+If both are proper, the five h-pools vanish individually. Only the living \(a,x,y\) reads can be nonzero. The true three-row matrix \(\bigl(1,j,T_j\bigr)_{j=a,x,y}\) of (1) is nonsingular for any such triple by the 30 moment pivots below. Thus all living reads vanish and the zero h-pools kill the three distinct suffix raws, leaving the forbidden terminal only.
+
+If precisely one raw clock is proper, call it \(r\), and the other \(z\). The six h-pools have common numerator \(\rho\); it is nonzero, since otherwise (2) and the first two moments kill the two unknown \(a,r\) living splits, and the h-pools then kill all suffix raws. Normalize \(\rho=1\). On \(B=\{\text{proper}\}\setminus\{a,r\}\), write \(D_j=k_j/P'_5(j)\). The actual two splits are obtained from \(\sum Z=\sum jZ=0\):
+\[
+ Z_j=D_j/(j-z)\ (j\in B),\quad
+ Z_a=\sum_{j\in B}\frac{j-r}{r-a}Z_j,\quad
+ Z_r=\sum_{j\in B}\frac{a-j}{r-a}Z_j .
+\]
+Let \(E(z)=\bigl(\prod_{j\in B}(z-j)\bigr)\sum_j T_jZ_j\); (1) makes it a true quadratic at most. Its value at the actual candidate \(z=q_*\) is a unit in all 120 roles. This kills the exceptional-cut family \(y=q_*\) without using (3), and also any \(z=q_*\) in the ordinary cut. Otherwise (3) applies, with actual splits \(h_{\mathrm{raw}\ r} f_{\mathrm{raw}\ r}=1/[(r-z)P'_5(r)]-Z_r/k_r\) and \(h_{\mathrm{raw}\ z} f_{\mathrm{raw}\ z}=1/P_5(z)\). If \(r=c,d\), the first \(J_*(r)\) term is zero so (3) would require \(z=q_*\). If \(r=u,t\), multiply (3) by the true nonzero \(P_5(z)\), and divide its polynomial by \(z-a\) (each term has that factor, and \(z\) is off-grid). This is at most cubic. The 60 paired quadratic/cubic resultants are units at the same split place, with both leading degrees retained.
+
+### Both raw clocks off-proper; usual adjacent cut
+
+Now \(y\ne q_*\), so the actual \(12\leftarrow11\) tap is zero. Also \(x\ne q_*\): if it were \(q_*\), the actual direct positive-grade \(H\)-read on raw11 would give \(J_*(q_*)=0=\lambda G_*(q_*)\), where \(\lambda\) is the common accessory coefficient divided by \(s_*\). The true \(K=0\) raw12 gives \(J_*(y)=\lambda G_*(y)\), nonzero at this off-grid \(y\ne q_*\). Yet \(G_*(q_*)\ne0\) from its remaining four-proper-hull term. This contradiction excludes \(x=q_*\).
+
+The seven \(X\)-pools have affine numerator \(\ell(Y)\). It is nonzero, since zero pools plus \(Kf=0\) would kill the only possible proper living split at \(a\), all three raws, and hence \(f\). For \(W_2=(Y-x)(Y-y)\) and \(J_2=(Y-u)(Y-t)\), the true (3) cancels the actual proper factors in \(J_*(r)/P_5(r)\):
+\[
+          \ell(x)R_1(x)/J_2(x)=\ell(y)R_1(y)/J_2(y)=\mu .
+\]
+Thus \(\ell R_1-\mu J_2=\nu W_2\). Here \(\mu\ne0\) as \(R_1(x),R_1(y)\ne0\) and the two roots cannot both kill \(\ell\). Evaluating at \(q_*\) gives \(\nu\ne0\), since \(q_*\) differs from \(u,t,x,y\). Normalize \(f\) by \(\nu\). Put
+\[
+ C_j=\frac{M(j)(j-a)}{L(j)P'_5(j)}\quad(j=c,d,u,t).
+\]
+Equation (2) now becomes the fixed pair recovery
+\[
+ Z_j=-C_j\left(1-\frac{W_2(q_*)}{J_2(q_*)}\frac{J_2(j)}{W_2(j)}\right).
+\]
+In particular \(Z_u=-C_u,Z_t=-C_t\) are known. The same 3-by-3 true moment matrix (1) now fixes \(Z_a,Z_c,Z_d\), hence at \(j=c,d\),
+\[
+ (1+Z_j/C_j)W_2(j)J_2(q_*)=J_2(j)W_2(q_*).                  \tag{4}
+\]
+These are two linear equations for the two lower coefficients of the actual monic \(W_2\). The 30 scalar pivots are units; no real roots are separately approximated or guessed. Before using the late-double inventory, the same fixed role calculation also certifies \(W_2(1)\ne0\) (product 201). Thus neither actual raw is numerical forward zero: off-proper alone would **not** exclude a singleton raw at the literal-origin clock.
+
+Use the true eight exterior-label census: five preterminal singleton labels and three raw doubles. The early critical pair at physical4/5 is \(z_{\rm early}=2q_0\) in forward clocks, \(q_0\ne0\). The actual late x and y are off-proper doubles, each with its sole other exterior mate earlier than11. Hence they cannot be that completed early critical pair. If numerical forward origin were the represented exceptional double, there would be just two off-grid double labels, leaving only the origin for completed \(z_{\rm early}\), impossible. If the exceptional label \(e\) is proper, the only possibility is \(z_{\rm early}=e\); its first donor \(q_0=e/2\) is off the preterminal grid by the previously paid mod-five proper-node distinction, so \(1-q_0\) must be one of \(x,y\). The reflected \(E=1-e\) cannot equal \(a\) since raw15 is that clock, and (4) earns the direct unit test \(W_2((1+E)/2)\) for each \(E=c,d,u,t\).
+
+If numerical forward origin is omitted, \(z_{\rm early}\) is off-grid and all four earlier proper forward mates \(1-c,1-d,1-u,1-t\) are singletons. These four and \(1-x,1-y\) are six actual single reads through10 other than the completed early pair. Thus physical 3,6,7 use three distinct nonzero choices from them; the old fresh sixth and no-return-to-\(q_0\) gate applies and no 6/7 repeat is possible. The true early primitive in the tracked first-eleven/first-twelve section is unchanged. Roles using neither new clock are the fixed old 1800 tests (a subset). Otherwise choose the first new-clock role as \(x\), and adjoin \(x\) by \(W_2\), with \(y\) its companion. This gives 48 ordered triples per proper assignment, and each multiplication norm covers **both** actual orientations of the two labels. There is no unspecified clock left in these primitive checks.
+
+### Both off-proper; exceptional actual \(y=q_*\)
+
+Retain the possibility of a nonzero \(A_{12,11}\); only (1) is used here. In (2), \(R_1(Y)=R'_1(Y-q_*)\) cancels the already distinct \(q_*\)-factor in the seven h-pools. Thus for \(j\in B=\{c,d,u,t\}\),
+\[
+ Z_j=-R'_1 C_j\,\ell(j)/(j-x).
+\]
+Write \(\ell(j)=\alpha+\eta(j-x)\), and eliminate \(Z_a\) via \(Kf=0\). The remaining two moment rows have coefficients \(d_{1,j}=(j-a)C_j,\ d_{2,j}=(T_j-T_a)C_j\), each paired with \(\ell(j)/(j-x)\). Their constant sums are the **same nonzero** number: with \(H_2=6Y^2-15aY+10a^2,\ N_2=Y^2-5aY+5a^2\) one has
+\[
+ d_{1,j}=\frac{jH_2(j)}{30P_5'(j)},\qquad d_{2,j}=\frac{jN_2(j)}{30P_5'(j)}.
+\]
+Indeed \(T_a=a/2,\ (T_j-T_a)/(j-a)=N_2(j)/H_2(j)\). The full-five sums annihilate the two cubics and the removed \(a\)-terms agree, giving common sum \(-a^3/[30P'_5(a)]\ne0\). Thus \(\alpha\ne0\), since otherwise \(\eta=0\) makes the whole true pool numerator zero as before. Subtract these actual two equations. Since \(H_2-N_2=5(Y-a)^2\), their difference is
+\[
+ 0=\alpha\sum_{j\in B}\frac{j(j-a)}{6 P_B'(j)(j-x)}
+               =-\frac{\alpha x(x-a)}{6P_B(x)},\qquad P_B=\prod_{j\in B}(Y-j).
+\]
+It follows that \(x=0\) in reflection (the actual raw11 is numerical forward unit), since \(x=a\) is excluded. This is an exact partial-fraction identity, not a modular discovery of a factor, and uses no \(Df=0\) in this exceptional branch.
+
+The represented-origin case is impossible by the same critical \(z_{\rm early}\) census. Proper \(e\) would again require \((1+E)/2\in\{0,q_*\}\). At a place over 5 all five reflected proper roots reduce to 3, so \(q_*\) reduces to \(3^3/3^2=3\) and \((1+E)/2\) to 2, excluding both possibilities. Thus the origin is omitted. Earlier labels apart from the completed \(z_{\rm early}\) are the same four proper forward choices, \(1-q_*\) and the forward unit. This is **exactly** the already checked first-twelve distinct zero-advance unit inventory: its dummy proper \(b\) is now \(d\), and \(d_f=1-q_*\) and the numerical unit each have one earlier mate. The genuine early fourth/fifth primitive does not use either later support orientation. The subset without the unit is the old fixed 1800, and the remaining 3216 unit roles are the pinned first-twelve receipt. The only excluded formal early \(q_0=1/2\) would make \(z_{\rm early}=1\), already completed at 4/5 before real raw11, a forbidden third occurrence. No late tap or other part of the first-twelve proof is transferred.
+
+### Exact replay
+
+The executable pins the tracked first-twelve replay (SHA-256 \(\texttt{666b69a5e555e8aa8e5f854fb756f08847cc65810a9a4d4e4810d042bf1fbe8f}\)), invokes its unchanged provider chain, and uses its exact quadratic multiplication, early primitive and complementary proper-role procedure. The new rows use the good split \(283\), five simple proper roots \(69,106,142,178,215\). The actual scales \(M,L,R_1,\mathcal I M\) in (1)–(4) are unscaled; the shared provider's stored \(M,L\) are divided by 120, before ratio comparisons. The early norm uses the same old \(W=D_5\), not a new head normalization. Swapping \(c,d\) permutes the paid primitive equations and reconstruction rows; swapping \(u,t\) changes the common \(R_1\) scale only. Thus the 30 unordered-pair proper assignments cover the ordered physical roles; the \(r=u,t\) and exceptional \(E\) choices remain individually enumerated.
+
+The moment/pair determinant products and the fixed \(W_2(1)\) guard on 30 assignments are \([234,183,201]\). New direct checks (count, product, complement count) are \((120,279,0),(60,131,0)\) for one proper, and \((120,265,1),(1440,54,29)\) for both off-proper in the usual cut. All divisions in an accepted place are verified units, and the (2,3) resultant retains exactly those degrees. In the reconstructed monic pair the multiplication norm certifies both choices even if the polynomial splits or ramifies after reduction. No tableau coefficient, physical tap, or unknown real clock is reduced. Simultaneous proper complement uses the same actual algebraic conjugation as the predecessor with all derived pair coefficients recomputed. No new computation for the exceptional off-proper root is required.
+
+From the checkout root, with the exact sibling bytes on stdin:
+
+```sh
+python -B - \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-twelve-complete-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+ ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+ ai-generated/research/erk12-zero-total-two-living-omissions.py \
+ ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+ ai-generated/research/erk12-zero-total-pooled-tail-replay.py < ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-thirteen-distinct-raw-replay.py
+```
+
+Canonical source SHA-256 `c801e994a1bfda4847c6b78c4df16c583c367e77001855898821efaa7331e44c`. Exact exit0 stdout 2053 bytes, SHA-256 `74f8129974cb8fd4fbb774a9cb4288dc8ea91313025dc5a87ac5f720e8a162ee`, unchanged 1833-byte prefix `7935a21db8b932f65be88308308371cf1df2b731d09ba5634078486e7cda9dd6`. This is a written proof with exact arithmetic, not a Lean result.

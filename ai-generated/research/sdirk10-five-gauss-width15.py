@@ -1367,26 +1367,60 @@ def ap_both_late_clean_clean():
     print("Exact Gaussian-diagonal products:",receipt)
 
 
+def reflected_fifth_e5_frame_cuts(frame):
+    # The raw dead repeated read uses the same affine slope as the live read.
+    _,_,L4,x4,g4,x3,_,V,h,d,xx=frame
+    E=solve(V,x3)
+    repeat,fresh=[],[]
+    for w in xx:
+        if w in x4:
+            k=x4.index(w)
+            coeffs=(0,1,d(w),q(h(w)-1))
+            ratio=q((dot(L4[k],x3)-w**4*inv(4))*inv(g4[k]))
+            repeat.append(q(dot(coeffs,E)-ratio))
+        else:
+            coeffs=(q(w-1),q(w*w*half-w),q(w**3*inv(3)-w*w),0)
+            fresh.append(q(w**3-w**4*inv(4)+dot(coeffs,E)))
+    return repeat,fresh
+
+
 def gauss_suffix_e5_invariance_cuts():
     # Reverse e=L x^3-x^4/4 on the five-row physical boundary.
-    # For a raw dead repeated label the required row is the same slope.
     repeat,fresh=[],[]
     for ga in nodes:
         if ga==half:
             continue
-        for _,_,L4,x4,g4,x3,_,V,h,d,xx in fourth_frames(
-                (ga,half,q(1-ga)),True):
-            E=solve(V,x3)
-            for w in xx:
-                if w in x4:
-                    k=x4.index(w)
-                    coeffs=(0,1,d(w),q(h(w)-1))
-                    ratio=q((dot(L4[k],x3)-w**4*inv(4))*inv(g4[k]))
-                    repeat.append(q(dot(coeffs,E)-ratio))
-                else:
-                    coeffs=(q(w-1),q(w*w*half-w),q(w**3*inv(3)-w*w),0)
-                    fresh.append(q(w**3-w**4*inv(4)+dot(coeffs,E)))
+        for frame in fourth_frames((ga,half,q(1-ga)),True):
+            r,f=reflected_fifth_e5_frame_cuts(frame)
+            repeat.extend(r)
+            fresh.extend(f)
     return prod_nonzero(repeat,32),prod_nonzero(fresh,8)
+
+
+def double_single_zero_kappa_live_alpha():
+    place(2617,(41,1098,1309,1520,2577))
+    root=707
+    assert q(root*root)==2
+    alphas=[q(a+b*r) for a,b in ((2,1),(3,2)) for r in (root,-root)]
+    assert len(set(alphas))==4
+    repeat,fresh=[],[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        head=(ga,half,q(1-ga))
+        for alpha in alphas:
+            # alpha is the original normalized clock; reflect in physical units.
+            v=q(inv(ga)-alpha)
+            frames=list(fourth_frames(head,True,fourth_mesh=[v]))
+            assert len(frames)==1 and v not in frames[0][-1]
+            r,f=reflected_fifth_e5_frame_cuts(frames[0])
+            assert len(r)==3 and len(f)==2
+            repeat.extend(r)
+            fresh.extend(f)
+    print("Width15 zero-kappa double/single live alpha at row12: p2617")
+    print("48 repeated and 32 new actual reflected fifth e guards:",
+          (prod_nonzero(repeat,48),prod_nonzero(fresh,32)))
+
 
 def zero_kappa_star_binary_one_dirty():
     place(211,(55,82,106,130,157))
@@ -1662,6 +1696,36 @@ def zero_kappa_ap_nonbinary():
           tuple(prod_nonzero(v,c) for v,c in zip((cross,first,second,clean),(50,20,60,25))))
 
 
+def ap0_binary_fourth_coeff(K,U,bh1,mm,mm2,B,v):
+    s,a,d,m,n,invk,evk,nk,lnk,shift=K
+    vv=s(v)
+    return m(d(m(evk(B,vv),evk(mm,vv),bh1),evk(mm2,vv)),invk(evk(U,vv)))
+
+def ap0_binary_fifth_denominator(K,B,bh1,Cv,v,ww):
+    s,a,d,m,n,invk,evk,nk,lnk,shift=K
+    return d(m(evk(B,ww),bh1),m(Cv,d(ww,s(v+2))))
+
+def double_single_zero_kappa_repeat_fifth():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,invk,evk,nk,lnk,shift=K
+    y,z,hy,hz,Q,U,bh,mm,mm2,B,_=zero_kappa_ap_models(K)
+    bh1=invk(bh)
+    assert all(evk(U,w)==s(0) for w in (y,z))
+    result=[]
+    for ga in nodes:
+        units=[]
+        for v in (q(x*inv(ga)) for x in nodes):
+            Cv=ap0_binary_fourth_coeff(K,U,bh1,mm,mm2,B,v)
+            for ww in (y,z):
+                # Outside fifth equals one of the old clocks. Do not evaluate C(w).
+                units.append(n(ap0_binary_fifth_denominator(K,B,bh1,Cv,v,ww)))
+        result.append(prod_nonzero(units,10))
+    assert len(result)==5
+    print("Width15 double/single zero-kappa binary AP repeated fifth: p211")
+    print("50 literal same-outside denominators by diagonal:",result)
+
+
 def zero_kappa_ap_binary():
     place(211,(55,82,106,130,157))
     K=sqrt2_exact_coefficients()
@@ -1674,11 +1738,7 @@ def zero_kappa_ap_binary():
         gs=[q(x*inv(ga)) for x in nodes]
         G=[s(c*ga**i) for i,c in enumerate(P)]
         B_G=lnk(y,m(evk(G,y),invk(hy)),z,m(evk(G,z),invk(hz)))
-        Ct={}
-        for v in gs:
-            t=s(v)
-            Ct[v]=m(d(m(evk(B,t),evk(mm,t),bh1),evk(mm2,t)),
-                    invk(evk(U,t)))
+        Ct={v:ap0_binary_fourth_coeff(K,U,bh1,mm,mm2,B,v) for v in gs}
         for i,v in enumerate(gs):
             vv=s(v)
             h4,j4=m(evk(mm,vv),bh1),d(s(0),evk(U,vv))
@@ -1688,7 +1748,7 @@ def zero_kappa_ap_binary():
             Jv=m(j4,invk(h4))
             for j,w in enumerate(gs):
                 ww=s(w)
-                k=d(m(evk(B,ww),bh1),m(Ct[v],s(w-v-2)))
+                k=ap0_binary_fifth_denominator(K,B,bh1,Ct[v],v,ww)
                 rows.append(n(k))
                 g=m(evk(U,ww),d(Ct[v],Ct[w]),invk(k))
                 h5=m(a(g,evk(mm,ww)),bh1)
@@ -2345,7 +2405,9 @@ def double_single_clean_fourth_beta():
     print("4/4/4 graph/read/contrast units and 20/80 actual Gaussian probes:",receipt)
 
 
-if "--double-single-outsider-clean-fourth-beta" in argv[1:]:
+if "--double-single-outsider-zero-kappa-live-alpha" in argv[1:]:
+    double_single_zero_kappa_live_alpha()
+elif "--double-single-outsider-clean-fourth-beta" in argv[1:]:
     double_single_clean_fourth_beta()
 elif "--double-single-outsider-both-late-clean-fifth" in argv[1:]:
     double_single_outsider_both_late_clean_fifth()
@@ -2369,6 +2431,8 @@ elif "--ap-both-early-lost-degree" in argv[1:]:
     ap_both_early_lost_degree()
 elif "--ap-both-early-drop-guards" in argv[1:]:
     ap_both_early_drop_guards()
+elif "--double-single-outsider-zero-kappa-repeat-fifth" in argv[1:]:
+    double_single_zero_kappa_repeat_fifth()
 elif "--zero-kappa-ap-binary" in argv[1:]:
     zero_kappa_ap_binary()
 elif "--zero-kappa-ap-nonbinary" in argv[1:]:

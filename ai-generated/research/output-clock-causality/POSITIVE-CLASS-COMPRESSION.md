@@ -132,3 +132,47 @@ sites to three. The 20- and 49-stage tableaux both matched all
 A separate finite Fraction sanity checked the affine and weighted
 row identities in 3,268 cases, including seven trailing means.
 These are not numerical storage or precision tests.
+
+## An exact fixture that isolates one nonlinear coefficient
+
+The 20-stage example gives a controlled accuracy comparison. The original
+and compressed tableaux define the **same one-step map for every
+time-dependent affine-linear ODE**
+\(\mathbf y'=M(t)\mathbf y+\mathbf g(t)\) whenever the stage equations are
+solvable. Indeed, the change of stage coordinates \(T\otimes I\) commutes
+with the block diagonal of \(M(t_0+c_i h)\), since \(T\) only mixes equal
+abscissae. It fixes the stacked values of \(\mathbf g(t_0+c_i h)\) and
+the repeated initial value. The two systems are conjugate, and their
+endpoint values agree by \(\mathbf b'^{\mathsf T}T=\mathbf b^{\mathsf T}\).
+
+At order six, exactly one elementary weight changes in this example:
+\[
+  \mathbf b^{\mathsf T}\! A\bigl((A\mathbf c)^{\odot2}\bigr)
+  =\frac{119}{14400}
+  \quad\longrightarrow\quad
+  \frac{811}{93600}.
+\]
+To see why it is isolated, recall that the weight vectors intertwine
+with \(T\) through tree size four. Among size-five vectors the only
+possibly changed product is the product of two size-two child contributions, each
+equal to \(\mathbf f=A\mathbf c\). Every other size-five product has at most
+one factor that varies within a compressed class. At a nonunary
+size-six root, the only products with two varying factors either pair
+\(\mathbf f\) with a size-three branch or pair two \(\mathbf f\)'s
+with an additional leaf factor \(\mathbf c\). Both weighted products
+are preserved by the two row identities above, since they apply to
+any second vector and \(\mathbf c\) is constant on each class. Thus
+only extending the size-five tree with two size-two children can advance its
+unweighted discrepancy through \(A\) into the output.
+
+An exact one-step test starts from zero in
+\(x'=1,\ y'=x,\ z'=y^2,\ w'=z\). The analytical \(w\) is
+\(t^6/120\). An RK step of size \(h\) gives exactly
+\(h^6\mathbf b^{\mathsf T}\!A((A\mathbf c)^{\odot2})\) in the
+last component. Hence the compressed output minus the original is
+\(h^6/2496\), while the first three components agree. The
+[replay](compression-cascade-replay.py) uses the published tableaux
+unchanged and checks both this cascade and a time-dependent affine
+negative control at three rational step sizes. This is an exact
+diagnostic for a single nonlinear error coefficient, not an application
+benchmark or a floating-point accuracy result.

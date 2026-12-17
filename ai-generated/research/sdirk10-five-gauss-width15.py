@@ -5407,6 +5407,43 @@ def five_dirty_pairs_nonquadratic_clean_rank():
     print("p10079: 120 upper-corner units, 600 diagonal units, 120 degree-four ranks 64/70:",
           (prod_nonzero(leaders,120),prod_nonzero(diags,600)))
 
+
+def seven_weighted_dirty_one_clean_head():
+    place(211,(55,82,106,130,157))
+    H,k,D,*_=ap_early_u_frame()
+    radau,graph,dirty=[],[],[]
+    for a in nodes:
+        L=[1]
+        for z in nodes:
+            if z!=a:
+                L=mul(L,[q(-z),1])
+        w=q(sum(c*inv(j+1) for j,c in enumerate(L))*inv(ev(L,a)))
+        v=q(2*a*inv(w))
+        radau.append(q(9*w-2*a))
+        phi=lambda F:u_eval(u_mu(F),[v])
+        for ap in (False,True):
+            X=([1],[1,1],[1,2] if ap else [3,q(-1)])
+            factors=[[scale(x,-1),[1]] for x in X]
+            T=u_mul(u_mul(factors[0],factors[1]),factors[2])
+            f3,f4=phi(T),phi([[]]+T)
+            assert len(f3)==len(f4)==3 and len(gcd_poly(f3,f4))==1
+            graph.extend((f3[-1],f4[-1]))
+            G=(H,mul(k,H),scale(mul(k,D),-1)) if ap else ([1],k,k)
+            row=[]
+            for i in range(3):
+                Q=u_mul(factors[(i+1)%3],factors[(i+2)%3])
+                A=sub(mul(f3,phi([[]]+Q)),mul(f4,phi(Q)))
+                row.append(mul(G[i],A))
+            A,B=sub(row[0],row[1]),sub(row[0],row[2])
+            if ap:
+                assert A and B and A[0]==B[0]==0
+                A,B=A[1:],B[1:]
+            assert len(A)==len(B)==(7 if ap else 5) and len(gcd_poly(A,B))==1
+            dirty.extend((A[-1],B[-1]))
+    print("Width15 seven weighted dirty labels, unique clean Gauss row: literal early/late guards")
+    print("p211: 5 endpoint weights and 10/10 full graph/strict cross pairs:",
+          tuple(prod_nonzero(L,n) for L,n in ((radau,5),(graph,20),(dirty,20))))
+
 if "--three-distinct-outsiders-three-early-ap-regular-repeated-gauss-fourth" in argv[1:]:
     ap_three_early_repeated_gaussian_fourth()
 elif "--three-distinct-outsiders-three-early-ap-clean-complement-gauss-fourth" in argv[1:]:
@@ -5542,5 +5579,7 @@ elif "--five-dirty-pairs-quadratic-clean-bank" in argv[1:]:
     five_dirty_pairs_quadratic_clean_bank()
 elif "--five-dirty-pairs-nonquadratic-clean-rank" in argv[1:]:
     five_dirty_pairs_nonquadratic_clean_rank()
+elif "--seven-weighted-dirty-one-clean-head" in argv[1:]:
+    seven_weighted_dirty_one_clean_head()
 else:
     five_gauss()

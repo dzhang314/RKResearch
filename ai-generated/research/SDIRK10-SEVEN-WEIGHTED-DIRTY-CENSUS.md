@@ -167,3 +167,67 @@ Frozen shared function insertion '/agent_notes/sdirk10-five-dirty-pairs-nonquadr
 This settles only the nonquadratic paired limb. With the separate quadratic limb and the initial signed \(m+2d\) census, the precise combined consequence is that exactly five weighted dirty labels at real strict order ten and width fifteen are impossible, including the nonzero third-pool route via its independent five-physical-abscissa theorem. It is not a conclusion about other \(d\), unweighted labels in other censuses, or unrestricted width fifteen.
 
 Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --five-dirty-pairs-nonquadratic-clean-rank` from the repository root. Both independent replays exited zero, with no stderr and identical stdout SHA-256 `017e09eec05efb34692d19978eb0b1ba5385873728fe38b7110b7543dfc635ea`. The existing default, quadratic and lost-degree modes retain their outputs. Combined with the quadratic exclusion above and the signed counting bound, this rules out both five and six weighted dirty labels at width fifteen.
+
+
+## Seven weighted dirty labels: the sole clean row is not in either end five
+
+**Result.** In the audited seven-weighted-dirty-label width-fifteen census for real strict SDIRK of ordinary rooted order at least ten, suppose the sole exceptional numerical fibre contains a clean stage. That clean stage is unique, and it must be one of the physical rows **6 through 10**. Both a clean-only singleton at its Gauss clock and a clean stage sharing the exceptional dirty-pair clock are allowed. This rules out neither the middle five positions nor the all-dirty exceptional triple, and it is not an unrestricted width or five-pooled-Gauss result.
+
+The proof combines genuine moment reads at the clean row with the actual first-three chronological head. Only a one-variable graph check and two first-three defect crosses are needed. The late bound uses the actual weighted transpose, not reflected ordinary rooted order.
+
+### Paid clean reads in both directions
+
+Use the preceding signed seven-label proof. All fifteen weights are nonzero. In the one-clean branch the clean clock \(a\) is a shifted five-point Gauss node, its own weight is \(w_a>0\), and the strict diagonal is \(\gamma=w_a/2\). The paired-product polynomial in that proof is denoted here by \(P_*(X)\). Its true grade-four column
+\[
+       R=g^2-S(C)g+P_*(C)\mathbf1,\qquad g=Ac-c^2/2,\quad C=\operatorname{diag}c,\quad c=A\mathbf1
+\]
+is zero everywhere except at the clean site \(i\), where \(R_i=P_*(a)\ne0\). Moreover,
+\[
+                 \int_0^1 P_*(x)p(x)\,dx=w_aP_*(a)p(a)
+                 \qquad(\deg p\le5).
+\]
+This is the already paid real cardinal identity, including the branch in which \(a\) also has a dirty pair. The other nonzero pooled clocks are not required to be Gaussian.
+
+For any genuine \(h\in E_5\) with scalar model \(p_h\), the product \(q\,\operatorname{diag}(R)h\) is paid by grade at most \(4+5=9\), so \(h_i=p_h(a)\) by this identity. In particular, the actual right row applies \(A\) to the pure columns through degree four exactly as integration from zero at \(a\), and it applies \(A\) to \(C^jg\) with value zero at \(i\) for \(j=0,1,2\). The diagonal contribution in the last three tests is zero.
+
+For the actual reverse row, all weights are nonzero, so the original weighted transpose in reverse physical order is defined literally. Put \(Y=I-C\), \(q=b^\top\), \(M=CA-AC-A^2\), and \(K=qM\). The saturated original order marks give \(qA=qY\), so its reflected clocks are \(1-c\). Its quadratic defect is \(-K_i/(2q_i)\), proportional by one common nonzero factor to \(g_i\), because \(K,q\operatorname{diag}g\) are nonzero in the one-dimensional \(\operatorname{Ann}E_7\). Thus the reflected row has exactly the same one clean position read in reverse. Pair the genuine pure adjoint row \(qY^jA\) with the pulse \(R\), \(0\le j\le4\). Integration by parts gives the scalar identity
+\[
+ \int_0^1 (1-x)^j(JP_*)(x)\,dx
+       =\int_0^1 P_*(x)(1-x)^{j+1}/(j+1)\,dx .
+\]
+The paid cardinal evaluation on the right proves the corresponding actual reverse pure read at \(1-a\). Similarly \((K Y^j A)R=0\) for \(0\le j\le2\), since \(Y^j A R\in E_7\); here the row \(-K/2\) represents the weighted reflected defect. Thus the reverse clean row obeys exactly the analogous three dirty-moment equations. The reflected clean clock \(1-a\) is Gaussian with the same \(w_a\) and diagonal. No reflected ordinary tree conditions were invoked.
+
+### At most three predecessor labels: a two-node moment argument
+
+Consider either actual orientation before the sole clean physical row. There is no earlier clean site; write \(\lambda_j\) for its actual strict taps on dirty predecessors and \(a\) for the clean Gaussian clock in that orientation. The three paid equations \(\sum_j\lambda_j g_j c_j^k=0\), \(k=0,1,2\), isolate each pooled strict-tap defect sum if the predecessor clocks occupy at most three distinct labels. Therefore a predecessor label occurring only once cannot receive a nonzero tap, since its defect is nonzero. With at most four physical predecessors, there are consequently at most two labels with any nonzero strict taps. If at most one of these is different from \(a\), the polynomial \((a-X)\prod_{\ell\ne a}(X-\ell)^2\) has degree at most three and a strictly positive integral on \([0,a]\), but zero read at every contributing clock and at the diagonal, contradicting the actual pure moment. If two different labels contribute away from \(a\), they consume all four predecessors, two each, so no predecessor at \(a\) contributes. The pure moment rule is exact through degree four on those two nodes and the diagonal \(a\) with weight \(\gamma\).
+
+For such a three-node rule let \(Q_2(t)\) be the monic hull of the other two nodes scaled by \(a\). Testing \((1-t)Q_2\) and \(t(1-t)Q_2\) makes \(Q_2\) orthogonal to \(1,t\) for weight \(1-t\) on \([0,1]\). The two-by-two moment solve gives \(Q_2=t^2-\tfrac45t+\tfrac1{10}\), \(Q_2(1)=3/10\), \(\int_0^1 Q_2^2=1/100\). Testing its square gives \(\gamma=a/9\), contrary to \(\gamma=w_a/2\): the five exact node roles below check \(9w_a-2a\ne0\). This also handles the case where the clean Gaussian clock occurs among dirty predecessors: if it contributes as a repeated effective label, at most one other label can contribute in this branch.
+
+### Four distinct predecessors: actual head versus pure clean taps
+
+The sole residual early placement has four distinct dirty predecessors and the clean row is the literal fifth in the orientation considered. Normalize to diagonal one. The first three clocks are \(1,y=1+u,z\), with \(u\ne0\), \(z=3-u\) for the actual no-mutual-tap STAR, or \(z=1+2u\) for the actual AP. Use the established first-three signed head comparison: \([L,M]\mathbf1=0\), \((X-I)g=\kappa(L-I)g\), \(\kappa=1+2u-u^2\ne0\). Its forward proof uses \(F_3=ME_1\) detected on the distinct first two; its reflected proof uses \(D_1M=\operatorname{Ann}E_6\) detected on the distinct first two active reverse rows. The relevant premise for \(\kappa\ne0\) is true defect support at more than one label (equivalently \(K\) support on the reflected side), not a nonquadratic fit or Gauss endpoint. In the actual AP case \(H=-2+u+4u^2-u^3\ne0\) from the true head tap comparison. The defect numerators of the three actual rows can be taken as
+\[
+ (G_1,G_2,G_3)=(1,\kappa,\kappa)\quad\text{(STAR)},\qquad
+ (H,\kappa H,-\kappa D_3)\quad\text{(AP)},\qquad D_3=4u^3-12u^2+3u+2 .
+\]
+These are a common nonzero scaling of the true reads in each case, with no guarded fourth-defect parametrization.
+
+Put \(v=a/\gamma=2a/w_a\), let \(w\) be the fourth normalized clock, and put
+\[
+ T=(X-1)(X-y)(X-z),\qquad \Phi(p)=Jp(v)-p(v),\qquad F_3=\Phi(T),\quad F_4=\Phi(XT).
+\]
+The strict taps \(\lambda_j\) into the four predecessors satisfy \(\lambda(p)=\Phi(p)\) for \(\deg p\le4\). In particular \(F_4=wF_3\) from their vanishing nodal hull. The full degree-two graph pair \(F_3,F_4\) has no common root at any actual clean node, so \(F_3\ne0\) at any physical frame. The three defect marks say the four coordinates \(\lambda_j g_j\) lie in the Vandermonde cofactor line on the distinct predecessor clocks. Let \(Q_i=T/(X-x_i)\) for \(x_i=1,y,z\). Because \((X-w)Q_i\) vanishes on the other three predecessors, \(g_i\Phi((X-w)Q_i)\) has the same value for all three old \(i\). Multiplying by the paid \(F_3\) yields
+\[
+         G_1 A_1-G_2 A_2=0,\qquad G_1 A_1-G_3 A_3=0,\qquad
+         A_i=F_3\Phi(X Q_i)-F_4\Phi(Q_i).
+\]
+The cofactor implication does not require dividing by a strict tap or by the fourth defect. These are exact necessary comparisons at literal first clean, and no unknown clean or fourth clock has been reduced.
+
+Both graph degrees in \(u\) are at most two. For \(A_1\) the cap is four. For \(i=2,3\), the top \(u\)-coefficient of \(Q_i\) is a scalar multiple of \(X-1\), while the top \(u^2\)-coefficient of \(T\) is another scalar multiple of \(X-1\). Hence the apparent degree-three terms of \(A_i\) cancel before any specialization; their cap is two. The resulting crossed polynomials therefore have cap four in STAR and seven in AP. In AP both are exactly divisible by \(u\) before specialization, since at \(u=0\) the \(Q_i\)'s all agree and the three head numerators agree. Divide only this paid monic factor, leaving cap six.
+
+### Exact receipt and scope
+
+At the prime 211 the shifted quintic has the simple split nodes \(55,82,106,130,157\) with unit leader. Their Gauss weights are the exact integrals of the cardinals, using only unit differences and integral denominators through five. Thus those specialized coefficients live at the corresponding split \(211\)-adic place. The five endpoint inequalities \(9w_a-2a\ne0\) hold there. For every actual clean Gauss node and both chronological head types, the two graph degrees are exactly \(2,2\) in the residue, and the retained crossed degrees are \(4,4\) or \(6,6\), matching the proved characteristic-zero caps. Each pair is coprime there. These padded resultant units prove the exact contradictions in the fixed coefficient field; neither the real \(u\) nor the unknown fourth clock is evaluated at a residue value. This excludes occurrences among the first five in either orientation, giving physical rows 6–10 in the original tableau.
+
+
+Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --seven-weighted-dirty-one-clean-head` from the repository root. The independent replay exits zero with assertions, no stderr, and stdout SHA-256 `02b3395522a2d14af626718cf9f56a161cb1cb78bee9c673a0768d6f96a5b2e3`.

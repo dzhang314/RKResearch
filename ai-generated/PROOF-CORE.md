@@ -64,6 +64,16 @@ uses a nodal polynomial for the invisible contribution and the quadratic
 stage defect for the visible one. Lean checks the coordinate algebra with
 the two rooted inclusions as hypotheses.
 
+The [endpoint quadrature count](lean/RKCert/ReviewedNative/EndpointQuadratureCount.lean)
+formalizes another form of this idea: exact unit moments through degree
+\(p-1\) require at least \(\lfloor p/2\rfloor\) distinct nonunit abscissae
+with nonzero pooled weights. A nonzero individual weight at the unit
+abscissa adds a distinct weighted site even when that abscissa's pooled
+weight cancels. The theorem holds over ordered fields, without sign or
+node-location assumptions. Its [import audit](lean/AuditEndpointQuadratureCount.lean)
+passed on Lean/Mathlib 4.34.1 and 4.36.0. This is the scalar counting
+step of the ERK12 argument, not a formalization of the whole case.
+
 Let \(P_d\) be the polynomials of degree at most \(d\) over a field, let \(a\ne0\), and choose one endpoint of \([0,a]\). Evaluation at that endpoint together with the \(r\) moments against \(1,x,\ldots,x^{r-1}\) has rank \(\min(d+1,r+1)\). Use formal integration and assume the integers through \(d+r\) are units if \(r>0\); for \(r=0\) only evaluation is used.
 
 Scale to \([0,1]\), reflecting if the chosen endpoint is \(a\). Reflection changes the moment rows by an invertible triangular matrix. A polynomial with zero endpoint value then has the form \(yh(y)\), with \(\deg h\le d-1\). The first \(n=\min(d,r)\) moment rows on the first \(n\) coefficients of \(h\) form the Cauchy matrix \((1/(i+j+2))_{0\le i,j<n}\). Its determinant is a unit under the stated hypotheses. This proves the rank; the kernel is exactly the polynomials with zero endpoint value and all \(r\) moments zero. Over commutative rings with the same units this still gives a split injection on the selected directions, without asserting field dimensions.

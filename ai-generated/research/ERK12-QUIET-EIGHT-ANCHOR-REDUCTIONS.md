@@ -890,3 +890,49 @@ Run the [exact checker](erk12-quiet-eight-anchor-mixed-distinct-quiet-ten-guarde
 \[
  \texttt{quiet eight quiet raw10 ratio [(17, 10, 12), (13, 4, 4)] finite (73, 56, 16, 20, 15) degrees (9, 2) 27}.
 \]
+
+## Quiet eight anchors, repeated 13/14: true cut and inherited two-density exclusion
+
+**Exact scope.** Real strict aligned width-19 ordinary ERK12 in the tracked quiet proper nonlocal/two-escape full-fourth length-three bank, wholly raw fifth, true terminal spill, quiet living15/active raw16, eight anchors and three active preterminal anchors. The actual checkpoint **repeats**: quiet living13/active raw14 at \(x=q_*\), with its original **nonzero \(A_{14,13}\)**. No distinct-checkpoint cut or proof is used. This narrows physical11/12 and excludes the two active raws by an existing real determinant. It is not an exclusion of repeated 13/14, a formal proof, or a new replay.
+
+Use reflected \(Y=1-C\), \(a=Y_{15}=Y_{16}\), and the actual \(u,t\) at 17,18. Each of \(a,x,u,t\) is distinct and nonendpoint. The calibrated \(D=AY-YA-A^2\), \(V,S=VA,K=SA\) have \(VD=0\), \(V\) through14, \(S\) through13, \(K\) through12, and the true rows
+\[
+ S=\beta L+h(Y-a)R_1,\qquad
+ K=\beta M+hR_3+s_*\sigma,\qquad
+ L=Y(Y-a)^2/4,\quad M=Y^2(6Y^2-15aY+10a^2)/120,
+\]
+where \(s_*\ne0\) and the genuine affine \(R_1\) has root \(x\). The eight active nonorigin raws have distinct clocks, each with a nonzero \(w=P(Y)\) read; the three active preterminal anchors are the roots of the cubic \(P\). The \(h\)-quiet raws have one visible quotient clock \(e\) modulo actual \(U\), disjoint from all quiet anchors; individual quiet raw axes with zero \(\sigma\)-read belong to \(U\).
+
+### Quiet living tests and the actual nature of row 12
+
+Use the real \(De_{15}=0\) from the inlet. Since the actual 13 and 15 reads are quiet, the combination \(\sigma_{15}e_{13}-\sigma_{13}e_{15}\) is in \(E_6\) by \(W=\operatorname{Ann}E_6\). Its true \(D\)-defect in \(F_8\) clears through14 because the actual adjacent \(13\to14\) difference is zero, **not** because the original tap vanishes. Four ordinary moments kill the remaining living reads at \(a,u,t,T\), and \(h\) kills raw16, giving \(De_{13}=0\). The same tail support also gives an actual \(F_7\) detector through12: five ordinary moments kill the living reads \(x,a,u,t,T\), and \(h,hY\) kill the two literal raw reads at \(x,a\).
+
+For any other quiet living site \(j\), take the real two-mark hull obtained from the five-label hull of the four quiet preterminal anchors and \(e\) by removing \(Y_j,x,a\). Its degree is two. Multiply \(P-w\) by this mask, correcting nonmarked quiet raws in actual \(U\); the marked quiet quotient is killed by the mask itself. This is a true \(E_5\) column supported only at \(j,13,15\) and possibly inert terminal, with nonzero \(j\)-read since \(P(Y_j)\ne0\). Therefore \(De_j\in F_7\) by the two actual zero commutators and inert terminal. This is the lower-anchor marked localizer, not a presumption that all quiet raws are literal core axes.
+
+If actual12 lives quietly, \(De_{12}\) is zero by the detector. Its literal first read at 13 gives \(A_{13,12}=0\) since the ordinary clocks differ; then the literal next read at 14 gives \(A_{14,12}=0\), with the two-step term \(A_{14,13}A_{13,12}\) already zero. This would give \(S_{12}=0\), contrary to the actual quiet ordinary \(\beta_{12}L(Y_{12})\ne0\). Thus any living12 is active.
+
+If actual12 is raw it **must** be active. Put \(V_x=V(Y-x)\); it stops through12 because both late coordinates 13/14 really have clock \(x\). The real \(VD=0\) gives
+\[
+                     Z=V_x A=S(Y-x)-K .
+\]
+Thus \(K_{12}=(Y_{12}-x)S_{12}\) by strict \(Z_{12}=0\). If raw12 were quiet, both \(S_{12}=0\) and \(s_*\sigma_{12}=K_{12}=0\), making its literal axis a true \(U\)-axis. Its advance is genuine \(F_5\); the six earlier distinct nonzero active raw heads kill the quadratic \(w\)-part. No later quiet raw is available in \(U\), so that advance is zero, contradicting the width-eighteen floor by deletion of an unused zero-weight stage.
+
+### The actual 11/12 comparison when 12 is raw
+
+Write \(r=Y_{12}\), \(c=Y_{11}\). The actual active raw \(r\) is distinct from \(x,a,u,t\). The true \(H=VYD\in hP_4+\sigma P_1\) loses the affine accessory on the two real \(De_{13}=De_{15}=0\), with quiet \(h\)-reads and nonzero \(\sigma\)-reads. It has four strict active zeros at \(x,a,u,t\) and a fifth at \(r\): on actual column12 only 13/14 can contribute to \(H\), both at clock \(x\), so \(H_{12}=x(VD)_{12}=0\). Thus \(H=0\) and \(V_xD=0\). The actual \((V_x)_{12}=(r-x)(r-a)\theta h_{12}\ne0\), using the nonzero inlet \(\theta\) and the paid active raw12, so its column11 comparison gives \(A_{12,11}=0\) if \(c\ne r\).
+
+* If 11 lives quietly, \(De_{11}\in F_7\); five ordinary moments kill the same five late living reads, and \(hP_2\) kills actual raws12/14/16 at \(r,x,a\). Thus \(De_{11}=0\). If \(A_{12,11}=0\), its literal next two reads would kill \(A_{13,11},A_{14,11}\) in that order since \(c\ne x\), giving \(S_{11}=0\) at a quiet ordinary read. Therefore \(c=r\) and \(A_{12,11}\ne0\).
+* A quiet raw11 must have a visible quotient read \(\sigma_{11}\ne0\); otherwise its literal \(U\)-axis is unused by the same strict deletion test (five earlier active heads, no later quiet raw). It cannot have \(c\ne r\): the adjacently cut \(Z_{11}=0\) would imply \(K_{11}=(c-x)S_{11}=0\), contradicting \(K_{11}=s_*\sigma_{11}\). At equality the real \(K_{11}=-Z_{11}=-(V_x)_{12}A_{12,11}\ne0\), so this is the actual visible quotient at \(c=r=e\) with a nonzero tap.
+
+### The old determinant, with every actual support inherited
+
+If both physical11/12 are active raws, their clocks differ and the paid adjacent cut makes \(A_{12,11}=0\). Then \(Z\) stops through10. With \(Q=(Y-x)L-M\), put \(R^{(1)}=ZA\), \(R^{(2)}=[S(Y-x)]A\); both stop through10, the latter by the actual mask at 13 and \(A_{12,11}=0\). The genuine cost-six scalar densities are \(\phi_1=\mathcal I Q,\ \phi_2=\mathcal I[(Y-x)L]\); their corrections lie in \(hP_4+\sigma P_1\). Here \(\mathcal I q(y)=y^{-1}\int_0^y t q(t)\,dt\), and \(Z=\beta Q+hP_3-s_*\sigma\). The actual quiet13/15 zeros fix the accessor-cancelling affine \(\Lambda_i\) as the interpolant of \(\phi_i/Q\) at \(x,a\), with \(Q(x)=-M(x)\), \(Q(a)=-M(a)\) nonzero. Hence
+\[
+                   R^{(i)}-\Lambda_i Z=\beta B_i+hN_i,
+                   \qquad B_i=\phi_i-\Lambda_i Q,\quad \deg N_i\le4 .
+\]
+The four active raw labels at physical14,16,11,12 are distinct and give four literal roots of both \(N_i\), so \(N_1,N_2\) are dependent. The genuine \(u,t\) zeros give \(B_1(u)B_2(t)-B_2(u)B_1(t)=0\).
+
+This is exactly the small real two-density determinant in the tracked maximal-nine “Both 11 and 12 raw” consumer: its inputs are these supports, the real quiet-axis zeros at \(x,a\), the four active raw roots, and the true calibration at \(u,t\), all now paid. It uses no maximal-nine literal core or earlier census. Normalize \(a=1\) only in its homogeneous scalar formulas. With \(p=ut\), the paid \(u+t=(3+6p)/4\), \(x=4p/(1+2p)\) give its remaining factor \(-4p(2p-1)(6p^2-5p+2)/(1+2p)^3\). Here \(p\ne0\), \(p=1/2\) would put one of \(u,t\) at the already used \(a=1\), and the quadratic has negative discriminant. All the explicit remaining factors in that determinant are units at the actual roles. This is a contradiction with no new arithmetic.
+
+**Remaining scope.** Actual12, if living, is active and not treated further. If raw, it is active; actual11 may be active living, or quiet living/raw with genuinely equal clock and nonzero adjacent tap. The two active raws are excluded. There is no quiet-raw12 gap and no implication that the true repeated \(A_{14,13}\) vanishes.

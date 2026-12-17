@@ -158,3 +158,14 @@ A separate [seven-live-stage argument](ERK12-SEVEN-LIVE-RELATIVE-FOURTH.md) gets
 fourth relative read for eight or nine effective head clocks. This uses
 a rank relation and the actual grade-six product corrections. It does
 not identify an absolute row number or rule out either head count.
+
+### The full eight-site census
+
+The [genuinely living fourth read](ERK12-EIGHT-ANCHORED-REAL-FOURTH.md) is also impossible: it is physical
+stage 8, and the two possible early raw continuations both fail. At this
+census there are only seven or eight effective head clocks. With eight,
+the previously checked census exclusion applies; with seven, the relative
+onset yields either the repeated fourth read excluded here or the living
+fourth read just excluded. Thus no tableau survives at eight anchored
+sites in the stated aligned proper mixed-inlet, no-local, length-two
+chart. This is not an exclusion of all 19-stage ERK12 tableaux.

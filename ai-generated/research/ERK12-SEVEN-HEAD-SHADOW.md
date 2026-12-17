@@ -151,3 +151,10 @@ the zero-first-weight dispatch, this excludes the repeated fourth read
 for either first weight under the stated chart assumptions at eight
 anchored sites. A genuinely living fourth read, or a lower census
 with living literal origin, is not covered by this argument.
+
+### Seven physical living stages
+
+A separate [seven-live-stage argument](ERK12-SEVEN-LIVE-RELATIVE-FOURTH.md) gets the genuine
+fourth relative read for eight or nine effective head clocks. This uses
+a rank relation and the actual grade-six product corrections. It does
+not identify an absolute row number or rule out either head count.

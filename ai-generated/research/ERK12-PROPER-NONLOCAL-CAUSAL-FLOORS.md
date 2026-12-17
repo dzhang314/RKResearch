@@ -7285,3 +7285,69 @@ python -B ai-generated/research/erk12-one-core-two-nonzero-pools-d3-one-proper-o
 ```
 
 Source SHA-256 `4d6c683b277d958696210197236fc2cd94f65983d46b00692d4fc7e7ba817864`; exact exit0 stdout 2108 bytes SHA-256 `7e0051f62b58753e1d5b41a468efc03ba8588da419f9c5639fde992f2d7910cf` with the unchanged V2 2053-byte prefix `74f8129974cb8fd4fbb774a9cb4288dc8ea91313025dc5a87ac5f720e8a162ee`. The only new line is `one proper overlap a, d3 split sixth 283 [(60, 26, 0)]`.
+
+## First proper thirteen with three doubles and sole origin overlap
+
+**Exact scope and result.** Real strict aligned width-19 ordinary ERK12, proper nonlocal/no-local-\(L_6\) one-core full raw sixth spread, wholly raw \(F_5\), original active raw15/living16, \(U=F_2=\mathbb R d_0,\ v=Ad_0,\ \sigma=h\odot v\). Both numerical measures are nonzero, the first proper living site is actual13, and of exactly three exterior raw doubles the **only** on-grid double is at forward numerical zero. Both exterior zero raws must be actual 8 and 9, with literal \(A_{8,2}\ne0,\ A_{9,8}\ne0\). The polynomial foreign-profile cases (\(k=3\), or \(k=2\) with constant \(h\)-numerator) are excluded. The \(k=2\) linear-numerator case with a split off-grid double remains open. Nothing here concerns a proper or no-overlap double case.
+
+### The true origin gauge and its grade-five test
+
+Use forward \(X=C\) here; literal1 is the anchored origin, distinct from the two later exterior zero raws. With eight raw labels and nonzero numerical \(\sigma\), the actual numerator \(G\) is a nonzero constant and the \(hw\)-numerator \(B_0\) has degree at most two. The already proved three-double contrast \(B=G w-B_0(X)v+\xi d_0\) is a genuine \(F_5\) after literal2 cancellation. It meets all three pairs by the true \(\sigma B=\sigma XB=0\) moments, the zero \(hB\)-pool on each pair, and the literal unequal-\(v\) rank. That proof does not use the living read on the overlap. At the origin pair, the actual marker identity and the two zero marker reads give \(L_\tau(0)B=0\) on the pair. Thus the affine marker head \(L_\tau\) vanishes at 0 and is nonzero by either off-grid pair. The unequal-\(v\) contrast also gives \(R_\tau(0)=0\). Consequently
+\[
+ \tau=X\, w^\sharp+\eta d_0,\quad w^\sharp\in F_5,
+ \qquad w^\sharp_i=W(X_i)\quad\text{at every nonzero exterior raw},\quad
+ W=D_5/132 .
+\]
+The \(w^\sharp\)-coefficient in this fifth bank is genuine and invertible as a change of basis: its old \(w\)-coefficient is the nonzero slope of \(L_\tau\). This is the same marker proof as at a proper overlap, but **no** \(KA\)-detection of an origin localizer is claimed. At the later zero raws \(w^\sharp\) is not replaced by \(W(0)\). At literal1 \(w^\sharp=v=d_0=0\).
+
+Put \(q=C_{33}\ne0,\ b=2q,\ x=C_{66}\notin\{0,q,b\},\ \gamma=C_{22}\ne0\). The critical raw4/5 pair at \(b\) is off-grid (the only on-grid pair here is the origin pair), so its two literal \(w^\sharp\)-reads are the same nonzero \(W(b)\). Use the old two actual fourths \(\phi,\psi\) with scalar polynomials \(F=X^2(X-b)^2,\ P=X(X-q)(X-b)(X-x)\). Here \(\phi=F(C)\mathbf1-(4q/\gamma)(C-b)v+\xi d_0\), and \(\psi\) has just its literal2 correction. They clear through6. Their actual fifth advances clear through7; at 4/5 the unequal \(v\)-reads pay their head coefficients. The anchored primitive identity is
+\[
+                         J(F+4P)=F(X)(X-x).
+\]
+Thus in \(A(\phi+4\psi)\) the \(w^\sharp\)-coefficient is zero (use the common nonzero read at \(b\)); its quadratic \(v\)-coefficient vanishes at \(b\) and at actual6 by \(v_6\ne0\), and its actual \(q\)-fit gives \(-(4q/\gamma)(X-b)(X-x)\). Away from literal2, this true fifth is therefore exactly \((C-x)\phi\) and vanishes through7. If actual7 were zero, \(\phi_7=0\) would give \(v_7=0\). The separate fifth \(A\phi\) has its nonzero \(w^\sharp\)-coefficient from the \(J F(b)\ne0\) read and would give \(w^\sharp_7=0\). Actual7 would match literal1 on \(E_5+\mathbb RT\) at the same numerical clock, a forbidden local row. So 7 is not an exterior zero.
+
+The old actual 3–6 front is nonzero, the common first13 raw-ten gate makes 10–12 distinct off-grid, and raw15 is at the proper inlet. Thus the two exterior zero raws are precisely 8,9, besides literal1. None of these deductions uses a nonzero \(\beta\)-read at either literal1 or a zero raw.
+
+### There is a split off-grid pair and a nonzero origin retap
+
+Return to reflected \(Y=1-C\) for the paid first13 rows. Let \(P_o\) be the hull of the overlap labels and \(k=\deg P_o\). It contains reflected 1 (forward origin) and the inlet \(a\) (real raw15), so \(2\le k\le3\) by \(\deg L_h\le3-k\) and \(L_h\ne0\). Set \(P_m=F_\circ/P_o\) in reflection. On each foreign singleton the **individual** read is \(v_i=G P_m(Y_i)/L_h(Y_i)\).
+
+The actual 10–12 cannot all be foreign singletons. If \(L_h\) is constant, the profile is a constant times the fixed monic \(P_m\), cubic for \(k=3\), quartic for \(k=2\); the earlier squarefree \(K\)-test at the two real raw11/12 reads already excludes it. If \(L_h\) is linear, \(k=2\), \(P_m\) is the hull of \(c,d,u,t\), and the scaled profile is \(\nu P_m/(Y-r)\). The zero \(L_h\)-root \(r\) is not any actual foreign singleton because its actual \(h_i\ne0\). Reuse exactly the tracked rational raw10 selector with the one mask omitting reflected 1. Its proof only uses this rational profile at the three actual singleton reads and the paid usual \(K,KA,H,SD\) comparisons; it does not use the earlier two-overlap census. The exceptional cut is already excluded by the common raw-ten proof.
+
+The double at origin is complete at 8/9, and the critical off-grid double is complete at 4/5. Thus the third double has exactly one mate among 10–12, with its distinct earlier mate among 3,6,7; in particular \(C_{77}\ne x\). The true identity \((A(\phi+4\psi))_7=(C_{77}-x)\phi_7=0\) now proves that \(\phi\) clears through7. At actual8, \(A\phi=0\) by strictness. Its actual read at 9 is \(A_{9,8}\phi_8\), where \(\phi_8=(4qb/\gamma)v_8\). If this product vanished, both later zero raws would satisfy the same homogeneous \(v,w^\sharp\) relation from the true \(A\phi\) fifth at clock zero, with nonzero \(w^\sharp\)-coefficient. Literal1 also satisfies that homogeneous relation. The only reads of \(E_5+\mathbb RT\) on these three coordinates are the common scalar, \(v\) and \(w^\sharp\); the relation would make rank at most two, a forbidden local annihilator. Thus \(A_{9,8}\phi_8\ne0\), and \(v_8=d_{0,2}A_{8,2}\) gives the asserted **two literal nonzero taps**. This uses no weight or pooling hypothesis at literal origin.
+
+### Constant profiles: one nested norm
+
+Suppose \(L_h\) is constant. The one late double cannot use raw10, or both raw11/12 would be foreign singletons and the earlier cubic/quartic \(K\)-test would exclude them. So \(s=Y_{10}\) and the other later raw clock \(z\) among 11/12 are true foreign singletons. Write the scaled read as \(v_*=s_*v=\nu P_m\) on those singletons. With the already paid notation \(N=-R_3,\ KA=\beta\mathcal I M+hL_4+h v_*Q\), their actual \(K,KA\) zeros give the new necessary equality
+\[
+                       P_m(z)L_4(s)+N(z)P_m(s)Q(s)=0 .
+\]
+No division by \(Q\), \(P_m\) or \(\nu\) is used. The true \(z,s\) are roots of the old monic pair \(W_2\) and the common raw10 quadratic \(\Gamma\), respectively. First reduce in \(s\) modulo monic \(\Gamma\), then take its quadratic multiplication norm in the \(W_2\)-quotient, and the \(W_2\)-norm. This checks both physical choices of the single \(K\)-raw without assuming which clock is doubled. For \(k=3\), take each possible extra proper overlap among \(c,d,u,t\), so 120 cubic profiles at 283 give product 241 with four complements. For \(k=2\) constant, take the single quartic avoiding \(1,a\), with 30 roles, product 258 and one complement. The one rational all-singleton mask above has 30 roles, product 193 and two complements. The admitted proper complement and quotient units are the earlier exact ones, and the quadratic leader is verified before constructing its quotient. These are fixed finite-place certificates, not a search in actual raw clocks.
+
+**Survivor.** Within the sole-origin-double chart, only \(k=2,\ \deg L_h=1\) with the second off-grid double split between \(\{3,6,7\}\) and \(\{10,11,12\}\) remains, subject to both zero raws at 8/9 and the two nonzero taps. There is no claim that the surviving earlier or later mate is determined.
+
+### Exact replay
+
+The literal sibling executes the already tracked common raw-ten checker once. It separately reads the pinned rational checker only to reuse the exact selector functions for mask 0. The earlier common stdout is unchanged. From the checkout root:
+
+```sh
+python -B ai-generated/research/erk12-one-core-two-nonzero-pools-d3-sole-origin-retap-and-profiles-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-two-overlap-first-thirteen-rational-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-first-thirteen-common-raw-ten-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-three-overlap-first-thirteen-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-thirteen-distinct-raw-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-twelve-complete-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+ ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+ ai-generated/research/erk12-zero-total-two-living-omissions.py \
+ ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+ ai-generated/research/erk12-zero-total-pooled-tail-replay.py
+```
+
+Source SHA-256 `cf5ff0f08d6fa9afd517f3d03e68e459664a07ca7bdce37b4774c160fea0536f`. Canonical exit0 stdout 2294 bytes SHA-256 `baba2c01acf7f500c56d843fb9fe6753dcac5a610310b031d54c2ca8981a84d0`; common 2209-byte prefix `4a8a33c81d817649809a58dd9e18372335df60df4299a2a0486f432e541c7400` unchanged. Sole new line: `first13 d3 sole-origin late profiles 283 [(30, 193, 2), (120, 241, 4), (30, 258, 1)]`.

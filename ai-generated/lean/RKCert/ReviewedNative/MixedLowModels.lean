@@ -56,13 +56,13 @@ structure LowFlags (A : Matrix (Fin s) (Fin s) K) (b : Fin s → K) (p half : �
   paid : 2*half+1 ≤ p
   same : ∀ j ≤ half, treeSpace A j = acWordSpace (normalizedReflection A b) j
 
-private theorem reflect_degree (P : K[X]) : (P.comp (1-X)).natDegree ≤ P.natDegree := by
+theorem reflect_degree (P : K[X]) : (P.comp (1-X)).natDegree ≤ P.natDegree := by
   have d : (1-X : K[X]).natDegree ≤ 1 :=
     natDegree_sub_le_of_le (show (1 : K[X]).natDegree ≤ 1 by simp)
       (show (X : K[X]).natDegree ≤ 1 by simp)
   exact natDegree_comp_le.trans (by simpa only [Nat.mul_one] using Nat.mul_le_mul_left P.natDegree d)
 
-private theorem reflect_twice (P : K[X]) : (P.comp (1-X)).comp (1-X) = P := by
+theorem reflect_twice (P : K[X]) : (P.comp (1-X)).comp (1-X) = P := by
   rw [comp_assoc, show (1-X : K[X]).comp (1-X) = X by simp, comp_X]
 
 /-- A shared actual column has a unique paid scalar model in the original

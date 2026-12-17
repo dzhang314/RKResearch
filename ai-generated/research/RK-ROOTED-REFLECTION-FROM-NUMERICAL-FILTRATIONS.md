@@ -44,9 +44,11 @@ integration-by-parts identity after expressing the reflected primitive
 in the forward variable. The [common low-model induction](../lean/RKCert/ReviewedNative/MixedLowModels.lean)
 now also checks on both versions: matching numerical spans through
 half grade gives both actual model representations at those grades,
-without an assumption of reflected order. The remaining steps are
-to assemble the concrete mixed pairing rules and connect them to
-ordinary reflected rooted-tree order.
+without an assumption of reflected order. The [concrete mixed pairing
+rules and mixed output theorem](../lean/RKCert/ReviewedNative/MixedPaidPairing.lean)
+now also compile on both versions. They apply to mixed stage-expression
+syntax under the half-grade hypothesis. Embedding ordinary reflected
+rooted trees into that syntax remains a separate step.
 
 
 ## A cyclic fifth in both directions pays ordinary adjoint reflection at width twenty

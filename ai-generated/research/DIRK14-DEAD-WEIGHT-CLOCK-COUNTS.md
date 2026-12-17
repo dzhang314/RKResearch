@@ -19274,6 +19274,8 @@ the indicated six-forward/six-reflected case when the actual weighted
 reflected cubic entry is zero, even if earlier entries at that clock
 are individually nonzero.
 
+[Six cubic labels in each direction are impossible](DIRK14-SEVEN-SHARED-BOTH-SIX.md) in the fully shared live-origin case, without a weighted-detection or diagonal hypothesis. The [separate nonzero-diagonal test](DIRK14-NO-LATE-SIX-WEIGHTED-NONZERO-DIAGONAL.md) covers additional forward-support cases with six nonzero weighted reflected reads.
+
 **Local tests and exact dimensions.** By §15.1, every true reflected
 seventh has zero total pool at each of the seven labels and vanishes
 at reflected literal zero. By §13 the whole true forward sixth is

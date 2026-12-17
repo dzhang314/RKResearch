@@ -1075,3 +1075,58 @@ Use the same square-free degree-75 \(\Xi\) bases, actual bad marked quadratic pa
 At \(1013\) the replay checks the through-six cross on the full fourth-role algebra, all the \(\kappa_5\) units (old selected clocks, actual endpoint/raw roles, and the complementary cubic), the seeded \(t\)-repeat residual and both fifth residuals. Pair and fourth-value quadratic inverses use their explicit two-root norms; the fifth-root cubic uses the determinant of multiplication on \(1,s,s^2\). These are finite-free multiplication units and lift to the exact characteristic-zero algebras. All actual chronology, the scalar degrees and the kept quadratic are proved before reduction. It is unnecessary for any modular field factor to contain a reduction of the actual unknown tableau.
 
 The runner's no-argument stdout remains exactly the old 420 bytes. Run `python -B ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py --eight-rank-three` from the repository root. It adds one line for those three pairs of algebra dimensions. The result is only the rank-three debit: the genuine two-fourth and fifth-only cases at a rank-four opposite fifth remain conditional on their separate exact guards.
+
+
+## One actual exceptional read: a linear fourth-knot guard
+
+**Scope.** In the unpinned one-exterior width-twenty real DIRK14 chart, in either actual word orientation, suppose \(F_5,F_6\) have ranks four and five and the maximal clock-invariant actual fifth \(K\) has rank two. Use the true passive profiles \(z\mathcal P_1,z\mathcal P_2\) after causal concentration of \(K\). Let \(T\) be the first three distinct nonzero seeded passive moving knots, and \(y\) the fourth. If \(U=X\prod_{x\in T}(X-x)\) can be matched with genuine fourth axes on the **whole strict prefix before \(y\)**, then there is no exceptional passive read on the cut through \(y\). Here exceptional means actual \(z_i\ne0\) at zero seed or numerical zero. The hypothesis holds when \(K\subset F_4\); with a fifth-only axis it holds if the true \(U\)-mark there vanishes throughout that strict prefix. No opposite support count is needed. A shorter fourth match also suffices, as shown below. This does not exclude the no-exception branch.
+
+### Earn two affine primitive ratios on the actual cut
+
+Write \(X,N,g\) for the carried clock, primitive and seed, and \(J\) for the anchored primitive. At a prefix where \(q(X)g\) matches a true column \(H\), the compensated column \(NH-\{Nq(X)g-gJq(X)\}\) has the actual reads \(gJq\) throughout that prefix, by causality. For degree at most four and a true fourth \(H\), this is a genuine fifth. For degree at most five and a true fifth \(H\), it is a genuine sixth. Only word profiles are used.
+
+Put \(A=JU,\ B=J(XU)\). Suppose a real exceptional row has clock \(\tau\); it is strictly before \(y\) because the selected fourth has nonzero seed and nonzero clock. Pay \(U\) with the hypothesized fourth axes on the strict prefix. Its actual fifth on passives is \(Z=L(X)z=gA\), with \(L\) affine. Since \(gA=0\) at the exception and \(z_\tau\ne0\), \(L\) has root \(\tau\). It is not zero: \(A\) cannot vanish on \(T\), since its primitive and derivative would then have the four double roots \(0,T\) in degree five.
+
+Next pay \((X-y)U\) through the actual fourth by both true fifth axes. Its compensated sixth has passive reads \(g(B-yA)\), so its quadratic multiplier of \(z\) has root \(\tau\) as well. Dividing the **polynomial multipliers**, not a stage read, yields an affine \(\gamma\) with \(g(B-yA)=(\gamma(X)-y)Z\) on this cut. Consequently \(B=\gamma A\) on \(T\). The vectors \(A|_T,B|_T\) are independent: their nonzero combination would be an anchored primitive of \((r+sX)U\), with four double roots in degree at most six. Thus at least two of the actual \(A|_T\) are nonzero, determining every affine ratio below.
+
+### A shorter fourth match suffices
+
+It is enough that the fourth match covers a causal cut containing the three selected reads at \(T\) and one actual exceptional read at \(\tau\). That cut already gives \(Z=Lz\) with \(L(\tau)=0\), and the comparison above still gives at least two nonzero \(JU\) values on \(T\). Pay \(U\) independently on the full strict prefix using the two actual fifth axes. This yields a genuine sixth with multiplier \(q_T\) of degree at most two and with \(q_T(\tau)=0\). The affine polynomial \(q_T/L\) equals one at the two distinct nonzero reads, so it is identically one. The strict-prefix equality \(Z=gJU\) follows, including a possible later nonzero fifth-only mark. This does not cover a fifth-only mark so early that the shorter fourth match is unavailable.
+
+### A square determines the actual fourth value
+
+Write \(s_i\) for the elementary symmetric functions on \(T\), let \(a=-s_1/20,\ b=1/5\), and set \(P_3=A-(a+bX)U\). This is an anchored cubic. Put \(w=Z_y/g_y\), \(\Delta=w-A(y)\), and take
+\[
+   \lambda=a+b y+\Delta/U(y),\qquad P_4=P_3+\lambda U .
+\]
+This matches the actual \(Z\)-reads on **all** passive inputs through \(y\), by the strict-prefix equality \(Z=gA\) and by the definition at the current row. Add the two true fifth marks on the axis coordinates before advancing. The resulting true sixth has scalar profile \(gJP_4\), and its quadratic multiplier of \(z\) again vanishes at the actual exception. The resulting affine quotient by \(Z\) is \(X-a-(1+b)\gamma+\lambda\), as follows on the two old nonzero reads from \(JP_3=(X-a)A-(1+b)B\).
+
+The first actual sixth at \(y\) gives \(B(y)-\gamma(y)A(y)=(\gamma(y)-y)\Delta\). Substitution into the second one gives
+\[
+ \begin{split}
+ 0&=JP_4(y)-[y-a-(1+b)\gamma(y)+\lambda]\,w\\
+  &=-[\lambda-a-b y]\Delta=-\Delta^2/U(y).
+ \end{split}
+\]
+Hence \(w=A(y)\) and \(B(y)-\gamma(y)A(y)=0\), with no inversion of the actual diagonal, of \(A(y)\), or of \(\gamma(y)-y\).
+
+### A linear clock equation and its exact unit
+
+In the monomial basis of degree at most two modulo \(\prod_{x\in T}(X-x)\), the determinant with columns \(A,XA,B\) is \(s_3^3\Phi/21600\), where
+\[
+ \Phi=s_1s_2^2-9s_1^2s_3+18s_2s_3 .
+\]
+Thus the actual triple has \(\Phi=0\). Set \(D=16s_2-5s_1^2\). The sum of the squares of the three real knots is \(s_1^2-2s_2>0\), so \(\Phi=0\) gives \(s_3=s_1s_2^2/[9(s_1^2-2s_2)]\). After this substitution the cubic discriminant is
+\[
+  \frac{-s_2^2D(s_1^2-3s_2)^2}{9(s_1^2-2s_2)^2}.
+\]
+It is nonzero, so \(D\ne0\). Direct polynomial expansion at \(\Phi=0\) gives
+\[
+ \gamma(X)=\frac{s_1s_2}{9D}+\frac{10(3s_2-s_1^2)}{3D}X,\qquad
+ B-\gamma A=U\,\frac{X[(12s_2-3s_1^2)X-s_1s_2]}{18D}.
+\]
+The affine formula is the actual one by its two nonzero reads. Since \(y U(y)\ne0\), the necessary fourth equation is \((12s_2-3s_1^2)y=s_1s_2\).
+
+Use the existing exact degree-45 \(\Phi\) base in each orientation (the preceding three-axis fourth-passive proof). Its simple base and rank-34 exterior kernel elect the unique bad unordered moving triple; its exact symmetric coordinates come from the same trace-adjugate identities, and its monic cubic divides the corresponding monic moving polynomial. Therefore the complementary monic quartic \(Q=\sum_{i=0}^4Q_i X^i\) includes every actual fourth label \(y\). With \(u=s_1s_2\), \(d=12s_2-3s_1^2\), the resultant of \(Q\) and \(dX-u\) is the homogeneous polynomial \(\sum_i Q_i u^i d^{4-i}\). Its residue multiplication norm from the same base to \(\mathbb F_{1013}\) is \(199\) forward and \(557\) reflected. The shared runner uses the same \(\Phi\) factorization, elected triple and monic quartic, and adds only this Horner calculation and a multiplication determinant. The unit lifts in the exact finite-free base, so no actual \(y\) can solve the linear equation. We neither reduce the unknown real tableau modulo a prime nor invert \(D,d\) in the residue algebra.
+
+Replay from the repository root: `python -B ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py --one-exception`. The dimension is \(45\cdot4=180\) in each orientation. The default and `--eight-rank-three` outputs are unchanged, and the actual two-exception contradiction stays arithmetic-free.

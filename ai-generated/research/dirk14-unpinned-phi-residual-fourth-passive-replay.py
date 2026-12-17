@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Four small unpinned DIRK14 clock norms; all arrays are exact int64."""
 from itertools import combinations
-from math import comb
+from math import comb,prod
 import numpy as np
 L=[-1,56,-756,4200,-11550,16632,-12012,3432]
 XD=[0,1,-27,225,-825,1485,-1287,429]
@@ -277,7 +277,7 @@ def eigen_data(f,p,flip):
   assert all(not K.nz(K.minus(eval_row(r),K.times(sl,v))) for r,v in zip(S,vec))
  return K,sig,ss
 
-def paid(f,p,flip):
+def paid(f,p,flip,linear_norms=None):
  K,sig,(s1,s2,s3)=eigen_data(f,p,flip)
  cf=[K.plus(K.lift(a),K.scl(sig,b-a)) for a,b in zip(L,XD)]
  inv=K.inv(cf[-1]);cf=[K.times(a,inv) for a in cf]
@@ -289,6 +289,16 @@ def paid(f,p,flip):
  pinv(pder(cf,K),cf,K)
  K.inv(cf[0])
  K.inv(sumK(cf,K))
+ if linear_norms is not None:
+  # Homogeneous resultant with (12*s2-3*s1^2)*Y-s1*s2; no slope inverse.
+  x=K.times(s1,s2);d=K.minus(K.scl(s2,12),K.scl(K.times(s1,s1),3))
+  value=h[-1];power=K.one
+  for a in reversed(h[:-1]):
+   power=K.times(power,d)
+   value=K.plus(K.times(value,x),K.times(a,power))
+  norm=det(np.array([K.times(value,K.lift([0]*j+[1])) for j in range(K.d)]),p)
+  assert norm,(flip,K.d)
+  linear_norms.append(norm)
  U=[K.zero]+P
  dd=pder(P,K);Rx=[K.scl(a,pow(2,-1,p)) for a in pder(pder(U,K),K)]
  u=pinv(Rx,P,K)
@@ -325,9 +335,9 @@ def sumK(v,K):
  for x in v:r=K.plus(r,x)
  return r
 
-def conditional_phi_refunds(nn,p):
+def conditional_phi_refunds(nn,p,one_exception=False):
  x=Symbol('x')
- rec=[]
+ rec=[];linear=[]
  for fl,orient in ((1,False),(3,True)):
   n=nn[fl];assert len(n)==46
   assert gcd(n,[i*a%p for i,a in enumerate(n) if i],p)==[1]
@@ -335,18 +345,22 @@ def conditional_phi_refunds(nn,p):
    warnings.simplefilter("ignore",SymPyDeprecationWarning)
    fac=[([int(k)%p for k in f.all_coeffs()[::-1]],e)
         for f,e in factor_list(Poly.from_list(n[::-1],x,modulus=p))[1]]
-  product=[1];degrees=[]
+  product=[1];degrees=[];norms=[] if one_exception else None
   for f,e in fac:
    assert e==1 and f[-1]==1
    product=[int(v) for v in iprod(product,f,p)]
-   degrees.append(paid(f,p,orient))
+   degrees.append(paid(f,p,orient,norms))
+  if norms is not None:linear.append(prod(norms)%p)
   assert product==[a*pow(n[-1],-1,p)%p for a in n]
   rec.append(degrees)
  assert rec==[[1,5,13,26],[1,44]]
  print("Phi residual whole-cut fourth refunds:",p,rec,[4*sum(a) for a in rec])
+ return linear
 
 if __name__=="__main__":
- conditional_phi_refunds(nn,p)
+ import sys
+ opt=sys.argv[1:]
+ linear=conditional_phi_refunds(nn,p,opt==["--one-exception"])
 
 # Condition only on the unique vanishing one-cubic typed role.
 
@@ -629,7 +643,8 @@ def conditional_xi_reads(nn,p,sixth_visible=False):
         [8*sum(a) for a in rec],[64*sum(a) for a in rec],[192*sum(a) for a in rec])
 
 if __name__=="__main__":
- import sys
- opt=sys.argv[1:]
- assert opt in ([],["--eight-rank-three"])
- conditional_xi_reads(nn,p,bool(opt))
+ assert opt in ([],["--eight-rank-three"],["--one-exception"])
+ conditional_xi_reads(nn,p,opt==["--eight-rank-three"])
+ if linear:
+  assert linear==[199,557]
+  print("Phi residual one-exception fourth linear guard:",p,[180,180],linear)

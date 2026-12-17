@@ -148,3 +148,8 @@ repeat fourth would require \(q_z\ge2\) at this very fibre, contrary
 to the local rank bound \(q_z\le1\). The relative fourth is therefore
 genuinely living. No new arithmetic is used; the earlier exact
 relative-fit selector is unchanged.
+
+With eight effective head clocks, the [five/six repeated-raw case](ERK12-SEVEN-LIVE-RELATIVE-REPEAT.md)
+is impossible. A common nonhalf clock uses the actual scalar seventh
+and the shared five-pool receiver. The half clock is excluded separately.
+This does not address distinct reads or seven effective heads.

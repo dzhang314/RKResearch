@@ -6407,3 +6407,9 @@ The shared polynomial is \(F(1,r)=-2Q(r)\), with
 Its exact Sturm degrees are \(6,5,4,3,2,1,0\) and signs at \(+\infty\) are \(+,+,+,-,+,+,-\). At \(-\infty\) parity gives \(+,-,+,+,+,-,-\). Both have three variations, so \(Q\) has no real root. This excludes both physical orientations, and completes the numerical-zero eleven-pool chart only.
 
 Run the [shared exact replay](erk12-thirteen-pool-lobatto-guards.py) with `numerical-zero-eleven-pools` for the numerical-zero section; `eleven-effective-pools` runs both. The existing twelve-pool selectors and historical checks are unchanged.
+
+## Seven effective heads at the eight-site census
+
+The [relative onset proof](ERK12-SEVEN-HEAD-RELATIVE-ONSET.md) treats the
+seven-head complement of the eight-head census exclusion. It gives an
+actual early reduction and does not rule out the seven-head case.

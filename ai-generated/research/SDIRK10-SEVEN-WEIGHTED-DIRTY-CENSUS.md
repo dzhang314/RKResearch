@@ -519,3 +519,128 @@ Since \(\ell h=\ell Nh=0\), \(\ell M h=-\ell N(X+L)h=0\), so \(\ell e=0\). The d
 The monic old cubic \(T_3\) of the first three different clocks vanishes on every first-five physical row. Strict causality therefore gives \(LT_3=0\) at those rows. Writing \(x^3=T_3+(x^3-T_3)\), the true primitive of the quadratic remainder gives \(e=-JT_3+gQ_2(x)\) there. At either of the two repeated numerical labels in that prefix, two unequal actual defects and \(e=gP_2\) force \(JT_3=0\) at the repeated label. These are two double roots of the quartic \(JT_3\) (its derivative \(T_3\) vanishes there). Its additional root \(0\) is impossible unless the ordinary repeated label is \(0\), since the Gaussian triple clock \(A=a/\gamma\ne0\). In that exceptional case exact multiplicity gives \(JT_3=X^2(X-A)^2/4\), hence the actual first-three clocks are \(0,A,A/2\). Their first one is 1. If \(A=2\), neither real chronological STAR nor AP has the required other two \(0,2\); if \(A=1\), it forces the physical final stage to lie in the same exceptional triple by the endpoint restriction, contrary to a triple already wholly within first6. Thus three labels in that prefix are impossible.
 
 With four labels in the first five, if \(\ell e=0\) the same \(h\) identity forces \(\ell N(x^3)=0\). Four pure marks then kill each pooled coefficient of \(\ell N\) across those four labels. Its only repeated label is the exceptional pair of earlier distinct defects; the genuine \(g\) mark in \(E_2\) forces both remaining components to zero too, contrary to \(\ell N\ne0\). Hence the \(g^2\) coefficient of \(e\) is nonzero in this case. The reflected end-six statement follows by the same literal argument in the genuine opposite tableau. These end restrictions do not exclude a triple spread across later positions or the surviving four-label end-six subcase.
+
+
+## The all-dirty exceptional triple cannot fit in either end six
+
+**Result.** In the real strict width-fifteen ordinary order-ten seven-weighted-dirty all-dirty census, the three stages at the exceptional Gaussian clock cannot all lie in either the first six or the last six physical positions. If they all lie in an end seven, there must be at least three different ordinary clocks before the last triple member as read from that end. In particular this latter result is not an end-seven exclusion. Neither claim assumes that the numerical clock set is reflection invariant. The unrestricted real bound remains 15–17.
+
+### A supported primitive pays a one-sided quadrature identity
+
+Use the signed census: all fifteen individual weights are nonzero, six ordinary labels each have two unequal nonzero defects, and the remaining Gaussian label \(a\) has three distinct nonzero defects. None of the six ordinary labels is Gaussian. The genuine grade-four evaluation
+\[
+ R=g^2-S(X)g+P(X)
+\]
+is supported exactly on the three exceptional rows. Its scalar model \(P\) is a nonzero multiple of the degree-four Gauss cardinal of \(a\), and its pooled evaluation is nonzero. These facts are in the seven-weighted-dirty census and the complete-intersection note.
+
+Normalize the literal diagonal to one and write \(x_i=c_i/\gamma\), \(L=A_{\rm RK}/\gamma\), \(A=a/\gamma\), and \(Jp(X)=\int_0^X p(t)\,dt\). Rescale the whole residual convention and \(P,S,R\) accordingly; the physical clock in the original quadrature is still \(c=\gamma x\). Let \(r\) be the last physical member of the triple, and let \(f\) be a genuine stage profile of grade at most four, with scalar model \(p\), that vanishes through \(r\). Strict causality, including the constant diagonal, gives \(Lf=0\) on the three triple sites. Thus \(q(R\odot Lf)=0\). This is a paid product of grades \(4+1+4\le9\). With the five-point Gauss rule, its scalar integral is the nonzero mass of \(R\) times \((Jp)(A)\): the degree-five polynomial \(Jp\) times the degree-four cardinal is exactly integrated, and the other four Gauss values vanish. Hence
+\[
+                         (Jp)(A)=0.                 \tag{1}
+\]
+The normalization is harmless also if \(\gamma<0\): the Gauss integral is in the original \(c\in[0,1]\), and the model primitive for \(L\) is with respect to \(x=c/\gamma\).
+
+The original endpoint identity \(qA_{\rm RK}=q(I-C)\) and the nonzero last individual weight give \(c_{15}=1-\gamma\). If stage one were on the triple, \(\gamma=a\); the last clock would then also be a Gauss node and hence the only Gaussian physical clock \(a\). Therefore stage one is ordinary whenever the whole triple lies in the first seven. The first three physical clocks are distinct by the genuine width-fifteen head theorem. They are \(1,y,z\), with STAR \(y+z=4\) or nonzero-tap AP \(z=2y-1\), in their actual order. All first-three defects are nonzero here, so the head factor \(\kappa=1+2(y-1)-(y-1)^2=2g_2\) is nonzero.
+
+### A short two-clock obstruction
+
+If there are just two ordinary labels \(b,s\) through \(r\), the first-label observation makes \(b=1\), and the first-three distinctness places the first triple member at stage two or three. The two genuine pure models
+\((X-A)(X-1)(X-s)\) and its \(X\)-multiple vanish through \(r\) even if either ordinary label repeats. Their two equations (1) force \((X-1)(X-s)=K_A(X)\), where
+\[
+                         K_A(X)=X^2-\tfrac45 AX+\tfrac1{10}A^2
+\]
+is the monic quadratic orthogonal to \(1,X\) for the weight \(X-A\) integrated from \(0\) to the nonzero \(A\). Indeed the change \(X=A t\) reduces the equations to the nonsingular moment form for \(1-t\) on \([0,1]\). Thus \(1+s=4A/5,\ s=A^2/10\).
+
+For STAR, \(s=4-A\), so the first equation gives \(A=25/9\), but \(s=11/9\ne A^2/10\). For AP with the triple first at row two, \(s=2A-1\), so the sum forces \(A=0\). For AP with the triple first at row three, \(s=(A+1)/2\); the sum gives \(A=5\), and \(s=3\ne A^2/10\). This excludes two ordinary labels through \(r\); fewer are impossible by the distinct first three. It covers the three-clock configurations through physical seven.
+
+### At three ordinary labels before and including physical six
+
+If \(r\le6\), the only remaining case is \(r=6\), with three distinct ordinary labels, each occurring just once through \(r\). There are exactly two chronological alternatives. If the first three already contain a triple member, that member is stage two or three (stage one is ordinary), and the next triple member is stage four or five. Otherwise the first three are all ordinary, and the triple is literally at stages four, five and six. The latter case has its own cut below.
+
+First consider the triple already encountered in the first three. Write the three ordinary labels as \(1,s,v\) in physical order. Let \(V_2\) interpolate their three actual normalized defects.
+
+The genuine profiles \((X-A)(g-V_2)\) and \(X(X-A)(g-V_2)\) have grades three and four and vanish through the triple. Apply (1) to their scalar models, \(-(X-A)V_2\) and \(-X(X-A)V_2\). Since \(V_2(1)=1/2\ne0\), the same two moment rows force
+\[
+                      V_2(X)=K_A(X)/(2K_A(1)),\qquad K_A(1)\ne0.           \tag{2}
+\]
+Apply (1) also to the pure product \((X-A)(X-1)(X-s)(X-v)\). With \(d(X)=(X-A)(X-1)(X-s)\), it gives
+\[
+                  v=\frac{(J(Xd))(A)}{(Jd)(A)}.                         \tag{3}
+\]
+This has no unhandled zero denominator: if \((Jd)(A)=0\), the same equation gives \((J(Xd))(A)=0\), so \((X-1)(X-s)=K_A\) by the two weighted moments, contrary to \(K_A(1)\ne0\).
+
+The literal end head fixes \(s\) and its actual value via \(1,y,z\). Write \(u=y-1\), \(H=-2+u+4u^2-u^3\). If \(U\) is the true first-three quadratic defect interpolant, then
+\[
+ U=2X-1-X^2/2
+ \quad(\mathrm{STAR}),\qquad
+ U=2X-1-X^2/2+(3u-2)(X-1)(X-y)/H
+ \quad(\mathrm{AP}).
+\]
+These are actual head identities (the nonzero-tap AP has \(L_{32}H=2u(3u-2)\), so \(H=0\) would give \(u=2/3\), where \(H=4/27\)). The primary scalar condition from (2) is
+\[
+                       K_A(s)-2U(s)K_A(1)=0.                            \tag{4}
+\]
+Use the standard true fourth fit \(B(x_4)g_4=(J-I)U(x_4)\), where
+\[
+ h_1=1+(X-1)/\kappa,\qquad
+ B=h_1-1-[X]U-\tfrac23[X^2]U\,(X+h_1).
+\]
+Indeed \(Lg=h_1g\), \(Lx^2=x^3/3+\frac23(x+h_1)g\), and \(g-U(x)\) is zero through the first three, so the diagonal-one fourth term is its fourth value. The same fit holds at all three old labels with their actual \(U\)-values.
+
+If row four is the second triple member, its defect differs from the old defect at \(A\); subtraction of the two true fourth/old fits earns \(B(A)=0\). If the second triple member is row five, row four is the ordinary label \(v\); (2) and the true fourth fit earn \(B(v)K_A(v)-2K_A(1)(J-I)U(v)=0\). No equation on a fake fifth tap is used.
+
+Take primitive integer numerators \(C,R_4,F_4\) of (4), \(B(A)\), and the latter fourth comparison with (3). All rational function denominators are units on the actual chart: only numerical scalars, \(\kappa\), the AP \(H\), and the denominator of (3) occur, apart from the already paid \(K_A(1)\) used to state (2). The two STAR orientations have the same \(s,U,B,v\); setting \(y=A\) for computation changes only the sign of the gap around \(y=2\), not \(\kappa=2g_2\). The three exact polynomial receipts are:
+\[
+\begin{array}{c|ccc|cc}
+&\deg C&\deg R_4&\deg F_4&
+ \operatorname{Res}(C,R_4)\bmod 11&\operatorname{Res}(C,F_4)\bmod11\\\hline
+\mathrm{STAR}&4&3&13&6&7\\
+\mathrm{AP},\ y=A&7&6&16&10&1\\
+\mathrm{AP},\ z=A&4&3&16&4&5
+\end{array}
+\]
+The degrees are full before and after reduction, and each resultant is a unit. Equivalently the two pairs in each row are each coprime over \(\mathbb Q\). This is a coefficient certificate, not reduction of the hypothesized real \(A\). It excludes both fourth choices in every head. It does not require \(\eta\ne0\) in AP.
+
+### The remaining triple at rows four, five and six
+
+The supported profile and normalization are the same as above. Put \(W=qR\ne0\), and \(\alpha_i=q_iR_i/W\) on the three actual triple stages. The paid moments of \(R,gR,g^2R\) give \(\sum\alpha_i=1,\ \sum\alpha_i g_i=\sum\alpha_i g_i^2=0\).
+
+For the remaining literal triple at rows four, five and six, the three ordinary first clocks are \(1,y,z\), pairwise distinct and all different from \(A\). Let \(U\) be their true quadratic defect interpolant and \(T=(X-1)(X-y)(X-z)\). As in the supported-primitive proof, the genuine grade-three and grade-four inputs \((X-A)(g-U)\), \(X(X-A)(g-U)\) vanish through row six. Pairing their images with \(qR\) reduces their model primitives at \(A\) to zero. Hence
+\[
+ U(X)=K_A(X)/(2K_A(1)),\qquad K_A(X)=X^2-\tfrac45 AX+\tfrac1{10}A^2 .
+\]
+In STAR, \(U=-1+2X-X^2/2\). The linear-to-quadratic coefficient ratio gives \(A=5\), but the constant-to-quadratic ratio would be \(5/2\) instead of \(2\).
+
+In AP, let \(y=1+u,z=1+2u,\ H=-2+u+4u^2-u^3,\ k=1+2u-u^2\). The genuine head has \(u,H,k\ne0\) and \(U=2X-1-X^2/2+(3u-2)(X-1)(X-y)/H\). Since \(U_2\ne0\), coefficient equality gives
+\[
+ A=-5U_1/(4U_2),\qquad 32U_0U_2-5U_1^2=0 .
+\]
+The latter has numerator \(-u^2(u-2)(4u^3-12u^2-3u+6)\), up to the paid \(H^2\); the \(u-2\) factor is nonzero because \(U_2\ne0\). Thus \(C=4u^3-12u^2-3u+6=0\), and \(A\equiv 2u+3\) in its rational quotient. The degree-four pure primitive through the six stages and the naive cross of the two fifth errors do not by themselves cut this cubic.
+
+### The true defect at row five
+
+Set \(f=g-U\), \(m=\mu U\), \(h_1=1+(X-1)/k\), \(D_1=2(X+h_1)/3\), and \(B=h_1-1-U_1-U_2D_1\). Then the genuine \(Nf=B(X)g-m(X)\) gives \(c=g_4=m(A)/B(A)\). The cubic quotient checks \(B(A),c,\delta=c-U(A),T(A)\) as units, in particular the first-four \(V=(1,x,x^2,g)\) is invertible and \(F_4=GE_2\). At the next literal member of the triple, \(b=g_5\ne c\), its actual fourth tap is \(N_{54}=B(A)(b-c)/\delta\).
+
+Let \(e=Lx^3-x^4/4\) and let \(P_e\) fit the three old \(e/g\) reads. Set \(S_e=X^3-T,\ C_e=(S_e)_1+D_1(S_e)_2-P_e\), and \(e_0=-\mu T\). The true \(F_4\) column \(e-gP_e\), zero on the first three, is proportional to \(g f\). Its actual fourth/fifth values are \(E_v=e_0(A)+c C_e(A)\) and \(e_0(A)+b C_e(A)+N_{54}T(A)\). The latter includes the actual fourth tap on the old cubic. Compare the two rows in \(g f\) and cancel the true nonzero \(b-c\):
+\[
+ c\delta\big(C_e(A)+B(A)T(A)/\delta\big)=E_v\,\big(b+c-U(A)\big).
+\]
+The cubic quotient checks \(E_v\) as a unit, and the formula gives \(b\equiv -2u^2+10u-11/2\).
+
+### The supported grade-four sixth comparison
+
+Use the true profile
+\[
+ Z=g f-[b+c-U(A)]f+\sigma T,\qquad
+ \sigma=(b-U(A))(c-U(A))/T(A).
+\]
+It vanishes on the first three ordinary rows. On the triple it is exactly \((g-b)(g-c)\), so its first possible nonzero read is row six. Its scalar model is \(p=[b+c-U(A)]U+\sigma T\), as \(g f\) has zero scalar model. At the three triple coordinates \(LZ\) is zero at the first two and is \(Z_6\) at the final one by the true unit diagonal. Therefore the genuinely paid grade-nine product gives
+\[
+ W(Jp)(A)=q(R\odot LZ)=W\alpha_6(g_6-b)(g_6-c)=W b c .
+\]
+The first equality uses the supported Gaussian cardinal \(P\) and the scalar primitive, not a normalization assumption on \(W\); the last equality is the \(0,1,2\) moment identity for the \(\alpha_i\) applied to \((Z-b)(Z-c)\). It does not require a value or tap solve for \(g_6\). The exact scalar condition \((Jp)(A)-bc=0\) has remainder \((9276u^2-35382u+21531)/1291\) modulo monic \(C\), of resultant \(49275/1291\ne0\) with \(C\). Thus the literal rows 4,5,6 placement is ruled out as well.
+
+For the last six/seven read, use the genuinely weighted reflected ordinary tableau, not a numerical reversal ansatz. The all-weighted grade-zero-to-four reflection theorem applies by the original ordinary order, width saturation and the nonzero weights. It preserves the number of physical labels, nonzero defects, the triple/ordinary fibre type and distinctness of defect values (the reflected defect is a common nonzero multiple under coordinate reversal). It sends the Gaussian label to \(1-a\). The first-end proof therefore applies in that actual reflected order. A spread-out triple, and a triple wholly in an end seven with three or four ordinary labels in that prefix, remain open.
+
+### One short exact replay
+
+Run the [shared exact checker](sdirk10-seven-weighted-dirty-all-dirty-end-six-check.py) with `python -B`, assertions enabled, and SymPy. An independent run reproduced the 120-byte stdout (SHA-256 `7a8c8303f3e22e416d3eeb743e2a419c4d788de9fe5e5c0be68c935d8c8a67dc`). It checks the three univariate opening roles and the separate cubic quotient for a triple at rows 4, 5, and 6.

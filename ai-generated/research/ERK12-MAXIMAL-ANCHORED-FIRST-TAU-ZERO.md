@@ -1179,3 +1179,150 @@ and then from \(j=1\),
                          Q(0)m_T=-Q(p)m .
 \]
 All are literal scalar equalities: for \(j=2,3\), divide by \(m p^{j-1}\) to get \(p^2/(j+1)=\lambda p+\delta[jQ(p)+pQ'(p)]\); for \(j=1\) the extra term is precisely \(\delta Q(0)m_T\). In particular \(Q(0)\ne0\) and \(m_T\ne0\). Thus 13 and 14 are both nonunit. In the raw15 orientation one also has \(Q'(p)/Q(p)=-6/p\). No inequality on the actual live abscissae inside \([0,1]\) is imposed. Both residual orientations beyond these necessities remain open.
+
+## Maximal nine, living12 and mixed repeated checkpoints: the actual 12←11 tap must vanish
+
+**Exact scope.** Keep the tracked real strict aligned width-19 ordinary order-12 proper nonlocal/full-fourth length-three maximal-nine chart, wholly raw fifth, literal \(F_3=U\) at 2,3, and actual active mixed proper 15/16 inlet. First nonliteral living is 9 with \(\tau_9\ne0\); 10 is raw at its clock with its nonzero retap; 11 and 12 live. Use the already excluded distinct 13/14 cut, so 13/14 form a mixed raw/living pair at one actual clock. Then **actual \(A_{12,11}=0\)**. The two actual normalized rows below at 11 and 12 are both nonzero. This is a genuine forward/reverse cutoff, not a closure of the remaining living12 arm or of the same-clock raw12 arm.
+
+Write \(X=C,\ Y=I-C,\ D=AX-XA+A^2\), \(a=X_9=X_{10}, b=X_{11}, d=X_{12}\), \(y=Y_{13}=Y_{14}\), \(p=Y_{15}=Y_{16}\). The exterior raw census makes 17/18 live and leaves only the actual mixed pair at 13/14 and the inlet mixed pair in the suffix after12. All seven nonorigin preterminal living labels are distinct and \(h,P\)-active. Use the original \(u=X(P-w)+u_0,\ f=J(XP),\ \phi=Au,\ \Omega=A\phi\), with actual \(Du=0\), \(u_9=aP(a)\ne0\), and \(\phi_{10}\ne0\) from the tracked raw fit.
+
+### Actual replay-free payers
+
+Use the calibrated true \(V\) supported through14. Put \(\chi=V(Y-y)\), a cost-four row supported through12, and \(Z=\chi A\), of cost five. Normalize \(\sigma=h\odot w-hP\) as in the complete cubic head: it vanishes on exterior raws and reads \(-hP\) at preterminal anchors. The row \(\chi D\) belongs to \(L_6=hP_4+\sigma P_1\) (absolute cost six, and the terminal is killed). Its support is through11. On the five later distinct living labels at 12, 13/14, 15/16, 17, 18, its \(h\)-normalized scalar is a polynomial of degree at most four and is zero. Thus the \(h\)-multiplier equals \(P\) times the affine accessory multiplier identically. On the actual late raw members at the common 13/14 clock and the inlet, the same row is zero and \(\sigma=0,\ hP\ne0\). Their two distinct roots kill the affine multiplier. Therefore
+\[
+                              \chi D=0.                         \tag{1}
+\]
+
+The true \(q=(X-a)u\) first reads at living11, with \(q_{11}\ne0\). At 12, \(Dq\) reads \((b-d)A_{12,11}q_{11}\) because the only possible input is adjacent and no two-step path exists. If \(A_{12,11}\ne0\), (1) and \(\chi\) through12 force \(\chi_{12}=0\), since \(Dq\) is zero through11. Thus in both tap cases \(Z\) stops through10: either \(\chi\) stops through11, or the literal \(Z_{11}=\chi_{12}A_{12,11}\) is zero.
+
+The true row \(ZD\) is in \(\operatorname{Ann}(E_4+\mathbb RT)=hP_5+\sigma P_2\). Indeed the actual \(D:E_4\to F_6\) is paired at \(5+6=11\), \(DT=0\), and the displayed rank-nine row space is the stationary two-mark extension of \(W\). The actual support of \(ZD\) is through9. Its six distinct living zeros at 11,12, the checkpoint life, the inlet life,17,18 force its normalized degree-five living fit identically zero. Its raw zeros at actual10, the checkpoint raw and the inlet raw are at three distinct \(hP\)-active labels and therefore kill its quadratic accessory. Hence
+\[
+                               ZD=0 .                           \tag{2}
+\]
+This uses actual full-fourth \(E_4\) and exact stationary transpose, not an unproved higher row-bank formula.
+
+### The physically measured 11 and 12 taps
+
+The first true scalar \(f(b)\) does not vanish. Otherwise \(\phi_{11}=f(b)=A_{11,9}u_9=0\), and the true \(Du=0\) gives
+\(\Omega_{11}=(b-a)\phi_{11}=A_{11,10}\phi_{10}=0\).
+Both previously possible taps from physical9/10 into living11 would be zero. Move living11 just before 9/10. This is a genuine permutation of the whole tableau, strictly triangular because exactly those two possible taps into the moved row were zero. Row and output weights, actual rooted profiles, \(E_j,F_j\), active poles, clocks, original anchored head and literal core are carried by the same permutation. If its now-first living read at 9 has zero \(\tau\), the earlier verified first-terminal-root proof forces physical8, impossible. If it has nonzero \(\tau\), the existing actual-10 theorem forces now-10 raw, but it is old living9. Thus \(f(b)\ne0\), and genuine \(A_{11,10}=(b-a)f(b)/\phi_{10}\ne0\).
+
+If \(\chi_{12}=0\), (1) at actual10 now reads \(0=\chi_{11}(a-b)A_{11,10}\), so \(\chi_{11}=0\) as well. Both \(V_{11},V_{12}\) would then be zero, since their actual living labels differ from the checkpoint label. In the calibration \(V=(Y-p)[\beta(Y-p/2)+\theta h]\) with \(\theta=1-p/(2Y_{18})\), this forces \(\theta\ne0\): if \(\theta=0\), the second scalar root \(p/2\) is \(Y_{18}\), and at least one of the two distinct living 11/12 is nonunit, with nonzero \(\beta\) and off both \(p\) and \(Y_{18}\). Therefore \(\chi_{10}\ne0\) by the actual raw10 read, which has active \(h_{10}\) and is off both \(y,p\). Now \(\chi\) stops through10 and \(Z\) stops through9 with literal \(Z_9=\chi_{10}A_{10,9}\ne0\). Equation (2) at actual8 gives
+\[
+              0=(ZD)_8=Z_9(X_8-a)A_{9,8}.
+\]
+Here \(X_8\ne a\) by exterior raw uniqueness, since actual10 is already raw at \(a\). Thus the actual \(A_{9,8}=0\). Swap actual raw8 and living9, preserving the entire real strict tableau and tracked chart for the same reason. Its first nonliteral living is now actual8 with its unchanged nonzero \(\tau\); the published physical-eight veto applies. Consequently \(\chi_{12}\ne0\), and therefore \(A_{12,11}=0\).
+
+In this remaining zero-tap case \(f(d)\ne0\) by the same permitted lift of living12: if \(f(d)=0\), then \(\phi_{12}=A_{12,9}u_9\), \(\Omega_{12}=(d-a)\phi_{12}=A_{12,10}\phi_{10}\), together with the literal \(A_{12,11}=0\), would allow that living row to move before 9/10/11. Its new actual10 would again be old living9, so either first-\(\tau\) case is impossible. Thus \(D_{12,10}=(a-d)A_{12,10}\ne0\). Equation (1) at actual10 then forces \(\chi_{11}\ne0\) as well. No new arithmetic.
+
+## The last two nonzero-marker maximal-nine continuations
+
+**Result and scope.** Exclude the two remaining continuations of the tracked **real strict aligned width-19 ordinary order-12 proper nonlocal/full-fourth length-three maximal-nine chart**, with wholly raw fifth, both original mixed-inlet members \(h\)-active, and literal \(F_3=U\) at 2,3. First nonliteral living is actual9 with \(\tau_9\ne0\), actual10 is its nonzero same-clock raw retap, and actual11 lives. The two residuals are (i) actual12 is the same-clock raw repeat of living11, or (ii) 12 lives and 13/14 are an actual mixed same-clock pair. The second uses the independently checked actual \(A_{12,11}=0\) from the zero-cross section above. The latter pair may occur in either physical order. Neither the early clocks nor the later ones are assumed nonunit, except the original proper inlet and the already paid nonunit18. Together with the tracked first-marker and chronology results, this excludes the stated maximal-nine literal-third chart, not a broader proper nonlocal chart or unrestricted real width19.
+
+### One actual fourth comparison fixes the low-degree family
+
+Use original forward \(X=C,\ D=AX-XA+A^2\) and scalar \(Jg(X)=\int_0^Xg\). Put \(a=X_9=X_{10}\), \(r=X_8\), and use the true fourth \(u=X(P-w)+u_0\) that vanishes off the anchors, where \(P\) is the complete cubic head and \(u_0\) clears the literal core. Keep the genuine \(Du=0\), \(\phi=Au\), \(\Omega=A\phi\), \(f=J(XP)\), the true \(\phi\)-fit \(f+P M_2=\kappa H_5\) on exterior raws, \(\kappa\ne0\), and the checked primitive at actual living labels:
+\[
+       Jf+\lambda F_0=(X-a)\,[\xi f+\mu(X) f'],\qquad
+       \deg\mu\le1,\quad F_0=XD_5,\quad f(a)=0.                   \tag{1}
+\]
+Here \(H_5\) is the hull of actual raws 4–8. Formula (1), with \(\Omega\) having that scalar representative on preterminal living sites, uses the actual raw10 same-clock cut and the eight original raw fits. In particular it does not read the status of 12. The original guards are \(a\ne0,\ a\ne r,\ P(0)P(a)\ne0,\ F_0(a)\ne0\), and \(f\) has degree five. The guard \(a\ne r\) is actual exterior raw distinctness, including the raw10 at \(a\).
+
+Let \(H_4=H_5/(X-r)\) and \(m=H_4(0)/P(0)\). Use the genuinely core-compensated fourth
+\[
+                       v=H_4-mP+m w+v_0^{\rm core}.
+\]
+It clears through7, and its raw8 read \(H_4(r)\ne0\). Its advance \(Av\in E_5\) clears through8 and has actual raw polynomial of degree at most five, hence proportional to \(H_5\), allowing zero. Subtract the corresponding multiple of \(\phi\). Its scalar difference is \(P\) times a degree-two polynomial by the eight raw fits (degree at most five), and the double scalar origin forces that multiplier to be a multiple of \(X^2\). Here both actual fourth input models vanish at 0. Thus \(Av-c\phi=k Xu\) as an actual vector: it has the stated scalar on all living anchors including terminal by whole raw \(F_5\), is zero on exterior raws, and clears literal core. Actual \(A_{9,8}\ne0\): if it were zero we could swap adjacent 8 and 9, preserving the true strict tableau and measured chart, and apply the tracked first nonzero-\(\tau\) physical-eight veto. Consequently \((Av)_9=A_{9,8}v_8\ne0\), \(\phi_9=0\), and \(k\ne0\).
+
+After replacing \(v\) by \(v_*=(v-cu)/k\), we have the genuine **\(Av_*=Xu\)**. Its fourth scalar is \((X^2P)'=f'+Xf''\), by the just-derived scalar identity before evaluation; its actual raw fit is \(H_4/k\). Compare that degree-four raw fit with \(\phi\)'s degree-five fit \(H_5=(X-r)H_4\). Thus \(f=\epsilon(X-r)(f'+Xf'')+P B_2\) with \(\epsilon=\kappa k\ne0\) and \(\deg B_2\le2\). The zero at literal0 gives \(B_2(0)=0\), so \(P B_2\) is affine times \(f'=XP\). The coefficient of \(X\) and the leading coefficient now give the exact comparison
+\[
+        f=\epsilon X(X-r) f''+
+                [\epsilon r+(1/5-4\epsilon)X]f'.               \tag{2}
+\]
+
+### The small common characteristic-zero projection
+
+First let \(r\ne0\), set \(z=X/r,\ t=1/(5\epsilon),\ s=a/r\), and scale the nonzero coefficient of \(X^2\) away. The recurrence of (2) gives the normalized fifth \(\mathfrak f(z)=z^2 F(z)\), where
+\[
+ F=1-(t+2)z+\frac{(t+2)(t+3)}4z^2-
+                    \frac{(t+2)(t+3)(t+4)}{60}z^3 .
+\]
+Thus \(t\ne0,-2,-3,-4\) by the nonzero leading coefficient, and \(t\ne1\) because \(F=(1-z)^3\) there but \(F(s)=0,\ s\ne1\). Integrating (2) gives, in the normalized variable,
+\[
+ J\mathfrak f = \frac{[2+(t-6)z]\mathfrak f+z(z-1)\mathfrak f'}{6(t-1)}.  \tag{3}
+\]
+This identity also follows directly by differentiation and the literal origin, using \(J\) in the normalized variable. At \(s\), it is nonzero since \(s(s-1)\mathfrak f'(s)\ne0\). Thus the genuinely paid coefficient of \(F_0\) in (1) cannot vanish.
+
+In (1) after this scale change, \(\lambda\) just has a nonzero scalar rescaling and \(F_0(rz)/r=zD_5(rz)\). Use (3) to get
+\[
+ zD_5(rz)=L(z)\mathfrak f(z)+M(z)\mathfrak f'(z),\qquad
+ \deg L\le1,\quad\deg M\le2 .
+\]
+In coefficients after dividing by \(z\), this says \(D_5(rz)\) is in the span of
+\(zF,z^2F,P_*,zP_*,z^2P_*\), with \(P_*=2F+zF'\).
+Let \(A_6\) be their six-row coefficient matrix, in increasing powers, and let \(d\) be the coefficient column of \(D_5(rz)\). Its first five rows have determinant \(-(t-1)(t+2)^2(t+3)/10\), an actual nonzero guard, so no singular affine case is hidden. Let \(L_0,L_1,M_0,M_1,M_2\) be their Cramer **numerators**, all with the same denominator. Evaluate the two coefficient polynomials of (1) at \(s\) and use (3): they imply
+\[
+ s(s-1)(L_0+s L_1)-(2+(t-6)s)(M_0+sM_1+s^2M_2)=0 .             \tag{4}
+\]
+This compares the unique five coefficients of the scalar fits, not numerical model values on an arbitrary raw stage.
+
+Let \(N\) be the primitive numerator of \(\det[A_6\mid d]\) after the exact guarded factors \((t-1)(t+2)^2(t+3)\). Let \(Q\) be the polynomial on the left of (4) in a variable \(z\), stripped only of its exact factors \((t-1)(t+2)\) and rational content. The actual \(t,r,s\) satisfy \(N(r,t)=0,\ Q(s,r,t)=0,\ F(s,t)=0\). Define \(G(r,t)\) by projecting \(F,Q\) in \(z\) and taking primitive integer content. Their respective multidegrees are \( (5,5), (3,4,5), (12,15)\) in the indicated orders. Project \(N,G\) in \(r\); its exact degree 75 loses only the guarded factors \((t+2)^{15}(t+3)^{14}\), giving a primitive integer polynomial of degree 46 with the actual \(t\) as a root. The projection uses genuine characteristic-zero resultants, so it remains necessary at a finite common root even when degrees drop on specialization.
+
+The exact companion verifies the degree-46 polynomial is irreducible by its degree-preserving Frobenius test at 233. At 17 its leader is a unit and it has the simple root \(t=2\). Irreducibility allows choosing an extending place for the actual algebraic \(t\) with this image, not assuming every residue of \(t\) is 2. At that place \(N\) has unit \(r\)-leader of full degree five, so actual \(r\) is integral; the cubic \(F\) similarly makes actual \(s\) integral. Their genuine companion equations reduce to gcds \(r-9\), \(s-9\), respectively. Thus \(a=rs\) reduces to 13 and the normalized \(f/X^2=F(X/r,t)\) reduces without division by any nonunit. No late abscissa or physical tap has been reduced yet.
+
+**Actual \(r=0\).** In (2) the nonzero quadratic and quintic coefficients force \(\epsilon=-1/10\), hence after scaling \(f=X^2(1+kX^3)\). The true primitive is \(Jf=(4/9)X f-X^2 f'/18\), nonzero at \(a\). Again (1) gives \(F_0=L f+M f'\). In \(D_5=L X(1+kX^3)+M(2+5kX^3)\), the constant and cubic coefficients give \(M(0)=-1/2,\ k=-120\). The remaining coefficients uniquely give \(L=63/2-2989X/15,\ M=-1/2-23X/4+1189X^2/30\). The counterpart of (4) is \(a L(a)+8M(a)=0\); with \(f(a)=0\) it requires \(120a^3-1=1178a^2-145a-40=0\). The exact rational gcd is one. No reduction in a chart divided by \(r\) was used here.
+
+### Both last scalar pencils at the same good place
+
+Write \(Y=1-X,\ p=Y_{15}=Y_{16}\), and use the original true \(V,S=VA,K=VAA\). The scalar weights for \(S,K\), **including** the factor \(Y\) of \(\beta=bY\), are
+\[
+ W=Y^2(Y-p)^2/4,\quad
+ B=Y^3(6Y^2-15pY+10p^2)/120,\quad
+ C=Y^4(2Y^2-6pY+5p^2)/240 .
+\]
+Thus \(B'_Y=W,\ C'_Y=B\). Let \(q=(X-a)u,\ \Psi=Aq=(X-a)\phi-\Omega\). Its true degree-six primitive is \(H=(X-a)f-Jf\). Actual \(\Psi\) clears through11 and \(\Omega\) through10.
+
+**Same-clock raw12.** Here \(b=X_{11}=X_{12}\), \(R_2=(X-a)(X-b)\). The distinct-living 13/14 cutoff gives true \(S,K\) through12 and11. The genuine pairings \(S R_2\phi,\ S(X-b)\Psi,\ K\Psi,\ S R_2u,\ SYR_2u\) vanish by strict support; the repeated raw tap was not set to zero. For the last two, \(R_2u\) vanishes through12. The absolute costs are at most eleven. The clock marks on the \(S\) correction are in \(L_6\) on \(\phi\), and the \(S(X-b)\) and \(K\) corrections kill true \(E_6\) in the other pairings. Fubini converts the first three into the following first three scalar weights on \(f\), and integration by parts converts the last two:
+\[
+      R_2W,\quad (2X-a-b)B,\quad (X-a)B-C,\quad
+                      -(R_2W)'_X,\quad -(YR_2W)'_X.              \tag{5}
+\]
+For example the second true pairing gives \(R_2W-(X-b)B-C\), so the first and third pairings give exactly the listed \(B\)-weight. The integration boundaries vanish at the double scalar origin and through \(W(0)=0\) in the reflected variable.
+
+**Living12 with mixed equal 13/14.** Here \(b=X_{11},d=X_{12}\); write \(c=X_{13}=X_{14}\), \(y=1-c\), \(\alpha=1-p\), and \(O=(X-a)(X-c)(X-\alpha)\). Let \(K_4\) be the hull of the other four preterminal nonorigin living clocks \(b,d,X_{17},X_{18}\). The true rank-seventeen eighth relation on \(P_8+U+wP_5+\mathbb RT\) has preterminal scalar part \(X O K_4\): its scalar part cannot be zero by the eight nonzero raw heads, and the eight distinct preterminal anchors fix this degree-eight hull. Compare the actual eight raw reads to get
+\[
+                X O K_4+P B_5=\gamma O H_5,\qquad \gamma\ne0 .
+\]
+The last scale is nonzero since \(P\) is nonzero at all anchored roots of \(X O K_4\). Cancel \(O\) modulo \(P\), justified by its three anchored nonzero \(P\)-reads, and use \(\phi\)'s genuine raw fit and the zero at 0. This gives
+\[
+                          f-\ell f'=\gamma_* X K_4
+\]
+with \(\ell\) affine and \(\gamma_*\ne0\). It does not cancel any hypothetical coincident zero clock.
+
+By the zero-cross section above the true \(A_{12,11}=0\), so \(\Psi\) clears12. At each of the four roots of \(K_4\), (1) gives its preterminal actual read as
+\((X-a)f'[(1-\xi)\ell-\mu]\). At the two distinct actual zero reads \(b,d\), the factor \((X-a)f'\) is nonzero. The affine fit therefore vanishes identically. Thus \(\Psi\) really vanishes at 17/18 as well, and is supported only on the checkpoint pair, inlet pair and terminal. This does not rely on either pair's physical status order or on a nonzero \((1-\xi)\).
+
+This genuine support gives the three ordinary scalar tests
+\[
+     \int_0^1 Y^{j+1}(Y-y)(Y-p) H=0,\qquad 0\le j\le2 .        \tag{6}
+\]
+Also \(\chi=V(Y-y)\) stops through12, and \(Z=\chi A\) stops through10 by the actual \(A_{12,11}=0\). Hence \(Z\Psi=Z\Omega=0\). The \(hP_2\) correction of \(\chi\) kills the genuinely advanced columns in \(E_7\), at cost \(4+7=11\). Its scalar weight is \((Y-y)W'_Y\). The two exact primitive integrals therefore give
+\[
+      \int_0^1 [(Y-y)W-B] H=0,\qquad
+      \int_0^1 [(Y-y)B-2C] f=0 .                               \tag{7}
+\]
+The unweighted \(b\)-moments in (6) are paid at degree at most \(5+6=11\), including endpoints.
+
+In (5) form the five rows of two coefficients in the unknown \(b\) after integrating the weights on \(f\). In (6)–(7) do the same in the unknown \(y\). Each column has degree at most two in \(p\). The true nonzero coefficient vector \((1,b)\), respectively \((1,y)\), makes every two-row determinant vanish, over the characteristic-zero clock field before making any reduction. At the common place over 17 above, the replay uses row pairs \(01,02\) in the first case and \(34,01\) in the second (zero-based). They have degrees \(4,4\), respectively \(4,2\), and gcd one in each. In both cases the full degree-four leader of the first determinant is a unit by the unconditional cap four, so any actual root \(p\) must be integral at that place. The modular gcd rules out every residue in an extension, without a division by \(b\) or \(y\) or a reduction of either one.
+
+Run `python -B erk12-maximal-nine-final-common-primitive-replay.py` from this directory, with SymPy and no arguments. It prints:
+\[
+ \text{early 46 233 17 (2, 9, 9, 13)},\quad
+ \text{numerical-zero raw8 0},\quad
+ \text{late 17 (4, 4, 0) (4, 2, 0)} .
+\]
+This is a written scoped ERK exclusion with a small exact coefficient replay, not a Lean certificate or a change in the unrestricted stage bound.
+
+## Conclusion for the literal-third maximal-nine chart
+
+The zero-marker cases are excluded above. The nonzero-marker case cannot begin at physical stage eight; at physical nine, the forced stage-10 and stage-11 ordering leaves just the two continuations excluded by the common primitive. This completes the exact chart, with wholly raw fifth, the original active mixed proper inlet, and the literal third-grade core. It does not exclude all aligned proper nonlocal cases or change the unrestricted 19–20 bound.

@@ -500,7 +500,14 @@ def polynomial_probe(p3,z,shift):
         out=add(out,mul(c,[0]*k+[q(-1),inv(k+1)]))
     return compose(out,z)
 
-def repeated_late_probes():
+def reflected_fourth_raw_polynomial(ga,U):
+    u=q(half*inv(ga)-1)
+    kap=q(1+2*u-u*u)
+    y=[inv(ga),q(-1)]
+    return add(scale(sub(y,[q(1+kap*U[1])]),q(U[2]-3*half)),
+               scale(add(y,[q(1+U[1])]),q(kap*U[2])))
+
+def repeated_late_probes(on_graph=None):
     place(2617,(41,1098,1309,1520,2577))
     counts={3:0,4:0,6:0}
     receipt={i:[1,1,1,1] for i in counts}
@@ -511,12 +518,8 @@ def repeated_late_probes():
         gauss=[q(z*inv(ga)) for z in nodes]
         mesh=[q(c*ga**j) for j,c in enumerate(P)]
         # Legacy reflected fourth raw determinant at the actual outside value.
-        _,_,_,U,_,_,_,_,_=three_frame((ga,half,q(1-ga)),True)
-        u=q(half*inv(ga)-1)
-        kap=q(1+2*u-u*u)
-        y=[inv(ga),q(-1)]
-        delta=add(scale(sub(y,[q(1+kap*U[1])]),q(U[2]-3*half)),
-                  scale(add(y,[q(1+U[1])]),q(kap*U[2])))
+        _,_,_,U,m,_,_,_,_=three_frame((ga,half,q(1-ga)),True)
+        delta=reflected_fourth_raw_polynomial(ga,U)
         for models in (fourth_outside_models(ga),fifth_outside_models(ga)):
             for model in models:
                 degree=model[0]
@@ -531,8 +534,11 @@ def repeated_late_probes():
                 for j,n in enumerate((1,1,5,5)):
                     receipt[degree][j]=q(receipt[degree][j]*prod_nonzero(cuts[j],n))
                 counts[degree]+=1
+                if on_graph is not None:
+                    on_graph(ga,m,Q)
     assert counts=={3:12,4:8,6:8}
-    print("Width15 clean same clock: late repeat raw/zero6/mixed7 products",receipt)
+    if on_graph is None:
+        print("Width15 clean same clock: late repeat raw/zero6/mixed7 products",receipt)
 
 def slot45_degree_identity():
     # After clearing 3 H kappa D, the leading relationship is degree at most 8.
@@ -545,7 +551,7 @@ def slot45_degree_identity():
         B0=3*H-W*(k+1)
         assert B0*D-W*P0+(3*H*k+B0)*(3*u-2)==0
 
-def slot45_same_outsider():
+def slot45_same_outsider(on_graph=None):
     slot45_degree_identity()
     place(2617,(41,1098,1309,1520,2577))
     receipt=[]
@@ -578,8 +584,11 @@ def slot45_same_outsider():
         assert exc
         receipt.append((exc,prod_nonzero([norm(A,Q) for A in guards],len(guards)),
                         prod_nonzero(row6,5),prod_nonzero(row7,25)))
+        if on_graph is not None:
+            on_graph(ga,U,Q)
     assert len(receipt)==4
-    print("Width15 clean same clock: slots4/5 exceptional/graph/zero6/zero7 products",receipt)
+    if on_graph is None:
+        print("Width15 clean same clock: slots4/5 exceptional/graph/zero6/zero7 products",receipt)
 
 def clean_same_outsider():
     early_same_outsider()
@@ -1926,7 +1935,29 @@ def ap_both_early_regular_repeats():
           tuple(prod_nonzero(a,200) for a in (oldcuts,repeatcuts)),
           tuple(fixed),tuple(prod_nonzero(a,200) for a in (guards,fresh)))
 
-if "--ap-both-early-regular-repeats" in argv[1:]:
+
+def three_same_outsiders():
+    rev3,dead3,rev4,dead4=[],[],[],[]
+    def one_early(ga,m,Q):
+        invga=inv(ga)
+        zeta=[invga,q(-1)]
+        dead3.append(norm(compose([-2,1,4,-1],sub(zeta,[1])),Q))
+        rev4.append(norm(compose(m,zeta),Q))
+        for r in (q(u*invga) for u in nodes if u!=ga):
+            for w in (q((1+r)*half),q(2*r-1),q(4-r)):
+                rev3.append(norm(sub(zeta,[w]),Q))
+    def two_early(ga,U,Q):
+        dead4.append(norm(reflected_fourth_raw_polynomial(ga,U),Q))
+    repeated_late_probes(one_early)
+    slot45_same_outsider(two_early)
+    print("Width15 three physical outsiders on one numerical clock: p2617")
+    print("336 reverse third, 28 raw third, 28 reverse fourth, 4 raw fourth:",
+          tuple(prod_nonzero(a,n) for a,n in
+                zip((rev3,dead3,rev4,dead4),(336,28,28,4))))
+
+if "--three-same-outsiders" in argv[1:]:
+    three_same_outsiders()
+elif "--ap-both-early-regular-repeats" in argv[1:]:
     ap_both_early_regular_repeats()
 elif "--ap-both-early-lost-degree" in argv[1:]:
     ap_both_early_lost_degree()

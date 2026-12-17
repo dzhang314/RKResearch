@@ -286,3 +286,5 @@ For the remaining nonzero-\(\kappa\) split use the actual placement:
 | \(\{4,5\}\) | impossible by the actual first-three Gaussian cut just stated | [both-late AP pieces](SDIRK10-FIVE-GAUSS-BOTH-LATE-AP.md) partition \(g_4,g_5\) as nonzero/nonzero, nonzero/zero, zero/nonzero, zero/zero; all four have peer acceptance |
 
 The [complete nonzero-parameter progression for rows 2 and 3](SDIRK10-FIVE-GAUSS-BOTH-EARLY-AP.md) supplies the remaining cases, including actual first-four rank before the conditional clean-fifth test. This argument uses written proofs and exact replays, not a new Lean certificate for the whole census.
+
+The next case of [exactly three outside stages all sharing one numerical label](SDIRK10-FIVE-GAUSS-THREE-SAME-OUTSIDERS.md) is also excluded. This does not rule out four or more repeats of one outside abscissa.

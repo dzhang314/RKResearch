@@ -1787,3 +1787,90 @@ The additive `--reverse-exterior-theta-pair` mode uses the existing degree-75 re
 The optional mode appends one receipt to the pinned `--reverse-exterior-pole` output. The existing row-eight replay still accepts both exact prior suppliers as well as this additive one; its arithmetic and historical stdout do not change.
 
 Independent replay: `python -B ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py --reverse-exterior-theta-pair` reproduced the 848-byte stdout, SHA-256 `de8518e2ba7ed2b33ca7e7ba48f850c9769b0f3ee1576d90ae797fb986610e43`, including the byte-identical 745-byte pole prefix.
+
+## Three genuine seventh-cut refunds fix the fourth passive clock and both remaining reads
+
+**Result.** In the real ordinary order-fourteen, width-twenty, active two-exterior-copy reverse rank-three \(\Xi\) chart with a forward nonalias fifth-only axis at physical five, the first three actual forward passive labels determine the **fourth actual passive clock** and all four normalized fourth reads. Neither the hidden axis clock nor its read enters. This is a local determination, not a chart exclusion or a measurement of a later omitted passive.
+
+### Pay a third linear row at the actual zero diagonal
+
+Use the actual forward chronology \(0,u,v,w,e,x,y\), with \(e\) at proper clock \(t\ne x,v,w\) and the distinct proper passives \(R=\{v,w,x,y\}\). In the paid causal coordinates the passive seeds are normalized to one, the two invariant fifth axes \(K_+\) are literal, \(F_5=K_++z\mathcal P_1\) and \(F_6=K_++z\mathcal P_2\), and the four normalized fourth reads \(z_b\) are nonzero. The reverse \(\Xi\) first-mismatch theorem pays zero actual diagonal at physical \(7\). Put
+\[
+ q=X(X-v)(X-w),\qquad Q=(X-x)q,\qquad
+ P=\frac{X[vw(v+w)+(3vw-(v+w)^2)X]}{6(v-2w)},\qquad p_3=P+\eta q,
+\]
+where \(p_3\) is the true strict three-passive fourth fit (so it fits \(v,w,x\)). Let
+\[
+ {\cal D}(p)=\sum_{b\in R}\frac{Jp(b)}{z_bP_R'(b)},\qquad
+ P_R=\prod_{b\in R}(X-b),\quad Jp(X)=\int_0^X p(t)\,dt .
+\]
+The four genuine sixths give \({\cal D}(Q)={\cal D}(XQ)={\cal D}(p_3)={\cal D}(Xp_3)=0\). For \(Q,XQ\) refund the actual two fifth-axis marks; the literal origin and all three older passive inputs vanish. For \(p_3,Xp_3\) use the true \(z,Xz\) inputs and refund the actual two axis mismatches. In either case the whole strict cut is matched and the genuine current diagonal is zero, so the current mismatch has no contribution. These are actual compensated primitives: on the four real passives their true sixth multipliers of \(z\) are quadratic, giving the cofactor equations. The clock \(t\) can equal the fourth passive clock without replacing either physical row.
+
+The useful extra row is **linear**, not another equation in the hidden fit parameter:
+\[
+       {\cal D}((X-x)P)
+       ={\cal D}(Xp_3)-x{\cal D}(p_3)-\eta{\cal D}(Q)=0 .
+\]
+Thus \(Q,XQ,(X-x)P\) give three rows in the two unknowns \(1/(z_xP_R'(x)),1/(z_yP_R'(y))\), with the literal old reads \(z_v=-v^3/6,\ z_w=w^3(2v-w)/(6(v-2w))\) known. Their augmented determinant first determines the clock; rank two will then determine the two reads.
+
+### The augmented determinant fixes the actual clock
+
+Scale all clocks by the actual nonzero \(x\). Write \(\nu=v/x,\ \omega=w/x,\ Y=y/x,\ s=\nu+\omega,\ m=\nu\omega\), and in the scaled variable \(T\) use
+\[
+ Q_1=T(T-1)(T^2-sT+m),\qquad P_0=T[ms+(3m-s^2)T].
+\]
+The scalar multiple relating \((T-1)P_0\) to the third row is nonzero by the actual half-clock guard. Define \(A=JQ_1,\ B=J(TQ_1),\ K=J((T-1)P_0)\).
+
+Let \(V(T)=(A(T),B(T),K(T))^{\mathsf T}\). In this scale the two known reads are \(-\nu^3/6\) and \(\omega^3(2\nu-\omega)/(6(\nu-2\omega))\). Their actual cofactor denominators use \(P_R\) rescaled to the roots \(\nu,\omega,1,Y\). Thus the third column in the augmented determinant is precisely \(c=V(\nu)/(z_\nu P_R'(\nu))+V(\omega)/(z_\omega P_R'(\omega))\), in the scaled normalization.
+
+The three-evaluation determinant is
+\[
+ \det[V(1),V(Y),V(T)]
+ =\frac{Y^2(Y-1)^2T^2(T-1)^2(T-Y)}{720}\,D(T,Y),
+\]
+where
+\[
+ D(T,Y)=TY(2s^2-4ms-6m)+(T+Y)(15m^2-3ms)+12m^2(1-s).
+\]
+Substituting the two known reads, the weighted terms combine by
+\[
+ \omega(2\nu-\omega)(\nu-1)D(\nu,Y)+
+ \nu(\nu-2\omega)(\omega-1)D(\omega,Y)=(\nu-\omega)m\,I(Y),
+\]
+where
+\[
+ I(Y)=\mathcal A(s,m)Y-3m[(2s+3)m-2s^2+s],\qquad
+ \mathcal A=45m^2-8ms^2-24ms+18m+4s^3-3s^2.
+\]
+In fact \(\det[V(1),V(Y),c]=-Y^2(Y-1)^2 I(Y)/(120(2\nu-\omega))\).
+All removed factors are paid: \(Y\ne0,1\), the four clocks are distinct, \(\nu-2\omega\ne0\) is the actual half-clock guard, and \(2\nu-\omega\ne0\) by the nonzero old \(z_\omega\). Consistency of the same three rows gives \(I(Y)=0\), with no fourth row postulated.
+
+If \(\mathcal A=0\), then \((2s+3)m=2s^2-s\) because \(m\ne0\). At \(2s+3=0\) the right side is \(6\ne0\). Otherwise the substitution \(m=s(2s-1)/(2s+3)\) gives
+\[
+ \mathcal A=-2s(s-1)(2s-3)^3/(2s+3)^2 .
+\]
+The case \(s=0\) gives \(m=0\); \(s=3/2\) gives \(m=1/2\) and one actual old clock equals \(x\). At \(s=1,\ m=1/5\), the three actual moving roots \(x,\nu x,\omega x\) have \(\nu,\omega\) the two roots of \(T^2-T+1/5\). The two fixed degree-twelve moving-family comparisons in “The fixed Jacobi degeneration” exclude that ratio without any actual alias hypothesis on the three roots. Hence \(\mathcal A\ne0\), and the next actual passive satisfies
+\[
+ \boxed{\ y=x\,\frac{3m[(2s+3)m-2s^2+s]}{\mathcal A(s,m)}\ }.
+\]
+
+### The remaining two reads are uniquely determined
+
+A rank drop implies that their evaluation columns at \(1,Y\) are dependent. The simultaneous zero \(A(1)=B(1)=0\) gives \(s=1,m=1/5\), the already excluded old fixed Jacobi ratio on the actual moving family. Otherwise \(B(1)A-A(1)B\) is nonzero. Its double factors at 0 and 1 are genuine, and the cofactor relation for this combination at the two remaining actual old reads gives a second equation \(G(Y)=0\).
+
+The symbolic replay specifies the four polynomials: \(H,L,M\) are constant multiples of the three minors stripped by \(T^2(T-1)^2\). The same old-read weights as above give the polynomial \(G\) after clearing \(m(\nu-\omega)\) and paid cofactor factors. The first resultant is \((s-m-1)A_0B_0\), and \(\operatorname{Res}(H,T^2-sT+m)=-m(s-m-1)A_0\). Here \(m(s-m-1)\ne0\). The factor \(A_0\) forces a root at \(\nu\) or \(\omega\) of the stripped nonzero primitive combination. It cannot force both (the original primitive would have four distinct double roots at \(0,1,\nu,\omega\), degree at most six). With one of those old roots, the actual old-read cofactor then forces \(Y\) to equal that old clock, forbidden. Thus \(B_0=0\). The two further symbolic resultants for \(G,L\) and \(G,M\), eliminated against \(B_0\), restrict \(s\) to \(0,1,2,3/2,2/3,7/10\). The exact specialized ideals discard the first five by \(m=0\), the old Jacobi ratio, a unit, or \(Y=1\). The only remaining ratios are
+\[
+         s=7/10,\quad m=1/10,\quad Y=3/5,\quad
+         \{\nu,\omega\}=\{1/5,1/2\}.
+\]
+
+This is a fixed three-root obstruction, not a moving-role scan. Compare the two actual moving-family cross polynomials for \(x,x/5\) and \(x,x/2\): with \(L=L_7,\ Q_{\rm end}=XD_6\), use
+\[
+   \big[L(X)Q_{\rm end}(\rho X)-Q_{\rm end}(X)L(\rho X)\big]/X,
+                       \qquad \rho=1/5,1/2 .
+\]
+The division removes an exact common origin, permissible at \(x\ne0\); the top degree-fourteen terms cancel. Both primitive integer polynomials have degree twelve, retain leading residue \(726\) at \(1013\), and have gcd one there. Thus their degree-preserved characteristic-zero resultant is nonzero, excluding the fixed tuple. No actual tableau or moving parameter is reduced modulo a prime.
+
+With the clock already fixed, the two remaining cofactor entries, and hence the two nonzero normalized fourth reads, are uniquely determined by the consistent rank-two system. This does not identify any omitted clock in a different cut.
+
+Run the [standalone exact checker](dirk14-reverse-xi-third-linear-seventh-refund-replay.py) with `python -B` and no arguments. Independent replay reproduced stdout SHA-256 `7f474a692d9708cf0a74ccea5f018a66951c6b678f48dc8ce02fb40e198a5146`.

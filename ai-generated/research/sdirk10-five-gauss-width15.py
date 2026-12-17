@@ -1485,6 +1485,68 @@ def ap_distinct_regular_live_cuts(data,ga):
     return tuple(prod_nonzero(a,n) for a,n in ((r_guard,20),(w_guard,5),(lead,5),(cuts,20)))
 
 
+def three_distinct_zero_kappa_nonbinary_star():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,*_=K
+    zero=s(0)
+    def raw(x):
+        return x if x else zero
+    def box(x):
+        return x if x!=zero else []
+    def plus(x,y):
+        return box(a(raw(x),raw(y)))
+    def times(x,y):
+        return box(m(raw(x),raw(y)))
+    def sc(x,q0):
+        return box(m(raw(x),s(q0)))
+    def norm0(x):
+        return n(raw(x))
+    arith=(plus,times,sc,norm0,[s(1),(0,1)],raw)
+    ap,ps,neg,pm,pe,strict,strip,syl=ap_distinct_outer_polynomials(arith)
+    y,z,one=(2,1),(2,q(-1)),s(1)
+    roles=y,z,one
+    heights=(half,half),(half,q(-half)),s(-5*inv(16))
+    def interp(values):
+        ans=[]
+        for x,value in zip(roles,values):
+            P1,c=[one],one
+            for t in roles:
+                if x!=t:
+                    P1=pm(P1,[sc(t,-1),one])
+                    c=times(c,plus(x,sc(t,-1)))
+            ans=ap(ans,ps(P1,times(value,iv(raw(c)))))
+        return ans
+    T=pm([s(2),s(-4),one],[s(-1),one])
+    R,R1=strict(T),strict([[]]+T)
+    B=[s(-10*inv(3)),s(2)]
+    guard=norm0(pe(R,s(5*inv(3))))
+    assert guard and not pe(B,s(5*inv(3)))
+    A0=interp([times(sc(pe(R1,x),-1),iv(h)) for x,h in zip(roles,heights)])
+    A1=interp([times(pe(R,x),iv(h)) for x,h in zip(roles,heights)])
+    num=strip(ap(pm(B,ap(R1,neg([[]]+R))),neg(pm(R,ap(A0,[[]]+A1)))),roles)
+    receipt=[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        Pg=[box(s(c*ga**i)) for i,c in enumerate(P)]
+        U=interp([times(pe(Pg,x),iv(h)) for x,h in zip(roles,heights)])
+        hull=strip(ap(pm(B,Pg),pm(R,U)),roles)
+        assert len(hull)==4 and norm0(hull[-1])
+        repeat,fresh=[],[]
+        for t in gs:
+            v=s(t)
+            if t==1:
+                L=ap(pm(B,[pe(A0,v),pe(A1,v)]),ps(pm(num,[s(-1),s(-1)]),pe(B,v)))
+            else:
+                Ms=[plus(sc(pe(R,v),t-2),sc(pe(T,v),-1)),sc(pe(R,v),-1)]
+                L=ap(pm(B,[pe(R1,v),sc(pe(R,v),-1)]),pm(num,Ms))
+            (repeat if t==1 else fresh).append(syl(hull,L,3,5))
+        receipt.append((norm0(hull[-1]),prod_nonzero(repeat,1),prod_nonzero(fresh,4)))
+    assert len(receipt)==5
+    print("Width15 three distinct outsiders, two early, nonbinary zero-kappa STAR: p211")
+    print("B1-root payment, then 5 hull leads / 5 repeat / 20 fresh seventh:",guard,receipt)
+
+
 def ap_three_distinct_two_early_both_late():
     place(10079,(613,2326,5040,7754,9467))
     regular,clean_fourth,clean_fifth,both_clean=[],[],[],[]
@@ -2040,33 +2102,46 @@ def ap0_binary_gaussian_fifth(K,U,bh1,mm,B,Ct,v,w):
     return k,h5,j5
 
 
-def double_single_dead_binary_ap_zero_kh():
+def double_single_dead_binary_zero_kh(ap=True):
     place(211,(55,82,106,130,157))
     K=sqrt2_exact_coefficients()
     s,a,d,m,n,invk,evk,nk,lnk,shift=K
-    y,z,hy,hz,Q,U,bh,mm,mm2,B,_=zero_kappa_ap_models(K)
-    bh1=invk(bh)
+    if ap:
+        y,z,hy,hz,Q,U,bh,mm,mm2,B,_=zero_kappa_ap_models(K)
+        bh1=invk(bh)
+    else:
+        y,z=(2,1),(2,q(-1))
+        Q=[s(2),s(-4),s(1)]
+        U=[m(s(-half),c) for c in Q]
+        mm,bh1=nk(U),s(3*inv(4))
     result=[]
     for ga in nodes:
         gs=[q(x*inv(ga)) for x in nodes]
-        Ct={v:ap0_binary_fourth_coeff(K,U,bh1,mm,mm2,B,v) for v in gs}
+        if ap:
+            Ct={v:ap0_binary_fourth_coeff(K,U,bh1,mm,mm2,B,v) for v in gs}
         cuts=[]
         for v in gs:
             vv=s(v)
-            h4,j4=m(evk(mm,vv),bh1),d(s(0),evk(U,vv))
+            h4=m(evk(mm,vv),bh1)
+            j4=m(s(-1 if ap else -half),evk(U,vv))
             Jv=m(j4,invk(h4))
             for w in gs:
                 if w==v:
                     continue
                 ww=s(w)
-                _,h5,j5=ap0_binary_gaussian_fifth(K,U,bh1,mm,B,Ct,v,w)
+                if ap:
+                    _,h5,j5=ap0_binary_gaussian_fifth(K,U,bh1,mm,B,Ct,v,w)
+                else:
+                    assert q(3*v-2*w-1)
+                    h5,j5=m(evk(mm,ww),bh1),m(s(-half),evk(U,ww))
                 Jw=m(j5,invk(h5))
                 for alpha in (y,z):
                     cuts.append(n(d(m(d(vv,alpha),Jv,evk(Q,ww)),
                                     m(d(ww,alpha),Jw,evk(Q,vv)))))
         result.append(prod_nonzero(cuts,40))
     assert len(result)==5
-    print("Width15 dead binary AP double/single with zero pooled Kh at alpha: p211")
+    mode="AP" if ap else "STAR"
+    print(f"Width15 dead binary {mode} double/single with zero pooled Kh at alpha: p211")
     print("200 two-Gaussian/old-outsider contrast norms by diagonal:",result)
 
 
@@ -2117,6 +2192,227 @@ def double_single_dead_binary_nonzero_kh_two_dirty():
         receipt.append(branch)
     print("Width15 dead binary AP/STAR with two dirty and nonzero pooled Kh: p211")
     print("100 AP and 100 STAR terminal exterior contrasts by diagonal:",receipt)
+
+
+def binary_high_kh_linear(K,A,V):
+    s,a,d,m,n,iv,*_=K
+    R=[row[:]+[c] for row,c in zip(A,V)]
+    assert len(R)==len(V) and all(len(row)==len(V)+1 for row in R)
+    for i in range(len(R)):
+        j=next(j for j in range(i,len(R)) if n(R[j][i]))
+        z=iv(R[j][i])
+        R[j],R[i]=R[i],[m(c,z) for c in R[j]]
+        for j in range(len(R)):
+            if j!=i and R[j][i]!=s(0):
+                z=R[j][i]
+                R[j]=[d(c,m(z,b)) for c,b in zip(R[j],R[i])]
+    return [row[-1] for row in R]
+
+
+def binary_high_kh_fit(K,X,V):
+    s,a,d,m,n,iv,*_=K
+    rows=[]
+    for x in X:
+        row=[s(1)]
+        for _ in X[1:]:
+            row.append(m(row[-1],x))
+        rows.append(row)
+    return binary_high_kh_linear(K,rows,V)
+
+
+def binary_high_kh_distinct_one_dirty(ap):
+    place(1579,(403,772,790,808,1177))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,evk,nk,lnk,shift=K
+    Z,O=s(0),s(1)
+    if ap:
+        y,z,hy,hz,Q,U,bh,mm,mm2,B,_=zero_kappa_ap_models(K)
+        bi=iv(bh)
+    else:
+        y,z=(2,1),(2,q(-1))
+        hy,hz=(half,half),(half,q(-half))
+        U=[s(-1),s(2),s(-half)]
+        mm,bi=nk(U),s(3*inv(4))
+    receipts=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        xs=[s(q(x*inv(ga))) for x in nodes]
+        G=[s(c*ga**j) for j,c in enumerate(P)]
+        bank=[[] for _ in range(7)]
+        if ap:
+            Ct={v[0]:ap0_binary_fourth_coeff(K,U,bi,mm,mm2,B,v[0]) for v in xs}
+        for v in xs:
+            hv=m(evk(mm,v),bi)
+            jv=m(s(-1 if ap else -half),evk(U,v))
+            for w in xs:
+                if w==v:
+                    continue
+                if ap:
+                    _,hw,jw=ap0_binary_gaussian_fifth(K,U,bi,mm,B,Ct,v[0],w[0])
+                else:
+                    assert q(3*v[0]-2*w[0]-1)
+                    hw,jw=m(evk(mm,w),bi),m(s(-half),evk(U,w))
+                Jv,Jw=m(jv,iv(hv)),m(jw,iv(hw))
+                R=binary_high_kh_fit(K,(y,z,v,w),(hy,hz,hv,hw))
+                MR=nk(R)
+                C=lnk(y,m(evk(MR,y),iv(hy)),z,m(evk(MR,z),iv(hz)))
+                dj=m(d(evk(MR,v),m(evk(C,v),hv)),iv(jv))
+                for rho in [None]+xs:
+                    if rho is None:
+                        A=lnk(v,Jv,w,Jw)
+                        other=None
+                    else:
+                        AA=lnk(y,m(evk(G,y),iv(m(hy,d(rho,y)))),
+                               z,m(evk(G,z),iv(m(hz,d(rho,z)))))
+                        if rho not in (v,w):
+                            bank[0].append(n(d(m(Jv,evk(AA,w)),m(Jw,evk(AA,v)))))
+                            continue
+                        other,Jother=(w,Jw) if rho==v else (v,Jv)
+                        hr,jr=(hv,jv) if rho==v else (hw,jw)
+                        A=[m(Jother,iv(evk(AA,other)),c) for c in AA]
+                        Jr=d(jr,m(evk(A,rho),hr))
+                        bank[0].append(n(m(Jother,Jr)))
+                    B0=[a(f,m(dj,g)) for f,g in zip(C,A)]
+                    bank[1].extend(n(evk(B0,x)) for x in ((y,z,v,w) if rho is None else (y,z,other)))
+                    for t in xs:
+                        if t in ((v,w) if rho is None else (other,)):
+                            continue
+                        S=nk(shift(R,t[0]))
+                        for raw in ((False,True) if t==rho else (False,)):
+                            if raw:
+                                # The second dead rho column uses its actual normalized difference.
+                                D=m(s(-1),evk(B0,t),iv(dj))
+                                hh,ff=O,O
+                            else:
+                                hh=m(evk(MR,t),iv(evk(B0,t)))
+                                ff=d(hh,evk(R,t))
+                                bank[2].append(n(m(hh,ff,evk(B0,t))))
+                            if rho is None:
+                                points=(v,w,t)
+                                Hs=(hv,hw,hh)
+                                MP=binary_high_kh_fit(K,points,[Z,Z,m(s(-1),ff,iv(hh))])
+                                NP=binary_high_kh_fit(K,points,[m(evk(S,x),iv(h)) for x,h in zip(points,Hs)])
+                            else:
+                                def row(x,h,j):
+                                    return [h,m(x,h),m(x,x,h),evk(G,x),j]
+                                mat=[row(y,hy,m(s(-1),evk(A,y),hy)),
+                                     row(z,hz,m(s(-1),evk(A,z),hz)),
+                                     row(v,hv,Jr if rho==v else Z),row(w,hw,Jr if rho==w else Z)]
+                                mat+=[[O,t,m(t,t),Z,D] if raw else row(t,hh,Z)]
+                                mf=binary_high_kh_linear(K,mat,[Z]*4+[m(s(-1),ff)])
+                                ns=binary_high_kh_linear(K,mat,[evk(S,x) for x in (y,z,v,w)]+[Z if raw else evk(S,t)])
+                                MP,NP=mf[:3],ns[:3]
+                            repeats=(y,z,v,w,t) if rho is None else ((y,z,other) if raw else (y,z,other,t))
+                            bank[3].extend(n(evk(NP,x)) for x in repeats)
+                            if raw:
+                                bank[4].append(n(evk(S,t)))  # Sole active rho; h=J=0.
+                            elif rho is not None and t!=rho:
+                                # Row seven rho: the old physical profile is a known solution.
+                                MR2=nk(MR)
+                                ts=binary_high_kh_linear(K,mat,[evk(MR2,x) for x in (y,z,v,w,t)])
+                                beta=d(d(rho,t),s(2))
+                                rows=[(a(O,d(evk(MP,rho),m(beta,evk(B0,rho)))),d(mf[4],m(beta,dj))),
+                                      (evk(NP,rho),ns[4]),(evk(ts[:3],rho),ts[4])]
+                                pivots=[n(d(m(A0,B1),m(A1,B0x))) for i,(A0,A1) in enumerate(rows)
+                                        for B0x,B1 in rows[i+1:]]
+                                bank[5].append(next((f for f in pivots if f),0))
+                            for x in xs:
+                                if x in (v,w,t):
+                                    continue
+                                beta=d(d(x,t),s(2))
+                                V=a(O,d(evk(MP,x),m(beta,evk(B0,x))))
+                                F=d(evk(R,x),m(beta,evk(MR,x)))
+                                bank[6].append(n(d(m(F,evk(NP,x)),m(evk(S,x),V))))
+        receipts.append(tuple(prod_nonzero(y,nm) for y,nm in zip(bank,(100,200,220,1060,40,120,600))))
+    assert len(receipts)==4
+    return receipts
+
+
+def binary_high_kh_repeated_star_one_dirty():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,evk,nk,lnk,shift=K
+    O,Z=s(1),s(0)
+    y,z=(2,1),(2,q(-1))
+    hy,hz=(half,half),(half,q(-half))
+    Q=[s(2),s(-4),O]
+    T=shift(Q,1)
+    mT=nk(T)
+    mu2=nk(mT)
+    P0=[s(-inv(6)),s(1),s(-5*inv(12))]
+    mP0=nk(P0)
+    B=lambda x:d(m(s(2),x),s(10*inv(3)))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        xs=[s(q(x*inv(ga))) for x in nodes]
+        G=[s(c*ga**i) for i,c in enumerate(P)]
+        A=lnk(y,m(evk(G,y),iv(m(hy,d(O,y)))),z,m(evk(G,z),iv(m(hz,d(O,z)))))
+        A=[m(iv(evk(A,O)),c) for c in A]
+        mate=[m(s(-1),B(x),iv(evk(A,x))) for x in (y,z)]
+        bank=[[] for _ in range(6)]
+        bank[0].extend(n(d(b,s(4*inv(3)))) for b in mate)
+        for t in xs:
+            if t==O:
+                continue
+            mt=evk(mT,t)
+            S=nk(shift(T,t[0]))
+            c0=m(s(-1),evk(mT,O))
+            mat=[[O,x,m(x,x),m(evk(G,x),iv(h))] for x,h in ((y,hy),(z,hz))]
+            mat+=[[O,O,O,Z],[O,t,m(t,t),Z]]
+            def fit(left,a0,h_slope=Z):
+                c=m(left[2],iv(c0)) if h_slope==Z else s(4*inv(5))
+                vals=[a(m(g,iv(h)),m(c,a0,evk(A,x))) for g,h,x in zip(left,(hy,hz),(y,z))]
+                vals+=[a(h_slope,m(c,d(a0,s(4*inv(3))))),
+                       m(s(-1),left[3],iv(mt),a(B(t),m(a0,evk(A,t))))]
+                return binary_high_kh_linear(K,mat,vals)[:3]
+            X=(y,z,O,t)
+            Mval=[Z]*3+[m(s(-1),evk(T,t))]
+            Nval=[m(s(-1),evk(S,x)) for x in X]
+            Tval=[m(s(-1),evk(mu2,x)) for x in X]
+            pairs=[[fit(V,k) for k in (Z,O)] for V in (Mval,Nval,Tval)]
+            def affine(pair,x):
+                u,v=[evk(R,x) for R in pair]
+                return [u,d(v,u)]
+            bank[1].extend(n(evk(S,x)) for x in (O,t))
+            for xi in (y,z):
+                b,c=affine(pairs[1],xi),affine(pairs[2],xi)
+                bank[2].append(n(d(m(b[0],c[1]),m(b[1],c[0]))))
+            for x in xs:
+                if x in (O,t):
+                    continue
+                b0,b1=affine(pairs[1],x)
+                M0,M1=affine(pairs[0],x)
+                beta=d(d(x,t),s(2))
+                V0,V1=d(M0,m(beta,B(x))),d(M1,m(beta,evk(A,x)))
+                C=d(m(beta,evk(mT,x)),evk(T,x))
+                N0=evk(S,x)
+                D0,D1=a(m(C,b0),m(N0,V0)),a(m(C,b1),m(N0,V1))
+                bank[3].extend(n(a(D0,m(D1,j))) for j in mate)
+                a0=m(s(-1),D0,iv(D1))
+                hn=a(b0,m(b1,a0))
+                ht=m(s(-1),mt,iv(a(B(t),m(a0,evk(A,t)))))
+                hx=m(s(-1),N0,iv(hn))
+                jt,jx=m(a0,evk(A,t),ht),m(a0,evk(A,x),hx)
+                bank[4].append(n(m(D1,hn,evk(T,t))))
+                def base_Nj(x,h,j):
+                    return a(a(evk(mP0,x),m(s(4*inv(3)),j)),m(s(-10*inv(9)),h))
+                theta=m(d(d(jt,m(s(4*inv(3)),ht)),evk(P0,t)),iv(evk(T,t)))
+                coeff=fit([Z]*3+[base_Nj(t,ht,jt)],a0,s(2*inv(3)))
+                actual=a(base_Nj(x,hx,jx),m(theta,a(evk(mT,x),m(a(B(x),m(a0,evk(A,x))),hx))))
+                bank[5].append(n(d(actual,m(evk(coeff,x),hx))))
+        receipt.append(tuple(prod_nonzero(z,nm) for z,nm in zip(bank,(2,8,8,24,12,12))))
+    assert len(receipt)==4
+    return receipt
+
+
+def double_single_dead_binary_nonzero_kh_one_dirty():
+    print("Width15 dead binary one dirty, nonzero pooled Kh: distinct AP/STAR p1579")
+    print("AP:",binary_high_kh_distinct_one_dirty(True))
+    print("STAR:",binary_high_kh_distinct_one_dirty(False))
+    print("Repeated STAR mate/scale/slopes/cross/lift/Nj at p211:",binary_high_kh_repeated_star_one_dirty())
 
 
 def zero_kappa_ap_binary():
@@ -3001,10 +3297,14 @@ elif "--double-single-outsider-zero-kappa-repeat-fifth" in argv[1:]:
     double_single_zero_kappa_repeat_fifth()
 elif "--double-single-outsider-dead-nonbinary-star-nonzero-kh" in argv[1:]:
     double_single_dead_nonbinary_star_nonzero_kh()
+elif "--double-single-outsider-dead-binary-nonzero-kh-one-dirty" in argv[1:]:
+    double_single_dead_binary_nonzero_kh_one_dirty()
 elif "--double-single-outsider-dead-binary-nonzero-kh-two-dirty" in argv[1:]:
     double_single_dead_binary_nonzero_kh_two_dirty()
 elif "--double-single-outsider-dead-binary-ap-zero-kh" in argv[1:]:
-    double_single_dead_binary_ap_zero_kh()
+    double_single_dead_binary_zero_kh()
+elif "--double-single-outsider-dead-binary-star-zero-kh" in argv[1:]:
+    double_single_dead_binary_zero_kh(ap=False)
 elif "--zero-kappa-ap-binary" in argv[1:]:
     zero_kappa_ap_binary()
 elif "--zero-kappa-ap-nonbinary" in argv[1:]:
@@ -3013,6 +3313,8 @@ elif "--ap-both-early-regular-fresh" in argv[1:]:
     ap_both_early_regular_fresh()
 elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
+elif "--three-distinct-outsiders-zero-kappa-nonbinary-star" in argv[1:]:
+    three_distinct_zero_kappa_nonbinary_star()
 elif "--three-distinct-outsiders-two-early" in argv[1:]:
     ap_three_distinct_two_early_both_late()
 elif "--ap-both-late-clean-clean" in argv[1:]:

@@ -233,3 +233,49 @@ At the prime 211 the shifted quintic has the simple split nodes \(55,82,106,130,
 
 
 Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --seven-weighted-dirty-one-clean-head` from the repository root. The independent replay exits zero with assertions, no stderr, and stdout SHA-256 `02b3395522a2d14af626718cf9f56a161cb1cb78bee9c673a0768d6f96a5b2e3`.
+
+
+## Seven weighted dirty labels: a central clean stage cannot split exactly one pair
+
+**Result.** In the real strict order-ten width-fifteen seven-weighted-dirty census, suppose there is one clean physical stage, in row 8. The fourteen dirty stages are seven pairs at distinct numerical labels, each with two unequal nonzero actual quadratic defects. A pair is split if one of its rows precedes the clean stage and one follows it. Then **at least three pairs split**. The clean Gaussian clock can be separate or equal to one of the dirty labels. The older general unique-zero theorem supplies row 8 regardless of the dirty clock count, but this proof needs only the literal central position. It does not address the all-dirty exceptional triple or exclude all widths 15 or 16.
+
+### Three necessary pure equations, independent of the dirty values
+
+Fix the clean abscissa \(a\), its Gauss mass \(w\), and \(\gamma=w/2\) from the actual grade-four clean pulse. Normalize to diagonal one and write \(X=c/\gamma\) for the forward normalized clock, \(\lambda=1/\gamma=2/w\), \(t=a/\gamma\), and \(X^-=\lambda-X\) for the actual reflected clock. These are the true reverse normalized quantities by the all-weighted reflection lemma; alternatively the pure reverse clean moments and chronological head identities are already paid in the tracked sole-clean-head proof without invoking full ordinary reflection. The same real Gauss weight occurs at \(1-a\). In each orientation the literal first three stages are dirty, have three distinct clocks, and have one of the two chronological head types
+\[
+                (1,1+u,3-u)\quad\hbox{or}\quad(1,1+u,1+2u)
+\]
+with the orientation's own gap \(u\). These statuses are about actual first rows, not a numerical sort; no tap equality or defect division is used below.
+
+The number of split pairs is odd, because there are seven dirty rows on either side. If exactly one pair splits, each side has three complete pairs and one row from the split pair. Thus there are exactly four distinct dirty predecessor labels in either orientation, and their union consists of seven labels. For one orientation let \(t'\) be its clean clock, let \(T(X)\) be the monic cubic hull of its first three clocks, and put
+\[
+ \Phi_{t'}(h)=\int_0^{t'}h(X)\,dX-h(t'),\qquad
+ F=\Phi_{t'}(T),\qquad W=\Phi_{t'}(XT).
+\]
+The pure clean strict read through degree four is \(\Phi_{t'}\), including the actual diagonal subtraction. If \(z\) is the fourth distinct predecessor clock, \((X-z)T\) vanishes at every predecessor row, including all repeats. Therefore \(W=zF\). Both \(F,W\) have degree at most two in the gap, since the first head clock is constant and the other two affine. They are coprime with full cap at every fixed clean Gauss node, in both head types. This is the existing graph unit check; the new replay also checks it at its own split prime. Hence the actual \(F\ne0\).
+
+In physical forward coordinates write the four forward labels as numerator/denominator pairs \(A_i=(n_i,e_i)\), \(i=0,1,2,3\): the three literal head clocks over \(1\), then \((W,F)\). Write the four reversed labels similarly, but use \((n,e)\mapsto(\lambda e-n,e)\) to return each to physical forward coordinates, giving \(B_j=(m_j,f_j)\). Denote the backward gap by \(v\) and the forward one by \(u\). For the unique shared label role \((i,j)\) necessity gives \(E=n_if_j-m_je_i=0\). The role \((0,0)\) would give \(\lambda=2\), impossible since \(0<w<1\) (or check its unit there). Removing only its duplicate forward factor, form the polynomial
+\[
+ H(X)=\prod_{k\ne i}(e_k X-n_k)\prod_{\ell=0}^3(f_\ell X-m_\ell).
+\]
+On a physical candidate \(H\) is a nonzero scalar multiple of the union hull; no quotient by a physical clock difference was taken. Since \(H\) vanishes at all fourteen dirty rows, exact original quadrature through degree nine gives two further necessary equations:
+\[
+              M_k=\int_0^\lambda X^k H(X)\,dX-2t^k H(t)=0,\qquad k=0,1.
+\]
+The coefficient \(2\) is \(\lambda w\), not a normalized individual tap. The formula remains valid if \(t\) itself is a dirty label, in which case \(H(t)=0\). In particular these are pure quadrature equations; no assumption on the two signs within a pair, dirty-defect interpolation, or a mixed forward–adjoint product is needed.
+
+### Projective retention with only fixed coefficient data
+
+Put \(d=(0,1,1,2)\). The exact bidegree cap in \((u,v)\) is \((d_i,d_j)\) for \(E\) and \((4-d_i,4)\) for each \(M_k\): each factor for an old clock has gap degree at most its entry of \(d\), and the cleared fourth label has cap two. Integration in \(X\) adds no gap power. Bihomogenize each equation to its indicated cap in \(\mathbb P^1_u\times\mathbb P^1_v\). No top degree has to survive at any actual \(u,v\).
+
+At \(p=10079\) the shifted quintic \(252X^5-630X^4+560X^3-210X^2+30X-1\) has unit leader and simple split roots \((613,2326,5040,7754,9467)\). The five mass values are integrals of their cardinal polynomials, using only Gauss differences and small integer denominators, and are units in the replay. Thus all fixed coefficients of \(E,M_0,M_1\) are integral locally at this place for every choice of \(a\). The coprimality of the auxiliary \(F,W\) check lifts by their full degree-two caps. No unknown gap, fourth clock, or tableau coefficient was assumed integral.
+
+In each of the 300 nontrivial cases (five nodes, four ordered head-type pairs, fifteen shared-label roles), the replay cuts all four projective residue charts:
+* At finite \(u,v\), the three pairwise Sylvester resultants in \(v\) have gcd 1 as polynomials in \(u\). Their degrees are the degrees of the polynomials over the residue polynomial ring before evaluating \(u\); each pair has at least one polynomial of positive \(v\)-degree. A simultaneous finite root forces every such determinant to vanish even if the leading terms drop at that \(u\).
+* For \(u=\infty\) or \(v=\infty\) separately, the proper top-coefficient polynomials in the other variable have gcd 1. The top coefficients are taken at the exact proved caps, not at opportunistically smaller residue degrees. At the double infinity the vector of top bidegree coefficients is nonzero.
+
+If a characteristic-zero point of the equations existed, the same polynomial system with its algebraic Gauss coefficients would have an algebraic point: a solution over any extension makes the ideal proper, and over the algebraic closure a proper affine ideal has a point. Choose a finite extension containing its coordinates and extend the place over \(p\). Scale independently each homogeneous pair of gap coordinates so at least one coordinate is a unit and both are integral. Its reduction is a point of the same bihomogeneous equations in one of the four residue charts over a residue extension. All four were excluded as polynomial cuts, not just on \(\mathbb F_p\)-rational roots. Thus there is no characteristic-zero solution. With the odd split count, the remaining central incidences are \(3,5,7\).
+
+### Exact replay and boundary
+
+Run the [shared checker](sdirk10-five-gauss-width15.py) with `--seven-weighted-dirty-central-one-split` and assertions enabled. The independent replay exited zero with empty stderr and matched the expected 173-byte output (SHA-256 `b63a81e4a95f5d8da0e3802f475a56fc7fc44ae64ec2ee0b318ac34e9443f167`). The four ordered old/graph position counts are \((160,60,60,20)\). The default and previous sole-clean-head outputs are unchanged.

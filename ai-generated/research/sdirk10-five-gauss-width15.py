@@ -5717,6 +5717,88 @@ def seven_weighted_dirty_one_clean_head():
     print("p211: 5 endpoint weights and 10/10 full graph/strict cross pairs:",
           tuple(prod_nonzero(L,n) for L,n in ((radau,5),(graph,20),(dirty,20))))
 
+def seven_weighted_dirty_central_one_split():
+    from itertools import combinations, product
+    from sympy import GF
+    from sympy.polys.rings import ring
+
+    place(10079,(613,2326,5040,7754,9467))
+    R,v,u=ring("v,u",GF(p))
+    U,_=ring("u",GF(p))
+    V,_=ring("v",GF(p))
+    # Scalar polynomials in the physical normalized X, with coefficients in R.
+    def hull(factors):
+        out=[R.one]
+        for a,b in factors:
+            out=[a*x+b*y for x,y in zip(out+[R.zero],[R.zero]+out)]
+        return out
+    def integral(F,t,k=0):
+        return sum((c*pow(t,i+k+1,p)*inv(i+k+1)
+                    for i,c in enumerate(F)),R.zero)
+    def model(F,t):
+        return integral(F,t)-ev(F,t)
+    def head(z,ap,t,reflect=None):
+        xs=[R.one,1+z,1+2*z if ap else 3-z]
+        T=hull([(-x,R.one) for x in xs])
+        F,W=model(T,t),model([R.zero]+T,t)
+        coord=0 if z==v else 1
+        bank=V if coord==0 else U
+        read=lambda A:bank.from_dict({(e[coord],):c for e,c in A.items()})
+        assert F.degree(coord)==W.degree(coord)==2 and read(F).gcd(read(W)).degree()==0
+        marks=[(x,R.one) for x in xs]+[(W,F)]
+        if reflect is not None:
+            marks=[(reflect*d-n,d) for n,d in marks]
+        return marks
+    def leading(A,coord,d,bank):
+        return bank.from_dict({(e[1-coord],):c for e,c in A.items() if e[coord]==d})
+    def gcds(bank,L):
+        g=bank.zero
+        for f in L:
+            g=g.gcd(f)
+        return g
+    d=(0,1,1,2)
+    roles=[0]*4
+    for a in nodes:
+        L=[1]
+        for t in nodes:
+            if t!=a:
+                L=mul(L,[q(-t),1])
+        w=q(sum(c*inv(j+1) for j,c in enumerate(L))*inv(ev(L,a)))
+        length=q(2*inv(w))
+        t=q(a*length)
+        assert length!=2
+        for ap,bp in product((False,True),repeat=2):
+            A,B=head(u,ap,t),head(v,bp,q(length-t),length)
+            for i,j in product(range(4),repeat=2):
+                if i==j==0:
+                    continue
+                n,e=A[i]
+                m,f=B[j]
+                E=n*f-m*e
+                H=hull([(-n0,d0) for k,(n0,d0) in enumerate(A) if k!=i]
+                       +[(-n0,d0) for n0,d0 in B])
+                polys=[E]+[integral(H,length,k)-2*ev(H,t)*pow(t,k,p) for k in (0,1)]
+                caps=[(d[i],d[j])]+[(4-d[i],4)]*2
+                assert E and all(F.degree(0)>0 for F in polys[1:])
+                assert all(F.degree(1)<=m and F.degree(0)<=n
+                           for F,(m,n) in zip(polys,caps))
+                # Eliminate v only in the finite residue chart. At least one
+                # polynomial has positive v-degree in each pair.
+                assert gcds(U,[U.from_dict(dict(F.resultant(G)))
+                               for F,G in combinations(polys,2)]).degree()==0
+                # u=infinity, then v=infinity, then both. Use characteristic-
+                # zero caps, not the degree actually seen after specialization.
+                assert gcds(V,[leading(F,1,m,V)
+                               for F,(m,n) in zip(polys,caps)]).degree()==0
+                assert gcds(U,[leading(F,0,n,U)
+                               for F,(m,n) in zip(polys,caps)]).degree()==0
+                assert any(F.get((n,m),0) for F,(m,n) in zip(polys,caps))
+                roles[2*(i==3)+(j==3)]+=1
+    assert roles==[160,60,60,20]
+    print("Width15 seven weighted dirty labels, central sole clean: one split pair excluded")
+    print("p10079: all four projective charts cut in each of 300 roles (old/graph:",tuple(roles),")")
+
+
 if "--three-distinct-outsiders-three-early-ap-regular-repeated-gauss-fourth" in argv[1:]:
     ap_three_early_repeated_gaussian_fourth()
 elif "--three-distinct-outsiders-three-early-ap-clean-complement-gauss-fourth" in argv[1:]:
@@ -5858,5 +5940,7 @@ elif "--three-distinct-outsiders-three-early-ap-clean-third-exterior-fourth" in 
     ap_three_early_exterior_clean_third()
 elif "--three-distinct-outsiders-three-early-ap-clean-exterior-fourth" in argv[1:]:
     ap_three_early_exterior_clean_fourth()
+elif "--seven-weighted-dirty-central-one-split" in argv[1:]:
+    seven_weighted_dirty_central_one_split()
 else:
     five_gauss()

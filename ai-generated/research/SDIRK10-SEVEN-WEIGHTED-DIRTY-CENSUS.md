@@ -331,3 +331,101 @@ The 360 exact cases have 95 incompatible linear spacings, 15 full old matches re
 The ten fourth-product comparisons occur at the central clean node. The first-three statement and the fourth-set statement are both covered. For example, when exactly three pairs split, at least one of the two literal first-three banks contains a member of a complete same-side pair; otherwise both banks would use the same three split labels. No stronger split-count exclusion is made.
 
 Run the [shared checker](sdirk10-five-gauss-width15.py) with `--seven-weighted-dirty-paired-head-mismatch` and assertions enabled. Independent exact replay exited zero with empty stderr and matched the expected output (SHA-256 `483a43f4ce52842bfa84081b82b8f42c54e4ed00466e62f678c4c8ddcc83c8c2`). This is a written proof with an exact replay, not a Lean stage theorem.
+
+
+## The seven-weighted-dirty sole-clean census is impossible at strict SDIRK10 width fifteen
+
+**Result.** A real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten with exactly seven weighted dirty numerical labels cannot have an exceptional fibre containing a clean physical stage. In that limb of the signed census the fourteen dirty stages are seven unequal-defect pairs and the clean stage is unique. We exclude the limb for all actual chronological head types, all split counts, and also when the clean clock is one of the dirty labels. The separate **all-dirty exceptional triple** is not excluded. No new unrestricted width bound or Lean certificate is claimed.
+
+### Genuine scalar data used in every case
+
+Use the already tracked seven-label signed census and the general central-singleton theorem. The clean stage is physical eight, at shifted five-point Gauss node \(a\) of weight \(w_a\), with common diagonal \(\gamma=w_a/2\). All individual weights are nonzero. In the forward diagonal-one coordinate \(X=c/\gamma\) write \(\lambda=1/\gamma\); the opposite actual clock is \(\lambda-X\). Let \(\mathcal G\) be the four retained Gauss nodes in \(X\), with their original weights, and \(r\) their monic hull. Define \(\mu^\circ(f)=\sum_{\alpha\in\mathcal G}w_\alpha f(\alpha)\). Every dirty pair has product \(\rho r(X)\) and sum \(S(X)\) with \(\rho\ne0,\deg S\le2\), using original **doubled diagonal-one** defects. These come from the signed census; no retained Gauss node is a dirty label. The actual normalized weighted adjoint is valid by the all-weighted reflection theorem. Its doubled defect in unreversed stage coordinates is the original doubled defect divided by one nonzero \(\tau\): the original \(qM=q(I-C)^2-2q(I-C)A\) makes the adjoint weighted defect a nonzero common multiple of \(qG\) in the one-dimensional grade-seven annihilator. Thus for a true cross-head matched clock, the two independently normalized defects have product \((\rho/\tau)r\). Do not equate the two normalizations.
+
+The first three actual dirty clocks in each orientation are distinct and literal STAR \(1,1+u,3-u\), or literal AP \(1,1+u,1+2u\). Put \(k=1+2u-u^2\), \(H=-2+u+4u^2-u^3\), \(D_3=4u^3-12u^2+3u+2\). The true doubled-defect interpolant in the local variable is \(U=U_n/H_0\), with
+\[
+ U_*=-2+4X-X^2,\qquad
+ (H_0,U_n)=(1,U_*)\ {\rm STAR},\quad
+ (H,HU_*+2(3u-2)(X-1)(X-1-u))\ {\rm AP}.
+\]
+The numerator reads are \((1,k,k)\) and \((H,kH,-kD_3)\). All local divisors used here are nonzero on the actual head.
+
+Let \(V=N/D\) be the quadratic interpolation of \(r_\pm\) divided by the true locally normalized doubled defect at that orientation's three old clocks; \(r_+(X)=r(X)\), \(r_-(X)=r(\lambda-X)\) in the respective local variables. There is a small polynomial provider with no variable divisions after the following exact cancellations:
+* STAR: \(Q_k=X^2-4X+k+2\), divide \(r_\pm=Q_k W+R\) monically, and take \(D=k,\ N=R+[r_\pm(1)+W(1)]Q_k\). At the moving roots the value is \(r_\pm/k\); at \(1\) it is \(r_\pm(1)\), because \(Q_k(1)=k-1\). The coefficient cap in the gap for \(N\) is two: written as \(r_\pm+[r_\pm(1)+W(1)-W(X)]Q_k\), the difference \(W(1)-W(X)\) is independent of \(k\).
+* AP: denote \(x_j=1+ju\), \(Q_{ij}=(X-x_i)(X-x_j)\). Take \(D=2kD_3\) and
+\[
+ N=\frac{kD_3\,r_\pm(1)Q_{12}-2D_3\,r_\pm(x_1)Q_{02}-H\,r_\pm(x_2)Q_{01}}{u^2}.
+\]
+Literal Lagrange interpolation proves this gauge. The numerator's constant and linear coefficients in \(u\) vanish identically: \(kD_3=2+7u+O(u^2)\), \(-2D_3=-4-6u+O(u^2)\), \(-H=2-u+O(u^2)\); also \(r_\pm(1+ju)=r_0+jr_1u+O(u^2)\), and the linear clock-hull coefficients are \(-3(X-1),-2(X-1),-(X-1)\). Thus the monic \(u^2\) division is exact over the coefficient field; \(N\) has gap cap six. No inference from a residue root of a head divisor is used.
+
+Write all forward and opposite fitted functions thereafter in the same physical \(X\) coordinate. The genuine quadratic sum, on its three old labels per end, gives the polynomial identity
+\[
+      S=U_++\rho V_+ =\tau U_-+(\rho/\tau)V_-.
+\]
+The true literal fourth also obeys \(B(X)G_4=(J-I)U(X)\) in its local coordinates, with \(G_4\) the actual doubled defect, \(J\) the integral from zero, \(h=1+(X-1)/k,\ d=2(X+h)/3,\ B=h-1-U_1/2-U_2d/2\). This is the strictly lower part of the genuine \(g-U(X)/2\) advance; all three previous inputs vanish. No fourth tap or a possibly zero \(B\) is divided.
+
+### The incidence of the two literal triples
+
+**Three matches** are already impossible by the tracked paired first-four mismatch's first-three statement (including both repeated fourths). Use its existing coefficient test, not its fourth-stage conclusion, in the next case.
+
+**Two matches.** The existing paired-head check fixes the two gaps by two genuine affine equalities; singular spacings are rejected by the augmented rows. Testing just the product relation on the two shared old clocks leaves ten exact rational frames, all at \(a=1/2\). The common matcher now has an optional collector solely for these roles, before its previous fourth cross; every historical mode is unchanged. Let \(D_4\) be the hull of the four known distinct dirty labels in one retained frame. The missing three labels have a monic cubic hull \(K_3\). The three exact quadrature equations \(\mu^\circ(X^j D_4K_3)=0,\ j=0,1,2\), determine its three lower coefficients; the exact rational determinant is nonzero in every frame. They test actual total degree seven through nine even if one dirty label equals the clean clock.
+
+Either shared old pair pays \(b=\rho/\tau\) by its actual product divided by \(r\) at that known label. On a forward-known label with doubled defect \(G\), the genuine sum value is \(G+\tau b r/G\); on an opposite-known label with local defect \(G\), it is \(b r/G+\tau G\). Interpolate the four sums as \(S_0+\tau S_1\), each term cubic by ordinary interpolation. Its cubic coefficient must vanish; the coefficient from \(S_1\) is an exact nonzero pivot in all ten frames, fixing \(\tau\), and then \(S,\rho=\tau b\). The two shared labels already use both actual dirty copies, so neither can be the next forward fourth. The two other old labels give an actual mate whose genuine fourth row comparison is nonzero. A new fourth at a root of \(K_3\) also fails: substitute the true fourth identity homogeneously into \(G_4^2-SG_4+\rho r=0\) and take the exact rational gcd with \(K_3\). It is one in all ten frames. There is no recovery by dividing \(B\).
+
+**One match.** Each of eight initial/moving shared-label roles determines one head gap as an affine function of the other, \(z\); \((0,0)\) is impossible because the physical end labels differ. Let \(D_5\) be the hull of the five actual different old labels, omitting only the already matched duplicate. The missing two labels have a monic quadratic hull. Mark its product with \(D_5\) by \(1,X,X^2\) in the deleted-clean quadrature. A necessary equation is the Hankel determinant
+\[
+        Q(z)=\det(m_{i+j})_{0\le i,j\le2}=0,\qquad
+                  m_j=\mu^\circ(X^jD_5).
+\]
+The characteristic-zero cap is six if the shared role is initial on either side (only two affine factors vary), and nine otherwise (each end's moving factors vary, but one duplicate factor was omitted, leaving at most three). There are four lower-cap centered roles: a shared initial clock matches the opposite AP third. The fixed other old clocks then make \(D_5\), in centered \(Y=2c-1\), a scalar multiple of \((Y^2-E^2)Y(Y^2+A(z)Y+t(z))\), \(E=161/225\). Under the even deleted-center measure the even-parity Hankel entries are proportional to \(A(z)\), of gap degree zero for the variable STAR head or one for variable AP, while odd-parity entries have degree at most two through \(t(z)\). Each determinant term uses at most two odd-parity entries. The exact caps become four and five, respectively. The fixed affine coordinate change of the Hankel matrix does not affect gap degrees.
+
+One old pair with physical label \(s\) and product \(p_0\) of the two **numerators** of its local defects pays \(b=\rho/\tau=p_0/[H_+H_-r(s)]\). The true sum identity becomes \(U_+-b V_-=\tau(U_--b V_+)\). Without any variable division, its necessary polynomial wedge is the dependence of the coefficient rows of
+\[
+        r(s)H_-D_- U_{n,+}-p_0 N_-,\qquad
+        r(s)H_+D_+ U_{n,-}-p_0 N_+.
+\]
+At the split prime 10079, all 160 \(Q\)'s have the indicated full caps, and each is coprime to the three wedge minors jointly. The full caps and unit leading coefficients make any characteristic-zero root \(z\) integral at an extension of the matching Gauss place. Its true polynomial comparisons would reduce jointly to a root in a residue extension, impossible. No deflation or reduction of an unguarded denominator is used.
+
+### Disjoint triples: one common projection
+
+Six distinct literal old labels have hull \(D_6\), and \(s\) is the seventh dirty label. The three exact moments of the complete hull give \(m_{j+1}=s m_j,\ j=0,1,2,\ m_j=\mu^\circ(X^jD_6)\). Use the three pairwise minors \(F_0=m_0m_2-m_1^2,\ F_1=m_0m_3-m_1m_2,\ F_2=m_1m_3-m_2^2\). In the oriented gaps \(u,v\), \(D_6\) has bidegree at most \((2,2)\) (two moving factors on each side), so each \(F_i\) has bidegree at most \((4,4)\).
+
+Let \(C_0,\ldots,C_3\) be the signed cofactors of the three coefficient rows of \((U_{n,+},N_+,-U_{n,-},-N_-)\). The genuine sum identity gives kernel vector \((1/H_+,\rho/D_+,\tau/H_-,\rho/(\tau D_-))\). Thus
+\[
+              E_*=H_+D_+C_0C_1-H_-D_-C_2C_3=0.
+\]
+This is necessary even if the matrix drops rank, when all its cofactors vanish. The exact cap is eighteen in each variable: the AP caps for \((H,D,U_n,N)\) are \((3,5,3,6)\), the STAR ones at most \((0,2,0,2)\); in each summand one side has cap at most \(3+5+3+6=17\) and the other at most \(2(3+6)=18\). No cofactor or fourth equation is pivoted.
+
+In the chosen residue field take the three pairwise pure resultants in \(v\) using the exact degree-four pads, and the three pure/scale resultants using pads four and eighteen. The latter are computed from the smaller visible residue degree of \(E_*\), restoring exactly the extra power of the pure leading coefficient in \(v\). This equals the padded determinant at the coefficient place, up to an immaterial unit sign: each phantom missing degree is one extra homogeneous root at infinity of the second binary form. Thus there is no false leading-degree assumption even when the scale degree drops. Each pure resultant has full cap \(4\cdot4+4\cdot4=32\) in \(u\) at the place. Any physical common finite root makes these padded characteristic-zero resultants zero. The full pure leader makes the forward gap integral locally; no independent reduction of the backward gap or seventh clock is required.
+
+At 13 roles the joint residue gcd is one: four noncentral STAR/STAR, all five STAR/AP, four noncentral AP/AP. AP/STAR is their actual reflection, with Gauss node \(1-a\). The remaining two centered symmetric-head types are treated as follows.
+
+**Centered AP/AP exception.** In \(Y=2c-1\), write \(E=161/225,\ d=2\gamma,\ A=2E-3du,\ t=E^2-3Edu+2d^2u^2\). Form the explicit monic quartic \(T\) from
+\[
+ m_2(t^2-5/21)+m_4(2t-A^2+10/9),\quad
+ m_2=\mu^\circ[(Y^2-E^2)Y^2],\quad m_4=\mu^\circ[(Y^2-E^2)Y^4].
+\]
+Its squarefreeness is checked over the rationals. If formally \(v=u\), the two moving hulls in \(Y\) are \(Y^2+AY+t\) and \(Y^2-AY+t\); at each root of \(T\), the even product reduced modulo \(r_Y=Y^4-(10/9)Y^2+5/21\) makes all three moments of the complete hull vanish with missing center label \(Y=0\). This holds over the algebraic closure by the same exact moment identity. So every root of \(T\) gives \(F_i(u,u)=0\); hence the squarefree \(T\) divides all three characteristic-zero pure resultants exactly. Deflate them by that exact quartic, not by a modular ghost. Their degree-28 residue quotients and the padded pure/scale cuts have gcd one. Therefore an actual candidate must have \(T(u)=0\).
+
+For an actual root of \(T\) with \(v\ne u\), the three polynomial quotients \([F_i(u,v)-F_i(u,u)]/(v-u)\) must vanish. Each has \(v\)-cap three; all paired padded resultants are units in the whole residue quotient by \(T\), and the caps are attained there. This excludes the nondiagonal branch without reducing a possibly nonintegral \(v\). On the literal diagonal, the even reduced product is nonzero (no old dirty label is retained Gauss). The moments marked by \(1,Y^2\) force the missing label to be the center, since the \(2\times2\) even moment matrix has determinant \(m_0m_4-m_2^2\ne0\), \(m_0=\mu^\circ(Y^2-E^2)\). This is also the exact source of the quartic just used.
+
+At each of the three old forward labels \(y_i=-E+i d u\) the local doubled defects are \(G_i=1,k,-kD_3/H\). The opposite old labels are their mirrors with the same local defects. If \(\tau\ne1\), the odd part of \(S\) would pay
+\[
+      G_i^2 - (\rho/\tau) r_Y(y_i)=\ell\,G_i y_i
+\]
+for a common \(\ell\). The determinant of these three coefficient rows is a unit over the full rational \(T\) quotient. Thus \(\tau=1\) and \(S\) is even. The three equations \(G_i^2+\rho r_Y(y_i)=G_i(S_0+S_2 y_i^2)\) have a unit coefficient determinant over the same quotient and determine the genuine \(S,\rho\). Every one of the six old labels has a known actual doubled defect \(G_i\) on one physical end, so a fourth at that label pays the true mate equation \(B\,\rho r_Y-(J-I)U\,G_i=0\), which is a rational-algebra unit on all six roles. At the one other label \(Y=0\), the homogeneous fourth equation in \(S,\rho\) is a unit there too. The entire centered AP/AP exception is excluded. Neither \(K,D_3,H\) nor the two exact linear-system determinants are inverted without a unit check.
+
+**Centered STAR/STAR exception.** Put \(A=194/225\). The two moving hulls are \(Y^2+AY+t_L,\ Y^2-AY+t_R\). Their product reduces to the nonzero quadratic coefficient vector
+\[
+ (p_0,p_1,p_2)=(t_Lt_R-5/21,\ A(t_R-t_L),\ t_L+t_R-A^2+10/9).
+\]
+The three genuine moments with missing label \(\xi\) give the symmetric pencil
+\[
+ \begin{pmatrix}-\xi m_0&m_2&-\xi m_2\\m_2&-\xi m_2&m_4\\-\xi m_2&m_4&-\xi m_4\end{pmatrix}p=0 .
+\]
+Its determinant is \(-\xi(m_0m_4-m_2^2)(\xi^2m_2-m_4)\). At nonzero \(\xi\) the kernel is the line \((0,\xi,1)\); requiring the displayed \(p\) shape gives a real quadratic in \(p_2\) with strictly negative exact discriminant, checked over \(\mathbb Q\). Thus \(\xi=0\), \(t_L=t_R=t\), and \(t\) solves \(m_2(t^2-5/21)+m_4(2t-A^2+10/9)=0\). With \(k=(t-1+8\gamma)/(4\gamma^2)-2\) and \(r_0+r_1Y=r_Y\bmod(Y^2+AY+t)\), the odd-part compatibility if \(\tau\ne1\) forces \(r_0-k^2r_Y(-E)-k r_1 E=0\); it is exactly coprime to the quadratic. At \(\tau=1\) the true even sum is obtained by \(D=k r_Y(-E)-r_0+r_1(t+E^2)/A,\ \rho=(k^2-k)/D,\ S_2=-\rho r_1/(Ak),\ S_0=k+\rho r_0/k+tS_2\), with paid units. The same paired fourth primitive on the six actual old labels, plus its homogeneous midpoint version, gives exact units. Thus this centered chart is also excluded.
+
+### Shared replay, strict parity, and scope
+
+The single added mode is --seven-weighted-dirty-sole-clean-close. It reuses the already tracked general paired-head matcher by one optional collector (default use unchanged), the exact centered STAR check, the shared AP/STAR interpolation and moment projections, the two old-match rational cubic and centered AP/AP rational quartic exits. No standalone historical calculator is added. The exact seven-label incidence coverage is 3 matches (tracked prior rule), 2 matches (ten rational frames), 1 match (160 caps with counts \(2,2,76,80\) at degrees \(4,5,6,9\)), and 0 matches (14 split-place padded tests plus the rational diagonal and STAR exits). The 14 padded tests have product 5558 of first pure leaders after the one exact centered deflation.
+
+Run the [shared checker](sdirk10-five-gauss-width15.py) with `--seven-weighted-dirty-sole-clean-close` and assertions enabled. Independent exact replay exited zero with empty stderr and matched the expected 831-byte output (SHA-256 `126c5f9d59e77b348e2e9c9b6cafbc7fe30eebfb22cf33c1d282190414ae0c52`). The paired first-four and central one-pair outputs matched their earlier bytes. The all-dirty exceptional triple remains open.

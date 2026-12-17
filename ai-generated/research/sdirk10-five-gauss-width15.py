@@ -6362,7 +6362,7 @@ def seven_weighted_dirty_central_one_split():
     print("p10079: all four projective charts cut in each of 300 roles (old/graph:",tuple(roles),")")
 
 
-def seven_weighted_dirty_paired_head_mismatch():
+def seven_weighted_dirty_paired_head_mismatch(retained=None):
     from itertools import combinations, permutations, product
 
     place(10079,(613,2326,5040,7754,9467))
@@ -6421,6 +6421,8 @@ def seven_weighted_dirty_paired_head_mismatch():
                 if first:
                     lists[2].append(first)
                     continue
+                if retained is not None:
+                    retained.append((a,ap,bp,I,J))
                 w0,w1=q(length-y[f]),q(length-x[e])
                 B0=h0(w0)-1-U0[1]-U0[2]*d0(w0)
                 B1=h1(w1)-1-U1[1]-U1[2]*d1(w1)
@@ -6432,6 +6434,330 @@ def seven_weighted_dirty_paired_head_mismatch():
     print("Width15 seven weighted dirty pairs: the actual first-four clock sets differ")
     print("p10079: 95 incompatible spacings, 15 full old matches, 240 old products, 10 fourth products")
     print("Exact nonzero products by clean Gauss node:",result)
+
+
+def seven_weighted_dirty_center_disjoint_stars():
+    from sympy import Matrix, Poly, QQ, Rational, cancel, fraction, resultant, symbols
+
+    y,t,w=symbols("y t w")
+    g=Rational(32,225)
+    E,A=1-2*g,2-8*g
+    r=y**4-Rational(10,9)*y*y+Rational(5,21)
+    m0=Rational(1,3)-E*E*(1-2*g)
+    m2=Rational(1,5)-E*E/3
+    m4=Rational(1,7)-E*E/5
+    pencil=Matrix([[-w*m0,m2,-w*m2],[m2,-w*m2,m4],[-w*m2,m4,-w*m4]])
+    assert cancel(pencil.det()+w*(m0*m4-m2*m2)*(w*w*m2-m4))==0
+    assert A and m2 and m4 and m0*m4-m2*m2
+    C=A*A-Rational(10,9)
+    discr=4*C*C-4*(1-m4/(m2*A*A))*(C*C-Rational(20,21))
+    assert discr<0
+    P=lambda a:Poly(a,t,domain=QQ)
+    T=P((t*t-Rational(5,21))*m2+m4*(2*t-C)).monic()
+    K=(t-1+8*g)/(4*g*g)-2
+    L=y*y+A*y+t
+    R=Poly(r,y,domain="QQ[t]").rem(Poly(L,y,domain="QQ[t]"))
+    r0,r1=R.nth(0),R.nth(1)
+    p1=r.subs(y,-E)
+    Odd=r0-K*K*p1-K*r1*E
+    D=K*p1-r0+r1*(t+E*E)/A
+    assert T.degree()==2 and T.gcd(P(K*Odd*D)).degree()==0
+    def mod(F):
+        n,d=map(P,fraction(cancel(F)))
+        return (n*d.invert(T)).rem(T).as_expr()
+    rho=mod((K*K-K)/D)
+    S2=mod(-rho*r1/(A*K))
+    S0=mod(K+rho*r0/K+t*S2)
+    m=lambda x:6-18*x+9*x*x-x**3
+    B=lambda x:K*(x-5)+4*(x-1)
+    def cut(Y,old_defect):
+        x=(1+Y)/(2*g)
+        return B(x)*rho*r.subs(y,Y)-K*m(x)*old_defect
+    def unit(F):
+        n,d=map(P,fraction(cancel(F)))
+        assert T.gcd(n*d).degree()==0
+    for sign in (-1,1):
+        unit(cut(sign*E,1))
+        n,d=fraction(cancel(cut(sign*y,K)))
+        assert not d.has(y)
+        unit(d)
+        unit(resultant(L,n,y))
+    k=K*m(1/(2*g))
+    b=B(1/(2*g))
+    unit(k*k-S0*b*k+rho*r.subs(y,0)*b*b)
+    print("Centered sole clean, disjoint literal STAR triples: no actual fourth clock")
+    print("Exact signed three-moment pencil, forced scale one, two old pairs and midpoint cuts")
+
+
+def seven_weighted_dirty_center_two_shared(frames):
+    from sympy import Matrix, Poly, QQ, Rational, Symbol, interpolate
+
+    x=Symbol("x")
+    g=Rational(32,225)
+    l=1/g
+    r=lambda y:252*(g*y)**4-504*(g*y)**3+308*(g*y)**2-56*(g*y)+2
+    P=lambda a:Poly(a,x,domain=QQ)
+    def head(u,ap):
+        U=-2+4*x-x*x
+        if ap:
+            U+=2*(3*u-2)*(x-1)*(x-1-u)/(-2+u+4*u*u-u**3)
+        U=P(U).as_expr()
+        X=[1,1+u,1+2*u if ap else 3-u]
+        return X,U,[U.subs(x,t) for t in X]
+    def moment(P):
+        return sum(c*g**(-i)/(i+1) for (i,),c in P.terms())-2*g*P.eval(l/2)
+    old=set()
+    for a,ap,bp,I,J in frames:
+        assert a==half
+        A=(1,1,1 if ap else 3)
+        B=(0,1,2 if ap else -1)
+        C=(1,1,1 if bp else 3)
+        D=(0,1,2 if bp else -1)
+        i,k=I
+        j,h=J
+        d=B[i]*D[h]-B[k]*D[j]
+        a0,a1=l-A[i]-C[j],l-A[k]-C[h]
+        u,v=(a0*D[h]-a1*D[j])/d,(B[i]*a1-B[k]*a0)/d
+        old.add((ap,bp,u,v))
+    assert len(old)==10
+    for ap,bp,u,v in old:
+        A,U,G=head(u,ap)
+        B,_,H=head(v,bp)
+        B=[l-t for t in B]
+        C=set(A)&set(B)
+        assert len(C)==2
+        x0,x1=sorted(C)
+        rho=G[A.index(x0)]*H[B.index(x0)]/r(x0)
+        assert rho*r(x1)==G[A.index(x1)]*H[B.index(x1)]
+        X=sorted(set(A)|set(B))
+        D=P((x-X[0])*(x-X[1])*(x-X[2])*(x-X[3]))
+        m=[moment(D*P(x**j)) for j in range(6)]
+        A0=Matrix([m[i:i+3] for i in range(3)])
+        assert A0.det()
+        Q3=P(x**3+sum(v*x**i for i,v in enumerate(-A0.inv()*Matrix(m[3:]))))
+        F0,F1=[],[]
+        for z in X:
+            if z in A:
+                b=G[A.index(z)]
+                F0.append(b)
+                F1.append(rho*r(z)/b)
+            else:
+                b=H[B.index(z)]
+                F0.append(rho*r(z)/b)
+                F1.append(b)
+        S0,S1=[P(interpolate(list(zip(X,F)),x)) for F in (F0,F1)]
+        assert S1.nth(3)
+        tau=-S0.nth(3)/S1.nth(3)
+        assert tau
+        S=(S0+tau*S1).as_expr()
+        rho*=tau
+        k=1+2*u-u*u
+        h=1+(x-1)/k
+        d=Rational(2,3)*(x+h)
+        B0=h-1-U.coeff(x,1)/2-U.coeff(x,2)*d/2
+        m=P(U).integrate().as_expr()-U
+        for z in set(X)-C:
+            b=G[A.index(z)] if z in A else tau*H[B.index(z)]
+            assert B0.subs(x,z)*rho*r(z)-m.subs(x,z)*b
+        assert Q3.gcd(P(m*m-S*B0*m+rho*r(x)*B0**2)).degree()==0
+    print("Two old matches: ten centered rational missing cubics and fourth cuts")
+
+
+def seven_weighted_dirty_center_symmetric_ap():
+    from sympy import Matrix, Poly, QQ, Rational, cancel, fraction, symbols
+    u,x=symbols("u x")
+    g=Rational(32,225)
+    E=1-2*g
+    d=2*g
+    A=2*E-3*d*u
+    t=E*E-3*E*d*u+2*d*d*u*u
+    m2=Rational(1,5)-E*E/3
+    m4=Rational(1,7)-E*E/5
+    P=lambda a:Poly(a,u,domain=QQ)
+    T=P((t*t-Rational(5,21))*m2+m4*(2*t-A*A+Rational(10,9))).monic()
+    assert T.degree()==4 and T.gcd(T.diff()).degree()==0
+    def unit(q):
+        n,s=map(P,fraction(cancel(q)))
+        assert T.gcd(n*s).degree()==0
+    def red(q):
+        n,s=map(P,fraction(cancel(q)))
+        return (n*s.invert(T)).rem(T).as_expr()
+    k=1+2*u-u*u
+    H=-2+u+4*u*u-u**3
+    D=4*u**3-12*u*u+3*u+2
+    unit(k*H*D)
+    G=[1,red(k),red(-k*D/H)]
+    Y=[-E,d*u-E,2*d*u-E]
+    r=lambda y:y**4-Rational(10,9)*y*y+Rational(5,21)
+    unit(Matrix([[r(y),b*y,b*b] for y,b in zip(Y,G)]).det())
+    S=Matrix([[b,b*y*y,-r(y)] for y,b in zip(Y,G)])
+    delta=red(S.det())
+    unit(delta)
+    values=[]
+    for j in range(3):
+        M=S.copy()
+        M[:,j]=Matrix([b*b for b in G])
+        values.append(red(red(M.det())/delta))
+    s0,s2,rho=values
+    U=-2+4*x-x*x+red(2*(3*u-2)/H)*(x-1)*(x-1-u)
+    U=Poly(U,x).as_expr()
+    h=1+(x-1)*red(1/k)
+    B=h-1-U.coeff(x,1)/2-U.coeff(x,2)*(x+h)/3
+    m=Poly(U,x).integrate().as_expr()-U
+    for y,b in zip(Y,G):
+        for e in (-1,1):
+            z=(1+e*y)/d
+            unit(B.subs(x,z)*rho*r(y)-m.subs(x,z)*b)
+    a,c=m.subs(x,1/d),B.subs(x,1/d)
+    unit(a*a-s0*c*a+rho*r(0)*c*c)
+    return T
+
+
+def seven_weighted_dirty_sole_clean_close():
+    from itertools import combinations, product
+    from math import comb
+    from sympy import GF
+    from sympy.polys.rings import ring
+
+    matched=[]
+    seven_weighted_dirty_paired_head_mismatch(matched)
+    seven_weighted_dirty_center_two_shared(matched)
+    T0=seven_weighted_dirty_center_symmetric_ap()
+    seven_weighted_dirty_center_disjoint_stars()
+
+    place(10079,(613,2326,5040,7754,9467))
+    R,v,u=ring("v,u",GF(p))
+    U,_=ring("u",GF(p))
+    def ru(F):
+        assert F.degree(0)<=0
+        return U.from_dict({(j,):c for (i,j),c in F.items()})
+    def lift(F):
+        return R.from_dict({(0,j):c for (j,),c in F.items()})
+    T=U.from_dict({m:q(int(c.numerator)*inv(int(c.denominator))) for m,c in T0.terms()})
+    assert T.degree()==4 and T.gcd(T.diff(0)).degree()==0
+    def hull(A):
+        Q=[1]
+        for a in A:Q=mul(Q,[q(-a),1])
+        return Q
+    def muls(A):
+        Z=R.one
+        for z in A:Z*=z
+        return Z
+    def reflect(F,l):
+        return [sum(comb(j,i)*F[j]*l**(j-i)*(-1)**i
+                    for j in range(i,len(F))) for i in range(len(F))]
+    def det(A):
+        a,b,c=A
+        return (a[0]*(b[1]*c[2]-b[2]*c[1])-a[1]*(b[0]*c[2]-b[2]*c[0])
+                +a[2]*(b[0]*c[1]-b[1]*c[0]))
+    def cof(A):
+        return [(-1)**j*det([r[:j]+r[j+1:] for r in A]) for j in range(4)]
+    def model(u,ap,r):
+        k=1+2*u-u*u
+        if not ap:
+            a=(R.one,1+u,3-u)
+            F=list(map(R,r))
+            W=R.zero
+            for i in range(4,1,-1):
+                c=F[i]
+                W+=c
+                F[i-1]+=4*c
+                F[i-2]-=(k+2)*c
+            c=ev(r,1)+W
+            return a,[-2,4,-1],R.one,[F[0]+(k+2)*c,F[1]-4*c,c],k,[R.one,k,k]
+        H=-2+u+4*u*u-u**3
+        D=4*u**3-12*u*u+3*u+2
+        U=[-2*H+2*(3*u-2)*(1+u),4*H-2*(3*u-2)*(2+u),-H+2*(3*u-2)]
+        a=(R.one,1+u,1+2*u)
+        B=[k*D*ev(r,a[0]),-2*D*ev(r,a[1]),-H*ev(r,a[2])]
+        W=[R.zero]*3
+        for i in range(3):
+            j,m=[j for j in range(3) if j!=i]
+            W=[z+B[i]*c for z,c in zip(W,[a[j]*a[m],-a[j]-a[m],R.one])]
+        return a,U,H,[z.exquo(u*u) for z in W],2*k*D,[H,k*H,-k*D]
+    def res(A,B,pad=None):
+        assert A.degree(0)==4 or pad is None
+        C=U.from_dict(dict(A.resultant(B)))
+        if pad is not None:
+            C*=U.from_dict({(j,):c for (i,j),c in A.items() if i==4})**(pad-B.degree(0))
+        return C
+
+    weights={a:q(sum(c*inv(i+1) for i,c in enumerate(f))*inv(ev(f,a)))
+             for a in nodes for f in [hull([b for b in nodes if b!=a])]}
+    one,zero={},[]
+    for a in nodes:
+        l=q(2*inv(weights[a]))
+        mesh=[(q(l*b),weights[b]) for b in nodes if b!=a]
+        r=hull([x for x,b in mesh])
+        rr=reflect(r,l)
+        for ap,bp in product((False,True),repeat=2):
+            c=(1,1,1 if ap else 3)
+            d=(0,1,2 if ap else -1)
+            e=(1,1,1 if bp else 3)
+            f=(0,1,2 if bp else -1)
+            for i,j in product(range(3),repeat=2):
+                if i==j==0:
+                    continue
+                if j:
+                    x,y=u,(l-c[i]-e[j]-d[i]*u)*inv(f[j])
+                else:
+                    x,y=R(q((l-c[i]-e[j])*inv(d[i]))),u
+                A,UF,HF,VF,DF,GF0=model(x,ap,r)
+                B,UR,HR,VR,DR,GR0=model(y,bp,rr)
+                B=[l-y for y in B]
+                X=list(A)+[x for k,x in enumerate(B) if k!=j]
+                assert A[i]==B[j]
+                ms=[sum((b*x**k*muls(x-t for t in X) for x,b in mesh),R.zero)
+                    for k in range(5)]
+                Q=ru(det([ms[k:k+3] for k in range(3)]))
+                deg=6 if i==0 or j==0 else 9
+                if a==half and ((i==0 and j==2 and bp) or (j==0 and i==2 and ap)):
+                    deg=4+int(ap if i==0 else bp)
+                assert Q.degree()==deg
+                UR,VR=reflect(UR,l),reflect(VR,l)
+                r0=ev(r,A[i])
+                p0=GF0[i]*GR0[j]
+                P0=[r0*HR*DR*c-p0*d for c,d in zip(UF,VR)]
+                P1=[r0*HF*DF*c-p0*d for c,d in zip(UR,VF)]
+                V=Q
+                for i1,j1 in combinations(range(3),2):
+                    V=V.gcd(ru(P0[i1]*P1[j1]-P0[j1]*P1[i1]))
+                assert V.degree()==0
+                one[deg]=one.get(deg,0)+1
+
+        for ap,bp in ((False,False),(False,True),(True,True)):
+            if not ap and not bp and a==half:
+                continue  # exact rational STAR helper
+            A,UF,HF,VF,DF,_=model(u,ap,r)
+            B,UR,HR,VR,DR,_=model(v,bp,rr)
+            X=list(A)+[l-x for x in B]
+            m=[sum((b*x**k*muls(x-t for t in X) for x,b in mesh),R.zero)
+               for k in range(4)]
+            F=[m[0]*m[2]-m[1]*m[1],m[0]*m[3]-m[1]*m[2],m[1]*m[3]-m[2]*m[2]]
+            assert all(z.degree(0)==z.degree(1)==4 for z in F)
+            UR,VR=reflect(UR,l),reflect(VR,l)
+            C=cof([list(row) for row in zip(UF,VF,[-v for v in UR],[-v for v in VR])])
+            E=HF*DF*C[0]*C[1]-HR*DR*C[2]*C[3]
+            assert 0<=E.degree(0)<=18 and E.degree(1)<=18
+            pair=[res(g,h) for g,h in combinations(F,2)]
+            assert all(g.degree()==32 for g in pair)
+            if a==half and ap and bp:
+                # The exact characteristic-zero T factor is proved
+                # by the symmetric dirty hull and the simple T roots.
+                pair=[g.exquo(T) for g in pair]
+                V=[((g-g.compose({v:u})).exquo(v-u)).rem(lift(T)) for g in F]
+                assert all(g.degree(0)==3 for g in V)
+                assert all(res(g,h).gcd(T).degree()==0 for g,h in combinations(V,2))
+            Q=U.zero
+            for g in pair+[res(g,E,18) for g in F]:
+                Q=Q.gcd(g)
+            assert Q.degree()==0
+            zero.append(int(pair[0].LC))
+    assert one=={4:2,5:2,6:76,9:80} and len(zero)==14
+    print("Width15 seven weighted dirty labels: the sole-clean census is excluded")
+    print("p10079: one-old exact degree counts",sorted(one.items()),
+          "; 14 disjoint padded roles, pure leading product",prod_nonzero(zero,14))
+    print("Centered AP/AP diagonal quartic: exact physical scale and seventh-label cuts")
 
 
 if "--three-distinct-outsiders-three-early-ap-regular-repeated-gauss-fourth" in argv[1:]:
@@ -6587,5 +6913,7 @@ elif "--three-distinct-outsiders-three-early-ap-dirty-fourth-clean-gauss-fifth" 
     ap_three_early_dirty_fourth_clean_gaussian_fifth()
 elif "--seven-weighted-dirty-paired-head-mismatch" in argv[1:]:
     seven_weighted_dirty_paired_head_mismatch()
+elif "--seven-weighted-dirty-sole-clean-close" in argv[1:]:
+    seven_weighted_dirty_sole_clean_close()
 else:
     five_gauss()

@@ -973,3 +973,83 @@ Write \(x=c_{12}\). If \(x\ne s\), the actual adjacent \(D\phi\)-read at 12 give
 In either bullet, if \(\Omega_{13}=0\) the actual \(S=VA\) through13 and \(K=VAA\) through12 give \(S\Omega=YS\Omega=K\Omega=0\) outright. The original \(V\) is through14 even with raw17, as in `f5a025c4`. If \(\Omega_{13}\ne0\) and 14 has a distinct clock, the actual adjacent \(D\Omega=0\) pays \(A_{14,13}=0\); hence \(S\) through12, \(K\) through11 pay the same three scalar moments. If 13/14 repeat, they are an actual mixed pair, and the true four supported weighted marks of `38a44e01` apply regardless of orientation. Their only needed front facts are the unchanged genuine identity for \(g,f\) and \(\Omega=0\) through12. The same already checked scalar exclusions finish all these branches.
 
 Finally, if 12 is raw at \(x=s\) but \(A_{12,11}=0\), again \(\Omega\) clears through12. Both possible \(\phi\)-donors into 13 have clock \(s\), while 13 cannot repeat either the living11 or the raw12 clock. The actual \(D\phi_{13}=(s-c_{13})\Omega_{13}=0\) now makes \(\Omega_{13}=0\), with no square relay. The same true three moments finish. The only residual 12 event is the stated **nonzero** actual retap from living11 to its raw repeat.
+
+## Maximal anchored nine: the reversed nonzero live11/raw12 retap
+
+**Scope.** Keep the exact measured real strictly explicit width-19 order-12 aligned proper nonlocal/full-fourth length-three maximal-nine chart, whole raw fifth, active mixed proper inlet at 15/16 and literal \(F_3=U\) at 2,3. First nonliteral living is actual9 with \(\tau_9\ne0\); 10 and 11 live. Use the audited restriction the stage-12 restriction above: 12 is raw at the same clock \(s=c_{11}=c_{12}\) with actual \(A_{12,11}\ne0\). This residual is impossible. Use the existing replay `erk12-maximal-nine-same-eleven-twelve-four-moments-replay.py`; no new arithmetic and no change to the different, earlier raw11/living12 proof.
+
+### The same two marks, with one explicit fallback
+
+Use \(X=C,\ D=AX-XA+A^2\), and the genuine columns \(u,\phi=Au,\Omega=A\phi,N=D(Xu)\). As in the stage-12 restriction above, \(\phi\) clears through10, \(\Omega\) through11, \(D\phi=0\), and true \(N\) clears through10 with \(N_{11}=-Q(s)f(s)\ne0\). Here \(Q=(X-c_9)(X-c_{10})\); \(f=J(XP)\) has its true double origin and degree five. Its old scalar identity \(g=Jf+\lambda F_0=\rho f+\mu Qf'\) and \(\mu\ne0\) still hold. In particular the measured actual \(\Omega_{12}=A_{12,11}\phi_{11}\ne0\). The true eighth kernel through12 has dimension at most one: the three preterminal living trace tests at 9,10,11 are independent, using \(N_{11}\), and six exterior raw heads (including raw12) together with the literal core detect the genuine eight-dimensional anchored-zero kernel.
+
+Put \(y=c_{13}\ne s\); 13 cannot repeat either the living11 or the raw12 numerical clock. The true \(\Xi=D(X\phi)\in F_8\) clears through12 at the same-clock adjacent tap and at 13 its genuine value is \(s(D\phi)_{13}=0\): both possible \(\phi\)-donors have clock \(s\) and \((A(X\phi))_{12}=s\Omega_{12}\). If \(\Omega_{13}\ne0\), the real \(D\phi\) read gives
+\[
+ (s-y)\Omega_{13}+A_{13,12}\Omega_{12}=0,\qquad
+ (D\Omega)_{13}=(s-y)A_{13,12}\Omega_{12}\ne0 .
+\]
+This is an actual eighth detector through13. If \(\Omega_{13}=0\), the first identity kills \(A_{13,12}\), then \(\Omega_{13}=0\) kills \(A_{13,11}\). Whenever \(Q(y)\ne0\) we then have \(N_{13}=-Q(y)\phi_{13}\ne0\) on the two original living donors: at a raw head \(\phi_{13}\ne0\) by the five-root raw hull, and at a living row \(g(y)=0\) forces \(f(y)\ne0\). Thus \((X-s)N\in F_8\), which clears through12, detects at 13. In both situations \(\Xi=0\). The only missed detector possibility is raw13 at \(c_9\) or \(c_{10}\) with \(\Omega_{13}=0\); the backward cutoff below does not need any eighth detector there.
+
+### Repeated 13/14, or the true weighted cutoff
+
+If 13/14 repeat, one is living and the other raw. Their shared clock is distinct from \(c_9,c_{10},s\) because the preterminal living anchors are distinct, so both commutator marks \(D\phi=D(X\phi)=0\) were earned above. The two-bucket grade-nine to grade-eleven propagation of the audited double-mixed proof applies without change to this reversed first pair: through 14 all nonzero \(\phi\)-donors have the two shared clock labels. The adjacent 16←15 commutator read is zero at the inlet. Rows 17/18 live (all eight exterior raw positions are 4–8, 12, the checkpoint raw, and the inlet raw). In the last two rows their donor labels separate from the two shared labels and the inlet; the same ordinal \(h,bA\) reads give \(\phi_{17}=\phi_{18}=0\), allowing a numerical unit at 17. This would give \(f\) two extra distinct roots in addition to \(c_9,c_{10}\) and the double origin. Thus 13/14 are distinct.
+
+If 13 lives, the above detector gives \(\Xi=0\) also in this distinct case. The exact \(\phi_{13}\ne0\) proof in the same-clock raw-11/live-12 calculation above uses only the two same-clock early donors, \(\phi\) clearing through10, and the two genuine marks. It still applies here: if \(\phi_{13}=0\) the two early donor buckets are \(s,c_{14}\) through16, and the grade-nine to grade-eleven ladder gives a further late living zero of \(f\); the potential \(c_{14}=c_{18}\) case makes 14 raw and therefore 17 living, since the same exterior raw count now uses 12 instead of 11. Thus the two marks isolate the adjacent \(D_{14,13}\phi_{13}\) and give the actual \(A_{14,13}=0\).
+
+If 13 is raw, there is a simpler true backward cutoff, valid even in the missed detector case. The eight exterior raws (4–8, 12, 13 and the inlet raw) make 14,17,18 live. The original calibrated \(V\) is supported through14. Its true \(VD\in W\) loses the accessory upon evaluation on \(Dv_0=0\), since \(hv_0=0\) and \(\sigma v_0\ne0\). It therefore has the form \(hP_3\). It vanishes on the four distinct active labels of actual14, the inlet, and actual17/18, by its strict support through13, giving \(VD=0\). If \(V_{14}\ne0\), the actual adjacent 13 read of \(VD\) gives \(A_{14,13}=0\) since the clocks differ. If \(V_{14}=0\), \(V\) stops through13 already, without claiming a zero tap.
+
+Thus in every distinct case the actual \(S=VA\) stops through12 and \(K=VAA\) through11. The same four already verified pairings in the same-clock raw-11/live-12 calculation above now apply:
+\[
+ S(Y-z)\phi=SY(Y-z)\phi=K(Y-z)\phi=K\Omega=0,\qquad z=1-s.
+\]
+They use only the two \(\phi\)-reads at the common clock 11/12 in the supported tails, and \(\Omega=0\) through11. No \(\rho(s)=0\) assumption is used in their genuine densities or polynomial elimination. The existing exact four-moment proof and same-byte replay therefore finish the reversed retap.
+
+Together with the audited actual11-live floor after living10 and the stage-12 restriction above, this means **actual10 is raw** in the stated first-live9/nonzero-\(\tau\), literal-third maximal-nine chart. No different first-live, local, or unrestricted width claim follows.
+
+## Maximal anchored nine: the two early raws after first live9
+
+**Scope.** Exact real strictly explicit width-19 ordinary order 12 in the proper nonlocal/full-fourth length-three maximal-nine chart, whole raw fifth, active mixed proper 15/16 and literal \(F_3=U\) at 2,3. The first nonliteral living row is actual9 with \(\tau_9\ne0\). If actual10 is raw it repeats living9 with a nonzero actual adjacent tap. **Then actual11 cannot also be raw.** This latter exclusion is independent of how the raw status of 10 was earned; it leaves the living11 continuation after raw10 open. No other first-live chronology or unrestricted stage bound.
+
+### Real stage order and three supported scalar moments
+
+Write \(X=C,\ D=AX-XA+A^2,\ a=c_9\) and \(u=X(P-w)+u_0\) with the literal core correction in the unchanged five-early-head construction. Its scalar model is \(XP\) and it is supported on the anchors with \(u_9=aP(a)\ne0\). The actual first nonzero-\(\tau\) test detects \(F_6\) through9 and earns \(Du=0\). Set \(\phi=Au,\ \Omega=A\phi,\ f=J(XP)\), \(Jq(X)=\int_0^X q\). As in the existing proof the raw fit for \(\phi\) is \(\kappa H_5\), where \(H_5\) is the monic hull of the five early exterior raw clocks and \(\kappa\ne0\): if \(f+P M_2=0\), the double origin and \(P(0)\ne0\) force \(M_2\propto X^2\), and the true \(f(a)=0,\ P(a)\ne0\) make it zero. The fit also forces \(P\) to be cubic.
+
+At raw10 the new exterior raw clock gives \(\phi_{10}=\kappa H_5(c_{10})\ne0\), with sole nonzero \(u\)-donor at 9 and no square relay because \(\phi\) clears9. Thus \(0=(Du)_{10}=(a-c_{10})\phi_{10}\); \(c_{10}=a\) and \(A_{10,9}=\phi_{10}/u_9\ne0\).
+
+Now suppose actual11 is raw at \(x\ne a\), by exterior raw uniqueness. The raw fit for \(\Omega\) is \(H_5L_{\rm raw}\) with affine \(L_{\rm raw}\) and actual \(L_{\rm raw}(a)=0\) from \(\Omega_{10}=0\). At 11 the only nonzero \(u\)-donor is still 9, so actual \(Du=0\) gives \(\Omega_{11}=(x-a)\phi_{11}\ne0\). Consequently
+\[
+                   L_{\rm raw}/\kappa=X-a .
+\]
+The actual \(\psi=A(X-a)u=(X-a)\phi-\Omega\) clears through12: \((X-a)u\) clears through11, because both 10 and 11 are raw and its living9 read is killed by \(X-a\). Its true scalar model is \(J[(X-a)XP]=(X-a)f-Jf\), not its actual late living trace.
+
+The eight exterior raws are exactly 4–8, 10, 11 and the original inlet raw (19 physical minus nine anchors minus two literal core axes). In particular 12–14 and 17/18 live. The true original inlet gives \(V\) supported through14 and \(VD\in W\). Evaluation on the actual \(Dv_0=0\), \(hv_0=0\), \(\sigma v_0\ne0\) removes its accessory. Its remaining \(hP_3\) part has four zeros at the distinct active labels of the inlet, 17,18,14 by the strict support of \(VD\) through13. Hence \(VD=0\). If \(V_{14}\ne0\) the actual adjacent read at distinct living13 pays \(A_{14,13}=0\); if \(V_{14}=0\), \(V\) already stops through13. Either way \(S=VA\) stops through12 and \(K=VAA\) through11. This argument includes a possible preterminal numerical unit and does not erase any earlier tap.
+
+With reflected \(Y=I-C,\ p=Y_{15}=Y_{16}\ne0\), the same true scalar densities of \(S,YS,K\) are \(W,YW,B\) with
+\[
+ W=Y^2(Y-p)^2/4,\quad B=Y^3(6Y^2-15pY+10p^2)/120,\quad
+ C_*=Y^4(2Y^2-6pY+5p^2)/240 .
+\]
+Their corrections kill actual \(E_6\), as in `b0eb7a0f`. All three true pairings on \(\psi\) are zero by support. Convert the \(Jf\) parts by interchanging the integrals: \(B' =W,\ C_*'=B\) in the reflected variable. Thus the four conditions on \(f=X^2F\) are its actual \(F(a)=0\) and three ordinary moments with densities
+\[
+            (X-a)W-B,\qquad (X-a)YW-YB+C_*,\qquad (X-a)B-C_* .
+\tag{1}
+\]
+
+### A two-column exact test
+
+The advance \(\Omega\) has actual living model \(g=Jf+\lambda F_0,\ F_0=XD_5\), and raw fit \(g+PN_3\). Comparing both actual raw fits at the eight distinct exterior raw labels gives \(g-(X-a)f=P R_3\) as polynomials of degree at most six, \(\deg R_3\le3\). At \(0,a\) its actual scalar values vanish, and \(P\ne0\) at both. Hence
+\[
+               Jf+\lambda F_0-(X-a)f=(m+nX)(X-a) f'.
+\tag{2}
+\]
+In particular no later scalar root or nonvanishing of \(m,n\) must be assumed. For \(F=\sum c_iX^i\), comparison of coefficient \(X\) gives \(\lambda=2a c_0m\). After division by \(X^2\), the right side \( [Jf-(X-a)f]/X^2\) is in the span of the two columns
+\[
+        \big[(X-a)f'-2a c_0 F_0\big]/X^2,\qquad (X-a)f'/X .
+\tag{3}
+\]
+Thus the corresponding augmented \(3\times3\) minors vanish.
+
+Test the three moment densities of (1) on \(X^{i+2}\), clear constant row denominators and form the signed cofactors \(c\). Their common factor \(440p^2\) is nonzero and can be removed. The fourth row \(F(a)=0\) now forces \(\mathcal D(a,p)=\sum_i c_i a^i=0\) up to common constant content, with degrees \((6,3)\). For any chosen three of the four rows the same augmented minors built from their signed cofactor vector are necessary: if it is nonzero it normalizes the actual \(F\), and if the vector vanishes then the minors vanish directly. This covers all rank-drop possibilities without division by a moment pivot.
+
+Let \(H(a)=99a^4-165a^3+90a^2-18a+1\). For the first three rows, project the two minors of (3) on coefficient rows \((0,1,2)\), \((0,1,3)\) against \(\mathcal D\) in \(p\). After only the factor \(a^6H(a)^9\) is removed, both projections have degree 48 and exact gcd one, also with degree preservation and gcd zero at 17. Thus \(H(a)\ne0\) is excluded since \(a\ne0\). If \(H(a)=0\), use the first two moment rows and the fourth row \(F(a)=0\) instead. At 73 the simple split \(a\)-residues are \(24,36,47,65\); the full \(\mathcal D\) has unit cubic leader in \(p\) in each. Its gcd with the same two coefficient minors is one in all four fibres. This reduces only the two algebraic clocks at a common extension place, does not require the cubic to split, and does not divide by specialized coefficient leads in any resultant.
+
+Run `python -B erk12-maximal-nine-raw-ten-eleven-two-column-replay.py` from this directory. It prints `17 (48,48) 0` and `73 [24,36,47,65] [0,0,0,0]`. Raw 10 and raw 11 therefore cannot coexist in this precise chart, with the actual nonzero 10←9 retap retained.

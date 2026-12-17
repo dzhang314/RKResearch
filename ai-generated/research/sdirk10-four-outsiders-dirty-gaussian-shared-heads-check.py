@@ -340,3 +340,56 @@ def two_dirty_gaussian_endpoints():
 
 if "--both-dirty-gaussian-ends" in argv[2:]:
     two_dirty_gaussian_endpoints()
+
+
+def nonquadratic_gaussian_endpoints():
+    # First true reverse clean read, with a mixed three-row head.
+    place(1579,(403,772,790,808,1177))
+    qe,ev0=(A[k] for k in ("q","ev"))
+    products=[]
+    for arithmetic,slot,n in ((False,1,100),(True,1,80),(True,2,80)):
+        vv=[]
+        for frame in A["early_frames"](arithmetic,slot):
+            _,_,_,_,m0,_,mesh,*_=A["three_frame"](frame,arithmetic)
+            rr=A["mu"](m0)
+            vv.extend(qe(ev0(rr,s0)) for s0 in mesh)
+        products.append(A["prod_nonzero"](vv,n))
+    assert products==[744,857,1153]
+
+    # Full reverse head: both the actual fourth and the first clean are Gauss.
+    place(211,(55,82,106,130,157))
+    gi=A["inv"]
+    t,Z=symbols("tau Z")
+    H0=-2+t+4*t*t-t**3
+    U0=2*Z-1-Z*Z/2
+    HU=expand(H0*U0+(3*t-2)*(Z-1)*(Z-1-t))
+    mu0=lambda f:integrate(f,Z)-f
+    STAR=mu0(mu0(U0))
+    M0=mu0(HU)
+    R0=mu0(M0)
+    Q0=mu0(Z*HU)
+    def red(f):
+        return Poly.from_dict({i:qe(c.p*gi(c.q)) for i,c in Poly(f,t,domain=QQ).terms()},
+                              t,modulus=211)
+    vv,rr=[],[]
+    for gamma in A["nodes"]:
+        for s in A["nodes"]:
+            ss=qe(s*gi(gamma))
+            vv.append(qe(red(STAR.subs(Z,ss)).nth(0)))
+            P=red(R0.subs(Z,ss))
+            Q,M=(red(f.subs(Z,ss)) for f in (Q0,M0))
+            for w in A["nodes"]:
+                if w==gamma:
+                    continue
+                Q1=Q-qe(w*gi(gamma))*M
+                assert (P.degree(),Q1.degree())==(3,3)
+                rr.append(qe(P.resultant(Q1)))
+    p0,p1=(A["prod_nonzero"](a,n) for a,n in ((vv,25),(rr,100)))
+    assert (p0,p1)==(15,191)
+    print("Nonquadratic four-outsider chart, Gaussian diagonal: first reverse clean")
+    print("p1579 mixed 100/80/80 R units:",*products)
+    print("p211 full: 25 STAR units / 100 AP full (3,3) resultants:",p0,p1)
+
+
+if "--nonquadratic-gaussian-ends" in argv[2:]:
+    nonquadratic_gaussian_endpoints()

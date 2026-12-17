@@ -24,4 +24,8 @@ If the large expression is a primitive advance and its child is still large, mov
 
 Take the other profile to be the seed to obtain all mixed scalar outputs, and use only \(N\) to obtain ordinary reflected order. This replaces the through-\(p-1\) equality assumption in the earlier abstract transfer; there is no corresponding new assumption on the high formal-pair kernels.
 
-This is an independently reviewed written proof, not yet formalized in Lean.
+The [abstract pairing induction](../lean/RKCert/ReviewedNative/HalfGradePairPeeling.lean)
+is checked by Lean 4.34.1 and 4.36.0. It takes the low-grade and terminal
+pairing rules as hypotheses. The RK-specific rules, including paid low-grade
+model identification and the terminal opposite-word pairing, are not yet
+assembled into a Lean proof of the theorem above.

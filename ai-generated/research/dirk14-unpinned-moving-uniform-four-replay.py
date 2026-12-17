@@ -289,3 +289,57 @@ for R in combinations(ROOTS,4):
 assert (counts,units,guards)==([630,1260,840],[42367,74592,78375],[20920,25630,72173,95963])
 print("moving fifth-only refunds:",P,fifth,counts,units,guards)
 print("moving reflected two-fourth axes, exceptional unit:",P,unit_raw,(unit_two_count,unit_two_product))
+
+# A reflected zero-seed cubic axis may be the exterior numerical unit.
+from textwrap import indent
+
+axis=named_helper(leading,"reverse_four_axis_seed_guards")
+w_marker="        # Seed zero at w:"
+x_marker="        # Seed zero at x:"
+end_marker="    assert counts==[3360,3360]"
+assert all(axis.count(k)==1 for k in (w_marker,x_marker,end_marker))
+lead,third=axis.split(w_marker)
+third,fourth=third.split(x_marker)
+fourth,_=fourth.split(end_marker)
+old_label="    labels=[1]+proper"
+old_loop="    for u,v,w,x in permutations(labels,4):"
+assert lead.count(old_label)==lead.count(old_loop)==1
+lead=lead.replace(old_label,"    labels=proper").replace(
+    old_loop,"    for u,v,w,x in permutations([1,*labels],4):\n"
+             "        if u==1 or v==1:\n            continue")
+run(lead+"        if x!=1:\n"+indent(w_marker+third,"    ")+
+         "        if w!=1:\n"+indent(x_marker+fourth,"    ")+
+         "    return counts,products\n",M)
+axis_counts,axis_products=M["reverse_four_axis_seed_guards"]()
+assert axis_counts==[4200,4200] and axis_products==[55687,97187]
+print("moving reflected four, zero-seed third/fourth:",P,axis_counts,axis_products)
+
+# Reflected fifth-only second axis: genuinely all fixed raw-unit/moving roles.
+rfsource=pinned("dirk14-single-support-fourth-refund-replay.py",
+                "1673fc97470c2de3cbd7ddffa54d8a1cc3f35b887a06d3352fc7532730818c7e")
+old_pair="combinations([0,*[x for x in S if x not in R]],2)"
+old_mask="                    for sigma in pair:"
+rffrom="def weight(T,x):"
+rfto="assert (counts,products,guards)"
+assert all(rfsource.count(k)==1 for k in (old_pair,old_mask,rffrom,rfto))
+rfsource=rfsource[rfsource.index(rffrom):rfsource.index(rfto)]
+rfsource=rfsource.replace(old_pair,"combinations([1,*[x for x in S if x not in R]],2)")
+rfsource=rfsource.replace(old_mask,"                    for sigma in (pair if t==last else ()):")
+RF=dict(p=P,S=ROOTS,inv=inv,hull=hull,card=card,J=J,prod=prod,combinations=combinations)
+run(rfsource,RF)
+rfout=(RF["counts"],RF["products"],RF["guards"])
+assert rfout==([1260,10080,5040],[40340,78593,6063],[20920,76590,95963,17225])
+
+rfcount,rfunits=0,1
+for R in combinations(ROOTS,4):
+    KR=hull([0,*R])
+    for last in R:
+        T=[x for x in R if x!=last]
+        KT=hull([0,*T])
+        for nu in (1,*[x for x in ROOTS if x not in R]):
+            u=sum((x-nu)*J(KT,x)*third_weight(T,x)*inv(J(KR,x)) for x in T)%P
+            assert u,(R,T,nu)
+            rfcount+=1
+            rfunits=rfunits*u%P
+assert (rfcount,rfunits)==(560,66752)
+print("moving reflected fifth-only refunds:",P,*rfout,(rfcount,rfunits))

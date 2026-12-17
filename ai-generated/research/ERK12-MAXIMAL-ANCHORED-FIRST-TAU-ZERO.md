@@ -2,6 +2,8 @@
 
 **Scope.** Real strict width-19 ordinary ERK12 in the actual aligned proper nonlocal/full-fourth length-three phase. Keep \(L_6=\operatorname{Ann}(E_5+\mathbb RT)\) with no local row, the genuine rank-six \(V=F_5+CF_5=U+wP_3(C)\) with whole raw \(F_5=U+wP_2(C)\), \(F_4=U+wP_1(C)\), and both members of the proper mixed 15/16 inlet \(h\)-active. Use the [stationary transpose](ERK12-LENGTH-THREE-STATIONARY-TRANSPOSE.md), so \(F_6=V+\mathbb R\tau,\ \tau=F_0(C)\mathbf1-T/(42b_{19})\notin V,\ F_0=XD_5\), the core consists of two literal \(h\)-quiet raw axes, and \(h\odot w\in W=\operatorname{Ann}E_6\). The anchored sites are the weighted sites together with literal origin when its weight is zero. Take **nine** anchored sites. The first section earns first nonliteral living no later than physical9. For the rest additionally take \(F_3=U\) literal at 2,3 and assume the first nonliteral living read of \(\tau\) is zero. It is then physical8, with raw numerical zero6, and exactly one of physical9,10 lives; if it is 9, raw10 is distinct and its actual tap from living9 is zero. The remaining alternatives are stated below. This is not the whole raw \(F_6\) chart or a full maximum-census exclusion.
 
+**Conclusion.** The aligned proper nonlocal, full-fourth length-three, maximal-nine case with literal third-grade core and zero first nonliteral living read of \(\tau\) is excluded. The 9/10 pair is mixed: the living-first same-clock order is excluded by the half-clock comparison, the raw-first same-clock order by the eighth-grade comparison, and both distinct orders by the final seventh-grade argument below. First nonliteral living reads with nonzero \(\tau\) and other third-grade cores are not covered.
+
 ## True complete cubic head and an early cutoff
 
 There are ten nonorigin raw sites, hence eight exterior raws after the two literal core axes. The true \(h\odot w\) row has seven paid polynomial moments through degree six. Its pool at the active proper mixed inlet is nonzero: the living member reads zero head, the raw member reads nonzero head by the stationary transpose, and the local two-feature bound prevents any other exterior contributor there. Thus there must be at least eight nonzero pools. Therefore the eight exterior raws have distinct clocks and each \(h_i w_i\ne0\). With their hull \(P_8\), \(\mu_i=h_i w_i=\gamma/P_8'(c_i)\), \(\gamma\ne0\). Testing \(h\odot w\in W\) on the genuine \(wC^j\in F_6,\ j\le3\), gives \(\sum_i\mu_i w_i c_i^j=0\). That four-dimensional null space consists exactly of the cubic evaluations (the degrees against \(\mu\) are at most six). Thus \(w_i=P(c_i)\) on **all eight** exterior raws, with \(\deg P\le3\).
@@ -327,3 +329,87 @@ Finally \(\Psi-(u/q)\Gamma\) is an actual \(E_6\) column, zero through11, nonzer
 The companion exact checker uses the existing split place 113, all five simple proper roots \(7,21,57,93,107\) of \(D_5\). Work in \(\mathbb F_{113}[D]/(Q_d(D))\) **without assuming the cubic irreducible**. Its degree-three leaders are \(17,21,94,88,47\); reducing at any extension place of the actual algebraic \(d\) is legitimate. The checker gives gcd one with \(Q_d\) for \(1-D,\ 7-5D,\ K(D),\ 1-zD\), the living cubic leading and its early-\(Q_2\)/half tests, the affine raw leaders, the two different-read Sylvester comparisons, the initial \(H,N\) resultant, both bracket failure tests, and \(F\) at the raw affine root. It uses only degree at most three (in \(D\)) residue vectors and tiny Sylvester determinants. In the living bracket test it first reduces the degree-six extra expression by the unit-leading living cubic; for affine raw tests one can use homogeneous evaluation to avoid division by an unproved leading. These are direct co-primality guards, not lifted/sampled resultant multiplicities. The unit leads just listed make every relevant real algebraic clock integral at a good extension place. In particular no unknown RK coefficient is reduced. The displayed actual cubic/linear reductions and all measured divisions precede this modular contradiction.
 
 Run `node erk12-max-anchor-same-clock-replay.js` for the exact fixed-role checks.
+
+## Maximal anchored nine: the two distinct mixed 9/10 orders are excluded
+
+**Exact scope.** Use the checked maximum-nine aligned proper nonlocal/full-fourth length-three phase with literal \(F_3=U\) and first nonliteral living read of the true sixth marker \(\tau\) equal to zero. Use both preceding distinct mixed-order arguments: the first nonliteral living is physical8 at a proper \(D_5\)-root \(z\), rawzero6 and raw7 are as calibrated, and physical9/10 are a **distinct** mixed pair with the living half \(h=1/2\), raw \(d\), and actual \(B_{10,9}=0\), in either order. Both earlier notes have already earned true \(D v_f=D\phi=0\), the original affine \(d\)-selector, and that physical12 lives. Here the genuine seventh column \(D\psi\), with its already paid rank-one front, excludes all remaining physical11/12 choices. No eighth model, higher scalar separation, or tap after physical12 is used.
+
+Normalize \(X=C/z,\ B=A/z,\ D=BX-XB+B^2,\ \phi=Bv_f,\ \Psi=B\phi,\ \chi=\delta Bv_g,\ G=\delta Dv_g,\ \bar P=\delta P,\ \bar L=\delta L=5(X-d)/(1-d)\). Put \(q=q_f=X(X-1)Q_2,\ Q_2=X^2-X+1/5\). At a clock \(x\) write \(j=x(x-1),\ y=x-h,\ l=x-d\). Off the literal core the existing genuine fits give
+\[
+ \phi_R=-\bar L(x)q(x)/50,\qquad \phi_L=j^2y/5,\qquad
+ G=(1-X)\chi+5(3-X)\phi+30\Psi.
+\]
+Subscripts \(R,L\) mean an actual raw or living read of these columns. In the actual seventh kernel through10 the known generator, multiplied by \(\delta\), is
+\[
+        K_7^*=(X-h)G+\tfrac12\delta wq+u,\qquad u\in U.
+\]
+The definition uses the actual raw-\(d\) scale \(-1/2\) proved in \(\texttt{723a1dff}\). That proof also supplies the genuine fifth \(\psi=(X-d)v_f-\kappa\phi\), supported only on anchored coordinates with first nonzero read at the half living, and \(D\psi=\alpha K_7^*\). The genuine equality
+\[
+       D\psi=BX^2v_f-X^2\phi+2X\Psi-2B\Psi
+\]
+follows from \(Dv_f=D\phi=0\). In particular \(B\Psi\) vanishes through12 since \(\phi\) vanishes through10.
+
+### Distinct 11/12, independent of their order
+
+At actual11, \(\Psi_{11}=0\) by strictness. For distinct 12, true \(D\phi=0\) kills \(B_{12,11}\) since \(\phi_{11}\ne0\); hence \(\Psi_{12}=0\) as well. The only \(v_f\)-donors at either read are at \(h,d\). Therefore \(BX^2 v_f=(h+d)BXv_f-hd\phi\) on those reads and \(BXv_f=X\phi-\Psi\), so \(D\psi=-yl\phi\).
+
+At a living read with \(\Psi=0\), one has \(G=-j^3\) and \(K_7^*=yG=-5j\phi_L\). At raw with \(\Psi=0\), the original two fifth fits give
+\[
+ G_R=-5j q+20y\phi_R,\qquad
+ (K_7^*)_R=yG_R+\bar P q/2=-5j\phi_R.
+\]
+For the latter equality substitute \(\bar P=10jy+Q_2\bar L\), and use \(20y^2-25Q_2=-5j\). Thus every read in question requires
+\[
+                 5\alpha=g(x):=\frac{(x-h)(x-d)}{x(x-1)} .
+\]
+There is no division by \(x-h\) or \(x-d\). The denominators and \(\phi\) are nonzero: new raws have actual distinct exterior head clocks away from \(0,1,r,s,d\), and new lives differ from actual anchored \(0,1,h\).
+
+The inherited selector says any of these raw clocks is the sole other raw root \(f\) of the affine \(H_R\); any living clock solves the inherited genuine cubic \(C_L(X)=a_3X^3+a_2X^2+a_1X+a_0\). The measured \(d,H_R,C_L\) and their unit leading checks are exactly those of \(\texttt{723a1dff}\). For one raw \(f\) and one living \(e\), \(g(e)=g(f)\) gives the previously checked \(S_f(e)=0\) after removing the genuine \(e-f\) in characteristic zero. This rules out **either physical order**; no orientation was used in the preceding zero-tap argument. For two distinct living clocks \(e,e'\), equality of \(g\) gives \((h-d)ee'+hd(e+e'-1)=0\). Vieta implies that the third root \(t\) of \(C_L\), with multiplicity, kills
+\[
+       Z(X)=(h-d)(a_3X^2+a_2X+a_1)-hd(a_2+a_3(X+1)).
+\]
+The five inherited good-place checks have \(\gcd(C_L,Z)=1\), so this is impossible. Two raws were already excluded (only one available \(f\)). No separation of residue-field roots is needed for this argument.
+
+### The reverse same-clock read, with the actual retap retained
+
+The earlier forward same-clock veto treated living11/raw12. Remains raw11/living12 at their same clock \(f\), necessarily the same affine-selected \(H_R(f)=0\) since \(\Psi_{11}=0\). Here \(f\notin\{0,1,r,s,d,h\}\) by genuine exterior raw and anchored living distinctness; hence \(j,q,\bar P,\phi_R\ne0\). All quantities below are evaluated at \(f\). By the just-proved raw identity at actual11, \(\alpha=yl/(5j)\).
+
+Let \(t_*=B_{12,11}\) be the literal tap. Now \(\Psi_{12}=t_*\phi_R\). The only additional \(v_f\) donor beyond the \(h,d\) clocks is physical11 at \(f\), so the exact same-clock difference of the actual \(D\psi\) reads is
+\[
+  (D\psi)_{12}-(D\psi)_{11}
+  =-yl(\phi_L-\phi_R)+\Psi_{12}(y+l)+t_*yl q .
+\]
+This follows directly by adding \(t_*ylq\) to the prior identity for \(BX^2v_f\); the \(B\Psi\) term is still zero. As \(\phi_R=-lq/[10(1-d)]\), the total coefficient multiplying \(\Psi_{12}\) is \(y+l-10(1-d)y\).
+
+Write \(F(X)=F_0(zX),\ F_h=F(h)\ne0,\ \lambda=1/(64F_h)\) and \(K=\delta K_1\), exactly the affine inherited from the two early \(r,s\) reads, so that \(G=\lambda[\tau-wX(X-1)K_1+U]\). Put \(b_*=5\lambda K(f)\). Since both reads are preterminal, their true \(\tau\)-values agree, and \(wK_1=5\bar P K\) at raw. Hence \(G_R-G_L=-\bar Pj b_*\). On the other hand the actual fifth differences are \(\phi_R-\phi_L=-\bar Pj/50\) and \(\chi_R-\chi_L=\bar Pj/2\); the true identity for \(G\) gives
+\[
+        \Psi_{12}=\frac{\bar Pj}{30}(b_*-2y/5).
+\]
+The corresponding literal \(K_7^*\) difference (living minus raw) is \(\bar Pj(yb_*-Q_2(f)/2)\). Substitute both expressions into the actual \(D\psi=\alpha K_7^*\) difference and divide by \(\bar Pj\ne0\):
+\[
+ -yl/50+(b_*-2y/5)(y+l-10(1-d)y)/30
+                    =\frac{yl}{5j}\,(yb_*-Q_2(f)/2).
+\]
+Because \(y^2=j+1/4\), the background at \(b_*=2y/5\) cancels exactly. The remaining necessary equality is
+\[
+ (b_*-2y/5)\bigl(2j[(10d-9)y-5l]-3l\bigr)=0.
+\]
+Neither factor is possible at the fixed place. In particular no zero same-clock tap or primitive read at a living stage was assumed.
+
+### The small exact supplement
+
+The companion JS replays all five simple \(D_5\) roles at \(113\), with the prior proof's exact affine selectors and cubic. It checks their nonzero unit leaders and \(1-d,F_h\) and the following truly new entries:
+\[
+\begin{array}{c|rrrrr}
+ z&7&21&57&93&107\\
+ f&63&106&49&73&3\\
+ \gcd(C_L,Z)&1&1&1&1&1\\
+ 320F_h(b_*-2y/5)&88&35&88&10&50\\
+ 2j[(10d-9)y-5l]-3l&29&6&28&4&29 .
+\end{array}
+\]
+It also retains \(\gcd(C_L,S_f)=1\). Both \(d,f\) are integral at the chosen place by the unit affine leaders; for the living-pair gate, the unit cubic leader makes the actual third root integral at an extension. No unknown tableau coefficient is reduced. All previous same-clock-forward and raw12 checks remain the original exact replays.
+
+So **both distinct orders at 9/10 are excluded** in this precise first-\(\tau\)-zero maximal anchored-nine literal-third chart. Together with the separate audited same-half and same-\(d\) exclusions this finishes that first-\(\tau\)-zero branch only. The first nonliteral living with nonzero \(\tau\), other flags and censuses, and the unrestricted width bound are not claimed.
+
+Exact replay: `node erk12-max-anchor-distinct-mixed-closure-replay.js` in this directory.

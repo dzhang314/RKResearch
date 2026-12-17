@@ -662,6 +662,101 @@ This adds to the first-clean condition \(\int_0^{q} X R_2\,dX=0\).
 
 **Why two tempting early comparisons do not spend the pencil.** In forward coordinates the nonconstant pencil part of \(132 H_5(1-X)\) is \(B=XG_\alpha'-5G_\alpha\), with constant part \(-G_\alpha\). Let \(I_M(p)=\int_0^1 Y M(Y)p(X)\,dX\), and \(\Delta\) take the difference of normalized \(Jp/\lambda\) at the two earlier proper living rows. They have no retaps within 12–14. For \(H_5\) and the dirty-only early \(v\), the dirty affine kernel and the actual \(K\)-read give the comparison \(\Delta H_5/I_M(H_5)=\Delta G_\alpha/I_M(G_\alpha)\) in cross-multiplied form: \(s_*\sigma|_{\rm dirty}H_5=I_M(H_5)\) by support, and \(s_*\sigma|_{\rm dirty}v=\beta_a M(a)G_\alpha(\alpha)=I_M(G_\alpha)\) by the true inlet pair. But \(JB=XG_\alpha-6JG_\alpha\), and integration by parts gives \(I_M(B)=-6 I_M(G_\alpha)\), the extra integral of \(X Y L G_\alpha\) being zero by exact Lobatto quadrature. The marked comparison with \(YH_5,Yv\) likewise cancels the pure seventh trace by the normalized difference, but \(J(YB)=XYG_\alpha+JG_\alpha-7J(YG_\alpha)\), \(I_M(YB)=(1-7a)I_M(G_\alpha)\) by the same true quadrature, and \(\Delta(YG_\alpha)=a\,\Delta G_\alpha\) follows identically from \(J[(Y-a)G_\alpha]=-JF_0\). Thus neither exact comparison fixes \(k\). A quadratic mark needs true grade seven and the next living trace is no longer one-dimensional. No residual coefficient, root role or deletability is asserted.
 
+## Nonzero-total U0: the zero physical-12 advance is impossible
+
+**Scope.** Use the nonzero-total carrier theorem above in its exact real
+width-19 aligned proper nonlocal ERK12 full-spread, wholly raw fifth,
+zero-core chart. This excludes only its \((U_A)_{12}=0\) branch.
+No replay or new numerical guard; the previously paid off-grid \(q_*\)
+and original tail calibrations are used. No claim for \((U_A)_{12}\ne0\).
+
+Take the same reflected clocks \(Y=I-C\), actual \(V,\ U_A=VA,\ K=U_AA\),
+\(\beta=bY,\ h=2\beta A-\beta Y,\ D=AY-YA-A^2\), and
+\[
+ U_A=\beta L+h(Y-a)R_1,\quad K=\beta M+hR_3+s_*\sigma,\quad
+ L(y)=y(y-a)^2/4,\quad M(y)=y^2(6y^2-15ay+10a^2)/120 .
+\]
+Here \(s_*\ne0,\ R_1(a)\ne0\), and \(R_1\) has the sole off-grid
+root \(q_*\notin\{0,1,a,c,d,u,t\}\). In this branch the early two
+proper lives \(c,d\) and the unique clean raw \(q_*\) occupy actual
+12–14; the active clean raw/living inlet at \(a\) is 15/16, and the
+proper lives \(u,t\) are 17/18. The six dirties are through 10.
+The proven supports are \(U_A\) through 11 and \(K\) through 10;
+\(K A\) stops through 9 by strictness. The true \(L_6\) has no nonzero
+row supported through 11 by the actual \(E_5\) detector. In particular
+\(U_AD=0\) since this true \(L_6\) row stops through 10. At physical
+raw 11 the clock is off all preterminal living labels and \(q_*\),
+and its original \(h\ne0\), so \((U_A)_{11}\ne0\).
+A numerical unit raw (reflected clock zero) is not excluded by this
+description.
+
+**One more actual advance.** The true cost-six primitive is
+\[
+ K A=\beta\mathcal I M+hS_4+\sigma T_1,\qquad
+ (\mathcal I M)(y)=y^{-1}\int_0^y tM(t)\,dt .
+\]
+Indeed \(K-\beta M\) pairs to zero on the true \(E_6\), and an actual
+\(A E_5\) has exactly its scalar primitive at the order budget in the
+\(\beta M\) pairing; exchanging the two scalar integrals gives
+\(\beta\mathcal I M\). The difference also kills the literal terminal
+(\(AT=0=YT\)), so it belongs to the true
+\(L_6=hP_4+\sigma P_1\). Thus \(S_4,T_1\) are of degrees at most
+four and one. Put
+\[
+ Q=T_1/s_*,\qquad P=\mathcal I M-QM,\qquad
+ R=S_4-QR_3,\qquad K A-KQ(Y)=\beta P+hR .
+\]
+All row clocks in this formula multiply on the right. Evaluating on
+the true \(h\)-neutral inlet column \(v_0\) gives \(P(a)=0\):
+both \(K,K A\) clear its two sites, \(Yv_0=a v_0\), and
+\(\beta v_0\ne0\).
+
+At each of the four actual proper living sites \(y=c,d,u,t\),
+\(U_A=K=K A=0\) and \(h\ne0\); the first equation determines
+\(\beta/h=-4R_1(y)/[y(y-a)]\). Thus
+\(R(y)=4R_1(y)P(y)/[y(y-a)]\) at those four sites. The same equality
+holds at the actual \(q_*\) raw because both \(R(q_*)\) and \(R_1(q_*)\)
+are zero. Since \(P(0)=P(a)=0\), the displayed right side is a
+polynomial of degree at most four, so these are five genuine
+distinct interpolation reads. At the actual raw 15, both \(K,K A\)
+and \(\beta\) are zero, \(h\ne0\), so \(R(a)=0\). The polynomial
+identity and nonzero \(a,R_1(a)\) therefore give \(P'(a)=0\).
+Because \(M(a)=a^4/120\ne0\), this value and derivative determine
+the affine \(Q\) uniquely. Direct multiplication, using
+\((\mathcal I M)(y)=y^3(2y^2-6ay+5a^2)/240\), gives
+\[
+ Q(y)=y-a/2,\qquad P(y)=-y(y-a)L(y)/6.
+\]
+The identity for \(R\) is now equivalently \(R(y)=-y(y-a)^2R_1(y)/6\).
+Consequently this is a global identity of the **actual original** rows:
+\[
+                 K A=K(Y-a/2)-U_A\,Y(Y-a)/6.                     \tag{*}
+\]
+It requires neither a fitted \(\sigma/h\) ratio nor a comparison of
+two marked early primitives.
+
+**Read actual 11, then 10.** At 11, \(K=K A=0\) and \(U_A\ne0\), so
+\((*)\) gives \(Y_{11}\in\{0,a\}\). Its clock cannot be \(a\), whence
+\(Y_{11}=0\). At 10 the literal adjacent \(U_A D\)-read is
+\[
+  0=(Y_{10}-Y_{11})(U_A)_{11}A_{11,10}=Y_{10}K_{10}.
+\]
+The square has no length-two adjacent path, and the equality to
+\(K_{10}\) uses the actual support through 11, not a projected row.
+If \(Y_{10}\ne0\) then \(K_{10}=0\), excluding a dirty 10 because
+its \(K\)-read is \(s_*\sigma_{10}\ne0\). Actual 10 is before the
+first proper live, so it is then a clean raw. Its clock is off all
+preterminal living labels (hence off \(a\)) and off \(q_*\), so
+\((U_A)_{10}\ne0\). Reading \((*)\) at 10 with \(K A=K=0\) now gives
+\(Y_{10}=0\) or \(a\), impossible. If \(Y_{10}=0\), it cannot be a
+second clean raw at the actual clean 11 clock. Thus it is dirty,
+\((U_A)_{10}=0\) and \(K_{10}=s_*\sigma_{10}\ne0\); \((*)\) gives
+\((K A)_{10}=-aK_{10}/2\ne0\), contradicting its actual support.
+
+This excludes the zero-advance branch before any free-pencil
+elimination. It makes no deletability claim and leaves the
+nonzero-advance and other full-spread architectures outside the result.
+
 ## Full-fourth length three with literal third core: first living row is after eight
 
 **Scope.** Use the [proper nonlocal full-fourth length-three transpose gate](ERK12-LENGTH-THREE-STATIONARY-TRANSPOSE.md), and assume the actual \(F_6\) wholly raw and \(F_3=U\). The gate gives two literal raw \(U\) axes; the low-grade detection through physical 3 places them at 2,3. The actual ordinary living grid is the seven-node Lobatto grid with literal origin living (a later numerical zero would give the excluded local contrast). This is a necessary cutoff, not exclusion of later living reads or of the full length-three chart. It does not include a noncore \(F_3\).

@@ -507,3 +507,75 @@ Run the [exact companion](erk12-quiet-eight-anchor-equal-mixed-finite-scalar-pro
 \[
  \texttt{quiet eight equal mixed finite scalar witness 113 58 28 21 [56, 12, 102] [52, 68]} .
 \]
+
+## Quiet eight-anchor equal mixed checkpoint: raw11 followed by living12
+
+**Exact scope and result.** Keep the real strict aligned ordinary-order-12 width-19 quiet proper nonlocal/two-escape full-fourth length-three bank, wholly raw fifth with true terminal spill, original quiet living15/active raw16, \(n=8,s=3\), and **distinct** actual 13/14 (active living \(g\) and active raw \(x=q_*\), either order). This excludes actual **raw11 followed by quiet living12 at their common reflected clock \(c\)**. It uses their genuine nonzero \(12\leftarrow11\) tap. The opposite living11/raw12 order, different early pair, different tail, and unrestricted width are not closed by this result.
+
+### Actual affine comparison and one rank-three norm
+
+Take the supported fifth \(f\) and its nonzero barycentric numerator \(\rho\) from the common ordinary-row reduction. The raw11 read is nonzero and \((Af)_{12}=A_{12,11}f_{11}\ne0\). The true \(Df\in F_7\) clears through12: the only possible incoming contribution there contains the clock difference \(c-c\), and there is no two-step path. The five output moments \(b_{\rm out}Y^k\), \(0\le k\le4\), separate the five remaining living reads at \(g,a,u,t\) and the terminal stage. The genuine \(h,hY\) moments separate the two remaining raw reads \(x,a\). Thus \(Df=0\).
+
+On the \(h\)-active reads, the actual \(E_5,E_6\) restrictions of \(f,Af\) are polynomials of degrees at most five and six: \(U\) vanishes there, \(w\) is proportional to the cubic \(P_*\), and \(T\) is absent. They clear the same five earlier active raw labels, and \(f_{11}\ne0\). Thus \(Af=\Lambda(Y)f\) there for one affine \(\Lambda\), with \(\Lambda(c)=0\) from the literal raw11 read. At the sites \(i=g,x\), \(Df=0\) gives
+\[
+(c-i)(Af)_i=A_{i,12}(Af)_{12},
+\]
+since inputs at 11 and 12 share clock \(c\) and the actual \(14\leftarrow13\) tap is zero. The actual \(S_{12}\) and \((VD)_{12}=0\) give
+\[
+ A_{g,12}=\frac{(c-x)S_{12}}{(g-x)V_g},\qquad
+ A_{x,12}=\frac{(g-c)S_{12}}{(g-x)V_x}.
+\]
+Write \(k=Kf/(\kappa_R\rho)=S_{12}(Af)_{12}/(\kappa_R\rho)\ne0\). Substitute the six \(hf\) cardinal evaluations and the actual ratios
+\[
+ \frac{V_g}{h_g}=-\frac{4(2-m)\kappa_R J_2(g)}{g},\qquad
+ \frac{V_x}{h_x}=(x-a)\theta
+\]
+(the first follows from \(S_g=0\) and the inlet). This gives
+\[
+ \frac{\Lambda(g)}{k}=\frac{(c-x)g(g-a)}{4(2-m)},\qquad
+ \frac{\Lambda(x)}{k}=\frac{(g-c)J_2(x)}{4(m-1)} .
+\]
+Since \(\Lambda(g)/(g-c)=\Lambda(x)/(x-c)\), substitution of \(C=c/a,G=g/a\) and \(J_2(am)=a^2m(1-m)^2/(2-m)\) gives
+\[
+ (C-m)^2G(G-1)=m(m-1)(C-G)^2 .
+\]
+Remove the nonzero factor \(G-m\) to get the actual affine selector
+\[
+ (C^2-2Cm+m)G+C^2(m-1)=0 .
+\]
+Its coefficient of \(G\) cannot vanish because \(C\ne0\) and \(m\ne1\). This selector is for raw11/living12 only.
+
+Write \(\Theta_a(c,g)=g(c^2-2acm+a^2m)+ac^2(m-1)\). The product \(\Theta_a(c,g)\Theta_a(g,c)\) is symmetric in \(c,g\); with \(r=c+g,\ p=cg\) it is exactly
+\[
+ \Psi_a(r,p)=a^3m(m-1)r^3+p^3+
+       [(9m^2-8m+1)a^2-(m+1)ar]p^2+
+       [m^2a^4+(-2m^2+3m)a^2 r^2+(-5m^2+3m)a^3 r]p .
+\]
+Use the ordinary hull Cramer construction above, with \(u+t=3a/[2(2-m)]\), \(ut=a^2m/[2(2-m)]\). After deflation by the monic \((Y-a)J_2(Y)\), use a polynomially scaled cubic \(dY^3+r_2Y^2+r_1Y+r_0\), whose true roots are the actual \(b,c,g\). Its leading \(d\ne0\) by the actual Cramer pivot: before cancelling common coefficient factors the leader is \(132 L\) times the common denominator-clearing factor, which only clears \(2-m\) and constants. Thus removing the common coefficient factor does not lose a genuine point. Let the monic cubic have elementary coefficients \(s_1=-r_2/d,s_2=r_1/d,s_3=-r_0/d\). On its omitted root \(X=b\) use \(r=s_1-X,\ p=s_2-X(s_1-X)\), with no division by the omitted root. The product above must vanish at that actual root. Hence its **rank-three multiplication norm**, cleared by \(d^6\), is a necessary numerator \(N(a,m)=0\). The universal norm has total degree six in \(s_1,s_2,s_3\); the composed numerator has bidegree \((66,30)\). No other physical orientation is included by taking the symmetric product.
+
+### Projection, including the three singular components
+
+The ordinary \(a\)-root polynomial \(A(a,m)\) from the same Cramer deflation has bidegree \((12,4)\) and \(a\)-leader \(91476m^4\), nonzero on the actual inlet. The primitive \(a\)-resultant with \(N\) has degree 624 and is exactly
+\[
+       m^{168}(m-2)^{96}(F_4 F_{8,1}F_{8,2})^6\,F_{240}
+\]
+up to a nonzero rational constant. Here \(F_4,F_{8,1},F_{8,2}\) are the degree \(4,8,8\) irreducible factors of the \(a\)-resultant of \(A\) with the cleared pivot \(d\), and \(F_{240}\) is primitive. The checker reconstructs the **exact integer resultant** by polynomial interpolation to the proven degree bound \(66\cdot4+12\cdot30=624\), using prescribed-degree Sylvester specialization (including a leading-drop correction). All identities and factor removals are over characteristic zero. Its two good modular factor-degree lists \((1,1,58,180)\) at 137 and \((9,69,162)\) at 239 have only common subset sums 0 and 240, with leading degree retained. Thus \(F_{240}\) is irreducible over \(\mathbb Q\), not just a polynomial with a convenient linear residue.
+
+For each of the three small factors the exact subresultant of \(A,d\), reduced over its number field, supplies one linear equation for \(a\). Substituting its root gives \(A=N=d=0\) in that field. Moreover the respective good residues \((\text{prime},m,a)=(113,15,29),(113,7,56),(101,17,100)\) give linear gcds of \(A,N\) in \(a\), with the \(A\)-leader a unit. This proves the displayed root is the **only** characteristic-zero common root there: the monic common factor divides the monic normalization of \(A\), hence is integral at the chosen place, and reduces to a divisor of the linear gcd without losing degree. These three components therefore force \(d=0\), impossible in the actual chart. Merely seeing a singular residue would not by itself exclude them. After also removing \(m=0,2\) by the actual inlet, the real \(m\) must be a root of the irreducible \(F_{240}\).
+
+### One good place and the true ordinary contradiction
+
+Use the end value \(m=36\bmod113\) of \(F_{240}\) with unit leader. This chooses a place of the actual \(\mathbb Q(m)\); the \(A\)-leader is a unit there, so the actual \(a\) is integral in an extension. The specialized gcd of \(A,N\) is \(a-57\). At this value the actual Cramer pivot reduces to \(L=54\); the deflated monic cubic has simple distinct roots \(21,93,107\). Thus the actual normalized early roles are integral there and their reductions are necessarily distinct.
+
+For the role check put \(n_C=(1-m)C^2,\ d_C=C^2-2mC+m\), and let \(P(Z)=Z^3+c_2 Z^2+c_1Z+c_0\) be the normalized early cubic. The literal raw11 selector is \(d_C G=n_C\). Both \(C,G\) are actual distinct roots, so its **polynomial** divided difference gives
+\[
+ n_C^2+n_C d_C C+d_C^2 C^2+c_2(n_C d_C+C d_C^2)+c_1d_C^2=0 .
+\]
+The gcd with \(P(C)\) in this residue is \(C-73\), and \(d_C(73)\) is a unit, giving the **only** role \(G=101\) (reflected \(c=93,g=107\)). This test does not discard any role by dividing by a potentially singular reduced \(G-C\) or \(d_C\). The other actual early root is \(b=21\).
+
+Finally use the actual raw11/living12 retained \(H\)-density from the common ordinary-row calculation above at this single surviving component. All its denominators are units (including the actual \(H_{11}\) coefficient, \(M(C)\) and its three active partial-fraction denominators). The independent true ordinary row \(\beta D_5(Y)f=0\) has normalized value **37 modulo 113**, a contradiction. No unknown tableau coefficient, stage tap, or \(hf\)-scale is reduced; the use of one residue is justified by the exact irreducible \(m\)-component and the complete role test.
+
+Run the [exact checker](erk12-quiet-eight-anchor-raw11-equal-living12-affine-norm-closure-replay.py) with `python -B` and no arguments. Independent replay reproduced
+\[
+ \texttt{quiet eight raw11 equal closure 624 [168, 96] [4, 8, 8, 240] [(113, 15, 29), (113, 7, 56), (101, 17, 100)] [113, 36, 57, 54, 73, 101, 37]} .
+\]

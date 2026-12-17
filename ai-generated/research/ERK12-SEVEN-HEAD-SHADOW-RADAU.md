@@ -69,3 +69,9 @@ It needs no division by \(a-y_0\). In all nine selected p113 early factor fields
 The two \(z\)-places at each prime are legal because the non-midpoint quartic becomes \(528w^4-120w^2+5\) after \(z=\tfrac12+w\) and scaling, hence is 5-Eisenstein. Extend to the actual integral \(l\) and then \(a\). The exact replay checks the stated leaders and unit normalizations, uses the same padded quartet inlet norm for both equal consumers, and does not choose distinct reduced roots. This packet contains **no** exclusion for living literal origin with a distinct mixed pair or the reverse equal pair.
 
 From this directory, run the exact replay with `python3 -B erk12-seven-head-shadow-radau.py`.
+
+The [reverse equal-clock continuation](ERK12-SEVEN-HEAD-SHADOW-LIVING-REVERSE.md) now handles living literal
+origin with raw row 11 followed by living row 12 at the same abscissa.
+For a living literal origin in the repeated-fourth-read chart the two
+**distinct** mixed orders remain; this does not treat a genuinely living
+fourth read.

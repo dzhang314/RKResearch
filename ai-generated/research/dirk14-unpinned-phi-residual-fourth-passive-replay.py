@@ -657,16 +657,12 @@ def extension_norm(a,h,B):
   s=(B.minus if sum(v[i]>v[j] for i in range(n) for j in range(i+1,n))%2 else B.plus)(s,a)
  return s
 
-def phi_alias_norm(K,pt,h):
- # K[t]/pt (t=third/e), the ordered complementary pair, then fourth y.
- T=Efield(K,pt);t=[K.zero,K.one]
- s=T.minus(T.lift(K.minus(K.zero,pt[2])),t)
- m=T.minus(T.lift(pt[1]),T.times(t,s))
+def slot5_alias_contact_norm(T,p,h,s,m,t,scalar):
  class Pair(Quad):
   def nz(self,a):return any(self.B.nz(c) for c in a)
  V=Pair(T,s,m)
  v=V.gen;w=V.minus(V.lift(s),v);t=V.lift(t)
- def ck(n):return V.lift(T.lift(K.lift(n)))
+ def ck(n):return V.lift(scalar(n))
  def neg(n):return V.minus(V.zero,n)
  def pr(*aa):
   r=V.one
@@ -681,7 +677,7 @@ def phi_alias_norm(K,pt,h):
   b=V.zero
   for c in reversed(A):b=V.plus(V.times(b,a),c)
   return b
- def J(A):return [V.zero]+[scl(c,pow(i+1,-1,K.p)) for i,c in enumerate(A)]
+ def J(A):return [V.zero]+[scl(c,pow(i+1,-1,p)) for i,c in enumerate(A)]
  def fit(values):
   A=[]
   for x,z,other in zip((v,w,t),values,((w,t),(v,t),(v,w))):
@@ -689,7 +685,6 @@ def phi_alias_norm(K,pt,h):
    A=add(A,sc(mul([neg(a),V.one],[neg(b),V.one]),pr(z,V.inv(pr(V.minus(x,a),V.minus(x,b))))))
   return A
  s=V.plus(v,w);m=pr(v,w);ss=pr(s,s);l=V.minus(v,scl(w,2));r=V.minus(scl(v,2),w)
- p=K.p
  R=[m,neg(s),V.one];q=[V.zero]+R
  D=sc([pr(m,s),V.minus(scl(ss,4),scl(m,21))],scl(V.inv(r),-pow(10,-1,p)))
  k=scl(l,pow(2,-1,p))
@@ -709,10 +704,18 @@ def phi_alias_norm(K,pt,h):
  B5=sub(JXQ,[V.zero]+JQ)
  U=sub(sub(M4,[V.zero]+M3),sc(mul([t,neg(V.one)],R),tau))
  F=sub(mul(U,B5),mul(sub(JXP,[V.zero]+JP),D5))
- h=[V.lift(T.lift(a)) for a in h]
+ h=[V.lift(a) for a in h]
  a,b=extension_norm(prem(F,h,V),h,V)
  s,m=V.s,V.m
  z=T.plus(T.plus(T.times(a,a),T.times(s,T.times(a,b))),T.times(m,T.times(b,b)))
+ return z
+
+def phi_alias_norm(K,pt,h):
+ # Choose the marked t in the elected unordered Phi triple.
+ T=Efield(K,pt);t=[K.zero,K.one]
+ s=T.minus(T.lift(K.minus(K.zero,pt[2])),t)
+ m=T.minus(T.lift(pt[1]),T.times(t,s))
+ z=slot5_alias_contact_norm(T,K.p,[T.lift(a) for a in h],s,m,t,lambda n:T.lift(K.lift(n)))
  return extension_norm(z,pt,K)
 
 def slot5_alias_jacobi(p):
@@ -738,10 +741,175 @@ def slot5_alias_jacobi(p):
   ds.append([len(f)-1 for f in cross])
  print("Slot-five alias fixed Jacobi ratio:",p,ds,"gcd degrees [0, 0]")
 
+
+# Theta(v,w;t) in the commuting pair-sum/product and tagged-root operators.
+THETA=[[(1125,1,4),(-250,3,3)], [(-10125,0,4),(2925,2,3),(-165,4,2)],
+       [(8100,1,3),(-2790,3,2),(231,5,1)], [(-3375,0,3),(-135,2,2),(378,4,1),(-43,6,0)],
+       [(810,1,2),(-297,3,1),(27,5,0)]]
+
+def theta_values(poly,p,flip=False):
+ a=[c*pow(poly[-1]%p,-1,p)%p for c in poly]
+ C=np.zeros((7,7),dtype=np.int64)
+ for i in range(6):C[i+1,i]=1
+ C[:,-1]=[-c%p for c in a[:-1]]
+ I=np.eye(7,dtype=np.int64)
+ if flip:C=(I-C)%p;a=flipped(a,p)
+ cp=[I,C]
+ for i in range(2,10):cp.append(cp[-1]@C%p)
+ # Remove both unwanted tags from each pair by the full ordered pair determinant.
+ diag=(-sum(d*np.kron(cp[9-i],cp[i]) for i,d in enumerate([16,-189,879,-2007,2280,-1152,227])))%p
+ dx=det(diag,p)
+ if not dx:return None
+ self_pairs=pow(-54,7,p)*pow(-a[0],9,p)%p
+ S=(comp(I+C,comb2)-comp(I-C,comb2))*pow(2,-1,p)%p
+ M=comp(C,comb2)%p
+ sp=[np.eye(21,dtype=np.int64),S];mp=[sp[0],M]
+ for i in range(2,7):sp.append(sp[-1]@S%p)
+ for i in range(2,5):mp.append(mp[-1]@M%p)
+ coeff=[sum(d*(sp[j]@mp[k]%p) for d,j,k in row)%p for row in THETA]
+ W=sum(np.kron(d,cp[i])%p for i,d in enumerate(coeff))%p
+ return det(W,p)*self_pairs*pow(dx,-1,p)%p
+
+def theta_norm(p,flip):
+ pts=[]
+ for s in range(p):
+  ell=8-7*s
+  if not ell%p:continue
+  a=theta_values([a+(b-a)*s for a,b in zip(L,XD)],p,flip)
+  if a is not None:pts.append((s,a*pow(ell,240,p)%p))
+  if len(pts)==243:break
+ assert len(pts)==243
+ f=interp(pts[:241],p)
+ assert all(ev(f,x,p)==y for x,y in pts)
+ return f
+
+# Genuine K-Frobenius on polynomial residue, aggregated before reducing in K.
+def theta_linear_quadratic(F,K):
+ def powk(a,n):
+  q=K.one
+  while n:
+   if n&1:q=K.times(q,a)
+   n>>=1
+   if n:a=K.times(a,a)
+  return q
+ d,p=K.d,K.p
+ f=powk(K.lift([0,1]),p)
+ kp=[K.one]
+ for j in range(1,d):kp.append(K.times(kp[-1],f))
+ kp=np.array(kp)
+ X=[K.zero,K.one]
+ def frobenius(A):
+  m=len(A)-1
+  g=ppow(X,p,A,K);powers=[[K.one]]
+  for j in range(1,m):powers.append(prem(pm(powers[-1],g,K),A,K))
+  def apply(a):
+   b=np.array(a)@kp%p if a else []
+   c=np.zeros((m,2*d-1),dtype=np.int64)
+   for row,x in zip(powers,b):
+    if not K.nz(x):continue
+    for i,y in enumerate(row):
+     if K.nz(y):c[i]+=np.convolve(x,y)
+   return ptr(c@K.R%p,K)
+  return apply
+ FF=frobenius(F)
+ Xq=X
+ for _ in range(d):Xq=FF(Xq)
+ Xqq=Xq
+ for _ in range(d):Xqq=FF(Xqq)
+ F1=pg(F,ps(Xq,X,K),K)
+ F2=pg(F,ps(Xqq,X,K),K)
+ Q,rem=pd(F2,F1,K);assert not rem
+ rng=Random(40037)
+ def split(A,m):
+  if len(A)==1:return []
+  if len(A)==m+1:return [A]
+  ff=frobenius(A)
+  for i in range(32):
+   u=K.lift([rng.randrange(p) for _ in range(d)])
+   x=ppow([u,K.one],(p-1)//2,A,K);w=[K.one]
+   for _ in range(m*d):
+    w=prem(pm(w,x,K),A,K)
+    x=ff(x)
+   g=pg(A,ps(w,[K.one],K),K)
+   if 1<len(g)<len(A):
+    h,rr=pd(A,g,K);assert not rr
+    return split(g,m)+split(h,m)
+  raise ValueError(("Theta split exhausted",m,len(A)))
+ A,B=split(F1,1),split(Q,2)
+ for L,target in ((A,F1),(B,Q)):
+  product=[K.one]
+  for g in L:product=pm(product,g,K)
+  assert len(product)==len(target) and all(not K.nz(K.minus(a,b)) for a,b in zip(product,target))
+ return A,B
+
+def theta_elected_data(f,p,flip):
+ K=Kfield(f,p);sig=K.lift([0,1])
+ cf=[K.plus(K.lift(a),K.scl(sig,b-a)) for a,b in zip(L,XD)]
+ ki=K.inv(cf[-1]);cf=[K.times(a,ki) for a in cf]
+ if flip:
+  cf=[sumK([K.scl(cf[i],(-1)**(j+1)*comb(i,j)) for i in range(j,8)],K) for j in range(8)]
+ K.inv(cf[0]);K.inv(sumK(cf,K));pinv(pder(cf,K),cf,K)
+ F1,F2=theta_linear_quadratic(cf,K)
+ F2+= [pm(a,b,K) for a,b in combinations(F1,2)]
+ zeros=[]
+ for F in F1:
+  t=K.scl(F[0],-1)
+  for P in F2:
+   if not prem(P,F,K):continue
+   s,m=K.scl(P[1],-1),P[0]
+   sp=[K.one,s]
+   mp=[K.one,m]
+   for j in range(2,7):sp.append(K.times(sp[-1],s))
+   for j in range(2,5):mp.append(K.times(mp[-1],m))
+   a=K.zero
+   for row in reversed(THETA):
+    b=sumK([K.scl(K.times(sp[i],mp[j]),d) for d,i,j in row],K)
+    a=K.plus(K.times(a,t),b)
+   if not K.nz(a):zeros.append((s,m,t,F,P))
+ assert len(zeros)==1,(flip,K.d,len(zeros))
+ s,m,t,F,P=zeros[0]
+ H,r=pd(cf,pm(F,P,K),K);assert not r and len(H)==5
+ val=slot5_alias_contact_norm(K,p,H,s,m,t,K.lift)
+ norm=det(np.array([K.times(val,K.lift([0]*j+[1])) for j in range(K.d)]),p)
+ assert norm,(flip,K.d)
+ return norm
+
+def slot5_alias_theta(p):
+ # Independent exact split comparison, skipping neither a pair nor a tag.
+ U=[18761,42331,49697,50767,51837,59203,82773];p0=101533
+ assert all(ev(L,x,p0)==0 for x in U)
+ for flip,V in enumerate((U,[1-x for x in U])):
+  z=1
+  for v,w in combinations(V,2):
+   s=(v+w)%p0;m=v*w%p0
+   coeff=[sum(d*pow(s,j,p0)*pow(m,k,p0) for d,j,k in row)%p0 for row in THETA]
+   for t in V:
+    if t not in (v,w):z=z*ev(coeff,t,p0)%p0
+  assert theta_values(L,p0,flip)==z==1136
+ x=Symbol("s");deg=[];head=[];rows=[];norms=[]
+ for flip in (False,True):
+  n=theta_norm(p,flip);deg.append(len(n)-1);head.append(n[-1])
+  assert len(n)==241 and stripped(n,p)[0]==0
+  assert gcd(n,[i*a%p for i,a in enumerate(n) if i],p)==[1]
+  with warnings.catch_warnings():
+   warnings.simplefilter("ignore",SymPyDeprecationWarning)
+   fac=[([int(k)%p for k in g.all_coeffs()[::-1]],e)
+        for g,e in factor_list(Poly.from_list(n[::-1],x,modulus=p))[1]]
+  product=[1];norm=1;ds=[]
+  for f,e in fac:
+   assert e==1 and f[-1]==1
+   product=[int(a) for a in iprod(product,f,p)]
+   norm=norm*theta_elected_data(f,p,flip)%p;ds.append(len(f)-1)
+  assert product==[g*pow(n[-1],-1,p)%p for g in n]
+  rows.append(ds);norms.append(norm)
+ assert deg==[240,240] and head==[1006,501]
+ assert rows==[[1,1,5,6,29,198],[2,21,50,64,103]] and norms==[544,135]
+ print("Theta residual slot-five third-alias guard:",p,deg,head,rows,[1920,1920],norms)
+
 if __name__=="__main__":
  import sys
  opt=sys.argv[1:]
- assert opt in ([],["--eight-rank-three"],["--one-exception"],["--slot5-alias-phi"],["--slot5-alias-jacobi"])
+ assert opt in ([],["--eight-rank-three"],["--one-exception"],["--slot5-alias-phi"],["--slot5-alias-jacobi"],["--slot5-alias-theta"])
  linear,alias=conditional_phi_refunds(nn,p,opt==["--one-exception"],opt==["--slot5-alias-phi"])
  conditional_xi_reads(nn,p,opt==["--eight-rank-three"])
  if linear:
@@ -751,3 +919,4 @@ if __name__=="__main__":
   assert alias==[840,110]
   print("Phi residual slot-five third-alias guard:",p,[1080,1080],alias)
  if opt==["--slot5-alias-jacobi"]:slot5_alias_jacobi(p)
+ if opt==["--slot5-alias-theta"]:slot5_alias_theta(p)

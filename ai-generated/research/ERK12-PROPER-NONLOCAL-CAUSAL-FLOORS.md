@@ -6936,3 +6936,210 @@ python -B ai-generated/research/erk12-one-core-two-nonzero-pools-three-overlap-f
 ```
 
 The canonical sibling source SHA-256 is `fffe1db83b8c851a7a82a4bc2a06de599774d46b5d10fea6b6ab6909c40e3922`, with pinned V2 source `c801e994a1bfda4847c6b78c4df16c583c367e77001855898821efaa7331e44c`. Exit0 stdout is 2127 bytes, SHA-256 `c7b81cb16d000a484ee5190bcf994ed4be49f78d971f5321b802b58791e04384`; its 2053-byte V2 prefix is `74f8129974cb8fd4fbb774a9cb4288dc8ea91313025dc5a87ac5f720e8a162ee`. The last line is `both totals d3 first-thirteen actual K 283 [(300, 202, 10), (300, 17, 1)]`.
+
+
+## Pooled identities for the first-thirteen case with two overlap doubles
+
+**Scope.** The same normalized one-core tableau as above, with both numerical measures nonzero, exactly two exterior raw doubles, and both doubles on preterminal abscissae. We use the following pooled identities and the resulting restriction on the actual terminal marker.
+
+### The pooled determinant
+
+Use forward \(X=C\), and let \(F_\circ=XD_5(X)/132\) be the monic hull of the six preterminal Lobatto labels. The tracked intrinsic split gives eleven \(h\)-active exterior raws, at most two per numerical clock, unequal actual \(v\) on a raw pair, and \(d_0\) supported only on literal2. Neither literal2 nor terminal \(T=e_{19}\) contributes to the measures here; \(v,w\) vanish on all seven living/anchored reads. Let \(d\) be the number of raw doubles, \(m=11-d\), \(P_R\) the monic hull of the \(m\) raw labels. Use
+\[
+ P_o=\gcd(F_\circ,P_R),\quad P_m=F_\circ/P_o,\quad k=\deg P_o .
+\]
+Thus the numerical union hull is \(P_RP_m\), even when a preterminal anchor has individually silent \(h\). This use of “off-grid” excludes only the six preterminal nodes; a numerical terminal repeat outside them is allowed and its literal terminal coordinate is inert in these measures.
+
+Write the actual numerical pools of \(h,\sigma,\,\sigma\odot v=h\odot v^2,\,h\odot w\) as \(H,\Sigma,\Gamma_2^{\,{\rm pool}},\Omega\). Weighted ordinary moments and the raw head moments give barycentric numerators
+\[
+ H(y)=L(y)/(P_RP_m)'(y),\quad
+ \Sigma(y)=G(y)/P_R'(y),\quad
+ \Gamma_2^{\,{\rm pool}}(y)=G_2(y)/P_R'(y),\quad
+ \Omega(y)=B_0(y)/P_R'(y).
+\]
+The \(H\)-formula uses the union, and the other three the raw hull. The bounds are
+\[
+ \deg L\le m-5-k,\quad \deg G\le m-8,\quad
+ \deg G_2\le m-5,\quad \deg B_0\le m-6 .
+\]
+Indeed \(hP_9\) gives ten scalar zeros, \(\sigma P_6\) seven, the actual \(vP_3\subset E_6\) gives four \(\sigma v\) moments, and the true \(h C^i w\) tests for \(i=0,\ldots,4\) give five. All use the actual Vandermonde annihilator; they do not require every nominal pool to be nonzero. The two assumed measures give \(L,G\ne0,\ m\ge8\). The actual early double 4/5 gives \(d\ge1\), so \(1\le d\le3\).
+
+On a raw label \(y\) the exact determinant of the pooled scalar and \(v\) features is
+\[
+ H(y)\Gamma_2^{\,{\rm pool}}(y)-\Sigma(y)^2
+   =\frac{\Delta(y)}{P_R'(y)^2P_m(y)},\qquad
+ \Delta=LG_2-P_mG^2,\quad \deg\Delta\le2m-10-k .
+\]
+All denominators are nonzero by the literal union hull. At every off-grid singleton \(\Delta(y)=0\). At every off-grid double it is nonzero: the physical determinant equals \(h_i h_j(v_i-v_j)^2\ne0\). If \(k_s,k_d\) count the preterminal overlap singleton and double labels, \(k=k_s+k_d\) and the number of off-grid singletons is \(11-2d-k_s\). Dividing the true polynomial by their distinct hull roots leaves degree at most \(1-k_d\). Thus \(k_d\ge2\) forces \(\Delta\equiv0\) and **all doubles on-grid**; in particular three doubles cannot consist of two on-grid and one off-grid.
+
+In the all-on-grid branch with \(k_d\ge2\), the real inlet label must itself be a raw double. If it had only its exterior raw15, its determinant would be \(h_{15}h_{16}v_{15}^2\ne0\): the two actual active \(h\)-reads and \(\sigma v_0\ne0\) on the original \(h\)-neutral inlet give \(v_{15}\ne0\), and the actual living \(v_{16}\) is zero. This contradicts \(\Delta\equiv0\). The genuine critical pair at physical4/5 is therefore on a different proper label \(z=2q\), \(q=C_{33}\ne0\); it cannot be zero or the inlet (a third raw at the inlet). Its actual \(q=z/2\) is off-grid by the old mod-five proper-root distinction and is an exterior singleton.
+
+### Actual marker and absence of the affine head
+
+Write the true sixth terminal marker
+\[
+ \tau=F_\circ(C)\mathbf1-F_\circ(1)T=\xi d_0+vR_3(C)+wL_1(C),
+ \qquad \deg R_3\le3,\quad\deg L_1\le1.
+\]
+This normalization is legal because the sixth is wholly raw. On all raw labels pool the equality against actual \(h\). Cancelling \(P_R'\) gives the polynomial identity
+\[
+                  L P_o=G R_3+B_0 L_1 .
+\]
+Both sides have degree at most \(m-5\) and the equality holds on all \(m\) labels, including the overlap ones where \(F_\circ=0\).
+
+In this branch \(d\ge2\), so \(m\le9\). The actual column \(B=G(C)w-B_0(C)v\) is therefore in true \(F_6=d_0\mathbb R+vP_3+wP_1\). Its literal2 read can be cleared by \(d_0\). It is nonzero after this clear by the direct \(wP_1\) bank and \(G\ne0\). On every exterior singleton it is zero (both relevant numerators have their \(\sigma,hw\) terms only at that raw even if there is a living mate). On a double at an overlap \(y\), the literal marker has \(v_iR_3(y)+w_iL_1(y)=0\) at both raws. Combine this with \(G(y)R_3(y)+B_0(y)L_1(y)=0\) to get \(L_1(y)B_i=0\) without dividing by \(G\) or a physical head. If \(L_1\not\equiv0\), the nonzero corrected \(B\) would be clock-local. A clock-local pure sixth which is raw and terminal-zero kills \(W\) and \(WY\), hence is in \(E_5+\mathbb RT\); its six preterminal zero reads kill the model and its terminal read kills the terminal term. It is then in \(F_5\), and being clock-local is in the invariant core \(U\), impossible with its literal2 read zero. Thus **\(L_1=0\)**. No pure rooted product was transported through a quotient.
+
+## Both numerical measures nonzero: first proper thirteen with two on-grid doubles and a squarefree foreign profile
+
+**Scope.** Real strict aligned width-19 ordinary ERK12, proper nonlocal/no-local-\(L_6\) one-core full raw sixth spread, wholly raw \(F_5\), original active raw15/living16, \(U=F_2=\mathbb R d_0,\ v=Ad_0,\ \sigma=h\odot v\). Assume **both numerical \(h\)- and \(\sigma\)-pool measures are nonzero**, first proper living is actual 13, and there are exactly two exterior raw doubles, **both** on the six preterminal Lobatto labels. This rules out the squarefree cases of that inventory. It leaves one explicit rational-profile corner below, and asserts nothing about a double off the grid or an earlier first proper.
+
+### What the two pooled polynomial identities give
+
+Use the pooled identities immediately above, in reflected clocks \(Y=1-C\). The monic preterminal hull \(F_\circ\) has labels \(1,a,c,d,u,t\), with \(a\) the physical inlet. Let \(P_R\) be the monic hull of the nine exterior raw labels, \(P_o=\gcd(P_R,F_\circ)\), \(P_m=F_\circ/P_o\), \(k=\deg P_o\). Write \(L_h,G,G_2\) for the true numerical \(h,\sigma,hv^2\) numerators, with denominators \((P_RP_m)',P_R',P_R'\) on the corresponding hulls. Thus \(L_h,G\ne0\), \(2\le k\le4\), \(\deg L_h\le4-k,\ \deg G\le1\).
+
+The determinant \(L_hG_2-P_mG^2\) has degree at most \(8-k\), and vanishes at the \(9-k\) distinct foreign singletons. It is therefore identically zero. In particular the active inlet \(a\) is a raw double: if only its real raw15 were present then its determinant, from raw15 plus living16, would be \(h_{15}h_{16}v_{15}^2\ne0\). The other double is the genuine early critical 4/5 and is at a different proper clock. The true sixth terminal marker can be written
+\[
+ \tau=F_\circ(Y)\mathbf1-F_\circ(0)T=\xi d_0+vR_\tau(Y),
+ \qquad G R_\tau=L_h P_o .                                      \tag{A}
+\]
+Here \(Y_T=0\). The vanishing affine \(w\)-head is the earlier real \(F_6\) local-line veto, not a polynomial hypothesis: the true nonzero sixth \(G(Y)w-B_0(Y)v\), cleared at literal2, vanishes on all raw singletons, and at both doubles its product with the marker's affine head vanishes. A nonzero affine head would localize that corrected sixth to one clock and so put it in the invariant \(U\), a contradiction.
+
+The actual raw ratio at **every foreign singleton** is
+\[
+                 v_i=\frac{G(Y_i) P_m(Y_i)}{L_h(Y_i)}.           \tag{B}
+\]
+This is a physical ratio, not a numerical mean used at a double: \(h_i\ne0\) and \(L_h(Y_i)\ne0\) there. Classify it without any modular factor inference:
+
+- If \(G\) is constant, \(L_h\mid P_m\). Hence \(v_i=\nu P(Y_i)\), where \(\nu\ne0\) and \(P\) is a monic squarefree product of **two to four** preterminal factors, none at \(a\).
+- If \(G\) is linear, then \(\deg R_\tau=3\). Otherwise the genuine \(\tau\) in (A) is in \(F_5\) and \(Y\tau\in F_6\). The true \(\sigma E_6=0\) and \(\sigma T=0\) would give the additional degree-seven moment \(\sigma\,Y F_\circ(Y)\mathbf1=0\), extending the seven moments through degree six because \(F_\circ\) is monic of degree six. Nine raw labels then force constant \(G\), a contradiction. Equation (A) gives \(\deg L_h=4-k\).
+- In the linear case if \(G,L_h\) are coprime, then \(G\mid P_o\) and \(L_h\mid P_m\). The new linear factor in \(GP_m/L_h\) is distinct from the factors of \(P_m\). Its root cannot be any double: there \(G=0\) and \(L_h\ne0\) would imply \(G_2=0\), so the two actual unequal-\(v\) raws would satisfy both \(\sum h_i v_i=0\) and \(\sum h_i v_i^2=0\). With \(h_i\ne0\), this forces both \(v_i=0\), impossible. Thus \(P\) is a monic squarefree **cubic** avoiding the inlet.
+- If \(G\) divides \(L_h\), write \(L_h=G L'\), so \(L'\mid P_m G\), \(\deg L'=3-k\). If \(L'\mid P_m\), we again get the squarefree cubic in (B). The only other possibility is \(k=2,\ L_h\) proportional to \(G^2\), with the root \(r\) of \(G\) not in \(P_m\). Then (B) instead is \(v_i=\nu P_m(Y_i)/(Y_i-r)\), with \(P_m\) quartic. **This rational corner is not excluded here.**
+
+There is no use of the general localized degree-six expression as a genuine fifth.
+
+### One existing \(K\) checker
+
+Apply just the actual first-thirteen reductions already used for the three-overlap theorem. In this all-doubles-on-grid inventory the real equal raw11/12 clock would be a preterminal label, ruled out by that theorem's actual proper/endpoint equal tests. In the unequal case the true first13 grade-seven detector and three \(hf\)-weighted moment rows force both actual raw clocks \(x=Y_{11},y=Y_{12}\) off the preterminal grid, hence foreign singletons. When \(S_{12}\ne0\), the actual \(A_{12,11}=0\) yields the already recovered monic \(W_2=(Y-x)(Y-y)\), with the separately certified \(W_2(1)\ne0\). When \(S_{12}=0\), use the actual pair \(x=0,y=q_*\) and **not** a zero adjacent-tap premise. The real \(K=VA^2\) stops through10 in both. None of these cut/recovery portions assumes zero numerical \(h\)- or \(\sigma\)-pools.
+
+On a squarefree branch set \(P_+=(Y-a)P\) for the monic \(P\) above. The actual \(K\)-reads at those two active exterior raws give \(G_*(j)=s_*\nu P_+(j)\) for \(j=x,y\), where \(G_*=-(Y-a)R_3\) is the already fixed \(K\)-cofactor from the five proper living reads (distinct from the pooled \(G\)). Apply **the same two** functions from the three-overlap replay: the two-coefficient determinant modulo \(W_2\) or the homogeneous determinant at \(0,q_*\). No new clock solve or early inventory is imported. For the now complete squarefree coverage take every 2-, 3-, and 4-element subset of \(1,c,d,u,t\) in each of the same 30 proper roles. The inherited proper complement is recomputed, and fixes rational 0 and 1. No tableau entries are reduced.
+
+### Exact receipt
+
+Run the squarefree checker with the tracked three-overlap checker, the distinct-clock checker, and its dependencies in the order below. The script only calls d3's two functions with additional mask sizes, pins d3's SHA-256 \(\texttt{fffe1db83b8c851a7a82a4bc2a06de599774d46b5d10fea6b6ab6909c40e3922}\), and retains its previous stdout byte-for-byte.
+
+```sh
+python -B ai-generated/research/erk12-one-core-two-nonzero-pools-two-overlap-first-thirteen-squarefree-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-three-overlap-first-thirteen-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-thirteen-distinct-raw-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-twelve-complete-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+ ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+ ai-generated/research/erk12-zero-total-two-living-omissions.py \
+ ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+ ai-generated/research/erk12-zero-total-pooled-tail-replay.py
+```
+
+Source SHA-256 `6d2586581d283ab3b3bd25295f727d21e224010d71893b9aa25fb9bebfd79f39`. Canonical exit0: 2206 bytes, SHA-256 `a5b90ba16555abe60c465d5af5caa241fe160ac66f5165bdcc1f12b7b99a168e`, with the 2127-byte d3 prefix `c7b81cb16d000a484ee5190bcf994ed4be49f78d971f5321b802b58791e04384`. The sole extra line is `both totals d2 first-thirteen squarefree K 283 [(750, 236, 27), (750, 137, 2)]`.
+
+## Both numerical measures nonzero: the actual raw-ten rows close the two-overlap rational corner
+
+**Exact scope.** Keep the real strict width-19 ordinary ERK12 aligned proper nonlocal/no-local-\(L_6\) one-core full raw sixth spread, wholly raw \(F_5\), original active raw15/living16, \(U=F_2=\mathbb Rd_0,\ v=Ad_0,\ \sigma=h\odot v\). Both numerical pool measures are nonzero and the first proper living site is actual 13. The preceding squarefree note leaves, for exactly two on-grid raw doubles, only \(k=2,\ L_h\propto G^2\) and \(r=\operatorname{root}(G)\notin P_m\). This proof excludes that rational corner. Together with the squarefree cases and the separately proved three-overlap case, this excludes first proper13 in this exact split when **at least two raw doubles overlap**. It does not cover one or zero overlaps, an earlier first proper, or a different core.
+
+### The actual foreign row at physical 10
+
+Use the same reflected labels \(a,c,d,u,t\) as the already paid first13 cut; \(a=Y_{15}=Y_{16}\) is the inlet. There are two overlap labels, \(a\) and the reflected critical 4/5 label \(b\in\{c,d,u,t\}\). The missing quartic \(P_m\) is the hull of the other four preterminal labels, so includes reflected \(1\) (the actual forward origin). At every foreign singleton the actual ratio is \(v_i=\nu_0 P_m(Y_i)/(Y_i-r)\), \(\nu_0\ne0\). Here \(Y_i-r\ne0\) because the true \(h\)-pool \(h_i\) is nonzero at a foreign singleton and its numerator \(L_h\) is proportional to \((Y-r)^2\).
+
+The actual equal-raw11/12 possibility and any proper clock of either raw are already removed by the shared first13 cuts. Write \(x=Y_{11},y=Y_{12}\). Both raws are foreign singletons: in the usual cut \(A_{12,11}=0\) the recovered pair \(W=(Y-x)(Y-y)\) also has \(W(1)\ne0\); in the exceptional cut these actual labels are \(x=0,y=q_*\). The latter is **not** an assumption of a zero adjacent tap. In both cases \(K=VA^2\) stops through10 and literal \(KA\) stops through9. Both 13/14 are genuine living with \(A_{14,13}=0\).
+
+The rational case, unlike the general two-overlap expression, earns a true grade-five localizer:
+\[
+ g_a=(Y-b)\big[(Y-r)v-\nu_0 P_m(Y)\mathbf1\big]+\eta d_0\in E_5 .
+\]
+The degree bound comes from \(v\in F_3\), the quartic \(P_m\) and one mask. Choose \(\eta\) to clear literal2. This true column is supported only on the \(a\)-fibre (and possibly the inert terminal): its whole \(b\)-fibre is masked, the foreign singletons match the actual ratio, and \(P_m\) vanishes at every missing living label, including origin. Its living \(a\)-read is \(-\nu_0(a-b)P_m(a)\ne0\). The genuine scalar-compensated row \(KA-\beta\mathcal I M\in L_6=\operatorname{Ann}(E_5+\mathbb RT)\), with \(\mathcal I M(y)=y^{-1}\int_0^y t M(t)\,dt\), therefore gives
+\[
+ KA\,g_a=\beta_{16}\mathcal I M(a)\,(g_a)_{16}\ne0 .
+\]
+The two factors \(\beta_{16},\mathcal I M(a)=a^5/240\) are nonzero; the actual ordinary weights occur only at the living reads and the reflected terminal \(\beta\)-weight is zero. Since \(KA\) stops through9 and raw15/living16 are later, the **one old exterior raw at \(a\) is through9**. The other double already consists of 4/5. Thus physical10 is a real foreign singleton at \(s=Y_{10}\), distinct from \(x,y,r\). This does not assert a specific \(KA\)-tap was nonzero before earning its support.
+
+### One common actual \(KA\)-cubic
+
+Write the actual calibrated rows
+\[
+ S=VA=\beta L+h(Y-a)R_1,\quad
+ K=\beta M+hR_3+s_*\sigma,\quad
+ H=VYD=\ell(Y-a)\sigma ,
+ \qquad D=AY-YA-A^2 .
+\]
+These are the actual first13 rows, with \(s_*\ne0\), \(VD=0\), and \(V_i/h_i=(Y_i-a)\theta\) on actual active raws. Put \(N=-R_3=G_* /(Y-a)\) as fixed by the five proper living \(K=0\) reads, \(v_*=s_*v,\ \nu=s_*\nu_0\). Then \(v_*=\nu P_m/(Y-r)\) at each foreign singleton. At the two active raws11/12 the literal \(K=0\) gives \(v_*(x)=N(x),\ v_*(y)=N(y)\), both nonzero. Hence the actual \(r,\nu\) satisfy the linear fit
+\[
+         rN+\nu P_m=YN\pmod W.                                 \tag{1}
+\]
+The executable checks this two-by-two pivot, not a signed or a physical tap normalization.
+
+The pure row \(KA-\beta\mathcal I M\) has the true \(L_6=hP_4+\sigma P_1\) form; denote its two scalar columns by \(L_4,Q\) after absorbing \(s_*\) into the affine coefficient, so \(KA=\beta\mathcal I M+hL_4+h v_*Q\). Indeed \(K-\beta M\) kills \(E_6\), and the real weighted scalar transfer on \(Af\) for \(f\in E_5\) is precisely \(\beta\mathcal I M f\). The five living \(KA=0\) reads determine \(L_4(j)=-N(j)\mathcal I M(j)/M(j)\) at \(j=a,c,d,u,t\), because \(K=0\) there. The real \(KA=0\) at raw11/12 then determines \(Q=-L_4/N\bmod W\), since the actual two \(N\)-values are nonzero. Finally the literal \(KA_{10}=0\) gives the first necessary polynomial in the actual \(s\):
+\[
+       A_3(s)=0,\qquad
+       A_3(Y)=\frac{(Y-r)L_4+\nu P_m Q}{W}.                     \tag{2}
+\]
+The quotient is exactly polynomial of degree at most three by the two actual later \(KA\)-reads, and \(W(s)\ne0\) by the singleton count. Also put \(E_2=((Y-r)N-\nu P_m)/W\), polynomial of degree at most two by (1).
+
+### The second real row in each cut
+
+**Usual adjacent cut.** Here actual \(A_{12,11}=0,\ SD=0\), and \(R_1(x)R_1(y)\ne0\). The known first13 identity at raw11/12 is \(H_i/h_i=J_*(Y_i)=(Y_i-a)(Y_i-c)(Y_i-d)R_1(Y_i)\), so the actual \(\lambda=\ell/s_*\) equals the constant residue of \((Y-c)(Y-d)R_1/N\bmod W\). Define the affine \(I_1=(Y-c)(Y-d)/R_1\bmod W\), and \(B_1=c+d-2Y-\theta I_1\).
+
+At actual 10 let \(B_j=S_i A_{i,10}\) for \(j=Y_i=x,y\). These are the only terms of \(K_{10}\), since \(S\) stops through12. Real \(SD_{10}=0\) and \(KA_{10}=0\) give
+\[
+ B_x+B_y=K_{10},\qquad (s-x)B_x+(s-y)B_y=0 .
+\]
+Consequently their reads on any affine function equal \(K_{10}\) times its evaluation at \(s\); no tap is divided out. Let \(T_j=V_i A_{i,10}\) for the four actual later \(V\)-reads \(j=x,y,c,d\). The real equations \(VD=0,\ VYA=SY-K,\ SD_{10}=0,\ KA_{10}=0\) give
+\[
+ \sum T_j=S_{10},\quad \sum(s-j)T_j=K_{10},\quad
+ H_{10}=-\sum(s-j)^2 T_j .
+\]
+For the third identity, \((VYA^2)_{10}=((SY)A-KA)_{10}=sK_{10}\). In the quadratic weighted sum \(\sum(j-c)(j-d)T_j\) the living \(c,d\) inputs vanish. At \(j=x,y\), \(T_j=\theta B_j/R_1(j)\), so the sum is exactly \(\theta I_1(s)K_{10}\). After dividing only by the real \(h_{10}\ne0\), this proves
+\[
+ J_*(s)-\lambda(s-a)v_*(s)+B_1(s)\bigl(v_*(s)-N(s)\bigr)=0 .
+\]
+Insert the physical rational singleton ratio, clear its nonzero denominator \(s-r\), and divide by \(W(s)\ne0\). The resulting polynomial condition is
+\[
+ F_3(s)=0,\qquad
+ F_3(Y)=(Y-r)(Y-a)\frac{(Y-c)(Y-d)R_1-\lambda N}{W}
+                  -\bigl[B_1-\lambda(Y-a)\bigr]E_2 .
+                                                                    \tag{3}
+\]
+This has degree at most three. The division in its first term is exactly polynomial by the actual raw11/12 \(H\)-reads. It is not assumed that \(K_{10}=0\) in this cut.
+
+**Exceptional actual \(S_{12}=0\).** Here \(x=0,y=q_*\). Do not impose \(A_{12,11}=0\). Nevertheless \(SD=0\): the first13 line says \(SD\) is a multiple of \((Y-a)\sigma\), and \(SD_{12}=0\) by actual strict support. At this raw12, \(K=0\) gives \(s_*v_{12}=N(q_*)\ne0\), since in \(G_*(q_*)\) only the nonzero four-proper hull term remains and \(q_*\ne a\). Thus the multiple really is zero. Because \(S_{12}=0\), only the actual \(S_{11}\)-tap can contribute to \(K_{10}\). Now \(0=SD_{10}=(s-x)K_{10}-KA_{10}\) gives \(K_{10}=0\), since \(s\ne x\). This is exactly the second polynomial condition \(E_2(s)=0\) from the rational raw10 ratio. The real \(12\leftarrow11\) tap remains unrestricted.
+
+### Exact finite-place check
+
+Use the same 30 proper roles as the pinned first13 pair recovery, and place \(b\) in each of the four proper slots other than \(a\). No role varies \(s\). At 283 the two paid pairs are the padded \((3,3)\) Sylvester determinant of \(A_3,F_3\) and the padded \((3,2)\) determinant of \(A_3,E_2\). Padding to the proved degree bounds guards degree drops; a genuine finite common root would make each proper determinant zero. Every admitted place has the two-by-two pivot in (1) and the required quotient units. When \(W\) is the usual pair these include \(R_1\) in its quotient; it is not inverted when \(y=q_*\). The old exact simultaneous proper complement is used only if necessary, with every coefficient recomputed. The output is the old squarefree prefix plus \(\texttt{both totals d2 first-thirteen actual raw10 283 [(120, 31, 5), (120, 118, 3)]}\).
+
+Run the rational-profile checker with the squarefree checker and the same provider chain:
+
+```sh
+python -B ai-generated/research/erk12-one-core-two-nonzero-pools-two-overlap-first-thirteen-rational-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-two-overlap-first-thirteen-squarefree-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-three-overlap-first-thirteen-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-thirteen-distinct-raw-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-twelve-complete-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+ ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+ ai-generated/research/erk12-zero-total-two-living-omissions.py \
+ ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+ ai-generated/research/erk12-zero-total-pooled-tail-replay.py
+```
+
+Source SHA-256 `d0838f103bd385190dfc0622ed416ebfda7bf39bec1797652852c84083c34c6f`; pinned first argument `6d2586581d283ab3b3bd25295f727d21e224010d71893b9aa25fb9bebfd79f39`. Canonical exit0 stdout 2283 bytes SHA-256 `9d7e1064f5e280a10a3e274176c3bb321145c09815961f67d85b6b0dbe2e6832`, old 2206-byte squarefree prefix `a5b90ba16555abe60c465d5af5caa241fe160ac66f5165bdcc1f12b7b99a168e`. No change to earlier executable paths or receipts.

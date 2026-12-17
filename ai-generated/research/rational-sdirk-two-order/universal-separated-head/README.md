@@ -389,6 +389,10 @@ about \(-3.55\cdot10^6\), even with exact arithmetic on the stored
 coefficients. These are fixed scalar test steps, not a stability
 region calculation or a claim about nonlinear ODE solves.
 
+### Storage and execution in a residual representation
+
+The [same-clock residual experiment](RESIDUAL-STORAGE.md) keeps the actual centered tableau and changes only coefficient storage and evaluation. It separates exact scalar storage error from binary64 arithmetic and compares both with simple nonlinear stage solves. The factored order-12 example is substantially less sensitive; the order-15 stress case remains unusable in these tests. The existing scalar replay and the generator’s default output are unchanged.
+
 ### Exact degree for the deterministic retained-block replay
 
 **Written addendum.** In `replay.py`'s diagonal-one `--block-reuse` family, with either its original or centered head and any valid `--block-cap`, let \(p=2N+\epsilon\), \(M=\min(N,4)\). If the main blocks start at \(m\) and have length \(B\), then

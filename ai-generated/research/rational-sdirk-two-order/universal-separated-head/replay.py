@@ -152,6 +152,7 @@ class Method:
         self.probes = self.nonunit = self.copies = self.refreshes = 0
         self.main_roles = []
         self.last_head_weights = []
+        self.coefficient_trace = None  # opt-in replay diagnostics
 
     def check_paid(self,D):
         assert all(paid(F(x).denominator,self.p) for row in D for x in row)
@@ -250,7 +251,9 @@ class Method:
         bsave = self.b[:]
         for x in clocks:
             f = self.feed(x,D)
-            self.push(f+[0]*(len(self.A)-len(f))+[1],x,d)
+            i = self.push(f+[0]*(len(self.A)-len(f))+[1],x,d)
+            if self.coefficient_trace is not None:
+                self.coefficient_trace[0][i] = (x,D)
             self.b.append(F(0))
         self.probes += len(clocks)
         self.nonunit += spec[-1]
@@ -356,6 +359,11 @@ class Method:
                 for j,y in enumerate(B[i][:i]):
                     row[indices[j]] += y
                 indices.append(self.push(row+[1],x,len(deep)+1 if i<=t else q+1))
+                if self.coefficient_trace is not None and i<=t:
+                    self.coefficient_trace[0][indices[-1]] = (x,deep)
+        if self.coefficient_trace is not None:
+            self.coefficient_trace[1].append(dict(t=t,m=m,s=s,q=q,c=c,S=S,Dpad=Dpad,
+                                                  correction=correction,indices=indices,w=w))
         self.b = [F(0)]*len(self.A)
         for i,wi in zip(indices,w):
             self.b[i] += wi

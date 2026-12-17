@@ -1108,3 +1108,30 @@ This prefix instantiates the first three reads of the published [typed \(\Xi\) c
 Now \(Ne\) is a genuine sixth. Causality gives zero reads at the three earlier passives \(v,w,x\), where \(z\ne0\) at three distinct clocks. Its quadratic multiplier of \(z\) must therefore be zero, so \(Ne\in K\). Its earlier \(d\)-axis read is also zero, hence \(Ne=N_{ee}e\). The actual clock preserves the same line, \(Xe=t e\), and the true scalar output \(S\) annihilates \(e\) because \(e\) is pure. It follows that every row word \(S\,w(X,N)\) annihilates \(e\). Replacing \(X\) by \(I-X\) does not change this conclusion, so the actual opposite word span, obtained by transposition and physical reversal, also misses this nonzero direction. This contradicts its full \(E_{11}\).
 
 Consequently \(e\) occurs before the third passive, in chronological position 3, 4 or 5; the fourth passive is exactly row 7. Only the default pre-existing \(\Xi\) calculation is used, not the rank-through-six add-on, any opposite cubic count, or any reflected rooted product. The no-exception cases at those three placements remain.
+
+
+## A fifth-only early axis must make a genuine new scalar mark
+
+**Result.** In either orientation of the one-block cubic, rank-four fifth, rank-two invariant \(K\) unpinned one-exterior DIRK14 carrier, concentrate the actual cubic \(d\) and the true fifth-only axis \(e\). Use the established contiguity and early-axis result: \(e\) occurs at chronology 3–5 and the first four distinct nonzero seeded passives are \(v,w,x,y\), with the real fourth passive at row 7. Let \(t\) and \(g_e\) be the clock and carried seed of \(e\). Then
+\[
+                  g_e\,t(t-v)(t-w)\ne0 .
+\]
+In particular the axis is not seedless, numerical zero, or a first-/second-passive clock copy. The actual \(t\) is moving; it may still equal \(x\) or \(y\), and the surviving active early placements are not excluded. No replay is added.
+
+### Calibrate at the first actual nonhead observer
+
+Suppose \(g_e q(t)=0\), where \(q=X(X-v)(X-w)\). All actual \(q\)-inputs strictly before \(x\) now vanish except possibly the head, including the fifth-only axis. Normalize nonzero seeds. Use \(Z=N e_u\) at the actual cubic head \(u\), so \(F_4=\langle d,Z\rangle\) and \(F_5,F_6\) have respectively affine and quadratic passive \(Z\)-profiles.
+
+Take the first actual nonzero seeded nonhead observer. If the axis is later than the first passive, this observer is that passive. If the axis is earlier than both passives, it is chronological row 3 and has a nonzero seed at a nonzero clock distinct from \(u\), by the already exact leading-three seed lemma. Its zero \(q\)-mark then means \(t\in\{v,w\}\), and it is the observer itself. In this second case use \(t\) as the **first numerical label** of the old pair, not as an \(F_5\)-passive. The two old labels in the scalar identities can be ordered this way because the actual fits still include both passive rows. Write \(\nu\) for the calibrated label and \(\mu\) for the other. At the observer the only earlier nonzero positive-power scalar input is the actual head, and its true cubic read is zero. Thus the same two power moments give \(Z_{\rm obs}/g_{\rm obs}=-\nu^3/[6u(u-\nu)]\), and the true fourth \(\Delta X^3\) there gives the same head coefficient \(\alpha=u(u-\nu)(2u-\nu)/2\). If the observer is the fifth-only axis, its \(F_4\) read is legitimate: \(e\) is **not** an extra direction of \(F_4\).
+
+### No hidden mark remains in any typed cut
+
+On every row off \(d\) strictly before \(x\), including \(e\), the actual \(\Delta q\) then gives
+\[
+                k Z_i=g_iJq(c_i),\qquad k=q(u)-\alpha.
+\]
+The same two degree-three/four equations at the true passives give \(k\ne0\), both old \(Z\)-reads nonzero, and the usual half-clock factors, exactly as in the typed proof. When the observer is \(e\), this equality transfers the calibrated normalized value to the real passive of its clock. All affine \(F_5\)-multipliers below are determined on the **two actual passive rows**, never on \(e\).
+
+In particular the anchored quadratic \(P\) through the two real old reads also matches \(Z_e\): if \(g_e=0\) or \(t=0\) both reads are zero, while for \(t=\nu\) or \(\mu\) it is the same normalized read. The later cubic \(P_3=P+\lambda q\) retains this match. Thus the genuine \(q,Xq,Q,XQ\) inputs, with \(Q=(X-x)q\), have no \(e\)-mark at any of their actual cuts; and the true \(NZ\) comparisons with \(P,P_3\) carry no hidden correction there. The commutator on \(q(X)g-q(u)e_u\) vanishes strictly before \(x\). Its \(d,Z,XZ\) coefficients vanish by the actual head and two old passive reads; a possible fifth-only \(e\)-component has zero read at \(x\). The actual \(x\)-diagonal is therefore zero, and the same typed \(\Xi\) relation and nonzero \(Jq(x)\) guard apply. The real fourth-\(y\) equations are the unchanged degree-four primitive and \(NZ\) comparison on the actual cut through that row.
+
+Finally \(\Delta(XQ)\) is a genuine sixth. On the passives its \(Z\)-multiplier is quadratic, so the same actual \(v,w,x\) reads determine the quadratic head refund and the existing [conditional through-six cross](#a-sixth-already-detected-at-the-actual-sixth-row) applies at \(y\). Its unit rules out the \(q\)-zero-mark case. This uses the *passive* \(Z\mathcal P_2\) band, not a rank-four claim on the whole seven-row prefix with \(e\) included. Neither a fourth lift of \(e\) nor an artificial passive read at \(e\) is used.

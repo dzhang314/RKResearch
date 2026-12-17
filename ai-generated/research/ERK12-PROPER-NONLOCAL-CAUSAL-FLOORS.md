@@ -4754,3 +4754,137 @@ Since \(S\) is off-grid and 11 is at \(u\) or \(t\),
 \(A_{12,11}=0\). The true \(V(Y-c)\) input stops through 12,
 so its \(A\)-advance \(Z\) is zero at 11 too. The actual pair
 with raw11 therefore supplies the second zero pool, as required.
+
+
+## First proper nine: the remaining zero-eighth prefix is impossible
+
+**Scope.** Keep the same real strict aligned width-19 ordinary
+ERK12 proper nonlocal/no-local-\(L_6\) chart, active mixed 15/16,
+wholly raw fifth, full raw rank-seven sixth, \(U=F_2=\mathbb Rd_0\),
+and normalized \(\sigma=h\odot v,\ v=Ad_0\). All numerical
+\(h\)-pools are zero and some numerical \(\sigma\)-pool is nonzero.
+The genuine eight-label result the eight-label census above and the first-nine
+two/three-completion cuts leave only the critical exterior
+double through 8. This excludes the residual actual
+\(c_8=0,\ v_8=0\) with first proper living at 9. Together with
+the stage-seven argument above, all exterior numerical-zero prefixes through 8
+are excluded in this exact first-proper-nine chart. No assertion
+for the zero-free prefix or a different first proper ordinal is
+made. No replay or tail calibration is used.
+
+### Two paid primitive equations at the actual living nine
+
+Write \(q=c_3\ne0,\ c_4=c_5=2q,\ c_6=qx,\ c_7=qy,\ p=c_9\)
+and \(k=p/q\). The four normalized nonzero exterior donor
+labels \(1,2,x,y\) are distinct: the true fresh-sixth result
+and the one-completed-double census ensure this. Set \(X=C/q\)
+and normalize \(v'=v/(\gamma q^2)\), with \(\gamma=c_2\).
+The actual \(v'\)-reads at labels \(1\) and \(x\) are
+\(-1/4\) and \(x^2(x-2)/4\), respectively, by the three-doubles calculation above.
+They have one physical donor each in this prefix.
+
+At first proper living9 the literal2 tap is zero by \(v_9=0\).
+The actual scalar quadrature of its \(A/q\)-row is exact through
+degree five, from the wholly raw sixth. Its genuine strict
+donor hull therefore gives
+\[
+ \int_0^k X(X-1)(X-2)(X-x)(X-y)\,dX=0.                  \tag{1}
+\]
+This uses literal origin and raw8 both at zero; it is not
+an alignment or a last-stage claim.
+
+The actual advance of \(v'\mathcal P_2(X)\subset F_5\) at the
+same living site vanishes by \(F_6\). Since both numerical-zero
+sites have \(v'=0\), the actual tap-times-\(v'\) pools are
+supported on \(1,2,x,y\) and have vanishing moments of degrees
+0, 1, 2. Write \(H(X)=(X-1)(X-2)(X-x)(X-y)\), and let \(T_s\)
+be the scalar \(A/q\)-tap pool at \(s\). The four effective
+\(v'\)-pools, multiplied by \(H'(s)\), are equal by Vandermonde,
+even if they are all zero. At \(1,x\) those pools are
+\(T_1v'_3,T_xv'_6\), since those prefix labels have just one
+donor each. The actual degree-four cardinal interpolation gives
+\[
+ T_s H'(s)=\frac1s\int_0^k X\prod_{r\in\{1,2,x,y\}\setminus\{s\}}
+                           (X-r)\,dX .
+\]
+Consequently \(v'_3 T_1 H'(1)=v'_6 T_x H'(x)\) gives
+\[
+ \int_0^k X(X-2)(X-y)\big[(x-1)X-x\big]\,dX=0.           \tag{2}
+\]
+The removed factor is \(x-1\ne0\): the unreduced last bracket is
+\((X-x)+x(x-2)(X-1)=(x-1)[(x-1)X-x]\). No tap is divided out.
+
+To record the small exact elimination, call \(F,G\) the two
+integrals (1), (2) multiplied by \(60/k^2\), and set
+\[
+ D_y=6k^2-30k+40,\qquad
+ D_x=3k^4-30k^3+120k^2-240k+200 .
+\]
+Expansion gives \(F+G=2k[k(5k^2-24k+30)-D_y y]\); the
+linear-in-\(y\) coefficient determinant of \(F,G\) is
+\(2k^2[D_x x-k^2(3k^2-20k+30)]\). As \(k\ne0\) and \(D_y>0\)
+over the reals (negative discriminant), this earns
+\[
+        y/k=\frac{5k^2-24k+30}{D_y},\qquad
+        D_x x=k^2(3k^2-20k+30).                            \tag{3}
+\]
+No inversion of \(D_x\) has been used.
+
+### The actual proper-clock inventory contradicts (3)
+
+An exterior zero with zero \(v\) cannot be a singleton in the
+eight-label census, because all its \(\sigma\)-pools are nonzero.
+Thus \(e=0\) is the unique on-grid raw double label. Exactly two
+off-grid labels exist, and \(2q\) is one, since it is a different
+raw double label. At least two of the three distinct actual
+clocks \(q,qx,qy\) are therefore proper. This also earns a place
+on the scalars before any reduction: \(p\) is algebraic; if \(q\)
+is proper so is \(k\) algebraic, and otherwise \(qy\) is proper
+and the first nonconstant rational equation (3) makes \(k\)
+algebraic. The equation for \(x\) is only reduced after the
+specific unit checks below (or its actual clock is already proper).
+
+Take a place above 5 with valuation \(v_5(5)=1\). Proper clocks
+are units and every distinct pair of proper clocks differs by
+valuation exactly \(1/4\), from the centered simple-residue
+expansion established in the earlier nonzero-prefix two-doubles argument.
+
+* If \(k\) is a unit, so is \(q\); both \(D_y,D_x\) are
+  units since they reduce to \(k^2,3k^4\). By (3),
+  \[
+       D_y(y-1)=5(k-2)^3,\qquad
+       D_x(x-1)=10(k-2)^2(k-5).
+  \]
+  Thus any two of \(q,qx,qy\) differ by valuation at least 1,
+  impossible for the two distinct proper clocks among them.
+
+* If \(k\) is nonintegral, \(q\) is not proper, so both \(qx,qy\)
+  are proper. But the numerator of \(y/k\), divided by \(k^2\),
+  has positive valuation, and its denominator divided by \(k^2\)
+  is a unit. Hence \(qy/p=y/k\) cannot be a unit.
+
+* Suppose \(v_5(k)=\ell>0\), so again both \(qx,qy\) are proper.
+  If \(0<\ell<1\), the numerator of \(y/k\) has valuation
+  exactly \(\ell\), while every denominator term has larger
+  valuation. If \(\ell>1\), the ratio reduces to \(30/40=3/4\),
+  not the reduction 1 of a proper-clock ratio. Thus \(\ell=1\).
+  Write \(K=k/5\), \(Y_*=y/k\), \(X_*=x/k\). Now
+  \[
+    Y_*=\frac{25K^2-24K+6}{30K^2-30K+8},\qquad
+    X_*=\frac{15K^3-20K^2+6K}{75K^4-150K^3+120K^2-48K+8}.
+  \]
+  The first denominator is a unit. Since \(qy,p\) are proper
+  (equality allowed), \(v_5(Y_*-1)\ge1/4\), and the numerator
+  of \(Y_*-1\) is \(K-2\) modulo 5. Hence \(v_5(K-2)\ge1/4\).
+  The second denominator reduces to \(2K+3\), a unit at
+  \(K\equiv2\); this pays its division. The cross numerator
+  of \(X_*-Y_*\) reduces to
+  \(3K-(K+1)(2K+3)=-2(K-2)^2\) modulo 5.
+  It has valuation at least \(1/2\). Thus the two distinct
+  proper clocks \(qx,qy\) differ by valuation at least \(1/2\),
+  impossible.
+
+This argument uses the actual strict quadrature and the actual
+\(v\)-observables of the original first living. It does not
+replace a physical raw donor by an earlier equivalent stage,
+or impose that \(p\) differ from every donor clock.

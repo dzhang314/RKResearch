@@ -1690,3 +1690,419 @@ From this directory run `python -B erk12-nonzero-total-early-clean-replay.py`. T
 ```
 
 Together with the [zero-total proof](#zero-total-u0-the-last-repeated-1314-events), this excludes the stated aligned full-spread, zero-core case for either total. It is a written proof with exact arithmetic checks, not a Lean proof or an exclusion of unrestricted width 19.
+
+## With one invariant core direction, first proper living is at least nine
+
+Retain the aligned width-19 real ERK12 case with a proper active mixed inlet, no local sixth direction, and full raw sixth spread. In this section the invariant core is the rank-one space \(U=F_2\), not the zero core. The first proper living stage is at least nine. The proof keeps coincident and zero abscissae as actual separate rows and uses no numerical replay.
+
+### Actual stages three through seven
+
+**Scope.** Original real strict width-19 ordinary ERK12, aligned,
+proper nonlocal with the actual active mixed 15/16 inlet,
+no local \(L_6=\operatorname{Ann}(E_5+\mathbb RT)\), whole raw
+\(F_5\), and full raw \(F_6=F_5+CF_5\) of rank seven. In the
+clock erosion above, retain the ranks
+\(5,3,2,1,1,\ldots\), so its invariant core is \(U=F_2\) of
+rank one, **not the zero-core case**. This proves only that
+the first proper living site is at least physical 8. It also
+gives actual necessary reads at physical3–5, including the
+retained same-clock physical5 alternative. No replay.
+
+#### The actual quadratic defect and three early physical rows
+
+Write \(X=C\) for the original clock and as a variable in
+scalar polynomials, \(c=C\mathbf1\);
+\(d=Ac-c^{\odot2}/2\), \(\gamma=c_2\ne0\), \(d_2=-\gamma^2/2\).
+(The numerical-zero first and second rows would be duplicates.)
+Since \(F_2=U=\mathbb Rd\) is clock invariant, \(d\) is supported
+only on its real clock \(\gamma\). The seven distinct living
+Lobatto clocks and actual \(h\odot d=0\) transfer verbatim:
+\(\tau=F_0(C)\mathbf1-T\) is wholly raw, and the genuine
+\(h\odot d\in hP_2=\operatorname{Ann}E_7\) is killed by three
+proper active living reads; these are the original 16–18
+calibrated by the true inlet moments. Literal origin is living:
+it already has scalar zero and no pure reads, so a separate
+living zero would give a local \(L_6\)-row. Call a nonzero
+\(d\)-coordinate dirty and every other coordinate clean.
+
+On the dirty coordinates at \(\gamma\), the \(W=hP_3+\mathbb
+R\sigma\) bank has only its \(\sigma\)-test. Any local raw
+vector killing \(W\) is true \(E_6\), and locality makes it
+kill \(W C\) as well; the true \(W+WC=L_6\) puts it in
+\(E_5+\mathbb RT\). Its raw support and the six preterminal
+living clocks kill its scalar degree-five part and terminal
+coefficient. Locality now puts it in \(U\). Therefore there
+are at most two dirty coordinates. The true rooted square
+\(d^{\odot2}\in F_4\) is local, so belongs to \(U\);
+the dirty values are all \(d_2\).
+
+Set \(v=Ad\in F_3\). Since \(d\odot v\) is true local \(F_5\),
+it lies in \(U\); \(v_2=0\) makes \(v=0\) at every dirty
+read. At physical3, a dirty \(\gamma\) with \(d_3=d_2\)
+would force \(A_{32}=0,\ A_{31}=\gamma\), exactly copying
+row2. A clean zero would force \(A_{32}=A_{31}=0\), copying
+the literal origin. Both exact duplicate reads give a
+local \(L_6\)-row. Thus \(q=c_3\ne0\) is clean, and
+\[
+                 v_3=d_2\,q^2/(2\gamma)=-\gamma q^2/4\ne0 .
+\]
+Now \(F_3=\langle d,v\rangle\) and \(F_4=\mathbb Rd+vP_1\),
+since this \(F_3\) is not invariant and \(F_4\) has rank three.
+The erosion puts \(vP_2\subset F_5\). Evaluating true \(Av\)
+at literal2 gives \(Av\in vP_1\); evaluating at literal3
+gives
+\[
+ Av=\kappa(C-q)v,\qquad
+ Ac^{\odot2}=c^{\odot3}/3+(2\gamma/3)d+\rho v,\qquad
+ \rho=-2+4q/(3\gamma).
+\]
+The latter exact coefficients come by evaluating its true
+\(F_3\)-difference at literal2 and 3.
+
+A dirty4 would have \(A_{42}=0\) from \(v_4=0\); its \(Ac\)
+read is zero, killing \(A_{43}\) and exactly copying row2.
+For clean \(z=c_4\), the true first two scalar equalities
+give
+\[
+ v_4=\gamma z^2(z-3q/2)/(2q),\qquad A_{43}=z^2(z-q)/q^2 .
+\]
+If \(z=0\) or \(q\), the entries exactly duplicate row1 or
+row3. If \(z=3q/2\), the computed \(v_4=0\) and \(A_{43}v_3\ne0\)
+contradict \(Av=\kappa(C-q)v\). Thus 4 is clean at a new
+nonzero \(z\), \(v_4\ne0\), and
+\(\kappa=q/(3q-2z)\).
+
+Dirty5 would have \(A_{52}=0\) and \(Ac,Ac^{\odot2}\) both
+zero there, killing \(A_{53},A_{54}\) by the two distinct
+nonzero \(q,z\); it would duplicate row2. For clean \(y=c_5\),
+the genuine scalar fourth correction is
+\(Ac^{\odot3}=c^{\odot4}/4+\lambda d+vL_1(C)\).
+On the actual predecessors of rows 3–5,
+\(v\) agrees with \(R(C)-R(\gamma)d/d_2\),
+\(R(X)=\gamma X^2(X-3q/2)/(2q)\), by their measured values
+at literal1,2,3,4. Advance this identity **only on those
+strict prefixes**, and substitute the second and third
+scalar formulas and \(Av\). This gives on those clean rows
+an affine \(S\) times \(v\) equal to \(\gamma X^3(X-2q)/(8q)\).
+The nonzero \(v\)-reads at \(q,z\) fix that same affine:
+\[
+                S(X)=\frac{(z-3q)X+qz}{4(z-3q/2)} .
+\]
+In particular \(S(0),S(q)\ne0\); \(S(z)=0\) only at \(z=2q\).
+Thus clean zero5 gives \(v_5=0\) and duplicates row1;
+a repeat of \(q\), or of \(z\ne2q\), reproduces the earlier
+\(v\)-read and duplicates that row by the same actual \(Ac\),
+\(Ac^{\odot2}\) equations for its two old clean donors.
+Hence 5 is a new nonzero clean read except a possible
+genuine repeat \(y=z=2q\), whose tap is not set to zero here.
+
+#### First proper cannot be through physical 7
+
+Let the first proper living site be \(j\), clock \(\zeta>0\).
+The output \(b'_i=A_{ji}/\zeta\) on its strict prefix has
+exact degree-five scalar quadrature in \(X=C/\zeta\),
+since the true sixth defect space is wholly raw. It kills
+the true \(d,v,Cv,C^2v\) by advancing genuine inputs in \(F_5\).
+The total tap from dirty coordinates is zero (\(b'd=0\)
+and their common nonzero value), so the effective scalar
+quadrature consists of origin and clean clocks only. It
+requires at least three **distinct nonzero** clean clock
+pools with nonzero total tap: if there were at most two,
+\(X\) times the square of their node polynomial would have
+zero quadrature and a positive integral. This rules out
+any first proper \(j\le5\), so the clean reads 3,4 and
+possibly 5 described above are indeed raw. At \(j=6\)
+the only possibilities with at least three such labels
+are three distinct clean predecessors 3–5. Their true
+three marked \(v\)-moments kill every \(b'_i v_i\);
+in particular \(b'_3=0\), impossible for scalar quadrature.
+
+At \(j=7\), at most four clean coordinates can precede it
+besides origin and dirty2. If there are exactly three
+nonzero clean labels with no clean numerical-zero extra,
+at most one label repeats, so one of \(q,z\) is a singleton.
+The same marked moments kill its required nonzero tap.
+Two or fewer labels were already excluded. The only
+remaining inventories are the following (in both, dirty2
+is the only dirty on the prefix).
+
+* Four distinct nonzero clean labels: the true three
+  marked \(v\)-moments give their four products
+  \(b'_i v_i\) on a barycentric line. They cannot all be
+  zero (the \(q,z\) taps would both die), hence all four
+  individual taps are nonzero. The actual \(E_4\) prefix
+  fills all six sites: \(P_4\) fills origin and the four
+  clean labels, and \(d\) adds the literal dirty axis.
+* Three distinct nonzero clean labels and one clean
+  numerical-zero extra: the nonzero clean predecessors
+  are 3–5, and the zero extra is actual6. Its \(v_6\)
+  cannot vanish; otherwise \(A_{62}=0\), and its actual
+  \(Ac,Ac^{\odot2},Ac^{\odot3}\) all vanish by the true
+  scalar/defect banks. Vandermonde on the three distinct
+  nonzero earlier clean clocks kills all three taps,
+  making row6 an exact copy of origin. With \(v_6\ne0\),
+  the actual \(E_3\) prefix already fills all six sites:
+  four scalar clocks, the literal dirty axis, and the
+  actual \(v\)-contrast of the two numerical zeroes.
+
+In both inventories the genuine inner
+\(b'B-b'(I-X)\) kills \(E_4\) on the prefix, for
+\(B=A/\zeta\): \(b'\) kills the true fifth defects, and
+the degree-five scalar moment performs integration by parts
+on each true fourth primitive. Prefix surjectivity makes
+this row identically zero. Its last read says
+\(b'_6(1-X_6)=0\). In the zero-extra case \(b'_6=0\),
+and the true three marked \(v\)-moments kill the required
+\(q\) tap as before.
+
+In the four-distinct case \(b'_6\ne0\), so \(X_6=1\).
+The true inner \(h'=2b'(I-X)B-b'(I-X)^2\) kills \(E_3\):
+\(B E_3\) has true fourth defect, whose first mark is
+fifth, and the scalar integration by parts is again paid.
+Its literal last read is zero as \(X_6=1\); its dirty2
+read is zero by the actual \(d\) column on this prefix.
+The remaining four distinct clocks (origin and 3–5)
+are separated by \(P_3\), so \(h'=0\). But the last
+nonzero \(\beta'_i=b'_i(1-X_i)\) has \(h'_i=-\beta'_i(1-X_i)\ne0\)
+by strictness; for example the actual nonzero tap at 5
+and \(X_5\ne X_6\) ensure a nonzero \(\beta'\). This is
+the final contradiction.
+
+Thus only first proper living at physical8 or later
+remains in this exact one-core chart. In contrast to
+zero-core proofs no six-dirty concentration, \(R_2\)
+early mask or true \(E_5\) detector through11 was assumed.
+
+### Excluding physical stage eight
+
+Retain the same rank-one core, full raw sixth spread, and all conclusions of the preceding early-stage argument. Suppose the first proper living stage is physical 8.
+
+Use the same original \(d=Ac-c^{\odot2}/2,\gamma=c_2,\ v=Ad\),
+clean nonzero \(q=c_3,z=c_4\), and clean5 clock \(y\).
+In particular \(d\) is a single-clock core with equal dirty
+reads \(d_2=-\gamma^2/2\), \(v\) is zero at every dirty, and
+\[
+ F_4=\mathbb Rd+vP_1,\quad vP_2\subset F_5,\quad
+ Av=\kappa(C-q)v,\quad \kappa=q/(3q-2z).
+\]
+The true \(Ac^{\odot2}-c^{\odot3}/3\) is
+\((2\gamma/3)d+\rho v,\ \rho=-2+4q/(3\gamma)\);
+the true \(Ac^{\odot3}-c^{\odot4}/4\) is \(\lambda d+vL_1(C)\).
+A same-state repeat in what follows is excluded only after
+proving its **actual row** is identical, except for the
+last local rooted contrast in §4.
+
+#### 1. Refine the actual clean front
+
+If clean5 \(y\) is fresh, then \(v_5\ne0\).
+In fact the actual affine equation \(S(y)v_5=\gamma y^3(y-2q)/(8q)\)
+from the preceding note would force \(y=2q\) if \(v_5=0\).
+Then the strict \(A\)-read of \(X(X-q)(X-z)\) at 5 is zero:
+it kills the earlier clean \(0,q,z\), and \(v_5=0\) kills
+the only dirty tap. Since true \(F_4\) is \(d+vP_1\),
+this is the exact scalar primitive there. But its integral
+to \(2q\) is \((2/3)q^3(2q-z)\ne0\) in the fresh case.
+If instead \(y=z=2q\), the retained repeat, \(v_4\ne v_5\):
+equal \(v\) on those same-clock clean rows makes the dirty
+taps equal by \(Ad\), and the actual \(Ac,Ac^{\odot2}\)
+equalities at \(q,z\) then make the whole rows equal.
+
+Physical6 cannot be the second dirty. Its \(v_6=0\) makes
+\(A_{62}=0\); its same \(c,d,v\) as row2 makes
+\(Ac,Ac^{\odot2},Ac^{\odot3},Av\) equal their zero
+row2 reads. The first three equations kill the clean taps
+at 3–5 if their labels are distinct. Otherwise they kill
+the \(q\) tap and the total at the repeated \(z\), and
+\(Av\) with \(v_4\ne v_5\) kills the two individual taps.
+Then row6 duplicates row2. Likewise if 3–5 are distinct
+and 6 repeats one of them with the same \(v\), subtract
+the earlier row: \(Ad\) fixes the dirty tap and the three
+scalar equations separate the three actual earlier clean
+taps, hence the rows duplicate. A repeat6 therefore has
+a true \(v\)-contrast in this situation.
+
+#### 2. Four distinct nonzero clean labels at 3–6
+
+In this inventory their four \(v\)-values cannot be fitted
+by a cubic \(R\) with \(R(0)=0\). Otherwise on the literal
+predecessors through5 the actual \(v\) equals
+\(R(C)-R(\gamma)d/d_2\). At **each** of the four actual
+clean rows, advance it strictly. The true \(F_4\) scalar
+primitive of \(A R(C)\) has clean difference \(v\) times
+an affine, and \(Av\) is the measured affine multiple of
+\(v\). Thus \(JR=S_*R\) at the four clocks for the same
+affine \(S_*\). Both sides vanish at the numerical origin;
+their difference has degree at most four, hence this is
+a polynomial identity. Since \(R\ne0\), its orders at
+zero make \(S_*\) a nonzero homogeneous linear polynomial,
+so differentiation forces \(R\) to be a monomial.
+
+Let \(r=z/q\ne0,1\). The actual \(v_4/v_3=r^2(3-2r)\)
+from the measured reads rules out degrees two and three
+of this monomial; degree one forces \(r=1/2\).
+Then \(R(Y)=-\gamma qY/4\). Substituting the actual clean5
+relation \(S(y)v_5=\gamma y^3(y-2q)/(8q)\) gives
+\((y-q)(2y-q)^2=0\), also impossible. In particular the
+four-row evaluation bank \(X,X^2,X^3,v\) on these clean
+labels is invertible.
+
+Dirty7 is now impossible: subtract actual row2, use \(Ad\)
+on its dirty tap and the preceding four-row bank on its
+clean taps, then the row sum. If clean7 repeats any
+earlier clean label (including literal zero) with equal
+\(v\), the same subtraction and bank make it duplicate.
+Thus any repeat clean7 has a genuine \(v\)-contrast.
+
+The actual \(E_4\) prefix through7 has rank seven. For a
+repeat7, \(P_4\) covers the five clean labels including
+literal origin, \(d\) adds the dirty axis, and \(v\)
+gives the repeat contrast. For a fresh7, \(P_4\) has rank
+five on the six clean labels and \(d\) adds one. If \(v\)
+were fitted there by a quartic, it would be exact degree
+four (by the cubic veto), and \(Cv\) could not be fitted
+by degree four on six distinct labels. Thus \(v\) or \(Cv\)
+adds the seventh direction in either case.
+
+For a hypothetical proper living8, let \(B=A/\zeta\)
+be its normalized prefix matrix and \(b'\) its actual
+inner weights, \(\zeta=c_8>0\). The preceding note's
+true \(b'B-b'(I-X)\) test (here \(X=C/\zeta\)) on \(E_4\)
+now gives actual inner alignment. The seventh tap cannot
+vanish: otherwise the four-distinct physical7 proof
+applies unchanged to this very inner row supported up to
+6 (only its actual weights, primitive, and strict prefix
+are used). Hence \(X_7=1\) and \(h'_7=0\) for the same
+true \(h'=2b'(I-X)B-b'(I-X)^2\). Also \(h'_2=0\) by
+\(h'd=0\). The remaining \(h'\) lies on origin and the
+four clean 3–6 clocks; if nonzero, \(h'P_3=0\) makes it
+a five-point barycentric measure. The true \(h'v=0\)
+would then give a cubic interpolant with origin zero,
+already disproved. Thus \(h'=0\), contrary to the
+latest nonzero \(\beta'_i=b'_i(1-X_i)\). That a nonzero
+\(\beta'\) exists follows from the exact scalar degree-five
+quadrature, not from positivity of the taps: weights
+supported only at \(X=1\) could not even integrate \(1,X\).
+
+#### 3. A repeated nonzero clean label through6
+
+If 5 is new and 6 repeats, all three distinct clean labels
+through6 carry a nonzero \(v\) at their first actual read,
+and the repeated pair has unequal \(v\).
+If instead 5 is the retained repeat \(z=2q\), consider the
+true scalar \(F=X(X-q)(X-z)\). Its primitive is
+\(X^2(X-2q)^2/4\). At the first fresh nonzero clean site
+after \(q,z\) (whether 6 or 7), a zero \(v\)-read would
+kill its strict dirty tap to 2; the other predecessor
+clocks are \(0,q,z\). Thus \(AF\) would be zero there
+and equal its exact scalar primitive, impossible. This
+fresh site therefore has \(v\ne0\).
+There cannot be clean numerical zero at 6 in the
+critical-repeat case. Read the same \(AF\) there with
+only the literal dirty input not killed by \(F\), and
+use the actual \(Ac^{\odot3}\) correction. It gives
+\[
+ \bigl(L_1(0)-(q+z)\rho-F(\gamma)/d_2\bigr)v_6=0 .
+\]
+At \(z=2q\), the actual \(Ac^{\odot3}\) differences at
+3 and 4 give \(L_1(q)=q^2/\gamma-2\gamma\) and
+\(L_1(2q)=-2\gamma\), hence \(L_1(0)=2q^2/\gamma-2\gamma\).
+The displayed coefficient is \(2q^2/\gamma\ne0\). With \(v_6=0\)
+the scalar equations kill the \(q\)-tap and repeated
+\(z\)-pool, and \(Av\) with \(v_4\ne v_5\) kills
+both individual \(z\)-taps. Row6 would duplicate origin.
+
+Now in the critical-repeat case, if only the two old
+nonzero clean labels \(q,z\) have occurred through6,
+then 7 must be fresh nonzero to reach three scalar
+pools. That new singleton has \(v\ne0\) as just
+proved. The three \(b'vP_2\) moments would kill its
+needed tap, impossible. We are left with exactly
+three distinct nonzero clean labels through6, four
+clean coordinates 3–6 with one unequal-\(v\) double.
+
+If actual7 is dirty or is a nonzero repeat, at least
+one of the remaining singleton clean pools has
+nonzero \(v\); a further repeat can cover at most one
+of the two earlier singleton pools. The true three
+\(b'v\)-moments kill that required tap. If 7 is clean
+zero with \(v_7=0\), the same argument applies. If
+it is clean zero with \(v_7\ne0\), then true \(E_4\)
+prefix rank is seven: scalar \(P_3\) fills the four
+clocks, \(d\) adds one, and \(v,Cv\) distinguish
+the two genuine contrasts at distinct clocks zero
+and the nonzero repeated label. Inner alignment
+makes \(b'_7=0\), again impossible by the three
+nonzero labels and an earlier singleton.
+
+If 7 is fresh nonzero, scalar \(P_4\), literal \(d\),
+and the earlier nonzero repeat contrast give true
+\(E_4\) prefix rank seven. Its tap is nonzero
+(otherwise the preceding three-label \(v\)-moment
+argument applies), so inner alignment forces
+\(X_7=1\). Then \(h'_7=h'_2=0\), and its other
+reads have zero total pools by \(h'P_3=0\). The
+only remaining possible \(h'\)-contrast is the
+unequal-\(v\) nonzero double; \(h'v=0\) kills it.
+Thus \(h'=0\) is again impossible.
+
+#### 4. Numerical zero at actual clean6
+
+The front has three distinct nonzero clean raws
+at 3–5 (critical repeat5 was treated above). The
+previous floor proof gives \(v_6\ne0\), an actual
+zero-fibre contrast with literal origin.
+Dirty7 would have the same \(c,d,v\) as dirty2.
+Comparing \(Ad,Ac,Ac^{\odot2},Ac^{\odot3}\) kills
+the dirty tap difference and those at the three
+nonzero clean clocks by Vandermonde. Comparing
+\(Av\) kills the remaining tap at zero6; the row
+would exactly duplicate row2.
+
+If 7 is nonzero, and repeats a 3–5 label, equality
+of \(v\) at the two same-clock rows would give
+the same four scalar differences and \(Av\)
+test, hence an exact duplicate. There is therefore
+a true nonzero-clock \(v\)-contrast in the repeat
+case. If 7 is fresh, \(P_4,d\), and the actual
+zero6 \(v\)-contrast fill the prefix. If it repeats,
+\(P_3,d\) and \(v,Cv\) at the two distinct contrast
+clocks also fill the prefix. Inner alignment gives
+\(X_7=1\) because \(b'_7=0\) would reduce to the
+already excluded six-coordinate inner output
+with an extra numerical zero. Now \(h'_7=h'_2=0\);
+\(h'P_3=0\) separates the four labels on the
+remaining support and leaves only the zero
+contrast, killed by the true \(h'v=0\).
+
+Finally suppose clean7 is also numerical zero.
+The actual zero-output equations give, at both
+6 and 7, the dirty tap \(A_{j2}=v_j/d_2\) and the
+three scalar \(Ac,Ac^{\odot2},Ac^{\odot3}\) reads
+proportional to \(v_j\). The three distinct
+nonzero earlier clean clocks determine their
+taps by Vandermonde, hence the taps at 2–5 for
+row7 are \(v_7/v_6\) times those for row6.
+The true \(Av\) condition therefore forces
+\(A_{76}v_6=0\), so \(A_{76}=0\), and zero row
+sum makes the whole original row7 that same
+multiple of row6.
+
+This gives a **genuine rooted** local relation
+through stage grade five at \(\{1,6,7\}\): value
+of \(\mathbf1\) is common, each unary advance
+scales with the original \(A\)-row, and every
+nonunary product of two or more positive-grade
+factors vanishes there. Indeed numerical clock
+and the actual \(Ac\) vanish at these clean
+zeroes, so every positive profile of grade at
+most two vanishes; two nonzero positive factors
+would cost at least six. Thus
+\(e_7^*-(v_7/v_6)e_6^*+((v_7/v_6)-1)e_1^*\)
+kills the true \(E_5+\mathbb RT\), a forbidden
+local row. No assumption of linear transport of
+all rooted products was made.
+
+The three inventories exhaust actual3–6 after
+the one-core front. The first proper living is
+therefore at least physical9 in this exact
+one-core chart, with no broader width conclusion.

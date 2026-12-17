@@ -347,3 +347,150 @@ def conditional_phi_refunds(nn,p):
 
 if __name__=="__main__":
  conditional_phi_refunds(nn,p)
+
+# Condition only on the unique vanishing one-cubic typed role.
+
+from random import Random
+def pg(a,b,K):
+ while b:a,b=b,pd(a,b,K)[1]
+ return [K.times(c,K.inv(a[-1])) for c in a]
+def prem(a,b,K):
+ return pd(a,b,K)[1]
+def ppow(a,n,F,K):
+ a=prem(a,F,K)
+ r=[K.one]
+ while n:
+  if n&1:r=prem(pm(r,a,K),F,K)
+  n//=2
+  if n:a=prem(pm(a,a,K),F,K)
+ return r
+def low_degree_factors(F,q,K):
+ X=[K.zero,K.one]
+ F1=pg(F,ps(ppow(X,q,F,K),X,K),K)
+ F2=pg(F,ps(ppow(ppow(X,q,F,K),q,F,K),X,K),K)
+ Q,rem=pd(F2,F1,K);assert not rem
+ rng=Random(40037)
+ def split(A,d,n):
+  if len(A)==1:return []
+  if len(A)==d+1:return [A]
+  for k in range(32):
+   u=K.lift([rng.randrange(K.p) for _ in range(K.d)])
+   C=pg(A,ps(ppow([u,K.one],n,A,K),[K.one],K),K)
+   if 1<len(C)<len(A):
+    B,rem=pd(A,C,K);assert not rem
+    return split(B,d,n)+split(C,d,n)
+  raise ValueError(("no split",d,len(A)))
+ A,B=split(F1,1,(q-1)//2),split(Q,2,(q*q-1)//2)
+ for L,target in ((A,F1),(B,Q)):
+  product=[K.one]
+  for g in L:product=pm(product,g,K)
+  assert len(product)==len(target) and all(not K.nz(K.minus(a,b)) for a,b in zip(product,target))
+ return A,B
+def xi_residue_data(f,p,flip):
+ K=Kfield(f,p);sig=K.lift([0,1])
+ cf=[K.plus(K.lift(a),K.scl(sig,b-a)) for a,b in zip(L,XD)]
+ inv=K.inv(cf[-1]);cf=[K.times(a,inv) for a in cf]
+ if flip:
+  cf=[sumK([K.scl(cf[i],(-1)**(j+1)*comb(i,j)) for i in range(j,8)],K) for j in range(8)]
+ K.inv(cf[0]);K.inv(sumK(cf,K));pinv(pder(cf,K),cf,K)
+ pinv([K.scl(c,pow(2,-j,p)) if j else c for j,c in enumerate(cf)],cf,K)
+ F1,F2=low_degree_factors(cf,p**K.d,K)
+ F2.extend(pm(u,v,K) for u,v in combinations(F1,2))
+ def neg(t):return K.minus(K.zero,t)
+ roles=[]
+ for F in F1:
+  x=neg(F[0]);assert len(F)==2
+  for R in F2:
+   if not prem(R,F,K):continue
+   s=neg(R[1]);m=R[0]
+   if not K.nz(K.plus(K.times(m,s),K.times(K.minus(K.times(s,s),K.scl(m,6)),x))):
+    roles.append((x,s,m,F,R))
+ assert len(roles)==1,(flip,K.d,len(roles))
+ return K,cf,roles[0]
+def residual_xi_data(f,p,flip):
+ K,cf,(x,s,m,F,R)=xi_residue_data(f,p,flip)
+ T=pm(F,R,K);h,rem=pd(cf,T,K);assert not rem and len(h)==5
+ def neg(t):return K.minus(K.zero,t)
+ # Everything is scaled by a=u(u-v).  k/a=(v-2w)/2 and D/a carry the ordering.
+ # The coefficient guards involving (v,w) are computed on their monic quadratic
+ # R, also valid when R splits and the two orientations are distinct.
+ H=Efield(K,R)
+ def l(a):return [a]
+ v=[K.zero,K.one]
+ w=H.minus(l(s),v)
+ el=H.minus(v,H.times(l(K.lift(2)),w))
+ r=H.minus(H.times(l(K.lift(2)),v),w)
+ k=H.times(l(K.lift(pow(2,-1,p))),el)
+ k_inv=H.inv(k);r_inv=H.inv(r)
+ def hj(P):return [H.zero]+[H.times(l(K.lift(pow(i+1,-1,p))),t) for i,t in enumerate(P)]
+ def hmul(A,B):
+  r=[H.zero]*(len(A)+len(B)-1)
+  for i,a in enumerate(A):
+   for j,b in enumerate(B):r[i+j]=H.plus(r[i+j],H.times(a,b))
+  return r
+ def hplus(A,B,sgn=1):
+  r=A+[H.zero]*max(0,len(B)-len(A))
+  for i,b in enumerate(B):r[i]=H.plus(r[i],b) if sgn==1 else H.minus(r[i],b)
+  return r
+ def hsc(A,c):return [H.times(a,c) for a in A]
+ def he(A,t):
+  z=H.zero
+  for b in A[::-1]:z=H.plus(H.times(z,t),b)
+  return z
+ q=[H.zero]+[l(c) for c in R]
+ Q=hmul(q,[l(neg(x)),H.one])
+ JQ=hj(Q)
+ Jq=hj(q)
+ ms=K.times(m,s);ss=K.times(s,s)
+ D=hsc([l(ms),l(K.minus(K.scl(ss,4),K.scl(m,21)))],
+        H.times(l(K.lift(-pow(10,-1,p))),r_inv))
+ k4=hplus(D,hsc([l(neg(x)),H.one],k))
+ # Nonzero at physical x, nonzero on every actual strict numerical clock.
+ H.inv(he(k4,l(x)))
+ H.inv(he(k4,H.one if flip else H.zero))
+ a=H.minus(H.zero,k4[0]);b=k4[1]
+ aa=[H.one];bb=[H.one]
+ for j in range(7):aa.append(H.times(aa[-1],a));bb.append(H.times(bb[-1],b))
+ u=H.zero
+ for j,c in enumerate(cf):u=H.plus(u,H.times(l(c),H.times(aa[j],bb[7-j])))
+ H.inv(u)
+ z=H.times(he(Jq,l(x)),k_inv);H.inv(z)
+ # Scaled anchored cubic matches strict passive Z after the real third passive.
+ P=hsc([H.zero,l(ms),l(K.minus(K.scl(m,3),ss))],
+       H.inv(H.times(l(K.lift(6)),el)))
+ lam=H.times(H.minus(z,he(P,l(x))),H.inv(he(q,l(x))))
+ P3=hplus(P,hsc(q,lam));JP3=hj(P3)
+ # At first fourth seeded passive c, Z(c)=0 would give both the
+ # Q and the P3 current-diagonal formulas.  Test their cross product.
+ res=hplus(hmul(JQ,P3),hmul(Q,JP3),sgn=-1)
+ # Transfer coefficients of a quadratic-valued polynomial into
+ # K[c]/h and invert there over the full (possibly split) pair algebra.
+ E=Efield(K,h); y=[K.zero,K.one]
+ r0=E.pe([a[0] if a else K.zero for a in res],y)
+ r1=E.pe([a[1] if len(a)>1 else K.zero for a in res],y)
+ s0=E.lift(s);m0=E.lift(m)
+ norm=E.plus(E.plus(E.times(r0,r0),E.times(s0,E.times(r0,r1))),E.times(m0,E.times(r1,r1)))
+ E.inv(norm)
+ return K.d
+def conditional_xi_reads(nn,p):
+ z=Symbol("z")
+ rec=[]
+ for flip in (False,True):
+  n=nn[2*flip]
+  assert len(n)==76 and gcd(n,[i*a%p for i,a in enumerate(n) if i],p)==[1]
+  with warnings.catch_warnings():
+   warnings.simplefilter("ignore",SymPyDeprecationWarning)
+   fac=[([int(k)%p for k in f.all_coeffs()[::-1]],e)
+        for f,e in factor_list(Poly.from_list(n[::-1],z,modulus=p))[1]]
+  product=[1];degrees=[]
+  for f,e in fac:
+   assert e==1 and f[-1]==1
+   product=[int(v) for v in iprod(product,f,p)]
+   degrees.append(residual_xi_data(f,p,flip))
+  assert product==[a*pow(n[-1],-1,p)%p for a in n]
+  rec.append(degrees)
+ assert rec==[[1,1,6,9,9,10,12,27],[5,8,8,18,36]]
+ print("Xi residual third and fourth typed reads:",p,rec,[8*sum(a) for a in rec])
+
+if __name__=="__main__":
+ conditional_xi_reads(nn,p)

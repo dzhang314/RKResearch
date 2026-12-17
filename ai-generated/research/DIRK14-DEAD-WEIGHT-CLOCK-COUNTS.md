@@ -19260,6 +19260,14 @@ rank-four branch below and the local cubic-square result allow either
 literal-origin status; the small-fifth chronology is asserted with a
 live literal origin.
 
+The [five-clock reflected-bank argument](DIRK14-NO-LATE-REFLECTED-FIVE-BANK.md)
+excludes physical row 14 under its stated hypotheses, without new
+arithmetic. For the fully shared seven-label chart with a live origin,
+full forward cubic support and reflected fifth rank three, the
+[physical row 13 argument](DIRK14-SEVEN-SHARED-RANK-THREE-PHYSICAL-THIRTEEN.md)
+excludes that row as well, reusing the pinned ingress solver. These are
+restrictions in the indicated charts, not a new 20-stage exclusion.
+
 **Local tests and exact dimensions.** By §15.1, every true reflected
 seventh has zero total pool at each of the seven labels and vanishes
 at reflected literal zero. By §13 the whole true forward sixth is

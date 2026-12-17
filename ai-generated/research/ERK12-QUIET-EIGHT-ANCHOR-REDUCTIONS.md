@@ -1257,3 +1257,17 @@ Set \(k=a/2\). At the actual living stages with abscissae \(g,u,t\) we have both
 \]
 Thus \(c\) is a root of the polynomial on the right after removing the factor \(Y-k\). This also holds when \(c=k\), since the factor is removed as a polynomial before evaluating at \(c\). It supplies a quadratic with coefficients depending only on the ordinary abscissae and the known first scalar density.
 The polynomial is nonzero: \(L_*\) has a root at zero, whereas \(P_*\) does not. The explicit \(B_1\) formula above gives \(L_*\) proportional to \(Y R(Y/a)\). The only allowed \(m\) at which the constant coefficient of \(R\) vanishes is \(5/6\), and its quadratic coefficient there is \(-8/3\). Thus \(L_*\ne0\), and it cannot be proportional to \(P_*\). In particular at most two real values of the active raw abscissa \(c\) survive for a fixed ordinary hull and fixed \(g\).
+
+### A second quadratic from the quiet-anchor trace
+
+The same interpolation has a second input that does not use another advance or the unknown tap. Let \(e\) be the quiet-raw quotient label. Use the supported trace \(\mathcal R=(Y-e)\sigma-hM_4\), \(\deg M_4\le4\), from the quiet-anchor census. It is supported on the seven preterminal anchors; on the six nonliteral ones its reads are proportional to \(\beta D_5\) by the ordinary marker. Write \(s_*\mathcal R_i=\eta\beta_iD_5(Y_i)\) on those six coordinates, with a common scalar \(\eta\). The actual row
+\[
+ (Y-e)Z+s_*\mathcal R=\beta(Y-e)Q+hN,\qquad \deg N\le4,
+\]
+has no \(\sigma\) term, because \(Z=\beta Q+hP_3-s_*\sigma\). At the quiet anchors \(x,a\), its actual \(Z\) read is zero and its \(h\) read is zero. Thus the scalar polynomial \(F=(Y-e)Q-\eta D_5\) vanishes at both \(x,a\). These two evaluations determine \(e,\eta\) uniquely: \(Q=-M\) there, and the quiet-marker ratios \(M(x)/D_5(x)\) and \(M(a)/D_5(a)\) are nonzero and unequal. Equality would force \(x=a\) by the two equations.
+
+At active raw stages \(11,14,16\) the entire row on the left vanishes, so \(N\) has roots \(c,x,a\). At active living stages \(g,u,t\), its read is \(\eta\beta D_5\), so \(\beta F+hN\) reads zero. Consequently the preceding interpolation applies with \(L_\dagger=F/[(Y-x)(Y-a)]\) and \(N/[(Y-x)(Y-a)]\) in place of \(L_*,N_*\). The true \(c\) also satisfies
+\[
+ \left.\frac{P_*(k)L_\dagger(Y)-L_\dagger(k)P_*(Y)}{Y-k}\right|_{Y=c}=0.
+\]
+The quotient is taken as a polynomial, including when \(c=k\). Thus all candidates pass a common-root test for two polynomials of degree at most two, with coefficients fixed by the ordinary abscissae. This does not yet assert that the two polynomials are coprime on the ordinary moment locus.

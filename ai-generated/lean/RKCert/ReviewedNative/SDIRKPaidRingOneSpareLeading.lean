@@ -29,30 +29,30 @@ variable {R : Type*} [CommRing R] [Nontrivial R]
 
 /-- Realize the refined finite sum on the actual one-spare schedule,
 with no abstract weighted, rank, or clock assumptions. -/
-theorem exists_paidExactDiagonalOneOneSpareSumOn {N eps : ℕ}
-    (G : SDIRKHeadGrid.PaidHeadGrid (FactorialLocalization (2*N+eps)) (2*N+eps))
-    (parity : eps≤1) (large : 5≤N) (paid : IsUnit ((2*N+eps).factorial : R)) :
+theorem exists_paidExactOneSpareSumAt {L K : Type*} [CommRing L] [Field K] {N eps : ℕ}
+    (verify : L →+* K) (inj : Function.Injective verify) (γ : L) (unit : IsUnit γ)
+    (paidL : IsUnit ((2*N+eps).factorial : L)) (G : SDIRKHeadGrid.PaidHeadGrid L (2*N+eps))
+    (map : L →+* R) {δ : R} (image : map γ=δ)
+    (parity : eps≤1) (large : 5≤N) :
     ∃ s : ℕ, s≤oneSpareRefinedWidth N eps ∧
-      ∃ T : ExactTableau R (2*N+eps) s, ∃ head : Fin (2*N+eps+1) ↪ Fin s,
-        ∀ i, clocks T.A (head i)=factorialLocalization_toPaid paid (G.clock i.val) := by
+      ∃ T : ExactTableauAt R δ (2*N+eps) s, scalarMoment T.b (clocks T.A) (2*N+eps)=0 ∧
+        ∃ head : Fin (2*N+eps+1) ↪ Fin s, ∀ i, clocks T.A (head i)=map (G.clock i.val) := by
   let p := 2*N+eps
-  let L := FactorialLocalization p
-  let _ : Nontrivial L := (factorialLocalization_toPaid paid).domain_nontrivial
-  have paidL : IsUnit (p.factorial : L) := factorialLocalization_paid p
+  let _ : Nontrivial L := verify.domain_nontrivial
   have bootPaid : IsUnit ((8+eps).factorial : L) :=
-    factorial_paid_of_le (by dsimp [p]; omega) paidL
+    factorial_paid_of_le (by omega) paidL
   let boot := (8+eps)*(8+eps+1)/2+1
-  obtain ⟨A,b,lo,di,order,exactOrder⟩ := exists_exactOrder (p:=8+eps) (by omega) bootPaid 1
-  let T : ExactTableau L (8+eps) boot := ⟨A,b,fun _ _ h => lo _ _ h,di,order,exactOrder⟩
+  obtain ⟨A,b,lo,di,order,exactOrder⟩ := exists_exactOrder (p:=8+eps) (by omega) bootPaid γ
+  let T : ExactTableauAt L γ (8+eps) boot := ⟨A,b,fun _ _ h => lo _ _ h,di,order,exactOrder⟩
   have providers : ∀ m B, 5≤m → 0<B → B≤Nat.sqrt (4*m) → m+B≤(N-1)+1 →
-      BlockPreparation L m eps B ∧ LiftProviderOn L G.clock m eps B := by
+      BlockPreparationAt L γ m eps B ∧ LiftProviderAt L γ G.clock m eps B := by
     intro m B lower _ cap within
     have thin : Nat.sqrt (4*m)<m := Nat.sqrt_lt.mpr (by nlinarith)
     have oldPaid : IsUnit ((oldOrder m eps 0).factorial : L) :=
       factorial_paid_of_le (by dsimp [p,oldOrder]; omega) paidL
-    exact ⟨paid_oneSpare_blockPreparation (by omega) parity (by omega) oldPaid,
-      localized_liftProviderOn G lower (by omega) (by omega)⟩
-  obtain ⟨s, ⟨old⟩, count⟩ := executeFromEightOrNineOn parity (by omega : 4≤N-1) providers T
+    exact ⟨paid_oneSpare_blockPreparationAt γ (by omega) parity (by omega) oldPaid,
+      liftProviderAt verify inj paidL γ unit G lower (by omega) (by omega)⟩
+  obtain ⟨s, ⟨old⟩, count⟩ := executeFromEightOrNineAt parity (by omega : 4≤N-1) providers T
   have orderEq : 2*(N-1)+eps=p-2 := by dsimp [p]; omega
   rw [orderEq] at old
   let d := (p-1)/2
@@ -66,11 +66,25 @@ theorem exists_paidExactDiagonalOneOneSpareSumOn {N eps : ℕ}
     exact exists_paid_hilbert_ringDecoder paidOld cap old.order
   obtain ⟨D,decode⟩ := decoder
   let f := p+1+(p-d-1)
-  obtain ⟨finish,head,clock⟩ :=
-    localized_terminalOn G paid (by omega) le_rfl old D decode
-  refine ⟨s+f, ?_, finish,head,clock⟩
+  obtain ⟨finish,next,head,clock⟩ :=
+    terminalAt verify inj paidL γ unit G map image (by omega) le_rfl old D decode
+  refine ⟨s+f, ?_, finish,next,head,clock⟩
   rw [show N-1-4=N-5 by omega] at count
   exact Nat.add_le_add_right count f
+
+/-- Realize the refined finite sum on the actual one-spare schedule,
+with no abstract weighted, rank, or clock assumptions. -/
+theorem exists_paidExactDiagonalOneOneSpareSumOn {N eps : ℕ}
+    (G : SDIRKHeadGrid.PaidHeadGrid (FactorialLocalization (2*N+eps)) (2*N+eps))
+    (parity : eps≤1) (large : 5≤N) (paid : IsUnit ((2*N+eps).factorial : R)) :
+    ∃ s : ℕ, s≤oneSpareRefinedWidth N eps ∧
+      ∃ T : ExactTableau R (2*N+eps) s, ∃ head : Fin (2*N+eps+1) ↪ Fin s,
+        ∀ i, clocks T.A (head i)=factorialLocalization_toPaid paid (G.clock i.val) := by
+  let p := 2*N+eps
+  let map := factorialLocalization_toPaid paid
+  obtain ⟨s,bound,T,_,head,clock⟩ := exists_paidExactOneSpareSumAt (rationalMap p) (rationalMap_injective p)
+    1 isUnit_one (factorialLocalization_paid p) G map map.map_one parity large
+  exact ⟨s,bound,ExactTableau.ofAt T,head,clock⟩
 
 /-- Realize the refined finite sum on the actual one-spare schedule,
 with no abstract weighted, rank, or clock assumptions. -/
@@ -148,6 +162,34 @@ theorem oneSpareRefinedWidth_bound {N eps : ℕ} (parity : eps≤1) (large : 5�
     _ = 24*base+24*sqrtCharge N+264*p := by ring
     _ ≤ _ := Nat.add_le_add_right (Nat.add_le_add baseCharge curve) _
 
+/-- The finite width allowance implies the all-order integer
+estimate, with the same generic small-order staircase. -/
+theorem exists_paidExactOneSpareBoundAt {δ : R} {p : ℕ} (positive : 0<p)
+    (paid : IsUnit (p.factorial : R))
+    (build : ∀ {N eps : ℕ}, eps≤1 → 5≤N → IsUnit ((2*N+eps).factorial : R) →
+      ∃ s, Nonempty (ExactTableauAt R δ (2*N+eps) s) ∧ s≤oneSpareRefinedWidth N eps) :
+    let N := p/2
+    ∃ s : ℕ, Nonempty (ExactTableauAt R δ p s) ∧
+      24*s≤3*p*p + 32*N*(Nat.sqrt N+1) + 264*p := by
+  let N := p/2
+  by_cases large : 10≤p
+  · let eps := p%2
+    have parity : eps≤1 := by dsimp [eps]; omega
+    have range : 5≤N := by dsimp [N]; omega
+    have form : 2*N+eps=p := by dsimp [N,eps]; omega
+    have pay : IsUnit ((2*N+eps).factorial : R) := by rwa [form]
+    obtain ⟨s,good,cap⟩ := build parity range pay
+    have bound := (Nat.mul_le_mul_left 24 cap).trans (oneSpareRefinedWidth_bound parity range)
+    rw [form] at good bound
+    exact ⟨s,good,bound⟩
+  · obtain ⟨A,b,lo,di,hold,exactOrder⟩ := exists_exactOrder positive paid δ
+    refine ⟨p*(p+1)/2+1,⟨⟨A,b,fun _ _ h => lo _ _ h,di,hold,exactOrder⟩⟩,?_⟩
+    have raw : p*(p+1)≤10*p :=
+      (Nat.mul_le_mul_left p (by omega : p+1≤10)).trans_eq (by ring)
+    have half := Nat.div_mul_le_self (p*(p+1)) 2
+    have budget : 24*(p*(p+1)/2+1)≤264*p := by omega
+    exact budget.trans (Nat.le_add_left _ _)
+
 /-- Exact ordinary diagonal-one tableaux over every nonzero paid ring.
 With N=⌊p/2⌋ the integer bound implies the one-sided upper
 p²/8+(√2/3)p^(3/2)+O(p). It uses the actual one-spare integer bank,
@@ -157,23 +199,10 @@ theorem exists_paidExactDiagonalOneOneSpare {p : ℕ} (positive : 0<p)
     let N := p/2
     ∃ s : ℕ, Nonempty (ExactTableau R p s) ∧
       24*s≤3*p*p + 32*N*(Nat.sqrt N+1) + 264*p := by
-  let N := p/2
-  by_cases large : 10≤p
-  · let eps := p%2
-    have parity : eps≤1 := by dsimp [eps]; omega
-    have range : 5≤N := by dsimp [N]; omega
-    have form : 2*N+eps=p := by dsimp [N,eps]; omega
-    have pay : IsUnit ((2*N+eps).factorial : R) := by rwa [form]
-    obtain ⟨s,good,cap⟩ := exists_paidExactDiagonalOneOneSpareSum parity range pay
-    have bound := (Nat.mul_le_mul_left 24 cap).trans (oneSpareRefinedWidth_bound parity range)
-    rw [form] at good bound
-    exact ⟨s,good,bound⟩
-  · obtain ⟨A,b,lo,di,hold,exactOrder⟩ := exists_exactOrder positive paid 1
-    refine ⟨p*(p+1)/2+1,⟨⟨A,b,fun _ _ h => lo _ _ h,di,hold,exactOrder⟩⟩,?_⟩
-    have raw : p*(p+1)≤10*p :=
-      (Nat.mul_le_mul_left p (by omega : p+1≤10)).trans_eq (by ring)
-    have half := Nat.div_mul_le_self (p*(p+1)) 2
-    have budget : 24*(p*(p+1)/2+1)≤264*p := by omega
-    exact budget.trans (Nat.le_add_left _ _)
+  obtain ⟨s,⟨T⟩,bound⟩ := exists_paidExactOneSpareBoundAt (δ:=1) positive paid
+    (fun parity large pay => by
+      obtain ⟨w,⟨M⟩,count⟩ := exists_paidExactDiagonalOneOneSpareSum parity large pay
+      exact ⟨w,⟨M.at⟩,count⟩)
+  exact ⟨s,⟨ExactTableau.ofAt T⟩,bound⟩
 
 end RKResearch.Certified.SDIRKRetainedDecoder

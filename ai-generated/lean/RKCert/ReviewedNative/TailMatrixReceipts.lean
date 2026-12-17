@@ -44,10 +44,11 @@ theorem adjoint_rows_from_matrices {q : ℕ} {A : Matrix ι ι K} {b : ι → K}
   change (momentRows q w c *ᵥ (U *ᵥ y + B *ᵥ z)) j = _
   rw [Matrix.mulVec_add, Pi.add_apply, add_comm]
 
+omit [CharZero K] in
 /-- A pure donor's strict row integrates each paid monomial less its self tap. -/
-theorem pure_predecessor [DecidableEq ι] {A : Matrix ι ι K} {q : ℕ}
+theorem pure_predecessor_of_cast_ne_zero [DecidableEq ι] {A : Matrix ι ι K} {q : ℕ}
     (i : ι) (hp : PureAt A i (q+1)) (γ : K) (t : FiniteRootedTree)
-    (ht : (t.order : ℕ) ≤ q) :
+    (ht : (t.order : ℕ) ≤ q) (hne : (t.order : K)≠0) :
     (A i - Pi.single i γ) ⬝ᵥ normalized A t =
       clocks A i ^ (t.order : ℕ)/(t.order : K) - γ * clocks A i ^ ((t.order : ℕ)-1) := by
   have ho : ((leaf ◂ t).order : ℕ) = 1+(t.order : ℕ) := rfl
@@ -56,11 +57,18 @@ theorem pure_predecessor [DecidableEq ι] {A : Matrix ι ι K} {q : ℕ}
   simp only [one_mul, Pi.smul_apply, smul_eq_mul, ho] at hh
   have hn : 1+(t.order : ℕ)-1 = (t.order : ℕ) := by omega
   rw [hn] at hh
-  have hne : (t.order : K) ≠ 0 := Nat.cast_ne_zero.mpr (by have := t.order.pos; omega)
   have heq : A i ⬝ᵥ normalized A t =
       clocks A i ^ (t.order : ℕ)/(t.order : K) :=
     (eq_div_iff hne).mpr (by simpa only [Matrix.mulVec, mul_comm] using hh)
   rw [sub_dotProduct, heq, single_dotProduct, hp t (by omega)]
+
+/-- A pure donor's strict row integrates each paid monomial less its self tap. -/
+theorem pure_predecessor [DecidableEq ι] {A : Matrix ι ι K} {q : ℕ}
+    (i : ι) (hp : PureAt A i (q+1)) (γ : K) (t : FiniteRootedTree)
+    (ht : (t.order : ℕ) ≤ q) :
+    (A i - Pi.single i γ) ⬝ᵥ normalized A t =
+      clocks A i ^ (t.order : ℕ)/(t.order : K) - γ * clocks A i ^ ((t.order : ℕ)-1) :=
+  pure_predecessor_of_cast_ne_zero i hp γ t ht (Nat.cast_ne_zero.mpr t.order.pos.ne')
 
 /-- The new times are checked from the actual row sums, not a separate
 claimed clock column. For a paid feed, use just its leaf equation. -/

@@ -350,6 +350,15 @@ section Actual
 
 variable {R : Type*} [CommSemiring R]
 
+/-- Exact ordinary common-diagonal tableau, already in physical order. -/
+structure ExactTableauAt (R : Type*) [CommSemiring R] (γ : R) (p s : ℕ) where
+  A : Matrix (Fin s) (Fin s) R
+  b : Fin s → R
+  lower : A.IsLowerTriangular
+  diagonal : ∀ i, A i i = γ
+  order : HasOrder p A b
+  exactOrder : ¬HasOrder (p+1) A b
+
 /-- Exact ordinary diagonal-one tableau, already in physical order. -/
 structure ExactTableau (R : Type*) [CommSemiring R] (p s : ℕ) where
   A : Matrix (Fin s) (Fin s) R
@@ -358,6 +367,13 @@ structure ExactTableau (R : Type*) [CommSemiring R] (p s : ℕ) where
   diagonal : ∀ i, A i i = 1
   order : HasOrder p A b
   exactOrder : ¬HasOrder (p+1) A b
+
+/-- Preserve the old exact tableau interface as a diagonal-one view. -/
+def ExactTableau.at {p s : ℕ} (T : ExactTableau R p s) : ExactTableauAt R 1 p s :=
+  ⟨T.A,T.b,T.lower,T.diagonal,T.order,T.exactOrder⟩
+
+def ExactTableau.ofAt {p s : ℕ} (T : ExactTableauAt R 1 p s) : ExactTableau R p s :=
+  ⟨T.A,T.b,T.lower,T.diagonal,T.order,T.exactOrder⟩
 
 /-- A fixed nested label family paid by literal old stage coordinates. -/
 structure HeadsOn (label : ℕ → R) {s : ℕ} (A : Matrix (Fin s) (Fin s) R) (grade count : ℕ) where
@@ -434,6 +450,62 @@ def Heads.append {s f a grade h : ℕ}
   let got := old.on.append closed bornClock bornPure
   exact ⟨got.stage,got.clock,got.pureAt⟩
 
+section DiagonalRaw
+
+/-- One lift needs only its actual raw receipt. Its virtual block is the
+current old head (possibly empty at block entry), followed by the truly
+fresh labels and pins. `respects` is the exact all-rooted quotient, not a
+purity-only equality of some small grade. -/
+structure RawLiftAt {label : ℕ → R} {s h grade : ℕ} {A : Matrix (Fin s) (Fin s) R}
+    (γ : R) (old : HeadsOn label A grade h) (p f a : ℕ) where
+  T : Matrix (Fin (s+h+(f+a))) (Fin (s+h+(f+a))) R
+  w : Fin (s+h+(f+a)) → R
+  lower : T.IsLowerTriangular
+  diagonal : ∀ i, T i i=γ
+  same : ∀ i j : Fin s, T ((i.castAdd h).castAdd (f+a)) ((j.castAdd h).castAdd (f+a)) = A i j
+  respects : Respects T (redirectHead old.stage) (keepHead s h (f+a))
+  order : HasOrder p T w
+  exactOrder : ¬HasOrder (p+1) T w
+  bornClock : ∀ i : Fin f, clocks T (keepHead s h (f+a) ((i.castAdd a).natAdd s)) =
+    label (h+i.val)
+  bornPure : ∀ i : Fin f, PureAt T (keepHead s h (f+a) ((i.castAdd a).natAdd s)) grade
+
+variable {label : ℕ → R} {γ : R} {s h grade p f a : ℕ} {A : Matrix (Fin s) (Fin s) R} {old : HeadsOn label A grade h}
+
+def RawLiftAt.finish (L : RawLiftAt γ old p f a) : ExactTableauAt R γ p (s+(f+a)) where
+  A := foldedMatrix (redirectHead old.stage) (keepHead s h (f+a)) L.T
+  b := foldedWeights (redirectHead old.stage) L.w
+  lower := lower_folded L.lower (keepHead_mono s h (f+a)) (keepHead_early old.stage)
+  diagonal i := (diag_folded L.lower (redirect_keepHead old.stage) (keepHead_early old.stage) i).trans
+    (L.diagonal _)
+  order := (hasOrder_iff_folded L.respects L.w p).mp L.order
+  exactOrder next := L.exactOrder ((hasOrder_iff_folded L.respects L.w (p+1)).mpr next)
+
+theorem RawLiftAt.closed (L : RawLiftAt γ old p f a) : ClosedPrefix A L.finish.A := by
+  simpa only [RawLiftAt.finish,fastFoldMatrix_eq] using
+    closedPrefix_fastFold old.stage L.lower L.same
+
+/-- Each fresh label is a real donor after the fold; all older head
+donors are kept without a new row allocation. -/
+def RawLiftAt.heads (L : RawLiftAt γ old p f a) : HeadsOn label L.finish.A grade (h+f) := by
+  refine old.append L.closed ?_ ?_
+  · intro i
+    have clocksMap := congrFun (mulVec_pullback L.respects (1 : Fin (s+(f+a)) → R))
+      (keepHead s h (f+a) ((i.castAdd a).natAdd s))
+    have onePull : (1 : Fin (s+(f+a)) → R) ∘ redirectHead old.stage = 1 := rfl
+    rw [onePull] at clocksMap
+    have same : clocks L.T (keepHead s h (f+a) ((i.castAdd a).natAdd s)) =
+        clocks L.finish.A ((i.castAdd a).natAdd s) := by
+      simpa only [clocks,RawLiftAt.finish,Function.comp_apply,redirect_keepHead] using clocksMap
+    exact same.symm.trans (L.bornClock i)
+  · intro i
+    have pure := (pure_folded_iff L.respects (keepHead s h (f+a) ((i.castAdd a).natAdd s)) grade).mp
+      (L.bornPure i)
+    simpa only [RawLiftAt.finish,redirect_keepHead] using pure
+
+
+end DiagonalRaw
+
 section LabeledRaw
 
 /-- One lift needs only its actual raw receipt. Its virtual block is the
@@ -456,37 +528,22 @@ structure RawLiftOn {label : ℕ → R} {s h grade : ℕ} {A : Matrix (Fin s) (F
 
 variable {label : ℕ → R} {s h grade p f a : ℕ} {A : Matrix (Fin s) (Fin s) R} {old : HeadsOn label A grade h}
 
-def RawLiftOn.finish (L : RawLiftOn old p f a) : ExactTableau R p (s+(f+a)) where
-  A := foldedMatrix (redirectHead old.stage) (keepHead s h (f+a)) L.T
-  b := foldedWeights (redirectHead old.stage) L.w
-  lower := lower_folded L.lower (keepHead_mono s h (f+a)) (keepHead_early old.stage)
-  diagonal i := (diag_folded L.lower (redirect_keepHead old.stage) (keepHead_early old.stage) i).trans
-    (L.diagonal _)
-  order := (hasOrder_iff_folded L.respects L.w p).mp L.order
-  exactOrder next := L.exactOrder ((hasOrder_iff_folded L.respects L.w (p+1)).mpr next)
+/-- The centered/natural grid view at diagonal one uses the same raw fold. -/
+def RawLiftOn.at (L : RawLiftOn old p f a) : RawLiftAt 1 old p f a :=
+  ⟨L.T,L.w,L.lower,L.diagonal,L.same,L.respects,L.order,L.exactOrder,L.bornClock,L.bornPure⟩
 
-theorem RawLiftOn.closed (L : RawLiftOn old p f a) : ClosedPrefix A L.finish.A := by
-  simpa only [RawLiftOn.finish,fastFoldMatrix_eq] using
-    closedPrefix_fastFold old.stage L.lower L.same
+def RawLiftOn.ofAt (L : RawLiftAt 1 old p f a) : RawLiftOn old p f a :=
+  ⟨L.T,L.w,L.lower,L.diagonal,L.same,L.respects,L.order,L.exactOrder,L.bornClock,L.bornPure⟩
 
-/-- Each fresh label is a real donor after the fold; all older head
-donors are kept without a new row allocation. -/
-def RawLiftOn.heads (L : RawLiftOn old p f a) : HeadsOn label L.finish.A grade (h+f) := by
-  refine old.append L.closed ?_ ?_
-  · intro i
-    have clocksMap := congrFun (mulVec_pullback L.respects (1 : Fin (s+(f+a)) → R))
-      (keepHead s h (f+a) ((i.castAdd a).natAdd s))
-    have onePull : (1 : Fin (s+(f+a)) → R) ∘ redirectHead old.stage = 1 := rfl
-    rw [onePull] at clocksMap
-    have same : clocks L.T (keepHead s h (f+a) ((i.castAdd a).natAdd s)) =
-        clocks L.finish.A ((i.castAdd a).natAdd s) := by
-      simpa only [clocks,RawLiftOn.finish,Function.comp_apply,redirect_keepHead] using clocksMap
-    exact same.symm.trans (L.bornClock i)
-  · intro i
-    have pure := (pure_folded_iff L.respects (keepHead s h (f+a) ((i.castAdd a).natAdd s)) grade).mp
-      (L.bornPure i)
-    simpa only [RawLiftOn.finish,redirect_keepHead] using pure
+def RawLiftOn.finish (L : RawLiftOn old p f a) : ExactTableau R p (s+(f+a)) :=
+  ExactTableau.ofAt L.at.finish
 
+theorem RawLiftOn.closed (L : RawLiftOn old p f a) : ClosedPrefix A L.finish.A :=
+  L.at.closed
+
+/-- All existing head clocks and the genuinely fresh stages survive the fold. -/
+def RawLiftOn.heads (L : RawLiftOn old p f a) : HeadsOn label L.finish.A grade (h+f) :=
+  L.at.heads
 
 end LabeledRaw
 
@@ -545,22 +602,22 @@ theorem oldHeadCount_succ (m eps j : ℕ) :
 
 /-- The single local weighted-lift input. The same decoder cap and head
 purity are used throughout, and only actual fresh rows are retained. -/
-def LiftProviderOn (R : Type*) [CommSemiring R] (label : ℕ → R) (m eps B : ℕ) : Prop :=
-  ∀ j<B, ∀ {s : ℕ} (T : ExactTableau R (oldOrder m eps j) s),
+def LiftProviderAt (R : Type*) [CommSemiring R] (γ : R) (label : ℕ → R) (m eps B : ℕ) : Prop :=
+  ∀ j<B, ∀ {s : ℕ} (T : ExactTableauAt R γ (oldOrder m eps j) s),
     ∀ (heads : HeadsOn label T.A (depth m eps B+1) (oldHeadCount m eps j))
       (D : Matrix (Fin (depth m eps B)) (Fin s) R),
     Decodes T.A D →
-      Nonempty (RawLiftOn heads (oldOrder m eps (j+1)) (headBirths m eps j) (pins m B j))
+      Nonempty (RawLiftAt γ heads (oldOrder m eps (j+1)) (headBirths m eps j) (pins m B j))
 
 /-- Start with the already paid deep decoder on the physical old tableau.
 Each application of the local receipt preserves its rows, updates the head
 by true fresh births only, and uses exactly the scheduled new width. -/
-theorem executeBlockOn {label : ℕ → R} {m eps B s : ℕ} (lift : LiftProviderOn R label m eps B)
-    (T : ExactTableau R (oldOrder m eps 0) s)
+theorem executeBlockAt {label : ℕ → R} {γ : R} {m eps B s : ℕ} (lift : LiftProviderAt R γ label m eps B)
+    (T : ExactTableauAt R γ (oldOrder m eps 0) s)
     (D : Matrix (Fin (depth m eps B)) (Fin s) R) (decode : Decodes T.A D) :
-    Nonempty (ExactTableau R (oldOrder m eps B) (s + runWidth m eps B B)) := by
+    Nonempty (ExactTableauAt R γ (oldOrder m eps B) (s + runWidth m eps B B)) := by
   have go (j : ℕ) (cap : j≤B) :
-      ∃ (T' : ExactTableau R (oldOrder m eps j) (s+runWidth m eps B j))
+      ∃ (T' : ExactTableauAt R γ (oldOrder m eps j) (s+runWidth m eps B j))
         (D' : Matrix (Fin (depth m eps B)) (Fin (s+runWidth m eps B j)) R),
         Decodes T'.A D' ∧ Nonempty (HeadsOn label T'.A (depth m eps B+1) (oldHeadCount m eps j)) := by
     induction j with
@@ -574,6 +631,31 @@ theorem executeBlockOn {label : ℕ → R} {m eps B s : ℕ} (lift : LiftProvide
       exact ⟨receipt.finish,pad _ D',receipt.closed.padDecoder dec,⟨H⟩⟩
   obtain ⟨T',_,_,_⟩ := go B le_rfl
   exact ⟨T'⟩
+
+/-- The single local weighted-lift input. The same decoder cap and head
+purity are used throughout, and only actual fresh rows are retained. -/
+def LiftProviderOn (R : Type*) [CommSemiring R] (label : ℕ → R) (m eps B : ℕ) : Prop :=
+  ∀ j<B, ∀ {s : ℕ} (T : ExactTableau R (oldOrder m eps j) s),
+    ∀ (heads : HeadsOn label T.A (depth m eps B+1) (oldHeadCount m eps j))
+      (D : Matrix (Fin (depth m eps B)) (Fin s) R),
+    Decodes T.A D →
+      Nonempty (RawLiftOn heads (oldOrder m eps (j+1)) (headBirths m eps j) (pins m B j))
+
+private theorem LiftProviderOn.at {label : ℕ → R} {m eps B : ℕ} (L : LiftProviderOn R label m eps B) :
+    LiftProviderAt R 1 label m eps B := by
+  intro j hj s T H D dec
+  obtain ⟨W⟩ := L j hj (ExactTableau.ofAt T) H D dec
+  exact ⟨W.at⟩
+
+/-- Start with the already paid deep decoder on the physical old tableau.
+Each application of the local receipt preserves its rows, updates the head
+by true fresh births only, and uses exactly the scheduled new width. -/
+theorem executeBlockOn {label : ℕ → R} {m eps B s : ℕ} (lift : LiftProviderOn R label m eps B)
+    (T : ExactTableau R (oldOrder m eps 0) s)
+    (D : Matrix (Fin (depth m eps B)) (Fin s) R) (decode : Decodes T.A D) :
+    Nonempty (ExactTableau R (oldOrder m eps B) (s + runWidth m eps B B)) := by
+  obtain ⟨M⟩ := executeBlockAt lift.at T.at D decode
+  exact ⟨ExactTableau.ofAt M⟩
 
 /-- The single local weighted-lift input. The same decoder cap and head
 purity are used throughout, and only actual fresh rows are retained. -/
@@ -604,6 +686,16 @@ theorem executeBlock {m eps B s : ℕ} (lift : LiftProvider R m eps B)
 /-- The only input from the bank construction: build the one initial deep
 decoder in exactly the scheduled zero-old-output probe positions. This may
 use a CRT chooser, or any other verified constructor of the same count. -/
+def BlockPreparationAt (R : Type*) [CommSemiring R] (γ : R) (m eps B : ℕ)
+    (cost : ℕ → ℕ → ℕ := probeWidth) : Prop :=
+  ∀ {s : ℕ} (T : ExactTableauAt R γ (oldOrder m eps 0) s),
+    ∃ (A' : Matrix (Fin (s+cost eps B)) (Fin (s+cost eps B)) R),
+      ClosedPrefix T.A A' ∧ A'.IsLowerTriangular ∧ (∀ i, A' i i = γ) ∧
+      ∃ D : Matrix (Fin (depth m eps B)) (Fin (s+cost eps B)) R, Decodes A' D
+
+/-- The only input from the bank construction: build the one initial deep
+decoder in exactly the scheduled zero-old-output probe positions. This may
+use a CRT chooser, or any other verified constructor of the same count. -/
 def BlockPreparation (R : Type*) [CommSemiring R] (m eps B : ℕ)
     (cost : ℕ → ℕ → ℕ := probeWidth) : Prop :=
   ∀ {s : ℕ} (T : ExactTableau R (oldOrder m eps 0) s),
@@ -611,16 +703,31 @@ def BlockPreparation (R : Type*) [CommSemiring R] (m eps B : ℕ)
       ClosedPrefix T.A A' ∧ A'.IsLowerTriangular ∧ (∀ i, A' i i = 1) ∧
       ∃ D : Matrix (Fin (depth m eps B)) (Fin (s+cost eps B)) R, Decodes A' D
 
+theorem BlockPreparation.at {m eps B : ℕ} {cost : ℕ → ℕ → ℕ}
+    (prep : BlockPreparation R m eps B cost) : BlockPreparationAt R 1 m eps B cost :=
+  fun T => prep (ExactTableau.ofAt T)
+
+theorem BlockPreparation.ofAt {m eps B : ℕ} {cost : ℕ → ℕ → ℕ}
+    (prep : BlockPreparationAt R 1 m eps B cost) : BlockPreparation R m eps B cost :=
+  fun T => prep T.at
+
+theorem executePreparedBlockAt {label : ℕ → R} {γ : R} {m eps B s : ℕ} {cost : ℕ → ℕ → ℕ}
+    (prepare : BlockPreparationAt R γ m eps B cost)
+    (lift : LiftProviderAt R γ label m eps B) (T : ExactTableauAt R γ (oldOrder m eps 0) s) :
+    Nonempty (ExactTableauAt R γ (oldOrder (m+B) eps 0) (s+blockWidth m eps B cost)) := by
+  obtain ⟨A',closed,lo,di,D,decode⟩ := prepare T
+  let ready : ExactTableauAt R γ (oldOrder m eps 0) (s+cost eps B) :=
+    ⟨A',padWeights _ T.b,lo,di,(closed.hasOrder_pad T.b _).mpr T.order,
+      fun next => T.exactOrder ((closed.hasOrder_pad T.b _).mp next)⟩
+  have out := executeBlockAt lift ready D decode
+  simpa only [blockWidth,← Nat.add_assoc,oldOrder,Nat.add_zero] using out
+
 theorem executePreparedBlockOn {label : ℕ → R} {m eps B s : ℕ} {cost : ℕ → ℕ → ℕ}
     (prepare : BlockPreparation R m eps B cost)
     (lift : LiftProviderOn R label m eps B) (T : ExactTableau R (oldOrder m eps 0) s) :
     Nonempty (ExactTableau R (oldOrder (m+B) eps 0) (s+blockWidth m eps B cost)) := by
-  obtain ⟨A',closed,lo,di,D,decode⟩ := prepare T
-  let ready : ExactTableau R (oldOrder m eps 0) (s+cost eps B) :=
-    ⟨A',padWeights _ T.b,lo,di,(closed.hasOrder_pad T.b _).mpr T.order,
-      fun next => T.exactOrder ((closed.hasOrder_pad T.b _).mp next)⟩
-  have out := executeBlockOn lift ready D decode
-  simpa only [blockWidth,← Nat.add_assoc,oldOrder,Nat.add_zero] using out
+  obtain ⟨M⟩ := executePreparedBlockAt prepare.at lift.at T.at
+  exact ⟨ExactTableau.ofAt M⟩
 
 theorem executePreparedBlock {m eps B s : ℕ} {cost : ℕ → ℕ → ℕ}
     (prepare : BlockPreparation R m eps B cost)
@@ -631,12 +738,12 @@ theorem executePreparedBlock {m eps B s : ℕ} {cost : ℕ → ℕ → ℕ}
 /-- A single block-schedule client. The bank and one-lift providers are
 used only on the literal range funded by this target. No CRT, unit pivot,
 field operation, or choice of moments is assumed by the scheduling lemma. -/
-theorem executeScheduleOn {label : ℕ → R} {eps limit : ℕ} {cost : ℕ → ℕ → ℕ}
+theorem executeScheduleAt {label : ℕ → R} {γ : R} {eps limit : ℕ} {cost : ℕ → ℕ → ℕ}
     (providers : ∀ m B, 5≤m → 0<B → B≤Nat.sqrt (4*m) → m+B≤limit →
-      BlockPreparation R m eps B cost ∧ LiftProviderOn R label m eps B)
+      BlockPreparationAt R γ m eps B cost ∧ LiftProviderAt R γ label m eps B)
     (m z : ℕ) (large : 5≤m) (within : m+z≤limit)
-    {s : ℕ} (T : ExactTableau R (oldOrder m eps 0) s) :
-    Nonempty (ExactTableau R (oldOrder (m+z) eps 0) (s+scheduleWidth eps m z cost)) := by
+    {s : ℕ} (T : ExactTableauAt R γ (oldOrder m eps 0) s) :
+    Nonempty (ExactTableauAt R γ (oldOrder (m+z) eps 0) (s+scheduleWidth eps m z cost)) := by
   induction z using Nat.strong_induction_on generalizing m s
   next z ih =>
     by_cases hz : z=0
@@ -651,13 +758,27 @@ theorem executeScheduleOn {label : ℕ → R} {eps limit : ℕ} {cost : ℕ → 
       rw [blockLength_eq large]
       exact min_le_left _ _
     obtain ⟨prepare,lift⟩ := providers m B large step sqrtCap (by omega)
-    obtain ⟨T'⟩ := executePreparedBlockOn prepare lift T
+    obtain ⟨T'⟩ := executePreparedBlockAt prepare lift T
     have next := ih (z-B) (Nat.sub_lt (Nat.pos_of_ne_zero hz) step) (m+B) (by omega)
       (by omega) T'
     rw [scheduleWidth,dite_eq_right hz]
     have last : m+B+(z-B)=m+z := by omega
     rw [last,Nat.add_assoc] at next
     exact next
+
+/-- A single block-schedule client. The bank and one-lift providers are
+used only on the literal range funded by this target. No CRT, unit pivot,
+field operation, or choice of moments is assumed by the scheduling lemma. -/
+theorem executeScheduleOn {label : ℕ → R} {eps limit : ℕ} {cost : ℕ → ℕ → ℕ}
+    (providers : ∀ m B, 5≤m → 0<B → B≤Nat.sqrt (4*m) → m+B≤limit →
+      BlockPreparation R m eps B cost ∧ LiftProviderOn R label m eps B)
+    (m z : ℕ) (large : 5≤m) (within : m+z≤limit)
+    {s : ℕ} (T : ExactTableau R (oldOrder m eps 0) s) :
+    Nonempty (ExactTableau R (oldOrder (m+z) eps 0) (s+scheduleWidth eps m z cost)) := by
+  obtain ⟨M⟩ := executeScheduleAt (fun m B lo pos cap bound =>
+    let ⟨prep,lift⟩ := providers m B lo pos cap bound
+    ⟨prep.at,lift.at⟩) m z large within T.at
+  exact ⟨ExactTableau.ofAt M⟩
 
 /-- A single block-schedule client. The bank and one-lift providers are
 used only on the literal range funded by this target. No CRT, unit pivot,
@@ -675,17 +796,17 @@ theorem executeSchedule {eps limit : ℕ} {cost : ℕ → ℕ → ℕ}
 /-- The finite stage bound exported to the upper construction, after
 any protected bootstrap to order eight or nine. The clock chooser and
 actual raw pin lift are explicitly separate provider hypotheses. -/
-theorem executeFromEightOrNineOn {label : ℕ → R} {eps N s : ℕ} (parity : eps≤1) (large : 4≤N)
+theorem executeFromEightOrNineAt {label : ℕ → R} {γ : R} {eps N s : ℕ} (parity : eps≤1) (large : 4≤N)
     (providers : ∀ m B, 5≤m → 0<B → B≤Nat.sqrt (4*m) → m+B≤N+1 →
-      BlockPreparation R m eps B ∧ LiftProviderOn R label m eps B)
-    (T : ExactTableau R (8+eps) s) :
-    ∃ (w : ℕ), Nonempty (ExactTableau R (2*N+eps) w) ∧
+      BlockPreparationAt R γ m eps B ∧ LiftProviderAt R γ label m eps B)
+    (T : ExactTableauAt R γ (8+eps) s) :
+    ∃ (w : ℕ), Nonempty (ExactTableauAt R γ (2*N+eps) w) ∧
       w ≤ s + (∑ j ∈ Finset.range (N-4), (4+j+Nat.sqrt (4*(5+j))+6)) + 2*N := by
   let z := N-4
-  have start : ExactTableau R (oldOrder 5 eps 0) s := by
+  have start : ExactTableauAt R γ (oldOrder 5 eps 0) s := by
     rw [show oldOrder 5 eps 0=8+eps by unfold oldOrder; omega]
     exact T
-  have out := executeScheduleOn providers 5 z (by decide) (by dsimp [z]; omega) start
+  have out := executeScheduleAt providers 5 z (by decide) (by dsimp [z]; omega) start
   have last : oldOrder (5+z) eps 0=2*N+eps := by dsimp [oldOrder,z]; omega
   rw [last] at out
   refine ⟨s+scheduleWidth eps 5 z,out,?_⟩
@@ -697,6 +818,20 @@ theorem executeFromEightOrNineOn {label : ℕ → R} {eps N s : ℕ} (parity : e
     omega
   rw [terms, show 5+z-1=N by dsimp [z]; omega] at budget
   simpa only [z,Nat.add_assoc] using Nat.add_le_add_left budget s
+
+/-- The finite stage bound exported to the upper construction, after
+any protected bootstrap to order eight or nine. The clock chooser and
+actual raw pin lift are explicitly separate provider hypotheses. -/
+theorem executeFromEightOrNineOn {label : ℕ → R} {eps N s : ℕ} (parity : eps≤1) (large : 4≤N)
+    (providers : ∀ m B, 5≤m → 0<B → B≤Nat.sqrt (4*m) → m+B≤N+1 →
+      BlockPreparation R m eps B ∧ LiftProviderOn R label m eps B)
+    (T : ExactTableau R (8+eps) s) :
+    ∃ (w : ℕ), Nonempty (ExactTableau R (2*N+eps) w) ∧
+      w ≤ s + (∑ j ∈ Finset.range (N-4), (4+j+Nat.sqrt (4*(5+j))+6)) + 2*N := by
+  obtain ⟨w,⟨M⟩,bound⟩ := executeFromEightOrNineAt parity large (fun m B lo pos cap bound =>
+    let ⟨prep,lift⟩ := providers m B lo pos cap bound
+    ⟨prep.at,lift.at⟩) T.at
+  exact ⟨w,⟨ExactTableau.ofAt M⟩,bound⟩
 
 /-- The finite stage bound exported to the upper construction, after
 any protected bootstrap to order eight or nine. The clock chooser and

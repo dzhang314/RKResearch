@@ -50,11 +50,11 @@ private theorem closedPrefix_comp_resize {s e f w : ℕ}
         Fin.ext (Nat.add_assoc s e j.val).symm
       rw [cfg, second.closed]
 
-private theorem resize_decoding_receipt {n n' h h' : ℕ} (size : n=n') (grade : h=h')
+private theorem resize_decoding_receipt {n n' h h' : ℕ} {γ : R} (size : n=n') (grade : h=h')
     {A : Matrix (Fin n) (Fin n) R} (D : Matrix (Fin h) (Fin n) R)
-    (lower : A.IsLowerTriangular) (diag : ∀ i, A i i=1) (decode : Decodes A D) :
+    (lower : A.IsLowerTriangular) (diag : ∀ i, A i i=γ) (decode : Decodes A D) :
     (resizeTableau size A).IsLowerTriangular ∧
-      (∀ i, resizeTableau size A i i=1) ∧
+      (∀ i, resizeTableau size A i i=γ) ∧
       ∃ D' : Matrix (Fin h') (Fin n') R, Decodes (resizeTableau size A) D' := by
   subst n'
   subst h'
@@ -66,30 +66,35 @@ private theorem resize_decoding_receipt {n n' h h' : ℕ} (size : n=n') (grade :
 
 /-- An actual positive-deficit decoder upgrade, with its literal
 closed prefix and a charged number of new probe rows. -/
-def DecoderProbeUpgrade (R : Type*) [CommRing R] (slots : ℕ → ℕ) : Prop :=
+def DecoderProbeUpgradeAt (R : Type*) [CommRing R] (γ : R) (slots : ℕ → ℕ) : Prop :=
   ∀ {s p q r : ℕ}, IsUnit (p.factorial : R) →
     r<q+1 → (q+1)+(r+1)≤p →
     ∀ {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}, HasOrder p A b →
     ∀ D : Matrix (Fin (q+1)) (Fin s) R, Decodes A D →
-    A.IsLowerTriangular → (∀ i, A i i=1) →
+    A.IsLowerTriangular → (∀ i, A i i=γ) →
     let extra := slots (q+1-r)
     ∃ B : Matrix (Fin (s+extra)) (Fin (s+extra)) R,
-      ClosedPrefix A B ∧ B.IsLowerTriangular ∧ (∀ i, B i i=1) ∧
+      ClosedPrefix A B ∧ B.IsLowerTriangular ∧ (∀ i, B i i=γ) ∧
       ∃ D' : Matrix (Fin (q+2)) (Fin (s+extra)) R, Decodes B D'
+
+/-- An actual positive-deficit decoder upgrade, with its literal
+closed prefix and a charged number of new probe rows. -/
+def DecoderProbeUpgrade (R : Type*) [CommRing R] (slots : ℕ → ℕ) : Prop :=
+  DecoderProbeUpgradeAt R 1 slots
 
 /-- The same paid Hilbert start and actual closed-prefix induction
 serve any decoder upgrade with the indicated exact recurrence. -/
-theorem paid_blockPreparation_of_upgrade {m eps B : ℕ} {slots : ℕ → ℕ} {cost : ℕ → ℕ → ℕ}
-    (upgrade : DecoderProbeUpgrade R slots) (costZero : cost eps 0=0)
+theorem paid_blockPreparation_of_upgradeAt {m eps B : ℕ} {γ : R} {slots : ℕ → ℕ} {cost : ℕ → ℕ → ℕ}
+    (upgrade : DecoderProbeUpgradeAt R γ slots) (costZero : cost eps 0=0)
     (costStep : ∀ j, cost eps j+slots (2*j+1+eps)=cost eps (j+1))
     (large : 2≤m) (parity : eps≤1) (room : B≤m-1)
     (paid : IsUnit ((oldOrder m eps 0).factorial : R)) :
-    BlockPreparation R m eps B cost := by
+    BlockPreparationAt R γ m eps B cost := by
   intro s T
   let p := oldOrder m eps 0
   have step (j : ℕ) (within : j≤B) :
       ∃ A' : Matrix (Fin (s+cost eps j)) (Fin (s+cost eps j)) R,
-        ClosedPrefix T.A A' ∧ A'.IsLowerTriangular ∧ (∀ i, A' i i=1) ∧
+        ClosedPrefix T.A A' ∧ A'.IsLowerTriangular ∧ (∀ i, A' i i=γ) ∧
         ∃ D : Matrix (Fin (depth m eps j)) (Fin (s+cost eps j)) R,
           Decodes A' D := by
     induction j with
@@ -128,6 +133,17 @@ theorem paid_blockPreparation_of_upgrade {m eps B : ℕ} {slots : ℕ → ℕ} {
       exact ⟨resizeTableau castSize C,
         closedPrefix_comp_resize old app size, trunc⟩
   exact step B le_rfl
+
+/-- The same paid Hilbert start and actual closed-prefix induction
+serve any decoder upgrade with the indicated exact recurrence. -/
+theorem paid_blockPreparation_of_upgrade {m eps B : ℕ} {slots : ℕ → ℕ} {cost : ℕ → ℕ → ℕ}
+    (upgrade : DecoderProbeUpgrade R slots) (costZero : cost eps 0=0)
+    (costStep : ∀ j, cost eps j+slots (2*j+1+eps)=cost eps (j+1))
+    (large : 2≤m) (parity : eps≤1) (room : B≤m-1)
+    (paid : IsUnit ((oldOrder m eps 0).factorial : R)) :
+    BlockPreparation R m eps B cost :=
+  BlockPreparation.ofAt (paid_blockPreparation_of_upgradeAt upgrade costZero costStep
+    large parity room paid)
 
 /-- Prepare the retained deep decoder from an actual diagonal-one
 tableau, with the two-bank count and no scalar rank premise. -/

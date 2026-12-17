@@ -253,21 +253,37 @@ private theorem pinPart_mul_powerRows
   rw [Fin.sum_univ_castSucc,zero,zero_mul,add_zero]
   rfl
 
+noncomputable def fixedNewBlockAt [DecidableEq η] (γ : R) (paid : IsUnit (v.factorial : R))
+    (w c : η ⊕ Fin a → R) : Matrix (η ⊕ Fin a) (η ⊕ Fin a) R := Matrix.diagonal (fun _ => γ)+strictPins paid w c
+
+noncomputable def residualRowsAt [DecidableEq η] (γ : R) (paid : IsUnit (v.factorial : R))
+    (w c : η ⊕ Fin a → R) : Matrix (Fin a) (η ⊕ Fin a) R :=
+  reflectedPower paid * powerRows (a+1) w c -
+    powerRows a w c * fixedNewBlockAt γ paid w c
+
+noncomputable def oldAdjointAt [DecidableEq η] (γ : R) (paid : IsUnit (v.factorial : R))
+    (w c : η ⊕ Fin a → R) : Matrix (Fin a) (Fin (a+1)) R :=
+  extendZero (pinPart (residualRowsAt γ paid w c) * (pinPart (powerRows a w c))⁻¹)
+
+noncomputable def newAdjointAt [DecidableEq η] (γ : R) (paid : IsUnit (v.factorial : R))
+    (w c : η ⊕ Fin a → R) : Matrix (Fin a) (Fin (a+1)) R :=
+  reflectedPower paid - oldAdjointAt γ paid w c
+
 noncomputable def fixedNewBlock [DecidableEq η] (paid : IsUnit (v.factorial : R))
-    (w c : η ⊕ Fin a → R) : Matrix (η ⊕ Fin a) (η ⊕ Fin a) R := 1+strictPins paid w c
+    (w c : η ⊕ Fin a → R) : Matrix (η ⊕ Fin a) (η ⊕ Fin a) R :=
+  fixedNewBlockAt 1 paid w c
 
 noncomputable def residualRows [DecidableEq η] (paid : IsUnit (v.factorial : R))
     (w c : η ⊕ Fin a → R) : Matrix (Fin a) (η ⊕ Fin a) R :=
-  reflectedPower paid * powerRows (a+1) w c -
-    powerRows a w c * fixedNewBlock paid w c
+  residualRowsAt 1 paid w c
 
 noncomputable def oldAdjoint [DecidableEq η] (paid : IsUnit (v.factorial : R))
     (w c : η ⊕ Fin a → R) : Matrix (Fin a) (Fin (a+1)) R :=
-  extendZero (pinPart (residualRows paid w c) * (pinPart (powerRows a w c))⁻¹)
+  oldAdjointAt 1 paid w c
 
 noncomputable def newAdjoint [DecidableEq η] (paid : IsUnit (v.factorial : R))
     (w c : η ⊕ Fin a → R) : Matrix (Fin a) (Fin (a+1)) R :=
-  reflectedPower paid - oldAdjoint paid w c
+  newAdjointAt 1 paid w c
 
 variable [DecidableEq η] {K : Type*} [Field K] (m : R →+* K)
 
@@ -275,14 +291,14 @@ set_option maxHeartbeats 1000000 in
 /-- The ring matrices have the exact reflected adjoints after mapping to the
 field; the existing polynomial cancellation supplies the sharp degree caps.
 The old adjoint is determined by the pin columns and its zero final column. -/
-theorem powerAdjoints_map_field (paid : IsUnit (v.factorial : R)) (cap : a≤v)
+theorem powerAdjoints_map_fieldAt (γ : R) (paid : IsUnit (v.factorial : R)) (cap : a≤v)
     (w c : η ⊕ Fin a → R)
-    (knots : (m ∘ c) ∘ Sum.inr = NewtonTail.reflectedSite 1)
+    (knots : (m ∘ c) ∘ Sum.inr = NewtonTail.reflectedSite (m γ))
     (sep : ∀ i j : Fin a, i<j → IsUnit (c (.inr j)-c (.inr i)))
     (pin : ∀ i : Fin a, IsUnit (w (.inr i))) :
-    let G := (newAdjoint paid w c).map m
-    let H := (oldAdjoint paid w c).map m
-    TwoOrderMomentTail.momentRows a (m ∘ w) (m ∘ c) * (fixedNewBlock paid w c).map m =
+    let G := (newAdjointAt γ paid w c).map m
+    let H := (oldAdjointAt γ paid w c).map m
+    TwoOrderMomentTail.momentRows a (m ∘ w) (m ∘ c) * (fixedNewBlockAt γ paid w c).map m =
       G * TwoOrderMomentTail.momentRows (a+1) (m ∘ w) (m ∘ c) ∧
     (∀ j k, j.val+1<k.val → G j k=0) ∧ (∀ j k, j.val≤k.val → H j k=0) ∧
     G+H=NewtonTail.reflectedTarget a := by
@@ -291,8 +307,8 @@ theorem powerAdjoints_map_field (paid : IsUnit (v.factorial : R)) (cap : a≤v)
   let wf := m ∘ w
   let W := pinPart (powerRows a w c)
   let Wf := pinPart (powerRows a wf cf)
-  let F := residualRows paid w c
-  let B := fixedNewBlock paid w c
+  let F := residualRowsAt γ paid w c
+  let B := fixedNewBlockAt γ paid w c
   let H0 := pinPart F * W⁻¹
   have pay (k : ℕ) (pos : 0<k) (bound : k≤a) : (k : K)≠0 := by
     simpa only [map_natCast] using ((isUnit_nat_of_factorial paid pos (bound.trans cap)).map m).ne_zero
@@ -310,15 +326,16 @@ theorem powerAdjoints_map_field (paid : IsUnit (v.factorial : R)) (cap : a≤v)
   change (newtonRows w c * S).map m = (newtonTarget paid w c).map m at strict
   rw [Matrix.map_mul,newtonRows_map_field,newtonTarget_map_field m paid cap] at strict
   obtain ⟨Gu,Hu,BB,gradeG,gradeH,full⟩ :=
-    NewtonTail.exists_reflected_power_adjoints_of_paid_casts 1 pay wf cf knots (S.map m) strict
-  have BM : B.map m=1+S.map m := by
-    unfold B fixedNewBlock
-    rw [Matrix.map_add m m.map_add, Matrix.map_one m m.map_zero m.map_one]
+    NewtonTail.exists_reflected_power_adjoints_of_paid_casts (m γ) pay wf cf knots (S.map m) strict
+  have BM : B.map m=(m γ) • 1+S.map m := by
+    unfold B fixedNewBlockAt
+    rw [← Matrix.smul_one_eq_diagonal,Matrix.map_add m m.map_add,
+      Matrix.map_smul' m γ _ m.map_mul,Matrix.map_one m m.map_zero m.map_one]
   have fieldSolve : TwoOrderMomentTail.momentRows a wf cf * B.map m =
       Gu * TwoOrderMomentTail.momentRows (a+1) wf cf := by
-    simpa only [BM,one_smul] using BB
+    simpa only [BM] using BB
   have Ff : F.map m=Hu*powerRows (a+1) wf cf := by
-    unfold F residualRows
+    unfold F residualRowsAt
     rw [Matrix.map_sub m m.map_sub,Matrix.map_mul,Matrix.map_mul,
       reflectedPower_map_field m paid cap,powerRows_map_field,powerRows_map_field,
       fieldSolve,← full,Matrix.add_mul,add_sub_cancel_left]
@@ -339,20 +356,37 @@ theorem powerAdjoints_map_field (paid : IsUnit (v.factorial : R)) (cap : a≤v)
       _ = (initPart Hu*Wf)*Wf⁻¹ := congrArg
         (fun X : Matrix (Fin a) (Fin a) K => X*Wf⁻¹) (H0W.trans HW.symm)
       _ = _ := Matrix.mul_nonsing_inv_cancel_right Wf (initPart Hu) uMap
-  have oldMap : (oldAdjoint paid w c).map m=Hu := by
+  have oldMap : (oldAdjointAt γ paid w c).map m=Hu := by
     ext j k
     refine Fin.lastCases ?_ (fun i => ?_) k
-    · simpa [oldAdjoint,extendZero,Matrix.map_apply] using (last j).symm
+    · simpa [oldAdjointAt,extendZero,Matrix.map_apply] using (last j).symm
     · change m (extendZero H0 j i.castSucc)=Hu j i.castSucc
       rw [extendZero, Fin.lastCases_castSucc]
       exact congrFun (congrFun h0 j) i
-  have newMap : (newAdjoint paid w c).map m=Gu := by
-    rw [newAdjoint,Matrix.map_sub m m.map_sub,reflectedPower_map_field m paid cap,oldMap,← full]
+  have newMap : (newAdjointAt γ paid w c).map m=Gu := by
+    rw [newAdjointAt,Matrix.map_sub m m.map_sub,reflectedPower_map_field m paid cap,oldMap,← full]
     exact add_sub_cancel_right _ _
   dsimp only
   change TwoOrderMomentTail.momentRows a wf cf * B.map m = _ ∧ _ ∧ _ ∧ _
   rw [newMap,oldMap]
   exact ⟨fieldSolve,gradeG,gradeH,full⟩
+
+set_option maxHeartbeats 1000000 in
+/-- The ring matrices have the exact reflected adjoints after mapping to the
+field; the existing polynomial cancellation supplies the sharp degree caps.
+The old adjoint is determined by the pin columns and its zero final column. -/
+theorem powerAdjoints_map_field (paid : IsUnit (v.factorial : R)) (cap : a≤v)
+    (w c : η ⊕ Fin a → R)
+    (knots : (m ∘ c) ∘ Sum.inr = NewtonTail.reflectedSite 1)
+    (sep : ∀ i j : Fin a, i<j → IsUnit (c (.inr j)-c (.inr i)))
+    (pin : ∀ i : Fin a, IsUnit (w (.inr i))) :
+    let G := (newAdjoint paid w c).map m
+    let H := (oldAdjoint paid w c).map m
+    TwoOrderMomentTail.momentRows a (m ∘ w) (m ∘ c) * (fixedNewBlock paid w c).map m =
+      G * TwoOrderMomentTail.momentRows (a+1) (m ∘ w) (m ∘ c) ∧
+    (∀ j k, j.val+1<k.val → G j k=0) ∧ (∀ j k, j.val≤k.val → H j k=0) ∧
+    G+H=NewtonTail.reflectedTarget a :=
+  powerAdjoints_map_fieldAt m 1 paid cap w c (by simpa only [map_one] using knots) sep pin
 
 end PowerComparison
 
@@ -470,32 +504,70 @@ variable {R K : Type*} [CommRing R] [Field K]
 variable {ι η : Type*} [Fintype ι] [Fintype η] [DecidableEq η] {a v p q : ℕ}
 
 omit [Fintype η] in
-theorem fixedNewBlock_head (paid : IsUnit (v.factorial : R)) (w c : η ⊕ Fin a → R)
-    (i j : η) : fixedNewBlock paid w c (.inl i) (.inl j)=(1 : Matrix η η R) i j := by
+theorem fixedNewBlock_headAt (γ : R) (paid : IsUnit (v.factorial : R)) (w c : η ⊕ Fin a → R)
+    (i j : η) : fixedNewBlockAt γ paid w c (.inl i) (.inl j)=Matrix.diagonal (fun _ => γ) i j := by
   by_cases eq : i=j
   · subst j
-    simp [fixedNewBlock,Matrix.add_apply,strictPins_head]
-  · simp [fixedNewBlock,Matrix.add_apply,strictPins_head,eq]
+    simp [fixedNewBlockAt,Matrix.add_apply,strictPins_head]
+  · simp [fixedNewBlockAt,Matrix.add_apply,strictPins_head,eq]
+
+omit [Fintype η] in
+theorem fixedNewBlock_headPinAt (γ : R) (paid : IsUnit (v.factorial : R)) (w c : η ⊕ Fin a → R)
+    (i : η) (j : Fin a) : fixedNewBlockAt γ paid w c (.inl i) (.inr j)=0 := by
+  simp [fixedNewBlockAt,Matrix.add_apply,strictPins_head]
+
+omit [Fintype η] in
+theorem fixedNewBlock_lateAt (γ : R) (paid : IsUnit (v.factorial : R)) (w c : η ⊕ Fin a → R)
+    (unit : IsUnit (pinPart (newtonRows w c)).det) (i j : Fin a) (h : j < i) :
+    fixedNewBlockAt γ paid w c (.inr i) (.inr j)=0 := by
+  have neq : (Sum.inr i : η ⊕ Fin a) ≠ .inr j := fun h' => (ne_of_gt h) (Sum.inr.inj h')
+  simp [fixedNewBlockAt,Matrix.add_apply,strictPins_late paid w c unit i j h.le,Matrix.diagonal_apply_ne _ neq]
+
+omit [Fintype η] in
+theorem fixedNewBlock_diagAt (γ : R) (paid : IsUnit (v.factorial : R)) (w c : η ⊕ Fin a → R)
+    (unit : IsUnit (pinPart (newtonRows w c)).det) (i : η ⊕ Fin a) :
+    fixedNewBlockAt γ paid w c i i=γ := by
+  cases i with
+  | inl i => simp [fixedNewBlock_headAt]
+  | inr i => simp [fixedNewBlockAt,Matrix.add_apply,strictPins_late paid w c unit i i le_rfl]
+
+omit [Fintype η] in
+theorem fixedNewBlock_head (paid : IsUnit (v.factorial : R)) (w c : η ⊕ Fin a → R)
+    (i j : η) : fixedNewBlock paid w c (.inl i) (.inl j)=(1 : Matrix η η R) i j :=
+  fixedNewBlock_headAt 1 paid w c i j
 
 omit [Fintype η] in
 theorem fixedNewBlock_headPin (paid : IsUnit (v.factorial : R)) (w c : η ⊕ Fin a → R)
-    (i : η) (j : Fin a) : fixedNewBlock paid w c (.inl i) (.inr j)=0 := by
-  simp [fixedNewBlock,Matrix.add_apply,strictPins_head]
+    (i : η) (j : Fin a) : fixedNewBlock paid w c (.inl i) (.inr j)=0 :=
+  fixedNewBlock_headPinAt 1 paid w c i j
 
 omit [Fintype η] in
 theorem fixedNewBlock_late (paid : IsUnit (v.factorial : R)) (w c : η ⊕ Fin a → R)
     (unit : IsUnit (pinPart (newtonRows w c)).det) (i j : Fin a) (h : j < i) :
-    fixedNewBlock paid w c (.inr i) (.inr j)=0 := by
-  have neq : (Sum.inr i : η ⊕ Fin a) ≠ .inr j := fun h' => (ne_of_gt h) (Sum.inr.inj h')
-  simp [fixedNewBlock,Matrix.add_apply,strictPins_late paid w c unit i j h.le,Matrix.one_apply_ne neq]
+    fixedNewBlock paid w c (.inr i) (.inr j)=0 :=
+  fixedNewBlock_lateAt 1 paid w c unit i j h
 
 omit [Fintype η] in
 theorem fixedNewBlock_diag (paid : IsUnit (v.factorial : R)) (w c : η ⊕ Fin a → R)
     (unit : IsUnit (pinPart (newtonRows w c)).det) (i : η ⊕ Fin a) :
-    fixedNewBlock paid w c i i=1 := by
-  cases i with
-  | inl i => simp [fixedNewBlock_head]
-  | inr i => simp [fixedNewBlock,Matrix.add_apply,strictPins_late paid w c unit i i le_rfl]
+    fixedNewBlock paid w c i i=1 :=
+  fixedNewBlock_diagAt 1 paid w c unit i
+
+/-- All actual weighted-tail conclusions, including the scalar next defect
+before any base change. The physical next moment is literally zero. -/
+structure CompletionAt (γ : R) (A : Matrix ι ι R) (Uhead : Matrix η ι R)
+    (w c : η ⊕ Fin a → R) (p d : ℕ) where
+  U : Matrix (η ⊕ Fin a) ι R
+  B : Matrix (η ⊕ Fin a) (η ⊕ Fin a) R
+  headFeed : ∀ i j, U (.inl i) j = Uhead i j
+  headBlock : ∀ (i j : η), B (.inl i) (.inl j) = Matrix.diagonal (fun _ => γ) i j
+  headPin : ∀ (i : η) (j : Fin a), B (.inl i) (.inr j)=0
+  pinUpper : ∀ (i j : Fin a), j < i → B (.inr i) (.inr j)=0
+  diagonal : ∀ i, B i i=γ
+  clock : ∀ i, clocks (assembledTableau A U B) (.inr i)=c i
+  pureAt : ∀ i, PureAt (assembledTableau A U B) (.inr i) d
+  order : HasOrder p (assembledTableau A U B) (Sum.elim 0 w)
+  nextMoment : scalarMoment (Sum.elim 0 w) (clocks (assembledTableau A U B)) p=0
 
 /-- All actual weighted-tail conclusions, including the scalar next defect
 before any base change. The physical next moment is literally zero. -/
@@ -513,36 +585,47 @@ structure Completion (A : Matrix ι ι R) (Uhead : Matrix η ι R)
   order : HasOrder p (assembledTableau A U B) (Sum.elim 0 w)
   nextMoment : scalarMoment (Sum.elim 0 w) (clocks (assembledTableau A U B)) p=0
 
+/-- The legacy diagonal-one completion is the corresponding shared receipt. -/
+def Completion.at {A : Matrix ι ι R} {Uhead : Matrix η ι R}
+    {w c : η ⊕ Fin a → R} {d : ℕ} (C : Completion A Uhead w c p d) :
+    CompletionAt 1 A Uhead w c p d :=
+  ⟨C.U,C.B,C.headFeed,C.headBlock,C.headPin,C.pinUpper,C.diagonal,C.clock,C.pureAt,C.order,C.nextMoment⟩
+
+def Completion.ofAt {A : Matrix ι ι R} {Uhead : Matrix η ι R}
+    {w c : η ⊕ Fin a → R} {d : ℕ} (C : CompletionAt 1 A Uhead w c p d) :
+    Completion A Uhead w c p d :=
+  ⟨C.U,C.B,C.headFeed,C.headBlock,C.headPin,C.pinUpper,C.diagonal,C.clock,C.pureAt,C.order,C.nextMoment⟩
+
 set_option maxHeartbeats 1600000 in
 /-- Construct the rows without leaving the paid ring. Only verification
 uses the injective field map: the old feed, power adjoints and Newton
 ladder are built using paid reciprocals and two unit pin blocks. -/
-theorem exists_completion {A : Matrix ι ι R} {b : ι → R}
-    (m : R →+* K) (inj : Function.Injective m)
+theorem exists_completionAt {A : Matrix ι ι R} {b : ι → R}
+    (m : R →+* K) (inj : Function.Injective m) (γ : R) (nonzero : m γ≠0)
     (paid : IsUnit (v.factorial : R)) (cap : p≤v) (width : q+a<p)
     (split : p≤2*(q+1)+2) (range : p≤q+1+a+1)
     (hold : HasOrder (p-2) A b)
     (D : Matrix (Fin (q+1)) ι R)
     (decode : TwoDonorDense.IsDecoder (A.map m) q (D.map m))
-    (w c : η ⊕ Fin a → R) (knots : (m ∘ c) ∘ Sum.inr = NewtonTail.reflectedSite 1)
+    (w c : η ⊕ Fin a → R) (knots : (m ∘ c) ∘ Sum.inr = NewtonTail.reflectedSite (m γ))
     (sep : ∀ i j : Fin a, i<j → IsUnit (c (.inr j)-c (.inr i)))
     (pin : ∀ i : Fin a, IsUnit (w (.inr i)))
     (quad : ∀ j, j<p → scalarMoment w c j=factorialReciprocal paid (j+1))
     (next : scalarMoment w c p=0) (Uhead : Matrix η ι R)
     (early : ∀ t : FiniteRootedTree, (t.order : ℕ)≤q+1 → ∀ i : η,
       ((Uhead.map m)*ᵥ normalized (A.map m) t) i +
-        (m (c (.inl i)))^((t.order : ℕ)-1) =
+        m γ * (m (c (.inl i)))^((t.order : ℕ)-1) =
       (1/(t.order : K)) * (m (c (.inl i)))^(t.order : ℕ)) :
-    Nonempty (Completion A Uhead w c p (q+2)) := by
+    Nonempty (CompletionAt γ A Uhead w c p (q+2)) := by
   let Af := A.map m
   let bf := m ∘ b
   let wf := m ∘ w
   let cf := m ∘ c
-  let B := fixedNewBlock paid w c
+  let B := fixedNewBlockAt γ paid w c
   let Bf := B.map m
   let U₀ : Matrix (η ⊕ Fin a) ι R := fun i => Sum.elim Uhead (baseFeed paid c B D ∘ Sum.inr) i
-  let G := newAdjoint paid w c
-  let H := oldAdjoint paid w c
+  let G := newAdjointAt γ paid w c
+  let H := oldAdjointAt γ paid w c
   let L := powerRows a w c
   let Lf := TwoOrderMomentTail.momentRows a wf cf
   let oldL := powerRows (a+1) b (clocks A)
@@ -567,18 +650,18 @@ theorem exists_completion {A : Matrix ι ι R} {b : ι → R}
     funext i
     cases i with
     | inl i =>
-      have head id j : Bf (.inl id) (.inl j)=(1 : Matrix η η K) id j := by
-        change m (fixedNewBlock paid w c (.inl id) (.inl j))=_
-        rw [fixedNewBlock_head]
-        exact congrFun (congrFun (Matrix.map_one (n:=η) m m.map_zero m.map_one) id) j
+      have head id j : Bf (.inl id) (.inl j)=((m γ) • (1 : Matrix η η K)) id j := by
+        change m (fixedNewBlockAt γ paid w c (.inl id) (.inl j))=_
+        rw [fixedNewBlock_headAt,Matrix.smul_one_eq_diagonal]
+        by_cases he : id=j <;> simp [he]
       have noPin id j : Bf (.inl id) (.inr j)=0 := by
-        change m (fixedNewBlock paid w c (.inl id) (.inr j))=0
-        rw [fixedNewBlock_headPin,m.map_zero]
+        change m (fixedNewBlockAt γ paid w c (.inl id) (.inr j))=0
+        rw [fixedNewBlock_headPinAt,m.map_zero]
       let x : η → K := (cf ∘ Sum.inl)^((u.order : ℕ)-1)
-      have rhs : (Bf *ᵥ (cf^((u.order : ℕ)-1))) (.inl i)=(1 *ᵥ x) i := by
+      have rhs : (Bf *ᵥ (cf^((u.order : ℕ)-1))) (.inl i)=(((m γ) • 1) *ᵥ x) i := by
         simp only [Matrix.mulVec,dotProduct,Fintype.sum_sum_type,head,noPin,
           zero_mul,Finset.sum_const_zero,add_zero, Pi.pow_apply,Function.comp_apply,x]
-      rw [Pi.add_apply,rhs,Matrix.one_mulVec]
+      rw [Pi.add_apply,rhs,Matrix.smul_mulVec,Matrix.one_mulVec]
       exact early u hu i
     | inr i =>
       have rhs : (U₀.map m *ᵥ normalized Af u) (.inr i) =
@@ -587,7 +670,7 @@ theorem exists_completion {A : Matrix ι ι R} {b : ι → R}
         rfl
       rw [Pi.add_apply,rhs]
       exact congrFun (NewtonTail.decodedBaseFeed_hits_column decode Bf cf u hu) (.inr i)
-  obtain ⟨hG,gb,hb,full⟩ := powerAdjoints_map_field m paid ao w c knots sep pin
+  obtain ⟨hG,gb,hb,full⟩ := powerAdjoints_map_fieldAt m γ paid ao w c knots sep pin
   have tar : target.map m=H.map m * TwoOrderMomentTail.momentRows (a+1) bf (clocks Af) := by
     unfold target oldL
     rw [Matrix.map_mul,powerRows_map_field,clocks_map_field]
@@ -606,7 +689,7 @@ theorem exists_completion {A : Matrix ι ι R} {b : ι → R}
   have hH : Lf*Uf=H.map m*TwoOrderMomentTail.momentRows (a+1) bf (clocks Af) := by
     rw [Ueq,NewtonTail.suffixCorrection_reads _
       (NewtonTail.momentRows_suffix_unit wf cf
-        (knots ▸ NewtonTail.reflectedSite_injective_of_paid_casts 1 one_ne_zero (by omega) den)
+        (knots ▸ NewtonTail.reflectedSite_injective_of_paid_casts (m γ) nonzero (by omega) den)
         (fun i => (IsUnit.map m (pin i)).ne_zero)),tar]
   have cert : TwoOrderMomentTail.GradedAdjoints p (q+1) a Af bf Uf Bf wf cf :=
     ⟨G.map m,H.map m,gb,hb,TwoOrderMomentTail.adjoint_rows_from_matrices _ _ hG hH,
@@ -640,8 +723,34 @@ theorem exists_completion {A : Matrix ι ι R} {b : ι → R}
   have zero : scalarMoment (Sum.elim (0 : ι → R) w) (clocks T) p=0 := by
     simpa [scalarMoment,dotProduct,Fintype.sum_sum_type,clock] using next
   have unit := newton_pins_unit w c sep pin
-  exact ⟨⟨U,B,fixFeed_head _ _ _,fixedNewBlock_head _ _ _,fixedNewBlock_headPin _ _ _,
-    fixedNewBlock_late _ _ _ unit,fixedNewBlock_diag _ _ _ unit,clock,pure,ord,zero⟩⟩
+  exact ⟨⟨U,B,fixFeed_head _ _ _,fixedNewBlock_headAt _ _ _ _,fixedNewBlock_headPinAt _ _ _ _,
+    fixedNewBlock_lateAt _ _ _ _ unit,fixedNewBlock_diagAt _ _ _ _ unit,clock,pure,ord,zero⟩⟩
+
+set_option maxHeartbeats 1600000 in
+/-- Construct the rows without leaving the paid ring. Only verification
+uses the injective field map: the old feed, power adjoints and Newton
+ladder are built using paid reciprocals and two unit pin blocks. -/
+theorem exists_completion {A : Matrix ι ι R} {b : ι → R}
+    (m : R →+* K) (inj : Function.Injective m)
+    (paid : IsUnit (v.factorial : R)) (cap : p≤v) (width : q+a<p)
+    (split : p≤2*(q+1)+2) (range : p≤q+1+a+1)
+    (hold : HasOrder (p-2) A b)
+    (D : Matrix (Fin (q+1)) ι R)
+    (decode : TwoDonorDense.IsDecoder (A.map m) q (D.map m))
+    (w c : η ⊕ Fin a → R) (knots : (m ∘ c) ∘ Sum.inr = NewtonTail.reflectedSite 1)
+    (sep : ∀ i j : Fin a, i<j → IsUnit (c (.inr j)-c (.inr i)))
+    (pin : ∀ i : Fin a, IsUnit (w (.inr i)))
+    (quad : ∀ j, j<p → scalarMoment w c j=factorialReciprocal paid (j+1))
+    (next : scalarMoment w c p=0) (Uhead : Matrix η ι R)
+    (early : ∀ t : FiniteRootedTree, (t.order : ℕ)≤q+1 → ∀ i : η,
+      ((Uhead.map m)*ᵥ normalized (A.map m) t) i +
+        (m (c (.inl i)))^((t.order : ℕ)-1) =
+      (1/(t.order : K)) * (m (c (.inl i)))^(t.order : ℕ)) :
+    Nonempty (Completion A Uhead w c p (q+2)) := by
+  obtain ⟨C⟩ := exists_completionAt m inj 1 (by simp) paid cap width split range hold D decode w c
+    (by simpa only [map_one] using knots) sep pin quad next Uhead
+    (by simpa only [map_one,one_mul] using early)
+  exact ⟨Completion.ofAt C⟩
 
 end ActualTail
 
@@ -651,21 +760,35 @@ variable {R : Type*} [CommRing R] {η : Type*} [Fintype η] {a v p : ℕ}
 
 def pinClock (i : Fin a) : R := -((2 : R)*(i.val : R))
 
+/-- The reflected ladder for a prescribed physical common diagonal. -/
+def pinClockAt (γ : R) (i : Fin a) : R := 1-(2*(i.val : R)+1)*γ
+
+theorem pinClockAt_one (i : Fin a) : pinClockAt (1 : R) i=pinClock i := by
+  unfold pinClockAt pinClock
+  ring
+
+theorem pinClockAt_separated (paid : IsUnit (v.factorial : R)) (two : 2≤v) (range : a≤v+1)
+    {γ : R} (unit : IsUnit γ) (i j : Fin a) (less : i<j) :
+    IsUnit (pinClockAt γ j-pinClockAt γ i) := by
+  have lt : i.val<j.val := less
+  have d : 0<j.val-i.val := by omega
+  have cap : j.val-i.val≤v := by have := j.isLt; omega
+  rw [show pinClockAt γ j-pinClockAt γ i = -(2*(((j.val-i.val : ℕ)) : R)*γ) by
+    rw [pinClockAt,pinClockAt,Nat.cast_sub lt.le]; ring]
+  exact ((isUnit_nat_of_factorial paid (by decide) two).mul
+    (isUnit_nat_of_factorial paid d cap)).mul unit |>.neg
+
 theorem pinClock_separated (paid : IsUnit (v.factorial : R)) (two : 2≤v) (range : a≤v+1)
     (i j : Fin a) (less : i<j) : IsUnit (pinClock (R:=R) j-pinClock i) := by
-  have d : 0<j.val-i.val := by exact Nat.sub_pos_of_lt less
-  have hi := i.isLt
-  have hj := j.isLt
-  have cap : j.val-i.val≤v := by omega
-  have u : IsUnit (2 : R) := isUnit_nat_of_factorial paid (by decide) two
-  have u' := isUnit_nat_of_factorial paid d cap
-  rw [show pinClock (R:=R) j-pinClock i = -(2*(((j.val-i.val : ℕ)) : R)) by
-    rw [pinClock,pinClock,Nat.cast_sub less.le]; ring]
-  exact (u.mul u').neg
+  simpa only [pinClockAt_one] using pinClockAt_separated paid two range (γ:=1) isUnit_one i j less
+
+def separatedClocksWith (head : ℕ → R) (y : Fin a → R)
+    (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
+  Sum.elim (fun i => head (labels i).val) y
 
 /-- Only the head family varies. The late Newton knots remain literal. -/
 def separatedClocksOn (head : ℕ → R) (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
-  Sum.elim (fun i => head (labels i).val) pinClock
+  separatedClocksWith head pinClock labels
 
 def separatedClocks (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
   separatedClocksOn (fun i => i) labels
@@ -673,9 +796,13 @@ def separatedClocks (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
 noncomputable def targets (paid : IsUnit (v.factorial : R)) (p : ℕ) : Fin (p+1) → R :=
   fun k => if k.val<p then factorialReciprocal paid (k.val+1) else 0
 
+noncomputable def separatedWeightsWith (paid : IsUnit (v.factorial : R))
+    (head : ℕ → R) (y : Fin a → R) (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
+  SDIRKHeadGrid.weights (fun i => head i.val) labels y (targets paid p)
+
 noncomputable def separatedWeightsOn (paid : IsUnit (v.factorial : R))
     (head : ℕ → R) (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
-  SDIRKHeadGrid.weights (fun i => head i.val) labels pinClock (targets paid p)
+  separatedWeightsWith paid head pinClock labels
 
 noncomputable def separatedWeights (paid : IsUnit (v.factorial : R))
     (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
@@ -687,12 +814,20 @@ theorem weights_pin_eq (paid : IsUnit (v.factorial : R))
 
 /-- Both the old and centered head grids use this same paid solve. The
 pins do not enter the head determinant, even when their clocks coincide. -/
+private theorem separated_momentsWith (paid : IsUnit (v.factorial : R)) (cap : p≤v)
+    (G : SDIRKHeadGrid.PaidHeadGrid R v) (y : Fin a → R) (labels : η ≃ Fin (p+1)) (k : Fin (p+1)) :
+    scalarMoment (separatedWeightsWith paid G.clock y labels)
+      (separatedClocksWith G.clock y labels) k.val = targets paid p k :=
+  SDIRKHeadGrid.weights_moment (fun i => G.clock i.val) labels (G.separated_of_le cap)
+    y (targets paid p) k
+
+/-- Both the old and centered head grids use this same paid solve. The
+pins do not enter the head determinant, even when their clocks coincide. -/
 theorem separated_momentsOn (paid : IsUnit (v.factorial : R)) (cap : p≤v)
     (G : SDIRKHeadGrid.PaidHeadGrid R v) (labels : η ≃ Fin (p+1)) (k : Fin (p+1)) :
     scalarMoment (separatedWeightsOn (a:=a) paid G.clock labels)
       (separatedClocksOn G.clock labels) k.val = targets paid p k :=
-  SDIRKHeadGrid.weights_moment (fun i => G.clock i.val) labels (G.separated_of_le cap)
-    pinClock (targets paid p) k
+  separated_momentsWith paid cap G pinClock labels k
 
 theorem separated_moments (paid : IsUnit (v.factorial : R)) (cap : p≤v)
     (labels : η ≃ Fin (p+1)) (k : Fin (p+1)) :
@@ -713,17 +848,25 @@ theorem separated_moments_next (paid : IsUnit (v.factorial : R)) (cap : p≤v)
 
 variable {K : Type*} [Field K] (m : R →+* K)
 
-omit [Fintype η] in
-theorem separated_knotsOn (head : ℕ → R) (labels : η ≃ Fin (p+1)) :
-    (m ∘ separatedClocksOn (a:=a) head labels) ∘ Sum.inr = NewtonTail.reflectedSite (1 : K) := by
+theorem pinClock_knots : m ∘ pinClock (a:=a) = NewtonTail.reflectedSite (1 : K) := by
   funext i
   change m (pinClock i)=_
   simp [pinClock,NewtonTail.reflectedSite,map_ofNat]
 
 omit [Fintype η] in
+theorem separated_knotsOn (head : ℕ → R) (labels : η ≃ Fin (p+1)) :
+    (m ∘ separatedClocksOn (a:=a) head labels) ∘ Sum.inr = NewtonTail.reflectedSite (1 : K) := by
+  exact pinClock_knots m
+
+omit [Fintype η] in
 theorem separated_knots (labels : η ≃ Fin (p+1)) :
     (m ∘ separatedClocks (a:=a) labels) ∘ Sum.inr = NewtonTail.reflectedSite (1 : K) :=
   separated_knotsOn m (fun i => i) labels
+
+theorem pinClockAt_knots (γ : R) :
+    m ∘ pinClockAt (a:=a) γ = NewtonTail.reflectedSite (m γ) := by
+  funext i
+  simp [pinClockAt,NewtonTail.reflectedSite,map_ofNat]
 
 end Quadrature
 
@@ -798,7 +941,7 @@ variable {A : Matrix (Fin s) (Fin s) R}
     {w c : (Fin h ⊕ Fin f) ⊕ Fin a → R}
 
 omit [Nontrivial R] in
-private theorem shiftedLower (C : Completion A Uhead w c p grade)
+private theorem shiftedLowerAt {γ : R} (C : CompletionAt γ A Uhead w c p grade)
     (lo : A.IsLowerTriangular) :
     (shifted (rawLayout s h f a) (assembledTableau A C.U C.B)).IsLowerTriangular := by
   let e := rawLayout s h f a
@@ -818,7 +961,7 @@ private theorem shiftedLower (C : Completion A Uhead w c p grade)
     omega
   · change C.B (.inl i) (.inl j)=0
     rw [C.headBlock]
-    exact Matrix.one_apply_ne (fun he => (ne_of_lt vals) (by rw [he]))
+    exact Matrix.diagonal_apply_ne _ (fun he => (ne_of_lt vals) (by rw [he]))
   · exact C.headPin i j
   · have := j.isLt
     simp only [e,layout_pin_val,layout_old_val] at vals
@@ -835,25 +978,25 @@ private theorem shiftedLower (C : Completion A Uhead w c p grade)
 
 /-- Relabel the actual completion in physical order and retain its literal
 next moment. The copy condition removes only the old diagonal tap. -/
-theorem Completion.toRawOn {label : ℕ → R} {old : HeadsOn label A grade h}
-    (C : Completion A Uhead w c p grade)
-    (lo : A.IsLowerTriangular) (diag : ∀ i, A i i=1)
+theorem CompletionAt.toRawAt {label : ℕ → R} {γ : R} {old : HeadsOn label A grade h}
+    (C : CompletionAt γ A Uhead w c p grade)
+    (lo : A.IsLowerTriangular) (diag : ∀ i, A i i=γ)
     (copies : ∀ (i : Fin h) (j : Fin s), Uhead (.inl i) j =
-      A (old.stage i) j - (Pi.single (old.stage i) (1 : R) : Fin s → R) j)
+      A (old.stage i) j - (Pi.single (old.stage i) γ : Fin s → R) j)
     (freshClock : ∀ i : Fin f, c (.inl (.inr i)) = label (h+i.val)) :
-    ∃ L : RawLiftOn old p f a, scalarMoment L.w (clocks L.T) p=0 := by
+    ∃ L : RawLiftAt γ old p f a, scalarMoment L.w (clocks L.T) p=0 := by
   let e := rawLayout s h f a
   let S := assembledTableau A C.U C.B
   let T := shifted e S
   let v := (Sum.elim (0 : Fin s → R) w) ∘ e.symm
-  let ID : Matrix (Fin (s+h+(f+a))) (Fin (s+h+(f+a))) R := Matrix.diagonal (fun _ => 1)
+  let ID : Matrix (Fin (s+h+(f+a))) (Fin (s+h+(f+a))) R := Matrix.diagonal (fun _ => γ)
   have read (i j : Fin s ⊕ ((Fin h ⊕ Fin f) ⊕ Fin a)) : T (e i) (e j)=S i j := by
     simp [T,shifted]
   have oldSame (i j : Fin s) :
       T ((i.castAdd h).castAdd (f+a)) ((j.castAdd h).castAdd (f+a))=A i j := by
     rw [← layout_old i,← layout_old j]
     exact read (.inl i) (.inl j)
-  have diagT (i : Fin (s+h+(f+a))) : T i i=1 := by
+  have diagT (i : Fin (s+h+(f+a))) : T i i=γ := by
     obtain ⟨i,rfl⟩ := e.surjective i
     rw [read]
     rcases i with (i|i)
@@ -867,9 +1010,9 @@ theorem Completion.toRawOn {label : ℕ → R} {old : HeadsOn label A grade h}
     change (T-ID) (e (.inr (.inl (.inl i)))) (e j)=(T-ID) (e (.inl (old.stage i))) (e j)
     rw [Matrix.sub_apply,Matrix.sub_apply,read,read]
     have del (k j : Fin s ⊕ ((Fin h ⊕ Fin f) ⊕ Fin a)) :
-        ID (e k) (e j) = if k=j then 1 else 0 := by
-      change (1 : Matrix (Fin (s+h+(f+a))) (Fin (s+h+(f+a))) R) (e k) (e j) = _
-      rw [Matrix.one_apply]
+        ID (e k) (e j) = if k=j then γ else 0 := by
+      change Matrix.diagonal (fun _ : Fin (s+h+(f+a)) => γ) (e k) (e j) = _
+      rw [Matrix.diagonal_apply]
       by_cases same : k=j
       · subst j
         simp
@@ -878,23 +1021,23 @@ theorem Completion.toRawOn {label : ℕ → R} {old : HeadsOn label A grade h}
     rw [del,del]
     rcases j with (j|j|j)
     · change C.U (.inl (.inl i)) j-0 =
-        A (old.stage i) j - (if Sum.inl (old.stage i) = Sum.inl j then 1 else 0)
+        A (old.stage i) j - (if Sum.inl (old.stage i) = Sum.inl j then γ else 0)
       rw [C.headFeed,copies,sub_zero]
       simp [Pi.single_apply,eq_comm]
     · change C.B (.inl (.inl i)) (.inl j) -
-        (if Sum.inr (Sum.inl (Sum.inl i)) = Sum.inr (Sum.inl j) then 1 else 0) = 0-0
-      simp [C.headBlock,Matrix.one_apply]
+        (if Sum.inr (Sum.inl (Sum.inl i)) = Sum.inr (Sum.inl j) then γ else 0) = 0-0
+      simp [C.headBlock,Matrix.diagonal_apply]
     · change C.B (.inl (.inl i)) (.inr j) - 0 = 0 - 0
       rw [C.headPin]
   have respect : Respects T (redirectHead old.stage) (keepHead s h (f+a)) := by
-    have h := respects_literal (T-ID) (1 : R) (redirectHead old.stage) (keepHead s h (f+a))
+    have h := respects_literal (T-ID) γ (redirectHead old.stage) (keepHead s h (f+a))
       (redirect_keepHead old.stage) (eq_of_actual_copies old.stage _ copy)
     change Respects (T-ID+ID) _ _ at h
     simpa only [sub_add_cancel] using h
   have cv : clocks T=clocks S ∘ e.symm := clock_shift e S
   have finalMoment : scalarMoment v (clocks T) p=0 :=
     (moment_shift e S (Sum.elim 0 w) p).trans C.nextMoment
-  refine ⟨⟨T,v,shiftedLower C lo,diagT,oldSame,respect,
+  refine ⟨⟨T,v,shiftedLowerAt C lo,diagT,oldSame,respect,
     (order_shifted e S (Sum.elim 0 w) p).mpr C.order,not_hasOrder_succ_of_next_moment_zero finalMoment,
     ?_,?_⟩,finalMoment⟩
   · intro i
@@ -904,6 +1047,18 @@ theorem Completion.toRawOn {label : ℕ → R} {old : HeadsOn label A grade h}
   · intro i
     rw [← layout_fresh i]
     exact (pure_shift e S (.inr (.inl (.inr i))) grade).mpr (C.pureAt _)
+
+/-- Relabel the actual completion in physical order and retain its literal
+next moment. The copy condition removes only the old diagonal tap. -/
+theorem Completion.toRawOn {label : ℕ → R} {old : HeadsOn label A grade h}
+    (C : Completion A Uhead w c p grade)
+    (lo : A.IsLowerTriangular) (diag : ∀ i, A i i=1)
+    (copies : ∀ (i : Fin h) (j : Fin s), Uhead (.inl i) j =
+      A (old.stage i) j - (Pi.single (old.stage i) (1 : R) : Fin s → R) j)
+    (freshClock : ∀ i : Fin f, c (.inl (.inr i)) = label (h+i.val)) :
+    ∃ L : RawLiftOn old p f a, scalarMoment L.w (clocks L.T) p=0 := by
+  obtain ⟨L,next⟩ := C.at.toRawAt (old:=old) lo diag copies freshClock
+  exact ⟨RawLiftOn.ofAt L,next⟩
 
 /-- Relabel the actual completion in physical order and retain its literal
 next moment. The copy condition removes only the old diagonal tap. -/
@@ -918,8 +1073,8 @@ theorem Completion.toRaw (C : Completion A Uhead w c p grade)
 
 omit [Nontrivial R] in
 /-- The scalar defect is also literal after deletion of virtual copies. -/
-theorem folded_nextMomentOn {label : ℕ → R} {old : HeadsOn label A grade h}
-    (L : RawLiftOn old p f a) :
+theorem folded_nextMomentAt {label : ℕ → R} {γ : R} {old : HeadsOn label A grade h}
+    (L : RawLiftAt γ old p f a) :
     scalarMoment L.finish.b (clocks L.finish.A) p = scalarMoment L.w (clocks L.T) p := by
   have clockMap : clocks L.T = clocks L.finish.A ∘ redirectHead old.stage :=
     mulVec_pullback L.respects 1
@@ -930,6 +1085,13 @@ theorem folded_nextMomentOn {label : ℕ → R} {old : HeadsOn label A grade h}
   funext i
   rw [clockMap]
   rfl
+
+omit [Nontrivial R] in
+/-- The scalar defect is also literal after deletion of virtual copies. -/
+theorem folded_nextMomentOn {label : ℕ → R} {old : HeadsOn label A grade h}
+    (L : RawLiftOn old p f a) :
+    scalarMoment L.finish.b (clocks L.finish.A) p = scalarMoment L.w (clocks L.T) p :=
+  folded_nextMomentAt L.at
 
 omit [Nontrivial R] in
 /-- The scalar defect is also literal after deletion of virtual copies. -/
@@ -960,19 +1122,102 @@ theorem rationalMap_injective (v : ℕ) : Function.Injective (rationalMap v) := 
   · intro eq
     exact congrArg (algebraMap ℤ (FactorialLocalization v)) (Int.cast_injective eq)
 
-theorem decoder_map_localization {v s q : ℕ}
-    {A : Matrix (Fin s) (Fin s) (FactorialLocalization v)}
-    {D : Matrix (Fin (q+1)) (Fin s) (FactorialLocalization v)}
-    (dec : Decodes A D) : IsDecoder (A.map (rationalMap v)) q (D.map (rationalMap v)) := by
+theorem decoder_map_field {R K : Type*} [CommRing R] [Field K] {s q : ℕ}
+    (m : R →+* K)
+    {A : Matrix (Fin s) (Fin s) R}
+    {D : Matrix (Fin (q+1)) (Fin s) R}
+    (dec : Decodes A D) : IsDecoder (A.map m) q (D.map m) := by
   intro t ht
   funext i
-  rw [← normalized_map_field (rationalMap v) A t,← RingHom.map_mulVec,dec t ht]
+  rw [← normalized_map_field m A t,← RingHom.map_mulVec,dec t ht]
   by_cases equal : i.val=(t.order : ℕ)-1
   · have loc : i=⟨(t.order : ℕ)-1,by have := t.order.pos; omega⟩ := Fin.ext equal
     simp [loc]
   · have loc : i≠⟨(t.order : ℕ)-1,by have := t.order.pos; omega⟩ :=
       fun e => equal (congrArg Fin.val e)
     simp [loc]
+
+theorem decoder_map_localization {v s q : ℕ}
+    {A : Matrix (Fin s) (Fin s) (FactorialLocalization v)}
+    {D : Matrix (Fin (q+1)) (Fin s) (FactorialLocalization v)}
+    (dec : Decodes A D) : IsDecoder (A.map (rationalMap v)) q (D.map (rationalMap v)) :=
+  decoder_map_field (rationalMap v) dec
+
+set_option maxHeartbeats 1600000 in
+/-- The weighted physical step over a paid ring that embeds into a field.
+Only the reflected pin receipts refer to the chosen common diagonal.
+Head quadrature, old probes and causal redirection are otherwise unchanged. -/
+theorem literalLiftAt {R K : Type*} [CommRing R] [Field K] {v p d a s h f : ℕ}
+    (m : R →+* K) (inj : Function.Injective m) (paid : IsUnit (v.factorial : R))
+    (γ : R) (nonzero : m γ≠0) (G : SDIRKHeadGrid.PaidHeadGrid R v)
+    (y : Fin a → R) (knots : m ∘ y=NewtonTail.reflectedSite (m γ))
+    (sep : ∀ i j : Fin a, i<j → IsUnit (y j-y i))
+    (cap : p≤v) (depthPos : 0<d) (width : d+a≤p)
+    (split : p≤2*d+2) (range : p≤d+a+1)
+    (size : h+f=p+1)
+    (T : ExactTableauAt R γ (p-2) s)
+    (old : HeadsOn G.clock T.A (d+1) h)
+    (D : Matrix (Fin d) (Fin s) R)
+    (decode : Decodes T.A D) :
+    ∃ L : RawLiftAt γ old p f a, scalarMoment L.w (clocks L.T) p=0 := by
+  obtain ⟨q,rfl⟩ := Nat.exists_eq_succ_of_ne_zero (Nat.ne_of_gt depthPos)
+  let labels : Fin h ⊕ Fin f ≃ Fin (p+1) := (finSumFinEquiv.trans (finCongr size))
+  let w := separatedWeightsWith paid G.clock y labels
+  let c : (Fin h ⊕ Fin f) ⊕ Fin a → R := separatedClocksWith G.clock y labels
+  let newClock (i : Fin f) := c (.inl (.inr i))
+  let copyFeed : Matrix (Fin h) (Fin s) R := fun i j =>
+    T.A (old.stage i) j - (Pi.single (old.stage i) γ : Fin s → R) j
+  let freshFeed : Matrix (Fin f) (Fin s) R := baseFeed paid newClock (γ • 1) D
+  let headFeed : Matrix (Fin h ⊕ Fin f) (Fin s) R := Sum.elim copyFeed freshFeed
+  have dcap : q+1≤v := by omega
+  have decf : IsDecoder (T.A.map m) q (D.map m) := decoder_map_field m decode
+  have early (t : FiniteRootedTree) (ht : (t.order : ℕ)≤q+1) (i : Fin h ⊕ Fin f) :
+      (headFeed.map m *ᵥ normalized (T.A.map m) t) i + m γ * m (c (.inl i)) ^ ((t.order : ℕ)-1) =
+        (1/(t.order : K))*m (c (.inl i))^(t.order : ℕ) := by
+    cases i with
+    | inl i =>
+      let donor := old.stage i
+      have row : (headFeed.map m *ᵥ normalized (T.A.map m) t) (.inl i) =
+          ((T.A.map m) donor-Pi.single donor (m γ)) ⬝ᵥ normalized (T.A.map m) t := by
+        unfold Matrix.mulVec dotProduct
+        apply Finset.sum_congr rfl
+        intro j _
+        change m (T.A donor j - (Pi.single donor γ : Fin s → R) j) *_ =
+          (m (T.A donor j) - (Pi.single donor (m γ) : Fin s → K) j) *_
+        rw [map_sub]
+        by_cases eq : j=donor <;> simp [eq]
+      have loc : clocks (T.A.map m) donor=m (c (.inl (.inl i))) := by
+        rw [← clocks_map_field]
+        change m (clocks T.A donor)=m (c (.inl (.inl i)))
+        congr 1
+        exact old.clock i
+      have pure := (pureAt_map_iff m (inj) T.A donor _).mpr (old.pureAt i)
+      have hne : (t.order : K)≠0 := by
+        simpa only [map_natCast] using
+          ((isUnit_nat_of_factorial paid t.order.pos (ht.trans dcap)).map m).ne_zero
+      have h := TwoOrderMomentTail.pure_predecessor_of_cast_ne_zero donor pure (m γ) t ht hne
+      rw [row,h,loc,sub_add_cancel,div_eq_mul_one_div,mul_comm]
+    | inr i =>
+      have row : (headFeed.map m *ᵥ normalized (T.A.map m) t) (.inr i) =
+          (NewtonTail.decodedBaseFeed (m ∘ newClock) ((m γ) • (1 : Matrix (Fin f) (Fin f) K)) (D.map m)
+            *ᵥ normalized (T.A.map m) t) i := by
+        change (freshFeed.map m *ᵥ normalized (T.A.map m) t) i=_
+        unfold freshFeed
+        rw [baseFeed_map_field m paid dcap,Matrix.map_smul' m γ _ m.map_mul,Matrix.map_one m m.map_zero m.map_one]
+      rw [row]
+      have h := congrFun (NewtonTail.decodedBaseFeed_hits_column decf
+        ((m γ) • (1 : Matrix (Fin f) (Fin f) K)) (m ∘ newClock) t ht) i
+      simpa only [Pi.add_apply,Matrix.smul_mulVec,Matrix.one_mulVec,Pi.pow_apply,Pi.smul_apply,smul_eq_mul,Function.comp_apply,newClock] using h
+  obtain ⟨C⟩ := exists_completionAt m inj γ nonzero paid cap (by omega)
+    (by omega) (by omega) T.order D decf w c knots
+    sep (fun i => by change IsUnit (1 : R); exact isUnit_one)
+    (fun j hj => by
+      simpa [w,c,targets,hj] using separated_momentsWith paid cap G y labels ⟨j,by omega⟩)
+    (by simpa [w,c,targets] using separated_momentsWith paid cap G y labels (Fin.last p))
+    headFeed early
+  let _ : Nontrivial R := ⟨⟨0,1,fun no => zero_ne_one (by
+    simpa only [map_zero,map_one] using congrArg m no)⟩⟩
+  exact C.toRawAt (old:=old) T.lower T.diagonal (fun i j => rfl) (fun i => rfl)
 
 set_option maxHeartbeats 1600000 in
 /-- The actual separated head and late weighted pins over the factorial
@@ -988,64 +1233,12 @@ theorem localized_literalLiftOn {v p d a s h f : ℕ}
     (D : Matrix (Fin d) (Fin s) (FactorialLocalization v))
     (decode : Decodes T.A D) :
     ∃ L : RawLiftOn old p f a, scalarMoment L.w (clocks L.T) p=0 := by
-  obtain ⟨q,rfl⟩ := Nat.exists_eq_succ_of_ne_zero (Nat.ne_of_gt depthPos)
-  let R := FactorialLocalization v
   let m := rationalMap v
   let paid := factorialLocalization_paid v
-  let labels : Fin h ⊕ Fin f ≃ Fin (p+1) := (finSumFinEquiv.trans (finCongr size))
-  let w := separatedWeightsOn (a:=a) paid G.clock labels
-  let c : (Fin h ⊕ Fin f) ⊕ Fin a → R := separatedClocksOn G.clock labels
-  let newClock (i : Fin f) := c (.inl (.inr i))
-  let copyFeed : Matrix (Fin h) (Fin s) R := fun i j =>
-    T.A (old.stage i) j - (Pi.single (old.stage i) (1 : R) : Fin s → R) j
-  let freshFeed : Matrix (Fin f) (Fin s) R := baseFeed paid newClock 1 D
-  let headFeed : Matrix (Fin h ⊕ Fin f) (Fin s) R := Sum.elim copyFeed freshFeed
-  have dcap : q+1≤v := by omega
-  have decf : IsDecoder (T.A.map m) q (D.map m) := decoder_map_localization decode
-  have early (t : FiniteRootedTree) (ht : (t.order : ℕ)≤q+1) (i : Fin h ⊕ Fin f) :
-      (headFeed.map m *ᵥ normalized (T.A.map m) t) i + m (c (.inl i)) ^ ((t.order : ℕ)-1) =
-        (1/(t.order : ℚ))*m (c (.inl i))^(t.order : ℕ) := by
-    cases i with
-    | inl i =>
-      let donor := old.stage i
-      have row : (headFeed.map m *ᵥ normalized (T.A.map m) t) (.inl i) =
-          ((T.A.map m) donor-Pi.single donor 1) ⬝ᵥ normalized (T.A.map m) t := by
-        unfold Matrix.mulVec dotProduct
-        apply Finset.sum_congr rfl
-        intro j _
-        change m (T.A donor j - (Pi.single donor (1 : R) : Fin s → R) j) *_ =
-          (m (T.A donor j) - (Pi.single donor (1 : ℚ) : Fin s → ℚ) j) *_
-        rw [map_sub]
-        by_cases eq : j=donor <;> simp [eq]
-      have loc : clocks (T.A.map m) donor=m (c (.inl (.inl i))) := by
-        rw [← clocks_map_field]
-        change m (clocks T.A donor)=m (c (.inl (.inl i)))
-        congr 1
-        exact old.clock i
-      have pure := (pureAt_map_iff m (rationalMap_injective v) T.A donor _).mpr (old.pureAt i)
-      have h := TwoOrderMomentTail.pure_predecessor donor pure (1 : ℚ) t ht
-      rw [row,h,loc,one_mul,sub_add_cancel,div_eq_mul_one_div,mul_comm]
-    | inr i =>
-      have row : (headFeed.map m *ᵥ normalized (T.A.map m) t) (.inr i) =
-          (NewtonTail.decodedBaseFeed (m ∘ newClock) (1 : Matrix (Fin f) (Fin f) ℚ) (D.map m)
-            *ᵥ normalized (T.A.map m) t) i := by
-        change (freshFeed.map m *ᵥ normalized (T.A.map m) t) i=_
-        unfold freshFeed
-        rw [baseFeed_map_field m paid dcap,Matrix.map_one m m.map_zero m.map_one]
-      rw [row]
-      have h := congrFun (NewtonTail.decodedBaseFeed_hits_column decf
-        (1 : Matrix (Fin f) (Fin f) ℚ) (m ∘ newClock) t ht) i
-      simpa only [Pi.add_apply,Matrix.one_mulVec,Pi.pow_apply,Pi.smul_apply,smul_eq_mul,Function.comp_apply,newClock] using h
-  obtain ⟨C⟩ := exists_completion m (rationalMap_injective v) paid cap (by omega)
-    (by omega) (by omega) T.order D decf w c (separated_knotsOn m G.clock labels)
-    (pinClock_separated paid big (by omega)) (fun i => by change IsUnit (1 : R); exact isUnit_one)
-    (fun j hj => by
-      simpa [w,c,targets,hj] using separated_momentsOn (a:=a) paid cap G labels ⟨j,by omega⟩)
-    (by simpa [w,c,targets] using separated_momentsOn (a:=a) paid cap G labels (Fin.last p))
-    headFeed early
-  let _ : Nontrivial R := ⟨⟨0,1,fun no => zero_ne_one (by
-    simpa only [map_zero,map_one] using congrArg m no)⟩⟩
-  exact C.toRawOn (old:=old) T.lower T.diagonal (fun i j => rfl) (fun i => rfl)
+  obtain ⟨L,next⟩ := literalLiftAt m (rationalMap_injective v) paid 1 (by simp [m]) G pinClock
+    (by simpa only [map_one] using (pinClock_knots (a:=a) m))
+    (pinClock_separated paid big (by omega)) cap depthPos width split range size T.at old D decode
+  exact ⟨RawLiftOn.ofAt L,next⟩
 
 set_option maxHeartbeats 1600000 in
 /-- The actual separated head and late weighted pins over the factorial
@@ -1064,12 +1257,13 @@ theorem localized_literalLift {v p d a s h f : ℕ} (big : 2≤v)
     big cap depthPos width split range size T old.on D decode
   exact ⟨RawLift.ofOn L,zero⟩
 
-/-- The retained block client now has its actual weighted provider over
-the factorial localization. Probe-bank preparation remains separate. -/
-theorem localized_liftProviderOn {v m eps B : ℕ}
-    (G : SDIRKHeadGrid.PaidHeadGrid (FactorialLocalization v) v) (large : 5≤m)
+/-- The real weighted lift for the existing retained scheduler, with any
+paid unit common diagonal and the chosen nested head label family. -/
+theorem liftProviderAt {R K : Type*} [CommRing R] [Field K] {v m eps B : ℕ}
+    (fmap : R →+* K) (inj : Function.Injective fmap) (paid : IsUnit (v.factorial : R))
+    (γ : R) (unit : IsUnit γ) (G : SDIRKHeadGrid.PaidHeadGrid R v) (large : 5≤m)
     (width : B≤m-1) (cap : 2*(m+B-1)+eps≤v) :
-    LiftProviderOn (FactorialLocalization v) G.clock m eps B := by
+    LiftProviderAt R γ G.clock m eps B := by
   intro j hj s T old D dec
   let p := 2*(m+j)+eps
   let d := depth m eps B
@@ -1084,12 +1278,26 @@ theorem localized_liftProviderOn {v m eps B : ℕ}
   change (p-1)/2≤d at minQ
   change d≤p-2 at maxQ
   change p-d-1=a at pinSize
-  obtain ⟨L,_⟩ := localized_literalLiftOn G (by dsimp [p] at pcap; omega : 2≤v) pcap dpos
+  have two : 2≤v := by dsimp [p] at pcap; omega
+  obtain ⟨L,_⟩ := literalLiftAt fmap inj paid γ (unit.map fmap).ne_zero G
+    (pinClockAt γ) (pinClockAt_knots fmap γ) (pinClockAt_separated paid two (by dsimp [a,pins]; omega) unit)
+    pcap dpos
     (show d+a≤p by omega) (show p≤2*d+2 by omega) (show p≤d+a+1 by omega)
     size T old D dec
   rw [outOrd]
   exact ⟨L⟩
 
+
+/-- The retained block client now has its actual weighted provider over
+the factorial localization. Probe-bank preparation remains separate. -/
+theorem localized_liftProviderOn {v m eps B : ℕ}
+    (G : SDIRKHeadGrid.PaidHeadGrid (FactorialLocalization v) v) (large : 5≤m)
+    (width : B≤m-1) (cap : 2*(m+B-1)+eps≤v) :
+    LiftProviderOn (FactorialLocalization v) G.clock m eps B := by
+  intro j hj s T H D dec
+  obtain ⟨L⟩ := liftProviderAt (rationalMap v) (rationalMap_injective v)
+    (factorialLocalization_paid v) 1 isUnit_one G large width cap j hj T.at H D dec
+  exact ⟨RawLiftOn.ofAt L⟩
 
 /-- The retained block client now has its actual weighted provider over
 the factorial localization. Probe-bank preparation remains separate. -/
@@ -1104,19 +1312,64 @@ theorem localized_liftProvider {v m eps B : ℕ} (large : 5≤m)
 
 /-- Base change preserves the literal next-moment mark, rather than
 trying to map an unmarked negated order assertion. -/
-def exactMapWithMoment {R S : Type*} [CommRing R] [CommRing S] [Nontrivial S]
-    {p s : ℕ} (f : R →+* S) (T : ExactTableau R p s)
-    (zero : scalarMoment T.b (clocks T.A) p=0) : ExactTableau S p s where
+def exactMapWithMomentAt {R S : Type*} [CommRing R] [CommRing S] [Nontrivial S]
+    {p s : ℕ} {γ : R} {δ : S} (f : R →+* S) (image : f γ=δ)
+    (T : ExactTableauAt R γ p s)
+    (zero : scalarMoment T.b (clocks T.A) p=0) : ExactTableauAt S δ p s where
   A := T.A.map f
   b := f ∘ T.b
   lower := by
     intro i j hi
     rw [Matrix.map_apply,T.lower hi,map_zero]
-  diagonal i := by rw [Matrix.map_apply,T.diagonal,map_one]
+  diagonal i := by rw [Matrix.map_apply,T.diagonal,image]
   order := T.order.map f
   exactOrder := not_hasOrder_succ_of_next_moment_zero (by
     change scalarMoment (f ∘ T.b) (clocks (T.A.map f)) p=0
     rw [← clocks_map_field f,← scalarMoment_map f,zero,map_zero])
+
+/-- Base change preserves the literal next-moment mark, rather than
+trying to map an unmarked negated order assertion. -/
+def exactMapWithMoment {R S : Type*} [CommRing R] [CommRing S] [Nontrivial S]
+    {p s : ℕ} (f : R →+* S) (T : ExactTableau R p s)
+    (zero : scalarMoment T.b (clocks T.A) p=0) : ExactTableau S p s :=
+  ExactTableau.ofAt (exactMapWithMomentAt f f.map_one T.at zero)
+
+/-- An all-fresh final lift and base change of the cleared next-bush mark.
+The seed and paid Hilbert decoder are separate inputs, so this fits
+the terminal of any paid ordinary schedule, not just the block train. -/
+theorem terminalAt {R K S : Type*} [CommRing R] [Field K] [CommRing S] [Nontrivial S] {v p s : ℕ}
+    (m : R →+* K) (inj : Function.Injective m) (paid : IsUnit (v.factorial : R))
+    (γ : R) (unit : IsUnit γ) (G : SDIRKHeadGrid.PaidHeadGrid R v)
+    (map : R →+* S) {δ : S} (image : map γ=δ) (large : 3≤p) (cap : p≤v)
+    (T : ExactTableauAt R γ (p-2) s)
+    (D : Matrix (Fin ((p-1)/2)) (Fin s) R) (decode : Decodes T.A D) :
+    ∃ T' : ExactTableauAt S δ p (s+(p+1+(p-(p-1)/2-1))),
+      scalarMoment T'.b (clocks T'.A) p=0 ∧
+      ∃ head : Fin (p+1) ↪ Fin (s+(p+1+(p-(p-1)/2-1))),
+        ∀ i, clocks T'.A (head i)=map (G.clock i.val) := by
+  let d := (p-1)/2
+  let a := p-d-1
+  have dp : d < p := by dsimp [d]; omega
+  have rr : p ≤ d+a+1 := by dsimp [a]; omega
+  obtain ⟨L,zero⟩ := literalLiftAt m inj paid γ (unit.map m).ne_zero G
+    (pinClockAt γ) (pinClockAt_knots m γ) (pinClockAt_separated paid (by omega) (by omega) unit) cap
+    (by dsimp [d]; omega)
+    (show d+a≤p by dsimp [a]; omega)
+    (show p≤2*d+2 by dsimp [d]; omega)
+    rr
+    (show 0+(p+1)=p+1 by omega) T (HeadsOn.empty G.clock T.A) D decode
+  have actual : scalarMoment L.finish.b (clocks L.finish.A) p=0 :=
+    (folded_nextMomentAt L).trans zero
+  let M := exactMapWithMomentAt map image L.finish actual
+  have H := L.heads
+  rw [Nat.zero_add] at H
+  have moment : scalarMoment M.b (clocks M.A) p=0 := by
+    change scalarMoment (map ∘ L.finish.b) (clocks (L.finish.A.map map)) p=0
+    rw [← clocks_map_field,← scalarMoment_map,actual,map_zero]
+  refine ⟨M,moment,H.stage,?_⟩
+  intro i
+  change clocks (L.finish.A.map map) (H.stage i)=_
+  rw [← clocks_map_field,Function.comp_apply,H.clock]
 
 /-- An all-fresh final lift over the localization and one base change.
 The seed and paid Hilbert decoder are separate inputs, so this fits
@@ -1128,26 +1381,11 @@ theorem localized_terminalOn {R : Type*} [CommRing R] [Nontrivial R] {v p s : �
     ∃ T' : ExactTableau R p (s+(p+1+(p-(p-1)/2-1))),
       ∃ head : Fin (p+1) ↪ Fin (s+(p+1+(p-(p-1)/2-1))),
         ∀ i, clocks T'.A (head i)=factorialLocalization_toPaid paid (G.clock i.val) := by
-  let d := (p-1)/2
-  let a := p-d-1
-  have dp : d < p := by dsimp [d]; omega
-  have rr : p ≤ d+a+1 := by dsimp [a]; omega
-  obtain ⟨L,zero⟩ := localized_literalLiftOn G (by omega : 2≤v) cap
-    (by dsimp [d]; omega)
-    (show d+a≤p by dsimp [a]; omega)
-    (show p≤2*d+2 by dsimp [d]; omega)
-    rr
-    (show 0+(p+1)=p+1 by omega) T (HeadsOn.empty G.clock T.A) D decode
-  have actual : scalarMoment L.finish.b (clocks L.finish.A) p=0 :=
-    (folded_nextMomentOn L).trans zero
+  let m := rationalMap v
   let map := factorialLocalization_toPaid paid
-  let M := exactMapWithMoment map L.finish actual
-  have H := L.heads
-  rw [Nat.zero_add] at H
-  refine ⟨M,H.stage,?_⟩
-  intro i
-  change clocks (L.finish.A.map map) (H.stage i)=_
-  rw [← clocks_map_field,Function.comp_apply,H.clock]
+  obtain ⟨M,_,head,clock⟩ := terminalAt m (rationalMap_injective v) (factorialLocalization_paid v)
+    1 isUnit_one G map map.map_one large cap T.at D decode
+  exact ⟨ExactTableau.ofAt M,head,clock⟩
 
 /-- An all-fresh final lift over the localization and one base change.
 The seed and paid Hilbert decoder are separate inputs, so this fits

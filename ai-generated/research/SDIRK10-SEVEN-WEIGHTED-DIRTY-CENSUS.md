@@ -991,3 +991,136 @@ The exact checker proves this quantity is a **unit** in both retained algebras. 
 ### Exact immutable replay
 
 Run assertion-enabled Python 3 with SymPy, no arguments. The standalone source [exact checker](sdirk10-seven-weighted-dirty-all-dirty-middle-pair-straddler-check.py) is 6,162 UTF-8 bytes, SHA-256 `c0e4e101bb5879c984da20c487a0fa305d2c0ef16caaad3e1b8287ba6a97ec88`. Independent replay exited zero, empty stderr, four lines / 434 bytes stdout SHA-256 `4671536d34f11262a13cb6b259e1230dd3d28141e4e0a6ee23447f0c61bc02c0`: nine offcenter \((12,24)\), six mixed centered \((11,24)\), and two centered same-role \(20\to16\) restorations with the p211 units. It does not import or change old runners. The necessary cut (1) and the cofactor argument work without either early sighting, but the finite role sets above do not.
+
+## Middle no-straddler continuation: a missing head
+
+**Result.** Under the same real strict width-fifteen, ordinary order-ten seven-weighted-dirty all-dirty census, retain **ordinary physical endpoints**. If no ordinary pair crosses a seven/eight separator, and at least one true end head misses the exceptional Gaussian clock, these heads must **both** miss it and **both** be AP. Combining with the tracked two-sighting middle-cut theorem, the only surviving ordinary-endpoint no-straddler chart has two actual AP heads with neither seeing the Gaussian label. This does not exclude that chart, endpoints on the Gaussian triple, or any straddling chart. The unrestricted real interval remains 15–17.
+
+Use the actual all-weighted reflection, the complete-intersection description and the end-seven exclusion already used in the tracked two-sighting proof (base Git `9904036fd`). At a middle cut with no ordinary split, the two sides contain three complete ordinary pairs each, and one and two members of the triple, respectively; the seven-stage side has one. Indeed that side contains an odd number of triple members and the already proved end-seven theorem forbids three. Let \(a\) be the exceptional Gaussian label, \(t=\gamma\ne0\) the diagonal, and \(e=1-t\) the original final clock. \(D_L,D_R\) denote the monic cubic hulls of the three ordinary labels on each side. The coordinates throughout are the original physical clocks, not ones divided by \(\gamma\) except where explicitly stated.
+
+### The same two paid supports
+
+Use the genuine reflection to put a missing head on the left when convenient. The pure equations below are valid for either order of side sizes: \(F_R=(X-a)D_L\) is zero throughout the left side and \(F_L=(X-a)D_R\) throughout the right. With \(If=\int_0^1 f,\ Jf(X)=\int_0^X f\), pure moment exactness and true causality give
+\[
+ I[X^j(X-a)D_LD_R]=0\quad (0\le j\le2),\qquad
+ I[(X-a)D_R J((X-a)D_L)]=0.                         \tag{1}
+\]
+The last equality is the genuine grade-nine paired primitive on the two supports, not a comparison of unordered clocks.
+
+A missing STAR head has the three ordinary clocks \(t,y,z\) with \(y+z=4t\), so \(D_L=(X-t)(X^2-4tX+p)\), with actual product \(p=yz\). A missing AP head instead has \(D_L=(X-t)(X-t-v)(X-t-2v)\), with literal physical gap \(v\). For a reverse head that sees \(a\), its other old ordinary label in original coordinates is
+\[
+       r=2-4t-a,\quad 2a+t-1,\quad (1+a-t)/2
+\]
+in STAR, AP with \(a\) second, and AP with \(a\) third, respectively. Its right hull is \(D_R=(X-e)(X-r)(X-w)\). At \(a=1/2\) the AP-second case would put \(r=t\) and split that ordinary pair, so is forbidden outright. For a missing STAR reverse head, \(D_R=(X-e)(X^2-(2-4t)X+w)\), now with \(w\) its two-companion product. These are the actual ordered head relations, with STAR swap affecting neither formula.
+
+### Missing STAR: small exact kernel coordinates
+
+With the first shape on the left and either displayed linear shape on the right, (1) is a four-by-four system on \((1,p,w,pw)\), with coefficients polynomial in \(t\). Its determinant must vanish. The cofactor row vector from any three rows is zero, or is proportional to \((1,p,w,pw)\) if rank is three. In both cases its entries satisfy the homogeneous relation \(z_0z_3-z_1z_2=0\); lower rank needs no recovery. Thus the determinant and all four such scalar relations are genuinely necessary. Their gcd is one over the noncentral quartic Gauss field for all three opposite sighting types, and over \(\mathbb Q\) for the two allowed centered sighting types. For neither head seeing \(a\) with both STAR, the same exact gcd excludes the noncentral role; the centered role is restored below. No leading coefficient or exceptional clock factor is removed in these exact gcd checks.
+
+### Missing AP: the leading clusters pay the outer cap
+
+With the literal AP gap \(v\) on the left and either linear right shape, (1) gives four rows on \((1,w)\). The six two-by-two minors have \(v\)-degree at most four. Total degrees in \((t,v)\) are at most \(d=10\) for a sighting on the right, and \(d=9\) for a missing STAR on the right. Indeed the left input has total coefficient degree at most three. For a sighting the two right columns both have \(t\)-degree at most two; for a missing STAR they have degrees at most two and one. Integration and scalar primitivation do not enlarge these bounds.
+
+Use the fixed pair of minors with row numbers \((0,1),(1,3)\) as the primary padded resultant. At \(h=1/t\), write \(v=\xi/h\) and multiply each minor by \(h^d\). Their reductions at \(h=0\) are nonzero constant multiples of
+\[
+                         (1+\xi)^2(1+2\xi)^2.
+\]
+The shape follows from the highest coefficient terms of the actual left input; the nonzero coefficients are also verified at the good place below. At either center \(\xi=\sigma=-1,-1/2\), substitute \(\xi=\sigma+hZ\). The scaled left input \(h^3(X-a)D_L(X)\) then has an \(h\)-factor from \(X-t-v\) or \(X-t-2v\), respectively. After scaling the two right columns by their respective degrees, **every entry** in the minor therefore has an \(h\)-factor under this substitution. Thus each scaled minor is divisible by \(h^2\) there.
+
+Here is the paid valuation. In the formal ring in \(h\), monic-normalize each scaled minor using its unit leading coefficient and factor at the two coprime double centers by Hensel. Each monic degree-two factor, evaluated at its own \(\sigma+hZ\), is divisible by \(h^2\), because the other factor is a unit there. Dividing by \(h^2\) gives a monic integral polynomial in \(Z\); simplicity within either double cluster is not assumed. The resultant of the two same-center factors contributes \(h^4\), by this affine variable change; cross-center resultants are units. Thus the scaled resultant has valuation at least eight. Since rescaling \(v=\xi/h\) in two quartics and scaling their values multiplies the original resultant evaluated at \(t=1/h\) by \(h^{8d-16}\), the original \(t\)-degree is at most \(8d-24\), i.e. 56 or 48.
+
+At 211, use \(a=55\) at a simple place of the irreducible noncentral quartic, and \(a=1/2\) for the centered roles. All six inner minor degrees are exactly four there, so their padded resultant reductions are the literal ones. The chosen primary has full degree 56 or 48, attaining the characteristic-zero cap just proved, and the gcd of its reduction and the four other resultants of the same first minor against the remaining minors is one. There are five right-sighting roles and two missing-STAR roles at these places. Localize the algebraic coefficient ring at the chosen prime. The primary is monic after division by a unit, and in its finite free algebra the other reductions generate the unit ideal. Lifting a full coefficient rank minor, or using Nakayama on the finite module quotient, proves unit generation in characteristic zero. A physical common root cannot survive. No root of an unknown real old clock or gap is assumed integral, and no factor is discarded on the strength of residue data.
+
+### Both heads miss \(a\), both STAR, and \(a=1/2\)
+
+For the following restoration orient the **seven-stage** side first, so it has the only left triple member. Put \(Y=X-1/2\), \(u=t-1/2\), \(s=4u+1\). The two physical hulls have the form
+\[
+ D_L=(Y-u)(Y^2-sY+p),\qquad
+ D_R=(Y+u)(Y^2+sY+q).
+\]
+The odd part of \(D_LD_R\) is \(s(p-q)Y(Y^2-u^2)\). The constant and \(Y^2\) marks on \(Y D_LD_R\) imply either \(s=0\) or \(p=q\): the two moments \(I[Y^2(Y^2-u^2)]\), \(I[Y^4(Y^2-u^2)]\) cannot both be zero (their respective required ratios for \(u^2\) are \(3/20,5/28\)).
+
+In the mirror branch \(p=q\), the remaining pure \(Y\)-mark and the actual primitive in (1) are two quadratics in \(p\). Their \(p\)-resultant has degree 12 in \(u\). Subtract their quadratic-leading cross; its coefficient of \(p\) is a unit modulo that resultant, so the actual product is recovered without losing any root. At the special \(s=0\), \(t=1/4\), the same two equations are bilinear in \(p,q\), and the \(q\)-resultant gives a degree-two monic old polynomial in \(p\). The actual \(q\) is restored by the pure equation with a unit slope. All restoration and following read units are certified at 211 in the entire monic quotients.
+
+Both literal fourths must be at \(a\). To see this, in its own head coordinates the STAR fit uses \(U_{\rm norm}(x)=2x-1-x^2/2\), \(\kappa= y_{\rm norm}z_{\rm norm}-2\), \(B(x)=[4(1+(x-1)/\kappa)+x-9]/3\). \(B(1)=-4/3\); the norm of \(B\) at its two actual other old clocks and \(B(a/t)\) are units in the two finite algebras, in both heads. A fourth ordinary read could only be a repeat from its own half. It has the other, unequal defect of that fibre, and this contradicts \(B(v)(g_4-U_{\rm norm}(v))=\eta T(v)\) with the old hull \(T(v)=0\) and \(B(v)\ne0\). The only new clock is the triple. Its actual fourth value is \(t^2(\mu U_{\rm norm})(a/t)/B(a/t)\) in original physical defect units.
+
+Let \(Q(Y)=1008Y^4-280Y^2+15\), \(P=bQ\) the genuine ordinary defect-product quartic (\(b\ne0\)), and \(k\ne0\) the genuine relative reverse defect scale. In the mirror branch the two heads have the same numeric clocks and STAR shapes **in their own directions**, so the \(t^2U_{\rm norm}(X/t)\) defect reads agree in their own directions. If \(k=1\), their two actual Gaussian fourth defects agree, contradicting distinct values on the triple. If \(k\ne1\), put \(U(Y)=t^2 U_{\rm norm}((Y+1/2)/t)\). At each of the three original left old labels, the opposite read at \(-Y\) is \(U(Y)/k\) in original defect units. The odd part of the true quadratic \(S\), using the product \(bQ\) at both labels and cancelling \(k-1\), forces the three remainders of
+\[
+                            U^2,\ Q,\ YU\pmod {D_L}
+\]
+to be linearly dependent: \(U^2-kbQ\) must be a scalar multiple of \(YU\) there. Their actual three-coefficient determinant is a unit on the degree-12 quotient at 211. This eliminates both possible scales.
+
+For \(s=0\) the old companion pairs are each symmetric around \(a\); in the true STAR head \(U(Y)=1/16-Y^2/2\). The values of \(S\) at the two left companion points agree (their actual \(g\) and their product agree), so \(S\) is even. Set \(\xi_0=u^2=1/16,\ \xi_L=-p,\ \xi_R=-q\), all distinct by the literal geometry. If \(k=1\), the affine polynomials \(S\) and \(U\) in \(\xi=Y^2\) would satisfy \((S-U)U=bQ\) at those three distinct squared clocks, hence identically. This is impossible since \(U\) vanishes at \(\xi=1/8\) and \(Q\) does not. For \(k\ne1\), compare the two endpoint \(S\)-values to earn \(T=kb=U(\xi_0)^2/Q(\xi_0)\). Let \(\ell(\xi)\) be the linear interpolation of \(TQ/U\) at \(\xi_0,\xi_L\). Then \(S=U+\ell/k\), and the right companion reads give
+\[
+       k[U(\xi_R)-TQ(\xi_R)/U(\xi_R)]=U(\xi_R)-\ell(\xi_R).
+\]
+The indicated affine slope is a unit on the degree-two quotient. With the actual left fourth defect \(g_*\) just determined, \(R_*=g_*^2-S(0)g_*+bQ(0)\) is its nonzero true \(R\)-read. The genuine grade-four profile \(D_L-D_L(a)R/R_*\) is zero throughout the left seven, so the same literal support argument as (1) requires
+\[
+             R_* I[F_L JD_L]-D_L(a)b I[F_L JQ]=0 .
+\]
+This actual one-sided primitive is a unit in the retained degree-two algebra at 211. It excludes the special branch without assigning any individual output weight.
+
+## The last ordinary-endpoint no-straddler case: two AP heads missing the triple
+
+**Result.** In the real strict fifteen-stage ordinary order-ten seven-weighted-dirty all-dirty census, assume ordinary endpoints and no ordinary pair split by a physical seven/eight separator. The residual in which both end heads are AP and neither sees the exceptional Gaussian label is impossible. In conjunction with the two-sighting theorem and the separately frozen missing-heads proof, this forces an ordinary pair across each seven/eight separator at ordinary endpoints. Endpoints on the triple, all straddling charts, and unrestricted 15–17 are unchanged.
+
+Use the same literal paired supports as in the missing-heads proof. Orient the seven-side first (using the genuine all-weighted reflection), so it contains one triple site and three whole ordinary pairs, and the eight-side contains two triple sites and the other three pairs. In the shifted physical coordinate \(Y=X-1/2\), put \(u=\gamma-1/2\), \(a_0=a-1/2\). Write \(I\) for integration from \(-1/2\) to \(1/2\), and \(J\) for the primitive from \(-1/2\). If \(D_L,D_R\) are the monic cubics of the respective ordinary labels, pure quadrature and the two genuine degree-four supports give
+\[
+ I[Y^j(Y-a_0)D_LD_R]=0\quad(j=0,1,2),\qquad
+ I[(Y-a_0)D_R J((Y-a_0)D_L)]=0.                      \tag{1}
+\]
+No chronological position is ordered numerically. Let \(v,w\) be the actual AP gaps in physical coordinates in the two directions. Then
+\[
+ D_L=(Y-u)(Y-u-v)(Y-u-2v),\quad
+ D_R=(Y+u)(Y+u+w)(Y+u+2w).
+\]
+
+### One short signed moment relation
+
+Define the companion sums \(A=2u+3v,\ B=2u+3w\), their product \(m=AB\), difference \(z=B-A\), and sum \(s=A+B\). The companion products are \((2A^2+uA-u^2)/9\) and \((2B^2+uB-u^2)/9\). Thus
+\[
+ D_LD_R=(Y^2-u^2)\big[Y^4+E Y^2+F+zY(Y^2-c)\big],
+ \quad c=(2m+u^2)/9,
+\]
+\[
+ E=(2s^2+us-2u^2-13m)/9,\quad
+ F=(4m^2+2ums-2u^2s^2+5u^2m-u^3s+u^4)/81.
+\]
+For \(L_j=I[(Y^2-u^2)Y^{2j}]\), write \(A_j=L_{j+2}+E L_{j+1}+F L_j\), \(B_j=z(L_{j+2}-cL_{j+1})\). The three pure marks in (1) say \(B_0=a_0 A_0,\ A_1=a_0 B_0,\ B_1=a_0 A_1\).
+
+When \(a_0=0\), if \(z\ne0\) then \(B_0=B_1=0\) says the monic \((Z-u^2)(Z-c)\) is orthogonal to \(1,Z\) for the positive measure \(Y^2dY\) in \(Z=Y^2\). The two noncentral Gaussian squares are exactly its two roots: the monic polynomial with those roots is orthogonal by the degree-five Gauss polynomial against \(Y,Y^3\), and uniqueness follows from the positive square test. In particular \(u^2\) would be a Gaussian square, impossible at an ordinary endpoint. Hence every centered candidate has \(z=0\).
+
+When \(a_0\ne0,\ z\ne0\), let \(c_G=5/18-a_0^2\), the other noncentral Gaussian square. In centered moments \(M_j=I[Y^{2j}]\), its orthogonality gives \(M_3-a_0^2M_2=c_G(M_2-a_0^2M_1)\) and \(M_4-a_0^2M_3=c_G(M_3-a_0^2M_2)\). Since \(B_1=a_0^2B_0\), we get
+\[
+ (c_G-c)(L_2-a_0^2L_1)=0,\qquad
+ L_2-a_0^2L_1=(c_G-u^2)(M_2-a_0^2M_1)\ne0.
+\]
+Indeed if \(M_2-a_0^2M_1=0\) the next such moment is zero too by Gaussian orthogonality, contradicting the same positive square test for \(Z-a_0^2\); and \(u^2=c_G\) would be Gaussian. Therefore \(c=c_G\), giving \(m=(9c_G-u^2)/2\) without any unknown denominator. Also
+\[
+ \ell=L_2-c_G L_1=(a_0^2-u^2)(M_2-c_G M_1)\ne0
+\]
+by the same argument. The remaining pure relations are the quadratic and quartic in \(s\)
+\[
+       A_1-a_0^2 A_0=0,\qquad (s^2-4m)\ell^2-a_0^2 A_0^2=0 .
+\]
+Their exact resultant in \(u\) has degree 32 over the noncentral Gauss field. The linear subresultant has leading coefficient coprime to the whole old polynomial, so it restores \(s\); then \(z=a_0 A_0/\ell\) restores both literal heads. On the degree-32 monic algebra at 211, with \(a=55\) at the Gauss coefficient place, the true pure primitive in (1) is a unit. This eliminates the skew role without a bank of raw gap resultants.
+
+### The two mirror checks
+
+With \(z=0\), write the common companion sum as \(A=B\). The two hulls are reflections about \(Y=0\). For \(a_0\ne0\), the pure marks from (1) are \(I[D_LD_R]=I[Y^2D_LD_R]=0\). For \(a_0=0\), use the one pure mark \(I[Y^2D_LD_R]=0\) and the true primitive in (1). Each is a pair of quartics in \(A\), with exact degree-24 \(u\)-resultant. In both, the true linear subresultant has unit leading coefficient on the old algebra and restores \(A\). At \(a_0\ne0\) the pure primitive itself is a unit at the same coefficient place 211; no first-four condition is needed.
+
+For the centered mirror, use the signed fourth argument of the centered STAR mirror proof, now with the genuine AP defect interpolant \(U_{\rm norm}\) from the literal normalized gap \((A-2u)/(3\gamma)\). The exact quotient checks the true \(B\) at all three actual old clocks and at the fresh Gaussian clock \(a/\gamma\) as units; the AP \(H,\kappa\) denominators are tested there too. An ordinary fourth in its own half would repeat an old clock with the other unequal defect, contrary to its true relation \(B(g_4-U_{\rm norm})=\eta T\) at \(T=0\). Thus both literal fourths are at \(a\), each with actual defect fixed by the same normalized fourth fit in its own direction.
+
+The genuine reverse defect scale \(k\) cannot be one, since then these two physical triple defects would be equal. Otherwise put \(U(Y)=\gamma^2 U_{\rm norm}((Y+1/2)/\gamma)\) and use the same genuine quadratic \(S\) of ordinary pair sums. At the three original left old roots its odd part, after cancelling \(k-1\), forces \(U(Y)^2-kbQ(Y)\) to be a scalar multiple of \(YU(Y)\) modulo \(D_L\), where \(P=bQ\) and \(Q=1008Y^4-280Y^2+15\) is even. Indeed the opposite observed defect is \(U(Y)/k\) at \(-Y\) and the products at the two mirrored labels agree; no individual signed weight is inverted. The three coefficient remainders of \(U^2,Q,YU\) therefore have zero determinant. That determinant is a unit on the centered degree-24 algebra at 211. This pays the last physical role.
+
+All resultants and linear subresultants stated here are formed in characteristic zero before the monic restorations. At 211 each coefficient polynomial retains the monic rank, and every inverse is a modular unit in the whole finite algebra, so the corresponding characteristic-zero multiplication map is invertible. In particular none of the real gaps is reduced, and neither real old roots nor modular collision factors are dropped.
+
+### Exact shared source and coverage
+
+[shared exact checker](sdirk10-seven-weighted-dirty-all-dirty-middle-pair-straddler-check.py) has 16,096 UTF-8 bytes, SHA-256 `269eba3e070d8aaae78c26f817fd5828c61d00a83f1e9d05c5885e131774e5bd`. This extends the single missing-heads successor, preserving both its existing stdout streams. Run with assertion-enabled Python 3/SymPy. The four exact executions exited zero with empty stderr:
+- default 434 bytes, SHA-256 `4671536d34f11262a13cb6b259e1230dd3d28141e4e0a6ee23447f0c61bc02c0`;
+- `--missing-heads` 680 bytes, `0a29533be8b89f93e62014d7bd5e329c9b10a532c6cc411d545b39909b31c408`;
+- `--both-ap-neither` 633 bytes, `3afa61b449fd30764c27252ad19694509c11a9e9d8561edf0afc3b667905c06b`;
+- both flags 879 bytes, `7ecad3dcb6688a9049a97d8580407b76576b1c808f628d58d2addeca2d0d1ff1`.
+
+The preceding two-sighting proof is unchanged. The missing-heads argument covers exactly one sighting and the neither-sighting cases with at least one STAR; the last argument covers the neither-sighting AP/AP. The union only imposes an ordinary pair splitting across the stated cuts in the all-dirty census with ordinary endpoints. Independent replay verified all four modes and preserved historical stdout.

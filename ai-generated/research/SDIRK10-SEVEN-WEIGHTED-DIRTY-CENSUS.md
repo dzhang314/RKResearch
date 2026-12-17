@@ -279,3 +279,55 @@ If a characteristic-zero point of the equations existed, the same polynomial sys
 ### Exact replay and boundary
 
 Run the [shared checker](sdirk10-five-gauss-width15.py) with `--seven-weighted-dirty-central-one-split` and assertions enabled. The independent replay exited zero with empty stderr and matched the expected 173-byte output (SHA-256 `b63a81e4a95f5d8da0e3802f475a56fc7fc44ae64ec2ee0b318ac34e9443f167`). The four ordered old/graph position counts are \((160,60,60,20)\). The default and previous sole-clean-head outputs are unchanged.
+
+
+## Seven dirty pairs: the two literal first-four clock sets differ
+
+**Result.** In the real strict order-ten width-fifteen seven-weighted-dirty census with one clean stage, the numerical sets of the first four physical stages and the last four physical stages are different. These sets are taken in the same original clock coordinate, not after reflecting one of them. The first three sets also differ. This permits repeated fourth clocks, a clean clock shared with a dirty pair, and all remaining split counts. The all-dirty exceptional triple and the unrestricted real stage interval 15–17 are untouched.
+
+Use the already tracked central singleton theorem for physical clean row eight; only the fact that the two literal first-four banks are dirty is needed. The clean clock \(a\) has Gauss weight \(w_a\), common diagonal \(\gamma=w_a/2\), and the seven dirty pairs have actual products equal to one nonzero constant times \(r(t)=\prod_{b\ne a}(t-b)\), where \(b\) runs over the other four Gauss nodes. All individual weights are nonzero. Normalize \(X=c/\gamma\), \(\lambda=1/\gamma\); the literal reverse clock is \(X^-=\lambda-X\). The genuine reflected quadratic defect has one nonzero common scale relative to the original defect on unreversed coordinates: \(qA=q(I-C)\) gives \(qM=q(I-C)^2-2q(I-C)A\), so its weighted normalized defect is \(-qM/2\), and \(qM\) and \(qG\) span the same nonzero grade-seven annihilator. Equivalently apply the all-weighted actual reflection theorem for the two standard end heads. Thus, if a forward and a reverse stage share an original normalized clock \(x\), they are the two actual members of a dirty pair, and their respective diagonal-one defects satisfy
+\[
+                     g_+(x)g_-(\lambda-x)=\sigma r(\gamma x)
+\]
+with **one common nonzero \(\sigma\)** for every matched pair. No equality of forward and reflected defect scales is assumed.
+
+### Two fixed spacings, followed by a true fourth primitive if needed
+
+The actual first-three head clocks in either orientation are distinct. They are \(1,1+u,3-u\) in the literal STAR alternative and \(1,1+u,1+2u\) in the actual AP alternative, with a separate gap in the reverse chronology. Use the genuine head formulas for the quadratic interpolant \(U\) of the three actual normalized defects. In the local normalized variable,
+\[
+ h(x)=1+(x-1)/\kappa,\qquad d(x)=\tfrac23(x+h(x)),\qquad
+ m=(J-I)U,\qquad B=h-1-U_1-U_2d
+\]
+where \(\kappa=1+2u-u^2\), \(U=U_0+U_1x+U_2x^2\), and \(J\) integrates from zero. The identities \(Lg=hg\), \(Lx=x^2/2+g\) and \(Lx^2=x^3/3+dg\) are the actual first-three commutator formulas extended on the true grade-three flag. The actual strict advance of \(f=g-U(x)\) is consequently \(Nf=Bg-m\), where \(N=L-I\). On the literal fourth row its three earlier reads vanish, giving exactly
+\[
+                        B(x_4)g_4=m(x_4).
+\]
+We do not divide by this \(B\), a fourth defect, a dirty pair product, or a putative matched-clock difference.
+
+If the first-three sets are equal they have at least two matches. If the first-four sets are equal, either both fourth clocks repeat and the first-three sets are equal, or both sets have size four and again the first-three sets have at least two matches. Choose any two distinct shared old labels. Write one orientation's three labels as \(A_i+B_i u\) and the other as \(C_j+D_j v\) before reflecting. The two matching roles \((i,j),(k,\ell)\) give
+\[
+ B_i u+D_j v=\lambda-A_i-C_j,\qquad
+ B_k u+D_\ell v=\lambda-A_k-C_\ell .
+\]
+There are \(\binom32^2\,2=18\) such roles for each of the four ordered head types. A coefficient-singular pair is rejected by an inconsistent augmented row over the fixed coefficient place below, with the ordinary zero-row case included. Every other pair fixes \(u,v\) by a two-by-two determinant with integer entries.
+
+For two matched original clocks \(x_s\), put \(P_s=g_+(x_s)g_-(\lambda-x_s)\), \(r_s=r(\gamma x_s)\). Necessarily \(P_1r_0-P_0r_1=0\). In the exact all-three AP/AP matches (index pairs \(i+j=k+\ell=2\)) the unique gaps are \(u=v=(\lambda-2)/2\), so the unmatched old indices supply the third actual pair comparison as well. Every other retained two-match role has only two shared old labels: the calculated residue labels are distinct in each end and have intersection exactly two, so no further equality can hold in characteristic zero.
+
+If the common old labels number exactly two but the full first-four sets were equal, each fourth would have to match the remaining old label of the other bank. For the forward fourth \(z\) and its actual reverse old mate, use the true fourth primitive and the same paired-product coefficient \(\sigma\). Eliminating \(\sigma\) without division gives
+\[
+ m_+(z)g_-(\lambda-z)r_0-B_+(z)P_0\,r(\gamma z)=0 .
+\]
+The analogous reverse fourth equation uses \(x^-\) in \(m_-,B_-\) and the physical forward clock in \(r\). Both equations hold even at an unpivoted \(B=0\). Thus every alleged match, including either repeat status of the actual fourth, has a necessary scalar test.
+
+### Fixed coefficient cut and shared replay
+
+At the split prime 10079 with five simple nodes \((613,2326,5040,7754,9467)\), all coefficient denominators are units: the Gauss cardinal weights pay \(\gamma\), the nonsingular spacing determinants are small integers, and the actual-head \(\kappa,H\) divisors used by the shared evaluator are checked in the corresponding fixed residue frame. All nonzero tests therefore lift as nonzero coefficients to the exact Gauss field. No free unknown is specialized. The equality check on each old triple uses literal normalized denominators; the common-clock factor and the two actual fourth rows are disjoint from the first-three test.
+
+The 360 exact cases have 95 incompatible linear spacings, 15 full old matches rejected by an old product comparison, 240 rejected by the two shared old products, and 10 rejected by one of the two true fourth products. The four products of nonzero residue cuts per node, in those categories, are:
+\[
+ (173,8849,8981,1),\ (1633,8596,7168,1),\ (2979,5039,1531,7346),\
+ (1633,1483,7168,1),\ (173,1230,8981,1).
+\]
+The ten fourth-product comparisons occur at the central clean node. The first-three statement and the fourth-set statement are both covered. For example, when exactly three pairs split, at least one of the two literal first-three banks contains a member of a complete same-side pair; otherwise both banks would use the same three split labels. No stronger split-count exclusion is made.
+
+Run the [shared checker](sdirk10-five-gauss-width15.py) with `--seven-weighted-dirty-paired-head-mismatch` and assertions enabled. Independent exact replay exited zero with empty stderr and matched the expected output (SHA-256 `483a43f4ce52842bfa84081b82b8f42c54e4ed00466e62f678c4c8ddcc83c8c2`). This is a written proof with an exact replay, not a Lean stage theorem.

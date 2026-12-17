@@ -3981,6 +3981,173 @@ def ap_three_early_dirty_fresh_gaussian_fifth_singular():
           tuple(prod_nonzero(z,n) for z,n in zip((unit,alias,regular,notzero),(16,16,48,80))))
 
 
+def ap_three_early_dirty_fourth_clean_gaussian_fifth():
+    global q,inv
+    qa,ia=q,inv
+    try:
+        q=lambda a:a
+        inv=lambda a:Fraction(1,a)
+        _,_,_,_,_,U,_,m,*_=ap_early_u_frame(True)
+        Q0=u_eval(u_mu(m),[1])
+        assert scale(Q0,-24)==mul([1,1],[10,-27,15])
+        assert ev(u_eval(u_mu(U),[1]),-1)==ev(u_eval(u_mu([[]]+U),[1]),-1)
+        assert ev(u_eval(u_mu(U),[1]),-1)
+    finally:
+        q,inv=qa,ia
+
+    from itertools import combinations
+    place(1000033,(264181,457184,500017,542850,735853))
+    H,k,_,_,e,U0,T0,m,B0,*_=ap_early_u_frame()
+    first,leads,invis,sixth,dpiv,same,diff=[],[],[],[],[],[],[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(a*inv(ga)) for a in nodes]
+        for w in gs:
+            old=u_eval(u_mu(m),[w])
+            assert len(old)==4 and old[-1]
+            if w==1:
+                old=[10,-27,15]
+            s,a,d,b,ii,ev0,red,lag,itp,_=q3_drop_ring(old)
+            n=len(old)-1
+            v=b(red(u_eval(u_mu([[]]+U0),[w])),ii(red(u_eval(m,[w]))))
+            ih,ik=ii(red(H)),ii(red(k))
+            U=[b(ih,red(c)) for c in U0]
+            T=[red(c) for c in T0]
+            B=[b(s(inv(3)),ih,ik,red(c)) for c in B0]
+            g=b(ih,ev0([red(c) for c in m],v),ii(ev0(B,v)))
+            de=d(g,ev0(U,v))
+            ide=ii(de)
+            eta=b(s(inv(3)),red(e),ik,ih,ih)
+            al=b(ev0(B,v),ii(eta))
+            # Genuine first-four nulls: T-alpha*(g-U) and (v-X)*(g-U).
+            P=[list(map(red,p)) for p in (u_add(T,u_scale(U,al)),u_sub([[]]+U,u_scale(U,v)))]
+            M=list(map(u_mu,P))
+            M2=list(map(u_mu,M))
+            XW=[u_mu(u_sub([[]]+p,u_scale(p,[w]))) for p in P]
+            ws=s(w)
+            pW=[ev0(p,ws) for p in P]
+            W=[ev0(f,ws) for f in M2+XW]
+            iw=ii(pW[1])
+            assert all(not ev0(f,ws) for f in M)
+            H0=list(map(red,u_sub(u_scale(P[0],pW[1]),u_scale(P[1],pW[0]))))
+            NH0=u_mu(H0)
+            first.extend(norm(ev0(NH0,s(t)),old) for t in gs if t!=w)
+            # Fit each genuine grade-four strict error in g*E2, from the four dirty reads.
+            X=[s(1),a(s(1),[0,1]),a(s(1),b(s(2),[0,1]))]
+            invG=[ii(ev0(U,x)) for x in X]
+            L=lag(X)
+            fit=[itp(L,[b(s(-1),ev0(f,x),gi) for x,gi in zip(X,invG)]) for f in M]
+            ig=ii(g)
+            C=[b(d(b(s(-1),ev0(f,v),ig),ev0(p,v)),ide) for f,p in zip(M,fit)]
+            def rec(x):
+                G0=[b(s(-1),al),d(v,x)]
+                Pf=[[ev0(p,x),z,[]] for p,z in zip(P,G0)]
+                Ux=ev0(U,x)
+                R=[[ev0(f,x),d(ev0(p,x),b(h,Ux)),h] for f,p,h in zip(M,fit,C)]
+                return Pf,R
+            def psub(P,Q,c,e):return [d(b(c,x),b(e,y)) for x,y in zip(P,Q)]
+            for x0 in gs:
+                x=s(x0)
+                Fa,R=rec(x)
+                Q=psub(R[0],R[1],pW[1],pW[0])
+                if x0==w:
+                    assert not Q[0]
+                    Q=Q[1:]
+                if x0==1:
+                    # The remaining formal g=1/2 root matches old row one,
+                    # even if the separate g=0 factor has just been removed.
+                    assert not ev0(Q,s(half))
+                    q0=Q[-1]
+                    Q=[a(Q[1],b(s(half),q0)),q0] if len(Q)==3 else [q0]
+                leads.append(norm(Q[-1],old))
+                if len(Q)==1:
+                    continue
+                k0=len(Q)-1
+                ip=ii(Q[-1])
+                J=[b(ip,c) for c in Q]
+                assert J[-1]==[1]
+                rr,plus,times,sc,nm=ap_monic_nested_algebra(old,J)
+                def cs(x):return rr([x])
+                def ci(x):return cs(s(x))
+                def diff0(x,y):return plus(x,sc(y,-1))
+                def lift(A):return list(map(cs,A))
+                def cross(A,B):return diff0(times(A[0],B[1]),times(A[1],B[0]))
+                def plusv(A,B):return [plus(x,y) for x,y in zip(A,B)]
+                def scalev(A,c):return [times(a,c) for a in A]
+                def det3(A,B,C):
+                    return plus(diff0(times(A[0],cross(B[1:],C[1:])),
+                                      times(A[1],cross([B[0],B[2]],[C[0],C[2]]))),
+                                      times(A[2],cross(B[:2],C[:2])))
+                def inv0(x):
+                    basis=[[[0]*i+[1] if j==k else [] for j in range(k0)]
+                           for k in range(k0) for i in range(n)]
+                    def flat(F):
+                        D=rr(F)+[[]]*k0
+                        return [c for d in D[:k0] for c in (d+[0]*n)[:n]]
+                    B0=trans([flat(times(x,y)) for y in basis])
+                    out=solve(B0,[1]+[0]*(n*k0-1))
+                    y=[out[i*n:(i+1)*n] for i in range(k0)]
+                    assert rr(times(x,y))==[[1]]
+                    return y
+                fa=list(map(rr,Fa))
+                ra=list(map(rr,R))
+                pw=lift(pW)
+                W0=lift(W)
+                Z=cross(fa,pw)
+                invis.append(nm(Z))
+                iz=inv0(Z)
+                tw=times(ra[1],cs(iw))
+                for t in gs:
+                    if t==w:
+                        continue
+                    tx=s(t)
+                    Ls=times(cross(lift([ev0(f,tx) for f in M]),pw),iz)
+                    row=scalev(pw,times(Ls,tw))+scalev(fa,times(Ls,ci(x0-w)))
+                    err=plusv(row,scalev(lift([ev0(f,tx) for f in M2+XW]),ci(-1)))
+                    sixth.append(next((z for z in
+                        (nm(cross([err[i],err[j]],[W0[i],W0[j]]))
+                         for i,j in combinations(range(4),2)) if z),0))
+                for y0 in gs:
+                    yc=s(y0)
+                    Fy,Ry=rec(yc)
+                    double=x0==y0==1
+                    if double:
+                        D0=lift(C)+[[],[]]
+                    else:
+                        gy=lift([Fy[0][1],Fy[1][1]])
+                        den=cross(gy,fa)
+                        dpiv.append(nm(den))
+                        if y0 in (1,x0):
+                            continue  # the unique matching defect duplicates row one or six
+                        fy0=lift([Fy[0][0],Fy[1][0]])
+                        g7=times(sc(cross(fy0,fa),-1),inv0(den))
+                        fy=plusv(fy0,scalev(gy,g7))
+                        gamma=times(cross(fy,pw),iz)
+                        base=[plus(plus(cs(A),times(cs(B),g7)),times(cs(C0),times(g7,g7)))
+                              for A,B,C0 in Ry]
+                        D0=plusv(base,scalev(ra,sc(gamma,-1)))+scalev(fa,times(gamma,ci(y0-x0)))
+                    for t in gs:
+                        tx=s(t)
+                        if t==w:
+                            vals=(nm(cross([D0[i],D0[j]],[W0[i],W0[j]]))
+                                  for i,j in combinations(range(4),2))
+                            same.append(next((z for z in vals if z),0))
+                        else:
+                            Ls=times(cross(lift([ev0(f,tx) for f in M]),pw),iz)
+                            row=scalev(ra,Ls)+scalev(fa,times(Ls,ci(x0-w)))
+                            err=plusv(row,scalev(lift([ev0(f,tx) for f in M2+XW]),ci(-1)))
+                            vals=(nm(det3([D0[i] for i in r],[W0[i] for i in r],[err[i] for i in r]))
+                                  for r in combinations(range(4),3))
+                            diff.append(next((z for z in vals if z),0))
+    R=(first,leads,invis,sixth,dpiv,same,diff)
+    counts=tuple(map(len,R))
+    assert counts==(80,100,96,384,464,320,1280)
+    print("Width15 three early distinct outsiders, AP dirty first four and clean Gaussian fifth")
+    print("p1000033: first/receiver leaders/detectors/sixth/seventh pivots/eighth repeat/fresh",counts)
+    print(tuple(prod_nonzero(x,n) for x,n in zip(R,counts)))
+
+
 def five_dirty_pairs_quadratic_clean_bank():
     from functools import reduce
     from itertools import permutations
@@ -6195,6 +6362,78 @@ def seven_weighted_dirty_central_one_split():
     print("p10079: all four projective charts cut in each of 300 roles (old/graph:",tuple(roles),")")
 
 
+def seven_weighted_dirty_paired_head_mismatch():
+    from itertools import combinations, permutations, product
+
+    place(10079,(613,2326,5040,7754,9467))
+    roles=[(I,J) for I in combinations(range(3),2)
+           for K in combinations(range(3),2) for J in permutations(K)]
+    assert len(roles)==18
+    result=[]
+    for a in nodes:
+        r=[1]
+        for b in nodes:
+            if b!=a:
+                r=mul(r,[q(-b),1])
+        g=q(sum(c*inv(i+1) for i,c in enumerate(r))*inv(2*ev(r,a)))
+        length=inv(g)
+        read=lambda x:q(ev(r,q(g*x)))
+        lists=[[],[],[],[]]
+        for ap,bp in product((False,True),repeat=2):
+            A=(1,1,1 if ap else 3)
+            B=(0,1,2 if ap else -1)
+            C=(1,1,1 if bp else 3)
+            D=(0,1,2 if bp else -1)
+            for I,J in roles:
+                i,k=I
+                j,l=J
+                a0,b0,c0=B[i],D[j],q(length-A[i]-C[j])
+                a1,b1,c1=B[k],D[l],q(length-A[k]-C[l])
+                d=a0*b1-a1*b0
+                if not d:
+                    # No unknown was reduced: this is the fixed augmented
+                    # inconsistency, including a possible zero coefficient row.
+                    checks=(a0*c1-a1*c0,b0*c1-b1*c0,
+                            c0 if a0==b0==0 else 0,c1 if a1==b1==0 else 0)
+                    lists[0].append(next(q(z) for z in checks if q(z)))
+                    continue
+                u=q((b1*c0-b0*c1)*inv(d))
+                v=q((a0*c1-a1*c0)*inv(d))
+                x=[q(e+f*u) for e,f in zip(A,B)]
+                y=[q(e+f*v) for e,f in zip(C,D)]
+                for m,n in zip(I,J):
+                    assert q(x[m]+y[n])==length
+                _,_,G0,U0,m0,_,_,h0,d0=three_frame([q(g*t) for t in x],ap)
+                _,_,G1,U1,m1,_,_,h1,d1=three_frame([q(g*t) for t in y],bp)
+                s0,s1=q(G0[i]*G1[j]),q(G0[k]*G1[l])
+                r0,r1=read(x[i]),read(x[k])
+                e=next(m for m in range(3) if m not in I)
+                f=next(m for m in range(3) if m not in J)
+                if ap and bp and i+j==k+l==2:
+                    # The matched AP heads are identical over characteristic
+                    # zero: the unique solution is u=v=(length-2)/2.
+                    assert u==v==q((length-2)*half) and e+f==2 and q(x[e]+y[f])==length
+                    cuts=(s1*r0-s0*r1,G0[e]*G1[f]*r0-s0*read(x[e]))
+                    lists[1].append(next(q(z) for z in cuts if q(z)))
+                    continue
+                assert len(set(x)&{q(length-t) for t in y})==2
+                first=q(s1*r0-s0*r1)
+                if first:
+                    lists[2].append(first)
+                    continue
+                w0,w1=q(length-y[f]),q(length-x[e])
+                B0=h0(w0)-1-U0[1]-U0[2]*d0(w0)
+                B1=h1(w1)-1-U1[1]-U1[2]*d1(w1)
+                cuts=(ev(m0,w0)*G1[f]*r0-B0*s0*read(w0),
+                      ev(m1,w1)*G0[e]*r0-B1*s0*read(x[e]))
+                lists[3].append(next(q(z) for z in cuts if q(z)))
+        sizes=(19,3,40,10) if a==half else (19,3,50,0)
+        result.append(tuple(prod_nonzero(L,n) for L,n in zip(lists,sizes)))
+    print("Width15 seven weighted dirty pairs: the actual first-four clock sets differ")
+    print("p10079: 95 incompatible spacings, 15 full old matches, 240 old products, 10 fourth products")
+    print("Exact nonzero products by clean Gauss node:",result)
+
+
 if "--three-distinct-outsiders-three-early-ap-regular-repeated-gauss-fourth" in argv[1:]:
     ap_three_early_repeated_gaussian_fourth()
 elif "--three-distinct-outsiders-three-early-ap-clean-complement-gauss-fourth" in argv[1:]:
@@ -6344,5 +6583,9 @@ elif "--seven-weighted-dirty-central-one-split" in argv[1:]:
     seven_weighted_dirty_central_one_split()
 elif "--three-distinct-outsiders-three-early-ap-dirty-fresh-gauss-fifth-singular" in argv[1:]:
     ap_three_early_dirty_fresh_gaussian_fifth_singular()
+elif "--three-distinct-outsiders-three-early-ap-dirty-fourth-clean-gauss-fifth" in argv[1:]:
+    ap_three_early_dirty_fourth_clean_gaussian_fifth()
+elif "--seven-weighted-dirty-paired-head-mismatch" in argv[1:]:
+    seven_weighted_dirty_paired_head_mismatch()
 else:
     five_gauss()

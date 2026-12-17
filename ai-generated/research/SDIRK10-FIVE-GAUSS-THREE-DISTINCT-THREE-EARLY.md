@@ -1461,3 +1461,86 @@ Define \(\mathfrak e=[B e_0+m C_e]/T,\ \mathfrak z=[B z_0+m C_z]/T\); these are 
 The coefficients are at the established split place 1000033 (five simple Gaussian residue roots \(264181,457184,500017,542850,735853\)); exact old degree three and its retained quadratic are paid before normalization, and every inversion in the cubic quotient is verified in the residue algebra. The padded degrees at most two/one are exact characteristic-zero caps, so a finite simultaneous root would vanish on the norm cuts even if leading terms drop. The replay gives 16/16/48 cuts in the respective direct cases, and 80 nonzero-\(R\) quotients, products \((223130,303160,625977,178094)\). No hypothetical real parameters are reduced. Regular \(C_0\ne0\) is explicitly outside the result.
 
 Run the [shared checker](sdirk10-five-gauss-width15.py) with `--three-distinct-outsiders-three-early-ap-dirty-fresh-gauss-fifth-singular`, assertions enabled, and SymPy. Independent exact replay exited zero with empty stderr and reproduced the expected 219-byte stdout (SHA-256 `4c074c8f8974df513953eeefeae5323ff1236442f2d8f15136536b9fdce4b2f5`). This is a written proof with an exact replay, not a Lean theorem or a new unrestricted bound.
+
+
+## Regular AP with dirty exterior fourth and clean Gaussian fifth
+
+**Result.** No real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten, with exactly five nonzero pooled Gaussian clocks and exactly three distinct exterior singletons in physical rows \(2,3,4\), has the literal regular AP head \(\kappa\eta\ne0\), all first four quadratic defects nonzero, and a clean Gaussian fifth. The fifth may repeat the first Gaussian label. This closes the clean fifth on the remaining dirty-third/dirty-fourth opposite placement; it does not conclude the dirty fresh Gaussian fifth with nonzero first-clean \(C_0\), nor unrestricted width fifteen.
+
+The proof prices the literal sixth and seventh receivers, leaving at most one true strict-tap freedom at the eighth. It uses genuine degree-five errors on the rank-one clean image, not a late tableau reconstruction or a cleanliness assumption after the fifth.
+
+### Paid fifth, exact cubic graph and a pair of true prefix nulls
+
+Use the established singleton ingress, actual rooted flags and terminal clean-pair split. Normalize to \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ \mu=J-I\), and write the literal clocks \(1,y=1+u,z=1+2u,v=x_4,w=x_5\). The noncentral \(\gamma\) is Gaussian, as are all stages after the literal fourth. Every outside \(q,K=qM\) is individually zero; \(qG=KG=0\) and at least nine Gaussian physical sites are clean. Thus among the twelve Gaussian physical rows at most three are dirty, one of them row one.
+
+Write \(T=(X-1)(X-y)(X-z)\), \(U\) for the true old quadratic fit, \(m=\mu U,\ m-BU=\eta T\), and \(f_0=g-U(X)\mathbf1\). The usual actual fourth gives \(B(v)c=m(v)\) with \(c=g_4\ne0,\ B(v)\ne0,\ \Delta=c-U(v)=\eta T(v)/B(v)\ne0\). The literal first-four \(V=(1,x,x^2,g)\) is invertible, and \(F_4=GE_2\) globally. At the clean fifth \(w\), true \(N^2 f_0=0\) and \(N(X f_0)=vN f_0\), because \(f_0\) is zero at old \(1,y,z\) and its only prior nonzero input is the literal fourth. Thus
+\[
+        (\mu m)(w)=0,\quad \mu(XU)(w)=v m(w).
+\]
+Here \(m(w)\ne0\): if \(m(w)=0\), the latter equation gives \(J^2U(w)=0\) by \(\mu(XU)=X\mu U-J^2U\); the once-more strict \(0=\mu m(w)\) then gives \(U(w)=0\). The true \(m-BU=\eta T\) forces \(w=1\) (the only original Gaussian among the three roots), contrary to \(U(1)=1/2\). Hence the literal fourth graph \(v=\mu(XU)(w)/m(w)\) is paid. Use the normalized \(U_n=HU,\ m_n=Hm\); the old cubic is \((\mu m_n)(w)=0\). At \(w=1\) it is \(-(u+1)(15u^2-27u+10)/24\). The formal \(u=-1\) root makes \(v=1\) by the two actual scalar expressions, so the physical real branch uses the retained quadratic. No other old root is discarded.
+
+Set \(\alpha=B(v)/\eta\) and take the two true \(E_3\) columns
+\[
+ \mathbf F=(T(X)\mathbf1-\alpha f_0,\ (vI-X)f_0),\qquad
+ \mathbf p=(T+\alpha U,\ (X-v)U).
+\]
+The latter are their actual models. Both columns vanish on the first four. At the clean fifth their physical two-read row is \(d=\mathbf p(w)\), with \(d_2\ne0\) paid by the old-algebra pivot. Thus the true fifth rank of \(E_3\) is five; the one true prefix null is \(d_2 F_1-d_1 F_2\) with model \(p_H=d_2p_1-d_1p_2\). Since \(N\mathbf F(w)=0\) and \(F_4=GE_2\), \(\mu\mathbf p(w)=0\). Physical sixth cannot be clean at a different label \(t\), since the true prefix null would give the excluded \(\mu p_H(t)=0\). A clean repeat of \(w\) likewise duplicates the physical fifth: every true \(NE_3\) target agrees at equal clean clock and the prior five actual reads of \(E_3\) have rank five. Thus physical sixth is dirty.
+
+### Literal sixth receiver and the two impossible clean sevenths
+
+Use \(\wedge\) for the determinant of two two-read rows. At a normalized clock \(a\) with actual defect \(b\) write
+\[
+       F(a,b)=\mathbf p(a)+b\,\mathbf G(a),\qquad \mathbf G(a)=(-\alpha,v-a).
+\]
+The actual primitive targets are the two-row polynomial
+\[
+ S(a,b)=\mu\mathbf p(a)+b[\mathbf P(a)+\mathbf C(b-U(a))].
+\]
+Here \(\mathbf P\) is the quadratic fit of \(-\mu\mathbf p/g\) at \(1,y,z\); the true \(\mathbf C=[-\mu\mathbf p(v)/c-\mathbf P(v)]/\Delta\) is its remaining fourth fit. Indeed \(N\mathbf F-\mu\mathbf p(X)\mathbf1\) lies in the literal \(F_4=GE_2=g\mathcal P_2+g f_0\) basis and its first four primitive reads are zero. Thus the formula is for **actual** \(N\mathbf F\), at every row, not a guessed polynomial for the taps.
+
+For physical sixth let \(a=x_6,\ b=g_6\), and \(\tau=L_{65}\). The actual \(S(a,b)=\tau d\) because \(\mathbf F\) vanished through four. Its single receiver polynomial \(Q_6=d_2 S_1-d_1 S_2=0\) is quadratic in \(b\). If \(a=w\), the exact formal root \(b=0\) is excluded by the dirty sixth. If \(a=1\), the exact formal root \(b=1/2\) has the original \(x,g\) and therefore the original \(NE_3\) targets, forcing duplication by full prior rank five. Strip exactly the applicable factors, both if \(a=w=1\). Their formal identities use \(\mu\mathbf p(w)=0\) and the actual physical first-row primitive targets, not a residue deflation. The exact retained leading coefficient is a unit. If the retained degree is zero there is no such receiver.
+
+The paid detector \(Z=F(a,b)\wedge d\) is nonzero at every retained root, and \(\tau=S_2(a,b)/d_2\). Consequently the first-six actual \(E_3\) read is full rank six. The literal five-dimensional dirty rank includes the original four and the sixth detector. The terminal split caps it by five, so \(F_5\) has clean image precisely one-dimensional (only the upper bound is needed below). A clean seventh at \(w\) duplicates the fifth by the now-full six prior reads of \(E_3\).
+
+If seventh is clean at \(t\ne w\), the actual tap \(\lambda=L_{76}\) satisfies
+\(\lambda=(\mu\mathbf p(t)\wedge d)/Z\). At w and t compare the true four grade-five errors of \(N^2\mathbf F,N((X-w)\mathbf F)\), with scalar model row
+\[
+      W(t)=(\mu^2\mathbf p(t),\ \mu[(X-w)\mathbf p](t)).
+\]
+The fifth error is \(-W(w)\). At the literal clean seventh the error is
+\[
+       (\lambda\tau d,\ \lambda(a-w)F(a,b))-W(t).
+\]
+All earlier \(N\mathbf F\)-reads were zero except the actual sixth, and \((X-w)\mathbf F\) also kills the clean fifth. The two rows must have rank at most one. Upon clearing the two paid pivots \(Z,d_2\), the exact retained receiver bank contradicts it. Thus physical seventh must be dirty as well.
+
+### Literal seventh and eighth: only one strict-tap freedom
+
+Let \(a'=x_7,\ b'=g_7\), \(F_a=F(a,b)\), \(S_a=S(a,b)\). The actual dirty rank five forces \(F(a',b')=\theta F_a\), since the first four vanish and all dirty reads of \(\mathbf F\) live in the same single line. For \(a,a'\) not both \(1\), the exact pivot \(\mathbf G(a')\wedge F_a\ne0\) makes \(b'\) unique and gives
+\[
+ b'=-\frac{\mathbf p(a')\wedge F_a}{\mathbf G(a')\wedge F_a},\qquad
+ \theta=\frac{F(a',b')\wedge d}{Z}.
+\]
+If \(a'=1\) this unique defect is \(1/2\), and if \(a'=a\) it is \(b\), by the literal earlier values. Each implies equality of all \(NE_3\) targets at the old physical row, hence an actual duplicate by the first-six rank. Those pairs are discarded **only after** the pivot has been paid. In the remaining distinct case put \(S_{a'}=S(a',b')\).
+
+The first Gaussian, sixth and seventh consume all three possible dirty Gaussian sites, so the literal eighth is clean; write its clock \(t\), which may repeat \(w\). If \(\lambda\) is its tap to the literal seventh, the true strict two-row primitive targets pay
+\[
+     L_*=L_{86}+\theta\lambda
+          =\frac{\mu\mathbf p(t)\wedge d}{Z}.
+\]
+At this physical eighth the actual four F5 errors are
+\[
+ B_*+\lambda D_*,\quad
+ B_*=(L_*S_a,\ L_*(a-w) F_a)-W(t),\quad
+ D_*=(S_{a'}-\theta S_a,\ \theta(a'-a) F_a).
+\]
+This uses the genuine prior \(N\mathbf F\) values and the literal clock weighting, not an inversion of all seven taps.
+
+There is a separate literal double-\(1\) receiver: \(a=a'=1\). For these rows \(F(1,b)=(b-\tfrac12)\mathbf G(1)\); the known \(F\) row one vanishes through the original four. Also \(S(1,b)=(b-\tfrac12)(b\,\mathbf C+\text{constant row})\) since its true old targets at \(b=1/2\) vanish. Hence \(\theta=(b'-1/2)/(b-1/2)\) and \(S(1,b')-\theta S(1,b)=(b'-1/2)(b'-b)\mathbf C\). The scalar \(L_*\) is still paid exactly as above. Take \(D_*=(\mathbf C,0,0)\) with unknown scalar \(\lambda(b'-1/2)(b'-b)\) instead of \(\lambda\). Both additional factors at this genuine double repeat are nonzero, or the first-six rank would make the seventh an actual duplicate of the first or the sixth.
+
+For distinct \(t\ne w\), in either case the augmented \(4\times3\) matrix with columns \(D_*^{\mathsf T},W(w)^{\mathsf T},B_*^{\mathsf T}\) must have all \(3\times3\) minors zero by the one-dimensional clean \(F_5\) error image. The verified bank gives a unit minor. If \(t=w\), then \(L_*=0\) and \(B_*=-W(w)\). A unit minor of \(D_*^{\mathsf T},W(w)^{\mathsf T}\) forces the unknown scalar to zero, hence \(\lambda=0\) also in the double repeat. It follows that \(L_{86}=0\), and then \(L_{85}=0\) by the actual two-row primitive target \(\mu\mathbf p(w)=0\) and \(d\ne0\). All taps to fifth/sixth/seventh therefore vanish. The first-four strict targets in the invertible \(V\) make the actual eighth duplicate the literal fifth. This rules out repeated and distinct clean eighth without presuming any invariance of the later clean profile.
+
+### Exact replay and scope
+
+At the established split prime \(1000033\), the five simple Gauss residues are \(264181,457184,500017,542850,735853\). The old cubic has its full leading degree at every role, or the exact retained quadratic at \(w=1\). The receiver equations have the stated exact degree/cancellation bounds; the replay checks their full retained leading coefficients and all inversion/multiplication units. Hence the nested old-times-receiver algebra is finite free at the coefficient place. An algebraic multiplication norm unit lifts without reducing any unknown stage or gap. Selecting one nonzero minor per fixed role is legitimate over the entire retained coefficient algebra (the unit norm does not select a single residue root). The receiver degree is zero in the four \(a=w=1\) roles after the two paid factors, explaining 96 rather than 100 detector roles.
+
+Run the [shared checker](sdirk10-five-gauss-width15.py) with `--three-distinct-outsiders-three-early-ap-dirty-fourth-clean-gauss-fifth` and assertions enabled. Independent exact replay exited zero with empty stderr and matched the expected output (SHA-256 `59b081e670063e9e6897c96075a1c75675b8cf8b085cd284fddb49170190ec64`). This is a written proof with an exact replay, not a Lean stage theorem.

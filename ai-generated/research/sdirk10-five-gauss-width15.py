@@ -583,7 +583,35 @@ def clean_same_outsider():
     repeated_late_probes()
     slot45_same_outsider()
 
-if "--clean-same-outsider" in argv[1:]:
+def twice_strict_clean_window():
+    place(2617,(41,1098,1309,1520,2577))
+    counts={3:0,4:0,6:0}
+    products={d:1 for d in counts}
+    for ga in nodes:
+        if ga==half:
+            continue
+        gauss=[q(z*inv(ga)) for z in nodes]
+        mesh=[q(c*ga**j) for j,c in enumerate(P)]
+        for models in (fourth_outside_models(ga),fifth_outside_models(ga)):
+            for model in models:
+                degree=model[0]
+                Q,_=monic_graph(model,mesh)
+                p3=null_model(model)
+                cuts=[]
+                for y in gauss:
+                    E=[]
+                    for j,c in enumerate(p3):
+                        mu2=q(y**(j+2)*inv(j+1)*inv(j+2)-2*y**(j+1)*inv(j+1)+y**j)
+                        E=add(E,scale(c,mu2))
+                    cuts.append(norm(E,Q))
+                products[degree]=q(products[degree]*prod_nonzero(cuts,5))
+                counts[degree]+=1
+    assert counts=={3:12,4:8,6:8}
+    print("Width15 twice-strict clean window: 140 monic Gaussian probes at p2617",products)
+
+if "--twice-strict-clean-window" in argv[1:]:
+    twice_strict_clean_window()
+elif "--clean-same-outsider" in argv[1:]:
     clean_same_outsider()
 elif "--common-reflected-outsider" in argv[1:]:
     common_reflected_outsider()

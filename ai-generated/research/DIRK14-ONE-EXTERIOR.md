@@ -1543,7 +1543,7 @@ Actual divisibility forces every \(R_i=0\). These coefficients have the **exact 
 
 At \(1013\) the degree-75 parameter norm has residue factor degrees \([5,8,8,18,36]\). Using all linear and quadratic moving factors, the remaining factor of degree 3 or 4, when nonconstant, is irreducible because no smaller factors remain. The holder checks the entire monic product in each field; the twenty-four fibres have total dimension 525. It verifies the exact origin-residual resultant unit and that the four divided remainders have gcd one on **each** moving fibre. Thus their ideal is the unit ideal in the residue of the finite-free rank-\(525\cdot27=14175\) algebra. It is already the unit ideal before reduction: its quotient is a finite module over \(\mathbb Z_{(1013)}\) and has zero reduction, so Nakayama applies. An actual parameter/clock/profile would give an evaluation of this quotient into a characteristic-zero field, impossible. There is no selection of an actual tableau's rationals modulo \(1013\), assumed match of characteristic-zero factors, discovered-factor saturation, or ordered old-clock sweep.
 
-The replay is `DIRK14-REVERSE-XI-SEEDLESS-FORWARD-ROW8-REPLAY.py` supplied beside this note. Run it from the repository root with sole argument `ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py` (`85cdf916e0d130e1350ba80f910f553c10897539e80997f29acae269d04f45cd`). It executes the exact supplier in a non-main namespace, changes no existing runner or historical stdout, and checks the actual denominator, paid factor, monic lift dimensions and residual gcds.
+The replay is [row-eight checker](dirk14-reverse-xi-seedless-forward-row8-replay.py). Run it from the repository root with sole argument `ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py` (`85cdf916e0d130e1350ba80f910f553c10897539e80997f29acae269d04f45cd`). It executes the exact supplier in a non-main namespace, accepts the original supplier and its exact additive successor (SHA-256 `cdace60d453c92584ea5aaafe078d95cf3af32377f42ab364bdb1e8570ddaa71`), preserves historical stdout, and checks the actual denominator, paid factor, monic lift dimensions and residual gcds.
 
 From the repository root, run `python -B ai-generated/research/dirk14-reverse-xi-seedless-forward-row8-replay.py ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py`. The independent exact replay checked all 24 moving-clock factors, with residual gcd 1 after the paid factor removal in every case (combined quotient rank 14,175).
 
@@ -1632,3 +1632,76 @@ At each label put \(a_\lambda=\dim K_{+,\lambda}\) and \(b_\lambda=\dim K_{-,\la
  \qquad K_{-,\lambda}+\mathbb R w_\lambda
 \]
 have dimensions \(a_\lambda+1,b_\lambda+1\), and their induced pairing has rank exactly one. Indeed every axis row or column vanishes by true grade pairings (even \(5+6\) is paid), while the indicated mixed read is nonzero. If the ambient local paired dimension is \(n_\lambda\), the \(b_\lambda\)-dimensional kernel in the second subspace lies in the annihilator of the first, so \(n_\lambda\ge1+a_\lambda+b_\lambda\). Summing gives \(11\ge8+2+1=11\). Each local inequality is equality. All these axes have proper labels, so the exterior paired dimension is one. It equals the physical exterior dead count minus one by the actual seam; that count is two. The proper paired dimensions are exactly the actual proper dead counts, proving the stated inventory.
+
+## The two original exterior columns carry opposite strict-tail moments
+
+**Result.** Keep the genuine reverse rank-three \(\Xi\) and forward rank-two fifth-only carrier of the exact-two-exterior census. The actual exterior rows are \(1,j\) at forward clock zero. Their original weighted columns \(b_iA_{i1}\) and \(b_iA_{ij}\), indexed by the eight distinct weighted nodes in the reflected clock \(Y=I-C\), have opposite moments through degree five. Individually their first nonzero moment is either degree three on both or degree five on both. In the former case at least four individually weighted physical rows **strictly after \(j\)** have \(A_{ij}\ne0\); in the latter case at least six do. The second exterior lies at physical \(8\)–\(14\), and at physical \(8\)–\(13\) in the degree-five case. No scan, mirrored rooted order, or exclusion of the remaining two-copy carrier is asserted.
+
+### Original weighted columns, not carried taps
+
+For an exterior row \(a\in\{1,j\}\), use the original scalar functional
+\[
+ M_a(p)=\sum_{\substack{i>a\\ b_i\ne0}}b_iA_{ia}\,p(Y_i).
+\]
+The original reflected word uses \(A^{\mathsf T}\), seed \(b\), and \(Y_i=1-c_i\), with chronological order reversed as usual. Its true scalar defect on \(p\) is
+\[
+ \Delta_-p=A^{\mathsf T}p(Y)b-(Jp)(Y)b,\qquad Jp(X)=\int_0^X p(t)\,dt.
+\]
+At either exterior, \(b_a=0\), so the subtracted scalar model and the current diagonal term are both zero. By actual triangularity, \((\Delta_-p)_a=M_a(p)\). For \(\deg p\le5\), this is a genuine reflected sixth or lower; its total over the two exterior reads is zero by the original equivariant reconstruction. Thus \(M_1(X^r)=-M_j(X^r)\) for \(r=0,\ldots,5\).
+
+Use the true one-block reflected cubic \(d_-=\Delta_-X^2\) and fourth read \(z_-\) from the typed \(\Xi\) carrier. Its head \(u\) and actual first passive \(v\ne u\) are proper moving roots. They do not use the exterior, so cubic concentration and seed normalization can leave the exterior coordinates themselves unchanged. In the scaled normalization \(z_-=u(u-v)Ne_u\) of “Four actual typed reads,” the true \(\Delta_-X^3\) on the off-head coordinates is \((2u-v)z_-/2\), up to its head-axis term, which is zero at the exterior. The existing conditional \(\Xi\) moving half-clock determinant \(\det(2^7Q_{\mathrm{mov}}(A_{\mathrm{mov}}/2))\ne0\) ensures \(v\ne2u\), where \(A_{\mathrm{mov}}\) is the moving-root companion, not the tableau. Both genuine defects of degrees zero and one vanish, and the cubic has only its proper site block. Consequently \(M_j(1)=M_j(X)=M_j(X^2)=0\), and \(M_j(X^3)\ne0\) when \(z_{-,j}\ne0\).
+
+If \(z_{-,j}=0\), both exterior fourth reads are zero, since their true total is zero. The true fifth band \(K_-+z_-\mathcal P_1(Y)\) then pays \(M_j(X^r)=0\) for \(0\le r\le4\). The cyclic case \(F_6^-=K_-+z_-\mathcal P_3(Y)\) of the exact-two proof has nonzero exterior fourth read, so this is its nonzero-pole case. The latter has a genuine sixth \(\zeta\) with nonzero physical read at \(j\) by the full eight-block mixed cofactor against \(z_+\). (In its notation this is exactly the pole \(\beta=1\), using \((Y-\beta)\zeta=\gamma d_-+qz_-\) and \(q\ne0\).) Therefore the actual exterior functional on \(F_6^-\) is nonzero, while it kills \(K_-+z_-\mathcal P_2\). By the already audited through-six cross, the genuine \(\Delta_-(XQ)\), \(Q=X(X-v)(X-w)(X-x)\), is independent of that rank-four space. Its exterior read is thus nonzero. Since \(XQ\) is monic of degree five, all its lower moments just proved zero, \(M_j(X^5)\ne0\).
+
+### Strict chronological consequence
+
+Put \(d=3\) or \(5\) according to the first nonzero moment. At most \(d\) nonzero coefficients on distinct weighted nodes would all vanish by the moments \(0,\ldots,d-1\) and Vandermonde, contrary to \(M_j(X^d)\ne0\). So at least \(d+1\) genuinely weighted strict later taps are needed. If exactly \(d+1\) later weighted nodes are available, every such tap is nonzero, and their weighted values are precisely \(M_j(X^d)/P'(Y_i)\) on those nodes, with \(P\) their monic node polynomial. The analogous first nonzero moment at the literal origin is the negative of the one at \(j\). In addition, on the eight weighted nodes the sum of the two columns is an affine cofactor \((a_0+a_1Y_i)/P_{\rm live}'(Y_i)\) by its six zero moments, where \(P_{\rm live}\) is their monic degree-eight node polynomial. This allows a zero sum vector; no individual sign or generic column independence is assumed.
+
+The paid forward contiguity through its fourth passive puts both proper axes and the four proper passive reads in the actual first seven after counting the literal origin; thus \(j\ge8\). The reflected \(\Xi\) through-six chronology contains only the literal reflected origin and the proper head and four proper passives, so \(j\le14\). In the degree-five case equality \(j=14\) is impossible without any further clock unit. At that slot the actual reflected exterior is seed zero, and the entire strict input of the monic
+\[
+ Q_5=X(X-v)(X-w)(X-x)(X-y)
+\]
+has only its possible head mark: the literal origin and the four genuine earlier passives are roots. The actual head tap is proportional to \(z_{-,j}=0\), with the proportionality denominator \(u(u-v)\ne0\) already paid. The exterior scalar model term is zero as well. Hence the true \(\Delta_-Q_5\) at \(j\) is zero, although it equals \(M_j(X^5)\) by the four lower vanished moments and \(M_j(1)=0\). This proves \(j\le13\) in that case. This last calculation is a genuine whole strict cut; it does not assign a carried head tap to a different physical site in the original weighted column formula.
+
+## The reverse Xi exterior is active in fourth grade
+
+**Result.** In the genuine reverse rank-three \(\Xi\) carrier of the exact-two-exterior census, both actual exterior copies have nonzero reflected fourth reads, the second exterior is at physical \(8,\ldots,13\), and the two original exterior columns have first nonzero weighted moment at degree three (opposite signs at that degree). The reflected first five distinct nonzero seeded passives occupy the contiguous actual chronological rows 3–7. This is not an exclusion of the active two-copy branch, any other rank, or the forward physical-seven mismatch.
+
+### The actual immediate reverse fifth read
+
+Use the already paid carried reflected prefix \(0,u,v,w,x,y\), with actual head \(u\), the four selected proper passives \(R=\{v,w,x,y\}\), and scaled fourth \(z=u(u-v)Ne_u\). The true sixth is detected through these actual six rows by the published through-six \(\Xi\) cross, independent of high opposite support. Let \(p=P_4\) be the anchored quartic fitting the four real passive reads and \(M_4\) the actual affine head-refunded multiplier from the existing “Fit all strict inputs before the genuine fifth” proof. They are \(P_3+\lambda Q,\ M_3+\lambda\kappa_4\), with \(Q=X(X-v)(X-w)(X-x)\) and \(\lambda=(z_y-P_3(y))/Q(y)\). The real head mismatch has coefficient \(\alpha=P_4(u)-z_u\), and \(h=P_4(X)g-z-\alpha e_u\) is zero through the real first six. Its true sixth commutator is identically zero by this cut. On passives its true primitive is
+\[
+                  Nh=g(JP_4)(X)-M_4(X)z .
+\]
+The tracked scalar equations prove this identity without the existence of a sixth-only local axis: that axis was needed by the old application to produce an additional sixth equation, not for this fifth equation.
+
+At chronological row 7, suppose that the carried seed is zero. If \(z\ne0\), the actual first mismatch \(h=-z\) has diagonal zero by the commutator, and its \(Nh\) read is zero. This would give \(M_4(c)=0\). The exact units below exclude it at each moving knot and at numerical reflected exterior one (literal reflected zero has no other copy). If \(z=0\), its whole \(E_5^-\) read is zero, since the true fifth is \(\mathbb R d_-+z\mathcal P_1\) and the scalar seed is zero. The actual strict six have \(E_4^-\) rank six from the five passive scalar cardinals at \(0,R\) and the real cubic head axis. Since \(NE_4^-\subset E_5^-\), its strict taps all vanish, contradicting full \(E_{11}^-\). A seeded repeat of an earlier passive is likewise impossible: first subtract its actual same-clock passive mate by causal similarity, transporting its seed, all word spaces and the quartic comparison and keeping the head axis and the strict six. Neither argument deletes a physical row. A new passive at the head's numerical label is allowed if that label is not already in \(R\).
+
+Thus the row is a new genuine proper seeded passive \(s\), distinct from \(R\). If it matches \(P_4\), then \(M_4(s)P_4(s)-JP_4(s)=0\), an old true matched residual which is a unit on the same complementary cubic. Otherwise its actual diagonal is zero by the commutator and the primitive read is zero, giving \(z_s/g_s=JP_4(s)/M_4(s)\ne0\) by the checked units. Hence this is the actual immediate fifth passive with true zero diagonal. In particular neither exterior is physical14.
+
+### Test only the genuine exterior pole
+
+Let \(Q_5=(X-y)Q\) and take the actual sixth
+\[
+               \eta=\Delta_-Q_5-Q_5(u)Ne_u .
+\]
+On the actual first four passives its input has only the real head mark, which was compensated. At the immediate fifth passive \(s\) the additional nonzero current input is multiplied by its actual zero diagonal. Thus \(\eta/g=-JQ_5\) on precisely these five real reads. Modulo \(\mathbb R d_-+z\mathcal P_2\), this \(\eta\) equals the actual \(\Delta_-(XQ)\); the existing through-six cross proves its independence there.
+
+The cyclic case in the exact-two census already has nonzero exterior fourth. In the remaining pole case \(H=F_6^-+YF_6^-\) has rank six and \(M=\mathbb R d_-+z\mathcal P_3\) has rank five, with \(F_6^-\cap M=\mathbb R d_-+z\mathcal P_2\). Hence this particular \(\eta\notin M\) can be used to read the pole:
+\[
+                 (Y-\beta)\eta=\gamma d_-+Q_3(Y)z,\qquad \deg Q_3\le3 .
+\]
+The coefficient \(\beta\) is independent of the choice of genuine sixth outside \(M\), since shifting any difference in \(F_6^-\cap M\) stays in \(M\). If the exterior fourth read vanishes, the already paid nonzero exterior cofactor implies the genuine sixth \(\eta\) is nonzero there (the subtracted \(z\mathcal P_2\) does not change that exterior read), forcing \(\beta=1\). On the five actual passive reads, where \(d_-=0\), this requires \((r-1)JQ_5(r)/(z_r/g_r)\) to agree with a cubic. Let \(L\) be its cubic interpolant on the actual four \(r\in R\). The real fifth equation would then give
+\[
+                G(s)=0,\qquad
+ G(X)=(X-1)JQ_5(X) M_4(X)-L(X) JP_4(X).
+\]
+No arbitrary clock-role scan, guessed leading coefficient of \(G\), or division by \(\beta-1\) is used.
+
+### Shared exact replay and scope
+
+In the existing degree-75 reverse \(\Xi\) base over \(\mathbb Z_{(1013)}\), reuse its elected unordered \((v,w)\) and tagged \(x\), then the tracked monic ordered pair, fourth-root quartic and true \(z_y\) quadratic. Their full dimension is \(75\cdot2\cdot4\cdot2=1200\); the same monic complementary cubic for \(s\) gives \(3600\). All divisions in \(P_4,M_4,L\) are the paid distinct-clock, true nonzero read and quadratic-leading units from the existing carrier. Verify \(M_4\) at the four actual old clocks and at \(1\), and its norm on the moving complement. Verify \(JP_4\), \(M_4P_4-JP_4\), and \(G\) on the same complement. The complete base residue factor degrees are \([5,8,8,18,36]\), and the five resulting norms of \(G\), one per displayed component, are \([478,385,638,684,138]\). These are multiplication units of the complete residue algebras and lift to the exact finite-free algebras. The procedure needs no reduction of an unknown tableau, or lift of modular factor degrees. The ordinary relation \(\Xi^-=0\), rather than any numerical parameter root, is the one input.
+
+Run `python -B ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py --reverse-exterior-pole` on the exact additive provider postimage. It reuses the same role producer and appends one receipt line. The prior row-eight wrapper accepts both the exact old pinned provider and this exact additive successor, with its legacy receipt unchanged. The first nonzero exterior degree is three by the paired-column chronology proof. No restriction on where the forward physical-seven mismatch goes next is inferred.
+
+The independent replay reproduced stdout SHA-256 `d268895de2a9dc9be6a3627234b9a4f4804d0304ee58382e2dbb85ce5ca046ef`. Both old supplier modes and the old seeded row-eight replay retain their previous output byte-for-byte.

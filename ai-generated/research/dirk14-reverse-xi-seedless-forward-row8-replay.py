@@ -9,10 +9,11 @@ import warnings
 import sympy as S
 
 SUPPLIER_SHA = "85cdf916e0d130e1350ba80f910f553c10897539e80997f29acae269d04f45cd"
+SUPPLIER_EXTERIOR_SHA = "cdace60d453c92584ea5aaafe078d95cf3af32377f42ab364bdb1e8570ddaa71"
 assert len(sys.argv) == 2 or (len(sys.argv) == 3 and sys.argv[2] == "--seeded-row8")
 supplier = Path(sys.argv[1])
 source = supplier.read_bytes()
-assert sha256(source).hexdigest() == SUPPLIER_SHA
+assert sha256(source).hexdigest() in (SUPPLIER_SHA, SUPPLIER_EXTERIOR_SHA)
 G = {"__name__": "_xi_seedless_row8_supplier", "__file__": str(supplier)}
 exec(compile(source, str(supplier), "exec"), G)
 p = 1013

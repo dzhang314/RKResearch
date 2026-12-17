@@ -443,7 +443,7 @@ class Quad:
   iv=B.inv(n)
   return [B.times(iv,B.plus(a[0],B.times(self.s,a[1]))),B.minus(B.zero,B.times(iv,a[1]))]
 
-def conditioned_fifth_axis(K,E,s,m,x,y,old_pols,p,flip):
+def conditioned_fifth_axis(K,E,s,m,x,y,old_pols,p,flip,exterior=None):
  B=Quad(E,E.lift(s),E.lift(m))
  def bl(c):return B.lift(E.lift(c))
  def old(c):
@@ -509,6 +509,27 @@ def conditioned_fifth_axis(K,E,s,m,x,y,old_pols,p,flip):
  f=[E.zero,E.zero,E.zero,E.one]
  for j in (2,1,0):f[j]=E.plus(E.lift(h4[j+1]),E.times([K.zero,K.one],f[j+1]))
  f=[H.lift(B.lift(c)) for c in f]
+ if exterior is not None:
+  assert flip
+  # M4 kills raw/repeated candidates at every proper clock and at
+  # reflected exterior 1. The actual next seeded passive is new.
+  def norm2(a,G):
+   F=G.B
+   return F.plus(F.plus(F.times(a[0],a[0]),F.times(G.s,F.times(a[0],a[1]))),F.times(G.m,F.times(a[1],a[1])))
+  C=np.zeros((K.d,K.d),dtype=np.int64)
+  for j in range(K.d-1):C[j+1,j]=1
+  C[:,-1]=[-a%p for a in K.f[:-1]]
+  def scalar_norm(a):
+   H.inv(a)
+   c=extension_norm(norm2(norm2(a,H),B),E.g,K)
+   return int(det(eval_mat(c,C,p),p))
+  guards=[scalar_norm(evalp(M4,r)) for r in R+[H.one]]
+  guards += [scalar_norm(norm3(P,f)) for P in (M4,JP4,add(mul(M4,P4),JP4,sgn=-1))]
+  # At beta=1, (r-1) JQ5(r)/z_r must be cubic at five real reads.
+  L=interp(R,[H.times(H.times(H.minus(r,H.one),evalp(JQ5,r)),iv) for r,iv in zip(R,iz)])
+  G=add(mul(mul([neg(H.one),H.one],JQ5),M4),mul(L,JP4),sgn=-1)
+  exterior.append([*guards,scalar_norm(norm3(G,f))])
+  return
  for i,t in enumerate(R):
   others=[j for j in range(4) if j!=i]
   nodes=[R[j] for j in others]
@@ -521,7 +542,7 @@ def conditioned_fifth_axis(K,E,s,m,x,y,old_pols,p,flip):
   H.inv(norm3(g,f))
   H.inv(norm3(add(mul(M4,P4),JP4,sgn=-1),f))
 
-def residual_xi_data(f,p,flip,sixth_visible=False):
+def residual_xi_data(f,p,flip,sixth_visible=False,exterior=None):
  K,cf,(x,s,m,F,R)=xi_residue_data(f,p,flip)
  T=pm(F,R,K);h,rem=pd(cf,T,K);assert not rem and len(h)==5
  def neg(t):return K.minus(K.zero,t)
@@ -585,7 +606,7 @@ def residual_xi_data(f,p,flip,sixth_visible=False):
  s0=E.lift(s);m0=E.lift(m)
  norm=E.plus(E.plus(E.times(r0,r0),E.times(s0,E.times(r0,r1))),E.times(m0,E.times(r1,r1)))
  E.inv(norm)
- if sixth_visible:
+ if sixth_visible or exterior is not None:
   # If the true sixth-only local e is zero at all four,
   # Delta(XQ)/z is quadratic and both true diagonal comparisons are available.
   def jx(P):
@@ -619,11 +640,11 @@ def residual_xi_data(f,p,flip,sixth_visible=False):
   r1=E.pe([a[1] if len(a)>1 else K.zero for a in zz],y)
   norm=E.plus(E.plus(E.times(r0,r0),E.times(s0,E.times(r0,r1))),E.times(m0,E.times(r1,r1)))
   E.inv(norm)
-  conditioned_fifth_axis(K,E,s,m,x,y,(Q,JQ,P3,JP3,k4,M3),p,flip)
+  conditioned_fifth_axis(K,E,s,m,x,y,(Q,JQ,P3,JP3,k4,M3),p,flip,exterior)
  return K.d
-def conditional_xi_reads(nn,p,sixth_visible=False):
+def conditional_xi_reads(nn,p,sixth_visible=False,exterior_pole=False):
  z=Symbol("z")
- rec=[]
+ rec=[];exterior=[] if exterior_pole else None
  for flip in (False,True):
   n=nn[2*flip]
   assert len(n)==76 and gcd(n,[i*a%p for i,a in enumerate(n) if i],p)==[1]
@@ -635,7 +656,7 @@ def conditional_xi_reads(nn,p,sixth_visible=False):
   for f,e in fac:
    assert e==1 and f[-1]==1
    product=[int(v) for v in iprod(product,f,p)]
-   degrees.append(residual_xi_data(f,p,flip,sixth_visible))
+   degrees.append(residual_xi_data(f,p,flip,sixth_visible,exterior if flip else None))
   assert product==[a*pow(n[-1],-1,p)%p for a in n]
   rec.append(degrees)
  assert rec==[[1,1,6,9,9,10,12,27],[5,8,8,18,36]]
@@ -643,6 +664,14 @@ def conditional_xi_reads(nn,p,sixth_visible=False):
  if sixth_visible:
   print("Xi high-eight rank-three exclusion:",p,
         [8*sum(a) for a in rec],[64*sum(a) for a in rec],[192*sum(a) for a in rec])
+ if exterior_pole:
+  assert exterior==[[114,114,329,631,292,520,673,832,478],
+                    [136,136,444,155,955,788,36,229,385],
+                    [445,445,814,678,942,853,24,559,638],
+                    [305,305,896,831,878,449,368,259,684],
+                    [114,114,281,438,992,49,942,678,138]]
+  n=sum(rec[1])
+  print("Xi reverse exterior pole and chronological fifth guard:",p,rec[1],[16*n,48*n],exterior)
 
 # Slot-five third-passive alias: the same elected Phi triple and fourth quartic.
 def extension_norm(a,h,B):
@@ -909,9 +938,9 @@ def slot5_alias_theta(p):
 if __name__=="__main__":
  import sys
  opt=sys.argv[1:]
- assert opt in ([],["--eight-rank-three"],["--one-exception"],["--slot5-alias-phi"],["--slot5-alias-jacobi"],["--slot5-alias-theta"])
+ assert opt in ([],["--eight-rank-three"],["--one-exception"],["--slot5-alias-phi"],["--slot5-alias-jacobi"],["--slot5-alias-theta"],["--reverse-exterior-pole"])
  linear,alias=conditional_phi_refunds(nn,p,opt==["--one-exception"],opt==["--slot5-alias-phi"])
- conditional_xi_reads(nn,p,opt==["--eight-rank-three"])
+ conditional_xi_reads(nn,p,opt==["--eight-rank-three"],opt==["--reverse-exterior-pole"])
  if linear:
   assert linear==[199,557]
   print("Phi residual one-exception fourth linear guard:",p,[180,180],linear)

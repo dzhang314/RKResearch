@@ -155,6 +155,183 @@ first), after the three earlier dirty raws needed to enter
 the first such clean read. No scan or broad rank transfer
 is used.
 
+## Zero total dual weights: the affine family of actual dirty taps
+
+**Scope.** Exact real strict width-19 ordinary aligned ERK12, actual
+proper nonlocal mixed 15/16 inlet and its two-escape backward flag,
+whole raw \(F_5\) with \(F_6=F_5+CF_5\) of rank seven, and
+\(U=0\) in the actual clock erosion. Assume **all total numerical
+\(h\)-pools vanish**. This gives a necessary global form for the
+actual dirty-to-living taps and a stronger chronological floor.
+It is not an exclusion of this case or either nonzero-core case.
+
+### Collapse the clean reads, not the dirty clocks
+
+Use the actual forward erosion above, so with \(d\) the
+quadratic defect one may choose a true fifth supplement \(w\) with
+\[
+ F_5=dP_3(C)+\mathbb Rw,\qquad F_6=dP_4(C)+wP_1(C).
+\]
+Indeed the first four marks of \(d\) are independent by \(U=0\), the
+next is outside \(F_5\) by the last erosion drop, and the two actual
+escapes give the displayed rank-seven direct bank. All \(F_6\) is
+raw and \(\tau=F_0(C)\mathbf1-T\) is its terminal marker. The general marker has coefficient \((42b_{19})^{-1}\) at \(T\); the raw marker vanishes at the weighted terminal, where \(F_0(1)=1\), so \(b_{19}=1/42\) here. As in the
+actual seven-Lobatto argument its living sites are literal origin,
+five proper singletons and terminal, and proper 16–18 plus raw15
+are paid by the original inlet donors. Each dirty physical row has
+\(h=0\), and at one numerical clock at most one dirty raw is possible
+by the true local \(W\)-kernel and \(U=0\).
+
+At each of the three distinct proper living 16–18, nonzero physical
+\(h\) and its zero total pool supply a raw with nonzero \(h\) at the
+same label. This raw is clean (\(d=0\)) and reads \(w\ne0\):
+otherwise the full local \(E_5+\mathbb RT\) restriction would
+not separate that raw from the living scalar read. Since \(\tau\)
+is zero there, its affine \(w\)-multiplier in \(F_6\) vanishes
+at all three labels. Thus
+\[
+                        \tau=dQ_4(C),\qquad \deg Q_4\le4 .
+\]
+Every clean preterminal clock is a root of \(F_0=XD_5\).
+All nonzero \(h\) reads are clean (and \(hT=0\)); if they
+occupied at most five numerical labels, \(hP_4\subset L_6\)
+would give a nonzero local row. Thus all six preterminal
+Lobatto labels are active. Zero total \(h\) forces a clean raw
+peer at each. There is at most one **clean** raw at each:
+on two clean raws and the living site the actual features
+would be only the scalar constant and \(w\), violating
+no local \(L_6\). Hence six of the twelve raws are exactly
+these clean peers. The other six are dirty; write \(D\)
+for their set, with mutually distinct numerical clocks
+\(x_j\). Their \(\sigma_j\) are all nonzero: a dirty axis with
+both \(h_j=\sigma_j=0\) would be true \(E_6\), then pure by
+the anchored raw test, then local \(F_5\) and in \(U\).
+**We do not assume a dirty label differs from every clean label.
+In particular a prior dirty raw can share the proper inlet clock.**
+
+### The actual affine kernel on the six dirty columns
+
+Write \(R_i=A_i|_{\rm raw}\) for a true living row's raw
+donor row. Since \(A F_5\subset F_6\) and \(F_6\) is wholly
+raw, \(R_i\) annihilates \(F_5\) on the raw axes. This is
+precisely the restriction of \(L_6=hP_4+\sigma P_1\):
+\(F_5\) embedded on the raw axes is the kernel there, by
+anchored scalar separation and the true \(E_5+\mathbb RT\)
+bank. Therefore on the dirty columns there is an affine
+\(Q_i\) with
+\[
+                         A_{ij}=\sigma_j Q_i(x_j)\quad(j\in D).
+\]
+No \(\sigma\)-pool or replacement coordinate is used; these
+are the individual actual entries on the six distinct
+dirty clocks. The five true \(\sigma C^m d=0\), \(0\le m\le4\),
+give
+\(\sigma_j d_j=\gamma/P_D'(x_j)\), \(\gamma\ne0\), for the
+true dirty hull \(P_D\). In particular
+\((A C^4d)_i=\gamma Q_i'\) on every living row.
+
+The living trace of true \(F_7\) is at most one-dimensional:
+literal-origin read zero and the five actual \(bC^m\) moments
+on the other six distinct live labels give that cap. It is
+spanned by the reads \(\lambda_i=JF_0(c_i)\) of an actual
+pure seventh alias, since \(A F_0(C)\mathbf1=A\tau\),
+\(AT=0\), and \(JF_0(1)=1/42\ne0\). This trace is nonzero
+at each of the six nonorigin lives by the same five
+Vandermonde moments (otherwise at most five would be
+active). Since \(A C^4d\) is actual pure seventh,
+\(Q'_i=S\lambda_i\) for a common scalar \(S\).
+
+A second genuinely paid constraint measures the constant
+part. On any dirty raw column \(j\), alignment and the
+actual low backward rows give
+\[
+ (bY^m A)_j=0,\qquad 0\le m\le3.
+\]
+For \(m=0\) this is \(bA=bY\) and \(b_j=0\).
+For \(m=1,2,3\) the true primitive error
+\(bY^m A-bY^{m+1}/(m+1)\) is in the actual
+\(L_{m+1}=hP_{m-1}\), and both the weighted part and
+\(h_j\) vanish on a dirty raw. Thus for each actual dirty
+column the six-vector \(Q_i(x_j)\) belongs to the live
+null-space of the four weighted moments \(bY^m\)
+(there is zero origin row under strictness). This space
+has exactly dimension two. Its basis is \(\lambda_i\)
+and \(Y_i\lambda_i\), using the five true pure seventh
+moments and their nonzero distinct reads. Comparing one
+dirty column with the common slope proves the actual
+global form
+\[
+ \boxed{\ A_{ij}=\sigma_j\lambda_i(A_0+B_0Y_i+Sx_j),
+      \quad j\in D,\ i\ {\rm nonorigin\ living}.\ }
+\]
+The three constants are shared by all physical rows and
+columns. This is not an arbitrary affine fit on separate
+rows.
+
+### Consequence at both proper lives ahead of the inlet
+
+Write \(\alpha=c_{15}=c_{16}\) in forward clocks and put
+\(G_\alpha(X)=F_0(X)/(X-\alpha)\). Its degree-five actual
+primitive is paid at any living row. For each of the two
+proper living rows \(i\) before original raw15, the only
+possible donors not killed by \(G_\alpha\) are the dirty
+columns: every other clean label is a root of \(G_\alpha\),
+and the two clean \(\alpha\) reads, 15 and 16, are still
+future. (A **dirty** \(\alpha\) read is of course included.)
+Consequently
+\[
+ JG_\alpha(c_i)=\mathcal L_\alpha(Q_i),\qquad
+ \mathcal L_\alpha(Q)=\sum_{j\in D}\sigma_jQ(x_j)G_\alpha(x_j).
+\]
+Any future dirty entry in this sum is genuinely zero by
+strictness. It is the **same** affine functional for the
+two rows, without a division by \(P_D(\alpha)\).
+
+On the fixed proper Lobatto grid the four values of
+\(JG_\alpha(c)\), \(c\ne\alpha\), are nonzero, and
+\(JG_\alpha(c)/JF_0(c)\) are pairwise distinct. They can
+be read at the legal split prime 113 as follows; the
+four normalized values in each row are in increasing
+residue order of \(c\ne\alpha\).
+\[
+\begin{array}{c|r|rrrr|r}
+ \alpha&\prod JG_\alpha&\multicolumn{4}{c|}{JG_\alpha/JF_0}
+       &\prod_{\text{pairs}}\text{difference}\\
+7&27&63&41&2&16&8\\
+21&64&95&76&57&2&8\\
+57&19&111&103&76&41&31\\
+93&28&33&59&103&63&77\\
+107&52&75&33&111&95&33
+\end{array}
+\]
+These are direct integrals of the exact degree-five divided
+polynomials and \(F_0\). The five \(JF_0\) values are
+\(82,50,104,60,75\). All proper roots reduce distinctly,
+with unit leading and simple split roots, so these
+nonzero ratios and contrasts lift. This is only the fixed
+Lobatto comparison, with no variable tableau or dirty-clock scan.
+
+If two dirty slots were still future at either early proper
+life, its affine \(Q_i\) would vanish at both distinct clocks
+and hence identically, contradicting \(JG_\alpha(c_i)\ne0\).
+Thus at least five dirty raws precede each of those two lives.
+If even one dirty slot were still future for the second, its
+clock would be a common root of the two \(Q_i\). Their slopes
+divided by \(\lambda_i\) agree, so the two **affine**
+\(Q_i/\lambda_i\) would be equal (including the possibility
+of zero slope). The common functional would make the
+normalized primitive ratios equal, a contradiction.
+Therefore all six dirties precede the second early proper
+life. The first is at least physical 9 by the earlier
+two-clean-raw floor. The argument also proves \(B_0\ne0\)
+in the global kernel, since otherwise the normalized
+affines would coincide on those two rows.
+
+These are exact chronology and rank necessities, not
+scope closure. No assumption that a dirty raw, a clean
+raw, and a living site must have mutually disjoint
+numerical labels was used.
+
 ## Full-fourth length three with literal third core: first living row is after eight
 
 **Scope.** Use the [proper nonlocal full-fourth length-three transpose gate](ERK12-LENGTH-THREE-STATIONARY-TRANSPOSE.md), and assume the actual \(F_6\) wholly raw and \(F_3=U\). The gate gives two literal raw \(U\) axes; the low-grade detection through physical 3 places them at 2,3. The actual ordinary living grid is the seven-node Lobatto grid with literal origin living (a later numerical zero would give the excluded local contrast). This is a necessary cutoff, not exclusion of later living reads or of the full length-three chart. It does not include a noncore \(F_3\).

@@ -5808,3 +5808,155 @@ Thus these two actual slots include the third off-grid
 label as asserted.
 
 **Exact check.** Run the [distinct-checkpoint replay](erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py) with the first-ten repeated helper as its first argument followed by the same seven providers. The p283 results are `[240, 720]` comparisons and `[187, 3]` products. Prior stdout is byte-identical. Independent stdout SHA-256: `8f8272e25a04283d22f7a9f508872fc6acfec9e8705f2a8bbc70f3646d5627b2`.
+
+
+## First proper ten: the omitted-origin distinct residual fails two actual fifths
+
+**Scope and result.** Keep real strict aligned width-19 ordinary ERK12,
+proper nonlocal/no-local-\(L_6\), the original active mixed 15/16,
+wholly raw \(F_5\), full raw rank-seven \(F_6\), \(U=F_2=\mathbb R d_0\),
+true \(\sigma=h\odot v,\ v=Ad_0\), and zero numerical \(h\)-pools but a
+nonzero numerical \(\sigma\)-pool. Under these hypotheses the first
+proper living stage is at least **11**. This completes just the
+first-proper-ten residual of the verified no-second-\(q_*\) result.
+It neither excludes a later stage nor changes an unrestricted bound.
+
+## The actual early clocks reduced to fixed roles
+
+The preceding floor gives first proper at least ten, and the
+tracked first-ten repeated-checkpoint proof and no-second-\(q_*\)
+proof leave only this first-ten inventory: 13/14 is genuinely
+distinct and mixed, \(e=0\) is omitted by all exterior raws, and
+there are three off-grid exterior doubles. Write \(a,c,u,t,b\)
+for the proper reflected inlet, 13/14 living clock, living 17,
+living 18 and living 10. Put
+\[
+ d=q_*=\frac{aut}{(a-u)(a-t)+ut},\qquad d_f=1-d.
+\]
+This is the already paid real reflected off-grid raw at 13/14.
+In forward clocks the raw doubles are \(z=2q,d_f,S\), where
+\(q=c_3\ne0\), \(z\) is completed at 4/5, and \(S\) is the
+third off-grid label. There is one singleton exterior raw on
+each of the five proper labels. Actual 15 is the singleton at
+\(1-a\). Neither 11 nor 12 may use \(d_f\) by the tracked actual
+\(K\)-cut; neither can use the completed \(z\) or \(1-a\).
+Two proper labels at 11/12 already fail the tracked \(J,G\)
+guard. Thus there are just two cases:
+
+* **Both late raws at \(S\).** The actual seven exterior inputs
+  at 3–9 are the completed \(z\)-pair and five single reads at
+  the forward clocks \(\{1-c,1-u,1-t,1-b,d_f\}\). No value of
+  the unobserved \(S\) is used.
+* **One late raw at \(S\) and one proper raw at \(1-r\).**
+  Here \(r\in\{c,u,t,b\}\). The actual early single reads are on
+  \(\{1-y:y\in\{c,u,t,b\}\setminus\{r\}\}\cup\{d_f,S\}\).
+  The two real 11/12 comparisons \(J(y)=\lambda G(y)\) are
+  earned by the previously verified distinct-raw \(K=0\)
+  compensation, regardless of their physical order.
+
+For the second case, use the same paid \(J,G\) with grid
+\((a,c,d,u,t)\). Both are of degree at most four, both vanish
+at \(a,d\), and
+\(J(Y)=(Y-c)(Y-d)(Y-a)R_1(Y)\) with nonzero affine
+\(R_1\) rooted at \(d\); a common nonzero scale is immaterial.
+At \(c\), \(G(c)=-4R_1(c)M(c)/c\ne0\), since \(c\ne d,0\)
+and \(M(c)\ne0\) by the positive-definite quadratic factor
+\(6c^2-15ac+10a^2\). So \(r=c\) would force \(J(1-S)=0\),
+impossible for the actual distinct off-grid \(1-S\) outside
+\(a,c,d\). For the remaining three \(r\), the polynomial
+\[
+ Q(Y)=\frac{J(Y)G(r)-J(r)G(Y)}{(Y-a)(Y-d)(Y-r)}
+      =\alpha+\beta Y
+\]
+is an exact affine; its three distinct removed factors are
+nonzero at \(1-S\). The actual \(S\) therefore satisfies
+\(\alpha+\beta(1-S)=0\). In the exact check below \(\beta\)
+and every needed clock denominator are units in the selected
+residue place (allowing the known simultaneous proper
+complement). In that place \(S=1+\alpha/\beta\) fixes the
+off-grid role without reducing any tableau coefficient.
+
+## Two genuine fourths clearing the whole row-six prefix
+
+Normalize \(X=C/q\), \(B=A/q\), \(v'=v/(\gamma q^2)\),
+\(\gamma=c_2\ne0\), and write \(x=c_6/q,\ y=c_7/q\).
+The already paid critical front has clock \(1\) at raw3,
+clock \(2\) at 4/5 with unequal actual \(v'\)-reads, and
+\(v'_3=-1/4,\ v'_6=x^2(x-2)/4\) at the fresh raw6. Here
+\(1,x,y\) are distinct and none is \(0\) or \(2\):
+only the \(z\)-double is complete before10 in either
+of the two exact inventories above. Each of \(q,c_6,c_7\)
+is an ordered choice of three among the five early single
+labels, irrespective of 8/9 order.
+
+Let \(F(X)=X^2(X-2)^2\), \(P(X)=X(X-1)(X-2)(X-x)\).
+The genuine fourths \(F(X)\mathbf1-4(X-2)v'\) and
+\(P(X)\mathbf1\), each with its own literal2 correction
+in \(\mathbb R d_0\), vanish through **actual row6**.
+This uses the scores just given at 3 and 6 and masks
+both members of 4/5. Consequently both \(B\)-advances
+are genuine fifths in \(E_5\) clearing through **actual
+row7**, since \(A\) is strictly lower triangular. For
+either scalar polynomial \(f=F,P\) the true fifth has
+actual profile \(Jf(X)+v'R_f(X)+\eta_f w\) off literal2,
+with \(Jf(X)=\int_0^X f\), \(\deg R_f\le2\), by the real
+\(F_5=d_0+v\mathcal P_2+\mathbb Rw\) bank. In this
+paragraph \(Jf\) is the forward primitive, not the reflected
+density function \(J(Y)\) above. The two causal advances
+only need actual columns at grade five; no sixth read
+at raw7 or fitted seventh is used.
+
+The old zero-\(hw\)-pool gauge at omitted origin gives
+\(w\) as one common nonzero multiple of \(D_5(C)\)
+at **every exterior raw**, where \(D_5\) is the proper
+forward Lobatto polynomial. In particular both actual
+reads at \(C=2q\) are equal, nonzero. Their two zero
+fifth reads with unequal \(v'\) give \(R_f(2)=0\),
+and determine the \(w\)-coefficient exactly. Thus put
+\[
+ L_f(Z)=Jf(Z)-Jf(2)\frac{D_5(qZ)}{D_5(2q)},\qquad
+ T_f(y)=(x-y)L_f(1)+(y-1)\frac{L_f(x)}{F(x)}.
+\]
+At actual raw3 and raw6 the zero fifths imply
+\(R_f(1)=4L_f(1)\) and
+\(R_f(x)=-4L_f(x)/[x^2(x-2)]\).
+The linear polynomial \(R_f(Z)/(Z-2)\) is therefore
+\(-4T_f(Z)/(x-1)\). The two actual zero fifth reads at
+raw7, eliminating the same literal \(v'_7\) without
+dividing by it, require
+\[
+                  L_F(y)T_P(y)-L_P(y)T_F(y)=0.              \tag{*}
+\]
+The two displayed divisions are by the real nonzero
+\(D_5(2q)\) and \(F(x)\), not by a tableau tap, a raw7
+state or a guessed scalar leader.
+
+## Exact fixed-role test and lift
+
+At the previous split \(239:\{61,99,120,141,179\}\), use
+the same \(J,G\) and polynomial integration providers.
+For two late raws at \(S\), the clock set used by \((*)\)
+depends only on \(a,\{u,t\}\), not the order of the other
+two proper roles \(c,b\): \(30\cdot(5\cdot4\cdot3)=1800\)
+ordered actual first-three examples. For a mixed late
+pair use all ordered \(a,c,b\), unordered \(u,t\), and
+each \(r=u,t,b\): \(60\cdot3\cdot(5\cdot4\cdot3)=10800\)
+roles. Evaluate the affine \(Q\) at two formal arguments
+away from \(a,d,r\), not at a presumed finite-field raw.
+The known exact simultaneous proper-root complement
+supplies a second place when the direct comparison is
+zero or a denominator is not a unit. All clocks and the
+affine \(S\) are recomputed there, not individually
+complemented by fiat. Because the proper-root sign flip
+is a characteristic-zero automorphism, an exact zero
+would vanish in both role specializations. Every tested
+role has a guarded unit of \((*)\) in one of the two,
+products \([34,182]\) and complement counts \([6,364]\).
+Only the fixed proper algebraic clocks and their earned
+rational functions are specialized.
+
+Run the [final replay](erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py) with the preceding no-second-q-star runner as the first argument and its unchanged eight provider arguments thereafter. The replay pins the predecessor and preserves its entire stdout byte for byte. The only new line is
+\(\texttt{distinct-ten omitted-origin final 239 [1800, 10800] [34, 182] [6, 364]}\).
+Together with the earlier complete first-nine floor,
+first-ten repeated check and two-off-grid distinct check,
+this proves the stated scoped floor eleven.

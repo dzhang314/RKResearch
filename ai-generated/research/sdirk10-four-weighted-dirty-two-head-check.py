@@ -227,7 +227,7 @@ if __import__("sys").argv[1:] == ["--regular-forward-repeat"]:
     repeated_forward_fourth()
 
 
-def _dead_fourth_clean_residue(p):
+def _dead_fourth_clean_residue(p, *, older_star=False):
     inv=lambda a:pow(a%p,-1,p)
     den=lambda j,k:j*inv(k)%p
     def R(A):
@@ -315,6 +315,27 @@ def _dead_fourth_clean_residue(p):
         d=sm(se(m,V),si(se(B,V)))
         f=ap(d,ng(se(U,W)))
         n=ap(sm(se(B,W),d),ng(se(m,W)))
+        if older_star:
+            Us=R([-1,2,-inv(2)])
+            ms=mu(Us)
+            Hs=mu(ms)
+            vf=z
+            f=ap(d,ng(se(Us,W)))
+            Qs=[]
+            xs=(1,1+u,3-u)
+            for x in xs:
+                Li=[1]; di=ev(Us,x)
+                for j in xs:
+                    if j!=x: Li=pm(Li,[-j,1]); di=di*(x-j)%p
+                Qs=ap(Qs,sc(Li,den(ev(Hs,x),di)))
+            Hf=ap(se(Hs,W),ng(sm(d,se(Qs,W))))
+            C=ap(sc(Hf,inv(2)-ev(Us,vf)),sc(sm(d,f),ev(Qs,vf)-2*ev(Hs,vf)))
+            dirty=det([pad(sr([0]*i+C)) for i in range(4)])
+            G=ap(mu([0]+Us),sc(ms,-vf))
+            clean=det([pad(div([0]*i+G,Hs)[1]) for i in range(4)])
+            assert len(Hs)==5 and dirty and clean
+            records.append((u,dirty,clean))
+            continue
         W0=ap(se(H,W),ng(sm(d,se(Q,W))))
         fD=sm(d,f)
         def polynomial_ring_mul(F,G,ab=ap,mb=sm):
@@ -460,3 +481,220 @@ def regular_dead_fourth():
 
 if __import__("sys").argv[1:] == ["--regular-dead-fourth"]:
     regular_dead_fourth()
+
+
+def _older_dead_u_bank(kind,r):
+    h=-2+r+4*r*r-r**3 if kind=="A" else 1
+    t=3*r-2 if kind=="A" else 0
+    return [-2*h+2*t*(1+r),4*h-2*t*(2+r),-h+2*t]
+
+
+def _older_dead_strip(F, guards):
+    for g in guards:
+        if F.is_zero: break
+        assert not g.is_zero
+        d=F.gcd(g)
+        while d.total_degree()>0:
+            F=F.exquo(d)
+            d=F.gcd(g)
+    return F.monic() if not F.is_zero else F
+
+
+def _older_dead_residue(old, equations, ubank, r, V, prime=1019):
+    # Finite old base and finite monic clean quartic. Check every residue factor,
+    # including all factors of a reducible or nonsquarefree old specialization.
+    from sympy.polys.agca.extensions import FiniteExtension
+    from sympy.polys.rings import ring
+    def coeff(c):
+        a,b=c.as_numer_denom()
+        return int(a)*pow(int(b),-1,prime)%prime
+    f0=Poly.from_dict({i:coeff(c) for i,c in old.terms()},r,modulus=prime)
+    assert f0.degree()==old.degree() and f0.LC()==1
+    factors=f0.factor_list()[1]
+    P=[Poly(F,V) for F in equations]
+    for fac,mul in factors:
+        K=FiniteExtension(fac)
+        S,s=ring("s",K)
+        rr=K.generator
+        def ev(F):
+            y=K.zero
+            for c in Poly(F,r).all_coeffs():
+                y=y*rr+K.convert(coeff(c))
+            return y
+        def primitive(A):
+            return sum(S(c/K.convert(i+1))*s**(i+1) for (i,),c in A.items())-A
+        def euclid(A,B):
+            while B:
+                B=B*S(B.LC.inverse())
+                A,B=B,A.rem(B)
+            return A
+        U=sum(S(ev(c))*s**i for i,c in enumerate(ubank))
+        assert U.degree()==2
+        m=primitive(U)
+        H=primitive(m)
+        assert H.degree()==4
+        H=H*S(H.LC.inverse())
+        A=((s-2)*m-U).rem(H)
+        h=H
+        for F in P:
+            d=F.degree()
+            cut=sum(S(ev(F.nth(i)))*(A**i).rem(H)*(m**(d-i)).rem(H) for i in range(d+1))
+            h=euclid(h,cut.rem(H))
+        assert h.degree()==0
+    return len(factors)
+
+
+def _older_dead_first_cases():
+    """Reverse fourth is either the missing dirty label W or the forward fourth."""
+    from sympy import Symbol
+    V=Symbol("V")
+    W=Symbol("W")
+    C=[0]*6
+    ds=[]
+    rings=0
+    for dead,af,ar in product(range(3),"AS","AS"):
+        known=tuple(i for i in range(3) if i!=dead)
+        hf,f,df,fwd=head(af,u)
+        old=[1,1+u,1+2*u if af=="A" else 3-u]
+        for case in (0,1):
+            for pi in permutations(known+(3 if case==0 else 4,)):
+                x=old+[v,W]
+                a,b,c=(x[i] for i in pi)
+                geom=expand(c-2*b+a if ar=="A" else b+c-2*a+2)
+                solve=v if case==0 else W
+                assert geom.coeff(solve)
+                x[3+case]=-geom.subs(solve,0)/geom.coeff(solve)
+                a,b,c=(x[i] for i in pi)
+                r=a-b
+                hr,g,dr,rev=head(ar,r)
+                values=dict(zip(pi,g))
+                j,k=known
+                guards=[a+1,*df,*dr,*f,*g,*(x[i]-x[j] for i,j in combinations(range(4),2))]
+                Bf,mf=fwd(x[3])
+                guards.extend((Bf,mf))
+                P=p(f[j]*values[k]-f[k]*values[j])
+                if case==0:
+                    Q=p(Bf*f[j]*values[3]-2*hf*mf*values[j])
+                    P=P.gcd(Q)
+                else:
+                    guards.extend(x[4]-x[i] for i in known+(3,))
+                if any(expand(g0)==0 for g0 in guards):
+                    C[0]+=1
+                    continue
+                F=_older_dead_strip(P,[p(g0) for g0 in guards if not expand(g0).has(v)])
+                if F.degree()==0:
+                    C[1+case]+=1
+                    continue
+                if case==0:
+                    assert af=="S" and ar=="A" and (dead,pi) in ((1,(3,2,0)),(2,(3,1,0)))
+                    assert F.degree()==3 and p(r**3-3*r*r+1).rem(F).is_zero
+                    assert expand(x[3]-1-2*r)==0 and expand(a-1-2*r)==0
+                    assert p(2*mf-Bf).rem(F).is_zero and p(hf*values[0]-hr*f[0]).rem(F).is_zero
+                    for z in (1,1+r,3-r):
+                        assert p((z-old[0])*(z-old[1])*(z-old[2])).rem(F).is_zero
+                    C[3]+=1
+                elif F.is_zero:
+                    assert dead==0 and (af,ar)==("S","S") and pi in ((4,1,2),(4,2,1))
+                    assert a==3 and expand(r-u)*expand(r+u-2)==0
+                    assert expand(hf*values[j]-hr*f[j])==0
+                    z=V
+                    ku=1+2*u-u*u
+                    bb=lambda z:4*(z-1)+ku*(z-5)
+                    mm=lambda z:-z**3/Rational(6)+3*z*z/Rational(2)-3*z+1
+                    assert expand(bb(z)*mm(4-z)-bb(4-z)*mm(z)-16*(z-2)*(z*z-4*z+ku+2)/3)==0
+                    m=mm(z)
+                    H=Poly(z**4-16*z**3+72*z*z-96*z+24,z)
+                    J=Poly(expand((z-4)*m-(2*z-1-z*z/2)),z)
+                    assert gcd(H,J).degree()==0
+                    C[4]+=1
+                else:
+                    U=_older_dead_u_bank(ar,r)
+                    F=_older_dead_strip(F,[p(U[2])])
+                    if F.degree()==0:
+                        C[2]+=1
+                        continue
+                    Bf,mf=fwd(a+1-V)
+                    Br,mr=rev(V)
+                    cross=expand(Bf*mr*hr*f[j]-Br*mf*hf*values[j])
+                    rings+=_older_dead_residue(F,[cross],U,u,V)
+                    ds.append(F.degree())
+                    C[5]+=1
+    star=_dead_fourth_clean_residue(19,older_star=True)
+    assert star==[(11,8,16),(13,6,10),(17,7,10)]
+    assert sum(C)==144 and C[3:]==[2,2,45]
+    print("Older dead, reverse fourth W or v (guard, heads W/v, shared mirror, continuous star, finite):",C)
+    print("Mirror dirty/clean fifth norms; finite fourth-cross old degree range/factors:",star,(min(ds),max(ds),rings))
+
+
+def _older_dead_with_old_reverse_fourth(dead, af, ar, k, j, pi, r, V):
+    # In forward coordinates a+offset is the literal reverse role; V is its
+    # reflected fourth, belonging to the other known old label j.
+    offsets=(0,-r,-2*r if ar=="A" else r-2)
+    bank=((1,0),(1,1),(1,2) if af=="A" else (3,-1))
+    a0,u0=bank[k]; a1,u1=bank[j]
+    spacing=(V-1-a0+a1+offsets[pi.index(k)])/(u0-u1)
+    x=[a+b*spacing for a,b in bank]
+    a=x[k]-offsets[pi.index(k)]
+    vf=a+offsets[pi.index(3)]
+    W=a+offsets[pi.index(4)]
+    hf,f,df,fwd=head(af,spacing)
+    hr,g,dr,rev=head(ar,r)
+    rr=dict(zip(pi,g))
+    bf,mf=fwd(vf)
+    br,mr=rev(V)
+    guards=(a+1,*df,*dr,*g,*f,bf,mf,br,mr,vf-W,W-x[k],W-x[j],
+            *(z-vf for z in x),*(V-1+o for o in offsets))
+    return bf*f[k]*rr[3]-2*hf*mf*rr[k],br*rr[k]*f[j]-2*hr*mr*f[k],guards
+
+
+def _older_dead_final_cases():
+    """Reverse fourth is an older weighted label; v and W are in the reverse triple."""
+    from sympy import CRootOf, Symbol, resultant
+    from sympy.polys.rings import ring
+    r,V=Symbol("r"),Symbol("V")
+    U=_older_dead_u_bank("A",r)
+    G=Poly(V**4-16*V**3+72*V*V-96*V+24,V,domain=QQ)
+    assert G.is_irreducible
+    K=QQ.algebraic_field(CRootOf(G,0))
+    S,z=ring("z",K)
+    s=K.unit
+    half=K.convert(Rational(1,2))
+    m=-s**3/K.convert(6)+3*s*s*half-3*s+K.one
+    assert m
+    v=S(s-2-(-half*s*s+2*s-K.one)/m)
+    caps=[]
+    factors=0
+    countStar,countAP=0,0
+    for dead,af in product(range(3),"AS"):
+        i0,i1=(i for i in range(3) if i!=dead)
+        for k,j in ((i0,i1),(i1,i0)):
+            for pi in permutations((k,3,4)):
+                P,Q,guards=_older_dead_with_old_reverse_fourth(dead,af,"S",k,j,pi,z,v)
+                assert all(guards) and (P or Q)
+                F=P.gcd(Q)
+                for g in guards:
+                    d=F.gcd(S(g))
+                    while d.degree()>0:
+                        F=F.exquo(d)
+                        d=F.gcd(S(g))
+                assert F.degree()==0
+                countStar+=1
+                P,Q,guards=_older_dead_with_old_reverse_fourth(dead,af,"A",k,j,pi,r,V)
+                assert all(expand(g) for g in guards)
+                gg=[Poly(g,V,r,domain=QQ) for g in guards]
+                P=_older_dead_strip(Poly(P,V,r,domain=QQ),gg)
+                Q=_older_dead_strip(Poly(Q,V,r,domain=QQ),gg)
+                A=_older_dead_strip(Poly(resultant(P.as_expr(),Q.as_expr(),V),r,domain=QQ),
+                    [Poly(g,r,domain=QQ) for g in guards if not expand(g).has(V)]+[Poly(U[2],r,domain=QQ)])
+                assert not A.is_zero and A.degree()>0
+                caps.append(A.degree())
+                factors+=_older_dead_residue(A,[P.as_expr(),Q.as_expr()],U,r,V)
+                countAP+=1
+    assert countStar==countAP==72 and (min(caps),max(caps))==(9,88)
+    print("Older dead, reverse fourth older: reverse STAR exact quartic",countStar)
+    print("Reverse AP old-resultant range, joint p1019 quotient roles and factors:",(min(caps),max(caps)),countAP,factors)
+
+
+if __import__("sys").argv[1:] == ["--regular-older-dead"]:
+    _older_dead_first_cases()
+    _older_dead_final_cases()

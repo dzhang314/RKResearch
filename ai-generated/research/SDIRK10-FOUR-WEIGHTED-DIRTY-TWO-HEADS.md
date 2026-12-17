@@ -273,3 +273,73 @@ Localize at 19. The monic old cubic splits into three distinct roots 11, 13, 17.
 In the dirty-fifth case the padded \((4,3)\) Sylvester map over the one-quartic algebra has seven coefficient columns; use the four-element power basis to test the entire 28-by-28 map in each old component. In the clean-fifth case the cleared cross is checked by its full multiplication determinant in the 16-dimensional double-quartic component. The tuples \((u,\eta,[X^4]R,\det_{28},\det_{16})\) are \((11,6,5,12,18),(13,4,18,12,4),(17,11,8,4,4)\). These are unit-ideal certificates in each actual finite module before arbitrary specialization. In particular, a finite common real root in either chronology would contradict a lifted exact identity; no claim is made about other locations of the dead stage.
 
 Run `python3 -B sdirk10-four-weighted-dirty-two-head-check.py --regular-dead-fourth` exits zero with empty stderr, stdout fed0bada9e382b26c898d957954ba86c8c7507348dfd419057518d9570a20f07. Default, lost-forward-AP and regular-forward-repeat all retain their exact exit/stdout/stderr triples ca10717d…, 86596a60…, 6f6271e7…. No five-Gauss runner change.
+
+
+## Four weighted dirty labels with at least six pools: the older-dead exit
+
+**Result.** A real strict 15-stage SDIRK tableau of ordinary rooted order at least ten cannot have at least six nonzero pooled labels and exactly four weighted dirty labels whose common nonzero defects do not fit a quadratic. This includes cancelling weighted labels. The already audited dead-fourth exclusion and the three older dead positions below exhaust this chart. It does not change the unrestricted real interval 15–17, exclude width sixteen, or treat the quadratic four-label profile or other dirty counts.
+
+Use the previously proved signed census, full regular fresh first four, stage-five/six chronology and dead-fourth exclusion. There are exactly six nonzero pools and one zero individual weight, in physical 1–3. The literal first four are dirty with four distinct clocks. Two of the first three are weighted; the active physical fourth has clock \(v\). The remaining weighted dirty label \(W\) occurs at stage five or six. The active last four have these four distinct weighted dirty labels, once each, with the same defects as their early partners. In particular \(W\) differs from the three known **weighted** labels but may equal the **dead** clock. Stages 7–11 are clean. These are physical, not numerically sorted, statements.
+
+### The same first reverse clean pays the endpoint fourth
+
+Write \(U,T,B,m=\mu U,\eta\) for the true first-three model, nodal cubic, affine primitive row and scale of either actual head, with \(m-BU=\eta T\). In the reverse head the coordinates are reflected by \(\lambda-x\), \(\lambda=1+x_{\rm terminal}\), not by an imposed numerical sort. Its first three are literal AP or STAR, and its fresh dirty fourth at \(V\) has \(B(V)g_4=m(V)\). All these scales and both numerator and denominator at that actual dirty fourth are nonzero by the existing regular fresh proof.
+
+As in the dead-fourth proof, the cubics \(C_3=U+\eta T/B(V)\), \(D_3=XU+V\eta T/B(V)\) interpolate the reflected dirty \(g,xg\) of the four weighted labels. The genuine dual rows \(qC_3(Y)+K/2,\ qD_3(Y)+KY/2\) are supported only on clean sites. Right multiplication by \(L\), after subtracting their scalar adjoint primitives, gives two rows in \(\operatorname{Ann}E_5\), hence zero on clean sites. At physical column 11 only the actual diagonal contributes, all later rows being dirty. At the true first reverse clean \(s=\lambda-x_{11}\), this gives \(\mu C_3(s)=\mu D_3(s)=0\), equivalently
+\[
+          R(s)=\mu^2 U(s)=0,\qquad \mu(XU)(s)=V m(s).
+\]
+The same two equations are available for the forward head if the fifth is clean, using the two true \(E_3\) nulls \(g-C_3(X)\mathbf1,\ Xg-D_3(X)\mathbf1\) and the clean-zero \(F_4\) discrepancy.
+
+The quotient \(V=\mu(XU)(s)/m(s)\) is paid in every actual regular head. In fact \(\mu(XU)=(X-2)m-U-R\). A zero of \(m(s)\) would give \(U(s)=JU(s)=J^2U(s)=0\). Regularity gives \(U_2\ne0\), because otherwise \(\deg(m-BU)\le2\) while \(\eta T\) is cubic. For \(s\ne0\), the other root \(k\) of \(U=U_2(X-s)(X-k)\) must be \(s/3\) from \(JU(s)=0\), giving \(J^2U(s)=U_2s^4/36\ne0\). If \(s=0\), \(U(0)=0\) implies \(T(0)=0\) by \(m-BU=\eta T\), making an actual old dirty \(U\)-read zero, impossible. This guard does not require residue inversion of \(m\).
+
+In the algebra below \(A=(s-2)m(s)-U(s)\). The physical graph is \(V=A/m(s)\). For a polynomial \(F(V)\) we use its own exact padded homogeneous read \(m(s)^{\deg F}F(A/m(s))\), so none of the residue checks has to choose or reduce an unknown actual root.
+
+### Actual shared crosses
+
+Let \(h_F,f_i\) and \(h_R,r_i\) be the already audited head scales and numerators for the literal first three, with actual defects \(f_i/(2h_F)\) and \(r_i/(2h_R)\). The true dirty defect scale is common on all four weighted labels. If \(i,j\) are shared old reads, use \(f_i r_j-f_j r_i=0\). If forward fourth \(v\) is in the reverse triple, use
+\[
+ B_F^\#(v)f_i r_v-2h_F m_F^\#(v)r_i=0 .
+\]
+If reverse fourth \(V\) is another known old forward label \(j\), use
+\[
+ B_R^\#(V)r_i f_j-2h_R m_R^\#(V)f_i=0 .
+\]
+If the fourth is the same weighted label in both directions, use
+\[
+ B_F^\#(\lambda-V)m_R^\#(V)h_Rf_i-
+ B_R^\#(V)m_F^\#(\lambda-V)h_Fr_i=0 .
+\]
+These are literal calibrated scalar comparisons, not reconstruction of a missing stage. Guard deflations in rational or number-field polynomials are only by exact divisors of a proved nonzero quantity: clock differences where the physical labels must differ, nonzero dirty/head numerators and regular scales, and \(\lambda\ne0\). A still-variable guard cannot be deleted from an old-parameter polynomial. In particular the missing \(W\) is **not** tested distinct from the dead old clock.
+
+### Reverse fourth is W or forward fourth
+
+If one of \(W,v\) is reverse fourth, the reverse triple reads both known older weighted labels. The true AP/STAR clock equation solves for the included third label \(v\) or \(W\) affinely. In the first case the known forward fourth value gives its second cross in the old forward spacing \(u\); in the second case the two known older reads give an old polynomial from their proportionality, before imposing the actual same-fourth comparison on the true reverse-clean quartic.
+
+* **Reverse fourth W.** The 72 ordered head choices leave only two head survivors, with forward STAR and reverse AP. They differ only in which of the physical second/third is dead. In both, the reverse spacing \(r\) satisfies \(r^3-3r^2+1=0\) and \(\lambda=2+2r\). The forward fourth is \(v=1+2r\) with actual \(g_4=1/2\), and the common defect scale is one. The forward old clock set is \(1,1+r,3-r\) and the two orientations have the same scalar data. The reverse model is the same symmetric AP model as the dead-fourth proof. Reuse its complete quartic algebra for \(W=\lambda-V,\ d=g_W=m_R(V)/B_R(V)\) at 19 and no other field interpolation.
+
+  In the forward direction now use the STAR \(U_F\), \(m_F,R_F\), \(f=g-U_F(X)\mathbf1\) and the quadratic \(Q_2\) interpolating \(R_F(x_i)/g_i\) at the first three. The true \(N^2f+R_F=G[Q_2+\theta f]\) is the same genuine first-four fit as in the dead-fourth proof; here \(\theta=[2R_F(v)-Q_2(v)]/[1/2-U_F(v)]\). If fifth is dirty, \(N^2f_5=0\), so with \(f_W=d-U_F(W)\) the necessary cleared row is
+  \[
+   (1/2-U_F(v))[R_F(W)-dQ_2(W)]+d f_W[Q_2(v)-2R_F(v)]=0 .
+  \]
+  Its three exact quartic multiplication determinants at 19 are \(8,6,7\). If fifth is clean, its true \(R_F=0,\ \mu(XU_F)-v m_F=0\) have unit multiplication determinants \(16,10,10\) in the separate forward quartic over the same three old roots. Both physical five/six chronologies are covered.
+
+* **Reverse fourth v.** There are 25 direct old-ratio cuts, 45 finite old polynomials and two continuous STAR/STAR cases. In those two the sole dead stage is physical first, \(W=3,\lambda=4\), the reverse spacing is \(u\) or \(2-u\), and the common defect scale is one. The same-fourth equality has the exact numerator \((16/3)(v-2)(v-y)(v-z)\), where \(y,z\) are the true older weighted STAR clocks. Only \(v=2\) is allowed, so the reflected \(V=2\); the fixed STAR quartic and \(\mu[(X-2)U]\) are coprime over \(\mathbb Q\). For each finite old polynomial, the padded same-fourth comparison is a unit in the monic old-times-reverse-quartic algebra at 1019. This directly excludes the role without new fifth or sixth equations.
+
+### Reverse fourth is one of the older weighted labels
+
+The other two possibilities put both \(v,W\) into the actual reverse triple alongside one older weighted label \(k\). Let \(j\) denote the omitted older weighted label. In original coordinates the reverse triple has offsets \(\sigma=(0,-r,-2r)\) for AP or \((0,-r,r-2)\) for STAR from the actual terminal \(a\). Thus \(a=x_k-\sigma_k,\ \lambda=1+a,\ V=1+x_k-x_j-\sigma_k\). Here the subscript on \(\sigma\) is the position of that literal label, and \(x_k-x_j\) is affine in the forward spacing \(u\) with nonzero integer slope. Hence \(u\), the literal \(v\), and the missing \(W\) are affine in \(r,V\) under every actual role. The two shared crosses \(P,Q\) are the forward-fourth and reverse-fourth ones above with the common older \(k\). The count is 72 for each reverse type; \(W\) still may share the dead numerical clock.
+
+* **Reverse STAR.** The first-clean polynomial is the fixed irreducible quartic \(s^4-16s^3+72s^2-96s+24\), up to a constant. In its characteristic-zero number field use the true \(V=A/m\). Both crosses are then univariate in \(r\). Their retained gcds are constant in all 72 roles, after only the exact physical guard divisions above. The field generator is algebraic, not a selected floating real root; irreducibility makes the exact test valid at every actual embedding.
+* **Reverse AP.** Use separate formal \(r,V\) in those same two true crosses. Divide each only by factors of actual nonzero guards. The characteristic-zero Sylvester resultant in \(V\) gives a nonzero old \(r\)-polynomial in every role; remove again only factors of guards depending on \(r\) alone (including the regular nonzero \(U_2(r)\)). This resultant is a necessary relation even if a formal \(V\)-degree drops at a real \(r\), because any finite common actual \(V\) makes the padded Sylvester singular. The retained old degrees are 9–88. Over each old algebra impose the true monic reverse quartic and homogenize **both** crosses with \(V=A/m\). All 72 joint unit-ideal tests pass at 1019. Individual norms are not treated as a common-root condition; the joint test uses the same \(s\) and thus the same actual fourth.
+
+### Why the exact reductions retain every physical root
+
+The finite old polynomials are taken monic, check their reductions have the full degrees at the stated prime, and require the true quartic coefficient \(U_2/12\) to be a unit on every irreducible residue factor of the old base. These are precisely the free old and monic clean-quartic extensions over the prime-local coefficient ring. Coefficients and both padded homogeneous reads are defined before specialization. At every residue old factor the program tests the joint ideal by the exact Euclidean algorithm in the finite coefficient field; modulo a repeated old factor the same maximal ideal criterion applies. A surjective residue multiplication map \((a,b)\mapsto aP+bQ\) therefore has a unit maximal minor over the prime-local base and lifts to an actual unit ideal, or use one multiplication map for the single-cross cases. Neither simplicity of a quartic root nor reduction of the unknown real clock is used. The finite-model proof would still apply at a degree drop of a cross, since its homogeneous degree is fixed before reduction and the old module is finite free independently of those crosses.
+
+The exact residue and replay counts are given below. No proof beyond the stated width-fifteen, at-least-six-pool, four-weighted-dirty nonquadratic chart is included.
+
+
+### Exact reproduction
+
+From the repository root, run `python -B ai-generated/research/sdirk10-four-weighted-dirty-two-head-check.py --regular-older-dead` with assertions enabled. The independent replay verified 144 roles with the reverse fourth at either of the two newly introduced labels, 72 reverse STAR roles with an earlier reverse fourth, and 72 reverse AP roles with an earlier reverse fourth. The last group used 429 irreducible residue factors. The 522-byte stdout SHA-256 is `36df07a64fc3ef3d099b807de85cdbb094aaafbba6fa0a6cb88b1b5098522c01`; the replay exits zero with empty stderr. The original four modes are preserved. This is a written proof with exact arithmetic checks, not a Lean theorem.

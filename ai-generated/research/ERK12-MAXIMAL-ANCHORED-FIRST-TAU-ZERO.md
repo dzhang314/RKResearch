@@ -806,3 +806,89 @@ The true \(D\Omega\in F_8\) clears through13 because \(\Omega\) clears through12
 Together the original and this addendum exclude **any raw13 with a distinct living14** after the distinct fresh raw11/living12 pair in the measured first-\(\tau_9\ne0\), living10, literal-third maximal-nine chart. It does not cover same-clock 11/12, living13, or the genuine raw13/living14 repeat.
 
 Replay the shared scalar elimination from this directory with `python -B erk12-maximal-nine-distinct-three-moments-replay.py`; exact receipt: `13 3 (12, 12, 27, 27) (0, 0)`. The union excludes a raw stage 13 followed by a living stage 14 at a different abscissa, in the stated fresh raw 11 / living 12 branch with distinct abscissae at 11 and 12. It does not exclude a different stage-status pattern.
+
+## Fresh raw eleven and living twelve must have the same abscissa
+
+In the same maximal-nine, literal-third case with first living stage nine and nonzero marker there, suppose stage ten lives and stage eleven is raw. The prior exclusions require eleven to be fresh relative to stages nine and ten and require twelve to live. The following arguments show that eleven and twelve must share their abscissa. If they differ, the raw-stage count and the actual readings at 13 and 14 give distinct or repeated checkpoints. The distinct raw-13 case was proved above. What remains is the repeated raw-13 case and the living-13 continuation, treated below. No claim is made for living eleven, a raw stage ten, or for equal abscissae at eleven and twelve.
+
+### Maximal anchored nine: the repeated raw13/living14 after distinct 11/12
+
+**Scope.** Use real strict width-19 ordinary order-12, the actual aligned proper nonlocal/full-fourth length-three maximal-nine chart with wholly raw fifth, active mixed inlet at 15/16, and literal \(F_3=U\) at 2,3. Keep first nonliteral living at actual9 with \(\tau_9\ne0\), living10, fresh exterior raw11 with \(c_{11}\ne c_{12}\), and living12. Suppose raw13 shares the numerical clock of living14. This is impossible. There are exactly eight exterior raw positions: 19 minus nine anchored positions (counting literal origin even if raw) minus the two literal core positions. Five are at 4–8, then 11 and 13 are raw, and the last is the original raw member of 15/16. Thus 14,17,18 necessarily live. Together with the two verified distinct-checkpoint cuts this excludes **every raw13 in the measured distinct-11/12 branch**, not living13, same-clock 11/12, or unrestricted width 19.
+
+#### Four true scalar moments at the repeated checkpoint
+
+Use the unchanged genuine fresh-raw11 forward model and the original weighted calibration in the preceding three-moment proof. As there, \(\phi=Au,\ \Omega=A\phi\), with scalar models \(f=J(XP)\), \(Jf\), where \(X=C\), \(Jq(X)=\int_0^X q\), and \(f=X^2F\) with \(F\) truly cubic. The distinct actual 11/12 read of \(D\phi=0\) gives \(A_{12,11}=0\) and \(\Omega=0\) through12. Keep the true polynomial identity
+\[
+ Jf+\lambda F_0=\rho f+\mu Qf',\qquad
+ F_0=XD_5,\quad Q=(X-c_9)(X-c_{10}),\quad \mu\ne0 .
+\tag{1}
+\]
+In particular \(Q\) divides \(F\) at two distinct nonzero clocks.
+
+Write \(Y=I-C,\ \beta=bY\), \(p=Y_{15}=Y_{16}\ne0\), and \(z=Y_{13}=Y_{14}\ne p\). The three late inlet moments give the same true \(V=(Y-p)[\beta(Y-p/2)+\theta h]\) supported through14, including a possible numerical unit at 17 and either inlet orientation. Before imposing any tap at 13/14, its actual advances \(S=VA,K=VAA\) stop through13 and12. Their scalar densities are \(\beta L,\beta M\) with corrections in \(hP_2,W\), respectively, where \(L=Y(Y-p)^2/4\), \(M=Y^2(6Y^2-15pY+10p^2)/120\). These are exactly the original calibrated facts **before** the distinct-checkpoint proof used \(A_{14,13}=0\).
+
+Here we do **not** set the same-clock \(A_{14,13}\) to zero. The true pairings
+\[
+ V(Y-z)\Omega=VY(Y-z)\Omega=S(Y-z)\Omega=K\Omega=0
+\]
+are supported zeros: \(\Omega\) clears through12 and all remaining reads of these rows are at \(z\) with the corresponding mark, or absent. The corrections are in \(W\) after these marks (for \(V\) use \(h(Y-p)\) times a polynomial of degree at most two). Thus these are four exact integrals of the scalar \(Jf\), of absolute order at most eleven. The first three densities share \(Y(Y-p)(Y-z)\) and their remaining factors \(Y-p/2,\ Y(Y-p/2),\ Y(Y-p)/4\) span \(P_2\) since \(p\ne0\). Hence the four moment densities may be taken as
+\[
+ Y(Y-p)(Y-z)\cdot(1,Y,Y^2),\qquad YM.
+\tag{2}
+\]
+No assertion of scalar equality of the literal \(\Omega\)-reads is needed.
+
+#### The actual polynomial cases and finite arithmetic
+
+The coefficient matrix of (2) tests \(J(X^{i+2})=X^{i+3}/(i+3)\), \(0\le i\le3\), against these four densities. Clear each of its rows by its constant denominator. If the first three rows are dependent, some nonzero quadratic-or-less \(A_2(Y)\) makes \((Y-p)(Y-z)A_2(Y)\) orthogonal to \(P_3\) for the positive weight \(Y(1-Y)^3\). Such a polynomial, of degree at most four, is proportional to
+\[
+          H(Y)=99Y^4-165Y^3+90Y^2-18Y+1.
+\]
+Indeed \(H\) has those four exact orthogonalities, and a lower-degree polynomial in the kernel is zero by its weighted square. Thus both \(p,z\) would be roots of \(H\).
+
+**\(H(p)\ne0\).** The first three moment rows have rank three, so the actual nonzero \(F\) is proportional to their signed minor vector \(c=(c_0,c_1,c_2,c_3)\), with a harmless common integer content removed. Normalize \(F\) to that vector. The fourth row says \(D(p,z)=0\), where \(D\) is its dot product with \(c\) after removing rational content, a cubic in \(z\). To exploit (1), write \(\mu Q=q_0+q_1X+q_2X^2\) and \(\rho=\rho_0+\rho_1X\). The coefficient of \(X\) gives \(\lambda=-2c_0q_0\). Dividing by \(X^2\) gives a five-by-five coefficient system with columns
+\[
+  F,\quad XF,\quad (f'+2c_0F_0)/X^2,\quad f'/X,\quad f',
+\]
+and right side \(Jf/X^2\). Let \(\delta\) be its determinant and \(n_0,n_1,n_2\) the Cramer numerators for \(q_0,q_1,q_2\). If \(\delta=0\), consistency forces \(n_0=0\). The two \(z\)-resultants of \(D\) with \(\delta,n_0\), after removing exactly the guarded factors \(p^6H(p)^{15}\), have degree 51 and gcd one. Hence \(\delta\ne0\) at the actual pair. As \(q_2=\mu\ne0\), division of \(F\) by its known quadratic factor now requires the exact cleared remainders
+\[
+ r_0=c_0n_2^2-c_2n_0n_2+c_3n_0n_1=0,\qquad
+ r_1=c_1n_2^2-c_2n_1n_2+c_3(n_1^2-n_0n_2)=0 .
+\]
+The two \(z\)-resultants of \(D\) with \(r_0,r_1\), after removing exactly \(p^{12}H(p)^{33}\), have degree 114 and gcd one. All these gcds are exact over \(\mathbb Q\), with a separate degree-preserving check at 17. The fixed padded resultants are necessary at a genuine common root even when a leading coefficient specializes to zero; no leading coefficient in \(z\), or unknown real parameter, was inverted.
+
+**\(H(p)=0\).** The exact polynomial identity modulo \(H(p)\) makes \(D(p,z)\) its leading \(z\)-coefficient times \(H(z)/[99(z-p)]\); that coefficient is coprime to \(H\), so it is nonzero here. Thus \(D=0\) forces \(z\) to be another root of \(H\), and \(z\ne p\) from the actual chronology. At prime 73 the quartic has four simple distinct residues \(24,36,47,65\), with unit leader. All twelve ordered pairs have a unit three-row moment minor, chosen from the **four** rows; this makes its exact kernel vector the normalization of the true \(F\). The same five-by-five Cramer determinant is a unit in every role, and one of the same two cleared remainders is a unit. The two products are \(12,66\). Each root is integral at an extension and the distinct roots stay distinct because the reduction is simple. The selected moment minor inverts only a proved unit, not a clock difference presumed good. This handles all rank-drop possibilities of the original first three rows.
+
+The exact script has no arguments. It prints `17 (51, 51, 114, 114) (0, 0)` and `73 12 (12, 66)`. No tableau coefficient is reduced, and no actual 13/14 retap is removed.
+
+### Maximal nine: the living13 transfer in the distinct fresh 11/12 branch
+
+Keep the exact measured real aligned proper nonlocal/full-fourth length-three maximal-nine scope of the preceding three-moment proof, through fresh raw11 and living12 at distinct clocks \(r=c_{11}\), \(s=c_{12}\). Let actual13 live, at \(x=c_{13}\), so \(x\ne s\). This uses the same exact replays only. It completes the distinct 11/12 branch if the raw13 packets are included. No transfer to \(r=s\), a different first-nonzero-\(\tau\) chronology, or unrestricted width19.
+
+#### The same weighted facts do not require living17
+
+At each of 16–18 the actual \(h\)-read is nonzero: on a living preterminal anchor use the full anchored \(h\)-census, and on any exterior raw the actual \(hw\)-census gives it; the literal core is at 2,3. The mixed inlet at 15/16 retains its two active members and the three distinct labels \(p=Y_{16},u_*=Y_{17},t_*=Y_{18}\). By strictness, \(\beta_{19}=0\) gives \(h_{18}=-\beta_{18}t_*\ne0\), so 18 lives and \(t_*\ne0\). The true \(hP_1Av_0\) barycentric calculation and the two measured \(\beta\)-masks giving \(V,S,K\) and their scalar densities in that proof need only those \(h\)-active reads and nonzero \(t_*\), not that 17 lives. In fact raw17 would give \(\beta_{17}=0\) and hence \(\theta=1-p/(2t_*)=0\); the same \(V\) vanishes strictly after14. This uses the original tableau without any moved stage or changed moment.
+
+#### A distinct actual 14
+
+As in the original proof, the actual \(A_{12,11}=0\) gives \(\Omega=0\) through12 and the genuine eighth kernel through12 has dimension at most one. If \(\Omega_{13}=0\), there is nothing to prove about \(A_{14,13}\): from \(V\) supported through14, \(S=VA\) stops through13 and \(K=VAA\) through12. The three pairings \(S\Omega,\ YS\Omega,\ K\Omega\) are already zero. Their scalar model and the exact three-moment contradiction are unchanged.
+
+Suppose \(\Omega_{13}\ne0\). If \(x\ne r\), the same real eighth read as in the original proof is
+\[
+        (D(X\phi))_{13}=-(x-r)(x-s)\Omega_{13}\ne0
+\]
+and detects the true kernel. If \(x=r\), the actual \(D\phi\)-read at 13 has only the off-clock contribution \((s-r)A_{13,12}f(s)\), since \(\Omega\) clears through12 and \(f(s)\ne0\). Thus \(A_{13,12}=0\), and \(\Omega_{13}=A_{13,11}\phi_{11}\ne0\) keeps the actual same-clock retap. Use \(AN\in F_8\), with \(N=D(Xu)\in F_7\) zero through10, \(N_{11}=-Q(r)\phi_{11}\ne0\), and genuine \(A_{12,11}=0\). This column clears through12 and detects the kernel by
+\[
+                    (AN)_{13}=-Q(r)\Omega_{13}\ne0 .
+\]
+In either case \(D\Omega\in F_8\) clears through13 and is zero. The actual adjacent read at a **distinct** 14 kills \(A_{14,13}\) because \(\Omega_{13}\ne0\). Now \(S,K\) stop through12 and11, respectively; the three genuine pairings with \(\Omega\) and the same already-checked exact contradiction apply.
+
+#### A repeated actual 14 and the union
+
+If 14 repeats living13 it must be raw, because the preterminal living labels are distinct. The eight exterior raws are then 4–8, 11, 14 and the original inlet raw, so 17/18 live. The four true supported marks in the repeated-checkpoint proof above are independent of which of 13/14 is raw: \(V(Y-z),VY(Y-z),S(Y-z),K\) all kill \(\Omega\) for the same reflected shared clock \(z\) and the same true support. That exact case applies without erasing a retap.
+
+Only one exterior raw remains among 13,14,17,18 after the five early raws, raw11, and the inlet raw. Thus either 13 is raw and 14 lives (the two distinct-checkpoint and repeated-checkpoint packets), or 13 lives (the two orientations above). No extra 13/14 inventory remains under these measured **distinct 11/12** assumptions. Same-clock 11/12 remains separate.
+
+### Exact reproduction
+
+From this directory run `python -B erk12-maximal-nine-repeated-four-moments-replay.py` for the repeated checkpoint. It verifies the two degree-51 and two degree-114 projected polynomials and their coprimality, as well as the 12 ordered roles in the separate quartic case. The earlier three-moment replay is unchanged and the living-thirteen deduction needs no additional arithmetic. These are scalar exact checks for a written proof, not a Lean theorem or an unrestricted stage bound.

@@ -169,3 +169,9 @@ onset yields either the repeated fourth read excluded here or the living
 fourth read just excluded. Thus no tableau survives at eight anchored
 sites in the stated aligned proper mixed-inlet, no-local, length-two
 chart. This is not an exclusion of all 19-stage ERK12 tableaux.
+
+## Resolution of the length-two case
+
+The [combined case exclusion](ERK12-ALIGNED-PROPER-NONLOCAL-LENGTH-TWO-CLOSURE.md) rules out every permitted anchored
+count in this exact aligned proper nonlocal length-two case. Other
+flags and inlet configurations are not covered.

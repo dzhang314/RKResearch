@@ -34,9 +34,11 @@ also passes both versions. It now constructs the normalized adjoint,
 establishes the complementary clock and transports actual word defects
 through the weight diagonal. It pairs an original rooted model with a
 normalized reflected word model, including one further reflected
-primitive, without assuming reflected ordinary order. The original
-rooted and reflected low representations still have to be built from
-the common numerical spans and assembled into the mixed pairing rules.
+primitive, without assuming reflected ordinary order. The same file
+checks the actual terminal product and both product reassociation rules.
+The original rooted and reflected low representations still have to
+be built from the common numerical spans and assembled into the mixed
+pairing rules.
 
 
 ## A cyclic fifth in both directions pays ordinary adjoint reflection at width twenty

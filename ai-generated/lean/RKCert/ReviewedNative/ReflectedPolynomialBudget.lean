@@ -3,6 +3,7 @@ public import RKCert.ReviewedNative.ReflectedMoments
 public import RKCert.ReviewedNative.GradedPrimitives
 public import RKCert.ReviewedNative.ACWordComplementaryMoments
 
+import RKCert.ReviewedNative.GradedProducts
 import Mathlib.Algebra.Polynomial.OfFn
 
 @[expose] public section
@@ -71,11 +72,12 @@ theorem reflected_power_mass (ho : HasOrder p A b) (k : ℕ) (pay : k+1 ≤ p) :
     simp only [Nat.cast_add,Nat.cast_one] at low sh ⊢
     linear_combination low - sh + ((k:K)+1)*eq
 
-private theorem mem_rooted_polynomial_model {h : ℕ} {P : K[X]} (dP : P.natDegree ≤ h)
-    {x : ι → K} (hx : x - evalNodes A P ∈ zeroSpace A h) : x ∈ treeSpace A h := by
-  have dz := zeroSpace_le_treeSpace A h hx
+private theorem mem_rooted_polynomial_model {R : Type*} [CommRing R]
+    {T : Matrix ι ι R} {h : ℕ} {P : R[X]} (dP : P.natDegree ≤ h)
+    {x : ι → R} (hx : x - evalNodes T P ∈ zeroSpace T h) : x ∈ treeSpace T h := by
+  have dz := zeroSpace_le_treeSpace T h hx
   simpa only [sub_add_cancel] using
-    (treeSpace A h).add_mem dz (evalNodes_mem_treeSpace A P dP)
+    (treeSpace T h).add_mem dz (evalNodes_mem_treeSpace T P dP)
 
 private theorem rooted_opposite_word_expand {s h ℓ : ℕ}
     {M : Matrix (Fin s) (Fin s) K} {wgt x y : Fin s → K}
@@ -116,6 +118,41 @@ theorem rooted_opposite_word_pair {s h ℓ : ℕ}
   have cost : 0+j.val+h+1 ≤ p := by have := j.isLt; omega
   rw [reflectedStageWeight_row, reflectedProbe_primitive_of_defect ho 0 j.val cost dP hx,
     pow_zero, one_mul]
+
+/-- Multiplying two genuine rooted models adds their grades. The
+forest-factorial cancellations belong to the original paid order. -/
+theorem rooted_polynomial_model_mul {R : Type*} [CommRing R]
+    {T : Matrix ι ι R} {v : ι → R} (ho : HasOrder p T v) {h k : ℕ}
+    {P Q : R[X]} (dP : P.natDegree ≤ h) (dQ : Q.natDegree ≤ k)
+    {x y : ι → R} (hx : x - evalNodes T P ∈ zeroSpace T h)
+    (hy : y - evalNodes T Q ∈ zeroSpace T k) (pay : max h k+1 ≤ p) :
+    x*y - evalNodes T (P*Q) ∈ zeroSpace T (h+k) := by
+  have left := zeroSpace_mul_treeSpace ho (by omega : k+1 ≤ p) hx
+    (mem_rooted_polynomial_model dQ hy)
+  have right := zeroSpace_mul_treeSpace ho (by omega : h+1 ≤ p) hy
+    (evalNodes_mem_treeSpace T P dP)
+  have eval : evalNodes T (P*Q) = evalNodes T P * evalNodes T Q := by
+    funext i
+    simp
+  rw [eval, ← show (x - evalNodes T P)*y + (y - evalNodes T Q)*evalNodes T P =
+      x*y - evalNodes T P * evalNodes T Q by ring]
+  exact (zeroSpace T (h+k)).add_mem left (Nat.add_comm k h ▸ right)
+
+/-- Reassociate actual weighted products, independently of order or
+any model identification. -/
+theorem row_weight_product_assoc {R : Type*} [CommSemiring R] (b x y z : ι → R) :
+    row (diag b z) (x*y) = row (diag b (y*z)) x := by
+  simp only [row_apply, dotProduct, diag_apply, Pi.mul_apply]
+  apply Finset.sum_congr rfl
+  intro i _
+  ring
+
+/-- Moving one product factor to the test preserves the model-pair
+equation. Interchange the two factors for the other orientation. -/
+theorem weighted_polynomial_pair_product_assoc (b x y z : ι → K) (P Q R : K[X]) :
+    (row (diag b z) (x*y) = (primitive ((P*Q)*R)).eval 1) ↔
+      (row (diag b (y*z)) x = (primitive (P*(Q*R))).eval 1) := by
+  rw [row_weight_product_assoc, mul_assoc]
 
 section NormalizedReflection
 
@@ -388,6 +425,22 @@ theorem rooted_normalized_opposite_polynomial_advance_pair {h ℓ : ℕ} {x y : 
   rw [rooted_normalized_opposite_word_advance_pair ho live aligned dP hx w hy pay,
     ← rep, ofFn_eq_sum_monomial, map_sum]
   simp only [primitive_monomial, reflected_monomial_sum]
+
+/-- Concrete terminal product for mixed pairing: both actual factors
+have original rooted models and the actual test has a normalized word
+model. No model at the product grade is assumed on the reflected side. -/
+theorem rooted_normalized_opposite_polynomial_product_pair {h k ℓ : ℕ}
+    {x y z : Fin s → K} (ho : HasOrder p M wgt) (live : ∀ i, wgt i ≠ 0)
+    (aligned : reflectedStageRow M wgt 0 = 0) {P Q R : K[X]}
+    (dP : P.natDegree ≤ h) (dQ : Q.natDegree ≤ k) (dR : R.natDegree ≤ ℓ)
+    (hx : x - evalNodes M P ∈ zeroSpace M h) (hy : y - evalNodes M Q ∈ zeroSpace M k)
+    (hz : z - evalNodes (normalizedReflection M wgt) R ∈
+      acWordZeroSpace (normalizedReflection M wgt) ℓ) (pay : h+k+ℓ+1 ≤ p) :
+    row (diag wgt z) (x*y) = (primitive ((P*Q)*R.comp (1-X))).eval 1 := by
+  rw [mul_comm (P*Q)]
+  exact rooted_normalized_opposite_polynomial_pair ho live aligned
+    (natDegree_mul_le_of_le dP dQ) dR
+    (rooted_polynomial_model_mul ho dP dQ hx hy (by omega)) hz pay
 
 end NormalizedReflection
 

@@ -936,3 +936,48 @@ The four active raw labels at physical14,16,11,12 are distinct and give four lit
 This is exactly the small real two-density determinant in the tracked maximal-nine “Both 11 and 12 raw” consumer: its inputs are these supports, the real quiet-axis zeros at \(x,a\), the four active raw roots, and the true calibration at \(u,t\), all now paid. It uses no maximal-nine literal core or earlier census. Normalize \(a=1\) only in its homogeneous scalar formulas. With \(p=ut\), the paid \(u+t=(3+6p)/4\), \(x=4p/(1+2p)\) give its remaining factor \(-4p(2p-1)(6p^2-5p+2)/(1+2p)^3\). Here \(p\ne0\), \(p=1/2\) would put one of \(u,t\) at the already used \(a=1\), and the quadratic has negative discriminant. All the explicit remaining factors in that determinant are units at the actual roles. This is a contradiction with no new arithmetic.
 
 **Remaining scope.** Actual12, if living, is active and not treated further. If raw, it is active; actual11 may be active living, or quiet living/raw with genuinely equal clock and nonzero adjacent tap. The two active raws are excluded. There is no quiet-raw12 gap and no implication that the true repeated \(A_{14,13}\) vanishes.
+
+## Repeated quiet-eight checkpoint: the equal both-raw pair is impossible
+
+**Scope and result.** Keep the exact quiet eight-anchor \(n=8,s=3\) real strict width-19 ordinary ERK12 repeated-tail chart of the preceding repeated-checkpoint reduction: quiet living13/active raw14 at \(x=q_*\), quiet living15/active raw16 at \(a\), and the true **nonzero \(A_{14,13}\)**. The already paid narrowing makes any surviving **both-raw 11/12** the equal-clock pair with visible-quotient quiet raw11 and active raw12 at \(r=e\), with genuine nonzero \(A_{12,11}\). This excludes that remaining both-raw slice only, hence the whole both-raw option in this exact repeated checkpoint. It does not treat a living among 11/12, distinct 13/14, or unrestricted width.
+
+### Two real rows pay the four fixed shapes
+
+Use the already calibrated \(V_x=V(Y-x)\), \(Z=V_xA=S(Y-x)-K\), \(Q=(Y-x)L-M\), with \(L=Y(Y-a)^2/4\) and \(M=Y^2(6Y^2-15aY+10a^2)/120\). Define \(R^{(1)}=ZA,\ R^{(2)}=[S(Y-x)]A\). Strict support gives \(R^{(1)}_{11}=0\) because \(Z\) stops through11. At literal11 the only possible earlier-input contribution in these backward advances is the actual raw12 tap:
+\[
+ Z_{11}=(V_x)_{12}A_{12,11}\ne0,\qquad
+ R^{(2)}_{11}=(r-x)S_{12}A_{12,11},\qquad
+ R^{(2)}_{11}/Z_{11}=S_{12}/V_{12}=R_1(r)/\theta .
+\]
+Here \((V_x)_{12}=(r-x)(r-a)\theta h_{12}\ne0\) by the actual active distinct raw12 from \(x,a\), with old \(\theta\ne0\).
+
+The true cost-six \(R^{(1)},R^{(2)}\) have scalar densities \(\phi_1=\mathcal I Q,\phi_2=\mathcal I[(Y-x)L]\), where \(\mathcal I P(Y)=Y^{-1}\int_0^Y tP(t)\,dt\), and corrections in \(hP_4+\sigma P_1\). As in the existing density proof, the genuine quiet13/15 zeros on \(Z,R^{(1)},R^{(2)}\) fix the accessor-cancelling affine \(\Lambda_i\) as the interpolant of \(\phi_i/Q\) at \(x,a\), using \(Z=\beta Q+hP_3-s_*\sigma\) and \(Q(x)=-M(x),Q(a)=-M(a)\ne0\). Hence \(R^{(i)}-\Lambda_i Z\) has only \(\beta,h\) parts, both zero at the actual quiet raw11. The literal reads force \(\Lambda_1(r)=0\) and \((\Lambda_2-\Lambda_1)(r)=R_1(r)/\theta\). The second affine interpolates \((\mathcal I M)/Q\).
+
+Normalize the scalar variables by \(a\ne0\), writing \(X=x/a,\ R=r/a\) and dividing the interpolants by \(a\). If \(\kappa_R\) is the slope of \(R_1\), the genuine inlet relation \(3a^2-4a(u+t)+6ut=0\) gives \(\theta/\kappa_R=4(X-1)\); the normalized second right side is \((R-X)/[4(X-1)]\). With \(H_2=6X^2-15X+10\), the two interpolations give
+\[
+ (4X-5)R-6X^2+11X-5=0,\qquad
+ (4X^3-18X^2+25X-10)R+2X^3-3X^2=0 .
+\]
+Only actual units \(X,X-1,H_2\) and rational constants were removed. The cross determinant of these affine equations in \(R\) is
+\((2X-1)(2X^2-6X+5)(6X^2-15X+10)\). Both quadratics are positive over the reals, so \(X=1/2\), and then \(R=-1/3\).
+
+In the original scale, \(R_1(x)=0\) says \([ (a-u)(a-t)+ut]x=aut\). Thus \(x=a/2\) forces \(u+t=a\); the same real inlet equation gives \(ut=a^2/6\). In particular the four true ordinary clocks \(a,x,u,t\) are the roots of
+\[
+                    H_a(Y)=(Y-a)(2Y-a)(6Y^2-6aY+a^2).
+\]
+
+### Two exact ordinary minors already contradict the bank
+
+The actual eight-anchor marker chart has six distinct nonendpoint **ordinary living** clocks, no preterminal numerical endpoint repeat, literal origin and terminal. The known four \(a,x,u,t\) are indeed living clocks: \(x\) is actual quiet13, not an extra raw label adjoined for the calculation. Write \(B,C_*\) for the remaining two ordinary clocks. The monic six-root hull is \(H_a(Y)q_2(Y)/12\), with the actual nonzero monic \(q_2(Y)=(Y-B)(Y-C_*)\).
+
+The polynomials \(Y^{j+1}(1-Y)H_a(Y)q_2(Y)\), \(0\le j\le3\), have degree at most eleven and vanish on every possible nonzero ordinary weight, including both endpoints even if a literal endpoint weight vanishes. Ordinary order twelve makes their integrals zero. Thus the real \(4\times3\) moment matrix
+\[
+                    B_{jk}(a)=\int_0^1Y^{j+k+1}(1-Y)H_a(Y)\,dY,
+                    \qquad 0\le j\le3,\quad 0\le k\le2 ,
+\]
+annihilates the nonzero coefficient vector of \(q_2\). Its two maximal minors on rows \((0,1,2)\) and \((0,2,3)\) must vanish. Every entry has degree at most four in \(a\), hence the minors have degree at most twelve. The sibling expands these moments by \( \int_0^1Y^n(1-Y)dY=1/[(n+1)(n+2)]\) and checks over **\(\mathbb Q[a]\)** that these two degree-twelve polynomials have gcd exactly \(1\). They cannot share the actual \(a\), even over an extension. No clock reduction, finite role search, or sign of tableau weights is used.
+
+Run the [exact checker](erk12-quiet-eight-anchor-repeated-checkpoint-equal-both-raw-closure-replay.py) with `python -B` and no arguments. Independent replay reproduced
+\[
+                \texttt{quiet eight repeated equal both raws [1/2, -1/3] [12, 12] gcd 1}.
+\]

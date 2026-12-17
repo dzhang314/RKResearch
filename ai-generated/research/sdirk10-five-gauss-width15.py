@@ -928,6 +928,73 @@ def three_distinct_three_early_mixed_star_regular():
     print("Old-label 160, simple 320, live 960, clean-fifth first/twice 80 each:",receipts)
 
 
+def three_distinct_three_early_mixed_star_clean_fourth():
+    star_fifth_identities()
+    place(2203,(537,740,1102,1464,1667))
+    U=[q(-1),2,q(-half)]
+    m=mu(U)
+    roots=(959,1664,1792)
+    assert len(set(roots))==3 and scale(m,inv(m[-1]))==mul(mul([-roots[0],1],[-roots[1],1]),[-roots[2],1])
+    receipts=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(g*inv(ga)) for g in nodes]
+        Pg=[q(c*ga**i) for i,c in enumerate(P)]
+        dirty_first,dirty_next,both_first,both_twice,head,basis,cross=[],[],[],[],[],[],[]
+        for v in roots:
+            Pv,Jv=q(ev(Pg,v)),q(ev(U,v))
+            assert Pv and Jv
+            dirty_model=scale(mul([-v,1],U),-1)
+            for s in gs:
+                dirty_first.append(q(ev(mu(dirty_model),s)))
+                for t in gs:
+                    if t!=s:
+                        dirty_next.append(q(ev(mu(mul([-s,1],dirty_model)),t)))
+            # Either the other root of the same monic cubic or the affine fixed phase.
+            for phase,w in [(0,w) for w in roots if w!=v]+[(1,q((3*v-1)*half))]:
+                assert v!=w
+                Pw,Uw=q(ev(Pg,w)),q(ev(U,w))
+                assert Pw
+                Jw=q(Uw-(w-v-2)*phase*ev(m,w))
+                for r in gs:
+                    if r==1:
+                        continue
+                    k=q(4*r-2-r*r)
+                    assert k and q(4-r) not in gs
+                    T=[q(-k-2),q(k+6),q(-5),1]
+                    R=q((w-v)*Jv*Uw)
+                    L=[q(v*ev(T,w)*Jv-w*ev(T,v)*Uw),q(ev(T,v)*Uw-ev(T,w)*Jv)]
+                    model=scale(add(scale(T,R),mul(U,L)),-1)
+                    M1=mu(model)
+                    M2=mu(M1)
+                    for s in gs:
+                        both_first.append(q(ev(M1,s)))
+                        both_twice.append(q(ev(M2,s)))
+                # The same weighted-coefficient Cramer test, now with two old exterior reads.
+                Lq=[q(v*w),q(-v-w),1]
+                Jq=scale([q(w*Jv-v*Jw),q(Jw-Jv)],inv(w-v))
+                models=[Lq,[0]+Lq,[0,0]+Lq,scale(Jq,-1)]
+                W=[q(Pw*ev(mu(f),v)-Pv*ev(mu(f),w)) for f in models]
+                c=[0,0,0,1]
+                def At(s):
+                    return q(Pw*Jv*(v-s)-Pv*Jw*(w-s))
+                for s in gs:
+                    a=[q(ev(f,s)) for f in models]
+                    T=[q(ev(mu(f),s)) for f in models]
+                    head.append(At(s))
+                    basis.append(det([a,c,W,T]))
+                    for t in gs:
+                        if t!=s:
+                            S=[q(ev(mu(f),t)) for f in models]
+                            Da,Dc,Dw,Dt=_binary_next_cross_minors(a,c,W,T,S,det)
+                            cross.append(q(-Dw*At(t)*Da+Dt*(t-s)*Dc))
+        receipts.append(tuple(prod_nonzero(A,k) for A,k in ((dirty_first,15),(dirty_next,60),
+                        (both_first,180),(both_twice,180),(head,45),(basis,45),(cross,180))))
+    print("Width15 three early distinct outsiders, nonzero-kappa clean fourth mixed STAR: p2203")
+    print("Dirty fifth 60/240; both clean 720/720, weighted line/basis/cross 180/180/720:",receipts)
+
+
 def zero_kappa_star_rank_three():
     place(211,(55,82,106,130,157))
     assert pow(2,(p-1)//2,p)==p-1
@@ -1955,6 +2022,10 @@ def three_distinct_three_early_binary_two_dirty_carriers():
     print("AP unequal-h / invisible zero-Kj / visible fifth / visible fourth; STAR visible three phases:",receipts)
 
 
+def _binary_next_cross_minors(at,c,W,T,S,det):
+    return (det([S,c,W,T]),det([at,S,W,T]),det([at,c,S,T]),det([at,c,W,S]))
+
+
 def _binary_three_early_null_tools(K):
     from itertools import permutations
     s,_,_,_,_,iv,*_=K
@@ -2009,10 +2080,7 @@ def _binary_three_early_null_tools(K):
                   fit([ps(a,x) for x,a in zip(roles,heights)],[[]]+moving_h),fit(([],[],js),moving_j)]
         return profiles,list(map(mu,profiles)),[[],[],[],weight]
     def next_cross(at,c,W,T,S,minus_B,dist,product=prod):
-        Da=det([S,c,W,T],product)
-        Dc=det([at,S,W,T],product)
-        Dw=det([at,c,S,T],product)
-        Dt=det([at,c,W,S],product)
+        Da,Dc,Dw,Dt=_binary_next_cross_minors(at,c,W,T,S,lambda M:det(M,product))
         return ap(product((Dw,minus_B,Da)),ps(product((Dt,Dc)),dist))
     return prod,ev,ev_parameter,det,nulls,next_cross
 
@@ -4335,6 +4403,8 @@ elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-nonbinary" in argv[1:]:
     three_distinct_three_early_zero_kappa_nonbinary_ap()
+elif "--three-distinct-outsiders-three-early-nonzero-kappa-clean-fourth-mixed-star" in argv[1:]:
+    three_distinct_three_early_mixed_star_clean_fourth()
 elif "--three-distinct-outsiders-three-early-nonzero-kappa-regular-mixed-star" in argv[1:]:
     three_distinct_three_early_mixed_star_regular()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-two-visible" in argv[1:]:

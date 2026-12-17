@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Forward five-stage obstruction for the width-15, five-Gauss SDIRK10 case."""
+"""Shared five-row obstructions for real width-15 SDIRK10 at five Gauss labels."""
 from fractions import Fraction
+from math import isqrt
+from sys import argv
 
 assert __debug__
 P=(-1,30,-210,560,-630,252)
@@ -18,9 +20,14 @@ inv=lambda a:pow(a%p,-1,p)
 dot=lambda a,b:sum(x*y for x,y in zip(a,b))%p
 trans=lambda A:list(map(list,zip(*A)))
 half=inv(2)
-assert P[-1]%p and half==106 and len(set(nodes))==5
-assert all(a and ev(P,a)%p==0 for a in nodes)
-assert all(ev([j*a for j,a in enumerate(P) if j],x)%p for x in nodes)
+def place(prime,mesh):
+    global p,nodes,half
+    p,nodes=prime,mesh
+    assert p>5 and all(p%d for d in range(2,isqrt(p)+1))
+    half=inv(2)
+    assert P[-1]%p and half in nodes and len(set(nodes))==5
+    assert all(a and q(1-a) in nodes and ev(P,a)%p==0 for a in nodes)
+    assert all(ev([j*a for j,a in enumerate(P) if j],x)%p for x in nodes)
 
 def solve(A,b):
     R=[[q(x) for x in row]+[q(z)] for row,z in zip(A,b)]
@@ -63,16 +70,16 @@ def deflate(f,a):
     assert len(f)==3 and q(ev(f,a))==0
     return [q(f[1]+a*f[2]),f[2]]
 
-rows=[]
-for ga in nodes:
-    if ga==half:
-        continue
-    y=inv(2*ga)
+def fifth_rows(clocks,arithmetic):
+    ga=clocks[0]
+    assert ga and len(set(clocks))==3
+    _,y,z=[q(c*inv(ga)) for c in clocks]
     u=q(y-1)
-    z=q(2*y-1)
     kap=q(1+2*u-u*u)
     H=q(-2+u+4*u*u-u**3)
-    a=q((3*u-2)*inv(H))
+    assert kap and (not arithmetic or H)
+    assert z==q(2*y-1 if arithmetic else 4-y)
+    a=q((3*u-2)*inv(H)) if arithmetic else 0
     t=q(2*u*a)
     G=[q(-1+a*(1+u)),q(2-a*(2+u)),q(-half+a)]
     mu=[q(a-b) for a,b in zip([0]+[q(g*inv(j+1))for j,g in enumerate(G)],G+[0])]
@@ -82,17 +89,20 @@ for ga in nodes:
     assert len(set(v3))==3 and g3[:2]==[half,kap*half%p]
     L3=[[1,0,0,0],[u,1,0,0],[q(z-1-t),t,1,0]]
     xx=[q(x*inv(ga))for x in nodes]
-    assert all(x in xx for x in v3) and all(q(ev(mu,x))for x in xx)
+    assert all(q(ev(mu,x)) for x in xx)
     def h(x):
         return q(1+(x-1)*inv(kap))
     def d(x):
         return q(2*inv(3)*(x+h(x)))
+    output=[]
     for v in xx:
-        if v in v3:
-            continue
         B=q(h(v)-(G[1]+1)-G[2]*d(v))
+        assert B
         gv=q(ev(mu,v)*inv(B))
         assert gv
+        if v in v3:
+            assert gv==g3[v3.index(v)]
+            continue
         strict=solve([[x**k for x in v3]for k in range(3)],
                      [v-1, v*v*half-v+gv, v**3*inv(3)-v*v+d(v)*gv])
         L4=L3+[strict+[1]]
@@ -123,13 +133,68 @@ for ga in nodes:
             r=syl(r0,r1)
             assert r
             vals.append(r)
-        rows.append((ga,v,vals))
+        output.append((ga,v,vals))
 
-assert rows==[
-    (55,13,[52,196,75,158,42]), (55,175,[118,124,98,128,2]),
-    (82,65,[5,162,35,206,37]), (82,128,[181,136,126,51,184]),
-    (130,41,[132,78,128,22,205]), (130,71,[19,101,37,85,141]),
-    (157,61,[58,95,128,59,134]), (157,107,[190,152,133,120,21]),
-]
-print("Width15 five-Gauss: 8 actual forward prefix frames, 40 padded fifth-row determinants")
-print("Gauss roots at p211:", nodes, "; forward prefix/resultant table:", rows)
+    return output
+
+def five_gauss():
+    place(211,(55,82,106,130,157))
+    rows=[]
+    for ga in nodes:
+        if ga!=half:
+            rows.extend(fifth_rows((ga,half,q(1-ga)),True))
+    assert rows==[
+        (55,13,[52,196,75,158,42]), (55,175,[118,124,98,128,2]),
+        (82,65,[5,162,35,206,37]), (82,128,[181,136,126,51,184]),
+        (130,41,[132,78,128,22,205]), (130,71,[19,101,37,85,141]),
+        (157,61,[58,95,128,59,134]), (157,107,[190,152,133,120,21]),
+    ]
+    print("Width15 five-Gauss: 8 actual forward prefix frames, 40 padded fifth-row determinants")
+    print("Gauss roots at p211:", nodes, "; forward prefix/resultant table:", rows)
+
+def early_outsider():
+    place(1579,(403,772,790,808,1177))
+    counts=[]
+    products=[]
+    for arithmetic in (False,True):
+        for missing in range(3):
+            frames=candidates=0
+            product=1
+            for a in nodes:
+                for b in nodes:
+                    if a==b:
+                        continue
+                    # The only three-Gauss arithmetic progression has
+                    # midpoint 1/2 and reflected endpoints.
+                    if arithmetic:
+                        if ((missing==0 and a==half) or
+                            (missing==1 and q(a+b)==1) or
+                            (missing==2 and b==half)):
+                            continue
+                    data=iter((a,b))
+                    clocks=[next(data) if i!=missing else None for i in range(3)]
+                    if arithmetic:
+                        x=(2*a-b,(a+b)*half,2*b-a)[missing]
+                    else:
+                        x=((a+b)*inv(4),4*a-b,4*a-b)[missing]
+                    clocks[missing]=q(x)
+                    assert clocks[missing] not in nodes and clocks[0]
+                    frames+=1
+                    lifted=fifth_rows(clocks,arithmetic)
+                    assert len(lifted)==3
+                    for _,_,r in lifted:
+                        assert len(r)==5
+                        candidates+=len(r)
+                        for item in r:
+                            product=q(product*item)
+            assert (frames,candidates)==((16,240) if arithmetic else (20,300))
+            counts.append((frames,candidates))
+            products.append(product)
+    assert sum(i for i,j in counts)==108 and sum(j for i,j in counts)==1620
+    print("Width15 one early non-Gauss: 108 actual forward triples, 1620 padded fifth-row determinants")
+    print("Gauss roots at p1579:",nodes,"; zero-tap/AP counts and products:",counts,products)
+
+if "--early-outsider" in argv[1:]:
+    early_outsider()
+else:
+    five_gauss()

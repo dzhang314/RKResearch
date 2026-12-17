@@ -1,5 +1,5 @@
 from hashlib import sha256
-from itertools import permutations
+from itertools import combinations, permutations
 from math import prod
 from pathlib import Path
 import sys
@@ -15,6 +15,8 @@ shared = first["old"]
 dens = shared["repeat"]
 inv = lambda x: pow(x % p, -1, p)
 flip = lambda x: (1-x) % p
+poly,integral,det = shared["poly"],shared["integral"],shared["det"]
+forms = first["forms"]
 
 def setup(prime, expected):
     global p, roots, roles
@@ -44,41 +46,62 @@ def primitive_pair(q,x,y,w=D5):
     (l1,t1),(l2,t2) = row(JF),row(JP)
     return l1*t2-l2*t1,t1,t2,l1,l2
 
-class Quad:
-    # Monic S^2 + B*S + C, with coefficient pair (a,b).
-    def __init__(self,a,b=0):
-        self.a,self.b = a%p,b%p
+def add(a,b):
+    return [((a[i] if i<len(a) else 0)+(b[i] if i<len(b) else 0))%p
+            for i in range(max(len(a),len(b)))]
+
+def scale(a,b):
+    return [a*x%p for x in b]
+
+def mul(a,b):
+    f = [0]*(len(a)+len(b)-1)
+    for i,x in enumerate(a):
+        for j,y in enumerate(b):
+            f[i+j] += x*y
+    return [x%p for x in f]
+
+def divide(a,r):
+    # Exact division by Y-r, keeping the degree cap.
+    f = [0]*(len(a)-1)
+    for i in range(len(f)-1,-1,-1):
+        f[i] = (a[i+1]+(r*f[i+1] if i+1<len(f) else 0))%p
+    assert (a[0]+r*f[0])%p==0
+    return f
+
+
+class Monic:
+    # Multiplication modulo the monic polynomial with lower coefficients C.
+    def __init__(self,*a):
+        self.x = [x%p for x in a] + [0]*(len(C)-len(a))
     def __add__(a,b):
-        if not isinstance(b,Quad):
-            b = Quad(b)
-        return Quad(a.a+b.a,a.b+b.b)
+        return Monic(*add(a.x,(b if isinstance(b,Monic) else Monic(b)).x))
     __radd__ = __add__
     def __neg__(a):
-        return Quad(-a.a,-a.b)
+        return Monic(*scale(-1,a.x))
     def __sub__(a,b):
         return a+-b
     def __rsub__(a,b):
         return -a+b
     def __mul__(a,b):
-        if not isinstance(b,Quad):
-            b = Quad(b)
-        z = a.b*b.b
-        return Quad(a.a*b.a-C*z,a.a*b.b+a.b*b.a-B*z)
+        f = mul(a.x,(b if isinstance(b,Monic) else Monic(b)).x)
+        n = len(C)
+        for i in range(len(f)-1,n-1,-1):
+            for j in range(n):
+                f[i-n+j] = (f[i-n+j]-f[i]*C[j])%p
+        return Monic(*f[:n])
     __rmul__ = __mul__
     def __pow__(a,k):
-        out = Quad(1)
+        w = Monic(1)
         for _ in range(k):
-            out = out*a
-        return out
+            w = w*a
+        return w
     def norm(a):
-        return (a.a*a.a-B*a.a*a.b+C*a.b*a.b)%p
+        s = Monic(0,1)
+        return det(list(map(list,zip(*[(a*s**j).x for j in range(len(C))]))))%p
 
-def dforward(a,c,u,t,b,rep):
-    if rep:
-        A,L = shared["affine"](a,c,u,t,b)
-        return (1+A*inv(L))%p if L else None
-    den = (a-u)*(a-t)+u*t
-    return (1-a*u*t*inv(den))%p if den%p else None
+def dforward(a,c,u,t,b):
+    A,L = shared["affine"](a,c,u,t,b)
+    return (1+A*inv(L))%p if L else None
 
 def Tclock(a,c,u,t,b):
     Q,f,g = dens["densities"](a,c)
@@ -88,26 +111,15 @@ def Tclock(a,c,u,t,b):
     R = b*(a-u)*(a-t)+(b-a)*u*t
     return (b1*(l2(b)-R*inv(2*(a-2*u)*(a-2*t)))-b2*l1(b))%p
 
-def weights(a,c,u,t,b,r,df,origin):
-    A = M(a,r)*leg(a)
-    H = M(a,a)*leg(r)
-    E = leg(a)
-    if not origin:
-        A,H,E = A*(1-a),H*(1-r),E*(1-a)
-    if r != b:  # r has two actual zero K reads
-        return A,H
-    d = (1-df)%p
-    j,g,_ = first["forms"](a,c,d,p,(a,c,d,u,t))
-    D = (b-c)*(b-d)
-    R = b*(a-u)*(a-t)+(b-a)*u*t
-    T = R*(2*b-c-d)+D*2*(a-2*u)*(a-2*t)
-    return (g(b)*(R*D*30*b*(b-a)**2*E-T*A),
-            -(g(b)*T+j(b)*(b-a)*R)*H)
+def repeat_weights(a,c,origin):
+    A,H = M(a,c)*leg(a),M(a,a)*leg(c)
+    return (A,H) if origin else ((1-a)*A,(1-c)*H)
 
-def mix(role,rep,kind,ix):
-    global B,C
-    a,c,u,t,b,r = role
-    df = dforward(a,c,u,t,b,rep)
+def mix(role,kind,ix):
+    global C
+    a,c,u,t,b = role
+    df = dforward(a,c,u,t,b)
+    r = c
     if df is None:
         return 0
     f = [(1-z)%p for z in (c,u,t,b) if z!=r]+[df]
@@ -115,7 +127,7 @@ def mix(role,rep,kind,ix):
         return 0
     if not kind:
         return primitive_pair(*(f[j] for j in ix))[0]%p
-    A,H = weights(a,c,u,t,b,r,df,False)
+    A,H = repeat_weights(a,c,False)
     q = f[ix[0]] if kind==1 else None
     def rule(s):
         z = 2*(s if q is None else q)
@@ -133,13 +145,14 @@ def mix(role,rep,kind,ix):
         return (l1 or l2) if ix[1]==ix[2] else d
     if not c2:
         return 0
-    B,C = c1*inv(c2)%p,c0*inv(c2)%p
-    g = [Quad(x) for x in f]+[Quad(0,1)]
+    C = [c0*inv(c2)%p,c1*inv(c2)%p]
+    g = [Monic(x) for x in f]+[Monic(0,1)]
     return primitive_pair(*(g[j] for j in ix))[0].norm()
 
-def represented(role,rep,ix):
-    a,c,u,t,b,r = role
-    df = dforward(a,c,u,t,b,rep)
+def represented(role,ix):
+    a,c,u,t,b = role
+    df = dforward(a,c,u,t,b)
+    r = c
     if df is None:
         return 0
     f = [(1-v)%p for v in (c,u,t,b) if v!=r]+[df,0]
@@ -149,16 +162,16 @@ def represented(role,rep,ix):
     return primitive_pair(q,x,y)[0]%p
 
 def proper_pool(a,c,u,t,b,e,j):
-    df = dforward(a,c,u,t,b,True)
+    df = dforward(a,c,u,t,b)
     if df is None:
         return 0
     f = [(1-v)%p for v in (b,u,t)]+[df]
     w = 2*f[j] if j<4 else (1-e)*inv(2)%p
-    A,H = weights(a,c,u,t,b,c,df,True)
+    A,H = repeat_weights(a,c,True)
     return (A*(c-1+w)*(c-1+df)-H*(a-1+w)*(a-1+df))%p
 
 def exceptional(a,c,u,t,b,E,ix):
-    df = dforward(a,c,u,t,b,True)
+    df = dforward(a,c,u,t,b)
     if df is None:
         return 0
     e,m = (1-E)%p,c if E==a else a
@@ -211,14 +224,14 @@ assert receipt("first-eleven repeated cutoff",[
 ]) == [(60,141,0),(180,168,1)]
 
 def rmod(kind):
-    return [(rr+(rr[1],),ix) for rr in roles for ix in tri
+    return [(rr,ix) for rr in roles for ix in tri
             if ((1+int(ix[0]==4)) if 4 in ix else 0)==kind]
 def zrep(zero):
-    return [(rr+(rr[1],),ix) for rr in roles for ix in tri
+    return [(rr,ix) for rr in roles for ix in tri
             if 4 not in ix[:2] and (ix[2]==4)==zero]
 assert receipt("first-eleven repeated e0",[
-    *[(rmod(j),lambda rr,ix,j=j:mix(rr,True,j,ix)) for j in (0,1)],
-    *[(zrep(j),lambda rr,ix:represented(rr,True,ix)) for j in (False,True)],
+    *[(rmod(j),lambda rr,ix,j=j:mix(rr,j,ix)) for j in (0,1)],
+    *[(zrep(j),lambda rr,ix:represented(rr,ix)) for j in (False,True)],
 ]) == [(1440,68,40),(1440,24,58),(1440,68,40),(720,40,18)]
 
 def ep(zero):
@@ -230,40 +243,100 @@ assert receipt("first-eleven repeated proper e",[
     *[(ep(j),lambda rr,ix:exceptional(*rr,ix)) for j in (False,True)],
 ]) == [(900,126,3),(7200,83,212),(2400,219,58)]
 
-def distinct0(twelve_is_proper,zero):
-    return [(rr+(rr[i] if i is not None else None,),ix)
-            for rr in roles for i in ((1,2,3,4) if twelve_is_proper else (None,))
-            for ix in (tri if twelve_is_proper else wide)
-            if (4 if twelve_is_proper else 5) not in ix[:2]
-            and (ix[2]==(4 if twelve_is_proper else 5))==zero]
-assert receipt("first-eleven distinct represented origin",[
-    (distinct0(j,k),lambda rr,ix:represented(rr,False,ix))
-    for j in (False,True) for k in (False,True)
-]) == [(3600,8,12),(1200,18,0),(5760,204,24),(2880,110,0)]
-
 setup(283,[69,106,142,178,215])
 assert receipt("first-eleven repeated omitted quadratic",[
-    (rmod(2),lambda rr,ix:mix(rr,True,2,ix)),
+    (rmod(2),lambda rr,ix:mix(rr,2,ix)),
 ]) == [(720,6,44)]
 
-def modr(kind,same):
-    return [(rr+(rr[i],),ix) for rr in roles
-            for i in ((4,) if same else (1,2,3)) for ix in tri if
-            4 in ix and (1+int(ix[0]==4))==kind]
-assert receipt("first-eleven distinct omitted proper twelve",[
-    (modr(j,k),lambda rr,ix,j=j:mix(rr,False,j,ix))
-    for k in (False,True) for j in (1,2)
-]) == [(4320,89,96),(2160,158,44),(1440,51,16),(720,264,44)]
+setup(239,[61,99,120,141,179])
+assert receipt("first-eleven completed six-seven",[
+    ([(rr,(k,4,4)) for rr in roles for k in range(4)],lambda rr,ix:mix(rr,1,ix)),
+]) == [(240,157,7)]
 
-def equal67(rep,kind):
-    return [(rr+(rr[i],),(k,4,4)) for rr in roles
-            for i in ((1,) if rep else ((4,) if kind else (1,2,3))) for k in range(4)]
-for prime,sp,rep,expect in (
-    (239,[61,99,120,141,179],True,[(240,157,7)]),
-    (283,[69,106,142,178,215],False,[(720,257,10),(240,25,2)]),
-):
-    setup(prime,sp)
-    r = receipt("first-eleven completed six-seven",[
-        (equal67(rep,j),lambda rr,ix:mix(rr,rep,1,ix))
-        for j in ((False,) if rep else (False,True))])
-    assert r==expect
+L = lambda y,a:30*y*(y-a)**2%p  # 120 times L
+bw = lambda y:y*inv(leg(y)**2)%p  # beta up to a common factor
+
+def event(a,c,u,t,b):
+    m = (a-u)*(a-t)+u*t
+    d = a*u*t*inv(m)%p
+    if d in roots:
+        raise ValueError("residue clock collision")
+    R = lambda y:(m*y-a*u*t)%p
+    Pp = lambda y:prod(y-v for v in (a,b,c,u,t,d) if v!=y)%p
+    k = lambda y:-120*M(a,y)*(y-a)*R(y)*inv(L(y,a)*Pp(y))%p
+    def card(y,x):
+        # Primitive at 1-x of the physical y living cardinal.
+        w = (1-y)%p
+        other = (0,*((1-v)%p for v in roots if v!=y))
+        return integral(poly(other),(1-x)%p)*inv(prod(w-v for v in other))%p
+    J,G,_ = forms(a,c,d,p,(a,c,d,u,t))
+    return m,d,R,Pp,k,card,J,G
+
+def compact(role,rj):
+    a,c,u,t,b = role
+    m,d,R,Pp,k,card,J,G = event(*role)
+    r = role[rj]
+    t1 = {y:card(y,b)*inv(bw(y)*M(a,y))%p for y in roots}
+    Z = {y:k(y) for y in (c,u,t) if y!=r}
+    if r!=b:
+        A = (b-c)*(b-d)*L(b,a)*G(r)+J(r)*(b-a)*M(a,b)
+        B = J(r)*G(b)-J(b)*G(r)
+        Z[b] = M(a,b)*B*inv(A*Pp(b))%p
+        Z[r] = sum((a-y)*z for y,z in Z.items())*inv(r-a)%p
+        Z[a] = -sum(Z.values())%p
+        return sum(t1[y]*z for y,z in Z.items())%p
+    Z[a] = sum((b-y)*z for y,z in Z.items())*inv(a-b)%p
+    t2 = {y:card(y,c)*inv(bw(y)*M(a,y))%p for y in roots}
+    Vc = bw(c)*((c-a)*(c-a*inv(2))-2*(a-2*u)*(a-2*t)*L(c,a)*inv(120*R(c)))%p
+    q = 120*(b-c)*(c-d)*Vc
+    def row(D):
+        return (sum(t1[y]*z for y,z in D.items())%p,
+                (q*sum(t2[y]*z for y,z in D.items())-(b-d)*sum(D.values()))%p)
+    e,f = row(Z)
+    g,h = row({b:bw(b)*M(a,b)%p})
+    return (e*h-f*g)%p
+
+def cubic(role):
+    a,c,u,t,b = role
+    m,d,R,Pp,k,card,J,G = event(*role)
+    scaleG = 4*R(a)*M(a,a)*inv(a*prod(a-y for y in (c,d,u,t)))%p
+    J2 = scale(120*m,poly((c,d)))
+    G2 = divide(add(scale(-4*m,[0,10*a*a,-15*a,6]),scale(scaleG,poly((c,u,t)))),a)
+    A = add(scale((b-c)*(b-d)*L(b,a),G2),scale((b-a)*M(a,b),J2))
+    B = scale(-M(a,b)*inv(Pp(b)),divide(add(scale(G(b),J2),scale(-J(b),G2)),b))
+    C3 = (c,u,t)
+    T = {y:card(y,b)*inv(bw(y)*M(a,y))%p for y in roots}
+    def polar(x,y):
+        return (y-x)*((x-a)*(T[y]-T[a])-(y-a)*(T[x]-T[a]))%p
+    out = [0]*4
+    for y in C3:
+        q = poly(tuple(z for z in C3 if z!=y))
+        out = add(out,scale(polar(b,y)*k(y),mul(B,q)))
+    for y,z in combinations(C3,2):
+        r = next(w for w in C3 if w not in (y,z))
+        out = add(out,scale(polar(y,z)*k(y)*k(z),mul(A,[r,-1])))
+    return d,out
+
+def rvalue(role,ej):
+    _,f = cubic(role)
+    y = 1 if ej is None else (1+role[ej])*inv(2)%p
+    return sum(a*y**j for j,a in enumerate(f))%p
+
+def rnorm(role,inds):
+    global C
+    d,f = cubic(role)
+    C = scale(inv(f[3]),f[:3])
+    W = [Monic(1-x) for x in (*role[1:],d)] + [1-Monic(0,1)]
+    return primitive_pair(*(W[j] for j in inds))[0].norm()
+
+assert receipt("first-eleven distinct supported fixed",[
+    ([(rr,j) for rr in roles for j in (1,2,3)],compact),
+    ([(rr,4) for rr in roles],compact),
+    ([(rr,None) for rr in roles],rvalue),
+    ([(rr,j) for rr in roles for j in (1,2,3,4)],rvalue),
+]) == [(180,173,1),(60,52,0),(60,115,3),(240,16,3)]
+
+inds = [j for j in permutations(range(6),3) if 5 in j]
+assert receipt("first-eleven distinct supported cubic",[
+    ([(rr,j) for rr in roles for j in inds],rnorm),
+]) == [(3600,60,168)]

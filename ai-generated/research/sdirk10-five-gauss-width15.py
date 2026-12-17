@@ -780,7 +780,54 @@ def star_mixed_early_outsiders():
     print("Width15 two early distinct outsiders, mixed STAR counts",counts)
     print("Exact cubic/graph, one-strict and twice-strict products at p2617",products)
 
-if "--star-mixed-early-outsiders" in argv[1:]:
+def zero_kappa_star_rank_three():
+    place(211,(55,82,106,130,157))
+    assert pow(2,(p-1)//2,p)==p-1
+    T=[-2,6,-5,1]
+    y,z=(2,1),(2,q(-1)) # two conjugate roots in theta^2=2
+    hy,hz=(half,half),(half,q(-half))
+    def quad_mul(a,b):
+        return q(a[0]*b[0]+2*a[1]*b[1]),q(a[0]*b[1]+a[1]*b[0])
+    def quad_prod(factors):
+        out=(1,0)
+        for a in factors:
+            out=quad_mul(out,a)
+        return out
+    def quad_poly(f,t):
+        out=(0,0)
+        for a in reversed(f):
+            c,d=quad_mul(out,t)
+            out=(q(c+a),d)
+        return out
+
+    receipt=[]
+    for ga in nodes:
+        gauss=[q(r*inv(ga)) for r in nodes]
+        mesh=[q(c*ga**j) for j,c in enumerate(P)]
+        Py,Pz=quad_poly(mesh,y),quad_poly(mesh,z)
+        assert Py!=(0,0) and Pz!=(0,0)
+        cross=[]
+        for j,a in enumerate(gauss):
+            for b in gauss[j+1:]:
+                c0,d0=quad_prod((Py,hz,(z[0]-a,z[1]),(z[0]-b,z[1])))
+                c1,d1=quad_prod((Pz,hy,(y[0]-a,y[1]),(y[0]-b,y[1])))
+                cross.append(q((c0-c1)**2-2*(d0-d1)**2))
+        first,second=[],[]
+        for a in gauss:
+            if a==1:
+                continue
+            first.append(q(ev(mu(T),a)))
+            for b in gauss:
+                if b not in (1,a):
+                    second.append(q(ev(mu(mul(T,[-a,1])),b)))
+        receipt.append(tuple(prod_nonzero(vals,n) for vals,n in
+                             ((cross,10),(first,4),(second,12))))
+    assert len(receipt)==5
+    print("Width15 zero-kappa STAR rank three: 50/20/60 at p211",receipt)
+
+if "--zero-kappa-star-rank-three" in argv[1:]:
+    zero_kappa_star_rank_three()
+elif "--star-mixed-early-outsiders" in argv[1:]:
     star_mixed_early_outsiders()
 elif "--star-two-early-outsiders" in argv[1:]:
     star_two_early_outsiders()

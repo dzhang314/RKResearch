@@ -998,3 +998,76 @@ The six distinct local tests of the opposite cubic are nonzero and independent o
 Take any actual opposite sixth \(f\). The four moments \(6+(4+j)\le13,\ 0\le j\le3\), separate the four local \(Z^\flat,f\) pairings. The single local \(d,f\) test is also zero already at \(3+6\). Hence the opposite sixth lies in the invariant six-dimensional \(B^\perp\). Its first clock enlargement lies there and genuinely grows, so fills it. If the opposite side is forward, this enlargement is already the actual subspace in the \(D_+\) hyperplane, contained in the actual \(F_7^+\). If it is reflected, the actual \(F_6^-+YF_6^-\subset F_7^-\) has zero exterior total and is precisely the \(\iota\)-lift of this projected enlargement; equivariance makes the lifted space invariant. In neither case is an arbitrary leaking reflected seventh shifted or lifted. We have constructed an invariant enlargement between the actual sixth and seventh, contrary to the shared \(j=6,r=3\) guard in DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md, §3 (the actual gain is only two).
 
 The local occupancy sum is at most eleven and neither cubic is zero. For opposite six the possible other supports are therefore at most five; one is just excluded, two and three fail the true two-fourth/global-three tests at forced fifth rank three, and five is excluded by the leaking seam. For opposite seven the conditional fourth-typed result already excludes one, the unconditional three-axis result forces the other fifth rank at most three, and the same two-/three-block tests apply. The other support is therefore exactly four in each case, not asserted feasible.
+
+## Eight opposite cubic blocks also rule out the exceptional rank-three fifth
+
+**Result.** In real ordinary order-fourteen width-twenty DIRK with twelve dead output weights and exactly one numerical exterior abscissa in the unpinned terminal family, eight cubic blocks in either word orientation force the opposite actual fifth to have rank **four**, at every admissible terminal parameter. The remaining opposite rank-four carriers are not excluded here. This supplements the four-read conditional \(\Xi\) packet and the no-replay exclusions opposite six and seven.
+
+### A sixth already detected at the actual sixth row
+
+Assume the low side has fifth rank three. The eleven-dimensional occupancy sum bounds its cubic support by three; the actual cubic is nonzero, and the already cleared true two-fourth-axis and global-three tests leave **one** cubic block. Use the four-read \(\Xi\) proof in the carried word \((X,N,g)\): literal zero, actual head \(u\), and four distinct nonzero seeded passives \(v,w,x,y\) are the first six actual chronological rows. The genuine fourth \(Z=N e_u\) is nonzero at each passive; \(e_u\) is the particular head coordinate. Set \(a=u(u-v)\), \(z=aZ\), \(q=X(X-v)(X-w)\), \(Q=(X-x)q\), and write \(P_3\) for the earlier anchored cubic fit **scaled by \(a\)**. The actual \(Q,Nz\) equations at \(y\), with the seed normalized to one, are
+\[
+                 \kappa_4(y)z_y+Q(y)\delta=JQ(y),\qquad
+                 \delta(z_y-P_3(y))=M_3(y)z_y-JP_3(y).
+\]
+Here \(\kappa_4=k_4/a\) is the paid affine head refund; \(M_3=M+\lambda k/a\) if \(P_3=aP+\lambda q\) in the original typed notation. Both equations came from the true cut and retain the same actual diagonal.
+
+The true sixth has rank five already on this prefix. Otherwise its restriction equals the rank-four \(\mathbb R d+z\mathcal P_2\) there. The genuine \(\Delta(XQ)\), of grade six, has only the head and actual current marked inputs on this cut. Thus its head-refunded quadratic \(\kappa'_5\) is determined by its reads \(J(XQ)/z\) at \(v,w,x\). Subtract \(y\) times the \(Q\)-equation to obtain \(D z_y=B\), where \(D=\kappa'_5-X\kappa_4,\ B=J(XQ)-XJQ\), evaluated at \(y\). The two displayed equations then force
+\[
+ (JQ\,D-\kappa_4B)(B-P_3D)-QD(M_3B-JP_3D)=0
+ \quad\text{at }y .
+\]
+The same conditional quartic and ordered-pair algebra as in the four-read packet makes this polynomial a unit on every role. No division by \(D,z_y,\delta\) is performed. Thus actual sixth restriction through row six is injective. This particular prefix conclusion only uses the one-block rank-three flag, not eight opposite blocks.
+
+### Eight block tests earn a real sixth-only local axis
+
+In the paid eleven-dimensional seam let \(\Pi\) be the eight independent high cubic local tests on the low side. The original low cubic has zero local pairings by eight genuine mixed moments. The grade-four \(z\) has seven moments, so \(\Pi z\) is a constant cofactor vector or zero. It cannot be zero: the whole clock hull of \(d,z\), of rank at least five by the four real passives, would fit into the invariant kernel of rank three. Thus the image has all eight components. The true \(F_5,F_6,H_7=F_6+XF_6\) have respective image ranks \(2,3,4\) from the shifts of \(z\) and the genuine mixed moment bounds. Here \(H_7\) has rank six in both orientations by the already paid leaking seam. The forward lift is inside the actual dead literal-origin-zero hyperplane; the reflected lift of \(F_6^-+YF_6^-\) uses only the equivariant zero-exterior-total cardinal reconstruction. Hence
+\[
+ K=F_6\cap\ker\Pi=H_7\cap\ker\Pi,\qquad
+ \dim K=2,\qquad F_6=K+z\mathcal P_2
+\]
+hold for actual profiles, with \(K\) invariant. Its intersection with \(F_5\) is exactly the cubic line. Choose its other clock eigenaxis \(e\) (subtract the true head value by the cubic if necessary). Injectivity just proved makes \(e\) nonzero at one of the four actual passives \(v,w,x,y\), because its real head value is zero and the literal origin is pure-zero. Since those clocks are distinct, this is exactly one selected read; call its clock \(t\). Concentrate \(e\) at that physical row, without deleting any row, by its causal same-clock differences. The first six chronological rows, the head axis, \(z=N(ae_u)\) as a carried column and every true word grade are preserved. The other actual sixth-only marks are now zero away from that one physical row. At least five of the original seven moving seeded labels remain untouched since only the head/axis clock labels are affected. Thus the first fifth distinct nonzero seeded passive \(s\) exists and is moving: the unique forward unit is terminal, and the reflected exterior unit has seed zero throughout. Head-clock aliases remain allowed at different physical sites.
+
+### Fit all strict inputs before the genuine fifth
+
+The two real equations at \(y\) give the quadratic in its scaled read \(z_y\),
+\[
+        [JQ(y)-\kappa_4(y)z_y][z_y-P_3(y)]
+            -Q(y)\,[M_3(y)z_y-JP_3(y)]=0 .
+\]
+Its leading coefficient is \(-\kappa_4(y)\), already a unit, and its constant coefficient is the negative of the previous fourth-passive comparison, also a unit. Hence the monic quadratic retains every actual \(z_y\), all invertible there. Put
+\[
+   \eta=(z_y-P_3(y))/Q(y),\qquad
+   P_4=P_3+\eta Q,\qquad M_4=M_3+\eta\kappa_4,\qquad Q_5=(X-y)Q .
+\]
+The anchored \(P_4\) matches the actual four passive reads. Whenever the strict passive inputs really do match \(gP_4(X)\) at a subsequent row \(i\), the head tap is \(Z_i=z_i/a\), and the true degree-four \(\Delta P_4\) and \(Nz\) give
+\[
+ \delta_i(z_i-g_iP_4(c_i))=M_4(c_i)z_i-g_iJP_4(c_i).
+ \tag{1}
+\]
+The head correction is included in \(M_4\); adding \(\eta Q\) changes it exactly by \(\eta\kappa_4\). No sixth axis is used in this fifth identity.
+
+For the true degree-five \(\Delta Q_5\) use the genuine \(F_6=K+z\mathcal P_2\). Its head-refunded quadratic \(\kappa_5\) is fixed by \(JQ_5/z\) at the **three selected early passive rows off \(e\)**. At those real reads \(Q_5\) has only the head input and no current contribution. At any later row \(i\) up to the first fifth new seeded passive, its genuine \(\Delta Q_5\) equation is
+\[
+ \kappa_5(c_i)z_i+g_i Q_5(c_i)\delta_i=g_i JQ_5(c_i).
+ \tag{2}
+\]
+Every strict passive seeded input has numerical label among \(0,v,w,x,y\), so its contribution is zero even with repeated clocks and transported seeds. The actual \(e\)-row is strictly earlier and contributes only its genuine scalar mark at a root of \(Q_5\); the **current** \(e\)-read is zero by concentration. No sixth lift is taken for a fifth.
+
+The true \(E_4\) column \(P_4(X)g-z-[P_4(u)-z_u]e_u\) vanishes on the entire first-six prefix. Its commutator \((XN-NX-N^2)\) is a true sixth and vanishes there, hence is zero by sixth injectivity. At the first later actual mismatch to the strict \(P_4\) fit, its strict input is still zero, so that row has **actual diagonal zero**. This applies before the fifth new passive or at it if its own read differs.
+
+There cannot be a first mismatch before that fifth: equation (2) and the unit \(\kappa_5\) at every available clock exclude seed-zero mismatches. For a nonzero seed at a repeat of zero or one of the three selected nonaxis passive labels, (2) gives the same seed-divided read as the old fit. At the remaining possible seeded repeat \(t\) (the early sixth-axis label), (1) and (2) with the now-earned zero diagonal require
+\[
+      \kappa_5(t)JP_4(t)-M_4(t)JQ_5(t)=0 .
+\]
+This is an exact tested unit. This is why a repeat of the actual sixth-axis clock is not silently treated as an ordinary repeat or deleted.
+
+At the true fifth \(s\), if the read matches \(g_sP_4(s)\), equation (1) gives \(M_4(s)P_4(s)-JP_4(s)=0\) without touching the diagonal. Otherwise the commutator earns \(\delta_s=0\), so (1) and (2) again give \(\kappa_5(s)JP_4(s)-M_4(s)JQ_5(s)=0\). Both expressions are tested units. This proves the exclusion.
+
+### One optional extension of the existing exact runner
+
+Use the same square-free degree-75 \(\Xi\) bases, actual bad marked quadratic pair and complementary fourth-label quartic as in the preceding packet; no characteristic-zero factor degrees are guessed from residue degrees. Over that finite-free base adjoin the scaled fourth read by the paid monic quadratic above, and for the fifth label divide the complementary quartic by the genuine fourth linear factor and adjoin a root of its monic cubic. Keep all four possibilities \(t\in\{v,w,x,y\}\); in each, preserve both orderings of \(v,w\). The degree allowances per orientation are \(75\cdot2\cdot4=600\) for the through-six test, \(600\cdot2\cdot4=4800\) for the repeat tests and \(4800\cdot3=14400\) for the fifth tests.
+
+At \(1013\) the replay checks the through-six cross on the full fourth-role algebra, all the \(\kappa_5\) units (old selected clocks, actual endpoint/raw roles, and the complementary cubic), the seeded \(t\)-repeat residual and both fifth residuals. Pair and fourth-value quadratic inverses use their explicit two-root norms; the fifth-root cubic uses the determinant of multiplication on \(1,s,s^2\). These are finite-free multiplication units and lift to the exact characteristic-zero algebras. All actual chronology, the scalar degrees and the kept quadratic are proved before reduction. It is unnecessary for any modular field factor to contain a reduction of the actual unknown tableau.
+
+The runner's no-argument stdout remains exactly the old 420 bytes. Run `python -B ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py --eight-rank-three` from the repository root. It adds one line for those three pairs of algebra dimensions. The result is only the rank-three debit: the genuine two-fourth and fifth-only cases at a rank-four opposite fifth remain conditional on their separate exact guards.

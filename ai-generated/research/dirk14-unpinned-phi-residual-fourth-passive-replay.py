@@ -407,7 +407,105 @@ def xi_residue_data(f,p,flip):
     roles.append((x,s,m,F,R))
  assert len(roles)==1,(flip,K.d,len(roles))
  return K,cf,roles[0]
-def residual_xi_data(f,p,flip):
+
+class Quad:
+ def __init__(self,B,s,m):
+  self.B,self.s,self.m=B,s,m
+  self.zero,self.one,self.gen=[B.zero,B.zero],[B.one,B.zero],[B.zero,B.one]
+ def lift(self,a):return [a,self.B.zero]
+ def plus(self,a,b):
+  B=self.B;return [B.plus(x,y) for x,y in zip(a,b)]
+ def minus(self,a,b):
+  B=self.B;return [B.minus(x,y) for x,y in zip(a,b)]
+ def times(self,a,b):
+  B=self.B; t=B.times(a[1],b[1])
+  return [B.minus(B.times(a[0],b[0]),B.times(self.m,t)),
+          B.plus(B.plus(B.times(a[0],b[1]),B.times(a[1],b[0])),B.times(self.s,t))]
+ def inv(self,a):
+  B=self.B
+  n=B.plus(B.plus(B.times(a[0],a[0]),B.times(self.s,B.times(a[0],a[1]))),B.times(self.m,B.times(a[1],a[1])))
+  iv=B.inv(n)
+  return [B.times(iv,B.plus(a[0],B.times(self.s,a[1]))),B.minus(B.zero,B.times(iv,a[1]))]
+
+def conditioned_fifth_axis(K,E,s,m,x,y,old_pols,p,flip):
+ B=Quad(E,E.lift(s),E.lift(m))
+ def bl(c):return B.lift(E.lift(c))
+ def old(c):
+  return [E.lift(c[i]) if i<len(c) else E.zero for i in range(2)]
+ def ev(P,x,G):
+  z=G.zero
+  for a in P[::-1]:z=G.plus(G.times(z,x),a)
+  return z
+ aQ,aJQ,aP,aJP,ak,aM=([old(c) for c in P] for P in old_pols)
+ by=B.lift(y)
+ Qy,JQy,Py,JPy,ky,My=[ev(P,by,B) for P in (aQ,aJQ,aP,aJP,ak,aM)]
+ ik=B.inv(ky)
+ Sy=B.times(ik,B.minus(B.plus(JQy,B.times(ky,Py)),B.times(Qy,My)))
+ My=B.times(ik,B.minus(B.times(JQy,Py),B.times(Qy,JPy)))
+ H=Quad(B,Sy,My)
+ def neg(a):return H.minus(H.zero,a)
+ def add(A,B,sgn=1):
+  r=A+[H.zero]*max(0,len(B)-len(A))
+  for i,x in enumerate(B):r[i]=(H.plus if sgn==1 else H.minus)(r[i],x)
+  return r
+ def sc(A,b):return [H.times(a,b) for a in A]
+ def mul(A,B):
+  r=[H.zero]*(len(A)+len(B)-1)
+  for i,a in enumerate(A):
+   for j,b in enumerate(B):r[i+j]=H.plus(r[i+j],H.times(a,b))
+  return r
+ def jh(P):
+  return [H.zero]+[H.times(H.lift(bl(K.lift(pow(i+1,-1,p)))),c) for i,c in enumerate(P)]
+ def evalp(P,x):return ev(P,x,H)
+ def interp(T,R):
+  out=[]
+  for i,d in enumerate(T):
+   b=[H.one]
+   for j,t in enumerate(T):
+    if i!=j:b=mul(b,[neg(t),H.one])
+   out=add(out,sc(b,H.times(R[i],H.inv(evalp(b,d)))))
+  return out
+ def mod(A,F):
+  a=A.copy()
+  for j in range(len(a)-1,len(F)-2,-1):
+   for i,b in enumerate(F[:-1]):
+    t=j-len(F)+1+i;a[t]=H.minus(a[t],H.times(a[j],b))
+  return a[:len(F)-1]+[H.zero]*max(0,len(F)-1-len(A))
+ def norm3(P,F):
+  aa=mod(P,F)
+  a,b,c=(mod([H.zero]*i+aa,F) for i in range(3))
+  def sub(x,y):return H.minus(x,y)
+  def t(x,y):return H.times(x,y)
+  u=t(a[0],sub(t(b[1],c[2]),t(b[2],c[1])))
+  v=t(b[0],sub(t(a[1],c[2]),t(a[2],c[1])))
+  w=t(c[0],sub(t(a[1],b[2]),t(a[2],b[1])))
+  return H.plus(H.minus(u,v),w)
+ Q,JQ,P3,JP3,k4,M3=([H.lift(c) for c in P] for P in (aQ,aJQ,aP,aJP,ak,aM))
+ y=H.lift(by);v=H.lift(B.gen);w=H.minus(H.lift(bl(s)),v);x=H.lift(bl(x))
+ eta=H.times(H.minus(H.gen,H.lift(Py)),H.lift(B.inv(Qy)))
+ P4=add(P3,sc(Q,eta));JP4=jh(P4);M4=add(M3,sc(k4,eta))
+ Q5=mul(Q,[neg(y),H.one]);JQ5=jh(Q5)
+ R=[v,w,x,y]
+ # eval y is exactly the new variable, checked earlier by the monic construction.
+ iz=[H.inv(evalp(P4,t)) for t in R]
+ # The monic cubic of possible fifth distinct passives above actual y.
+ h4=E.g[:]
+ f=[E.zero,E.zero,E.zero,E.one]
+ for j in (2,1,0):f[j]=E.plus(E.lift(h4[j+1]),E.times([K.zero,K.one],f[j+1]))
+ f=[H.lift(B.lift(c)) for c in f]
+ for i,t in enumerate(R):
+  others=[j for j in range(4) if j!=i]
+  nodes=[R[j] for j in others]
+  KS=interp(nodes,[H.times(evalp(JQ5,R[j]),iz[j]) for j in others])
+  for c in R+([H.zero,H.one] if flip else [H.zero]):
+   H.inv(evalp(KS,c))
+  H.inv(norm3(KS,f))
+  g=add(mul(KS,JP4),mul(M4,JQ5),sgn=-1)
+  H.inv(evalp(g,t))
+  H.inv(norm3(g,f))
+  H.inv(norm3(add(mul(M4,P4),JP4,sgn=-1),f))
+
+def residual_xi_data(f,p,flip,sixth_visible=False):
  K,cf,(x,s,m,F,R)=xi_residue_data(f,p,flip)
  T=pm(F,R,K);h,rem=pd(cf,T,K);assert not rem and len(h)==5
  def neg(t):return K.minus(K.zero,t)
@@ -471,8 +569,43 @@ def residual_xi_data(f,p,flip):
  s0=E.lift(s);m0=E.lift(m)
  norm=E.plus(E.plus(E.times(r0,r0),E.times(s0,E.times(r0,r1))),E.times(m0,E.times(r1,r1)))
  E.inv(norm)
+ if sixth_visible:
+  # If the true sixth-only local e is zero at all four,
+  # Delta(XQ)/z is quadratic and both true diagonal comparisons are available.
+  def jx(P):
+   return hj([H.zero]+P)
+  def hprod(A):
+   x=[H.one]
+   for a in A:x=hmul(x,a)
+   return x
+  def hi(nodes,values):
+   out=[]
+   for ix,node in enumerate(nodes):
+    other=[a for j,a in enumerate(nodes) if j!=ix]
+    basis=hprod([[H.minus(H.zero,a),H.one] for a in other])
+    d=he(basis,node)
+    out=hplus(out,hsc(basis,H.times(values[ix],H.inv(d))))
+   return out
+  T=[v,w,l(x)]
+  JXQ=jx(Q)
+  kr=hi(T,[H.times(he(JXQ,t),H.inv(he(P3,t))) for t in T])
+  d4=hplus(kr,[H.zero]+k4,sgn=-1)
+  b4=hplus(JXQ,[H.zero]+JQ,sgn=-1)
+  M=hsc([l(K.minus(K.times(ss,s),K.scl(ms,3))),
+        l(K.scl(K.minus(ss,K.scl(m,6)),3))],
+        H.inv(H.times(l(K.lift(6)),H.times(el,r))))
+  M3=hplus(M,[H.times(lam,k)])
+  a1=hplus(hmul(JQ,d4),hmul(k4,b4),sgn=-1)
+  a2=hplus(b4,hmul(P3,d4),sgn=-1)
+  a3=hplus(hmul(M3,b4),hmul(JP3,d4),sgn=-1)
+  zz=hplus(hmul(a1,a2),hmul(hmul(Q,d4),a3),sgn=-1)
+  r0=E.pe([a[0] if a else K.zero for a in zz],y)
+  r1=E.pe([a[1] if len(a)>1 else K.zero for a in zz],y)
+  norm=E.plus(E.plus(E.times(r0,r0),E.times(s0,E.times(r0,r1))),E.times(m0,E.times(r1,r1)))
+  E.inv(norm)
+  conditioned_fifth_axis(K,E,s,m,x,y,(Q,JQ,P3,JP3,k4,M3),p,flip)
  return K.d
-def conditional_xi_reads(nn,p):
+def conditional_xi_reads(nn,p,sixth_visible=False):
  z=Symbol("z")
  rec=[]
  for flip in (False,True):
@@ -486,11 +619,17 @@ def conditional_xi_reads(nn,p):
   for f,e in fac:
    assert e==1 and f[-1]==1
    product=[int(v) for v in iprod(product,f,p)]
-   degrees.append(residual_xi_data(f,p,flip))
+   degrees.append(residual_xi_data(f,p,flip,sixth_visible))
   assert product==[a*pow(n[-1],-1,p)%p for a in n]
   rec.append(degrees)
  assert rec==[[1,1,6,9,9,10,12,27],[5,8,8,18,36]]
  print("Xi residual third and fourth typed reads:",p,rec,[8*sum(a) for a in rec])
+ if sixth_visible:
+  print("Xi high-eight rank-three exclusion:",p,
+        [8*sum(a) for a in rec],[64*sum(a) for a in rec],[192*sum(a) for a in rec])
 
 if __name__=="__main__":
- conditional_xi_reads(nn,p)
+ import sys
+ opt=sys.argv[1:]
+ assert opt in ([],["--eight-rank-three"])
+ conditional_xi_reads(nn,p,bool(opt))

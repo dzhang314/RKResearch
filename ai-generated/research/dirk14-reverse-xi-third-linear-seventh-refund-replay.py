@@ -69,3 +69,69 @@ assert S.factor(leader.subs(m,s*(2*s-1)/(2*s+3))) == -2*s*(s-1)*(2*s-3)**3/(2*s+
 assert (2*s*s-s).subs(s,-S.Rational(3,2)) == 6
 assert equal_roles(C1*(w-Y)*H.subs(Y,v)+C2*(v-Y)*H.subs(Y,w),-(v-w)*v*w*G)
 print("augmented seventh determinant: affine clock, nonzero leader")
+
+
+def coincident_early_triple(provider):
+    """Read only the elected reverse Xi pair algebra, with no prospective y roles."""
+    from hashlib import sha256
+    import warnings
+
+    body = provider.read_bytes()
+    assert sha256(body).hexdigest() == "1e3796b203f4526ec7dec5dbd6875aa12187270e0d5d8e3a9f73d88bf0e0a4ec"
+    G = {"__name__":"_xi_common_triple_provider","__file__":str(provider)}
+    exec(compile(body,str(provider),"exec"),G)
+    p = 1013
+    n = G["data"](p)[0][2]
+    assert len(n)==76 and n[-1]==996
+    assert G["gcd"](n,[i*a%p for i,a in enumerate(n) if i],p)==[1]
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", G["SymPyDeprecationWarning"])
+        factors = G["factor_list"](G["Poly"].from_list(n[::-1],G["Symbol"]("s"),modulus=p))[1]
+    prod, degrees, norms = [1], [], []
+    for factor, multiplicity in factors:
+        f = [int(a)%p for a in factor.all_coeffs()[::-1]]
+        assert multiplicity==f[-1]==1
+        prod = [int(a) for a in G["iprod"](prod,f,p)]
+        K, cf, (tag, s, m, _, pair) = G["xi_residue_data"](f,p,True)
+        E = G["Efield"](K,pair)
+        ell, r = E.lift, [K.zero,K.one]
+        x = E.minus(E.one,r)
+        v = E.minus(E.one,E.minus(ell(s),r))
+        w = E.minus(E.one,ell(tag))
+        S, M = E.plus(v,w), E.times(v,w)
+        S2, x2 = E.times(S,S), E.times(x,x)
+        def mul(*args):
+            z=E.one
+            for a in args:
+                z=E.times(z,a)
+            return z
+        def scale(c,a):
+            return mul(ell(K.lift(c)),a)
+        A = E.plus(E.minus(scale(45,mul(M,M)),scale(8,mul(M,S2))),
+            E.plus(mul(x,E.minus(scale(4,mul(S,S2)),scale(24,mul(M,S)))),
+                   mul(x2,E.minus(scale(18,M),scale(3,S2)))))
+        B = scale(3,mul(M,E.plus(scale(2,mul(S,M)),
+                                E.plus(mul(x,E.minus(scale(3,M),scale(2,S2))),mul(S,x2)))))
+        Y_num = E.minus(A,B)
+        val, den_pow = E.one, E.one # cf is monic, y=B/A, reflected y is (A-B)/A
+        for a in cf[-2::-1]:
+            den_pow = mul(den_pow,A)
+            val = E.plus(mul(val,Y_num),mul(ell(a),den_pow))
+        # The quadratic norm is primitive arithmetic in the existing pair, even if it splits.
+        v0,v1 = (val+[K.zero,K.zero])[:2]
+        norm_value = G["sumK"]([K.times(v0,v0),K.times(s,K.times(v0,v1)),K.times(m,K.times(v1,v1))],K)
+        norm = G["det"](G["np"].array([K.times(norm_value,K.lift([0]*j+[1])) for j in range(K.d)]),p)
+        degrees.append(K.d)
+        norms.append(norm)
+    assert prod==[c*pow(n[-1],-1,p)%p for c in n]
+    assert degrees==[5,8,8,18,36] and norms==[986,432,565,92,993]
+    print("Reverse Xi coincident early triple:",p,degrees,2*sum(degrees),norms)
+
+
+if __name__ == "__main__":
+    from pathlib import Path
+    import sys
+
+    if len(sys.argv) > 1:
+        assert len(sys.argv) == 3 and sys.argv[1] == "--coincident-early-triple"
+        coincident_early_triple(Path(sys.argv[2]))

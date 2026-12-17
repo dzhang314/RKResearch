@@ -1874,3 +1874,26 @@ The division removes an exact common origin, permissible at \(x\ne0\); the top d
 With the clock already fixed, the two remaining cofactor entries, and hence the two nonzero normalized fourth reads, are uniquely determined by the consistent rank-two system. This does not identify any omitted clock in a different cut.
 
 Run the [standalone exact checker](dirk14-reverse-xi-third-linear-seventh-refund-replay.py) with `python -B` and no arguments. Independent replay reproduced stdout SHA-256 `7f474a692d9708cf0a74ccea5f018a66951c6b678f48dc8ce02fb40e198a5146`.
+
+### The two actual first passive triples cannot coincide
+
+Keep exactly the same real ordinary two-exterior-copy reverse rank-three \(\Xi\), forward nonalias slot-five chart. Convert both orientations to the same clock. Then the sets of the actual first three seeded passive labels in the two orientations are different. This uses the forced fourth clock, not either of the reconstructed fourth reads.
+
+Write \(r_1,r_2,\tau\) for the elected reflected first passive pair and its tagged third passive, in reflected clocks. If the two triples coincide and the forward third passive is \(x=1-\tau\), the first pairs coincide, already excluded by the [same-pair proof](#a-local-fourth-read-ratio-excludes-the-same-first-passive-pair). Otherwise, with \(r\) one of the two pair roots and \(r'\) the other, the actual forward third is \(x=1-r\) and its old pair is \(\{v,w\}=\{1-r',1-\tau\}\). The forced fourth clock is symmetric in \(v,w\), so no forward ordering choice is omitted.
+
+Let \(S_0=v+w,\ M_0=vw\). In terms of the unscaled knots, the proved affine constraint is \(D y=N\), where
+\[
+\begin{split}
+ D&=45M_0^2-8M_0S_0^2+(4S_0^3-24M_0S_0)x+(18M_0-3S_0^2)x^2,\\
+ N&=3M_0[2S_0M_0+(3M_0-2S_0^2)x+S_0x^2].
+\end{split}
+\]
+Indeed \(D=x^4\mathcal A\) and \(N=x^5\,3m[(2s+3)m-2s^2+s]\). The actual \(D\ne0\) by the preceding seventh-cut proof. If the monic reflected moving polynomial is \(P_-(Y)=\sum_{j=0}^7 p_jY^j\), the actual fourth proper clock requires \(P_-(1-y)=0\) and hence
+\[
+            \sum_{j=0}^7 p_j (D-N)^jD^{7-j}=0 .
+\]
+This equation does not require a slope or any unknown tableau read to be inverted in a residue field.
+
+Use the already established degree-75 reverse \(\Xi\) parameter algebra over \(\mathbb Z_{(1013)}\), with its exact elected unordered pair and tagged third, and adjoin \(r\) by the same monic quadratic; \(r'=r_1+r_2-r\). This is the entire rank-150 algebra for the second case. The norm to the pair base of \(a_0+a_1r\) is \(a_0^2+(r_1+r_2)a_0a_1+r_1r_2a_1^2\), valid also when the residue pair splits. The shared exact \(\Xi\) provider computes the five complete residue factors, the simple monic moving polynomial and the elected pair/tag. The norms of the displayed homogeneous evaluation, by residue base degrees \([5,8,8,18,36]\), are \([986,432,565,92,993]\). They are all nonzero, so the multiplication determinant of the homogeneous evaluation is a unit over the localized exact base. Its evaluation at a real tableau role cannot vanish. No fourth-root, fourth-read or extra ordered-knot algebra is needed, and nothing here excludes different early triples or another forward placement.
+
+The same seventh-refund checker has an optional `--coincident-early-triple` mode, followed by the path to `dirk14-unpinned-phi-residual-fourth-passive-replay.py` (pinned source). It retains the byte-identical default symbolic receipts and appends only the rank-150 receipt.

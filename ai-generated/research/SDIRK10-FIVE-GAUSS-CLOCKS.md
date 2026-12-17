@@ -243,3 +243,6 @@ The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be
   also cannot have one outside row in slots 2/3 and the other in slots 4/5.
 - [Zero-parameter uncoupled opening at rows 2 and 3 forces binary quadratic defects](SDIRK10-FIVE-GAUSS-ZERO-KAPPA-NONBINARY-STAR.md);
   the binary case itself and the progression opening remain open.
+- [Mixed early outsiders with a progressed first-three opening](SDIRK10-FIVE-GAUSS-TWO-DISTINCT-MIXED-AP.md) are
+  excluded when the first-three parameter is nonzero and the two outside
+  positions are split between rows 2/3 and rows 4/5.

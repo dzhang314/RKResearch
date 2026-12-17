@@ -247,7 +247,10 @@ def prod_nonzero(items,n):
     return ans
 
 def late_model(ga):
-    _,x,g,U,m,L3,xx,h,d=three_frame((ga,half,q(1-ga)),True)
+    return forward_model((ga,half,q(1-ga)),True)
+
+def forward_model(clocks,arithmetic):
+    _,x,g,U,m,L3,xx,h,d=three_frame(clocks,arithmetic)
     assert len(m)==4 and m[-1] and all(q(ev(m,z)) for z in x)
     vec3=[q(z**3) for z in x]
     vecg=[q(z*b) for z,b in zip(x,g)]
@@ -825,7 +828,92 @@ def zero_kappa_star_rank_three():
     assert len(receipt)==5
     print("Width15 zero-kappa STAR rank three: 50/20/60 at p211",receipt)
 
-if "--zero-kappa-star-rank-three" in argv[1:]:
+
+def padded_syl(f,g,d,e):
+    assert len(f)<=d+1 and len(g)<=e+1
+    f=f+[0]*(d+1-len(f))
+    g=g+[0]*(e+1-len(g))
+    return det([[0]*i+w+[0]*(n-1-i) for w,n in ((f,e),(g,d)) for i in range(n)])
+
+def ap_paid_model(data):
+    _,U,_,_,_,_,_,T,_,pe,pf,_,_,e0,f0,_=data
+    ac,bc,e,f=fourth_residue_data(data)
+    ce,cf=sub(ac,pe),sub(bc,pf)
+    ze,re=divrem(add(e0,mul(U,ce)),T)
+    zf,rf=divrem(add(f0,mul(U,cf)),T)
+    assert not re and not rf and len(ze)<=2 and len(zf)<=2
+    return ce,cf,ze,zf,e,f
+
+def ap_paid_cut(data,fit,v,w,t,power,degree):
+    _,U,m,_,_,_,B,T,eta,_,_,_,_,_,_,_=data
+    ce,cf,ze,zf,e,f=fit
+    def phi(poly):
+        for _ in range(power):
+            poly=mu(poly)
+        return q(ev(poly,t))
+    u0,u1,h=phi(U),phi([0]+U),phi(T)
+    R=sub([u1],scale(v,u0))
+    bv,mv=compose(B,v),compose(m,v)
+    alpha=scale(bv,inv(eta))
+    beta=add(v,scale(alpha,U[2]))
+    diff=sub(w,v)
+    D=add(scale(diff,h),mul(alpha,sub(scale(w,u0),[u1])))
+    if len(w)==1 and not q(ev(T,w[0])):
+        # Repeated old fifth clock: the real fifth defect differs from U(w).
+        E=add([q(ev(ce,w[0]))],scale(alpha,q(ev(B,w[0]))))
+        F=add([q(ev(cf,w[0]))],scale(beta,q(ev(B,w[0]))))
+        return 1,padded_syl(D,sub(mul(f,E),mul(e,F)),1,3)
+
+    C=q(eta*h+B[0]*u0+(B+[0])[1]*u1)
+    S=sub(mul(compose(U,w),D),mul(compose(T,w),R))
+    def quotient(Z,c,a,z):
+        F=sub(sub(mul(compose(Z,w),mul(D,D)),
+                  mul(mul(R,compose(c,w)),D)),scale(mul(mul(a,diff),D),C))
+        F=add(mul(mv,F),mul(mul(mul(bv,compose(z,v)),R),S))
+        Q,rem=divrem(F,diff)
+        assert not rem
+        return Q
+    E,F=quotient(ze,ce,alpha,e),quotient(zf,cf,beta,f)
+    return C,padded_syl(E,F,degree,degree)
+
+def ap_mixed_early_outsiders():
+    place(10079,(613,2326,5040,7754,9467))
+    vfree=[0,1]
+    receipt=[]
+    for missing in (1,2):
+        zero4,clean4,repeat4,new4,clean5,new5=[],[],[],[],[],[]
+        for frame in early_frames(True,missing):
+            data=forward_model(frame,True)
+            x,U,m,gs,_,_,B,T,eta,_,_,_,_,e0,f0,affine=data
+            fit=ap_paid_model(data)
+            for w in gs:
+                A0,C0=affine(w,0)
+                assert len(A0)<=2 and len(C0)<=2
+                clean4.append(det([(c+[0,0])[:2] for c in (A0,C0)]))
+                repeat=w in x
+                for a in [0]+([] if repeat else [q(ev(U,w))]):
+                    A,C=affine(w,a)
+                    zero4.append(norm(sub(mul(e0,C),mul(f0,A)),m))
+                for t in gs:
+                    for r in (1,2):
+                        unit,cut=ap_paid_cut(data,fit,vfree,[w],t,r,5)
+                        (repeat4 if repeat else new4).append(q(unit*cut))
+            for _,v,_,_,_,x3,xg,V,_,_,_ in fourth_frames(frame,True):
+                E,F=clean_pair(solve(V,x3),solve(V,xg))
+                clean5.append(norm(F,E))
+                for t in gs:
+                    for r in (1,2):
+                        unit,cut=ap_paid_cut(data,fit,[v],vfree,t,r,2)
+                        new5.append(q(unit*cut))
+        receipt.append(tuple(prod_nonzero(items,n) for items,n in
+            ((zero4,128),(clean4,80),(repeat4,320),(new4,480),(clean5,48),(new5,480))))
+    print("Width15 two early distinct outsiders, mixed AP: p10079")
+    print("Zero4/clean4/repeat4/new4/clean5/new5 counts per early slot: 128/80/320/480/48/480")
+    print("Exact guarded products, early slots 2 and 3:",receipt)
+
+if "--ap-mixed-early-outsiders" in argv[1:]:
+    ap_mixed_early_outsiders()
+elif "--zero-kappa-star-rank-three" in argv[1:]:
     zero_kappa_star_rank_three()
 elif "--star-mixed-early-outsiders" in argv[1:]:
     star_mixed_early_outsiders()

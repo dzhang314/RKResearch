@@ -64,18 +64,33 @@ private theorem resize_decoding_receipt {n n' h h' : ℕ} (size : n=n') (grade :
   rw [same]
   exact ⟨lower,diag,D,decode⟩
 
-/-- Prepare the retained deep decoder from an actual diagonal-one
-tableau, with the two-bank count and no scalar rank premise. -/
-theorem paid_twoBank_blockPreparation {m eps B : ℕ}
+/-- An actual positive-deficit decoder upgrade, with its literal
+closed prefix and a charged number of new probe rows. -/
+def DecoderProbeUpgrade (R : Type*) [CommRing R] (slots : ℕ → ℕ) : Prop :=
+  ∀ {s p q r : ℕ}, IsUnit (p.factorial : R) →
+    r<q+1 → (q+1)+(r+1)≤p →
+    ∀ {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}, HasOrder p A b →
+    ∀ D : Matrix (Fin (q+1)) (Fin s) R, Decodes A D →
+    A.IsLowerTriangular → (∀ i, A i i=1) →
+    let extra := slots (q+1-r)
+    ∃ B : Matrix (Fin (s+extra)) (Fin (s+extra)) R,
+      ClosedPrefix A B ∧ B.IsLowerTriangular ∧ (∀ i, B i i=1) ∧
+      ∃ D' : Matrix (Fin (q+2)) (Fin (s+extra)) R, Decodes B D'
+
+/-- The same paid Hilbert start and actual closed-prefix induction
+serve any decoder upgrade with the indicated exact recurrence. -/
+theorem paid_blockPreparation_of_upgrade {m eps B : ℕ} {slots : ℕ → ℕ} {cost : ℕ → ℕ → ℕ}
+    (upgrade : DecoderProbeUpgrade R slots) (costZero : cost eps 0=0)
+    (costStep : ∀ j, cost eps j+slots (2*j+1+eps)=cost eps (j+1))
     (large : 2≤m) (parity : eps≤1) (room : B≤m-1)
     (paid : IsUnit ((oldOrder m eps 0).factorial : R)) :
-    BlockPreparation R m eps B twoBankProbeWidth := by
+    BlockPreparation R m eps B cost := by
   intro s T
   let p := oldOrder m eps 0
   have step (j : ℕ) (within : j≤B) :
-      ∃ A' : Matrix (Fin (s+twoBankProbeWidth eps j)) (Fin (s+twoBankProbeWidth eps j)) R,
+      ∃ A' : Matrix (Fin (s+cost eps j)) (Fin (s+cost eps j)) R,
         ClosedPrefix T.A A' ∧ A'.IsLowerTriangular ∧ (∀ i, A' i i=1) ∧
-        ∃ D : Matrix (Fin (depth m eps j)) (Fin (s+twoBankProbeWidth eps j)) R,
+        ∃ D : Matrix (Fin (depth m eps j)) (Fin (s+cost eps j)) R,
           Decodes A' D := by
     induction j with
     | zero =>
@@ -83,7 +98,7 @@ theorem paid_twoBank_blockPreparation {m eps B : ℕ}
       have cap : q+(q+1)≤p := by dsimp [p, q, oldOrder]; omega
       have seed := exists_paid_hilbert_ringDecoder paid cap T.order
       have depth0 : depth m eps 0 = q+1 := by dsimp [depth, q]; omega
-      rw [show twoBankProbeWidth eps 0=0 by simp [twoBankProbeWidth], depth0]
+      rw [costZero, depth0]
       refine ⟨T.A, ?_, T.lower, T.diagonal, seed⟩
       constructor
       · intro i j
@@ -97,26 +112,38 @@ theorem paid_twoBank_blockPreparation {m eps B : ℕ}
       let h := q+1-r
       have qdim : q+1=depth m eps j := by dsimp [q,depth]; omega
       have nextdim : q+2=depth m eps (j+1) := by dsimp [q,depth]; omega
-      have rows : r≤q+1 := by dsimp [r,q,depth]; omega
+      have short : r<q+1 := by dsimp [r,q,depth]; omega
       have cap : (q+1)+(r+1)≤p := by dsimp [p,q,r,depth,oldOrder]; omega
-      have oldDecoder : ∃ D' : Matrix (Fin (q+1)) (Fin (s+twoBankProbeWidth eps j)) R,
+      have oldDecoder : ∃ D' : Matrix (Fin (q+1)) (Fin (s+cost eps j)) R,
           Decodes A' D' := by
         rw [qdim]
         exact ⟨D,decode⟩
       obtain ⟨Dq,good⟩ := oldDecoder
       have keep := (old.hasOrder_pad T.b p).mpr T.order
-      obtain ⟨U,app,lower',diag',_,_,Dq',decode'⟩ :=
-        exists_twoBank_probeUpgrade paid rows cap keep Dq good 1 lower diag
+      obtain ⟨C,app,lower',diag',Dq',decode'⟩ := upgrade paid short cap keep Dq good lower diag
       have hcalc : h=2*j+1+eps := by dsimp [h,q,r,depth]; omega
-      have size : twoBankProbeWidth eps j+(h+h) = twoBankProbeWidth eps (j+1) := by
-        rw [hcalc]
-        unfold twoBankProbeWidth
-        ring
-      let castSize := (Nat.add_assoc s (twoBankProbeWidth eps j) (h+h)).trans (congrArg (s+·) size)
+      have size : cost eps j+slots h = cost eps (j+1) := by rw [hcalc, costStep]
+      let castSize := (Nat.add_assoc s (cost eps j) (slots h)).trans (congrArg (s+·) size)
       have trunc := resize_decoding_receipt castSize nextdim Dq' lower' diag' decode'
-      exact ⟨resizeTableau castSize (appendRows A' U 1),
+      exact ⟨resizeTableau castSize C,
         closedPrefix_comp_resize old app size, trunc⟩
   exact step B le_rfl
+
+/-- Prepare the retained deep decoder from an actual diagonal-one
+tableau, with the two-bank count and no scalar rank premise. -/
+theorem paid_twoBank_blockPreparation {m eps B : ℕ}
+    (large : 2≤m) (parity : eps≤1) (room : B≤m-1)
+    (paid : IsUnit ((oldOrder m eps 0).factorial : R)) :
+    BlockPreparation R m eps B twoBankProbeWidth := by
+  refine paid_blockPreparation_of_upgrade (slots:=fun h => h+h) (cost:=twoBankProbeWidth)
+    ?_ (by simp [twoBankProbeWidth]) ?_ large parity room paid
+  · intro s p q r paid short cap A b hold D decode lower diag
+    obtain ⟨U,closed,lo,di,_,_,D',good⟩ :=
+      exists_twoBank_probeUpgrade paid short.le cap hold D decode 1 lower diag
+    exact ⟨appendRows A U 1,closed,lo,di,D',good⟩
+  · intro j
+    unfold twoBankProbeWidth
+    ring
 
 /-- The existing greedy train changes only its preparation cost.
 Charge the extra two-bank probes against the common final square
@@ -162,7 +189,7 @@ theorem twoBank_scheduleWidth_le {eps : ℕ} (parity : eps≤1) (m z : ℕ) (lar
     change _ ≤ _ + (z-B)*K at tail
     omega
 
-private theorem factorial_paid_of_le {n p : ℕ} (cap : n≤p)
+theorem factorial_paid_of_le {n p : ℕ} (cap : n≤p)
     (paid : IsUnit (p.factorial : R)) : IsUnit (n.factorial : R) :=
   isUnit_of_dvd_unit (map_dvd (Nat.castRingHom R) (Nat.factorial_dvd_factorial cap)) paid
 
@@ -211,7 +238,7 @@ theorem executePaidTwoBankSchedule [Nontrivial R] {eps N : ℕ} (parity : eps≤
       z*(Nat.sqrt (4*(N+1))+1)
   omega
 
-private theorem twice_affine_head_sum (z : ℕ) :
+theorem twice_affine_head_sum (z : ℕ) :
     2*(∑ j ∈ Finset.range z, (4+j)) = z*(z+7) := by
   induction z with
   | zero => simp

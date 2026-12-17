@@ -778,3 +778,95 @@ The split simple place is \(10079\), with Gaussian roots \(613,2326,5040,7754,94
 Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --three-distinct-outsiders-three-early-nonzero-kappa-mixed-ap` from the repository root. The independent replay exited zero with assertions enabled and no stderr. Its 458-byte stdout SHA-256 is `44b57356de147325609978f4f8bcc6d24fbb0a9aee82f4ac3d6d3dc523413b69`. All previous modes remain unchanged. The replay uses the corrected-sign actual scalar model, shared affine-factor and live-ideal workers, and the existing four-minor cross.
 
 Per initial exterior slot: 12 actual frames; 36 cubic/quartic coefficient guards, 180 old-fibre padded cuts, 240 simple and 720 live cuts; dirty-fourth clean-fifth 60 first and 60 twice probes; clean-fourth dirty-fifth 60 first and 240 shifted probes; both clean 12 graph leads, 12 exterior support guards, 60 each first, twice, weighted heads, full basis determinants, and 240 weighted next reads. This mode contains no AP both-initial test.
+
+
+## Three distinct early outsiders: the lost-degree AP opening with both initial outsiders
+
+**Result.** Consider real strict width-fifteen SDIRK of ordinary rooted order at least ten, with five nonzero Gaussian pools and exactly three physical outsiders on distinct labels, all among the first five. Suppose the literal rows 2 and 3 are both outsiders, the head is AP (\(L_{32}\ne0\)), \(\kappa\ne0\), and its actual cubic coefficient \(\eta\) in \(m-BU=\eta T\) is zero. This is impossible. Third outsider at physical four or five, binary and nonbinary defects, and both possible lost spacings are covered. The regular \(\eta\ne0\) AP opening with both initial outsiders and the global width interval are unchanged.
+
+Use the established three-distinct-singleton ingress: all exterior \(q,K\) coordinates vanish, \(qG=KG=0\), the last five clocks are Gaussian, the four active terminal distinct Gaussian \(K\)-reads force at least nine clean Gaussian sites, and \(\gamma\) is a noncentral Gaussian. There are twelve Gaussian physical sites. All rank statements use the actual saturated rooted \(E_j,F_j\), \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ G=\operatorname{diag}g\), \(g=Lx-x^2/2\), and \(\mu=J-I\). In particular \(F_3=GE_1\) and \(E_3=\mathcal P_3(x)+g\mathcal P_1(x)\) in this actual nonzero-\(\kappa\) head, and \(\dim F_4=4,\ \dim F_5=6,\ ME_2=F_4,\ ME_3=F_5\).
+
+### Actual first departure and the two real fifth responses
+
+The previously paid first-three AP model for \(1,1+u,1+2u\) has cubic coefficient \(\eta=-u^3(u-2)(u-1)^2/(3\kappa H^2)\), \(H=-2+u+4u^2-u^3\), and \(uH\kappa\ne0\). Thus \(u=1\) or \(2\). The former case transfers literally: \(f=g-X\mathbf1/2\) satisfies \(Nf=(X-2I)f/2\); its first nonzero read would repeat the singleton second exterior clock \(2\), impossible. It is not identically zero by \(\dim E_2=4\).
+
+Hence \(u=2\). The literal first three clocks are \(1,3,5\), with strict taps 2, and \(f=g-\mathbf1/2\) satisfies \(Nf=(X-I)f\) globally, \(h=Lg=Xg,\ d=Lx^2-x^3/3=4Xg/3\). It is not identically zero. Its first nonzero read has clock \(1\); call its defect \(c\ne1/2\). Put \(j=-Mf\), so \(j=c-1/2\) at the departure and vanishes before it. The true \(F_4=g\mathcal P_2+\mathbb R j\), since the literal first-three reads of \(g\mathcal P_2\) are independent. Then
+\[
+ W=g(g-\mathbf1/2)=cj,\qquad
+ e=Lx^3-x^4/4=(2X^2-\tfrac12 I)g+\sigma j
+\]
+by comparison on the first three and the first departure. The word identities \(M\mathbf1=-2g,\ Mx=-2h,\ Mg=-g-j,\ L(Xg)=(X^2g+g+j)/2,\ Mx^2=Xd-\tfrac43 e-Ld\) give \(M(1,x,x^2)=-(1,x,x^2)\) at every unchanged-prefix row. These use only true rooted grade-four errors.
+
+If fourth is still unchanged, the three distinct prior \(1,3,5\) make all strict entries of its \(M\)-row zero. At its actual clock \(v\), writing the three strict taps as \(\lambda_1,\lambda_2,\lambda_3\), the true equation is
+\[
+ (v-7)\lambda_3=0,\quad (v-5)\lambda_2-2\lambda_3=0,\quad
+ (v-3)\lambda_1-2(\lambda_2+\lambda_3)=0.
+\]
+Here \(3,5\) cannot recur, and \(v=1\) with zero taps is a literal padded duplicate. The only unchanged nonduplicate has \(v=7,\lambda_i=2\). Thus if fourth is exterior it is unchanged exactly at \(7\), while if fifth is the extra exterior, fourth is Gaussian (not \(7\)) and must be the actual first change at \(1\). This is a true physical repeat with a different defect, not a duplicate.
+
+When fourth is the first change, the first-four \(V=(1,x,x^2,g)\) is invertible; the actual fourth \(e\)-read fixes \(\sigma=-25/2\) from the exact \(x^3=9x^2-23x+15\) on \(1,3,5\). A fifth unchanged value satisfies \(N_{54}=0\) by \(Nf_5=0\) and \(f_4\ne0\); hence also \(M_{54}=j_5=0\). The same three real comparisons then give its clock \(w=7\), with the literal old three taps 2 and the fourth strict tap zero. In the other case \(f_5=a-\tfrac12\ne0\), \(a=g_5\), the two true fifth evaluations are
+\[
+ \begin{split}
+ j_5&=-Q(w)f_5,\quad Q(X)=X^2-4X+2,\qquad
+ e_5=-(\mu T)(w)+(12w-23)a,\quad T=(X-1)(X-3)(X-5),\\
+ e_5&=(2w^2-\tfrac12)a-\tfrac{25}{2}j_5 ,
+ \end{split}
+\]
+using only the literal first-four predecessor clocks \(1,3,5,1\). For example \(j=f+(3-X)Nf+2N^2f\) follows globally from \(Xf=f+Nf\) and the genuine \(M\); then \(N^2f_5=0\). The pure cubic relation on the actual predecessors gives the stated strict \(e_5\) formula including the diagonal. Equating yields
+\[
+ (w-1)\left[-(29w-95)f_5/2-(w-7)(w-5)(w-3)/4\right]=0 .
+\]
+The scalar \(29w-95\) is nonzero at any such exterior fifth, or else \(w=95/29\) makes the second term nonzero. If \(c\ne0\), \(W=cj\) gives \(a=-cQ(w)\). For a clean fifth \(a=0\) this requires both \(Q(w)=0\) and \(C(w)=0\), where
+\(C(X)=X^3-15X^2+42X-10=(X-11)Q(X)+12-4X\). They are coprime, since \(Q(3)=-1\). If \(c=0\), \(g=0\) or \(1/2\) globally. A changed fifth is necessarily clean, with \(C(w)=0\). This gives the exact monic cubic used below; an unchanged fifth is the dirty outside \(7\) already paid.
+
+### Nonbinary departure: true rank, then only a fixed affine fifth
+
+Assume \(c\ne0\), hence \(F_4=GE_2\) by \(W=cj\). If the dirty exterior \(7\) occurs in fourth, there are four distinct dirty constant reads \(1,3,5,7\), and the first departure supplies a fifth independent dirty read at \(1\). The same reads are present when the exterior fifth is unchanged at \(7\); no chronological swapping is made. Write \(\rho=\dim GE_3\). A value \(\rho=6\) requires a sixth dirty row, all three outsiders here being dirty; the nine clean Gaussian sites must be exactly four terminal pairs and a singleton. Since \(F_5=GE_3\), \(E_5\) would then equal the eleven-dimensional invariant equal-read space for the four disjoint equal-clock pairs, excluded by the true terminal-five gate. Thus \(\rho=5\). The true global dirty null is \((X-1)f\): in \(E_3=\mathcal P_3(x)+f\mathcal P_1(x)\), vanishing on the four distinct constant reads forces the pure cubic part zero, and vanishing on departure forces the affine factor zero at 1. At first clean, the strict primitive of this actual null is zero and \(F_4\) is exact, contrary to the unit \(\mu(X-1)\) at every Gaussian role.
+
+It remains here that the literal fifth exterior is dirty and changed. The first five actual reads have rank five on \(E_3\): four distinct clocks \(1,3,5,w\) are separated by cubics and \(f\) detects the repeated \(1\) at fourth. The same \(\rho=6\) contradiction now gives a global dirty-null
+\[
+ F=-2(29w-95)(X-I)f-(w-7)T(X)\mathbf1,\qquad
+ p(X)=(29w-95)(X-1)-(w-7)T(X).
+\]
+The fifth null uses exactly the displayed true scalar formula for \(f_5\); \(w\ne1,3,5\) and \(29w-95\ne0\) pay all factors. At the first later clean Gaussian \(s\), strict \(NF_s=0\) pays \(\mu p(s)=0\), and this fixes \(w\) affinely, since \(29\mu(X-1)(s)-\mu T(s)\ne0\) in all roles. The actual \(c=-a/Q(w)\) is fixed too and \(c(c-1/2)Q(w)\ne0\). The replay pays all these denominator units in the Gaussian coefficient field.
+
+At the first later clean \(t\ne s\), if no intervening dirty row has \(NF\ne0\), the true strict \(N((X-sI)F)\) and \(N^2F\) vanish at \(s,t\). Thus their degree-five errors in the clean image of rank at most one give the exact simple two-read determinant. For \(s=1\) there can be **no** live intervening dirty stage: every preceding \(F\)-read is zero since \(p(1)=0\) and the global dirty-null is paid.
+
+Otherwise there is just one live intervening dirty \(a\); all later rows are Gaussian and there are already two dirty Gaussians in the first five. Take the genuine first-five null \(Z=(X-wI)T(X)\mathbf1\) of grade four. If \(a=1\), the strict inputs \(F,(X-sI)F,Z\) have zero reads there; at \(s,t\) their two clean grade-five errors and the single actual \(s\)-input row give the checked three-row determinant. If \(a\ne1\), take also \(NF\) as an actual fourth input. At the dirty row \(F_a=0\) fixes
+\[
+        f_a=(7-w)T(a)/(2(29w-95)(a-1)).
+\]
+The \(GE_2\) error fit of \(NF-\mu p\) is \(g(Q_2(X)+\beta f)\): interpolate \(Q_2=-2\mu p\) on \(1,3,5\), and use the fourth dirty \(c\) to set \(\beta=(-\mu p(1)/c-Q_2(1))/(c-1/2)\). This gives the literal \(NF_a=\mu p(a)+(1/2+f_a)(Q_2(a)+\beta f_a)\). The \(Z_a\) read is pure. The clean grade-five errors give the same true live determinant as before, with first row the common \(s\)-input, third row \((0,0,NF_a,Z_a)\). No dirty tap is guessed, and no division by the actual live tap is used. The exact 80 simple, 64 live at \(1\), and 256 other live checks are all nonzero.
+
+### Binary departure and all outside sites dirty
+
+Now \(c=0\) and \(f=-1/2\) on clean, zero on dirty. In the all-exterior-dirty case the exterior clocks are \(3,5,7\). The true pure Gaussian hull \(P_{\rm G}=P(\gamma X)\in F_5\) is supported only on dirty sites, so the paid semisimple intersection gives \(P_{\rm G}\in GE_3=g\mathcal P_3\). Its cubic dirty fit is fixed by the four distinct dirty clocks \(1,3,5,7\). All sixteen actual noninitial Gaussian evaluations of this interpolation are nonzero. Thus **every** dirty clock is among \(1,3,5,7\); any repeat among dirty Gaussian sites is at \(1\).
+
+Let \(1,t,r\) be the first three distinct clean Gaussian labels in chronological order. The first is the actual clean departure. At this first \(1\) and first different \(t\), strict \(N^2 f\) is zero: \(Nf\) is zero at every preceding dirty or clean \(1\). The exact global \(N^2 f=(j+Q(X)f)/2\) therefore pays \(j_1=-1/2,\ j_t=Q(t)/2\ne0\). The four dirty clocks give \(\dim GE_3=4\), so \(j,Xj\) span the clean \(F_5\) image by these two visible different labels.
+
+Use \(B_1=(X-I)(X-tI)f\) with scalar \(p_1=-(X-1)(X-t)/2\), and the pure \(D_4=(X-1)(X-3)(X-5)(X-7)\), both genuine \(E_4\). Both strict N-reads at the chosen \(1,t\) are zero. Hence their grade-five errors on clean sites are \(j\ell_1,j\ell_D\), with affine coefficients \(\ell_i(1)=-\mu p_i(1)/j_1,\ \ell_i(t)=-\mu p_i(t)/j_t,\ p_D=D_4\). At first \(r\) the strict \(NB_1\) is still zero, since all earlier clean sites are at \(1,t\) and all earlier dirty sites have \(f=0\). Any earlier nonzero \(D_4\)-read is a clean \(t\). Its total tap into the row \(r\) is \(-2N^2 f_r/(t-1)\), using the exact \(Nf\)-profile on those preceding sites. Put \(d=(t-3)(t-5)(t-7)\); then \(ND_4|_r=-d j_r+d Q(r)/2\). Thus the two real equalities
+\[
+ \mu p_1(r)+j_r\ell_1(r)=0,\qquad
+ \mu D_4(r)-dQ(r)/2+j_r(\ell_D(r)+d)=0
+\]
+are incompatible by the 48 nonzero two-row determinants. Clean repeats are not presumed to have identical \(j\) at \(t\); only \(Nf\) and \(D_4\) on them are used.
+
+### Binary departure and a clean exterior fifth
+
+This remaining case has clean fourth \(1\), clean fifth \(w\) in the monic cubic \(C\), and three dirty clocks \(1,3,5\) on the first three rows. The true Gaussian hull is supported on the clean image only at \(w\), with \(P_{\rm G}(w)\ne0\). If another dirty Gaussian at a label different from \(1\) occurs, \(\dim GE_3\ge4\) by four pure clock reads. Hence the clean image of \(F_5\) is spanned by \(P_{\rm G},j\), with independence from \(j_1=-1/2\). Since \(Xj\) belongs there, \(j\) sees no Gaussian clock but \(1\). The actual input \((1-2g)(X-1)(X-w)\) is a genuine \(E_4\) lift of \(p_0=(X-1)(X-w)\), zero on all dirty sites and on clean \(1,w\). Its strict N-read at the first later clean Gaussian \(t\ne1\) is zero, so the \(F_5\) image zero there forces the excluded \(\mu p_0(t)=0\) on the cubic. Thus every dirty clock is \(1,3,5\), with \(GE_3\) of rank three.
+
+Put \(p_*=(p_0,Xp_0,X^2p_0)\). Each has an actual \(E_4\) lift with those clean reads and zero all dirty: subtract \(g\) times its \(2p_*\) quadratic interpolant on \(1,3,5\). These three lifts vanish through row five. Let \(t\) be the first clean Gaussian label other than \(1\), and \(r\) the first later new Gaussian label different from both \(1,t\). Their strict N-read row is zero at \(1,w,t\), and at \(r\) it is a scalar multiple of \(p_*(t)\), since previous nonzero reads have that same label. There is no assumption about how many intervening clean \(t\) copies occur.
+
+If \(j\) has no visible Gaussian except \(1\), the independent \(P_{\rm G},j\) vanish on all other clean Gaussians. The \(F_5\) clean image there has rank at most one, so with \(R_*=\mu p_*\) the actual errors on \(t,r\) give \(\det[p_*(t),R_*(t),R_*(r)]=0\). The 48 cubic norms are nonzero. If \(j\) has another visible Gaussian, \(P_{\rm G},j,Xj\) fill the image, and its Gaussian restriction is \(j\) times an affine coefficient. To pay the actual \(j_t\), use the genuine grade-three lift of
+\[
+           h=(X-1)(X-w)(X+w-8).
+\]
+It corrects dirty reads by \(2g(h-T)\), since \(h-T=(-w^2+8w-15)(X-1)\) is affine. The actual strict N-read is zero at both \(1,t\). Its grade-four error on clean sites is a fixed scalar times \(j\), so \(j_t=j_1(\mu h)(t)/(\mu h)(1)\), with both norms paid. For the three quartic lifts the clean Gaussian errors thus have affine coefficient determined at \(1,t\). Eliminating the actual \(j_r\) and the common strict-input tap from \(t\) requires
+\[
+ \det\!\big[p_*(t),\ (t-r)(\mu h)(t)R_*(1)+(r-1)(\mu h)(1)R_*(t),\ R_*(r)\big]=0 .
+\]
+All 48 degree-three multiplication norms are nonzero. No norm reduces an unknown exterior witness; they test the entire monic cubic algebra over the fixed Gaussian roles.
+
+### Frozen exact receipt
+
+Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --three-distinct-outsiders-three-early-nonzero-kappa-ap-lost-degree` from the repository root. Two independent replays with assertions enabled exited zero with empty stderr. The 450-byte stdout SHA-256 is `da6af87f13b3acbae4f2fa7cb188db14b7216f5aa7ec11d2f52a073f50b5ad5e`. The same split prime 10079 and its Gaussian roles are used. Earlier modes remain unchanged. The regular opening with nonzero cubic coefficient is not tested.

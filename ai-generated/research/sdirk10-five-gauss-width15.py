@@ -4065,6 +4065,122 @@ def ap_three_early_lost_u1_cuts():
     return receipt
 
 
+def ap_three_distinct_lost_degree():
+    from itertools import permutations
+    place(10079,(613,2326,5040,7754,9467))
+    T=[-15,23,-9,1]
+    C=[-10,42,-15,1]
+    Q=[2,-4,1]
+    A,B=mu([-1,1]),mu(T)
+    D4=mul(T,[-7,1])
+    MD=mu(D4)
+    V=[[q(a**k) for k in range(4)] for a in (1,3,5,7)]
+    V3=[[1,a,q(a*a)] for a in (1,3,5)]
+
+    # Formal exterior fifth w in the fixed monic cubic, for the binary case.
+    D=[[0,1],[q(-1),q(-1)],[1]]
+    models=[D,[[]]+D,[[],[]]+D]
+    H=[[]]*4
+    for i,F in enumerate(D):
+        H[i]=add(H[i],mul(F,[q(-8),1]))
+        H[i+1]=add(H[i+1],F)
+    H1=probe_at(H,1,0)
+    R1=[probe_at(F,1,0) for F in models]
+    def det_poly3(M):
+        y=[]
+        for perm in permutations(range(3)):
+            term=mul(mul(M[0][perm[0]],M[1][perm[1]]),M[2][perm[2]])
+            odd=sum(perm[i]>perm[j] for i in range(3) for j in range(i+1,3))%2
+            y=add(y,scale(term,-1 if odd else 1))
+        return y
+
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(a*inv(ga)) for a in nodes]
+        Pg=[q(c*ga**i) for i,c in enumerate(P)]
+        dirty_fit=solve(V,[q(ev(Pg,a)) for a in (1,3,5,7)])
+        guards=[q((s-7)*ev(A,s)) for s in gs]
+        nonbinary,repeat_one,live,dirty_support,dirty_cross=[],[],[],[],[]
+        clean_basic,clean_sparse,clean_dense=[],[],[]
+        for s in gs:
+            a,b=q(ev(A,s)),q(ev(B,s))
+            d=q(29*a-b)
+            w=q((95*a-7*b)*inv(d))
+            L=q(29*w-95)
+            qa=q(ev(Q,w))
+            fw=q(-(w-7)*(w-5)*(w-3)*inv(2*L))
+            c=q(-(half+fw)*inv(qa))
+            guards.append(q(d*L*qa*c*(c-half)))
+            f=add(scale([-1,1],L),scale(T,7-w))
+            F1=mu(f)
+            F2=mu(F1)
+            assert not q(ev(F1,s))
+            U1=mu(mul([-s,1],f))
+            Z=mul([-w,1],T)
+            J=mu(Z)
+            a_s=[q(ev(F,s)) for F in (f,Z)]
+            T_s=[q(ev(F,s)) for F in (U1,F2,J)]
+            Qfit=solve(V3,[q(-2*ev(F1,z)) for z in (1,3,5)])
+            beta=q((-ev(F1,1)*inv(c)-ev(Qfit,1))*inv(c-half))
+            for t in gs:
+                if t==s:
+                    continue
+                S_t=[q(ev(F,t)) for F in (F1,U1,F2,J)]
+                nonbinary.append(q(T_s[1]*S_t[1]-T_s[0]*S_t[2]))
+                if s==1:
+                    assert a_s==[0,0]  # there can be no live dirty NF read
+                    continue
+                repeat_one.append(det([[a_s[0],0,a_s[1]],[0,T_s[0],T_s[2]],
+                                       [S_t[0],S_t[1],S_t[3]]]))
+                for a in gs:
+                    if a==1:
+                        continue
+                    fa=q((7-w)*ev(T,a)*inv(2*L*(a-1)))
+                    ng=q(ev(F1,a)+(half+fa)*(ev(Qfit,a)+beta*fa))
+                    live.append(det([[a_s[0],0,0,a_s[1]],[0,*T_s],
+                                     [0,0,ng,q(ev(Z,a))],S_t]))
+
+        for t in gs:
+            if t==1:
+                continue
+            # If every exterior is dirty, the Gaussian hull has a dirty cubic fit.
+            dirty_support.append(q(ev(dirty_fit,t)))
+            jt=q(half*ev(Q,t))
+            Mh=mu(scale(mul([-1,1],[-t,1]),-half))
+            h0,h1=q(2*ev(Mh,1)),q(-ev(Mh,t)*inv(jt))
+            d0,d1=q(2*ev(MD,1)),q(-ev(MD,t)*inv(jt))
+            d=q((t-3)*(t-5)*(t-7))
+
+            pt=[eval_model(F,t) for F in models]
+            Rt=[probe_at(F,t,0) for F in models]
+            Ht=probe_at(H,t,0)
+            clean_basic.extend((norm(Rt[0],C),norm(Ht,C)))
+            for r in gs:
+                if r in (1,t):
+                    continue
+                lh=q(h0+(h1-h0)*(r-1)*inv(t-1))
+                ld=q(d0+(d1-d0)*(r-1)*inv(t-1)+d)
+                dM=q(ev(MD,r)-d*ev(Q,r)*half)
+                dirty_cross.append(q(ev(Mh,r)*ld-dM*lh))
+
+                Rr=[probe_at(F,r,0) for F in models]
+                clean_sparse.append(norm(det_poly3([pt,Rt,Rr]),C))
+                row=[add(scale(mul(Ht,a),t-r),scale(mul(H1,b),r-1))
+                     for a,b in zip(R1,Rt)]
+                clean_dense.append(norm(det_poly3([pt,row,Rr]),C))
+        receipt.append(tuple(prod_nonzero(a,n) for a,n in
+            ((guards,10),(nonbinary,20),(repeat_one,16),(live,64),
+             (dirty_support,4),(dirty_cross,12),(clean_basic,8),
+             (clean_sparse,12),(clean_dense,12))))
+    assert len(receipt)==4
+    units=prod_nonzero([norm(H1,C)],1)
+    print("Width15 three early distinct outsiders, nonzero-kappa AP lost degree: p10079")
+    print("Nonbinary 80/64/256, binary all exterior dirty 16/48, clean exterior 32/48/48")
+    print("Actual grade-three clean-model unit and products by Gauss diagonal:",units,receipt)
+
+
 def double_single_both_early_ap_repeat():
     ap_three_early_repeat_exact_degrees()
     place(1000033,(264181,457184,500017,542850,735853))
@@ -4575,7 +4691,9 @@ def double_single_clean_fourth_beta():
     print("4/4/4 graph/read/contrast units and 20/80 actual Gaussian probes:",receipt)
 
 
-if "--three-distinct-outsiders-three-early-nonzero-kappa-mixed-ap" in argv[1:]:
+if "--three-distinct-outsiders-three-early-nonzero-kappa-ap-lost-degree" in argv[1:]:
+    ap_three_distinct_lost_degree()
+elif "--three-distinct-outsiders-three-early-nonzero-kappa-mixed-ap" in argv[1:]:
     ap_three_distinct_three_early_mixed()
 elif "--regular-mixed-star-paid-model-sign-corrected" in argv[1:]:
     print("Corrected actual scalar model F=-R*T+ell*(g-U): p=-R*T-ell*U")

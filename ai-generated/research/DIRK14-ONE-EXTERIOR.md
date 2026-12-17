@@ -1736,3 +1736,54 @@ If the exterior fourth is active as proved above, its two opposite original read
  A_{19,1}+A_{19,j}=A_{r,1}+A_{r,j},\qquad A_{19,j}-A_{r,j}\ne0
 \]
 for exterior \(1,j\). Indeed \(z_-\) is a nonzero scalar multiple of \(A^{\mathsf T}d_-\), and its exterior total is zero. If \(r<j\), triangularity makes \(A_{r,j}=0\) and the actual live tap \(A_{19,j}\) is nonzero. Neither the order of \(r,j\) nor vanishing of higher forward grades on this suffix is asserted.
+
+## A local fourth-read ratio excludes the same first passive pair
+
+**Result.** Keep the unpinned real width-twenty ordinary order-fourteen DIRK carrier with the active two exterior copies and the genuine reflected rank-three \(\Xi\) fifth. In the forward nonalias slot-five carrier, the two actual first proper passive labels cannot be the same pair as the two actual first reflected proper passive labels after converting the clock \(Y=1-C\), in either order. The two forward passives really precede the fifth-only axis. This excludes neither arbitrary pairs among the five reflected reads nor different forward placements, and makes no stage-count claim.
+
+### An actual local ratio
+
+Use the original fourths \(z_+,z_-\), the paid reverse fifth proper passive, the original two-row reverse cubic with its clean forward mate, and the saturated local count. At each measured reflected proper label \(r\) with actual carried fourth \(\widehat z_r\ne0\), the original suffix pool is \(\gamma_r=b_r\widehat z_r\), where \(b_r\) is its sole original live weight. If \(r\) aliases the reverse head, the original dead mate and live head are both in the suffix; the causal sum of their two opposite-cube rows before scaling has seed \(b_r\), and gives exactly that same original pool. At other measured labels, the only suffix row at that label is originally live and its scaling just divides by \(b_r\).
+
+All original prefix rows at such a measured label are dead. Their local \(K_+\) plus the \(z_+\)-direction fills this physical block: if it is the measured head alias, its one extra dead copy is the sixth-clean suffix mate, whose removal loses no direction. The true reflected fourth pool over the whole clock is zero. Consequently its prefix total is \(-\gamma_r\ne0\), and the prefix \(z_+\) equals \(\theta_r\mathbf1\) modulo the genuine local \(K_+\) on that clock. If a forward first passive is at \(r\), its actual seed-divided carried fourth read equals \(\theta_r\): the causal forward similarities on that leading cut see only earlier same-clock prefix rows, and transport the discarded \(K_+\) term to the two true axes. Thus the already paid scaled forward values at \(b,c\) in \(C\) are
+\[
+                  \theta_{1-b}=-b^3/6,\qquad
+                  \theta_{1-c}=c^3(2b-c)/(6(b-2c)).
+\]
+No original live read is substituted for a carried passive.
+
+The original mixed block read is \(-\theta_r\gamma_r\) at measured \(r\), since the original forward fourth vanishes on the suffix and its genuine local \(K_+\) term annihilates the opposite fourth. The saturated cofactor therefore gives, up to a common nonzero scalar,
+\[
+ \theta_r\ \propto\ {\ell(r)\over \gamma_r(r-1)P_U'(r)} ,
+\]
+where \(P_U\) is the monic reflected proper moving hull, \(\ell(X)=1\) in the cyclic reflected sixth and \(\ell(X)=X-\beta\) in its genuine pole case. This formula only uses the nonzero active exterior normalizer and paid local cofactor; no seventh-cut split identity is needed.
+
+Let \(J_6\) be a nonzero Jacobi polynomial of degree six for weight \(Y\) on \([0,1]\). For any proper root \(r\), exact quadrature of the degree-thirteen polynomial \(Y\,J_6(Y)P_U(Y)/(Y-r)\) gives
+\[
+                   b_r r P_U'(r) J_6(r)=K\ne0
+\]
+with one constant \(K\), since \(P_U/(Y-r)\) is monic of degree six and orthogonality kills all lower degrees. The terminal \(Y=0\) contributes zero. The proof needs no weight signs. The holder uses the Rodrigues coefficients \((-1)^{6-k}\binom6k\binom{7+k}6\). Hence \(\theta_r\) is proportional to \(\ell(r)rJ_6(r)/((r-1)\widehat z_r)\).
+
+### The one exact guard on existing roles
+
+Keep the actual reverse ordered pair \(v,w\), third passive \(x\), fourth \(y\), and exact immediate fifth \(s\). Let \(R_4=\{v,w,x,y\}\), \(Q_5=XP_{R_4}\), and keep the established \(P_4,M_4\) with \(\widehat z_s=JP_4(s)/M_4(s)\). Form the cubic \(L_0\) interpolating \(JQ_5(r)/P_4(r)\) on \(R_4\), and put
+\[
+ G_0(X)=JQ_5(X)M_4(X)-L_0(X)JP_4(X),\qquad
+ D(s)=JP_4(s)P_{R_4}(s),\qquad
+ \mathcal E(r;s)=(r-s)G_0(s)-[X^3]L_0\,D(s).
+\]
+Indeed the actual five-read interpolant of \(JQ_5/\widehat z\) is \(L_0+\alpha P_{R_4}\) with \(\alpha=G_0(s)/D(s)\). In the cyclic case it is exactly cubic by genuine sixth independence, so \(\alpha=0\) and \([X^3]L_0\ne0\). In the pole case its product by \(X-\beta\) agrees with a cubic after reduction by \((X-s)P_{R_4}\); comparing the degree-four coefficient yields \((s-\beta)\alpha+[X^3]L_0=0\). In the pole case \(\alpha=0\) would also give \([X^3]L_0=0\), making the genuine sixth agree with a quadratic multiple of \(z\) on the four old passives. Matching the remaining head read by a multiple of the true cubic and using genuine sixth injectivity on the first six rows would put the sixth in \(\mathbb R d_-+z\mathcal P_2\), contrary to its independent sixth direction. Thus \(\alpha\ne0\) in the pole case. This is precisely the actual five-read model for the compensated true sixth \(-JQ_5\), not a synthetic fifth input. Thus \(\mathcal E(r;s)\) is a common nonzero scalar multiple of \(\ell(r)\) in either case. There is no division by the pole slope or by its difference from an individual knot.
+
+Substitute \(b=1-v,\ c=1-w\), compare the two actual local \(\theta\) reads and clear only the already nonzero knot/half-clock and fourth-read factors. Their necessary homogeneous equality is \(\mathcal R(s)=0\), where
+\[
+ \mathcal R(s)=
+ b^4(b-2c)\,w J_6(w)P_4(v)\mathcal E(w;s)
+ +c^4(2b-c)\,v J_6(v)P_4(w)\mathcal E(v;s).
+\]
+Swapping just the forward roles negates this expression with the reverse data held fixed. Both actual reverse orders are already covered by the monic ordered-pair quadratic.
+
+The additive `--reverse-exterior-theta-pair` mode uses the existing degree-75 reverse \(\Xi\) base, its same ordered pair, fourth-root quartic, true fourth-value quadratic, and complementary cubic for \(s\). The finite-free ranks remain 1200 and 3600. Guard \(D(s)\) and all old proper and read units by the same actual clock-and-fifth checks. The multiplication norm of \(\mathcal R\) on the complete complementary cubic lifts as a unit: at \(1013\) its norms by parameter component degrees \([5,8,8,18,36]\) are \([988,751,969,784,576]\). Thus the stated same-pair equality is impossible. There is no specialization of an unknown tableau or additional role sweep.
+
+The optional mode appends one receipt to the pinned `--reverse-exterior-pole` output. The existing row-eight replay still accepts both exact prior suppliers as well as this additive one; its arithmetic and historical stdout do not change.
+
+Independent replay: `python -B ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py --reverse-exterior-theta-pair` reproduced the 848-byte stdout, SHA-256 `de8518e2ba7ed2b33ca7e7ba48f850c9769b0f3ee1576d90ae797fb986610e43`, including the byte-identical 745-byte pole prefix.

@@ -232,3 +232,5 @@ The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be
   restriction on dirty Gaussian rows and arbitrary physical outsiders.
 - [No unique physical outsider](SDIRK10-FIVE-GAUSS-UNIQUE-OUTSIDER.md): at width fifteen and five nonzero pooled nodes,
   the number of physical stages outside the five Gauss nodes is at least two.
+- [No common outsider in the first and last five stages](SDIRK10-FIVE-GAUSS-COMMON-REFLECTED-OUTSIDER.md)
+  when the weighted quadratic defect is nonzero and each window has one outsider.

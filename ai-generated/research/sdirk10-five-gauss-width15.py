@@ -433,7 +433,29 @@ def unique_outsider():
     print("Width15 unique outsider at p2617: prefix degrees/counts",counts)
     print("Monic/pivot guards, clean6, clean7 (140/700 probes):",products)
 
-if "--unique-outsider" in argv[1:]:
+def common_reflected_outsider():
+    place(2617,(41,1098,1309,1520,2577))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        polynomials=[]
+        for modes in (fourth_outside_models(ga),fifth_outside_models(ga)):
+            for degree,Q,*_ in modes:
+                assert len(Q)==degree+1 and Q[-1]
+                polynomials.append(scale(Q,inv(Q[-1])))
+        assert sorted(len(Q)-1 for Q in polynomials)==[3,3,3,4,4,6,6]
+        mirror=[compose(Q,[inv(ga),-1]) for Q in polynomials]
+        assert all(len(R)==len(Q) and R[-1]==q((-1)**(len(Q)-1))
+                   for R,Q in zip(mirror,polynomials))
+        vals=[norm(R,Q) for i,Q in enumerate(polynomials) for R in mirror[i:]]
+        receipt.append(prod_nonzero(vals,28))
+    assert len(receipt)==4
+    print("Width15 common reflected outsider: 112 monic clock comparisons at p2617",receipt)
+
+if "--common-reflected-outsider" in argv[1:]:
+    common_reflected_outsider()
+elif "--unique-outsider" in argv[1:]:
     unique_outsider()
 elif "--late-outsider-guards" in argv[1:]:
     late_outsider_guards()

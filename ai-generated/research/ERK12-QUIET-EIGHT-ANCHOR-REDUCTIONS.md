@@ -1161,3 +1161,79 @@ Indeed the difference between this vector and the old restriction has zero local
 Every strict predecessor of the living stage at \(b\) therefore has zero \(v\)-read. Its actual \(Av\)-read vanishes. Since \(F_5\) is wholly raw, this is the scalar equation \(\int_b^1(1-Z)P_*(Z)\,dZ=0\) up to nonzero scale. As \(b\ne1\), it is precisely (3) of the two-active-anchor proof. Its ordinary matrix (1) annihilates the coefficient vector of \((Y-b)(Y-g)\), by the original quadrature and the four known roots \(a,x,u,t\). The existing padded degree-\((2,3)\) determinant and [unchanged exact certificate](erk12-quiet-eight-anchor-two-active-exclusion.py) give a contradiction. No new arithmetic is needed.
 
 This rules out quiet raw11, not quiet living11 or active raw11. The original nonzero \(A_{14,13}\) is retained.
+
+## Quiet eight anchors, repeated 13/14: quiet living11 cannot precede active living12
+
+**Scope.** Keep the exact real strict aligned order-12 width-19 quiet proper nonlocal, two-escape, full-fourth length-three ERK chart, wholly raw fifth, true terminal spill, eight anchors and three active preterminal anchors, quiet literal origin. Quiet living15 and active raw16 have reflected clock \(a\); quiet living13 and active raw14 have the same actual reflected clock \(x=q_*\), with their original nonzero \(A_{14,13}\). Take quiet living11 at \(c\) and active living12 at \(g\). This rules out that status only, not a different status at 11, a different tail, or unrestricted width. The proof is a real argument with an exact characteristic-zero polynomial gcd, not a Lean claim.
+
+## The actual quiet read
+
+Use the repeated-checkpoint section in ERK12-QUIET-EIGHT-ANCHOR-REDUCTIONS.md and its living12 tap gate. In reflected coordinates \(Y=I-C\), set \(\beta=b_{\rm out}Y,\ S=VA,\ K=SA,\ V_x=V(Y-x),\ Z=V_xA=S(Y-x)-K\). Here \(V_x\) stops through12 because physical13/14 have the same clock \(x\). The paid quiet-living11 gate says \(A_{12,11}\ne0\), \(V_{12}=0\); the paid next tap \(A_{13,12}\ne0\) is retained. Thus \(V_x\) in fact stops through11, \(Z\) through10 and \(R^{(1)}=ZA\) through9. Unlike a quiet raw, actual11 has \(h_{11}=0,\ \beta_{11}\ne0\).
+
+The existing repeated two-density calculation's first row suffices. Write
+\[
+ L(Y)=Y(Y-a)^2/4,\quad M(Y)=Y^2(6Y^2-15aY+10a^2)/120,\quad
+ Q=(Y-x)L-M,\quad \phi(Y)=Y^{-1}\int_0^Y tQ(t)\,dt.
+\]
+The true \(Z\) is \(\beta Q+hP_3-s_*\sigma\), \(s_*\ne0\), and \(R^{(1)}-\beta\phi\in hP_4+\sigma P_1\). Their common zeros at actual quiet13 and 15 fix the affine \(\Lambda\) cancelling the accessory as the interpolant of \(\phi/Q\) at \(x,a\). Indeed the two \(Q\) values are \(-M(x),-M(a)\ne0\) and both quiet reads have nonzero \(\sigma\). Consequently
+\[
+ R^{(1)}-Z\Lambda(Y)=\beta B_1+hN_1,\qquad B_1=\phi-\Lambda Q.
+\]
+Both actual rows on the left vanish at 11, hence \(B_1(c)=0\).
+
+Let \(m=x/a,\ z=c/a,\ H_2=6m^2-15m+10\). Direct integration and interpolation give
+\[
+ \Lambda(az)/a=-m\,[-6m^2+4mz+11m-5z-5]/H_2,
+ \qquad B_1(az)=a^5\frac{z(z-m)(z-1)}{12H_2} R(z),
+\]
+\[
+ R(z)=(12m^2-18m+4)z^2+(-18m^3+21m^2+4m-5)z+3m(m-1)(6m-5).
+\]
+The actual ordinary \(c,x,a\) are distinct and nonendpoint. The real quadratic \(H_2\) is positive. Thus \(F(c)=0\), with \(F(Y)=a^2R(Y/a)\), irrespective of its specialized degree. As a check only, the second density satisfies \(2B_2-B_1=(Y-x)^2L\), so the genuine tap obeys \(2(g-x)S_{12}A_{12,11}=(c-x)^2S_{11}\).
+
+### A single characteristic-zero gcd
+
+The four known proper ordinary clocks \(a,x,u,t\) have the inherited sum/product \(u+t=3a/[2(2-m)]\), \(ut=a^2m/[2(2-m)]\), where \(m\notin\{0,1,2\}\). The remaining two proper ordinary clocks are precisely \(c,g\). Thus
+\[
+ H(Y)=(Y-a)(Y-ma)\,[2(2-m)Y^2-3aY+ma^2],\qquad
+ B_{jk}=27720\int_0^1 Y^{j+k+1}(1-Y)H(Y)\,dY,\quad j=0,\ldots,3,\ k=0,1,2
+\]
+give the same integral ordinary moment matrix as in the two-active-anchor proof. It annihilates the nonzero coefficient vector of \((Y-c)(Y-g)\) by degree-eleven ordinary quadrature, including both endpoints. Its primitive minors \(C_0,C_1\) on rows 012 and 013 vanish. As before, \({\rm Res}_a(C_0,C_1)\) has the known factors \(m^{36}(m-2)^9\); remove just these and nonzero integer content to obtain \(G_{90}(m)\), zero on the actual roles.
+
+Write \((q_0,q_1,q_2)=B_0\times B_3\) for the cross product of two rows and \(F(Y)=f_0+f_1Y+f_2Y^2\). If the cross product is nonzero, it is proportional to the coefficient vector of \((Y-c)(Y-g)\); if zero it imposes no restriction. In either case the following padded degree-\((2,2)\) Sylvester determinant vanishes:
+\[
+ P=(q_2f_0-q_0f_2)^2-(q_2f_1-q_1f_2)(q_1f_0-q_0f_1).
+\]
+This uses only a common finite root or the zero row; no leading coefficient is divided out. The finite common root \(a\) of the specializations of \(C_0,P\) at the actual \(m\) forces \({\rm Res}_a(C_0,P)=0\) even on degree drops. But the determinant has bidegree \((20,14)\) in \((a,m)\), the last resultant has degree 270, and its gcd with \(G_{90}\) over \(\mathbb Q[m]\) is exactly 1, impossible.
+
+### Exact replay
+
+This is the self-contained characteristic-zero calculation (Python with SymPy). The extra minor 023 is an optional cross-check only: the two-polynomial gcd already suffices.
+
+```python
+from itertools import combinations
+from sympy import Matrix, Poly, Rational, resultant, symbols
+Y,a,m = symbols("Y a m")
+H = Poly((Y-a)*(Y-m*a)*(2*(2-m)*Y**2-3*a*Y+m*a**2),Y)
+B = Matrix(4,3,lambda j,k:sum(27720*Rational(1,(j+k+i+2)*(j+k+i+3))*H.nth(i) for i in range(5)))
+C = [Poly(B[list(rows),:].det(method="domain-ge"),a,m).primitive()[1] for rows in combinations(range(4),3)]
+q0,q1,q2=B[0,:].cross(B[3,:])
+f0,f1,f2=3*m*(m-1)*(6*m-5)*a**2, a*(-18*m**3+21*m**2+4*m-5), 12*m**2-18*m+4
+P=Poly((q2*f0-q0*f2)**2-(q2*f1-q1*f2)*(q1*f0-q0*f1),a,m).primitive()[1]
+def res(J):
+    return Poly(resultant(C[0].as_expr(),J.as_expr(),a),m).primitive()[1]
+G=res(C[1]).exquo(Poly(m**36*(m-2)**9,m)).primitive()[1]
+U=res(C[2])
+V=res(P)
+print('degrees',P.degree_list(),G.degree(),U.degree(),V.degree())
+print('gcd degrees', G.gcd(U).degree(), G.gcd(V).degree())
+print('common gcd',G.gcd(U).gcd(V))
+```
+
+Observed output:
+
+```
+degrees (20, 14) 90 135 270
+gcd degrees 60 0
+common gcd Poly(1, m, domain='ZZ')
+```

@@ -4,7 +4,7 @@ The ordinary tableau generator records its own factors; no fitted surrogate.
 """
 from decimal import Decimal as D, localcontext
 from fractions import Fraction as F
-from math import fsum, sqrt
+from math import fsum, isqrt, sqrt
 from sys import argv
 from functools import lru_cache
 from replay import Method, dot, mv, ev
@@ -287,9 +287,70 @@ def nonlinear_test(orders):
                 assert ((isinstance(lo,D) and isinstance(hi,D) and abs(lo-hi)<D("1e-45"))
                         or (not isinstance(lo,D) and not isinstance(hi,D) and lo[:2]==hi[:2]))
 
+def raw_quadratic_interval(M, h, round_weight=lambda x: x, bits=512):
+    """Return (status, first stage or total stages, rational lower/upper bounds).
+
+    Failure bounds enclose the discriminant, other final bounds the output.
+    Round only interval endpoints outward; all weighted computations are exact.
+    """
+    h = F(h)
+    assert h and bits > 0 and round_weight(F(1)) == 1 and len(M.A) == len(M.b)
+    scale = 1 << bits
+    def down(x):
+        return F(scale*x.numerator // x.denominator, scale)
+    def sqrt_down(x):
+        return F(isqrt(scale*scale*x.numerator // x.denominator), scale)
+    def times(c, lo, hi):
+        return (c*lo,c*hi) if c >= 0 else (c*hi,c*lo)
+    def square(lo, hi):
+        a,b = lo*lo,hi*hi
+        return (0 if lo <= 0 <= hi else min(a,b), max(a,b))
+    def response(row, squares):
+        lo = hi = F(1)
+        for weight, (a,b) in zip(row, squares):
+            u,v = times(h*round_weight(weight),a,b)
+            lo += u
+            hi += v
+        return lo,hi
+
+    squares = []
+    for i,row in enumerate(M.A,1):
+        assert row[-1] == 1 and len(row) == i
+        lo,hi = times(-4*h,*response(row[:-1],squares))
+        lo,hi = 1+lo,1+hi
+        if hi < 0:
+            return "negative",i,lo,hi
+        if lo <= 0:
+            return "unresolved",i,lo,hi
+        u,v = times(-1/(2*h),sqrt_down(lo),sqrt_down(hi)+F(1,scale))
+        # Smaller h-scaled root Y=(1-sqrt(discriminant))/(2h).
+        origin = 1/(2*h)
+        squares.append(square(down(origin+u),-down(-origin-v)))
+    return "real",len(M.A),*response(M.b,squares)
+
+
+def interval_test(orders):
+    common = (F(-1,1024),F(-1,128),F(1,128))
+    for p in orders:
+        M = Method(p).build_block_reuse(centered=True)
+        hs = common + tuple(F(-1,2**k) for k in (20,16,14,12,11)) if p==15 else common
+        for h in hs:
+            for label, rounding in (("exact-coefficients",lambda x:x),("stored-binary53",round_binary)):
+                status,i,lo,hi = raw_quadratic_interval(M,h,rounding)
+                assert status != "unresolved"
+                with localcontext() as ctx:
+                    ctx.prec = 70
+                    quantity = "D" if status=="negative" else "step"
+                    print(p,h,label,status,i,quantity,f"{decimal((lo+hi)/2):.16e}",
+                          "width",f"{decimal(hi-lo):.5e}",flush=True)
+
+
 if __name__=="__main__":
     choices=[k for k in argv[1:] if not k.startswith("--")]
     orders=list(map(int,choices)) or [10,12,15]
     if any(p<1 for p in orders): raise SystemExit("orders must be positive")
-    if "--quadratic-only" not in argv: linear_test(orders)
-    if "--linear-only" not in argv: nonlinear_test(orders)
+    if "--interval-only" in argv:
+        interval_test(orders if choices else (12,15))
+    else:
+        if "--quadratic-only" not in argv: linear_test(orders)
+        if "--linear-only" not in argv: nonlinear_test(orders)

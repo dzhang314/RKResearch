@@ -1,4 +1,4 @@
-# Sealed SDIRK10 with at most five unprotected reverse clocks
+# Sealed SDIRK10 with five unprotected reverse clocks
 
 **Exact scoped results.** Retain the real strict ordinary-order-ten width-sixteen three-port architecture with the designated sealed seven-row head, actual feed through size five and exact twin redirects, weighted adjoint, and protected reverse columns unread from unprotected rows. Do **not** assume six live groups, an old-before-fresh chronology, a fixed grouping, a nonzero pooled weight, or even reverse clock consistency. At width sixteen there are nine unprotected virtual reverse coordinates. The actual reverse row sums equal the literal unit reflected clocks, and all nine individual virtual output weights are nonzero. There are at least five distinct unprotected clocks.
 
@@ -56,6 +56,79 @@ the resulting row is \(\mathcal M(CV)=0\). No terminal or fourth-row comparison 
 
 The three rows on the coefficients of \(V\) are \(\big(\mathcal M(X^k F)\big)_{k=0}^2,\ \big(\mathcal M(X^{k+1}F)\big)_{k=0}^2,\ \big(\mathcal M(X^k C)\big)_{k=0}^2\). They annihilate an actual nonzero \(V\), but their \(3\times3\) determinant separates on all four early pairs. There is no pivot or root lifting. This excludes every remaining repeat placement in the first-three scope; the provisional two tail norms are not needed.
 
+## Five clocks, four pooled masses, and a unit-clock repeat in row three
+
+**Result.** Keep the designated sealed three-port width-sixteen real strict ordinary-order-ten architecture, its actual feed and redirects, weighted adjoint, and protected reverse crop. Do not prescribe a decoder, an old-before-fresh order, or shares within a clock group. Suppose the nine unprotected reverse coordinates have exactly five distinct clocks and exactly four nonzero hull-weighted pooled masses. If physical unprotected row two is a singleton group and row three repeats the literal first clock \(1\), this chart is impossible. All remaining repeat orders in this scope are included. The five-pool unit repeat, a different early repeat, other heads, and the unrestricted stage problem are not covered.
+
+Use the independently audited five-clock prerequisites from the early-singleton packet: \(L\mathbf1=\mathbf x=X\mathbf1\); all individual virtual \(q_i\ne0\); the unique zero pooled mass, if any, is at \(1\); \(\widehat g=0\) at each label for \(g=L\mathbf x-\mathbf x^2/2\). Here \(\widehat u_x=\sum_{i:x_i=x}q_i u_i\), without dividing by a possibly zero pool, and \(h=Lg,\ d=L\mathbf x^2-\mathbf x^3/3\). The space \(W_4\) of zero-model words through grade four has dimension four, and any member is killed by all three ordinary marked rows through degree two. The actual \(q,qX\) rows are paid on words of length at most five.
+
+### At most one other repeat
+
+The singleton in row two has clock \(y\ne1\), \(g_2=0\), hence \(y=2\pm\sqrt2,\ h_2=(y-1)/2,\ d_2=(y-1)/3\). The aggregate vectors \(\widehat h,\widehat d\) satisfy the four moment nulls through degree three on the five actual clocks. Their common nullspace is a line spanning a vector nonzero at every label. Since \(q_2 h_2\ne0\), \(\widehat h\ne0\) and \(\widehat d=\frac23\widehat h\). Both \(h,Xh\in W_4\), and the aggregates \(\widehat h,X\widehat h\) are independent. The three lower marked constraints bound the aggregate image of \(W_4\) by dimension two, so its kernel \(K\) has dimension exactly two. In particular \(g,Xg,X^2g\in K\), so \(g\) is supported on at most two clock labels by Vandermonde.
+
+Let \(k=d-\frac23(h+g)\). It is in \(W_3\), has zero aggregate, and its first physical read is zero. In actual row three at clock \(1\), put \(t=L_{32}\); the other strict tap is \(-t\). If \(t=0\), row three and row one have identical evaluations on all reverse words, contradicting full physical rank of \(F_4\). Direct substitution gives
+\[
+ k_3=t(y^2-4y/3+2/3)\ne0.
+\]
+The bracket is \((y-2/3)^2+2/9\); the formula uses \(g_1=1/2,g_2=0\) and \(g_3=1/2+t(y-1)\). If \(g\) supported two labels, \(K=\operatorname{span}(g,Xg)\), and \(k_1=0\) would force \(k_3=0\) because both clocks are \(1\). Thus \(Xg=g\). Now \(g,k\) are independent and span \(K\); \(Xk\in K\) with first read zero, so \(Xk=k\) by the third read. Both \(g,k\) are supported at clock \(1\).
+
+Their independent zero-aggregate restrictions force at least three physical copies of \(1\). If there were exactly three, their span would equal the local two-dimensional aggregate kernel. The pure indicator of clock \(1\) would belong to this kernel because its pool is zero, hence would lie in \(W_4\); this contradicts independence of the five degree-at-most-four pure model columns. There are therefore at least four copies of \(1\). With nine coordinates and five labels, the only possibilities are all four other labels singleton, or clock \(1\) of multiplicity four and just one of the other labels doubled. The already singleton \(y\) is not that double. At all other labels \(g=k=0\), in particular \(d=2h/3\) there.
+
+### One scalar cubic and a common pure support cut
+
+Let \(U\) be the cubic hull of the three labels besides \(1,y\); the four active pooled nodes have hull \((X-y)U\). Exact scalar moments give
+\[
+   \mathcal M(X^j(X-y)U)=0,\qquad 0\le j\le2.
+\]
+The replay separates the \(3\times3\) coefficient pivot at both exact \(y=2\pm\sqrt2\), and isolates each root of the resulting monic \(U\) in three disjoint sign-changing boxes. By cubic degree this is a complete real/simple lift. Thus the three remaining numerical labels are known without assuming their physical order, and all are distinct from \(1,y\).
+
+Write \(F=(X-1)(X-y)\), \(N=L-I\), \(\mu=J-I\). Select a singleton \(w\) among the three remaining labels before which each of the other two is either entirely completed or entirely unseen in reverse chronology. Let \(A\) be those completed before \(w\), \(B\) the unseen labels, with \(|A|+|B|=2\). The pure input \(V=F\prod_{a\in A}(X-a)\) is zero on every physical row before \(w\), so \(N E V\) vanishes through \(w\). All possible later groups are \(1\) and \(B\). Therefore the paid row is
+\[
+ \mathcal M\left((X-1)\prod_{b\in B}(X-b)\,\mu V\right)=0. \tag{1}
+\]
+The total degree is six, paid by \(q\) or \(qX\) on length at most five. This same formula covers the first new label singleton (\(A\) empty), the sole remaining double both before the first singleton (\(|A|=1\)), and its second occurrence between the two singletons (\(|A|=2\), choose the last singleton). All six, twelve, and six corresponding label-role cuts separate. No stage taps are solved.
+
+### The enclosing repeat, with all intervening unit-clock copies allowed
+
+The only chronology not covered by (1), after omitting copies of \(1\) and the earlier singleton \(y\), is \(r,s,t,r\), with \(r\) doubled and \(s,t\) singleton. Put
+\[
+      W=(X-1)N E F,\qquad G=(X-r)F.
+\]
+The **physical** \(W\) has grade at most four. It is zero at \(1,y\) by its mark and the initial read, and at the first \(r\) because \(F\) was zero on all prior physical rows. Hence it is supported only on \(s,t\) and the second \(r\). The literal \(E G\) is supported on the singleton groups \(s,t\) and is nonzero there.
+
+Put \(B_5=F U\) and \(D_x=\mathcal M(B_5/(X-x))\), the true scalar cardinal numerator. The grade-three \(h\) aggregate has \(\widehat h_x B_5'(x)\) constant on all labels. Thus at \(x=s,t\), \(h_x=h_y D_y/D_x\), since \(x,y\) are singleton and \(D_x\ne0\) from their nonzero weights and distinct labels. At these singleton rows \(g=k=0\), so the true \(W_x\) is
+\[
+     W_x=(x-1)\left(\mu F(x)+\frac{y-1}{3}\frac{D_y}{D_x}\right).
+\]
+Let \(\ell\) be the affine interpolant of \(W_x/G(x)\) at \(s,t\). Then \(W-\ell(X)E G\) is a physical grade-at-most-four input supported **solely at the second \(r\)**. Its strict primitive is supported only at still later rows, which all have clock \(1\), so the true \(q(X-1)\) read is zero. The corresponding paid model equation is
+\[
+  \mathcal M\Big((X-1)\mu\big((X-1)\mu F-\ell G\big)\Big)=0. \tag{2}
+\]
+This uses \(q,qX\) on length five and is independent of the positions or taps of the additional copies of \(1\). The affine interpolation is symmetric in the two singleton labels. For each \(y\) the three choices of the enclosing double \(r\) all separate by (2). Combining (1) and (2) exhausts the exact scope.
+
+## Five unprotected clocks with all repeats confined to the first clock
+
+**Result.** In the same sealed real strict SDIRK10 width-sixteen three-port architecture, actual degree-four feed, protected isolation and exact redirects, and weighted adjoint, suppose there are exactly five distinct unprotected reverse clocks and only **one** clock group has multiple physical coordinates. This is impossible for both four and five nonzero hull-weighted pooled masses. Reverse old-before-fresh, literal old rows or a decoder, nonzero group pools, and numerical clock order are not assumed. This does not exclude other five-clock multiplicities, other heads, or unrestricted width sixteen.
+
+Use the audited equality consequences of the five-row bank: actual \(L\mathbf1=X\mathbf1\), nine nonzero individual virtual weights, all five unprotected labels off the protected hull, and \(\widehat g_x=0\) in every clock group for \(g=LX\mathbf1-X^2\mathbf1/2\). These assertions retain any zero pool. Because the first row has clock \(1\) and \(g_1=1/2\), the sole repeated group must be \(1\). Row two cannot also have clock \(1\): its unit-diagonal literal row sum would force its only strict tap zero, making these two rows indistinguishable on every word despite the full physical four-word span. Thus row two is a singleton group \(y\). Its individual \(q\) weight is nonzero, so its true \(g_2=0\) forces \(y=2\pm\sqrt2\). There is no assumption on the third physical row.
+
+Let \(r,s,t\) denote the three other singleton labels in **their actual order** (not a numerical order), \(F=(X-1)(X-y)\), and \(\mu=J-I\). Before \(r\) all reads of the literal pure \(E F\) vanish, so its strict primitive vanishes through \(r\). The mark \((X-1)(X-s)(X-t)\) kills every later label. Similarly \(E((X-r)F)\) vanishes before \(s\), and \((X-1)(X-t)\) kills every later label. Both strict primitive moments are genuine degree-six paid tests, by \(q\) and \(qX\) on words of length at most five, independent of the number and positions of copies of clock \(1\).
+
+Set \(A_j=\mathcal M((X-1)X^j\mu F)\) for \(0\le j\le2\), and \(C_j=\mathcal M((X-1)X^j\mu(XF))\) for \(j=0,1\). By the two supports,
+\[
+      A_2-(s+t)A_1+st A_0=0,\qquad
+      (C_0-rA_0)t=C_1-rA_1 .
+\]
+Write \(H=C_0-rA_0,\ T=C_1-rA_1,\ \Delta=A_0C_1-A_1C_0,\ E=T A_1-H A_2\). On both exact \(y\)'s, \(\Delta\ne0\) by the replay. This single guard keeps the second-face denominator \(H\) nonzero at any true frame: \(H=0\) would imply \(T=0\), contradicting \(A_0T-A_1H=\Delta\). Multiplying the first face by \(H\) gives \(\Delta s=E\); the chronology thus yields \(t=T/H,\ s=E/\Delta\).
+
+Therefore the genuine five-label hull, up to the nonzero scalar \(\Delta H\), is
+\[
+        F(X)(X-r)(\Delta X-E)(HX-T).
+\]
+Its two scalar moments with marks \(1,X\) vanish, since it vanishes at all the actual groups regardless of pooled weights. As polynomials in \(r\) these two scalar tests have degree at most three: \(E,H,T\) are affine in \(r\) and each of the three nonconstant hull factors contributes at most one. At both values of \(y\) the exact padded \(6\times6\) Sylvester determinants separate. Thus they cannot share a finite root; no chronological permutation or leading-degree branch is omitted.
+
 ## Exact replay
 
 Run `python -B sdirk16-five-clock-early-singleton-complete.py` in this directory. The [fixed head provider](sdirk16-triple-port.py) supplies the original sealed head, with no new fit. The outward interval replay verifies the four positive Hankel leaders and three archived nonzero weights (minima greater than \(2^{-17}\) and \(2^{-9}\)), then all four four-pool and four five-pool determinants (minima greater than \(2^{-11}\) and \(2^{-8}\)). This is a written proof with exact interval checks, not a Lean certificate. The unrestricted real strict SDIRK10 stage interval remains **15–17**.
+
+The same provider accepts `--four-pool-unit-repeat` (six, twelve, and six scalar cuts followed by six enclosing-repeat cuts) and `--unit-only-repeat` (two simultaneous face constraints and two padded Sylvester determinants). Both modes use the same protected-head data and leave the default command's output unchanged.
